@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,79 +86,79 @@ validation:
 
 Deliberação n.º 1239/2001 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 31 de Maio de 2001, foram autorizadas as renovações dos contratos de trabalho a termo certo, por mais seis meses, dos seguintes enfermeiros:
 
-Ana Paula Vieira Moreira Silva - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Ana Rita Ribeiro da Silva - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Anabela Rodrigues Pereira - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Andreia Joana Oliveira Lopes - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-António Alberto Batista Veiga - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Carla Alexandra Alves Sousa - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Carla Márcia Gonçalves Fonseca - com efeitos a 11 de Junho de 2001.
+[nome] - com efeitos a 11 de Junho de 2001.
 
-Carla Patrícia Fernandes Anjos - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Célia Maria Nicola de Sousa - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Gisela Andreia Pereira Gonçalves - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Glória Cristina Almeida Gonçalves - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Hélder Filipe Vieira Martins - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Joana Maria Cândido Guimarães - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Joana Martins Teixeira - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Lara Patrícia Dias Rebelo - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Liliana Raquel Monteiro Pinto - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Mafalda Sofia Santos Pereira - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Margarida Maria Cardoso Coelho Silva - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Maria Arminda Rodrigues Alves Pereira - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Maria Joana Faria Costa - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Maria José Sá Antunes Ribeiro - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Mónica Escudeiro Rodrigues - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Nuno Miguel Domingos João - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Nuno Ricardo Guerra Vieira - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Olga Costa Batista - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Patrícia Conceição Caetano Alves - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Patrícia Manuel Ferreira Silva - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Paula Maria Ribeiro Moreira - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Paulo Jorge Costa Freitas - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Sílvia Daniela Pereira Melo - com efeitos a 11 de Junho de 2001.
+[nome] - com efeitos a 11 de Junho de 2001.
 
-Solange Alexandra Dias Ala - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Sónia Alexandra Martins Rodrigues - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Susana Marisa Neves Martins - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Tânia Clara Costa Oliveira - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Tânia Maria Garrido dos Santos - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Vanda Marisa Cerdeira Marques - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
-Vera Cristina Oliveira Fernandes - com efeitos a 1 de Junho de 2001.
+[nome] - com efeitos a 1 de Junho de 2001.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

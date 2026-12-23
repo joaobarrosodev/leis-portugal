@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital Distrital da Figueira da Foz, EPE, de 08/01/2009:
 
-Joaquim José Branco da Rocha, Assistente Graduado de Ginecologia/Obstetrícia do quadro residual de pessoal deste Hospital, nomeado em comissão de serviço por três anos, Director do Serviço de Especialidades Cirúrgicas, com efeitos a 1 de Fevereiro de 2009, cessando nesta as funções que vinha desempenhando de Director do Serviço de Ginecologia/Obstetrícia.
+[nome], Assistente Graduado de Ginecologia/Obstetrícia do quadro residual de pessoal deste Hospital, nomeado em comissão de serviço por três anos, Director do Serviço de Especialidades Cirúrgicas, com efeitos a 1 de Fevereiro de 2009, cessando nesta as funções que vinha desempenhando de Director do Serviço de Ginecologia/Obstetrícia.
 
 (Isento de fiscalização do Tribunal de Contas)
 

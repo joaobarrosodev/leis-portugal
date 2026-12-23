@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1152437019:por
 title: Deliberação n.º 846/2026
 short_title: null
-summary: Renova as comissões de serviço dos dirigentes intermédios de 1.º grau Ana Mafalda Sardinha de Freitas Caetano Antunes
-  e Álvaro Eduardo da Costa Amaral.
+summary: Renova as comissões de serviço dos dirigentes intermédios de 1.º grau [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +94,9 @@ validation:
 
 Torna-se público que, por deliberação do Conselho Diretivo da Casa Pia de Lisboa, I. P., de 2 de julho de 2026, ao abrigo do disposto no n.º 2 do artigo 23.º do Estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na sua atual redação, foram renovadas as comissões de serviço dos dirigentes intermédios de 1.º grau:
 
-a) Álvaro Eduardo da Costa Amaral, no cargo de Diretor do Departamento de Serviços Partilhados, com efeitos a 11 de julho de 2026, nos termos do n.º 1 do artigo 2.º e do artigo 9.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio;
+a) [nome], no cargo de Diretor do Departamento de Serviços Partilhados, com efeitos a 11 de julho de 2026, nos termos do n.º 1 do artigo 2.º e do artigo 9.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio;
 
-b) Ana Mafalda Sardinha de Freitas Caetano Antunes, no cargo de Diretora Executiva do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição, com efeitos a 11 de julho de 2026, nos termos do n.º 1 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio.
+b) [nome], no cargo de Diretora Executiva do Centro de Educação e Desenvolvimento Nossa Senhora da Conceição, com efeitos a 11 de julho de 2026, nos termos do n.º 1 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio.
 
 Nos termos do n.º 3 do artigo 31.º do Estatuto do pessoal dirigente, os referidos dirigentes ficam autorizados a optar pela remuneração correspondente à categoria de origem.
 

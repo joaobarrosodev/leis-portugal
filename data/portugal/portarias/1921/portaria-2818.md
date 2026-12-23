@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2818-1921-512260
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2818-1921-512260
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/13500/09250926.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:04:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 118d93f6f426c99f38de4c7c3168fa8edff3d8b2e3eada6b07306d1845ea1956
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:04:17Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2818
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/13500/09250926.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/13500/09250926.pdf)
+
+Atendendo a que o regulamento disciplinar da armada determina que sejam averbados sômente os louvores publicados e determinando a portaria de 25 de Outnbro de 1869, como indispensável, que os serviços dos oficiais sejam exarados nas Ordens da Armada, para serem averbados nos livros mestres, portaria essa ampliada é confirmada pela de 9 de Junho de 1870;
+
+Considerando o despacho ministerial de 25 de Agosto de 1904, relativo aos louvores dados em portarias publicadas nos Boletins Oficiais necessitarem de confirmação do Ministro da Marinha, o que lhes eleva o valor;
+
+Considerando ainda que em virtude destas determinações não podem ser averbados os louvores dados pelos comandantes dos navios ou fórças militares que não sejam directores gerais, por não serem publicados nas Ordens da Armada, ou, sendo averbados por torem sido confirmados superiormente, lhes é elevado o seu valor à categoria de louvor dado pelo Ministro ou director geral:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que os louvores dudos ou confirmados pelos Ministros o Altos Comissários ao pessoal, tanto militar como civil, dependente do Ministério da Marinha, incluindo o que eventualmente so encontre prestando serviços noutro Ministério, e sejam publicados na Ordeni do Exército, Boletim Militar dus Colônias ou no Diário do Govêrno, sejam transcritos na Ordem da Armada e que os louvores dados por qualquer autoridade estranha ao Ministério da Marinha de categoria inferior Aquelas, mesmo quando publicados em qualquer publicação oficial, só sejam transcritos para a Ordem da Armada quando sejam confirmados ou seja autorizada a sua publicação pelo Ministro da Marinha ou director geral da Direcção Geral do Ministério da Marinha onde o louvado tenha os seus assentamentos, conforme a categoria da autoridade que louvou seja superior ou igual à do director geral ou inferior.
+
+São igualmente transcritos para a Ordem da Armada os louvores dados pelo Ministro da Marinha por simples despacho, os dos directores gerais do Ministério da Marinha ao pessoal que serve debaixo das suas ordens e os dados por autoridades dependentes dastes últimos ao pessoal que sirva debaixo das suas ordens quando forem confirmados ou autorizada a sua publicação pelos respectivos directores gerais, estabelecendo-se sempre que, no caso da confirmação, o louvor será considerado elevudo no seu valor à categoria dos dados pela autoridade que o confirmou e que, no caso da simples autorização para se publicar, conserva o valor que lhe é atribuido pela categoria da autoridade ou entidade que o deu.
+
+Da publicação dos louvores na Ordem da Armada deve sempre constar qual a antoridade que louvou assim como a que confirmou ou autorizou a sua pablicação.
+
+Paços do Govêrno da República, 5 de Julho de 1921. — O Ministro da Marinha, Ricardo Pais Gomes.

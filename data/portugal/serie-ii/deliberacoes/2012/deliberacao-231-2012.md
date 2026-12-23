@@ -5,8 +5,8 @@ title: Deliberação n.º 231/2012
 short_title: null
 summary: Procedimento concursal comum para preenchimento de um posto de trabalho de técnico de 2.ª classe de fisioterapia,
   da carreira de técnico de diagnóstico e terapêutica, autorizada a celebração de contrato de trabalho em funções públicas
-  por tempo indeterminado com Teresa Paula Ferreira Alexandre, na categoria de técnico de 2.ª classe de fisioterapia, da carreira
-  de técnico de diagnóstico e terapêutica, do mapa de pessoal do ACES Dão Lafões II
+  por tempo indeterminado com [nome], na categoria de técnico de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico
+  e terapêutica, do mapa de pessoal do ACES Dão Lafões II
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, IP de 5 de janeiro de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Técnico de 2.ª Classe de Fisioterapia, da carreira de Técnico de Diagnóstico e Terapêutica, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Teresa Paula Ferreira Alexandre, na categoria de Técnico de 2.ª classe de Fisioterapia, da carreira de Técnico de Diagnóstico e Terapêutica, do mapa de pessoal do ACES Dão Lafões II da Administração Regional do Centro, IP, posicionada no 1.º escalão - índice 114 da carreira de Técnico de Diagnóstico e Terapêutica, a que corresponde a remuneração de 1.020,06 (euro), com efeitos a 1 de fevereiro de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Técnico de 2.ª Classe de Fisioterapia, da carreira de Técnico de Diagnóstico e Terapêutica, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de Técnico de 2.ª classe de Fisioterapia, da carreira de Técnico de Diagnóstico e Terapêutica, do mapa de pessoal do ACES Dão Lafões II da Administração Regional do Centro, IP, posicionada no 1.º escalão - índice 114 da carreira de Técnico de Diagnóstico e Terapêutica, a que corresponde a remuneração de 1.020,06 (euro), com efeitos a 1 de fevereiro de 2012.
 
 14 de fevereiro de 2012. - O Presidente do Conselho Diretivo da ARSC, I. P., Dr. José Manuel Azenha Tereso.
 

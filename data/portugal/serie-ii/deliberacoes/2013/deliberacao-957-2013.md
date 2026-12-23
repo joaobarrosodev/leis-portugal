@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Delegação de competências em matéria de autorização de despesas
 
 Torna-se público que o Conselho Diretivo do Turismo de Portugal, I. P. deliberou, em 30 de janeiro de 2013, ao abrigo do disposto no n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478) de 15 de janeiro, que aprovou a Lei-Quadro dos Institutos Públicos, com a redação dada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395) de 17 de janeiro, alterada pelo [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 de junho, o seguinte:
 
-1 - Delegar no Presidente do Conselho Diretivo, Dr. Frederico de Freitas Costa, na Vice-Presidente do Conselho Diretivo, Dra. Maria Teresa Rodrigues Monteiro, nos Vogais Dr. Luís José Raminhos Matoso e Dra. Maria de Lurdes Correia Vale, os poderes para a prática dos seguintes atos, no âmbito da prossecução das atribuições das Direções e Departamentos e demais estruturas que coordenam:
+1 - Delegar no Presidente do Conselho Diretivo, Dr. Frederico de Freitas Costa, na Vice-Presidente do Conselho Diretivo, Dra. Maria Teresa Rodrigues Monteiro, nos Vogais Dr. [nome]. [nome], os poderes para a prática dos seguintes atos, no âmbito da prossecução das atribuições das Direções e Departamentos e demais estruturas que coordenam:
 
 a) A competência para autorizar as despesas com as aquisições de bens e serviços, com exceção de empreitadas, até ao limite de Euros 50.000 (cinquenta mil), no caso do Presidente e, até ao limite de Euros 25.000 (vinte e cinco mil), no caso da Vice-Presidente dos Vogais do Conselho Diretivo, incluindo a escolha do procedimento a adotar, bem como a prática de todos os demais atos necessários para a formação dos contratos;
 

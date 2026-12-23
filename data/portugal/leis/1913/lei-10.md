@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/lei/10-1913-586461
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/lei/10-1913-586461
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/15500/24932493.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:52:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3ee15bc8fca0fde50e54dc8925d5bd6a8b30c6473188812d38a5edc182b295e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:52:05Z'
+  checked_at: '2026-12-23T14:46:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Lei n.º 10
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/15500/24932493.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/15500/24932493.pdf)
+
+Em nome da Nação, o Congresso da República decreta, e eu promulgo a lei seguinte:
+
+Artigo 1.º Ii autorizado o Govêrno a reorganizar o. quadro e vencimentos do pessoal dos serviços centrais da Administração dos Caminhos de Ferro do Estado, em harmonia com as bases anexas à presente lei e que dela ficam fazendo parte integrante.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro do Fomento a faça imprimir, publicar e correr. Dada nos Paços do Govêrno da República, e publicada em 5 de Julho de 1913.== Manuel de Arriaga== António Maria da Silva.
+
+Bases a que se refere a presente lei
+
+* Base 1.º
+
+A despesa de 12.244$ fixada no Orçamento do ano económico de 1913-1914 para os serviços centrais da Administração dos Caminhos de Ferro do Estado será reduzida a 11.000$ em virtude da reorganização autorizada pela presente lei.
+
+§ único. Serão suprimidos todos os abonos a título de serviços extraordinários e gratificações.
+
+Base 2.º
+
+A Administração dos Caminhos de Ferro do Estado conservará nos seus serviços os actuais empregados do quadro do Ministério do Fomento que assim o desejem e que à mesma administração convenham, sendo assegurada aos que não fiquem ao seu serviço a situação em que se encontram no quadro do pessoal da Secretaria de Estado do Ministério do Fomento.
+
+§ único. O pessoal dos serviços centrais do Conselho de Administração dos Caminhos de Ferro do Estado formará um quadro privativo pertencente ao Ministério do Fomento, mas independente do restante pessoal da Secretaria do mesmo Ministério, devendo entrar neste quadro os actuais empregados auxiliares em serviço no Conselho.
+
+Paços do Govêrno da República, em 5 de Julho de 1913.== O Ministro do Fomento, António Maria da Silva.

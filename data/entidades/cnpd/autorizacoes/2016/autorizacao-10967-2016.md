@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:97057
 title: Autorização da CNPD n.º 10967/2016
 short_title: null
-summary: Luis Miguel Roque dos Reis — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Luis Miguel Roque dos Reis'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 16337/ 2016 1
 Autorização n.º 10967/ 2016
-Luis Miguel Roque dos Reis notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Ensaio
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Ensaio
 Clínico, denominado O efeito do fenómeno de oclusão do canal auditivo externo nos limiares auditivos e a sua aplicabilidade clinica na validação dum novo teste de acumetria instrumental. / Effect of ear canal occlusion phenomenon on pure-tone thresholds and its clinical applicability in validation of a new test of acumetry. .
 O participante é identificado por um código especificamente criado para este estudo, constituído de modo a não permitir a imediata identificação do titular dos dados;
 designadamente, não são utilizados códigos que coincidam com os números de identificação, iniciais do nome, data de nascimento, número de telefone, ou resultem de uma composição simples desse tipo de dados. A chave da codificação só é conhecida do(s) investigador(es).
@@ -92,7 +92,7 @@ O fundamento de legitimidade é o consentimento do titular.
 Proc. n.º 16337/ 2016 2
 A informação tratada é recolhida de forma lícita, para finalidade determinada, explícita e legitima e não é excessiva – cf. alíneas a), b) e c) do n.º 1 do artigo 5.º da LPD.
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – Luis Miguel Roque dos Reis
+Responsável – [nome]
 Finalidade – Ensaio Clínico, denominado O efeito do fenómeno de oclusão do canal auditivo externo nos limiares auditivos e a sua aplicabilidade clinica na validação dum novo teste de acumetria instrumental. / Effect of ear canal occlusion phenomenon on pure-tone thresholds and its clinical applicability in validation of a new test of acumetry.
 Categoria de dados pessoais tratados – Código do participante; dados da história clínica; dados dados de exame físico
 Exercício do direito de acesso – Através dos investigadores, presencialmente

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Por despachos da Vice-Presidente do Conselho Diretivo da Administração Regiona
 | Nome do Profissional | Categoria | Serviço de Origem | Serviço de Destino | Data<br>do Despacho | Data de Produção<br>de Efeitos |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |
-| Ana Aurora Gomes Rocha | Técnica Superior | Junta de Freguesia de Campo de Ourique. | Centro de Respostas Integradas de Bragança. | 2022-10-13 | 2022-09-01 |
-| Ana Sofia Trindade Freitas | Técnica Superior | Casa Pia de Lisboa, I. P. | Divisão para a Intervenção nos Comportamentos Aditivos e nas Dependências. | 2022-05-23 | 2022-05-23 |
-| António Manuel Reis Lopes | Assistente da carreira técnica Superior de Saúde. | ACES Grande Porto V - Porto Ocidental. | Centro de Respostas Integradas do Porto Oriental. | 2022-10-14 | 2022-10-14 |
-| Carla Maria Pereira Magalhães Lopes. | Técnica Superior do Serviço Social. | Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências. | Centro de Respostas Integradas do Porto Oriental. | 2022-11-08 | 2022-11-08 |
-| Fátima Maria Silva Morais | Assistente Técnica | Câmara Municipal de Vila Real. | Centro de Respostas Integradas de Vila Real. | 2022-12-14 | 2022-12-14 |
-| Rui Pedro Tinoco Carreira | Assistente Principal da Carreira de Técnico Superior de Saúde. | ACES Grande Porto V -Porto Ocidental. | Divisão para a Intervenção nos comportamentos Aditivos e nas Dependências. | 2022-02-01 | 2022-02-01 |
-| Sandrina Fernandes Gouveia Duarte. | Assistente Técnica | Departamento de Gestão e Administração Geral. | Divisão para a Intervenção nos Comportamentos Aditivos e nas Dependências. | 2022-07-10 | 2022-07-10 |
+| [nome] | Técnica Superior | Junta de Freguesia de Campo de Ourique. | Centro de Respostas Integradas de Bragança. | 2022-10-13 | 2022-09-01 |
+| [nome] | Técnica Superior | Casa Pia de Lisboa, I. P. | Divisão para a Intervenção nos Comportamentos Aditivos e nas Dependências. | 2022-05-23 | 2022-05-23 |
+| [nome] | Assistente da carreira técnica Superior de Saúde. | ACES Grande Porto V - Porto Ocidental. | Centro de Respostas Integradas do Porto Oriental. | 2022-10-14 | 2022-10-14 |
+| [nome]. | Técnica Superior do Serviço Social. | Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências. | Centro de Respostas Integradas do Porto Oriental. | 2022-11-08 | 2022-11-08 |
+| [nome] | Assistente Técnica | Câmara Municipal de Vila Real. | Centro de Respostas Integradas de Vila Real. | 2022-12-14 | 2022-12-14 |
+| [nome] | Assistente Principal da Carreira de Técnico Superior de Saúde. | ACES Grande Porto V -Porto Ocidental. | Divisão para a Intervenção nos comportamentos Aditivos e nas Dependências. | 2022-02-01 | 2022-02-01 |
+| [nome]. | Assistente Técnica | Departamento de Gestão e Administração Geral. | Divisão para a Intervenção nos Comportamentos Aditivos e nas Dependências. | 2022-07-10 | 2022-07-10 |
 
 2024-01-16. - A Vice-Presidente do Conselho Diretivo, Maria Clara Vieira de Castro Cabanas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1011/2005. - Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, prevê no seu artigo 2.º, n.º 4, conjugado com os artigos 20.º e 21.º, que o recrutamento dos titulares dos cargos de direcção intermédia é efectuado de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo adequadas ao exercício das respectivas funções;
 
-Considerando que o Dr. João Francisco Simões Pereira Baptista corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que o mesmo detém as características especificamente adequadas ao exercício do cargo de director-adjunto da Unidade de Incentivos Financeiros:
+Considerando que o Dr. [nome] corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que o mesmo detém as características especificamente adequadas ao exercício do cargo de director-adjunto da Unidade de Incentivos Financeiros:
 
 Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.º e 21.º, n.º 3, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro:
 
-1 - É nomeado director-adjunto da Unidade de Incentivos Financeiros o Dr. João Francisco Simões Pereira Baptista.
+1 - É nomeado director-adjunto da Unidade de Incentivos Financeiros o Dr. [nome].
 
 2 - O presente despacho produz efeitos à data do despacho de nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
@@ -100,42 +102,4 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.�
 
 ## ANEXO — Curriculum vitae
 
-Dados pessoais
-
-Nome completo - João Francisco Simões Pereira Baptista.
-
-Data de nascimento - 25 de Agosto de 1973.
-
-Nacionalidade - portuguesa.
-
-Estado civil - casado.
-
-Habilitações literárias
-
-Licenciatura em Economia pela Faculdade de Economia da Universidade de Coimbra (Outubro de 1996).
-
-Diplôme supérieur d'Etudes Françaises Modernes (option civilisation), pela Alliance Française (Coimbra).
-
-Experiência profissional
-
-Desde Fevereiro de 2004 - coordenador na Unidade de Incentivos Financeiros, unidade partilhada no seio da plataforma IAPMEI-ICEP Portugal, responsável pela gestão de diversos instrumentos de apoio no âmbito do PRIME, designadamente nas áreas de energia, da qualidade e das parcerias empresariais, bem como pela área de apoio operacional à direcção.
-
-De Junho de 2000 a Janeiro de 2004 - coordenador de sector no Gabinete de Políticas e POE do ICEP Portugal, tendo sido sucessivamente responsável pelas áreas de auditoria e verificação de projectos, análise de projectos de internacionalização (sector dos bens de equipamento) no âmbito do PRIME - Programa de Incentivos à Modernização da Economia, controlo de gestão e apoio operacional à direcção.
-
-De Fevereiro de 1997 a Maio de 2000 - técnico superior do ICEP Portugal, com funções de análise de projectos nas áreas do marketing internacional, incentivos à indústria, capital de risco e reestruturação e internacionalização empresarial.
-
-De Novembro de 1996 a Fevereiro de 1997 - estagiário no ICEP Portugal, na área do acompanhamento de projectos comunitários.
-
-Outras informações e experiências profissionais
-
-Membro efectivo da Ordem dos Economistas.
-
-Presidente da mesa da assembleia geral das participadas do IAPMEI:
-
-CEDINTEC - Centro para o Desenvolvimento e Inovação Tecnológicos;
-
-Geral Lazarim - Compra, Venda e Exploração de Imóveis, S. A.;
-
-INTELI - Inteligência em Inovação;
-
-LABORIMÓVEIS - Compra, Venda e Exploração de Imóveis, S. A.
+[…]

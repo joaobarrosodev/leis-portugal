@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1166,7 +1168,7 @@ O produto das coimas aplicadas reverte integralmente para o Município de Mesão
 
 Rua D. Afonso Henriques, 1, 4700-030 Braga
 
-Tel.: 253619107/E-mail: geral@cniacc.pt /Web: www.cniacc.pt/pt/
+Tel.: [número]/E-mail: geral@cniacc.pt /Web: www.cniacc.pt/pt/
 
 3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios.
 

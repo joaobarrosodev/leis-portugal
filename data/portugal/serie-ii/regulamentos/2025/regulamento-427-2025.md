@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,15 +125,15 @@ Sistema integrado de gestão e avaliação de desempenho dos Serviços Intermuni
 
 Para efeitos do presente Regulamento, são abrangidos pelo:
 
-a) SIADAP 1, todas as unidades orgânicas que integrem os SIMAS de Oeiras e Amadora;
+a) SIADAP 1, todas as unidades orgânicas que integrem os [nome] e Amadora;
 
-b) SIADAP 2, o dirigente superior (Diretor Delegado), os dirigentes intermédios de 1.º, 2.º e 3.º grau (Diretores de Departamento, Chefes de Divisão e Chefes de Unidade ou equiparados) dos SIMAS Oeiras e Amadora;
+b) SIADAP 2, o dirigente superior (Diretor Delegado), os dirigentes intermédios de 1.º, 2.º e 3.º grau (Diretores de Departamento, Chefes de Divisão e Chefes de Unidade ou equiparados) dos [nome] e Amadora;
 
-c) SIADAP 3 todos os trabalhadores dos SIMAS Oeiras e Amadora, com relação jurídica de emprego público (Contratados por Tempo Indeterminado e a Termo Resolutivo).
+c) SIADAP 3 todos os trabalhadores dos [nome] e Amadora, com relação jurídica de emprego público (Contratados por Tempo Indeterminado e a Termo Resolutivo).
 
 ###### Artigo 3.º
 
-1) O SIADAP integra-se no ciclo anual de gestão dos SIMAS Oeiras e Amadora, que integra as seguintes fases:
+1) O SIADAP integra-se no ciclo anual de gestão dos [nome] e Amadora, que integra as seguintes fases:
 
 a) Aprovação do orçamento e do mapa de pessoal, nos termos da legislação aplicável;
 
@@ -167,13 +169,13 @@ h) Periodicidade da avaliação: a avaliação de desempenho deverá ser efetuad
 
 ###### Artigo 5.º — Periodicidade
 
-A avaliação de desempenho das unidades orgânicas (SIADAP 1) é efetuada anualmente, em articulação com o ciclo de gestão dos SIMAS Oeiras e Amadora.
+A avaliação de desempenho das unidades orgânicas (SIADAP 1) é efetuada anualmente, em articulação com o ciclo de gestão dos [nome] e Amadora.
 
 ###### Artigo 6.º — Operacionalização da avaliação e acompanhamento do desempenho
 
 1) A avaliação de desempenho de cada unidade orgânica assenta num conjunto de objetivos e indicadores de desempenho determinados tendo em conta, designadamente, as atribuições do serviço e meios disponíveis.
 
-2) Os objetivos e competências de cada unidade orgânica relacionam-se com o ciclo de gestão dos SIMAS Oeiras e Amadora e são definidos e mantidos atualizados sob responsabilidade do Departamento Administrativo e Financeiro, competindo ainda a esta unidade orgânica:
+2) Os objetivos e competências de cada unidade orgânica relacionam-se com o ciclo de gestão dos [nome] e Amadora e são definidos e mantidos atualizados sob responsabilidade do Departamento Administrativo e Financeiro, competindo ainda a esta unidade orgânica:
 
 a) Apoiar na identificação dos objetivos, dos indicadores de desempenho e os mecanismos de Operacionalização dos parâmetros de avaliação referidos no artigo 7.º;
 
@@ -259,7 +261,7 @@ c) Desempenho insuficiente, não atingiu os objetivos mais relevantes.
 
 4) Pode ainda ser atribuída às unidades orgânicas avaliadas com Desempenho Bom uma distinção de mérito reconhecendo Desempenho Excelente, a qual significa superação global dos objetivos.
 
-5) Compete ao Conselho de Administração dos SIMAS Oeiras e Amadora atribuir a menção de Desempenho Excelente proposta pelo membro de que dependa a unidade orgânica em causa, proposta essa que deve fundamentar, nomeadamente, na evolução positiva e significativa dos resultados por comparação ao ano anterior, na excelência dos resultados alcançados pela unidade em comparação com as anteriores ou na manutenção do nível de excelência já antes atingido.
+5) Compete ao Conselho de Administração dos [nome] e Amadora atribuir a menção de Desempenho Excelente proposta pelo membro de que dependa a unidade orgânica em causa, proposta essa que deve fundamentar, nomeadamente, na evolução positiva e significativa dos resultados por comparação ao ano anterior, na excelência dos resultados alcançados pela unidade em comparação com as anteriores ou na manutenção do nível de excelência já antes atingido.
 
 ###### Artigo 11.º — Efeitos da avaliação
 
@@ -543,7 +545,7 @@ c) As ponderações previstas nas alíneas a) e c) mantêm-se.
 
 4) Não há lugar à confidencialidade, quando as avaliações fundamentam, alterações de posicionamento remuneratório ou a atribuição de prémio de desempenho, bem como as menções qualitativas anteriores que tenham sido atribuídas e que contribuam para tal fundamentação.
 
-5) No caso previsto no número anterior, tais menções são obrigatoriamente objeto de publicitação no Diário da República e inserção na página eletrónica dos SIMAS Oeiras e Amadora.
+5) No caso previsto no número anterior, tais menções são obrigatoriamente objeto de publicitação no Diário da República e inserção na página eletrónica dos [nome] e Amadora.
 
 6) É, ainda, objeto de publicitação obrigatória na Intranet do serviço ou, caso não exista, nos meios internos considerados mais adequados de livre acesso:
 
@@ -561,7 +563,7 @@ e) O resultado global da aplicação do SIADAP, contendo o número das diferente
 
 ###### Artigo 30.º — Parâmetros da avaliação
 
-1) A avaliação do desempenho dos trabalhadores dos SIMAS de Oeiras e Amadora incide sobre os seguintes parâmetros:
+1) A avaliação do desempenho dos trabalhadores dos [nome] e Amadora incide sobre os seguintes parâmetros:
 
 a) “Resultados” obtidos na prossecução de objetivos individuais em articulação com os objetivos da respetiva unidade orgânica;
 
@@ -669,7 +671,7 @@ a) 30 % para as avaliações finais qualitativas de desempenho Muito Bom, e de e
 
 b) 30 % para as avaliações finais de desempenho Bom.
 
-2) As percentagens a aplicar serão definidas por carreira, tendo em conta o número total de trabalhadores dos SIMAS Oeiras e Amadora que se encontram numa das situações previstas no artigo 26.º do presente Regulamento, com exceção dos trabalhadores que possam e queiram fazer relevar para o ano em causa a sua última avaliação atribuída ao abrigo do SIADAP, nos termos do previsto nos n.os 3 e 6 daquele artigo.
+2) As percentagens a aplicar serão definidas por carreira, tendo em conta o número total de trabalhadores dos [nome] e Amadora que se encontram numa das situações previstas no artigo 26.º do presente Regulamento, com exceção dos trabalhadores que possam e queiram fazer relevar para o ano em causa a sua última avaliação atribuída ao abrigo do SIADAP, nos termos do previsto nos n.os 3 e 6 daquele artigo.
 
 3) Salvo motivo ponderoso e devidamente justificado, as percentagens devem ser distribuídas proporcionalmente por todas as carreiras, devendo o respeito pelas quotas ser, desde logo, assegurado pelos dirigentes de cada unidade orgânica, e ser do conhecimento de todos os avaliados.
 
@@ -709,13 +711,13 @@ b) A avaliação obtida na competência selecionada para formação no ciclo ava
 
 a) Implementação de medidas inovadoras no âmbito da modernização administrativa, simplificação e automatização de processos de trabalho e procedimentos, racionalização de custos, contribuindo para a prestação de um serviço eficiente e eficaz, respeitando elevados padrões de qualidade e orientado para o cidadão;
 
-b) Participação relevante do avaliado no reconhecimento público da atividade dos SIMAS Oeiras e Amadora (prémios nacionais ou internacionais atribuídos a projetos, iniciativas, ou áreas de atuação dos SIMAS Oeiras e Amadora).
+b) Participação relevante do avaliado no reconhecimento público da atividade dos [nome] e Amadora (prémios nacionais ou internacionais atribuídos a projetos, iniciativas, ou áreas de atuação dos [nome] e Amadora).
 
 c) Inexistência de competências como não demonstradas.
 
 3) Todas as propostas de reconhecimento de desempenho Excelente que não se encontrem fundamentadas nos critérios previstos no n.º 2, serão rejeitadas liminarmente pelo Conselho Coordenador da Avaliação.
 
-4) O reconhecimento de mérito referido no n.º 1 tem de ser publicitado na página eletrónica dos SIMAS Oeiras e Amadora.
+4) O reconhecimento de mérito referido no n.º 1 tem de ser publicitado na página eletrónica dos [nome] e Amadora.
 
 #### SECÇÃO III — EFEITOS DA AVALIAÇÃO
 
@@ -747,13 +749,13 @@ b) Fundamentar decisões de melhor aproveitamento das capacidades do trabalhador
 
 ###### Artigo 41.º — Princípio da colaboração
 
-Todos os intervenientes no processo deverão relacionar-se permanentemente de modo colaborante, devendo exercer as suas competências com responsabilidade e numa perspetiva integrada e solidária, de forma a garantir a legalidade, a justiça e a equidade do processo de avaliação nos SIMAS Oeiras e Amadora.
+Todos os intervenientes no processo deverão relacionar-se permanentemente de modo colaborante, devendo exercer as suas competências com responsabilidade e numa perspetiva integrada e solidária, de forma a garantir a legalidade, a justiça e a equidade do processo de avaliação nos [nome] e Amadora.
 
 ###### Artigo 42.º — Intervenientes no processo
 
 Intervêm no processo de avaliação:
 
-a) O Presidente dos SIMAS Oeiras e Amadora, na qualidade de dirigente máximo do serviço;
+a) O Presidente dos [nome] e Amadora, na qualidade de dirigente máximo do serviço;
 
 b) O Conselho Coordenador da Avaliação;
 
@@ -765,7 +767,7 @@ e) Os Avaliados.
 
 ###### Artigo 43.º — Presidente do Conselho de Administração
 
-1) Compete ao Presidente do Conselho de Administração dos SIMAS Oeiras e Amadora:
+1) Compete ao Presidente do Conselho de Administração dos [nome] e Amadora:
 
 a) Garantir a adequação do sistema de avaliação do desempenho às realidades específicas do serviço;
 
@@ -843,7 +845,7 @@ d) Encaminhamento do expediente e arquivo das reuniões do Conselho Coordenador 
 
 1) É constituída uma Comissão Paritária com competência consultiva para:
 
-a) Apreciação do processo do trabalhador avaliado, a pedido deste, dirigido ao Presidente dos SIMAS Oeiras e Amadora, no prazo de 10 dias úteis após tomar conhecimento da proposta de avaliação que será sujeita a homologação;
+a) Apreciação do processo do trabalhador avaliado, a pedido deste, dirigido ao Presidente dos [nome] e Amadora, no prazo de 10 dias úteis após tomar conhecimento da proposta de avaliação que será sujeita a homologação;
 
 b) Elaboração de relatório fundamentado com proposta de avaliação, a emitir no prazo de 10 dias úteis contado a partir da data em que foi solicitado.
 
@@ -853,9 +855,9 @@ b) Elaboração de relatório fundamentado com proposta de avaliação, a emitir
 
 4) Os vogais representantes da Administração são designados em número de quatro, pelo período de quatro anos, sendo dois efetivos, um dos quais orienta os trabalhos da comissão, e dois suplentes.
 
-5) Os vogais representantes dos trabalhadores são eleitos, pelo período de quatro anos, em número de seis, sendo dois efetivos e quatro suplentes, através de escrutínio secreto pelos trabalhadores que constituem o universo de trabalhadores dos SIMAS Oeiras e Amadora, excluindo dirigentes.
+5) Os vogais representantes dos trabalhadores são eleitos, pelo período de quatro anos, em número de seis, sendo dois efetivos e quatro suplentes, através de escrutínio secreto pelos trabalhadores que constituem o universo de trabalhadores dos [nome] e Amadora, excluindo dirigentes.
 
-6) O processo de eleição dos vogais representantes dos trabalhadores deve decorrer em dezembro e é organizado nos termos de despacho do Presidente dos Simas Oeiras e Amadora, que é publicitado na página eletrónica do serviço, do qual devem constar, entre outros, os seguintes pontos:
+6) O processo de eleição dos vogais representantes dos trabalhadores deve decorrer em dezembro e é organizado nos termos de despacho do Presidente dos [nome] e Amadora, que é publicitado na página eletrónica do serviço, do qual devem constar, entre outros, os seguintes pontos:
 
 a) Data-limite para indicação, pelos trabalhadores, dos membros da mesa ou mesas de voto, referindo expressamente que, na ausência dessa indicação, os mesmos são designados pelo dirigente competente até 48 horas antes da realização do ato eleitoral;
 
@@ -865,7 +867,7 @@ c) Data do ato eleitoral;
 
 d) Período e local do funcionamento das mesas de voto;
 
-e) Data-limite da comunicação dos resultados ao Presidente dos SIMAS Oeiras e Amadora;
+e) Data-limite da comunicação dos resultados ao Presidente dos [nome] e Amadora;
 
 f) Dispensa dos membros das mesas do exercício dos seus deveres funcionais no dia em que tem lugar a eleição, sendo igualmente concedidas facilidades aos restantes trabalhadores pelo período estritamente indispensável para o exercício do direito de voto.
 
@@ -941,7 +943,7 @@ h) Monitorização e revisão dos objetivos contratualizados para o ano em curso
 
 ###### Artigo 50.º — Planeamento
 
-1) O planeamento do processo de avaliação, definição de objetivos e fixação de resultados a atingir decorre no último trimestre do ano anterior ao início do ciclo avaliativo e é da iniciativa e responsabilidade do Dirigente Máximo do Serviço.
+1) O planeamento do processo de avaliação, definição de objetivos e fixação de resultados a atingir decorre no último trimestre do ano anterior ao início do ciclo avaliativo e é da iniciativa e responsabilidade do Dirigente [nome].
 
 2) Esta fase deve envolver os dirigentes e trabalhadores respetivos, de forma a assegurar a uniformização de prioridades e alinhamento interno da atividade do serviço com os resultados a obter, a identificação e satisfação do interesse público e das necessidades dos utilizadores.
 
@@ -961,7 +963,7 @@ b) Analisar conjuntamente o perfil de evolução do trabalhador; identificar as 
 
 5) A não realização de autoavaliação pelo trabalhador após o prazo previsto no n.º 1 e após o convite e prazo referidos no número anterior, pode ser motivo de instauração de processo disciplinar.
 
-6) A reunião de avaliação deve ser marcada pelo avaliador, mas caso este não o faça, o avaliado pode requerer ao Presidente dos Simas de Oeiras e Amadora a sua marcação.
+6) A reunião de avaliação deve ser marcada pelo avaliador, mas caso este não o faça, o avaliado pode requerer ao Presidente dos [nome] e Amadora a sua marcação.
 
 7) A reunião de avaliação terá por base, entre outros, a seguinte ordem de trabalhos:
 
@@ -989,9 +991,9 @@ e) Contratualização dos parâmetros de avaliação para o ano seguinte.
 
 ###### Artigo 53.º — Homologação das avaliações
 
-1) A homologação das avaliações é competência do Presidente do Conselho de Administração dos SIMAS Oeiras e Amadora, devendo ser efetuada, em regra, até 30 de abril.
+1) A homologação das avaliações é competência do Presidente do Conselho de Administração dos [nome] e Amadora, devendo ser efetuada, em regra, até 30 de abril.
 
-2) O Presidente do Conselho de Administração dos SIMAS Oeiras e Amadora pode atribuir nova menção qualitativa e quantitativa, com a respetiva fundamentação, quando decida não homologar as avaliações atribuídas pelos avaliadores ou pelo Conselho Coordenador da Avaliação, no caso previsto no n.º 2 do artigo 43.º
+2) O Presidente do Conselho de Administração dos [nome] e Amadora pode atribuir nova menção qualitativa e quantitativa, com a respetiva fundamentação, quando decida não homologar as avaliações atribuídas pelos avaliadores ou pelo Conselho Coordenador da Avaliação, no caso previsto no n.º 2 do artigo 43.º
 
 3) Deve ser dado conhecimento ao avaliado da homologação da avaliação no prazo de cinco dias úteis.
 
@@ -1025,13 +1027,13 @@ c) A recolha participada de reflexões sobre o modo efetivo do desenvolvimento d
 
 ###### Artigo 57.º — Gestão e acompanhamento do SIADAP 1, SIADAP 2 e SIADAP 3
 
-1) Compete aos SIMAS Oeiras e Amadora a prestação da informação solicitada pela Direção-Geral das Autarquias Locais (DGAL) no âmbito da gestão e acompanhamento do SIADAP 3.
+1) Compete aos [nome] e Amadora a prestação da informação solicitada pela Direção-Geral das Autarquias Locais (DGAL) no âmbito da gestão e acompanhamento do SIADAP 3.
 
-2) Todos os processos de transmissão da informação no âmbito dos SIMAS Oeiras e Amadora e de importação das bases de dados relevantes são suportados por ferramenta tecnológica específica para o efeito.
+2) Todos os processos de transmissão da informação no âmbito dos [nome] e Amadora e de importação das bases de dados relevantes são suportados por ferramenta tecnológica específica para o efeito.
 
 3) O resultado global da aplicação do SIADAP é divulgado, contendo ainda o número das menções qualitativas atribuídas por carreira.
 
-4) A informação relativa à aplicação do SIADAP é publicada na página eletrónica dos SIMAS Oeiras e Amadora.
+4) A informação relativa à aplicação do SIADAP é publicada na página eletrónica dos [nome] e Amadora.
 
 ### CAPÍTULO VI — DISPOSIÇÕES FINAIS
 
@@ -1041,7 +1043,7 @@ Em tudo o que não estiver previsto no presente Regulamento aplicam-se as dispos
 
 ###### Artigo 59.º — Entrada em vigor
 
-O presente Regulamento entra em vigor no dia imediatamente seguinte ao da sua aprovação pelos SIMAS Oeiras e Amadora e publicitação no sítio institucional do SIMAS de Oeiras e Amadora.
+O presente Regulamento entra em vigor no dia imediatamente seguinte ao da sua aprovação pelos [nome] e Amadora e publicitação no sítio institucional do [nome] e Amadora.
 
 18 de março de 2025. - A Presidente do Conselho de Administração, Joana Baptista.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,25 +93,25 @@ Por ter saído com inexatidão o [Aviso (extrato) n.º 24357/2024/2](https://dia
 
 | Nome | Carreira | Avaliação final | Data de homologação |
 | --- | --- | --- | --- |
-| Hélder Fernando dos Santos Peres Ribeiro | Enfermeiro | 20,00 | 03/10/2024 |
-| Luís Manuel Patrício Ladeira | Enfermeiro | 20,00 | 03/10/2024 |
-| Hélder Aires da Silva Oliveira Baião | Enfermeiro | 20,00 | 03/10/2024 |
-| Joana Isabel Dias Lopes Almeida Fontes | Enfermeiro | 20,00 | 03/10/2024 |
-| Ricardo Luís Varela Santos Brito Marques | Enfermeiro | 20,00 | 03/10/2024 |
-| Ana Maria Macedo Pinto Fernandes | Enfermeiro | 20,00 | 03/10/2024 |
-| Mónica Isabel Lopes Alves | Enfermeiro | 19,68 | 03/10/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro | 19,68 | 03/10/2024 |
 
 deve ler-se:
 
 | Nome | Carreira | Avaliação final | Data de homologação |
 | --- | --- | --- | --- |
-| Hélder Fernando dos Santos Peres Ribeiro | Enfermeiro Especialista | 20,00 | 03/10/2024 |
-| Luís Manuel Patrício Ladeira | Enfermeiro Especialista | 20,00 | 03/10/2024 |
-| Hélder Aires da Silva Oliveira Baião | Enfermeiro Especialista | 20,00 | 03/10/2024 |
-| Joana Isabel Dias Lopes Almeida Fontes | Enfermeiro Especialista | 20,00 | 03/10/2024 |
-| Ricardo Luís Varela Santos Brito Marques | Enfermeiro Especialista | 20,00 | 03/10/2024 |
-| Ana Maria Macedo Pinto Fernandes | Enfermeiro Especialista | 20,00 | 03/10/2024 |
-| Mónica Isabel Lopes Alves | Enfermeiro Especialista | 19,68 | 03/10/2024 |
+| [nome] | Enfermeiro Especialista | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro Especialista | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro Especialista | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro Especialista | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro Especialista | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro Especialista | 20,00 | 03/10/2024 |
+| [nome] | Enfermeiro Especialista | 19,68 | 03/10/2024 |
 
 31 de dezembro de 2024. - A Diretora do Departamento de Gestão de Recursos Humanos, Edi Vieira da Luz Gomes.
 

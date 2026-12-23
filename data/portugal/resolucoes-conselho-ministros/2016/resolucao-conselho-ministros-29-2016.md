@@ -157,7 +157,7 @@ Nota curricular de Jaime Serrão Andrez
 
 Nome: Jaime Serrão Andrez
 
-Data de nascimento: 29 de novembro de 1953
+Data de nascimento: [data]
 
 2 - Habilitações académicas:
 
@@ -221,7 +221,7 @@ Nota curricular de Fernando Lopes Alfaiate
 
 Nome: Fernando Lopes Alfaiate
 
-Data de nascimento: 14 de maio de 1968
+Data de nascimento: [data]
 
 2 - Habilitações académicas:
 
@@ -271,7 +271,7 @@ Nota curricular de Maria Alexandra dos Santos Vilela
 
 Nome: Maria Alexandra dos Santos Vilela
 
-Data de nascimento: 9 de maio de 1967
+Data de nascimento: [data]
 
 2 - Habilitações académicas:
 

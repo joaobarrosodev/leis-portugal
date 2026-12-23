@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14525-1953-639955
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14525-1953-639955
+  content_url: https://files.diariodarepublica.pt/1s/1953/09/19100/11771177.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:50:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 92cc450fec747736ad8c48747de9615b917b9f14b8f7e07b92568d8c9c417e9f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:50:18Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14525
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/09/19100/11771177.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/09/19100/11771177.pdf)
+
+Depois de reconhecimento detalhado levado a efeito nos concelhos de Albergaria-a-Velha e Estarreja, verificou-se que em algumas freguesias destes concelhos predominam as plantações de vinhas contínuas, assemelhando-se assim mais às zonas com que confinam e que beneficiam das disposições contidas no artigo 4.º do Decreto n.º 838525, de 23 de Novembro de 1951.
+
+- Nestes termos:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, que possam ser autorizadas plantações de vinhas ao abrigo do artigo 4.º do Decreto n.º 38 525 nas freguesias de Albergaria-a-Velha, Alquerubim, Angeja, Frossos e S. João de Loure, do concelho de Albergaria-a-Velha, e Canelas e Fermelã, do concelho de Estarreja, alterando-se assim em relação a estas freguesias o que se acha estipulado na Portaria n.º 13900, de 25 de Março de 1952.
+
+Ministério da Econowia, 2 de Setembro de 1953. — Pelo Ministro da Economia, Domingos Rosado Victoriu. Pires, Subsecretário de Estado da Agricultura.
+
+— DOC — t|.º Repartição da Direcção-Geral da Contabilidade Pública
+
+De harmonia com as disposições do artigo 7.º do Decreto-Lei n.º 25 299, de 6 de Maio de 1935, se publica que S. Ex.º o Subsecretário de Estado da Agricultura, por seu despacho de 5 de Agosto corrente, autorizou, nos termos do § 2.º do artigo 17.º do Decreto n.º 16 670, de 27 de Março de 1929, a seguinte transferência:
+
+CAPÍTULO 4.º
+
+Direcção-Geral dos Serviços Pecuários
+
+Estabelecimentos zootécnicos
+
+Outros estabelecimentos zootécnicos
+
+Despesas com o material :
+
+Artigo 101.º «Aquisições de utilização permanente» :
+
+N.º 1) «Semoventes»:
+
+a) «Animais»:
+
+De «Outros animais» +. ..... — 16.000$00 Para «Solipedes» . +... ..... +- 16.000$00 11.º Repartição da Direcção-Geral da Contabilidade Pública, 26 de Agosto de 1953.-- O Chefe da Reparticão, Munuel Moreira da Cunha.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ Quadro de Oficiais ENGAED
 
 Desde 23 de dezembro de 2011, Alferes, os:
 
-ALFG ENGAED 132293-B, Fernando Jorge Pereira Tavares - DI.
+ALFG ENGAED [número], [nome] - DI.
 
-ALFG ENGAED 133833-B, Rodolfo Guilherme Nunes e Silva Arnaldo - DI.
+ALFG ENGAED [número], [nome] - DI.
 
-ALFG ENGAED 133764-F, Miguel António da Silva Almeida - DI.
+ALFG ENGAED [número], [nome] - DI.
 
 Desde 27 de janeiro de 2012, Alferes, o:
 
-ALFG ENGAED 133796-D, Carlos Alberto da Silva Ruivo - DI
+ALFG ENGAED [número], [nome] - DI
 
 Contam a antiguidade e os efeitos administrativos desde 01 de outubro de 2010.
 

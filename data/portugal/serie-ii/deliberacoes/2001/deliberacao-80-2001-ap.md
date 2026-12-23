@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Deliberação n.º 80/2001 - AP. - Por deliberação de 28 de Novembro de 2000 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 
-Constança Maria Veiga Furtado Pinto - nomeada definitivamente, precedendo concurso, na categoria de assistente hospitalar de dermatovenerologia, da carreira médica hospitalar, em regime de trabalho de tempo completo de trinta e cinco horas semanais, com efeitos a partir da data da publicação no Diário da República.
+[nome] - nomeada definitivamente, precedendo concurso, na categoria de assistente hospitalar de dermatovenerologia, da carreira médica hospitalar, em regime de trabalho de tempo completo de trinta e cinco horas semanais, com efeitos a partir da data da publicação no Diário da República.
 
 A nomeação efectuou-se ao abrigo do artigo 15.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e no n.º 35 da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro e no artigo 4.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 

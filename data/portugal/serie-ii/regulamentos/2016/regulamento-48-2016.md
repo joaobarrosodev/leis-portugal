@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:73184041:por
 title: Regulamento n.º 48/2016
 short_title: null
-summary: Regulamento do Prémio Municipal de Arquitetura "Mateus Fernandes"
+summary: Regulamento do Prémio Municipal de Arquitetura "[nome]"
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,41 +102,41 @@ validation:
 
 # Regulamento n.º 48/2016
 
-Regulamento do Prémio Municipal de Arquitetura "Mateus Fernandes"
+Regulamento do Prémio Municipal de Arquitetura "[nome]"
 
-Paulo Jorge Frazão Batista dos Santos, Presidente da Câmara Municipal da Batalha, torna público, para efeitos do disposto no n.º 3 do artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que foi dado cumprimento ao disposto nos n.os 1 e 2 do citado artigo, não tendo sido registadas quaisquer reclamações/sugestões ao projeto do Regulamento do Prémio Municipal de Arquitetura "Mateus Fernandes", publicitado no Boletim Municipal Digital, publicado no site oficial do Município da Batalha, em http://www.cm-batalha.pt/docs/documents/boletim_outubro.pdf e na Internet, no sítio Institucional do Município. O Regulamento ora mencionado foi aprovado definitivamente pelo Executivo na sua reunião ordinária de 16/11/2015, conforme deliberação n.º 2015/0615/G.A.P. e pela Assembleia Municipal realizada em 27/11/2015 (ponto 14).
+Paulo Jorge Frazão Batista dos Santos, Presidente da Câmara Municipal da Batalha, torna público, para efeitos do disposto no n.º 3 do artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que foi dado cumprimento ao disposto nos n.os 1 e 2 do citado artigo, não tendo sido registadas quaisquer reclamações/sugestões ao projeto do Regulamento do Prémio Municipal de Arquitetura "[nome]", publicitado no Boletim Municipal Digital, publicado no site oficial do Município da Batalha, em http://www.cm-batalha.pt/docs/documents/boletim_outubro.pdf e na Internet, no sítio Institucional do Município. O Regulamento ora mencionado foi aprovado definitivamente pelo Executivo na sua reunião ordinária de 16/11/2015, conforme deliberação n.º 2015/0615/G.A.P. e pela Assembleia Municipal realizada em 27/11/2015 (ponto 14).
 
 4 de dezembro de 2015. - O Presidente da Câmara Municipal da Batalha, Paulo Jorge Frazão Batista dos Santos.
 
 Município da Batalha
 
-Regulamento do Prémio Municipal de Arquitetura "Mateus Fernandes"
+Regulamento do Prémio Municipal de Arquitetura "[nome]"
 
 Preâmbulo
 
-O Prémio Municipal de Arquitetura "Mateus Fernandes", instituído pela Câmara Municipal da Batalha, pretende promover publicamente edifícios, espaços exteriores públicos e Boas Práticas de Sustentabilidade, que pela sua conceção construtiva e estética, representem um contributo para a valorização e salvaguarda do vasto património arquitetónico e urbanístico do Concelho da Batalha.
+O Prémio Municipal de Arquitetura "[nome]", instituído pela Câmara Municipal da Batalha, pretende promover publicamente edifícios, espaços exteriores públicos e Boas Práticas de Sustentabilidade, que pela sua conceção construtiva e estética, representem um contributo para a valorização e salvaguarda do vasto património arquitetónico e urbanístico do Concelho da Batalha.
 
-O Prémio Municipal de Arquitetura "Mateus Fernandes" visa ainda destacar um dos mestres arquitetos mais emblemáticos da idade média, cujo legado é possível observar em diversos monumentos do país, com especial relevância no Mosteiro de Santa Maria da Vitória, classificado Património Mundial da Humanidade pela UNESCO. Mateus Fernandes, originário da Covilhã, dirigiu as obras do Mosteiro da Batalha por mais de 25 anos, tendo falecido em 1515. De acordo com diversos especialistas, foi o introdutor do Manuelino, caracterizado pela instrução de temas marítimos, vegetalistas e exóticos, inspirado na gesta dos descobrimentos. Mateus Fernandes conseguiu algo único em todo o historial dos mestres-de-obras do monumento, o de ser sepultado dentro da Igreja Monacal, juntamente com a sua esposa.
+O Prémio Municipal de Arquitetura "[nome]" visa ainda destacar um dos mestres arquitetos mais emblemáticos da idade média, cujo legado é possível observar em diversos monumentos do país, com especial relevância no Mosteiro de Santa Maria da Vitória, classificado Património Mundial da Humanidade pela UNESCO. [nome], originário da Covilhã, dirigiu as obras do Mosteiro da Batalha por mais de 25 anos, tendo falecido em 1515. De acordo com diversos especialistas, foi o introdutor do Manuelino, caracterizado pela instrução de temas marítimos, vegetalistas e exóticos, inspirado na gesta dos descobrimentos. [nome] conseguiu algo único em todo o historial dos mestres-de-obras do monumento, o de ser sepultado dentro da Igreja Monacal, juntamente com a sua esposa.
 
-O Concurso de Arquitetura "Mateus Fernandes" pretende, assim, homenagear a obra de um dos grandes mestres-de-obras do mosteiro, premiando intervenções que combinem os aspetos relacionados com a qualidade arquitetónica e a sua inserção no espaço urbano e na paisagem envolvente, fazendo ainda a assunção da importância e da inovação das questões ambientais e da eficiência energética.
+O Concurso de Arquitetura "[nome]" pretende, assim, homenagear a obra de um dos grandes mestres-de-obras do mosteiro, premiando intervenções que combinem os aspetos relacionados com a qualidade arquitetónica e a sua inserção no espaço urbano e na paisagem envolvente, fazendo ainda a assunção da importância e da inovação das questões ambientais e da eficiência energética.
 
-O projeto de Regulamento do Prémio Municipal de Arquitetura "Mateus Fernandes" foi submetido a consulta pública, para recolha de sugestões pelo período de 30 dias úteis, cujo término ocorreu no passado dia 11 de novembro, o qual foi publicitado no site oficial do Município da Batalha e no Boletim Municipal Digital, em http://www.cm-batalha.pt/docs/boletim_digital/2015/boletim_n12_out2015.pdf, dando-se assim cumprimento ao estatuído no artigo 101.º do Código de Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
+O projeto de Regulamento do Prémio Municipal de Arquitetura "[nome]" foi submetido a consulta pública, para recolha de sugestões pelo período de 30 dias úteis, cujo término ocorreu no passado dia 11 de novembro, o qual foi publicitado no site oficial do Município da Batalha e no Boletim Municipal Digital, em http://www.cm-batalha.pt/docs/boletim_digital/2015/boletim_n12_out2015.pdf, dando-se assim cumprimento ao estatuído no artigo 101.º do Código de Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
-Regulamento do Prémio Municipal de Arquitetura "Mateus Fernandes"
+Regulamento do Prémio Municipal de Arquitetura "[nome]"
 
 ###### Artigo 1.º — Lei Habilitante e Objeto
 
 1 - São normas habilitantes ao presente regulamento os artigos 112.º, n.º 8 e 241.º da Constituição da República Portuguesa, no preceituado nas alíneas k) e ccc) do n.º 1 do artigo 33.º e alínea g) do n.º 1 artigo 25.º, ambos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
-2 - O presente regulamento estabelece as normas relativas à atribuição do Prémio Municipal de Arquitetura "Mateus Fernandes", adiante designado por Prémio.
+2 - O presente regulamento estabelece as normas relativas à atribuição do Prémio Municipal de Arquitetura "[nome]", adiante designado por Prémio.
 
 3 - O Prémio tem a periodicidade bienal.
 
 ###### Artigo 2.º — Objetivo e Âmbito
 
-1 - É instituído o Prémio Municipal de Arquitetura "Mateus Fernandes", com o objetivo de promover e incentivar a qualidade arquitetónica, quer de novas edificações, quer na recuperação ou remodelação de imóveis e ainda de Boas Práticas de Sustentabilidade que contribuam significativamente para a valorização e/ou salvaguarda do património arquitetónico no Concelho da Batalha.
+1 - É instituído o Prémio Municipal de Arquitetura "[nome]", com o objetivo de promover e incentivar a qualidade arquitetónica, quer de novas edificações, quer na recuperação ou remodelação de imóveis e ainda de Boas Práticas de Sustentabilidade que contribuam significativamente para a valorização e/ou salvaguarda do património arquitetónico no Concelho da Batalha.
 
-2 - O Prémio Municipal de Arquitetura "Mateus Fernandes" destina-se a premiar projetos de edificações novas, conjuntos e espaços verdes de utilização coletiva cuja conceção e qualidade arquitetónica sejam relevantes, assim como obras de recuperação e reabilitação cujo projeto mereça destaque pelo respeito do património edificado e/ou boas práticas sustentáveis.
+2 - O Prémio Municipal de Arquitetura "[nome]" destina-se a premiar projetos de edificações novas, conjuntos e espaços verdes de utilização coletiva cuja conceção e qualidade arquitetónica sejam relevantes, assim como obras de recuperação e reabilitação cujo projeto mereça destaque pelo respeito do património edificado e/ou boas práticas sustentáveis.
 
 3 - O prémio encontra-se dividido em três categorias:
 

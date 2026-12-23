@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais PILAV:
 
 Tenente-coronel:
 
-MAJ PILAV Q 043526-A, Luís Manuel Ferreira Trindade, BA1.
+MAJ PILAV Q [número], [nome], BA1.
 
-MAJ PILAV Q 048261-H, Alcides Manuel Mendes Ferreira, AFA.
+MAJ PILAV Q [número], [nome], AFA.
 
-Preenchem respectivamente as vagas em aberto no respectivo quadro especial pela passagem à situação de adidos em comissão normal dos TCOR PILAV 035165-C, António Manuel Barbas Fernandes, e 043523-G, Jorge Manuel da Silva Fonseca de Oliveira, verificadas em 16 de Junho de 2000.
+Preenchem respectivamente as vagas em aberto no respectivo quadro especial pela passagem à situação de adidos em comissão normal dos TCOR PILAV [número], [nome], e [número], [nome], verificadas em 16 de Junho de 2000.
 
 Contam a antiguidade e os efeitos administrativos desde 16 de Junho de 2000.
 

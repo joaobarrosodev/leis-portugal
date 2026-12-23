@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2717007:por
 title: Portaria n.º 442/2007
 short_title: null
-summary: Promoção a tenente-coronel do major NIM 04257987, João Alberto Gonçalves Domingos
+summary: Promoção a tenente-coronel do major NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,12 +89,12 @@ validation:
 
 # Portaria n.º 442/2007
 
-Por portaria de 10 de Janeiro de 2007 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, alínea d), e 241.º do referido Estatuto, o MAJ INF 04257987, João Alberto Gonçalves Domingos.
+Por portaria de 10 de Janeiro de 2007 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, alínea d), e 241.º do referido Estatuto, o MAJ INF [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 31 de Dezembro de 2006, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR INF 07628788, Paulo Jorge Franco Marques Saraiva.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR INF [número], [nome].
 
 24 de Janeiro de 2007. - O Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.

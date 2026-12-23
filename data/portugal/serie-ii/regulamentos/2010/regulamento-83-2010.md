@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -310,7 +312,7 @@ Aprovado em reunião do Conselho Interprofissional do IVDP, IP, de 25 de Janeiro
 
 Proceda-se à publicação deste regulamento no Diário da República, 2.ª série.
 
-O Presidente do Instituto dos Vinhos do Douro e do Porto, IP, Luciano Vilhena Pereira.
+O Presidente do Instituto dos Vinhos do Douro e do Porto, IP, [nome].
 
 Data de fecho: 25 de Janeiro de 2010.
 

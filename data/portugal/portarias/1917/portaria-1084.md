@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1084-1917-498328
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1084-1917-498328
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/14900/07590759.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:57:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 842560b3df778a4c093cfcef8ca1cb644e38b14e2a32252fb6d7485d8e8209ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:57:33Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1084
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/14900/07590759.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/14900/07590759.pdf)
+
+Atendendo à que por parte dalgumas colectividades a que compete a escolha dos delegados que hão-de proceder à cleição dos vogais dos Conselhos Superiores de Trabalho e de Previdência Social foi manifestado o desejo de que fôsse ampliado o prazo para aquela escolha, alegando que, doutro modo, a não poderão efectuar, or só tarde terem tido conhecimento da portaria n.º 1:021, de 20 de Julho último, que fixou as datas para a realização dêsse acto;
+
+Atendendo a que, segundo a mesma portaria, podem as referidas colectividades comunicar até 25 do corrente mês às secretarias daqueles Conselhos os nomes dos respectivos delegados, não havendo, pois, inconveniente em prorrogar, alêm de 31 de Agosto, o prazo para procederem à sua escolha, contanto que efectuem a respectiva comunicação até o referido dia 25 de Setembro; .
+
+E atendendo ainda a que será impossível a muitas das referidas colectividades reinir a respectiva assemblea geral a tempo de procederem à escolha do seu delegado, e a que é preferível que essa escolha seja feita por outra forma a que deixe de fazer-se: |
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho e Previdência Social, que para as primeiras eleições dos vogais dos Conselhos Superiores do Trabalho e de Previdência Social, possa a escolha dos delegados a que se refere o n.º 1.º da portaria n.º 919, de 29 de Março de 1917, ser feita depois da data marcada para êsse fim pela portaria n.º 1:021, de 20 de Julho da 1917, contanto que os nomes dos delegados escolhidos sejam comunicados às secretarias dos respectivos Conselhos até 25 do corrente mês, e ainda que, para as citadas eleições possam as mesmas escolhas ser efectuadas pelas direcções ou conselhos de administração das referidas colectividades.
+
+Paços do Govêrno da República, 3 de Setembro de 1917.— Pelo Ministro do Trabalho e Previdência Social, o Sub-Secretário de Estado, Ernesto Júlio Navarro. DATE EEELLE SELL EISOEDDODS ESSO DOO SO TOLOL

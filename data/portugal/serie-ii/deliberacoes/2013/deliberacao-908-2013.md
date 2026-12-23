@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Considerando o [Decreto-Lei n.º 147/2012](https://diariodarepublica.pt/dr/detal
 
 Considerando ainda a Portaria n.º 386/2012, de 19 de novembro que aprovou o novo modelo de organização interna do INPI, IP bem como o [Despacho n.º 2961/2013](https://diariodarepublica.pt/dr/detalhe/despacho/2961-2013-1047159), de 25 de fevereiro que definiu a sua estrutura nuclear e as suas competências;
 
-Considerado finalmente a necessidade de assegurar o normal funcionamento dos serviços em função da estrutura orgânica aprovada, o Conselho Diretivo deliberou, nos termos do disposto nos artigos 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), com a redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado, nomear, em regime de substituição, e até à conclusão do procedimento concursal para recrutamento e provimento do cargo, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, Chefe do Departamento de Recursos Humanos e Apoio ao Cliente da Direção de Organização e Gestão do Instituto Nacional da Propriedade Industrial, IP, a licenciada Maria José Leandro da Cruz e Silva, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo.
+Considerado finalmente a necessidade de assegurar o normal funcionamento dos serviços em função da estrutura orgânica aprovada, o Conselho Diretivo deliberou, nos termos do disposto nos artigos 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), com a redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado, nomear, em regime de substituição, e até à conclusão do procedimento concursal para recrutamento e provimento do cargo, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, Chefe do Departamento de Recursos Humanos e Apoio ao Cliente da Direção de Organização e Gestão do Instituto Nacional da Propriedade Industrial, IP, a licenciada [nome], que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo.
 
 A presente deliberação produz efeitos a partir de 1 de fevereiro de 2013.
 
@@ -111,32 +113,6 @@ A presente deliberação produz efeitos a partir de 1 de fevereiro de 2013.
 
 Nota curricular
 
-Identificação:
-
-Nome: Maria José Leandro da Cruz e Silva
-
-Data de nascimento: 11 de agosto de 1968
-
-Formação Académica:
-
-Licenciada em Direito pela Universidade Autónoma de Lisboa em 1994.
-
-Conclusão do VI Curso Intensivo em Direito do Trabalho ministrado pela Faculdade de Direito da Universidade Católica de Lisboa.
-
-Frequência de seminário de Alta Direção do INA.
-
-Formadora certificada pelo Instituto do Emprego e Formação Profissional, I. P.
-
-Auditora interna de qualidade.
-
-Percurso Profissional Relevante:
-
-Jurista, a desempenhar funções como Chefe do Departamento de Recursos Humanos e de Apoio ao Cliente desde 2001.
-
-Exerceu ainda funções de Coordenadora do Serviço de Atendimento ao Cliente de 1999 a 2001 no Instituto Nacional da Propriedade Industrial, I. P. (INPI, IP), e funções de jurista, integrada na categoria de técnica superior da Direção de Serviços de Informação no INPI, IP desde 1998.
-
-Interveio, como formadora certificada e perita em propriedade industrial, em diversas ações de formação, seminários e cursos em propriedade industrial. Participou como delegada Portuguesa em diversas reuniões internacionais promovidas pela Organização Europeia de Patentes (OEP), pelo Instituto para a Harmonização do Mercado Interno (IHMI) e por outros organismos no âmbito de cooperações bilaterais com o INPI,IP.
-
-Assumiu ainda a representação do INPI, IP em diversos eventos organizados em Portugal e no estrangeiro.
+[…]
 
 206883343

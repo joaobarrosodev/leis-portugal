@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1675834:por
 title: Deliberação n.º 439/2013
 short_title: null
-summary: Designação em regime de substituição da licenciada Maria Isabel Arruda de Sá como diretora executiva do CED D. Nuno
-  Álvares Pereira
+summary: Designação em regime de substituição da licenciada [nome] como diretora executiva do [nome] Nuno Álvares Pereira
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,43 +94,11 @@ validation:
 
 Os estatutos da Casa Pia de Lisboa, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, incluem na organização interna deste Instituto, os Centros de Educação e Desenvolvimento (CED), os serviços centrais e o Centro Cultural Casapiano. Os serviços centrais, para além das unidades que vierem a ser criadas por deliberação do conselho diretivo, compreendem o Departamento de Apoio à Coordenação e o Departamento de Serviços Partilhados, bem como as Unidades de Recursos Humanos, de Auditoria e Qualidade e de Assuntos Jurídicos e Contencioso.
 
-Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro pp, proceder à designação em regime de substituição da Licenciada Maria Isabel Arruda de Sá, como diretora executiva do CED D. Nuno Álvares Pereira, cargo de direção intermédio de 1.º grau, com efeitos a 1 de fevereiro de 2013.
+Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro pp, proceder à designação em regime de substituição da Licenciada [nome], como diretora executiva do [nome] Nuno Álvares Pereira, cargo de direção intermédio de 1.º grau, com efeitos a 1 de fevereiro de 2013.
 
 Nota Curricular
 
-Maria Isabel Arruda de Sá
-
-Licenciatura em História pela Faculdade de Letras da Universidade de Lisboa com doze valores; Mestranda em Administração, Acompanhamento e Regulação de Ensino, na Universidade Lusófona; Pós graduação em Ciências da Educação - especialidade em administração escolar pela Faculdade de Ciências e Tecnologias da Universidade Nova de Lisboa com a classificação de Muito Bom; Profissionalização em exercício, no grupo 400, na Universidade Aberta de Lisboa, com dezassete valores;
-
-Experiência profissional:
-
-1/012/2012 a 31/01/2013 - Diretora Executiva do CED Nuno Álvares Pereira, em regime de substituição
-
-1987-2011 - Professora de várias disciplinas na área das ciências sociais e humanas, membro de vários grupos de trabalho, professora avaliadora de desempenho docente e avaliadora de funcionários no regime do SIADAP, no CED de Pina Manique, da Casa Pia de Lisboa;
-
-1989-2011 - Desempenho de várias funções de gestão pedagógica na Casa Pia de Lisboa, nomeadamente coordenação de diretores de turma e presidência da comissão pedagógica permanente no CED de Pina Manique, participação em projetos internacionais com destaque para Velaverde (Itália) e Petra (Dinamarca);
-
-2003-2005 - Assessora de Direção do CED de Pina Manique da Casa Pia de Lisboa;
-
-2001-2002 - Coordenação do serviço de cooperação com África da Casa Pia de Lisboa e, nesse âmbito, participação no projeto de Apoio à criação de uma Casa Pia em Luanda, integrado no protocolo com o Departamento de Cooperação do Ministério do Trabalho e da Solidariedade;
-
-1982-1986 - Professora cooperante na República de Cabo Verde ao abrigo do acordo geral de cooperação e amizade e do acordo de cooperação científica e técnica entre o governo de Portugal e o governo de Cabo Verde;
-
-1978-1982 - Chefe de secção e secretária de direção em empresa do ramo alimentar nas Caldas da Rainha;
-
-Formação profissional:
-
-Diversas ações de formação na área pedagógica e em áreas relacionadas com o desempenho profissional
-
-Outras atividades relevantes:
-
-Publicação de artigos: "Apoio à criação de uma Casa Pia em Luanda" in Revista da Casa Pia de Lisboa n.º 22, setembro de 2001;
-
-"Área de Integração: Preparar técnicos, formar homens"(co-autoria) in Revista da Casa Pia de Lisboa n.º 6, dezembro de 1990;
-
-"O papel da escola na educação do jovem" em brochura do colégio de Pina Manique, 1991;
-
-Programa de Área de Integração de nível 1 (co-autoria), aprovado pelo IEFP (1993/94)
+[…]
 
 12 de fevereiro de 2013. - A Vice-Presidente do Conselho Diretivo, Maria Manuela Machado Araújo.
 

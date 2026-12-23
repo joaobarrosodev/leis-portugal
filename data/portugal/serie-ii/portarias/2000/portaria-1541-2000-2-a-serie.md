@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Quadro de oficiais TS:
 
 ALF:
 
-SAJ SS 029351 K, Manuel da Costa Godinho - ESSM.
+SAJ SS [número] K, [nome] - ESSM.
 
-SAJ SS 029342 D, António Henrique Costa Joaquim - ESSM.
+SAJ SS [número] D, [nome] - ESSM.
 
-1SAR SS 039489 A, António Luís Cardoso Castanheira - HFA.
+1SAR SS [número] A, [nome] - HFA.
 
-1SAR SS 040378 E, António Teixeira Gomes - CMA.
+1SAR SS [número] E, [nome] - CMA.
 
 Contam a antiguidade desde 1 de Outubro de 1999 e os efeitos administrativos desde 22 de Novembro de 1999.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, ficando à esquerda do ALF TS 029297 E, Luís dos Santos Malhadas.
+São colocados na respectiva lista de antiguidade pela ordem indicada, ficando à esquerda do ALF TS [número] E, [nome].
 
 Os dois primeiros não ocupam vaga em aberto no respectivo quadro especial, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, por continuarem na situação de adido em comissão normal, preenchendo os dois últimos vagas em aberto no respectivo quadro especial.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 966/2004
 
-Deliberação n.º 966/2004. - Na sequência da eleição do conselho directivo e de eleição do novo presidente do conselho administrativo, e considerando a necessidade que os serviços têm de continuar a efectuar pagamentos a dinheiro que se referem a despesas de pequeno montante, tendo igualmente em conta o princípio da unidade de tesouraria, autorizo, ao abrigo do artigo 32.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Setembro, a constituição do fundo de maneio no valor Euro 1000, em nome do encarregado do pessoal auxiliar Francisco Manuel Bojaca, tendo que a sua reconstituição efectuar-se-á pelo preenchimento do modelo de folha de caixa em uso nesta Faculdade, podendo as facturas ser assinadas por um dos membros do conselho administrativo.
+Deliberação n.º 966/2004. - Na sequência da eleição do conselho directivo e de eleição do novo presidente do conselho administrativo, e considerando a necessidade que os serviços têm de continuar a efectuar pagamentos a dinheiro que se referem a despesas de pequeno montante, tendo igualmente em conta o princípio da unidade de tesouraria, autorizo, ao abrigo do artigo 32.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Setembro, a constituição do fundo de maneio no valor Euro 1000, em nome do encarregado do pessoal auxiliar [nome], tendo que a sua reconstituição efectuar-se-á pelo preenchimento do modelo de folha de caixa em uso nesta Faculdade, podendo as facturas ser assinadas por um dos membros do conselho administrativo.
 
 22 de Junho de 2004. - O Conselho Administrativo: (Assinaturas ilegíveis.)

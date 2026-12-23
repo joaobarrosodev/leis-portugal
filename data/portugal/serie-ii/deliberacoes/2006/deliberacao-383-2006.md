@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Deliberação n.º 383/2006. - Delegação de competências. - Ao abrigo do disp
 
 Distrital de Faro delega nos seus membros as seguintes responsabilidades e competências:
 
-1 - Na presidente do conselho de administração, Ana Paula Pereira Gonçalves:
+1 - Na presidente do conselho de administração, [nome]:
 
 1.1 - A responsabilidade pelas áreas de gestão de materiais, de gestão de doentes, sistemas e tecnologias de informação, instalações e equipamentos, assim como, sem prejuízo das competências conferidas pelo [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680) aos órgãos de direcção técnica, acompanhar o desenvolvimento da actividade assistencial;
 
@@ -150,7 +152,7 @@ Distrital de Faro delega nos seus membros as seguintes responsabilidades e compe
 
 1.17 - Assegurar, no que diz respeito ao pessoal afecto às áreas referidas no n.º 1.1, as competências a que se alude nos n.os 3.10, 3.14 e 3.21 do presente despacho.
 
-2 - No vogal executivo, Francisco Manuel Dionísio Serra:
+2 - No vogal executivo, [nome]:
 
 2.1 - A responsabilidade pelas áreas do planeamento e controlo de gestão, serviços financeiros, serviços gerais e hoteleiros, segurança e tratamento de resíduos;
 
@@ -180,11 +182,11 @@ Distrital de Faro delega nos seus membros as seguintes responsabilidades e compe
 
 2.14 - Autorizar a realização de estágios profissionais, com recurso a financiamento do IEFP, e os correspondentes encargos para o Hospital;
 
-2.15 - Executar os actos da competência do vogal executivo, Dr. Eusébio Pacheco, nas suas ausências ou impedimentos;
+2.15 - Executar os actos da competência do vogal executivo, Dr. [nome], nas suas ausências ou impedimentos;
 
 2.16 - Assegurar, no que diz respeito ao pessoal afecto às áreas referidas no n.º 2.1, as competências a que se alude nos n.os 3.10, 3.14 e 3.21 do presente despacho.
 
-3 - No vogal executivo, José Eusébio Palma Pacheco:
+3 - No vogal executivo, [nome]:
 
 3.1 - A responsabilidade pelas áreas de serviço de pessoal, departamento de formação, expediente e arquivo geral, serviço de saúde, higiene e segurança no trabalho, serviço social e gabinete do utente;
 
@@ -238,7 +240,7 @@ Distrital de Faro delega nos seus membros as seguintes responsabilidades e compe
 
 3.26 - Autorizar despesas ou actos que, necessários ao exercício das suas funções, não excedam o valor ou a responsabilidade de Euro 100 000, desde que com cabimento orçamental.
 
-4 - No director clínico, João Maria Larguito Claro, sem prejuízo das competência próprias que lhe estão atribuídas no artigo n.º 12 do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal médico, técnico superior de saúde e de diagnóstico e terapêutica, assim como as relativas a autorização de despesas decorrentes da prestação de cuidados no exterior:
+4 - No director clínico, [nome], sem prejuízo das competência próprias que lhe estão atribuídas no artigo n.º 12 do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal médico, técnico superior de saúde e de diagnóstico e terapêutica, assim como as relativas a autorização de despesas decorrentes da prestação de cuidados no exterior:
 
 4.1 - Dar parecer para a admissão e mobilidade externa do pessoal médico, técnico superior de saúde e técnico de diagnóstico e terapêutica;
 
@@ -272,7 +274,7 @@ Distrital de Faro delega nos seus membros as seguintes responsabilidades e compe
 
 4.16 - Autorizar as despesas com o transporte de doentes, desde que relacionadas com a realização dos exames referidos no número anterior.
 
-5 - Na enfermeira-directora, Maria Filomena do Rosário Rafael Martins, sem prejuízo das competência próprias que lhe estão atribuídas no artigo 13.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal de enfermagem e do pessoal auxiliar que exerça funções em serviços assistenciais:
+5 - Na enfermeira-directora, [nome], sem prejuízo das competência próprias que lhe estão atribuídas no artigo 13.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal de enfermagem e do pessoal auxiliar que exerça funções em serviços assistenciais:
 
 5.1 - Dar parecer para a admissão e mobilidade externa de pessoal;
 
@@ -302,9 +304,9 @@ Distrital de Faro delega nos seus membros as seguintes responsabilidades e compe
 
 9 - A responsabilidade pelo Gabinete Jurídico será exercida da seguinte forma:
 
-9.1 - No que diz respeito à área de assessoria jurídica e contencioso administrativo, reportará à presidente do conselho de administração, Ana Paula Pereira Gonçalves;
+9.1 - No que diz respeito à área de assessoria jurídica e contencioso administrativo, reportará à presidente do conselho de administração, [nome];
 
-9.2 - No que diz respeito ao contencioso extrajudicial e judicial reportará ao vogal executivo, Francisco Manuel Dionísio Serra.
+9.2 - No que diz respeito ao contencioso extrajudicial e judicial reportará ao vogal executivo, [nome].
 
 10 - A presente delegação produz efeitos a partir de 20 de Fevereiro de 2006, ficando por este meio ratificados todos os actos que no âmbito dos poderes agora delegados tenham sido praticados pelos referidos elementos do conselho de administração.
 

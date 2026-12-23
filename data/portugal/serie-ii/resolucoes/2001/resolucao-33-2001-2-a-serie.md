@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Resolução n.º 33/2001 (2.ª série). - Importa decidir quanto à proposta de 
 
 A empreitada objecto do referido concurso público internacional consiste na realização dos trabalhos de construção civil do túnel de interligação Odelouca-Funcho e dos órgãos hidráulicos anexos de segurança e de exploração, incluindo o fabrico e a montagem dos equipamentos hidro e electromecânicos.
 
-Este empreendimento constitui uma das principais obras do aproveitamento hidráulico de Odelouca-Funcho, situa-se no Barlavento Algarvio e tem como objectivo a ligação da futura albufeira de Odelouca ao adutor Funcho-Alcantarilha, fornecendo a água necessária ao sistema multimunicipal de abastecimento de água àquela região até ao ano de 2025.
+Este empreendimento constitui uma das principais obras do aproveitamento hidráulico de Odelouca-Funcho, situa-se no [nome] e tem como objectivo a ligação da futura albufeira de Odelouca ao adutor Funcho-Alcantarilha, fornecendo a água necessária ao sistema multimunicipal de abastecimento de água àquela região até ao ano de 2025.
 
 Assim:
 

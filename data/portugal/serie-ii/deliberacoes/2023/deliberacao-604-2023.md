@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Considerando que, no âmbito da assunção de compromissos plurianuais, no quadr
 
 Considerando que, à luz do disposto no n.º 6 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, por despacho dos membros do Governo responsáveis pela área das finanças e da tutela da entidade adjudicante pode ser delegada nos órgãos de direção das entidades mencionadas naquele número, do citado artigo 11.º do mesmo diploma legal e circunscrita às situações nele indicadas, a competência referida no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho;
 
-Considerando que nos termos do disposto no [Despacho n.º 7351/2020](https://diariodarepublica.pt/dr/detalhe/despacho/7351-2020-138635931), de 26 de junho 2020, publicado na 2.ª série do Diário da República, n.º 142, de 23 de julho de 2020, dos Ministro de Estado e das Finanças, João Rodrigo Reis Carvalho e da Ciência, Tecnologia e Ensino Superior, Manuel Frederico Tojal de Valsassina Heitor, em conformidade com o disposto no n.º 6 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, e no artigo 44.º e seguintes do Código do Procedimento Administrativo (CPA), é delegada nos órgãos de direção das instituições de ensino superior públicas, incluindo as de natureza fundacional, tuteladas pelo membro do Governo responsável pela área da ciência, tecnologia e ensino superior, que não possuam pagamentos em atraso, a competência prevista no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho.
+Considerando que nos termos do disposto no [Despacho n.º 7351/2020](https://diariodarepublica.pt/dr/detalhe/despacho/7351-2020-138635931), de 26 de junho 2020, publicado na 2.ª série do Diário da República, n.º 142, de 23 de julho de 2020, dos Ministro de Estado e das Finanças, João Rodrigo Reis Carvalho e da Ciência, Tecnologia e Ensino Superior, [nome], em conformidade com o disposto no n.º 6 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, e no artigo 44.º e seguintes do Código do Procedimento Administrativo (CPA), é delegada nos órgãos de direção das instituições de ensino superior públicas, incluindo as de natureza fundacional, tuteladas pelo membro do Governo responsável pela área da ciência, tecnologia e ensino superior, que não possuam pagamentos em atraso, a competência prevista no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho.
 
 Considerando que, na abertura do referido procedimento de contratação pública, para formação de um contrato que terá execução financeira plurianual, nos termos previstos no n.º 7 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, o exercício da referida competência delegada deve observar, com as devidas adaptações, o disposto nos n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e revestir a forma de deliberação de extensão de encargos, com a necessária publicação no Diário da República;
 

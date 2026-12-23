@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 601/2004 - AP. - Por deliberação de 9 de Fevereiro de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Graça Maria Pinto Saraiva Nascimento - ratificada a renovação do contrato de trabalho a termo certo, celebrado ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde e autorizada por despacho de 14 de Dezembro de 2003 do coordenador sub-regional de Saúde, por delegação do presidente do conselho de administração da Administração Regional de Saúde do Centro, com efeitos a 6 de Janeiro de 2004 e funções inerentes à categoria de assistente administrativa no Centro de Saúde da Figueira da Foz. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - ratificada a renovação do contrato de trabalho a termo certo, celebrado ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde e autorizada por despacho de 14 de Dezembro de 2003 do coordenador sub-regional de Saúde, por delegação do presidente do conselho de administração da Administração Regional de Saúde do Centro, com efeitos a 6 de Janeiro de 2004 e funções inerentes à categoria de assistente administrativa no Centro de Saúde da Figueira da Foz. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Fevereiro de 2004. - O Coordenador, Fernando Lopes de Almeida.

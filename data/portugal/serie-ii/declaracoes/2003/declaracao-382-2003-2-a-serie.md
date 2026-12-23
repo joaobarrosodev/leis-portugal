@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 382/2003 (2.ª série)
 
-Declaração n.º 382/2003 (2.ª série). - Por ter sido publicado com inexactidão o despacho n.º 22 269/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 266, de 17 de Novembro de 2003, a p. 17 179, referente à nomeação da mestra Maria de Fátima Inácio Gomes Prudêncio Vizeu Pinheiro para, no âmbito da sua especialidade, prestar apoio ao Gabinete do Secretário de Estado Adjunto da Ministra da Ciência e do Ensino Superior, no domínio da definição da política científica, no n.º 3 do mencionado despacho, rectifica-se que onde se lê "Nos meses de Julho e Novembro, para além da mensalidade referida no número anterior, será paga outra mensalidade de Euro 2700, a título de gratificação" deve ler-se "Nos meses de Junho e Novembro, para além da mensalidade referida no número anterior, será paga outra mensalidade de Euro 2700, a título de gratificação".
+Declaração n.º 382/2003 (2.ª série). - Por ter sido publicado com inexactidão o despacho n.º 22 269/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 266, de 17 de Novembro de 2003, a p. [número], referente à nomeação da mestra [nome] para, no âmbito da sua especialidade, prestar apoio ao Gabinete do Secretário de Estado Adjunto da Ministra da Ciência e do Ensino Superior, no domínio da definição da política científica, no n.º 3 do mencionado despacho, rectifica-se que onde se lê "Nos meses de Julho e Novembro, para além da mensalidade referida no número anterior, será paga outra mensalidade de Euro 2700, a título de gratificação" deve ler-se "Nos meses de Junho e Novembro, para além da mensalidade referida no número anterior, será paga outra mensalidade de Euro 2700, a título de gratificação".
 
 28 de Novembro de 2003. - O Secretário-Geral, António Raul Capaz Coelho.

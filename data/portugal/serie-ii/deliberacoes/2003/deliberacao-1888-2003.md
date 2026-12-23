@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 1888/2003. - Por deliberação de 3 de Dezembro de 2003 do conselho de administração do Instituto Portuário e dos Transportes Marítimos:
 
-Frederico José Freitas Soares - nomeado, precedendo concurso, técnico de informática do grau 2, da carreira de técnico de informática, do quadro de pessoal transitório, constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, técnico de informática do grau 2, da carreira de técnico de informática, do quadro de pessoal transitório, constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Betina Maria Gomes dos Santos Almeida - nomeada, precedendo concurso, técnica de informática do grau 2, da carreira de técnico de informática, do quadro de pessoal transitório, constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica de informática do grau 2, da carreira de técnico de informática, do quadro de pessoal transitório, constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Carlos Manuel Soares Martins - nomeado, precedendo concurso, técnico de informática do grau 2, da carreira de técnico de informática, do quadro de pessoal transitório, constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, técnico de informática do grau 2, da carreira de técnico de informática, do quadro de pessoal transitório, constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 9 de Dezembro de 2003. - O Presidente do Conselho de Administração, Eduardo da Silva Martins.

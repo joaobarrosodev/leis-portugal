@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 102/2000 (2.ª série)
 
-Declaração n.º 102/2000 (2.ª série). - Ao abrigo da alínea e) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção dada pelo artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, foi celebrado em 1 de Junho de 1999 contrato de trabalho a termo certo, pelo prazo de dois anos, com Maria Sofia Tovar Faro de Sousa Pimentel para o exercício de funções de análise dos requisitos que os sistemas de informação dos diferentes serviços e entidades autónomas do Ministério da Ciência e da Tecnologia deverão satisfazer para definição da infra-estrutura de rede a utilizar, bem como de desenvolvimento/implementação e testes de aplicações específicas na área de gestão de pessoal.
+Declaração n.º 102/2000 (2.ª série). - Ao abrigo da alínea e) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção dada pelo artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, foi celebrado em 1 de Junho de 1999 contrato de trabalho a termo certo, pelo prazo de dois anos, com [nome] para o exercício de funções de análise dos requisitos que os sistemas de informação dos diferentes serviços e entidades autónomas do Ministério da Ciência e da Tecnologia deverão satisfazer para definição da infra-estrutura de rede a utilizar, bem como de desenvolvimento/implementação e testes de aplicações específicas na área de gestão de pessoal.
 
 A contratada auferirá a quantia mensal ilíquida de 284 800$00, correspondente ao índice 500 da categoria técnica superior de informática, acrescida de subsídio de refeição.
 

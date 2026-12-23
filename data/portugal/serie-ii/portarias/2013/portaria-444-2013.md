@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,17 +110,17 @@ Quadro de Oficiais PILAV
 
 Coronel:
 
-TCOR PILAV 078754 L César Paulo Silva Rodrigues RPPUE
+TCOR PILAV [número] L [nome]
 
-TCOR PILAV 078786 J João Filipe Bernardo Pereira NAEW-CFC
+TCOR PILAV [número] J [nome]
 
-TCOR PILAV 074397 G Paulo Jorge Neves Ropio SHAPE-M
+TCOR PILAV [número] G [nome]
 
-TCOR PILAV 074384 E Jorge Miguel Serejo Pina CAOC-8
+TCOR PILAV [número] E [nome]-8
 
-TCOR PILAV 078778 H Duarte Domingos Silva Gomes CA
+TCOR PILAV [número] H [nome]
 
-Os quatro primeiros oficiais mantêm-se na situação de adidos em comissão normal, ao abrigo do artigo 191.º do EMFAR e o último preenche a vaga em aberto pela passagem à situação de adido em comissão normal do BGEN 043535-L João Guilherme Rosado Cartaxo Alves, verificada em 1 de dezembro de 2012.
+Os quatro primeiros oficiais mantêm-se na situação de adidos em comissão normal, ao abrigo do artigo 191.º do EMFAR e o último preenche a vaga em aberto pela passagem à situação de adido em comissão normal do BGEN [número] [nome], verificada em 1 de dezembro de 2012.
 
 Contam a antiguidade desde 1 de dezembro de 2012.
 

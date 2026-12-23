@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6693-1920-347507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6693-1920-347507
+  content_url: https://files.diariodarepublica.pt/1s/1920/06/12700/08420842.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:54:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ded79c5240c40aa48abab2bd5e94edc67cd4394222ab86325e8e8feaae9e6661
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:54:38Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6693
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/12700/08420842.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/12700/08420842.pdf)
+
+2.º Ropartição
+
+Atendendo à proposta da Faculdade de Sciências da Universidade de Coimbra para serem introduzidas no regulamento do Observatório Meteorológico da mesma ' Universidade algumas” alterações aos artigos 19.º, 20.º e 23.º do mesmo regulamento, aprovado pelo decreto n.º 6:193, de 31 de Outubro de 1919 (Diário do Govêrno do mesmo dia); .
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, que alterou a Constituição Política da República Portuguesa:
+
+Hei por -bem, sob proposta do Ministro da Instração Pública, decretar que os artigos 19.º, 20.º 6 23.º do regulamento do Observatório Meteorológico da Faculdade de Sciências da Universidade de Coimbra, aprovado por decreto n.º 6:198$, de 31 de Outubro de 1919, fiquem alterados pela forma seguinte :
+
+Provimento do pessoal
+
+Artigo 19.º Ao lugar“de observador thefe de serviço só poderão concorrer os licenciados pelas Faculdades de Sciências, em qualquer das suas secções, ou os bacharéis pelas antigas Faculdades de Matemática ou de Filosofia da Universidade de Coimbra, e que tenham praticado no Observatório, com aproveitamento, pelo menos, durante seis meses.
+
+Artigo 20.º Os lugares de observadores serão providos por concurso de provas públicas, aberto perante a Faculdade. Estes concursos realizam-se nas condições dos voncursos para observador-chpfe, suprimindo-se entre as provas a apresentação e discussão de um trabalho dacti- . lografado ou impresso.
+
+Artigo 23.º O concurso aos lugares de ajudantes é documental, sendo o júri constituído pelo director da Faculdade, o director do Observatório e um professor nomeado pelo Conselho.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 19 de Junho de 1920. — AntTÓxIO JOSÉ DE ALMEIDA — Vasco Borges. -
+
+LOSDLLIDODGIDID GOD

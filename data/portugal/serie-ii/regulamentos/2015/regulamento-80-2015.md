@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:66558426:por
 title: Regulamento n.º 80/2015
 short_title: null
-summary: Aprovação do Regulamento de Tarifas da Marina da Praia da Vitória e alteração às tarifas
+summary: Aprovação do Regulamento de Tarifas da [nome] e alteração às tarifas
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ validation:
 
 # Regulamento n.º 80/2015
 
-Nos termos e para efeitos legais torna-se público que, por deliberação da Câmara Municipal da Praia da Vitória de 18 de fevereiro de 2014 e da Assembleia Municipal da Praia da Vitória de 12 de dezembro de 2014, foi aprovado o Regulamento de Tarifas da Marina da Praia da Vitória, anexo ao presente aviso.
+Nos termos e para efeitos legais torna-se público que, por deliberação da Câmara Municipal da Praia da Vitória de 18 de fevereiro de 2014 e da Assembleia Municipal da Praia da Vitória de 12 de dezembro de 2014, foi aprovado o Regulamento de Tarifas da [nome], anexo ao presente aviso.
 
-Regulamento de Tarifas da Marina da Praia da Vitória
+Regulamento de Tarifas da [nome]
 
 ###### Artigo 1.º — Disposições Gerais
 
-1 - O Regulamento de Tarifas da Marina da Praia da Vitória estabelece os montantes a cobrar pelos serviços a prestar e pela utilização das instalações e equipamentos, assim como as respetivas regras gerais de aplicação.
+1 - O Regulamento de Tarifas da [nome] estabelece os montantes a cobrar pelos serviços a prestar e pela utilização das instalações e equipamentos, assim como as respetivas regras gerais de aplicação.
 
-2 - A entidade exploradora da marina, responsável pela administração e exploração da Marina da Praia da Vitória, é o Município da Praia da Vitória, adiante designado por Município.
+2 - A entidade exploradora da marina, responsável pela administração e exploração da [nome], é o Município da Praia da Vitória, adiante designado por Município.
 
 ###### Artigo 2.º — Definições
 
@@ -219,13 +221,13 @@ iv) Estacionamento Diário: corresponde a períodos indivisíveis de 24 horas, c
 
 2 - No cálculo dos períodos de permanência das embarcações nos casos de estacionamento diário ou por períodos superiores são considerados períodos de 24 horas, com início às 12 horas de cada dia.
 
-3 - O incumprimento dos períodos referidos no n.º 1 sujeita os infratores às sanções previstas no Regulamento de Exploração e Utilização da Marina da Praia da Vitória, sem prejuízo da possibilidade de remoção das embarcações.
+3 - O incumprimento dos períodos referidos no n.º 1 sujeita os infratores às sanções previstas no Regulamento de Exploração e Utilização da [nome], sem prejuízo da possibilidade de remoção das embarcações.
 
 ###### Artigo 7.º — Estacionamento Anual
 
 1 - A celebração de contrato de estacionamento anual será feita mediante pedido expresso dos interessados e liquidação da tarifa em vigor nesse ano. A tarifa referida não dispensa o pagamento do adicional correspondente a atualizações tarifárias, que eventualmente venham a ocorrer no período de vigência do contrato.
 
-2 - As tarifas de estacionamento anual, correspondentes à utilização quer do plano de água quer do terrapleno, são pagas nos serviços administrativos da Marina da Praia da Vitória, no início do período de permanência.
+2 - As tarifas de estacionamento anual, correspondentes à utilização quer do plano de água quer do terrapleno, são pagas nos serviços administrativos da [nome], no início do período de permanência.
 
 3 - O pedido de renovação de estacionamento anual deve ser apresentado nos serviços administrativos da marina da Praia da Vitória até trinta dias antes do seu termo.
 
@@ -237,9 +239,9 @@ iv) Estacionamento Diário: corresponde a períodos indivisíveis de 24 horas, c
 
 1 - A celebração de contrato de estacionamento por períodos de curta duração será feita mediante pedido expresso dos interessados e liquidação da tarifa correspondente. A tarifa referida não dispensa o pagamento do adicional correspondente a atualizações tarifárias, que eventualmente venham a ocorrer no período de vigência do contrato.
 
-2 - As tarifas de estacionamento por período de curta duração, correspondentes à utilização quer do plano de água quer do terrapleno, são pagas nos serviços administrativos da Marina da Praia da Vitória, no início de cada mês ou período de permanência.
+2 - As tarifas de estacionamento por período de curta duração, correspondentes à utilização quer do plano de água quer do terrapleno, são pagas nos serviços administrativos da [nome], no início de cada mês ou período de permanência.
 
-3 - Caso o proprietário/titular pretenda renovar o estacionamento no regime mensal, trimestral ou semestral, deverá apresentar o seu pedido nos serviços administrativos da Marina da Praia da Vitória até cinco dias antes do seu termo.
+3 - Caso o proprietário/titular pretenda renovar o estacionamento no regime mensal, trimestral ou semestral, deverá apresentar o seu pedido nos serviços administrativos da [nome] até cinco dias antes do seu termo.
 
 4 - A não apresentação do pedido de renovação do contrato de estacionamento por períodos de curta duração implica que, após o seu termo o estacionamento passe a ser faturado mensalmente pela tarifa diária. A referida fatura é emitida no final do mês a que disser respeito.
 
@@ -273,7 +275,7 @@ c) Contrato de estacionamento anual - 30 dias.
 
 7 - O estacionamento em terrapleno não implica a devolução das quantias pagas por conta do regime normal de utilização do posto de acostagem contratado.
 
-8 - Sem prejuízo do disposto no Regulamento de Exploração e Utilização da Marina da Praia da Vitória, o estacionamento em terrapleno, é feito, mediante pedido expresso dos interessados e liquidação da tarifa em vigor. No ato do pedido devem ser apresentados os documentos referidos no artigo 5.º do presente Regulamento.
+8 - Sem prejuízo do disposto no Regulamento de Exploração e Utilização da [nome], o estacionamento em terrapleno, é feito, mediante pedido expresso dos interessados e liquidação da tarifa em vigor. No ato do pedido devem ser apresentados os documentos referidos no artigo 5.º do presente Regulamento.
 
 9 - Esgotado o prazo referido no número anterior o proprietário/titular poderá renová-lo ou será faturado mensalmente à tarifa diária.
 
@@ -287,7 +289,7 @@ c) Contrato de estacionamento anual - 30 dias.
 
 1 - A prestação de serviço pelo pórtico grua e pelo guincho, será cobrada para cada movimento independente, ou seja, um para elevação e outro para descida, nos termos do tarifário em anexo.
 
-2 - Sem prejuízo do disposto no Regulamento de Exploração e Utilização da Marina da Praia da Vitória, a operação do pórtico grua e do guincho, é feita mediante pedido expresso dos interessados, com liquidação da tarifa em vigor.
+2 - Sem prejuízo do disposto no Regulamento de Exploração e Utilização da [nome], a operação do pórtico grua e do guincho, é feita mediante pedido expresso dos interessados, com liquidação da tarifa em vigor.
 
 3 - Poderá ser celebrado contrato anual para utilização do guincho com direito à sua livre utilização e atribuição de uma chave intransmissível.
 
@@ -323,7 +325,7 @@ c) Cumprir com o estipulado no n.º 2 do artigo 5.º do presente regulamento.
 
 ###### Artigo 13.º — Cobrança coerciva
 
-Pelo não pagamento tempestivo das importâncias faturadas são devidos juros de mora, à taxa legal em vigor, até que se efetive o respetivo pagamento, sem embargo de execução coerciva e aplicação de sanções acessórias estabelecidas no Regulamento de Exploração e Utilização da Marina da Praia da Vitória.
+Pelo não pagamento tempestivo das importâncias faturadas são devidos juros de mora, à taxa legal em vigor, até que se efetive o respetivo pagamento, sem embargo de execução coerciva e aplicação de sanções acessórias estabelecidas no Regulamento de Exploração e Utilização da [nome].
 
 ###### Artigo 14.º — Atualização do Regulamento
 
@@ -339,7 +341,7 @@ O presente regulamento aplica-se aos contratos vigentes à data da sua entrada e
 
 21 de janeiro de 2015. - O Presidente da Câmara Municipal, Roberto Lúcio Silva Pereira Monteiro.
 
-Tarifário de Marina da Praia da Vitória
+Tarifário de [nome]
 
 2015
 
@@ -419,7 +421,7 @@ Notas
 
 13 - O extravio do cartão magnético ou da chave do guincho, implicam a perda da caução a favor da entidade exploradora da marina.
 
-Tarifário de Marina da Praia da Vitória
+Tarifário de [nome]
 
 2016
 
@@ -499,7 +501,7 @@ Notas
 
 13 - O extravio do cartão magnético ou da chave do guincho, implicam a perda da caução a favor da entidade exploradora da marina.
 
-Tarifário de Marina da Praia da Vitória
+Tarifário de [nome]
 
 2017
 

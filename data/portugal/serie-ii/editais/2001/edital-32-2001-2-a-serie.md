@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 32/2001 (2.ª série)
 
-Edital n.º 32/2001 (2.ª série). - Abílio Lima de Carvalho, professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 32/2001 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, encontra-se aberto, pelo prazo de 30 dias, concurso de provas públicas com vista ao recrutamento de um professor-coordenador para o subgrupo disciplinar de Engenharia e Tecnologia dos Materiais, área científica caracterizada por Ciências e Tecnologia dos Materiais e Tecnologia Cerâmica, para provimento de um lugar do quadro de pessoal docente da Escola Superior de Tecnologia e Gestão, aprovado pela [Portaria n.º 376/96](https://diariodarepublica.pt/dr/detalhe/portaria/376-1996-406574), de 20 de Agosto.
 
@@ -134,14 +136,14 @@ Presidente - Prof. Doutor Abílio Lima de Carvalho, presidente do Instituto Poli
 
 Vogais:
 
-Doutor Mário Adolfo Monteiro da Rocha Barbosa, professor catedrático, Departamento de Metalurgia e Materiais, Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático, Departamento de Metalurgia e Materiais, Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor Fernando Jorge Mendes Monteiro, professor catedrático, Departamento de Metalurgia e Materiais, Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático, Departamento de Metalurgia e Materiais, Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor Fernando Manuel Bico Marques, professor catedrático, Departamento de Cerâmica e do Vidro, da Universidade de Aveiro.
+Doutor [nome], professor catedrático, Departamento de Cerâmica e do Vidro, da Universidade de Aveiro.
 
-Doutor Jorge Ribeiro Frade, professor catedrático, Departamento de Cerâmica e do Vidro, da Universidade de Aveiro.
+Doutor [nome], professor catedrático, Departamento de Cerâmica e do Vidro, da Universidade de Aveiro.
 
-Doutora Maria Teresa Freire Vieira, professora associada com agregação, Departamento de Engenharia Mecânica, Faculdade de Ciência e Tecnologia da Universidade de Coimbra.
+Doutora [nome], professora associada com agregação, Departamento de Engenharia Mecânica, Faculdade de Ciência e Tecnologia da Universidade de Coimbra.
 
 3 de Janeiro de 2001. - O Presidente, A. Lima de Carvalho.

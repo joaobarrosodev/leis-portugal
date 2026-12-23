@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Nos termos do artigo 2.º do [Decreto Regulamentar n.º 28/2012](https://diariod
 
 Para a prossecução das atribuições que lhe estão cometidas no âmbito da sua missão, foi contratualizado e implementado em 2013 o projeto do arquivo digital de contraordenações na componente de autos e documentos do infrator, com o objetivo de proceder à sua digitalização recorrendo a tecnologias de OCR por componentes Kofax.
 
-Contudo, tendo em conta o crescente volume de documentação diária, a criticidade do arquivo digital de contraordenações aumenta, pelo que urge proceder à atualização da atual solução implementada (Kofax KTM) pela versão KTA (Kofax Total Agility) de forma a tornar o processo mais automatizado.
+Contudo, tendo em conta o crescente volume de documentação diária, a criticidade do arquivo digital de contraordenações aumenta, pelo que urge proceder à atualização da atual solução implementada (Kofax KTM) pela versão KTA ([nome]) de forma a tornar o processo mais automatizado.
 
 Assim:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 1705/2002 (2.ª série)
 
-Portaria n.º 1705/2002 (2.ª série). - Por portaria de 30 de Outubro de 2002 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de major, e reconstiuída a carreira do CAP INF (falecido) 51406811, Nuno Maria Nest Arnaut Pombeiro, nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da Lei 15/2000, de 8 de Agosto, conjugado com a redacção dada pela declaração de rectificação n.º 15/2000, de 7 de Novembro.
+Portaria n.º 1705/2002 (2.ª série). - Por portaria de 30 de Outubro de 2002 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de major, e reconstiuída a carreira do CAP INF (falecido) [número], [nome], nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da Lei 15/2000, de 8 de Agosto, conjugado com a redacção dada pela declaração de rectificação n.º 15/2000, de 7 de Novembro.
 
 Com a aplicação da citada lei, compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -99,7 +101,7 @@ Capitão, com a antiguidade de 1 de Dezembro de 1961;
 
 Major, com a antiguidade de 1 de Agosto de 1969.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do então major de infantaria 51271711, Álvaro Loureiro Martins Pereira e à direita do major de infantaria 51210911, Joaquim Chito Rodrigues.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do então major de infantaria [número], [nome] e à direita do major de infantaria [número], [nome].
 
 Considerando a antiguidade no posto de major (1 de Agosto de 1969), e a data em que foi desligado da efectividade de serviço pela passagem à situação de reserva desde 23 de Março de 1975, tem direito à remuneração pelo posto de major com 4+AC (diuturnidades). Os efeitos financeiros da presente correcção produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

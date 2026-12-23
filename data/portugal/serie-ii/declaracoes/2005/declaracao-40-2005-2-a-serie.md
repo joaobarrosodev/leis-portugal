@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 40/2005 (2.ª série)
 
-Declaração n.º 40/2005 (2.ª série). - Para os devidos efeitos se declara que Alberto Manuel Dionísio Vieira, classificado em 1.º lugar no concurso de acesso misto de assistente administrativo especialista, do quadro de pessoal deste Secretariado, nomeado pelo aviso n.º 274/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 9, de 13 de Janeiro de 2005, recusa o provimento do lugar, pelo que é abatido à lista de classificação final.
+Declaração n.º 40/2005 (2.ª série). - Para os devidos efeitos se declara que [nome], classificado em 1.º lugar no concurso de acesso misto de assistente administrativo especialista, do quadro de pessoal deste Secretariado, nomeado pelo aviso n.º 274/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 9, de 13 de Janeiro de 2005, recusa o provimento do lugar, pelo que é abatido à lista de classificação final.
 
 4 de Fevereiro de 2005. - A Secretária Nacional, Cristina Louro.

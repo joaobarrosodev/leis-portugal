@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,57 +106,57 @@ Tenente:
 
 Quadro de Oficiais ENGAER
 
-ALFENGAER 134631 J João Carlos dos Santos Campos DMSA
+ALFENGAER [número] J [nome]
 
-ALFENGAER 134636 K Jorge Miguel Pires Liquito DMSA
+ALFENGAER [número] K [nome]
 
-ALFENGAER 133001 C Rafael Pais de Oliveira Fernandes Basto DEP
+ALFENGAER [número] C [nome]
 
 Quadro de Oficiais ENGAED
 
-ALFENGAED 134656 D Pedro Miguel Marques Pereira DI
+ALFENGAED [número] D [nome]
 
-ALFENGAED 133799 J Henrique Miguel Candeias Rodrigues DI
+ALFENGAED [número] J [nome]
 
 Quadro de Oficiais ENGEL
 
-ALFENGEL 133145 A Ricardo Godinho Soares Vieira CA
+ALFENGEL [número] A [nome]
 
-ALFENGEL 134643 B André Filipe Costa da Silva DI
+ALFENGEL [número] B [nome]
 
-ALFENGEL 134646 G Ricardo Manuel Rodrigo Antunes DCSI
+ALFENGEL [número] G [nome]
 
-ALFENGEL 134604 A Pedro Filipe de Resende Martins Silva Rodrigues DEP
+ALFENGEL [número] A [nome]
 
-ALFENGEL 134640 H Miguel José Ferreira Fernandes DCSI
+ALFENGEL [número] H [nome]
 
-ALFENGEL 133806 E Ana Sofia Rodrigues Prieto DEP
+ALFENGEL [número] E [nome]
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
-ALFMED 134686 F João Pedro Cardoso Felício DS
+ALFMED [número] F [nome]
 
-ALFMED 134690 D Verónica Madureira Soares Pereira DS
+ALFMED [número] D [nome]
 
-ALFMED 134721 H Andreia Raquel Freitas Paulo DS
+ALFMED [número] H [nome]
 
 Quadro de Oficiais ADMAER
 
-ALFADMAER 134588 F Bruno Manuel Matos Caetano SAF
+ALFADMAER [número] F [nome]
 
-ALFADMAER 130999 E Carla Lígia Ferreira dos Santos CA
+ALFADMAER [número] E [nome]
 
-ALFADMAER 134725 L Fábio Miguel Martins Tavares DFFA
+ALFADMAER [número] L [nome]
 
-ALFADMAER 134649 A Ricardo Miguel Oliveira Tostão CFMTFA
+ALFADMAER [número] A [nome]
 
-ALFADMAER 134665 C Catarina Patrício Botica DFFA
+ALFADMAER [número] C [nome]
 
 Quadro de Oficiais JUR
 
-ALFJUR 135676 D Raquel Ribeiro Cardoso Vieira DJFA
+ALFJUR [número] D [nome]
 
-ALFJUR 135300 E António Manuel Carreira de Oliveira Paixão CZAA
+ALFJUR [número] E [nome]
 
 Contam a antiguidade desde 1 de janeiro de 2013.
 
@@ -162,6 +164,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação da presente po
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207082149

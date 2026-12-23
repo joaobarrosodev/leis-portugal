@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ Da distribuição de gás.
 
 2 - Coordenar as relações institucionais, de trabalho, de gestão e de tutela que se desenvolvem entre o Município do Fundão e todas as entidades nas quais detém a totalidade/maioria de capital social, bem como todas aquelas nas quais detém qualquer tipo de participação.
 
-Chefia: Designação de Rogério Paulo Secca Reis Maia Ruíz, com o estatuto remuneratório equiparado a cargo dirigente de 3.º grau, auferindo a remuneração correspondente a 70 %, da remuneração prevista na lei para o cargo de direção intermédia de 2.º grau.
+Chefia: Designação de [nome], com o estatuto remuneratório equiparado a cargo dirigente de 3.º grau, auferindo a remuneração correspondente a 70 %, da remuneração prevista na lei para o cargo de direção intermédia de 2.º grau.
 
 Composição: Designação dos seguintes trabalhadores em funções públicas, do mapa de pessoal da Câmara Municipal, como membros da Equipa:
 
-Fátima Gonçalves Oliveirinha - Técnica Superior
+[nome] - Técnica Superior
 
-João Mação da Cruz - Fiscal de Leituras e Cobranças.
+[nome] - Fiscal de Leituras e Cobranças.
 
 28 de outubro de 2011. - O Presidente da Câmara, Manuel Joaquim Barata Frexes.
 

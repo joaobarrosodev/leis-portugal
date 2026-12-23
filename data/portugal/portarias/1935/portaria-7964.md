@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7964-1935-467977
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7964-1935-467977
+  content_url: https://files.diariodarepublica.pt/1s/1935/01/00400/00170017.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:47:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c952e7146d51ed44f9fae6d7808a74a29e3029ca0ebd1d5fe1240815c4e2491e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:47:06Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7964
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00400/00170017.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00400/00170017.pdf)
+
+Tendo o decreto n.º 9:286, de 28 de Dezembro de 1923, alterado a redacção do S 1.º do artigo 21.º do decreto n.º 5:57], de 10 de Maio de 1919, c estabelecido no artigo 2.º a remuneração de 105 por sessão para o exercício das comissões de carácter não permanente, quando acumuladas com qualquer outra comissão ;
+
+Determinando o $& único do artigo 32.º do citado decreto n.º 5:571 que em caso algum é acumulável o abono de subsídio de embarque com o de gratificação de comissão em terra;
+
+Tendo surgido dúvidas se a gratificação de 108 é acumulável com o subsídio de embarque;
+
+Estabelecendo a lei que as comissões de serviço de carácter não permanente são retribuídas por sessão, segundo acto de presença justificado pela respectiva acta, o que significa que são exercidas por mais de um oficial, sob a forma de cológio, o qual tem de funcionar sempre no mesmo local, que não pode deixar de ser em edifício público ; .
+
+Sendo a gratificação de 608 mensais de que trata o S 1.º do artigo 21.º do decreto n.º 5:571 gratificação de comissão em terra, e mostrando-se que a gratificação de 108 por sessão, não podendo o abono exceder 608 mensais, é apenas modalidado daquela :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que as comissões de serviço de carácter não permanente, a que so refere o artigo 2.º do decreto n.º 9:286, sejam consideradas comissões em torra, não sendo por isso u respectiva gratificação acumulável com o subsídio de embarque.
+
+Ministório da Marinha, 5 do Janeiro do 1935.— O Ministro da Marinha, Anibal de Mesquita Guimarais.

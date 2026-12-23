@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,16 +162,16 @@ j) Lista completa da documentação apresentada.
 
 10 - O júri tem a seguinte constituição:
 
-Presidente - Licenciada Olívia de Vasconcelos e Sá de Oliveira, professora-coordenadora do quadro do ISEL.
+Presidente - Licenciada [nome], professora-coordenadora do quadro do ISEL.
 
 Vogais efectivos:
 
-Mestre Jorge Bio Mano, professor-adjunto do quadro do ISEL.
+Mestre [nome], professor-adjunto do quadro do ISEL.
 
-Licenciada Maria Isabel A. L. Santinho de Freitas Morna, professora-adjunta do quadro do ISEL.
+Licenciada [nome], professora-adjunta do quadro do ISEL.
 
 Vogal suplente:
 
-Licenciada Maria Fernanda P. A. A. Veiga Ferreira, professora-adjunta do quadro do ISEL.
+Licenciada [nome], professora-adjunta do quadro do ISEL.
 
 3 de Janeiro de 2005. - A Presidente do Conselho Directivo, Maria Ana Carvalho Viana Baptista.

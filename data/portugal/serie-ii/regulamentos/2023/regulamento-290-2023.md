@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Regulamento n.º 290/2023
 
-Maria Cristina Andrade Pedra Costa, por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de abril de 2022 e publicitado pelo [Edital n.º 216/2022](https://diariodarepublica.pt/dr/detalhe/edital/216-2022-179671348), da mesma data, Vice-Presidente, torna público que a Câmara Municipal, em reunião ordinária de 16 de fevereiro de 2023 e a Assembleia Municipal em sessão ordinária de 24 de fevereiro do corrente ano, aprovaram o Regulamento do Apoio Municipal "Abrir Funchal", cujo teor se publica em anexo.
+[nome], por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de abril de 2022 e publicitado pelo [Edital n.º 216/2022](https://diariodarepublica.pt/dr/detalhe/edital/216-2022-179671348), da mesma data, Vice-Presidente, torna público que a Câmara Municipal, em reunião ordinária de 16 de fevereiro de 2023 e a Assembleia Municipal em sessão ordinária de 24 de fevereiro do corrente ano, aprovaram o Regulamento do Apoio Municipal "Abrir Funchal", cujo teor se publica em anexo.
 
 1 de março de 2023. - A Vice-Presidente, Maria Cristina Andrade Pedra Costa.
 
@@ -312,9 +314,9 @@ b) No âmbito do prémio "Abrir Funchal", apresentar as faturas e comprovativo d
 
 ###### Artigo 9.º — Pagamento
 
-1 - Após a assinatura do Termo de Aceitação, o beneficiário deverá enviar para o endereço eletrónico balcao.investidor@funchal.pt, sob pena de caducidade do apoio:
+1 - Após a assinatura do Termo de Aceitação, o beneficiário deverá enviar para o endereço eletrónico [número], sob pena de caducidade do apoio:
 
-a) No âmbito do apoio ao arrendamento, poderá enviar mensalmente o recibo eletrónico de renda, em cujo original deve previamente colocar a menção "Apoiado pelo Município do Funchal - Abrir Funchal", para o endereço balcao.investidor@funchal.pt, pelo período que durar o pagamento do apoio ou, em alternativa, enviar a totalidade dos recibos eletrónicos de renda, com a menção referida, até 30 dias seguidos após a data de emissão do recibo do pagamento do 6.º mês de renda, contemplado no apoio;
+a) No âmbito do apoio ao arrendamento, poderá enviar mensalmente o recibo eletrónico de renda, em cujo original deve previamente colocar a menção "Apoiado pelo Município do Funchal - Abrir Funchal", para o endereço [número], pelo período que durar o pagamento do apoio ou, em alternativa, enviar a totalidade dos recibos eletrónicos de renda, com a menção referida, até 30 dias seguidos após a data de emissão do recibo do pagamento do 6.º mês de renda, contemplado no apoio;
 
 b) No âmbito do prémio "Abrir Funchal", deverá apresentar as despesas efetivamente realizadas, enviando as cópias digitalizadas das respetivas faturas e comprovativos de pagamento, em cujo original deve previamente colocar a menção "Apoiado pelo Município do Funchal - Abrir Funchal".
 

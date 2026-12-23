@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1746064:por
 title: Deliberação n.º 655/2009
 short_title: null
-summary: Modalidade de mobilidade interna na categoria da enfermeira Maria Elena Noriega Machado Gomes Moutinho
+summary: Modalidade de mobilidade interna na categoria da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 655/2009
 
-Por deliberação das Entidades Competentes, foi autorizada a exercer funções, na modalidade de mobilidade interna na categoria, a Maria Elena Noriega Machado Gomes Moutinho, Enfermeira Graduada, do mapa de pessoal do Hospital do Barlavento Algarvio, para a Direcção-Geral da Saúde, ao abrigo dos artigos 59.º e 60.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, com efeitos a 1 de Janeiro de 2009. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação das Entidades Competentes, foi autorizada a exercer funções, na modalidade de mobilidade interna na categoria, a [nome], Enfermeira Graduada, do mapa de pessoal do Hospital do Barlavento Algarvio, para a Direcção-Geral da Saúde, ao abrigo dos artigos 59.º e 60.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, com efeitos a 1 de Janeiro de 2009. (Isento de fiscalização prévia do Tribunal de Contas)
 
 2 de Março de 2009. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.

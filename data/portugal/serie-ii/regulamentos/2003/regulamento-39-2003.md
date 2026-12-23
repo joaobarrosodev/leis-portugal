@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,7 +155,7 @@ A identificação dos activos que constituem as carteiras de investimento das em
 
 1 - Os valores mobiliários deverão ser identificados pela empresa de seguros ou pela entidade gestora de fundos de pensões através do respectivo código ISIN (International Securities Identification Number).
 
-2 - Sempre que a um valor mobiliário não esteja atribuído código ISIN, a sua identificação deve ser efectuada através de um dos seguintes códigos internacionalmente aceites: CUSIP (Committee on Uniform Securities Identification Procedures), SEDOL (Stock Exchange Daily Official List), SICOVAM (Societé Interprofessionnelle pour la compensation des Valeurs Mobilieres), VALOREN-Nummer (Swiss Exchange), Fonds Code (Amsterdam Stock Exchange) ou WPK (Wertpapier Kenn-nummer).
+2 - Sempre que a um valor mobiliário não esteja atribuído código ISIN, a sua identificação deve ser efectuada através de um dos seguintes códigos internacionalmente aceites: CUSIP (Committee on Uniform Securities Identification Procedures), SEDOL (Stock [nome]), SICOVAM ([nome] pour la compensation des [nome]), VALOREN-Nummer (Swiss Exchange), Fonds Code (Amsterdam Stock Exchange) ou WPK ([nome]).
 
 3 - Nos casos em que não seja possível identificar o valor mobiliário através de um dos códigos referidos nos números anteriores e um código atribuído pelo Instituto de Seguros de Portugal não se encontre na listagem disponibilizada no seu site (www.isp.pt), as empresas de seguros ou as entidades gestoras de fundos de pensões devem solicitar ao Instituto de Seguros de Portugal o código base a atribuir a esse activo, seguindo para o efeito os procedimentos descritos no artigo 6.º da presente norma.
 
@@ -187,29 +189,29 @@ Cada bloco acima referido terá de ter obrigatoriamente quatro caracteres, deven
 
 ###### Artigo 6.º — Pedido de codificação
 
-1 - A solicitação ao Instituto de Seguros de Portugal do código base de um valor mobiliário, nos termos do n.º 3 do artigo 3.º, deve ser efectuada pelas empresas de seguros ou entidades gestoras de fundos de pensões através do preenchimento do ficheiro "PED_COD#_RRR.xls", cujo formato consta do anexo 2 à presente norma, e da disponibilização da ficha técnica do activo a ser codificado.
+1 - A solicitação ao Instituto de Seguros de Portugal do código base de um valor mobiliário, nos termos do n.º 3 do artigo 3.º, deve ser efectuada pelas empresas de seguros ou entidades gestoras de fundos de pensões através do preenchimento do ficheiro "[nome]#_RRR.xls", cujo formato consta do anexo 2 à presente norma, e da disponibilização da ficha técnica do activo a ser codificado.
 
-2 - O pedido em questão deve ser efectuado através de e-mail para o endereço estatistica@isp.pt, cumprindo os seguintes requisitos:
+2 - O pedido em questão deve ser efectuado através de e-mail para o endereço [número], cumprindo os seguintes requisitos:
 
 a) Assunto do e-mail: "Pedido de codificação de activos";
 
-b) Incluir o ficheiro "PED_COD####_RRR.xls", fornecido pelo ISP, substituindo #### pelo código da empresa de seguros ou da entidade gestora de fundos de pensões e RRR por uma referência que identifique inequivocamente o pedido;
+b) Incluir o ficheiro "[nome]####_RRR.xls", fornecido pelo ISP, substituindo #### pelo código da empresa de seguros ou da entidade gestora de fundos de pensões e RRR por uma referência que identifique inequivocamente o pedido;
 
 c) Incluir as fichas técnicas dos valores mobiliários a codificar.
 
-3 - Caso não possam ser incluídos no e-mail os elementos referidos na alínea c) do n.º 2, os mesmos podem ser enviados ao Instituto de Seguros de Portugal por fax ou carta, sendo que neste caso deve constar a mesma referência que a inscrita no respectivo campo RRR existente no nome do ficheiro "PED_COD####_RRR.xls".
+3 - Caso não possam ser incluídos no e-mail os elementos referidos na alínea c) do n.º 2, os mesmos podem ser enviados ao Instituto de Seguros de Portugal por fax ou carta, sendo que neste caso deve constar a mesma referência que a inscrita no respectivo campo RRR existente no nome do ficheiro "[nome]####_RRR.xls".
 
-4 - A solicitação ao Instituto de Seguros de Portugal do código de uma nova entidade, nos termos do n.º 3 do artigo 5.º, deve ser efectuada pelas empresas de seguros ou entidades gestoras de fundos de pensões através de e-mail para o endereço estatistica@isp.pt, indicando no "Assunto" que se trata de um "Pedido de codificação de entidade" e identificando de forma clara e precisa a entidade em causa.
+4 - A solicitação ao Instituto de Seguros de Portugal do código de uma nova entidade, nos termos do n.º 3 do artigo 5.º, deve ser efectuada pelas empresas de seguros ou entidades gestoras de fundos de pensões através de e-mail para o endereço [número], indicando no "Assunto" que se trata de um "Pedido de codificação de entidade" e identificando de forma clara e precisa a entidade em causa.
 
 5 - Por forma a que as empresas de seguros ou entidades gestoras de fundos de pensões possam manter actualizados os códigos dos activos em carteira, os pedidos de codificação devem ser enviados ao Instituto de Seguros de Portugal no prazo máximo de 15 dias após a aquisição dos activos em causa e até ao final do 3.º dia útil após a data de referência do reporte.
 
-6 - O Instituto de Seguros de Portugal remeterá, no prazo máximo de 10 dias úteis, para o e-mail indicado pela empresa de seguros ou entidade gestora de fundos de pensões o ficheiro "PED_COD####_RRR.xls" preenchido com o código atribuído aos activos solicitados, ou a indicação do código atribuído à entidade, consoante o caso.
+6 - O Instituto de Seguros de Portugal remeterá, no prazo máximo de 10 dias úteis, para o e-mail indicado pela empresa de seguros ou entidade gestora de fundos de pensões o ficheiro "[nome]####_RRR.xls" preenchido com o código atribuído aos activos solicitados, ou a indicação do código atribuído à entidade, consoante o caso.
 
 ###### Artigo 7.º — Informação sobre novos terrenos e edifícios
 
 1 - A informação ao Instituto de Seguros de Portugal de novos terrenos e edifícios, nos termos do n.º 3 do artigo 4.º, deve ser efectuada pelas empresas de seguros, no prazo máximo de 15 dias após a sua aquisição, e até ao final do 3.º dia útil após a data de referência do reporte, através do preenchimento do ficheiro "Aquisição_Avaliação_Alienação Terr_Edif_ES####.xls", cujo formato consta do anexo 3 à presente norma.
 
-2 - A comunicação em questão deve ser efectuada através de e-mail para o endereço estatistica@isp.pt, cumprindo os seguintes requisitos:
+2 - A comunicação em questão deve ser efectuada através de e-mail para o endereço [número], cumprindo os seguintes requisitos:
 
 a) Assunto do e-mail: "Novo terreno ou edifício";
 

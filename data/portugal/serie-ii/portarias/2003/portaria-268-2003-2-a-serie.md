@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 Portaria n.º 268/2003 (2.ª série). - Considerando o disposto na primitiva redacção do n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, mantido transitoriamente em vigor por força do n.º 1 do artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e na alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e o estabelecido nos n.os 2, alínea a), 6 e 8 do artigo 32.º da citada [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado José Nuno Rangel Cid Proença, técnico superior principal do quadro de pessoal da Secretaria-Geral do Ministério da Segurança Social e do Trabalho, exerceu, continuadamente, entre 15 de Junho de 1992 e 1 de Janeiro de 2001 o cargo de presidente do conselho directivo do Centro Nacional de Pensões, cargo equiparado a director-geral, conforme o n.º 1 do artigo 6.º do [Decreto-Lei n.º 96/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-1992-523408), de 23 de Maio, na redacção conferida pelo artigo 1.º do [Decreto-Lei n.º 6/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1998-240017), de 13 de Janeiro;
+Considerando que o licenciado [nome], técnico superior principal do quadro de pessoal da Secretaria-Geral do Ministério da Segurança Social e do Trabalho, exerceu, continuadamente, entre 15 de Junho de 1992 e 1 de Janeiro de 2001 o cargo de presidente do conselho directivo do Centro Nacional de Pensões, cargo equiparado a director-geral, conforme o n.º 1 do artigo 6.º do [Decreto-Lei n.º 96/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-1992-523408), de 23 de Maio, na redacção conferida pelo artigo 1.º do [Decreto-Lei n.º 6/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1998-240017), de 13 de Janeiro;
 
 Considerando que o referido dirigente teria direito à criação do lugar de assessor, com efeitos reportados a 15 de Julho de 1995, por aplicação do disposto na primitiva redacção da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, com fundamento na cessação, naquela data, da comissão de serviço em que se encontrava nomeado à data da publicação do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, nos termos previstos no seu artigo 3.º, mantido em vigor pela alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 

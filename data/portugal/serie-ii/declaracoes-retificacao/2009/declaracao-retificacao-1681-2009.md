@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3261178:por
 title: Declaração de Rectificação n.º 1681/2009
 short_title: null
-summary: Rectifica o despacho relativo a Ana Paula Carvalhal Rodrigues no âmbito do primeiro movimento extraordinário de oficiais
-  de justiça de 2009
+summary: Rectifica o despacho relativo a [nome] no âmbito do primeiro movimento extraordinário de oficiais de justiça de 2009
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +88,9 @@ Declaração de rectificação n.º 1681/2009
 
 Por ter sido publicado com inexactidão no Diário da República, 2ª. Serie, n.º 69 de 08.04.09 o Aviso (extracto) n.º. 7728/2009, pág. 14269, rectifica-se que:
 
-Onde se lê "(...) Ana Paula Carvalhal Rodrigues(...)".
+Onde se lê "(...) [nome](...)".
 
-Deve ler-se: "(...) Ana Paula Carvalhal Rodrigues (...) mantém comissão de serviço extraordinária."
+Deve ler-se: "(...) [nome] (...) mantém comissão de serviço extraordinária."
 
 26 de Junho de 2009. - O Subdirector-Geral, João Calado Cabrita.
 

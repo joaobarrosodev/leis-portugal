@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ a) O director do Centro de Saúde;
 
 b) Um representante da Câmara Municipal;
 
-c) Um representante da Fundação José Relvas;
+c) Um representante da Fundação [nome];
 
 d) Um representante dos interesses dos utentes, eleito pela Assembleia Municipal.
 

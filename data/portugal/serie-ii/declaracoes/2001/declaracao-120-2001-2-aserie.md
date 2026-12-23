@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 3-7-2000 ... Centro Paroquial de Assistência da Freguesia de Pardilhó ... 3 000
 
-3-7-2000 ... Associação de Beneficência Augusto Gil... 5 000
+3-7-2000 ... Associação de Beneficência [nome]... 5 000
 
 3-7-2000 ... Centro Social e Paroquial de Almagreira... 2 500
 
@@ -128,7 +130,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 3-7-2000 ... Associação de Solidariedade Social de Contenças de Baixo ... 3 000
 
-3-7-2000 ... Associação Luís Pereira da Mota ... 8 600
+3-7-2000 ... Associação [nome] ... 8 600
 
 3-7-2000 ... Obra "O Nazareno" ... 2 500
 
@@ -136,7 +138,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 21-8-2000 ... Associação de Assistência Social Evangélica 4 900
 
-21-8-2000 ... Associação Cultural e Recreativa de Bouça Cova ... 6 000
+21-8-2000 ... Associação Cultural e Recreativa de [nome] ... 6 000
 
 21-8-2000 ... Centro Social do Exército de Salvação - Lar Novo Mundo ... 2 800
 
@@ -152,11 +154,11 @@ Data ... Entidade promotora ... Montante (em contos)
 
 22-8-2000 ... Centro de Intervenção Cultural de Palmeira de Faro ... 3 000
 
-22-8-2000 ... Centro de Dia N.ª Sr.ª da Graça de Degolados ... 10 000
+22-8-2000 ... Centro de Dia N.ª Sr.ª da [nome] ... 10 000
 
 22-8-2000 ... UIPSS - Secretariado Regional de Bragança ... 12 000
 
-22-8-2000 ... Associação de Idosos e Reformados de N.ª Sr.ª da Graça do Divor ... 2 700
+22-8-2000 ... Associação de Idosos e Reformados de N.ª Sr.ª da [nome] ... 2 700
 
 22-8-2000 ... Santa Casa da Misericórdia de Nisa ... 4 400
 
@@ -164,19 +166,19 @@ Data ... Entidade promotora ... Montante (em contos)
 
 22-8-2000 ... Centro Social e Paroquial de Torroselo ... 3 550
 
-22-8-2000 ... Fundação Manuel Gerardo de Sousa e Castro ... 6 400
+22-8-2000 ... Fundação [nome] ... 6 400
 
 5-9-2000 ... ANDDEM - Associação Nacional de Desporto p/ a Deficiência Mental ... 13 300
 
 22-8-2000 ... UIPSS - Secretariado Regional de Bragança ... 3 000
 
-3-7-2000 ... Centro Social Júlio Antunes ... 6 000
+3-7-2000 ... Centro Social [nome] ... 6 000
 
-7-9-2000 ... Centro Social Cultural e Recreativo de Travanca ... 2 700
+7-9-2000 ... Centro Social Cultural e Recreativo [nome] ... 2 700
 
 7-9-2000 ... Santa Casa da Misericórdia de Soalheira ... 2 960
 
-7-9-2000 ... Fundação Aurora Ressurreição Coelho Borges ... 4 000
+7-9-2000 ... Fundação [nome] ... 4 000
 
 7-9-2000 ... APPACDM - Delegação de Moura ... 6 700
 
@@ -212,7 +214,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 29-12-2000 ... Santa Casa da Misericórdia de Alenquer ... 2 932
 
-29-12-2000 ... Centro Social e Paroquial Padre António Augusto Machado ... 2 932
+29-12-2000 ... Centro Social e Paroquial [nome] ... 2 932
 
 29-12-2000 ... Instituto das Irmãs Missionárias N.ª S.ª de Fátima - Casa Três Pastorinhos ... 2 932
 
@@ -220,7 +222,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 29-12-2000 ... Santa Casa da Misericórdia de Torre de Vinhais ... 2 932
 
-29-12-2000 ... ACRT - Associação Cultural e Recreativa de Travassos ... 2 932
+29-12-2000 ... ACRT - Associação Cultural e Recreativa [nome] ... 2 932
 
 29-12-2000 ... Instituto de Apoio à Comunidade do Forte da Casa ... 7 435
 
@@ -254,13 +256,13 @@ Data ... Entidade promotora ... Montante (em contos)
 
 29-12-2000 ... Centro Social e Cultural de Carreço ... 5 000
 
-29-12-2000 ... ARCIL - Associação p/ a Recuperação de Cidadãos Inadaptados da Lousã ... 5 000
+29-12-2000 ... ARCIL - Associação p/ a Recuperação de Cidadãos [nome] ... 5 000
 
 29-12-2000 ... APPACDM - Núcleo do Porto ... 5 000
 
 29-12-2000 ... Santa Casa da Misericórdia de Setúbal ... 3 000
 
-29-12-2000 ... Fundação Esperança Viva ... 3 000
+29-12-2000 ... Fundação [nome] ... 3 000
 
 29-12-2000 ... Centro de Solidariedade Social de Adémia ... 3 000
 
@@ -270,7 +272,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 29-12-2000 ... Associação Portuguesa para Protecção aos Deficientes Autistas ... 11 700
 
-29-12-2000 ... Fundação Adolfo Vieira de Brito ... 3 400
+29-12-2000 ... Fundação [nome] ... 3 400
 
 29-12-2000 ... Liga Portuguesa de Profilaxia Social ... 6 000
 
@@ -312,7 +314,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 7-9-2000 ... Centro Social de Vila Maior ... 19 000
 
-7-9-2000 ... Fundação Betânia ... 2 870
+7-9-2000 ... [nome] ... 2 870
 
 14-9-2000 ... Associação Portuguesa de Paralisia Cerebral - Núcleo Regional do Norte ... 5 000
 
@@ -340,11 +342,11 @@ União das Misericórdias Portuguesas ... 48 323
 
 2-11-2000 ... Instituto de Apoio à Comunidade do Forte da Casa ... 27 000
 
-2-11-2000 ... Caritas Diocesana de Viseu ... 7 000
+2-11-2000 ... [nome] ... 7 000
 
 2-11-2000 ... Casa da Freguesia de Cedovim ... 2 880
 
-2-11-2000 ... Caritas Diocesana de Coimbra - Casa Paroquial da Freguesia do Beco ... 5 000
+2-11-2000 ... [nome] - Casa Paroquial da Freguesia do Beco ... 5 000
 
 2-11-2000 ... Associação Unidos de Cabo Verde ... 2 500
 
@@ -380,7 +382,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 4-12-2000 ... ACARPS - Associação Comunitária da Amadora para a Reabilitação Psico-Social ... 2 500
 
-4-12-2000 ... Fundação António Aleixo ... 5 000
+4-12-2000 ... Fundação [nome] ... 5 000
 
 4-12-2000 ... Fundação O Século ... 25 000
 
@@ -394,11 +396,11 @@ União das Misericórdias Portuguesas ... 48 323
 
 4-12-2000 ... Centro Social e Paroquial de Santo António de Talhas ... 3 000
 
-4-12-2000 ... Fundação Maria Inácia Vogado Perdigão Silva ... 2 500
+4-12-2000 ... Fundação [nome] ... 2 500
 
-4-12-2000 ... Centro Social e Paroquial de S. Jacinto ... 5 000
+4-12-2000 ... Centro Social e Paroquial de [nome] ... 5 000
 
-4-12-2000 ... Associação Refúgio Aboim Ascensão ... 7 100
+4-12-2000 ... Associação Refúgio [nome] ... 7 100
 
 4-12-2000 ... Liga dos Amigos de Santo Estevão ... 5 000
 
@@ -446,7 +448,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... ASCUDT - Associação Sócio-Cultural dos Deficientes de Trás-os-Montes ... 5 196
 
-29-12-2000 ... Instituto Social Cristão Pina Ferraz ... 2 239
+29-12-2000 ... Instituto Social [nome] ... 2 239
 
 29-12-2000 ... Centro Social e Paroquial da Moita ... 5 196
 
@@ -520,7 +522,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Santa Casa da Misericórdia de S. Pedro do Sul ... 2 932
 
-29-12-2000 ... Fundação José Nunes Martins ... 2 932
+29-12-2000 ... Fundação [nome] ... 2 932
 
 29-12-2000 ... AEDA - Associação para Emprego de Deficientes no Alentejo ... 2 932
 
@@ -532,7 +534,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 6-7-2000 ... Centro Apoio a Idosos de Portimão ... 9 000
 
-6-7-2000 ... Centro Solid. Imaculada Conceição ... 8 000
+6-7-2000 ... Centro Solid. [nome] ... 8 000
 
 6-7-2000 ... Centro Ocupação Infantil de Pinhal Novo ... 9 000$
 
@@ -540,19 +542,19 @@ União das Misericórdias Portuguesas ... 48 323
 
 6-7-2000 ... Centro Soc. Paroq. Larinho ... 3 300
 
-6-7-2000 ... Centro Soc. Paroq. N.ª Sr.ª Encarnação de Vilarelho ... 3 000
+6-7-2000 ... Centro Soc. Paroq. N.ª Sr.ª [nome] ... 3 000
 
 6-7-2000 ... Centro Soc. Paroq. S. Miguel ... 2 400
 
 6-7-2000 ... CERCIAGO - Coop. Educ. Reab. Crian. Inadapt. Sines Sant. Cacém ... 4 000
 
-6-7-2000 ... Fundação St. António - Marco Canaveses ... 4 500
+6-7-2000 ... Fundação St. [nome] - [nome] ... 4 500
 
-6-7-2000 ... Assoc. Beneficência Popular Gouveia ... 8 000
+6-7-2000 ... Assoc. Beneficência [nome] ... 8 000
 
 6-7-2000 ... Assoc. p/ Prazer de Viver - Saúde Cultura e Vida ... 12 000
 
-6-7-2000 ... Assoc. Solid. Soc. Desenv. St.ª Margarida da Serra - Flor Serra ... 9 000
+6-7-2000 ... Assoc. Solid. Soc. Desenv. St.ª [nome] - Flor Serra ... 9 000
 
 6-7-2000 ... Centro Soc. Paroq. Junqueira ... 22 000
 
@@ -562,7 +564,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 6-7-2000 ... Centro Soc. St.ª Susana ... 3 000
 
-6-7-2000 ... Grupo Cult. Recreativo Martim de Freitas ... 6 500
+6-7-2000 ... Grupo Cult. Recreativo [nome] ... 6 500
 
 6-7-2000 ... Instituto Ferroviários ... 2 900
 
@@ -598,15 +600,15 @@ União das Misericórdias Portuguesas ... 48 323
 
 30-8-2000 ... Assoc. Solid. Humanitária Monte Cordova ... 22 000
 
-30-8-2000 ... Caritas Diocesana Bragança ... 18 000
+30-8-2000 ... [nome] ... 18 000
 
-30-8-2000 ... Caritas Paroquial N.ª Sr.ª Conceição de Vila Viçosa ... 12 000
+30-8-2000 ... [nome] N.ª Sr.ª [nome] ... 12 000
 
 30-8-2000 ... O Catraio - Centro Soc. Catraia de Assequins ... 2 400
 
 30-8-2000 ... Centro Soc. N.ª Sr.ª da Alegria ... 2 900
 
-30-8-2000 ... Centro Soc. Paroq. D. Manuel Vieira Matos ... 2 800
+30-8-2000 ... Centro Soc. Paroq. [nome] ... 2 800
 
 30-8-2000 ... Centro Soc. Paroq. Lavos ... 3 500
 
@@ -614,17 +616,17 @@ União das Misericórdias Portuguesas ... 48 323
 
 30-8-2000 ... COOPMEL - Coop. Mista de Ensino do Laranjeiro, CRL ... 8 000
 
-30-8-2000 ... Fundação João Gonçalves Júnior ... 8 000
+30-8-2000 ... Fundação [nome] ... 8 000
 
-30-8-2000 ... Obra Soc. Padre Miguel ... 12 000
+30-8-2000 ... Obra Soc. [nome] ... 12 000
 
-30-8-2000 ... Obra Soc. do Sagrado Coração de Maria ... 8 000
+30-8-2000 ... Obra Soc. do [nome] ... 8 000
 
 30-8-2000 ... St.ª Casa Misericórdia Ponte da Barca ... 7 500
 
 30-8-2000 ... St.ª Casa Misericórdia Riba d'Ave ... 10 000
 
-30-8-2000 ... Assoc. Promo. Soc. Habitantes Freg. de Vide - D. Guiomar Alm ... 3 500
+30-8-2000 ... Assoc. Promo. Soc. Habitantes Freg. de Vide - [nome] ... 3 500
 
 3-10-2000 ... Assoc. do Campo ... 2 400
 
@@ -652,7 +654,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 3-10-2000 ... Centro Soc. Paroq. Curvos ... 2 900
 
-3-10-2000 ... Centro Soc. João Paulo II ... 2 200
+3-10-2000 ... Centro Soc. [nome] ... 2 200
 
 3-10-2000 ... Centro Soc. Paroq. Cristelo ... 2 500
 
@@ -678,9 +680,9 @@ União das Misericórdias Portuguesas ... 48 323
 
 13-10-2000 ... Casa Povo Alvalade ... 3 000
 
-13-10-2000 ... Centro Soc. Maria da Glória Almeida Pinho ... 4 200
+13-10-2000 ... Centro Soc. [nome] ... 4 200
 
-13-10-2000 ... Centro Soc. Paroq. St.º André de Molares ... 3 900
+13-10-2000 ... Centro Soc. Paroq. St.º [nome] ... 3 900
 
 13-10-2000 ... Centro Soc. Paroq. Gilmonde ... 12 500
 
@@ -700,11 +702,11 @@ União das Misericórdias Portuguesas ... 48 323
 
 31-10-2000 ... Assoc. p/ Reabilitação Integração da Ajuda e Oeiras ... 7 000
 
-31-10-2000 ... Caritas Paroquial Vila Franca de Xira ... 15 000
+31-10-2000 ... [nome] Vila Franca de Xira ... 15 000
 
 31-10-2000 ... Centro Paroq. Bem-Estar Soc. Corroios, Miratejo, Vale Milhaços ... 16 000
 
-31-10-2000 ... Centro Soc. Paroq. N.ª Sr.ª Conceição da Branca ... 8 000
+31-10-2000 ... Centro Soc. Paroq. N.ª Sr.ª [nome] ... 8 000
 
 31-10-2000 ... Centro Soc. Interparoquial Campos, Ruivães e Salamonde ... 2 700
 
@@ -714,7 +716,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 31-10-2000 ... Centro Soc. Paroq. Nuno Álvares Pereira ... 11 000
 
-31-10-2000 ... Centro Soc. Paroq. S. Bento e S. Francisco ... 18 000
+31-10-2000 ... Centro Soc. Paroq. [nome] ... 18 000
 
 31-10-2000 ... Coop. Reeducação e Apoio a Crian. Excepcional de Portimão ... 10 000
 
@@ -736,7 +738,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 21-11-2000 ... Assoc. Reformados Pensionistas e Idosos de S. Teotónio ... 15 000
 
-21-11-2000 ... Assoc. Rec. Cultural Águeda Arca do Botareu ... 3 200
+21-11-2000 ... Assoc. Rec. Cultural [nome] ... 3 200
 
 21-11-2000 ... Casa Povo Telões ... 3 200
 
@@ -754,7 +756,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 21-11-2000 ... Comissão Melhoramentos Concelho Sousel ... 11 000
 
-21-11-2000 ... Lar Júlio Alcântara Botelho ... 8 000
+21-11-2000 ... Lar [nome] ... 8 000
 
 21-11-2000 ... St.ª Casa Misericórdia de Alegrete ... 13 000
 
@@ -764,7 +766,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 21-11-2000 ... União Refor. Pensionistas Idosos Conc. de Almada - URPICA ... 8 000
 
-28-11-2000 ... Alma Alentejana - Assoc. p/ Desenv. Coop. e Solid. Social ... 10 000
+28-11-2000 ... [nome] - Assoc. p/ Desenv. Coop. e Solid. Social ... 10 000
 
 14-12-2000 ... Amigos dos Pequeninos de Silves ... 7 500
 
@@ -780,13 +782,13 @@ União das Misericórdias Portuguesas ... 48 323
 
 14-12-2000 ... Casa Povo Abela ... 4 000
 
-14-12-2000 ... Centro Assist. Anita Pina Calado ... 8 000
+14-12-2000 ... Centro Assist. [nome] ... 8 000
 
 14-12-2000 ... Centro Bem-Estar Social Arronches ... 22 000
 
 14-12-2000 ... Centro Bem-Estar Soc. da Malhada Sorda ... 5 000
 
-14-12-2000 ... Centro Dia St.ª Ana da Azinha ... 8 000
+14-12-2000 ... Centro Dia St.ª [nome] ... 8 000
 
 14-12-2000 ... Centro Paroq. Assist. N.ª Sr.ª das Dores de Paul ... 8 000
 
@@ -808,13 +810,13 @@ União das Misericórdias Portuguesas ... 48 323
 
 14-12-2000 ... Centro Soc. Paroq. Areosa ... 4 500
 
-14-12-2000 ... Centro Soc. Paroq. Padre Abílio Mendes ... 4 000
+14-12-2000 ... Centro Soc. Paroq. [nome] ... 4 000
 
 14-12-2000 ... Centro Soc. Paroq. N.ª Sr.ª das Dores ... 6 700
 
-14-12-2000 ... Centro Soc. Paroq. N.ª Sr.ª Luz ... 5 000
+14-12-2000 ... Centro Soc. Paroq. N.ª Sr.ª [nome] ... 5 000
 
-14-12-2000 ... Centro Soc. Paroq. St.ª Eulália de Pinelo ... 3 400
+14-12-2000 ... Centro Soc. Paroq. St.ª [nome] ... 3 400
 
 14-12-2000 ... Centro Soc. Paroq. S. Miguel de Frechas ... 12 500
 
@@ -824,19 +826,19 @@ União das Misericórdias Portuguesas ... 48 323
 
 14-12-2000 ... Cruz Vermelha Portuguesa - Delegação de Beja ... 25 000
 
-14-12-2000 ... Florinhas do Vouga ... 3 500
+14-12-2000 ... [nome] do Vouga ... 3 500
 
-14-12-2000 ... Fundação D. Laura dos Santos ... 8 000
+14-12-2000 ... Fundação [nome] ... 8 000
 
-14-12-2000 ... Fundação Infantário D. Anita ... 6 000
+14-12-2000 ... Fundação [nome] ... 6 000
 
 14-12-2000 ... Grupo de Acção Social de S. Vicente de Pereira ... 3 500
 
 14-12-2000 ... Horizonte - Centro Reabilitação Psicossocial ... 2 200
 
-14-12-2000 ... IRIS - Instituto Reab. Integ. Soc. - Agrinha Nogueira ... 5 000
+14-12-2000 ... IRIS - Instituto Reab. Integ. Soc. - [nome] ... 5 000
 
-14-12-2000 ... Lar Maria Droste ... 6 500
+14-12-2000 ... Lar [nome] ... 6 500
 
 14-12-2000 ... Liga Amigos Aguada Cima, LAAC ... 17 000
 
@@ -844,7 +846,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 14-12-2000 ... Núcleo de Educação da Criança Inadaptada ... 5 000
 
-14-12-2000 ... Patronato St.º António ... 4 000
+14-12-2000 ... Patronato St.º [nome] ... 4 000
 
 14-12-2000 ... St.ª Casa Misericórdia Batalha ... 12 000
 
@@ -856,15 +858,15 @@ União das Misericórdias Portuguesas ... 48 323
 
 14-12-2000 ... Fundação Champagnet ... 12 000
 
-14-12-2000 ... Famílias Desalojadas Vitimas Intempéries ... 3 000
+14-12-2000 ... Famílias [nome] ... 3 000
 
 29-12-2000 ... Assoc. Soc. Cult. Humanitária da Atalaia ... 35 000
 
 29-12-2000 ... Assoc. Humanitária e Bem-Fazer S. Paulo ... 3 200
 
-29-12-2000 ... Assoc. Jardins Escolas João Deus - Alhadas ... 6 000
+29-12-2000 ... Assoc. Jardins Escolas [nome] - Alhadas ... 6 000
 
-29-12-2000 ... Assoc. Jardins Escolas João Deus - S. Bartolomeu Messines ... 4 500
+29-12-2000 ... Assoc. Jardins Escolas [nome] - S. Bartolomeu Messines ... 4 500
 
 29-12-2000 ... Assoc. Melhoramentos de Azevo ... 6 000
 
@@ -874,21 +876,21 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Centro Infantil N.ª Senhora da Saúde ... 14 000
 
-29-12-2000 ... Centro Lúdico Cult. Soc. Vilar Formoso ... 3 500
+29-12-2000 ... Centro Lúdico Cult. Soc. [nome] ... 3 500
 
 29-12-2000 ... Centro Soc. Paroq. Parada ... 4 500
 
-29-12-2000 ... Centro Soc. Paroq. St.ª Cruz Bispo ... 20 000
+29-12-2000 ... Centro Soc. Paroq. St.ª [nome] ... 20 000
 
 29-12-2000 ... Centro Soc. Paroq. Torrão ... 9 000
 
-29-12-2000 ... Assoc. Obras Sociais de S. Vicente Paulo ... 3 000
+29-12-2000 ... Assoc. Obras Sociais de [nome] ... 3 000
 
 29-12-2000 ... MAPADI - Mov. Apoio Pais Amig. Dim. Intelectual ... 13 500
 
 29-12-2000 ... Assoc. Port. p/ Direito dos Menores e da Família ... 11 250
 
-29-12-2000 ... Fundação do Padre Manuel Pereira e Pinho e Irmã ... 2 800
+29-12-2000 ... Fundação do [nome] ... 2 800
 
 29-12-2000 ... Assoc. Cult. Rec. Cabreiros ... 4 000
 
@@ -958,7 +960,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Santa Casa da Misericórdia de Lisboa ... 3 446
 
-29-12-2000 ... Associação Protectora Florinhas da Rua ... 4 416
+29-12-2000 ... Associação [nome] ... 4 416
 
 29-12-2000 ... Junta de Freguesia da Ajuda ... 9 869
 
@@ -970,7 +972,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Associação Desenvolvimento Integrado do Concelho de Espinho ... 40 000
 
-29-12-2000 ... Florinhas do Vouga ... 16 800
+29-12-2000 ... [nome] do Vouga ... 16 800
 
 29-12-2000 ... Santa Casa da Misericórdia de Sever do Vouga ... 11 150
 
@@ -994,11 +996,11 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Santa Casa da Misericórdia de Ferreira do Alentejo ... 25 000
 
-29-12-2000 ... Lar Frei Manuel das Entradas ... 3 000
+29-12-2000 ... Lar [nome] ... 3 000
 
 29-12-2000 ... Centro Social e Paroquial Santo Condestável ... 20 000
 
-29-12-2000 ... Fundação António Meireles ... 28 982
+29-12-2000 ... Fundação [nome] ... 28 982
 
 29-12-2000 ... Santa Casa da Misericórdia de Vimioso ... 30 364
 
@@ -1020,7 +1022,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Santa Casa da Misericórdia de Arganil ... 11 754
 
-29-12-2000 ... Fundação AMI - Coimbra ... 14 450
+29-12-2000 ... [nome] - Coimbra ... 14 450
 
 29-12-2000 ... APPACDM de Poiares ... 19 262
 
@@ -1064,7 +1066,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Santa Casa da Misericórdia de Mêda ... 20 000
 
-29-12-2000 ... Centro de Assistência e Integração Social de Vilar Formoso ... 18 000
+29-12-2000 ... Centro de Assistência e Integração Social de [nome] ... 18 000
 
 29-12-2000 ... Santa Casa da Misericórdia de Figueira de Castelo Rodrigo ... 7 000
 
@@ -1092,7 +1094,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Santa Casa da Misericórdia de Vera Cruz de Gondomar ... 11 509
 
-29-12-2000 ... OBER - Obra de Bem Estar Rural de Baião ... 18 000
+29-12-2000 ... OBER - Obra de Bem Estar Rural [nome] ... 18 000
 
 29-12-2000 ... ADEIMA - Associação pelo Desenvolvimento Integrado de Matosinhos ... 58 286
 
@@ -1134,7 +1136,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Irmandade N. Sr.ª da Misericórdia de Cerca ... 2 835
 
-29-12-2000 ... Caritas Diocesana de Viseu ... 26 000
+29-12-2000 ... [nome] ... 26 000
 
 29-12-2000 ... Câmara Municipal de Penalva do Castelo ... 20 000
 
@@ -1156,7 +1158,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Associação de Emergência Social ... 34 827
 
-29-12-2000 ... Associação Vida Cristã de Filadélfia ... 50 000
+29-12-2000 ... Associação Vida [nome] ... 50 000
 
 29-12-2000 ... Associação Desenvolvimento Emprego Concelho de Vila Franca de Xira ... 23 446
 
@@ -1166,7 +1168,7 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Centro Social Exército de Salvação ... 30 000
 
-29-12-2000 ... Fundação AMI - Lisboa ... 9 800
+29-12-2000 ... [nome] - Lisboa ... 9 800
 
 29-12-2000 ... Associação p/ Inserção Sócio-Cultural Prof. Família ... 20 299
 
@@ -1182,6 +1184,6 @@ União das Misericórdias Portuguesas ... 48 323
 
 29-12-2000 ... Liga de Deficientes Motores ... 5 000
 
-29-12-2000 ... Centro Social e Paroquial de St.º António de Campolide ... 5 000
+29-12-2000 ... Centro Social e Paroquial de St.º [nome] ... 5 000
 
 29 de Março de 2001. - O Vogal do Conselho Directivo, Raul Jorge Correia Esteves.

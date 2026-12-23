@@ -33,7 +33,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:212839648:por#n-3'
     detail: 3 - É revogada a [Deliberação n.º 1002/2022], publicada no Diário da República n.º 181, 2.ª série, de 19 de setembro
       de 2022.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,39 +132,39 @@ validation:
 
 1.1.2 - Competência para a autorização de despesas até ao limite de 30.000,00 (euro).
 
-1.2 - Delegar, com a faculdade de subdelegar, na Vogal do Conselho Diretivo Margarida Sofia de Sousa Guerreiro de Almeida Matias:
+1.2 - Delegar, com a faculdade de subdelegar, na Vogal do Conselho Diretivo [nome]:
 
 1.2.1 - Todas as competências para o exercício dos poderes de direção, excluindo o disciplinar, relacionadas com as áreas de Assuntos Jurídicos, de Extinção de Direitos e do Sistema de Gestão da Qualidade;
 
 1.2.2 - Competência para a autorização de despesas até ao limite de 20.000,00 (euro).
 
-1.3 - Delegar, com a faculdade de subdelegar, no Vogal do Conselho Diretivo Fernando Manuel da Cruz Marta:
+1.3 - Delegar, com a faculdade de subdelegar, no Vogal do Conselho Diretivo [nome]:
 
 1.3.1 - Todas as competências para o exercício dos poderes de direção, excluindo o disciplinar, relacionadas com a área de Sistemas Informáticos, de Apoio ao Cliente e do Boletim da Propriedade Industrial.
 
 1.3.2 - Competência para a autorização de despesas até ao limite de 20.000,00 (euro).
 
-1.4 - Designar a Vogal do Conselho Diretivo Margarida Sofia de Sousa Guerreiro de Almeida Matias para substituir a Presidente do Conselho Diretivo, nas suas ausências, faltas e impedimentos.
+1.4 - Designar a Vogal do Conselho Diretivo [nome] para substituir a Presidente do Conselho Diretivo, nas suas ausências, faltas e impedimentos.
 
 1.5 - Determinar que nas ausências, faltas e impedimentos de um dos vogais do Conselho Diretivo as competências nele delegadas são exercidas pela Presidente do Conselho Diretivo.
 
 2 - O Conselho Diretivo subdelega nos seguintes dirigentes intermédios:
 
-2.1 - No Diretor da Direção de Marcas e Patentes, André Filipe do Espírito Santo Robalo:
+2.1 - No Diretor da Direção de Marcas e Patentes, [nome]:
 
 2.1.1 - As competências decisórias que foram delegadas na Presidente do Conselho Diretivo, Ana Margarida Rebelo de Andrade Moura Soares Bandeira, quanto a essa Direção, concretamente no âmbito dos direitos da propriedade industrial.
 
-2.2 - Na Diretora da Direção de Organização e Gestão, Maria João Lampreia Gonçalves:
+2.2 - Na Diretora da Direção de Organização e Gestão, [nome]:
 
 2.2.1 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas na Presidente do Conselho Diretivo, Ana Margarida Rebelo de Andrade Moura Soares Bandeira, para as áreas de Recursos Humanos.
 
 2.2.2 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas na Presidente do Conselho Diretivo, Ana Margarida Rebelo de Andrade Moura Soares Bandeira, para as áreas de Gestão Financeira, podendo autorizar a realização de despesas de funcionamento até ao limite de 10.000 euros.
 
-2.2.3 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas no Vogal do Conselho Diretivo Fernando Manuel da Cruz Marta, para a área de Apoio ao Cliente.
+2.2.3 - As competências decisórias próprias do funcionamento corrente do INPI que foram delegadas no Vogal do Conselho Diretivo [nome], para a área de Apoio ao Cliente.
 
-2.3 - No Diretor da Direção de Extinção de Direitos, Rui Jorge Pereira Solnado Tavares da Cruz:
+2.3 - No Diretor da Direção de Extinção de Direitos, [nome]:
 
-2.3.1 - As competências decisórias que foram delegadas na Vogal do Conselho Diretivo Margarida Sofia de Sousa Guerreiro de Almeida Matias, quanto a essa Direção, concretamente no âmbito dos pedidos de invalidades e dos pedidos de declaração de caducidade.
+2.3.1 - As competências decisórias que foram delegadas na Vogal do Conselho Diretivo [nome], quanto a essa Direção, concretamente no âmbito dos pedidos de invalidades e dos pedidos de declaração de caducidade.
 
 3 - É revogada a [Deliberação n.º 417/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/417-2019-122056788), de 4 de março, publicada no Diário da República, 2.ª série, n.º 70, de 9 de abril de 2019, alterada pela [Deliberação n.º 342/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/342-2020-129967821), de 18 de fevereiro, publicada no Diário da República n.º 47, 2.ª série, de 6 de março de 2020, [Deliberação n.º 941/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/941-2020-143885987), de 26 de agosto, publicada no Diário da República n.º 189, 2.ª série, de 28 de setembro de 2020, [Deliberação n.º 360/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/360-2021-161291912), de 25 de março, publicada no Diário da República n.º 71, 2.ª série, de 13 de abril de 2021, e [Deliberação n.º 456/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/456-2022-181975282), de 1 de abril, publicada no Diário da República n.º 72, 2.ª série, de 12 de abril de 2022.
 

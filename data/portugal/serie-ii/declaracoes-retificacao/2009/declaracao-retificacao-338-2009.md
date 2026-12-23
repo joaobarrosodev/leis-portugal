@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 338/2009
 
 Por ter saído com inexactidão, no Diário da República n.º 10, 2.ª série de 2009-01-15, pag. 2202 o despacho (extracto) n.º 2098/2009, onde se lê:
 
-«Maria do Carmo Silva Pires Mendes Sousa ... provida definitivamente na categoria de Inspector Principal...»
+«[nome] ... provida definitivamente na categoria de Inspector Principal...»
 
 deve ler-se:
 
-«Maria do Carmo Silva Pires Mendes Sousa ... provida definitivamente na categoria de Inspector Superior...»
+«[nome] ... provida definitivamente na categoria de Inspector Superior...»
 
 (Não carece de fiscalização prévia do Tribunal de Contas)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ Onde se lê "...Habilitações Literárias - Licenciatura em Eng.ª Civil, Eng.�
 
 Deverá ler-se "...Habilitações Literárias - Licenciatura em Eng.ª Civil, Eng.ª do Ambiente, Eng.ª Biofísica, Arquitectura, Arquitectura Paisagista, Urbanismo e Geografia e Planeamento Regional (Ref. A) e Licenciatura em Eng.ª Civil, Gestão, Eng.ª de Máquinas, Eng.ª Florestal e Desporto (Ref. B)..."
 
-5 de Março de 2009. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento de Administração Geral, Maria Paula Cordeiro Ascensão.
+5 de Março de 2009. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento de Administração Geral, [nome].
 
 301493976

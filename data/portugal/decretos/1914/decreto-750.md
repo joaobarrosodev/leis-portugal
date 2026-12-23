@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/750-1914-486326
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/750-1914-486326
+  content_url: https://files.diariodarepublica.pt/1s/1914/08/14000/06590660.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:29:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 398345036b29387768cb0e62f8bfbe31ba45e8f01fe92303d5a423e1b02fd21a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:29:28Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 750
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/14000/06590660.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/14000/06590660.pdf)
+
+Sob proposta do Ministro do Interior e em virtude da autorização concedida no artigo 4.º n.º 3.º do artigo 6.º da lei orçamental de 30 de Junho de 1913: hei por bem decretar que no Ministério das Finanças, cumpridos os preceitos estabelecidos no § 3.º do artigo 34.º da Jei de 9 de Setembro de 1908, seja aberto um crédito especial da quantia de 1:500.000$ a favor do Ministério do Interior, para ocorrer ao pagamento das despesas a que, nos termos da citada lei de 30 de Junho de 1913, se destina o correspondente empréstimo realizado com a Caixa Geral de Depósitos em 26 de Junho de 1914.
+
+A referida quantia será inscrita no orçamento da despesa extraordinária para o segundo dos indicados Ministérios, fixada por lei de 30 de Junho de 1914, c ficará constituindo o capítulo 3.º com a seguinte aplicação : Para satisfação do deficit da gerência de
+
+1912-1913 do hospital de S. José. . . * 70.933$46 Para a construção do manicómio Bombarda em Lisboa . cc cc. cc... 7:00.000800 Para a construção duma maternidade em
+
+Lisbon... clcllll.l.... 250.000$00 Para construção duni hospital de alicnados em Coimbra. . cc... 0. 919.066$54 Auxílio para a remodelação e alargamento dos serviços do hospital do S. Marcos em Braga. . cc cc... 150.000$00 ' Para instalação de aquecimento nos hos- = tais do Estado. . . cc. cc... 110.0003500
+
+Potal. . . . . 1:500.000$00 mia meme
+
+Nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894 e da alínea a) do n.º 2.º do artigo 6.º. do decreto-lei 'de 11 de Abril de 1911, o presente de-' creto foi visado pelo Conselho Superior da Administração Financeira do Estado c registado na Direcção Geral da Contabilidade Pública. |
+
+Os Ministros de todas as repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno ' da República, e publicado em 12 de Agosto de 1914.= Manuel de Arriaga = Bernardino Machado = Eduardo Mugusto dê Sousa Monteiro — António dos. Santos Lucas = António Júlio da Costa. Pereira de Eçu== Augusto Eduardo Neuparth=A. Freire de Andrade==João Maria de Almeida Lima == Alfredo Augusto Lisboa de Lima== José de Matos Sobral Cid.

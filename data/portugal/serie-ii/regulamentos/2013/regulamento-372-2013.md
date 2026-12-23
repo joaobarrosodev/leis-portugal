@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Alterações ao Regulamento Municipal das Compensações Devidas pela Perequação Compensatória e Fundo de Compensação do Plano de Urbanização da Meia Praia
 
-Célia de Fátima da Assunção Correia, chefe de divisão de Suporte Técnico e Administrativo:
+[nome], chefe de divisão de Suporte Técnico e Administrativo:
 
 Faz público que, sob proposta da Câmara aprovada na reunião pública ordinária realizada em 21 de agosto de 2013, a Assembleia Municipal de Lagos, na sua primeira reunião da sessão ordinária de setembro de 2013, realizada em 9 de setembro de 2013, aprovou as alterações ao Regulamento Municipal das Compensações Devidas pela Perequação Compensatória e Fundo de Compensação do Plano de Urbanização da Meia Praia.
 

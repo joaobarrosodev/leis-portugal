@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13664-1951-584030
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13664-1951-584030
+  content_url: https://files.diariodarepublica.pt/1s/1951/09/18100/07840784.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:54:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4a2d7001cdb67bcd71655899453d9a142fe57d4eed4b70a944c5c01010859b28
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:54:02Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13664
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/09/18100/07840784.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/09/18100/07840784.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do artigo 164.º do Decreto n.º 12:209, de 27 de Agosto de 1926, e & 1.º do artigo 17.º do Decreto h.º 20:260, de 81 de Agosto de 1931, incluir nas tabelas anexas aos referidos decretos as seguintes categorias de pessoal da Repartição Técnica de Estatística da província de Moçambique :
+
+Classe Classe do do
+
+Decreto n.º 12:209 Decreto n.º 20:260 Conservador do Arquivo
+
+Histórico . +... 1.º VI
+
+Técnico de máquinas . . 2.2 X
+
+Catalogador do Ar quivo
+
+Histórico . . ... 2. XV
+
+Auxiliar dactilógrafa . 2. XV
+
+Auxiliar . Ba XVII Auxiliar do Arquivo Histórico .. 2.º XVI Auxiliar do depósito “de publicações . +... 3. Xv Maquinista +. .... 3.º XVII Ministério do Ultramar, 5 de Setembro de 1951.— O Ministro do Ultramar, Manuel Maria Sarmento Rodrigues.
+
+Para ser publicado no Boletim Oficiul de todas as províncias ultramarinas. -- M. M. Sarmento Rodrigues.

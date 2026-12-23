@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2584548:por
 title: Declaração n.º 257/2012
 short_title: null
-summary: Reconhece os donativos concedidos no ano de 2010 à Estrela Vigorosa Sport (Estatuto dos Benefícios Fiscais)
+summary: Reconhece os donativos concedidos no ano de 2010 à [nome] (Estatuto dos Benefícios Fiscais)
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Declaração n.º 257/2012
 
-Nos termos do n.º 10 do artigo 62.º, do capítulo x, do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de julho, republicado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de junho, reconhece-se que os donativos concedidos no ano de 2010 à Estrela Vigorosa Sport, número de identificação de pessoa coletiva 501885900, para a realização de atividades ou programa de carácter não profissional consideradas de interesse desportivo, podem usufruir dos benefícios fiscais ali previstos, desde que os respetivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à segurança social, ou, tendo-a, sendo exigível, a mesma tenha sido objeto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
+Nos termos do n.º 10 do artigo 62.º, do capítulo x, do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de julho, republicado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de junho, reconhece-se que os donativos concedidos no ano de 2010 à [nome], número de identificação de pessoa coletiva [número], para a realização de atividades ou programa de carácter não profissional consideradas de interesse desportivo, podem usufruir dos benefícios fiscais ali previstos, desde que os respetivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à segurança social, ou, tendo-a, sendo exigível, a mesma tenha sido objeto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
 
 19 de novembro de 2012. - O Secretário de Estado do Desporto e Juventude, Alexandre Miguel Cavaco Picanço Mestre.
 

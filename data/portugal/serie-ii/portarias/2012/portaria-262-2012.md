@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 # Portaria n.º 262/2012
 
-A história do Palácio de Sabugosa recua até ao século xvi, altura em que foi construído no local um primitivo paço rural para residência de Luís César de Meneses, de quem descenderiam os Condes de São Lourenço (outra das designações do palácio) e os Condes e Marqueses de Sabugosa. A quinta, que chegou a estender-se até ao limite do Palácio de Vale Flor e até à ermida de Santo Amaro, incluía uma ampla mata, e junto da habitação ainda se pode admirar um jardim de aparato com lago central, esplanada e cascata.
+A história do Palácio de Sabugosa recua até ao século xvi, altura em que foi construído no local um primitivo paço rural para residência de [nome], de quem descenderiam os Condes de São Lourenço (outra das designações do palácio) e os Condes e Marqueses de Sabugosa. A quinta, que chegou a estender-se até ao limite do Palácio de Vale Flor e até à ermida de Santo Amaro, incluía uma ampla mata, e junto da habitação ainda se pode admirar um jardim de aparato com lago central, esplanada e cascata.
 
-As primeiras transformações assinaláveis deste paço primitivo, incluindo a disposição que ainda atualmente possui nas suas características essenciais, datam do início do século xviii, sendo seguidas em finais do século xix por novas obras de atualização dos interiores. Entre estes magníficos espaços merece destaque a capela, com um Cristo atribuído a Machado de Castro, e a biblioteca, onde António Maria César e Meneses terá encontrado o folheto inédito do Auto da Festa de Gil Vicente, cujo fac-simile fez publicar em 1906. De resto, os salões do Palácio Sabugosa receberam muitos homens de letras, julgando-se mesmo que a casa serviu de inspiração às descrições da casa do Ramalhete d'Os Maias de Eça de Queirós.
+As primeiras transformações assinaláveis deste paço primitivo, incluindo a disposição que ainda atualmente possui nas suas características essenciais, datam do início do século xviii, sendo seguidas em finais do século xix por novas obras de atualização dos interiores. Entre estes magníficos espaços merece destaque a capela, com um Cristo atribuído a Machado de Castro, e a biblioteca, onde [nome] terá encontrado o folheto inédito do Auto da Festa de [nome], cujo fac-simile fez publicar em 1906. De resto, os salões do Palácio Sabugosa receberam muitos homens de letras, julgando-se mesmo que a casa serviu de inspiração às descrições da casa do [nome] de Eça de Queirós.
 
 A classificação do Palácio de Sabugosa e Jardins reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: interesse do bem como testemunho notável de vivências ou factos históricos, valor estético, valor técnico, conceção arquitetónica e urbanística.
 

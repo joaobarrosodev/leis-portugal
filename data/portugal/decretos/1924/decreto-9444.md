@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9444-1924-650677
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9444-1924-650677
+  content_url: https://files.diariodarepublica.pt/1s/1924/02/04400/03190320.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:48:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff013540ff0cbedc56736bf3f86dad532fea25fb31e10b9149d675dbc99fa8b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:48:03Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9444
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/02/04400/03190320.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/02/04400/03190320.pdf)
+
+Tendo o Govêrno usado do crédito de £ 250:000 que, nos termos do artigo 4.º do contrato de 16 de Junho de 1910, lhe é concedido pelos banqueiros de Londres: Baring Brothers & 0º, Limited; e
+
+Considerando que os títulos da dívida consolidada interna, dados em caução do citado suprimento, conformo dispõe o mesmo contrato, em virtudo da desvalorização do mesmo fundo, na praça: de Londres, não bastam, sendo portanto absolutamente necessário reforçar a aludida caução contratual:
+
+Hei por bem, com fundamento no artigo 2.º da lei de 6 de Junho de 1916, e de harmonia com o disposto no artigo 17.º da lei de 9 de Setembro de 1908, o tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º A Junta do Crédito Público procederá desde já à criação e emissão da importância nominal de 23:150.000$ em títulos da divida interna consolidada, com o juro do 1.º semestre de 1924 e seguintes.
+
+Art. 2.º Os títulos criados serão entregues ao Tesouro para por êle serem empregados no refórço da garantia do empréstimo por operações de tesouraria, que lhe foi feito em Novembro de 1920, por Baring Brothers & Cº, Limited, de Londres, nos termos do contrato de 16 de Junho de 1910.
+
+Art. 3.º Pela Direcção Geral da Contabilidade Pública do Ministério das Finanças serão abertos desde já os precisos créditos para ocorrer aos encargos da presente emissão.
+
+DD en e ad
+
+Art. 4.º Fica revogada à legislação em contrário. O Presidento do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 25 de Fevereiro de 1924. — MawuEL TerxEIRA GOMES — Álvaro Xavier de Custro — Alfredo Ernesto de Sá Cardoso — José Domingues dos Suntos — António Germano Guedes Ribeiro de Carvalho — Fernando Augusto Pereira da Silva — Domingos Leite Pereira — Antônio Joaquim Ferreira da Fonseca — Mariano Martins — António Sérgio de Sousa — Júlio Ernesto de Lima Duque — Mário de Azevedo Gomes.

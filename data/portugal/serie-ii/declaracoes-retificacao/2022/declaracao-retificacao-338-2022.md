@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,6 +120,6 @@ deve ler-se:
 
 l) [Lei Orgânica n.º 2/2021](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), de 9 de agosto. Diário da República, 1.ª série, n.º 153 (09-08-2021), 2-17 (Lei Orgânica de Bases da Organização das Forças Armadas).»
 
-12 de abril de 2022. - O Chefe da Repartição de Recrutamento e Seleção, Paulo Alexandre da Silva Alves Martins, Capitão-de-Mar-e-Guerra.
+12 de abril de 2022. - O Chefe da Repartição de Recrutamento e Seleção, [nome], Capitão-de-Mar-e-Guerra.
 
 315224699

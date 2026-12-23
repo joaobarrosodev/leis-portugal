@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:904764318:por
 title: Regulamento n.º 156/2025
 short_title: null
-summary: Divulga o Regulamento dos Programas Estrela Sénior.
+summary: Divulga o Regulamento dos Programas [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,17 +103,17 @@ validation:
 
 # Regulamento n.º 156/2025
 
-Regulamento dos Programas Estrela Sénior
+Regulamento dos Programas [nome]
 
 Preâmbulo e nota justificativa
 
 A Freguesia da Estrela é uma pessoa coletiva territorial dotada de órgãos representativos que visam a prossecução de interesses próprios das populações, conforme dispõem o artigo 235.º, n.º 2, da Constituição da República Portuguesa e o artigo 7.º, n.º 1, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro. As freguesias têm atribuições no domínio da educação, cultura, tempos livres e desporto, conforme dispõem as alíneas c) e d) do n.º 2 do artigo 7.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que estabelece o Regime Jurídico das Autarquias Locais.
 
-Assim, no uso das faculdades que conferem os artigos 112.º, n.º 7, e 241.º, ambos da Constituição da República Portuguesa, conjugados com o artigo 13.º, n.º 1, do [Decreto-Lei n.º 32/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2011-279423), de 7 de março, na sua atual redação, bem como com os artigos 16.º, n.º 1, alínea h), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, que estabelece o Regime Jurídico das Autarquias Locais, é elaborada e apresentada a presente proposta de Regulamento dos Programas Estrela Sénior.
+Assim, no uso das faculdades que conferem os artigos 112.º, n.º 7, e 241.º, ambos da Constituição da República Portuguesa, conjugados com o artigo 13.º, n.º 1, do [Decreto-Lei n.º 32/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2011-279423), de 7 de março, na sua atual redação, bem como com os artigos 16.º, n.º 1, alínea h), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, que estabelece o Regime Jurídico das Autarquias Locais, é elaborada e apresentada a presente proposta de Regulamento dos Programas [nome].
 
 Como entidade de serviço público aos cidadãos, a Junta de Freguesia de Estrela considera fundamental prestar o devido acompanhamento da população idosa ao longo do ano, proporcionando um conjunto de atividades que aliem a vertente lúdica à vertente recreativa.
 
-Nesse sentido, a Junta de Freguesia projetou um conjunto de Programas, comummente conhecidos como Programas Estrela Sénior, tendo como princípios orientadores a aposta no acompanhamento da população idosa:
+Nesse sentido, a Junta de Freguesia projetou um conjunto de Programas, comummente conhecidos como Programas [nome], tendo como princípios orientadores a aposta no acompanhamento da população idosa:
 
 Por via da promoção de hábitos de vida saudáveis e de atividade física, estimulando a sua autonomia socioafetiva e integração social;
 
@@ -121,7 +123,7 @@ Dando a conhecer locais de interesse histórico e cultural;
 
 Incentivando momentos de lazer e de divertimento, com fins de desenvolvimento pessoal.
 
-Os custos de implementação e execução dos programas Estrela Sénior prende-se com a contratação de pessoal para o acompanhamento das atividades, designadamente monitores com competências formativas, com a afetação de recursos humanos da própria Junta de Freguesia de Estrela, com a contratação de meios de transporte, uma vez que as atividades a desenvolver são fora das instalações da sede da Junta de Freguesia, com a aquisição de alimentos para o almoço e lanche, contratação de seguros e custos com ingressos para atividades, exposições, teatros entre outros organizados por entidades externas. Os benefícios das medidas projetadas pelo presente regulamento prendem-se no apoio aos seniores, atendendo à necessidade de evitar o isolamento social, proporcionando momentos lúdicos e recreativos, com o objetivo de fomentar e construir novas amizades aumentando o seu núcleo de conhecidos, bem como dar a explorar novos locais e conhecer novas culturas.
+Os custos de implementação e execução dos programas [nome] prende-se com a contratação de pessoal para o acompanhamento das atividades, designadamente monitores com competências formativas, com a afetação de recursos humanos da própria Junta de Freguesia de Estrela, com a contratação de meios de transporte, uma vez que as atividades a desenvolver são fora das instalações da sede da Junta de Freguesia, com a aquisição de alimentos para o almoço e lanche, contratação de seguros e custos com ingressos para atividades, exposições, teatros entre outros organizados por entidades externas. Os benefícios das medidas projetadas pelo presente regulamento prendem-se no apoio aos seniores, atendendo à necessidade de evitar o isolamento social, proporcionando momentos lúdicos e recreativos, com o objetivo de fomentar e construir novas amizades aumentando o seu núcleo de conhecidos, bem como dar a explorar novos locais e conhecer novas culturas.
 
 Os Programas a desenvolver permitem ainda, atenta a crescente disparidade entre a procura e a oferta de atividades para seniores, agravada pela tendência de aumento desta faixa etária, e os elevados custos dos programas existentes, evitar a exclusão daqueles com menor capacidade económica e que não teriam possibilidade de suportar os encargos inerentes a este tipo de atividades.
 
@@ -129,11 +131,11 @@ Os Programas a desenvolver permitem ainda, atenta a crescente disparidade entre 
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento regula o procedimento de pré-inscrição, inscrição dos candidatos e funcionamento dos Programas Estrela Sénior promovidos pela Junta de Freguesia de Estrela.
+O presente Regulamento regula o procedimento de pré-inscrição, inscrição dos candidatos e funcionamento dos Programas [nome] promovidos pela Junta de Freguesia de Estrela.
 
 ###### Artigo 2.º — Tipos de programas
 
-Encontram-se abrangidos pelo Presente Regulamento todos os programas da Junta de Freguesia de Estrela elaborados durante cada ano civil, onde se incluem as atividades «À Descoberta», «Praia Estrela Sénior» e «outros convívios pontuais».
+Encontram-se abrangidos pelo Presente Regulamento todos os programas da Junta de Freguesia de Estrela elaborados durante cada ano civil, onde se incluem as atividades «À Descoberta», «[nome]» e «outros convívios pontuais».
 
 ###### Artigo 3.º — Destinatários
 
@@ -143,7 +145,7 @@ Encontram-se abrangidos pelo Presente Regulamento todos os programas da Junta de
 
 ###### Artigo 4.º — Fases da candidatura
 
-A candidatura aos programas Estrela Sénior da Junta de Freguesia de Estrela divide-se em duas fases sucessivas:
+A candidatura aos programas [nome] da Junta de Freguesia de Estrela divide-se em duas fases sucessivas:
 
 1 - Fase da pré-inscrição;
 
@@ -181,7 +183,7 @@ d) Atestado médico ou termo de responsabilidade onde atesta que a pessoa dispõ
 
 ###### Artigo 8.º — Método de avaliação da candidatura
 
-1 - Os Programas Estrela Sénior são desenvolvidos para pessoas com mais de 55 anos recenseadas na Freguesia de Estrela.
+1 - [nome] são desenvolvidos para pessoas com mais de 55 anos recenseadas na Freguesia de Estrela.
 
 2 - Verificados os critérios mencionados no número anterior do presente artigo, a seleção dos candidatos, durante a fase de pré-inscrição, será efetuada por ordem de chegada.
 
@@ -207,7 +209,7 @@ FASE DA INSCRIÇÃO
 
 ###### Artigo 11.º — Objetivo
 
-Após análise e aprovação da pré-inscrição, procede-se à fase da formalização da inscrição no Programa Estrela Sénior. Esta formalização consiste no pagamento do valor estipulado.
+Após análise e aprovação da pré-inscrição, procede-se à fase da formalização da inscrição no Programa [nome]. Esta formalização consiste no pagamento do valor estipulado.
 
 ###### Artigo 12.º — Valor da inscrição
 
@@ -233,7 +235,7 @@ Custo com a realização de atividades.
 
 5 - A esse custo será aplicado um coeficiente de comparticipação da Junta de Freguesia, consoante os escalões atribuídos de acordo com o rendimento coletável apresentado na Nota de Liquidação do IRS e/ou comprovativo de pensão.
 
-6 - Em caso de aceitação de não recenseados na freguesia nos programas Estrela Sénior, será aplicado o valor máximo.
+6 - Em caso de aceitação de não recenseados na freguesia nos programas [nome], será aplicado o valor máximo.
 
 7 - O valor de inscrição abrange a apólice de seguro de acidentes pessoais e de responsabilidade civil, atividades, o serviço de alimentação (a ser definido consoante o respetivo programa), bem como o transporte, durante o período e horários de funcionamento das respetivas atividades. Nos programas em que terão de pernoitar, o alojamento também será contabilizado no valor de inscrição.
 
@@ -263,7 +265,7 @@ A alteração dos contactos do utente e familiares deve ser previamente comunica
 
 ###### Artigo 16.º — Horário dos programas
 
-1 - O horário dos programas Estrela Sénior será sempre anunciado nos locais de estilo da Junta de Freguesia de Estrela e relembrado no ato da inscrição.
+1 - O horário dos programas [nome] será sempre anunciado nos locais de estilo da Junta de Freguesia de Estrela e relembrado no ato da inscrição.
 
 2 - No caso de incumprimento (horário de partida nos locais definidos) e uma vez que as saídas dos autocarros têm horários rigorosos, os mesmos irão cumprir o horário estipulado.
 
@@ -277,7 +279,7 @@ A distribuição dos participantes pelos grupos é da responsabilidade da equipa
 
 ###### Artigo 19.º — Objetos pessoais e de valor
 
-Todos os Participantes que frequentam os Programas Estrela Sénior da Junta de Freguesia não devem, durante as atividades, ser portadores de equipamentos eletrónicos ou outros objetos de valor.
+Todos os Participantes que frequentam os Programas [nome] da Junta de Freguesia não devem, durante as atividades, ser portadores de equipamentos eletrónicos ou outros objetos de valor.
 
 A Junta de Freguesia não se responsabilizará pelos danos ou perdas dos mencionados objetos.
 
@@ -293,7 +295,7 @@ Os esclarecimentos relativamente ao funcionamento bem como a aplicação do pres
 
 ###### Artigo 22.º — Casos omissos
 
-Qualquer assunto omisso neste Regulamento Estrela Sénior poderá ser avaliado com base no [Decreto-Lei n.º 32/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2011-279423), de 7 de março, e analisado pela Junta de Freguesia de Estrela.
+Qualquer assunto omisso neste Regulamento [nome] poderá ser avaliado com base no [Decreto-Lei n.º 32/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2011-279423), de 7 de março, e analisado pela Junta de Freguesia de Estrela.
 
 ###### Artigo 23.º — Interpretação do regulamento
 

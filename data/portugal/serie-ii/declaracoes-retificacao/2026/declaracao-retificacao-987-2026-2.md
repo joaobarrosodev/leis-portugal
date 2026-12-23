@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ Nos termos do disposto nos n.os 2 a 4 do artigo 11.º do Regulamento de Publica�
 
 Onde se lê:
 
-«[...] Número da Descrição predial 25147 [...]»
+«[...] Número da Descrição predial [número] [...]»
 
 deve ler-se:
 
-«[...] Número da Descrição predial 371 - Freguesia Amarante (São Gonçalo) [...]»
+«[...] Número da Descrição predial [número] - Freguesia Amarante (São Gonçalo) [...]»
 
 2 de novembro de 2026. - O Presidente da Câmara Municipal, António Jorge Vieira Ricardo.
 

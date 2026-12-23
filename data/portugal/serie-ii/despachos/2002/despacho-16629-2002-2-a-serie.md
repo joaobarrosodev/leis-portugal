@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,12 +95,12 @@ validation:
 
 # Despacho n.º 16629/2002 (2.ª série)
 
-Despacho n.º 16 629/2002 (2.ª série). - Considerando que pela resolução do Conselho de Ministros n.º 131/2001, publicada no Diário da República, 2.ª série, n.º 266, de 16 de Novembro de 2001, o Prof. Doutor José Joaquim da Silva Dias Coelho foi nomeado para o desempenho das funções de encarregado de missão, a exercer junto do Ministro da Ciência e da Tecnologia, com o objectivo de acompanhar as políticas, programas e medidas de outros países, especialmente da União Europeia, na área da sociedade da informação;
+Despacho n.º 16 629/2002 (2.ª série). - Considerando que pela resolução do Conselho de Ministros n.º 131/2001, publicada no Diário da República, 2.ª série, n.º 266, de 16 de Novembro de 2001, o Prof. [nome] foi nomeado para o desempenho das funções de encarregado de missão, a exercer junto do Ministro da Ciência e da Tecnologia, com o objectivo de acompanhar as políticas, programas e medidas de outros países, especialmente da União Europeia, na área da sociedade da informação;
 
 Considerando que, nos termos da Lei Orgânica do XV Governo Constitucional, aprovada pelo [Decreto-Lei n.º 120/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2002-371035), de 3 de Maio, a área da sociedade da informação transita do extinto Ministério da Ciência e da Tecnologia para a Presidência do Conselho de Ministros;
 
 Considerando ainda que, de acordo com o preceituado no n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, o exercício das funções de encarregado de missão pode ser dado por findo em qualquer momento pelo membro do Governo junto do qual são prestadas:
 
-Determino, ao abrigo das disposições conjugadas dos n.os 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e 3 do artigo 20.º do [Decreto-Lei n.º 120/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2002-371035), de 3 de Maio, a exoneração do Prof. Doutor José Joaquim da Silva Dias Coelho das funções de encarregado de missão para que foi nomeado pela sobredita resolução do Conselho de Ministros, com efeitos a partir da data do presente despacho.
+Determino, ao abrigo das disposições conjugadas dos n.os 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e 3 do artigo 20.º do [Decreto-Lei n.º 120/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2002-371035), de 3 de Maio, a exoneração do Prof. [nome] das funções de encarregado de missão para que foi nomeado pela sobredita resolução do Conselho de Ministros, com efeitos a partir da data do presente despacho.
 
 30 de Junho de 2002. - O Ministro da Ciência e do Ensino Superior, Pedro Lynce de Faria.

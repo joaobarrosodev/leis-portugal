@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 296/2006 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 9 de Janeiro de 2006:
 
-José Manuel Gaspar Ferreira, assistente graduado de clínica geral pertencente ao quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Santo Tirso - deliberada a passagem à licença sem vencimento de longa duração, nos termos do disposto no n.º 5 do artigo 47.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, na redacção dada pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com efeitos a 30 de Novembro de 2005.
+[nome], assistente graduado de clínica geral pertencente ao quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Santo Tirso - deliberada a passagem à licença sem vencimento de longa duração, nos termos do disposto no n.º 5 do artigo 47.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, na redacção dada pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com efeitos a 30 de Novembro de 2005.
 
 7 de Fevereiro de 2006. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

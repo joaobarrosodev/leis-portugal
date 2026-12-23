@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58563
 title: Autorização da CNPD n.º 8017/2013
 short_title: null
-summary: Pedro Miguel Gomes Cordeiro — Estudo clinico
+summary: '[nome] — Estudo clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pedro Miguel Gomes Cordeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 8017 12013
 I. Do Pedido
-Pedro Miguel Gomes Cordeiro, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a influência de fatores cognitivo-motivacionais e contextuais nas atividades instrumentais que ocorrem durante os processos de tomada de decisão vocacional, na transição do ensino secundário para o ensino superior/mercado de trabalho.
 O estudo pretende incluir aproximadamente mil e quinhentos alunos a frequentar o 12.° ano em escolas de Portugal continental e ilhas, adotando um método de amostragem não probabilística por conveniência.
 A participação no estudo consistirá na aplicação de um questionário, em novembro de 2013 e em junho/julho de 2014, para compreender o progresso ou evolução dos processos de tomada de decisão de carreira.
@@ -117,7 +117,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Pedro Miguel Gomes Cordeiro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a influência de fatores cognitivo-motivacionais e contextuais nas atividades instrumentais que ocorrem durante os processos de tomada de decisão vocacional, na transição do ensino secundário para o ensino superior/mercado de trabalho.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (género e idade), escola pública/privada, área (científico-humanística/profissional), agregado familiar, escolaridade dos pais, questionário parental sobre propriedades psicométricas e estrutura factorial das escalas integrantes.
 Entidades a quem podem ser comunicados: Não há.

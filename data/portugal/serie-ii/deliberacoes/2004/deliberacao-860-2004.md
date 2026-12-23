@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 860/2004. - Por deliberação de 2 de Junho de 2004 do conselho directivo:
 
-Maria de Fátima Pinto Monteiro, assistente administrativa do quadro de pessoal do Hospital de Santa Marta, S. A. - nomeada, precedendo concurso, definitivamente, na categoria de assistente administrativa principal, da carreira de assistente administrativo, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerada da categoria e do quadro de origem a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa do quadro de pessoal do Hospital de Santa Marta, S. A. - nomeada, precedendo concurso, definitivamente, na categoria de assistente administrativa principal, da carreira de assistente administrativo, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerada da categoria e do quadro de origem a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Junho de 2004. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

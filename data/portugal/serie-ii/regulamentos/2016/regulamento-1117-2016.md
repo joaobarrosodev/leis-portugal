@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:105595721:por
 title: Regulamento n.º 1117/2016
 short_title: null
-summary: Publicação do Regulamento de Creditação da Escola Superior de Saúde Ribeiro Sanches
+summary: Publicação do Regulamento de Creditação da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:122142325:por#art-15'
     detail: É revogado o [Regulamento n.º 1117/2016], publicado na 2.ª série do Diário da República n.º 244, de 22 de dezembro
       de 2016.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ validation:
 
 # Regulamento n.º 1117/2016
 
-Escola Superior Ribeiro Sanches, S. A., entidade instituidora da Escola Superior de Saúde Ribeiro Sanches, procede nos termos do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, à publicação do Regulamento de Creditação.
+Escola Superior Ribeiro [nome], S. A., entidade instituidora da Escola Superior de Saúde [nome], procede nos termos do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, à publicação do Regulamento de Creditação.
 
 13 de dezembro de 2016. - O Presidente do Conselho de Administração, Manuel de Almeida Damásio.
 
-Regulamento de Creditação da Escola Superior de Saúde Ribeiro Sanches - ERISA
+Regulamento de Creditação da Escola Superior de Saúde [nome] - ERISA
 
-Ouvido o Conselho Técnico-Científico, foi homologado por Despacho do Diretor n.º 7 o Regulamento de Creditação da Escola Superior de Saúde Ribeiro Sanches, nos termos do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro.
+Ouvido o Conselho Técnico-Científico, foi homologado por Despacho do Diretor n.º 7 o Regulamento de Creditação da Escola Superior de Saúde [nome], nos termos do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro.
 
 Preâmbulo
 

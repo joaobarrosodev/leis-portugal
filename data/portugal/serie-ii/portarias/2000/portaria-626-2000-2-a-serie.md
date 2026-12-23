@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 # Portaria n.º 626/2000 (2.ª série)
 
-Portaria n.º 626/2000 (2.ª série). - Louvo o coronel do SAM NIM 09119565, José Carlos de Assunção Teixeira, pela forma altamente competente e digna como desempenha há cerca de quatro anos as funções de chefe do Gabinete de Estudos, Planeamento e Apoio Técnico da Inspecção-Geral das Forças Armadas.
+Portaria n.º 626/2000 (2.ª série). - Louvo o coronel do [nome] [número], [nome], pela forma altamente competente e digna como desempenha há cerca de quatro anos as funções de chefe do Gabinete de Estudos, Planeamento e Apoio Técnico da Inspecção-Geral das Forças Armadas.
 
 Oficial muito inteligente e dotado de elevadas qualidades de trabalho, desenvolveu nos últimos dois anos um trabalho notável na organização do serviço e na criação dos alicerces na área, não só de estudos e planeamento mas também de informática.
 
@@ -97,10 +99,10 @@ No campo da informática, a sua persistência e saber permitiram criar uma base 
 
 Além disso, tomou parte de diversos grupos de trabalho do conselho coordenador do controlo interno, onde as suas propostas e estudos foram fundamentais para a concretização dos trabalhos em curso.
 
-Pelo conjunto de qualidades demonstradas durante a sua permanência na IGFAR, mas principalmente pelo elevado desempenho no Gabinete de Estudos, Planeamento e Apoio Técnico e face aos resultados obtidos na área da informatização dos estudos e planeamento, o coronel Teixeira é merecedor deste público louvor e os seus serviços, dos quais resultaram honra e lustre para a IGFAR e para o MDN, devem ser qualificados de extraordinários, relevantes e distintos.
+Pelo conjunto de qualidades demonstradas durante a sua permanência na IGFAR, mas principalmente pelo elevado desempenho no Gabinete de Estudos, Planeamento e Apoio Técnico e face aos resultados obtidos na área da informatização dos estudos e planeamento, o coronel [nome] é merecedor deste público louvor e os seus serviços, dos quais resultaram honra e lustre para a IGFAR e para o MDN, devem ser qualificados de extraordinários, relevantes e distintos.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos a alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel do SAM NIM 09119565, José Carlos de Assunção Teixeira.
+Manda o Ministro da Defesa Nacional, nos termos a alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel do [nome] [número], [nome].
 
 24 de Março de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

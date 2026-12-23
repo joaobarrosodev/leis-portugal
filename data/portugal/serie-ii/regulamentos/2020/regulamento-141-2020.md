@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -331,6 +333,6 @@ A aplicação das regras definidas no presente regulamento são objeto de superv
 
 2 - Após a entrada em vigor do presente Regulamento, os comercializadores dispõem de um prazo máximo de 90 dias para emitir as faturas de acordo com as regras definidas no Capítulo III, e de um prazo máximo de 15 dias para afixar os elementos de informação de acordo com o conteúdo e regras estabelecidas no Capítulo II, conforme estabelecido nos Artigos 24.º e 25.º da [Lei n.º 5/2018](https://diariodarepublica.pt/dr/detalhe/lei/5-2018-114701944), de 11 de janeiro, respetivamente.
 
-28 de janeiro de 2020. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+28 de janeiro de 2020. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 312977062

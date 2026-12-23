@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30313-1940-194809
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30313-1940-194809
+  content_url: https://files.diariodarepublica.pt/1s/1940/03/06000/02510251.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1d5e46fbbd79ead6b5ec0390f266d99cfba416be41cd11f52d6ca38911f96730
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:46Z'
+  checked_at: '2026-12-23T14:48:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30313
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/03/06000/02510251.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/03/06000/02510251.pdf)
+
+Considerando que pelo deereto n.º 9:536, de 26 de Março de 1924, foi cedido ao então denominado Ministério da Instrução Pública o edifício da antiga residência paroquial da freguesia de Estoi, concelho e distrito de Faro, para instalação das escolas de ensino primário geral da dita freguesia;
+
+Considerando que o dito prédio já não está aplicado ao mencionado fim, visto terem sido já transferidas para o novo edifício escolar da mesma freguesia as referidas escolas ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. I declarado nulo e de nenhum efeito, nos termos do artigo 6.º da lei n.º 420, do 11 de Setem-1924, pelo qual foi cedido ao Ministério da Instrução Pública o edifício da antiga residência paroquial da freguesia de Estoi, do concelho e distrito de Faro, revertendo o mesmo para a posse do Estado, por intermédio da Comissão Jurisdicional dos Bens Cultuais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Março de 1940. — Axróxio Oscar DE FRAGoOSO CARMONA — António de Oliveira Salazar — Manuel Rodrigues Júnior. EE GOOD, MCDST ASOCIDTDOOCNNS Xe

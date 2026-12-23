@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 29/2005. - A firma B. Braun Medical, Lda., titular da autorização de introdução no mercado (AIM) do medicamento:
 
-Lactato Ringer Braun, solução para perfusão associação, concedida em 11 de Agosto de 1989, consubstanciada na autorização com os registos n.os 8722801, 8722827 e 8722819;
+[nome], solução para perfusão associação, concedida em 11 de Agosto de 1989, consubstanciada na autorização com os registos n.os 8722801, 8722827 e 8722819;
 
 requereu ao INFARMED a revogação do mesmo.
 

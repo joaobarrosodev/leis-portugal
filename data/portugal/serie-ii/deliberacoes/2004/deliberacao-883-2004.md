@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 883/2004. - Por deliberação do conselho de administração de 1 de Junho de 2004:
 
-Luís Manuel Santiago Maricoto, auxiliar de apoio e vigilância - autorizada a reclassificação profissional para a carreira de pessoal operário, categoria de operário, 6.º escalão, índice 197, ao abrigo do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos à data da deliberação.
+[nome], auxiliar de apoio e vigilância - autorizada a reclassificação profissional para a carreira de pessoal operário, categoria de operário, 6.º escalão, índice 197, ao abrigo do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos à data da deliberação.
 
 9 de Junho de 2004. - A Chefe de Divisão de Recursos Humanos, Orminda Sucena.

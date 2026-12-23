@@ -4,7 +4,7 @@ id: pt:dre:1088047:por
 title: Declaração de Rectificação n.º 1888/2009
 short_title: null
 summary: Rectificação do aviso de publicação da celebração de contrato de trabalho em funções públicas por tempo indeterminado
-  da escriturária superior Maria de Jesus Afonso Conceição
+  da escriturária superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1888/2009
 
-Por ter havido lapso na publicação inserta no Diário da República, 2.ª Série, n.º 145 de 29 de Julho de 2009 - despacho (extracto) n.º 17423/2009 na página 30106, referente à escriturária superior Maria de Jesus Afonso Conceição, rectifica-se que onde se lê: "... para a categoria de escriturária" deve ler-se: "... para a categoria de escriturária superior".
+Por ter havido lapso na publicação inserta no Diário da República, 2.ª Série, n.º 145 de 29 de Julho de 2009 - despacho (extracto) n.º 17423/2009 na página [número], referente à escriturária superior [nome], rectifica-se que onde se lê: "... para a categoria de escriturária" deve ler-se: "... para a categoria de escriturária superior".
 
 3 de Agosto de 2009. - O Director, Luís Miguel Santos.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:53140
 title: Autorização da CNPD n.º 2797/2013
 short_title: null
-summary: Lígia Lima de Oliveira Lima — Estudo Observacional subordinado ao tema "Arte entre Espaços - aprendizagens entre
-  contextos de escola e contextos de arte - pontes com museus e projetos com artistas"…
+summary: '[nome] — Estudo Observacional subordinado ao tema "Arte entre Espaços - aprendizagens entre contextos de escola
+  e contextos de arte - pontes com museus e projetos com artistas"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Lígia Lima de Oliveira Lima'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc.N.: 1591/2013 1 p
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 2797 12013 1. Do Pedido
-Lígia Lima de Oliveira Lima, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional subordinado ao tema "Arte entre Espaços - aprendizagens entre contextos de escola e contextos de arte - pontes com museus e projetos com artistas".
 O estudo pretende incluir aproximadamente vinte e seis alunos de uma turma do 5.º ano da Escola Básica e Secundária de Canelas - Agrupamento de Escolas de
 Canelas, onde a investigadora leciona a disciplina de Educação Visual e Educação
@@ -119,7 +119,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Lígia Lima de Oliveira Lima
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional subordinado ao tema "Arte entre Espaços -aprendizagens entre contextos de escola e contextos de arte - pontes com museus e projetos com artistas".
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (género, mês e ano de nascimento, idade, turma e ano de escolaridade, escola), opiniões sobre o significado das palavras "arte", "artista", exposição" e "museu", voz e imagens recolhidas nas entrevistas e nas gravações em vídeo das atividades desenvolvidas.
 Entidades a quem podem ser comunicados: Não há.

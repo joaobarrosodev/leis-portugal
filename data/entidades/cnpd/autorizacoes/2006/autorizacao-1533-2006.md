@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4266
 title: Autorização da CNPD n.º 1533/2006
 short_title: null
-summary: JOAQUIM DE BRITO CARRUSCA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOAQUIM DE BRITO CARRUSCA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. N° 3009/06 1533
 Autorização n° /2006
 A) O pedido
-Joaquim de Brito Carrusca, empresário em nome individual, com estabelecimento comercial no Largo do Trabalhador Rural 12-13, 2860-415
+[nome], empresário em nome individual, com estabelecimento comercial no [morada]
 Moita, vem notificar um tratamento de videovigilância constituído por 4 câmaras fixas, destinadas à captação e gravação de imagem em disco duro, sendo colocadas em vários pontos das respectivas instalações.
 Como finalidade do tratamento aponta-se protecção e vigilância das instalações, o que deve entender-se como protecção de pessoas e bens, ou seja, é a prossecução de um interesse legítimo. Afirma-se que não haverá interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.
 B) Apreciação

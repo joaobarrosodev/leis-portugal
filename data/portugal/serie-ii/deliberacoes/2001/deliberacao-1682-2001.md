@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Deliberação n.º 1682/2001. - Na sequência da homologação pelo Secretário 
 
 1 - Na delegação de Leiria, com efeitos reportados a 10 de Setembro:
 
-a) Direcção Distrital de Contribuintes Devedores e Ilícitos Criminais - director, licenciado Arlindo José Francisco.
+a) Direcção Distrital de Contribuintes Devedores e Ilícitos Criminais - director, licenciado [nome].
 
 2 - Na Delegação de Beja, com efeitos reportados a 27 de Setembro:
 
-a) Núcleo de Recursos Humanos - coordenadora, licenciada Maria Graciete de Sousa Bacalhau Paixão.
+a) Núcleo de Recursos Humanos - coordenadora, licenciada [nome].
 
 3 - Os responsáveis pelas demais estruturas orgânicas serão oportunamente nomeados.
 

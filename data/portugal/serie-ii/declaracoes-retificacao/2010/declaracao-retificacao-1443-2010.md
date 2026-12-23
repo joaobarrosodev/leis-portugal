@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, 
 
 a) No ponto 7.1.3 - referência C, onde se lê «[Regulamento n.º 178/2008](https://diariodarepublica.pt/dr/detalhe/regulamento/178-2008-1231261), de 7 de Abril» deve ler-se «[Regulamento n.º 174/2008](https://diariodarepublica.pt/dr/detalhe/regulamento/174-2008-1820049), de 7 de Abril»;
 
-b) No ponto 8.4 - referência D, na composição do júri, onde se lê «Maria de Lurdes Canadas Sobral Henriques» deve ler-se «Maria de Lurdes Freitas Bastos Francisco».
+b) No ponto 8.4 - referência D, na composição do júri, onde se lê «[nome]» deve ler-se «[nome]».
 
 13 de Julho de 2010. - O Presidente da Câmara, Aristides Lourenço Sécio.
 

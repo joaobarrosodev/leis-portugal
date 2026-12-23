@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 598/2004
 
-Deliberação n.º 598/2004. - A firma Glaxo Wellcome Farmacêutica, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos Beclotaide Rotadisk, pó para inalação 100ug/dose, concedida em 24 de Agosto de 1989, consubstanciada na autorização com os registos n.os 8722900, 8722918 e 8722926, e Beclotaide Rotadisk, pó para inalação 200 ug/dose, concedida em 24 de Agosto de 1989, consubstanciada na autorização com os registos n.os 8722934 e 8722942, Kapanol, cápsula dura de liberta prolongada 20 mg, concedida em 28 de Maio de 1999, consubstanciada na autorização com o registo n.º 2923688, Kapanol, cápsula dura de liberta prolongada 50 mg, concedida em 28 de Maio de 1999, consubstanciada na autorização com o registo n.º 2923787, e Kapanol, cápsula dura de liberta prolongada 100 mg, concedida em 28 de Maio de 1999, consubstanciada na autorização com o registo n.º 2923886, requereu ao INFARMED a revogação dos mesmos.
+Deliberação n.º 598/2004. - A firma [nome], Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos [nome], pó para inalação 100ug/dose, concedida em 24 de Agosto de 1989, consubstanciada na autorização com os registos n.os [número], [número] e [número], e [nome], pó para inalação 200 ug/dose, concedida em 24 de Agosto de 1989, consubstanciada na autorização com os registos n.os 8722934 e 8722942, Kapanol, cápsula dura de liberta prolongada 20 mg, concedida em 28 de Maio de 1999, consubstanciada na autorização com o registo n.º 2923688, Kapanol, cápsula dura de liberta prolongada 50 mg, concedida em 28 de Maio de 1999, consubstanciada na autorização com o registo n.º 2923787, e Kapanol, cápsula dura de liberta prolongada 100 mg, concedida em 28 de Maio de 1999, consubstanciada na autorização com o registo n.º 2923886, requereu ao INFARMED a revogação dos mesmos.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

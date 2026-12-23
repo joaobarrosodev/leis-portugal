@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1332/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 29 de Junho de 2000:
 
-Maria de Fátima Esteves Domingues, fisioterapeuta principal da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, fisioterapeuta especialista do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com início de funções a 30 de Junho de 2000, com exoneração das actuais funções nesta data. (Isenta de visto do Tribunal de Contas.)
+[nome], fisioterapeuta principal da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, fisioterapeuta especialista do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com início de funções a 30 de Junho de 2000, com exoneração das actuais funções nesta data. (Isenta de visto do Tribunal de Contas.)
 
 10 de Julho de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

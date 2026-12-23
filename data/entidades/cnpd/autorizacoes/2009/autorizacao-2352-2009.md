@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:16564
 title: Autorização da CNPD n.º 2352/2009
 short_title: null
-summary: CANDIDO MOURINHO - HOTEL DA BARRA — Videovigilância - Instalações
+summary: '[nome] - HOTEL DA BARRA — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CANDIDO MOURINHO - HOTEL DA BARRA'
+- 'Entidade: [nome] - HOTEL DA BARRA'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 1666/07
-AUTORIZAÇÃO N° 2352 /2009 1. Cândido Mourinho - Hotel da Barra. veio notificar os tratamentos de videovigilância nas suas instalações na Av. Fernandes Lavrador - Praia da
+AUTORIZAÇÃO N° 2352 /2009 1. [nome] - Hotel da Barra. veio notificar os tratamentos de videovigilância nas suas instalações na [morada]
 Barra - Ílhavo - Aveiro.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 16 câmaras no acesso à discoteca e bar, recepção, acesso aos elevadores, escadas, zona de serviço e bar, acesso ao terraço panorâmico, vestíbulo de acesso ao guarda-roupa e zona de restaurante.
@@ -111,7 +111,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Cândido Mourinho - Hotel da Barra.
+1. Responsável pelo tratamento - [nome] - Hotel da Barra.
 2. Finalidade - Protecção de pessoas e bens.
 3.
 Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

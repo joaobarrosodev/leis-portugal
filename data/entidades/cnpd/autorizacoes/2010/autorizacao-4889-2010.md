@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26061
 title: Autorização da CNPD n.º 4889/2010
 short_title: null
-summary: ÓSCAR JOÃO PEREIRA DE CAIRES BELO — gestão de processo clinico
+summary: '[nome] — gestão de processo clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ÓSCAR JOÃO PEREIRA DE CAIRES BELO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 7593/2010 4889
 Autorização n.°
 /2010
-Oscar João Pereira de Caires Belo notificou um tratamento com a finalidade de gestão de processo clínico.
+[nome] notificou um tratamento com a finalidade de gestão de processo clínico.
 Declara as seguintes categorias de dados pessoais: Dados de identificação, dados de contacto dados relativos à saúde, vida sexual e genéticos para efeitos de medicina preventiva e curativa.
 A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. al. b) do mesmo artigo) e a informação recolhida não é excessiva.
 O fundamento de legitimidade decorre do n.º 4 do art. 7° da Lei n.º 67/98, de 26 de Outubro que admite o tratamento de dados de saúde quando for necessário para efeitos de medicina preventiva, diagnóstico médico, prestação de cuidados ou tratamentos médicos ou para gestão dos serviços de saúde, desde que o tratamento desses dados seja efectuado por profissional de saúde sujeito a sigilo médico ou por outra pessoa obrigada a segredo profissional de saúde e desde que estejam garantidas medidas de segurança da informação.
@@ -99,7 +99,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 São transmitidos dados de facturação aos subsistemas de saúde e a seguradoras, no âmbito de seguros de saúde.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 27°, n.ºs1 e 4, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites supra fixados regista-se o tratamento de dados pessoais nos seguintes termos:
-1. Responsável: Óscar João Pereira de Caires Belo 2. Categorias de dados pessoais tratados: Dados de identificação, dados de contacto dados relativos à saúde, vida sexual e genéticos para efeitos de medicina preventiva e curativa.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Dados de identificação, dados de contacto dados relativos à saúde, vida sexual e genéticos para efeitos de medicina preventiva e curativa.
 3. Finalidade: Gestão de processo clínico 4. Entidades a quem podem ser transmitidos: Dados de facturação a subsistemas de saúde e seguradoras 5. Forma de exercício do direito de acesso e rectificação: Por solicitação ao responsável.
 6. Interconexões: Não existem 7. Transferências de dados para países terceiros: Não há.
 8. Tempo de conservação: - Prazo de conservação do processo clínico nos termos da

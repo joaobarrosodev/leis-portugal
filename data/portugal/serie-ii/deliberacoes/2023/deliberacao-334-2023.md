@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Lista unitária de ordenação final do procedimento concursal de recrutamento c
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do conselho de Administração do Centro Hospitalar Universitário Cova da Beira, E. P. E., de 02 de fevereiro de 2023, do procedimento concursal comum conducente ao preenchimento de dois postos de trabalho, na categoria de Enfermeiro Especialista em Enfermagem de Saúde Mental, da carreira especial de enfermagem e da carreira de enfermagem do mapa de pessoal do Centro Hospitalar Universitário Cova da Beira, E. P. E., aberto pelo Aviso n.º 11564-B/2022, de 06 de junho, publicado no Diário da República, 2.ª série,, n.º 109, página 574-(3).
 
-1.ª Maria João Rosa Gregório Pessoa - 12,80 valores
+1.ª [nome] - 12,80 valores
 
-2.º Agostinho Gomes de Aguiar - 11,75 valores
+2.º [nome] - 11,75 valores
 
-3.ª Margarida Filomena Simões Borges Pinto - 11,40 valores
+3.ª [nome] - 11,40 valores
 
 8 de março de 2023. - O Presidente do Conselho de Administração, Dr. João José Casteleiro Alves.
 

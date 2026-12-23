@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:65616
 title: Autorização da CNPD n.º 5345/2014
 short_title: null
-summary: Maria Beatriz Ferreira Leite de Oliveira Pereira — Estudos clinicos observacionais (não intervent).
+summary: '[nome] — Estudos clinicos observacionais (não intervent).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Beatriz Ferreira Leite de Oliveira Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.° 5345 12014
 Pedido
-Maria Beatriz Ferreira Leite de Oliveira Pereira notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD), no âmbito da sua tese de mestrado em Educação
 Fisica, um tratamento de dados pessoais com a finalidade de realizar um estudo observacional subordinado ao tema " Desenvolvimento motor e bullying: que relação?".
 A amostra será constituída por 90 alunos de ambos os sexos, estudantes do 2° Ciclo do Ensino Básico (5° e 6° ano de escolaridade), pertencentes a escolas do distrito de
@@ -119,7 +119,7 @@ DE PROTECÇÃO DE DADOS
 O fundamento de legitimidade é o consentimento dos titulares dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Os próprios menores devem ser ouvidos e prestar o seu consentimento atendendo à sua idade e maturidade. O estudo deve ter em conta o superior interesse dos menores.
 Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7°, do n.º 1 do artigo 27°, da alínea a) do n.º 1 do artigo 28° e do artigo 30°, todos da LPD, e da Lei n.° 12/2005, de 26 de janeiro, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Maria Beatriz Ferreira Leite de Oliveira Pereira.
+Responsável pelo tratamento: [nome].
 Finalidade: Estudo observacional sobre a relação entre desenvolvimento motor e bullying.
 Categoria de dados pessoais tratados: imagem, voz e componentes do desenvolvimento motor coordenativo e locomotor.
 Entidades a quem podem ser comunicados: Não há.

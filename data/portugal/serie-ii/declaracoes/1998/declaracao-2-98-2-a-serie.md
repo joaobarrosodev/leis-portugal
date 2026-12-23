@@ -28,6 +28,8 @@ end_of_validity_date: null
 legal_status: not_in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,13 +80,13 @@ relationships:
 - type: amended_by
   target: pt:dre:66343972:por
   label: Tornada pública a alteração dos arts. 3.º, 5.º e 9.º do Regulamento e da planta de implantação do Plano de Pormenor
-    da Zona Industrial do Açude Pinto, publicitado pela presente declaração, retificado pela Decl-rect 720/2014 de 14-jul,
-    pelo(a) Aviso n.º 941/2015 - Diário da República n.º 18/2015, Série II de 2015-01-27
+    da Zona Industrial do [nome], publicitado pela presente declaração, retificado pela Decl-rect 720/2014 de 14-jul, pelo(a)
+    Aviso n.º 941/2015 - Diário da República n.º 18/2015, Série II de 2015-01-27
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso/941-2015-66343972
   date: '2015-01-27'
 - type: amended_by
   target: pt:dre:70641411:por
-  label: Tornada pública a revogação, a partir de 14.10.2015, do Plano de Pormenor da Zona Industrial de Açude Pinto, aprovado
+  label: Tornada pública a revogação, a partir de 14.10.2015, do Plano de Pormenor da Zona Industrial de [nome], aprovado
     pela presente declaração, retificado pela Decl-Rect 720/2014 de 14-jul, e com as alterações publicitadas pelo AV 941/2015
     de 27-jan, pelo(a) Aviso n.º 11679/2015 - Diário da República n.º 200/2015, Série II de 2015-10-13, nos termos do disposto
     no art. 90.º do Regulamento do PDM de Oleiros revisto e por ele publicado.

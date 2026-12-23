@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37-1913-590725
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37-1913-590725
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/16300/26142614.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:37:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 00850e86d1dd8498f02b913c8de9e8a069b288123e23a225aaa69c7c0084b349
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:37:00Z'
+  checked_at: '2026-12-23T14:47:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16300/26142614.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16300/26142614.pdf)
+
+Sob proposta do Ministro do Interior, e atendendo ao que me propôs a Comissão Administrativa do Hospital do Espírito Santo de Portel:
+
+Hei por bem aprovar o quadro do respectivo pessoal que ficará constituído pela forma constante do mapa que faz parte dêste decreto e baixa devidamente assinado.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Dado nos Paços de Govêrno da República, e Publicado cm 15 de Julho de 1913.== Janvel de Arnaga == Rodrigo José Rodrigues.
+
+vuBuIv UM pessoal UU HOSpiLal dO Espirito Santo de Portel, aprovado por decreto desta data
+
+Um fiscal com. .....cccc.ll.. 2808 “Dois médicos a 2008 cada um ....... 4008 Um farmacêutico com .'. ......... 1805 Um secretário com .........i.. 605 Um enfermeiro (a) com .......... 1104 Um enfermeiro-ajudante (a) com ......, 87460 Uma enfermeira (a) com. ........; 905 Uma enfermeira-sjudante (a) com . ..... 485 Uma criada (0) com. '. . ......c.. 308 Um criado (a) com.. ........... 575060.
+
+(a) Todos estes empregados tem comedorias.
+
+Paços do Govêrno da República, em 15 de Julho de 1913.==0 Ministro do Interior, Rodrigo José Rodrigues. '

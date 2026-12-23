@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 # Portaria n.º 177/2013
 
-Os edifícios da Igreja e Convento de Nossa Senhora da Boa Hora foram erguidos em 1758, segundo plano do arquiteto Eugénio dos Santos, sobre um antigo convento de frades dominicanos, e entregues à Ordem dos Eremitas Descalços de Santo Agostinho, sucedendo à casa lisboeta que estes religiosos viram destruída pelo Terramoto de 1755.
+Os edifícios da Igreja e Convento de Nossa Senhora da Boa Hora foram erguidos em 1758, segundo plano do arquiteto [nome], sobre um antigo convento de frades dominicanos, e entregues à Ordem dos [nome], sucedendo à casa lisboeta que estes religiosos viram destruída pelo Terramoto de 1755.
 
-O templo barroco, cuja harmónica fachada principal detém forte impacto urbanístico, possui notória qualidade arquitetónica e guarda um valioso património integrado e móvel, com destaque para a excecional azulejaria e para a pintura, onde se incluem obras atribuíveis a Bento Coelho da Silveira e possivelmente a Pompeo Girolamo Batoni, entre outros. Merece ainda realce a pintura do teto, em imitação de estuques, provavelmente da autoria de José Maria Pereira Júnior.
+O templo barroco, cuja harmónica fachada principal detém forte impacto urbanístico, possui notória qualidade arquitetónica e guarda um valioso património integrado e móvel, com destaque para a excecional azulejaria e para a pintura, onde se incluem obras atribuíveis a [nome] e possivelmente a [nome], entre outros. Merece ainda realce a pintura do teto, em imitação de estuques, provavelmente da autoria de [nome].
 
 A igreja e o antigo convento, desenvolvendo-se em torno de um claustro, compõem uma unidade formal coesa, apesar das diversas adaptações sofridas pelo edifício conventual após a extinção das ordens religiosas. As profundas obras de reconstrução da igreja, decorridas no início da década de 70 do século XIX, quando esta fora já elevada à dignidade de Paroquial de Nossa Senhora da Ajuda, não desvirtuaram o interesse arquitetónico do edifício ou do conjunto que este integra.
 

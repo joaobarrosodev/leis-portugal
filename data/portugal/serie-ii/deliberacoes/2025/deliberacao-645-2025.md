@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ d) Autorizar a inscrição e participação dos trabalhadores dos serviços que 
 
 e) Aprovar as férias dos dirigentes das unidades orgânicas por si tuteladas e as respetivas alterações.
 
-III - Delegar e subdelegar na Vogal, Patrícia Laires Pinheiro de Andrade Borges, os poderes necessários para a prática dos seguintes atos:
+III - Delegar e subdelegar na Vogal, [nome], os poderes necessários para a prática dos seguintes atos:
 
 a) Decidir e despachar os assuntos relativos à Unidade de Simplificação e Interligação, à Unidade de Sistemas de Informação e à Unidade de Gestão de Dados, sem prejuízo do disposto na alínea a) do número XVIII;
 
@@ -188,7 +190,7 @@ e) Autorizar a inscrição e a participação dos trabalhadores dos serviços qu
 
 f) Aprovar as férias dos dirigentes das unidades orgânicas por si tuteladas e as respetivas alterações.
 
-IV - Delegar e subdelegar na Vogal, Elisabete Maria Quintas da Silva, os poderes necessários para a prática dos seguintes atos:
+IV - Delegar e subdelegar na Vogal, [nome], os poderes necessários para a prática dos seguintes atos:
 
 a) Decidir e despachar os assuntos relativos à Unidade de Coordenação dos Fundos, à Unidade de Certificação e Gestão do Risco e ao Núcleo de Comunicação Externa, sem prejuízo do disposto na alínea a) do número I, no número XI e na alínea a) do número XVIII;
 
@@ -204,9 +206,9 @@ V - Delegar nos membros do Conselho Diretivo, relativamente aos serviços que su
 
 VI - Delegar em todos os membros do Conselho Diretivo, os poderes necessários à movimentação das contas de que a Agência, I. P. seja titular junto da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., incluindo autorizar transferências e emitir ordens de pagamento, de acordo com as condições de movimentação estabelecidas e com as áreas em si delegadas, bem como nas substituições a que se refere o ponto XIX.
 
-VII - Nas situações em que a movimentação das contas tituladas pela Agência, I. P., careça de duas assinaturas, os poderes necessários à sua movimentação são delegados, em função das atribuições de cada Unidade, na Diretora da Unidade de Gestão Financeira, Margarida Maria Coelho Cabral Joanaz de Melo e na Coordenadora do Núcleo de Gestão Orçamental, Maria João Silva Abreu Figueiredo, enquanto segundos elementos, conjuntamente com o membro do Conselho Diretivo responsável pela respetiva área delegada, bem como nas substituições a que se refere o ponto XIX.
+VII - Nas situações em que a movimentação das contas tituladas pela Agência, I. P., careça de duas assinaturas, os poderes necessários à sua movimentação são delegados, em função das atribuições de cada Unidade, na Diretora da Unidade de Gestão Financeira, [nome] e na Coordenadora do Núcleo de Gestão Orçamental, [nome], enquanto segundos elementos, conjuntamente com o membro do Conselho Diretivo responsável pela respetiva área delegada, bem como nas substituições a que se refere o ponto XIX.
 
-VIII - Delegar no Diretor da Unidade da Estrutura Segregada de Auditoria, Luís Alberto Pires Afonso Pereira dos Santos a competência para:
+VIII - Delegar no Diretor da Unidade da Estrutura Segregada de Auditoria, [nome] a competência para:
 
 a) Despachar e decidir os assuntos relativos à Unidade da Estrutura Segregada de Auditoria, sempre que os mesmos digam respeito a projetos apoiados pelo Programa Operacional de Assistência Técnica (POAT 2020) e pelo Programa de Assistência Técnica (PAT 2030) ou a outros projetos em que a Agência, I. P. seja entidade beneficiária;
 
@@ -218,13 +220,13 @@ d) Assegurar o acompanhamento das missões de controlo que tenham por objeto as 
 
 e) Comunicar às instâncias competentes, nos termos dos normativos nacionais e comunitários aplicáveis, as situações de irregularidades detetadas.
 
-IX - Delegar na Coordenadora do Núcleo de Cooperação Territorial, Graça Raquel Mendes Moreira Rocha, os poderes necessários para a validação de despesa que decorra da sua atividade.
+IX - Delegar na Coordenadora do Núcleo de Cooperação Territorial, [nome], os poderes necessários para a validação de despesa que decorra da sua atividade.
 
-X - Delegar na Coordenadora do Núcleo de Contratos e Património, Leonor Bugalho Lei, a autorização para a condução de viaturas por trabalhadores não integrados na carreira de motorista, nos termos do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de novembro, e do Despacho n.º 9837/2024, de 12 de agosto, publicado no Diário da República, 2.ª série, n.º 164, de 26 de agosto, o qual confere permissão genérica para a condução de viaturas oficiais afetas à Agência, I. P., aos membros do respetivo Conselho Diretivo, ao restante pessoal dirigente e aos trabalhadores afetos às Unidades da Estrutura Segregada de Auditoria e Certificação e Gestão de Risco, assim como a remessa de processos de Fiscalização Prévia e Concomitante e de MECP (Medidas Especiais de Contratação Pública), com o perfil de “Utilizador Autorizado - por Delegação de Competência”, nos termos e para os efeitos previstos nas Resoluções n.º 3/2022PG e 4/2022PG do Tribunal de Contas, sem prejuízo de outros utilizadores que venha a ser necessário registar.
+X - Delegar na Coordenadora do Núcleo de Contratos e Património, [nome], a autorização para a condução de viaturas por trabalhadores não integrados na carreira de motorista, nos termos do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de novembro, e do Despacho n.º 9837/2024, de 12 de agosto, publicado no Diário da República, 2.ª série, n.º 164, de 26 de agosto, o qual confere permissão genérica para a condução de viaturas oficiais afetas à Agência, I. P., aos membros do respetivo Conselho Diretivo, ao restante pessoal dirigente e aos trabalhadores afetos às Unidades da Estrutura Segregada de Auditoria e Certificação e Gestão de Risco, assim como a remessa de processos de Fiscalização Prévia e Concomitante e de MECP (Medidas Especiais de Contratação Pública), com o perfil de “Utilizador Autorizado - por Delegação de Competência”, nos termos e para os efeitos previstos nas Resoluções n.º 3/2022PG e 4/2022PG do Tribunal de Contas, sem prejuízo de outros utilizadores que venha a ser necessário registar.
 
-XI - Delegar na Diretora da Unidade de Certificação e Gestão de Risco, Gisela Rute Ferreira do Coito Rodrigues, a competência para despachar e decidir os assuntos relativos à Unidade de Certificação e Gestão de Risco, sempre que os mesmos digam respeito ao Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos (POSEUR) e ao Programa para a Ação Climática e Sustentabilidade (PACS) e, na sua ausência, falta ou impedimento no Coordenador no Núcleo de Certificação, Investimento Público e Privado, Rogério Martins.
+XI - Delegar na Diretora da Unidade de Certificação e Gestão de Risco, [nome], a competência para despachar e decidir os assuntos relativos à Unidade de Certificação e Gestão de Risco, sempre que os mesmos digam respeito ao Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos (POSEUR) e ao Programa para a Ação Climática e Sustentabilidade (PACS) e, na sua ausência, falta ou impedimento no Coordenador no Núcleo de Certificação, Investimento Público e Privado, [nome].
 
-XII - Delegar na diretora da Unidade de Gestão Financeira, Margarida Maria Coelho Cabral Joanaz de Melo e sem prejuízo da possibilidade de avocação pela Presidente, Cláudia Sofia de Almeida Gaspar Joaquim, ao abrigo do número I, os seguintes poderes para:
+XII - Delegar na diretora da Unidade de Gestão Financeira, [nome] e sem prejuízo da possibilidade de avocação pela Presidente, Cláudia Sofia de Almeida Gaspar Joaquim, ao abrigo do número I, os seguintes poderes para:
 
 a) Autorizar a realização de transferências e pagamentos, e de desembolsos e recuperação de dívidas, assumindo a mesma o perfil de autorizador nos Sistemas de Informação da Agência, I. P., de gestão de pagamentos, dívidas e de gestão de empréstimos;
 
@@ -236,7 +238,7 @@ d) Validar, para aprovação pelo Conselho Diretivo, a realização e o resgate 
 
 e) Emitir declarações referentes a assuntos relativos à Unidade de Gestão Financeira.
 
-XIII - Delegar no coordenador do Núcleo de Assessoria, Jurídico e Contencioso, António Manuel Baptista Ribeiro, e sem prejuízo da possibilidade de avocação pela Presidente, Cláudia Sofia de Almeida Gaspar Joaquim, ao abrigo do número I, os seguintes poderes para:
+XIII - Delegar no coordenador do Núcleo de Assessoria, Jurídico e Contencioso, [nome], e sem prejuízo da possibilidade de avocação pela Presidente, Cláudia Sofia de Almeida Gaspar Joaquim, ao abrigo do número I, os seguintes poderes para:
 
 a) Assinar, para efeitos de cobrança coerciva, as certidões de dívida a que se refere o artigo 14.º do [Decreto-Lei n.º 140/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2013-503034), de 18 de outubro, na sua redação atual, bem como os requerimentos de reclamação para verificação de créditos previstos no artigo 128.º do Código da Insolvência e da Recuperação de Empresas;
 
@@ -244,7 +246,7 @@ b) Despachar as respostas aos pedidos de informação ou colaboração das autor
 
 c) Despachar os processos referentes a impedimentos e condicionamentos no acesso aos fundos europeus, requisito de acesso aos apoios a que se refere o artigo 14.º do [Decreto-Lei n.º 159/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2014-58605739), de 27 de outubro e o artigo 16.º do [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862), de 22 de março, garantindo a atualização da informação de idoneidade, fiabilidade e dívidas aos fundos da política de coesão.
 
-XIV - Delegar na coordenadora do Núcleo de Gestão de Pessoas, Carla Cris na Florêncio da Rocha Rodrigues, e sem prejuízo da possibilidade de avocação pela Presidente, Cláudia Sofia de Almeida Gaspar Joaquim, ao abrigo do número I, os seguintes poderes para:
+XIV - Delegar na coordenadora do Núcleo de Gestão de Pessoas, [nome] na [nome], e sem prejuízo da possibilidade de avocação pela Presidente, Cláudia Sofia de Almeida Gaspar Joaquim, ao abrigo do número I, os seguintes poderes para:
 
 a) Emitir e assinar as declarações anuais de rendimentos de trabalho dependente, nos termos do artigo 119.º do Código do imposto sobre o rendimento de pessoas singulares, referentes aos trabalhadores que prestam serviço na Agência, I. P., ou nas estruturas de missão cujo apoio administrativo seja assegurado por este organismo;
 
@@ -260,7 +262,7 @@ f) Autorizar a mobilidade geral de trabalhadores para o Mapa Específico da Agê
 
 g) Emitir certificados de presença no âmbito das ações de capacitação e formação da Academia dos Fundos.
 
-XV - Delegar na coordenadora do Núcleo de Gestão Orçamental, Maria João Silva Abreu Figueiredo, e sem prejuízo da possibilidade de avocação pela Presidente, Cláudia Sofia de Almeida Gaspar Joaquim, ao abrigo do número I, os seguintes poderes para:
+XV - Delegar na coordenadora do Núcleo de Gestão Orçamental, [nome], e sem prejuízo da possibilidade de avocação pela Presidente, Cláudia Sofia de Almeida Gaspar Joaquim, ao abrigo do número I, os seguintes poderes para:
 
 a) Autorizar as transferências de verbas e alterações orçamentais, dentro dos limites previstos na lei orçamental, assim como autorizar a realização dos pagamentos no orçamento de funcionamento e de investimento da Agência, I. P.;
 
@@ -270,11 +272,11 @@ c) Autorizar a realização de despesas urgentes e inadiáveis de montante não 
 
 d) Autorizar a constituição de fundo de maneio.
 
-XVI - Constituir o Coordenador do Núcleo de Assessoria, Jurídico e Contencioso, António Manuel Baptista Ribeiro, como mandatário da Agência, I. P., em juízo e fora dele, conferindo-lhe, ainda, os poderes necessários para proceder à designação de licenciado em direito, nos termos do disposto no n.º 3 do artigo 11.º do Código de Processo nos Tribunais Administra vos.
+XVI - Constituir o Coordenador do Núcleo de Assessoria, Jurídico e Contencioso, [nome], como mandatário da Agência, I. P., em juízo e fora dele, conferindo-lhe, ainda, os poderes necessários para proceder à designação de licenciado em direito, nos termos do disposto no n.º 3 do artigo 11.º do Código de Processo nos Tribunais Administra vos.
 
-XVII - Delegar na Coordenadora do Núcleo de Gestão de Pessoas, Carla Cris na Florêncio da Rocha Rodrigues, os poderes necessários para assinar os documentos emanados pelo Conselho Diretivo, ou pelos seus membros, para efeitos de publicação no Diário da República e na Coordenadora do Núcleo de Contratos e Património, Leonor Bugalho Lei, os poderes necessários para assinar os documentos emanados pelo Conselho Diretivo, ou pelos seus membros, para efeitos de publicação no Diário da República no que se reporta a anúncios de procedimento de contratação pública, bem como para a autorização da despesa associada à publicação.
+XVII - Delegar na Coordenadora do Núcleo de Gestão de Pessoas, [nome] na [nome], os poderes necessários para assinar os documentos emanados pelo Conselho Diretivo, ou pelos seus membros, para efeitos de publicação no Diário da República e na Coordenadora do Núcleo de Contratos e Património, [nome], os poderes necessários para assinar os documentos emanados pelo Conselho Diretivo, ou pelos seus membros, para efeitos de publicação no Diário da República no que se reporta a anúncios de procedimento de contratação pública, bem como para a autorização da despesa associada à publicação.
 
-XVIII - Delegar, na Diretora da Unidade de Simplificação e Interligação, Joana do Ó dos Santos Coradinho, no Diretor da Unidade de Coordenação dos Fundos, Rui Alexandre dos Santos Inácio, na Diretora da Unidade de Certificação e Gestão de Risco, Gisela Rute Ferreira do Coito Rodrigues, no Diretor da Unidade de Política Regional, Nuno Miguel de Oliveira Romão, na Diretora da Unidade de Gestão Financeira, Margarida Maria Coelho Cabral Joanaz de Melo, na Diretora da Unidade de Gestão de Dados, Cris na Maria Rico Farinha, no Diretor da Unidade de Sistemas da Informação, António Manuel da Graça Lopes Miguéns, na Diretora da Unidade de Planeamento Inovação e Qualidade, Ana Paula Figueiredo Duarte, no Diretor da Unidade da Estrutura Segregada de Auditoria, Luís Alberto Pires Afonso Pereira dos Santos, no diretor da Unidade de Estratégia, Programação e Avaliação, Francisco de Freitas Vala Salvador, no Coordenador do Núcleo de Assessoria, Jurídico e Contencioso, António Manuel Baptista Ribeiro, na Coordenadora do Núcleo de Comunicação Externa, Cláudia Sofia Marques Silva e Costa, na Coordenadora do Núcleo de Gestão de Pessoas, Carla Cris na Florêncio da Rocha Rodrigues, na Coordenadora do Núcleo de Gestão Orçamental, Maria João da Silva Abreu Figueiredo, na Coordenadora do Núcleo de Gestão de Contratos e Património, Leonor Bugalho Lei, os poderes necessários para:
+XVIII - Delegar, na Diretora da Unidade de Simplificação e Interligação, Joana do Ó dos [nome], no Diretor da Unidade de Coordenação dos Fundos, [nome], na Diretora da Unidade de Certificação e Gestão de Risco, [nome], no Diretor da Unidade de Política Regional, [nome], na Diretora da Unidade de Gestão Financeira, [nome], na Diretora da Unidade de Gestão de Dados, Cris na [nome], no Diretor da Unidade de Sistemas da Informação, [nome], na Diretora da Unidade de Planeamento Inovação e Qualidade, [nome], no Diretor da Unidade da Estrutura Segregada de Auditoria, [nome], no diretor da Unidade de Estratégia, Programação e Avaliação, [nome], no Coordenador do Núcleo de Assessoria, Jurídico e Contencioso, [nome], na Coordenadora do Núcleo de Comunicação Externa, [nome], na Coordenadora do Núcleo de Gestão de Pessoas, [nome] na [nome], na Coordenadora do Núcleo de Gestão Orçamental, [nome], na Coordenadora do Núcleo de Gestão de Contratos e Património, [nome], os poderes necessários para:
 
 a) Assinar a correspondência e o expediente necessários à instrução dos processos das unidades orgânicas que dirigem, cumprindo as normas legais e de relacionamento interinstitucional;
 
@@ -286,17 +288,17 @@ d) Autorizar, até ao montante de 5.000,00 € (cinco mil euros), exclusiva e re
 
 XIX - No uso dos poderes conferidos pelos n.os1 e 3 do artigo 42.º do CPA:
 
-a) Nos casos de ausência, falta ou impedimento da Presidente do Conselho Diretivo, Cláudia Sofia de Almeida Gaspar Joaquim, designar como seu substituto o Vice-Presidente do Conselho Diretivo, Duarte Alexandre de Jesus Rodrigues, exceto no que se refere ao exercício dos poderes para decidir e despachar os assuntos relativos ao Núcleo de Gestão de Pessoas, em que essa substituição é assegurada pela Vogal do Conselho Diretivo da Agência, I. P., Elisabete Maria Quintas da Silva;
+a) Nos casos de ausência, falta ou impedimento da Presidente do Conselho Diretivo, Cláudia Sofia de Almeida Gaspar Joaquim, designar como seu substituto o Vice-Presidente do Conselho Diretivo, Duarte Alexandre de Jesus Rodrigues, exceto no que se refere ao exercício dos poderes para decidir e despachar os assuntos relativos ao Núcleo de Gestão de Pessoas, em que essa substituição é assegurada pela Vogal do Conselho Diretivo da Agência, I. P., [nome];
 
-b) A ausência, falta ou impedimento do Vice-Presidente do Conselho Diretivo, Duarte Alexandre de Jesus Rodrigues, é suprida pela Vogal do Conselho Diretivo, Elisabete Maria Quintas da Silva;
+b) A ausência, falta ou impedimento do Vice-Presidente do Conselho Diretivo, Duarte Alexandre de Jesus Rodrigues, é suprida pela Vogal do Conselho Diretivo, [nome];
 
-c) A ausência, falta ou impedimento da Vogal do Conselho Diretivo, Elisabete Maria Quintas da Silva é suprida pela Vogal do Conselho Diretivo Patrícia Laires Pinheiro de Andrade Borges, exceto no que se refere ao exercício dos poderes para despachar e decidir os assuntos relativos à Unidade de Certificação e Gestão de Risco, sempre que os mesmos digam respeito ao Programa Operacional de Assistência Técnica (POAT 2020) e ao Programa de Assistência Técnica (PAT 2030), em que essa substituição é assegurada pela Diretora da Unidade de Certificação e Gestão de Risco, Gisela Rute Ferreira do Coito Rodrigues;
+c) A ausência, falta ou impedimento da Vogal do Conselho Diretivo, [nome] é suprida pela Vogal do Conselho Diretivo [nome], exceto no que se refere ao exercício dos poderes para despachar e decidir os assuntos relativos à Unidade de Certificação e Gestão de Risco, sempre que os mesmos digam respeito ao Programa Operacional de Assistência Técnica (POAT 2020) e ao Programa de Assistência Técnica (PAT 2030), em que essa substituição é assegurada pela Diretora da Unidade de Certificação e Gestão de Risco, [nome];
 
-d) A ausência, falta ou impedimento da Vogal do Conselho Diretivo, Patrícia Laires Pinheiro de Andrade Borges, é suprida pela Presidente do Conselho Diretivo, Cláudia Sofia de Almeida Gaspar Joaquim, exceto nos assuntos em que a Agência, I. P., seja entidade beneficiária no Programa Operacional de Assistência Técnica (POAT 2020) e no Programa de Assistência Técnica (PAT 2030), em que essa substituição é assegurada pela Coordenadora da Núcleo de Gestão Orçamental, Maria João Silva Abreu Figueiredo;
+d) A ausência, falta ou impedimento da Vogal do Conselho Diretivo, [nome], é suprida pela Presidente do Conselho Diretivo, Cláudia Sofia de Almeida Gaspar Joaquim, exceto nos assuntos em que a Agência, I. P., seja entidade beneficiária no Programa Operacional de Assistência Técnica (POAT 2020) e no Programa de Assistência Técnica (PAT 2030), em que essa substituição é assegurada pela Coordenadora da Núcleo de Gestão Orçamental, [nome];
 
-e) A ausência, falta ou impedimento do Diretor da Unidade da Estrutura Segregada de Auditoria, Luís Alberto Pires Afonso Pereira dos Santos é suprida pela Coordenadora da Unidade de Programação, Auditoria e Controlo, Teresa Maria Filipe Cruz;
+e) A ausência, falta ou impedimento do Diretor da Unidade da Estrutura Segregada de Auditoria, [nome] é suprida pela Coordenadora da Unidade de Programação, Auditoria e Controlo, [nome];
 
-f) A ausência, falta ou impedimento da Diretora da Unidade de Gestão Financeira, Margarida Maria Coelho Cabral Joanaz de Melo, é suprida pela Coordenadora do Núcleo de Fluxos e Tesouraria, Sandra Maria Dias Martins.
+f) A ausência, falta ou impedimento da Diretora da Unidade de Gestão Financeira, [nome], é suprida pela Coordenadora do Núcleo de Fluxos e Tesouraria, [nome].
 
 XX - Determinar que o Conselho Diretivo toma conhecimento, na primeira reunião de Conselho Diretivo de cada mês, da lista e descrição dos atos praticados no mês anterior pelos membros do Conselho Diretivo, diretores e coordenadores, ao abrigo dos poderes delegados no número V, da alínea f) do número XIV e na alínea d) do número XVIII.
 
@@ -314,7 +316,7 @@ XXVI - Determinar que a presente deliberação entra em vigor no dia seguinte ao
 
 XXVII - A delegação de competências previstas no número XVIII, na parte respeitante ao Diretor da Unidade de Coordenação de Fundos, produz efeitos a par r de 15 de fevereiro de 2025 e a delegação de competências prevista no número XI é efetuada pelo período de um ano contado da produção de efeitos da presente deliberação.
 
-XXVIII - Entre a data de produção de efeitos da presente deliberação e 1 de fevereiro de 2025 as competências previstas nas alíneas c) a e) do número VIII, quando estejam em causa operações aprovadas pelo Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos (POSEUR) e pelo Programa para a Ação Climática e Sustentabilidade (PACS), são assegurados pela Coordenadora do Núcleo de Programação, Auditoria e Controlo, Teresa Maria Filipe Cruz.
+XXVIII - Entre a data de produção de efeitos da presente deliberação e 1 de fevereiro de 2025 as competências previstas nas alíneas c) a e) do número VIII, quando estejam em causa operações aprovadas pelo Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos (POSEUR) e pelo Programa para a Ação Climática e Sustentabilidade (PACS), são assegurados pela Coordenadora do Núcleo de Programação, Auditoria e Controlo, [nome].
 
 XXIX - Ficam ratificados todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados entre o dia 20 de janeiro de 2025 e a entrada em vigor da presente deliberação.
 

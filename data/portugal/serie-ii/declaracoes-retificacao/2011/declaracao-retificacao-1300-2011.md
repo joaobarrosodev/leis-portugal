@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1300/2011
 
-Por ter saído inexacta a publicação no Diário da República, 2.ª série, n.º 36, de 21 de Fevereiro de 2011, o despacho n.º 3426/2011 (2.ª série) relativamente à concessão do estatuto de igualdade de direitos e deveres e de direitos políticos previsto no Tratado de Amizade, Cooperação e Consulta entre a República Portuguesa e a República Federativa do Brasil, e nos termos dos artigos 15.º e 17.º da [Resolução da Assembleia da República n.º 83/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2000-583237), de 14 de Dezembro, conjugados com os artigos 2.º e 5.º do [Decreto-Lei n.º 154/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), de 15 de Julho, rectifica-se que onde se lê «Gislaine Maria Ferreira Becker» deve ler-se «Gislaine Maria Ferreira Becker Pavani».
+Por ter saído inexacta a publicação no Diário da República, 2.ª série, n.º 36, de 21 de Fevereiro de 2011, o despacho n.º 3426/2011 (2.ª série) relativamente à concessão do estatuto de igualdade de direitos e deveres e de direitos políticos previsto no Tratado de Amizade, Cooperação e Consulta entre a República Portuguesa e a República Federativa do Brasil, e nos termos dos artigos 15.º e 17.º da [Resolução da Assembleia da República n.º 83/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2000-583237), de 14 de Dezembro, conjugados com os artigos 2.º e 5.º do [Decreto-Lei n.º 154/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), de 15 de Julho, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 17 de Agosto de 2011. - Pelo Director Nacional, a Chefe de Departamento de Nacionalidade, Teresa Maria Carneiro de Andrade.
 

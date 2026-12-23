@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -614,7 +616,7 @@ validation:
 
 # Regulamento n.º 1320/2023
 
-Isaltino Afonso Morais, Licenciado em Direito, Presidente da Câmara Municipal de Oeiras:
+[nome], Licenciado em Direito, Presidente da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 23, realizada em 24 de outubro de 2023, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 27 de setembro de 2023, o Regulamento de Permissões Administrativas, Taxas e outras Receitas (RPATOR) do Município de Oeiras e que seguidamente se transcreve:
 
@@ -984,7 +986,7 @@ A concreta previsão das taxas e demais receitas municipais, bem como os quantit
 
 2 - A fundamentação económico-financeira relativa ao valor das taxas, designadamente os custos diretos e indiretos, os encargos financeiros, amortizações e futuros investimentos realizados ou a realizar, consta do Anexo II ao presente Regulamento.
 
-###### Artigo 31.º — Aplicação do IVA e do Imposto do Selo
+###### Artigo 31.º — Aplicação do [nome]
 
 Às taxas e outras receitas previstas no presente Regulamento acresce o Imposto sobre o Valor Acrescentado (IVA) ou o Imposto do Selo, quando legalmente devidos.
 
@@ -11056,33 +11058,33 @@ ii) Auditório Municipal Lourdes Norberto;
 
 iii) Auditório Municipal Ruy de Carvalho;
 
-iv) Auditório Maestro César Batalha;
+iv) Auditório [nome];
 
-v) Auditório Amélia Rey Colaço;
+v) Auditório [nome];
 
 vi) Auditório Novo Espaço
 
 vii) Auditório da Biblioteca Municipal de Oeiras;
 
-c) Livraria - Galeria Municipal Verney e galeria do Palácio Ribamar;
+c) Livraria - Galeria Municipal Verney e galeria do [nome];
 
 d) Espaços de interesse patrimonial:
 
 i) Fábrica da Pólvora;
 
-ii) Museu da Pólvora Negra;
+ii) Museu da [nome];
 
-iii) Palácio Anjos;
+iii) [nome];
 
 iv) Palácio do Egito;
 
 v) Palácio dos Aciprestes;
 
-vi) Palácio Flor da Murta;
+vi) [nome];
 
-vii) Palácio dos Marqueses de Pombal;
+vii) [nome];
 
-viii) Palácio Ribamar;
+viii) [nome];
 
 ix) Parque dos Poetas;
 
@@ -11298,7 +11300,7 @@ Os espaços de interesse patrimonial assumem especial relevância na memória co
 
 1 - Na gestão da sua utilização, os espaços de interesse patrimonial são preferencialmente vocacionados para a realização de iniciativas de dinamização cultural e eventos que promovam o conhecimento da memória e da identidade local, tendo em conta a especificidades próprias de cada equipamento.
 
-2 - A utilização do Palácio dos Marqueses de Pombal, classificado como monumento nacional, encontra-se sujeita ao regime constante da Lei de Bases de proteção e valorização do património cultural.
+2 - A utilização do [nome], classificado como monumento nacional, encontra-se sujeita ao regime constante da Lei de Bases de proteção e valorização do património cultural.
 
 ##### SUBSECÇÃO II — Equipamentos desportivos
 
@@ -11920,7 +11922,7 @@ d) Regulamento da Feira das Velharias, aprovado pelo Edital n.º 387/2003, de 18
 
 e) Regulamento da Feira do Jardim de Oeiras, aprovado pelo [Edital n.º 81/2010](https://diariodarepublica.pt/dr/detalhe/edital/81-2010-3177590), de 22 de fevereiro;
 
-f) Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do Palácio dos Marqueses de Pombal, constante do [Regulamento n.º 750/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/750-2016-75045494), publicado no Diário da República, 2.ª série, n.º 143, de 27 de julho de 2016;
+f) Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do [nome], constante do [Regulamento n.º 750/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/750-2016-75045494), publicado no Diário da República, 2.ª série, n.º 143, de 27 de julho de 2016;
 
 g) Regulamento das Hortas Urbanas do Município de Oeiras, constante do [Regulamento n.º 162/2018](https://diariodarepublica.pt/dr/detalhe/regulamento/162-2018-114864370), publicado no Diário da República, na 2.ª série, n.º 52, de 14 de março de 2018.
 
@@ -12334,7 +12336,7 @@ Pelo estacionamento de veículos de apoio à realização de filmagens, sessões
 
 ### CAPÍTULO VI — Entradas, bilhetes em Museus
 
-###### Artigo 15.º — Museu da Pólvora Negra, Palácio Anjos e Centro Cultural do Palácio do Egipto
+###### Artigo 15.º — Museu da [nome], [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/12/241000000/0047400844.pdf)
 
@@ -12636,7 +12638,7 @@ i) A indicação do nome e do contacto do técnico responsável pelo levantament
 
 17 - A preparação dos ficheiros é da total responsabilidade de quem os cria e possui os originais digitais, independentemente de se tratar de textos escritos ou peças desenhadas.
 
-18 - A planta de implantação e a planta síntese devem ser entregues igualmente em formato DWG (AutoCAD) e, SHP (shapefile), contendo a área total de intervenção, objeto do pedido, bem como os limites de implantação e limites de usos (discriminados no n.º 21), devidamente georreferenciados no sistema de coordenadas PT-TM06/ETRS89. Os dados a entregar devem ser do tipo área (polígonos fechados), sem utilização de tramas ou preenchimentos. Os dados tipo texto devem utilizar o tipo de letra True Type Font.
+18 - A planta de implantação e a planta síntese devem ser entregues igualmente em formato DWG (AutoCAD) e, SHP (shapefile), contendo a área total de intervenção, objeto do pedido, bem como os limites de implantação e limites de usos (discriminados no n.º 21), devidamente georreferenciados no sistema de coordenadas PT-TM06/ETRS89. Os dados a entregar devem ser do tipo área (polígonos fechados), sem utilização de tramas ou preenchimentos. Os dados tipo texto devem utilizar o tipo de letra [nome].
 
 19 - A planta síntese deve ser desenvolvida sobre a "Planta Base para Loteamentos" (gerada a partir das folhas da Cartografia Topográfica vetorial, à escala 1:2000 ou superior, devidamente homologada, a fornecer pelo Município de Oeiras, mediante o pagamento da taxa prevista no artigo 3.º da parte ii do Anexo I, obedecendo à seguinte estrutura de camadas, a preencher pelo requerente, caso se aplique:
 

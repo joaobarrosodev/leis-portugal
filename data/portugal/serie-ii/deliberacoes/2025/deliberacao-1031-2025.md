@@ -4,7 +4,7 @@ id: pt:dre:928479770:por
 title: Deliberação n.º 1031/2025
 short_title: null
 summary: Designação, em regime de substituição, no cargo de diretor do Departamento de Tecnologias e Sistemas de Informação
-  da Agência Portuguesa do Ambiente, IP (APA, IP), do licenciado Luís Alberto de Carvalho Matias Duarte.
+  da Agência Portuguesa do Ambiente, IP (APA, IP), do licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação n.º 1031/2025
 
-Designação, em regime de substituição, no cargo de Diretor do Departamento de Tecnologias e Sistemas de Informação da Agência Portuguesa do Ambiente, IP (APA, IP) do Licenciado Luís Alberto de Carvalho Matias Duarte
+Designação, em regime de substituição, no cargo de Diretor do Departamento de Tecnologias e Sistemas de Informação da Agência Portuguesa do Ambiente, IP (APA, IP) do Licenciado [nome]
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelos [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto, [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro, [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7 de dezembro e [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -115,7 +117,7 @@ Considerando a vacatura do lugar de Diretor do Departamento de Tecnologias e Sis
 
 O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, do Licenciado Luís Alberto de Carvalho Matias Duarte, no cargo de Diretor do Departamento de Tecnologias e Sistemas de Informação.
+Proceder à designação, em regime de substituição, do Licenciado [nome], no cargo de Diretor do Departamento de Tecnologias e Sistemas de Informação.
 
 O designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -125,34 +127,6 @@ A presente deliberação foi aprovada na reunião do Conselho Diretivo da APA, I
 
 Síntese curricular
 
-Dados pessoais:
-
-Nome: Luís Alberto de Carvalho Matias Duarte.
-
-Data de nascimento: 3 de maio de 1963.
-
-Habilitações académicas:
-
-Licenciatura em Informática - Universidade Autónoma de Lisboa;
-
-Pós-Graduação em Engenharia Eletrotécnica e de Computadores - Instituto Superior Técnico.
-
-Formação complementar relevante:
-
-Seminário de Alta Direção ministrado pelo INA de 12 a 16 de dezembro de 2005.
-
-Atividade profissional:
-
-Desde 22 de junho de 2013 - Chefe da Divisão de Tecnologias de Informação do Departamento de Tecnologias e Sistemas de Informação da Agência Portuguesa do Ambiente, I. P.;
-
-De 1 de maio de 2012 a 21 de junho de 2013 - Chefe do Gabinete de Tecnologia de Informação e Comunicação da Agência Portuguesa do Ambiente, I. P.;
-
-De 15 de março de 2003 a 30 de abril de 2012 - Chefe de Divisão de Informática do Instituto da Água;
-
-Iniciou o exercício de funções na Administração Pública em 2 de novembro de 1982;
-
-Desenvolveu atividades no âmbito de administração de Sistemas e Programação, integrado na carreira de Operador de Sistemas de Informática;
-
-Desde maio 1995 passou a desempenhar funções de administração de sistemas e redes de comunicações, integrado na carreira de Técnico Superior de Informática.
+[…]
 
 319395779

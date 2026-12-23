@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Dar início ao processo de extinção da IPE - Investimentos e Participações Empresariais, S. A., devendo este estar definido até ao final de 2002 e realizados todos os actos necessários à sua conclusão até ao final do 1.º semestre de 2003.
 
-2 - Nomear o engenheiro João Talone encarregado de missão junto dos Ministros das Finanças e da Economia para o acompanhamento do processo de extinção da IPE, propondo, nomeadamente, os instrumentos e as acções necessários à concretização de tais objectivos.
+2 - Nomear o engenheiro [nome] encarregado de missão junto dos Ministros das Finanças e da Economia para o acompanhamento do processo de extinção da IPE, propondo, nomeadamente, os instrumentos e as acções necessários à concretização de tais objectivos.
 
 3 - O nomeado é equiparado a presidente de empresa pública do grup A e de nível de complexidade máxima para efeitos remuneratórios e de representação.
 
@@ -114,40 +116,4 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 Curriculum vitae
 
-Nome - João Ramalho Talone.
-
-Idade - 50 anos.
-
-Nacionalidade - portuguesa.
-
-Estado civil - casado, duas filhas.
-
-Em 1974, com 22 anos, concluiu no Instituto Superior Técnico o curso de Engenharia Civil, com a média final de 15 valores.
-
-Simultaneamente, fez o curso superior de Management do Instituto Nacional de Investigação Industrial. Dez anos depois, em 1984, fez o MBA, Master of Business Administration, na universidade Nova de Lisboa (Wharton School of Pensylvania), com a média final de 18 valores, sendo o 1.º do curso.
-
-Monitor e assistente das seguintes cadeiras na Universidade: Métodos Estatísticos (1972-1973) e Investigação Operacional (1973-1975).
-
-Professor auxiliar convidado para o último ano do curso de Economia da Universidade Nova de Lisboa (1988-1989), área de Negócio Internacional.
-
-Iniciou a sua actividade profissional em Abril de 1974 como administrador-delegado de uma empresa industrial multinacional de origem sueca. Durante o ano de 1984 fundou, como sócio, uma empresa especializada em gestão de projecto para edifícios bancários. Assim iniciou a ligação ao projecto do Banco Comercial Português. Foi convidado para integrar este Banco como director-geral em Abril de 1988, passando a administrador do Banco em Fevereiro de 1991.
-
-Como representante do Banco desde 1988, foi presidente do conselho de administração da Ocidental Gest, Ocidental Seguros, Ocidental Vida e Ocidental Auto.
-
-Foi também administrador do BCP - Investimentos, S. G. P. S. (Asset Management do Grupo BCP).
-
-Em 1994 foi eleito membro do Supervisory Board da Eureko, em conjunto com a Avero Centraal Beheer da Holanda, a Friends Provident da Grã-Bretanha, a Topdanmark da Dinamarca e a Wasa da Suécia.
-
-Em 1995 foi eleito presidente do conselho de administração dos Grupos Seguradores Bonança e BPA Seguros e das Gestoras de Fundos de Pensões Vanguarda e Praemium, empresas que, em conjunto com o Grupo Ocidental, passaram a integrar a Holding Seguros e Pensões, líder do mercado português.
-
-Em 1996 foi eleito administrador da SERVIBANCA - Empresa de Prestação de Serviços, A. C. E.
-
-Em Junho de 1995 foi eleito membro da Associação de Genève. Passou a membro do board desta associação seguradora internacional a partir de 2000. Foi vice-presidente da Associação Portuguesa de Seguradores (APS).
-
-Em 1 de Setembro de 1999 foi nomeado presidente do conselho de administração da Eureko, continuando como membro do conselho de administração do Banco Comercial Português e presidente da Seguros e Pensões.
-
-Resignou das suas funções no Grupo BCP e na Eureko, com efeitos reportados a 31 de Janeiro de 2002.
-
-Frequentou o Advanced Management Program da Harvard Business School entre Fevereiro e Junho de 2002.
-
-Lisboa, Julho de 2002.
+[…]

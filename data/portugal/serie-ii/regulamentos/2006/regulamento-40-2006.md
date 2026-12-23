@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -340,7 +342,7 @@ Os candidatos podem apresentar reclamação do resultado final, devidamente fund
 
 2 - À excepção do disposto no número anterior o presente Regulamento aplica-se a partir do ano lectivo de 2006-2007.
 
-28 de Abril de 2006. - O Professor-Coordenador, Manuel de Almeida Correia.
+28 de Abril de 2006. - O Professor-Coordenador, [nome].
 
 ## ANEXO — Áreas científicas sobre as quais incidem as provas teóricas de avaliação de competências e conhecimentos
 

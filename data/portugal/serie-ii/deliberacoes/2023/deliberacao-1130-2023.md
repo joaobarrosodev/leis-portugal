@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:223899923:por
 title: Deliberação n.º 1130/2023
 short_title: null
-summary: Nomeação, em regime de substituição, da licenciada Ana Filipa dos Santos Cação Luz no cargo de coordenadora da Unidade
-  de Formação e Desenvolvimento de Recursos Humanos
+summary: Nomeação, em regime de substituição, da licenciada [nome] no cargo de coordenadora da Unidade de Formação e Desenvolvimento
+  de Recursos Humanos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ IV - A designação em regime de substituição dos cargos de direção intermé
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), na sua reunião de 19 de outubro de 2023, deliberou:
 
-1 - Nomear, em regime de substituição, a licenciada Ana Filipa dos Santos Cação Luz no cargo de Coordenadora da Unidade de Formação e Desenvolvimento de Recursos Humanos do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Nomear, em regime de substituição, a licenciada [nome] no cargo de Coordenadora da Unidade de Formação e Desenvolvimento de Recursos Humanos do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente nomeação produz efeitos a 23 de outubro de 2023.
 
@@ -111,34 +113,6 @@ Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P
 
 ## ANEXO — Nota curricular
 
-Dados pessoais:
-
-Nome: Ana Filipa dos Santos Cação Luz;
-
-Data de nascimento: 01 de junho de 1972;
-
-Nacionalidade: Portuguesa.
-
-Habilitações académicas e profissionais:
-
-Especialização em Enfermagem de Saúde Infantil e Pediatria, pela Escola Superior de Saúde da Cruz Vermelha de Lisboa, em 2009 (título de Especialista em Saúde Infantil e Pediatria atribuído pela Ordem dos Enfermeiros);
-
-Licenciatura em Direito, pela Faculdade de Direito da Universidade Lusíada, em 2008;
-
-Licenciatura em Enfermagem, pela Escola Superior de Enfermagem Calouste Gulbenkian de Lisboa, em 2006 (atualmente integrada na Escola Superior de Enfermagem de Lisboa);
-
-Bacharelato em Enfermagem, pela Escola Superior de Enfermagem do Instituto Português de Oncologia de Lisboa Francisco Gentil, em 1995 (atualmente integrada na Escola Superior de Enfermagem de Lisboa).
-
-Experiência profissional:
-
-Entre abril e outubro de 2023, exercício de funções como técnica superior na Divisão de Saúde Sexual, Reprodutiva, Infantil e Juvenil, da Direção-Geral da Saúde;
-
-Entre maio de 2015 e abril de 2023, exercício de funções como técnica superior no Departamento de Planeamento e Gestão de Recursos Humanos na Saúde, da Administração Central do Sistema de Saúde, I. P., nas quais desenvolveu, entre outras, tarefas e atividades que visaram a implementação da residência farmacêutica;
-
-Entre 2008 e 2015, exercício de funções como Enfermeira Coordenadora do Serviço de Cardiologia Pediátrica, do Centro Hospitalar de Lisboa Ocidental, E. P. E.;
-
-Entre 1998 e 2008, exercício de funções como Enfermeira, no Serviço de Cardiologia Pediátrica, do Centro Hospitalar de Lisboa Ocidental, E. P. E.;
-
-Entre 1995 e 1998, exercício de funções como Enfermeira, no Serviço de Cirurgia Cardiotorácica, do Centro Hospitalar de Lisboa Ocidental, E. P. E.
+[…]
 
 316982537

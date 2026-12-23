@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Portaria n.º 955/2005 (2.ª série)
 
-Portaria n.º 955/2005 (2.ª série). - Tornando-se necessário alterar o estado de armamento do NRP António Enes, no uso da competência que me é conferida pelo disposto na alínea a) do n.º 4 do artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto, e em conformidade com o despacho de 23 de Maio de 1983 do Ministro da Defesa Nacional:
+Portaria n.º 955/2005 (2.ª série). - Tornando-se necessário alterar o estado de armamento do NRP [nome], no uso da competência que me é conferida pelo disposto na alínea a) do n.º 4 do artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto, e em conformidade com o despacho de 23 de Maio de 1983 do Ministro da Defesa Nacional:
 
-Determino que o NRP António Enes passe ao estado de armamento reduzido a partir de 2 de Setembro de 2005.
+Determino que o NRP [nome] passe ao estado de armamento reduzido a partir de 2 de Setembro de 2005.
 
 25 de Agosto de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

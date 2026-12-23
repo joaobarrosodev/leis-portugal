@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1130335:por
 title: Declaração n.º 411/2009
 short_title: null
-summary: Punido com a pena disciplinar de reforma compulsiva - cabo n.º 1811326, José Figueiredo Fernandes
+summary: Punido com a pena disciplinar de reforma compulsiva - cabo n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Declaração n.º 411/2009
 
-Por despacho de SS. Ex.ª o Secretario de Estado da Administração Interna, de 20 de Outubro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Zelo, previsto no n.º 1, e n.º 2 alínea b) do artigo 12.º, do Dever de Isenção, previsto no n.º 1 e n.º 2 alínea a), do artigo 13.º, do Dever de Correcção, previsto no n.º 1, e n.º 2 alíneas a) e l) do artigo 14.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º 1811326 - José Figueiredo Fernandes, do Comando Territorial da Guarda da GNR.
+Por despacho de SS. Ex.ª o Secretario de Estado da Administração Interna, de 20 de Outubro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Zelo, previsto no n.º 1, e n.º 2 alínea b) do artigo 12.º, do Dever de Isenção, previsto no n.º 1 e n.º 2 alínea a), do artigo 13.º, do Dever de Correcção, previsto no n.º 1, e n.º 2 alíneas a) e l) do artigo 14.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º [número] - [nome], do Comando Territorial da Guarda da GNR.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
 
-Comando-Geral da Guarda em Lisboa, 27 de Outubro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, Ten. Cor. Inf.ª
+Comando-Geral da Guarda em Lisboa, 27 de Outubro de 2009. - O Director de Justiça e Disciplina, [nome], Ten. Cor. Inf.ª
 
 202627919

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10293-1942-344726
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10293-1942-344726
+  content_url: https://files.diariodarepublica.pt/1s/1942/12/29200/15731573.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8e176d25181ad14635f3f552ef4d63ea15412205a9ebbc20ab73bb9a521bfd0f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:54Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10293
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/29200/15731573.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/29200/15731573.pdf)
+
+Tendo, pelo motivo de a revisão e aprovação dos orçamentos gerais das colónias de Angola e Moçambique para 1943 serem realizadas nas mesmas colónias pelo Ministro das Colónias efectivo, havido necessidade de efectuar com a necessária antecipação o ajustamento «dos projectos dos orçamentos dos organismos dependentes do Ministério das Colónias, também para 1948, a fim de se apurar a respectiva cotização nos termos dos artigos 193.º e 195.º da Reforma do mesmo Ministério aprovada pelo decreto n.º 26:180, de 7 de Janeiro de 1936, e de a transmitir às referidas colónias, como, com efeito, se fez em telegramas de 3 e 4 de Setembro de 1942;
+
+Tendo sido posteriormente, pelo decreto-lei n.º 32:269, . de 19 do referido mês de Setembro, reorganizados os serviços do Conselho do Império Colonial, do que resultoy uma deminuição de despesa de 108.000$, correspondente à redução, de seis para quatro, do número dos vogais juízes de 2.º instância, nos termos da alínea b) do artigo 2.º do mencionado diploma;
+
+Não tendo sido possível alterar consequentemente a cotização acima referida, que, constituindo as verbas inscritas para os organismos dependentes no capítulo 10.º da tabela de despesa dos orçamentos gerais das colónias, tinha sido já transmitida telegraficamente, como acima se disse, às colónias de Angola e Moçambique;
+
+Mas sendo necessário definir a situação do Conselho do Império Colonial assim criada pelo seu orçamento para 1943, aprovado pela portaria n.º 10:278, de 7 de Dezembro de 1942, em face do aludido decreto-lei n.º 32:269:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, esclarecer:
+
+1.º Que a composição do Conselho do Império Colonial é a que foi fixada no artigo 2.º do decreto-lei n.º 82:269, de 19 de Setembro de 1942.
+
+- 2.º E que o excesso de 108.000$ na verba de 324.000$ atribuída a «seis vogais nomeados, a 54.000$», no artigo 1.º do orçamento de despesa do Conselho aprovado pela portaria n.º 10:278, de 7 de Dezembro de 1942, a que já se fez referência no preâmbulo da presente portaria, deverá transitar como saldo para o orçamento da receita do mesmo Conselho para 1944.
+
+Ministério das Colónias, 18 de Dezembro de 1942. — O Ministro das Colónias, interino, Francisco José Caeiro.

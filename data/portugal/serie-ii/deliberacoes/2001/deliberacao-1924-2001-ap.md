@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 1924/2001 - AP. - Por despacho do Secretário de Estado da Saúde de 10 de Agosto de 2001, foram autorizadas as renovações dos contratos a termo certo, pelo período de seis meses renováveis, com as seguintes enfermeiras:
 
-Liliana Alves Vieira - com efeitos a 17 de Julho de 2001.
+[nome] - com efeitos a 17 de Julho de 2001.
 
-Lucinda Maria Carvalho Pimenta - com efeitos a 17 de Julho de 2001.
+[nome] - com efeitos a 17 de Julho de 2001.
 
-Sara Cristina Silva Ruivo - com efeitos a 1 de Agosto de 2001.
+[nome] - com efeitos a 1 de Agosto de 2001.
 
-Vânia Maria Oliveira Coimbra - com efeitos a 17 de Julho de 2001.
+[nome] - com efeitos a 17 de Julho de 2001.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-10 de Outubro de 2001. - O Administrador-Delegado. Jorge Nobre Mourão.
+10 de Outubro de 2001. - O Administrador-Delegado. [nome].

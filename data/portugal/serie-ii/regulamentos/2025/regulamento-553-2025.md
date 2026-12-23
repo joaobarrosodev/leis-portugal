@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1223,7 +1225,7 @@ Assinatura
 
 1.2 - Aspetos gerais de uma auditoria (ISA 200-220)
 
-1.3 - ISA LCE especificidades
+1.3 - [nome] especificidades
 
 2 - Processo de aceitação do cliente
 

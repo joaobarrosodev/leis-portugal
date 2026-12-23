@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 19 de Maio de 2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes a seguir mencionados:
 
-17011796, ALF RC Ana Luísa de Matos Dias - EME/UnAp.
+[número], [nome] - EME/UnAp.
 
-15735902, ALF RC Joaquim dos Santos Carreira - DFin.
+[número], [nome] - DFin.
 
-30 de Maio de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+30 de Maio de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

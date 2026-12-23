@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,7 +186,7 @@ i) 1 Amplificador (MA1300Q) Zsound
 
 j) 1 Amplificação e processamento de sinal
 
-k) 1 Mesa Mistura DigitaL - M32 Live Midas
+k) 1 Mesa Mistura DigitaL - M32 [nome]
 
 l) 2 Microfone SHURE SM58LCE
 
@@ -194,15 +196,15 @@ n) 2 Microfone Instrumentos Sennheiser XSW2- RECP+BELP
 
 o) 2 Microfone de cabeça Sennheiser ME 3
 
-p) 1 Consola de Chamada Bosch
+p) 1 Consola de Chamada [nome]
 
-q) 1 Altifalante Bosch teto 6W
+q) 1 [nome] teto 6W
 
-r) 1 Stagebox Midas DL16
+r) 1 [nome] DL16
 
 s) 1 Microfone p/ conferencia - Delegado -CCSD_DL BOSCH
 
-t) 1 Unidade de conferencia c/ Grav, CCSD CURD BOSCH
+t) 1 Unidade de conferencia c/ Grav, CCSD [nome]
 
 u) 1 Amplificador/misturador 120W - 2 zonas-BOSCH
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36778-1948-152521
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36778-1948-152521
+  content_url: https://files.diariodarepublica.pt/1s/1948/03/05300/01690169.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:46:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 29cbc6e4d575543612286f44922d28c6384a80940e2e388e0f475e340189477d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:46:32Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36778
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/05300/01690169.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/05300/01690169.pdf)
+
+Considerando que foram adjudicadas à firma The British Electrical Engineering & Machinery 0º, L', as obras de execução da rede de distribuição de água ao Centro de Aviação Naval de Lisboa, na península do Montijo ; l
+
+Considerando que para à execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de trezentos e sessenta dias, que abrange parte do ano económico de 1948 e do de 1949;
+
+Tendo em vista o disposto no & único do artigo d.º do decreto n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Comissão de Obras da Base Naval de Lisboa a celebrar contrato com a firma The British Electrical Engineering & Machinery Cº, L', para execução das obras da rede de distribuição de água ao Centro de Aviação Naval de Lisboa, na península do Montijo, pela importância de 417.000$.
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Comissão de Obras da Base Naval de Lisboa despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 300.000$ no corrente ano e 117.000$, ou que se apurar como saldo, no ano de 1949.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 5 de Março de 1948. — António Óscar DE Fraçoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — José Frederico do Casal Ribeiro Ulrich.

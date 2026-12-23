@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -400,13 +402,13 @@ Celebrado em Alverca do Ribatejo, aos dezoito (18) dias do mês de fevereiro do 
 
 Pelo Empregador Público:
 
-Afonso Lourenço Correia da Costa, Presidente da Junta de Freguesia de Alverca do Ribatejo e Sobralinho.
+[nome], Presidente da Junta de Freguesia de Alverca do Ribatejo e Sobralinho.
 
 Pela Associação Sindical designada por Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins (STAL), os membros da respetiva direção nacional:
 
-Frederico Nuno Silva Vilas Santos Simões, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
-Isabel Maria Gabriel Rosa Amor, na qualidade de mandatária.
+[nome], na qualidade de mandatária.
 
 Depositado em 3 de janeiro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 1/2017, a fl. 43 do livro n.º 2.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,43 +109,43 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Designar como representantes efectivos do Governo no Conselho Económico e Social:
 
-a) Prof. Doutor João Borges de Assunção;
+a) Prof. [nome];
 
-b) Dr.ª Alda Caetano de Carvalho;
+b) Dr.ª [nome];
 
-c) Embaixador João Pedro da Silveira Carvalho;
+c) [nome];
 
-d) Dr.ª Marina Collot;
+d) Dr.ª [nome];
 
-e) Dr. Carlos Viana de Carvalho;
+e) Dr. [nome];
 
-f) Prof. Doutor Fernando Adão da Fonseca;
+f) Prof. [nome];
 
-g) Dr.ª Maria Cândida Medeiros Soares;
+g) Dr.ª [nome];
 
-h) Prof. Doutor Paulo José Jubilado Soares de Pinho.
+h) Prof. [nome].
 
 2 - Designar como suplentes dos representantes referidos no número anterior, respectivamente:
 
-a) Dr. José Pereira Lopes;
+a) Dr. [nome];
 
-b) Dr. Fernando Maria Lopes Chau;
+b) Dr. [nome];
 
-c) Embaixador José Tadeu Soares;
+c) [nome];
 
-d) Dr. Edmundo Gomes;
+d) Dr. [nome];
 
-e) Engenheiro Leonel Vieira Amorim;
+e) Engenheiro [nome];
 
-f) Dr. Eugénio Barata;
+f) Dr. [nome];
 
-g) Dr. Fernando Ribeiro Lopes;
+g) Dr. [nome];
 
-h) Dr. Rui Tomás Vilaça de Castro Feijó.
+h) Dr. [nome].
 
-3 - Designar como representante efectivo do sector empresarial do Estado no Conselho Económico e Social a Dr.ª Maria José Marrafinha Pardana Constâncio.
+3 - Designar como representante efectivo do sector empresarial do Estado no Conselho Económico e Social a Dr.ª [nome].
 
-4 - Designar como suplente da representante designada no número anterior o Dr. José Manuel Silva Rodrigues.
+4 - Designar como suplente da representante designada no número anterior o Dr. [nome].
 
 5 - A presente resolução produz efeitos desde a data da sua aprovação.
 

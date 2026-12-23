@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 805/2000 (2.ª série)
 
-Edital n.º 805/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital de Lisboa, no processo disciplinar n.º 543/D/93, foi aplicada ao Dr. António Manuel Martins Gambôa Alves, que usa o nome abreviado António Gambôa Alves, portador da cédula profissional n.º 5702 L, a pena diciplinar de três anos de suspensão, por violação dos deveres previstos nos artigos 76.º, n.os 1 e 3, 86.º, n.º 1, e 89.º do Estatuto da Ordem dos Advogados.
+Edital n.º 805/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital de Lisboa, no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que usa o nome abreviado [nome], portador da cédula profissional n.º [número], a pena diciplinar de três anos de suspensão, por violação dos deveres previstos nos artigos 76.º, n.os 1 e 3, 86.º, n.º 1, e 89.º do Estatuto da Ordem dos Advogados.
 
 A contagem da pena tem início a 28 de Abril de 2000.
 

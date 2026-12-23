@@ -29,6 +29,8 @@ legal_status: unknown
 notes:
 - 'Fonte sem texto: o DRE lista este diploma como consolidado mas não tem texto consolidado em nenhuma data (verificado em
   2026-11-20).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -135,19 +137,19 @@ Estando em curso os trabalhos de transposição da referida diretiva, o Decreto-
 
 Tal procedimento, conduzido pela Direção-Geral de Energia e Geologia (DGEG) iniciou-se com a publicação do Edital n.º 930-A/2025, de 21 de maio, com vista à nomeação, a título transitório, da entidade responsável pelo planeamento, desenvolvimento e gestão da infraestrutura de rede dedicada a hidrogénio, em território nacional, até à designação definitiva da entidade após a transposição da Diretiva (UE) 2024/1788, do Parlamento Europeu e do Conselho, de 13 de junho de 2024.
 
-No seguimento da correspondente instrução pela DGEG, foi recebida a informação n.º 115/2025/DGEG, de 12 de junho, que, após a análise das manifestações de interesse, propõe a nomeação da REN Gás, SA, ou sociedade por si detida, como entidade responsável a título transitório.
+No seguimento da correspondente instrução pela DGEG, foi recebida a informação n.º 115/2025/DGEG, de 12 de junho, que, após a análise das manifestações de interesse, propõe a nomeação da [nome], SA, ou sociedade por si detida, como entidade responsável a título transitório.
 
-Solicitado parecer à Entidade Reguladora dos Serviços Energéticos (ERSE), ao abrigo do disposto no artigo 16.º e seguintes dos seus Estatutos, aprovados pelo Decreto-Lei n.º 97/2002, de 12 de abril, na sua redação atual, a ERSE pronunciou-se favoravelmente no sentido da admissibilidade da nomeação em causa, proposta pela DGEG. No referido parecer, emitido a 20 de junho de 2025, reconhece a admissibilidade e conveniência da referida nomeação da REN Gás, SA, destacando a sua experiência, robustez técnica, cumprimento das regras de separação (unbundling) e a necessidade de garantir a representação nacional na futura Rede Europeia de Operadores de Redes de Hidrogénio (ENNOH), desde o início do seu funcionamento, que deverá ocorrer já no mês de julho de 2025.
+Solicitado parecer à Entidade Reguladora dos Serviços Energéticos (ERSE), ao abrigo do disposto no artigo 16.º e seguintes dos seus Estatutos, aprovados pelo Decreto-Lei n.º 97/2002, de 12 de abril, na sua redação atual, a ERSE pronunciou-se favoravelmente no sentido da admissibilidade da nomeação em causa, proposta pela DGEG. No referido parecer, emitido a 20 de junho de 2025, reconhece a admissibilidade e conveniência da referida nomeação da [nome], SA, destacando a sua experiência, robustez técnica, cumprimento das regras de separação (unbundling) e a necessidade de garantir a representação nacional na futura Rede Europeia de Operadores de Redes de Hidrogénio (ENNOH), desde o início do seu funcionamento, que deverá ocorrer já no mês de julho de 2025.
 
 Assim, nos termos e para os efeitos do disposto no n.º 2 do artigo 6.º do Decreto-Lei n.º 79/2025, de 21 de maio, determino:
 
-1 - É nomeada, a título transitório, a REN Gás, SA, ou sociedade por si detida, como entidade responsável pelo planeamento, desenvolvimento e gestão da infraestrutura de rede dedicada a hidrogénio, em território nacional.
+1 - É nomeada, a título transitório, a [nome], SA, ou sociedade por si detida, como entidade responsável pelo planeamento, desenvolvimento e gestão da infraestrutura de rede dedicada a hidrogénio, em território nacional.
 
 2 - A presente nomeação vigora até à designação definitiva da entidade responsável, a ocorrer após a transposição da Diretiva (UE) 2024/1788 para o ordenamento jurídico nacional.
 
 3 - A entidade nomeada deve assegurar o cumprimento das obrigações previstas na legislação nacional e europeia aplicável, nomeadamente no que respeita às regras de separação (unbundling), à segurança, à sustentabilidade e à integração com os sistemas energéticos existentes.
 
-4 - Enquanto entidade nomeada a título transitório, a REN Gás, SA, assegura a representação nacional na Rede Europeia de Operadores de Redes de Hidrogénio (ENNOH), nos termos do artigo 57.º do Regulamento (UE) 2024/1789, até à certificação definitiva do operador nacional.
+4 - Enquanto entidade nomeada a título transitório, a [nome], SA, assegura a representação nacional na Rede Europeia de Operadores de Redes de Hidrogénio (ENNOH), nos termos do artigo 57.º do Regulamento (UE) 2024/1789, até à certificação definitiva do operador nacional.
 
 > Retificado pelo/a [Declaração de Retificação n.º 614/2025/2 - Diário da República n.º 128/2025, Série II de 2025-07-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/614-2025-923837168), com efeitos a partir de 2025-06-23.
 

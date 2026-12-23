@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 506/2001
 
-Deliberação n.º 506/2001. - Delegações e subdelegações de competências. - O conselho de administração do Hospital de Curry Cabral, por deliberação de 14 de Março de 2001, atribui ao administrador-delegado, Dr. José Alberto Ferraria Neves Neto, por delegação, nos termos do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e por subdelegação, nos termos daquele preceito e do despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde, que confere a faculdade de subdelegação, as competências relativas aos seguintes actos:
+Deliberação n.º 506/2001. - Delegações e subdelegações de competências. - O conselho de administração do Hospital de Curry Cabral, por deliberação de 14 de Março de 2001, atribui ao administrador-delegado, Dr. [nome], por delegação, nos termos do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e por subdelegação, nos termos daquele preceito e do despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde, que confere a faculdade de subdelegação, as competências relativas aos seguintes actos:
 
 1 - Por delegação:
 

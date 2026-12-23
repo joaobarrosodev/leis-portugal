@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 # Portaria n.º 1223/2002 (2.ª série)
 
-Portaria n.º 1223/2002 (2.ª série). - Por portaria de 30 de Julho de 2002 do GEN CEM, foi graduado no posto de coronel, nos termos do n.º 4 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, o TCOR GRAD SAR 17638073, Cláudio Correia Ferreira. Conta a graduação no posto de coronel desde 30 de Abril de 2002, data a partir da qual lhe são devidos os respectivos vencimentos.
+Portaria n.º 1223/2002 (2.ª série). - Por portaria de 30 de Julho de 2002 do GEN CEM, foi graduado no posto de coronel, nos termos do n.º 4 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, o TCOR GRAD SAR [número], [nome]. Conta a graduação no posto de coronel desde 30 de Abril de 2002, data a partir da qual lhe são devidos os respectivos vencimentos.
 
 2 de Agosto de 2002. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

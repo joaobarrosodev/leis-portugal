@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Tendo havido um erro material no [Aviso n.º 3903/2022](https://diariodarepublic
 
 Onde se lê:
 
-«(...) Sérgio Filipe Pereira de Jesus, Carlos Alberto Carvalho da Costa Cardoso, Daniel Baldini Regueirinha e Nelson Cardoso Monteiro, com a remuneração mensal ilíquida de (euro)645,07 correspondente à 4.ª posição e ao nível remuneratório 4, e Carlos Alberto Cerqueira Joaquim, com a remuneração mensal ilíquida de (euro)635,07 correspondente à 4.ª posição e ao nível remuneratório 4,(...)»
+«(...) [nome], [nome], [nome], com a remuneração mensal ilíquida de (euro)645,07 correspondente à 4.ª posição e ao nível remuneratório 4, e [nome], com a remuneração mensal ilíquida de (euro)635,07 correspondente à 4.ª posição e ao nível remuneratório 4,(...)»
 
 deve ler-se:
 
-«(...) Sérgio Filipe Pereira de Jesus, com efeitos a 9 de novembro de 2020 e Carlos Alberto Carvalho da Costa Cardoso, Daniel Baldini Regueirinha e Nelson Cardoso Monteiro, com efeitos a 1 de fevereiro de 2021, tendo sido posicionados na 4.ª posição remuneratória e o nível remuneratório 4 da carreira de assistente operacional da tabela remuneratória única dos trabalhadores que exercem funções públicas.»
+«(...) [nome], com efeitos a 9 de novembro de 2020 e [nome], [nome], com efeitos a 1 de fevereiro de 2021, tendo sido posicionados na 4.ª posição remuneratória e o nível remuneratório 4 da carreira de assistente operacional da tabela remuneratória única dos trabalhadores que exercem funções públicas.»
 
 Competência subdelegada - Despacho n.º 3/DMRH/2022, de 3 de janeiro, publicado no Boletim Municipal n.º 1455, de 6 de janeiro de 2022.
 

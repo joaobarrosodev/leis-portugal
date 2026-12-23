@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2630981:por
 title: Portaria n.º 42/2013
 short_title: null
-summary: Concessão da medalha de serviços distintos, grau prata, ao capitão-de-mar-e-guerra AN João Manuel Pinto Figueira
-  Curado
+summary: Concessão da medalha de serviços distintos, grau prata, ao capitão-de-mar-e-guerra AN [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +88,15 @@ validation:
 
 # Portaria n.º 42/2013
 
-Louvo o 294170 capitão-de-mar-e-guerra AN João Manuel Pinto Figueira Curado pela forma eficiente, dedicada e extraordinariamente competente como tem desempenhado, durante os últimos seis anos, as funções de coordenador da equipa logística responsável pelo suporte e evolução do Sistema Integrado de Gestão do Ministério da Defesa Nacional (SIGDN).
+Louvo o [número] capitão-de-mar-e-guerra AN [nome] pela forma eficiente, dedicada e extraordinariamente competente como tem desempenhado, durante os últimos seis anos, as funções de coordenador da equipa logística responsável pelo suporte e evolução do Sistema Integrado de Gestão do Ministério da Defesa Nacional (SIGDN).
 
-Dotado de elevada competência técnico-profissional, de elevado sentido do dever e responsabilidade e de notável aptidão para bem servir nas mais diversas circunstâncias, o capitão-de-mar-e-guerra João Curado tem demonstrado um excelente desempenho na forma como aplica os conhecimentos, possibilitando um correto e eficaz alinhamento da parametrização dos processos logísticos do Sistema Integrado de Gestão com a legislação e as necessidades das Forças Armadas. Os resultados obtidos, cujo mérito deve ser reconhecido como de excelência, dignificam o Ministério da Defesa Nacional e podem mesmo ser considerados como uma referência na Administração Pública.
+Dotado de elevada competência técnico-profissional, de elevado sentido do dever e responsabilidade e de notável aptidão para bem servir nas mais diversas circunstâncias, o capitão-de-mar-e-guerra [nome] tem demonstrado um excelente desempenho na forma como aplica os conhecimentos, possibilitando um correto e eficaz alinhamento da parametrização dos processos logísticos do Sistema Integrado de Gestão com a legislação e as necessidades das Forças Armadas. Os resultados obtidos, cujo mérito deve ser reconhecido como de excelência, dignificam o Ministério da Defesa Nacional e podem mesmo ser considerados como uma referência na Administração Pública.
 
 Militar disciplinado e disciplinador, tem cultivado em elevado grau as virtudes da lealdade e da honestidade, pautando a sua conduta para com superiores e subordinados pela aceitação consciente da disciplina e pela reconhecida afirmação de coragem moral, que o creditam como um exemplo a seguir.
 
-Pela sua disponibilidade para o trabalho em equipa, pela competência técnica demonstrada e pelo elevado desempenho, o capitão-de-mar-e-guerra AN João Curado é merecedor do reconhecimento público das suas funções de coordenador da equipa logística de suporte ao Sistema Integrado de Gestão da Defesa Nacional e os serviços por si prestados, devem ser considerados como extraordinários, relevantes e distintos.
+Pela sua disponibilidade para o trabalho em equipa, pela competência técnica demonstrada e pelo elevado desempenho, o capitão-de-mar-e-guerra AN [nome] é merecedor do reconhecimento público das suas funções de coordenador da equipa logística de suporte ao Sistema Integrado de Gestão da Defesa Nacional e os serviços por si prestados, devem ser considerados como extraordinários, relevantes e distintos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha de serviços distintos, grau prata, ao capitão de mar-e-guerra AN João Manuel Pinto Figueira Curado.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha de serviços distintos, grau prata, ao capitão de mar-e-guerra AN [nome].
 
 11 de janeiro de 2013. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

@@ -103,7 +103,7 @@ validation:
 
 Pedido de declaração de ilegalidade de normas n.º 2312/99 - 1.ª Secção de Contencioso Administrativo.
 
-Recorrente: Amadeu Campos Menezes, residente na Rua de João Frederico Ludovice, 32, 4.º, esquerdo, em Lisboa.
+Recorrente: [nome], residente na [morada].
 
 Autoridades recorridas: Ministro das Finanças e Ministro Adjunto.
 

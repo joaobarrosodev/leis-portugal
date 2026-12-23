@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:906175746:por
 title: Regulamento n.º 195/2025
 short_title: null
-summary: Aprova o Regulamento Prémio Nascimento Leitão.
+summary: Aprova o Regulamento Prémio [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,33 +110,33 @@ validation:
 
 # Regulamento n.º 195/2025
 
-Regulamento Prémio Nascimento Leitão
+Regulamento Prémio [nome]
 
 A Universidade de Aveiro promove o evento Estatística na Tomada de Decisão em Saúde (Statistics on Health Decision Making), no qual se reúne o mundo clínico, académico e empresarial, com o objetivo de se proceder à discussão das linhas estratégicas da estatística na decisão na área da saúde. A realização deste evento visa contribuir para o que de melhor se faz em estatística médica, bem como para a dinamização da investigação, nesta área, em Portugal.
 
-O referido evento decorre anualmente na Universidade de Aveiro e, no âmbito do mesmo, é atribuído à melhor comunicação oral, o Prémio Nascimento Leitão, cujo financiamento cabe a uma entidade externa à Universidade de Aveiro, através de acordo a estabelecer anualmente.
+O referido evento decorre anualmente na Universidade de Aveiro e, no âmbito do mesmo, é atribuído à melhor comunicação oral, o Prémio [nome], cujo financiamento cabe a uma entidade externa à Universidade de Aveiro, através de acordo a estabelecer anualmente.
 
-É nesta conformidade que, uma vez promovida a consulta pública do respetivo projeto de Regulamento, ao abrigo da alínea c) do n.º 3 do artigo 100.º e 101.º, ambos do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atualizada, do n.º 3 do artigo 110.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, na sua redação atual, e nos termos do disposto na alínea m) do n.º 3 do artigo 23.º dos Estatutos da Universidade de Aveiro, homologados pelo [Despacho Normativo n.º 1-C/2017](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-c-2017-106930349), de 19 de abril, publicado no Diário da República, 2.ª série, n.º 80, de 24 de abril, é aprovado o presente Regulamento que consagra os termos e as condições da participação no concurso para a atribuição do Prémio Nascimento Leitão, de acordo com os artigos seguintes:
+É nesta conformidade que, uma vez promovida a consulta pública do respetivo projeto de Regulamento, ao abrigo da alínea c) do n.º 3 do artigo 100.º e 101.º, ambos do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atualizada, do n.º 3 do artigo 110.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, na sua redação atual, e nos termos do disposto na alínea m) do n.º 3 do artigo 23.º dos Estatutos da Universidade de Aveiro, homologados pelo [Despacho Normativo n.º 1-C/2017](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-c-2017-106930349), de 19 de abril, publicado no Diário da República, 2.ª série, n.º 80, de 24 de abril, é aprovado o presente Regulamento que consagra os termos e as condições da participação no concurso para a atribuição do Prémio [nome], de acordo com os artigos seguintes:
 
 ###### Artigo 1.º — Objetivo
 
-A atribuição do Prémio Nascimento Leitão tem como objetivo distinguir a comunicação oral no evento Estatística na Tomada de Decisão em Saúde (Statistics on Health Decision Making), doravante designado por evento, que se evidencie pela originalidade, impacto para a decisão em saúde, metodologia de análise de dados e qualidade da apresentação.
+A atribuição do Prémio [nome] tem como objetivo distinguir a comunicação oral no evento Estatística na Tomada de Decisão em Saúde (Statistics on Health Decision Making), doravante designado por evento, que se evidencie pela originalidade, impacto para a decisão em saúde, metodologia de análise de dados e qualidade da apresentação.
 
 ###### Artigo 2.º — Candidatos
 
-1 - Podem apresentar candidaturas ao Prémio Nascimento Leitão os participantes do evento, validamente inscritos e autores de trabalhos originais do tipo comunicação oral na área da estatística médica.
+1 - Podem apresentar candidaturas ao Prémio [nome] os participantes do evento, validamente inscritos e autores de trabalhos originais do tipo comunicação oral na área da estatística médica.
 
 2 - Os candidatos que preencham qualquer dos casos de impedimento previstos no artigo 69.º e seguintes do Código do Procedimento Administrativo (CPA) são automaticamente excluídos do Prémio.
 
 ###### Artigo 3.º — Candidaturas
 
-1 - A formalização de candidatura ao Prémio Nascimento Leitão requer o preenchimento da declaração de inscrição, conforme formulário disponível na página eletrónica do evento.
+1 - A formalização de candidatura ao Prémio [nome] requer o preenchimento da declaração de inscrição, conforme formulário disponível na página eletrónica do evento.
 
 2 - Os candidatos podem obter esclarecimentos adicionais, acerca do processo de submissão de candidaturas, através do endereço de correio eletrónico estatisticamedica@ua.pt.
 
 ###### Artigo 4.º — Requisitos e critérios
 
-1 - São requisitos de aceitação de candidatura ao Prémio Nascimento Leitão, cumulativamente, os seguintes:
+1 - São requisitos de aceitação de candidatura ao Prémio [nome], cumulativamente, os seguintes:
 
 a) A inscrição no evento de, pelo menos, um dos autores do trabalho;
 
@@ -180,7 +182,7 @@ d) Dois vogais suplentes.
 
 ###### Artigo 8.º — Avaliação inicial
 
-Os trabalhos candidatos, em formato de resumo, são previamente avaliados e seriados, pelos elementos da Comissão Científica do evento, de acordo com os requisitos e critérios de avaliação estabelecidos no artigo 4.º, e os dez trabalhos mais bem posicionados são submetidos, no prazo de 20 dias, à avaliação do Júri do Prémio Nascimento Leitão, constituído ao abrigo do artigo anterior.
+Os trabalhos candidatos, em formato de resumo, são previamente avaliados e seriados, pelos elementos da Comissão Científica do evento, de acordo com os requisitos e critérios de avaliação estabelecidos no artigo 4.º, e os dez trabalhos mais bem posicionados são submetidos, no prazo de 20 dias, à avaliação do Júri do Prémio [nome], constituído ao abrigo do artigo anterior.
 
 ###### Artigo 9.º — Avaliação final
 
@@ -234,7 +236,7 @@ c) Excluir, a todo o tempo, qualquer candidato que viole as regras e ou adote co
 
 1 - A Universidade de Aveiro é responsável pelo tratamento informático e confidencial dos dados pessoais de todos os candidatos e garante a sua proteção e utilização unicamente para os fins do presente concurso, de acordo com o disposto no Regulamento (EU) n.º 679/2016, de 27 de abril e a [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto.
 
-2 - São revogadas quaisquer disposições anteriores que se encontrem em vigor à data de aprovação do presente Regulamento e sejam aplicáveis ao Prémio Nascimento Leitão.
+2 - São revogadas quaisquer disposições anteriores que se encontrem em vigor à data de aprovação do presente Regulamento e sejam aplicáveis ao Prémio [nome].
 
 3 - O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 

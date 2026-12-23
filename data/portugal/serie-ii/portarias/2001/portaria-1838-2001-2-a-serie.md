@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 1838/2001 (2.ª série)
 
-Portaria n.º 1838/2001 (2.ª série). - Considerando que importa dar cumprimento ao Acórdão proferido em 17 de Dezembro de 1999 pelo Supremo Tribunal Administrativo, que deu provimento ao recurso n.º 37 879 interposto pela assistente de investigação Maria Cristina de Avelar Cantinho Lopes Martins, declarando-a definitivamente provida na carreira de investigação científica do quadro de pessoal do Instituto Nacional de Investigação Agrária:
+Portaria n.º 1838/2001 (2.ª série). - Considerando que importa dar cumprimento ao Acórdão proferido em 17 de Dezembro de 1999 pelo Supremo Tribunal Administrativo, que deu provimento ao recurso n.º [número] interposto pela assistente de investigação [nome], declarando-a definitivamente provida na carreira de investigação científica do quadro de pessoal do Instituto Nacional de Investigação Agrária:
 
 Ao abrigo do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 59/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1976-505986), de 23 de Janeiro:
 

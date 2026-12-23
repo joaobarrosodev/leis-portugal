@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201512016:por
 title: Portaria n.º 690/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, 2.ª classe, ao Tenente-Coronel Hugo Miguel Miranda Ribeiro Correia
-  Barbedo
+summary: Louvor e concessão da Medalha da Defesa Nacional, 2.ª classe, ao Tenente-Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Portaria n.º 690/2022
 
-Louvo, por proposta do Diretor-Geral da Polícia Judiciária Militar, o Tenente-Coronel de Infantaria Paraquedista, NIM 18073396, Hugo Miguel Miranda Ribeiro Correia Barbedo, pela forma extremamente competente, altamente meritória e prestigiante, como tem desempenhado, ao longo dos últimos três anos, as funções de Investigador Chefe de Equipa, na Unidade de Investigação Criminal, da Polícia Judiciária Militar.
+Louvo, por proposta do Diretor-Geral da Polícia Judiciária Militar, o Tenente-Coronel de Infantaria Paraquedista, NIM [número], [nome], pela forma extremamente competente, altamente meritória e prestigiante, como tem desempenhado, ao longo dos últimos três anos, as funções de Investigador Chefe de Equipa, na Unidade de Investigação Criminal, da Polícia Judiciária Militar.
 
 Oficial possuidor de excecionais qualidades e virtudes militares, humanas e profissionais, integrou-se no serviço desta Polícia de forma extremamente expedita, alavancando as evidentes capacidades e qualidades que detém, e atingindo, num curto espaço temporal, elevadíssimos padrões como Investigador Chefe de Equipa, destacando-se decisivamente nas diligências de investigação de complexidade elevada que chefiou. Caracterizando-se por ser extremamente perspicaz e empreendedor, desenvolve, de forma contínua, ações e iniciativas com o desiderato de uma melhoria contínua da organização, particularmente nas áreas da investigação criminal sob competência desta Polícia, destacando-se por partilhar e debater com os demais os raciocínios e os pontos de vista que as suportam, ponto inegavelmente decisivo para o crescimento das organizações.
 
@@ -91,9 +92,9 @@ Fruto das condições conjunturais que a organização enfrentou, para além das
 
 Não pode deixar de ser referida a excelência do seu desempenho nos períodos em que assumiu a coordenação do Polo do Porto desta PJM, onde a sua competência profissional, designadamente, a sua capacidade de liderança, lealdade e abnegação baseada na sua reconhecida capacidade de diálogo, partilha de conhecimento e motivação para o trabalho em equipa, para além de um relacionamento interpessoal muito positivo, lhe deram grande destaque neste campo.
 
-Pela afirmação constante de elevados dotes de carácter, espírito de sacrifício e de obediência é de toda a justiça reconhecer o Tenente-Coronel Hugo Barbedo como merecedor deste público louvor, afirmando-se que com o seu desempenho contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Polícia Judiciária Militar e do Ministério da Defesa Nacional.
+Pela afirmação constante de elevados dotes de carácter, espírito de sacrifício e de obediência é de toda a justiça reconhecer o Tenente-Coronel [nome] como merecedor deste público louvor, afirmando-se que com o seu desempenho contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Polícia Judiciária Militar e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º, e na alínea b) do n.º 1 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 2.ª classe, ao Tenente-Coronel de Infantaria Paraquedista, NIM 18073396, Hugo Miguel Miranda Ribeiro Correia Barbedo.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º, e na alínea b) do n.º 1 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 2.ª classe, ao Tenente-Coronel de Infantaria Paraquedista, NIM [número], [nome].
 
 16 de setembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

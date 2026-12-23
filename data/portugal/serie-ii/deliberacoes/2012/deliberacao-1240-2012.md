@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:980791:por
 title: Deliberação n.º 1240/2012
 short_title: null
-summary: Celebrado contrato de trabalho em funções públicas por tempo indeterminado com Andreia Sofia Ramos Pêgo, na categoria
-  de técnica de 2.ª classe de saúde ambiental, da carreira de técnico de diagnóstico e terapêutica, do mapa de pessoal do
-  ACES Dão Lafões II
+summary: Celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de técnica de
+  2.ª classe de saúde ambiental, da carreira de técnico de diagnóstico e terapêutica, do mapa de pessoal do ACES Dão Lafões
+  II
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, IP, de 5 de abril de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 3 postos de trabalho de Técnica de 2.ª Classe de Saúde Ambiental, da carreira de Técnico de Diagnóstico e Terapêutica, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com Andreia Sofia Ramos Pêgo na categoria de Técnica de 2.ª Classe de Saúde Ambiental, da carreira de Técnico de Diagnóstico e Terapêutica, do mapa de pessoal do ACES Dão Lafões II da Administração Regional do Centro, IP, posicionada no 1.º escalão - índice 114 da carreira de Técnico de Diagnóstico e Terapêutica, a que corresponde a remuneração de 1.020,06 (euro), com efeitos a 1 de junho de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 3 postos de trabalho de Técnica de 2.ª Classe de Saúde Ambiental, da carreira de Técnico de Diagnóstico e Terapêutica, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de Técnica de 2.ª Classe de Saúde Ambiental, da carreira de Técnico de Diagnóstico e Terapêutica, do mapa de pessoal do ACES Dão Lafões II da Administração Regional do Centro, IP, posicionada no 1.º escalão - índice 114 da carreira de Técnico de Diagnóstico e Terapêutica, a que corresponde a remuneração de 1.020,06 (euro), com efeitos a 1 de junho de 2012.
 
 6 de setembro de 2012. - O Presidente do Conselho Diretivo, Dr. José Manuel Azenha Tereso.
 

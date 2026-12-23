@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182213305:por
 title: Portaria n.º 478/2022
 short_title: null
-summary: Concede a Medalha Filantropia e Dedicação, grau prata, ao mestre José Festas, a título póstumo, pelos serviços prestados
+summary: Concede a Medalha Filantropia e Dedicação, grau prata, ao mestre [nome], a título póstumo, pelos serviços prestados
   ao Instituto de Socorros a Náufragos
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de filantropia e dedicação, grau prata, ao Mestre José Festas, a título póstumo, pelos, muito importantes, serviços prestados ao Instituto de Socorros a Náufragos.
+É concedida a medalha de filantropia e dedicação, grau prata, ao Mestre [nome], a título póstumo, pelos, muito importantes, serviços prestados ao Instituto de Socorros a Náufragos.
 
 30-03-2022. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

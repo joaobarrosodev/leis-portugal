@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ Nas zonas definidas pelo artigo anterior deverá ser respeitada a seguinte sinal
 
 1.3 - Sinal de Parque:
 
-Rua Florbela Espanca (junto ao Hotel Solar dos Mascarenhas) - dois lugares de estacionamento exclusivo a clientes;
+Rua Florbela Espanca (junto ao Hotel Solar [nome]) - dois lugares de estacionamento exclusivo a clientes;
 
 [...]
 
 1.5 - Estacionamento para Deficientes:
 
-Rua Florbela Espanca (junto ao Hotel Solar dos Mascarenhas) - um lugar de estacionamento exclusivo a clientes com mobilidade condicionada.»
+Rua Florbela Espanca (junto ao Hotel Solar [nome]) - um lugar de estacionamento exclusivo a clientes com mobilidade condicionada.»
 
 10 de outubro de 2016. - O Presidente da Câmara Municipal, Manuel João Fontainhas Condenado.
 

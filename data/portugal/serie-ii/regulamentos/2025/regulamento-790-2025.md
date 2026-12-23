@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -275,9 +277,9 @@ ___
 
 A preencher pela Junta de Freguesia da Malagueira e Horta das Figueiras
 
-Deposito atestado, Sim___ Não ___
+Deposito atestado, [nome] ___
 
-Estragos ou Danos, Sim ___ Não ___ Quais? ___
+Estragos ou Danos, [nome]? ___
 
 Verificado pelo Assistente Responsável a ___/___/___, ___
 

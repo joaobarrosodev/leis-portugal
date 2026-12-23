@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -183,7 +185,7 @@ b) documento comprovativo da equivalência ou reconhecimento ao grau de licencia
 
 6 - Sempre que aplicável e para os efeitos previstos nos artigos 11.º e 12.º, devem ainda instruir a candidatura os seguintes documentos:
 
-a) Ficha ENES e/ ou Historial de candidatura ao ensino superior público emitido pela DGES onde constem as classificações obtidas nas provas de ingresso ao mestrado integrado em Medicina do ICBAS referidas no ponto 1 do artigo 11.º do presente regulamento, na escala numérica de 0 a 200 e realizadas a partir do ano 2008 (inclusive).
+a) [nome] e/ ou Historial de candidatura ao ensino superior público emitido pela DGES onde constem as classificações obtidas nas provas de ingresso ao mestrado integrado em Medicina do ICBAS referidas no ponto 1 do artigo 11.º do presente regulamento, na escala numérica de 0 a 200 e realizadas a partir do ano 2008 (inclusive).
 
 b) Documento(s) comprovativo(s) do percurso profissional na área das ciências da vida e da saúde.
 

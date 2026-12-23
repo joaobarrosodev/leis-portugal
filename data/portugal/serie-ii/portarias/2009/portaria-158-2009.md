@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Quadro de Oficiais TOCART
 
 Tenente, os:
 
-TENG TOCART, 132893 L, Tiago Alexandre Rebelo de Sousa Pinto, COFA.
+TENG TOCART, [número] L, [nome], COFA.
 
-TENG TOCART, 132857 D, Alexandre José de Sousa Félix, CFMTFA.
+TENG TOCART, [número] D, [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 
 Mantêm o escalão remuneratório em que se encontram.
 
-13 de Janeiro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+13 de Janeiro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

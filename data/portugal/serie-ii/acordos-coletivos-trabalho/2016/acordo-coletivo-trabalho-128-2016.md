@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ LIPOR - "Serviço Intermunicipalizado de Gestão de Resíduos do Grande Porto", 
 
 E
 
-SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por Sr. Fernando Fraga, Vice-Secretário Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário e Sr. Manuel António Sousa Santos, Membro do Secretariado Nacional, igualmente na qualidade de mandatário.
+SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por Sr. [nome], Vice-Secretário Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário e Sr. [nome], Membro do Secretariado Nacional, igualmente na qualidade de mandatário.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -594,11 +596,11 @@ Baguim do Monte, 14 de dezembro de 2015.
 
 Pelo Empregador Público:
 
-Pela LIPOR - Serviço Intermunicipalizado de Gestão de Resíduos do Grande Porto, o Presidente do Conselho de Administração, Eng.º Aires Henrique do Couto Pereira.
+Pela LIPOR - Serviço Intermunicipalizado de Gestão de Resíduos do Grande Porto, o Presidente do Conselho de Administração, Eng.º [nome].
 
 Pela Associação Sindical:
 
-Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos, o Vice Secretário-geral, Sr. Fernando Gonçalves Fraga e o Membro do Secretariado Nacional, Sr. Manuel António Sousa Santos, ambos na qualidade de Mandatários.
+Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos, o Vice Secretário-geral, Sr. [nome] e o Membro do Secretariado Nacional, Sr. [nome], ambos na qualidade de Mandatários.
 
 Depositado em 30 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 474/2015, a fls. 98 do livro n.º 1.
 

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:333814:por
 title: Portaria n.º 607/2010
 short_title: null
-summary: Concessiona a zona de caça turística do Vale Serrano - Presa, por um período de 12 anos, a Maria Manuela Cortes da
-  Gama Pinheiro, constituída por um prédio rústico sito na freguesia de Idanha-a-Nova, município de Idanha-a-Nova (processo
-  n.º 5524-AFN)
+summary: Concessiona a zona de caça turística do Vale Serrano - Presa, por um período de 12 anos, a [nome], constituída por
+  um prédio rústico sito na freguesia de Idanha-a-Nova, município de Idanha-a-Nova (processo n.º 5524-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -115,7 +114,7 @@ Cumpridos os preceitos legais, e com fundamento no disposto na alínea a) do art
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística do Vale Serrano - Presa (processo n.º 5524-AFN), por um período de 12 anos, renovável automaticamente por dois períodos iguais, a Maria Manuela Cortes da Gama Pinheiro, com o número de identificação fiscal 115030867 e domicílio no Largo da Senhora das Dores, 31, 6060-155 Idanha-a-Nova, constituída por um prédio rústico sito na freguesia de Idanha-a-Nova, município de Idanha-a-Nova, com a área de 504 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística do Vale Serrano - Presa (processo n.º 5524-AFN), por um período de 12 anos, renovável automaticamente por dois períodos iguais, a [nome], com o número de identificação fiscal [número] e domicílio no [morada], constituída por um prédio rústico sito na freguesia de Idanha-a-Nova, município de Idanha-a-Nova, com a área de 504 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Efeitos da sinalização
 

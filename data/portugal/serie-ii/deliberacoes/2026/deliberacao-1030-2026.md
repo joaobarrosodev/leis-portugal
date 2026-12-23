@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,51 +102,51 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 1.º grau, os trabalhadores infra elencados, que agora cessam funções:
 
-Pedro Carboila Correia Lopes, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Viana do Castelo, com efeitos a 11 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Viana do Castelo, com efeitos a 11 de agosto de 2026;
 
-Manuel António Ferreira de Sousa, no cargo de Diretor de Centro do Centro de Emprego Barcelos, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego Barcelos, com efeitos a 9 de agosto de 2026;
 
-José Pedro Pires Machado, no cargo de Diretor de Centro do Centro de Emprego do Médio Ave, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego do Médio Ave, com efeitos a 9 de agosto de 2026;
 
-Carlos Vítor da Cunha Gonçalves, no cargo de Diretor-Adjunto de Centro do Centro de Emprego do Médio Ave, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor-Adjunto de Centro do Centro de Emprego do Médio Ave, com efeitos a 9 de agosto de 2026;
 
-Jones Maciel Santos Silva, no cargo de Diretor de Centro do Centro de Emprego de Vila Nova de Famalicão, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego de Vila Nova de Famalicão, com efeitos a 9 de agosto de 2026;
 
-Maria João Carvalho Ramos, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Bragança, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Bragança, com efeitos a 9 de agosto de 2026;
 
-Vítor José Neves Bebiano, no cargo de Diretor-Adjunto de Centro do Centro de Emprego e Formação Profissional de Bragança, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor-Adjunto de Centro do Centro de Emprego e Formação Profissional de Bragança, com efeitos a 9 de agosto de 2026;
 
-Manuel Carlos Pereira Rodrigues, no cargo de Diretor-Adjunto de Centro do Centro de Emprego e Formação Profissional de Bragança, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor-Adjunto de Centro do Centro de Emprego e Formação Profissional de Bragança, com efeitos a 9 de agosto de 2026;
 
-Marisa Raquel Paulo Matias, no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional de Bragança, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional de Bragança, com efeitos a 9 de agosto de 2026;
 
-Fernanda Maria Lourenço Trigo Silva, no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional de Vila Real, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional de Vila Real, com efeitos a 9 de agosto de 2026;
 
-Jorge Humberto Martins Pires, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional do Alto Tâmega, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional do Alto Tâmega, com efeitos a 9 de agosto de 2026;
 
-Alina Maria Azevedo Sousa Vaz, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Vila Real, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Vila Real, com efeitos a 9 de agosto de 2026;
 
-Pedro Miguel Torres Varejão dos Reis, no cargo de Diretor de Centro do Centro de Emprego do Tâmega e Sousa, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego do Tâmega e Sousa, com efeitos a 9 de agosto de 2026;
 
-João Fernando Lopes de Sousa, no cargo de Diretor-Adjunto de Centro do Centro de Emprego do Tâmega e Sousa, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor-Adjunto de Centro do Centro de Emprego do Tâmega e Sousa, com efeitos a 9 de agosto de 2026;
 
-José Augusto Marques da Silva, no cargo de Diretor de Centro do Centro de Emprego de Gondomar, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego de Gondomar, com efeitos a 9 de agosto de 2026;
 
-Evandro Luís Pereira Silva Oliveira, no cargo de Diretor de Centro do Centro de Emprego da Maia, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego da Maia, com efeitos a 9 de agosto de 2026;
 
-Alice Maria Ribeiro de Sousa, no cargo de Diretora de Centro do Centro de Emprego de Matosinhos, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretora de Centro do Centro de Emprego de Matosinhos, com efeitos a 9 de agosto de 2026;
 
-Élio Coelho Rocha, no cargo de Diretor de Centro do Centro de Emprego de Penafiel, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego de Penafiel, com efeitos a 9 de agosto de 2026;
 
-João Carlos Ferreira de Mira Paulo, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional do Porto, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional do Porto, com efeitos a 9 de agosto de 2026;
 
-Emanuel José Dias Moreira, no cargo de Diretor de Centro do Centro de Emprego da Póvoa de Varzim, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego da Póvoa de Varzim, com efeitos a 9 de agosto de 2026;
 
-Manuel Domingos Areal e Sousa, no cargo de Diretor de Centro do Centro de Emprego de Santo Tirso, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego de Santo Tirso, com efeitos a 9 de agosto de 2026;
 
-José Ricardo da Conceição Faria, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Vila Nova de Gaia, com efeitos a 9 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Vila Nova de Gaia, com efeitos a 9 de agosto de 2026;
 
-Maria de Fátima Barbosa Tavares Bastos, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Entre Douro e Vouga, com efeitos a 9 de agosto de 2026.
+[nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Entre Douro e Vouga, com efeitos a 9 de agosto de 2026.
 
 2026-09-01. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

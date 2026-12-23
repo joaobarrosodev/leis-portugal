@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Assim, nos termos e para os efeitos do disposto no artigos 139.º e 140.º do CP
 
 A alteração do referido regulamento poderá igualmente ser consultada no site institucional do Município em www.cm-matosinhos.pt, assim como no Boletim Municipal.
 
-E eu Ana Cristina Freitas Moreira, Diretora do Departamento Jurídico, subscrevi o presente aviso.
+E eu [nome], Diretora do Departamento Jurídico, subscrevi o presente aviso.
 
 21 de dezembro de 2023. - A Presidente da Câmara, Dr.ª Luísa Salgueiro.
 

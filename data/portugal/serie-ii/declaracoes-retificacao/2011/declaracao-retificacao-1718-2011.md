@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Declaração de rectificação n.º 1718/2011
 
-Após publicação com inexactidão, no Diário da República, 2.ª série, n.º 213, de 7 de Novembro de 2011, a p. 44059, do despacho (extracto) n.º 15009/2011, rectifica-se que onde se lê «Mónica Teixeira Tavares» deve ler-se:
+Após publicação com inexactidão, no Diário da República, 2.ª série, n.º 213, de 7 de Novembro de 2011, a p. [número], do despacho (extracto) n.º 15009/2011, rectifica-se que onde se lê «[nome]» deve ler-se:
 
-«1.º Mónica Teixeira Tavares - 17,21 valores;
+«1.º [nome] - 17,21 valores;
 
-2.º Maria Natália Prego Moita Pereira - 16,85 valores;
+2.º [nome] - 16,85 valores;
 
-3.º Sandra Cátia da Fonseca Silva Ferreira - 13,13 valores, na categoria de técnico diagnóstico e terapêutica - área de fisioterapia, com efeitos à data da assinatura do contrato.»
+3.º [nome] - 13,13 valores, na categoria de técnico diagnóstico e terapêutica - área de fisioterapia, com efeitos à data da assinatura do contrato.»
 
 9 de Novembro de 2011. - O Chefe da Divisão de Recursos Humanos, Fernando Manuel Caetano da Silva.
 

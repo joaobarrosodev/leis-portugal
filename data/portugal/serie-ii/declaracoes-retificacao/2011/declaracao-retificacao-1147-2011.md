@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1147/2011
 
-Por ter saído com inexactidão no despacho (extracto) n.º 7632/2011, publicado no Diário da República, 2.ª série, n.º 100, de 24 de Maio de 2011, e na declaração de rectificação n.º 1055/2011, publicada no Diário da República, 2.ª série, n.º 122, de 28 de Junho de 2011, o nome da contratada, deverá ler-se, para todos os efeitos, Maria Elisa Lebre Grilo.
+Por ter saído com inexactidão no despacho (extracto) n.º 7632/2011, publicado no Diário da República, 2.ª série, n.º 100, de 24 de Maio de 2011, e na declaração de rectificação n.º 1055/2011, publicada no Diário da República, 2.ª série, n.º 122, de 28 de Junho de 2011, o nome da contratada, deverá ler-se, para todos os efeitos, [nome].
 
 13 de Julho de 2011. - O Presidente, Rui Jorge da Silva Antunes.
 

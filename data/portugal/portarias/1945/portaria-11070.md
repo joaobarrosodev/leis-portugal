@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11070-1945-521786
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11070-1945-521786
+  content_url: https://files.diariodarepublica.pt/1s/1945/08/18800/06850686.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:06:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e754d16ec5a0610cbc19ec7443a0167fc7c9c58c0bcf5eb55cbb2d93abe2bd1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -88,18 +91,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:06:38Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11070
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/08/18800/06850686.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/08/18800/06850686.pdf)
+
+- - Considerando que não há qualquer razão para restringir o número de comerciantes de penisco e que convém, no entanto, disciplinar o seu comércio de forma a que essa semente não escasseio no mercado nem seja transaccionada a preços de especulação:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Economia, ao abrigo do disposto nos decretos-«leis n.º 29:904 e 31:564, respectivamento de 7 de Setembro de 1939 e de 10 de Outubro de 1941, o seguinte:
+
+1.º A inscrição a que estão obrigados os comerciantes e armazenistas de penisco, nos termos do disposto no n.º 1.º da portaria n.º 10:255, de 17 de Novembro de 1942, deve ser feita anteriormente ao início do respectivo comércio é é condição indispensável para o mesmo poder scr exercido.
+
+2.º Os comerciantes e armazenistas de semente de pinheiro bravo (penisco) são obrigados a efectuar, no prazo de quinzo dias e perante a Direcção Geral dos Serviços Florestais e Aqiúícolas, o manifesto das existências dessa semente à data da publicação da presente portaria, indicando o local onde se encontravam e mencionando os casos em que estivessem em trânsito ou confiadas à guarda de terceiros.
+
+3.º Os mesmos comerciantes deverão dar conhecimento à referida Direcção Geral, nos dias 1 e 15 de cada mês, das quantidades de semente transaccionadas na quinzena anterior.
+
+4.º É fixado em 4550 por quilograma o preço do penisco, pôsto sôbre vagão na estação de origem e não incluindo sacaria.
+
+5.º Em conformidade com o disposto no n.º 8.º da portaria n.º 10:741, de 7 de Setembro de 1942, considera-se requisitado, pela Direcção Geral dos Serviços Florestais e Ágiicolas, todo o penisco manifestado. A Direcção Geral, nos quinze dias seguintes ao têrmo do prazo do manifesto, comunicará a cada um dos interessados as quantidades de que poderão dispor e as que lhe deverão sor entregues ao preço fixado no número anterior.
+
+6.º Continua proibida a exportação de penisco.
+
+7.º As infracções ao disposto na presente portaria serão punidas pela forma e com as penalidades previstas na lei e designadamente no decreto n.º 31:564, de 10 de Outobro de 1941.
+
+Ministério da Economia, 22 de Agosto de 1945. — O Ministro da Economia, Clotário Luiz Supico Ribeiro Pinto.

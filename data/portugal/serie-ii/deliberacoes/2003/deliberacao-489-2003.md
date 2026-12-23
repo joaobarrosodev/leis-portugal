@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 489/2003. - Devidamente homologada por deliberação de 12 de Março de 2003 do conselho de administração do Hospital Pedro Hispano, S. A., publica-se para os devidos efeitos a classificação final do internato complementar de medicina interna (época de Janeiro) dos seguintes médicos:
 
-Paulo Jorge Silva Santos - 18,8 valores.
+[nome] - 18,8 valores.
 
-Maria Manuel Mateus Marques Claro Lopes - 18,7 valores.
+[nome] - 18,7 valores.
 
-Nélson José Fernandes Sousa Pereira - 18,6 valores.
+[nome] - 18,6 valores.
 
-Maria Teresa Ribeiro Pinto Fonseca - 17,7 valores.
+[nome] - 17,7 valores.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

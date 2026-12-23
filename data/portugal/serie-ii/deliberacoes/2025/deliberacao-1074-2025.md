@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1074/2025
 
-O Conselho Diretivo do Instituto da Segurança Social, I. P., em reunião de 24 de julho de 2025, considerando a necessidade de assegurar o cumprimento do disposto nas Condições de Utilização da plataforma de serviços online do Tribunal de Contas (eContas), nos termos e para os efeitos do disposto no artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, conjugado com o disposto no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na atual redação, e com o n.º 2 do artigo 6.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, na atual redação, deliberou delegar na Diretora do Departamento de Administração e Património, Susana Fernanda da Silva Pereira Moreira Veigas, as competências para, no âmbito dos processos de contratação pública, submeter na plataforma de serviços online do Tribunal de Contas (eContas), ou outras que este Tribunal venha a adotar, os atos/contratos que de acordo com a lei e normas regulamentares estejam sujeitos a fiscalização prévia e/ou concomitante do Tribunal de Contas, bem como a comunicação no âmbito das medidas especiais de contratação pública (MECP).
+O Conselho Diretivo do Instituto da Segurança Social, I. P., em reunião de 24 de julho de 2025, considerando a necessidade de assegurar o cumprimento do disposto nas Condições de Utilização da plataforma de serviços online do Tribunal de Contas (eContas), nos termos e para os efeitos do disposto no artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, conjugado com o disposto no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na atual redação, e com o n.º 2 do artigo 6.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, na atual redação, deliberou delegar na Diretora do Departamento de Administração e Património, [nome], as competências para, no âmbito dos processos de contratação pública, submeter na plataforma de serviços online do Tribunal de Contas (eContas), ou outras que este Tribunal venha a adotar, os atos/contratos que de acordo com a lei e normas regulamentares estejam sujeitos a fiscalização prévia e/ou concomitante do Tribunal de Contas, bem como a comunicação no âmbito das medidas especiais de contratação pública (MECP).
 
 14-08-2025. - Pelo Conselho Diretivo, o Vice-Presidente, Telmo Antunes.
 

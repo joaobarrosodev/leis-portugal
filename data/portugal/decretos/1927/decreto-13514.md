@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13514-1927-466267
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13514-1927-466267
+  content_url: https://files.diariodarepublica.pt/1s/1927/04/08300/06180618.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:14:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4a6975dc499362862d35361cc4427699b772c5bb6d7a031ac13be08e5a0cb56a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:14:30Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13514
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/08300/06180618.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/08300/06180618.pdf)
+
+Tondo a corporação diocesana encarregada do culto católico na dioceso do Wuúchal, ao abrigo do disposto no artigo 10.º do decreto n.º 11:887, de 6 de Julho- de 1926, pedido a entrega do antigo seminário da mesma “cidade ;
+
+Considerando que, por decreto de 24 de Maio de 1913, publicado no Diário do Govêrno n.º 122, de 27 de Maio do mesmo ano, foi o meuciponado seminário cedido à Junta Geral do distrito do Funchal, para nêle se insta-“ lar a Escola de Belas Artes o Utilidades, mediante a renda anual de 5008;
+
+Considerando que a mesma Junta Geral, em seu oficio n.º 1:909, de 30 de Setembro de 1918, comunicou à Comissão Central de Execução da Lei de Separação que havia extinto a referida escola e, por tal motivo, “entregado o edificio do seminário àquela comissão, por “intermédio da sua delegada no concelho do Funchal;
+
+“Considerando que, tendo nessa época o bispo da respectiva diocese requerido a entrega do mesmo seminá-“rio, e havondo. a Comissão Central de Execução da Lei -da Separação informado favorivelmento o podido, por se achar no abrigo do disposto no artigo 6.º, § 2.º, do decreto com fôrça de loi n.º 3:856, de 22 de Fevereiro de 1918, 8sse pedido foi indeforido com o fundamento de que aquela disposição legal se referia exclusivamente “aos edifícios em que ainda não funcionassem serviços do Estado, hipótese que so não verificava no caso sujeito, - partindo-se, assim, do pressuposto de que o edifício ustava sendo ocupado para serviços do Estado;
+
+Considerando que a hipótese não vorificada era precisamente aquela que so admitia, não só polas razões precedentemento expostas, que cluramento so inferem dos elementos oficiais constantes do respectivo processo, mas “ainda porque só posteriormente, por decreto n.º 5:799, de 2% de Abril de 1919, foi anulada a cedência à Junta Geral do distrito do Funchal;
+
+Considerando que em 1 de Abril de 1919 a mesma Junta pediu uma nova cedência do seminário pela renda

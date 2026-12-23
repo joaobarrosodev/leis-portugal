@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:478822:por
 title: Decreto do Presidente da República n.º 81-Z/94
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Paulo Henrique Gomes Marta Lopes no processo
-  n.º 1239/92 do Tribunal de Círculo do Barreiro
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] do Tribunal
+  de Círculo do Barreiro
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Paulo Henrique Gomes Marta Lopes, de 26 anos de idade, no processo n.º 1239/92 do Tribunal de Círculo do Barreiro, é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 26 anos de idade, no processo n.º [número] do Tribunal de Círculo do Barreiro, é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1994.
 

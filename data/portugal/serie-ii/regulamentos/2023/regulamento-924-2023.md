@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -503,7 +505,7 @@ d) Que em momento algum irá subalugar/ceder o material ou permitir que este sej
 
 #### SECÇÃO V — Cedência de instalações
 
-A presente secção regula a cedência de espaços existentes nos edifícios da União das Freguesias, nomeadamente, o Salão Nobre, o Centro de Convívio e Desportivo "Vítor Oliveira" e salas diversas.
+A presente secção regula a cedência de espaços existentes nos edifícios da União das Freguesias, nomeadamente, o Salão Nobre, o Centro de Convívio e Desportivo "[nome]" e salas diversas.
 
 ###### Artigo 24.º — Cedência de espaços
 
@@ -547,9 +549,9 @@ c) A não utilização para fim diferente do estipulado no termo de responsabili
 
 d) Que em momento algum irá subalugar/ceder o espaço ou permitir que este seja utilizado de forma ou para fins ilegais.
 
-#### SECÇÃO VI — Centro de Convívio e Desportivo "Vítor Oliveira" - Campo de Jogos
+#### SECÇÃO VI — Centro de Convívio e Desportivo "[nome]" - Campo de Jogos
 
-1 - O Campo de Jogos do Centro de Convívio e Desportivo "Vítor Oliveira" tem Regulamento independente do presente documento. As taxas referentes à utilização do campo de jogos, constam da Tabela VI (anexo) e tem como base de cálculo, o tempo de cedência do espaço/s, os recursos humanos afetos e os custos inerentes à prestação do serviço (inclui, limpeza, eletricidade, água e outros encargos inerentes à manutenção do espaço e balneários), acrescida de taxa de responsabilidade.
+1 - O Campo de Jogos do Centro de Convívio e Desportivo "[nome]" tem Regulamento independente do presente documento. As taxas referentes à utilização do campo de jogos, constam da Tabela VI (anexo) e tem como base de cálculo, o tempo de cedência do espaço/s, os recursos humanos afetos e os custos inerentes à prestação do serviço (inclui, limpeza, eletricidade, água e outros encargos inerentes à manutenção do espaço e balneários), acrescida de taxa de responsabilidade.
 
 1.1 - A fórmula de cálculo é a seguinte:
 
@@ -871,7 +873,7 @@ Cedência de espaços:
 
 Salão Nobre (valor hora) - 35,00 (euro)
 
-Centro de Convívio e Desportivo "Vítor Oliveira" - CCDVO (valor hora) - 35,00 (euro)
+Centro de Convívio e Desportivo "[nome]" - CCDVO (valor hora) - 35,00 (euro)
 
 Salas diversas (valor hora) - 25,00 (euro)
 

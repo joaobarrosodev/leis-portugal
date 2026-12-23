@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46695
 title: Autorização da CNPD n.º 6509/2012
 short_title: null
-summary: Amélia Feliciano — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Amélia Feliciano'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.º 6600/2012 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 6509 12012 1. Do Pedido
-Amélia Feliciano notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o padrão proteómico nos doentes com síndrome de apneia obstrutiva do sono (SAOS) em comparação com o dos doentes com roncopatia simples.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o padrão proteómico nos doentes com síndrome de apneia obstrutiva do sono (SAOS) em comparação com o dos doentes com roncopatia simples.
 Serão incluídos no estudo doentes do sexo masculino, com idade compreendida entre os 25 e os 55 anos, avaliados na Consulta de Patologia do Sono do Centro Hospitalar
 Lisboa Norte EPE - Hospital de Pulido Valente, com suspeita clínica de roncopatia e de SAOS.
 A participação no estudo consiste na recolha de informações do processo clínico, na realização de uma entrevista clínica pela investigadora e na recolha de uma amostra de sangue e de urina.
@@ -118,7 +118,7 @@ DE PROTECÇÃO DE DADOS separadamente, mas sempre em instituições públicas (C
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Amélia Feliciano
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar o padrão proteómico nos doentes com síndrome de apneia obstrutiva do sono (SAOS) em comparação com o dos doentes com roncopatia simples.
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (idade, sexo e profissão), dados antropométricos (peso, altura, perímetro abdominal, pressão arterial e frequência cardíaca), hábitos tabágicos, história clínica, medicação, história de roncopatia, sintomas diurnos e noturnos, comorbilidades, escala de sonolência de Epworth, resultados de análises laboratoriais e de exames complementares de diagnóstico, resultados do estudo do sono, plano de tratamento, resultados das avaliações ao 1.° e 6.º mês após o inicio do estudo e amostra de sangue e de urina.
 Entidades a quem podem ser comunicados: Não há.

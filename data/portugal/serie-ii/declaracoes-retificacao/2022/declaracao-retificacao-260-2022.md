@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,24 +94,24 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 728/2022](https://diariodarepublica.pt/dr/detalhe/despacho/728-2022-177715338), publicado no Diário da República, 2.ª série, n.º 12, de 18 de janeiro de 2022, a p. 27, retifica-se que onde se lê:
 
-«9808705 Bruno José da Graça Simões (no quadro)
+«[número] [nome] (no quadro)
 
-9812406 Carlos Emanuel Ferreira da Costa Calhandro (no quadro)
+[número] [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes da passagem à situação de reserva do 701689 cabo FZ José Luís da Cunha Pinto e do 715889 cabo FZ Luís Alexandre Eduardo Mestre. Estas praças, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do 9824405 cabo FZ Bruno Tiago Monteiro Pascoinho.»
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes da passagem à situação de reserva do [número] cabo FZ [nome] e do [número] cabo FZ [nome]. Estas praças, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do [número] cabo FZ [nome].»
 
 deve ler-se:
 
-«9808705 Bruno José da Graça Simões (no quadro)
+«[número] [nome] (no quadro)
 
-9812406 Carlos Emanuel Ferreira da Costa Calhandro (no quadro)
+[número] [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 27 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes da promoção ao posto imediato do 714190 cabo FZ Jorge Manuel Balbino Morais e do 6801992 cabo FZ Hélder José Vaz Carneiro.
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 27 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes da promoção ao posto imediato do [número] cabo FZ [nome] e do [número] cabo FZ [nome].
 
-Estes praças, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9824405 cabo FZ Bruno Tiago Monteiro Pascoinho.»
+Estes praças, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] cabo FZ [nome].»
 
 Com a delegação de competência conferida no ponto 16) da alínea a) do n.º 1 do [Despacho n.º 11345/2021](https://diariodarepublica.pt/dr/detalhe/despacho/11345-2021-174516739), de 5 de novembro, do Diretor de Pessoal, publicado no Diário da República, 2.ª série, n.º 224, de 18 de novembro de 2021.
 
-22 de março de 2022. - O Chefe da Repartição de Situações e Efetivos, Adelino Manuel Costa Cabral, Capitão-de-Mar-e-Guerra.
+22 de março de 2022. - O Chefe da Repartição de Situações e Efetivos, [nome], Capitão-de-Mar-e-Guerra.
 
 315151952

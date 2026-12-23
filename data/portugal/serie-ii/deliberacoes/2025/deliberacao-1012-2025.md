@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:928162722:por
 title: Deliberação n.º 1012/2025
 short_title: null
-summary: Nomeia Rufina Lucília Marques Vilão para o cargo de chefe de Divisão da Divisão Sub-Regional de Leiria.
+summary: Nomeia [nome] para o cargo de chefe de Divisão da Divisão Sub-Regional de Leiria.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1012/2025
 
-De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 8777/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8777-2025-913427348), publicado na 2.ª série do Diário da República, n.º 65, de 02-04-2025 e na Bolsa de Emprego Público com o código BEP OE202504/0212, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, para a Divisão Sub-Regional de Leiria da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata Rufina Lucília Marques Vilão, por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Divisão Sub-Regional de Leiria, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n. os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Chefe de Divisão Sub-Regional de Leiria, Rufina Lucília Marques Vilão, em comissão de serviço, com efeitos a 01 de agosto de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
+De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 8777/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8777-2025-913427348), publicado na 2.ª série do Diário da República, n.º 65, de 02-04-2025 e na Bolsa de Emprego Público com o código BEP OE202504/0212, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, para a Divisão Sub-Regional de Leiria da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata [nome], por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Divisão Sub-Regional de Leiria, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n. os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Chefe de Divisão Sub-Regional de Leiria, [nome], em comissão de serviço, com efeitos a 01 de agosto de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
 
 Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), de 9 de abril, publicada no Diário da República n.º 70, 2.ª série.
 
@@ -102,44 +104,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 ## ANEXO — Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Rufina Lucília Marques Vilão;
-
-Data de nascimento: 23 de abril de 1966, no Porto.
-
-2 - Habilitações literárias:
-
-Licenciatura em Engenharia Civil, pela Faculdade de Engenharia da Universidade do Porto.
-
-Engenheira, Membro efetivo da Ordem dos Engenheiros (Cédula Profissional n.º 026826, inscrita na O.E. com o n.º 006825).
-
-Outra habilitação:
-
-Curso “FORGEP - Programa de Formação em Gestão Pública”
-
-3 - Experiência profissional:
-
-De janeiro a dezembro de 1992 - Gabinete de Estudos e de Orçamentos e Propostas da Sociedade de Empreitadas Adriano, S. A. - Grupo Geril.
-
-De fevereiro de 1993 a dezembro de 1994 - Técnica Superior do quadro de pessoal da Direção Regional dos Assuntos Culturais da Secretaria Regional da Educação e Cultura da Região Autónoma dos Açores.
-
-De janeiro de 1995 a agosto de 1999 - Técnica Superior, na Comissão de Coordenação da Região Centro/Núcleo Operativo de Leiria.
-
-De setembro de 1999 a abril de 2001 - Chefe de Divisão do Núcleo Operativo de Leiria da Comissão de Coordenação da Região Centro.
-
-De abril de 2001 a maio de 2003 - Chefe da Divisão Sub-Regional de Leiria da Direção Regional do Ambiente e do Ordenamento do Território do Centro.
-
-De maio de 2003 até dezembro de 2023 - Chefe da Divisão Sub-Regional de Leiria da Comissão de Coordenação e Desenvolvimento Regional do Centro.
-
-De janeiro de 2024 até à presente data - Chefe da Divisão Sub-Regional de Leiria da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
-
-Integrou diversos Grupos de Trabalho, Conselhos Consultivos e Comissões.
-
-Frequentou diversos cursos de formação, congressos, simpósios, seminários, fóruns, colóquios e Workshops, nas áreas de liderança, ordenamento do território, ambiente, recursos hídricos, engenharia civil, informação geográfica e informática, agricultura.
-
-Apresentou comunicações subordinadas às temáticas “Património Arquitetónico Concelhio”; “Energia e Ambiente”; “A Localização de Indústrias na Região Centro “; “Intervenção da CCDRC nos procedimentos do controlo prévio das operações urbanísticas”; Florestação e Reflorestação nos 10 concelhos da área de atuação da Divisão Sub-Regional de Leiria (NUT III, Região de Leiria).
-
-Coautora de trabalho de sensibilização sobre “Poluição da Água”, publicado e divulgado pelas CM, GNR e OIKOS.
+[…]
 
 319380752

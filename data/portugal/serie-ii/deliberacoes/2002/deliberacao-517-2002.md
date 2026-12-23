@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 517/2002. - Por deliberação de 1 de Março de 2002 do conselho directivo:
 
-Joaquim Madureira Freire Pacheco e Francisco Manuel Basílio, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - Delegação de Viseu - nomeados técnicos profissionais especialistas principais do mesmo quadro, remunerados pelo escalão 5, índice 325, ficando com a presente nomeação posicionados no escalão 4, índice 345, considerando-se exonerados dos lugares anteriores a partir da aceitação do novo lugar. (Nao carece de fiscalização prévia do Tribunal de Contas.)
+[nome], do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - Delegação de Viseu - nomeados técnicos profissionais especialistas principais do mesmo quadro, remunerados pelo escalão 5, índice 325, ficando com a presente nomeação posicionados no escalão 4, índice 345, considerando-se exonerados dos lugares anteriores a partir da aceitação do novo lugar. (Nao carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Março de 2002. - O Director de Recursos Humanos, Rui Corrêa de Mello.

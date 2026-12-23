@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,17 +117,17 @@ Princípio da melhoria contínua - a melhoria contínua do desempenho pelo qual 
 
 2 - São residências do IPP as seguintes:
 
-a) Residência Almeida Valente - Rua Coronel Almeida Valente, 330 - 4200-030 Porto;
+a) Residência [nome] - Rua [morada] - [morada] Porto;
 
-b) Residência da Azenha - Rua da Azenha, n.º 245/247 - 4200-113 Porto;
+b) Residência da Azenha - Rua [morada]/247 - [morada] Porto;
 
-c) Residência Coelho Neto - Rua Coelho Neto, n.º 78 - 4000-176 Porto ;
+c) Residência [nome] - Rua [morada] - [morada] Porto ;
 
-d) Residência da Bainharia - Travessa da Bainharia, n.º 16 - 4050-081 Porto;
+d) Residência da Bainharia - Travessa [morada] - [morada] Porto;
 
-e) Residência de Rio Bom - Rua Rodrigues de Freitas, n.º 14 - 4300-455 Porto;
+e) Residência de Rio Bom - Rua [morada] - [morada] Porto;
 
-f) Residência S. Roque - Rua do Lidador, n.º 131 - 4480-791 Vila do Conde.
+f) Residência S. Roque - Rua [morada] - [morada] Vila do Conde.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -141,9 +143,9 @@ f) Residência S. Roque - Rua do Lidador, n.º 131 - 4480-791 Vila do Conde.
 
 a) e-mail, para o endereço electrónico residencias@sas.ipp.pt;
 
-b) Fax, para o n.º 225 573 719;
+b) Fax, para o n.º [número];
 
-c) Correio postal, para o endereço Praça Marquês do Pombal, n.º 94 - 4000-390 Porto; ou
+c) Correio postal, para o endereço Praça [morada] - [morada] Porto; ou
 
 d) Entrega presencial no endereço referido na alínea anterior.
 
@@ -265,7 +267,7 @@ b) Atestado médico, passado pelo médico assistente, elucidativo quanto ao grau
 
 1 - Sem prejuízo do disposto no número seguinte, as residências abrem a 15 de Setembro e encerram a 31 de Julho.
 
-2 - O período de encerramento e reabertura das residências nos períodos de Férias de Natal e Páscoa são fixados anualmente através de aviso a afixar na residência.
+2 - O período de encerramento e reabertura das residências nos períodos de Férias de [nome] são fixados anualmente através de aviso a afixar na residência.
 
 3 - A admissão nas residências é feita da seguinte forma:
 

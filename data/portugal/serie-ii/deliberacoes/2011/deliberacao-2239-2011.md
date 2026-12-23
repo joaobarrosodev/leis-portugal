@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 2239/2011
 
-Por deliberação de 13 de Outubro de 2011 e ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, os membros do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, Luís António Castanheira Nunes e os seus Vogais Ponciano Manuel Castanheira de Oliveira e Rui Afonso Móia Pereira Cernadas, decidem subdelegar:
+Por deliberação de 13 de Outubro de 2011 e ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, os membros do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, [nome] e os seus Vogais [nome], decidem subdelegar:
 
 1 - Na Directora do Departamento de Saúde Pública, no Director do Departamento de Estudos e Planeamento, no Director do Departamento de Contratualização, no Director do Departamento de Gestão e Administração Geral, no Director do Departamento de Instalações e Equipamentos e no Coordenador do Gabinete Jurídico, as seguintes competências:
 

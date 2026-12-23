@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 566/2001 - AP. - Por deliberação de 1 de Fevereiro de 2001 do conselho de administração:
 
-Maria Antónia Almeida Barros de Carvalho Pereira, assistente graduada de radiologia do quadro de pessoal médico deste Hospital - autorizada licença sem vencimento por um período de 30 dias a partir de 12 de Fevereiro de 2001.
+[nome], assistente graduada de radiologia do quadro de pessoal médico deste Hospital - autorizada licença sem vencimento por um período de 30 dias a partir de 12 de Fevereiro de 2001.
 
 12 de Fevereiro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

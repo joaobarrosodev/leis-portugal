@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1029/2005. - Por deliberação do conselho de administração do Hospital de São Gonçalo, S. A., de 22 de Junho de 2005:
 
-Jorge Luciano Leite Monteiro e Paula Alexandre do Nascimento Magalhães Guimarães -nomeados, precedendo concurso interno limitado de acesso, na categoria de enfermeiro-chefe do quadro de pessoal do Hospital de São Gonçalo, S. A. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] -nomeados, precedendo concurso interno limitado de acesso, na categoria de enfermeiro-chefe do quadro de pessoal do Hospital de São Gonçalo, S. A. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Julho de 2005. - O Presidente do Conselho de Administração, Albano Quintino Granja Tamegão.

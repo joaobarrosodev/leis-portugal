@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Nos termos do n.º 3 do artigo 7.º dos estatutos das, E. P. E., constantes do a
 
 A - Pelouros
 
-a) Ao presidente do conselho de administração, Dr. José Martins Nunes, no âmbito da gestão estratégica e política global do hospital, incluindo a dinamização funcional adequada à consecução da missão e dos grandes objetivos institucionais, é-lhe atribuída a gestão das seguintes áreas de atividade e serviços:
+a) Ao presidente do conselho de administração, Dr. [nome], no âmbito da gestão estratégica e política global do hospital, incluindo a dinamização funcional adequada à consecução da missão e dos grandes objetivos institucionais, é-lhe atribuída a gestão das seguintes áreas de atividade e serviços:
 
 Área da formação, aperfeiçoamento profissional e documentação;
 
@@ -117,7 +119,7 @@ Gabinete do utente;
 
 Gabinete jurídico e contencioso.
 
-b) No vogal Dr. António Pedro Araújo Lopes, no âmbito da gestão estratégica do hospital, é-lhe atribuída a gestão das seguintes áreas de atividade e serviços:
+b) No vogal Dr. [nome], no âmbito da gestão estratégica do hospital, é-lhe atribuída a gestão das seguintes áreas de atividade e serviços:
 
 Área das compras do serviço de aprovisionamento;
 
@@ -129,7 +131,7 @@ Serviços financeiros;
 
 Serviço de instalações e equipamentos.
 
-c) No vogal Dr. Pedro José Duarte Roldão, no âmbito da gestão estratégica do hospital, é-lhe atribuída a gestão das seguintes áreas de atividade e serviços:
+c) No vogal Dr. [nome], no âmbito da gestão estratégica do hospital, é-lhe atribuída a gestão das seguintes áreas de atividade e serviços:
 
 Área dos armazéns e logística do serviço de aprovisionamento;
 
@@ -149,7 +151,7 @@ Tendo presentes competências previstas nos estatutos do anexo II do decreto-lei
 
 1 - Delegar no presidente e vogais as competências necessárias à prática dos atos de gestão corrente dos pelouros atribuídos, bem como:
 
-a) Delegar no Presidente do conselho de administração, Dr. José Martins Nunes, competência para:
+a) Delegar no Presidente do conselho de administração, Dr. [nome], competência para:
 
 Autorizar despesas com empreitadas de obras, locação e aquisição de bens e serviços até ao montante de 500.000 (euro);
 
@@ -159,9 +161,9 @@ Representar o Centro Hospitalar e Universitário de Coimbra, E. P. E. na outorga
 
 Exercer as responsabilidades e competências inerentes aos pelouros dos vogais na ausência ou impedimento destes.
 
-b) Delegar nos vogais Dr. António Pedro Araújo Lopes e Dr. Pedro José Duarte Roldão os poderes para, no âmbito das áreas de atividade e serviços, praticarem as competências necessárias à realização de despesas com empreitadas de obras, locação e aquisição de bens e serviços até ao montante de 300.000 (euro).
+b) Delegar nos vogais Dr. [nome]. [nome] os poderes para, no âmbito das áreas de atividade e serviços, praticarem as competências necessárias à realização de despesas com empreitadas de obras, locação e aquisição de bens e serviços até ao montante de 300.000 (euro).
 
-2 - As competências do presidente do conselho de administração, nas suas ausências ou impedimentos, serão exercidas pelo vogal Dr. António Pedro Araújo Lopes.
+2 - As competências do presidente do conselho de administração, nas suas ausências ou impedimentos, serão exercidas pelo vogal Dr. [nome].
 
 3 - Os membros do conselho de administração podem subdelegar no pessoal de direção e chefia as competências atribuídas, nos termos do artigo 36.º do Código do Procedimento Administrativo, com exceção das previstas nas alíneas a) a j) do n.º 1 do artigo 7.º do anexo II do [Decreto-Lei n.º 233/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1995-563023), de 29 de dezembro.
 

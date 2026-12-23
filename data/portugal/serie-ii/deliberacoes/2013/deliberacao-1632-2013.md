@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1074237:por
 title: Deliberação n.º 1632/2013
 short_title: null
-summary: Manutenção da comissão de serviço do licenciado Carlos Alberto dos Santos Ferreira Dias
+summary: Manutenção da comissão de serviço do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Considerando que o [Decreto-Lei n.º 166/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2012-179288), de 31 de julho, aprovou a orgânica do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P. (INMLCF, I. P.) e que a Portaria n.º 19/2013, de 21 de janeiro, aprovou os Estatutos deste Instituto, consagrando o Departamento de Administração Geral como unidade orgânica nuclear central, nos termos da alínea a) do n.º 1 do seu artigo 1.º, mantendo, relativamente aos anteriores estatutos, não só a classificação do cargo dirigente como cargo de direção intermédia de 1.º grau, mas também as competências do serviço;
 
-Deliberado, em sessão do Conselho Diretivo do INMLCF, I. P., de 7 de março de 2013, manter a comissão de serviço do diretor do Departamento de Administração Geral, licenciado Carlos Alberto dos Santos Ferreira Dias, cargo de direção intermédia de 1.º grau, de acordo com o n.º 1 do artigo 2.º dos referidos Estatutos, ao abrigo do n.º 1 do artigo 20.º, do n.º 9 do artigo 21.º e da alínea c) do n.º 1 do artigo 25.º, todos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações introduzidas pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, e [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
+Deliberado, em sessão do Conselho Diretivo do INMLCF, I. P., de 7 de março de 2013, manter a comissão de serviço do diretor do Departamento de Administração Geral, licenciado [nome], cargo de direção intermédia de 1.º grau, de acordo com o n.º 1 do artigo 2.º dos referidos Estatutos, ao abrigo do n.º 1 do artigo 20.º, do n.º 9 do artigo 21.º e da alínea c) do n.º 1 do artigo 25.º, todos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações introduzidas pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, e [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
 
 24 de julho de 2013. - O Diretor do Departamento de Administração Geral, Carlos Dias.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ validation:
 
 # Deliberação n.º 217/2000
 
-Deliberação n.º 217/2000. - Delegação de poderes nos directores de serviços sub-regionais. - 1 - No uso dos poderes que lhe são conferidos pelo artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, o conselho directivo delega nos directores dos Serviços Sub-Regionais de Lisboa, Loures, Santarém, Setúbal e Sintra, respectivamente licenciados Maria Teresa Bandeira de Carvalho e Branco, Maria de Lurdes Paiva Fernandes Rebelo, António da Piedade do Carmo, Joaquim Ventura Leite e Ana Maria Carvalho e Silva, a competência para:
+Deliberação n.º 217/2000. - Delegação de poderes nos directores de serviços sub-regionais. - 1 - No uso dos poderes que lhe são conferidos pelo artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, o conselho directivo delega nos directores dos Serviços Sub-Regionais de Lisboa, Loures, Santarém, Setúbal e Sintra, respectivamente licenciados [nome], [nome], [nome], [nome], a competência para:
 
 1.1 - Em matéria de gestão de regimes de segurança social:
 

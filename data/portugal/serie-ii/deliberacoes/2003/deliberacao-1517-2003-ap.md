@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1517/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 18 de Setembro de 2003:
 
-Carla Alexandra Inácio Correia e Elisabete Maria Cavaco Raminhos Dionísio, técnicas de 2.ª classe de dietética do quadro do Hospital de D. Estefânia - nomeadas, precedendo concurso, técnicas de 1.ª classe de dietética, da carreira técnica de diagnóstico e terapêutica, escalão 1, índice 125, do quadro do mesmo Hospital. As presentes nomeações produzem efeitos à data da posse.
+[nome], técnicas de 2.ª classe de dietética do quadro do Hospital de D. Estefânia - nomeadas, precedendo concurso, técnicas de 1.ª classe de dietética, da carreira técnica de diagnóstico e terapêutica, escalão 1, índice 125, do quadro do mesmo Hospital. As presentes nomeações produzem efeitos à data da posse.
 
 9 de Outubro de 2003. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

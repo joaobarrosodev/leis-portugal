@@ -4,7 +4,7 @@ id: pt:dre:56753123:por
 title: Regulamento n.º 407/2014
 short_title: null
 summary: Regulamento dos concursos especiais para acesso e ingresso ao ensino superior na Escola Superior de Enfermagem Dr.
-  José Timóteo Montalvão Machado
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 407/2014
 
-Regulamento dos concursos especiais para acesso e ingresso ao ensino superior na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento dos concursos especiais para acesso e ingresso ao ensino superior na Escola Superior de Enfermagem Dr. [nome]
 
 Preâmbulo
 
@@ -112,15 +114,15 @@ Considerando que:
 
 a) o [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), de 16 de julho, que procede à revisão dos regimes jurídico dos concursos especiais de acesso e ingresso nas instituições de ensino superior públicas e privadas para frequência de ciclos de estudos de licenciatura e integrados de mestrado adiante designados por concursos especiais, procede-se à sua regulamentação pelo órgão legal e estatutariamente competente, bem como;
 
-b) o escasso período de tempo até ao início do ano letivo 2014/15, determinante do caráter de urgência na preparação do processo e da entrada em vigor do diploma, justifica-se a dispensa de sujeição do projeto de regulamento à divulgação e discussão pública, ao abrigo do disposto no n.º 3 do artigo 110.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, tendo contudo sido ouvidos os membros do conselho técnico científico da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+b) o escasso período de tempo até ao início do ano letivo 2014/15, determinante do caráter de urgência na preparação do processo e da entrada em vigor do diploma, justifica-se a dispensa de sujeição do projeto de regulamento à divulgação e discussão pública, ao abrigo do disposto no n.º 3 do artigo 110.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, tendo contudo sido ouvidos os membros do conselho técnico científico da Escola Superior de Enfermagem Dr. [nome].
 
-No exercício de competência própria ao abrigo do disposto nas alíneas d) e o) do n.º 1 do artigo 92.º [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e na alínea i) do n.º 2 do artigo 12.º conjugada com a alínea g) do n.º 3 do artigo 12.º, ambas consignadas nos estatutos da ESEDJTMM publicados em [Aviso n.º 17765/2009](https://diariodarepublica.pt/dr/detalhe/aviso/17765-2009-2418604) no Diário da República, 2.ª série, n.º 196, de 9 de Outubro de 2009 e para os efeitos do n.º 5 dos artigos 8.º, 11.º do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), de 16 de Julho, aprovo o Regulamento dos Concursos Especiais para Acesso e Ingresso ao ensino superior na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+No exercício de competência própria ao abrigo do disposto nas alíneas d) e o) do n.º 1 do artigo 92.º [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e na alínea i) do n.º 2 do artigo 12.º conjugada com a alínea g) do n.º 3 do artigo 12.º, ambas consignadas nos estatutos da ESEDJTMM publicados em [Aviso n.º 17765/2009](https://diariodarepublica.pt/dr/detalhe/aviso/17765-2009-2418604) no Diário da República, 2.ª série, n.º 196, de 9 de Outubro de 2009 e para os efeitos do n.º 5 dos artigos 8.º, 11.º do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), de 16 de Julho, aprovo o Regulamento dos Concursos Especiais para Acesso e Ingresso ao ensino superior na Escola Superior de Enfermagem Dr. [nome].
 
 ### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente regulamento visa aplicar o previsto no [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16 de Julho, adequando as normas relativas dos Concursos Especiais para Acesso e Ingresso (CEAI), ao Curso de Licenciatura em Enfermagem, na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM).
+1 - O presente regulamento visa aplicar o previsto no [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16 de Julho, adequando as normas relativas dos Concursos Especiais para Acesso e Ingresso (CEAI), ao Curso de Licenciatura em Enfermagem, na Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM).
 
 ###### Artigo 2.º — Âmbito de aplicação
 

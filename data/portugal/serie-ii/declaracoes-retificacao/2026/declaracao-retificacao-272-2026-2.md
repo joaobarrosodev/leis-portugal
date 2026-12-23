@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 7116/2026/2](https://diario
 
 Assim, onde se lê:
 
-«Inês Margarida da Fonseca Baptista Soares da Cunha Cardigos»
+«[nome]»
 
 deve ler-se:
 
-«Inês Maria da Fonseca Baptista Soares da Cunha Cardigos»
+«[nome]»
 
 30 de março de 2026. - A Diretora da Área de Gestão de Recursos Humanos, Maria Adelaide Oliveira Canas.
 

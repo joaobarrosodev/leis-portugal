@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28380-1937-443351
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28380-1937-443351
+  content_url: https://files.diariodarepublica.pt/1s/1937/12/30400/16781678.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:48:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 96a79a496d66f5a64ce9e871a6c10920764b5442097460364052dcd0c9dfd663
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:48:05Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28380
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/30400/16781678.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/30400/16781678.pdf)
+
+Com fundamento no disposto no § 1.º do artigo 17º do, decreto-lei n.º 16:670, de 27 de Março de 1929, e no artigo 37.º do decreto-lei n.º 18:381, de 24 de Maio de 1930 ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É transferida no capítulo 16.º do orçamento do Ministério da Guerra decretado para o actual ano económico à quantia de 30.000 do n.º 2) « Pessoal de nomeação vitalícia além dos quadros» do artigo 458.º «Remunerações certas ao pessoal em exercício» para:o n.º 1) «Gratificação de comissão ou comando, guarnição, especial e outros abonos» do artigo 447.º «Remunerações acidentais»; ficando anulada a transferência de igual quantia do n.º 2) do artigo 446.” para o referido n.º 1) do artigo 447.º efectuada pelo decreto n.º 28:270, de 14 de Dezembro corrente. .
+
+Este decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do ariso 97.º do decreto-lei n.º 18:381, de 24 de Maio de 1930.
+
+- Publique-se e cumpra-se como nêle se contém,
+
+Paços do Govêrno da República, 31 de 'Dezembro de 1937. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ validation:
 
 # Deliberação n.º 1101/2000
 
-Deliberação n.º 1101/2000. - Delegação de competências. - Nos termos das disposições conjugadas do artigo 5.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, com os artigos 35.º e seguintes do Código do Procedimento Administrativo, e ainda no uso da faculdade concedida pela Ministra da Saúde no seu despacho n.º 5562 (2.ª série), publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, e por deliberação do conselho de administração de 2 de Agosto de 2000, ficam concedidas no administrador-delegado deste Hospital, Dr. Rui António da Cruz Vasconcellos Guimarães, as seguintes delegações e subdelegações:
+Deliberação n.º 1101/2000. - Delegação de competências. - Nos termos das disposições conjugadas do artigo 5.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, com os artigos 35.º e seguintes do Código do Procedimento Administrativo, e ainda no uso da faculdade concedida pela Ministra da Saúde no seu despacho n.º 5562 (2.ª série), publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, e por deliberação do conselho de administração de 2 de Agosto de 2000, ficam concedidas no administrador-delegado deste Hospital, Dr. [nome], as seguintes delegações e subdelegações:
 
 No âmbito da gestão dos recursos humanos:
 

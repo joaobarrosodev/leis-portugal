@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Portaria n.º 1165/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-MAJ TMANMAT (00788479) João de Sousa Martins - passa à situação de reserva, nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 13 de Junho de 2005. Fica com a remuneração mensal de Euro 2253,65. Conta 32 anos, 9 meses e 4 dias de serviço, nos termos do artigo 45.º do EMFAR.
+MAJ TMANMAT ([número]) [nome] - passa à situação de reserva, nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 13 de Junho de 2005. Fica com a remuneração mensal de Euro 2253,65. Conta 32 anos, 9 meses e 4 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
-20 de Setembro de 2005. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, Jorge Manuel Silvério, tenente-general.
+20 de Setembro de 2005. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, [nome], tenente-general.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -227,13 +229,13 @@ d) Propor, de forma criativa, linhas promissoras de investigação futura.
 
 (1) O Conselho Científico da Faculdade de Medicina da Universidade do Lisboa entendeu assim atualizar as regras de apresentação aprovadas em 24 de junho de 2014. Foram incorporadas as normas contidas no artigo 32.º do [Despacho n.º 8631/2020](https://diariodarepublica.pt/dr/detalhe/despacho/8631-2020-142229170) da Reitoria da Universidade de Lisboa.
 
-(2) Atribuição da classificação de Aprovação com Distinção e Louvor no Doutoramento, deliberação n.º 1-2023 do Conselho Científico da Faculdade de Medicina da Universidade do Lisboa. Acerca da importância do trabalho de escrita da Tese leia-se Aparentemente, a redação final [da Tese] é uma tarefa que vos cabe e um problema conceptual, enquanto a cópia diz respeito à dactilógrafa e é uma tarefa manual. Mas não é bem assim. Dar forma dactilografada a uma tese significa também algumas opções de método. Umberto Eco, Como se Faz uma Tese, 1997, Editorial Presença, Lisboa.
+(2) Atribuição da classificação de Aprovação com Distinção e Louvor no Doutoramento, deliberação n.º 1-2023 do Conselho Científico da Faculdade de Medicina da Universidade do Lisboa. Acerca da importância do trabalho de escrita da Tese leia-se Aparentemente, a redação final [da Tese] é uma tarefa que vos cabe e um problema conceptual, enquanto a cópia diz respeito à dactilógrafa e é uma tarefa manual. Mas não é bem assim. Dar forma dactilografada a uma tese significa também algumas opções de método. [nome], Como se Faz uma Tese, 1997, Editorial Presença, Lisboa.
 
 (3) [Despacho n.º 8631/2020](https://diariodarepublica.pt/dr/detalhe/despacho/8631-2020-142229170) da Reitoria da Universidade de Lisboa. Quando se torna necessário garantir confidencialidade nos documentos produzidos, pela sua natureza ou por serem desenvolvidos em colaboração com entidades empresariais, aplicam-se as regras contidas no n.º 12 do artigo 32.º do [Despacho n.º 8631/2020](https://diariodarepublica.pt/dr/detalhe/despacho/8631-2020-142229170) da Reitoria da Universidade de Lisboa.
 
-(4) Para uma história detalhada do doutoramento em Portugal ver Quid Petis? Um estudo sobre o processo de Doutoramento, Maria Madalena Vaz Pereira de Melo, Universidade de Évora, 2000.
+(4) Para uma história detalhada do doutoramento em Portugal ver Quid Petis? Um estudo sobre o processo de Doutoramento, [nome], Universidade de Évora, 2000.
 
-(5) Na antiga Universidade de Coimbra o candidato era simplesmente aprovado ou reprovado, por votação secreta entre os membros do júri, lançando num barrete as letras A e R conforme o caso (Maria Teresa Nobre Veloso, Capítulo IV, O Quotidiano da Academia, História da Universidade em Portugal, I volume, tomo I (1290-1536), Universidade de Coimbra e Fundação Calouste Gulbenkian, 1997, pp. 150); já nas provas de Doutoramento em Medicina na Universidade Paris os examinadores incluíam uma gradação, aprovando de justitia, de equitate ou de gratia (Léo Moulin, A Vida Quotidiana dos Estudantes na Idade Média, Livros do Brasil, Lisboa, 1994, pp. 112).
+(5) Na antiga Universidade de Coimbra o candidato era simplesmente aprovado ou reprovado, por votação secreta entre os membros do júri, lançando num barrete as letras A e R conforme o caso ([nome], Capítulo IV, O Quotidiano da Academia, História da Universidade em Portugal, I volume, tomo I (1290-1536), Universidade de Coimbra e Fundação Calouste Gulbenkian, 1997, pp. 150); já nas provas de Doutoramento em Medicina na Universidade Paris os examinadores incluíam uma gradação, aprovando de justitia, de equitate ou de gratia ([nome], A Vida Quotidiana dos Estudantes na Idade Média, Livros do Brasil, Lisboa, 1994, pp. 112).
 
 (6) Note-se que esta classificação não admitia a aprovação sem distinção.
 

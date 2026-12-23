@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4276-1924-560395
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4276-1924-560395
+  content_url: https://files.diariodarepublica.pt/1s/1924/11/25700/17201720.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:40:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1ea76761105ff6dfbdb5530bf6160933cd95f4d9b9c0b99f1ddfa03794c15eab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:40:23Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4276
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25700/17201720.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25700/17201720.pdf)
+
+Tendo-se suscitado dúvidas na aplicação da portaria n.º d:288, de 13 de Outubro findo, porquanto determinando-se o pagamento do direito diferencial antes que o trigo exótico saia da Alfândega, mas devendo observar-se na determinação dêsse direito o disposte-no decreto n.º 9:430, resultava um aumento de encargos para os interessados pela demora inevitável do expediente : manda o (Govêrno da República Portuguesa, pelos Ministros das Finanças e da Agricultura, que O trigo exótico possa sair da Alfândega à medida que fôr descarregado, mediante o depósito prévio duma importância calculada pela diferença entre o preço do quilograma da tabela oficial, correspondente ao maior pêso específico registado para a qualidade de trigo. a despachar, e o prego por quilograma do mesmo, cif, reduzido à escudos pelo câmbio à vista do dia anterior. À medida que se verifique a pesagem para despacho se fará o depósito correspondente, o terminada a descarga, em pre-sença dos documentos exigidos pelo decreto n.º 9:439, - se calculará o direito diferencial, liquidando-se definitivamente os respectivos bilhetes de despacho.
+
+Para ôste efeito devem os importadores dar prévio conhecimento à Direcção Geral do Ensino e Fomento (Divisão do Comércio Interno) da quantidade e quahiade do trigo a receber por cada carregamento, assim como do preço de aquisição de 1:000 quilogramas.
+
+Para a liquidação final do despacho alfandegário têm . os referidos importadores de proceder em harmonia com o deposto no decreto n.º 9:439, de 21 de Fevereiro e .
+
+Paços do Govêrno da República, 17 de Novembro de dida Daniel José Rodrigues — Antônio Alberto Torres arcia.
+
+ara va ra rara va ava add

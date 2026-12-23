@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Regulamento n.º 110/2006:
 
 Regulamento das Condições Especiais de Acesso e Ingresso no Ensino Superior para Maiores de 23 Anos
 
-O presente Regulamento das Condições Especiais de Acesso e Ingresso na Escola Superior de Educadores de Infância Maria Ulrich - Licenciatura em Educação de Infância, respeitando o [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, alarga as possibilidades de recrutamento de eventuais candidatos que reúnam condições habilitacionais específicas numa lógica de aprendizagem ao longo da vida e de promoção de igualdade de oportunidades no acesso à formação académica e profissional.
+O presente Regulamento das Condições Especiais de Acesso e Ingresso na Escola Superior de Educadores de Infância [nome] - Licenciatura em Educação de Infância, respeitando o [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, alarga as possibilidades de recrutamento de eventuais candidatos que reúnam condições habilitacionais específicas numa lógica de aprendizagem ao longo da vida e de promoção de igualdade de oportunidades no acesso à formação académica e profissional.
 
 ### CAPÍTULO I — Objectivo e âmbito
 
@@ -157,13 +159,13 @@ O presente Regulamento das Condições Especiais de Acesso e Ingresso, conforme 
 
 ###### Artigo 2.º — Âmbito
 
-O disposto no presente documento aplica-se à Escola Superior de Educadores de Infância Maria Ulrich.
+O disposto no presente documento aplica-se à Escola Superior de Educadores de Infância [nome].
 
 ### CAPÍTULO II — Objecto e estrutura das provas
 
 ###### Artigo 3.º — Objecto das provas
 
-As provas visam avaliar a capacidade para a frequência do curso de licenciatura em Educação de Infância ministrado na Escola Superior de Educadores de Infância Maria Ulrich.
+As provas visam avaliar a capacidade para a frequência do curso de licenciatura em Educação de Infância ministrado na Escola Superior de Educadores de Infância [nome].
 
 ###### Artigo 4.º — Forma
 
@@ -181,7 +183,7 @@ c) Provas teóricas e ou práticas de avaliação dos conhecimentos e competênc
 
 ###### Artigo 6.º — Competência
 
-O conselho de direcção fixa a forma que deve revestir a avaliação de capacidade para a frequência, mediante proposta do conselho científico e do conselho pedagógico da Escola Superior de Educadores de Infância Maria Ulrich.
+O conselho de direcção fixa a forma que deve revestir a avaliação de capacidade para a frequência, mediante proposta do conselho científico e do conselho pedagógico da Escola Superior de Educadores de Infância [nome].
 
 ###### Artigo 7.º — Periodicidade
 
@@ -213,7 +215,7 @@ d) Certificado de habilitações;
 
 e) Fotocópia simples do bilhete de identidade e do cartão de contribuinte.
 
-3 - A inscrição para a realização das provas está sujeita ao pagamento de um valor estabelecido pelo órgão estatutariamente competente da Escola Superior de Educadores de Infância Maria Ulrich.
+3 - A inscrição para a realização das provas está sujeita ao pagamento de um valor estabelecido pelo órgão estatutariamente competente da Escola Superior de Educadores de Infância [nome].
 
 4 - Uma cópia do boletim de inscrição é devolvida ao candidato como recibo de entrega.
 
@@ -229,15 +231,15 @@ b) Prestem falsas declarações ou não comprovem adequadamente as que prestarem
 
 c) No decurso das provas tenham actuações de natureza fraudulenta que impliquem o desvirtuamento dos objectivos das mesmas.
 
-2 - A anulação da inscrição pode ser solicitada pelo candidato, dentro do prazo em que aquela decorre e até vinte e quatro horas antes do início da prova específica a que se refere a alínea c) do artigo 5.º, mediante requerimento dirigido ao presidente do conselho de direcção da Escola Superior de Educadores de Infância Maria Ulrich.
+2 - A anulação da inscrição pode ser solicitada pelo candidato, dentro do prazo em que aquela decorre e até vinte e quatro horas antes do início da prova específica a que se refere a alínea c) do artigo 5.º, mediante requerimento dirigido ao presidente do conselho de direcção da Escola Superior de Educadores de Infância [nome].
 
 ###### Artigo 11.º — Objecto da inscrição
 
-A inscrição apenas pode referir-se ao curso de licenciatura em Educação de Infância da Escola Superior de Educadores de Infância Maria Ulrich e a um ano lectivo.
+A inscrição apenas pode referir-se ao curso de licenciatura em Educação de Infância da Escola Superior de Educadores de Infância [nome] e a um ano lectivo.
 
 ###### Artigo 12.º — Vagas
 
-1 - O número total de vagas aberto anualmente na Escola Superior de Educadores de Infância Maria Ulrich para a candidatura à matrícula e inscrição dos que tenham sido aprovados não pode ser inferior a 5% do número de vagas fixado para o curso de licenciatura em Educação de Infância, ministrado na Escola Superior de Educadores de Infância Maria Ulrich, para o regime geral de acesso, ao abrigo dos artigos 4.º e 5.º do [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481), de 25 de Setembro, alterado pelos Decretos-Leis n.os [99/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-1999-138571), de 30 de Março, [26/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2003-199778), de 7 de Fevereiro, [76/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2004-210421), de 27 de Março, e [158/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2004-517468), de 30 de Junho.
+1 - O número total de vagas aberto anualmente na Escola Superior de Educadores de Infância [nome] para a candidatura à matrícula e inscrição dos que tenham sido aprovados não pode ser inferior a 5% do número de vagas fixado para o curso de licenciatura em Educação de Infância, ministrado na Escola Superior de Educadores de Infância [nome], para o regime geral de acesso, ao abrigo dos artigos 4.º e 5.º do [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481), de 25 de Setembro, alterado pelos Decretos-Leis n.os [99/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-1999-138571), de 30 de Março, [26/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2003-199778), de 7 de Fevereiro, [76/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2004-210421), de 27 de Março, e [158/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2004-517468), de 30 de Junho.
 
 2 - As vagas a que se refere o número anterior são consideradas para o cálculo do limite de 20% a que estão sujeitas as vagas estabelecidas para cada curso de licenciatura para o conjunto dos concursos especiais e dos regimes de reingresso, mudança de curso e transferência, nos termos do n.º 2 do artigo 5.º do [Decreto-Lei n.º 393-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-b-1999-159115), de 2 de Outubro.
 
@@ -251,7 +253,7 @@ b) Alunos que tenham sido aprovados nas provas reguladas pelo [Decreto-Lei n.º 
 
 ###### Artigo 13.º — Júri
 
-1 - A organização e realização das provas é da competência de júris nomeados anualmente pelo órgão legal e estatutariamente competente da Escola Superior de Educadores de Infância Maria Ulrich.
+1 - A organização e realização das provas é da competência de júris nomeados anualmente pelo órgão legal e estatutariamente competente da Escola Superior de Educadores de Infância [nome].
 
 2 - O júri deverá ser constituído por três elementos:
 
@@ -269,15 +271,15 @@ c) O coordenador do curso de formação inicial - licenciatura em Educação de 
 
 ###### Artigo 15.º — Efeitos e validade
 
-1 - A aprovação nas provas para o acesso ao ensino superior produz efeitos unicamente para o curso de licenciatura em Educação de Infância ministrado na Escola Superior de Educadores de Infância Maria Ulrich.
+1 - A aprovação nas provas para o acesso ao ensino superior produz efeitos unicamente para o curso de licenciatura em Educação de Infância ministrado na Escola Superior de Educadores de Infância [nome].
 
-2 - O disposto no presente artigo não prejudica a possibilidade de a Escola Superior de Educadores de Infância Maria Ulrich admitir a candidatura à matrícula e inscrição no seu curso de licenciatura em Educação de Infância de estudantes já aprovados em provas de ingresso em cursos de outros estabelecimentos de ensino superior.
+2 - O disposto no presente artigo não prejudica a possibilidade de a Escola Superior de Educadores de Infância [nome] admitir a candidatura à matrícula e inscrição no seu curso de licenciatura em Educação de Infância de estudantes já aprovados em provas de ingresso em cursos de outros estabelecimentos de ensino superior.
 
 3 - As provas têm, exclusivamente, o efeito referido nos números anteriores, não lhes sendo concedida qualquer equivalência a habilitações escolares.
 
 ###### Artigo 16.º — Creditação
 
-A Escola Superior de Educadores de Infância Maria Ulrich reconhecerá, através da atribuição de créditos, a experiência profissional e a formação relevante dos que nele sejam admitidos através das provas.
+A Escola Superior de Educadores de Infância [nome] reconhecerá, através da atribuição de créditos, a experiência profissional e a formação relevante dos que nele sejam admitidos através das provas.
 
 ###### Artigo 17.º — Entrevista
 
@@ -287,7 +289,7 @@ a) Apreciar e discutir o percurso pessoal e profissional do candidato;
 
 b) Apreciar as motivações apresentadas pelo candidato para a frequência do curso e da instituição;
 
-c) Fornecer ao candidato informação sobre o curso, plano de estudos e perfil de competências, Escola Superior de Educadores de Infância Maria Ulrich e saídas profissionais e sobre os requisitos da prova específica.
+c) Fornecer ao candidato informação sobre o curso, plano de estudos e perfil de competências, Escola Superior de Educadores de Infância [nome] e saídas profissionais e sobre os requisitos da prova específica.
 
 2 - A apreciação resultante da entrevista será vertida a escrito e integrada no processo do candidato.
 
@@ -331,7 +333,7 @@ Os júris são nomeados anualmente, até ao último dia de Dezembro do ano civil
 
 ###### Artigo 23.º — Divulgação
 
-1 - A Escola Superior de Educadores de Infância Maria Ulrich divulgará a informação acerca dos prazos e regras de realização das provas através do seu sítio na Internet.
+1 - A Escola Superior de Educadores de Infância [nome] divulgará a informação acerca dos prazos e regras de realização das provas através do seu sítio na Internet.
 
 2 - A informação a que se refere o número anterior é igualmente comunicada à Direcção-Geral do Ensino Superior, tendo em vista a divulgação através do seu sítio na Internet.
 

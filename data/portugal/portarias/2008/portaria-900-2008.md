@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:455434:por
 title: Portaria n.º 900/2008
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a António Xavier de Lima a zona de caça turística da Herdade do Monte Novo
-  do Sul, englobando o prédio rústico denominado Herdade do Monte Novo do Sul, sito na freguesia de Santa Maria do Castelo,
-  município de Alcácer do Sal (processo n.º 4953-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade do Monte Novo do Sul, englobando
+  o prédio rústico denominado Herdade do Monte Novo do Sul, sito na freguesia de Santa Maria do Castelo, município de Alcácer
+  do Sal (processo n.º 4953-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -114,7 +114,7 @@ Ouvido o Conselho Cinegético Municipal de Alcácer do Sal:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a António Xavier de Lima, com o número de identificação fiscal 130801275 e sede na Rua 25 de Abril, 11-11 A, Paivas, 2840 Amora, a zona de caça turística da Herdade do Monte Novo do Sul (processo n.º 4953-DGRF), englobando o prédio rústico denominado Herdade do Monte Novo do Sul, sito na freguesia de Santa Maria do Castelo, município de Alcácer do Sal, com a área de 1555 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade do Monte Novo do Sul (processo n.º 4953-DGRF), englobando o prédio rústico denominado Herdade do Monte Novo do Sul, sito na freguesia de Santa Maria do Castelo, município de Alcácer do Sal, com a área de 1555 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A concessão de terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a Conservação da Natureza, até ao máximo de 10 % da área total da zona de caça.
 

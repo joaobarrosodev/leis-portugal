@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 «VIII - Júri do concurso:
 
-Marta Cristina Cardoso Oliveira, Professora Catedrática do Departamento de Engenharia Mecânica da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+[nome], Professora Catedrática do Departamento de Engenharia Mecânica da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 deve ler-se:
 
 «VIII - Júri do concurso:
 
-Marta Cristina Cardoso Oliveira, Professora Associada do Departamento de Engenharia Mecânica da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+[nome], Professora Associada do Departamento de Engenharia Mecânica da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 4 de abril de 2023. - A Chefe de Divisão de Recrutamento e de Gestão de Contratos do Serviço de Gestão de Recursos Humanos, Lília Sofia Lopes Marques.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por se ter verificado que o anúncio n.º 18225/2011 foi publicado com inexactid
 
 Assim, onde se lê:
 
-«1 - Nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de Outubro, faço público que, por despacho de 19 de Agosto de 1996, exarado sobre informação da Direcção Regional de Cultura do Alentejo, determinei a abertura do procedimento administrativo relativo à classificação do Complexo Megalítico do Olival da Pega, freguesia de Monsaraz, concelho de Reguengos de Monsaraz, distrito de Évora.»
+«1 - Nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de Outubro, faço público que, por despacho de 19 de Agosto de 1996, exarado sobre informação da Direcção Regional de Cultura do Alentejo, determinei a abertura do procedimento administrativo relativo à classificação do Complexo [nome], freguesia de Monsaraz, concelho de Reguengos de Monsaraz, distrito de Évora.»
 
 deve ler-se:
 
-«1 - Nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de Outubro, faço público que, por despacho de 19 de Agosto de 1996, o vice-presidente do ex-Instituto Português do Património Arquitectónico e Arqueológico (IPPAAR) determinou a abertura do processo de instrução da classificação do Complexo Megalítico do Olival da Pega, sito na freguesia de Monsaraz, concelho de Reguengos de Monsaraz, distrito de Évora.»
+«1 - Nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de Outubro, faço público que, por despacho de 19 de Agosto de 1996, o vice-presidente do ex-Instituto Português do Património Arquitectónico e Arqueológico (IPPAAR) determinou a abertura do processo de instrução da classificação do Complexo [nome], sito na freguesia de Monsaraz, concelho de Reguengos de Monsaraz, distrito de Évora.»
 
 A planta que se anexa vem rectificar, de igual modo, a planta publicada no referido anúncio.
 

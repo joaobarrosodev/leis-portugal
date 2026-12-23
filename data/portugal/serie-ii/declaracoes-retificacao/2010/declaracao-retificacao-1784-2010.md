@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ Declaração de rectificação n.º 1784/2010
 
 Ao abrigo do disposto no artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, alterado e republicado pelo despacho normativo n.º 13/2009, de 19 de Março, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, declara-se que, por conter uma inexactidão, rectifica-se o aviso n.º 16920/2010, de 19 de Agosto, publicado no Diário da República, 2.ª série, n.º 165, de 25 de Agosto de 2010, a p. 45123.
 
-Assim, onde se lê «Carlos Manuel Martins da Palma, Secretário-Geral do Ministério da Administração Interna» deve ler-se «Carlos Manuel Silvério da Palma, secretário-geral adjunto do Ministério da Administração Interna».
+Assim, onde se lê «[nome], Secretário-Geral do Ministério da Administração Interna» deve ler-se «[nome], secretário-geral adjunto do Ministério da Administração Interna».
 
-25 de Agosto de 2010. - O Secretário-Geral, J. A. de Mendonça Canteiro.
+25 de Agosto de 2010. - O Secretário-Geral, [nome].
 
 203636441

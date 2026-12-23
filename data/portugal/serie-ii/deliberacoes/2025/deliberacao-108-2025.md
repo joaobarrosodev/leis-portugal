@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:904575604:por
 title: Deliberação n.º 108/2025
 short_title: null
-summary: Designação, em regime de substituição, do licenciado António Filipe Matos Afonso, no cargo de administrador da Administração
-  da Região Hidrográfica do Norte da Agência Portuguesa do Ambiente, I. P.
+summary: Designação, em regime de substituição, do licenciado [nome], no cargo de administrador da Administração da Região
+  Hidrográfica do Norte da Agência Portuguesa do Ambiente, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Deliberação n.º 108/2025
 
-Designação, em regime de substituição, do Licenciado António Filipe Matos Afonso, no cargo de Administrador da Administração da Região Hidrográfica do Norte da Agência Portuguesa do Ambiente, I. P.
+Designação, em regime de substituição, do Licenciado [nome], no cargo de Administrador da Administração da Região Hidrográfica do Norte da Agência Portuguesa do Ambiente, I. P.
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto, pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro e pelo [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -111,7 +113,7 @@ Considerando a vacatura do lugar de Administrador da Administração da Região 
 
 O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, do Licenciado António Filipe Matos Afonso, no cargo de Administrador da Administração da Região Hidrográfica do Norte;
+Proceder à designação, em regime de substituição, do Licenciado [nome], no cargo de Administrador da Administração da Região Hidrográfica do Norte;
 
 O designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -121,42 +123,6 @@ A presente deliberação produz efeitos a 9 de dezembro de 2024.
 
 Síntese curricular
 
-Dados Pessoais:
-
-Nome: António Filipe Matos Afonso
-
-Data de nascimento: 13/06/1981
-
-Habilitações Académicas:
-
-Licenciatura em Engenharia Ambiental e dos Recursos Naturais pela Universidade de Trás-os-Montes e Alto Douro (1999-2004)
-
-Atividade Profissional
-
-Desde setembro de 2018: Chefe da Divisão do Douro Interior da Administração da Região Hidrográfica do Norte, da Agência Portuguesa do Ambiente, I. P., em regime de substituição;
-
-Entre outubro de 2008 e setembro de 2018: Técnico Superior da Divisão dos Recursos Hídricos Interiores da Administração da Região Hidrográfica do Norte, I. P., situação que se manteve após a fusão com a Agência Portuguesa do Ambiente em 2012.
-
-Entre setembro de 2004 e setembro de 2008, Técnico Superior da Comissão de Coordenação e Desenvolvimento Regional do Norte, na Direção de Serviços de Monitorização Ambiental (setembro de 2004 a abril de 2007) e posteriormente com a Direção de Serviços de Águas do Litoral (maio de 2007 a setembro de 2008).
-
-Formação complementar relevante:
-
-“Danos Significativos para os Recursos Hídricos: Índice Técnico-científico para Esclarecimento do Ilícito (Itc)” (2023);
-
-“Programa de Formação em Gestão pública (FORGEP)”;
-
-Universidade do Minho (2020);
-
-“Iniciação à Modelação com o Mike Hydro Basin com o Eco Lab”, Lisboa (2017);
-
-“Hidráulica e Reabilitação Fluvial”, Faculdade de Engenharia da Universidade do Porto (2015);
-
-“Excel Avançado”, INA (2015);
-
-“Sensibilização para a Gestão da Qualidade” (2013);
-
-“Arcgis Desktop I e II”; ESRI, Portugal (2010);
-
-Participação em diversas conferências relacionadas com monitorização, planeamento e gestão dos recursos hídricos.
+[…]
 
 318579703

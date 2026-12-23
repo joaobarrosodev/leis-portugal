@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Ao abrigo do disposto no n.4.º do artigo 9.º, do [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 29 de Julho, declara-se sem efeito o aviso n.º 237/2009, publicado no Diário da República, 2.ª série, n.º 3, de 06 de Janeiro de 2008. Uma vez que o mesmo foi erradamente colocado na referida publicação do Diário da República.
 
-8 de Janeiro de 2009. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento, Cristina Silva.
+8 de Janeiro de 2009. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento, [nome].
 
 301210141

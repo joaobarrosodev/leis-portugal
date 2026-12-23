@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -643,7 +645,7 @@ Ti - número de pontos relativo à natureza e âmbito da atividade de gestão, c
 
 5 - A acumulação de pontos de gestão universitária, que resulta da tabela constante do n.º 3, não poderá para nenhum docente ultrapassar os 40 pontos.
 
-6 - Para o cargo “Coordenador de mobilidade FEUP” apenas serão considerados os programas de mobilidade ERASMUS e MOBILE.
+6 - Para o cargo “Coordenador de mobilidade FEUP” apenas serão considerados os programas de mobilidade [nome].
 
 7 - Serão pontuados os editores principais de revistas com circulação de âmbito internacional somente se estas estiverem indexadas no SCOPUS.
 

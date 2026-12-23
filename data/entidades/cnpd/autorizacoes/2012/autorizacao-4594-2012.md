@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44798
 title: Autorização da CNPD n.º 4594/2012
 short_title: null
-summary: Duarte Manuel de Melo Gouveia — Prescrição Eletrónica
+summary: '[nome] — Prescrição Eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Duarte Manuel de Melo Gouveia'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -80,7 +80,7 @@ ProC. n.
 °13091/2011
 AUTORIZAÇÃO N° ~!:ftt ~ /2012
 J. Pedido de autorização
-Duarte Manuel de Melo Gouveia notificou à CNPO um tratamento de dados pessoais decorrente do registo da prescrição medicamentosa através de receita electrónica.
+[nome] notificou à CNPO um tratamento de dados pessoais decorrente do registo da prescrição medicamentosa através de receita electrónica.
 No quadro da prescrição electrónica há comunicação de dados para a ACSS, no âmbito do
 Sistema de Conferência de Facturas de Medicamentos. Será utilizada a aplicação informática
 Orkos, propriedade da Leverage, Lda.
@@ -129,7 +129,7 @@ III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - d.artigos 7.° n.o2, e n.04, 28.° n.O1 aI.
 a), 23.° n.o 1 aI. b) e 30° da Lei n.o67/98 - com as condições acima referidas.
 Termos do tratamento;
-1. Responsável: Duarte Manuel de Melo Gouveia
+1. Responsável: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel:213928400 Fax:213 976 832 geral@cnpd.pt www.cnpd.pt
 • •

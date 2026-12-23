@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ validation:
 
 Acordo Coletivo de Empregador Público celebrado entre os Serviços Municipalizados de Águas e Saneamento de Almada e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
-Entre os Serviços Municipalizados de Águas e Saneamento de Almada, com o NIF 680017763 e sede na Praceta Ricardo Jorge, 2, 2A, 2800-585 Almada, representado por José Manuel Raposo Gonçalves, portador do CC n.º 07103561 e com domicilio profissional na mesma morada, na qualidade de Presidente do Conselho de Administração e, como tal, de dirigente máximo dos respetivos serviços, por força do disposto no artigo 2.º, n.º 2, alínea c) do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de setembro,
+Entre os Serviços Municipalizados de Águas e Saneamento de Almada, com o NIF [número] e sede na [morada] por [nome], portador do CC n.º [número] e com domicilio profissional na mesma morada, na qualidade de Presidente do Conselho de Administração e, como tal, de dirigente máximo dos respetivos serviços, por força do disposto no artigo 2.º, n.º 2, alínea c) do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de setembro,
 
-E o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, com o NIPC 501094544 e sede na Rua Damasceno Monteiro, 144, 1170-113 Lisboa, representado pelo seu Secretário-Geral e legal representante José Joaquim Abraão, portador do CC n.º 3574831, e por Joaquim José Grácio Ribeiro, portador do CC n.º 076873803, devidamente credenciado para o efeito, ambos com domicilio escolhida na sede do Sindicato e por este devidamente mandatados,
+E o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, com o NIPC 501094544 e sede na Rua Damasceno Monteiro, 144, 1170-113 Lisboa, representado pelo seu Secretário-Geral e legal representante [nome], portador do CC n.º [número], e por [nome], portador do CC n.º [número], devidamente credenciado para o efeito, ambos com domicilio escolhida na sede do Sindicato e por este devidamente mandatados,
 
 É celebrado o Acordo Coletivo de Entidade Empregadora Pública entre os Serviços Municipalizados de Águas e Saneamento de Almada e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
@@ -372,9 +374,9 @@ Pela Associação Sindical,
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
 
-Joaquim José Grácio Ribeiro, na qualidade de mandatário
+[nome], na qualidade de mandatário
 
-José Joaquim Abraão, Secretário-Geral e legal representante do SINTAP
+[nome], Secretário-Geral e legal representante do SINTAP
 
 Depositado em 28 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 81/2016, a fls. 15 do Livro n.º 2.
 

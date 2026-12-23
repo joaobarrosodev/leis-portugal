@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:265929:por
 title: Decreto n.º 22274
 short_title: null
-summary: Fixa as zonas de influência pedagógica dos Liceus Municipais do Dr. Bissaia Barreto, na Figueira da Foz; do Dr. Álvaro
-  Soares, em Mirandela, e do Infante de Sagres, em Portimão
+summary: Fixa as zonas de influência pedagógica dos Liceus Municipais do Dr. Bissaia Barreto, na Figueira da Foz; do Dr. [nome],
+  em Mirandela, e do Infante de Sagres, em Portimão
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

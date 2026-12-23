@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1093683:por
 title: Deliberação n.º 1790/2010
 short_title: null
-summary: Acumulação de funções privadas da médica interna Dr.ª Marta Maria de Carvalho da Costa Amado
+summary: Acumulação de funções privadas da médica interna Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1790/2010
 
-Por deliberação do conselho de administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 22 de Setembro de 2010, foi autorizado a Marta Maria de Carvalho da Costa Amado, Médica Interna - Especialidade de Pediatria, o exercício de funções docentes, no Instituto Piaget - Silves, em regime de acumulação de funções privadas, pelo período de um ano, ao abrigo do artigo 28.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
+Por deliberação do conselho de administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 22 de Setembro de 2010, foi autorizado a [nome], Médica Interna - Especialidade de Pediatria, o exercício de funções docentes, no Instituto Piaget - Silves, em regime de acumulação de funções privadas, pelo período de um ano, ao abrigo do artigo 28.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

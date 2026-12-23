@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Onde se lê
 | Nome | Produção de efeitos do CTFP | PR | NR | PR/NR-Valor € | Despacho de homologação do CEMC |
 | --- | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] | [...] | [...] |
-| Cláudia Garcia | 01.11.2025 | [...] | [...] | 979,05 | [...] |
+| [nome] | 01.11.2025 | [...] | [...] | 979,05 | [...] |
 | [...] | [...] | [...] | [...] | [...] | [...] |
 
 deve ler-se:
@@ -102,7 +104,7 @@ deve ler-se:
 | Nome | Produção de efeitos do CTFP | PR | NR | PR/NR-Valor € | Despacho de homologação do CEMC |
 | --- | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] | [...] | [...] |
-| Cláudia Garcia | 01.11.2025 | [...] | [...] | 1 126,77 | [...] |
+| [nome] | 01.11.2025 | [...] | [...] | 1 126,77 | [...] |
 | [...] | [...] | [...] | [...] | [...] | [...] |
 
 16 de junho de 2026. - O Chefe do Estado-Maior General das Forças Armadas, João Guilherme Rosado Cartaxo Alves, General.

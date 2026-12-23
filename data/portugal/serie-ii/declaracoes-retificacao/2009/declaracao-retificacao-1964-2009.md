@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ validation:
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 126, de 2 de Julho de 2009, a p. 25820, o despacho n.º 14889/2009, rectifica-se que onde se lê
 
-«O Conselho Geral Transitório do Agrupamento Vertical de Escolas Irene Lisboa, reunirão no dia 19 de Maio de 2009, elegeu para Directora do Agrupamento a Professora Ana Maria Reis Marques Teixeira Gomes Calado, nos termos do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
+«O Conselho Geral Transitório do Agrupamento Vertical de Escolas [nome], reunirão no dia 19 de Maio de 2009, elegeu para Directora do Agrupamento a Professora [nome], nos termos do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
 
-O resultado da eleição foi homologado nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, por despacho do Senhor Director Regional Adjunto, António Leite datado de 28 de Maio de 2009.
+O resultado da eleição foi homologado nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, por despacho do Senhor Director Regional Adjunto, [nome] datado de 28 de Maio de 2009.
 
-A Directora eleita, Ana Maria Reis Marques Teixeira Gomes Calado, tomou posse perante o Conselho o Conselho Geral Transitória, no dia 17 de Junho de 2009, nos termos do n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.»
+A Directora eleita, [nome], tomou posse perante o Conselho o Conselho Geral Transitória, no dia 17 de Junho de 2009, nos termos do n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.»
 
 deve ler-se:
 
-«O Conselho Geral Transitório do Agrupamento Vertical de Escolas Irene Lisboa, em reunião do dia 19 de Maio de 2009, elegeu para Directora do Agrupamento, em regime de comissão de serviço, a Professora Ana Maria Reis Marques Teixeira Gomes Calado, com a categoria de professora titular do grupo de recrutamento 220 do quadro do Agrupamento de Escolas Irene Lisboa, nos termos do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
+«O Conselho Geral Transitório do Agrupamento Vertical de Escolas [nome], em reunião do dia 19 de Maio de 2009, elegeu para Directora do Agrupamento, em regime de comissão de serviço, a Professora [nome], com a categoria de professora titular do grupo de recrutamento 220 do quadro do Agrupamento de Escolas [nome], nos termos do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
 
-O resultado da eleição foi homologado nos termos o n.º 4 do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, por despacho do Senhor Director Regional Adjunto, António Leite datado de 28 de Maio de 2009.
+O resultado da eleição foi homologado nos termos o n.º 4 do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, por despacho do Senhor Director Regional Adjunto, [nome] datado de 28 de Maio de 2009.
 
-A Directora eleita, Ana Maria Reis Marques Teixeira Gomes Calado, tomou posse perante o Conselho Geral Transitório, no dia 17 de Junho de 2009, nos termos do n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 Abril.
+A Directora eleita, [nome], tomou posse perante o Conselho Geral Transitório, no dia 17 de Junho de 2009, nos termos do n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 Abril.
 
 Este mandato será de quatro anos conforme o previsto no n.º 1 do artigo 25.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.»
 

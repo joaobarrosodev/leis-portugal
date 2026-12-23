@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TMAEQ:
 
 Tenente-coronel:
 
-MAJ TMAEQ ADCN 014122-E, José de Sousa Pinheiro - EMFADI.
+MAJ TMAEQ ADCN [número], [nome] - EMFADI.
 
-MAJ TMAEQ Q 009014-L, Luís Maria Pereira - CMFA.
+MAJ TMAEQ Q [número], [nome] - CMFA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMAEQ 003649-J, José Manuel do Espírito Santo Guerreiro de Matos, verificada em 16 de Fevereiro de 2000.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMAEQ [número], [nome], verificada em 16 de Fevereiro de 2000.
 
 Contam a antiguidade e os efeitos administrativos desde 16 de Fevereiro de 2000.
 

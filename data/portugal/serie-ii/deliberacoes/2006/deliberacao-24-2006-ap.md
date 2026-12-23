@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 24/2006 - AP. - Por despacho do conselho de administração d
 
 Anulada a nomeação na categoria de técnico especialista de análises clínicas e saúde pública do quadro destes Hospitais dos seguintes funcionários:
 
-António José Santos Gabriel.
+[nome].
 
-Olga Maria Martins Santos.
+[nome].
 
-Natália Maria Pratas Sagradas Couceiro Amaral.
+[nome].
 
-Maria Isilda Simões Cordeiro.
+[nome].
 
-Olga Maria Trilho Narciso Correia.
+[nome].
 
-Isabel Maria Gouveia Duarte Pedro.
+[nome].
 
-Maria Nazaré Barata Ferreira da Silva Antunes.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

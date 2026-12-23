@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Portaria n.º 1022/2002 (2.ª série)
 
-Portaria n.º 1022/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro de Estado e da Defesa Nacional e pelo Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, 8.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da [Portaria n.º 673/99](https://diariodarepublica.pt/dr/detalhe/portaria/673-1999-434048), de 20 de Agosto, nomear o sargento-ajudante ETA (284473) Filipe Alberto Amorim Alves Viana para o cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Camberra, Austrália, em substituição do primeiro-sargento de infantaria (09259492) Alexandre de Jesus Fernandes Carvalho, que fica exonerado do referido cargo pela presente portaria na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Agosto de 2002. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 1022/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro de Estado e da Defesa Nacional e pelo Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, 8.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da [Portaria n.º 673/99](https://diariodarepublica.pt/dr/detalhe/portaria/673-1999-434048), de 20 de Agosto, nomear o sargento-ajudante ETA ([número]) [nome] para o cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Camberra, Austrália, em substituição do primeiro-sargento de infantaria ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Agosto de 2002. (Isenta de visto do Tribunal de Contas.)
 
 25 de Junho de 2002. - Pelo Ministro de Estado e da Defesa Nacional, Henrique José Praia da Rocha de Freitas, Secretário de Estado da Defesa e Antigos Combatentes. - O Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, António Manuel de Mendonça Martins da Cruz.

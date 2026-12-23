@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 661/2000 (2.ª série)
 
-Portaria n.º 661/2000 (2.ª série). - Louvo o tenente-coronel de infantaria Horácio dos Santos, pela forma competente, dedicada e notável como desempenhou as funções de oficial coordenador do projecto, no âmbito do grupo de trabalho constituído pelo meu despacho n.º 20/MDN/2000, de 31 de Janeiro, para a preparação da Reunião Informal dos Ministros da Defesa da União Europeia, no âmbito da presidência portuguesa, que se realizou em Sintra, Penha Longa, nos dias 27 e 28 de Fevereiro passado.
+Portaria n.º 661/2000 (2.ª série). - Louvo o tenente-coronel de infantaria [nome], pela forma competente, dedicada e notável como desempenhou as funções de oficial coordenador do projecto, no âmbito do grupo de trabalho constituído pelo meu despacho n.º 20/MDN/2000, de 31 de Janeiro, para a preparação da Reunião Informal dos Ministros da Defesa da União Europeia, no âmbito da presidência portuguesa, que se realizou em Sintra, Penha Longa, nos dias 27 e 28 de Fevereiro passado.
 
 Tal desempenho, em acumulação de funções com o cargo de director do Gabinete de Comunicação e Relações Públicas deste Ministério, veio confirmar as qualidades pessoais e profissionais que o creditam como um oficial de elevado nível, no seio do seu ramo. Ciente da enorme responsabilidade e importância inerentes à missão que a si e ao grupo foi cometida, com evidentes reflexos nacionais, no quadro da União Europeia, devotou-se ao seu cabal cumprimento com enorme entusiasmo, determinação e sentido do dever.
 
@@ -98,6 +100,6 @@ Pelo atrás referido, é grato ao Ministro da Defesa Nacional reconhecer, com ju
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel de infantaria Horácio dos Santos.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel de infantaria [nome].
 
 24 de Março de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro caldas.

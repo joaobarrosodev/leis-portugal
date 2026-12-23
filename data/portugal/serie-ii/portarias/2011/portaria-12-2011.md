@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,20 +96,20 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TINF:
 
-ASPOFG TINF 137632-C, José Pedro Ferreira de Pinho, DCSI
+ASPOFG TINF [número], [nome], DCSI
 
-ASPOFG TINF 137708-G, João Ricardo de Almeida Paiva Loureiro, CA
+ASPOFG TINF [número], [nome], CA
 
-ASPOFG TINF 137636-F, Filipe Manuel Lopes Dias, DCSI
+ASPOFG TINF [número], [nome], DCSI
 
-ASPOFG TINF 137637-D, Vitor Hugo De Bastos Matos, DCSI
+ASPOFG TINF [número], [nome], DCSI
 
-ASPOFG TINF 137633-A, Telmo Ricardo Lucas Gomes, DCSI
+ASPOFG TINF [número], [nome], DCSI
 
-ASPOFG TINF 137634-K, Daniel Duarte Andrade, DCSI
+ASPOFG TINF [número], [nome], DCSI
 
 Contam a antiguidade e os efeitos administrativos desde 17JUL2010.
 
-Alfragide, 20 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+Alfragide, 20 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, [nome], TGEN/PILAV.
 
 204115434

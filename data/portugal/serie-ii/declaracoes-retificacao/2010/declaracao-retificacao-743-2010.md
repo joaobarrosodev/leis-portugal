@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 743/2010
 
-Por ter saído com inexactidão o despacho n.º 5408/2010, publicado no Diário da República, 2.ª série, n.º 59, de 25 de Março de 2010, a p. 15210, rectifica-se que onde se lê «Tenente-coronel Paulo Jorge da Cruz Lourenço» deve ler-se «Tenente-coronel Paulo José da Cruz Lourenço».
+Por ter saído com inexactidão o despacho n.º 5408/2010, publicado no Diário da República, 2.ª série, n.º 59, de 25 de Março de 2010, a p. [número], rectifica-se que onde se lê «Tenente-coronel [nome]» deve ler-se «Tenente-coronel [nome]».
 
-30 de Março de 2010. - O Ajudante-General do Exército, Eduardo Manuel de Lima Pinto, tenente-general.
+30 de Março de 2010. - O Ajudante-General do Exército, [nome], tenente-general.
 
 203133941

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 1585/2025
 
-Nos termos das disposições conjugadas do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprova o Estatuto do Serviço Nacional de Saúde, dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, dos artigos 109.º e 110.º do Código dos Contratos Públicos, aprovado em anexo ao [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, todos na sua redação atual, o Conselho de Administração da Unidade Local de Saúde de Coimbra, E. P. E., delega, com autorização de subdelegação, na Administradora Hospitalar, Dr.ª Sandra Margarida dos Santos de Andrade Caldeira Sousa, Diretora do Serviço de Aprovisionamento, as seguintes competências:
+Nos termos das disposições conjugadas do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprova o Estatuto do Serviço Nacional de Saúde, dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, dos artigos 109.º e 110.º do Código dos Contratos Públicos, aprovado em anexo ao [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, todos na sua redação atual, o Conselho de Administração da Unidade Local de Saúde de Coimbra, E. P. E., delega, com autorização de subdelegação, na Administradora Hospitalar, Dr.ª [nome], Diretora do Serviço de Aprovisionamento, as seguintes competências:
 
 1 - Para devidos efeitos, em especial os previstos no artigo 109.º do Código dos Contratos Públicos, a competência para autorizar a contratação, o procedimento, a adjudicação e as despesas com a locação e aquisição de bens e serviços, incluindo bens de investimento de substituição, até ao valor de 75.000 € (setenta e cinco mil euros).
 

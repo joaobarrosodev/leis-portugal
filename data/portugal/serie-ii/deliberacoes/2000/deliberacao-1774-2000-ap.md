@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1774/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 12 de Julho de 2000:
 
-Vasco Manuel Moreira Torres Chora - nomeado, precedendo concurso, enfermeiro de nível 1, escalão 1, índice 107, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos a 4 de Setembro de 2000.
+[nome] - nomeado, precedendo concurso, enfermeiro de nível 1, escalão 1, índice 107, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos a 4 de Setembro de 2000.
 
 28 de Setembro de 2000. - Pelo Conselho de Administração, Amélia Cepa Matias.

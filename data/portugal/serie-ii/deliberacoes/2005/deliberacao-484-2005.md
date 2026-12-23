@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ O plano de estudos do mestrado consta do anexo II a este Regulamento. Eventuais 
 
 Coordenação
 
-O mestrado será coordenado pela comissão de mestrados do Departamento de Sociologia e o seu coordenador científico será o Prof. Doutor António Pedro Dores, cabendo-lhes, respectivamente, as seguintes competências:
+O mestrado será coordenado pela comissão de mestrados do Departamento de Sociologia e o seu coordenador científico será o Prof. [nome], cabendo-lhes, respectivamente, as seguintes competências:
 
 a) Comissão de mestrados:
 

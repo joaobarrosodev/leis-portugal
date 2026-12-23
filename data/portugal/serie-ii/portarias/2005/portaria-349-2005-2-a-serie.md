@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 349/2005 (2.ª série)
 
-Portaria n.º 349/2005 (2.ª série). - O embaixador Frank Carlucci é um destacado amigo de Portugal.
+Portaria n.º 349/2005 (2.ª série). - O embaixador [nome] é um destacado amigo de Portugal.
 
 Durante os anos em que foi embaixador em Portugal, e posteriormente, dando continuidade a um ciclo de envolvimento institucional nas relações entre Portugal e os Estados Unidos da América, constituiu-se como um baluarte da defesa dos interesses de Portugal além-fronteiras, e em especial no seu País, perante várias administrações. É ainda importante realçar o seu empenhamento como defensor da paz e dinamizador das relações pacíficas entre estados.
 
@@ -94,10 +96,10 @@ Esta sua postura foi determinante nos apoios conseguidos para Portugal no âmbit
 
 Ao conseguir atingir estes objectivos, em particular a manutenção no seu território de um comando de segundo nível, Portugal obteve um importante sucesso na sua política de segurança e defesa e da sua política externa.
 
-O embaixador Frank Carlucci, pela forma genuína e empenhada como tem demonstrado a sua amizade por Portugal, deu um importante contributo para o sucesso deste objectivo nacional.
+O embaixador [nome], pela forma genuína e empenhada como tem demonstrado a sua amizade por Portugal, deu um importante contributo para o sucesso deste objectivo nacional.
 
 Assim:
 
-Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe o embaixador Frank Carlucci.
+Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe o embaixador [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,27 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutora Helena Maria de Oliveira Freitas, professora catedrática do Departamento de Botânica da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutora [nome], professora catedrática do Departamento de Botânica da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Casimiro Adrião Pio, professor catedrático do Departamento de Ambiente e Ordenamento da Universidade de Aveiro.
+Doutor [nome], professor catedrático do Departamento de Ambiente e Ordenamento da Universidade de Aveiro.
 
-Doutor Rui Manuel Vítor Cortes, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutora Maria Teresa Coelho Pais Vieira Dinis, professora catedrática da Faculdade de Ciências do Mar e do Ambiente da Universidade do Algarve.
+Doutora [nome], professora catedrática da Faculdade de Ciências do Mar e do Ambiente da Universidade do Algarve.
 
-Doutora Maria Rosa Santos de Paiva, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor João Manuel Dias dos Santos Pereira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Ângelo Manuel de Melo Carvalho de Oliveira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutora Helena Margarida Nunes Pereira, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutora Maria Margarida Branco de Brito Tavares Tomé, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Manuel Armando Valeriano Madeira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Jorge Manuel Martins Soares David, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

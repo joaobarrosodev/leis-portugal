@@ -4,7 +4,7 @@ id: pt:dre:2556157:por
 title: Deliberação n.º 2014/2010
 short_title: null
 summary: Deliberação do Executivo Municipal referente à abertura de procedimento de ajuste directo para a Execução da Empreitada
-  de Construção do Pavilhão Gimnodesportivo de Pernes
+  de Construção do Pavilhão Gimnodesportivo [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 A Câmara Municipal em reunião ordinária realizada em catorze de Dezembro de dois mil e nove, deliberou o seguinte:
 
-Procedimento de ajuste directo para a execução da empreitada de construção do Pavilhão Gimnodesportivo de Pernes
+Procedimento de ajuste directo para a execução da empreitada de construção do Pavilhão Gimnodesportivo [nome]
 
 Pelo Director do Departamento de Gestão Urbanística e Ambiente foi presente a informação número oitenta e cinco, de vinte e três do mês findo, que a seguir se transcreve:
 
-"A execução do Pavilhão Gimnodesportivo de Pernes, integrado no Plano de Pormenor do Complexo Desportivo de Pernes, é um Pavilhão que visa a modernização do parque escolar de Pernes - Escola D. Manuel I - que não possui este equipamento desportivo.
+"A execução do Pavilhão Gimnodesportivo [nome], integrado no Plano de Pormenor do Complexo Desportivo [nome], é um Pavilhão que visa a modernização do parque escolar de Pernes - Escola D. Manuel I - que não possui este equipamento desportivo.
 
 A execução do Pavilhão está integrada numa candidatura ao QREN - Quadro de Referência Estratégico Nacional com uma comparticipação de setenta e cinco por cento sobre um valor máximo de obra de setecentos e cinquenta mil euros, desde que se conclua a obra até final do ano de dois mil e dez.
 
@@ -113,9 +115,9 @@ c) seis milhões duzentos e quarenta e dois mil Euros, para os contratos de empr
 
 Propomos
 
-Que seja deliberado o procedimento de ajuste directo para a execução da empreitada de construção do Pavilhão Gimnodesportivo de Pernes, que visa a modernização do parque escolar de Pernes - Escola D. Manuel I, de acordo com o estipulado no artigo onze, número dois do decreto-lei trinta e quatro/dois mil e nove, de seis de Fevereiro."
+Que seja deliberado o procedimento de ajuste directo para a execução da empreitada de construção do Pavilhão Gimnodesportivo [nome], que visa a modernização do parque escolar de Pernes - Escola D. Manuel I, de acordo com o estipulado no artigo onze, número dois do decreto-lei trinta e quatro/dois mil e nove, de seis de Fevereiro."
 
-A Câmara, após análise do processo, deliberou, por unanimidade, concordar com a adopção do procedimento de ajuste directo para a execução da empreitada de construção do Pavilhão Gimnodesportivo de Pernes, em conformidade com o proposto na informação atrás transcrita."
+A Câmara, após análise do processo, deliberou, por unanimidade, concordar com a adopção do procedimento de ajuste directo para a execução da empreitada de construção do Pavilhão Gimnodesportivo [nome], em conformidade com o proposto na informação atrás transcrita."
 
 2 de Novembro de 2010. - O Presidente da Câmara, Francisco Maria Moita Flores.
 

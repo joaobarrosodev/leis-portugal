@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 48/2004 (2.ª série)
 
-Declaração n.º 48/2004 (2.ª série). - Torna-se público que, por despacho do subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano de 3 de Fevereiro de 2004, foi registado o Plano de Pormenor de D. Maria, no município de Fronteira, cujo regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
+Declaração n.º 48/2004 (2.ª série). - Torna-se público que, por despacho do subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano de 3 de Fevereiro de 2004, foi registado o Plano de Pormenor de [nome], no município de Fronteira, cujo regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
 
 Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se em anexo a esta declaração o extracto da deliberação da Assembleia Municipal de Fronteira de 27 de Junho de 2003 que aprovou o Plano.
 
@@ -99,29 +101,29 @@ Este Plano foi registado em 8 de Fevereiro de 2004, com o n.º 04.12.03.00101-04
 
 Mariano Alfredo Sadio de Campos, chefe da Divisão Administrativa e Financeira da Câmara Municipal de Fronteira, certifica que na acta da sessão ordinária da Assembleia Municipal de Fronteira do dia 27 de Junho de 2003 consta uma deliberação, aprovada em minuta para produção de efeitos imediatos, do seguinte teor:
 
-Plano de Pormenor de D. Maria - Cabeço de Vide
+Plano de Pormenor de [nome] - Cabeço de Vide
 
-Presente para aprovação o Plano de Pormenor de D. Maria, em Cabeço de Vide, depois de ser sujeito a discussão pública, que terminou sem que houvesse qualquer reclamação ou sugestão, tendo sido aprovado previamente pelo órgão executivo da autarquia.
+Presente para aprovação o Plano de Pormenor de [nome], em Cabeço de Vide, depois de ser sujeito a discussão pública, que terminou sem que houvesse qualquer reclamação ou sugestão, tendo sido aprovado previamente pelo órgão executivo da autarquia.
 
-Posto a votação, foi o mesmo aprovado com as abstenções dos deputados municipais Dr. Fernando Mano e João Serra.
+Posto a votação, foi o mesmo aprovado com as abstenções dos deputados municipais Dr. [nome].
 
 14 de Julho de 2003. - O Chefe da Divisão Administrativa e Financeira, Mariano Alfredo Sadio de Campos.
 
-Regulamento do Plano de Pormenor de D. Maria Cabeço de Vide
+Regulamento do Plano de Pormenor de [nome]
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objecto do Plano
 
-O Plano de Pormenor de D. Maria é um instrumento de natureza regulamentar, destinando-se a disciplinar o uso, ocupação e transformação do solo da respectiva área de intervenção.
+O Plano de Pormenor de [nome] é um instrumento de natureza regulamentar, destinando-se a disciplinar o uso, ocupação e transformação do solo da respectiva área de intervenção.
 
 ###### Artigo 2.º — Âmbito territorial
 
-As disposições contidas no presente Regulamento aplicam-se ao território municipal contido no limite da área de intervenção proposta para o Plano de Pormenor de D. Maria tal como está assinalado na planta de implantação num total de 557,3200 ha.
+As disposições contidas no presente Regulamento aplicam-se ao território municipal contido no limite da área de intervenção proposta para o Plano de Pormenor de [nome] tal como está assinalado na planta de implantação num total de 557,3200 ha.
 
 ###### Artigo 3.º — Composição
 
-1 - O Plano de Pormenor de D. Maria é constituído pelo presente Regulamento e pelas seguintes plantas:
+1 - O Plano de Pormenor de [nome] é constituído pelo presente Regulamento e pelas seguintes plantas:
 
 a) Planta de implantação, à escala de 1:5000;
 
@@ -359,6 +361,6 @@ O empreendimento suportará os custos da instalação de infra-estruturas intern
 
 ###### Artigo 28.º — Entrada em vigor
 
-O Plano de Pormenor de D. Maria entra em vigor no dia seguinte ao da sua publicação em Diário da República.
+O Plano de Pormenor de [nome] entra em vigor no dia seguinte ao da sua publicação em Diário da República.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/03/058000000/0391803922.pdf)

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2389302:por
 title: Declaração de Rectificação n.º 1296/2009
 short_title: null
-summary: Rectificação do júri das provas de doutoramento em Matemática, requeridas por Aníbal Manuel da Mota Areia
+summary: Rectificação do júri das provas de doutoramento em Matemática, requeridas por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1296/2009
 
-Por ter sido publicado com inexactidão o aviso n.º 9498/2009 (2.ª série) no Diário da República, 2.ª série, n.º 92, de 13 de Maio de 2009, respeitante à constituição do júri das provas de doutoramento em Matemática requeridas por Aníbal Manuel da Mota Areia, rectifica-se que onde se lê «Doutor Paulo de Jesus Infante dos Santos, professor auxiliar com agregação da Universidade de Évora», deve ler-se «Doutor Paulo de Jesus Infante dos Santos, professor auxiliar da Universidade de Évora».
+Por ter sido publicado com inexactidão o aviso n.º 9498/2009 (2.ª série) no Diário da República, 2.ª série, n.º 92, de 13 de Maio de 2009, respeitante à constituição do júri das provas de doutoramento em Matemática requeridas por [nome], rectifica-se que onde se lê «Doutor [nome], professor auxiliar com agregação da Universidade de Évora», deve ler-se «Doutor [nome], professor auxiliar da Universidade de Évora».
 
 13 de Maio de 2009. - A Directora dos Serviços Académicos, Margarida Cabral.
 

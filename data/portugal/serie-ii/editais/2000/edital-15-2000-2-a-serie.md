@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 15/2000 (2.ª série)
 
-Edital n.º 15/2000 (2.ª série). - 1 - Alberto Augusto Antas de Barros Júnior, presidente, em exercício, do Instituto Politécnico de Lisboa, torna público que se encontra aberto concurso documental, pelo prazo de 30 dias a contar da data da publicação do presente edital no Diário da República, para recrutamento de um professor-adjunto para o Departamento de Teatro da Escola Superior de Teatro e Cinema, na área científica de Estudos Teatrais.
+Edital n.º 15/2000 (2.ª série). - 1 - [nome], presidente, em exercício, do Instituto Politécnico de Lisboa, torna público que se encontra aberto concurso documental, pelo prazo de 30 dias a contar da data da publicação do presente edital no Diário da República, para recrutamento de um professor-adjunto para o Departamento de Teatro da Escola Superior de Teatro e Cinema, na área científica de Estudos Teatrais.
 
 2 - O concurso é válido apenas para o lugar mencionado, constante do quadro de pessoal docente da Escola Superior de Teatro e Cinema, aprovado pela [Portaria n.º 5/97](https://diariodarepublica.pt/dr/detalhe/portaria/5-1997-300847), de 2 de Janeiro.
 
@@ -140,15 +142,15 @@ h) Quaisquer documentos que provem as habilitações científicas do candidato, 
 
 13 - O júri será constituído pelos seguintes elementos:
 
-Presidente - Prof.ª Doutora Maria Eugénia Miranda Afonso Vasques, professora-coordenadora da Escola Superior de Teatro e Cinema.
+Presidente - Prof.ª [nome], professora-coordenadora da Escola Superior de Teatro e Cinema.
 
 Vogais efectivos:
 
-Prof. Doutor José Manuel Raposo da Silva Peixoto, professor-adjunto da Escola Superior de Teatro e Cinema.
+Prof. [nome], professor-adjunto da Escola Superior de Teatro e Cinema.
 
-Prof. Doutor Rui Mário Gonçalves, professor auxiliar da Faculdade de Letras da Universidade de Lisboa.
+Prof. [nome], professor auxiliar da Faculdade de Letras da Universidade de Lisboa.
 
-Vogal suplente - Prof.ª Maria Helena Martins dos Reis, professora-adjunta da Escola Superior de Teatro e Cinema.
+Vogal suplente - Prof.ª [nome], professora-adjunta da Escola Superior de Teatro e Cinema.
 
 14 - O presidente do júri será substituído, na sua falta ou impedimento, pelo 1.º vogal efectivo.
 

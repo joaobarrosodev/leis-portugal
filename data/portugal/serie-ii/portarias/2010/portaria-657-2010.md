@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,92 +98,92 @@ Tenente:
 
 a) PIL-OFI:
 
-ALF PIL-OFI 134006 K Pedro David dos Santos Carvalheiro, BA1.
+ALF PIL-OFI [número] K [nome], BA1.
 
-ALF PIL-OFI 133993 B Domingos de Oliveira Rocha Villa de Freitas, BA6.
+ALF PIL-OFI [número] B [nome], BA6.
 
-ALF PIL-OFI 133992 D César Filipe Monteiro Pereira, BA1.
+ALF PIL-OFI [número] D [nome], BA1.
 
-ALF PIL-OFI 134004 C João Pedro de Jesus Correia Antunes, BA11.
+ALF PIL-OFI [número] C [nome], BA11.
 
-ALF PIL-OFI 133996 G Jorge Miguel Azevedo de Almeida, BA11.
+ALF PIL-OFI [número] G [nome], BA11.
 
-ALF PIL-OFI 133997 E Ricardo Ferreira Amaral, BA6.
+ALF PIL-OFI [número] E [nome], BA6.
 
-ALF PIL-OFI 134008 F Ângelo Miguel Nunes Alves, BA11.
+ALF PIL-OFI [número] F [nome], BA11.
 
-ALF PIL-OFI 134007 H Victor Gonçalo Fernandes Mendes, BA6.
+ALF PIL-OFI [número] H [nome], BA6.
 
-ALF PIL-OFI 134000 L António Pedro Monge Acabado, BA11.
+ALF PIL-OFI [número] L [nome], BA11.
 
-ALF PIL-OFI 134001 J Mauro António Rendas Peliquito, BA6.
+ALF PIL-OFI [número] J [nome], BA6.
 
-ALF PIL-OFI 132124 C Francisco Manuel Simões Botelho, BA6.
+ALF PIL-OFI [número] C [nome], BA6.
 
-ALF PIL-OFI 133580 E Tiago Henrique Almeida Ribeiro, BA6.
+ALF PIL-OFI [número] E [nome], BA6.
 
-ALF PIL-OFI 133995 J Luís Filipe Martins Pereira Baião, BA6.
+ALF PIL-OFI [número] J [nome], BA6.
 
 b) RHL-OFI:
 
-ALF RHL-OFI 134032 J Petra Alexandre Miguel Marques, CPSIFA.
+ALF RHL-OFI [número] J [nome], CPSIFA.
 
-ALF RHL-OFI 134034 E Ana Patrícia Correia Gomes, CPSIFA.
+ALF RHL-OFI [número] E [nome], CPSIFA.
 
-ALF RHL-OFI 134033 G Daniela Patrícia Monteiro Freixo, AFA.
+ALF RHL-OFI [número] G [nome], AFA.
 
-ALF RHL-OFI 133991 F Jorge Manuel Melenas da Palma, DI.
+ALF RHL-OFI [número] F [nome], DI.
 
-ALF RHL-OFI 133439 F Rui Pedro Portugal Mestre, CRFA.
+ALF RHL-OFI [número] F [nome], CRFA.
 
 c) TINF:
 
-ALF TINF 133915 L Rui Pedro Alves Pereira, CFMTFA.
+ALF TINF [número] L [nome], CFMTFA.
 
 d) TMAEQ:
 
-ALF TMAEQ 133948 G Ricardo Daniel dos Santos Pimentel, AFA.
+ALF TMAEQ [número] G [nome], AFA.
 
-ALF TMAEQ 133984 C Paulo António Alves Ribeirinha, BA5.
+ALF TMAEQ [número] C [nome], BA5.
 
-ALF TMAEQ 133930 D Hugo Miguel de Frias Vicente, DMSA.
+ALF TMAEQ [número] D [nome], DMSA.
 
 e) TMMA:
 
-ALF TMMA 133929 L Rute Margarida Ferreira Leal, BA6.
+ALF TMMA [número] L [nome], BA6.
 
-ALF TMMA 133919 C Ana Luísa Viana De Meneses, BA5.
+ALF TMMA [número] C [nome], BA5.
 
-ALF TMMA 133928 B Ruben Ramos Pedro, BA11.
+ALF TMMA [número] B [nome], BA11.
 
-ALF TMMA 133923 A Igor Da Fonseca Quintano Baltazar, MUSAR.
+ALF TMMA [número] A [nome], MUSAR.
 
-ALF TMMA 133927 D José Pedro Dos Santos Carvalho Gomes, BA5.
+ALF TMMA [número] D [nome], BA5.
 
-ALF TMMA 133914 B Ricardo Jorge Pita Cardoso, BA5.
+ALF TMMA [número] B [nome], BA5.
 
 f) TMMEL:
 
-ALF TMMEL 133913 D Luís Filipe Murra Inácio, GAEMFA.
+ALF TMMEL [número] D [nome], GAEMFA.
 
-ALF TMMEL 133917 G José Alberto Cardoso Bezerra, DCSI.
+ALF TMMEL [número] G [nome], DCSI.
 
-ALF TMMEL 133920 G João Paulo da Paz Pereira de Avelar, CT.
+ALF TMMEL [número] G [nome], CT.
 
-ALF TMMEL 133986 K Pedro Jorge Teixeira Nabuco, CFMTFA.
+ALF TMMEL [número] K [nome], CFMTFA.
 
-ALF TMMEL 133918 E Martinho António Ramos Cocheira, BA11.
+ALF TMMEL [número] E [nome], BA11.
 
-ALF TMMEL 133987 H Paulo Jorge Bacha Simões, BA1.
+ALF TMMEL [número] H [nome], BA1.
 
 g) TMMT:
 
-ALF TMMT 133926 F Filipe José Rodrigues de Barros, CFMTFA.
+ALF TMMT [número] F [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 17 de Dezembro de 2009.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Ministério da Defesa Nacional, 12 de Fevereiro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Ministério da Defesa Nacional, 12 de Fevereiro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 203651897

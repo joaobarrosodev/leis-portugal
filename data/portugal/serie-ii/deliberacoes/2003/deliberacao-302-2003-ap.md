@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 302/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 19 de Dezembro de 2002:
 
-Maria Manuela Teixeira Cavaco Lourenço, técnica de 1.ª classe de radiologia do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - prorrogado o regime de horário acrescido de quarenta e duas horas semanais, iniciado em 6 de Novembro de 2001, pelo período de mais um ano com efeitos desde 6 de Novembro de 2002.
+[nome], técnica de 1.ª classe de radiologia do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - prorrogado o regime de horário acrescido de quarenta e duas horas semanais, iniciado em 6 de Novembro de 2001, pelo período de mais um ano com efeitos desde 6 de Novembro de 2002.
 
 2 de Janeiro de 2003. - O Administrador-Delegado, Leonel Rodrigues.

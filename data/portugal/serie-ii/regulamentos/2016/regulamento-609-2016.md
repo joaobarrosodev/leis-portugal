@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,19 +113,19 @@ validation:
 
 # Regulamento n.º 609/2016
 
-Ao abrigo do disposto no n.º 1 do artigo 25.º, aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, a Escola Superior de Saúde Egas Moniz, torna público a alteração ao [Regulamento n.º 144/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/144-2010-1935918), agora designado de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior, publicado anteriormente com a designação de Regulamento do Concurso dos Regimes de Mudança de Curso, Transferências e Reingresso no Diário da República n.º 38, 2.ª série, de 24 de fevereiro. Ouvidos os órgãos académicos e após aprovação pelo Diretor da Escola Superior de Saúde Egas Moniz, a Egas Moniz - Cooperativa de Ensino Superior, C. R. L., sua entidade instituidora, manda publicar o referido Regulamento.
+Ao abrigo do disposto no n.º 1 do artigo 25.º, aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, a Escola Superior de Saúde [nome], torna público a alteração ao [Regulamento n.º 144/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/144-2010-1935918), agora designado de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior, publicado anteriormente com a designação de Regulamento do Concurso dos Regimes de Mudança de Curso, Transferências e Reingresso no Diário da República n.º 38, 2.ª série, de 24 de fevereiro. Ouvidos os órgãos académicos e após aprovação pelo Diretor da Escola Superior de Saúde [nome], a Egas Moniz - Cooperativa de Ensino Superior, C. R. L., sua entidade instituidora, manda publicar o referido Regulamento.
 
 16 de maio de 2016. - O Presidente da Direção, José António Mesquita Martins dos Santos.
 
 Regulamento de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior
 
-Nos termos do artigo 25.º da [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, aprova-se o Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso na Escola Superior de Saúde Egas Moniz.
+Nos termos do artigo 25.º da [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, aprova-se o Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso na Escola Superior de Saúde [nome].
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento disciplina os regimes de reingresso e de mudança de par instituição/curso na Escola Superior de Saúde Egas Moniz, adiante designada por ESSEM.
+O presente Regulamento disciplina os regimes de reingresso e de mudança de par instituição/curso na Escola Superior de Saúde [nome], adiante designada por ESSEM.
 
 ###### Artigo 2.º — Âmbito
 

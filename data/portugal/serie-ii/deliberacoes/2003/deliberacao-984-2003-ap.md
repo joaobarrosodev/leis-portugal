@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 984/2003 - AP. - Por deliberação do conselho de administração do Hospital do Conde do Bracial em 17 de Abril de 2003, ratificado por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo em 4 de Junho de 2003:
 
-Rui Miguel dos Prazeres Loução - autorizada a renovação pelo prazo de três meses do contrato de trabalho a termo certo, celebrado nos termos do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), para exercer as funções equiparadas às de auxiliar de apoio e vigilância, com início em 15 de Maio de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a renovação pelo prazo de três meses do contrato de trabalho a termo certo, celebrado nos termos do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), para exercer as funções equiparadas às de auxiliar de apoio e vigilância, com início em 15 de Maio de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Julho de 2003. - O Administrador-Delegado, Varandas de Sousa.

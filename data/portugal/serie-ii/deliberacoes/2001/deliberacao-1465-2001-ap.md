@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1465/2001 - AP. - Por deliberação do conselho de administração de 3 de Maio de 2001:
 
-Célia Maria Moreira Alves Oliveira, assistente hospitalar de infecciologia, da carreira médica hospitalar, do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada, por transferência, para lugar de igual categoria do quadro de pessoal deste Hospital, mediante despacho autorizador de 11 de Junho de 2001 do presidente do conselho de administração da Administração Regional de Saúde do Centro, ficando exonerada do lugar que ocupava anteriormente. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente hospitalar de infecciologia, da carreira médica hospitalar, do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada, por transferência, para lugar de igual categoria do quadro de pessoal deste Hospital, mediante despacho autorizador de 11 de Junho de 2001 do presidente do conselho de administração da Administração Regional de Saúde do Centro, ficando exonerada do lugar que ocupava anteriormente. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Julho de 2001. - O Administrador Hospitalar, Fernando Neto.

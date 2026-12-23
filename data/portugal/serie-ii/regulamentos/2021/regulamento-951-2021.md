@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ Tendo presente o atrás referido, vem a Entidade Reguladora dos Serviços Energ�
 
 2 - A presente deliberação entra em vigor no dia seguinte ao da sua publicação, sem prejuízo do que o Anexo dispõe quanto à produção de efeitos.
 
-15 de outubro de 2021. - O Conselho de Administração: Mariana Oliveira - Pedro Verdelho.
+15 de outubro de 2021. - O Conselho de Administração: [nome] - [nome].
 
 ## ANEXO
 
@@ -404,7 +406,7 @@ Para qualquer esclarecimento adicional, pode contactar-nos através dos seguinte
 
 Telefone: xxx xxx xxx; entre as xxh e as xxh;
 
-Correio eletrónico: xxxxxxx@xxxxxxx.pt
+Correio eletrónico: [número]
 
 Com os melhores cumprimentos,"
 

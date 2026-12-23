@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Para os devidos efeitos se declara que o [Edital n.º 1711/2022](https://diariod
 
 No ponto XII - Constituição do júri, onde se lê:
 
-«Doutor Artur Manuel Soares da Silva, Professor Catedrático da Universidade de Aveiro;
+«Doutor [nome], Professor Catedrático da Universidade de Aveiro;
 
-Doutora Maria de Lurdes dos Santos Cristiano, Professora Catedrática da Universidade do Algarve;»
+Doutora [nome], Professora Catedrática da Universidade do Algarve;»
 
 deve ler-se:
 
-«Doutor Artur Manuel Soares da Silva, Professor Catedrático do Departamento de Química da Universidade de Aveiro.
+«Doutor [nome], Professor Catedrático do Departamento de Química da Universidade de Aveiro.
 
-Doutora Maria de Lurdes dos Santos Cristiano, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade do Algarve.»
+Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade do Algarve.»
 
 21 de dezembro de 2022. - A Diretora, Prof.ª Doutora Maria Beatriz da Silva Lima.
 

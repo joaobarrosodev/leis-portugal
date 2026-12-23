@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,13 +84,13 @@ validation:
 
 # Deliberação n.º 1301/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 11 de Junho de 2007, foram nomeados definitivamente na categoria de assistente administrativo especialista do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, tendo precedido concurso interno de acesso limitado, ficando exonerados da anterior categoria à data da tomada de posse, os seguintes funcionários:
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 11 de Junho de 2007, foram nomeados definitivamente na categoria de assistente administrativo especialista do quadro de pessoal do Hospital José [nome], Beja, tendo precedido concurso interno de acesso limitado, ficando exonerados da anterior categoria à data da tomada de posse, os seguintes funcionários:
 
-Maria Bárbara Picoto Mata.
+[nome].
 
-Almerinda da Conceição Palma Prazeres Guedelha.
+[nome].
 
-Gertrudes Cremilde da Graça Maltezinho Marcelino.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ A atribuição de distinções pelos bons serviços prestados no âmbito da Freg
 
 Assim, no uso do poder regulamentar reconhecido constitucionalmente às autarquias locais no artigo 241.º da Constituição da República Portuguesa, e da competência prevista no artigo 136.º do Código de Procedimento Administrativo, e ao abrigo do disposto no artigo 9.º, n.º 1, alínea f) e artigo 16.º, n.º 1 alínea h), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, é alterado o Regulamento da Atribuição das Medalhas de Honra, Mérito e de Bons Serviços da Freguesia de Campolide, por deliberação da Assembleia de Freguesia, realizada em 24 de abril de 2024.
 
-Eu, Miguel Belo Marques, Presidente da Junta de Freguesia de Campolide, Concelho de Lisboa, no uso das competências conferidas nos termos do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12/09 e para os efeitos previstos no Regulamento aprovado pela Assembleia de Freguesia, tenho a honra de propor a alteração ao Regulamento da Atribuição das Medalhas de Honra, Mérito e de Bons Serviços da Junta de Freguesia de Campolide nos termos que seguem:
+Eu, [nome], Presidente da Junta de Freguesia de Campolide, Concelho de Lisboa, no uso das competências conferidas nos termos do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12/09 e para os efeitos previstos no Regulamento aprovado pela Assembleia de Freguesia, tenho a honra de propor a alteração ao Regulamento da Atribuição das Medalhas de Honra, Mérito e de Bons Serviços da Junta de Freguesia de Campolide nos termos que seguem:
 
 ###### Artigo 1.º — Objeto
 

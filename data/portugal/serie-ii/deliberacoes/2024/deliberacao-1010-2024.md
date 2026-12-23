@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:874300666:por
 title: Deliberação n.º 1010/2024
 short_title: null
-summary: Designação de Maria de La Salete Santos dos Anjos, no cargo de diretor da Unidade de Apoio à Direção, do Centro Distrital
-  de Braga.
+summary: Designação de [nome], no cargo de diretor da Unidade de Apoio à Direção, do Centro Distrital de Braga.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 Considerando que foi concluído o procedimento concursal relativo ao cargo de Diretor da Unidade de Apoio à Direção do Centro Distrital de Braga, divulgado pelo [Aviso n.º 8019/2022](https://diariodarepublica.pt/dr/detalhe/aviso/8019-2022-182212469) de 19 de abril, tendo o respetivo júri apresentado proposta fundamentada de designação, conforme n.º 6 do artigo 21.º do mesmo Estatuto;
 
-O Conselho Diretivo deliberou em 13 de outubro de 2022, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, a licenciada Maria de La Salete Santos dos Anjos, no cargo de Diretor da Unidade de Apoio à Direção, do Centro Distrital de Braga, constando em anexo à presente Deliberação a nota curricular da mesma.
+O Conselho Diretivo deliberou em 13 de outubro de 2022, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, a licenciada [nome], no cargo de Diretor da Unidade de Apoio à Direção, do Centro Distrital de Braga, constando em anexo à presente Deliberação a nota curricular da mesma.
 
 A presente Deliberação produz efeitos a 13 de outubro de 2022.
 
@@ -105,12 +106,6 @@ A presente Deliberação produz efeitos a 13 de outubro de 2022.
 
 Nota Curricular
 
-Maria De La Salete Santos dos Anjos, Pós-Graduada em Direito do Ordenamento, Urbanismo e Ambiente e Licenciada em Direito pela Faculdade de Direito de Coimbra, exerce funções como Diretora da Unidade de Apoio à Direção do Centro Distrital de Braga.
-
-Tem CAP de Formação Pedagógica Inicial de Formadores e Curso de Formação Profissional e Pedagógica Contínua de Formador. Foi Formadora de Formação Profissional de 1994 a 2005. Exerceu funções de Jurista na Delegação de Braga da Direção Geral de Viação, desde 11-1994 a 30-04-2004. Foi Coordenadora da Unidade de Gestão Administrativa do Centro de Saúde de Braga, de 31-3-2004 a 3-7-2006.
-
-Exerceu funções de Técnica Superior, de 4-7-2006 a 30-9-2012, na Autoridade para as Condições do Trabalho. Fez formação especializada em SIADAP promovido pelo Instituto de Gestão da Administração Pública, em 2005. Exerceu funções de Técnica Superior e Inspetora do Núcleo de Investigação Criminal da Unidade de Fiscalização do Norte, de 1-10-2012 a 3-4-2017.
-
-Possui Formação em Liderança e Gestão de Equipas nas Lojas do Cidadão (AMA), em Liderança (ISS, IP) e FORGEP (UMinho).
+[…]
 
 317885582

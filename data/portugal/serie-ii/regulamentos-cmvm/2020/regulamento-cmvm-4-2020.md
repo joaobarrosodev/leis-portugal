@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -988,7 +990,7 @@ São revogados os artigos 4.º, 48.º e 49.º do [Regulamento da CMVM n.º 10/20
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-18 de julho de 2002. - Rui Ambrósio Tribolet, Vogal do Conselho Diretivo - Carlos Costa Pina, Vogal do Conselho Diretivo.
+18 de julho de 2002. - [nome], Vogal do Conselho Diretivo - [nome], Vogal do Conselho Diretivo.
 
 ## ANEXO I — Elementos e informação instrutória relativa ao pedido de autorização de sociedade de titularização de créditos
 

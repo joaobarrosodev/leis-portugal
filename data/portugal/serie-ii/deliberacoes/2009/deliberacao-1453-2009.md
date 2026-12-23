@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,33 +86,33 @@ validation:
 
 Por proposta da Direcção Clínica o Conselho de Administração do Hospital Distrital da Figueira da Foz, EPE, deliberou na sua reunião de 16/04/2009, nomear os seguintes Chefes de Equipa do Serviço de Urgência, com efeitos reportados a 1 de Abril de 2009:
 
-Dr. Abílio Manuel Dias Gonçalves, Assistente Graduado de Medicina Interna;
+Dr. [nome], Assistente Graduado de Medicina Interna;
 
-Dr. Alberto Ferreira Seabra, Chefe de Serviço de Cirurgia Geral;
+Dr. [nome], Chefe de Serviço de Cirurgia Geral;
 
-Dr.ª Alice Maria Tarrafa Torres Fonseca, Assistente de Cirurgia Geral;
+Dr.ª [nome], Assistente de Cirurgia Geral;
 
-Dr. Amândio José Correia Martins Couceiro, Assistente Graduado de Cirurgia Geral;
+Dr. [nome], Assistente Graduado de Cirurgia Geral;
 
-Dr. Amândio Rodrigues de Matos, Assistente de Cirurgia Geral
+Dr. [nome], Assistente de Cirurgia Geral
 
-Dr.ª Maria Amélia Fonseca Pereira, Chefe de Serviço de Medicina Interna;
+Dr.ª [nome], Chefe de Serviço de Medicina Interna;
 
-Dr.ª Maria da Conceição Jacinto Martins, Médica Anestesista
+Dr.ª [nome], Médica Anestesista
 
-Dr.ª Maria Emília Vicente Trindade Simões, Assistente Graduada de Anestesiologia;
+Dr.ª [nome], Assistente Graduada de Anestesiologia;
 
-Dr.ª Maria de Fátima Loureiro Faria Saraiva Guedes, Assistente Graduada de Medicina Interna;
+Dr.ª [nome], Assistente Graduada de Medicina Interna;
 
-Dr.ª Maria Idalece Gonçalves, Assistente Graduada de Anestesiologia;
+Dr.ª [nome], Assistente Graduada de Anestesiologia;
 
-Dr.ª Maria Isabel Simões Bessa, Assistente Graduada de Medicina Interna;
+Dr.ª [nome], Assistente Graduada de Medicina Interna;
 
-Dr.ª Maria Lucília Machado da Conceição, Assistente Graduada de Cirurgia Geral;
+Dr.ª [nome], Assistente Graduada de Cirurgia Geral;
 
-Dr.ª Raquel Maria Pereira Pinto de Oliveira Dias, Assistente Graduada de Cirurgia Geral;
+Dr.ª [nome], Assistente Graduada de Cirurgia Geral;
 
-Dr. Rui Manuel Gil Teixeira Araújo, Chefe de Serviço de Anestesiologia.
+Dr. [nome], Chefe de Serviço de Anestesiologia.
 
 (Isento de fiscalização do Tribunal de Contas)
 

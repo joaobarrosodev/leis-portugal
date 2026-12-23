@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 157/2006 - AP
 
-Deliberação n.º 157/2006 - AP. - Por despacho do conselho de administração do Hospital de Nossa Senhora da Assunção - Seia, de 23 de Agosto de 2005, ratificado pelo conselho de administração da Administração Regional de Saúde do Centro de 30 de Novembro de 2005, foram celebrados contratos de trabalho a termo certo com as auxiliares de acção médica Vera Lúcia Ferreira Silva, José Branquinho Mendes Oliveira e Eugénia Conceição Baltazar Duarte Fonseca, com início em 6 de Outubro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 157/2006 - AP. - Por despacho do conselho de administração do Hospital de Nossa Senhora da Assunção - Seia, de 23 de Agosto de 2005, ratificado pelo conselho de administração da Administração Regional de Saúde do Centro de 30 de Novembro de 2005, foram celebrados contratos de trabalho a termo certo com as auxiliares de acção médica [nome], [nome], com início em 6 de Outubro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Dezembro de 2005. - O Presidente do Conselho de Administração, Eduardo Martins Alves da Silva.

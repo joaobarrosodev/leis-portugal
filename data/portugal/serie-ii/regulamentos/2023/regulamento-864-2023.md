@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1339,7 +1341,7 @@ Tarifas, Taxas, Faturação e Condições de Pagamento
 
 3 - A faturação é mensal e corresponde às descargas efetuadas no mês a que a mesma diz respeito.
 
-4 - Em função das quantidades, número de descargas previstas e sua periodicidade, o pagamento terá de ser efetivado pelo Produtor/Detentor no prazo máximo de trinta dias a contar da data de emissão da fatura pela VALORMINHO, através de transferência bancária para o IBAN PT50 0035 0834 00025981730 65.
+4 - Em função das quantidades, número de descargas previstas e sua periodicidade, o pagamento terá de ser efetivado pelo Produtor/Detentor no prazo máximo de trinta dias a contar da data de emissão da fatura pela VALORMINHO, através de transferência bancária para o IBAN [número] 65.
 
 5 - No caso de descarga pontual, o pagamento é efetuado em numerário no momento da descarga.
 
@@ -1415,7 +1417,7 @@ Linha da Reciclagem: 800 911 400
 
 2) Estação de Transferência de Monção
 
-Estrada Nacional 202, Lugar de Senra
+Estrada [morada], Lugar de Senra
 
 Freguesia de Messegães, Concelho de Monção
 
@@ -1499,7 +1501,7 @@ Monstros
 
 2 - A responsabilidade pela recolha dos Monstros é do município, que os entrega na VALORMINHO.
 
-3 - O munícipe por sua iniciativa pode entregar Monstros diretamente na VALORMINHO, devendo nestas situações solicitar, por telefone (800 911 400), ou por correio eletrónico (atendimento@linhadareciclagem.pt) indicando a freguesia, o tipo e quantidade de monstros que pretende entregar.
+3 - O munícipe por sua iniciativa pode entregar Monstros diretamente na VALORMINHO, devendo nestas situações solicitar, por telefone ([número]), ou por correio eletrónico (atendimento@linhadareciclagem.pt) indicando a freguesia, o tipo e quantidade de monstros que pretende entregar.
 
 4 - A VALORMINHO informa o respetivo município deste pedido de entrega de Monstros solicitando a sua aprovação, que deve ocorrer em 2 dias úteis.
 
@@ -1669,7 +1671,7 @@ Manual de Exploração Aterro de Valença
 
 1 - Enquadramento:
 
-Constituída em 1996, pelo [Decreto-Lei n.º 113/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-1996-410900), de 5 de agosto, a Valorminho é concessionária da gestão e exploração do sistema multimunicipal de valorização e tratamento de resíduos sólidos urbanos do Vale do Minho. Em 30 de setembro de 2015 e cumprindo o disposto no [Decreto-Lei n.º 103/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2014-25345605), de 2 de julho, foi assinada a Reconfiguração do Contrato de Concessão, adotando-se as bases da concessão aplicáveis aos sistemas multimunicipais de tratamento e recolha seletiva de resíduos urbanos geridos por sociedades com capital maioritariamente privado. Com um capital social inteiramente subscrito e realizado de 900.000 (euro), a Valorminho tem como acionista maioritário a EGF - Empresa Geral do Fomento, S. A. que detém 51 % do capital social, estando os restantes 49 % repartidos pelos Municípios do Vale do Minho (Caminha, Melgaço, Monção, Paredes de Coura, Valença e Vila Nova de Cerveira). A Valorminho desenvolve a sua atividade numa área geográfica de 950 km2 e serve uma população média residente na ordem dos 72 mil habitantes, de acordo com os dados do INE. A Valorminho distingue-se pela excelência do serviço prestado com qualidade, competência técnica, inovação e sustentabilidade. Mais do que valorizar resíduos, a Valorminho valoriza a qualidade de vida dos cidadãos da sua área de intervenção geográfica, assegurando que os resíduos produzidos são utilizados como recursos ou encaminhados para o destino mais adequado.
+Constituída em 1996, pelo [Decreto-Lei n.º 113/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-1996-410900), de 5 de agosto, a Valorminho é concessionária da gestão e exploração do sistema multimunicipal de valorização e tratamento de resíduos sólidos urbanos do Vale [morada] de setembro de 2015 e cumprindo o disposto no [Decreto-Lei n.º 103/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2014-25345605), de 2 de julho, foi assinada a Reconfiguração do Contrato de Concessão, adotando-se as bases da concessão aplicáveis aos sistemas multimunicipais de tratamento e recolha seletiva de resíduos urbanos geridos por sociedades com capital maioritariamente privado. Com um capital social inteiramente subscrito e realizado de 900.000 (euro), a Valorminho tem como acionista maioritário a EGF - Empresa Geral do Fomento, S. A. que detém 51 % do capital social, estando os restantes 49 % repartidos pelos Municípios do Vale do Minho (Caminha, Melgaço, Monção, Paredes de Coura, Valença e Vila Nova de Cerveira). A Valorminho desenvolve a sua atividade numa área geográfica de 950 km2 e serve uma população média residente na ordem dos 72 mil habitantes, de acordo com os dados do INE. A Valorminho distingue-se pela excelência do serviço prestado com qualidade, competência técnica, inovação e sustentabilidade. Mais do que valorizar resíduos, a Valorminho valoriza a qualidade de vida dos cidadãos da sua área de intervenção geográfica, assegurando que os resíduos produzidos são utilizados como recursos ou encaminhados para o destino mais adequado.
 
 A região abrangida pelo Valorminho é a que se identifica na Figura 1.
 

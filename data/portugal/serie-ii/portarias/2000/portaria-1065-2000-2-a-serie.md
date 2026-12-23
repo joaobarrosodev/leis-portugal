@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,19 +102,19 @@ Quadro de oficiais MED:
 
 Tenente-coronel:
 
-MAJ MED Q 063560-L, Rui Manuel Vieira Gomes Correia - a) - CMA.
+MAJ MED Q [número], [nome] - a) - CMA.
 
-MAJ MED Q 062289-D, Fernando Carlos Teles de Menezes Galrão - b) - CMA.
+MAJ MED Q [número], [nome] - b) - CMA.
 
-MAJ MED Q 070971-K, Henrique José Dores Peyssonneau Nunes - c) - CMA.
+MAJ MED Q [número], [nome] - c) - CMA.
 
 Preenchem as vagas em aberto no respectivo quadro especial pela passagem à situação de:
 
-a) Reserva do TCOR MED 020998-J, Henrique Alfaiate Leal, verificada em 1 de Fevereiro de 2000;
+a) Reserva do TCOR MED [número], [nome], verificada em 1 de Fevereiro de 2000;
 
-b) Reserva do TCOR MED 020996-B, José António Menezes Inácio, verificada em 8 de Fevereiro de 2000;
+b) Reserva do TCOR MED [número], [nome], verificada em 8 de Fevereiro de 2000;
 
-c) Adido em comissão normal do TCOR MED 020994-F, Francisco da Conceição Oliveira, verificada em 29 de Maio de 2000.
+c) Adido em comissão normal do TCOR MED [número], [nome], verificada em 29 de Maio de 2000.
 
 Contam a antiguidade e os efeitos administrativos, respectivamente, desde 1 e 8 de Fevereiro e 29 de Maio.
 

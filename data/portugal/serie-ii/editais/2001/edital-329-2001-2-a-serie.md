@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,22 +156,22 @@ j) Cinco exemplares da lição no âmbito da Tecnologia Química.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Licenciada Maria da Graça Pinheiro das Neves Veloso Paes de Faria, professora-coordenadora do quadro transitório do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa. (Por subdelegação do presidente do conselho directivo do ISEL, nos termos conjugados dos artigos 22.º e 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 35.º do CPA.)
+Presidente - Licenciada [nome], professora-coordenadora do quadro transitório do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa. (Por subdelegação do presidente do conselho directivo do ISEL, nos termos conjugados dos artigos 22.º e 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 35.º do CPA.)
 
 Vogais efectivos:
 
-Prof. Doutor Fernando Ramôa Ribeiro, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Prof. [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Prof. Doutor Alírio Egídio Rodrigues, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Prof. [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Professora engenheira Maria Teresa Carretas Salgueiro Máximo, professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
+Professora engenheira [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Prof. Doutora Maria Eugénia Fronteira e Silva, professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
+Prof. [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais suplentes:
 
-Prof.ª Doutora Maria Helena Vaz Pinto Almeida Vasques, professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
+Prof.ª [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Prof. Doutor Amin Mahamed Sadrudine Vissanji Karmali, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Prof. [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 9 de Março de 2001. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

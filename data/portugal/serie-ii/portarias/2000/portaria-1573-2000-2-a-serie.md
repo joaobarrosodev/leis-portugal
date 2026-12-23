@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 1573/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exérc
 
 Passagem à situação de reserva:
 
-TCOR INF NIM 17917781, Alfredo Luís Barrinhas da Costa Neto, nos termos da alínea b) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 18 de Abril de 2000. Fica com a remuneração mensal de 330 400$00. Conta 28 anos de serviço, nos termos do artigo 45.º do EMFAR.
+TCOR INF NIM [número], [nome], nos termos da alínea b) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 18 de Abril de 2000. Fica com a remuneração mensal de 330 400$00. Conta 28 anos de serviço, nos termos do artigo 45.º do EMFAR.
 
 16 de Agosto de 2000. - Pelo Chefe do Estado-Maior do Exército, por delegação, o Ajudante-General, José Pedro da Cruz, tenente-general.

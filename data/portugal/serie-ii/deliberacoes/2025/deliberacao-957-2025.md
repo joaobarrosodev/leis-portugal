@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:926309972:por
 title: Deliberação n.º 957/2025
 short_title: null
-summary: Nomeação da licenciada Ana Cristina do Nascimento Gonçalves, em regime de substituição, como coordenadora da Unidade
-  de Intervenção Social, cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Promoção
-  do Emprego Digno e de Desenvolvimento Social, do Departamento da Integração de Migrantes da AIMA, IP.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Intervenção Social, cargo
+  de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Promoção do Emprego Digno e de Desenvolvimento
+  Social, do Departamento da Integração de Migrantes da AIMA, IP.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, o conselho diretivo da AIMA, IP, na sua sessão de 11 de julho de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, deliberou:
 
-1 - Proceder à nomeação da licenciada, Ana Cristina do Nascimento Gonçalves, em regime de substituição, como Coordenadora da Unidade de Intervenção Social (UIS), cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Promoção do Emprego Digno e de Desenvolvimento Social, do Departamento de Integração de Migrantes, da AIMA, IP.
+1 - Proceder à nomeação da licenciada, [nome], em regime de substituição, como Coordenadora da Unidade de Intervenção Social (UIS), cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Promoção do Emprego Digno e de Desenvolvimento Social, do Departamento de Integração de Migrantes, da AIMA, IP.
 
 2 - A nomeada possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, da qual faz parte integrante.
 
@@ -110,46 +112,6 @@ Assim, o conselho diretivo da AIMA, IP, na sua sessão de 11 de julho de 2025, a
 
 Nota Curricular
 
-Nome: Ana Cristina do Nascimento Gonçalves.
-
-Data de nascimento: 12-06-1983.
-
-Naturalidade: Lisboa, Portugal.
-
-Formação académica:
-
-Licenciatura em Serviço Social - Universidade Lusíada de Lisboa - 2006-2010.
-
-Experiência profissional:
-
-Setembro 2024 - presente
-
-Câmara Municipal de Lisboa: Técnica Superior na Equipa de Juventude da Divisão para a Coesão e Juventude, Departamento para os Direitos Sociais
-
-Junho 2020 - agosto 2024
-
-Câmara Municipal de Lisboa: Técnica Superior na Divisão de Apoio Socioeducativo, Departamento de Educação
-
-Abril 2016 - maio 2020
-
-Alto Comissariado para as Migrações, I. P.: Técnica Superior no Núcleo de Apoio à Integração de Refugiados
-
-Setembro 2014 - março 2016
-
-Alto Comissariado para as Migrações, I. P.: Técnica Superior no Gabinete de Assuntos Sociais e Inclusão, CNAIM
-
-Julho 2011 a julho 2014
-
-AMI | Assistência Médica Internacional: Assistente Social
-
-Julho 2010 - junho 2011
-
-AMI | Assistência Médica Internacional: Estagiária de Serviço Social
-
-Formações recentes
-
-2023: Planeamento Estratégico de Projetos de Educação a Nível Local
-
-2024: Seminário “Ética, Integridade e Prevenção da Corrupção”; Educar para a Igualdade na infância e juventude; Noções Básicas do Regulamento Geral sobre a Proteção de Dados (RGPD).
+[…]
 
 319330361

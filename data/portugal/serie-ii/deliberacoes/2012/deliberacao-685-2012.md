@@ -4,7 +4,7 @@ id: pt:dre:1471627:por
 title: Deliberação n.º 685/2012
 short_title: null
 summary: Opção definitiva pelo regime de contrato individual de trabalho sem termo da assistente de medicina geral e familiar
-  Dr.ª Helena Dias dos Santos Borges da Costa
+  Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 685/2012
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 9 de agosto de 2011, concordou-se com a opção definitiva pelo regime de contrato individual de trabalho sem termo feito pela Assistente de Medicina Geral e Familiar da carreira especial médica da especialidade de Medicina Geral e Familiar, Dr.ª Helena Dias dos Santos Borges da Costa, nos termos do artigo 14.º do [Decreto-Lei n.º 183/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2008-453991), de 4 de setembro, tornando-se efetiva a cessação do vínculo à função pública a partir de 1 de outubro de 2011, data em que o contrato individual de trabalho a celebrar no âmbito do Código do Trabalho com a Unidade Local de Saúde do Baixo Alentejo, E. P. E., passa a produzir efeitos. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 9 de agosto de 2011, concordou-se com a opção definitiva pelo regime de contrato individual de trabalho sem termo feito pela Assistente de Medicina Geral e Familiar da carreira especial médica da especialidade de Medicina Geral e Familiar, Dr.ª [nome], nos termos do artigo 14.º do [Decreto-Lei n.º 183/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2008-453991), de 4 de setembro, tornando-se efetiva a cessação do vínculo à função pública a partir de 1 de outubro de 2011, data em que o contrato individual de trabalho a celebrar no âmbito do Código do Trabalho com a Unidade Local de Saúde do Baixo Alentejo, E. P. E., passa a produzir efeitos. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de maio de 2012. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

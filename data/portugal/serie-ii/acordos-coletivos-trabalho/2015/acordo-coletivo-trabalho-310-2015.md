@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Manuel Augusto Soares Machado, Presidente da Câmara Municipal de Coimbra, em cu
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Francisco Santos Braz, na qualidade de Presidente, membro da Direção e mandatário por efeito do disposto do artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014, e Aníbal Eduardo Silvério Pinto Martins, membro da Direção Nacional mandatado para o efeito.
+[nome], na qualidade de Presidente, membro da Direção e mandatário por efeito do disposto do artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014, e [nome], membro da Direção Nacional mandatado para o efeito.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -655,9 +657,9 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Francisco Santos Braz, na qualidade de Presidente, membro da Direção e mandatário por efeito do disposto do artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
+[nome], na qualidade de Presidente, membro da Direção e mandatário por efeito do disposto do artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
 
-Aníbal Eduardo Silvério Pinto Martins, membro da Direção Nacional mandatado para o efeito.
+[nome], membro da Direção Nacional mandatado para o efeito.
 
 Depositado em 18 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 287/2015, a fls. 72 do Livro n.º 1.
 

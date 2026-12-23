@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23031-1933-330674
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23031-1933-330674
+  content_url: https://files.diariodarepublica.pt/1s/1933/09/21000/16351635.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:34:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 836adeca79a64d8b62c5d7f8f48c044f07fc4de56e64881559a7b23b511dd3cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:34:27Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23031
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/09/21000/16351635.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/09/21000/16351635.pdf)
+
+Considerando que La Fraternidad Espaiiola (associação de socorros mútuos), com sede em Lisboa é constituída por alvará de 23 de Junho de 1894, se encontra impossibilitada de comprir os seus fins estatutários ;
+
+Considerando que a sua dissolução foi votada em assemblea geral de 9 de Agosto do corrente ano ;
+
+Tendo em vista o disposto nos n.º 1.º e 2.º do artigo 57.º do decreto n.º 19:281;
+
+Usando da faculdade conferida pelo n.º 4.º do artigo 108.º da Constituição, o Govêrno decreta o seguinto :
+
+retirada a aatorização de todo o exercício à La Fraternidad Espaiiola (associação de socorros mútuos), com sede em Lisboa, e declarado nulo e de nenhum efeito o alvará de 10 de Fevereiro de 1915, devendo proceder-se à sua liquidação nos termos da legislação em vigor.
+
+Publique-se.
+
+Paços do Govêrno da República, 15 de Setembro de 1933. — AxtrónIO Oscam DE FRAGOSO CARMONA — António de Oliveira Salazar.
+
+DE O O SO O SO SA O O O OO O OO OO 000 À

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1604/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 30 de Junho de 2004:
 
-Sílvia Delmina Rodrigues Fernandes, a. administrativa - autorizada a ratificação do contrato de trabalho a termo certo, celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, Centro de Saúde de Miranda do Douro, com início em 4 de Maio de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], a. administrativa - autorizada a ratificação do contrato de trabalho a termo certo, celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, Centro de Saúde de Miranda do Douro, com início em 4 de Maio de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Julho de 2004. - Pelo Coordenador, o Director de Serviços de Administração Geral, Marcelino Estevinho.

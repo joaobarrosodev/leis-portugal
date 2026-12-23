@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -437,9 +439,9 @@ a) Pessoalmente, até às 17 horas do dia 30 de Setembro de 2006;
 
 b) Por carta registada até à referida data, com aviso de recepção, para os seguintes endereços:
 
-Programa Escolhas, Rua de Álvaro Coutinho, 14, 1150-025 Lisboa; ou
+Programa Escolhas, Rua [morada], [morada] Lisboa; ou
 
-Programa Escolhas, Praça de Carlos Alberto, 71, 4050-157 Porto.
+Programa Escolhas, Praça [morada], [morada] Porto.
 
 5 - Todas as candidaturas devem também ser entregues por via electrónica através do site do Programa Escolhas (www.programaescolhas.pt) até ao dia 30 de Setembro de 2006.
 

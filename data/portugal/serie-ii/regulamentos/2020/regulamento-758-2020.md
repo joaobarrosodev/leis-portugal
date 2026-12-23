@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -185,7 +187,7 @@ validation:
 
 Regulamento de Serviço de Gestão de Resíduos e Limpeza Urbana do Município da Maia
 
-Eng.º António Domingos da Silva Tiago, Presidente da Câmara Municipal da Maia: Torna público, no uso da competência que lhe é conferida pela alínea k) do n.º 1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que após o período de apreciação pública, a Assembleia Municipal da Maia, na sua 4.ª Sessão Extraordinária, realizada em 29 de junho de 2020, aprovou, por maioria, com três votos contra da CDU e da Senhora Deputada Independente, Maria Clara da Costa Lemos e duas abstenções do BE, sob proposta da Câmara Municipal aprovada na sua reunião ordinária de 18 de maio de 2020, o presente Regulamento de Serviço de Gestão de Resíduos e Limpeza Urbana do Município da Maia, que se publica em anexo.
+Eng.º António Domingos da Silva Tiago, Presidente da Câmara Municipal da Maia: Torna público, no uso da competência que lhe é conferida pela alínea k) do n.º 1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que após o período de apreciação pública, a Assembleia Municipal da Maia, na sua 4.ª Sessão Extraordinária, realizada em 29 de junho de 2020, aprovou, por maioria, com três votos contra da CDU e da Senhora Deputada Independente, [nome] e duas abstenções do BE, sob proposta da Câmara Municipal aprovada na sua reunião ordinária de 18 de maio de 2020, o presente Regulamento de Serviço de Gestão de Resíduos e Limpeza Urbana do Município da Maia, que se publica em anexo.
 
 4 de agosto de 2020. - O Presidente da Câmara Municipal, Eng.º António Domingos da Silva Tiago.
 
@@ -237,7 +239,7 @@ O presente Regulamento define as regras a que obedece a gestão de resíduos e l
 
 ###### Artigo 3.º — Âmbito de aplicação
 
-O presente Regulamento aplica-se, em toda a área do Município, às atividades de deposição, recolha, transporte, tratamento e valorização de resíduos urbanos, da gestão dos resíduos de construção e demolição da sua responsabilidade nos termos legais, bem como da limpeza urbana e higiene pública, com exceção das áreas de intervenção da ANA Aeroportos.
+O presente Regulamento aplica-se, em toda a área do Município, às atividades de deposição, recolha, transporte, tratamento e valorização de resíduos urbanos, da gestão dos resíduos de construção e demolição da sua responsabilidade nos termos legais, bem como da limpeza urbana e higiene pública, com exceção das áreas de intervenção da [nome].
 
 ###### Artigo 4.º — Legislação aplicável
 
@@ -267,7 +269,7 @@ f) Portaria n.º 145/2017, de 26 de abril, que define as regras aplicáveis ao t
 
 2 - O Município é a entidade titular que, nos termos da lei, tem por atribuição assegurar a provisão do serviço de gestão de resíduos urbanos no respetivo território, assim como a limpeza urbana.
 
-3 - Em toda a área do Município, com exceção das áreas de intervenção da Ana Aeroportos e dos resíduos originados por grandes produtores, que são aqueles cuja produção diária seja superior a 1100 litros, a Maiambiente é a Entidade Gestora responsável pela recolha indiferenciada e seletiva, encaminhamento para destino final adequado dos resíduos urbanos, dos resíduos de construção e demolição produzidos em obras particulares, isentas de licença e não submetidas a comunicação prévia e a Câmara Municipal é a entidade responsável pelas viaturas abandonadas nos termos previstos no presente Regulamento e demais legislação em vigor.
+3 - Em toda a área do Município, com exceção das áreas de intervenção da [nome] e dos resíduos originados por grandes produtores, que são aqueles cuja produção diária seja superior a 1100 litros, a Maiambiente é a Entidade Gestora responsável pela recolha indiferenciada e seletiva, encaminhamento para destino final adequado dos resíduos urbanos, dos resíduos de construção e demolição produzidos em obras particulares, isentas de licença e não submetidas a comunicação prévia e a Câmara Municipal é a entidade responsável pelas viaturas abandonadas nos termos previstos no presente Regulamento e demais legislação em vigor.
 
 4 - Em toda a área do Município a Maiambiente é a Entidade Gestora responsável por:
 

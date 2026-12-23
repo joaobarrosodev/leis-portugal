@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 77/2002. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 16 de Janeiro de 2002:
 
-Maria da Assunção Gomes de Magalhães, enfermeira especialista - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) no período de 1 de Janeiro a 30 de Junho de 2002.
+[nome], enfermeira especialista - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) no período de 1 de Janeiro a 30 de Junho de 2002.
 
 18 de Janeiro de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

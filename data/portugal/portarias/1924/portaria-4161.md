@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4161-1924-547395
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4161-1924-547395
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/17600/10591059.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ba5dafe8c58582f33f226201a7fb43cbe332ec7ed28e5f42bbac22fdca5f24e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:29Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4161
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/17600/10591059.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/17600/10591059.pdf)
+
+Tendo a portaria n.º 4:150, de 30 de Julho último, elevado de 2840 para 3860, a partir de 1 do mesmo mês, a diferença de auxílio diário para alimentação por cada cabo e soldado da guarda nacional republicana ; e atendendo a que, além de subsistirem as razões alegadas naquela portaria, estatui o artigo 2.º do decreto n.º 5:569, de 10 de Maio de 1919, na sua última parte, que às praças da guarda fiscal deve ser abonada uma subvenção igual ao excesso da despesa de alimentação a abonar às praças da guarda nacional republicana: manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que a partir de 1 de Julho findo, é até que seja aprovado pelo Congresso Nacional e pôsto em vigor o orçamento para 0 ano económico de 1924-1925, seja elevada de 2840 para 3860 a diferença de auxílio diário para alimentação por cada cabo e soldado da guarda fiscal.
+
+Paços do Govêrno da República, 6 de Agosto de - 1924. O Ministro das Finanças, Daniel José Rodrigues. CESSA SELIC COS CCO

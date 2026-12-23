@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -315,9 +317,9 @@ c) Secretário(a).
 
 a) Guidelines on the accreditation of prior learning QAA - Quality Assurance Agency for Higher Education, September 2004;
 
-b) Guidelines for the Recognition of Prior Informal Learning (RPL), SCQF - Scottish Credit and Qualification Framework, July 2005;
+b) Guidelines for the Recognition of [nome] (RPL), SCQF - Scottish Credit and Qualification Framework, July 2005;
 
-c) D4: Recognition of Prior Learning (RPL) for credit: A guide for staff, D: Delivery & Management of Programmes and Modules, Quality Framework, Napier University, August 2005;
+c) D4: Recognition of [nome] (RPL) for credit: A guide for staff, D: Delivery & Management of Programmes and Modules, Quality Framework, Napier University, August 2005;
 
 ###### Artigo 13.º — Funcionamento da Comissão de Creditação
 

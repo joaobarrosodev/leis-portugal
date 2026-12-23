@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,17 +99,17 @@ Assim, onde se lê:
 
 «Por despacho de Sua Excelência a Ministra da Administração Interna, de 03/09/2025, é concedida a Medalha de Mérito de Segurança Pública de 4.ª Classe, nos termos dos artigos 13.º, 16.º, 17.º e 18.º do [Decreto-Lei n.º 177/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1982-392849), de 12 de maio aos seguintes elementos, da Guarda Nacional Republicana:
 
-Eduardo da Costa Gonçalves, Agente Coordenador M/137909 da PSP;
+[nome], Agente Coordenador M/[número] da PSP;
 
-Carlos Manuel Belchior Sequeira Rodrigues, Agente Principal M/142219 da PSP.»
+[nome], Agente Principal M/[número] da PSP.»
 
 deve ler-se:
 
 «Por despacho de Sua Excelência a Ministra da Administração Interna, de 03/09/2025, é concedida a Medalha de Mérito de Segurança Pública de 4.ª Classe, nos termos dos artigos 13.º, 16.º, 17.º e 18.º do [Decreto-Lei n.º 177/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1982-392849), de 12 de maio aos seguintes elementos, da Polícia de Segurança Pública:
 
-Eduardo da Costa Gonçalves, Agente Coordenador M/137909 da PSP;
+[nome], Agente Coordenador M/[número] da PSP;
 
-Carlos Manuel Belchior Sequeira Rodrigues, Agente Principal M/142219 da PSP.»
+[nome], Agente Principal M/[número] da PSP.»
 
 18 de setembro de 2025. - O Secretário-Geral, Ricardo Alberto Gasiba Carrilho.
 

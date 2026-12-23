@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ Onde se lê:
 | Nome | Posição Remuneratória | Data de início |
 | --- | --- | --- |
 |  |  |  |
-| Patrícia Alexandra Aurindo Sampaio... | 16.ª | 01/06/2023 |
+| [nome] | 16.ª | 01/06/2023 |
 
 deve ler-se:
 
 | Nome | Posição Remuneratória | Data de início |
 | --- | --- | --- |
 |  |  |  |
-| Patrícia Alexandra Aurindo Sampaio... | Entre a 14.ª e 15.ª | 01/06/2023 |
+| [nome] | Entre a 14.ª e 15.ª | 01/06/2023 |
 
 20 de novembro de 2023. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:932179924:por
 title: Deliberação n.º 1047/2025
 short_title: null
-summary: Delibera expressar louvor ao técnico superior João António Martins Brandão Soares.
+summary: Delibera expressar louvor ao técnico superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1047/2025
 
-Considerando ter cessado funções no Instituto da Mobilidade e dos Transportes, I. P., por aposentação em 1 de maio de 2025, o Conselho Diretivo do IMT, I. P., em reunião de 9 de julho de 2025, deliberou expressar público louvor ao técnico superior, João António Martins Brandão Soares, pela dedicação e compromisso pessoal com o serviço, no respeito pelos valores e princípios éticos do serviço público com que desempenhou as suas funções, na sua longa carreira de 43 anos ao serviço da Administração Pública, com especialização na área docente da engenharia mecânica e na área de informática, onde desempenhou funções de chefia e de elevada complexidade, designadamente:
+Considerando ter cessado funções no Instituto da Mobilidade e dos Transportes, I. P., por aposentação em 1 de maio de 2025, o Conselho Diretivo do IMT, I. P., em reunião de 9 de julho de 2025, deliberou expressar público louvor ao técnico superior, [nome], pela dedicação e compromisso pessoal com o serviço, no respeito pelos valores e princípios éticos do serviço público com que desempenhou as suas funções, na sua longa carreira de 43 anos ao serviço da Administração Pública, com especialização na área docente da engenharia mecânica e na área de informática, onde desempenhou funções de chefia e de elevada complexidade, designadamente:
 
 Avaliação de candidaturas aos Programas PROSIG/PROGIP;
 

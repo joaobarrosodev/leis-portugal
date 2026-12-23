@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2529379:por
 title: Portaria n.º 622/2013
 short_title: null
-summary: Classifica como monumento de interesse público o Palacete de António José Gomes, incluindo o jardim, instalações
-  para animais, cocheira e garagem, no Largo 5 de Outubro, 34 a 38, Cova da Piedade, freguesia de Cova da Piedade, concelho
-  de Almada, distrito de Setúbal, e fixa a zona especial de proteção do mesmo monumento
+summary: Classifica como monumento de interesse público o Palacete de [nome], incluindo o jardim, instalações para animais,
+  cocheira e garagem, no Largo 5 de Outubro, 34 a 38, Cova da Piedade, freguesia de Cova da Piedade, concelho de Almada, distrito
+  de Setúbal, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 # Portaria n.º 622/2013
 
-A memória de António José Gomes, esclarecido industrial moageiro que muito contribuiu para o desenvolvimento e modernização da Cova da Piedade, é ainda hoje uma referência para a freguesia, aqui celebrada através da conservação da sua casa de habitação. O palacete, possivelmente erguido entre finais do século XIX e inícios do século XX, em terrenos da antiga Quinta da Piedade, uma das famosas "sete quintas" do Alfeite, abrindo a sua fachada para o largo principal da vila e para a sua igreja matriz, marca com a sua linguagem eclética, própria da burguesia em ascensão, a urbanidade contemporânea.
+A memória de [nome], esclarecido industrial moageiro que muito contribuiu para o desenvolvimento e modernização da Cova da Piedade, é ainda hoje uma referência para a freguesia, aqui celebrada através da conservação da sua casa de habitação. O palacete, possivelmente erguido entre finais do século XIX e inícios do século XX, em terrenos da antiga Quinta da Piedade, uma das famosas "sete quintas" do Alfeite, abrindo a sua fachada para o largo principal da vila e para a sua igreja matriz, marca com a sua linguagem eclética, própria da burguesia em ascensão, a urbanidade contemporânea.
 
 O estilo eclético e erudito do projeto, de influência francesa (Beaux-Arts), está bem patente na linguagem neoclássica dos elementos decorativos do exterior, com frontaria ritmada por pilastras e silhares rusticados ao nível do piso térreo conjugando-se com estruturas em vidro e ferro de feição Arte Nova, estas funcionando já como sinal de modernidade e do espírito progressista burguês, celebrado igualmente nas alegorias do Comércio e da Indústria que rematam o edifício. No interior, cuja decoração "excessiva" contrasta com a relativa sobriedade dos exteriores, destacam-se sobretudo as marcenarias, os estuques, as pinturas românticas e os vitrais revivalistas.
 
-À esquerda da fachada principal ergue-se o volume da cocheira, também aberto para o jardim contíguo à fachada posterior, cercado por muro e gradeamento em ferro forjado e aberto por portão de cantaria rusticada, que delimita ainda um pavilhão para criação de animais e uma garagem. Pertencia à propriedade uma nora de ferro de desenho requintado, hoje situada em terrenos da Escola Preparatória da Cova da Piedade e classificada como de interesse municipal, que abastecia de água a quinta de António José Gomes.
+À esquerda da fachada principal ergue-se o volume da cocheira, também aberto para o jardim contíguo à fachada posterior, cercado por muro e gradeamento em ferro forjado e aberto por portão de cantaria rusticada, que delimita ainda um pavilhão para criação de animais e uma garagem. Pertencia à propriedade uma nora de ferro de desenho requintado, hoje situada em terrenos da Escola Preparatória da Cova da Piedade e classificada como de interesse municipal, que abastecia de água a quinta de [nome].
 
-A classificação do Palacete de António José Gomes, incluindo o jardim, instalações para animais, cocheira e garagem, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A classificação do Palacete de [nome], incluindo o jardim, instalações para animais, cocheira e garagem, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção (ZEP) tem em consideração a envolvente urbana do imóvel, particularmente os espaços públicos e o edificado mais antigo, bem como a totalidade dos quarteirões que integram a área original da propriedade e a nora de ferro que lhe pertencia, e que constitui elemento evocador do passado rural deste território, e a sua fixação visa assegurar a integridade e as características fundamentais do seu enquadramento, as perspetivas de contemplação e os pontos de vista.
 
@@ -124,7 +126,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Palacete de António José Gomes, incluindo o jardim, instalações para animais, cocheira e garagem, no Largo 5 de Outubro, 34 a 38, Cova da Piedade, freguesia de Cova da Piedade, concelho de Almada, distrito de Setúbal, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificado como monumento de interesse público o Palacete de [nome], incluindo o jardim, instalações para animais, cocheira e garagem, no Largo 5 de Outubro, 34 a 38, Cova da Piedade, freguesia de Cova da Piedade, concelho de Almada, distrito de Setúbal, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

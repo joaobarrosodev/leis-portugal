@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -413,7 +415,7 @@ ANEXOS I
 
 Horários de Funcionamento, Atendimento e Tipo de Horários por Serviços
 
-1 - Serviços Instalados nos Diferentes Edifícios Municipais (Edifício Sede, Conde Ferreira)
+1 - Serviços Instalados nos Diferentes Edifícios Municipais (Edifício Sede, [nome])
 
 1.1 - Pessoal da Carreira Técnico Superior, Assistente Técnico, Informática, Fiscalização e Assistentes Operacionais afectos à actividade técnico-administrativo (DAFSC, DSU e DOM):
 
@@ -517,7 +519,7 @@ Sábado, Domingo e Feriados - 14H00 às 19H00
 
 6 - Horário de atendimento ao público:
 
-Edifício Sede, Conde Ferreira - Segunda a sexta - 09H00 às 12H30 e das 14H00 às 16H00.
+Edifício Sede, [nome] - Segunda a sexta - 09H00 às 12H30 e das 14H00 às 16H00.
 
 Nos restantes serviços o horário de atendimento coincide com o horário de funcionamento.
 

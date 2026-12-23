@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Portaria n.º 864/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do n.º 1 do artigo 393.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, promover ao posto de subtenente os seguintes cadetes da classe de técnicos superiores navais em regime de contrato:
 
-9101403, CAD TSN RC José Dinis Silvestre.
+[número], CAD TSN RC [nome].
 
-9101203, CAD TSN RC Cidália Cristina Pestana Bandarra.
+[número], CAD TSN RC [nome].
 
-9101103, CAD TSN RC Ana Mafalda Pereira Bastião.
+[número], CAD TSN RC [nome].
 
 Concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 25 de Julho de 2003, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9100603, subtenente da classe de técnicos superiores navais em regime de contrato António José Lúzio dos Santos.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de técnicos superiores navais em regime de contrato [nome].
 
 Esta portaria anula e substitui as portarias n.os 1136/2003, Diário da República, 2.ª série, n.º 199, de 29 de Agosto de 2003, publicada na OA1 036/03SET2003, e 1236/2004, Diário da República, 2.ª série, n.º 276, de 24 de Novembro de 2004, publicada na OA1 051/30NOV2004.
 

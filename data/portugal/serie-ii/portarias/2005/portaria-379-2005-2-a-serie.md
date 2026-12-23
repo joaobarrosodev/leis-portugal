@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 379/2005 (2.ª série)
 
-Portaria n.º 379/2005 (2.ª série). - O tenente-coronel INF NIM 01268983, Jorge Ferreira de Brito, vem desempenhando, nestes últimos três anos, de forma extraordinariamente competente e dedicada, todas as funções que lhe têm sido cometidas no Departamento de Cooperação Técnico-Militar da Direcção-Geral de Política de Defesa Nacional.
+Portaria n.º 379/2005 (2.ª série). - O tenente-coronel INF NIM [número], [nome], vem desempenhando, nestes últimos três anos, de forma extraordinariamente competente e dedicada, todas as funções que lhe têm sido cometidas no Departamento de Cooperação Técnico-Militar da Direcção-Geral de Política de Defesa Nacional.
 
 As suas excepcionais aptidões na área da concepção, planeamento e coordenação da execução da política de cooperação técnico-militar, aliadas ao profundo conhecimento e percepção objectiva das realidades dos PALOP, e um esclarecido sentido de missão na defesa dos interesses nacionais, foram, recentemente, reconhecidas através de público louvor do director-geral de Política de Defesa Nacional.
 
-É, pois, muito grato ao Ministro da Defesa Nacional dar público louvor dos serviços prestados à defesa nacional e à cooperação técnico-militar pelo tenente-coronel Jorge Ferreira de Brito, dos quais resultou prestígio e lustre para o Exército, para as Forças Armadas e para Portugal, devendo tais serviços ser considerados extraordinários, relevantes e distintos.
+É, pois, muito grato ao Ministro da Defesa Nacional dar público louvor dos serviços prestados à defesa nacional e à cooperação técnico-militar pelo tenente-coronel [nome], dos quais resultou prestígio e lustre para o Exército, para as Forças Armadas e para Portugal, devendo tais serviços ser considerados extraordinários, relevantes e distintos.
 
 Assim:
 
-Manda o Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos da alínea a) do n.º 1 do artigo 16.º, do n.º 1 do artigo 34.º e do n.º 2 do artigo 38.º do Regulamento da Medalha Militar, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel de infantaria NIM 01268983, Jorge Ferreira de Brito.
+Manda o Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos da alínea a) do n.º 1 do artigo 16.º, do n.º 1 do artigo 34.º e do n.º 2 do artigo 38.º do Regulamento da Medalha Militar, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel de infantaria NIM [número], [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

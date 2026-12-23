@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1996/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 18 de Outubro de 2000:
 
-Paula Maria Duarte Pinheiro, enfermeira graduada do quadro do Hospital de Júlio de Matos - promovida a enfermeira especialista em enfermagem de saúde do idoso e geriátrica do quadro do Hospital de Santa Marta, com efeitos a partir de 1 de Novembro de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir da mesma data.
+[nome], enfermeira graduada do quadro do Hospital de Júlio de Matos - promovida a enfermeira especialista em enfermagem de saúde do idoso e geriátrica do quadro do Hospital de Santa Marta, com efeitos a partir de 1 de Novembro de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada do anterior lugar a partir da mesma data.
 
-Dina Maria Ferreira da Silva, enfermeira graduada do quadro do Hospital de Santa Marta - promovida a enfermeira especialista à pessoa adulta e idoso em situação de doença crónica, do quadro do mesmo Hospital, considerando-se exonerada do anterior lugar, a partir da data de aceitação da nomeação.
+[nome], enfermeira graduada do quadro do Hospital de Santa Marta - promovida a enfermeira especialista à pessoa adulta e idoso em situação de doença crónica, do quadro do mesmo Hospital, considerando-se exonerada do anterior lugar, a partir da data de aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

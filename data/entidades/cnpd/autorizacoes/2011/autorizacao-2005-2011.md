@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:28768
 title: Autorização da CNPD n.º 2005/2011
 short_title: null
-summary: JOSÉ MANUEL RODRIGUES PEREIRA — EVOLUTE
+summary: '[nome] — EVOLUTE'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL RODRIGUES PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 1030/2011
 AUTORIZAÇÃO N° 2005/ 2011
 I. Pedido de autorização
-José Manuel Rodrigues Pereira notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação
 EVO-Saúde, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se
 Incluem:
 a) Registo clínico;
@@ -155,7 +155,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSAO NACIONAL
-DE PROTECÇAO DE DADOS 1. Responsável: José Manuel Rodrigues Pereira 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.° de
+DE PROTECÇAO DE DADOS 1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.° de
 BI/Passaporte/Carta de Condução, NIF, n.° de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clinicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita -renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas.
 3. Finalidade: Gestão do processo clínico e prescrição medicamentosa electrónica.
 4. Entidades a quem podem ser transmitidos: ACSS, no âmbito do Sistema de Conferência de Facturas de Medicamentos, sem transmissão de dados pessoais dos utentes;

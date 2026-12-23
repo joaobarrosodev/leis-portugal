@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -450,19 +452,19 @@ Horas estimadas com base nas tarefas prevista:
 
 Horas Anuais: 150 utilizações
 
-Maria Manuela S. Magalhães - 299,2 horas/cada
+[nome] - 299,2 horas/cada
 
-Maria Isabel F. Silva - 299,2 horas/cada
+[nome] - 299,2 horas/cada
 
-Maria Manuela Salvador Rosa - 89,76 horas
+[nome] - 89,76 horas
 
 Resumo - Custo Total de mão de obra
 
 | Funcionário | Horas | Custo/hora | Custo |
 | --- | --- | --- | --- |
-| Maria Manuela S. Magalhães | 299,2 | 10,30 € | 3 080,86 € |
-| Maria Isabel F. Silva | 299,2 | 13,61 € | 4 070,98 € |
-| Maria Manuela Salvador Rosa | 89,76 | 11,81 € | 1 060,24 € |
+| [nome] | 299,2 | 10,30 € | 3 080,86 € |
+| [nome] | 299,2 | 13,61 € | 4 070,98 € |
+| [nome] | 89,76 | 11,81 € | 1 060,24 € |
 | Total | 688,16 | 35,72 € | 8 212,07 € |
 
 Os encargos com eletricidade foram apurados com base nos custos anuais de consumo do edifício onde se encontra instalado o Centro Ecuménico.

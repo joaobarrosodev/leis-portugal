@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:862409984:por
 title: Deliberação n.º 512/2024
 short_title: null
-summary: Nomeação da licenciada Lina Maria Silva Canha, em regime de substituição, como coordenadora da Unidade de Instrução
-  de Pedido de Proteção Internacional.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Instrução de Pedido de
+  Proteção Internacional.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, I. P. (AIMA, I. P.), na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da Licenciada Lina Maria Silva Canha, em regime de substituição, como Coordenadora da Unidade de Instrução de Pedido de Proteção Internacional (UIPPI), na dependência hierárquica do Centro Nacional para o Asilo e Refugiados AIMA.
+1 - Proceder à nomeação da Licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Instrução de Pedido de Proteção Internacional (UIPPI), na dependência hierárquica do Centro Nacional para o Asilo e Refugiados AIMA.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Unidade de Instrução dos Processos de Proteção Internacional (UIPPI), o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,36 +113,6 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 Nota curricular
 
-Lina Maria Silva Canha
-
-Natural do Funchal/Região Autónoma da Madeira
-
-Licenciada em Ciências Sociais e Frequência da Licenciatura em Informática de Gestão (3 anos dos 4 Pré-Bolonha).
-
-Foi responsável pelo Centro Nacional para o Asilo e Refugiados (CNAR)/Agência para a Integração, Migração e Asilo, I. P., em exercício - onde coadjuvou na coordenação do CNAR;
-
-Foi Chefe do Núcleo de Instrução dos pedidos de Proteção Internacional.
-
-Foi o NCPA Portugal - Gabinete de Asilo e Refugiados - Serviço Estrangeiros e Fronteiras/European Union Agency for Asylum (EUAA) nas seguintes matérias:
-
-Country of Origin Information (COI);
-
-Information and Documentation System (IDS) Portugal: Information & Analysis Sector (IAS);
-
-Training.
-
-Member to the Country Guidance Network.
-
-Participou em diversas reuniões/eventos e algumas formações, com realce para as seguintes:
-
-Conference on Political Opinion in the context of international protection’ on 31st of May and 1st of June 2022;
-
-Country of Origin Information (COI) - ‘Venezuela Country Focus’, Current situation in Venezuela from a socio-economic perspective, including human rights and protection - European Asylum Support Office (EASO);
-
-Online thematic meeting of the EASO Asylum Processes Network on ‘Religious persecution’;
-
-EASO Train-the-Trainers’ session on Country of Origin Information. online 06.05.2019, Face to Face, 18-21.06.2019, Malta;
-
-Thematic meeting of the Asylum Processes Network: Withdrawal of international protection with geographical focus, 11-12 April 2019, Malta.
+[…]
 
 317557167

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 740-AQ/2012
 
-A Capela de Nossa Senhora da Vitória foi mandada edificar em 1605 pelo Cónego António de Almeida Abreu no Rossio de Viseu, tendo sido deslocada para a atual localização em 1956.
+A Capela de Nossa Senhora da Vitória foi mandada edificar em 1605 pelo [nome] no Rossio de Viseu, tendo sido deslocada para a atual localização em 1956.
 
 O templo é um exemplar de micro arquitetura maneirista, de linhas sóbrias e planta retangular de nave única. A fachada principal apresenta ao centro um pórtico de gosto serliano encimado por nicho com a imagem da Virgem com o Menino, e ladeado pelas pedras de armas do edificador. A estrutura é rematada por sineira e pináculos. O interior é coberto por teto de madeira, possuindo apenas o altar-mor assente sobre escadaria.
 

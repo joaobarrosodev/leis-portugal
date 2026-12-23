@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,31 +90,31 @@ Para os devidos efeitos, rectifica-se o aviso n.º 17112/2009, publicado no Diá
 
 Assim, onde se lê:
 
-«Presidente: Dr.ª Paula Cristina da Silva Silvestre, chefe da Divisão Administrativa e Financeira, em regime de substituição.
+«Presidente: Dr.ª [nome], chefe da Divisão Administrativa e Financeira, em regime de substituição.
 
 Vogais efectivos:
 
-Dr.ª Helena Maria Veiga Gonçalves Bigares, chefe da Divisão de Ambiente e Serviços Urbanos e Humberto Manuel Ferreira Teodósio, encarregado operacional.
+Dr.ª [nome], chefe da Divisão de Ambiente e Serviços Urbanos e [nome], encarregado operacional.
 
 Vogais suplentes:
 
-Maria Teresa Ferreira Loio Pires Nujo e Fernanda Maria Ramos Gomes Maduro, coordenadores técnicos.
+[nome], coordenadores técnicos.
 
-O presidente do júri, nas suas faltas e impedimentos, será substituído pelo vogal efectivo Helena Maria Veiga Gonçalves Bigares»
+O presidente do júri, nas suas faltas e impedimentos, será substituído pelo vogal efectivo [nome]»
 
 deve ler-se:
 
-«Presidente: Dr.ª Paula Cristina da Silva Silvestre, chefe da Divisão Administrativa e Financeira, em regime de substituição.
+«Presidente: Dr.ª [nome], chefe da Divisão Administrativa e Financeira, em regime de substituição.
 
 Vogais efectivos:
 
-Dr.ª Helena Maria Veiga Gonçalves Bigares, chefe da Divisão de Ambiente e Serviços Urbanos e Fernanda Maria Ramos Gomes Maduro, coordenadora técnica.
+Dr.ª [nome], chefe da Divisão de Ambiente e Serviços Urbanos e [nome], coordenadora técnica.
 
 Vogais suplentes:
 
-Maria Teresa Ferreira Loio Pires Nujo e Rosa Maria Pereira Martins, coordenadoras técnicas.
+[nome], coordenadoras técnicas.
 
-O presidente do júri, nas suas faltas e impedimentos, será substituído pelo vogal efectivo Helena Maria Veiga Gonçalves Bigares»
+O presidente do júri, nas suas faltas e impedimentos, será substituído pelo vogal efectivo [nome]»
 
 7 de Outubro de 2009. - O Presidente da Câmara, Jorge Manuel Teixeira Bento.
 

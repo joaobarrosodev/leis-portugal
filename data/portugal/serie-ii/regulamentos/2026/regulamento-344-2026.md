@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -298,7 +300,7 @@ c) Tarifa Amarela - aplicável nas zonas de procura moderada em que se verifique
 
 d) Tarifa Laranja - aplicável nas zonas com características especiais cuja utilização se pretende incentivar o estacionamento de longa duração ou a modalidade de “park and ride”, designadamente nas imediações de terminais rodoviários, ferroviários ou de outros meios de transporte coletivo de passageiros e de outros locais específicos, através da aplicação de uma tarifa que permite o estacionamento até dez horas;
 
-e) Bilhete Máximo Diário - é aplicável em áreas onde não existem residências e a procura de estacionamento é limitada, onde será possível estacionar durante todo o dia pagando um valor fixo, definido no Anexo I;
+e) Bilhete [nome] - é aplicável em áreas onde não existem residências e a procura de estacionamento é limitada, onde será possível estacionar durante todo o dia pagando um valor fixo, definido no Anexo I;
 
 f) Compensação por ocupação excecional - referente à ocupação de lugares de estacionamento com objetos ou veículos por motivos distintos da normal ocupação, desde que para tal devidamente autorizados;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais MED:
 
 Major:
 
-CAP MED Q 082149-H, Miguel António Castro Neves Nunes dos Santos - BA4.
+CAP MED Q [número], [nome] - BA4.
 
-CAP MED Q 088239-K, António Lopes Tomé - CMA.
+CAP MED Q [número], [nome] - CMA.
 
-CAP MED Q 096663-A, Paulo José de Figueiredo Pereira das Neves - HFA.
+CAP MED Q [número], [nome] - HFA.
 
-Preenchem as vagas em aberto no respectivo quadro especial pelas promoções ao posto imediato dos MAJ MED 063560-L, Rui Manuel Vieira Gomes Correia, MAJ MED 062289-D, Fernando Carlos Teles de Menezes Galrão, e MAJ MED 070971-K, Henrique José Dores Peyssonneau Nunes, verificadas respectivamente em 1 de Fevereiro de 2000, 8 de Fevereiro de 2000 e 29 de Maio de 2000.
+Preenchem as vagas em aberto no respectivo quadro especial pelas promoções ao posto imediato dos MAJ MED [número], [nome], MAJ MED [número], [nome], e MAJ MED [número], [nome], verificadas respectivamente em 1 de Fevereiro de 2000, 8 de Fevereiro de 2000 e 29 de Maio de 2000.
 
 Contam a antiguidade e os efeitos administrativos respectivamente desde 1 de Fevereiro de 2000, 8 de Fevereiro de 2000 e 29 de Maio de 2000.
 

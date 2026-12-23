@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 625/2022
 
-Por ter sido publicado com inexatidão no [Aviso (extrato) n.º 13446/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/13446-2022-185768517), no Diário da República, 2.ª série, n.º 130, de 7 de julho de 2022, retifica-se o mesmo aviso de abertura respeitante a celebração de contrato de trabalho em funções públicas com o Doutor Rui Godinho Lobo Girão Ribeiro como professor catedrático na Faculdade de Ciências e Tecnologia.
+Por ter sido publicado com inexatidão no [Aviso (extrato) n.º 13446/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/13446-2022-185768517), no Diário da República, 2.ª série, n.º 130, de 7 de julho de 2022, retifica-se o mesmo aviso de abertura respeitante a celebração de contrato de trabalho em funções públicas com o Doutor [nome] como professor catedrático na Faculdade de Ciências e Tecnologia.
 
 Assim, no terceiro parágrafo do referido aviso, onde se lê:
 

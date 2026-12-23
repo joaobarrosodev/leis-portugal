@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Torna-se público que a Assembleia Municipal de Arruda dos Vinhos por deliberaç
 
 | Proprietários | Outros interessados | Descrição predial | Matriz rústica (Arruda dos Vinhos) | Uso de acordo com o PDM | Área a expropriar(m2) |
 | --- | --- | --- | --- | --- | --- |
-| Inês Mocica Brilha; João Rodrigo Mocica Brilha e Nuno Miguel Mocica Brilha | Usufrutuária: Filomena Maria Batista Máximo Brilha | 669 | 26 EE | O prédio insere-se em área agrícola da RAN e área urbanizada | 234,70 m2 |
+| [nome]; [nome] | Usufrutuária: [nome] | 669 | 26 EE | O prédio insere-se em área agrícola da RAN e área urbanizada | 234,70 m2 |
 
 A expropriação destina-se à Construção da Variante à EN 248 - Variante Externa à Vila de Arruda dos Vinhos.
 

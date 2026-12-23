@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12600-1926-161951
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12600-1926-161951
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/24700/17931794.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:00:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1ee4d481ff467802308989cdbbd4cd7862278e352064b36f58744ac613d6ce41
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -96,18 +99,60 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:00:15Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12600
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/24700/17931794.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/24700/17931794.pdf)
+
+Considerando que o decreto n.º 12:203, de 26 de Agosto de 1926, no n.º 2.º da sua base 14.º determina que, em igualdade de condições em relação ao n.º 1.º da mesma base, a adjndicação da construção e exploração do arsenal naval na enseada da Margueira será foita ao concorrente em cuja proposta seja exigido menor prémio por tonelada de construção ;
+
+Considerando que o decreto n.º 7:822, de 22 de Novembro de 1921, com o fim de proteger a marinha mercante nacional, concede no § 1.º do seu artigo 2.º prémios de construção;
+
+Considerando que até a data, ainda não foi regulamentado o valor dos prémios a conceder na parte ordenada pela portaria de 23 de Outubro de 1926, mas sendo urgente agora fazê-lo, porquânto o decreto n.º 12:208 citado tem no n.º 2.º da base 14.º doutrina que para ser tomada em consideração, como é indispensável, precisa que seja feita aquela regulamentação;
+
+Atendendo ao que foi apresentado pela comissão nomeada pela portaria de 23 de Outubro de 1926:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Às sociedades portuguesas de construção naval e às entidades nacionais que exerçam a sua actividade nessa indústria, possuindo estaleiros de construção naval, serão dados pelo Estado, por intermédio do Ministério da Marinha, prémios de construção nas seguintes condições:
+
+a) Por cada tonelada de arqueação bruta nos navios de casco metálico, não providos de meios mecânicos de propulsão, 1850 ouro;
+
+b) Por cada tonelada de arqueação bruta, nos navios a que se refere a alínea anterior, mas quando êles forem dotados de motor auxiliar, 2% ouro;
+
+c) Por cada tonelada de arqueação bruta, nos navios de carga, de casco metálico, de longo curso, dotados de meios mecânicos de propulsão e nos navios de igual construção e propulsão, destinados ao serviço de cabotagem de portos é fluviais, 2850 ouro;
+
+d) Por cada tonelada de arqueação bruta, nos navios de casco metálico, de longo curso, para serviço mixto (carga e passageiros), providos de meios mecânicos de propulsão, 5% ouro;
+
+e) Por cada tonelada de arqueação bruta nos navios de casco metálico, de longo curso, destinados ao transporte de passageiros, providos de meios mecânicos de propulsão, 64 ouro.
+
+Art. 2.º Quando em virtude de obras feitas num navio já construído resulte um aumento justificado para a sua tonelagem de arqueação, a firma construtora nacional que tiver feito a transformação terá direito a receber um prémio de construção proporcional ao valor daquele aumento se a construção do navio fôr nacional ou se a parte de cuja transformação .proveio o aumento o tenha sido.
+
+Art. 3.º Nenhum navio que tenha usufruido prémio de construção poderá ser alienado ou vendido a estrangeiros ou embandeirar diferentemente de português antos que tenham decorrido dois anos depois do dia do seu lançamento ao mar, à não ser que o vendedor indemnize o Estado da importância total do prémio concedido e mais da quantia correspondente ao valor dos juros acumulados desde o dia em que o Estado concedeu o prémio de construção até o da venda do navio, sendo o juro regulado pela taxa de desconto que à data vigorar no Banco de Portugal.
+
+Nestas condições deverá ser antecipadamente pedida autorização ao Govêrno para a venda do navio o feito na Caixa Geral de Depósitos um depósito à ordem do Ministério da Marinha, no valor do prêmio pago pelo Estado, acrescido do juro respectivo e citado.
+
+Art. 4.º Em circunstâncias normais de vida do País poderá ser autorizada a venda a entidades estrangeiras de navios que, tendo recebido prémios de construção, tenham mais de dois anos de duração, contados como no artigo anterior, mas o vendedor indemnizará o Estado de uma importância igual ao valor dado pelo produto do prémio usufruído pelo navio por (1 — 0,11), sendo 2 o número de anos decorridos desde a data do lançamento ao mar até a da venda do navio, contaudo-se por ano inteiro qualgnor tracção não inferior a seis meses.
+
+Art. 5.º Quando o total dos prémios de construção a distribuir fôr superior ao montante das receitas arrecadadas para êste fim, por ofeito da legislação actualmente em vigor (decretos n.º 7:822, de 22 de Novembro de 1921, e 8:383, de 25 de Setembro de 1922), far-se há o rateio pelos construtores.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir publicar e correr. Dado nos Paços do Govêrno da República, em 1 de Novembro de 1926. — António Oscar de Fragoso Carmona — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — Antônio Maria de Bettencourt Rodrigues — Abílio Augusto Valdês de Passos e Sousa—João Belo — Artur Ricardo Jorge— : Felisberto Alves Pedrosa.
+
+A EECDECTICDCK ECN TR ND SE EXALTA PTLD E IS A Cd

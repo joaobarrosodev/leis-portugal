@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos, declara-se que o [Despacho n.º 9496/2023](https://diar
 
 Onde se lê:
 
-«foi nomeada, em comissão de serviço, para o cargo de Chefe da Divisão de Recursos Humanos e Formação da Assembleia da República, a licenciada Laura Teimão Lopes Costa.»
+«foi nomeada, em comissão de serviço, para o cargo de Chefe da Divisão de Recursos Humanos e Formação da Assembleia da República, a licenciada [nome].»
 
 deve ler-se:
 
-«foi nomeada, em comissão de serviço, para o cargo de Chefe da Divisão de Recursos Humanos e Formação da Assembleia da República, a mestre Laura Teimão Lopes Costa.»
+«foi nomeada, em comissão de serviço, para o cargo de Chefe da Divisão de Recursos Humanos e Formação da Assembleia da República, a mestre [nome].»
 
 15 de setembro de 2023. - O Secretário-Geral, Albino de Azevedo Soares.
 

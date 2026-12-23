@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 329/2005 - AP. - Por deliberação de 10 de Dezembro de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Nicoleta Raquel Ferreira Martins - autorizada e ratificada a celebração do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, pelo período de três meses, a partir de 3 de Janeiro de 2005, para exercer funções inerentes à categoria de enfermeiro do nível 1 no Centro de Saúde de Santa Clara. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada e ratificada a celebração do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, pelo período de três meses, a partir de 3 de Janeiro de 2005, para exercer funções inerentes à categoria de enfermeiro do nível 1 no Centro de Saúde de Santa Clara. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Janeiro de 2005. - O Coordenador, Luiz Miguel Santiago.

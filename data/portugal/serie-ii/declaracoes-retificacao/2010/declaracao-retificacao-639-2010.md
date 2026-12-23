@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 5 - As alegações devem ser enviadas por correio registado com aviso de recepção para as instalações da Autoridade para as Condições do Trabalho, sitas na Praça de Alvalade, 1, 1749-073 Lisboa, até ao termo do prazo indicado, findo o qual não serão as mesmas consideradas.
 
-6 - Os processos de candidatura encontram-se disponíveis para consulta, na Avenida Casal Ribeiro, 18-A, em Lisboa, de segunda-feira a sexta-feira, das 10 horas 30 minutos às 12 horas e das 15 às 17 horas.
+6 - Os processos de candidatura encontram-se disponíveis para consulta, na Avenida [morada], em Lisboa, de segunda-feira a sexta-feira, das 10 horas 30 minutos às 12 horas e das 15 às 17 horas.
 
 7 - Mais se informa que as alegações remetidas pelos candidatos na sequência da lista de excluídos, afixada e publicitada na sequência do aviso n.º 3827/2010, publicado no Diário da República, 2.ª série, n.º 37, de 23 de Fevereiro de 2010, consideram-se válidas.
 

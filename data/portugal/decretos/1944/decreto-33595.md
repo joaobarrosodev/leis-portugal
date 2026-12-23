@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33595-1944-273454
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33595-1944-273454
+  content_url: https://files.diariodarepublica.pt/1s/1944/03/06700/03480348.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:37:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d0a0dfba82426405dcc1993f0a1e2ae81795f9c067918f194f8b5829758f96c2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:37:58Z'
+  checked_at: '2026-12-23T14:48:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33595
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/03/06700/03480348.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/03/06700/03480348.pdf)
+
+Considerando que a metrópole constitue o principal mercado consumidor do milho de produção angolana, que é, por sua vez, um dos produtos de maior volame na exportação da colónia;
+
+Considerando que as finanças da colónia de Angola apresentam nesta ocasião uma. situação de relativa prosperidade, tornando possível dispensar a arrecadação de parte das taxas fiscais que incidem sôbre a exportação do milho, o que virá contribuir para melhorar as condições do abastecimento dêste género à metrópole ;
+
+Atendendo a que é justo e necessário pagar ao produtor, que é na sua enorme maioria o indígena, preço mais compensador, sem contudo agravar muito o preço por.que o consumidor metropolitano paga o cereal;
+
+" Atendendo à política tradicional portuguesa de protec-ção ao indígena;
+
+- Atendendo a que o preço dos produtos de importação tem subido considerâvelmento e que portanto é neces-. sário habilitar o indígena com a possibilidade de os adquirir, o que só se consegue pagando também mais caro os géneros que produz e aumentando o volume da sua produção;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e nos termos do artigo 171.º da Carta Orgãnica do Império Colonial Português;
+
+Usando da faculdade conferida pelo n.º 4.º do § 1.º do artigo 10.º da referida Carta Orgânica e por motivo de urgência, nos termos do § 2.º do mesmo artigo, 0 Ministro das Colônias decreta e eu promulgo o seguinte:
+
+Artigo 1.º É isento de direitos de exportação durante o ano de 1944 o milho saído da colónia de Angola com qualquer destino.
+
+Art. 2.º Fica o Ministro das Colónias autorizado a, mediante portaria, prorrogar o prazo indicado no artigo anterior.
+
+Publique-se é cumpra-se como nêle se contém.
+
+Para ser publicado nv «Boletim Oficial» da colómia de Angola.
+
+Paços do Govêrno da República, 81 de Março de 1944. — AxróxiIO Óscar DE FRAGosO CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado. ,
+
+ImpRENSA NAGIONAL DE LisBOA

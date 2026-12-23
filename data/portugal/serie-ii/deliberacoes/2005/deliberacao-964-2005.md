@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Deliberação n.º 964/2005
 
-Deliberação n.º 964/2005. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED), no exercício da sua actividade de avaliação de produtos cosméticos e de higiene corporal, verificou que os produtos Eye Cream e Essential Mask (+essential oils), ambos da marca Karin Herzog, cujo responsável pela colocação no mercado nacional é a firma ALQUIFARMA, Lda., contêm colecalciferol;
+Deliberação n.º 964/2005. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED), no exercício da sua actividade de avaliação de produtos cosméticos e de higiene corporal, verificou que os produtos [nome] (+essential oils), ambos da marca [nome], cujo responsável pela colocação no mercado nacional é a firma ALQUIFARMA, Lda., contêm colecalciferol;
 
 Considerando que o ergocalciferol e o colecalciferol (vitaminas D2 e D3) constam do anexo II ao [Decreto-Lei n.º 100/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2001-344964), de 28 de Março, com a referência n.º 335, não podem estas substâncias ser incluídas na composição dos produtos cosméticos e de higiene corporal:
 
-Considerando que, face ao exposto, se verifica o incumprimento do artigo 4.º do [Decreto-Lei n.º 100/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2001-344964), de 28 de Março (artigo 4.º da Directiva n.º 76/768/CEE, de 27 de Julho), o conselho de administração do INFARMED delibera ordenar a retirada do mercado dos produtos Eye Cream e Essential Mask (+essential oils), da marca Karin Herzog. A presente deliberação deve ser notificada à firma responsável pela introdução do produto no mercado nacional.
+Considerando que, face ao exposto, se verifica o incumprimento do artigo 4.º do [Decreto-Lei n.º 100/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2001-344964), de 28 de Março (artigo 4.º da Directiva n.º 76/768/CEE, de 27 de Julho), o conselho de administração do INFARMED delibera ordenar a retirada do mercado dos produtos [nome] (+essential oils), da marca [nome]. A presente deliberação deve ser notificada à firma responsável pela introdução do produto no mercado nacional.
 
 24 de Junho de 2005. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - Alexandra Bordalo, vogal.

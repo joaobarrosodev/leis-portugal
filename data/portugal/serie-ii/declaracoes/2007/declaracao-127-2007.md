@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1183089:por
 title: Declaração n.º 127/2007
 short_title: null
-summary: Considera nulo e sem qualquer efeito o contrato de Cláudio Humberto Caldas da Silva
+summary: Considera nulo e sem qualquer efeito o contrato de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 127/2007
 
-Deve ser considerado nulo e sem qualquer efeito o despacho (extracto) n.º 7809/2007, publicado no Diário da República, 2.ª série, n.º 82, de 27 de Abril de 2007, a p. 11 061, relativo ao licenciado Cláudio Humberto Caldas da Silva em virtude de já ter sido publicado em data anterior.
+Deve ser considerado nulo e sem qualquer efeito o despacho (extracto) n.º 7809/2007, publicado no Diário da República, 2.ª série, n.º 82, de 27 de Abril de 2007, a p. [número], relativo ao licenciado [nome] em virtude de já ter sido publicado em data anterior.
 
 30 de Abril de 2007. - O Reitor, José Carlos Diogo Marques dos Santos.

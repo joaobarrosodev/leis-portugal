@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1663/2006
 
-Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 1 de Junho de 2006 e do subdirector-geral dos Edifícios e Monumentos Nacionais de 20 de Junho de 2006, foi transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Elsa Maria Pinto Lôpo, assistente administrativa principal do quadro de pessoal da Direcção Regional dos Edifícios e Monumentos do Norte, produzindo efeitos a 1 de Dezembro de 2006, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 1 de Junho de 2006 e do subdirector-geral dos Edifícios e Monumentos Nacionais de 20 de Junho de 2006, foi transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., [nome], assistente administrativa principal do quadro de pessoal da Direcção Regional dos Edifícios e Monumentos do Norte, produzindo efeitos a 1 de Dezembro de 2006, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Novembro de 2006. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

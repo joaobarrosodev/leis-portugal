@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22949
 title: Autorização da CNPD n.º 1732/2010
 short_title: null
-summary: MANUEL FRANCISCO FELGUEIRAS PINTO — Medicina preventiva diagnóstico médico gestão de serviços de saúde
+summary: '[nome] — Medicina preventiva diagnóstico médico gestão de serviços de saúde'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL FRANCISCO FELGUEIRAS PINTO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc 2142/10
 AUTORIZAÇÃO N.º 734/2010
-Manuel Francisco Felgueiras Pinto, médico otorrinolaringologista, com endereço na Urbanização Sudoeste Lote 5 Sector 12, 3800-540 Cacia, veio notificar o tratamento relativo à gestão de processo clínico de utentes do seu consultório, organizado segundo duas vertentes distintas: recolha de dados identificativos do utente facultados voluntariamente pelo próprio para efeitos de registo de contacto; e recolha e tratamento de dados clínicos do Utente.
+[nome], médico otorrinolaringologista, com endereço [morada] o tratamento relativo à gestão de processo clínico de utentes do seu consultório, organizado segundo duas vertentes distintas: recolha de dados identificativos do utente facultados voluntariamente pelo próprio para efeitos de registo de contacto; e recolha e tratamento de dados clínicos do Utente.
 1. Os dados contidos em cada registo são dados de identificação, dados de contacto e dados clínicos, referentes ao histórico da saúde.
 2. De acordo com a informação constante do quadro 11 afigura-se que foram adoptadas cautelas em matéria de medidas de segurança. Os dados de saúde deverão estar separados logicamente dos dados de identificação, nos termos do artigo 15°, n° 3, da Lei n° 67/98.
 3. Os titulares dos dados dão o seu consentimento informado, em campo próprio do formulário de recolha de dados, nos termos do artigo 7.°, n.º 2, da
@@ -90,7 +90,7 @@ Em face do exposto, autoriza-se o tratamento de dados por parte do
 Requerente (cf. artigo 27.° e 28.° da Lei 67/98) consignando-se, nos termos do artigo 30.°, o seguinte:
 
 COMISSÃO NACIONAL
-DE PROTECÇÃO DE DADOS 1. Responsável: Manuel Francisco Felgueiras Pinto 2. Categorias de dados pessoais tratados: identificação do doente, dados clínicos.
+DE PROTECÇÃO DE DADOS 1. Responsável: [nome] 2. Categorias de dados pessoais tratados: identificação do doente, dados clínicos.
 3. Finalidade: gestão de processo de utentes do consultório clínico.
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação verbal ou escrita do utente junto do responsável.
 6. Eventuais interconexões : Não há.

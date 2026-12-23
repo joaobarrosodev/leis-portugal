@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,4 +130,4 @@ As operações a que se refere o artigo anterior apenas podem ser realizadas se 
 
 O presente regulamento entra em vigor na data da sua publicação.
 
-11 de Abril de 2001. - Pelo Conselho Directivo: Fernando Teixeira dos Santos (presidente) - Luís Lopes Laranjo (vice-presidente).
+11 de Abril de 2001. - Pelo Conselho Directivo: [nome] (presidente) - [nome] (vice-presidente).

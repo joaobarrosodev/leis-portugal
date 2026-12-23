@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2737-1916-257789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2737-1916-257789
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/22500/10061006.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4af127bc6e6629d194e4aa6b8ec655544b5cf8192940fd2aaff20cdcfaac76d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:51Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2737
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10061006.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10061006.pdf)
+
+Tendo em atenção o que representou 0 governador da colónia de Cabo Verde sôbre a conveniência de suprimir o cargo de delegado marítimo na Praia e de substituir os patrões-mores nas Ilhas da Boavista e Brava, alêm doutras pequenas modificações no pessoal e vencimentos da Capitania dos Portos de S. Vicente;
+
+Considerando que o patrão-mor na Ilha de S, Tiago, primeiro sargento de manobra, supre sem prejuízo do serviço o delegado marítimo, atento o diminuto movimento do pôrto;
+
+Considerando que a Escola de Pilotagem que funciona na delegação marítima da Praia se devo considerar inútil devido à diminutíssima frequência que tem, visto que em seto anos apenas dois alunos foram aprovados no 2.º ano do curso;
+
+Considerando tambêm que so justifica plonamente a substituição dos patrões-mores da Boavista e Brava, que presentemente são primeiros sargentos de manobra, por marítimos com o curso de pilotos, que os há na colónia em condições do hem servir os referidos cargos;
+
+-* Consideratido, ainda, que o cargo de escrivão da capitania dos portos é desempenhado por um empregado civil e não por oficial inferior da armada e que é justo estabelecer-lhe ium vencimento de categoria, porquanto está percebendo apenas o vencimento de exercicio fixado para o caso do vargo ser exercido por oficial inferior;
+
+Considerando por último que só existem treze remadores para o serviço do Porto Grande de S. Vicente, alem do primeiro patrão e quatro remadores para o serviço do Pôrto da Praia, e que se tornam necessários dois remadores para o escaler da patronia-mor da Ilha Brava;
+
+Ouvido o Conselho de Ministros e usando da faculdade concedida ao Govôrno pelo artigo 87.º da Constituição Política da República Portuguesa :
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Axtigo 1.º É extinta a delegação marítima da Ilha de S. Tiago é consequentemente a escola elementar de navegação, passando os serviços daquela a ficar a cargo da patronia-mor.
+
+t. 2.º É -suprimido o eargo de delegado mazítimo na Praia, a que se refero o regulamento para o serviço marítimo na província de Cabo Verde, aprovado por decreto de 24 de Novembro de 1904.
+
+Art. 3.º São substituídos por maritimos da classe civil os patrões-mores da armada nas ilhas da Boa Vista e Brava, percebendo cada um dêles os vencimentos anuais de 1445 de categoria o 483 de exercício.
+
+Art. 4,º São fixados em 6004 anuais os vencimentos do escrivão da capitania dos portos de 8. Vicente, sendo 2408 de categoria e 360) de exercício.
+
+Art. 3.º Fica reduzido a 13 o número de remadores para o serviço do Pórto Grande de 8. Vicente, incluindo O serviço sanitário, vencendo cada um de salário 1443 anuais, é é fixado em 2 o número de remadores para o serviço da patronia-mor da Ilha Brava, vencendo cada um de salário 725 anuais.
+
+, Art. 6.º Fica rovogada toda u legislação om contrário.
+
+O Ministro das Colónias assim o tenha entendido o faça executar. Paços do Governo da República, 7 de Novembro de 1916. — BernarpiNo MAcHADO — António José de Almeida. to meça

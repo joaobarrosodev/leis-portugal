@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e no n.º 2 do despacho n.º 18 681/2007, do Secretário de Estado da Justiça, publicado no Diário da República, 2.ª série, n.º 160, de 21 de Agosto de 2007, o conselho directivo deste Instituto delibera delegar e subdelegar as seguintes competências:
 
-A) No respectivo presidente, Dr. Mário Francisco Valente Baltazar Valente:
+A) No respectivo presidente, Dr. [nome]:
 
 1 - Da gestão orçamental e autorização de despesas:
 
@@ -132,7 +134,7 @@ A) No respectivo presidente, Dr. Mário Francisco Valente Baltazar Valente:
 
 2.12 - Conceder o estatuto de trabalhador-estudante;
 
-B) Nos respectivos vogais, engenheiro Hugo Miguel Hilário da Rocha e Taxa e Dr. Rui Fernando Nunes Simões:
+B) Nos respectivos vogais, engenheiro [nome]. [nome]:
 
 1 - Da gestão orçamental e autorização de despesas:
 
@@ -176,4 +178,4 @@ B) Nos respectivos vogais, engenheiro Hugo Miguel Hilário da Rocha e Taxa e Dr.
 
 Pela presente deliberação ratificam-se todos os actos praticados pelos membros do conselho directivo, no âmbito das competências ora delegadas, desde 1 de Maio de 2007.
 
-3 de Setembro de 2007. - O Conselho Directivo: Mário Valente - Hugo Taxa - Rui Simões.
+3 de Setembro de 2007. - O Conselho Directivo: [nome] - [nome] - [nome].

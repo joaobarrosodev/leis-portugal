@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,9 +164,9 @@ g) Prevalência dos princípios constantes do presente regulamento, garantindo-s
 
 1 - A avaliação do desempenho dos docentes obedece ao estipulado no presente regulamento e em regulamento específico de avaliação do desempenho dos docentes de cada Escola, adiante designado por Regulamento de Avaliação do Desempenho dos Docentes da Escola (RADE).
 
-2 - Os RADE são aprovados pelos Presidentes das respetivas Escolas, ouvidos o Conselho Científico ou o Conselho Técnico-Científico e os docentes do Conselho Pedagógico.
+2 - [nome] são aprovados pelos Presidentes das respetivas Escolas, ouvidos o Conselho Científico ou o Conselho Técnico-Científico e os docentes do Conselho Pedagógico.
 
-3 - Os RADE são objeto de homologação pelo Reitor, a fim de, designadamente, aferir da sua conformidade com o presente regulamento.
+3 - [nome] são objeto de homologação pelo Reitor, a fim de, designadamente, aferir da sua conformidade com o presente regulamento.
 
 ###### Artigo 4.º — Periodicidade
 

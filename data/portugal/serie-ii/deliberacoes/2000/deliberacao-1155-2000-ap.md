@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1155/2000 - AP. - Por deliberação do conselho de administração de 25 de Maio de 2000:
 
-Angelino Fernandes, chefe de serviço de oftalmologia, com o regime de trabalho de tempo completo - autorizado a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Junho de 2000.
+[nome], chefe de serviço de oftalmologia, com o regime de trabalho de tempo completo - autorizado a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Junho de 2000.
 
 19 de Junho de 2000. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

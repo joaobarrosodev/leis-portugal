@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12760-1949-384195
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12760-1949-384195
+  content_url: https://files.diariodarepublica.pt/1s/1949/03/05200/01630163.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:52:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0768562923d2e033a74ef15f547d4575c3b7bc7e69ea3ea80b793b426f5e5a3b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:52:41Z'
+  checked_at: '2026-12-23T14:49:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12760
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/03/05200/01630163.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/03/05200/01630163.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 2.º do Decreto n.º 37:050, de 8 de Setembro de 1948, que sejam emitidos e postos em circulação na colónia de Moçambique selos de franquia postal, com as dimensões de 27 >< 35 milímetros, das taxas, desenhos, cores e nas quantidades seguintes :
+
+Praia da Polana:
+
+500:000 da taxa de 1575 — azul-aço.
+
+Lourenço Marques (vista parcial):
+
+500:000 da taxa de 2850 — azul-vega.
+
+Praia da Polana:
+
+500:000 da taxa de 38 — verde-escuro.
+
+Lourenço Marques (vista parcial):
+
+500:000 da taxa de 1054 — laca-sépia.
+
+Rio Malema :
+
+200:000 da taxa de 155 — castanho-acaju.
+
+Rio Malema:
+
+500:000 da taxa de 205 — laranja-persa.
+
+Para ser publicada no «Boletim Oficialo da colónia de Moçambique.
+
+Ministéric das Colónias, 15 de Março de 1949. — O Ministro das Colónias, Teófilo Duarte.
+
+Junta das Missões Geográficas e de Investigações

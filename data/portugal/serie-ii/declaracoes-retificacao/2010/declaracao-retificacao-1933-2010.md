@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 1933/2010
 
 Por ter sido publicado com inexactidão, rectifica-se o aviso n.º 15969/2010, inserto no Diário da República, 2.ª série, n.º 154, de 10 de Agosto de 2010. Assim, de harmonia com o meu despacho referência RH.D.19/2010, de 2 de Agosto, na alínea d) do n.º 16 do referido aviso, onde se lê:
 
-«2.º Vogal - Dr. Victor Manuel dos Santos Correia (técnico superior);
+«2.º Vogal - Dr. [nome] (técnico superior);
 
-Vogais suplentes - Dra. Eunice Alexandra Freitas dos Reis Baltazar (técnico superior) e»
+Vogais suplentes - Dra. [nome] (técnico superior) e»
 
 deve ler-se:
 
-«2.º vogal - Dr.ª Eunice Alexandra Freitas dos Reis Baltazar (técnica superior);
+«2.º vogal - Dr.ª [nome] (técnica superior);
 
-Vogais suplentes - Dr. Victor Manuel dos Santos Correia (técnico superior) e».
+Vogais suplentes - Dr. [nome] (técnico superior) e».
 
 10 de Agosto de 2010. - Por delegação do Presidente da Câmara, a Vereadora do Pelouro de Recursos Humanos, Arminda de Lurdes Andrez.
 

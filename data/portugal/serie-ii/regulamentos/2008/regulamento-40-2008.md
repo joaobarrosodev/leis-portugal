@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -666,7 +668,7 @@ h) Nas áreas ao ar livre não é permitida a acumulação de lixos ou sucatas, 
 
 i) Em todos os lotes é obrigatória a existência de uma área ajardinada e ou arborizada mínima, na proporção de 30 % do total do espaço não edificado;
 
-j) Deverá existir uma cortina arbórea a separar cada lote, como identificado na Planta de Implantação A. A execução da cortina arbórea deverá considerar os alinhamentos e os compassos de plantação, identificados na referida Planta. A cortina arbórea deverá ser composta por árvores da espécie Robinea Pseudoacacia.
+j) Deverá existir uma cortina arbórea a separar cada lote, como identificado na Planta de Implantação A. A execução da cortina arbórea deverá considerar os alinhamentos e os compassos de plantação, identificados na referida Planta. A cortina arbórea deverá ser composta por árvores da espécie [nome].
 
 2 - Caso seja necessário, os lotes contíguos poderão ser agrupados, dando origem a um lote de maior dimensão e sujeito aos mesmos condicionamentos que os restantes.
 
@@ -750,7 +752,7 @@ a) O Chalé da família Vasconcelos;
 
 b) O Casino da Praia (Av. Beira Mar);
 
-c) A Casa no gaveto da Av. Beira Mar com a Av. General Humberto Delgado (propriedade de Maria Angélica Nunes Rosa da Silva).
+c) A Casa no gaveto da Av. Beira Mar com a Av. General Humberto Delgado (propriedade de [nome]).
 
 3 - Nos imóveis de interesse não classificados só são permitidas as intervenções resultantes da terapêutica assinalada na Planta de Implantação B.
 

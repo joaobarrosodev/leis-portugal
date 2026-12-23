@@ -4,7 +4,7 @@ id: pt:dre:2459309:por
 title: Deliberação n.º 429/2009
 short_title: null
 summary: Deliberação de delegação de competências no coordenador da comissão de preparação da criação do Tribunal Universitário
-  Judicial Europeu, Prof. Doutor José Joaquim Gomes Canotilho
+  Judicial Europeu, Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 30 de Dezembro de 2008:
 
-Nos termos do n.º 4 do artigo 92.º do Regime Jurídico da Instituições do Ensino superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, do n.º 2 do artigo 51.º dos novos Estatutos da Universidade de Coimbra, constantes do [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382) (2.ª série), do despacho conjunto do Ministério da Justiça e do Reitor da Universidade de Coimbra n.º 519/2006, publicado no Diário da República, 2.ª série, n.º 125, de 30 de Junho de 2006, e ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão delibera delegar no coordenador da comissão de preparação da criação do Tribunal Universitário Judicial Europeu, Prof. Doutor José Joaquim Gomes Canotilho, a competência para autorizar despesas com locação e aquisição de bens e serviços relacionadas com a gestão das funções que lhe estão cometidas, até ao montante de (euro) 5.000,00, para conduzir o adequado procedimento nos termos do Código dos Contratos Públicos e praticar todos os actos a ele inerentes.
+Nos termos do n.º 4 do artigo 92.º do Regime Jurídico da Instituições do Ensino superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, do n.º 2 do artigo 51.º dos novos Estatutos da Universidade de Coimbra, constantes do [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382) (2.ª série), do despacho conjunto do Ministério da Justiça e do Reitor da Universidade de Coimbra n.º 519/2006, publicado no Diário da República, 2.ª série, n.º 125, de 30 de Junho de 2006, e ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão delibera delegar no coordenador da comissão de preparação da criação do Tribunal Universitário Judicial Europeu, Prof. [nome], a competência para autorizar despesas com locação e aquisição de bens e serviços relacionadas com a gestão das funções que lhe estão cometidas, até ao montante de (euro) 5.000,00, para conduzir o adequado procedimento nos termos do Código dos Contratos Públicos e praticar todos os actos a ele inerentes.
 
 Em virtude desta delegação considera-se revogado, a partir de 1 de Janeiro de 2009, o [Despacho n.º 5](https://diariodarepublica.pt/dr/detalhe/despacho/5-1995-1301889).180/2007 (2.ª série).
 

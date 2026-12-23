@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -218,7 +220,7 @@ d) Outros motivos de manifesta força maior, sem prejuízo de expressa comprova�
 
 ###### Artigo 9.º — Procedimentos de requerimento de atribuição ou renovação do Estatuto
 
-1 - O pedido de atribuição ou renovação do Estatuto de Estudante-Atleta depende de requerimento entregue pelo estudante, acompanhado dos respetivos comprovativos, através do email estatutos@egasmoniz.edu.pt, até dia 30 de setembro de cada ano. No caso dos estudantes que ingressam pela 1.ª vez no IUEM após esta data, esse requerimento deve ser entregue até ao limite de dez (10) dias úteis após o ato da matrícula.
+1 - O pedido de atribuição ou renovação do Estatuto de Estudante-Atleta depende de requerimento entregue pelo estudante, acompanhado dos respetivos comprovativos, através do email [número], até dia 30 de setembro de cada ano. No caso dos estudantes que ingressam pela 1.ª vez no IUEM após esta data, esse requerimento deve ser entregue até ao limite de dez (10) dias úteis após o ato da matrícula.
 
 2 - O requerimento deve ser acompanhado dos seguintes documentos:
 

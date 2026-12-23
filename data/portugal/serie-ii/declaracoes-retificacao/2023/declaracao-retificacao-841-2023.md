@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 20184/2023](https://diariod
 
 Onde se lê:
 
-«Dr.ª Maria João Parracho Vida, Assistente Graduada Sénior de Medicina Geral e Familiar»
+«Dr.ª [nome], Assistente Graduada Sénior de Medicina Geral e Familiar»
 
 deve ler-se:
 
-«Dr.ª Maria João Parracho Vidal, Assistente Graduada Sénior de Medicina Geral e Familiar».
+«Dr.ª [nome], Assistente Graduada Sénior de Medicina Geral e Familiar».
 
 23 de outubro de 2023. - A Presidente do Conselho Diretivo da ARS Centro, I. P., Rosa Maria dos Reis Marques Furtado de Oliveira.
 

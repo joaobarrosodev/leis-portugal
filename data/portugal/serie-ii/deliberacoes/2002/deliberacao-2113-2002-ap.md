@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2113/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 11 de Setembro de 2002:
 
-Maria Helena Ribeiro Morais Caldas Portela, chefe de serviço de medicina física e de reabilitação do quadro de pessoal do Hospital de D. Estefânia - autorizada a 2.ª prorrogação de destacamento para a Direcção-Geral da Saúde, ao abrigo do disposto no n.º 3 do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
+[nome], chefe de serviço de medicina física e de reabilitação do quadro de pessoal do Hospital de D. Estefânia - autorizada a 2.ª prorrogação de destacamento para a Direcção-Geral da Saúde, ao abrigo do disposto no n.º 3 do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 
 23 de Outubro de 2002. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

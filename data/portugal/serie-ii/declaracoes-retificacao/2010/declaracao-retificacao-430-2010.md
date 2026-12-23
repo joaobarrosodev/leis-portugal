@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 [...]
 
-1.º Vogal Efectivo: Paulo Manuel Castro Pinho Costa, investigador principal da carreira de investigação científica
+1.º Vogal Efectivo: [nome], investigador principal da carreira de investigação científica
 
-2.º Vogal Efectivo: Laura Ferreira Teixeira Vilarinho, investigadora auxiliar da carreira de investigação científica
+2.º Vogal Efectivo: [nome], investigadora auxiliar da carreira de investigação científica
 
 [...]
 
-2.º Vogal Suplente: Sandra Catarina da Conceição Alves, investigador auxiliar da carreira de investigação científica»
+2.º Vogal Suplente: [nome], investigador auxiliar da carreira de investigação científica»
 
 deve ler-se:
 
@@ -105,13 +107,13 @@ deve ler-se:
 
 [...]
 
-1.º Vogal efectivo: Paula Maria Vieira Jorge, assistente principal da carreira dos técnicos superiores de saúde, ramo de genética.
+1.º Vogal efectivo: [nome], assistente principal da carreira dos técnicos superiores de saúde, ramo de genética.
 
-2.º Vogal efectivo: Maria Manuela Coelho da Mota Freitas, assistente principal da carreira dos técnicos superiores de saúde, ramo de genética.
+2.º Vogal efectivo: [nome], assistente principal da carreira dos técnicos superiores de saúde, ramo de genética.
 
 [...]
 
-2.º Vogal suplente: Hugo Daniel Carvalho de Azevedo Rocha, assistente principal da carreira dos técnicos superiores de saúde, ramo de genética.»
+2.º Vogal suplente: [nome], assistente principal da carreira dos técnicos superiores de saúde, ramo de genética.»
 
 26 de Fevereiro de 2010. - O Presidente, José Pereira Miguel.
 

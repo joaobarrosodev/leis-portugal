@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,13 +124,13 @@ Além desta componente ecológica, a faixa marítima adjacente constitui um valo
 
 Esta faixa é um dos poucos sítios que consegue reunir, em escassos 13 quilómetros, 22 ondas de qualidade mundial, com diferentes níveis de exigência e de dificuldade, que possibilitam a prática de surf durante quase todo o ano, em diversas condições atmosféricas.
 
-Em 14 de outubro de 2011, todas estas condições excecionais foram objeto de reconhecimento internacional, com a atribuição, à Ericeira, do galardão da organização internacional "Save The Waves Coalition", tornando-se uma "World Surfing Reserve", na altura a segunda reserva mundial e a única na Europa (existem atualmente oito), atendendo à importância da qualidade e consistência das suas ondas, à história e cultura do surf local, à riqueza ambiental da área, bem como à forte mobilização da comunidade em torno dos desportos de mar.
+Em 14 de outubro de 2011, todas estas condições excecionais foram objeto de reconhecimento internacional, com a atribuição, à Ericeira, do galardão da organização internacional "[nome]", tornando-se uma "World Surfing Reserve", na altura a segunda reserva mundial e a única na Europa (existem atualmente oito), atendendo à importância da qualidade e consistência das suas ondas, à história e cultura do surf local, à riqueza ambiental da área, bem como à forte mobilização da comunidade em torno dos desportos de mar.
 
 Pelas razões expostas, o Município tem especial interesse na proteção e gestão desta zona, pelo que, estando a mesma sujeita a múltiplos fatores de pressão (desde a emissão de efluentes ao impacto de atividades como a caça, pesca, turismo ou construção), se impõem medidas de conservação e regulação adequadas.
 
 A Reserva Mundial de Surf da Ericeira (RMSE) está em processo de classificação municipal como Área de Paisagem Protegida da Ericeira, nos termos do regime jurídico da conservação da natureza e da biodiversidade (RJCNB), o [Decreto-Lei n.º 142/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2008-454502), de 24 de junho e demais regimes relativos aos instrumentos de gestão territorial e de reabilitação urbana aplicáveis.
 
-Neste contexto, pretende-se que o grupo dos Guardiões da RMSE, constituído pelas principais associações ligadas ao surf na região, possa representar, no Conselho Municipal de Gestão da Reserva Mundial de Surf da Ericeira (a constituir), o espírito da comunidade surfista da nossa RMSE, colaborando ainda na ligação à "Save the Waves Coalition".
+Neste contexto, pretende-se que o grupo dos Guardiões da RMSE, constituído pelas principais associações ligadas ao surf na região, possa representar, no Conselho Municipal de Gestão da Reserva Mundial de Surf da Ericeira (a constituir), o espírito da comunidade surfista da nossa RMSE, colaborando ainda na ligação à "Save the [nome]".
 
 O Conselho Municipal de Gestão da Reserva Mundial de Surf da Ericeira visa, assim, constituir-se como uma instância de: I) apoio ao desenvolvimento de planos e projetos municipais de gestão da RMSE; II) articulação entre os vários agentes de dinamização públicos e privados, com incidência nesta área; III) concertação de ações e iniciativas de interesse municipal e acompanhamento da execução de projetos comuns às várias entidades; IV) acompanhamento de processos decisórios, tendentes à salvaguarda da paisagem natural protegida da RMSE, com incidência especial de proteção integral na faixa compreendida entre a zona a Norte de Ribeira D'Ilhas e o limite Norte da RMSE, na ótica da sua sustentabilidade.
 
@@ -168,7 +170,7 @@ b) O Conselho Alargado (CA), que constitui o órgão de natureza consultiva da R
 
 1 - Os limites da Reserva Mundial de Surf da Ericeira são os fixados na candidatura da RMSE, que podem ser sintetizados da seguinte forma:
 
-a) Norte: Linha perpendicular à costa, definida pelo limite Norte da Praia de S. Lourenço;
+a) Norte: Linha perpendicular à costa, definida pelo limite Norte da [nome];
 
 b) Sul: Linha perpendicular à costa, definida pelo limite Sul da Praia da Empa;
 
@@ -184,7 +186,7 @@ d) Oeste: Limite marítimo definido no Plano Ordenamento do Espaço Marítimo.
 
 2 - A presidência do CR é exercida pelo Presidente da Câmara Municipal de Mafra, ou por quem este nomear por despacho.
 
-3 - Um dos vogais é nomeado por despacho do Presidente da Câmara Municipal de Mafra de entre os membros do CMGRMSE, sendo os outros designados, respetivamente, pelo ESC - Ericeira Surf Clube, pela AABC - Associação dos Amigos da Baia dos Coxos e pela Associação SOS - Salvem o Surf.
+3 - Um dos vogais é nomeado por despacho do Presidente da Câmara Municipal de Mafra de entre os membros do CMGRMSE, sendo os outros designados, respetivamente, pelo ESC - Ericeira Surf Clube, pela AABC - Associação dos Amigos da [nome] e pela Associação SOS - Salvem o Surf.
 
 4 - O CR reúne, ordinariamente, uma vez a cada seis meses e, extraordinariamente, sempre que convocado pelo presidente, por sua iniciativa ou a solicitação da maioria dos seus membros.
 
@@ -232,7 +234,7 @@ d) Um representante dos serviços municipais de Ambiente;
 
 e) Um representante do ESC - Ericeira Surf Clube;
 
-f) Um representante da AABC - Associação dos Amigos da Baía dos Coxos;
+f) Um representante da AABC - Associação dos Amigos da [nome];
 
 g) Um representante da Associação SOS - Salvem o Surf;
 

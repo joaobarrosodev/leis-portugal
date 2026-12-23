@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,30 +142,30 @@ Nestes termos e em conformidade com o disposto no n.º 1 do artigo 22.º do [Dec
 | --- | --- | --- | --- | --- |
 | Total previsional Valor máximo da renovação do contrato 2023/2024 (a) | Valor máximo<br>a pagar em 2024 |  |  |  |
 |  |  |  |  |  |
-| Norte... | Colégio de Nossa Senhora da Esperança... | 500239894 | 285 739,99 | 285 739,99 |
-|  | Externato Ribadouro... | 500308560 | 170 517,77 | 170 517,77 |
-|  | Colégio Dom Diogo de Sousa... | 500820511 | 347 344,96 | 347 344,96 |
-|  | Colégio Nossa Senhora da Conceição... | 501112324 | 184 742,31 | 184 742,31 |
-|  | Externato Paulo VI... | 501228004 | 152 955,74 | 152 955,74 |
-|  | Colégio Casa-Mãe... | 501989633 | 167 320,68 | 167 320,68 |
-|  | Colégio Paulo VI de Gondomar... | 503467987 | 201 193,00 | 201 193,00 |
-|  | Colégio de Amorim... | 504443615 | 182 162,13 | 182 162,13 |
-|  | Colégio da Trofa... | 508569451 | 163 787,15 | 163 787,15 |
-|  | Colégio D. Dinis... | 509093124 | 233 089,54 | 233 089,54 |
-|  | Salesianos do Porto - Colégio... | 510166822 | 159 498,37 | 159 498,37 |
-|  | Colégio de S. Gonçalo de Amarante... | 591001209 | 537 631,37 | 537 631,37 |
+| Norte... | Colégio de Nossa Senhora da Esperança... | [número] | 285 739,99 | 285 739,99 |
+|  | Externato Ribadouro... | [número] | 170 517,77 | 170 517,77 |
+|  | Colégio [nome]... | [número] | 347 344,96 | 347 344,96 |
+|  | Colégio Nossa Senhora da Conceição... | [número] | 184 742,31 | 184 742,31 |
+|  | [nome]... | [número] | 152 955,74 | 152 955,74 |
+|  | Colégio Casa-Mãe... | [número] | 167 320,68 | 167 320,68 |
+|  | Colégio [nome]... | [número] | 201 193,00 | 201 193,00 |
+|  | Colégio de Amorim... | [número] | 182 162,13 | 182 162,13 |
+|  | Colégio da Trofa... | [número] | 163 787,15 | 163 787,15 |
+|  | Colégio [nome]... | [número] | 233 089,54 | 233 089,54 |
+|  | Salesianos do Porto - Colégio... | [número] | 159 498,37 | 159 498,37 |
+|  | Colégio de S. Gonçalo de Amarante... | [número] | 537 631,37 | 537 631,37 |
 |  | Subtotal... |  | 2 785 983,01 | 2 785 983,01 |
-| Lisboa e Vale do Tejo... | Associação Escola 31 de Janeiro... | 500099251 | 172 153,61 | 172 153,61 |
-|  | Colégio Amor de Deus... | 500071667 | 155 097,36 | 155 097,36 |
-|  | Colégio Campo de Flores... | 500514410 | 156 227,30 | 156 227,30 |
-|  | Colégio Bartolomeu Dias... | 500257795 | 181 202,43 | 181 202,43 |
-|  | Externato Flor do Campo... | 501354700 | 206 493,80 | 206 493,80 |
-|  | Externato da Educação Popular... | 500849315 | 280 558,27 | 280 558,27 |
-|  | Colégio Atlântico... | 501193596 | 191 654,35 | 191 654,35 |
-|  | Colégio José Álvaro Vidal... | 503738506 | 419 491,85 | 419 491,85 |
-|  | Colégio Marista de Carcavelos... | 500071640 | 155 193,25 | 155 193,25 |
+| Lisboa e Vale do Tejo... | Associação Escola 31 de Janeiro... | [número] | 172 153,61 | 172 153,61 |
+|  | Colégio [nome]... | [número] | 155 097,36 | 155 097,36 |
+|  | Colégio Campo de Flores... | [número] | 156 227,30 | 156 227,30 |
+|  | Colégio [nome]... | [número] | 181 202,43 | 181 202,43 |
+|  | Externato Flor do Campo... | [número] | 206 493,80 | 206 493,80 |
+|  | Externato da Educação Popular... | [número] | 280 558,27 | 280 558,27 |
+|  | Colégio Atlântico... | [número] | 191 654,35 | 191 654,35 |
+|  | Colégio [nome]... | [número] | 419 491,85 | 419 491,85 |
+|  | Colégio Marista de Carcavelos... | [número] | 155 193,25 | 155 193,25 |
 |  | Subtotal... |  | 1 918 072,22 | 1 918 072,22 |
-| Alentejo... | Salesianos de Évora-Colégio... | 510166822 | 165 615,32 | 165 615,32 |
+| Alentejo... | Salesianos de Évora-Colégio... | [número] | 165 615,32 | 165 615,32 |
 |  | Subtotal... |  | 165 615,32 | 165 615,32 |
 |  | Total... |  | 4 869 670,55 | 4 869 670,55 |
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 182/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado João Manuel de Lemos Santos, assistente graduado da carreira médica de clínica geral do quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Beja, a exercer, em comissão de serviço, o cargo de coordenador daquela Sub-Região de Saúde, reúne os requisitos necessários para acesso à categoria de chefe de serviço e requereu a criação do respectivo lulgar:
+Considerando que o licenciado [nome], assistente graduado da carreira médica de clínica geral do quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Beja, a exercer, em comissão de serviço, o cargo de coordenador daquela Sub-Região de Saúde, reúne os requisitos necessários para acesso à categoria de chefe de serviço e requereu a criação do respectivo lulgar:
 
 Manda o Governo, pelos Ministros da Saúde e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Beja, constante do anexo II à [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, um lugar de chefe de serviço da carreira médica de clínica geral, a extinguir quando vagar.
 

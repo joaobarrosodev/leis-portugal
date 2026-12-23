@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ relationships:
 - type: amended_by
   target: pt:dre:452717:por
   label: Ratificada a suspensão parcial, concretamente das disposições dos arts. 25.º a 29.º e 42.º a 44.º do Regulamento
-    do Plano Director Municipal de Santa Maria da Feira ratificado pela Res 56/93, de 19-Ago, da PCM, rectificado pela Decl
-    Rect 214/93, de 30-Out, com as alterações tornadas públicas pelo presente Acto, e com as alterações ratificadas pela Res
-    147/2007, de 28-Set, da PCM, pela RES.148/2008.13.10.2008.PCM, DR.IS [198] de 13.10.2008 que publicou as medidas preventivas
-    para a mesma área
+    do Plano Director Municipal de Santa Maria da Feira ratificado pela Res 56/93, de 19-Ago, da PCM, rectificado pela [nome]
+    214/93, de 30-Out, com as alterações tornadas públicas pelo presente Acto, e com as alterações ratificadas pela Res 147/2007,
+    de 28-Set, da PCM, pela RES.148/2008.13.10.2008.PCM, DR.IS [198] de 13.10.2008 que publicou as medidas preventivas para
+    a mesma área
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao-conselho-ministros/148-2008-452717
   date: '2008-10-13'
 - type: amended_by

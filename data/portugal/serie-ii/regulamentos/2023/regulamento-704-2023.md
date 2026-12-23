@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -562,11 +564,11 @@ Grupo II
 
 Animafest Zagreb - World Festival of Animated Film
 
-Ann Arbour Film Festival
+[nome]
 
 ATX TV Festival
 
-BAFICI - Buenos Aires Festival Internacional de Cine Independiente
+BAFICI - [nome] Internacional de Cine Independiente
 
 BANFF World Media Festival
 
@@ -588,7 +590,7 @@ CPH: DOX - Copenhagen International Documentary Film Festival
 
 DjarFogo International Film Festival
 
-Docaviv - The Tel Aviv International Documentary Film Festival
+Docaviv - The [nome]
 
 Docsbarcelona - Festival Internacional de Cinema Documental de Barcelona
 
@@ -610,7 +612,7 @@ Festival de Cine Global de Santo Domingo
 
 Festival de la Fiction
 
-Festival de San Sebástian - San Sebastián International Film Festival
+Festival de [nome] - [nome]
 
 Festival de Sevilla
 
@@ -632,7 +634,7 @@ Festival International de Cine de Mar del Plata
 
 Festival International du Film de La Roche-Sur-Yon
 
-Festival La Rochelle Cinéma
+Festival [nome]
 
 Festival Premiers Plans d'Angers
 
@@ -646,7 +648,7 @@ FIFF Namur - Festival International du Film Francophone de Namur
 
 Filmfest Hamburg
 
-Filmfestival Kitzbühel
+[nome]
 
 Filmfestmünchen
 
@@ -654,15 +656,15 @@ Hiroshima International Animation Festival
 
 Hiroshima International Film Festival
 
-Hong Kong International Film Festival
+[nome]
 
-Hot Docs Canadian International Documentary Festival
+[nome]
 
 International Film Festival of India
 
 Internationale Kurzfilmtage Oberhausen
 
-Internationale Kurzfilmtage Winterthur
+[nome]
 
 Istanbul Film Festival
 
@@ -686,9 +688,9 @@ Melbourne International Film Festival
 
 Melbourne Queer Film Festival
 
-Milan International Film Festival
+[nome]
 
-Molodist Kyiv International Film Festival
+[nome]
 
 Mostra Internacional de Cinema de São Paulo
 
@@ -714,7 +716,7 @@ RIDM - Montreal International Documentary Festival
 
 Rome Film Fest
 
-San Francisco International Film Festival
+[nome]
 
 São Tomé FestFilm
 
@@ -728,7 +730,7 @@ Sitges-Festival Internacional de Cine Fantástico de Catalunya
 
 Skopje Film Festival
 
-Sofia International Film Festival
+[nome]
 
 Stockholm International Film Festival
 
@@ -774,23 +776,23 @@ BAFTA - British Academy Film Awards
 
 Golden Globes
 
-Óscar da Academia de Hollywood
+[nome]
 
 Prémios Academia Europeia de Cinema (EFA)
 
 Prémios Goya
 
-Rose D'Or
+[nome]
 
-The International Emmy Awards
+The International [nome]
 
-Prémio Ariel Ibero-Americano
+Prémio [nome]
 
-Prémios Sophia
+[nome]
 
-Prémios César Du Cinéma
+Prémios [nome]
 
-Prémios Quirino de Lá Animación Iberoamericana
+Prémios [nome]
 
 Festivais Internacionais em Território Nacional
 
@@ -848,7 +850,7 @@ Declaração relativa ao previsto no n.º 2 do artigo 11.º do [Decreto-Lei n.º
 
 Pessoa coletiva com fins lucrativos e representante legal (todos os representantes legais)
 
-Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação representante legal de Nome da Firma, pessoa coletiva n.º N.º Identificação fiscal, residente na Introduzir Morada, na qualidade de com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
+Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação representante legal de Nome da Firma, pessoa coletiva n.º N.º Identificação fiscal, residente na [morada], na qualidade de com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
 
 a) Não se encontra em estado de insolvência, declarada por sentença judicial, em fase de liquidação, dissolução ou cessação de atividade, sujeita a qualquer meio preventivo de liquidação de patrimónios ou em qualquer situação análoga, nem tem o respetivo processo pendente, salvo se se encontrar abrangida por um plano de recuperação de empresa previsto na lei;
 
@@ -866,7 +868,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Os titulares dos seus órgãos sociais não foram condenados por sentença transitada em julgado por algum dos seguintes crimes, ou já ocorreu a respetiva reabilitação:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -880,7 +882,7 @@ vi) Trabalho infantil e outras formas de tráfico de seres humanos, tal como def
 
 Mais declara:
 
-1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, de representante legal de, Nome da Firma, pessoa coletiva n.º, N.º Identificação fiscal, residente na Introduzir Morada, na qualidade, com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que:
+1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, de representante legal de, Nome da Firma, pessoa coletiva n.º, N.º Identificação fiscal, residente na [morada], na qualidade, com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que:
 
 a) Não se encontra em estado de insolvência, declarada por sentença judicial, em fase de liquidação, dissolução ou cessação de atividade, sujeito(a) a qualquer meio preventivo de liquidação de patrimónios ou em qualquer situação análoga, nem tem o respetivo processo pendente;
 
@@ -898,7 +900,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Não foi condenado(a) por sentença transitada em julgado por algum dos seguintes crimes:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -928,7 +930,7 @@ Declaração relativa ao previsto no n.º 3 do artigo 11.º do [Decreto-Lei n.º
 
 Pessoa coletiva sem fins lucrativos
 
-1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na Introduzir Morada, na qualidade de representante legal de pessoa coletiva sem fins lucrativos, pessoa coletiva n.º N.º Identificação fiscal, com sede na sede da pessoa coletiva sem fins lucrativos, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
+1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na [morada], na qualidade de representante legal de pessoa coletiva sem fins lucrativos, pessoa coletiva n.º N.º Identificação fiscal, com sede na sede da pessoa coletiva sem fins lucrativos, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
 
 a) Não se encontra em estado de insolvência, declarada por sentença judicial, em fase de liquidação, dissolução ou cessação de atividade, sujeita a qualquer meio preventivo de liquidação de patrimónios ou em qualquer situação análoga, nem tem o respetivo processo pendente, salvo se se encontrar abrangida por um plano de recuperação de empresa previsto na lei;
 
@@ -946,7 +948,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Os titulares dos seus órgãos sociais não foram condenados por sentença transitada em julgado por algum dos seguintes crimes, ou já ocorreu a respetiva reabilitação:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 

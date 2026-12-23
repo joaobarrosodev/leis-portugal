@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1675838:por
 title: Deliberação n.º 443/2013
 short_title: null
-summary: Designação em regime de substituição do Licenciado Manuel António Ramalho Ventura como diretor executivo do CED D.
-  Maria Pia
+summary: Designação em regime de substituição do Licenciado [nome] como diretor executivo do [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,51 +94,11 @@ validation:
 
 Os estatutos da Casa Pia de Lisboa, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, incluem na organização interna deste Instituto, os Centros de Educação e Desenvolvimento (CED), os serviços centrais e o Centro Cultural Casapiano. Os serviços centrais, para além das unidades que vierem a ser criadas por deliberação do conselho diretivo, compreendem o Departamento de Apoio à Coordenação e o Departamento de Serviços Partilhados, bem como as Unidades de Recursos Humanos, de Auditoria e Qualidade e de Assuntos Jurídicos e Contencioso.
 
-Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro pp, proceder à designação em regime de substituição do Licenciado Manuel António Ramalho Ventura, como diretor executivo do CED D. Maria Pia, cargo de direção intermédio de 1.º grau, com efeitos a 1 de fevereiro de 2013.
+Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro pp, proceder à designação em regime de substituição do Licenciado [nome], como diretor executivo do [nome], cargo de direção intermédio de 1.º grau, com efeitos a 1 de fevereiro de 2013.
 
 Nota Curricular
 
-Manuel António Ramalho Ventura
-
-Habilitações académicas:
-
-Licenciatura em Teologia pela Universidade Católica Portuguesa.
-
-Habilitações profissionais:
-
-Profissionalização em serviço no grupo 290 (EMRC), pela Universidade Católica Portuguesa;
-
-Curso de Formação Especializada em Administração e Organização Escolar, pela Universidade Católica Portuguesa.
-
-Formação complementar:
-
-Curso de pintura da Sociedade Nacional de Belas Artes;
-
-Frequência do curso de Licenciatura em Filosofia na Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
-
-Frequência do mestrado em Orientação e Organização Escolar, promovido pelo Instituto de Psicologia da Universidade Católica Portuguesa;
-
-Curso de Formação de Formadores em Orientação Conjugal e Familiar e Sexualidade Humana, pelo Movimento de Defesa da Vida e apoio do Instituto de Emprego e Formação Profissional e do Fundo Social Europeu;
-
-Certificação de aptidão de formador - IEFP.
-
-Experiência Profissional:
-
-Educador de internato no Centro de Acolhimento da Casa Pia de Lisboa, de 1990 a 1992;
-
-Docente de Educação Moral Religiosa Católica (grupo 290) desde o dia 1 de setembro de 1992;
-
-Desempenho de funções, no âmbito da docência, relacionadas com orientação e coordenação, tais como: orientador educativo; assessor do Departamento Curricular de Ciências Humanas e Sociais; representante dos professores do 2.º CEB; membro do Conselho de Colégio; Coordenador do Departamento Curricular de Ciências Humanas e Sociais;
-
-Membro do Conselho Pedagógico;
-
-Assessor de direção no Colégio de Santa Clara da Casa Pia de Lisboa, desde o dia 1 de setembro de 2004;
-
-Assessor de direção no CED D. Maria Pia da Casa Pia de Lisboa, a partir do ano letivo de 2006-2007 até dia 31 de maio de 2012;
-
-Presidente da Comissão Pedagógica Permanente do CED D. Maria Pia desde janeiro de 2011.
-
-Diretor executivo do CED D. Maria Pia, em regime de substituição, desde o dia 1 de junho de 2012.
+[…]
 
 12 de fevereiro de 2013. - A Vice-Presidente do Conselho Diretivo, Maria Manuela Machado Araújo.
 

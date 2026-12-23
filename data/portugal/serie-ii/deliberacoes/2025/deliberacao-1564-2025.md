@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:991953844:por
 title: Deliberação n.º 1564/2025
 short_title: null
-summary: Nomeia, em regime de substituição, Carlos Albérico de Amorim Alves para o cargo de chefe de Divisão de Investimento
-  do Litoral.
+summary: Nomeia, em regime de substituição, [nome] para o cargo de chefe de Divisão de Investimento do Litoral.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ validation:
 
 # Deliberação n.º 1564/2025
 
-Por deliberação de 07 de novembro de 2025 do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., e em virtude da cessação da comissão de serviço, no cargo de direção intermédia de 2.º grau - Chefe de Divisão de Investimento do Litoral, da licenciada Ana Sofia Rodrigues Vaz, ao abrigo do disposto na alínea i) do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, e alterada pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, e face à necessidade de dar continuidade às atribuições daquela unidade orgânica, é designado, nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o licenciado Carlos Albérico de Amorim Alves, técnico superior do mapa de pessoal da CCDR CENTRO, para exercer, em regime de substituição, o cargo de Chefe de Divisão de Investimento do Litoral, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular que se anexa.
+Por deliberação de 07 de novembro de 2025 do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., e em virtude da cessação da comissão de serviço, no cargo de direção intermédia de 2.º grau - Chefe de Divisão de Investimento do Litoral, da licenciada [nome], ao abrigo do disposto na alínea i) do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, e alterada pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, e face à necessidade de dar continuidade às atribuições daquela unidade orgânica, é designado, nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o licenciado [nome], técnico superior do mapa de pessoal da CCDR CENTRO, para exercer, em regime de substituição, o cargo de Chefe de Divisão de Investimento do Litoral, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular que se anexa.
 
 A presente deliberação produz efeitos a 10 de novembro de 2025.
 
@@ -109,34 +110,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Carlos Albérico de Amorim Alves;
-
-Naturalidade: Salreu, Estarreja.
-
-2 - Habilitações literárias:
-
-Licenciatura em Economia, pela Faculdade de Economia da Universidade de Coimbra, concluída em 1989.
-
-3 - Experiência profissional:
-
-Desde 1 de março de 2024, Técnico Superior da CCDRC, na Unidade de Agricultura e Pescas - Divisão de Investimento do Litoral, em Aveiro;
-
-De janeiro de 2023 a fevereiro de 2024 Chefe de Divisão de Investimento de Aveiro da DRAP Centro, mediante concurso;
-
-De abril a dezembro de 2022, acumulou as funções de Chefe de Divisão de Investimento de Coimbra, da DRAP Centro, com as funções de Chefe de Divisão de Investimento de Aveiro, da DRAP Centro, por conveniência do Serviço;
-
-De julho de 2018 a dezembro de 2022, Chefe de Divisão de Investimento de Coimbra da DRAP Centro, mediante concurso;
-
-De dezembro de 2007 a junho de 2018, Técnico Superior na Divisão de Investimento de Aveiro, na Direção Regional de Agricultura e Pescas do Centro;
-
-Em setembro de 1992, Ingressa, como Técnico Superior, no quadro de pessoal do IFADAP, IP;
-
-De setembro de 1991 a agosto de 1992, Estágio Profissional na Divisão Regional de Aveiro do IFADAP, IP;
-
-4 - Formação profissional:
-
-Curso FORGEP - Programa de Formação em Gestão Pública; Curso de Formação Profissional em Liderança e motivação de equipas; Curso de formação profissional Contratação Pública; Curso de formação profissional - Contratualização dos parâmetros de avaliação na plataforma GEADAP - Avaliador e Avaliado; Ações de formação da responsabilidade do IFAP: Análise de pedidos de pagamento no âmbito do PRODER/PDR2020/PEPAC; VITIS, PROMAR, MAR2020/MAR2030; Ações de formação profissional, colóquios e seminários nas áreas de recolha e tratamento de informação técnico-económica e análise de investimentos, nomeadamente dos programas PAMAF, AGRO, PRODER, PROMAR, PDR2020 e MAR 2020; Ações de divulgação sobre PDR 2020;
+[…]
 
 319889369

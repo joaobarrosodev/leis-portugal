@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ A experiência decorrente dos primeiros anos de implementação do Concurso Lite
 
 Decorre do n.º 1 do artigo 78.º da Constituição da República Portuguesa que "Todos têm direito à fruição e criação cultural, bem como o dever de preservar, defender e valorizar o património cultural", sendo este o objetivo do Município da Ribeira Brava ao criar o Concurso Literário "Terra de sonho e tradição", como meio de divulgação da ficção narrativa e do jornalismo.
 
-O concurso para atribuição do Prémio Literário Orlando Gonçalves tem como lei habilitante o artigo 23.º, n.º 2, alínea e), e o artigo 33.º, n.º 1, alínea u), ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+O concurso para atribuição do Prémio Literário [nome] tem como lei habilitante o artigo 23.º, n.º 2, alínea e), e o artigo 33.º, n.º 1, alínea u), ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 Atento o disposto nos artigos 98.º, 100.º, 101.º e 139.º do Código do Procedimento Administrativo, aprovado pelo DL 4/2015, de 7 de janeiro, na sua atual redação e considerando ainda a natureza da matéria em apreço, a Câmara Municipal, em reunião ordinária de 24 de março de 2022, deliberou aprovar a abertura do procedimento tendente à 1.ª alteração ao Regulamento: Concurso Literário "Terra de sonho e tradição" - Conto Infantojuvenil, e submeter a consulta pública, pelo prazo de 30 dias úteis, o projeto regulamentar (que decorreu entre 11 de abril de 2022 e 25 de maio de 2022).
 
@@ -208,7 +210,7 @@ A experiência decorrente dos primeiros anos de implementação do Concurso Lite
 
 Decorre do n.º 1 do artigo 78.º da Constituição da República Portuguesa que "Todos têm direito à fruição e criação cultural, bem como o dever de preservar, defender e valorizar o património cultural", sendo este o objetivo do Município da Ribeira Brava ao criar o Concurso Literário "Terra de sonho e tradição", como meio de divulgação da ficção narrativa e do jornalismo.
 
-O concurso para atribuição do Prémio Literário Orlando Gonçalves tem como lei habilitante o artigo 23.º, n.º 2, alínea e), e o artigo 33.º, n.º 1, alínea u), ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+O concurso para atribuição do Prémio Literário [nome] tem como lei habilitante o artigo 23.º, n.º 2, alínea e), e o artigo 33.º, n.º 1, alínea u), ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 Atento o disposto nos artigos 98.º, 100.º, 101.º e 139.º do Código do Procedimento Atento o disposto nos artigos 98.º, 100.º, 101.º e 139.º do Código do Procedimento Administrativo, aprovado pelo DL 4/2015, de 7 de janeiro, na sua atual redação e considerando ainda a natureza da matéria em apreço, a Câmara Municipal, em reunião ordinária de 24 de março de 2022, deliberou aprovar a abertura do procedimento tendente à 1.ª alteração ao Regulamento: Concurso Literário "Terra de sonho e tradição" - Conto Infantojuvenil, e submeter a consulta pública, pelo prazo de 30 dias úteis, o projeto regulamentar (que decorreu entre 11 de abril de 2022 e 25 de maio de 2022).
 

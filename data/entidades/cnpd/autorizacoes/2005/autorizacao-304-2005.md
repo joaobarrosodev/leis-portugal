@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7397
 title: Autorização da CNPD n.º 304/2005
 short_title: null
-summary: LILIANA MARQUES RODRIGUES — Estudo, psiquiatria
+summary: '[nome] — Estudo, psiquiatria'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LILIANA MARQUES RODRIGUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. 573/05
 AUTORIZAÇÃO N. 30 OS
 I - Dos factos
-Liliana Marques Rodrigues, estudante do 4° ano do Curso Superior de Enfermagem da Escola Superior de Saúde Jean Piaget, em Viseu, solicita a colaboração do departamento de psiquiatria do Hospital de São Teotónio para efeitos de realização de um estudo subordinado ao tema "Alcoolismo e suas implicações sob o ponto de vista fisiológico e emocional no individuo", concretamente "facilidades na recolha de informação indispensável ao estudo".
+[nome], estudante do 4° ano do Curso Superior de Enfermagem da Escola Superior de Saúde Jean Piaget, em Viseu, solicita a colaboração do departamento de psiquiatria do Hospital de São Teotónio para efeitos de realização de um estudo subordinado ao tema "Alcoolismo e suas implicações sob o ponto de vista fisiológico e emocional no individuo", concretamente "facilidades na recolha de informação indispensável ao estudo".
 Para o efeito elaborou uma carta de apresentação, na qual consta a sua identificação, o tema do estudo, e solicita a colaboração da população alvo.
 Nada é declarado sobre o modo como se procede à selecção da população alvo, nem como se estabelece o contacto. Não é junto qualquer modelo de declaração de consentimento.
 II - Da Apreciação
@@ -106,7 +106,7 @@ E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt
 
 DERROTECÇADE DADOSa Lei n.° 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Liliana Marques Rodrigues.
+1. Responsável pelo tratamento: [nome].
 2. Finalidade do tratamento: elaboração de um estudo subordinado ao tema:
 Alcoolismo e suas implicações sob o ponto de vista fisiológico e emocional no individuo".
 3. Categoria de Dados: os acima indicados.

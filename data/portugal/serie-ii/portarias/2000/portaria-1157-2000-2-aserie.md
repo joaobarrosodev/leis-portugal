@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 1157/2000 (2.ª série)
 
-Portaria n.º 1157/2000 (2.ª série). - A [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, expropriou a Maria Leonor Mira Freire de Andrade Barbosa Marinho, os prédios rústicos denominados "Herdade do Arcediago", inscrito na matriz predial rústica sob o artigo 25 da secção B, e "Herdade da Sapateira", inscrito na matriz predial rústica sob o artigo 27 da secção E, ambos sitos na freguesia de São Brissos, concelho de Beja.
+Portaria n.º 1157/2000 (2.ª série). - A [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, expropriou a [nome], os prédios rústicos denominados "Herdade do Arcediago", inscrito na matriz predial rústica sob o artigo [número] da secção B, e "Herdade da Sapateira", inscrito na matriz predial rústica sob o artigo [número] da secção E, ambos sitos na freguesia de São Brissos, concelho de Beja.
 
-Verifica-se que, à data da expropriação, os prédios rústicos supra-identificados eram propriedade de Luís Macdonald de Sousa e Castro Black Vilhena Freire de Andrade, e não, como consta erradamente no acto expropriativo, de Maria Leonor Mira Freire de Andrade Barbosa Marinho.
+Verifica-se que, à data da expropriação, os prédios rústicos supra-identificados eram propriedade de [nome], e não, como consta erradamente no acto expropriativo, de [nome].
 
 Organizado e instruído o respectivo processo administrativo, na sequência do pedido de reversão, ao abrigo do artigo 44.º, n.º 2, da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, dos lotes n.os 1 (19,7500 ha do prédio rústico "Arcediago" e 10,9250 ha do prédio rústivo "Sapateira") e 2 (23,0000 ha do prédio rústico "Arcediago" e 10,9500 ha do prédio rústivo "Sapateira") demarcados no remanescente à área daqueles prédios, já atribuída a título de reserva do interessado, confirmou-se a existência dos requisitos exigidos por este preceito legal para a reversão da totalidade da área objecto do pedido.
 

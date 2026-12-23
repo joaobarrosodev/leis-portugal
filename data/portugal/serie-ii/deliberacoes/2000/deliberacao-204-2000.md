@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Deliberação n.º 204/2000. - Por deliberação de 8 de Fevereiro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro:
 
-Henrique da Cunha Amaral - nomeado, em comissão de serviço, na categoria de motorista de pesados da carreira do mesmo nome, grupo de pessoal auxiliar, após realização de concurso interno de ingresso. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, em comissão de serviço, na categoria de motorista de pesados da carreira do mesmo nome, grupo de pessoal auxiliar, após realização de concurso interno de ingresso. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Fevereiro de 2000. - Pelo Director, a Chefe de Repartição, Maria Estela Santos.

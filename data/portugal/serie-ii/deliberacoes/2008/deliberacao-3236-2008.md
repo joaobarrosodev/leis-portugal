@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,28 +96,10 @@ Considerando que o exercício daquele cargo de direcção se efectua em regime d
 
 Considerando por último que o Regulamento do Pessoal de Direcção do IDT, I. P. se encontra ainda para aprovação dos Ministros de Estado e das Finanças e da Saúde em cumprimento do estatuído no artigo 17.º dos Estatutos, e sem prejuízo da ulterior aprovação e publicação do mesmo;
 
-O Conselho Directivo delibera designar o Licenciado António Carlos de Paiva Ramalheira, Assistente Graduado de Psiquiatria da carreira Médica Hospitalar do quadro de pessoal do Hospital da Universidade de Coimbra, em comissão de serviço mediante cedência especial nos termos previstos no Código do Trabalho e no artigo 9.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, ao abrigo do n.º 7 do artigo 1.º dos Estatutos do IDT, I P., aprovados pela Portaria n.º 648/2007, de 30 de Maio, para as funções de Delegado Regional da Delegação Regional do Centro, cujo perfil e aptidão para o desempenho do cargo são evidenciados na sinopse curricular anexa à presente deliberação, dela fazendo parte integrante, ao qual cabe o exercício das competências previstas no artigo 8.º dos Estatutos do IDT, I.P. e as que lhe venham a ser delegadas ou subdelegadas, com efeitos a 1 de Outubro de 2008.
+O Conselho Directivo delibera designar o Licenciado [nome], Assistente Graduado de Psiquiatria da carreira Médica Hospitalar do quadro de pessoal do Hospital da Universidade de Coimbra, em comissão de serviço mediante cedência especial nos termos previstos no Código do Trabalho e no artigo 9.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, ao abrigo do n.º 7 do artigo 1.º dos Estatutos do IDT, I P., aprovados pela Portaria n.º 648/2007, de 30 de Maio, para as funções de Delegado Regional da Delegação Regional do Centro, cujo perfil e aptidão para o desempenho do cargo são evidenciados na sinopse curricular anexa à presente deliberação, dela fazendo parte integrante, ao qual cabe o exercício das competências previstas no artigo 8.º dos Estatutos do IDT, I.P. e as que lhe venham a ser delegadas ou subdelegadas, com efeitos a 1 de Outubro de 2008.
 
-25 de Setembro de 2008 - O Conselho Directivo: João Castel-Branco Goulão, Presidente; Manuel Ribeiro Cardoso, Vogal; Maria do Rosário Torégão Romão Sequeira Gil, Vogal.
+25 de Setembro de 2008 - O Conselho Directivo: [nome], Presidente; [nome], Vogal; [nome], Vogal.
 
 ## ANEXO — Sinopse Curricular
 
-António Carlos de Paiva Ramalheira, nascido a 28 de Dezembro de 1957 em Aveiro, nacionalidade Portuguesa. Casado.
-
-Graus académicos e de diferenciação profissional: curso de Pós-graduação em Gestão de Unidades de Saúde da Universidade Católica Portuguesa. Assistente Graduado de Psiquiatria das Carreiras Médicas Hospitalares, do quadro dos Hospitais da Universidade de Coimbra (por prova curricular pública, nacional). Especialização em Psiquiatria pela Ordem dos Médicos (OM) em prova pública nacional, com "Unanimidade com distinção" (1991). Especialização em Psiquiatria no Hospital da Universidade de Coimbra (19 valores, 1990). Licenciado em Medicina pela Faculdade de Medicina de Coimbra (1982, 16 valores, Muito Bom).
-
-Situação profissional: Delegado Regional (da região Centro) do Instituto da Droga e da Toxicodependência, em regime de Comissão de Serviço, desde 21 de Janeiro de 2005 até ao presente. Assistente convidado da Faculdade de Medicina de Coimbra (Instituto de Higiene e Medicina Social); Médico Psiquiatra Graduado do quadro do Hospital da Universidade de Coimbra desde 1998 (desde Janeiro de 2005 ausente em licença para exercício de funções dirigentes).
-
-Cargos: Membro eleito do Conselho Regional do Centro da Ordem dos Médicos (eleito em 2004; reeleito em 2007); Ex-membro eleito da Direcção do Colégio de Especialidade de Psiquiatria da OM (dois mandatos); Membro da Comissão Directiva da Competência Técnica em Epidemiologia da OM; Ex-membro eleito da Assembleia da Universidade de Coimbra; Ex-membro eleito do Conselho Pedagógico da Faculdade de Medicina da Universidade de Coimbra (dois mandatos, 1993-95 e 1995-97), em representação dos Assistentes.
-
-Actividade docente: Docente de aulas teórico-práticas da disciplina Epidemiologia e Saúde Comunitária, do 4.º ano da licenciatura em Medicina e da licenciatura em Medicina Dentária; docente de Introdução à Saúde Comunitária do 2.º ano da Licenciatura em Medicina; Leccionação das disciplinas de Introdução à bioestatística e Informática médica do curso de Mestrado em Saúde Pública da Faculdade de Medicina da Universidade de Coimbra.
-
-Projectos de investigação e colaboração com entidades externas: Membro da equipa consultora da faculdade de Medicina de Coimbra/IHMS no projecto conjunto com a ARS - Centro para desenvolvimento de um programa de avaliação do estado de saúde da população da Região Centro, com particular atenção às populações de Souselas, Leirosa e Maceira - [em finalização].
-
-Actividade editorial: Membro do Conselho Editorial da revista Psiquiatria Clínica. Editor Associado da Acta Reumatológica Portuguesa.
-
-Outras actividades: Ex-membro de uma equipa de consultores da Direcção-Geral de Saúde - Grupo de Trabalho sobre Indicadores em Saúde Mental - que elaborou o Glossário de Termos Técnicos para Avaliação de Cuidados em Saúde Mental. Em 1999 obteve reconhecimento, pelo conselho científico-Pedagógico da Formação Contínua do Ministério da Educação, como formador da área/domínio A11/Ciências da Saúde, com aplicação a Professores do Ensino Básico e Secundário (nos termos do Dec. Lei 207/96). Fundador e membro do Conselho Geral da ADAV - Coimbra, uma IPSS com utilidade pública reconhecida que presta assistência a mulheres grávidas e mães em dificuldades.
-
-Trabalhos publicados e comunicações: Autor e ou co-autor de dois livros e de mais de 50 artigos científicos em publicações portuguesas e estrangeiras. Colaboração regular como prelector em reuniões científicas nacionais e internacionais. Mais de 100 comunicações orais em congressos das áreas da Psiquiatria e da Saúde Pública/Epidemiologia.
-
-Associações e Sociedades Científicas: Membro da Competência Técnica da Ordem dos Médicos em Gestão de Unidades de Saúde; Membro da Comissão Fundadora da Competência Técnica em Epidemiologia da OM; Membro do Colégio de Especialidade de Psiquiatria da Ordem dos Médicos; Sócio Aderente da Associação Portuguesa de Terapia do Comportamento; Membro Efectivo da Associação Portuguesa de Epidemiologia; Membro da Sociedade Portuguesa de Psicodrama; Sócio Aderente da Associação Portuguesa de Psiquiatria Biológica; Membro da Direcção da Sociedade Portuguesa de Psiquiatria e Saúde Mental.
+[…]

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,9 +212,9 @@ O pessoal de certificação no âmbito da manutenção das aeronaves militares d
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-17 de junho de 2024. - A Autoridade Aeronáutica Nacional, João Guilherme Rosado Cartaxo Alves, General.
+17 de junho de 2024. - A Autoridade Aeronáutica Nacional, [nome], General.
 
-## ANEXO — Portuguese Military Airworthiness Requirements PMAR 66
+## ANEXO — Portuguese Military [nome] 66
 
 Licenças Militares de Manutenção de Aeronaves
 
@@ -344,7 +346,7 @@ O requisito de validade de dez anos aplica-se a cada exame individual de módulo
 
 1 - A exames de conhecimentos de base que tenham sido efetuados mais de dez anos antes da apresentação do pedido de LMMA (ver alínea c);
 
-2 - A qualquer outro exame e formação técnica nacional que a AAN considere equivalente ao nível de conhecimentos de base prescrito neste PMAR. Caso o candidato seja detentor de uma licença EASA Parte 66, a AAN pode aceitar a licença EASA como base, exigindo apenas a formação adicional para cobrir as diferenças entre os requisitos de uma licença EASA e uma LMMA. O requerente deve comprovar os créditos concedidos ao candidato mediante um relatório de avaliação dos créditos conforme previsto no PMAR 66.A.25A.
+2 - A qualquer outro exame e formação técnica nacional que a AAN considere equivalente ao nível de conhecimentos de base prescrito neste PMAR. Caso o candidato seja detentor de uma licença [nome] 66, a AAN pode aceitar a licença EASA como base, exigindo apenas a formação adicional para cobrir as diferenças entre os requisitos de uma licença EASA e uma LMMA. O requerente deve comprovar os créditos concedidos ao candidato mediante um relatório de avaliação dos créditos conforme previsto no PMAR 66.A.25A.
 
 (e) Um curso de formação de base sem os módulos 1 e 2 do Apêndice I do presente anexo só é considerado um curso de formação de base completo, aprovado nos termos do PMAR147, quando os conhecimentos desses módulos são posteriormente demonstrados pelo candidato mediante exame e creditados pela AAN.
 
@@ -783,7 +785,7 @@ A qualificação nas matérias de base para cada categoria ou subcategoria de LM
 | 9.7 Comunicações | 2 |
 | 9.8 Erro humano | 2 |
 | 9.9 Gestão da segurança | 2 |
-| 9.10 O Modelo “Dirty Dozen” e mitigação de risco | 2 |
+| 9.10 O Modelo “[nome]” e mitigação de risco | 2 |
 
 | Módulo 10A. Regulamentação Aeronáutica (Civil) | A | B1B2 |
 | --- | --- | --- |
@@ -800,7 +802,7 @@ A qualificação nas matérias de base para cada categoria ou subcategoria de LM
 
 | Módulo 10B. Regulamentação Aeronáutica (Militar) | A | B1B2 |
 | --- | --- | --- |
-| 10.1 Quadro regulamentar Competências:Do Comitee de Aviação da OTAN - Airworthines Advisiory Group (AWAG);Da Agência Europeia de Defesa - Fórum do MAWA;Da Autoridade Aeronáutica Nacional (AAN);Quadro regulamentar EMAR;Política de Aeronavegabilidade da OTAN;Processo de Reconhecimento entre Autoridades da OTAN;Regulamentos da AAN;Regulamentos No. 431/2016 - 6 de maio, Regulamento para a Área da Manutenção, em Matéria de Aeronavegabilidade, no Âmbito da Defesa Nacional;Relação entre PMAR 145, PMAR 66, PMAR 21, PMAR M/CAMO, PMAR 147. | 1 | 1 |
+| 10.1 Quadro regulamentar Competências:Do Comitee de Aviação da OTAN - [nome] (AWAG);Da Agência Europeia de Defesa - Fórum do MAWA;Da Autoridade Aeronáutica Nacional (AAN);Quadro regulamentar EMAR;Política de Aeronavegabilidade da OTAN;Processo de Reconhecimento entre Autoridades da OTAN;Regulamentos da AAN;Regulamentos No. 431/2016 - 6 de maio, Regulamento para a Área da Manutenção, em Matéria de Aeronavegabilidade, no Âmbito da Defesa Nacional;Relação entre PMAR 145, PMAR 66, PMAR 21, PMAR M/CAMO, PMAR 147. | 1 | 1 |
 | 10.2 Pessoal de certificação - ManutençãoConhecimento profundo das licenças de manutenção PMAR 66, privilégios e autorizações associadas, e como exercê-las adequadamente. | 2 | 2 |
 | 10.3 Entidades de manutenção certificadas Compreensão do PMAR 145. | 2 | 2 |
 | 10.4 Intencionalmente deixado em branco | - | 3 |
@@ -1528,14 +1530,14 @@ Caso exista, deve ser incluído o programa mínimo dos dados de adequação oper
 | 18 | Análise de vibração e ruído (rastreamento de pás) | - | - | - | - | 3 | 1 | 3 | 1 | - |
 | 25 | Equipamentos de Flutuação de Emergência | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
 | 53 | Estrutura da Fuselagem (Helicóptero) | - | - | - | - | 3 | 1 | 3 | 1 | - |
-| 60 | Práticas Padrão - Rotor | - | - | - | - | 3 | 1 | 3 | 1 | - |
+| 60 | Práticas Padrão - [nome] | - | - | - | - | 3 | 1 | 3 | 1 | - |
 | 62 | Rotores | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
 | 62A | Rotores - Monitorização e indicação | - | - | - | - | 3 | 1 | 3 | 1 | 3 |
 | 63 | Transmissão do Rotor | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
 | 63A | Transmissão do Rotor - Monitorização e indicação | - | - | - | - | 3 | 1 | 3 | 1 | 3 |
-| 64 | Rotor de cauda | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
-| 64A | Rotor de cauda - Monitorização e indicação | - | - | - | - | 3 | 1 | 3 | 1 | 3 |
-| 65 | Transmissão do Rotor de Cauda | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
+| 64 | [nome] de cauda | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
+| 64A | [nome] de cauda - Monitorização e indicação | - | - | - | - | 3 | 1 | 3 | 1 | 3 |
+| 65 | Transmissão do [nome] | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
 | 65A | Transmissão do rotor de cauda - Monitorização e indicação | - | - | - | - | 3 | 1 | 3 | 1 | 3 |
 | 66 | Pás Dobráveis/Pylon | - | - | - | - | 3 | 1 | 3 | 1 | - |
 | 67 | Controlo de voo dos rotores | - | - | - | - | 3 | 1 | 3 | 1 | - |
@@ -1675,9 +1677,9 @@ Caso exista, deve ser incluída a lista mínima das tarefas práticas dos dados 
 | 62A | Rotores - Monitorização e indicação | X/X | X | X | X | X | X | - | - | X | - | X |
 | 63 | Transmissão do Rotor | X/- | X | - | - | - | X | - | - | - | - | - |
 | 63A | Transmissão do Rotor - Monitorização e indicação | X/X | X | - | X | X | X | - | - | X | - | X |
-| 64 | Rotor de cauda | X/- | - | X | - | - | X | - | - | - | - | - |
-| 64A | Rotor de cauda - Monitorização e indicação | X/X | X | - | X | X | X | - | - | X | - | X |
-| 65 | Transmissão do Rotor de Cauda | X/- | X | - | - | - | X | - | - | - | - | - |
+| 64 | [nome] de cauda | X/- | - | X | - | - | X | - | - | - | - | - |
+| 64A | [nome] de cauda - Monitorização e indicação | X/X | X | - | X | X | X | - | - | X | - | X |
+| 65 | Transmissão do [nome] | X/- | X | - | - | - | X | - | - | - | - | - |
 | 65A | Transmissão do rotor de cauda - Monitorização e indicação | X/X | X | - | X | X | X | - | - | X | - | X |
 | 66 | Pás Dobráveis/Pylon | X/- | X | X | - | - | X | - | - | - | - | - |
 | 67 | Controlo de voo dos rotores | X/- | X | X | - | X | X | - | - | - | - | - |
@@ -2035,7 +2037,7 @@ PMAR Formulário 26 - Licença Militar de Manutenção de Aeronaves (LMMA)
 
 9 - O não cumprimento do parágrafo 8 pode invalidar o documento e fazer com que o titular não seja autorizado a exercer qualquer privilégio de certificação, podendo resultar em ação disciplinar e/ou ação penal nos termos da legislação nacional.
 
-10 - Antes de conceder a autorização para a certificação da manutenção de aeronaves, a entidade de manutenção PMAR 145 deve certificar-se de que a pessoa é titular de uma LMMA PMAR 66 válida.
+10 - Antes de conceder a autorização para a certificação da manutenção de aeronaves, a entidade de manutenção PMAR 145 deve certificar-se de que a pessoa é titular de uma [nome] 66 válida.
 
 11 - O Anexo previsto no Campo XV do Formulário 26 do PMAR 66 é opcional e apenas pode ser utilizado para incluir privilégios de certificação nacionais não abrangidos pelo PMAR 66.
 
@@ -2105,10 +2107,10 @@ Antes de aprovar o produto, a AAN deve verificar se a pontuação final da MBT �
 | --- | --- | --- |
 | Identificação do produto: |  |  |
 | Nome: | Versão: | Pontuação (1-5) |
-| Categoria (a) “qualidade académica” |  |  |
+| [nome] |  |  |
 | Fiabilidade das informações | 1. As informações são fiáveis. |  |
 | Pertinência das informações | 2. As informações são pertinentes. |  |
-| Categoria (b) “qualidade pedagógica” |  |  |
+| [nome] |  |  |
 | Formulação/construção pedagógica | 3. A qualidade da simplificação do recurso é adequada. |  |
 | 4. O recurso educativo apresenta um número adequado de sinopses e sumários. |  |  |
 | 5. O recurso está claramente estruturado (sumários, planos). |  |  |
@@ -2118,14 +2120,14 @@ Antes de aprovar o produto, a AAN deve verificar se a pontuação final da MBT �
 | 9. O recurso gera situações de interação entre o formando e o instrutor. |  |  |
 | 10. É fomentada a participação ativa do formando. |  |  |
 | 11. Aprendizagem centrada no formando. |  |  |
-| 12. As tarefas de resolução de problemas incentivam a aprendizagem. |  |  |
+| [nome] |  |  |
 | 13. O recurso permite a comunicação entre formandos. |  |  |
 | 14. O formando consegue constatar o progresso em termos de aprendizagem. |  |  |
 | Métodos de avaliação dos formandos: | 15. O recurso dispõe de um procedimento de autoavaliação. |  |
-| Categoria (c) “qualidade didática” |  |  |
+| [nome] |  |  |
 | Atividades de aprendizagem | 16. O conteúdo refere-se a situações reais que o formando poderá enfrentar num ambiente de manutenção real. |  |
 | Conteúdo de aprendizagem | 17. O conteúdo é adequado para cumprir os objetivos de aprendizagem. |  |
-| Categoria (d) “qualidade técnica” |  |  |
+| [nome] |  |  |
 | Conceção | 18. O conteúdo e a organização do recurso de aprendizagem recorrem a uma utilização adequada de cores, interatividade, qualidade gráfica, animações e ilustrações. |  |
 | Navegação | 19. As modalidades de navegação são claras, coerentes e intuitivas. |  |
 | Aspetos tecnológicos | 20. As técnicas multimédia promovem a transferência de informação. |  |
@@ -2173,7 +2175,7 @@ ii) Aspetos tecnológicos: as técnicas multimédia visam combinar e explorar as
 
 ANNEX
 
-Portuguese Military Airworthiness Requirements PMAR 66 Military Aircraft Maintenance Licensing
+Portuguese Military [nome] 66 Military Aircraft Maintenance Licensing
 
 SECTION A
 
@@ -2197,11 +2199,11 @@ Category C
 
 (b) Categories A and B1 are subdivided into subcategories relative to combinations of aeroplanes, helicopters, turbine and piston engines. These subcategories are:
 
-A1 and B1.1 Aeroplanes Turbine
+A1 and B1.1 [nome]
 
-A2 and B1.2 Aeroplanes Piston
+A2 and B1.2 [nome]
 
-A3 and B1.3 Helicopters Turbine - A4 and B1.4 Helicopters Piston
+A3 and B1.3 [nome] - A4 and B1.4 [nome]
 
 (c) Intentionally left in blank.
 
@@ -2217,7 +2219,7 @@ All military aircraft shall be considered as complex motor-powered aircraft.
 
 (c) In addition to the documents required in PMAR 66.A.10(a) and the recommendation issued by an approved PMAR 145 Maintenance Organisation if applicable, the applicant for additional basic categories or subcategories to a MAML shall submit the candidate current MAML to the AAN together with the PMAR Form 19.
 
-Only PMAR 145 approved Maintenance Organisation when authorised by the AAN, and subject a procedure developed as part of the MOE (PMAR 145.A.70), may:
+[nome] 145 approved Maintenance Organisation when authorised by the AAN, and subject a procedure developed as part of the MOE (PMAR 145.A.70), may:
 
 1 - Make recommendations to the AAN regarding the application for the issuance of the MAML and its supporting documentation, after:
 
@@ -2301,7 +2303,7 @@ The task training shall include practical hands-on training and theoretical trai
 
 1 - Basic knowledge examinations which were passed more than 10 years before the application for an aircraft maintenance licence was submitted (see point (c));
 
-2 - Any other national technical training and examination considered by the AAN to be equivalent to the basic knowledge requirements of this PMAR. If the candidate holds an EASA Part 66 licence, the AAN may accept the EASA licence as a basis, only requiring additional training to cover the differences between the EASA licence and the MAML requirements.
+2 - Any other national technical training and examination considered by the AAN to be equivalent to the basic knowledge requirements of this PMAR. If the candidate holds an [nome] 66 licence, the AAN may accept the EASA licence as a basis, only requiring additional training to cover the differences between the EASA licence and the MAML requirements.
 
 The applicant shall provide evidence of the granted credits to the candidate by referring to an examination credit report in accordance with the PMAR 66.A.25A.
 
@@ -2323,7 +2325,7 @@ Appendix IV details the modules of Appendix I (for category B1, B2, and C licenc
 
 66.A.25B Examination credit report
 
-(a) The credit report shall be developed by a MTO PMAR 147 and shall include a comparison between:
+(a) The credit report shall be developed by a [nome] 147 and shall include a comparison between:
 
 1 - The modules, sub-modules, subjects and knowledge levels contained in Appendix I, as applicable; and
 
@@ -2331,7 +2333,7 @@ Appendix IV details the modules of Appendix I (for category B1, B2, and C licenc
 
 This comparison shall state whether compliance has been demonstrated and shall contain the justifications for each statement and the possible conditions or additional considerations, or both.
 
-(b) Credit for examinations, other than basic knowledge examinations carried out in Maintenance Training Organisations approved in accordance with PMAR 147, can only be granted by the AAN.
+(b) Credit for examinations, other than basic knowledge examinations carried out in Maintenance Training [nome] approved in accordance with PMAR 147, can only be granted by the AAN.
 
 (c) No credit can be granted unless there is a statement of compliance against each module and sub-module, stating where, in the technical qualification, the equivalent standard can be found and its justification.
 
@@ -2447,9 +2449,9 @@ The holder of a licence or other qualification for the maintenance of aircraft g
 
 (a) Licences, certification authorisations or other military qualifications may be converted by AAN, without prejudice to recognition agreements, considered valid prior to the entry into force of PMAR 66.
 
-(b) The AAN may only perform the conversion in accordance with a conversion report established pursuant to points 66.A.70B or 66.A.70C, as applicable.
+(b) [nome] may only perform the conversion in accordance with a conversion report established pursuant to points 66.A.70B or 66.A.70C, as applicable.
 
-(c) Conversion reports shall be developed by a PMAR 145 Maintenance Organisation and submitted by the applicant for AAN approval to ensure its compliance with this Annex PMAR 66.
+(c) Conversion reports shall be developed by a PMAR 145 Maintenance Organisation and submitted by the applicant for AAN approval to ensure its compliance with this [nome] 66.
 
 (d) Conversion reports and any changes to them shall be dated.
 
@@ -2541,19 +2543,19 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 5 Digital Techniques/Electronic Instrument Systems | X | X | X | X | X | X |
 | 6 Materials and Hardware | X | X | X | X | X | X |
 | 7 Maintenance Practices | X | X | X | X | X | X |
-| 8 Basic Aerodynamics | X | X | X | X | X | X |
+| 8 Basic [nome] | X | X | X | X | X | X |
 | 9 Human Factors | X | X | X | X | X | X |
 | 10A Aviation Legislation (civil) | X | X | X | X | X | X |
 | 10B Aviation Legislation (military) | X | X | X | X | X | X |
-| 11 Turbine Aeroplane Aerodynamics, Structures and Systems | X | X | X | X | X | X |
-| 12 Helicopter Aerodynamics, Structures and Systems | X | X | n/a | n/a | n/a | 11, 15 & 17 as B1.1 or 11, 16 & 17 as B1.2 or 12 & 15 as B1.3 or 12 & 16 as B1.4 or 13 & 14 as B2 |
-| 13 Aircraft Aerodynamics, Structures and Systems | n/a | n/a | X | X | n/a |  |
+| 11 [nome], Structures and Systems | X | X | X | X | X | X |
+| 12 Helicopter [nome], Structures and Systems | X | X | n/a | n/a | n/a | 11, 15 & 17 as B1.1 or 11, 16 & 17 as B1.2 or 12 & 15 as B1.3 or 12 & 16 as B1.4 or 13 & 14 as B2 |
+| 13 Aircraft [nome], Structures and Systems | n/a | n/a | X | X | n/a |  |
 | 14 Propulsion | n/a | n/a | n/a | n/a | X |  |
 | 15 Gas Turbine Engine | n/a | n/a | n/a | n/a | X |  |
 | 16 Piston Engine | X | n/a | X | n/a | n/a |  |
 | 17 Propeller | n/a | X | n/a | X | n/a |  |
 | 50 Essential Principles of Armament | X | X | n/a | n/a | n/a |  |
-| 51 Weapon Stores System | * | * | * | * | * | * |
+| 51 [nome] | * | * | * | * | * | * |
 | 52 Operational Attack Systems | * | * | * | * | * | * |
 | 53 Surveillance and Electronic Warfare | * | * | * | * | * | * |
 | 54 Crew Safety | * | * | * | * | * | * |
@@ -2587,17 +2589,17 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 2.3 Thermodynamics |  |  |
 | (a) Temperature; | 2 | 2 |
 | (b) Heat. | 1 | 2 |
-| 2.4 Optics (Light) | - | 2 |
+| 2.4 [nome] (Light) | - | 2 |
 | 2.5 Wave Motion and Sound | - | 2 |
 
 | Module 3. Electrical Fundamentals | A | B1B2 |
 | --- | --- | --- |
 | 3.1 Electron Theory | 1 | 1 |
-| 3.2 Static Electricity and Conduction | 1 | 2 |
+| 3.2 [nome] and Conduction | 1 | 2 |
 | 3.3 Electrical Terminology | 1 | 2 |
-| 3.4 Generation of Electricity | 1 | 1 |
-| 3.5 DC Sources of Electricity | 1 | 2 |
-| 3.6 DC Circuits | 1 | 2 |
+| 3.4 Generation of [nome] | 1 | 1 |
+| 3.5 DC Sources of [nome] | 1 | 2 |
+| 3.6 DC [nome] | 1 | 2 |
 | 3.7 Resistance/Resistor |  |  |
 | (a) Resistance; | - | 2 |
 | (b) Resistors. | - | 1 |
@@ -2609,7 +2611,7 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 3.11 Inductance/Inductor | - | 2 |
 | 3.12 DC Motor/Generator Theory | - | 2 |
 | 3.13 AC Theory | 1 | 2 |
-| 3.14 Resistive (R), Capacitive (C) and Inductive (L) Circuits | - | 2 |
+| 3.14 Resistive (R), Capacitive (C) and Inductive (L) [nome] | - | 2 |
 | 3.15 Transformers | - | 2 |
 | 3.16 Filters | - | 1 |
 | 3.17 AC Generators | - | 2 |
@@ -2624,10 +2626,10 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 4.1.2 Transistors |  |  |  |
 | (a) Description and characteristics; | - | 1 | 2 |
 | (b) Construction and operation. | - | - | 2 |
-| 4.1.3 Integrated Circuits |  |  |  |
+| 4.1.3 Integrated [nome] |  |  |  |
 | (a) Basic description and operation; | - | 1 | 2 |
 | (b) Description and operation. | - | - | 2 |
-| 4.2 Printed Circuit Boards | - | 1 | 2 |
+| 4.2 [nome] | - | 1 | 2 |
 | 4.3 Servomechanisms |  |  |  |
 | (a) Principles; | - | 1 | 2 |
 | (b) Construction operation and use. | - | - | 2 |
@@ -2638,18 +2640,18 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 5.2 Numbering Systems | - | 1 | 2 |
 | 5.3 Data Conversion | - | 1 | 2 |
 | 5.4 Data Buses | - | 2 | 2 |
-| 5.5 Logic Circuits |  |  |  |
+| 5.5 [nome] |  |  |  |
 | (a) Identification and applications; | - | 2 | 2 |
 | (b) Interpretation of logic diagrams. | - | - | 2 |
-| 5.6 Basic Computer Structure |  |  |  |
+| 5.6 Basic Computer [nome] |  |  |  |
 | (a) Computer terminology and technology; | 1 | 2 | 2 |
 | (b) Computer operation. | - | - | 2 |
 | 5.7 Microprocessors | - | - | 2 |
-| 5.8 Integrated Circuits | - | - | 2 |
+| 5.8 Integrated [nome] | - | - | 2 |
 | 5.9 Multiplexing | - | - | 2 |
-| 5.10 Fibre Optics | - | 1 | 2 |
+| 5.10 [nome] | - | 1 | 2 |
 | 5.11 Electronic Displays | 1 | 2 | 2 |
-| 5.12 Electrostatic Sensitive Devices | 1 | 2 | 2 |
+| 5.12 [nome] | 1 | 2 | 2 |
 | 5.13 Software Management Control | - | 2 | 2 |
 | 5.14 Electromagnetic Environment | - | 2 | 2 |
 | 5.15 Typical Electronic/Digital Aircraft Systems | 1 | 1 | 1 |
@@ -2696,7 +2698,7 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 7.4 Intentionally left in blank | - | - | - |
 | 7.5 Engineering Drawings, Diagrams and Standards | 1 | 2 | 2 |
 | 7.6 Fits and Clearances | 1 | 2 | 1 |
-| 7.7 Electrical Wiring Interconnection System (EWIS) | 1 | 3 | 3 |
+| 7.7 [nome] System (EWIS) | 1 | 3 | 3 |
 | 7.8 Riveting | 1 | 2 | - |
 | 7.9 Pipes and Hoses | 1 | 2 | - |
 | 7.10 Springs | 1 | 2 | - |
@@ -2718,17 +2720,17 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | (c) Non-destructive inspection techniques; | - | 2 | 1 |
 | (d) Disassembly and re-assembly techniques; | 2 | 2 | 2 |
 | (e) Trouble shooting techniques. | - | 2 | 2 |
-| 7.19 Abnormal Events |  |  |  |
+| 7.19 [nome] |  |  |  |
 | (a) Inspections following lightning strikes and HIRF penetration; | 2 | 2 | 2 |
 | (b) Inspections following abnormal events such as heavy landings and flight through turbulence. | 2 | 2 | - |
 | 7.20 Maintenance Procedures | 1 | 2 | 2 |
 | 7.21 Documentation & communication | 1 | 2 | 2 |
-| 7.22M Armament SafetySafety principles and elements with armed aircraft, ammunitions;Safety aspects of canopy, ejection seat and other pyrotechnic devices. | 2 | 2 | 2 |
+| 7.22M [nome] principles and elements with armed aircraft, ammunitions;Safety aspects of canopy, ejection seat and other pyrotechnic devices. | 2 | 2 | 2 |
 
-| Module 8. Basic Aerodynamics | A | B1B2 |
+| Module 8. Basic [nome] | A | B1B2 |
 | --- | --- | --- |
-| 8.1 Physics of the AtmosphereInternational Standard Atmosphere (ISA), application to aerodynamics. | 1 | 2 |
-| 8.2 Aerodynamics | 1 | 2 |
+| 8.1 Physics of the [nome] (ISA), application to aerodynamics. | 1 | 2 |
+| 8.2 [nome] | 1 | 2 |
 | 8.3 Theory of Flight | 1 | 2 |
 | 8.4 High-speed airflow | 1 | 2 |
 | 8.5 Flight Stability and Dynamics | 1 | 2 |
@@ -2744,13 +2746,13 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 9.7 Communication | 2 |
 | 9.8 Human Error | 2 |
 | 9.9 Safety management | 2 |
-| 9.10 The ‘Dirty Dozen’ and risk mitigation | 2 |
+| 9.10 The ‘[nome]’ and risk mitigation | 2 |
 
 | Module 10A. Aviation Legislation (Civil) | A | B1B2 |
 | --- | --- | --- |
 | 10.1 Regulatory Framework | 1 | 1 |
 | 10.2 Certifying Staff - Maintenance | 2 | 2 |
-| 10.3 Approved Maintenance Organisations | 2 | 2 |
+| 10.3 [nome] | 2 | 2 |
 | 10.4 Independent certifying staff | - | 3 |
 | 10.5 Air operations | 1 | 2 |
 | 10.6 Certification of aircraft, parts and appliances | 2 | 2 |
@@ -2761,27 +2763,27 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 
 | Module 10B. Aviation Legislation (Military) | A | B1 B2 |
 | --- | --- | --- |
-| 10.1 Regulatory Framework Role of:The NATO Aviation Committee - Airworthines Advisiory Group (AWAG);The European Defence Agency - MAWA Forum;The National Aeronautical Authority (AAN);EMAR framework;NATO Airworthiness Policy;NATO Airworthiness Recognition Process;AAN Regulations;Regulations No. 431/2016 - 6 May, Regulation for Aviation Maintenance, regarding Airworthiness in the National Defence Domain;Relationship between PMAR 145, PMAR 66, PMAR 21, PMAR M/CAMO, PMAR 147. | 1 | 1 |
+| 10.1 [nome] of:The NATO Aviation Committee - [nome] (AWAG);The European Defence Agency - MAWA Forum;The National Aeronautical Authority (AAN);EMAR framework;NATO Airworthiness Policy;NATO Airworthiness Recognition Process;[nome];Regulations No. 431/2016 - 6 May, Regulation for Aviation Maintenance, regarding [nome] in the National Defence Domain;Relationship between PMAR 145, PMAR 66, PMAR 21, PMAR M/CAMO, PMAR 147. | 1 | 1 |
 | 10.2 Certifying Staff - MaintenanceDeep understanding of PMAR 66 maintenance licences with the associated privileges and authorisations, and how to exercise them properly. | 2 | 2 |
-| 10.3 Approved Maintenance OrganisationsUnderstanding of PMAR 145 | 2 | 2 |
+| 10.3 [nome] of PMAR 145 | 2 | 2 |
 | 10.4 Intentionally left in blank | - | 3 |
 | 10.5 Air operationsOperating Authority’s responsibilities, in particular regarding continuing airworthiness and maintenance;Aircraft Maintenance Programme;MEL/CDL or National equivalent; Documents to be carried on board; Aircraft placarding (markings). | 1 | 2 |
-| 10.6 Certification of aircraft, parts and appliancesGeneral understanding of PMAR 21 and airworthiness codes/criteria;Military Type-Certificates; Military Restricted Type-Certificates; Military Supplemental Type-Certificates; Military Certificates Of Airworthiness; Military Restricted Certificates Of Airworthiness; Military Permit To Fly;National Certificate of Registration;Weight & Balance;National Noise Certificate if required. | 2 | 2 |
-| 10.7 Continuing airworthinessUnderstanding of PMAR 21 provisions related to continuing airworthiness; Understanding of PMAR M;Maintenance Programmes, Maintenance checks and inspections;Airworthiness Directives;Service Bulletins, manufacturers’ service information;Modifications and repairs;Maintenance documentation: maintenance manuals, structural repair manual, illustrated parts catalogue, etc;Master Minimum Equipment Lists, Minimum Equipment List and Dispatch Deviation Lists or National equivalent;Continuing airworthiness;Minimum equipment requirements - Test flights; Maintenance and dispatch requirements. | 2 | 2 |
+| 10.6 Certification of aircraft, parts and appliancesGeneral understanding of PMAR 21 and airworthiness codes/criteria;Military Type-Certificates; Military Restricted Type-Certificates; Military Supplemental Type-Certificates; Military Certificates Of [nome]; Military [nome]; Military [nome];National Certificate of Registration;Weight & Balance;National Noise Certificate if required. | 2 | 2 |
+| 10.7 Continuing airworthinessUnderstanding of PMAR 21 provisions related to continuing airworthiness; Understanding of PMAR M;Maintenance Programmes, Maintenance checks and inspections;[nome];Service Bulletins, manufacturers’ service information;Modifications and repairs;Maintenance documentation: maintenance manuals, structural repair manual, illustrated parts catalogue, etc;Master Minimum Equipment [nome], Minimum Equipment List and [nome] or National equivalent;Continuing airworthiness;Minimum equipment requirements - Test flights; Maintenance and dispatch requirements. | 2 | 2 |
 | 10.8 Oversight principles in continuing airworthiness | 1 | 1 |
 | 10.9 Intentionally left in blank | - | - |
 | 10.10 Cybersecurity in aviation maintenanceRegulation on the introduction of organisation requirements for the management of information security risks related to aeronautical information systems used in military aviation. | 1 | 1 |
 
-| Module 11. Aeroplane Aerodynamics, Structures and Systems | A1 | A2 | B1.1 | B1.2 |
+| Module 11. [nome], Structures and Systems | A1 | A2 | B1.1 | B1.2 |
 | --- | --- | --- | --- | --- |
 | 11.1 Theory of Flight |  |  |  |  |
-| (a) Aeroplane Aerodynamics and Flight Controls | 1 | 1 | 2 | 2 |
-| (b) Aeroplane, other aerodynamic devices. | 1 | 1 | 2 | 2 |
-| 11.2 Airframe Structures (System 51) |  |  |  |  |
+| (a) [nome] and Flight Controls | 1 | 1 | 2 | 2 |
+| (b) [nome], other aerodynamic devices. | 1 | 1 | 2 | 2 |
+| 11.2 [nome] (System 51) |  |  |  |  |
 | (a) General conceps; | 2 | 2 | 2 | 2 |
-| (b) Airworthiness requirements for structural strength; | 2 | 2 | 2 | 2 |
+| (b) [nome] requirements for structural strength; | 2 | 2 | 2 | 2 |
 | (c) Construction methods. | 1 | 1 | 2 | 2 |
-| 11.3 Airframe Structures - Aeroplanes |  |  |  |  |
+| 11.3 [nome] - Aeroplanes |  |  |  |  |
 | 11.3.1 Fuselage, doors, windows (System 52/53/56) |  |  |  |  |
 | (a) Construction principles; | 1 | 1 | 2 | 2 |
 | (b) Airborne towing devices; | 1 | 1 | 1 | 1 |
@@ -2790,8 +2792,8 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 11.3.3 Stabilisers (System 55) | 1 | 1 | 2 | 2 |
 | 11.3.4 Flight Control Surfaces (System 55/57) | 1 | 1 | 2 | 2 |
 | 11.3.5 Nacelles/Pylons (System 54) | 1 | 1 | 2 | 2 |
-| 11.4 Air Conditioning and Cabin Pressurisation (System 21) |  |  |  |  |
-| (a) Pressurisation; | 1 | 1 | 3 | 3 |
+| 11.4 Air Conditioning and [nome] (System 21) |  |  |  |  |
+| (a) [nome]; | 1 | 1 | 3 | 3 |
 | (b) Air supply; | 1 | - | 3 | - |
 | (c) Air Conditioning; | 1 | - | 3 | - |
 | (d) Safety and warning devices; | 1 | 1 | 3 | 3 |
@@ -2800,9 +2802,9 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 11.5 Instruments/Avionic Systems |  |  |  |  |
 | 11.5.1 Instrument Systems (System 31) | 1 | 1 | 2 | 2 |
 
-| Module 11. Aeroplane Aerodynamics, Structures dnd Systems | A1 | A2 | B1.1 | B1.2 |
+| Module 11. [nome], Structures dnd Systems | A1 | A2 | B1.1 | B1.2 |
 | --- | --- | --- | --- | --- |
-| 11.5.2 Avionic SystemsFundamentals of system lay-outs and operation of:Auto Flight (System 22);Communications (System 23);Navigation Systems (System 34). | 1 | 1 | 1 | 1 |
+| 11.5.2 [nome] of system lay-outs and operation of:Auto Flight (System 22);Communications (System 23);Navigation Systems (System 34). | 1 | 1 | 1 | 1 |
 | 11.6 Electrical Power (System 24) | 1 | 1 | 3 | 3 |
 | 11.7 Equipment and Furnishings (System 25) |  |  |  |  |
 | (a) Emergency equipment; | 2 | 2 | 2 | 2 |
@@ -2826,13 +2828,13 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | (a) System description; | 1 | 1 | 3 | 3 |
 | (b) System operation (1); | 1 | 1 | 3 | 3 |
 | (c) System operation (2). | 1 | - | 3 | - |
-| 11.12 Ice and Rain Protection (System 30) |  |  |  |  |
+| 11.12 Ice and [nome] (System 30) |  |  |  |  |
 | (a) Principles; | 1 | 1 | 3 | 3 |
 | (b) De-icing; | 1 | 1 | 3 | 3 |
 | (c) Anti-icing; | 1 | - | 3 | - |
 | (d) Wiper systems; | 1 | 1 | 3 | 3 |
 | (e) Rain repellent systems. | 1 | - | 3 | - |
-| 11.13 Landing Gear (System 32) |  |  |  |  |
+| 11.13 Landing [nome] (System 32) |  |  |  |  |
 | (a) Description; | 2 | 2 | 3 | 3 |
 | (b) System operation; | 2 | 2 | 3 | 3 |
 | (c) Air-ground sensing; | 2 | - | 3 | - |
@@ -2853,13 +2855,13 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 11.20 Cabin Systems (System 44) | 1 | - | 2 | - |
 | 11.21 Information Systems (System 46) | 1 | - | 2 | - |
 
-| Module 12. Helicopter Aerodynamics, Structures dnd Systems | A3A4 | B1.3B1.4 |
+| Module 12. Helicopter [nome], Structures dnd Systems | A3A4 | B1.3B1.4 |
 | --- | --- | --- |
-| 12.1 Theory of Flight - Rotary Wing Aerodynamics | 1 | 2 |
+| 12.1 Theory of Flight - [nome] | 1 | 2 |
 | 12.2 Flight Control Systems (System 67) | 2 | 3 |
 | 12.3 Blade Tracking and Vibration Analysis (System 18) | 1 | 3 |
 | 12.4 Transmission | 1 | 3 |
-| 12.5 Airframe Structures |  |  |
+| 12.5 [nome] |  |  |
 | (a) General concepts; | 2 | 2 |
 | (b) Construction methods of the principal elements. | 1 | 2 |
 | 12.6 Air Conditioning (System 21) |  |  |
@@ -2867,7 +2869,7 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 12.6.2 Air conditioning. | 1 | 3 |
 | 12.7 Instruments/Avionic Systems |  |  |
 | 12.7.1 Instrument Systems (System 31); | 1 | 2 |
-| 12.7.2 Avionic SystemsFundamentals of system layouts and operation of:Auto Flight (System 22);Communications (System 23);Navigation Systems (System 34). | 1 | 1 |
+| 12.7.2 [nome] of system layouts and operation of:Auto Flight (System 22);Communications (System 23);Navigation Systems (System 34). | 1 | 1 |
 | 12.8 Electrical Power (System 24) | 1 | 3 |
 | 12.9 Equipment and Furnishings (System 25) |  |  |
 | (a) Emergency equipment requirements;Seats, harnesses and belts; Lifting systems; | 2 | 2 |
@@ -2877,8 +2879,8 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | (b) Portable fire extinguishers. | 1 | 1 |
 | 12.11 Fuel Systems (System 28) | 1 | 3 |
 | 12.12 Hydraulic Power (System 29) | 1 | 3 |
-| 12.13 Ice and Rain Protection (System 30) | 1 | 3 |
-| 12.14 Landing Gear (System 32) |  |  |
+| 12.13 Ice and [nome] (System 30) | 1 | 3 |
+| 12.14 Landing [nome] (System 32) |  |  |
 | (a) System description and operation; | 2 | 3 |
 | (b) Sensors. | 2 | 3 |
 | 12.15 Lights (System 33) | 2 | 3 |
@@ -2889,12 +2891,12 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 12.18 On Board Maintenance Systems (System 45)Central maintenance computers; Data loading system;Electronic library system. | 1 | 2 |
 | 12.19 Information Systems (System 46) | 1 | 2 |
 
-| Module 13. Aircraft Aerodynamics, Structures dnd Systems | B2 |
+| Module 13. Aircraft [nome], Structures dnd Systems | B2 |
 | --- | --- |
 | 13.1 Theory of Flight |  |
-| (a) Aeroplane Aerodynamics and Flight Controls; | 1 |
-| (b) Rotary Wing Aerodynamics. | 1 |
-| 13.2 Structures - General Concepts (System 51) |  |
+| (a) [nome] and Flight Controls; | 1 |
+| (b) [nome]. | 1 |
+| 13.2 [nome] - General Concepts (System 51) |  |
 | (a) General concept; | 2 |
 | (b) Fundamentals of structural systems. | 1 |
 | 13.3 Autoflight (System 22) |  |
@@ -2913,8 +2915,8 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 13.8 Instruments (System 31) | 3 |
 | 13.9 Lights (System 33) | 3 |
 | 13.10 On Board Maintenance Systems (System 45) | 3 |
-| 13.11 Air Conditioning and Cabin Pressurisation (System 21) |  |
-| (a) Pressurisation; | 3 |
+| 13.11 Air Conditioning and [nome] (System 21) |  |
+| (a) [nome]; | 3 |
 | (b) Air supply; | 1 |
 | (c) Air Conditioning; | 3 |
 | (d) Safety and warning devices. | 3 |
@@ -2931,13 +2933,13 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | (a) System description; | 1 |
 | (b) System operation (1); | 3 |
 | (c) System operation (2). | 3 |
-| 13.15 Ice and Rain Protection (System 30) |  |
+| 13.15 Ice and [nome] (System 30) |  |
 | (a) Principles; | 2 |
 | (b) De-icing; | 3 |
 | (c) Anti-icing; | 2 |
 | (d) Wiper systems; | 1 |
 | (e) Rain repellent systems. | 1 |
-| 13.16 Landing Gear (System 32) |  |
+| 13.16 Landing [nome] (System 32) |  |
 | (a) Description; | 1 |
 | (b) System operation; | 3 |
 | (c) Air-ground sensing; | 3 |
@@ -2952,10 +2954,10 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 
 | Module 14. Propulsion | B2 |
 | --- | --- |
-| 14.1 Turbine Engines |  |
-| (a) Turbine engines; | 1 |
+| 14.1 [nome] |  |
+| (a) [nome] engines; | 1 |
 | (b) Auxiliary power units (APUs); | 1 |
-| (c) Piston engines; | 1 |
+| (c) [nome] engines; | 1 |
 | (d) Electric and hybrid engines; | 2 |
 | (e) Engine control. | 2 |
 | 14.2 Electric/electronic engine indication systems | 2 |
@@ -2966,7 +2968,7 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | --- | --- | --- |
 | 15.1 Fundamentals | 1 | 2 |
 | 15.2 Engine Performance | - | 2 |
-| 15.3 Inlet | 2 | 2 |
+| 15.3 [nome] | 2 | 2 |
 | 15.4 Compressors | 1 | 2 |
 | 15.5 Combustion Section | 1 | 2 |
 | 15.6 Turbine Section | 2 | 2 |
@@ -2979,10 +2981,10 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 15.13 Starting and Ignition Systems | 1 | 2 |
 | 15.14 Engine Indication Systems | 1 | 2 |
 | 15.15 Alternate turbine constructions | - | 1 |
-| 15.16 Turboprop Engines | 1 | 2 |
-| 15.17 Turboshaft Engines | 1 | 2 |
+| 15.16 [nome] | 1 | 2 |
+| 15.17 [nome] | 1 | 2 |
 | 15.18 Auxiliary Power Units (APUs) | 1 | 2 |
-| 15.19 Powerplant Installation | 1 | 2 |
+| 15.19 [nome] | 1 | 2 |
 | 15.20 Fire Protection Systems | 1 | 2 |
 | 15.21 Engine Monitoring and Ground Operation | 1 | 3 |
 | 15.22 Engine Storage and Preservation | - | 2 |
@@ -3002,7 +3004,7 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 16.8 Lubricants and Fuels | 1 | 2 |
 | 16.9 Lubrication Systems | 1 | 2 |
 | 16.10 Engine Indication Systems | 1 | 2 |
-| 16.11 Powerplant Installation | 1 | 2 |
+| 16.11 [nome] | 1 | 2 |
 | 16.12 Engine Monitoring and Ground Operation | 1 | 3 |
 | 16.13 Engine Storage and Preservation | - | 2 |
 | 16.14 Alternative piston engine constructions | 1 | 1 |
@@ -3012,8 +3014,8 @@ Qualification on basic subjects for each MAML category or subcategory should be 
 | 17.1 Fundamentals | 1 | 2 |
 | 17.2 Propeller Construction | 1 | 2 |
 | 17.3 Propeller Pitch Control | 1 | 2 |
-| 17.4 Propeller Synchronising | - | 2 |
-| 17.5 Propeller Ice Protection | 1 | 2 |
+| 17.4 [nome] | - | 2 |
+| 17.5 [nome] | 1 | 2 |
 | 17.6 Propeller Maintenance | 1 | 3 |
 | 17.7 Propeller Storage and Preservation | 1 | 2 |
 
@@ -3022,7 +3024,7 @@ Modules 50 - 55: Military-Specific Systems
 | Module 50. Principles of Armament | A | B1 | B2 |
 | --- | --- | --- | --- |
 | 50.1 Essential principles of Armament |  |  |  |
-| (a) Propellants and explosives;Pyrotechnics (including Flares);Stores loading/unloading (to include chaff and flares) including hang-up and misfire; Ammunitions transportation;Air-to-air missile;Air-to-ground missile;Air-to-sea missile;Aerial torpedo;Bombs (freefall and guided). | 1 | 1 | 1 |
+| (a) Propellants and explosives;Pyrotechnics (including Flares);[nome] loading/unloading (to include chaff and flares) including hang-up and misfire; Ammunitions transportation;Air-to-air missile;Air-to-ground missile;Air-to-sea missile;Aerial torpedo;Bombs (freefall and guided). | 1 | 1 | 1 |
 | (b) Missile guidance methods: radar, infrared, electro-optical, passive anti-radiation;Missile warheads and detonation mechanisms;Guided weapon (missiles) aerodynamics and flight controls; | 1 | 1 | 1 |
 | (c) Storage, de-stocking and ammunitions assembly;Documents for storage, release and transportation of explosive items and firearms and explosive regulations. | 1 | 1 | 1 |
 
@@ -3036,7 +3038,7 @@ Modules 50 - 55: Military-Specific Systems
 | --- | --- | --- | --- |
 | 52.1 Attack System Management (System 39) |  |  |  |
 | Architecture, management;Attack system functions;General rules of man-machine communication; | - | 2 | 3 |
-| Stores management hardware and software; Attack system resources, contributing resources; Role during mission phases.Digital Networks, hardware and software, other information networks, network for video signals, network for blanking signals, MIL-STD-1553B (STANAG 3838 and STANAG 3910), MIL-STD1773; |  |  |  |
+| [nome] management hardware and software; Attack system resources, contributing resources; [nome] during mission phases.Digital Networks, hardware and software, other information networks, network for video signals, network for blanking signals, MIL-STD-1553B (STANAG 3838 and STANAG 3910), MIL-STD1773; |  |  |  |
 | 52.1 Attack System Management (System 40) |  |  |  |
 | Air-to-air functions: fire control functions, bullet gun firing, short range, medium range or beyond visual range missiles firing, air-to-air management after weapons launch, management of onboard guidance;Air-to-surface functions, Air-to-sea functions;Information exchange and cooperation;Navigational functions, localisation, flight management, approach and landing management;Nap of the earth flight: terrain following and obstacle avoidance management;Self protection: defensive manoeuvers and tactics elaboration against threats;Identification: aerial and surface objects identification based on autonomous and external identification means. | - | 2 | 3 |
 | 52.3 Cross-technical attack functions (System 42) |  |  |  |
@@ -3055,7 +3057,7 @@ Modules 50 - 55: Military-Specific Systems
 | Module 54. Crew Safety | A | B1 | B2 |
 | --- | --- | --- | --- |
 | 54.1 Crew escape and safety (System 95) |  |  |  |
-| Ejection seats;Escape hatches/canopy, Miniature Detonating Cord (MDC); Global survival kits; Impact protection. | 2 | 3 | 2 |
+| Ejection seats;Escape hatches/canopy, [nome] (MDC); Global survival kits; Impact protection. | 2 | 3 | 2 |
 
 | Module 55. Military Communication Systems | A | B1 | B2 |
 | --- | --- | --- | --- |
@@ -3204,7 +3206,7 @@ Category B1: 44 multi-choice and 0 essay question. Time allowed 55 minutes.
 
 Category B2: 44 multi-choice and 0 essay question. Time allowed 55 minutes.
 
-2.12 - Module 11 - Aeroplane Aerodynamics, Structures dnd Systems
+2.12 - Module 11 - [nome], Structures dnd Systems
 
 Category A1: 111 multi-choice and 0 essay questions. Time allowed 139 minutes.
 
@@ -3214,13 +3216,13 @@ Category B1.1: 144 multi-choice and 0 essay questions. Time allowed 180 minutes.
 
 Category B1.2: 100 multi-choice and 0 essay questions. Time allowed 125 minutes.
 
-2.13 - Module 12 - Helicopter Aerodynamics, Structures and Systems:
+2.13 - Module 12 - Helicopter [nome], Structures and Systems:
 
 Category A: 100 multi-choice and 0 essay questions. Time allowed 125 minutes.
 
 Category B1.3 and B1.4: 128 multi-choice and 0 essay questions. Time allowed 160 minutes.
 
-2.14 - Module 13 - Aircraft Aerodynamics, Structures dnd Systems
+2.14 - Module 13 - Aircraft [nome], Structures dnd Systems
 
 Category B2: 188 multi-choice and 0 essay questions. Time allowed 235 minutes.
 
@@ -3340,7 +3342,7 @@ Having completed the Military Aircraft Type Training requirements for the aircra
 
 The three levels listed below define the objectives, the depth of training and the level of knowledge that the training is intended to achieve.
 
-Level 1: A brief overview of the airframe, systems and powerplant as outlined in the Systems Description Section of the Aircraft Maintenance Manual/Instructions for Continuing Airworthiness.
+Level 1: A brief overview of the airframe, systems and powerplant as outlined in the Systems Description Section of the Aircraft Maintenance Manual/Instructions for [nome].
 
 Course objectives: Upon completion of Level 1 training, the student will be able to:
 
@@ -3368,7 +3370,7 @@ Course objectives: In addition to the information contained in the Level 1 train
 
 (e) Explain the normal functioning of each major system, including terminology and nomenclature;
 
-(f) Perform the procedures for servicing associated with the aircraft for the following systems: Fuel, Power Plants, Hydraulics, Landing Gear, Water/Waste, and Oxygen;
+(f) Perform the procedures for servicing associated with the aircraft for the following systems: Fuel, Power Plants, Hydraulics, Landing [nome], Water/Waste, and Oxygen;
 
 (g) Demonstrate proficiency in interpretation of crew reports and onboard reporting systems (minor troubleshooting) and determine aircraft airworthiness per the MEL/CDL or National equivalent;
 
@@ -3475,7 +3477,7 @@ The training syllabus shall be focused on mechanical and electrical aspects for 
 
 If it exists, the minimum syllabus of the operational suitability data (OSD).
 
-| Chapters | Aeroplanes turbine | Aeroplanes piston | Helicopters turbine | Helicopters piston | Avionics |  |  |  |  |  |
+| [nome] | Aeroplanes turbine | Aeroplanes piston | Helicopters turbine | Helicopters piston | Avionics |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | B1 | C | B1 | C | B1 | C | B1 | C | B2 |  |  |
 |  | Introduction module: |  |  |  |  |  |  |  |  |  |
@@ -3492,17 +3494,17 @@ If it exists, the minimum syllabus of the operational suitability data (OSD).
 |  | Helicopters: |  |  |  |  |  |  |  |  |  |
 | 18 | Vibration and Noise Analysis (Blade tracking) | - | - | - | - | 3 | 1 | 3 | 1 | - |
 | 25 | Emergency Flotation Equipment | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
-| 53 | Airframe Structure (Helicopter) | - | - | - | - | 3 | 1 | 3 | 1 | - |
-| 60 | Standard Practices Rotor | - | - | - | - | 3 | 1 | 3 | 1 | - |
+| 53 | [nome] (Helicopter) | - | - | - | - | 3 | 1 | 3 | 1 | - |
+| 60 | Standard Practices [nome] | - | - | - | - | 3 | 1 | 3 | 1 | - |
 | 62 | Rotors | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
 | 62A | Rotors - Monitoring and indicating | - | - | - | - | 3 | 1 | 3 | 1 | 3 |
 | 63 | Rotor Drives | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
 | 63A | Rotor Drives - Monitoring and indicating | - | - | - | - | 3 | 1 | 3 | 1 | 3 |
-| 64 | Tail Rotor | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
+| 64 | [nome] | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
 | 64A | Tail rotor - Monitoring and indicating | - | - | - | - | 3 | 1 | 3 | 1 | 3 |
-| 65 | Tail Rotor Drive | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
-| 65A | Tail Rotor Drive - Monitoring and indicating | - | - | - | - | 3 | 1 | 3 | 1 | 3 |
-| 66 | Folding Blades/Pylon | - | - | - | - | 3 | 1 | 3 | 1 | - |
+| 65 | [nome] | - | - | - | - | 3 | 1 | 3 | 1 | 1 |
+| 65A | [nome] - Monitoring and indicating | - | - | - | - | 3 | 1 | 3 | 1 | 3 |
+| 66 | [nome]/Pylon | - | - | - | - | 3 | 1 | 3 | 1 | - |
 | 67 | Rotors Flight Control | - | - | - | - | 3 | 1 | 3 | 1 | - |
 |  | Airframe structures: |  |  |  |  |  |  |  |  |  |
 | 51 | Standard practices and structures (damage classification, assessment and repair) | 3 | 1 | 3 | 1 | - | - | - | - | 1 |
@@ -3516,7 +3518,7 @@ If it exists, the minimum syllabus of the operational suitability data (OSD).
 |  | Airframe systems: |  |  |  |  |  |  |  |  |  |
 | 21 | Air Conditioning | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
 | 21A | Air Supply | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
-| 21B | Pressurisation | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 21B | [nome] | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
 | 21C | Safety and Warning Devices | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
 | 22 | Autoflight | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
 | 23 | Communications | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
@@ -3530,11 +3532,11 @@ If it exists, the minimum syllabus of the operational suitability data (OSD).
 | 28A | Fuel Systems - Monitoring and indicating | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
 | 29 | Hydraulic Power | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
 | 29A | Hydraulic Power - Monitoring and indicating | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 30 | Ice and Rain Protection | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 30 | Ice and [nome] | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
 | 31 | Indicating/Recording Systems | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
 | 31A | Instrument Systems | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
-| 32 | Landing Gear | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
-| 32A | Landing Gear - Monitoring and indicating | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+| 32 | Landing [nome] | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 2 |
+| 32A | Landing [nome] - Monitoring and indicating | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
 | 33 | Lights | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
 | 34 | Navigation | 2 | 1 | 2 | 1 | 2 | 1 | 2 | 1 | 3 |
 | 35 | Oxygen | 3 | 1 | 3 | 1 | - | - | - | - | 2 |
@@ -3552,14 +3554,14 @@ If it exists, the minimum syllabus of the operational suitability data (OSD).
 | 47 | Nitrogen generation system | 3 | 1 | 3 | 1 | - | - | - | - | 2 |
 | 48 | In-Flight refueling tanker | 3 | 1 | - | - | 3 | 1 | - | - | 2 |
 | 48A | In-Flight refueling tanker - Monitoring and Indicating | 3 | 1 | - | - | 3 | 1 | - | - | 3 |
-| 50 | Cargo and Accessory Compartments | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 1 |
+| 50 | Cargo and [nome] | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 1 |
 | 55/57 | Flight Control Surfaces (All) | 3 | 1 | 3 | 1 | - | - | - | - | 1 |
 |  | Turbine Engine: |  |  |  |  |  |  |  |  |  |
-| 70 | Standard Practices - Engines | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
-| 70A | Constructional arrangement and operation (Installation Inlet, Compressors, Combustion Section, Turbine Section, Bearings and Seals, Lubrication Systems). | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
+| 70 | Standard Practices - [nome] | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
+| 70A | Constructional arrangement and operation ([nome], Compressors, Combustion Section, Turbine Section, Bearings and Seals, Lubrication Systems). | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
 | 70B | Engine Performance | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
 | 71 | Powerplant | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
-| 72 | Engine Turbine/Turbo Prop/Ducted Fan/Unducted fan | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
+| 72 | Engine [nome]/[nome]/[nome]/Unducted fan | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
 | 73 | Engine Fuel and Control | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
 | 73A | FADEC | 3 | 1 | - | - | 3 | 1 | - | - | 3 |
 | 74 | Ignition | 3 | 1 | - | - | 3 | 1 | - | - | 3 |
@@ -3570,13 +3572,13 @@ If it exists, the minimum syllabus of the operational suitability data (OSD).
 | 79 | Oil | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
 | 80 | Starting | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
 | 82 | Water Injections | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
-| 83 | Accessory Gear Boxes | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
-| 84 | Propulsion Augmentation | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
+| 83 | [nome] | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
+| 84 | [nome] | 3 | 1 | - | - | 3 | 1 | - | - | 1 |
 |  | Auxiliary Power Units (APUs): |  |  |  |  |  |  |  |  |  |
 | 49 | Auxiliary Power Units (APUs) | 3 | 1 | - | - | 3 | 1 | - | - | 2 |
 |  | Piston Engine: |  |  |  |  |  |  |  |  |  |
-| 70 | Standard Practices - Engines | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
-| 70A | Constructional arrangement and operation (Installation, Carburettors, Fuel injection systems, Induction, Exhaust and Cooling Systems, Supercharging/Turbocharging, Lubrication Systems). | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
+| 70 | Standard Practices - [nome] | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
+| 70A | Constructional arrangement and operation ([nome], Carburettors, Fuel injection systems, Induction, Exhaust and Cooling Systems, Supercharging/Turbocharging, Lubrication Systems). | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
 | 70B | Engine Performance | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
 | 71 | Powerplant | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
 | 73 | Engine Fuel and control | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
@@ -3588,16 +3590,16 @@ If it exists, the minimum syllabus of the operational suitability data (OSD).
 | 80 | Starting | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
 | 81 | Turbines | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
 | 82 | Water Injection | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
-| 83 | Accessory Gear boxes | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
-| 84 | Propulsion Augmentation | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
+| 83 | [nome] boxes | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
+| 84 | [nome] | - | - | 3 | 1 | - | - | 3 | 1 | 1 |
 |  | Propellers: |  |  |  |  |  |  |  |  |  |
 | 60A | Standard Practices - Propeller | 3 | 1 | 3 | 1 | - | - | - | - | 1 |
 | 61 | Propellers/Propulsion | 3 | 1 | 3 | 1 | - | - | - | - | 1 |
 | 61A | Propeller Construction | 3 | 1 | 3 | 1 | - | - | - | - | - |
 | 61B | Propeller Pitch Control | 3 | 1 | 3 | 1 | - | - | - | - | - |
-| 61C | Propeller Synchronising | 3 | 1 | 3 | 1 | - | - | - | - | 1 |
+| 61C | [nome] | 3 | 1 | 3 | 1 | - | - | - | - | 1 |
 | 61D | Propeller Electronic control | 3 | 1 | 3 | 1 | - | - | - | - | 3 |
-| 61E | Propeller Ice Protection | 3 | 1 | 3 | 1 | - | - | - | - | - |
+| 61E | [nome] | 3 | 1 | 3 | 1 | - | - | - | - | - |
 | 61F | Propeller Maintenance | 3 | 1 | 3 | 1 | - | - | - | - | 1 |
 |  | Military-Specific Systems: |  |  |  |  |  |  |  |  |  |
 | 92 | Radar | 2 | 1 | 2 | 1 | 2 | 1 | - | - | 3 |
@@ -3623,9 +3625,9 @@ Tasks to be completed shall be representative of the aircraft and systems both i
 
 If it exists, the minimum list of practical tasks of the operational suitability data (OSD).
 
-Glossary of the table: LOC: Location; FOT: Functional/Operational Test; SGH: Service and Ground Handling; R/I: Removal/Installation; MEL: Minimum Equipment List; TS: TroubleShooting.
+Glossary of the table: LOC: Location; FOT: Functional/Operational Test; SGH: Service and Ground Handling; R/I: Removal/[nome]; MEL: Minimum Equipment List; TS: TroubleShooting.
 
-| Chapters Chapters | B1/B2 | B1 | B2 |  |  |  |  |  |  |  |  |  |
+| [nome] | B1/B2 | B1 | B2 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LOC | FOT | SGH | R/I | MEL | TS | FOT | SGH | R/I | MEL | TS |  |  |
 | 05 | Introduction module: |  |  |  |  |  |  |  |  |  |  |  |
@@ -3642,17 +3644,17 @@ Glossary of the table: LOC: Location; FOT: Functional/Operational Test; SGH: Ser
 |  | Helicopters: |  |  |  |  |  |  |  |  |  |  |  |
 | 18 | Vibration and Noise Analysis (Blade tracking) | X/- | - | - | - | - | X | - | - | - | - | - |
 | 25 | Emergency Flotation Equipment | X/X | X | X | X | X | X | X | X | - | - | - |
-| 53 | Airframe Structure (Helicopter)Note: covered under Airframe structures |  |  |  |  |  |  |  |  |  |  |  |
-| 60 | Standard Practices Rotor - only type specific | X/X | - | X | - | - | - | - | X | - | - | - |
+| 53 | [nome] (Helicopter)Note: covered under Airframe structures |  |  |  |  |  |  |  |  |  |  |  |
+| 60 | Standard Practices [nome] - only type specific | X/X | - | X | - | - | - | - | X | - | - | - |
 | 62 | Rotors | X/- | - | X | X | - | X | - | - | - | - | - |
 | 62A | Rotors - Monitoring and indicating | X/X | X | X | X | X | X | - | - | X | - | X |
 | 63 | Rotor Drives | X/- | X | - | - | - | X | - | - | - | - | - |
 | 63A | Rotor Drives - Monitoring and indicating | X/X | X | - | X | X | X | - | - | X | - | X |
-| 64 | Tail Rotor | X/- | - | X | - | - | X | - | - | - | - | - |
+| 64 | [nome] | X/- | - | X | - | - | X | - | - | - | - | - |
 | 64A | Tail rotor - Monitoring and indicating | X/X | X | - | X | X | X | - | - | X | - | X |
-| 65 | Tail Rotor Drive | X/- | X | - | - | - | X | - | - | - | - | - |
-| 65A | Tail Rotor Drive - Monitoring and indicating | X/X | X | - | X | X | X | - | - | X | - | X |
-| 66 | Folding Blades/Pylon | X/- | X | X | - | - | X | - | - | - | - | - |
+| 65 | [nome] | X/- | X | - | - | - | X | - | - | - | - | - |
+| 65A | [nome] - Monitoring and indicating | X/X | X | - | X | X | X | - | - | X | - | X |
+| 66 | [nome]/Pylon | X/- | X | X | - | - | X | - | - | - | - | - |
 | 67 | Rotors Flight Control | X/- | X | X | - | X | X | - | - | - | - | - |
 |  | Airframe structures: |  |  |  |  |  |  |  |  |  |  |  |
 | 51 | Standard practices and structures (damage classification, assessment and repair) |  |  |  |  |  |  |  |  |  |  |  |
@@ -3665,7 +3667,7 @@ Glossary of the table: LOC: Location; FOT: Functional/Operational Test; SGH: Ser
 |  | Airframe systems: |  |  |  |  |  |  |  |  |  |  |  |
 | 21 | Air Conditioning | X/X | X | X | - | X | X | X | X | - | X | X |
 | 21A | Air Supply | X/X | X | - | - | - | - | X | - | - | - | - |
-| 21B | Pressurisation | X/X | X | - | - | X | X | X | - | - | X | X |
+| 21B | [nome] | X/X | X | - | - | X | X | X | - | - | X | X |
 | 21C | Safety and Warning Devices | X/X | - | X | - | - | - | - | X | - | - | - |
 | 22 | Autoflight | X/X | - | - | - | X | - | X | X | X | X | X |
 | 23 | Communications | X/X | - | X | - | X | - | X | X | X | X | X |
@@ -3679,11 +3681,11 @@ Glossary of the table: LOC: Location; FOT: Functional/Operational Test; SGH: Ser
 | 28A | Fuel Systems - Monitoring and indicating | X/X | X | - | - | - | - | X | - | X | - | X |
 | 29 | Hydraulic Power | X/X | X | X | X | X | X | X | X | - | X | - |
 | 29A | Hydraulic Power - Monitoring and indicating | X/X | X | - | X | X | X | X | - | X | X | X |
-| 30 | Ice and Rain Protection | X/X | X | X | - | X | X | X | X | - | X | X |
+| 30 | Ice and [nome] | X/X | X | X | - | X | X | X | X | - | X | X |
 | 31 | Indicating/Recording Systems | X/X | X | X | X | X | X | X | X | X | X | X |
 | 31A | Instrument Systems | X/X | X | X | X | X | X | X | X | X | X | X |
-| 32 | Landing Gear | X/X | X | X | X | X | X | X | X | X | X | - |
-| 32A | Landing Gear - Monitoring and indicating | X/X | X | - | X | X | X | X | - | X | X | X |
+| 32 | Landing [nome] | X/X | X | X | X | X | X | X | X | X | X | - |
+| 32A | Landing [nome] - Monitoring and indicating | X/X | X | - | X | X | X | X | - | X | X | X |
 | 33 | Lights | X/X | X | X | - | X | - | X | X | X | X | - |
 | 34 | Navigation | X/X | - | X | - | X | - | X | X | X | X | X |
 | 35 | Oxygen | X/- | X | X | X | - | - | X | X | - | - | - |
@@ -3701,14 +3703,14 @@ Glossary of the table: LOC: Location; FOT: Functional/Operational Test; SGH: Ser
 | 47 | Nitrogen generation system | X/X | X | X | X | X | X | X | - | - | - | X |
 | 48 | In-Flight refueling tanker | X/X | X | X | X | X | X | X | X | - | X | - |
 | 48A | In-Flight refueling tanker - Monitoring and Indicating | X/X | X | X | X | X | X | X | X | X | X | X |
-| 50 | Cargo and Accessory Compartments | X/X | - | X | - | - | - | - | - | - | - | - |
+| 50 | Cargo and [nome] | X/X | - | X | - | - | - | - | - | - | - | - |
 | 55/57 | Flight Control Surfaces | X/- | - | - | - | - | X | - | - | - | - | - |
 |  | Turbine Engine |  |  |  |  |  |  |  |  |  |  |  |
-| 70 | Standard Practices - Engines - only type particular | - | - | X | - | - | - | - | X | - | - | - |
-| 70A | Constructional arrangement and operation (Installation Inlet, Compressors, Combustion Section, Turbine Section, Bearings and Seals, Lubrication Systems). | X/X | - | - | - | - | - | - | - | - | - | - |
+| 70 | Standard Practices - [nome] - only type particular | - | - | X | - | - | - | - | X | - | - | - |
+| 70A | Constructional arrangement and operation ([nome], Compressors, Combustion Section, Turbine Section, Bearings and Seals, Lubrication Systems). | X/X | - | - | - | - | - | - | - | - | - | - |
 | 70B | Engine Performance | - | - | - | - | - | X | - | - | - | - | - |
 | 71 | Powerplant | X/- | X | X | - | - | - | - | X | - | - | - |
-| 72 | Engine Turbine/Turbo Prop/Ducted Fan/Unducted fan | X/- | - | - | - | - | - | - | - | - | - | - |
+| 72 | Engine [nome]/[nome]/[nome]/Unducted fan | X/- | - | - | - | - | - | - | - | - | - | - |
 | 73 | Engine Fuel and Control | X/X | X | - | - | - | - | - | - | - | - | - |
 | 73A | FADEC Systems | X/X | X | - | X | X | X | X | - | X | X | X |
 | 74 | Ignition | X/X | X | - | - | - | - | X | - | - | - | - |
@@ -3719,13 +3721,13 @@ Glossary of the table: LOC: Location; FOT: Functional/Operational Test; SGH: Ser
 | 79 | Oil | X/- | - | X | X | - | - | - | - | - | - | - |
 | 80 | Starting | X/- | X | - | - | X | X | - | - | - | - | - |
 | 82 | Water Injection | X/- | X | - | - | - | - | - | - | - | - | - |
-| 83 | Accessory Gear Boxes | X/- | - | X | - | - | - | - | - | - | - | - |
-| 84 | Propulsion Augmentation | X/- | X | - | - | - | - | - | - | - | - | - |
+| 83 | [nome] | X/- | - | X | - | - | - | - | - | - | - | - |
+| 84 | [nome] | X/- | X | - | - | - | - | - | - | - | - | - |
 |  | Auxiliary Power Units (APUs) |  |  |  |  |  |  |  |  |  |  |  |
 | 49 | Auxiliary Power Units (APUs) | X/- | X | X | - | - | X | - | - | - | - | - |
 |  | Piston Engine |  |  |  |  |  |  |  |  |  |  |  |
-| 70 | Standard Practices - Engines - only type particular | - | - | X | - | - | - | - | X | - | - | - |
-| 70A | Constructional arrangement and operation (Installation, Carburettors, Fuel injection systems, Induction, Exhaust and Cooling Systems, Supercharging/Turbocharging, Lubrication Systems). | X/X | - | - | - | - | - | - | - | - | - | - |
+| 70 | Standard Practices - [nome] - only type particular | - | - | X | - | - | - | - | X | - | - | - |
+| 70A | Constructional arrangement and operation ([nome], Carburettors, Fuel injection systems, Induction, Exhaust and Cooling Systems, Supercharging/Turbocharging, Lubrication Systems). | X/X | - | - | - | - | - | - | - | - | - | - |
 | 70B | Engine Performance | - | - | - | - | - | X | - | - | - | - | - |
 | 71 | Powerplant | X/- | X | X | - | - | - | - | X | - | - | - |
 | 73 | Engine Fuel and control | X/X | X | - | - | - | - | - | - | - | - | - |
@@ -3738,16 +3740,16 @@ Glossary of the table: LOC: Location; FOT: Functional/Operational Test; SGH: Ser
 | 80 | Starting | X/- | X | - | - | X | X | - | - | - | - | - |
 | 81 | Turbines | X/- | X | X | X | - | X | - | - | - | - | - |
 | 82 | Water Injection | X/- | X | - | - | - | - | - | - | - | - | - |
-| 83 | Accessory Gear boxes | X/- | - | X | X | - | - | - | - | - | - | - |
-| 84 | Propulsion Augmentation | X/- | X | - | - | - | - | - | - | - | - | - |
+| 83 | [nome] boxes | X/- | - | X | X | - | - | - | - | - | - | - |
+| 84 | [nome] | X/- | X | - | - | - | - | - | - | - | - | - |
 |  | Propellers: |  |  |  |  |  |  |  |  |  |  |  |
 | 60A | Standard Practices - Propeller | - | - | - | X | - | - | - | - | - | - | - |
 | 61 | Propellers/Propulsion | X/X | X | X | - | X | X | - | - | - | - | - |
 | 61A | Propeller Construction | X/X | - | X | - | - | - | - | - | - | - | - |
 | 61B | Propeller Pitch Control | X/- | X | - | X | X | X | - | - | - | - | - |
-| 61C | Propeller Synchronising | X/- | X | - | - | - | X | - | - | - | X | - |
+| 61C | [nome] | X/- | X | - | - | - | X | - | - | - | X | - |
 | 61D | Propeller Electronic control | X/X | X | X | X | X | X | X | X | X | X | X |
-| 61E | Propeller Ice Protection | X/- | X | - | X | X | X | - | - | - | - | - |
+| 61E | [nome] | X/- | X | - | X | X | X | - | - | - | - | - |
 | 61F | Propeller Maintenance | X/X | X | X | X | X | X | X | X | X | X | X |
 |  | Military-Specific Systems: |  |  |  |  |  |  |  |  |  |  |  |
 | 92 | Radar | X/X | X | X | X | X | - | X | X | X | X | X |
@@ -3779,7 +3781,7 @@ The effective training hours spent on teaching at that chapter and level; or
 
 In case of student-centred methods, the anticipated average time to complete the training; and - The learning objectives as given by the training needs analysis.
 
-The AAN shall assess the number and the level of the questions when approving the course.
+[nome] shall assess the number and the level of the questions when approving the course.
 
 (g) The minimum examination pass mark is 75 %. When the Military Aircraft Type Training examination is split in several examinations, each examination shall be passed with at least a 75 % mark. In order to be possible to achieve exactly a 75 % pass mark, the number of questions in the examination shall be a multiple of 4.
 
@@ -3977,19 +3979,19 @@ Military Aircraft Maintenance Licence (MAML) - PMAR Form 26
 
 3 - The document shall be printed in both English and Portuguese.
 
-4 - Each MAML holder shall have a unique licence number starting with the two-letter ISO 3166 country code, followed by “PMAR66”, followed by an alpha-numeric designator (Field III).
+4 - [nome] holder shall have a unique licence number starting with the two-letter ISO 3166 country code, followed by “PMAR66”, followed by an alpha-numeric designator (Field III).
 
 5 - Intentionally left in blank.
 
 6 - The document may be prepared by:
 
-(i) The AAN or;
+(i) [nome] or;
 
 (ii) By a PMAR 145 AMO authorized by AAN and subject to a procedure developed as part of the MOE referred to in PMAR 145.A.70, except that the AAN will issue the MAML.
 
 7 - The preparation of any change to an existing MAML may be carried out by:
 
-(i) The AAN or;
+(i) [nome] or;
 
 (ii) By a PMAR 145 AMO authorized by AAN and subject to a procedure developed as part of the MOE referred to in PMAR 145.A.70, except that the AAN will change the MAML.
 
@@ -4007,7 +4009,7 @@ Military Aircraft Maintenance Licence (MAML) - PMAR Form 26
 
 14 - Intentionally left in blank.
 
-15 - The AAN shall clearly indicate that:
+15 - [nome] shall clearly indicate that:
 
 (i) The limitations are exclusions from the certification privileges. If there are no limitations applicable, the LIMITATIONS page (Field XIII) will be issued stating “No limitations”.
 
@@ -4039,9 +4041,9 @@ The purpose of this Appendix is to establish the requirements for the assessment
 
 This Appendix may be used for the assessment of other training courses if the AAN decides that the assessment method laid down in this Appendix are appropriate for such other courses.
 
-The assessment shall be conducted by the AAN against all the criteria laid down in Table (A), grouped in four categories from (a) to (d). The AAN shall clearly identify in the table the MBT product being assessed and its production and update versions.
+The assessment shall be conducted by the AAN against all the criteria laid down in Table (A), grouped in four categories from (a) to (d). [nome] shall clearly identify in the table the MBT product being assessed and its production and update versions.
 
-The AAN carryies out the assessment and shall put itself in the position of the student or the end user and shall rate each criterion listed in Table (A) individually on a rating scale from 1 to 5, as follows:
+[nome] carryies out the assessment and shall put itself in the position of the student or the end user and shall rate each criterion listed in Table (A) individually on a rating scale from 1 to 5, as follows:
 
 1: Not acceptable. Does not meet the required criteria.
 

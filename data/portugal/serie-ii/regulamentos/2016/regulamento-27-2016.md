@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ d) acoLher propostas, permitir a sua apresentação e discussão sobre as mesmas
 
 1 - Podem participar no OP, apresentando proposta ou votando nas propostas, todos os cidadãos e cidadãs com idade igual ou superior a 18 anos, naturais ou residentes no concelho de Abrantes.
 
-2 - Os cidadãos e as cidadãs não naturais de Abrantes mas residentes em Abrantes, devem comprovar que vivem no concelho, anexando uma fatura dos SMA ou de uma empresa de eletricidade ou de telecomunicações.
+2 - Os cidadãos e as cidadãs não naturais de Abrantes mas residentes em [morada], devem comprovar que vivem no concelho, anexando uma fatura dos SMA ou de uma empresa de eletricidade ou de telecomunicações.
 
 3 - Podem apresentar propostas, os cidadãos e as cidadãs, individualmente ou em representação de organizações da sociedade civil, grupos de moradores/vizinhos ou vizinhas e outros, de forma organizada e no quadro do interesse público e municipal.
 

@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,9 +201,9 @@ A [Lei n.º 72/2017](https://diariodarepublica.pt/dr/detalhe/lei/72-2017-1080014
 
 As Leis n.os [7-A/2016](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), de 30 de março, [42/2016](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), de 28 de dezembro, e [114/2017](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), de 29 de dezembro, que aprovaram, respetivamente, os Orçamentos do Estado de 2016, de 2017 e de 2018, têm vindo a prever, de forma progressiva, a distribuição gratuita dos manuais escolares a todos os alunos que se encontram a frequentar o ensino público, criando um sistema de aquisição e reutilização de manuais escolares, gerido pelas escolas, por forma a dar cumprimento ao estatuído no artigo 29.º da [Lei n.º 47/2006](https://diariodarepublica.pt/dr/detalhe/lei/47-2006-540784), de 28 de agosto, na sua atual redação;
 
-Importa harmonizar os calendários de avaliação, certificação e adoção dos manuais escolares com os princípios da reutilização e garantir a qualidade científica e pedagógica dos manuais escolares a adotar, bem como assegurar a sua conformidade com os objetivos e conteúdos dos documentos curriculares e orientações curriculares em vigor, designadamente o Perfil dos Alunos à Saída da Escolaridade Obrigatória, homologado pelo [Despacho n.º 6478/2017](https://diariodarepublica.pt/dr/detalhe/despacho/6478-2017-107752620), publicado no Diário da República, 2.ª série, n.º 143, de 26 de julho, e as aprendizagens essenciais das componentes do currículo e disciplinas inscritas nas matrizes curriculares base, para os ensinos básico e secundário, homologadas, respetivamente, pelo [Despacho n.º 6944-A/2018](https://diariodarepublica.pt/dr/detalhe/despacho/6944-a-2018-115738779), publicado no Diário da República, 2.ª série, n.º 138, 1.º suplemento, de 19 de julho, e pelo [Despacho n.º 8476-A/2018](https://diariodarepublica.pt/dr/detalhe/despacho/8476-a-2018-116279697), publicado no Diário da República, 2.ª série, n.º 168, de 31 de agosto.
+Importa harmonizar os calendários de avaliação, certificação e adoção dos manuais escolares com os princípios da reutilização e garantir a qualidade científica e pedagógica dos manuais escolares a adotar, bem como assegurar a sua conformidade com os objetivos e conteúdos dos documentos curriculares e orientações curriculares em vigor, designadamente o Perfil dos Alunos à [nome], homologado pelo [Despacho n.º 6478/2017](https://diariodarepublica.pt/dr/detalhe/despacho/6478-2017-107752620), publicado no Diário da República, 2.ª série, n.º 143, de 26 de julho, e as aprendizagens essenciais das componentes do currículo e disciplinas inscritas nas matrizes curriculares base, para os ensinos básico e secundário, homologadas, respetivamente, pelo [Despacho n.º 6944-A/2018](https://diariodarepublica.pt/dr/detalhe/despacho/6944-a-2018-115738779), publicado no Diário da República, 2.ª série, n.º 138, 1.º suplemento, de 19 de julho, e pelo [Despacho n.º 8476-A/2018](https://diariodarepublica.pt/dr/detalhe/despacho/8476-a-2018-116279697), publicado no Diário da República, 2.ª série, n.º 168, de 31 de agosto.
 
-Assim, ponderadas as razões pedagógicas, didáticas, científicas, técnicas, operacionais, de eficiência e de proporcionalidade, entende-se que essa harmonização deve ocorrer de forma progressiva, ao longo dos próximos cinco anos, em conformidade com o calendário de adoção e certificação de manuais escolares constante do anexo I ao presente despacho, de modo a criar condições que permitam o desenvolvimento de um sistema que avalie e incentive a qualidade quer pedagógica quer didática dos manuais escolares e a sua adequação às aprendizagens essenciais, em consonância com as áreas de competência definidas no Perfil dos Alunos à Saída da Escolaridade Obrigatória, garantindo, na sua globalidade, os princípios da reutilização, bem como a capacidade de produção e distribuição por parte das empresas do setor.
+Assim, ponderadas as razões pedagógicas, didáticas, científicas, técnicas, operacionais, de eficiência e de proporcionalidade, entende-se que essa harmonização deve ocorrer de forma progressiva, ao longo dos próximos cinco anos, em conformidade com o calendário de adoção e certificação de manuais escolares constante do anexo I ao presente despacho, de modo a criar condições que permitam o desenvolvimento de um sistema que avalie e incentive a qualidade quer pedagógica quer didática dos manuais escolares e a sua adequação às aprendizagens essenciais, em consonância com as áreas de competência definidas no Perfil dos Alunos à [nome], garantindo, na sua globalidade, os princípios da reutilização, bem como a capacidade de produção e distribuição por parte das empresas do setor.
 
 Neste contexto, torna-se necessário proceder à revogação do [Despacho n.º 11421/2014](https://diariodarepublica.pt/dr/detalhe/despacho/11421-2014-56725426), publicado no Diário da República, 2.ª série, n.º 175, de 11 de setembro, na sua atual redação, de modo a criar as condições para a avaliação e certificação dos manuais escolares sujeitos ao regime de avaliação e certificação, que garantam a qualidade científica, pedagógica e didática dos manuais escolares a adotar, assegurem a sua conformidade com os objetivos e conteúdos dos documentos curriculares em vigor, com vista a constituírem-se num instrumento adequado de apoio ao ensino e à aprendizagem, bem como à promoção do sucesso educativo.
 
@@ -369,7 +371,7 @@ ii) Usar conceitos corretos, precisos e em contexto adequado, no âmbito da resp
 
 1.2 - Adequação ao desenvolvimento das competências definidas no currículo nacional:
 
-a) Adequar-se ao desenvolvimento das áreas de competências previstas no Perfil dos Alunos à Saída da Escolaridade Obrigatória;
+a) Adequar-se ao desenvolvimento das áreas de competências previstas no Perfil dos Alunos à [nome];
 
 b) Adequar-se às aprendizagens essenciais definidas para o respetivo ano e ou nível de escolaridade;
 
@@ -379,7 +381,7 @@ c) Proporcionar a integração transversal da educação para a cidadania.
 
 a) Respeitar as orientações constantes dos documentos curriculares e outras orientações gerais do Ministério da Educação;
 
-b) Apresentar os conteúdos da disciplina no respeito pelas aprendizagens essenciais e demais e orientações em vigor, de forma a que os manuais escolares se constituam como um recurso didático-pedagógico relevante para que todos os alunos adquiram os conhecimentos e desenvolvam as capacidades, competências, atitudes e valores que permitam alcançar as áreas de competências inscritas no Perfil dos Alunos à Saída da Escolaridade Obrigatória;
+b) Apresentar os conteúdos da disciplina no respeito pelas aprendizagens essenciais e demais e orientações em vigor, de forma a que os manuais escolares se constituam como um recurso didático-pedagógico relevante para que todos os alunos adquiram os conhecimentos e desenvolvam as capacidades, competências, atitudes e valores que permitam alcançar as áreas de competências inscritas no Perfil dos Alunos à [nome];
 
 c) Corresponder de forma integral e equilibrada às aprendizagens essenciais;
 

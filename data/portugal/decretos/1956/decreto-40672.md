@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40672-1956-231899
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40672-1956-231899
+  content_url: https://files.diariodarepublica.pt/1s/1956/07/13900/10701070.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a6c3c56581cd4ac5a931caf75a1dbb22c50eebbc8ba78ab6ae769b8e7c264cc9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:46Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40672
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/07/13900/10701070.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/07/13900/10701070.pdf)
+
+“Foi adjudicada à Eno — Sociedade Construtores Reunidos, S. A. R. L., de Lisboa, mediante proposta da Administração-Geral do Porto de Lisboa, a empreitada de «Escavação de rocha na entrada da doca de Alcântara», pela importância de 3000 contos ;
+
+O prazo de execução desta empreitada e o correspondente pagamento abrangem os anos económicos de 1956 a 1959;
+
+Nestes termos:
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937;
+
+" Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º .É autorizada a Administração-Geral do Porto de Lisboa a celebrar contrato com a Eno — Socie-Mês de ... Ano de ...
+
+(a) ..
+
+Despesas com o pagamento de serviços e diversos encargos
+
+Aduaneiras . ..cccccccccclc sra Bic. Serviços clínicos (análises, radiografias, cirurgia, consultas médicas, enfermagem, etc.) . . ....... ces Comunicações (db). . . cc. cllll a 8... Dadores de sangue. +... ..ccclcc ca. 8... Diversos(c). ...ccclcccc sera Be. Emolumentos . .... ccclccccccrea BD... Energia eléctrica. +... cc cu B... Hospitalização (extra H.M.) +. ..ccscso. Bo. Hospitalização (eanatórios) PP go. Mobilização industrial . . cc clic ea 8... Pilotagem, amarrações e aluguel de embarcações . .B... Reboques. +... .c.cclcc cs cg... Rendas de casa (d). . . cc cLccccsc a. crio Representação. . ....cccccc cc. BD... Subsídios a diversas instituições. . . ... cc... Bic. Anos económicos findos. . .....ccsscc. a...
+
+PPP PPP BD...
+
+Soma. ...ccc cc. B... Observações a) Unidade, serviço, estabelecimento ou organismo.
+
+b) Correios, telégrafos, telefones, transportes (terrestres, maritimos e aéreos) de pessoal e material.
+
+b (e) Engloba todos os encargos não incluidos nas restantes ruricas.
+
+(d) Rendas de casa pagas pelos serviços a diversas eutidades para instalação de repartições, residências, ete., por não existirem para tal edifícios próprios do Estado.
+
+N. B.— Este impresso deve ser preenchido pelos conselhos administrativos e enviado mensalmente à R. F. M. junto com a cópia da conta de caixa.
+
+O Secretário-Tesoureiro, Ministério da Marinha, 5 de Julho de 1956. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz. dade Construtores Reunidos, S. A. R. L., de Lisboa, até à importância de 3000 contos para execução da empreitada de «Escavação de rocha na entrada da doca de Alcântara».
+
+Art. 2.º Seja qual for o valor dos trabalhos a realizar, não poderá a Administração-Geral do Porto de Lisboa despender com pagamentos relativos à referida empreitada, em virtude do aludido contrato, mais do que a importância a seguir fixada para cada um dos anos económicos compreendidos no prazo de execução da obra, acrescida do que se apurar como saldo nos anos anteriores:
+
+Contos 1956 .ccccccl cc. 500 1957 ella 1000 1958 cc cc 01000 1959 ..cclccc 500 Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 5 de Julho de 1956. — Francisco Higino Craveiro Loves — António de Oliveira Salazar — António Manuel Pinto Barbosa — Manuel Gomes de Araújo.

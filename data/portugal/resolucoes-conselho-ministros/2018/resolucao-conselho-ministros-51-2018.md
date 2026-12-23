@@ -120,7 +120,7 @@ Presidência do Conselho de Ministros, 19 de abril de 2018. - O Primeiro-Ministr
 
 ## ANEXO — Nota curricular
 
-Sandra Isabel Batista Brás, nascida em 10 de maio de 1971.
+Sandra Isabel Batista Brás, nascida em [data].
 
 Formação Académica e Profissional:
 

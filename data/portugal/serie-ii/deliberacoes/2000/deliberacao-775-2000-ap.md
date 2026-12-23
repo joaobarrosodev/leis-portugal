@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 775/2000 - AP. - Por deliberações dos conselhos de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo e Administração Regional de Saúde do Centro, respectivamente, de 1 e 29 de Março de 2000:
 
-Isabel Maria Carvalho Moreira Rodrigues Guimarães, técnica de 1.ª classe de terapia ocupacional do quadro do Centro Hospitalar de Coimbra - transferida para idêntico lugar do quadro do Subgrupo Hospitalar dos Capuchos e Desterro.
+[nome], técnica de 1.ª classe de terapia ocupacional do quadro do Centro Hospitalar de Coimbra - transferida para idêntico lugar do quadro do Subgrupo Hospitalar dos Capuchos e Desterro.
 
 27 de Abril de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

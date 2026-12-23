@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 # Declaração n.º 187/2004 (2.ª série)
 
-Declaração n.º 187/2004 (2.ª série). - Para os devidos efeitos declara-se que, por despacho de 16 de Junho de 2004 do director-geral dos Impostos, foi cancelada a autorização concedida em 13 de Janeiro de 1988, para impressão de facturas e outros documentos de transporte, publicada no Diário da República, 2.ª série, n.º 75, de 30 de Março de 1988, ao sujeito passivo Adelino da Costa Silva.
+Declaração n.º 187/2004 (2.ª série). - Para os devidos efeitos declara-se que, por despacho de 16 de Junho de 2004 do director-geral dos Impostos, foi cancelada a autorização concedida em 13 de Janeiro de 1988, para impressão de facturas e outros documentos de transporte, publicada no Diário da República, 2.ª série, n.º 75, de 30 de Março de 1988, ao sujeito passivo [nome].
 
 16 de Junho de 2004. - O Subdirector-Geral, Manuel Prates.

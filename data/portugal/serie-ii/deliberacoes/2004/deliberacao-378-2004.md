@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,68 +86,68 @@ validation:
 
 Deliberação n.º 378/2004. - Por deliberação do conselho de administração deste Centro de 9 de Outubro de 2003, produzindo efeitos na mesma data:
 
-Maria Lassalete Paiva Pedro Silva, chefe de serviço de radioterapia do quadro deste Centro - nomeada directora do departamento de radioterapia.
+[nome], chefe de serviço de radioterapia do quadro deste Centro - nomeada directora do departamento de radioterapia.
 
-Ivone Ferreira Castelejo Rebelo, chefe de serviço de radioterapia do quadro deste Centro - nomeada directora do serviço de radioterapia.
+[nome], chefe de serviço de radioterapia do quadro deste Centro - nomeada directora do serviço de radioterapia.
 
-João Joaquim Tinoco Torres Lopes, chefe de serviço de estomatologia do quadro deste Centro - nomeado director do serviço de estomatologia e cirurgia maxilo-facial.
+[nome], chefe de serviço de estomatologia do quadro deste Centro - nomeado director do serviço de estomatologia e cirurgia maxilo-facial.
 
-Fernando Eugénio Santos Gomes, chefe de serviço de anestesiologia do quadro deste Centro - nomeado director do serviço de anestesiologia.
+[nome], chefe de serviço de anestesiologia do quadro deste Centro - nomeado director do serviço de anestesiologia.
 
-Maria Fernanda Cruz Nunes São Marcos Curado, assistente graduada de anestesiologia do quadro deste Centro - nomeada directora do bloco operatório.
+[nome], assistente graduada de anestesiologia do quadro deste Centro - nomeada directora do bloco operatório.
 
-António Gomes, assistente graduado de cardiologia do quadro deste Centro - nomeado director do serviço de cardiologia.
+[nome], assistente graduado de cardiologia do quadro deste Centro - nomeado director do serviço de cardiologia.
 
 Por ratificação do conselho de administração deste Centro de 30 de Outubro de 2003, produzindo efeitos desde 27 de Outubro de 2003 (data da nomeação):
 
-Arnaldo Manuel Ferreira Silva Guimarães, assistente graduado de otorrinolaringologia do quadro deste Centro - nomeado director do serviço de otorrinolaringologia.
+[nome], assistente graduado de otorrinolaringologia do quadro deste Centro - nomeado director do serviço de otorrinolaringologia.
 
-Óscar Marques Vilão, chefe de serviço de medicina interna do quadro deste Centro - nomeado director do serviço de medicina interna e cuidados paliativos.
+[nome], chefe de serviço de medicina interna do quadro deste Centro - nomeado director do serviço de medicina interna e cuidados paliativos.
 
-Alcides de Jesus Costa, chefe de serviço de pneumologia do quadro deste Centro - nomeado director do serviço de pneumologia.
+[nome], chefe de serviço de pneumologia do quadro deste Centro - nomeado director do serviço de pneumologia.
 
-Emília da Conceição Albuquerque Fernandes, assistente graduada de psiquiatria do quadro deste Centro - nomeada directora do serviço de psiquiatria.
+[nome], assistente graduada de psiquiatria do quadro deste Centro - nomeada directora do serviço de psiquiatria.
 
-Daniel Pereira da Silva, chefe de serviço de ginecologia do quadro deste Centro - nomeado director do serviço de ginecologia.
+[nome], chefe de serviço de ginecologia do quadro deste Centro - nomeado director do serviço de ginecologia.
 
 Por ratificação do conselho de administração deste Centro de 13 de Novembro de 2003, produzindo efeitos desde 11 de Novembro de 2003 (data da nomeação):
 
-Jorge Manuel Machado Martins, chefe de serviço de urologia do quadro deste Centro - nomeado director do serviço de urologia.
+[nome], chefe de serviço de urologia do quadro deste Centro - nomeado director do serviço de urologia.
 
-Frederico Fernando Monteiro Marques Valido, chefe de serviço de patologia clínica do quadro deste Centro - nomeado director do serviço de patologia clínica.
+[nome], chefe de serviço de patologia clínica do quadro deste Centro - nomeado director do serviço de patologia clínica.
 
-João Manuel Almeida Neto, assistente de medicina nuclear do quadro deste Centro - nomeado director do serviço de medicina nuclear.
+[nome], assistente de medicina nuclear do quadro deste Centro - nomeado director do serviço de medicina nuclear.
 
-Élia Conceição Moura Guedes, chefe de serviço de imuno-hemoterapia do quadro deste Centro - nomeada directora do serviço de imuno-hemoterapia.
+[nome], chefe de serviço de imuno-hemoterapia do quadro deste Centro - nomeada directora do serviço de imuno-hemoterapia.
 
-Beatriz Maria Serralha Barros Campos, chefe de serviço de endocrinologia do quadro deste Centro - nomeada directora do serviço de endocrinologia.
+[nome], chefe de serviço de endocrinologia do quadro deste Centro - nomeada directora do serviço de endocrinologia.
 
-António Jorge Coelho Abreu Vasconcelos, assistente graduado de dermatologia do quadro deste Centro - nomeado director do serviço de dermatologia.
+[nome], assistente graduado de dermatologia do quadro deste Centro - nomeado director do serviço de dermatologia.
 
-Ana Maria Sousa Monteiro Leite, assistente de hematologia clínica do quadro deste Centro - nomeada directora do serviço de hematologia clínica.
+[nome], assistente de hematologia clínica do quadro deste Centro - nomeada directora do serviço de hematologia clínica.
 
 Por deliberação do conselho de administração deste Centro de 16 de Dezembro de 2003, produzindo efeitos à mesma data:
 
-José João Gomes Parente do Patrocínio, chefe de serviço de radiologia do quadro deste Centro - nomeado director do departamento de imagiologia e medicina nuclear.
+[nome], chefe de serviço de radiologia do quadro deste Centro - nomeado director do departamento de imagiologia e medicina nuclear.
 
-Idílio Filipe Mendonça Gomes, assistente de radiologia do quadro deste Centro - nomeado director do serviço de imagiologia.
+[nome], assistente de radiologia do quadro deste Centro - nomeado director do serviço de imagiologia.
 
-Maria Helena Amaral Santos Gervásio, chefe de serviço de oncologia médica do quadro deste Centro - nomeada directora do serviço de oncologia médica.
+[nome], chefe de serviço de oncologia médica do quadro deste Centro - nomeada directora do serviço de oncologia médica.
 
-Ana Teresa Matos Cadime, assistente graduada de gastrenterologia do quadro deste Centro - nomeada directora do serviço de gastrenterologia.
+[nome], assistente graduada de gastrenterologia do quadro deste Centro - nomeada directora do serviço de gastrenterologia.
 
 Por deliberação do conselho de administração deste Centro de 5 de Fevereiro de 2004, produzindo efeitos à mesma data:
 
-João Luís Henriques Pereira, chefe de serviço de cirurgia geral do quadro deste Centro - nomeado director do departamento de especialidades cirúrgicas e director do serviço de cirurgia de cabeça e pescoço.
+[nome], chefe de serviço de cirurgia geral do quadro deste Centro - nomeado director do departamento de especialidades cirúrgicas e director do serviço de cirurgia de cabeça e pescoço.
 
-João Manuel Alves Moura Pereira, chefe de serviço de cirurgia geral do quadro deste Centro - nomeado director do serviço de cirurgia geral.
+[nome], chefe de serviço de cirurgia geral do quadro deste Centro - nomeado director do serviço de cirurgia geral.
 
 Por deliberação do conselho de administração deste Centro de 25 de Fevereiro de 2004, produzindo efeitos à mesma data:
 
-Maria Manuela Pinto Lacerda, chefe de serviço de anatomia patológica do quadro deste Centro - nomeada directora do departamento laboratorial e directora do serviço de anatomia patológica.
+[nome], chefe de serviço de anatomia patológica do quadro deste Centro - nomeada directora do departamento laboratorial e directora do serviço de anatomia patológica.
 
-Maria Helena Amaral Santos Gervásio, chefe de serviço de oncologia médica do quadro deste Centro - nomeada directora do departamento de especialidades médicas.
+[nome], chefe de serviço de oncologia médica do quadro deste Centro - nomeada directora do departamento de especialidades médicas.
 
-Maria Cristina Dias Oliveira, chefe de serviço de neurologia do quadro deste Centro - nomeada directora do serviço de neurologia.
+[nome], chefe de serviço de neurologia do quadro deste Centro - nomeada directora do serviço de neurologia.
 
 9 de Março de 2004. - O Administrador Hospitalar, Carlos Gante.

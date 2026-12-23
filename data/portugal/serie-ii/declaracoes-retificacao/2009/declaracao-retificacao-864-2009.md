@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,10 +104,10 @@ Para os devidos efeitos se declara que o despacho n.º 7117/2009, publicado no D
 
 Assim, onde se lê:
 
-«d) Carlos Cristóvão da Maia Rodrigues, indicado pela Ordem dos Notários.»
+«d) [nome], indicado pela Ordem dos Notários.»
 
 deve ler-se:
 
-«d) João Cristóvão da Maia Rodrigues, indicado pela Ordem dos Notários.»
+«d) [nome], indicado pela Ordem dos Notários.»
 
 11 de Março de 2009. - O Chefe do Gabinete, Miguel Cabrita.

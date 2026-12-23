@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409448:por
 title: Deliberação n.º 782/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Cristina Isabel Alcântara Carvalho Seabra Faria, no cargo de chefe da Divisão
-  de Avaliação Ambiental da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome], no cargo de chefe da Divisão de Avaliação Ambiental da Comissão de
+  Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O Conselho Diretivo da CCDRC, I. P., é a entidade competente para a designaçã
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Cristina Isabel Alcântara Carvalho Seabra Faria, no cargo de Chefe de Divisão de Avaliação Ambiental.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Avaliação Ambiental.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -129,56 +131,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Cristina Isabel d’Alcântara Carvalho Seabra Faria;
-
-Data de Nascimento: 03 de dezembro de 1968.
-
-2 - Habilitações literárias:
-
-Curso especializado conducente ao grau de Mestre em Hidráulica e Recursos Hídricos, Instituto Superior Técnico, Universidade Técnica de Lisboa em dezembro de 1996;
-
-Licenciatura em Engenharia do Ambiente, Faculdade de Ciências e Tecnologia, Universidade Nova de Lisboa em julho de 1992.
-
-3 - Experiência profissional:
-
-Desde 01.09.2017 - Chefe de Divisão, em regime de substituição, da Divisão de Avaliação Ambiental da Direção de Serviços de Ambiente da Comissão de Coordenação e Desenvolvimento Regional do Centro (Despacho n.º 8382/2017, de 25.09.2017);
-
-De 1.10.2008 a 31.08.2017 - Técnica Superior na Divisão de Avaliação Ambiental da Direção de Serviços de Ambiente da Comissão de Coordenação e Desenvolvimento Regional do Centro, no sector das Emissões Gasosas, Dimensionamento de Chaminés e Planos de Gestão de Solventes;
-
-De 26 de Setembro de 2007 a 30 de setembro de 2008 - Chefe de Divisão, em regime de substituição, na Divisão de Informação e Monitorização da Direção de Serviços de Águas Interiores da Comissão de Coordenação e Desenvolvimento Regional do Centro (Despacho n.º 26191/2007, 2.ª série, de novembro);
-
-De 01.03.2002 a 25.09.2007 - Técnica Superior na Comissão de Coordenação e Desenvolvimento Regional do Centro (ex-Direção Regional do Ambiente e do Ordenamento do Território do Centro, DRAOT-C até março de 2003) no Gabinete de Informação, Divulgação e Comunicação (GIDC) em atividades e projetos relacionados com o desenvolvimento, implementação e utilização de Sistemas de Informação Geográfica e de divulgação de informação (intranet e Internet);
-
-De outubro de 1994 a fevereiro de 2002 - Técnica Superior no Centro Nacional de Informação Geográfica (CNIG), Lisboa, em atividades e projetos na área da Deteção Remota e Sistemas de Informação Geográfica;
-
-De outubro 1993 a outubro de 1994 - Bolseira da JNICT (BIC - Bolsa de Investigação Científica) no Centro Nacional de Informação Geográfica, no âmbito do projeto "Sistema Pericial para Interpretação de Imagens de Satélite com vista à Avaliação da desertificação em Portugal", referência: PEAM/C/RNT/84/91;
-
-De julho 1992 a setembro de 1993 bolseira do UNINOVA no projeto COVEPLAM - O Papel do coberto Vegetal no Planeamento Ambiental Mediterrânico, financiado pelo programa MEDSPA.
-
-Principais atividades científicas e técnicas:
-
-Coorganização da Sessão de esclarecimento sobre o pedido de TEAR (total de 4 sessões, 25 e 26 de maio e 1 e 2 junho de 2022);
-
-Coorganização da Reunião Técnica com os Laboratórios Acreditados em efluentes gasosos (10 de março de 2020). Elaboração dos relatórios anuais do Inventário Regional de Emissões Atmosféricas da Região Centro (2008 a 2016) em coautoria;
-
-Coorganização de workshop sobre emissões gasosas e planos de gestão de solventes para os operadores das instalações (2010 e 2011);
-
-Participação em Reuniões da Relacre (grupo de efluentes gasosos e ar ambiente); Participação no Grupo de Trabalho de Análise e Discussão do [Decreto-Lei n.º 127/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546), de 30 de agosto, de 21 de outubro de 2013 a 29 de novembro de 2013 (Despacho 1/2013 da DSA);
-
-Participação no Grupo de Trabalho das Emissões Gasosas, coordenado pela APA, I. P. (desde novembro 2009); Gestora de conteúdos do Portal da CCRC (parte do Ambiente, desde 2006); Colaboração nas funções de decisão inerentes ao processo de Acreditação do Laboratório da CCDRC (atualmente da ARH Centro, da APA, IP, de 26 de setembro a dezembro 2007);
-
-Responsável, no GIDC, pelo projeto "Digitalização, georreferenciação e análise dos processos tratados na Divisão de Domínio Hídrico (DDH)", da CCDRC (de setembro 2003 a 25 de setembro 2007);
-
-Gestora dos metadados da informação geográfica produzida por outras instituições, existente na CCDRC, e da informação geográfica produzida pela CCDRC, com o apoio da aplicação MIG (Metadados de Informação Geográfica), desenvolvida pelo Instituto Geográfico Português (IGP), de acordo com a ISO 19115 (ao longo do ano de 2006, com continuação em 2007);
-
-Coordenação, manutenção e gestão da Rede de Observação da Terra (ROT) do Centro Nacional de Informação Geográfica (de 1999 a 2002);
-
-Coordenação e dinamização da Rede dos Núcleos Temáticos de Deteção Remota (DEMETER); do Centro Nacional de Informação Geográfica (de 1999 a 2002);
-
-Coordenação do Centro Temático Europeu de Ocupação do solo (ETC/LC) da EEA (de 1996 a 1998);
-
-Responsável pela Land Cover Technical Unit (LCTU) do projeto CORINE Land Cover, a nível Europeu (de 2000 a fevereiro 2002).
+[…]
 
 317752766

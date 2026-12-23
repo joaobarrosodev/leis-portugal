@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 784/2001 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte de 22 de Fevereiro de 2001:
 
-Maria de Fátima Gavina Silva Conceição, chefe de secção - autorizada a nomeação, em regime de substituição, como chefe de repartição, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Marco de Canaveses, com efeitos a partir de 22 de Fevereiro de 2001.
+[nome], chefe de secção - autorizada a nomeação, em regime de substituição, como chefe de repartição, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Marco de Canaveses, com efeitos a partir de 22 de Fevereiro de 2001.
 
 26 de Março de 2001. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

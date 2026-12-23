@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 # Deliberação n.º 48/2025
 
-Torna-se público que, pelo Despacho da Sra. Secretária de Estado da Gestão da Saúde Dr.ª Cristina Vaz Tomé, de 15/12/2024, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao provimento de 2 (dois) postos de trabalho na categoria de assistente graduado sénior da carreira especial médica de medicina geral e familiar, no âmbito do mapa de pessoal da Unidade Local de Saúde Almada Seixal, E. P. E., a que se reporta o Aviso (extrato) n.º 13469/2024/2, publicado na 2.ª série do Diário da República, n.º 126, de 2 de julho, tendo os candidatos ficado assim ordenados:
+Torna-se público que, pelo Despacho da Sra. Secretária de Estado da Gestão da Saúde Dr.ª [nome], de 15/12/2024, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao provimento de 2 (dois) postos de trabalho na categoria de assistente graduado sénior da carreira especial médica de medicina geral e familiar, no âmbito do mapa de pessoal da Unidade Local de Saúde Almada Seixal, E. P. E., a que se reporta o Aviso (extrato) n.º 13469/2024/2, publicado na 2.ª série do Diário da República, n.º 126, de 2 de julho, tendo os candidatos ficado assim ordenados:
 
-1 - Pedro Jorge Alves Pacheco - 18,11 valores (dezoito valores e onze centésimas);
+1 - [nome] - 18,11 valores (dezoito valores e onze centésimas);
 
-2 - Marta Serrazinha Ferreira Marquês - 15,16 valores (quinze valores e dezasseis centésimas);
+2 - [nome] - 15,16 valores (quinze valores e dezasseis centésimas);
 
-3 - Maria Antónia Gonçalves Alvito dos Santos Luís - 14,70 valores (catorze valores e setenta centésimas);
+3 - [nome] - 14,70 valores (catorze valores e setenta centésimas);
 
-4 - Maria do Rosário Amaral de Oliveira - 13,10 valores (treze valores e dez centésimas);
+4 - [nome] - 13,10 valores (treze valores e dez centésimas);
 
 A presente homologação será disponibilizada na página eletrónica da Unidade Local de Saúde Almada Seixal, E. P. E.
 

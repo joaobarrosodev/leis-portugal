@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Declaração de retificação ao [Edital n.º 1456/2023](https://diariodarepubli
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 151, de 4 de agosto de 2023, o [Edital n.º 1456/2023](https://diariodarepublica.pt/dr/detalhe/edital/1456-2023-216713364), referente à abertura de concurso documental internacional para ocupação de um posto de trabalho na categoria de professor auxiliar da área científica de Humanidades, subárea de Estudos Europeus, da Universidade Aberta (UAb), procede-se à seguinte retificação:
 
-No ponto ix, «composição do júri do concurso», onde se lê «Doutor Peter Heinrich Hanenberg, Professor Catedrático da Universidade Católica (Lisboa);» deve ler-se «Doutor Peter Heinrich Hanenberg, professor associado da Universidade Católica (Lisboa);».
+No ponto ix, «composição do júri do concurso», onde se lê «Doutor [nome], Professor Catedrático da Universidade Católica (Lisboa);» deve ler-se «Doutor [nome], professor associado da Universidade Católica (Lisboa);».
 
 14 de agosto de 2023. - A Reitora, Carla Maria Bispo Padrel de Oliveira.
 

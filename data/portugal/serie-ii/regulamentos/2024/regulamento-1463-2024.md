@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -253,7 +255,7 @@ Contacto do Próprio:
 
 Outros Contactos de Referência:
 
-Vive sozinho/a: Sim___ Não ___
+Vive sozinho/a: [nome] ___
 
 Identificação do Agregado Familiar:
 
@@ -265,7 +267,7 @@ Regulamento Geral sobre a Proteção de Dados Pessoais
 
 Declaração de Consentimento (RGPD)
 
-Para que possamos tratar os seus dados pessoais, necessitamos do seu consentimento, que deve ser livre, explícito, inequívoco e informado. Eu, ___, portador/a do BI/C.C. n.º ___, data de validade ___/___/___, declaro que autorizo que os meus dados sejam utilizados para efeitos de avaliação do pedido de Transporte Solidário. Tomo ainda conhecimento de que será assegurada a confidencialidade e segurança dos dados pessoais por mim fornecidos, podendo aceder e retificar os mesmos sempre que tal se justifique, formalizando o pedido através do email jfsaopedroangra@gmail.com ou presencialmente na Junta de Freguesia de Angra (São Pedro), sita na Rua de Baixo de São Pedro, n.º 31, 9700-025, Angra do Heroísmo, telefone n.º 295331146.
+Para que possamos tratar os seus dados pessoais, necessitamos do seu consentimento, que deve ser livre, explícito, inequívoco e informado. Eu, ___, portador/a do BI/C.C. n.º ___, data de validade ___/___/___, declaro que autorizo que os meus dados sejam utilizados para efeitos de avaliação do pedido de Transporte Solidário. Tomo ainda conhecimento de que será assegurada a confidencialidade e segurança dos dados pessoais por mim fornecidos, podendo aceder e retificar os mesmos sempre que tal se justifique, formalizando o pedido através do email [número] ou presencialmente na Junta de Freguesia de Angra (São Pedro), sita na Rua de Baixo de São Pedro, n.º 31, 9700-025, Angra do Heroísmo, telefone n.º [número].
 
 Angra do Heroísmo, ___
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,10 +93,10 @@ Para os devidos efeitos se rectifica o [Despacho (extracto) n.º 28230/2008](htt
 
 Onde se lê:
 
-Luís Filipe Ferreira Batista - assistente administrativo especialista da Secretaria-Geral do Ministério da Agricultura e Desenvolvimento Rural e Pescas, em mobilidade especial.
+[nome] - assistente administrativo especialista da Secretaria-Geral do Ministério da Agricultura e Desenvolvimento Rural e Pescas, em mobilidade especial.
 
 Deve lêr-se:
 
-Luís Filipe Ferreira Batista - assistente administrativo especialista do quadro de pessoal da Secretaria-Geral do Ministério da Economia e Inovação e actualmente em mobilidade especial.
+[nome] - assistente administrativo especialista do quadro de pessoal da Secretaria-Geral do Ministério da Economia e Inovação e actualmente em mobilidade especial.
 
 20 de Janeiro de 2009. - O Director, Francisco Guerra Tavares.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1880/2003. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 14 de Novembro de 2003, no uso das competências delegadas:
 
-Lúcia Mariana de Sousa Ferreira - nomeada provisoriamente, precedida de concurso, no lugar de enfermeiro nível I do quadro de pessoal deste Instituto, a qual deverá aceitar no prazo de 20 dias a contar da data da publicação no presente aviso no Diário da República. (Isenta de declaração de conformidade do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, precedida de concurso, no lugar de enfermeiro nível I do quadro de pessoal deste Instituto, a qual deverá aceitar no prazo de 20 dias a contar da data da publicação no presente aviso no Diário da República. (Isenta de declaração de conformidade do Tribunal de Contas.)
 
 27 de Novembro de 2003. - A Administradora, Marta Araújo.

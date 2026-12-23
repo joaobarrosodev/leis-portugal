@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7323-1921-361715
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7323-1921-361715
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03400/01260127.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d9f8581b64d8d6cc4bf96cdc598c2808dc1ef9f137c7068ca7f7695c8cc1dd0f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:34Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7323
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03400/01260127.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03400/01260127.pdf)
+
+Considerando que se torna necessário regulamentar a lei n.º 1:110, de 28 de Janeiro último, no intuito de se harmonizarem os serviços que têm de preceder o previmento. definitivo dos professores das Escolas Normais Primárias;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919: hei 1Z-DE FEVEREIRO DE 1921 por bem, sob proposta do Ministro da Instração Pública, decretar o seguinte:
+
+Artigo 1.º O trabalho a que se refere o artigo 1.º da citada lei será entregue pelos interessados, dentro do prazo ali estabelecido, ao director da respectiva Escola, que convocará em seguida o conselho escolar para a cleição do professor que há-de fazer parto do conselho pedagógico.
+
+Art. 2.º Feita a eleição, o director informará as estações superiores do resultado, e promoverá perante elas que o director da Escola Normal Superior, que seja professor mais antigo, e o director, professor efectivo, da “Escola Normal Primária mais próxima, compareçam na sua Iscola para procederem, com o professor eleito, à apreciação dos trabalhos dos interessados.
+
+Art. 3.º O conselho pedagógico, constituído nos termos do artigo anterior, lavrará actas das suas sessões, 'das quais se verá o resultado da apreciação dos referidos trabalhos, que serio arquivados pela direcção da Escola, excepto se houve recurso, caso em que acompanharão êste, para os efeitos do artigo 2.º da lei de que se trata.
+
+8 único. Quando fôr o mesmo o prazo para a entrega dos trabalhos de vários professores Ga mesma Escola, poderá o director aguardar, dentro daquele prazo, para promover a reinião do consclho pedagógico, a entrega de todos. êsses trabalhos.
+
+Art. 4.º Findos os três anos de efectivo serviço, cada um dos interessados juntará ao seu requerimento pedindo provimento definitivo certidão comprovativa do julgamento do seu trabalho, passada pelo director da respectiva Escola em face do livro das actas, e atestado da qualidade do referido serviço. .
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tanha entendido e faça executar. Paços da Govêrno da República, 17 de Fevereiro de 1991. — AnxtTÓNIO JOSÉ DE ALMEIDA — Augusto Pereira Nobre.

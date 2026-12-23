@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 2227/2009
 
-Por despacho de 17 de Junho de 2009, do Director Regional Adjunto da Direcção Regional de Educação de Lisboa e Vale do Tejo, foi homologado o resultado eleitoral para o cargo de Directora do AgrupamentoVertical de Escolas Dr. António Augusto Louro, a professora Célia Coelho Dias.
+Por despacho de 17 de Junho de 2009, do Director Regional Adjunto da Direcção Regional de Educação de Lisboa e Vale do Tejo, foi homologado o resultado eleitoral para o cargo de [nome] Dr. [nome], a professora [nome].
 
 A tomada de posse perante o Conselho Geral Transitório teve lugar no dia 09 de Julho de 2009.
 

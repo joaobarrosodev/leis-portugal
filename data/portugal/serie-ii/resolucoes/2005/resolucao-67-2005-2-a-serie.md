@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Assim:
 
 Nos termos do artigo 7.º dos Estatutos do Instituto Nacional da Propriedade Industrial, I. P., aprovados pelo [Decreto-Lei n.º 400/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/400-1998-191557), de 17 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 520/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/520-1999-632392), de 10 de Dezembro, e nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro da Economia e da Inovação, para o cargo de vogal do conselho de administração do Instituto Nacional da Propriedade Industrial, I. P., o licenciado Jorge Barata Preto.
+1 - Nomear, sob proposta do Ministro da Economia e da Inovação, para o cargo de vogal do conselho de administração do Instituto Nacional da Propriedade Industrial, I. P., o licenciado [nome].
 
 2 - A presente nomeação produz efeitos desde a data da sua aprovação.
 

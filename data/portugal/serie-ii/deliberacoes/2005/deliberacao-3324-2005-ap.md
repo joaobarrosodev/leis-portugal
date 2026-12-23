@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 3324/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 7 de Abril de 2005:
 
-Dr.ª Sónia Isabel Castelão Rosa Lambim, interna do internato complementar de imunoalergologia - transita para o 4.º ano, com efeitos a 1 de Janeiro de 2005.
+Dr.ª [nome], interna do internato complementar de imunoalergologia - transita para o 4.º ano, com efeitos a 1 de Janeiro de 2005.
 
-Dr.ª Ana Teresa Abreu Maia Pita, interna do internato complementar de pediatria médica - transita para o 4.º ano, com efeitos a 1 de Janeiro de 2005.
+Dr.ª [nome], interna do internato complementar de pediatria médica - transita para o 4.º ano, com efeitos a 1 de Janeiro de 2005.
 
 30 de Agosto de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

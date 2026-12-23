@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22171
 title: Autorização da CNPD n.º 1186/2010
 short_title: null
-summary: MÓNICA SOFIA LEAL CONDINHO — Projecto de Doutoramento - estudo sobre o impacto ecoómico do acompanhamento farmacoterapêutico
+summary: '[nome] — Projecto de Doutoramento - estudo sobre o impacto ecoómico do acompanhamento farmacoterapêutico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MÓNICA SOFIA LEAL CONDINHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 251/2010
-AUTORIZAÇÃON° 1186/2010 1 - Mónica Sofia Leal Condinho vem notificar à Comissão Nacional de Protecção de
+AUTORIZAÇÃON° 1186/2010 1 [nome] vem notificar à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito no âmbito de um projecto de doutoramento a realizar nas instituições de prestação de cuidados de saúde primários da ARS Alentejo denominadas Unidade de Saúde Familiar Eborae e
 Centro de Saúde de Mora, com a finalidade de estudar o impacto económico do acompanhamento farmacoterapêutico.
 Os dados pessoais objecto de tratamento, referidos no questionário junto como anexo II, são os seguintes:
@@ -112,7 +112,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS 3 - Pelo exposto, a Comissão Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificado, consignando-se, nos termos dos artigos 28° e 30° da Lei n° 67/98, de 26.10, o seguinte:
-Responsável pelo tratamento: Mónica Sofia Leal Condinho
+Responsável pelo tratamento: [nome]
 Finalidade do tratamento: projecto de doutoramento a realizar nas instituições de prestação de cuidados de saúde primários da ARS Alentejo denominadas Unidade de
 Saúde Familiar Eborae e Centro de Saúde de Mora, com a finalidade de estudar o impacto económico do acompanhamento farmacoterapêutico
 Categoria de Dados: nome, morada, data de nascimento, idade, género, telefone, profissão (activo, passivo, desemprego), local de trabalho, n° agregado familiar, sabe ler e escrever, médico de família, outros médicos assistentes (especialidade), história clínica, medicação actual, medicação anterior, hábitos de vida, alergias, registo de parâmetros biométricos e bioquímicos, últimos exames efectuados

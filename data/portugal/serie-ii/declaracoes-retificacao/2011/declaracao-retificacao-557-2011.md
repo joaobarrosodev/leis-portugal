@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ I - Pela deliberação n.º 502/2011, de 10 de Fevereiro, do conselho directivo,
 
 II - Após a publicação daquela deliberação deu-se conta que as competências indicadas nos n.os 1.2.2 e 1.2.3 e 3.2.12 e 3.2.13 não foram conferidas de forma adequada, sendo intenção do conselho directivo que as mesmas sejam repartidas entre a sua presidente e a sua vice-presidente.
 
-III - Sendo certo que o conselho directivo teve e mantém, igualmente, a intenção de repartir a competência para autorizar a realização da despesa com empreitadas de obras públicas entre a sua presidente e a sua vice-presidente, Maria Manuela Machado Araújo, na continuidade da metodologia adoptada em anteriores delegações de competências.
+III - Sendo certo que o conselho directivo teve e mantém, igualmente, a intenção de repartir a competência para autorizar a realização da despesa com empreitadas de obras públicas entre a sua presidente e a sua vice-presidente, [nome], na continuidade da metodologia adoptada em anteriores delegações de competências.
 
 IV - Considerando as razões acima expostas, o conselho directivo da Casa Pia de Lisboa, I. P., delibera alterar a deliberação n.º 502/2011, de 10 de Fevereiro, do conselho directivo, publicada no Diário da República, 2.ª série, de 21 de Fevereiro de 2011, nos n.os 1.2.2, 1.2.3, 3.2.12, 3.2.13 e 3.3.1, reformulando-se o texto do acto de delegação de competências do conselho directivo da Casa Pia de Lisboa, I. P., na sua presidente e nos seus vice-presidentes, que passa a ter a seguinte redacção:
 
@@ -199,7 +201,7 @@ IV - Considerando as razões acima expostas, o conselho directivo da Casa Pia de
 
 1.6 - Assinar todo o tipo de certidões e declarações no âmbito das suas competências.
 
-2 - No licenciado José Manuel Martins Lucas:
+2 - No licenciado [nome]:
 
 2.1 - A delegação de competências nas matérias específicas da sua área de responsabilidade compreende:
 
@@ -251,7 +253,7 @@ IV - Considerando as razões acima expostas, o conselho directivo da Casa Pia de
 
 2.6 - Assinar todo o tipo de certidões e declarações no âmbito das suas competências.
 
-3 - Na licenciada Maria Manuela Machado Araújo:
+3 - Na licenciada [nome]:
 
 3.1 - A delegação de competências nas matérias específicas das áreas da sua responsabilidade compreende:
 
@@ -329,7 +331,7 @@ IV - Considerando as razões acima expostas, o conselho directivo da Casa Pia de
 
 3.7 - Assinar todo o tipo de certidões e declarações no âmbito das suas competências.
 
-4 - Ao abrigo do disposto no artigo 41.º do Código do Procedimento Administrativo, o conselho directivo deliberou que, na ausência, falta ou impedimento da sua presidente, compete ao vice-presidente, José Manuel Martins Lucas, assegurar a sua substituição e ambos os vice-presidentes, em igualdade de circunstâncias, serão substituídos pela presidente Maria Cristina Ricardo Inês Fangueiro.
+4 - Ao abrigo do disposto no artigo 41.º do Código do Procedimento Administrativo, o conselho directivo deliberou que, na ausência, falta ou impedimento da sua presidente, compete ao vice-presidente, [nome], assegurar a sua substituição e ambos os vice-presidentes, em igualdade de circunstâncias, serão substituídos pela presidente Maria Cristina Ricardo Inês Fangueiro.
 
 5 - Todas as delegações previstas nos números anteriores incluem os substitutos dos delegados.
 

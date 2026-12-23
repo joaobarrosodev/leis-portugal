@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Nos termos do disposto no n.º 1 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, e no artigo 5.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, alterada e republicada pela [Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900), de 11 de julho, torna-se pública a retificação ao [Aviso n.º 24197/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/24197-2026-1175177116), publicado no Diário da República, 2.ª série, n.º 190, de 30 de setembro de 2026, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira e categoria de assistente técnico, que continha inexatidões, que, infra, se retificam:
 
-No [Aviso n.º 24197/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/24197-2026-1175177116), no corpo de texto, onde se lê «Manuela Fernandes Gomes Marques» deve ler-se «Karine Costa de Azevedo».
+No [Aviso n.º 24197/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/24197-2026-1175177116), no corpo de texto, onde se lê «[nome]» deve ler-se «[nome]».
 
 1 de outubro de 2026. - O Presidente da Direção da AINTAR, Paulo Jorge Catalino de Almeida Ferraz.
 

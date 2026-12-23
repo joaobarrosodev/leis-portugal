@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:220348:por
 title: Decreto n.º 263
 short_title: null
-summary: Decreto n.º 263, resolvendo o recurso n.º 14408, em que era recorrente Alberto Bramão, representante da Agência Lusa,
-  de Lisboa
+summary: Decreto n.º 263, resolvendo o recurso n.º 14408, em que era recorrente [nome], representante da Agência Lusa, de
+  Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

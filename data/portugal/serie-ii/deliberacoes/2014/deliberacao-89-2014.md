@@ -4,7 +4,7 @@ id: pt:dre:2627687:por
 title: Deliberação n.º 89/2014
 short_title: null
 summary: Alteração da alínea h) do n.º 1 do artigo 11.º e do n.º 1 do artigo 27.º dos Estatutos da Fundação Bienal de Arte
-  de Cerveira, F. P.
+  [nome], F. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 89/2014
 
-Publica-se, no cumprimento do n.º 1 do artigo 60.º da Lei-Quadro das Fundações, Lei N.º 24/2012 de 9 de julho, a alteração da alínea h) do n.º 1 do artigo 11.º e do n.º 1 do artigo 27.º dos Estatutos da Fundação Bienal de Arte de Cerveira, F.P., aprovada pela Assembleia Municipal de Vila Nova de Cerveira de 23 de dezembro de 2013, que passam a ter a seguinte redação:
+Publica-se, no cumprimento do n.º 1 do artigo 60.º da Lei-Quadro das Fundações, Lei N.º 24/2012 de 9 de julho, a alteração da alínea h) do n.º 1 do artigo 11.º e do n.º 1 do artigo 27.º dos Estatutos da Fundação Bienal de Arte [nome], F.P., aprovada pela Assembleia Municipal de Vila Nova de Cerveira de 23 de dezembro de 2013, que passam a ter a seguinte redação:
 
 ###### Artigo 11.º — Competências do Conselho Diretivo
 

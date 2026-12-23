@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2373869:por
 title: Portaria n.º 59/2008
 short_title: null
-summary: Promoção ao posto de COR do TCOR TODCI 039575-H João Manuel Gomes Pinto Maldonado
+summary: Promoção ao posto de COR do TCOR TODCI [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Quadro de Oficiais TODCI
 
 Coronel:
 
-TCOR TODCI ADCN 039575-H, João Manuel Gomes Pinto Maldonado - CAOC8.
+TCOR TODCI ADCN [número], [nome] - CAOC8.
 
-Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, pelo que não ocupa a vaga deixada em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TODCI 016530-B António Oliveira da Silva, verificada em 17 de Dezembro de 2007.
+Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, pelo que não ocupa a vaga deixada em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TODCI [número] [nome], verificada em 17 de Dezembro de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 17 de Dezembro de 2007.
 

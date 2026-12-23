@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1480/2025
 
-Por deliberação de 31 de outubro de 2025 do Conselho de Administração da Unidade Local de Saúde de Castelo Branco, EPE e, sob proposta do Diretor Clinico dos Cuidados de Saúde Primários, é nomeado Diretor do Internato Médico de MGF da Unidade Local de Saúde de Castelo Branco, EPE o Dr. Diogo Filipe Soares Pereira Anes, Assistente de MGF, em regime de Comissão de Serviço pelo prazo de 3 anos nos termos do artigo 12.º/3 da Portaria n.º 79/2018 de 16 de março, com produção de efeitos a 01 de novembro de 2025.
+Por deliberação de 31 de outubro de 2025 do Conselho de Administração da Unidade Local de Saúde de Castelo Branco, EPE e, sob proposta do Diretor Clinico dos Cuidados de Saúde Primários, é nomeado Diretor do Internato Médico de MGF da Unidade Local de Saúde de Castelo Branco, EPE o Dr. [nome], Assistente de MGF, em regime de Comissão de Serviço pelo prazo de 3 anos nos termos do artigo 12.º/3 da Portaria n.º 79/2018 de 16 de março, com produção de efeitos a 01 de novembro de 2025.
 
-19 de novembro de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. José António Basílio.
+19 de novembro de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. [nome].
 
 319794347

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,25 +110,25 @@ Onde se lê:
 
 "5 - [...]
 
-Inês Alexandra Gomes da Costa Andrade, por Lara Raquel Magalhães Santos Teixeira Carvalho, Chefe da Divisão dos Recursos Hídricos Interiores e nas ausências e impedimentos desta por Rui Manuel da Costa Ribeiro, Chefe da Divisão de Assuntos Administrativos e Financeiros;"
+[nome], por [nome], Chefe da Divisão dos Recursos Hídricos Interiores e nas ausências e impedimentos desta por [nome], Chefe da Divisão de Assuntos Administrativos e Financeiros;"
 
 deve ler-se:
 
 "5 - [...]
 
-Inês Alexandra Gomes da Costa Andrade, por António Filipe Matos Afonso, chefe da Divisão do Douro Interior, António Normando Maia Ramos, chefe da Divisão de Recursos Hídricos do Litoral, por José João Fernandes Mamede, chefe da Divisão de Planeamento e Informação, por Lara Raquel Magalhães Santos Teixeira Carvalho, chefe da Divisão dos Recursos Hídricos Interiores, e por Rui Manuel da Costa Ribeiro, chefe da Divisão de Assuntos Administrativos e Financeiros, nas matérias relativas a cada uma das respetivas divisões;"
+[nome], por [nome], chefe da Divisão do Douro Interior, [nome], chefe da Divisão de Recursos Hídricos do Litoral, por [nome], chefe da Divisão de Planeamento e Informação, por [nome], chefe da Divisão dos Recursos Hídricos Interiores, e por [nome], chefe da Divisão de Assuntos Administrativos e Financeiros, nas matérias relativas a cada uma das respetivas divisões;"
 
 E onde se lê:
 
 "5 - [...]
 
-Maria João da Silva Pinto, por Maria Teresa de Carvalhal Soares Ponce Álvares Vieira, Chefe de Divisão de Ordenamento e Valorização e nas ausências e impedimentos desta por António José Rodrigues, Chefe de Divisão de Obras e Segurança;"
+[nome], por [nome], Chefe de Divisão de Ordenamento e Valorização e nas ausências e impedimentos desta por [nome], Chefe de Divisão de Obras e Segurança;"
 
 deve ler-se:
 
 "5 - [...]
 
-Maria João da Silva Pinto, por Maria Teresa de Carvalhal Soares Ponce Álvares Vieira, chefe de divisão de Ordenamento e Valorização e nas ausências e impedimentos desta por Bruno Miguel Rodrigues Pires, chefe de divisão de Obras e Segurança;"
+[nome], por [nome], chefe de divisão de Ordenamento e Valorização e nas ausências e impedimentos desta por [nome], chefe de divisão de Obras e Segurança;"
 
 O presente despacho produz efeitos à data do despacho ora retificado.
 

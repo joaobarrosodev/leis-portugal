@@ -1,0 +1,152 @@
+---
+schema_version: '1.0'
+id: eu:celex:31997D0406:por
+title: '97/406/CE: Decisão da Comissão de 18 de Junho de 1997'
+short_title: null
+summary: '97/406/CE: Decisão da Comissão de 18 de Junho de 1997 que autoriza os Estados-membros a permitir temporariamente
+  a comercialização de sementes de aveia (Avena sativa) e cevada (Hordeum vulgare) que não satisfaçam as exigências da Directiva
+  66/402/CEE do Conselho'
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1997/406
+official_date: null
+publication_date: '1997-06-27'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 169 de 27.6.1997
+  number: '169'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/cad54a58-649b-408a-8445-8ca36875bcff.0009.02/DOC_1
+entry_into_force_dates:
+- '1997-06-19'
+end_of_validity_date: '1997-06-30'
+legal_status: not_in_force
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31997D0406
+  eli: http://data.europa.eu/eli/dec/1997/406/oj
+  oj: oj:JOL_1997_169_R_0089_031
+  dre: null
+  dre_path: null
+  internal: eu:celex:31997D0406:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31997D0406
+  metadata_url: http://publications.europa.eu/resource/cellar/cad54a58-649b-408a-8445-8ca36875bcff.0009
+  content_url: http://publications.europa.eu/resource/cellar/cad54a58-649b-408a-8445-8ca36875bcff.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:03Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-15T01:52:13.120+02:00'
+integrity:
+  source_sha256: f9a8abe388abc7b23abae35528cb6b7483f188be8beb0f07f5274a9512513b46
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:03Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- Finlândia
+- aveia
+- derrogação ao direito da UE
+- norma de comercialização
+- qualidade do produto
+- semente
+relationships:
+- type: based_on
+  target: celex:31966L0402
+  label: null
+  source: http://publications.europa.eu/resource/cellar/7fc42eea-19dd-4763-90ac-2ae9268d818f
+  date: '2010-03-08'
+article_structure:
+  article_count: 4
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:03Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# 97/406/CE: Decisão da Comissão de 18 de Junho de 1997
+
+DECISÃO DA COMISSÃO de 18 de Junho de 1997 que autoriza os Estados-membros a permitir temporariamente a comercialização de sementes de aveia (Avena sativa) e cevada (Hordeum vulgare) que não satisfaçam as exigências da Directiva 66/402/CEE do Conselho (97/406/CE)
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta a Directiva 66/402/CEE do Conselho, de 14 de Junho de 1966, relativa à comercialização de sementes de cereais (1), com a última redacção que lhe foi dada pela Directiva 96/72/CE (2), e, nomeadamente, o seu artigo 17º,
+
+Tendo em conta o pedido apresentado pela Finlândia,
+
+Considerando que, na Finlândia, a produção de sementes de determinadas variedades de aveia (Avena sativa) e de cevada (Hordeum vulgare) que satisfazem as exigências da referida directiva relativamente ao número máximo de gerações de «sementes certificadas» previsto na mesma directiva foi insuficiente em 1996, não permitindo, pois, satisfazer as necessidades deste país;
+
+Considerando que não é possível satisfazer adequadamente essas necessidades com sementes provenientes de outros Estados-membros, ou de países terceiros, que satisfaçam todas as exigências previstas na directiva referida;
+
+Considerando que a Finlândia deve, pois, ser autorizada a permitir, por um período com termo em 30 de Junho de 1997, a comercialização de sementes das espécies acima referidas submetidas a exigências menos rigorosas;
+
+Considerando, além disso, que os outros Estados-membros capazes de abastecer a Finlândia com sementes desse tipo que não satisfazem as exigências da directiva em causa devem ser autorizados a permitir a comercialização das mesmas;
+
+Considerando que as medidas previstas na presente decisão estão em conformidade com o parecer do Comité permanente das sementes e propágulos agrícolas, hortícolas e florestais,
+
+ADOPTOU A PRESENTE DECISÃO:
+
+###### Artigo 1º
+
+A Finlândia fica autorizada a permitir, por um período que termina em 30 de Junho de 1997, a comercialização no seu território de um máximo de 1 900 toneladas de «sementes certificadas» de aveia (Avena sativa), de variedades do tipo Veli ou Yty, bem como 3 000 toneladas de «sementes certificadas» de cevada (Hordeum vulgare) de variedades do tipo Arra ou Kalle que não satisfaçam as exigências previstas na Directiva 66/402/CEE no que diz respeito ao número máximo de gerações desde que:
+
+a) As sementes sejam certificadas como sementes de terceira geração;
+
+b) Do rótulo oficial conste a menção «Sementes de terceira geração».
+
+###### Artigo 2º
+
+Os Estados-membros, com excepção do Estado-membro requerente, ficam também autorizados a permitir, em conformidade com o artigo 1º e para os efeitos previstos pelo Estado-membro requerente, a comercialização nos seus territórios das sementes autorizadas a ser comercializadas nos termos da presente decisão.
+
+###### Artigo 3º
+
+Os Estados-membros notificarão imediatamente a Comissão e os outros Estados-membros das quantidades de sementes rotuladas cuja comercialização nos seus territórios é autorizada nos termos da presente decisão.
+
+###### Artigo 4º
+
+Os Estados-membros são os destinatários da presente decisão.
+
+Feito em Bruxelas, em 18 de Junho de 1997.
+
+Pela Comissão
+
+Franz FISCHLER
+
+Membro da Comissão
+
+(1) JO nº 125 de 11. 7. 1966, p. 2309/66.
+
+(2) JO nº L 304 de 27. 11. 1996, p. 10.

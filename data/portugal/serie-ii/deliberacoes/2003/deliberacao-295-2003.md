@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 295/2003
 
-Deliberação n.º 295/2003. - A imperiosa necessidade de manter o normal funcionamento de áreas determinantes à actividade do Hospital no período compreendido entre a cessação de funções do administrador-delegado, Dr. João Manuel Alves da Silveira Ribeiro, e a nomeação para o referido cargo do Dr. António José Albino Freire, obrigou os responsáveis dos Serviços de Gestão de Recursos Humanos, Gestão de Doentes e da Área dos Meios Complementares de Diagnóstico e Terapêutica à continuação da prática de actos para os quais tinham delegações de competências concedidas pelo administrador cessante e que originariamente pertenciam ao conselho de administração.
+Deliberação n.º 295/2003. - A imperiosa necessidade de manter o normal funcionamento de áreas determinantes à actividade do Hospital no período compreendido entre a cessação de funções do administrador-delegado, Dr. [nome], e a nomeação para o referido cargo do Dr. [nome], obrigou os responsáveis dos Serviços de Gestão de Recursos Humanos, Gestão de Doentes e da Área dos Meios Complementares de Diagnóstico e Terapêutica à continuação da prática de actos para os quais tinham delegações de competências concedidas pelo administrador cessante e que originariamente pertenciam ao conselho de administração.
 
 Relativamente ao Serviço de Aprovisionamento e ao Serviço Financeiro, cujos responsáveis foram nomeados por deliberação deste conselho de administração de 18 de Dezembro de 2002, verificou-se igualmente a prática de actos que asseguraram a normal gestão nas respectivas áreas, actos esses identificáveis nos despachos de delegação de competências, não nestes dirigentes, mas nos que em momento imediatamente anterior desempenhavam essas funções.
 
-Porque tal actuação visou apenas e só garantir a normal actividade dos serviços em referência, delibera o conselho de administração ratificar todos os actos praticados nas circunstâncias atrás referidas, de 16 de Dezembro de 2002 a 19 de Janeiro de 2003, pelos responsáveis dos serviços e áreas citados, respectivamente Dr.ª Maria da Conceição Coelho da Cruz Costa de Oliveira, Dr.ª Maria Isabel Borges Duarte Guerreiro, Dr.ª Marina Judite Peres da Silva, Dr.ª Maria do Carmo Soares Ferreira e Dr.ª Maria Armanda Mourato Bravo Moura.
+Porque tal actuação visou apenas e só garantir a normal actividade dos serviços em referência, delibera o conselho de administração ratificar todos os actos praticados nas circunstâncias atrás referidas, de 16 de Dezembro de 2002 a 19 de Janeiro de 2003, pelos responsáveis dos serviços e áreas citados, respectivamente Dr.ª [nome], Dr.ª [nome], Dr.ª [nome], Dr.ª [nome].ª [nome].
 
-5 de Fevereiro de 2003. - O Conselho de Administração: F. Coelho Rosa, presidente - J. A. Correia da Cunha, director clínico - M. P. Silvestre Coelho, enfermeira-directora.
+5 de Fevereiro de 2003. - O Conselho de Administração: F. Coelho Rosa, presidente - [nome], director clínico - [nome], enfermeira-directora.

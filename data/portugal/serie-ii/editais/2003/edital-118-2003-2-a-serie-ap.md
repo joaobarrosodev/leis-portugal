@@ -37,6 +37,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 90.º» entre os artigos 8.º e 10.º; usado o 9.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -383,7 +385,7 @@ Igreja (1);
 
 Agoncida (1).
 
-Nogueira da Regedoura:
+[nome]:
 
 Largo do Dr. Ferreira Soares (1);
 
@@ -529,7 +531,7 @@ Mozelos ... 2
 
 Mosteirô ... 2
 
-Nogueira da Regedoura ... 3
+[nome] ... 3
 
 Paços de Brandão ... 4
 

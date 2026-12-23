@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ a) Autorizar as despesas previstas na alínea a) do n.º 1, na alínea a) do n.�
 
 b) Autorizar o pagamento de qualquer despesa devidamente autorizada e em condições de se processar o respectivo pagamento.
 
-2 - Nos Vice Reitores, Professores Doutores Sérgio Manuel Machado Jesus e Maria Fernanda Ludovina Inácio Matias, a competência para autorizar despesas, com a locação e aquisição de bens e serviços, até aos montantes previstos na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
+2 - Nos Vice Reitores, Professores Doutores [nome], a competência para autorizar despesas, com a locação e aquisição de bens e serviços, até aos montantes previstos na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-3 - No Administrador, Licenciado João Manuel Paulo Rodrigues a competência para autorizar despesas, com a locação e aquisição de bens e serviços, até ao montante de 99 759,58 (euro) previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
+3 - No Administrador, Licenciado [nome] a competência para autorizar despesas, com a locação e aquisição de bens e serviços, até ao montante de 99 759,58 (euro) previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-4 - Nos Directores das Unidades Orgânicas, Professor Doutor Rui Manuel Cabral e Silva, Professor Doutor Efigénio da Luz Rebelo, Professor Doutor António Manuel da Costa Guedes Branco, Professor Doutor Paulo Manuel Roque Águas, Professora Doutora Carolina Moreira da Silva Fernandes de Sousa, Professora Doutora Ana Maria de Melo Sampaio de Freitas, Professor Ilídio da Encarnação de Jesus Neto Mestre, a competência para autorizar despesas, com a locação e aquisição de bens e serviços, até ao montante de 99.759,58 (euro).
+4 - Nos Directores das Unidades Orgânicas, Professor Doutor [nome], Professor Doutor [nome], Professor Doutor [nome], Professor Doutor [nome], Professora [nome], Professora [nome], Professor [nome], a competência para autorizar despesas, com a locação e aquisição de bens e serviços, até ao montante de 99.759,58 (euro).
 
 As competências ora delegadas podem ser subdelegadas, nos termos e ao abrigo do disposto no artigo 36.º do Código do procedimento Administrativo.
 

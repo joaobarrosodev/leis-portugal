@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 Publicação do Regulamento de Apoio ao Movimento Associativo de Carnide
 
-Susana Maria Bernardo Vieira da Cruz, Presidente da Junta de Freguesia de Carnide:
+[nome], Presidente da Junta de Freguesia de Carnide:
 
 Torna público, para os devidos efeitos legais, que nos termos do disposto na alínea f) do n.º 1 do artigo 9.º e na alínea h) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e em cumprimento do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que a Assembleia de Freguesia de Carnide, em reunião ordinária realizada em 27 de abril de 2026, deliberou aprovar, sob proposta da Junta de Freguesia aprovada em reunião de 23/03/2026 o Regulamento de Apoio ao Movimento Associativo de Carnide, após decurso do período de consulta pública legalmente previsto.
 
@@ -220,7 +222,7 @@ Assim, nos termos do disposto nos artigos 112.º, n.º 7 e 241.º da Constituiç
 
 1 - O Programa é dirigido a todas as associações legalmente existentes, com sede social na Freguesia de Carnide e que desenvolvam as suas atividades na Freguesia em diferentes áreas, nomeadamente: educação, desporto, juventude, cultura, solidariedade social e saúde, imigração, ambiente, apoio à população sénior e outros grupos vulneráveis.
 
-2 - O Programa é igualmente dirigido a associações que não tendo sede na Freguesia, a sua intervenção seja de reconhecido interesse para a comunidade, bem como a grupos informais, compostos, total ou parcialmente, por residentes em Carnide.
+2 - O Programa é igualmente dirigido a associações que não tendo sede na Freguesia, a sua intervenção seja de reconhecido interesse para a comunidade, bem como a grupos informais, compostos, total ou parcialmente, por residentes em [morada].
 
 3 - Os grupos que não se apresentem legalmente constituídos, são elegíveis apenas para efeitos de apoios de natureza material ou logística, sem prejuízo da execução de apoio financeiro indireto, previsto no Artigo 16.º
 

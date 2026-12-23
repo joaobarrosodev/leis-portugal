@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Declaração de rectificação n.º 1109/2009
 
 Por ter saído com inexactidão no DR, 2.ª série, n.º 71, de 13 de Abril de 2009, a deliberação n.º 1102/2009, rectifica-se que onde se lê, nas págs. 14916 e 14917:
 
-"... Licenciada Maria de Fátima Bacalhau Rovisco de Bastos Ruivo, procuradora-adjunta na comarca do Montijo - transferida para a comarca de Lagos;
+"... Licenciada [nome], procuradora-adjunta na comarca do Montijo - transferida para a comarca de Lagos;
 
 (...)
 
-Licenciado Joaquim Claro Nunes, procurador-adjunto na comarca da Figueira da Foz, auxiliar - colocado na comarca da Figueira da Foz;..."
+Licenciado [nome], procurador-adjunto na comarca da Figueira da Foz, auxiliar - colocado na comarca da Figueira da Foz;..."
 
 Deve ler-se:
 
-"... Licenciada Maria de Fátima Bacalhau Rovisco de Bastos Ruivo, procuradora-adjunta na comarca do Montijo - transferida para a comarca de Loures;
+"... Licenciada [nome], procuradora-adjunta na comarca do Montijo - transferida para a comarca de Loures;
 
 (...)
 
-Licenciado José António Claro Nunes, procurador-adjunto na comarca da Figueira da Foz, auxiliar - colocado na comarca da Figueira da Foz;..."
+Licenciado [nome], procurador-adjunto na comarca da Figueira da Foz, auxiliar - colocado na comarca da Figueira da Foz;..."
 
 15 de Abril de 2009. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

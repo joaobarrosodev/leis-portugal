@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 928/2005 (2.ª série)
 
-Edital n.º 928/2005 (2.ª série). - 1 - Nos termos do disposto no artigo 4.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 27 de Julho de 2005 de Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, sob proposta do conselho directivo da Escola Superior de Saúde do Instituto Politécnico de Bragança, após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias úteis a partir da data da publicação do presente aviso, concurso documental para recrutamento de um assistente do 1.º triénio para o exercício de funções docentes na área científica de Dietética.
+Edital n.º 928/2005 (2.ª série). - 1 - Nos termos do disposto no artigo 4.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 27 de Julho de 2005 de [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, sob proposta do conselho directivo da Escola Superior de Saúde do Instituto Politécnico de Bragança, após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias úteis a partir da data da publicação do presente aviso, concurso documental para recrutamento de um assistente do 1.º triénio para o exercício de funções docentes na área científica de Dietética.
 
 2 - A abertura do presente concurso precedeu de declaração de cabimento orçamental expressamente assumida pelo presidente do Instituto Politécnico de Bragança na proposta para autorização de abertura de concurso.
 
@@ -196,18 +198,18 @@ f) Três exemplares do curriculum vitae detalhado, dactilografado a dois espaço
 
 17 - O júri tem a seguinte composição:
 
-Presidente - professora-coordenadora Maria Zita Rodrigues Alves, docente da Escola Superior de Saúde de Bragança.
+Presidente - professora-coordenadora [nome], docente da Escola Superior de Saúde de Bragança.
 
 Vogais efectivos:
 
-Professora-adjunta Maria Augusta Romão da Veiga Branco, docente da Escola Superior de Saúde de Bragança.
+Professora-adjunta [nome], docente da Escola Superior de Saúde de Bragança.
 
-Professor-adjunto Lino Jorge de Jesus Mendes, docente da Escola Superior de Tecnologia da Saúde de Lisboa.
+Professor-adjunto [nome], docente da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Vogais suplentes:
 
-Professora-adjunta Ana Maria Nunes Português Galvão, docente da Escola Superior de Saúde de Bragança.
+Professora-adjunta [nome], docente da Escola Superior de Saúde de Bragança.
 
-Professora-adjunta Lucília de Lurdes Gonçalves, docente da Escola Superior de Saúde de Bragança.
+Professora-adjunta [nome], docente da Escola Superior de Saúde de Bragança.
 
 24 de Outubro de 2005. - Pelo Presidente, (Assinatura ilegível.)

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,103 +95,103 @@ Em cumprimento do disposto no n.º 1 do artigo 4.º da [Lei n.º 35/2014](https:
 
 Procedimento concursal comum aberto por Aviso (extrato) n.º 12338/2024/2, de 13 de junho - Diário da República n.º 113/2024, 2.ª série de 2024-06-13 na Bolsa de Emprego Público com o código de oferta OE202406/0454, de 14 de junho de 2024, para a contratação de Técnico Superior na área da Gestão.
 
-Ana Alexandrina Carvalho de Sousa -15.03 valores
+[nome] -15.03 valores
 
-António Luís Nave d ‘Elvas -14.03 valores
+[nome] d ‘Elvas -14.03 valores
 
 Procedimento concursal comum aberto por Aviso (extrato) n.º 12027/2025/2, de 12 de maio - Diário da República n.º 90/2025, 2.ª série na Bolsa de Emprego Público com o código de oferta OE202505/0399 de 13 de maio de 2025, para a contratação de Técnico Superior na área da economia.
 
-Pedro Jorge Fernandes Rodrigues - 14.70 valores
+[nome] - 14.70 valores
 
 Procedimento concursal comum aberto por Aviso (extrato) n.º 11393/2024/2, de 28 de maio - Diário da República 2.ª série e na Bolsa de Emprego Público com o código de oferta OE202405/1103, de 29 de maio de 2024, para a contratação de assistentes operacionais na área de apoio à educação.
 
-Carina Pinheiro Correia - 14.63 valores
+[nome] - 14.63 valores
 
-Cristina Maria Barroso da Costa Rodrigues - 14.63 valores
+[nome] - 14.63 valores
 
-Leonor Isabel Batista Carrazedo - 13.40 valores
+[nome] - 13.40 valores
 
-Célia Seixas Proença de Moura - 12.50 valores
+[nome] - 12.50 valores
 
-Patrícia Alexandra Costa Silva - 13.40 valores
+[nome] - 13.40 valores
 
-Ana Paula Proença Gonçalves - 13.40 valores
+[nome] - 13.40 valores
 
-Maria de Fátima Aires Costa - 14.33 valores
+[nome] - 14.33 valores
 
-Olga Maria Lopes Costa Roma - 12.17 valores
+[nome] - 12.17 valores
 
-Isabel Fátima Cameira Matos Leitão - 14.63 valores
+[nome] - 14.63 valores
 
-Ana Paula de Jesus Marques Carvalho - 13.70 valores
+[nome] - 13.70 valores
 
-José Carlos Leal Caninhas - 13.40 valores
+[nome] - 13.40 valores
 
 Procedimento concursal comum aberto por Aviso (extrato) n.º 11393/2024/2, de 28 de maio - Diário da República 2.ª série e na Bolsa de Emprego Público com o código de oferta OE202405/1103, de 29 de maio de 2024, para a contratação de assistentes operacionais na área de apoio à saúde.
 
-Cristina Isabel Valentim Nascimento Silva - 12.13 valores
+[nome] - 12.13 valores
 
-Maria de Fátima de Matos Bidarra Palmeirão - 13.07 valores
+[nome] - 13.07 valores
 
-Maria Rosa Tavares Elvas Eusébio - 13.07 valores
+[nome] - 13.07 valores
 
 Procedimento concursal comum aberto por Aviso (extrato) n.º 11393/2024/2, de 28 de maio - Diário da República 2.ª série e na Bolsa de Emprego Público com o código de oferta OE202405/1103, de 29 de maio de 2024, para a contratação de assistentes operacionais na área de instalações desportivas.
 
-Henrique Antunes da Silva - 14.00 valores
+[nome] - 14.00 valores
 
-Nádia Vicente Antão - 13.07 valores
+[nome] - 13.07 valores
 
-Rui André Barata Pinto Pereira da Fonte - 13.70 valores
+[nome] - 13.70 valores
 
 Procedimento concursal comum aberto por Aviso (extrato) n.º 11393/2024/2, de 28 de maio - Diário da República 2.ª série e na Bolsa de Emprego Público com o código de oferta OE202405/1103, de 29 de maio de 2024, para a contratação de assistentes operacionais na área de vigilantes de transportes escolares.
 
-Ricardo José Cruz Quelhas - 14.67 valores
+[nome] - 14.67 valores
 
-Tiago Miguel Robalo Esteves - 14.37 valores
+[nome] - 14.37 valores
 
-Cristina Maria Martins Palmeirão dos Santos - 13.03 valores
+[nome] - 13.03 valores
 
-José Carlos da Silva Feliciano - 13.10 valores
+[nome] - 13.10 valores
 
 Procedimento concursal comum aberto por Aviso (extrato) n.º 11393/2024/2, de 28 de maio - Diário da República 2.ª série e na Bolsa de Emprego Público com o código de oferta OE202405/1103, de 29 de maio de 2024, para a contratação de assistentes operacionais na área de limpeza e higiene de edifícios municipais.
 
-Cristiana Pais Ribeiro - 13.07 valores
+[nome] - 13.07 valores
 
-Cristina Paula Pedro Fonseca -13.07 valores
+[nome] -13.07 valores
 
-Maria Dulce Ferreira Alves - 13.07 valores
+[nome] - 13.07 valores
 
-Mariana Maria da Silva Cardoso - 15.03 valores
+[nome] - 15.03 valores
 
 Procedimento concursal comum aberto por Aviso (extrato) n.º 11393/2024/2, de 28 de maio - Diário da República 2.ª série e na Bolsa de Emprego Público com o código de oferta OE202405/1103, de 29 de maio de 2024, para a contratação de assistentes operacionais na área de serviços limpeza de vias municipais e proteção florestal e ambiente.
 
-Bruno Miguel Marques Dias - 14.00 valores
+[nome] - 14.00 valores
 
 Procedimento concursal Comum (Referência A), aberto por Aviso (extrato) n.º 13617/2024/2, de 03 de julho - Diário da República 2.ª série e na Bolsa de Emprego Público com o código de oferta OE202407/0180 a 03 de julho de 2024, para ocupação de postos de trabalho na categoria /carreira de Assistente Técnico, na área das finanças e tesouraria.
 
-Delfim Augusto Henriques dos Santos - 15.30 valores
+[nome] - 15.30 valores
 
-Tatiana Patrícia Nave do Nascimento Saraiva - 14.97 valores
+[nome] - 14.97 valores
 
-Bruno da Silva Mendes - 12.10 valores
+[nome] - 12.10 valores
 
-Nádia Alexandra Lucas Palmeirão - 14.97 valores
+[nome] - 14.97 valores
 
 Procedimento concursal Comum (Referência B), aberto por Aviso (extrato) n.º 13617/2024/2, de 03 de julho - Diário da República 2.ª série e na Bolsa de Emprego Público com o código de oferta OE202407/0180 a 03 de julho de 2024, para ocupação de postos de trabalho na categoria /carreira de Assistente Técnico, na área da cultura e turismo.
 
-Milene Alexandre Pinto Santos - 14.97 valores
+[nome] - 14.97 valores
 
 Procedimento concursal Comum (Referência C), aberto por Aviso (extrato) n.º 13617/2024/2, de 03 de julho - Diário da República 2.ª série e na Bolsa de Emprego Público com o código de oferta OE202407/0180 a 03 de julho de 2024, para ocupação de postos de trabalho na categoria /carreira de Assistente Técnico, na área de Planeamento, Obras e Urbanismo.
 
-Telma Filipa da Silva Leal - 15.30 valores
+[nome] - 15.30 valores
 
-Joana Filipa Tomás Teixeira - 14.97 valores
+[nome] - 14.97 valores
 
-Ana Margarida Vaz Leal Esteves - 15.30 valores
+[nome] - 15.30 valores
 
-Paula Cristina Oliveira Rodrigues - 13.97 valores
+[nome] - 13.97 valores
 
-Rui Pedro Gomes de Sousa - 14.97 valores
+[nome] - 14.97 valores
 
 14 de julho de 2026. - O Presidente da Câmara Municipal, António Luís Beites Soares.
 

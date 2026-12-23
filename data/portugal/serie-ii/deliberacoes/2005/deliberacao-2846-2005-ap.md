@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2846/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 24 de Junho de 2005:
 
-Maria Clara Alves Branco Resende, técnica de 2.ª classe (radiologia) do quadro da Sub-Região de Saúde de Viseu - autorizada a prorrogação do regime de requisição neste hospital por mais um ano.
+[nome], técnica de 2.ª classe (radiologia) do quadro da Sub-Região de Saúde de Viseu - autorizada a prorrogação do regime de requisição neste hospital por mais um ano.
 
 13 de Julho de 2005. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

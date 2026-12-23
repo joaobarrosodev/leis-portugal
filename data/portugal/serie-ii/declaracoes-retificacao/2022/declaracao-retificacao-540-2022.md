@@ -4,7 +4,7 @@ id: pt:dre:184687817:por
 title: Declaração de Retificação n.º 540/2022
 short_title: null
 summary: Retificação do Aviso (extrato) n.º 12360/2021, publicado no Diário da República, 2.ª série, n.º 127, de 2 de julho
-  de 2021, referente à enfermeira Filipa Andreia Lopes Alves
+  de 2021, referente à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 540/2022
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 12360/2021](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12360-2021-166264662) no Diário da República, 2.ª série, n.º 127, de 2 de julho de 2021, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado com a enfermeira Filipa Andreia Lopes Alves, procede-se à respetiva retificação, nos termos que se segue:
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 12360/2021](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12360-2021-166264662) no Diário da República, 2.ª série, n.º 127, de 2 de julho de 2021, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado com a enfermeira [nome], procede-se à respetiva retificação, nos termos que se segue:
 
 Onde se lê:
 
-«Vogais efetivos: [...] e Marta Raquel Sequeira Alves, Enfermeiras Especialistas;»
+«Vogais efetivos: [...] e [nome], Enfermeiras Especialistas;»
 
 deve ler-se:
 
-«Vogais efetivos: [...] e Marta Sofia Jesus Antunes, Enfermeiras Especialistas;»
+«Vogais efetivos: [...] e [nome], Enfermeiras Especialistas;»
 
 17 de maio de 2022. - O Vogal do Conselho Diretivo, Nuno Ribeiro de Matos Venade.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2822583:por
 title: Portaria n.º 768/2008
 short_title: null
-summary: Promove-se ao posto de primeiro-tenente da classe de serviço técnico o 501283, segundo-tenente Joaquim Fernando Torga
-  Dionísio (no quadro)
+summary: Promove-se ao posto de primeiro-tenente da classe de serviço técnico o [número], segundo-tenente [nome] (no quadro)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,10 +86,10 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, o seguinte segundo-tenente da classe de Serviço Técnico:
 
-501283 2TEN STH Joaquim Fernando Torga Dionísio
+[número] 2TEN STH [nome]
 
 (no quadro), que satisfez as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2007, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe, respectivamente, à esquerda do 205177 primeiro-tenente da classe de Serviço Técnico Adolfo Renato Alves Martins Lobo e à direita do 182980 primeiro-tenente da classe de Serviço Técnico Fernando José Fialho dos Santos Lucas.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe, respectivamente, à esquerda do [número] primeiro-tenente da classe de Serviço Técnico [nome] e à direita do [número] primeiro-tenente da classe de Serviço Técnico [nome].
 
 2 de Setembro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

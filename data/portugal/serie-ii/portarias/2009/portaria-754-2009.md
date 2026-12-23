@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1364360:por
 title: Portaria n.º 754/2009
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ TPAA 057388-E Joaquim Manuel Relvas Pinto Ribeiro
+summary: Promoção ao posto de TCOR do MAJ TPAA [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ Quadro de Oficiais TPAA:
 
 Tenente-coronel:
 
-MAJ TPAA Q 057388-E Joaquim Manuel Relvas Pinto Ribeiro - Balum.
+MAJ TPAA Q [número] [nome] - Balum.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TPAA 043695-L Luís Alberto Ribeiro Nunes, verificada em 18MAI09.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TPAA [número] [nome], verificada em 18MAI09.
 
 Conta a antiguidade e os efeitos administrativos desde 18MAI09.
 
-Fica colocado na respectiva lista de antiguidades à esquerda do TCOR TPAA 018296-G Manuel Francisco Afonso Domingos.
+Fica colocado na respectiva lista de antiguidades à esquerda do TCOR TPAA [número] [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-20 de Maio de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+20 de Maio de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202139748

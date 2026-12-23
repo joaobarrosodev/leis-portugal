@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1470/2013
 
-Ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º Código do Procedimento Administrativo, do n.º 2 do artigo 5.º [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, dos artigos 2.º e 7.º do [Decreto-Lei n.º 213/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2012-175525), de 25 de setembro e da alínea t) do n.º 2 do artigo 17.º dos Estatutos aprovados pela Portaria n.º 135/2012, de 8 de maio, o Conselho Diretivo, do Instituto da Segurança Social, I. P., delibera delegar nos diretores de segurança social, António Maria dos Santos Sousa, Helena Maria Fernandes Branquinho Morgado Barreto, Rui Miguel Meira Barreira, Martinho Eduardo Nascimento, António de Melo Bernardo, Ramiro Ferreira Miranda, Sónia Cristina Silva dos Ramos Anjinho Ferro, Ofélia Isabel Andrés da Conceição Ramos Costa, Jacinto Dias, Maria do Céu Costa Bogalho Mendes, Susana Martins Branco, João Carlos Vintém Laranjo, Manuel Moreira de Sampaio Pimentel Leitão, Tiago de Sampaio e Melo Marques Leite, Ana Clara de Sousa Birrento Matos Silva, Paulo Jorge Araújo Vale, José Augusto Fernandes Barroso Borges Rebelo e Joaquim António Ferreira Seixas, respetivamente, dos Centros Distritais de Aveiro, Beja, Braga, Bragança, Castelo Branco, Coimbra, Évora, Faro, Guarda, Leiria, Lisboa, Portalegre, Porto, Santarém, Setúbal, Viana do Castelo, Vila Real e Viseu, com faculdade de subdelegação, os poderes necessários para, no âmbito geográfico de atuação dos respetivos serviços, praticar os seguintes atos:
+Ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º Código do Procedimento Administrativo, do n.º 2 do artigo 5.º [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, dos artigos 2.º e 7.º do [Decreto-Lei n.º 213/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2012-175525), de 25 de setembro e da alínea t) do n.º 2 do artigo 17.º dos Estatutos aprovados pela Portaria n.º 135/2012, de 8 de maio, o Conselho Diretivo, do Instituto da Segurança Social, I. P., delibera delegar nos diretores de segurança social, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], respetivamente, dos Centros Distritais de Aveiro, Beja, Braga, Bragança, Castelo Branco, Coimbra, Évora, Faro, Guarda, Leiria, Lisboa, Portalegre, Porto, Santarém, Setúbal, Viana do Castelo, Vila Real e Viseu, com faculdade de subdelegação, os poderes necessários para, no âmbito geográfico de atuação dos respetivos serviços, praticar os seguintes atos:
 
 1 - Autorizar, através da celebração de acordos de regularização voluntária previstos nos artigos 2.º e 3.º, do [Decreto-Lei n.º 213/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2012-175525), de 25 de setembro, o pagamento diferido de contribuições e quotizações em dívida relativas a um período máximo de três meses e que não tenham sido objeto de participação para efeitos de cobrança coerciva.
 

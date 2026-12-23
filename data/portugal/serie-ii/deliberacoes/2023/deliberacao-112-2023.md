@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,7 +167,7 @@ O Cemitério da freguesia, após a realização de alguns melhoramentos necessá
 
 De Segunda a Sábado, das 09,00 às 18,00 horas;
 
-Domingos e Dia de todos os Santos, das 08,30 às 18,00 horas.
+[nome] de todos os Santos, das 08,30 às 18,00 horas.
 
 ###### Artigo 3.º — Receção e Inumação de Cadáveres
 
@@ -723,7 +725,7 @@ I - Gato... 4,00(euro)
 
 Cemitério (*)
 
-Concessão de terreno para Sepultura Perpetua (Cemitério Velho)... 400,00(euro)
+Concessão de terreno para [nome] (Cemitério Velho)... 400,00(euro)
 
 Concessão de terreno para construção de Jazigo (Cemitério Novo)...4.500,00(euro)
 

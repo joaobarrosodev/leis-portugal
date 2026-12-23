@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,32 +96,32 @@ Deliberação n.º 331/2006. - Deliberação sobre colocação de juízes de paz
 
 Considerando o disposto no n.º 3 do artigo 217.º da Constituição da República Portuguesa, no artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, no artigo 13.º do [Decreto-Lei n.º 225/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2005-468998), de 28 de Dezembro, e na respectiva ratio legis e no regulamento de nomeações de juízes de paz, o Conselho de Acompanhamento dos Julgados de Paz delibera o seguinte:
 
-Dr.ª Maria Judite Costa Dias Matias, juíza de paz do agrupamento sediado em Oliveira do Bairro - transferida para o Julgado de Paz de Sintra, conforme requereu.
+Dr.ª [nome], juíza de paz do agrupamento sediado em Oliveira do Bairro - transferida para o Julgado de Paz de Sintra, conforme requereu.
 
-Dr. Dionísio dos Santos Campos, juiz de paz coordenador do Julgado de Paz de Vila Nova de Poiares - transferido para o Julgado de Paz de Coimbra, conforme requereu.
+Dr. [nome], juiz de paz coordenador do Julgado de Paz de Vila Nova de Poiares - transferido para o Julgado de Paz de Coimbra, conforme requereu.
 
 Estas duas transferências terão efeitos a partir, respectivamente, dos dias das instalações dos Julgados de Paz de Sintra e de Coimbra.
 
-Dr. Dionísio dos Santos Campos, juiz de paz agora coordenador do Julgado de Paz de Vila Nova de Polares e, posteriormente, coordenador do Julgado de Paz de Coimbra - designado para, a título excepcional, em acumulação provisória, assegurar o funcionamento normal do Julgado de Paz do Porto, sem prejuízo da sua situação básica, até fim de Maio de 2006.
+Dr. [nome], juiz de paz agora coordenador do Julgado de Paz de Vila Nova de Polares e, posteriormente, coordenador do Julgado de Paz de Coimbra - designado para, a título excepcional, em acumulação provisória, assegurar o funcionamento normal do Julgado de Paz do Porto, sem prejuízo da sua situação básica, até fim de Maio de 2006.
 
 Esta situação tem efeitos imediatos, aliás, na linha do que está a acontecer.
 
-Dr.ª Filomena Maria Veiga de Matos Costa, juíza de paz coordenadora do Julgado de Paz de Miranda do Corvo - designada para, em acumulação provisória, assegurar o funcionamento normal do Julgado de Paz de Vila Nova de Polares, sem prejuízo da sua referida situação básica.
+Dr.ª [nome], juíza de paz coordenadora do Julgado de Paz de Miranda do Corvo - designada para, em acumulação provisória, assegurar o funcionamento normal do Julgado de Paz de Vila Nova de Polares, sem prejuízo da sua referida situação básica.
 
 Esta situação terá efeitos a partir da instalação do Julgado de Paz de Coimbra.
 
-Dr.ª Sofia Campos Coelho, então juíza de paz coordenadora do Julgado de Paz sediado em Oliveira do Bairro - designada para, em acumulação provisória, assegurar o funcionamento normal do Julgado de Paz de Santa Maria da Feira, sem prejuízo da sua referida situação básica.
+Dr.ª [nome], então juíza de paz coordenadora do Julgado de Paz sediado em Oliveira do Bairro - designada para, em acumulação provisória, assegurar o funcionamento normal do Julgado de Paz de Santa Maria da Feira, sem prejuízo da sua referida situação básica.
 
 Esta situação terá efeitos a partir da instalação do Julgado de Paz de Santa Maria da Feira.
 
-Dr.ª Ângela Cristina Silva Cerdeira, juíza de paz coordenadora do Julgado de Paz de Terras de Bouro - designada para, em acumulação provisória, assegurar o funcionamento normal do Julgado de Paz da Trofa, sem prejuízo da sua referida situação básica.
+Dr.ª [nome], juíza de paz coordenadora do Julgado de Paz de Terras de Bouro - designada para, em acumulação provisória, assegurar o funcionamento normal do Julgado de Paz da Trofa, sem prejuízo da sua referida situação básica.
 
 Esta situação terá efeitos a partir da instalação do Julgado de Paz da Trofa.
 
-Considerando que só há novas colocações nos casos dos juízes de paz Drs. Maria Judite Costa Dias Matias e Dionísio dos Santos Campos, apenas estes juízes de paz terão novas posses.
+Considerando que só há novas colocações nos casos dos juízes de paz Drs. [nome], apenas estes juízes de paz terão novas posses.
 
 A publicar no Diário da República e a comunicar a todos os juízes de paz.
 
 Este movimento depende de cabimento de verbas.
 
-24 de Fevereiro de 2006. - O Presidente, J. O. Cardona Ferreira.
+24 de Fevereiro de 2006. - O Presidente, [nome].

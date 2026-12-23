@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,14 +101,14 @@ validation:
 
 # Despacho n.º 2260/2000 (2.ª série)
 
-Despacho n.º 2260/2000 (2.ª série). - Em 20 de Novembro de 1996 foi celebrado, ao abrigo do regime contratual de investimento estrangeiro, regulado pelo [Decreto-Lei n.º 321/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-1995-626592), de 28 de Novembro, e pelo [Decreto Regulamentar n.º 2/96](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-1996-468779), de 16 de Maio, o contrato de investimento entre o Estado Português, a Grohe, AG, e a Friedrich Grohe Portugal, Componentes Sanitários, Lda., aprovado pela [Resolução do Conselho de Ministros n.º 183/96](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/183-1996-198082), de 31 de Outubro, publicada no Diário da República, 1.ª série-B, n.º 270, de 21 de Novembro de 1996, que tem por objecto a instalação e operação em Portugal de uma unidade industrial para o fabrico de torneiras e suas componentes.
+Despacho n.º 2260/2000 (2.ª série). - Em 20 de Novembro de 1996 foi celebrado, ao abrigo do regime contratual de investimento estrangeiro, regulado pelo [Decreto-Lei n.º 321/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-1995-626592), de 28 de Novembro, e pelo [Decreto Regulamentar n.º 2/96](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-1996-468779), de 16 de Maio, o contrato de investimento entre o Estado Português, a Grohe, AG, e a [nome], Componentes Sanitários, Lda., aprovado pela [Resolução do Conselho de Ministros n.º 183/96](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/183-1996-198082), de 31 de Outubro, publicada no Diário da República, 1.ª série-B, n.º 270, de 21 de Novembro de 1996, que tem por objecto a instalação e operação em Portugal de uma unidade industrial para o fabrico de torneiras e suas componentes.
 
-Atendendo aos fundamentos apresentados pela Friedrich Grohe Portugal e com vista a garantir o cumprimento dos objectivos do projecto contratualizados, torna-se, neste momento, necessário proceder a alguns ajustamentos ao clausulado do contrato de investimento e seus anexos, nomeadamente quanto ao período de investimento inicialmente estipulado.
+Atendendo aos fundamentos apresentados pela [nome] e com vista a garantir o cumprimento dos objectivos do projecto contratualizados, torna-se, neste momento, necessário proceder a alguns ajustamentos ao clausulado do contrato de investimento e seus anexos, nomeadamente quanto ao período de investimento inicialmente estipulado.
 
 Assim:
 
 Ao abrigo do n.º 2 do artigo 8.º do [Decreto Regulamentar n.º 2/96](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-1996-468779), de 16 de Maio, determina-se o seguinte:
 
-É aprovada a minuta do aditamento ao contrato de investimento, contrato n.º 1 e anexo V que lhe estão anexos, outorgado respectivamente pelo ICEP - Investimentos, Comércio e Turismo de Portugal e pelo IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento, em representação do Estado Português, e pelas sociedades Grohe, AG, e Friedrich Grohe Portugal, Componentes Sanitários, Lda.
+É aprovada a minuta do aditamento ao contrato de investimento, contrato n.º 1 e anexo V que lhe estão anexos, outorgado respectivamente pelo ICEP - Investimentos, Comércio e Turismo de Portugal e pelo IAPMEI - Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento, em representação do Estado Português, e pelas sociedades [nome], AG, e [nome], Componentes Sanitários, Lda.
 
 7 de Janeiro de 2000. - O Ministro da Economia, Joaquim Augusto Nunes Pina Moura.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 513/2003 (2.ª série)
 
-Portaria n.º 513/2003 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo 1 da secção 1 a 1-8, da freguesia de Santo Agostinho, concelho de Moura, com a área de 6101,0825 ha, em nome de Ermelinda Neves Bernardino Santos Jorge.
+Portaria n.º 513/2003 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo [número] da secção [número] a [número], da freguesia de Santo Agostinho, concelho de Moura, com a área de 6101,0825 ha, em nome de [nome].
 
-Na sequência do pedido de reversão dos lotes n.os 106-O, 25-F, 96-F, 39-O, 74-F, 2-P, 49-F e 26-A, do atrás citado prédio, apresentado por Arnalda Tavares da Costa e Nuno Tristão das Neves, na qualidade de legítimos herdeiros do sujeito passivo da expropriação, ao abrigo do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual se verificou a existência dos requisitos legais exigidos para a posse, fundamento este invocado pelos requerentes.
+Na sequência do pedido de reversão dos lotes n.os 106-O, 25-F, 96-F, 39-O, 74-F, 2-P, 49-F e 26-A, do atrás citado prédio, apresentado por [nome], na qualidade de legítimos herdeiros do sujeito passivo da expropriação, ao abrigo do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual se verificou a existência dos requisitos legais exigidos para a posse, fundamento este invocado pelos requerentes.
 
 Nestes termos:
 

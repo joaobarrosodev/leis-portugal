@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 52/2004 - AP. - Por despacho do conselho de administração da Administração Regional de Saúde do Norte de 3 de Novembro de 2003:
 
-Maria da Graça Magalhães Costa e Franklin Pinto Vieira da Costa - autorizada a desistência da transferência dos auxiliares de acção médica do quadro de pessoal do Instituto Português de Oncologia de Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A., para o quadro de pessoal do Hospital de São José de Fafe.
+[nome] - autorizada a desistência da transferência dos auxiliares de acção médica do quadro de pessoal do Instituto Português de Oncologia de Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A., para o quadro de pessoal do Hospital de São José de Fafe.
 
 3 de Dezembro de 2003. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

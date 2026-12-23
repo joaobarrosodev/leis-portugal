@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ f) Outras crianças residentes no concelho de Lisboa.
 
 3 - Informar previamente, sempre que possível, da sua não comparência, sendo que caso a mesma se prolongue por 30 dias consecutivos de forma injustificada, o participante será excluído da modalidade, sem prejuízo do direito de audiência prévia.
 
-4 - Comunicar, com a devida antecedência, à Freguesia de Alvalade a desistência da modalidade, através do endereço de correio eletrónico desporto.junior@jf-alvalade.pt, ou presencialmente nos Polos de Atendimento da Freguesia de Alvalade.
+4 - Comunicar, com a devida antecedência, à Freguesia de Alvalade a desistência da modalidade, através do endereço de correio eletrónico [número], ou presencialmente nos Polos de Atendimento da Freguesia de Alvalade.
 
 5 - Zelar pela correta utilização das instalações, tendo sempre presente a polivalência dos espaços.
 

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:334284:por
 title: Portaria n.º 512/2010
 short_title: null
-summary: Concessiona a Nuno Gabriel Ramos Lima Cabral a zona de caça turística da Herdade da Cadema e anexas, por um período
-  de 10 anos, constituída pelos prédios rústicos sitos nas freguesias de Vila Nova da Baronia, município de Alvito, e de Viana
-  do Alentejo, município de Viana do Alentejo (processo n.º 5485-AFN)
+summary: Concessiona a [nome] a zona de caça turística da Herdade da Cadema e anexas, por um período de 10 anos, constituída
+  pelos prédios rústicos sitos nas freguesias de Vila Nova da Baronia, município de Alvito, e de Viana do Alentejo, município
+  de Viana do Alentejo (processo n.º 5485-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -116,7 +116,7 @@ Cumpridos os preceitos legais e com fundamento no artigo 31.º e no disposto na 
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística da Herdade da Cadema e anexas (processo n.º 5485-AFN), por um período de 10 anos, renovável automaticamente por um único e igual período, a Nuno Gabriel Ramos Lima Cabral, com o número de identificação fiscal 186412550 e sede social na Quinta de Santa Cruz, Rua de Santa Cruz, Bairro de Santa Luzia, 7005-852 Évora, constituída pelos prédios rústicos, sitos nas freguesias de Vila Nova da Baronia, município de Alvito, com a área de 204 ha, e de Viana do Alentejo, município de Viana do Alentejo, com a área de 182 ha, perfazendo a área total de 386 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Herdade da Cadema e anexas (processo n.º 5485-AFN), por um período de 10 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede social na [morada], constituída pelos prédios rústicos, sitos nas freguesias de Vila Nova da Baronia, município de Alvito, com a área de 204 ha, e de Viana do Alentejo, município de Viana do Alentejo, com a área de 182 ha, perfazendo a área total de 386 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Efeitos da sinalização
 

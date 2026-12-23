@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 2587/2010
 
 Por meu despacho de 29 de Novembro de 2010, foi alterado o júri do procedimento concursal comum para recrutamento de um posto de trabalho na carreira/categoria de técnico superior para a área de relações internacionais, publicado pelo aviso n.º 223/2010 no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, a pp. 384 a 386, que passa a ter a seguinte constituição:
 
-Presidente - Luís Manuel Rebelo Rodrigues, chefe de divisão.
+Presidente - [nome], chefe de divisão.
 
-1.ª vogal efectiva - Helena Maria Paiva e Serra, inspectora superior principal, que substitui o presidente nas suas faltas e impedimentos.
+1.ª vogal efectiva - [nome], inspectora superior principal, que substitui o presidente nas suas faltas e impedimentos.
 
-2.ª vogal efectiva - Joana Maria Velho Amorim, inspectora.
+2.ª vogal efectiva - [nome], inspectora.
 
-1.ª vogal suplente - Paula Cristina Miranda Lopes Vieira, inspectora principal.
+1.ª vogal suplente - [nome], inspectora principal.
 
-2.ª vogal suplente - Ana Paula Carvalho de Oliveira Serrano Faria Marques, técnica superior.
+2.ª vogal suplente - [nome], técnica superior.
 
 7 de Dezembro de 2010. - O Inspector-Geral do Trabalho, José Luís Pereira Forte.
 

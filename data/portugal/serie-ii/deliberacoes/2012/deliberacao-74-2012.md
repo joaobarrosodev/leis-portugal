@@ -4,7 +4,7 @@ id: pt:dre:1632597:por
 title: Deliberação n.º 74/2012
 short_title: null
 summary: Delegação de competências da diretora executiva do Centro de Educação e Desenvolvimento de D. Nuno Álvares Pereira,
-  Maria Isabel Arruda de Sá
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ validation:
 
 # Deliberação n.º 74/2012
 
-Em reunião de 5 de janeiro de 2012, o Conselho Diretivo da Casa Pia de Lisboa, I. P., nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, conjugado com os n.os 3 e 4 do artigo 5.º do [Decreto-Lei n.º 397-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/397-a-2007-529217), de 31 de dezembro, e com a [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, pelo [Decreto-Lei n.º 200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, deliberou delegar, sem faculdade de subdelegação, na Diretora Executiva do Centro de Educação e Desenvolvimento de D. Nuno Álvares Pereira, licenciada Maria Isabel Arruda de Sá, as seguintes competências:
+Em reunião de 5 de janeiro de 2012, o Conselho Diretivo da Casa Pia de Lisboa, I. P., nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, conjugado com os n.os 3 e 4 do artigo 5.º do [Decreto-Lei n.º 397-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/397-a-2007-529217), de 31 de dezembro, e com a [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, pelo [Decreto-Lei n.º 200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, deliberou delegar, sem faculdade de subdelegação, na Diretora Executiva do Centro de Educação e Desenvolvimento de D. Nuno Álvares Pereira, licenciada [nome], as seguintes competências:
 
 1 - No âmbito da gestão administrativa:
 

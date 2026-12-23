@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:980568:por
 title: Portaria n.º 432/2012
 short_title: null
-summary: Concede a medalha de coragem, abnegação e humanidade, grau cobre, ao agente de 1.ª classe da Polícia Marítima Hugo
-  de Matos Mendes
+summary: Concede a medalha de coragem, abnegação e humanidade, grau cobre, ao agente de 1.ª classe da Polícia Marítima [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Portaria n.º 432/2012
 
-Manda o Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, em harmonia com a proposta do Diretor do Instituto de Socorros a Náufragos, que seja concedida a medalha de coragem, abnegação e humanidade, grau cobre, ao 31003000 Agente 1.ª Classe da Policia Marítima Hugo de Matos Mendes, pelo importante serviço prestado na salvação de náufragos, durante o ano de 2011.
+Manda o Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, em harmonia com a proposta do Diretor do Instituto de Socorros a Náufragos, que seja concedida a medalha de coragem, abnegação e humanidade, grau cobre, ao [número] Agente 1.ª Classe da Policia Marítima [nome], pelo importante serviço prestado na salvação de náufragos, durante o ano de 2011.
 
 06-09-2012. - O Almirante Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 852/2003 (2.ª série) - AP. - Renovação da declaração de utilidade pública publicada no Diário da República, 2.ª série, n.º 241, no dia 17 de Outubro de 2001. - Defensor Oliveira Moura, presidente da Câmara Municipal de Viana do Castelo:
 
-Toma-se público que a Assembleia Municipal de Viana do Castelo, por deliberação tomada em sua sessão de 18 de Junho do ano corrente, por solicitação da Câmara Municipal de Viana do Castelo, em cumprimento da deliberação camarária de 21 de Maio do mesmo ano, renovou a declaração de utilidade pública e autorizou a posse administrativa das parcelas de terreno necessárias à obra de Arruamento Paralelo à EN 13 - Praia Norte, cuja declaração de utilidade pública foi publicada no apêndice n.º 118 ao Diário da República, 2.ª série, n.º 241, em 17 de Outubro de 2001.
+Toma-se público que a Assembleia Municipal de Viana do Castelo, por deliberação tomada em sua sessão de 18 de Junho do ano corrente, por solicitação da Câmara Municipal de Viana do Castelo, em cumprimento da deliberação camarária de 21 de Maio do mesmo ano, renovou a declaração de utilidade pública e autorizou a posse administrativa das parcelas de terreno necessárias à obra de Arruamento Paralelo à EN 13 - [nome], cuja declaração de utilidade pública foi publicada no apêndice n.º 118 ao Diário da República, 2.ª série, n.º 241, em 17 de Outubro de 2001.
 
 A referida deliberação foi tomada ao abrigo do disposto no artigo 14.º, n.º 2, do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro.
 

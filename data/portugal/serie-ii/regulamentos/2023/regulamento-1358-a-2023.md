@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Nos termos e para os efeitos do disposto no artigos 139.º e 140.º do CPA, publ
 
 Para constar se publica o presente na 2.ª série do Diário da República, cujo teor será também publicado na página do Município de Matosinhos na internet em www.cm-matosinhos.pt.
 
-E eu, Ana Cristina Freitas Moreira, Diretora do Departamento Jurídico, o subscrevi.
+E eu, [nome], Diretora do Departamento Jurídico, o subscrevi.
 
 21 de dezembro de 2023. - A Presidente da Câmara Municipal, Dr.ª Luísa Salgueiro.
 
@@ -374,7 +376,7 @@ RTORMM
 |  | TX080 | ... | ... |  |
 |  | TX081 | ... | ... |  |
 |  | TX275 | ... | ... |  |
-|  |  | Cine-Teatro Constantino Nery |  |  |
+|  |  | [nome] |  |  |
 |  | TX351 | ... | ... |  |
 |  | TX082 | ... | ... |  |
 |  | TX309 | ... | ... |  |
@@ -1344,7 +1346,7 @@ Tabela de Taxas e outras Receitas Municipais
 |  | TX080 | Grupos até 15 participantes, por participante | 6,00 |  |
 |  | TX081 | Grupos com mais de 15 participantes, por participante | 5,00 |  |
 |  | TX275 | Atividade pedagógica, por participante, por aula/sessão | 3,00 |  |
-|  |  | Cine-Teatro Constantino Nery |  |  |
+|  |  | [nome] |  |  |
 |  | TX351 | Cinema (IVA incluído) (*) | 4,00 |  |
 |  | TX082 | Música Clássica, Concertos de Jazz, Dança e Teatro (IVA incluído) (*) | 7,50 |  |
 |  | TX309 | Música Clássica, Concertos de Jazz, Dança, Teatro para crianças até aos 12 anos (desde que acompanhadas por pelo menos 1 adulto), estudantes e maiores de 65 anos (IVA incluído) | 5,00 |  |
@@ -1391,12 +1393,12 @@ Tabela de Taxas e outras Receitas Municipais
 |  |  | (1) Descontos e Isenções:<br>Descontos:<br>50 % de desconto sobre o preço normal dos bilhetes para o Passe DDD+FITEI;<br>50 % de desconto na compra de Passe para 7 espetáculos à escolha;<br>50 % de desconto sobre o preço normal dos bilhetes para pessoa com mobilidade reduzida e pessoas com necessidades especiais;<br>50 % de desconto para estudantes da Universidade do Porto, no âmbito do corredor cultural, mediante apresentação do cartão de estudante;<br>50 % de desconto sobre o preço normal dos bilhetes para parceiros do Festival DDD;<br>50 % de desconto sobre o preço normal dos bilhetes para parceiros do FITEI. |  |  |
 |  |  | Isenções:<br>Acompanhante de pessoa com mobilidade reduzida e pessoas com necessidades especiais (1 acompanhante);<br>Estabelecimentos públicos de qualquer grau de ensino de Matosinhos, incluindo o ensino profissional, durante o período letivo, mediante marcação prévia;<br>Jornalistas em serviço. |  |  |
 |  |  | Cedência de utilização de espaços |  |  |
-|  |  | Auditório da Biblioteca Municipal Florbela Espanca,Espaço Irene Vilar, Jardins do Museu<br>Quinta de Santiago e Café Concerto Constantino Nery |  |  |
+|  |  | Auditório da Biblioteca Municipal Florbela Espanca,Espaço [nome], Jardins do Museu<br>Quinta de Santiago e Café Concerto [nome] |  |  |
 |  | TX089 | i) Dias úteis, por hora, das 8:00h às 20:00h | 60,00 |  |
 |  | TX090 | ii) Dias úteis, por hora, das 20:00h às 23:00h | 100,00 |  |
 |  | TX091 | iii) Sábados, domingos e feriados, por hora, das 8:00h às 20:00h | 100,00 |  |
 |  | TX092 | iv) Sábados, domingos e feriados, por hora, das 20:00h às 23:00h | 130,00 |  |
-|  |  | Sala Principal do Cine-Teatro Constantino Nery |  |  |
+|  |  | Sala Principal do [nome] |  |  |
 |  | TX093 | i) Por dia com equipamento | 3 100,00 |  |
 |  | TX094 | ii) Por dia sem equipamento | 1 550,00 |  |
 |  |  | Salão Nobre nos Paços do Concelho |  |  |

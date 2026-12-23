@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -309,21 +311,21 @@ Resolução de Conflitos Coletivos
 
 2 - As partes comprometem-se a usar de boa fé na condução e participação nas diligências de resolução de conflitos coletivos, designando com prontidão os representantes e comparecendo em todas as reuniões que para o efeito forem marcadas.
 
-Vale de Cavalos, 3 de março de 2016.
+Vale [morada] de março de 2016.
 
 Pelo Empregador Público:
 
 Pela Junta de Freguesia de Vale de Cavalos:
 
-José Lourenço Vieira Trindade, na qualidade de Presidente da Junta de Freguesia de Vale de Cavalos.
+[nome], na qualidade de Presidente da Junta de Freguesia de Vale de Cavalos.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Cristina Maria Saavedra Torres, na qualidade Membro da Direção Nacional e Mandatária por efeito do disposto dos Artigos 48.º e 45.º n.º 2 da alínea e) dos Estatutos do STAL.
+[nome], na qualidade Membro da Direção Nacional e Mandatária por efeito do disposto dos Artigos 48.º e 45.º n.º 2 da alínea e) dos Estatutos do STAL.
 
-Elsa Cristina Guerreiro Lopes, na qualidade Membro da Direção Nacional e Mandatária por efeito do disposto do Artigo 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade Membro da Direção Nacional e Mandatária por efeito do disposto do Artigo 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 27 de maio de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 208/ 2016, a fls. 33, do livro n.º 2.
 

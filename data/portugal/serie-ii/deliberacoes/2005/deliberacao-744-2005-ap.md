@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,16 +90,16 @@ Ratificados os contratos de trabalho a termo resolutivo certo, pelo período de 
 
 Centro de Saúde de Paços de Ferreira:
 
-Jorge Filipe Martins Mieiro - com início em 23 de Setembro de 2004.
+[nome] - com início em 23 de Setembro de 2004.
 
-Liliana Maria Monteiro Rocha - com início em 23 de Agosto de 2004.
+[nome] - com início em 23 de Agosto de 2004.
 
 Centro de Saúde de Penafiel e Termas de São Vicente, Unidade de Penafiel:
 
-Anita Marisa Rodrigues Pinto Valente - com início em 23 de Setembro de 2004.
+[nome] - com início em 23 de Setembro de 2004.
 
-Ricardo Marcelino Santos Teixeira - com início em 23 de Setembro de 2004.
+[nome] - com início em 23 de Setembro de 2004.
 
-Vera Patrícia Oliveira Nogueira - com início em 23 de Setembro de 2004.
+[nome] - com início em 23 de Setembro de 2004.
 
 9 de Fevereiro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

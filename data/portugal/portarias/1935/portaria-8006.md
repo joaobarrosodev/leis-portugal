@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8006-1935-375601
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8006-1935-375601
+  content_url: https://files.diariodarepublica.pt/1s/1935/02/03400/02670267.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:49:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3afb824a010362840dae0166b28e392e07c077afc3cb1ab37459c5d406e66c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:49:34Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8006
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/03400/02670267.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/03400/02670267.pdf)
+
+Consoante o disposto no artigo 21.º e seu $& único do decreto n.º 23:941, de 31 de Maio do 1934, a receita para a compensação de aposentação e para reformas militares foi fixada em 3 por cento de todos os vencimentos certos percebidos pelos funcionários ou empregados do Estado, civis ou militares.
+
+Porém o govêrno geral de Angola, em portaria n.º 1:555, de 15 de Dezembro de 1934, estabeleceu o desconto, quanto aos funcionários militares, por forma diversa da indicada no mencionado artigo 21.º e seu parágrafo do decreto n.º 23:941.
+
+Por tais fundamentos:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colônias, nos termos do n.º 8.º do artigo 11.º e artigo 12.º e seus parágrafos, ambos da Carta Organica do Império Colonial Português, anular a portaria n.º 1:555, de 15 de Dezembro de 1934, publicada no Boletim Oficial da colónia de Angola n.º 50, 1.º série, de 15 de Dezembro reforido.
+
+Para ser publicada no «Boletim Ofictal» da colónia de Angola.
+
+Ministério das Colónias, 12 de Fevereiro de 1935. — O Ministro das Colónias, Armindo Rodrigues Monteiro. TESTADOS COCO TSC

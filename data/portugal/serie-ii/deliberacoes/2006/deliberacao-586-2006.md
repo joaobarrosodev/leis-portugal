@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 586/2006. - Por deliberação do conselho de administração do Hospital de São Teotónio, E. P. E., de 30 de Março de 2006:
 
-José Paulo Silva Carvalho, técnico de raios X do quadro do extinto Hospital de São Teotónio - Viseu - autorizada a acumulação de funções na Escola Superior de Saúde de Aveiro. (Isento de visto do Tribunal de Contas.)
+[nome], técnico de raios X do quadro do extinto Hospital de São Teotónio - Viseu - autorizada a acumulação de funções na Escola Superior de Saúde de Aveiro. (Isento de visto do Tribunal de Contas.)
 
 11 de Abril de 2006. - Pelo Director de Recursos Humanos, o Administrador, José M. Lopes Martins.

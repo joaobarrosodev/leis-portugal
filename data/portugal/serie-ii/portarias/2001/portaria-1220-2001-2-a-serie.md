@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 # Portaria n.º 1220/2001 (2.ª série)
 
-Portaria n.º 1220/2001 (2.ª série). - Louvo o tenente-coronel de administração militar 11881779, José Manuel Lopes Afonso, pela forma altamente competente, extremamente zelosa e responsável, como, durante sete anos, apoiou o Gabinete do Ministro da Defesa Nacional contribuindo para a realização de eventos de carácter social e reuniões de trabalho.
+Portaria n.º 1220/2001 (2.ª série). - Louvo o tenente-coronel de administração militar [número], [nome], pela forma altamente competente, extremamente zelosa e responsável, como, durante sete anos, apoiou o Gabinete do Ministro da Defesa Nacional contribuindo para a realização de eventos de carácter social e reuniões de trabalho.
 
 Durante este período, demonstrou possuir excelente capacidade de trabalho e organização, evidenciando elevadas capacidades de decisão e de resposta, nomeadamente a solicitações urgentes decorrentes de alterações de agenda.
 
@@ -94,10 +96,10 @@ De assinalar ainda o apoio prestado, no seu âmbito, à realização de reuniõe
 
 A sua actuação meticulosa, sensata e ponderada permitiu-lhe estabelecer uma construtiva relação de trabalho quer com o Gabinete do Ministro quer com os seus directos colaboradores, contribuindo deste modo para a obtenção de excelentes resultados, traduzidos por inúmeras referências à qualidade do seu trabalho, feitas por entidades estrangeiras, prestigiando assim o Ministério da Defesa Nacional e o País.
 
-Pelo que antecede e pelo elevado nível do seu desempenho, é muito grato ao Ministro da Defesa Nacional reconhecer publicamente as elevadas qualidades pessoais e profissionais reveladas pelo TCOR Lopes Afonso, considerando-se de inteira justiça reputar os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultaram honra e lustre para o Exército, Forças Armadas, para a Defesa Nacional e para o País.
+Pelo que antecede e pelo elevado nível do seu desempenho, é muito grato ao Ministro da Defesa Nacional reconhecer publicamente as elevadas qualidades pessoais e profissionais reveladas pelo TCOR [nome], considerando-se de inteira justiça reputar os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultaram honra e lustre para o Exército, Forças Armadas, para a Defesa Nacional e para o País.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel de administração militar 11881779, José Manuel Lopes Afonso.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel de administração militar [número], [nome].
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

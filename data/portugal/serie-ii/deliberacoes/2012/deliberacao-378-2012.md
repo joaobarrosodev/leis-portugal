@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 378/2012
 
-Por deliberação do Conselho de Administração deste Hospital de 28.02.2012, autorizada a redução de 1 hora semanal por cada triénio de exercício efetivo, por exercer funções na unidade de internamento de psiquiatria há mais de três anos, ao abrigo do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8/11, no n.º 3 do artigo 57.º, ao enfermeiro Orlando José Santos Rocha Vilar, a partir de 22/02/2012.
+Por deliberação do Conselho de Administração deste Hospital de 28.02.2012, autorizada a redução de 1 hora semanal por cada triénio de exercício efetivo, por exercer funções na unidade de internamento de psiquiatria há mais de três anos, ao abrigo do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8/11, no n.º 3 do artigo 57.º, ao enfermeiro [nome], a partir de 22/02/2012.
 
 1 de março de 2012. - A Chefe de Divisão do Recursos Humanos, Jacinta Charneca.
 

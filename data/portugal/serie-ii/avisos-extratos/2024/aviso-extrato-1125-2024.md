@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ Em cumprimento do disposto no n.º 1 do artigo 4.º, da [Lei n.º 35/2014](https
 
 1 - Por despacho da Senhora Subdiretora-Geral da Administração da Justiça, datado de 15 de dezembro de 2023, foram colocados oficiosamente, de acordo com as disposições conjugadas no artigo 46.º, e do no n.º 4 do artigo 21.º do Estatuto dos Funcionários de Justiça pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de agosto, os seguintes candidatos pela ordem de graduação prevista no n.º 1 do artigo 46.º do referido Estatuto:
 
-Número: 58329
+Número: [número]
 
-Nome: Célia Maria dos Santos Tavares
+Nome: [nome]
 
 Graduação: n.º 272/2023
 
@@ -109,9 +111,9 @@ Tribunal: Cascais núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58326
+Número: [número]
 
-Nome: Maria de Fátima de Abreu Sequeira
+Nome: [nome]
 
 Graduação: n.º 269/2023
 
@@ -123,9 +125,9 @@ Tribunal: Cascais núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58325
+Número: [número]
 
-Nome: Ângela Maria Cardoso Correia de Sousa
+Nome: [nome]
 
 Graduação: n.º 268/2023
 
@@ -137,9 +139,9 @@ Tribunal: Lisboa núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58321
+Número: [número]
 
-Nome: Ricardo Martins de Sousa e Silva
+Nome: [nome]
 
 Graduação: n.º 264/2023
 
@@ -151,9 +153,9 @@ Tribunal: Lisboa núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58318
+Número: [número]
 
-Nome: André Filipe Gomes Pires
+Nome: [nome]
 
 Graduação: n.º 261/2023
 
@@ -165,9 +167,9 @@ Tribunal: Lisboa núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58317
+Número: [número]
 
-Nome: Ana Sofia Pinto Barbosa
+Nome: [nome]
 
 Graduação: n.º 260/2023
 
@@ -179,9 +181,9 @@ Tribunal: Lisboa núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58315
+Número: [número]
 
-Nome: Sandra Isabel Pereira de Oliveira
+Nome: [nome]
 
 Graduação: n.º 258/2023
 
@@ -193,9 +195,9 @@ Tribunal: Lisboa núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58314
+Número: [número]
 
-Nome: Raquel de Jesus Valente
+Nome: [nome]
 
 Graduação: n.º 257/2023
 
@@ -207,9 +209,9 @@ Tribunal: Lisboa núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58313
+Número: [número]
 
-Nome: Ricardo Filipe Gonçalves Almeida
+Nome: [nome]
 
 Graduação: n.º 256/2023
 
@@ -221,9 +223,9 @@ Tribunal: Lisboa núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58308
+Número: [número]
 
-Nome: Tânia Sofia Santos Calvão
+Nome: [nome]
 
 Graduação: n.º 251/2023
 
@@ -235,9 +237,9 @@ Tribunal: Loures núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58307
+Número: [número]
 
-Nome: Cassilda Isabel Capela Domingues
+Nome: [nome]
 
 Graduação: n.º 250/2023
 
@@ -249,9 +251,9 @@ Tribunal: Loures núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58303
+Número: [número]
 
-Nome: Clara Filomena Teixeira Trigo
+Nome: [nome]
 
 Graduação: n.º 246/2023
 
@@ -263,9 +265,9 @@ Tribunal: Loures núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 58300
+Número: [número]
 
-Nome: Isabel Cristina Rodrigues Coelho de Andrade
+Nome: [nome]
 
 Graduação: n.º 243/2023
 
@@ -277,9 +279,9 @@ Tribunal: Sintra núcleo
 
 Obs: Artigo 46.º, n.º 2
 
-Número: 57729
+Número: [número]
 
-Nome: Cátia Rosário Dias Novais Ferreira
+Nome: [nome]
 
 Graduação: n.º 240/2023
 

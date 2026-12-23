@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 9/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os guardas-marinhas da classe de fuzileiros 23400, GMAR FZ Philippe Dias, e 22999, GMAR FZ Tiago José de Jesus Gameiro Catela (no quadro), que satisfazem as condições gerais e especiais de promoção a que se referem respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2006, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os guardas-marinhas da classe de fuzileiros [número], GMAR FZ [nome], e [número], GMAR FZ [nome] (no quadro), que satisfazem as condições gerais e especiais de promoção a que se referem respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2006, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda do 24499, segundo-tenente da classe de fuzileiros Frederico Luís Torres Côrte-Real.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda do [número], segundo-tenente da classe de fuzileiros [nome].
 
 19 de Dezembro de 2006. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19362-1931-211004
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19362-1931-211004
+  content_url: https://files.diariodarepublica.pt/1s/1931/02/04100/03210321.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:17:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 32f01c341b561b3c05e5bae776ead53e87f70392705d18073a369a8dd8332ab8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:17:35Z'
+  checked_at: '2026-12-23T14:48:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19362
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/02/04100/03210321.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/02/04100/03210321.pdf)
+
+As actuais disposições regulamentares sôbre transferência de matricula de alunos de um para outro liceu determinam por vezes dificuldades de ordem pedagógica que importa remover. ,
+
+O envio das informações respeitantes à presença, aproveitamento e procedimento do aluno transterido só no fim do período escolar não permite que elas possam ser tomadas em consideração no apuramento a redlizar no liceu para ondo o aluno foi transferido, não representando, como seria para desejar, a resultante das suas frequências nos dois liceus em questão.
+
+Nestas condições; e .
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de - 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, ouvida a secção do ensino secundário do Conselho Superior de Instrução Pública :
+
+Hei por bem decretar, sob proposta do Ministro da Instrução Pública, o seguinte:
+
+Artigo 1.º Sempre quo um aluno seja transferido de um para outro liceu, o reitor do liceu de que o aluno é“ transferido promoverá a reúnião do respectivo conselho de classe a fim de êste se pronunciar, quanto a êsse aluno, nos termos do artigo 69.º do decreto n.º 7:558.
+
+Art. 2.º O reitor do liceu do que o aluno é transterido, dentro de dez dias após essa transferência, enviará, ao reitor do liceu que o alnno vai frequentar, informações sôbre a frequência (presença, aproveitamento e procedimento) do aluno referente à parte do período decorrido até a data da transferência.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 11 de Fevereiro. do 1981. — AxTÓNIO Oscar DE FRAcoso Carmoxa — Gustavo Cordeiro Ramos.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1041/2003 - AP. - Por deliberação de 24 de Julho de 2003 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Marco Adriano de Sousa e Silva - autorizado o contrato de trabalho a termo certo como assistente administrativo, celebrado pelo período de três meses, em trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos a partir de 28 de Julho de 2003.
+[nome] - autorizado o contrato de trabalho a termo certo como assistente administrativo, celebrado pelo período de três meses, em trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos a partir de 28 de Julho de 2003.
 
 30 de Julho de 2003. - Pelo Conselho de Administração, o vogal, José R. Rodrigues.

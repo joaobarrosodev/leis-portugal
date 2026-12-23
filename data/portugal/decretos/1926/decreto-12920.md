@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12920-1926-143513
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12920-1926-143513
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/29100/23842384.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:42:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7d838f27742c3244fcf7f6c9a95b025ca0e86c7bd93a5e874b1752830982fbb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:42:06Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12920
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29100/23842384.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29100/23842384.pdf)
+
+A legislação republicana oferece em vários diplomas, nomeadamento no regulamento disciplinar dos funcionários civis, aprovado por decreto de 22 de Fevereiro de 1913, bastanto garantia de acatamento e defesa do re gime, dispensando por isso uma sobrecarga de disposições naquele sentido;
+
+Considerando que todo o funcionário público ao tomar posse do seu cargo é obrigado a declarar que acata as instituições ;
+
+Considerando portanto não ser necessário manter as disposições do artigo 5.º da lei n.º 410, de 31 de Agosto de 1915, e decreto n.º 8:215, de 29 de Junho de 1922;
+
+Usando da faculdado que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro do 1926, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o soguinto:
+
+Artigo 1.º No provimento de qualquer cargo dos estabelecimentos de ensino, quer se trato de primeiras nomeações, quer de transferência de uns para outros lugares, permuta ou ainda de quaisquer provimentos interinos; uão são aplicáveis as disposições do artigo 5.º du lei n.º 410, do 31 de Agosto de 1915, e decreto n.º 8:215, de 29 de Junho do 1922,
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as antoridades a quem o conhecimento e execução do presento decreto com tôrça de loi pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle sc contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 29 de Dezembro do 1926. AxTÓxIO ÔS-CAR DE Fragoso CARMONA — José Ribeiro Castanho — Manuel Podrigues Júnior — Abílio Augusto Valdês de Passos e Sousa— Jaime Afreixo — Antônio Maria de Beitencourt Rodrigues — Júlio César de Carvalho Teiceira— João Belo-—José Alfredo Mendes de agalhães — Felisberto Alves Pedrosa.
+
+BESC DECT O ISaS ee
+
+MIBISTÉRIO DO INTERIOR

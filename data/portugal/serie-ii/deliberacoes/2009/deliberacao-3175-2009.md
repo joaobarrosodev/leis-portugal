@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Para cumprimento do disposto no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/20
 
 Extracto da acta n.º 25 da reunião pública de 29 de Julho de 2009 e referente à seguinte deliberação: 15 - Ajuste directo para a elaboração do projecto de execução da obra da E.B.1/ J.I./ATL/Creche da Atalaia - Abertura (Proposta n.º 318/2009).
 
-Foi presente uma proposta referente ao assunto identificado em epígrafe, apresentada pelo Sr. Vereador Gabriel Oliveira, cujo teor se transcreve de seguida:
+Foi presente uma proposta referente ao assunto identificado em epígrafe, apresentada pelo Sr. [nome], cujo teor se transcreve de seguida:
 
 "Considerando que:
 
@@ -114,6 +116,6 @@ Foi presente uma proposta referente ao assunto identificado em epígrafe, aprese
 
 - Delegar no referido júri, nos termos do n.º 1 do artigo 109.º, conjugado com o n.º 2 do artigo 69.º, as competências previstas no n.º 3 do artigo 50.º, no n.º 5 do artigo 61.º e no n.º 4 do artigo 64.º, todos do mencionado Código, de acordo com o constante nas informações dos serviços."
 
-Deliberação n.º 312/CMA/2009: Aprovada, por unanimidade. Na votação não estava presente o Sr. Vereador Carlos Reis.
+Deliberação n.º 312/CMA/2009: Aprovada, por unanimidade. Na votação não estava presente o Sr. [nome].
 
 302561303

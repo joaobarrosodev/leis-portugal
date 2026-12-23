@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,26 +102,10 @@ validation:
 
 # Deliberação n.º 1642/2010
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 9 de Agosto de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, Ana Lucinda da Silva Santos Runa, no cargo de Directora de Centro de Emprego do Centro de Emprego de Alcácer do Sal da Delegação Regional do Alentejo, cargo de direcção intermédia de 1.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 9 de Agosto de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, [nome], no cargo de Directora de Centro de Emprego do Centro de Emprego de Alcácer do Sal da Delegação Regional do Alentejo, cargo de direcção intermédia de 1.º grau.
 
 Nota curricular
 
-Ana Lucinda da Silva Santos Runa, nascida a 30 de Maio de 1970.
-
-Licenciada em Organização e Gestão de Empresas, pela Universidade Moderna de Setúbal.
-
-Ingressou no Instituto do Emprego e Formação Profissional em 1998, como Técnica Superior, após realização de um Estágio Profissional com duração de um ano.
-
-No período compreendido entre 19 de Fevereiro de 2003 e 2 de Fevereiro de 2006, exerceu o cargo de Coordenadora do Núcleo de Gestão do Centro de Emprego de Alcácer do Sal.
-
-No período compreendido entre 11 de Setembro de 2007 e 28 de Dezembro de 2009, exerceu o cargo de Directora de Centro de Emprego do Centro de Emprego de Alcácer do Sal.
-
-No período compreendido entre 29 de Dezembro de 2009 e 26 de Fevereiro de 2010, exerceu em regime de substituição, o cargo de Directora de Centro de Emprego do Centro de Emprego de Alcácer do Sal.
-
-No período compreendido entre 27 de Fevereiro de 2010 e até à presente data, exerceu em regime de substituição, o cargo de Directora de Centro de Emprego do Centro de Emprego de Alcácer do Sal.
-
-Foi orientadora de alguns Estágios Profissionais, assim como formadora de diversos temas, no Instituto do Emprego e Formação Profissional, IP.
-
-Data: 2010-09-08. - Nome: Paula Susana Aparício Gonçalves Matos Ferreira, Cargo: Directora de Departamento.
+[…]
 
 203672098

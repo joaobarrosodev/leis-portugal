@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 718/2005 (2.ª série)
 
-Portaria n.º 718/2005 (2.ª série). - Pela portaria n.º 2000/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 294, de 22 de Dezembro de 2000, foi autorizada a cessão ao ex-Centro Regional de Segurança Social do Norte, organismo dependente do Ministério do Trabalho e da Solidariedade, extinto pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, ao qual sucedeu o Instituto de Solidariedade e Segurança Social, nos termos estabelecidos no n.º 6 do artigo 3.º do [Decreto-Lei n.º 45-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-a-2000-474696), de 22 de Março, a título definitivo e oneroso, de harmonia com o [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, dos imóveis do Estado sitos na Avenida da Boavista, 1278 e 1294, no Porto, para a instalação dos seus serviços, depois de serem executadas obras de recuperação. O primeiro imóvel está inscrito na matriz predial urbana da freguesia de Massarelos, sob o artigo 2173, descrito sob o n.º 19 873, a fls. 88 do livro B 69/ficha 275/20000328, e inscrito pelas apresentações n.os 34 e 35, de 28 de Março de 2000, na 2.ª Conservatória do Registo Predial do Porto, e o segundo imóvel está inscrito na matriz predial urbana da mesma freguesia sob o artigo 2172, descrito sob o n.º 19 872, a fl. 87 v.º do livro B 69, e inscrito sob o n.º 32 199, fl. 27 v.º do livro G 38, naquela Conservatória.
+Portaria n.º 718/2005 (2.ª série). - Pela portaria n.º 2000/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 294, de 22 de Dezembro de 2000, foi autorizada a cessão ao ex-Centro Regional de Segurança Social do Norte, organismo dependente do Ministério do Trabalho e da Solidariedade, extinto pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, ao qual sucedeu o Instituto de Solidariedade e Segurança Social, nos termos estabelecidos no n.º 6 do artigo 3.º do [Decreto-Lei n.º 45-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-a-2000-474696), de 22 de Março, a título definitivo e oneroso, de harmonia com o [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, dos imóveis do Estado sitos na Avenida [morada] e 1294, no Porto, para a instalação dos seus serviços, depois de serem executadas obras de recuperação. O primeiro imóvel está inscrito na matriz predial urbana da freguesia de Massarelos, sob o artigo [número], descrito sob o n.º 19 873, a fls. 88 do livro B 69/ficha 275/20000328, e inscrito pelas apresentações n.os 34 e 35, de 28 de Março de 2000, na 2.ª Conservatória do Registo Predial do Porto, e o segundo imóvel está inscrito na matriz predial urbana da mesma freguesia sob o artigo [número], descrito sob o n.º 19 872, a fl. 87 v.º do livro B 69, e inscrito sob o n.º 32 199, fl. 27 v.º do livro G 38, naquela Conservatória.
 
 Pelo n.º 4 da referida portaria, concedeu-se ao então Centro Regional de Segurança Social do Norte o prazo de dois anos para conferir aos imóveis o fim de utilidade pública que justificou a cessão, prazo este que o Instituto de Solidariedade e Segurança Social solicitou que fosse prorrogado, em virtude da complexidade e extensão das obras de recuperação necessárias, por os imóveis estarem localizados em zona classificada, sendo que um deles se encontra em situação de ruína.
 

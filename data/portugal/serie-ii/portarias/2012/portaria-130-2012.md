@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3056163:por
 title: Portaria n.º 130/2012
 short_title: null
-summary: Promoção ao posto de CAP do TEN ADMAER 129888-H, Ivo Tiago Mestre Alves
+summary: Promoção ao posto de CAP do TEN ADMAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,14 +98,14 @@ Quadro de Oficiais ADMAER
 
 Capitão:
 
-TENADMAER Q 129888-H, Ivo Tiago Mestre Alves - SAF.
+TENADMAER Q [número], [nome] - SAF.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2010.
 
-Fica colocado na respetiva lista de antiguidades imediatamente à esquerda do CAP ADMAER 129909-D Helga Soraia Silva Novais.
+Fica colocado na respetiva lista de antiguidades imediatamente à esquerda do CAP ADMAER [número] [nome].
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-10 de fevereiro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+10 de fevereiro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 205808538

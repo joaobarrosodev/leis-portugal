@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Aviso (extrato) n.º 8573/2024/2
 
-Tiago Agostinho Arrifano Tadeu, Diretor do Agrupamento de Escolas da Sé, Guarda, ao abrigo do disposto no n.º 6 do artigo 21.º e no n.º 2 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, nomeio para os cargos de Subdiretora e Adjuntos do Diretor do Agrupamento de Escolas da Sé (Guarda) os seguintes docentes, para o quadriénio 2022-2026:
+[nome], Diretor do Agrupamento de Escolas da Sé, Guarda, ao abrigo do disposto no n.º 6 do artigo 21.º e no n.º 2 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, nomeio para os cargos de Subdiretora e Adjuntos do Diretor do Agrupamento de Escolas da Sé (Guarda) os seguintes docentes, para o quadriénio 2022-2026:
 
-Subdiretora - Professora Margarida Maria Dias Antunes, QA, do grupo de recrutamento 300; Adjunta do Diretor - Professora Carla Paula Pereira de Andrade Pissarra, QA, do grupo de recrutamento 930;
+Subdiretora - Professora [nome], QA, do grupo de recrutamento 300; Adjunta do Diretor - Professora [nome], QA, do grupo de recrutamento 930;
 
-Adjunta do Diretor - Professora Natália Pires Ramos Barata, QA, do grupo de recrutamento 350;
+Adjunta do Diretor - Professora [nome], QA, do grupo de recrutamento 350;
 
-Adjunto do Diretor - Professor Manuel Rei Esteves Barros, QZP, do grupo de recrutamento 300.
+Adjunto do Diretor - Professor [nome], QZP, do grupo de recrutamento 300.
 
 A nomeação aqui presente produz efeitos a 1 de abril de 2024.
 

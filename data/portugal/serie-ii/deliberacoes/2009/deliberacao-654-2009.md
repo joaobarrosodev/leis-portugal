@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -197,7 +199,7 @@ Os casos omissos ou duvidosos, assim como possíveis dificuldades surgidas na ap
 
 1. O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-2. São revogados os seguintes regulamentos: Regulamento do estatuto dos Estudantes Elementos da Tuna do Instituto Politécnico de Viseu (Despacho n.º 17 685/2005) publicado no D.R., 2.ª série, n.º 157 de 17 de Agosto e o [Regulamento n.º 88/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/88-2006-3128127), publicado no D.R., 2.ª série, n.º 112 de 9 de Junho de 2006.
+2. São revogados os seguintes regulamentos: Regulamento do estatuto dos Estudantes Elementos [nome] do Instituto Politécnico de Viseu (Despacho n.º 17 685/2005) publicado no D.R., 2.ª série, n.º 157 de 17 de Agosto e o [Regulamento n.º 88/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/88-2006-3128127), publicado no D.R., 2.ª série, n.º 112 de 9 de Junho de 2006.
 
 Aprovado em Conselho Geral do IPV em 19 de Fevereiro de 2009.
 

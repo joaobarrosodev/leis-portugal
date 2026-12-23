@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ deve ler-se:
 
 No n.º 2 onde se lê:
 
-«Ref.ª B - Candidatos com licenciatura adequada, completada com pós-graduação em Ciências Documentais, variante Arquivo (devendo a licenciatura enquadrar-se na área de educação e formação 322 da CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda da Universidade, 1649-010 Lisboa, 3 (três) postos de trabalho, para exercer funções na Divisão de Tratamento Técnico Documental e Aquisições.»
+«Ref.ª B - Candidatos com licenciatura adequada, completada com pós-graduação em Ciências Documentais, variante Arquivo (devendo a licenciatura enquadrar-se na área de educação e formação 322 da CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda [morada]-010 Lisboa, 3 (três) postos de trabalho, para exercer funções na Divisão de Tratamento Técnico Documental e Aquisições.»
 
 deve ler-se:
 
 «Ref.ª B - Candidatos com Licenciatura em Ciências da Documentação ou equivalente ou Licenciatura em qualquer área complementada por curso de especialização na área de arquivo, ou Licenciatura complementada com parte curricular de Mestrado e/ou de
 
-Doutoramento na área das Ciências da Documentação ou equivalente (devendo enquadrar-se na área de educação e formação 322 da (CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda da Universidade, 1649-010 Lisboa, 3 (três) postos de trabalho, para exercer funções na Divisão de Tratamento Técnico Documental e Aquisições.»
+Doutoramento na área das Ciências da Documentação ou equivalente (devendo enquadrar-se na área de educação e formação 322 da (CNAEF), aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de março), com domicílio profissional em Lisboa, na sede da DGLAB, sita no Edifício da Torre do Tombo, Alameda [morada]-010 Lisboa, 3 (três) postos de trabalho, para exercer funções na Divisão de Tratamento Técnico Documental e Aquisições.»
 
 No n.º 4 onde se lê:
 

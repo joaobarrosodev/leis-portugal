@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180830528:por
 title: Portaria n.º 377/2022
 short_title: null
-summary: Concessão da Medalha de Serviços Distintos, grau cobre, ao Sargento-Chefe Eugénio Carvalho Lopes
+summary: Concessão da Medalha de Serviços Distintos, grau cobre, ao Sargento-Chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 377/2022
 
-Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, o 6303592 Sargento-Chefe E Eugénio Carvalho Lopes, que presta serviço na Equipa de Acompanhamento e Fiscalização (EAF) da execução do contrato de aquisição de dois Navios de Patrulha Oceânicos (NPO), desde 21 de janeiro de 2016.
+Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, o [número] Sargento-Chefe E [nome], que presta serviço na Equipa de Acompanhamento e Fiscalização (EAF) da execução do contrato de aquisição de dois Navios de Patrulha Oceânicos (NPO), desde 21 de janeiro de 2016.
 
-O Sargento-Chefe Carvalho Lopes desempenha a exigente função de Adjunto do Gestor de Projeto da Área Técnica de Eletrotecnia, o que compreende, no contexto da respetiva área, entre outros, a verificação e aprovação da documentação modificada do Projeto de Engenharia, o acompanhamento exaustivo e rigoroso dos processos construtivos, a receção e fiscalização do material, equipamentos e sistemas instalados nos navios, bem como do navio como um todo.
+O Sargento-Chefe [nome] desempenha a exigente função de Adjunto do Gestor de Projeto da Área Técnica de Eletrotecnia, o que compreende, no contexto da respetiva área, entre outros, a verificação e aprovação da documentação modificada do Projeto de Engenharia, o acompanhamento exaustivo e rigoroso dos processos construtivos, a receção e fiscalização do material, equipamentos e sistemas instalados nos navios, bem como do navio como um todo.
 
-O Sargento-Chefe Carvalho Lopes demonstrou possuir uma exemplar retidão militar, uma sólida formação e um importante conjunto de conhecimentos que, aliados a um profundo sentido de dever, competência e profissionalismo, foram determinantes para o acompanhamento rigoroso, de forma permanente e determinada, da implementação da instalação elétrica e do comissionamento de diversos sistemas e equipamentos, executando, com notável eficiência e eficácia, todas as ações que lhe foram confiadas. Neste contexto, é ainda de realçar, quer a sua participação numa parte muito significativa das provas a cais e de mar de outras Áreas Técnicas, para além da sua, quer o acompanhamento técnico para a resolução de reclamações de garantia, sempre que necessário e em apoio ao respetivo Gestor de Projeto, tendo contribuído de forma diligente e eficaz para ultrapassar quaisquer dificuldades encontradas.
+O Sargento-Chefe [nome] demonstrou possuir uma exemplar retidão militar, uma sólida formação e um importante conjunto de conhecimentos que, aliados a um profundo sentido de dever, competência e profissionalismo, foram determinantes para o acompanhamento rigoroso, de forma permanente e determinada, da implementação da instalação elétrica e do comissionamento de diversos sistemas e equipamentos, executando, com notável eficiência e eficácia, todas as ações que lhe foram confiadas. Neste contexto, é ainda de realçar, quer a sua participação numa parte muito significativa das provas a cais e de mar de outras Áreas Técnicas, para além da sua, quer o acompanhamento técnico para a resolução de reclamações de garantia, sempre que necessário e em apoio ao respetivo Gestor de Projeto, tendo contribuído de forma diligente e eficaz para ultrapassar quaisquer dificuldades encontradas.
 
-Sem nunca prescindir do sentido de exigência que garantisse o cumprimento dos elevados padrões e requisitos de qualidade que a Marinha e as normas nacionais e internacionais exigem para a sua área técnica, o Sargento-Chefe Carvalho Lopes procurou contribuir, consistentemente, para soluções tempestivas, consensuais, eficazes e eficientes, que proporcionassem os compromissos que, dentro da latitude contratual, melhor salvaguardassem o requerido desempenho dos navios e a qualidade técnica da construção, com efeitos tangíveis e muito relevantes na defesa do interesse do Estado Português.
+Sem nunca prescindir do sentido de exigência que garantisse o cumprimento dos elevados padrões e requisitos de qualidade que a Marinha e as normas nacionais e internacionais exigem para a sua área técnica, o [nome] procurou contribuir, consistentemente, para soluções tempestivas, consensuais, eficazes e eficientes, que proporcionassem os compromissos que, dentro da latitude contratual, melhor salvaguardassem o requerido desempenho dos navios e a qualidade técnica da construção, com efeitos tangíveis e muito relevantes na defesa do interesse do Estado Português.
 
 Militar de excelente trato, à sua competência técnico-profissional soube ainda associar uma postura militar irrepreensível, vontade de bem-fazer e uma atitude franca e leal, refletida no relacionamento com todos os que consigo privaram, creditando-o como uma referência para os seus pares e um colaborador digno de toda a confiança. Para além das suas qualidades profissionais, são de destacar o seu valor humano, sociabilidade e espírito de cooperação, que contribuíram para a criação de sinergias de trabalho e lhe permitiram granjear a estima, o respeito e consideração, quer dos técnicos do Consórcio Construtor, quer da restante EAF.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento pela excecional dedicação ao serviço, extraordinário desempenho e vasta competência técnicoprofissional do Sargento-Chefe E Eugénio Carvalho Lopes, predicados que tiveram concretização em atos de serviço relevantes, extraordinários e importantes, dos quais resultaram honra e lustre para a Marinha, para a Direção-Geral de Recursos da Defesa Nacional e para o Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento pela excecional dedicação ao serviço, extraordinário desempenho e vasta competência técnicoprofissional do Sargento-Chefe E [nome], predicados que tiveram concretização em atos de serviço relevantes, extraordinários e importantes, dos quais resultaram honra e lustre para a Marinha, para a Direção-Geral de Recursos da Defesa Nacional e para o Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no artigo 13.º e na alínea a) do n.º 1 do artigo 17.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau cobre, ao Sargento-Chefe E Eugénio Carvalho Lopes.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no artigo 13.º e na alínea a) do n.º 1 do artigo 17.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau cobre, ao Sargento-Chefe E [nome].
 
 9 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

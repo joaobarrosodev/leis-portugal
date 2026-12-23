@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,15 +84,15 @@ validation:
 
 # Declaração de Retificação n.º 712/2026/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 154, de 11 de agosto de 2026, o Despacho n.º 10065/2026, referente à nomeação do júri de provas de agregação requeridas pela Doutora Maria Paula Albuquerque Figueiredo Simões, professora adjunta, Instituto Politécnico de Castelo Branco, retifica-se o seguinte:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 154, de 11 de agosto de 2026, o Despacho n.º 10065/2026, referente à nomeação do júri de provas de agregação requeridas pela Doutora [nome], professora adjunta, Instituto Politécnico de Castelo Branco, retifica-se o seguinte:
 
 No sumário, onde se lê:
 
-«Nomeação do júri de provas de agregação requeridas pela Doutora Paula Albuquerque Figueiredo Simões, professora adjunta, Instituto Politécnico de Castelo Branco.»
+«Nomeação do júri de provas de agregação requeridas pela Doutora [nome], professora adjunta, Instituto Politécnico de Castelo Branco.»
 
 deve ler:
 
-«Nomeação do júri de provas de agregação requeridas pela Doutora Maria Paula Albuquerque Figueiredo Simões, professora adjunta, Instituto Politécnico de Castelo Branco.»
+«Nomeação do júri de provas de agregação requeridas pela Doutora [nome], professora adjunta, Instituto Politécnico de Castelo Branco.»
 
 12 de agosto de 2026. - O Reitor, João Manuel Pereira Barroso.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:364702:por
 title: Decreto-Lei n.º 28865
 short_title: null
-summary: Declara nulo e de nenhum efeito o decreto n.º 28827, que autoriza o pagamento a Manuel Jacinto Pacheco da importância
+summary: Declara nulo e de nenhum efeito o decreto n.º 28827, que autoriza o pagamento a [nome] da importância
   da alimentação que forneceu a deportados políticos no mês de Junho de 1926, por ordem do Govêrno Civil do distrito de Ponta
   Delgada
 jurisdiction: portugal

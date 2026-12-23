@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:106553503:por
 title: Regulamento n.º 119/2017
 short_title: null
-summary: Regulamento das Piscinas Municipais da Batalha
+summary: Regulamento das Piscinas Municipais [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,21 +120,21 @@ validation:
 
 # Regulamento n.º 119/2017
 
-Regulamento das Piscinas Municipais da Batalha
+Regulamento das Piscinas Municipais [nome]
 
-Paulo Jorge Frazão Batista dos Santos, Presidente da Câmara Municipal da Batalha, torna público, para efeitos do disposto no n.º 3 do artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que foi dado cumprimento ao disposto nos n.os 1 e 2 do citado artigo, não tendo sido registadas quaisquer reclamações/sugestões à proposta de alteração ao Regulamento das Piscinas Municipais da Batalha, publicitado no Boletim Municipal Digital, publicado no site oficial do Município da Batalha, em http://www.cm-batalha.pt/docs/documents/boletim_n20_junho2016.pdf e na Internet, no sítio Institucional do Município. O Regulamento ora mencionado foi aprovado definitivamente pela Assembleia Municipal realizada em 23/09/2016 (ponto 8), sob proposta da Câmara Municipal em reunião ordinária realizada em 12/09/2016, conforme deliberação n.º 2016/0420/G.A.P..
+Paulo Jorge Frazão Batista dos Santos, Presidente da Câmara Municipal da Batalha, torna público, para efeitos do disposto no n.º 3 do artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que foi dado cumprimento ao disposto nos n.os 1 e 2 do citado artigo, não tendo sido registadas quaisquer reclamações/sugestões à proposta de alteração ao Regulamento das Piscinas Municipais [nome], publicitado no Boletim Municipal Digital, publicado no site oficial do Município da Batalha, em http://www.cm-batalha.pt/docs/documents/boletim_n20_junho2016.pdf e na Internet, no sítio Institucional do Município. O Regulamento ora mencionado foi aprovado definitivamente pela Assembleia Municipal realizada em 23/09/2016 (ponto 8), sob proposta da Câmara Municipal em reunião ordinária realizada em 12/09/2016, conforme deliberação n.º 2016/0420/G.A.P..
 
 30 de setembro de 2016. - O Presidente Câmara Municipal da Batalha, Paulo Jorge Frazão Batista dos Santos.
 
-Regulamento das Piscinas Municipais da Batalha
+Regulamento das Piscinas Municipais [nome]
 
 Preâmbulo
 
-As Piscinas Municipais da Batalha constituem um importante equipamento desportivo que visa proporcionar aos seus utentes a prática de atividades aquáticas e a melhoria da condição física e psíquica, bem como promover a qualidade de vida dos cidadãos, aliando a prática desportiva às vertentes de lazer e tempos livres e à promoção da saúde.
+[nome] constituem um importante equipamento desportivo que visa proporcionar aos seus utentes a prática de atividades aquáticas e a melhoria da condição física e psíquica, bem como promover a qualidade de vida dos cidadãos, aliando a prática desportiva às vertentes de lazer e tempos livres e à promoção da saúde.
 
 O presente regulamento, obedece aos requisitos enunciados no [Decreto-Lei n.º 385/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/385-1999-667973), de 28 de setembro, contendo as normas de funcionamento das Piscinas e as regras a observar pelos utentes.
 
-O projeto da alteração ao Regulamento das Piscinas Municipais da Batalha foi submetido a consulta pública, para recolha de sugestões pelo período de 30 dias úteis, tendo sido publicitado no site oficial do Município da Batalha e no Boletim Municipal Digital, em http://www.cm-batalha.pt/docs/documents/boletim_n20_junho2016.pdf, dando-se assim cumprimento ao estatuído no artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
+O projeto da alteração ao Regulamento das Piscinas Municipais [nome] foi submetido a consulta pública, para recolha de sugestões pelo período de 30 dias úteis, tendo sido publicitado no site oficial do Município da Batalha e no Boletim Municipal Digital, em http://www.cm-batalha.pt/docs/documents/boletim_n20_junho2016.pdf, dando-se assim cumprimento ao estatuído no artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
 Nos termos e para os efeitos do estatuído no artigo 139.º do Código de Procedimento Administrativo (CPA), publica-se na íntegra o referido Regulamento.
 
@@ -140,7 +142,7 @@ Nos termos e para os efeitos do estatuído no artigo 139.º do Código de Proced
 
 ###### Artigo 1.º — Instalações
 
-1 - O presente regulamento estabelece as normas de funcionamento e as condições de utilização das Piscinas Municipais da Batalha, adiante designadas por Piscinas, que inclui as seguintes instalações:
+1 - O presente regulamento estabelece as normas de funcionamento e as condições de utilização das Piscinas Municipais [nome], adiante designadas por Piscinas, que inclui as seguintes instalações:
 
 a) Uma Piscina coberta e aquecida, de 25,00 m de comprimento por 12,50 m de largura, com profundidade de 1,10 m nos topos e 1,80 m na zona central. Tem 6 pistas de 2,00 m de largura, cada uma com o respetivo bloco de partida;
 
@@ -370,7 +372,7 @@ a) Numerário
 
 b) Por cheque emitido a ordem de Iserbatalha, E. M.
 
-c) Transferência bancária para o IBAN: PT50004550804013928187781.
+c) Transferência bancária para o IBAN: [número].
 
 2 - Os pagamentos deverão ser realizados até ao dia 8 de cada mês, ou até ao primeiro dia útil seguinte, quando aquele o não for.
 

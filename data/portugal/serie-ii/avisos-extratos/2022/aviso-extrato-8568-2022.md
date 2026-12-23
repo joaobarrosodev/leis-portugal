@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182605556:por
 title: Aviso (extrato) n.º 8568/2022
 short_title: null
-summary: Notificação de início da instrução do processo disciplinar n.º 01/2022/DAGRH-AJ ao trabalhador Sérgio Luís Casaca
-  Antunes
+summary: Notificação de início da instrução do processo disciplinar n.º 01/2022/DAGRH-AJ ao trabalhador [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +88,8 @@ validation:
 
 # Aviso (extrato) n.º 8568/2022
 
-Nos termos do disposto no n.º 3 do artigo 205.º, da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na atual redação, considere-se por este meio notificado o Senhor Sérgio Luís Casaca Antunes, com a categoria de assistente operacional, por não ter sido possível a notificação pessoal, assim como a notificação por carta registada com aviso de receção, remetida para a morada do seu ultimo domicilio conhecido, que na sequência do despacho de 04/03/2019, no uso da competência delegada, do Exmo. Senhor Vice-Presidente da Câmara Municipal, no dia 07/03/2022, dei início à instrução do processo disciplinar n.º 01/2022/DAGRH-AJ, que corre os seus termos na DAGRH - Apoio Jurídico, e em que V. Exa. é arguido.
+Nos termos do disposto no n.º 3 do artigo 205.º, da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na atual redação, considere-se por este meio notificado o Senhor [nome], com a categoria de assistente operacional, por não ter sido possível a notificação pessoal, assim como a notificação por carta registada com aviso de receção, remetida para a morada do seu ultimo domicilio conhecido, que na sequência do despacho de 04/03/2019, no uso da competência delegada, do Exmo. Senhor Vice-Presidente da Câmara Municipal, no dia 07/03/2022, dei início à instrução do processo disciplinar n.º 01/2022/DAGRH-AJ, que corre os seus termos na DAGRH - Apoio Jurídico, e em que V. Exa. é arguido.
 
-30 de março de 2022. - O Instrutor, Luís Miguel da Silva Benavente.
+30 de março de 2022. - O Instrutor, [nome].
 
 315223678

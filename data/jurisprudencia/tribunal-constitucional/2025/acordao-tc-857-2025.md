@@ -175,7 +175,7 @@ vi) Foi lavrado termo da afixação completa de todas as listas de candidaturas 
 
 2-Aquele candidato encontra-se a explorar o café de apoio às piscinas do Castêlo da Maia, designado de "Gruta Café", que estão integradas dentro da Quinta da Gruta, que é um espaço público e património municipal, propriedade da Câmara Municipal da Maia, ainda que gerido através de empresa municipal.
 
-3-O candidato, é empresário em nome individual com o NIF 175 560 056, e encontra-se a explorar o referido café de apoio às piscinas municipais através de um contrato de concessão e/ou de exploração concedido, ainda que indirectamente, pela Câmara Municipal da Maia, que tutela e superintende aquele património e todas as atividades desenvolvidas dentro da referida Quinta da Gruta.
+3-O candidato, é empresário em nome individual com o NIF [número], e encontra-se a explorar o referido café de apoio às piscinas municipais através de um contrato de concessão e/ou de exploração concedido, ainda que indirectamente, pela Câmara Municipal da Maia, que tutela e superintende aquele património e todas as atividades desenvolvidas dentro da referida Quinta da Gruta.
 
 4-Na sua pronúncia, a Ilustre Mandatária da candidatura "MAIA EM PRIMEIRO", conforme consta de despacho junto aos autos, terá efectuado a junção a estes do contrato de concessão do direito de exploração da cafetaria da piscina da Quinta da Gruta - Gruta Café.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -264,34 +266,34 @@ O número de vagas, o calendário, os horários e o modelo de candidatura serão
 
 ## ANEXO — Comissão orientadora
 
-Presidente - Professor Luís Valadares Tavares, presidente do INA.
+Presidente - Professor [nome], presidente do INA.
 
 Vogais:
 
-Engenheiro Alberto Serrano, vogal do conselho de administração do IGIF.
+Engenheiro [nome], vogal do conselho de administração do IGIF.
 
-Engenheiro Alves Monteiro, administrador do grupo CGD.
+Engenheiro [nome], administrador do grupo CGD.
 
-Professor Carlos Zorrinho, da Universidade de Évora.
+Professor [nome], da Universidade de Évora.
 
-Dr. Francisco Ferrão, subdirector-geral do DMRS.
+Dr. [nome], subdirector-geral do DMRS.
 
-Professor Gregory Walton, CIO da Carilion Health Systems, Virgínia (EUA).
+Professor [nome], CIO da Carilion Health Systems, Virgínia (EUA).
 
-Dr. Jorge Abreu Simões, encarregado da Missão Parcerias Público-Privado.
+Dr. [nome], encarregado da Missão Parcerias Público-Privado.
 
-Professor Klaus Kuhn, director do Institute of Medical Informatics, Univ. de Marburg.
+Professor [nome], director do Institute of Medical Informatics, Univ. de Marburg.
 
-Dr.ª Leonor Beleza, deputada da Assembleia da República.
+Dr.ª [nome], deputada da Assembleia da República.
 
-Engenheiro Luís Lapão, gestor de projectos do INA.
+Engenheiro [nome], gestor de projectos do INA.
 
-Engenheiro Luís Pedroso Lima, encarregado de missão dos Hospitais S. A.
+Engenheiro [nome], encarregado de missão dos Hospitais S. A.
 
-Professor Manuel João Pereira, vice-presidente do INA.
+Professor [nome], vice-presidente do INA.
 
-Professor Mário G. Lopes, da Faculdade de Medicina de Lisboa.
+Professor [nome], da Faculdade de Medicina de Lisboa.
 
-Professor Steen Gamwell-Dawids, do Institute of Engineering Design (Biomedical).
+Professor [nome], do Institute of Engineering Design (Biomedical).
 
 Representantes dos parceiros institucionais.

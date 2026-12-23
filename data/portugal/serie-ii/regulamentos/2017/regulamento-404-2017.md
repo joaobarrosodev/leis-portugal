@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -955,11 +957,11 @@ Composição do agregado familiar
 
 Entre:
 
-Município de Peniche, pessoa coletiva de direito público n.º 506 812 820, com sede no Largo do Município, 2520-537 Peniche, neste ato representado pelo Presidente da Câmara Municipal, António José Ferreira Sousa Correia Santos, adiante designado por Primeiro Outorgante ou Senhorio;
+Município de Peniche, pessoa coletiva de direito público n.º 506 812 820, com sede no Largo [morada]-537 Peniche, neste ato representado pelo Presidente da Câmara Municipal, António José Ferreira Sousa Correia Santos, adiante designado por Primeiro Outorgante ou Senhorio;
 
 E
 
-... (nome), ... (estado civil), portador do Cartão de Cidadão n.º ..., válido até 00/00/000, nascido a .../.../..., (Bilhete de Identidade n.º 000000 de 00/00/0000 emitido em 00/00/0000) com o Número de Identificação Fiscal ..., casado/a com ... (nome), ... (estado civil), portador do Cartão de Cidadão n.º ..., válido até 00/00/000, nascido a .../.../..., (Bilhete de Identidade n.º 000000 de 00/00/0000 emitido em 00/00/0000) com o Número de Identificação Fiscal ..., ambos com domicílio fiscal em ... (morada e código postal), adiante designados por Segundo(s) Outorgante(s)ou Arrendatário(s).
+... (nome), ... (estado civil), portador do Cartão de Cidadão n.º ..., válido até 00/00/000, nascido a .../.../..., (Bilhete de Identidade n.º [número] de [número] emitido em [número]) com o Número de Identificação Fiscal ..., casado/a com ... (nome), ... (estado civil), portador do Cartão de Cidadão n.º ..., válido até 00/00/000, nascido a .../.../..., (Bilhete de Identidade n.º [número] de [número] emitido em [número]) com o Número de Identificação Fiscal ..., ambos com domicílio fiscal em ... (morada e código postal), adiante designados por Segundo(s) Outorgante(s)ou Arrendatário(s).
 
 É celebrado e reciprocamente aceite, o presente contrato de arrendamento, em Regime de Arrendamento Apoiado para Habitação, no termos da [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853) de 19 de dezembro, alterada e republicada pela [Lei n.º 32/2016](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), de 24 de agosto, aprovado em reunião de câmara de .../.../..., deliberação n.º ..., que se rege pelas cláusulas seguintes:
 

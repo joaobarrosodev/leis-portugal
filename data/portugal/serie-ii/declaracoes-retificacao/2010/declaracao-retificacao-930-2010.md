@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 930/2010
 
-Para os devidos efeitos, declara-se que o despacho n.º 15679/2008, publicado no Diário da República, 2.ª série, n.º 108, de 5 de Junho de 2008, saiu com a seguinte inexactidão, que agora se rectifica. Assim, onde se lê «Mário Bruno de Bento Antas» deve ler-se «Mário Nuno do Bento Antas».
+Para os devidos efeitos, declara-se que o despacho n.º 15679/2008, publicado no Diário da República, 2.ª série, n.º 108, de 5 de Junho de 2008, saiu com a seguinte inexactidão, que agora se rectifica. Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 30 de Abril de 2010. - A Directora de Serviços, Cláudia Matos Silva.
 

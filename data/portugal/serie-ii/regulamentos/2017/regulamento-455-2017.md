@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -421,7 +423,7 @@ d) O participante esteja 40 dias úteis consecutivos sem frequentar as instalaç
 
 6 - Para efeitos da contagem dos 40 dias úteis da alínea d) do presente Artigo, não contam eventuais períodos de suspensão previstos no Artigo 27.º n.º1 alínea b) e n.º3.
 
-###### Artigo 29.º — (Saída do Polo)
+###### Artigo 29.º — ([nome])
 
 1 - A saída e consequente entrega do espaço de trabalho por parte do participante à Entidade Gestora, nos casos das alíneas a) e b) do n.º 1 do Artigo anterior, faz-se nos 5 dias úteis seguintes à receção da informação da resolução contratual.
 

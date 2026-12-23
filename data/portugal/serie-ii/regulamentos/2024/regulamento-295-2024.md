@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ b) Certificado comprovativo de matrícula em Estabelecimento de Ensino Superior 
 
 c) Comprovativo de Número de Identificação Bancária (NIB/IBAN).
 
-2 - A entrega da candidatura, instruída nos termos do número anterior, é apresentada presencialmente nos serviços administrativos da Autarquia ou entregue através do correio eletrónico jfsaomiguelpoiares@hotmail.com.
+2 - A entrega da candidatura, instruída nos termos do número anterior, é apresentada presencialmente nos serviços administrativos da Autarquia ou entregue através do correio eletrónico [número].
 
 ###### Artigo 10.º — Fundamentos de exclusão da candidatura
 

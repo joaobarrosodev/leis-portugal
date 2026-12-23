@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ Lista de classificação final
 
 ... Valores
 
-1.º Patrícia Isabel Mota Almeida ... 19,20
+1.º [nome] ... 19,20
 
-2.º Bebiana da Fonseca Pinto Ferreira ... 18,90 3.º Sara Fernanda Leite de Magalhães ... 18,60
+2.º [nome] ... 18,90 3.º [nome] ... 18,60
 
 17 de Março de 2003. - O Presidente do Conselho de Administração, Carlos Alberto Vaz.

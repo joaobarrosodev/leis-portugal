@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 38/2006. - Por deliberação de 21 de Outubro de 2005 do conselho de administração da Unidade Local de Saúde de Matosinhos, S. A.:
 
-Irene Maria Peneda Paiva Cubal Almeida, assistente de ginecologia/obstetrícia - exonerada, a seu pedido, da função pública a partir de 31 de Outubro de 2005, nos termos do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de ginecologia/obstetrícia - exonerada, a seu pedido, da função pública a partir de 31 de Outubro de 2005, nos termos do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Dezembro de 2005. - O Presidente do Conselho de Administração, Nuno Morujão.

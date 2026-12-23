@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Portaria n.º 896/2000 (2.ª série)
 
-Portaria n.º 896/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 217.º do mesmo estatuto, o 53767, capitão-de-fragata da classe de marinha João José Ferreira Rodrigues Cancela, no quadro, que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 28 de Abril de 2000, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data resultante da passagem à situação de reserva do 45963, capitão-de-mar-e-guerra da classe de marinha José Pires Sargento Correia, ficando colocado no 1.º escalão do novo posto.
+Portaria n.º 896/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 217.º do mesmo estatuto, o [número], capitão-de-fragata da classe de marinha [nome], no quadro, que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 28 de Abril de 2000, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data resultante da passagem à situação de reserva do [número], capitão-de-mar-e-guerra da classe de marinha [nome], ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 53167, capitão-de-mar-e-guerra da classe de marinha José Francisco Ventosa.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-mar-e-guerra da classe de marinha [nome].
 
 Esta portaria anula e substitui a portaria n.º 779/2000 (2.ª série), de 3 de Maio, publicada no Diário da República, 2.ª série, n.º 114, de 17 de Maio de 2000.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -464,17 +466,17 @@ Horário:
 
 | Agrupamento de Escolas | Jardins de Infância |
 | --- | --- |
-| Dr. Júlio Martins | Vila Verde da Raia |
+| Dr. [nome] | Vila Verde da Raia |
 | Santa Cruz Trindade |  |
 | Santo Estêvão |  |
 | Mairos |  |
 | Bustelo |  |
-| Dr. António Granjo | Chaves |
+| Dr. [nome] | Chaves |
 | Caneiro |  |
 | Outeiro Jusão |  |
 | Nantes |  |
 | Casas novas |  |
-| Fernão de Magalhães | Vidago |
+| [nome] | Vidago |
 
 ###### Artigo 24.º — Inscrição
 
@@ -504,7 +506,7 @@ b) cuja situação sociofamiliar assim o justifique.
 
 3 - Qualquer que seja o número de faltas da criança estas não afetarão o valor da mensalidade estipulada e em vigor à data.
 
-4 - As desistências só serão efetivadas após a receção do pedido, por escrito, dirigido à Unidade de Educação (educacao@chaves.pt). As desistências requeridas após o dia 8 de cada mês, obrigam os encarregados de educação ao pagamento total da mensalidade do mês referente à data de desistência.
+4 - As desistências só serão efetivadas após a receção do pedido, por escrito, dirigido à Unidade de Educação ([número]). As desistências requeridas após o dia 8 de cada mês, obrigam os encarregados de educação ao pagamento total da mensalidade do mês referente à data de desistência.
 
 5 - Os montantes referidos constam do Anexo III ao presente Regulamento.
 
@@ -580,7 +582,7 @@ d) em caso de igualdade de condições tem preferência a criança de menor idad
 
 4 - As faltas da criança, independentemente do seu número, não determinam qualquer redução do valor semanal em vigor.
 
-5 - As desistências só são consideradas efetivas se comunicadas por escrito à Unidade de Educação (educacao@chaves.pt), com 5 dias uteis de antecedência, referente ao período a que pretende desistir. O não cumprimento deste ponto implica o pagamento integral do respetivo período.
+5 - As desistências só são consideradas efetivas se comunicadas por escrito à Unidade de Educação ([número]), com 5 dias uteis de antecedência, referente ao período a que pretende desistir. O não cumprimento deste ponto implica o pagamento integral do respetivo período.
 
 6 - O pagamento deverá ser efetuado entre o dia 1 e o dia 20 do mês seguinte àquele em que ocorreu a interrupção letiva, mediante carregamento de saldo na plataforma eletrónica disponibilizada para o efeito, podendo, em alternativa, ser realizado no respetivo Agrupamento de Escolas, através do carregamento do cartão de aluno.
 
@@ -648,7 +650,7 @@ b) Cuja situação sociofamiliar assim o justifique.
 
 3 - Qualquer que seja o número de faltas do aluno estas não afetarão o valor da mensalidade estipulada e em vigor à data.
 
-4 - As desistências só serão efetivadas após a receção do pedido, por escrito, dirigido à Unidade de Educação (educacao@chaves.pt). As desistências requeridas após o dia 8 de cada mês, obrigam os encarregados de educação ao pagamento total da mensalidade do mês referente à data de desistência.
+4 - As desistências só serão efetivadas após a receção do pedido, por escrito, dirigido à Unidade de Educação ([número]). As desistências requeridas após o dia 8 de cada mês, obrigam os encarregados de educação ao pagamento total da mensalidade do mês referente à data de desistência.
 
 5 - Os montantes constam do Anexo V ao presente Regulamento.
 
@@ -672,7 +674,7 @@ Em todos os feriados do calendário civil;
 
 Sempre que o estabelecimento de ensino seja encerrado ou o seu funcionamento seja comprometido por motivos alheios ao Município de Chaves.
 
-4 - Na interrupção letiva do Natal, as atividades lúdicas decorrem na Escola Básica Dr. Francisco Gonçalves Carneiro. Na interrupção letiva do Carnaval, as atividades realizam-se na Escola Básica de Santa Cruz-Trindade (Centro Escolar).
+4 - Na interrupção letiva do Natal, as atividades lúdicas decorrem na Escola Básica Dr. Francisco Gonçalves [nome]. Na interrupção letiva do Carnaval, as atividades realizam-se na Escola Básica de Santa Cruz-Trindade (Centro Escolar).
 
 5 - O Município reserva-se o direito de alterar o local de funcionamento das atividades, sempre que razões de natureza lúdica, pedagógica, organizacional, logística ou de força maior o justifiquem, assegurando, sempre que possível, a comunicação prévia da alteração aos encarregados de educação.
 
@@ -708,7 +710,7 @@ c) Em caso de igualdade de condições, tem preferência o aluno de menor idade.
 
 4 - As faltas do aluno, independentemente do seu número, não determinam qualquer redução do valor semanal em vigor.
 
-5 - As desistências só são consideradas efetivas se comunicadas por escrito à Unidade de Educação (educacao@chaves.pt), com 5 dias uteis de antecedência, referente ao período a que pretende desistir. O não cumprimento deste ponto implica o pagamento integral do respetivo período.
+5 - As desistências só são consideradas efetivas se comunicadas por escrito à Unidade de Educação ([número]), com 5 dias uteis de antecedência, referente ao período a que pretende desistir. O não cumprimento deste ponto implica o pagamento integral do respetivo período.
 
 6 - O pagamento deverá ser efetuado entre o dia 1 e o dia 20 do mês seguinte àquele em que ocorreu a interrupção letiva, mediante carregamento de saldo na plataforma eletrónica disponibilizada para o efeito, podendo, em alternativa, ser realizado no respetivo Agrupamento de Escolas, através do carregamento do cartão de aluno.
 
@@ -738,16 +740,16 @@ Destinam-se aos alunos que frequentam estabelecimentos públicos do 1.º ciclo d
 
 | Agrupamento de Escolas | Estabelecimento de ensino - 1.º Ciclo Ensino Básico |
 | --- | --- |
-| Dr. Júlio Martins | Vila Verde da Raia |
+| Dr. [nome] | Vila Verde da Raia |
 | Santa Cruz Trindade |  |
 | Santo Estêvão |  |
 | Mairos |  |
 | Bustelo |  |
-| Dr. António Granjo | Santo Amaro |
+| Dr. [nome] | Santo Amaro |
 | Caneiro |  |
-| Francisco Gonçalves Carneiro |  |
+| [nome] |  |
 | Vilar de Nantes |  |
-| Fernão de Magalhães | Vidago |
+| [nome] | Vidago |
 
 ###### Artigo 38.º — Inscrição
 

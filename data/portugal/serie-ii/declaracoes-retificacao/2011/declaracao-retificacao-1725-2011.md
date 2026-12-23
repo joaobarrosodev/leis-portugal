@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,7 +78,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T14:33:37Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -88,27 +92,7 @@ Por não ter sido publicado no despacho n.º 13239/2011, publicado no Diário da
 
 Nota curricular
 
-Elsa Maria Fernandes dos Santos.
-
-Data de nascimento - 3 de Abril de 1968.
-
-Habilitações académicas - licenciatura em Sociologia pela Universidade Autónoma de Lisboa.
-
-Experiência profissional:
-
-De Setembro de 2010 a 30 de Março de 2011 exerceu funções como técnica superior na Autoridade Florestal Nacional (AFN) do Ministério da Agricultura do Desenvolvimento Rural e das Pescas, com responsabilidade nas áreas da formação profissional e do SIADAP 1. Dando assessoria técnica no processo de implementação do SIADAP 2 e 3;
-
-De Fevereiro de 1999 a 14 de Setembro de 2010, na Secretaria-Geral (SG) do Ministério da Educação (ME): desempenhou funções transversais ao nível da gestão da formação, desenvolvimento estatutário e inovação, planeamento e organização. Foi nomeada responsável directa pela área da formação profissional, por despacho do secretário-geral do ME e coordenou o Centro de Novas Oportunidades da Secretaria-Geral. Nas áreas de organização e planeamento participou em vários estudos de análise organizacional e de gestão de processos, nomeadamente na elaboração do plano estratégico da SG. Prestou assessoria técnica no âmbito da gestão dos recursos humanos; representante da SG, na rede temática de interlocutores no programa de trabalho da União Europeia «Educação e formação».
-
-No âmbito da implementação do Programa de Qualidade da SG, foi nomeada por despacho do secretário-geral coordenadora do processo de aplicação da CAF em 2010, com vista à candidatura da SG/ME ao reconhecimento do Committed to Excellence;
-
-De Outubro de 1996 a Janeiro de 1999 desempenhou funções no Instituto de Higiene e Medicina Tropical da Universidade Nova de Lisboa como coordenadora na Divisão Académica e deu apoio técnico na elaboração de estudos organizacionais.
-
-Formação profissional:
-
-Diplomada pelo INA no curso de especialização CAF - Common Assessment Framework;
-
-Frequência de diversas acções de formação e seminários nas áreas do planeamento, inovação, gestão da qualidade, gestão pública, gestão de recursos humanos, avaliação do desempenho e Regime Jurídico da Administração Pública.
+[…]
 
 8 de Novembro de 2011. - A Secretária-Geral, Maria Isabel Lopes Afonso Pereira Leitão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,13 +129,13 @@ Considerando, por último, a necessidade de garantir a continuidade dos elevados
 
 Assim, determina-se:
 
-1 - Exonerar, a seu pedido, o licenciado António João Elias Lomba do cargo de coordenador da componente sectorial "Formação de adultos", da Intervenção Operacional da Educação.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de coordenador da componente sectorial "Formação de adultos", da Intervenção Operacional da Educação.
 
-2 - Exonerar do cargo de coordenador da componente sectorial "Formação inicial de jovens", da Intervenção Operacional da Educação a licenciada Maria Manuela Félix Florêncio Bessone Mauritti.
+2 - Exonerar do cargo de coordenador da componente sectorial "Formação inicial de jovens", da Intervenção Operacional da Educação a licenciada [nome].
 
-3 - Nomear para o cargo de coordenador geral da Intervenção Operacional da Educação a licenciada Maria Manuela Félix Florêncio Bessone Mauritti.
+3 - Nomear para o cargo de coordenador geral da Intervenção Operacional da Educação a licenciada [nome].
 
-4 - Nomear para o cargo de chefe de projecto da estrutura de apoio técnico da Intervenção Operacional da Educação a licenciada Carla Cristina da Silva Marques.
+4 - Nomear para o cargo de chefe de projecto da estrutura de apoio técnico da Intervenção Operacional da Educação a licenciada [nome].
 
 5 - O cargo de coordenador geral da Intervenção Operacional da Educação é equiparado, para efeitos remuneratórios e de abono de despesas de representação, a cargo de direcção superior do 1.º grau.
 

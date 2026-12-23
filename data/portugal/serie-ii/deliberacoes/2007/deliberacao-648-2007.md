@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1160634:por
 title: Deliberação n.º 648/2007
 short_title: null
-summary: Equiparação a bolseiro à enfermeira graduada Cláudia Sofia Correia de Freitas Branco
+summary: Equiparação a bolseiro à enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 648/2007
 
-Por deliberação do conselho de administração deste Hospital de 14 de Março de 2007, foi autorizada a equiparação a bolseiro a tempo parcial a Cláudia Sofia Correia de Freitas Banco, enfermeira graduada do quadro deste Hospital, para o período de 22 de Março de 2007 a 27 de Junho de 2008.
+Por deliberação do conselho de administração deste Hospital de 14 de Março de 2007, foi autorizada a equiparação a bolseiro a tempo parcial a [nome], enfermeira graduada do quadro deste Hospital, para o período de 22 de Março de 2007 a 27 de Junho de 2008.
 
 21 de Março de 2007. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

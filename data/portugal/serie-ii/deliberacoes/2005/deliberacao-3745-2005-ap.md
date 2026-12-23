@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3745/2005 - AP. - Por deliberação de 30 de Setembro de 2005 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Marta Irina Gaiaz Gouveia - autorizada, no âmbito da competência subdelegada, a celebração de contrato de trabalho a termo certo, por três meses, ao abrigo do n.º 3 do artigo 18.º-A aditado ao Estatuto do Serviço Nacional de Saúde, pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. O contrato destina-se ao desempenho de funções inerentes à categoria de técnica de 2.ª classe, da carreira técnica de diagnóstico e terapêutica, área de saúde oral, no Centro de Saúde de Santiago do Cacém, com a remuneração mensal de Euro 942,43, com efeitos a 19 de Outubro de 2005. (Não carece de fiscalização prévia.)
+[nome] - autorizada, no âmbito da competência subdelegada, a celebração de contrato de trabalho a termo certo, por três meses, ao abrigo do n.º 3 do artigo 18.º-A aditado ao Estatuto do Serviço Nacional de Saúde, pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. O contrato destina-se ao desempenho de funções inerentes à categoria de técnica de 2.ª classe, da carreira técnica de diagnóstico e terapêutica, área de saúde oral, no Centro de Saúde de Santiago do Cacém, com a remuneração mensal de Euro 942,43, com efeitos a 19 de Outubro de 2005. (Não carece de fiscalização prévia.)
 
 19 de Outubro de 2005. - A Directora de Serviços de Administração Geral, Eduarda Paula Régio.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,47 +94,47 @@ No ponto 9, onde se lê:
 
 «9 - Composição do júri:
 
-Presidente do Júri - Samuel José Travassos Rama, Pró -Presidente do Instituto Politécnico de Leiria, nomeado nos termos do artigo 23.º, n.º 1, a) do ECPDESP.
+Presidente do Júri - [nome], Pró -Presidente do Instituto Politécnico de Leiria, nomeado nos termos do artigo 23.º, n.º 1, a) do ECPDESP.
 
 Vogais efetivos:
 
-José Pedro Ribeiro de Matos Fernandes, Professor Coordenador do Instituto Politécnico de Beja;
+[nome], Professor Coordenador do Instituto Politécnico de Beja;
 
-Lucília Maria de Oliveira Rodrigues da Costa Valente, Professora Associada da Universidade de Évora;
+[nome], Professora Associada da Universidade de Évora;
 
-Luís Filipe Tomás Barbeiro, Professor Coordenador Principal do Instituto Politécnico de Leiria;
+[nome], Professor Coordenador Principal do Instituto Politécnico de Leiria;
 
-Maria Antónia Belchior Ferreira Barreto, Professora Coordenadora do Instituto Politécnico de Leiria;
+[nome], Professora Coordenadora do Instituto Politécnico de Leiria;
 
 Vogais suplentes:
 
-Maria João Cardona, Professora Coordenadora do Instituto Politécnico de Santarém;
+[nome], Professora Coordenadora do Instituto Politécnico de Santarém;
 
-Cristina Maria Alexandre Nobre, Professora Coordenadora do Instituto Politécnico de Leiria»
+[nome], Professora Coordenadora do Instituto Politécnico de Leiria»
 
 deve ler-se:
 
 «9 - Composição do júri:
 
-Presidente do Júri - Samuel José Travassos Rama, Pró -Presidente do Instituto Politécnico de Leiria, nomeado nos termos do artigo 23.º, n.º 1, a) do ECPDESP.
+Presidente do Júri - [nome], Pró -Presidente do Instituto Politécnico de Leiria, nomeado nos termos do artigo 23.º, n.º 1, a) do ECPDESP.
 
 Vogais efetivos:
 
-Joaquim Miguel Freitas Falcão, Professor Coordenador do Instituto Politécnico de Lisboa;
+[nome], Professor Coordenador do Instituto Politécnico de Lisboa;
 
-José Pedro Ribeiro de Matos Fernandes, Professor Coordenador do Instituto Politécnico de Beja;
+[nome], Professor Coordenador do Instituto Politécnico de Beja;
 
-Lucília Maria de Oliveira Rodrigues da Costa Valente, Professora Associada da Universidade de Évora;
+[nome], Professora Associada da Universidade de Évora;
 
-Luís Filipe Tomás Barbeiro, Professor Coordenador Principal do Instituto Politécnico de Leiria;
+[nome], Professor Coordenador Principal do Instituto Politécnico de Leiria;
 
-Maria Antónia Belchior Ferreira Barreto, Professora Coordenadora do Instituto Politécnico de Leiria;
+[nome], Professora Coordenadora do Instituto Politécnico de Leiria;
 
 Vogais suplentes:
 
-Maria João Cardona, Professora Coordenadora do Instituto Politécnico de Santarém;
+[nome], Professora Coordenadora do Instituto Politécnico de Santarém;
 
-Cristina Maria Alexandre Nobre, Professora Coordenadora do Instituto Politécnico de Leiria»
+[nome], Professora Coordenadora do Instituto Politécnico de Leiria»
 
 6 de maio de 2022. - O Presidente, Rui Filipe Pinto Pedrosa.
 

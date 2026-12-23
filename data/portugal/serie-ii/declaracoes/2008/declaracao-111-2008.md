@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Declaração n.º 111/2008
 
-Por ter saído com inexactidão no Diário da República, 2.ª série - Nº 127 de 04 de Julho de 2007, a página 18963 - [Despacho n.º 14119/2007](https://diariodarepublica.pt/dr/detalhe/despacho/14119-2007-1927958), que subdelegou competências no Vice-Chefe do Estado-Maior da Armada, Vice-Almirante Rui Cardoso de Telles Palhinha, solicitando-se que se publique a rectificação ao respectivo despacho, no que se refere ao Ponto 3:
+Por ter saído com inexactidão no Diário da República, 2.ª série - Nº 127 de 04 de Julho de 2007, a página 18963 - [Despacho n.º 14119/2007](https://diariodarepublica.pt/dr/detalhe/despacho/14119-2007-1927958), que subdelegou competências no Vice-Chefe do Estado-Maior da Armada, Vice-Almirante [nome], solicitando-se que se publique a rectificação ao respectivo despacho, no que se refere ao Ponto 3:
 
 Onde se lê:
 
-«3 - Delego igualmente no Vice-Chefe do Estado-Maior da Armada, vice-almirante Rui Cardoso de Telles Palhinha, a competência para:
+«3 - Delego igualmente no Vice-Chefe do Estado-Maior da Armada, vice-almirante [nome], a competência para:
 
 a) No âmbito das despesas relativas às actividades de representação:
 
@@ -100,7 +102,7 @@ a) No âmbito das despesas relativas às actividades de representação:
 
 deve ler-se:
 
-«3 - Delego igualmente no Vice-Chefe do Estado-Maior da Armada, vice-almirante Rui Cardoso de Telles Palhinha, a competência para:
+«3 - Delego igualmente no Vice-Chefe do Estado-Maior da Armada, vice-almirante [nome], a competência para:
 
 a) No âmbito das despesas relativas às actividades de representação:
 

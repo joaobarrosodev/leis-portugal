@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,7 +234,7 @@ i) A [Lei n.º 144/2015](https://diariodarepublica.pt/dr/detalhe/lei/144-2015-70
 
 2 - Em toda a área do Município de Aguiar da Beira a Entidade Gestora responsável pela conceção, construção e exploração do sistema público de saneamento de águas residuais urbanas em baixa é o Município de Aguiar da Beira.
 
-3 - Nos aglomerados de Aguiar da Beira da União de Freguesias de Aguiar da Beira e Coruche; Carapito da freguesia de Carapito; Cortiçada da Freguesia de Cortiçada; Dornelas da Freguesia de Dornelas; Barranha, Antela, Carregais e Eirado da Freguesia do Eirado; Pena Verde, Mosteiro, Moreira e Prado da freguesia de Pena Verde e Souto de Aguiar da Beira e Valverde da União das Freguesias de Souto e Valverde, do Município de Aguiar da Beira, a Entidade Gestora responsável pela conceção, construção e exploração do sistema público de saneamento de águas residuais urbanas em alta, adiante denominada Entidade Gestora em Alta é a Águas de Vale do Tejo (AdVT) ou entidade que lhe suceda.
+3 - Nos aglomerados de Aguiar da Beira da União de Freguesias de Aguiar da Beira e Coruche; Carapito da freguesia de Carapito; Cortiçada da Freguesia de Cortiçada; Dornelas da Freguesia de Dornelas; Barranha, Antela, Carregais e Eirado da Freguesia do Eirado; Pena Verde, Mosteiro, [nome] da freguesia de Pena Verde e Souto de Aguiar da Beira e Valverde da União das Freguesias de Souto e Valverde, do Município de Aguiar da Beira, a Entidade Gestora responsável pela conceção, construção e exploração do sistema público de saneamento de águas residuais urbanas em alta, adiante denominada Entidade Gestora em Alta é a Águas de Vale do Tejo (AdVT) ou entidade que lhe suceda.
 
 ###### Artigo 6.º — Definições
 
@@ -1186,11 +1188,11 @@ O produto da aplicação das coimas aplicadas reverte integralmente para a Entid
 
 5 - A reclamação não tem efeito suspensivo, exceto na situação prevista no n.º 5 do Artigo 59.º do presente Regulamento.
 
-6 - Os utilizadores que sejam pessoas singulares, pode submeter eventuais conflitos de consumo que os oponham ao Município de Aguiar da Beira à apreciação do tribunal arbitral do Centro Nacional de Informação e Arbitragem (CNIACC) (Rua D. Afonso Henriques, 1, 4700-030, Braga, telefone: 253 619 107, endereço eletrónico: geral@cniacc.pt).
+6 - Os utilizadores que sejam pessoas singulares, pode submeter eventuais conflitos de consumo que os oponham ao Município de Aguiar da Beira à apreciação do tribunal arbitral do Centro Nacional de Informação e Arbitragem (CNIACC) (Rua D. Afonso Henriques, 1, 4700-030, Braga, telefone: [número], endereço eletrónico: geral@cniacc.pt).
 
 7 - Em caso de litígio resultante dos serviços de águas, optem por recorrer a mecanismos de resolução extrajudicial de conflitos, suspendem-se, no seu decurso, os prazos previstos nos n.os 1 e 4 do artigo 10.º da Lei dos Serviços Públicos Essenciais, aprovada pela [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366), de 26 de julho, na redação em vigor.
 
-8 - Sem prejuízo do disposto no artigo anterior, os conflitos de consumo entre as entidades gestoras e os utilizadores finais emergentes do relacionamento comercial previsto no presente Regulamento podem ser submetidos aos Julgados de Paz, nos termos da legislação aplicável. (Julgado de Paz do Agrupamento de Aguiar da Beira, Penalva do Castelo, Sátão, Trancoso e Vila Nova de Paiva - Largo do Monumento, 3570-037 Aguiar da Beira, telefone: (232 689 109).
+8 - Sem prejuízo do disposto no artigo anterior, os conflitos de consumo entre as entidades gestoras e os utilizadores finais emergentes do relacionamento comercial previsto no presente Regulamento podem ser submetidos aos Julgados de Paz, nos termos da legislação aplicável. (Julgado de Paz do Agrupamento de Aguiar da Beira, Penalva do Castelo, Sátão, Trancoso e Vila Nova de Paiva - Largo [morada]-037 Aguiar da Beira, telefone: ([número]).
 
 ###### Artigo 68.º — Inspeção aos sistemas prediais no âmbito de reclamações de utilizadores
 

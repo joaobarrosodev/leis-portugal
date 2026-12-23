@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -281,7 +283,7 @@ j) Para adotar medidas antifraude eficazes e proporcionais, tendo em conta os ri
 
 k) Para autorizar o fornecimento de informação às autoridades judiciais e policiais e aos agentes de execução, assinando a respetiva correspondência.
 
-2 - Na Vogal do Conselho Diretivo, Sandra Isabel Baptista Brás, os conferidos por lei, pelos Estatutos da ACSS, I. P., aprovados pela Portaria n.º 155/2012, de 22 de maio, e pelos respetivos instrumentos de criação, bem como as competências delegadas ou subdelegadas no Conselho Diretivo da ACSS, I. P.:
+2 - Na Vogal do Conselho Diretivo, [nome], os conferidos por lei, pelos Estatutos da ACSS, I. P., aprovados pela Portaria n.º 155/2012, de 22 de maio, e pelos respetivos instrumentos de criação, bem como as competências delegadas ou subdelegadas no Conselho Diretivo da ACSS, I. P.:
 
 a) Para gerir, no âmbito das respetivas atribuições:
 
@@ -355,9 +357,9 @@ e) Autorizar o gozo e a acumulação de férias.
 
 5 - Em matéria de suplência dos membros do conselho diretivo, para os efeitos previstos no artigo 42.º do Código do Procedimento Administrativo, observar-se-á o seguinte:
 
-a) O Presidente do Conselho Diretivo, Victor Emanuel Marnoto Herdeiro, é substituído nas suas faltas, ausências e impedimentos, pela Vogal Sandra Isabel Baptista Brás;
+a) O Presidente do Conselho Diretivo, Victor Emanuel Marnoto Herdeiro, é substituído nas suas faltas, ausências e impedimentos, pela Vogal [nome];
 
-b) A Vogal Sandra Isabel Baptista Brás é substituída nas suas faltas, ausências e impedimentos, pelo Presidente Victor Emanuel Marnoto Herdeiro e, na ausência deste.
+b) A Vogal [nome] é substituída nas suas faltas, ausências e impedimentos, pelo Presidente Victor Emanuel Marnoto Herdeiro e, na ausência deste.
 
 6 - A presente deliberação não prejudica os poderes de avocação e superintendência do Conselho Diretivo, do Presidente do Conselho Diretivo ou do delegante e subdelegante, no âmbito dos poderes delegados e subdelegados, bem como das suas competências próprias.
 

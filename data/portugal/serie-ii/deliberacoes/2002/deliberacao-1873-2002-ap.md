@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 1873/2002 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, por um período de seis meses, aos seguintes enfermeiros de 1 de Setembro de 2002 a 28 de Fevereiro de 2003:
 
-Paula Alexandra Pedroso Gonçalves Silva.
+[nome].
 
-Paula Jesus Mendonça Rodrigues.
+[nome].
 
 30 de Julho de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

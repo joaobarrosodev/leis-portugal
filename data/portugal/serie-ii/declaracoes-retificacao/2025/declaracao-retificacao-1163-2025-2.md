@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série n.º 231, de 28 de novembro de 2025, o [Aviso (extrato) n.º 29419/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/29419-2025-957611800), retifica-se como se segue:
 
-Onde se lê «Andreia Vanessa Dias Verdilonga» deve ler-se «Andreia Vanessa Dias Verdingola».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 10 de dezembro de 2025. - O Vice-Presidente do Conselho Diretivo, Telmo Antunes.
 

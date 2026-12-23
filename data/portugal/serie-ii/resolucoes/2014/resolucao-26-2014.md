@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Assim:
 
 Nos termos do n.º 2 do artigo 8.º e do artigo 11.º dos Estatutos da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E.P.E., aprovados em anexo ao [Decreto-Lei n.º 200/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556), de 27 de agosto, dos n.os 2 e 3 do artigo 13.º e do artigo 15.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta da Ministra de Estado e das Finanças, Cristina Maria Nunes da Veiga Casalinho, António Abel Sancho Pontes Correia e Maria Eduarda Simões Lopes Branco Vicente, para os cargos, respetivamente, de presidente e de vogais do conselho de administração da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E.P.E., para o triénio 2014-2016, cuja idoneidade, experiência e competência profissionais para o desempenho dos cargos são evidenciadas nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
+1 - Nomear, sob proposta da Ministra de Estado e das Finanças, Cristina Maria Nunes da Veiga Casalinho, [nome], para os cargos, respetivamente, de presidente e de vogais do conselho de administração da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E.P.E., para o triénio 2014-2016, cuja idoneidade, experiência e competência profissionais para o desempenho dos cargos são evidenciadas nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
 2 - Determinar que a presente resolução produz efeitos a partir de 1 de outubro de 2014.
 
@@ -143,7 +145,7 @@ II - Vogal
 
 1 - Dados pessoais:
 
-Nome - António Abel Sancho Pontes Correia.
+Nome - [nome].
 
 Ano de nascimento - 26 de fevereiro de 1952.
 
@@ -165,7 +167,7 @@ III - Vogal
 
 1 - Dados pessoais:
 
-Nome - Maria Eduarda Simões Lopes Branco Vicente
+Nome - [nome]
 
 Ano de nascimento - 2 de julho de 1971
 

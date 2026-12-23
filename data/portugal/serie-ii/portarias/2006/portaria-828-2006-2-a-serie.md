@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Portaria n.º 828/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-SAJ CAV (17377587) Eduardo José Laranjinho Figueira - passagem à situação de reserva nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 1 de Dezembro de 2005. Fica com a remuneração mensal de Euro 975,06. Conta 22 anos, 9 meses e 15 dias de serviço, nos termos do artigo 45.º do EMFAR.
+SAJ CAV ([número]) [nome] - passagem à situação de reserva nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 1 de Dezembro de 2005. Fica com a remuneração mensal de Euro 975,06. Conta 22 anos, 9 meses e 15 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 21 de Março de 2006. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director, Joaquim Formeiro Monteiro, major-general.

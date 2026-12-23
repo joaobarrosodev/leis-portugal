@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:222514934:por
 title: Deliberação n.º 989/2023
 short_title: null
-summary: Designação em regime de substituição da mestre Maria Madalena Costa Vieira para exercer o cargo de direção intermédia
-  de 2.º grau correspondente a chefe de divisão de Apoio ao Conselho Diretivo
+summary: Designação em regime de substituição da mestre [nome] para exercer o cargo de direção intermédia de 2.º grau correspondente
+  a chefe de divisão de Apoio ao Conselho Diretivo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,30 +89,12 @@ validation:
 
 # Deliberação n.º 989/2023
 
-Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação estabelece, no n.º 2 do artigo 26.º-A, que os cargos dirigentes podem ser exercidos em regime de substituição, em caso de vacatura do lugar, e considerando que a titular do cargo solicitou licença sem remuneração, cessando assim a comissão de serviço a 14 de julho de 2023, deliberou o Conselho Diretivo, nos termos do artigo 27.º do diploma em apreço, em reunião de 22 de junho de 2023, designar em regime de substituição, para exercer o cargo de direção intermédia de 2.º grau correspondente a Chefe de Divisão de Apoio ao Conselho Diretivo, com efeitos a 15 de julho de 2023, a mestre Maria Madalena Costa Vieira, que reúne os requisitos legais exigidos para o provimento do cargo previstos na lei.
+Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação estabelece, no n.º 2 do artigo 26.º-A, que os cargos dirigentes podem ser exercidos em regime de substituição, em caso de vacatura do lugar, e considerando que a titular do cargo solicitou licença sem remuneração, cessando assim a comissão de serviço a 14 de julho de 2023, deliberou o Conselho Diretivo, nos termos do artigo 27.º do diploma em apreço, em reunião de 22 de junho de 2023, designar em regime de substituição, para exercer o cargo de direção intermédia de 2.º grau correspondente a Chefe de Divisão de Apoio ao Conselho Diretivo, com efeitos a 15 de julho de 2023, a mestre [nome], que reúne os requisitos legais exigidos para o provimento do cargo previstos na lei.
 
 20 de setembro de 2023. - O Vogal do Conselho Diretivo, António Bob Santos.
 
 Nota curricular
 
-1 - Elementos de Identificação:
-
-Nome: Maria Madalena Costa Vieira
-
-Data de Nascimento: 30 de junho de 1967
-
-2 - Formação Académica e profissional:
-
-Mestrado em Tecnologia do Ambiente, Universidade do Minho, 2006.
-
-Licenciatura em Engenharia Química, Faculdade de Engenharia da Universidade do Porto, 1991.
-
-Curso de Técnica Superior de Higiene e Segurança nível VI, Celfogest, Braga, 2019.
-
-3 - Experiência Profissional:
-
-De julho de 1999 à presente data - Técnica Superior na área de Gestão de Ciência e Tecnologia, no Centro de Engenharia Biológica da Universidade do Minho (CEB_UM), desempenhando funções de coordenação da equipa técnica do CEB; gestão de projetos de investigação; supervisão dos procedimentos administrativos para a execução de projetos; gestão de infraestruturas e recursos laboratoriais; gestão de stocks; formação de estudantes em técnicas analíticas e manuseamento de equipamento de laboratório; desenvolvimento de técnicas analíticas; gestão dos procedimentos de segurança e da conformidade da segurança do laboratório e membro da comissão de segurança do Departamento de Engenharia Biológica da Universidade do Minho para avaliação química e biológica.
-
-No âmbito das funções exercidas na Administração Pública, durante o seu percurso profissional, desenvolveu sólidos conhecimentos específicos na área de Gestão de Ciência e Tecnologia, nomeadamente na supervisão da execução de projetos de I&D e na comunicação com as entidades financiadoras. Integrou ainda a equipa de comunicação e imagem num centro de investigação, foi coordenadora da equipa de gestão e execução financeira dos projetos de I&D e exerceu funções de apoio técnico e administrativo ao Conselho Diretivo, sendo responsável pela implementação de procedimentos para a contratação pública de bens e serviços, assim como a contratação de bolseiros e investigadores.
+[…]
 
 316886893

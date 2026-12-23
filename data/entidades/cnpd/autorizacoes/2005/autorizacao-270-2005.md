@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7429
 title: Autorização da CNPD n.º 270/2005
 short_title: null
-summary: FRANCISCO DA SILVA MARQUES — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FRANCISCO DA SILVA MARQUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.º 465/05
 AUTORIZAÇÃO N. 270
 /2005
-I.1. Francisco da Silva Marques veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar nas suas instalações nos termos que identifica nos autos, esclarecendo que inexiste comissão de trabalhadores.
+[nome] veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar nas suas instalações nos termos que identifica nos autos, esclarecendo que inexiste comissão de trabalhadores.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir in concreto os pressupostos aludidos na citada Deliberação da CNPD.

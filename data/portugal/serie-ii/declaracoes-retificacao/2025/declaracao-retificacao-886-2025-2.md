@@ -3,10 +3,9 @@ schema_version: '1.0'
 id: pt:dre:936963384:por
 title: Declaração de Retificação n.º 886/2025/2
 short_title: null
-summary: Retifica o Despacho n.º 11249/2025, de 24 de setembro, que procede à designação do licenciado Paulo António Salteiro
-  Rodrigues para o cargo de chefe de divisão de Estatística e Mercados da Direção de Serviços de Planeamento Energético e
-  Estatística da Direção-Geral de Energia e Geologia, publicado no Diário da República, 2. ª série, n.º 184, de 24 de setembro
-  de 2025.
+summary: Retifica o Despacho n.º 11249/2025, de 24 de setembro, que procede à designação do licenciado [nome] para o cargo
+  de chefe de divisão de Estatística e Mercados da Direção de Serviços de Planeamento Energético e Estatística da Direção-Geral
+  de Energia e Geologia, publicado no Diário da República, 2. ª série, n.º 184, de 24 de setembro de 2025.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 # Declaração de Retificação n.º 886/2025/2
 
-Ao abrigo do disposto nos n.os1 e 2 do artigo 174.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, com os efeitos retroativos legalmente previstos e sob a mesma forma e publicidade do ato retificado, considerando a existência de inexatidão constante do Despacho n.º 11249/2025, de 24 de setembro, publicado no Diário da República, 2.ª série, n.º 184, de 24 de setembro de 2025, o qual designou o licenciado Paulo António Salteiro Rodrigues para o cargo de Chefe de Divisão de Estatística e Mercados da Direção de Serviços de Planeamento Energético e Estatística da Direção-Geral de Energia e Geologia, procede-se à sua retificação.
+Ao abrigo do disposto nos n.os1 e 2 do artigo 174.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, com os efeitos retroativos legalmente previstos e sob a mesma forma e publicidade do ato retificado, considerando a existência de inexatidão constante do Despacho n.º 11249/2025, de 24 de setembro, publicado no Diário da República, 2.ª série, n.º 184, de 24 de setembro de 2025, o qual designou o licenciado [nome] para o cargo de Chefe de Divisão de Estatística e Mercados da Direção de Serviços de Planeamento Energético e Estatística da Direção-Geral de Energia e Geologia, procede-se à sua retificação.
 
 Assim, onde se lê «Direção de Serviços de Planeamento Estratégico e Estatística» deve ler-se «Direção de Serviços de Planeamento Energético e Estatística».
 

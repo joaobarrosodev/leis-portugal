@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,56 +107,10 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministro resolve:
 
-Ao abrigo do artigo 9.º do Estatuto do Instituto de Seguros de Portugal, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de Novembro, sob proposta do Ministro das Finanças, renovar o mandato do Dr. Rui Leão Martinho para o cargo de presidente do conselho directivo do Instituto de Seguros de Portugal, com efeitos a partir de 7 de Dezembro de 2001.
+Ao abrigo do artigo 9.º do Estatuto do Instituto de Seguros de Portugal, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de Novembro, sob proposta do Ministro das Finanças, renovar o mandato do Dr. [nome] para o cargo de presidente do conselho directivo do Instituto de Seguros de Portugal, com efeitos a partir de 7 de Dezembro de 2001.
 
 29 de Novembro de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.
 
 Curriculum vitae
 
-Nome: Rui Manuel Leão Martinho.
-
-Data de nascimento: 24 de Julho de 1949.
-
-Estado civil: casado.
-
-Habilitações:
-
-Licenciatura em Finanças, pelo Instituto Superior de Economia da Universidade Técnica de Lisboa, em 1973;
-
-Vários cursos de pós-graduação e formação na área de gestão de empresas, management e estratégia empresarial.
-
-Cargo actual:
-
-Presidente do Instituto de Seguros de Portugal, autoridade de supervisão do sector segurador e de fundos de pensões desde 1 de Março de 1999;
-
-Membro do Executivo Committee do IAIS (International Association of Insurer Supervisors), órgão máximo, a nível mundial, de coordenação da supervisão do sector segurador.
-
-Cargo anterior:
-
-Presidente (country manager) do Grupo Deutsche Bank, S. A. (Portugal), desde 1988 até 1999. Simultaneamente, era presidente executivo do banco (Deutsche Bank de Investimento, S. A.), da empresa seguradora (DB Vida, S. A.) e das áreas parabancárias (DB Leasing, S. A., DB Crédito, S. A., DB Rent, S. A., DB Fundos, S. A., e DB Correctora, S. A.);
-
-Administrador (consejero) do DB España, de 1994 a 1999;
-
-Membro da direcção da Associação Portuguesa de Bancos;
-
-Membro do conselho consultivo da Associação Portuguesa de Seguros;
-
-Membro do comité executivo do LEASECLUB (Associação Mundial das Empresas Leasing).
-
-Outros cargos exercidos:
-
-Director do Banque Natiolale de Paris e administrador da Eurofinanceira - Soc. Investimentos, S. A., de 1995 a 1998;
-
-Director da LOCAPOR - Companhia Portuguesa de Locação Financeira Mobiliária, S. A. (primeira companhia de leasing a operar em Portugal), de 1992 a 1995;
-
-Economista do Ministério das Finanças (DGCI) de 1973 a 1982;
-
-Presidente da Câmara de Comércio Luso-Alemã de 1995 a 2000;
-
-Outras actividades: presidente do Fórum de Administradores de Empresas, associação empresarial com 22 anos de existência e que reúne os principais dirigentes de empresas a operar em Portugal.
-
-Trabalhos:
-
-Livro sobre leasing (1.ª edição em 1984, seguido de outras três edições);
-
-Vários artigos sobre administração e gestão de empresas em revistas da especialidade e jornais.
+[…]

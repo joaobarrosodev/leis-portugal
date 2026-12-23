@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75010063:por
 title: Regulamento n.º 714/2016
 short_title: null
-summary: Regulamento da Horta Comunitária de Silves
+summary: Regulamento da [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Regulamento n.º 714/2016
 
-Regulamento da Horta Comunitária de Silves
+Regulamento da [nome]
 
 Rosa Cristina Gonçalves da Palma, Presidente da Câmara Municipal de Silves, pelo presente torna público que a Assembleia Municipal de Silves no uso da sua competência que lhe é conferida pela, alínea g) do n.º 1 do artigo n.º 25 da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, com a redação introduzida pelas respetivas alterações, aprovou na sessão ordinária de 30 de junho de 2016, a versão definitiva do regulamento em epígrafe, o qual foi submetido a inquérito público no Diário da República, 2.ª série, n.º 53, de 16 de março de 2016, o qual obteve retificações, pelo que passa a ter a seguinte redação:
 
@@ -105,23 +107,23 @@ Com efeito, a prática da horticultura mostra-se relevante quer para a manutenç
 
 Isto porque os espaços destinados à prática da horticultura possuem um enorme potencial sociocultural, que se mostra propulsionador do incremento da qualidade de vida dos seus utilizadores.
 
-Atento a esta realidade, o Município de Silves pretende implementar o projeto "Horta Comunitária de Silves", enquanto instrumento de intervenção social, que visa criar um local destinado à prática de horticultura inserido numa área verde, cuja manutenção seja participada, fomentando o espírito comunitário e a exploração qualificada de espaços objeto de propriedade pública, onde diferentes gerações podem conviver e trocar experiências.
+Atento a esta realidade, o Município de Silves pretende implementar o projeto "[nome]", enquanto instrumento de intervenção social, que visa criar um local destinado à prática de horticultura inserido numa área verde, cuja manutenção seja participada, fomentando o espírito comunitário e a exploração qualificada de espaços objeto de propriedade pública, onde diferentes gerações podem conviver e trocar experiências.
 
-Pelo que o projeto "Horta Comunitária de Silves", para além de contemplar a requalificação dos espaços da propriedade da autarquia, através da promoção da ecossustentabilidade, possui uma vocação eminentemente social e educativa.
+Pelo que o projeto "[nome]", para além de contemplar a requalificação dos espaços da propriedade da autarquia, através da promoção da ecossustentabilidade, possui uma vocação eminentemente social e educativa.
 
 Enquanto que a vocação social do projeto traduz-se na possibilidade dos munícipes que não dispõem de terrenos próprios poderem cultivar produtos hortícolas nos solos disponibilizados, garantindo-lhes, assim, a possibilidade de criarem por sua iniciativa um complemento aos orçamentos dos seus agregados familiares.
 
 Já o pendor educativo do projeto decorre das vantagens associadas à cedência dos espaços destinados à prática da horticultura e que consistem na dinamização do trabalho e convívio comunitário, na promoção e sensibilização das boas práticas agrícolas, no incentivo à produção biológica local e no estímulo à promoção ambiental, mediante a preservação e conhecimento da natureza.
 
-Por conseguinte, o projeto "Horta Comunitária de Silves", integrado num conjunto de medidas de intervenção social delineadas pelo executivo municipal permanente, tem o condão de fomentar o trabalho e convívio comunitário, bem como o contacto da comunidade local com a natureza, ao mesmo tempo que são impulsionadas as práticas agrícolas com redução de resíduos e de impactos ambientais, favorecendo a adoção de hábitos de consumo e de vida mais saudáveis.
+Por conseguinte, o projeto "[nome]", integrado num conjunto de medidas de intervenção social delineadas pelo executivo municipal permanente, tem o condão de fomentar o trabalho e convívio comunitário, bem como o contacto da comunidade local com a natureza, ao mesmo tempo que são impulsionadas as práticas agrícolas com redução de resíduos e de impactos ambientais, favorecendo a adoção de hábitos de consumo e de vida mais saudáveis.
 
 Considerando então que o Município de Silves tem competência, através da sua Câmara Municipal, para apoiar atividades de natureza social, cultural e educativa, incluindo aquelas que contribuam para a promoção do ambiente e o bem-estar das populações, de acordo com o disposto na alínea u) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
-E tendo igualmente em atenção que o Município de Silves pode, por via da sua Câmara Municipal, prestar apoio a pessoas em situação de vulnerabilidade, nas condições constantes de regulamento municipal, conforme previsto na alínea v) do n.º 1 do citado artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, impunha-se elaborar o presente regulamento da Horta Comunitária de Silves.
+E tendo igualmente em atenção que o Município de Silves pode, por via da sua Câmara Municipal, prestar apoio a pessoas em situação de vulnerabilidade, nas condições constantes de regulamento municipal, conforme previsto na alínea v) do n.º 1 do citado artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, impunha-se elaborar o presente regulamento da [nome].
 
-Assim sendo, no uso do poder regulamentar conferido às autarquias locais pelos artigos 241.º da Constituição da República Portuguesa, e 25.º, n.º 1, alínea g), e 33.º, n.º 1, alínea k), ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, foi elaborado, com fundamento no artigo 33.º, n.º 1, alíneas u) e v), da referida [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o presente regulamento da Horta Comunitária de Silves.
+Assim sendo, no uso do poder regulamentar conferido às autarquias locais pelos artigos 241.º da Constituição da República Portuguesa, e 25.º, n.º 1, alínea g), e 33.º, n.º 1, alínea k), ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, foi elaborado, com fundamento no artigo 33.º, n.º 1, alíneas u) e v), da referida [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o presente regulamento da [nome].
 
-Regulamento da Horta Comunitária de Silves
+Regulamento da [nome]
 
 ### CAPÍTULO I — Disposições Gerais
 
@@ -131,19 +133,19 @@ O presente regulamento municipal assenta na legitimação conferida pelo dispost
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento municipal estabelece as regras de participação no projeto "Horta Comunitária de Silves", designadamente as condições de acesso e utilização dos terrenos disponibilizados ao abrigo desse projeto.
+O presente regulamento municipal estabelece as regras de participação no projeto "[nome]", designadamente as condições de acesso e utilização dos terrenos disponibilizados ao abrigo desse projeto.
 
 ###### Artigo 3.º — Projeto
 
-1 - O projeto "Horta Comunitária de Silves" permite a disponibilização a particulares de terrenos da propriedade do Município de Silves, divididos em talhões de utilização individual, para a prática da horticultura ou atividade agrícola de subsistência, através da utilização de técnicas de cultivo de produtos biológicos.
+1 - O projeto "[nome]" permite a disponibilização a particulares de terrenos da propriedade do Município de Silves, divididos em talhões de utilização individual, para a prática da horticultura ou atividade agrícola de subsistência, através da utilização de técnicas de cultivo de produtos biológicos.
 
-2 - A utilização por particulares de talhões de terrenos disponibilizados no âmbito do projeto "Horta Comunitária de Silves" implica a aceitação das normas do presente regulamento e a assinatura do acordo de utilização previsto no artigo 21.º, bem como a renúncia a qualquer tipo de indemnização ou compensação por quaisquer benfeitorias eventualmente introduzidas nos talhões de terrenos disponibilizados.
+2 - A utilização por particulares de talhões de terrenos disponibilizados no âmbito do projeto "[nome]" implica a aceitação das normas do presente regulamento e a assinatura do acordo de utilização previsto no artigo 21.º, bem como a renúncia a qualquer tipo de indemnização ou compensação por quaisquer benfeitorias eventualmente introduzidas nos talhões de terrenos disponibilizados.
 
-3 - O projeto "Horta Comunitária de Silves" pode ser objeto de "apadrinhamento" por parte de pessoas singulares ou coletivas, mediante a prestação de patrocínio material.
+3 - O projeto "[nome]" pode ser objeto de "apadrinhamento" por parte de pessoas singulares ou coletivas, mediante a prestação de patrocínio material.
 
 ###### Artigo 4.º — Objetivos
 
-A implementação do projeto "Horta Comunitária de Silves" tem como objetivos, designadamente:
+A implementação do projeto "[nome]" tem como objetivos, designadamente:
 
 a) Complementar as fontes de subsistência alimentar das famílias mais desfavorecidas ou vulneráveis;
 
@@ -185,15 +187,15 @@ g) "Talhão": o terreno demarcado fisicamente e atribuído individualmente a um 
 
 h) "Utilizador": a pessoa singular que cultiva e mantém cultivado o talhão de terreno da horta comunitária que lhe foi atribuído, seguindo os princípios da agricultura biológica e cumprindo as normas do presente regulamento e o clausulado do respetivo acordo de utilização.
 
-### CAPÍTULO II — Horta Comunitária
+### CAPÍTULO II — [nome]
 
 ###### Artigo 6.º — Propriedade
 
-A Horta Comunitária de Silves é instalada em terrenos da propriedade do Município de Silves.
+A [nome] é instalada em terrenos da propriedade do Município de Silves.
 
 ###### Artigo 7.º — Áreas
 
-1 - A Horta Comunitária de Silves integra as seguintes áreas:
+1 - A [nome] integra as seguintes áreas:
 
 a) Talhões individuais, que compreendem áreas de cultivo viáveis a explorar pelo utilizador e elementos do seu agregado familiar, exercendo os direitos e cumprindo os deveres estabelecidos no presente regulamento e no acordo de utilização;
 
@@ -209,47 +211,47 @@ e) Zona de convívio/formação.
 
 ###### Artigo 8.º — Horário de Funcionamento
 
-1 - A Horta Comunitária de Silves funciona de segunda-feira a domingo, das 08h00 m às 18h00 m, no período de Inverno, e das 07h00 m às 12h00 m e das 16h00 m às 21h00 m, no período do verão.
+1 - A [nome] funciona de segunda-feira a domingo, das 08h00 m às 18h00 m, no período de Inverno, e das 07h00 m às 12h00 m e das 16h00 m às 21h00 m, no período do verão.
 
-2 - O horário de funcionamento é afixado em lugar visível nas instalações da Horta Comunitária de Silves.
+2 - O horário de funcionamento é afixado em lugar visível nas instalações da [nome].
 
 3 - Os horários referidos no n.º 1 podem ser ajustados em função das necessidades dos utilizadores, mediante a concordância prévia do gestor de projeto e a autorização do Presidente da Câmara Municipal de Silves.
 
 ###### Artigo 9.º — Produtos Cultiváveis
 
-1 - Na Horta Comunitária de Silves pode ser cultivado qualquer conjunto de produtos agrícolas biológicos, tais como vegetais, ervas aromáticas ou medicinais, potenciando as consociações dos produtos de acordo com os princípios da agricultura biológica.
+1 - Na [nome] pode ser cultivado qualquer conjunto de produtos agrícolas biológicos, tais como vegetais, ervas aromáticas ou medicinais, potenciando as consociações dos produtos de acordo com os princípios da agricultura biológica.
 
-2 - O cultivo de espécies tropicais na Horta Comunitária de Silves depende de prévia autorização do gestor de projeto.
+2 - O cultivo de espécies tropicais na [nome] depende de prévia autorização do gestor de projeto.
 
-3 - Os produtos e sementes cultivados na Horta Comunitária de Silves são para consumo próprio ou para troca com outros utilizadores da Horta Comunitária de Silves ou em eventos de promoção de horticultura ou agricultura biológica, não podendo em qualquer caso ser comercializados.
+3 - Os produtos e sementes cultivados na [nome] são para consumo próprio ou para troca com outros utilizadores da [nome] ou em eventos de promoção de horticultura ou agricultura biológica, não podendo em qualquer caso ser comercializados.
 
 ###### Artigo 10.º — Custos
 
-A participação nas ações de formação sobre agricultura biológica e técnicas de cultivo de produtos biológicos, bem como a utilização da Horta Comunitária de Silves, é gratuita para os formandos e utilizadores.
+A participação nas ações de formação sobre agricultura biológica e técnicas de cultivo de produtos biológicos, bem como a utilização da [nome], é gratuita para os formandos e utilizadores.
 
 ###### Artigo 11.º — Gestão
 
-1 - A gestão da Horta Comunitária de Silves é assegurada através da cooperação intersectorial dos serviços municipais, em que compete:
+1 - A gestão da [nome] é assegurada através da cooperação intersectorial dos serviços municipais, em que compete:
 
 a) Ao Sector da Ação Social assegurar a organização e gestão dos processos respeitantes aos procedimentos administrativos tendentes à seleção de candidaturas para atribuição de talhões de terrenos; e
 
-b) Ao Sector dos Jardins e Espaços Verdes executar as operações materiais necessárias para delimitar os talhões de terrenos e as áreas afetas à Horta Comunitária de Silves, promover a formação indispensável e acompanhar as atividades desenvolvidas pelos utilizadores, e apoiar na fiscalização do cumprimento das normas do presente regulamento e do clausulado dos respetivos acordos de utilização.
+b) Ao Sector dos Jardins e Espaços Verdes executar as operações materiais necessárias para delimitar os talhões de terrenos e as áreas afetas à [nome], promover a formação indispensável e acompanhar as atividades desenvolvidas pelos utilizadores, e apoiar na fiscalização do cumprimento das normas do presente regulamento e do clausulado dos respetivos acordos de utilização.
 
 2 - O exercício das competências previstas no número anterior é coordenado pelo gestor de projeto, que é designado por despacho do Presidente da Câmara Municipal de Silves.
 
-3 - Qualquer decisão relacionada com a implementação e execução do projeto "Horta Comunitária de Silves", que seja da competência do Presidente da Câmara Municipal de Silves, pode ser delegada no Vereador Permanente com o pelouro da ação social.
+3 - Qualquer decisão relacionada com a implementação e execução do projeto "[nome]", que seja da competência do Presidente da Câmara Municipal de Silves, pode ser delegada no Vereador Permanente com o pelouro da ação social.
 
 ### CAPÍTULO III — Procedimento de Admissão de Candidaturas e Seleção de Candidatos
 
 ###### Artigo 12.º — Abertura do Período de Candidaturas
 
-1 - A abertura do período de candidaturas à atribuição de talhões de terrenos da Horta Comunitária de Silves é determinada por despacho do Presidente da Câmara Municipal de Silves.
+1 - A abertura do período de candidaturas à atribuição de talhões de terrenos da [nome] é determinada por despacho do Presidente da Câmara Municipal de Silves.
 
-2 - O Município de Silves publicita, através de aviso afixado nos lugares do estilo e no seu sítio institucional na internet, a abertura do período de candidaturas à atribuição de talhões de terrenos da Horta Comunitária de Silves.
+2 - O Município de Silves publicita, através de aviso afixado nos lugares do estilo e no seu sítio institucional na internet, a abertura do período de candidaturas à atribuição de talhões de terrenos da [nome].
 
 3 - O aviso de publicitação referido no número anterior deve conter, nomeadamente, os seguintes elementos:
 
-a) Descrição das características dos talhões dos terrenos da Horta Comunitária de Silves a atribuir;
+a) Descrição das características dos talhões dos terrenos da [nome] a atribuir;
 
 b) Entidade a quem dirigir as candidaturas;
 
@@ -269,9 +271,9 @@ h) Outras informações relevantes para a formalização das candidaturas.
 
 ###### Artigo 13.º — Candidatos
 
-1 - Podem candidatar-se à atribuição de um talhão de terreno da Horta Comunitária de Silves para cultivo de produtos biológicos, todos os cidadãos maiores de idade, residentes no concelho de Silves, há pelo menos dois anos à data da apresentação da sua candidatura, que não detenham ou possuam qualquer terreno para cultivo na área territorial do Município de Silves.
+1 - Podem candidatar-se à atribuição de um talhão de terreno da [nome] para cultivo de produtos biológicos, todos os cidadãos maiores de idade, residentes no concelho de Silves, há pelo menos dois anos à data da apresentação da sua candidatura, que não detenham ou possuam qualquer terreno para cultivo na área territorial do Município de Silves.
 
-2 - São candidatos preferenciais, com prioridade na atribuição de talhão de terreno da Horta Comunitária de Silves, os que preencham, pelo menos, um dos seguintes requisitos de prevalência:
+2 - São candidatos preferenciais, com prioridade na atribuição de talhão de terreno da [nome], os que preencham, pelo menos, um dos seguintes requisitos de prevalência:
 
 a) Ter rendimento "per capita" igual ou inferior ao salário mínimo nacional;
 
@@ -307,11 +309,11 @@ b) Que o candidato não integra agregado familiar que tenha um elemento que seja
 
 1 - Após o término do prazo para a apresentação de candidaturas, os candidatos são notificados da admissão ou não admissão da sua candidatura e é divulgada a lista das candidaturas admitidas e não admitidas no site institucional do Município de Silves, na internet.
 
-2 - Se no prazo fixado para o efeito não forem apresentadas candidaturas em número suficiente para atribuição de todos os talhões de terrenos disponíveis na Horta Comunitária de Silves, são admitidas a todo o tempo outras candidaturas, que serão avaliadas nos termos dos artigos 14.º e 16.º do presente regulamento.
+2 - Se no prazo fixado para o efeito não forem apresentadas candidaturas em número suficiente para atribuição de todos os talhões de terrenos disponíveis na [nome], são admitidas a todo o tempo outras candidaturas, que serão avaliadas nos termos dos artigos 14.º e 16.º do presente regulamento.
 
 ###### Artigo 16.º — Critérios de Seleção
 
-1 - Na seleção dos candidatos para atribuição de talhões de terrenos da Horta Comunitária de Silves são aplicados, numa primeira fase, os seguintes critérios de prioridade:
+1 - Na seleção dos candidatos para atribuição de talhões de terrenos da [nome] são aplicados, numa primeira fase, os seguintes critérios de prioridade:
 
 a) Ter rendimento "per capita" igual ou inferior ao salário mínimo nacional;
 
@@ -325,7 +327,7 @@ e) Pertencer a família numerosa (a partir de 5 elementos).
 
 2 - Para efeitos de desempate, ou não havendo candidatos que cumpram os requisitos de prioridade mencionados no número anterior, são aplicados sucessivamente, numa segunda fase, os seguintes critérios gerais:
 
-a) Proximidade da área de residência do candidato relativamente à Horta Comunitária de Silves;
+a) Proximidade da área de residência do candidato relativamente à [nome];
 
 b) Ordem de receção da candidatura na Câmara Municipal de Silves, atendendo ao dia e número do registo de entrada do documento (entrega pessoal, por correio postal ou por correio eletrónico); e
 
@@ -333,7 +335,7 @@ c) Outros critérios definidos no aviso de publicitação da abertura do procedi
 
 ###### Artigo 17.º — Decisão de Atribuição de Talhão
 
-1 - A decisão sobre a atribuição de talhão de terreno da Horta Comunitária de Silves para cultivo de produtos biológicos é da competência do Presidente da Câmara Municipal de Silves, mediante despacho de deferimento sobre o pedido contido na candidatura, tendo por base o relatório final de seleção de candidatos.
+1 - A decisão sobre a atribuição de talhão de terreno da [nome] para cultivo de produtos biológicos é da competência do Presidente da Câmara Municipal de Silves, mediante despacho de deferimento sobre o pedido contido na candidatura, tendo por base o relatório final de seleção de candidatos.
 
 2 - A tomada da decisão referida no número anterior é precedida da realização da audiência prévia dos interessados.
 
@@ -341,37 +343,37 @@ c) Outros critérios definidos no aviso de publicitação da abertura do procedi
 
 ###### Artigo 18.º — Condições de Atribuição
 
-Sem prejuízo de outras condições que possam ser especificamente estabelecidas, a cada candidato ou agregado familiar selecionado apenas pode ser atribuído um talhão de terreno da Horta Comunitária de Silves.
+Sem prejuízo de outras condições que possam ser especificamente estabelecidas, a cada candidato ou agregado familiar selecionado apenas pode ser atribuído um talhão de terreno da [nome].
 
 ###### Artigo 19.º — Validade do Procedimento
 
 1 - O prazo de validade do procedimento de seleção de candidatos prolonga-se até 90 dias a contar da data da assinatura do acordo de utilização referido no artigo 21.º do presente regulamento.
 
-2 - Caso se verifique alguma desistência durante o prazo de validade do procedimento de seleção de candidatos, os talhões de terrenos da Horta Comunitária de Silves podem ser atribuídos a outros candidatos, em função da respetiva ordenação na classificação final.
+2 - Caso se verifique alguma desistência durante o prazo de validade do procedimento de seleção de candidatos, os talhões de terrenos da [nome] podem ser atribuídos a outros candidatos, em função da respetiva ordenação na classificação final.
 
 ### CAPÍTULO IV — Contratualização
 
 ###### Artigo 20.º — Regra Geral
 
-A participação de qualquer particular no âmbito do projeto "Horta Comunitária de Silves" implica a aceitação das normas do presente regulamento e a assinatura do acordo de utilização previsto no artigo seguinte, bem como a renúncia a qualquer tipo de indemnização ou compensação por quaisquer benfeitorias eventualmente introduzidas no talhão de terreno disponibilizado, nomeadamente pela plantação de árvores de fruto e cultivo de produtos biológicos, que findo o acordo constituirão propriedade do Município de Silves.
+A participação de qualquer particular no âmbito do projeto "[nome]" implica a aceitação das normas do presente regulamento e a assinatura do acordo de utilização previsto no artigo seguinte, bem como a renúncia a qualquer tipo de indemnização ou compensação por quaisquer benfeitorias eventualmente introduzidas no talhão de terreno disponibilizado, nomeadamente pela plantação de árvores de fruto e cultivo de produtos biológicos, que findo o acordo constituirão propriedade do Município de Silves.
 
 ###### Artigo 21.º — Acordo de Utilização
 
-1 - O candidato que obtenha a atribuição de um talhão de terreno da Horta Comunitária de Silves deve, no prazo de 10 dias úteis a contar da data da receção da notificação referida no n.º 3 do artigo 17.º, subscrever um acordo de utilização, nos termos propostos pelo Município de Silves.
+1 - O candidato que obtenha a atribuição de um talhão de terreno da [nome] deve, no prazo de 10 dias úteis a contar da data da receção da notificação referida no n.º 3 do artigo 17.º, subscrever um acordo de utilização, nos termos propostos pelo Município de Silves.
 
-2 - Com a assinatura do acordo de utilização, o utilizador passa a poder iniciar a sua atividade na Horta Comunitária de Silves, embora vinculado ao cumprimento dos seus deveres previstos no acordo ou neste regulamento.
+2 - Com a assinatura do acordo de utilização, o utilizador passa a poder iniciar a sua atividade na [nome], embora vinculado ao cumprimento dos seus deveres previstos no acordo ou neste regulamento.
 
-3 - O acordo de utilização é válido pelo prazo de um ano, a contar da data da sua assinatura, sendo passível de renovação por iguais períodos, sempre a pedido do utilizador, com a antecedência de 30 dias em relação ao término do prazo em curso, e desde que se mantenham as circunstâncias de facto e de direito que justificaram a atribuição de talhão de terreno da Horta Comunitária de Silves.
+3 - O acordo de utilização é válido pelo prazo de um ano, a contar da data da sua assinatura, sendo passível de renovação por iguais períodos, sempre a pedido do utilizador, com a antecedência de 30 dias em relação ao término do prazo em curso, e desde que se mantenham as circunstâncias de facto e de direito que justificaram a atribuição de talhão de terreno da [nome].
 
-4 - A não celebração do acordo de utilização referido nos números anteriores, por motivos imputáveis ao candidato, determina a caducidade da decisão de atribuição de talhão de terreno da Horta Comunitária de Silves.
+4 - A não celebração do acordo de utilização referido nos números anteriores, por motivos imputáveis ao candidato, determina a caducidade da decisão de atribuição de talhão de terreno da [nome].
 
 ###### Artigo 22.º — Responsabilidade
 
-1 - Com a celebração do acordo de utilização previsto no artigo anterior, o utilizador de talhão de terreno disponibilizado assume total responsabilidade pelos acidentes pessoais ou prejuízos provocados a terceiros decorrentes da sua atividade na Horta Comunitária de Silves.
+1 - Com a celebração do acordo de utilização previsto no artigo anterior, o utilizador de talhão de terreno disponibilizado assume total responsabilidade pelos acidentes pessoais ou prejuízos provocados a terceiros decorrentes da sua atividade na [nome].
 
 2 - O Município de Silves não é responsável por quaisquer utensílios, instrumentos e equipamentos agrícolas ou outros bens depositados nas instalações de apoio destinadas para esse fim.
 
-3 - O Município de Silves não é responsável pelos prejuízos ou danos causados aos utilizadores pela ocorrência de eventuais furtos, roubos ou atos de vandalismo praticados por terceiros na Horta Comunitária de Silves, que deverão ser comunicados às competentes autoridades policiais.
+3 - O Município de Silves não é responsável pelos prejuízos ou danos causados aos utilizadores pela ocorrência de eventuais furtos, roubos ou atos de vandalismo praticados por terceiros na [nome], que deverão ser comunicados às competentes autoridades policiais.
 
 ###### Artigo 23.º — Cessação do Acordo
 
@@ -379,7 +381,7 @@ A participação de qualquer particular no âmbito do projeto "Horta Comunitári
 
 2 - O utilizador pode, a qualquer momento, fundamentadamente, resolver unilateralmente o acordo de utilização e restituir o talhão de terreno disponibilizado, devendo, para tanto, informar o Município de Silves com a antecedência de 30 dias em relação à data da cessação do acordo, não podendo reclamar qualquer indemnização seja a que título for, nomeadamente por eventuais benfeitorias realizadas no local.
 
-3 - Na data de cessação do acordo de utilização, o utilizador fica obrigado a restituir o talhão de terreno disponibilizado nas mesmas condições em que este lhe foi entregue, devendo encontrar-se assegurada a correta manutenção dos utensílios, instrumentos, equipamentos e infraestruturas de uso comum disponibilizados no âmbito do projeto "Horta Comunitária de Silves".
+3 - Na data de cessação do acordo de utilização, o utilizador fica obrigado a restituir o talhão de terreno disponibilizado nas mesmas condições em que este lhe foi entregue, devendo encontrar-se assegurada a correta manutenção dos utensílios, instrumentos, equipamentos e infraestruturas de uso comum disponibilizados no âmbito do projeto "[nome]".
 
 4 - Em caso de incumprimento do disposto no número anterior, o utilizador é responsável pelo pagamento ao Município de Silves de uma indemnização no valor dos eventuais danos ou prejuízos causados em utensílios, instrumentos, equipamentos e infraestruturas de uso comum.
 
@@ -389,7 +391,7 @@ A participação de qualquer particular no âmbito do projeto "Horta Comunitári
 
 ###### Artigo 24.º — Deveres do Município de Silves
 
-Assistem ao Município de Silves, no âmbito da Horta Comunitária de Silves, os seguintes deveres:
+Assistem ao Município de Silves, no âmbito da [nome], os seguintes deveres:
 
 a) Disponibilizar os talhões de terrenos devidamente delimitados, com área variável, para a prática de horticultura e agricultura biológica;
 
@@ -399,17 +401,17 @@ c) Garantir a criação dos compositores cujo produto final possa ser utilizado 
 
 d) Garantir uma instalação de apoio para armazenamento e depósito de utensílios, instrumentos e equipamentos agrícolas;
 
-e) Promover a vedação das instalações da Horta Comunitária de Silves;
+e) Promover a vedação das instalações da [nome];
 
 f) Promover as ações de formação para os utilizadores sobre agricultura biológica e aplicação de técnicas de cultivo de produtos biológicos;
 
-g) Assegurar o acompanhamento técnico das atividades desenvolvidas na Horta Comunitária de Silves, sempre que tal se afigure justificado; e
+g) Assegurar o acompanhamento técnico das atividades desenvolvidas na [nome], sempre que tal se afigure justificado; e
 
 h) Assegurar a fiscalização do cumprimento do clausulado do acordo de utilização e das normas previstas no presente regulamento.
 
 ###### Artigo 25.º — Direitos do Utilizador
 
-Constituem direitos dos utilizadores da Horta Comunitária de Silves:
+Constituem direitos dos utilizadores da [nome]:
 
 a) Dispor, a título precário, de um talhão de terreno cultivável para a prática de horticultura e agricultura biológica;
 
@@ -427,7 +429,7 @@ g) Frequentar as ações de formação sobre agricultura biológica e aplicaçã
 
 ###### Artigo 26.º — Deveres do Utilizador
 
-1 - Constituem deveres dos utilizadores da Horta Comunitária de Silves:
+1 - Constituem deveres dos utilizadores da [nome]:
 
 a) Iniciar o cultivo do talhão de terreno que lhe foi atribuído, no prazo máximo de 15 dias úteis, após a celebração do acordo de utilização previsto no artigo 21.º do presente regulamento;
 
@@ -439,7 +441,7 @@ d) Cultivar o talhão de terreno de forma ininterrupta, exceto quando as altera�
 
 e) Garantir que as estacarias utilizadas não implicam o sombreamento dos talhões de terrenos vizinhos;
 
-f) Garantir que as culturas realizadas não interferem com os talhões de terrenos vizinhos, nem com as áreas comuns da Horta Comunitária de Silves;
+f) Garantir que as culturas realizadas não interferem com os talhões de terrenos vizinhos, nem com as áreas comuns da [nome];
 
 g) Zelar pela qualidade dos produtos biológicos cultivados;
 
@@ -447,13 +449,13 @@ h) Utilizar exclusivamente técnicas e práticas de agricultura biológica;
 
 i) Praticar corretamente as técnicas de compostagem;
 
-j) Utilizar os resíduos vegetais produzidos na Horta Comunitária de Silves como fertilizante do solo, depois de devidamente compostados;
+j) Utilizar os resíduos vegetais produzidos na [nome] como fertilizante do solo, depois de devidamente compostados;
 
 k) Cumprir os horários definidos para a utilização do local;
 
 l) Garantir a segurança, salubridade, limpeza e conservação em boas condições do talhão e das instalações de apoio, bem como dos acessos, áreas, equipamentos, utensílios e instrumentos de uso comum;
 
-m) Usar as áreas comuns da Horta Comunitária de Silves de forma ordeira, respeitando as regras de convivência social;
+m) Usar as áreas comuns da [nome] de forma ordeira, respeitando as regras de convivência social;
 
 n) Fazer um uso prudente e racional da água, evitando desperdícios durante a rega;
 
@@ -467,9 +469,9 @@ r) Assumir a total responsabilidade pelos acidentes pessoais ou prejuízos provo
 
 s) Frequentar todas as ações de formação sobre agricultura biológica e aplicação de técnicas de cultivo de produtos biológicos;
 
-t) Respeitar o parcelamento definido pelo gestor de projeto e não descaracterizar ou danificar a Horta Comunitária de Silves ou as suas instalações;
+t) Respeitar o parcelamento definido pelo gestor de projeto e não descaracterizar ou danificar a [nome] ou as suas instalações;
 
-u) Informar o gestor de projeto de qualquer irregularidade detetada na Horta Comunitária de Silves, que contrarie os princípios da agricultura biológica ou que envolva a violação dos deveres de outros utilizadores;
+u) Informar o gestor de projeto de qualquer irregularidade detetada na [nome], que contrarie os princípios da agricultura biológica ou que envolva a violação dos deveres de outros utilizadores;
 
 v) Acatar e respeitar as instruções, diretivas e orientações emanadas pelo gestor de projeto; e
 
@@ -479,7 +481,7 @@ w) Acatar e respeitar as regras do presente regulamento.
 
 ###### Artigo 27.º — Proibições
 
-1 - É proibido aos utilizadores da Horta Comunitária de Silves:
+1 - É proibido aos utilizadores da [nome]:
 
 a) Praticar atos contrários à ordem pública;
 
@@ -503,15 +505,15 @@ j) Permitir a entrada e permanência de animais, com exceção de cães-guia;
 
 k) Utilizar qualquer tipo de alfaia motorizada ou outros instrumentos e equipamentos motorizados de cultivo, sem prévia e expressa autorização formal do gestor de projeto;
 
-l) Circular com qualquer veículo motorizado no interior da Horta Comunitária de Silves, sem prévia e expressa autorização formal do gestor de projeto;
+l) Circular com qualquer veículo motorizado no interior da [nome], sem prévia e expressa autorização formal do gestor de projeto;
 
-m) Jogar à bola, utilizar bicicletas e skates ou praticar outras atividades que possam danificar o espaço e as instalações da Horta Comunitária de Silves;
+m) Jogar à bola, utilizar bicicletas e skates ou praticar outras atividades que possam danificar o espaço e as instalações da [nome];
 
-n) Introduzir, manter ou guardar nas instalações da Horta Comunitária de Silves quaisquer objetos de utilização não agrícola;
+n) Introduzir, manter ou guardar nas instalações da [nome] quaisquer objetos de utilização não agrícola;
 
 o) Realizar qualquer atividade que ponha em causa a segurança de pessoas e bens;
 
-p) Vender ou expor com fins comerciais, quaisquer produtos cultivados na Horta Comunitária de Silves;
+p) Vender ou expor com fins comerciais, quaisquer produtos cultivados na [nome];
 
 q) Ceder a terceiros, sob qualquer forma e a título gratuito ou oneroso, o talhão de terreno disponibilizado;
 
@@ -535,13 +537,13 @@ t) Violar qualquer das disposições constantes do acordo de utilização ou do 
 
 ###### Artigo 29.º — Sanções
 
-1 - O não cumprimento pelos utilizadores da Horta Comunitária de Silves do disposto no presente regulamento e do clausulado do acordo de utilização pode dar origem, em função da gravidade da infração e da culpa do agente, à aplicação das seguintes sanções:
+1 - O não cumprimento pelos utilizadores da [nome] do disposto no presente regulamento e do clausulado do acordo de utilização pode dar origem, em função da gravidade da infração e da culpa do agente, à aplicação das seguintes sanções:
 
 a) Repreensão escrita;
 
 b) Resolução unilateral do acordo de utilização; e,
 
-c) Inibição temporária de candidatura e participação no projeto "Horta Comunitária de Silves", por um período até dois anos.
+c) Inibição temporária de candidatura e participação no projeto "[nome]", por um período até dois anos.
 
 2 - A repreensão escrita é aplicada pelo gestor de projeto quando se verifique:
 
@@ -557,7 +559,7 @@ c) A possibilidade do agente proceder à regularização da não conformidade de
 
 5 - Há sempre lugar à aplicação da sanção prevista na alínea b) do n.º 1 quando se verifique:
 
-a) A prestação de falsas informações ou declarações, no âmbito do processo de candidatura para atribuição de talhão de terreno da Horta Comunitária de Silves;
+a) A prestação de falsas informações ou declarações, no âmbito do processo de candidatura para atribuição de talhão de terreno da [nome];
 
 b) O incumprimento reiterado de um ou vários deveres previstos no acordo de utilização ou no presente regulamento;
 
@@ -575,7 +577,7 @@ h) A realização de fogueira ou qualquer tipo de queimada;
 
 i) A realização de qualquer atividade que ponha em causa a segurança de pessoas e bens;
 
-j) A venda ou exposição com fins comerciais de quaisquer produtos cultivados na Horta Comunitária de Silves;
+j) A venda ou exposição com fins comerciais de quaisquer produtos cultivados na [nome];
 
 k) A cedência a terceiros, sob qualquer forma e a título gratuito ou oneroso, do talhão de terreno disponibilizado;
 
@@ -585,9 +587,9 @@ m) O abandono do talhão de terreno disponibilizado, sem qualquer justificação
 
 6 - A aplicação das sanções previstas nas alíneas a), b) e c) do n.º 1 carece da realização da audiência prévia do interessado, nos termos do Código do Procedimento Administrativo.
 
-7 - A aplicação da sanção prevista na alínea b) do n.º 1, que pode ser cumulada com a fixação de inibição temporária de candidatura e participação no projeto "Horta Comunitária de Silves", implica a restituição do talhão de terreno disponibilizado, sem que haja lugar ao pagamento de qualquer indemnização ou compensação por parte do Município de Silves.
+7 - A aplicação da sanção prevista na alínea b) do n.º 1, que pode ser cumulada com a fixação de inibição temporária de candidatura e participação no projeto "[nome]", implica a restituição do talhão de terreno disponibilizado, sem que haja lugar ao pagamento de qualquer indemnização ou compensação por parte do Município de Silves.
 
-8 - As sanções previstas no presente artigo são diretamente aplicáveis aos utilizadores de talhões de terrenos da Horta Comunitária de Silves, ainda que os comportamentos que impliquem o desrespeito do disposto no presente regulamento e/ou do clausulado do respetivo acordo de utilização tenham sido adotados por membros do seu agregado familiar.
+8 - As sanções previstas no presente artigo são diretamente aplicáveis aos utilizadores de talhões de terrenos da [nome], ainda que os comportamentos que impliquem o desrespeito do disposto no presente regulamento e/ou do clausulado do respetivo acordo de utilização tenham sido adotados por membros do seu agregado familiar.
 
 ###### Artigo 30.º — Restituição de Talhão de Terreno
 
@@ -609,7 +611,7 @@ A Câmara Municipal de Silves, através do Sector da Ação Social, garante toda
 
 ###### Artigo 32.º — Relatório Anual
 
-Anualmente é elaborado, pelo Sector da Ação Social, um relatório síntese sobre a monitorização do projeto "Horta Comunitária de Silves", face aos objetivos previstos no artigo 4.º do presente regulamento.
+Anualmente é elaborado, pelo Sector da Ação Social, um relatório síntese sobre a monitorização do projeto "[nome]", face aos objetivos previstos no artigo 4.º do presente regulamento.
 
 ###### Artigo 33.º — Delegação e Subdelegação de Competências
 

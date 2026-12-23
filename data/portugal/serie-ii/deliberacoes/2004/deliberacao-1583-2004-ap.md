@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1583/2004 - AP. - Por deliberação de 2 de Julho de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Hugo Manuel Serra Cravo - autorizada a renovação de contrato de trabalho a termo certo na categoria de motorista de ligeiros, pelo período de três meses, nos termos do n.º 3 do artigo 18.º-A, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, ao Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com início a 10 de Junho de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a renovação de contrato de trabalho a termo certo na categoria de motorista de ligeiros, pelo período de três meses, nos termos do n.º 3 do artigo 18.º-A, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, ao Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com início a 10 de Junho de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Julho de 2004. - Pelo Coordenador, a Directora de Serviços, Adelaide Maria Carvalho China.

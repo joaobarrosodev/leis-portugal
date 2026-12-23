@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Deliberação n.º 2331/2005 - AP. - Por deliberação de 28 de Abril de 2005 do
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro - Unidade de Soares dos Reis:
 
-Nuno Luís Gomes Osório Soares Alves - início em 12 de Dezembro de 2004.
+[nome] - início em 12 de Dezembro de 2004.
 
 24 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

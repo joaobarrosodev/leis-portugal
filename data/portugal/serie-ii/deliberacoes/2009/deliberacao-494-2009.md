@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2310550:por
 title: Deliberação n.º 494/2009
 short_title: null
-summary: Delegação de competências no administrador dos Serviços de Acção Social do Instituto Politécnico de Beja, Dr. Manuel
-  Pedro Saborida Gonçalves
+summary: Delegação de competências no administrador dos Serviços de Acção Social do Instituto Politécnico de Beja, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,6 +108,6 @@ b) O disposto nos artigos 49.º e seguintes e 79.º e seguintes, em especial, no
 
 c) O disposto nos artigos 35.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro,
 
-O Conselho de Gestão do Instituto Politécnico de Beja, de acordo com o sentido e alcance de deliberação aprovada por unanimidade e exarada na Acta 2/CGIPB/2009, de 26 de Janeiro de 2009, delegar no Administrador dos Serviços de Acção Social do Instituto, o Dr. Manuel Pedro Saborida Gonçalves, a competência para autorizar a escolha prévia do tipo de procedimento e despesas relativas a actos incluídos no âmbito de aplicação do regime instituído pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, cujo valor global dos mesmos não ultrapasse o limite de (euro) 4 999 (quatro mil, novecentos e noventa e nove Euros), incluindo os actos e processos preparatórios.
+O Conselho de Gestão do Instituto Politécnico de Beja, de acordo com o sentido e alcance de deliberação aprovada por unanimidade e exarada na Acta 2/CGIPB/2009, de 26 de Janeiro de 2009, delegar no Administrador dos Serviços de Acção Social do Instituto, o Dr. [nome], a competência para autorizar a escolha prévia do tipo de procedimento e despesas relativas a actos incluídos no âmbito de aplicação do regime instituído pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, cujo valor global dos mesmos não ultrapasse o limite de (euro) 4 999 (quatro mil, novecentos e noventa e nove Euros), incluindo os actos e processos preparatórios.
 
 6 de Fevereiro de 2009. - O Presidente do Conselho de Gestão, José Luís Ramalho.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35033-1945-465243
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35033-1945-465243
+  content_url: https://files.diariodarepublica.pt/1s/1945/10/23000/08320832.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:12:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7c8f758a7ce96aec41279e6952ef224e9c432082d1d32f5629c34b6d5dbb7b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:12:51Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35033
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/23000/08320832.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/23000/08320832.pdf)
+
+Com fundamento nas disposições do. artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govê êrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no 1 Ministério das Financas, a fa-“vor do Ministério da Economia, um crédito especial da quantia de 1.500$, destinado a ocorrer a despesas com a publicação de anúncios para a venda já autorizada, pela Direcção Geral da Fazenda Pública, de material que se encontra incapaz para o serviço da Direcção Geral de Minas e Serviços Geológicos, devendo a mesma importância ser adicionada ao n.º 1) «Publicidade e propaganda» do artigo 251.º «Encargos administrativos», do capítulo 12.º, do orçamento respeitante ao corrente ano êconômico do segundo dos mencionados Ministérios. .
+
+Art. 2.º Nos mesmos capítulo e orçamento é anulada a importância de 1.500$ no n.º 1) «Impressos» do artigo 247.º «Material de consumo corrente».
+
+“isto crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto: n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 16 de Outubro de 1945. É Anrório Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa -— Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

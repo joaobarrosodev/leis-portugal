@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12398-1926-159076
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12398-1926-159076
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/21800/14391439.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 951642b1fbc8e0fa92259374169720ff51cfc46f27fdd8c180ea6c060184ce50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:44Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12398
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/21800/14391439.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/21800/14391439.pdf)
+
+- O Governo da República Portuguesa, sob proposta do Presidente do Ministério e Ministro da Guerra e do Ministro da Marinha, há por bem decretar o seguinte:
+
+Artigo 1.º Aos oficiais mandados submeter a julgamento do Conselho Superior de Disciplina Militar, nos termos do n.º 2.º do artigo 149.º do regulamento de disciplina militar, não é aplicável a dontrina do artigo 151.º do mesmo regulamento quando, pelos motivos que originarem o seu julgamento, já lhes tenham sido impostas penas disciplinares ou tenham sido julgados pelos tribunais.
+
+Art. 2.º Fica rovogada a legislação em contrário. - O Presidente do Ministério e Ministro da Guerra e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Setembro de 1926. — António Óscar de Fragoso Carmona — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — Abilio Augusto Valdes de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+ENE DD FOOD DOCS MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1804983:por
 title: Declaração de Rectificação n.º 615/2009
 short_title: null
-summary: Declaração de rectificação ao aviso de contratação a termo resolutivo certo de José Miguel Barros Neves Marques
+summary: Declaração de rectificação ao aviso de contratação a termo resolutivo certo de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 615/2009
 
-Para os devidos efeitos, se torna público que no aviso em que se publica a contratação de um nadador salvador - José Miguel Barros Neves Marques, publicado no Diário da República no Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2009 aviso(extracto) n.º 3157/2009, onde se lê "por período de um ano, com efeitos a partir de 10 de Dezembro de 2008" deve ler-se "por período de um ano, com efeitos a partir de 26 de Janeiro de 2009".
+Para os devidos efeitos, se torna público que no aviso em que se publica a contratação de um nadador salvador - [nome], publicado no Diário da República no Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2009 aviso(extracto) n.º 3157/2009, onde se lê "por período de um ano, com efeitos a partir de 10 de Dezembro de 2008" deve ler-se "por período de um ano, com efeitos a partir de 26 de Janeiro de 2009".
 
 12 de Fevereiro de 2009. - O Presidente da Câmara, Manuel Moreira.
 

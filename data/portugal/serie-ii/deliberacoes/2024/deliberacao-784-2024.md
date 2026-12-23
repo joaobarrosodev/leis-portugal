@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409450:por
 title: Deliberação n.º 784/2024
 short_title: null
-summary: Nomeia, em regime de substituição, Maria Margarida Martins Ventura Teixeira Bento, no cargo de diretora da Unidade
-  de Ordenamento do Território, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeia, em regime de substituição, [nome], no cargo de diretora da Unidade de Ordenamento do Território, da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P., é a entidade competente para a designaçã
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Maria Margarida Martins Ventura Teixeira Bento, no cargo de Diretora da Unidade de Ordenamento do Território.
+1 - Nomear em regime de substituição [nome], no cargo de Diretora da Unidade de Ordenamento do Território.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,38 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Maria Margarida Martins Ventura Teixeira Bento;
-
-Data de nascimento: 15-06-1957.
-
-2 - Habilitações literárias:
-
-Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra;
-
-Pós-graduação em Direito do Ambiente, Ordenamento do Território e Urbanismo (CEDOUA) 2006 - Curso de Formação em Gestão Pública - FORGEP (2006);
-
-2011 - Curso de atualização da Pós-graduação em Direito do Ambiente, Ordenamento do Território e Urbanismo (CEDOUA).
-
-Experiência profissional:
-
-1990 a 1992 - Assessoria jurídica à Câmara Municipal de Condeixa-a-Nova;
-
-1992 a 2000 - Técnica superior na Divisão de Apoio Jurídico da Comissão de
-
-Coordenação da Região Centro (CCDRC);
-
-De 2000 a junho de 2009 - Chefe de Divisão de Apoio Jurídico da CCDRC;
-
-Desde 1 de Junho de 2009 - Diretora de Serviços de Ordenamento do Território da CCDRC.
-
-3 - Atividade de formação:
-
-Desde 1996, formadora nas áreas do Urbanismo e do Ordenamento do Território, em ações/cursos promovidos pelo Centro de Estudos de Formação Autárquica, Instituto Superior Bissaya Barreto, Associação dos Técnicos Administrativos Municipais, Instituto Nacional de Administração (INA) e diversas associações de municípios e câmaras municipais;
-
-Oradora em seminários e palestras sobre temáticas de urbanismo e ordenamento do território;
-
-Coautora de "loteamentos urbanos", série "Estudos Autárquicos", n.º 7, edição CCRC.
+[…]
 
 317752871

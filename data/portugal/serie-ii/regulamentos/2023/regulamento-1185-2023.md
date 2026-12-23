@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ c) Aos formatos audiovisuais, digitais, fotográficos, em papel e em pergaminho,
 
 4 - O serviço de arquivo tem sob a sua superintendência toda a documentação e informação emanada dos diferentes serviços da Câmara Municipal de Vila Viçosa, independentemente do seu suporte ou formato, como resultado da reunião dos documentos e dados acumulados, num processo natural, automático e orgânico, em razão das suas funções e atividades e que se conservam para servir de referência, prova ou informação.
 
-5 - O serviço de arquivo tem à sua responsabilidade direta a documentação de uso não corrente da Câmara Municipal de Viça Viçosa bem como os conjuntos documentais oferecidos ou sob custódia desta, e tem responsabilidade indireta sobre a documentação de uso corrente produzida, recebida e acumulada pela Câmara Municipal de Vila Viçosa.
+5 - O serviço de arquivo tem à sua responsabilidade direta a documentação de uso não corrente da Câmara Municipal de [nome] bem como os conjuntos documentais oferecidos ou sob custódia desta, e tem responsabilidade indireta sobre a documentação de uso corrente produzida, recebida e acumulada pela Câmara Municipal de Vila Viçosa.
 
 ###### Artigo 5.º — Conceitos
 
@@ -660,7 +662,7 @@ e) As reproduções estão sujeitas a apresentação prévia de um orçamento ao
 
 f) O pagamento poderá ser efetuado presencialmente ou através de cobrança postal;
 
-g) Os pagamentos poderão ser efetuados através de, numerário, cheque em euros endossado à Câmara Municipal de Viça Viçosa, transferência bancária à ordem do Município de Vila Viçosa, débito direto;
+g) Os pagamentos poderão ser efetuados através de, numerário, cheque em euros endossado à Câmara Municipal de [nome], transferência bancária à ordem do Município de Vila Viçosa, débito direto;
 
 h) Na transferência bancária, os custos da operação são suportados pelo requerente que informará obrigatoriamente o Arquivo do destino dos dados da transferência (nome do ordenante, data, local, banco, valor) e/ou colocará nela a informação do número de utilizador ou pedido.
 

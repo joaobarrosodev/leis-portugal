@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:600909:por
 title: Decreto n.º 20/82
 short_title: null
-summary: Comuta a pena de 3 meses e 20 dias de prisão maior imposta a António Fernandes de Almeida
+summary: Comuta a pena de 3 meses e 20 dias de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -87,7 +87,7 @@ de 26 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de 3 meses e 20 dias de prisão maior, ainda subsistente, imposta a António Fernandes de Almeida por Acórdão de 6 de Dezembro de 1971 do 1.º Juízo do Tribunal Judicial de Guimarães (processo n.º 112/71), que é substituída pela pena de 3 meses e 20 dias de prisão e esta, ainda, por igual tempo de multa à razão de 250$00 por dia.
+É comutada a pena de 3 meses e 20 dias de prisão maior, ainda subsistente, imposta a [nome] por Acórdão de 6 de Dezembro de 1971 do 1.º Juízo do Tribunal Judicial de Guimarães (processo n.º [número], que é substituída pela pena de 3 meses e 20 dias de prisão e esta, ainda, por igual tempo de multa à razão de 250$00 por dia.
 
 Assinado em 22 de Dezembro de 1981.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1174937:por
 title: Deliberação n.º 1180/2011
 short_title: null
-summary: Subdelegação de competências no coordenador da Unidade de Apoio à Gestão do ACES Dão Lafões II - Dr. Paulo Aristides
-  de Almeida Serra
+summary: Subdelegação de competências no coordenador da Unidade de Apoio à Gestão do ACES Dão Lafões II - Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +112,7 @@ Subdelegação de Competências no Coordenador da Unidade de Apoio à Gestão do
 
 Nos termos dos artigos 35.º, n.º 1 e 2, 36.º e 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, da [Deliberação n.º 2314/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/2314-2010-1029800), publicada no Diário da República, 2.ª série n.º 239, de 13 de Dezembro de 2010,
 
-O Director Executivo do ACES Dão Lafões II delibera subdelegar no Coordenador da Unidade de Apoio à Gestão do ACES Dão Lafões II, Dr. Paulo Aristides de Almeida Serra, as competências necessárias para prática dos seguintes actos:
+O Director Executivo do ACES Dão Lafões II delibera subdelegar no Coordenador da Unidade de Apoio à Gestão do ACES Dão Lafões II, Dr. [nome], as competências necessárias para prática dos seguintes actos:
 
 No âmbito da gestão dos recursos humanos do respectivo agrupamento de centros de Saúde (ACES):
 

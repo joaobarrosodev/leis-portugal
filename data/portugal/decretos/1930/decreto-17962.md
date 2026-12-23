@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17962-1930-531576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17962-1930-531576
+  content_url: https://files.diariodarepublica.pt/1s/1930/02/03600/02970298.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:20:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ead3bad224ac2f1ccd4a2056186aa2d3472bdaf531d33cc5644294c30c36534
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:20:02Z'
+  checked_at: '2026-12-23T14:48:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17962
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/03600/02970298.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/03600/02970298.pdf)
+
+Atendendo ao proposto pela Comissão Central de Pescarias o ao disposto na alínea k) do n.º 3.º das observatões gerais à tabela anexa ao decreto n.º 12:822, de 1 de Novembro de 1926;
+
+Usando da faculdado que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros das Finanças e da Marinha:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º 1 fixada provisôriamente em 4008 a taxa fixa anual ou licença para pegcar com embarcações à vela com rêdes de arrastar do sistema conhecido pelo nome de sistema alemão.
+
+Art. 2.º Esta licença pode ser paga em quatro prestações trimestrais e são-lhe inteiramente aplicáveis as alfneas do n.º 3.º das observações gerais à tabela anexa ao decreto n.º 12:822, de 1 de Novembro de 1926.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças o da Marinha assin: o tenham entendido e façam executar. Paços do Govêrno da aaa treta a ——————— Da República, 13 de Fevereiro de 1930. — AxTÓxIO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Luts António de Magalhães Correia.

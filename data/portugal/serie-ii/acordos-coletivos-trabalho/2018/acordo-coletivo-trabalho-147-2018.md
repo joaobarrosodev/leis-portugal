@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,13 +135,13 @@ Corália Viçoso da Conceição Afonso Rodrigues, Presidente da Junta de Fregues
 
 Pelas Associações Sindicais
 
-João Carlos Quintino Samina Coelho, na qualidade de Vice-Tesoureiro, Membro da Direção Nacional e Mandatário por efeito do disposto no Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
+[nome], na qualidade de Vice-Tesoureiro, Membro da Direção Nacional e Mandatário por efeito do disposto no Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
 
-E Ludgero Paulo Nascimento Pintão, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45, n.º 2 alínea a) dos Estatutos do STAL, igualmente em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
+E [nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45, n.º 2 alínea a) dos Estatutos do STAL, igualmente em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
 
-Carlos Miguel Dias Moreira, na qualidade de Membro do Secretariado Nacional e Mandatário, em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos;
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário, em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos;
 
-E Pedro Manuel Dias Salvado, na qualidade de Membro do Secretariado Nacional e Mandatário, igualmente em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
+E [nome], na qualidade de Membro do Secretariado Nacional e Mandatário, igualmente em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
 
 Doravante designadas Partes, quando referidas conjuntamente:
 
@@ -1053,15 +1055,15 @@ Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-João Carlos Quintino Samina Coelho, na qualidade de Vice-Tesoureiro, Membro da Direção Nacional e Mandatário por efeito do disposto no Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
+[nome], na qualidade de Vice-Tesoureiro, Membro da Direção Nacional e Mandatário por efeito do disposto no Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
 
-Ludgero Paulo Nascimento Pintão, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45, n.º 2 alínea a) dos Estatutos do STAL, igualmente em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45, n.º 2 alínea a) dos Estatutos do STAL, igualmente em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Público:
 
-Carlos Miguel Dias Moreira, na qualidade de Membro do Secretariado Nacional e Mandatário, em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos;
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário, em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos;
 
-Pedro Manuel Dias Salvado, na qualidade de Membro do Secretariado Nacional e Mandatário, igualmente em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário, igualmente em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 20 de julho de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 125/2018, a fls. 91 do Livro n.º 2.
 

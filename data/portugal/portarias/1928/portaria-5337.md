@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5337-1928-645554
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5337-1928-645554
+  content_url: https://files.diariodarepublica.pt/1s/1928/04/09400/10671067.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:54:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 873733b77fbe09d61646ae63deb1a95b83beb802ec5a66468abb2ffac2d3e69b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:54:01Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5337
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/09400/10671067.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/09400/10671067.pdf)
+
+Tendo-se suscitado dúvidas sôbre a situação dos oficiais de justiça nomeados como substitutos durante a vigência do Estatuto Judiciário de 22: de: Junho de 1927 (decreto n.º 13:809); e
+
+Considerando que o § 1.º do artigo 373.º dêsse decreto determinou que as vagas resultantes de substituições que de futuro se fizessem fôssem providas definitivamente;
+
+Considerando que, por se não tratar realmente de lugares efectivos, visto existirem substituídos com direito a metade do vencimento ou emolumentos, se deu a êsses: oficiais de- justiça a designação: de: substitutos ;
+
+Considerando porém que tal designação tem dado lugar a confusão por parte dos interessados;
+
+Considerando que assim se torna necessário esclarecer a situação daqueles que foram nomeados para vagas resultantes de: substituições feitas durante o indicado período, cujos substituídos faleçam ou: tenham sido on venham a ser aposentados:
+
+Manda o Govêrno da República Portugnesa, pelo Ministro da Justiça o dos Cultos, que, sem necessidade de definitivamente providos nos lugares em que foram colocados como substitutos os.oficiais de justiça nomeados durante a vigência do decreto n.º 13:809, de 22 de Junho de 1927 (antigo Estatuto Judiciário), para vagas resultantes de substituições feitas nesse período, ficando com o encargo a que se refere a última parte do § 1.º do artigo 373.º dêsse decreto e o artigo 335.º do novo Estatuto (decreto n.º 15:344, de 10 do corrente), até a data do falecimento ou aposentação dos seus substituídos, e que se publique no Diário do Govêrno, com a possível brevidade, uma relação dos funcionários que: se encontram nas mencionadas condições.
+
+Pagos do Govêrno da República, 25 de Abril de 1928. — O Ministro da Justiça e dos Cultos, José de Silva Monteiro.

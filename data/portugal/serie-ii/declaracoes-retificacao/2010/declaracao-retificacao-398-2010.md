@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3605863:por
 title: Declaração de Rectificação n.º 398/2010
 short_title: null
-summary: Rectificação da classificação profissional do docente Sérgio Paulo Cerqueira da Silva
+summary: Rectificação da classificação profissional do docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 398/2010
 
-Por terem sido publicados com inexactidão dados relativos à classificação profissional atribuída ao docente Sérgio Paulo Cerqueira da Silva, nos termos do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, publicada no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2008, rectifica-se que onde se lê «Grupo de recrutamento: 550» deve ler-se «Grupo de recrutamento: 530».
+Por terem sido publicados com inexactidão dados relativos à classificação profissional atribuída ao docente [nome], nos termos do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, publicada no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2008, rectifica-se que onde se lê «Grupo de recrutamento: 550» deve ler-se «Grupo de recrutamento: 530».
 
 22 de Fevereiro de 2010. - O Director-Geral, Mário Agostinho Alves Pereira.
 

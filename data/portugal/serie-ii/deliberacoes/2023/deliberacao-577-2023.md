@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:213760888:por
 title: Deliberação n.º 577/2023
 short_title: null
-summary: Exoneração do técnico superior José Vital Lacerda Teixeira
+summary: Exoneração do técnico superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 577/2023
 
-Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., de 11/08/2022, foi autorizado o pedido de exoneração a José Vital Lacerda Teixeira, Técnico Superior do mapa de pessoal da Administração Regional de Saúde do Norte, I. P. - Gabinete de Instalações e Equipamentos, com efeitos a 02/08/2022.
+Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., de 11/08/2022, foi autorizado o pedido de exoneração a [nome], Técnico Superior do mapa de pessoal da Administração Regional de Saúde do Norte, I. P. - Gabinete de Instalações e Equipamentos, com efeitos a 02/08/2022.
 
 10/05/2023. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

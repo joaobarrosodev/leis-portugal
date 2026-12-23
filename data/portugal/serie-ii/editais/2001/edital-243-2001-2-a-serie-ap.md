@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ validation:
 
 Edital n.º 243/2001 (2.ª série) - AP. - Contrato de trabalho a termo certo. - Para os devidos efeitos se torna público que, por despachos do presidente da Câmara de 1 de Março de 2001, 19 de Março de 2001, 28 de Março de 2001 e do vice-presidente da Câmara de 2 de Abril de 2001, foram autorizados a celebração dos contratos de trabalho a termo certo e por urgente conveniência de serviço, ao abrigo da alínea d) no n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, aplicado à administração local pelo [Decreto-Lei n.º 409/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869), de 17 de Outubro, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, eventualmente renováveis por iguais períodos até ao limite de dois anos, com:
 
-Francisco Joaquim Alves Leite - contrato celebrado em 19 de Março de 2001, para a categoria de tractorista, pelo prazo de sete meses.
+[nome] - contrato celebrado em 19 de Março de 2001, para a categoria de tractorista, pelo prazo de sete meses.
 
-Luís Joaquim da Silva Martins - contrato celebrado em 2 de Abril de 2001, para a categoria de porta-miras, pelo prazo de sete meses.
+[nome] - contrato celebrado em 2 de Abril de 2001, para a categoria de porta-miras, pelo prazo de sete meses.
 
-Alfredo Gonçalves da Costa - contrato celebrado em 10 de Abril de 2001, para a categoria de motorista de pesados, pelo prazo de nove meses.
+[nome] - contrato celebrado em 10 de Abril de 2001, para a categoria de motorista de pesados, pelo prazo de nove meses.
 
-José Manuel Pereira Cavez - contrato celebrado em 26 de Abril de 2001, para a categoria de trolha, pelo prazo de nove meses.
+[nome] - contrato celebrado em 26 de Abril de 2001, para a categoria de trolha, pelo prazo de nove meses.
 
 (Isento de visto do Tribunal de Contas.)
 

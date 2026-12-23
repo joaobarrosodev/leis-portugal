@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2644436:por
 title: Deliberação n.º 1121/2011
 short_title: null
-summary: Licença sem vencimento da assistente graduada de pediatria Elsa Maria Simão do Vale Rocha
+summary: Licença sem vencimento da assistente graduada de pediatria [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Por deliberação do Conselho Directivo da ARS Algarve, I. P., de 23/03/2011:
 
-Elsa Maria Simão do Vale Rocha, Assistente Graduada de Pediatria, concedida licença sem vencimento, ao abrigo do disposto no artigo 17.º do Decreto -Lei n.º 233/2005 de 29/12, e artigos 21.º e 22.º do Estatuto do S. N. S., aprovado pelo Decreto -[Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/lei/11-1993-683011) de 15/01, e ainda do n.º 2 do artigo 43.º do [Decreto-Lei n.º 151/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-1998-475970), de 05/06, a fim de continuar a exercer funções no Hospital de Faro, EPE., com efeitos a 01/12/2010.
+[nome], Assistente Graduada de Pediatria, concedida licença sem vencimento, ao abrigo do disposto no artigo 17.º do Decreto -Lei n.º 233/2005 de 29/12, e artigos 21.º e 22.º do Estatuto do S. N. S., aprovado pelo Decreto -[Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/lei/11-1993-683011) de 15/01, e ainda do n.º 2 do artigo 43.º do [Decreto-Lei n.º 151/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-1998-475970), de 05/06, a fim de continuar a exercer funções no Hospital de Faro, EPE., com efeitos a 01/12/2010.
 
-29-04-2011. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+29-04-2011. - A Técnica Superior de Recursos Humanos, [nome].
 
 204636321

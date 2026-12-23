@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -416,11 +418,11 @@ O presente Regulamento entra em vigor 30 dias após publicação no Diário da R
 
 Aprovado pela Junta de Freguesia de Pindelo dos Milagres em reunião realizada a 31/03/2023.
 
-O Executivo: António Marques Rolo, presidente - Isabel Alexandra Mourão Nogueira Oliveira, secretária - Manuela Rodrigues Cunha Oliveira, Tesoureira.
+O Executivo: [nome], presidente - [nome], secretária - [nome], Tesoureira.
 
 Aprovado pela Assembleia de Freguesia de Pindelo dos Milagres na sessão de 22/04/2023.
 
-A mesa da Assembleia de Freguesia: Ana Cristina Pereira Cardoso, presidente - Sónia Maria Rocha Cela, 1.º secretário - Diogo dos Santos Victor Oliveira, 2.º secretário.
+A mesa da Assembleia de Freguesia: [nome], presidente - [nome], 1.º secretário - [nome], 2.º secretário.
 
 22/04/2023. - O Presidente da Junta de Freguesia, António Marques Rolo.
 

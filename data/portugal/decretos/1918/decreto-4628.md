@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4628-1918-171284
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4628-1918-171284
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/15700/12731273.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:17:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eef9a7358c826e8997d451310acefcd2e0f2fbe1b21983e142c79fd673c40aa3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:17:36Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4628
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15700/12731273.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15700/12731273.pdf)
+
+Considerando que o decreto com fôrça de lei de 31 de Dezembro de: 1864 estabelece os princípios fundamentais reguladores dos caminhos de ferro em Portugal;
+
+" Considerando que no artigo 1.º dêsse decreto se declara que todos os caminhos de ferro fazem partf' da viação pública, e são do domínio público, com todas as suas dependências, obras acessórias e linhas telegráficas;
+
+Considerando que, por consequência, os caminhos de ferro são inalienáveis e insusceptíveis de hipoteca (artigo 894.º do Código Civil);
+
+Considerando que tanto o artigo 38.º do citado decreto de 1864 como o n.º 8.º do artigo 815.º do Código do Processo Civil prolbem a penhora e o arresto sôbre o material fixo e circulante dos caminhos de ferro;
+
+Considerando que na maioria das concessões, senão em todas, o Estado reservou expressamente o domínio sôbre os caminhos de ferro; .
+
+Considerando que, como se diz no relatório que precede o decreto de 9 de Novembro de 1893, o monopólio do transporte acelerado é o usufruto duma parte do domínio nacional, devendo o crédito do Estado prevalecer a qualquer outro, no que respeita à obrigação do concessionário manter a linha em estado de exploração ininterrupta; .
+
+Considerando que dos privilégios concedidos pela lei de 23 de Junho de 1913 podiam resultar embaraços, pondo em risco o serviço de viação cometido às emprêsas, se as finanças destas determinassem qualquer acção por parte dos seus obrigacionistas ;
+
+Considerando que, como se diz no citado relatório de 9 de Novembro de 1893, «os embaraços financeiros de uma companhia de caminho de ferro não significam um facto comercial de ordem meramente civil; envolvendo a ameaça de um dano à colectividade, contra o qual os próprios contratos de concessão chegam a cominar a perda da linha e de todas as suas dependências sem indemnização alguma, representam sobretudo um facto de ordem administrativa. Respeitar, cm tal caso, os interêsses privados, sem jamais esquecer a superior importância dos interêsses públicos; eis no que deve consistir o empenho dos poderes constituídos». -
+
+Em nome da Nação, o Govêrno da República decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Fica revogada a lei de 23 de Junho de 1913, que faculta às companhias concessionárias de caminhos de ferro nas colónias portuguesas, sem subvenção nem garantia de juro, emitirem obrigações, transferindo para o poder dos obrigacionistas a construção e exploração no todo ou em parte do caminho de ferro e seus anexos.
+
+Art. 2.º Ficam ressalvados os direitos adquiridos pelos obrigacionistas, em virtude da lei de 23 de Junho de 1913 e proibidas de futuro emissões de obrigações com os privilégios nela consignados.
+
+Art. 3.º Fica revogada a legislação em vigor.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram é façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 30 de Junho de 1918. — Sipónio Pars — Jodo Tamagnini de - Sousa Barbosa — Alberto Osório de Castro — Amilcar de
+
+Castro Abreu e Mota — Joaquim do Espirito Santo Lima — Joaquim Mendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernan-. des de Oliveira.

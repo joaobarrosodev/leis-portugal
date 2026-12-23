@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25005-1935-376268
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25005-1935-376268
+  content_url: https://files.diariodarepublica.pt/1s/1935/02/02800/02410241.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:43:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 49239f1b6e23b7bbaa6921352385aa4d5011b697cb729c6929e4323fda125243
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:43:20Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25005
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/02800/02410241.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/02800/02410241.pdf)
+
+Atendendo ao que foi ponderado e proposto pelo governador da colônia de Timor ;
+
+Ouvido o Conselho Superior das Colónias;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo artigo 10.º da Carta Orgânica do Império Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º O vencimento de exercício do juiz de direito da comarca de Timor é elevado de & 2.170,00 a & 3.370,00, perfazendo assim com o vencimento de categoria de & 4.630,00 o vencimento total de & 8.000,00.
+
+Art. 2.º O vencimento de exercicio do delegado do Procurador da República na mesma comarca é elevado de & 748,00 a & 1.648,00, perfazendo assim com o vencimento de categoria de & 4.352,00 o vencimento total de 8 6.000,00.
+
+Art. 3.º Para cumprimento, no corrente ano económico, do disposto nos artigos 1.º e 2.º, o governador da colónia de Timor efectuará, nos termos legais e a contar da data da publicação dêste decreto no Boletim Oficial, os reforços necessários das competentes verbas da tabela de despesa do respectivo orçamento geral da mesma colónia.
+
+Publique-se e cumpra-se como nêôie se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Timor.
+
+Paços do Govêrno da República, 5 de Fevereiro de 1935. — António Oscar DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — Armindo Rodrigues Monteiro.

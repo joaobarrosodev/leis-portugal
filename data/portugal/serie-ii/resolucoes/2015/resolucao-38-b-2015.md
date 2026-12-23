@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,38 +122,6 @@ Nos termos do artigo 18.º dos Estatutos da Autoridade Nacional de Comunicaçõe
 
 ## ANEXO — Nota curricular
 
-1 - Dados Pessoais:
-
-Nome: Isabel Maria Guimarães de Oliveira Rodrigues de Areia
-
-Data de Nascimento: 1964
-
-Nacionalidade: portuguesa
-
-2 - Formação Académica:
-
-Licenciatura de Direito, pela Universidade Católica Portuguesa;
-
-Pós-graduação em Estudos Europeus - vertente jurídica, pela Universidade Católica Portuguesa;
-
-Programa de Desenvolvimento em Liderança na Católica Lisbon - School of Business Economics.
-
-3 - Atividade profissional:
-
-Desde novembro de 2010 até à presente data, Diretora de Regulamentação e assuntos jurídicos da ANACOM;
-
-De abril de 2007 a novembro de 2010, assessora do conselho de administração do ICP-ANACOM;
-
-De 1997 a 2007, Chefe de Divisão de Regulamentação do ICP-ANACOM;
-
-De 1993 a 1995, assessora do Subsecretário de Estado da Cultura; assessora do Secretário de Estado da Cultura;
-
-De 1990 a 1993, Jurista na Direção de Regulamentação do ICP;
-
-Em 1990, ingresso na carreira diplomática;
-
-De 1988 a 1990, assessora do Ministro das Obras Públicas, Transportes e Comunicações;
-
-De 1987 a 1989, Estágio de advocacia.
+[…]
 
 100000112

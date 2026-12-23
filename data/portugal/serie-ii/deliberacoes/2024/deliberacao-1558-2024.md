@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Deliberação n.º 1558/2024
 
-Nos termos do disposto conjugadamente no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA), e no n.º 3 do artigo 17.º dos Estatutos do Instituto da Segurança Social, I. P., (ISS, I. P.), aprovados pela Portaria n.º 135/2012, de 8 de maio, na sua redação atual, o Conselho Diretivo deliberou, em 15 de novembro de 2024, delegar nos diretores de segurança social dos Centros Distritais, a saber: Aveiro, Fernando Manuel Mendonça Albergaria Matos, Beja, Ivã Carlos Lima Marinheiro, Braga, João Manuel Nogueira Leite Ferreira, Bragança, António Jorge Fidalgo Martins, Castelo Branco, Nuno Miguel Correia Teixeira Maia, Coimbra, Maria Manuela Barreto de Sousa Correia Veloso, Évora, Nuno Branco Alas, Faro, Maria Margarida Flores Gomes Martins Alves, Guarda, António Carlos Camejo Martins, Leiria, João Paulo Féteira Pedrosa, Lisboa, Gabriela Barradas Tavares Crisóstomo Real, Portalegre, Sandra Maria Sias Cardoso, Porto, Nuno Miguel Borges Pinheiro Cardoso, Santarém, Maria Paula Barral Carloto de Castro, Setúbal, Maria Luísa Campaniço Ferreira Malhó, Viana do Castelo, Orlando Lopes Parente Antunes, Vila Real, António Eduardo Sousa, e Viseu, Joaquim António Ferreira Seixas, com a faculdade de subdelegação, os poderes necessários para, no âmbito geográfico de atuação dos respetivos serviços, praticar os seguintes atos:
+Nos termos do disposto conjugadamente no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA), e no n.º 3 do artigo 17.º dos Estatutos do Instituto da Segurança Social, I. P., (ISS, I. P.), aprovados pela Portaria n.º 135/2012, de 8 de maio, na sua redação atual, o Conselho Diretivo deliberou, em 15 de novembro de 2024, delegar nos diretores de segurança social dos Centros Distritais, a saber: Aveiro, [nome], Beja, [nome], Braga, [nome], Bragança, [nome], Castelo Branco, [nome], Coimbra, [nome], Évora, [nome], Faro, [nome], Guarda, [nome], Leiria, [nome], Lisboa, [nome], Portalegre, [nome], Porto, [nome], Santarém, [nome], Setúbal, [nome], Viana do Castelo, [nome], Vila Real, [nome], e Viseu, [nome], com a faculdade de subdelegação, os poderes necessários para, no âmbito geográfico de atuação dos respetivos serviços, praticar os seguintes atos:
 
 1 - Em matéria de gestão em geral, de gestão financeira e contabilidade e de administração e património, desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do Conselho Diretivo sobre a matéria:
 

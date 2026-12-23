@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1079/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 93, de 13 de Maio de 2011, p. 20947, o aviso n.º 10747/2011, procede-se à seguinte rectificação. Onde se lê «o Engenheiro António Júlio Gomes Patrício» deve ler-se «o licenciado António Júlio Gomes Patrício».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 93, de 13 de Maio de 2011, p. [número], o aviso n.º 10747/2011, procede-se à seguinte rectificação. Onde se lê «o Engenheiro [nome]» deve ler-se «o licenciado [nome]».
 
 27 de Junho de 2011. - O Presidente da Câmara, Joaquim Carlos Dias Valente.
 

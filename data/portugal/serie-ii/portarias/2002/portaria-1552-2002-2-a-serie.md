@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais TMAEQ:
 
 Tenente-coronel:
 
-MAJ TMAEQ Q 018020-D, Alberto Lameiras Salgueiro - BA11.
+MAJ TMAEQ Q [número], [nome] - BA11.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMAEQ 003094-F, Franciso Adelino Grácio Pombo, verificada em 30 de Agosto de 2002.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMAEQ [número], [nome], verificada em 30 de Agosto de 2002.
 
 Conta a antiguidade e os efeitos administrativos desde 30 de Agosto de 2002.
 

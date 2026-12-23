@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28023-1937-434257
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28023-1937-434257
+  content_url: https://files.diariodarepublica.pt/1s/1937/09/21300/09470947.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:33:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 210d63698fbd83648302a0ccfa52c51e0337a3de44eed7b715839f037f3d21dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:33:47Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28023
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/09/21300/09470947.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/09/21300/09470947.pdf)
+
+Tendo sido criada por decreto n.º 27:645, de 8 de Abril do corrente ano, a delegação de Fazenda da cidade da Beira, na colónia de Moçambique, constituída por um segundo oficial e um aspirante, com os vencimentos estabelecidos no mesmo diploma;
+
+Considerando que se torna necessário aumentar o quadro de Fazenda da mesma colónia com o pessoal referido, para cujo- pagamento não existem inscritas as correspondentes verbas na tabela de despesa da colónia em vigor;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do 8 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, e, por motivo de urgência, nos termos do § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. aumentado com mais um segundo oficial e um aspirante o quadro dos serviços de Fazenda da colônia de Moçambique, a fim de constituírem, nos termos do decreto n.º 27:645, de 8 de Abril de 1937, a delegação de Fazenda na cidade da Beira, criada pelo mesmo decreto,
+
+8 único. Para ocorrer aos encargos resultantes do disposto no presente artigo, e nos termos do artigo 4.º do citado decreto, será aberto pelo governador geral da colónia de Moçambique o necessário crédito especial, observadas as formalidades legais:
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Moçambique.
+
+Paços do Govêrno da República, 11 de Setembro de 1937. — Axróxio Oscar DE Fragoso CARMONA — Ántório de Oliveira Salazar — Francisco José Vieira Machado.
+
+AL DE LISBOA

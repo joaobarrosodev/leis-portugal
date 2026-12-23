@@ -4,8 +4,8 @@ id: pt:dre:402947:por
 title: Decreto n.º 4221
 short_title: null
 summary: Decreto n.º 4221, abrindo um crédito especial para pagamento do subsídio devido ao funcionário dos correios da metrópole
-  Jorge Raúl Futscher Pereira, por uma comissão desempenhada na província de Angola durante o período decorrido de 14 de Fevereiro
-  de 1908 a 27 de Abril de 1912
+  [nome], por uma comissão desempenhada na província de Angola durante o período decorrido de 14 de Fevereiro de 1908 a 27
+  de Abril de 1912
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

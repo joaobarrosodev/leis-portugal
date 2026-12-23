@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:853818562:por
 title: Portaria n.º 354/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 2.ª classe, à técnica superior Maria do Rosário Barbosa
+summary: Louva e concede a Medalha da Defesa Nacional, 2.ª classe, à técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 354/2024
 
-Louvo, por proposta do diretor-geral de Política de Defesa Nacional, a técnica superior (TS) Maria do Rosário Romano Barbosa pela forma altamente competente e empenhada como tem desempenhado as funções que lhe têm sido cometidas na Divisão de Estudos e de Apoio à Gestão (DEAG), da Direção-Geral de Política de Defesa Nacional (DGPDN).
+Louvo, por proposta do diretor-geral de Política de Defesa Nacional, a técnica superior (TS) [nome] pela forma altamente competente e empenhada como tem desempenhado as funções que lhe têm sido cometidas na Divisão de Estudos e de Apoio à Gestão (DEAG), da Direção-Geral de Política de Defesa Nacional (DGPDN).
 
 Colaboradora da DGPDN há 32 anos, exerce desde 2015 as funções de coordenadora do núcleo de contratação pública da DEAG, com responsabilidades sobre o desenvolvimento dos processos de aquisição de bens e serviços e empreitadas de obras públicas, quer em território nacional quer no apoio à Cooperação no Domínio da Defesa nos Países Africanos de Língua Oficial Portuguesa e Timor-Leste, incluindo os processos relacionados com o Centro do Atlântico e com o projeto Support to West Africa Integrated Maritime Security (SWAIMS). Estas funções têm sido exercidas com elevada capacidade de trabalho, profundo sentido de missão, dedicação e espírito de abnegação.
 
 A sua atuação tem-se pautado sempre por um exemplar profissionalismo, total entrega e permanente disponibilidade, muitas vezes com sacrifício da sua vida pessoal. No trato interpessoal, são igualmente de realçar as suas distintas qualidades humanas, onde se destaca o fácil trato, a sua cordialidade e a forma como transmite confiança e estimula a coesão com vista ao propósito comum. Características que, a par do seu forte compromisso com o serviço, lhe permitem cultivar a estima e a consideração de todos com quem se relaciona, desde pares a superiores hierárquicos.
 
-Pelas relevantes qualidades pessoais, aliadas a distintas competências profissionais, e mercê dos vastos conhecimentos que possui na área da sua especialidade, considero de toda a justiça dar público testemunho da forma como a TS Maria do Rosário Barbosa desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas relevantes qualidades pessoais, aliadas a distintas competências profissionais, e mercê dos vastos conhecimentos que possui na área da sua especialidade, considero de toda a justiça dar público testemunho da forma como a TS [nome] desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, 2.ª classe, à técnica superior Maria do Rosário Barbosa.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, 2.ª classe, à técnica superior [nome].
 
 1 de fevereiro de 2024. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

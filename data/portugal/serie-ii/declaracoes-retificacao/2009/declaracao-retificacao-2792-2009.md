@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,25 +94,25 @@ Por ter saído com inexactidão a deliberação (extracto) n.º 3017/2009, publi
 
 Candidatos aprovados:
 
-1.º Maria Fernanda Carneiro Garcia Pires da Silva - 17,60 valores.
+1.º [nome] - 17,60 valores.
 
-2.º Vera Cristina Pires Preto - 16,90 valores.
+2.º [nome] - 16,90 valores.
 
-3.º Maria Ermelinda Tomé - 16,60 valores.
+3.º [nome] - 16,60 valores.
 
-4.º Paula Maria Esteves Alves Reis - 16,50 valores.
+4.º [nome] - 16,50 valores.
 
-5.º Elsa Cecília Fernandes Afonso do Vale - 15,60 valores.
+5.º [nome] - 15,60 valores.
 
-6.º César Aníbal Sequeira Barrosa - 14,90 valores.
+6.º [nome] - 14,90 valores.
 
-7.º Armandina Ana Gonçalves da Fonte de Sousa - 14,10 valores.
+7.º [nome] - 14,10 valores.
 
-8.º João Virgílio Vaz Justo - 13,40 valores.
+8.º [nome] - 13,40 valores.
 
-9.º Paula Alexandra Bordelo Perdigoto - 13 valores.
+9.º [nome] - 13 valores.
 
-10.º Maria Leonor Vale Lima Nogueira Justo - 12 valores.
+10.º [nome] - 12 valores.
 
 Da homologação cabe recurso, nos termos previstos no artigo 39.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro.»
 

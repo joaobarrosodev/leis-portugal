@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 913/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 5205/2010, publicado no Diário da República, n.º 50, de 12 de Março de 2010, relativo à nomeação, em regime de substituição, no cargo de adjunto de chefe de finanças do Serviço de Finanças de Abrantes, rectifica-se que onde se lê «Maria Teresa do Nascimento Viegas Loureiro Batista, no S. F. de Abrantes, por vacatura do lugar, com efeitos a 1.01.10» deve ler-se «Maria Teresa do Nascimento Viegas Loureiro Batista, no Serviço de Finanças de Abrantes, por impedimento do titular do cargo, com efeitos desde 1 de Janeiro de 2010».
+Por ter saído com inexactidão o aviso (extracto) n.º 5205/2010, publicado no Diário da República, n.º 50, de 12 de Março de 2010, relativo à nomeação, em regime de substituição, no cargo de adjunto de chefe de finanças do Serviço de Finanças de Abrantes, rectifica-se que onde se lê «[nome], no S. F. de Abrantes, por vacatura do lugar, com efeitos a 1.01.10» deve ler-se «[nome], no Serviço de Finanças de Abrantes, por impedimento do titular do cargo, com efeitos desde 1 de Janeiro de 2010».
 
 22 de Abril de 2010. - O Director de Serviços de Gestão dos Recursos Humanos, Laudelino Pinheiro.
 

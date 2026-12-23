@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 857/2003. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 29 de Maio de 2003:
 
-Armando dos Santos Ribeiro, enfermeiro do quadro de pessoal do Centro Hospitalar de Coimbra - nomeado, precedendo concurso público, enfermeiro da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio, S. A., com efeitos a partir de 2 de Junho de 2003, por conveniência de serviço, com exoneração das anteriores funções naquela data. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeiro do quadro de pessoal do Centro Hospitalar de Coimbra - nomeado, precedendo concurso público, enfermeiro da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio, S. A., com efeitos a partir de 2 de Junho de 2003, por conveniência de serviço, com exoneração das anteriores funções naquela data. (Isento de visto do Tribunal de Contas.)
 
 3 de Junho de 2003. - O Chefe de Repartição de Pessoal, António Martins da Silva.

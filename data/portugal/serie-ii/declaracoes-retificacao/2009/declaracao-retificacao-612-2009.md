@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1804745:por
 title: Declaração de Rectificação n.º 612/2009
 short_title: null
-summary: Rectificação à nomeação do técnico Luís Miguel C. Martins
+summary: Rectificação à nomeação do técnico [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 612/2009
 
-Por ter sido publicado com inexactidão o [Despacho n.º 5576/2009](https://diariodarepublica.pt/dr/detalhe/despacho/5576-2009-2135755), publicado no Diário da República, 2.ª Série, n.º 34, de 18/02/2009, rectifica-se que onde se lê «Luís Manuel Caetano Martins» deve ler-se «Luís Miguel Caetano Martins».
+Por ter sido publicado com inexactidão o [Despacho n.º 5576/2009](https://diariodarepublica.pt/dr/detalhe/despacho/5576-2009-2135755), publicado no Diário da República, 2.ª Série, n.º 34, de 18/02/2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 (Não carece de visto do Tribunal de Contas)
 

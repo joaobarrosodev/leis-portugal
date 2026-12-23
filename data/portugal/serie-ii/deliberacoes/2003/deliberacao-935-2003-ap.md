@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 935/2003 - AP. - Por deliberação de 11 de Julho de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Francisco José Matos Penaforte, assistente eventual da carreira médica de clínica geral - autorizada a prorrogação por mais um ano do contrato administrativo de provimento celebrado ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, para o Centro de Saúde da Moita, com efeitos a 15 de Julho de 2003. (Não carece de fiscalização prévia.)
+[nome], assistente eventual da carreira médica de clínica geral - autorizada a prorrogação por mais um ano do contrato administrativo de provimento celebrado ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, para o Centro de Saúde da Moita, com efeitos a 15 de Julho de 2003. (Não carece de fiscalização prévia.)
 
 22 de Julho de 2003. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro da Silva.

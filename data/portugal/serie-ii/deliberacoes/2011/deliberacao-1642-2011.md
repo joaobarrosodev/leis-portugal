@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1724681:por
 title: Deliberação n.º 1642/2011
 short_title: null
-summary: Por deliberação do conselho directivo da ARSLVT, I. P., foi autorizada a nomeação da licenciada Isabel Jesus Tomé
-  Soares para vogal do conselho clínico do ACES da Grande Lisboa VII - Sintra-Mafra
+summary: Por deliberação do conselho directivo da ARSLVT, I. P., foi autorizada a nomeação da licenciada [nome] para vogal
+  do conselho clínico do ACES da Grande Lisboa VII - Sintra-Mafra
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,19 +108,19 @@ Acta n.º 128 de 28-06-2011
 
 Considerando que:
 
-De acordo com [Deliberação n.º 2367/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/2367-2009-2934626), de 29/07, publicada no Diário da República, 2.ª série, n.º 157, de 14/08 a Licenciada Isabel de Jesus Tomé Soares foi designada para o exercício de funções de Vogal do Conselho Clínico do ACES Grande Lisboa VIII - Sintra-Mafra, nos termos da alínea c) do n.º 3 do artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 27 de Fevereiro.
+De acordo com [Deliberação n.º 2367/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/2367-2009-2934626), de 29/07, publicada no Diário da República, 2.ª série, n.º 157, de 14/08 a Licenciada [nome] foi designada para o exercício de funções de Vogal do Conselho Clínico do ACES Grande Lisboa VIII - Sintra-Mafra, nos termos da alínea c) do n.º 3 do artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 27 de Fevereiro.
 
 Em 17/03/2011 a Licenciada solicitou a cessação das suas funções no referido cargo, ao abrigo e nos termos da alínea c) do artigo 30.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 27 de Fevereiro.
 
 Por seu turno encontra-se vago o cargo de Vogal do Conselho Clínico do ACES da Grande Lisboa IV - Oeiras.
 
-O Presidente do Conselho Clínico deste ACES propôs para o preenchimento daquele cargo a Licenciada Isabel de Jesus Tomé Soares, que preenche os requisitos legais previstos da alínea c) do n.º 3 do artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 27 de Fevereiro.
+O Presidente do Conselho Clínico deste ACES propôs para o preenchimento daquele cargo a Licenciada [nome], que preenche os requisitos legais previstos da alínea c) do n.º 3 do artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 27 de Fevereiro.
 
 A designação dos Vogais do Conselho Clínico é da competência do Conselho Directivo das ARS, por proposta do Presidente do Conselho Clínico, nos termos n.º 5 do artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 27 de Fevereiro, alterado pelo [Decreto-Lei n.º 102/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2009-608237), de 11 de Maio.
 
 Assim, tendo em conta a proposta do Senhor Presidente do Conselho Clínico do ACES da Grande Lisboa IV - Oeiras, o Conselho Directivo desta Administração Regional de Saúde, nos termos e ao abrigo da alínea c) do n.º 1 do artigo 30.º e da alínea c) do n.º 3 e do n.º 5 do artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 27 de Fevereiro, alterado pelo [Decreto-Lei n.º 102/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2009-608237), de 11 de Maio, delibera nos seguintes termos:
 
-1 - Aceitar a cessação de funções da Licenciada Isabel de Jesus Tomé Soares no cargo do vogal do Conselho Clínico do ACES da Grande Lisboa VIII - Sintra-Mafra.
+1 - Aceitar a cessação de funções da Licenciada [nome] no cargo do vogal do Conselho Clínico do ACES da Grande Lisboa VIII - Sintra-Mafra.
 
 2 - Designar esta Licenciada para o exercício de funções do cargo de Vogal do Conselho Clínico do ACES da Grande Lisboa IV - Oeiras, conforme nota curricular em anexo.
 
@@ -128,68 +130,6 @@ Assim, tendo em conta a proposta do Senhor Presidente do Conselho Clínico do AC
 
 Nota curricular
 
-1 - Dados Pessoais
-
-Isabel de Jesus Tome Soares, portadora do Cartão de Cidadão n.º 09905771, nascida a 2 de Setembro de 1971, no Distrito da Guarda.
-
-2 - Formação Académica e Profissional
-
-Licenciatura em Serviço Social, pelo Instituto Superior de Serviço Social de Lisboa, concluída em 1997.
-
-Curso PACES TEAM - Programa Avançado para Conselhos Clínicos dos ACES (Instituto Nacional de Administração) Maio de 2009 a Maio de 2010.
-
-Curso de Formação de Formadores - Instituto de Emprego e Formação Profissional.
-
-3 - Actividade Profissional
-
-Julho de 1998 a Novembro de 2007 - início de funções de Assistente Social no Centro de Saúde da Penha de França.
-
-Participação nos diversos programas e projectos de saúde.
-
-Coordenadora da Comissão de Avaliação da Qualidade do Centro de Saúde da Penha de França.
-
-Representante da Saúde (Centros de Saúde da Penha de França, Alameda e São João) no Núcleo Executivo do Rendimento Mínimo Garantido.
-
-Participação na elaboração e implementação de projectos de intervenção comunitária, ao nível da promoção da saúde e prevenção da doença junto de grupos de risco.
-
-Responsável do Gabinete do Utente do Centro de Saúde da Penha de França.
-
-Fevereiro de 2008 a Junho de 2009 - Exercício de funções no ACES IV Oeiras - Centro de Saúde de Carnaxide.
-
-Participação nos diversos programas e projectos de saúde do ACES.
-
-Representante do Centro de Saúde de Carnaxide no Núcleo Local de Inserção do RSI de Oeiras.
-
-Representante do Centro de Saúde de Carnaxide em grupos de trabalho das Comissões Sociais de Freguesia.
-
-Elemento da equipa do Gabinete do Cidadão.
-
-Junho de 2009 a Junho de 2011 - exercício de funções no ACES VIII Sintra-Mafra.
-
-Vogal do Conselho Clínico do ACES VIII Sintra-Mafra.
-
-Coordenadora do Gabinete do Cidadão do ACES VIII Sintra-Mafra.
-
-Gestora do projecto "Ouvir o Cidadão para melhor Governação", no âmbito da Formação PACES TEAM.
-
-Execução do estudo sobre a avaliação do grau de satisfação dos utentes nas Unidades de Saúde do ACES.
-
-Membro da Unidade Coordenadora Funcional (UCF) Cascais-Sintra.
-
-Membro da Unidade Coordenadora Funcional (UCF) Oeste-Hospital Torres Vedras.
-
-Desde 1 de Junho de 2011 - exercício de funções no ACES IV Oeiras.
-
-4 - Outras Actividades
-
-Orientadora de estágios académicos da Licenciatura em Serviço Social de 2001 a 2005.
-
-Membro da Equipa Editorial do Jornal Trimestral "Notícias" do Centro de Saúde da Penha de França.
-
-Participação na elaboração de Planos de Acção e Relatórios de Actividades do Serviço Social nos Centros de Saúde da Sub-Região de Saúde de Lisboa, de 2003 a 2006.
-
-Palestrante em Jornadas, Congressos e Encontros.
-
-Publicação de artigos em Jornais e Revistas.
+[…]
 
 204951055

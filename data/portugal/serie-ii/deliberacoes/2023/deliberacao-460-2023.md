@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Delegações de poderes
 
 Nos termos e para os efeitos do disposto no artigo 18.º, n.º 1, dos Estatutos da Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), aprovados pelo [Decreto-Lei n.º 1/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), de 6 de janeiro, dos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro (CCP), o Conselho de Administração delibera:
 
-1 - Delegar no Diretor do Departamento de Compras e Património (DCP) e do Departamento de Sistemas de Informação (DSI), e Gestor do Contrato de Empreitada para adaptação dos espaços da ASF, da UAFGA e da UAFAT sitos na Av. da República, n.os 76 e 59, em Lisboa, o Dr. Gil Manuel Lobo Salema da Costa, sem faculdade de subdelegação, os seguintes poderes, relacionados com o acompanhamento da execução desse contrato, o qual foi celebrado no dia 6 de dezembro de 2022:
+1 - Delegar no Diretor do Departamento de Compras e Património (DCP) e do Departamento de Sistemas de Informação (DSI), e Gestor do Contrato de Empreitada para adaptação dos espaços da ASF, da UAFGA e da UAFAT sitos na Av. da República, n.os 76 e 59, em Lisboa, o Dr. [nome], sem faculdade de subdelegação, os seguintes poderes, relacionados com o acompanhamento da execução desse contrato, o qual foi celebrado no dia 6 de dezembro de 2022:
 
 a) Subscrever o auto de consignação da obra, bem como os autos de medição ou de retificação de medições dos trabalhos executados, a conta corrente e os demais documentos que a constituem;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1431/2000
 
-Deliberação n.º 1431/2000. - Por deliberação de 6 de Novembro de 2000 do conselho directivo desta instituição, foi decidido dar sem efeito a nomeação em regime provisório, na categoria de assistente administrativo, de Maria Celeste Ferreiro Martins Matias publicada no Diário da República, 2.ª série, n.º 219, de 21 de Setembro de 2000, deliberação n.º 1153/2000.
+Deliberação n.º 1431/2000. - Por deliberação de 6 de Novembro de 2000 do conselho directivo desta instituição, foi decidido dar sem efeito a nomeação em regime provisório, na categoria de assistente administrativo, de [nome] publicada no Diário da República, 2.ª série, n.º 219, de 21 de Setembro de 2000, deliberação n.º 1153/2000.
 
 9 de Novembro de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

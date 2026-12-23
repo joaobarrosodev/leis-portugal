@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I
 
-A., casado, engenheiro civil, residente na Rua …, …, …, …, em Lisboa, interpôs recurso con­tencioso do despacho do Secretário de Estado da Integração Administra­tiva de 3 de Agosto de 1977, publicado no Diário da República, 2a série, nº 250, de 28 de Outubro de 1977, que lhe fixou a pensão anual de aposentação, definitiva, como técnico-director do quadro comum dos Ser­viços de Obras Públicas e Transportes do ex-Estado de Angola (letra D) em 151 908$.
+A., casado, engenheiro civil, residente na [morada], interpôs recurso con­tencioso do despacho do Secretário de Estado da Integração Administra­tiva de 3 de Agosto de 1977, publicado no Diário da República, 2a série, nº 250, de 28 de Outubro de 1977, que lhe fixou a pensão anual de aposentação, definitiva, como técnico-director do quadro comum dos Ser­viços de Obras Públicas e Transportes do ex-Estado de Angola (letra D) em 151 908$.
 
 Articula, essencialmente, que a pensão está errada, pois:
 

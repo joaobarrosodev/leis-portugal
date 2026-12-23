@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1613/2002 - AP. - Por deliberação do conselho de administração deste Hospital de 20 de Junho de 2002:
 
-José Emanuel Novais Vieira Salgado, técnico de fisioterapia de 1.ª classe do quadro de pessoal deste Hospital - autorizada a prorrogação da licença sem vencimento, por um ano, com efeitos a partir de 31 de Julho de 2002.
+[nome], técnico de fisioterapia de 1.ª classe do quadro de pessoal deste Hospital - autorizada a prorrogação da licença sem vencimento, por um ano, com efeitos a partir de 31 de Julho de 2002.
 
 1 de Julho de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

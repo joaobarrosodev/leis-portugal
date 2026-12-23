@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 650/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 8 de Fevereiro de 2001:
 
-Patrícia Andreia Costa Lopes da Nave Rosa, Ricardo José Simões Coelho e Sónia Maria Alves Bastos - autorizada a celebração de contratos administrativos de provimento para frequência de estágio de ingresso na carreira superior do regime geral, respectivamente das áreas de formação, gestão económico-financeira e administração pública e gestão financeira, precedendo concurso externo de ingresso, para os serviços de âmbito regional, produzindo efeitos a partir do 1.º dia útil após a presente publicação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome] - autorizada a celebração de contratos administrativos de provimento para frequência de estágio de ingresso na carreira superior do regime geral, respectivamente das áreas de formação, gestão económico-financeira e administração pública e gestão financeira, precedendo concurso externo de ingresso, para os serviços de âmbito regional, produzindo efeitos a partir do 1.º dia útil após a presente publicação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 9 de Março de 2001. - A Presidente do Conselho de Administração, Manuela Lima.

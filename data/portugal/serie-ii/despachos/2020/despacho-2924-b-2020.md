@@ -4,7 +4,7 @@ id: pt:dre:129881331:por
 title: Despacho n.º 2924-B/2020
 short_title: null
 summary: Designação em comissão de serviço, por recrutamento excecional, pelo período de três anos, renovável, do superintendente
-  Paulo Jorge de Almeida Pereira
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -117,7 +119,7 @@ validation:
 
 # Despacho n.º 2924-B/2020
 
-1 - Nos termos das disposições conjugadas do n.º 3 do artigo 34.º, do n.º 1 do artigo 56.º, ambos da Lei n.º 53/2007, de 31 de agosto, do n.º 1 do artigo 62.º e do artigo 79.º do Decreto-Lei n.º 243/2015, de 19 de outubro, por proposta do diretor nacional da Polícia de Segurança Pública (PSP) e obtido despacho favorável nos termos do n.º 5 do artigo 16.º da Lei n.º 71/2018, de 31 de dezembro, designo em comissão de serviço, por recrutamento excecional para a categoria imediatamente superior nos termos do artigo 62.º da Lei n.º 53/2007, de 31 de agosto, pelo período de três anos, renovável, o superintendente Paulo Jorge de Almeida Pereira (M/100077), para o exercício do cargo de comandante do Comando Metropolitano de Lisboa da PSP, cuja competência e experiência profissionais, comummente reconhecidas, são patentes na síntese curricular em anexo.
+1 - Nos termos das disposições conjugadas do n.º 3 do artigo 34.º, do n.º 1 do artigo 56.º, ambos da Lei n.º 53/2007, de 31 de agosto, do n.º 1 do artigo 62.º e do artigo 79.º do Decreto-Lei n.º 243/2015, de 19 de outubro, por proposta do diretor nacional da Polícia de Segurança Pública (PSP) e obtido despacho favorável nos termos do n.º 5 do artigo 16.º da Lei n.º 71/2018, de 31 de dezembro, designo em comissão de serviço, por recrutamento excecional para a categoria imediatamente superior nos termos do artigo 62.º da Lei n.º 53/2007, de 31 de agosto, pelo período de três anos, renovável, o superintendente [nome] (M/[número]), para o exercício do cargo de comandante do Comando Metropolitano de Lisboa da PSP, cuja competência e experiência profissionais, comummente reconhecidas, são patentes na síntese curricular em anexo.
 
 2 - O presente despacho produz efeitos a 5 de março de 2020.
 
@@ -127,16 +129,6 @@ validation:
 
 ## Anexo — Síntese curricular
 
-Paulo Jorge de Almeida Pereira nasceu em 24 de junho de 1967 e é superintendente da Polícia de Segurança Pública.
-
-É licenciado em Ciências Policiais pelo Instituto Superior de Ciências Policiais e Segurança Interna. É também licenciado em Direito, pós-graduado em Criminologia, em Medicina Legal e mestre em Criminologia.
-
-A sua formação inclui ainda os seguintes cursos: Defesa Nacional, Comando, Direção e Estratégia Policial; Planeamento, Avaliação, Controlo e Desenvolvimento Organizacional; Comando e Gestão de Incidentes Tático-Policiais; Gestão Civil de Crises; Segurança de Matérias Classificadas; Planeamento Civil de Emergência; e Estudos Africanos.
-
-Dos diversos cargos e funções que desempenhou ao longo da sua carreira profissional, salientam-se: Comandante do Comando Distrital de Aveiro; Oficial de ligação da PSP no Ministério da Administração Interna, chefe de gabinete do diretor nacional da Polícia de Segurança Pública; diretor do Departamento de Armas e Explosivos; oficial de ligação do Ministério da Administração Interna na Representação Permanente de Portugal, em Bruxelas, junto da União Europeia; conselheiro de polícia na Estrutura de Missão para a Presidência Portuguesa do Conselho da União Europeia, em Bruxelas; chefe da Área de Operações e Segurança, comandante da 2.ª Divisão, coordenador do Núcleo de Prevenção e Investigação de Droga e de Segurança Pessoal e comandante de esquadra, exercidas no Comando Metropolitano do Porto.
-
-Foi perito em grupos e comités da União Europeia e das Nações Unidas sobre armas e explosivos e também formador e perito no âmbito da gestão de grandes eventos, de eventos desportivos, da cooperação policial internacional, e da gestão civil de crises.
-
-Tem diversos louvores e condecorações outorgados por entidades nacionais.
+[…]
 
 313073905

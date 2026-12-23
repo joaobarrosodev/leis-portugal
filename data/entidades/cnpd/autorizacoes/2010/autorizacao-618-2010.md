@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21643
 title: Autorização da CNPD n.º 618/2010
 short_title: null
-summary: HELDER FILIPE GOMES PEREIRA CRUZ - ESPINGARDARIA AREENSE — Videovigilância - Armeiro
+summary: '[nome] - ESPINGARDARIA AREENSE — Videovigilância - Armeiro'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HELDER FILIPE GOMES PEREIRA CRUZ - ESPINGARDARIA AREENSE'
+- 'Entidade: [nome] - ESPINGARDARIA AREENSE'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 885/08
 AUTORIZAÇÃO N.º 618 12010
 I - Pedido
-Hélder Filipe Gomes Pereira Cruz - Espingardaria Arense veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações na Rua Principal - Areias - Ferreira do Zezere.
+[nome] - Espingardaria Arense veio notificar junto da Comissão Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações na [morada]
 2. Pretende-se a colocação de 2 câmaras na entrada principal do estabelecimento (espingardaria) e expositor de armas e casa forte.
 3. A entidade declara que não existe comissão de trabalhadores.
 11 - Análise 4. A CNPD, através da Deliberação n° 61/2004, de 19 de Abril ('), estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -111,7 +111,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.° 6 e 117°, n.º 2, alínea a), da Lei n.° 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.° 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Hélder Filipe Gomes Pereira Cruz -
+A. Responsável pelo tratamento - [nome] -
 Espingardaria Arense.
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

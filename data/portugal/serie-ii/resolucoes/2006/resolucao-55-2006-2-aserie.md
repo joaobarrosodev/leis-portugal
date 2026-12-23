@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,13 +117,13 @@ Assim:
 
 Nos termos do artigo 8.º dos Estatutos do Instituto de Turismo de Portugal, I. P., aprovados pelo [Decreto-Lei n.º 308/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-1999-426693), com a redacção introduzida pelo [Decreto-Lei n.º 77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado Orlando Pinto Madeira Carrasco do cargo de presidente do conselho directivo do ITP e do cargo de vice-presidente do conselho directivo do ICEP - Portugal, I. P., nomeado para os respectivos cargos nos termos da resolução n.º 28/2005 (2.ª série), de 6 de Junho.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de presidente do conselho directivo do ITP e do cargo de vice-presidente do conselho directivo do ICEP - Portugal, I. P., nomeado para os respectivos cargos nos termos da resolução n.º 28/2005 (2.ª série), de 6 de Junho.
 
-2 - Nomear, sob proposta do Ministro da Economia e da Inovação, no cargo de presidente do conselho directivo do ITP o licenciado Luís Manuel dos Santos Silva Patrão.
+2 - Nomear, sob proposta do Ministro da Economia e da Inovação, no cargo de presidente do conselho directivo do ITP o licenciado [nome].
 
-3 - Nomear, sob proposta do Ministro da Economia e da Inovação, vogais do conselho directivo do ITP o Prof. Doutor Jorge Manuel Rodrigues Umbelino e o licenciado Nuno Manuel Oliveira dos Santos.
+3 - Nomear, sob proposta do Ministro da Economia e da Inovação, vogais do conselho directivo do ITP o Prof. [nome] e o licenciado [nome].
 
-4 - Estabelecer que o vogal do conselho directivo do ITP Prof. Doutor Jorge Manuel Rodrigues Umbelino é nomeado em regime de acumulação de funções com o cargo de presidente do conselho de administração do INFTUR, sem direito à acumulação das remunerações base, nos termos da legislação em vigor.
+4 - Estabelecer que o vogal do conselho directivo do ITP Prof. [nome] é nomeado em regime de acumulação de funções com o cargo de presidente do conselho de administração do INFTUR, sem direito à acumulação das remunerações base, nos termos da legislação em vigor.
 
 5 - Estabelecer que a presente resolução produz efeitos a partir de 15 de Maio de 2006.
 

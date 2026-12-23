@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nestes termos, o Conselho de Gestão do Instituto Politécnico do Porto delibera
 
 1 - Até à revisão do enquadramento estatutário e orgânico dos Serviços de Ação Social do IPP (SAS.ipp), a gestão administrativa, patrimonial e financeira destes Serviços será assegurada pelo Conselho de Gestão, sem prejuízo do disposto nos números seguintes.
 
-2 - Para flexibilização do funcionamento dos SAS.ipp são delegadas na Presidente, Maria do Rosário Gambôa Lopes de Carvalho, e no Vice-Presidente, Orlando de Freitas Barreiro Fernandes, a competência para;
+2 - Para flexibilização do funcionamento dos SAS.ipp são delegadas na Presidente, [nome], e no Vice-Presidente, [nome], a competência para;
 
 a) Autorizar as despesas com aquisição de bens e serviços, que tenham cabimento no orçamento dos SAS.ipp, nos termos do disposto no Código dos Contratos Públicos e demais legislação aplicável, incluindo a decisão de contratar e a escolha do respetivo processo de adjudicação, até ao limite da competência atribuída aos dirigentes dos serviços dotados de autonomia administrativa;
 
@@ -116,19 +118,19 @@ f) Aprovar alterações ao orçamento dos SAS.ipp que não sejam da expressa com
 
 g) Autorizar a realização de aplicações financeiras.
 
-3 - Nos mesmos termos do número anterior, delegar a competência para autorizar o pagamento das despesas decorrentes de contratos celebrados ou outras despesas regularmente autorizadas na Presidente, Maria do Rosário Gambôa Lopes de Carvalho, no Vice-Presidente, Orlando de Freitas Barreiro Fernandes, e no Administrador, Paulo Sérgio Ribeiro Nogueira Ferraz, obrigando sempre a duas assinaturas;
+3 - Nos mesmos termos do número anterior, delegar a competência para autorizar o pagamento das despesas decorrentes de contratos celebrados ou outras despesas regularmente autorizadas na Presidente, [nome], no Vice-Presidente, [nome], e no Administrador, [nome], obrigando sempre a duas assinaturas;
 
 4 - Sem prejuízo do disposto no número seguinte, as contas bancárias dos SAS.ipp deverão ser tituladas pelos seguintes elementos, devendo a sua movimentação exigir sempre duas assinaturas, sendo uma obrigatoriamente de um dos membros do Conselho de Gestão:
 
-a) Maria do Rosário Gambôa Lopes de Carvalho, Presidente do IPP e membro do Conselho de Gestão;
+a) [nome], Presidente do IPP e membro do Conselho de Gestão;
 
-b) Orlando de Freitas Barreiro Fernandes, Vice-Presidente do IPP e membro do Conselho de Gestão;
+b) [nome], Vice-Presidente do IPP e membro do Conselho de Gestão;
 
-c) Paulo Sérgio Ribeiro Nogueira Ferraz, Administrador do IPP e membro do Conselho de Gestão;
+c) [nome], Administrador do IPP e membro do Conselho de Gestão;
 
-d) Eduarda Clara Mendes da Costa Machado, Diretora de Serviços dos SAS.ipp;
+d) [nome], Diretora de Serviços dos SAS.ipp;
 
-e) Laurinda de Sá Dias Carvalho Ferreira, técnica superior com funções de tesoureira dos SAS.ipp.
+e) [nome], técnica superior com funções de tesoureira dos SAS.ipp.
 
 5 - Para emissão de meios de pagamento pelo sistema homebanking, após autorização da respetiva ordem de pagamento, os titulares referidos nas alíneas a), b), c), e d) terão poderes de autorização e a titular referida em e) de executor, sendo ainda admitido o pagamento por Multibanco através de cartão de débito a emitir em nome de um dos titulares em a) a d);
 

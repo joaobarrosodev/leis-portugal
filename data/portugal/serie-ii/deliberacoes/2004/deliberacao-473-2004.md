@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 473/2004
 
-Deliberação n.º 473/2004. - Delegação de competências. - Ao abrigo do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo no uso de competência própria nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e por deliberação de 25 de Março de 2004 do conselho de administração do Hospital Dr. Francisco Zagalo, são delegadas na vogal executiva Dr.ª Ana Lúcia Marques de Castro as seguintes competências:
+Deliberação n.º 473/2004. - Delegação de competências. - Ao abrigo do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo no uso de competência própria nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e por deliberação de 25 de Março de 2004 do conselho de administração do Hospital Dr. Francisco Zagalo, são delegadas na vogal executiva Dr.ª [nome] as seguintes competências:
 
 1) Garantir e autorizar a execução das políticas referentes aos recursos humanos, designadamente as relativas à avaliação, regime de trabalho e alteração de horários, faltas, formação e incentivos, dentro dos limites genericamente estabelecidos pelo conselho de administração;
 

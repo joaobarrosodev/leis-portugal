@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1174977023:por
 title: Deliberação n.º 1118/2026
 short_title: null
-summary: Cessa a designação, em regime de substituição, do licenciado Tiago Filipe da Silva Marques, no cargo de coordenador
-  de unidade da Unidade de Gestão de Integração, por extinção da unidade, e designa o mesmo, em regime de substituição, no
-  cargo de diretor do Departamento de Integração de Migrantes (DIM), cargo de direção intermédia do 1.º grau.
+summary: Cessa a designação, em regime de substituição, do licenciado [nome], no cargo de coordenador de unidade da Unidade
+  de Gestão de Integração, por extinção da unidade, e designa o mesmo, em regime de substituição, no cargo de diretor do Departamento
+  de Integração de Migrantes (DIM), cargo de direção intermédia do 1.º grau.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim e considerando a reorganização operada pela deliberação, de 28 de julho de 2026, do conselho diretivo da AIMA, I. P., nos termos previstos no ponto III da IP I03971-202607/DSACD, delibera o mesmo, na sessão de 4 de agosto de 2026, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e com o artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação:
 
-1 - Cessar a designação em regime de substituição do licenciado, Tiago Filipe da Silva Marques, no cargo de Coordenador de Unidade de Gestão de Integração UGI/CNAR, por motivo de extinção daquela Unidade, com efeitos a 31 de julho de 2026.
+1 - Cessar a designação em regime de substituição do licenciado, [nome], no cargo de Coordenador de Unidade de Gestão de Integração UGI/CNAR, por motivo de extinção daquela Unidade, com efeitos a 31 de julho de 2026.
 
-2 - Designar o licenciado, Tiago Filipe da Silva Marques, em regime de substituição no cargo de Diretor do Departamento de Integração de Migrantes (DIM), cargo de direção intermédia do 1.º grau, com efeitos a 1 de agosto de 2026.
+2 - Designar o licenciado, [nome], em regime de substituição no cargo de Diretor do Departamento de Integração de Migrantes (DIM), cargo de direção intermédia do 1.º grau, com efeitos a 1 de agosto de 2026.
 
 3 - O nomeado possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação.
 
@@ -114,28 +116,6 @@ Assim e considerando a reorganização operada pela deliberação, de 28 de julh
 
 Nota curricular
 
-Nome: Tiago Filipe da Silva Marques
-
-Data de nascimento: 11 de março de 1992
-
-Formação académica:
-
-2015 - Especialização Ação Psicossocial em Contextos de Risco - Escola Superior de Educação, do Instituto Politécnico do Porto
-
-2011-2014 - Licenciatura em Educação Social - Escola Superior de Educação, do Instituto Politécnico do Porto
-
-Experiência Profissional:
-
-2025 até à presente data - Coordenador de Unidade, Unidade de Gestão de Integração - Direção de Serviços de Acolhimento, da Agência para Integração, Migrações e Asilo, IP;
-
-2024-2025 - Coordenador de Unidade, Unidade Acompanhamento aos AIMA Spot, da Agência para Integração, Migrações e Asilo, IP;
-
-2023-2023 - Técnico Superior, Responsável de Equipa Gabinete de Apoio às Políticas Locais e de Integração de Migrantes (GAPLIM), do Alto Comissariado para as Migrações, IP;
-
-2019-2023 - Técnico Superior, Responsável de Equipa Norte do Núcleo de Apoio à Integração de Refugiados (NAIR), do Alto Comissariado para as Migrações, IP;
-
-2018-2019 - Assistente Técnico, Departamento de Educação, da Câmara Municipal de Vila Nova de Gaia;
-
-2015-2018 - Animador Sociocultural, da Associação do Monte Pedral (Porto).
+[…]
 
 320046267

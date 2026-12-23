@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1601/2003. - Por deliberação de 30 de Setembro de 2003 do conselho de administração deste Centro, nos termos do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com observância do disposto no artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro:
 
-José Luís Esteves de Sá, assistente graduado de ginecologia do quadro deste Centro - autorizada a acumulação de funções públicas para o exercício de funções docentes na Escola Superior de Saúde da Universidade de Aveiro.
+[nome], assistente graduado de ginecologia do quadro deste Centro - autorizada a acumulação de funções públicas para o exercício de funções docentes na Escola Superior de Saúde da Universidade de Aveiro.
 
 6 de Outubro de 2003. - O Administrador Hospitalar, Carlos Gante.

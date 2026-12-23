@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Alteração
 
 ###### Artigo 2.º — Conceitos
 
-Para além do previsto no RJUE, para efeitos do presente diploma e tendo como referencia o "Vocabulário do Ordenamento do Território - Colecção Informação 5 da DGOTDU" e "SIOU - Sistema de Informações das Operações Urbanísticas do INE" e salvo disposição específica em contrário, entende-se por:
+Para além do previsto no RJUE, para efeitos do presente diploma e tendo como referencia o "Vocabulário do Ordenamento do Território - Colecção Informação 5 da DGOTDU" e "SIOU - Sistema de Informações das Operações Urbanísticas [nome]" e salvo disposição específica em contrário, entende-se por:
 
 Acabamentos em edificações: todos os trabalhos subsequentes à execução da estrutura, assentamento das alvenarias e instalação de todas as redes e infra-estruturas "escondidas", nomeadamente água e saneamento, águas pluviais, electricidade, telecomunicações, gás, etc.;
 
@@ -1022,7 +1024,7 @@ Regulamento Municipal de Urbanização, Edificação e Taxas
 
 ###### Artigo 2.º — Conceitos
 
-Para além do previsto no RJUE, para efeitos do presente diploma e tendo como referencia o "Vocabulário do Ordenamento do Território - Colecção Informação 5 da DGOTDU" e "SIOU - Sistema de Informações das Operações Urbanísticas do INE" e salvo disposição específica em contrário, entende-se por:
+Para além do previsto no RJUE, para efeitos do presente diploma e tendo como referencia o "Vocabulário do Ordenamento do Território - Colecção Informação 5 da DGOTDU" e "SIOU - Sistema de Informações das Operações Urbanísticas [nome]" e salvo disposição específica em contrário, entende-se por:
 
 Acabamentos em edificações: todos os trabalhos subsequentes à execução da estrutura, assentamento das alvenarias e instalação de todas as redes e infra-estruturas "escondidas", nomeadamente água e saneamento, águas pluviais, electricidade, telecomunicações, gás, etc.;
 

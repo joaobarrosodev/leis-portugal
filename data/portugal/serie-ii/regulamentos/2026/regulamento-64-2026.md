@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1016754403:por
 title: Regulamento n.º 64/2026
 short_title: null
-summary: Regulamento Municipal de Gestão das Atividades Náuticas no Rio Mira e na Albufeira de Santa Clara.
+summary: Regulamento Municipal de Gestão das Atividades Náuticas no [nome] e na Albufeira de Santa Clara.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,25 +118,25 @@ validation:
 
 # Regulamento n.º 64/2026
 
-Regulamento Municipal de Gestão das Atividades Náuticas no Rio Mira e na Albufeira de Santa Clara
+Regulamento Municipal de Gestão das Atividades Náuticas no [nome] e na Albufeira de Santa Clara
 
-No uso das competências que se encontram previstas na alínea g) do n.º 1 do artigo 25.º, do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12.09, atualizada, e nos termos do artigo 139.º do Código do Procedimento Administrativo, torna-se público que, o Regulamento Municipal de Gestão das Atividades Náuticas no Rio Mira e na Albufeira de Santa Clara, publicado em Projeto na 2.ª série, do Diário da República n.º 159, de 20 de agosto de 2025 - [Regulamento n.º 1016/2025](https://diariodarepublica.pt/dr/detalhe/regulamento/1016-2025-932717079), após o decurso do prazo para apreciação pública que correu nos termos dos artigos 99.º, 100.º e 101.º do Código do Procedimento Administrativo, foi aprovado, de forma definitiva, em reunião ordinária da Câmara Municipal, realizada no dia 13 de novembro de 2025, e na sessão extraordinária de novembro da Assembleia Municipal, realizada no dia 28 de novembro de 2025, publicando-se na íntegra o texto do referido Regulamento.
+No uso das competências que se encontram previstas na alínea g) do n.º 1 do artigo 25.º, do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12.09, atualizada, e nos termos do artigo 139.º do Código do Procedimento Administrativo, torna-se público que, o Regulamento Municipal de Gestão das Atividades Náuticas no [nome] e na Albufeira de Santa Clara, publicado em Projeto na 2.ª série, do Diário da República n.º 159, de 20 de agosto de 2025 - [Regulamento n.º 1016/2025](https://diariodarepublica.pt/dr/detalhe/regulamento/1016-2025-932717079), após o decurso do prazo para apreciação pública que correu nos termos dos artigos 99.º, 100.º e 101.º do Código do Procedimento Administrativo, foi aprovado, de forma definitiva, em reunião ordinária da Câmara Municipal, realizada no dia 13 de novembro de 2025, e na sessão extraordinária de novembro da Assembleia Municipal, realizada no dia 28 de novembro de 2025, publicando-se na íntegra o texto do referido Regulamento.
 
 6 de janeiro de 2026. - O Presidente da Câmara, Hélder António Guerreiro.
 
-Regulamento Municipal de Gestão das Atividades Náuticas no Rio Mira e na Albufeira de Santa Clara
+Regulamento Municipal de Gestão das Atividades Náuticas no [nome] e na Albufeira de Santa Clara
 
 Preâmbulo
 
-Tendo por objetivo a sustentabilidade do usufruto do Rio Mira, o Rio Natureza, e da Albufeira de Santa Clara torna-se necessário estruturar e regulamentar a sua utilização náutica, quer esta seja desenvolvida por operadores marítimo-turísticos, quer a náutica de recreio, pois só com adequado ordenamento é possível continuar a manter preservados os seus distintos valores naturais.
+Tendo por objetivo a sustentabilidade do usufruto do [nome], o Rio Natureza, e da Albufeira de Santa Clara torna-se necessário estruturar e regulamentar a sua utilização náutica, quer esta seja desenvolvida por operadores marítimo-turísticos, quer a náutica de recreio, pois só com adequado ordenamento é possível continuar a manter preservados os seus distintos valores naturais.
 
-O Regulamento do Plano de Ordenamento do Parque Natural do Sudoeste Alentejano e Costa Vicentina (POPNSACV), aprovado através da [Resolução do Conselho de Ministros n.º 11-B/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243), de 4 de fevereiro, define no seu artigo 72.º, relativo à Área de Intervenção Específica do Estuário do Rio Mira - que corresponde ao estuário do Rio Mira e respetivas margens, de acordo com a respetiva Planta de Síntese, AIE marinha m.02 - que esta área tem como objetivo principal a promoção do conhecimento dos valores naturais do estuário, de modo a suportar a sua gestão integrada e a compatibilização dos usos com os valores naturais.
+O Regulamento do Plano de Ordenamento do Parque Natural do Sudoeste Alentejano e Costa Vicentina (POPNSACV), aprovado através da [Resolução do Conselho de Ministros n.º 11-B/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243), de 4 de fevereiro, define no seu artigo 72.º, relativo à Área de Intervenção Específica do Estuário do [nome] - que corresponde ao estuário do [nome] e respetivas margens, de acordo com a respetiva Planta de Síntese, AIE marinha m.02 - que esta área tem como objetivo principal a promoção do conhecimento dos valores naturais do estuário, de modo a suportar a sua gestão integrada e a compatibilização dos usos com os valores naturais.
 
-Visando a prossecução deste objetivo, bem como a sua extensão a toda área navegável do Rio Mira, incluindo o grande plano de água da Albufeira de Santa Clara, considera-se necessário proceder à definição de regras e de zonas para a navegação, acostagem e fundeio de embarcações de recreio e marítimo-turísticas, bem como a sua compatibilização com outros usos e valores naturais, a concretizar de forma articulada entre o Instituto da Conservação da Natureza e das Florestas, I. P., a Capitania do Porto de Sines, a Agência Portuguesa do Ambiente, I.P e o Município de Odemira, de acordo com as competências de cada uma das entidades.
+Visando a prossecução deste objetivo, bem como a sua extensão a toda área navegável do [nome], incluindo o grande plano de água da Albufeira de Santa Clara, considera-se necessário proceder à definição de regras e de zonas para a navegação, acostagem e fundeio de embarcações de recreio e marítimo-turísticas, bem como a sua compatibilização com outros usos e valores naturais, a concretizar de forma articulada entre o Instituto da Conservação da Natureza e das Florestas, I. P., a Capitania do Porto de Sines, a Agência Portuguesa do Ambiente, I.P e o Município de Odemira, de acordo com as competências de cada uma das entidades.
 
 Assim, nos termos das alíneas h) e i) do n.º 3 do artigo 72.º do Regulamento do POPNSACV, aprovado pela [Resolução do Conselho de Ministros n.º 11-B/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243), de 4 de fevereiro, o Instituto da Conservação da Natureza e das Florestas, I. P., através da sua Direção Regional da Conservação da Natureza e Florestas do Algarve, a Autoridade Marítima, através da Capitania do Porto de Sines, e a Agência Portuguesa do Ambiente, I. P., através da Administração da Região Hidrográfica do Alentejo, bem como nos termos da [Resolução do Conselho de Ministros n.º 185/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/185-2007-627821), de 21 de dezembro, na sua atual redação e dos Decretos [Lei n.º 72/2019](https://diariodarepublica.pt/dr/detalhe/lei/72-2019-124346823), de 28 de maio e n.º 58/2019, de 30 de abril, o Município de Odemira, desenvolveram através de várias reuniões de trabalho a estrutura da proposta base que viria a concretizar-se no presente regulamento.
 
-Pretende-se com este regulamento promover o ordenamento e potenciar a gestão das Atividades Náuticas, proporcionando aos respetivos utilizadores, regras claras para a utilização de amarrações e equipamentos ao longo do Rio Mira e da Albufeira de Santa Clara.
+Pretende-se com este regulamento promover o ordenamento e potenciar a gestão das Atividades Náuticas, proporcionando aos respetivos utilizadores, regras claras para a utilização de amarrações e equipamentos ao longo do Rio [nome] de Santa Clara.
 
 O presente regulamento municipal de gestão e utilização de amarrações e equipamentos de apoio náutico é elaborado ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, conjugado com as alíneas m) do n.º 2 do artigo 23.º, g) do n.º 1 do artigo 25.º, das alíneas k) e ff) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e com o disposto no n.º 3 do artigo 21.º e do n.º 3 do artigo 18.º da [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877), de 16 de agosto.
 
@@ -142,7 +144,7 @@ O presente regulamento municipal de gestão e utilização de amarrações e equ
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento tem por objeto regulamentar para o Rio Mira e para a Albufeira de Santa Clara, as condições de:
+O presente regulamento tem por objeto regulamentar para o [nome] e para a Albufeira de Santa Clara, as condições de:
 
 a) Amarração de embarcações;
 
@@ -152,7 +154,7 @@ c) Gestão do número de licenças para operadores marítimo-turísticos.
 
 ###### Artigo 2.º — Âmbito de Aplicação
 
-1 - O presente regulamento aplica-se a todos os utilizadores de amarrações de embarcações e de equipamentos de apoio à atividade náutica, bem como aos operadores marítimo-turísticos com atividade licenciada para o Rio Mira e a Albufeira de Santa Clara.
+1 - O presente regulamento aplica-se a todos os utilizadores de amarrações de embarcações e de equipamentos de apoio à atividade náutica, bem como aos operadores marítimo-turísticos com atividade licenciada para o [nome] e a Albufeira de Santa Clara.
 
 2 - Em matéria de navegação é aplicável a legislação, regras e normas gerais constantes do Plano de Ordenamento do Parque Natural do Sudoeste Alentejano e Costa Vicentina e do Plano de Ordenamento da Albufeira de Santa Clara.
 
@@ -164,7 +166,7 @@ a) O Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.)
 
 b) A Agência Portuguesa do Ambiente, I. P. (APA, I. P.), através da Administração da Região Hidrográfica do Alentejo, enquanto autoridade nacional da água e entidade com jurisdição sobre os recursos hídricos;
 
-c) A Direção-Geral da Autoridade Marítima, através da Capitania do Porto de Sines (CPS), enquanto autoridade marítima local com jurisdição em parte do Rio Mira e competência específica no âmbito da segurança da navegação;
+c) A Direção-Geral da Autoridade Marítima, através da Capitania do Porto de Sines (CPS), enquanto autoridade marítima local com jurisdição em parte do [nome] e competência específica no âmbito da segurança da navegação;
 
 d) O Município de Odemira, enquanto entidade com competências no domínio do transporte turístico de passageiros em vias navegáveis interiores, na gestão das áreas afetas à atividade de náutica de recreio e dos portos ou instalações de apoio à mesma.
 
@@ -218,7 +220,7 @@ s) Cais Público da Albufeira de Santa Clara.
 
 ###### Artigo 5.º — Licenças para Operadores Marítimo-Turísticos
 
-O contingente máximo de operadores marítimo-turísticos a licenciar para o Rio Mira e para a Albufeira de Santa Clara é o definido no Anexo II.
+O contingente máximo de operadores marítimo-turísticos a licenciar para o [nome] e para a Albufeira de Santa Clara é o definido no Anexo II.
 
 ### CAPÍTULO II — GESTÃO DOS ESPAÇOS DE AMARRAÇÃO E EQUIPAMENTOS NÁUTICOS
 
@@ -604,7 +606,7 @@ h) Cumprir as demais regras de utilização afixadas nos respetivos locais.
 
 5 - Nos equipamentos de apoio náutico é proibido mergulhar ou nadar nas suas imediações, apanhar banhos de sol, bem como permanecer nos mesmos sem motivos diretamente relacionados com a atividade.
 
-6 - É proibida a amarração, navegação ou operação de Barcos Casa ou Casas Flutuantes, com ou sem fins comerciais, no Rio Mira, sendo apenas permitido na Albufeira de Santa Clara.
+6 - É proibida a amarração, navegação ou operação de Barcos Casa ou Casas Flutuantes, com ou sem fins comerciais, no [nome], sendo apenas permitido na Albufeira de Santa Clara.
 
 ###### Artigo 20.º — Abandono e Remoção de Embarcações
 
@@ -680,7 +682,7 @@ O presente regulamento entra em vigor 15 dias após a data de publicação no Di
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1016754403/1016754364.png) |
 | --- |
 
-## ANEXO II — Número Máximo de Licenças para os Operadores Marítimo-Turísticos
+## ANEXO II — Número [nome] para os Operadores Marítimo-Turísticos
 
 Embarcações com motor:
 

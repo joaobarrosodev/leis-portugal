@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1365/2005. - Por deliberação de 28 de Setembro de 2005 do conselho de administração do Centro Hospitalar do Barlavento Algarvio, S. A.:
 
-Francisco da Glória Amores Sequeira, auxiliar de acção médica principal da carreira do pessoal dos serviços gerais - nomeado definitivamente, precedendo concurso, encarregado de sector, escalão 4, índice 269, do quadro de pessoal do Hospital Distrital de Lagos, aprovado pela [Portaria n.º 299/93](https://diariodarepublica.pt/dr/detalhe/portaria/299-1993-634326), de 16 de Março, ficando exonerado do lugar que ocupa à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica principal da carreira do pessoal dos serviços gerais - nomeado definitivamente, precedendo concurso, encarregado de sector, escalão 4, índice 269, do quadro de pessoal do Hospital Distrital de Lagos, aprovado pela [Portaria n.º 299/93](https://diariodarepublica.pt/dr/detalhe/portaria/299-1993-634326), de 16 de Março, ficando exonerado do lugar que ocupa à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Setembro de 2005. - O Vogal do Conselho de Administração, Tiago Botelho Martins da Silva.

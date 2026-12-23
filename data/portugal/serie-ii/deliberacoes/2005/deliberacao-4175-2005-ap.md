@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 4175/2005 - AP. - Por deliberação do conselho de administra
 
 Assistentes administrativos:
 
-Ana Cristina Morgado Rufino - 28 de Maio de 2005.
+[nome] - 28 de Maio de 2005.
 
-Vera Lúcia Guerra Nascimento Fernandes - 25 de Maio de 2005.
+[nome] - 25 de Maio de 2005.
 
-Ana Cristina Morais Nascimento - 18 de Julho de 2005.
+[nome] - [data].
 
 Técnicos de diagnóstico e terapêutica de 2.ª classe:
 
-Sofia Isabel Almeida Pimenta - 3 de Abril de 2005.
+[nome] - 3 de Abril de 2005.
 
-Susana Margarida Dinis da Graça - 27 de Abril de 2005.
+[nome] - 27 de Abril de 2005.
 
-Raquel de Oliveira Figueiredo - 1 de Maio de 2005.
+[nome] - 1 de Maio de 2005.
 
 Técnicos superiores de 2.ª classe:
 
-Tânia Alexandra Filipe Gamanho - 27 de Abril de 2005.
+[nome] - 27 de Abril de 2005.
 
-Marta Alexandra Gonçalves Correia Trindade - 21 de Maio de 2005.
+[nome] - 21 de Maio de 2005.
 
-Ana Cláudia Policarpo Simas Medeiros - 3 de Maio de 2005.
+[nome] - 3 de Maio de 2005.
 
-Andrea Colaço Pancada Neves - 3 de Maio de 2005.
+[nome] - 3 de Maio de 2005.
 
 23 de Novembro de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

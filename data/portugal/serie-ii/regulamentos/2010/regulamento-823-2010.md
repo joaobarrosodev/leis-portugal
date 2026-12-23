@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ validation:
 
 # Regulamento n.º 823/2010
 
-Doutor José Manuel Martins Ribeiro, licenciado em Direito e Presidente da Câmara Municipal de Fafe:
+Doutor [nome], licenciado em Direito e Presidente da Câmara Municipal de Fafe:
 
 Torna público, em conformidade com o disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Câmara Municipal de Fafe, em reunião ordinária realizada em 18-02-2010, sancionada pela Assembleia Municipal, em sessão ordinária realizada em 24-09-2010, deliberou aprovar o Regulamento Municipal de Urbanização e Edificação, entrando em vigor no dia imediato após a sua publicação no Diário da República.
 
@@ -1046,7 +1048,7 @@ O presente Regulamento entra em vigor no dia imediato ao da publicação no Diá
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/10/211000000/5416454175.pdf)
 
-7 - Para além dos elementos acima referidos deverão constar outros elementos do levantamento topográfico e projecto devidamente identificados. Estes deverão apresentar-se num layer iniciado com a sigla "Lev_topo", para elementos do levantamento topográfico e "Proj", para elementos relativos ao projecto, seguindo-se um nome que identifique o elemento que representa. (Exemplos: Proj_rede_rodoviaria_prevista, Proj_equipamentos_previstos, Proj_rede_telecomunicações, Proj_rede_gas, Proj_Valvulas_rede_abastecimento_agua, Proj_Camara_visita_rede_aguas_pluviais, Proj_Camara_visita_rede_saneamento, etc.).
+7 - Para além dos elementos acima referidos deverão constar outros elementos do levantamento topográfico e projecto devidamente identificados. Estes deverão apresentar-se num layer iniciado com a sigla "Lev_topo", para elementos do levantamento topográfico e "Proj", para elementos relativos ao projecto, seguindo-se um nome que identifique o elemento que representa. (Exemplos: Proj_rede_rodoviaria_prevista, Proj_equipamentos_previstos, Proj_rede_telecomunicações, Proj_rede_gas, Proj_Valvulas_rede_abastecimento_agua, [nome]_visita_rede_aguas_pluviais, [nome]_visita_rede_saneamento, etc.).
 
 8 - Os elementos deverão apresentar-se devidamente separados pelos respectivos layers, respeitando sempre o tipo de entidades (linha, ponto, polígono e texto), cor, espessura e tipo de linha.
 

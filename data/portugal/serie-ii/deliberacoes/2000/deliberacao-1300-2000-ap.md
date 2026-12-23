@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1300/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 5 de Julho de 2000:
 
-Sérgio Luís Lamy do Vale, assistente eventual de pediatria médica do Hospital de São Bernardo - Setúbal - nomeado, precedendo concurso, assistente hospitalar de pediatria médica, do quadro do Hospital de D. Estefânia, escalão 1, índice 118. A presente nomeação produz efeitos à data da posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente eventual de pediatria médica do Hospital de São Bernardo - Setúbal - nomeado, precedendo concurso, assistente hospitalar de pediatria médica, do quadro do Hospital de D. Estefânia, escalão 1, índice 118. A presente nomeação produz efeitos à data da posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Julho de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

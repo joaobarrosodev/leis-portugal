@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 763/2004 - AP. - Por deliberação do conselho de administração de 10 de Março de 2004:
 
-Maria Deolinda Freitas Pinhal de Sousa, assessora superior do ramo de laboratório do quadro de pessoal do Hospital de São José de Fafe - autorizado o regime de trabalho de horário acrescido de quarenta e duas horas semanais, escalão 1, índice 195, ao abrigo do n.º 5 do artigo 29.º do [Decreto-Lei n.º 414/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1991-344424), de 22 de Outubro, com início em 1 de Janeiro de 2004.
+[nome], assessora superior do ramo de laboratório do quadro de pessoal do Hospital de São José de Fafe - autorizado o regime de trabalho de horário acrescido de quarenta e duas horas semanais, escalão 1, índice 195, ao abrigo do n.º 5 do artigo 29.º do [Decreto-Lei n.º 414/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1991-344424), de 22 de Outubro, com início em 1 de Janeiro de 2004.
 
 17 de Março de 2004. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

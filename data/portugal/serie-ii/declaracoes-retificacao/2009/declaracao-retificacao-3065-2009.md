@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 3065/2009
 
-Por ter saído com inexactidão no aviso n.º 22 056/2009 de 30 de Novembro, publicado no Diário da República, 2.ª série, n.º 237, de 9 de Dezembro de 2009, a p. 49 663, onde se lê «Maria José Teixeira Seixas Azevedo» deve ler-se «Maria José Seixas Teixeira da Rocha».
+Por ter saído com inexactidão no aviso n.º 22 056/2009 de 30 de Novembro, publicado no Diário da República, 2.ª série, n.º 237, de 9 de Dezembro de 2009, a p. 49 663, onde se lê «[nome]» deve ler-se «[nome]».
 
 15 de Dezembro de 2009. - O Director, Manuel da Conceição Coutinho.
 

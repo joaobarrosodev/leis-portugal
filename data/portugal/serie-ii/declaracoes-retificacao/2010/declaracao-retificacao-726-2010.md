@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 726/2010
 
-No despacho n.º 6237/2010, da Escola Secundária Padre Benjamim Salgado, publicado no Diário da República, 2.ª série, n.º 68, de 8 de Abril de 2010, relativo à homologação dos contratos administrativos de serviço docente do 3.º ciclo e secundário celebrados para o ano lectivo de 2009-2010, onde se lê «Carlos Manuel da Silva Gomes» deve ler-se «Carlos Alberto da Silva Gomes» e onde se lê «Ana Sofia Campos Azevedo Campos» deve ler-se «Ana Sofia Campos Azevedo Cunha».
+No despacho n.º 6237/2010, da Escola Secundária Padre Benjamim Salgado, publicado no Diário da República, 2.ª série, n.º 68, de 8 de Abril de 2010, relativo à homologação dos contratos administrativos de serviço docente do 3.º ciclo e secundário celebrados para o ano lectivo de 2009-2010, onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «[nome]» deve ler-se «[nome]».
 
 8 de Abril de 2010. - O Director, José Alfredo Rodrigues Mendes.
 

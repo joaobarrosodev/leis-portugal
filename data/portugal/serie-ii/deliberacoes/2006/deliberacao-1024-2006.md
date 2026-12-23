@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Competências. Delegações e subdelegações
 
 a) Revogar o conteúdo da deliberação n.º 100 deste conselho administrativo;
 
-b) Delegar no capitão-de-mar-e-guerra Mário Manuel Lajoso a competência para autorizar despesas, no âmbito do Comando da Zona Marítima dos Açores:
+b) Delegar no capitão-de-mar-e-guerra [nome] a competência para autorizar despesas, no âmbito do Comando da Zona Marítima dos Açores:
 
 1) Com locação e aquisição de bens e serviços até ao limite de Euro 4987,97, de acordo com o previsto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
@@ -112,4 +114,4 @@ c) Autorizar a subdelegação da competência referida no n.º 1, alínea 1), no
 
 2 - Esta deliberação produz efeitos a partir de 18 de Maio de 2006.
 
-21 de Junho de 2006. - O Conselho Administrativo: Fernando Delfim Guimarães Tavares de Almeida, CALM, presidente - Henrique Eduardo Passaláqua de Gouveia e Melo, 2.º comandante, CMG, vogal - António Pedro Mesquita Bernardino, 1TEN AN, secretário.
+21 de Junho de 2006. - O Conselho Administrativo: [nome], CALM, presidente - [nome], 2.º comandante, CMG, vogal - [nome], 1TEN AN, secretário.

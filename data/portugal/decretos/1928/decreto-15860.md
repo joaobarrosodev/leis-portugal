@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15860-1928-588231
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15860-1928-588231
+  content_url: https://files.diariodarepublica.pt/1s/1928/08/18700/17241725.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:31:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 115b60b9843077d883434841b93ccad504ce8c707f413c304f36a6030595fd10
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:31:09Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15860
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/18700/17241725.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/18700/17241725.pdf)
+
+Tendo-se apenas executado os trabalhos preliminares para o inquérito à indústria da pesca e suas derivadas, “a que o decreto n.º 8:040, de 17 de Fevereiro do 1922, mandava proceder ;
+
+Não podendo a actual situação do Tesouro Público comportar as despesas que a realização daquele inquérito originaria;
+
+E nsando da faculdado que me confere o n.º 2.º do artigo 2.º do decreto n.º 13:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abyil de 1928, sob proposta dos Ministros. de todas as Repartições: .
+
+Hei por bem decretar, para valer como lei, o seguinte : Artigo 1.º É revogado o decreto n.º 3:040, de 17 de Fevereiro de 1922.
+
+Art. 2.º 15 dissolvida a comissão de inquérito indicada no artigo 3.º do decreto n.º 8:040, de 17 de Fevereiro de 1922, e todos os trabalhos por ela realizados sorão mandados entregar na Direcção Geral da Marinha, para serem arquivados na Direcção das Pescarias, considerando-so também exonerados todos os funcionários nomea.dos para procederem ao inquérito e comporem a referida comissão. |
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 16 de Agosto de 1928. — António Óscas DE Fragoso CARMONA — José Vicente de Freitas — José da Silva Monteiro — António de Oliveira Salazer — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimarães — Antênio Maria de Bettencourt Rodrigues—José Dias de Araújo Correia — José Bacelar Bebiano -- Duarte Pacheco— Joaquim Mendes do Amaral. ,
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

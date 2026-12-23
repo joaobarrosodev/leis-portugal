@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12826-1949-259429
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12826-1949-259429
+  content_url: https://files.diariodarepublica.pt/1s/1949/05/10700/03570357.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:09:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eeb319b4f6a98fb11313f8b74506e8f1620cb6c3e5deff9fc744d6f3fdcf8c29
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,28 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:09:36Z'
+  checked_at: '2026-12-23T14:49:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12826
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/05/10700/03570357.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/05/10700/03570357.pdf)
+
+Convindo esclarecer o disposto no n.º 6) da Portaria n.º 11:685, de 16 de Janeiro de 1947: manda o Governo da República Portuguesa, pelo Ministro da Marinha, que esse número passe a ter seguinte redacção :
+
+6) A não ser que em outros diplomas esteja determinado o contrário, não serão pagos pelos indivíduos mencionados na alínea 4) do n.º 4) os serviços requisitados pela Junta de Saúde Naval e pelos médicos dos navios, unidades e estabelecimentos de marinha para os doentes neles em tratamento. Na requisição desses serviços deverá inscrever-se a indicação «requisitado oficialmente» e quando se trate de civis deverá a requisição ser enviada por intermédio da 5.º Secção da 1.º Repartição da Direcção da, Marinha Mercante, para efeitos da obtenção da autorização superior a que se refere a alínea 4) do n.º 4), cuja concessão é da competência do Ministro da Marinha.
+
+Os serviços prestados a civis candidatos à admissão na Armada por concurso, e para efeitos deste, serão gratuitos, salvo se legislação especial determinar diversamente.
+
+Ministério da Marinha, 20 de Maio de 1949. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

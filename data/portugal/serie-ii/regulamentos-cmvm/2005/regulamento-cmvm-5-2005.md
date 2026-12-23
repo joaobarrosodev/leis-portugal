@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ O Código dos Valores Mobiliários, já em 2000, dava, aliás, indícios fortes 
 
 Por isso, tendo a CMVM competência legal para disciplinar o processo de publicação das comissões praticadas pelas entidades gestoras de mercados, dispõe-se que a publicação é antecedida de uma simples notificação prévia, para que a CMVM possa, ainda em tempo, e se for caso disso, tomar as medidas adequadas à salvaguarda dos princípios previstos no artigo 358.º do Código dos Valores Mobiliários.
 
-Aproveitou também esta Comissão a presente alteração regulamentar para reconhecer expressamente a prática actualmente instituída de comunicação à Euronext Lisbon - Sociedade Gestora de Mercados Regulamentados, S. A., das operações realizadas fora de mercado sobre instrumentos representativos de dívida pública. Esta prática tem fundamento lógico no facto de aquela entidade ter já organizado um sistema informático especificamente vocacionado para o efeito, permitindo-se, assim, igualmente a consolidação da informação relativa a operações fora de mercado.
+Aproveitou também esta Comissão a presente alteração regulamentar para reconhecer expressamente a prática actualmente instituída de comunicação à [nome] - Sociedade Gestora de Mercados Regulamentados, S. A., das operações realizadas fora de mercado sobre instrumentos representativos de dívida pública. Esta prática tem fundamento lógico no facto de aquela entidade ter já organizado um sistema informático especificamente vocacionado para o efeito, permitindo-se, assim, igualmente a consolidação da informação relativa a operações fora de mercado.
 
 O presente regulamento foi objecto de consulta pública.
 
@@ -162,7 +164,7 @@ Publicação das comissões das entidades gestoras de mercados
 
 ###### Artigo 33.º — Comunicação das operações realizadas fora de mercado sobre instrumentos representativos de dívida pública
 
-As operações realizadas fora de mercado sobre instrumentos representativos de dívida pública que se encontrem admitidos à negociação em mais de um mercado regulamentado devem ser comunicadas à Euronext Lisbon - Sociedade Gestora de Mercados Regulamentados, S. A."
+As operações realizadas fora de mercado sobre instrumentos representativos de dívida pública que se encontrem admitidos à negociação em mais de um mercado regulamentado devem ser comunicadas à [nome] - Sociedade Gestora de Mercados Regulamentados, S. A."
 
 ###### Artigo 3.º — Entrada em vigor
 

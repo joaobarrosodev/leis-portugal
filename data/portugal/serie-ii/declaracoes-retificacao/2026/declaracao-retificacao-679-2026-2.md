@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ validation:
 
 # Declaração de Retificação n.º 679/2026/2
 
-Tendo sido publicado no Diário da República, 2.ª série, n.º 137, de 17 de julho de 2026, o [Despacho (extrato) n.º 9057/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/9057-2026-1148788765), relativo à cessação da comissão de serviço de Olímpia Lopes Duarte Ribeiro, verifica-se a existência de lapsos materiais que importa retificar. Assim, procede-se à retificação do referido despacho nos seguintes termos:
+Tendo sido publicado no Diário da República, 2.ª série, n.º 137, de 17 de julho de 2026, o [Despacho (extrato) n.º 9057/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/9057-2026-1148788765), relativo à cessação da comissão de serviço de [nome], verifica-se a existência de lapsos materiais que importa retificar. Assim, procede-se à retificação do referido despacho nos seguintes termos:
 
-1 - Onde se lê «a Técnica Superior Olimpia Lopes Duarte Ribeiro foi nomeada, em comissão de serviço, para o exercício de funções neste Conselho Superior da Magistratura (CSM), pelo período de três anos, com efeitos a 01 de setembro de 2026» deve ler-se «Olímpia Lopes Duarte Ribeiro, da carreira de Oficial de Justiça, foi nomeada, em comissão de serviço, para o exercício de funções neste Conselho Superior da Magistratura (CSM), pelo período de três anos, com efeitos a 1 de setembro de 2024».
+1 - Onde se lê «a Técnica Superior [nome] foi nomeada, em comissão de serviço, para o exercício de funções neste Conselho Superior da Magistratura (CSM), pelo período de três anos, com efeitos a 01 de setembro de 2026» deve ler-se «[nome], da carreira de Oficial de Justiça, foi nomeada, em comissão de serviço, para o exercício de funções neste Conselho Superior da Magistratura (CSM), pelo período de três anos, com efeitos a 1 de setembro de 2024».
 
 2 - Consequentemente, onde se refere que o período de três anos produziria efeitos a partir de 1 de setembro de 2026, deve considerar-se que a comissão de serviço se iniciou em 1 de setembro de 2024 e que o respetivo período de três anos se completaria em 1 de setembro de 2027.
 

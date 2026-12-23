@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 171/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 247, de 23 de Dezembro de 2010, a p. 62 299, o aviso (extracto) n.º 19 067/2010, referente ao licenciado Filipe José da Silva Clemente, rectifica-se que onde se lê «do quadro da Universidade do Minho» deve ler-se «do mapa de pessoal da Universidade do Minho».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 247, de 23 de Dezembro de 2010, a p. 62 299, o aviso (extracto) n.º 19 067/2010, referente ao licenciado [nome], rectifica-se que onde se lê «do quadro da Universidade do Minho» deve ler-se «do mapa de pessoal da Universidade do Minho».
 
 11 de Janeiro de 2011. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

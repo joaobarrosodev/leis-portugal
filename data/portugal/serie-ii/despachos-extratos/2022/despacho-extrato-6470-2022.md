@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Por despachos do presidente do Instituto Politécnico de Setúbal, proferidos na
 
 De 25 de fevereiro de 2022:
 
-Cláudia Filipa Duarte Catrola Paiva, assistente convidada, a exercer funções na Escola Superior de Saúde deste Instituto Politécnico - autorizada a alteração do contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial de 55 % para 25 %, com a remuneração mensal de 276,09 (euro), correspondente ao escalão 1, índice 100, pelo período de 21/02/2022 a 15/09/2022.
+[nome], assistente convidada, a exercer funções na Escola Superior de Saúde deste Instituto Politécnico - autorizada a alteração do contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial de 55 % para 25 %, com a remuneração mensal de 276,09 (euro), correspondente ao escalão 1, índice 100, pelo período de 21/02/2022 a 15/09/2022.
 
 De 10 de março de 2022:
 
-Susana Maria Nunes da Silva Duarte Catana - autorizada, pelo período de 12/03/2022 a 11/06/2022, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial de 10 % para 20 %, com a remuneração mensal de 408,61 (euro), correspondente ao escalão 1, índice 185, para exercer funções na Escola Superior de Saúde deste Instituto Politécnico.
+[nome] - autorizada, pelo período de 12/03/2022 a 11/06/2022, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial de 10 % para 20 %, com a remuneração mensal de 408,61 (euro), correspondente ao escalão 1, índice 185, para exercer funções na Escola Superior de Saúde deste Instituto Politécnico.
 
 De 27 de março de 2022:
 
-Paula Cristina Grade Correia, professora adjunta convidada, a exercer funções na Escola Superior de Saúde deste Instituto Politécnico - autorizada a alteração do contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial de 20 % para 50 %, com a remuneração mensal de 1 021,52 (euro), correspondente ao escalão 1, índice 100, pelo período de 01/04/2022 a 31/08/2022.
+[nome], professora adjunta convidada, a exercer funções na Escola Superior de Saúde deste Instituto Politécnico - autorizada a alteração do contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial de 20 % para 50 %, com a remuneração mensal de 1 021,52 (euro), correspondente ao escalão 1, índice 100, pelo período de 01/04/2022 a 31/08/2022.
 
 11 de maio de 2022. - A Administradora, Doutora Lurdes Pedro.
 

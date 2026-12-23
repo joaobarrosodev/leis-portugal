@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Nos termos dos Estatutos do Instituto para a Conservação e Exploração da Red
 
 Assim, nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear vogal não executivo do Instituto para a Conservação e Exploração da Rede Rodoviária (ICERR) o licenciado Artur José Pontvianne Homem de Trindade.
+1 - Nomear vogal não executivo do Instituto para a Conservação e Exploração da Rede Rodoviária (ICERR) o licenciado [nome].
 
 2 - A presente resolução produz efeitos a partir de 1 de Janeiro de 2000.
 

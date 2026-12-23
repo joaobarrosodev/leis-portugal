@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Portaria n.º 1498/2003 (2.ª série). - Por portaria de 26 de Julho de 2003 do GEN CEME, foi promovido ao posto de major, nos termos do n.º 1 do artigo 134.º e da alínea c) do artigo 235.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 64.º, 237.º, alínea c), e 269.º do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, o militar:
 
-CAP ADMIL 08160367, Dorbalino dos Santos Martins.
+CAP ADMIL [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 1 de Agosto de 1985, data a partir da qual lhe são devidos os respectivos vencimentos, nos termos conjugados dos artigos 13.º, 76.º, 95.º, 104.º, n.º 3, e 116.º, n.º 1, alínea g), do EOE.
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ ADMIL 01075763, Ramiro Inácio da Rocha Martins.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ ADMIL [número], [nome].
 
 11 de Novembro de 2003. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

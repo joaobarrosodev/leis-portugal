@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Nos termos do disposto no artigo 50.º do Regulamento Académico do 1.º Ciclo d
 
 Foi promovida a publicitação do início do procedimento nos termos do artigo 98.º da [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro - Novo Código do Procedimento Administrativo.
 
-Foram ouvidos os Conselhos Pedagógico e Técnico-Científico da ESAD.CR.
+Foram ouvidos os Conselhos Pedagógico e Técnico-Científico [nome].CR.
 
 Foi ouvida a Associação de Estudantes da ESAD.CR nos termos do artigo 21.º da [Lei n.º 23/2006](https://diariodarepublica.pt/dr/detalhe/lei/23-2006-359360) de 23 de junho.
 

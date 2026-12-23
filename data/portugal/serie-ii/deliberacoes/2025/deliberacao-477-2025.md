@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Delegação de competências do conselho de administração nos diretores
 
 O Conselho de Administração (C.A.), ao abrigo da alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas (CICCOPN), homologado pela [Portaria n.º 108/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/108-2025-910702652), de 13 de março e do artigo 44.º do CPA, deliberou delegar em cada um dos Diretores, a seguir indicados:
 
-Regina Maria Ferreira de Almeida Vaz
+[nome]
 
-Rui Jorge Gonçalves Valente
+[nome]
 
 competências para, no âmbito dos respetivos centros, exercerem, nos termos da [Portaria n.º 328/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/328-2024-900516799), de 18 de dezembro (na redação dada pela [Portaria n.º 108/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/108-2025-910702652), de 13 de março), os seguintes poderes:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ validation:
 
 # Portaria n.º 1837/2001 (2.ª série)
 
-Portaria n.º 1837/2001 (2.ª série). - Pela [Portaria n.º 579/75](https://diariodarepublica.pt/dr/detalhe/portaria/579-1975-312185), de 24 de Setembro, foi expropriado a António Alberto Herédia Bandeira o prédio rústico denominado "Herdade do Vale do Rico Homem", com a área de 877,9250 ha, situado na freguesia de São Mansos, concelho de Évora, e inscrito sob o artigo matricial 1 da secção HH1. A área remanescente à reserva, entretanto atribuída, foi dividida em lotes e entregue para exploração, pelo Estado, nos termos do [Decreto-Lei n.º 158/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-1991-598767), de 26 de Abril, a diversos rendeiros.
+Portaria n.º 1837/2001 (2.ª série). - Pela [Portaria n.º 579/75](https://diariodarepublica.pt/dr/detalhe/portaria/579-1975-312185), de 24 de Setembro, foi expropriado a [nome] o prédio rústico denominado "Herdade do Vale do [nome]", com a área de 877,9250 ha, situado na freguesia de São Mansos, concelho de Évora, e inscrito sob o artigo matricial 1 da secção HH1. A área remanescente à reserva, entretanto atribuída, foi dividida em lotes e entregue para exploração, pelo Estado, nos termos do [Decreto-Lei n.º 158/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-1991-598767), de 26 de Abril, a diversos rendeiros.
 
-O anterior titular requereu a reversão de 31,6250 ha do prédio atrás citado, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, que corresponde ao lote designado por courela n.º 18, explorado pelo rendeiro Jacinto Manuel Garcia Nunes.
+O anterior titular requereu a reversão de 31,6250 ha do prédio atrás citado, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, que corresponde ao lote designado por courela n.º 18, explorado pelo rendeiro [nome].
 
 O referido rendeiro veio declarar no processo administrativo não pretender exercer o direito que lhe confere o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, declarando ainda considerar salvaguardados os seus direitos como rendeiro.
 

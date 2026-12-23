@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1087/2000 - AP. - Por deliberações de 25 de Maio de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Sérgio Miguel Martins Félix - nomeado, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnico-profissional de 1.ª classe da área de apoio à actividade estomatológica do quadro de pessoal deste Centro, com efeitos a 26 de Maio de 2000, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeado, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnico-profissional de 1.ª classe da área de apoio à actividade estomatológica do quadro de pessoal deste Centro, com efeitos a 26 de Maio de 2000, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
-Beatriz Rebelo Luís - nomeada, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnica de radiologia principal da carreira do pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, com efeitos a 26 de Maio de 2000, ficando exonerada da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeada, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnica de radiologia principal da carreira do pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, com efeitos a 26 de Maio de 2000, ficando exonerada da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
-Maria Adelaide Matias Silva Campos Ferreira - nomeada, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnica de radioterapia de 1.ª classe da carreira do pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, com efeitos a 26 de Maio de 2000, ficando exonerada da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeada, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnica de radioterapia de 1.ª classe da carreira do pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, com efeitos a 26 de Maio de 2000, ficando exonerada da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
-Maria de Jesus dos Santos Tomé, Maria da Luz Afonso Vaz Salvador e Maria Sidónia Pereira Henriques Santos - nomeadas, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnicas de análises clínicas e saúde pública de 1.ª classe da carreira do pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, com efeitos a 26 de Maio de 2000, ficando exoneradas da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome], [nome] - nomeadas, definitivamente, por urgente conveniência de serviço, em resultado de concurso, técnicas de análises clínicas e saúde pública de 1.ª classe da carreira do pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Centro, com efeitos a 26 de Maio de 2000, ficando exoneradas da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
 2 de Junho de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

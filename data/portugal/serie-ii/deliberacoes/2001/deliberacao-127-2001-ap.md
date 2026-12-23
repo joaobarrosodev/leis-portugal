@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 127/2001 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 13 de Dezembro de 2000:
 
-Jorge Manuel Alexandre Costa Correia, assistente de ortopedia - nomeado adjunto do director clínico, com efeitos a 13 de Dezembro de 2000, para o desempenho do cargo de director do bloco operatório.
+[nome], assistente de ortopedia - nomeado adjunto do director clínico, com efeitos a 13 de Dezembro de 2000, para o desempenho do cargo de director do bloco operatório.
 
 18 de Dezembro de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

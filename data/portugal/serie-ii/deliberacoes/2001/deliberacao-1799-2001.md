@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1799/2001
 
-Deliberação n.º 1799/2001. - A firma Laboratório Zimaia, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Osmodex Soro Fisiológico, solução injectável, consubstanciada na autorização com o registo n.º 9839308.
+Deliberação n.º 1799/2001. - A firma Laboratório Zimaia, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], solução injectável, consubstanciada na autorização com o registo n.º 9839308.
 
-A titular da AIM vem declarar, em sede de validação da base de dados de medicamentos do INFARMED, que deixou de ter interesse no medicamento Osmodex Soro Fisiológico, solução injectável, na apresentação de frasco para injectáveis de 500 ml.
+A titular da AIM vem declarar, em sede de validação da base de dados de medicamentos do INFARMED, que deixou de ter interesse no medicamento [nome], solução injectável, na apresentação de frasco para injectáveis de 500 ml.
 
-Assim, face ao declarado pela firma Laboratório Zimaia, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Osmodex Soro Fisiológico, solução injectável, consubstanciada no registo n.º 9839308, e anular o respectivo registo no INFARMED.
+Assim, face ao declarado pela firma Laboratório Zimaia, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], solução injectável, consubstanciada no registo n.º 9839308, e anular o respectivo registo no INFARMED.
 
 17 de Setembro de 2001. - Pelo Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

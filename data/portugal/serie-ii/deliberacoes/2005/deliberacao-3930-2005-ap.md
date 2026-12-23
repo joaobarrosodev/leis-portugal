@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3930/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 14 de Outubro de 2005:
 
-António Manuel Costa Nunes Saiago, assistente administrativo, em regime de contrato de trabalho a termo certo, no Centro de Saúde de Santa Comba Dão - autorizada a renovação do respectivo contrato, por mais três meses, com efeitos a partir de 18 de Outubro de 2005.
+[nome], assistente administrativo, em regime de contrato de trabalho a termo certo, no Centro de Saúde de Santa Comba Dão - autorizada a renovação do respectivo contrato, por mais três meses, com efeitos a partir de 18 de Outubro de 2005.
 
 14 de Novembro de 2005. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

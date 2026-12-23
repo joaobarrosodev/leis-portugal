@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 553/2001
 
-Deliberação n.º 553/2001. - Considerando o disposto no n.º 3 do artigo 26.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, e no n.º 2 do artigo 49.º dos Estatutos da Universidade, o conselho administrativo da Universidade de Coimbra, nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo, deliberou delegar na coordenadora do Centro de Iniciação Científica, Prof.ª Doutora Maria Helena Carvalho Gomes Caldeira Martins, a competência para autorizar o pagamento de despesas até ao montante de 1000 contos, através do fundo de maneio constituído, dentro das verbas orçamentadas para o desenvolvimento das actividades do referido Centro.
+Deliberação n.º 553/2001. - Considerando o disposto no n.º 3 do artigo 26.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, e no n.º 2 do artigo 49.º dos Estatutos da Universidade, o conselho administrativo da Universidade de Coimbra, nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo, deliberou delegar na coordenadora do Centro de Iniciação Científica, Prof.ª [nome], a competência para autorizar o pagamento de despesas até ao montante de 1000 contos, através do fundo de maneio constituído, dentro das verbas orçamentadas para o desenvolvimento das actividades do referido Centro.
 
 Consideram-se ratificados os actos praticados desde 20 de Fevereiro de 2001, no âmbito da presente deliberação.
 

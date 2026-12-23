@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2290,7 +2292,7 @@ e) Acompanhar o plano de monitorização da qualidade da água dos rios, fontes 
 
 f) Apoiar a gestão e o controlo das Estações de Tratamento de Águas do Município;
 
-g) Avaliar a qualidade e a quantidade de efluentes a descarregar nos colectores municipais e nas Estação de Tratamento de Aguas Residuais Municipal de Pombal e elaborar as respectivas autorizações;
+g) Avaliar a qualidade e a quantidade de efluentes a descarregar nos colectores municipais e nas Estação de Tratamento de [nome] Municipal de Pombal e elaborar as respectivas autorizações;
 
 h) Programar, executar e avaliar acções de sensibilização e educação para a poupança e preservação da água;
 

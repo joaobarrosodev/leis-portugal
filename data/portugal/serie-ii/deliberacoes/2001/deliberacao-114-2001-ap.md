@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 114/2001 - AP. - Por deliberação de 28 de Novembro de 2000 do conselho de administração do Hospital de Garcia de Orta:
 
-Gabriela Maria de Moura Alves da Silva, enfermeira graduada - autorizada a licença sem vencimento por um ano, ao abrigo do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com efeitos a partir de 18 de Dezembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada - autorizada a licença sem vencimento por um ano, ao abrigo do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com efeitos a partir de 18 de Dezembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Dezembro de 2000. - O Administrador da Área de Recursos Humanos, Carlos Viegas.

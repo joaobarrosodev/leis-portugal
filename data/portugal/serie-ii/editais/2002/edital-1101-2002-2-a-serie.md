@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 1101/2002 (2.ª série)
 
-Edital n.º 1101/2002 (2.ª série). - 1 - Torna-se público que, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto concurso documental para recrutamento de um assistente para a Escola Superior de Saúde Dr. Lopes Dias, deste Instituto, para a área científica de Enfermagem de Saúde Materna e Obstétrica.
+Edital n.º 1101/2002 (2.ª série). - 1 - Torna-se público que, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto concurso documental para recrutamento de um assistente para a Escola Superior de Saúde Dr. [nome], deste Instituto, para a área científica de Enfermagem de Saúde Materna e Obstétrica.
 
 2 - O concurso é válido apenas para o lugar mencionado, caducando com o seu preenchimento.
 
@@ -98,7 +100,7 @@ Edital n.º 1101/2002 (2.ª série). - 1 - Torna-se público que, pelo prazo de 
 
 4 - O conteúdo funcional e a remuneração são os que se encontram previstos no estatuto da carreira do pessoal docente do ensino superior politécnico para a respectiva categoria.
 
-5 - O local de trabalho é na Escola Superior de Saúde Dr. Lopes Dias, em Castelo Branco, e noutros locais onde a Escola desenvolva as suas actividades.
+5 - O local de trabalho é na Escola Superior de Saúde Dr. [nome], em Castelo Branco, e noutros locais onde a Escola desenvolva as suas actividades.
 
 6 - Os critérios de selecção e ordenação dos candidatos basear-se-ão na análise dos elementos seguintes:
 
@@ -140,16 +142,16 @@ f) Quatro exemplares do curriculum vitae detalhado e actualizado.
 
 13 - O júri do concurso tem a seguinte composição:
 
-Presidente - Professora-coordenadora Ana Maria Baptista Oliveira Dias Malva Vaz, ESALD, IPCB.
+Presidente - Professora-coordenadora [nome], ESALD, IPCB.
 
 Vogais efectivos:
 
-Professora-adjunta Maria Alice Proença Barata Garcia, ESALD, IPCB.
+Professora-adjunta [nome], ESALD, IPCB.
 
-Professora-adjunta Maria Fernanda Neto Saraiva Ribeiro Cruz, ESALD, IPCB.
+Professora-adjunta [nome], ESALD, IPCB.
 
 Vogal suplente:
 
-Professora-adjunta Maria Emília Bengala Duarte, ESALD, IPCB.
+Professora-adjunta [nome], ESALD, IPCB.
 
 27 de Setembro de 2002. - O Presidente, Válter Victorino Lemos.

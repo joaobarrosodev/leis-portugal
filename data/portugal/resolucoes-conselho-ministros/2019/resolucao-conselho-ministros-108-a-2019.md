@@ -129,7 +129,7 @@ Dados pessoais:
 
 Nome: André Moz Caldas.
 
-Data de nascimento: 24 de julho de 1982.
+Data de nascimento: [data].
 
 Habilitações académicas:
 
@@ -175,7 +175,7 @@ Dados pessoais:
 
 Nome: Alexandre Miguel da Costa Mendes da Silva Santos.
 
-Data de nascimento: 26 de agosto de 1971.
+Data de nascimento: [data].
 
 Habilitações académicas:
 
@@ -225,7 +225,7 @@ Dados pessoais:
 
 Nome: Ana de Medeiros Harlé Victorino d'Almeida.
 
-Data de nascimento: 15 de dezembro de 1978.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

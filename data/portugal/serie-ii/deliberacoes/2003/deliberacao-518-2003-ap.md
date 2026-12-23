@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,16 +90,16 @@ Ratificadas as renovações dos contratos de trabalho a termo certo, pelo perío
 
 Centro de Saúde de Arcozelo:
 
-Carla Angélica Azevedo Rocha - com início em 29 de Outubro de 2002.
+[nome] - com início em 29 de Outubro de 2002.
 
-Patrícia Isabel Matos Viegas Silva Ribeiro - com início em 29 de Outubro de 2002.
+[nome] - com início em 29 de Outubro de 2002.
 
 Centro de Saúde do Bonfim:
 
-Maria Alexandra Azevedo Proença Rodrigues Silva - com início em 22 de Outubro de 2002.
+[nome] - com início em 22 de Outubro de 2002.
 
 Centro de Saúde de Lousada:
 
-Rebeca Gonzalez Ortega - com início em 21 de Novembro de 2002.
+[nome] - com início em 21 de Novembro de 2002.
 
 7 de Abril de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

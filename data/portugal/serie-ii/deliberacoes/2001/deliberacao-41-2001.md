@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 41/2001
 
-Deliberação n.º 41/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 26 de Outubro de 2000 (acta n.º 31/CA/2000), analisada a proposta/DSIF/249, de 16 de Outubro de 2000, da Comissão de Avaliação de Transferências de Farmácias, relativa ao pedido de transferência da Farmácia Azevedo Irmão & Veiga, sita na Rua da Misericórdia, 26, em Lisboa, formulado em 17 de Dezembro de 1999, ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência conforme proposto, para a Avenida da Liberdade, 30-A, Urbanização dos Bons Dias, freguesia da Ramada, concelho de Odivelas, distrito de Lisboa, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
+Deliberação n.º 41/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 26 de Outubro de 2000 (acta n.º 31/CA/2000), analisada a proposta/DSIF/249, de 16 de Outubro de 2000, da Comissão de Avaliação de Transferências de Farmácias, relativa ao pedido de transferência da Farmácia [nome] & Veiga, sita na Rua [morada], em Lisboa, formulado em 17 de Dezembro de 1999, ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência conforme proposto, para a Avenida [morada], Urbanização dos Bons Dias, freguesia da Ramada, concelho de Odivelas, distrito de Lisboa, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
 
 5 de Dezembro de 2000. - O Vice-Presidente do Conselho de Administração, Rogério Gaspar.

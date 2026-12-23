@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Delegação de Poderes
 
-Nos termos e ao abrigo do disposto nos artigos 44.º e ss. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na mestre Neuza Marisa Marques Lopes, nomeada em regime de comissão de serviço como Coordenadora da Unidade de Transparência dos Media, com possibilidade de subdelegação, os poderes para a prática de todos os atos necessários à aplicação da [Lei n.º 78/2015](https://diariodarepublica.pt/dr/detalhe/lei/78-2015-69889523), de 29 de julho, que regula a promoção da transparência da titularidade, da gestão e dos meios de financiamento das entidades que prosseguem atividades de comunicação social, e do [Regulamento n.º 835/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/835-2020-144456439), de 2 de outubro, que estabelece as regras sobre a transparência dos principais meios de financiamento e sobre o relatório anual de governo societário das entidades que prosseguem atividades de comunicação social, nomeadamente, os necessários à receção e verificação da conformidade das comunicações ali previstas, bem como às notificações nesse âmbito necessárias.
+Nos termos e ao abrigo do disposto nos artigos 44.º e ss. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na mestre [nome], nomeada em regime de comissão de serviço como Coordenadora da Unidade de Transparência dos Media, com possibilidade de subdelegação, os poderes para a prática de todos os atos necessários à aplicação da [Lei n.º 78/2015](https://diariodarepublica.pt/dr/detalhe/lei/78-2015-69889523), de 29 de julho, que regula a promoção da transparência da titularidade, da gestão e dos meios de financiamento das entidades que prosseguem atividades de comunicação social, e do [Regulamento n.º 835/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/835-2020-144456439), de 2 de outubro, que estabelece as regras sobre a transparência dos principais meios de financiamento e sobre o relatório anual de governo societário das entidades que prosseguem atividades de comunicação social, nomeadamente, os necessários à receção e verificação da conformidade das comunicações ali previstas, bem como às notificações nesse âmbito necessárias.
 
 Esta deliberação produz efeitos a partir da presente data, sendo ratificados todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados pela delegada desde o dia 2 de maio de 2025, nos termos do disposto no artigo 164.º do Código do Procedimento Administrativo.
 

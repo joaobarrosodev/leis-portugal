@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ validation:
 
 Área urbanizável do Plano de Pormenor do Núcleo de Desenvolvimento Turístico da Boavista objeto de exceção à suspensão nos termos do n.º 4 do Artigo 199.º do Regime Jurídico dos Instrumentos de Gestão Territorial
 
-Ana Paula Fernandes Martins, Presidente da Câmara Municipal de Tavira, em cumprimento do disposto no n.º 4 e n.º 5 do artigo 199.º e no artigo 191.º da alteração do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), promovida pelo [Decreto-Lei n.º 117/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2024-901535572), de 30 de dezembro, em articulação com o artigo 56.º do Regime Jurídico das Autarquias Locais, na sua atual redação, torna público que foi aprovada na reunião de Câmara de 11 de fevereiro de 2025, a emissão da declaração que identifica e delimita a área objeto da exceção ao n.º 3 do artigo 199.º do RJIGT. Em planta é identificada a área urbanizável do Plano de Pormenor (PP) do Núcleo de Desenvolvimento Turístico (NDT) da Boavista que fica suspensa e a área que é excecionada da suspensão, salientando-se que a exceção é pontual, incidindo apenas sobre uma parte da área suspensa. Nos termos do disposto no n.º 5 do artigo 199.º do RJIGT, fica excecionada da suspensão prevista no n.º 3 do mesmo artigo, a área urbanizável do PP do NDT da Boavista identificada na planta publicada com a presente declaração por nos termos do n.º 4 do artigo 199.º do RJIGT, ter adquirido, entretanto, as características de solo urbano nos termos do RJIGT e do [Decreto Regulamentar n.º 15/2015](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2015-70055492), de 19 de agosto.
+Ana Paula Fernandes Martins, Presidente da Câmara Municipal de Tavira, em cumprimento do disposto no n.º 4 e n.º 5 do artigo 199.º e no artigo 191.º da alteração do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), promovida pelo [Decreto-Lei n.º 117/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2024-901535572), de 30 de dezembro, em articulação com o artigo 56.º do Regime Jurídico das Autarquias Locais, na sua atual redação, torna público que foi aprovada na reunião de Câmara de 11 de fevereiro de 2025, a emissão da declaração que identifica e delimita a área objeto da exceção ao n.º 3 do artigo 199.º do RJIGT. Em planta é identificada a área urbanizável do Plano de Pormenor (PP) do Núcleo de Desenvolvimento Turístico (NDT) da Boavista que fica suspensa e a área que é excecionada da suspensão, salientando-se que a exceção é pontual, incidindo apenas sobre uma parte da área suspensa. Nos termos do disposto no n.º 5 do artigo 199.º do RJIGT, fica excecionada da suspensão prevista no n.º 3 do mesmo artigo, a área urbanizável do [nome] identificada na planta publicada com a presente declaração por nos termos do n.º 4 do artigo 199.º do RJIGT, ter adquirido, entretanto, as características de solo urbano nos termos do RJIGT e do [Decreto Regulamentar n.º 15/2015](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2015-70055492), de 19 de agosto.
 
-Para efeitos de eficácia, nos termos do n.º 5 do artigo 199.º do RJIGT, procede-se à publicação da deliberação, da planta de implantação do PP do NDT da Boavista e do extrato.
+Para efeitos de eficácia, nos termos do n.º 5 do artigo 199.º do RJIGT, procede-se à publicação da deliberação, da planta de implantação do [nome] e do extrato.
 
 18 de março de 2025. - A Presidente da Câmara Municipal, Ana Paula Fernandes Martins.
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11841-1926-154255
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11841-1926-154255
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/14300/06900690.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1aa28af84a0e7b2f10d8d1be1f4b89d557d2e5540a5e2c69a6da26288ac144a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:08Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11841
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14300/06900690.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14300/06900690.pdf)
+
+Sendo indispensável reforçar algumas verbas da propsi orçamental do Ministério da Guerra para 1925-1926; é
+
+Havendo disponibilidades noutras verbas que, por dispensáveis, se podem transferir:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º São transferidas, dentro da proposta orçamental do Ministério da Guerra para o ano económico de 1925-19%6, as verbas constantes do mapa junto a êste decreto com fôrça do lei e que dêle faz parte integrante.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórga de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 29 de Junhoíde 1926. — Manuel de Oli- . veira Gomes da Costa — António Ctaro — Manuel Rodrigues Júnior — Filomeno da Câmara Melo Cabral — Jaime Afreixo — António Óscar de Fragoso Carmona — Abílio Augusto Valdês de Passos e Sousa — Armando Tumberto da Gama Ochoa — Artur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+o 0 o CC A o +. a. Crea mapa das iransterencias a quo se rerere O UCLrcio com iorça qe Ci Ucsid tala
+
+"e que dêle faz parte integrante E & Saldos a transforir Importâncias a =
+
+Bial. |
+
+24 | 420 !Bannha Vo TOM ANNDEON
+
+Too Ba mB To To TR TT do | 46º | Rancho. ... ce co LO UMUBUO |
+
+3º | 46º jBancho. ». cc cc crer 30.000$00 | o | 1:040.000$00 | º 8 q |
+
+Trausferôncias efoctuadas El 5 Importâneias os ê | a
+
+Asveiaa da enetn o hbacvcacairas ci To VR o MOD NAnNnzon
+
+E + COTÊ po TAM MT liuininação dos quartéis, guardas, des- | | |
+
+, tacamentos, diligências, ete. ... | &º | ao | 20.000$00 tor PSC CSICE Cl rs lero Lo Sannann
+
+Co 1 [040000500 Em 29 de Janho de 1926. — O Ministro da Guerra, Manuel de Oliveira Gomes da Costa.

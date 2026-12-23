@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2213934:por
 title: Portaria n.º 740-F/2012
 short_title: null
-summary: Classifica como monumentos de interesse público os edifícios do Museu e Jardim-Escola João de Deus, na Avenida Álvares
+summary: Classifica como monumentos de interesse público os edifícios do Museu e Jardim-Escola [nome], na Avenida Álvares
   Cabral, 69 e 69-A, em Lisboa, freguesia de Santa Isabel, concelho e distrito de Lisboa
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ validation:
 
 # Portaria n.º 740-F/2012
 
-O Jardim-Escola João de Deus, de Lisboa, foi fundado em 1915, seguindo-se em 1917 a inauguração do Museu João de Deus - Bibliográfico, Pedagógico e Artístico, em edifício anexo.
+O Jardim-Escola [nome], de Lisboa, foi fundado em 1915, seguindo-se em 1917 a inauguração do Museu [nome] - Bibliográfico, Pedagógico e Artístico, em edifício anexo.
 
-O projeto, da autoria do arquiteto Raul Lino, constitui um conjunto unitário composto pelos edifícios da escola e do Museu. O programa arquitetónico, sóbrio e funcional, permite conciliar no mesmo espaço o pólo educacional e o espaço museológico destinado a celebrar a memória de João de Deus, criador de um método de ensino originalmente destinado à educação das classes mais desfavorecidas, e de seu filho, o pedagogo João de Deus Ramos.
+O projeto, da autoria do arquiteto [nome], constitui um conjunto unitário composto pelos edifícios da escola e do Museu. O programa arquitetónico, sóbrio e funcional, permite conciliar no mesmo espaço o pólo educacional e o espaço museológico destinado a celebrar a memória de [nome], criador de um método de ensino originalmente destinado à educação das classes mais desfavorecidas, e de seu filho, o pedagogo [nome].
 
-A ocupação posterior do espaço envolvente pela construção de diversos anexos e da Escola Superior de Educação João de Deus não veio retirar peso simbólico ou valor arquitetónico às construções originais, que se apresentam como um exemplo relevante de equipamentos escolares do início do século XX, dando ainda testemunho dos novos conceitos pedagógicos e do voluntarismo social e cultural que levaram à sua criação.
+A ocupação posterior do espaço envolvente pela construção de diversos anexos e da Escola Superior de Educação [nome] não veio retirar peso simbólico ou valor arquitetónico às construções originais, que se apresentam como um exemplo relevante de equipamentos escolares do início do século XX, dando ainda testemunho dos novos conceitos pedagógicos e do voluntarismo social e cultural que levaram à sua criação.
 
-A classificação dos edifícios do Museu e Jardim-Escola João de Deus reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, o génio do seu criador, a sua conceção arquitetónica e urbanística e as circunstâncias suscetíveis de acarretarem diminuição ou perda da sua integridade.
+A classificação dos edifícios do Museu e Jardim-Escola [nome] reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, o génio do seu criador, a sua conceção arquitetónica e urbanística e as circunstâncias suscetíveis de acarretarem diminuição ou perda da sua integridade.
 
 A zona especial de proteção dos bens imóveis agora classificados é fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -116,7 +118,7 @@ Sob proposta dos serviços competentes, ao abrigo do disposto nos artigos 15.º,
 
 ###### Artigo único — Classificação
 
-São classificados como monumentos de interesse público os edifícios do Museu e Jardim-Escola João de Deus, na Avenida Álvares Cabral, 69 e 69-A, em Lisboa, freguesia de Santa Isabel, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
+São classificados como monumentos de interesse público os edifícios do Museu e Jardim-Escola [nome], na Avenida Álvares Cabral, 69 e 69-A, em Lisboa, freguesia de Santa Isabel, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
 
 20 de novembro de 2012. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

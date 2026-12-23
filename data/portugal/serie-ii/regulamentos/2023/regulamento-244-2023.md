@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -333,7 +335,7 @@ e) Licenças da categoria H: 300 % da taxa N de profilaxia médica.
 
 2 - As normas de utilização dos Espaços de Lazer, são as definidas no Regulamento de Funcionamento dos Centros de Estar e Bar do Pavilhão Polidesportivo, publicado na 2.ª série do Diário da República, n.º 204/2022, de 21/10 ([Regulamento n.º 1012/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/1012-2022-202511619)), sendo as taxas a aplicar, as constantes do anexo I do presente Regulamento.
 
-###### Artigo 13.º — Utilização de viatura Citroen Jumper
+###### Artigo 13.º — Utilização de viatura [nome]
 
 1 - A taxa de utilização da viatura é calculada como forma de compensação, tendo em conta o número de quilómetros percorridos.
 

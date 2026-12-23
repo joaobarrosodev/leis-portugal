@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,13 +127,13 @@ validation:
 
 A [Resolução da Assembleia da República n.º 313/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/313-2021-175595589), de 9 de dezembro, aprovou o Acordo sobre a Mobilidade entre os Estados-Membros da Comunidade dos Países de Língua Portuguesa (Acordo CPLP), assinado em Luanda, em 17 de julho de 2021, estabelecendo o quadro de cooperação em matéria de mobilidade dos cidadãos dos Estados-Membros da CPLP, e entre esses mesmos Estados, através de um sistema flexível e variável que atende às particularidades relativas a cada Estado.
 
-Pela [Lei n.º 18/2022](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), de 25 de agosto, procedeu-se à alteração do Regime Jurídico de Entrada, Permanência, Saída e Afastamento de Estrangeiros do Território Nacional, aprovado pela [Lei n.º 23/2007](https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814), de 4 de julho, com o propósito de incorporar na ordem jurídica interna os compromissos internacionais do Estado Português no âmbito do Acordo CPLP. Nesse contexto, ao acima referido Regime foi aditado o artigo 87.º-A, relativo à atribuição de uma autorização de residência em território nacional para cidadãos nacionais de países da CPLP, com a duração inicial de um ano.
+Pela [Lei n.º 18/2022](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), de 25 de agosto, procedeu-se à alteração do Regime Jurídico de Entrada, Permanência, [nome] do Território Nacional, aprovado pela [Lei n.º 23/2007](https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814), de 4 de julho, com o propósito de incorporar na ordem jurídica interna os compromissos internacionais do Estado Português no âmbito do Acordo CPLP. Nesse contexto, ao acima referido Regime foi aditado o artigo 87.º-A, relativo à atribuição de uma autorização de residência em território nacional para cidadãos nacionais de países da CPLP, com a duração inicial de um ano.
 
 A fim de dar cumprimento a esta disposição, revela-se, assim, necessário aprovar um modelo para o documento em referência, bem como definir as taxas devidas pelo respetivo procedimento de emissão.
 
 De outra parte, caberá, igualmente, atender ao artigo 24.º do Acordo CPLP e, bem assim, ao artigo 1.º do Acordo sobre Isenção de Taxas e Emolumentos Devidos à Emissão e Renovação de Autorizações de Residência para os Cidadãos da Comunidade dos Países de Língua Portuguesa entre os Estados-Membros dos países da Comunidade dos Países de Língua Portuguesa, assinado em Brasília, em 30 de julho de 2002, e aprovado pelo [Decreto n.º 37/2003](https://diariodarepublica.pt/dr/detalhe/decreto/37-2003-651729), de 30 de julho, nos termos dos quais os cidadãos dos Estados-Membros da CPLP, residentes nos outros Estados-Membros, estão isentos do pagamento de taxas e emolumentos devidos na emissão e renovação de autorizações de residência, com exceção dos custos de emissão de documentos.
 
-Assim, ao abrigo do disposto no n.º 2 do artigo 209.º do Regime Jurídico de Entrada, Permanência, Saída e Afastamento de Estrangeiros do Território Nacional, aprovado pela [Lei n.º 23/2007](https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814), de 4 de julho, na sua redação atual, e do n.º 1 do artigo 90.º do [Decreto Regulamentar n.º 84/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/84-2007-629434), de 5 de novembro, na sua redação atual, manda o Governo, pelo Ministro da Administração Interna, o seguinte:
+Assim, ao abrigo do disposto no n.º 2 do artigo 209.º do Regime Jurídico de Entrada, Permanência, [nome] do Território Nacional, aprovado pela [Lei n.º 23/2007](https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814), de 4 de julho, na sua redação atual, e do n.º 1 do artigo 90.º do [Decreto Regulamentar n.º 84/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/84-2007-629434), de 5 de novembro, na sua redação atual, manda o Governo, pelo Ministro da Administração Interna, o seguinte:
 
 ###### Artigo 1.º — Objeto
 

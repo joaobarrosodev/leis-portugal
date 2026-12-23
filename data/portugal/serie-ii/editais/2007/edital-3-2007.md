@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,11 +176,11 @@ Presidente - Prof. Doutor João Baptista da Costa Carvalho, presidente do Instit
 
 Vogais:
 
-Prof. Doutor Cândido de Oliveira, professor catedrático da Universidade do Minho.
+Prof. [nome], professor catedrático da Universidade do Minho.
 
-Prof. Doutor Jaime Rodriguez-Arana Muñoz, professor catedrático da Universidade da Coruña.
+Prof. [nome], professor catedrático da Universidade da Coruña.
 
-Prof. Doutor José Carlos Vieira de Andrade, professor catedrático da Universidade de Coimbra.
+Prof. [nome], professor catedrático da Universidade de Coimbra.
 
 14 - A apresentação das candidaturas deverá ser feita directamente no Instituto Politécnico do Cávado e do Ave em Barcelos ou enviada, por correio registado, para o seguinte endereço: Instituto Politécnico do Cávado e do Ave, concurso/IPCAESG/012006/GDD, Avenida do Dr. Sidónio Pais, 222, 4750-333 Barcelos.
 

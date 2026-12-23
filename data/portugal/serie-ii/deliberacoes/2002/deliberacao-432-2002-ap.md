@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,67 +86,67 @@ validation:
 
 Deliberação n.º 432/2002 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 17 de Janeiro de 2002, foram nomeados assistentes administrativos especialistas:
 
-Anabela Rodrigues Matias Barbosa - escalão 1.
+[nome] - escalão 1.
 
-António Fernando Freitas Batista - escalão 3.
+[nome] - escalão 3.
 
-Clarisse Magalhães Moreira Assunção Carvalho - escalão 4.
+[nome] - escalão 4.
 
-Conceição Alberta Soares Coutinho Cadinha - escalão 1.
+[nome] - escalão 1.
 
-Dialina Rosa Costa Monteiro Santos - escalão 1.
+[nome] - escalão 1.
 
-Elmano José Silva - escalão 1.
+[nome] - escalão 1.
 
-Fernanda Maria Pereira Soares Duarte - escalão 1.
+[nome] - escalão 1.
 
-Fernanda Marcos Teixeira Paiva - escalão 4.
+[nome] - escalão 4.
 
-Hélio Prudente Fontes Morais - escalão 4.
+[nome] - escalão 4.
 
-Luís Gonzaga Jesus Fernandes - escalão 3.
+[nome] - escalão 3.
 
-Maria Antónia Gomes - escalão 1.
+[nome] - escalão 1.
 
-Maria Carmo Cunha Mendes Laranjeiro Oliveira Branco - escalão 4.
+[nome] - escalão 4.
 
-Maria Carmo Pereira Soares Dias - escalão 1.
+[nome] - escalão 1.
 
-Maria Emília Ribeiro Sousa - escalão 4.
+[nome] - escalão 4.
 
-Maria Fernanda Silva Monteiro Quelhas - escalão 1.
+[nome] - escalão 1.
 
-Maria Glória Santos Pereira Oliveira - escalão 4.
+[nome] - escalão 4.
 
-Maria Helena Machado Silva Robalo Ferreira - escalão 1.
+[nome] - escalão 1.
 
-Maria Helena Soares Costa - escalão 4.
+[nome] - escalão 4.
 
-Maria Isabel Ferreira Tavares Ribeiro - escalão 1.
+[nome] - escalão 1.
 
-Maria Joaquina Gonçalves Ribeiro Pinto - escalão 1.
+[nome] - escalão 1.
 
-Maria Laura Oliveira Pinto - escalão 4.
+[nome] - escalão 4.
 
-Maria Lourdes Silva Costa Braga Oliveira - escalão 4.
+[nome] - escalão 4.
 
-Maria Luísa Paula Barroso Monteiro - escalão 1.
+[nome] - escalão 1.
 
-Maria Luísa Santos Barata - escalão 1.
+[nome] - escalão 1.
 
-Maria Manuela Fernandes Faria Meireles - escalão 1.
+[nome] - escalão 1.
 
-Maria Manuela Oliveira Silva Ferreira - escalão 1.
+[nome] - escalão 1.
 
-Maria Margarida Amorim Ferreira Vale - escalão 1.
+[nome] - escalão 1.
 
-Maria Otília Fernandes - escalão 4.
+[nome] - escalão 4.
 
-Natália Marcês Vilas Teixeira - escalão 1.
+[nome] - escalão 1.
 
-Rosa Fátima Fontes Ferreira Lino - escalão 4.
+[nome] - escalão 4.
 
-Rosa Maria Costa Silva - escalão 4.
+[nome] - escalão 4.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

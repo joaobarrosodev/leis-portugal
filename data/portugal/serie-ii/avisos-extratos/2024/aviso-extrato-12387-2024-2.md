@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,6 +99,6 @@ Abertura de procedimento concursal de seleção internacional para a contrataç�
 
 2 - A publicação integral do procedimento será efetuada na BEP (www.bep.gov.pt), no 1.º dia útil seguinte ao da publicação do presente Aviso, bem como nos sítios da Internet da Fundação para a Ciência e a Tecnologia, I. P., nas línguas portuguesa e inglesa, e do Instituto Superior de Engenharia do Porto, em www.isep.ipp.pt.
 
-21 de maio de 2024. - A Responsável da Divisão de Recursos Humanos, Joana Miranda.
+21 de maio de 2024. - A Responsável da Divisão de Recursos Humanos, [nome].
 
 317726376

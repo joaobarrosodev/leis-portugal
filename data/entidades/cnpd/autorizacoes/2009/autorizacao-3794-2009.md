@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18575
 title: Autorização da CNPD n.º 3794/2009
 short_title: null
-summary: CLAUDINO EUSÉBIO DA SILVA — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CLAUDINO EUSÉBIO DA SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 3356/07
-AUTORIZAÇÃO N.° 3794 12009 1. Claudino Eusébio da Silva veio notificar os tratamentos de videovigilância.
+AUTORIZAÇÃO N.° 3794 12009 1. [nome] veio notificar os tratamentos de videovigilância.
 (Av. do Brasil, 662 - Lisboa)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 8 câmaras no balcão, sala snack-bar e cozinha.
@@ -98,7 +98,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (*), pelo que, não se autoriza a recolha de imagens na cozinha.
 Contudo, a CNPD ressalva a possibilidade de captação de imagens nos acessos à zona supra referida. Contempla-se ainda a possibilidade de captação de imagens no interior da cozinha fora do horário normal de funcionamento do estabelecimento, isto é, em princípio, no horário nocturno.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Claudino Eusébio da Silva.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11º da Lei 67/98.

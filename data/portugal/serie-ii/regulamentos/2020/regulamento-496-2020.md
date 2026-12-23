@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,6 +148,6 @@ Os parâmetros regulatórios aprovados na [Diretiva n.º 2/2018](https://diariod
 
 A presente alteração entra em vigor no dia seguinte ao da sua publicação.
 
-12 de maio de 2020. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+12 de maio de 2020. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 313242741

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 744/2005. - Por deliberação de 12 de Maio de 2005 do conselho de administração deste Centro:
 
-Ângela Sofia Marques da Silva Carreiro e Jorge Nuno Aires Ramalhete Mota Pimenta, assistentes, ramo de laboratório, da carreira técnica superior de saúde, escalão 4, índice 140, do quadro deste Centro - promovidos a assistentes principais, ramo de laboratório, da carreira técnica superior de saúde, escalão 3, índice 145, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], assistentes, ramo de laboratório, da carreira técnica superior de saúde, escalão 4, índice 140, do quadro deste Centro - promovidos a assistentes principais, ramo de laboratório, da carreira técnica superior de saúde, escalão 3, índice 145, do quadro deste Centro, mediante prévia aprovação em concurso.
 
-Amílcar Manuel dos Santos Sismeiro, assistente graduado de urologia, da carreira médica hospital, escalão 3, índice 170, do quadro deste Centro, de nomeação definitiva - promovido a chefe de serviço de urologia, da carreira médica hospitalar, escalão 1, índice 175, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], assistente graduado de urologia, da carreira médica hospital, escalão 3, índice 170, do quadro deste Centro, de nomeação definitiva - promovido a chefe de serviço de urologia, da carreira médica hospitalar, escalão 1, índice 175, do quadro deste Centro, mediante prévia aprovação em concurso.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

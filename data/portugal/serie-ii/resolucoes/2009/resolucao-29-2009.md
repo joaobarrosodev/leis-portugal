@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -155,7 +157,7 @@ Isaura Morais, presidente da Câmara Municipal de Rio Maior;
 
 Jaime Marta Soares, presidente da Câmara Municipal de Vila Nova de Poiares;
 
-João Carlos Cunha e Silva, vice-presidente do Governo Regional da Madeira;
+[nome], vice-presidente do Governo Regional da Madeira;
 
 Joaquim Carlos Dias Valente, presidente da Câmara Municipal da Guarda;
 

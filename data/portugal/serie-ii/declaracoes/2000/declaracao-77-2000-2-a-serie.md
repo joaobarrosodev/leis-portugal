@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 77/2000 (2.ª série)
 
-Declaração n.º 77/2000 (2.ª série). - Para os devidos efeitos se publica que, em virtude de Norival David Marques de Pinho e Laurentina Cavalheiro Carreira terem apresentado desistência do lugar de técnico de 2.ª classe de análises clínicas e de saúde pública da carreira técnica de diagnóstico e terapêutica, em cujo concurso externo geral, aberto por aviso publicado no Diário da República, 2.ª série, n.º 301, de 31 de Dezembro de 1998, ficaram classificados em 8.º e 9.º lugares, respectivamente, são os mesmos retirados da lista de classificação final.
+Declaração n.º 77/2000 (2.ª série). - Para os devidos efeitos se publica que, em virtude de [nome] terem apresentado desistência do lugar de técnico de 2.ª classe de análises clínicas e de saúde pública da carreira técnica de diagnóstico e terapêutica, em cujo concurso externo geral, aberto por aviso publicado no Diário da República, 2.ª série, n.º 301, de 31 de Dezembro de 1998, ficaram classificados em 8.º e 9.º lugares, respectivamente, são os mesmos retirados da lista de classificação final.
 
 28 de Fevereiro de 2000. - (Assinatura ilegível.)

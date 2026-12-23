@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 42/2006 (2.ª série)
 
-Declaração n.º 42/2006 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 02.01.05.00/01-06.PP, em 22 de Fevereiro de 2006, o Plano de Pormenor do Parque (Estádio Mário Duarte), no município de Aveiro, ratificado pela [Resolução do Conselho de Ministros n.º 22/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-2006-683673), publicada no Diário da República, 1.ª série-B, n.º 34, de 16 de Fevereiro de 2006.
+Declaração n.º 42/2006 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 02.01.05.00/01-06.PP, em 22 de Fevereiro de 2006, o Plano de Pormenor do Parque (Estádio [nome]), no município de Aveiro, ratificado pela [Resolução do Conselho de Ministros n.º 22/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-2006-683673), publicada no Diário da República, 1.ª série-B, n.º 34, de 16 de Fevereiro de 2006.
 
 1 de Março de 2006. - Pelo Director-Geral, a Subdirectora-Geral, Isabel Moraes Cardoso.

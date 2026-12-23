@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,31 +92,31 @@ Em cumprimento do disposto do artigo 4.º da [Lei n.º 35/2014](https://diarioda
 
 | Nome | Carreira/ Categoria | Posição remuneratória | Nível remuneratório | Data de início do contrato | Data Despacho |
 | --- | --- | --- | --- | --- | --- |
-| Delfina Cristina Ribeiro Pereira Barbosa | AssTec | 1.ª | 7 | 01/06/2025 | 06/11/2025 |
-| Teresa Maria Passos Martins Pereira | AssTec | 1.ª | 7 | 01/06/2025 | 06/11/2025 |
-| Raquel Almeida Grangeia | AssTec | 1.ª | 7 | 01/06/2025 | 11/11/2025 |
-| Márcio André Lopes Silva | AssTec | 1.ª | 7 | 01/06/2025 | 13/11/2025 |
-| Leonardo Silvestre Santos Silva | AssOp | 1.ª | 5 | 02/06/2025 | 14/11/2025 |
-| Elisabete Garcia Gomes | AssTec | 1.ª | 7 | 01/07/2025 | 18/11/2025 |
-| Inês Alexandra Ramos Oliveira | AssTec | 1.ª | 7 | 01/06/2025 | 18/11/2025 |
-| Alda Vivência Barros | AssTec | 2.ª | 8 | 01/06/2025 | 19/11/2025 |
-| João André Cardoso Marques Mano de Mesquita | AssTec | 2.ª | 8 | 02/06/2025 | 19/11/2025 |
-| Fábio Jarimba Andrade | AssOp | 1.ª | 5 | 02/06/2025 | 21/11/2025 |
-| Sofia Neves Marcos | AssOp | 1.ª | 5 | 02/05/2025 | 24/11/2025 |
-| Fábio David Vasconcelos Rodrigues | AssTec | 1.ª | 7 | 01/06/2025 | 24/11/2025 |
-| Ana Isabel Lopes da Silva Pereira | AssTec | 1.ª | 7 | 02/06/2025 | 28/11/2025 |
-| Pedro Manuel da Silva Pereira | AssTec | 2.ª | 8 | 01/06/2025 | 28/11/2025 |
-| Alexandra Oliveira Ascenso Gaio Jorge | AssTec | 1.ª | 7 | 01/06/2025 | 28/11/2025 |
-| Vanda Cristina Marinha Fernandes | AssTec | 1.ª | 7 | 01/06/2025 | 02/12/2025 |
-| Joel Sousa Pontes Ribeiro de Ceita | AssOp | 1.ª | 5 | 04/11/2024 | 05/12/2025 |
-| Catarina Adelaide Pinheiro Cruz Santos | AssTec | 3.ª | 9 | 01/06/2025 | 11/12/2025 |
-| Sónia Maria dos Santos Pinto Oliveira | AssTec | 1.ª | 7 | 01/06/2025 | 11/12/2025 |
-| Daniel Filipe Pereira Rainho | AssOp | 1.ª | 5 | 19/05/2025 | 15/12/2025 |
-| Ana Luísa Duarte de Almeida Leal | AssOp | 5.ª | 9 | 19/05/2025 | 15/12/2025 |
-| Hugo José Russo Caldes | AssTec | 1.ª | 7 | 01/06/2025 | 23/12/2025 |
-| Jorge Ilídio Rocha Clemente | AssTec | 2.ª | 8 | 01/06/2025 | 05/01/2026 |
-| Ricardo Alexandre Conceição do Pomar | AssOp | 1.ª | 5 | 01/09/2025 | 05/01/2026 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 06/11/2025 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 06/11/2025 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 11/11/2025 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 13/11/2025 |
+| [nome] | AssOp | 1.ª | 5 | 02/06/2025 | 14/11/2025 |
+| [nome] | AssTec | 1.ª | 7 | 01/07/2025 | 18/11/2025 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 18/11/2025 |
+| [nome] | AssTec | 2.ª | 8 | 01/06/2025 | 19/11/2025 |
+| [nome] | AssTec | 2.ª | 8 | 02/06/2025 | 19/11/2025 |
+| [nome] | AssOp | 1.ª | 5 | 02/06/2025 | 21/11/2025 |
+| [nome] | AssOp | 1.ª | 5 | 02/05/2025 | 24/11/2025 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 24/11/2025 |
+| [nome] | AssTec | 1.ª | 7 | 02/06/2025 | 28/11/2025 |
+| [nome] | AssTec | 2.ª | 8 | 01/06/2025 | 28/11/2025 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 28/11/2025 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 02/12/2025 |
+| [nome] | AssOp | 1.ª | 5 | 04/11/2024 | 05/12/2025 |
+| [nome] | AssTec | 3.ª | 9 | 01/06/2025 | 11/12/2025 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 11/12/2025 |
+| [nome] | AssOp | 1.ª | 5 | 19/05/2025 | 15/12/2025 |
+| [nome] | AssOp | 5.ª | 9 | 19/05/2025 | 15/12/2025 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 23/12/2025 |
+| [nome] | AssTec | 2.ª | 8 | 01/06/2025 | 05/01/2026 |
+| [nome] | AssOp | 1.ª | 5 | 01/09/2025 | 05/01/2026 |
 
-12/01/2026. - O Chefe da Divisão de Pessoal Civil, Cor. Eng. Miguel Pires Rodrigues.
+12/01/2026. - O Chefe da Divisão de Pessoal Civil, Cor. Eng. [nome].
 
 319952988

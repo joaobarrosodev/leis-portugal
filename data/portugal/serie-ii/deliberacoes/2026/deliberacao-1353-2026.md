@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Finanças e Orçamento, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado José António de Oliveira Guerra da Silva, para exercer, em regime de substituição, o cargo de Diretor da Unidade de Finanças e Orçamento.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado [nome], para exercer, em regime de substituição, o cargo de Diretor da Unidade de Finanças e Orçamento.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -117,22 +119,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-José António de Oliveira Guerra da Silva, nascido a 06 de março de 1974, natural de Nacala - Moçambique.
-
-Licenciatura em Contabilidade e Auditoria - Ramo Contabilidade pelo Instituto Politécnico Autónomo concluída em 2002.
-
-Pós-graduação em Sistemas e Tecnologias de Informação pelo Instituto Superior de Economia e Gestão da Universidade de Lisboa concluída em 2007.
-
-Bacharelato em Contabilidade e Auditoria pelo Instituto Politécnico Autónomo concluído em 1998, Formação em SNC-AP pela UNILEO e INA concluída em 2019.
-
-Desde agosto 2023 Coordenador Núcleo de Gestão da Direção de Gestão de Fundos, integrada no Departamento de Gestão Financeira, em comissão de serviço.
-
-De maio de 2019 a julho 2023 Assessor do Conselho Diretivo do Instituto de Informática, IP.
-
-De dezembro de 2003 a abril de 2019 Gestor de Projetos Informáticos do Instituto de Informática, IP.
-
-De outubro de 2000 a dezembro de 2003 Consultor Sénior para a Área Financeira SAP pela CaseEdinfor, SA.
-
-De março de 1998 a outubro de 2000 Consultor SAP na Coopers & Lybrand mais tarde PricewaterhouseCoopers.
+[…]
 
 320066413

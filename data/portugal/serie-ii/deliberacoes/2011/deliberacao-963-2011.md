@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:965706:por
 title: Deliberação n.º 963/2011
 short_title: null
-summary: Designação do técnico superior Nuno Miguel Pereira Dias como membro da equipa municipal de coordenação estratégica,
-  desenvolvimento, relacionamento institucional, qualidade e inovação
+summary: Designação do técnico superior [nome] como membro da equipa municipal de coordenação estratégica, desenvolvimento,
+  relacionamento institucional, qualidade e inovação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ A Câmara Municipal de Grândola criou na sua estrutura matricial, uma equipa mu
 
 De acordo com o [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), apenas os efectivos dos serviços municipais podem integrar as equipas multidisciplinares, o que impediu a designação de alguns trabalhadores que desempenhavam funções em serviços e sectores que foram integrados na equipa multidisciplinar.
 
-Deste modo, faz-se público que, nos termos e para efeitos do disposto no artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro e por forma a assegurar o normal funcionamento da equipa multidisciplinar, a Câmara Municipal deliberou na sua reunião de 27 de Janeiro de 2011, sob proposta do Presidente, a designação de Nuno Miguel Pereira Dias - Técnico superior, como membro da Equipa Municipal de Coordenação Estratégica, Desenvolvimento, Relacionamento Institucional, Qualidade e Inovação.
+Deste modo, faz-se público que, nos termos e para efeitos do disposto no artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro e por forma a assegurar o normal funcionamento da equipa multidisciplinar, a Câmara Municipal deliberou na sua reunião de 27 de Janeiro de 2011, sob proposta do Presidente, a designação de [nome] - Técnico superior, como membro da Equipa Municipal de Coordenação Estratégica, Desenvolvimento, Relacionamento Institucional, Qualidade e Inovação.
 
 31 de Janeiro de 2011. - O Presidente da Câmara, Carlos Vicente Morais Beato.
 

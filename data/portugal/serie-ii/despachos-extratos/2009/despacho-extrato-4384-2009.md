@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3571386:por
 title: Despacho (extracto) n.º 4384/2009
 short_title: null
-summary: Despacho que autoriza o contrato por tempo indeterminado em funcões públicas como Professor Associado de Alípio Mário
-  Guedes Jorge
+summary: Despacho que autoriza o contrato por tempo indeterminado em funcões públicas como Professor Associado de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por despacho de 23 de Janeiro de 2009, do Reitor da Universidade do Porto:
 
-Doutor Alípio Mário Guedes Jorge - Professor Auxiliar, de nomeação definitiva, da Faculdade de Ciências desta Universidade, contratado por tempo indeterminado em funções públicas como Professor Associado do Departamento de Ciência de Computadores da mesma Faculdade, com efeitos a partir da data da assinatura do contrato. (Não carece de Visto do Tribunal de Contas. Não são devidos emolumentos).
+Doutor [nome] - Professor Auxiliar, de nomeação definitiva, da Faculdade de Ciências desta Universidade, contratado por tempo indeterminado em funções públicas como Professor Associado do Departamento de Ciência de Computadores da mesma Faculdade, com efeitos a partir da data da assinatura do contrato. (Não carece de Visto do Tribunal de Contas. Não são devidos emolumentos).
 
 29 de Janeiro de 2009. - O Reitor, José C. D. Marques dos Santos.

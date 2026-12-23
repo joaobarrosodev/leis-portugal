@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,21 +91,21 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 2013, ingressar no Quadro Permanente do Serviço de Medicina no posto de tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Alferes aluno, 10152106, João António da Conceição Pedro Pais - 15,49
+Alferes aluno, [número], [nome] - 15,49
 
-Alferes aluno, 12437706, Hélder Manuel Videira da Fonte - 14,45
+Alferes aluno, [número], [nome] - 14,45
 
-Alferes aluno, 11993305, Mário Jorge Vale de Campos - 14,16
+Alferes aluno, [número], [nome] - 14,16
 
-Alferes aluno, 19569605, Maria Catarina Gomes Rodrigues Ivo - 14,11
+Alferes aluno, [número], [nome] - 14,11
 
-Alferes aluno, 06333205, Sérgio Miguel Teixeira Duro - 14,10
+Alferes aluno, [número], [nome] - 14,10
 
-Alferes aluno, 19062605, António Francisco Urzal de C. Pereira Ferrão - 13,99
+Alferes aluno, [número], [nome] - 13,99
 
-Alferes aluno, 07769006, Rui Abel Dias Vieira - 13,56
+Alferes aluno, [número], [nome] - 13,56
 
-Alferes aluno, 06607304, Diana Cristina de Sousa Mesquita - 13,51
+Alferes aluno, [número], [nome] - 13,51
 
 Contam a antiguidade no posto de Alferes desde 01 de outubro de 2011.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,45 +92,45 @@ Deliberação n.º 849/2004. - Por deliberação do conselho de administração 
 
 Cessa o regime de horário acrescido, observando-se o prazo de 60 dias, conforme o previsto na parte final do n.º 5 do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, o pessoal de enfermagem abaixo indicado:
 
-Alexandra Isabel Gomes Pereira.
+[nome].
 
-Ana Paula Espírito Santo Tavares Bernardo.
+[nome].
 
-Aurora Conceição Rocha Araújo.
+[nome].
 
-Carla Manuela Pimenta Guedes.
+[nome].
 
-Edmundo Pires Rodrigues.
+[nome].
 
-Elsa Maria Duarte Lima.
+[nome].
 
-Eugénia Klironomos Popinsky.
+[nome].
 
-Fernanda Pastora Cunha Azevedo.
+[nome].
 
-Helena Cristina Castro Maia.
+[nome].
 
-Lívia Rosário Ferreira Pinto.
+[nome].
 
-Maria Celeste Vital Rodrigues.
+[nome].
 
-Maria José Oliveira Gomes Pinho Costa Nóbrega.
+[nome].
 
-Maria Madalena Fernandes C. Magalhães.
+[nome].
 
-Maria Manuela Marques B. Ferreira.
+[nome].
 
-Maria Odete Costa Monteiro.
+[nome].
 
-Martha Cristina S. Castro Rodrigues.
+[nome].
 
-Olindina Fraga Carvalho Fraga.
+[nome].
 
-Paula Cristina Rocha Dique Fernandes.
+[nome].
 
-Paula Graça Aires Gonçalves.
+[nome].
 
-Sílvia Cristina Pereira Barroso.
+[nome].
 
 (Isento de declaração de conformidade do Tribunal de Contas.)
 

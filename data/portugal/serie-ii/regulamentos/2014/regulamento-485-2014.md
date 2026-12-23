@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ Regulamento de Serviço
 
 (II) Águas Residuais Industriais: as águas residuais provenientes de qualquer tipo de atividade que não possam ser classificadas como Águas Residuais Domésticas nem sejam Águas Pluviais;
 
-(III) Aguas Residuais Urbanas: a mistura de Águas Residuais Domésticas com Águas Residuais Industriais.
+(III) [nome]: a mistura de Águas Residuais Domésticas com Águas Residuais Industriais.
 
 Águas pluviais: as águas resultantes da precipitação atmosférica caída diretamente no local ou em bacias limítrofes, bem como as provenientes de regas de jardins e as de lavagem de arruamentos, passeios, pátios e parques, desde que não contenham cargas poluentes suscetíveis de as qualificar como Águas Residuais Domésticas ou Águas Residuais Industriais,
 
@@ -200,7 +202,7 @@ Fatura: o documento comercial emitido pela Entidade Gestora onde são discrimina
 
 Fatura-recibo: o documento comercial emitido pela Entidade Gestora onde são discriminados todos os serviços por ela prestados, bem como outras taxas ou tarifas cobradas por conta e ordem da entidade titular ou do Estado, e impostos que sejam aplicáveis, sendo considerada recibo após boa cobrança;
 
-Marco de Água - equipamento para fornecimento de água para combate a incêndios instalado de forma saliente relativamente ao nível do pavimento;
+[nome] - equipamento para fornecimento de água para combate a incêndios instalado de forma saliente relativamente ao nível do pavimento;
 
 Ramal de Ligação de Águas - troço de canalização entre a conduta pública de distribuição de água e o limite da propriedade a servir ou o hidrante público a abastecer, sendo o limite entre a rede pública e a rede predial estabelecido, em regra, pela válvula de seccionamento colocada junto ao limite de propriedade;
 

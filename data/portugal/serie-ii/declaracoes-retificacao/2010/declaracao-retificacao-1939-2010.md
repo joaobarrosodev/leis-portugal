@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1939/2010
 
 Para os devidos efeitos, rectifica-se o aviso n.º 16 210/2010, publicado no Diário da República, 2.ª série, n.º 157, de 13 de Agosto de 2010, referente ao procedimento concursal de recrutamento para o preenchimento de 3 postos de trabalho de coordenador técnico da carreira geral de assistente técnico, 6 postos de trabalho na categoria de assistente técnico da carreira geral de assistente técnico, 6 postos de trabalho de encarregado operacional da carreira geral de assistente operacional e de 23 postos de trabalho de assistente operacional da carreira geral de assistente operacional do mapa de pessoal.
 
-Assim, onde se lê «[...] Procedimento concursal comum para o preenchimento de 3 postos de trabalho de coordenador técnico da carreira geral de assistente técnico, 6 postos de trabalho na categoria de assistente técnico da carreira geral de assistente técnico, 6 postos de trabalho de encarregado operacional da carreira geral de assistente operacional e 23 postos de trabalho de trabalho de assistente operacional da carreira geral de assistente operacional do mapa de pessoal [...]» deve ler-se «[...] Procedimento concursal comum para o preenchimento de 3 postos de trabalho de coordenador técnico da carreira geral de assistente técnico, 6 postos de trabalho na categoria de assistente técnico da carreira geral de assistente técnico, 6 postos de trabalho de encarregado operacional da carreira geral de assistente operacional e 49 postos de trabalho de assistente operacional da carreira geral de assistente operacional do mapa de pessoal [...]» e onde se lê «[...] Paços do Município de Gondomar, 30 de Julho de 2010. - Por Delegação do Presidente da Câmara, o Vice-Presidente, José Luís da Silva Oliveira. [...]» deve ler-se «[...] Paços do Município de Gondomar, 29 de Julho de 2010. - Por delegação do Presidente da Câmara, a Directora de Departamento, Dr.ª Maria Germana de Sousa Rocha.»
+Assim, onde se lê «[...] Procedimento concursal comum para o preenchimento de 3 postos de trabalho de coordenador técnico da carreira geral de assistente técnico, 6 postos de trabalho na categoria de assistente técnico da carreira geral de assistente técnico, 6 postos de trabalho de encarregado operacional da carreira geral de assistente operacional e 23 postos de trabalho de trabalho de assistente operacional da carreira geral de assistente operacional do mapa de pessoal [...]» deve ler-se «[...] Procedimento concursal comum para o preenchimento de 3 postos de trabalho de coordenador técnico da carreira geral de assistente técnico, 6 postos de trabalho na categoria de assistente técnico da carreira geral de assistente técnico, 6 postos de trabalho de encarregado operacional da carreira geral de assistente operacional e 49 postos de trabalho de assistente operacional da carreira geral de assistente operacional do mapa de pessoal [...]» e onde se lê «[...] Paços do Município de Gondomar, 30 de Julho de 2010. - Por Delegação do Presidente da Câmara, o Vice-Presidente, [nome]. [...]» deve ler-se «[...] Paços do Município de Gondomar, 29 de Julho de 2010. - Por delegação do Presidente da Câmara, a Directora de Departamento, Dr.ª [nome].»
 
 30 de Agosto de 2010. - Por delegação do Presidente da Câmara, a Directora de Departamento da D. R. H., Maria Germana Sousa Rocha.
 

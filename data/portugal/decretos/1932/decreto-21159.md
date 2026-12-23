@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21159-1932-524010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21159-1932-524010
+  content_url: https://files.diariodarepublica.pt/1s/1932/04/09700/07410741.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:03:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b69a059292efb09eddbfec92b5b769e4a7543074a03130a35023294d33c4b9ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:03:17Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21159
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/09700/07410741.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/09700/07410741.pdf)
+
+Considerando que a 4.º cadeira da Escola Naval (desenho e fotografia) é professada em dois anos distintos, o primeiro e o segundo do curso de marinha militar é do curso de engenheiros maquinistas navais, funcionando cada um dos anos em aulas separadas, havendo no fim de cada ano exame final da matéria nesse ano professada ;
+
+Considerando que assim se verifica inteira igualdade de circunstâncias entre a 4.º cadeira e as outras de qualquer dos cursos professados na Escola Naval e divididas em duas partes;
+
+Considerando que o despacho ministerial de 14 de Julho de 1926 assim o reconheceu, dando ao professor da 4.2 cadeira da Escola Naval o direito de receber diferença de vencimentos por acumulação de funções, provenientos da regência de duas partes da mesma cadeira;
+
+Atendendo a que a previsão das despesas da Escola Naval para o ano económico corrente foi feita entrando em linha de conta com a diferença de vencimentos a abonar ao antigo professor da 4.º cadeira, mais graduado do que o oficial que em princípio do actual ano lectivo o substitulu ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º À 4.º cadeira da Escola Naval, enunciada no artigo 3.º do decreto n.º 10:084, de 20 de Agosto de 1924, passa a intitular-se «Desenho e fotografia (1.º e 2.º parte)».
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 22 de Abril de 1982. — AnTóNIO Ôs-CAR DE FRAgoso CARMONA — Domingos Augusto Alves da Costa Oliveira— Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — Antônio Lopes Mateus — Luiz António de Magalhãis Correia — Fernando Hugusto Brancy — João Antunes Guimardis — Armindo Rodrigues Monteiro — Gustavo Cordetro Ramos — Henrique Linhares de Lima.
+
+BOIS ESCOLAS LA

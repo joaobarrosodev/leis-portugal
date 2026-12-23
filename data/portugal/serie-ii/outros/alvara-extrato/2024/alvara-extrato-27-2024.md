@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -98,17 +100,17 @@ Ordem do Mérito
 
 Grã-Cruz
 
-Embaixadora Maria Manuel Quintela Batista Durão.
+[nome].
 
-Embaixador Luís Miguel Leandro da Silva.
+[nome].
 
 Por alvará de 25 de outubro de 2024:
 
-Ordem Militar de Sant’Iago da Espada
+Ordem Militar de Sant’[nome]
 
 Comendador
 
-Professor Doutor Jan Vincents Johannessen, de nacionalidade norueguesa.
+Professor Doutor [nome], de nacionalidade norueguesa.
 
 Por alvará de 22 de outubro de 2024:
 
@@ -116,17 +118,17 @@ Ordem do Mérito
 
 Oficial
 
-Ana Catarina Abreu Lourenço de Almeida Mota.
+[nome].
 
-Ana Cecília Godinho Garcia Alves Ferreira.
+[nome].
 
-Bernardo de Almeida Pino Baptista Cardoso.
+[nome].
 
-Henrique José Salazar Delfina.
+[nome].
 
-Sebastião Namorado Rosa Viegas Ribeiro.
+[nome].
 
-Teresa Isabel de Almeida Figueiredo Canotilho.
+[nome].
 
 Por alvará de 18 de outubro de 2024:
 
@@ -134,9 +136,9 @@ Ordem Militar de Cristo
 
 Grã-Cruz
 
-Juíza Conselheira Dulce Manuel da Conceição Neto.
+Juíza Conselheira [nome].
 
-Juiz Conselheiro José Fernandes Farinha Tavares.
+Juiz Conselheiro [nome].
 
 Por alvará de 15 de outubro de 2024:
 
@@ -144,7 +146,7 @@ Ordem Militar de Avis
 
 Grande-Oficial
 
-Coronel Pedro Miguel Gomes dos Santos Franco Leandro.
+Coronel [nome].
 
 Por alvará de 14 de outubro de 2024:
 
@@ -152,7 +154,7 @@ Ordem do Infante D. Henrique
 
 Grande-Colar
 
-Copríncipe de Andorra, Monsenhor Joan Enric Vives i Sicília, de nacionalidade espanhola.
+Copríncipe de Andorra, [nome] i Sicília, de nacionalidade espanhola.
 
 Por alvará de 9 de outubro de 2024:
 
@@ -160,7 +162,7 @@ Ordem do Mérito
 
 Comendador
 
-Dr.ª Maria Isabel Beato Viegas Aldir.
+Dr.ª [nome].
 
 Por alvará de 12 de setembro de 2024:
 
@@ -168,7 +170,7 @@ Ordem da Instrução Pública
 
 Membro Honorário
 
-Escola Secundária Alves Martins.
+Escola Secundária Alves [nome].
 
 Por alvará de 30 de julho de 2024:
 
@@ -176,9 +178,9 @@ Ordem do Mérito
 
 Medalha
 
-Sargento-Ajudante Bruno Miguel Nogueira Neves Carrilho Conrado.
+Sargento-Ajudante [nome].
 
-Sargento-Ajudante Rui Miguel Silva Dias.
+Sargento-Ajudante [nome].
 
 Por alvará de 26 de julho de 2024:
 
@@ -186,9 +188,9 @@ Ordem do Mérito
 
 Comendador
 
-Mário Augusto Lopes Martins.
+[nome].
 
-Fernando Ferreira da Costa.
+[nome].
 
 Por alvará de 3 de julho de 2024:
 
@@ -198,7 +200,7 @@ Ordem do Mérito Empresarial
 
 Grã-Cruz
 
-Engenheiro Francisco João Bernardino da Silva.
+Engenheiro [nome].
 
 Por alvará de 11 de julho de 2024:
 
@@ -206,7 +208,7 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Professor Doutor Dusnan Sidjanski, de nacionalidade suíça.
+Professor Doutor [nome], de nacionalidade suíça.
 
 Por alvará de 9 de junho de 2024:
 
@@ -214,42 +216,42 @@ Ordem Militar de Avis
 
 Grã-Cruz
 
-Vice-Almirante António Manuel de Carvalho Coelho Cândido.
+Vice-Almirante [nome].
 
-Tenente-General João Manuel Lopes Nunes dos Reis.
+Tenente-General [nome].
 
-Tenente-General João Pedro Rato de Oliveira Ribeiro.
+Tenente-General [nome].
 
-Tenente-General António Carlos da Costa Nascimento.
+Tenente-General [nome].
 
 Grande-Oficial
 
-Major-General João Carlos Cabral de Almeida Loureiro Magalhães.
+Major-General [nome].
 
-Major-General António Manuel de Almeida Domingues Varregoso.
+Major-General [nome].
 
-Brigadeiro-General Rui Fernando Gonçalves Teixeira de Sousa.
+Brigadeiro-General [nome].
 
 Comendador
 
-Tenente-Coronel Duarte Nuno de Carvalho Paiva Cordeiro Dias.
+Tenente-Coronel [nome].
 
-Tenente-Coronel José Miguel Almeida Ramalho.
+Tenente-Coronel [nome].
 
-Tenente-Coronel Nelson José Mendes Rêgo
+Tenente-Coronel [nome]
 
 Oficial
 
-Major José Pedro Soares de Albergaria Santos e Paiva.
+Major [nome].
 
 Dama
 
-Capitão Rosalinda da Silva Canão.
+[nome].
 
 Cavaleiro
 
-Capitão João Miguel Rei Mateus.
+[nome].
 
-Capitão Luís Filipe da Silva Araújo.
+[nome].
 
-Capitão Gualter Márcio Lopes Medeiros.
+[nome].

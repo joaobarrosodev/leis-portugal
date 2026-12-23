@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Regulamento n.º 325/2013
 
-Em cumprimento do despacho de 11 de julho de 2013 do Doutor Paulo Pereira Vogal do Conselho Diretivo da Fundação para a Ciência e Tecnologia, I. P. publicita-se o Regulamento de Bolsas de Investigação Científica do Instituto Português do Mar e da Atmosfera, I. P. (IPMA). ao abrigo do n.º 1 do artigo 7.º do Estatuto do Bolseiro de Investigação, aprovado pela [Lei n.º 40/2004](https://diariodarepublica.pt/dr/detalhe/lei/40-2004-480705), de 18 de agosto, alterada por último pelo [Decreto-Lei n.º 89/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2013-497867).
+Em cumprimento do despacho de 11 de julho de 2013 do Doutor [nome] do Conselho Diretivo da Fundação para a Ciência e Tecnologia, I. P. publicita-se o Regulamento de Bolsas de Investigação Científica do Instituto Português do Mar e da Atmosfera, I. P. (IPMA). ao abrigo do n.º 1 do artigo 7.º do Estatuto do Bolseiro de Investigação, aprovado pela [Lei n.º 40/2004](https://diariodarepublica.pt/dr/detalhe/lei/40-2004-480705), de 18 de agosto, alterada por último pelo [Decreto-Lei n.º 89/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2013-497867).
 
 Regulamento de Bolsas de Investigação Científica
 
@@ -288,7 +290,7 @@ h) Data da celebração.
 
 2 - O IPMA deve emitir em relação aos respetivos bolseiros todos os documentos comprovativos da sua qualidade de bolseiro nos termos do Estatuto do Bolseiro de Investigação (aprovado em anexo à [Lei n.º 40/2004](https://diariodarepublica.pt/dr/detalhe/lei/40-2004-480705), de 18 de agosto, e alterado pela Lei n.º 202/2012, de 27 de agosto), bem como o presente Regulamento de Bolsas do IPMA, I. P..
 
-3 - O IPMA deve facultar ao bolseiro o contacto do núcleo de bolseiros da instituição (nucleo.bolseiros.ipma@gmail.com), para apoio e esclarecimento de dúvidas.
+3 - O IPMA deve facultar ao bolseiro o contacto do núcleo de bolseiros da instituição ([número]), para apoio e esclarecimento de dúvidas.
 
 ###### Artigo 18.º — Supervisão das Atividades
 

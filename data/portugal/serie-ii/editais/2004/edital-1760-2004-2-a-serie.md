@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,19 +258,19 @@ Equações constitutivas de elasticidade para a análise experimental de tensõe
 
 16 - A constituição do júri será a seguinte:
 
-Presidente - Doutor Paulo Alexandre Gonçalves Piloto, professor-coordenador sem agregação da Escola Superior de Tecnologia e Gestão deste Instituto.
+Presidente - Doutor [nome], professor-coordenador sem agregação da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 Vogais efectivos:
 
-Mestra Elza Maria Morais Fonseca, professora-adjunta da Escola Superior de Tecnologia e Gestão deste Instituto.
+[nome], professora-adjunta da Escola Superior de Tecnologia e Gestão deste Instituto.
 
-Mestre Aurélio Lima Araújo, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 Vogais suplentes:
 
-Mestre Valdemar Raul Ramos Garcia, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
 
-Engenheiro Luís Manuel Ribeiro Mesquita, equiparado a assistente do 1.º triénio da Escola Superior de Tecnologia e Gestão deste Instituto.
+Engenheiro [nome], equiparado a assistente do 1.º triénio da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

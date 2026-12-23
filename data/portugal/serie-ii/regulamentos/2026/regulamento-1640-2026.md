@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Regulamento de Segurança e de Utilização dos Espaços de Acesso Público do P
 
 Nota justificativa
 
-O Município de Odivelas é proprietário do Pavilhão Multiúsos de Odivelas, sito na Alameda do Porto Pinheiro, 2675-668 Odivelas no qual decorem com regularidade competições desportivas, que podem apresentar risco elevado, reduzido ou normal.
+O Município de Odivelas é proprietário do Pavilhão Multiúsos de Odivelas, sito na Alameda [morada]-668 Odivelas no qual decorem com regularidade competições desportivas, que podem apresentar risco elevado, reduzido ou normal.
 
 Constitui preocupação do Município de Odivelas eliminar qualquer forma de violência, racismo, xenofobia e intolerância nos espetáculos desportivos promovidos no Pavilhão Multiúsos de Odivelas.
 
@@ -120,7 +122,7 @@ O presente Regulamento de Segurança e de Utilização dos Espaços de Acesso P�
 
 Dispõe o n.º 2 do artigo 7.º da referida Lei, que estes regulamentos são submetidos a parecer prévio vinculativos da força de segurança territorialmente competente, da autoridade de proteção civil territorialmente competente, do Instituto Nacional de Emergência Médica, I. P. (INEM, I. P.), do proprietário do recinto, quando não é este que aprova o regulamento, e do organizador da competição desportiva.
 
-Daí que a Polícia de Segurança Pública, o Serviço Municipal de Proteção Civil de Odivelas, o Instituto Nacional de Emergência Médica, I. P. (INEM, I. P.), a Associação de Futebol de Lisboa, a Federação Portuguesa de Futebol, a Associação de Andebol de Lisboa, a Federação de Andebol de Portugal, a Associação Basquetebol Lisboa, a Federação Portuguesa de Basquetebol, a Federação Portuguesa de Corfebol, a Federação Portuguesa de Judo, a Federação Portuguesa de Jiu-Jitsu Brasileiro, a Associação de Ginástica de Lisboa, a Federação de Ginástica de Portugal, a Federação Portuguesa de Boxe e a Federação Portuguesa de Culturismo e Fitness, tenham sido convidadas a emitir parecer prévio sobre o projeto de regulamento, os quais foram devidamente considerados.
+Daí que a Polícia de Segurança Pública, o Serviço Municipal de Proteção Civil de Odivelas, o Instituto Nacional de Emergência Médica, I. P. (INEM, I. P.), a Associação de Futebol de Lisboa, a Federação Portuguesa de Futebol, a Associação de Andebol de Lisboa, a Federação de Andebol de Portugal, a Associação Basquetebol Lisboa, a Federação Portuguesa de Basquetebol, a Federação Portuguesa de Corfebol, a Federação Portuguesa de Judo, a Federação Portuguesa de [nome], a Associação de Ginástica de Lisboa, a Federação de Ginástica de Portugal, a Federação Portuguesa de Boxe e a Federação Portuguesa de Culturismo e Fitness, tenham sido convidadas a emitir parecer prévio sobre o projeto de regulamento, os quais foram devidamente considerados.
 
 Todos os utilizadores do Pavilhão Multiúsos de Odivelas, devem dar total cumprimento ao presente Regulamento.
 
@@ -132,7 +134,7 @@ O presente regulamento produz efeitos externos.
 
 1 - O presente Regulamento é elaborado ao abrigo da [Lei n.º 39/2009](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), de 30 de julho, alterada e republicada pela [Lei n.º 40/2023](https://diariodarepublica.pt/dr/detalhe/lei/40-2023-217571940), de 10 de agosto.
 
-2 - O presente regulamento estabelece o regime de segurança e de utilização dos espaços de acesso público do Pavilhão Multiúsos de Odivelas sito na Alameda do Porto Pinheiro, 2675-668 Odivelas (doravante abreviadamente designado por “Recinto”).
+2 - O presente regulamento estabelece o regime de segurança e de utilização dos espaços de acesso público do Pavilhão Multiúsos de Odivelas sito na Alameda [morada]-668 Odivelas (doravante abreviadamente designado por “Recinto”).
 
 ###### Artigo 2.º — Âmbito
 
@@ -228,7 +230,7 @@ Lugares PMC: Área de estacionamento composta por dois lugares reservados a visi
 
 ###### Artigo 6.º — Identificação do recinto desportivo
 
-É abrangido pelo presente regulamento o recinto desportivo do Pavilhão Multiúsos de Odivelas, sito na Alameda do Porto Pinheiro, 2675-668 Odivelas, (38.º 47’ 25’’ N - 9.º 11’ 13’’ W) que permite a realização de competições desportivas nas modalidades de Futsal, Andebol, Basquetebol, Corfebol, Judo, Jiu-Jitsu, Ginástica, Kickboxing, Boxe e Culturismo, e que ocorrem na nave principal com uma lotação de 2 007 lugares sentados.
+É abrangido pelo presente regulamento o recinto desportivo do Pavilhão Multiúsos de Odivelas, sito na Alameda [morada]-668 Odivelas, (38.º 47’ 25’’ N - 9.º 11’ 13’’ W) que permite a realização de competições desportivas nas modalidades de Futsal, Andebol, Basquetebol, Corfebol, Judo, Jiu-Jitsu, Ginástica, Kickboxing, Boxe e Culturismo, e que ocorrem na nave principal com uma lotação de 2 007 lugares sentados.
 
 ###### Artigo 7.º — Área
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Por ter sido publicado com inexatidão o Despacho n.º 184/2023, no Diário da R
 
 «Vogais Efetivos:
 
-Filipe José de Oliveira Frescata e Marques Montargil, Professor Coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
+[nome], Professor Coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
 
-Paula do Espírito Santo, Professora Associada com Agregação do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
+[nome], Professora Associada com Agregação do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
 
-Maria da Graça Índias Cordeiro, Professora Associada com Agregação do ISCTE - Instituto Universitário de Lisboa;
+[nome], Professora Associada com Agregação do ISCTE - Instituto Universitário de Lisboa;
 
-Filomena de Almeida Paiva Silvano, Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+[nome], Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Sandra Marisa Lopes Miranda, Professora Coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa0
+[nome], Professora Coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa0
 
 deve ler-se:
 
 «Vogais Efetivos:
 
-Filipe José de Oliveira Frescata e Marques Montargil, professor coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
+[nome], professor coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
 
-Paula do Espírito Santo, professora associada com agregação do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
+[nome], professora associada com agregação do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
 
-Maria da Graça Índias Cordeiro, professora associada com agregação do ISCTE - Instituto Universitário de Lisboa;
+[nome], professora associada com agregação do ISCTE - Instituto Universitário de Lisboa;
 
-Filomena de Almeida Paiva Silvano, professora associada com agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
+[nome], professora associada com agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
 
 4.01.2023. - O Presidente do IPL, Prof. Doutor Elmano da Fonseca Margato.
 

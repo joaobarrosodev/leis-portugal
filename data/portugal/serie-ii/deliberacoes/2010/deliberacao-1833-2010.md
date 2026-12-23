@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2177456:por
 title: Deliberação n.º 1833/2010
 short_title: null
-summary: Delegação de poderes no vogal do conselho de administração Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro
+summary: Delegação de poderes no vogal do conselho de administração Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1833/2010
 
-Ao abrigo do n.º 1 do artigo 27.º dos Estatutos do ICP - Autoridade Nacional de Comunicações (ICP - ANACOM), publicados em anexo ao [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de Dezembro, e dos artigos 35.º a 40.º do Código de Procedimento Administrativo, o Conselho de Administração, na sua reunião de 23 de Setembro de 2010, delibera delegar no vogal do conselho de administração Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro os poderes necessários para:
+Ao abrigo do n.º 1 do artigo 27.º dos Estatutos do ICP - Autoridade Nacional de Comunicações (ICP - ANACOM), publicados em anexo ao [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de Dezembro, e dos artigos 35.º a 40.º do Código de Procedimento Administrativo, o Conselho de Administração, na sua reunião de 23 de Setembro de 2010, delibera delegar no vogal do conselho de administração Prof. [nome] os poderes necessários para:
 
 1 - Analisar e, tendo em conta os contributos de todas as unidades orgânicas do ICPANACOM envolvidas, promover a extinção das seguintes obrigações de envio regular de informação, por se terem tornado desnecessárias, obsoletas ou redundantes:
 
@@ -100,7 +102,7 @@ d) Indicadores do FWA;
 
 e) Indicadores dos serviços 761 e 762;
 
-f) Indicadores de Qualidade de Serviço e utilização da Rede X.25 e indicadores de Actividade relativos aos serviços X.25, X.28, Frame Relay e Comércio Electrónico;
+f) Indicadores de Qualidade de Serviço e utilização da Rede X.25 e indicadores de Actividade relativos aos serviços X.25, X.28, [nome];
 
 g) Alguns indicadores retalhistas do Questionário PMS dos "serviços de retalho e interligação fixos", nomeadamente os referentes a 2.4 Ofertas.
 
@@ -126,6 +128,6 @@ d) Informação estatística sobre tráfego (volume e o perfil de tráfego de ac
 
 A presente deliberação produz efeitos a partir da data da sua publicação, considerando-se ratificados todos os actos entretanto praticados que se incluam no âmbito desta delegação de poderes.
 
-Data: 23 de Setembro de 2010. - Nome: José Amado da Silva, cargo: Presidente do Conselho de Administração.
+Data: 23 de Setembro de 2010. - Nome: [nome], cargo: Presidente do Conselho de Administração.
 
 203763911

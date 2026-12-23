@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:46702
 title: Autorização da CNPD n.º 6516/2012
 short_title: null
-summary: 'Alice Murteira Morgado — Recolha e tratamento de dados no âmbito de uma investigação de doutoramento em Psicologia
-  do Desenvolvimento, pela Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra intitulada: "O fenómento
-  anti-social: Variáveis para a construç…'
+summary: '[nome] — Recolha e tratamento de dados no âmbito de uma investigação de doutoramento em Psicologia do Desenvolvimento,
+  pela Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra intitulada: "O fenómento anti-social:
+  Variáveis para a construç…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Alice Murteira Morgado'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 6516 12012
 I. Do Pedido
-Alice Murteira Morgado, no âmbito da sua Tese de Doutoramento, notificou à CNPD erational de dados pessense com e finaldado de claborar construção de um modelo desenvolvimental explicativo".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD erational de dados pessense com e finaldado de claborar construção de um modelo desenvolvimental explicativo".
 Serão incluídos no estudo dois grupos, um dos quais composto por alunos da população em geral que frequentem o ensino básico e secundário entre o 5.° e o 12.º anos e o outro composto por jovens internados em centros educativos. Será ainda pedido aos pais dos alunos que preencham um questionário
 A participação no estudo consiste na aplicação de alguns questionários sobre variáveis como maturidade psicossocial, relações familiares, autoconceito, personalidade, nível intelectual, nível socioeconómico e género.
 Os dados pessoais que a investigadora pretende recolher dos encarregados de educação são: grau de parentesco com o educando, idade, sexo, profissão, habilitações literárias, área de residência, naturalidade, nacionalidade, estado civil, n.° de elementos do agregado familiar, grau de parentesco dos elementos do agregado familiar, reprovações escolares, dificuldades de aprendizagem do educando, preocupação com os seus comportamentos e avaliação do seu comportamento.
@@ -121,7 +121,7 @@ Porque haverá recolha de dados de menores, terá de haver consentimento a prest
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Alice Murteira Morgado
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

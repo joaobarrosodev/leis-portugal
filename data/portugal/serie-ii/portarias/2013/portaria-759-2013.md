@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), e de acordo com o estipulado no n.º 1 do artigo 167.º, ingressar na categoria de oficial, no posto de subtenente da classe do Serviço Técnico, a contar de 01 de outubro de 2013, de acordo com o artigo 213.º do mesmo estatuto, os seguintes militares:
 
-9812804, 1MAR FZ Filipe Alexandre Ribeiro Marques
+[número], 1MAR FZ [nome]
 
-9333605, 1MAR U António Eduardo Lopes Ferreira de Oliveira Bandeiras
+[número], 1MAR U [nome]
 
-9335005, 1MAR MS Priscila Maria Graça da Silva
+[número], 1MAR MS [nome]
 
-9823306, 2MAR FZ Miguel Ângelo Araújo Ferreira
+[número], 2MAR FZ [nome]
 
 O ingresso produz efeitos remuneratórios a contar de 01 de outubro de 2013, data a partir da qual lhes conta a respetiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estes militares, uma vez ingressados e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9105006 subtenente da classe do Serviço Técnico Pedro Aníbal Viegas Soares d'Albergaria Rodrigues.
+Estes militares, uma vez ingressados e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] subtenente da classe do Serviço Técnico [nome].
 
 30-10-2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

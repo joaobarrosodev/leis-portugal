@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,46 +88,46 @@ Deliberação n.º 2093/2002 - AP. - Por deliberação do conselho de administra
 
 Enfermeiras especialistas:
 
-Alexandrina Miquelina Moreno.
+[nome].
 
-Maria Luísa Leitão Cunha Rego.
+[nome].
 
 Enfermeiras graduadas:
 
-Alice Oliveira Tabanês Coelho.
+[nome].
 
-Clarisse Monteiro Gomes.
+[nome].
 
-Fausta Assunção Castro.
+[nome].
 
-Filomena Maria Ribeiro Lima Coimbra.
+[nome].
 
-Margarida Lúcia Guerreiro Gonçalves Lopes.
+[nome].
 
-Maria Clara Nunes Ginja Barreiro.
+[nome].
 
-Maria Glória Pinheiro Gonçalves Trindade.
+[nome].
 
-Maria José Cosme Domingues Cotta.
+[nome].
 
-Maria Luísa Salvador Evaristo Santa.
+[nome].
 
-Maria Luísa Sequeira Sá Meneses Umbelina.
+[nome].
 
-Maria Manuela Lopes Garcia.
+[nome].
 
-Natália de Jesus Sousa Ferreira.
+[nome].
 
-Olga Maria Rodrigues Costa Cardoso.
+[nome].
 
-Rosinda Martins Oliveira.
+[nome].
 
-Silvina Damásia Corrêa Pinheiro Silva.
+[nome].
 
 Enfermeiras:
 
-Geórgia Irene Sequeira.
+[nome].
 
-Maria Joana Paulo Quimpolo.
+[nome].
 
 18 de Setembro de 2002. - O Administrador-Delegado, Leonel Rodrigues.

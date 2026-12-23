@@ -140,7 +140,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos denominados «Cevadais» e «Courela das Estacas», sitos na freguesia de São João Batista, município de Campo Maior, com uma área de 531,14 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Francisco Luís Pinheiro Caldeira, entidade equiparada a pessoa colectiva com o n.º 803920040 e sede na Avenida da Liberdade, 1, Campo Maior, a zona de caça turística da Herdade de Cevadais (processo n.º 2571-DGF.)
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade de Cevadais (processo n.º 2571-DGF.)
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado á confirmação do bom e adequado funcionamento das instalações destinadas a pavilhão de caça, já que as mesmas estão prontas para serem utilizadas pelos caçadores, e à legalização do alojamento proposto.
 

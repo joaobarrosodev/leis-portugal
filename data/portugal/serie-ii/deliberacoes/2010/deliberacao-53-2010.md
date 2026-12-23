@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Deliberação n.º 53/2010
 
-O Conselho de Gestão da Faculdade de Ciências da Universidade de Lisboa reuniu no dia 7 de Novembro de 2009, com as presenças do Director, Prof. Doutor José Manuel Pinto Paixão, que presidiu, e dos vogais, Doutor António Sá Fonseca, Subdirector, e Licenciada Ana Bela Rocha, Secretária-coordenadora.
+O Conselho de Gestão da Faculdade de Ciências da Universidade de Lisboa reuniu no dia 7 de Novembro de 2009, com as presenças do Director, Prof. Doutor José Manuel Pinto Paixão, que presidiu, e dos vogais, Doutor [nome], Subdirector, e Licenciada [nome], Secretária-coordenadora.
 
 Ao abrigo dos artigos n.º 45.º a 47.º dos Estatutos da Faculdade de Ciências da Universidade de Lisboa (FCUL), publicados em anexo ao [Despacho n.º 4642/2009](https://diariodarepublica.pt/dr/detalhe/despacho/4642-2009-2662398), do Reitor da Universidade de Lisboa, no Diário da República, 2.ª série, n.º 26, de 6 de Fevereiro de 2009, e no gozo da autonomia administrativa e financeira determinada e delimitada pelos artigos n.º 110.º e 111.º do Regime Jurídico das Instituições de Ensino Superior (RJIES) estabelecido pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e pelos Estatutos da Universidade de Lisboa, o Conselho de Gestão da Faculdade de Ciências da Universidade de Lisboa deliberou o seguinte:
 

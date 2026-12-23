@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,42 +133,10 @@ k) Unidade de Gestão de Recursos, abreviadamente designada por UGR.
 
 A presente deliberação produz efeitos a partir de 1 de outubro de 2024.
 
-19 de novembro de 2024. - Pela Comissão Diretiva do COMPETE 2030, o Presidente, Nuno André Oliveira Mangas Pereira.
+19 de novembro de 2024. - Pela Comissão Diretiva do COMPETE 2030, o Presidente, [nome].
 
-## ANEXO — Nota Curricular de Ana Margarida Vieira Mouraz
+## ANEXO — Nota Curricular de [nome]
 
-I - Dados pessoais
-
-Nome: Ana Margarida Vieira Mouraz.
-
-Data de Nascimento: 21 de junho de 1969.
-
-II - Habilitações académicas
-
-Mestrado em Gestão e Estratégia Industrial pelo Instituto Superior de Economia e Gestão (ISEG) da Universidade Técnica de Lisboa (UTL).
-
-Licenciatura em Gestão pelo Instituto Superior de Economia e Gestão (ISEG) da Universidade Técnica de Lisboa (UTL).
-
-III - Atividade profissional
-
-Desde 1 de abril de 2024 - Coordenadora de Equipa de Projeto da Unidade de Coordenação e Apoio Comissão Diretiva do Programa Temático Inovação e Transição Digital - COMPETE 2030;
-
-De 15 maio de 2023 a 31 de março de 2024 - Técnica Especialista no Gabinete da Ministra da Coesão territorial do XXIII Governo Constitucional;
-
-De 2015 a 2023 - Técnica Superior da Unidade de Avaliação e Monitorização Estratégica da Agência para o Desenvolvimento e Coesão, I. P. (AD&C);
-
-De 2014 a 2015 - Técnica Especialista no Gabinete do Secretário de Estado do Desenvolvimento Regional do XIX e XX Governos Constitucionais;
-
-De 2013 a 2014 - Técnica Superior da Unidade de Apoio à Gestão dos Programas do Instituto Financeiro para o Desenvolvimento Regional, I. P. (IFDR);
-
-De 2008 a 2012 - Secretária Técnica da área Conhecimento e Desenvolvimento Tecnológico da Autoridade de Gestão do Programa Operacional Fatores de Competitividade (POCI);
-
-De 2005 a 2008: Técnica Superior do Gabinete de Gestão do Programa de Incentivos à Modernização da Economia (PRIME);
-
-Em 2004 - Diretora da área de Programas em Investimento da Agência de Inovação, S. A. (AdI);
-
-De 2002 a 2004 - Coordenadora Operacional do Gabinete de Coordenação da Inovação Tecnológica do Programa de Incentivos à Modernização da Economia (PRIME);
-
-De 1998 a 2001 - Técnica Superior do Centro de Gestão de Tecnologia e de Inovação do Instituto Nacional de Engenharia e Tecnologia Industrial (INETI/CEGTI) na área da gestão dos apoios à Investigação e Desenvolvimento, integrados nos Programas SINDEPEDIP, PRATIC e PRODIBETA, e à «Demonstração e disseminação de novas formas de produção, conversão e utilização de energia» do Programa Energia.
+[…]
 
 318372934

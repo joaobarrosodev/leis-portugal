@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2025/2004 - AP. - Por deliberação do conselho de administração de 12 de Agosto de 2004:
 
-Alexandra Sofia Pinto da Silva Rodrigues, enfermeira, e Maria Fernanda Jesus Santos Fonseca Dias, enfermeira graduada - autorizadas a acumular funções privadas.
+[nome], enfermeira, e [nome], enfermeira graduada - autorizadas a acumular funções privadas.
 
 13 de Setembro de 2004. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

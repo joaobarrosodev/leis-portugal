@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,13 +124,13 @@ f) Certificado de habilitações.
 
 8 - O júri que apreciará as candidaturas terá a seguinte constituição:
 
-Presidente - Professor-coordenador do ISCAC José Manuel de Matos Carvalho.
+Presidente - Professor-coordenador do [nome].
 
 Vogais:
 
-Professor-coordenador do ISCAC Doutor José Joaquim Marques de Almeida.
+Professor-coordenador do [nome].
 
-Professor-adjunto do ISCAC Adélio Alferes Saraiva.
+Professor-adjunto do [nome].
 
 9 - Do curriculum vitae deverão constar:
 

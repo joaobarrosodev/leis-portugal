@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9931-1924-549210
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9931-1924-549210
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/16300/10091009.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:41:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 25fe00cb1a8d027cd332484c5a7d7de2be15105613f3ec5c6330dcd737896cb9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:41:15Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9931
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/16300/10091009.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/16300/10091009.pdf)
+
+Convindo tornar mais extensa a faculdade da venda da pólvora do Estado, a bem dos interôsses da Fazenda Nacional: hei por bem, sob proposta do Ministro da Guerra, aprovar e mandar pôr em execução à seguinte substituição do artigo 2.º do regulamento para a venda da pólvora do Estado, a qual faz parte dêste decreto.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 22 de Julho de 1924. — ManugL TerxEIRA: Gomes —: Ernesto Maria Pieira da Rocha.
+
+Substituição do artigo 2.º do regulamento para a venda de pólvora do Estado publicado pelo decreto n.º 8:193, de 142 de Junho de 1922
+
+Artigo 2.º Os depósitos de abastecimento têm principalmente por fim fornecer aos estanqueiros das localidades próximas as pólvoras que requisitem, podendo contado os encarregados nas localidades, ou bairros de Lisboa é Pôrto, onde não haja estanqueiros habilitados vender a retalho nas mesmas condições dos estanqueiros.
+
+Lisboa, 22 de Julho de 1924. — O Ministro da Guerra, Ernesto Maria Vieira da Rocha.
+
+——— Dec» — —

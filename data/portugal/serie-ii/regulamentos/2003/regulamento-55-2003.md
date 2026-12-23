@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 55/2003
 
-Regulamento n.º 55/2003. - A publicação do [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), de 26 de Abril, consagrou a entrada em vigor do novo Estatuto da Câmara dos Solicitadores, o qual, entre outras e significativas inovações, prevê e normativa a figura do solicitador de execução, a qual se encontra prevista no [Decreto-Lei n.º 38/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944), de 8 de Março.
+Regulamento n.º 55/2003. - A publicação do [Decreto-Lei n.º 88/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2003-240647), de 26 de Abril, consagrou a entrada em vigor do novo Estatuto da Câmara dos Solicitadores, o qual, entre outras e significativas inovações, prevê e normativa a figura do solicitador de execução, a qual se encontra prevista no [Decreto-Lei n.º [número]](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944), de 8 de Março.
 
 No seguimento da referida publicação, é da responsabilidade da Câmara dos Solicitadores a elaboração dos regulamentos que melhor definirão o normativo estipulado no Estatuto.
 

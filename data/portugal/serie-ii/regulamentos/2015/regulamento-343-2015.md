@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,7 +208,7 @@ O GIM tem por missão a gestão, manutenção e desenvolvimento das infraestrutu
 
 1 - Considera-se Utilizador o indivíduo que pertencendo ou não ao Mapa de Pessoal da Câmara Municipal de Ílhavo, possui autorização para aceder aos sistemas informáticos da entidade. Para aceder ao sistema informático, o utilizador necessita de um username, relacionado com o seu nome e por uma password.
 
-2 - Estas Contas são indispensáveis para o acesso aos principais serviços em rede, sendo atribuídas pelo GIM, a pedido do respetivo superior hierárquico e depois de avaliada a sua necessidade pelo responsável do GIM. Com esse acesso é permitido a utilização de uma Intranet que contem um e-mail interno, que será identificado pelo username@cmilhavo.ad
+2 - Estas Contas são indispensáveis para o acesso aos principais serviços em rede, sendo atribuídas pelo GIM, a pedido do respetivo superior hierárquico e depois de avaliada a sua necessidade pelo responsável do GIM. Com esse acesso é permitido a utilização de uma Intranet que contem um e-mail interno, que será identificado pelo [número]
 
 3 - Se o utilizador pretender ter um e-mail externo da classe username@cm-ilhavo.pt, deverá efetuar o pedido ao seu chefe que o fará chegar ao Presidente da Câmara Municipal, dando o Presidente deferimento ou não, a essa solicitação.
 

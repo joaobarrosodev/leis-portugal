@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 925/2006
 
-Por deliberação do conselho de administração deste Hospital de 7 de Junho de 2006, Nídia Maria Nascimento Dionísio, técnica de 1.ª classe de análises clínicas e de saúde pública da carreira técnica de diagnóstico e terapêutica do quadro deste Hospital, cessa o regime de horário acrescido, com efeitos a partir de 1 de Julho de 2006.
+Por deliberação do conselho de administração deste Hospital de 7 de Junho de 2006, [nome], técnica de 1.ª classe de análises clínicas e de saúde pública da carreira técnica de diagnóstico e terapêutica do quadro deste Hospital, cessa o regime de horário acrescido, com efeitos a partir de 1 de Julho de 2006.
 
 9 de Junho de 2006. - O Vogal Executivo do Conselho de Administração, Eusébio Pacheco.

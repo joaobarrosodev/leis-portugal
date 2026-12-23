@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 687/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 245, de 21 de Dezembro de 2009, a p. 51406, o despacho n.º 27296/2009, rectifica-se que onde se lê «Maria José Cabrita Franco» deve ler-se «Maria José Cabrita Bento Franco».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 245, de 21 de Dezembro de 2009, a p. [número], o despacho n.º 27296/2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 4 de Abril de 2011. - O Presidente do Conselho Directivo, Jaime Melo Baptista.
 

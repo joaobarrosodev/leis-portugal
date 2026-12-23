@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 954/2022
 
-Na sequência da publicação do [Aviso n.º 20404/2022](https://diariodarepublica.pt/dr/detalhe/aviso/20404-2022-202641460), publicado no Diário da República, 2.ª série, n.º 206, de 25 de outubro de 2022, com a conclusão com sucesso do período experimental da trabalhadora Ana Patrícia Cosme Santos, no âmbito do procedimento concursal com a referência PCC 11/2019, publica-se o seguinte aviso retificativo.
+Na sequência da publicação do [Aviso n.º 20404/2022](https://diariodarepublica.pt/dr/detalhe/aviso/20404-2022-202641460), publicado no Diário da República, 2.ª série, n.º 206, de 25 de outubro de 2022, com a conclusão com sucesso do período experimental da trabalhadora [nome], no âmbito do procedimento concursal com a referência PCC 11/2019, publica-se o seguinte aviso retificativo.
 
 Assim, onde se lê «tendo-lhe sido atribuída a classificação final de 16,27 valores.» deve ler-se «tendo-lhe sido atribuída a classificação final de 17,97 valores.».
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -606,7 +608,7 @@ Tedos (Segunda Via Alvará) = tme x (vhtn + vhie) + ct
 
 Tedos = 0,17 x (10,03 + 6,13) + 0,03 = 2,77 (aproximadamente) 3,00 (euro)
 
-1.2 - Canecas Sábado de Aleluia:
+1.2 - [nome]:
 
 Tedos (Segunda Via Alvará) = tme x (vhtn + vhie) + ct
 

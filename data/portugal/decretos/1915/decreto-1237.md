@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1237-1915-215490
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1237-1915-215490
+  content_url: https://files.diariodarepublica.pt/1s/1915/01/00100/00060006.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:29:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb1300fb6d695e293b2c9078175cddbefe5fab0b168ded58b7863817a7c742cf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:29:10Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1237
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/00100/00060006.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/00100/00060006.pdf)
+
+Não sendo suficiente, atentas as diferenças cambiais, a verba de 200470 destinada, no presente ano económico de 1914-1915, ao pagamento da cota de 1:000 francos com que o Govêrno Português, pelo Ministério do Fomento, subscreve anualmente para a Associação Internacional do Frio;
+
+Tornando-se, portanto, necessário reforçar essa dotação com a quantia de 79530; e
+
+Havendo disponibilidades na verba de 1.000$, inscrita no respectivo orçamento para despesas imprevistas e outros encargos da Direcção Geral da Agricultura:
+
+Hei por bem, sob proposta do Ministro do Fomento, com fundamento no n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, e ouvido o Conselho de Ministros, decretar que dentro do capítulo 3.º do orçamento que vigora no actual ano económico, para o mencionado Ministério, seja transferida do artigo 47.º para o artigo 46.º a referida quantia de 79230.
+
+Êste decreto será, antes de publicado no Diário do Govêrno, registado na Direcção Geral da Contabilidade Pública, em harmonia com o preceituado no mesmo n.º 5.º do artigo 25.º da citada lei.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim q tenham entendido e façam executar. Dado nos Paços do Govêrno da República, em 19 de Dezembro de 1914 e publicado em 2 de Janeiro de 1915. — Manuel de Arriaga— Vitor Eugo de Azevedo Coutinho — Alexandre Braga — Alvaro de Castro — Joaquim Basílio Cerveira e Sousa de Albuquerque e Castro — Augusto Soares — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Frederico António Ferreira de Simas.
+
+(Registado na Direcção Geral da Contabilidade Pública, em 29 de Dezembro último).

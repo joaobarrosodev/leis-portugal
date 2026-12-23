@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -305,6 +307,6 @@ Síntese
 | Vagas de auxiliar de reforço de quadro | 5 |
 | Vagas de auxiliar de primeira nomeação | 3" |
 
-21 de maio de 2024. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+21 de maio de 2024. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 317723621

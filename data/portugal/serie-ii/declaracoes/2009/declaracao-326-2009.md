@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1385747:por
 title: Declaração n.º 326/2009
 short_title: null
-summary: Desclassificação do Dólmen do Sítio das Batalhas
+summary: Desclassificação do [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Declaração n.º 326/2009
 
-Considerando que o Dólmen conhecido por "Dólmen do Sítio das Batalhas", sito no lugar de Ponte da Bica, no limite da freguesia de Caneças, concelho de Odivelas, classificado como Monumento Nacional pelo [Decreto n.º 33587](https://diariodarepublica.pt/dr/detalhe/decreto/33587-1944-273397), publicado no Diário do Governo n.º 63, de 27 de Março de 1944, não existe há várias décadas, não se observando em nenhum dos locais apontados para a sua localização vestígios de qualquer monumento megalítico, declara-se, para os devidos efeitos legais, designadamente, para os decorrentes da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 08 de Setembro, que o Dólmen conhecido por "Dólmen do Sítio das Batalhas", se considera desclassificado, deixando, consequentemente, de existir a zona de protecção fixada pelo diploma legal acima citado.
+Considerando que o Dólmen conhecido por "[nome]", sito no lugar de Ponte da Bica, no limite da freguesia de Caneças, concelho de Odivelas, classificado como Monumento Nacional pelo [Decreto n.º 33587](https://diariodarepublica.pt/dr/detalhe/decreto/33587-1944-273397), publicado no Diário do Governo n.º 63, de 27 de Março de 1944, não existe há várias décadas, não se observando em nenhum dos locais apontados para a sua localização vestígios de qualquer monumento megalítico, declara-se, para os devidos efeitos legais, designadamente, para os decorrentes da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 08 de Setembro, que o Dólmen conhecido por "[nome]", se considera desclassificado, deixando, consequentemente, de existir a zona de protecção fixada pelo diploma legal acima citado.
 
 15 de Setembro de 2009. - O Director, Elísio Summavielle.
 

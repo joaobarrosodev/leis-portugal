@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182135297:por
 title: Portaria n.º 465/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, ao Prof. Doutor Bruno César dos Santos Cardoso Reis
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, ao Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,15 +84,15 @@ validation:
 
 # Portaria n.º 465/2022
 
-Louvo o Prof. Doutor Bruno César dos Santos Cardoso Reis pela forma extremamente profissional, conhecedora, empenhada, leal e de elevado sentido de serviço público como desempenhou as funções de assessoria no meu Gabinete.
+Louvo o Prof. [nome] pela forma extremamente profissional, conhecedora, empenhada, leal e de elevado sentido de serviço público como desempenhou as funções de assessoria no meu Gabinete.
 
 De entre os seus importantes contributos para a ação do Ministério da Defesa Nacional, destaco o seu apoio à definição das principais prioridades estratégicas da política de defesa e sua adaptação a novas ameaças e riscos do século xxi, na sua dimensão interna e externa, revelando um apurado conhecimento técnico, elevada capacidade de trabalho e exigentes capacidades de análise. De entre estas responsabilidades, merecem particular destaque os trabalhos preparatórios e a sua ação no âmbito do processo legislativo de reforma da estrutura superior das Forças Armadas, concluído com sucesso na atual legislatura, bem como o trabalho preparatório de um novo Conceito Estratégico de Defesa Nacional.
 
 É de relevar também o seu contributo no âmbito do trabalho de comunicação política, nomeadamente na sua dimensão externa, que assumiu particular evidência no apoio ao trabalho de preparação da Presidência Portuguesa da União Europeia, no campo da defesa, e de onde se destacam os seus competentes e informados contributos ao desenvolvimento do novo documento orientador da política de segurança e defesa europeia, a Bússola Estratégica. Foi, ainda, responsável pela articulação com centros de investigação académica nacionais e internacionais para a formação de parcerias e eventos, com importantes resultados para a formulação, consolidação e promoção da política de Defesa Nacional na Europa e junto de outros parceiros e aliados de Portugal.
 
-Pela qualidade superior dos seus contributos, o seu apurado sentido de estado e excelente capacidade de organização e rigor técnico, bem como pelas extraordinárias qualidades pessoais que evidenciou no relacionamento com os seus pares e com as diferentes entidades, expresso o meu público reconhecimento ao Prof. Doutor Bruno Cardoso Reis, que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pela qualidade superior dos seus contributos, o seu apurado sentido de estado e excelente capacidade de organização e rigor técnico, bem como pelas extraordinárias qualidades pessoais que evidenciou no relacionamento com os seus pares e com as diferentes entidades, expresso o meu público reconhecimento ao Prof. [nome], que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, ao Prof. Doutor Bruno César dos Santos Cardoso Reis.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, ao Prof. [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

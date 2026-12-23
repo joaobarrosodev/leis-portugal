@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 492/2003 - AP. - Por deliberação de 1 de Abril de 2003 do conselho de administração da Administração Regional de Saúde do Alentejo, no uso de competências delegadas e deliberação de 6 de Setembro de 2002 do conselho de administração da Administração Regional de Saúde do Algarve:
 
-Paulo Jorge de Oliveira Gonçalves, enfermeiro de nível 1 do quadro de pessoal do Hospital Distrital de Faro - autorizada a sua transferência para idêntico lugar do quadro de pessoal do Centro de Saúde de Castelo de Vide. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro de nível 1 do quadro de pessoal do Hospital Distrital de Faro - autorizada a sua transferência para idêntico lugar do quadro de pessoal do Centro de Saúde de Castelo de Vide. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Abril de 2003. - A Coordenadora, Dorinda Maria de Carvalho Gomes Calha.

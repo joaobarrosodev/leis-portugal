@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 14/2009
 
-Manda o Chefe do Estado-Maior da Armada, que o candidato licenciado em Medicina 7100108, Olavo da Costa Gomes, seja aumentado ao efectivo da Marinha e graduado no posto de Subtenente a contar de 19 Setembro de 2008, em harmonia com o disposto no número 23 da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, data a partir da qual lhes são devidos os respectivos vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do número 2 do artigo 68.º e do número 2 do artigo 69.º do EMFAR.
+Manda o Chefe do Estado-Maior da Armada, que o candidato licenciado em Medicina [número], [nome], seja aumentado ao efectivo da Marinha e graduado no posto de Subtenente a contar de 19 Setembro de 2008, em harmonia com o disposto no número 23 da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, data a partir da qual lhes são devidos os respectivos vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do número 2 do artigo 68.º e do número 2 do artigo 69.º do EMFAR.
 
 16 de Dezembro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

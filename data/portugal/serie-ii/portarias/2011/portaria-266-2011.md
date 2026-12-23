@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2014643:por
 title: Portaria n.º 266/2011
 short_title: null
-summary: Passagem à situação de reserva do MAJ TMAEQ 062173-A, Orlando Jorge Borges
+summary: Passagem à situação de reserva do MAJ TMAEQ [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais TMAEQ
 
-MAJ TMAEQSUPRA062173-A Orlando Jorge Borges - DMSA
+MAJ TMAEQSUPRA062173-A [nome] - DMSA
 
 Conta esta situação desde 19 de Março de 2010.
 
-22 de Março de 2010. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Valdemar Oliveira Cabral, MGEN/PILAV.
+22 de Março de 2010. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.
 
 204269546

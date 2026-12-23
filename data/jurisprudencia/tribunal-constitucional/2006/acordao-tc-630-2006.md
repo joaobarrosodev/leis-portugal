@@ -351,7 +351,7 @@ Resulta destas considerações que o Supremo Tribunal de Justiça entendeu que e
 
 (…)
 
-§ 8.º – Quando a pessoa não tiver domicílio, considerar-se-á domiciliada no lugar de sua residência ou naquele em que se encontre.»
+§ 8.º – Quando a pessoa não tiver domicílio, considerar-se-á domiciliada no [morada] que se encontre.»
 
 Por sua vez, o citado artigo 18.º do Código Civil Português dispõe, no n.º 1, que “[s]e o direito internacional privado da lei designada pela norma de conflitos devolver para o direito interno português, é este o direito aplicável”, e, no n.º 2, que “[q]uando, porém, se trate de matéria compreendida no estatuto pessoal, a lei portuguesa só é aplicável se o interessado tiver em território português a sua residência habitual ou se a lei do país desta residência considerar igualmente competente o direito interno português”.
 

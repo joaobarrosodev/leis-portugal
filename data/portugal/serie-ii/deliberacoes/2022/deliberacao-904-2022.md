@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ Gabinete de Comunicação e Relações Públicas;
 
 Gabinete Jurídico, incluindo os serviços de consultores jurídicos externos.
 
-2 - Na Vogal que exerce funções de Diretora Clínica, Lucília Salgado, as competências necessárias para a coordenação estratégica e supervisão da gestão e administração das matérias relativas no âmbito dos Serviços e Unidades das áreas clínicas, de ensino e investigação, bem como dos seguintes Serviços:
+2 - Na Vogal que exerce funções de Diretora Clínica, [nome], as competências necessárias para a coordenação estratégica e supervisão da gestão e administração das matérias relativas no âmbito dos Serviços e Unidades das áreas clínicas, de ensino e investigação, bem como dos seguintes Serviços:
 
 Segurança e Saúde Ocupacional;
 
@@ -146,7 +148,7 @@ Serviço Farmacêutico;
 
 Risco Clínico.
 
-3 - No Vogal Pedro Reis, as competências necessárias para a coordenação estratégica e supervisão da gestão e administração das matérias relativas aos seguintes Serviços:
+3 - No Vogal [nome], as competências necessárias para a coordenação estratégica e supervisão da gestão e administração das matérias relativas aos seguintes Serviços:
 
 Gestão Financeira e Contabilidade;
 
@@ -158,7 +160,7 @@ Segurança e Risco Não Clínico;
 
 Logística e Distribuição.
 
-4 - No Vogal que exerce funções de Enfermeiro Diretor, Sérgio Gomes, as competências necessárias para a coordenação estratégica e supervisão da gestão e administração das matérias relativas aos seguintes serviços:
+4 - No Vogal que exerce funções de Enfermeiro Diretor, [nome], as competências necessárias para a coordenação estratégica e supervisão da gestão e administração das matérias relativas aos seguintes serviços:
 
 Esterilização;
 
@@ -168,7 +170,7 @@ Serviço Social;
 
 Centro de Formação.
 
-5 - Na Vogal Sofia Mariz, as competências necessárias para a coordenação estratégica e supervisão da gestão e administração das matérias relativas aos seguintes Serviços:
+5 - Na Vogal [nome], as competências necessárias para a coordenação estratégica e supervisão da gestão e administração das matérias relativas aos seguintes Serviços:
 
 Gestão de Doentes, incluindo arquivos e processo clínico;
 
@@ -220,7 +222,7 @@ p) Autorizar a verificação domiciliária da doença e submissão dos trabalhad
 
 III
 
-Foi também deliberado delegar na Vogal que exerce funções de Diretora Clínica, Lucília Salgado, com a faculdade de subdelegação e dando disso conhecimento ao Conselho de Administração, as competências necessárias para a prática dos seguintes atos, nos serviços sob a sua coordenação:
+Foi também deliberado delegar na Vogal que exerce funções de Diretora Clínica, [nome], com a faculdade de subdelegação e dando disso conhecimento ao Conselho de Administração, as competências necessárias para a prática dos seguintes atos, nos serviços sob a sua coordenação:
 
 a) Autorizar a realização de meios complementares de diagnóstico e tratamento no exterior, a utentes do Instituto, sempre que comprovada a necessidade clínica e faltem na instituição os meios necessários para os realizar;
 
@@ -234,7 +236,7 @@ e) Autorizar a transição, o gozo e a acumulação de férias e aprovar o respe
 
 IV
 
-Foi ainda deliberado delegar no Vogal Pedro Reis, com a faculdade de subdelegação e dando disso conhecimento ao Conselho de Administração, as competências necessárias para a prática dos seguintes atos:
+Foi ainda deliberado delegar no Vogal [nome], com a faculdade de subdelegação e dando disso conhecimento ao Conselho de Administração, as competências necessárias para a prática dos seguintes atos:
 
 a) Autorizar o pagamento de despesas com as remunerações processadas nos termos da Lei, à exceção do pagamento do trabalho variável e do pagamento da produção adicional;
 
@@ -262,7 +264,7 @@ l) Autorizar, nos serviços sob a sua coordenação, a mobilidade interna.
 
 V
 
-Foi ainda deliberado delegar no Vogal que exercer funções de Enfermeiro Diretor, Sérgio Gomes, com a faculdade de subdelegação e dando disso conhecimento ao Conselho de Administração, as competências de gestão no âmbito da enfermagem, bem como relativamente aos assistentes operacionais afetos às áreas clínicas, designadamente a competência para:
+Foi ainda deliberado delegar no Vogal que exercer funções de Enfermeiro Diretor, [nome], com a faculdade de subdelegação e dando disso conhecimento ao Conselho de Administração, as competências de gestão no âmbito da enfermagem, bem como relativamente aos assistentes operacionais afetos às áreas clínicas, designadamente a competência para:
 
 a) Autorizar as várias modalidades de organização e duração do tempo de trabalho e aprovar os horários de trabalho de acordo com as orientações do Conselho de Administração;
 
@@ -274,7 +276,7 @@ d) Autorizar a transição, o gozo e acumulação de férias e aprovar o respeti
 
 VI
 
-Foi ainda deliberado delegar na Vogal Sofia Mariz, com a faculdade de subdelegação e dando disso conhecimento ao Conselho de Administração, as competências para a prática dos seguintes atos:
+Foi ainda deliberado delegar na Vogal [nome], com a faculdade de subdelegação e dando disso conhecimento ao Conselho de Administração, as competências para a prática dos seguintes atos:
 
 a) Autorizar, nos serviços sob a sua coordenação, as várias modalidades de organização e duração do tempo de trabalho e aprovar os horários de trabalho de acordo com as orientações do Conselho de Administração;
 

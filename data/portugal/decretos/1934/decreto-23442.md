@@ -4,8 +4,7 @@ id: pt:dre:472696:por
 title: Decreto n.º 23442
 short_title: null
 summary: Autoriza o Asilo das Velhinhas de Palhavã a contrair um empréstimo até ao montante de 80000$00, a fim de satisfazer
-  encargos inadiáveis da sua administração, empréstimo que será caucionado com o legado a seu favor do benemérito Pedro Gomes
-  da Silva
+  encargos inadiáveis da sua administração, empréstimo que será caucionado com o legado a seu favor do benemérito [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

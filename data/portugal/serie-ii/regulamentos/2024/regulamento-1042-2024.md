@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -382,7 +384,7 @@ l) "Hidrantes": conjunto das bocas de incêndio e dos marcos de água;
 
 m) "Local de Consumo": ponto da rede predial de distribuição de água, através do qual o imóvel é ou pode ser abastecido nos termos do Contrato de Abastecimento, do Regulamento e da Legislação em vigor;
 
-n) "Marco de Água": equipamento de combate a incêndio instalado no pavimento e/ou de forma saliente relativamente ao nível do pavimento;
+n) "[nome]": equipamento de combate a incêndio instalado no pavimento e/ou de forma saliente relativamente ao nível do pavimento;
 
 o) "Pressão de Serviço": pressão disponível nas redes de água, em condições normais de funcionamento;
 

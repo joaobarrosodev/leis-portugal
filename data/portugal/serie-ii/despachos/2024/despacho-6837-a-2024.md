@@ -38,7 +38,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,9 +207,9 @@ Lista de contratos-programa a celebrar no âmbito da RNCCI para o triénio 2024-
 | Viseu | Vouzela | Irmandade da Santa Casa da Misericórdia de Vouzela | UMDR | 11 | 94 168,14 € | 93 910,85 € | 93 910,85 € | 319 503,36 € | 318 630,40 € | 318 630,40 € |
 | Coimbra | Montemor-o-Velho | Detalhe Total - Unipessoal, L.da | UMDR | 30 | 256 822,20 € | 256 120,50 € | 256 120,50 € | 871 372,80 € | 868 992,00 € | 868 992,00 € |
 | Coimbra | Cantanhede | Centro Cívico Polivalente O Emigrante da Camarneira | ULDM | 42 | 692 969,76 € | 691 076,40 € | 691 076,40 € | 590 284,80 € | 588 672,00 € | 588 672,00 € |
-| Coimbra | Coimbra | Caritas Diocesana de Coimbra | ULDM | 37 | 610 473,36 € | 608 805,40 € | 608 805,40 € | 520 012,80 € | 518 592,00 € | 518 592,00 € |
+| Coimbra | Coimbra | [nome] | ULDM | 37 | 610 473,36 € | 608 805,40 € | 608 805,40 € | 520 012,80 € | 518 592,00 € | 518 592,00 € |
 | Guarda | Vila Nova de Foz Côa | Centro Social e Paroquial de Freixo de Numão | ULDM | 15 | 247 489,20 € | 246 813,00 € | 246 813,00 € | 210 816,00 € | 210 240,00 € | 210 240,00 € |
-| Coimbra | Coimbra | Cáritas Diocesana de Coimbra - Farol | ULDM | 14 | 230 989,92 € | 230 358,80 € | 230 358,80 € | 196 761,60 € | 196 224,00 € | 196 224,00 € |
+| Coimbra | Coimbra | [nome] - Farol | ULDM | 14 | 230 989,92 € | 230 358,80 € | 230 358,80 € | 196 761,60 € | 196 224,00 € | 196 224,00 € |
 | Coimbra | Miranda do Corvo | Fundação ADFP - Assistência, Desenvolvimento e Formação Profissional | ULDM | 36 | 593 974,08 € | 592 351,20 € | 592 351,20 € | 505 958,40 € | 504 576,00 € | 504 576,00 € |
 | Coimbra | Vila Nova de Poiares | Irmandade de Nossa Senhora das Necessidades da Santa Casa da Misericórdia de Vila Nova de Poiares | ULDM | 55 | 907 460,40 € | 904 981,00 € | 904 981,00 € | 772 992,00 € | 770 880,00 € | 770 880,00 € |
 | Coimbra | Coimbra | PROPRIARMONIA - Unipessoal, L.da | ULDM | 42 | 692 969,76 € | 691 076,40 € | 691 076,40 € | 590 284,80 € | 588 672,00 € | 588 672,00 € |
@@ -247,7 +249,7 @@ Lista de contratos-programa a celebrar no âmbito da RNCCI para o triénio 2024-
 | Évora | Mora | SCM Mora | ULDM | 19 | 313 486,32 € | 312 629,80 € | 312 629,80 € | 267 033,60 € | 266 304,00 € | 266 304,00 € |
 | Portalegre | Ponte de Sor | SCM Ponte de Sor | ULDM | 29 | 478 479,12 € | 477 171,80 € | 477 171,80 € | 407 577,60 € | 406 464,00 € | 406 464,00 € |
 | Faro | Tavira | Cruz Vermelha Portuguesa - Centro Humanitário de Tavira | UMDR | 20 | 171 214,80 € | 170 747,00 € | 170 747,00 € | 580 915,20 € | 579 328,00 € | 579 328,00 € |
-| Faro | Albufeira | CS Albufeira - Fundação António Silva Leal | ULDM | 20 | 329 985,60 € | 329 084,00 € | 329 084,00 € | 281 088,00 € | 280 320,00 € | 280 320,00 € |
+| Faro | Albufeira | CS Albufeira - Fundação [nome] | ULDM | 20 | 329 985,60 € | 329 084,00 € | 329 084,00 € | 281 088,00 € | 280 320,00 € | 280 320,00 € |
 | Faro | Silves | SCM Silves | ULDM | 20 | 329 985,60 € | 329 084,00 € | 329 084,00 € | 281 088,00 € | 280 320,00 € | 280 320,00 € |
 | Faro | Vila Real de Santo António | SCM Vila Real de Santo António | ULDM | 18 | 296 987,04 € | 296 175,60 € | 296 175,60 € | 252 979,20 € | 252 288,00 € | 252 288,00 € |
 | Lisboa | Lisboa | SCM Lisboa- Hospital Pulido Valente (UCCI São Roque) | UC | 10 | – | – | – | 432 026,40 € | 430 846,00 € | 430 846,00 € |
@@ -262,8 +264,8 @@ Lista de contratos-programa a celebrar no âmbito da RNCCI para o triénio 2024-
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2024 | 2025 | 2026 | 2024 | 2025 | 2026 |  |  |  |  |  |
 | Braga | Barcelos | Associação Recovery IPSS | RTA-A | 7 | 87 825,36 € | 87 585,40 € | 87 585,40 € | 187 512,78 € | 187 000,45 € | 187 000,45 € |
-| Braga | Barcelos | Instituto S. João de Deus (ISJD) - Casa de Saúde S. João de Deus_Apartamento Oceano | RA | 7 | 25 850,58 € | 25 779,95 € | 25 779,95 € | 23 442,30 € | 23 378,25 € | 23 378,25 € |
-| Braga | Barcelos | Instituto S. João de Deus (ISJD) - Casa de Saúde S. João de Deus_Apartamento Renascer | RA | 7 | 25 850,58 € | 25 779,95 € | 25 779,95 € | 23 442,30 € | 23 378,25 € | 23 378,25 € |
+| Braga | Barcelos | Instituto S. João de Deus (ISJD) - Casa de Saúde [nome] | RA | 7 | 25 850,58 € | 25 779,95 € | 25 779,95 € | 23 442,30 € | 23 378,25 € | 23 378,25 € |
+| Braga | Barcelos | Instituto S. João de Deus (ISJD) - Casa de Saúde [nome] | RA | 7 | 25 850,58 € | 25 779,95 € | 25 779,95 € | 23 442,30 € | 23 378,25 € | 23 378,25 € |
 | Porto | Porto | Santa Casa da Misericórdia do Porto (Hospital Conde Ferreira) | RAMa | 24 | 191 052,00 € | 190 530,00 € | 190 530,00 € | 327 643,20 € | 326 748,00 € | 326 748,00 € |
 | Porto | Porto | AFUA (HML) - Associação Familiares, Utentes e Amigos do Hospital Magalhães Lemos | USO | 30 | 115 671,60 € | 114 757,20 € | 115 214,40 € | 115 671,60 € | 114 757,20 € | 115 214,40 € |
 | Porto | Porto | Encontrar-se - Associação para a Promoção da Saúde Mental | USO | 25 | 96 393,00 € | 95 631,00 € | 96 012,00 € | 96 393,00 € | 95 631,00 € | 96 012,00 € |
@@ -273,19 +275,19 @@ Lista de contratos-programa a celebrar no âmbito da RNCCI para o triénio 2024-
 | Vila Real | Valpaços | Associação de Solidariedade Social São Pedro | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |
 | Aveiro | Oliveira de Azeméis | SPERAE Associação de Solidariedade e Desenvolvimento Social | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |
 | Braga | Vila Verde | Centro Social do Vale do Homem | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |
-| Porto | Vila Nova de Gaia | Associação Socorros Mútuos N. Sr.ª da Esperança de Sandim e Freguesias Circunvizinhas | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |
+| Porto | Vila Nova de Gaia | Associação Socorros Mútuos N. Sr.ª da [nome] | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |
 | Coimbra | Penela | Associação Quinta das Pontes - Comunidade Sócio Terapêutica | RTA | 12 | 97 151,04 € | 96 885,60 € | 96 885,60 € | 141 202,80 € | 140 817,00 € | 140 817,00 € |
 | Castelo Branco | Fundão | Centro Assistencial, Cultural e Formativo do Fundão | RTA | 6 | 48 575,52 € | 48 442,80 € | 48 442,80 € | 70 601,40 € | 70 408,50 € | 70 408,50 € |
-| Coimbra | Coimbra | Cáritas Diocesana de Coimbra | RTA-A | 6 | 75 278,88 € | 75 073,20 € | 75 073,20 € | 160 725,24 € | 160 286,10 € | 160 286,10 € |
-| Coimbra | Oliveira do Hospital | Fundação Aurélio Amaro Diniz | RAMa | 8 | 63 684,00 € | 63 510,00 € | 63 510,00 € | 109 214,40 € | 108 916,00 € | 108 916,00 € |
+| Coimbra | Coimbra | [nome] | RTA-A | 6 | 75 278,88 € | 75 073,20 € | 75 073,20 € | 160 725,24 € | 160 286,10 € | 160 286,10 € |
+| Coimbra | Oliveira do Hospital | Fundação [nome] | RAMa | 8 | 63 684,00 € | 63 510,00 € | 63 510,00 € | 109 214,40 € | 108 916,00 € | 108 916,00 € |
 | Coimbra | Miranda do Corvo | Fundação ADFP - Assistência, Desenvolvimento e Formação Profissional | RAMa | 12 | 95 526,00 € | 95 265,00 € | 95 265,00 € | 163 821,60 € | 163 374,00 € | 163 374,00 € |
 | Coimbra | Condeixa-a-Nova | Instituto das Irmãs Hospitaleiras do Sagrado Coração de Jesus | RAMa | 12 | 95 526,00 € | 95 265,00 € | 95 265,00 € | 163 821,60 € | 163 374,00 € | 163 374,00 € |
 | Coimbra | Penela | Associação Quinta das Pontes - Comunidade Sócio Terapêutica | RAMo | 8 | 67 548,96 € | 67 364,40 € | 67 364,40 € | 61 458,72 € | 61 290,80 € | 61 290,80 € |
 | Castelo Branco | Fundão | Centro Assistencial, Cultural e Formativo do Fundão | RAMo | 16 | 135 097,92 € | 134 728,80 € | 134 728,80 € | 122 917,44 € | 122 581,60 € | 122 581,60 € |
 | Viseu | Oliveira de Frades | ASSOL - Associação de Solidariedade Social de Lafões | USO | 30 | 115 671,60 € | 114 757,20 € | 115 214,40 € | 115 671,60 € | 114 757,20 € | 115 214,40 € |
-| Coimbra | Coimbra | Fundação Beatriz Santos | USO | 30 | 115 671,60 € | 114 757,20 € | 115 214,40 € | 115 671,60 € | 114 757,20 € | 115 214,40 € |
+| Coimbra | Coimbra | Fundação [nome] | USO | 30 | 115 671,60 € | 114 757,20 € | 115 214,40 € | 115 671,60 € | 114 757,20 € | 115 214,40 € |
 | Aveiro | Albergaria-a-Velha | CEDIARA - Associação de Solidariedade Social Ribeira de Fráguas | USO | 26 | 100 248,72 € | 99 456,24 € | 99 852,48 € | 100 248,72 € | 99 456,24 € | 99 852,48 € |
-| Coimbra | Coimbra | Fundação Beatriz Santos | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |
+| Coimbra | Coimbra | Fundação [nome] | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |
 | Lisboa | Lisboa | ARIA - Associação de Reabilitação e Integração Ajuda | RTA | 12 | 97 151,04 € | 96 885,60 € | 96 885,60 € | 141 202,80 € | 140 817,00 € | 140 817,00 € |
 | Lisboa | Sintra | Instituto de São João de Deus (ISJD) - Casa do Telhal | RTA | 7 | 56 671,44 € | 56 516,60 € | 56 516,60 € | 82 368,30 € | 82 143,25 € | 82 143,25 € |
 | Lisboa | Lisboa | Comunidade Vida e Paz | RA | 7 | 25 850,58 € | 25 779,95 € | 25 779,95 € | 23 442,30 € | 23 378,25 € | 23 378,25 € |
@@ -296,7 +298,7 @@ Lista de contratos-programa a celebrar no âmbito da RNCCI para o triénio 2024-
 | Santarém | Ourém | Associação de Saúde Mental do Médio Tejo - Ourém | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |
 | Lisboa | Lisboa | ARIA - Associação de Reabilitação e Integração Ajuda | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |
 | Lisboa | Lisboa | AEIPS - Associação para o Estudo e Integração psicossocial | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |
-| Portalegre | Monforte | Irmãs Hospitaleiras do Sagrado Coração de Jesus (IHSCJ) - Crm D. Manuel Trindade Salgueiro | RAMa/IA | 12 | 196 322,40 € | 195 786,00 € | 195 786,00 € | 352 809,36 € | 351 845,40 € | 351 845,40 € |
+| Portalegre | Monforte | Irmãs Hospitaleiras do Sagrado Coração de Jesus (IHSCJ) - Crm [nome] | RAMa/IA | 12 | 196 322,40 € | 195 786,00 € | 195 786,00 € | 352 809,36 € | 351 845,40 € | 351 845,40 € |
 | Portalegre | Portalegre | Associação de Amigos da Terceira Idade das Carreiras | RAMo | 10 | 84 436,20 € | 84 205,50 € | 84 205,50 € | 76 823,40 € | 76 613,50 € | 76 613,50 € |
 | Évora | Montemor-o-Novo | Instituto S. João de Deus (ISJD) - Hospital S. João de Deus | RAMo | 10 | 84 436,20 € | 84 205,50 € | 84 205,50 € | 76 823,40 € | 76 613,50 € | 76 613,50 € |
 | Beja | Beja | Santa Casa da Misericórdia de Beja | EAD | 8 | 37 419,84 € | 37 317,60 € | 37 317,60 € | 78 206,88 € | 77 993,20 € | 77 993,20 € |

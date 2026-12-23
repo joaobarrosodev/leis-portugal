@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 318/2002 (2.ª série) - AP
 
-Edital n.º 318/2002 (2.ª série) - AP. - Alberto Fernando da Silva Santos, licenciado em Direito e presidente da Câmara Municipal de Penafiel:
+Edital n.º 318/2002 (2.ª série) - AP. - [nome], licenciado em Direito e presidente da Câmara Municipal de Penafiel:
 
 Torna público, no uso das competências que lhe são conferidas pela alínea j) do n.º 1 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e de harmonia com a deliberação tomada por esta Câmara Municipal, em sua reunião ordinária realizada no dia 14 de Janeiro do corrente ano, aprovou a actualização das tarifas de Saneamento, de acordo com a informação que se anexa ao presente edital.
 

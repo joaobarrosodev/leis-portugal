@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ validation:
 
 Nos termos do disposto nos n.os 1 e 3, do artigo 95.º, do Regime Jurídico das Instituições de Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, no n.º 1 e n.º 2, do artigo 35.º dos Estatutos da Universidade do Algarve e nos artigos 35.º a 41.º do Código de Procedimento Administrativo, o Conselho de Gestão da Universidade do Algarve, em reunião realizada em 28 de Fevereiro de 2011, deliberou delegar nos Directores das Faculdades, Escolas e Institutos da Universidade do Algarve, respectivamente:
 
-Professora Doutora Carolina Moreira da Silva Fernandes de Sousa: Directora da Escola Superior de Educação e Comunicação;
+Professora [nome]: Directora da Escola Superior de Educação e Comunicação;
 
-Professor Doutor Paulo Manuel Roque Águas: Director da Escola Superior de Gestão, Hotelaria e Turismo;
+Professor Doutor [nome]: Director da Escola Superior de Gestão, Hotelaria e Turismo;
 
-Professora Doutora Ana Maria de Melo Sampaio de Freitas: Directora da Escola Superior de Saúde;
+Professora [nome]: Directora da Escola Superior de Saúde;
 
-Professor Ilídio da Encarnação Jesus Neto Mestre: Director do Instituto Superior de Engenharia;
+Professor [nome]: Director do Instituto Superior de Engenharia;
 
-Professor Doutor António Manuel da Costa Guedes Branco: Director da Faculdade de Ciências Humanas e Sociais;
+Professor Doutor [nome]: Director da Faculdade de Ciências Humanas e Sociais;
 
-Professor Doutor Efigénio da Luz Rebelo: Director da Faculdade de Economia;
+Professor Doutor [nome]: Director da Faculdade de Economia;
 
-Professor Doutor Rui Manuel Cabral e Silva: Director da Faculdade de Ciências e Tecnologia;
+Professor Doutor [nome]: Director da Faculdade de Ciências e Tecnologia;
 
 as competências e os poderes necessários para a prática dos seguintes actos:
 

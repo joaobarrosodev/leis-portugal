@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ O trânsito nas freguesias referidas no presente Regulamento passa a obedecer, p
 
 É obrigatória a paragem (stop):
 
-1) No entroncamento do Caminho da Cruz com a Rua da Escola 1.º Ciclo;
+1) No entroncamento do Caminho da Cruz com a Rua [morada].º Ciclo;
 
 2) No entroncamento da Rua da Emissora com a EN 13;
 
@@ -242,23 +244,23 @@ Na Estrada do Calvário, o trânsito é em sentido único em direcção a Bogim,
 
 É obrigatória a paragem (stop):
 
-1) No entroncamento da Rua de Souto de Magos com a Rua do Ten. Manuel Alves;
+1) No entroncamento da Rua de Souto de Magos com a Rua do Ten. [nome];
 
-2) No entroncamento da Rua da Fonte com a Rua do Ten. Manuel Alves;
+2) No entroncamento da Rua da Fonte com a Rua do Ten. [nome];
 
 3) No entroncamento da Travessa da Rua de Baixo com a Rua de António Joaquim Alves;
 
 4) No entroncamento da Rua de Baixo com a Rua da Fonte;
 
-5) No entroncamento da Rua dos Covêlos com a Rua do Ten. Manuel Alves;
+5) No entroncamento da Rua dos Covêlos com a Rua do Ten. [nome];
 
-6) No entroncamento da Rua de Hermengarda Alves com a Rua do Ten. Manuel Alves;
+6) No entroncamento da Rua de Hermengarda Alves com a Rua do Ten. [nome];
 
-7) No entroncamento da Rua do Castanhal com a Rua do Ten. Manuel Alves;
+7) No entroncamento da Rua do Castanhal com a Rua do Ten. [nome];
 
 8) No entroncamento da Rua do Castanhal com a Rua de Souto de Magos;
 
-9) Na ligação da Rua do Ten. Manuel Alves, no lugar das Casas Novas;
+9) Na ligação da Rua do Ten. [nome], no lugar das Casas Novas;
 
 10) No entroncamento da Travessa da Rua de Baixo com a Rua de Baixo;
 
@@ -284,7 +286,7 @@ Na Estrada do Calvário, o trânsito é em sentido único em direcção a Bogim,
 
 21) No entroncamento da Rua da Seixosa com a Rua de Santa Luzia e Rua da Esqueireira;
 
-22) No entroncamento da Rua de Ervelho com a Rua da Balagota e E N 13, nos dois sentidos;
+22) No entroncamento da Rua de Ervelho com a Rua [morada], nos dois sentidos;
 
 23) No entroncamento da Travessa da Boavista com a Rua da Boavista e Rua da Esqueireira;
 
@@ -308,7 +310,7 @@ Aproximação de passagem de nível sem guarda:
 
 É proibido circular a mais de 40 km por hora:
 
-1) Na Rua do Ten. Manuel Luís Alves;
+1) Na Rua do Ten. [nome];
 
 2) Na Rua de António Joaquim Alves.
 

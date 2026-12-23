@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -79,8 +81,8 @@ relationships:
   date: '2009-04-15'
 - type: amended_by
   target: pt:dre:114944581:por
-  label: Tornada pública a alteração e republicação do Plano de Pormenor da Zona Industrial de Mira Polo II, Município de
-    Mira pelo(a) Aviso n.º 4311/2018 - Diário da República n.º 64/2018, Série II de 2018-04-02
+  label: Tornada pública a alteração e republicação do Plano de Pormenor da Zona Industrial de [nome], Município de Mira pelo(a)
+    Aviso n.º 4311/2018 - Diário da República n.º 64/2018, Série II de 2018-04-02
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso/4311-2018-114944581
   date: '2018-04-02'
 - type: cites
@@ -111,7 +113,7 @@ Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99]
 
 Extracto da acta da sessão ordinária da Assembleia Municipal de Mira, realizada no dia 7 de Fevereiro de 2000
 
-Aos sete dias do mês de Fevereiro do ano de dois mil, nesta vila de Mira, na sala de reuniões dos órgãos da autarquia, edifício dos Paços do Concelho, reuniu a Assembleia Municipal de Mira, em sessão ordinária, sob a presidência do Exmo. Senhor Engenheiro João Manuel Domingues Moreira Prina, secretariado pela Senhora Professora D. Maria Elzita de Miranda Seixas e Dr.ª Ana Maria Baião Seabra Ramos, respectivamente 1.ª e 2.ª secretárias, com a presença dos Senhores deputados ...
+Aos sete dias do mês de Fevereiro do ano de dois mil, nesta vila de Mira, na sala de reuniões dos órgãos da autarquia, edifício dos Paços do Concelho, reuniu a Assembleia Municipal de Mira, em sessão ordinária, sob a presidência do Exmo. Senhor Engenheiro [nome], secretariado pela Senhora Professora [nome] e Dr.ª [nome], respectivamente 1.ª e 2.ª secretárias, com a presença dos Senhores deputados ...
 
 Ponto 2 - "Discussão e deliberação sobre a aprovação do Plano de Pormenor da Zona Industrial de Mira - Pólo II".
 
@@ -121,7 +123,7 @@ Depois desta explicação passou-se de imediato à votação do referido ponto, 
 
 Extracto da acta da sessão ordinária da Assembleia Municipal de Mira, realizada no dia 28 de Fevereiro de 2001
 
-Aos vinte e oito dias do mês de Fevereiro do ano de dois mil e um, nesta vila de Mira, na sala de reuniões dos órgãos da autarquia, edifício dos Paços do Concelho, reuniu a Assembleia Municipal de Mira, em sessão ordinária, sob a presidência do Exmo. Senhor Engenheiro João Manuel Domingues Moreira Prina, secretariado pela Senhora Professora D. Maria Elzita de Miranda Seixas e Dr.ª Ana Maria Baião Seabra Ramos, respectivamente 1.ª e 2.ª secretárias, com a presença dos Senhores deputados ...
+Aos vinte e oito dias do mês de Fevereiro do ano de dois mil e um, nesta vila de Mira, na sala de reuniões dos órgãos da autarquia, edifício dos Paços do Concelho, reuniu a Assembleia Municipal de Mira, em sessão ordinária, sob a presidência do Exmo. Senhor Engenheiro [nome], secretariado pela Senhora Professora [nome] e Dr.ª [nome], respectivamente 1.ª e 2.ª secretárias, com a presença dos Senhores deputados ...
 
 De seguida, submeteu a aceitação da Assembleia Municipal a introdução de um novo ponto na ordem de trabalhos o qual passaria a ser o ponto número seis e seria intitulado "Análise, discussão e deliberação das alterações ao Plano de Pormenor da Zona Industrial de Mira - Pólo II, na sequência do parecer da DGOTDU".
 

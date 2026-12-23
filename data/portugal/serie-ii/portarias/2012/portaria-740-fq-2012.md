@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ validation:
 
 # Portaria n.º 740-FQ/2012
 
-O Mosteiro das Chagas foi fundado em 1588 por D. António Teles de Menezes, bispo de Lamego. Para além do seu valor artístico e arquitetónico, este importante exemplar da arquitetura monástica feminina, dedicado à clausura de freiras clarissas, destaca-se por ter exercido grande influência na região, constituindo-se como espaço de referência na evolução urbanística da cidade.
+O Mosteiro das Chagas foi fundado em 1588 por [nome], bispo de Lamego. Para além do seu valor artístico e arquitetónico, este importante exemplar da arquitetura monástica feminina, dedicado à clausura de freiras clarissas, destaca-se por ter exercido grande influência na região, constituindo-se como espaço de referência na evolução urbanística da cidade.
 
 Do antigo cenóbio e respetiva cerca resta hoje apenas a igreja. O desenho do portal principal, caracteristicamente implantado na fachada lateral sul, é um notável testemunho da divulgação regional da linguagem tardo-clássica, a que corresponde a conceção do interior, com elementos de composição arquitetónica também classicizantes, mas com maior adjetivação decorativa.
 
-O recheio da igreja e sacristia é notável pela sua riqueza, diversidade e integridade. Destaca-se o magnífico teto pintado setecentista, com perspetiva ilusionista, o revestimento azulejar policromo, com painéis de motivo dito de "tapete" e de enxaquetado, a pintura, a imaginária e as obras retabulares, com exemplares maneiristas, do barroco pedrino e joanino, rocaille e neogótico. É igualmente digno de nota o teto da sacristia, com caixotões pintados com cenas da Paixão de Cristo e representações de Santos.
+O recheio da igreja e sacristia é notável pela sua riqueza, diversidade e integridade. Destaca-se o magnífico teto pintado setecentista, com perspetiva ilusionista, o revestimento azulejar policromo, com painéis de motivo dito de "tapete" e de enxaquetado, a pintura, a imaginária e as obras retabulares, com exemplares maneiristas, do barroco pedrino e joanino, rocaille e neogótico. É igualmente digno de nota o teto da sacristia, com caixotões pintados com cenas da [nome] e representações de Santos.
 
 A classificação da Igreja do Mosteiro das Chagas reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético e material intrínseco e à sua conceção arquitetónica e urbanística.
 

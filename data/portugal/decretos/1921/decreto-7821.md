@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7821-1921-578327
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7821-1921-578327
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/23500/13691369.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:16:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 275213180ea93d970fd9b3929aecf8ebeaf2d2e64ce8beedd4dc7fad938a2701
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:16:52Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7821
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/23500/13691369.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/23500/13691369.pdf)
+
+Considerando que a aplicação genérica dos direitos de importação de 12 por cento no material circulante de caminhos de ferro, incluindo as locomotivas, a tornam sebremodo onerosa nas actuais condições de elevadíssimo preço que êsse material atinge, agravando as precárias. cireunstâncias das emprêsas de caminhos de ferro o dificultando a respectiva aquisição ;
+
+Considerando que êsse material, especialmente as locomotivas, só excepcionalmente é fabricado ne país e que convém sobremodo providenciar sôbre a sua aquisição, cuja necessidade tanto se faz sentir ;
+
+Considerando que para as máquinas de vapor de mais de 100 cavalos estipula a pauta o direito do 802 por quilograma, não sendo razoável que às locomotivas, que máquinas do vapor são, se aplique direito muito mais pesado:
+
+Hei por bem, sob proposta da Ministro do Comércio e Comunicações, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º Às locomotivas e seus pertonces, carruagens e vagões de caminhos de ferro será aplicado o direito de importação de J02 por quilograma.
+
+Art. .2.º O direito fixado no artigo anterior será aplicado às locomotivas que nas alfândegas tenham sido propostas a despacho de importação até esta data e cujos direitos não estejam liquidados e cobrados.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 22 de Novembro de 1921. — Antonio José DE AL-MEDA — Carlos Henrique da Silva Maia Pinto — Vasco Guedes de Vasconcelos — Francisco Xavier Peres Trancoso — Jodo Evangelista Pinto de Magalhães — João Manuel de Carvalho — Alberto da Veiga Simões — Vasco Borges — Tomás Fernandes — Francisco Alberto da Costa Cabral — Antão Fernandes de Carvalho.

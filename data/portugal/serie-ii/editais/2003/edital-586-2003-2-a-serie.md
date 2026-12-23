@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,15 +180,15 @@ Entrevista profissional de selecção.
 
 12 - O júri do concurso terá a seguinte composição:
 
-Presidente - Luís Leitão Sarnadas, professor-adjunto da Escola Superior de Enfermagem de Bissaya Barreto.
+Presidente - [nome], professor-adjunto da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais efectivos:
 
-Maria Isabel Domingues Fernandes, professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto, que substituirá o presidente nas suas faltas e impedimentos.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto, que substituirá o presidente nas suas faltas e impedimentos.
 
-Luís Miguel Nunes de Oliveira, professor-adjunto da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professor-adjunto da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Vogal suplente - Isabel Maria Pinheiro Borges Moreira, professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto.
+Vogal suplente - [nome], professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto.
 
 13 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal se considerar necessário.
 

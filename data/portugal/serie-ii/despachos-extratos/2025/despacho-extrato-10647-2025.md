@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 145/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Alex Pires da Silva | 30/04/1986 |
-| Celso Rodrigues de Miranda | 22/12/1966 |
-| Cristiane Lell de Souza | 01/12/1981 |
-| Maria Arlinda de Oliveira | 14/12/1974 |
-| Márcia Maria Lopes de Oliveira | 11/03/1982 |
-| Camila Saraiva Martins Cardoso | 13/08/1993 |
-| Mateus Cesare Palaoro | 09/04/1995 |
-| Thaina Luana Freitas Palaoro | 20/04/1999 |
-| Caroline Correa dos Santos | 04/03/1990 |
-| Dyonara Deyse Castro Freitas | 19/10/1992 |
-| Igor Carlos Batista dos Santos | 06/12/1994 |
-| José Eduardo Firmino | 18/09/1980 |
-| Keila Maria Marques de Lemos | 01/02/1968 |
-| Ailton Luis Rosa Barcelos | 26/09/1980 |
-| Perla de Oliveira Nascimento Barcelos | 08/01/1991 |
-| Lucas Vilela Sanches de Mamann | 17/09/1994 |
-| Emerson da Silva | 14/12/1981 |
-| Tayná de Morais Costa Passos | 30/05/1995 |
-| Diana Placides Rossi | 17/08/1987 |
-| Maria Isabel da Silva Costa | 16/11/1965 |
-| Francis Mary Negri | 14/11/1973 |
-| Joadyr Costa | 30/03/1963 |
-| Ismael Fernando Lins de Carvalho | 14/08/1994 |
-| Rodrigo Silva Costa | 12/06/1998 |
-| Thyago Morais de Assis | 02/10/1980 |
-| Ueliquison Soares Bezerra | 02/07/1986 |
-| Jose Leandro dos Santos | 03/05/1996 |
-| Ivye Marisol Paz e Sa Monteiro | 27/05/1980 |
-| Adeildo José dos Santos | 28/12/1989 |
-| Ana Maria Silva Siqueira | 09/10/1969 |
-| José Washington da Silva Costa | 02/06/1987 |
-| Darci Antonio Siqueira | 05/04/1968 |
-| Aline Jacinto da Silva Moura | 03/06/1993 |
-| Patricia de Oliveira Nicolino | 07/05/1970 |
-| Raquel Mariane Siqueira | 09/05/2000 |
-| Guilherme dos Santos | 14/07/2001 |
-| Maria Isabel de Souza Cassilha | 23/01/1995 |
-| Jefferson Neves da Silva | 11/05/1986 |
-| Cleandesa Andresa Medeiros de Lima Neves Silva | 03/08/1989 |
-| Luan Vilela de Pádua Corrêa | 04/02/1999 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 1 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

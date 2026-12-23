@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,18 +136,18 @@ Profissão;
 
 Residência.
 
-7 - As candidaturas deverão ser entregues pessoalmente ou remetidas pelo correio, com aviso de recepção, para o Instituto Politécnico de Viseu, Rua de Maximiano Aragão, 3500-155 Viseu.
+7 - As candidaturas deverão ser entregues pessoalmente ou remetidas pelo correio, com aviso de recepção, para o Instituto Politécnico de Viseu, Rua [morada]-155 Viseu.
 
 O júri será constituído pelos seguintes elementos:
 
-Presidente - Dr. António Soares de Sousa, professor-coordenador e vice-presidente do Instituto Politécnico de Viseu.
+Presidente - Dr. [nome], professor-coordenador e vice-presidente do Instituto Politécnico de Viseu.
 
 Vogais:
 
-Prof. Doutor Humberto Baquero Moreno, professor catedrático da Faculdade de Letras da Universidade do Porto.
+Prof. [nome], professor catedrático da Faculdade de Letras da Universidade do Porto.
 
-Prof. Doutor Alberto Manuel Vara Branco, professor-coordenador e presidente do conselho directivo da Escola Superior de Educação de Viseu.
+Prof. [nome], professor-coordenador e presidente do conselho directivo da Escola Superior de Educação de Viseu.
 
-Prof. Doutor Luís Morais Teixeira, professor associado da Universidade Lusíada.
+Prof. [nome], professor associado da Universidade Lusíada.
 
 7 de Junho de 2000. - O Presidente, João Pedro de Barros.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 502/2002 (2.ª série)
 
-Portaria n.º 502/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o COR TPAA RES-QPfe (001156-J) Alípio Carlos Nunes (CRMOB) do quadro de oficiais TPAA passe à situação de reforma, nos termos da alínea a) do n.º 1 do artigo 160.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho. Conta esta situação desde 6 de Fevereiro de 2002. Transita para o ARQC desde a mesma data.
+Portaria n.º 502/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o COR TPAA RES-QPfe ([número]) [nome] (CRMOB) do quadro de oficiais TPAA passe à situação de reforma, nos termos da alínea a) do n.º 1 do artigo 160.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho. Conta esta situação desde 6 de Fevereiro de 2002. Transita para o ARQC desde a mesma data.
 
-7 de Fevereiro de 2002. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, Jorge Manuel Antunes de Andrade, MGEN/PILAV.
+7 de Fevereiro de 2002. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, [nome], MGEN/PILAV.

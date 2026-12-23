@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 377/2023
 
-Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 84, de 2 de maio de 2023, o [Louvor n.º 152/2023](https://diariodarepublica.pt/dr/detalhe/louvor/152-2023-212438546), retifica-se que onde se lê «Doutora Raquel Barradas de Oliveira» deve ler-se «Doutora Raquel Barradas de Freitas» e que onde se lê «Mestre Rui Cardona de Freitas» deve ler-se «Mestre Rui Marco de Figueiredo Alves Cardona Ferreira».
+Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 84, de 2 de maio de 2023, o [Louvor n.º 152/2023](https://diariodarepublica.pt/dr/detalhe/louvor/152-2023-212438546), retifica-se que onde se lê «Doutora [nome]» deve ler-se «Doutora [nome]» e que onde se lê «Mestre [nome]» deve ler-se «Mestre [nome]».
 
 4 de maio de 2023. - A Secretária-Geral, Margarida Cortez.
 

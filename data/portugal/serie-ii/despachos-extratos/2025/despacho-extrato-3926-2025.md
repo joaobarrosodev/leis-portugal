@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por despacho do Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, de 12 de março de 2025, ao abrigo e para os fins dos artigos 68.º, n.º 1, e 70.º, n.º 1, da [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), de 14 de janeiro, foram nomeados como juízes de direito, em regime de estágio, com efeitos a 1 de março de 2025, e para exercerem funções nos tribunais a seguir indicados:
 
-1 - Manuel José Gonçalves Pimenta - Tribunal Administrativo e Fiscal de Braga;
+1 - [nome] - Tribunal Administrativo e Fiscal de Braga;
 
-2 - Diogo da Silva Cunha - Tribunal Administrativo e Fiscal de Almada/Tribunal Tributário de Lisboa;
+2 - [nome] - Tribunal Administrativo e Fiscal de Almada/Tribunal Tributário de Lisboa;
 
-3 - Natércia Rodrigues da Silva Claro - Tribunal Administrativo e Fiscal de Almada.
+3 - [nome] - Tribunal Administrativo e Fiscal de Almada.
 
 Posse: Dia 3 de abril de 2025, pelas 12 h 30 m, perante o Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, nas instalações do Supremo Tribunal Administrativo, ou no primeiro dia útil subsequente ao termo de eventual gozo de férias, de licenças de casamento, parentalidade, ou ao terminus de período de faltas por doença.
 

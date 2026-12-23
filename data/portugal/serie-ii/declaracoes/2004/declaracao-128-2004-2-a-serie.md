@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Declaração n.º 128/2004 (2.ª série). - Nos termos do despacho n.º 14 296/2
 
 Associação de Ténis de Mesa de Aveiro, com sede em Ovar;
 
-Sociedade Filarmónica do Sagrado Coração de Jesus e Maria, com sede em Chãs, Leiria.
+Sociedade [nome], com sede em Chãs, Leiria.
 
 5 de Maio de 2004. - O Secretário-Geral, José M. Sousa Rego.

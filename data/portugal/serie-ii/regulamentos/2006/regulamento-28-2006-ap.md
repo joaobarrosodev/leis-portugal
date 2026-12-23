@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Regulamento n.º 28/2006 - AP
 
-Vítor Manuel Martins Guerreiro, vice-presidente da Câmara Municipal de São Brás de Alportel, faz público que, nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, posteriormente alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e na sequência de deliberação da Câmara Municipal de São Brás de Alportel datada de 20 de Junho de 2006, está aberto a inquérito público, pelo período de 30 dias, a partir da publicação no Diário da República, 2.ª série, parte especial, o projecto de regulamento municipal da feira das antiguidades e velharias da vila de São Brás de Alportel.
+[nome], vice-presidente da Câmara Municipal de São Brás de Alportel, faz público que, nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, posteriormente alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e na sequência de deliberação da Câmara Municipal de São Brás de Alportel datada de 20 de Junho de 2006, está aberto a inquérito público, pelo período de 30 dias, a partir da publicação no Diário da República, 2.ª série, parte especial, o projecto de regulamento municipal da feira das antiguidades e velharias da vila de São Brás de Alportel.
 
 O processo pode ser consultado na Divisão Administrativa e Financeira da Câmara Municipal de São Brás de Alportel durante o horário normal de funcionamento.
 

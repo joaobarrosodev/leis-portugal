@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,16 +172,16 @@ d) Resultado da entrevista, se julgada necessária.
 
 12 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Manuel Torres Antunes Barradas, presidente do conselho científico da Escola Superior Agrária de Elvas.
+Presidente - [nome], presidente do conselho científico da Escola Superior Agrária de Elvas.
 
 Vogais efectivos:
 
-José Nobre de Oliveira Peça, professor associado da Universidade de Évora.
+[nome], professor associado da Universidade de Évora.
 
-Gonçalo Júdice Pargana Antunes Barradas, director da Escola Superior Agrária de Elvas.
+[nome], director da Escola Superior Agrária de Elvas.
 
 Vogal suplente:
 
-Francisco Luís Mondragão Rodrigues, professor-coordenador da Escola Superior Agrária de Elvas.
+[nome], professor-coordenador da Escola Superior Agrária de Elvas.
 
 15 de Maio de 2000. - O Presidente, Nuno Manuel Grilo de Oliveira.

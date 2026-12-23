@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ A Lei Geral do Trabalho em Funções Públicas, doravante abreviadamente designa
 
 Atendendo às especificidades dos serviços que o Município de Vila Nova de Paiva presta aos seus munícipes e utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, permitindo uma maior conciliação da vida pessoal e familiar com a vida profissional, elevando os níveis de motivação no desempenho das suas funções.
 
-Assim e com estes fundamentos celebra-se o presente Acordo Coletivo de Empregador Público, também designado de ACEP, entre a Câmara Municipal de Vila Nova de Paiva, representada pelo Presidente da Câmara Municipal, José Morgado Ribeiro, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos representado pelo, Secretário Nacional, José Ribeiro Jacinto dos Santos e pela Secretária Nacional, Ana Paula de Paiva Ribeiro Seabra, na qualidade de mandatários.
+Assim e com estes fundamentos celebra-se o presente Acordo Coletivo de Empregador Público, também designado de ACEP, entre a Câmara Municipal de Vila Nova de Paiva, representada pelo Presidente da Câmara Municipal, José Morgado Ribeiro, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos representado pelo, Secretário Nacional, [nome] e pela Secretária Nacional, [nome], na qualidade de mandatários.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -729,9 +731,9 @@ Pela Associação Sindical:
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de secretários nacionais e mandatários:
 
-José Ribeiro Jacinto dos Santos.
+[nome].
 
-Ana Paula de Paiva Ribeiro Seabra.
+[nome].
 
 Depositado em 4 de fevereiro de 2020, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 7/2020, a fl. 18 do livro n.º 3.
 

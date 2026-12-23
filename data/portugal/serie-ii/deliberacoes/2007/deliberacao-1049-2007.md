@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1190011:por
 title: Deliberação n.º 1049/2007
 short_title: null
-summary: Nomeação de Maria Helena Teresa Lemos Cardoso na categoria de inspectora tributária assessora principal do grupo
-  de pessoal de administração tributária
+summary: Nomeação de [nome] na categoria de inspectora tributária assessora principal do grupo de pessoal de administração
+  tributária
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,12 +97,12 @@ validation:
 
 # Deliberação n.º 1049/2007
 
-Considerando que Maria Helena Teresa de Lemos Cardoso tem vindo a exercer, sem interrupção, funções dirigentes desde 2 de Novembro de 2000, encontrando-se presentemente a exercer o cargo de chefe da Divisão de Inspecção Tributária, da Direcção de Finanças de Ponta Delgada;
+Considerando que [nome] tem vindo a exercer, sem interrupção, funções dirigentes desde 2 de Novembro de 2000, encontrando-se presentemente a exercer o cargo de chefe da Divisão de Inspecção Tributária, da Direcção de Finanças de Ponta Delgada;
 
 Considerando que esta funcionária, inspectora tributária assessora, grau 6, do grupo de pessoal de administração tributária do quadro de pessoal da Direcção-Geral dos Impostos, reúne os requisitos necessários e requereu o acesso à categoria de inspectora tributária assessora principal;
 
 Considerando o disposto nos n.os 2, 3, 4 e 5 do artigo 29.º e no artigo 30.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e ainda no n.º 2 do artigo 41.º do [Decreto-Lei n.º 557/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/557-1999-655311), de 17 de Dezembro:
 
-Obtida a confirmação dos respectivos pressupostos pela secretaria-geral, nos termos do n.º 1 do artigo 30.º da Lei n.º 2/2004, determino o provimento da funcionária Maria Helena Teresa de Lemos Cardoso na categoria de inspectora tributária assessora principal do grupo de pessoal de administração tributária, com efeitos a partir de 2 de Novembro de 2006.
+Obtida a confirmação dos respectivos pressupostos pela secretaria-geral, nos termos do n.º 1 do artigo 30.º da Lei n.º 2/2004, determino o provimento da funcionária [nome] na categoria de inspectora tributária assessora principal do grupo de pessoal de administração tributária, com efeitos a partir de 2 de Novembro de 2006.
 
 15 de Maio de 2007. - O Director-Geral, Paulo Moita de Macedo.

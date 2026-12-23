@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-ooo-1919-274579
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-ooo-1919-274579
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09823/1346VVVV1346XXXX.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 35ed0cabe3b5c8be38d837af5253ba028da6e7e4e8ae931ae399a9b922fcc491
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:16Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-OOO
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09823/1346VVVV1346XXXX.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09823/1346VVVV1346XXXX.pdf)
+
+Tendo em vista que o número de oficiais do quadro dos auxiliares torpedeiros e o dos sargentos ajudantes torpedeiros clectricistas e dos sargentos ajudantes arti- fices torpedeiros electricistas é muito reduzido ;
+
+Considerando que, pelo desenvolvimento que tem tomado na nossa marinha de guerra, 05 serviços quo aquelas classes prestam já estão exigindo um pessoal graduado mais numeroso ;
+
+Considerando & conveniência de adjuntos a cada encarregado de instrução na Escola Prática de Torpedos e Electricidade existirem permanentemente oficiais práticos aúxiliando a mesma instrução, conveniência que o Conselho Escolar daquela Escola indica ;
+
+Considerando que o desenvolvimento dos serviços da Esquadrilha de Submersíveis tambêm está exigindo au- | mento de pessoal das citadas espocialidades :
+
+Em nome da Nação, o Govêrno. da República Portuguesa decreta, e eu promulgo, para valer como.lei, o seguinte :
+
+Artigo 1.º O quadro dos oficiais auxiliares torpedeiros passará a ser de 3 primeiros tenentes e 7 segundos tenentes e guardas-marinhas.
+
+Art. 2.º O quadro dos sargentos ajudantes torpedeiros electricistas será de 4.
+
+Art. 3.º O quadro dos sargentos ajudantes artífices torpedeiros electricistas será de 4.
+
+Art. 4.º As condições de promoção nestas classes continuarão a ser as que regula a legislação actualmente om vigor.
+
+- Art. 5.º Esto decreto entra imediatamente em vigor é revoga à legislação em contrário.
+
+. Determina-se portanto gue todas as autoridades, à quem o conhecimento e execução do presente decreto com fôrça de lei pertencer, o cuinpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam pablicar. Paços do Covêrno da República, 10 de Maio de 1919. — João po Caxro w Castro SILVA ÂNTUNES — -Domingos Leite Pereira — António Joaguim Granjo — Amilcar da Silva Ramadu Curto — António Maria Baptista — Vitor José de Deusa de Mucedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio Martins — Jodo Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunês- — Luis de Brito Guimardes.

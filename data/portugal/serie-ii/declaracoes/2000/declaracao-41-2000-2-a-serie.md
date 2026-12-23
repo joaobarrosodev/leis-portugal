@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 41/2000 (2.ª série)
 
-Declaração n.º 41/2000 (2.ª série). - Entre o Observatório das Ciências e das Tecnologias e a licenciada Maria Teresa Donas Boto Vaz Pato foi celebrado contrato de trabalho a termo certo, em regime de substituição, pelo prazo de um ano, renovável, com efeitos a partir de 1 de Fevereiro, para exercer funções equiparadas à categoria de técnico superior principal, índice 650, escalão 4.
+Declaração n.º 41/2000 (2.ª série). - Entre o Observatório das Ciências e das Tecnologias e a licenciada [nome] foi celebrado contrato de trabalho a termo certo, em regime de substituição, pelo prazo de um ano, renovável, com efeitos a partir de 1 de Fevereiro, para exercer funções equiparadas à categoria de técnico superior principal, índice 650, escalão 4.
 
 A remuneração mensal é actualizável na mesma percentagem que vier a ser atribuída aos funcionários públicos que desempenhem as mesmas funções. (Excluída de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 11855/2025
 
-Por despacho da Reitora da Universidade de Évora de 11/09/2025, foi renovada a comissão de serviço da licenciada Minervina das Neves Teixeira de Carvalho, como Chefe da Divisão de Registo e Certificação Escolares dos Serviços Administrativos (cargo de direção intermédia de 2.º grau), nos termos do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, pelo período de três anos, com efeitos a partir de 10/11/2025.
+Por despacho da Reitora da Universidade de Évora de 11/09/2025, foi renovada a comissão de serviço da licenciada [nome], como Chefe da Divisão de Registo e Certificação Escolares dos Serviços Administrativos (cargo de direção intermédia de 2.º grau), nos termos do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, pelo período de três anos, com efeitos a partir de 10/11/2025.
 
 29/09/2025. - A Administradora da Universidade de Évora, Ana Cristina Centeno.
 

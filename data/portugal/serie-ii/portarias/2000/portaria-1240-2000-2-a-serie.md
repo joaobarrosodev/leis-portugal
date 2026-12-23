@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ Portaria n.º 1240/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Oficiais RHL:
 
-ASPOFG RHL SEN (129537-D) Vasco Pinheiro Robalo - SDFA.
+ASPOFG RHL SEN ([número]) [nome] - SDFA.
 
-ASPOFG RHL SEN (129536-F) Alexandre Miguel Pereira Oliveira Santos - ISFA.
+ASPOFG RHL SEN ([número]) [nome] - ISFA.
 
-ASPOFG RHL SEN (129534-K) Ana Paula Gonzaga Gomes Cardoso de Albuquerque - SJD.
+ASPOFG RHL SEN ([número]) [nome] - SJD.
 
-ASPOFG RHL SEN (129552-H) Ana Isabel Antunes Barata Martins - CFMTFA.
+ASPOFG RHL SEN ([número]) [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 7 de Junho de 2000.
 
-29 de Junho de 2000. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+29 de Junho de 2000. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

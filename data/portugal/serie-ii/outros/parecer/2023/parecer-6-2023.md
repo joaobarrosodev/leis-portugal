@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -374,7 +376,7 @@ Ficha técnica
 
 Índice de quadros
 
-Quadro 1 - Marcos da Reforma e dos Investimentos enquadrados na componente 17 do PRR a concretizar até 2023
+Quadro 1 - [nome] enquadrados na componente 17 do PRR a concretizar até 2023
 
 Quadro 2 - Repartição anual do Investimento TD-C17-i01.01
 
@@ -825,7 +827,7 @@ Outros fluxos financeiros
 
 44 - O Relatório da Conta deveria apresentar uma abordagem mais detalhada dos apoios concedidos a entidades não pertencentes à administração pública, dada a sua materialidade e natureza não reembolsável. Os apoios concedidos a entidades fora do setor das administrações públicas ascenderam a 5 949 M(euro), sendo o aumento de 1 643 M(euro) face a 2021 explicado, sobretudo, pelas medidas na área do ambiente, para amortecer o efeito do crescimento dos preços da energia nas famílias e nas empresas. A natureza não reembolsável destes apoios exige um escrutínio rigoroso, que passa pela transparência da informação, sobretudo quanto às finalidades que visam atingir. Apesar de obrigatória a publicitação dos apoios concedidos a particulares, subsistem abordagens distintas no reporte o que tem condicionado a qualidade da informação. É necessário clarificar o conceito destes apoios e harmonizar a informação a divulgar no Relatório da Conta, uma vez que os dados das entidades nem sempre coincidem com a execução orçamental e a informação da Conta revela inconsistências entre mapas. (Cfr. ponto C.4.3.2)
 
-45 - Em 2022, não foram concedidos novos apoios ao setor financeiro, embora se tenha verificado uma despesa de 7 M(euro) de encargos com a reprivatização do BPN. Pela primeira vez, desde o início da crise financeira internacional de 2007/2008, verificou-se um saldo favorável ao Estado (165 M(euro), apesar de o valor acumulado continuar negativo (-21 883 M(euro). A receita totalizou 173 M(euro), relativos a amortização de empréstimos concedidos e recebimento de dividendos. O valor nominal dos ativos no final do ano (10 414 M(euro) corresponde a cerca de metade dos encargos líquidos suportados, fundamentando uma fraca expetativa de virem a ser recuperados. Em 2022 assinala-se ainda o aumento de capital do Novo Banco através da conversão dos direitos atribuídos ao Estado ao abrigo do Regime Especial Aplicável aos Ativos por Impostos Diferidos que, conforme ficara acordado no Contrato de Venda e Subscrição celebrado com a Lone Star, diluiu apenas a participação pública no banco através do Fundo de Resolução, com o acionista privado a manter a participação de 75 %.
+45 - Em 2022, não foram concedidos novos apoios ao setor financeiro, embora se tenha verificado uma despesa de 7 M(euro) de encargos com a reprivatização do BPN. Pela primeira vez, desde o início da crise financeira internacional de 2007/2008, verificou-se um saldo favorável ao Estado (165 M(euro), apesar de o valor acumulado continuar negativo (-21 883 M(euro). A receita totalizou 173 M(euro), relativos a amortização de empréstimos concedidos e recebimento de dividendos. O valor nominal dos ativos no final do ano (10 414 M(euro) corresponde a cerca de metade dos encargos líquidos suportados, fundamentando uma fraca expetativa de virem a ser recuperados. Em 2022 assinala-se ainda o aumento de capital do Novo Banco através da conversão dos direitos atribuídos ao Estado ao abrigo do Regime Especial Aplicável aos Ativos por Impostos Diferidos que, conforme ficara acordado no Contrato de Venda e Subscrição celebrado com a [nome], diluiu apenas a participação pública no banco através do Fundo de Resolução, com o acionista privado a manter a participação de 75 %.
 
 (Cfr. ponto C.4.3.3)
 
@@ -989,7 +991,7 @@ Por outro lado, em resultado da auditoria realizada, verificaram-se não existir
 
 Em 2021, o processo de implementação da LEO foi enquadrado no âmbito de um conjunto de projetos financiados pelo Programa de Recuperação e Resiliência (PRR), num total de 122 M(euro). Se, por um lado, este financiamento permite concretizar investimentos úteis à prossecução deste processo, por outro, não reduz, por si só, os riscos de incertezas e atrasos que se acumulam já desde 2016. Tais atrasos são visíveis, desde logo, por o plano de implementação da LEO, ajustado no início de 2022 (12), estar desde agosto desse ano, novamente, em processo de revisão (13) e por insuficiente envolvimento dos vários intervenientes definidos na própria LEO. Com efeito, o atual plano - elemento essencial para definir o rumo da reforma, atribuir responsabilidades, organizar recursos e calendarizar atividades - não foi objeto de apreciação pelo Gabinete Técnico da Unidade de Implementação da LEO (UniLEO), nem se encontra aprovado pelo Ministro das Finanças, o que em nada contribui para a credibilidade de um processo de natureza estrutural e de uma dimensão que abrange toda a administração pública.
 
-O calendário deste processo foi já atualizado três vezes (14) e a previsão atual encontra-se já desatualizada, tal como demonstra a Figura 1, com a UniLEO e a DGO a salientar, em contraditório, "... a necessidade de ajustamento do planeamento da Reforma face ao plano que resultou da contratualização do PRR, dado que este último veio a adensar aos compromissos de cumprimento da LE0 um conjunto de Marcos PRR...".
+O calendário deste processo foi já atualizado três vezes (14) e a previsão atual encontra-se já desatualizada, tal como demonstra a Figura 1, com a UniLEO e a DGO a salientar, em contraditório, "... a necessidade de ajustamento do planeamento da Reforma face ao plano que resultou da contratualização do PRR, dado que este último veio a adensar aos compromissos de cumprimento da LE0 um conjunto de [nome]...".
 
 Figura 1 - Fases de implementação da LEO e desenvolvimentos em curso, por exercício orçamental
 
@@ -1034,7 +1036,7 @@ Projetos de implementação da LEO integrados no PRR
 
 O PRR inclui sete reformas e onze investimentos que contribuem para a implementação da LEO (cfr. Anexo A1), dependendo o desembolso das tranches de financiamento do cumprimento de marcos. Dos treze marcos a concretizar até ao final de 2023, quatro encontram-se concluídos, outros quatro em incumprimento e cinco estão atrasados (cfr. Quadro 1).
 
-Quadro 1 - Marcos da Reforma e dos Investimentos enquadrados na componente 17 do PRR a concretizar até 2023
+Quadro 1 - [nome] enquadrados na componente 17 do PRR a concretizar até 2023
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/223596739/223596807.png) |
 | --- |
@@ -1342,7 +1344,7 @@ Todos os anos se têm vindo a verificar alterações neste universo, em particul
 
 ♦ Ausência de reporte da TDC - The Discoveries Centre for Regenerative and Precision Medicine - Associação, da Universidade do Minho, entidade não ativa apesar de ter integrado o OE 2022 (97);
 
-♦ Extinção de 5 entidades ao longo do ano - 3 delas decorrentes da orgânica do XXIII Governo Constitucional e 2 sociedades (Polis Litoral Ria Formosa, S. A. e Polis Litoral Sudoeste - Sociedade para a Requalificação e Valorização do Sudoeste Alentejano e Costa Vicentina).
+♦ Extinção de 5 entidades ao longo do ano - 3 delas decorrentes da orgânica do XXIII Governo Constitucional e 2 sociedades ([nome] Ria Formosa, [nome] - Sociedade para a Requalificação e Valorização do Sudoeste Alentejano e Costa Vicentina).
 
 Quanto à correção do universo da AC, constatou-se:
 
@@ -1671,7 +1673,7 @@ A fiabilidade do reporte da receita apresenta fragilidades, uma vez que não est
 
 Em contraditório, a DGO informa que a partir de 2023 o reporte será melhorado, uma vez que passará a incluir no Sistema de Gestão de Receitas (SGR) o registo e a entrega ao Estado das receitas das escolas dos ensinos básico e secundário, bem como informação completa relativamente aos classificadores orçamentais, abrangendo a classificação orgânica, a fonte de financiamento, o programa e a medida. O Tribunal irá acompanhar estes desenvolvimentos, considerando o seu potencial contributo para a maior transparência da informação relativa à execução orçamental da receita.
 
-O Mapa M17 - Receitas cobradas, por classificação económica, comparadas com o ano económico anterior (Volume II Tomo I), subvaloriza os valores indicados para 2021 em 1 393 M(euro), por não incluir a execução orçamental dos Ministérios da Agricultura, Mar e Coesão Territorial, erro que também afeta a coluna de "diferença em relação à cobrança de 2021" (165). Em contraditório, a DGO remeteu ao Tribunal uma versão corrigida sem, porém, ter retificado a informação que disponibiliza online.
+O Mapa M17 - Receitas cobradas, por classificação económica, comparadas com o ano económico anterior (Volume [nome] I), subvaloriza os valores indicados para 2021 em 1 393 M(euro), por não incluir a execução orçamental dos Ministérios da Agricultura, Mar e Coesão Territorial, erro que também afeta a coluna de "diferença em relação à cobrança de 2021" (165). Em contraditório, a DGO remeteu ao Tribunal uma versão corrigida sem, porém, ter retificado a informação que disponibiliza online.
 
 2.2.1 - Receita fiscal
 
@@ -1775,7 +1777,7 @@ Gráfico 20 - Destinatários das receitas fiscais consignadas - 2022 e variaçã
 
 Como evidencia o gráfico, verifica-se que 70,8 % da receita consignada de impostos (198) se destina:
 
-♦ À SS (1 759 M(euro), 40,1 %) (199), aumentando face a 2021, nomeadamente, na consignação da receita de IRC afeta aoF FEFSS (+57 M(euro) e no IVA Social consignado ao IGFSS (+55 M(euro);
+♦ À SS (1 759 M(euro), 40,1 %) (199), aumentando face a 2021, nomeadamente, na consignação da receita de IRC afeta aoF FEFSS (+57 M(euro) e no [nome] consignado ao IGFSS (+55 M(euro);
 
 ♦ Às infraestruturas rodoviárias (609 M(euro), 13,9 %), a contribuição do serviço rodoviário;
 
@@ -2186,7 +2188,7 @@ Gráfico 31 - Previsão das maturidades da dívida de médio e longo prazo
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/223596739/223596978.png) |
 | --- |
 
-No que respeita aos detentores da dívida, apesar do aumento de subscritores de CA, continua a destacar-se o aumento do peso do Eurosistema - no gráfico, Banco Central Europeu (BCE) e Banco de Portugal (BdP) -, refletindo os programas de compra de ativos, Public Sector Purchase Programme (PSPP) e Pandemic Emergency Purchase Programe (PEPP).
+No que respeita aos detentores da dívida, apesar do aumento de subscritores de CA, continua a destacar-se o aumento do peso do Eurosistema - no gráfico, Banco Central Europeu (BCE) e Banco de Portugal (BdP) -, refletindo os programas de compra de ativos, Public Sector Purchase Programme (PSPP) e [nome] (PEPP).
 
 Nos últimos anos, o BdP tem assegurado a compra de um montante significativo e crescente de títulos de dívida pública portuguesa. Em 2022, o BdP reforçou a sua posição como maior credor da dívida pública titulada (43,3 %) e, em novembro, detinha 74,5 mil M(euro) em títulos de dívida portuguesa. Por sua vez, o BCE detinha 8,6 % (14,7 mil M(euro) (cfr. Gráfico 32).
 
@@ -2632,7 +2634,7 @@ De referir que a dispensa a que o I3S faz referência, apesar de abranger també
 
 ♦ Relativamente às EPNF, verifica-se o incumprimento da Portugal Capital Ventures - Sociedade de Capital de Risco, S. A., entidade que em 2022 deixou de estar dispensada por lei, identificando-se 14,6 M(euro) de fundos fora do Tesouro (378). Em contraditório, a Portugal Capital Ventures argumenta não estar sujeita ao princípio da unidade de tesouraria do Estado, o que aliás é, desde logo, contrariado pela própria lei que tem vindo a dispensar explicitamente a Portugal Capital Ventures do cumprimento da UTE.
 
-Relativamente às 77 Instituições de Ensino Superior (IES), identificaram-se 387 M(euro) de disponibilidades e aplicações fora do Tesouro (mais 26 M(euro) que em 2021). Porém, considerando o regime especial destas entidades (379), apenas foi identificado um total de 3 M(euro) de fundos do OE fora do IGCP (380), em situação de incumprimento, referentes designadamente à Universidade do Minho (2,7 M(euro), ao Instituto Politécnico de Viana do Castelo (212 m(euro), à Universidade de Lisboa-reitoria (124 m(euro) e à Universidade dos Açores (13 m(euro). Em contraditório, o Instituto Politécnico de Viana do Castelo, a Universidade de Lisboa-reitoria e a Universidade dos Açores vieram alegar que não se encontram em incumprimento da UTE, no entanto, apresentam informação não totalmente consistente com o reporte à DGO (SIGO, ficheiros da DGO sobre o cumprimento da UTE e CGE) e não seguem a metodologia de avaliação da UTE no âmbito do RJIES (381), uma vez que não incluem os fundos do OE fora do IGCP.
+Relativamente às 77 Instituições de Ensino Superior (IES), identificaram-se 387 M(euro) de disponibilidades e aplicações fora do Tesouro (mais 26 M(euro) que em 2021). Porém, considerando o regime especial destas entidades (379), apenas foi identificado um total de 3 M(euro) de fundos do OE fora do IGCP (380), em situação de incumprimento, referentes designadamente à Universidade do Minho (2,7 M(euro), ao Instituto Politécnico de Viana do Castelo (212 m(euro), à Universidade de Lisboa-reitoria (124 m(euro) e à Universidade dos Açores (13 m(euro). Em contraditório, o Instituto Politécnico de Viana do Castelo, a Universidade de Lisboa-reitoria e a Universidade dos Açores vieram alegar que não se encontram em incumprimento da UTE, no entanto, apresentam informação não totalmente consistente com o reporte à DGO (SIGO, ficheiros da DGO sobre o cumprimento da [nome]) e não seguem a metodologia de avaliação da UTE no âmbito do RJIES (381), uma vez que não incluem os fundos do OE fora do IGCP.
 
 De referir que o regime legal determina a entrega pelas entidades dos rendimentos de todas as disponibilidades e aplicações financeiras auferidos fora da tesouraria do Estado (seja por incumprimento ou por dispensa). Do total de 114 M(euro) (mais 98 M(euro) face a 2021) (382) de rendimentos auferidos, apenas foram entregues 0,7 M(euro) (383). A quase totalidade de rendimentos não entregues foram auferidos pela CGA (113 M(euro). Note-se que, apesar de a CGA ser uma entidade dispensada por lei (384), a entrega dos rendimentos auferidos só não é obrigatória quando, em situações excecionais, seja dispensada pelo Ministro das Finanças, o que se verificou nos anos anteriores. Em 16/03/2022, a CGA também solicitou autorização para a dispensa, porém, o despacho favorável do IGCP só foi exarado a 12/07/2023.
 
@@ -2696,7 +2698,7 @@ A CSS resulta da consolidação das contas individuais das entidades (395). Rela
 
 No que respeita ao IGFSS, o Fiscal Único tem vindo a justificar, nos últimos três anos, a não emissão de CLC para efeitos de submissão na plataforma do TC, com a falta de elementos suficientes para formular uma opinião no prazo de prestação de contas ao Tribunal (396). De entre os seis fiscais únicos dos institutos públicos da segurança social, o do II é o único que se mantém em funções (397) apesar do respetivo mandato ter terminado a 23/05/2019 (398) e do respetivo conselho diretivo ter solicitado à Tutela, já por duas vezes, a renovação do mandato, sem que tivesse obtido qualquer resposta.
 
-As CLC do ISS, do ISSA e do FGS foram emitidas com reservas e ênfases nas áreas identificadas na figura seguinte.
+As CLC do ISS, do [nome] foram emitidas com reservas e ênfases nas áreas identificadas na figura seguinte.
 
 Figura 10 - CLC das contas individuais das entidades do perímetro da CSS - Principais áreas de reservas e ênfases
 
@@ -3365,7 +3367,7 @@ Quadro 69 - Transferências para a UE
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/223596739/223597036.png) |
 | --- |
 
-Para o decréscimo global de 151,4 M(euro) (-5,8 %) verificado nas transferências totais para a UE, contribuíram, essencialmente, a diminuição do RP RNB de 166,0 M(euro) (-9,6 %), a Redução RNB da Dinamarca, dos Países Baixos, da Alemanha, da Suécia e da Áustria (-1,6 M(euro) e a inexistência de Ajustamentos dos RP IVA e RNB. As transferências continuaram a respeitar maioritariamente ao RP RNB (63,8 % do total das transferências), porém os Direitos aduaneiros e o RP IVA, representam, no seu conjunto, quase 1/3 do total das transferências efetuadas para a UE (28,3 %).
+Para o decréscimo global de 151,4 M(euro) (-5,8 %) verificado nas transferências totais para a UE, contribuíram, essencialmente, a diminuição do RP RNB de 166,0 M(euro) (-9,6 %), a Redução RNB da Dinamarca, dos Países Baixos, da Alemanha, da Suécia e da Áustria (-1,6 M(euro) e a inexistência de Ajustamentos dos [nome]. As transferências continuaram a respeitar maioritariamente ao RP RNB (63,8 % do total das transferências), porém os Direitos aduaneiros e o [nome], representam, no seu conjunto, quase 1/3 do total das transferências efetuadas para a UE (28,3 %).
 
 No decurso das verificações realizadas, observou-se ainda que:
 
@@ -3594,7 +3596,7 @@ Gráfico 56 - Finalidades dos apoios concedidos pelo Fundo Ambiental - 2022
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/223596739/223597048.png) |
 | --- |
 
-Especificamente em 2022, parte significativa das verbas atribuídas através do FA destinaram-se a mitigar os aumentos dos preços da energia para famílias e empresas, designadamente: 1 000 M(euro) para apoio extraordinário ao Sistema Nacional de Gás (559), 500 M(euro) para financiar o desconto a aplicar nas tarifas sociais de acesso às redes de eletricidade (560), 421 M(euro) para promover a utilização das energias renováveis (561), 38 M(euro) para o apoio extraordinário ao setor dos transportes públicos de passageiros (562). As entidades recetoras destes apoios são bastante diversificadas, distribuindo-se por instituições e particulares, abrangendo um universo estimado de mais de 65 mil beneficiários (563). Destaca-se a SU Eletricidade, S. A. (564), com cerca de metade do valor total dos apoios (1 027 M(euro) para aplicar no desconto das tarifas do setor energético e na promoção da utilização das energias renováveis, e a REN Gasodutos, S. A. (1 000 M(euro), 48,0 %), para estabilização do preço do gás (565). A restante parcela foi distribuída, nomeadamente, por diversas empresas de águas e resíduos (Águas do Norte (11 M(euro) e Águas de Lisboa e Vale do Tejo (11 M(euro)) e empresas da indústria do papel (25 M(euro).
+Especificamente em 2022, parte significativa das verbas atribuídas através do FA destinaram-se a mitigar os aumentos dos preços da energia para famílias e empresas, designadamente: 1 000 M(euro) para apoio extraordinário ao Sistema Nacional de Gás (559), 500 M(euro) para financiar o desconto a aplicar nas tarifas sociais de acesso às redes de eletricidade (560), 421 M(euro) para promover a utilização das energias renováveis (561), 38 M(euro) para o apoio extraordinário ao setor dos transportes públicos de passageiros (562). As entidades recetoras destes apoios são bastante diversificadas, distribuindo-se por instituições e particulares, abrangendo um universo estimado de mais de 65 mil beneficiários (563). Destaca-se a SU Eletricidade, S. A. (564), com cerca de metade do valor total dos apoios (1 027 M(euro) para aplicar no desconto das tarifas do setor energético e na promoção da utilização das energias renováveis, e a [nome], S. A. (1 000 M(euro), 48,0 %), para estabilização do preço do gás (565). A restante parcela foi distribuída, nomeadamente, por diversas empresas de águas e resíduos (Águas do Norte (11 M(euro) e Águas de Lisboa e Vale do Tejo (11 M(euro)) e empresas da indústria do papel (25 M(euro).
 
 Por sua vez, os apoios concedidos pelo Instituto de Financiamento da Agricultura e Pescas (IFAP) (1 621 M(euro), principalmente através do Fundo Europeu Agrícola de Garantia (894 M(euro) e do Fundo Europeu Agrícola de Desenvolvimento Rural (641 M(euro), abrangeram um universo estimado de mais de duzentos e trinta mil beneficiários.
 
@@ -3689,7 +3691,7 @@ Quadro 77 - Apoios públicos ao setor financeiro - por tipo de instrumento - 200
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/223596739/223597053.png) |
 | --- |
 
-Nestes ativos incluem-se ações, cujo valor nominal de 4 906 M(euro) reflete uma variação positiva de 62 M(euro) face a 31/12/2021 (583), no essencial, devido à variação do valor detido em conjunto pelo Estado e pelo FdR no capital social do NB. Em 2022, o NB registou um aumento de capital (584) por efeito da conversão de créditos fiscais que haviam sido atribuídos ao Estado, referentes aos anos de 2016 e 2017, ao abrigo do regime especial aplicável aos ativos por impostos diferidos (585). A conversão dos direitos atribuídos ao Estado (através da DGTF) conduziu ao aumento da sua participação para 5,69 % com a consequente diluição da participação da Lone Star e do FdR. Porém, uma vez que, nos termos do Contrato de Venda e Subscrição de 75 % do capital social do NB celebrado com a Lone Star, o efeito dessa diluição deve afetar exclusivamente a participação do FdR, o Fundo transmitiu à Lone Star, o valor correspondente em ações vendo, em 31/12/2022, a sua participação reduzida de 23,44 % para 19,31 %, por forma a manter a participação de 75 % do acionista privado.
+Nestes ativos incluem-se ações, cujo valor nominal de 4 906 M(euro) reflete uma variação positiva de 62 M(euro) face a 31/12/2021 (583), no essencial, devido à variação do valor detido em conjunto pelo Estado e pelo FdR no capital social do NB. Em 2022, o NB registou um aumento de capital (584) por efeito da conversão de créditos fiscais que haviam sido atribuídos ao Estado, referentes aos anos de 2016 e 2017, ao abrigo do regime especial aplicável aos ativos por impostos diferidos (585). A conversão dos direitos atribuídos ao Estado (através da DGTF) conduziu ao aumento da sua participação para 5,69 % com a consequente diluição da participação da [nome] e do FdR. Porém, uma vez que, nos termos do Contrato de Venda e Subscrição de 75 % do capital social do NB celebrado com a [nome], o efeito dessa diluição deve afetar exclusivamente a participação do FdR, o Fundo transmitiu à [nome], o valor correspondente em ações vendo, em 31/12/2022, a sua participação reduzida de 23,44 % para 19,31 %, por forma a manter a participação de 75 % do acionista privado.
 
 4.4 - Benefícios fiscais
 
@@ -4255,7 +4257,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (12) No seguimento da contratualização dos financiamentos do PRR.
 
-(13) Foi contratada a 01/08/2022, uma empresa privada, no âmbito do investimento 10 do PRR. Este investimento refere-se à contratação de PMO (project management office) para os investimentos do PRR, incluindo a sua monitorização. Em sede de contraditório e em resposta conjunta, a UniLEO e a DGO referem que esta contratação não visou a revisão do planeamento. Contudo, o caderno de encargos estipula que seja entregue uma "Proposta de revisão do Plano de Implementação dos projetos da Lei de Enquadramento Orçamental e do SNC-AP" e o plano de trabalhos da empresa contratada prevê a "atualização dos planos da LEO e do SNC-AP".
+(13) Foi contratada a 01/08/2022, uma empresa privada, no âmbito do investimento 10 do PRR. Este investimento refere-se à contratação de PMO (project management office) para os investimentos do PRR, incluindo a sua monitorização. Em sede de contraditório e em resposta conjunta, a UniLEO e a DGO referem que esta contratação não visou a revisão do planeamento. Contudo, o caderno de encargos estipula que seja entregue uma "Proposta de revisão do Plano de Implementação dos projetos da Lei de Enquadramento Orçamental e do SNC-AP" e o plano de trabalhos da empresa contratada prevê a "atualização dos planos da [nome]".
 
 (14) Inicialmente prevista para 2019, foi recalendarizada para 2021 pela Lei 37/2018, de 07/08 e até 2027, de forma faseada, pela Lei 41/2020, de 18/08.
 
@@ -4421,7 +4423,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (95) Fundo de Eficiência Energética, Fundo Florestal Permanente, Fundo para a Sustentabilidade Sistémica do Setor Energético, extintos por fusão no Fundo Ambiental no final de 2021.
 
-(96) MOBI.E, S. A. - National Electric Mobility Network (por ter deixado de ser classificada nas administrações públicas pelo INE e PARBANCA, SGPS, S. A. (fundida por incorporação na Caixa-Participações SGPS), a que acrescem 4 entidades já sem execução reportada em 2021: Fundação Luís de Molina e Empordef - Engenharia Naval, S. A. (por liquidação), IFD - Instituição Financeira de Desenvolvimento, S. A. e a SPGM - Sociedade de Investimento, S. A. (fundidas por incorporação).
+(96) MOBI.E, S. A. - National Electric Mobility Network (por ter deixado de ser classificada nas administrações públicas pelo [nome], SGPS, S. A. (fundida por incorporação na Caixa-Participações SGPS), a que acrescem 4 entidades já sem execução reportada em 2021: Fundação [nome] - Engenharia Naval, S. A. (por liquidação), IFD - Instituição Financeira de Desenvolvimento, S. A. e a SPGM - Sociedade de Investimento, S. A. (fundidas por incorporação).
 
 (97) O RCGE 2022 refere, e a DGO reitera em contraditório, a extinção desta entidade, comprovando-se que a mesma ocorreu a 07/12/2021.
 
@@ -4627,7 +4629,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (198) Em cada ano, podem existir diferenças entre o valor cobrado e o transferido para as entidades beneficiárias, que se justificam pelo normal desfasamento temporal entre a cobrança e a afetação de verbas às beneficiárias, mas também pelo facto de, em algumas situações, o valor a transferir não corresponder, nos termos da lei, ao valor cobrado (como sucede com o adicional ao IMI, uma vez que a parte a transferir para o FEFSS corresponde à cobrança líquida das correspondentes deduções à coleta a que houver lugar em sede do IRS e do IRC). Em alguns casos, essas diferenças resultam também de dificuldades no apuramento e no processamento dos montantes a transferir, designadamente pela falta de clareza das normas que regulamentam a consignação (cfr. ponto 3.4.1 sobre a afetação ao FEFSS de parte da receita do IRC).
 
-(199) Corresponde: i) ao IVA Social (970 M(euro), jogos sociais e imposto do jogo (230 M(euro), afetos à SS; ii) afetos ao FEFSS: parte da receita do IRC (394 M(euro), o adicional ao IMI (127 M(euro) e o adicional de solidariedade sobre o setor bancário (38 M(euro).
+(199) Corresponde: i) ao [nome] (970 M(euro), jogos sociais e imposto do jogo (230 M(euro), afetos à SS; ii) afetos ao FEFSS: parte da receita do IRC (394 M(euro), o adicional ao IMI (127 M(euro) e o adicional de solidariedade sobre o setor bancário (38 M(euro).
 
 (200) Cfr. Anexo C5.
 
@@ -4787,7 +4789,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (278) Exclui o valor pago entre entidades do perímetro orçamental (nos juros da dívida direta, 289 M(euro) à SS, 225 M(euro) aos SFA e 96 m(euro) a SI e nos juros pagos por SFA, 0,5 M(euro) a SI e 1 M(euro) a SFA).
 
-(279) Devido à valorização da carteira a cargo do IGCP (em 145 M(euro), para a qual contribuiu, sobretudo, o instrumento Cross Currency Interest Rate Swap (CCIRS)) e à valorização dos derivados detidos pela ML e pela Metro do Porto (em 217 M(euro).
+(279) Devido à valorização da carteira a cargo do IGCP (em 145 M(euro), para a qual contribuiu, sobretudo, o instrumento [nome] (CCIRS)) e à valorização dos derivados detidos pela ML e pela Metro do Porto (em 217 M(euro).
 
 (280) A dívida direta do Estado (Mapa 15 da CGE) limita-se à dívida sob gestão do IGCP, avaliada ao valor nominal e não consolidado. Por sua vez, a dívida apurada pelo TC integra a dívida direta e a dívida das restantes entidades da administração central, compilada com base em informação recolhida junto das entidades, e, sendo consolidada, é deduzida da que é detida por entidades da administração central e segurança social.
 
@@ -4811,11 +4813,11 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (290) Inclui juros corridos no valor de 83 M(euro).
 
-(291) Cfr. Mapa 25 da CGE 2022, Vol. II, Tomo I.
+(291) Cfr. Mapa 25 da CGE 2022, Vol. II, [nome]
 
 (292) São contabilizados como "encargos pagáveis" os montantes requisitados ao OE (para pagamento de despesa com amortizações ou juros) ou os montantes recebidos no âmbito de operações de dívida (como por exemplo os juros corridos recebidos na emissão de OT) que, por algum motivo, ficam na posse do IGCP até ao efetivo pagamento ou até à data da sua prescrição a favor do FRDP.
 
-(293) Vol. I Tomo III, Mapa 16 "Encargos com Juros da Dívida pública a cargo do IGCP" e Vol. II Tomo I, Mapa M63 "Encargos de Amortizações da dívida Pública a cargo do IGCP".
+(293) Vol. I Tomo III, Mapa 16 "Encargos com Juros da Dívida pública a cargo do IGCP" e Vol. II [nome] I, Mapa M63 "Encargos de Amortizações da dívida Pública a cargo do IGCP".
 
 (294) Situação que resulta num recebimento, que nos termos da alínea ii), n.º 3, art. 15.º da LEO, por ser uma receita de juros associada à emissão de dívida pública, deve ser abatida às despesas da mesma natureza.
 
@@ -4835,7 +4837,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (302) Aprovado pela Lei 61/2014, de 26/08.
 
-(303) O aumento de capital foi de 250 M(euro) (de 6 055 M(euro) para 6 305 M(euro) e resultou da conversão dos direitos que haviam sido atribuídos ao Estado, que levaram a um aumento da participação do Estado de 1,56 % para 5,69 %, com a consequente diluição da participação da Lone Star e do FdR. Porém, uma vez que, nos termos do Contrato de Venda e Subscrição de 75 % do capital social do NB celebrado com a Lone Star, o efeito dessa diluição deve afetar exclusivamente a participação do FdR, o Fundo transmitiu à Lone Star, o valor correspondente em ações, pelo que, em 31/12/2022, a participação do FdR no NB passou de 23,44 % para 19,31 %, por forma a manter a participação de 75 % da Lone Star.
+(303) O aumento de capital foi de 250 M(euro) (de 6 055 M(euro) para 6 305 M(euro) e resultou da conversão dos direitos que haviam sido atribuídos ao Estado, que levaram a um aumento da participação do Estado de 1,56 % para 5,69 %, com a consequente diluição da participação da [nome] e do FdR. Porém, uma vez que, nos termos do Contrato de Venda e Subscrição de 75 % do capital social do NB celebrado com a [nome], o efeito dessa diluição deve afetar exclusivamente a participação do FdR, o Fundo transmitiu à [nome], o valor correspondente em ações, pelo que, em 31/12/2022, a participação do FdR no NB passou de 23,44 % para 19,31 %, por forma a manter a participação de 75 % da [nome].
 
 (304) DL 100-A/2021, de 17/11.
 
@@ -4871,7 +4873,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (320) Até maio de 2023 foram realizadas mais três operações num total de 61,5 M(euro).
 
-(321) Mapas 31 "Créditos satisfeitos por dação em pagamento ou por compensação", 32 "Créditos objeto de consolidação, alienação, conversão em capital ou qualquer outra forma de consolidação", 33 "Créditos extintos por confusão", 34 "Créditos extintos por prescrição" e 35 "Créditos anulados por força de decisão judicial ou por qualquer outra razão" que integram o Vol. II Tomo I "Elementos informativos comuns às contas dos SI, SFA e SS".
+(321) Mapas 31 "Créditos satisfeitos por dação em pagamento ou por compensação", 32 "Créditos objeto de consolidação, alienação, conversão em capital ou qualquer outra forma de consolidação", 33 "Créditos extintos por confusão", 34 "Créditos extintos por prescrição" e 35 "Créditos anulados por força de decisão judicial ou por qualquer outra razão" que integram o Vol. II [nome] I "Elementos informativos comuns às contas dos SI, SFA e SS".
 
 (322) Por forma a este Banco continuar a promover o apoio às empresas portuguesas e o crescimento da economia.
 
@@ -5095,7 +5097,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (432) O art. 196.º do Código dos Regimes Contributivos do sistema previdencial de segurança social permite que esta aceite em pagamento a dação de móveis ou imóveis, por parte do contribuinte, para extinção total ou parcial de dívida vencida. Trata-se, pois, de um ato discricionário da administração, em que importaria acautelar quer a utilidade dos bens para o exercício da atividade da segurança social, quer a possibilidade da sua alienação num prazo razoável e por um valor muito próximo do contratualizado para a dação, aspetos que se revelam essenciais para a aferição do interesse público dos negócios em causa, o qual passa, necessariamente, pela cobrabilidade dos valores em dívida à segurança social.
 
-(433) 6 imóveis relevados nas demonstrações financeiras do IGFSS e 1 imóvel no ISS. Em contraditório, o ISS informou que vai proceder à análise e correção do imóvel que se encontra registado pelo valor nulo. Por sua vez, o IGFSS refere que 4 dos 6 imóveis correspondem a sub-números zero e os restantes 2 permanecem em inventário para efeitos de controlo. No entanto, os 6 imóveis relevados com valores nulos referem-se a sub-números de 1 a 6, correspondendo a várias frações, com o valor total de todas as frações no sub-número 0 (414000005131).
+(433) 6 imóveis relevados nas demonstrações financeiras do IGFSS e 1 imóvel no ISS. Em contraditório, o ISS informou que vai proceder à análise e correção do imóvel que se encontra registado pelo valor nulo. Por sua vez, o IGFSS refere que 4 dos 6 imóveis correspondem a sub-números zero e os restantes 2 permanecem em inventário para efeitos de controlo. No entanto, os 6 imóveis relevados com valores nulos referem-se a sub-números de 1 a 6, correspondendo a várias frações, com o valor total de todas as frações no sub-número 0 ([número]).
 
 (434) 21 estão incluídos nos 29 sem número de inventário atribuído nem valor. Em contraditório, o ISS e o IGFSS informaram que apenas procedem ao registo dos imóveis inscritos em seu nome na conservatória do registo predial (CRP). Considera-se que, mesmo em POCISSSS, esta é uma interpretação muito restritiva e chama-se a atenção para que, com a revogação do CIBE e a implementação do SNC-AP, os procedimentos de reconhecimento de ativos, nomeadamente imóveis, deverão ser alterados.
 
@@ -5251,7 +5253,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (510) Medido pelo desvio-padrão anualizado das rendibilidades diárias.
 
-(511) A Rendibilidade é apurada pelo método Time Weighted Rate of Return (TWRR), numa base diária e por classes de ativos e o risco considerando o desvio-padrão anualizado das rendibilidades diárias.
+(511) A Rendibilidade é apurada pelo método Time [nome] of Return (TWRR), numa base diária e por classes de ativos e o risco considerando o desvio-padrão anualizado das rendibilidades diárias.
 
 (512) Art. 54.º da Lei 4/2007, de 16/01 (LBSS) que prevê, no âmbito do princípio da contributividade, que o sistema previdencial deve "ser fundamentalmente autofinanciado".
 
@@ -5383,7 +5385,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (576) Estado, através da DGTF, Fundo de Garantia de Depósitos, Sistema de Indemnização aos Investidores e FdR. Estão excluídas desta quantificação as operações entre os financiadores do universo do Estado, como os empréstimos do Estado (através da DGTF) ao FdR. A análise das operações relevantes em cada ano consta dos respetivos PCGE.
 
-(577) Incluindo as sociedades veículo resultantes do desmembramento do BPN e da resolução do BANIF, bem como o Fundo de Recuperação de Crédito dos Investidores (FRC) não qualificados titulares de papel comercial da ESI e Rio Forte (habitualmente designados por "lesados do BES").
+(577) Incluindo as sociedades veículo resultantes do desmembramento do BPN e da resolução do BANIF, bem como o Fundo de Recuperação de Crédito dos Investidores (FRC) não qualificados titulares de papel comercial da [nome] (habitualmente designados por "lesados do BES").
 
 (578) Neste ponto, o impacto financeiro é avaliado através das despesas e receitas anuais que ocorrem entre entidades públicas e os respetivos bancos beneficiários.
 
@@ -5415,7 +5417,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (592) Art. 308.º e 309.º da LOE 2022, respetivamente. Estas matérias vieram a ser parcialmente regulamentadas na LOE 2023 e na Lei 21/2023, de 25/05, respetivamente.
 
-(593) FMI, "Evaluation of Three Corporate Income Tax Incentives", agosto de 2022.
+(593) FMI, "Evaluation of [nome]", agosto de 2022.
 
 (594) Constavam do art. 41.º-A do EBF, dos arts. 27.º a 34.º do CFI, e dos arts. 2.º a 21.º do CFI, respetivamente.
 
@@ -5493,9 +5495,9 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (631) Quadro 2.21 (com uma diferença pouco significativa face à informação do TC por omitir a garantia concedida pela CP).
 
-(632) A garantia de 270 M(euro) incide sobre um financiamento ao importador no âmbito de um contrato com a CGD referente à empreitada de requalificação da Base Naval do Soyo, a executar pela Mota Engil, Engenharia e Construção África, S. A. Quanto à Convenção, as condições de cobertura passaram a assumir a natureza de garantia (anteriormente, seguro de crédito) com a transição, em 2021, da função de agência de crédito à exportação da COSEC para o BPF. (cfr. Ponto 4.5.2 do PCGE 2021).
+(632) A garantia de 270 M(euro) incide sobre um financiamento ao importador no âmbito de um contrato com a CGD referente à empreitada de requalificação da Base Naval do Soyo, a executar pela [nome], Engenharia e Construção África, S. A. Quanto à Convenção, as condições de cobertura passaram a assumir a natureza de garantia (anteriormente, seguro de crédito) com a transição, em 2021, da função de agência de crédito à exportação da COSEC para o BPF. (cfr. Ponto 4.5.2 do PCGE 2021).
 
-(633) Cfr. Relatório 14/2021 - 2.ª Secção - Auditoria à implementação da LEO e do SNC-AP - seguimento de recomendações.
+(633) Cfr. Relatório 14/2021 - 2.ª Secção - Auditoria à implementação da [nome] - seguimento de recomendações.
 
 (634) Cfr. arts. 112.º e 114.º do DL 280/2007, de 07/08.
 
@@ -5503,7 +5505,7 @@ Em sessão do Plenário Geral, os Juízes do Tribunal de Contas deliberam, nos t
 
 (636) Designadamente em função da sua implementação parcial ou da alteração das circunstâncias que determinaram a sua formulação.
 
-Lisboa, Sala das Sessões do Tribunal de Contas, em 27 de setembro de 2023. - José Fernandes Farinha Tavares, presidente - Ana Margarida Leal Furtado, relatora e coordenadora - Maria Cristina Flora Santos - Mário António Mendes Serrano - José António Mouraz Lopes - António Manuel Fonseca da Silva - Sofia Ilda Moura de Mesquita da Cruz David - António Francisco Martins - Maria da Luz Carmezim Pedroso de Faria - Luís Filipe Cracel Viana - Maria da Conceição dos Santos Vaz Antunes - Maria dos Anjos de Melo Machado Nunes Capote - Helena Maria Mateus de Vasconcelos Abreu Lopes - José Manuel Gonçalves Santos Quelhas - Paulo Heliodoro Pereira Gouveia - Maria de Fátima Mata-Mouros de Aragão Soares Homem - Luís Miguel Delgado Paredes Pestana Vasconcelos - Paulo Joaquim da Mota Osório Dá Mesquita - Nuno Miguel Pereira Ribeiro Coelho.
+Lisboa, Sala das Sessões do Tribunal de Contas, em 27 de setembro de 2023. - [nome], presidente - [nome], relatora e coordenadora - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Siglas e abreviaturas
 
@@ -5724,63 +5726,63 @@ Ficha Técnica
 
 Área de Responsabilidade I
 
-Juíza Conselheira Relatora Ana Margarida Leal Furtado
+Juíza Conselheira [nome]
 
 Departamento de Auditoria I
 
-Auditora-Coordenadora: Maria João Caldas
+Auditora-Coordenadora: [nome]
 
-Auditores-Chefes: Andra Nikolic, Cristina Mendes e Teresa Ferreira
+Auditores-Chefes: [nome], [nome]
 
-Execução técnica: Ana Godinho Tavares, Arabela Correia, Bella Isa Rodrigues, Carla Martins, Clarisse Wagner, Cristina Silva, Daniela Argolinha, Dina Rocha Machado, Fátima Perfeito, Graciosa Neves, João Miguel, José Correia, José Moreira, Manuel Rodrigues, Margarida Gouveia, Maria Gisela Dias, Maria João Silveira, Maria Umbelina Pires, Marília Carrilho, Mário Domingos, Mónica Morgado Ferreira, Nazaré Silva, Paulo Duque, Rosa Maria Sequeira, Rui Salgueiro, Teresa Garrido, Tiago de Moura Gonçalves e Zaida Sousa
+Execução técnica: [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome]
 
-Apoio administrativo e informático: Kátia Nobre
+Apoio administrativo e informático: [nome]
 
 Contributos de outras Áreas
 
 Área de Responsabilidade III
 
-Juíza Conselheira Maria da Luz Carmezim Pedroso de Faria - responsável pelo ponto 2 da Parte A
+Juíza Conselheira [nome] - responsável pelo ponto 2 da Parte A
 
 Departamento de Auditoria III
 
-Auditora-Coordenadora: Ana Teresa Santos
+Auditora-Coordenadora: [nome]
 
-Auditores-Chefes: Hélder Varanda e Maria Regina Nunes
+Auditores-Chefes: [nome]
 
 Área de Responsabilidade VIII
 
-Juíza Conselheira Helena Maria Mateus de Vasconcelos Abreu Lopes - responsável pelo ponto 4.2 da Parte C
+Juíza Conselheira [nome] - responsável pelo ponto 4.2 da Parte C
 
 Departamento de Auditoria VIII
 
-Auditor Coordenador: Pedro Fonseca
+Auditor Coordenador: [nome]
 
-Auditora-Chefe: Teresa Maduro
+Auditora-Chefe: [nome]
 
-Execução técnica: Ana Cristina Cabo, Carla Duarte Filipe, Maria de Fátima Fernandes e Paula Furtado Costa
+Execução técnica: [nome], [nome], [nome]
 
-Apoio informático: Cristina Fernandes
+Apoio informático: [nome]
 
 Área de Responsabilidade IX
 
-Juíza Conselheira Maria dos Anjos Capote - responsável pela Caixa 4
+Juíza Conselheira [nome] - responsável pela Caixa 4
 
 Departamento de Auditoria IX
 
-Auditora Coordenadora: Helena Fernandes
+Auditora Coordenadora: [nome]
 
-Coordenador de Equipa de Projeto: Luís Teiga Barros
+Coordenador de Equipa de Projeto: [nome]
 
-Execução técnica: Miguel Correia e Maria Morais
+Execução técnica: [nome]
 
 Apoio informático geral
 
 Departamento de Sistemas e Tecnologias de Informação
 
-Diretor de Serviços: João Carlos Cardoso
+Diretor de Serviços: [nome]
 
-Técnicos: Ana França, Graças Vaz, João Paulo Amado e Paula Fonseca
+Técnicos: [nome], [nome], [nome]
 
 Anexos
 
@@ -5943,7 +5945,7 @@ Considerando que a dívida, em termos consolidados, aumentou 3 254 M(euro), não
 
 ♦ No caso dos SFA, o Quadro 3.59 do RCGE apresenta o endividamento líquido de -638 M(euro), valor que difere do apurado pelo Tribunal (-502 M(euro), cfr. Quadro C 6). Como a CGE não apresenta o stock da dívida das entidades que compõem o subsetor dos SFA não é possível verificar a origem da diferença.
 
-Como o Tribunal tem referido em Pareceres anteriores, para o apuramento do limite do endividamento líquido numa base consolidada torna-se necessário que a CGE inclua a dívida dos SFA, à semelhança do que sucede com a dívida direta do Estado (Mapa 15, Vol. I Tomo III da CGE). A falta desta informação na Conta condiciona a verificação do efetivo cumprimento dos limites fixados pela Assembleia da República em cada OE. Mais uma vez, se reitera a relevância da publicitação da dívida dos SFA e da dívida consolidada na CGE.
+Como o Tribunal tem referido em Pareceres anteriores, para o apuramento do limite do endividamento líquido numa base consolidada torna-se necessário que a CGE inclua a dívida dos SFA, à semelhança do que sucede com a dívida direta do Estado (Mapa 15, Vol. I [nome]). A falta desta informação na Conta condiciona a verificação do efetivo cumprimento dos limites fixados pela Assembleia da República em cada OE. Mais uma vez, se reitera a relevância da publicitação da dívida dos SFA e da dívida consolidada na CGE.
 
 C9 - Fluxos de receita e despesa relativos à dívida pública direta
 
@@ -5984,7 +5986,7 @@ Erros recorrentes ao nível da receita e despesa de ativos financeiros, destacan
 
 ♦ Pelo IPO Coimbra, como receita de ativos financeiros e por indicação da DGO, do saldo de gerência consignado ao projeto de Requalificação do Edifício da Cirurgia e Imagiologia, no valor de 17,2 M(euro);
 
-♦ Pelo IFAP das despesas relacionadas com a participação no European Investment Fund-FoF como transferências de capital, no valor de 5 M(euro).
+♦ Pelo IFAP das despesas relacionadas com a participação no European [nome] como transferências de capital, no valor de 5 M(euro).
 
 D - Conta da Segurança Social
 
@@ -6148,7 +6150,7 @@ Em 2021, foi realizada uma amostra de 34 imóveis (40) tendo sido sinalizadas al
 
 D6 - Património imobiliário da segurança social
 
-Com base na informação fornecida pelos 4 Institutos (IGFSS, ISS, ISSA e ISSM), foi possível determinar o número de imóveis de cada entidade, sendo:
+Com base na informação fornecida pelos 4 Institutos (IGFSS, ISS, [nome]), foi possível determinar o número de imóveis de cada entidade, sendo:
 
 Quadro D 16 - N.º de imóveis por entidade a 31/12/2022
 
@@ -6491,7 +6493,7 @@ A Linha de Apoio à Economia COVID-19 concentrava a maioria da carteira viva, se
 
 (74) Ofício de 02/06/2023.
 
-(75) "A conta corrente dos beneficiários e devedores do Fundo de Garantia de Alimentos Devidos a Menores reside em SICC. Anualmente no final do ano o II, IP indica o montante da dívida em SICC, em plano prestacional e a dívida participada. Com base nesta informação, obtemos a maturidade da dívida (por escalões), o que possibilita efetuar a provisão, no final do ano. A dívida participada e considerada incobrável ainda não é apurada".
+(75) "A conta corrente dos beneficiários e devedores do Fundo de Garantia de Alimentos Devidos a Menores reside em [morada]. Anualmente no final do ano o II, IP indica o montante da dívida em SICC, em plano prestacional e a dívida participada. Com base nesta informação, obtemos a maturidade da dívida (por escalões), o que possibilita efetuar a provisão, no final do ano. A dívida participada e considerada incobrável ainda não é apurada".
 
 (76) Art. 117.º da LOE 2022 "O Governo fica autorizado, através do membro do Governo responsável pela área da solidariedade e da segurança social, a proceder à anulação de créditos detidos pelas instituições de segurança social quando se verifique que os mesmos carecem de justificação, estão insuficientemente documentados, a sua irrecuperabilidade decorra de inexistência de bens penhoráveis do devedor...". Também as LOE de anos anteriores incluem norma idêntica.
 

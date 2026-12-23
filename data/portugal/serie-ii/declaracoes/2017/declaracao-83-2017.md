@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 83/2017
 
-Declara-se que fica sem efeito a inclusão de Rui Jorge Nunes Marques Machado, ex-professor do Agrupamento Escolas Vagos, publicada no Diário da República, n.º 193, 2.ª série, de 6 de outubro de 2017 (aviso n.º 11896/2017) em virtude da pensão ser devida a partir 2017-08-01. Por despacho de 2017-10-02, da Direção da CGA (proferido por delegação de poderes publicada no Diário da República 2.ª série, n.º 152 de 2017-08-08) foi-lhe concedida a aposentação no montante de (euro) 1 608,38 desde 2017-08-01.
+Declara-se que fica sem efeito a inclusão de [nome], ex-professor do Agrupamento Escolas Vagos, publicada no Diário da República, n.º 193, 2.ª série, de 6 de outubro de 2017 (aviso n.º 11896/2017) em virtude da pensão ser devida a partir 2017-08-01. Por despacho de 2017-10-02, da Direção da CGA (proferido por delegação de poderes publicada no Diário da República 2.ª série, n.º 152 de 2017-08-08) foi-lhe concedida a aposentação no montante de (euro) 1 608,38 desde 2017-08-01.
 
 30 de outubro de 2017. - O Diretor Central, Serafim R. Amorim.
 

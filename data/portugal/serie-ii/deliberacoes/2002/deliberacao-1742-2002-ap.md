@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1742/2002 - AP. - Por deliberação do conselho de administração do Hospital Distrital do Montijo de 10 de Julho de 2002:
 
-Sandra Maria Rocha Caria Russo Almeida Valente - nomeada, precedendo concurso, técnica de 1.ª classe da carreira de técnico de diagnóstico e terapêutica (área de radiologia), ficando exonerada do lugar que ocupa à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica de 1.ª classe da carreira de técnico de diagnóstico e terapêutica (área de radiologia), ficando exonerada do lugar que ocupa à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Julho de 2002. - A Administradora-Delegada, Ana Maria Nunes.

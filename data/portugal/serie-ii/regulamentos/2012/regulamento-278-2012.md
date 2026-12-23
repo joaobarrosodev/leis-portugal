@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -458,7 +460,7 @@ validation:
 
 # Regulamento n.º 278/2012
 
-Arq. Armindo Borges Alves da Costa Presidente da Câmara Municipal de Vila Nova de Famalicão, torna público, em cumprimento do disposto no n.º 4 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, republicado pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, articulado com o disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, que a Assembleia Municipal de Vila Nova de Famalicão, em reunião ordinária realizada em 29 de junho de 2012, deliberou, por maioria, aprovar o Código Regulamentar de Atividades Particulares, Espaço Público e Urbanização do Município, após deliberação da Câmara Municipal em reuniões realizadas em 27 de março e de maio de 2012, decorrido o prazo de inquérito público do qual foi feita publicação no Diário da República, 2.ª série, de 17 de abril.
+Arq. [nome] Presidente da Câmara Municipal de Vila Nova de Famalicão, torna público, em cumprimento do disposto no n.º 4 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, republicado pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, articulado com o disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, que a Assembleia Municipal de Vila Nova de Famalicão, em reunião ordinária realizada em 29 de junho de 2012, deliberou, por maioria, aprovar o Código Regulamentar de Atividades Particulares, Espaço Público e Urbanização do Município, após deliberação da Câmara Municipal em reuniões realizadas em 27 de março e de maio de 2012, decorrido o prazo de inquérito público do qual foi feita publicação no Diário da República, 2.ª série, de 17 de abril.
 
 Cumpridos todos os requisitos necessários, a seguir se publica o acima identificado Código Regulamentar que entra em vigor 30 dias após a sua publicação.
 

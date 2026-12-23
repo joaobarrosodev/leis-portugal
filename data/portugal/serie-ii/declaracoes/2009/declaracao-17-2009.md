@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,27 +92,27 @@ validation:
 
 # Declaração n.º 17/2009
 
-Nos termos do [Despacho n.º 7465/2008](https://diariodarepublica.pt/dr/detalhe/despacho/7465-2008-2202612), de 13 de Março, ao abrigo do disposto no n.º 2 do artigo 12.º do [Decreto Regulamentar n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2008-386830), de 10 de Janeiro, delego no docente Jorge Afonso Cartaxo Beliz, professor titular em exercício de funções neste Agrupamento, no âmbito do processo de avaliação do desempenho dos docentes:
+Nos termos do [Despacho n.º 7465/2008](https://diariodarepublica.pt/dr/detalhe/despacho/7465-2008-2202612), de 13 de Março, ao abrigo do disposto no n.º 2 do artigo 12.º do [Decreto Regulamentar n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2008-386830), de 10 de Janeiro, delego no docente [nome], professor titular em exercício de funções neste Agrupamento, no âmbito do processo de avaliação do desempenho dos docentes:
 
-Maria Teresa Falcato Alves Rebocho
+[nome]
 
-Maria Cecília Velez Mendes
+[nome]
 
-Maria Madalena Agostinho Agostinho N. Rola
+[nome]
 
-Maria da Conceição Maltez Antunes A. Simão
+[nome]
 
-Sílvia da Conceição Gonçalves E. Rosa
+[nome]
 
-Rute Elisa Cançado Barriga S. Mendes
+[nome]
 
-Maria José Canário Lopo Ferreira
+[nome]
 
-Maria Regina Inocêncio Pedras
+[nome]
 
-Florbela da Conceição A. G. Vaqueiro
+[nome]
 
-Cidália Luciana Curvelo Carapinha
+[nome]
 
 a competência para a prática dos actos referentes aos seguintes parâmetros classificativos:
 

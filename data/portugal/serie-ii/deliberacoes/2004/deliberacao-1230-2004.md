@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Deliberação n.º 1230/2004. - Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, nas disposições conjugadas do n.º 4 do artigo 2.º e do artigo 20.º, estabelece que o recrutamento dos titulares de cargos de direcção intermédia é efectuado por escolha de entre funcionários com seis anos de experiência profissional, em carreira para cujo provimento seja legalmente exigível uma licenciatura, dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo;
 
-Considerando que, tendo sido dado cumprimento ao estabelecido no n.º 1 do artigo 21.º da referida lei, a licenciada Paula Cristina Nunes Leitão Valente Venâncio Monsanto reúne os requisitos legais para o exercício de cargos dirigentes e é possuidora de currículo, perfil e experiência profissionais adequados à prossecução das atribuições e objectivos do Serviço de Toxicologia Forense da Delegação de Coimbra do Instituto Nacional de Medicina Legal, conforme se retira da respectiva nota curricular, publicada em anexo:
+Considerando que, tendo sido dado cumprimento ao estabelecido no n.º 1 do artigo 21.º da referida lei, a licenciada [nome] reúne os requisitos legais para o exercício de cargos dirigentes e é possuidora de currículo, perfil e experiência profissionais adequados à prossecução das atribuições e objectivos do Serviço de Toxicologia Forense da Delegação de Coimbra do Instituto Nacional de Medicina Legal, conforme se retira da respectiva nota curricular, publicada em anexo:
 
-O conselho directivo do Instituto Nacional de Medicina Legal deliberou, em reunião de 31 de Agosto, nomear, em comissão de serviço, ao abrigo das disposições conjugadas do artigo 20.º e dos n.os 3 e 4 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, a licenciada Paula Cristina Nunes Leitão Valente Venâncio Monsanto, do quadro de pessoal da Delegação de Coimbra do Instituto Nacional de Medicina Legal, directora do Serviço de Toxicologia Forense da Delegação de Coimbra do Instituto Nacional de Medicina Legal.
+O conselho directivo do Instituto Nacional de Medicina Legal deliberou, em reunião de 31 de Agosto, nomear, em comissão de serviço, ao abrigo das disposições conjugadas do artigo 20.º e dos n.os 3 e 4 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, a licenciada [nome], do quadro de pessoal da Delegação de Coimbra do Instituto Nacional de Medicina Legal, directora do Serviço de Toxicologia Forense da Delegação de Coimbra do Instituto Nacional de Medicina Legal.
 
 A presente nomeação produz efeitos a partir de 1 de Outubro de 2004, sendo efectuada, por urgente conveniência de serviço, pelo período de três anos.
 
@@ -102,42 +104,4 @@ A presente nomeação produz efeitos a partir de 1 de Outubro de 2004, sendo efe
 
 ## ANEXO — Nota curricular
 
-Dados biográficos:
-
-Nome - Paula Cristina Nunes Leitão Valente Venâncio Monsanto;
-
-Data de nascimento - 5 de Dezembro de 1965;
-
-Naturalidade - Fundão.
-
-Habilitações académicas:
-
-Licenciatura em Química (ramo Científico) pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
-
-Mestrado em Química pela mesma Faculdade (parte escolar);
-
-Bolseira do Instituto Nacional de Investigação Científica;
-
-Estágio no Departamento de Química da Universidade de Liverpool.
-
-Actividade profissional:
-
-Nomeada técnica superior de 2.ª classe de medicina legal, área de toxicologia forense, do quadro de pessoal do Instituto Nacional de Medicina Legal, Delegação de Coimbra - 23 de Junho de 1993;
-
-Nomeada técnica superior de 1.ª classe de medicina legal, área de toxicologia forense, do quadro de pessoal do Instituto Nacional de Medicina Legal, Delegação de Coimbra - 29 de Julho de 1996;
-
-Por força do estatuído no [Decreto-Lei n.º 11/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1998-222631), de 24 de Janeiro, transita para a categoria de especialista superior de 1.ª classe de medicina legal;
-
-Nomeada especialista superior principal de medicina legal do quadro de pessoal do Instituto Nacional de Medicina Legal, Delegação de Coimbra - 15 de Março de 2000;
-
-Desenvolve e implementa aplicações informáticas em utilização no Serviço de Toxicologia Forense da Delegação de Coimbra do Instituto Nacional de Medicina Legal;
-
-Designada para substituir a directora do Serviço de Toxicologia Forense nas suas ausências e impedimentos;
-
-No âmbito da actividade docente, ao nível da pré e pós-graduação, tem colaborado com diversas universidades e estabelecimentos de ensino superior, para além de assumir a responsabilidade por vários estágios profissionais realizados no Serviço de Toxicologia Forense da Delegação de Coimbra do Instituto Nacional de Medicina Legal;
-
-Colaboração em diversos projectos de investigação e participação em eventos científicos e grupos de trabalho no âmbito da toxicologia forense;
-
-Publicação de diversos estudos no âmbito da toxicologia forense em revistas científicas, nacionais e estrangeiras;
-
-Membro de diversas sociedades científicas, de entre as quais algumas das mais relevantes no âmbito da toxicologia forense.
+[…]

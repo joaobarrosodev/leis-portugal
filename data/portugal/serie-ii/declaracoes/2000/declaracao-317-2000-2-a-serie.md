@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 317/2000 (2.ª série)
 
-Declaração n.º 317/2000 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 02.05.02.00/0100.P.P, em 4 de Setembro de 2000, o Plano de Pormenor das Zonas ZUE-V e ZUR-X (quinta Pires Marques) do Plano Geral de Urbanização de Castelo Branco, ratificado pela [Resolução do Conselho de Ministros n.º 109-C/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/109-c-2000-175352), publicada no Diário da República, 1.ª série-B, n.º 192, de 21 de Agosto de 2000.
+Declaração n.º 317/2000 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 02.05.02.00/0100.P.P, em 4 de Setembro de 2000, o Plano de Pormenor das Zonas [nome] (quinta [nome]) do Plano Geral de Urbanização de Castelo Branco, ratificado pela [Resolução do Conselho de Ministros n.º 109-C/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/109-c-2000-175352), publicada no Diário da República, 1.ª série-B, n.º 192, de 21 de Agosto de 2000.
 
 11 de Setembro de 2000. - Pelo Director-Geral, o Subdirector-Geral, José Diniz Freire.
 

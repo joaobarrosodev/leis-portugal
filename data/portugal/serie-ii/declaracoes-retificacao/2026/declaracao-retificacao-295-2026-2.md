@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor Luis José Proença de Figueiredo Neves, Professor catedrático e Vice-reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Doutor Manuel José de Freitas Portela, Professor Catedrático da Faculdade de Letras da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor [nome], Professor catedrático e Vice-reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Doutor [nome], Professor Catedrático da Faculdade de Letras da Universidade de Coimbra.»
 
 deve ler-se:
 
-«Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor Luís José Proença de Figueiredo Neves, Professor catedrático e Vice-reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Doutor Manuel José de Freitas Portela, Professor Catedrático da Faculdade de Letras da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor [nome], Professor catedrático e Vice-reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Doutor [nome], Professor Catedrático da Faculdade de Letras da Universidade de Coimbra.»
 
 7 de abril de 2026. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Por portaria de 28 de Fevereiro de 2011 de S. Ex.ª o General Chefe do Estado-Maior do Exército, foi alterada a antiguidade no Quadro Permanente do Serviço de Saúde - medicina dentária, resultante de rectificação da classificação, nos termos do n.º 2 do artigo 68.º e do n.º 1 do artigo 177.º ambos do EMFAR, dos seguintes militares:
 
-Tenente 03410902 Nicholas Andrew Fernandes 13,83
+Tenente [número] [nome] 13,83
 
-Tenente 07817902 Diana Elisa Gomes Correia 13,54
+Tenente [número] [nome] 13,54
 
 Mantêm as antiguidades no posto de Alferes desde 01 de Outubro de 2007, no posto de Tenente desde 01 de Outubro de 2008 e ingresso no Quadro Permanente em 01 de Outubro de 2009.
 

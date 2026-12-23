@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 963/2022
 
-A XVII Comissão Nacional de Eleições delibera, nos termos do n.º 2 do artigo 5.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de dezembro, reconduzir como seus Delegados, para a Região Autónoma dos Açores, o Juiz de Direito Dr. José Emanuel Guimarães Freitas e, para a Região Autónoma da Madeira, a Juiz de Direito Dra. Susana Rute Torrão Ferreira Cardoso Cortez.
+A XVII Comissão Nacional de Eleições delibera, nos termos do n.º 2 do artigo 5.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de dezembro, reconduzir como seus Delegados, para a Região Autónoma dos Açores, o Juiz de Direito Dr. [nome] e, para a Região Autónoma da Madeira, a Juiz de Direito Dra. [nome].
 
 Os efeitos da recondução retroagem à data imediatamente seguinte da cessação das funções que desempenharam no âmbito da XVI Comissão Nacional de Eleições.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Ao abrigo do disposto no artigo 11.º do Regulamento de Publicação de Atos no 
 
 Onde se lê:
 
-«Designo como Consultor Sénior de Sistemas e Tecnologias de Informação, em regime de comissão de serviço, pelo período de dois anos, renovável, o Engenheiro Rui Gonçalinho Gomes, com efeitos a partir de 1 de janeiro de 2025.»
+«Designo como Consultor Sénior de Sistemas e Tecnologias de Informação, em regime de comissão de serviço, pelo período de dois anos, renovável, o Engenheiro [nome], com efeitos a partir de 1 de janeiro de 2025.»
 
 deve ler-se:
 
-«Designo como consultor sénior de sistemas e tecnologias de informação, em regime de comissão de serviço, pelo período de dois anos, renovável, o engenheiro Rui Gonçalinho Gomes, com efeitos a partir de 16 de dezembro de 2024.»
+«Designo como consultor sénior de sistemas e tecnologias de informação, em regime de comissão de serviço, pelo período de dois anos, renovável, o engenheiro [nome], com efeitos a partir de 16 de dezembro de 2024.»
 
 20 de fevereiro de 2025. - O Presidente, Hugo Daniel Alves Martins de Carvalho.
 

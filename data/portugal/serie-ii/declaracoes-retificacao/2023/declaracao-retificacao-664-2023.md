@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,37 +95,37 @@ Onde se lê:
 
 «13 - O júri, nomeado por Despacho-IPVC-P-02/2023, é constituído pelos seguintes elementos:
 
-Presidente: Luís Manuel Cerqueira Barreto por delegação de competências, Professor Coordenador do Instituto Politécnico de Viana do Castelo.
+Presidente: [nome] por delegação de competências, Professor Coordenador do Instituto Politécnico de Viana do Castelo.
 
-Ana Maria Ferreira, Professora Associada Aposentada da Universidade de Évora;
+[nome], Professora Associada Aposentada da Universidade de Évora;
 
-Adília Cabral, Professora Coordenadora Aposentada do Instituto Politécnico de Coimbra;
+[nome], Professora Coordenadora Aposentada do Instituto Politécnico de Coimbra;
 
-Carlos de Oliveira Fernandes, Professor Coordenador do Instituto Politécnico de Viana do Castelo;
+[nome], Professor Coordenador do Instituto Politécnico de Viana do Castelo;
 
-Joaquim Gonçalves Antunes, Professor Coordenador do Instituto Politécnico de Viseu;
+[nome], Professor Coordenador do Instituto Politécnico de Viseu;
 
-Vítor Manuel Cadete Ambrósio, Professor Coordenador da Escola Superior de Hotelaria e Turismo do Estoril;
+[nome], Professor Coordenador da Escola Superior de Hotelaria e Turismo do Estoril;
 
 Membros suplentes:
 
-Manuel Salgado, Professor Coordenador do Instituto Politécnico da Guarda;»
+[nome], Professor Coordenador do Instituto Politécnico da Guarda;»
 
 deve ler-se:
 
 «13 - O júri, nomeado por Despacho-IPVC-P-02/2023, é constituído pelos seguintes elementos:
 
-Presidente: Luís Manuel Cerqueira Barreto por delegação de competências, Professor Coordenador do Instituto Politécnico de Viana do Castelo.
+Presidente: [nome] por delegação de competências, Professor Coordenador do Instituto Politécnico de Viana do Castelo.
 
-Ana Maria Ferreira, Professora Associada Aposentada da Universidade de Évora;
+[nome], Professora Associada Aposentada da Universidade de Évora;
 
-Adília Cabral, Professora Coordenadora Aposentada do Instituto Politécnico de Coimbra;
+[nome], Professora Coordenadora Aposentada do Instituto Politécnico de Coimbra;
 
-Carlos de Oliveira Fernandes, Professor Coordenador do Instituto Politécnico de Viana do Castelo;
+[nome], Professor Coordenador do Instituto Politécnico de Viana do Castelo;
 
-Joaquim Gonçalves Antunes, Professor Coordenador do Instituto Politécnico de Viseu;
+[nome], Professor Coordenador do Instituto Politécnico de Viseu;
 
-Vítor Manuel Cadete Ambrósio, Professor Coordenador da Escola Superior de Hotelaria e Turismo do Estoril.»
+[nome], Professor Coordenador da Escola Superior de Hotelaria e Turismo do Estoril.»
 
 26 de julho de 2023. - O Presidente, Carlos Manuel da Silva Rodrigues.
 

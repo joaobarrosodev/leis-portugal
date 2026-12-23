@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8379
 title: Autorização da CNPD n.º 905/2004
 short_title: null
-summary: ANGELA MARIA CRAVO DE CESAR PINTO ESPERANÇA LUZ — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANGELA MARIA CRAVO DE CESAR PINTO ESPERANÇA LUZ'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,14 +78,14 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 399/2002
-AUTORIZAÇÃON.° QOJ 12004 1. A Dr.* Ângela Maria Cravo de César Pinto Esperança Luz veio notificar o tratamento de videovigilância instalado na sua farmácia.
+AUTORIZAÇÃON.° QOJ 12004 1. A [nome] veio notificar o tratamento de videovigilância instalado na sua farmácia.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.º n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 Efectivamente, justifica-se que sejam utilizados estes meios de prevenção nas farmácias, não só no âmbito da protecção de pessoas e bens mas para prevenir actos de violência em relação ao furto de certos medicamentos (v.g. psicotrópicos). Acresce, por outro lado, que o facto de as farmácias estarem abertas ao público durante a noite («farmácias de serviço») é um factor de risco que justifica a colocação destes meios de dissuasão.
 2. Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «protecção de pessoas e bens».
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção. O que está em causa na utilização destes meios é assegurar a dissuasão, sempre com o conhecimento das pessoas e com protecção dos seus direitos
-Rua de São Berto, 148 - 30. pr 1200 - 821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832
+[morada]OA - Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt
 

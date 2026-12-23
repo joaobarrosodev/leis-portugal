@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 32/2002 (2.ª série) - AP. - Por despacho do conselho de administração do Hospital de Cândido de Figueiredo, Tondela, de 12 de Junho de 2002:
 
-Alexandra Teresa dos Santos Henriques, assistente administrativa principal - autorizada a licença sem vencimento até 90 dias, ao abrigo do artigo 74.º, n.º 1, do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com início em 17 de Junho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa principal - autorizada a licença sem vencimento até 90 dias, ao abrigo do artigo 74.º, n.º 1, do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com início em 17 de Junho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Julho de 2002. - O Administrador-Delegado, José Manuel Lopes Martins.

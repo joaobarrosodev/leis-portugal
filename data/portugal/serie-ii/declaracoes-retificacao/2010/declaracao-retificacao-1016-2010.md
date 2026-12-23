@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,7 +223,7 @@ b) Entrevista profissional de selecção - é avaliada segundo os níveis classi
 
 20 - Composição do júri:
 
-20.1 - O júri do concurso é presidido pelo licenciado João Miguel Trigo Cortez Pereira, chefe de divisão, tendo como vogais efectivos os técnicos superiores Nélson Lourenço e Otília Maria Gomes Caetano e como suplentes a coordenadora técnica Maria Teresa Mendes Moura Trindade e a técnica superior Aldina Martins Carvalho.
+20.1 - O júri do concurso é presidido pelo licenciado [nome], chefe de divisão, tendo como vogais efectivos os técnicos superiores [nome] e como suplentes a coordenadora técnica [nome] e a técnica superior [nome].
 
 20.2 - O presidente do júri será substituído, nas suas faltas e impedimentos, pelo vogal efectivo identificado em primeiro lugar.
 

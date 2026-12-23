@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ O projecto de Regulamento de Resíduos Sólidos Urbanos foi aprovado pela Câmar
 
 Para constar se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos de estilo.
 
-E eu, Leonel Marques Ferreira, chefe da Divisão de Administração Geral, o subscrevi.
+E eu, [nome], chefe da Divisão de Administração Geral, o subscrevi.
 
 18 de Maio de 2002. - O Presidente da Câmara, João Augusto Matias Pereira.
 

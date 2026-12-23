@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2233/2009
 
-Por ter saído com inexactidão o despacho (extracto) n.º 12404/2009 (2.ª série) publicado no Diário da República, 2.ª série, n.º 100, de 25 de Maio de 2009, onde se lê "Licenciada Ana Luísa de Sousa Palminha, contratada para o exercício de funções correspondentes à categoria de Técnico Superior, ..., com efeitos a 19 de Janeiro de 2008...", deve ler-se "Licenciada Ana Luísa de Sousa Palminha, contratada para o exercício de funções correspondentes à categoria de Técnico Superior, ..., com efeitos a 19 de Janeiro de 2009...".
+Por ter saído com inexactidão o despacho (extracto) n.º 12404/2009 (2.ª série) publicado no Diário da República, 2.ª série, n.º 100, de 25 de Maio de 2009, onde se lê "Licenciada [nome], contratada para o exercício de funções correspondentes à categoria de Técnico Superior, ..., com efeitos a 19 de Janeiro de 2008...", deve ler-se "Licenciada [nome], contratada para o exercício de funções correspondentes à categoria de Técnico Superior, ..., com efeitos a 19 de Janeiro de 2009...".
 
 (Não carece de verificação prévia do Tribunal de Contas)
 

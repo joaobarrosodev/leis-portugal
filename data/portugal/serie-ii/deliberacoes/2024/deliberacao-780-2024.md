@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409446:por
 title: Deliberação n.º 780/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Ana Sofia Patrício Fernandes Morais no cargo de diretora da Unidade de Ambiente,
-  Conservação da Natureza e Biodiversidade, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de diretora da Unidade de Ambiente, Conservação da Natureza
+  e Biodiversidade, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P., é a entidade competente para a designaçã
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Ana Sofia Patrício Fernandes Morais, no cargo de Diretora da Unidade de Ambiente, Conservação da Natureza e Biodiversidade.
+1 - Nomear em regime de substituição [nome], no cargo de Diretora da Unidade de Ambiente, Conservação da Natureza e Biodiversidade.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,20 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome - Ana Sofia Patrício Fernandes Morais;
-
-Data de nascimento - 20.07.1973.
-
-2 - Habilitações literárias:
-
-Licenciatura em Engenharia do Ambiente.
-
-3 - Experiência profissional:
-
-Técnica Superior da CM de Coimbra de maio de 1998 a fevereiro de 2019;
-
-Diretora de Serviços de Ambiente da CCDRC de março de 2019 até dezembro de 2023.
+[…]
 
 317752725

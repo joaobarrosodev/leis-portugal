@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1404328:por
 title: Declaração de Rectificação n.º 373/2011
 short_title: null
-summary: Rectificação à publicação da profissionalização em serviço do docente Paulo António da Silva Morais
+summary: Rectificação à publicação da profissionalização em serviço do docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 373/2011
 
-Por terem sido publicados com inexactidão no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, despacho n.º 1025/2009, dados referentes ao docente Paulo António da Silva Morais, que realizou a profissionalização em serviço, no ensino público, nos termos do despacho n.º 7718/2007, 2.ª série, de 15 de Março, publicado no Diário da República, 2.ª série, n.º 81, de 26 de Abril de 2007, rectifica-se que onde se lê:
+Por terem sido publicados com inexactidão no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, despacho n.º 1025/2009, dados referentes ao docente [nome], que realizou a profissionalização em serviço, no ensino público, nos termos do despacho n.º 7718/2007, 2.ª série, de 15 de Março, publicado no Diário da República, 2.ª série, n.º 81, de 26 de Abril de 2007, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/02/031000000/0791807918.pdf)
 

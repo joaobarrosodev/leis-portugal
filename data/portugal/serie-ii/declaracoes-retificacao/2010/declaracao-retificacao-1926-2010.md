@@ -4,8 +4,7 @@ id: pt:dre:1892053:por
 title: Declaração de Rectificação n.º 1926/2010
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 14 193/2010, publicado no Diário da República, 2.ª série, n.º 177, de 10 de Setembro
-  de 2010, referente à nomeação de Orlando de Freitas Barreiro Fernandes como administrador dos Serviços de Acção Social do
-  Instituto Politécnico do Porto
+  de 2010, referente à nomeação de [nome] como administrador dos Serviços de Acção Social do Instituto Politécnico do Porto
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1926/2010
 
-Por ter saído com inexactidão a publicação do despacho (extracto) n.º 14 193/2010, publicado no Diário da República, 2.ª série, n.º 177, de 10 de Setembro de 2010, referente à nomeação de Orlando de Freitas Barreiro Fernandes como administrador dos Serviços de Acção Social do Instituto Politécnico do Porto, rectifica-se que onde se lê «Instituto Politécnico do Porto, 30 de Agosto de 2010» deve ler-se «31 de Agosto de 2010».
+Por ter saído com inexactidão a publicação do despacho (extracto) n.º 14 193/2010, publicado no Diário da República, 2.ª série, n.º 177, de 10 de Setembro de 2010, referente à nomeação de [nome] como administrador dos Serviços de Acção Social do Instituto Politécnico do Porto, rectifica-se que onde se lê «Instituto Politécnico do Porto, 30 de Agosto de 2010» deve ler-se «31 de Agosto de 2010».
 
 13 de Setembro de 2010. - A Presidente, Rosário Gambôa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2140/2002 - AP. - Por deliberação do conselho de administração de 24 de Setembro de 2002:
 
-Fátima Maria Durães Silva Oliveira, Maria Armanda Costa Dias, Alda Celeste Todo Bom e Paula Maria Reis Vale, enfermeiras - autorizada a prática do regime de horário acrescido no período de 1 de Outubro de 2002 a 30 de Setembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], enfermeiras - autorizada a prática do regime de horário acrescido no período de 1 de Outubro de 2002 a 30 de Setembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Outubro de 2002. - O Administrador-Delegado, Nuno Valença Ferreira.

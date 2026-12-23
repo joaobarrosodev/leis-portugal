@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2540367:por
 title: Deliberação n.º 653/2011
 short_title: null
-summary: Nomeação em regime de substituição, director do Centro Cultural Casapiano, o mestre João Francisco Marinho Louro
+summary: Nomeação em regime de substituição, director do Centro Cultural Casapiano, o mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,55 +100,17 @@ Considerando que cessou no seu termo, a 31 de Janeiro de 2011, a comissão de se
 
 Considerando a natural morosidade das formalidades e diligências para a promoção e realização do procedimento concursal para recrutamento e provimento do cargo dirigente em apreço, e atenta a natureza das competências ao mesmo cometidas,
 
-Considerando que o mestre João Francisco Marinho Louro, docente do mapa de pessoal da Casa Pia de Lisboa, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Director do Centro Cultural Casapiano,
+Considerando que o mestre [nome], docente do mapa de pessoal da Casa Pia de Lisboa, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Director do Centro Cultural Casapiano,
 
 O Conselho Directivo deliberou, em 3 de Fevereiro 2010, o seguinte:
 
-a) Nomear o mestre João Francisco Marinho Louro, Director do Centro de Cultural Casapiano, cargo de direcção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 5 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
+a) Nomear o mestre [nome], Director do Centro de Cultural Casapiano, cargo de direcção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 5 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto; e produz efeitos a 1 de Fevereiro de 2011.
 
 Nota Curricular
 
-João Francisco Marinho Louro
-
-Licenciatura em Línguas e Literaturas Modernas - variante em Estudos Portugueses, pela Universidade Autónoma de Lisboa, Mestre em Línguas e Literaturas Comparadas Portuguesa e Francesa pela Universidade Nova de Lisboa e pós-graduado em periodismo 3 (teoria general e la informacíon)- Ciências da Comunicação - pela Universidade Complutense de Madrid no âmbito do protocolo estabelecido com a Universidade Autónoma de Lisboa;
-
-Director do Centro Cultural Casapiano (de Fevereiro de 2008 a Janeiro de 2011)
-
-Coordenador do Gabinete de Comunicação (de 2006 à presente data)
-
-Professor auxiliar de escrita criativa do curso de licenciatura Ciências da Comunicação da Universidade Autónoma de Lisboa
-
-Docente de Português do mapa de pessoal da Casa Pia de Lisboa, desde 2009
-
-Escriturário Dactilógrafo de 2.ª classe da Câmara Municipal de Lisboa
-
-Assessor de Direcção do Centro Cultural Casapiano
-
-Membro da Comissão Instaladora do Centro Cultural Casapiano
-
-Director do jornal "O Casapiano" (2004-2005)
-
-Guionista de séries exibidas na RTP - O Diário de Maria - e Cruzamentos
-
-Autor de diversas publicações, ensaios e romances
-
-Docente de português do 8.º grupo A do ensino secundário da Casa Pia de Lisboa (1994 a 1998)
-
-Formação complementar
-
-Coordenador do grupo de trabalho Gestão da comunicação interna, externa e imagem do novo modelo de gestão e organização institucional da Casa Pia de Lisboa
-
-Programa de Formação em Gestão Pública (FORGEP- Programa de Formação em Gestão Pública promovido pelo Instituto Nacional de Administração Pública, I. P. com a duração de 120 horas presenciais, complementadas com 60 horas de e-learning
-
-Seminário O Novo SIADAP- Avaliação e Gestão do Desempenho (INA) - 8h
-
-GDOPQ - Modelo de Gestão e organização Institucional - GIP - 10,5 h
-
-Educação e Pedagogia nas Instituições Culturais (SG Presidência da república) - 12h
-
-Estratégias de Comunicação na Administração Pública (INA) - 18h
+[…]
 
 17 de Fevereiro de 2011. - A Presidente do Conselho Directivo, Maria Cristina Ricardo Inês Fangueiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 12/2009
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, o segundo-tenente da classe de Médicos Navais 7100103, António José Carmelo Romão (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 13 de Fevereiro de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, o segundo-tenente da classe de Médicos Navais [número], [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 13 de Fevereiro de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe respectivamente, à esquerda da 7100104 primeiro-tenente da classe de Médicos Navais Anabela Batista Alves, e à direita da 7100603 primeiro-tenente da classe de Médicos Navais Carla Frederica Mehmel de Espiney Amaro.
+Este oficial uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe respectivamente, à esquerda da [número] primeiro-tenente da classe de Médicos Navais [nome], e à direita da [número] primeiro-tenente da classe de Médicos Navais [nome].
 
 16 de Dezembro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

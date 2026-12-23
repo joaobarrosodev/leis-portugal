@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 379/2002 (2.ª série):
 
-José Vítor Soreto de Barros, juiz desembargador - cessada, com efeitos a partir de 28 de Novembro de 2002, inclusive, a comissão de serviço que vinha exercendo como director-geral da Administração da Justiça, atento o disposto no artigo 57.º da [Lei n.º 21/85](https://diariodarepublica.pt/dr/detalhe/lei/21-1985-393601), de 30 de Julho.
+[nome], juiz desembargador - cessada, com efeitos a partir de 28 de Novembro de 2002, inclusive, a comissão de serviço que vinha exercendo como director-geral da Administração da Justiça, atento o disposto no artigo 57.º da [Lei n.º 21/85](https://diariodarepublica.pt/dr/detalhe/lei/21-1985-393601), de 30 de Julho.
 
 2 de Dezembro de 2002. - O Director-Geral, Pedro G. Mourão.

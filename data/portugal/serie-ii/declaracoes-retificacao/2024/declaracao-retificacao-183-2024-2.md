@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,33 +96,33 @@ Presidente: Reitor da Universidade NOVA de Lisboa
 
 Vogais:
 
-Doutor Thomas Bernhart, Harvard University, Estados Unidos da América
+Doutor [nome], Harvard University, Estados Unidos da América
 
-Doutora Tracy Palmer, University of Newcastle, Reino Unido
+Doutora [nome], University of Newcastle, Reino Unido
 
-Doutora Cecília Leão, Universidade do Minho, Portugal
+Doutora [nome], Universidade do Minho, Portugal
 
-Doutor Helder Maiato, Universidade do Porto, Portugal
+Doutor [nome], Universidade do Porto, Portugal
 
-Doutora Cecília Arraiano, ITQB NOVA, Universidade Nova de Lisboa, Portugal"
+Doutora [nome], ITQB NOVA, Universidade Nova de Lisboa, Portugal"
 
 deve ler-se:
 
 "8) Composição do júri de seleção:
 
-Presidente - Diretor do Instituto de Tecnologia Química e Biológica António Xavier - ITQB NOVA, Universidade NOVA de Lisboa, por delegação de competência do reitor.
+Presidente - Diretor do Instituto de Tecnologia Química e Biológica [nome] - ITQB NOVA, Universidade NOVA de Lisboa, por delegação de competência do reitor.
 
 Vogais:
 
-Doutor Thomas Bernhart, Harvard University, Estados Unidos da América.
+Doutor [nome], Harvard University, Estados Unidos da América.
 
-Doutora Tracy Palmer, University of Newcastle, Reino Unido.
+Doutora [nome], University of Newcastle, Reino Unido.
 
-Doutora Cecília Leão, Universidade do Minho, Portugal.
+Doutora [nome], Universidade do Minho, Portugal.
 
-Doutor Helder Maiato, Universidade do Porto, Portugal.
+Doutor [nome], Universidade do Porto, Portugal.
 
-Doutora Cecília Arraiano, ITQB NOVA, Universidade NOVA de Lisboa, Portugal."
+Doutora [nome], ITQB NOVA, Universidade NOVA de Lisboa, Portugal."
 
 21 de fevereiro de 2024. - O Diretor do ITQB NOVA, Prof. Doutor João Paulo Serejo Goulão Crespo.
 

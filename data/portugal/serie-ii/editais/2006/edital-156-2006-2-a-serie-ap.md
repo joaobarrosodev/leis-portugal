@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 # Edital n.º 156/2006 (2.ª série) - AP
 
-Edital n.º 156/2006 (2.ª série) - AP. - O Dr. João Pedro de Aleluia Gomes Sequeira, vice-presidente da Câmara Municipal de Rio Maior, torna público que, em reunião ordinária da Câmara Municipal de Rio Maior de 22 de Fevereiro de 2006, foi aprovado o Projecto de Regulamento Municipal da Actividade de Comércio a Retalho em Feiras e Mercados não Sedentários. Faz ainda saber que, nos termos do artigo 118.º do Código do Procedimento Administrativo, é submetido à apreciação pública, pelo prazo de 30 dias, o referido projecto de regulamento, a contar da data da sua publicação no Diário da República.
+Edital n.º 156/2006 (2.ª série) - AP. - O Dr. [nome], vice-presidente da Câmara Municipal de Rio Maior, torna público que, em reunião ordinária da Câmara Municipal de Rio Maior de 22 de Fevereiro de 2006, foi aprovado o Projecto de Regulamento Municipal da Actividade de Comércio a Retalho em Feiras e Mercados não Sedentários. Faz ainda saber que, nos termos do artigo 118.º do Código do Procedimento Administrativo, é submetido à apreciação pública, pelo prazo de 30 dias, o referido projecto de regulamento, a contar da data da sua publicação no Diário da República.
 
 Assim, dentro daquele prazo, podem os interessados que assim o entendam dirigir, por escrito, as suas sugestões ao presidente da Câmara sobre o referido projecto, o qual, para o efeito, poderá ser consultado no Sector de Feiras e Mercados.
 

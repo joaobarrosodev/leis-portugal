@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10192-1924-558026
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10192-1924-558026
+  content_url: https://files.diariodarepublica.pt/1s/1924/10/23300/14811481.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:51:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 83ec9bdf43083166aa05c3e70a3a91a166363a95f0e73e9e489b49b882babb6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:51:29Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10192
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/23300/14811481.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/23300/14811481.pdf)
+
+Considerando que pelo decreto n.º 8:391, de 19 de Junho do 1923, foi extinto o lugar de inspector chefe dos serviços das escolas móveis, passando os serviços que estavam a cargo da Inspecção das mesmas escolas para a jurisdição da Direcção Geral do Ensino Primário e Normal;
+
+Considerando que pelo decreto n.º 10:123, de 25 do corrente, foi extinto o lugar de inspector das escolas môveis, passando a fiscalização do ensino das mesmas escolas a ser exercida pelo Ministério da Instrução Pública, por intermédio dos respectivos inspectores dos círculos escolares, seus delegados;
+
+Considerando que nesses diplomas não foi definida a. situação da dactilógrafa da extinta Inspecção; .
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição, Política da República Portuguesa: :
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar q seguinte:
+
+Artigo 1.º À daetilógrafa da extinta Inspecção das Escolas Móveis passa à situação de dactilógrafa da Secretaria Geral do Ministério da Instrução Pública.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Páblica assim o tenha entendido e faça executar. Paços do Govêrno da República, 17 de Outubro de 1924. — ManuEL TEIXEIRA GoMEs — Ántónio de Abranches Ferrão.

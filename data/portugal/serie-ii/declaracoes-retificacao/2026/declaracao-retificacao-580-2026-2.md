@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Nos termos do disposto nos n.os2 a 4 do artigo 11.º do Regulamento de Publicaç
 
 Na designação de dirigente, onde se lê:
 
-«Ao abrigo do n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do artigo 7.º do anexo II dos Estatutos, designo Luísa Maria Fontes Pires Marques, Assistente Técnica do IST, Coordenadora do Núcleo de Projetos e Recursos Humanos do Polo de Loures, do Instituto Superior Técnico, em comissão de serviço, pelo período de três anos, com efeitos a partir da data do despacho.»
+«Ao abrigo do n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do artigo 7.º do anexo II dos Estatutos, designo [nome], Assistente Técnica do IST, Coordenadora do Núcleo de Projetos e Recursos Humanos do Polo de Loures, do Instituto Superior Técnico, em comissão de serviço, pelo período de três anos, com efeitos a partir da data do despacho.»
 
 deve ler-se:
 
-«Ao abrigo do n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do artigo 7.º do anexo II dos Estatutos, designo Luísa Maria Fontes Pires Marques, Coordenadora Técnica do IST, Coordenadora do Núcleo de Projetos e Recursos Humanos do Polo de Loures, do Instituto Superior Técnico, em comissão de serviço, pelo período de três anos, com efeitos a partir da data do despacho.»
+«Ao abrigo do n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do artigo 7.º do anexo II dos Estatutos, designo [nome], Coordenadora Técnica do IST, Coordenadora do Núcleo de Projetos e Recursos Humanos do Polo de Loures, do Instituto Superior Técnico, em comissão de serviço, pelo período de três anos, com efeitos a partir da data do despacho.»
 
 3 de julho de 2026. - O Presidente do IST, Prof. Rogério Anacleto Cordeiro Colaço.
 

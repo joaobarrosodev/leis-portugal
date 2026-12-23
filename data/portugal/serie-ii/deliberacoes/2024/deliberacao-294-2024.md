@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ A Unidade de Ordenamento do Território, integra três divisões, sendo uma dela
 
 A CCDR Lisboa e Vale do Tejo, I. P; assume, em 1 de fevereiro de 2024, o exercício pleno dessas competências, importa dotar a mencionada unidade com o necessário e adequado dirigente intermédio de 2.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Joaquim Américo Salgueira da Costa, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Instrução e Cadastro da Unidade do Ordenamento do Território, deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Instrução e Cadastro da Unidade do Ordenamento do Território, deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Instrução e Cadastro da Unidade do Ordenamento do Território, depois de ponderado o curriculum e desempenho do Engenheiro Geógrafo Joaquim Américo Salgueira da Costa, o Conselho Diretivo deliberou, em 7 de fevereiro de 2024, pela sua designação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Instrução e Cadastro da Unidade do Ordenamento do Território, depois de ponderado o curriculum e desempenho do Engenheiro [nome], o Conselho Diretivo deliberou, em 7 de fevereiro de 2024, pela sua designação em regime de substituição para o exercício do cargo.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, produzindo efeitos a 1 de fevereiro de 2024.
 
@@ -119,32 +121,6 @@ A nota curricular consta em anexo.
 
 Nota Curricular
 
-Joaquim Américo Salgueira da Costa
-
-Habilitações académicas:
-
-Licenciatura em Engenharia Geográfica pela Faculdade de Ciências da Universidade de Lisboa, em 1993
-
-Mestrado em Sistemas de Informação Geográfica, em Planeamento e Gestão do Território pelo Instituto Politécnico de Tomar, em 2019
-
-Formação complementar mais relevante:
-
-Programa de Formação em Gestão Pública (FORGEP), pelo Instituto Nacional de Administração
-
-Carreira e categoria:
-
-Técnico superior da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P.
-
-Experiência profissional:
-
-Desde outubro de 2012, Chefe da Delegação Regional de Lisboa e Vale do Tejo da Direção-Geral do Território;
-
-De 2007 a 2012, Chefe da Delegação Regional de Lisboa e Vale do Tejo do Instituto Geográfico Português;
-
-De 2004 a 2006, Técnico Superior na Delegação Regional de Lisboa e Vale do Tejo do Instituto Geográfico Português, tendo assumido as funções de coordenação da Delegação em fevereiro de 2006;
-
-Entre 2000 e 2004, Técnico Superior na Direção de Serviços de Cartografia do Instituto Português de Cartografia e Cadastro e posteriormente do Instituto Geográfico Português, tendo coordenado vários projetos, de entre os quais a produção da Série Cartográfica Nacional 50k e a equipa de projeto do EuroGlobalMap;
-
-Entre 1994 e 2000, exercício de funções no Instituto Geográfico do Exército, tendo sido responsável, entre outros, pelo projeto de produção da Série Cartográfica M586 à escala de 1:250 000 e pela coordenação técnica das equipas de edição das cartas às escalas de 1:25 000, série M888, 1:50 000, série M782, e da Carta Militar Itinerária à escala de 1:500 000.
+[…]
 
 317363714

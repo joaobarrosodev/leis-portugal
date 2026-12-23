@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:215269797:por
 title: Deliberação n.º 709/2023
 short_title: null
-summary: Subdelegação na responsável pelo Gabinete de Gestão de Formação e Ensino, Dr.ª Maria Paula Fernandes Cristino Rodrigues,
-  da competência para a prática de vários atos
+summary: Subdelegação na responsável pelo Gabinete de Gestão de Formação e Ensino, Dr.ª [nome], da competência para a prática
+  de vários atos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 709/2023
 
-De acordo com os termos conjugados do artigos 44.º e 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual e do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, por deliberação de 12 de janeiro de 2023 do Conselho de Administração do Centro Hospitalar de Setúbal, E. P. E., a Diretora Clínica do Conselho de Administração, Dr.ª Irene Ferreira, no uso das competências que lhe foram delegadas na Deliberação do Conselho de Administração n.º 981/2022, de 26 de julho de 2022, publicada no Diário da República, 2.ª série, n.º 177, de 13 de setembro de 2022, subdelega, sem prejuízo do poder de invocação a todo o tempo, na Responsável pelo Gabinete de Gestão de Formação e Ensino, Dr.ª Maria Paula Fernandes Cristino Rodrigues, a competência para a prática do atos:
+De acordo com os termos conjugados do artigos 44.º e 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual e do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, por deliberação de 12 de janeiro de 2023 do Conselho de Administração do Centro Hospitalar de Setúbal, E. P. E., a Diretora Clínica do Conselho de Administração, Dr.ª [nome], no uso das competências que lhe foram delegadas na Deliberação do Conselho de Administração n.º 981/2022, de 26 de julho de 2022, publicada no Diário da República, 2.ª série, n.º 177, de 13 de setembro de 2022, subdelega, sem prejuízo do poder de invocação a todo o tempo, na Responsável pelo Gabinete de Gestão de Formação e Ensino, Dr.ª [nome], a competência para a prática do atos:
 
 Assinar as certificações e as declarações a emitir no âmbito das atividades formativas promovidas pelo Gabinete de Gestão de Formação e Ensino do Centro Hospitalar de Setúbal.
 

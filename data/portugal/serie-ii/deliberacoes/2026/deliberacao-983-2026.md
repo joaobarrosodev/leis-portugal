@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1162366851:por
 title: Deliberação n.º 983/2026
 short_title: null
-summary: Nomeia a licenciada Neila Amade Karimo, em regime de substituição, como coordenadora da Unidade de Promoção da Língua
-  Portuguesa (UPLP), cargo de direção intermédia de 3.º grau, na dependência da Direção de Serviços de Língua Portuguesa,
-  Emprego e Cidadania Inclusiva (DSLPECI), do Departamento de Integração de Migrantes (DIM).
+summary: Nomeia a licenciada [nome], em regime de substituição, como coordenadora da Unidade de Promoção da Língua Portuguesa
+  (UPLP), cargo de direção intermédia de 3.º grau, na dependência da Direção de Serviços de Língua Portuguesa, Emprego e Cidadania
+  Inclusiva (DSLPECI), do Departamento de Integração de Migrantes (DIM).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim e considerando a reorganização operada no Departamento de Integração de Migrantes, pela deliberação, de 28 de julho de 2026, do conselho diretivo da AIMA, I. P., nos termos previstos no ponto III da IP I03971-202607/DSACD, delibera o mesmo, na sessão de 4 de agosto de 2026, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e com o artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação:
 
-1 - Proceder à designação da licenciada Neila Amade Karimo, em regime de substituição, como Coordenadora da Unidade de Promoção da Língua Portuguesa (UPLP), cargo de direção intermédia de 3.º grau, na dependência da Direção de Serviços de Língua Portuguesa, Emprego e Cidadania Inclusiva (DSLPECI), do Departamento de Integração de Migrantes (DIM).
+1 - Proceder à designação da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Promoção da Língua Portuguesa (UPLP), cargo de direção intermédia de 3.º grau, na dependência da Direção de Serviços de Língua Portuguesa, Emprego e Cidadania Inclusiva (DSLPECI), do Departamento de Integração de Migrantes (DIM).
 
 2 - A nomeada possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação.
 
@@ -114,38 +116,6 @@ Assim e considerando a reorganização operada no Departamento de Integração d
 
 Nota Curricular
 
-Nome: Neila Amade Karimo
-
-Data de nascimento: 26/01/1976
-
-Formação académica:
-
-1994-1999: Licenciatura em Sociologia-Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
-
-Formação Complementar relevante:
-
-2000: Frequência de Pós-Graduação em Medicina Humanitária - Instituto de Medicina Preventiva e Educação Médica, Faculdade de Medicina da Universidade de Lisboa.
-
-2002-2003: Curso de Formação Profissional “Práticas Integradas de Gestão de Recursos Humanos” do INAE.
-
-Experiência profissional:
-
-Outubro de 2023 até ao presente, a exercer funções técnicas na Direção de Serviços de Promoção da Língua Portuguesa, do Departamento de Integração de Migrantes da Agência para a Integração Migrações e Asilo - AIMA.
-
-2004 a outubro de 2023 - Exerceu funções técnicas e de coordenação no Alto Comissariado para as Migrações - ACM.
-
-2021 a 2023: Técnica no Gabinete de Apoio às Políticas Locais de Integração de Migrantes - GAPLIM- ACM.
-
-2012 a 2021: Técnica no Núcleo para o Diálogo Intercultural - NDI- ACM.
-
-2007-2011: Coordenadora da Rede GIP Imigrante, e Gabinete de Apoio ao Emprego e empreendedorismo - ACM.
-
-2006-2007: Coordenadora do Centro Nacional de Apoio ao Imigrante do Porto - CNAI Porto - ACM.
-
-2005-2006: Coordenadora Pré-triagem e Balcão de Apoio do ACM.
-
-2004 a 2005: Técnica de atendimento no serviço de atendimento do ACM.
-
-2000-2002 - Técnica e responsável de Projetos Nacionais na organização Médicos do Mundo Portugal - MDM Portugal.
+[…]
 
 320035324

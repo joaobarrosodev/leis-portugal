@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -270,7 +272,7 @@ O presente Regulamento estabelece o regime a que ficam sujeitos a liquidação, 
 
 O presente Regulamento é aplicável aos factos geradores da obrigação tributária ocorridos na área do município de Palmela.
 
-###### Artigo 4.º — Aplicação do IVA e do Imposto do Selo
+###### Artigo 4.º — Aplicação do [nome]
 
 Às taxas previstas neste Regulamento acresce o Imposto sobre o Valor Acrescentado (IVA) ou o Imposto do Selo à taxa legal, quando legalmente devidos.
 

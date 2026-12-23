@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29381-1938-353278
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29381-1938-353278
+  content_url: https://files.diariodarepublica.pt/1s/1938/12/30401/18381839.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:06:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 209b88a7d96c917848da54dce4910cf577cd5c5a45e7781fe7abdb802b759f00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:06:23Z'
+  checked_at: '2026-12-23T14:48:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29381
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/30401/18381839.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/30401/18381839.pdf)
+
+Com fundamento mas disposições do artigo 5.º e sua alínea c) do decreto m.º 18:381, de 24 de Maio de 1930, mediamte proposta aprovada pelo Ministro das Fimanças, nos termos do n.º 1) do artigo 9.º do decreto n.º 22:470, de 11 de Abril de 1983;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Educação Nacional, um crédito especial: da quantia de 3.700, destinado a despesas de higiene, saúde e confôrto, devendo a mesma importância ser adicionada à verba inscrita mo n.º 1) do artigo 219.º, capítulo 3.º, do orçamento respeitante ao corrente amo económico do segundo dos mencionados Ministérios.
+
+Art. 2.º É amulada a importância de 3.700 na alínea «1) do n.º 1) do antigo 216.º, capítulo 3.º, do orçamento do Mimistério da Fducação Nacional para o, referido amo económico.
+
+Este crédito foi registado ma Divecção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribuml de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêmo da República, 31 de Dezembro de 1938. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — António Faria Carneiro Pacheco. no

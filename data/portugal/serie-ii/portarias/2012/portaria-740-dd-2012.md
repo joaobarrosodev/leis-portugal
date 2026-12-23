@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2213916:por
 title: Portaria n.º 740-DD/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Solar dos Donas Botto Pinto, também designado Casa de João Marçal,
-  no Largo da Praça, 34, Sebadelhe, freguesia de Sebadelhe, concelho de Vila Nova de Foz Côa, distrito da Guarda, e fixa a
-  zona especial de proteção do mesmo monumento
+summary: Classifica como monumento de interesse público o Solar dos [nome], também designado Casa de João Marçal, no Largo
+  da Praça, 34, Sebadelhe, freguesia de Sebadelhe, concelho de Vila Nova de Foz Côa, distrito da Guarda, e fixa a zona especial
+  de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ validation:
 
 # Portaria n.º 740-DD/2012
 
-O Solar dos Donas Botto Pinto apresenta-se como uma casa nobre rural com soluções tradicionais dos séculos XVII e XVIII, onde a arquitetura erudita se combina com a construção vernacular.
+O Solar dos [nome] apresenta-se como uma casa nobre rural com soluções tradicionais dos séculos XVII e XVIII, onde a arquitetura erudita se combina com a construção vernacular.
 
 Do conjunto merece destaque a capela dedicada a Santo António, com retábulo de talha rococó de grande qualidade artística, e o salão nobre do solar, cujas paredes e teto estão integralmente cobertos por pinturas murais de cariz mitológico da segunda metade do século XVIII, constituindo um importante vestígio de património integrado que, sendo raro na região, apresenta semelhanças estilísticas com as pinturas do teto da Matriz de Vila Nova de Foz Côa.
 
 De notar o elevado grau de integridade do imóvel, onde se podem ainda encontrar os materiais e técnicas construtivas característicos da sociedade agrária oitocentista.
 
-Segundo uma tradição local, o solar está também associado ao nome de João Marçal, destacado partidário liberal da região, que desempenhou papel de relevo no contexto da Guerra Civil Portuguesa.
+Segundo uma tradição local, o solar está também associado ao nome de [nome], destacado partidário liberal da região, que desempenhou papel de relevo no contexto da Guerra Civil Portuguesa.
 
-A classificação do Solar dos Donas Botto Pinto, também designado Casa de João Marçal, reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem; o seu valor estético, técnico ou material intrínseco; a sua conceção arquitetónica; o seu interesse como testemunho notável de vivências e factos históricos; a sua extensão e o que nela se reflete do ponto de vista da memória coletiva.
+A classificação do Solar dos [nome], também designado Casa de João [nome], reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem; o seu valor estético, técnico ou material intrínseco; a sua conceção arquitetónica; o seu interesse como testemunho notável de vivências e factos históricos; a sua extensão e o que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção (ZEP) tem em consideração os percursos de aproximação ao imóvel e os enquadramentos visuais, e a sua delimitação tem em conta os limites matriciais ou físicos de fácil identificação. A sua fixação visa salvaguardar a relação do imóvel com o núcleo envolvente, constituído por edifícios filiados na tradição arquitetónica vernacular, com organização morfológica e volumétrica coerente.
 
@@ -118,7 +120,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Solar dos Donas Botto Pinto, também designado Casa de João Marçal, no Largo da Praça, 34, Sebadelhe, freguesia de Sebadelhe, concelho de Vila Nova de Foz Côa, distrito da Guarda, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o Solar dos [nome], também designado Casa de João [nome], no Largo da Praça, 34, Sebadelhe, freguesia de Sebadelhe, concelho de Vila Nova de Foz Côa, distrito da Guarda, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

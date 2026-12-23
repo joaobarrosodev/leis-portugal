@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1981-1915-418783
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1981-1915-418783
+  content_url: https://files.diariodarepublica.pt/1s/1915/10/21300/11591160.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:19:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1c6a3f393e44d4cf84f533b21d370c7b8911b3903272b6efbc0fa71adb018102
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:19:08Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1981
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/10/21300/11591160.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/10/21300/11591160.pdf)
+
+Considerando. que o n.º 2.º do àrtigo 74.º do, decreto com tórça de lei, de 29 de Março de 1911, dá existência legal às cantinas escolares, fixando-lhesafunções — forpecer alimento às crianças ; Vo .
+
+Considerando que o artigo 28.º da lei orçamental n.º 410, de 31 de Agosto último, insere a verba de 40005 à favor de cantinas existontes ou que venham à estabelecer-se junto das escolas primárias- oficiais ;
+
+Considerando que estas cantinas devem possuir estatutos pelos quais se reconheçam os serviços que se propõém prestar às crianças pobres em idade escolar ;.
+
+Sendo certo que as cantinas escolares são o mais poderoso auxiliar da frequêúgia. entre as classes pobres, para as quais, de resto, elastsão eriadas ;
+
+Convindo que os professores oficiais assisti, em hora " fixada no respectivo horário, pela cessação temporária o EPE] completa de todos os exercícios escolares, às refeições dos seus alunos;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portu: uesa:.
+
+s Hei por bem, sob proposta do Ministro de Instrução Pública, decretar:
+
+1.º Que os estatutos das cantinas escolares junto dás escolas primárias oficiais sejam enviados, impressos, litografados ou dactilografados, ao Ministório de Instrucão Pública, durante todo o mês de Agosto de cada ano;
+
+§ único. No corrente ano deverão os mesmos estatutos ser apresentados no referido Ministério dentro do prazo de trintavdias, a contar da data da publicação dêste detreto. .
+
+2.º Que o regente, director da escola ou qualquer outro professor seu delegado assistam às refeições, exerceudo tambêm assim a sua função educadora ;'
+
+3.º Que às directores das cantinas tambêm possam assistir, com o fim apenas de facilitar a boa execução dos serviços em matéria administrativa. .
+
+.O Ministro de Instrução Pública assim o tenha enten: dido o faça executar. Dado nos Paços do Govêrno da República, o publicado em 20 de Outubro de 191h— Bernardino Machado — João Lopes da Silva Martins Jámior. ——csope—
+
+Repartição de Instrução Industrial e Comercial *

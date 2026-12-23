@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1063814:por
 title: Portaria n.º 943/2013
 short_title: null
-summary: Passagem à situação de reforma do TCOR Lopes
+summary: Passagem à situação de reforma do TCOR [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +91,8 @@ validation:
 
 ###### Artigo Único
 
-Manda o Chefe do Estado-Maior do Exército que o TCor NIM 01860081 Rui Carlos Antunes Almeida Lopes transite para a situação de reforma, nos termos da alínea a) do n.º 1 do Artigo 17.º, conjugado com o n.º 2 do Artigo 16.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), devendo ser considerado nesta situação, desde 01 de novembro de 2013.
+Manda o Chefe do Estado-Maior do Exército que o TCor NIM [número] [nome] transite para a situação de reforma, nos termos da alínea a) do n.º 1 do Artigo 17.º, conjugado com o n.º 2 do Artigo 16.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), devendo ser considerado nesta situação, desde 01 de novembro de 2013.
 
-16 de dezembro de 2013. - Por subdelegação do Coronel Tirocinado Subdiretor da Direção de Administração de Recursos Humanos, após subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, Jorge Ferreira de Brito, Cor Inf.
+16 de dezembro de 2013. - Por subdelegação do Coronel Tirocinado Subdiretor da Direção de Administração de Recursos Humanos, após subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, [nome], Cor Inf.
 
 207478572

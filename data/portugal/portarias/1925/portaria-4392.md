@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4392-1925-437822
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4392-1925-437822
+  content_url: https://files.diariodarepublica.pt/1s/1925/04/08200/04070407.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:31:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 296a7817a1c55a2b691593426f963349505397f8db2d1e57f789d89cff503fcc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:31:12Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4392
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/08200/04070407.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/08200/04070407.pdf)
+
+Convindo acentuar a autonóômia conveniente das brigadas da armada nas suas diversas manifestações, criando nelas o necessário espírito do corpo: manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, determinar o seguinte:
+
+1.º Cada brigada terá a sua bandeira própria, conforme modelo fixado no regulamento de uniformes das brigadas da armada, tendo no canto superior junto à tralha o distintivo da respectiva brigada, bordado a ouro, devendo a actual comissão de uniformes juntar à sua proposta o modêlo destas bandeiras.
+
+2.º A escolta à bandeira de cada uma das brigadas é a que está determinada no artigo 44.º do regulamento de, continências e honras militaros, aprovado pelo decreto º 844, de 8 de Setembro de 1914.
+
+“go Sempre que haja formaturas gerais da armada em Lisboa devem essas formaturas ser por brigadas autónomas e sob o comando geral de um capitão de mar o guerra pomeado para êsse efeito.
+
+Para êsto efeito dever-se hão concentrar na sede de cada uma das brigadas as praças disponíveis dessa mesma brigada que se encontrem nos navios e serviços da armada, em Lisboa, bem como os sargentos da mesma brigada que forem necessários.
+
+4.º Nestas formaturas cada brigadã será comandada por um oficial superior do marinha, da mesma brigada, ce ompreenderá duas ou mais companhias.
+
+5.º Quando qualquer das brigadas não puder atingir efectivo que permita a constituição de duas companhias, a formatura geral deixará de ser por brigadas autónomas, formando apenas uma, unidade convenientemente organizada.
+
+6.º Quando a formatora geral fôr por brigadas, cada uma delas levará a sua bandeira, e a antiga bandeira, denominada «Bandeira dos Marinheiros da Armada», conduzida por um guarda-marinha, ou, não havendo, por um segundo tenente moderno, em serviço na brigada da guarda naval, seguirá imediatamente atrás do comando geral da formatura, escoltada poz quatro sargentos e quatro cabos condocorados, sendo um sargento o um cabo . por cada brigada.
+
+Esta mesma bandeira será usada quando a formatura geral fôr só de uma unidade nos termos do n.º 5.º
+
+Paços do CGovêrno da República, 16 de Abril de 1925. O Ministro da Marinha, Fernando Augusto Peseira da Silva.
+
+COD MTO DDD ODDS TCDTTI.

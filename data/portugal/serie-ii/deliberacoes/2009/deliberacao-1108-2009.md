@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1158544:por
 title: Deliberação n.º 1108/2009
 short_title: null
-summary: Nomeação de Maria dos Prazeres de Almeida Cleto, na categoria de técnica especialista de 1.ª classe de análises clínicas
-  e de saúde pública da carreira de pessoal técnico de diagnóstico e terapêutica
+summary: Nomeação de [nome], na categoria de técnica especialista de 1.ª classe de análises clínicas e de saúde pública da
+  carreira de pessoal técnico de diagnóstico e terapêutica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 17 de Fevereiro de 2009:
 
-Maria dos Prazeres de Almeida Cleto, nomeada definitivamente, precedendo concurso, na categoria de técnico especialista de 1.ª classe de análises clínicas e de saúde pública, escalão 3, índice 220, da carreira de pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, ficando exonerada do lugar que ocupa, com efeitos à data da aceitação de nomeação do novo lugar.
+[nome], nomeada definitivamente, precedendo concurso, na categoria de técnico especialista de 1.ª classe de análises clínicas e de saúde pública, escalão 3, índice 220, da carreira de pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, ficando exonerada do lugar que ocupa, com efeitos à data da aceitação de nomeação do novo lugar.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

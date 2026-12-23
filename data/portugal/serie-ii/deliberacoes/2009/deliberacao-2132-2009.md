@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2542387:por
 title: Deliberação n.º 2132/2009
 short_title: null
-summary: Subdelegação de competências da licenciada Carolina Maria Ferreira Oliveira
+summary: Subdelegação de competências da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 2132/2009
 
-Por deliberação de 25 de Julho de 2007, o Conselho Directivo da Administração Regional de Saúde do Norte, I. P., nos termos dos artigos 35.º a 37.º do Código do Procedimento Administrativo, subdelega na licenciada Carolina Maria Ferreira Oliveira os seguintes poderes, que lhe foram delegados pelos Despachos n.os [6650/2007](https://diariodarepublica.pt/dr/detalhe/despacho/6650-2007-955543) e [16464/2006](https://diariodarepublica.pt/dr/detalhe/despacho/16464-2006-2210163), respectivamente de 14 de Fevereiro de 2007 e de 21 de Julho de 2006, ambos da Secretária de Estado Adjunta e da Saúde e publicados no Diário da República, 2.ª série, respectivamente de 4 de Abril de 2007 e 14 de Agosto de 2006:
+Por deliberação de 25 de Julho de 2007, o Conselho Directivo da Administração Regional de Saúde do Norte, I. P., nos termos dos artigos 35.º a 37.º do Código do Procedimento Administrativo, subdelega na licenciada [nome] os seguintes poderes, que lhe foram delegados pelos Despachos n.os [6650/2007](https://diariodarepublica.pt/dr/detalhe/despacho/6650-2007-955543) e [16464/2006](https://diariodarepublica.pt/dr/detalhe/despacho/16464-2006-2210163), respectivamente de 14 de Fevereiro de 2007 e de 21 de Julho de 2006, ambos da Secretária de Estado Adjunta e da Saúde e publicados no Diário da República, 2.ª série, respectivamente de 4 de Abril de 2007 e 14 de Agosto de 2006:
 
 Autorizar a prestação e o pagamento de trabalho extraordinário, nos termos da alínea d) do n.º 3 do artigo 27.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, para além dos limites fixados nos números 1 e 2 da mesma disposição legal e com a observância do disposto no n.º 1 do artigo 30.º do mesmo diploma;
 

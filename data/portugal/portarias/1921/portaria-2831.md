@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2831-1921-512021
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2831-1921-512021
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/14300/09590959.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:04:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bcff861ed9f5851bd1224bbe19c5e2e711bfcf326f72f50e82591346767ddeab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:04:07Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2831
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/14300/09590959.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/14300/09590959.pdf)
+
+Sendo necessário fixar, em cumprimento do que dispõe o artigo 74.º do regulamento aprovado por decreto de 1 de Dezembro de 1892, as séries de números oficiais dos navios de comércio a registar nas capitanias dos por- , tos criadas posteriormente à data daquele diploma;
+
+Considerando que a série de n.º 301 a 350, destinada à antiga capitania do pôrto de S. Martinho, passou, pela extinção desta, a ser utilizada pela capitania do pórto da
+
+Nazaré;
+
+Considerando que o disposto no referido artigo 74.º foi tornado extensivo às capitanias dos portos das ilhas adjacentes pela portaria de 20 de Fevereiro de 1898, a . qual determinou que a série dos números empregados nos navios fôsse de 851 a 900 para a capitania do pôrto do Funchal, de 901 a 925 para a de Angra do Heroismo, de 926 a 950 para a de Ponta Delgada e de 951 a 975 para a da Horta; .
+
+Considerando que à capitania do pôrto de Leixões, criada pelo decreto com fôrça de lei de 18 do Abril de
+
+1895, foi destinada em 28 de Janeiro de 1909 a série de

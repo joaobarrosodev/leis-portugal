@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4620-1926-206378
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4620-1926-206378
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/09700/04810482.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1dd33db03e2e74d4b3af04a8a81f28e16fa76e1b5ff261d3f1ed2ae10b197987
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:08Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4620
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/09700/04810482.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/09700/04810482.pdf)
+
+Tornando-se da maior conveniência acelerar a execução de obras, sobretudo as que pela sua urgência, embora de importância relativamente pouco elevada, se torna necessário efectivar sem maior demora e com alteração nessa orientação dalgumas disposições fixadas na por-: taria do 14 de Novembro de 1911, modificada pela portaria n.º 4:308, de 17 de Dezembro de 1924: manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, que se observe o seguinto: .
+
+Artigo 1.º Os fornecimentos de materiais de construção e as empreitadas e tarefas de obras cuja importância não exceda 6.000$ poderão ser contratados mediante simples propostas, que, em concurso limitado, os conselhos administrativos gerentes das obras obtenham de construtores civis reconhecidos como idóneos, desde que nessas propostas so tenham indicado os modos do pagamento, a sujeição dos empreiteiros ao seguro de assistência aos operários e quaisquer outras condições que os conselhos administrativos, de acôrdo com o oficial director das obras, julguem conveniente impor, além das geralmente usadas pelo que respeita à boa qualidade dos materiais e boa execução dos trabalhos.
+
+Art. 2.º A proposta preferida pode ser autorizada pelo inspector geral das fortificações e obras militares
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

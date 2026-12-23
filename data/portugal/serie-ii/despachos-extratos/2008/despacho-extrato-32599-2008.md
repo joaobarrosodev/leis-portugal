@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3375058:por
 title: Despacho (extracto) n.º 32599/2008
 short_title: null
-summary: Rescisão do contrato administrativo de provimento como professora auxiliar da Doutora Ana Patrícia Fontes de Sousa
+summary: Rescisão do contrato administrativo de provimento como professora auxiliar da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 32599/2008
 
-Por despacho de 10 de Dezembro de 2008 do reitor da Universidade de Trás-os-Montes e Alto Douro, foi autorizada a rescisão do contrato administrativo de provimento como Assistente da Professora Auxiliar Ana Patrícia Nunes Fontes de Sousa, com efeitos a partir de 29 de Dezembro de 2008.
+Por despacho de 10 de Dezembro de 2008 do reitor da Universidade de Trás-os-Montes e Alto Douro, foi autorizada a rescisão do contrato administrativo de provimento como Assistente da Professora Auxiliar [nome], com efeitos a partir de 29 de Dezembro de 2008.
 
 Isento de fiscalização prévia do Tribunal de Contas.
 

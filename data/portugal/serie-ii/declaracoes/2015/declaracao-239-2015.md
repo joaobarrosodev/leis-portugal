@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,6 +169,6 @@ Assim o Conselho dos Julgados de Paz aprovou as seguintes regras regulamentares:
 
 16 - Este Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-2 de novembro de 2015. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+2 de novembro de 2015. - O Presidente, [nome], Juiz Conselheiro.
 
 209079626

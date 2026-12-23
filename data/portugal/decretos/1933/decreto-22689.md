@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22689-1933-320502
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22689-1933-320502
+  content_url: https://files.diariodarepublica.pt/1s/1933/06/13200/09960996.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:23:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d7d22360fcedf1633c737bd91a48c690771bbb1b06f2c0a4d6fcfbad2fd80dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:23:10Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22689
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/13200/09960996.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/13200/09960996.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º À tabela anexa ao decreto n.º 18:042, de 9 de Janeiro de 1930, que aprovou e pôs em vigor o plano de uniformes para oficiais, guardas-marinhas e aspirantes das diversas classes da armada, são acrescentadas as notas (7) e (8), com a seguinte redacção:
+
+(r) É permitido a bordo, quando no serviço de máquinas ou caldeiras ou nas oficinas dos estabelecimentos fabris, o uso do fato inteiriço de ganga azul, devendo os galões do pôsto ser usados nos ombros, assentes em passadeiras de enfiar em presilhas.
+
+(s) É permitido o uso de galões, do pôsto, de metal dourado, assentes em passadeiras de pano da côr designativa da respectiva classe, no sobretudo de serviço, dólman de cotim cinzento, casaco impermeável e também no fato de ganga inteiriço. .
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Governo da República, 15 de Junho de 1933. — AntTÓNIO ÓSCAR DE FRAGOSO CARMONA — Anébal de Mesquita Guimardis.
+
+CSSSSDSOS SCCO DA

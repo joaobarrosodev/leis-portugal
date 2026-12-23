@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Ao abrigo do disposto no n.º 6 do artigo 21.º e nos n.os2 e 3 do artigo 38.º 
 
 a) [...]
 
-b) Na Vogal do Conselho Diretivo, Maria João de Vasconcelos Morais Coelho Graça, a competência, com faculdade de subdelegação, para autorizar a realização de despesas, nos termos da lei e dos procedimentos em vigor, até ao limite de 99.759,58 €, incluindo-se, até esse limite, a prática de todos os atos que dependem do órgão competente para a decisão de contratar.
+b) Na Vogal do Conselho Diretivo, [nome], a competência, com faculdade de subdelegação, para autorizar a realização de despesas, nos termos da lei e dos procedimentos em vigor, até ao limite de 99.759,58 €, incluindo-se, até esse limite, a prática de todos os atos que dependem do órgão competente para a decisão de contratar.
 
 3 - No âmbito da gestão das unidades orgânicas do Instituto:
 
@@ -127,9 +129,9 @@ a) Delegar no Presidente do Conselho Diretivo, João Miguel de Almeida Martinho 
 
 b) (Revogada.)
 
-c) Delegar na Vogal do Conselho Diretivo, Maria João de Vasconcelos Morais Coelho Graça, com faculdade de subdelegação, as competências inerentes à gestão do Departamento de Normalização (DNOR), do Departamento de Metrologia (DMET), e da Unidade de Planeamento, Comunicação e Qualidade (UPCQ), assim como a homologação/anulação dos documentos normativos nacionais.
+c) Delegar na Vogal do Conselho Diretivo, [nome], com faculdade de subdelegação, as competências inerentes à gestão do Departamento de Normalização (DNOR), do Departamento de Metrologia (DMET), e da Unidade de Planeamento, Comunicação e Qualidade (UPCQ), assim como a homologação/anulação dos documentos normativos nacionais.
 
-4 - Na Diretora de Departamento de Metrologia (DMET), Maria Isabel de Araújo Godinho, na Diretora de Departamento de Assuntos Europeus e Sistema Português da Qualidade (DAESPQ), Etelvina Maria Esteves Nabais, na Diretora de Departamento de Administração Geral (DAG), Clara Susana Pereira da Silva Santos, e na Diretora de Departamento de Normalização, Inês Catarina da Silva Miguel Judas, com faculdade de subdelegação, as seguintes competências no âmbito dos respetivos Departamentos e relativamente aos seus colaboradores: [...]"
+4 - Na Diretora de Departamento de Metrologia (DMET), [nome], na Diretora de Departamento de Assuntos Europeus e Sistema Português da Qualidade (DAESPQ), [nome], na Diretora de Departamento de Administração Geral (DAG), [nome], e na Diretora de Departamento de Normalização, [nome], com faculdade de subdelegação, as seguintes competências no âmbito dos respetivos Departamentos e relativamente aos seus colaboradores: [...]"
 
 2 - A presente deliberação produz efeitos a partir da data da sua assinatura, ficando ratificados, nos termos do artigo 164.º do Código do Procedimento Administrativo, todos os atos que, no âmbito do respetivo Departamento e relativamente aos seus colaboradores, tenham sido praticados pelas Diretoras do Departamento de Assuntos Europeus e Sistema Português da Qualidade e do Departamento de Normalização, desde 1 de janeiro de 2024 e 1 de fevereiro de 2024, respetivamente, em conformidade com a lei e no âmbito das competências abrangidas pela presente delegação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 377/2001 - AP. - Por deliberação do conselho de administração de 21 de Dezembro de 2000:
 
-Maria Filomena Batista Martins dos Santos, assessora, ramo de psicologia clínica - nomeada definitivamente, precedendo concurso, assessora superior de psicologia clínica do quadro de pessoal deste Hospital, ficando exonerada do anterior lugar à data da aceitação da nomeação. Esta nomeação produz efeitos a 1 de Janeiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assessora, ramo de psicologia clínica - nomeada definitivamente, precedendo concurso, assessora superior de psicologia clínica do quadro de pessoal deste Hospital, ficando exonerada do anterior lugar à data da aceitação da nomeação. Esta nomeação produz efeitos a 1 de Janeiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Janeiro de 2001. - A Administradora-Delegada, Isabel Tavares Branco.

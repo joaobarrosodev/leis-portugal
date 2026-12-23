@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 O Teatro Nacional de São João, E. P. E. (TNSJ, E. P. E.), entidade pública empresarial criada pelo [Decreto-Lei n.º 159/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2007-521023), de 27 de Abril, rege-se pelas normas legais que lhe sejam especialmente aplicáveis, pelos respectivos Estatutos e regulamentos internos de execução e, subsidiariamente, pelo regime jurídico do sector empresarial do Estado e demais legislação aplicável às empresas públicas e, na sua falta, pelas normas de direito privado. O TNSJ, E. P. E., está sujeito aos poderes de superintendência e tutela dos membros do Governo responsáveis pelas áreas das finanças e da cultura, a exercer conjunta e individualmente, nos termos e para os efeitos previstos nos seus Estatutos, aprovados em anexo ao [Decreto-Lei n.º 159/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2007-521023), de 27 de Abril, e no regime jurídico do sector empresarial do Estado, aprovado pelo [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, alterado pelo [Decreto-Lei n.º 300/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2007-640899), de 23 de Agosto.
 
-Na sequência do pedido de renúncia apresentado, nos termos do artigo 27.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, pelo presidente do conselho de administração do TNSJ, E. P. E., Dr. Ricardo Pais, para cujo cargo foi nomeado pela resolução do Conselho de Ministros n.º 23/2007, de 8 de Junho, publicada no Diário da República, 2.ª série, há que proceder à sua substituição.
+Na sequência do pedido de renúncia apresentado, nos termos do artigo 27.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, pelo presidente do conselho de administração do TNSJ, E. P. E., Dr. [nome], para cujo cargo foi nomeado pela resolução do Conselho de Ministros n.º 23/2007, de 8 de Junho, publicada no Diário da República, 2.ª série, há que proceder à sua substituição.
 
 Nos termos dos Estatutos do TNSJ, E. P. E., os membros do conselho de administração são nomeados por resolução do Conselho de Ministros, sob proposta dos membros do Governo responsáveis pelas áreas das finanças e da cultura, pelo prazo de três anos, permanecendo no exercício das suas funções até efectiva substituição.
 
@@ -113,9 +115,9 @@ Ao abrigo do disposto no n.º 2 do artigo 6.º dos Estatutos do Teatro Nacional 
 
 1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Cultura, os membros do conselho de administração do Teatro Nacional de São João, E. P. E., nos seguintes termos:
 
-Presidente - licenciada Francisca do Passo Valente Carneiro Fernandes.
+Presidente - licenciada [nome].
 
-Vogais - Salvador Pereira dos Santos e licenciado José Manuel Matos da Silva.
+Vogais - [nome] e licenciado [nome].
 
 2 - Estabelecer que a presente resolução produz efeitos a 1 de Março de 2009.
 

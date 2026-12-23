@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Despacho n.º 11882/2023, publicado no Diário da República, 2.ª série, n.º 226, de 22 de novembro de 2023, retifica-se que onde se lê:
 
-«Por despacho do Presidente do Instituto Politécnico de Lisboa de 01.09.2023, foi autorizada a renovação do contrato de trabalho em funções públicas a termo resolutivo certo, com Cláudia Joana Henriques Soares Casquilho na categoria de Assistente Convidado para a Escola Superior de Música, em regime de tempo parcial de 50 %, no período de 01.09.2023 a 31.08.2024, auferindo o vencimento correspondente ao escalão 1 índice 100 da tabela do pessoal do ensino superior politécnico.»
+«Por despacho do Presidente do Instituto Politécnico de Lisboa de 01.09.2023, foi autorizada a renovação do contrato de trabalho em funções públicas a termo resolutivo certo, com [nome] na categoria de Assistente Convidado para a Escola Superior de Música, em regime de tempo parcial de 50 %, no período de 01.09.2023 a 31.08.2024, auferindo o vencimento correspondente ao escalão 1 índice 100 da tabela do pessoal do ensino superior politécnico.»
 
 deve ler-se:
 
-«Por despacho de 19.09.2023 do Presidente do Instituto Politécnico de Lisboa, foi autorizada a rescisão de contrato de trabalho em funções públicas a termo resolutivo certo com Cláudia Joana Henriques Soares Casquilho, com a categoria de Assistente Convidado da Escola Superior de Música de Lisboa do Instituto Politécnico de Lisboa com efeitos a 12.10.2023.»
+«Por despacho de 19.09.2023 do Presidente do Instituto Politécnico de Lisboa, foi autorizada a rescisão de contrato de trabalho em funções públicas a termo resolutivo certo com [nome], com a categoria de Assistente Convidado da Escola Superior de Música de Lisboa do Instituto Politécnico de Lisboa com efeitos a 12.10.2023.»
 
 24 de novembro de 2023. - O Vice-Presidente do IPL, Prof. Doutor Manuel Matos.
 

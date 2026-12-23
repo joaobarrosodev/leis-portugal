@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:787312:por
 title: Deliberação n.º 2/2007/A
 short_title: null
-summary: Nomeação da Dr.ª Edite Rodrigues da Costa para o Hospital do Divino Espírito Santo
+summary: Nomeação da Dr.ª [nome] para o Hospital do Divino Espírito Santo
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 2/2007/A
 
-Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de 14 de Dezembro de 2006, foi a Dr.ª Edite Rodrigues da Costa nomeada assistente hospitalar de pediatria, escalão 1, índice 120, sem dedicação exclusiva.
+Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de 14 de Dezembro de 2006, foi a Dr.ª [nome] nomeada assistente hospitalar de pediatria, escalão 1, índice 120, sem dedicação exclusiva.
 
 20 de Dezembro de 2006. - O Administrador-Delegado, António Vasco Vieira Neto de Viveiros.

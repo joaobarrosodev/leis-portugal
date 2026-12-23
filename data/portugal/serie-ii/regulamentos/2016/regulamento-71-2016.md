@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Regulamento de Apoio à Natalidade «Bebé +»
 
-Maria Fernanda Romba Adanjo da Silva Martins, Presidente da Junta de Freguesia de Mértola:
+[nome], Presidente da Junta de Freguesia de Mértola:
 
 Torna público que a Assembleia Freguesia de Mértola, em sessão ordinária de 21 de dezembro de 2015, sob proposta do Executivo aprovada em reunião ordinária de 4 do mesmo mês, e de conformidade com o preceituado na alínea f) do n.º 1 do artigo 9.º da Lei 75/2013, de 12 de setembro, aprovou o Regulamento de Apoio à Natalidade «Bebé +», o qual faz parte integrante do presente Edital.
 

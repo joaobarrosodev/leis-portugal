@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Rectificação n.º 2/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª Série - N.º 204, de 21 de Outubro de 2008, o [Despacho (extracto) n.º 26536/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/26536-2008-1219520), referente à nomeação da Doutora Isolina Maria da Silva Cabral Gonçalves, como Professora Associada, onde se lê "Professora Auxiliar de nomeação definitiva, do quadro de pessoal docente da Universidade da Beira Interior", deve ler-se "Professora Auxiliar de nomeação definitiva, além do quadro de pessoal docente da Universidade da beira Interior".
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª Série - N.º 204, de 21 de Outubro de 2008, o [Despacho (extracto) n.º 26536/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/26536-2008-1219520), referente à nomeação da Doutora [nome], como Professora Associada, onde se lê "Professora Auxiliar de nomeação definitiva, do quadro de pessoal docente da Universidade da Beira Interior", deve ler-se "Professora Auxiliar de nomeação definitiva, além do quadro de pessoal docente da Universidade da beira Interior".
 
 15 de Dezembro de 2008. - A Chefe de Divisão do Expediente e Pessoal, Alda Bebiano Ribeiro.

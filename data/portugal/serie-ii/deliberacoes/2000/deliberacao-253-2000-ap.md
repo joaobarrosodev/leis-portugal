@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 253/2000 - AP. - Por deliberação de 14 de Outubro de 1999 do conselho de administração:
 
-Dr.ª Anabela Pereira e Sousa e Dr.ª Maria Helena Jacinto Sarmento Pereira, assistente de medicina interna do quadro de pessoal deste Hospital, a exercerem funções, em regime de exclusividade, 35 horas semanais - autorizadas a passarem ao regime de exclusividade, 42 horas semanais, a partir da data da publicação.
+Dr.ª [nome].ª [nome], assistente de medicina interna do quadro de pessoal deste Hospital, a exercerem funções, em regime de exclusividade, 35 horas semanais - autorizadas a passarem ao regime de exclusividade, 42 horas semanais, a partir da data da publicação.
 
 5 de Janeiro de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

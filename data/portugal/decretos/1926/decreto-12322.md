@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12322-1926-159973
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12322-1926-159973
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/20600/13211322.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:55:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 203a869008b941d72ac9a0a8b0d3e5b36f73b878988a98f989c9171ffcb5539b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:55:34Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12322
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/20600/13211322.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/20600/13211322.pdf)
+
+Considerando que o decreto n.º 11:831, de 1 de Julho de 1926, suspendendo a reorganização dos serviços da Direcção Geral do Congresso da República, não fixou, contudo, claramente quais os vencimentos a atribuir ao pessoal da sua Secretaria; |
+
+Considerando que todas as categorias do pessoal da Secretaria do Congresso da República podem, com justa equidade, equiparar-se às dos funcionários dos diferentes Ministérios ;
+
+Convindo para a boa execução do decreto n.º 11:831, de 1 de Julho último, que se determinem quais as regalJias e deveres dos funcionários da Direcção Geral da Secretaria do Congresso da República:
+
+Em nome da Nação, o Govêrno da República Portuguesa, decreta, para valer como lei, o seguinte:
+
+. Artigo .1.º Os , vencimentos anuais do pessoal da Dirocção .Geral da Secretaria do Congresso da República são os constantes da tabela anexa ao presente decreto e que dêle faz parte integrante. |
+
+& único. Não obstante o disposto neste artigo nenhum dos actuais tuncionários da Direcção Geral da Secretaria de Congresso da República: poderá receber mensalmente quantia inforior à que, como vencimento ordinário, lhe competiu no mês de Junho de 1924. |
+
+Art. 2.º No fim de cada semestre será abonada ao pessoal da eitada- Direcção Geral quantia igual à que pelo Cofre Geral de Emolumentos do Ministério das Finanças fôr abonada aos funcionários de correspondentes categorias das Direcções Gerais do Ministério, a qual lhe será satisfeita pela verba de «Melhorias».
+
+Art. 3.º Durante o funcionamento do Congresso far-se hà o abono devido por trabalhos extraordinários consoante a duração de cada sessão.
+
+Art. 4.º Aos empregados da Secretaria do Congresso da República, quando viajarem nas linhas fórreas do Estado e das companhias que a isso anuírem, ser-lhes hão fornecidas as passagens com 50 por cento de abatimento mediante. a apresentação do respectivo: bilhete de identi-
+
+ENS A NANA .
+
+dade: ec CS DANA .
+
+Art. 5,º É passado à situação de chefe de repartição adido o actual chefe da extinta 1.º Repartição, servindo de director geral interino. -- -- .. :
+
+S único. ' À 'êste funcionário são garantidos todos os vencimentos como chefe de repartição, sendo-lhe estes satisfeitos .no actual ano económico.pelas, verbas destinadas a vencimentos dos funcionário do Congresso da República. * * ESSAS ANA :
+
+Árt. 6.º Na falta ou impedimento do director geral as respectivas funções serão desempenhadas pelo sub-director geral. |
+
+Art. 7.º São dispensados do «visto» do Conselho Suporior de Finanças os diplomas de nomeação ou promoção do pessoal que faz parte actualmente do quadro da Secretaria do Congresso da República, sendo contudo obrigatória aquela formalidade para os que de futuro venham a ser expedidos.
+
+Art. 8.º A Secretaria do Congresso da República organizará um horário de trabalho, que será submetido à aprovação do Ministro das Finanças, para o diferente essoal, atendendo às suas espcialidades e à natureza os serviços que presta,
+
+Art. 9.º Fica revogada a legislação em contrário. "Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém. '
+
+Os Ministros de todas as Repartições o façam impri-. mir, publicar e correr. Dado nos Paços do Govêrno da
+
+República, em 16 de Setembro de 1926.-— António Oscar de Fragoso Carmona— Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afretixo— Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa. |

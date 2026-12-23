@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1683/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 15842/2010, publicado no Diário da República, 2.ª série, n.º 153, de 9 de Agosto de 2010, a p. 42562, referente à celebração de contrato por tempo indeterminado para o exercício de funções públicas com Maria Helena Jorge Carreira Jardim, para ocupação de um posto de trabalho na categoria e carreira de assistente técnico, posição remuneratória 2, no mapa de pessoal deste Instituto, Centro Distrital de Lisboa, área de Prestações e Atendimento, rectifica-se onde se lê:
+Por ter saído com inexactidão o aviso (extracto) n.º 15842/2010, publicado no Diário da República, 2.ª série, n.º 153, de 9 de Agosto de 2010, a p. [número], referente à celebração de contrato por tempo indeterminado para o exercício de funções públicas com [nome], para ocupação de um posto de trabalho na categoria e carreira de assistente técnico, posição remuneratória 2, no mapa de pessoal deste Instituto, Centro Distrital de Lisboa, área de Prestações e Atendimento, rectifica-se onde se lê:
 
 «no mapa de pessoal deste Instituto - Centro Distrital de Lisboa - Área de Prestações e Atendimento,»
 

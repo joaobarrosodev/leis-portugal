@@ -115,7 +115,7 @@ O recorrente A., conquanto incorrectamente notificado pela secção nos termos d
 
 Certo é que o requerimento de arguição de nulidade ora apresentado foi enviado a juízo no dia 21 de Outubro, ou seja, doze dias após o ora requerente ter tomado conhecimento do acórdão deste Supremo Tribunal que rejeitou o recurso de fixação de jurisprudência por si interposto, a significar que a eventual irregularidade cometida se encontra sanada.
 
-Consignado se deixa, porém, que em recurso de fixação de jurisprudência, ao contrário do sustentado pelo recorrente Couto dos Santos, não há lugar à notificação do parecer do Ministério Público elaborado ao abrigo do n.º 1 do artigo 440º do Código de Processo Penal, posto que aquele recurso obedece a tramitação própria na qual não está incluída essa notificação.”
+Consignado se deixa, porém, que em recurso de fixação de jurisprudência, ao contrário do sustentado pelo recorrente [nome], não há lugar à notificação do parecer do Ministério Público elaborado ao abrigo do n.º 1 do artigo 440º do Código de Processo Penal, posto que aquele recurso obedece a tramitação própria na qual não está incluída essa notificação.”
 
 Resulta, pois, que o fundamento decisório do acórdão assentou na qualificação da inobservância da notificação do parecer do Ministério Público, nos termos do artigo 417.º, n.º 2, do Código de Processo Penal, como uma mera irregularidade, que se encontra sanada por não ter sido tempestivamente arguida.
 

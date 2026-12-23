@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ validation:
 
 # Deliberação n.º 1225/2023
 
-Delegação de competências no diretor do Centro de Formação Profissional das Indústrias da Madeira e Mobiliário, licenciado Fernando Paulo da Silva Dias Canário
+Delegação de competências no diretor do Centro de Formação Profissional das Indústrias da Madeira e Mobiliário, licenciado [nome]
 
-O Conselho de Administração, ao abrigo do disposto na alínea d) da cláusula VIII do Protocolo que criou o Centro de Formação Profissional das Indústrias da Madeira e Mobiliário, abreviadamente designado por CFPIMM, homologado pela [Portaria n.º 231/98](https://diariodarepublica.pt/dr/detalhe/portaria/231-1998-167403), de 11 de abril, com a redação que lhe foi dada [Portaria n.º 231/98](https://diariodarepublica.pt/dr/detalhe/portaria/231-1998-167403), de 11 de abril, bem como do estabelecido no artigo n.º 44.º do Código do Procedimento Administrativo, delibera delegar no Diretor, nomeado pelo [Despacho n.º 32/2023](https://diariodarepublica.pt/dr/detalhe/despacho/32-2023-205639881), do Senhor Secretário de Estado do Trabalho, de 31 de agosto de 2023, o licenciado Fernando Paulo da Silva Dias Canário, competência, para no âmbito das atribuições do CFPIMM, exercer os seguintes poderes:
+O Conselho de Administração, ao abrigo do disposto na alínea d) da cláusula VIII do Protocolo que criou o Centro de Formação Profissional das Indústrias da Madeira e Mobiliário, abreviadamente designado por CFPIMM, homologado pela [Portaria n.º 231/98](https://diariodarepublica.pt/dr/detalhe/portaria/231-1998-167403), de 11 de abril, com a redação que lhe foi dada [Portaria n.º 231/98](https://diariodarepublica.pt/dr/detalhe/portaria/231-1998-167403), de 11 de abril, bem como do estabelecido no artigo n.º 44.º do Código do Procedimento Administrativo, delibera delegar no Diretor, nomeado pelo [Despacho n.º 32/2023](https://diariodarepublica.pt/dr/detalhe/despacho/32-2023-205639881), do Senhor Secretário de Estado do Trabalho, de 31 de agosto de 2023, o licenciado [nome], competência, para no âmbito das atribuições do CFPIMM, exercer os seguintes poderes:
 
 1 - No âmbito da gestão corrente:
 

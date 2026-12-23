@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:106804173:por
 title: Despacho n.º 2777-A/2017
 short_title: null
-summary: Nomeia o Coordenador Nacional para a Estratégia Nacional do Medicamento e Produtos de Saúde, Prof. Doutor Henrique
-  Luz Rodrigues, bem como a sua Equipa de Apoio, e define genericamente as suas funções e competências
+summary: Nomeia o Coordenador Nacional para a Estratégia Nacional do Medicamento e Produtos de Saúde, Prof. [nome], bem como
+  a sua Equipa de Apoio, e define genericamente as suas funções e competências
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Neste contexto, considera-se fulcral uma coordenação de iniciativas e consolid
 
 Assim, determina-se o seguinte:
 
-1 - O desenvolvimento da Estratégia Nacional do Medicamento e Produtos de Saúde é coordenado pelo Prof. Doutor Henrique Luz Rodrigues, detentor de experiência, aptidão e competência técnica para o exercício das funções, cuja nota curricular consta do anexo ao presente despacho e do qual faz parte integrante.
+1 - O desenvolvimento da Estratégia Nacional do Medicamento e Produtos de Saúde é coordenado pelo Prof. [nome], detentor de experiência, aptidão e competência técnica para o exercício das funções, cuja nota curricular consta do anexo ao presente despacho e do qual faz parte integrante.
 
 2 - Ao Coordenador da Estratégia Nacional do Medicamento e Produtos de Saúde, nomeado nos termos do número anterior, a seguir designado por Coordenador Nacional, cabe, em especial em articulação com o INFARMED - Autoridade Nacional de Medicamentos e Produtos de Saúde, I. P. (INFARMED), a Administração Central do Sistema de Saúde, I. P., a Direção-Geral de Saúde, as Administrações Regionais de Saúde, I. P., e os Serviços Partilhados do Ministério da Saúde, E. P. E., promover, acompanhar e monitorizar:
 
@@ -153,21 +155,21 @@ k) A promoção do desenvolvimento de sistemas de informação que possibilitem 
 
 6 - O Coordenador Nacional possui uma Equipa de Apoio com quem irá trabalhar de forma direta, sendo constituída pelos seguintes profissionais:
 
-a) Hélder Dias Mota Filipe, Licenciado em Ciências Farmacêuticas e Doutor em Farmacologia. Professor Associado da Faculdade de Farmácia da Universidade de Lisboa;
+a) [nome], Licenciado em Ciências Farmacêuticas e Doutor em Farmacologia. Professor Associado da Faculdade de Farmácia da Universidade de Lisboa;
 
-b) Cláudia Indira Xavier Furtado, Licenciada em Ciências Farmacêuticas e Doutorada em Saúde Pública. Professora Auxiliar Convidada da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa. Diretora da Direção de Informação e Planeamento Estratégico e da Direção de Avaliação das Tecnologias de Saúde do INFARMED, I. P.;
+b) [nome], Licenciada em Ciências Farmacêuticas e Doutorada em Saúde Pública. Professora Auxiliar Convidada da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa. Diretora da Direção de Informação e Planeamento Estratégico e da Direção de Avaliação das Tecnologias de Saúde do INFARMED, I. P.;
 
-c) Marta Isabel Raposo Marques Marcelino, Licenciada em Ciências Farmacêuticas pela Faculdade de Farmácia da Universidade de Lisboa, Diretora da Direção de Avaliação do Medicamento do INFARMED, I. P.;
+c) [nome], Licenciada em Ciências Farmacêuticas pela Faculdade de Farmácia da Universidade de Lisboa, Diretora da Direção de Avaliação do Medicamento do INFARMED, I. P.;
 
-d) Maria Judite Vilela Guerlixa Firmino das Neves, Licenciada em Ciências Farmacêuticas da Faculdade de Farmácia da Universidade de Lisboa, no ramo de Análises Químico-Biológicas (1987) e no ramo de Farmácia de Oficina e Hospitalar, Diretora da Direção de Produtos de Saúde do INFARMED, I. P.;
+d) [nome], Licenciada em Ciências Farmacêuticas da Faculdade de Farmácia da Universidade de Lisboa, no ramo de Análises Químico-Biológicas (1987) e no ramo de Farmácia de Oficina e Hospitalar, Diretora da Direção de Produtos de Saúde do INFARMED, I. P.;
 
-e) Maria Isabel Beato Viegas Aldir, médica, Diretora Médica do Centro Hospitalar de Lisboa Ocidental, E. P. E.;
+e) [nome], médica, Diretora Médica do Centro Hospitalar de Lisboa Ocidental, E. P. E.;
 
-f) Nuno Augusto Alberto de Miranda, médico, especialista de hematologia clínica, assistente graduado sénior no Serviço de Transplantação de Progenitores Hematopoiéticos do Instituto Português de Oncologia de Lisboa de Francisco Gentil, E. P. E.;
+f) [nome], médico, especialista de hematologia clínica, assistente graduado sénior no Serviço de Transplantação de Progenitores Hematopoiéticos do Instituto Português de Oncologia de Lisboa de Francisco Gentil, E. P. E.;
 
-g) Carlos Alberto Lima Alves, médico, especialista em infecciologia e medicina intensiva, assistente graduado no Centro Hospitalar de São João, E. P. E., e presidente da Comissão de Farmácia e Terapêutica do mesmo Centro Hospitalar;
+g) [nome], médico, especialista em infecciologia e medicina intensiva, assistente graduado no Centro Hospitalar de São João, E. P. E., e presidente da Comissão de Farmácia e Terapêutica do mesmo Centro Hospitalar;
 
-h) José Manuel e Silva Vinhas Pereira, Assistente Graduado Sénior, Diretor do Serviço de Nefrologia, Presidente da Comissão de Ética do Centro Hospitalar de Setúbal, E. P. E.
+h) [nome], Assistente Graduado Sénior, Diretor do Serviço de Nefrologia, Presidente da Comissão de Ética do Centro Hospitalar de Setúbal, E. P. E.
 
 7 - O Coordenador Nacional pode solicitar a colaboração de peritos, especialistas ou instituições para o desenvolvimento do seu trabalho.
 
@@ -189,50 +191,6 @@ h) José Manuel e Silva Vinhas Pereira, Assistente Graduado Sénior, Diretor do 
 
 ## ANEXO — Nota curricular
 
-Nome: Henrique Luz Rodrigues
-
-Habilitações literárias:
-
-Licenciado em Medicina, pela Universidade da Faculdade de Medicina da Universidade de Lisboa;
-
-Doutoramento em Medicina pela UL.
-
-Habilitações profissionais:
-
-Especialista em Farmacologia Clínica pela Ordem dos Médicos (OM);
-
-Especialista em Nefrologia pelo CHLN e pela OM.
-
-Experiência profissional:
-
-Presidente do Conselho Diretivo do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.;
-
-Presidente da Comissão de Farmácia e Terapêutica do CHLN;
-
-Membro da Comissão de Farmácia e Terapêutica da ARS do Algarve e ARSLVT em representação da OM;
-
-Membro suplente da Comissão Nacional de Farmácia e Terapêutica do INFARMED em representação da DGS;
-
-Membro da Comissão de Avaliação de Medicamentos do INFARMED em representação da OM;
-
-Responsável pela supervisão e revisão científica das Normas de Orientação Clínica da DGS;
-
-Membro da Comissão Científica de Boas Práticas Clínicas da DGS;
-
-Perito/representante de Portugal no Committee for Proprietary Medicinal Products (CPMP) da Agência Europeia de Medicamentos;
-
-Perito/Representante de Portugal no Working Party on Therapeutic Efficacy do CPMP da Agência Europeia de Medicamentos;
-
-Perito/Representante de Portugal no Working Party on Safety of Medicines do CPMP da Agência Europeia de Medicamentos;
-
-Vice-Presidente da Comissão Técnica dos Medicamentos do INFARMED;
-
-Consultor da Direção-Geral dos Assuntos farmacêuticos/INFARMED na área da comparticipação dos medicamentos;
-
-Assistente hospitalar de nefrologia no Serviço de Nefrologia e Transplantação Renal do CHLN;
-
-Professor Auxiliar Convidado de Farmacologia da Faculdade de Medicina de Lisboa (FML);
-
-Regente da disciplina de Farmacologia do Módulo IV.II do Curso de Mestrado Integrado em Medicina da FML.
+[…]
 
 310400515

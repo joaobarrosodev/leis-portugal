@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,95 +88,95 @@ Deliberação n.º 198/2003 - AP. - Por deliberação do conselho de administra�
 
 Nomeados provisoriamente, com efeitos a partir de 1 de Janeiro de 2003, por conveniência de serviço, precedidos de concurso, no lugar de auxiliar de acção médica, da carreira de serviços gerais, do quadro de pessoal deste Centro, os quais o deverão aceitar no prazo de 20 dias a contar da publicação do presente aviso no Diário da República:
 
-Ana Cristina Oliveira Magalhães.
+[nome].
 
-Cátia Patrícia Pereira Rocha.
+[nome].
 
-Angela Maria Pereira Batista Polido.
+[nome].
 
-Ricardo Jorge Silva Costa.
+[nome].
 
-Cláudia Maria Silva Lopes.
+[nome].
 
-Felisbela Conceição Cardoso Vieira Ferreira.
+[nome].
 
-Letícia Maria Leal Guedes Moutinho.
+[nome].
 
-Angela Maria Silva Pereira Ramos Domingos.
+[nome].
 
-Andreia Celeste Sousa Maciel.
+[nome].
 
-Elisabete Rosa Marins Rocha.
+[nome].
 
-Fernanda Machado Andrade Ferraz Pinto.
+[nome].
 
-Mónica Maria Ferreira Dias Gonçalves.
+[nome].
 
-Mónica Alcina Vieira Cunha Teodoro.
+[nome].
 
-Isaura Maria Mendes Jesus Teixeira.
+[nome].
 
-Paula Cristina Dias Mesquita Custódio.
+[nome].
 
-Carolina Susana Silva Gonçalves Freitas.
+[nome].
 
-Maria Arménia de Sousa Silva.
+[nome].
 
-Celeste Maria Neves Silva Santos.
+[nome].
 
-Sandra Rosária Oliveira dos Santos Fonseca.
+[nome].
 
-Alexandre Franco Almeida.
+[nome].
 
-Ricardo Jorge Ribeiro Morais Vieira.
+[nome].
 
-Maria Lurdes Gonçalves Matos.
+[nome].
 
-Mário André Reis Fernandes.
+[nome].
 
-Luísa Maria Silva Santos Vieira.
+[nome].
 
-Carla Cristina Sousa Fernandes Ramos.
+[nome].
 
-Maria Teresa Sousa Moreira.
+[nome].
 
-Rui Filipe Gonçalves Almeida.
+[nome].
 
-Albina Costa Amaral Oliveira.
+[nome].
 
-Paulo Alexandre Ramos Cardoso Filipe.
+[nome].
 
-Carla Isabel Rocha Soares Amaral.
+[nome].
 
-Mónica Susana Pontes Sousa.
+[nome].
 
-Carla Alexandra Pinto Silva Ribeiro.
+[nome].
 
-Paulo Sérgio Costa Pereira.
+[nome].
 
-Helena Paula Santos Coelho.
+[nome].
 
-Ricardo Manuel Carvalho Cardoso.
+[nome].
 
-Fernanda Maria Silva Sanguedo.
+[nome].
 
-António Hélder Cruz Costa.
+[nome].
 
-Emanuel Jorge Sousa Ferreira.
+[nome].
 
-Maria Fátima Cardoso Marques Benevides.
+[nome].
 
-Teresa Jesus Ribeiro Pereira Correia.
+[nome].
 
-Maria Fátima Santos Rocha.
+[nome].
 
-Elizabete Vizo Pereira.
+[nome].
 
-Maria Fernanda Vieira Neves Veloso.
+[nome].
 
-Maria Conceição Gomes Cerqueira Rocha.
+[nome].
 
-Sandra Cristina Gomes Fidalgo.
+[nome].
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 75/2023
 
-Por ter saído com inexatidão o [Aviso n.º 23583/2022](https://diariodarepublica.pt/dr/detalhe/aviso/23583-2022-204808108), publicado no Diário da República, 2.ª série, n.º 240, de 29 de julho, retifica-se que no texto, onde se lê «foi celebrado contrato de trabalho em funções publicas por tempo indeterminado com a trabalhadora Patrícia Gonçalves Sousa, com efeitos a 2 de setembro de 2022» deve ler-se «foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora Patrícia Gonçalves Sousa, com efeitos a 2 de outubro de 2022».
+Por ter saído com inexatidão o [Aviso n.º 23583/2022](https://diariodarepublica.pt/dr/detalhe/aviso/23583-2022-204808108), publicado no Diário da República, 2.ª série, n.º 240, de 29 de julho, retifica-se que no texto, onde se lê «foi celebrado contrato de trabalho em funções publicas por tempo indeterminado com a trabalhadora [nome], com efeitos a 2 de setembro de 2022» deve ler-se «foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora [nome], com efeitos a 2 de outubro de 2022».
 
 19 de janeiro de 2023. - A Diretora do Departamento de Recursos Humanos, Fátima de Almeida.
 

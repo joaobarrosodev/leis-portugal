@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2746/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 124, de 30 de Junho de 2009, o aviso n.º 14 698/2009, rectifica-se que onde se lê «contratos de trabalho em funções públicas por tempo indeterminado com período experimental de três anos (1 de Fevereiro de 2009 a 31 de Janeiro de 2012), precedidos de concurso, com Mário Alberto Ferreira Matos e Maria do Céu Gomes Mendes Lopes Leitão» deve ler-se «contratos de trabalho em funções públicas por tempo determinado com efeitos a 1 de Fevereiro de 2009 e até 31 de Janeiro de 2012, precedidos de concurso, com Mário Alberto Ferreira Matos e Maria do Céu Gomes Mendes Lopes Leitão».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 124, de 30 de Junho de 2009, o aviso n.º 14 698/2009, rectifica-se que onde se lê «contratos de trabalho em funções públicas por tempo indeterminado com período experimental de três anos (1 de Fevereiro de 2009 a 31 de Janeiro de 2012), precedidos de concurso, com [nome]» deve ler-se «contratos de trabalho em funções públicas por tempo determinado com efeitos a 1 de Fevereiro de 2009 e até 31 de Janeiro de 2012, precedidos de concurso, com [nome]».
 
 16 de Outubro de 2009. - O Administrador, António José Carvalho Marques.
 

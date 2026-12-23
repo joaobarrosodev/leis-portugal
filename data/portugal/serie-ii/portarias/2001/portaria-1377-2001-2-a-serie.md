@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1377/2001 (2.ª série)
 
-Portaria n.º 1377/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar o 9319093, 2MAR L RC Marta da Conceição dos Santos Gabriel, no serviço efectivo, em regime de contrato, no posto de subtenente, a contar de 15 de Fevereiro de 2001, em conformidade com o previsto na alínea a) do n.º 1 do artigo 393.º do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do posto, ficando colocada no 1.º escalão. Esta oficial, após o seu ingresso no regime de contrato, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 9101600, subtenente da classe de técnicos superiores navais, em regime de contrato, Eliana Marisa Gaspar Sampaio. (Anula e substitui a portaria n.º 560/2001, publicada no Diário da República, 2.ª série, n.º 58, de 9 de Março de 2001, OA1 11/14-03-01.)
+Portaria n.º 1377/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar o [número], 2MAR L RC [nome], no serviço efectivo, em regime de contrato, no posto de subtenente, a contar de 15 de Fevereiro de 2001, em conformidade com o previsto na alínea a) do n.º 1 do artigo 393.º do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do posto, ficando colocada no 1.º escalão. Esta oficial, após o seu ingresso no regime de contrato, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de técnicos superiores navais, em regime de contrato, [nome]. (Anula e substitui a portaria n.º 560/2001, publicada no Diário da República, 2.ª série, n.º 58, de 9 de Março de 2001, OA1 11/14-03-01.)
 
 24 de Julho de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

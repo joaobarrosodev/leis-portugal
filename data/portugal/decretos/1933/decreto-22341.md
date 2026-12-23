@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22341-1933-266306
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22341-1933-266306
+  content_url: https://files.diariodarepublica.pt/1s/1933/03/06500/03400340.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:21:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c2003835a63abb3fd22feee5923dc69aa04b1e6b33e5f5b9f352afd8c1d1270
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:21:34Z'
+  checked_at: '2026-12-23T14:48:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22341
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/03/06500/03400340.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/03/06500/03400340.pdf)
+
+Não existindo no regulamento da Imprensa da Armada disposição que permita entregar à Biblioteca de Marinha um exemplar de todos os trabalhos executados nas oficinas daquela Imprensa ;
+
+Convindo porém que no referido regulamento haja tal disposição para que a Biblioteca de Marinha não fique privada de possuir todas as publicações ou trabalhos que se executem nas oficinas da Imprensa da Armada, para o que basta acrescentar um parágrafo ao artigo 26.º do seu regulamento ; .
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: .
+
+Hei por bem decretar, para valer como lei, o se-. guinte: '
+
+Artigo 1.º Ao artigo 26.º do regulamento da Imprensa da Armada, aprovado por decreto n.º 12:808, de 10 de Dezembro de 1926, é acrescentado um parágrafo, que "ficará sendo o § único do mesmo artigo, com a seguinte redacção :
+
+S§ único. A Imprensa da Marinha enviará um exemplar de todos os trabalhos executados nas ofi-. cinas à Biblioteca de Marinha.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar | tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do CGovêrno da República, em 21 de Março de 1933. — AxTÔNIO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Dantel Rodrigues de Sousa — Anibal de Mesquita Gutmarâis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23036-1933-330645
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23036-1933-330645
+  content_url: https://files.diariodarepublica.pt/1s/1933/09/21100/16411641.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:34:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ceac9b169501842016c49f973cb1d229292f23f5ade183efc0ab6f57ee91fafe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:34:17Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23036
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/09/21100/16411641.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/09/21100/16411641.pdf)
+
+Roconhecendo-so já que nos novos navios da marinha de guerra portuguesa que empregam combustível líquido não é possível cozinhar-se apenas com o abono diário de 1 quilograma de carvão de pedra por praça abonada na caldeira;
+
+&Sendo portanto necessário aumentar 0 referido abono nos navios cujos fogões de cozinha queimem carvão de pedra;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constitaição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Nos navios da marinha de guerra cujas caldoiras queimem só combustível líquido e em que, para o serviço de cozinha, os fogões queimem carvão de pedra é o abono dêste combustível fixado em 1:500 gramas por dia e por praça abonada na caldeira,
+
+ASSINADLURAS
+
+Semestre . ..... 1808 | O preço Jos anúncios (pagamento adiantado)
+
+PR A88 é de 2850 a linha, acrescido do respectivo im-DO aa. 485 posto do súlo, Os anúncios a que se referem os
+
+$$ 1.º e 2.º do artigo 2.º do decreto n.º 10:112, do 24-rx-1924, tôm 40 por conto do abatimento. Art. 2.º Fica alterada, nos termos dêste decreto, a tabela 1 das rações a géneros das praças da armada, aprovada. pelo decreto n.º 20:101, de 30 de Junho de 1931.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 16 de Setembro de 1933. — Axróxio Oscar DE FRAGosO CARMONA — Antônio de Oliveira Salazar — Aníbal de Mesquita Guimardis. LOSS, OC LT IDOSOS DOSE TOA

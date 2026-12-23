@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ Assim, no n.º 20, onde se lê:
 
 «Composição do júri:
 
-Presidente - Maria Manuela Cristóvão Martins de Lima, Chefe de Divisão;
+Presidente - [nome], Chefe de Divisão;
 
-1.ª Vogal efectivo - Ana Rita Arvela Hilário Leitão Rodrigues, Técnica Superior;
+1.ª Vogal efectivo - [nome], Técnica Superior;
 
-2.ª Vogal efectivo - Cátia Martins Alves Estrelo, Técnica Superior;
+2.ª Vogal efectivo - [nome], Técnica Superior;
 
-1.ª Vogal suplente - Silvia Maria Guerreiro Silva Lourenço, Técnica Superior;
+1.ª Vogal suplente - [nome], Técnica Superior;
 
-2.ª Vogal suplente - Ana Paula Carvalho Romão Guerreiro, Assistente Técnico.»
+2.ª Vogal suplente - [nome], Assistente Técnico.»
 
 deve ler-se:
 
 «Composição do júri:
 
-Presidente - Maria Manuela Cristóvão Martins de Lima, Chefe de Divisão;
+Presidente - [nome], Chefe de Divisão;
 
-1.ª Vogal efectivo - Ana Patrícia Luís Filipe Castro, Técnica Superior;
+1.ª Vogal efectivo - [nome], Técnica Superior;
 
-2.ª Vogal efectivo - Maria Conceição Costa Santos, Assistente Operacional;
+2.ª Vogal efectivo - [nome], Assistente Operacional;
 
-1.ª Vogal suplente - Sónia Maria Vieira Rocha Azevedo, Assistente Técnica;
+1.ª Vogal suplente - [nome], Assistente Técnica;
 
-2.ª Vogal suplente - Cátia Maria Alves Estrelo, Técnica Superior.»
+2.ª Vogal suplente - [nome], Técnica Superior.»
 
 22 de Julho de 2009. - Por delegação do Presidente da Câmara, o Vice-Presidente, José Carlos Martins Rolo.
 

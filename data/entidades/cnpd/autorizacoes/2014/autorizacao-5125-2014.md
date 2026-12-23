@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:65455
 title: Autorização da CNPD n.º 5125/2014
 short_title: null
-summary: Eugénia Maria Ribeiro Pereira — Estudos clinicos observacionais.
+summary: '[nome] — Estudos clinicos observacionais.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Eugénia Maria Ribeiro Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.º: 1978/2014 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 5 21 12014 1. Do Pedido
-Eugénia Maria Ribeiro Pereira notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional denominado "Como a colaboração em psicoterapia se torna terapêutica: um estudo dos processos interactivos e psicofisiológicos em casos de sucesso e casos de insucesso terapêutico".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional denominado "Como a colaboração em psicoterapia se torna terapêutica: um estudo dos processos interactivos e psicofisiológicos em casos de sucesso e casos de insucesso terapêutico".
 O estudo pretende incluir 20 participantes que apresentem perturbação depressiva major, com comorbilidade ou não, com perturbação ansiosa, de gravidade moderada.
 A selecção dos participantes é feita a partir da lista de espera do serviço de Psicologia da Escola de psicologia da Universidade do Minho, que presta apoio psicológico à comunidade académica e comunidade envolvente. Os potenciais participantes são contactados por telefone e convidados a participar numa sessão individual de informação sobre o projecto e respectivos procedimentos. Caso demonstrem interesse em participar no estudo, é-lhes administrada a Entrevista Clínica de Diagnóstico (SCID) de modo a verificar se reúnem o critério de inclusão acima referido.
 Em caso afirmativo, aos participantes é pedido o preenchimento do formulário de consentimento informado.
@@ -133,7 +133,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Eugénia Maria Ribeiro Pereira.
+Responsável pelo tratamento: [nome].
 Finalidade: Estudo observacional sobre ¿Como a colaboração em psicoterapia se torna terapêutica: um estudo dos processos interactivos e psicofisiológicos em casos de sucesso e casos de insucesso terapêutico".
 Categoria de Dados pessoais tratados: código de participante; imagem; atividade cardíaca; atividade eletrodérmica; Questionário HAT (Aspetos Uteis da Terapia);
 Questionário HAT (versão para o terapeuta); Questionário OC - 45 (Outcome

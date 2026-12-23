@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Portaria n.º 786/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 Quadro de oficiais PILAV:
 
-GEN PILAV ADCN (000187-C) António José Vaz Afonso, EMFA.
+GEN PILAV ADCN ([número]) [nome], EMFA.
 
 Conta esta situação desde 7 de Maio de 2004.
 

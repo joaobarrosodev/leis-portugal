@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20802-1932-522473
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20802-1932-522473
+  content_url: https://files.diariodarepublica.pt/1s/1932/01/01800/01780178.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:59:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6905c42f73d7b82c121bf9082e32068b15394b073f8924ab8164cfe5605ba326
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:59:08Z'
+  checked_at: '2026-12-23T14:48:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20802
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/01800/01780178.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/01800/01780178.pdf)
+
+Considerando que é indispensável fazer algumas modificações no orçamento do Ministério do Comércio e Comunicações em vigor para o actual ano económico, de forma a dotar a Bôlsa de Mercadorias com o pessoal estritamente indispensável ao bom desempenho dos serviços a seu cargo;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º No capítulo 7.º do artigo 96.º do orçamento do Ministério do Comércio e Comunicações em vigor para o corrente ano económico são feitas as scguintes alterações:
+
+No n.º 1):
+
+Eliminar na dotação do um fiscal 4.800$00 No n.º 2):
+
+Elevar de 4.800$ para 7.200$ o vencimento de um escriturário dactilógrafo exercendo as funções de arquivista. . . . .. 2.400$00 Adicionar a dotação para pagamento a um ajudante de fiscal e de porteiro .. - 2.400$00
+
+4.800$00 Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 16 de Janeiro do 1982. — AxTÓNIO ÓSCAR DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira— Mário Pais de Sousa-— José de Almeida Eusébio — Antônio de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalhâis Correia — Fernando Augusto Branco — João Antunes Quimardis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Portaria n.º 956/2006 (2.ª série). - Por portaria de 10 de Maio de 2006 do GEN CEME, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas, rectifica-se a data de alferes e promove-se ao posto de tenente o seguinte militar:
 
-ALF DENT 28412292, Pedro Fernando Moura Ramos.
+ALF DENT [número], [nome].
 
 Conta a antiguidade no posto de alferes desde 1 de Outubro de 2004.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Portaria n.º 1530/2002 (2.ª série). - Por portaria de 1 de Outubro de 2002 do GEN CEME, ingressaram nos QP do quadro técnico de manutenção de material e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL GRAD (00564785) Rui Manuel Antunes Gonçalves - DGMG - 16,14.
+ASP OF AL GRAD ([número]) [nome] - DGMG - 16,14.
 
-ASP OF AL GRAD (09027185) Ernesto Ferreira Véstia - BApSvç/BMI - 15,75.
+ASP OF AL GRAD ([número]) [nome] - BApSvç/BMI - 15,75.
 
-ASP OF AL GRAD (15936286) João Paulo Ramos Carrondo - BApSvç/BAI - 15,60.
+ASP OF AL GRAD ([número]) [nome] - BApSvç/BAI - 15,60.
 
-ASP OF AL GRAD (11379485) José Maria Sendas Vaz - BApSvç/BMI - 15,46.
+ASP OF AL GRAD ([número]) [nome] - BApSvç/BMI - 15,46.
 
-ASP OF AL GRAD (00727388) Paulo Jorge Rodrigues Machado - RC-4 - 14,97.
+ASP OF AL GRAD ([número]) [nome] - RC-4 - 14,97.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2002, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

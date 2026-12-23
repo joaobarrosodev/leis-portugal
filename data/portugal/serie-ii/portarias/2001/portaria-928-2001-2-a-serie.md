@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 # Portaria n.º 928/2001 (2.ª série)
 
-Portaria n.º 928/2001 (2.ª série). - Louvo o capitão TMMA 064826-E, Aires Manuel Tavares Marques, da Força Aérea pela forma extremamente dedicada e competente como desempenhou as suas funções no Gabinete de Comunicação e Relações Públicas durante mais de quatro anos.
+Portaria n.º 928/2001 (2.ª série). - Louvo o capitão TMMA [número], [nome], da Força Aérea pela forma extremamente dedicada e competente como desempenhou as suas funções no Gabinete de Comunicação e Relações Públicas durante mais de quatro anos.
 
 Oficial com grande sentido das responsabilidades, revelando em permanência elevados dotes de carácter e sentido de abnegação, possuidor de muito bons conhecimentos profissionais e ainda de um trato e relacionamento muito fáceis, cedo conquistou a estima e a confiança dos seus chefes, tendo por isso passado a chefiar a difícil área da imagem e divulgação.
 
@@ -98,6 +100,6 @@ Pelo atrás referido, e considerando que deixa as actuais funções para passar 
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão TMMA 064826-E, Aires Manuel Tavares Marques.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão TMMA [número], [nome].
 
 4 de Maio de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

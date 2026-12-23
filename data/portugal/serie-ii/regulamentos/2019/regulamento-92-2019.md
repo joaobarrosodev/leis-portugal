@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Assim, nos termos do disposto na alínea g) do artigo 7.º do [Decreto-Lei n.º 
 
 1 - No presente regulamento, os termos abaixo indicados têm o significado que a seguir lhes é atribuído:
 
-a) Aeroportos - os aeroportos de Lisboa, Porto, Faro, Funchal, Porto Santo, Ponta Delgada, Horta e Santa Maria com a designação que lhes seja dada, aos quais se aplica o presente regulamento;
+a) Aeroportos - os aeroportos de Lisboa, Porto, Faro, Funchal, Porto Santo, Ponta Delgada, [nome] com a designação que lhes seja dada, aos quais se aplica o presente regulamento;
 
 b) ANA - a ANA - Aeroportos de Portugal, S. A., concessionária do serviço público aeroportuário de apoio à aviação civil nos aeroportos e entidade gestora dos mesmos, nos termos do artigo 5.º do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro e dos contratos de concessão celebrado com o Estado;
 
@@ -197,21 +199,21 @@ d) Motociclos, ciclomotores, triciclos e quadriciclos, exceto onde devidamente a
 
 3 - As autorizações previstas na alínea c) do número anterior devem ser solicitadas, com pelo menos 24 (vinte e quatro) horas de antecedência, nas caixas manuais sitos nos aeroportos ou através os seguintes contactos:
 
-a) Lisboa: analisboa@empark.pt;
+a) Lisboa: [número];
 
-b) Porto: anaporto@empark.pt;
+b) Porto: [número];
 
-c) Faro: anafaro@empark.pt;
+c) Faro: [número];
 
-d) Funchal: parques@ana.pt;
+d) Funchal: [número];
 
-e) Porto Santo: parques@ana.pt;
+e) Porto Santo: [número];
 
-f) Ponta Delgada: ajpparques@ana.pt;
+f) Ponta Delgada: [número];
 
-g) Horta - horta.parques@ana.pt;
+g) Horta - [número];
 
-h) Santa Maria - asm.parques@ana.pt.
+h) Santa Maria - [número].
 
 4 - As atuais condições de utilização dos parques e das zonas dedicadas à largada e tomada de utentes estão de acordo com o previsto nas respetivas fichas técnicas em vigor.
 
@@ -283,7 +285,7 @@ d) Na quinta e seguintes infrações, ao pagamento do valor adicional de (euro) 
 
 4 - Sempre que possível, o encerramento dos parques e das zonas dedicadas à largada e tomada de utentes deve ser comunicado aos utentes, pelos meios adequados, com a antecedência mínima de 48 (quarenta e oito) horas.
 
-5 - No Aeroporto João Paulo II, em Ponta Delgada, os balcões de atendimento e de pagamento dos parques encerram às 24:00 (vinte e quatro) horas ou com o último voo, se posterior às 24:00 (vinte e quatro) horas, e reabrem às 05:00 (cinco) horas, continuando disponíveis, durante o período de encerramento, os meios de pagamento automático.
+5 - No Aeroporto [nome], em Ponta Delgada, os balcões de atendimento e de pagamento dos parques encerram às 24:00 (vinte e quatro) horas ou com o último voo, se posterior às 24:00 (vinte e quatro) horas, e reabrem às 05:00 (cinco) horas, continuando disponíveis, durante o período de encerramento, os meios de pagamento automático.
 
 6 - Nos aeroportos da Horta e de Santa Maria o balcão de atendimento está aberto durante os períodos de tráfego comercial, ficando disponíveis, durante o período de encerramento, os meios de pagamento automático.
 
@@ -315,7 +317,7 @@ b) Veículos com características específicas passíveis de diferenciação, no
 
 c) Shuttles de empresas de rent-a-car licenciadas pela ANA;
 
-d) Veículos abrangidas pelo serviço Valet Xpress da ANA;
+d) Veículos abrangidas pelo serviço [nome];
 
 e) Outros veículos de utentes especificamente indicados pela ANA.
 
@@ -453,11 +455,11 @@ e) Outros devidamente autorizados pela ANA.
 
 5 - O direito de revogar o regime especial estabelecidos no presente artigo é extensível a casos em que esteja comprovadamente em causa a segurança aeroportuária.
 
-###### Artigo 18.º — Serviço Valet Xpress
+###### Artigo 18.º — Serviço [nome]
 
-1 - Nos parques de estacionamento pode ser disponibilizado pela ANA um serviço Valet Xpress.
+1 - Nos parques de estacionamento pode ser disponibilizado pela ANA um serviço [nome].
 
-2 - A utilização do serviço Valet Xpress pressupõe o conhecimento e aceitação pelo utente das condições gerais do serviço, publicadas no portal informático da ANA (www.ana.pt) e disponibilizadas nos aeroportos, bem como o preenchimento do formulário específico para o efeito, aquando da entrega do veículo.
+2 - A utilização do serviço [nome] pressupõe o conhecimento e aceitação pelo utente das condições gerais do serviço, publicadas no portal informático da ANA (www.ana.pt) e disponibilizadas nos aeroportos, bem como o preenchimento do formulário específico para o efeito, aquando da entrega do veículo.
 
 3 - No formulário devem constar os dados do veículo, da viagem e do utente, bem como, no caso de contratação do serviço no aeroporto, indicações em pormenor sobre os objetos declarados como estando no interior do veículo, assim como o estado do mesmo, designadamente riscos e amolgadelas.
 

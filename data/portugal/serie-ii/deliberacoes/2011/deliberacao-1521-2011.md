@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,13 +103,13 @@ O Conselho Directivo do INRB, I. P., reunido em 20/04/2011, deliberou:
 
 1 - Por urgente conveniência de serviço e nos termos do disposto nos n.os 1 a 3 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, nomear, em regime de substituição:
 
-a) Doutor Pedro Manuel Barbosa Vasconcelos Jordão - Coordenador da Unidade de Ambiente e Recursos Naturais;
+a) Doutor [nome] - Coordenador da Unidade de Ambiente e Recursos Naturais;
 
-b) Doutor Benvindo Martins Maçãs - Coordenador da Unidade de Recursos Genéticos, Ecofisiologia e Melhoramento de Plantas;
+b) Doutor [nome] - Coordenador da Unidade de Recursos Genéticos, Ecofisiologia e Melhoramento de Plantas;
 
-c) Doutora Amélia Maria Pereira Lopes - Coordenadora da Unidade de Protecção de Plantas;
+c) Doutora [nome] - Coordenadora da Unidade de Protecção de Plantas;
 
-d) Doutor Carlos Alberto Nunes Santos - Coordenador da Unidade de Tecnologia Alimentar.
+d) Doutor [nome] - Coordenador da Unidade de Tecnologia Alimentar.
 
 2 - Os Coordenadores mencionados dependem hierárquica e funcionalmente da Directora do L-INIA.
 

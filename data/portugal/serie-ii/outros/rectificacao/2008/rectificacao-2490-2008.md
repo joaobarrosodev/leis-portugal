@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,21 +102,21 @@ Para os devidos efeitos se declara que a listagem constante da [Declaração n.�
 
 Onde se lê:
 
-«200651730 - Filipe Manuel Jesus Fazendeiro, R. D. Dinis, 16, Serra da Silveira, Belas - 19.06.2008
+«[número] - [nome], R. D. Dinis, 16, Serra da Silveira, Belas - 19.06.2008
 
-186320884 - Carlos Alberto da Silva Frasco, R. Silveira Campos, 16, A Ver-o-Mar, concelho de Trofa - 07.08.2008
+[número] - [nome], R. Silveira Campos, 16, A Ver-o-Mar, concelho de Trofa - 07.08.2008
 
 508279496 - Conceitos Diferentes, Unipessoal, Lda., R. Nossa Senhora do Desterro, 55, Bairros, Trofa - 07.08.2008»
 
 deve ler-se:
 
-«200651730 - Filipe Manuel Jesus Fazendeiro, R. D. Dinis, 16, Serra da Silveira, Belas - 19.06.2008
+«[número] - [nome], R. D. Dinis, 16, Serra da Silveira, Belas - 19.06.2008
 
 Distrito do Porto
 
 Concelho da Póvoa de Varzim
 
-186320884 - Carlos Alberto da Silva Frasco, R. Silveira Campos, 16, A Ver-o-Mar, concelho de Trofa - 07.08.2008
+[número] - [nome], R. Silveira Campos, 16, A Ver-o-Mar, concelho de Trofa - 07.08.2008
 
 508279496 - Conceitos Diferentes, Unipessoal, Lda., R. Nossa Senhora do Desterro, 55, Bairros, Trofa - 07.08.2008»
 

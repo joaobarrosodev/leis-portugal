@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:185513:por
 title: Decreto n.º 36264
 short_title: null
-summary: Autoriza a transferência das ossadas de D. Eva Rosa de Oliveira Ferreira e de Narciso Ferreira do cemitério de Riba
-  de Ave para a nova igreja paroquial da mesma povoação
+summary: Autoriza a transferência das ossadas de [nome] e de [nome] do cemitério de Riba de Ave para a nova igreja paroquial
+  da mesma povoação
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

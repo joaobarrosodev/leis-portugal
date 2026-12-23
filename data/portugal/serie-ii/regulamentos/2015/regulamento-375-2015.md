@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ O Centro Náutico visa a promoção de três valências: o Centro de Desenvolvim
 
 O Centro de Desenvolvimento de Desportos Náuticos pretende ser um pólo de crescimento dos desportos náuticos no Concelho, através de parcerias com as Escolas, os Clubes e as Associações que decidam implementar e dinamizar atividades no âmbito dos Desportos Náuticos. Esta valência pretende, igualmente, acolher atividades dinamizadas por associações regionais ou nacionais e federações que escolham o Centro Náutico, nomeadamente o plano de água, para a dinamização das suas atividades desportivas.
 
-O Centro de Alto Rendimento para as modalidades de Canoagem, Natação de Águas Livres, Remo e Triatlo destina-se a potenciar o desporto de alto rendimento dos atletas que representam as federações nacionais das modalidades referidas. Este Centro promoverá, igualmente, a alta competição a nível internacional, acolhendo os eventos desportivos mais importantes a nível europeu e mundial.
+O Centro de Alto Rendimento para as modalidades de Canoagem, Natação de Águas Livres, [nome] destina-se a potenciar o desporto de alto rendimento dos atletas que representam as federações nacionais das modalidades referidas. Este Centro promoverá, igualmente, a alta competição a nível internacional, acolhendo os eventos desportivos mais importantes a nível europeu e mundial.
 
 A dinamização e a cooperação de eventos desportivos e culturais, que sejam fora do âmbito dos desportos náuticos, serão orientados pelo Centro de Eventos Desportivos e Culturais. As condições estruturais e naturais existentes no espaço do Centro Náutico, nomeadamente a estrada de acesso ao Centro Náutico e a praça central, poderão ser potenciados para outros eventos desportivos. A zona dos hangares, praça central e o grande parque de estacionamento existente organizam-se como um espaço de excelência para a organização de eventos culturais.
 
@@ -413,7 +415,7 @@ e) Federações, Clubes e Associações Internacionais;
 
 f) Outras Federações, Clubes e atletas individuais ao abrigo do programa de percurso no Alto Rendimento e outros atletas individuais;
 
-g) Escolas do Sistema de Ensino do Concelho de Montemor-o-Velho, quando a prática da Canoagem, Natação, Remo e Triatlo sejam consideradas como necessidades curriculares;
+g) Escolas do Sistema de Ensino do Concelho de Montemor-o-Velho, quando a prática da Canoagem, Natação, [nome] sejam consideradas como necessidades curriculares;
 
 h) Outras Escolas do Sistema de Ensino do Concelho de Montemor-o-Velho;
 

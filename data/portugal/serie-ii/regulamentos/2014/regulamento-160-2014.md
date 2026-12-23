@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1965,13 +1967,13 @@ Aluguer da Sala Multiusos
 
 2 - Os preços a cobrar por viatura são os seguintes:
 
-Viatura Volvo 14-94-RH (preço por Km) - 0,80(euro).
+Viatura Volvo [número] (preço por Km) - 0,80(euro).
 
-Viatura Toyota NQ-24-54 (preço por Km) - 0,70(euro).
+Viatura Toyota [número] (preço por Km) - 0,70(euro).
 
-Viatura Renault Trafic 89-65-AU (preço por Km) - 0,60(euro).
+Viatura Renault Trafic [número] (preço por Km) - 0,60(euro).
 
-Viatura Citroen 41-38-ZN (preço por Km) - 0,60(euro).
+Viatura Citroen [número] (preço por Km) - 0,60(euro).
 
 #### Secção II — Utilização de recintos desportivos e de lazer
 

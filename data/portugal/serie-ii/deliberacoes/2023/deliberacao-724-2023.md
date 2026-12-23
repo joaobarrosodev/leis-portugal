@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Nos termos da alínea d) do n.º 1 do artigo 51.º dos Estatutos da Faculdade de
 
 3 - Determinar que a presente deliberação entre em vigor após a sua publicação no Diário da República.
 
-27 de junho de 2023. - O Conselho de Gestão: Prof. Doutor João Manuel Mendez Caramês - Prof. Doutor Duarte Nuno da Silva Marques - Mestre Cristina da Silva Figueira Fernandes.
+27 de junho de 2023. - O Conselho de Gestão: Prof. [nome] - Prof. [nome] - Mestre [nome].
 
 ## ANEXO — [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/07/134000000/0023800238.pdf)
 

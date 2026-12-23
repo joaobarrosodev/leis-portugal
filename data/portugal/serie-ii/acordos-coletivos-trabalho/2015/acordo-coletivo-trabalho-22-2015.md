@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ O ACEP dispõe ainda um conjunto de normas que regulamenta a matéria da seguran
 
 Na elaboração do presente ACEP foi também tido em conta o Acordo Coletivo de Carreira Geral n.º 1/2009, publicado no Diário da República, 2.ª série, n.º 188, de 28 de setembro de 2009.
 
-Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre o Município de Vila Nova de Famalicão, representado pelo Presidente da Câmara Municipal, Dr. Paulo Alexandre Matos Cunha, o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, representado pelo membro do Secretariado Nacional, Fernando Gonçalves Fraga.
+Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre o Município de Vila Nova de Famalicão, representado pelo Presidente da Câmara Municipal, Dr. Paulo Alexandre Matos Cunha, o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, representado pelo membro do Secretariado Nacional, [nome].
 
 Face ao disposto na alínea b), do n.º 3 e do n.º 6, do artigo 364.º da LTFP, o presente ACEP é ainda outorgado por S. Ex.ª o Secretário de Estado da Administração Pública, Dr. José Maria Teixeira Leite Martins.
 
@@ -610,7 +612,7 @@ Paulo Alexandre Matos Cunha, Presidente da Câmara Municipal de Vila Nova de Fam
 
 Pela Associação Sindical:
 
-Fernando Gonçalves Fraga, Membro do Secretariado Nacional e Mandatário do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP).
+[nome], Membro do Secretariado Nacional e Mandatário do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP).
 
 Depositado em 25 de junho de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 21/2015, a fls. 36 do Livro n.º 1.
 

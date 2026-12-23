@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,12 +162,12 @@ f) Entrevista.
 
 10 - As candidaturas serão apreciadas pelo seguinte júri proposto:
 
-Presidente - Professora associada, com agregação, Maria João Pestana Noronha Gamito.
+Presidente - Professora associada, com agregação, [nome].
 
 Vogais:
 
-Professor auxiliar convidado Aurelindo Jaime Ceia Carichas.
+Professor auxiliar convidado [nome].
 
-Professor auxiliar convidado Fernando Jorge Monteiro de Carvalho.
+Professor auxiliar convidado [nome].
 
 22 de Outubro de 2003. - A Presidente do Conselho Directivo, Cristina Azevedo Tavares.

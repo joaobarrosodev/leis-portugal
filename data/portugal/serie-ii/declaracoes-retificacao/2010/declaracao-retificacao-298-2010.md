@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Por ter sido publicado com inexactidão o aviso n.º 2080/2010, no Diário da Re
 
 ...
 
-9 - Formalização das candidaturas - [...] Avenida do Brasil, n.º 53 - 1749-002, [...].
+9 - Formalização das candidaturas - [...] Avenida [morada] - [morada], [...].
 
 9.1 - ...
 
@@ -134,7 +136,7 @@ Serão utilizadas as ponderação referidos na fórmula e os seguintes factores 
 
 ...
 
-Vogais suplentes: Isabel Maria Alves Nunes Ventura, Enfermeira Especialista em Saúde Mental do CHPL;»
+Vogais suplentes: [nome], Enfermeira Especialista em Saúde Mental do CHPL;»
 
 deve ler-se:
 
@@ -146,7 +148,7 @@ deve ler-se:
 
 ...
 
-9 - Formalização das candidaturas - [...] Avenida do Brasil, 53, 1749-002 Lisboa, [...].
+9 - Formalização das candidaturas - [...] Avenida [morada], [morada] Lisboa, [...].
 
 9.1 - ...
 
@@ -180,7 +182,7 @@ Serão utilizadas as ponderações referidas na fórmula e os seguintes factores
 
 Vogais suplentes:
 
-Isabel Maria Alves Nunes Ventura, enfermeira especialista em Saúde Mental e Psiquiátrica do CHPL.
+[nome], enfermeira especialista em Saúde Mental e Psiquiátrica do CHPL.
 
 ...
 

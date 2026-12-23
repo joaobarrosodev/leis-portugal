@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3583-1917-512064
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3583-1917-512064
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/20400/11461147.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:54:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f6398f42c8ca12d179000f5aa87a3504a464935557e2634f20078d64a09f6822
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:54:25Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3583
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20400/11461147.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20400/11461147.pdf)
+
+Atendendo às informações do governador geral da província de Moçambique e ao que o presidente da Relação expôs aa mesmo magistrado sôbre o julgado municipal de Chai-Chai, substituição dos juízes de direito da comarca, sede da província e suplência ao Trbunal da Reação ;
+
+Considerando que é de toda a conveniência elevar o limite de jurisdição do juiz municipal do Chai-Chai, harmonizando a lei n.º 306, de 5 de Fevereiro de 1915 com o disposto no regulamento provincial vigente, de 12 de Setembro de 1908, que dá aos administradores de Circunscrição competência para julgar causas em valor excodonto ao limite da jurisdição atribuída àquele magistrado;
+
+Considerando a impossibilidade de concentrar apenas na sede do julgado o exercício da respectiva jurisdição, pela grande extensão do território, que abrange não menos de cinco circunscrições e os intorêsses públicos poderem reclamar a intervenção imediata da autoridade judicial;
+
+Ouvido o Conselho de Ministros e usando da faculdade 13 aaa e concedida ao Grovêrno pelo artigo 87.º da Constituição Política da República Portuguesa :
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º É confirmada a portária provincial n.º 186, de 9 de Setembro de 1916 do governador geral da província de Moçambique, considerando-se em vigor desde aquela data.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Governo da República, 22 de Novembro de 1917. — BERNARDINO MAcHADO — Ernesto Jardim de Vilhena. —

@@ -123,7 +123,7 @@ Nota curricular
 
 Nome: José Maria Monteiro de Azevedo Rodrigues.
 
-Data de nascimento: 5 de março de 1952.
+Data de nascimento: [data].
 
 2 - Formação académica:
 

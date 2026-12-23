@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ A Constituição da República Portuguesa consagra no artigo 56.º o direito de 
 
 A Lei Geral do Trabalho em Funções Públicas, doravante abreviadamente designada por LTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, prevê, nos artigos 13.º e 14.º, que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho, concedendo o seu artigo 364.º, n.º 4, legitimidade aos Municípios para conjuntamente com as associações sindicais celebrarem acordos coletivos de empregador público, também designados por ACEP.
 
-Assim, atendendo às especificidades dos serviços que o Município de Valpaços, doravante designado por EP, presta aos seus utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, permitindo uma maior conciliação da vida pessoal e familiar com a vida profissional, elevando os níveis de motivação no desempenho das suas funções, é celebrado ao abrigo do disposto nos artigo 14.º, n.º 2 e 364.º,n.º 4, ambos da LTFP, o presente Acordo Coletivo de Empregador Público, entre o Município de Valpaços, aqui representado pelo Presidente da Câmara Municipal, Amílcar Rodrigues Alves Castro de Almeida, o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por Carlos Fernando Costa Martins e Vítor Manuel Teixeira Carvalho e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e Entidades de Fins Públicos, representado por Fernando Gonçalves Fraga.
+Assim, atendendo às especificidades dos serviços que o Município de Valpaços, doravante designado por EP, presta aos seus utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, permitindo uma maior conciliação da vida pessoal e familiar com a vida profissional, elevando os níveis de motivação no desempenho das suas funções, é celebrado ao abrigo do disposto nos artigo 14.º, n.º 2 e 364.º,n.º 4, ambos da LTFP, o presente Acordo Coletivo de Empregador Público, entre o Município de Valpaços, aqui representado pelo Presidente da Câmara Municipal, Amílcar Rodrigues Alves Castro de Almeida, o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por [nome] e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e Entidades de Fins Públicos, representado por [nome].
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -888,11 +890,11 @@ Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Carlos Fernando Costa Martins, na qualidade de membro da Direção Nacional e mandatário, e Vítor Manuel Teixeira de Carvalho, na qualidade de membro da Direção Nacional e mandatário
+[nome], na qualidade de membro da Direção Nacional e mandatário, e [nome], na qualidade de membro da Direção Nacional e mandatário
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, na qualidade de Vice-Secretário-Geral e mandatário.
+[nome], na qualidade de Vice-Secretário-Geral e mandatário.
 
 Depositado em 11 de agosto de 2020, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 28/2020, a fls. 21 do Livro n.º 3.
 

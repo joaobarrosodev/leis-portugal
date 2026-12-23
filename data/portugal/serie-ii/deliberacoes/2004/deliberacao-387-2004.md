@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,17 +97,17 @@ Deliberação n.º 387/2004:
 
 "Acta n.º 1/2003
 
-Aos 2 dias do mês de Outubro de 2003, pelas 10 horas, no 7.º andar das instalações da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, sitas na Rua de Artilharia Um, 33, na cidade de Lisboa, reuniu-se o conselho administrativo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo - CCDR-LVT, sob a presidência do engenheiro António Fonseca Ferreira, na qualidade de presidente deste organismo, estando igualmente presentes o vice-presidente da mesma Comissão, Dr. João Paulo Zbyszewski, e a Dr.ª Maria Rosa Fradinho, directora dos Serviços Administrativos e Financeiros da ex-DRAOT, entretanto designados pelo presidente para integrarem este conselho, ao abrigo do disposto no n.º 2 do artigo 13.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio.
+Aos 2 dias do mês de Outubro de 2003, pelas 10 horas, no 7.º andar das instalações da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, sitas na Rua de Artilharia Um, 33, na cidade de Lisboa, reuniu-se o conselho administrativo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo - CCDR-LVT, sob a presidência do engenheiro António Fonseca Ferreira, na qualidade de presidente deste organismo, estando igualmente presentes o vice-presidente da mesma Comissão, Dr. [nome], e a Dr.ª [nome], directora dos Serviços Administrativos e Financeiros da ex-DRAOT, entretanto designados pelo presidente para integrarem este conselho, ao abrigo do disposto no n.º 2 do artigo 13.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio.
 
 Na referida reunião foram tomadas as seguintes deliberações:
 
 1) Tomar conhecimento do despacho n.º 23/03, do presidente, que designa os restantes membros do conselho, bem como das disposições referentes às substituições, documento que se junta à presente acta, sob anexo I;
 
-2) Delegar no vice-presidente, Dr. João Paulo Zbyszewski, com a faculdade de subdelegar nos dirigentes da CCDR-LVT, a competência para autorizar despesas até ao limite fixado para o órgão máximo de organismo dotado de autonomia administrativa e financeira, nos termos das disposições conjugadas dos n.os 1, 2 e 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do n.º 8 do artigo 13.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio;
+2) Delegar no vice-presidente, Dr. [nome], com a faculdade de subdelegar nos dirigentes da CCDR-LVT, a competência para autorizar despesas até ao limite fixado para o órgão máximo de organismo dotado de autonomia administrativa e financeira, nos termos das disposições conjugadas dos n.os 1, 2 e 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do n.º 8 do artigo 13.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio;
 
-3) Delegar no vice-presidente, Dr. João Paulo Zbyszewski, com a faculdade de subdelegar nos dirigentes da CCDR-LVT, a competência para a arrecadação de receita, nos termos previstos no n.º 8 do artigo 13.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio;
+3) Delegar no vice-presidente, Dr. [nome], com a faculdade de subdelegar nos dirigentes da CCDR-LVT, a competência para a arrecadação de receita, nos termos previstos no n.º 8 do artigo 13.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio;
 
-4) Delegar no vice-presidente, Dr. João Paulo Zbyszewski, o exercício dos poderes de autoridade previstos nas alíneas a) e b) do n.º 1 do artigo 8.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio;
+4) Delegar no vice-presidente, Dr. [nome], o exercício dos poderes de autoridade previstos nas alíneas a) e b) do n.º 1 do artigo 8.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio;
 
 5) Determinar que a execução orçamental da CCDR, no desenvolvimento dos princípios contidos no n.º 1 do artigo 23.º do [Decreto-Lei n.º 104/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2003-540841), de 23 de Maio, respeite os orçamentos da ex-CCR-LVT e da ex-DRAOT-LVT, podendo todavia as respectivas despesas ser pagas pelas adequadas classificações económicas de qualquer dos orçamentos, em função das dotações disponíveis. Esta medida justifica-se tendo presente que a fusão dos orçamentos levaria a atrasos nos pagamentos que poderiam comprometer a utilização das dotações, dada a proximidade do final do ano;
 
@@ -113,8 +115,8 @@ Na referida reunião foram tomadas as seguintes deliberações:
 
 7) Tomar conhecimento de um ponto de situação da arrecadação da receita e de execução da despesa referente ao final do 3.º trimestre de 2003, no que concerne ao orçamento de funcionamento da CCDR (anexo III).
 
-A reunião teve o seu termo cerca das 12 horas do mesmo dia, tendo sido lavrada a presente acta, contendo 130 páginas, que vai assinada por mim, Maria Rosa Fradinho, que a redigi, e pelos restantes presentes.
+A reunião teve o seu termo cerca das 12 horas do mesmo dia, tendo sido lavrada a presente acta, contendo 130 páginas, que vai assinada por mim, [nome], que a redigi, e pelos restantes presentes.
 
-O Presidente do Conselho Administrativo, António Fonseca Ferreira. - O Vice-Presidente, João Paulo Zbyszewski. - A Directora dos Serviços Administrativos e Financeiros, Maria Rosa Fradinho."
+O Presidente do Conselho Administrativo, António Fonseca Ferreira. - O Vice-Presidente, [nome]. - A Directora dos Serviços Administrativos e Financeiros, [nome]."
 
 25 de Fevereiro de 2004. - A Directora dos Serviços, Maria Rosa Fradinho.

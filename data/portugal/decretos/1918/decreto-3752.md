@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3752-1918-404724
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3752-1918-404724
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/01200/00360036.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 332b2d0e9bdf42d58eb27ba116227a474070aa2f0ed1f7cadd347b95de12edd8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:51Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3752
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01200/00360036.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01200/00360036.pdf)
+
+Considerando que à eriação duma Escola de Arto Aplicada no Pôrto feita pelo artigo 1.º do deereto n.º 037, de 9 de Julho de 1914, não correspondeu à necessidade provada da indústria portuense, o que se justifica pela sua diminuta frequência;
+
+-— Considerando que um curso especial das. disciplinas ndicadas no quadro Im do artigo 128.º do regulamento e 4 de Setembro de 1916 basta no momento presente ara suprir às necessidades das artes industriais daquel a idade;
+
+Considerando que o Museu Industrial e.Comercial do Pôrto, cujas coleeções constituem um subsídio importantissimo para as indústrias, não só da região do norto, mas para O país inteiro, se encontra ao presente sem a dotação indispensável para. as ampliar o é obrigado a mudar do local onde se encontra:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte: .
+
+- Artigo 1.º É suprimida a Escola de Arte Aplicada de Soares dos Reis, transitando 0 seu pessoal docente para a Escola Industrial do Infante D. Henrique.
+
+Art. 2.º Na Escola Industrial do Infante D. Henrique acrescentar-se há aos cursos constantes do quadro 2.º anexo ao regulamento de 4 de Setembro de 1916 o curso de Arte Aplicada o nela serão estabelecidas as oficinas do pintura decorativa e talha. e
+
+. Art. 3.º O pessoal jornaleiro da extinta Escola de Arte Aplicada do Soares dos Reis passará a prestar serviço no Museu Industrial e Comercial do Porto.
+
+Art. 4.º Para cumprimento das disposições antecedentes são inscritas sob a rubrica «Escola Industrial do Infante D. Henrique» no capitulo 6.º, artigo 60.º, do orcamento om vigor, as verbas correspondontes aos voncimentos de dois professores contratados e a gratificação ao professor que dirigir a oficina de pintura, respeitantes 20 segundo semestre do ano económico de 1917-1918, na importância total de 7655.
+
+Art. 5.º É inscrita no capítulo 6.º, artigo 58.º-A, sob a rubrica «Museu Indastrial e Comercial do Pôrto», operários e serventes, a verba de 363550, correspondente às disponibilidados da dotação inscrita no artigo 64.º do orcamento em vigor, para pesgoal jornaleiro da Escola de Arte Aplicada de Soares dos Reis.
+
+Art. 6.º São transferidas para refôrço da verba inserita no capítulo 6.º, artigo 59.º, do orçamento em vigor, com aplicação a material e despesas diversas do Museu Industrial é Comercial do Pôrto, as seguintes verbas, correspondentes a disponibilidades de diversas dotações da Escola de Arte Aplicada de Soares dos Reis, que nos termos do presento. decreto é suprimida:
+
+Do artigo 60.º, gratificação ao director. . . . 50500 Do artigo 60.º, vencimento de exercício do um professor +... .cccccccc. 200500 Do artigo 68.º, material e despesas diversas. . 400500
+
+650800 Art, 7.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça do lei pertencer, o cumpram é façam cumprir e guardar tam inteiramento como nele se contêm.
+
+* O Ministro de Instrução Pública o faça publicar. Pacos do Govêrno da República, 3 de Janeiro de 1918.— Sidónio Pais — António Maria de Azevedo Machado Santos— Alberto de Moura Pinto — Antônio dos Santos Fiegas — António resta Branco — Francisco Xavier Esteves— João Tamagnini de Sousa Barbosa -— José «lifredo Mendes de Alagalhães — José Feliciano da Costa Júnior.

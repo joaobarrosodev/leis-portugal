@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 139/2000 (2.ª série)
 
-Portaria n.º 139/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 2 do artigo 233.º, do n.º 2 do artigo 258.º e do artigo 259.º, todos do Código de Justiça Militar, reconduzir o COR INF NIM 04321264, Manuel Joaquim Rodrigues Correia Tavares, nas funções de defensor oficioso no 1.º TMT do Porto.
+Portaria n.º 139/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 2 do artigo 233.º, do n.º 2 do artigo 258.º e do artigo 259.º, todos do Código de Justiça Militar, reconduzir o COR INF NIM [número], [nome], nas funções de defensor oficioso no 1.º TMT do Porto.
 
 Inicia o biénio em 2 de Abril de 2000 e termina em 1 de Abril de 2002.
 

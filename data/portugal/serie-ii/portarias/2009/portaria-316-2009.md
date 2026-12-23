@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por portaria de 30 de Setembro de 2008 de S.Exa. o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente da Arma de transmissões e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 11442101, Luís Filipe Xavier Cavaco de Mendonça Dias - 14,12
+Tenente aluno [número], [nome] - 14,12
 
-Tenente aluno 15506201, Tiago Filipe Abreu Moura Guedes - 13,85
+Tenente aluno [número], [nome] - 13,85
 
-Tenente aluno 04224400, Sílvia Andrea Teixeira Gomes - 13,66
+Tenente aluno [número], [nome] - 13,66
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2006.
 

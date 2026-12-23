@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Deliberação n.º 1310/2004. - Por deliberação do conselho de administração de 13 de Outubro de 2004, foi designada a seguinte comissão de avaliação curricular a que se refere a alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, que concede a progressão à categoria de assistente graduado de anestesiologia:
 
-Presidente - Maria José Ferreira Teixeira, chefe de serviço de anestesiologia do Hospital Distrital de Lamego.
+Presidente - [nome], chefe de serviço de anestesiologia do Hospital Distrital de Lamego.
 
 Vogais:
 
-Alexandrina Pereira Malta, chefe de serviço de anestesiologia do Centro Hospitalar de Vila Real, Peso da Régua.
+[nome], chefe de serviço de anestesiologia do Centro Hospitalar de Vila Real, Peso da Régua.
 
-Rosa Maria Lobo Amaral, assistente graduada de anestesiologia do Hospital de São Teotónio, S. A.
+[nome], assistente graduada de anestesiologia do Hospital de São Teotónio, S. A.
 
 15 de Outubro de 2004. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

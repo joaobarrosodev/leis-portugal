@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 436/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 4200/2010, publicado no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2010, referente ao contrato do Doutor Nuno Manuel Robalo Correia, rectifica-se que onde se lê «como Professor Catedrático» deve ler-se «como professor associado».
+Por ter saído com inexactidão o aviso (extracto) n.º 4200/2010, publicado no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2010, referente ao contrato do Doutor [nome], rectifica-se que onde se lê «como Professor Catedrático» deve ler-se «como professor associado».
 
 26 de Fevereiro de 2010. - O Administrador, Luís Filipe Gonçalves Gaspar.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:884568022:por
 title: Deliberação n.º 1089/2024
 short_title: null
-summary: Nomeação da licenciada Paula Cristina Ricardo Ferreira, em regime de substituição, como coordenadora da Unidade de
-  Qualificações e de Competências.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Qualificações e de Competências.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação, da licenciada Paula Cristina Ricardo Ferreira, em regime de substituição, como Coordenadora da Unidade de Qualificações e de Competências, na dependência hierárquica da Direção de Serviços de Promoção do Emprego Digno e de Desenvolvimento Social, do Departamento de Integração de Migrantes da AIMA, I. P.
+1 - Proceder à nomeação, da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Qualificações e de Competências, na dependência hierárquica da Direção de Serviços de Promoção do Emprego Digno e de Desenvolvimento Social, do Departamento de Integração de Migrantes da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Unidade de Qualificações e de Competências, da AIMA, I. P., o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,90 +112,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota Curricular
 
-Dados Biográficos:
-
-Paula Cristina Ricardo Ferreira
-
-Natural de Santarém, nascimento a 27 de setembro de 1971 Habilitações literárias:
-
-2014 - Licenciada em Ciências Sociais - Minor de Psicologia pela Universidade Aberta
-
-2018 - MBA em Gestão e Administração de Serviços de Saúde
-
-Experiência profissional
-
-2023 - Técnica Superior, (com funções de coordenação), Responsável pelo Gabinete de Apoio à Inserção Profissional, Ensino Superior e Qualificação, CNAIM Lisboa - Centro Nacional de Apoio à Integração de Migrantes de Lisboa, do Alto Comissariado para as Migrações, I. P. (ACM, I. P.)
-
-2021/2023 - Técnica Superior, Gabinete de Apoio à Inserção Profissional, Ensino Superior e Qualificação, CNAIM Lisboa - Centro Nacional de Apoio à Integração de Migrantes de Lisboa, do Alto Comissariado para as Migrações, I. P. (ACM, I. P.)
-
-1997/2020 - Funcionária Pública
-
-Participação em projetos/grupos de trabalho
-
-2023 - IGC Intergovernmental Consultations on Migration, Asylum and Refugees, Dublin - Irlanda
-
-2023 - OIM Organização Internacional para as Migrações
-
-2023 - Grupo de trabalho e participação nas I Jornadas Transfronteiriças Sobre Alojamentos de Trabalhadores Temporários, Tariquejo - Huelva - Espanha
-
-2023 - Participação como Membro de Júri na Gala de Mérito Migrante 2023 organizada pela ALCC
-
-2022/2023 - Projeto “Mentoria 3D” TESE
-
-2021/2023 - Projeto “Momentum” Impact HUB Lisbon
-
-2021/2023 - Acompanhamento projeto PEI - Promoção do Empreendedorismo Imigrante Formação
-
-2023 - Recrutamento Inclusivo (APPDI)
-
-2023 - Liderança e Motivação de Equipas Competências para a Interculturalidade
-
-2023 - Diálogos OM: Trajetórias de Refúgio em Portugal Formação de Formadores
-
-2022 - Lei Estrangeiros/Nacionalidade Casos Práticos
-
-2022 - Acesso de Cidadãos Estrangeiros ao Serviço Nacional da Saúde;
-
-2022 - Mutual Learning Conference on “Integration of Migrants”
-
-2022 - “Introdução à Inteligência Artificial”
-
-2022 - “Implicações de Residência Fiscal em Portugal”
-
-2022 - “Atitude de Coaching na Empregabilidade”
-
-2022 - I Congresso Internacional de Direito Digital e Relações no Trabalho Experiência de Sucesso Educativo de Crianças Ciganas
-
-2022 - “Projeto de Apoio a Nacionais Reino Unido”
-
-2021 - Webinar “Lições de Portugal 2020” - Sessão Debate sobre os Apoios a Empresas Debate “Os Refugiados estão integrados no Mercado de Trabalho?”
-
-2021 - Sessão “Barreira no Acesso ao Mercado de Trabalho que a população imigrante enfrenta”
-
-2021 - Processos para o Reconhecimento de Diploma do Ensino Superior”
-
-2021 - Webinar - Comportamentos Aditivos e Dependência em Minorias Étnicas,
-
-Migrantes e Refugiados Formação “Processos de Qualificação e Emprego”
-
-2021 - “Diversity@Work” Mobiliza-te contra o Sexismo Formação Apátrida - A
-
-Apátrida Mundo e a Apátrida em Portugal e Debate”
-
-2021 - “Plenário APPDI Lançamento do Selo da Diversidade”
-
-2021 - “Avaliar a Diversidade e Inclusão”
-
-2021 - “Da Transição à Inclusão Digital”
-
-2021 - “CRID e Educação Inclusiva”
-
-2021 - “Olhares sobre o Território”
-
-2021 - Formação Lei de Estrangeiros e Lei da Nacionalidade
-
-2020 - Noções Básicas e Técnicas de Recursos Humanos
-
-2014 - Relações Interpessoais; Burnout e Gestão de Stress e Gestão de Conflitos
+[…]
 
 317964313

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -766,25 +768,25 @@ São Sebastião...Largo de São Francisco...2
 
 São Sebastião...Estação de caminhos-de-ferro...6
 
-São Sebastião...Rua do Professor Carlos Ramos...6
+São Sebastião...Rua [morada]
 
 São Sebastião...Supermercado Modelo...4
 
 Almancil...Rua do Vale Formoso...4
 
-Almancil...Vale de Lobo...2
+Almancil...Vale [morada]
 
-Almancil...Quinta do Lago - Avenida de André...Jordan...2
+Almancil...Quinta do Lago - Avenida [morada]
 
 Almancil...Quinta do Lago - Trigonometria...4
 
-Alte...Largo de José Cavaco Vieira...2
+Alte...Largo [morada]
 
 Ameixial...Sede da freguesia...2
 
 Benafim...Sede da freguesia...2
 
-Boliqueime...Discoteca Kadok...6
+Boliqueime...[nome]...6
 
 Boliqueime...Fonte de Boliqueime...2
 
@@ -796,17 +798,17 @@ Quarteira...Terminal rodoviário...8
 
 Quarteira...Vilamoura - Casino de Vilamoura...1
 
-Quarteira...Vilamoura - Avenida Tivoli...8
+Quarteira...Vilamoura - Avenida [morada]
 
 Quarteira...Vilamoura - Aldeia do Mar...4
 
-Quarteira...Vilamoura - Marina de Vilamoura...3
+Quarteira...Vilamoura - [nome]...3
 
 Quarteira...Duas Sentinelas - Aqua Show...4
 
-Querença...Largo da Igreja...2
+Querença...Largo [morada]
 
-Salir...Rua de José Viegas Gregório...2
+Salir...Rua [morada]
 
 Tor...Sede da freguesia...2
 

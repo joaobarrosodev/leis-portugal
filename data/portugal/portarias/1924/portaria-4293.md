@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4293-1924-561984
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4293-1924-561984
+  content_url: https://files.diariodarepublica.pt/1s/1924/12/27000/18151815.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:41:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1dd6c1c093bae9024a2f4a7f583c642d006a9582e3243b71babfb161e3d67dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:41:41Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4293
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/27000/18151815.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/27000/18151815.pdf)
+
+Suscitando-so por vezes dúvidas na intorpretação dalgumas das disposições da portaria n.º 3:863, de 7 de Janeiro do corrente ano, referento a licenças para uso e porte de armas;
+
+Convindo que tais disposições sejam aclaradas, para que se evitem embaraços na prática de tam importante serviço; -
+
+Tomando em consideração justificados reparos levantados por oficiais do exército, quanto ao facto de lhes ser exigida apresentação de certificado da antoridado civil, quando impetrantes do licença de uso e porte do arma para o exercício da caça :
+
+Manda o Governo da República Portuguesa, pelo Presidento do Ministério o Ministro do Interior, que tique estabelecido :
+
+1.º Que cada licença concedida só possa referir-se à uma arma; . o
+
+2.º Que arma encontrada na posse de pessoa munida de licença que tenha características diversas das indicadas nessa licença seja apreendida, o o seu detentor entregue em juízo, como se licença não tivesse ;
+
+3.º Que o certificado da autoridade civil, preciso para a concessão de licênça, seja substituído, quanto aos oficiais do exército e da armada, por documento abonatório de idoncidade, assinado pelo comandante da unidade a que o impetranto portença, ou s6u suporior hicrár-“quico.
+
+Paços do Govêrno da República, 4 de Dezembro de 1924. — O Presidente do Ministério e Ministro do Interior, José Domingues dos Santos.

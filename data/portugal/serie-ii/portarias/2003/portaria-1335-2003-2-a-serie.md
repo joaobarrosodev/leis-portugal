@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,45 +93,45 @@ Portaria n.º 1335/2003 (2.ª série). - Por portaria de 1 de Outubro de 2003 do
 
 Quadro técnico de pessoal e secretariado:
 
-ASP OF AL GRAD 17633589, Fernando Francisco Cabrela Laureano, RAA-1 - 14,77.
+ASP OF AL GRAD [número], [nome], RAA-1 - 14,77.
 
-ASP OF AL GRAD 04066288, Carlos António Santos Carretas, RC 4 - 14,66.
+ASP OF AL GRAD [número], [nome], RC 4 - 14,66.
 
-ASP OF AL GRAD 08003689, António Manuel Martins Canha Vedor, QG/ZMA - 14,62.
+ASP OF AL GRAD [número], [nome], QG/ZMA - 14,62.
 
-ASP OF AL GRAD 16839288, João Paulo de Jesus Montez, RG 2 - 14,44.
+ASP OF AL GRAD [número], [nome], RG 2 - 14,44.
 
 Quadro técnico de transportes:
 
-ASP OF AL GRAD 09803590, João Miguel Carvalho da Silva Domingues, ChST - 15,42.
+ASP OF AL GRAD [número], [nome], ChST - 15,42.
 
-ASP OF AL GRAD 13226187, Victor F. da Silveira Correia, BApSvç/BMI - 15,06.
+ASP OF AL GRAD [número], [nome], BApSvç/BMI - 15,06.
 
 Quadro técnico de manutenção de material:
 
-ASP OF AL GRAD 06933690, Lino Jorge Barata, DGMEx - 14,73.
+ASP OF AL GRAD [número], [nome], DGMEx - 14,73.
 
-ASP OF AL GRAD 03314187, Carlos Jerónimo Martinho Moreira da Silva, DGMEx - 14,50.
+ASP OF AL GRAD [número], [nome], DGMEx - 14,50.
 
 Quadro técnico de exploração das transmissões:
 
-ASP OF AL GRAD 07332891, Paulo António Girão Peralta, BApSvç/BMI - 15,47.
+ASP OF AL GRAD [número], [nome], BApSvç/BMI - 15,47.
 
-ASP OF AL GRAD 05571387, José Joaquim Fernandes Palhau, EPT - 14,70.
+ASP OF AL GRAD [número], [nome], EPT - 14,70.
 
-ASP OF AL GRAD 12219189, Rui Miguel Lopes Marques, RT - 14,47.
+ASP OF AL GRAD [número], [nome], RT - 14,47.
 
-ASP OF AL GRAD 05180487, Luís António Carvalho Lopes, EMEL - 14,20.
+ASP OF AL GRAD [número], [nome], EMEL - 14,20.
 
 Quadro técnico de enfermagem, diagnóstico e terapêutica:
 
-1SAR MED 06928492, Luís Miguel Simão Pereira, ESSM - 15,94.
+1SAR MED [número], [nome], ESSM - 15,94.
 
-1SAR MED 04805489, Paulo Jorge Lúcio Ferreira, ESSM - 15,70.
+1SAR MED [número], [nome], ESSM - 15,70.
 
-1SAR MED 11811293, Carlos Manuel Mendes Duarte, BSS - 15,69.
+1SAR MED [número], [nome], BSS - 15,69.
 
-1SAR MED 08048390, José Henrique de Jesus Pereira, BSS - 14,62.
+1SAR MED [número], [nome], BSS - 14,62.
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2003, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

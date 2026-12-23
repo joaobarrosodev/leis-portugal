@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28963-1938-353304
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28963-1938-353304
+  content_url: https://files.diariodarepublica.pt/1s/1938/08/20000/12601260.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:06:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9388ae2bcf1d0523e930fc8533e4a026bc518951d0a017df60374b73a6b29ddc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:06:38Z'
+  checked_at: '2026-12-23T14:48:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28963
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/20000/12601260.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/20000/12601260.pdf)
+
+Tornando-se necessário adquirir para o serviço da Administração dos Portos do Douro e Leixões uma lan-“ chamotor e não existindo no orçamento daquele organismo verba por onde possam ser satisfeitos. os respectivos encargos;
+
+Com fundamento nas disposições do artigo 2.º do decreto n.º 24:914, depois de ouvido o Ministro das Finanças, nos termos do mesmo artigo, e usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o CGovêrno decreta e eu promulgo, nos termos do 8 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do das Obras Públicas e Comunicações, um crédito especial da quantia de 149.000$, a inscrever no artigo 6.º do orçamento privativo da Administração dos Portos do Douro e Leixões actualmente em vigor, onde constituirá o n.º 2) «Aquisições de semoventes» e a alínea a) «Viaturas com motor».
+
+Art. 2.º Nos referidos: orçamento e artigo é reduzida . de igual quantia a dotação da alínea a) do n.º 1).
+
+Éste crédito foi registado na Direcção Geral da Contabilidado Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como mêle se contém.
+
+Paços do Govêrno da República, 29 de Agosto de 1938. — António DE OLIvEIRA SALAZAR — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

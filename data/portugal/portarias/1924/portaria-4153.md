@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4153-1924-547634
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4153-1924-547634
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/17100/10351035.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fe02bd0ad13302c299bb1187e75496057821181501163e0e7d245d2f832b5b74
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:45Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4153
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/17100/10351035.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/17100/10351035.pdf)
+
+Tendo diversos negociantes e exportadores de vinhos de pasto do continente provado ter fechado contratos de exportação dêste produto, com destino à Ilha da Madeira, anteriormente à publicação do decreto n.º 9:789, de 11 de Junho findo, vinho êste que embarcou em 20 do mesmo mês nos vapores Lima e Alondra, com excepção de 150 pipas contratadas com a Adega Regional de Tôrres Vedras, que, por virtude do mesmo decreto, não foram carregadas: manda o Govêrno da República Portuguesa, pelos Ministros das Finanças o da Agricultura, permitir a entrada na região vinícola da Madeira e consequentemento o respectivo despacho tanto do que se encontra alfandegado no Funchal, como das 150 pipas da Adega Regional de .Tórres Vedras, que deverão ser despachadas brevemente. .
+
+As entidades fiscais da Ilha da Madeira incumbe evitar que ôsso vinho tenha outra utilização que não seja a do consumo directo, devendo para êsse efeito ser retirado dos armazéns alfandegados à medida das necesgidades do mesmo consumo.
+
+Paços do Govêrno da República, 31 de Julho de 1924. — O Ministro das Finanças, Daniel José Rodrigues — O Ministro da Agricultura, António Alberto Tôrres Garcia. ' e tes as Re e crio rm

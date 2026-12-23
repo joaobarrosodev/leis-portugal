@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,65 +96,65 @@ validation:
 
 # Portaria n.º 713/2013
 
-Manda o Almirante Chefe do Estado-Maior da Armada, promover no posto de aspirante a oficial os cadetes do curso "ALM Leotte do Rêgo" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 9 de setembro de 2013, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141) de 28 de agosto de 1986:
+Manda o Almirante Chefe do Estado-Maior da Armada, promover no posto de aspirante a oficial os cadetes do curso "[nome]" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 9 de setembro de 2013, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141) de 28 de agosto de 1986:
 
 Marinha
 
-20608, Carlos Miguel Machado Andrade da Cunha.
+[número], [nome].
 
-22409, Ricardo Basílio Valente.
+[número], [nome].
 
-22009, José Maria Sassetti da Mota.
+[número], [nome].
 
-20509, Bruno Miguel Azevedo Simões Ferreira.
+[número], [nome].
 
-24508, Pedro Ricardo Correia da Silva Paulo.
+[número], [nome].
 
-25209, Tiago André Mateus Fão.
+[número], [nome].
 
-22109, Manuel Rui Veloso Domingues.
+[número], [nome].
 
-20709, Vasco Manuel Gonçalves Lopes Pires.
+[número], [nome].
 
-21109, Ricardo Gabriel Simões.
+[número], [nome].
 
-23608, Vladimiro Maio Neves.
+[número], [nome].
 
-24408, João Carlos Martins Sobral.
+[número], [nome].
 
-22008, Pedro Miguel Caroço Fernandes.
+[número], [nome].
 
-20609, António Luis Marques de Jesus.
+[número], [nome].
 
-22309, Diogo Miguel Simões Monteiro.
+[número], [nome].
 
-21509, João André Coelho Barata.
+[número], [nome].
 
 Administração Naval
 
-21209, Ana Filipa Correia Pereira.
+[número], [nome].
 
-20209, Flávia Andreia Ferreira Simião.
+[número], [nome].
 
-21809, Daniela Sofia Borges Lomba.
+[número], [nome].
 
-22509, Fradique André Martins dos Santos.
+[número], [nome].
 
 Engenheiros Navais
 
-25609, Luis Filipe Freire Fernandes.
+[número], [nome].
 
-21409, Ana Rita Rodrigues Oliveira.
+[número], [nome].
 
-26509, Artur João Gonçalves Pereira Ferreira Guerra.
+[número], [nome].
 
-23108, Tiago Nunes Mendes Moço.
+[número], [nome].
 
-22909, Alexandre da Silva Tacanho.
+[número], [nome].
 
 Fuzileiros
 
-24409, Vitor Manuel Borges Rodrigues.
+[número], [nome].
 
 Estes cadetes, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, produzindo efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

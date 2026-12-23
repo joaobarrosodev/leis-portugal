@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TINF:
 
 Major:
 
-CAP TINF Q 074408-F, José Manuel Ventura Pereira Mendes, DINFA.
+CAP TINF Q [número], [nome], DINFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TINF 034024-D, António Carlos Veiga, verificada em 14 de Novembro de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TINF [número], [nome], verificada em 14 de Novembro de 2005.
 
 Conta a antiguidade e os efeitos administrativos desde 14 de Novembro de 2005.
 

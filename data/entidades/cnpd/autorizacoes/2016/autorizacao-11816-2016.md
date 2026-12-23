@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:97916
 title: Autorização da CNPD n.º 11816/2016
 short_title: null
-summary: Catarina Cardoso Tomás — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catarina Cardoso Tomás'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 17412/ 2016 1
 Autorização n.º 11816/ 2016
-Catarina Cardoso Tomás notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Estudo
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Estudo
 Clínico com Intervenção, denominado Estigma e Discriminação em saúde mental .
 A investigação é multicêntrica, decorrendo, em Portugal, nos centros de investigação identificados na notificação.
 Existe justificação específica para o tratamento de dados comportamentais, psicológicos ou volitivos, os quais estão diretamente relacionados com a investigação.
@@ -94,7 +94,7 @@ Proc. n.º 17412/ 2016 2
 O fundamento de legitimidade é o consentimento do titular.
 A informação tratada é recolhida de forma lícita, para finalidade determinada, explícita e legitima e não é excessiva – cf. alíneas a), b) e c) do n.º 1 do artigo 5.º da LPD.
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – Catarina Cardoso Tomás
+Responsável – [nome]
 Finalidade – Estudo Clínico com Intervenção, denominado Estigma e Discriminação em saúde mental
 Categoria de dados pessoais tratados – Código do participante; idade/data de nascimento; género; composição do agregado familiar sem identificação dos membros; dados da história clínica; dados de qualidade de vida/efeitos psicológicos;
 relativos à atividade profissional com conexão com a Investigação; comportamentais, psicológicos ou volitivos com conexão com a Investigação

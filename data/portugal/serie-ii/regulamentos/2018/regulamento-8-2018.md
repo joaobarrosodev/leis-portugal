@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -215,7 +217,7 @@ j) «Cockpit», cabine de pilotagem;
 
 k) «CSPista», Comité de Segurança de Pista;
 
-l) «EAPPRI (European Action Plan for the Prevention of Runway Incursions)», Plano de Ação Europeu para a Prevenção de Incursões na Pista;
+l) «EAPPRI (European Action Plan for the Prevention of [nome])», Plano de Ação Europeu para a Prevenção de Incursões na Pista;
 
 m) «EUROCONTROL», a Organização Europeia para a Segurança da Navegação Aérea, criada pela Convenção Internacional de Cooperação para a Segurança da Navegação Aérea, de 13 de dezembro de 1960;
 
@@ -433,7 +435,7 @@ d) Volume I do Anexo 14 da Convenção de Chicago, relativo aos aeródromos;
 
 e) Documento da OACI 4444 - ATM501 (Air Traffic Management);
 
-f) Documento da OACI 9870 AN/463 (Manual for Preventing Runway Incursions);
+f) Documento da OACI 9870 AN/463 (Manual for [nome]);
 
 g) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014 (relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão);
 

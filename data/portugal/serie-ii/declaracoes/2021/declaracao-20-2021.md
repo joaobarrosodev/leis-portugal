@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Nos termos do n.º 3 artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, na redação resultante da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho (Lei dos Julgados de Paz), os juízes de paz são providos por um período de cinco anos, podendo a nomeação ser renovada no termo desse período, uma ou mais vezes, por deliberação fundamentada do Conselho dos Julgados de Paz, tendo em conta a vontade manifestada pelo interessado, a conveniência de serviço, a avaliação do mérito do juiz de paz, o número de processos entrados e findos no julgado de paz em que o interessado exerce funções, bem como a apreciação global do serviço por este prestado.
 
-Assim, o Conselho dos Julgados de Paz, por [Deliberação n.º 2/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/2-2021-152810741), aprovada por unanimidade, na sessão de 07/01/2021, deliberou pela cessação de funções, do Senhor Dr. José Henrique M. M. Ribeiro de Almeida, e consequente não renovação da nomeação como Juiz de Paz, com efeitos a 1 de fevereiro de 2021.
+Assim, o Conselho dos Julgados de Paz, por [Deliberação n.º 2/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/2-2021-152810741), aprovada por unanimidade, na sessão de 07/01/2021, deliberou pela cessação de funções, do Senhor Dr. [nome], e consequente não renovação da nomeação como Juiz de Paz, com efeitos a 1 de fevereiro de 2021.
 
 Publique-se no Diário da República, 2.ª série, nos termos da alínea d) do n.º 1 do artigo 4 da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), na redação da [Lei n.º 2/2020](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), de 31 de março.
 

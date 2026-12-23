@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 393/2005 (2.ª série)
 
-Edital n.º 393/2005 (2.ª série). - Norberto Amadeu Ferreira Gonçalves da Cunha, professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, faz saber, nos termos dos artigos 7.º, 10.º, 15.º, 16.º, 19.º, 20.º, 23.º, 24.º, 26.º, 27.º, 28.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o seguinte:
+Edital n.º 393/2005 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, faz saber, nos termos dos artigos 7.º, 10.º, 15.º, 16.º, 19.º, 20.º, 23.º, 24.º, 26.º, 27.º, 28.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o seguinte:
 
 1 - Está aberto, pelo prazo de 30 dias consecutivos, concurso de provas públicas para provimento de uma vaga de professor-coordenador da Escola Superior de Tecnologia do Instituto Politécnico do Cávado e do Ave, no grupo disciplinar de Sistemas e Tecnologias de Informação, na área científica de Organizações e Sistemas de Informação.
 
@@ -172,17 +174,17 @@ d) Aos candidatos será proporcionado o tempo necessário para que possam respon
 
 13 - Composição do júri:
 
-Presidente - Prof. Doutor Norberto Amadeu Ferreira Gonçalves da Cunha, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Cávado e do Ave.
+Presidente - Prof. [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Cávado e do Ave.
 
 Vogais:
 
-Prof. Doutor Pedro Rangel Henriques, professor associado da Universidade do Minho.
+Prof. [nome], professor associado da Universidade do Minho.
 
-Prof. Doutor Goran D. Putnik, professor associado da Universidade do Minho.
+Prof. [nome], professor associado da Universidade do Minho.
 
-Prof. Doutor Luís Alfredo Amaral, professor associado da Universidade do Minho.
+Prof. [nome], professor associado da Universidade do Minho.
 
-Prof. Doutor José Adriano Gomes Pires, professor-coordenador do Instituto Politécnico de Bragança.
+Prof. [nome], professor-coordenador do Instituto Politécnico de Bragança.
 
 14 - A apresentação das candidaturas deverá ser feita directamente no Instituto Politécnico do Cávado e do Ave, em Barcelos, ou enviada, por correio registado, para o seguinte endereço:
 

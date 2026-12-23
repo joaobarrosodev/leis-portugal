@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1962-1919-361128
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1962-1919-361128
+  content_url: https://files.diariodarepublica.pt/1s/1919/08/16900/19051906.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:34:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c2b4459150aed8f7a462295bcf492c5b4e5006a195ea64e45a94b92257dcf32b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:34:11Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1962
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/16900/19051906.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/16900/19051906.pdf)
+
+Tendo-se suscitado dúvidas na interpretação a dar ao artigo 12.º do decreto n.º 5:787-I, de 10 de Maio último: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que aos artistas e operários da Imprensa Nacional seja paga a diuturnidade sem desconto algum para a Caixa de Socorros do mesmo estabelecimento, à semelhança do que acontece com as subvenções, que são satisfeitas integralmente em fólha especial.
+
+Paços do Govêrno da República, 25 de Agosto de 1919. — O .Ministro do Interior, Alfredo Ernesto de Sá Cardoso.

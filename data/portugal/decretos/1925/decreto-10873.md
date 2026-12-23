@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10873-1925-213783
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10873-1925-213783
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/13800/07040704.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:26:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd1ff5c88d52bbcf3e075c2d3542319fc092f9ebee762557e59d5223fe9a77b4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:26:08Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10873
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/13800/07040704.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/13800/07040704.pdf)
+
+Tendo-se verificado que no regulamento do ensino secundário, aprovado pelo decreto n.º 7:558, de 13 de Junho de 1921, não há disposição alguma que fixe o prazo para os concorrentes às vagas de professores dos liceus poderem desistir dos concursos ;
+
+Tendo em vista o dispósto no artigo 116.º do decreto com fórça de lei n.º 4:650, de 14 de Julho de 1918;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa :
+
+Hei por bem decretar, sob proposta do Ministro da Instrução Pública, o seguinte:
+
+Artigo 1.º Os concorrentes às vagas de professores efectivos dos liceus poderão”.desistir dos concursos, desde que assim o requeiram, afites de terminar o prazo do mesmo concurso.
+
+S§ 1.º À relação dos candidatos a que se refere o artigo 273.º do decreto n.º 7:558, do 18 de Julho de 1921, fará sempre referência aos candidatos que tenham desistido do concurso.
+
+8 2.º Os professores que usarem duas vezes do direito de desistência. do concurso não poderão concorrer a outra vaga durante, pelo menos, dois anos contados da data da publicação a que se refere o & 1.º
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 24 de Junho de 1925. — ManveL TerxeiRA GOmes — Rodolfo Xavier da Silva.

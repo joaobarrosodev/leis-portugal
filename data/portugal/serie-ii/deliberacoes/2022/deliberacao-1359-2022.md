@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:204991580:por
 title: Deliberação n.º 1359/2022
 short_title: null
-summary: Renovação da comissão de serviço do licenciado Jorge Manuel de Resende Cardoso no cargo de diretor regional da Mobilidade
-  e Transportes do Norte
+summary: Renovação da comissão de serviço do licenciado [nome] no cargo de diretor regional da Mobilidade e Transportes do
+  Norte
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ validation:
 
 # Deliberação n.º 1359/2022
 
-Em cumprimento da alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho torna-se público que, por deliberação do Conselho Diretivo de 19 de outubro de 2022, foi renovada a comissão de serviço ao licenciado Jorge Manuel de Resende Cardoso como dirigente intermédio de 1.º grau, no cargo de diretor regional da Direção Regional da Mobilidade e Transportes do Norte, por um período de três anos e com efeitos a 01 de novembro de 2022, nos termos e para os efeitos do disposto nos artigos 23.º e 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.
+Em cumprimento da alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho torna-se público que, por deliberação do Conselho Diretivo de 19 de outubro de 2022, foi renovada a comissão de serviço ao licenciado [nome] como dirigente intermédio de 1.º grau, no cargo de diretor regional da Direção Regional da Mobilidade e Transportes do Norte, por um período de três anos e com efeitos a 01 de novembro de 2022, nos termos e para os efeitos do disposto nos artigos 23.º e 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.
 
-O licenciado Jorge Manuel de Resende Cardoso foi designado, em comissão de serviço, no cargo de Diretor da Direção Regional da Mobilidade e Transportes do Norte, pela deliberação do Conselho Diretivo, de 10 de outubro de 2019, publicada Diário da República n.º 223/2019, Série II, de 2019-11-20, deliberação n.º 1216/2019.
+O licenciado [nome] foi designado, em comissão de serviço, no cargo de Diretor da Direção Regional da Mobilidade e Transportes do Norte, pela deliberação do Conselho Diretivo, de 10 de outubro de 2019, publicada Diário da República n.º 223/2019, Série II, de 2019-11-20, deliberação n.º 1216/2019.
 
 A presente renovação da comissão de serviço fundamenta-se no cumprimento do estipulado e apresentação do relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 

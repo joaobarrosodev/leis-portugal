@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:331423:por
 title: Decreto-Lei n.º 38232
 short_title: null
-summary: Concede uma pensão vitalícia a D. Maria do Carmo Fragoso Carmona
+summary: Concede uma pensão vitalícia a D. [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-lei
@@ -101,7 +101,7 @@ Atendendo a que é exigência do decoro nacional que sua viúva continué a ter 
 
 Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
 
-Artigo 1.º É concedida a D. Maria do Carmo Fragoso Carmona uma pensão vitalícia da importância mensal de 10.000$, incluindo o suplemento em vigor.
+Artigo 1.º É concedida a D. [nome] uma pensão vitalícia da importância mensal de 10.000$, incluindo o suplemento em vigor.
 
 § único. Esta pensão é devida a partir de 18 de Abril corrente e é isenta de quaisquer emolumentos, taxas ou impostos, à excepção do imposto do selo.
 

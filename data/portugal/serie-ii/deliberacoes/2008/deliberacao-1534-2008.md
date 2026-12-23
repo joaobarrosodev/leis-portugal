@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1534/2008
 
-Por deliberação da Secção Permanente do Senado, em reunião de 2007-12-12, sob proposta do conselho científico da Faculdade de Letras da Universidade do Porto, foi aprovada, nos termos do [Decreto-Lei n.º 155/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1989-611537), de 11 de Maio, por aplicação do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, a criação do ciclo de estudos conducente ao grau de mestre em Didáctica das Línguas Maternas ou Estrangeiras e Supervisão Pedagógica, da Faculdade de Letras desta Universidade, registado pela Direcção-Geral do Ensino Superior sob o número R/B-Cr71/2008, cuja estrutura curricular e plano de estudos seguidamente se publicam:
+Por deliberação da Secção Permanente do Senado, em reunião de 2007-12-12, sob proposta do conselho científico da Faculdade de Letras da Universidade do Porto, foi aprovada, nos termos do [Decreto-Lei n.º 155/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1989-611537), de 11 de Maio, por aplicação do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, a criação do ciclo de estudos conducente ao grau de mestre em [nome] ou Estrangeiras e Supervisão Pedagógica, da Faculdade de Letras desta Universidade, registado pela Direcção-Geral do Ensino Superior sob o número R/B-Cr71/2008, cuja estrutura curricular e plano de estudos seguidamente se publicam:
 
 1 - Estabelecimento de ensino: Universidade do Porto.
 

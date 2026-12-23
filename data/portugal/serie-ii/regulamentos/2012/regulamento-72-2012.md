@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ b) Fotocópia do bilhete de identidade, cartão de cidadão ou outro documento d
 
 c) Documento atualizado, comprovativo do ano letivo de ingresso no ensino superior (historial da candidatura ao ensino superior no caso do ensino superior público e comprovativo de matrícula/último ano de inscrição no ensino superior);
 
-d) Certidão de conclusão de um curso do ensino secundário (12 anos de escolaridade) ou dos 10.º/11.º/12.º anos de escolaridade, com as disciplinas e classificações discriminadas (Certificado, Diploma ou Ficha ENES);
+d) Certidão de conclusão de um curso do ensino secundário (12 anos de escolaridade) ou dos 10.º/11.º/12.º anos de escolaridade, com as disciplinas e classificações discriminadas (Certificado, Diploma ou [nome]);
 
 e) Certificado de matrícula e ou inscrição no estabelecimento de ensino de origem;
 

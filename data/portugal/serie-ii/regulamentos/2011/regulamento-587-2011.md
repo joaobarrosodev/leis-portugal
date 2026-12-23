@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Estando assim cumpridos todos os requisitos necessários, o mesmo entrará em vi
 
 Regulamento dos Fundos de Compensação do NDT da UP11-Benagil, do Plano Director Municipal de Lagoa
 
-O Regulamento do Plano de Urbanização da Unidade de Planeamento 11 do Plano Director Municipal de Lagoa favorece a compensação directa entre os interessados dos benefícios e encargos gerados pelo próprio plano, sobre a supervisão dos órgãos municipais.
+O Regulamento do Plano de Urbanização [morada] do Plano Director Municipal de Lagoa favorece a compensação directa entre os interessados dos benefícios e encargos gerados pelo próprio plano, sobre a supervisão dos órgãos municipais.
 
 Não obstante, é possível que a compensação directa entre interessados dos benefícios e encargos gerados pelo plano se afigure como insuficiente para diluir todas as eventuais situações abrangidas pelo princípio da perequação compensatória.
 
@@ -136,11 +138,11 @@ Assim, nos termos do Artigo 125.º do [Decreto-Lei n.º 380/99](https://diarioda
 
 ###### Artigo 1.º — Objecto
 
-O presente regulamento cria e estabelece o regime de gestão do Fundo de Compensação destinado a garantir, na impossibilidade de compensação directa, o direito à perequação compensatória dos benefícios e encargos gerados pelo Plano de Urbanização da UP11 aos titulares de direitos abstractos de edificação que, no quadro da execução do plano, não venham a obter integral concretização.
+O presente regulamento cria e estabelece o regime de gestão do Fundo de Compensação destinado a garantir, na impossibilidade de compensação directa, o direito à perequação compensatória dos benefícios e encargos gerados pelo Plano de Urbanização [morada] aos titulares de direitos abstractos de edificação que, no quadro da execução do plano, não venham a obter integral concretização.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-O presente regulamento aplica-se ao Núcleo de Desenvolvimento Turístico Nascente delimitado na Planta de Zonamento do Plano de Urbanização da Unidade de Planeamento n.º 11 do Plano Director Municipal de Lagoa.
+O presente regulamento aplica-se ao Núcleo de Desenvolvimento Turístico Nascente delimitado na Planta de Zonamento do Plano de Urbanização [morada] do Plano Director Municipal de Lagoa.
 
 ###### Artigo 3.º — Fins
 
@@ -154,15 +156,15 @@ c) Liquidar e pagar as compensações devidas.
 
 ###### Artigo 4.º — Contribuições devidas
 
-1 - São obrigados a proceder ao pagamento ao Fundo de Compensação das quantias liquidadas a título de contribuições devidas, os titulares de direitos reais cujas faculdades de edificação concretizadas ou a concretizar excedam os direitos abstractos de edificação resultantes da aplicação das regras constantes do artigo 68.º do Regulamento do Plano de Urbanização da UP11, e não tenham procedido a compensação directa.
+1 - São obrigados a proceder ao pagamento ao Fundo de Compensação das quantias liquidadas a título de contribuições devidas, os titulares de direitos reais cujas faculdades de edificação concretizadas ou a concretizar excedam os direitos abstractos de edificação resultantes da aplicação das regras constantes do artigo 68.º do Regulamento do Plano de Urbanização [morada], e não tenham procedido a compensação directa.
 
 2 - O pagamento ao Fundo de Compensação constitui condição para a prática pelos órgãos municipais a favor dos referidos titulares de direitos reais de quaisquer actos administrativos permissivos do exercício das actividades de urbanização e, ou, edificação.
 
-3 - A omissão de pagamento ao Fundo de Compensação inibe o exercício de quaisquer faculdades decorrentes do Regulamento do Plano de Urbanização da Unidade de Planeamento 11, e impede os titulares de direitos reais em falta de se oporem à tramitação procedimental subsequente relativa à execução do plano, nomeadamente a celebração do contrato de urbanização previsto no respectivo artigo 55.º
+3 - A omissão de pagamento ao Fundo de Compensação inibe o exercício de quaisquer faculdades decorrentes do Regulamento do Plano de Urbanização [morada], e impede os titulares de direitos reais em falta de se oporem à tramitação procedimental subsequente relativa à execução do plano, nomeadamente a celebração do contrato de urbanização previsto no respectivo artigo 55.º
 
 ###### Artigo 5.º — Credores do Fundo de Compensação
 
-1 - São credores do Fundo de Compensação os titulares de direitos reais situados no Núcleo de Desenvolvimento Turístico Nascente que, por aplicação dos critérios estabelecidos nos artigos 67.º a 73.º do Regulamento do Plano de Urbanização da Unidade de Planeamento 11, tenham direito a receber compensações.
+1 - São credores do Fundo de Compensação os titulares de direitos reais situados no Núcleo de Desenvolvimento Turístico Nascente que, por aplicação dos critérios estabelecidos nos artigos 67.º a 73.º do Regulamento do Plano de Urbanização [morada], tenham direito a receber compensações.
 
 2 - A liquidação e pagamento das compensações depende:
 
@@ -174,17 +176,17 @@ b) Do efectivo pagamento ao Fundo de Compensação das quantias devidas nos term
 
 ###### Artigo 6.º — Dispensa de contribuição para o Fundo de Compensação
 
-1 - A obrigação de contribuição para o Fundo de Compensação só tem lugar caso os titulares de direitos reais afectados não procedam à compensação directa dos benefícios e encargos gerados pelo Plano de Urbanização da Unidade de Planeamento 11.
+1 - A obrigação de contribuição para o Fundo de Compensação só tem lugar caso os titulares de direitos reais afectados não procedam à compensação directa dos benefícios e encargos gerados pelo Plano de Urbanização [morada].
 
-2 - Ficam dispensados de proceder ao pagamento ao Fundo de Compensação das quantias a que estariam obrigados por aplicação dos critérios estabelecidos nos artigos 67.º a 73.º do Regulamento do Plano de Urbanização da Unidade de Planeamento 11, os titulares de direito reais que:
+2 - Ficam dispensados de proceder ao pagamento ao Fundo de Compensação das quantias a que estariam obrigados por aplicação dos critérios estabelecidos nos artigos 67.º a 73.º do Regulamento do Plano de Urbanização [morada], os titulares de direito reais que:
 
-a) Tenham adquirido aos credores do Fundo de Compensação o excesso dos direitos abstractos de edificação de que fossem titulares, nos termos do n.º 3 do artigo 55.º do regulamento do Plano de Urbanização da Unidade de Planeamento 11;
+a) Tenham adquirido aos credores do Fundo de Compensação o excesso dos direitos abstractos de edificação de que fossem titulares, nos termos do n.º 3 do artigo 55.º do regulamento do Plano de Urbanização [morada];
 
 b) Assumam a execução e o custo de infra-estruturas gerais, nos termos estabelecidos no contrato de urbanização.
 
 ###### Artigo 7.º — Determinação do valor das contribuições e das compensações
 
-1 - O valor das contribuições e das compensações é determinado pela aplicação das operações estabelecidas nos artigos 68.º, 69.º e 70.º do Regulamento do Plano de Urbanização da Unidade de Planeamento 11.
+1 - O valor das contribuições e das compensações é determinado pela aplicação das operações estabelecidas nos artigos 68.º, 69.º e 70.º do Regulamento do Plano de Urbanização [morada].
 
 2 - Para os efeitos do número anterior, o valor de referência da construção por metro quadrado é o que consta da [Portaria n.º 1545/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1545-2008-444237), de 31 de Dezembro, ou de diploma equivalente em vigor no momento da realização da operação.
 
@@ -206,7 +208,7 @@ b) Assumam a execução e o custo de infra-estruturas gerais, nos termos estabel
 
 4 - Cabe à Comissão de Acompanhamento:
 
-a) Solicitar informações sobre a execução do sistema de perequação compensatória estabelecido no Regulamento do Plano de Urbanização da Unidade de Planeamento 11;
+a) Solicitar informações sobre a execução do sistema de perequação compensatória estabelecido no Regulamento do Plano de Urbanização [morada];
 
 b) Pronunciar-se sobre o relatório final de gestão do Fundo de Compensação.
 

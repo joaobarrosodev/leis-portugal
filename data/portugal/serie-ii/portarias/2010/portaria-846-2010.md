@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:893965:por
 title: Portaria n.º 846/2010
 short_title: null
-summary: Concede a medalha de cobre de filantropia e dedicação ao primeiro-sargento José Manuel Brito dos Anjos
+summary: Concede a medalha de cobre de filantropia e dedicação ao primeiro-sargento [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 846/2010
 
-Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do Director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de filantropia e dedicação, ao 1.º Sargento CM MEF RES José Manuel Brito dos Anjos pelas suas qualidades profissionais e virtudes pessoais e humanas, pelo constante empenho em bem servir e pela afirmação de dotes de carácter, dedicação, camaradagem e disponibilidade para o serviço, qualidades estas que se reflectiram num desempenho de excelência que considero ter contribuído muito significativamente para a melhoria do nível da formação ministrada aos Nadadores Salvadores prestando um importante serviço ao Instituto de Socorros a Náufragos e à Marinha.
+Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do Director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de filantropia e dedicação, ao 1.º Sargento CM MEF RES [nome] pelas suas qualidades profissionais e virtudes pessoais e humanas, pelo constante empenho em bem servir e pela afirmação de dotes de carácter, dedicação, camaradagem e disponibilidade para o serviço, qualidades estas que se reflectiram num desempenho de excelência que considero ter contribuído muito significativamente para a melhoria do nível da formação ministrada aos Nadadores Salvadores prestando um importante serviço ao Instituto de Socorros a Náufragos e à Marinha.
 
 Ministério da Defesa Nacional - Marinha, 11-11-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

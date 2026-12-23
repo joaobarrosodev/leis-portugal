@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ b) Boletim de candidatura;
 
 c) Diploma ou certificado previsto no artigo 3.º, com expressa menção de classificação final obtida e indicação da escala de classificação adotada, bem como que confere ao estudante o direito de se poder candidatar e poder ingressar no ensino superior no país em que lhe foi conferido;
 
-d) Ficha ENES, no caso de serem titulares do ensino secundário português;
+d) [nome], no caso de serem titulares do ensino secundário português;
 
 e) Documentação exigida pela legislação aplicável, no caso de serem titulares de habilitação legalmente equivalente ao ensino secundário.
 

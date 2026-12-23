@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1579/2009
 
-Por ter saído com inexactidão na 2.ª Série do D.R. n.º 110 de 08/06/2009, [Aviso n.º 10653/2009](https://diariodarepublica.pt/dr/detalhe/aviso/10653-2009-2943497), relativamente ao Processo Disciplinar n.º 206/2007-D, onde se lê na alínea a): "Manuel Jorge Andrade Robalo" deve ler-se: "Manuel Jorge Robalo Andrade" (Não carece de fiscalização prévia do T.C.)
+Por ter saído com inexactidão na 2.ª Série do D.R. n.º 110 de 08/06/2009, [Aviso n.º 10653/2009](https://diariodarepublica.pt/dr/detalhe/aviso/10653-2009-2943497), relativamente ao Processo Disciplinar n.º 206/2007-D, onde se lê na alínea a): "[nome]" deve ler-se: "[nome]" (Não carece de fiscalização prévia do T.C.)
 
 23 de Junho de 2009. - A Directora do Serviço de Recursos Humanos, Maria Helena Reis Marques.
 

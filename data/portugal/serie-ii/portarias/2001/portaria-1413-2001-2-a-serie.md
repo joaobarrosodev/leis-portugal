@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,51 +94,51 @@ validation:
 
 Portaria n.º 1413/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar os aspirantes da classe de técnicos superiores navais em regime de voluntariado graduados em subtenente:
 
-4400199, João Guilherme Manaia Tadeia;
+[número], [nome];
 
-9101499, Bruno Alexandre Gonçalves Neves;
+[número], [nome];
 
-9101399, Rita Maria de Carvalho Ayala Leitão Rodrigues de Oliveira;
+[número], [nome];
 
-9101299, Ana Luísa Pinto Cardoso;
+[número], [nome];
 
-9100200, Augusto Manuel dos Reis Marinho;
+[número], [nome];
 
-9100500, Rui André de Jesus dos Santos Querido;
+[número], [nome];
 
-9100300, Miguel José da Silva Pereira Fernandes Homem;
+[número], [nome];
 
-4100200, Ricardo Telmo Alves Neto Fernandes;
+[número], [nome];
 
-9100400, Sónia Cristina Fernandes Teodoro;
+[número], [nome];
 
-9100100, Carlos Alberto Neves Abrantes Fiúsa;
+[número], [nome];
 
-9100800, António Ângelo Felício e Martins;
+[número], [nome];
 
-9100900, Ana Cristina da Conceição Martins Vinagre;
+[número], [nome];
 
-4200600, Nuno Miguel Achando da Silva Mendes;
+[número], [nome];
 
-9100600, Lígia Maria Francisco de Jesus Neves;
+[número], [nome];
 
-9101000, Nuno Alexandre Mendes Flores;
+[número], [nome];
 
-9100700, Cláudia Patrícia Fernandes da Costa Sequeira;
+[número], [nome];
 
-9101100, Filipa Rocha Pité;
+[número], [nome];
 
-9101300, Margarida Susana de Brito Franco de Castro;
+[número], [nome];
 
-9101400, Rita Santos Fernandes da Costa;
+[número], [nome];
 
-9101200, Filipa Alexandra Dias Pangaio Ferreira;
+[número], [nome];
 
-9101500, Orlando Óscar Gomes da Silva Costa;
+[número], [nome];
 
 no serviço efectivo em regime de contrato, no posto de subtenente, a contar de 20 de Novembro de 2000, em conformidade com o previsto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro, e na alínea a) do n.º 1 do artigo 393.º do Estatuto dos Militares das Forças Armadas, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do posto, ficando colocados no 1.º escalão.
 
-Estes oficiais, após o seu ingresso no regime de contrato, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9101099, subtenente da classe de técnicos superiores navais em regime de contrato Rui Manuel Gonçalves Paulo.
+Estes oficiais, após o seu ingresso no regime de contrato, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de técnicos superiores navais em regime de contrato [nome].
 
 (Anula e substitui as portarias n.os 173/2001, inserta no Diário da República, 2.ª série, n.º 33, de 8 de Fevereiro de 2001, publicada na OA1 7/14-02-01, e 626/2001, inserta no Diário da República, 2.ª série, n.º 78, de 2 de Abril de 2001, publicada na OA1 15/04-04-01.)
 

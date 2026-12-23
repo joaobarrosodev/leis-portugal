@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Substituiu-se o conceito de medidas de tutela de legalidade urbanística, pelo d
 
 Ou seja, pela primeira vez o legislador reconhece e cria uma figura própria a aplicar às construções que se encontram iniciadas ou já concluídas, sem que tenha sido obtido o competente título, deixando assim nestes casos os Municípios de ter de lançar mão das figuras próprias do controlo prévio, com as dificuldades daí resultantes.
 
-A título exemplificativo, e tomando por base o ilícito urbanístico e a construção ilegal no ordenamento jurídico Espanhol, a doutrina e jurisprudência têm uma interpretação segundo a qual, depois de decorrido certo prazo, esse período de tempo não torna a obra legal, ficando sim numa situação de "persistência tolerada, mas insuscetível de legalização". As obras não passam a ser legais, mas antes "legalmente consentidas", como refere Alexandra Gonçalves.
+A título exemplificativo, e tomando por base o ilícito urbanístico e a construção ilegal no ordenamento jurídico Espanhol, a doutrina e jurisprudência têm uma interpretação segundo a qual, depois de decorrido certo prazo, esse período de tempo não torna a obra legal, ficando sim numa situação de "persistência tolerada, mas insuscetível de legalização". As obras não passam a ser legais, mas antes "legalmente consentidas", como refere [nome].
 
 Este regime integra construções não legais no ordenamento jurídico, quer porque construídas antes da entrada em vigor de um determinado plano que as tornou ilegais, quer por terem sido construídas ilegalmente.
 

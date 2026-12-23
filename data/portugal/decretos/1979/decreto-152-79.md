@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:156999:por
 title: Decreto n.º 152/79
 short_title: null
-summary: Comuta a pena de catorze anos de prisão maior imposta a Joaquim Oliveira da Costa
+summary: Comuta a pena de catorze anos de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 29 de Dezembro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de catorze anos de prisão maior imposta a Joaquim Oliveira da Costa por Acórdão de 3 de Novembro de 1975 do 2.º Juízo do Tribunal da Comarca de Santo Tirso (processo n.º 325/74), que é reduzida para a pena de dez anos de prisão maior.
+É comutada a pena de catorze anos de prisão maior imposta a [nome] por Acórdão de 3 de Novembro de 1975 do 2.º Juízo do Tribunal da Comarca de Santo Tirso (processo n.º [número], que é reduzida para a pena de dez anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1979.
 

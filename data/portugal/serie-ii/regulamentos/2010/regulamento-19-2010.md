@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ Para constar e produzir efeitos legais se publica este e outros de igual teor qu
 
 Santa Marta de Penaguião, 22 de Dezembro de 2009.
 
-O Presidente da Câmara, Francisco José Guedes Ribeiro
+O Presidente da Câmara, [nome]
 
 Projecto de Regulamento Municipal de Urbanização e Edificação de Santa Marta de Penaguião
 

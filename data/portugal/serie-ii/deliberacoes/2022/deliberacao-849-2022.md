@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,33 +100,13 @@ validation:
 
 # Deliberação n.º 849/2022
 
-Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. Júlio Ferreira Milheiro Nunes do ACES Grande Porto III - Maia/Valongo, por deliberação de 6 de janeiro de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designada, a título excecional, a profissional abaixo identificada como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, a produzir efeitos à data da deliberação, atendendo a que reúne as qualificações adequadas para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
+Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. [nome] Grande Porto III - Maia/Valongo, por deliberação de 6 de janeiro de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designada, a título excecional, a profissional abaixo identificada como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, a produzir efeitos à data da deliberação, atendendo a que reúne as qualificações adequadas para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/07/145000000/0013000130.pdf)
 
 Nota Curricular
 
-Isabel Susana Soares Monteiro Alves nasceu a 18 de abril de 1978, na freguesia de Fornos, concelho de Marco de Canaveses.
-
-Licenciada em Medicina desde 5 de agosto de 2003.
-
-Inscrita na Secção Regional do Norte da Ordem dos Médicos, com cédula profissional n.º 42799.
-
-Frequentou o Internato Geral no Hospital São João de Deus, em Vila Nova de Famalicão, desde 1 de janeiro de 2004 até 31 de julho de 2005.
-
-Em 26 de setembro de 2005 iniciou o Internato Complementar de Medicina Geral e Familiar, no Centro de Saúde do Castêlo da Maia, que terminou a 30 de março de 2009.
-
-A 20 de agosto de 2009 prestou provas de avaliação final do Internato Complementar, obtendo o grau de assistente de Medicina Geral e Familiar.
-
-Integrou a equipa da Unidade de Saúde Familiar Pirâmides do ACES Maia-Valongo em 27 de julho de 2009, onde continua a exercer a sua prática clínica.
-
-Obteve o grau de consultor da carreira médica em 9 de novembro de 2018, no âmbito do procedimento concursal nacional de habilitação ao grau de consultor da carreira médica.
-
-Responsável médica pelo Conselho Técnico da Unidade de Saúde Familiar Pirâmides entre 2014 e 2019.
-
-Até outubro de 2021, esteve como orientadora de formação de internos do ano comum e alunos do 6.º ano da Faculdade de Medicina.
-
-Elemento médico do Núcleo de Apoio a Crianças e Jovens em risco da Maia desde 2010 até ao presente.
+[…]
 
 13/07/2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

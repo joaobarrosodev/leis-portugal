@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Edital n.º 143/2001 (2.ª série) - AP. - Alteração ao Regulamento de Trânsi
 
 Faz saber, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, que a Assembleia Municipal de Vila Franca de Xira na sua sessão ordinária de 22 de Fevereiro de 2001, sob proposta da Câmara Municipal aprovada na sua reunião de 10 de Janeiro de 2001, deliberou aprovar a seguinte alteração ao Regulamento de Trânsito do Concelho de Vila Franca de Xira, anexo para a Freguesia de Vialonga:
 
-Proibição de paragem e estacionamento, excepto cargas e descargas, no período compreendido entre as 9 e as 19 horas dos dias úteis, junto ao n.º 2 da Rua de São Tomé e Príncipe, Casal dos Mortais e Cotrim.
+Proibição de paragem e estacionamento, excepto cargas e descargas, no período compreendido entre as 9 e as 19 horas dos dias úteis, junto ao n.º 2 da Rua de São Tomé e Príncipe, [nome].
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos locais de costume e publicado no Diário da República, 2.ª série.
 
-E eu, Maria Paula Cordeiro Ascensão, Directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], Directora do Departamento de Administração Geral, o subscrevi.
 
 7 de Março de 2001. - A Presidente da Câmara, Maria da Luz Rosinha.

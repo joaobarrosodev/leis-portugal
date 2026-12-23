@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857145471:por
 title: Deliberação n.º 379/2024
 short_title: null
-summary: Nomeação do mestre João Aires Rodrigues de Jesus, em regime de substituição, como diretor de serviços de Relações
-  Internacionais.
+summary: Nomeação do mestre [nome], em regime de substituição, como diretor de serviços de Relações Internacionais.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação do mestre João Aires Rodrigues de Jesus, em regime de substituição, como Diretor de Serviços de Relações Internacionais (DSRI), do Departamento de Relações Internacionais e Cooperação da AIMA, I. P.
+1 - Proceder à nomeação do mestre [nome], em regime de substituição, como Diretor de Serviços de Relações Internacionais (DSRI), do Departamento de Relações Internacionais e Cooperação da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído ao Diretor de Serviços de Relações Internacionais (DSRI), o cargo de dirigente intermédio de 2.º grau.
 
@@ -111,6 +112,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-João Aires Rodrigues de Jesus é licenciado em Relações Internacionais pela Universidade do Minho (1992) e detentor do título de Master em Assuntos Europeus pelo Colégio da Europa em Bruges (1998). Foi técnico superior na Direção Regional dos Assuntos Europeus e Cooperação Externa da Região Autónoma da Madeira, tendo iniciado funções em 1993 na Direção de Serviços dos Assuntos Europeus. De maio 2000 até junho de 2005 exerceu as funções de Chefe de Divisão da Cooperação e Desenvolvimento. De julho 2005 até março 2008 exerceu funções como Diretor do Gabinete para os Assuntos da Ultraperiferia e de abril 2008 até fevereiro 2015 como Diretor de Serviços dos Assuntos Europeus e membro suplente da Região Autónoma da Madeira na Comissão Interministerial para os Assuntos Europeus MNE/DGAE. Entre fevereiro de 2015 e fevereiro de 2018 desempenhou funções como Conselheiro Técnico na Representação Permanente de Portugal, em Bruxelas, nas áreas do ambiente e dos assuntos regionais. De maio de 2018 a dezembro de 2020 exerceu funções como técnico superior na Direção-Geral dos Assuntos Europeus - Direção de Serviço das Questões Económicas e Financeiras (QEF). Desde 1 de janeiro 2021, em regime de mobilidade, desempenhou funções como técnico superior no Gabinete de Relações Internacionais, Cooperação e Relações Públicas (GRICRP) do Serviço de Estrangeiros e Fronteiras (SEF). Foi designado, em outubro de 2022, chefe de núcleo das Relações Internacionais e Cooperação em regime de comissão de serviço por três anos. Continua a integrar já no âmbito da Agência para a Integração, Migrações e Asilo (AIMA I. P) diversos grupos de trabalho do Conselho e da Comissão Europeia na área das migrações, além de Ponto de Contacto Nacional designadamente junto dos Processos Regionais e do ICMPD participando nas reuniões dos respetivos comités diretores e reuniões de Alto Nível (SOM) assegurando a representação nacional. Foi orador em seminários e conferências em Portugal e no estrangeiro.
+[…]
 
 317461854

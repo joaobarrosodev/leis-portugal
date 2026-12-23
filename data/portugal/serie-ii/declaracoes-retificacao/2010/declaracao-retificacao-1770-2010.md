@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1786391:por
 title: Declaração de Rectificação n.º 1770/2010
 short_title: null
-summary: Rectifica a aposentação de Vítor da Saúde Laginha, publicada com inexactidão no aviso n.º 15 559/2010, no Diário
-  da República, 2.ª série, n.º 151, de 5 de Agosto de 2010, a p. 42 028
+summary: Rectifica a aposentação de [nome], publicada com inexactidão no aviso n.º 15 559/2010, no Diário da República, 2.ª
+  série, n.º 151, de 5 de Agosto de 2010, a p. 42 028
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1770/2010
 
 No Diário da República, 2.ª série, n.º 151, de 5 de Agosto de 2010, a p. 42028, foi publicado com inexactidão o aviso n.º 15559/2010, relativo a cessação da relação jurídica de emprego público por motivo de aposentação.
 
-Assim, onde se lê «Vítor da Saúde Laginha, desligado do serviço em 2010.07.12.» deve ler-se «Vítor da Saúde Laginha, desligado do serviço em 1 de Agosto de 2010».
+Assim, onde se lê «[nome], desligado do serviço em 2010.07.12.» deve ler-se «[nome], desligado do serviço em 1 de Agosto de 2010».
 
 12 de Agosto de 2010. - Por delegação do Presidente da Câmara, a Vereadora, Maria Teresa Francisco Menalha.
 

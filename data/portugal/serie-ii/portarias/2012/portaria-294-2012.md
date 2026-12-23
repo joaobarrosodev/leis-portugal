@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,12 +85,12 @@ validation:
 
 # Portaria n.º 294/2012
 
-Manda o Chefe do Estado-Maior do Exército que o TCor NIM 04839266 José Álvaro de Carvalho Pereira Leite transite para a:
+Manda o Chefe do Estado-Maior do Exército que o TCor NIM [número] [nome] transite para a:
 
 Situação de reforma extraordinária
 
 Nos termos da alínea a) do Artº160 do EMFAR, devendo ser considerado nesta situação desde 28 de agosto de 2007.
 
-26 de junho de 2012. - Por Delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+26 de junho de 2012. - Por Delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], COR INF.
 
 206238226

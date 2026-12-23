@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -298,7 +300,7 @@ c) Quiosques, caixas e postos de tesouraria dos SASUC.
 
 a) E-mail: conta.cartao@sas.uc.pt;
 
-b) Telefone: 239 855 950.
+b) Telefone: [número].
 
 ###### Artigo 14.º — Dados pessoais
 

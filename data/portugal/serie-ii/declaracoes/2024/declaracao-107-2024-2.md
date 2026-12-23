@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:898320389:por
 title: Declaração n.º 107/2024/2
 short_title: null
-summary: Renovação da nomeação da Dr.ª Maria Elena Burgoa Y Arenales Macedo Dias como juíza de paz.
+summary: Renovação da nomeação da Dr.ª [nome] como juíza de paz.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Declaração n.º 107/2024/2
 
-A Dra. Maria Elena Burgoa Y Arenales Macedo Dias, a exercer funções como juíza de paz no Julgado de Paz do Oeste, requereu a renovação da sua nomeação, ao abrigo do disposto no n.º 3 do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, alterada pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho (Lei dos Julgados de Paz).
+A Dra. [nome], a exercer funções como juíza de paz no Julgado de Paz do Oeste, requereu a renovação da sua nomeação, ao abrigo do disposto no n.º 3 do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, alterada pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho (Lei dos Julgados de Paz).
 
 Os juízes de paz são nomeados pelo Conselho dos Julgados de Paz por um período de cinco anos, renovável por iguais períodos, verificados os pressupostos estabelecidos no n.º 3 do artigo 25.º da Lei dos Julgados de Paz.
 
 O serviço prestado pela requerente no último quinquénio, encontrando-se atualmente em exercício de funções no Julgado de Paz do Oeste foi objeto de avaliação positiva, tendo sido reconhecida a sua aptidão para o exercício das funções de juiz de paz.
 
-Assim, atento o disposto no n.º 3 do artigo 25.º e na alínea a) do n.º 3 do artigo 65.º da Lei dos Julgados de Paz, renova-se a nomeação da Sra. Dra. Maria Elena Burgoa Y Arenales Macedo Dias, como juiz de paz do Julgado de Paz do Oeste, por igual período de cinco anos, com efeitos reportados a 7 de outubro de 2024.
+Assim, atento o disposto no n.º 3 do artigo 25.º e na alínea a) do n.º 3 do artigo 65.º da Lei dos Julgados de Paz, renova-se a nomeação da Sra. Dra. [nome], como juiz de paz do Julgado de Paz do Oeste, por igual período de cinco anos, com efeitos reportados a 7 de outubro de 2024.
 
 Sem necessidade de nova posse.
 

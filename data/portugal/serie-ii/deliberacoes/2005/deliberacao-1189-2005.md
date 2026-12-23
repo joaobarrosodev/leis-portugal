@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1189/2005. - Por deliberação de 19 de Julho de 2005 do conselho de administração deste Centro:
 
-Isabel Maria Ribeiro Morais Araújo, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Agosto de 2005, pelo período de seis meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Agosto de 2005, pelo período de seis meses.
 
-António Pedro Craveiro Mendes, enfermeiro graduado, nível 1, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Agosto de 2005, pelo período de seis meses.
+[nome], enfermeiro graduado, nível 1, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Agosto de 2005, pelo período de seis meses.
 
 Por deliberação de 26 de Julho de 2005 do conselho de administração deste Centro:
 
-Jacinto Malva de Oliveira, enfermeiro-chefe, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 3 de Agosto de 2005, pelo período de dois meses.
+[nome], enfermeiro-chefe, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 3 de Agosto de 2005, pelo período de dois meses.
 
 16 de Agosto de 2005. - O Administrador Hospitalar, Carlos Gante.

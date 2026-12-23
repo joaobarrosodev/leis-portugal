@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 713/2002
 
-Deliberação n.º 713/2002. - A empresa LABESFAL - Laboratórios Almiro, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Rifadexd, cápsula dura, 150 mg, consubstanciada na autorização com os registos n.os 2406098, 4570594, 4570693 e 4570792, concedida em 11 de Maio de 1996.
+Deliberação n.º 713/2002. - A empresa LABESFAL - [nome], S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Rifadexd, cápsula dura, 150 mg, consubstanciada na autorização com os registos n.os 2406098, 4570594, 4570693 e 4570792, concedida em 11 de Maio de 1996.
 
 As AIM dos medicamentos de uso humano têm uma validade de cinco anos, podendo ser renovadas por iguais períodos a pedido do seu titular pelo menos 90 dias antes do termo da autorização.
 

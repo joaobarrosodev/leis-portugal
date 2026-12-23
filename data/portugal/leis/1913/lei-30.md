@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/lei/30-1913-586242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/lei/30-1913-586242
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/15900/25682568.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:50:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f38b80dc85ae14285966983836fb3afa742ae8c57844218801b5f4ec10a13c1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:50:58Z'
+  checked_at: '2026-12-23T14:46:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Lei n.º 30
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/15900/25682568.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/15900/25682568.pdf)
+
+Em nome da Naçãô, o Congresso da República decreta, e cu promulgo, a lei seguinte:
+
+Artigo 1.º Fica extinta a Legação em Roma junto do Vaticano.
+
+Art. 2.º São suprimidos os Consulados Gerais de Berlim, Madrid e Roma.
+
+§ 1.º Os serviços que cram desempenhados naqueles consulados passarão para o cargo das respectivas legações. Vo
+
+§ 2.º Junto de cada uma das Legações de Berlim, Madrid o Roma, prestará serviço um cônsul de 1.º, 2.º ou 3.º classe, aos quais serão abonadas, para despesas de residência, verbas iguais às que perecbem os funceionários diplomáticos de igual categoria para deépesas de representação. º
+
+§ 3.º Para material e expediente serto abonadas aos mesmos cônsules as seguintes verbas anuais: Berlim 4008, Madrid 4008, Roma 3006. .
+
+Art. 3.º Fica o Govêrno autorizado a conceder uma subvenção do 6:000 francos para um curso de estudos portugueses na Sorbonne. /
+
+Art. 4.º Fica revogada a legislação em côntrário.
+
+O Ministro dos Nogócios Estrangeiros o faça imprimir, publicar c correr. Dada nos Paços do Govêrno da República, o publicada em 10 de Julho de 1913.== Manuel de Arriaga== António Macieira.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,9 +194,9 @@ Um Presidente de Junta/ União de Freguesias do concelho, a nomear pela Assemble
 
 Dois representantes das forças de segurança, um da GNR e outro da PSP;
 
-Um representante da Associação dos Bombeiros Voluntários de Moura;
+Um representante da Associação dos Bombeiros Voluntários [nome];
 
-Um representante da Cruz Vermelha de Portugal - Delegação de Safara e Sobral da Adiça;
+Um representante da Cruz Vermelha de Portugal - Delegação de [nome];
 
 Um representante da Associação de Reformados, Pensionistas e Idosos do Concelho de Moura;
 
@@ -206,7 +208,7 @@ Um aluno da Universidade Sénior de Moura;
 
 Um representante sénior das associações do concelho;
 
-Seis cidadãos séniores, representantes da comunidade de cada localidade rural (Amareleja, St. Amador, Safara, Póvoa de S. Miguel, Sobral da Adiça, St. Aleixo da Restauração).
+Seis cidadãos séniores, representantes da comunidade de cada localidade rural (Amareleja, St. Amador, Safara, [nome], Sobral da Adiça, St. [nome]).
 
 3 - A título de convite poderão ser convidados técnicos e entidades para debate de temas específicos, sem direito a voto.
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42442-1959-432274
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42442-1959-432274
+  content_url: https://files.diariodarepublica.pt/1s/1959/08/18000/09400940.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:30:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: edd2309a8e0156e3a01cc31158724666b51151f06a10acbe240f7692893a6486
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,96 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:30:47Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42442
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/18000/09400940.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/18000/09400940.pdf)
+
+Tendo em vista o disposto no artigo 1.º do Decreto-Lei n.º 42 016, de 15 de Dezembro de 1958;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. É o seguinte o quadro, por disciplinas, de assistentes da Faculdade de Medicina da Universidade de Lisboa:
+
+Número Disciplinas:
+
+assistentes Biologia Médica ..
+
+Anatomia Descritiva é Topográfica .
+
+Histologia e Embriologia o.
+
+Fisiologia +... o. er eee aa
+
+Química Fisiológica . ....... =,
+
+Bacteriologia e Parasitologia . ......
+
+Patologia “Geral.
+
+Anatomia Patológica... .. co.
+
+Farmacologia
+
+Psicologia e. . 0. us an e, 0, e CO OD CO GO CO CO ti CO CO TO aq VW pH a Propedêutica Médica e Semiótica Labozatorial . .. caca e.
+
+Terapêutica Geral e Hidrologia e
+
+Propedêutica Cirúrgica . +...
+
+. Semiótica Radiológica .....c.c.
+
+Higiene e Medicina Social
+
+Ortopedia . . cc cc
+
+Patologia Médica e “Anatomia Patológica Especial e. e. ao o o e
+
+Terapêutica Médica j
+
+Patologia Cirúrgica e Anatomia Patológica Especial
+
+Medicina Operatória . ....... Rr
+
+Clínica Obstétrica — Ginecologia
+
+Dermatologia e Venereologia . ....
+
+Oftalmologia
+
+Neurologia ....ccccssso.
+
+Clínica Médica 4. a a ea 0 o.
+
+' Pneumotisiologia ....... a DO Ha HE OCO MN COCA HA a DO OC
+
+Clínica das Doenças Infecciosas . ...
+
+Clínica Cirúrgica
+
+Urologia . its
+
+Otorrinolaringologia Vere a
+
+Clínica Pediátrica e Puericultura ...
+
+Psiquiatria .. cc. dc.
+
+Medicina Legal +... ciclos.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 7 de Agosto de 1959. — Américo Deus Ronrieues THomaz — Antómo de Oliveira Salazar — Francisco de Paula Leite Pinto.

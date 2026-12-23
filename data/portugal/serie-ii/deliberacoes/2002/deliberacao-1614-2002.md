@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1614/2002. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 6 de Novembro de 2002:
 
-Dr. José da Cruz Rodrigues, juiz conselheiro, jubilado - dada por finda, a seu pedido, com efeitos a partir de 6 de Novembro de 2002, a comissão de serviço que vinha exercendo no Pleno da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
+Dr. [nome], juiz conselheiro, jubilado - dada por finda, a seu pedido, com efeitos a partir de 6 de Novembro de 2002, a comissão de serviço que vinha exercendo no Pleno da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
 
 7 de Novembro de 2002. - O Presidente, Manuel Fernando dos Santos Serra.

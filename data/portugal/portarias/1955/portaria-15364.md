@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15364-1955-542858
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15364-1955-542858
+  content_url: https://files.diariodarepublica.pt/1s/1955/05/09500/03520352.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cf2b67dd5f5bbd60b7c0af79e4facde64f1c275610e00a22490d9c69cd9f28a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:03Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15364
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/09500/03520352.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/09500/03520352.pdf)
+
+Os preços máximos para a batata-consumo, estabelecidos pelas Portarias n.º 13 706, de 14 de Dezembro de 1951, 14322, de 4 de Abril de 1953, e 14862, de 27 de Abril de 1954, tiveram por fim, pela sua variação ao longo do ano, regularizar o abastecimento do mercado.
+
+Os resultados satisfatórios colhidos nas campanhas de 1952-1958, 1953-1954 e 1954-1955, em que se conseguiu de facto um abastecimento normal sômente com batata de produção portuguesa e com a eficiente colaboração de produtores e comerciantes, aconselham a manter o sistema.
+
+O preço livre de batata de produção temporã (batata nova, de fins de Março a 15 de Maio) tem contribuído para que os produtores se dediquem à cultura precoce, esperando compensação remuneradora da preferência do público pelos produtos temporãos e da possibilidade de concorrer com essa batata primor a alguns mercados internacionais.
+
+Assim, de harmonia com a 2.º parte do n.º 3.º e com o n.º 7.º do artigo 1.º do Decreto-Lei n.º 29 904, de 7 de Setembro de 1939, e nos termos do 8 único do mesmo artigo :
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, que para a campanha de 1955-1956 seja mantido o regime de preços estabelecidos pela Portaria n.º 14 862, de 27 de Abril de 1954.
+
+Ministério da Economia, 2 de Maio de 1955. — Pelo Ministro da Economia, Domingos Rosado Victoria Pires, Subsecretário de Estado da Agricultura.

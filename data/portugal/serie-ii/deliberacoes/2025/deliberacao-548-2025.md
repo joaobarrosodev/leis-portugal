@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:915072137:por
 title: Deliberação n.º 548/2025
 short_title: null
-summary: Nomeação da licenciada Maria Eva Serrão, em regime de substituição, como coordenadora de Unidade de Apoio à Gestão
-  das Lojas AIMA.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora de Unidade de Apoio à Gestão das Lojas
+  AIMA.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 27 de março de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Maria Eva Serrão, em regime de substituição, como Coordenadora de Unidade de Apoio à Gestão das Lojas AIMA (UAGLASI VII), na dependência hierárquica do Conselho Diretivo da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Coordenadora de Unidade de Apoio à Gestão das Lojas AIMA (UAGLASI VII), na dependência hierárquica do Conselho Diretivo da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora de Unidade de Apoio à Gestão das Lojas AIMA (UAGLASI VII), o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,52 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 27 de março de 202
 
 Nota Curricular
 
-Maria Eva Serrão, natural do Arco da Calheta, nascida aos 23 de março de 1969 Habilitações Literárias:
-
-Licenciatura em Educação - Pedagogia Social e da Formação (2010)
-
-Detentora de Certificado de Competências Pedagógicas n.º F64625/2016, pela Secretaria Regional de Educação Instituto para a Qualificação, IP-RAM (2016).
-
-Experiência Profissional:
-
-Fevereiro/2024 até ao presente - Assegura a gestão das lojas AIMA na RAM - Loja Funchal e Loja Porto santo.
-
-Outubro/2023 a fevereiro /2024 - Coordenação das lojas AIMA - Agência Integração para as Migrações e Asilo, do Funchal e Porto Santo, em regime de suplência, nas ausências e impedimentos do Dirigente, função que acumulou com a responsabilidade de toda a Instrução processual e apoio aos Postos de Atendimento da Loja do Cidadão e Porto Santo).
-
-2016-2023 - Coordenação do Departamento Regional de Emissão de Documentos da Direção Regional da Madeira do Serviço de Estrangeiros e Fronteiras. Estando à sua responsabilidade, a supervisão de toda a instrução processual de todos os pedidos por forma a garantir a qualidade da instrução. Articulação com aos postos de atendimento da Direção Regional da Madeira (Loja do Cidadão e Porto Santo) dando o apoio necessário e oportuno, bem como, boa articulação institucional com os serviços centrais do SEF e com as entidades Regionais.
-
-Até outubro 2023 - Validação de férias e faltas dos funcionários do grupo de trabalho sob a sua coordenação no sistema de assiduidade - GesAssiduidade
-
-Ponto de contacto do SEF, junto das Câmaras Municipais da Região Autónoma da Madeira, no âmbito da concessão dos Certificados de Registo emitidos aos cidadãos da União Europeia e seus familiares.
-
-Decisora no Sistema de Informação Automatizada de Processos (SIGAP), no âmbito dos pedidos de Autorização de Residência, ao abrigo da Lei de estrangeiros.
-
-2017 - Colaboração com o Grupo Trabalho ARI, na revisão do Manual de procedimentos ARI.
-
-2016 - Participou no Grupo de Trabalho para a Uniformização de Procedimentos (GTUP), criado por despacho da Direção Nacional do SEF em 02.12.2016. Com o objetivo da criação de um documento consolidado, com procedimentos de acordo com os Normativos Legais, o qual ficou disponível no Portal do Atendimento
-
-2004-2016 - Desempenhou funções, no FrontOfice, do balcão de atendimento da Direção Regional da Madeira do Serviço de Estrangeiros e Fronteiras, na Loja do Cidadão da Madeira, tendo passado pelos balcões de atendimento da DRLVTA (2011) e Cascais (2012).
-
-2004 - Início de funções no Serviço de Estrangeiros e Fronteiras - SEF, Direção Regional da Madeira. Louvores:
-
-Louvor 466/2023 de 24 de outubro de 2023
-
-Louvor 533/2021 de 30 de setembro de 2021
-
-Louvor 253/2018 de 22 de junho de 2018
-
-Formação Profissional (relevantes na área)
-
-Formação Gestão de Equipas, pelo I.E.F.P. (2023)
-
-Auditora no 7.º Curso Intensivo de Segurança e Defesa Nacional - Instituto da Defesa nacional (Madeira - 2022/2023)
-
-Sessão de Informação esclarecimentos sobre o “Projecto ARVore VIII - Apoio ao retorno Voluntário e à Reintegração”, ministrada pela OIM. (2023)
-
-Sessão de Capacitação em Comunicação Intercultura, ministrada pela OIM - Organização Internacional para as Migrações, (2022)
-
-II Curso de detección de documentos falsos de viaje en fronteras - Escuela IBERPOL. Ministrado pela Polícia espanhola (maio a junho de 2022)
-
-Tráfico de Seres Humanos - MNE (2019) BREXIT - Acordo de Saída - SEF (2018)
+[…]
 
 318921158

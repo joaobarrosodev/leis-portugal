@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 475/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 18 de Fevereiro de 2000:
 
-José Manuel Damasceno e Costa, assistente eventual de ginecologia/obstetrícia - nomeado, precedendo concurso público, assistente de ginecologia/obstetrícia, da carreira médica hospitalar, do quadro de pessoal, do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com efeitos a partir de 1 de Fevereiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente eventual de ginecologia/obstetrícia - nomeado, precedendo concurso público, assistente de ginecologia/obstetrícia, da carreira médica hospitalar, do quadro de pessoal, do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com efeitos a partir de 1 de Fevereiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Fevereiro de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 3129/2024](https://diarioda
 
 Assim, onde se lê:
 
-"[…] Maria Cristina Barbosa Santos Pinheiro, Maria Cristina Fernandes Coelho, Maria de Fátima Ferreira Barbosa Moreira, Maria Goreti de Sousa Rocha, Maria Lúcia da Cunha Moreira Barros, Paula Cristina Soares Vieira Reis, Paula Maria da Silva Ribeiro, Paula Virgínia Barros das Cruz, Rosalina da Silva dos Santos Teles, Sandra Maria Nunes Correia, Sara Andreia Cardoso Sequeira da Costa, Sara Daniela Ferreira Barbosa, Sara Pacheco Silva, […]"
+"[…] [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], […]"
 
 deve ler-se:
 
-"[…] Maria Cristina Barbosa Santos Pinheiro, Maria de Fátima Ferreira Barbosa Moreira, Maria Goreti de Sousa Rocha, Paula Cristina Soares Vieira Reis, Paula Maria da Silva Ribeiro, Paula Virgínia Barros das Cruz, Rosalina da Silva dos Santos Teles, Sandra Maria Nunes Correia, Sara Andreia Cardoso Sequeira da Costa, Sara Pacheco Silva, […]"
+"[…] [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], […]"
 
 14 de fevereiro de 2024. - O Presidente da Câmara, Alexandre Almeida, Dr.
 

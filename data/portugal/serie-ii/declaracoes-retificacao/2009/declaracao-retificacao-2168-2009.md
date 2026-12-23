@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2168/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série n.º 135, de 15 de Julho de 2009, o despacho n.º 16209/2009, rectifica-se que onde se lê: "Lic.ª Maria Adelaide da ilva Rebelo e Silva Reis" deve ler-se "Lic.ª Maria Adelaide da Silva Rebelo e Silva Reis".
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série n.º 135, de 15 de Julho de 2009, o despacho n.º 16209/2009, rectifica-se que onde se lê: "Lic.ª [nome] da ilva [nome]" deve ler-se "Lic.ª [nome]".
 
 26 de Agosto de 2009. - A Chefe de Divisão do Expediente e Pessoal, Alda Bebiano Ribeiro.
 

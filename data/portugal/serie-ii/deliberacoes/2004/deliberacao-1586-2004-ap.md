@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1586/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 14 de Julho de 2004, por delegação:
 
-Licenciada Isabel Maria Gonçalves Ferreira - nomeada para o cargo de chefe de divisão de Apoio Técnico no quadro de pessoal desta Sub-Região, precedendo concurso, nos termos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com efeitos a partir de 14 de Julho de 2004.
+Licenciada [nome] - nomeada para o cargo de chefe de divisão de Apoio Técnico no quadro de pessoal desta Sub-Região, precedendo concurso, nos termos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com efeitos a partir de 14 de Julho de 2004.
 
 22 de Julho de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

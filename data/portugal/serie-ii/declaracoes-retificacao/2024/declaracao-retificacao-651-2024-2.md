@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,9 +140,9 @@ deve ler-se:
 
 ## ANEXO — (republicação do Despacho n.º 7403/2024, de 8 de julho)
 
-Nos termos e para os efeitos do disposto no artigo 54.º-A do Regime Jurídico dos Graus e Diplomas do Ensino Superior, o Instituto Piaget, Cooperativa para o Desenvolvimento Humano, Integral e Ecológico, C. R. L., entidade instituidora do Instituto Politécnico Jean Piaget do Norte/Escola Superior de Saúde Jean Piaget de Vila Nova de Gaia, reconhecido de interesse público pelo [Decreto-Lei n.º 61/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2021-167923976), de 21 de julho, procede à publicação do 2.º Ciclo de Estudos em Enfermagem Médico-Cirúrgica, na área de Enfermagem à Pessoa em Situação Crítica. O referido ciclo de estudos obteve parecer favorável da Ordem dos Enfermeiros e está registado na Direção-Geral do Ensino Superior sob o número R/A-Cr75/2024.
+Nos termos e para os efeitos do disposto no artigo 54.º-A do Regime Jurídico dos Graus e Diplomas do Ensino Superior, o Instituto Piaget, Cooperativa para o Desenvolvimento Humano, Integral e Ecológico, C. R. L., entidade instituidora do Instituto Politécnico [nome]/Escola Superior de Saúde [nome] de Vila Nova de Gaia, reconhecido de interesse público pelo [Decreto-Lei n.º 61/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2021-167923976), de 21 de julho, procede à publicação do 2.º Ciclo de Estudos em Enfermagem Médico-Cirúrgica, na área de Enfermagem à Pessoa em Situação Crítica. O referido ciclo de estudos obteve parecer favorável da Ordem dos Enfermeiros e está registado na Direção-Geral do Ensino Superior sob o número R/A-Cr75/2024.
 
-1 - Instituição de ensino: Escola Superior de Saúde Jean Piaget de Vila Nova de Gaia - Instituto Politécnico Jean Piaget do Norte.
+1 - Instituição de ensino: Escola Superior de Saúde [nome] de Vila Nova de Gaia - Instituto Politécnico [nome].
 
 2 - Tipo de curso: mestrado - 2.º ciclo de estudos.
 
@@ -154,7 +156,7 @@ Nos termos e para os efeitos do disposto no artigo 54.º-A do Regime Jurídico d
 
 2.º CE em Enfermagem Médico-Cirúrgica na área de Enfermagem à Pessoa em Situação Crítica
 
-ESS Jean Piaget/VNGaia
+ESS [nome]/VNGaia
 
 IPJP/Norte
 

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39804-1954-639173
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39804-1954-639173
+  content_url: https://files.diariodarepublica.pt/1s/1954/09/19500/09690969.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:34:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 94857d115f24c9b2105d1001babbcafdf259aebd96a18611d62eab51dc88a47e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:34:05Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39804
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/19500/09690969.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/19500/09690969.pdf)
+
+Considerando o que foi exposto pelo Ministério da Economia;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo único. É prorrogado por mais dois anos o prazo de vigência do artigo 15.º do Decreto n.º 30 290, de 13 de Fevereiro de 1940, prorrogado até 12 de Agosto de 1954, por força do disposto no Decreto n.º 39 653, de 17 de Maio de 1954, mantendo-se consequentemente pelo referido prazo, no arquipélago da Madeira, a isenção de direitos e de imposições locais aos fios e tecidos indicados no artigo 2.º do Decreto-“Lei n.º 38201, de 12 de Março de 1951, bem como aos lenços e tecidos abertos, de algodão, incluídos no artigo 477 da pauta de importação, em conformidade com o artigo 4.º do Decreto-Lei n.º 33590, de 29 de Março de 1944, e ainda aos tecidos incluídos no artigo 424 da pauta de importação, em conformidade com o artigo 2.º do Decreto-Lei n.º 39 174, de 17 de Abril de 1953.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 3 de Setembro de 1954. — Fraxcisco Hicrxo Craveiro LoPEs -— António de Oliveira Salazar — Artur Águedo de Oliveira.

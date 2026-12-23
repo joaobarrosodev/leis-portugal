@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ Onde se lê:
 
 | ESPÉCIE | ARTE DE PESCA | ZONA DE PESCA | PERÍODO HÁBIL |
 | --- | --- | --- | --- |
-| Sável<br>Truta<br>Salmão<br>Savelha | Tresmalho(Rede de 3 panos, com malha de 140 mm de diagonal, com máximo de 120 m comprimento e 60 malhas altura) | Entre a extremidade a jusante do grupo de ilhas do Verdoejo e o mar | 01/04/2025 a 31/03/2025(das 19:00 às 06:00)31/03/2025 a 31/05/2025(das 20:00 às 07:00) |
+| [nome] | Tresmalho(Rede de 3 panos, com malha de 140 mm de diagonal, com máximo de 120 m comprimento e 60 malhas altura) | Entre a extremidade a jusante do grupo de ilhas do Verdoejo e o mar | 01/04/2025 a 31/03/2025(das 19:00 às 06:00)31/03/2025 a 31/05/2025(das 20:00 às 07:00) |
 
 deve ler-se:
 
 | ESPÉCIE | ARTE DE PESCA | ZONA DE PESCA | PERÍODO HÁBIL |
 | --- | --- | --- | --- |
-| Sável<br>Truta<br>Salmão<br>Savelha | Tresmalho(Rede de 3 panos, com malha de 140 mm de diagonal, com máximo de 120 m comprimento e 60 malhas altura) | Entre a extremidade a jusante do grupo de ilhas do Verdoejo e o mar | 01/04/2025 a 31/05/2025(das 20:00 às 07:00) |
+| [nome] | Tresmalho(Rede de 3 panos, com malha de 140 mm de diagonal, com máximo de 120 m comprimento e 60 malhas altura) | Entre a extremidade a jusante do grupo de ilhas do Verdoejo e o mar | 01/04/2025 a 31/05/2025(das 20:00 às 07:00) |
 
 Na tabela do Anexo II:
 
@@ -119,6 +121,6 @@ deve ler-se:
 
 "5 - A pesca lúdica/recreativa com amostras e peixes artificiais (‘tipo rapala’), com exceção dos iscos de vinil sempre que o seu comprimento seja maior ou igual a 7 cm e dos peixes artificiais com função de ‘popper’, apenas é permitida no período compreendido entre 16 de março e 30 de julho de 2025."
 
-3 de setembro de 2024. - O Capitão do Porto de Caminha, Fernando José Vieira Pereira, Capitão-Tenente.
+3 de setembro de 2024. - O Capitão do Porto de Caminha, [nome], Capitão-Tenente.
 
 318088073

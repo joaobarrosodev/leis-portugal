@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ c) 47 unidades subunidades orgânicas.
 
 A estrutura hierarquizada nuclear integra uma única unidade orgânica nuclear, constituída por um departamento, designadamente:
 
-a) Departamento de Controlo, Auditoria e Acompanhamento do PAM.
+a) Departamento de Controlo, Auditoria e Acompanhamento [nome].
 
 ###### Artigo 10.º — Estrutura hierarquizada flexível
 
@@ -320,7 +322,7 @@ Núcleo do Associativismo e Gestão dos Espaços Culturais;
 
 Núcleo da Biblioteca e Arquivo Histórico;
 
-Núcleo dos Centros Históricos e Centro Comercial a Céu Aberto;
+Núcleo dos Centros Históricos e Centro Comercial a [nome];
 
 Núcleo da Toponímia;
 
@@ -660,9 +662,9 @@ j) Participação em ações de formação e treino no âmbito da DFCI, designad
 
 ### CAPÍTULO IV — Competências da Unidade Orgânica Nuclear
 
-###### Artigo 19.º — Competências do Departamento de Controlo, Auditoria e Acompanhamento do PAM
+###### Artigo 19.º — Competências do Departamento de Controlo, Auditoria e Acompanhamento [nome]
 
-1 - Compete ao Departamento de Controlo, Auditoria e Acompanhamento do PAM:
+1 - Compete ao Departamento de Controlo, Auditoria e Acompanhamento [nome]:
 
 a) Apoiar o executivo na definição e implementação de políticas e estratégias;
 
@@ -730,7 +732,7 @@ x) Verificar a conformidade legal das propostas submetidas a aprovação dos ór
 
 y) Reportar ao Presidente e Vereadores da Câmara Municipal o resultado das auditorias efetuadas internamente;
 
-2 - O Departamento de Controlo, Auditoria e Acompanhamento do PAM é dirigido por um diretor de departamento, o qual será assessorado preferencialmente por um técnico da área financeira, um técnico da área jurídica, um técnico de contabilidade e um administrativo.
+2 - O Departamento de Controlo, Auditoria e Acompanhamento [nome] é dirigido por um diretor de departamento, o qual será assessorado preferencialmente por um técnico da área financeira, um técnico da área jurídica, um técnico de contabilidade e um administrativo.
 
 3 - Quando a natureza dos procedimentos a acompanhar assim o justificar, o Diretor de Departamento poderá solicitar o apoio de técnicos de outras áreas pertencentes à estrutura organizacional do Município.
 
@@ -754,7 +756,7 @@ y) Reportar ao Presidente e Vereadores da Câmara Municipal o resultado das audi
 
 2 - São competências comuns a todas as unidades orgânicas flexíveis as seguintes:
 
-a) Reportar ao Diretor do Departamento de Controlo, Auditoria e Acompanhamento do PAM todos os dados de execução disponíveis dos procedimentos em curso sempre que solicitados pelo mesmo, para efeitos de controlo legal e financeiro dos mesmos;
+a) Reportar ao Diretor do Departamento de Controlo, Auditoria e Acompanhamento [nome] todos os dados de execução disponíveis dos procedimentos em curso sempre que solicitados pelo mesmo, para efeitos de controlo legal e financeiro dos mesmos;
 
 b) Executar as tarefas inerentes à receção, registo, classificação, distribuição e expedição de correspondência e outros documentos dentro dos prazos respetivos;
 
@@ -1044,7 +1046,7 @@ c) Assegurar o patrocínio judiciário da Câmara Municipal;
 
 d) Prestar o apoio que se mostre necessário aos trabalhadores e demais profissionais ao serviço do município na resolução de problemas em que a Câmara tenha competência;
 
-e) Acompanhar a execução dos contratos em vigor no Município, em estreita articulação com o Diretor do Departamento de Controlo, Auditoria e Acompanhamento do PAM.
+e) Acompanhar a execução dos contratos em vigor no Município, em estreita articulação com o Diretor do Departamento de Controlo, Auditoria e Acompanhamento [nome].
 
 5 - À Divisão Jurídica e Administrativa compete também:
 
@@ -1270,7 +1272,7 @@ o) Fornecer as cópias de projetos de construção ou loteamento, bem como as ca
 
 p) Conceber novos métodos de processamento da informação por si recolhida e aperfeiçoar os existentes, visando a eficácia e celeridade das respostas às solicitações dos particulares;
 
-q) Elaborar os mapas com informação para INE e Finanças.
+q) Elaborar os mapas com informação para [nome].
 
 r) Apreciar os projetos e edificações sujeitas a licenciamento ou autorização municipal;
 
@@ -1916,7 +1918,7 @@ jj) Estabelecer regras para consulta do arquivo histórico municipal e promover 
 
 kk) Colaborar com os outros serviços da Câmara Municipal no arquivo ou destruição de documentos pertencentes aos mesmos.
 
-ll) Promover a gestão do espaço público na zona comercial da cidade e o desenvolvimento da marca "Centro Comercial a Céu Aberto de Vila Real de Santo António;
+ll) Promover a gestão do espaço público na zona comercial da cidade e o desenvolvimento da marca "Centro Comercial a [nome] de Vila Real de Santo António;
 
 mm) Implementar o Plano de Pormenor de Salvaguarda do Núcleo Histórico de Vila Real de Santo António e elaborar o Plano de Pormenor de Salvaguarda do Núcleo Histórico de Cacela Velha, em articulação com a Divisão de Urbanismo e Espaço Público;
 

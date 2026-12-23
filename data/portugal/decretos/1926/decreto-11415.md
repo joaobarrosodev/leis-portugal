@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11415-1926-203025
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11415-1926-203025
+  content_url: https://files.diariodarepublica.pt/1s/1926/01/01900/00690070.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:50:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dfc83a23468dd897ba33322c5c2a3fd182db94114a401982a28f1aa8c78bd92c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:50:35Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11415
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/01/01900/00690070.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/01/01900/00690070.pdf)
+
+Tornando-se absolutamente necessário apressar o andamento dos processos dos mutilados e inválidos de guerra presentes à junta a que se refere a lein.º 1:TiT, de 2 de Maio do corrente ano, e acontecendo que a maior dificuldade para o funcionamento da junta resulta de os interessados não se apresentarem nos prazos que lhes são indicados: hei por bem decretar, sob proposta do Ministro da Guerra, o seguinte:
+
+Artigo 1.º Todos os mutilados e inválidos de guerra que não se apresentarem àquela junta no prazo de quinze dias, a contar da data om que receberem ordem para isso, se estiverem residindo no continente da República, e no de trinta dias, se residirem nas ilhas adja- . “centes, deixarão de receber as pensões suplementares a que tenham direito pela sua percentagem de invali-. dez.
+
+Art. 2.º Todos os que dentro dos mesmos prazos não se apresentarem por terem recorrido das decisões das juntas a que se referem os artigos 28.º e 29.º do decreto n.º 10:099, de 17 de Setembro de 1924, perderão o direito de recurso, devendo subsistir a resolução tomada pelas juntas recorridas. .
+
+Art. 3.º Quando a falta de apresentação seja devida a doença acidental que iniba os interessados de fazer viagem, deverão apresentar atestado comprovativo do facto, em que se mencione o período durante o qual se manterá essa impossibilidade, e, quando aptos para se apresentarem, deverão fazê-lo dentro dos prazos indicados no artigo 1.º do presente decreto.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Os Ministros da Guerra, Marinha o Colónias o façam publicar. Paços do Govêrno da República, 27 de Novembro de 1925. — ManvEL TEIXEIRA GoMEs — José Esteves da Conceição Mascarenhas— Fernando Augusto Pereira da Silva—Ernesto Maria Vieira da Rocha.

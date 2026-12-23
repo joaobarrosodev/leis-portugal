@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,7 +258,7 @@ b) Renovação da licença anual: 15(euro) (quinze euros);
 
 5 - No caso referido no número três será emitido pelo serviço de taxas e licenças documento descritivo da natureza pontual da licença, devendo ao mesmo ser dada a publicidade prevista nos termos previstos no n.º 2 do artigo 9.º
 
-6 - O pagamento das taxas de utilização dos lugares de venda referidas no presente artigo podem ser pagas na tesouraria do município ou através de transferência bancária para o NIB: 0010 0000 3444 7300 1015 8, IBAN: PT50 0010 0000 3444 7300 1015 8.
+6 - O pagamento das taxas de utilização dos lugares de venda referidas no presente artigo podem ser pagas na tesouraria do município ou através de transferência bancária para o NIB: 0010 0000 3444 7300 1015 8, IBAN: [número].
 
 7 - O cartão de feirante deverá ser sempre acompanhado da guia comprovativa de pagamento da taxa, emitida pela tesouraria, no caso de pagamento presencial; ou pelo respetivo comprovativo de pagamento no caso da transferência bancária.
 

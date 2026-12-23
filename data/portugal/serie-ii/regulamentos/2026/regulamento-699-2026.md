@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -189,7 +191,7 @@ O presente regulamento foi objeto de audiência dos interessados e consulta púb
 
 2 - São, nomeadamente, instalações desportivas do Município de Almada onde se aplica o presente regulamento:
 
-a) Campo Futebol de Praia da Costa da Caparica;
+a) Campo Futebol de [nome];
 
 b) Complexo Municipal de Piscinas da Caparica;
 
@@ -203,7 +205,7 @@ f) Parque Desportivo do Atlântico;
 
 g) Parque Urbano da Costa da Caparica;
 
-h) Pavilhão Desportivo da Escola Básica 2/3 Dom António da Costa;
+h) Pavilhão Desportivo da Escola Básica 2/3 [nome];
 
 i) Pavilhão Desportivo da Escola Básica 2/3 Monte de Caparica;
 
@@ -231,7 +233,7 @@ t) Pavilhão Municipal da Costa da Caparica;
 
 u) Pavilhão Municipal do Laranjeiro;
 
-v) Pista Municipal de Atletismo Alberto Chaíça;
+v) Pista Municipal de Atletismo [nome];
 
 w) Outros equipamentos de índole desportiva que venham a ser incorporados no âmbito de gestão direta pela autarquia.
 
@@ -1167,7 +1169,7 @@ Atendendo à necessidade de parecer das forças de segurança e autoridades terr
 
 ###### Artigo 59.º — Informação sobre Tratamento de Dados Pessoais
 
-1 - O Município de Almada, com o NIPC 500 051 054 e sede no Largo Luís de Camões, 2800-158 Almada, é o responsável pelo tratamento dos dados pessoais recolhidos neste formulário. O Município nomeou um encarregado de proteção de dados pessoais, que pode ser contactado através do email protecaodados@cma.m-almada.pt.
+1 - O Município de Almada, com o NIPC 500 051 054 e sede no Largo Luís de Camões, 2800-158 Almada, é o responsável pelo tratamento dos dados pessoais recolhidos neste formulário. O Município nomeou um encarregado de proteção de dados pessoais, que pode ser contactado através do email [número].
 
 2 - Os dados pessoais recolhidos e mencionados no presente regulamento são necessários para garantir a inscrição, acesso e pagamento das atividades ou cedências, bem como, nos casos aplicáveis, garantia do seguro desportivo, em cumprimento com o quadro normativo em vigor, sendo esse o fundamento para o tratamento dos dados recolhidos.
 
@@ -1177,7 +1179,7 @@ Atendendo à necessidade de parecer das forças de segurança e autoridades terr
 
 5 - Nos termos da legislação de proteção de dados pessoais, é garantido o direito de acesso, atualização, retificação, portabilidade, limitação, oposição e apagamento dos seus dados pessoais.
 
-6 - O exercício destes direitos pode ser realizado através do seguinte endereço de correio eletrónico protecaodados@cma.m-almada.pt. Assiste-lhe ainda o direito de apresentar reclamações perante a Comissão Nacional de Proteção de Dados (CNPD).
+6 - O exercício destes direitos pode ser realizado através do seguinte endereço de correio eletrónico [número]. Assiste-lhe ainda o direito de apresentar reclamações perante a Comissão Nacional de Proteção de Dados (CNPD).
 
 7 - A Política de proteção de dados do Município pode ser consultada no seu site oficial.
 
@@ -1291,7 +1293,7 @@ Bridge
 
 BTT
 
-Bubble Foot
+[nome]
 
 Caminhada
 
@@ -1345,7 +1347,7 @@ Ginástica Ritmica
 
 Goalball
 
-Hip Hop
+[nome]
 
 Hipismo
 
@@ -1367,7 +1369,7 @@ Lacrosse
 
 Laser Run
 
-Luta Greco Romana
+Luta [nome]
 
 MMA
 
@@ -1429,7 +1431,7 @@ Vela Adaptada
 
 Voleibol
 
-Walking Football
+[nome]
 
 Xadrez
 

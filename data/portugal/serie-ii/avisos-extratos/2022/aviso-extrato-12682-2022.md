@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -226,15 +228,15 @@ g) Declaração no requerimento, sob compromisso de honra e em alíneas separada
 
 14 - Composição e identificação do júri - O júri do presente procedimento de recrutamento terá a seguinte composição:
 
-Presidente: Dr. Helder Rui dos Reis Ornelas - Assistente Graduado Sénior de Pediatria do Hospital Espírito Santo de Évora, E. P. E.;
+Presidente: Dr. [nome] - Assistente Graduado Sénior de Pediatria do Hospital Espírito Santo de Évora, E. P. E.;
 
-1.º Vogal Efetivo: Dr. João Miguel de Sousa Falcão Estrada - Assistente Graduado Sénior de Pediatria do Centro Hospitalar Universitário Lisboa Central, E. P. E.;
+1.º Vogal Efetivo: Dr. [nome] - Assistente Graduado Sénior de Pediatria do Centro Hospitalar Universitário Lisboa Central, E. P. E.;
 
-2.º Vogal Efetivo: Dr. Abdurrachid Nurmamodo - Assistente Graduado Sénior de Pediatria da Unidade Local de Saúde do Norte Alentejano, E. P. E.;
+2.º Vogal Efetivo: Dr. [nome] - Assistente Graduado Sénior de Pediatria da Unidade Local de Saúde do Norte Alentejano, E. P. E.;
 
-1.º Vogal Suplente: Dr. Anselmo Augusto Cardoso Quaresma da Costa - Assistente Graduado Sénior de Pediatria do Hospital Garcia de Orta, E. P. E.;
+1.º Vogal Suplente: Dr. [nome] - Assistente Graduado Sénior de Pediatria do Hospital Garcia de Orta, E. P. E.;
 
-2.º Vogal Suplente: Dr.ª Maria Fátima da Piedade Alvares Furtado - Assistente Graduada Sénior de Pediatria da Unidade Local de Saúde do Baixo Alentejo, E. P. E..
+2.º Vogal Suplente: Dr.ª [nome] - Assistente Graduada Sénior de Pediatria da Unidade Local de Saúde do Baixo Alentejo, E. P. E..
 
 O Presidente do júri será substituído pelo 1.º Vogal Efetivo, nas suas faltas e impedimentos.
 

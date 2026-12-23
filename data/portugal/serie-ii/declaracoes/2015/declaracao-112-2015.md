@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 112/2015
 
-Por meu despacho de 30 de abril de 2015, proferido no uso da competência delegada pelo Despacho n.º 323, de 17 de dezembro de 2014, do Exmº Comandante-Geral, é promovido ao posto de Guarda Principal, por antiguidade, o Guarda de Infantaria (2000841) António Manuel dos Reis Valentim, desde 01 de janeiro de 2012, nos termos do artigo 119.º e alínea a) do artigo 256.º, ambos do EMGNR, aprovado pelo Decreto-Lei n.º 297/09 de 14 de outubro.
+Por meu despacho de 30 de abril de 2015, proferido no uso da competência delegada pelo Despacho n.º 323, de 17 de dezembro de 2014, do Exmº Comandante-Geral, é promovido ao posto de Guarda Principal, por antiguidade, o Guarda de Infantaria ([número]) [nome], desde 01 de janeiro de 2012, nos termos do artigo 119.º e alínea a) do artigo 256.º, ambos do EMGNR, aprovado pelo Decreto-Lei n.º 297/09 de 14 de outubro.
 
 Tem direito ao vencimento pelo novo posto, desde o dia seguinte ao da publicação do presente despacho, no Diário da República, nos termos da alínea a) do n.º 8 do artigo 38.º da [Lei n.º 82-B/2014](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), de 31 de dezembro.
 

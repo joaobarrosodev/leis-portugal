@@ -4,7 +4,7 @@ id: pt:dre:74403690:por
 title: Regulamento n.º 439/2016
 short_title: null
 summary: Regulamento do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho
-  da Batalha - «Batalha Restaura»
+  da Batalha - «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,21 +102,21 @@ validation:
 
 # Regulamento n.º 439/2016
 
-Regulamento do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho da Batalha - «Batalha Restaura»
+Regulamento do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho da Batalha - «[nome]»
 
-Paulo Jorge Frazão Batista dos Santos, Presidente da Câmara Municipal da Batalha, torna público, para efeitos do disposto no n.º 3 do artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que foi dado cumprimento ao disposto nos n.os 1 e 2 do citado artigo, não tendo sido registadas quaisquer reclamações/sugestões ao projeto do Regulamento do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho da Batalha - "Batalha Restaura", publicitado no Boletim Municipal Digital, publicado no site oficial do Município da Batalha, em http://www.cm-batalha.pt/docs/documents/boletim_n16_fev2016.pdf e na Internet, no sítio Institucional do Município. O Regulamento ora mencionado foi aprovado definitivamente pelo Executivo na sua reunião ordinária de 11/04/2016, conforme deliberação n.º 2016/0176/G.A.P. e pela Assembleia Municipal realizada em 22/04/2016 (ponto 8).
+Paulo Jorge Frazão Batista dos Santos, Presidente da Câmara Municipal da Batalha, torna público, para efeitos do disposto no n.º 3 do artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que foi dado cumprimento ao disposto nos n.os 1 e 2 do citado artigo, não tendo sido registadas quaisquer reclamações/sugestões ao projeto do Regulamento do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho da Batalha - "[nome]", publicitado no Boletim Municipal Digital, publicado no site oficial do Município da Batalha, em http://www.cm-batalha.pt/docs/documents/boletim_n16_fev2016.pdf e na Internet, no sítio Institucional do Município. O Regulamento ora mencionado foi aprovado definitivamente pelo Executivo na sua reunião ordinária de 11/04/2016, conforme deliberação n.º 2016/0176/G.A.P. e pela Assembleia Municipal realizada em 22/04/2016 (ponto 8).
 
 29 de abril de 2016. - O Presidente da Câmara Municipal da Batalha, Paulo Jorge Frazão Batista dos Santos.
 
-Regulamento do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho da Batalha - «Batalha Restaura»
+Regulamento do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho da Batalha - «[nome]»
 
 Preâmbulo
 
 A reabilitação de áreas urbanas degradadas é uma componente importante na política de ordenamento do território do Município da Batalha, dado que para além de todo o património que estas áreas encerram e urge salvaguardar, representam a economia de um recurso escasso - como o solo - e um importante motor nas dinâmicas turísticas e económicas do nosso concelho.
 
-Neste contexto e na expectativa de dar continuidade a este complexo processo de reabilitação do tecido social, histórico, económico e arquitetónico do nosso Concelho, a Câmara Municipal da Batalha concretiza o Programa "Batalha Restaura", entendendo este como mais um instrumento vital para alcançar uma correta gestão dos seus recursos, quer seja ele, património construído ou humano.
+Neste contexto e na expectativa de dar continuidade a este complexo processo de reabilitação do tecido social, histórico, económico e arquitetónico do nosso Concelho, a Câmara Municipal da Batalha concretiza o Programa "[nome]", entendendo este como mais um instrumento vital para alcançar uma correta gestão dos seus recursos, quer seja ele, património construído ou humano.
 
-O Programa "Batalha Restaura" pretende constituir uma oportunidade de desenvolver mais uma operação de regeneração urbana envolvendo uma visão integrada e coerente do espaço, que fomente uma melhoria da sua articulação com a área envolvente, que permita criar uma identidade urbana positiva e moderna, exemplar em termos ambientais, associada à qualidade do ambiente urbano e ao dinamismo socioeconómico da região.
+O Programa "[nome]" pretende constituir uma oportunidade de desenvolver mais uma operação de regeneração urbana envolvendo uma visão integrada e coerente do espaço, que fomente uma melhoria da sua articulação com a área envolvente, que permita criar uma identidade urbana positiva e moderna, exemplar em termos ambientais, associada à qualidade do ambiente urbano e ao dinamismo socioeconómico da região.
 
 Mas, a verdadeira reabilitação não poderá realizar-se sem a participação ativa dos particulares, numa perspetiva de sustentabilidade dos processos. Para tal, e na expectativa de adesão dos interessados dos imóveis a intervencionar, criou-se este regulamento por forma a regular não só as ações de intervenção no edificado mas, também, o desenho da colaboração entre o Município e os proprietários e as regras de concessão dos apoios financeiros aos mesmos.
 
@@ -124,9 +126,9 @@ Trata-se de uma aposta clara na harmonia do crescimento do(s) conjunto(s) urbano
 
 Zelar pela estética dos edifícios de relevância arquitetónica, urbana, cultural e simbólica é, indubitavelmente, uma responsabilidade de todos, que a todos beneficiará.
 
-O "Batalha Restaura" representa, assim, o empenho direto e o esforço da Câmara Municipal da Batalha na recuperação do património do seu concelho, e uma campanha de sensibilização e motivação para esta tarefa de interesse da comunidade.
+O "[nome]" representa, assim, o empenho direto e o esforço da Câmara Municipal da Batalha na recuperação do património do seu concelho, e uma campanha de sensibilização e motivação para esta tarefa de interesse da comunidade.
 
-O projeto de Regulamento do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho da Batalha - "Batalha Restaura" foi submetido a consulta pública, para recolha de sugestões pelo período de 30 dias úteis, tendo sido publicitado no site oficial do Município da Batalha e no Boletim Municipal Digital, em http://www.cm-batalha.pt/docs/documents/boletim_n16_fev2016.pdf, dando-se assim cumprimento ao estatuído no artigo 101.º do Código de Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro
+O projeto de Regulamento do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho da Batalha - "[nome]" foi submetido a consulta pública, para recolha de sugestões pelo período de 30 dias úteis, tendo sido publicitado no site oficial do Município da Batalha e no Boletim Municipal Digital, em http://www.cm-batalha.pt/docs/documents/boletim_n16_fev2016.pdf, dando-se assim cumprimento ao estatuído no artigo 101.º do Código de Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro
 
 Neste contexto, o presente programa desenvolver-se-á de acordo com as seguintes normas:
 
@@ -136,11 +138,11 @@ O presente regulamento municipal é elaborado ao abrigo do disposto no artigo 24
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento estabelece as normas gerais que regulam a implementação e a concessão de apoios técnicos e financeiros a proprietários no âmbito do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho da Batalha, designado por "Batalha Restaura"
+O presente regulamento estabelece as normas gerais que regulam a implementação e a concessão de apoios técnicos e financeiros a proprietários no âmbito do Programa Municipal de Apoio e Incentivo à Reabilitação Urbana e Recuperação de Edifícios do Concelho da Batalha, designado por "[nome]"
 
 ###### Artigo 3.º — Área de intervenção
 
-O "Batalha Restaura" aplica-se a todo o concelho da Batalha, com as seguintes especificidades:
+O "[nome]" aplica-se a todo o concelho da Batalha, com as seguintes especificidades:
 
 a) Nas áreas de reabilitação urbana (ARU), a tipologia de edifícios que pode beneficiar do presente programa encontra-se identificada no respetivo Plano de Ação da Regeneração Urbana (PARU);
 
@@ -148,7 +150,7 @@ b) No resto do concelho, os edifícios que poderão beneficiar do presente progr
 
 ###### Artigo 4.º — Destinatários
 
-São destinatários do Batalha Restaura:
+São destinatários do [nome]:
 
 a) Proprietários;
 
@@ -162,9 +164,9 @@ c) Administrações de condomínio, legalmente constituídas e mandatadas, para 
 
 2 - Só podem beneficiar do presente programa os edifícios com licença de construção e licença de utilização, quando exigível no momento da construção.
 
-3 - No caso de edifícios que não tenham licença de construção e ou licença de utilização, só podem beneficiar do "Batalha Restaura" os edifícios que, sujeitos às obras em causa a candidatar, possam reunir condições para a atribuição das referidas licenças, quando aplicável.
+3 - No caso de edifícios que não tenham licença de construção e ou licença de utilização, só podem beneficiar do "[nome]" os edifícios que, sujeitos às obras em causa a candidatar, possam reunir condições para a atribuição das referidas licenças, quando aplicável.
 
-4 - Até às aprovações do Plano de Ação da Regeneração Urbana e do Regulamento, referidos, respetivamente, nas alíneas a) e b) do artigo 2.º do presente Regulamento, a determinação dos edifícios passíveis de beneficiar do Batalha Restaura far-se-á caso a caso, pela câmara municipal, podendo a competência ser delegada no seu presidente, com faculdade de subdelegação deste nos vereadores ou nos dirigentes dos serviços municipais.
+4 - Até às aprovações do Plano de Ação da Regeneração Urbana e do Regulamento, referidos, respetivamente, nas alíneas a) e b) do artigo 2.º do presente Regulamento, a determinação dos edifícios passíveis de beneficiar do [nome] far-se-á caso a caso, pela câmara municipal, podendo a competência ser delegada no seu presidente, com faculdade de subdelegação deste nos vereadores ou nos dirigentes dos serviços municipais.
 
 ###### Artigo 6.º — Definições
 
@@ -186,7 +188,7 @@ g) «Reabilitação urbana» a forma de intervenção integrada sobre o tecido u
 
 ###### Artigo 7.º — Objetivos
 
-O programa de reabilitação urbana e de recuperação de edifícios "Batalha Restaura" visa os seguintes objetivos:
+O programa de reabilitação urbana e de recuperação de edifícios "[nome]" visa os seguintes objetivos:
 
 1 - Salvaguarda e reabilitação dos edifícios e conjuntos urbanos relevantes, garantindo condições de segurança, habitabilidade e salubridade;
 
@@ -204,11 +206,11 @@ O programa de reabilitação urbana e de recuperação de edifícios "Batalha Re
 
 1 - Os apoios previstos no presente Regulamento são concedidos pela Câmara Municipal da Batalha e têm caráter de complementaridade ao auto financiamento.
 
-2 - É condição de atribuição dos apoios no âmbito do "Batalha Restaura", a apresentação de consulta e candidatura, à Câmara Municipal da Batalha e respetiva aprovação por parte desta, nos termos previstos no presente regulamento.
+2 - É condição de atribuição dos apoios no âmbito do "[nome]", a apresentação de consulta e candidatura, à Câmara Municipal da Batalha e respetiva aprovação por parte desta, nos termos previstos no presente regulamento.
 
 ###### Artigo 9.º — Intervenções elegíveis (comparticipáveis)
 
-1 - As intervenções elegíveis para efeitos do "Batalha Restaura" são as seguintes:
+1 - As intervenções elegíveis para efeitos do "[nome]" são as seguintes:
 
 a) Reabilitação de fachadas e coberturas: a reabilitação de fachada e coberturas consiste na realização de obras de manutenção, reparação, restauro, pequenas remodelações, consolidação e reparação de paredes; refechamento de juntas, limpeza de cantarias, aplicação de rebocos e pinturas; reabilitação ou substituição de portas e janelas em madeira; recuperação e limpeza de cobertura e beirados; colocação de caleiras e tubos de queda.
 
@@ -248,7 +250,7 @@ d) Dar parecer no âmbito da fase da consulta e da fase da candidatura;
 
 e) Pronunciar-se sobre a listagem de obras e do orçamento apresentado na candidatura;
 
-f) Fiscalizar e controlar as intervenções levadas a efeito no âmbito do "Batalha Restaura";
+f) Fiscalizar e controlar as intervenções levadas a efeito no âmbito do "[nome]";
 
 g) A verificação da conclusão física e financeira da obra;
 
@@ -286,7 +288,7 @@ b) Ou, 60 dias a contar da data da emissão do alvará de licença de construç�
 
 3 - Os prazos mencionados nos números anteriores apenas podem ser ultrapassados em casos excecionais, após exposição dirigida ao presidente da Câmara Municipal da Batalha, na qual os interessados apresentam as razões pelo não cumprimento dos prazos estipulados, e desde que, ouvida a CAT, aquele considere que os motivos apresentados são justificáveis, estabelecendo, assim, novos prazos. Esta situação apenas pode ocorrer uma única vez.
 
-4 - Caso os prazos mencionados nos n.os 1 e 2 do presente artigo sejam ultrapassados, sem que se tenha verificado a circunstância do número anterior, o candidato perderá o direito ao subsídio, devendo entregar todos os valores entretanto recebidos ao abrigo do "Batalha Restaura".
+4 - Caso os prazos mencionados nos n.os 1 e 2 do presente artigo sejam ultrapassados, sem que se tenha verificado a circunstância do número anterior, o candidato perderá o direito ao subsídio, devendo entregar todos os valores entretanto recebidos ao abrigo do "[nome]".
 
 ###### Artigo 14.º — Candidaturas
 
@@ -316,7 +318,7 @@ k) Indicação do adjudicatário (empreiteiro) das obras;
 
 l) Descrição dos materiais a utilizar;
 
-m) Declaração de autorização de uso de informação gráfica e escrita, respeitante à obra de recuperação e reabilitação, pela Câmara Municipal da Batalha, com fins exclusivamente pedagógicos e informativos, inerentes ao "Batalha Restaura";
+m) Declaração de autorização de uso de informação gráfica e escrita, respeitante à obra de recuperação e reabilitação, pela Câmara Municipal da Batalha, com fins exclusivamente pedagógicos e informativos, inerentes ao "[nome]";
 
 n) Declaração de compromisso do início e termo da obra conforme o disposto no artigo 13.º do presente Regulamento.
 
@@ -396,11 +398,11 @@ b) Os restantes 50 % do incentivo, após a verificação da conclusão física e
 
 ###### Artigo 18.º — Modo de distribuição dos apoios financeiros
 
-O valor anual, previsto para a concretização do "Batalha Restaura", é distribuído do seguinte modo: primeiro, é atribuído à candidatura classificada em primeiro lugar, nos termos do artigo 15.º do presente Regulamento, em seguida, à classificada em segundo lugar e assim sucessivamente até se esgotar o referido valor.
+O valor anual, previsto para a concretização do "[nome]", é distribuído do seguinte modo: primeiro, é atribuído à candidatura classificada em primeiro lugar, nos termos do artigo 15.º do presente Regulamento, em seguida, à classificada em segundo lugar e assim sucessivamente até se esgotar o referido valor.
 
 ###### Artigo 19.º — Outros benefícios
 
-1 - Ficam isentos do pagamento de taxas municipais, relativas ao licenciamento de obras, os interessados cujos projetos de obras tenham sido aprovados no âmbito do "Batalha Restaura", designadamente:
+1 - Ficam isentos do pagamento de taxas municipais, relativas ao licenciamento de obras, os interessados cujos projetos de obras tenham sido aprovados no âmbito do "[nome]", designadamente:
 
 a) Isenção da Taxa de Ocupação da via pública nos 4 primeiros meses;
 
@@ -408,7 +410,7 @@ b) Isenção da Taxa Administrativa;
 
 c) Isenção da Taxa pela Realização, Manutenção e Reforço de Infraestruturas Urbanísticas (TMRI), até 250 m2 de área acrescentada.
 
-2 - Os processos de candidatura aprovados, mas que não tenham recebido o apoio financeiro do "Batalha Restaura", por se ter esgotado o valor previsto pela Câmara Municipal da Batalha, no orçamento para o ano da respetiva candidatura, beneficiam da isenção da taxa correspondente ao licenciamento da obra, caso os interessados procedam, a suas próprias expensas e independentemente do apoio deste programa, à execução das obras, no prazo de um ano a contar da apresentação da respetiva candidatura.
+2 - Os processos de candidatura aprovados, mas que não tenham recebido o apoio financeiro do "[nome]", por se ter esgotado o valor previsto pela Câmara Municipal da Batalha, no orçamento para o ano da respetiva candidatura, beneficiam da isenção da taxa correspondente ao licenciamento da obra, caso os interessados procedam, a suas próprias expensas e independentemente do apoio deste programa, à execução das obras, no prazo de um ano a contar da apresentação da respetiva candidatura.
 
 3 - Caso se venha a comprovar que a obra não foi realizada de acordo com o projeto aprovado, o valor correspondente à taxa inicialmente isentada, tem de ser pago à Câmara Municipal da Batalha e demais sanções previstas na lei geral
 
@@ -440,17 +442,17 @@ Os prazos, previstos no presente Regulamento, são contínuos.
 
 ###### Artigo 23.º — Publicitação
 
-As intervenções que beneficiem da contribuição financeira do "Batalha Restaura" estão obrigadas a publicitar, em local visível, o apoio, com placa, cujo modelo é fornecido pela Câmara Municipal da Batalha.
+As intervenções que beneficiem da contribuição financeira do "[nome]" estão obrigadas a publicitar, em local visível, o apoio, com placa, cujo modelo é fornecido pela Câmara Municipal da Batalha.
 
 ###### Artigo 24.º — Candidaturas de anos anteriores
 
-1 - Os processos de candidatura, aprovados mas que não tenham recebido apoio financeiro, por se ter, entretanto, esgotado o orçamento previsto para o "Batalha Restaura", passam para o ano seguinte, sujeitando-se a nova apreciação e classificação, nos termos do previsto no presente regulamento.
+1 - Os processos de candidatura, aprovados mas que não tenham recebido apoio financeiro, por se ter, entretanto, esgotado o orçamento previsto para o "[nome]", passam para o ano seguinte, sujeitando-se a nova apreciação e classificação, nos termos do previsto no presente regulamento.
 
 2 - Para efeitos do disposto no número anterior devem os interessados manifestar o seu interesse na nova candidatura, corrigindo os elementos ou entregando os documentos que, pelo decurso do prazo, tenham perdido a sua validade.
 
 ###### Artigo 25.º — Meios financeiros
 
-1 - A Câmara Municipal da Batalha inscreve, anualmente, no seu orçamento e plano de atividades, os meios financeiros destinados à concretização do "Batalha Restaura".
+1 - A Câmara Municipal da Batalha inscreve, anualmente, no seu orçamento e plano de atividades, os meios financeiros destinados à concretização do "[nome]".
 
 2 - O valor limite referido no n.º 3 do artigo 11.º é, anualmente revisto, no momento referido no número anterior, em função do valor global previsto para esse ano, não podendo, nunca, ser inferior ao estabelecido neste Regulamento.
 
@@ -458,9 +460,9 @@ As intervenções que beneficiem da contribuição financeira do "Batalha Restau
 
 ###### Artigo 26.º — Outros apoios
 
-1 - Os apoios concedidos ao abrigo do "Batalha Restaura" podem ser cumulados com quaisquer outros subsídios, apoios, financiamentos ou comparticipações.
+1 - Os apoios concedidos ao abrigo do "[nome]" podem ser cumulados com quaisquer outros subsídios, apoios, financiamentos ou comparticipações.
 
-2 - A um mesmo fogo não pode ser aprovada mais do que uma candidatura, no âmbito do "Batalha Restaura", no prazo de oito anos.
+2 - A um mesmo fogo não pode ser aprovada mais do que uma candidatura, no âmbito do "[nome]", no prazo de oito anos.
 
 ###### Artigo 27.º — Competências
 

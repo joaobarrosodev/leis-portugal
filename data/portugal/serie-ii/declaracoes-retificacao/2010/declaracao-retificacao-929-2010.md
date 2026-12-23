@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Por ter sido publicado com inexactidão o aviso n.º 7730/2010, no Diário da Re
 
 [...]
 
-Mariana Isabel de Almeida Ferreira da Silva, assistente graduada de psiquiatria»
+[nome], assistente graduada de psiquiatria»
 
 deve ler-se:
 
@@ -99,7 +101,7 @@ deve ler-se:
 
 [...]
 
-Marina Isabel de Almeida Ferreira da Silva, assistente graduada de psiquiatria»
+[nome], assistente graduada de psiquiatria»
 
 e onde se lê:
 
@@ -107,7 +109,7 @@ e onde se lê:
 
 [...]
 
-Paula Maria Bravo ferreira Gusmão, assistente graduada de psiquiatria»
+[nome] ferreira [nome], assistente graduada de psiquiatria»
 
 deve ler-se:
 
@@ -115,7 +117,7 @@ deve ler-se:
 
 [...]
 
-Paula Maria Bravo Ferreira de Gusmão, assistente graduada de psiquiatria»
+[nome], assistente graduada de psiquiatria»
 
 26 de Abril de 2010. - O Presidente do Conselho Directivo, João Castel-Branco Goulão.
 

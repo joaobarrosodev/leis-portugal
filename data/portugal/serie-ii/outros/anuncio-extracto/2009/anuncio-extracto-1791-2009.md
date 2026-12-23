@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Anúncio (extracto) n.º 1791/2009
 
-Certifico que, por escritura de 9 de Maio de 2007, lavrada de fl. 93 a fl. 93 v.º do livro de notas para escrituras diversas C-70 do Cartório Notarial de Almada de Maria Luísa Elvas, foi feita uma remodelação total dos estatutos da associação com a denominação em epígrafe, abreviadamente designada por Associação de Estudantes da ESSEM com sede no Edifício da Escola Superior de Saúde Egas Moniz, no Campus Universitário, Quinta da Granja, Monte de Caparica, freguesia de Caparica, concelho de Almada, NIPC 505256282 e por escritura de 26 de Dezembro de 2007, lavrada de fl. 13 a fl. 13 v.º foi a mesma escritura rectificada.
+Certifico que, por escritura de 9 de Maio de 2007, lavrada de fl. 93 a fl. 93 v.º do livro de notas para escrituras diversas C-70 do Cartório Notarial de Almada de [nome], foi feita uma remodelação total dos estatutos da associação com a denominação em epígrafe, abreviadamente designada por Associação de Estudantes da ESSEM com sede no Edifício da Escola Superior de Saúde [nome], no Campus Universitário, Quinta da Granja, Monte de Caparica, freguesia de Caparica, concelho de Almada, NIPC [número]2 e por escritura de 26 de Dezembro de 2007, lavrada de fl. 13 a fl. 13 v.º foi a mesma escritura rectificada.
 
 Pontos rectificados:
 
@@ -96,6 +98,6 @@ Parágrafo único. - A mesa da assembleia geral tem direito a voto, em caso de e
 
 É certidão, que fiz extrair e está conforme.
 
-2 de Dezembro de 2008. - Por delegação de poderes da Notária, Maria da Luz Marques Andrade.
+2 de Dezembro de 2008. - Por delegação de poderes da Notária, [nome].
 
 301082681

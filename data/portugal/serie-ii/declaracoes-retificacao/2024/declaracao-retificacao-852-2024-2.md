@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 10065/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10065-2024-885969723), no Diário da República, 2.ª série, n.º 166, de 28 de agosto de 2024, retifica-se que, onde se lê:
 
-"Augusto Eduardo de Jesus Durand - autorizado, pelo período de 06/08/2024 a 28/02/2026, a renovação e alteração do contrato [...]."
+"[nome] - autorizado, pelo período de 06/08/2024 a 28/02/2026, a renovação e alteração do contrato [...]."
 
 deve ler-se:
 
-"Augusto Eduardo de Jesus Durand - autorizado, pelo período de 06/08/2024 a 28/02/2025, a renovação e alteração do contrato [...]."
+"[nome] - autorizado, pelo período de 06/08/2024 a 28/02/2025, a renovação e alteração do contrato [...]."
 
 17 de setembro de 2024. - A Administradora, Doutora Lurdes Pedro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 670/2001
 
-Deliberação n.º 670/2001. - 1 - Nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade que lhe foi conferida pelo despacho n.º 6542/2001 (2.ª série), de 6 de Março de 2001, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 76, de 30 de Março de 2001, o conselho de administração do Instituto de Gestão Informática e Financeira da Saúde deliberou, em sessão de 5 de Abril de 2001, subdelegar no presidente, Dr. Manuel Ferreira Teixeira, as competências no âmbito do PIDDAC delegadas por aquele despacho.
+Deliberação n.º 670/2001. - 1 - Nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade que lhe foi conferida pelo despacho n.º 6542/2001 (2.ª série), de 6 de Março de 2001, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 76, de 30 de Março de 2001, o conselho de administração do Instituto de Gestão Informática e Financeira da Saúde deliberou, em sessão de 5 de Abril de 2001, subdelegar no presidente, Dr. [nome], as competências no âmbito do PIDDAC delegadas por aquele despacho.
 
 2 - A presente deliberação produz efeitos desde 2 de Abril de 2001, ficando por este meio ratificados todos os actos entretanto praticados no âmbito dos poderes agora subdelegados.
 
-5 de Abril de 2001. - O Conselho de Administração: Presidente, Manuel Teixeira - Vogais: A. C. Rosado da Fonseca - Helena Pereira - Maria Suzete L. Tranquada.
+5 de Abril de 2001. - O Conselho de Administração: Presidente, [nome] - Vogais: [nome] - [nome] - [nome].

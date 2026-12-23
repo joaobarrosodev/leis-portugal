@@ -4,7 +4,7 @@ id: pt:dre:1147945:por
 title: Regulamento n.º 329/2010
 short_title: null
 summary: Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para frequência do curso de licenciatura
-  em Enfermagem (CLE), dos maiores de 23 anos da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM)
+  em Enfermagem (CLE), dos maiores de 23 anos da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM)
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ validation:
 
 Nos termos do artigo 14.ºdo [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, a Presidente do Conselho de Direcção da ESEDJTMM, aprova com parecer favorável do Conselho Técnico Científico o regulamento das provas destinadas a avaliar capacidade para a frequência do Curso de Licenciatura em Enfermagem (CLE), dos maiores de 23 anos, previstas no n.º 5 do artigo 12.º do [Decreto-Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-1986-193446), de 14 de Outubro, alterado pela [Lei n.º 115/97](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), de 19 de Setembro e pela [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336) de 30 de Agosto.
 
-Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do Curso Licenciatura em Enfermagem (CLE), da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves, (ESEDJTMM), para maiores de 23 Anos.
+Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do Curso Licenciatura em Enfermagem (CLE), da Escola Superior de Enfermagem Dr. [nome], (ESEDJTMM), para maiores de 23 Anos.
 
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - O presente regulamento aplica-se ao Curso de Licenciatura em Enfermagem ministrado na Escola Superior De Enfermagem Dr. José Timóteo Montalvão Machado De Chaves para a realização das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos candidatos maiores de 23 anos.
+1 - O presente regulamento aplica-se ao Curso de Licenciatura em Enfermagem ministrado na Escola Superior De Enfermagem Dr. [nome] para a realização das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos candidatos maiores de 23 anos.
 
 2 - Estabelece o regime geral de acesso ao referido curso para aos candidatos maiores de 23 anos, define os procedimentos administrativos, prazos, regras de inscrição, realização de provas, componentes de avaliação, critérios de classificação final e nomeação/constituição do júri.
 
@@ -115,7 +117,7 @@ Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade
 
 ###### Artigo 3.º — Inscrição
 
-1 - A inscrição para a realização das provas é apresentada junto dos Serviços Académicos da Escola Superior de Enfermagem D. José Timóteo Montalvão Machado.
+1 - A inscrição para a realização das provas é apresentada junto dos Serviços Académicos da Escola Superior de Enfermagem [nome].
 
 2 - A inscrição será efectuada mediante entrega de requerimento, em modelo próprio dirigido à Presidente do Conselho de Direcção da Escola, acompanhado dos seguintes documentos:
 
@@ -199,7 +201,7 @@ As taxas e emolumentos são fixados por despacho do Conselho de Direcção em ta
 
 As dúvidas de interpretação e os casos omissos serão resolvidos por despacho da Presidente do Conselho de Direcção da Escola, com observância da legislação aplicável à frequência do Ensino Superior dos maiores de 23 anos.
 
-## ANEXO I — Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves
+## ANEXO I — Escola Superior de Enfermagem Dr. [nome]
 
 Calendarização das provas para os candidatos ao CLE maiores de 23 anos - ano lectivo de 2010-2011
 

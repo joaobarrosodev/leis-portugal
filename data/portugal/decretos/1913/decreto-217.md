@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/217-1913-623827
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/217-1913-623827
+  content_url: https://files.diariodarepublica.pt/1s/1913/11/26500/43204320.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:20:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c3e5fbb421d1e187f9f4debe9d4006fa9a9f117613f9339f58f6f1e8029b13ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:20:29Z'
+  checked_at: '2026-12-23T14:47:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 217
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/11/26500/43204320.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/11/26500/43204320.pdf)
+
+Estabelecendo os artigos 6.º e 7.º da organização dos serviços de construção do caminho de ferro de S. Tomé, aprovada por portaria ministerial de 5 de Junho de 1906, que um facultativo do quadro de saúde daquela provincia, nomeado pelo governador, acumulará o respectivo serviço com o do caminho de ferro com direito a uma gratificação espetial de 6003; -
+
+Atendendo a que posteriormente foi considerada excessiva a referida gratificação em relação à que é abonada ao médico do caminho de ferro do Chai-Chai, que vence anualmente a gratificação de 300% pelo desempenho de igual serviço;
+
+Tendo «inda em atenção que os serviços de construção do referido caminho de ferro de S. Tomé passaram a fazer parte das atribuições do Conselho de Administração dos Portos e Viação, criado por decreto de 26 de Outubro de 1912, e que no orçamento da sua despesa preciso é fazer inserir a verba necessária para pagamento ao referido médico:
+
+Usando da faculdade que me confere o artigo 87.º da Constituição Política da República Portuguesa, e sôbre proposta do Ministro das Colónias, ouvido o Conselho de Ministros :
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º O serviço de saúde do Conselho de Admi. nistração dos portos e viação de S. Tomé será desempenhado por um médico da classe civil ou militar, mediante a gratificação especial de 300% anuais, não podendo êsto lugar, em caso algum, ser exercido pelo chefe de serviço de saúde da província, mas sendo acumulável com as funções dum médico do respectivo quadro.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido o faça executar. Dado nos Paços do Governo da República, e publicado em 12 de Novembro de 1913.== Manuel de Arriaga = Artur R. de Almeida Ribeiro.
+
+eta mm ame,

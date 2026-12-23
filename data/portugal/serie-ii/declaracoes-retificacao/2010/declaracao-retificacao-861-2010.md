@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3547217:por
 title: Declaração de Rectificação n.º 861/2010
 short_title: null
-summary: Rectificação de dados relativos à classificação profissional da docente Diana Alexandra Brito de Azevedo Barros
+summary: Rectificação de dados relativos à classificação profissional da docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 861/2010
 
-Por terem sido publicados com inexactidão dados relativos à classificação profissional da docente Diana Alexandra Brito de Azevedo Barros, ao abrigo do disposto no n.º 1 do artigo 43.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 345/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/345-1989-548825), de 11 de Outubro, no aviso n.º 6552/2010, de 30 de Março, publicado no Diário da República, 2.ª série, n.º 71, de 13 de Abril de 2010, rectifica-se que onde se lê «ano lectivo 2008/2009» deve ler-se «ano lectivo de 2007-2008» e onde se lê «A classificação profissional produz efeitos a partir de 1 de Setembro de 2009» deve ler-se «A classificação profissional produz efeitos a partir de 1 de Setembro de 2008».
+Por terem sido publicados com inexactidão dados relativos à classificação profissional da docente [nome], ao abrigo do disposto no n.º 1 do artigo 43.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 345/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/345-1989-548825), de 11 de Outubro, no aviso n.º 6552/2010, de 30 de Março, publicado no Diário da República, 2.ª série, n.º 71, de 13 de Abril de 2010, rectifica-se que onde se lê «ano lectivo 2008/2009» deve ler-se «ano lectivo de 2007-2008» e onde se lê «A classificação profissional produz efeitos a partir de 1 de Setembro de 2009» deve ler-se «A classificação profissional produz efeitos a partir de 1 de Setembro de 2008».
 
 16 de Abril de 2010. - O Director-Geral, Mário Agostinho Alves Pereira.
 

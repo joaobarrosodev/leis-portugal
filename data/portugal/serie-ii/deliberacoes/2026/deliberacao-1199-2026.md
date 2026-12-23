@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,99 +102,33 @@ Considerando:
 
 2 - A publicação da [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, que aprova os Estatutos do IEFP, I. P., os quais estabelecem a organização interna dos serviços centrais e dos serviços desconcentrados e operam transformações significativas com vista a racionalizar os recursos e a garantir ganhos de eficácia e eficiência nos diversos níveis de intervenção. Assim, ao abrigo dos artigos 4.º e 5.º dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para os Serviços Centrais, em regime de substituição e até à conclusão do respetivo procedimento concursal para recrutamento e provimento, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, os seguintes trabalhadores, que detêm a competência técnica e aptidão para o exercício das funções, conforme evidenciam as respetivas notas curriculares em anexo:
 
-A licenciada, Luísa Paula Fino da Silva Bastos, no cargo de Diretora de Unidade da Unidade de Orientação e Colocação do Departamento de Emprego, com efeitos a 1 de outubro de 2026;
+A licenciada, [nome], no cargo de Diretora de Unidade da Unidade de Orientação e Colocação do Departamento de Emprego, com efeitos a 1 de outubro de 2026;
 
-O licenciado, José Paulo Borda d’Água Meneses Luís, no cargo de Diretor de Unidade da Unidade das Medidas Ativas de Emprego do Departamento de Emprego, com efeitos a 1 de outubro de 2026;
+O licenciado, [nome], no cargo de Diretor de Unidade da Unidade das Medidas Ativas de Emprego do Departamento de Emprego, com efeitos a 1 de outubro de 2026;
 
-A licenciada, Regina Maria Dinis Araújo, no cargo de Diretora de Unidade da Unidade de Comunicação e Relações Internacionais, com efeitos a 1 de outubro de 2026;
+A licenciada, [nome], no cargo de Diretora de Unidade da Unidade de Comunicação e Relações Internacionais, com efeitos a 1 de outubro de 2026;
 
-O mestre, Nuno Filipe Ferreira Félix, no cargo de Diretor de Unidade da Unidade de Auditoria e Controlo Interno, com efeitos a 1 de outubro de 2026;
+O mestre, [nome], no cargo de Diretor de Unidade da Unidade de Auditoria e Controlo Interno, com efeitos a 1 de outubro de 2026;
 
-A licenciada, Sandra Isabel Justo Cardoso, no cargo de Diretora de Unidade da Unidade de Assessoria Jurídica, com efeitos a 1 de outubro de 2026;
+A licenciada, [nome], no cargo de Diretora de Unidade da Unidade de Assessoria Jurídica, com efeitos a 1 de outubro de 2026;
 
-A licenciada, Sandra Maria da Silva Alves, no cargo de Diretora de Unidade da Unidade de Gestão Financeira, com efeitos a 1 de outubro de 2026;
+A licenciada, [nome], no cargo de Diretora de Unidade da Unidade de Gestão Financeira, com efeitos a 1 de outubro de 2026;
 
-O mestre, Alexandre Filipe Silva Henriques, no cargo de Diretor de Departamento do Departamento de Planeamento e Inovação, com efeitos a 1 de outubro de 2026;
+O mestre, [nome], no cargo de Diretor de Departamento do Departamento de Planeamento e Inovação, com efeitos a 1 de outubro de 2026;
 
-A mestre, Célia Maria Gomes Roque, no cargo de Diretora de Unidade da Unidade de Planeamento e Avaliação do Departamento de Planeamento e Inovação, com efeitos a 1 de outubro de 2026;
+A mestre, [nome], no cargo de Diretora de Unidade da Unidade de Planeamento e Avaliação do Departamento de Planeamento e Inovação, com efeitos a 1 de outubro de 2026;
 
-O mestre, Rodrigo João de Oliveira de Campos Ramos, no cargo de Diretor de Departamento do Departamento de Administração Geral, com efeitos a 1 de outubro de 2026;
+O mestre, [nome], no cargo de Diretor de Departamento do Departamento de Administração Geral, com efeitos a 1 de outubro de 2026;
 
-O licenciado, Miguel Correia Brito e Nunes dos Santos, no cargo de Diretor de Unidade da Unidade do Património, com efeitos a 1 de outubro de 2026;
+O licenciado, [nome], no cargo de Diretor de Unidade da Unidade do Património, com efeitos a 1 de outubro de 2026;
 
-O licenciado, Pedro Nuno Pereira de Pinto Alberto, no cargo de Diretor de Unidade da Unidade de Contratação Pública, com efeitos a 1 de outubro de 2026;
+O licenciado, [nome], no cargo de Diretor de Unidade da Unidade de Contratação Pública, com efeitos a 1 de outubro de 2026;
 
-O licenciado, Pedro Elói da Silva Freitas, no cargo de Diretor de Unidade da Unidade de Recursos Humanos, com efeitos a 15 de outubro de 2026.
+O licenciado, [nome], no cargo de Diretor de Unidade da Unidade de Recursos Humanos, com efeitos a 15 de outubro de 2026.
 
 Notas curriculares
 
-Luísa Paula Fino da Silva Bastos
-
-Nascida em Lisboa em junho de 1971.
-
-É licenciada em Sociologia pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
-
-Ingressou no IEFP, I. P. em junho de 1996 e até janeiro de 2003 esteve destacada no Observatório do Emprego e Formação Profissional.
-
-Exerceu funções de Assessora do Secretário de Estado do Trabalho, entre janeiro de 2003 e fevereiro de 2005.
-
-Entre agosto de 2005 e julho de 2009, foi técnica do Departamento de Emprego do IEFP, I. P., com funções de assessoria ao Diretor, tendo sido responsável pela coordenação técnica do Fundo Europeu de Ajustamento à Globalização.
-
-Entre agosto de 2009 e dezembro de 2012, foi Coordenadora do Núcleo de Apoio à Gestão e de Articulação de Programas Nacionais e Comunitários no IEFP, I. P.
-
-Foi técnica superior no Núcleo de Sistemas e Apoio à Gestão do Departamento de Emprego entre dezembro de 2012 e junho de 2015, destacando-se a colaboração nos trabalhos de programação do Programa Operacional Inclusão Social e Emprego.
-
-Desempenha, desde junho de 2015, funções de Diretora de Serviços de Orientação e Colocação no IEFP. I. P., sendo essa direção de serviços responsável pelas orientações técnicas e procedimentos para o funcionamento e atuação dos centros de emprego e pelas metodologias de intervenção junto dos candidatos a emprego e dos empregadores, bem como de metodologias específicas, como a Garantia Jovem. É Coordenadora Nacional Adjunta da Rede EURES Portugal.
-
-José Paulo Borda d’Água Meneses Luís
-
-Nascido a 27 de junho de 1973, é licenciado em Organização e Gestão de Empresas.
-
-Ingressou no Instituto do Emprego e Formação Profissional, I. P. (IEFP) em janeiro de 2001, como Técnico Superior de Emprego na Delegação Regional de Lisboa e Vale do Tejo - Direção de Serviços de Emprego e Formação Profissional.
-
-Em fevereiro de 2007, passou a desempenhar funções no Centro de Emprego e Formação Profissional de Setúbal.
-
-Desde abril de 2010, tem exercido diversos cargos de direção, destacando-se: Chefe de Serviços do Centro de Emprego do Barreiro.
-
-Chefe da Divisão de Emprego na Direção de Serviços de Emprego e Formação Profissional dos Serviços de Coordenação da Delegação Regional de Lisboa e Vale do Tejo (setembro de 2010 a novembro de 2012).
-
-Diretor da Direção de Serviços de Orientação e Colocação no Departamento de Emprego (novembro de 2012 a junho de 2015).
-
-Diretor do Centro de Emprego de Loures-Odivelas (outubro de 2015 a fevereiro de 2016).
-
-Diretor do Centro de Emprego e Formação Profissional de Setúbal (fevereiro de 2016 a março de 2025).
-
-Desde março de 2025 a 30 de setembro de 2026, exerceu funções de Diretor da Direção de Serviços de Promoção de Emprego no Departamento de Emprego.
-
-Regina Maria Dinis Araújo
-
-Data de nascimento: 23 de janeiro de 1977.
-
-Habilitações literárias e formação profissional relevante:
-
-Licenciatura em Linguística, pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa (2000);
-
-Pós-graduação em Comunicação Estratégica, pela Faculdade de Ciências Humanas da Universidade Católica Portuguesa (2024);
-
-Conclusão do Programa de Capacitação Avançada para a Preparação de Futuros Líderes, do Instituto Nacional de Administração (INA, I. P.), em 2023;
-
-Possui ainda formação nas áreas da comunicação institucional, tendências e criatividade, comunicação estratégica, planeamento de campanhas, pensamento estratégico, inteligência emocional, redes sociais, inteligência artificial, gestão de conflitos e trabalho em equipa.
-
-Experiência Profissional:
-
-Técnica superior do Instituto do Emprego e da Formação Profissional, I. P. (IEFP, I. P.), desde 1 de agosto de 2023, integrando o Gabinete de Comunicação e Relações Externas;
-
-Responsável editorial e coordenadora da revista Dirigir & Formar, competindo-lhe o planeamento e a coordenação editorial, a criação de conteúdos, a organização dos eventos associados à revista e o apoio à realização de eventos institucionais;
-
-Entre novembro de 2017 e julho de 2023, exerceu funções de técnica superior na Direção de Comunicação da Agência para a Modernização Administrativa, I. P. (AMA, I. P.), na Equipa de Conteúdos;
-
-Entre setembro de 2008 e outubro de 2017, desempenhou funções de técnica superior no Instituto da Segurança Social, I. P., no Setor de Análise e Gestão do Conhecimento do Departamento de Prestações e Contribuições.
-
-Nuno Filipe Ferreira Félix
-
-Data de Nascimento: 28/10/1975.
-
-Habilitações Académicas:
+[…]
 
 30/04/2001 - Mestrado em Psicologia Social e Organizacional, especialidade em Cognição Social, no Instituto Superior das Ciências do Trabalho e da Empresa (ISCTE);
 
@@ -216,7 +152,7 @@ Outros elementos relevantes/grupos de trabalho:
 
 Em representação do IEFP, integra a equipa dinamizadora da Rede da Sustentabilidade do MTSSS, desde 2014, elemento de contacto com a Equipa Segregada de Controlo Interno (ESCI) da Estrutura de Missão Recuperar Portugal (EMRP), nas questões relacionadas com reclamações e denúncias, desde 2024, fez parte da Comissão Executiva do Programa “Administração Eletrónica e Interoperabilidade Semântica” (PAEIS) - Torre do Tombo (de 2017 a 2020), integrou o Conselho Consultivo da “Carta Portuguesa para a Diversidade” (2017 a 2018), representante do IEFP no grupo de trabalho sobre a Ética nas Organizações (NP 4460) - Comissão Técnica de Ética nas Organizações - CT 165 (Perito Nacional) - ano de 2015 a 2017 e Ponto Focal do Ministério na Rede Interministerial de Modernização Administrativa (RIMA) - 2014.
 
-Sandra Isabel Justo Cardoso
+[nome]
 
 Habilitações académicas:
 
@@ -252,9 +188,9 @@ Outras atividades relevantes:
 
 No quadriénio de 2006-2009, foi membro representante do IEFP, I. P., na Comissão de Segurança e Saúde no Trabalho da Delegação Regional do Norte.
 
-Sandra Maria da Silva Alves
+[nome]
 
-Nascida em 6 de novembro de 1974.
+Nascida em [data].
 
 Licenciada em Organização e Gestão de Empresas, pelo Instituto Superior das Ciências do Trabalho e da Empresa (ISCTE), pós-graduada em Contabilidade, Finanças Públicas e Gestão Orçamental, pelo Instituto para o Desenvolvimento e Estudos Económicos, Financeiros e Empresariais (ISEG/IDEFE) da Universidade Técnica de Lisboa e detém Curso de Formação em Gestão Pública (FORGEP) e Curso de Especialização em Compras e Contratação Pública, desenvolvido pelo Comité de Estudos e Auditoria em Contratação Pública (CEACP).
 
@@ -272,7 +208,7 @@ Em junho de 2015, é nomeada para o cargo de Diretora de Serviços da Direção 
 
 Em setembro de 2019, integra a direção do projeto que tem por objetivo a implementação de novo sistema de gestão de informação integrado nas áreas administrativa, financeira e orçamental do IEFP, I. P. e a implementação do novo referencial contabilístico SNC-AP (Sistema de normalização contabilística da Administração Pública) que entrou em produção em janeiro/2021, denominado sifGO (sistema de informação financeira e gestão orçamental). A comissão de serviços no cargo de Diretora de Serviços de Gestão Administrativa e Financeira do Departamento de Planeamento, Gestão e Controlo é renovada, sucessivamente, por períodos de 3 anos em 2018, em 2021 e em 2024, sendo o cargo que exerceu até 30 de setembro de 2026.
 
-Alexandre Filipe Silva Henriques
+[nome]
 
 Foi Chefe de Equipa de Projeto no IEFP, I. P., onde desenvolveu trabalho nas áreas da experiência do cidadão e das entidades, modernização e transformação dos serviços e implementação de soluções CRM.
 
@@ -280,11 +216,11 @@ Anteriormente, exerceu funções como Técnico Especialista na Agência para a M
 
 Passou também pela Secretaria-Geral da Presidência do Conselho de Ministros e pela Universidade de Coimbra, com funções nas áreas do planeamento, contratação pública, gestão financeira e simplificação administrativa.
 
-É mestre em Administração Pública e licenciado em Sociologia pela Universidade de Coimbra, tendo complementado a sua formação com o xBA - Xponential Business Administration, da NOVA SBE, e formação em Design Thinking for Business Innovation, da Católica Lisbon Business School.
+É mestre em Administração Pública e licenciado em Sociologia pela Universidade de Coimbra, tendo complementado a sua formação com o xBA - Xponential Business Administration, da NOVA SBE, e formação em Design Thinking for Business Innovation, da [nome] Business School.
 
-Célia Maria Gomes Roque
+[nome]
 
-Nascida a 8 de abril de 1973.
+Nascida a [data].
 
 Técnica Superior dos Quadros de Pessoal do IEFP, I. P. com 30 anos de serviço. Mestre em Ciências de Dados pelo IPL - Instituto Politécnico de Leiria.
 
@@ -292,7 +228,7 @@ Mestre em Administração e Políticas Públicas pelo ISCTE - Instituto Superior
 
 Licenciada em Economia pelo Instituto Superior de Gestão (ISEG - Lisboa). Concluiu o curso de Formação em Gestão Pública - FORGEP, pelo INA.
 
-Frequentou diversas ações de formação no âmbito da Gestão de Recursos Humanos, Gestão de Equipas, Gestão da Mudança, Motivação e Liderança, Coaching, Ética Organizacional na Administração Pública, Desafios do Teletrabalho para Dirigentes e Trabalhadores, Gestão da Mudança na Administração Pública, Inteligência Emocional, Lei geral do Trabalhador em Funções Públicas, Avaliação de Desempenho na Administração Pública (SIADAP), Regulamento Geral de Proteção de Dados, Cibersegurança, RPA - Robotic Process Automation, Google Cloud Machine Learning European IT Certification, Excel avançado, Word avançado, PowerBI avançado, SharePoint& OneDrive, Big Data, entre muitas outras.
+Frequentou diversas ações de formação no âmbito da Gestão de Recursos Humanos, Gestão de Equipas, Gestão da Mudança, Motivação e Liderança, Coaching, Ética Organizacional na Administração Pública, Desafios do Teletrabalho para Dirigentes e Trabalhadores, Gestão da Mudança na Administração Pública, Inteligência Emocional, Lei geral do Trabalhador em Funções Públicas, Avaliação de Desempenho na Administração Pública (SIADAP), Regulamento Geral de Proteção de Dados, Cibersegurança, RPA - [nome], Google Cloud Machine Learning European IT Certification, Excel avançado, Word avançado, PowerBI avançado, SharePoint& OneDrive, Big Data, entre muitas outras.
 
 Exerceu funções de Coordenadora do Núcleo de Planeamento e Gestão Orçamental dos Serviços Centrais do IEFP de novembro 2024 a setembro de 2026.
 
@@ -320,9 +256,9 @@ Tem sido Orientadora de Estágios de ingresso no IEFP, I. P., para Técnicos Sup
 
 Tem sido oradora em diversos seminários sobre temas como o mercado de trabalho e inovação.
 
-Rodrigo João de Oliveira de Campos Ramos
+[nome]
 
-Nascido a 10 de agosto de 1973.
+Nascido a [data].
 
 Habilitações académicas:
 
@@ -350,13 +286,13 @@ Entre 2003 e 2012, exerceu funções de representação do IEFP, I. P., na const
 
 Entre 2000 e 2005, exerceu funções técnicas nos Núcleos de Novos Empreendimentos, de Estudos e Projetos e de Obras, da Direção de Serviços de Instalações do IEFP, I. P.
 
-Entre 1996 e 1999, exerceu o cargo de diretor de obras em vários empreendimentos, nas empresas Construtora de Santa Iria, Lda. e Arquicon Construtora, Lda.
+Entre 1996 e 1999, exerceu o cargo de diretor de obras em vários empreendimentos, nas empresas [nome] de Santa Iria, Lda. e [nome], Lda.
 
 Atividades de natureza social:
 
 Presidente do Conselho Fiscal do Comité Paralímpico de Portugal, desde abril de 2026 e foi Vice-Presidente da Casa do pessoal do IEFP, entre 2014 e 2020.
 
-Miguel Correia de Brito
+[nome]
 
 Concluiu o curso de Arquitetura na Universidade Lusíada em 2001, iniciando a sua trajetória profissional no atelier Percurso, CRL, onde colaborou em projetos de habitação, equipamentos sociais e industriais, concursos de ideias e planos estratégicos municipais.
 
@@ -364,7 +300,7 @@ Concluiu o curso de Arquitetura na Universidade Lusíada em 2001, iniciando a su
 
 Ingressou na Câmara Municipal de Lisboa (CML) em 2002, na área do Planeamento e Gestão Urbanística, onde desempenhou diversas funções técnicas e de coordenação.
 
-Em 2009, foi convidado pela Vereadora Helena Roseta para exercer funções de assessor técnico e, posteriormente, coordenar a concretização da Estratégia dos Bairros e Zonas de Intervenção Prioritária de Lisboa, no âmbito do Programa Local de Habitação.
+Em 2009, foi convidado pela Vereadora [nome] para exercer funções de assessor técnico e, posteriormente, coordenar a concretização da Estratégia dos Bairros e Zonas de Intervenção Prioritária de Lisboa, no âmbito do Programa Local de Habitação.
 
 Coordenou também o Gabinete de Apoio aos Bairros de Intervenção Prioritária Ex-SAAL e Autoconstrução e, por Lisboa, o projeto USER - Changes and Conflicts in the Use of Public Space, integrado no programa europeu URBACT II.
 
@@ -380,9 +316,9 @@ Em junho de 2024 inicia funções como Diretor de Serviços de Instalações no 
 
 No âmbito das suas funções no IEFP, I. P., assegurou a gestão e concretização de investimentos estratégicos financiados pelo Plano de Recuperação e Resiliência (PRR), designadamente no Investimento RE-C06-i01 - Modernização da oferta e dos estabelecimentos de ensino e da formação profissional, assegurando a intervenção ao nível das empreitadas de construção, reabilitação e modernização das infraestruturas destinadas à formação profissional.
 
-Pedro Nuno Pereira de Pinto Alberto
+[nome]
 
-Data de nascimento: 18 de janeiro de 1977.
+Data de nascimento: [data].
 
 Formação académica e profissional:
 
@@ -402,11 +338,11 @@ Jurista do Instituto do Emprego e Formação Profissional, IP, com funções no 
 
 Advogado Estagiário na Sociedade de Advogados PLMJ & Associados e Advogado inscrito no Conselho Distrital de Lisboa da Ordem dos Advogados (2001 a 2005).
 
-Pedro Elói da Silva Freitas
+[nome]
 
 I - Dados pessoais:
 
-Data de Nascimento: 15 de outubro de 1989.
+Data de Nascimento: [data].
 
 Naturalidade: Felgueiras.
 

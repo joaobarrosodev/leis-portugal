@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:272199:por
 title: Decreto-Lei n.º 33513
 short_title: null
-summary: Concede uma pensão mensal a D. Clotilde do Carmo Pacheco, D. Maria do Carmo Pacheco, D. Maria José Pacheco e D Maria
-  dos Anjos Pacheco, irmãs do engenheiro Duarte Pacheco
+summary: Concede uma pensão mensal a D. [nome], D. [nome], D. [nome] e D [nome], irmãs do engenheiro Duarte Pacheco
 jurisdiction: portugal
 territory: null
 document_type: decreto-lei
@@ -104,9 +103,9 @@ Considerando que uma das formas de o Govêrno dar testemunho de reconhecimento n
 
 Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
 
-Artigo 1.º É concedida a D. Clotilde do Carmo Pacheco, D. Maria do Carmo Pacheco, D. Maria José Pacheco e D. Maria dos Anjos Pacheco, irmãs do engenheiro Duarte Pacheco, a pensão mensal de 5.000$. Esta pensão será reduzida de 1/8 por falecimento de qualquer das beneficiárias.
+Artigo 1.º É concedida a D. [nome], D. [nome], D. [nome] e D. [nome], irmãs do engenheiro Duarte Pacheco, a pensão mensal de 5.000$. Esta pensão será reduzida de 1/8 por falecimento de qualquer das beneficiárias.
 
-Art. 2.º A pensão concedida pelo presente decreto-lei será abonada na sua totalidade a D. Clotilde do Carmo Pacheco, que a distribuïrá segundo as necessidades das beneficiárias.
+Art. 2.º A pensão concedida pelo presente decreto-lei será abonada na sua totalidade a D. [nome], que a distribuïrá segundo as necessidades das beneficiárias.
 
 § único. No caso de morte ou inhabilidade da primeira beneficiária suceder-lhe-á no encargo referido no corpo dêste artigo a segunda e por morte ou inhabilidade desta será então a pensão distribuída igualmente pelas restantes beneficiárias, tendo em atenção o disposto na parte final do artigo 1.º do presente diploma.
 

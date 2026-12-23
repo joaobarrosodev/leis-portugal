@@ -4,8 +4,7 @@ id: pt:dre:2554939:por
 title: Deliberação n.º 2119/2013
 short_title: null
 summary: 'Celebrados contratos de trabalho em funções públicas por tempo indeterminado com os/as seguintes trabalhadores/as:
-  Elisabete Lucrécia Mendes Fonseca, Susana Isabel Rodrigues Pinto Pereira Ribeiro, Catarina Alexandra da Silva Almeida, Clara
-  Isabel Marques Costa Ramos Abreu, Helena Maria Pereira Almeida Sales, Carina Maria Mendes Simões'
+  [nome], [nome], [nome], [nome], [nome], [nome]'
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

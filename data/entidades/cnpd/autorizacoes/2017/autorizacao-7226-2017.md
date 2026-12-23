@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107129
 title: Autorização da CNPD n.º 7226/2017
 short_title: null
-summary: 'Ana Sofia Medeiros Esteireiro — Finalidade: Investigação clínica'
+summary: '[nome] — Finalidade: Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Sofia Medeiros Esteireiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 7226 12017
 I. Pedido
-Ana Sofia Medeiros Esteireiro notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção denominado "Relação entre o tipo de parto e aleitamento materno exclusivo".
 A responsável declarou que os participantes não serão identificados por um código criado especialmente para este estudo, mas pelo nome.
 As categorias de dados que a responsável pretende recolher são as seguintes: idade/data de nascimento; dados antropométricos; dados da história clínica; dados de medicamentação prévia e concomitante.
@@ -128,7 +128,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n.º 9800/2017 | 2v.
 condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Sofia Medeiros Esteireiro;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo clínico sem intervenção denominado "Relação entre o tipo de parto e aleitamento materno exclusivo";
 Categoria de Dados pessoais tratados: código de participante; idade/data de nascimento;
 dados antropométricos; dados da história clínica; dados de medicamentação prévia e concomitante;

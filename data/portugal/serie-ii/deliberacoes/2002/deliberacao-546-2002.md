@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Deliberação n.º 546/2002. - Por deliberação de 15 de Março de 2002 do conselho de administração do Instituto Marítimo-Portuário:
 
-Maria de Lurdes Ferreira Cerqueira - nomeada, precedendo concurso, assistente administrativa principal da carreira de assistente administrativo do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, assistente administrativa principal da carreira de assistente administrativo do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-António Manuel da Silva Contente - nomeado, precedendo concurso, assistente administrativo principal da carreira de assistente administrativo do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, assistente administrativo principal da carreira de assistente administrativo do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria Joana do Amaral da Silva Sanches - nomeada, precedendo concurso, assistente administrativa principal da carreira de assistente administrativo do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, assistente administrativa principal da carreira de assistente administrativo do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria Emília Borges Gonçalves Teixeira - nomeada, precedendo concurso, assistente administrativa principal da carreira de assistente administrativo do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, assistente administrativa principal da carreira de assistente administrativo do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Daniel Alberto Lopes Pereira de Melo - nomeado, precedendo concurso, assistente administrativo principal da carreira de assistente administrativo do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, assistente administrativo principal da carreira de assistente administrativo do quadro especial transitório constante do anexo I aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

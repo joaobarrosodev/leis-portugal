@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 187/2006 - AP. - Por despacho da Secretária de Estado Adjunta e da Saúde de 24 de Novembro de 2005:
 
-Rui Alexandre Henriques de Abreu, assistente administrativo, do quadro de pessoal do Hospital de Dona Estefânia - autorizada a licença sem vencimento por um ano, ao abrigo do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1999-544615), de 11 de Agosto, com início em 24 de Novembro de 2005.
+[nome], assistente administrativo, do quadro de pessoal do Hospital de Dona Estefânia - autorizada a licença sem vencimento por um ano, ao abrigo do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1999-544615), de 11 de Agosto, com início em 24 de Novembro de 2005.
 
 13 de Dezembro de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

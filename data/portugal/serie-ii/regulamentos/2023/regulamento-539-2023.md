@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -451,7 +453,7 @@ g) Rua Nova da Igreja.
 
 É proibido circular a velocidade superior a 40 km/h nas seguintes vias:
 
-a) Rua da Saudade, entre o cruzamento da Rua das Almas e a Rua 1.º Barão da Fonte Bela;
+a) Rua da Saudade, entre o cruzamento da Rua das Almas e a Rua 1.º [nome];
 
 b) Rua das Giestas;
 
@@ -471,7 +473,7 @@ a) Rua 24 de Agosto;
 
 b) Rua Dr. Dinis Moreira da Mota;
 
-c) Rua 1.º Barão da Fonte Bela;
+c) Rua 1.º [nome];
 
 d) Rua Padre José Manuel Pereira;
 
@@ -483,17 +485,17 @@ g) Caminho do Cascalho;
 
 h) Caminho da Cancela;
 
-i) Estrada Regional N.º 3 - 1.ª;
+i) Estrada [morada] - 1.ª;
 
 j) Avenida da Paz, com exceção do cruzamento com o Largo do Trabalhador;
 
-k) Rua da Saudade, com exceção do cruzamento com a Rua 1.º Barão da Fonte Bela e Rua das Giestas;
+k) Rua da Saudade, com exceção do cruzamento com a Rua 1.º [nome];
 
-l) Rua das Giestas, com exceção do entroncamento com a Estrada Regional N.º 3 - 1.ª;
+l) Rua das Giestas, com exceção do entroncamento com a Estrada [morada] - 1.ª;
 
 m) Caminho do Arco, com exceção do cruzamento com a Rua da Lomba e Caminho do Areeiro e da Furna;
 
-n) Rua Maria do Céu, com exceção do cruzamento com a Canada do Diogo de Baixo e Rua do Cemitério (Calhetas) e do entroncamento com a Rua 24 de Agosto.
+n) Rua Maria do Céu, com exceção do cruzamento com a [nome] (Calhetas) e do entroncamento com a Rua 24 de Agosto.
 
 2 - As seguintes vias têm prioridade sobre as outras aqui indicadas:
 
@@ -551,7 +553,7 @@ b) 1.ª Travessa das Escadinhas;
 
 a) Avenida da Paz, no troço compreendido entre o Largo do Trabalhador e a Rua Padre António Furtado Mendonça;
 
-b) Rua 1.º Barão da Fonte Bela;
+b) Rua 1.º [nome];
 
 c) Rua dos Prazeres, no troço compreendido entre a Rua Padre José Manuel Pereira e a Rua Augusta;
 
@@ -607,7 +609,7 @@ e) Rua Manuel Moniz.
 
 a) Rua dos Prazeres, desde o número de polícia 38 até ao cruzamento com a Rua Augusta;
 
-b) Rua 1.º Barão de Fonte Bela, entre os números de Polícia 67 a 53 e 5 a 1;
+b) Rua 1.º [nome], entre os números de Polícia 67 a 53 e 5 a 1;
 
 c) Rua da Lomba, troço compreendido entre a Rua João Luís Pacheco da Câmara e a Rua da Magnólia;
 
@@ -671,7 +673,7 @@ a) No Parque Amigos do Pico da Pedra, junto à Casa Funerária;
 
 b) Na Canada dos Caracóis;
 
-c) No Campo de Jogos José da Silva Calisto;
+c) No Campo de Jogos [nome];
 
 d) Na Rua 24 de Agosto.
 
@@ -679,13 +681,13 @@ d) Na Rua 24 de Agosto.
 
 ###### Artigo 1.º — Limitação de velocidade
 
-É proibido circular a velocidade superior a 40 km/h, na Estrada Regional N.º 1 - 1.ª, no troço compreendido entre a Escola Profissional da Ribeira Grande e o Bairro de S. Sebastião e Canada da Meca.
+É proibido circular a velocidade superior a 40 km/h, na Estrada [morada] - 1.ª, no troço compreendido entre a Escola Profissional da Ribeira Grande e o Bairro de S. Sebastião e Canada da Meca.
 
 ###### Artigo 2.º — Prioridade
 
 1 - As vias seguintes têm prioridade sobre as que com elas cruzam e convergem:
 
-a) Estrada Regional N.º 1 - 1.ª (Santana);
+a) Estrada [morada] - 1.ª (Santana);
 
 b) Rua Nossa Senhora de Fátima;
 
@@ -703,13 +705,13 @@ h) Rua de Belém;
 
 i) Largo de S. Sebastião;
 
-j) Estrada Regional N.º 1 - 1.ª (Calhetas);
+j) Estrada [morada] - 1.ª (Calhetas);
 
 k) Rua do Rosário;
 
 l) Aforamento da Cruz;
 
-m) Estrada Regional N.º 3 - 1.ª (Estrada da Ribeira Grande);
+m) Estrada [morada] - 1.ª (Estrada da Ribeira Grande);
 
 n) Avenida da Autonomia;
 
@@ -727,7 +729,7 @@ t) Avenida Filarmónica Progresso do Norte (Variante a Rabo de Peixe).
 
 2 - As seguintes vias têm prioridade sobre as outras aqui indicadas:
 
-a) Avenida D. Paulo José Tavares tem prioridade sobre a Canada do Sr. Torres, sobre a Travessa do Cemitério e sobre o Largo de S. Sebastião;
+a) Avenida D. Paulo José Tavares tem prioridade sobre a Canada do Sr. [nome], sobre a Travessa do Cemitério e sobre o Largo de S. Sebastião;
 
 b) Rua de S. Sebastião tem prioridade sobre a Travessa de São Sebastião;
 
@@ -787,7 +789,7 @@ e) Rua do Porto (troço compreendido entre a Rua dos Barcos e o fim da via), exc
 
 2 - É proibida a circulação rodoviária nas seguintes vias, exceto para moradores.
 
-a) Rua do Galego (troço compreendido entre a Rua dos Labões e Largo 1.º de Dezembro);
+a) Rua do Galego (troço compreendido entre a Rua [morada].º de Dezembro);
 
 b) Rua da Faveca;
 
@@ -863,7 +865,7 @@ f) Rua Nova da Fonte, no troço compreendido entre a Rua de Belém e a Rua da Fo
 
 g) Travessa de São Sebastião;
 
-h) Canada do Sr. Torres;
+h) Canada do Sr. [nome];
 
 i) Rua Irmãs Criaditas dos Pobres.
 
@@ -871,7 +873,7 @@ i) Rua Irmãs Criaditas dos Pobres.
 
 a) Rua da Cancela, no troço compreendido entre a Rua Dr. Francisco Sá Carneiro e a Rua Padre João Jacinto de Sousa;
 
-b) Rua Gonçalo Velho, no troço compreendido entre a Rua de Belém e a Avenida dos Combatentes do Ultramar (exceto para o acesso à carpintaria de Artur Oliveira e moradores);
+b) Rua Gonçalo Velho, no troço compreendido entre a Rua de Belém e a Avenida dos Combatentes do Ultramar (exceto para o acesso à carpintaria de [nome] e moradores);
 
 c) Rua da Cruz;
 
@@ -1195,7 +1197,7 @@ c) Rua Direita de Cima, entre a Rua da Quietação e a Rua da Saudade, exceto tr
 
 d) Rua Direita de Baixo entre a Travessa Bernardo Manuel Silveira Estrela e o Largo de S. Pedro, exceto transportes coletivos de passageiros, havendo para o efeito semáforos que detetam a descida de veículos em sentido contrário;
 
-e) Canada do Jacinto Vendeiro.
+e) [nome].
 
 3 - Na Rua Padre António Sousa Rocha, o trânsito far-se-á com entrada pelo lado Sul (Rua Engenheiro Arantes de Oliveira) e saída para Nascente (Alameda 29 de Junho).
 
@@ -1259,7 +1261,7 @@ m) Rua Mourato, com exceção de transportes coletivos de passageiros;
 
 n) Rua do Saco;
 
-o) Canada Jacinto Vendeiro
+o) [nome]
 
 2 - É proibido o trânsito de gado na zona urbana.
 
@@ -1357,7 +1359,7 @@ c) Rua dos Apóstolos sobre o arruamento que faz ligação à Rua Padre Luís da
 
 d) Rua Padre Luís da Silva Cabral sobre o arruamento que faz ligação à Rua dos Apóstolos;
 
-e) Rua Antero de Quental sobre as Ruas Ângelo Pacheco Alfinete, Faustino Teixeira de Lima, Padre Luís da Silva Cabral e Dr. Lucindo Machado;
+e) Rua Antero de Quental sobre as Ruas Ângelo Pacheco Alfinete, [nome], [nome]. [nome];
 
 f) Rua Faustino Teixeira Lima sobre a Rua Maria Germana R. Pereira;
 
@@ -1367,13 +1369,13 @@ h) Rua Dr. Lucindo Machado sobre a Rua Ezequiel Moreira da Silva,
 
 i) Rua Dr. Jorge Gambôa sobre a Rua Dr. Edmundo Machado Oliveira;
 
-j) Rua Manuel Joaquim Costa Leite sobre as Ruas Cidade de Laval, Dr. Manuel Barbosa e Dr. Jorge Gambôa;
+j) Rua Manuel Joaquim Costa Leite sobre as Ruas Cidade de Laval, Dr. [nome]. [nome];
 
 k) Rua Cidade de Laval sobre a Rua Dr. Jorge Gambôa;
 
-l) Alameda 29 de Junho sobre a Rua Manuel Joaquim Costa Leite e Rua Cidade de Laval;
+l) Alameda 29 de Junho sobre a Rua Manuel [nome] Cidade de Laval;
 
-m) Rua Ezequiel Moreira da Silva sobre as Ruas Dr. Jorge Gambôa, Edmundo Machado de Oliveira, Cidade de Laval e Manuel Joaquim Costa Leite;
+m) Rua Ezequiel Moreira da Silva sobre as Ruas Dr. Jorge Gambôa, [nome], Cidade de [nome];
 
 n) Rua Dr. Joaquim Sampaio Rodrigues sobre a 1.ª Travessa Dr. Joaquim Sampaio Rodrigues;
 
@@ -1453,7 +1455,7 @@ e) Rua Dr. Oliveira San-Bento, entre a entrada para o Hiper Modelo e a Rua do Es
 
 Nos seguintes cruzamentos o trânsito é regulado por sinalização luminosa:
 
-a) Cruzamento formado pelas Ruas de São Francisco, Oliveira San-Bento e Nossa Senhora do Vencimento;
+a) Cruzamento formado pelas Ruas de São Francisco, [nome] Senhora do Vencimento;
 
 b) Cruzamento formado pelas Ruas do Estrela e Infante D. Henrique;
 
@@ -1473,7 +1475,7 @@ d) Travessa da Rua do Berquó.
 
 ###### Artigo 7.º — Outras restrições à circulação
 
-1 - É proibida a circulação de veículos pesados, exceto para cargas e descargas na Estrada Regional N.º 1 - 1.ª
+1 - É proibida a circulação de veículos pesados, exceto para cargas e descargas na Estrada [morada] - 1.ª
 
 2 - É proibida a circulação de tratores, máquinas agrícolas e de motocultivadores nas Ruas de S. Francisco e Nossa Senhora da Conceição.
 
@@ -1507,7 +1509,7 @@ a) Parte sul do Parque da Rua Dr. Oliveira San-Bento;
 
 b) Parque da Rua do Estrela, com entrada de viaturas feita pela Rua da Feira (Antigo Mercado do Gado) e pela Rua do Estrela;
 
-c) Parque da Rua do Ouvidor, junto ao estabelecimento da PSP, com entrada pelas Ruas do Ouvidor e Vigário Matias;
+c) Parque da Rua do Ouvidor, junto ao estabelecimento da PSP, com entrada pelas Ruas do [nome];
 
 d) Parque da Rua Antero de Quental (em frente ao Restaurante Encostas do Mar).
 
@@ -1539,7 +1541,7 @@ d) Rua do Passal;
 
 e) Rua do Rosário;
 
-f) Estrada Regional N.º 1 - 1.ª (R. Grande - Ribeirinha);
+f) Estrada [morada] - 1.ª (R. Grande - Ribeirinha);
 
 g) Rua do Estrela;
 
@@ -1637,7 +1639,7 @@ d) Rua Sousa e Silva;
 
 e) Rua Medeiros Correia;
 
-f) Rua Nova, entre a Rua Cónego Cristiano Jesus Borges e as Instalações Industriais do Sr. Alfredo Vieira;
+f) Rua Nova, entre a Rua Cónego Cristiano Jesus Borges e as Instalações Industriais do Sr. [nome];
 
 g) 1.ª e 2.ª Travessa de Santa Luzia;
 
@@ -1659,7 +1661,7 @@ c) Rua Eduíno Rocha;
 
 d) Rua East Providence (no troço compreendido entre a Rua Sousa e Silva e a Travessa do Aresta);
 
-e) Rua da Praça, entre o Largo Hintze Ribeiro e a Rua Sousa e Silva e entre o Largo de Santo André e o entroncamento localizado em frente ao Minimercado Correia;
+e) Rua da Praça, entre o Largo Hintze Ribeiro e a Rua Sousa e Silva e entre o Largo de Santo André e o entroncamento localizado em frente ao [nome];
 
 f) Travessa Dr. Gaspar Frutuoso;
 
@@ -1691,7 +1693,7 @@ c) Rua Frei Agostinho Mont'Alverne;
 
 d) Rua das Freiras;
 
-e) Rua da Praça, entre a Travessa do Aresta e o Minimercado Correia;
+e) Rua da Praça, entre a Travessa do Aresta e o [nome];
 
 f) Rua East Providence (no troço compreendido entre a Rua Sousa e Silva e o largo localizado por detrás do edifício dos Paços do Concelho);
 
@@ -1731,9 +1733,9 @@ i) Rua Nova até ao n.º de Polícia 18.
 
 ###### Artigo 7.º — Outras restrições à circulação
 
-1 - É proibida a circulação de veículos pesados, exceto para cargas e descargas na Estrada Regional N.º 1 - 1.ª
+1 - É proibida a circulação de veículos pesados, exceto para cargas e descargas na Estrada [morada] - 1.ª
 
-2 - É proibida a circulação de tratores e máquinas agrícolas e de motocultivadores na Rua El-Rei D. Carlos I e Largo 5 de Outubro.
+2 - É proibida a circulação de tratores e máquinas agrícolas e de motocultivadores na Rua [morada] de Outubro.
 
 3 - É proibido o trânsito de gado na zona urbana.
 
@@ -1747,7 +1749,7 @@ i) Rua Nova até ao n.º de Polícia 18.
 
 3 - Na Rua ao lado do Cemitério, o estacionamento é proibido no sentido Norte/Sul.
 
-4 - Na Rua Mestre José Dâmaso, o estacionamento é proibido no sentido Norte /Sul, desde a moradia n.º 3 até ao entroncamento com a Estrada Regional N.º 1 - 1.ª
+4 - Na Rua Mestre José Dâmaso, o estacionamento é proibido no sentido Norte /Sul, desde a moradia n.º 3 até ao entroncamento com a Estrada [morada] - 1.ª
 
 5 - Na Rua do Botelho o estacionamento é proibido, das 19:00h às 08:00h, exceto para moradores.
 
@@ -1801,7 +1803,7 @@ s) Largo East Providence.
 
 ###### Artigo 1.º — Limite de velocidade
 
-É proibido circular a velocidade superior a 40 km/h em todas as vias da freguesia, exceto no Caminho das Gramas de Baixo no acesso à tufeira da empresa Herdeiros de Agostinho Ferreira de Medeiros, Lda. onde o limite máximo de velocidade nos dois sentidos são de 20km/h.
+É proibido circular a velocidade superior a 40 km/h em todas as vias da freguesia, exceto no Caminho das Gramas de Baixo no acesso à tufeira da empresa Herdeiros de [nome], Lda. onde o limite máximo de velocidade nos dois sentidos são de 20km/h.
 
 ###### Artigo 2.º — Prioridade
 
@@ -1827,7 +1829,7 @@ a) Rua Marechal Carmona (Rua das Covas);
 
 b) Rua do Jogo, exceto parque, 2.ª Travessa da Rua do Jogo e pesados que se dirijam à oficina;
 
-c) Rua dos Moinhos 1.ª Parte.
+c) Rua [morada].ª Parte.
 
 3 - É proibida a circulação no sentido Sul/Norte nas seguintes vias:
 
@@ -1835,7 +1837,7 @@ a) Rua da Afrizada.
 
 4 - É proibida a circulação no sentido Nascente/Poente nas seguintes vias:
 
-a) Rua Direita 1.ª Parte, desde o número de polícia 21 até à Farmácia.
+a) Rua [morada].ª Parte, desde o número de polícia 21 até à Farmácia.
 
 ###### Artigo 5.º — Sinalização luminosa
 
@@ -1851,7 +1853,7 @@ b) 1.ª Travessa Rua do Jogo;
 
 c) 2.ª Travessa Rua do Jogo;
 
-d) 1.ª Travessa da Rua Direita 1.ª Parte;
+d) 1.ª Travessa [morada].ª Parte;
 
 e) Largo do Galo;
 
@@ -1911,7 +1913,7 @@ j) Na Avenida Fulgêncio Ferreira Marques;
 
 k) Rua do Jogo, ao lado do Parque Infantil;
 
-l) Estrada Regional 1 - 1.ª em frente ao Campo de Futebol;
+l) Estrada [morada] - 1.ª em frente ao Campo de Futebol;
 
 m) Na Canada dos Cabeceiros.
 
@@ -1955,7 +1957,7 @@ j) Rua Nova.
 
 a) Rua Nossa Senhora do Carmo;
 
-b) Rua Amâncio Machado Faria e Maia;
+b) Rua Amâncio [nome];
 
 c) Canada Nova.
 
@@ -1977,7 +1979,7 @@ A Rua Nossa Senhora da Graça não tem saída.
 
 a) Rua Nossa Senhora do Carmo;
 
-b) Rua Amâncio Machado Faria e Maia;
+b) Rua Amâncio [nome];
 
 c) Canada Nova;
 
@@ -2095,7 +2097,7 @@ São estabelecidos os seguintes parques de estacionamentos:
 
 a) Na zona delimitada na Canada do Pico;
 
-b) Junto à Estrada Regional N.º 1 - 1.ª;
+b) Junto à Estrada [morada] - 1.ª;
 
 c) Parque Rua da Igreja, em frente ao coreto.
 
@@ -2109,19 +2111,19 @@ c) Parque Rua da Igreja, em frente ao coreto.
 
 1 - As vias seguintes têm prioridade sobre as que com elas cruzam e convergem:
 
-a) Estrada Regional N.º 1 - 1.ª (Maia);
+a) Estrada [morada] - 1.ª (Maia);
 
 b) Rua do Rosário;
 
-c) Estrada Regional N.º 1 - 1.ª (Lombinha da Maia).
+c) Estrada [morada] - 1.ª (Lombinha da Maia).
 
 2 - As seguintes vias têm prioridade sobre as outras aqui indicadas:
 
-a) Rua Cónego Afonso da Costa Pereira sobre as Ruas Cidade de Hull e Comendador Jaime Hintze;
+a) Rua Cónego Afonso da Costa Pereira sobre as Ruas Cidade de [nome];
 
 b) Rua Comendador Jaime Hintze sobre a Rua Dr. Alick Pavão;
 
-c) Rua José da Costa Rita sobre as Ruas de Melo Nunes e Comendador Jaime Hintze;
+c) Rua José da Costa Rita sobre as Ruas de [nome];
 
 d) Rua de Melo Nunes sobre as Ruas da Boa Vista, Foral do Visconde e Sacadura Cabral;
 
@@ -2141,17 +2143,17 @@ k) Rua de Santa Catarina sobre a 4.ª Travessa da Rua dos Foros, a Travessa do E
 
 l) Rua Manuel Jacinto da Ponte sobre o acesso ao Porto de Pesca e a 2.ª Travessa da Rua de Santa Catarina;
 
-m) Caminho da Gorreana de Cima sobre o Caminho da Travessa da Gorreana e a Rua do Outeiro (Gorreana de Baixo);
+m) Caminho da Gorreana de Cima sobre o Caminho da Travessa da Gorreana e a Rua do Outeiro ([nome] de Baixo);
 
-n) Rua do Outeiro (Gorreana de Baixo) sobre a Rua dos Catorze;
+n) Rua do Outeiro ([nome] de Baixo) sobre a Rua dos Catorze;
 
-o) Canada do João Nateiro ou Leite (Lombinha da Maia) sobre a Canada dos Dezoito;
+o) [nome] ou Leite (Lombinha da Maia) sobre a Canada dos Dezoito;
 
 p) Ramal da Lombinha da Maia sobre a Rua João Plácido de Medeiros;
 
 q) Rua João Plácido de Medeiros sobre a Rua da Canada;
 
-r) Rua dos Calços sobre o acesso da Estrada Regional N.º 1 - 1.ª à Rua dos Calços.
+r) Rua dos Calços sobre o acesso da Estrada [morada] - 1.ª à Rua dos Calços.
 
 ###### Artigo 3.º — Trânsito proibido
 
@@ -2165,7 +2167,7 @@ b) Travessa José Carvalho Carreiro, exceto moradores.
 
 1 - É proibida a circulação no sentido Nascente/Poente nas seguintes vias:
 
-a) Rua da Canada, no troço compreendido entre a Rua João Plácido de Medeiros e a Estrada Regional N.º 1 - 1.ª (Lombinha da Maia);
+a) Rua da Canada, no troço compreendido entre a Rua João Plácido de Medeiros e a Estrada [morada] - 1.ª (Lombinha da Maia);
 
 b) Segunda Travessa da Rua de Santa Catarina;
 
@@ -2195,7 +2197,7 @@ c) Rua da Boa Vista, no troço compreendido entre a Rua João Vaz Pacheco de Cas
 
 d) Rua Foral do Visconde;
 
-e) Rua Santa Catarina, troço compreendido entre a Travessa Marquês da Praia e Terceira Travessa da Rua de Santa Catarina.
+e) Rua Santa Catarina, troço compreendido entre a [nome] de Santa Catarina.
 
 4 - É proibida a circulação no sentido Sul/Norte nas seguintes vias:
 
@@ -2277,11 +2279,11 @@ l) Rua Dr. Alike Pavão;
 
 m) Rua Comendador Jaime Hintze Ribeiro;
 
-n) Estrada Regional N.º 1 - 1.ª Maia;
+n) Estrada [morada] - 1.ª Maia;
 
 o) Ramal de São Pedro;
 
-p) Calços da Maia - Ramal de ligação entre a Gorreana e S. Brás.
+p) Calços da Maia - Ramal de ligação entre a [nome].
 
 ## ANEXO XII — Freguesia de Lomba da Maia
 
@@ -2349,7 +2351,7 @@ a) Rua do Outeiro;
 
 b) Rua do Rochão;
 
-c) Rua do Rosário, no troço compreendido entre a Estrada Regional N.º 1 - 1.ª e a Rua da Igreja.
+c) Rua do Rosário, no troço compreendido entre a Estrada [morada] - 1.ª e a Rua da Igreja.
 
 ###### Artigo 9.º — Parques de estacionamento
 
@@ -2377,7 +2379,7 @@ f) Largo da Igreja.
 
 1 - As seguintes vias têm prioridade sobre as que com elas cruzam ou convergem:
 
-a) Estrada Regional N.º 1 - 1.ª;
+a) Estrada [morada] - 1.ª;
 
 b) Avenida do Pensamento.
 
@@ -2479,7 +2481,7 @@ h) Travessa da Rua do Meio.
 
 1 - As vias seguintes têm prioridade sobre as que com elas cruzam e convergem:
 
-a) Estrada Regional N.º 1 - 1.ª;
+a) Estrada [morada] - 1.ª;
 
 b) Rua da Igreja.
 
@@ -2563,7 +2565,7 @@ São estabelecidos os seguintes parques de estacionamento:
 
 a) Rua do Poço (em frente ao campo de jogos);
 
-b) Estrada Regional N.º 1 - 1.ª (em frente à junta de Freguesia);
+b) Estrada [morada] - 1.ª (em frente à junta de Freguesia);
 
 c) Rua Padre António Rocha;
 

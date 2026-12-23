@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:77316
 title: Autorização da CNPD n.º 4578/2015
 short_title: null
-summary: CARLA CRISTINA ESTEVES MARTINS — Estudo observacional retrospetivo para avaliação do custo da asma e da doença pulmonar
-  obstrutiva crónica (DPOC) em Portugal.
+summary: '[nome] — Estudo observacional retrospetivo para avaliação do custo da asma e da doença pulmonar obstrutiva crónica
+  (DPOC) em Portugal.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLA CRISTINA ESTEVES MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,10 +80,10 @@ Processo N.º: 524/2014 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° Y578/2015
-Carla Cristina Esteves Martins notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospetivo para avaliação do custo da asma e da doença pulmonar obstrutiva crónica (DPOC) em Portugal.
+[nome] notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospetivo para avaliação do custo da asma e da doença pulmonar obstrutiva crónica (DPOC) em Portugal.
 Analisado o processo, foi proferido o Projeto de Autorização n.º 12/2015, de 23 de fevereiro de 2015, que não autorizava a recolha do dado relativo à etnia dos participantes.
 Notificada para exercer o direito de audição que lhe assistia, nos termos do artigo 100.° do C.P.A., a responsável pelo tratamento não se pronunciou, pelo que pela presente se converte o referido projeto em autorização, nos seguintes termos:
-Pedido 1.1. Carla Cristina Esteves Martins, professora auxiliar da Escola de Psicologia da
+Pedido [nome], professora auxiliar da Escola de Psicologia da
 Universidade do Minho, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo observacional que tem por objetivo avaliar o desenvolvimento físico, cognitivo e social de crianças prematuras e a qualidade da interação mãe-criança, bem como avaliar a eficácia do Neonatal Individualized Care and Assessment Program.
 1.2. Participantes e procedimento: este projeto será composto por bebés prematuros (37 semanas de gestação) nascidos no Serviço de Neonatalogia do
 Hospital Pediátrico Integrado do Centro Hospitalar de S. João, EPE, bem como as respetivas mães. Os bebés serão avaliados aos 6,10, 12, 15, 18 e 24 meses de idade.
@@ -166,7 +166,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS referidas no formulário de notificação, designadamente os controlos a que se reporta o artigo 15° da LPD, a CNPD admite o tratamento dos supracitados dados genéticos.
 III. Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, do n.º 1 do artigo 27.°, da alínea a) do n.° 1 do artigo 28.° e do artigo 30.°, todos da LPD, e da Lei n.° 12/2005, de 26 de janeiro, a CNPD autoriza o tratamento com as restrições supra referidas nos seguintes termos:
-Responsável pelo tratamento: Carla Cristina Esteves Martins
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o desenvolvimento físico, cognitivo e social de crianças prematuras e a qualidade da interação mãe-criança e a eficácia do Neonatal
 Individualized Care and Assessment Program
 Categoria de dados pessoais tratados: a) dados relativos aos pais: idade, grau de escolaridade, estado civil, número de filhos e profissão; b) dados relativos à criança:

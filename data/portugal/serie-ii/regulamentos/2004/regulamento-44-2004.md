@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,4 +139,4 @@ QUADRO
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/11/273000000/1723917239.pdf)
 
-Em caso de dúvida referente aos elementos a fornecer ao ISP, agradecemos o contacto para informatica@isp.pt ou pelo telefone 217982859.
+Em caso de dúvida referente aos elementos a fornecer ao ISP, agradecemos o contacto para informatica@isp.pt ou pelo telefone [número].

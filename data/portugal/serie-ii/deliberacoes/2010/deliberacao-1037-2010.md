@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,17 +113,17 @@ Deliberação da Comissão Directiva
 
 Ao abrigo do disposto na alínea aa) do artigo 45.º do [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2007-640354), de 17 de Setembro, na redacção dada pelo [Decreto-Lei n.º 74/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2008-249865), de 22 de Abril, e pelo [Decreto-Lei n.º 99/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2009-607729), de 28 de Abril, e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e no uso das competências delegadas pelo [Despacho n.º 255/2010](https://diariodarepublica.pt/dr/detalhe/despacho/255-2010-1998290), de 14 de Dezembro de 2009, do Ministro das Obras Públicas, Transportes e Comunicações, publicado no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, a Comissão Directiva do POVT delibera o seguinte:
 
-1 - Subdelegar todas as competências relativas à gestão do Programa Operacional de Acessibilidades e Transportes (POAT) e da Gestão Sectorial do Fundo de Coesão II Transportes, delegadas na Comissão Directiva do POVT, através do [Despacho n.º 255/2010](https://diariodarepublica.pt/dr/detalhe/despacho/255-2010-1998290), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, no Vogal Executivo da Comissão Directiva, Germano Farias Martins e, na sua ausência ou impedimento, na Presidente da Comissão Directiva, Helena Pinheiro de Azevedo.
+1 - Subdelegar todas as competências relativas à gestão do Programa Operacional de Acessibilidades e Transportes (POAT) e da Gestão Sectorial do Fundo de Coesão II Transportes, delegadas na Comissão Directiva do POVT, através do [Despacho n.º 255/2010](https://diariodarepublica.pt/dr/detalhe/despacho/255-2010-1998290), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, no Vogal Executivo da Comissão Directiva, [nome] e, na sua ausência ou impedimento, na Presidente da Comissão Directiva, [nome].
 
-2 - No âmbito das competências subdelegadas no Vogal Executivo Germano Farias Martins, compete-lhe ainda validar a despesa elegível e apresentar ao IFDR as respectivas propostas de certificação de despesa elegível do POAT e os Pedidos de Pagamento do Fundo de Coesão II, bem como autorizar os pagamentos dos beneficiários, relativos a despesa elegível validada no âmbito do POAT.
+2 - No âmbito das competências subdelegadas no Vogal Executivo [nome], compete-lhe ainda validar a despesa elegível e apresentar ao IFDR as respectivas propostas de certificação de despesa elegível do POAT e os Pedidos de Pagamento do Fundo de Coesão II, bem como autorizar os pagamentos dos beneficiários, relativos a despesa elegível validada no âmbito do POAT.
 
-3 - Subdelegar na Presidente da Comissão Directiva, Helena Pinheiro de Azevedo, a gestão do orçamento do Fundo de Coesão II Transportes, as alterações orçamentais inter-rubricas que se revelem necessárias à sua execução e que não careçam de intervenção do membro do Governo da tutela e do Ministro de Estado e das Finanças.
+3 - Subdelegar na Presidente da Comissão Directiva, [nome], a gestão do orçamento do Fundo de Coesão II Transportes, as alterações orçamentais inter-rubricas que se revelem necessárias à sua execução e que não careçam de intervenção do membro do Governo da tutela e do Ministro de Estado e das Finanças.
 
-4 - Subdelegar na Presidente da Comissão Directiva, Helena Pinheiro de Azevedo, a autorização de abertura de procedimentos e realização de despesas no âmbito da Assistência Técnica do Fundo de Coesão II Transportes e do POAT, previstas nas alíneas d), e) e f) do n.º 1 do referido Despacho, até ao montante de 25.000(euro) (sem IVA).
+4 - Subdelegar na Presidente da Comissão Directiva, [nome], a autorização de abertura de procedimentos e realização de despesas no âmbito da Assistência Técnica do Fundo de Coesão II Transportes e do POAT, previstas nas alíneas d), e) e f) do n.º 1 do referido Despacho, até ao montante de 25.000(euro) (sem IVA).
 
-5 - O controlo de 1.º Nível do POAT e da Gestão Sectorial dos Transportes do Fundo de Coesão II reporta à Presidente da Comissão Directiva, Helena Pinheiro Azevedo, até ao respectivo encerramento de forma a acautelar o princípio da segregação de funções.
+5 - O controlo de 1.º Nível do POAT e da Gestão Sectorial dos Transportes do Fundo de Coesão II reporta à Presidente da Comissão Directiva, [nome], até ao respectivo encerramento de forma a acautelar o princípio da segregação de funções.
 
-6 - Nos termos da presente deliberação ficam ratificados todos os actos que, no âmbito dos poderes agora subdelegados, tenham sido praticados pela Presidente da Comissão Directiva Helena Pinheiro de Azevedo e pelo Vogal Executivo da Comissão Directiva Germano Farias Martins, desde a data de 26 de Outubro de 2009.
+6 - Nos termos da presente deliberação ficam ratificados todos os actos que, no âmbito dos poderes agora subdelegados, tenham sido praticados pela Presidente da Comissão [nome] e pelo Vogal Executivo da Comissão [nome], desde a data de 26 de Outubro de 2009.
 
 3 de Fevereiro de 2010. - A Presidente da Comissão Directiva do Programa Operacional Valorização do Território, Helena Pinheiro de Azevedo.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ Esses bens podem ser classificados como de interesse nacional, de interesse púb
 
 O Museu do Brincar, além de ser uma instituição que preenche todos os requisitos atrás descritos, tem em si, ainda, uma lógica inovadora e singular do seu conteúdo expositivo, que o permite aproximar-se do imaginário infantil e das boas recordações dos adultos. Com efeito, o modelo de funcionamento do Museu do Brincar inclui, para além da visita às coleções expostas, uma interação física com os conteúdos, e com o espaço, que permite aos utentes tocar, manusear os brinquedos e até mesmo construir os seus próprios brinquedos, facto que contribui para a valorização pedagógica e para a preservação do ato de brincar, de crucial importância para o conhecimento da história do brinquedo e bom desenvolvimento da criança, bem assim revelar-se como uma ferramenta essencial para a promoção de uma infância esclarecida e feliz.
 
-O Museu do Brincar incorpora atualmente cerca de 15.000 peças, de natureza singular, pares e conjuntos, que ao logo de mais de 30 anos foram colecionadas pela senhora Ana Maria Rodrigues de Barros e marido, senhor Joaquim Carlos Pereira da Rocha.
+O Museu do Brincar incorpora atualmente cerca de 15.000 peças, de natureza singular, pares e conjuntos, que ao logo de mais de 30 anos foram colecionadas pela senhora [nome] e marido, senhor [nome].
 
-Essas peças são provenientes do território nacional e dos mais diversos países espalhados pelo mundo, como, por exemplo da Espanha, Brasil, EUA, Sri Lanka, África do Sul, Angola, Austrália, Burkina Faso, México, Tailândia ou Japão, e têm estado publicamente à disposição das pessoas, desde o dia 14 de abril de 2012, data em que o Museu do Brincar abriu portas, após a cedência do respetivo espaço pela Câmara Municipal de Vagos, que desde sempre apadrinhou o projeto.
+Essas peças são provenientes do território nacional e dos mais diversos países espalhados pelo mundo, como, por exemplo da Espanha, Brasil, EUA, [nome], África do Sul, Angola, Austrália, [nome], México, Tailândia ou Japão, e têm estado publicamente à disposição das pessoas, desde o dia 14 de abril de 2012, data em que o Museu do Brincar abriu portas, após a cedência do respetivo espaço pela Câmara Municipal de Vagos, que desde sempre apadrinhou o projeto.
 
-Cientes da importância do princípio consagrado no artigo 11.º, da Lei de Bases do Património Cultural, que prescreve que todos têm o dever de preservar, defender e conservar o património cultural, impedindo em especial a destruição, deterioração ou perda de bens culturais, a senhora Ana Maria Rodrigues de Barros e marido, senhor Joaquim Carlos Pereira da Rocha, o Grupo Cénico Arlequim e a Câmara Municipal de Vagos, celebraram entre si, no dia 20 de janeiro de 2023, o contrato de municipalização do Museu do Brincar e, a partir dessa data, o Museu do Brincar passou a ser património do Município de Vagos.
+Cientes da importância do princípio consagrado no artigo 11.º, da Lei de Bases do Património Cultural, que prescreve que todos têm o dever de preservar, defender e conservar o património cultural, impedindo em especial a destruição, deterioração ou perda de bens culturais, a senhora [nome] e marido, senhor [nome], o Grupo Cénico Arlequim e a Câmara Municipal de Vagos, celebraram entre si, no dia 20 de janeiro de 2023, o contrato de municipalização do Museu do Brincar e, a partir dessa data, o Museu do Brincar passou a ser património do Município de Vagos.
 
 Decorridos dois anos de gestão municipal do Museu do Brincar, impõe-se instituir normas e procedimentos de organização interna e de funcionamento, em cumprimento do estabelecido na [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de agosto, e em conformidade com os princípios basilares da política e do regime de proteção e valorização do património cultural, previstos na [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 

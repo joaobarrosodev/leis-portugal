@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Nos termos do disposto nos n.os2 a 4 do artigo 11.º do Regulamento de Publicaç
 
 Na designação de dirigente, onde se lê:
 
-«Ao abrigo do n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do artigo 7.º do anexo II dos Estatutos, designo David Manuel Lopes Serrano Ribeiro, Técnico Superior do IST, Coordenador do Núcleo de Espaços, do Instituto Superior Técnico, em comissão de serviço, pelo período de três anos, com efeitos a 30 de junho de 2026.»
+«Ao abrigo do n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do artigo 7.º do anexo II dos Estatutos, designo [nome], Técnico Superior do IST, Coordenador do Núcleo de Espaços, do Instituto Superior Técnico, em comissão de serviço, pelo período de três anos, com efeitos a 30 de junho de 2026.»
 
 deve ler-se:
 
-«Ao abrigo do n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do artigo 7.º do anexo ii dos Estatutos, designo David Manuel Lopes Serrano Ribeiro, técnico superior da Autoridade Tributária e Aduaneira, coordenador do Núcleo de Espaços, do Instituto Superior Técnico, em comissão de serviço, pelo período de três anos, com efeitos a 30 de junho de 2026.»
+«Ao abrigo do n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do artigo 7.º do anexo ii dos Estatutos, designo [nome], técnico superior da Autoridade Tributária e Aduaneira, coordenador do Núcleo de Espaços, do Instituto Superior Técnico, em comissão de serviço, pelo período de três anos, com efeitos a 30 de junho de 2026.»
 
 30 de julho de 2026. - O Presidente do IST, Prof. Rogério Anacleto Cordeiro Colaço.
 

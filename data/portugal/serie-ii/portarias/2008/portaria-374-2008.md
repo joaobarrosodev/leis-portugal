@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Medicina
 
-Alferes 2000939 Liliana Isabel Gonçalves da Rocha;
+Alferes [número] [nome];
 
-Alferes 2000940 Patrícia Isabel Ribeiro Diogo Pedro;
+Alferes [número] [nome];
 
-Alferes 2000938 Pedro Miguel Zuzarte Luís
+Alferes [número] [nome]
 
 Estes Oficiais contam a antiguidade relativa ao posto de Tenente, desde 01 de Outubro de 2006, data em que reuniram as condições de promoção previstas na alínea a) do número 1 do artigo 125º, sendo-lhes devidos os vencimentos do novo posto desde a mesma data, nos termos do número 2, do artigo 133º do referido Estatuto dos Militares da Guarda Nacional Republicana.
 

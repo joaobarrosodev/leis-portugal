@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4783-1926-142941
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4783-1926-142941
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/28400/22292229.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 530a6dd6aa1452a74ef2d0783b12abad0d1a9ee40fb3dfc25eed14ef862b1d22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:37Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4783
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28400/22292229.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28400/22292229.pdf)
+
+Manda o Govêrno da República Portuguesa, pelos Ministros dus Finanças e do Comércio e Comunicações, que só possam seguir seus trâmites os pedidos de isenção de direitos, nos termos do decreto n.º 12:501, de 12 de Outubro último, apresentados pelas câmaras municipais e associações de bombeiros voluntários legalmente constituídas, quango os mesmos venham instruídos, conforme o artigo 3.º do citado diploma, com certificado da Direccão Geral das Indústrias, devendo mais as associações de bombeiros voluntários juntar documento probatório de estarem legalmente constituídas, como exige O artigo 2.º do decreto aludido.
+
+Paços do Govêrno da República, 17 de Dezembro de 1926. O Ministro das Finanças, João Jusé Sinel de Cordeésiiu O Ministro da Comércio e Comunicações, Júlio Cesar de Carvalho Teixeira.

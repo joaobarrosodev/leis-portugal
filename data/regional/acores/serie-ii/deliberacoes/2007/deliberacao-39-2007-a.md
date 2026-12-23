@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1538736:por
 title: Deliberação n.º 39/2007/A
 short_title: null
-summary: Exoneração da Dr.ª Maria Helena Raposo da Silveira
+summary: Exoneração da Dr.ª [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 39/2007/A
 
-Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 1 de Agosto de 2007 e do Secretário Regional dos Assuntos Sociais de 23 de Agosto de 2007, foi autorizado o pedido de exoneração com efeitos a 1 de Setembro de 2007 à assistente hospitalar de otorrinolaringologia Dr.ª Maria Helena Raposo da Silveira.
+Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 1 de Agosto de 2007 e do Secretário Regional dos Assuntos Sociais de 23 de Agosto de 2007, foi autorizado o pedido de exoneração com efeitos a 1 de Setembro de 2007 à assistente hospitalar de otorrinolaringologia Dr.ª [nome].
 
 26 de Setembro de 2007. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

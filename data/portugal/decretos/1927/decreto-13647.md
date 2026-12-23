@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13647-1927-687407
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13647-1927-687407
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/10400/08060806.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:31:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 66f239424e60032f8e4e2f9bddeb2d6acd9b0fdf6850dce6e9ef35f93aecf41c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:31:14Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13647
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/10400/08060806.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/10400/08060806.pdf)
+
+Atendendo a gue são manifestamente exiguos, em vista da desvalorização da moeda, os depósitos exigidos pelo regulamento sôbre substâncias explosivas de 29 de Fevereiro de 1910, a que o mesmo regulamento se refere:
+
+Onvida a comissão dos explosivos;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:74, de 26 do Novembro de 19026, soh proposta dos Ministros do Interior, Justiça, Finanças, Guerra e Comércio o Comunicações:
+
+Kei por bem decretar:
+
+Artigo 1.º São multiplicadas pelo coeficiente 20 as cauções provisórias determinadas nos n.º 6.º do artigo 9.º, 5.º do. artigo 10.º, 4.º do artigo 11.º e 4.º do artigo 12.º do regulamento sôbre substâncias explosivas aprovado pelo decreto n.º 2:941, de 29 de Fevereiro de 1916, e elovado a 20.008 o limite das cauções definitivas marcado no $& único do artigo 22.º do mesmo regulamento.
+
+Art. 2.º Fica rovogada a legislação em contrário.
+
+Os Ministros do Interior, Justiça, Finanças, Guerra ec Comércio o Comunicações assim o tenham entendido e façam executar. Paços do Govêrno da República, 21 do Maio de 1997. — Axróxio Oscar DE Fragoso CaR-MONA— Ádriano da Costa Macedo — Manuel Rodrigues “Júnior — Jodo José Sinel de Cordes— Ábitio Augusto
+
+Taidês de Passos e Sousa-— Júlio César de Carvalho Teixeira.
+
+GO MDIC GOT COCO TS VOTO LDO

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1625/2001
 
-Deliberação n.º 1625/2001. - A firma Laboratório Unitas, Lda., é titular da autorização de introdução no mercado (AIM), do medicamento Transgripina Vitaminada, supositório, consubstanciada na autorização com os registos n.os 9885707 e 9885715.
+Deliberação n.º 1625/2001. - A firma Laboratório Unitas, Lda., é titular da autorização de introdução no mercado (AIM), do medicamento [nome], supositório, consubstanciada na autorização com os registos n.os [número] e [número].
 
-A titular da AIM vem declarar que, em sede de validação da base de dados de medicamentos do INFARMED, deixou de ter interesse no medicamento Trabsgripina Vitaminada, supositório, nas apresentações fita contentora de seis unidades e fita contentora de seis unidades.
+A titular da AIM vem declarar que, em sede de validação da base de dados de medicamentos do INFARMED, deixou de ter interesse no medicamento [nome], supositório, nas apresentações fita contentora de seis unidades e fita contentora de seis unidades.
 
-Assim, face ao declarado pela firma Laboratório Unitas, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Transgripina Vitaminada, supositório, consubstanciada nos registos n.os 9885707 e 9885715, e anular os respectivos registos no INFARMED.
+Assim, face ao declarado pela firma Laboratório Unitas, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], supositório, consubstanciada nos registos n.os [número] e [número], e anular os respectivos registos no INFARMED.
 
 5 de Setembro de 2001. - O Conselho de Administração: Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

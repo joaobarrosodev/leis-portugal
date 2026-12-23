@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2563131:por
 title: Deliberação n.º 2669/2008
 short_title: null
-summary: Acumulação de funções da enfermeira graduada Paula Cristina M. Silva
+summary: Acumulação de funções da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital Distrital da Figueira da Foz, EPE, de 28/08/08:
 
-Paula Cristina Marques da Silva, Enfermeira Graduada do quadro de pessoal residual deste Hospital, autorizada a acumulação de 12 horas semanais no Centro Médico e de Enfermagem da Figueira da Foz e Casa de Repouso de São Paulo, com efeitos a 28 de Agosto de 2008. (Isento de fiscalização do Tribunal de Contas.)
+[nome], Enfermeira Graduada do quadro de pessoal residual deste Hospital, autorizada a acumulação de 12 horas semanais no Centro Médico e de Enfermagem da Figueira da Foz e Casa de Repouso de São Paulo, com efeitos a 28 de Agosto de 2008. (Isento de fiscalização do Tribunal de Contas.)
 
 29 de Setembro de 2008. - A Vogal do Conselho de Administração, Isabel Bento.

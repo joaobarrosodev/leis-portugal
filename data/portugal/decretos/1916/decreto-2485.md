@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2485-1916-270176
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2485-1916-270176
+  content_url: https://files.diariodarepublica.pt/1s/1916/06/13000/06430644.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:31:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 47c4751d1a4b6791396c8169085d9319d6c7699aacb4f8d9a7c88a8204eab88e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:31:29Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2485
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/13000/06430644.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/13000/06430644.pdf)
+
+Convindo estabelecer os distintivos que devem ser usados pelas tropas do serviço aeronáutico militar: hei por bem, sob proposta dos Ministros da Gmnerra e Marinha, decretar o seguinte:
+
+«) Serviço de aviação:
+
+Artigo 1.º Todos os oficiais, sargentos e mais praças ao serviço da aviação militar usarão no braço esquerdo um braçal de pano azul ferrete, de 09,08 de altura, tendo ao centro o emblema da fig. 1, bordado a ouro para os oficiais, a prata para os sargentos, e a torçal encarnado para os cabos e soldados.
+
+Art: 2.º Os pilotos aviadores militares usarão nas golas dos casacos ou dólmanes, juntamente com os distintivos das armas ou serviços, os emblemas da fig. 2, bordados a ouro. prata ou torçal encarnado, conforme forem oficiais, sargentos, ou cabos e soldados, colocados de forma idêntica à dos distintivos dos oficiais das diversas armas habilitados com o curso do estado maior.
+
+§ único. Para oficiais, sargentos e praças da armada, pilotos aviadores militares, estes distintivos são usados nas golas de todos os seus uniformes.
+
++ ——em mma
+
+Art. 3.º As tropas que constituem as secções de aviação usarão nos barretes e nas golas dos casacos e dólmanes o emblema da fig. 3, bordado a ouro para oficiais e em metal dourado para as demais praças.
+
+b) Serviço de aerostação:
+
+Art. 4.º Todos os oficiais, sargentos e mais pragas ao serviço da aerostação militar, usarão no braço esquerdo um braçal de pano azul ferrete de 0",08 de altura, tendo ao centro o emblema da fig. 4, bordado a ouro para os oficiais, a prata para os sargentos, e a torçal encarnado para os cabos e soldados. , No
+
+Art. 5.º Os pilotos aerosteiros militares usarão nas golas dos casacos ou dólmanes, juntamente com os distintivos das armas ou serviços, os emblemas da fig. 5, bordados a ouro, prata, ou torçal encarnado, conforme forem oficiais, sargentos, ou cabos e soldados, colocados de forma idêntica à dos distintivos dos. oficiais das diversas armas habilitados com o curso do estado maior. ,
+
+§ único. Para oficiais, sargentos e praças da armada, pilotos aerosteiros militares, estes distintivos são usados. nas golas de todos os seus uniformes.
+
+Art. 6.º As tropas que constituem as secções de aerostação usarão nos barretes e nas golas dos casacos é dólmanes o emblema da fig. 6, bordado a ouro para oficiais, e em metal dourado para as demais praças.
+
+Art. 7.º Fica revogado o que sôbre emblemas se acha estabelecido para a companhia de aerosteiros.
+
+Os Ministros da Guerra e Marinha assim o tenham en tendido e façam executar. Paços do Govêrno da República, 209 de Junho de 1916. — Bernardino Machado — José Mendes Ribeiro Norton de Matos — Vítor Hugo de Azevedo Coutinho.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ O presente Regulamento foi elaborado ao abrigo do disposto no artigo 241.º da C
 
 1 - Pelo presente Regulamento são estabelecidas as normas de atribuição de incentivo à natalidade na Freguesia de Santa Maria de Lamas.
 
-2 - O incentivo à natalidade efetua-se através da atribuição de um apoio em produtos denominado “Orgulho Nascer Lamacense”, sempre que ocorra o nascimento de uma criança na área geográfica da Freguesia.
+2 - O incentivo à natalidade efetua-se através da atribuição de um apoio em produtos denominado “[nome]”, sempre que ocorra o nascimento de uma criança na área geográfica da Freguesia.
 
 ###### Artigo 3.º — Aplicação e beneficiários
 
@@ -154,7 +156,7 @@ b) O/s requerente/s deve/m fornecer todos os documentos de identificação solic
 
 ###### Artigo 5.º — Modalidade de apoio
 
-O apoio “Orgulho Nascer Lamacense” a conceder será composto por uma gama de produtos de puericultura, até ao valor máximo de 150 euros.
+O apoio “[nome]” a conceder será composto por uma gama de produtos de puericultura, até ao valor máximo de 150 euros.
 
 ###### Artigo 6.º — Candidatura
 
@@ -170,7 +172,7 @@ d) Cópia da certidão de nascimento ou documento comprovativo do registo da cri
 
 ###### Artigo 7.º — Prazo de candidatura
 
-A candidatura ao Kit “Orgulho Nascer Lamacense” deve ocorrer até 90 dias (noventa dias) após o nascimento da criança.
+A candidatura ao Kit “[nome]” deve ocorrer até 90 dias (noventa dias) após o nascimento da criança.
 
 ###### Artigo 8.º — Análise da candidatura
 
@@ -184,7 +186,7 @@ Todos os candidatos serão informados, por escrito, da atribuição ou não do i
 
 ###### Artigo 10.º — Atribuição do apoio
 
-O Kit “Orgulho Nascer Lamacense” será atribuído, no prazo máximo de três meses, após a data de receção da candidatura ao incentivo.
+O Kit “[nome]” será atribuído, no prazo máximo de três meses, após a data de receção da candidatura ao incentivo.
 
 ###### Artigo 11.º — Dúvidas e omissões
 
@@ -224,7 +226,7 @@ Correio eletrónico: ...
 
 Na qualidade de: ... da criança, vem requerer ...
 
-Como requerente, declaro para os devidos efeitos que tomei conhecimento do Regulamento de “Nascer Lamacense” e cumprirei o que nele está estipulado.
+Como requerente, declaro para os devidos efeitos que tomei conhecimento do Regulamento de “Nascer [nome]” e cumprirei o que nele está estipulado.
 
 Santa Maria de Lamas, ... de ... de ...
 

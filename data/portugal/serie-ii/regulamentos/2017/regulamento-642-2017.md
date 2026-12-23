@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,19 +184,19 @@ e) Entidades públicas ou pessoas coletivas de utilidade pública.
 
 ### CAPÍTULO II — Formas e concessão de apoio
 
-#### SECÇÃO I — Proença Finicia
+#### SECÇÃO I — [nome]
 
 ###### Artigo 4.º — Fundo de apoio financeiro
 
-1 - O Fundo de Apoio Financeiro ao Investimento o PROENÇA FINICIA - CRÉDITO LOCAL - resulta de uma parceria conjunta entre a Câmara Municipal de Proença-a-Nova, a Caixa de Crédito Agrícola Mútuo da Zona do Pinhal, C. R. L., a GARVAL - Sociedade de Garantia Mútua, S. A., a AEBB - Associação Empresarial da Beira Baixa e o IAPMEI - Instituto da Empresa.
+1 - O Fundo de Apoio Financeiro ao Investimento o [nome] - CRÉDITO LOCAL - resulta de uma parceria conjunta entre a Câmara Municipal de Proença-a-Nova, a Caixa de Crédito Agrícola Mútuo da Zona do Pinhal, C. R. L., a GARVAL - Sociedade de Garantia Mútua, S. A., a AEBB - Associação Empresarial da Beira Baixa e o IAPMEI - Instituto da Empresa.
 
 2 - A constituição do Fundo de Apoio Financeiro previsto no número anterior visa estimular e orientar investimentos a realizar por Micro e Pequenas Empresas no Concelho de Proença-a-Nova, para a melhoria dos produtos e/ou serviços prestados, para a modernização das empresas, ou para as modificações decorrentes de imposições legais e regulamentares.
 
-3 - A tramitação do procedimento de atribuição do Fundo de Apoio Financeiro bem como as despesas elegíveis estão definidas no Protocolo de Criação do Fundo Proença Finicia.
+3 - A tramitação do procedimento de atribuição do Fundo de Apoio Financeiro bem como as despesas elegíveis estão definidas no Protocolo de Criação do Fundo [nome].
 
 ###### Artigo 5.º — Aplicação subjetiva
 
-1 - O Fundo de Apoio Financeiro previsto no artigo anterior destina-se a empresas já em atividade com um limite reembolsável máximo no montante de (euro) 35.000,00 (trinta e cinco mil euros), para pagamento das despesas elencadas no Protocolo de Criação do Fundo Proença Finicia.
+1 - O Fundo de Apoio Financeiro previsto no artigo anterior destina-se a empresas já em atividade com um limite reembolsável máximo no montante de (euro) 35.000,00 (trinta e cinco mil euros), para pagamento das despesas elencadas no Protocolo de Criação do Fundo [nome].
 
 2 - No âmbito do Fundo de Apoio Financeiro:
 
@@ -268,7 +270,7 @@ v) Com deficiência e incapacidade, comprovada.
 
 5 - A criação de emprego tem se comprovada a cada trimestre com a apresentação de declarações para a Segurança Social.
 
-#### SECÇÃO IV — Inova - Startup Proença
+#### SECÇÃO IV — Inova - [nome]
 
 ###### Artigo 11.º — Apoio técnico
 

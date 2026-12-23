@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 3
 
 Área de Saúde Pública, com efeitos a 15/12/2023:
 
-ACES Arco Ribeirinho - Iliete Cesaltina Seca Ramos.
+ACES Arco Ribeirinho - [nome].
 
-ACES de Cascais - Ana Isabel Siva Gaspar.
+ACES de Cascais - [nome].
 
-ACES de Lisboa Ocidental e Oeiras - Micaela Mestre Pereira Silva Lopes.
+ACES de Lisboa Ocidental e Oeiras - [nome].
 
 Área de Pneumologia, com efeitos a 07/11/2023:
 
-ARSLVT/Sede - Teresa Alexandra Soares Mourato.
+ARSLVT/Sede - [nome].
 
 28 de fevereiro de 2024. - O Vogal do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Nuno Venade.
 

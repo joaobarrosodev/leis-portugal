@@ -42,7 +42,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:1062536058:por#art-19'
     detail: É revogado o [Regulamento n.º 235/2025], publicado no Diário da República, 2.ª série, n.º 31, de 13 de fevereiro
       de 2025.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -195,7 +197,7 @@ d) Curriculum Vitae.
 
 2 - Deve ser paga a taxa definida no momento da candidatura, nos casos aplicáveis, a qual não será devolvida, independentemente do resultado relativo à admissão ao programa avançado e pós-graduação.
 
-3 - O boletim submetido deverá ser enviado, juntamente com o comprovativo de pagamento da candidatura, para o seguinte e-mail: posgrad.lider.secretariado@academiamilitar.pt.
+3 - O boletim submetido deverá ser enviado, juntamente com o comprovativo de pagamento da candidatura, para o seguinte e-mail: [número].
 
 4 - No caso dos militares e civis do MPCE nomeados, em vez do comprovativo de pagamento, deverão enviar o documento de nomeação.
 
@@ -219,7 +221,7 @@ b) Montante da propina estabelecido.
 
 3 - O pagamento é efetuado por transferência bancária (comprovativo a entregar juntamente com o boletim de matrícula).
 
-4 - O boletim submetido, deverá ser enviado, juntamente com o comprovativo de pagamento da matrícula, para o seguinte e-mail: posgrad.lider.secretariado@academiamilitar.pt
+4 - O boletim submetido, deverá ser enviado, juntamente com o comprovativo de pagamento da matrícula, para o seguinte e-mail: [número]
 
 5 - No caso dos militares e civis do MPCE nomeados, em vez do comprovativo de pagamento, deverão enviar o documento de nomeação.
 

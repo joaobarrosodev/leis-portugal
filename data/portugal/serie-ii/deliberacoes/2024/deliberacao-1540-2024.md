@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:897660863:por
 title: Deliberação n.º 1540/2024
 short_title: null
-summary: Designação, em regime de substituição, do licenciado Ricardo Pinto, no cargo de chefe da Divisão de Assuntos Administrativos
+summary: Designação, em regime de substituição, do licenciado [nome], no cargo de chefe da Divisão de Assuntos Administrativos
   e Financeiros da Administração da Região Hidrográfica do Centro da Agência Portuguesa do Ambiente, I. P.
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Deliberação n.º 1540/2024
 
-Designação, em regime de substituição, do Licenciado Ricardo Pinto, no cargo de Chefe da Divisão de Assuntos Administrativos e Financeiros da Administração da Região Hidrográfica do Centro da Agência Portuguesa do Ambiente, I. P.
+Designação, em regime de substituição, do Licenciado [nome], no cargo de Chefe da Divisão de Assuntos Administrativos e Financeiros da Administração da Região Hidrográfica do Centro da Agência Portuguesa do Ambiente, I. P.
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto, pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro e pelo [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -111,7 +113,7 @@ Considerando a vacatura do lugar de Chefe da Divisão de Assuntos Administrativo
 
 O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, do Licenciado Ricardo Pinto, no cargo de Chefe da Divisão de Assuntos Administrativos e Financeiros da Administração da Região Hidrográfica do Centro;
+Proceder à designação, em regime de substituição, do Licenciado [nome], no cargo de Chefe da Divisão de Assuntos Administrativos e Financeiros da Administração da Região Hidrográfica do Centro;
 
 O designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -119,29 +121,7 @@ A presente deliberação produz efeitos a 1 de dezembro de 2024.
 
 Síntese curricular
 
-Dados pessoais:
-
-Nome: Ricardo Pinto
-
-Data de Nascimento: 18 de agosto de 1974
-
-Formação Académica:
-
-2005 - Pós-Graduação em Gestão Pública pela Universidade de Aveiro
-
-2000 - Licenciatura em Gestão pela Universidade Católica Portuguesa
-
-Formação Profissional:
-
-Diversas formações no âmbito da Contabilidade e Finanças Públicas; Formação sobre o Plano de Prevenção de Riscos de Gestão; diversas formações no âmbito da Contratação Pública; Formação no âmbito da Qualidade dos Serviços.
-
-Atividade profissional:
-
-Abril/2019 à presente data: Técnico Superior na Divisão Administrativa e Financeira no Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.;
-
-Dezembro/2009 a março/2019: Responsável do Gabinete de Apoio Logístico e Oficinal da Faculdade de Medicina da Universidade de Coimbra;
-
-Janeiro/2003 a novembro/2009: Gestor de Aprovisionamento, Economato e Património na Faculdade de Medicina da Universidade de Coimbra.
+[…]
 
 18 de novembro de 2024. - O Presidente do Conselho Diretivo da APA, I. P., José Pimenta Machado.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 1370/2003 - AP. - Por deliberação do conselho de administra
 
 Enfermeiros-formadores em serviço ... Serviços ... Áreas de intervenção formativa
 
-Ana Maria Gonçalves Machado Reis. ... Cirurgia ... Enfermagem médico-cirúrgica.
+[nome]. ... Cirurgia ... Enfermagem médico-cirúrgica.
 
-Guilherme Manuel Ribeiro Castro Noval. ... Medicina ... Enfermagem médico-cirúrgica.
+[nome]. ... Medicina ... Enfermagem médico-cirúrgica.
 
 1 de Setmebro de 2003. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

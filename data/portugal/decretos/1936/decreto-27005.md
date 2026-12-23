@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27005-1936-363717
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27005-1936-363717
+  content_url: https://files.diariodarepublica.pt/1s/1936/09/21600/10981098.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:27:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9afd35261c8b5c5929ddb7324daf6f34b3527e0b1b59b2f1015fc314805449bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:27:37Z'
+  checked_at: '2026-12-23T14:48:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27005
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/21600/10981098.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/21600/10981098.pdf)
+
+“Usando da facnldade conferida pelos n.º 3.º e 4.º do artigo 109.º da Constituição, o-Govêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Adminis-trativo de 1896 é aprovado o quadro do “pessoal da Misericórdia de Santo Tirso, erbem assim os respecti-. vos vencimentos anuais, o qual fica constituído da maneira seguinte : .
+
+Efectivos: o médico das enfermarias: dos homens: “POOEOO * 1 médico das enfermarias das mulheres 200500 1 médico das enfermarias de partos e gi- :
+
+necologia..... . .. Lc... 199292 1 médico das enfermarias dos tuberculo- .
+
+" sos é da cousulta externa (banco e , pôsto antisifilítico). . ... .. ... 120500 - I dentista . cc... c cc... 144500 l escritarário. . . cc... 400800 À farmacêutico . ....ccccec.. 360800 | 1 directora interna... Lc... 180500 - I capelão. +... vice. “800500 i enfermeira de mulheres Cc. 120800
+
+1 enfermeiro de homens cera 240500 1 enfermeiro de-tuborculosos ..... “ 120300 1 encarregada da enfermaria de partos e | ginecologia PP 120500 1 encarregada doasilo. ....... 120800 1 cozinheirá-despenseira e ro sa - 120500
+
+Assalariados :
+
+1 auxiliar das enfermarias dos homens 720500 1 auxiliar das enfermarias das mulheres 300300 1 auxiliar das enfermarias de partos e ginecologia . . . vc... 300500 1 ajudante de cozinha . ....c... 420500 . 1 lavandeira ....ccccc.. - - 600500 1 criado do asilo e quintais. . . ... 360500 2 criadas, cada ums com 3008 600400 1 servente das enfermarias .'. .... 800500 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 do Setembro de 1936. — Antóxio Óscar DER FRAGOSO CARMONA — Antónto de Oliveira Salazar — Mário Pais de Sousa.

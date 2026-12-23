@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1131612620:por
 title: Deliberação n.º 657/2026
 short_title: null
-summary: Designa Célia Delfina Mok Morais para exercer, em regime de substituição, o cargo de chefe da Divisão de Planeamento
-  e Recursos Humanos.
+summary: Designa [nome] para exercer, em regime de substituição, o cargo de chefe da Divisão de Planeamento e Recursos Humanos.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +92,9 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o cargo de Chefe de Divisão de Planeamento e Recursos Humanos vai ﬁcar vago e atenta a importância das competências que lhe estão cometidas, torna-se necessário proceder à designação de Chefe de Divisão, em regime de substituição, no referido cargo, de forma a assegurar o funcionamento eﬁciente daquela unidade orgânica;
 
-Considerando que a licenciada Célia Delﬁna Mok Morais é detentora de perﬁl adequado ao cargo a prover, conforme nota curricular que faz parte integrante do presente despacho, e encontrando-se observados todos os requisitos legais de provimento, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 30 de abril de 2026, deliberou:
+Considerando que a licenciada [nome]ﬁna [nome] é detentora de perﬁl adequado ao cargo a prover, conforme nota curricular que faz parte integrante do presente despacho, e encontrando-se observados todos os requisitos legais de provimento, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 30 de abril de 2026, deliberou:
 
-1 - Designar a licenciada Célia Delﬁna Mok Morais, técnica superior do mapa de pessoal do Ministério dos Negócios Estrangeiros, para exercer, em regime de substituição, o cargo de Chefe de Divisão de Planeamento e Recursos Humanos;
+1 - Designar a licenciada [nome]ﬁna [nome], técnica superior do mapa de pessoal do Ministério dos Negócios Estrangeiros, para exercer, em regime de substituição, o cargo de Chefe de Divisão de Planeamento e Recursos Humanos;
 
 2 - A presente designação produz efeitos a 01 de junho de 2026.
 
@@ -101,38 +102,6 @@ Considerando que a licenciada Célia Delﬁna Mok Morais é detentora de perﬁl
 
 Nota Curricular
 
-Célia Delﬁna Mok Morais, natural de Lourenço Marques, Moçambique, nascida a 27 de março de 1973.
-
-Habilitações académicas e formação complementar relevante recente:
-
-Licenciatura em Política Social, Instituto Superior de Ciências Sociais e Políticas (ISCSP), Universidade Técnica de Lisboa (1995).
-
-Formação Pedagógica Inicial de Formadores, 2025, I.E.F.P., I. P. - Centro Nacional de Qualiﬁcação de Formadores (CNQF).
-
-Frequentou formação complementar relevante nas áreas de liderança para a gestão de equipas, avaliação de desempenho, auditoria interna, Power BI - Impulsionado pela IA. Formação ReCAP em orientação (Técnico Superior): para o serviço público; para a colaboração; para a mudança e inovação e para os resultados.
-
-Experiência proﬁssional:
-
-Desde fevereiro de 2024 - Chefe de Divisão de Planeamento e Auditorias, em regime de substituição, na Direção de Serviços de Qualidade e Acreditação da Direção-Geral do Emprego e das Relações de Trabalho (DGERT) do Ministério do Trabalho, Solidariedade e Segurança Social (MTSSS);
-
-Outubro de 2023 a janeiro de 2024 - Técnica Superior na Direção de Serviços do Médio Oriente e Magrebe, Direção-Geral de Política Externa do Ministério dos Negócios Estrangeiros;
-
-Fevereiro a outubro de 2023 - Comissão de serviço na Representação Permanente de Portugal junto da União Europeia (REPER), em Bruxelas;
-
-Janeiro de 2023 - Técnica Superior no Departamento Geral de Administração, Secretaria-Geral do Ministério dos Negócios Estrangeiros;
-
-Outubro de 2018 a dezembro de 2022 - Chefe de Divisão dos Vencimentos e Representações da Direção de Serviços de Recursos Humanos do Departamento Geral de Administração, Secretaria-Geral do Ministério dos Negócios Estrangeiros;
-
-Novembro de 2016 a outubro de 2018 - Técnica Superior na Direção de Serviços de Administração Patrimonial e Expediente (Unidade Ministerial de Compras) do Departamento Geral de Administração, Secretaria-Geral do Ministério dos Negócios Estrangeiros;
-
-Janeiro a novembro de 2016 - Técnica Superior na Direção de Serviços de Administração Financeira do Departamento Geral de Administração, Secretaria-Geral do Ministério dos Negócios Estrangeiros;
-
-Janeiro de 2009 a janeiro de 2016 - Técnica Superior no Departamento Geral de Administração, Secretaria-Geral do Ministério dos Negócios Estrangeiros; junho a dezembro de 2015 - Comissão de serviço no Consulado-Geral de Portugal em Macau e Hong Kong;
-
-Novembro a dezembro de 2008 - Técnica Superior na Direção de Serviços de Recursos Humanos do Departamento Geral de Administração, Secretaria-Geral do Ministério dos Negócios Estrangeiros;
-
-Abril de 1999 a novembro de 2008 - Técnica superior na Direção de Serviços das Organizações Políticas Internacionais da Direção Geral dos Assuntos Multilaterais (a partir de dezembro 2007, Direção-Geral de Política Externa) do Ministério dos Negócios Estrangeiros;
-
-Outubro de 1996 a outubro de 1998 - Técnica Superior no Instituto de Ação Social de Macau (IASM) - Governo de Macau.
+[…]
 
 320008163

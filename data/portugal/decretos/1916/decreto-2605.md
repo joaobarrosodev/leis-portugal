@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2605-1916-269221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2605-1916-269221
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/17700/08440844.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:28:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 67eb574a4bcfbea9e0f64ca8058741b3b05794b9496b9622fba74a73faacdb17
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:28:52Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2605
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/17700/08440844.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/17700/08440844.pdf)
+
+Considerando que o artigo 100.º do regulamento da Escola de Construções, Indústria e Comércio, de 19 de Dezembro de 1914, não faz indicação alguma relativamente à substituição dos membros da Comissão Diseiplinar;
+
+Tendo em vista os inconvenientes que podem advir, é já tem advindo, da execução do referido artigo, no caso de impedimento dos professores nele designados ; &
+
+Atendendo ao que representou no mesmo sentido o Conselho Escolar daquele estabelecimento de ensino, e usando da autorização que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuuesa :
+
+é Hei por bem decretar, sob proposta do Ministro de Instrução Pública, que os membros da Comissão Disciplinar da Escolas de Construções, Indústria e Comércio, sejam sabstituídos, nos seus impedimentos legais, pelos professores ordinários que se lhes seguirem na ordem da antiguidade.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Paços do Governo da República, 1 de Setembro de 1916. — BeRNaRDINO MACHADO — Joaquim Pedro Martins. =

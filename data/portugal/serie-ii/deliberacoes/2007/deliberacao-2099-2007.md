@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2477604:por
 title: Deliberação n.º 2099/2007
 short_title: null
-summary: Autoriza a nomeação do assistente graduado de ortopedia Dr. Jorge Manuel Alexandre da Costa Correia
+summary: Autoriza a nomeação do assistente graduado de ortopedia Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2099/2007
 
-Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 25 de Setembro de 2007, foi o Dr. Jorge Manuel Alexandre da Costa Correia nomeado assistente graduado de ortopedia, após concurso de habilitação ao grau de consultor da carreira médica hospitalar, na área de ortopedia, com efeitos a 16 de Agosto de 2005, conforme consta em publicação no Diário da República, 2.ª série, n.º 111, de 11 de Junho de 2007.
+Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 25 de Setembro de 2007, foi o Dr. [nome] nomeado assistente graduado de ortopedia, após concurso de habilitação ao grau de consultor da carreira médica hospitalar, na área de ortopedia, com efeitos a 16 de Agosto de 2005, conforme consta em publicação no Diário da República, 2.ª série, n.º 111, de 11 de Junho de 2007.
 
 8 de Outubro de 2007. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

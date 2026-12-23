@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,16 +156,16 @@ b) Mérito científico na elaboração de trabalhos de desenvolvimento e investi
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Professor Elmano da Fonseca Margato, professor-coordenador do Instituto Superior de Engenharia de Lisboa
+Presidente - Professor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa
 
 Vogais efectivos:
 
-Professor Constantino Vital Sopa Soares, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Professor Francisco Emanuel da Silva Sales Rodrigues, professor-adjunto do Instituto Superior de Engenharia de Lisboa.
+Professor [nome], professor-adjunto do Instituto Superior de Engenharia de Lisboa.
 
 Vogal suplente:
 
-Professora Maria Luísa Clara Pinto Ferreira, professora-adjunta do Instituto Superior de Engenharia de Lisboa.
+Professora [nome], professora-adjunta do Instituto Superior de Engenharia de Lisboa.
 
 26 de Setembro de 2002. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

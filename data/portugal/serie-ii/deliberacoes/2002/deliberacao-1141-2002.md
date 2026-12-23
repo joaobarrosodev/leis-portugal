@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1141/2002. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 25 de Junho de 2002:
 
-Dr. Paulo Tavares de Brito Amaral, juiz de direito, em comissão permanente de serviço no Tribunal Administrativo de Círculo e no Tribunal Tributário de 1.ª Instância agregados de Ponta Delgada - dada por finda, a seu pedido, a referida comissão de serviço.
+Dr. [nome], juiz de direito, em comissão permanente de serviço no Tribunal Administrativo de Círculo e no Tribunal Tributário de 1.ª Instância agregados de Ponta Delgada - dada por finda, a seu pedido, a referida comissão de serviço.
 
 27 de Junho de 2002. - O Presidente, Manuel Fernando dos Santos Serra.

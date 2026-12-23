@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:152015961:por
 title: Decreto do Presidente da República n.º 66-F/2020
 short_title: null
-summary: É indultado da pena de quatro meses de prisão, aplicada a Pedro Miguel da Costa Oliveira no processo n.º 51/01.8PELRA,
-  por razões humanitárias
+summary: É indultado da pena de quatro meses de prisão, aplicada a [nome] no processo n.º [número], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado da pena de quatro meses de prisão, aplicada a Pedro Miguel da Costa Oliveira no processo n.º 51/01.8PELRA, por razões humanitárias.
+É indultado da pena de quatro meses de prisão, aplicada a [nome] no processo n.º [número], por razões humanitárias.
 
 Assinado em 22 de dezembro de 2020.
 

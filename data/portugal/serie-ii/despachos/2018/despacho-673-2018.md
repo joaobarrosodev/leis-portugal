@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,27 +130,27 @@ Assim, ao abrigo do n.º 3, do artigo 3.º, da Portaria n.º 260/2016, de 6 de o
 
 1 - Designo, para integrarem a Comissão Nacional para a Proteção dos Animais Utilizados para Fins Científicos, de ora em diante designada por CPAFC, os seguintes membros:
 
-a) A Professora Doutora Yolanda Maria Vaz, em representação da Direção-Geral de Alimentação e Veterinária (DGAV);
+a) A Professora [nome], em representação da Direção-Geral de Alimentação e Veterinária (DGAV);
 
-b) A Doutora Olga Mafalda Salvador Conde Moreira, em representação do Instituto Nacional de Investigação Agrária e Veterinária, I. P. (INIAV);
+b) A Doutora [nome], em representação do Instituto Nacional de Investigação Agrária e Veterinária, I. P. (INIAV);
 
-c) A Mestre Maria João Pereira Figueira Alves, em representação do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P. (INSA);
+c) A Mestre [nome], em representação do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P. (INSA);
 
-d) O Doutor Carlos Alberto Fernandes de Almeida Pereira, em representação da Fundação para a Ciência e a Tecnologia (FCT);
+d) O Doutor [nome], em representação da Fundação para a Ciência e a Tecnologia (FCT);
 
-e) A Professora Doutora Isabel Vitória Neves de Figueiredo Santos Pereira, em representação da Sociedade Portuguesa de Ciências em Animais de Laboratório (SPCAL);
+e) A Professora [nome], em representação da Sociedade Portuguesa de Ciências em Animais de Laboratório (SPCAL);
 
-f) O Professor Doutor George Stilwell, em representação da Ordem dos Médicos Veterinários (OMV);
+f) O Professor Doutor [nome], em representação da Ordem dos Médicos Veterinários (OMV);
 
-g) O Professor Doutor António José Arsénia Nogueira;
+g) O Professor Doutor [nome];
 
-h) A Doutora Isabel Maria Fidalgo dos Santos Silva Carvalho;
+h) A Doutora [nome];
 
-i) O Doutor Vítor Silva Entrudo Fernandes.
+i) O Doutor [nome].
 
 2 - Nas suas ausências e impedimentos os membros referidos designarão casuisticamente os respetivos substitutos.
 
-3 - Para assegurar o secretariado da CPAFC, da responsabilidade do representante da DGAV, é designada a Dr.ª Ana Paula Constantino Mendonça Martins.
+3 - Para assegurar o secretariado da CPAFC, da responsabilidade do representante da DGAV, é designada a Dr.ª [nome].
 
 4 - O presente despacho entra em vigor no dia seguinte ao da sua publicação.
 

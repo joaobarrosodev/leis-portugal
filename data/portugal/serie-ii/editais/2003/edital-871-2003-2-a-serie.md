@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 871/2003 (2.ª série)
 
-Edital n.º 871/2003 (2.ª série). - Lúcia Maria Simões Fernandes Costa, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que:
+Edital n.º 871/2003 (2.ª série). - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que:
 
 1 - Autorizado, por seu despacho de 30 de Maio de 2003, proferido no uso de competência própria, nos termos da alínea i) do artigo 23.º do [Decreto-Lei n.º 24/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1994-495503), de 27 de Janeiro, se encontra aberto, pelo prazo de 30 dias consecutivos contados a partir da data da publicação do presente edital no Diário da República, concurso documental para recrutamento de dois assistentes da carreira docente do ensino superior politécnico, na área científica da Fisioterapia, em conformidade com o artigo 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, e os artigos 4.º, n.º 1, 15.º, 16.º, 20.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e o artigo 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, artigo 29.º do [Decreto-Lei n.º 54/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2003-233303), de 28 de Março, e despacho n.º 26 876/2002, publicado no Diário da República, 2.ª série, n.º 294, de 20 de Dezembro de 2002.
 
@@ -192,19 +194,19 @@ f) Participação em projectos de escolas superiores onde se ministre o curso de
 
 16 - Após deliberação do conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - João António Neves Gil, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+Presidente - [nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 Vogais efectivos:
 
-Maria António Ferreira de Castro, professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
 
-Maria Cristina Damas Argel de Melo, professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
 
 Vogais suplentes:
 
-Maria Teresa Pena Escudeiro Oliveira Bastos, professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
 
-Rui Manuel Urbano Veiga Macedo, professor-adjunto da Escola Superior de Tecnologia da Saúde do Porto.
+[nome], professor-adjunto da Escola Superior de Tecnologia da Saúde do Porto.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

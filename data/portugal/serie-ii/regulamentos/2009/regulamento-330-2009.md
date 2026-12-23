@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -773,11 +775,11 @@ ANCP:
 
 Direcção de Compras Públicas
 
-Rua Laura Alves n.º 4- 11.º, 1050-138 Lisboa
+Rua [morada]- 11.º, [morada] Lisboa
 
-Telefone n.º (+351) 217944200
+Telefone n.º (+351) [número]
 
-Fax n.º (+351) 217944242
+Fax n.º (+351) [número]
 
 Correio electrónico: contacto@ancp.gov.pt
 

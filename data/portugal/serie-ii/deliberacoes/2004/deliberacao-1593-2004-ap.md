@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ Deliberação n.º 1593/2004 - AP. - Por deliberação de 23 de Junho de 2004 do
 
 Com efeitos a 2 de Julho de 2004:
 
-Edite Augusta Molha Amador, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Guilhermina Rosa Pinheiro Lança, enfermeira.
+[nome], enfermeira.
 
-Judite Maria Fernandes Pessoa G. Lince, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Cristina Ribeiro Caixas, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Teresa Falé C. Paulino, enfermeira graduada.
+[nome], enfermeira graduada.
 
 Com efeitos a 19 de Julho de 2004:
 
-Maria Manuela L. Caixas Guerreiro, enfermeira graduada.
+[nome], enfermeira graduada.
 
 Com efeitos a 18 de Agosto de 2004:
 
-Cláudia Isabel Guerreiro Sobral, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Não carece de fiscalização prévia.)
 

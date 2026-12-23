@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1747,7 +1749,7 @@ Instituto de Hidráulica e Recursos Hidrícos (IHRH);
 
 Instituto de Investigação em Arte, Design e Sociedade da FBAUP (I2ADS);
 
-Instituto de Literatura Comparada Margarida Losa (ILC);
+Instituto de Literatura Comparada [nome] (ILC);
 
 Instituto de Patologia e Imunologia Molecular da Universidade do Porto (IPATIMUP);
 
@@ -1859,7 +1861,7 @@ Fundação Centro de Estudos Euro Regionais
 
 Fundação das Universidades Portuguesas
 
-Fundação Hispano-Portuguesa Rei Afonso Henriques
+Fundação [nome]
 
 Fundação Instituto Marques da Silva
 

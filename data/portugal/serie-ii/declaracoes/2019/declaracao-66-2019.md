@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,6 +124,6 @@ A informação ficará arquivada na pasta auxiliar de atas 2019.
 
 Está conforme o original.
 
-17 de julho de 2019. - Pelo Secretariado da Câmara Municipal, Paula Coelho, assistente técnica.
+17 de julho de 2019. - Pelo Secretariado da Câmara Municipal, [nome], assistente técnica.
 
 612560081

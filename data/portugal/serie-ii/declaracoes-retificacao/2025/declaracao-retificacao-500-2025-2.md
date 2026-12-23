@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 500/2025/2
 
-Torna-se pública a retificação ao [Aviso n.º 12288/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/12288-2025-918014301), publicado no Diário da República, 2.ª série, n.º 92, de 14 de maio de 2025, referente à conclusão com sucesso do período experimental de Ana Filipa Fonseca Pires Gonçalves na carreira e categoria de assistente técnico.
+Torna-se pública a retificação ao [Aviso n.º 12288/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/12288-2025-918014301), publicado no Diário da República, 2.ª série, n.º 92, de 14 de maio de 2025, referente à conclusão com sucesso do período experimental de [nome] na carreira e categoria de assistente técnico.
 
 No [Aviso n.º 12288/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/12288-2025-918014301), onde se lê «tendo este celebrado contrato com produção de efeitos a 01 de novembro de 2024» deve ler-se «tendo esta celebrado contrato com efeitos a 16 de dezembro de 2024».
 

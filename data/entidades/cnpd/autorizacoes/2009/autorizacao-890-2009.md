@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14807
 title: Autorização da CNPD n.º 890/2009
 short_title: null
-summary: FERNANDO JOSÉ MAGRO DIAS — Ensaio clínico nº ada-UC-07-102 - avaliação da eficacia e segurança de sete tratamentos
-  de Adacolumn…
+summary: '[nome] — Ensaio clínico nº ada-UC-07-102 - avaliação da eficacia e segurança de sete tratamentos de Adacolumn…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO JOSÉ MAGRO DIAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 1520/2003 (2.ª série)
 
-Portaria n.º 1520/2003 (2.ª série). - Pela [Portaria n.º 995/2002](https://diariodarepublica.pt/dr/detalhe/portaria/995-2002-184696) (2.ª série), de 20 de Junho, publicada no Diário da República, 2.ª série, n.º 151, de 3 de Julho de 2002, foi autorizada a cessão ao Instituto para a Conservação e Exploração da Rede Rodoviária, a título definitivo e mediante a compensação de Euro 19 951,92 a pagar no acto da assinatura do respectivo auto, da parcela de terreno com a área de 26 704 m2, identificada na planta anexa à referida portaria, a destacar da Mata Nacional de Leiria, a qual está descrita na Conservatória do Registo Predial da Marinha Grande sob o n.º 732 e registada a favor do Estado Português pela inscrição G-1.
+Portaria n.º 1520/2003 (2.ª série). - Pela [Portaria n.º 995/2002](https://diariodarepublica.pt/dr/detalhe/portaria/995-2002-184696) (2.ª série), de 20 de Junho, publicada no Diário da República, 2.ª série, n.º 151, de 3 de Julho de 2002, foi autorizada a cessão ao Instituto para a Conservação e Exploração da Rede Rodoviária, a título definitivo e mediante a compensação de Euro 19 951,92 a pagar no acto da assinatura do respectivo auto, da parcela de terreno com a área de 26 704 m2, identificada na planta anexa à referida portaria, a destacar da Mata Nacional de Leiria, a qual está descrita na Conservatória do Registo Predial da Marinha Grande sob o n.º [número] e registada a favor do Estado Português pela inscrição G-1.
 
 Considerando que, por motivos de ordem económica, só agora o Instituto das Estradas de Portugal, que sucedeu ao ICERR, nos termos do [Decreto-Lei n.º 227/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2002-425887), de 30 de Outubro, reuniu condições para proceder ao pagamento da referida compensação e consequentemente à celebração do referido auto;
 

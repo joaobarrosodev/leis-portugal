@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,15 +144,15 @@ g) Número e data do bilhete de identidade, serviço de identificação que o em
 
 9 - O júri do concurso terá a seguinte composição:
 
-Presidente - Professor-adjunto Eugénio Manuel Carvalho Pina de Almeida, director da Escola Superior de Tecnologia de Abrantes.
+Presidente - Professor-adjunto [nome], director da Escola Superior de Tecnologia de Abrantes.
 
 Vogais:
 
-Professora-coordenadora Maria Helena Morgado Monteiro da Escola Superior de Tecnologia de Abrantes.
+Professora-coordenadora [nome] Superior de Tecnologia de Abrantes.
 
-Professor-coordenador Luís Miguel Merca Fernandes da Escola Superior de Tecnologia de Tomar.
+Professor-coordenador [nome] Superior de Tecnologia de Tomar.
 
-Suplente - Professor-adjunto António Pires da Silva da Escola Superior de Tecnologia de Tomar.
+Suplente - Professor-adjunto [nome] da Escola Superior de Tecnologia de Tomar.
 
 10 - Menção a que se refere o despacho conjunto n.º 373/2000, de 1 de Março: "Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação."
 

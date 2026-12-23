@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222692371:por
 title: Portaria n.º 530/2023
 short_title: null
-summary: Concessão da Medalha de Filantropia e Dedicação, grau prata, ao CMOR FZ RES Paulo Jorge de Sousa Aleixo Martins
+summary: Concessão da Medalha de Filantropia e Dedicação, grau prata, ao CMOR FZ RES [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de filantropia e dedicação, grau prata, ao 740089 CMOR FZ RES Paulo Jorge de Sousa Aleixo Martins, pelos, muito importantes, serviços prestados ao Instituto de Socorros a Náufragos.
+É concedida a medalha de filantropia e dedicação, grau prata, ao [número] CMOR FZ RES [nome], pelos, muito importantes, serviços prestados ao Instituto de Socorros a Náufragos.
 
 28-09-2023. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

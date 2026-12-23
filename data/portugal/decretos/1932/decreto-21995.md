@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21995-1932-597702
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21995-1932-597702
+  content_url: https://files.diariodarepublica.pt/1s/1932/12/29500/24942494.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:52:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a6eafb991c495ccb5273e3d9da36e4e02e8274e484f7f78a33452b2205e1e1dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:52:00Z'
+  checked_at: '2026-12-23T14:48:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21995
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/29500/24942494.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/29500/24942494.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro da Justiça e dos Cultos: hei por bem decretar que sejam definitivamente cedidos à comissão administrativa da Junta de Freguesia de Real, concelho e distrito de Braga, os materiais de construção da antiga igreja paroquial da referida freguesia, para serem aplicados na construção de um novo edifício para escola oficial de ensino primário, e terreno dessa igreja e seu adro, que serão aplicados a logradouro público, com a área de 308"4,70, mediante a indemnização única, para os efeitos do artigo 104.º da lei de 20 de Abril de 1911, de 1.500$, que serão pagos, logo após a publicação do presente diploma, à Comissão Jurisdicional dos Bens Cultuais, por intermédio da comissão sua delegada no . concelho de Braga.
+
+ste decreto será declarado sem efeito se a cessionária der aos bens cedidos aplicação diversa da aqui consignada ou se a construção da escola não estiver cqncluída no prazo de dois anos, contados da presente data, sem que a entidade cessionária fique com direito a qualquer indemnização ou restituição.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 17 de Dezembro de 1932. — AnTÓNIO ÓSCAR DE Fragoso CarMoNA — Manuel Rodrigues Júnior.
+
+LESS SSIS DISCOS Oo

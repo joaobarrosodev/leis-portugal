@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 452/2010
 
 No número do Diário da República a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 17 587/2009, publicado no Diário da República, 2.ª série, n.º 195, de 8 de Outubro de 2009, rectifica-se que, a p. 40 715, onde se lê «Albino Oliveira Matos, assistente operacional,» deve ler-se «Albino Oliveira Matos, assistente técnico,».
+Por ter saído com inexactidão o aviso n.º 17 587/2009, publicado no Diário da República, 2.ª série, n.º 195, de 8 de Outubro de 2009, rectifica-se que, a p. 40 715, onde se lê «[nome], assistente operacional,» deve ler-se «[nome], assistente técnico,».
 
 1 de Março de 2010. - O Vogal do Conselho Directivo, Norberto Sequeira da Rosa.
 

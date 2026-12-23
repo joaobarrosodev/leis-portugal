@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Portaria n.º 1616/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP do Serviço de Material e foram promovidos ao posto de alferes e tenente, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-TEN AL 01047193, Humberto Afonso Carreiras Martins ... 12,85
+TEN AL [número], [nome] ... 12,85
 
-TEN AL 27424492, Carlos Parente Felgueiras ... 12,64
+TEN AL [número], [nome] ... 12,64
 
-TEN AL 25130092, Luís António Torres da Costa ... 12,60
+TEN AL [número], [nome] ... 12,60
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 1998.
 

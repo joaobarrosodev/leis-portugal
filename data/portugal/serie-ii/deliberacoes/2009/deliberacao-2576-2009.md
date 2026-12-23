@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação de 02-09-2009 do Conselho de Administração deste Hospital, e precedendo concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, na categoria de Enfermeiro Especialista em enfermagem de saúde mental e psiquiátrica da carreira de enfermeiro do mapa de pessoal deste Hospital, com efeitos à data da publicação, com:
 
-Susana Cristina Fernandes Forja Paz;
+[nome];
 
-Ermelinda Luz Moreira;
+[nome];
 
-Arlete Rodrigues Lourenço.
+[nome].
 
 4 de Setembro de 2009. - A Coordenadora de Administração de Pessoal, Maria Noémia Sequeira.
 

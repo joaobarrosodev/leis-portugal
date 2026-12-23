@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Procedimento de ajuste directo
 
 Dra. Fátima Felgueiras, Presidente da Câmara Municipal de Felgueiras, torna pública, nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada pela Câmara Municipal em reunião de 08 de Julho de 2009, do teor seguinte:
 
-"Escola Básica de Felgueiras - Presente o projecto de execução da "Escola Básica de Felgueiras" elaborado pela sociedade "INPLENITUS, Arquitectura e Soluções, LDA.", na sequência do contrato celebrado entre o Município de Felgueiras e esta sociedade em 9 de Junho de 2009 e a informação do Director do Departamento de Obras, Ambiente e Serviços Urbanos, Eng. José Ferreira, datada de 7 de Julho de 2009, em anexo.
+"Escola Básica de Felgueiras - Presente o projecto de execução da "Escola Básica de Felgueiras" elaborado pela sociedade "INPLENITUS, Arquitectura e Soluções, LDA.", na sequência do contrato celebrado entre o Município de Felgueiras e esta sociedade em 9 de Junho de 2009 e a informação do Director do Departamento de Obras, Ambiente e Serviços Urbanos, Eng. [nome], datada de 7 de Julho de 2009, em anexo.
 
-Pelo Arq.º António Pedro Mendonça da Silva Gonçalves, foi feita a apresentação ao executivo municipal do projecto de execução da Escola Básica de Felgueiras.
+Pelo Arq.º [nome], foi feita a apresentação ao executivo municipal do projecto de execução da Escola Básica de Felgueiras.
 
 Deliberação - A Câmara delibera por unanimidade aprovar o projecto de execução da Escola Básica de Felgueiras.
 
@@ -114,7 +116,7 @@ E considerando que:
 
 - Entre o Município de Felgueiras e a DREN foi celebrado um "Acordo de Colaboração para a construção da Escola Básica de Felgueiras";
 
-- A informação do Director do Departamento de Obras, Ambiente e Serviços Urbanos, Eng. José Ferreira, acima mencionada, pela qual se vê que a estimativa orçamental da obra se contém nos limites previstos no n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro;
+- A informação do Director do Departamento de Obras, Ambiente e Serviços Urbanos, Eng. [nome], acima mencionada, pela qual se vê que a estimativa orçamental da obra se contém nos limites previstos no n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro;
 
 A Câmara delibera também com base nos pressupostos atrás enunciados e nos termos e para os efeitos do disposto nos n.os 1, a), 2, 3, 5 e 7 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, e ainda do n.º 1 do artigo 5.º e do artigo 6.º ambos do mesmo diploma estabelecer como enquadrável no eixo prioritário "Modernização do Parque Escolar" o investimento denominado "Escola Básica de Felgueiras" e adoptar o procedimento de ajuste directo para execução da empreitada desse investimento. Publicite-se nos termos legais. Baixe ao Departamento de Obras, Ambiente e Serviços Urbanos para que elabore as peças necessárias à abertura do procedimento, tornando-se presente à próxima reunião do executivo para deliberação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 25/09/2012:
 
-Juan Luís Mateo Cadena, Enfermeiro do Mapa de Pessoal deste Hospital, em Regime de Contrato Funções Públicas, por tempo indeterminado - cessa a licença sem remuneração, nos termos do n.º 1 do art.º 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/9, a partir de 23 de setembro de 2012.
+[nome], Enfermeiro do Mapa de Pessoal deste Hospital, em Regime de Contrato Funções Públicas, por tempo indeterminado - cessa a licença sem remuneração, nos termos do n.º 1 do art.º 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/9, a partir de 23 de setembro de 2012.
 
-01/10/2012. - A Responsável dos RH, Lídia Regala.
+01/10/2012. - A Responsável dos RH, [nome].
 
 206427767

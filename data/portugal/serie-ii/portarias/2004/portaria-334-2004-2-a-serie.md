@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 334/2004 (2.ª série)
 
-Portaria n.º 334/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao bombeiro de 2.ª classe João Manuel Mexia Dias, constante da relação adjunta desta portaria, da qual faz parte integrante.
+Portaria n.º 334/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao bombeiro de 2.ª classe [nome], constante da relação adjunta desta portaria, da qual faz parte integrante.
 
 11 de Março de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Portaria n.º 334/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada,
 
 Nome ... Serviços prestados
 
-Bombeiro de 2.ª classe João Manuel Mexia Dias. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na praia da Figueira da Foz em 24 de Janeiro de 2004, onde, ao aperceber-se de que uma banhista se encontrava dentro de água em risco de se afogar, lançou-se de imediato à água e, pondo em perigo a própria vida, devido ao estado de mar bastante adverso que teve de enfrentar, conseguiu alcançar rapidamente essa banhista, mantendo-a em segurança, acalmando-a e impedindo que a mesma se afogasse, até ser recolhida por uma embarcação da Capitania que também tinha acorrido ao local, tendo assim resgatado com vida essa banhista, constituindo esta acção um importante serviço na salvação de náufragos.
+Bombeiro de 2.ª classe [nome]. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na praia da Figueira da Foz em 24 de Janeiro de 2004, onde, ao aperceber-se de que uma banhista se encontrava dentro de água em risco de se afogar, lançou-se de imediato à água e, pondo em perigo a própria vida, devido ao estado de mar bastante adverso que teve de enfrentar, conseguiu alcançar rapidamente essa banhista, mantendo-a em segurança, acalmando-a e impedindo que a mesma se afogasse, até ser recolhida por uma embarcação da Capitania que também tinha acorrido ao local, tendo assim resgatado com vida essa banhista, constituindo esta acção um importante serviço na salvação de náufragos.

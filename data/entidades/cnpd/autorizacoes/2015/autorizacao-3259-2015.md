@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75901
 title: Autorização da CNPD n.º 3259/2015
 short_title: null
-summary: Rui Manuel Santos Moura — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rui Manuel Santos Moura'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 4862/ 2015
 AUTORIZAÇÃO N.º 3259/ 2015
-Rui Manuel Santos Moura, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Auto Rui Moura e endereço Rua Adérito Barbosa 136 4510-171 S.Pedro da Cova
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Auto [nome] e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Oficinas/
 Há visualização das imagens em tempo real.
@@ -93,7 +93,7 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 vida privada, previsto no n.º 2 do artigo 7º da LPD. O artigo 31.º da Lei n.º 34/2013, de 16 de maio, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Rui Manuel Santos Moura
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1595/2000 - AP. - Por deliberação de 17 de Agosto de 2000 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Aníbal Augusto Veiga Torres de Macedo, assistente administrativo principal do quadro de pessoal da Casa do Douro - autorizada a transferência para esta Sub-Região de Saúde, quadro de pessoal do Centro de Saúde de São João da Pesqueira, em idêntica categoria.
+[nome], assistente administrativo principal do quadro de pessoal da Casa do Douro - autorizada a transferência para esta Sub-Região de Saúde, quadro de pessoal do Centro de Saúde de São João da Pesqueira, em idêntica categoria.
 
 30 de Agosto de 2000. - O Coordenador, Fernando Alberto Tomás Nascimento Girão.

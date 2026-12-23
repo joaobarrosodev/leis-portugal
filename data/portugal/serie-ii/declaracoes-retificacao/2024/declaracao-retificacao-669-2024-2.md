@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,45 +88,45 @@ Por ter sido publicado com inexatidão o Despacho n.º 8626/2024, no Diário da 
 
 "Presidente de júri (por delegação de competências do Presidente deste Instituto):
 
-Doutor Sérgio Martins Esteves Cardoso, Professor Adjunto e Diretor da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém;
+Doutor [nome], Professor Adjunto e Diretor da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém;
 
 Vogais Efetivos:
 
-Doutor Nuno Carlos Prazeres Marques Leitão, Professor Coordenador com Agregação da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém (substituindo o Sr. Presidente de júri em caso de ausência e impedimentos);
+Doutor [nome], Professor Coordenador com Agregação da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém (substituindo o Sr. Presidente de júri em caso de ausência e impedimentos);
 
-Doutora Ana Paula Catarino Barreira, Professora Associada com Agregação da Faculdade de Economia da Universidade do Algarve;
+Doutora [nome], Professora Associada com Agregação da Faculdade de Economia da Universidade do Algarve;
 
-Doutor José Alberto Serra Ferreira Rodrigues Fuinhas, Professor Associado com Agregação da Faculdade de Economia da Universidade de Coimbra;
+Doutor [nome], Professor Associado com Agregação da Faculdade de Economia da Universidade de Coimbra;
 
-Doutora Alcina Maria de Almeida Rodrigues Nunes, Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança;
+Doutora [nome], Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança;
 
-Doutora Maria Clara Dias Pinto Ribeiro, Professora Coordenadora do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto;
+Doutora [nome], Professora Coordenadora do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto;
 
 Vogais Suplentes:
 
-Doutora, Cesaltina Maria Pacheco Pires, Professora Catedrática da Escola de Ciências Sociais da Universidade de Évora."
+Doutora, [nome], Professora Catedrática da Escola de Ciências Sociais da Universidade de Évora."
 
 deve ler-se:
 
 "Presidente de júri (por delegação de competências do presidente deste Instituto):
 
-Professor adjunto Sérgio Martins Esteves Cardoso, diretor da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém;
+Professor adjunto [nome], diretor da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém;
 
 Vogais efetivos:
 
-Doutor Nuno Carlos Prazeres Marques Leitão, professor coordenador com agregação da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém (substituindo o presidente de júri em caso de ausência e impedimentos);
+Doutor [nome], professor coordenador com agregação da Escola Superior de Gestão e Tecnologia do Instituto Politécnico de Santarém (substituindo o presidente de júri em caso de ausência e impedimentos);
 
-Doutora Ana Paula Catarino Barreira, professora associada com agregação da Faculdade de Economia da Universidade do Algarve;
+Doutora [nome], professora associada com agregação da Faculdade de Economia da Universidade do Algarve;
 
-Doutor José Alberto Serra Ferreira Rodrigues Fuinhas, professor associado com agregação da Faculdade de Economia da Universidade de Coimbra;
+Doutor [nome], professor associado com agregação da Faculdade de Economia da Universidade de Coimbra;
 
-Doutora Alcina Maria de Almeida Rodrigues Nunes, professora coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança;
+Doutora [nome], professora coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança;
 
-Doutora Maria Clara Dias Pinto Ribeiro, professora coordenadora do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
+Doutora [nome], professora coordenadora do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
 
 Vogais suplentes:
 
-Doutora Cesaltina Maria Pacheco Pires, professora catedrática da Escola de Ciências Sociais da Universidade de Évora."
+Doutora [nome], professora catedrática da Escola de Ciências Sociais da Universidade de Évora."
 
 5 de agosto de 2024. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Deliberação n.º 191/2002 - AP. - Por deliberação de 11 de Dezembro de 2001 
 
 Autorizada renovação dos contratos de exercício de funções em regime de acumulação entre este Hospital e os profissionais abaixo indicados, pertencentes ao quadro de pessoal do Hospital de São Marcos - Braga, por um período de seis meses, eventualmente renováveis, ao abrigo dos artigos 31.º, n.º 1, e seguintes do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção dada pelo [Decreto-Lei n.º 407/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), de 17 de Outubro, com observância do disposto no artigo 8.º do [Decreto-Lei n.º 413/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1998-285557), de 23 de Dezembro, e ainda do regime da circular normativa n.º 16/94, do DRHS, para exercerem funções de enfermeiro especialista, área de saúde materna/obstetrícia, com horário semanal de dezoito horas e início em:
 
-António Augusto Martins Sousa - 2 de Novembro de 2001.
+[nome] - 2 de Novembro de 2001.
 
-Belmira Lurdes Rebelo Gomes - 16 de Novembro de 2001.
+[nome] - 16 de Novembro de 2001.
 
-Maria João Amorim Rodrigues - 16 de Novembro de 2001.
+[nome] - 16 de Novembro de 2001.
 
 (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 

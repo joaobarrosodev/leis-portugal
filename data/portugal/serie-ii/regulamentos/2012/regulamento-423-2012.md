@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 423/2012
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor de Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 6 de junho de 2011.
+Dr. [nome], Diretor de Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 6 de junho de 2011.
 
 Torna público que, a Assembleia Municipal de Elvas, no uso da competência conferida pela alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18 de setembro, na redação que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), aprovou em sessão de 27 de setembro de 2012, sob proposta da Câmara Municipal, aprovada em sua reunião realizada no dia 12 de setembros de 2012, a Alteração ao Regulamento de Ocupação Municipal de Tempos Livres - OMTL.
 

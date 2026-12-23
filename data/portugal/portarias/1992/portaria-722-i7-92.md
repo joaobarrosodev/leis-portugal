@@ -124,9 +124,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Cardador de Baixo», sito na freguesia e município de Barrancos, com uma área de 304,0759 ha, e «Herdade do Pires», «Guizos» e outras, sitos na freguesia da Granja, município de Mourão, com uma área de 1242,3250 ha, perfazendo uma área de 1546,40 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a João Geada, como entidade equiparada a pessoa colectiva com o n.º 803683502 e sede no Monte Novo do Castelo, Amareleja, a zona de caça turística de Monte Novo do Castelo e outras (processo n.º 1103 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a [nome], como entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada], a zona de caça turística de Monte Novo do Castelo e outras (processo n.º 1103 da Direcção-Geral das Florestas).
 
-3.º João Geada, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

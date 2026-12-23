@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Deliberação n.º 712/2002
 
-Deliberação n.º 712/2002. - Delegações de competências e autorizações. - Encontrando-se vago o cargo de director de serviços de Telecomunicações e Transportes deste Instituto, deliberou este conselho de direcção oportunamente confiar à administradora hospitalar de 2.ª classe Dr.ª Maria Alexandra Fiadeiro Alves da Silva a responsabilidade de coordenar as actividades do referido serviço.
+Deliberação n.º 712/2002. - Delegações de competências e autorizações. - Encontrando-se vago o cargo de director de serviços de Telecomunicações e Transportes deste Instituto, deliberou este conselho de direcção oportunamente confiar à administradora hospitalar de 2.ª classe Dr.ª [nome] a responsabilidade de coordenar as actividades do referido serviço.
 
-Ao abrigo do disposto no artigo 35.º, n.º 2, e no artigo 36.º do Código do Procedimento Administrativo e no artigo 10.º do [Decreto-Lei n.º 48059](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48059-1967-400846), de 23 de Novembro de 1967, e tendo em vista o disposto no artigo 26.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e com o objectivo de possibilitar a adequada e eficiente prossecução dessa responsabilidade, são conferidas à mesma Dr.ª Maria Alexandra Fiadeiro Alves da Silva as seguintes autorizações e delegações de poderes:
+Ao abrigo do disposto no artigo 35.º, n.º 2, e no artigo 36.º do Código do Procedimento Administrativo e no artigo 10.º do [Decreto-Lei n.º 48059](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48059-1967-400846), de 23 de Novembro de 1967, e tendo em vista o disposto no artigo 26.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e com o objectivo de possibilitar a adequada e eficiente prossecução dessa responsabilidade, são conferidas à mesma Dr.ª [nome] as seguintes autorizações e delegações de poderes:
 
 1 - Assinar toda a correspondência e expediente relativos à Direcção de Serviços de Telecomunicações e Transportes (DSTT), com excepção da endereçada a instâncias de tutela, órgão de soberania ou a dirigentes máximos de organismos do Ministério da Saúde.
 

@@ -4,7 +4,7 @@ id: pt:dre:66503887:por
 title: Declaração n.º 16/2015
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Secretaria-Geral do MDN, das
-  trabalhadoras, Carmelita Maria Rodrigues Simões de Carvalho Mendão e Marta Filipa Bernardes Romão
+  trabalhadoras, [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Conclusão do Período Experimental
 
-Para os efeitos do disposto nos artigos 45.º e 46.º da Lei Geral de Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, declara-se que na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Secretaria-Geral do MDN, as trabalhadoras Carmelita Maria Rodrigues Simões de Carvalho Mendão e Marta Filipa Bernardes Romão concluíram, com sucesso, o período experimental na carreira e categoria de assistente técnico, sendo o respetivo tempo de duração do período experimental contado para efeitos da atual carreira e categoria.
+Para os efeitos do disposto nos artigos 45.º e 46.º da Lei Geral de Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, declara-se que na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Secretaria-Geral do MDN, as trabalhadoras [nome] concluíram, com sucesso, o período experimental na carreira e categoria de assistente técnico, sendo o respetivo tempo de duração do período experimental contado para efeitos da atual carreira e categoria.
 
 26 de janeiro de 2015. - A Diretora de Serviços de Gestão de Recursos Humanos, Ana Isabel Correia Lagartinho Fernandes.
 

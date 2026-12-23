@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,68 +88,68 @@ Portaria n.º 1812/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada
 
 Classe de marinha:
 
-20894, GMAR M Elias Joaquim Vestia Cagarrinho.
+[número], GMAR M [nome].
 
-20294, GMAR M Mónica Alexandra Pereira Martins.
+[número], GMAR M [nome].
 
-21794, GMAR M Marco António Neto Mendes Coimbra.
+[número], GMAR M [nome].
 
-20194, GMAR M Mário Miguel Cortes Sanches.
+[número], GMAR M [nome].
 
-25193, GMAR M Gonçalo Larcher Baganha Fernandes.
+[número], GMAR M [nome].
 
-23694, GMAR M Diogo Gonçalo Barata da Silva Ramos Wanzeller.
+[número], GMAR M [nome].
 
-24393, GMAR M Luís Alberto Fernandes Pimentel.
+[número], GMAR M [nome].
 
-20994, GMAR M Rui Manuel Zambujo Madeira.
+[número], GMAR M [nome].
 
-21394, GMAR M Eduardo Luís Pousadas Godinho.
+[número], GMAR M [nome].
 
 Classe de administração naval:
 
-24094, GMAR AN Nélson Miguel Neves Viegas.
+[número], GMAR AN [nome].
 
-22494, GMAR AN Ana Cristina Mendes da Conceição.
+[número], GMAR AN [nome].
 
-22093, GMAR AN Fernando Gabriel Sebastião Martins Teodósio.
+[número], GMAR AN [nome].
 
-21894, GMAR AN Pedro Miguel Ribeiro Ferreira Cartaxo.
+[número], GMAR AN [nome].
 
-20793, GMAR AN António Pedro Mesquita Bernardino.
+[número], GMAR AN [nome].
 
-24193, GMAR AN David Manuel Fonseca Rodrigues.
+[número], GMAR AN [nome].
 
 Classe de fuzileiros:
 
-336192, GMAR FZ José António da Costa Dias.
+[número], GMAR FZ [nome].
 
-25393, GMAR FZ Mário Jorge Mendes Afonso.
+[número], GMAR FZ [nome].
 
-22294, GMAR FZ João Carlos Cardoso da Silva Caldeira.
+[número], GMAR FZ [nome].
 
 Classe de engenheiros navais:
 
-21594, GMAR EN-AEL Pedro Jorge da Cruz Freitas.
+[número], [nome].
 
-20394, GMAR EN-AEL Nuno Paulo Rocha Roboredo.
+[número], [nome].
 
-21994, GMAR EN-AEL Rui Manuel Andrade Gonçalves.
+[número], [nome].
 
-20694, GMAR EN-MEC Suzana Paula Gomes Fernando da Silva Lampreia.
+[número], GMAR EN-MEC [nome].
 
-23493, GMAR EN-MEC Augusto Miguel Ramos de Brito.
+[número], GMAR EN-MEC [nome].
 
-24793, GMAR EN-MEC Gonçalo Nuno Baptista de Sousa.
+[número], GMAR EN-MEC [nome].
 
-21094, GMAR EN-AEL Armando Jorge Carambola Neutel Lucrécio.
+[número], [nome].
 
-21294, GMAR EN-MEC Pedro Filipe dos Santos Fonseca.
+[número], GMAR EN-MEC [nome].
 
 Estes oficiais satisfazem as condições gerais e especiais de promoção fixadas respectivamente no artigo 56.º e na alínea a) do artigo 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2000, data a partir da qual contam a respectiva antiguidade e lhes é devido o vencimento do novo posto, de acordo com a alínea a) do n.º 1 do artigo 176.º e para os efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
 Estes oficiais, após a sua promoção e tal como vão ordenados, deverão ser colocados na escala de antiguidade do seu posto e respectivas classes pela ordem seguinte:
 
-Na classe de marinha à esquerda do 21293, o segundo-tenente Cláudio Sérgio Sousa Dias, na classe de administração naval à esquerda do 23992, o segundo-tenente Rogério Saraiva Rodrigues, na classe de fuzileiros à esquerda do 21793, o segundo-tenente António Carlos Esquetim Marques, e na classe de engenheiros navais à esquerda do 23193, o segundo-tenente José Miguel Neves Fernandes.
+Na classe de marinha à esquerda do [número], o segundo-tenente [nome], na classe de administração naval à esquerda do [número], o segundo-tenente [nome], na classe de fuzileiros à esquerda do [número], o segundo-tenente [nome], e na classe de engenheiros navais à esquerda do [número], o segundo-tenente [nome].
 
 13 de Novembro de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

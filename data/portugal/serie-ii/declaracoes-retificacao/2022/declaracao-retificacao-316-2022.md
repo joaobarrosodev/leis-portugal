@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Deliberação
 
 Informação n.º 2908/2022 - Prorrogação do Prazo de Elaboração da 4.ª Alteração da 1.ª Revisão do Plano Diretor Municipal - Retificação do [Aviso n.º 6267/2021](https://diariodarepublica.pt/dr/detalhe/aviso/6267-2021-160801968)
 
-Na reunião de 21/03/2022, a Câmara Municipal analisou a Informação n.º 2908/2022, de 15/03/2022, subscrita pela Técnica Superior Florbela Delgado, e deliberou, por unanimidade:
+Na reunião de 21/03/2022, a Câmara Municipal analisou a Informação n.º 2908/2022, de 15/03/2022, subscrita pela Técnica Superior [nome], e deliberou, por unanimidade:
 
 a) Retificar o ponto 1 do aviso n.º 6267/2021, aprovado na reunião pública ordinária de 01 de março de 2021, eliminando "sendo que sobre este prazo sempre prevalecerá o prazo legal que se estima vir a ser prorrogado até 31 de dezembro de 2022 (Projeto do DL que altera o RJIGT - REG. DL 792/XXII/2020)" e passando a ter a seguinte redação: "1. Nos termos do n.º 6 do artigo 76.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, designado Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), determinar a prorrogação do prazo de Elaboração da 4.ª Alteração da 1.ª Revisão do Plano Diretor Municipal de Mealhada, por um período máximo igual ao previamente estabelecido - 634 (seiscentos e trinta e quatro) dias, ou seja, até 6 de julho de 2022";
 
@@ -120,6 +122,6 @@ d) Proceder à publicação e publicitação da presente deliberação, nos term
 
 Aprovação em minuta.
 
-Mealhada, 21 de março de 2022. - A Assistente Técnica, Dália Costa.
+Mealhada, 21 de março de 2022. - A Assistente Técnica, [nome].
 
 615172948

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 137/2000 (2.ª série)
 
-Edital n.º 137/2000 (2.ª série). - Fernando Fragoso Marques, presidente do Conselho Distrital de Lisboa da Ordem dos Advogados, nos termos do n.º 1 do artigo 107.º do Estatuto da Ordem dos Advogado, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, faz saber que o Dr. João Álvaro de Abreu Gautier, que usa o nome abreviado de João Gautier, por acórdão proferido pela 1.ª Secção deste Conselho Distrital, em 30 de Novembro de 1998, no processo disciplinar n.º 33/D/95, e confirmado pelo pleno deste mesmo Conselho, realizado em 13 de Outubro de 1999, que rejeitou o recurso, foi condenado na pena disciplinar de 2 anos de suspensão da sua inscrição, pela prática de condutas violadoras dos artigos 78.º, alíneas a), f) e g), 79.º, alínea a), e 89.º, todos do mesmo Estatuto.
+Edital n.º 137/2000 (2.ª série). - Fernando Fragoso Marques, presidente do Conselho Distrital de Lisboa da Ordem dos Advogados, nos termos do n.º 1 do artigo 107.º do Estatuto da Ordem dos Advogado, aprovado pelo [Decreto-Lei n.º [número]](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, faz saber que o Dr. [nome], que usa o nome abreviado de [nome], por acórdão proferido pela 1.ª Secção deste Conselho Distrital, em 30 de Novembro de 1998, no processo disciplinar n.º [número], e confirmado pelo pleno deste mesmo Conselho, realizado em 13 de Outubro de 1999, que rejeitou o recurso, foi condenado na pena disciplinar de 2 anos de suspensão da sua inscrição, pela prática de condutas violadoras dos artigos 78.º, alíneas a), f) e g), 79.º, alínea a), e 89.º, todos do mesmo Estatuto.
 
 O início da contagem desta pena passará a ser contado a partir do dia seguinte àquele que tiver lugar o levantamento da suspensão da sua inscrição, situação em que, presentemente, se encontra.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ k) Associação Protetora dos Pobres (APP);
 
 l) Associação Casa do Voluntário - Instituição Particular de Solidariedade Social (ACV);
 
-m) Fundação AMI/Centro Porta Amiga (AMI/CPA);
+m) [nome]/Centro Porta Amiga (AMI/CPA);
 
 n) Associação CASA - Centro de Apoio ao Sem-Abrigo;
 

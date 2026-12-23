@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1705/2000 - AP. - Por deliberação de 6 de Julho de 2000 do conselho de administração:
 
-Rosa Paula Araújo Pereira - contratada em 16 de Agosto de 2000, em regime de contrato de trabalho a termo certo, por urgente conveniênica de serviço, por um período de quatro meses, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção do artigo 18.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e do [Decreto-Lei n.º 407/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), de 17 de Outubro, para exercer funções correspondentes à categoria de assistente administrativa.
+[nome] - contratada em 16 de Agosto de 2000, em regime de contrato de trabalho a termo certo, por urgente conveniênica de serviço, por um período de quatro meses, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção do artigo 18.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e do [Decreto-Lei n.º 407/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), de 17 de Outubro, para exercer funções correspondentes à categoria de assistente administrativa.
 
 6 de Setembro de 2000. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

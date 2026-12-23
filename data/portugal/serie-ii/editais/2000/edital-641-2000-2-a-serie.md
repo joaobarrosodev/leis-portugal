@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,18 +134,18 @@ d) Resultado de uma entrevista levada a efeitos para apreciações complementare
 
 10 - O júri terá a seguinte composição:
 
-Presidente - Mestre Maria Isabel Ribeiro Dinis, professora-adjunta da ESAC.
+Presidente - Mestre [nome], professora-adjunta da ESAC.
 
 Vogais efectivos:
 
-Mestre Ana Bela Oliveira Mendes Lopes de Almeida Lopes, professora-adjunta da ESAC.
+Mestre [nome], professora-adjunta da ESAC.
 
-Mestre Noémia Martins Bárbara, professora-adjunta da ESAC.
+Mestre [nome], professora-adjunta da ESAC.
 
 Vogais suplentes:
 
-Mestre Orlando Marcelino Almeida Simões, professor-adjunto da ESAC.
+Mestre [nome], professor-adjunto da ESAC.
 
-Mestre Leila Saade Calil Rodrigues, equiparada a professora-adjunta da ESAC.
+Mestre [nome], equiparada a professora-adjunta da ESAC.
 
 21 de Agosto de 2000. - O Vice-Presidente, José Manuel Torres Farinha.

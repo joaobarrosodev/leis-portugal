@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3407367:por
 title: Declaração de Rectificação n.º 69/2011
 short_title: null
-summary: Rectifica a deliberação relativa à educadora de infância Isabel Gomes Mota e Costa Brotas
+summary: Rectifica a deliberação relativa à educadora de infância [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 69/2011
 
-Por ter sido publicada com inexactidão a deliberação (extracto) n.º 2166/2010 no Diário da República, 2.ª série, n.º 227, de 23 de Novembro de 2010, a p. 57 302, referente à educadora de infância Isabel Gomes Mota e Costa Brotas, procede-se à respectiva rectificação do seguinte modo:
+Por ter sido publicada com inexactidão a deliberação (extracto) n.º 2166/2010 no Diário da República, 2.ª série, n.º 227, de 23 de Novembro de 2010, a p. [número], referente à educadora de infância [nome], procede-se à respectiva rectificação do seguinte modo:
 
 Onde se lê «com o escalão 2, índice 188, com efeitos a partir de 2010-10-29.» deve ler-se «com o escalão 2, índice 188, com efeitos a partir de 2009-10-01.».
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1955/2009
 
-Por ter saído com inexactidão o anexo ao aviso n.º 13 000-F/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, e a declaração de rectificação n.º 1861/2009, publicada no Diário da República, 2.ª série, n.º 150, de 5 de Agosto de 2009, referente a procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para carreira e categoria de assistente operacional, rectifica-se que onde se lê «Escola Secundária D. João V, assistentes operacionais 2 - 0; Escola Secundária de Benavente, assistentes operacionais 1 - 0; Agrupamento de Escolas Alapraia, assistentes operacionais 3 - 0; Agrupamento de Escolas Mafra, assistentes operacionais 10 - 0; Agrupamento de Escolas António Sérgio, assistentes operacionais 6 - 0», deve ler-se «Escola Secundária D. João V, assistentes operacionais 3 - 0; Escola Secundária de Benavente, assistentes operacionais 2 - 0; Agrupamento de Escolas Alapraia, assistentes operacionais 4 - 0; Agrupamento de Escolas Mafra, assistentes operacionais 10 - 1; Agrupamento de Escolas António Sérgio, assistentes operacionais 7 - 0».
+Por ter saído com inexactidão o anexo ao aviso n.º 13 000-F/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, e a declaração de rectificação n.º 1861/2009, publicada no Diário da República, 2.ª série, n.º 150, de 5 de Agosto de 2009, referente a procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para carreira e categoria de assistente operacional, rectifica-se que onde se lê «Escola Secundária D. João V, assistentes operacionais 2 - 0; Escola Secundária de Benavente, assistentes operacionais 1 - 0; Agrupamento de Escolas Alapraia, assistentes operacionais 3 - 0; Agrupamento de Escolas Mafra, assistentes operacionais 10 - 0; Agrupamento de Escolas [nome], assistentes operacionais 6 - 0», deve ler-se «Escola Secundária D. João V, assistentes operacionais 3 - 0; Escola Secundária de Benavente, assistentes operacionais 2 - 0; Agrupamento de Escolas Alapraia, assistentes operacionais 4 - 0; Agrupamento de Escolas Mafra, assistentes operacionais 10 - 1; Agrupamento de Escolas [nome], assistentes operacionais 7 - 0».
 
 Deverá ler-se também «400610, Escola Secundária José Afonso, Rua da República, 2670-468 Loures, assistentes operacionais 1 - 0». Procede-se à republicação integral do anexo do aviso n.º 13 000-F/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009.
 

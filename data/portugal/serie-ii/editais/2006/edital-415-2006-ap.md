@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Edital n.º 415/2006 - AP
 
-Isaltino Afonso Morais, licenciado em Direito, presidente da Câmara Municipal de Oeiras, faz público que esta Câmara Municipal, em reunião ordinária realizada em 12 de Julho de 2006, deliberou, no uso das competências fixadas na alínea a) do n.º 7 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprovar e submeter à Assembleia Municipal, após apreciação pública, o projecto de revisão do Regulamento para o Programa Municipal de Habitação de Auto-Construção do Bairro da Laje, que seguidamente se transcreve:
+[nome], licenciado em Direito, presidente da Câmara Municipal de Oeiras, faz público que esta Câmara Municipal, em reunião ordinária realizada em 12 de Julho de 2006, deliberou, no uso das competências fixadas na alínea a) do n.º 7 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprovar e submeter à Assembleia Municipal, após apreciação pública, o projecto de revisão do Regulamento para o Programa Municipal de Habitação de Auto-Construção do Bairro da Laje, que seguidamente se transcreve:
 
 Programa municipal de habitação de auto-construção do Bairro da Laje
 

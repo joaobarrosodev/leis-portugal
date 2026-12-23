@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -471,7 +473,7 @@ a) Transferência bancária (modo de pagamento preferencial);
 
 b) Numerário, sendo que a prestação pecuniária fica disponível para levantamento pelo/a requerente no Serviço de Tesouraria da Câmara Municipal de Aveiro ou por alguém por este designado mediante respetiva autorização expressa em documento próprio para o efeito.
 
-2 - Nas situações de atribuição de prestação pecuniária de emergência social, o pagamento da despesa é efetuado diretamente pela Cáritas Diocesana de Aveiro, entidade responsável pela atribuição desta tipologia de subsídios, mediante cláusula estipulada em sede de protocolo.
+2 - Nas situações de atribuição de prestação pecuniária de emergência social, o pagamento da despesa é efetuado diretamente pela [nome], entidade responsável pela atribuição desta tipologia de subsídios, mediante cláusula estipulada em sede de protocolo.
 
 ###### Artigo 25.º — Cessação do direito à prestação pecuniária
 

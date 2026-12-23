@@ -4,7 +4,7 @@ id: pt:dre:2110372:por
 title: Declaração de Rectificação n.º 46/2009
 short_title: null
 summary: Rectifica o aviso n.º 29 913/2008, publicado no Diário da República, 2.ª série, n.º 224, de 18 de Dezembro de 2008
-  - reclassificação profissional do funcionário José Lucas Pereira da Cruz para a carreira de motorista de pesados
+  - reclassificação profissional do funcionário [nome] para a carreira de motorista de pesados
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Reclassificação profissional
 
-Para os devidos efeitos se torna público que, no [Aviso n.º 29913/2008](https://diariodarepublica.pt/dr/detalhe/aviso/29913-2008-2349677), publicado no Diário da República, 2.ª série, n.º 244, de 18 de Dezembro de 2008, onde se lê "José Lucas Pereira da Cruz, de Cantoneiro de Limpeza para Condutor de Máquinas Pesadas e Veículos Especiais, escalão 2, índice 165", deve ler-se "José Lucas Pereira da Cruz, de Cantoneiro de Limpeza para Motorista de Pesados, escalão 3, índice 175".
+Para os devidos efeitos se torna público que, no [Aviso n.º 29913/2008](https://diariodarepublica.pt/dr/detalhe/aviso/29913-2008-2349677), publicado no Diário da República, 2.ª série, n.º 244, de 18 de Dezembro de 2008, onde se lê "[nome], de Cantoneiro de Limpeza para Condutor de Máquinas Pesadas e Veículos Especiais, escalão 2, índice 165", deve ler-se "[nome], de Cantoneiro de Limpeza para Motorista de Pesados, escalão 3, índice 175".
 
 23 de Dezembro de 2008. - O Presidente da Câmara, José Gonçalves Sapinho.
 

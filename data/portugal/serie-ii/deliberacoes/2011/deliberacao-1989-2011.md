@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 37.º do Código do Procedimento Administrativo (CPA), do [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), de 26 de Julho, que aprovou a orgânica do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P. (INFARMED, I. P.), dos estatutos do INFARMED, I. P., aprovados pela Portaria n.º 810/2007, de 27 de Julho, e do regulamento interno do INFARMED. I. P., aprovado pelo despacho normativo n.º 5/2008, de 22 de Novembro de 2007, publicado no Diário da República, 2.ª série, n.º 29, de 11 de Fevereiro de 2008, o Conselho Directivo do INFARMED, I. P., delibera:
 
-1 - Delegar com a faculdade de subdelegar, no seu presidente, Prof. Doutor Jorge Manuel Torgal Dias Garcia e, nos casos de ausência falta ou impedimento deste no seu vogal, Dr. António Manuel Oliveira das Neves, as seguintes competências:
+1 - Delegar com a faculdade de subdelegar, no seu presidente, Prof. [nome] e, nos casos de ausência falta ou impedimento deste no seu vogal, Dr. [nome], as seguintes competências:
 
 a) Autorizar a abertura de Procedimentos Concursais, para carreiras gerais ou especiais;
 
@@ -106,7 +108,7 @@ g) Praticar todos os actos previstos no âmbito da avaliação de desempenho no 
 
 h) Praticar todos os actos que se revelem necessários em sede de Sistema Integrado de Gestão e Avaliação de Desempenho na Administração Pública (SIADAP).
 
-2 - Delegar com a faculdade de subdelegar, no seu vogal Dr. António Manuel Oliveira das Neves e, nos casos de ausência, falta ou impedimento destes, no seu presidente, Prof. Doutor Jorge Manuel Torgal Dias Garcia, todas as competências relativas à esfera de intervenção da Direcção de Recursos Humanos, Financeiros e Patrimoniais a competência para a prática dos seguintes actos:
+2 - Delegar com a faculdade de subdelegar, no seu vogal Dr. [nome] e, nos casos de ausência, falta ou impedimento destes, no seu presidente, Prof. [nome], todas as competências relativas à esfera de intervenção da Direcção de Recursos Humanos, Financeiros e Patrimoniais a competência para a prática dos seguintes actos:
 
 a) Autorizar o gozo e a acumulação de férias;
 

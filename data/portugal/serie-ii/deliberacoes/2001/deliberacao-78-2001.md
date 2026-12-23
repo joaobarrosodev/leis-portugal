@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 78/2001
 
-Deliberação n.º 78/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Novembro de 2000 (acta n.º 34/CA/2000), analisada a proposta/DSFIF/308, de 23 de Novembro de 2000, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Santos Monteiro, sita na Praça de Cândido dos Reis, 14, na freguesia de Vendas Novas, concelho de Vendas Novas, distrito de Évora, formulado em 7 de Fevereiro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, considerando que:
+Deliberação n.º 78/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Novembro de 2000 (acta n.º 34/CA/2000), analisada a proposta/DSFIF/308, de 23 de Novembro de 2000, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia [nome], sita na Praça [morada], na freguesia de Vendas Novas, concelho de Vendas Novas, distrito de Évora, formulado em 7 de Fevereiro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, considerando que:
 
 Para o local pretendido não existe aberto concurso para instalação de farmácia (n.º 16.º, n.º 1, da citada portaria);
 
@@ -98,6 +100,6 @@ Que não houve qualquer outra candidatura à pretendida transferência;
 
 Que foram ouvidas a ARS e a Câmara Municipal interessadas, tendo o parecer daquela sido favorável à transferência, sendo que o desta última alertou para o facto de existirem outros pedidos de transferência de farmácia, um dos quais foi indeferido:
 
-Delibera deferir o pedido de transferência da Farmácia Santos Monteiro para a Rua do General Humberto Delgado, 30, freguesia de Vendas Novas, concelho de Vendas Novas, distrito de Évora, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+Delibera deferir o pedido de transferência da Farmácia [nome] para a Rua do General Humberto Delgado, 30, freguesia de Vendas Novas, concelho de Vendas Novas, distrito de Évora, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 24 de Novembro de 2000. - Pelo Conselho de Administração, o Presidente, Miguel Andrade.

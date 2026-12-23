@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ O Instituto da Habitação e da Reabilitação Urbana, I. P. (IHRU, I. P.), é u
 
 Nos termos do n.º 1 do artigo 5.º do referido decreto-lei, o conselho diretivo do IHRU, I. P. é composto por um presidente e dois vogais, nomeados por Resolução do Conselho de Ministros, devendo o perfil, experiência profissional e competências de gestão de um dos vogais ser obrigatoriamente na área financeira.
 
-Atendendo a que a vogal Marta Rebelo de Andrade de Pimental Santos Arruda Moreira apresentou a renúncia ao cargo, torna-se necessário proceder à nomeação de um novo vogal, para completar o mandato em curso do conselho diretivo do IHRU, I. P., que termina em 4 de outubro de 2017.
+Atendendo a que a vogal [nome] apresentou a renúncia ao cargo, torna-se necessário proceder à nomeação de um novo vogal, para completar o mandato em curso do conselho diretivo do IHRU, I. P., que termina em 4 de outubro de 2017.
 
 A remuneração dos membros do conselho diretivo deste instituto público de regime especial obedece ao disposto na [Resolução do Conselho de Ministros n.º 71/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/71-2012-174787), de 29 de agosto.
 
@@ -120,7 +122,7 @@ Assim:
 
 Nos termos do n.º 1 do artigo 5.º do [Decreto-Lei n.º 175/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2012-179064), de 2 de agosto, alterado pelo [Decreto-Lei n.º 102/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2015-67409483), de 5 de junho, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, para completar o mandato em curso (2012-2017), Georgete Marques Félix para o cargo de vogal do conselho diretivo do Instituto da Habitação e da Reabilitação Urbana, I. P., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciadas na nota curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, para completar o mandato em curso (2012-2017), [nome] para o cargo de vogal do conselho diretivo do Instituto da Habitação e da Reabilitação Urbana, I. P., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciadas na nota curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Determinar que a presente resolução produz efeitos a partir de 16 de julho de 2015.
 
@@ -128,26 +130,6 @@ Nos termos do n.º 1 do artigo 5.º do [Decreto-Lei n.º 175/2012](https://diari
 
 ## ANEXO — Nota curricular
 
-Dados pessoais:
-
-Nome - Georgete Marques Félix;
-
-Data de nascimento - 6 de abril de 1976;
-
-Habilitações Académicas:
-
-Pós-Graduação em Finanças e Gestão do Setor Público (Instituto de Direito Económico, Financeiro e Fiscal da Faculdade de Direito da Universidade de Lisboa - 2004)
-
-Licenciatura em Contabilidade e Administração, Ramo: Auditoria (Instituto Superior de Contabilidade e Administração de Lisboa - 2003)
-
-Experiência profissional relevante:
-
-Diretora do Departamento de Gestão Financeira e Administração no Instituto da Vinha e do Vinho, I. P. (desde 2012-10-05), responsável pelas áreas de gestão financeira e orçamental, gestão de recursos humanos, gestão patrimonial, logística, sistemas e tecnologias de informação e comunicação, planeamento e gestão estratégica; diretora do Departamento de Gestão Financeira e Administração Geral no Instituto da Vinha e do Vinho, I. P. (2010-05-05 a 2012-10-04); coordenadora do Setor de Gestão Financeira, de Recursos Humanos e Serviços Gerais no Instituto da Vinha e do Vinho, I. P. (2007-03-01 a 2010-05-04); técnica Superior no Instituto da Vinha e do Vinho, I. P. (desde 2004-03-01), com funções no âmbito da gestão financeira e controlo orçamental, contabilidade pública, implementação de procedimentos de controlo interno; técnica no Instituto para a Qualidade na Formação, I. P. (2002-12-16 a 2004-02-27) com funções no âmbito da gestão orçamental e contabilidade pública.
-
-Outras informações curriculares:
-
-Programa de Formação Avançada em Gestão Pública (FORGEP) - Instituto Nacional de Administração (INA) - 2008/2009.
-
-Membro da Ordem dos Técnicos Oficiais de Contas.
+[…]
 
 100000096

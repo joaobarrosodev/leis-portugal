@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de competências do Conselho de Administração no Diretor
 
-O Conselho de Administração (C.A.), ao abrigo da alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas do Norte (CICCOPN), homologado pela [Portaria n.º 559/87](https://diariodarepublica.pt/dr/detalhe/portaria/559-1987-419872), de 6 de julho e do artigo 44.º do CPA, delega no Diretor do CICCOPN, Eng.º Rui Jorge Gonçalves Valente, competências para exercer os seguintes poderes:
+O Conselho de Administração (C.A.), ao abrigo da alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas do Norte (CICCOPN), homologado pela [Portaria n.º 559/87](https://diariodarepublica.pt/dr/detalhe/portaria/559-1987-419872), de 6 de julho e do artigo 44.º do CPA, delega no Diretor do CICCOPN, Eng.º [nome], competências para exercer os seguintes poderes:
 
 Pressuposto do exercício de poderes:
 

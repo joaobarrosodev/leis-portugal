@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 54/2003 (2.ª série)
 
-Declaração n.º 54/2003 (2.ª série). - Eleição de um membro para a Alta Autoridade para a Comunicação Social. - Para os efeitos previstos no artigo 12.º e nos termos da alínea b) do n.º 1 do artigo 10.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, declara-se que foi designado para membro da Alta Autoridade para a Comunicação Social o licenciado João Vasco de Lara Everard Amaral.
+Declaração n.º 54/2003 (2.ª série). - Eleição de um membro para a Alta Autoridade para a Comunicação Social. - Para os efeitos previstos no artigo 12.º e nos termos da alínea b) do n.º 1 do artigo 10.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, declara-se que foi designado para membro da Alta Autoridade para a Comunicação Social o licenciado [nome].
 
 28 de Janeiro de 2003. - A Secretária-Geral, Isabel Corte-Real.

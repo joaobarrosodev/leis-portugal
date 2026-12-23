@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:119759
 title: Autorização da CNPD n.º 5435/2018
 short_title: null
-summary: Hugo Miguel dos Santos Gomes — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Hugo Miguel dos Santos Gomes'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 7373/ 2018 1
 Autorização n.º 5435/ 2018
-Hugo Miguel dos Santos Gomes notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um
 Estudo Clínico sem Intervenção, denominado Self-report bias in measuring delinquent behaviour with Portuguese adolescents and young adults: Modes of administration, questionnaire design, and testing effects Enviesamentos nas medidas de comportamento delinquente dos adolescentes e jovens adultos Portugueses: Modos de administração, design do questionário e efeitos de testagem .
 Existe justificação específica, validada pela Comissão de Ética Competente (CEC), para o tratamento do dado pessoal raça/etnia.
@@ -95,7 +95,7 @@ Deliberação n.º 1704/2015.
 O fundamento de legitimidade é o consentimento do titular.
 A informação tratada é recolhida de forma lícita, para finalidade determinada, explícita e legitima e não é excessiva – cf. alíneas a), b) e c) do n.º 1 do artigo 5.º da LPD.
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – Hugo Miguel dos Santos Gomes
+Responsável – [nome]
 Finalidade – Estudo Clínico sem Intervenção, denominado Self-report bias in measuring delinquent behaviour with Portuguese adolescents and young adults:
 Modes of administration, questionnaire design, and testing effects Enviesamentos nas medidas de comportamento delinquente dos adolescentes e jovens adultos
 Portugueses: Modos de administração, design do questionário e efeitos de testagem

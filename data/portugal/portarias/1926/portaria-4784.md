@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4784-1926-142928
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4784-1926-142928
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/28500/22332234.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 480c1910420655284856200d4cf0b499a5372eb230fcccbcccc79aca6eeedb7b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,22 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:32Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4784
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28500/22332234.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28500/22332234.pdf)
+
+Manda o Govêrno da República Portugnesa, pelo Mipistro das Finanças, que nas circunscrições onde não existam associações de classe de pessoal corticeiro o fis. cal operário a que se refere o artigo 2.º do regulamento de 21 de Novembro de 1910 seja eleito nas administrações dos concelhos sedes “dessas circunscrições, pelos. operários residentes na área, das mesmas, o que para tal fim serão convocados, por editais, com oito dias de. antecedência, e bem assim que as respectivas assuciações de classe ou administradores de concelhos (conforme o fiscal operário seja eleito pelas aludidas. asgociações ou nas administrações dos concelhos) fiquem obrigados a enviar mensalmente à 2,2 Repartição da Direcção Geral da Contabilidade Pública, por intermédio dos respectivos gevernadores civis, a informação de que trata o § único do artigo 3.º do mesmo decreto, informação esta que acompanhará as fôlhas da despesa com a fiscalização das cortiças relativa aos meses a que digam respeito. - Fe . eo : . Paços do Govêrno da República, 16 de Dezembro de 126. —0O Ministrô das Finanças, João José Sinel de Cordes. - Pos .

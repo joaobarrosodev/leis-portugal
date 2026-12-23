@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ validation:
 
 # Portaria n.º 410/2006 (2.ª série)
 
-Portaria n.º 410/2006 (2.ª série). - Por portaria de 25 de Janeiro de 2006 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, em execução do acordão de 23 de Outubro de 2003 do Tribunal Central Administrativo, e nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea e) do artigo 217.º e no artigo 242.º do referido Estatuto, o militar TCOR QEO RES 02329965, Norberto Daniel Rodrigues.
+Portaria n.º 410/2006 (2.ª série). - Por portaria de 25 de Janeiro de 2006 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, em execução do acordão de 23 de Outubro de 2003 do Tribunal Central Administrativo, e nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea e) do artigo 217.º e no artigo 242.º do referido Estatuto, o militar TCOR QEO RES [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 1 de Janeiro de 2000, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 2, índice 500, da estrutura remuneratória do novo posto, nos termos do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR QEO 03444864, José Eduardo de Jesus Henriques.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR QEO [número], [nome].
 
 Transitou para a situação de reserva a seu pedido em 23 de Julho de 2001. Regressou ao serviço, na situação de reserva activa no período de 1 de Janeiro de 2002 a 31 de Dezembro de 2003.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,7 +155,7 @@ h) Balcões de entidades bancárias com estabelecimento na Freguesia de Arcozelo
 
 ###### Artigo 5.º — Inscrições
 
-O acesso ao serviço MOB+JFA é feito por requisição prévia, com a antecedência mínima de 48 horas relativamente ao dia da prestação do serviço, presencialmente na secretaria da JFA, por contacto telefónico com a mesma (227536600) ou por correio eletrónico secretaria@jf-arcozelo.pt.
+O acesso ao serviço MOB+JFA é feito por requisição prévia, com a antecedência mínima de 48 horas relativamente ao dia da prestação do serviço, presencialmente na secretaria da JFA, por contacto telefónico com a mesma ([número]) ou por correio eletrónico secretaria@jf-arcozelo.pt.
 
 ###### Artigo 6.º — Regras de utilização
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1515937:por
 title: Declaração n.º 316/2008
 short_title: null
-summary: Ratificação da punição aplicada ao soldado n.º 1990969, Nelson David Mayer Alkayn Santos de Lemos, da Brigada Territorial
-  n.º 2, da Guarda Nacional Republicana
+summary: Ratificação da punição aplicada ao soldado n.º [número], [nome], da Brigada Territorial n.º 2, da Guarda Nacional
+  Republicana
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Declaração n.º 316/2008
 
-Por despacho de SS. Ex.ª o Ministro da Administração Interna de 19 de Agosto de 2008, foi ratificada e determinada a aplicação da pena disciplinar de separação de serviço, por violação do n.º 1 do artigo 8.º, o n.º 1 e n.º 2, alínea a), do artigo 10.º, o n.º 1, alínea a), e n.º 2, alíneas a) e c), do artigo 11.º, o n.º 1 e n.º 2, alíneas a) e b), do artigo 12.º, o n.º 1 e n.º 2, alínea a), do artigo 13.º, n.º 1 e n.º 2, alíneas a), f) e l), do artigo 14.º, o n.º 1 e n.º 2, alínea a), do artigo 17.º, e o n.º 1 e n.º 2, alíneas a), c), d) e e), do artigo 21.º, todos do RDGNR, por despacho de 26 de Dezembro de 2007, de SS. Ex.ª o Secretário de Estado Adjunto e da Administração Interna, publicada no Diário da República, 2.ª série, n.º 46, de 5 de Março de 2008 (p. 9175), ao soldado n.º 1990969, Nelson David Mayer Alkayn Santos de Lemos, da Brigada Territorial n.º 2, da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento.)
+Por despacho de SS. Ex.ª o Ministro da Administração Interna de 19 de Agosto de 2008, foi ratificada e determinada a aplicação da pena disciplinar de separação de serviço, por violação do n.º 1 do artigo 8.º, o n.º 1 e n.º 2, alínea a), do artigo 10.º, o n.º 1, alínea a), e n.º 2, alíneas a) e c), do artigo 11.º, o n.º 1 e n.º 2, alíneas a) e b), do artigo 12.º, o n.º 1 e n.º 2, alínea a), do artigo 13.º, n.º 1 e n.º 2, alíneas a), f) e l), do artigo 14.º, o n.º 1 e n.º 2, alínea a), do artigo 17.º, e o n.º 1 e n.º 2, alíneas a), c), d) e e), do artigo 21.º, todos do RDGNR, por despacho de 26 de Dezembro de 2007, de SS. Ex.ª o Secretário de Estado Adjunto e da Administração Interna, publicada no Diário da República, 2.ª série, n.º 46, de 5 de Março de 2008 (p. 9175), ao soldado n.º [número], [nome], da Brigada Territorial n.º 2, da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento.)
 
 26 de Agosto de 2008. - O Chefe do Estado-Maior, José Gabriel Brás Marcos, major-general.

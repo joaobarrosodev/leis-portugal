@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 567/2008
 
-Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a Carlos Francisco Franco Furtuoso Teodoso e Tiago Miguel Marco Antunes, pelo importante serviço prestado na salvação de náufragos, bem patenteada pela pronta actuação, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento ocorrida na praia do Pisão, Santa Cruz, em 13 de Dezembro de 2007, onde, ao presenciarem o naufrágio da embarcação de pesca local PE-2296-L LAVI e verificando a aflição dos tripulantes na zona de rebentação, com ondas de cerca de 2,5 m, sem hesitar, entraram de imediato na água e resgataram dois tripulantes que transportaram para a praia, tendo de seguida regressado ao mar, em busca do terceiro tripulante que, mau grado os esforços desenvolvidos, já não conseguiram localizar.
+Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a [nome], pelo importante serviço prestado na salvação de náufragos, bem patenteada pela pronta actuação, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento ocorrida na praia do Pisão, Santa Cruz, em 13 de Dezembro de 2007, onde, ao presenciarem o naufrágio da embarcação de pesca local PE-2296-L LAVI e verificando a aflição dos tripulantes na zona de rebentação, com ondas de cerca de 2,5 m, sem hesitar, entraram de imediato na água e resgataram dois tripulantes que transportaram para a praia, tendo de seguida regressado ao mar, em busca do terceiro tripulante que, mau grado os esforços desenvolvidos, já não conseguiram localizar.
 
 29 de Maio de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5326-1928-645530
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5326-1928-645530
+  content_url: https://files.diariodarepublica.pt/1s/1928/04/09100/10591059.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:53:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f8c023526e72bcac0cae3d85c618c825e6b0dfbe827e8ced9b452db64198c5ec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:53:48Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5326
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/09100/10591059.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/09100/10591059.pdf)
+
+| Sendo fregúente acontecer, em contraposição com O que dispõe o artigo 1.º do decreto n.º 7:956, de 81 de “Dezembro de 1921, que regulamenta a lei n.º 999, de 15 de Julho de 1920, que muitos indivíduos que se dedicam à vida comercial, pretendendo iludir a boa doutrina do eitado artigo 1.º do mencionado decreto n.º 7:956, adquirem em concelhos estranhos àqueles onde exercom a sua profissão géneros ou mercadorias, dos quais dio a manifesto quantidades muito superiores, certimente com o intuito de se eximirem ao pagamento do imposto ad valorem, 3 por cento, a que são obrigados por efeito das disposições legais em vigor: manda o Go-vêrno da República Portuguesa, pelo Ministro do Inteterior, que só os géneros, produtos ou mercadorias em trânsito que sejam provenientes de outros concelhos e acompanhados dos respectivos certificados de origem ficam isentos daquele imposto. R
+
+Paços do Govêrmno da República, 17 ide Abril de 1928. — O Ministro do Interior, José Vicente de Freitas.

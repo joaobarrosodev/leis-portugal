@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 673/2009
 
-Por ter sido publicado com inexactidão, o Aviso n.º 3806/2009 (extracto) no Diário da República, 2.ª Série, n.º 33 de 17/02/2009, onde se lê "A Presidente do Conselho Executivo - Raquel Maria Mota veiga Carvalho" deve ler-se "A Presidente do Conselho Geral Transitório - Susana Isabel Varandas da Silva Alves".
+Por ter sido publicado com inexactidão, o Aviso n.º 3806/2009 (extracto) no Diário da República, 2.ª Série, n.º 33 de 17/02/2009, onde se lê "A Presidente do Conselho Executivo - [nome] veiga Carvalho" deve ler-se "A Presidente do Conselho Geral Transitório - Susana Isabel Varandas da Silva Alves".
 
 25 de Fevereiro de 2009. - A Presidente do Conselho Geral Transitório, Susana Isabel Varandas da Silva Alves.

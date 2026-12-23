@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:215527442:por
 title: Portaria n.º 326/2023
 short_title: null
-summary: Nomeação do Capitão-de-Fragata António Jacinto Coelho Gomes para o cargo «121 200 006 - Adjunto da UE 1», na MILREP,
-  em Bruxelas, Bélgica
+summary: Nomeação do Capitão-de-Fragata [nome] para o cargo «121 200 006 - Adjunto da UE 1», na MILREP, em Bruxelas, Bélgica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto na alínea a) do n.º 1 do artigo 1.º e nos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, na sua redação atual, e nos termos do disposto na [Portaria n.º 606/2009](https://diariodarepublica.pt/dr/detalhe/portaria/606-2009-3534175), de 22 de junho, na sua redação atual, o seguinte:
 
-1 - Nomear o 20689, CFR M António Jacinto Coelho Gomes, para o cargo «121 200 006 - Adjunto da UE 1», na MILREP, em Bruxelas, Bélgica, em substituição do 15833191, COR ART Vítor Manuel Ferreira Lopes, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número], CFR M [nome], para o cargo «121 200 006 - Adjunto da UE 1», na MILREP, em Bruxelas, Bélgica, em substituição do [número], COR ART [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

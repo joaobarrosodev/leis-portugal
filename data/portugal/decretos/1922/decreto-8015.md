@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8015-1922-569964
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8015-1922-569964
+  content_url: https://files.diariodarepublica.pt/1s/1922/02/02600/01110111.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 39ca05a72aae7cd96a027d4bcb5a8519ef894f4773cd48bfe9e04d377625f617
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:45Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8015
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/02600/01110111.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/02600/01110111.pdf)
+
+Tendo ouvido o parecer da Comissão Central de Pescarias, e usando das faculdades que me conferem o artigo 17.º e & 2.º da lei n.º 1:135, de 81 de Março de 1921, e n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919: hei por bem, sob propostas dos Minis-“tros das Finanças e da Marinha, decretar o seguinte:
+
+Artigo 1.º As despesas da indústria da pesca ficam, para efeito de descontos, avaliadas para o ano de 1921 da forma seguinte:
+
+Cercos americanos movidos a vapor ou por outro propulsor mecânico, por mês de pesca Ce 16.665$00 Cercos americanos movidos à vela ou a remos, 'por mês de pesca : 12.500$00 Traineiras movidas a vapor ou por outro propulsor mecânico, por mês de pesca . Cc ge + 3.880$00 Traineiras movidas à vela ou a remos, por mês de pesca ... cc... 2.500$00 Armações de sardinha à valenciana dupla, por mês de pesca. . . . .. . 4.000$00 Armações de sardinha à valenciana simples, por mês de pesca . +. . +... 3.000$09 Grandes xávegas, por mês de pesca e por companha . .. ..... +. 10.000$00 Armações de atum de direito e revés, por temporada de pesca . . . . . . 80.000$00 Armações de atum só de direito ou revés, por temporada de pesca . . . . 60.000$00 Aparelhos de arrasto rebocados por um só vapor (vapor de arrasto), por: mês de pesca + 0. 50.0005800 Aparelhos de arrasto rebocados por dois .
+
+vapores (parelhas), por mês de pesca 50.000$00 Qualquer arte não especificada, por mês de pesca Cr 1.500$00. Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e da Marinha assim o te-' nham entendido e façam executar. Paços do Govêrno da. República, 4 de Fevereiro de 1922.— ANTÓNIO JOSÉ DE ALMEIDA — Vitorino Máximo de Carvalho Guimarães — João Manuel de Carvalho.
+
+DICA DOG CIAL X OCETOACRT> xo coa.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:273235:por
 title: Decreto n.º 16319
 short_title: null
-summary: Eleva as pensões mensais dos legados instituídos por Ventura Terra e pagos pelo rendimento dos bens deixados às Escolas
+summary: Eleva as pensões mensais dos legados instituídos por [nome] e pagos pelo rendimento dos bens deixados às Escolas
   de Belas Artes de Lisboa e Pôrto
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857575063:por
 title: Deliberação n.º 405/2024
 short_title: null
-summary: Delegação de competências do conselho diretivo no vice-presidente Rui Manuel Palmeiro dos Santos.
+summary: Delegação de competências do conselho diretivo no vice-presidente [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Encontrando-se a mencionada unidade operacional já habilitada com os seus respe
 
 Neste pressuposto e estando em curso no instituto, a designação de dirigentes intermédios para o conjunto das demais unidades orgânicas, realidade que levará a que em momento adequado se processe à definição das delegações de competências na Presidente e nos Vice-Presidentes, importa, desde já, por força da assunção de competências em matéria cultural desde o pretérito dia 1 de janeiro de 2024, permitir que o exercício efetivo dos poderes de decisão sobre a Unidade de Cultura e, consequentemente, a decisão de todas as matérias naquela unidade e divisões tratadas, possa ser imputada a um dos Vice-Presidentes.
 
-O Conselho Diretivo, em reunião datada de 15 de janeiro de 2024, deliberou, por unanimidade, que a Unidade de Cultura deste instituto seja afeta em termos de dependência funcional e de pronúncia final a tomar face ao conteúdo da sua intervenção administrativa, no Vice-Presidente Rui Manuel Palmeiro dos Santos, nos seguintes termos:
+O Conselho Diretivo, em reunião datada de 15 de janeiro de 2024, deliberou, por unanimidade, que a Unidade de Cultura deste instituto seja afeta em termos de dependência funcional e de pronúncia final a tomar face ao conteúdo da sua intervenção administrativa, no Vice-Presidente [nome], nos seguintes termos:
 
 a) Na área da salvaguarda do património classificado e em vias de classificação, a emissão de pareceres e despachos sobre procedimentos urbanísticos em Zonas de Proteção, nos termos da lei, bem como a tramitação do pedido de reuniões técnicas e eventuais reclamações e/ou reanálise processual;
 

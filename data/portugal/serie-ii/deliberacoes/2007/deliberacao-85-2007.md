@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 85/2007
 
-Por deliberação do conselho de administração deste Hospital de 12 de Dezembro de 2006, Dina Maria Mingates Almeida Tábuas Fernandes, assistente administrativa especialista, e Marlene Alexandra Machado Pinto, assistente administrativa principal, foram nomeadas, nos termos do n.º 2 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, e do n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, para exercerem funções de secretariado na administração, com efeitos a 5 de Dezembro de 2006.
+Por deliberação do conselho de administração deste Hospital de 12 de Dezembro de 2006, [nome], assistente administrativa especialista, e [nome], assistente administrativa principal, foram nomeadas, nos termos do n.º 2 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, e do n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, para exercerem funções de secretariado na administração, com efeitos a 5 de Dezembro de 2006.
 
 27 de Dezembro de 2006. - O Vogal Executivo, Serafim Machado e Sousa.

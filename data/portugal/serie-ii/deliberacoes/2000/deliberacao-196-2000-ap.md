@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 196/2000 - AP. - Por deliberação de 18 de Novembro de 1999 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Maria Amélia Peres Rodrigues Olias - nomeada, provisoriamente, por urgente conveniência de serviço, em resultado de concurso, assistente de medicina física e de reabilitação do quadro deste Centro, com efeitos a 2 de Dezembro de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, provisoriamente, por urgente conveniência de serviço, em resultado de concurso, assistente de medicina física e de reabilitação do quadro deste Centro, com efeitos a 2 de Dezembro de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Dezembro de 1999. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

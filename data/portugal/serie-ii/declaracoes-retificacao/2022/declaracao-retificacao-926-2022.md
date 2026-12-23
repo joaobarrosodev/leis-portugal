@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 «Vogais Efetivos:
 
-Doutora Vanda Maria dos Santos Nascimento, professora coordenadora da Escola Superior de Dança do Instituto Politécnico de Coimbra.»
+Doutora [nome], professora coordenadora da Escola Superior de Dança do Instituto Politécnico de Coimbra.»
 
 deve ler-se:
 
 «Vogais efetivos:
 
-Doutora Vanda Maria dos Santos Nascimento, professora coordenadora da Escola Superior de Dança do Instituto Politécnico de Lisboa.»
+Doutora [nome], professora coordenadora da Escola Superior de Dança do Instituto Politécnico de Lisboa.»
 
 25 de outubro de 2022. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor Elmano da Fonseca Margato.
 

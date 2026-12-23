@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ As alterações ao Regulamento agora aprovadas, entram em vigor 15 dias após a 
 
 Para constar se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume e nos jornais locais.
 
-E eu, Amélia de Matos Tavares Gomes, chefe da Divisão Administrativa e Financeira, em substituição, o subscrevi.
+E eu, [nome], chefe da Divisão Administrativa e Financeira, em substituição, o subscrevi.
 
 9 de Setembro de 2002. - O Presidente da Câmara, Eduardo Manuel Martins Coelho.

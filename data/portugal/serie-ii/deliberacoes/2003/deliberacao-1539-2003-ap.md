@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1539/2003 - AP. - Por deliberação do conselho de administração de 23 de Julho de 2003:
 
-Ana Lúcia Caeiro Ramos, Andreia Sofia Gomes Trindade, Elisabete Alexandra Perfeito Lima, Elisabete Cristina Gomes Saiote, Inês Margarida Vieira Vicente, Isabel Cristina Gaspar Pena, João Paulo dos Santos Silva, Mara Isabel Machado Borges, Marta Isabel Gomes Pereira, Nuno Jorge Coelho Frango, Rui Alexandre Azevedo da Silva Pardal, Vânia Lisa Laranjo Gregório - contratados, por urgente conveniência de serviço, como enfermeiros, em regime de contrato administrativo de provimento, com efeitos a partir de 28 de Julho de 2003, data de início de funções. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - contratados, por urgente conveniência de serviço, como enfermeiros, em regime de contrato administrativo de provimento, com efeitos a partir de 28 de Julho de 2003, data de início de funções. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Setembro de 2003. - O Director, Alfredo Lacerda Cabral.

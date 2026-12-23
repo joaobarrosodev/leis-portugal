@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ Divulga a lista de ordenação final do Procedimento concursal comum para preenc
 
 Classificação Final:
 
-1.º Dr. Diogo Bernardo Matos - 19,75 valores;
+1.º Dr. [nome] - 19,75 valores;
 
-2.º Dra. Sandra Rodrigues Barros - 19,25 valores.
+2.º Dra. [nome] - 19,25 valores.
 
 13 de setembro de 2024. - O Diretor do Serviço de Recursos Humanos, Rogério Fernandes Costa.
 

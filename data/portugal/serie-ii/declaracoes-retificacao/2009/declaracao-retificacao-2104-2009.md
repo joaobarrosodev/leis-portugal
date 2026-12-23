@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2104/2009
 
-Por ter saído com inexactidão no aviso (extracto) n.º 13362/2009 (2.ª série), publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2009, rectifica-se que onde se lê «Francisco Javier Danmartím Sánchez» deve ler-se «Francisco Javier Sanmartím Sánchez».
+Por ter saído com inexactidão no aviso (extracto) n.º 13362/2009 (2.ª série), publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 21 de Agosto de 2009. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Silva Sabino.
 

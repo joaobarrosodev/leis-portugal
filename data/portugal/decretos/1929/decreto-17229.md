@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17229-1929-293681
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17229-1929-293681
+  content_url: https://files.diariodarepublica.pt/1s/1929/08/18700/18531853.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:00:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 61c2489a29fb8c2b2ad4aac19a6a656778357ae0f8e87535c74deb9a70724c32
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:00:16Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17229
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/18700/18531853.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/18700/18531853.pdf)
+
+Atendendo às razões que assistem aos professores das escolas móveis oficiais, legalmente diplomados, de poderem ser admitidos aos concursos para o provimento das escolas de ensino primário elementar, nas mesmas condições em que o são os professores destas escolas;
+
+Atendendo a que aos referidos professores já é contado o sou serviço para efeitos de valorização do respectivo diploma;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.” do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça' do disposto no artigo 1.º do decreto n.º 15: 391, de 9 de Abril do 1928, sob proposta do Ministro da Instrução Pública:
+
+Hei por bem decretar o seguinte: .
+
+Artigo 1.º E considerado para cfeitos do disposto nos artigos 64.º e seguintes do decreto n.º 6:137, de 29 de Setembro de 1919, o serviço prestado nas escolas móveis oficiais pelos professores legalmente diplomados.
+
+Art. 2.º E revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Goyêrno da República, 81 de Julho de 1929. Antóxio Óscar DE FRAGOSO CspMoxA— Francisco Xavier da Silva Teles.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:554
 title: Autorização da CNPD n.º 90/2008
 short_title: null
-summary: SALVADOR MANUEL CORREIA MASSANO CARDOSO — Estudo observacional
+summary: '[nome] — Estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SALVADOR MANUEL CORREIA MASSANO CARDOSO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 3651/07
-AUTORIZAÇÃO N°9O/2008 1 - Salvador Manuel Correia Massano Cardoso, médico epidemiologista, vem notificar à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito com a finalidade de participar na elaboração de um estudo observacional transversal em doentes diabéticos Tipo 1 e Tipo 2 com idade superior a 18 anos seguidos em consulta de especialidade. O estudo tem como objectivo a avaliação do colesterol da LDL em doentes diabéticos em duas consultas sucessivas, mediante medições efectuadas na própria consulta, a fim de permitir avaliar as co-morbilidades associadas à diabetes.
+AUTORIZAÇÃO N°9O/2008 1 [nome], médico epidemiologista, vem notificar à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito com a finalidade de participar na elaboração de um estudo observacional transversal em doentes diabéticos Tipo 1 e Tipo 2 com idade superior a 18 anos seguidos em consulta de especialidade. O estudo tem como objectivo a avaliação do colesterol da LDL em doentes diabéticos em duas consultas sucessivas, mediante medições efectuadas na própria consulta, a fim de permitir avaliar as co-morbilidades associadas à diabetes.
 As variáveis registadas são: idade, sexo, concelho de residência, estatuto profissional, habilitações académicas, dados antropométricos, exames médicos, classes terapêuticas prescritas.
 Os dados são recolhidos num questionário preenchido em duplicado pelo requerente, incidindo sobre doentes por si acompanhados em consulta. No inquérito não há identificação nominal do titular dos dados. Os dados recolhidos, sem identificação individual, são comunicados ao Instituto de Higiene e Medicina Social da Faculdade de
 Medicina de Coimbra, entidade promotora do estudo.
@@ -105,7 +105,7 @@ DE PROTECÇÃO DE DADOS
 No caso em apreço, a minuta de declaração proposta não satisfaz, pois, os referidos requisitos legais, pelo que deverá ser substituída por outra que assegure ao titular dos dados, no momento da recolha destes, o direito à informação, nos termos estabelecidos no artigo 10° da Lei 67/98, dando-lhe igual conhecimento do direito de acesso e de rectificação, de acordo com o preceituado no artigo 11° do mesmo diploma.
 A informação tratada é recolhida de forma lícita (artigo 5°, n.º1 alínea a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e a intormação recolhida não é excessiva.
 3 - Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na Deliberação n° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais notificado, com as condições supra referidas, consignando-se o seguinte:
-Responsável pelo tratamento: Salvador Manuel Correia Massano Cardoso
+Responsável pelo tratamento: [nome]
 Finalidade do tratamento: participação em estudo observacional transversal em doentes diabéticos Tipo 1 e Tipo 2 com idade superior a 18 anos seguidos em consulta de especialidade, com o objectivo de avaliar o colesterol da LDL em duas consultas sucessivas, mediante medição.
 Categoria de Dados: nome, idade, sexo, concelho de residência, estatuto profissional, habilitações académicas, dados antropométricos, exames médicos, classes terapêuticas prescritas.
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832

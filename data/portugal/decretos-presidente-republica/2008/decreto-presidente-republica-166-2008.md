@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:444223:por
 title: Decreto do Presidente da República n.º 166/2008
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a João Mendes Monteiro
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 30 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a João Mendes Monteiro, de 33 anos de idade, no processo n.º 673/04.5PEAMD, da 3.ª Secção da 8.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões humanitárias e de ressocialização.
+A pena acessória de expulsão do País aplicada a [nome], de 33 anos de idade, no processo n.º [número], da 3.ª Secção da 8.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões humanitárias e de ressocialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

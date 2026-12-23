@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 651/2011
 
-No aviso n.º 6180/2011, publicado no Diário da República, 2.ª série, n.º 44, de 3 de Março de 2011, rectifica-se que onde se lê «assistente operacional Glória Conceição Salgueiro Lourenço, exonerada a seu pedido em 13 de Janeiro de 2011» deve ler-se «assistente operacional Glória Conceição Salgueiro Lourenço, exonerada a seu pedido em 24 de Fevereiro de 2011».
+No aviso n.º 6180/2011, publicado no Diário da República, 2.ª série, n.º 44, de 3 de Março de 2011, rectifica-se que onde se lê «assistente operacional [nome], exonerada a seu pedido em 13 de Janeiro de 2011» deve ler-se «assistente operacional [nome], exonerada a seu pedido em 24 de Fevereiro de 2011».
 
 28 de Março de 2011. - O Director, António Miranda Barros da Silva.
 

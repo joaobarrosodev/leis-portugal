@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -5891,7 +5893,7 @@ b) A realização de ações de fumigação ou desinfestação em apiários, exc
 
 ###### Artigo C-4/10.º — Casos especiais
 
-A realização das atividades que impliquem uso do fogo em áreas integradas no Parque Natural de Montesinho e em áreas da Rede Natura 2000 (Montesinho/Nogueira; Rios Sabor e Maçãs; Morais; Samil) fica ainda sujeita às proibições e autorizações previstas em legislação específica.
+A realização das atividades que impliquem uso do fogo em áreas integradas no Parque Natural de Montesinho e em áreas da Rede Natura 2000 (Montesinho/Nogueira; [nome]; Morais; Samil) fica ainda sujeita às proibições e autorizações previstas em legislação específica.
 
 ###### Artigo C-4/11.º — Realização de fogueiras e queimas de sobrantes
 
@@ -11073,7 +11075,7 @@ f) Serem informados sobre o presente Capítulo;
 
 g) Apresentarem sugestões, propostas e reclamações.
 
-#### SECÇÃO III — ESTÁDIO MUNICIPAL ENG. JOSÉ LUÍS PINHEIRO E PAVILHÃO DA BANCADA
+#### SECÇÃO III — ESTÁDIO MUNICIPAL ENG. [nome]
 
 ###### Artigo H-1/17.º — Horário de funcionamento do Estádio Municipal Eng. José Luís Pinheiro e do Pavilhão da Bancada
 
@@ -11171,7 +11173,7 @@ A exploração do bar é da responsabilidade dos promotores dos eventos que ocor
 
 #### SECÇÃO IV — PAVILHÕES DESPORTIVOS
 
-##### SUBSECÇÃO I — PAVILHÃO MUNICIPAL ARNALDO PEREIRA
+##### SUBSECÇÃO I — PAVILHÃO MUNICIPAL [nome]
 
 ###### Artigo H-1/24.º — Horário de funcionamento do Pavilhão Municipal Arnaldo Pereira
 
@@ -12263,13 +12265,13 @@ O presente Capítulo estabelece os princípios e as normas aplicáveis ao funcio
 
 ###### Artigo H-3/3.º — Estrutura e missão
 
-1 - A BMB encontra-se instalada no Centro Cultural Municipal Adriano Moreira, sito na Praça de Camões, 5300-104 Bragança, sendo constituída por diversos espaços funcionais, designadamente:
+1 - A BMB encontra-se instalada no Centro Cultural Municipal Adriano [nome], sito na Praça de Camões, 5300-104 Bragança, sendo constituída por diversos espaços funcionais, designadamente:
 
 a) Secção de adultos;
 
 b) Secção infantil;
 
-c) Biblioteca Adriano Moreira.
+c) Biblioteca [nome].
 
 2 - A BMB, como centro local de informação, tem por missão tornar acessível aos seus utilizadores o conhecimento e informação de todos os géneros, oferecidos em igualdade de circunstâncias.
 
@@ -12561,7 +12563,7 @@ b) Obras raras, de difícil aquisição ou consideradas de especial valor;
 
 c) Obras em mau estado de conservação;
 
-d) Documentos integrantes do Fundo Local e Biblioteca Adriano Moreira.
+d) Documentos integrantes do Fundo Local e Biblioteca [nome].
 
 8 - Os documentos que não podem sair para empréstimo domiciliário encontram-se identificados com sinalética própria.
 
@@ -19905,7 +19907,7 @@ Apurou-se que o custo da atividade pública local é sempre igual ao valor da ta
 |  | 1.1 | De 3.ª feira a sábado, por dia ou fração | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 2 584,57 € | 0,00 € | 2 584,57 € | 1 | 2 584,60 € | 2 584,60 € | 1 | 0 % | 0 % |
 |  | 1.2 | Domingo e 2.ª feira, por dia ou fração | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 3 876,85 € | 0,00 € | 3 876,85 € | 1 | 3 876,85 € | 3 876,85 € | 1 | 0 % | 0 % |
 
-###### Artigo 21.º — Auditório Paulo Quintela
+###### Artigo 21.º — Auditório [nome]
 
 As taxas do artigo 21.º enquadram-se em dois tipos, Tipo A - as que decorrem de um ato administrativo e Tipo C - as que decorrem da gestão de bens de utilização coletiva, sendo que neste caso o custo total apura-se somando a componente do Tipo A com a do Tipo C.
 
@@ -19920,7 +19922,7 @@ Apurou-se que o custo da atividade pública local é sempre superior ao valor da
 | Descrição | Total Mod | Materiais, FSEs e Outros Custos | Outros Custos Específicos | Máquinas/ Viaturas | Afetação dos Custos de Funcionamento dos Equipamentos | Custos Indiretos | Valor Apurado | Quantidades, prazos e dimensões médias | Valor proposto | Valor total a cobrar médio (usando os prazos e dimensões médias) | Benefício Auferido pelo Particular | Custo Suportado pelo Município | Desincentivo |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Artigo 21.º |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Auditório Paulo Quintela |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Auditório [nome] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. | Cedência do auditório |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 1.1.1 | Dias úteis, por meio-dia | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 188,05 € | 0,00 € | 188,05 € | 1 | 150,00 € | 150,00 € | 1 | 20 % | 0 % |
 |  | 1.1.2 | Dias úteis, por dia ou fração | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 94,02 € | 0,00 € | 94,02 € |  | 85,00 € | 85,00 € | 1 | 10 % | 0 % |
@@ -19975,7 +19977,7 @@ Apurou-se que o custo da atividade pública local é sempre superior ao valor da
 | 2. | Visitas em grupo - por visitante: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 2.1 | Grupos organizados superiores a 10 pessoas com marcação prévia | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 12,44 € | 0,00 € | 12,44 € | 11 | 0,65 € | 7,15 € | 1 | 43 % | 0 % |
 
-###### Artigo 24.º — Centro de Arte Contemporânea Graça Morais
+###### Artigo 24.º — Centro de Arte Contemporânea [nome]
 
 As taxas do artigo 24.º enquadram-se em dois tipos, Tipo A - as que decorrem de um ato administrativo e Tipo C - as que decorrem da gestão de bens de utilização coletiva, sendo que neste caso o custo total apura-se somando a componente do Tipo A com a do Tipo C.
 
@@ -19990,7 +19992,7 @@ Apurou-se que o custo da atividade pública local é sempre superior ao valor da
 | Descrição | Total Mod | Materiais, FSEs e Outros Custos | Outros Custos Específicos | Máquinas/ Viaturas | Afetação dos Custos de Funcionamento dos Equipamentos | Custos Indiretos | Valor Apurado | Quantidades, prazos e dimensões médias | Valor proposto | Valor total a cobrar médio (usando os prazos e dimensões médias) | Benefício Auferido pelo Particular | Custo Suportado pelo Município | Desincentivo |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Artigo 24.º |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Centro de Arte Contemporânea Graça Morais |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Centro de Arte Contemporânea [nome] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. | Visitas individuais - por visitante: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 1.1 | Crianças até aos 12 anos | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 2,85 € | 0,00 € | 2,85 € | 1 | Gratuito | Gratuito | 1 | 100 % | 0 % |
 |  | 1.2 | Adultos e jovens com idade igual ou superior a 13 anos | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 2,85 € | 0,00 € | 2,85 € | 1 | 2,50 € | 2,50 € | 1 | 12 % | 0 % |
@@ -19999,7 +20001,7 @@ Apurou-se que o custo da atividade pública local é sempre superior ao valor da
 | 3. | Oficinas e Workshops |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 3.1 | Oficinas por participante e por dia | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 3,65 € | 0,00 € | 3,65 € | 1 | 3,50 € | 3,50 € | 1 | 4 % | 0 % |
 
-###### Artigo 25.º — Centro Fotografia Georges Dussaud
+###### Artigo 25.º — Centro Fotografia [nome]
 
 As taxas do artigo 25.º enquadram-se em dois tipos, Tipo A - as que decorrem de um ato administrativo e Tipo C - as que decorrem da gestão de bens de utilização coletiva, sendo que neste caso o custo total apura-se somando a componente do Tipo A com a do Tipo C.
 
@@ -20012,7 +20014,7 @@ Os custos comuns totais apurados foram divididos pelo Centro de Fotografia em fu
 | Descrição | Total Mod | Materiais, FSEs e Outros Custos | Outros Custos Específicos | Máquinas/ Viaturas | Afetação dos Custos de Funcionamento dos Equipamentos | Custos Indiretos | Valor Apurado | Quantidades, prazos e dimensões médias | Valor proposto | Valor total a cobrar médio (usando os prazos e dimensõe s médias) | Benefício Auferido pelo Particular | Custo Suportado pelo Município | Desincentivo |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Artigo 25.º |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Centro Fotografia Georges Dussaud |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Centro Fotografia [nome] |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. | Visitas individuais - por visitante: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 1.1 | Crianças até aos 12 anos | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 1,65 € | 0,00 € | 1,65 € | 1 | Gratuito | Gratuito | 1 | 100 % | 0 % |
 |  | 1.2 | Adultos e jovens com idade igual ou superior a 13 anos | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 1,65 € | 0,00 € | 1,65 € | 1 | 1,00 € | 1,00 € | 1 | 39 % | 0 % |
@@ -21192,7 +21194,7 @@ Tabela de Taxas do Município de Bragança
 |  | 1.1 | De 3.ª feira a sábado, por dia ou fração | 2 584,60 € |
 |  | 1.2 | Domingo e 2.ª feira, por dia ou fração | 3 876,85 € |
 | Artigo 21.º |  |  |  |
-| Auditório Paulo Quintela |  |  |  |
+| Auditório [nome] |  |  |  |
 | 1. | Cedência do auditório |  |  |
 |  | 1.1.1 | Dias úteis, por meio dia | 150,00 € |
 |  | 1.1.2 | Dias úteis, por dia ou fração | 85,00 € |
@@ -21219,7 +21221,7 @@ Tabela de Taxas do Município de Bragança
 | 2. | Visitas em grupo - por visitante: |  |  |
 |  | 2.1 | Grupos organizados superiores a 10 pessoas com marcação prévia | 0,65 € |
 | Artigo 24.º |  |  |  |
-| Centro de Arte Contemporânea Graça Morais |  |  |  |
+| Centro de Arte Contemporânea [nome] |  |  |  |
 | 1. | Visitas individuais - por visitante: |  |  |
 |  | 1.1 | Crianças até aos 12 anos | Gratuito |
 |  | 1.2 | Adultos e jovens com idade igual ou superior a 13 anos | 2,50 € |
@@ -21228,7 +21230,7 @@ Tabela de Taxas do Município de Bragança
 | 3. | Oficinas e Workshops |  |  |
 |  | 3.1 | Oficinas por participante e por dia | 3,50 € |
 | Artigo 25.º |  |  |  |
-| Centro Fotografia Georges Dussaud |  |  |  |
+| Centro Fotografia [nome] |  |  |  |
 | 1. | Visitas individuais - por visitante: |  |  |
 |  | 1.1 | Crianças até aos 12 anos | Gratuito |
 |  | 1.2 | Adultos e jovens com idade igual ou superior a 13 anos | 1,00 € |

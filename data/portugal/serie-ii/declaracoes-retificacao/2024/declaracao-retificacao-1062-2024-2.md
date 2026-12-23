@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 23736/2024/2](https://diari
 
 Assim, onde se lê:
 
-«António Manuel Rodrigues Finha; Carina Patrícia Ceríaco Quintas - homologação das listas em 24 de setembro de 2024, para a carreira e categoria acima referida, 1.ª posição, nível 5;»
+«[nome]; [nome] - homologação das listas em 24 de setembro de 2024, para a carreira e categoria acima referida, 1.ª posição, nível 5;»
 
 deve ler-se:
 
-«António Manuel Rodrigues Finha; Carina Patrícia Ceríaco Quintas - homologação das listas em 24 de setembro de 2024, para a carreira e categoria acima referida, 1.ª posição, nível 7;»
+«[nome]; [nome] - homologação das listas em 24 de setembro de 2024, para a carreira e categoria acima referida, 1.ª posição, nível 7;»
 
 (Por subdelegação de assinatura do Vereador, despacho de 12 de dezembro de 2021.)
 

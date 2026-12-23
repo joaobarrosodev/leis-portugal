@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 9878-B/2012, de 20 de julho, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente, os subtenentes da classe de Técnicos Navais em Regime de Contrato:
 
-9103107, Denis Rafael Mendonça Couto
+[número], [nome]
 
-9103207, Patrícia Alexandra Batista Ramos
+[número], [nome]
 
 que satisfizeram as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 299.º e 305.º do mencionado estatuto, a contar de 30 de maio de 2012, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 68.º, ambos daquele estatuto. A promoção produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos do n.º 1 e n.º 3 do artigo 20.º-A da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pela [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9102007, segundo-tenente da classe de Técnicos Navais em Regime de Contrato Sara Salgueiro Proença.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número], segundo-tenente da classe de Técnicos Navais em Regime de Contrato [nome].
 
 27-07-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

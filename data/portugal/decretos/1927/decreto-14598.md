@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14598-1927-679409
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14598-1927-679409
+  content_url: https://files.diariodarepublica.pt/1s/1927/11/25700/22342234.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:22:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 914a764fd237473bab3441bbac99ba5f966ad3732aaaf9ad11e8d3042bc702aa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:22:39Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14598
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/25700/22342234.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/25700/22342234.pdf)
+
+Tendo a Câmara Municipal de Santarém pedido à manutenção da cedência do denominado Palácio da Mitra, da mesma cidade, e 2:000 metros quadrados de terreno da cêrca anexa, que lhe foi feita por decreto publicado no Diário do Govêrno n.º 203, de 29 de Agosto de 1912, mas para lhes serem dados destino e aplicação diferentas dos consignados no mesmo decreto, qual seja a cons- . trução do um edifício com aplicação a laboratório de serviços de higiene e de um mercado coberto para venda de víveres à população da cidade;
+
+Ouvida sôbre este pedido a Comissão Jurisdicional dos Bens Cultuais, foi de parecer favorável;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro da Justiça e dos Cultos, hei por bem decretar: ,
+
+Que seja mantida a cedência feita à Câmara Manicipal de Santarém, pelo decreto publicado no Diário do Govêrno n.º 203, de 29 de Agosto de 1912, relativa ao Palácio da Mitra e terreno anexo, medindo .2:000 metros quadrados. '
+
+Esta cedência fica subordinada às condições seguintes: a) À cessionária pagará à Comissão Jurisdicional dos Bens Cultuais, por intermédio do seu delegado no concelho de Santarém, a renda anual de 1.200$, que principiará a vencer-se desde a data da publicação dêste décreto;
+
+b) Os bens cedidos são exclusivamente aplicados (à construção de um edifício destinado a laboratório de higiene e de um mercado coberto para venda de víveres aos municipes ;
+
+c) Esta cedência caducará, sem qualquer indemnização ou restituição à cessionária, se aos bens cedidos não for dada a aplicação consignada na alínea b) ou se as obras a efectuar não tiverem sido iniciadas no prazo de um ano e concluídas no prazo de três anos, a contar da data da: publicação deste, ou, finalmente, se a renda. não fôr satisfeita pontualmente e conforme o preceituado na alínea a);
+
+d) A cargo da cessionária ficam todas as despesas com a aplicação, beneficiação e seguro dos bens cedios;
+
+e) Esta cedência é irrevogável, nos termos do artigo 6.º da lei n.º 420, de 11 de Setembro de 1915, desde que sejam cumpridas as cláusulas referidas, não podendo, por consequência, o Estado requisitar o prédio arrendado para qualquer serviço público.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 21 de Novembro de 1927. — AnTÓNIO ÓSCAR DE Fragoso CarMoNa— Manuel Rodrigues Júnior.

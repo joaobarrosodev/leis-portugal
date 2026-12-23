@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1642/2000 - AP. - Por deliberação do conselho de administração deste Centro de 19 de Julho de 2000:
 
-Margarida Sizenando Pais Ribeiro da Cunha - nomeada definitivamente, por urgente conveniência de serviço, com efeitos a partir de 24 de Julho de 2000, assistente de fisiatria da carreira médica hospitalar do quadro deste Centro, em regime de tempo completo de trinta e cinco horas semanais, escalão 1, índice 120, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada definitivamente, por urgente conveniência de serviço, com efeitos a partir de 24 de Julho de 2000, assistente de fisiatria da carreira médica hospitalar do quadro deste Centro, em regime de tempo completo de trinta e cinco horas semanais, escalão 1, índice 120, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Agosto de 2000. - O Presidente do Conselho de Administração, Manuel António L. da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 368/2000 (2.ª série) - AP. - Maria do Carmo Pires Almeida Borges, 
 
 Torna público que a Assembleia Municipal da Guarda, em sua sessão ordinária de 30 de Junho do ano em curso, no uso da faculdade que lhe é conferida pelo artigo 14.º do Código das Expropriações aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, deliberou declarar a utilidade pública da expropriação do prédio abaixo indicado, com vista à construção da Nova Biblioteca Municipal.
 
-Prédio misto, denominado Quinta do Alarcão, sito na Quinta do Alarcão, composto por terra de cultura com fruteiras, mata, pastagem e casa de rés-do-chão, 1.º e 2.º andares, com a área coberta de 110 m2 e descoberta de 9989 m2, a confrontar de norte, sul, nascente e poente com caminhos, pertença de Antero Cabral Marques, casado com Maria Alcina de Almeida Baltazar, residentes mesta cidade, inscrito na matriz predial urbana e rústica da freguesia da Sé, concelho da Guarda, sob os n.os 42 e 1567 e descrito na Conservatória do Registo Predial sob o n.º 1758/199201282.
+Prédio misto, denominado Quinta do Alarcão, sito na Quinta do Alarcão, composto por terra de cultura com fruteiras, mata, pastagem e casa de rés-do-chão, 1.º e 2.º andares, com a área coberta de 110 m2 e descoberta de 9989 m2, a confrontar de norte, sul, nascente e poente com caminhos, pertença de [nome], casado com [nome], residentes mesta cidade, inscrito na matriz predial urbana e rústica da freguesia da Sé, concelho da Guarda, sob os n.os 42 e 1567 e descrito na Conservatória do Registo Predial sob o n.º [número].
 
 E para constar se passou o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume e publicados no Diário da República, 2.ª série, e em dois jornais de âmbito nacional e regional, por duas vezes.
 

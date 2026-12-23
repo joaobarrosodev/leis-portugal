@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1368/2001 - AP. - Por deliberação de 21 de Março de 2001 d
 
 De 5 de Janeiro de 2001 até 4 de Janeiro de 2002:
 
-Maria da Conceição Ferreira Sousa Vicente Catarino Araújo.
+[nome].
 
 De 1 de Maio de 2001 até 30 de Abril de 2002:
 
-Maria Elisabete Pinto Magalhães.
+[nome].
 
 21 de Junho de 2001. - A Administradora-Delegada, Elizabete Castela.

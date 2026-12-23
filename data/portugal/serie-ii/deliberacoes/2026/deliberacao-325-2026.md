@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1073671877:por
 title: Deliberação n.º 325/2026
 short_title: null
-summary: Cessação da comissão de serviço, no cargo de diretor executivo do Centro de Educação e Desenvolvimento Francisco
-  Margiochi, do licenciado Jorge Alexandre de Oliveira Duque.
+summary: Cessação da comissão de serviço, no cargo de diretor executivo do Centro de Educação e Desenvolvimento [nome], do
+  licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 325/2026
 
-Em cumprimento do despacho do Conselho Diretivo, de 29/01/2026, faz-se publicamente saber, que o licenciado Jorge Alexandre de Oliveira Duque, a seu pedido, cessou a respetiva comissão de serviço, - renovada pela [Deliberação n.º 681/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/681-2023-215034102), de 30 de junho -, no cargo de Diretor Executivo do Centro de Educação e Desenvolvimento Francisco Margiochi, com efeitos a 31 de março, do corrente ano civil, nos termos e na forma prevista no art. 25.º, n.º 1, alínea i) do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente.
+Em cumprimento do despacho do Conselho Diretivo, de 29/01/2026, faz-se publicamente saber, que o licenciado [nome], a seu pedido, cessou a respetiva comissão de serviço, - renovada pela [Deliberação n.º 681/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/681-2023-215034102), de 30 de junho -, no cargo de Diretor Executivo do Centro de Educação e Desenvolvimento [nome], com efeitos a 31 de março, do corrente ano civil, nos termos e na forma prevista no art. 25.º, n.º 1, alínea i) do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente.
 
 09/03/2026. - A Diretora da Unidade de Recursos Humanos, Maria João Martins Ferreira.
 

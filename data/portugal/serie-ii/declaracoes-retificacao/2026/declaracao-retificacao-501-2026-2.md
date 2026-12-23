@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 26, de 6 de fevereiro de 2026, o [Aviso n.º 2592/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/2592-2026-1039063863), de 3 de outubro de 2025, referente à conclusão com sucesso dos períodos experimentais na carreira e categoria de assistente operacional de vários/as trabalhadores/as, procede-se à seguinte retificação:
 
-OE202404/0531 - onde se lê «[…] Júlia Maria Martins Costa […]» deve ler-se «[…] Júlia Fernanda Martins Costa […]».
+OE202404/0531 - onde se lê «[…] [nome] […]» deve ler-se «[…] [nome] […]».
 
 9 de fevereiro de 2026. - O Presidente, Antero Barbosa, Dr.
 

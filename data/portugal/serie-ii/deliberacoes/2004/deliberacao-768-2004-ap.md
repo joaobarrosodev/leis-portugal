@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 768/2004 - AP
 
-Deliberação n.º 768/2004 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 17 de Março de 2004:
+Deliberação n.º 768/2004 - AP. - Por deliberação do conselho de administração do Hospital de Sousa [nome], Guarda, de 17 de Março de 2004:
 
-Dr.ª Maria de Lurdes dos Santos Oliveira Ferreira Amarelo da Cruz e Dr.ª Alexandrina de Jesus Martins Ramos de Carvalho Gomes - nomeadas definitivamente, precedendo concurso, por urgente conveniência de serviço, assessoras principais da carreira técnica superior de serviço social, a que corresponde o escalão 1, índice 710, com efeitos a partir de 17 de Março de 2004, considerando-se exoneradas da anterior categoria a partir da mesma data.
+Dr.ª [nome].ª [nome] - nomeadas definitivamente, precedendo concurso, por urgente conveniência de serviço, assessoras principais da carreira técnica superior de serviço social, a que corresponde o escalão 1, índice 710, com efeitos a partir de 17 de Março de 2004, considerando-se exoneradas da anterior categoria a partir da mesma data.
 
 18 de Março de 2004. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

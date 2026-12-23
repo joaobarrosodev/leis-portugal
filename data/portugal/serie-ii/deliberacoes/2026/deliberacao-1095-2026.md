@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 1.º e 2.º grau, os trabalhadores infra elencados, que agora cessam funções, com efeitos a 13 de setembro de 2026:
 
-Nuno Miguel Mota Ribeiro, no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego de Torres Vedras;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego de Torres Vedras;
 
-César Augusto Pinto Teixeira, no cargo de Diretor-Adjunto de Centro do Centro de Emprego e Formação Profissional de Lisboa;
+[nome], no cargo de Diretor-Adjunto de Centro do Centro de Emprego e Formação Profissional de Lisboa;
 
-Maria Manuela da Graça Tinoco de Faria Cecílio dos Santos, no cargo de Diretora de Centro do Centro de Emprego de Cascais;
+[nome], no cargo de Diretora de Centro do Centro de Emprego de Cascais;
 
-Maria Helena Amador Rodrigues da Cruz, no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional de Sintra;
+[nome], no cargo de Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional de Sintra;
 
-José Manuel Bento Vitorino, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Lisboa;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Lisboa;
 
-José Manuel Fraga Viegas dos Santos, no cargo de Diretor de Centro do Centro de Formação e Reabilitação Profissional de Alcoitão;
+[nome], no cargo de Diretor de Centro do Centro de Formação e Reabilitação Profissional de Alcoitão;
 
-Mário Rui Policarpo Santana da Silva Lobo, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Vila Franca de Xira.
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Vila Franca de Xira.
 
 17-09-2026. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

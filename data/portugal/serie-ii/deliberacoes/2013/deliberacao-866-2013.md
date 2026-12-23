@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,64 +86,12 @@ validation:
 
 Nos termos do artigo 62.º do Regulamento Interno da Administração Regional do Centro, I. P. (ARSC, I. P.), aprovado pela deliberação n.º 400/2013, de 19 de fevereiro, foi criada a Equipa de Licenciamentos, enquanto estrutura de apoio especializado na dependência hierárquica do Conselho Diretivo, à qual compete assegurar, com vista à abertura ou funcionamento das unidades privadas de serviços de saúde, a instrução dos respetivos processos de licenciamento.
 
-Considerando a competência técnica, aptidão, experiência profissional e formação evidenciadas na sinopse curricular que se anexa à presente deliberação, o Conselho Diretivo delibera designar o licenciado Paulo António Clemente Rodrigues como responsável pela Equipa de Licenciamentos da ARSC, I. P.
+Considerando a competência técnica, aptidão, experiência profissional e formação evidenciadas na sinopse curricular que se anexa à presente deliberação, o Conselho Diretivo delibera designar o licenciado [nome] como responsável pela Equipa de Licenciamentos da ARSC, I. P.
 
 14 de março de 2013. - O Conselho Diretivo da Administração Regional de Saúde do Centro, I. P.: Dr. José Manuel Azenha Tereso, presidente - Dr. Fernando José Ramos Lopes de Almeida, vice-presidente - Dr. Luís Manuel Militão Mendes Cabral, vogal - Dr.ª Maria Augusta Mota Faria da Conceição, vogal.
 
 Sinopse curricular
 
-Identificação:
-
-Nome: Paulo António Clemente Rodrigues
-
-Data de Nascimento: 28 de agosto de 1966
-
-Naturalidade: Sé Nova, Coimbra
-
-Nacionalidade: Portuguesa
-
-Habilitações Literárias:
-
-Frequência do Mestrado em Administração e Gestão Pública (Elaboração da dissertação)
-
-Licenciatura em Gestão e Administração Pública
-
-Experiência Profissional na Administração Pública:
-
-Assessor do Conselho Diretivo da Administração Regional de Saúde do Centro, I. P. (ARSC, IP) desde 21 de dezembro de 2012.
-
-Responsável pela Área Funcional de Prestações Específicas do Departamento de Planeamento e Contratualização da ARSC, IP, desde 13 de fevereiro de 2013.
-
-Cargo Dirigente:
-
-De 1 de abril de 2008 a 28 de maio de 2012 - Responsável do Núcleo de Apoio Geral, em Comissão de Serviço, da Delegação Regional do Centro do Instituto da Droga e da Toxicodependência, I. P.
-
-Carreira Técnica Superior:
-
-De 3 de setembro de 2007 a 31 de março de 2008 - Coordenador da Equipa de Recursos Humanos e Expediente, da Delegação Regional do Centro do Instituto da Droga e da Toxicodependência, I. P.;
-
-Desde 1 de junho de 2007 - Técnico Superior;
-
-Chefe de Repartição
-
-De 1 de setembro de 2000 a 31 de maio de 2007 - Chefe de Repartição, do Centro Regional de Alcoologia de Coimbra Maria Lucília Mercês de Mello;
-
-Outras Funções:
-
-Responsável pela avaliação financeira dos Projetos de Intervenção Comunitária;
-
-Responsável pela execução financeira de Projetos Comunitários;
-
-Participação como presidente ou vogal efetivo em Júris de Procedimentos Concursais;
-
-Organização de Reuniões/Eventos/Congressos.
-
-Formação:
-
-Curso de Alta Direção em Administração Pública (CADAP);
-
-Diploma de Especialização em Gestão Pública;
-
-Frequência de ações de formação nas áreas de Planeamento, Gestão e Administração, Modernização e Qualidade, Recursos Humanos, Financeira e Aprovisionamento e Desenvolvimento Pessoal.
+[…]
 
 206856143

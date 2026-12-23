@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ f) Praticar os actos necessários à arrecadação de receitas;
 
 g) Autorizar a realização de outras despesas não enquadráveis no regime legal do Código dos Contratos Públicos, mas incluídas no âmbito das atribuições do Instituto, desde que devidamente orçamentadas, nomeadamente no que se refere ao apoio às actividades desenvolvidas por estudantes e suas organizações e docentes, nos domínios da formação, da investigação, do desporto, da cultura e da inserção profissional de diplomados;
 
-h) Autorizar o pagamento de despesas em conjunto com o Vice-Presidente José de Freitas Santos, observadas as formalidades legais, nomeadamente no que se refere à prévia autorização da respectiva despesa.
+h) Autorizar o pagamento de despesas em conjunto com o Vice-Presidente [nome], observadas as formalidades legais, nomeadamente no que se refere à prévia autorização da respectiva despesa.
 
-2 - Delegar no vice-presidente do conselho administrativo, José de Freitas Santos, as competências que lhe estão atribuídas para:
+2 - Delegar no vice-presidente do conselho administrativo, [nome], as competências que lhe estão atribuídas para:
 
 a) Requisitar as verbas inscritas no Orçamento Geral de Estado a favor do Instituto;
 
@@ -120,17 +122,17 @@ c) Autorizar as despesas que tenham enquadramento no orçamento do Instituto, no
 
 d) Autorizar a realização de outras despesas não enquadráveis no regime legal do Código dos Contratos Públicos, mas incluídas no âmbito das atribuições do Instituto, desde que devidamente orçamentadas, nomeadamente no que se refere ao apoio às actividades desenvolvidas por estudantes e suas organizações e docentes, nos domínios da formação, da investigação, do desporto, da cultura e da inserção profissional de diplomados;
 
-e) A verificação regular dos fundos disponíveis seja efectuada com base em auditoria de base quadrimestral, sob a coordenação do Vice-Presidente José de Freitas Santos.
+e) A verificação regular dos fundos disponíveis seja efectuada com base em auditoria de base quadrimestral, sob a coordenação do Vice-Presidente [nome].
 
-3 - O Conselho deliberou que os actos de administração relativos ao património do Instituto, sejam exercidos pelo próprio Conselho, sob proposta de qualquer membro e que a supervisão sobre a organização e actualização do inventário e cadastro dos bens móveis e imóveis seja da responsabilidade conjunta do Presidente e do Vice-Presidente José de Freitas Santos.
+3 - O Conselho deliberou que os actos de administração relativos ao património do Instituto, sejam exercidos pelo próprio Conselho, sob proposta de qualquer membro e que a supervisão sobre a organização e actualização do inventário e cadastro dos bens móveis e imóveis seja da responsabilidade conjunta do Presidente e do Vice-Presidente [nome].
 
-4 - O Conselho deliberou ainda, relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, que não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que aqueles procedimentos exigem sempre duas assinaturas, sendo uma obrigatoriamente do Presidente ou do Vice-Presidente, José de Freitas Santos.
+4 - O Conselho deliberou ainda, relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, que não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que aqueles procedimentos exigem sempre duas assinaturas, sendo uma obrigatoriamente do Presidente ou do Vice-Presidente, [nome].
 
 5 - Os pagamentos por transferência bancária no sistema homebanking, são efectuados, após autorização da respectiva ordem de pagamento:
 
 a) Pela Tesouraria, no que se refere ao carregamento de dados no sistema;
 
-b) Pela técnica superior Paula Teixeira, responsável pela Divisão de Serviços Financeiros, ou, na sua ausência, pelo Vice-Presidente José de Freitas Santos, no que se refere à validação dos pagamentos previamente inseridos no sistema pela Tesouraria.
+b) Pela técnica superior [nome], responsável pela Divisão de Serviços Financeiros, ou, na sua ausência, pelo Vice-Presidente [nome], no que se refere à validação dos pagamentos previamente inseridos no sistema pela Tesouraria.
 
 6 - No mesmo contexto, ratificar os actos praticados pelos membros deste Conselho, deste a data de entrada em vigor do Código dos Contratos Públicos, no âmbito das competências agora delegadas.
 

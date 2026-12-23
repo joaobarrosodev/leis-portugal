@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Torna público e para os efeitos previstos no artigo 276.º do [Decreto-Lei n.º
 
 1.1 - Beneficiação da rede viária concelhia:
 
-1.1.1 - Diamantino Jorge & Filhos, Lda., número de identificação fiscal 501268146;
+1.1.1 - [nome] & Filhos, Lda., número de identificação fiscal [número];
 
 1.1.2 - Valor: 168 497 249$, mais IVA - preço global;
 
@@ -166,7 +168,7 @@ Torna público e para os efeitos previstos no artigo 276.º do [Decreto-Lei n.º
 
 2.2.5 - Data de adjudicação: 10 de Maio de 2001.
 
-2.3 - Beneficiação da rede viária concelhia - ramais para Martingago, Caparito, Chão da Vinha, Lomba da Serra e Olival:
+2.3 - Beneficiação da rede viária concelhia - ramais para Martingago, Caparito, [nome], Lomba da Serra e Olival:
 
 2.3.1 - Terserra, Terraplanagens da Serra, Lda., número de identificação fiscal 502465598;
 
@@ -206,7 +208,7 @@ Torna público e para os efeitos previstos no artigo 276.º do [Decreto-Lei n.º
 
 3.1 - Trabalhos relativos à iluminação campos de ténis de Figueiró dos Vinhos;
 
-3.1.1 - Juvenal Alves Domingos, Lda., número de identificação fiscal 501777768;
+3.1.1 - [nome], Lda., número de identificação fiscal [número];
 
 3.1.2 - Valor: 883 000$, mais IVA - preço global;
 

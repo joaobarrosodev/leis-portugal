@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,18 +99,12 @@ validation:
 
 Nos termos conjugados do disposto no n.º 8 do artigo 12.º da Orgânica do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), aprovados em anexo ao [Decreto-Lei n.º 179/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), de 7 de setembro, e na alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, que aprovou a Lei Geral do Trabalho em Funções Públicas, torna-se pública a deliberação do Conselho Diretivo do IMT, I. P., de 29 de outubro de 2026, IMT-CD/2026/1795-B.
 
-“Considerando a necessidade de coordenação e gestão do processo de reestruturação em curso, o CD deliberou, designar, em comissão de serviço, por um período de três anos, com efeitos a 1 de novembro de 2026, a Inspetora da carreira especial de Inspeção do mapa de pessoal da Inspeção-Geral de Finanças, Ana Isabel Correia Lagartinho Fernandes, como coordenadora da Equipa de Projeto de Reestruturação do IMT, I. P., atendendo à sua experiência e competências profissionais, conforme nota curricular anexa, de acordo com o previsto nos n.os 2 e 4, alínea b) do n.º 6, e n.os 7 a 15 do artigo 12.º da Orgânica Instituto da Mobilidade e dos Transportes, I. P., aprovada em Anexo ao [Decreto-Lei n.º 179/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), de 7 de setembro, e da alínea b) do artigo único do Anexo II da [Portaria n.º 445/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/445-2026-1175177139), de 30 de setembro.”
+“Considerando a necessidade de coordenação e gestão do processo de reestruturação em curso, o CD deliberou, designar, em comissão de serviço, por um período de três anos, com efeitos a 1 de novembro de 2026, a Inspetora da carreira especial de Inspeção do mapa de pessoal da Inspeção-Geral de Finanças, [nome], como coordenadora da Equipa de Projeto de Reestruturação do IMT, I. P., atendendo à sua experiência e competências profissionais, conforme nota curricular anexa, de acordo com o previsto nos n.os 2 e 4, alínea b) do n.º 6, e n.os 7 a 15 do artigo 12.º da Orgânica Instituto da Mobilidade e dos Transportes, I. P., aprovada em Anexo ao [Decreto-Lei n.º 179/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), de 7 de setembro, e da alínea b) do artigo único do Anexo II da [Portaria n.º 445/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/445-2026-1175177139), de 30 de setembro.”
 
 7 de dezembro de 2026. - O Presidente do Conselho Diretivo, Gustavo André Esteves Alves Madeira.
 
 Nota curricular
 
-Ana Isabel Correia Lagartinho Fernandes é licenciada em Direito pela Universidade Lusíada, tendo concluído a parte curricular do Mestrado em Gestão e Políticas Públicas, no Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa. É ainda pós-graduada em Direito Público, na vertente de Estudos Jurídico-Administrativos. Possui formação complementar relevante, nomeadamente, o Curso de Alta Direção em Administração Pública (CADAP), o Curso de Especialização em Gestão de Recursos Humanos e o Curso de Auditores de Defesa Nacional.
-
-Pertence à carreira especial de inspeção há mais de 25 anos, integrando o mapa de pessoal da Inspeção-Geral de Finanças desde 2007. Ao longo do seu percurso profissional, desempenhou funções de direção, chefia, coordenação, inspeção e assessoria jurídica na Administração Pública, com especial incidência nas áreas dos recursos humanos, da gestão pública, da modernização administrativa e da organização do Estado. Exerceu funções de inspetora na Inspeção-Geral da Administração Pública e na Inspeção-Geral de Finanças, tendo igualmente desempenhado cargos dirigentes em diversos organismos da Administração Central e Local, nomeadamente na Secretaria-Geral do Ministério da Defesa Nacional, no Instituto do Desporto de Portugal, I. P., na Direção-Geral das Pescas e Aquicultura e nas Câmaras Municipais de Almada, Odivelas e Barreiro. Foi ainda assessora jurídica do Secretário de Estado da Administração Pública e da Modernização Administrativa do XIII Governo Constitucional.
-
-Entre maio de 2024 e outubro de 2026, exerceu funções de adjunta e de chefe do gabinete, em substituição, do Ministro das Infraestruturas e Habitação, no XXIV e XXV Governo Constitucional. No âmbito das suas funções mais recentes, tem desenvolvido atividade particularmente centrada nas matérias de recursos humanos e da Reforma do Estado, em especial na reorganização e reestruturação de entidades da Administração Pública, tendo coordenado o processo de reorganização do Instituto da Mobilidade e dos Transportes, I. P. (IMT).
-
-Detém formação profissional diversificada em matérias da Administração Pública, destacando-se o regime jurídico do emprego público, a formação profissional, a avaliação do desempenho (SIADAP), o recrutamento de dirigentes e trabalhadores, a contratação pública, o procedimento administrativo, a gestão orçamental, a modernização administrativa, a liderança e a gestão de equipas. Possui igualmente experiência como formadora, tendo ministrado ações de formação nas áreas da avaliação do desempenho e do recrutamento.
+[…]
 
 320070412

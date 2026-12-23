@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 24/2005
 
-Deliberação n.º 24/2005. - A firma UCB Pharma (Produtos Farmacêuticos), Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 24/2005. - A firma [nome] (Produtos Farmacêuticos), Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Rigix Retard, cápsula dura de libertação prolongada 100 mg, concedida em 12 de Junho de 2001, consubstanciada na autorização com os registos n.os 4703682, 3614880, 4703781 e 3614989;
+[nome], cápsula dura de libertação prolongada 100 mg, concedida em 12 de Junho de 2001, consubstanciada na autorização com os registos n.os 4703682, 3614880, 4703781 e [número];
 
-Rigix Retard, cápsula dura de libertação prolongada 200 mg, concedida em 12 de Junho de 2001, consubstanciada na autorização com os registos n.os 3615085, 4703880 e 3615184;
+[nome], cápsula dura de libertação prolongada 200 mg, concedida em 12 de Junho de 2001, consubstanciada na autorização com os registos n.os 3615085, 4703880 e 3615184;
 
 requereu ao INFARMED a revogação dos mesmos.
 

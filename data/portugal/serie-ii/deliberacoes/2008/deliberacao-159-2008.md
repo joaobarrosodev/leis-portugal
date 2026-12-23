@@ -5,8 +5,8 @@ title: Deliberação n.º 159/2008
 short_title: null
 summary: O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do Decreto-Lei n.º 213/2007, de 29
   de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e no
-  n.º 2 do artigo 35.º do Código do Procedimento Administrativo, delibera delegar competências no licenciado José Alberto
-  das Neves Leitão no âmbito das atribuições que incumbem ao Departamento de Formação Profissional que dirige
+  n.º 2 do artigo 35.º do Código do Procedimento Administrativo, delibera delegar competências no licenciado [nome] no âmbito
+  das atribuições que incumbem ao Departamento de Formação Profissional que dirige
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -29,7 +29,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Deliberação de delegação de competências do conselho directivo do Instituto do Emprego e Formação Profissional, I. P., no director do Departamento de Formação Profissional
 
-O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo, e sem prejuízo do direito de avocação, delibera delegar competências no licenciado José Alberto das Neves Leitão, para, no âmbito das atribuições que incumbem ao Departamento de Formação Profissional que dirige:
+O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo, e sem prejuízo do direito de avocação, delibera delegar competências no licenciado [nome], para, no âmbito das atribuições que incumbem ao Departamento de Formação Profissional que dirige:
 
 a) Regulamentar os princípios e os procedimentos para a organização, funcionamento, monitorização e acompanhamento técnico-pedagógico dos Centros de Formação Profissional de Gestão Directa e Participada, bem como dos respectivos Pólos de Formação, incluindo a avaliação da sua actividade, em articulação com as Delegações Regionais e as Unidades Orgânicas dos Serviços Centrais envolvidas;
 

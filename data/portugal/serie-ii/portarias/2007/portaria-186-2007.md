@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,55 +95,55 @@ Por portaria de 9 de Novembro de 2006 do tenente-general ajudante-general do Ex�
 
 Técnicos de exploração de transmissões (TEXPTM)
 
-Tenente (18802487) João Pedro de Oliveira Vicente.
+Tenente ([número]) [nome].
 
-Tenente (11406289) Paulo Jorge Rodrigues Calado.
+Tenente ([número]) [nome].
 
-Tenente (13693884) Mário Jorge Alves da Silva.
+Tenente ([número]) [nome].
 
-Tenente (17528284) Faustino Carlos Paiva Pereirinha.
+Tenente ([número]) [nome].
 
 Técnicos de manutenção de material (TMANMAT)
 
-Tenente (08559583) Daniel Paiva Couto Abrantes.
+Tenente ([número]) [nome].
 
-Tenente (11061988) Albano Armando de Carvalho Pereira.
+Tenente ([número]) [nome].
 
-Tenente (09310188) Joaquim Manuel Carvalho Fernandes.
+Tenente ([número]) [nome].
 
-Tenente (05542186) Paulo Jorge Paulino Barata.
+Tenente ([número]) [nome].
 
-Tenente (03797985) Jeremias Joaquim Ferrugento Cardoso.
+Tenente ([número]) [nome].
 
 Chefes de banda de música (CBMUS)
 
-Tenente (07315888) João Fernando Afonso Sousa Cerqueira.
+Tenente ([número]) [nome].
 
-Tenente (12720785) João António Soares Ribeiro de Oliveira.
+Tenente ([número]) [nome].
 
 Técnicos de pessoal e secretariado (TPESSECR)
 
-Tenente (11434682) José Carlos da Cruz Ferreira.
+Tenente ([número]) [nome].
 
-Tenente (13791784) Jorge Humberto Ferra Duarte.
+Tenente ([número]) [nome].
 
-Tenente (03033486) Luís António Borges Correia.
+Tenente ([número]) [nome].
 
 Técnicos de transportes (TTRANS)
 
-Tenente (02508983) Manuel Luís Matias.
+Tenente ([número]) [nome].
 
-Tenente (10207685) Rui Manuel Pereira de Paiva.
+Tenente ([número]) [nome].
 
-Tenente (08139484) Jorge Manuel Ferreira dos Santos.
+Tenente ([número]) [nome].
 
-Tenente (07770283) José António Pratas Guerreiro.
+Tenente ([número]) [nome].
 
-Tenente (00465286) Lourenço Gomes Lopes.
+Tenente ([número]) [nome].
 
 Técnico de enfermagem e diagnóstico e terapêutica (TEDT)
 
-Tenente (15617089) Rui Manuel Caldeira Curião.
+Tenente ([número]) [nome].
 
 A estes oficiais é contada a antiguidade do novo posto desde 1 de Outubro de 2006, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Ficam inscritos na lista geral de antiguidade do seu quadro especial, nos termos do n.º 2 do artigo 177.º do EMFAR.
 

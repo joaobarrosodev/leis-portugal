@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2360-1916-620537
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2360-1916-620537
+  content_url: https://files.diariodarepublica.pt/1s/1916/05/08300/03710371.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:16:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 726a69a33c47c6b39c9fd465c24097e17d73165dc5f6b92ff14351932ed9181f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:16:28Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2360
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/08300/03710371.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/08300/03710371.pdf)
+
+Tendo em consideração as necessidades actuais: hei por bom, de harmonia com o disposto na loi n.º 491, de 12 de Março de 1916, e sob proposta do Govêrno, decretar o seguinte:
+
+Artigo 1." Todas as disponibilidades existentes nas rubricas, respeitantes aos Ministórios da (iuerra. da Marinha e das Colônias, inscritas sob a designação «Despesa extraordinária resultaute da guerra europeia e colonial», no mapa n.º 3 da lei de receita o despesa do ano econômico de 1915-1916, do 31 de Agosto de 1915, são englobadas numa só, sob a epígrafe: «Despesas excopcionais resultantes da guerra».
+
+Art. 2º Fica assim completado o decreto n.º D:2T6, contrário.
+
+O Presidente do Ministério e Ministro das Colônias, e os Ministros das demais Repartições assim o tenham entendido e façam exceutar. Paços do Govêrno da Repihlica, 2 de Maio de 1916. - Bernardino Machado — António José de Almeida António Pereira Reis — Luis de Mesquita Carvalho — Afonso (osta— José Mendes Jibeiro Norton de Mutos -— Vítor Hugo de Azevedo Coutinho --- Augusto Vieira Soares - — Francisco José Fernandes Costa— Joaquim Pedro Martins -- António Mariu da Silva. ec —

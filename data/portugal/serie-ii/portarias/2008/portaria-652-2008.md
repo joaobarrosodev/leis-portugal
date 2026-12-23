@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:866416:por
 title: Portaria n.º 652/2008
 short_title: null
-summary: Condecoração do major-general Rui Mora de Oliveira
+summary: Condecoração do major-general [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ validation:
 
 # Portaria n.º 652/2008
 
-Louvo o major-general PILAV 018478-A, Rui Mora de Oliveira, pelo elevado profissionalismo, extraordinária dedicação e relevante desempenho, evidenciados durante a sua comissão de serviço como subdirector e director do Departamento de Ensino do Instituto de Estudos Superiores Militares (IESM).
+Louvo o major-general PILAV [número], [nome], pelo elevado profissionalismo, extraordinária dedicação e relevante desempenho, evidenciados durante a sua comissão de serviço como subdirector e director do Departamento de Ensino do Instituto de Estudos Superiores Militares (IESM).
 
-Oficial de excepcional craveira e dotado de um assinalável espírito de iniciativa, o major-general Mora de Oliveira assumiu uma postura permanentemente dinâmica e metódica na realização e acompanhamento das actividades sob a sua alçada, e esteio de reconhecido valor durante todo o processo de transição do ensino superior militar dos antigos institutos superiores dos ramos para o IESM.
+Oficial de excepcional craveira e dotado de um assinalável espírito de iniciativa, o major-general [nome] assumiu uma postura permanentemente dinâmica e metódica na realização e acompanhamento das actividades sob a sua alçada, e esteio de reconhecido valor durante todo o processo de transição do ensino superior militar dos antigos institutos superiores dos ramos para o IESM.
 
 Participou na revisão dos currículos escolares, na elaboração da múltipla legislação de apoio à nova realidade assente na estrutura de um novo Instituto conjunto, na preparação dos anos lectivos e na implementação, com detalhe e rigor, dos conteúdos programáticos constantes dos diversos planos de estudos dos cursos ministrados no IESM, tendo a qualidade das suas intervenções sido amplamente reconhecidas.
 
-Com a sua exemplar dedicação ao serviço, sentido pragmático, capacidade de trabalho e determinação em ultrapassar os obstáculos com que se deparou, o major-general Mora de Oliveira constituiu-se como uma referência interna de coesão e mobilização, conferindo um assinalável impulso e incentivo ao corpo docente sob as suas ordens, prosseguindo o objectivo central do IESM, orientado para o prestígio e excelência do Instituto.
+Com a sua exemplar dedicação ao serviço, sentido pragmático, capacidade de trabalho e determinação em ultrapassar os obstáculos com que se deparou, o major-general [nome] constituiu-se como uma referência interna de coesão e mobilização, conferindo um assinalável impulso e incentivo ao corpo docente sob as suas ordens, prosseguindo o objectivo central do IESM, orientado para o prestígio e excelência do Instituto.
 
 Soube ainda, de forma esclarecida e muito empenhada, contribuir, designadamente junto do ramo a que pertence, para a consolidação e sucesso do novo paradigma de ensino superior militar conjunto, de que resultou um inestimável apoio à Direcção do IESM.
 
-Pelo excepcional conjunto de qualidades evidenciadas pelo major-general Mora de Oliveira, de que se destacam: o brio profissional, exigência da prática da disciplina e sentido do dever, espírito de missão, lealdade e camaradagem, e também a forma como granjeou o respeito e admiração de todos quantos com ele serviram, devem os serviços por si prestados ser considerados relevantes, extraordinários e distintos, tendo contribuído significativamente para o prestígio, honra e lustre do Instituto de Estudos Superiores Militares e para as Forças Armadas Portuguesas.
+Pelo excepcional conjunto de qualidades evidenciadas pelo major-general [nome], de que se destacam: o brio profissional, exigência da prática da disciplina e sentido do dever, espírito de missão, lealdade e camaradagem, e também a forma como granjeou o respeito e admiração de todos quantos com ele serviram, devem os serviços por si prestados ser considerados relevantes, extraordinários e distintos, tendo contribuído significativamente para o prestígio, honra e lustre do Instituto de Estudos Superiores Militares e para as Forças Armadas Portuguesas.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao major-general PILAV 018478-A, Rui Mora de Oliveira.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao major-general PILAV [número], [nome].
 
 26 de Junho de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

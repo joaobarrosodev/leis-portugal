@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 704/2002. - Por deliberação de 22 de Março de 2002 do conselho directivo:
 
-Jaime Miranda Caridade, do quadro de pessoal da Delegação Regional de Viana do Castelo do Instituto Português da Juventude - nomeado técnico profissional especialista do quadro de pessoal deste Instituto, Delegação de Viana do Castelo, remunerado pelo escalão 2, índice 240, ficando com a presente nomeação posicionado no escalão 1, índice 260, considerando-se exonerado do lugar anterior a partir da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], do quadro de pessoal da Delegação Regional de Viana do Castelo do Instituto Português da Juventude - nomeado técnico profissional especialista do quadro de pessoal deste Instituto, Delegação de Viana do Castelo, remunerado pelo escalão 2, índice 240, ficando com a presente nomeação posicionado no escalão 1, índice 260, considerando-se exonerado do lugar anterior a partir da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Abril de 2002. - O Director de Recursos Humanos, Rui Corrêa de Mello.

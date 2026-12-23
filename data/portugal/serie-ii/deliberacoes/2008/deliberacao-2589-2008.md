@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1588076:por
 title: Deliberação n.º 2589/2008
 short_title: null
-summary: Nomeação de Patrícia Susana Figueiredo Gonçalves Ferreira na categoria de técnica ajudante de 2.ª classe de medicina
-  legal
+summary: Nomeação de [nome] na categoria de técnica ajudante de 2.ª classe de medicina legal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 2 de Setembro de 2008:
 
-Patrícia Susana Figueiredo Gonçalves Ferreira - nomeada, precedendo concurso interno geral de ingresso, na categoria de técnico ajudante de 2.ª classe de medicina legal, da carreira de técnico ajudante de medicina legal, do quadro de pessoal único do INML, I.P., para exercer funções no Gabinete Médico Legal de Tomar, após confirmação de cabimento orçamental pela 1.ª Delegação da Direcção-Geral do Orçamento. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+[nome] - nomeada, precedendo concurso interno geral de ingresso, na categoria de técnico ajudante de 2.ª classe de medicina legal, da carreira de técnico ajudante de medicina legal, do quadro de pessoal único do INML, I.P., para exercer funções no Gabinete Médico Legal de Tomar, após confirmação de cabimento orçamental pela 1.ª Delegação da Direcção-Geral do Orçamento. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 15 de Setembro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

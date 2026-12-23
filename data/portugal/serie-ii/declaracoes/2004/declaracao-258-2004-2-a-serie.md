@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ Associação de Estudantes da Escola Superior de Enfermagem ... 1 150
 
 Projecto EGIECOCAR ... 350
 
-Tuna Académica Copituna d'Opidana ... 1 926,60
+[nome] ... 1 926,60
 
 17 de Setembro de 2004. - O Administrador, António José Martins Afonso.

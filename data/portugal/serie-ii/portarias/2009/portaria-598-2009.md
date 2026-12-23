@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3128145:por
 title: Portaria n.º 598/2009
 short_title: null
-summary: Encargos resultantes do contrato de concessão de serviços aéreos regulares entre Lisboa-Vila Real-Bragança-Vila Real-Lisboa
-  - AERO VIP
+summary: Encargos resultantes do contrato de concessão de serviços aéreos regulares entre Lisboa-Vila [nome] - AERO VIP
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,11 +120,11 @@ Contudo, o Tratado não deixou de ter em conta a necessidade de adopção de reg
 
 Podem assim os Estados membros, no âmbito do mercado comunitário, fixar obrigações de serviço público em serviços aéreos regulares para regiões periféricas ou em desenvolvimento do seu território, ou numa rota de fraca densidade de tráfego, em qualquer região do seu território, se a rota em causa for considerada vital para o desenvolvimento económico da região.
 
-Deste modo, o Governo Português fixou obrigações de serviço público na rota Lisboa-Vila Real-Bragança-Vila Real-Lisboa.
+Deste modo, o Governo Português fixou obrigações de serviço público na rota Lisboa-Vila [nome].
 
 Face ao que antecede e nos termos do disposto no n.º 1 do artigo 14.º do [Decreto-Lei n.º 38/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-1999-168800), de 23 de Abril, alterado pelo [Decreto-Lei n.º 208/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517), de 19 de Agosto, o Estado pode atribuir, em regime de concessão, a exploração exclusiva de uma rota ou de um conjunto de rotas de forma a assegurar a exequibilidade e eficácia das obrigações de serviço público.
 
-A cláusula 26.ª do contrato de concessão de serviços aéreos regulares entre Lisboa-Vila Real-Bragança-Vila Real-Lisboa, celebrado em 8 de Janeiro de 2009, entre o Estado, representado pelo presidente do conselho directivo do Instituto Nacional de Aviação Civil, I. P., e a AERO VIP - Companhia de Transportes e Serviços, S. A., prevê uma compensação financeira como contrapartida da prestação dos serviços aéreos de acordo com as obrigações de serviço público impostas.
+A cláusula 26.ª do contrato de concessão de serviços aéreos regulares entre Lisboa-Vila [nome], celebrado em 8 de Janeiro de 2009, entre o Estado, representado pelo presidente do conselho directivo do Instituto Nacional de Aviação Civil, I. P., e a AERO VIP - Companhia de Transportes e Serviços, S. A., prevê uma compensação financeira como contrapartida da prestação dos serviços aéreos de acordo com as obrigações de serviço público impostas.
 
 Ora, o disposto no n.º 2 do artigo 45.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de Agosto, com a redacção dada pela [Lei n.º 48/2004](https://diariodarepublica.pt/dr/detalhe/lei/48-2004-479597), de 24 de Agosto, e no artigo 25.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, determina que os compromissos que dêem origem a encargos plurianuais apenas podem ser assumidos mediante prévia autorização, a conceder por portaria conjunta dos Ministros das Finanças e da tutela sectorial.
 
@@ -131,7 +132,7 @@ Assim:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e das Obras Públicas, Transportes e Comunicações, o seguinte:
 
-1.º Os encargos resultantes do contrato de concessão de serviços aéreos regulares entre Lisboa-Vila Real-Bragança-Vila Real-Lisboa, celebrado entre o Estado e a AERO VIP - Companhia de Transportes e Serviços, S. A., em 8 de Janeiro de 2009, referente ao período de 2009-2012, não podem exceder os seguintes montantes:
+1.º Os encargos resultantes do contrato de concessão de serviços aéreos regulares entre Lisboa-Vila [nome], celebrado entre o Estado e a AERO VIP - Companhia de Transportes e Serviços, S. A., em 8 de Janeiro de 2009, referente ao período de 2009-2012, não podem exceder os seguintes montantes:
 
 a) No 1.º ano de exploração (de 12 de Janeiro de 2009 a 11 de Janeiro de 2010) a quantia de (euro) 2 272 465;
 
@@ -143,7 +144,7 @@ c) No 3.º ano de exploração (de 12 de Janeiro de 2011 a 11 de Janeiro de 2012
 
 3.º Os encargos resultantes da presente portaria são suportados pelas verbas adequadas do orçamento do Ministério das Finanças e da Administração Pública.
 
-4.º A presente portaria produz efeitos à data de assinatura do contrato de concessão de serviços aéreos regulares entre Lisboa-Vila Real-Bragança-Vila Real-Lisboa, celebrado com a AERO VIP - Companhia de Transportes e Serviços, S. A.
+4.º A presente portaria produz efeitos à data de assinatura do contrato de concessão de serviços aéreos regulares entre Lisboa-Vila [nome], celebrado com a AERO VIP - Companhia de Transportes e Serviços, S. A.
 
 22 de Maio de 2009. - O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos. - O Ministro das Obras Públicas, Transportes e Comunicações, Mário Lino Soares Correia.
 

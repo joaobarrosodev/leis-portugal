@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41767-1958-351678
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41767-1958-351678
+  content_url: https://files.diariodarepublica.pt/1s/1958/08/16700/07260726.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:03:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 63f1313dc22c0631580260a0179010cc21289e4c0a93d56e07f6a66fec0534f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:03:36Z'
+  checked_at: '2026-12-23T14:49:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41767
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/16700/07260726.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/16700/07260726.pdf)
+
+Torna-se necessário proceder à aquisição de 32 679 munições completas e embaladas para morteiro I 8 em do tipo americano, trabalho este que importa num total de 9:999.774$ e que não pode estar concluído no actual ano económico. '
+
+Tendo em vista o disposto no artigo 22.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Administração-Geral do Exército a despender, em dois anos sucessivos (1958 e 1959), a importância de 9:999.774$ com encargos que se vão contrair para a aquisição de 32 679 munições completas e embaladas para morteiro I 8 cm do tipo americano.
+
+“Art. 2.º Seja qual for o valor dos trabalhos a efeetuar, não poderá a Administração-Geral do Exército despender com os pagamentos relativos ao encargo indicado no artigo anterior mais do que as importâncias a seguir mencionadas:
+
+No amo económico corrente . .. 7:300.854$00 No ano económico de 1959... 2:698.920 800 § único. A verba a despender em 1959 poderá ser acrescida do saldo que porventura se verifique existir em 1958.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 1 de Agosto de 1958. — Francisco Higino CrAvEIRO Lores — Antónão de Oliveira Salazar — Fernando dos Santos Costa — António Manuel Pinto Barbosa.

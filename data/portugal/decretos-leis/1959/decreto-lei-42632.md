@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (21 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42632-1959-439780
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42632-1959-439780
+  content_url: https://files.diariodarepublica.pt/1s/1959/11/25400/14021422.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:49:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e0a40a5928465703384056fe66a1d550b671d6b17bdf2b47966692dfc90a8f41
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -115,18 +118,102 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:49:44Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42632
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/11/25400/14021422.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/11/25400/14021422.pdf)
+
+1. A progressiva mecanização das forças armadas verificada nos últimos anos leva a cuidar, de modo muito especial, do recrutamento e da preparação dos seus quadros técnicos, missões essas atribuídas já hoje, em grande parte, ao Instituto Profissional dos Pupilos do Exército.
+
+Impõe-se, por isso, uma revisão e actualização do plano de estudos do mesmo Instituto, o qual deixou de satisfazer às actuais exigências de formação dos técnicos indispensáveis à vida e à eficiência das forças afmadas.
+
+Nesta ordem de ideias estabelecem-se no presente diploma normas e esquemas de cursos que se consideram mais ajustados às realidades presentes e completam-se e codificam-se todas as outras disposições respeitantes à organização e funcionamento deste estabelecimento de ensino militar.
+
+2. À própria designação que até agora lhe tem sido dada é ainda influenciada pelo espírito da legislação de 25 de Maio de 1911, que criou o Instituto com características acentuadamente assistenciais e, também em parte, de simples escola de ofícios, mas não corresponde já à função que hoje lhe cabe desempenhar em prol das forças armadas,
+
+Julgou-se, por isso, conveniente aproveitar a altura em que se remodela a sua organização para se ajustar a designação do Instituto à nova finalidade que lhe é dada pelo presente diploma, de escola técnica malitar, destinada a preparar alunos com sólida educação moral, técnica, física e militar, que lhes permita: quer o ingresso na Academia Militar e na Escola Naval, quer o desempenho das complexas missões técnicas exigidas “peia manutenção e utilização dos armamentos e dos materiais com que estão hoje dotados os exércitos.
+
+Passa, assim, o Instituto Profissional dos Pupilos do Exército a denominar-se Instituto Técnico Militar dos Pupilos do Exército.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+CAPITULO I
+
+Natureza e fins do Instituto
+
+Artigo 1.º O actual Instituto Profissional dos Pupilos do Exército passa a denominar-se Instituto Técnico . Militar dos Pupilos -do Exército.
+
+Art. 2.º O Instituto Técnico Militar dos Pupilos do Exército é um estabelecimento de ensino técnico médio, dos ramos industrial e comercial, onde também se ministra o respectivo ensino preparatório, e tem por fim a preparação e formação, em regime de internato, de técnicos especializados para as forças armadas e de candidatos para a frequência ulterior da Academia Militar e da Escola Naval.
+
+§ único. O ensino compreende as matérias indispensáveis à habilitação dos alunos para poderem concorrer à admissão na Academia Militar e na Escola Naval, no fim de sete anos de curso, desde que tenham ingressado nos cursos médios.
+
+Art. 3.º O Instituto ministra aos alunos sólida educação moral, técnica, física e militar.
+
+Art. 4.º As bases fundamentais da educação no Instituto integram-se na missão educativa da família e do Estado, nos termos da Constituição, devendo nelas estar compreendido o ensino e a prática da doutrina e moral cristãs.
+
+Deve constituir preocupação dominante do Instituto formar o carácter dos alunos, cultivar-lhes os sentimentos patrióticos e iniciá-los na prática das virtudes e deveres militares. O gosto pela disciplina e a criação do espírito de decisão, lealdade e responsabilidade, de obediência e de sacrifício, constituirão cuidado especial dos educadores.
+
+Art. 5.º O Instituto depende exclusivamente do Ministério do Exército, que superintende, por intermédio da Direcção-Geral de Instrução, na sua administração e disciplina, bem como em tudo o que respeita à educação dos alunos. No que se refere à orientação pedagógica, o Instituto deverá subordinar-se, através do Ministério do Exército, às directrizes de ordem didáctica do Ministério da Educação Nacional, em particular naquilo que se refere à orientação das matérias e programação dos cursos.
+
+Art. 6.º O Instituto destina-se a filhos varões legítimos de sargentos e praças das forças armadas, e nele poderão igualmente ingressar filhos legítimos de oficiais do Exército, da Armada e da Aeronáutica e do pessoal civil contratado dos quadros dos diversos departamentos militares,
+
+Podem também ser admitidos à matrícula órfãos de indivíduos que tenham prestado ao País ou à sociedade serviços relevantes e vivam em precárias condições.
+
+8 1.º O número de vagas a preencher anualmente por filhos legítimos de indivíduos civis, nos termos e condições que forem estabelecidos, será fixado pelo Ministro do Exército, ouvido o director do Instituto.
+
+§ 2.º O Estado continua a custear, parcial ou totalmente, a educação dos alunos no Instituto.
+
+CAPITULO II
+
+Organização geral
+
+1. Constituição
+
+Art. 7.º O Instituto Técnico Militar dos Pupilos do Exército compreende:
+
+A direcção, dispondo de:
+
+Conselho escolar ;
+
+Conselho pedagógico ;
+
+Conselho de curso;
+
+Conselho de disciplina.
+
+Os serviços de instrução, englobando:
+
+Corpo docente;
+
+Secretaria escolar;
+
+Oficinas escolares, escritórios, laboratórios e — museu;
+
+Corpo de alunos.
+
+Os serviços gerais e de administração, englobando:
+
+Secretaria-geral;
+
+Conselho administrativo ;
+
+“Serviços de assistência;
+
+* Formação.
+
+À sua constituição é a constante dos mapas ane-. XOS VIII € IX.

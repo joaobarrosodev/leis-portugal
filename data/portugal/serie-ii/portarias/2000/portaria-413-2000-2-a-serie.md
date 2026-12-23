@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TOCC:
 
 Tenente:
 
-TENG TOCC Q 092873 K, Vítor Almeida Abranches - DGMFA.
+TENG TOCC Q [número] K, [nome] - DGMFA.
 
-TENG TOCC Q 088111 C, José Artur Martinho Silva - BA6.
+TENG TOCC Q [número] C, [nome] - BA6.
 
-ALF TOCC Q 064899 L, Fernando Jorge da Silva Fatia - COFA.
+ALF TOCC Q [número] L, [nome] - COFA.
 
-ALF TOCC Q 079236 F, António Romeu Dias - AM1.
+ALF TOCC Q [número] F, [nome] - AM1.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 1999.
 

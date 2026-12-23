@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,6 +149,6 @@ Distribuição de ECTS por componente de formação
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/04/072000000/0015600157.pdf)
 
-20 de março de 2023. - O Presidente da CBS|ISCAC, Alexandre Miguel Fernandes Gomes da Silva.
+20 de março de 2023. - O Presidente da CBS|ISCAC, [nome].
 
 316325172

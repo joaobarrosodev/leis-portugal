@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ O edifício do Museu de Arte Popular resulta da adaptação de antigos Pavilhõe
 
 A decoração dos pavilhões foi assinada por alguns dos maiores nomes do panorama artístico nacional, tendo recebido mais tarde um projeto de museologia inovador e de nível internacional.
 
-A sua implantação, junto do Espelho de Água de Belém e na vizinhança do Padrão dos Descobrimentos, acrescenta o impacto cenográfico da construção, e contribui para a valorização de uma zona da cidade com forte valor simbólico.
+A sua implantação, junto do Espelho de Água [nome] e na vizinhança do Padrão dos Descobrimentos, acrescenta o impacto cenográfico da construção, e contribui para a valorização de uma zona da cidade com forte valor simbólico.
 
 A classificação do Edifício do Museu de Arte Popular reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, o génio dos respetivos criadores, o interesse do bem como testemunho notável de vivências ou factos históricos, a sua conceção arquitetónica, urbanística e paisagista, e o que nele se reflete do ponto de vista da memória coletiva.
 
-A zona especial de proteção (ZEP) abrange um conjunto de elementos também ele resultante da Exposição do Mundo Português, nomeadamente o Padrão dos Descobrimentos, primitivamente esboçado por Cottinelli Telmo, o edifício do «Espelho de Água», inicialmente dedicado a «Diversões Náuticas», o edifício da Associação Naval de Lisboa, então «Pavilhão dos Descobrimentos», e a Doca de Belém, onde esteve fundeada a «Nau Portugal».
+A zona especial de proteção (ZEP) abrange um conjunto de elementos também ele resultante da Exposição do Mundo Português, nomeadamente o Padrão dos Descobrimentos, primitivamente esboçado por [nome], o edifício do «Espelho de Água», inicialmente dedicado a «Diversões Náuticas», o edifício da Associação Naval de Lisboa, então «Pavilhão dos Descobrimentos», e a Doca de Belém, onde esteve fundeada a «[nome]».
 
 A sua fixação teve em conta as servidões administrativas do património cultural já existentes, a génese do local e a envolvente urbanística do imóvel, que visa preservar, bem como os sistemas de vistas, nomeadamente a sua relação com o rio Tejo.
 

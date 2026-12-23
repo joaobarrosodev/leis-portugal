@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,6 +123,6 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Exonerar o embaixador Fernando Manuel de Mendonça d'Oliveira Neves das suas funções na comissão paritária a que se refere o artigo 29.º da Concordata e designar, em sua substituição, o embaixador Pedro Manuel dos Reis Alves Catarino, passando a delegação portuguesa a ser presidida por este.
+Exonerar o embaixador [nome] das suas funções na comissão paritária a que se refere o artigo 29.º da Concordata e designar, em sua substituição, o embaixador [nome], passando a delegação portuguesa a ser presidida por este.
 
 30 de Outubro de 2008. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.

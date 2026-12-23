@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1244/2000 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 27 de Abril de 2000:
 
-Dr.ª Maria de Fátima Rebelo Duarte Ferreira Varelas - nomeada, definitivamente, assistente de ginecologia/obstetrícia, escalão 1, índice 118, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, por urgente conveniência de serviço, com efeitos a 1 de Maio de 2000, após concurso de provimento, em regime de exclusividade (42 horas semanais).
+Dr.ª [nome] - nomeada, definitivamente, assistente de ginecologia/obstetrícia, escalão 1, índice 118, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, por urgente conveniência de serviço, com efeitos a 1 de Maio de 2000, após concurso de provimento, em regime de exclusividade (42 horas semanais).
 
 11 de Junho de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

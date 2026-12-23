@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,15 +234,15 @@ Presidente - Reitor da Universidade dos Açores, Professor Doutor João Luís Ro
 
 Vogais:
 
-Doutora Cecília Galvão Couto, Professora Catedrática do Instituto de Educação da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto de Educação da Universidade de Lisboa;
 
-Doutor Domingos Manuel Barros Fernandes, Professor Catedrático do Instituto de Educação da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto de Educação da Universidade de Lisboa;
 
-Doutora Isabel Maria Alves e Menezes Figueiredo, Professora Catedrática da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto;
+Doutora [nome], Professora Catedrática da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto;
 
-Doutora Isabel Flávia Gonçalves Fernandes Ferreira Vieira, Professora Catedrática do Instituto de Educação da Universidade do Minho;
+Doutora [nome], Professora Catedrática do Instituto de Educação da Universidade do Minho;
 
-Doutor Rui Vieira de Castro, Professor Catedrático do Instituto de Educação da Universidade do Minho.
+Doutor [nome], Professor Catedrático do Instituto de Educação da Universidade do Minho.
 
 5.2 - As competências do júri, assim como o respetivo apoio de secretariado, funcionamento, tipo de reuniões e prazos para o proferimento de decisões respeitam o disposto nos artigos 9.º a 14.º do RRPD.
 

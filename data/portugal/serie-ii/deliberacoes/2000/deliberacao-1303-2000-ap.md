@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1303/2000 - AP. - Por deliberação do conselho de administração de 7 de Junho de 2000:
 
-Carla Sofia Duarte de Matos - nomeada, precedendo concurso externo geral de ingresso, técnica de diagnóstico e terapêutica, técnica de 2.ª classe, área de audiometria, escalão 1, índice 110, do quadro de pessoal deste Hospital, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso externo geral de ingresso, técnica de diagnóstico e terapêutica, técnica de 2.ª classe, área de audiometria, escalão 1, índice 110, do quadro de pessoal deste Hospital, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Julho de 2000. - A Administradora-Delegada, Maria Regina Vieira.

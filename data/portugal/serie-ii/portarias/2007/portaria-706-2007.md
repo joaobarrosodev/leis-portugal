@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3256325:por
 title: Portaria n.º 706/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TOCART 039609-F, Fernando Miguel Figueiredo do Couto
+summary: Promoção ao posto de MAJ do CAP TOCART [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TOCART:
 
 Major:
 
-CAP TOCART Q 039609-F, Fernando Miguel Figueiredo do Couto - COFA.
+CAP TOCART Q [número], [nome] - COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TOCART 014303-A, Jaime de Gouveia Miranda Xavier, verificada em 4 de Junho de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TOCART [número], [nome], verificada em 4 de Junho de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 4 de Junho de 2007.
 

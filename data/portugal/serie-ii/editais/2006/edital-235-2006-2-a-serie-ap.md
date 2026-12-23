@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ validation:
 
 # Edital n.º 235/2006 (2.ª série) - AP
 
-Edital n.º 235/2006 (2.ª série) - AP. - José Lopes Gonçalves Barbosa, presidente do município de Amares, torna público que, para cumprimento do disposto no n.º 4 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, alterado pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, e de harmonia com o despacho por mim exarado no dia 15 de Março de 2006, se dá publicidade ao Regulamento de Operações Urbanísticas, Taxas e Compensações, o qual foi objecto de aprovação em reunião do executivo camarário de 25 de Janeiro de 2005 e em sessão da Assembleia Municipal de 25 de Fevereiro de 2005.
+Edital n.º 235/2006 (2.ª série) - AP. - [nome], presidente do município de Amares, torna público que, para cumprimento do disposto no n.º 4 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, alterado pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, e de harmonia com o despacho por mim exarado no dia 15 de Março de 2006, se dá publicidade ao Regulamento de Operações Urbanísticas, Taxas e Compensações, o qual foi objecto de aprovação em reunião do executivo camarário de 25 de Janeiro de 2005 e em sessão da Assembleia Municipal de 25 de Fevereiro de 2005.
 
 Para constar se mandou publicitar este edital e outros de igual teor, que vão ser afixados no átrio do Edifício dos Paços do Concelho e publicado no Diário da República, 2.ª série.
 

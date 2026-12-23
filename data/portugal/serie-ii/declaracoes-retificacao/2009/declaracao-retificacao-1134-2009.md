@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1134/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 76 de 20-04-2009 se faz a seguinte rectificação: onde se lê "... [Deliberação n.º 1160/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/1160-2009-2191106)...Madalena Conceição Morgado Marinho...categoria Assistente Operacional...Rui Marinho de Oliveira...categoria Assistente Operacional..." deve ler-se: "...[Deliberação n.º 1160/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/1160-2009-2191106)...Madalena Conceição Morgado Marinho...categoria Encarregado Operacional... Rui Marinho de Oliveira... categoria Encarregado Operacional...".
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 76 de 20-04-2009 se faz a seguinte rectificação: onde se lê "... [Deliberação n.º 1160/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/1160-2009-2191106)...[nome]...categoria Assistente Operacional...[nome]...categoria Assistente Operacional..." deve ler-se: "...[Deliberação n.º 1160/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/1160-2009-2191106)...[nome]...categoria Encarregado Operacional... [nome]... categoria Encarregado Operacional...".
 
 21 de Abril de 2009. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

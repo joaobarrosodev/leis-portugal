@@ -4,7 +4,7 @@ id: pt:dre:2294589:por
 title: Deliberação n.º 1171/2008
 short_title: null
 summary: Momeação - concurso interno de acesso limitado - técnico de 1.ª classe da carreira de técnido de diagnóstico e terapêutica,
-  áre de cardiopneumologia - Carlos Alcafache Ferreira
+  áre de cardiopneumologia - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital de Nossa Senhora da Assunção - Seia, de 15/04/2008:
 
-Carlos Alcafache Ferreira, técnico 2.ª classe, na área de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Hospital - nomeado definitivamente procedente de concurso interno de acesso limitado, técnico de 1.ª classe, na área de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica, com efeitos a partir da aceitação do lugar, nos termos do artigo 11.º do Decreto Lei n.º 427/89, de 7 de Dezembro.
+[nome], técnico 2.ª classe, na área de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Hospital - nomeado definitivamente procedente de concurso interno de acesso limitado, técnico de 1.ª classe, na área de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica, com efeitos a partir da aceitação do lugar, nos termos do artigo 11.º do Decreto Lei n.º 427/89, de 7 de Dezembro.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

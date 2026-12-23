@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1308/2003 (2.ª série)
 
-Portaria n.º 1308/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, nos termos do n.º 2 do artigo 237.º do Código de Justiça Militar, reconduzir, a título excepcional, a comissão do 86363, capitão-de-mar-e-guerra da classe de administração naval da reserva na efectividade de serviço Manuel de Campos Pereira Bento, no cargo de juiz militar do Tribunal Militar de Marinha (presidente), a contar de 7 de Outubro de 2003. (Dispensada da anotação do Tribunal de Contas, ao abrigo da [Lei n.º 86/99](https://diariodarepublica.pt/dr/detalhe/lei/86-1999-371432), de 8 de Setembro.)
+Portaria n.º 1308/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, nos termos do n.º 2 do artigo 237.º do Código de Justiça Militar, reconduzir, a título excepcional, a comissão do [número], capitão-de-mar-e-guerra da classe de administração naval da reserva na efectividade de serviço [nome], no cargo de juiz militar do Tribunal Militar de Marinha (presidente), a contar de 7 de Outubro de 2003. (Dispensada da anotação do Tribunal de Contas, ao abrigo da [Lei n.º 86/99](https://diariodarepublica.pt/dr/detalhe/lei/86-1999-371432), de 8 de Setembro.)
 
 6 de Outubro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

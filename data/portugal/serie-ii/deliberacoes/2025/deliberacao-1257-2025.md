@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ validation:
 
 # Deliberação n.º 1257/2025
 
-Ao abrigo das disposições conjugadas do artigo 44.º do Código de Procedimento Administrativo, do n.º 2 do artigo 9.º do anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, que aprova a Lei Orgânica das Comissões de Coordenação e Desenvolvimento Regional, I. P. e da Portaria n.º 405/2023, de 5 de dezembro, que aprova os respetivos Estatutos, o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., atentas as respetivas competências, delega, sem prejuízo de posterior avocação e com a faculdade de subdelegação, respetivamente, na Presidente, Dra. Isabel Damasceno, e no Vice-Presidente, Dr. Vasco Estrela, as seguintes competências, alterando a [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), publicada no Diário da República, 2.ª série, n.º 70, de 9 de abril de 2024:
+Ao abrigo das disposições conjugadas do artigo 44.º do Código de Procedimento Administrativo, do n.º 2 do artigo 9.º do anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, que aprova a Lei Orgânica das Comissões de Coordenação e Desenvolvimento Regional, I. P. e da Portaria n.º 405/2023, de 5 de dezembro, que aprova os respetivos Estatutos, o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., atentas as respetivas competências, delega, sem prejuízo de posterior avocação e com a faculdade de subdelegação, respetivamente, na Presidente, Dra. [nome], e no Vice-Presidente, Dr. [nome], as seguintes competências, alterando a [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), publicada no Diário da República, 2.ª série, n.º 70, de 9 de abril de 2024:
 
 1 - [...]
 
@@ -204,7 +206,7 @@ c) Divisões Sub-Regionais integradas na Unidade de Coordenação Territorial, n
 
 1.15 - As competências relativas à prática de atos no âmbito das medidas de apoio e mitigação do impacto dos incêndios rurais ocorridos entre julho e agosto de 2025, previstas no Decreto-Lei n.º 98A/2025, de 24 de agosto, incluindo a assinatura das respetivas ordens de pagamento, com exceção das áreas da agricultura e do ambiente, conservação da natureza e florestas.
 
-2 - No Vice-Presidente, Dr. José Morgado Ribeiro:
+2 - No Vice-Presidente, Dr. [nome]:
 
 2.1 - As competências relativas às matérias necessárias para a prática de todos os atos no âmbito das seguintes unidades orgânicas:
 
@@ -220,7 +222,7 @@ b) Unidade de Coordenação Territorial, exceto nas matérias de Ambiente, Conse
 
 2.5 - Nomear representantes da CCDR Centro, I. P., nas respetivas áreas de intervenção.
 
-3 - Na Vice-Presidente, Dra. Alexandra Isabel Marques Rodrigues Correia:
+3 - Na Vice-Presidente, Dra. [nome]:
 
 3.1 - As competências relativas às matérias necessárias para a prática de todos os atos no âmbito das unidades orgânicas:
 
@@ -238,7 +240,7 @@ d) Unidade de Redes, de Equipamentos e Instalações, no que respeita à matéri
 
 3.4 - No âmbito da Comissão Permanente de Apoio ao Investidor (CPAI), representar a CCDR Centro, I. P., nos termos do n.º 4 do artigo 4.º do [Decreto-Lei n.º 154/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2013-504978), de 5 de novembro.
 
-4 - No Vice-Presidente, Eng.º Pedro Miguel Lima Andrade Matos Geirinhas:
+4 - No Vice-Presidente, Eng.º [nome]:
 
 4.1 - As competências relativas às matérias necessárias para a prática de todos os atos no âmbito das seguintes unidades orgânicas:
 
@@ -262,7 +264,7 @@ e) Unidade de Serviços Jurídicos e de Apoio à Administração Local;
 
 4.6 - Designar os mandatários para patrocinar judicialmente a CCDR Centro, I. P.
 
-5 - No Vice-Presidente, Dr. Vasco António Mendonça Sequeira Estrela:
+5 - No Vice-Presidente, Dr. [nome]:
 
 5.1 - As competências relativas às matérias necessárias para a prática de todos os atos no âmbito das seguintes unidades orgânicas:
 

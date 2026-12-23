@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 # Despacho n.º 219/2007
 
-Nos termos do disposto na alínea f) do n.º 4 do artigo 24.º do [Decreto-Lei n.º 204/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2006-545648), de 27 de Outubro, Manuel Nicolau Pires Eduardo é exonerado, a seu pedido, do cargo de cônsul honorário de Portugal em Badajoz, Espanha.
+Nos termos do disposto na alínea f) do n.º 4 do artigo 24.º do [Decreto-Lei n.º 204/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2006-545648), de 27 de Outubro, [nome] é exonerado, a seu pedido, do cargo de cônsul honorário de Portugal em Badajoz, Espanha.
 
 4 de Dezembro de 2006. - O Secretário de Estado das Comunidades Portuguesas, António Fernandes da Silva Braga.

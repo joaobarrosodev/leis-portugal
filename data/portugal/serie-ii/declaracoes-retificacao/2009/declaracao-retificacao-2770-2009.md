@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,27 +89,27 @@ Declaração de rectificação n.º 2770/2009
 
 Por ter saído com inexactidões o aviso n.º 14513/2009, respeitante às classificações finais de estágio, dos ramos de farmácia e laboratório, da carreira de técnico superior da saúde, publicado no Diário da República, 2.ª série, n.º 157, de 14 de Agosto de 2009, rectifica-se que onde se lê:
 
-«Rita Andreia Matias Lucas - 18,98 valores
+«[nome] - 18,98 valores
 
 ...
 
-Paula Maria Nunes Alves Castanheira da Costa - 18,08 valores
+[nome] - 18,08 valores
 
 ...
 
-Fátima Maria Madureira Vale - 19.0 valores»
+[nome] - 19.0 valores»
 
 deve ler-se:
 
-«Rita Andrea Matias Lucas - 18,54 valores.
+«[nome] - 18,54 valores.
 
 ...
 
-Paula Maria Nunes Alves Castanheira da Costa - 17,39 valores.
+[nome] - 17,39 valores.
 
 ...
 
-Fátima Maria Madureira Vale - 18,05 valores.»
+[nome] - 18,05 valores.»
 
 10 de Setembro de 2009. - O Presidente do Conselho Directivo, Manuel Teixeira.
 

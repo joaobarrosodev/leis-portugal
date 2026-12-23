@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1442/2003. - Por deliberação de 2 de Julho de 2003 do conselho de administração desta Unidade Local de Saúde, foi prorrogado, por mais seis meses, a partir das datas indicadas, o regime de horário acrescido, concedido aos enfermeiros graduados abaixo referidos:
 
-Branca Manuela Gonçalves Branco - 17 de Setembro de 2003.
+Branca [nome] - 17 de Setembro de 2003.
 
-Rui Miguel Moreira Silva - 21 de Setembro de 2003.
+[nome] - 21 de Setembro de 2003.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

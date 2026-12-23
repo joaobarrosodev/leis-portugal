@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:860143226:por
 title: Deliberação n.º 452/2024
 short_title: null
-summary: Delegação de competências no vice-reitor Prof. Doutor Eugénio Manuel de Faria Campos Ferreira.
+summary: Delegação de competências no vice-reitor Prof. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando os Estatutos da Fundação Universidade do Minho, em anexo ao [Decr
 
 Considerando o Despacho RT-33/2024 relativo à aplicação de overhead, que revoga o Despacho 10/2023;
 
-De harmonia com o disposto no n.º 3 do artigo 4.º do Regulamento do Conselho de Gestão e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho de Gestão, em reunião de 21 de março de 2024, deliberou delegar no Vice-Reitor Professor Doutor Eugénio Manuel de Faria Campos Ferreira, tendo em vista uma gestão mais eficiente, a competência para a prática dos atos a seguir indicados, para as tipologias previstas no Despacho RT-33/2024:
+De harmonia com o disposto no n.º 3 do artigo 4.º do Regulamento do Conselho de Gestão e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho de Gestão, em reunião de 21 de março de 2024, deliberou delegar no Vice-Reitor Professor Doutor [nome], tendo em vista uma gestão mais eficiente, a competência para a prática dos atos a seguir indicados, para as tipologias previstas no Despacho RT-33/2024:
 
 a) Propor o overhead a aplicar às dimensões dos projetos da Unidade de Governo e Administração (UGA) que se enquadrem na alínea b) do ponto 3.3 e ponto 3.4 do Despacho RT-33/2024;
 
@@ -110,7 +112,7 @@ c) Deliberar sobre os pedidos de alteração de responsabilidade de dimensões;
 
 d) Deliberar sobre os pedidos de encerramento de dimensões.
 
-2 - Adicionalmente, deliberou delegar no Vice-Reitor Professor Doutor Eugénio Manuel de Faria Campos Ferreira, a competência para a abertura de dimensões no âmbito dos programas de emprego científico.
+2 - Adicionalmente, deliberou delegar no Vice-Reitor Professor Doutor [nome], a competência para a abertura de dimensões no âmbito dos programas de emprego científico.
 
 3 - A isenção ou redução de overhead, tal como previsto no ponto 3.6 do despacho RT-33/2024 apenas poderá ser deliberada em Conselho de Gestão.
 

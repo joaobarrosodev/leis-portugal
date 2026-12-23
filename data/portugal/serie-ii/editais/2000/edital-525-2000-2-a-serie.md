@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 525/2000 (2.ª série)
 
-Edital n.º 525/2000 (2.ª série). - 1 - Francisco José da Silva Cabrita Grade, subdirector da Escola Superior de Tecnologia da Saúde de Coimbra, em substituição da directora da mesma Escola, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Julho, que está aberto, pelo prazo de 30 dias úteis a contar da data da publicação do presente edital no Diário da República, concurso documental para admissão de um professor-adjunto da carreira docente do ensino superior politécnico, para disciplinas no âmbito da Pedagogia da Saúde, Escola Superior de Tecnologia da Saúde de Coimbra.
+Edital n.º 525/2000 (2.ª série). - 1 - [nome], subdirector da Escola Superior de Tecnologia da Saúde de Coimbra, em substituição da directora da mesma Escola, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Julho, que está aberto, pelo prazo de 30 dias úteis a contar da data da publicação do presente edital no Diário da República, concurso documental para admissão de um professor-adjunto da carreira docente do ensino superior politécnico, para disciplinas no âmbito da Pedagogia da Saúde, Escola Superior de Tecnologia da Saúde de Coimbra.
 
 2 - Ao presente concurso podem candidatar-se indivíduos habilitados com mestrado na área de Pedagogia da Saúde e experiência profissional no âmbito das Ciências Aplicadas da Saúde.
 
@@ -164,12 +166,12 @@ Adequação do currículo profissional condizente com o ensino nas escolas super
 
 11 - O júri terá a seguinte constituição:
 
-Presidente - Maria Manuela Soares de Sousa e Alvim de Montezuma de Carvalho, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais efectivos:
 
-António de Jesus Couto, professor-coordenador na Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professor-coordenador na Escola Superior de Enfermagem do Dr. [nome].
 
-Margarida Pedroso de Lima, professora associada da Faculdade de Psicologia e Ciências da Educação.
+[nome], professora associada da Faculdade de Psicologia e Ciências da Educação.
 
 13 de Julho de 2000. - O Subdirector, Francisco José da Silva Cabrita Grade.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/298-1914-663079
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/298-1914-663079
+  content_url: https://files.diariodarepublica.pt/1s/1914/01/01600/00770077.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:05:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 775a7fb443e83fb38998c833775cf2d1357d5d3d09153d499e80c49f4f56d821
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:05:07Z'
+  checked_at: '2026-12-23T14:47:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 298
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/01/01600/00770077.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/01/01600/00770077.pdf)
+
+Atendendo à conveniência de ampliar às admissões dos adultos, dum e doutró sexo, nos estabelecimentos de internamento que lhes estão destinados, o que se dispõe no decreto de 3 do corrente acêrea das admissões de menoves nos respectivos- asilos; e atendendo, ontrossim, à necessidade de cerca essas admissões das máximas garantias de rigorosa justiça e correcta. aplicação dos socorros da Assistência Pública: hei por bem, sob proposta do Ministro.do Interior, decretar o seguinte:
+
+1.º As admissões de menores e adultos dum e doutro sexo nos estabelecimentos de Assistência Pública, destinados ao seu internamento, serão feitas por uma comissão composta do director geral da Assistência Pública, que servirá de presidente, do governador civil de Lisboa e do provedor da Assistência da capital.
+
+§ único. Esta comissão formulará o regulamento para o desempénho das funções que, por este decreto, lhe estão consignadas, e fa-lo há subir à aprovação superior no prazo máximo de.um mês, a contar da data da posse.
+
+2.º O processo de indagação das condições dos pretendentes a admissão continuará a cargo das mesmas entidades a que essa. função .ag presente cabe.
+
+1.º os preenchimentos daquelas vagas, para as quais, por instituição especial, tenha sido determinada outra forma de provimento.
+
+Dado nos Paços do Govêrno da República, e publicado em 29 de Janeiro de 1914.=- Manuel de Arriaga Rodrigo José Rodrigues.

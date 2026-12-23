@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1125/2009
 
-António Vassalo Abreu, Presidente da Câmara Municipal de Ponte da Barca, cumprindo o estipulado no n.º 1 do artigo 2.º do [Decreto-Lei n.º 30/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2009-601700), de 6 de Fevereiro, torna público o procedimento por ajuste directo deliberado em reunião do executivo, e aprovado em minuta de 30/03/2009, para execução da empreitada de "Centro Escolar de Entre Ambos-os-Rios", convidando as empresas: Alberto Martins Mesquita & Filhos, S. A., com sede em Maia; Soares Delgado & Magalhães, Lda. - Engenheiros Associados, com sede em Paredes, e Fereira Construções, S. A., com sede em Marco de Canaveses.
+António Vassalo Abreu, Presidente da Câmara Municipal de Ponte da Barca, cumprindo o estipulado no n.º 1 do artigo 2.º do [Decreto-Lei n.º 30/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2009-601700), de 6 de Fevereiro, torna público o procedimento por ajuste directo deliberado em reunião do executivo, e aprovado em minuta de 30/03/2009, para execução da empreitada de "Centro Escolar de Entre Ambos-os-Rios", convidando as empresas: [nome] & Filhos, S. A., com sede em Maia; [nome] & Magalhães, Lda. - Engenheiros Associados, com sede em Paredes, e [nome], S. A., com sede em Marco de Canaveses.
 
 3 de Abril de 2009. - O Presidente da Câmara, António Vassalo Abreu.
 

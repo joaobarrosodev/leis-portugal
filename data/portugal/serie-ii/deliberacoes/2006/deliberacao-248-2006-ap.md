@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 248/2006 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 29 de Dezembro de 2005:
 
-Gonçalo José Sacadura Bote de Barros, assessor principal do quadro de pessoal da Sub-Região de Saúde de Viseu - nomeado, em regime de substituição, director de serviços de Administração Geral da Sub-Região de Saúde de Viseu com efeitos a partir de 6 de Outubro de 2005.
+[nome], assessor principal do quadro de pessoal da Sub-Região de Saúde de Viseu - nomeado, em regime de substituição, director de serviços de Administração Geral da Sub-Região de Saúde de Viseu com efeitos a partir de 6 de Outubro de 2005.
 
-Manuel Capelo de Matos, técnico superior principal do quadro de pessoal da Sub-Região de Saúde de Viseu - nomeado, em regime de substituição, chefe de divisão de Gestão de Recursos Humanos com efeitos a partir de 20 de Dezembro de 2005.
+[nome], técnico superior principal do quadro de pessoal da Sub-Região de Saúde de Viseu - nomeado, em regime de substituição, chefe de divisão de Gestão de Recursos Humanos com efeitos a partir de 20 de Dezembro de 2005.
 
 11 de Janeiro de 2006. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

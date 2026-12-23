@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,85 +90,85 @@ validation:
 
 Nos termos do disposto no n.º 2 do artigo 15.º do Regulamento Consular, aprovado pelo [Decreto-Lei n.º 51/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), de 15 de junho, são designados como Encarregados de Secção Consular:
 
-1 - Secretária de Embaixada Andreia Aguiar Cruz da Silva, por nomeação do Embaixador de Portugal em Abu Dhabi, Fernando d’Orey de Brito e Cunha;
+1 - Secretária de Embaixada [nome], por nomeação do Embaixador de Portugal em Abu Dhabi, [nome];
 
-2 - Secretária de Embaixada Joana Filipa Prata e Cunha, por nomeação do Embaixador de Portugal em Abuja, Paulo Jorge Adão Martins dos Santos;
+2 - Secretária de Embaixada [nome], por nomeação do Embaixador de Portugal em Abuja, [nome];
 
-3 - Secretário de Embaixada Hugo Bastos da Silva, por nomeação da Embaixadora de Portugal em Adis Abeba, Luísa Maria Machado da Palma Fragoso;
+3 - Secretário de Embaixada [nome], por nomeação da Embaixadora de Portugal em Adis Abeba, [nome];
 
-4 - Secretário de Embaixada João Paulo Lopes Gil Brito, por nomeação da Embaixadora de Portugal em Ancara, Maria Virgínia Mendes da Silva Pina;
+4 - Secretário de Embaixada [nome], por nomeação da Embaixadora de Portugal em Ancara, [nome];
 
-5 - Secretário de Embaixada David Miguel Malaquias de Matos, por nomeação do Embaixador de Portugal em Astana, José de Castro Ataíde Amaral;
+5 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Astana, [nome];
 
-6 - Secretário de Embaixada Thiago Severiano Paiva de Carvalho, por nomeação do Embaixador de Portugal em Atenas, Rui Filipe Monteiro Belo Macieira;
+6 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Atenas, [nome];
 
-7 - Secretário de Embaixada Tiago de Paula Fernandes Carvalho Monteiro, por nomeação do Embaixador de Portugal em Banguecoque, Luís Manuel de Magalhães de Albuquerque Veloso;
+7 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Banguecoque, [nome];
 
-8 - Secretário de Embaixada João André Brites de Andrade de Melo Alvim, por nomeação do Embaixador de Portugal em Belgrado, José Rui Baptista Borges Velez Caroço;
+8 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Belgrado, [nome];
 
-9 - Secretária de Embaixada Constança Reis da Cunha, por nomeação do Embaixador de Portugal em Berlim, Francisco Pimentel de Melo Ribeiro de Menezes;
+9 - Secretária de Embaixada [nome], por nomeação do Embaixador de Portugal em Berlim, [nome];
 
-10 - Secretário de Embaixada André Buescu Saramago, por nomeação do Embaixador de Portugal em Bissau, Miguel Filipe de Sousa Branco Cruz Silvestre;
+10 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Bissau, [nome];
 
-11 - Secretário de Embaixada Pedro Miguel Rodrigues de Sotomaior Ataíde, por nomeação da Embaixadora de Portugal em Bogotá, Catarina de Mendoza y Arruda Oliveira Rodrigues;
+11 - Secretário de Embaixada [nome], por nomeação da Embaixadora de Portugal em Bogotá, [nome];
 
-12 - Conselheiro de Embaixada Luís Quartin Graça, por nomeação da Embaixadora de Portugal em Bratislava, Maria João Falcão Poppe Lopes Cardoso;
+12 - Conselheiro de Embaixada [nome], por nomeação da Embaixadora de Portugal em Bratislava, [nome];
 
-13 - Secretária de Embaixada Joana Franco Nogueira Calçada Estrela, por nomeação do Embaixador de Portugal em Bruxelas, Jorge Tito de Vasconcelos Nogueira Dias Cabral;
+13 - Secretária de Embaixada [nome], por nomeação do Embaixador de Portugal em Bruxelas, [nome];
 
-14 - Secretário de Embaixada José Eduardo Sanfins da Graça e Ferreira de Bragança, por nomeação do Embaixador de Portugal em Budapeste, Jorge Ayres Roza de Oliveira;
+14 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Budapeste, [nome];
 
-15 - Secretário de Embaixada Vasco Carvalhosa Moreira Pires da Costa, por nomeação do Embaixador de Portugal no Cairo, Rui Alberto Manuppella Tereno;
+15 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal no Cairo, [nome];
 
-16 - Conselheiro de Embaixada Miguel Henrique Simão Pires, por nomeação do Embaixador de Portugal em Copenhaga, João Maria Rebelo de Andrade Cabral;
+16 - Conselheiro de Embaixada [nome], por nomeação do Embaixador de Portugal em Copenhaga, [nome];
 
-17 - Ministra Plenipotenciária de 1.ª classe Maria Manuela Freitas Bairos, por nomeação da Embaixadora de Portugal em Díli, Maria Manuela Freitas Bairos;
+17 - Ministra Plenipotenciária de 1.ª classe [nome], por nomeação da Embaixadora de Portugal em Díli, [nome];
 
-18 - Secretário de Embaixada Pedro André Pimpão Paquim da Fonseca Ribeiro, por nomeação do Embaixador de Portugal em Doha, Paulo Neves Pocinho;
+18 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Doha, [nome];
 
-19 - Conselheiro de Embaixada Henrique João de Chaby Miranda Correia Azevedo, por nomeação da Embaixadora de Portugal em Haia, Maria Clara Nunes Pinto Capelo Ramos Nunes dos Santos;
+19 - Conselheiro de Embaixada [nome], por nomeação da Embaixadora de Portugal em Haia, [nome];
 
-20 - Conselheira de Embaixada Cláudia Sofia Durão Gonçalves Alegria, por nomeação do Embaixador de Portugal em Havana, José Pedro Machado Vieira;
+20 - Conselheira de Embaixada [nome], por nomeação do Embaixador de Portugal em Havana, [nome];
 
-21 - Secretário de Embaixada Lourenço Leiria de Mendonça Noronha dos Santos, por nomeação do Embaixador de Portugal em Jacarta, Miguel de Mascarenhas de Calheiros Velozo;
+21 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Jacarta, [nome];
 
-22 - Secretário de Embaixada Pedro Forbes Giraldes Quintela de Lemos, por nomeação do Embaixador de Portugal em Kiev, António Vasco da Cunha e Lorena Alves Machado;
+22 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Kiev, [nome];
 
-23 - Secretário de Embaixada Vicente Rosas de Souza Brandão, por nomeação do Embaixador de Portugal em Lima, Joaquim Alberto de Sousa Moreira de Lemos;
+23 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Lima, [nome];
 
-24 - Conselheiro de Embaixada João Pedro de Araújo Rocha Serrão Lopes, por nomeação do Embaixador de Portugal em Madrid, João António da Costa Mira Gomes;
+24 - Conselheiro de Embaixada [nome], por nomeação do Embaixador de Portugal em Madrid, [nome];
 
-25 - Conselheiro de Embaixada Diogo Alexandre Olo Fontinha, por nomeação do Embaixador de Portugal em Malabo, Pedro Manuel Soares de Oliveira;
+25 - Conselheiro de Embaixada [nome], por nomeação do Embaixador de Portugal em Malabo, [nome];
 
-26 - Secretário de Embaixada Gonçalo Nuno Pinto Soares Silvestre, por nomeação do Embaixador de Portugal no México, Manuel Maria Camacho Cansado Carvalho;
+26 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal no México, [nome];
 
-27 - Conselheiro de Embaixada Rui Alberto Carvalho Baceira, por nomeação do Embaixador de Portugal em Montevideu, João Pedro Lourenço Antunes;
+27 - Conselheiro de Embaixada [nome], por nomeação do Embaixador de Portugal em Montevideu, [nome];
 
-28 - Secretário de Embaixada Gonçalo Nuno Carvalho Godinho Reis de Oliveira por nomeação da Embaixadora de Portugal em Moscovo, Maria Madalena Lobo Carvalho Fischer;
+28 - Secretário de Embaixada [nome] por nomeação da Embaixadora de Portugal em Moscovo, [nome];
 
-29 - Secretário de Embaixada João Maria Carvalho Alvarenga de Lacerda Machado, por nomeação do Embaixador de Portugal em Pequim, Paulo Jorge Pereira do Nascimento;
+29 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Pequim, [nome];
 
-30 - Secretário de Embaixada Ricardo Taveira de Sousa Rodrigues, por nomeação do Embaixador de Portugal em Pretória, José Fernando Alves da Costa Pereira;
+30 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Pretória, [nome];
 
-31 - Secretária de Embaixada Carina Maria Antas Ferreira, por nomeação do Embaixador de Portugal em Rabat, Carlos José de Pinho e Melo Pereira Marques;
+31 - Secretária de Embaixada [nome], por nomeação do Embaixador de Portugal em Rabat, [nome];
 
-32 - Secretário de Embaixada António Rogério Ramos Teixeira, por nomeação do Embaixador de Portugal em Riade, Nuno Vaultier Mathias;
+32 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Riade, [nome];
 
-33 - Secretário de Embaixada António Filipe Gomes Caetano, por nomeação do Embaixador de Portugal em São Tomé e Príncipe, Luís Miguel Leandro da Silva;
+33 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em São Tomé e Príncipe, [nome];
 
-34 - Secretária de Embaixada Tânia Andrade Saraiva, por nomeação da Embaixadora de Portugal em Seul, Susana Oliveira de Sousa Diogo Vaz Patto;
+34 - Secretária de Embaixada [nome], por nomeação da Embaixadora de Portugal em Seul, [nome];
 
-35 - Conselheira de Embaixada Maria Rita Gonçalves da Costa Marques Guerra Bingre do Amaral, por nomeação da Embaixadora de Portugal em Sófia, Ana Maria Coelho Ribeiro da Silva;
+35 - Conselheira de Embaixada [nome], por nomeação da Embaixadora de Portugal em Sófia, [nome];
 
-36 - Conselheiro de Embaixada, Licínio Albino Curvaceira Bingre do Amaral por nomeação da Embaixadora de Portugal em Telavive, Helena Alexandra Andrade Furtado de Paiva;
+36 - Conselheiro de Embaixada, [nome] por nomeação da Embaixadora de Portugal em Telavive, [nome];
 
-37 - Conselheiro de Embaixada Rogério Paulo Silvestre Lopes, por nomeação do Embaixador de Portugal em Viena, Miguel Maria Simões Coelho de Almeida e Sousa;
+37 - Conselheiro de Embaixada [nome], por nomeação do Embaixador de Portugal em Viena, [nome];
 
-38 - Secretário de Embaixada Hugo Miguel Andrade Martins Gravanita, por nomeação do Embaixador de Portugal em Washington, Francisco António Duarte Lopes;
+38 - Secretário de Embaixada [nome], por nomeação do Embaixador de Portugal em Washington, [nome];
 
-39 - Secretária de Embaixada Joana Luísa Moura Silva de Vasconcelos, por nomeação do Embaixador de Portugal em Windhoek, Rui Fernando Sucena do Carmo;
+39 - Secretária de Embaixada [nome], por nomeação do Embaixador de Portugal em Windhoek, [nome];
 
-40 - Secretário de Embaixada Luís Loasik Fernandes Janela, por nomeação da Embaixadora de Portugal em Zagreb, Maria Manuel Quintela Baptista Durão.
+40 - Secretário de Embaixada [nome], por nomeação da Embaixadora de Portugal em Zagreb, [nome].
 
 10 de dezembro de 2024. - O Diretor-Geral dos Assuntos Consulares e das Comunidades Portuguesas, Luís Manuel Fernandes de Menezes de Almeida Ferraz.
 

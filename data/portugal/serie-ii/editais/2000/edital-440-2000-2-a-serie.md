@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -246,23 +248,23 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 12 - O júri do concurso terá a seguinte composição:
 
-Presidente - Engenheira Isabel Maria Trindade Nunes Vaz Portugal Melo.
+Presidente - Engenheira [nome].
 
 Vogais efectivos:
 
-Engenheiro Manuel Mendes de Sousa Adaixo.
+Engenheiro [nome].
 
-Dr. António José Duarte da Fonseca.
+Dr. [nome].
 
-Dr. António Oliveira Louro Almeirão.
+Dr. [nome].
 
-Dr.ª Isabel Maria Correia Duarte Pereira.
+Dr.ª [nome].
 
 Vogais suplentes:
 
-Dr. Vítor Manuel Madeira Alexandre.
+Dr. [nome].
 
-Aurora Assunção Costa Nunes Azemel.
+[nome].
 
 Em caso de falta ou impedimento do presidente do júri, este será substituído pelo 1.º vogal efectivo.
 

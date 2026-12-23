@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 1533/2000 (2.ª série)
 
-Portaria n.º 1533/2000 (2.ª série). - Considerando que, em 1 de Abril de 1996, a licenciada Isabel Maria Guimarães Cabrita Matias cessou a comissão de serviço em que vinha exercendo as funções de directora de serviços na ex-Inspecção-Geral da Segurança Social, e que se manteve no exercício de funções de gestão corrente no mesmo cargo, até 31 de Dezembro de 1999, na Inspecção-Geral do Ministério do Trabalho e da Solidariedade, organismo que sucedeu em todas as competências, direitos e deveres à Inspecção-Geral do ex-MSSS;
+Portaria n.º 1533/2000 (2.ª série). - Considerando que, em 1 de Abril de 1996, a licenciada [nome] cessou a comissão de serviço em que vinha exercendo as funções de directora de serviços na ex-Inspecção-Geral da Segurança Social, e que se manteve no exercício de funções de gestão corrente no mesmo cargo, até 31 de Dezembro de 1999, na Inspecção-Geral do Ministério do Trabalho e da Solidariedade, organismo que sucedeu em todas as competências, direitos e deveres à Inspecção-Geral do ex-MSSS;
 
 Considerando que a funcionária reúne os requisitos necessários para o provimento na categoria de inspector superior assessor principal da carreira técnica superior de inspecção;
 

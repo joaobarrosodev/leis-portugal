@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1436449:por
 title: Portaria n.º 668/2011
 short_title: null
-summary: Promove o capitão TS (039489-A) António Luís Cardoso Castanheira a major
+summary: Promove o capitão TS ([número]) [nome] a major
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de oficiais TS
 
 Major:
 
-CAP - TS - Q - 039489-A - António Luís Cardoso Castanheira - HFA.
+CAP - TS - Q - [número] - [nome] - HFA.
 
-Ao abrigo do n.º 5 do artigo 165.º do EMFAR, ocupa transitoriamente a vaga de TCOR TS que se encontrava transitoriamente ocupada nos mesmos termos, pelo TEN TS 092960-D Nuno Filipe Correia Teles Carvalho, o qual passa a preencher a vaga deixada em aberto por esta promoção.
+Ao abrigo do n.º 5 do artigo 165.º do EMFAR, ocupa transitoriamente a vaga de TCOR TS que se encontrava transitoriamente ocupada nos mesmos termos, pelo TEN TS [número] [nome], o qual passa a preencher a vaga deixada em aberto por esta promoção.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT2010.
 
-Fica colocado na respectiva lista de antiguidades à esquerda do MAJ TS 029351-C, Manuel da Costa Godinho.
+Fica colocado na respectiva lista de antiguidades à esquerda do MAJ TS [número], [nome].
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-15 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+15 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204962671

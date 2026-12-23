@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 891/2000
 
-Deliberação n.º 891/2000. - Deliberação sobre a renovação do alvará para o exercício de radiodifusão sonora, com a denominação "IRIS FM", de que é titular IRIS - Serviço de Informação Regional Independente, Lda. - 1 - No dia 28 de Junho de 1999, a Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão sonora, com a denominação "IRIS FM", na frequência de 91,4 MHz do concelho de Benavente, de que é titular IRIS - Serviço de Informação Regional Independente, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
+Deliberação n.º 891/2000. - Deliberação sobre a renovação do alvará para o exercício de radiodifusão sonora, com a denominação "[nome]", de que é titular IRIS - Serviço de Informação Regional Independente, Lda. - 1 - No dia 28 de Junho de 1999, a Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão sonora, com a denominação "[nome]", na frequência de 91,4 MHz do concelho de Benavente, de que é titular IRIS - Serviço de Informação Regional Independente, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
 
 2 - A AACS, para cumprimento desta sua competência, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes elementos:
 
@@ -110,7 +112,7 @@ Deliberação n.º 891/2000. - Deliberação sobre a renovação do alvará para
 
 2.6 - Linhas gerais da programação e mapas dos programas a emitir e do respectivo horário;
 
-2.7 - Estatuto editorial da IRIS FM;
+2.7 - Estatuto editorial da [nome];
 
 2.8 - Memória descritiva da actividade desenvolvida nos últimos dois anos;
 
@@ -118,7 +120,7 @@ Deliberação n.º 891/2000. - Deliberação sobre a renovação do alvará para
 
 3 - Da análise dos referidos elementos, conclui-se que a IRIS - Serviço de Informação Regional Independente, Lda.:
 
-3.1 - Requereu à AACS a renovação do seu alvará para o exercício de radiodifusão sonora, com a denominação "IRIS FM", de acordo com o estabelecido no artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689);
+3.1 - Requereu à AACS a renovação do seu alvará para o exercício de radiodifusão sonora, com a denominação "[nome]", de acordo com o estabelecido no artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689);
 
 3.2 - O alvará em questão foi atribuído em 12 de Junho de 1989 e transmitido à requerente conforme deliberação n.º 40/99 da AACS, publicada no Diário da República de 25 de Janeiro de 1999, pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 3.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de validade de 10 anos para uma rádio de cobertura local;
 
@@ -136,8 +138,8 @@ Deliberação n.º 891/2000. - Deliberação sobre a renovação do alvará para
 
 3.9 - Analisada a documentação económico-financeira remetida pela empresa, constata-se que a mesma está em fase de crescimento económico, conforme se verifica pelo forte aumento de capital social efectuado. Tem as dívidas ao Estado regularizadas mediante a adesão ao Plano Mateus e concorreu com um projecto de incentivo à modernização tecnológica junto do Estado como forma de melhor viabilizar o programa de gestão já em curso. Assim sendo, estão reunidas as condições bastantes para a emissão de parecer favorável da Alta Autoridade.
 
-4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a AACS, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora com a denominação "IRIS FM", de que é titular IRIS - Serviço de Informação Regional Independente, Lda.
+4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a AACS, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora com a denominação "[nome]", de que é titular IRIS - Serviço de Informação Regional Independente, Lda.
 
-Esta deliberação foi aprovada, por unanimidade, com votos de José Maria Gonçalves Pereira, Sebastião Lima Rego, José Garibaldi, Amândio de Oliveira, Fátima Resende, Maria de Lurdes Monteiro, Pegado Liz e Carlos Veiga Pereira.
+Esta deliberação foi aprovada, por unanimidade, com votos de [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 15 de Junho de 2000. - O Presidente, José Maria Gonçalves Pereira.

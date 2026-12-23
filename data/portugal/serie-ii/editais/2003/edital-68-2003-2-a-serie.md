@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor João Freitas Ferreira de Almeida, professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa;
+Doutor [nome], professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa;
 
-Doutor José Fernando Madureira Pinto, professor catedrático da Faculdade de Economia da Universidade do Porto;
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade do Porto;
 
-Doutora Ilona Zsuzsanna Kovács, professora catedrática do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa;
+Doutora [nome], professora catedrática do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa;
 
-Doutor José Maria Carvalho Ferreira, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa;
 
-Doutora Ana Bela Ferreira Macias Nunes, professora catedrática do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa;
+Doutora [nome], professora catedrática do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa;
 
-Doutora Maria Ioannis Benis Baganha, professora associada da Faculdade de Economia da Universidade de Coimbra.
+Doutora [nome], professora associada da Faculdade de Economia da Universidade de Coimbra.
 
 (Não carece de visto do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1411/2002 (2.ª série)
 
-Portaria n.º 1411/2002 (2.ª série). - Considerando que a licenciada Maria Amélia Canelas Lopes Ferreira, assessora da carreira técnica superior do quadro único de pessoal dos organismos e serviços centrais, regionais e tutelados do Ministério da Educação, a exercer funções dirigentes como directora dos Serviços de Emprego, do quadro de pessoal da Direcção-Geral do Emprego e Formação Profissional, do Ministério da Segurança Social e do Trabalho reúne os requisitos necessários para o acesso à categoria de assessor principal e requereu a criação do respectivo lugar;
+Portaria n.º 1411/2002 (2.ª série). - Considerando que a licenciada [nome], assessora da carreira técnica superior do quadro único de pessoal dos organismos e serviços centrais, regionais e tutelados do Ministério da Educação, a exercer funções dirigentes como directora dos Serviços de Emprego, do quadro de pessoal da Direcção-Geral do Emprego e Formação Profissional, do Ministério da Segurança Social e do Trabalho reúne os requisitos necessários para o acesso à categoria de assessor principal e requereu a criação do respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 4, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

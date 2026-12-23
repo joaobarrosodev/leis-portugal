@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54595
 title: Autorização da CNPD n.º 4235/2013
 short_title: null
-summary: JOSÉ AFONSO SANTOS BRANDÃO LOPES COSTA — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ AFONSO SANTOS BRANDÃO LOPES COSTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 1752/10
 AUTORIZAÇÃO N.° 423S/2013
 O Pedido
-José Afonso Santos Brandão Lopes Costa veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Rua Padre Manuel Gomes
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada]
 Resende, 629, r/c em Oliveira de Azeméis.
 Não existe comissão de trabalhadores.
 O sistema é constituído por 6 câmaras que abrangem a zona de atendimento, hall de distribuição, zona de receção de mercadorias e zona de verificação.
@@ -107,7 +107,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do Código do Trabalho (2).
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José Afonso Santos Brandão Lopes Costa 2. Finalidade - Proteção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (*) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:867195951:por
 title: Deliberação n.º 719/2024
 short_title: null
-summary: Designa, em regime de substituição, Clara Margarida Santos Tomás no cargo de diretora executiva do Centro de Educação
-  e Desenvolvimento António Aurélio da Costa Ferreira, da Casa Pia de Lisboa, I. P.
+summary: Designa, em regime de substituição, [nome] no cargo de diretora executiva do Centro de Educação e Desenvolvimento
+  [nome], da Casa Pia de Lisboa, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Deliberação n.º 719/2024
 
-Faz-se publicamente saber que o Conselho Diretivo da Casa Pia de Lisboa, I. P., em reunião realizada, no dia 30/04/2024, ao abrigo do disposto conjugadamente no art. 27.º e 31.º do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado (Estatuto), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art. 2.º, n.º 2, dos Estatutos da Casa Pia de Lisboa, I. P., aprovado pela Portaria n.º 24/2013, de 24 de janeiro, deliberou designar em regime de substituição a licenciada Clara Margarida Santos Tomás, como Diretora Executiva do Centro de Educação e Desenvolvimento António Aurélio da Costa Ferreira, cargo de direção intermédia de 2.º grau, podendo a mesma optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, com efeitos a 01/05/2024.
+Faz-se publicamente saber que o Conselho Diretivo da Casa Pia de Lisboa, I. P., em reunião realizada, no dia 30/04/2024, ao abrigo do disposto conjugadamente no art. 27.º e 31.º do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado (Estatuto), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art. 2.º, n.º 2, dos Estatutos da Casa Pia de Lisboa, I. P., aprovado pela Portaria n.º 24/2013, de 24 de janeiro, deliberou designar em regime de substituição a licenciada [nome], como Diretora Executiva do Centro de Educação e Desenvolvimento [nome], cargo de direção intermédia de 2.º grau, podendo a mesma optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, com efeitos a 01/05/2024.
 
 14/05/2024. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 
 Nota relativa ao currículo académico e profissional da designada
 
-Nome: Clara Margarida dos Santos Tomás
+Nome: [nome]
 
-Data de Nascimento: 24/07/1968
+Data de Nascimento: [data]
 
 Naturalidade: Leiria
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,16 +156,16 @@ Presidente - Doutora Maria Ana de Carvalho Viana Baptista, presidente do conselh
 
 Vogais efectivos:
 
-Doutor Carlos Manuel Pereira Cabrita, professor catedrático do quadro da Universidade da Beira Interior.
+Doutor [nome], professor catedrático do quadro da Universidade da Beira Interior.
 
-Doutora Zita Maria Almeida do Vale, professora-coordenadora com agregação do quadro do Instituto Superior de Engenharia do Porto.
+Doutora [nome], professora-coordenadora com agregação do quadro do Instituto Superior de Engenharia do Porto.
 
-Doutor Victor Manuel Fernandes Mendes, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Doutor Elmano da Fonseca Margato, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Doutor José Carlos Lourenço Quadrado, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - Doutor José Manuel Garcia Esteves, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 27 de Setembro de 2005. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:860450442:por
 title: Deliberação n.º 464/2024
 short_title: null
-summary: Nomeação do licenciado Tiago Filipe da Silva Marques, em regime de substituição, como coordenador da Unidade de Acompanhamento.
+summary: Nomeação do licenciado [nome], em regime de substituição, como coordenador da Unidade de Acompanhamento.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação do licenciado Tiago Filipe da Silva Marques, em regime de substituição, como Coordenador da Unidade de Acompanhamento dos AIMA SPOT (AIMA SPOT), na dependência hierárquica da Direção de Serviços de Gestão do Centro de Contacto, do Departamento de Acesso Omnicanal da AIMA, I. P.
+1 - Proceder à nomeação do licenciado [nome], em regime de substituição, como Coordenador da Unidade de Acompanhamento dos AIMA SPOT (AIMA SPOT), na dependência hierárquica da Direção de Serviços de Gestão do Centro de Contacto, do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, ao Coordenador da Unidade de Acompanhamento dos AIMA SPOT (AIMA SPOT), o cargo de dirigente intermédio de 3.º grau.
 
@@ -110,22 +112,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 Nota Curricular
 
-Tiago Filipe da Silva Marques, nascido a 11 de março de 1992, em Vila Nova de Gaia.
-
-Habilitações Literárias:
-
-2015 - Especialização Ação Psicossocial em Contextos de Risco - Escola Superior de Educação, do Instituto Politécnico do Porto
-
-2011-2014 - Licenciatura em Educação Social - Escola Superior de Educação, do Instituto Politécnico do Porto
-
-Experiência profissional:
-
-2023-… - Técnico Superior, Responsável de Equipa Gabinete de Apoio às Políticas Locais e de Integração de Migrantes (GAPLIM), do Alto Comissariado para as Migrações, I. P.;
-
-2019-2023 - Técnico Superior, Responsável de Equipa Norte do Núcleo de Apoio à Integração de Refugiados (NAIR), do Alto Comissariado para as Migrações, I. P.;
-
-2018-2019 - Assistente Técnico, Departamento de Educação, da Câmara Municipal de Vila Nova de Gaia.
-
-2015-2018 - Animador Sociocultural, da Associação do Monte Pedral (Porto).
+[…]
 
 317526687

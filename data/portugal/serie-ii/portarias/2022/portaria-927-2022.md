@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205049412:por
 title: Portaria n.º 927/2022
 short_title: null
-summary: Concessão da Medalha de Defesa Nacional, 1.ª classe, ao Dr. Jerónimo Dias Moreira de Sousa
+summary: Concessão da Medalha de Defesa Nacional, 1.ª classe, ao Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 927/2022
 
-O Dr. Jerónimo Dias Moreira de Sousa tem vindo a desempenhar a função de diretor do Centro de Reabilitação Profissional de Gaia (CRPG) de forma extraordinariamente dedicada, competente e distinta, sendo de relevar o seu trabalho na área dos deficientes militares ao longo dos últimos 30 anos.
+O Dr. [nome] tem vindo a desempenhar a função de diretor do Centro de Reabilitação Profissional de Gaia (CRPG) de forma extraordinariamente dedicada, competente e distinta, sendo de relevar o seu trabalho na área dos deficientes militares ao longo dos últimos 30 anos.
 
 Detentor de vasta experiência, inquestionável espírito de missão, elevada capacidade para gerar consensos, apurada visão estratégica, e de uma ação indelevelmente ligada às políticas efetivas dos deficientes militares, é justo e elementar reconhecer o seu contributo decisivo para a Defesa Nacional.
 
 No âmbito da saúde militar, os sólidos conhecimentos técnico-profissionais, o espírito cooperante, e o compromisso com o serviço público, ficaram bem vincados na integração de diversos grupos de trabalho, onde foram desenvolvidos um conjunto de trabalhos, projetos e iniciativas, que visaram a dignificação do universo de antigos combatentes e deficientes militares.
 
-Enquanto diretor da entidade que coordena o Plano de Ação para Apoio aos Deficientes Militares, o Dr. Jerónimo Sousa tem dinamizado este eixo fundamental de promoção do apoio na saúde, qualidade de vida e autonomia deste universo tão vulnerável, com impacto na prevenção de situações de precariedade, isolamento e exclusão social.
+Enquanto diretor da entidade que coordena o Plano de Ação para Apoio aos Deficientes Militares, o Dr. [nome] tem dinamizado este eixo fundamental de promoção do apoio na saúde, qualidade de vida e autonomia deste universo tão vulnerável, com impacto na prevenção de situações de precariedade, isolamento e exclusão social.
 
-Face ao que antecede e reconhecendo que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional, de 1.ª classe, ao Dr. Jerónimo Dias Moreira de Sousa.
+Face ao que antecede e reconhecendo que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional, de 1.ª classe, ao Dr. [nome].
 
 9 de dezembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

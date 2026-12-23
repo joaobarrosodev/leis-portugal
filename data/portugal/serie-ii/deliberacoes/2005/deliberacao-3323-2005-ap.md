@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3323/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 4 de Agosto de 2005:
 
-Elza Conceição Roque Antunes - revogada a nomeação como assistente da carreira de técnico superior de saúde, área funcional de farmácia, escalão 1, índice 120, do quadro do Hospital de D. Estefânia, com efeitos a 11 de Maio de 2005, nos termos da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, publicada no apêndice n.º 85 ao Diário da República, 2.ª série, n.º 118, de 22 de Junho de 2005, por a mesma não ter aceite o lugar.
+[nome] - revogada a nomeação como assistente da carreira de técnico superior de saúde, área funcional de farmácia, escalão 1, índice 120, do quadro do Hospital de D. Estefânia, com efeitos a 11 de Maio de 2005, nos termos da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, publicada no apêndice n.º 85 ao Diário da República, 2.ª série, n.º 118, de 22 de Junho de 2005, por a mesma não ter aceite o lugar.
 
 22 de Agosto de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Declaração de rectificação n.º 844/2009
 
 Para os devidos efeitos se declara que o despacho n.º 5533/2009, publicado no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2009, saiu com as seguintes inexactidões que assim se rectificam.
 
-Assim, onde se lê «Maria Manuela Bento Albino Baptista Miranda, avaliadora dos docentes do Departamento de Línguas» deve ler-se «Maria Manuela Bento Albino Baptista Miranda, coordenadora do Departamento de Línguas».
+Assim, onde se lê «[nome], avaliadora dos docentes do Departamento de Línguas» deve ler-se «[nome], coordenadora do Departamento de Línguas».
 
-E onde se lê «10 de Fevereiro de 2009. - A Avaliadora de Departamento de Línguas, Maria Manuela Bento Albino Baptista Miranda.» deve ler-se «10 de Fevereiro de 2009. - A Coordenadora de Departamento de Línguas, Maria Manuela Bento Albino Baptista Miranda.».
+E onde se lê «10 de Fevereiro de 2009. - A Avaliadora de Departamento de Línguas, [nome].» deve ler-se «10 de Fevereiro de 2009. - A Coordenadora de Departamento de Línguas, Maria Manuela Bento Albino Baptista Miranda.».
 
 12 de Março de 2009. - O Presidente da Comissão Administrativa Provisória, Estêvão Gouveia Lopes.

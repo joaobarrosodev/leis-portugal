@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:461001:por
 title: Decreto do Presidente da República n.º 85-B1/95
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Adelino Lopes Tavares, de 45 anos de idade,
-  no processo n.º 136/91 da 2.ª Secção do 3.º Juízo Criminal do Tribunal Judicial de Almada
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome], de 45 anos de idade, no processo n.º
+  [número] da 2.ª Secção do 3.º Juízo Criminal do Tribunal Judicial de Almada
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Adelino Lopes Tavares, de 45 anos de idade, no processo n.º 136/91 da 2.ª Secção do 3.º Juízo Criminal do Tribunal Judicial de Almada é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 45 anos de idade, no processo n.º [número] da 2.ª Secção do 3.º Juízo Criminal do Tribunal Judicial de Almada é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1995.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ A [Lei n.º 52/2019](https://diariodarepublica.pt/dr/detalhe/lei/52-2019-1236101
 
 Com o presente Código de Conduta pretende-se assegurar a criação de um instrumento de autorregulação e de compromisso de orientação, estabelecendo-se os princípios e critérios orientadores que nesta matéria devem presidir ao exercício de funções públicas.
 
-O presente Código de Conduta foi aprovado por deliberação da União das Freguesias de S. Miguel do Pinheiro, S. Pedro Sólis e S. Sebastião dos Carros tomada em reunião de 11 de julho de 2020.
+O presente Código de Conduta foi aprovado por deliberação da União das Freguesias de S. Miguel do Pinheiro, S. Pedro [nome] tomada em reunião de 11 de julho de 2020.
 
 ###### Artigo 1.º — Lei habilitante
 

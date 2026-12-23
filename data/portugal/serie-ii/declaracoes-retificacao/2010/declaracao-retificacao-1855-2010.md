@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Por ter sido publicado no Diário da República 2.ª série n.º 141, de 22-07-2
 
 Mantem-se na modalidade de Contrato a Termo Resolutivo Incerto os seguintes colaboradores:
 
-Marta Rodriguez Madarnas - Assistente Eventual de Medicina Interna;
+[nome] - Assistente Eventual de Medicina Interna;
 
-Elisabete Conceição Lourenço Pinelo - Assistente Eventual de Medicina Interna;
+[nome] - Assistente Eventual de Medicina Interna;
 
-Juan Merino Iglésias -Assistente Eventual de Cirurgia Geral
+[nome] -Assistente Eventual de Cirurgia Geral
 
 2010-09-06. - O Presidente do Conselho Administração, Carlos Alberto Vaz.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 969/2025/2
 
-Por ter saído com inexatidão o Edital n.º 1639/2025, publicado no Diário da República, 2.ª série, n.º 196, de 10 de outubro de 2025, retifica-se que, no ponto XI.1, vogais do júri, onde se lê «Ana Paula Soares Pires, Prof.ª Associada da Faculdade de Ciências Sociais e Humanas da Universidade dos Açores;» deve ler-se «Ana Paula Soares Pires, professora associada com agregação da Faculdade de Ciências Sociais e Humanas da Universidade dos Açores;».
+Por ter saído com inexatidão o Edital n.º 1639/2025, publicado no Diário da República, 2.ª série, n.º 196, de 10 de outubro de 2025, retifica-se que, no ponto XI.1, vogais do júri, onde se lê «[nome], Prof.ª Associada da Faculdade de Ciências Sociais e Humanas da Universidade dos Açores;» deve ler-se «[nome], professora associada com agregação da Faculdade de Ciências Sociais e Humanas da Universidade dos Açores;».
 
 16 de outubro de 2025. - A Administradora da Universidade de Évora, Ana Cristina Centeno.
 

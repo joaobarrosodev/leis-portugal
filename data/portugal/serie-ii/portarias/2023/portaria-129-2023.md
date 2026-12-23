@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O sítio revela-se de excecional significado pela notável amplitude da área oc
 
 O enquadramento paisagístico e urbanístico do sítio em época moderna e contemporânea inclui diversos exemplares de arquitetura vernácula rural característica do Barrocal algarvio.
 
-Assim, o presente diploma define uma zona especial de proteção (ZEP) que tem em consideração o carácter unitário dos Monumentos Megalíticos de Alcalar, procurando preservar a relação visual direta entre a necrópole e o povoado, reconhecendo a relação topográfica ainda conservada entre o conjunto monumental e o território, bem como a existência de limites claramente referenciáveis no terreno, e contemplando ainda as devidas áreas de sensibilidade arqueológica.
+Assim, o presente diploma define uma zona especial de proteção (ZEP) que tem em consideração o carácter unitário dos Monumentos [nome], procurando preservar a relação visual direta entre a necrópole e o povoado, reconhecendo a relação topográfica ainda conservada entre o conjunto monumental e o território, bem como a existência de limites claramente referenciáveis no terreno, e contemplando ainda as devidas áreas de sensibilidade arqueológica.
 
 Tendo em vista a necessidade de proteger a envolvente do imóvel classificado, são fixadas restrições, as quais, nos termos do artigo 41.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, na sua redação em vigor, foram propostas pela Direção-Geral do Património Cultural, em articulação com a Direção Regional de Cultura do Algarve, não tendo a Câmara Municipal de Portimão apresentado quaisquer observações, e obtiveram parecer favorável do Conselho Nacional de Cultura.
 

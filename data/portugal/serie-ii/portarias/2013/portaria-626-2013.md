@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2529383:por
 title: Portaria n.º 626/2013
 short_title: null
-summary: Classifica como monumento de interesse público o Solar dos Simas Cardoso, na Rua Luís José Frade, 1, Cabeço de Vide,
-  freguesia de Cabeço de Vide, concelho de Fronteira, distrito de Portalegre
+summary: Classifica como monumento de interesse público o Solar dos [nome], na Rua Luís José Frade, 1, Cabeço de Vide, freguesia
+  de Cabeço de Vide, concelho de Fronteira, distrito de Portalegre
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ validation:
 
 # Portaria n.º 626/2013
 
-O Solar dos Simas Cardoso constitui seguramente a mais imponente casa senhorial de Cabeço de Vide. Foi residência de uma das mais importantes famílias da vila, estando ligado ao período de relativa prosperidade que esta registou no início do século XVIII, data da fundação do imóvel.
+O Solar dos [nome] constitui seguramente a mais imponente casa senhorial de Cabeço de Vide. Foi residência de uma das mais importantes famílias da vila, estando ligado ao período de relativa prosperidade que esta registou no início do século XVIII, data da fundação do imóvel.
 
 A casa, de traços barrocos, tem longa frontaria simétrica desenvolvendo-se em três registos apilastrados e em dois pisos, sendo o térreo rasgado por portal com moldura em cantaria de mármore ladeado por dois óculos ovais e encimado por janelão de sacada. No interior destacam-se os silhares de azulejos azuis e brancos neoclássicos, de finais do século XVIII, que revestem o átrio, enquadrando a larga escadaria de acesso ao piso nobre, bem como o teto em estuque ricamente trabalhado do salão principal, algum mobiliário da época e a capela, com altar marmóreo em rosa e negro.
 
-A classificação do Solar dos Simas Cardoso reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetônica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A classificação do Solar dos [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetônica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção do monumento agora classificado será fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -116,7 +118,7 @@ Nos termos do disposto no artigo 15.º, no n.º 1 do artigo 18.º e no n.º 2 do
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o Solar dos Simas Cardoso, na Rua Luís José Frade, 1, Cabeço de Vide, freguesia de Cabeço de Vide, concelho de Fronteira, distrito de Portalegre, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificado como monumento de interesse público o Solar dos [nome], na Rua Luís José Frade, 1, Cabeço de Vide, freguesia de Cabeço de Vide, concelho de Fronteira, distrito de Portalegre, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 9 de setembro de 2013. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

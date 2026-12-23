@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1799/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 30 de Agosto de 2001:
 
-Sandra Amaral Teles, enfermeira especialista - autorizada a praticar o regime de horário acrescido, com efeitos a 1 de Setembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista - autorizada a praticar o regime de horário acrescido, com efeitos a 1 de Setembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Setembro de 2001. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

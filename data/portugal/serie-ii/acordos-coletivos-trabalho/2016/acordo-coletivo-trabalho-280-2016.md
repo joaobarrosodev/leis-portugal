@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ Luís Diogo de Paiva Morão Alves Mateus, na qualidade de Presidente da Câmara 
 
 Pela Associação Sindical:
 
-José Ribeiro Jacinto dos Santos, na qualidade de Membro do Secretariado Nacional e Mandatário.
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário.
 
-Ângelo Feijão Monforte, na qualidade de Membro do Secretariado Nacional e Mandatário.
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário.
 
 ### CAPÍTULO I — Âmbito de aplicação e vigência
 
@@ -586,9 +588,9 @@ Luís Diogo de Paiva Morão Alves Mateus, Presidente da Câmara Municipal de Pom
 
 Pela Associação Sindical:
 
-José Ribeiro Jacinto dos Santos, na qualidade de Membro do Secretariado Nacional e Mandatário.
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário.
 
-Ângelo Feijão Monforte, na qualidade de Membro do Secretariado Nacional e Mandatário.
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário.
 
 Depositado em 24 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 119/2016, a fls. 20 do Livro n.º 2.
 

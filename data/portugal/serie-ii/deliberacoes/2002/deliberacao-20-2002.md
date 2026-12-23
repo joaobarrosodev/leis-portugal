@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 20/2002. - Por deliberação de 30 de Outubro de 2001 do presidente do conselho de administração da Administração Regional de Saúde do Centro:
 
-Autorizada a equiparação a bolseiro a tempo parcial (vinte e uma horas), no período de 1 de Outubro de 2001 a 31 de Julho de 2002, para frequência do curso de complemento de formação em Enfermagem aos enfermeiros graduados Adosinda Maria Duarte Coelho, Helena Maria Gonçalves Coelho Silva, Joaquim Rebelo Loureiro e Margarida Pinheiro Fernandes. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Autorizada a equiparação a bolseiro a tempo parcial (vinte e uma horas), no período de 1 de Outubro de 2001 a 31 de Julho de 2002, para frequência do curso de complemento de formação em Enfermagem aos enfermeiros graduados [nome], [nome], [nome]. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Dezembro de 2001. - A Coordenadora Sub-Regional, Maria Hermínia Trindade Simões.

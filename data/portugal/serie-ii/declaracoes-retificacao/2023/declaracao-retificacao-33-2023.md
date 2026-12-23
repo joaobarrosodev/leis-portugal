@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Para os devidos efeitos e considerando que o [Aviso n.º 2838/2022](https://diar
 
 Nos 3.º e 4.º parágrafos, onde se lê:
 
-«Com efeitos a 15 de janeiro de 2021 e pelo despacho n.º 002/2021/CM, de 7 de janeiro de 2021, do presidente da Câmara Municipal, com [...] Ana Rita Pires Pestana, [...];
+«Com efeitos a 15 de janeiro de 2021 e pelo despacho n.º 002/2021/CM, de 7 de janeiro de 2021, do presidente da Câmara Municipal, com [...] [nome], [...];
 
 Com efeitos a 15 de março de 2021 e pelo despacho n.º 030/2021/CM, de 8 de março de 2021, do presidente da Câmara Municipal, com [...];»
 
@@ -99,17 +101,17 @@ deve ler-se:
 
 «Com efeitos a 15 de janeiro de 2021 e pelo despacho n.º 002/2021/CM, de 7 de janeiro de 2021, do presidente da Câmara Municipal, com [...];
 
-Com efeitos a 15 de março de 2021 e pelo despacho n.º 030/2021/CM, de 08/03/2021, do presidente da Câmara Municipal, com Ana Rita Pires Pestana e [...];»
+Com efeitos a 15 de março de 2021 e pelo despacho n.º 030/2021/CM, de 08/03/2021, do presidente da Câmara Municipal, com [nome] e [...];»
 
 No 9.º parágrafo, onde se lê:
 
-«Com efeitos a 20 de julho de 2021 e pelo despacho n.º 077/2021/CM, de 30 de junho de 2021, do presidente da Câmara Municipal, com Raquel Filipa Gonçalves Engana, Filipa Andreia Ramos Condado Pinto, [...];»
+«Com efeitos a 20 de julho de 2021 e pelo despacho n.º 077/2021/CM, de 30 de junho de 2021, do presidente da Câmara Municipal, com [nome], [nome], [...];»
 
 deve ler-se:
 
-«Com efeitos a 20 de julho de 2021 e pelo despacho n.º 077/2021/CM, de 30 de junho de 2021, do presidente da Câmara Municipal, com Raquel Filipa Gonçalves Engana, [...];
+«Com efeitos a 20 de julho de 2021 e pelo despacho n.º 077/2021/CM, de 30 de junho de 2021, do presidente da Câmara Municipal, com [nome], [...];
 
-«Com efeitos a 2 de agosto de 2021 e pelo despacho n.º 077/2021/CM, de 30 de junho de 2021, do presidente da Câmara Municipal, com Filipa Andreia Ramos Condado Pinto, com a remuneração mensal ilíquida correspondente à 1.ª posição remuneratória, nível remuneratório 5, da tabela remuneratória única dos trabalhadores que exercem funções públicas (TRU), no valor de 703,13 (euro) (setecentos e três euros e treze cêntimos);»
+«Com efeitos a 2 de agosto de 2021 e pelo despacho n.º 077/2021/CM, de 30 de junho de 2021, do presidente da Câmara Municipal, com [nome], com a remuneração mensal ilíquida correspondente à 1.ª posição remuneratória, nível remuneratório 5, da tabela remuneratória única dos trabalhadores que exercem funções públicas (TRU), no valor de 703,13 (euro) (setecentos e três euros e treze cêntimos);»
 
 17 de novembro de 2022. - A Vereadora da Câmara Municipal, Teresa Santos.
 

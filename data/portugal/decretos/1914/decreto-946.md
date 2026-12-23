@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/946-1914-488558
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/946-1914-488558
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/18600/09450946.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:32:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a9b4e77e73c0a725a63fb2eed680841802308fe42503a54173bb146defae07b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:32:58Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 946
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18600/09450946.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18600/09450946.pdf)
+
+Atendendo ao que me representou o Conselho da Faculdade de Medicina da Universidade de Lisboa, quanto à necessidade de remodelar inteiramente o ensino da Terapêutica Cirúrgica a fim de acompanhar o respectivo ensino com as demonstrações imediatas, quer de aplicação exporimental em animais; quer de aplicação clínica no homem;
+
+Considerando que para a efectivação da referida proposta se torna indispensável modificar a disposição do quadro provisório do pessoalido Hospital Escolar de Santa Marta, fixado pelo decreto de 27 de Março de 1911, respeitanto aos serviços clínicos da Secção 1.º, 4.º cadeira «Vias urinárias» a fim de poder aplicar-se a respectiva dotação aos serviços de «Terapêutita Cirúricao ;
+
+8 Usando da faculdade que me confere o artigo 47.º, n.º 3.º da Constituição Política da República Portuguesa ;
+
+Hei por bem, sob proposta do: Presidente do Ministério e Ministro do Interior c do de Instrução Pública, decretar que a cpígrate «Vias urinárias» inscrita na: 4.º cadeira da Secção 1.º dos serviços clínicos do Hospital Escolar de Santa Marta, fixada pelo decreto de 27 de Março de 1911, seja substituída pela de «Terapêftica Cirúrgica», ficando a sua dotação na importância de 7824 e respectivo pessoal pertencendo a êste ensino.
+
+O Presidente do Ministério e Ministro do Intorior e o da Instrução Pública assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 12 do Outúbrô de 1914. == Manuél de Arviaga = José de Matos Sobral Cid.

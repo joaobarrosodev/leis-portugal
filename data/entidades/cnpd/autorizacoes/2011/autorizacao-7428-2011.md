@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:34004
 title: Autorização da CNPD n.º 7428/2011
 short_title: null
-summary: Milene Cristina Chícharo Silvestre — Tese de Mestrado
+summary: '[nome] — Tese de Mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Milene Cristina Chícharo Silvestre'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 8442/2011
 AUTORIZAÇÃON.º 7928 12011
-Milene Cristina Chícharo Silvestre, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar a "Introdução dos Sistemas de Informação na Concepção dos Cuidados de Enfermagem".
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar a "Introdução dos Sistemas de Informação na Concepção dos Cuidados de Enfermagem".
 O estudo pretende fazer uma reflexão sobre se todos os diagnósticos, intervenções e resultados dos cuidados de enfermagem são registados informaticamente.
 Serão incluídos no estudo os indivíduos internados durante o mês de Setembro no serviço de medicina do Hospital Nossa Senhora do Rosário, EPE. A investigadora no estudo, enfermeira especialista, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato electrónico e em papel.
@@ -100,7 +100,7 @@ DE PROTECÇAO DE DADOS
 O fundamento de legitimidade é o consentimento dos titulares dos dados. Se houver recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impõe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo.
 Assim, nos termos dos n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art.
 30° da Lei de Protecção de Dados autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Milene Cristina Chicharo Silvestre
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo para avaliar a "Introdução dos Sistemas de Informação na Concepção dos
 Cuidados de Enfermagem"
 Categoria de Dados pessoais tratados: código de participante e registos de enfermagem constantes do processo clinico.

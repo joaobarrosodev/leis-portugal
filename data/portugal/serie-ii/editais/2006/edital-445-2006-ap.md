@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -217,11 +219,11 @@ O horário de funcionamento do MMA encontra-se definido no n.º 1 do anexo I des
 
 1 - O MMA garante o acesso e a visita pública regular.
 
-2 - O Núcleo sede e o Núcleo de Arte Sacra do MMA encontram-se abertos ao público todos os dias, excepto à segunda-feira, nos feriados nacionais e municipal (24 de Junho) e no dia 24 de Dezembro, encontrando-se o horário de abertura definido no n.º 2 do anexo I deste regulamento.
+2 - O Núcleo sede e o Núcleo de Arte Sacra [nome] encontram-se abertos ao público todos os dias, excepto à segunda-feira, nos feriados nacionais e municipal (24 de Junho) e no dia 24 de Dezembro, encontrando-se o horário de abertura definido no n.º 2 do anexo I deste regulamento.
 
 3 - O limite horário para a última visita só se aplica no período de abertura da manhã, sendo as 12 horas e 15 minutos a hora limite para a entrada da última visita.
 
-4 - O Núcleo do Sal do MMA só abre para visita pública mediante marcação junto dos serviços do Museu, encontrando-se definido o período e o horário de abertura no n.º 3 do anexo I deste regulamento.
+4 - O Núcleo do Sal [nome] só abre para visita pública mediante marcação junto dos serviços do Museu, encontrando-se definido o período e o horário de abertura no n.º 3 do anexo I deste regulamento.
 
 5 - O horário de abertura ao público dos núcleos sede e de Arte Sacra deverá estar afixado no exterior dos edifícios.
 
@@ -471,7 +473,7 @@ d) As imagens recolhidas só poderão ser usadas para inserção no catálogo e 
 
 7 - Constitui excepção ao número anterior o acesso a documentos de avaliação, contratos de seguro, plano de segurança, certificados de depósito, localização dos bens culturais nas instalações do Museu - reservas, dados recolhidos pelo sistema de vídeo-vigilância, registo de visitantes e estudos de público.
 
-8 - Ao MMA reserva-se o direito de condicionar o acesso às instalações das reservas, por razões de conservação e segurança, facilitando o acesso à documentação sobre os bens culturais em reserva.
+8 - [nome] reserva-se o direito de condicionar o acesso às instalações das reservas, por razões de conservação e segurança, facilitando o acesso à documentação sobre os bens culturais em reserva.
 
 9 - O MMA deve acautelar a responsabilidade sobre a investigação de bens culturais depositados no Museu.
 
@@ -899,7 +901,7 @@ O presente regulamento entra em vigor no dia a seguir ao da sua aprovação.
 
 1 - O horário de funcionamento dos serviços do MMA é de segunda-feira a sexta-feira das 9 às 13 horas e das 14 às 18 horas.
 
-2 - O Núcleo sede e o Núcleo de Arte Sacra do MMA encontram-se abertos ao público, no seguinte horário:
+2 - O Núcleo sede e o Núcleo de Arte Sacra [nome] encontram-se abertos ao público, no seguinte horário:
 
 Terça-feira - das 14 horas às 17 horas e 30 minutos;
 
@@ -917,7 +919,7 @@ Das 10 horas e 30 minutos às 12 horas e 30 minutos e das 14 às 18 horas (de Ou
 
 Das 15 às 19 horas (de Maio a Setembro).
 
-3 - O Núcleo do Sal do MMA abre para visita, mediante marcação prévia, nos meses de Abril a Setembro, de segunda-feira a sexta-feira em horário a combinar. Ao fim-de-semana só são efectuadas visitas guiadas pelo Serviço de Turismo do Município de Alcochete.
+3 - O Núcleo do Sal [nome] abre para visita, mediante marcação prévia, nos meses de Abril a Setembro, de segunda-feira a sexta-feira em horário a combinar. Ao fim-de-semana só são efectuadas visitas guiadas pelo Serviço de Turismo do Município de Alcochete.
 
 4 - O centro de documentação do MMA encontra-se aberto no seguinte horário:
 

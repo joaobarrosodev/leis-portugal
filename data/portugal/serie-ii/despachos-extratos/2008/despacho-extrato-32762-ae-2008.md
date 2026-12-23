@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1713191:por
 title: Despacho (extracto) n.º 32762-AE/2008
 short_title: null
-summary: Nomeação definitiva na sequência de reclassificação profissional na categoria de técnico de 1.ª classe de Georgina
-  Jorge Pinto
+summary: Nomeação definitiva na sequência de reclassificação profissional na categoria de técnico de 1.ª classe de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Despacho (extracto) n.º 32762-AE/2008
 
-Por despacho de 29-12-2008, do Subinspector-Geral da ACT (no uso da competência delegada pelo [Despacho n.º 19416/2008](https://diariodarepublica.pt/dr/detalhe/despacho/19416-2008-2534384), de 22 de Julho), foi a funcionária Georgina Jorge Pinto, assistente administrativa especialista do quadro de pessoal do ex-Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, nomeada definitivamente, precedendo reclassificação profissional, na categoria de técnico de 1.ª classe, do mesmo quadro de pessoal. A presente nomeação produz efeitos a 19 de Janeiro de 2005, por se verificarem os pressupostos legais de retroactividade constantes da alínea a) do n.º 2 do artigo 128.º do CPA. (Isento de fiscalização prévia do TC.)
+Por despacho de 29-12-2008, do Subinspector-Geral da ACT (no uso da competência delegada pelo [Despacho n.º 19416/2008](https://diariodarepublica.pt/dr/detalhe/despacho/19416-2008-2534384), de 22 de Julho), foi a funcionária [nome], assistente administrativa especialista do quadro de pessoal do ex-Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, nomeada definitivamente, precedendo reclassificação profissional, na categoria de técnico de 1.ª classe, do mesmo quadro de pessoal. A presente nomeação produz efeitos a 19 de Janeiro de 2005, por se verificarem os pressupostos legais de retroactividade constantes da alínea a) do n.º 2 do artigo 128.º do CPA. (Isento de fiscalização prévia do TC.)
 
 29 de Dezembro de 2008. - O Inspector-Geral do Trabalho, Paulo Jorge Vieira Morgado de Carvalho.

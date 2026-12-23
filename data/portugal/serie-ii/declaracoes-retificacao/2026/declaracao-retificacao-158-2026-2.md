@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,19 +96,19 @@ Nos termos do [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/
 
 Onde se lê:
 
-«Eduarda Isabel da Silva Nogueira - Técnica Superior (Gestão Pública), com efeitos a 1 de outubro de 2025»
+«[nome] - Técnica Superior (Gestão Pública), com efeitos a 1 de outubro de 2025»
 
 deve ler-se:
 
-«Eduarda Isabel da Silva Nogueira - Técnica Superior (Gestão Pública), com efeitos a 1 de setembro de 2025»
+«[nome] - Técnica Superior (Gestão Pública), com efeitos a 1 de setembro de 2025»
 
 Onde se lê:
 
-«Vitor Hugo Soares dos Santos - Técnico Superior (Economia), com efeitos a 1 de outubro de 2025»
+«[nome] - Técnico Superior (Economia), com efeitos a 1 de outubro de 2025»
 
 deve ler-se:
 
-«Vitor Hugo Soares dos Santos - Técnico Superior (Economia), com efeitos a 8 de setembro de 2025»
+«[nome] - Técnico Superior (Economia), com efeitos a 8 de setembro de 2025»
 
 13 de fevereiro de 2026. - O Primeiro-Secretário da Comunidade Intermunicipal do Tâmega e Sousa, Telmo Manuel Medeiros Pinto.
 

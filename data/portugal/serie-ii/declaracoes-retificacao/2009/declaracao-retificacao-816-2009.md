@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 816/2009
 
-Por ter saído com inexactidão o [Despacho n.º 6589/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6589-2009-3380464), 2.ª série, no DR, n.º 42, de 2 de Março, rectifica-se que onde se lê "... Maria Luis Araújo Figueiredo Baptista" deve ler-se "... Maria Luís Araújo de Figueiredo Batista".
+Por ter saído com inexactidão o [Despacho n.º 6589/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6589-2009-3380464), 2.ª série, no DR, n.º 42, de 2 de Março, rectifica-se que onde se lê "... [nome]" deve ler-se "... [nome]".
 
 2 de Março de 2009. - O Presidente, Orlando Borges.

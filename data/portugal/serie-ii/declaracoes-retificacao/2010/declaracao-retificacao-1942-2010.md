@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1942/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 17 368/2010, inserto no Diário da República, 2.ª série, n.º 171, de 2 de Setembro de 2010, rectifica-se que onde se lê «2.º Vogal suplente: João Alberto Carvalho Fernandes, Enfermeiro Graduado do ACES Baixo Mondego I.» deve ler-se «2.º vogal suplente: João Alberto Carvalho Fernandes, enfermeiro graduado do ACES Pinhal Interior Norte I.».
+Por ter sido publicado com inexactidão o aviso n.º 17 368/2010, inserto no Diário da República, 2.ª série, n.º 171, de 2 de Setembro de 2010, rectifica-se que onde se lê «2.º Vogal suplente: [nome], Enfermeiro Graduado do ACES Baixo Mondego I.» deve ler-se «2.º vogal suplente: [nome], enfermeiro graduado do ACES Pinhal Interior Norte I.».
 
 16 de Setembro de 2010. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

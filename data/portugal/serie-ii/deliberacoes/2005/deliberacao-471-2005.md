@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 471/2005
 
-Deliberação n.º 471/2005. - Concurso interno geral de acesso para provimento de sete lugares vagos de assistente administrativo principal. - O conselho de administração do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais, deliberou, na reunião de 3 de Março de 2005, anular o concurso interno geral de acesso para provimento de sete lugares vagos de assistente administrativo principal, aberto pelo aviso n.º 12 081/2004, publicado no Diário da República, 2.ª série, n.º 302, de 28 de Dezembro de 2004, considerando que o aviso de abertura foi enviado truncado e muito incompleto para publicação no Diário da República, não garantindo normalmente o princípio da legalidade, protecção dos direitos e interesses dos candidatos.
+Deliberação n.º 471/2005. - Concurso interno geral de acesso para provimento de sete lugares vagos de assistente administrativo principal. - O conselho de administração do Centro de Medicina de Reabilitação da Região Centro - [nome], deliberou, na reunião de 3 de Março de 2005, anular o concurso interno geral de acesso para provimento de sete lugares vagos de assistente administrativo principal, aberto pelo aviso n.º 12 081/2004, publicado no Diário da República, 2.ª série, n.º 302, de 28 de Dezembro de 2004, considerando que o aviso de abertura foi enviado truncado e muito incompleto para publicação no Diário da República, não garantindo normalmente o princípio da legalidade, protecção dos direitos e interesses dos candidatos.
 
 Deliberou ainda a publicação de aviso de abertura para novo concurso para o mesmo efeito.
 

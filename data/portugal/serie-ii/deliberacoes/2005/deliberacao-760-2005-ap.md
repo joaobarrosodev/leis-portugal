@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 760/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Janeiro de 2005:
 
-Sandra Isabel Duarte Costa, ortoptista de 2.ª classe - ratificado o despacho do conselho de administração do Hospital de Sousa Martins, Guarda, de 30 de Novembro de 2004, que renovou o contrato de trabalho a termo certo, com efeitos a 8 de Dezembro de 2004.
+[nome], ortoptista de 2.ª classe - ratificado o despacho do conselho de administração do Hospital de Sousa Martins, Guarda, de 30 de Novembro de 2004, que renovou o contrato de trabalho a termo certo, com efeitos a 8 de Dezembro de 2004.
 
 1 de Fevereiro de 2005. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

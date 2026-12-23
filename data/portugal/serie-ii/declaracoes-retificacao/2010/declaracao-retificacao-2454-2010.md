@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2454/2010
 
-O despacho (extracto) n.º 13 380/2010, de 30 de Julho, publicado no Diário da República, 2.ª série, n.º 160, de 18 de Agosto de 2010, foi publicado com inexactidão, que importa corrigir, pelo que se rectifica que onde se lê «Por despacho do Presidente do Instituto Superior de Engenharia do Porto de 30 de Julho de 2010, foi à Doutora Maria Clara Neves Cabral da Silva Moreira Viegas autorizado o contrato de trabalho em funções públicas» deve ler-se «Por despacho do presidente em exercício do Instituto Superior de Engenharia do Porto de 30 de Julho de 2010, foi à Doutora Maria Clara Neves Cabral da Silva Moreira Viegas autorizado o contrato de trabalho em funções públicas».
+O despacho (extracto) n.º 13 380/2010, de 30 de Julho, publicado no Diário da República, 2.ª série, n.º 160, de 18 de Agosto de 2010, foi publicado com inexactidão, que importa corrigir, pelo que se rectifica que onde se lê «Por despacho do Presidente do Instituto Superior de Engenharia do Porto de 30 de Julho de 2010, foi à Doutora [nome] autorizado o contrato de trabalho em funções públicas» deve ler-se «Por despacho do presidente em exercício do Instituto Superior de Engenharia do Porto de 30 de Julho de 2010, foi à Doutora [nome] autorizado o contrato de trabalho em funções públicas».
 
 30 de Julho de 2010. - O Presidente, em exercício, José Carlos Barros de Oliveira.
 

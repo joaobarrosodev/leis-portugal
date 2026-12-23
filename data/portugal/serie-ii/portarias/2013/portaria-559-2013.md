@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,24 +96,24 @@ Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida menci
 
 a) TMMT:
 
-ASPOFG TMMT 138283-H, João Paulo da Nave Silva, DMSA
+ASPOFG TMMT [número], [nome], DMSA
 
-ASPOFG TMMT 138285-D, João Miguel da Silva Marques Louro, DAT
+ASPOFG TMMT [número], [nome], DAT
 
-ASPOFG TMMT 138284-F, Pedro Luís Oliveira Sousa, BA11
+ASPOFG TMMT [número], [nome], BA11
 
 b) TOCC:
 
-ASPOFG TOCC 138276-E, Tânia Filipa Correia Dias, AM1
+ASPOFG TOCC [número], [nome], AM1
 
-ASPOFG TOCC 138277-C, Andreia Da Silva Dias, BA5
+ASPOFG TOCC [número], [nome], BA5
 
-ASPOFG TOCC 138275-G, Rita Canha Martins, BA4
+ASPOFG TOCC [número], [nome], BA4
 
 Contam a antiguidade e os efeitos administrativos desde 10 de abril de 2013.
 
 Mantêm a posição remuneratória em que se encontram.
 
-15 de julho de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Aberto Fangueiro da Mata, MGEN/PILAV.
+15 de julho de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 207168788

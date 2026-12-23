@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -964,7 +966,7 @@ Este Regulamento revoga todas as normas municipais que disponham sobre a mesma m
 
 3 - No momento da recolha dos dados junto dos titulares dos dados ou se a recolha não ocorrer junto dos titulares na primeira notificação ou ato processual realizado com os titulares após a recolha dos dados, devem ser prestadas as seguintes informações aos titulares dos dados sobre o tratamento dos seus dados pessoais e sobre os seus direitos:
 
-3.1 - O responsável pelo tratamento dos dados pessoais é o Município de Castelo de Vide que pode ser contactado através do email cm.castvide@mail.telepac.pt ou pelo telefone 245 908 220.
+3.1 - O responsável pelo tratamento dos dados pessoais é o Município de Castelo de Vide que pode ser contactado através do email cm.castvide@mail.telepac.pt ou pelo telefone [número].
 
 3.2 - O Município designou Encarregado de Proteção de Dados que pode ser contactado através do email: dpo@cm-castelo-vide.pt
 

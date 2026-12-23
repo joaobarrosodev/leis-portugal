@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/469-1914-665103
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/469-1914-665103
+  content_url: https://files.diariodarepublica.pt/1s/1914/05/06800/02580258.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:09:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c4eb228c46be36ae9ec0bdfb2001cc9225a4d97db76078f653b5847856a032e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:09:12Z'
+  checked_at: '2026-12-23T14:46:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 469
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/05/06800/02580258.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/05/06800/02580258.pdf)
+
+Sob proposta do Ministro da Jústiça e nos termos do artigo 104º do decreto com fôrça de lei de 20 de Abril de 1911: hei por bem decretar que à Câmara Municipal .do concelho e distrito de Castelo Branco seja cedido, a título de arrendamento, o presbitério da freguesia de Sobral do Campo, pertencente ao referido concelho, para ali se estabelecér uma escola de ensino .primário e a residência do respectivo professor, mediante a renda anual 'de 183, que será paga à comissão central de exceução da citada Jei, por intermédio da sua delegadá * no niencionado concelho, obrigando-se a cessionária a fazer à sua custa todas as despesos de adaptação e conservação, bem como a do prémio de seguro.
+
+Dado nos Paços do Govêrno da República, e publieado em-6 do Maio de 1914. = Manuel de Arriaga == Manuel Monteiro.“ meme

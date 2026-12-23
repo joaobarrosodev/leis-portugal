@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:203838444:por
 title: Deliberação n.º 1280/2022
 short_title: null
-summary: Subdelega nos respetivos adjuntos, Dr.ª Susana Marques, Dr. Carlos Trindade, Dr. Rui Ribeiro e Dr. Filipe Seixo,
-  as competências para a prática de atos
+summary: Subdelega nos respetivos adjuntos, Dr.ª [nome], Dr. [nome], Dr. [nome]. [nome], as competências para a prática de
+  atos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ validation:
 
 # Deliberação n.º 1280/2022
 
-De acordo com os termos conjugados do artigos 44.º e 46.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, na sua redação atual e do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, por deliberação de 29 de setembro de 2022 do Conselho de Administração do Centro Hospitalar de Setúbal E. P. E., a Diretora Clínica do Conselho de Administração, Dr.ª Irene Ferreira, no uso das competências que lhe foram delegadas na [Deliberação n.º 981/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/981-2022-200994658), de 26 de julho de 2022, publicada no Diário da República, 2.ª série, n.º 177, de 13 de setembro de 2022, subdelega, sem prejuízo do poder de invocação a todo o tempo, nos respetivos adjuntos, Dr.ª. Susana Marques, Dr. Carlos Trindade, Dr. Rui Ribeiro, Dr. Filipe Seixo, as seguintes competências para a prática dos atos:
+De acordo com os termos conjugados do artigos 44.º e 46.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, na sua redação atual e do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, por deliberação de 29 de setembro de 2022 do Conselho de Administração do Centro Hospitalar de Setúbal E. P. E., a Diretora Clínica do Conselho de Administração, Dr.ª [nome], no uso das competências que lhe foram delegadas na [Deliberação n.º 981/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/981-2022-200994658), de 26 de julho de 2022, publicada no Diário da República, 2.ª série, n.º 177, de 13 de setembro de 2022, subdelega, sem prejuízo do poder de invocação a todo o tempo, nos respetivos adjuntos, Dr.ª. [nome], Dr. [nome], Dr. [nome], Dr. [nome], as seguintes competências para a prática dos atos:
 
-1 - A Dr.ª Susana Marques é a primeira adjunta que substitui a Diretora Clínica nas suas ausências e/ou impedimentos;
+1 - A Dr.ª [nome] é a primeira adjunta que substitui a Diretora Clínica nas suas ausências e/ou impedimentos;
 
 1.2 - Interlocutora para os Departamentos de:
 
@@ -121,7 +123,7 @@ c) Serviço de Urgência Geral;
 
 1.9 - Autorização de licenças para congressos nacionais Autorizar a participação dos profissionais em sessões de cariz formativo e em estágios realizados no território nacional, desde que não determinem encargos para a instituição, na ausência do adjunto com esta responsabilidade.
 
-2 - No Dr. Carlos Trindade:
+2 - No Dr. [nome]:
 
 2.1 - Substitui e representa a Diretora Clínica nas suas ausências e/ou impedimentos;
 
@@ -153,7 +155,7 @@ d) Serviço de Urgência Geral;
 
 2.11 - Autorização de licenças para congressos nacionais Autorizar a participação dos profissionais em sessões de cariz formativo e em estágios realizados no território nacional, desde que não determinem encargos para a instituição, na ausência do adjunto com esta responsabilidade.
 
-3 - No Dr. Rui Ribeiro:
+3 - No Dr. [nome]:
 
 3.1 - Substitui e representa a Diretora Clínica nas suas ausências e/ou impedimentos;
 
@@ -173,7 +175,7 @@ c) Serviço de Urgência Pediátrica.
 
 3.6 - Interlocutor para a Unidade de Psicologia Clínica;
 
-3.7 - Interlocutor para o Contencioso Clínico e RAI;
+3.7 - Interlocutor para o Contencioso Clínico [nome];
 
 3.8 - Interlocutor para a Comissão Técnica de Certificação de Interrupção Voluntária de Gravidez;
 
@@ -189,7 +191,7 @@ c) Serviço de Urgência Pediátrica.
 
 3.14 - Interlocutor para o Serviço de Segurança e Saúde no Trabalho.
 
-4 - No Dr. Filipe Seixo:
+4 - No Dr. [nome]:
 
 4.1 - Substitui e Representa a Diretora do Internato Médico, nas suas ausências e impedimentos;
 

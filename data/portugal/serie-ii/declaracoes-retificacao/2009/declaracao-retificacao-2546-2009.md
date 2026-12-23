@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2546/2009
 
-Por ter havido inexactidão no despacho (extracto) n.º 11 780/2009, publicado no Diário da República, 2.ª série, n.º 94, de 15 de Maio de 2009, a p. 19 167, onde se lê «Fernanda Manuela Cardoso Marques Ferreira Semedo» deve ler-se «Fernanda Manuela Cardoso Marques Ferreira» e onde se lê «Paula Cristina Fernandes Bernardo Pereira» deve ler-se «Paula Cristina Fernandes Bernardo».
+Por ter havido inexactidão no despacho (extracto) n.º 11 780/2009, publicado no Diário da República, 2.ª série, n.º 94, de 15 de Maio de 2009, a p. 19 167, onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «[nome]» deve ler-se «[nome]».
 
 26 de Agosto de 2009. - A Subdirectora-Geral, Julieta Nunes.
 

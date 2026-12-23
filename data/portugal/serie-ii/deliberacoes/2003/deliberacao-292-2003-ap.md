@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 292/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 4 de Dezembro de 2002:
 
-Carlos Manuel Santinho Fernandes - nomeado definitivamente, por urgente conveniência de serviço, técnico de 2.ª classe de cardiopneumologia da carreira técnica de diagnóstico e terapêutica, a que corresponde o escalão 1, índice 110, da estrutura remuneratória da referida carreira, com efeitos a 1 de Janeiro de 2003.
+[nome] - nomeado definitivamente, por urgente conveniência de serviço, técnico de 2.ª classe de cardiopneumologia da carreira técnica de diagnóstico e terapêutica, a que corresponde o escalão 1, índice 110, da estrutura remuneratória da referida carreira, com efeitos a 1 de Janeiro de 2003.
 
 14 de Janeiro de 2003. - A Directora, Isabel Maria Raposo Garção Pires.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:221578709:por
 title: Deliberação n.º 900/2023
 short_title: null
-summary: Designação nas funções de chefe da Divisão de Projetos e Aquisições - Pedro Miguel Correia da Costa
+summary: Designação nas funções de chefe da Divisão de Projetos e Aquisições - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Torna-se público que, nos termos dos n.os 9 e 10 do artigo 21.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, e por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P. (INMLCF, I. P.) em sessão de 29 de junho de 2023:
 
-Pedro Miguel Correia da Costa, especialista superior de medicina legal - designado para o cargo de Chefe da Divisão de Projetos e Aquisições do INMLCF, I. P., nos termos do disposto no [Despacho n.º 11038/2021](https://diariodarepublica.pt/dr/detalhe/despacho/11038-2021-174167666) e na [Deliberação n.º 208/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/208-2022-179264202), publicados no Diário da República, 2.ª série, respetivamente, n.º 219, de 11 de novembro e n.º 34 de 17 de fevereiro, em comissão de serviço, com efeitos a 1 de julho de 2023, pelo período de três anos, após procedimento concursal, em concordância com a proposta apresentada pelo júri do respetivo procedimento, por reunir os requisitos legais exigidos e se considerar ser possuidor do perfil pretendido para o exercício do cargo posto a concurso, conforme decorre do respetivo currículo académico e profissional.
+[nome], especialista superior de medicina legal - designado para o cargo de Chefe da Divisão de Projetos e Aquisições do INMLCF, I. P., nos termos do disposto no [Despacho n.º 11038/2021](https://diariodarepublica.pt/dr/detalhe/despacho/11038-2021-174167666) e na [Deliberação n.º 208/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/208-2022-179264202), publicados no Diário da República, 2.ª série, respetivamente, n.º 219, de 11 de novembro e n.º 34 de 17 de fevereiro, em comissão de serviço, com efeitos a 1 de julho de 2023, pelo período de três anos, após procedimento concursal, em concordância com a proposta apresentada pelo júri do respetivo procedimento, por reunir os requisitos legais exigidos e se considerar ser possuidor do perfil pretendido para o exercício do cargo posto a concurso, conforme decorre do respetivo currículo académico e profissional.
 
 (Não carece de visto ou declaração de conformidade do Tribunal de Contas.)
 
@@ -104,50 +106,6 @@ Pedro Miguel Correia da Costa, especialista superior de medicina legal - designa
 
 Nota curricular
 
-Pedro Miguel Correia da Costa.
-
-Formação académica e profissional:
-
-Licenciatura em Engenharia Química pelo Instituto Superior de Engenharia do Porto do Instituto Politécnico do Porto.
-
-Curso LAB Justiça - Programa de Inovação e Cultura Curso de inovação e cultura, pelo Instituto Superior de Economia e Gestão da Universidade de Lisboa e pela Nova School of Business and Economics da Universidade Nova de Lisboa.
-
-Curso de Gestão de Projetos Em Ambientes Complexos pelo Instituto Nacional de Administração, I. P.
-
-Curso de Auditorias Internas da Qualidade pelo Instituto Politécnico do Porto.
-
-Formação complementar:
-
-Formação diversificada no âmbito de sistemas de gestão da qualidade, referências normativas aplicáveis a instituições forenses, gestão de projetos, comunicação, tecnologias imergentes e inovação.
-
-Funções e cargos ocupados:
-
-De agosto de 2020 até ao presente, Coordenador do Gabinete de Estudos e Projetos do Instituto Nacional de Medicina Legal e Ciências Forenses (INMLCF);
-
-De julho de 2021 até ao presente, Ponto Focal e Gestor de Reporte do INMLCF no programa PRR do Ministério da Justiça;
-
-De julho de 2022 até ao presente, Ponto Focal do INMLCF na Comunidade de prática para os fundos europeus do Ministério da Justiça;
-
-De maio de 2022 até ao presente, Representante do INMLCF no Fórum da Comunicação do Ministério da Justiça;
-
-De maio de 2022 - Representante do INMLCF no Grupo de Trabalho do Ministério da Justiça Fórum de Inovação e Tecnologia da Justiça/CIOs - Board para a Inovação Tecnológica;
-
-De abril de 2021até ao presente, Gestor da Qualidade dos serviços da Sede do INMLFC;
-
-De fevereiro de 2020 a abril de 2021, Gestor da Qualidade dos serviços da Delegação do Norte do INMLFC;
-
-De maio de 2009 a novembro de 2012, Responsável Técnico do Serviço de Química e Toxicologia Forenses na Delegação do Norte;
-
-De março de 2008 até ao presente, Especialista Superior de Medicina Legal na área de Toxicologia Forense do INMLCF;
-
-Coordenador e membro de equipas de projeto dos programas SAMA, FSI e PRR;
-
-Membro de Júri de Concursos de aquisição de bens e serviços;
-
-Lecionação em entidades do ensino superior;
-
-Auditor Interno em várias entidades;
-
-Palestrante em eventos forenses e de inovação tecnológica.
+[…]
 
 316804409

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1553/2011
 
-Por ter saído com inexactidão o despacho n.º 13 395/2011, publicado no Diário da República, 2.ª série, n.º 192, de 6 de Outubro de 2011, no parágrafo onde se lê «Por despacho do Presidente do Tribunal Central Administrativo Norte de 27 de Setembro de 2011, foi autorizado nos termos do artigo 49.º do Estatuto dos Funcionários de Justiça, aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26.08, o exercício de funções, em regime de substituição, Escrivã de Direito da Secção Central do Tribunal Central Administrativo Norte, a Escrivã-Adjunta Eva Paula Martins Maciel de Azevedo.» deve ler-se «Por despacho do presidente do Tribunal Central Administrativo Norte de 27 de Setembro de 2011, foi autorizado, nos termos do artigo 49.º do Estatuto dos Funcionários de Justiça, aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de Agosto, o exercício de funções, em regime de substituição, escrivã de direito da Secção Central do Tribunal Central Administrativo Norte, a escrivã-adjunta Eva Paula Martins Maciel de Azevedo. A nomeação produz efeitos desde 1 de Outubro de 2011.»
+Por ter saído com inexactidão o despacho n.º 13 395/2011, publicado no Diário da República, 2.ª série, n.º 192, de 6 de Outubro de 2011, no parágrafo onde se lê «Por despacho do Presidente do Tribunal Central Administrativo Norte de 27 de Setembro de 2011, foi autorizado nos termos do artigo 49.º do Estatuto dos Funcionários de Justiça, aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26.08, o exercício de funções, em regime de substituição, Escrivã de Direito da Secção Central do Tribunal Central Administrativo Norte, a [nome].» deve ler-se «Por despacho do presidente do Tribunal Central Administrativo Norte de 27 de Setembro de 2011, foi autorizado, nos termos do artigo 49.º do Estatuto dos Funcionários de Justiça, aprovado pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de Agosto, o exercício de funções, em regime de substituição, escrivã de direito da Secção Central do Tribunal Central Administrativo Norte, a escrivã-adjunta [nome]. A nomeação produz efeitos desde 1 de Outubro de 2011.»
 
 10 de Outubro de 2011. - O Presidente, José Maria da Fonseca Carvalho.
 

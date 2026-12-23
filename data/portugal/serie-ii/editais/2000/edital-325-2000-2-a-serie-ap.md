@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ O mesmo Regulamento foi, nos termos da alínea a) do n.º 7 do artigo 64.º da [
 
 Para constar se publica este e outros de igual teor que vão ser afixados nos locais de estilo.
 
-E eu, Leonel Marques Ferreira, chefe da Divisão de Administração Geral, em substituição, o subscrevi.
+E eu, [nome], chefe da Divisão de Administração Geral, em substituição, o subscrevi.
 
 26 de Junho de 2000. - O Presidente da Câmara, João Augusto Matias Pereira.
 

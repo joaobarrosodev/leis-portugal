@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1202800802:por
 title: Deliberação n.º 1399/2026
 short_title: null
-summary: Louva o Dr. Rui Eugénio Ferreira Lourenço.
+summary: Louva o Dr. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Deliberação n.º 1399/2026
 
-No contexto da jubilação do Dr. Rui Eugénio Ferreira Lourenço, ocorrida no dia 22.02.2026, deliberou o Conselho de Administração, em 19.02.2026, atribuir um voto de louvor a este prestigiado médico cujo longo e meritoso percurso profissional é amplamente reconhecido.
+No contexto da jubilação do Dr. [nome], ocorrida no dia 22.02.2026, deliberou o Conselho de Administração, em 19.02.2026, atribuir um voto de louvor a este prestigiado médico cujo longo e meritoso percurso profissional é amplamente reconhecido.
 
-O Dr. Rui Lourenço exerceu funções no Serviço Nacional de Saúde durante cerca de 45 anos, desde 1981, como especialista em Medicina Geral e Familiar e Assistente Graduado Sénior, desenvolvendo atividade assistencial no concelho de Loulé desde 1997.
+O Dr. [nome] exerceu funções no Serviço Nacional de Saúde durante cerca de 45 anos, desde 1981, como especialista em Medicina Geral e Familiar e Assistente Graduado Sénior, desenvolvendo atividade assistencial no concelho de Loulé desde 1997.
 
 Desempenhou funções de Diretor do Centro de Saúde de Loulé (1997-2003) e de Presidente da Administração Regional de Saúde do Algarve (2005-2011), tendo contribuído para a consolidação institucional da organização regional de saúde.
 
@@ -92,7 +94,7 @@ Mais recentemente exerceu funções de Coordenador da USF Estrela-do-Mar (2022-2
 
 Teve ainda participação relevante na formação médica e no desenvolvimento académico regional, designadamente enquanto orientador de formação e membro do Conselho Consultivo do ABC.
 
-O percurso marcante do Dr. Rui Lourenço evidencia dedicação continuada ao Serviço Nacional de Saúde e contributo relevante para o desenvolvimento dos cuidados de saúde primários no Algarve, sendo justo e merecido este reconhecimento público.
+O percurso marcante do Dr. [nome] evidencia dedicação continuada ao Serviço Nacional de Saúde e contributo relevante para o desenvolvimento dos cuidados de saúde primários no Algarve, sendo justo e merecido este reconhecimento público.
 
 17 de novembro de 2026. - O Presidente do Conselho de Administração da ULS do Algarve, Tiago Botelho.
 

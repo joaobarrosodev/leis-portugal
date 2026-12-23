@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ validation:
 
 # Regulamento n.º 916/2020
 
-Sob proposta do Conselho Científico do Instituto de Tecnologia Química e Biológica António Xavier e autorizada pelo Reitor da Universidade Nova de Lisboa no dia 30/09/2020, a seguir se publica o Regulamento Geral do 2.º Ciclo de Estudos Conducente ao Grau de Mestre no Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa.
+Sob proposta do Conselho Científico do Instituto de Tecnologia Química e Biológica [nome] e autorizada pelo Reitor da Universidade Nova de Lisboa no dia 30/09/2020, a seguir se publica o Regulamento Geral do 2.º Ciclo de Estudos Conducente ao Grau de Mestre no Instituto de Tecnologia Química e Biológica [nome].
 
 O presente regulamento decorre das normas sobre os graus académicos e diplomas de ensino superior introduzidos pelo [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto.
 
-Regulamento Geral do 2.º Ciclo de Estudos Conducente ao Grau de Mestre no Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa
+Regulamento Geral do 2.º Ciclo de Estudos Conducente ao Grau de Mestre no Instituto de Tecnologia Química e Biológica [nome]
 
 Preâmbulo
 
-O presente regulamento refere-se à organização, funcionamento e atribuições dos órgãos de gestão de ciclos de estudos conducentes ao grau de mestre do Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa (doravante designado por ITQB NOVA), adiante referidos por mestrados (2.º ciclo de estudos superiores) ou simplesmente ciclos de estudos.
+O presente regulamento refere-se à organização, funcionamento e atribuições dos órgãos de gestão de ciclos de estudos conducentes ao grau de mestre do Instituto de Tecnologia Química e Biológica [nome] (doravante designado por ITQB NOVA), adiante referidos por mestrados (2.º ciclo de estudos superiores) ou simplesmente ciclos de estudos.
 
 Regula igualmente os mecanismos de acompanhamento e orientação de um candidato ao grau de mestre neste Instituto.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21666-1932-600475
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21666-1932-600475
+  content_url: https://files.diariodarepublica.pt/1s/1932/09/21700/19091910.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:56:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bfbc87c5078a5c67237414577a7fd4128f2e7b3df52c3efe17507b8f6a128cbb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:56:11Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21666
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/21700/19091910.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/21700/19091910.pdf)
+
+Considerando a conveniência do fixar os quantitativos a abonar ao pessoal da Administração Geral dos Corroios o Tolégrafos, polo serviço extraordinário a pagar pelos Ministérios, por motivo de reabertura ou prolongamento do horário das estações a cargo do referido possoal;
+
+Considerando que o serviço prostado pelo pessoal, duranto o período das reaberturas ou prolongamentos do —[[[121]————— TT TT TT ————— horário solicitados pelos Ministórios, pode variar desde a simples assistência até um tráfego intenso, e, sendo assim, os abonos a efectuar devem ter em consideração essas circunstâncias ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrga do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+- Hei por bem decretar, para valer como lei, o soguinte:
+
+Artigo 1.º A retribuição da hora do serviço extraordinário desempenhado pelo pessoal da Administração Geral dos Correios e Telégratos, por motivo de reabertura ou prolongamento do horário das estações telegráticas, teltgrafo-postais, telefónicas e teléfono-postais, a requisição do entidades obciuis, variará com a quantidade de operações executadas em cada período diário de reabertura ou prolongamento. . .
+
+Art. 2.º O serviço de que trata o artigo anterior será pago pela tabela seguinte aos funcionários quo o oxecutarem :
+
+Assistência simplos — O dôbro do vencimento de categoria.
+
+Até 9 operações — O abono anterior com o aumento de 20 por cento.
+
+De 10 a 39 operações — Idem com 40 por cento. De 40 a 79 operações — Idem com 80 por cento. Do 80 a 90 operações — Idem com 100 por cento. Além de 90 operações — O abono devido polo serviço da Administração Geral, nos termos dos artigos 24.º o 29.º do decreto n.º 10:204, do 22 do Outubro de 1924.
+
+Art. 3.º Nas estações em que um mesmo empregado desempenha, durante a reabertura ou o prolongamento do horário, a requisição do entidades oficiais, o serviço telegráfico e telefónico, entrar-se-á em linha de conta, para a percentagem a abonar, com as operações executadas cm ambos os serviços.
+
+Art. 4.º À hora do vencimento de categoria é igual a um oitavo ou a um sétimo do vencimento de categoria diário, segundo se tratar de funcionários cujo dia normal do trabalho fôr de oito ou do sete horas.
+
+Art. 5.º Fica rovogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento c exocução do proscute decreto com fôrça de lei portencer o cumpram e façam comprir o guardar tam inteiramente como nêlo se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar 6 correr. Dado nos Paços do Govêrno da República, om 10 de Setembro do 1932.— ANTÓNIO ÓsCAR DE FrAGosO CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimardis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

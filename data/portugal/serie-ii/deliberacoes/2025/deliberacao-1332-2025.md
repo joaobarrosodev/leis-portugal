@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ a) Departamento dos Bens Culturais, com exceção da Divisão de Cadastro, Inven
 
 b) Departamento da Transição Digital.
 
-3 - Vice-Presidente, Filipe Manuel Campos Silva:
+3 - Vice-Presidente, [nome]:
 
 a) Departamento de Planeamento e Gestão (DPG);
 
@@ -126,7 +128,7 @@ c) Projeto EEA Grants, sem prejuízo da sua integração no Departamento do Fund
 
 II. Delegação de competências.
 
-1 - Nos membros individualmente considerados do Conselho Diretivo, João Mário Soalheiro Costa, Ana Catarina de Freitas Alves Bravo de Sousa e Filipe Manuel Campos Silva, são delegadas as seguintes competências:
+1 - Nos membros individualmente considerados do Conselho Diretivo, João Mário Soalheiro Costa, [nome], são delegadas as seguintes competências:
 
 a) Movimentar as contas bancárias tituladas pelo Património Cultural, I. P., autorizar transferências e emitir outras ordens de pagamento para cumprimento das respetivas obrigações;
 
@@ -204,7 +206,7 @@ i) Emitir licenças de utilização de detetores de metais e de qualquer outro e
 
 j) Coordenar e decidir os processos de natureza contraordenacional.
 
-4 - No Vice-Presidente, Filipe Manuel Campos Silva:
+4 - No Vice-Presidente, [nome]:
 
 a) Autorizar a realização de despesas no âmbito dos pelouros atribuídos, a escolha de procedimento e atos subsequentes de formação de contratos de empreitada de obras públicas, de locação ou de aquisição de bens móveis, e de aquisição de serviços, até ao montante de € 75 000,00;
 
@@ -236,7 +238,7 @@ n) Autorizar licenças, o exercício de funções a tempo parcial, as acumulaç�
 
 o) Autorizar a frequência de ações de formação gratuitas ou que impliquem o pagamento de encargos por parte da entidade empregadora, desde que sejam realizadas em território nacional.
 
-5 - No âmbito da coordenação e superintendência de todas as unidades orgânicas referidas no número precedente, delegar ainda nos membros do Conselho Diretivo, João Mário Soalheiro Costa, Ana Catarina de Freitas Alves Bravo de Sousa e Filipe Manuel Campos Silva, com faculdade de subdelegação nos dirigentes intermédios que superintendam, os seguintes poderes:
+5 - No âmbito da coordenação e superintendência de todas as unidades orgânicas referidas no número precedente, delegar ainda nos membros do Conselho Diretivo, João Mário Soalheiro Costa, [nome], com faculdade de subdelegação nos dirigentes intermédios que superintendam, os seguintes poderes:
 
 a) Autorizar, no âmbito da salvaguarda do património cultural, a prática de atos como a aprovação de relatórios ou de tramitação intermédia, salvo decisões finais sobre operações urbanísticas;
 
@@ -254,7 +256,7 @@ a) O Presidente, João Mário Soalheiro Costa, faz-se substituir pela Vice-Presi
 
 b) A Vice-Presidente, Ana Catarina de Freitas Alves Bravo de Sousa, faz-se substituir pelo Presidente, João Mário Soalheiro Costa.
 
-c) O Vice-Presidente, Filipe Manuel Campos Silva, faz-se substituir pela Vice-Presidente, Ana Catarina de Freitas Alves Bravo de Sousa.
+c) O Vice-Presidente, [nome], faz-se substituir pela Vice-Presidente, Ana Catarina de Freitas Alves Bravo de Sousa.
 
 9 - E revogado o Despacho n.º 35/2024, de 12 de junho.
 

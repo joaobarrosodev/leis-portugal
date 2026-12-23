@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,7 +212,7 @@ Parque de Campismo;
 
 Pavilhão desportivo de Santa Marinha do Zêzere;
 
-Pavilhão Multiusos de Baião;
+Pavilhão Multiusos [nome];
 
 Piscina coberta;
 
@@ -404,7 +406,7 @@ O presente Regulamento e Tabela de Taxas entram em vigor após a sua publicaçã
 
 (Em conformidade com a alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de Dezembro).
 
-O presente estudo foi elaborado por Pedro Mota e Costa em estreita colaboração com os serviços do Município de Baião e visa dar cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de Dezembro, designadamente proceder à fundamentação económica e financeira das Taxas Municipais.
+O presente estudo foi elaborado por [nome] em estreita colaboração com os serviços do Município de Baião e visa dar cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de Dezembro, designadamente proceder à fundamentação económica e financeira das Taxas Municipais.
 
 A. Enquadramento Normativo
 
@@ -668,7 +670,7 @@ Assim, no apuramento do custo da contrapartida de uma inumação em sepultura te
 
 Licenciamentos Diversos (Tipo I)
 
-Compreende-se nesta epígrafe as prestações tributáveis concernentes a Condução de Veículos, Mercados e Feiras, Recintos de espectáculos e Divertimentos Públicos, Exercício da Actividade de Transporte de Aluguer em Veículos Ligeiros de Passageiros (Táxis), Exploração de Máquinas Automáticas, Eléctricas e Electromecânicas de Diversão, Exercício das Actividades Transferidas para as Câmaras Municipais da Competência dos Governos Civis, Vistorias Sanitárias e Inspecções a Ascensores.
+Compreende-se nesta epígrafe as prestações tributáveis concernentes a Condução de Veículos, Mercados e Feiras, Recintos de espectáculos e Divertimentos Públicos, Exercício da Actividade de Transporte de Aluguer em Veículos Ligeiros de Passageiros (Táxis), Exploração de Máquinas Automáticas, [nome], Exercício das Actividades Transferidas para as Câmaras Municipais da Competência dos Governos Civis, Vistorias Sanitárias e Inspecções a Ascensores.
 
 Como suporte à fundamentação do valor das taxas fixadas em contrapartida dos actos e licenciamentos referidos foi tido em conta, sobretudo, o custo da contrapartida, designadamente os custos inerentes à actividade de apreciação e licenciamento. Nalguns casos, devidamente identificados no anexo, foi ainda fixado um coeficiente de desincentivo conducente a desincentivar actividades que gerassem externalidades negativas.
 

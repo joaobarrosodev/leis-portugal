@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18722
 title: Autorização da CNPD n.º 3881/2009
 short_title: null
-summary: IFMA - EXTRENATO S. JOÃO BOSCO — Biometria - Controlo de Assiduidade - Impressão Digital
+summary: '[nome] — Biometria - Controlo de Assiduidade - Impressão Digital'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: IFMA - EXTRENATO S. JOÃO BOSCO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS•
 Proc. 4584/2009
 AUTORIZAÇÃO N.º 388109
-A IFMA - Externato S. João Bosco. , veio notificar à CNPD um tratamento de dados biométricos (impressão digital) que tem como finalidade o controlo de assiduidade -"relógio de ponto"- dos funcionários.
+A [nome] , veio notificar à CNPD um tratamento de dados biométricos (impressão digital) que tem como finalidade o controlo de assiduidade -"relógio de ponto"- dos funcionários.
 O tratamento notificado processa os seguintes dados: nome, número de funcionário, morada, template da impressão digital, resultante de interpretação algoritmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma, e data e hora de entrada e saída.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD) elaborou o projecto de autorização de 17 de Julho de 2009, no sentido de não autorizar o tratamento dos dados relativos à morada. A entidade foi notificada do referido projecto, através do ofício n.º 9050, de 21 de Julho de 2009, nos termos e para os efeitos do disposto no artigo 100° do Código do Procedimento Administrativo.
 Passado o prazo dado nos termos do artigo 101°, n.º 1 do CPA, a entidade nada respondeu.
@@ -130,7 +130,7 @@ Finalmente, alerta-se o responsável para que os equipamentos de leitura dos dad
 Deste modo, tendo em conta os Princípios Orientadores referidos e o acima exposto, a
 CNPD autoriza o tratamento notificado, consignando, em especial, que a informação biométrica não pode ser utilizada para outra finalidade que não seja o controlo de entradas e saídas, não se Autorizando, por excessivo, o tratamento dos dados relativos à morada.
 Termos do tratamento:
-1. Responsável: IFMA - Externato S. João Bosco 2. Categorias de dados pessoais tratados: nome, número de funcionário, template da impressão digital, resultante de interpretação algoritmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma, e data e hora de entrada e saída.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: nome, número de funcionário, template da impressão digital, resultante de interpretação algoritmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma, e data e hora de entrada e saída.
 3. Finalidade: Controlo de assiduidade 4. Entidades a quem podem ser transmitidos: Não há comunicação de dados a terceiros.
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação junto do responsável.
 6. Eventuais interconexões: Não há.

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ O modelo de certificado de matrícula de aeronave atualmente em vigor, aprovado 
 
 Contudo, recentemente, a Organização da Aviação Civil Internacional (OACI) adotou a Emenda 7 ao referido Anexo 7 à Convenção de Chicago, introduzindo alterações ao modelo de certificado de matrícula atualmente em vigor e criando um modelo de certificado de abate de aeronave.
 
-As alterações adotadas pela OACI através daquela emenda fundamentam-se, essencialmente, nas recomendações apresentadas pelo Grupo de Trabalho para o cumprimento do artigo 21.º da Convenção de Chicago e, bem assim, pelo Grupo de Trabalho Cross-border Transferability.
+As alterações adotadas pela OACI através daquela emenda fundamentam-se, essencialmente, nas recomendações apresentadas pelo Grupo de Trabalho para o cumprimento do artigo 21.º da Convenção de Chicago e, bem assim, pelo Grupo de Trabalho [nome].
 
 Desde logo, através das alterações consagradas na referida emenda, é pretendido atualizar o modelo de certificado de matrícula em vigor, adequando-o às diferentes realidades dos proprietários e operadores. Com efeito, quando da introdução do modelo de certificado de matrícula em vigor, as aeronaves comerciais eram, na sua maioria, adquiridas diretamente pelos respetivos operadores, existindo assim uma coincidência entre o proprietário e o operador das mesmas. Contudo, nas últimas três décadas, muitos operadores, visando uma maior eficiência do ponto de vista financeiro e operacional, deixaram de assumir a propriedade das aeronaves, assumindo-se antes como locatários das mesmas. Nestas situações, deixou assim de existir a referida coincidência entre as figuras do proprietário e do operador das aeronaves. Ora, atendendo a que o modelo de certificado de matrícula em vigor inclui apenas informação relativa ao proprietário da aeronave - não incluindo informação referente à figura do operador, se distinto do proprietário -, verificou-se a necessidade de atualizar aquele modelo de certificado, por forma a incluir toda a informação relevante de acordo com aquela nova realidade.
 

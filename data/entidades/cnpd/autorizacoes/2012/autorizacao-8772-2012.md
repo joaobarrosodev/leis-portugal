@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48993
 title: Autorização da CNPD n.º 8772/2012
 short_title: null
-summary: LAURINDA SILVA OLIVEIRA MARQUES — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LAURINDA SILVA OLIVEIRA MARQUES'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -77,7 +77,7 @@ validation:
 Processo nO 10189/0811
 COMlssAo NACIONAL
 DEPROTECçAo DEDADOS
-AUTORIZAÇÃO N° '8 &'1J- /2012 1. Laurinda Silva Oliveira Marques veio notificar o tratamento de videovigilância a realizar nas suas instalações (Rua Principal, na 44 - Ulmeiro, 2495-190
+AUTORIZAÇÃO N° '8 &'1J- /2012 1. [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações ([morada]
 Santa Catarina da Serra - Leiria)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na área comercial, zona de arrumos e garagem.
@@ -101,7 +101,7 @@ c) da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.0 do Código do Trabalho (2).
 ConsIdera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.o n. o2 e 28 n. o 1a/. a) da Lei 67/98) - devendo ser obseNadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Laurinda Silva Oliveira Marques.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal-os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

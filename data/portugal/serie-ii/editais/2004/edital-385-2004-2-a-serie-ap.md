@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1501,7 +1503,7 @@ Breve Viagem no Alentejo ... 6,23
 
 Alentejo Tesouro Escondido de Portugal ... 9,98
 
-Mestre Baptista Toureiro de uma Época ... 12,47
+Mestre [nome] de uma Época ... 12,47
 
 Raízes do Alentejo ... 6,98
 
@@ -1515,11 +1517,11 @@ Reguengos de Monsaraz, Territórios Megalíticos ... 22,45
 
 Monsaraz e os seus Reguengos ... 14,96
 
-Muitas Antas, Pouca Gente - actas do 1.º Colóquio Internacional sobre Megalitismo ... 9,98
+[nome], Pouca Gente - actas do 1.º Colóquio Internacional sobre Megalitismo ... 9,98
 
 Comunicações das V Jornadas Ibéricas de Olaria e Cerâmica ... 4,99
 
-Memória de Monsaraz 1963 - exposição de fotografia de Gérard Castello Lopes ... 4,99
+Memória de Monsaraz 1963 - exposição de fotografia de [nome] ... 4,99
 
 Uma Gaivota que Debica a Madrugada ... 9,98
 

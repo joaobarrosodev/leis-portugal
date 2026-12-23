@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:884583485:por
 title: Deliberação n.º 1099/2024
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Filomena Maria Felizardo Gamito como coordenadora do Núcleo de Consolidação
-  da Conta da Segurança Social.
+summary: Renovação da comissão de serviço da licenciada [nome] como coordenadora do Núcleo de Consolidação da Conta da Segurança
+  Social.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1099/2024
 
-Por Deliberação do Conselho Diretivo do IGFSS, I. P., de 24 de julho de 2024, foi renovada a comissão de serviço da licenciada Filomena Maria Felizardo Gamito, em cargo de direção intermédia de 2.º grau, como Coordenadora do Núcleo de Consolidação da Conta da Segurança Social, integrado na Direção da Conta do Departamento de Orçamento e Conta do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
+Por Deliberação do Conselho Diretivo do IGFSS, I. P., de 24 de julho de 2024, foi renovada a comissão de serviço da licenciada [nome], em cargo de direção intermédia de 2.º grau, como Coordenadora do Núcleo de Consolidação da Conta da Segurança Social, integrado na Direção da Conta do Departamento de Orçamento e Conta do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
 A renovação da comissão de serviço fundamenta-se na avaliação global do desempenho verificada e nas atividades e resultados obtidos, conforme expresso na avaliação e no relatório apresentado.
 

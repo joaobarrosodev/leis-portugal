@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 1513/2000. - Por deliberação do conselho de administração do IPOFG, Centro Regional do Porto, de 30 de Novembro de 2000, no uso das competências delegadas, foi homologada a seguinte constituição do novo júri do concurso para chefe de serviço de pneumologia do quadro de pessoal deste Centro:
 
-Presidente - Dr. António Herculano Ramalho Nunes de Almeida, director de departamento de pneumologia do Centro Hospitalar de Vila Nova de Gaia.
+Presidente - Dr. [nome], director de departamento de pneumologia do Centro Hospitalar de Vila Nova de Gaia.
 
 Vogais efectivos:
 
-Dr. João Manuel Araújo Monteiro Silva, chefe de serviço de pneumologia do Hospital de São João, Porto.
+Dr. [nome], chefe de serviço de pneumologia do Hospital de São João, Porto.
 
-Dr. Abel dos Santos Afonso, chefe de serviço de pneumologia do Hospital de São Pedro - Vila Real.
+Dr. [nome], chefe de serviço de pneumologia do Hospital de São Pedro - Vila Real.
 
-Dr. António Simões Torres, chefe de serviço de pneumologia do Hospital de São Teotónio - Viseu.
+Dr. [nome], chefe de serviço de pneumologia do Hospital de São Teotónio - Viseu.
 
-Dr. João Manuel Sousa Almeida, chefe de serviço de pneumologia do Hospital de São João, Porto.
+Dr. [nome], chefe de serviço de pneumologia do Hospital de São João, Porto.
 
 Vogais suplentes:
 
-Prof. Dr. Manuel Fontes Baganha, chefe de serviço de pneumologia dos Hospitais da Universidade de Coimbra.
+Prof. Dr. [nome], chefe de serviço de pneumologia dos Hospitais da Universidade de Coimbra.
 
-Dr. José Mariano Figueiredo Machado, chefe de serviço de pneumologia do Hospital de São Marcos, Braga.
+Dr. [nome], chefe de serviço de pneumologia do Hospital de São Marcos, Braga.
 
 5 de Dezembro de 2000. - O Administrador-Delegado, Manuel Andrade.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:890664:por
 title: Deliberação n.º 1938/2009
 short_title: null
-summary: Rescisão do contrato administrativo de provimento do interno João Balinha Luís Carlos
+summary: Rescisão do contrato administrativo de provimento do interno [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E.P.E., de 9 de Junho de 2009.
 
-Foi rescindido o contrato administrativo de provimento com o interno do internato médico, formação específica em Ortopedia, João Balinha Luís Carlos, que se encontrava colocado no Hospital José Joaquim Fernandes, Beja, ao abrigo do Decreto-Lei n.º203/2004, de 18 de Agosto, com efeitos a 24 de Novembro de 2008. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Foi rescindido o contrato administrativo de provimento com o interno do internato médico, formação específica em Ortopedia, [nome], que se encontrava colocado no Hospital José [nome], Beja, ao abrigo do Decreto-Lei n.º203/2004, de 18 de Agosto, com efeitos a 24 de Novembro de 2008. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 30 de Junho de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

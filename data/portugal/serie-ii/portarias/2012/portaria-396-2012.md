@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,31 +86,31 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 9878-B/2012, de 20 de julho, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do EMFAR, os subtenentes graduados em segundo-tenente da classe do Serviço Técnico:
 
-9302201 Daniel da Cruz Neves
+[número] [nome]
 
-9600497 Paulo Jorge dos Anjos Fragoso
+[número] [nome]
 
-9102106 Afonso Emanuel da Cruz Jordão
+[número] [nome]
 
-9600200 Ricardo Filipe Joaquim de Carvalho
+[número] [nome]
 
-9100206 Ricardo Jorge Rosa dos Reis Costa
+[número] [nome]
 
-9102203 António Guerreiro Pacheco
+[número] [nome]
 
-9100500 Rui André de Jesus dos Santos Querido
+[número] [nome]
 
-9100905 Edgar Filipe Vaz Mendonça
+[número] [nome]
 
-9101804 Filipe Jorge da Silva Batista Reis
+[número] [nome]
 
-9100706 Frederico João Gonçalves dos Santos Branco Martins
+[número] [nome]
 
-9100397 Patrícia Simões Crespo Nunes da Mata
+[número] [nome]
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 13 de agosto de 2012, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º do EMFAR, cessando a graduação em segundo-tenente nos termos da alínea b) do n.º 1 do artigo 70.º do EMFAR, e para efeitos do n.º 2 do artigo 68.º do EMFAR mantêm a posição remuneratória atualmente detida, nos termos conjugados do n.º 2 do artigo 34.º do decreto-lei n.º 296/2009, de 14 de outubro, e do n.º 2 do artigo 12.º do decreto-lei n.º 328/99, de 18 de agosto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9103305 segundo-tenente da classe do Serviço Técnico Maurício Filipe Teixeira Pinto.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe do Serviço Técnico [nome].
 
 13-08-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

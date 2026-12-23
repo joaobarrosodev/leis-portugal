@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Rectificação n.º 966/2003. - Para os devidos efeitos e por ter saído com inexactidão, rectifica-se a portaria n.º 434/2003 (2.ª série), do Secretário de Estado dos Assuntos Fiscais e da Secretária de Estado da Administração Pública, publicada no Diário da República, 2.ª série, n.º 80, de 4 de Abril de 2003.
 
-Assim, a p. 5285, onde se lê "o licenciado João Manuel de Azevedo Morujão e Oliveira" deve ler-se "o licenciado José Manuel de Azevedo Morujão e Oliveira".
+Assim, a p. 5285, onde se lê "o licenciado [nome]" deve ler-se "o licenciado [nome]".
 
 23 de Abril de 2003. - Pelo Chefe do Gabinete, (Assinatura ilegível.)

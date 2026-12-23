@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,78 +116,78 @@ Portaria n.º 1435/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Ouadro de oficiais NAV
 
-TENG NAV 107504-H, Pedro Miguel Vicente Ferreira, BA6.
+TENG NAV [número], [nome], BA6.
 
 Ouadro de oficiais TINF
 
-TENG TINF 102351-K, António Jorge de Brito Valente, DINFA.
+TENG TINF [número], [nome], DINFA.
 
-TENG TINF 106877-G, Fernanda Maria Alves Paulo, DINFA.
+TENG TINF [número], [nome], DINFA.
 
-TENG TINF 102346-C, Pedro Miguel da Silva Simões, DINFA.
+TENG TINF [número], [nome], DINFA.
 
-TENG TINF 106854-H, Lucília de Fátima Graça Vieira, DINFA.
+TENG TINF [número], [nome], DINFA.
 
-ALF TINF 107584-F, Maria Cristina de Lacerda Sotta, DINFA.
+ALF TINF [número], [nome], DINFA.
 
 Quadro de oficiais TOMET
 
-TENG TOMET 106801-G, Sónia Cristina Neves Guerra Vicente, AM1.
+TENG TOMET [número], [nome], AM1.
 
 Ouadro de oficiais TOCART
 
-TENG TOCART 120309-G, Carla Isabel Cunha de Carvalho Pereira, COFA.
+TENG TOCART [número], [nome], COFA.
 
-ALF TOCART 119335-L, João Paulo Ferreira Lourenço, BA4.
+ALF TOCART [número], [nome], BA4.
 
 Quadro de oficiais TMMA
 
-TENG TMMA 111884-G, Sónia Cristina dos Santos Figueira, BA6.
+TENG TMMA [número], [nome], BA6.
 
-ALF TMMA 040479-K, António Carlos Marques Vicente, CFMTFA.
+ALF TMMA [número], [nome], CFMTFA.
 
-ALF TMMA 125264-L, Rui Miguel Sanches de Almeida, BA4.
+ALF TMMA [número], [nome], BA4.
 
 Quadro de oficiais TMMEL
 
-ALF TMMEL 071881-F, José Luís Marques Machado, CFMTFA.
+ALF TMMEL [número], [nome], CFMTFA.
 
-ALF TMMEL 120642-H, Mário Fernando Silvestre Duarte, COFA.
+ALF TMMEL [número], [nome], COFA.
 
-TENG TMMEL 102357-J, José Carlos Gama Sargaço, BA4.
+TENG TMMEL [número], [nome], BA4.
 
 Quadro de oficiais TMAEQ
 
-TENG TMAEQ 111892-H, Nuno Filipe Vieira Vila Chã Neiva, DMA/RA.
+TENG TMAEQ [número], [nome], DMA/RA.
 
-TENG TMAEQ 120314-C, Paulo Alexandre do Sacramento, CTA.
+TENG TMAEQ [número], [nome], CTA.
 
-ALF TMAEQ 066451-A, Amândio Ricardo Leiria Besteiro, DMA/RA.
+ALF TMAEQ [número], [nome], DMA/RA.
 
 Ouadro de oficiais TPAA
 
-TENG TPAA 111920-G, Ana Margarida de Bastos Silva, DP.
+TENG TPAA [número], [nome], DP.
 
-TENG TPAA 111891-K, Nuno Rafael dos Anjos Quirino Martins, DP.
+TENG TPAA [número], [nome], DP.
 
-ALF TPAA 073065-D, José António Mestre de Oliveira Contreiras
+ALF TPAA [número], [nome]
 
 Vilhena, BA11.
 
-ALF TPAA 057440-G, João António Gante Góis, BA1.
+ALF TPAA [número], [nome], BA1.
 
-TENG TPAA 111885-E, António José Marques de Matos Calado, CZAA.
+TENG TPAA [número], [nome], CZAA.
 
 Quadro de oficiais PA
 
-ALF PA-OFI 092694-K, Paulo Jorge Casimiro Vieira, AFA.
+ALF PA-OFI [número], [nome], AFA.
 
-ALF PA-OFI 092597-H, Francisco António César Balhanas, BA1.
+ALF PA-OFI [número], [nome], BA1.
 
-ALF PA-OFI 082237-L, Mário Luís de Jesus Arrais, BA5.
+ALF PA-OFI [número], [nome], BA5.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-6 de Outubro de 2003. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, general
+6 de Outubro de 2003. - O Chefe do Estado-Maior da Força Aérea, [nome], general

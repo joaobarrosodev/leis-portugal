@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41848-1958-351164
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41848-1958-351164
+  content_url: https://files.diariodarepublica.pt/1s/1958/09/19400/09430943.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:02:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a53b6c147bb08fa70676fa8f5a728fe1b714f600c8e964ea34591e627c3809e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:02:34Z'
+  checked_at: '2026-12-23T14:49:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41848
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/09/19400/09430943.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/09/19400/09430943.pdf)
+
+Considerando que foi adjudicada à firma Fábrica de Móveis Aseta a empreitada de «Fornecimento de mobiliário de madeira para a base aérea n.º 5, Monte -Real»;
+
+Considerando que para a execução de tal obra está fixado um prazo que abrange parte dos anos económicos de 1958 e 1959;
+
+Tendo em conta o disposto no artigo 22.º e seu § 1.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Choverno decreta e eu promulgo o seguinte:
+
+Artigo 1.º E autorizado o conselho administrativo do Estado-Maior da Força Aérea a celebrar contrato com a firma Fábrica de Móveis Aseta para a execução da empreitada de « Fornecimento de mobiliário de madeira para a base aérea n.º 5, Monte Real», pela importância de 1:529.820$.
+
+Art. 2.º Seja qual for o valor dos fornecimentos a realizar, não poderá o conselho administrativo do Estado-Maior da Força Aérea despender com pagamentos relativos aos fornecimentos executados, por virtude deste contrato, mais do que as importâncias abaixo indicadas:
+
+Em 1958 — 150.000$;
+
+Em 1959 — 1:379.820$, ou o que se apurar como saldo no ano de 1958.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 10 de Setembro de 1958. — Américo Deus Ronriaves THomaz — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — António Manuel Pinto Barbosa.

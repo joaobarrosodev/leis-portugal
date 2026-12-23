@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Mercê da iniciativa da empresa de construir habitação para os seus funcionár
 
 Apesar daquela Sociedade Comercial ter cessado a sua atividade local de extração de minério no final dos anos oitenta, os antigos funcionários da empresa e as respetivas famílias continuaram e continuam ainda hoje a ocupar as mesmas habitações.
 
-Por escritura pública de doação, celebrada em vinte e sete de maio de mil novecentos e noventa e sete, entre a SAPEC Imobiliária, S. A. e a Câmara Municipal de Grândola, a propriedade do prédio denominado - Lousal I - que integra os Bairros do Barranquinho, Quartéis, Direção, Santiago e S. Jorge, passou para a titularidade do Município de Grândola.
+Por escritura pública de doação, celebrada em vinte e sete de maio de mil novecentos e noventa e sete, entre a SAPEC Imobiliária, S. A. e a Câmara Municipal de Grândola, a propriedade do prédio denominado - Lousal I - que integra os Bairros do Barranquinho, Quartéis, Direção, [nome], passou para a titularidade do Município de Grândola.
 
 O Acordo de Cooperação celebrado entre as duas entidades e que esteve na base do contrato de doação estabelecido por escritura pública no dia 27 de maio de 1997, previa a possibilidade da propriedade dos fogos transferida para o Município de Grândola ser, em momento ulterior, transmitida para os antigos trabalhadores da Mina nos termos e condições a definir pelo órgão executivo do Município.
 
@@ -128,7 +130,7 @@ O projeto de alteração ao Regulamento de Transmissão de Habitações nas Mina
 
 1 - A transmissão da propriedade dos fogos pretende regularizar as ocupações dos fogos de forma a estes darem lugar a frações individualizadas, em propriedade plena dos seus moradores.
 
-2 - O órgão executivo do Município de Grândola transmitirá aos atuais residentes que o solicitem, e que reúnam cumulativamente os requisitos indicados no presente regulamento, as habitações situadas na localidade de Minas do Lousal, Parcela I (Bairros do Barranquinho, Quartéis, Direção, Santiago e S. Jorge), de que o Município é proprietário, nas seguintes condições:
+2 - O órgão executivo do Município de Grândola transmitirá aos atuais residentes que o solicitem, e que reúnam cumulativamente os requisitos indicados no presente regulamento, as habitações situadas na localidade de Minas do Lousal, Parcela I (Bairros do Barranquinho, Quartéis, Direção, [nome]), de que o Município é proprietário, nas seguintes condições:
 
 a) Ter sido trabalhador nas Minas do Lousal, ou ser cônjuge ou descendente de trabalhador nesta aldeia mineira, e ter - e pretender continuar a ter - residência permanente na habitação a transmitir;
 

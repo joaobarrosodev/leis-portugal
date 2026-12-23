@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ validation:
 
 # Edital n.º 838/2000 (2.ª série)
 
-Edital n.º 838/2000 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos, homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto do Instituto Superior de Engenharia, na área científica de Engenharia Química, grupo de disciplinas de Ciências e Técnicas Básicas de Química, aberto pelo edital n.º 612/2000, publicado no Diário da República, 2.ª série, n.º 195, de 24 de Agosto de 2000, com a rectificação n.º 2392/2000, publicada no Diário da República, 2.ª série, n.º 218, de 20 de Setembro de 2000, é constituído por:
+Edital n.º 838/2000 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos, homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto do Instituto Superior de Engenharia, na área científica de Engenharia Química, grupo de disciplinas de Ciências e Técnicas Básicas de Química, aberto pelo edital n.º 612/2000, publicado no Diário da República, 2.ª série, n.º 195, de 24 de Agosto de 2000, com a rectificação n.º 2392/2000, publicada no Diário da República, 2.ª série, n.º 218, de 20 de Setembro de 2000, é constituído por:
 
-Presidente - Maria de Fátima Lopes da Silva Ramos Morgado, professora-coordenadora, vice-presidente do Instituto Politécnico do Porto.
+Presidente - [nome], professora-coordenadora, vice-presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-Luís Filipe Vieira Ferreira, professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+[nome], professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Maria da Conceição Machado Alvim Ferraz, professora auxiliar da Faculdade de Engenharia, da Universidade do Porto.
+[nome], professora auxiliar da Faculdade de Engenharia, da Universidade do Porto.
 
-Maria Leonor Gonzalez Oliveira Madureira Pinto, professora-coordenadora do Instituto Superior de Engenharia do Porto.
+[nome], professora-coordenadora do Instituto Superior de Engenharia do Porto.
 
-Cristina Maria Fernandes Delerue Alvim de Matos, professora-coordenadora do Instituto Superior de Engenharia do Porto.
+[nome], professora-coordenadora do Instituto Superior de Engenharia do Porto.
 
 11 de Dezembro de 2000. - O Presidente, Luís J. S. Soares.

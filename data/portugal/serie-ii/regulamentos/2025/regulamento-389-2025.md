@@ -4,7 +4,7 @@ id: pt:dre:911807167:por
 title: Regulamento n.º 389/2025
 short_title: null
 summary: Aprova o Regulamento Municipal de Alienação de Lotes para promover a Fixação de Habitantes no Concelho de Lajes do
-  Pico, Loteamento Urbano da Almagreira Fase 1.
+  Pico, Loteamento [morada].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,11 +138,11 @@ validation:
 
 Ana Catarina Terra Brum, Presidente de Câmara Municipal das Lajes do Pico:
 
-Torna público que a Assembleia Municipal das Lajes do Pico, em 27 de fevereiro de 2025, aprovou o Regulamento Municipal de Alienação de Lotes para Promover a Fixação de Habitantes no Concelho de Lajes do Pico - Loteamento Urbano da Almagreira Fase 1, oportunamente aprovado em reunião de Câmara Municipal do dia 23 de janeiro de 2025.
+Torna público que a Assembleia Municipal das Lajes do Pico, em 27 de fevereiro de 2025, aprovou o Regulamento Municipal de Alienação de Lotes para Promover a Fixação de Habitantes no Concelho de Lajes do Pico - Loteamento [morada], oportunamente aprovado em reunião de Câmara Municipal do dia 23 de janeiro de 2025.
 
 Para os efeitos previstos no artigo 139.º do Código do Procedimento Administrativo é feita a publicação do referido Regulamento.
 
-Regulamento Municipal de Alienação de Lotes para promover a Fixação de Habitantes no Concelho de Lajes do Pico - Loteamento Urbano da Almagreira Fase 1
+Regulamento Municipal de Alienação de Lotes para promover a Fixação de Habitantes no Concelho de Lajes do Pico - Loteamento [morada]
 
 Preâmbulo
 
@@ -156,7 +158,7 @@ Para efeitos do disposto no artigo 99.º do CPA (do Código do Procedimento Admi
 
 À luz do atualmente disposto nos artigos 100.º e 101.º do Código do Procedimento Administrativo, com a redação do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, encontram-se dispensadas quer a audiência de interessados, quer a consulta pública, dado que se afigura evidente que o Município não pretende «deixar do lado dos particulares» (nem, tão pouco, lhes impõe sanções ou deveres de caráter geral e abstrato) a definição ou discussão dos apoios que pode ou entenda, como liberalidade, conferir, no caso, sobre a alienação de lotes do próprio município e em vista da persecução das supra apontadas políticas de desenvolvimento municipal.
 
-Assim, nos termos do disposto nos artigos 112.º, n.º 7 e 241.º, ambos da Constituição da República Portuguesa e de acordo com o previsto nas alíneas i) e m) do n.º 2 do artigo 23.º e na alínea k), do n.º 1, do artigo 33.º, ambos do Regime Jurídico das Autarquias Locais (RJAL), aprovado e publicado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, com a sua atual redação, é elaborado o Regulamento Municipal de Alienação de Lotes - Loteamento Urbano da Almagreira Fase 1 para Promover a Fixação de Habitantes no Concelho das Lajes do Pico aprovado em sessão ordinária da Assembleia Municipal, realizada no dia 27 de fevereiro de 2025.
+Assim, nos termos do disposto nos artigos 112.º, n.º 7 e 241.º, ambos da Constituição da República Portuguesa e de acordo com o previsto nas alíneas i) e m) do n.º 2 do artigo 23.º e na alínea k), do n.º 1, do artigo 33.º, ambos do Regime Jurídico das Autarquias Locais (RJAL), aprovado e publicado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, com a sua atual redação, é elaborado o Regulamento Municipal de Alienação de Lotes - Loteamento [morada] para Promover a Fixação de Habitantes no Concelho das Lajes do Pico aprovado em sessão ordinária da Assembleia Municipal, realizada no dia 27 de fevereiro de 2025.
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
@@ -164,7 +166,7 @@ Assim, nos termos do disposto nos artigos 112.º, n.º 7 e 241.º, ambos da Cons
 
 1 - O presente Regulamento visa estabelecer e definir as regras de alienação, em propriedade plena, de lotes de terreno, propriedade do Município das Lajes do Pico, destinados à construção de habitação própria permanente, melhor identificados nas plantas sob o Anexo I ao presente Regulamento.
 
-2 - O presente Regulamento define as condições de concretização da venda de 6 (seis) lotes de terreno, situados no novo arruamento a criar perpendicular à Rua da Almagreira, freguesia das Lajes do Pico, concelho de Lajes do Pico, integrados no «Loteamento Urbano da Almagreira Fase 1», que constituem propriedade do Município das Lajes do Pico.
+2 - O presente Regulamento define as condições de concretização da venda de 6 (seis) lotes de terreno, situados no novo arruamento a criar perpendicular à Rua da Almagreira, freguesia das Lajes do Pico, concelho de Lajes do Pico, integrados no «Loteamento [morada]», que constituem propriedade do Município das Lajes do Pico.
 
 ###### Artigo 2.º — Modalidade de alienação
 
@@ -328,7 +330,7 @@ Findo o prazo de apresentação das propostas, estas serão abertas em sessão p
 
 ###### Artigo 17.º — Condições de pagamento
 
-1 - No prazo de dois dias úteis, após a deliberação da atribuição do lote, o adquirente deposita uma caução de 250 euros à ordem do Município das Lajes do Pico, sob o IBAN n.º PT50 0018 0008 0625 5136020 65, do banco Banco Santander Totta, S. A.
+1 - No prazo de dois dias úteis, após a deliberação da atribuição do lote, o adquirente deposita uma caução de 250 euros à ordem do Município das Lajes do Pico, sob o IBAN n.º [número] 65, do banco Banco Santander Totta, S. A.
 
 2 - No prazo de 30 dias, seguidos, após a data da prestação da caução, será efetuado o contrato-promessa de compra e venda e a entrega, pelo cocontratante particular, de 25 % do valor do lote, a título de sinal e princípio de pagamento.
 
@@ -458,7 +460,7 @@ e) Indicação da percentagem de unidades de participação detidas, relativamen
 
 a) Identificação do perito avaliador:
 
-Rui Alberto Borges Pereira de Jesus, com licenciatura em engenharia civil, residente na Estrada Regional n.º 1 - 2.ª, n.º 11-C, concelho das Lajes do Pico portador do Cartão de Cidadão n.º 09475267, válido até em 05.08.2030, inscrito na Ordem dos Engenheiros Técnicos sob o n.º 1195, contribuinte n.º 213 87 33 46, chefe de divisão da Divisão de Infraestruturas, Urbanismo e Gestão Territorial da Câmara Municipal das Lajes do Pico e perito avaliador de imóveis dos fundos de investimento imobiliário registado na CMVM com o n.º AVFII/14/151 de 27 de agosto de 2014;
+[nome], com licenciatura em engenharia civil, residente na [morada] portador do Cartão de Cidadão n.º [número], válido até em [número], inscrito na Ordem dos Engenheiros Técnicos sob o n.º [número], contribuinte n.º [número], chefe de divisão da Divisão de Infraestruturas, Urbanismo e Gestão Territorial da Câmara Municipal das Lajes do Pico e perito avaliador de imóveis dos fundos de investimento imobiliário registado na CMVM com o n.º AVFII/14/151 de 27 de agosto de 2014;
 
 b) A identificação completa e rigorosa do imóvel objeto da avaliação:
 
@@ -513,9 +515,9 @@ O imóvel encontra-se bem localizado num núcleo de características urbanas (Al
 
 Quanto a infraestruturas públicas os arruamentos que ladeiam o terreno dispõem de rede pública de abastecimento de água, rede pública de iluminação pública e distribuição de energia elétrica, rede pública de telecomunicações e dados (fibra ótica). Na Ilha do Pico não existe rede de distribuição de gás nem existem as redes públicas de drenagem de águas residuais e pluviais.
 
-Relativamente a transportes públicos existe uma paragem de autocarro a menos de 1 km de distância do prédio que se analisa, que assegura a ligação a todas as sedes de concelho circundando a ilha pela Estrada Regional n.º 1 - 2.ª
+Relativamente a transportes públicos existe uma paragem de autocarro a menos de 1 km de distância do prédio que se analisa, que assegura a ligação a todas as sedes de concelho circundando a ilha pela Estrada [morada] - 2.ª
 
-O imóvel pertence à freguesia das Lajes do Pico, com 52,83 km2 de área, 1.802 habitantes (censos 2011) o que representa uma densidade populacional de 34,1 hab/km2. A Ilha do Pico é a segunda maior ilha do Arquipélago dos Açores, em área, com uma superfície de 447 km2, (mede aproximadamente 42 km de comprimento e 20 km de largura) e possui uma linha de costa com 151,84 km. Conta com uma população residente de 14.806 (censos 2011), administrativamente a ilha é constituída por três concelhos Lajes do Pico e Madalena (ambos com 6 freguesias) e São Roque (com 5 freguesias).
+O imóvel pertence à freguesia das Lajes do Pico, com 52,83 km2 de área, 1.802 habitantes (censos 2011) o que representa uma densidade populacional de 34,1 hab/km2. A Ilha do Pico é a segunda maior ilha do Arquipélago dos Açores, em área, com uma superfície de 447 km2, (mede aproximadamente 42 km de comprimento e 20 km de largura) e possui uma linha de costa com 151,84 km. Conta com uma população residente de 14.806 (censos 2011), administrativamente a ilha é constituída por três concelhos Lajes do Pico [nome] (ambos com 6 freguesias) e São Roque (com 5 freguesias).
 
 Como foi referido anteriormente, geograficamente o local é ótimo em termos de mobilidade devido à sua centralidade na ilha e proximidade com os principais eixos rodoviários.
 
@@ -570,7 +572,7 @@ Considerando como encargos os valores de CIMI a pagar pelo proprietário de 0,3 
 
 g) Justificação da utilização de taxas de atualização, remuneração, capitalização, depreciação e outros parâmetros predeterminados pelo avaliador;
 
-Para estudo das taxas a aplicar nos diversos métodos de cálculo consultou-se informação relativa às taxas de juro da CGD através do site www.cgd.pt, que à data da avaliação apresenta valores para Crédito à Construção de Habitação Própria com TAEG de 5,3 % calculadas com base numa TAN Variável 4,682 %, indexada à Euribor a 6 meses 2,632 %, (em dezembro de 2024) mais spread de 2,050 %, comissões e despesas iniciais no montante de 1.926,75 €, prémio do seguro de vida mensal médio de 18,56 €, prémio de seguro multirriscos anual de 39,53 €.
+Para estudo das taxas a aplicar nos diversos métodos de cálculo consultou-se informação relativa às taxas de juro da CGD através do site www.cgd.pt, que à data da avaliação apresenta valores para Crédito à Construção de Habitação Própria com TAEG de 5,3 % calculadas com base numa [nome] 4,682 %, indexada à Euribor a 6 meses 2,632 %, (em dezembro de 2024) mais spread de 2,050 %, comissões e despesas iniciais no montante de 1.926,75 €, prémio do seguro de vida mensal médio de 18,56 €, prémio de seguro multirriscos anual de 39,53 €.
 
 No site Euribor-rates.eu indicava que a taxa Euribor a 6 meses, no dia 17 de janeiro, de 2025 foi 2,642 %.
 
@@ -688,7 +690,7 @@ Não existem reservas sobre o valor atribuído ao imóvel.
 
 b) Declaração do perito avaliador em como efetuou a avaliação de acordo com as exigências do presente regulamento;
 
-Rui Alberto Borges Pereira de Jesus, com licenciatura em engenharia civil, residente na Estrada Regional n.º 1 - 2.ª, n.º 11-C, concelho das Lajes do Pico portador do Cartão de Cidadão n.º 09475267, válido até em 05.08.2030, inscrito na Ordem dos Engenheiros Técnicos sob o n.º 1195, contribuinte n.º 213 87 33 46, chefe de divisão da Divisão de Infraestruturas, Urbanismo e Gestão Territorial da Câmara Municipal das Lajes do Pico e perito avaliador de imóveis dos fundos de investimento imobiliário registado na CMVM com o n.º AVFII/14/151 de 27 de agosto de 2014, declara, que o Relatório de Avaliação de Prédio, de que é autor, relativo à avaliação de 6 Lotes do Loteamento Municipal Habitacional da Almagreira - Fase 1, localizados no lugar dos Biscoitos, freguesia e concelho de Lajes do Pico, foi executado segundo os princípios da boa-fé, lealdade, correção e isenção e a Avaliação foi efetuada em conformidade com as exigências do [Regulamento da CMVM n.º 8/2002](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/8-2002-2593334) republicado pelo [Regulamento da CMVM n.º 7/2007](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/7-2007-2346611);
+[nome], com licenciatura em engenharia civil, residente na [morada] portador do Cartão de Cidadão n.º [número], válido até em [número], inscrito na Ordem dos Engenheiros Técnicos sob o n.º [número], contribuinte n.º [número], chefe de divisão da Divisão de Infraestruturas, Urbanismo e Gestão Territorial da Câmara Municipal das Lajes do Pico e perito avaliador de imóveis dos fundos de investimento imobiliário registado na CMVM com o n.º AVFII/14/151 de 27 de agosto de 2014, declara, que o Relatório de Avaliação de Prédio, de que é autor, relativo à avaliação de 6 Lotes do Loteamento Municipal Habitacional da Almagreira - Fase 1, localizados no lugar dos Biscoitos, freguesia e concelho de Lajes do Pico, foi executado segundo os princípios da boa-fé, lealdade, correção e isenção e a Avaliação foi efetuada em conformidade com as exigências do [Regulamento da CMVM n.º 8/2002](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/8-2002-2593334) republicado pelo [Regulamento da CMVM n.º 7/2007](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/7-2007-2346611);
 
 c) Indicação da apólice de seguro obrigatório de responsabilidade civil, bem como da respetiva companhia de seguros e validade do seguro;
 
@@ -710,7 +712,7 @@ O Avaliador,
 
 (anexo XIII a que se refere o n.º 5 do artigo 67.º do CCP)
 
-Eu, ___, portador(a) do número de documento de identificação n.º ___, residente em ___, participando como membro da comissão de análise do Regulamento Municipal de Alienação de Lotes para Promover a Fixação de Habitantes no Concelho das Lajes do Pico - Loteamento Urbano da Almagreira Fase 1, da Câmara Municipal das Lajes do Pico, declaro não estar abrangido(a), na presente data, por quaisquer conflitos de interesses, impedimentos ou incompatibilidades relacionados com o objetivo ou com os participantes no procedimento em causa.
+Eu, ___, portador(a) do número de documento de identificação n.º ___, residente em ___, participando como membro da comissão de análise do Regulamento Municipal de Alienação de Lotes para Promover a Fixação de Habitantes no Concelho das Lajes do Pico - Loteamento [morada], da Câmara Municipal das Lajes do Pico, declaro não estar abrangido(a), na presente data, por quaisquer conflitos de interesses, impedimentos ou incompatibilidades relacionados com o objetivo ou com os participantes no procedimento em causa.
 
 Mais declaro que, se durante o procedimento de análise tiver conhecimento da participação no mesmo de candidatos relativamente aos quais possa existir um conflito de interesses, impedimento ou incompatibilidade disso darei imediato conhecimento ao órgão competente da entidade, para efeitos de escusa de participação no procedimento, nos termos do disposto nos artigos 69.º a 76.º do Código do Procedimento Administrativo.
 

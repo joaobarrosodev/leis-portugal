@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 748/2004 (2.ª série)
 
-Portaria n.º 748/2004 (2.ª série). - Tendo a ESAF - Espírito Santo Fundos de Investimento Imobiliário, S. A., requerido a sua substituição na administação do Fundo de Gestão de Património Imobiliário - FUNGEPI BES, cuja constituição foi autorizada pela [Portaria n.º 1066/97](https://diariodarepublica.pt/dr/detalhe/portaria/1066-1997-672660), de 27 de Dezembro, pela GESFIMO - Espírito Santo Irmãos, Sociedade Gestora de Fundos de Investimento Imobiliários, S. A.;
+Portaria n.º 748/2004 (2.ª série). - Tendo a ESAF - Espírito Santo Fundos de Investimento Imobiliário, S. A., requerido a sua substituição na administação do Fundo de Gestão de Património Imobiliário - [nome], cuja constituição foi autorizada pela [Portaria n.º 1066/97](https://diariodarepublica.pt/dr/detalhe/portaria/1066-1997-672660), de 27 de Dezembro, pela GESFIMO - Espírito Santo Irmãos, Sociedade Gestora de Fundos de Investimento Imobiliários, S. A.;
 
 Considerando o parecer favorável da Comissão do Mercado de Valores Mobiliários;
 
@@ -100,6 +102,6 @@ Considerando que a entidade que irá substituir a actual entidade administradora
 
 Considerando o disposto no [Decreto-Lei n.º 316/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1993-655520), de 21 de Setembro, que regula a constituição e o funcionamento dos fundos de gestão de património imobiliário (FUNGEPI):
 
-Manda o Governo, pela Ministra de Estado e das Finanças, que seja autorizada a substituição da ESAF - Espírito Santo Fundos de Investimento Imobiliário, S. A., pela GESFIMO - Espírito Santo Irmãos, Sociedade Gestora de Fundos de Investimento Imobiliários, S. A., na administração, gestão e representação do Fundo de Gestão de Património Imobiliário - FUNGEPI BES.
+Manda o Governo, pela Ministra de Estado e das Finanças, que seja autorizada a substituição da ESAF - Espírito Santo Fundos de Investimento Imobiliário, S. A., pela GESFIMO - Espírito Santo Irmãos, Sociedade Gestora de Fundos de Investimento Imobiliários, S. A., na administração, gestão e representação do Fundo de Gestão de Património Imobiliário - [nome].
 
 7 de Junho de 2004. - A Ministra de Estado e das Finanças, Maria Manuela Dias Ferreira Leite.

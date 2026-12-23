@@ -4,8 +4,7 @@ id: pt:dre:214607952:por
 title: Despacho (extrato) n.º 6671/2023
 short_title: null
 summary: Consolidação definitiva da mobilidade na carreira/categoria de técnico superior do mapa de pessoal dos serviços centrais
-  do Instituto dos Registos e do Notariado, I. P., da licenciada Sofia Margarida de Castro Barros Correia dos Santos e do
-  licenciado João Pedro da Silva Pereira Taborda
+  do Instituto dos Registos e do Notariado, I. P., da licenciada [nome] e do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +91,9 @@ validation:
 
 Nos termos do disposto na alínea b) do n.º 1 e do n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por despacho de 18.05.2023, da Senhora Diretora do Departamento de Recursos Humanos, no uso de poderes subdelegados, foi autorizada, nos termos previstos nas alíneas a) a d) do n.º 3 do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo ao referido diploma, a consolidação definitiva da mobilidade na carreira/categoria de técnico superior, do mapa de pessoal dos serviços centrais do Instituto dos Registos e do Notariado, I. P., dos seguintes trabalhadores, mantendo a mesma posição e nível remuneratórios da situação jurídico-funcional de origem:
 
-Lic. Sofia Margarida de Castro Barros Correia dos Santos, técnica superior do mapa de pessoal da Administração Regional de Saúde do Norte (Porto) - para o mapa de pessoal do IRN, I. P./Unidade de Gestão Documental, Arquivo e Expediente, com efeitos reportados a 01.04.2023;
+Lic. [nome], técnica superior do mapa de pessoal da Administração Regional de Saúde do Norte (Porto) - para o mapa de pessoal do IRN, I. P./Unidade de Gestão Documental, Arquivo e Expediente, com efeitos reportados a 01.04.2023;
 
-Lic. João Pedro da Silva Pereira Taborda, técnico superior do mapa de pessoal da Junta de Freguesia do Lumiar - para o mapa de pessoal do IRN, I. P./Unidade de Apoio à Academia de Registos, com efeitos reportados a 15.04.2022;
+Lic. [nome], técnico superior do mapa de pessoal da Junta de Freguesia do Lumiar - para o mapa de pessoal do IRN, I. P./Unidade de Apoio à Academia de Registos, com efeitos reportados a 15.04.2022;
 
 (Não carece de visto do Tribunal de Contas.)
 

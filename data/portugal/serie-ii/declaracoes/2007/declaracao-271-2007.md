@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Declara-se que nos termos dos artigos 20.º e 21.º do despacho n.º 52/94-IPL, de 28 de Dezembro, publicado no Diário da República, 2.ª série, n.º 15, de 18 de Janeiro de 1995, com as alterações feitas pelo despacho n.º 5378/2007, de 29 de Janeiro, publicado no Diário da República, 2.ª série, n.º 55, de 19 de Março de 2007, foi eleito o conselho directivo da Escola Superior de Dança do Instituto Politécnico de Lisboa, cujos resultados foram homologados em 5 de Julho de 2007:
 
-Presidente - Fernando Jorge Palácios Perez Crespo, professor-adjunto.
+Presidente - [nome], professor-adjunto.
 
-Vice-presidente - Cristina Maria Pereira de Almeida Graça, equiparada a professora-adjunta.
+Vice-presidente - [nome], equiparada a professora-adjunta.
 
-Vice-presidente - Luís Filipe Carraça da Silva, professor-adjunto.
+Vice-presidente - [nome], professor-adjunto.
 
-Representante do pessoal não docente - Amália da Rocha Rodrigues Gomes.
+Representante do pessoal não docente - [nome].
 
-Representante do corpo discente - Nuno Ricardo Reis de Almeida.
+Representante do corpo discente - [nome].
 
 (Não carece de fiscalização.)
 

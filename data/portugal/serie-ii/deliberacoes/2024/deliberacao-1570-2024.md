@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1570/2024
 
-Ao abrigo do dispostos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º dos Estatutos das Unidades Locais de Saúde, constantes do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do setor público empresarial, o Conselho de Administração da Unidade Local de Saúde de São José, E. P. E., na sua reunião de 25-09-2024, deliberou subdelegar no Vogal Executivo, João Luís da Costa Rito Dias Martins, os seguintes poderes e competências, a serem exercidos em conformidade com as normas e procedimentos internos vigentes:
+Ao abrigo do dispostos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º dos Estatutos das Unidades Locais de Saúde, constantes do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do setor público empresarial, o Conselho de Administração da Unidade Local de Saúde de São José, E. P. E., na sua reunião de 25-09-2024, deliberou subdelegar no Vogal Executivo, [nome], os seguintes poderes e competências, a serem exercidos em conformidade com as normas e procedimentos internos vigentes:
 
 1 - Autorizar a assunção de compromissos plurianuais, a que se refere a alínea a) do n.º 1 do artigo 6.º da Lei dos Compromissos e dos Pagamentos em Atraso, aprovada pela [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, conjugada com o disposto no n.º 2 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual, circunscrevendo-se às situações em que não sejam exigidas, nos termos legais, autorização prévia do membro do Governo responsável pela área das finanças e portaria de extensão de encargos.
 

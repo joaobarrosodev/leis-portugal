@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 429/2010
 
 Por ter saído com inexactidão o aviso n.º 3713/2010, publicado no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, a p. 7711, referente à lista de unitária de ordenação final do procedimento concursal comum para o preenchimento de 13 postos de trabalho na carreira e categoria de técnico superior do mapa de pessoal do Centro Nacional de Pensões do Instituto da Segurança Social, I. P., rectifica-se como se segue:
 
-Onde se lê «14.º Patrícia de Jesus Carvalho Poeiras 13, 20 g)» deve ler-se «14.º Patrícia de Jesus Carvalho Poeiras 13, 20 f)».
+Onde se lê «14.º [nome] 13, 20 g)» deve ler-se «14.º [nome] 13, 20 f)».
 
 22 de Fevereiro de 2010. - A Directora da Unidade de Gestão Administrativa de Recursos Humanos, Lurdes Lourenço.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,26 +78,26 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:902389:por
-  label: Considerado, a partir de 01.11.2013, Dionísio dos Santos Campos exonerado pelo(a) Despacho n.º 16111/2013 - Diário
-    da República n.º 241/2013, Série II de 2013-12-12
+  label: Considerado, a partir de 01.11.2013, [nome] exonerado pelo(a) Despacho n.º 16111/2013 - Diário da República n.º 241/2013,
+    Série II de 2013-12-12
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/16111-2013-902389
   date: '2013-12-12'
 - type: amended_by
   target: pt:dre:73778582:por
-  label: Tornada pública a renovação da nomeação de Filomena Maria Veiga de Matos Costa pelo(a) Declaração n.º 13/2016 - Diário
-    da República n.º 44/2016, Série II de 2016-03-03
+  label: Tornada pública a renovação da nomeação de [nome] pelo(a) Declaração n.º 13/2016 - Diário da República n.º 44/2016,
+    Série II de 2016-03-03
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/13-2016-73778582
   date: '2016-03-03'
 - type: amended_by
   target: pt:dre:73778583:por
-  label: Tornada pública a renovação da nomeação de Maria Gabriela Gonçalves Cunha Elói pelo(a) Declaração n.º 14/2016 - Diário
-    da República n.º 44/2016, Série II de 2016-03-03
+  label: Tornada pública a renovação da nomeação de [nome] pelo(a) Declaração n.º 14/2016 - Diário da República n.º 44/2016,
+    Série II de 2016-03-03
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/14-2016-73778583
   date: '2016-03-03'
 - type: amended_by
   target: pt:dre:73778584:por
-  label: Tornada pública a renovação da nomeação de Paula Cristina Freitas Casimiro Barbosa pelo(a) Declaração n.º 15/2016
-    - Diário da República n.º 44/2016, Série II de 2016-03-03
+  label: Tornada pública a renovação da nomeação de [nome] pelo(a) Declaração n.º 15/2016 - Diário da República n.º 44/2016,
+    Série II de 2016-03-03
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/15-2016-73778584
   date: '2016-03-03'
 - type: cites
@@ -118,22 +120,22 @@ validation:
 
 # Declaração n.º 42/2013
 
-Dr. Dionísio dos Santos Campos - nomeado juiz de paz, conforme requereu, por deliberação de 19 de fevereiro de 2013 do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
+Dr. [nome] - nomeado juiz de paz, conforme requereu, por deliberação de 19 de fevereiro de 2013 do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
 
 Sem necessidade de nova posse, visto que continua colocado no Julgado de Paz de Coimbra.
 
-Dr.ª Filomena Maria Veiga de Matos Costa - nomeada juíza de paz, conforme requereu, por deliberação de 19 de fevereiro de 2013 do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
+Dr.ª [nome] - nomeada juíza de paz, conforme requereu, por deliberação de 19 de fevereiro de 2013 do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
 
 Sem necessidade de nova posse, visto que continua colocada no Julgado de Paz de Miranda do Corvo.
 
-Dr.ª Maria Gabriela Gonçalves da Cunha Elói - nomeada juíza de paz, conforme requereu, por deliberação de 19 de fevereiro de 2013 do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
+Dr.ª [nome] - nomeada juíza de paz, conforme requereu, por deliberação de 19 de fevereiro de 2013 do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
 
 Sem necessidade de nova posse, visto que continua colocada no Julgado de Paz de Sintra.
 
-Dr.ª Paula Cristina Freitas Casimiro Barbosa - nomeada juíza de paz, conforme requereu, por deliberação de 19 de fevereiro de 2013 do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
+Dr.ª [nome] - nomeada juíza de paz, conforme requereu, por deliberação de 19 de fevereiro de 2013 do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
 
 Sem necessidade de nova posse, visto que continua colocada no Julgado de Paz do Porto.
 
-21 de fevereiro de 2013. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+21 de fevereiro de 2013. - O Presidente, [nome], juiz conselheiro.
 
 206778505

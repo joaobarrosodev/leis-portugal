@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16354-1929-368849
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16354-1929-368849
+  content_url: https://files.diariodarepublica.pt/1s/1929/01/01100/00870088.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:35:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d876217c8504e315e85a36b01d5add8fab92dc125f8da182a18b3b234f2b522
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:35:31Z'
+  checked_at: '2026-12-23T14:48:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16354
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01100/00870088.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01100/00870088.pdf)
+
+Considerando que aos ministros da religião católica que são pensionistas do Estado é permitido exercer qualquer “cargo público vitalício;
+
+Considerando que as pensões de que se trata foram estabelecidas para compensar os ministros da religião católica dos proventos que auferiam anteriormente à Lei da Separação;
+
+Considerando que os padres pensionistas quando nomeados para um cargo público adquirem direito aos respectivos vencimentos, iguais aos que percebem os funcionários que exercem igual cargo;
+
+Considerando que, tendo sido determinada, pelo artigo 14.º do decreto n.º 15:661, de 1 de Julho de 1928, quanto aos funcionários adidos que exerçam qualquer cargo do Estado, a,eliminação dêsses funcionários da lista de adidos, não é justo que os ministros da religião católica e demais serventuários das igrejas que são pensionistas é que sejam ou hajam sido nomeados para o exercício de um cargo público continuem percebendo a respectiva pensão, se não exercem cumulativamente as funções eclesiásticas em atenção às quais aquela lhe foi concedida,
+
+Usando da faculdade que me tonfeio o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 1b:981, de 9 de Abril do 1998, 6 ob proposta dos Ministros de todas as Repartições:
+
+- Hei por bem decretár, para valer como lei, o seguinte,
+
+Artigo 1.º São extintas as pensões concedidas nos termos da Lei da Separação aos ministros da religião católica o demais serventuários das igrejas nomeados para qualquer cargo público vitalício e que tenham deixado de exercer as funções eclesiásticas em atenção às quais lhes foram concedidas essas pensões.
+
+8 único. A disposição dêste artigo é também aplicável a todos os ministros da religião católica e demuis serventuários das igrejás, quitido contratados para qualquet cargo público, enquanto durar a vigência dos respectivos contratos,
+
+Art. 2.º E inacumulável a pensão de aposentação com a pensão concedida nos termos dos artigos 113.º o 154.º da lei de 20 de Abril de 1911, poderdo os actuais beneficiários optar por qualquer delas, no prazo de trinta dias, a contar da publicação dêste decreto, para o que apresentarão a sua declaração, por escrito, na respectivo direcção de finanças.
+
+Art. 3.º O disposto no artigo 1.º e seu & único entra em vigor a partir de 1 de Janeiro de 1929 e revogã a legislação em contrátio.
+
+Determina-se portanto a todas as autoridades à quem o conhecimento e execução do presente decreto com fôrça db loi pertencer o cumpram e façam cumprir e guardar taim inteiramente como riêle se contém,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 14 de Janeiro de 1929. — António Óscai DE RAgoso CARMONA — José Vicente de Freitas — Mário de Figueiredo — António de Oliveira Salazdir — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Quimardes — Manuel Carlos Quintão Meireles — José Bacelar Bebiano — Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo.
+
+Decreto m.* 16:355
+
+Tornando-se necessário reguliirizar a escrita, em relação ao ano económico de 1926-1927, na parte relativa a melhorias abonadas a farnicionários aposentados pela Caixa de Aposentações;

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 70/2001 (2.ª série)
 
-Portaria n.º 70/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente, nos termos do n.º 6 do artigo 207.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, o 1SAR SS/MED NIM 02564580, Altino Armelim Sá de Almeida, apresentado no Quartel-General do Governo Militar de Lisboa e na situação de licença ilimitada desde 1 de Outubro de 1990. Deve ser considerado nesta situação desde 2 de Outubro de 2000.
+Portaria n.º 70/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente, nos termos do n.º 6 do artigo 207.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, o 1SAR SS/[nome] [número], [nome], apresentado no Quartel-General do Governo Militar de Lisboa e na situação de licença ilimitada desde 1 de Outubro de 1990. Deve ser considerado nesta situação desde 2 de Outubro de 2000.
 
 29 de Novembro de 2000. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

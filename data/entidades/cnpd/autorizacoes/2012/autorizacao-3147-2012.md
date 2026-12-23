@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44051
 title: Autorização da CNPD n.º 3147/2012
 short_title: null
-summary: MARIA MANUELA SEABRA DA SILVA COUTINHO RATO — Videovigilância - Instalações -Rua 25 de Abril - Lagos
+summary: '[nome] — Videovigilância - Instalações -[morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA MANUELA SEABRA DA SILVA COUTINHO RATO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 10598/08
 AUTORIZAÇÃON.° 3147 /2012
 I. O Pedido
-Maria Manuela Seabra da Silva Coutinho Rato veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua 25 de Abril, n.º9 em Lagos.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 4 câmaras que abrangem as zonas de atendimento, áreas com exposição de produtos e atendimento nocturno.
 II. Análise
@@ -106,7 +106,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.° 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Manuela Seabra da Silva Coutinho Rato 2. Finalidade - Protecção de pessoas e bens 2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens 2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

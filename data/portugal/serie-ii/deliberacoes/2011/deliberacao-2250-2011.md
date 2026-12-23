@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,45 +106,45 @@ Assim, de harmonia com o disposto no n.º 4 do artigo 92.º do RJIES, no n.º 6 
 
 1 - O Conselho de Gestão desta Universidade subdelega, nos termos do n.º 2 do referido despacho, sem prejuízo dos poderes de avocação e revogação e sem possibilidade de subdelegação, nos Directores das Unidades Orgânicas de Ensino e Investigação desta Universidade seguidamente indicados, a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos actos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam asseguradas a prévia cabimentação e cabimentação orçamentais:
 
-Prof. Doutor Carlos Alberto Diogo Soares Borrego, Director do Departamento de Ambiente e Ordenamento;
+Prof. [nome], Director do Departamento de Ambiente e Ordenamento;
 
-Prof. Doutor Amadeu Mortágua Velho da Maia Soares, Director do Departamento de Biologia;
+Prof. [nome], Director do Departamento de Biologia;
 
-Prof. Doutor Rui Armando Gomes Santiago, Director do Departamento de Ciências Sociais, Políticas e do Território;
+Prof. [nome], Director do Departamento de Ciências Sociais, Políticas e do Território;
 
-Prof. Doutor António José Vassalo Neves Lourenço, Director do Departamento de Comunicação e Arte;
+Prof. [nome], Director do Departamento de Comunicação e Arte;
 
-Prof. Doutor Joaquim José Borges Gouveia, Director do Departamento de Economia, Gestão e Engenharia Industrial;
+Prof. [nome], Director do Departamento de Economia, Gestão e Engenharia Industrial;
 
-Prof. Doutor António Augusto de Freitas Gonçalves Moreira, Director do Departamento de Educação;
+Prof. [nome], Director do Departamento de Educação;
 
-Prof. Doutor Joaquim Arnaldo Carvalho Martins, Director do Departamento de Electrónica, Telecomunicações e Informática;
+Prof. [nome], Director do Departamento de Electrónica, Telecomunicações e Informática;
 
-Prof. Doutor Mário Guerreiro Silva Ferreira, Director do Departamento de Engenharia Cerâmica e do Vidro;
+Prof. [nome], Director do Departamento de Engenharia Cerâmica e do Vidro;
 
-Prof. Doutor Paulo Barreto Cachim, Director do Departamento de Engenharia Civil;
+Prof. [nome], Director do Departamento de Engenharia Civil;
 
-Prof. Doutor António Carlos Mendes de Sousa, Director do Departamento de Engenharia Mecânica;
+Prof. [nome], Director do Departamento de Engenharia Mecânica;
 
-Prof. Doutor António Luís Campos de Sousa Ferreira, Director do Departamento de Física;
+Prof. [nome], Director do Departamento de Física;
 
-Prof. Doutor Fernando Joaquim Fernandes Tavares Rocha, Director do Departamento de Geociências;
+Prof. [nome], Director do Departamento de Geociências;
 
-Prof. Doutor Carlos Manuel Ferreira Morais, Departamento de Línguas e Culturas;
+Prof. [nome], Departamento de Línguas e Culturas;
 
-Prof. Doutor João Manuel da Silva Santos, Departamento de Matemática;
+Prof. [nome], Departamento de Matemática;
 
-Prof. Doutor Augusto Costa Tomé, Departamento de Química;
+Prof. [nome], Departamento de Química;
 
-Prof. Doutor José Martinho Marques de Oliveira, Director da Escola Superior de Design, Gestão e Tecnologia de Produção Aveiro-Norte;
+Prof. [nome], Director da Escola Superior de Design, Gestão e Tecnologia de Produção Aveiro-Norte;
 
-Prof. Doutor Francisco Manuel Lemos Amado, Director da Escola Superior de Saúde de Aveiro;
+Prof. [nome], Director da Escola Superior de Saúde de Aveiro;
 
-Prof. Doutor João Gonçalo Gomes de Paiva Dias, Director da Escola Superior de Tecnologia e Gestão de Águeda;
+Prof. [nome], Director da Escola Superior de Tecnologia e Gestão de Águeda;
 
-Prof. Doutora Maria Cristina Souto de Miranda, Director do Instituto Superior de Contabilidade e Administração de Aveiro;
+Prof. [nome], Director do Instituto Superior de Contabilidade e Administração de Aveiro;
 
-Prof. Doutor Nelson Fernando Pacheco da Rocha, Responsável da Secção Autónoma de Ciências da Saúde:
+Prof. [nome], Responsável da Secção Autónoma de Ciências da Saúde:
 
 a) Autorizar, cumpridos os pressupostos e regras legais, a contratação, o procedimento, a adjudicação e as despesas inerentes a locação e aquisição de bens móveis e serviços, com excepção para a prática dos actos relativos a celebração do contrato, cujo valor global dos mesmos seja inferior a (euro) 50 000;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter saído com inexatidão a [Deliberação n.º 947/2023](https://diariodar
 
 «Referência A - enfermeiro gestor - serviços da área de saúde comunitária:
 
-7.º João Domingues da Silva Carvalhido - classificação de 12,05 (doze vírgula zero cinco valores);»
+7.º [nome] - classificação de 12,05 (doze vírgula zero cinco valores);»
 
 deve ler-se:
 
 «Referência A - enfermeiro gestor - serviços da área de saúde comunitária:
 
-7.º João Domingos da Silva Carvalhido - classificação de 12,05 (doze vírgula zero cinco valores);»
+7.º [nome] - classificação de 12,05 (doze vírgula zero cinco valores);»
 
 29 de setembro de 2023. - O Presidente do Conselho de Administração, Dr. António Franklim Ribeiro Ramos.
 

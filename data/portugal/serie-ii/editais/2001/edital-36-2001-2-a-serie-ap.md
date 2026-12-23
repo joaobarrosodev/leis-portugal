@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -721,7 +723,7 @@ XX - Edifício:
 
 01 - Paços do Concelho;
 
-02 - Bento Carqueja;
+02 - [nome];
 
 03 - Casa do Colégio;
 
@@ -1025,6 +1027,6 @@ ZZ - Nome da escola (caso seja jardim-de-infância, deve ser identificado - J. I
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/01/025011000/0005900074.pdf)
 
-## ANEXO XXIII — MAPA DE REINTEGRAÇÃOES E AMORTIZAÇÃOES
+## ANEXO XXIII — MAPA DE [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/01/025011000/0005900074.pdf)

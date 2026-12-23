@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2417987:por
 title: Portaria n.º 949/2009
 short_title: null
-summary: Promoção ao posto de TEN do ALF ENGAER 130798-D Marco Paulo Silva Maia Coelho
+summary: Promoção ao posto de TEN do ALF ENGAER [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Quadro de Oficiais ENGAER
 
 Tenente, o:
 
-ALF ENGAER 130798 D Marco Paulo Silva Maia Coelho DE
+ALF ENGAER [número] D [nome] DE
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2008.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do D. L. n.º 328/99, de 18 de Agosto.
 
-13 de Março de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+13 de Março de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202390401

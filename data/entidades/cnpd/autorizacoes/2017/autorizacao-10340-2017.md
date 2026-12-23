@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:110118
 title: Autorização da CNPD n.º 10340/2017
 short_title: null
-summary: 'Sandra Isabel da Cruz Caixeirinho — Finalidade Relatório de Atividade Profissional que inclui um estudo de caso,
-  realizado no âmbito do Mestrado em Psicologia Clínica e da Saúde na Universidade do Algarve. Título: Perspetiva Integrativa
-  - Proposta de Intervenção no âmbito dos comportamentos…'
+summary: '[nome] — Finalidade Relatório de Atividade Profissional que inclui um estudo de caso, realizado no âmbito do Mestrado
+  em Psicologia Clínica e da Saúde na Universidade do Algarve. Título: Perspetiva Integrativa - Proposta de Intervenção no
+  âmbito dos comportamentos…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sandra Isabel da Cruz Caixeirinho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N. 10340/2017
 I. Pedido
-Sandra Isabel da Cruz Caixeirinho, no âmbito de Mestrado em Psicologia Clínica e da Saúde da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve, notificou à
+[nome], no âmbito de Mestrado em Psicologia Clínica e da Saúde da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Perspetiva Integrativa: proposta de intervenção no âmbito dos comportamentos aditivos - Relatório de Atividade Profissional".
 Trata-se de estudo de caso integrado no Relatório de Atividade Profissional no âmbito de
 Mestrado, através do qual a responsável pretende propor uma perspetiva de intervenção na área dos comportamentos aditivos que integra os diversos modelos teóricos existentes.
@@ -119,7 +119,7 @@ Ao recolher os dados, a Responsável não pode registar a identidade do particip
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea a) da LPDP), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e não é excessiva.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Sandra Isabel da Cruz Caixeirinho;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Perspetiva Integrativa: proposta de intervenção no âmbito dos comportamentos aditivos - Relatório de Atividade Profissional";
 Categorias de Dados pessoais tratados: dados biográficos; história clínica: resultados da avaliação psicológica; plano de tratamentos, curso e resultado da intervenção psicoterapêutica
 Entidades a quem podem ser comunicados: Não há.

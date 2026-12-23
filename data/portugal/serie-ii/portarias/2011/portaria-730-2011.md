@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ Situação de reserva:
 
 Nos termos da alínea c) do n.º 1 do artigo 152.º do EMFAR, conjugado com o n.º 5 do artigo 3.º do Decreto-Lei n.º 166/05, de 23 de Setembro, devendo ser considerados nesta situação na data que para cada um se indica:
 
-COR CAV NIM 13555683, Paulo Renato de Morais Rogado Serra - 1 de Julho de 2011.
+COR CAV NIM [número], [nome] - 1 de Julho de 2011.
 
-MAJ SGE NIM 09656679, João Martins da Silva - 1 de Julho de 2011.
+MAJ SGE NIM [número], [nome] - 1 de Julho de 2011.
 
-14 de Setembro de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, Henrique Augusto Fernandes de Melo Gomes, major-general.
+14 de Setembro de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, [nome], major-general.
 
 205158301

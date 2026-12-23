@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -381,7 +383,7 @@ d) Quando um licitante, que não seja vencedor e efectue cancelamentos de melhor
 
 1 - Os interessados podem solicitar, dentro do prazo de entrega das candidaturas e até ao sexto dia após o início desse prazo, esclarecimentos sobre quaisquer dúvidas surgidas na interpretação de quaisquer documentos conformadores do processo de leilão.
 
-2 - Os pedidos de esclarecimento devem ser apresentados no serviço de atendimento ao público da sede do ICP-ANACOM, nos dias úteis entre as 9 e as 16 horas, por escrito, contra recibo comprovativo da entrega, ou preferencialmente por via electrónica, para o endereço leilao-multifaixa@anacom.pt, em qualquer dos casos dirigidos ao Presidente do CA.
+2 - Os pedidos de esclarecimento devem ser apresentados no serviço de atendimento ao público da sede do ICP-ANACOM, nos dias úteis entre as 9 e as 16 horas, por escrito, contra recibo comprovativo da entrega, ou preferencialmente por via electrónica, para o endereço [número], em qualquer dos casos dirigidos ao Presidente do CA.
 
 3 - Os esclarecimentos são prestados pelo CA por via electrónica no prazo máximo de 2 dias após a data de recepção referida no número anterior.
 
@@ -963,9 +965,9 @@ O último bloco de 5 MHz do segundo lote de 25 MHz;
 
 Para: ICP - Autoridade Nacional de Comunicações (ICP-ANACOM)
 
-Avenida José Malhoa, n.º 12
+Avenida [morada]
 
-1099-017 Lisboa
+[morada] Lisboa
 
 Garantia número [a preencher pelo Banco]
 
@@ -991,9 +993,9 @@ Modelo 2 de Garantia Bancária
 
 Para: ICP - Autoridade Nacional de Comunicações (ICP-ANACOM)
 
-Avenida José Malhoa, n.º 12
+Avenida [morada]
 
-1099-017 Lisboa
+[morada] Lisboa
 
 Garantia número [a preencher pelo Banco]
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:880804:por
 title: Portaria n.º 455/2013
 short_title: null
-summary: Promoção ao posto imediato do TCOR PA Henrique Grossinho
+summary: Promoção ao posto imediato do TCOR PA [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais PA
 
 Coronel:
 
-TCOR PA ADCN 032098-H Henrique Augusto Dias Grossinho EMGFA
+TCOR PA ADCN [número] [nome]
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do COR PA 032139-H Fernando Marques do Nascimento Rijo, ocorrida em 10 de dezembro de 2012. Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do COR PA [número] [nome], ocorrida em 10 de dezembro de 2012. Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR.
 
 Conta a antiguidade desde 10 de dezembro de 2012.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,13 +116,13 @@ validation:
 
 Regulamento do Diploma, Suplemento ao Diploma e Carta de Curso
 
-Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do artigo n.º 140.º n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do artigo n.º 49.º do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, ouvido o Conselho Técnico-Científico, em 04.10.2018, que deu parecer favorável, é aprovado o presente Regulamento pelo Diretor da Escola em 09.10.2018, vem a Associação de Jardins-Escolas João de Deus, Entidade Instituidora da Escola Superior de Educação João de Deus, promover a publicação na 2.ª série do Diário da República, do Regulamento do Diploma, Suplemento ao Diploma e Carta de Curso, da Escola Superior de Educação João de Deus.
+Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do artigo n.º 140.º n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do artigo n.º 49.º do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, ouvido o Conselho Técnico-Científico, em 04.10.2018, que deu parecer favorável, é aprovado o presente Regulamento pelo Diretor da Escola em 09.10.2018, vem a Associação de Jardins-Escolas [nome], Entidade Instituidora da Escola Superior de Educação [nome], promover a publicação na 2.ª série do Diário da República, do Regulamento do Diploma, Suplemento ao Diploma e Carta de Curso, da Escola Superior de Educação [nome].
 
 21 de dezembro de 2018. - O Presidente da Direção, António de Deus Ramos Ponces de Carvalho.
 
 ###### Artigo 1.º — Âmbito de Aplicação
 
-O presente regulamento aplica-se aos graus e diplomas conferidos pela Escola Superior de Educação João de Deus (ESEJD).
+O presente regulamento aplica-se aos graus e diplomas conferidos pela Escola Superior de Educação [nome] (ESEJD).
 
 ###### Artigo 2.º — Registo
 
@@ -220,6 +222,6 @@ Compete ao Diretor integrar eventuais lacunas relacionadas com a emissão de dip
 
 ###### Artigo 11.º — Entrada em vigor
 
-Este regulamento entra em vigor a partir do ano letivo de 2018/2019 após a sua aprovação pelo órgão competente de acordo com os Estatutos da Escola Superior de Educação João de Deus e devida publicitação.
+Este regulamento entra em vigor a partir do ano letivo de 2018/2019 após a sua aprovação pelo órgão competente de acordo com os Estatutos da Escola Superior de Educação [nome] e devida publicitação.
 
 311939744

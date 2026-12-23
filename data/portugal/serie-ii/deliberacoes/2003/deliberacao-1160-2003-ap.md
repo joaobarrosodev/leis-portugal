@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1160/2003 - AP
 
-Deliberação n.º 1160/2003 - AP. - Por deliberação de 16 de Julho de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso da competência subdelegada, foi autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a Málaga Suely Maciel dos Santos, enfermeira graduada, do Centro de Saúde da Amora, com efeitos a 24 de Julho de 2003. (Não carece de fiscalização prévia.)
+Deliberação n.º 1160/2003 - AP. - Por deliberação de 16 de Julho de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso da competência subdelegada, foi autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a [nome], enfermeira graduada, do Centro de Saúde da Amora, com efeitos a 24 de Julho de 2003. (Não carece de fiscalização prévia.)
 
 8 de Agosto de 2003. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Edital n.º 1455/2024, no Diário da República, 2.ª série, n.º 189, de 30 de setembro de 2024, retifica-se que onde se lê:
 
-«Doutor Rui Pedro Costa Lopes, Investigador Principal do Instituto de Ciências Sociais da Universidade de Lisboa»
+«Doutor [nome], Investigador Principal do Instituto de Ciências Sociais da Universidade de Lisboa»
 
 deve ler-se:
 
-«Doutor Rui Costa Lopes, Investigador Principal do Instituto de Ciências Sociais da Universidade de Lisboa»
+«Doutor [nome], Investigador Principal do Instituto de Ciências Sociais da Universidade de Lisboa»
 
 18 de março de 2025. - O Diretor, Prof. Doutor Telmo Mourinho Baptista.
 

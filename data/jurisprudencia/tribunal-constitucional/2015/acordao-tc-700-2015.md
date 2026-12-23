@@ -91,25 +91,25 @@ Finda a apreciação, foi pela Excelentíssima Juíza Conselheira Vice-President
 
 1. Foram sucessivamente apresentadas no Tribunal Constitucional as candidaturas a Presidente da República, com vista à eleição a realizar na data supra mencionada, dos seguintes cidadãos:
 
-a) – PAULO ALEXANDRE BATISTA TEIXEIRA DE MORAIS, com 52 anos, nascido a 22 de dezembro de 1963, portador do cartão de cidadão n.º 5947409 2ZZ4, filho de Casimiro Teixeira de Morais e de Maria Teresa Morais Batista, natural de Viana do Castelo, casado e residente na Alameda Eça de Queirós, n.º 350, 7.º andar, habitação 1, Porto;
+a) – PAULO ALEXANDRE BATISTA TEIXEIRA DE MORAIS, com 52 anos, nascido a [data], portador do cartão de cidadão n.º [número], filho de Casimiro Teixeira de Morais e de Maria Teresa Morais Batista, natural de Viana do Castelo, casado e residente na [morada];
 
-b) – EDGAR FREITAS GOMES DA SILVA, com 53 anos, nascido a 25 de setembro de 1962, portador do cartão de cidadão n.º 5311655 0ZZ8, filho de Mário Paulo Gomes da Silva e de Maria José Abreu de Freitas da Silva, natural de São Martinho, Funchal, casado e residente na Rua Sidónio Pais, Bloco D, 3.º B, edifício Sidónio Pais, Funchal;
+b) – EDGAR FREITAS GOMES DA SILVA, com 53 anos, nascido a [data], portador do cartão de cidadão n.º [número], filho de Mário Paulo Gomes da Silva e de Maria José Abreu de Freitas da Silva, natural de São Martinho, Funchal, casado e residente na [morada];
 
-c) – HENRIQUE JOSÉ DE SOUSA NETO, com 79 anos, nascido a 27 de abril de 1936, portador do cartão de cidadão n.º 1131730 2ZZ9, filho de José da Silva Neto e de Virgínia de Sousa Neto, natural de Santa Maria Maior, Lisboa, casado e residente na Rua do Carmo, n.º 15, 5.º Dt.º, Lisboa;
+c) – HENRIQUE JOSÉ DE SOUSA NETO, com 79 anos, nascido a [data], portador do cartão de cidadão n.º [número], filho de José da Silva Neto e de Virgínia de Sousa Neto, natural de Santa Maria Maior, Lisboa, casado e residente na [morada];
 
-d) – “MARISA ISABEL DOS SANTOS MATIAS, com 39 anos, nascida a 20 de fevereiro de 1976, portadora do cartão de cidadão n.º 10771054 4ZY7, filha de Agostinho Loureiro Matias e Maria Irene China dos Santos Matias, natural da Sé Nova, Coimbra, casada e residente na Rua José Pinto Loureiro, 16, r/c, Coimbra”;
+d) – “MARISA ISABEL DOS SANTOS MATIAS, com 39 anos, nascida a [data], portadora do cartão de cidadão n.º [número], filha de Agostinho Loureiro Matias e Maria Irene China dos Santos Matias, natural da Sé Nova, Coimbra, casada e residente na [morada]”;
 
-e) – MARIA DE BELÉM ROSEIRA MARTINS COELHO HENRIQUES DE PINA, com 66 anos, nascida a 28 de julho 1949, portadora do cartão de cidadão n.º 985540 8ZY8, filha de José Martins Coelho e de Maria Antonieta Roseira Dias, natural de Covas do Douro, Sabrosa, casada e residente na Estrada do Rodízio, 117, 2705-341 Colares;
+e) – MARIA DE BELÉM ROSEIRA MARTINS COELHO HENRIQUES DE PINA, com 66 anos, nascida a [data], portadora do cartão de cidadão n.º [número], filha de José Martins Coelho e de Maria Antonieta Roseira Dias, natural de Covas do Douro, Sabrosa, casada e residente na [morada];
 
-f) – ANTÓNIO MANUEL SEIXAS SAMPAIO DA NÓVOA, com 61 anos, nascido a 12 de dezembro de 1954, portador do cartão de cidadão n.º 2991111 7ZYS, filho de Alberto Manuel de Sequeira Leal Sampaio da Nóvoa e de Saladina do Faro Fernandes Seixas Sampaio da Nóvoa, natural de Valença, casado e residente na Alameda Conde Oeiras, n.º 16, em Oeiras;
+f) – ANTÓNIO MANUEL SEIXAS SAMPAIO DA NÓVOA, com 61 anos, nascido a [data], portador do cartão de cidadão n.º [número]ZYS, filho de Alberto Manuel de Sequeira Leal Sampaio da Nóvoa e de Saladina do Faro Fernandes Seixas Sampaio da Nóvoa, natural de Valença, casado e residente na [morada];
 
-g) – JORGE MANUEL PAIS SEARA RODRIGUES SEQUEIRA, com 49 anos, nascido a 21 de janeiro de 1966, portador do cartão de cidadão n.º 7273599 6ZZ4, filho de José Júlio Seara Rodrigues Sequeira e de Maria Esmeralda Pais Sequeira, natural de Tabuaço, Viseu, casado e residente Rua O Primeiro de Janeiro, n.º 402, apartamento 517, Porto;
+g) – JORGE MANUEL PAIS SEARA RODRIGUES SEQUEIRA, com 49 anos, nascido a [data], portador do cartão de cidadão n.º [número], filho de José Júlio Seara Rodrigues Sequeira e de Maria Esmeralda Pais Sequeira, natural de Tabuaço, Viseu, casado e residente [morada];
 
-h) – CÂNDIDO MANUEL PEREIRA MONTEIRO FERREIRA, com 66 anos, nascido a 7 de abril de 1949, portador do cartão de cidadão n.º 7743290 8ZZ4, filho de Cândido Monteiro Ferreira e de Fernanda Dinis Pereira, natural de Febres, Cantanhede, casado e residente na Rua da Barreta, lote 12, Pousos, Leiria;
+h) – CÂNDIDO MANUEL PEREIRA MONTEIRO FERREIRA, com 66 anos, nascido a [data], portador do cartão de cidadão n.º [número], filho de Cândido Monteiro Ferreira e de Fernanda Dinis Pereira, natural de Febres, Cantanhede, casado e residente na [morada];
 
-i) – VITORINO FRANCISCO DA ROCHA E SILVA, com 44 anos, nascido a 19 de abril de 1971, portador do cartão de cidadão n.º 9607843 0ZX2, filho de António da Silva da Rocha e de Gertrudes Rosa da Rocha, natural de Rans, Penafiel, casado e residente na Travessa do Bairro Novo, Aldeamento Coração de Rans, n.º 60, Rans;
+i) – VITORINO FRANCISCO DA ROCHA E SILVA, com 44 anos, nascido a [data], portador do cartão de cidadão n.º [número], filho de António da Silva da Rocha e de Gertrudes Rosa da Rocha, natural de Rans, Penafiel, casado e residente na [morada];
 
-j) – MARCELO NUNO DUARTE REBELO DE SOUSA, com 67 anos, nascido a 12 de dezembro de 1948, portador do bilhete de identidade com o número de identificação civil 306062 4, emitido a 17 de janeiro de 2006 pelo Arquivo de Identificação de Lisboa, filho de Baltazar Leite Rebelo de Sousa e de Maria das Neves Fernandes Duarte Rebelo de Sousa, natural de São Sebastião da Pedreira, Lisboa, divorciado e residente em Rua Conde Ferreira, n.º 169, Cascais.
+j) – MARCELO NUNO DUARTE REBELO DE SOUSA, com 67 anos, nascido a [data], portador do bilhete de identidade com o número de identificação civil 306062 4, emitido a 17 de janeiro de 2006 pelo Arquivo de Identificação de Lisboa, filho de Baltazar Leite Rebelo de Sousa e de Maria das Neves Fernandes Duarte Rebelo de Sousa, natural de São Sebastião da Pedreira, Lisboa, divorciado e residente em [morada].
 
 2. Examinados os diferentes processos e atenta a informação prestada nos autos pela secretaria relativamente ao número de proponentes de cada candidatura e à observância do disposto nos artigos 15.º e seguintes do Decreto-Lei n.º 319-A/76, de 19 de maio, na redação atualmente em vigor, verificou o Tribunal o seguinte:
 

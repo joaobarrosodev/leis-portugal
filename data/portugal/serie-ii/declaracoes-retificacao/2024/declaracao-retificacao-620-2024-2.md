@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:877061188:por
 title: Declaração de Retificação n.º 620/2024/2
 short_title: null
-summary: Retifica o Despacho n.º 7640/2024, que designa Ricardo José Petronilha Rianço.
+summary: Retifica o Despacho n.º 7640/2024, que designa [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

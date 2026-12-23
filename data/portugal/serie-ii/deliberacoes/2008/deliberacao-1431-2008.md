@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Nomeados definitivamente, procedente de concurso, na categoria de Enfermeiro Esp
 
 Pessoal pertencente ao quadro de pessoal deste Hospital:
 
-Fátima Cristina dos Santos da Cruz, Escalão 2, índice 160.
+[nome], Escalão 2, índice 160.
 
-Luís Filipe dos Santos Barroca, escalão1, índice 153.
+[nome], escalão1, índice 153.
 
 Os mesmos consideram-se exonerados da anterior categoria à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 

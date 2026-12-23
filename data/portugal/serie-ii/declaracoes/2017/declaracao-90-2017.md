@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ validation:
 
 # Declaração n.º 90/2017
 
-Juiz de Paz, Dr. António dos Santos Carreiro, nomeado para proceder a atos inspetivos durante todo o ano de 2018, conforme [Deliberação n.º 47/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/47-2017-105750577), de 9 de novembro de 2017, do Conselho dos Julgados de Paz, com efeitos desde o início até ao final de 2018, nos termos do artigo 65.º n.º 4 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07.
+Juiz de Paz, Dr. [nome], nomeado para proceder a atos inspetivos durante todo o ano de 2018, conforme [Deliberação n.º 47/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/47-2017-105750577), de 9 de novembro de 2017, do Conselho dos Julgados de Paz, com efeitos desde o início até ao final de 2018, nos termos do artigo 65.º n.º 4 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07.
 
-14 de novembro de 2017. - O Presidente do Conselho dos Julgados de Paz, J. O. Cardona Ferreira, Juiz Conselheiro.
+14 de novembro de 2017. - O Presidente do Conselho dos Julgados de Paz, [nome], Juiz Conselheiro.
 
 310924627

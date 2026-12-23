@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Deliberação n.º 1567/2001 - AP. - Por deliberação de 27 de Junho de 2001 do conselho de administração da Administração Regional de Saúde do Centro, foi autorizado o regime de horário acrescido, pelo período de três meses, com início em 1 de Julho de 2001, aos profissionais a seguir designados do Centro de Saúde de Fernão de Magalhães:
 
-Delzira Borges Santos Marques.
+[nome].
 
-Maria Anália Batista Fernandes Abrantes.
+[nome].
 
-Henrique Mendes Silva Tinoco.
+[nome].
 
-Maria Ascenção de Oliveira Fernandes Matias.
+[nome].
 
-Maria Helena Mendes Lucas Januário.
+[nome].
 
-Maria Raquel Fonseca Campos Rodrigues.
+[nome].
 
-João Lucas Lopes Catulo.
+[nome].
 
-Monika Luthe Moreira Gandarez.
+[nome].
 
-Rosa maria Jesus Gonçalves Rocha.
+Rosa maria [nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

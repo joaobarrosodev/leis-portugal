@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:860450438:por
 title: Deliberação n.º 460/2024
 short_title: null
-summary: Nomeação do licenciado António Manuel d’Almeida Pereira, em regime de substituição, como coordenador da Unidade de
-  Apoio à Gestão das Lojas AIMA Sul e Ilhas VI.
+summary: Nomeação do licenciado [nome], em regime de substituição, como coordenador da Unidade de Apoio à Gestão das Lojas
+  AIMA Sul e Ilhas VI.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação do licenciado António Manuel d’Almeida Pereira, em regime de substituição, como Coordenador da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas VI (UAGLASI VI), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas, do Departamento de Acesso Omnicanal da AIMA, I. P.
+1 - Proceder à nomeação do licenciado [nome], em regime de substituição, como Coordenador da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas VI (UAGLASI VI), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas, do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, ao Coordenador da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas VI (UAGLASI VI), o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,56 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota Curricular
 
-I - Dados Pessoais
-
-Nome: António Manuel d’Almeida Pereira
-
-Data de nascimento: 25 de dezembro de 1958
-
-II - Habilitações académicas
-
-Licenciatura em Direito - Ciências Jurídicas (30/07/1990)
-
-Curso de Especialização em Direito do Ambiente
-
-Pós-Graduação em Direito do Ambiente
-
-Doutorando em Direitos Penal e Processual Penal
-
-III - Experiência profissional
-
-Técnico Superior da carreira geral técnica superior, em regime de contrato de trabalho em funções públicas por tempo indeterminado desde 15 de outubro de 2005 no Serviço de Estrangeiros, atualmente na Agência para a Integração, Migrações e Asilo - AIMA, I. P.
-
-Docente Convidado da Universidade dos Açores do Departamento de Economia e Gestão e do Departamento de História, Filosofia e Ciências Sociais, de 2006 a 2012.
-
-Docente Convidado da Universidade Lusófona, no Departamento de Direito em 1997/1998
-
-Formador do Curso de Empreendedorismo: Direito das Empresas, do Centro de Empreendedorismo da Universidade dos Açores
-
-Técnico Superior da Direção Regional dos Assuntos Europeus, da Secretaria Regional da Presidência para as Finanças e Planeamento dos Açores
-
-Representante do Ministério Público, não magistrado, na comarca de Trancoso, distrito da Guarda.
-
-IV - Formação profissional
-
-Cursos de formação profissional em diversas áreas, destacando-se:
-
-Curso de Formação Avançada sobre “Imigração, Integração e Direitos Humanos” do Observatório Permanente da Justiça Portuguesa do Centro de Estudos Sociais da Universidade de Coimbra
-
-“Congresso das Migrações” da Federação Internacional de Direitos Humanos
-
-V Curso Intensivo de Segurança e Defesa do Instituto de Defesa Nacional - CISEDE 2018
-
-Métodos de Análise de Documentos de Identidade, Viagem e Residência, organizado pelo Instituto Diplomático - Centro de Formação do Ministério de Negócios Estrangeiros
-
-Curso de Formação Pedagógica Inicial de Formadores, organizado pela Associação dos Jovens Empresários dos Açores
-
-Métodos de Análise de Documentos de Identidade, Viagem e Residência, organizado pelo Instituto Diplomático - Centro de Formação do Ministério de Negócios Estrangeiros
-
-“Lei Geral do Trabalho em Funções Publicas” na Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas, Instituto Nacional da Administração - INA
-
-“Novo Código do Procedimento Administrativo” na Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas, Instituto Nacional da Administração - INA
-
-“Gestão de Equipas” no âmbito das Formações Modulares Certificadas ministrado através do Instituto do Emprego e Formação Profissional, I. P.
+[…]
 
 317526419

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1499/2003 - AP. - Por deliberação dos conselhos de administração da Administração Regional de Saúde do Centro e da Administração Regional de Saúde do Norte, respectivamente de 15 de Setembro e de 9 de Outubro de 2003:
 
-Maria José Gomes Matias Martins, enfermeira - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Saúde da Guarda, Centro de Saúde de Pinhel, para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Mondim de Basto.
+[nome], enfermeira - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Saúde da Guarda, Centro de Saúde de Pinhel, para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Mondim de Basto.
 
 15 de Outubro de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Tereza Sanches Pinto.

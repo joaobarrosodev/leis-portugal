@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -588,7 +590,7 @@ d) Mercado de Numismática, Filatelia e Colecionismo realiza-se nas arcadas da P
 
 e) A Feira de Campanhã realiza-se em Campanhã, com vinte e cinco lugares, aos domingos, entre as 08:00 horas e as 12:30 horas;
 
-f) Mercado de Artesanato da Batalha realiza-se no Largo de Santo Ildefonso, na União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, com dez lugares, de segunda-feira a sábado, entre as 10:00 horas e as 18:00 horas (outubro a março) e entre as 10:00 horas e as 20:00 horas (abril a setembro);
+f) Mercado de Artesanato [nome] realiza-se no Largo de Santo Ildefonso, na União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, com dez lugares, de segunda-feira a sábado, entre as 10:00 horas e as 18:00 horas (outubro a março) e entre as 10:00 horas e as 20:00 horas (abril a setembro);
 
 g) A Feira da Pasteleira realiza-se na Rua de Afonso Paiva, com vinte lugares, aos domingos, entre as 08:00 horas e as 12:30 horas.
 
@@ -626,7 +628,7 @@ d) Mercado de Numismática, Filatelia e Colecionismo: moedas, selos e outros art
 
 e) Feira de Campanhã: produtos alimentares; têxteis e vestuário;
 
-f) Mercado de Artesanato da Batalha: artesanato;
+f) Mercado de Artesanato [nome]: artesanato;
 
 g) Feira da Pasteleira: produtos alimentares; têxteis, vestuário e calçado;
 
@@ -654,7 +656,7 @@ iii) Estar registado como operador comercial na Direção Geral de Alimentação
 
 iv) Ser agente económico com estabelecimento de comércio de animais de companhia, devidamente legalizado;
 
-b) No Mercado de Artesanato da Batalha cada ocupante terá de possuir carta de unidade produtiva artesanal.
+b) No Mercado de Artesanato [nome] cada ocupante terá de possuir carta de unidade produtiva artesanal.
 
 ###### Artigo D-4/14.º-S — Disposições específicas na Feira dos Passarinhos
 
@@ -706,7 +708,7 @@ b) Praça da República;
 
 c) Praça Dr. Francisco Sá Carneiro;
 
-d) Jardim do Passeio Alegre;
+d) Jardim do [nome];
 
 e) Pérgula do Molhe;
 
@@ -716,7 +718,7 @@ g) Praça da Batalha;
 
 h) Avenida Dom Afonso Henriques;
 
-i) Jardim de S. Lázaro;
+i) Jardim de [nome];
 
 j) Largo do Redondelo.
 
@@ -924,7 +926,7 @@ f) O Regulamento Municipal da Feira da Vandoma, publicado no Diário da Repúbli
 
 g) O Regulamento Municipal da Feira de Numismática, Filatelia e Colecionismo, publicado no Diário da República, n.º 4, 2.ª série, de 7 de janeiro de 2021;
 
-h) O Regulamento Municipal da Feira de Artesanato da Batalha, publicado no Diário da República, n.º 4, 2.ª série, de 7 de janeiro de 2021;
+h) O Regulamento Municipal da Feira de Artesanato [nome], publicado no Diário da República, n.º 4, 2.ª série, de 7 de janeiro de 2021;
 
 i) O Regulamento Municipal da Feira da Pasteleira, publicado no Diário da República, n.º 13, 2.ª série, de 19 de janeiro de 2022;
 
@@ -1348,7 +1350,7 @@ d) Mercado de Numismática, Filatelia e Colecionismo realiza-se nas arcadas da P
 
 e) A Feira de Campanhã realiza-se em Campanhã, com vinte e cinco lugares, aos domingos, entre as 08:00 horas e as 12:30 horas;
 
-f) Mercado de Artesanato da Batalha realiza-se no Largo de Santo Ildefonso, na União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, com dez lugares, de segunda-feira a sábado, entre as 10:00 horas e as 18:00 horas (outubro a março) e entre as 10:00 horas e as 20:00 horas (abril a setembro);
+f) Mercado de Artesanato [nome] realiza-se no Largo de Santo Ildefonso, na União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, com dez lugares, de segunda-feira a sábado, entre as 10:00 horas e as 18:00 horas (outubro a março) e entre as 10:00 horas e as 20:00 horas (abril a setembro);
 
 g) A Feira da Pasteleira realiza-se na Rua de Afonso Paiva, com vinte lugares, aos domingos, entre as 08:00 horas e as 12:30 horas;
 
@@ -1386,7 +1388,7 @@ d) Mercado de Numismática, Filatelia e Colecionismo: moedas, selos e outros art
 
 e) Feira de Campanhã: produtos alimentares; têxteis e vestuário;
 
-f) Mercado de Artesanato da Batalha: artesanato;
+f) Mercado de Artesanato [nome]: artesanato;
 
 g) Feira da Pasteleira: produtos alimentares; têxteis, vestuário e calçado;
 
@@ -1414,7 +1416,7 @@ iii) Estar registado como operador comercial na Direção Geral de Alimentação
 
 iv) Ser agente económico com estabelecimento de comércio de animais de companhia, devidamente legalizado;
 
-b) No Mercado de Artesanato da Batalha cada ocupante terá de possuir carta de unidade produtiva artesanal.
+b) No Mercado de Artesanato [nome] cada ocupante terá de possuir carta de unidade produtiva artesanal.
 
 ###### Artigo D-4/14.º-S — Disposições específicas na Feira dos Passarinhos
 
@@ -1474,7 +1476,7 @@ b) Praça da República;
 
 c) Praça Dr. Francisco Sá Carneiro;
 
-d) Jardim do Passeio Alegre;
+d) Jardim do [nome];
 
 e) Pérgula do Molhe;
 
@@ -1484,7 +1486,7 @@ g) Praça da Batalha;
 
 h) Avenida Dom Afonso Henriques;
 
-i) Jardim de S. Lázaro;
+i) Jardim de [nome];
 
 j) Largo do Redondelo.
 

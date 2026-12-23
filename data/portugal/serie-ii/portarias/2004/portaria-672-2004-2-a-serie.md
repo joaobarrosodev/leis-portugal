@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,16 +96,16 @@ Portugal, como membro fundador da NATO, com uma importante posição estratégic
 
 Para atingir este objectivo, foi necessário um trabalho aturado de persuasão no seio da NATO, bem como, a nível bilateral, junto de alguns dos aliados, onde naturalmente avultam os EUA.
 
-Portugal conseguiu, em condições negociais que exigiram experiência, inteligência e sentido do essencial, que a Aliança decidisse no sentido de que o novo Joint Headquarters Command ficasse sediado em Oeiras, que fosse mantido um comando de primeiro nível no território dos EUA, o Supreme Allied Command Transformation (SACT), e que simultaneamente se mantivesse em território nacional o Joint Analysis Lessons Learned Centre (JALLC). Portugal assegurou ainda uma ligação funcional do Combined Air Operations Centre (CAOC) nacional aos comandos aéreos da NATO, dentro da estrutura de forças.
+Portugal conseguiu, em condições negociais que exigiram experiência, inteligência e sentido do essencial, que a Aliança decidisse no sentido de que o novo Joint Headquarters Command ficasse sediado em Oeiras, que fosse mantido um comando de primeiro nível no território dos EUA, o Supreme Allied Command Transformation (SACT), e que simultaneamente se mantivesse em território nacional o Joint [nome] (JALLC). Portugal assegurou ainda uma ligação funcional do Combined Air Operations Centre (CAOC) nacional aos comandos aéreos da NATO, dentro da estrutura de forças.
 
 Ao conseguir atingir estes objectivos, em particular a manutenção no seu território de um comando de segundo nível, Portugal obteve um importante sucesso na sua política de segurança e defesa e da sua política externa.
 
-O almirante José Manuel Garcia Mendes Cabeçadas, na qualidade de Chefe do Estado-Maior-General das Forças Armadas, teve um papel de grande relevo não só como primeiro conselheiro para assuntos militares do Ministro da Defesa, contribuindo com a sua grande experiência e pensamento esclarecido para o esclarecimento da política nacional sobre esta matéria, como também como chefe militar, participando na condução deste delicado e complexo assunto, com orientações claras e precisas essenciais ao bom desempenho dos seus colaboradores.
+O almirante [nome], na qualidade de Chefe do Estado-Maior-General das Forças Armadas, teve um papel de grande relevo não só como primeiro conselheiro para assuntos militares do Ministro da Defesa, contribuindo com a sua grande experiência e pensamento esclarecido para o esclarecimento da política nacional sobre esta matéria, como também como chefe militar, participando na condução deste delicado e complexo assunto, com orientações claras e precisas essenciais ao bom desempenho dos seus colaboradores.
 
-A acção do almirante Mendes Cabeçadas foi também de grande importância ao emprestar o prestígio de que goza junto dos seus pares no Comité Militar da NATO, para esclarecer e defender, ao seu nível, os pontos de vista nacionais não só em relação ao grande objectivo que se pretendia alcançar mas também no esbater das dificuldades que ao longo do processo foram sendo levantadas e sempre removidas.
+A acção do almirante [nome] foi também de grande importância ao emprestar o prestígio de que goza junto dos seus pares no Comité Militar da NATO, para esclarecer e defender, ao seu nível, os pontos de vista nacionais não só em relação ao grande objectivo que se pretendia alcançar mas também no esbater das dificuldades que ao longo do processo foram sendo levantadas e sempre removidas.
 
-Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o almirante José Manuel Garcia Mendes Cabeçadas, pela forma exemplar como soube conduzir a vertente militar deste complexo processo negocial, evidenciando uma vez mais as elevadas qualidades que o guindaram ao mais elevado cargo da hierarquia militar, prestigiando desta forma Portugal, as Forças Armadas e a defesa nacional.
+Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o almirante [nome], pela forma exemplar como soube conduzir a vertente militar deste complexo processo negocial, evidenciando uma vez mais as elevadas qualidades que o guindaram ao mais elevado cargo da hierarquia militar, prestigiando desta forma Portugal, as Forças Armadas e a defesa nacional.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e da alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o almirante José Manuel Garcia Mendes Cabeçadas.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e da alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o almirante [nome].
 
 28 de Maio de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

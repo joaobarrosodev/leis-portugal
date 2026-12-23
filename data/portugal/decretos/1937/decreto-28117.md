@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28117-1937-433395
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28117-1937-433395
+  content_url: https://files.diariodarepublica.pt/1s/1937/10/25100/11251126.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:32:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e6e0b2516726a57b64528ee643437e3910fb66028e205eace76e7089bc0c27a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:32:04Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28117
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/10/25100/11251126.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/10/25100/11251126.pdf)
+
+Encontrando-se conelnidos todos os punções de garantia mandados adoptar pelo artigo 14.º do regulamento das contrastarias;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º À partir de 1 de Janeiro de 1938 o administrador da Casa da Moeda e Valores Selados mandará recolher todos os punções que, por fôrça do regulamento We eee e rt e ame em aprovado pelo decreto n.º 20:740, de 11 de Janeiro de 1932, deixaram de ter aplicação, não podendo ser utilizados depois daquele prazo. '
+
+Art. 2.º Para marcar as obras de ouro branco haverá em cada uma das contrastarias um punção especialmente destinado a êsse fim, o qual terá por simbolo uma formiga e deverá começar a ser utilizado na data fixada no artigo anterior.
+
+Art. 3.º Fica revogado o decreto n.º 22:091, de 10 de -Janeiro de 1933. '
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Outubro de 1937.— AxróxIO ÓsCAR DE Fragoso CARMONA — António de Oliveira Salazar.

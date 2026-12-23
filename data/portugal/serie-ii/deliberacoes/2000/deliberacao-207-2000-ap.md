@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 207/2000 - AP. - Por deliberação do conselho de administração de 30 de Dezembro de 1999:
 
-Maria Filomena da Gama Bronze Alves de Sousa, Maria do Carmo Cacela Marcelino Duarte Silva Cortez e Susana Paula Pinto Coutinho, assistentes eventuais de ginecologia/obstetrícia - nomeadas, precedendo concurso, assistentes hospitalares de ginecologia/obstetrícia, escalão 1, índice 118, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome], [nome], assistentes eventuais de ginecologia/obstetrícia - nomeadas, precedendo concurso, assistentes hospitalares de ginecologia/obstetrícia, escalão 1, índice 118, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 5 de Janeiro de 2000. - O Presidente do Conselho de Administração, Alberto Trigueiros Sampaio.

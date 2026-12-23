@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 999/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 1 de Julho de 2004:
 
-João Lourenço Martins de Oliveira Pinto, técnico de 2.ª classe, escalão 4, índice 337, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na situação de destacamento no Sindicato dos Engenheiros Técnicos do Sul - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, para a categoria de técnico de 1.ª classe, escalão 2, índice 355, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], técnico de 2.ª classe, escalão 4, índice 337, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na situação de destacamento no Sindicato dos Engenheiros Técnicos do Sul - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, para a categoria de técnico de 1.ª classe, escalão 2, índice 355, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
 
-Elizete Maria Portela Afonso, técnica de 2.ª classe do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeada, na sequência de concurso de provimento, na categoria de técnica de 1.ª classe, escalão 1, índice 340, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], técnica de 2.ª classe do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeada, na sequência de concurso de provimento, na categoria de técnica de 1.ª classe, escalão 1, índice 340, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

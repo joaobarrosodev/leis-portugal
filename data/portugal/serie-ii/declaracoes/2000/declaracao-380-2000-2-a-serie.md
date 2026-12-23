@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 380/2000 (2.ª série)
 
-Declaração n.º 380/2000 (2.ª série). - Declara-se que se dá sem efeito, na rectificação n.º 2771/2000, publicada no Diário da República, 2.ª série, de 9 de Novembro de 2000, a parte que respeita à 1.ª nomeação/comissão de serviço de Anabela Pires Moiteiro.
+Declaração n.º 380/2000 (2.ª série). - Declara-se que se dá sem efeito, na rectificação n.º 2771/2000, publicada no Diário da República, 2.ª série, de 9 de Novembro de 2000, a parte que respeita à 1.ª nomeação/comissão de serviço de [nome].
 
 21 de Novembro de 2000. - A Directora de Serviços, Helena Almeida.

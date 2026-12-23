@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1717/2000 (2.ª série)
 
-Portaria n.º 1717/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 1 do artigo 237.º e dos n.os 1 e 2 do artigo 233.º, ambos do CJM, nomear o TCOR QEO NIM 05897666, Manuel Francisco Alves Miguéns, juiz do Tribunal Militar Territorial de Tomar.
+Portaria n.º 1717/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 1 do artigo 237.º e dos n.os 1 e 2 do artigo 233.º, ambos do CJM, nomear o TCOR QEO NIM [número], [nome], juiz do Tribunal Militar Territorial de Tomar.
 
 Inicia o biénio em 17 de Dezembro de 2000 e termina em 16 de Dezembro de 2002.
 

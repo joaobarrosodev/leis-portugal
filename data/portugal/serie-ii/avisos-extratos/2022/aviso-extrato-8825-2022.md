@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,55 +103,55 @@ Nos termos e para os efeitos da alínea b) do n.º 1 do artigo 4.º da [Lei n.º
 
 1) BEP - OE201912/0790:
 
-Fernando José de Almeida Pinto, 2.ª posição remuneratória - Nível 7 da tabela remuneratória única da carreira de assistente técnico, com efeitos a 1 de outubro de 2021.
+[nome], 2.ª posição remuneratória - Nível 7 da tabela remuneratória única da carreira de assistente técnico, com efeitos a 1 de outubro de 2021.
 
 2) [Aviso (extrato) n.º 14752-A/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14752-a-2020-143741487), publicado no Diário da República,2.ª série, n.º 188, de 25 de setembro de 2020 - Procedimento de Oferta de Colocação:
 
-Sofia Alexandra Alves Rodrigues Cerveira, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira de técnico superior, com efeitos a 1 de novembro de 2021.
 
 3) [Aviso (extrato) n.º 14752-A/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14752-a-2020-143741487), publicado no Diário da República,2.ª série, n.º 188, de 25 de setembro de 2020 - Procedimento de Oferta de Colocação:
 
-Alexandre Pedro Tavares Branco da Cunha, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 4) [Aviso (extrato) n.º 14752-A/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14752-a-2020-143741487), publicado no Diário da República, 2.ª série, n.º 188, de 25 de setembro de 2020 - Procedimento de Oferta de Colocação:
 
-Liliana Isabel Rufino Pedroso, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 5) [Aviso (extrato) n.º 14752-A/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14752-a-2020-143741487), publicado no Diário da República, 2.ª série, n.º 188, de 25 de setembro de 2020 - Procedimento de Oferta de Colocação:
 
-Rui Miguel Pinto Ribeiro Guedes, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 6) [Aviso (extrato) n.º 11257-A/2019](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11257-a-2019-123036573), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho de 2019 - Procedimento de Oferta de Colocação:
 
-Vasco André Mota Torres Cordeiro, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 7) [Aviso (extrato) n.º 11257-A/2019](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11257-a-2019-123036573), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho de 2019 - Procedimento de Oferta de Colocação:
 
-Ana Rita Alves Cristóvão Lopes, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 8) [Aviso (extrato) n.º 11257-A/2019](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11257-a-2019-123036573), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho de 2019 - Procedimento de Oferta de Colocação:
 
-Pedro Miguel Carrasqueira, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 9) [Aviso (extrato) n.º 11257-A/2019](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11257-a-2019-123036573), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho de 2019 - Procedimento de Oferta de Colocação:
 
-Tatiana Isabel Monteiro Henriques, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 10) [Aviso (extrato) n.º 11257-A/2019](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11257-a-2019-123036573), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho de 2019 - Procedimento de Oferta de Colocação:
 
-Carla Maria de Jesus Alves, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 11) [Aviso (extrato) n.º 11257-A/2019](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11257-a-2019-123036573), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho de 2019 - Procedimento de Oferta de Colocação:
 
-Leda Patrícia da Costa Barbio, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 12) [Aviso (extrato) n.º 11257-A/2019](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11257-a-2019-123036573), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho de 2019 - Procedimento de Oferta de Colocação:
 
-Ana Sofia Cerdeira Gonçalves, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 13) [Aviso (extrato) n.º 14752-A/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14752-a-2020-143741487), publicado no Diário da República, 2.ª série, n.º 188, de 25 de setembro de 2020 - Procedimento de Oferta de Colocação:
 
-Pedro Miguel Martins Fernandes, 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
+[nome], 2.ª posição remuneratória - Nível 15 da tabela remuneratória única da carreira especial de técnico superior, com efeitos a 1 de novembro de 2021.
 
 21 de abril de 2022. - O Presidente do Conselho Diretivo, Francisco Lima.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15731-1956-305988
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15731-1956-305988
+  content_url: https://files.diariodarepublica.pt/1s/1956/02/03500/02290230.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e319ddde05931dc0f995ed0cc619c36faab2b87e23988ea240b013e833a29e83
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:12Z'
+  checked_at: '2026-12-23T14:49:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15731
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/02/03500/02290230.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/02/03500/02290230.pdf)
+
+Considerando que o § 2.º do artigo 20.º da Lei n.º 2056 prevê a existôncia de normas legais que condicionem a frequência do curso de aeronáutica da Escola do Exército por oficiais pilotos aviadores milicianos que no fim de dois anos de serviço nas esquadrilhas tenham revelado especial aptidão militar ;
+
+Considerando ser oportuno o estabelecimento de tais normas :
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional :
+
+1.º Os oficiais pilotos aviadores milicianos nas condições referidas no § 2.º do artigo 20.º da Lei n.º 2056 serão, se o requererem e obtiverem deferimento, admitidos à frequência do curso geral preparatório da Escola do Exército, com ulterior destino ao curso de aeronáutica da mesma Escola.
+
+Os mencionados oficiais serão admitidos directamente no referido curso de aeronáutica se já se encontrarem habilitados com as cadeiras que constituem os seus preparatórios.
+
+São condições de preferência :
+
+Ter mais horas de voo em aviões de caça;
+
+Ter melhores informações dos comandantes ou chefes; Ter menos idade;
+
+Ter mais habilitações literárias ou técnicas.
+
+2.º Os oficiais milicianos que terminarem com aproveitamento o curso de aeronántica da Escola do Exército darão ingresso no quadro permanente de oficiais pilotos aviadores, em cuja escala serão intercalados com base na sua antiguidade de alferes miliciano, atrasada de dois anos, ficando colocados à esquerda de todos os elementos do curso de alferes do quadro permanente correspondente e ordenados entre si segundo as classificações obtidas.
+
+3.º Os oficiais nas condições do número anterior são dispensados do tirocínio na Escola Prática de Aeronâue wc ——— o mm tica, a que se refere o artigo 65.º do Estatuto do Oficial do Exército.
+
+Presidência do Conselho, 14 de Fevereiro de 1956. — O Subsecretário de Estado da Aeronáutica, Kaulza Oliveira de Arriaga.

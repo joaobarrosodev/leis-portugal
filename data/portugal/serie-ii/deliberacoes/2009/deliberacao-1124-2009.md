@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ validation:
 
 # Deliberação n.º 1124/2009
 
-Alteração do Plano de Pormenor da Zona Industrial de Mira Pólo II
+Alteração do Plano de Pormenor da Zona Industrial de [nome]
 
-Dr. João Maria Ribeiro Reigota, Presidente da Câmara Municipal de Mira, torna público, que o executivo desta Câmara Municipal deliberou por unanimidade, na sua reunião ordinária de 26 de Fevereiro de 2009, submeter a aprovação da Assembleia Municipal a Alteração do Plano de Pormenor da Zona Industrial de Mira Pólo II.
+Dr. João Maria Ribeiro Reigota, Presidente da Câmara Municipal de Mira, torna público, que o executivo desta Câmara Municipal deliberou por unanimidade, na sua reunião ordinária de 26 de Fevereiro de 2009, submeter a aprovação da Assembleia Municipal a Alteração do Plano de Pormenor da Zona Industrial de [nome].
 
-Mais torna público que, a Assembleia Municipal de Mira, na sua sessão Extraordinária datada de 25 de Março de 2009, deliberou aprovar, por unanimidade, a Alteração do Plano de Pormenor da Zona Industrial de Mira Pólo II, ao abrigo do disposto no n.º 1 do artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro na sua actual redacção.
+Mais torna público que, a Assembleia Municipal de Mira, na sua sessão Extraordinária datada de 25 de Março de 2009, deliberou aprovar, por unanimidade, a Alteração do Plano de Pormenor da Zona Industrial de [nome], ao abrigo do disposto no n.º 1 do artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro na sua actual redacção.
 
-Nos termos da alínea d) do n.º 4 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na sua actual redacção, e para efeitos de eficácia, publica-se a presente deliberação e em anexo, o Regulamento do Plano de Pormenor da Zona Industrial de Mira Pólo II, bem como a respectiva Planta de Implantação e Planta de Condicionantes do Plano.
+Nos termos da alínea d) do n.º 4 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na sua actual redacção, e para efeitos de eficácia, publica-se a presente deliberação e em anexo, o Regulamento do Plano de Pormenor da Zona Industrial de [nome], bem como a respectiva Planta de Implantação e Planta de Condicionantes do Plano.
 
 6 de Abril de 2009. - O Presidente da Câmara, João Maria Ribeiro Reigota.
 
@@ -116,7 +118,7 @@ Regulamento
 
 ###### Artigo 1.º — Âmbito Territorial
 
-1 - O presente regulamento faz parte da alteração do Plano de Pormenor da Zona Industrial de Mira Pólo II e aplica-se a toda a área de intervenção delimitada na Planta de Implantação.
+1 - O presente regulamento faz parte da alteração do Plano de Pormenor da Zona Industrial de [nome] e aplica-se a toda a área de intervenção delimitada na Planta de Implantação.
 
 2 - O presente regulamento, tem a natureza de regulamento administrativo, e constitui o instrumento definidor da gestão urbanística do território objecto do Plano, tem em atenção os objectivos de desenvolvimento definidos em instrumentos de planeamento de hierarquia superior, nomeadamente o Plano Director Municipal de Mira.
 
@@ -368,7 +370,7 @@ Com a entrada em vigor do presente Plano de Pormenor é revogada a Declaração 
 
 ###### Artigo 24.º — Entrada em Vigor e Vigência
 
-A Alteração do Plano de Pormenor da Zona Industrial de Mira Pólo II entra em vigor no dia imediatamente ao da sua publicação no Diário da República, podendo ser revisto sempre que a Câmara Municipal considere que se tornaram inadequadas as disposições nele consagradas e de acordo com a legislação em vigor.
+A Alteração do Plano de Pormenor da Zona Industrial de [nome] entra em vigor no dia imediatamente ao da sua publicação no Diário da República, podendo ser revisto sempre que a Câmara Municipal considere que se tornaram inadequadas as disposições nele consagradas e de acordo com a legislação em vigor.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/04/073000000/1538215385.pdf)
 

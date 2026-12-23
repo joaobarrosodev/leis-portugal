@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 761/2005. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 11 de Maio de 2005:
 
-Celeste Maria do Nascimento Ferreira Malheiro, técnica superior principal do Serviço Social do quadro do Hospital de Santa Marta, S. A., em regime de tempo completo, trinta e cinco horas semanais - promovida a técnica superior assessora do Serviço Social do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+[nome], técnica superior principal do Serviço Social do quadro do Hospital de Santa Marta, S. A., em regime de tempo completo, trinta e cinco horas semanais - promovida a técnica superior assessora do Serviço Social do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 16 de Maio de 2005. - Pelo Conselho de Administração, o Administrador, A. Santos Silva.

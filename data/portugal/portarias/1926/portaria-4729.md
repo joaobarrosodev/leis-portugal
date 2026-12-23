@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4729-1926-161739
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4729-1926-161739
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/23000/16071607.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1bd4a83a45fef857c38cea24d49f2ecd0a7d167a4bb0bef80dab45f379eb8bb5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:45Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4729
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23000/16071607.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23000/16071607.pdf)
+
+Atendendo a que pela lei n.º 1:369, de 21 de Setembro de 1922, foi estabelecida uma segunda época de exames no corrente mês de Outubro, e havendo conveniência em adiar a data da abertura das aulas da Escola Colonial, a que se procederá nos termos do artigo 23.º do regulamento da referida Escola aprovado por decreto n.º 6:564, de 7 de Março de 1920: manda o Govêrno da República Portuguesa, pelo Ministros das Colônias, adiar para 25 do mês actual a abertura das aulas do citado estabelecimento de ensino.
+
+“Paços do Govêrno da República, 12 de Outubro de 1926. — O Ministro das Colónias, João Belo.
+
+a ="
+
+Secção Autónoma de Justiça o Cultos

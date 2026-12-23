@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1041/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 26 de Abril de 2001:
 
-Maria Lucília dos Santos Amaral - nomeada definitivamente, precedendo concurso, para a categoria de chefe de repartição, área de gestão de doentes, do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos da alínea a) do n.º 3 do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, e do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde o escalão 1, índice 460, considerando-se exonerada da anterior categoria à data da aceitação do novo lugar.
+[nome] - nomeada definitivamente, precedendo concurso, para a categoria de chefe de repartição, área de gestão de doentes, do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos da alínea a) do n.º 3 do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, e do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde o escalão 1, índice 460, considerando-se exonerada da anterior categoria à data da aceitação do novo lugar.
 
 30 de Abril de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

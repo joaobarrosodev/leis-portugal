@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 235/2002 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a atribuição do regime de horário acrescido, quarenta e duas horas semanais, pelo período de um ano, aos enfermeiras a seguir identificados, da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Oliveira do Douro:
 
-Alfredo Marques Alexandre - início em 4 de Dezembro de 2001.
+[nome] - início em 4 de Dezembro de 2001.
 
-Laurinda Alves Ribeiro - início em 5 de Novembro de 2001.
+[nome] - início em 5 de Novembro de 2001.
 
-Luísa Maria Mota Rodrigues - início em 5 de Novembro de 2001.
+[nome] - início em 5 de Novembro de 2001.
 
-Maria Dores Moreira Pinho Rocha - início em 5 de Novembro de 2001.
+[nome] - início em 5 de Novembro de 2001.
 
-Rosa Jesus Cunha - início em 5 de Novembro de 2001.
+[nome] - início em 5 de Novembro de 2001.
 
-Teresa da Silva Freitas - início em 5 de Novembro de 2001.
+[nome] - início em 5 de Novembro de 2001.
 
 4 de Janeiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

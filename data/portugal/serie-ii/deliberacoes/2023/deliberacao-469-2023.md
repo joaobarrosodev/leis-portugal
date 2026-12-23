@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ a) Na área de coordenação, as competências referentes a Relações Internaci
 
 b) Na área de suporte, as competências referentes a Pessoas e Desenvolvimento, incluindo a respetivas unidades orgânicas;
 
-3 - Delegar no Vogal do Conselho Diretivo, Tito Carlos Soares Vieira, as competências para decidir os assuntos relativos às áreas de missão e de atividade da AMA:
+3 - Delegar no Vogal do Conselho Diretivo, [nome], as competências para decidir os assuntos relativos às áreas de missão e de atividade da AMA:
 
 a) Na área de operação, as competências referentes a Competências Digitais da Administração Pública, Infraestruturas Tecnológicas, Cibersegurança e Proteção de Dados, incluindo as respetivas unidades orgânicas;
 
@@ -140,9 +142,9 @@ b) Na área de coordenação, as competências referentes a Políticas e Governo
 
 c) Na área de suporte as competências referentes a Administração Geral, Recursos Financeiros e Patrimoniais e Pessoas e Desenvolvimento, incluindo as respetivas unidades orgânicas;
 
-4 - Delegar no Presidente João Paulo Salazar Dias e na Vogal do Conselho Diretivo, Elsa Marlene da Costa Castro, as competências para decidir os assuntos relativos às áreas de missão e de atividade da AMA, na área de operação, as competências referentes ao Atendimento.
+4 - Delegar no Presidente João Paulo Salazar Dias e na Vogal do Conselho Diretivo, [nome], as competências para decidir os assuntos relativos às áreas de missão e de atividade da AMA, na área de operação, as competências referentes ao Atendimento.
 
-5 - Na Vogal do Conselho Diretivo, Elsa Marlene da Costa Castro, as competências para decidir os assuntos relativos às áreas de missão e de atividade da AMA:
+5 - Na Vogal do Conselho Diretivo, [nome], as competências para decidir os assuntos relativos às áreas de missão e de atividade da AMA:
 
 a) Na área da operação Inovação e Setor Público, incluindo as respetivas unidades orgânicas;
 
@@ -176,7 +178,7 @@ k) A representação da AMA na outorga de contratos, acordos, protocolos, ou out
 
 l) Despachar sobre as matérias previstas nas alíneas a), c), f), g), i) a n), do n.º 1, do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro.
 
-7 - No âmbito dos 4.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 107/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2012-551977), de 18 de maio, mais delibera o Conselho Diretivo, delegar no Vogal, Tito Carlos Soares Vieira as competências para:
+7 - No âmbito dos 4.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 107/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2012-551977), de 18 de maio, mais delibera o Conselho Diretivo, delegar no Vogal, [nome] as competências para:
 
 a) Decidir a comunicação de sujeição, ou não, a parecer prévio da AMA, às entidades sujeitas ao âmbito de aplicação do referido diploma;
 

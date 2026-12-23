@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ b) Designar os substitutos dos juízes de direito, designadamente para a composi
 
 c) Pronunciar-se sobre pedidos de submissão a junta médica, nos termos do artigo 36.º e 37.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de março.
 
-3 de outubro de 2013. - O Juiz-Secretário, Joel Timóteo Ramos Pereira.
+3 de outubro de 2013. - O Juiz-Secretário, [nome].
 
 207316628

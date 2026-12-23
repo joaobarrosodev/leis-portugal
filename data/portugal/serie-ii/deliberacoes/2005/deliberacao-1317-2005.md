@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,8 +119,8 @@ Ponderadas as características da modificação solicitada, à luz da memória d
 
 A Alta Autoridade para a Comunicação Social, ao abrigo das competências que lhe são conferidas pelos n.os 7 do artigo 8.º, 6 do artigo 9.º e 1 do artigo 19.º, conjugados com o n.º 1 do artigo 89.º, da [Lei n.º 32/2003](https://diariodarepublica.pt/dr/detalhe/lei/32-2003-656087), de 22 de Agosto, delibera manter a classificação do referido serviço de programas como temático, de cobertura nacional e acesso não condicionado, sem prejuízo de aprovar a modificação do âmbito de cobertura territorial do serviço de programas denominado SIC Notícias - CNL, nos termos, condições e com as características constantes do pedido apresentado pela Lisboa TV, Informação Multimédia, S. A.
 
-Esta deliberação foi aprovada por unanimidade com votos de Armando Torres Paulo, Sebastião Lima Rego, José Garibaldi, Manuela Matos, Maria de Lurdes Monteiro, Carlos Veiga Pereira e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade com votos de [nome], [nome], [nome], [nome], [nome], [nome].
 
-Relator: Jorge Pegado Liz.
+Relator: [nome].
 
 21 de Setembro de 2005. - O Vice-Presidente, José Garibaldi.

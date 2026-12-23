@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 348/2003 (2.ª série)
 
-Portaria n.º 348/2003 (2.ª série). - Considerando que de 18 de Maio de 1993 a 18 de Maio de 1996 o licenciado António de Melo Bernardo exerceu, em comissão de serviço, o cargo de chefe de divisão na Direcção Regional de Agricultura da Beira Interior, do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas;
+Portaria n.º 348/2003 (2.ª série). - Considerando que de 18 de Maio de 1993 a 18 de Maio de 1996 o licenciado [nome] exerceu, em comissão de serviço, o cargo de chefe de divisão na Direcção Regional de Agricultura da Beira Interior, do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas;
 
-Considerando que o licenciado António de Melo Bernardo se mantém no desempenho ininterrupto de funções dirigentes desde 18 de Maio de 1993 e que, à data do início das funções dirigentes, era titular da categoria de técnico superior de 1.ª classe, da carreira de jurista;
+Considerando que o licenciado [nome] se mantém no desempenho ininterrupto de funções dirigentes desde 18 de Maio de 1993 e que, à data do início das funções dirigentes, era titular da categoria de técnico superior de 1.ª classe, da carreira de jurista;
 
 Considerando que o interessado perfez, no exercício ininterrupto de funções dirigentes, mais de três módulos de tempo de serviço, que lhe permitem ascender à categoria de assessor principal, da carreira de jurista, e requereu a criação do respectivo lugar;
 

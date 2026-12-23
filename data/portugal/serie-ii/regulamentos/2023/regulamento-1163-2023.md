@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -281,8 +283,8 @@ Equipamentos - Centro Polivalente de Atividades Sociais de Fronteira
 | Conjunto estantaria para armazém... | Composto por:<br>20 Prateleiras 470x1060 mm<br>6 Prumos 470x2000 mm | 1 |
 | Conjunto estantria para arrumos... | Composto por:<br>10 Prateleiras 470x1060 mm<br>5 Prateleiras 470x1180 mm<br>10 Prateleiras 470x1300 mm<br>6 Prumos 470x2000 mm<br>10 Angulares 470 mm | 1 |
 | Máquina de Café... |  | 3 |
-| Máquina de fabrico de gelo em cubos... | Cubo 18 gr<br>Construção exterior em aço inox<br>Produção: 20 Kg/24h (Temperaturas: Ambiente +21ºC<br>Água +15ºC)<br>Capacidade Depósito: 6 Kg<br>Medidas: 575x445x700 mm<br>Marca: MAGNUS Modelo: MP21/6 | 1 |
-| Máquina de Lavar Loiça... | Construída em aço inox<br>Enxaguamento a quente através de sistema thermostop<br>Produção: 30 cestos/hora<br>Medidas do Cesto: 350x350 mm<br>Potência: 2,89 kW - Tensão: 230V/1/50Hz<br>Medidas: 428x470x595 mm<br>Marca: MAGNUS Modelo: AF 35.21 | 1 |
+| Máquina de fabrico de gelo em cubos... | Cubo 18 gr<br>Construção exterior em aço inox<br>Produção: 20 Kg/24h (Temperaturas: Ambiente +21ºC<br>Água +15ºC)<br>Capacidade Depósito: 6 Kg<br>Medidas: 575x445x700 mm<br>Marca: [nome]: MP21/6 | 1 |
+| Máquina de Lavar Loiça... | Construída em aço inox<br>Enxaguamento a quente através de sistema thermostop<br>Produção: 30 cestos/hora<br>Medidas do Cesto: 350x350 mm<br>Potência: 2,89 kW - Tensão: 230V/1/50Hz<br>Medidas: 428x470x595 mm<br>Marca: [nome]: AF 35.21 | 1 |
 | Arrefecedor de garrafas (5 portas)... | Construção em aço inox com costas em aço galvanizado<br>Temperatura regulada por controlador termostático<br>Temperaturas: +3ºC/+6ºC (C. Clima. 4/38ºC)<br>Potência Frigorífica: 355 W - Voltagem: 230V/1/50Hz<br>Medidas: 2429x550x865 mm<br>Marca: INFRICO Modelo: EB 2500 I | 1 |
 | Bancada... | Construção em aço inox<br>Equipada com 1 cuba, tulha borras de café, 2 prateleiras, espaço p/ máquina de gelo e máquina café | 1 |
 | Lava Mãos Misturador Pedal... |  | 1 |

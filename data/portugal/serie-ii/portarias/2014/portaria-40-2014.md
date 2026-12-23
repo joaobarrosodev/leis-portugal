@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2447276:por
 title: Portaria n.º 40/2014
 short_title: null
-summary: Classifica como monumento de interesse público o Palácio dos Henriques, ou Palácio Tocha, no Largo D. José I, 100,
-  Estremoz, União das freguesias de Estremoz (Santa Maria e Santo André), concelho de Estremoz, distrito de Évora, e fixa
-  a zona especial de proteção do mesmo monumento
+summary: Classifica como monumento de interesse público o Palácio dos Henriques, ou [nome], no Largo D. José I, 100, Estremoz,
+  União das freguesias de Estremoz (Santa Maria e Santo André), concelho de Estremoz, distrito de Évora, e fixa a zona especial
+  de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ validation:
 
 # Portaria n.º 40/2014
 
-O Palácio dos Henriques, vulgarmente conhecido por Palácio Tocha, é um imponente solar setecentista, a cujos primeiros proprietários se deve igualmente a Capela do Menino Jesus da vizinha Igreja de São Francisco.
+O Palácio dos Henriques, vulgarmente conhecido por [nome], é um imponente solar setecentista, a cujos primeiros proprietários se deve igualmente a [nome] da vizinha Igreja de São Francisco.
 
 A fachada, de grande destaque urbanístico, marcada pelo escudo de armas da família fundadora, estrutura-se em três pisos rematados nos cunhais por grandes urnas e fogaréus, e rasgados por vãos emoldurados com mármore da região. O programa decorativo denota claramente a transição entre as modulações e jogos de luz do Rococó, e a busca do novo classicismo emergente, plasmada nos distintos remates das janelas do piso térreo e superior e das sacadas do piso nobre, onde as volutas, enrolamentos e formas barrocas convivem com frontões triangulares, tríglifos e pilastras neoclássicos.
 
 No interior, ao qual se acede através de vestíbulo calcetado, destacam-se a escadaria de dois patamares, em mármore, coberta com teto de estuques, e as salas e corredores forrados por painéis azulejares setecentistas azuis e brancos, representando episódios galantes, cenas mitológicas e alegóricas ou cenas de caça. Nos salões nobres estão sempre presentes estuques, os frisos decorados, moldurações em mármore e cerâmicas, ostentando o salão central, ou Sala das Batalhas, silhares alusivos a campanhas militares regionais e batalhas da Guerra da Restauração, concordantes com a história local e a condição de militar do fundador da casa.
 
-A classificação do Palácio dos Henriques, ou Palácio Tocha, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco, e à sua conceção arquitetónica e urbanística.
+A classificação do Palácio dos Henriques, ou [nome], reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco, e à sua conceção arquitetónica e urbanística.
 
 A zona especial de proteção (ZEP) tem em consideração a implantação do imóvel na malha urbana consolidada de Estremoz, bem como a existência de outros imóveis com elevado valor patrimonial na sua envolvência, e a sua fixação visa assegurar o seu enquadramento e as perspetivas da sua contemplação.
 
@@ -122,7 +124,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Palácio dos Henriques, ou Palácio Tocha, no Largo D. José I, 100, Estremoz, União das freguesias de Estremoz (Santa Maria e Santo André), concelho de Estremoz, distrito de Évora, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificado como monumento de interesse público o Palácio dos Henriques, ou [nome], no Largo D. José I, 100, Estremoz, União das freguesias de Estremoz (Santa Maria e Santo André), concelho de Estremoz, distrito de Évora, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

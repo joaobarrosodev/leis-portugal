@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,10 +162,10 @@ Presidente - Maria Celeste da Silva Gomes Marques, presidente do conselho direct
 
 Vogais:
 
-Maria Isabel Guimarães Martins Brito da Silva, vice-presidente do conselho directivo da Escola Superior de Enfermagem de São João.
+[nome], vice-presidente do conselho directivo da Escola Superior de Enfermagem de São João.
 
-Maria Lucília Marques Escobar Araújo, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
-Maria Luísa Morim dos Santos Vieira Mendes, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
 15 de Janeiro de 2001. - A Presidente do Conselho Directivo, Maria Celeste da Silva Gomes Marques.

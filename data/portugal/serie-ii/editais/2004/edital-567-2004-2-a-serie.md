@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 567/2004 (2.ª série)
 
-Edital n.º 567/2004 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 29 de Abril de 2004, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Gestão/MBA apresentado pelo licenciado David Bernardino Monteiro:
+Edital n.º 567/2004 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 29 de Abril de 2004, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Gestão/MBA apresentado pelo licenciado [nome]:
 
-Presidente - Doutor Eduardo Barbosa do Couto, professor auxiliar do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Presidente - Doutor [nome], professor auxiliar do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Jorge Bento Ribeiro Barbosa Farinha, professor auxiliar da Faculdade de Economia da Universidade do Porto.
+Doutor [nome], professor auxiliar da Faculdade de Economia da Universidade do Porto.
 
-Mestre Manuel Henrique de Freitas Pereira, professor associado convidado do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Mestre [nome], professor associado convidado do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
 29 de Abril de 2004. - O Presidente do Conselho Científico, Nuno Valério.

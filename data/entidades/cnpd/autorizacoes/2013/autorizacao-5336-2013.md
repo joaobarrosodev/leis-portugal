@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:55757
 title: Autorização da CNPD n.º 5336/2013
 short_title: null
-summary: 'António Manuel dos Reis Santos — Formulário de Video Genérica Processo VideoVigilância - criado electrónicamente
-  pelos formulários Finalidade Protecção de Pessoas e Bens Instalado em: São João dos Montes…'
+summary: '[nome] — Formulário de Video Genérica Processo VideoVigilância - criado electrónicamente pelos formulários Finalidade
+  Protecção de Pessoas e Bens Instalado em: São João dos Montes…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Manuel dos Reis Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 1287/13
 Processo n° 1287/13 1
 AUTORIZAÇÃO N° J'3 3 6 12013
-António Manuel dos Reis Santos veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Parque Industrial de Sucata, lote n.º11, São
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no [morada]
 Romão em São João dos Montes.
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 6 câmaras que abrangem as seguintes áreas: portão de acesso, balanças de pesagem, portão de acesso frente e parque de sucata.
@@ -108,7 +108,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 No entanto, as imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2). Nestes termos, a
 CNPD considera que as câmaras instaladas nas zonas de trabalho não podem incidir diretamente na atividade dos trabalhadores. Pretende-se desta forma, proteger os direitos dos trabalhadores, dissuadindo, no entanto, da prática de atos ilícitos por terceiros estranhos às instalações. Deste modo, as câmaras devem ser recolocadas de modo a apenas incidir nos acessos às citadas áreas.
 A CNPD considera, por isso, legítimo o tratamento e pretende autorizar parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.º 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Manuel dos Reis Santos 2. Finalidade - Proteção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -145,7 +145,7 @@ O responsável pelo tratamento deve, também, manter sempre atualizadas a data e
 Notificada, a entidade responsável para se pronunciar nos termos dos artigos 100.° e 101.° do CPA e tendo a mesma aceite as condições impostas pela CNPD, determina-se converter o projeto de autorização de 11 de junho de 2013, na presente autorização.
 Lisboa, 16 de jilho de 2013
 Luís Paiva de Andrade (Relator), Luís Barroso, Ana Roque, Carlos Campos Lobo,
-Helena Delgado António e Vasco Almeida
+Helena Delgado [nome] e Vasco Almeida
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

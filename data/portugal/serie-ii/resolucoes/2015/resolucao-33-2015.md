@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Nos termos do disposto no n.º 1 do artigo 5.º e no artigo 9.º do [Decreto-Lei n.º 35/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2012-543026), de 15 de fevereiro, conjugados com o n.º 2 do artigo 13.º e com o artigo 15.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, resulta que os membros do conselho diretivo da Administração Central do Sistema de Saúde, I.P. (ACSS, I.P.), são nomeados por resolução do Conselho de Ministros, sob proposta dos membros do Governo responsáveis pelas áreas das finanças e da saúde, para um mandato de três anos, renovável até ao limite máximo de três renovações consecutivas.
 
-Atendendo a que o vogal executivo Luís Filipe Ferreira da Cruz Matos, cessou funções por ter sido nomeado vogal executivo do Centro Hospitalar de Trás-os-Montes e Alto Douro, E.P.E., com efeitos a 27 de abril de 2015, torna-se necessário proceder à nomeação de um novo vogal executivo, para completar o mandato em curso dos membros do atual conselho diretivo, que termina em 11 de setembro de 2017.
+Atendendo a que o vogal executivo [nome], cessou funções por ter sido nomeado vogal executivo do Centro Hospitalar de Trás-os-Montes e Alto Douro, E.P.E., com efeitos a 27 de abril de 2015, torna-se necessário proceder à nomeação de um novo vogal executivo, para completar o mandato em curso dos membros do atual conselho diretivo, que termina em 11 de setembro de 2017.
 
 A remuneração dos membros do conselho diretivo deste instituto público de regime especial obedece ao disposto na [Resolução do Conselho de Ministros n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/34-2012-553466), de 15 de março.
 
@@ -122,14 +124,6 @@ Nos termos do n.º 1 do artigo 5.º e do artigo 9.º do [Decreto-Lei n.º 35/201
 
 ## ANEXO — Nota curricular
 
-Luís Rafael Leite Inácio Margalhau Nunes, nascido a 2 de setembro de 1966 em Lisboa, casado e com 2 filhos. Residência atual em Oeiras.
-
-Licenciatura em Engenharia de Sistemas Decisionais pela COCITE - Cooperativa de Técnicas Avançadas de Gestão e Informática - em 1996, com conclusão da componente curricular em 1990. Formação profissional e participação em seminários em domínios como a reengenharia de processos, os sistemas e tecnologias de informação, gestão de programas e projetos, temas relacionados com a gestão de recursos humanos e financeira para administração pública e em áreas comportamentais diversas. Domínio do Inglês, conhecimentos de Francês e Espanhol.
-
-Iniciou a sua atividade em 1987 como consultor independente na área dos sistemas de informação, funções que assumiu também no Exército e numa empresa de informática. Em 1990 ingressou na Accenture, onde se manteve até agosto de 2014. Tendo sido promovido a Managing Director (Partner) em 2002, assumiu o cargo de Vice-Presidente da Accenture Portugal desde 2010, pertencendo à respetiva Comissão Executiva.
-
-Liderou desde 2010 o Grupo de Administração Pública e Saúde em Portugal e Angola, com clientes em setores como, entre outros, as Finanças, a Segurança Social, o Fundo Social Europeu, a Administração Interna, a Justiça, a Saúde, a Modernização Administrativa, a Educação e os Correios. Assumiu nesses clientes responsabilidades concretas no planeamento, gestão e coordenação da ação comercial e do relacionamento com a gestão de topo e na liderança dos diferentes projetos em curso, abrangendo áreas tecnológicas e de organização e envolvendo a coordenação de equipas multidisciplinares. Ao nível interno, assegurou o planeamento, a gestão, o controlo e o reporte financeiro do grupo, assim como a gestão dos respetivos recursos humanos, responsabilizando-se pelo cumprimento das políticas internas nas diferentes vertentes.
-
-Como qualidades profissionais e pessoais específicas, destaque-se o elevado sentido de responsabilidade e capacidade de decisão, liderando as suas equipas em torno de metas concretas, orientadas aos objetivos e expectativas dos clientes. É persistente na obtenção dos resultados pretendidos nos seus projetos, sentindo-se particularmente à vontade na gestão de processos complexos de mudança e de implementação de novas capacidades, envolvendo equipas multidisciplinares de grande dimensão e com stakeholders variados.
+[…]
 
 208684468

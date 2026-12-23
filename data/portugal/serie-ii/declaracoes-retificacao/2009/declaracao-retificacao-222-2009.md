@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ Declaração de rectificação n.º 222/2009
 
 Torna-se público que ao aviso n.º 30538/2008, publicado no Diário da República, 2.ª Série, n.º 250, de 29 de Dezembro de 2008, são feitas as seguintes rectificações:
 
-No parágrafo referente às nomeações para a categoria de carpinteiro principal onde se lê "Abel Silva Bacalhau" deve ler-se "Abel Silva Nobrega";
+No parágrafo referente às nomeações para a categoria de carpinteiro principal onde se lê "[nome]" deve ler-se "[nome]";
 
-No parágrafo referente às nomeações para a categoria de pedreiro principal deve inserir-se o nome de Ricardo Paulo Santos Costa, quinto classificado na ordenação final do concurso.
+No parágrafo referente às nomeações para a categoria de pedreiro principal deve inserir-se o nome de [nome], quinto classificado na ordenação final do concurso.
 
 Esta rectificação produz efeitos a 29 de Dezembro de 2008.
 

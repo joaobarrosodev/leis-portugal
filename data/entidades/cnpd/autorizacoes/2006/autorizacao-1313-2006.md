@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4524
 title: Autorização da CNPD n.º 1313/2006
 short_title: null
-summary: PEDRO JOSÉ SANTOS HENRIQUES — Base de dados, clientes, informação financeira
+summary: '[nome] — Base de dados, clientes, informação financeira'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PEDRO JOSÉ SANTOS HENRIQUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc 1788/06
 Autorização n° | 313/2006
 A) O pedido
-O empresário em nome individual Pedro José dos Santos Henriques veio requerer autorização à CNPD para efectuar o tratamento de dados respeitantes a crédito e solvabilidade dos seus clientes, no âmbito da actividade de mediação financeira. Para tanto propõe constituir uma base de dados de identificação dos seus clientes, constituída por nome, morada, idade, BI, NIF, n° segurança social, n° de telefone/telemóvel, NIB, rendimentos profissionais, habilitações académicas, bens móveis e imóveis, situação bancária relativa a crédito e solvabilidade, com vista a "saber o estado do processo no decurso das várias etapas do exercício da mediação financeira". Não se pretende efectuar qualquer interconexão de dados nem realizar fluxos transfronteiras de dados pessoais.
+O [nome] veio requerer autorização à CNPD para efectuar o tratamento de dados respeitantes a crédito e solvabilidade dos seus clientes, no âmbito da actividade de mediação financeira. Para tanto propõe constituir uma base de dados de identificação dos seus clientes, constituída por nome, morada, idade, BI, NIF, n° segurança social, n° de telefone/telemóvel, NIB, rendimentos profissionais, habilitações académicas, bens móveis e imóveis, situação bancária relativa a crédito e solvabilidade, com vista a "saber o estado do processo no decurso das várias etapas do exercício da mediação financeira". Não se pretende efectuar qualquer interconexão de dados nem realizar fluxos transfronteiras de dados pessoais.
 B) Apreciação
 O Requerente pretende tratar os dados em causa no âmbito da sua actividade profissional de mediador financeiro. Assim, a legitimidade invocada consiste na execução de contrato em que o titular dos dados é parte, nos termos do art. 6°
 - a) da Lei n° 67/98, de 26 de Outubro, bem como no consentimento deste.

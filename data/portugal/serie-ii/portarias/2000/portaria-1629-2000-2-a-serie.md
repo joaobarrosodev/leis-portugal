@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +87,13 @@ validation:
 
 Portaria n.º 1629/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP do quadro técnicos de pessoal e secretariado e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL GRAD 06036884 João de Oliveira Cunha - 15,29.
+ASP OF AL GRAD [número] [nome] - 15,29.
 
-ASP OF AL GRAD 10398583 Luso de Jesus Machado Santos - 15,04.
+ASP OF AL GRAD [número] [nome] - 15,04.
 
-ASP OF AL GRAD 09155985 Paulo José Belo Furtado - 15,00.
+ASP OF AL GRAD [número] [nome] - 15,00.
 
-ASP OF AL GRAD 01588883 Francisco José Merca Pereira - 14,64.
+ASP OF AL GRAD [número] [nome] - 14,64.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2000, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E. de 27/02/2008.
 
-Maria Isabel Gonçalves Bastos, dada por finda a seu pedido, a comissão de serviço no cargo de Directora do Departamento de Imagiologia, com efeitos a 27/02/2008.
+[nome], dada por finda a seu pedido, a comissão de serviço no cargo de Directora do Departamento de Imagiologia, com efeitos a 27/02/2008.
 
 25 de Março de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

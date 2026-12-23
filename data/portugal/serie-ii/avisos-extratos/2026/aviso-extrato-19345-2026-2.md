@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -103,9 +105,9 @@ Por meu despacho de 9 de junho de 2026, determino a alteração do posicionament
 
 | Nome | Categoria | Posição remuneratória (a 31/12/2025) | Posição remuneratória (a 01/01/2026) |
 | --- | --- | --- | --- |
-| Maria Lucinda Correia da Silva | TS | P1.ª N16 | P2.ª N21 |
-| Sandra Sofia Lourenço Lopes Dias | TS | P1.ª N16 | P2.ª N21 |
-| Mário João Lopes Moutinho Neto | TS | P1.ª N16 | P2.ª N21 |
+| [nome] | TS | P1.ª N16 | P2.ª N21 |
+| [nome] | TS | P1.ª N16 | P2.ª N21 |
+| [nome] | TS | P1.ª N16 | P2.ª N21 |
 
 Para constar e devidos efeitos, se publica o presente aviso nos termos legais.
 

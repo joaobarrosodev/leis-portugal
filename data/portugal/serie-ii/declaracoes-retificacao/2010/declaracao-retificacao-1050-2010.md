@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 1050/2010
 
-Por ter saído com inexactidão a publicação do aviso n.º 10 127/2010, inserto no Diário da República, 2.ª série, n.º 99, de 21 de Maio de 2010, a p. 28 148, rectifica-se que onde se lê «(csm@csm.org.pt)» deve ler-se «(http://www.csm.org.pt)».
+Por ter saído com inexactidão a publicação do aviso n.º 10 127/2010, inserto no Diário da República, 2.ª série, n.º 99, de 21 de Maio de 2010, a p. 28 148, rectifica-se que onde se lê «([número])» deve ler-se «(http://www.csm.org.pt)».
 
-24 de Maio de 2010. - A Juíza-Secretária, Maria João Sousa e Faro.
+24 de Maio de 2010. - A Juíza-Secretária, [nome].
 
 203295342

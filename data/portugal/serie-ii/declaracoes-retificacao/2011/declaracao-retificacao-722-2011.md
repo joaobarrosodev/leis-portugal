@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 722/2011
 
 Para os devidos efeitos se rectifica que na publicação [despacho (extracto) n.º 5242/2011] inserta no Diário da República, 2.ª série, n.º 60, de 25 de Março de 2011, a p. 14 242, onde se lê «com efeitos a partir de 3 de Abril de 2011» deve ler-se «com efeitos a partir de 17 de Agosto de 2011».
 
-7 de Abril de 2011. - A Técnica Superior, Lídia Soares.
+7 de Abril de 2011. - A Técnica Superior, [nome].
 
 204560157

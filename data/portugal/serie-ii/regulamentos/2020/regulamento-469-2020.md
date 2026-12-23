@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:133509515:por
 title: Regulamento n.º 469/2020
 short_title: null
-summary: Projeto de alteração ao regulamento do prémio municipal de arquitetura e arquitetura paisagista Manuel Gomes da Costa
-  - Município de Faro
+summary: Projeto de alteração ao regulamento do prémio municipal de arquitetura e arquitetura paisagista [nome] - Município
+  de Faro
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Regulamento n.º 469/2020
 
-Projeto de alteração ao Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista Manuel Gomes da Costa
+Projeto de alteração ao Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista [nome]
 
 Rogério Bacalhau Coelho, Presidente da Câmara Municipal de Faro, torna público que o projeto de alteração ao regulamento referido em título, foi aprovado em reunião de Câmara realizada no dia 06/04/2020.
 
@@ -111,13 +113,13 @@ Para constar e legais efeitos, se lavrou o presente edital, o qual vai ser afixa
 
 20 de abril de 2020. - O Presidente da Câmara Municipal, Rogério Bacalhau Coelho.
 
-Projeto de alteração do Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista Manuel Gomes da Costa
+Projeto de alteração do Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista [nome]
 
-A Câmara Municipal de Faro, reconhecendo a importância de distinguir e homenagear os melhores profissionais e promotores com maior mérito na preservação do património edificado e na construção do meio urbano e no sentido de dar maior visibilidade e atração ao Prémio, pretende implementar alterações no regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista Manuel Gomes da Costa.
+A Câmara Municipal de Faro, reconhecendo a importância de distinguir e homenagear os melhores profissionais e promotores com maior mérito na preservação do património edificado e na construção do meio urbano e no sentido de dar maior visibilidade e atração ao Prémio, pretende implementar alterações no regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista [nome].
 
 Foi neste contexto que se consultaram as entidades: Direção Regional de Cultura do Algarve, a Associação Portuguesa dos Arquitetos Paisagistas, a Ordem dos Arquitetos e Universidade do Algarve no sentido de apresentarem os seus contributos ao projeto do regulamento, bem como pelo facto de se prever virem a fazer parte do júri do Prémio.
 
-Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, nos termos do disposto no artigo 23.º, n.º 2, alínea e) e na alínea k) do n.º.1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, a Câmara Municipal aprovou e submeteu a presente alteração ao Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista Manuel Gomes da Costa, a consulta pública, ao abrigo e nos termos do artigo 101.º do CPA.
+Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, nos termos do disposto no artigo 23.º, n.º 2, alínea e) e na alínea k) do n.º.1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, a Câmara Municipal aprovou e submeteu a presente alteração ao Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista [nome], a consulta pública, ao abrigo e nos termos do artigo 101.º do CPA.
 
 ###### Artigo 1.º — Objetivo, denominação e âmbito
 

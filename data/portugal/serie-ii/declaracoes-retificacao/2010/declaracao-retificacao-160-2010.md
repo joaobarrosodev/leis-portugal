@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 160/2010
 
 Por ter saído com inexactidão o aviso n.º 1417/2010, publicado no Diário da República, 2.ª série, n.º 14, de 21 de Janeiro de 2010, a p. 3008, onde se lê «Gabinete de Comunicação, Relações Internacionais, Estudos e Planeamento, nomeadamente, no âmbito da Rede Judiciária Europeia em Matéria Civil e Comercial (RJECC)» deve ler-se «Gabinete de Comunicação, Relações Internacionais, Estudos e Planeamento no âmbito da Rede Judiciária Europeia em Matéria Civil e Comercial (RJECC)».
 
-21 de Janeiro de 2010. - A Juíza-Secretária, Maria João Sousa e Faro.
+21 de Janeiro de 2010. - A Juíza-Secretária, [nome].
 
 202826141

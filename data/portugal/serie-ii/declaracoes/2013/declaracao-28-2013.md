@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 19 de novembro de 2012.
 
-António Jorge Correia Batista, Cabo de Infantaria n.º 1960633, da Unidade de Controlo Costeiro da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Prateada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], Cabo de Infantaria n.º [número], da Unidade de Controlo Costeiro da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Prateada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 18 de janeiro de 2013. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

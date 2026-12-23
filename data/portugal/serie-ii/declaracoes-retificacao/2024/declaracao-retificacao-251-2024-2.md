@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Retifica o Aviso n.º 4694/2024/2, publicado no Diário da República, 2.ª série, n.º 45, de 4 de março de 2024
 
-Aviso n.º 4694/2024/2, publicado no Diário da República, 2.ª série, n.º 45, de 4 de março de 2024, retifica-se que, na p. 144, onde se lê "João Monteiro da Costa, em 26 de novembro de 2022" deve ler-se "João Monteiro da Costa, em 26 de novembro de 2023".
+Aviso n.º 4694/2024/2, publicado no Diário da República, 2.ª série, n.º 45, de 4 de março de 2024, retifica-se que, na p. 144, onde se lê "[nome], em 26 de novembro de 2022" deve ler-se "[nome], em 26 de novembro de 2023".
 
 7 de março de 2024. - A Vereadora Responsável pela Área de Recursos Humanos, Susana Santos Nogueira.
 

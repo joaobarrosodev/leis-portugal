@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 312/2004 (2.ª série)
 
-Declaração n.º 312/2004 (2.ª série). - Tendo em consideração o [Decreto-Lei n.º 128/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1990-331978), de 17 de Abril, declara-se que se encontra registado na Direcção-Geral do Ensino Superior como reitor da Universidade Católica Portuguesa o Prof. Doutor Manuel António Garcia Braga da Cruz, que foi reconduzido para novo mandato de quatro anos (2004-2008).
+Declaração n.º 312/2004 (2.ª série). - Tendo em consideração o [Decreto-Lei n.º 128/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1990-331978), de 17 de Abril, declara-se que se encontra registado na Direcção-Geral do Ensino Superior como reitor da Universidade Católica Portuguesa o Prof. Doutor [nome], que foi reconduzido para novo mandato de quatro anos (2004-2008).
 
 26 de Novembro de 2004. - O Subdirector-Geral, Mário G. S. Ferreira.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865594686:por
 title: Deliberação n.º 681/2024
 short_title: null
-summary: Designa o mestre Pedro Alexandre Tomás Luiz para o exercício em regime de substituição do cargo de coordenador do
-  Gabinete de Gestão de Instalações.
+summary: Designa o mestre [nome] para o exercício em regime de substituição do cargo de coordenador do Gabinete de Gestão
+  de Instalações.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,66 +97,16 @@ O cargo de Coordenador do Gabinete de Gestão de Instalações se encontra vago 
 
 Assim, o Conselho Diretivo deliberou em 22 de março de 2024:
 
-1 - Designar o mestre Pedro Alexandre Tomás Luiz como Coordenador do Gabinete de Gestão de Instalações, em regime de substituição, com efeitos a 3 de abril de 2024, cuja aptidão e competência técnica para o exercício das respetivas funções são comprovadas pela nota curricular anexa.
+1 - Designar o mestre [nome] como Coordenador do Gabinete de Gestão de Instalações, em regime de substituição, com efeitos a 3 de abril de 2024, cuja aptidão e competência técnica para o exercício das respetivas funções são comprovadas pela nota curricular anexa.
 
 2 - A publicação desta deliberação no Diário da República, conforme determina o n.º 11 do artigo 21.º do EPD.
 
-3 - Agradecer ao Eng.º Rúben André Ferreira da Conceição Martins Silveiro o empenho e profissionalismo que colocou no exercício das funções que ora cessa.
+3 - Agradecer ao Eng.º [nome] o empenho e profissionalismo que colocou no exercício das funções que ora cessa.
 
 3 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 Nota curricular
 
-Dados pessoais:
-
-Pedro Alexandre Tomás Luís.
-
-Data de nascimento: 4 de dezembro de 1982.
-
-Habilitações académicas:
-
-Mestrado em Gestão de Recursos Humanos no Instituto Superior de Economia e Gestão.
-
-Licenciatura em Direito na Faculdade de Direito da Universidade de Lisboa. Licenciatura em Psicologia no Instituto Superior de Psicologia Aplicada.
-
-Situação e experiência profissional:
-
-Técnico especialista do Gabinete do Secretário de Estado da Saúde do XXIII Governo Constitucional.
-
-Coordenador do Gabinete de Auditoria Interna da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P. (20202022).
-
-Chefe de Equipa Multidisciplinar na Inspeção-Geral das Atividades em Saúde (2019-2020).
-
-Inspetor na Inspeção-Geral das Atividades em Saúde (2016-2019).
-
-Técnico Superior na Administração Central do Sistema de Saúde, I. P. - Unidade de Gestão de Informação - (2014-2016).
-
-Técnico Superior do Gabinete de Gestão de Compras e Contratação Pública do Instituto Nacional de Emergência Médica, I. P. (2014).
-
-Coordenador do Gabinete de Planeamento e Desenvolvimento de Recursos Humanos no Instituto Nacional de Emergência Médica, I. P. (2013-2014).
-
-Técnico Superior do Departamento de Gestão de Recursos Humanos do Instituto Nacional de Emergência Médica, I. P. (2009-2013).
-
-Técnico de Ambulância de Emergência no Instituto Nacional de Emergência Médica, I. P. (2007-2008).
-
-Outras atividades:
-
-2023 - Formador do módulo de Gestão de Práticas e Processos, Lei Anticorrupção de Portugal e Programas de Compliance no cenário público - da I Experiência em Saúde organizado pelo ISCTE Executive Education e a Universidade Albert Einestein (Brasil);
-
-2022 - Orador no Seminário “Modelos de gestão de risco no combate à fraude e corrupção | Novas abordagens no contexto do PRR” com o tema “Avaliação de risco partilhada, como instrumento de gestão, auditoria e fiscalização” organizado pelos Serviços Partilhados do Ministério da Saúde, E. P. E.
-
-2022 - Orador no Webinar com o tema “Portuguese new anti-corruption legislation: why is this regulation so innovative?” organizado pela European Healthcare Fraud & Corruption Network.
-
-2021 - Orador na “14th European Healthcare Fraud & Corruption Network International Conference”, com o tema “Blindspots of the Risk Model” organizado pela European Healthcare Fraud & Corruption Network;
-
-2019 - Orador no Seminário anual do Grupo de Coordenador do Controlo Interno do Ministério da Saúde, com o tema “Mecanismos de Controlo e Monitorização das Ausências ao Trabalho”.
-
-2018 - Orador no Seminário “Serões da Saúde”, com o tema “Governação Clínica e de Saúde nos Cuidados de Saúde Primários”;
-
-2017-2021 - Membro da Comissão de Peritos da distinção “Marca Entidade Empregadora Inclusiva” organizada Instituto do Emprego e Formação Profissional, I. P.
-
-Louvores:
-
-Louvor n.º 392/2023 - pelas funções desempenhadas na Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
+[…]
 
 317661487

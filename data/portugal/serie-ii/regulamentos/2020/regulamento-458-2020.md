@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,7 +215,7 @@ b) Valor patrimonial(maior que) (euro)150.000 - sem isenção;
 
 10 - Benefícios na utilização das Piscinas do Concelho, sem prejuízo do respeito pela lotação máxima de utilização definida para cada um dos equipamentos, nomeadamente:
 
-a) Isenção de Pagamento para o Bombeiro e seus descendentes diretos nas Piscinas de La Salette;
+a) Isenção de Pagamento para o Bombeiro e seus descendentes diretos nas Piscinas de [nome];
 
 b) Isenção de pagamento para o Bombeiro nas piscinas Municipais no Regime Livre, da parte da manhã, e 50 % no restante horário;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 41, suplemento, de 27 de fevereiro de 2026, retifica-se a [Deliberação (extrato) n.º 215-A/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/215-a-2026-1063793711). Assim, onde se lê:
 
-«Procuradora da República Inês da Silva Ribeiro - Porto/Vila Nova de Gaia - DIAP;»
+«Procuradora da República [nome] - Porto/Vila Nova de Gaia - DIAP;»
 
 deve ler-se:
 
-«Procuradora da República Inês da Silva Ribeiro - Porto/Vila Nova de Gaia - Local Criminal - DIAP;»
+«Procuradora da República [nome] - Porto/Vila Nova de Gaia - Local Criminal - DIAP;»
 
 2 de março de 2026. - A Secretária-Geral da Procuradoria-Geral da República, Carla Costa.
 

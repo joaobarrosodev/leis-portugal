@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3380423:por
 title: Despacho (extracto) n.º 6667/2009
 short_title: null
-summary: Nomeação definitiva na categoria de professor associado com agregação - Doutor Paulo de Lyz Girou Martins Ferrinho
+summary: Nomeação definitiva na categoria de professor associado com agregação - Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por despacho de 12/02/2009, do Reitor da UNL:
 
-Doutor Paulo de Lyz Girou Martins Ferrinho, Professor Associado com Agregação, de nomeação provisória do IHMT - autorizada a nomeação definitiva na categoria de Professor Associado com Agregação do grupo de disciplinas de Saúde Internacional, do quadro deste Instituto, com efeitos a 03/12/2008.
+Doutor [nome], Professor Associado com Agregação, de nomeação provisória do IHMT - autorizada a nomeação definitiva na categoria de Professor Associado com Agregação do grupo de disciplinas de Saúde Internacional, do quadro deste Instituto, com efeitos a 03/12/2008.
 
 19 de Fevereiro de 2009. - A Secretária Executiva, Maria José de Freitas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1156/2001 - AP. - Por deliberação de 16 de Maio de 2001 do administrador-delegado deste Centro Regional:
 
-Isaura Maria Ferreira Loureiro, enfermeira especialista do quadro de pessoal desta Instituição - autorizada a exoneração a partir de 8 de Maio de 2001.
+[nome], enfermeira especialista do quadro de pessoal desta Instituição - autorizada a exoneração a partir de 8 de Maio de 2001.
 
 17 de Maio de 2001. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

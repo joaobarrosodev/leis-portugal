@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 701/2025/2
 
-Por ter saído com inexatidão o [Aviso n.º 17817/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/17817-2025-925409856), de 18 de julho, publicado no Diário da República, 2.ª série, n.º 137, de 18 de julho de 2025, referente à conclusão do período experimental da técnica superior Luísa Maria de Sousa Araújo, procede-se à retificação do mesmo.
+Por ter saído com inexatidão o [Aviso n.º 17817/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/17817-2025-925409856), de 18 de julho, publicado no Diário da República, 2.ª série, n.º 137, de 18 de julho de 2025, referente à conclusão do período experimental da técnica superior [nome], procede-se à retificação do mesmo.
 
 Assim, onde se lê:
 

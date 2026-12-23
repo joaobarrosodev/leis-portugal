@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206107826:por
 title: Regulamento n.º 35/2023
 short_title: null
-summary: Aprova o Regulamento do Concurso Lusófono da Trofa - Prémio Matilde Rosa Araújo
+summary: Aprova o Regulamento do Concurso Lusófono da Trofa - Prémio [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ validation:
 
 # Regulamento n.º 35/2023
 
-Sérgio Humberto Pereira da Silva, Presidente da Câmara Municipal da Trofa, torna público, nos termos e para os efeitos do disposto no artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, e para cumprimento do disposto no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação, que a Assembleia Municipal da Trofa, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, na sua sessão ordinária de 7 de dezembro de 2022, aprovou uma alteração ao Regulamento do Concurso Lusófono da Trofa "Prémio Matilde Rosa Araújo", que a seguir se transcreve, sob proposta da Câmara Municipal aprovada em reunião de 2 de dezembro de 2022, entrando em vigor nos cinco dias seguintes à data da publicação na 2.ª série do Diário da República.
+Sérgio Humberto Pereira da Silva, Presidente da Câmara Municipal da Trofa, torna público, nos termos e para os efeitos do disposto no artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, e para cumprimento do disposto no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação, que a Assembleia Municipal da Trofa, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, na sua sessão ordinária de 7 de dezembro de 2022, aprovou uma alteração ao Regulamento do Concurso Lusófono da Trofa "Prémio [nome]", que a seguir se transcreve, sob proposta da Câmara Municipal aprovada em reunião de 2 de dezembro de 2022, entrando em vigor nos cinco dias seguintes à data da publicação na 2.ª série do Diário da República.
 
 15 de dezembro de 2022. - O Presidente da Câmara Municipal, Sérgio Humberto Pereira da Silva.
 
-Concurso Lusófono da Trofa | Prémio Matilde Rosa Araújo
+Concurso Lusófono da Trofa | Prémio [nome]
 
 Regulamento
 
 Preâmbulo
 
-O Concurso Lusófono da Trofa | Prémio Matilde Rosa Araújo nasce em 2002 fruto da atividade de um dos projetos culturais do Município da Trofa mais emblemáticos, o coro dos Meninos Cantores do Município da Trofa, que, em 2000, viria a trabalhar "As canções da Tila", de Matilde Rosa Araújo, tornando-se na sua primeira obra gravada.
+O Concurso Lusófono da Trofa | Prémio [nome] nasce em 2002 fruto da atividade de um dos projetos culturais do Município da Trofa mais emblemáticos, o coro dos [nome] do Município da Trofa, que, em 2000, viria a trabalhar "As canções da Tila", de [nome], tornando-se na sua primeira obra gravada.
 
-Matilde Rosa Araújo, escritora e pedagoga portuguesa, nascida em Lisboa, em 1921, formada em Filologia Românica pela Faculdade de Letras da Universidade Clássica de Lisboa e distinguida com vários prémios de relevo, dedicou-se, entre muitas outras áreas, à literatura para a infância, sendo, também, autora de volumes sobre a importância da Literatura Infantojuvenil na formação da criança.
+[nome], escritora e pedagoga portuguesa, nascida em Lisboa, em 1921, formada em Filologia Românica pela Faculdade de Letras da Universidade Clássica de Lisboa e distinguida com vários prémios de relevo, dedicou-se, entre muitas outras áreas, à literatura para a infância, sendo, também, autora de volumes sobre a importância da Literatura Infantojuvenil na formação da criança.
 
-Mesmo sem qualquer ligação familiar à Trofa, Matilde Rosa Araújo fez questão de marcar presença na Trofa, em vários momentos culturalmente relevantes, e de ir alimentando esta relação cada vez mais fraterna e próxima com os Meninos Cantores do Município da Trofa e com o próprio Município. Como forma de homenagear essa dedicação, em 2002, aquando da sua criação, batiza-se o Concurso Lusófono da Trofa por Prémio Matilde Rosa Araújo.
+Mesmo sem qualquer ligação familiar à Trofa, [nome] fez questão de marcar presença na Trofa, em vários momentos culturalmente relevantes, e de ir alimentando esta relação cada vez mais fraterna e próxima com os [nome] do Município da Trofa e com o próprio Município. Como forma de homenagear essa dedicação, em 2002, aquando da sua criação, batiza-se o Concurso Lusófono da Trofa por Prémio [nome].
 
 É consensual a ideia de que uma língua não pode ser vista como um mero instrumento de expressão e comunicação pessoal. Uma língua deve ser entendida como um símbolo identitário e assumida como um meio de criação artística e cultural.
 
@@ -112,21 +114,21 @@ Sendo a língua portuguesa transversal e partilhada por vários povos, em 2009, 
 
 Recentes projeções das Nações Unidas confirmam um aumento considerável da população residente nos países de língua portuguesa, estimando-se que nas próximas três décadas ultrapassem os 500 milhões de pessoas. Serão mais de 500 milhões de pessoas distribuídas por nove países e por várias subculturas. Não se poderá negar, pois, que a riqueza da Língua Portuguesa assenta na sua pluralidade.
 
-Assim e na sequência do exposto, o Município da Trofa, no uso dos poderes definidos no artigo 241.º da Constituição da República Portuguesa, e no uso das atribuições definidas na alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, procedeu à alteração do Regulamento do Concurso Lusófono da Trofa | Prémio Matilde Rosa Araújo, aprovado nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, pela Assembleia Municipal de Trofa, em sessão ordinária de 7 de dezembro de 2022.
+Assim e na sequência do exposto, o Município da Trofa, no uso dos poderes definidos no artigo 241.º da Constituição da República Portuguesa, e no uso das atribuições definidas na alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, procedeu à alteração do Regulamento do Concurso Lusófono da Trofa | Prémio [nome], aprovado nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, pela Assembleia Municipal de Trofa, em sessão ordinária de 7 de dezembro de 2022.
 
 ###### Artigo 1.º — Objeto, entidade promotora e periodicidade
 
-1 - O presente regulamento estabelece as regras do Concurso Lusófono da Trofa "Prémio Matilde Rosa Araújo", iniciativa que pretende promover a escrita literária, a leitura e a ilustração no livro infantil.
+1 - O presente regulamento estabelece as regras do Concurso Lusófono da Trofa "Prémio [nome]", iniciativa que pretende promover a escrita literária, a leitura e a ilustração no livro infantil.
 
-2 - O Concurso Lusófono da Trofa | Prémio Matilde Rosa Araújo é organizado anualmente pela Câmara Municipal da Trofa, contando com o apoio do Camões, Instituto da Cooperação e da Língua, I. P.
+2 - O Concurso Lusófono da Trofa | Prémio [nome] é organizado anualmente pela Câmara Municipal da Trofa, contando com o apoio do Camões, Instituto da Cooperação e da Língua, I. P.
 
 ###### Artigo 2.º — Objetivos
 
-O Concurso Lusófono da Trofa | Prémio Matilde Rosa Araújo tem por objetivo promover a escrita criativa e valorizar a expressão literária, criar e consolidar hábitos de leitura e escrita, divulgar autores de língua portuguesa dos países da Comunidade de Países da Língua Portuguesa e promover a ilustração na literatura infantil.
+O Concurso Lusófono da Trofa | Prémio [nome] tem por objetivo promover a escrita criativa e valorizar a expressão literária, criar e consolidar hábitos de leitura e escrita, divulgar autores de língua portuguesa dos países da Comunidade de Países da Língua Portuguesa e promover a ilustração na literatura infantil.
 
 ###### Artigo 3.º — Modalidades
 
-O Concurso Lusófono da Trofa | Prémio Matilde Rosa Araújo contempla duas categorias:
+O Concurso Lusófono da Trofa | Prémio [nome] contempla duas categorias:
 
 1) Conto infantil
 
@@ -140,9 +142,9 @@ O Concurso Lusófono da Trofa | Prémio Matilde Rosa Araújo contempla duas cate
 
 ###### Artigo 5.º — Prémios
 
-1 - O Concurso Lusófono da Trofa - Prémio Matilde Rosa Araújo concederá os seguintes prémios:
+1 - O Concurso Lusófono da Trofa - Prémio [nome] concederá os seguintes prémios:
 
-1.1 - Prémio Matilde Rosa Araújo, no valor de (euro)2.500,00 (dois mil e quinhentos euros), para o Melhor Conto.
+1.1 - Prémio [nome], no valor de (euro)2.500,00 (dois mil e quinhentos euros), para o Melhor Conto.
 
 1.2 - Prémio Ilustração, no valor de (euro)2.500,00 (dois mil e quinhentos euros), para a melhor ilustração.
 
@@ -160,9 +162,9 @@ O Concurso Lusófono da Trofa | Prémio Matilde Rosa Araújo contempla duas cate
 
 1 - O Município da Trofa garante a publicação da primeira edição da obra vencedora.
 
-2 - O texto selecionado pelo júri como vencedor do Prémio Matilde Rosa Araújo poderá ser objeto de revisão editorial, comprometendo-se, o seu autor, a trabalhar em estreita colaboração com a editora parceira do Município da Trofa e a finalizar a obra para efeitos de publicação, nos prazos definidos.
+2 - O texto selecionado pelo júri como vencedor do Prémio [nome] poderá ser objeto de revisão editorial, comprometendo-se, o seu autor, a trabalhar em estreita colaboração com a editora parceira do Município da Trofa e a finalizar a obra para efeitos de publicação, nos prazos definidos.
 
-3 - Para efeito de publicação, o vencedor do Prémio Ilustração ilustrará o conto vencedor do Prémio Matilde Rosa Araújo.
+3 - Para efeito de publicação, o vencedor do Prémio Ilustração ilustrará o conto vencedor do Prémio [nome].
 
 ###### Artigo 7.º — Entrega dos trabalhos
 
@@ -314,9 +316,9 @@ Díli
 
 2 - Ilustrações:
 
-2.1 - Cada candidatura ao prémio ilustração implica a apresentação de duas ilustrações diferentes, subordinadas, obrigatoriamente, a um mesmo excerto, à escolha do candidato, de uma das obras de Matilde Rosa Araújo.
+2.1 - Cada candidatura ao prémio ilustração implica a apresentação de duas ilustrações diferentes, subordinadas, obrigatoriamente, a um mesmo excerto, à escolha do candidato, de uma das obras de [nome].
 
-2.2 - As ilustrações devem ser apresentadas em suporte papel, em tamanho A3, devendo ser acompanhadas pelo excerto da obra de Matilde Rosa Araújo que serviu de base para a elaboração do trabalho;
+2.2 - As ilustrações devem ser apresentadas em suporte papel, em tamanho A3, devendo ser acompanhadas pelo excerto da obra de [nome] que serviu de base para a elaboração do trabalho;
 
 2.3 - Os candidatos que realizem trabalhos a partir de técnica digital deverão imprimir as ilustrações, tendo em conta o referido na alínea anterior.
 
@@ -336,7 +338,7 @@ Díli
 
 4 - Os candidatos que submetam mais que um trabalho a concurso, em qualquer uma das modalidades, poderão, caso queiram, utilizar o mesmo pseudónimo para os vários trabalhos.
 
-5 - Sem prejuízo do constante nos artigos 7.º (Entrega dos Trabalhos) e 9.º (imposições técnicas e submissão dos trabalhos), os trabalhos deverão ser enviados ou entregues em envelope fechado, com inscrição do pseudónimo no espaço destinado ao remetente e inscrição do Concurso Lusófono da Trofa | Prémio Matilde Rosa Araújo, no espaço destinado ao destinatário;
+5 - Sem prejuízo do constante nos artigos 7.º (Entrega dos Trabalhos) e 9.º (imposições técnicas e submissão dos trabalhos), os trabalhos deverão ser enviados ou entregues em envelope fechado, com inscrição do pseudónimo no espaço destinado ao remetente e inscrição do Concurso Lusófono da Trofa | Prémio [nome], no espaço destinado ao destinatário;
 
 6 - Nas folhas do(s) trabalho(s) submetido(s) a concurso e no exterior dos envelopes não pode constar qualquer inscrição que revele a identidade do concorrente, sob pena de exclusão.
 
@@ -400,7 +402,7 @@ Os autores dos trabalhos autorizam a divulgação e utilização, de forma gratu
 
 4 - Os contos não premiados e não devolvidos no prazo de 1 ano, após a sua receção na Câmara Municipal da Trofa, serão destruídos.
 
-5 - Os candidatos vencedores do Prémio Matilde Rosa Araújo e Prémio Ilustração ficam impedidos de submeter qualquer trabalho a concurso nos 3 anos subsequentes à conquista do seu prémio.
+5 - Os candidatos vencedores do Prémio [nome] ficam impedidos de submeter qualquer trabalho a concurso nos 3 anos subsequentes à conquista do seu prémio.
 
 6 - A Câmara Municipal da Trofa não se responsabiliza pela segurança ou estado de conservação dos originais submetidos a concurso.
 
@@ -412,20 +414,20 @@ Os autores dos trabalhos autorizam a divulgação e utilização, de forma gratu
 
 ###### Artigo 16.º — Tratamento de dados pessoais
 
-De acordo com o Regulamento Geral de Proteção de Dados e demais legislação atinente, enquanto responsável pelo tratamento de dados pessoais recolhidos para candidatura e participação no "Concurso Lusófono Trofa - Conto Infantil - Prémio Matilde Rosa Araújo", o Município da Trofa - Rua Prof. Mário Padrão, 318 - 4785-394 Trofa, informa o titular dos dados, ou quem os fornece, do seguinte:
+De acordo com o Regulamento Geral de Proteção de Dados e demais legislação atinente, enquanto responsável pelo tratamento de dados pessoais recolhidos para candidatura e participação no "Concurso Lusófono Trofa - Conto Infantil - Prémio [nome]", o Município da Trofa - Rua Prof. Mário Padrão, 318 - 4785-394 Trofa, informa o titular dos dados, ou quem os fornece, do seguinte:
 
-a) A finalidade do tratamento dos dados pessoais é expressa no presente Regulamento, mormente a utilização dos dados pessoais dos candidatos no âmbito do "Concurso Lusófono Trofa - Conto Infantil - Prémio Matilde Rosa Araújo", tendo com finalidade a condução dos processos de admissão, seleção e classificação dos candidatos de acordo com as normas do concurso e o cumprimento das obrigações legais daí decorrentes, na prossecução do respetivo interesse público.
+a) A finalidade do tratamento dos dados pessoais é expressa no presente Regulamento, mormente a utilização dos dados pessoais dos candidatos no âmbito do "Concurso Lusófono Trofa - Conto Infantil - Prémio [nome]", tendo com finalidade a condução dos processos de admissão, seleção e classificação dos candidatos de acordo com as normas do concurso e o cumprimento das obrigações legais daí decorrentes, na prossecução do respetivo interesse público.
 
-b) O fundamento legal deste tratamento é o cumprimento das finalidades do Regulamento "Concurso Lusófono Trofa - Conto Infantil - Prémio Matilde Rosa Araújo" e o cumprimento das obrigações legais daí decorrentes, recíprocas e para com as entidades públicas na prossecução do respetivo interesse público.
+b) O fundamento legal deste tratamento é o cumprimento das finalidades do Regulamento "Concurso Lusófono Trofa - Conto Infantil - Prémio [nome]" e o cumprimento das obrigações legais daí decorrentes, recíprocas e para com as entidades públicas na prossecução do respetivo interesse público.
 
 c) Os dados serão tratados por entidades terceiras/subcontratantes apenas por força de disposição legal ou por estrita necessidade da efetivação das finalidades suprarreferidas.
 
-d) Os dados pessoais recolhidos serão somente conservados pelo tempo estritamente necessário à referida candidatura e participação no "Concurso Lusófono Trofa - Conto Infantil - Prémio Matilde Rosa Araújo", ao cumprimento das demais finalidades estipuladas no Regulamento "Concurso Lusófono Trofa - Conto Infantil - Prémio Matilde Rosa Araújo" e ao cumprimento das obrigações legais daí decorrentes. Os dados dos titulares de contos não premiados serão eliminados ao fim de um ano, após a sua receção. Por defeito, e na falta de prazo expresso, os dados dos titulares de contos premiados serão guardados por um período de dez anos após o término do concurso.
+d) Os dados pessoais recolhidos serão somente conservados pelo tempo estritamente necessário à referida candidatura e participação no "Concurso Lusófono Trofa - Conto Infantil - Prémio [nome]", ao cumprimento das demais finalidades estipuladas no Regulamento "Concurso Lusófono Trofa - Conto Infantil - Prémio [nome]" e ao cumprimento das obrigações legais daí decorrentes. Os dados dos titulares de contos não premiados serão eliminados ao fim de um ano, após a sua receção. Por defeito, e na falta de prazo expresso, os dados dos titulares de contos premiados serão guardados por um período de dez anos após o término do concurso.
 
-e) O titular dos dados pode exercer os direitos previstos no Regulamento Geral de Proteção de Dados, designadamente, os direitos de informação, de acesso, de retificação, de apagamento, de limitação do tratamento, de portabilidade, de oposição, de reclamação para a autoridade de controlo - Comissão Nacional de Proteção de Dados - Av. D. Carlos I, n.º 134-1.º, 1200-651 Lisboa - email: geral@cnpd.pt - e de ser informado em caso de violação de dados, sem prejuízo das finalidades e dos prazos de conservação supra referidos.
+e) O titular dos dados pode exercer os direitos previstos no Regulamento Geral de Proteção de Dados, designadamente, os direitos de informação, de acesso, de retificação, de apagamento, de limitação do tratamento, de portabilidade, de oposição, de reclamação para a autoridade de controlo - Comissão Nacional de Proteção de Dados - Av. [morada]-1.º, [morada] Lisboa - email: geral@cnpd.pt - e de ser informado em caso de violação de dados, sem prejuízo das finalidades e dos prazos de conservação supra referidos.
 
 f) O contacto do Encarregados de Proteção de Dados do Município da Trofa é o dpo@mun-trofa.pt.
 
-g) A comunicação dos dados pessoais recolhidos dos candidatos, designadamente, do nome, da morada, da profissão e do número de identificação fiscal, constitui requisito de inscrição e participação no "Concurso Lusófono Trofa - Conto Infantil - Prémio Matilde Rosa Araújo", pelo que o titular está obrigado a fornecê-los e a atualizá-los.
+g) A comunicação dos dados pessoais recolhidos dos candidatos, designadamente, do nome, da morada, da profissão e do número de identificação fiscal, constitui requisito de inscrição e participação no "Concurso Lusófono Trofa - Conto Infantil - Prémio [nome]", pelo que o titular está obrigado a fornecê-los e a atualizá-los.
 
 316016424

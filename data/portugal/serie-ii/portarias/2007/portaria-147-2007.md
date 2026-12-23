@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Tornando-se necessário preencher quatro lugares do quadro de saúde/medicina e 
 
 Medicina:
 
-Aspirante 1991078, Leonel Bernardo Ricardo.
+Aspirante [número], [nome].
 
-Aspirante 1991079, Ricardo Jorge António Cardoso Gomes.
+Aspirante [número], [nome].
 
-Aspirante 1991081, Gonçalo José Rosa Inácio Rodrigues.
+Aspirante [número], [nome].
 
-Aspirante 1991080, Francisco Manuel Moscovo Costa.
+Aspirante [número], [nome].
 
 Veterinária:
 
-Aspirante 1991083, Hugo Manuel Bernardo Rocha.
+Aspirante [número], [nome].
 
-Aspirante 1991082, Patrícia Isabel Figueiredo Jorge.
+Aspirante [número], [nome].
 
 Estes militares são inscritos na lista de antiguidade no seu posto e quadro por ordem decrescente da classificação no respectivo curso de ingresso, nos termos do n.º 2, contando a antiguidade desde 1 de Outubro de 2004, nos termos do n.º 3, ambos do artigo 195.º do Estatuto dos Militares da Guarda Nacional Republicana, data a partir da qual lhes são devidos os vencimentos do novo posto, por força do n.º 2 do artigo 133.º do mesmo Estatuto.
 

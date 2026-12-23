@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46502
 title: Autorização da CNPD n.º 6328/2012
 short_title: null
-summary: Mónica Isabel Sampaio Gaiolas — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Mónica Isabel Sampaio Gaiolas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 6429/2012
 AUTORIZAÇÃON° 6328 12012
 Do Pedido
-Mónica Isabel Sampaio Gaiolas, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a "Aprendizagem da linguagem escrita nos dois primeiros anos de escolaridade e sua relação com o conhecimento metalinguístico".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a "Aprendizagem da linguagem escrita nos dois primeiros anos de escolaridade e sua relação com o conhecimento metalinguístico".
 Serão incluídas no estudo aproximadamente oitenta crianças de nacionalidade e naturalidade portuguesa, a frequentar o 1.° ano do ensino básico de quatro Agrupamentos de Escolas do concelho de Lisboa.
 Para a realização do presente estudo, serão efetuadas as seguintes avaliações às crianças:
 Avaliação da cognição - tarefas aplicadas individualmente, que se destinam a avaliar o raciocínio, a memória e a nomeação verbal das crianças e que é unicamente realizada uma vez no início do estudo (início do ano letivo 2012/2013).
@@ -118,7 +118,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Mónica Isabel Sampaio Gaiolas
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Aprendizagem da linguagem escrita nos dois primeiros anos de escolaridade e sua relação com o conhecimento metalinguístico".
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (idade, género, escolaridade, nacionalidade, naturalidade, concelho e freguesia de residência frequência de jardim de infância no ano transato), constituição do agregado familiar (grau de parentesco), encarregado de educação (grau de parentesco, idade, nacionalidade, naturalidade, habilitações literárias e profissão), pais (idade, nacionalidade, naturalidade, habilitações literárias e profissão), avaliação da cognição, avaliação do conhecimento metalinguístico, avaliação da leitura, avaliação da escrita e gravação áudio da leitura.
 Entidades a quem podem ser comunicados: Não há.

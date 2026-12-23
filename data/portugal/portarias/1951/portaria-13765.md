@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13765-1951-592503
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13765-1951-592503
+  content_url: https://files.diariodarepublica.pt/1s/1951/12/25900/11251125.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:08:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 437150b727fe458c125095d4570b233cde901f59930a799369f16b4b8e4e4bd3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:08:47Z'
+  checked_at: '2026-12-23T14:49:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13765
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/25900/11251125.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/25900/11251125.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Finanças, nos termos do Decreto-Lei n.º 29:105, de 8 de Novembro de 1938, que na actual tabela de valores de exportação, publicada pela Portaria n.º 13:611, de 18 de Julho de 1951, se introduzam as seguintes al terações:
+
+Designação das mercadorias Unidade Valor Estanho metálico, em bruto ou afinado | Quilograma 70800 Calçado de couro:
+
+—— até ao número 17. +. ...... Par 30800 —— do número 18 até ao número 383. . » 70300 -— de número superior . . ..... » 150300
+
+Ministério das Finanças, 13 de Dezembro de 1951. — O Ministro das Finanças, Artur Aguedo de Oliveira.

@@ -915,7 +915,7 @@
    "heading": "Artigo 23.º — Entidades",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 23.º — Entidades\n\nSão responsáveis pela gestão da Guarda as seguintes entidades:\n\n1 - General Comandante-Geral;\n\n2 - 2.º Comandante-Geral;\n\n3 - Comandante do CARI;\n\n4 - Directores das Direcções do CARI;\n\n5 - Comandantes e 2.os comandantes das unidades;\n\n6 - Director do Centro Clínico;\n\n7 - Comandante da Unidade de Apoio Geral."
+   "markdown": "###### Artigo 23.º — Entidades\n\nSão responsáveis pela gestão da Guarda as seguintes entidades:\n\n1 - General Comandante-Geral;\n\n2 - 2.º Comandante-Geral;\n\n3 - Comandante do CARI;\n\n4 - [nome];\n\n5 - Comandantes e 2.os comandantes das unidades;\n\n6 - Director do Centro Clínico;\n\n7 - Comandante da Unidade de Apoio Geral."
   },
   "7445a66c39e06a69": {
    "fragment_id": null,
@@ -2907,7 +2907,7 @@
    "heading": "Artigo 213.º — Hino Nacional",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 213.º — Hino Nacional\n\nO Hino Nacional é A Portuguesa, música de Alfredo Keil e poema de Henrique Lopes de Mendonça, composta em 1890 e consagrada, por Decreto de 19 de Junho de 1911 pela Assembleia Nacional Constituinte, como Hino Nacional Português, ratificado pelo n.º 2 do artigo 11.º da actual Constituição da República."
+   "markdown": "###### Artigo 213.º — Hino Nacional\n\nO Hino Nacional é A Portuguesa, música de [nome] e poema de [nome], composta em 1890 e consagrada, por Decreto de 19 de Junho de 1911 pela Assembleia Nacional Constituinte, como Hino Nacional Português, ratificado pelo n.º 2 do artigo 11.º da actual Constituição da República."
   },
   "55b5d5b264fbc88a": {
    "fragment_id": null,

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ Quadro de oficiais TINF:
 
 Major:
 
-CAP TINF Q 034032-E, Carlos Alberto da Assunção Lopes - IAEFA.
+CAP TINF Q [número], [nome] - IAEFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TINF 020228-C, José Carlos Faria Trindade, verificada em 1 de Junho de 1998.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TINF [número], [nome], verificada em 1 de Junho de 1998.
 
 Conta a antiguidade e os efeitos administrativos desde 26 de Março de 1999.
 

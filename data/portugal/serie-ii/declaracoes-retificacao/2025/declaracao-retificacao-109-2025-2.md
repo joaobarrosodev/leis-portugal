@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos se torna público que o [Aviso n.º 2168/2025/2](https:/
 
 Onde se lê:
 
-Cristina Isabel Alfaiate Pássaro - Carreira de técnico superior, 2.ª posição remuneratória, nível remuneratório 21, a que corresponde o valor mensal de 1705,73 euros.
+[nome] - Carreira de técnico superior, 2.ª posição remuneratória, nível remuneratório 21, a que corresponde o valor mensal de 1705,73 euros.
 
 deve ler-se:
 
-Cristina Isabel Alfaiate Pato - Carreira de técnico superior, 2.ª posição remuneratória, nível remuneratório 21, a que corresponde o valor mensal de 1705,73 euros.
+[nome] - Carreira de técnico superior, 2.ª posição remuneratória, nível remuneratório 21, a que corresponde o valor mensal de 1705,73 euros.
 
 23 de janeiro de 2025. - O Presidente da Junta de Freguesia de Benfica, Ricardo Marques.
 

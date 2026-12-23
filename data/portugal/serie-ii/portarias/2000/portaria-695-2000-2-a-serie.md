@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ Oficiais PA RC
 
 Tenente:
 
-ALF PA 120297-K, Alberto José Vital - AT1.
+ALF PA [número], [nome] - AT1.
 
-ALF PA 120296-A, Pedro Miguel dos Santos Alexandre - BA11.
+ALF PA [número], [nome] - BA11.
 
-ALF PA 120329-A, Miguel Alves Colaço - COFA.
+ALF PA [número], [nome] - COFA.
 
-ALF PA 120307-L, Rita Alexandra Bilhastre Sobral - BA6.
+ALF PA [número], [nome] - BA6.
 
 Contam a antiguidade e os efeitos administrativos desde 26 de Outubro de 1999.
 

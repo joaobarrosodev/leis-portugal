@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2207/2001
 
-Deliberação n.º 2207/2001. - O conselho directivo do Instituto de Solidariedade e Segurança Social delibera delegar no administrador-delegado do Centro, Dr. Nuno Augusto Dias Filipe, a autorização para alienar bens móveis, na sequência do encerramento do Lar Residencial de Alcobaça.
+Deliberação n.º 2207/2001. - O conselho directivo do Instituto de Solidariedade e Segurança Social delibera delegar no administrador-delegado do Centro, Dr. [nome], a autorização para alienar bens móveis, na sequência do encerramento do Lar Residencial de Alcobaça.
 
 17 de Maio de 2001. - O Conselho Directivo: (Assinaturas ilegíveis.)

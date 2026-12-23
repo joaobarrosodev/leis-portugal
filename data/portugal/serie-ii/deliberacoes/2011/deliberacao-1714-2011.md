@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1514207:por
 title: Deliberação n.º 1714/2011
 short_title: null
-summary: Celebra contrato de trabalho em funções públicas por tempo indeterminado com o licenciado Jorge Manuel Alves Pires,
-  na categoria de técnico superior da carreira técnica superior, para o mapa de pessoal do ACES Baixo Mondego II
+summary: Celebra contrato de trabalho em funções públicas por tempo indeterminado com o licenciado [nome], na categoria de
+  técnico superior da carreira técnica superior, para o mapa de pessoal do ACES Baixo Mondego II
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Directivo da ARSC, IP de 30 de Agosto de 2011:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de técnico superior, da carreira técnica superior, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Jorge Manuel Alves Pires, na categoria de técnico superior, da carreira técnica superior área de direito, do mapa de pessoal do ACES Baixo Mondego II, da ARSC,IP, posicionado na 2.ª posição remuneratória, nível 15, a que corresponde a remuneração de 1 201,48 (euro), com efeitos a 1 de Setembro de 2011.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de técnico superior, da carreira técnica superior, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de técnico superior, da carreira técnica superior área de direito, do mapa de pessoal do ACES Baixo Mondego II, da ARSC,IP, posicionado na 2.ª posição remuneratória, nível 15, a que corresponde a remuneração de 1 201,48 (euro), com efeitos a 1 de Setembro de 2011.
 
 31 de Agosto de 2011. - O Presidente do Conselho de Directivo, Dr. João Pedro Pimentel.
 

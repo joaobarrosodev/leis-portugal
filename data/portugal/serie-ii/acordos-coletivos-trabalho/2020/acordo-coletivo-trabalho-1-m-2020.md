@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:128144602:por
-title: Acordo Coletivo de Trabalho n.º 1-M/2020
+title: Acordo Coletivo de Trabalho n.º 1-M/[número]
 short_title: null
 summary: Acordo Coletivo de Empregador Público entre a Freguesia de Pedrógão e o STAL
 jurisdiction: portugal
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
   errors: []
 ---
 
-# Acordo Coletivo de Trabalho n.º 1-M/2020
+# Acordo Coletivo de Trabalho n.º 1-M/[número]
 
 Acordo Coletivo de Empregador Público entre a Freguesia de Pedrógão e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins
 
@@ -397,19 +399,19 @@ Pelo Empregador Público:
 
 Pela Freguesia de Pedrógão:
 
-Maria Peregrina Canhoto Paixão, na qualidade de Presidente.
+[nome], na qualidade de Presidente.
 
-Carlos Manuel Parreira Pegas, na qualidade de Tesoureiro.
+[nome], na qualidade de Tesoureiro.
 
-Dário João Charrua Paixão, na qualidade de Secretário.
+[nome], na qualidade de Secretário.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Vasco de Brito Soares Santana, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Delmiro Aureliano Neves Ramos Palma, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 20 de maio de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 48/2019, a fls. 9 do Livro n.º 3.
 

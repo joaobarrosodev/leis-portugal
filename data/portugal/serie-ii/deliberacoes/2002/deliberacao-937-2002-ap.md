@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,25 +86,25 @@ validation:
 
 Deliberação n.º 937/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 21 de Março de 2002, foram nomeados os seguintes enfermeiros:
 
-Ana Paula Costa Carvalho - 2.º escalão.
+[nome] - 2.º escalão.
 
-Ema Luísa Carvalho Babo - 2.º escalão.
+[nome] - 2.º escalão.
 
-António José Alves Magalhães - 1.º escalão.
+[nome] - 1.º escalão.
 
-Clemente Neves de Sousa - 2.º escalão.
+[nome] - 2.º escalão.
 
-Domingos Ferreira Leal - 2.º escalão.
+[nome] - 2.º escalão.
 
-Manuel João Morais - 2.º escalão.
+[nome] - 2.º escalão.
 
-Patrícia Micaela Pinto Fernandes - 1.º escalão.
+[nome] - 1.º escalão.
 
-Pedro Hugo Vieira Silva - 1.º escalão.
+[nome] - 1.º escalão.
 
-Ricardo Bruno Rodrigues Duarte - 2.º escalão.
+[nome] - 2.º escalão.
 
-Sandra Cristina Guedes Moreira Fonseca - 1.º escalão.
+[nome] - 1.º escalão.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1562/2003. - Por deliberação de 11 de Agosto de 2003 do conselho de administração do Hospital Garcia de Orta, S. A.:
 
-Maria José Martins da Rosa Manata, assistente graduada de Infecciologia do quadro do Hospital Garcia de Orta, S. A. - autorizada a exoneração, ao abrigo da alínea c) do n.º 1 do artigo 34.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 11 de Agosto de 2003.
+[nome], assistente graduada de Infecciologia do quadro do Hospital Garcia de Orta, S. A. - autorizada a exoneração, ao abrigo da alínea c) do n.º 1 do artigo 34.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 11 de Agosto de 2003.
 
 30 de Setembro de 2003. - Pelo Conselho de Administração, Paulo Martins.

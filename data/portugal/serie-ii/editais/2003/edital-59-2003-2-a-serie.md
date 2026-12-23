@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,36 +102,36 @@ Os(as) candidatos(as) poderão ainda vir a ser entrevistados(as) e convidados(as
 
 A candidatura deverá ser acompanhada de curriculum vitae detalhado (incluindo actividade docente, listagem de publicações e participação em projectos), datado e assinado; cópias de artigos científicos, seleccionados entre os publicados (ou aceites para publicação) nos últimos cinco anos; da indicação do nome de duas personalidades científicas que possam dar referência sobre o(a) candidato(a); fotocópia simples do bilhete de identidade e outra documentação comprovando a posse dos graus académicos e das habilitações profissionais e enviada, no prazo de 20 dias úteis a partir da data da publicitação deste edital no Diário da República, ao director do Instituto de Higiene e Medicina Tropical/UNL, Rua da Junqueira, 96, 1349-008 Lisboa.
 
-Contacto: secretariado da direcção do IHMT, telefone: 213652600; fax: 213632105.
+Contacto: secretariado da direcção do IHMT, telefone: [número]; fax: [número].
 
 As candidaturas serão apreciadas pelo júri constituído por:
 
-Doutor António Fernando Correia de Campos, professor catedrático da Escola Nacional de Saúde Pública, da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Escola Nacional de Saúde Pública, da Universidade Nova de Lisboa.
 
-Doutor António José dos Santos Grácio, professor catedrático do IHMT, da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático do IHMT, da Universidade Nova de Lisboa.
 
-Doutor Augusto César Magalhães Sant'Ana, professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
 
-Doutora Isabel Maria Vieira Spencer Martins, professora catedrática da Faculdade de Ciência e Tecnologia da Universidade Nova de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciência e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor João Carlos Figueiredo de Sousa, professor catedrático da Faculdade de Farmácia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Farmácia da Universidade do Porto.
 
-Doutor José Henrique Dias Pinto de Barros, professor catedrático da Faculdade de Medicina da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade do Porto.
 
-Doutor José Manuel Domingos Pereira Miguel, professor catedrático da Faculdade de Medicina da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Lisboa.
 
-Doutora Maria Amélia Afonso Grácio, professora catedrática do IHMT, da Universidade Nova de Lisboa.
+Doutora [nome], professora catedrática do IHMT, da Universidade Nova de Lisboa.
 
-Doutora Maria Wanda Fernandes de Freitas Canas Ferreira, professora catedrática do IHMT, da Universidade Nova de Lisboa.
+Doutora [nome], professora catedrática do IHMT, da Universidade Nova de Lisboa.
 
-Doutora Natércia Julieta Fernandes Teixeira Serra Rodeia, professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor Salvador Manuel Massano Cardoso, professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
 
 Doutor Virgílio Estólio do Rosário, professor catedrático do IHMT, da Universidade Nova de Lisboa.
 
-Doutor Cláudio Henrique Sunkel Cariola, professor associado com agregação do Instituto de Biologia Molecular e Celular, da Universidade do Porto.
+Doutor [nome], professor associado com agregação do Instituto de Biologia Molecular e Celular, da Universidade do Porto.
 
-Doutor José Augusto Gamito Melo Cristino, professor associado convidado com agregação da Faculdade de Medicina da Universidade de Lisboa.
+Doutor [nome], professor associado convidado com agregação da Faculdade de Medicina da Universidade de Lisboa.
 
 16 de Dezembro de 2002. - O Presidente do Conselho Científico, Virgílio Estólio do Rosário.

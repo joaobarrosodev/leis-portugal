@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1584/2002 - AP. - Por despacho do conselho de administração do Hospital de Nossa Senhora da Assunção - Seia de 1 de Julho de 2002:
 
-Ana Paula Abranches Costa - nomeada assistente graduada de radiologia após obtenção do grau de consultor da carreira médica hospitalar, conforme lista de classificação final publicada no Diário da República, 2.ª série, n.º 129, de 5 de Junho de 2002, para o quadro de pessoal do Hospital de Nossa Senhora da Assunção - Seia, índice 145, com efeitos a 5 de Junho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada assistente graduada de radiologia após obtenção do grau de consultor da carreira médica hospitalar, conforme lista de classificação final publicada no Diário da República, 2.ª série, n.º 129, de 5 de Junho de 2002, para o quadro de pessoal do Hospital de Nossa Senhora da Assunção - Seia, índice 145, com efeitos a 5 de Junho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Julho de 2002. - O Administrador-Delegado, Luís Manuel Chaves Soveral Botelho.

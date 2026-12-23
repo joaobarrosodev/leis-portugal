@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -246,7 +248,7 @@ O trabalhador-estudante deve comunicar aos serviços académicos, no prazo de de
 
 ###### Artigo 13.º — Dados pessoais
 
-1 - Os dados pessoais recolhidos ao abrigo do presente regulamento são tratados para a instrução e a decisão dos requerimentos e para a emissão dos comprovativos, limitam-se aos que sejam necessários a essas finalidades, são conservados pelos prazos fixados nos termos do Regulamento de Proteção de Dados Pessoais da Fundação Minerva/Universidade Lusíada e estão sujeitos a dever de confidencialidade.
+1 - Os dados pessoais recolhidos ao abrigo do presente regulamento são tratados para a instrução e a decisão dos requerimentos e para a emissão dos comprovativos, limitam-se aos que sejam necessários a essas finalidades, são conservados pelos prazos fixados nos termos do Regulamento de Proteção de Dados Pessoais da [nome]/Universidade Lusíada e estão sujeitos a dever de confidencialidade.
 
 2 - O requerente pode ocultar nos documentos apresentados a informação que não seja necessária à prova da condição de trabalhador, nomeadamente a retribuição e os descontos.
 

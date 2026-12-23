@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 # Portaria n.º 1204/2003 (2.ª série)
 
-Portaria n.º 1204/2003 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo 1 da secção I a I-8 da freguesia de Santo Agostinho, do concelho de Moura, com a área de 6101,0825 ha, em nome de Ermelinda Neves Bernardino Santos Jorge.
+Portaria n.º 1204/2003 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo [número] da secção I a I-[número] da freguesia de Santo Agostinho, do concelho de Moura, com a área de 6101,0825 ha, em nome de [nome].
 
-Na sequência do pedido de reversão dos lotes n.os 36-O, 76-F, 26-O, 15-F, 14-F, 27-O, 98-F e 11-F do atrás citado prédio, apresentado por Arnalda Neves Tavares da Costa e Nuno Tristão Neves, na qualidade de legítimos herdeiros do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que os ex-titulares, ora requerentes, detêm a posse dos lotes n.os 36-O, 11,3791 ha, 76-F, 3,0625 ha, 26-O, 10,1537 ha, 15-F, 3,85 ha, 14-F, 2,7750 ha, 27-O, 10,1280 ha, e 98-F, 4,7718 ha, provando-se ainda estar livre o lote n.º 11-F, 3,2750 ha.
+Na sequência do pedido de reversão dos lotes n.os 36-O, 76-F, 26-O, 15-F, 14-F, 27-O, 98-F e 11-F do atrás citado prédio, apresentado por [nome], na qualidade de legítimos herdeiros do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que os ex-titulares, ora requerentes, detêm a posse dos lotes n.os 36-O, 11,3791 ha, 76-F, 3,0625 ha, 26-O, 10,1537 ha, 15-F, 3,85 ha, 14-F, 2,7750 ha, 27-O, 10,1280 ha, e 98-F, 4,7718 ha, provando-se ainda estar livre o lote n.º 11-F, 3,2750 ha.
 
 Nestes termos:
 

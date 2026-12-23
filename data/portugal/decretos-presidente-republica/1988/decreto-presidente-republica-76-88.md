@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:672837:por
 title: Decreto do Presidente da República n.º 76/88
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Ilídio Eugénio Fernandes no processo n.º 3213/86
-  da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Ilídio [nome] no processo n.º [número] da 1.ª
+  Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Ilídio Eugénio Fernandes, de 33 anos de idade, no processo n.º 3213/86 da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa é revogada por indulto.
+A pena acessória de expulsão do País aplicada a Ilídio [nome], de 33 anos de idade, no processo n.º [número] da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1988.
 

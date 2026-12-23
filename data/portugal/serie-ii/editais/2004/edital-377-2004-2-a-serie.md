@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,18 +160,18 @@ Presidente - Prof.ª Doutora Maria Ana de Carvalho Viana Baptista, professora-co
 
 Vogais efectivos:
 
-Prof. Doutor Francisco Nunes Correia, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Prof. [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Prof. Doutor José Pereira Vieira, professor catedrático da Faculdade de Engenharia da Universidade do Minho.
+Prof. [nome], professor catedrático da Faculdade de Engenharia da Universidade do Minho.
 
-Prof.ª Doutora Maria da Graça Dias Alfaro Lopes, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Prof.ª [nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Professor Pedro Manuel Palma Leal Figueira, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
 Vogais suplentes:
 
-Professor Manuel Eduardo da Costa e Almeida Vasques, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Professor Jaime Daniel Gomes de Oliveira, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
 18 de Fevereiro de 2004. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

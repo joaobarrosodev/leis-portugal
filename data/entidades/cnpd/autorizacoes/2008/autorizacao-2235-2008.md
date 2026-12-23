@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9440
 title: Autorização da CNPD n.º 2235/2008
 short_title: null
-summary: ISABEL MARIA BRÁS DA SILVA MIRA — Videovigilância - Farmácia
+summary: '[nome] — Videovigilância - Farmácia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL MARIA BRÁS DA SILVA MIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 2471/2007
 AUTORIZAÇÃO N.° 2235
 /2008
-I - Pedido 1. Isabel Maria Brás da Silva (Farmácia Braz da Silva) veio notificar o tratamento de videovigilância a realizar na sua farmácia, sita na Rua Bento de Jesus Caraça, 46-
+[nome] veio notificar o tratamento de videovigilância a realizar na sua farmácia, sita na [morada]
 A, em Almada.
 A entidade declara que não existe Comissão de Trabalhadores.
 Pretende a responsável colocar três câmaras fixas, as quais procedem à gravação de imagens, no interior da sala de atendimento e, no exterior, à porta do atendimento nocturno.
@@ -102,8 +102,8 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 III - Conclusões:
 Considera-se, por isso, legítimo o tratamento - autorizando-se parcialmente a recolha de dados (artigos 8.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Isabel Maria Brás da Silva (Farmácia Braz da
-Silva).
+A. Responsável pelo tratamento - [nome] (Farmácia Braz da
+[nome]).
 B. Finalidade - Protecção de pessoas e bens.
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

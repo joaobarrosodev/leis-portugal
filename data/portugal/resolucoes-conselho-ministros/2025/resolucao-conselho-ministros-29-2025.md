@@ -153,7 +153,7 @@ Notas curriculares
 
 Nome: Pedro Miguel Sousa Pereira Guedes Moreira.
 
-Data de nascimento: 20 de junho de 1975.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -181,7 +181,7 @@ Entre fevereiro de 1995 e fevereiro de 1996 - Técnico de manutenção nas locom
 
 Nome: Sara Maria Pereira do Nascimento.
 
-Data de nascimento: 25 de maio de 1964.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -213,7 +213,7 @@ Entre 1990 e 1991 - Estágio Profissional na Cascaisconta, Gabinete de Contabili
 
 Nome: Ana Filipa Mendes Martins Pintado Ribeiro.
 
-Data de nascimento: 2 de novembro de 1970.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -247,7 +247,7 @@ Entre 1994 e 1996 - Chefe de Departamento, AKI Bricodis.
 
 Nome: Ana Maria Vicente da Silva Horta.
 
-Data de nascimento: 12 de maio de 1973.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -275,7 +275,7 @@ Funcionária pública desde 1997.
 
 Nome: João António Gomes Claro.
 
-Data de nascimento: 7 de agosto de 1971.
+Data de nascimento: [data].
 
 2 - Formação académica:
 

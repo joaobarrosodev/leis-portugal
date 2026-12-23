@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Edital n.º 487/2000 (2.ª série)
 
-Edital n.º 487/2000 (2.ª série). - 1 - Faz-se público que, por despacho de 27 de Junho de 2000 da directora da Escola Superior de Enfermagem do Dr. Lopes Dias, no uso de competência própria, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com o n.º 1 do artigo 9.º do [Decreto-Lei n.º 205/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1995-479387), de 8 de Agosto, e dos artigos 15.º e seguintes do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto, pelo prazo de 30 dias a contar da data da publicação do presente edital no Diário da República, concurso documental para provimento de uma vaga de professor-adjunto da carreira do pessoal docente do ensino superior politécnico existente no quadro de pessoal desta Escola, aprovado pelo [Decreto-Lei n.º 151/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-1988-285477), de 28 de Abril, alterado pela [Portaria n.º 305/95](https://diariodarepublica.pt/dr/detalhe/portaria/305-1995-229729), de 12 de Abril.
+Edital n.º 487/2000 (2.ª série). - 1 - Faz-se público que, por despacho de 27 de Junho de 2000 da directora da Escola Superior de Enfermagem do Dr. [nome], no uso de competência própria, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com o n.º 1 do artigo 9.º do [Decreto-Lei n.º 205/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1995-479387), de 8 de Agosto, e dos artigos 15.º e seguintes do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto, pelo prazo de 30 dias a contar da data da publicação do presente edital no Diário da República, concurso documental para provimento de uma vaga de professor-adjunto da carreira do pessoal docente do ensino superior politécnico existente no quadro de pessoal desta Escola, aprovado pelo [Decreto-Lei n.º 151/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-1988-285477), de 28 de Abril, alterado pela [Portaria n.º 305/95](https://diariodarepublica.pt/dr/detalhe/portaria/305-1995-229729), de 12 de Abril.
 
 2 - O concurso é aberto na área científica de Fundamentos de Enfermagem, a ele podem concorrer os candidatos com vínculo à função pública que se encontrem nas condições previstas no artigo 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e habilitados com o curso de especialização em Enfermagem Médico-Cirúrgica.
 
@@ -114,9 +116,9 @@ Edital n.º 487/2000 (2.ª série). - 1 - Faz-se público que, por despacho de 2
 
 4 - O conteúdo funcional é o descrito no n.º 4 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-5 - Local de trabalho - Escola Superior de Enfermagem do Dr. Lopes Dias e ou nos locais onde ela desenvolve a sua actividade.
+5 - Local de trabalho - Escola Superior de Enfermagem do Dr. [nome] e ou nos locais onde ela desenvolve a sua actividade.
 
-6 - O requerimento a solicitar a admissão ao concurso deverá ser dirigido à directora da Escola Superior de Enfermagem do Dr. Lopes Dias, entregue pessoalmente na Secretaria da Escola ou remetido pelo correio, em carta registada, com aviso de recepção, para a referida Escola, Largo do Dr. José Lopes Dias, apartado 59, 6001-909 Castelo Branco, nele constando: nome completo, filiação, data e local de nascimento, estado civil, número, data e arquivo do bilhete de identidade, residência e número de telefone, graus académicos e respectivas classificações finais, categoria profissional que actualmente possui e identificação do concurso a que se candidata, com a indicação do Diário da República que publicita o presente edital.
+6 - O requerimento a solicitar a admissão ao concurso deverá ser dirigido à directora da Escola Superior de Enfermagem do Dr. [nome], entregue pessoalmente na Secretaria da Escola ou remetido pelo correio, em carta registada, com aviso de recepção, para a referida Escola, Largo do Dr. José Lopes Dias, apartado 59, 6001-909 Castelo Branco, nele constando: nome completo, filiação, data e local de nascimento, estado civil, número, data e arquivo do bilhete de identidade, residência e número de telefone, graus académicos e respectivas classificações finais, categoria profissional que actualmente possui e identificação do concurso a que se candidata, com a indicação do Diário da República que publicita o presente edital.
 
 7 - O requerimento de admissão deve ser acompanhado dos seguintes documentos:
 
@@ -148,20 +150,20 @@ i) Três exemplares do curriculum vitae detalhado.
 
 12 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Ana Maria B. O. Dias Malva Vaz, directora.
+Presidente - [nome], directora.
 
 Vogais efectivos:
 
-Ana Paula Gonçalves Antunes Sapeta, professora-adjunta.
+[nome], professora-adjunta.
 
-António Luís Gil Lusio, professor-adjunto.
+[nome], professor-adjunto.
 
 Vogais suplentes:
 
-Maria Helena Miranda Fernandes Ribeiro, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria Elcínia Diniz da Silva Esteves, professora-adjunta.
+[nome], professora-adjunta.
 
-Todos os elementos do júri são funcionários da Escola Superior de Enfermagem do Dr. Lopes Dias.
+Todos os elementos do júri são funcionários da Escola Superior de Enfermagem do Dr. [nome].
 
 27 de Junho de 2000. - A Directora, Ana Maria B. O. Dias Malva Vaz.

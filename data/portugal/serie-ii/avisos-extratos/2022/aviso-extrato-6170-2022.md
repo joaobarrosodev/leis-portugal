@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -263,15 +265,15 @@ e) 5 (cinco) exemplares de um plano de gestão clínica de serviço ou unidade d
 
 O júri do processo de recrutamento aberto ao abrigo do presente aviso tem a seguinte composição:
 
-Presidente: Maria Violeta de Jesus Barreto Pimpão, Assistente Graduado Sénior de Medicina Geral e Familiar, em funções na Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
+Presidente: [nome], Assistente Graduado Sénior de Medicina Geral e Familiar, em funções na Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
 
-1.º vogal efetivo - Luísa Maria Duarte Sousa Rocha Vaz, Assistente Graduada Sénior de Medicina Geral e Familiar, em funções no Agrupamento de Centros de Saúde Almada Seixal, que substituirá a presidente do júri nas suas faltas e impedimentos;
+1.º vogal efetivo - [nome], Assistente Graduada Sénior de Medicina Geral e Familiar, em funções no Agrupamento de Centros de Saúde Almada Seixal, que substituirá a presidente do júri nas suas faltas e impedimentos;
 
-2.º vogal efetivo - António Manuel Leitão Dias, Assistente Graduado Sénior de Medicina Geral e Familiar, em funções no Agrupamento de Centros de Saúde Arrábida;
+2.º vogal efetivo - [nome], Assistente Graduado Sénior de Medicina Geral e Familiar, em funções no Agrupamento de Centros de Saúde Arrábida;
 
-1.º vogal suplente - Luísa Maria Nunes Ramos, Assistente Graduada Sénior de Medicina Geral e Familiar, em funções no Agrupamento de Centros de Saúde Oeste Sul;
+1.º vogal suplente - [nome], Assistente Graduada Sénior de Medicina Geral e Familiar, em funções no Agrupamento de Centros de Saúde Oeste Sul;
 
-2.º vogal suplente - Maria Isabel Araújo França Pereira Matos de Almeida, Assistente Graduada Sénior de Medicina Geral e Familiar, em funções no ACES Almada Seixal.
+2.º vogal suplente - [nome], Assistente Graduada Sénior de Medicina Geral e Familiar, em funções no ACES Almada Seixal.
 
 11 - As provas (discussão curricular e prova prática) serão realizadas nas instalações do Departamento de Recursos Humanos da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., sitas no 4.º piso, da morada identificada no ponto 9.1, em data e hora que o júri venha a fixar, sendo cada uma com duração não superior a 45 minutos.
 

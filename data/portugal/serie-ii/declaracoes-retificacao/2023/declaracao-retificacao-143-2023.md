@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 19758/2022](https://diariodarepublica.pt/dr/detalhe/aviso/19758-2022-202281076), publicado no Diário da República, 2.ª série, n.º 200, de 17 de outubro de 2022, deste modo procede-se à sua retificação, na medida em que onde se lê:
 
-«Nome: Ana Sofia de Sousa Ferreira.
+«Nome: [nome].
 
 Caracterização do posto de trabalho: funções de natureza executiva, de carácter manual ou mecânico, enquadradas em diretivas gerais bem definidas e com graus de complexidade variáveis; execução de tarefas de apoio elementares, indispensáveis ao funcionamento dos órgãos e serviços podendo comportar esforço físico; responsabilidade pelos equipamentos sob sua guarda e pela sua correta utilização, procedendo, quando necessário, à manutenção e reparação dos mesmos.
 
@@ -100,7 +102,7 @@ Posição remuneratória: nível 7.»
 
 deve ler-se:
 
-«Nome: Ana Sofia de Sousa Ferreira.
+«Nome: [nome].
 
 Caracterização do posto de trabalho: funções de natureza executiva, de carácter manual ou mecânico, enquadradas em diretivas gerais bem definidas e com graus de complexidade variáveis; execução de tarefas de apoio elementares, indispensáveis ao funcionamento dos órgãos e serviços podendo comportar esforço físico; responsabilidade pelos equipamentos sob sua guarda e pela sua correta utilização, procedendo, quando necessário, à manutenção e reparação dos mesmos.
 

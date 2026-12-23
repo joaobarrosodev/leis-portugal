@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2438262:por
 title: Declaração de Rectificação n.º 684/2009
 short_title: null
-summary: Rectificação da nomeação de Ana Margarida Ferreira Mendes Soares, para apoio à actividade parlamentar do deputado
-  não inscrito José Paulo Areia de Carvalho
+summary: Rectificação da nomeação de [nome], para apoio à actividade parlamentar do deputado não inscrito [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,17 +92,17 @@ validation:
 
 # Declaração de rectificação n.º 684/2009
 
-Nos termos do disposto nos n.os 1 e 2 do artigo 9.º do [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 28 de Julho de 2008, publicado no Diário da República n.º 145, de 29 de Julho de 2008, declara-se que foi publicado com inexactidão no Diário da República, 2.ª série, n.º 38, de 24 de Fevereiro de 2009, o despacho (extracto) n.º 6139/2009, a p. 7475, o despacho de nomeação da Ana Margarida Ferreira Mendes Soares:
+Nos termos do disposto nos n.os 1 e 2 do artigo 9.º do [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 28 de Julho de 2008, publicado no Diário da República n.º 145, de 29 de Julho de 2008, declara-se que foi publicado com inexactidão no Diário da República, 2.ª série, n.º 38, de 24 de Fevereiro de 2009, o despacho (extracto) n.º 6139/2009, a p. 7475, o despacho de nomeação da [nome]:
 
 Onde se lê:
 
-"Ana Margarida Ferreira Mendes Soares - nomeada, nos termos do n.º 9 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, para a categoria de assessora, para apoio à actividade parlamentar do Deputado Independente José Paulo Areia de Carvalho, com efeitos a partir do dia 2 de Janeiro de 2009, inclusive.
+"[nome] - nomeada, nos termos do n.º 9 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, para a categoria de assessora, para apoio à actividade parlamentar do Deputado Independente [nome], com efeitos a partir do dia 2 de Janeiro de 2009, inclusive.
 
 15 de Janeiro de 2009. - A Secretária-Geral, Adelina Sá Carvalho."
 
 deve ler-se:
 
-"Ana Margarida Ferreira Mendes Soares - nomeada, nos termos do n.º 9 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, para a categoria de assessora, para apoio à actividade parlamentar do Deputado Não Inscrito José Paulo Areia de Carvalho, com efeitos a partir do dia 2 de Janeiro de 2009, inclusive.
+"[nome] - nomeada, nos termos do n.º 9 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, para a categoria de assessora, para apoio à actividade parlamentar do Deputado Não Inscrito [nome], com efeitos a partir do dia 2 de Janeiro de 2009, inclusive.
 
 15 de Janeiro de 2009. - A Secretária-Geral, Adelina Sá Carvalho."
 

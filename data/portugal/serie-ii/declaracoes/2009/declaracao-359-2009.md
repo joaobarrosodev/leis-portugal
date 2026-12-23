@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2778073:por
 title: Declaração n.º 359/2009
 short_title: null
-summary: Punido com a pena disciplinar de reforma compulsiva, o segundo-sargento n.º 1950246, António José de Abreu Pinto
-  Correia
+summary: Punido com a pena disciplinar de reforma compulsiva, o segundo-sargento n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Declaração n.º 359/2009
 
-Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 14 de Setembro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Correcção, previsto no n.º 1, e n.º 2, alíneas a) e l), do artigo 14.º, e do Dever de Aprumo, previsto no n.º 1 e n.º 2, do artigo 17.º, ambos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o 2.º Sargento n.º 1950246 - António José de Abreu Pinto Correia, do Comando Territorial de Santarém da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 14 de Setembro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Correcção, previsto no n.º 1, e n.º 2, alíneas a) e l), do artigo 14.º, e do Dever de Aprumo, previsto no n.º 1 e n.º 2, do artigo 17.º, ambos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o 2.º Sargento n.º [número] - [nome], do Comando Territorial de Santarém da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 

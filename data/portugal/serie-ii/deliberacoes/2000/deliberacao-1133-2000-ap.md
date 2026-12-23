@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1133/2000 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 6 de Junho de 2000 e despacho do director do Instituto Nacional de Saúde Dr. Ricardo Jorge de 16 de Março de 2000:
 
-Elizabete Rosa Nunes de Almeida Fernandes, assistente principal da carreira de técnico superior de saúde, ramo de laboratório, do quadro de pessoal do Instituto Nacional de Saúde Dr. Ricardo Jorge - autorizada a requisição para o Hospital de São Teotónio - Viseu.
+[nome], assistente principal da carreira de técnico superior de saúde, ramo de laboratório, do quadro de pessoal do Instituto Nacional de Saúde Dr. Ricardo Jorge - autorizada a requisição para o Hospital de São Teotónio - Viseu.
 
 12 de Junho de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

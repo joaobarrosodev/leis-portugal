@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -866,7 +868,7 @@ Assuntos administrativos
 
 15 - Localização de furos artesianos coordenados, por furo ... 7,00
 
-16 - Cartas da RAN e REN em formato A4 ... 6,50
+16 - Cartas da [nome] em formato A4 ... 6,50
 
 17 - Extractos de PMOT's em formato A4 ... 6,50
 
@@ -2058,7 +2060,7 @@ Assuntos administrativos
 
 15 - Localização de furos artesianos coordenados, por furo ... 7,00
 
-16 - Cartas da RAN e REN em formato A4 ... 6,50
+16 - Cartas da [nome] em formato A4 ... 6,50
 
 17 - Extractos de PMOT's em formato A4 ... 6,50
 

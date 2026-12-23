@@ -159,7 +159,7 @@ Notas curriculares
 
 Miguel José Abrunhosa Martins
 
-Nascido em 10 de fevereiro de 1979, casado, pai de duas filhas, residente em Bragança.
+Nascido em [data], casado, pai de duas filhas, residente em Bragança.
 
 Ao nível académico, é licenciado em Economia pela Universidade de Trás-os-Montes e Alto Douro (2003), tendo frequentado no último semestre a Arizona State University (Estados Unidos da América).
 
@@ -187,7 +187,7 @@ No setor da saúde, de 2004 a 2009, desempenhou funções de técnico superior n
 
 Rui Mário do Nascimento e Terras Alexandre
 
-Natural e residente em Bragança, nascido a 25 de março de 1985.
+Natural e residente em Bragança, nascido a [data].
 
 Mestrado integrado em Medicina pela Faculdade de Medicina da Universidade do Porto, em 2010.
 
@@ -233,7 +233,7 @@ Sócio agregado da Sociedade Portuguesa de Medicina Interna e da Sociedade Portu
 
 Filipa Sofia Guedes Faria
 
-Nascida a 4 de dezembro de 1986, casada, mãe de uma filha e residente em Mirandela.
+Nascida a [data], casada, mãe de uma filha e residente em Mirandela.
 
 Licenciada em Medicina pela Faculdade de Medicina e Odontologia da Universidade de Santiago de Compostela em 2011. Realizou o internato geral do ano comum na Unidade Local de Saúde do Nordeste no ano de 2013, tendo-se especializado em Medicina Geral e Familiar, obtendo o grau de assistente em 2018. Encontra-se inscrita no Colégio da Especialidade de Medicina Geral e Familiar, sendo orientadora de formação específica em Medicina Geral e Familiar pela Coordenação de Internato de Medicina Geral e Familiar de 2021 a 2023. É pós-graduada em Geriatria pela Faculdade de Medicina da Universidade do Porto em 2014, com a classificação final de 18 valores.
 
@@ -267,7 +267,7 @@ Para além da sua atividade profissional direta, destaca-se a sua participação
 
 Anabela Paula Seixas Gonçalves Martins
 
-Nacionalidade portuguesa, nascida a 14 de janeiro de 1967.
+Nacionalidade portuguesa, nascida a [data].
 
 Licenciada em Enfermagem de Reabilitação e mestre em Gestão das Organizações especialização em Gestão de Unidades de Saúde.
 

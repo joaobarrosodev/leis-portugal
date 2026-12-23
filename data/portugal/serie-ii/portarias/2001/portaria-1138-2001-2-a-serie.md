@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1138/2001 (2.ª série)
 
-Portaria n.º 1138/2001 (2.ª série). - Considerando que em 12 de Setembro de 1999 cessou a comissão de serviço o licenciado Vasco Manuel Hipólito Soares Justino, técnico superior principal da carreira de engenheiro, à data a exercer o cargo de subdirector da Estação Vitivinícola Nacional, mantendo-se em regime de gestão corrente até 13 de Março de 2000;
+Portaria n.º 1138/2001 (2.ª série). - Considerando que em 12 de Setembro de 1999 cessou a comissão de serviço o licenciado [nome], técnico superior principal da carreira de engenheiro, à data a exercer o cargo de subdirector da Estação Vitivinícola Nacional, mantendo-se em regime de gestão corrente até 13 de Março de 2000;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

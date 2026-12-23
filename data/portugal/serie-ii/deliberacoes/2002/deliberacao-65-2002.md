@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 65/2002
 
-Deliberação n.º 65/2002. - Deliberação sobre a renovação do alvará para o exercício de radiodifusão sonora com a denominação "Rádio Borba", de que é titular o Centro Cultural de Borba. - 1 - A Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão sonora, com a denominação "Rádio Borba", na frequência de 93,8 MHz, do concelho de Borba, de que é titular o Centro Cultural de Borba, para, de acordo como disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
+Deliberação n.º 65/2002. - Deliberação sobre a renovação do alvará para o exercício de radiodifusão sonora com a denominação "[nome]", de que é titular o Centro Cultural de Borba. - 1 - A Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão sonora, com a denominação "[nome]", na frequência de 93,8 MHz, do concelho de Borba, de que é titular o Centro Cultural de Borba, para, de acordo como disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
 
 2 - A AACS, para cumprimento desta sua competência, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes elementos:
 
@@ -110,7 +112,7 @@ Deliberação n.º 65/2002. - Deliberação sobre a renovação do alvará para 
 
 2.6 - Linhas gerais da programação, mapa dos programas a emitir e respectivo horário;
 
-2.7 - Estatuto editorial da Rádio Borba;
+2.7 - Estatuto editorial da [nome];
 
 2.8 - Memória descritiva da actividade desenvolvida nos últimos dois anos;
 
@@ -118,7 +120,7 @@ Deliberação n.º 65/2002. - Deliberação sobre a renovação do alvará para 
 
 3 - Da análise dos referidos elementos, conclui-se que o Centro Cultural de Borba:
 
-3.1 - Requereu à AACS a renovação do seu alvará para o exercício de radiodifusão sonora com a denominação de Rádio Borba, de acordo com o estabelecido no artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689);
+3.1 - Requereu à AACS a renovação do seu alvará para o exercício de radiodifusão sonora com a denominação de [nome], de acordo com o estabelecido no artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689);
 
 3.2 - Detém esse alvará desde 6 de Março de 1989, pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de validade de 10 anos para uma rádio de cobertura local;
 
@@ -136,8 +138,8 @@ Deliberação n.º 65/2002. - Deliberação sobre a renovação do alvará para 
 
 3.9 - Analisada a documentação económico-financeira constante do processo, constata-se que o reequilíbrio de exploração foi gradualmente atingido, encontrando-se regularizada a situação da entidade face ao Estado e a outros entes públicos.
 
-4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora com a denominação "Rádio Borba", de que é titular o Centro Cultural de Borba, do concelho de Borba, que emite em FM, na frequência de 93,8 MHz.
+4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora com a denominação "[nome]", de que é titular o Centro Cultural de Borba, do concelho de Borba, que emite em FM, na frequência de 93,8 MHz.
 
-Esta renovação foi aprovada por unanimidade com votos de Armando Torres Paulo (presidente), José Garibaldi (vice-presidente), Artur Portela, Sebastião Lima Rego, Joel Frederico da Silveira, Jorge Pegado Liz, Carlos Veiga Pereira e José Manuel Mendes. (Relatora, Fátima Resende.)
+Esta renovação foi aprovada por unanimidade com votos de [nome] (presidente), [nome] (vice-presidente), [nome], [nome], [nome], [nome], [nome]. (Relatora, [nome].)
 
 9 de Janeiro de 2002. - O Presidente, Armando Torres Paulo.

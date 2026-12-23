@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1307-1918-404364
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1307-1918-404364
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/08000/04040404.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 69c430c808118dd1e141d260447b1189ee3ef835d15809896476c469d7d1cdff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:46Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1307
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08000/04040404.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08000/04040404.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Subsistências e Transportes:
+
+1.º Que nenhum açúcar se desloque dos centros onde foi últimamente manifestado sem ser a requisição das câmaras municipais é com guia de trânsito passada pelo Ministério das Subsistências e Transportes ;
+
+2.º Que o açúcar requisitado pelas câmaras seja rateado pelos estabelecimentos de venda a retalho, na proporção das necessidades dêstes ;
+
+3.º Que os preços de venda a retalho do açúcar nas diferentes: localidades do país, sejam os de Lisboa, acrescidos de 502 por quilograma,
+
+Paços do Govêrno da República, 15 de Abril de 1918. — O Ministro das Subsistências e Transportes, António Maria de Azevedo Machado Santos,

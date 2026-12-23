@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,6 +192,6 @@ Qualquer nomeação é passível de impugnação nos termos previstos no Regulam
 
 Terceira alteração ao Regulamento publicado no Diário da República, 2.ª série, n.º 208 de 28.10.2013, (com a primeira alteração, pela Declaração n.º 1/2015, publicado no D.R. 2.ª série n.º 9 de 14 de janeiro e segunda alteração, pela [Declaração n.º 64/2017](https://diariodarepublica.pt/dr/detalhe/declaracao/64-2017-107991918), publicada no D.R. 2.ª série n.º 155, de 11 de agosto), com entrada imediata em vigor, conforme comunicado, pessoalmente, a todos os interessados.
 
-12 de abril de 2018. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+12 de abril de 2018. - O Presidente, [nome], Juiz Conselheiro.
 
 311287167

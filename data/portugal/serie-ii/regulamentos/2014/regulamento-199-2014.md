@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -732,7 +734,7 @@ ii) Ribeira Brava e Campanário l - zona ii - 0,40;
 
 iii) Tábua e Serra de Água - zona iii - 0,30;
 
-iv) Ribeira da Tábua, Furna, Espigão, Terreiros e Eira do Mourão - zona iv - 0,20.
+iv) Ribeira da Tábua, Furna, Espigão, [nome] - zona iv - 0,20.
 
 b) A1 (m2) é o valor, em metros quadrados, da totalidade ou parte das áreas que deveriam ser cedidas para espaços verdes e de utilização coletiva, bem como para a instalação de equipamentos públicos, calculado de acordo com os parâmetros aplicáveis.
 

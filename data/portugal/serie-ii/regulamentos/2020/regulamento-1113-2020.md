@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -222,7 +224,7 @@ a) 20 % na utilização livre de ginásios municipais, piscinas cobertas e campo
 
 b) 10 % nos serviços a prestar pelas casas da juventude;
 
-c) 10 % nas visitas ao Museu Barco Varino «Liberdade» organizadas pela Câmara Municipal, para adultos;
+c) 10 % nas visitas ao Museu [nome] «Liberdade» organizadas pela Câmara Municipal, para adultos;
 
 d) 10 % nas ações de formação a realizar pelas casas da juventude;
 
@@ -308,9 +310,9 @@ a) Os serviços a realizar no concelho por viaturas municipais de transporte col
 
 b) Tendo em conta a especificidade do transporte de material associado à atividade teatral, o município de Vila Franca de Xira assegurará gratuitamente, dentro do concelho e no contexto da disponibilidade de parque automóvel próprio, o transporte de material inerente a atuações dos grupos de teatro de amadores do concelho, consideradas ao abrigo do Programa de Atividades Culturais Descentralizadas.
 
-12 - Barco Varino "Liberdade"
+12 - [nome] "Liberdade"
 
-a) Estão isentas de pagamento as crianças até aos 4 anos, inclusive, nas visitas ao núcleo museu Barco Varino "Liberdade". O número de crianças conta para efeitos de lotação do barco.
+a) Estão isentas de pagamento as crianças até aos 4 anos, inclusive, nas visitas ao núcleo museu [nome] "Liberdade". O número de crianças conta para efeitos de lotação do barco.
 
 13 - Cortes ou condicionamentos de trânsito
 

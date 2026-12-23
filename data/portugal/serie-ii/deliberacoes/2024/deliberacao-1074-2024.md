@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Delegação de Competências do Conselho Científico no Presidente da Faculdade 
 
 Ao abrigo das alíneas aa) e ab) do n.º 1 e, ainda, do n.º 2 do artigo 83.º dos Estatutos da Universidade dos Açores, publicados em anexo ao [Despacho Normativo n.º 8/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2022-184233750), no Diário da República, 2.ª série, n.º 106, a 1 de junho, publico a deliberação aprovada por unanimidade dos membros presentes, na reunião do Conselho Científico da Faculdade de Ciências e Tecnologia (FCT), de 12 de julho de 2024, cujo teor aqui se reproduz:
 
-Ao abrigo das disposições conjugadas do n.º 3 do artigo 105.º dos Estatutos da Universidade dos Açores, publicados em anexo ao [Despacho Normativo n.º 8/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2022-184233750), no Diário da República, 2.ª série, n.º 106, de 1 de junho, com os artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Científico da Faculdade de Ciências e Tecnologia deliberou, por unanimidade dos presentes (14 votos), aprovar a proposta de delegação de poderes do Conselho Científico no seu Presidente, o Doutor Luís Filipe Dias e Silva, para a prática dos atos a seguir enumerados:
+Ao abrigo das disposições conjugadas do n.º 3 do artigo 105.º dos Estatutos da Universidade dos Açores, publicados em anexo ao [Despacho Normativo n.º 8/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2022-184233750), no Diário da República, 2.ª série, n.º 106, de 1 de junho, com os artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Científico da Faculdade de Ciências e Tecnologia deliberou, por unanimidade dos presentes (14 votos), aprovar a proposta de delegação de poderes do Conselho Científico no seu Presidente, o Doutor [nome], para a prática dos atos a seguir enumerados:
 
 1 - Decidir da aprovação sobre os pedidos de creditação de formação e experiência profissional, sob proposta da Comissão para a Creditação da Formação e da Experiência Profissional, tal como previsto na alínea g) do n.º 1 do artigo 105.º Estatutos da Universidade dos Açores e no artigo 8.º do Regulamento de Creditação de Formação e de Experiência Profissional da Universidade dos Açores.
 

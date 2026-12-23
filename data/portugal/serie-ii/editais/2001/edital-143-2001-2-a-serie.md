@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Edital n.º 143/2001 (2.ª série)
 
-Edital n.º 143/2001 (2.ª série). - 1 - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que está aberto, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 7.º, n.º 2, 15.º, 16.º, n.º 2, 18.º, 20.º, 22.º, 24.º, 25.º, 27.º, 28.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, concurso de provas públicas para admissão de um professor-adjunto da carreira docente do ensino superior politécnico para a Escola Superior de Tecnologia da Saúde de Coimbra.
+Edital n.º 143/2001 (2.ª série). - 1 - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que está aberto, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 7.º, n.º 2, 15.º, 16.º, n.º 2, 18.º, 20.º, 22.º, 24.º, 25.º, 27.º, 28.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, concurso de provas públicas para admissão de um professor-adjunto da carreira docente do ensino superior politécnico para a Escola Superior de Tecnologia da Saúde de Coimbra.
 
 2 - O concurso é aberto na área de ensino predominantemente técnica de análises clínicas e de saúde pública.
 
@@ -230,14 +232,14 @@ m) Outras experiências consideradas relevantes.
 
 13 - Precedendo solicitação ao conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra.
+Presidente - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 Vogais:
 
-João Rogério Valença Vieira, professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Zaida Moreira dos Santos Chieira Mariano Pego, professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
 
-João António Neves Gil, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 21 de Fevereiro de 2001. - A Directora, Maria de Fátima C. Rosado.

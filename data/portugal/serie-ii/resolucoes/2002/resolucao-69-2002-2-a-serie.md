@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,25 +108,25 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição e do artigo 9.º dos Estatutos do ICEP Portugal - Investimento, Comércio e Turismo, aprovados pelo [Decreto-Lei n.º 264/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2000-532862), de 18 de Outubro, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o presidente do conselho de administração, Dr. António Luís Neto, o vice-presidente do conselho de administração, Dr. Rui Manuel Martins Coelho Valente, e os vogais Dr.ª Maria da Piedade Brito Monteiro Valente e Dr. Carlos Manuel Gonçalves da Costa.
+1 - Exonerar, a seu pedido, o presidente do conselho de administração, Dr. [nome], o vice-presidente do conselho de administração, Dr. [nome], e os vogais Dr.ª [nome]. [nome].
 
 2 - Exonerar, por conveniência de serviço, os restantes membros do conselho de administração.
 
 3 - Nomear, sob proposta do Ministro da Economia, o conselho de administração do ICEP Portugal - Investimento Comércio e Turismo nos seguintes termos:
 
-Presidente - Dr. Pedro Manuel Rocha Líbano Monteiro.
+Presidente - Dr. [nome].
 
 Vice-presidentes:
 
-Engenheiro Diogo de Mendonça Rodrigues Tavares.
+Engenheiro [nome].
 
-Dr. Alfredo Manuel Antas Teles.
+Dr. [nome].
 
 Vogais:
 
-Dr.ª Maria Madalena Monteiro da Mata Torres Pitta e Cunha.
+Dr.ª [nome].
 
-Dr.ª Maria Cristina Gomes da Silva Cardoso de Albuquerque.
+Dr.ª [nome].
 
 4 - A presente resolução produz efeitos desde a data da sua aprovação.
 
@@ -132,102 +134,4 @@ Dr.ª Maria Cristina Gomes da Silva Cardoso de Albuquerque.
 
 Notas curriculares
 
-Pedro Manuel Rocha Líbano Monteiro
-
-Banco Comercial Português:
-
-Membro do conselho de administração do Banco Comercial Português;
-
-Membro do conselho de administração do Banco Português do Atlântico;
-
-Membro do conselho de administração da Fundação Banco Comercial Português;
-
-Membro do conselho de administração do Banco Expresso Atlântico;
-
-Membro do conselho de administração da LEASEFACTOR;
-
-Membro do conselho de administração do INTERBANCO;
-
-Vice-presidente do CREDIBANCO.
-
-Membro do conselho de administração do NovaBank (Grécia);
-
-Membro do conselho de administração do Banco Popular Comercial, S. A., (França);
-
-Membro do conselho de administração do BANIF - Banqueros Personales (Espanha);
-
-Membro do conselho de administração do MedioCrédito Lombardo, S. p. A. (Itália);
-
-Presidente do conselho de administração da AF - Investimentos, S. G. P. S., S. A.;
-
-Membro do conselho de administração do CISF - Banco de Investimentos.
-
-Banco Português do Atlântico:
-
-Director da sucursal em Macau;
-
-Director da sucursal em Nova Iorque;
-
-Director central, responsável pela Direcção Comercial Sul.
-
-Técnico do Gabinete do Plano do Zambeze e da Hidroeléctrica de Cahora Bassa.
-
-Diogo de Mendonça Rodrigues Tavares
-
-Vice-presidente do ICEP Portugal - Investimentos, Comércio e Turismo.
-
-Administrador da IPE - Capital.
-
-Presidente do conselho de administração da UNIRISCO - Sociedade de Capital de Risco.
-
-Administrador da Solex Portuguesa.
-
-Administrador da UNISOFT.
-
-Director de investimentos da IPE - Investimentos e Participações Empresariais.
-
-Administrador da LISNICO (empresa do Grupo Lisnave).
-
-Engenheiro na LISNAVE.
-
-Alfredo Manuel Antas Teles
-
-Vice presidente da APAD - Agência Portuguesa de Apoio ao Desenvolvimento.
-
-Director-coordenador da Direcção Internacional da Caixa Geral de Depósitos.
-
-Director regional do Porto da Caixa Geral de Depósitos.
-
-Administrador da NORPEDIP - Sociedade de Capital de Risco.
-
-Director da CISF - Companhia de Investimentos e Serviços Financeiros.
-
-Técnico da Caixa Geral de Depósitos.
-
-Maria Madalena Monteiro da Mata Torres Pitta e Cunha
-
-Directora de marketing no Banco Totta & Açores e líder de projectos transversais ao grupo.
-
-Directora de marketing no Grupo Mundial Confiança.
-
-Directora da Companhia de Seguros Império.
-
-Directora-coordenadora do Departamento de Marketing do Banco Nacional Ultramarino.
-
-Directora da Direcção Comercial de Retalho do Sul do Banco Português do Atlântico.
-
-Directora de marketing (particulares) do Banco Português do Atlântico.
-
-Maria Cristina Gomes da Silva Cardoso de Albuquerque
-
-Assessora da Direcção-Geral dos Assuntos Comunitários.
-
-Técnica da Direcção-Geral das Comunidades Europeias.
-
-Deputada do Conselho da Europa.
-
-Deputada da Assembleia da República (IV Legislatura).
-
-Técnica do Secretariado para a Integração Europeia.
-
-Técnica do Fundo de Fomento das Exportações (actual ICEP).
+[…]

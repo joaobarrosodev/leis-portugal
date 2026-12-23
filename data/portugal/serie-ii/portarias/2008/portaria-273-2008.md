@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3150368:por
 title: Portaria n.º 273/2008
 short_title: null
-summary: Ingresso na especialidade TABST da TEN TABST 132085-J Andreia Issá de Castro Rocha
+summary: Ingresso na especialidade TABST da TEN TABST [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais TABST
 
-ALF GRAD TEN, o TEN TABST 132085 J Andreia Issá de Castro Rocha, CLAFA
+ALF GRAD TEN, o TEN TABST [número] J [nome], CLAFA
 
 Conta a antiguidade desde 01OUT06 e os efeitos administrativos desde 02OUT06.
 
 Preenche vaga em aberto no respectivo quadro.
 
-É colocado na respectiva lista de antiguidade, imediatamente à direita do TEN/TABST 128584-L Leandro Miguel da Silva Faria.
+É colocado na respectiva lista de antiguidade, imediatamente à direita do TEN/TABST [número] [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

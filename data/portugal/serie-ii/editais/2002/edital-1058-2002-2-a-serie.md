@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,14 +144,14 @@ b) Possuir experiência profissional na leccionação da disciplina de Desenvolv
 
 Júri do concurso:
 
-Presidente - Doutora Maria de Jesus Martins da Fonseca, professora-adjunta da Escola Superior de Educação de Viseu.
+Presidente - Doutora [nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
 Vogais efectivos:
 
-Doutora Maria Fernanda Martins Gonçalves, professora-coordenadora da Escola Superior de Educação de Viseu.
+Doutora [nome], professora-coordenadora da Escola Superior de Educação de Viseu.
 
-Prof.ª Doutora Ana Paula Pereira de Oliveira Cardoso, professora-adjunta da Escola Superior de Educação de Viseu.
+Prof.ª [nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
-Vogal suplente - Doutor Jorge António Matos Correia, professor-adjunto da Escola Superior de Educação de Viseu.
+Vogal suplente - Doutor [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
 30 de Agosto de 2002. - O Presidente, João Pedro Barros.

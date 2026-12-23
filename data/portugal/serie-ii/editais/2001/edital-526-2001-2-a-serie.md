@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,20 +146,20 @@ Entrevista.
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Professora-adjunta Maria José Machado do Sacramento Pagarete dos Santos Cordeiro, da Escola Superior de Educação de Santarém.
+Presidente - Professora-adjunta [nome], da Escola Superior de Educação de Santarém.
 
 Vogais efectivos:
 
-Professora-adjunta Anabela Maria Pimpão Santos Rato, da Escola Superior de Gestão de Santarém.
+Professora-adjunta [nome], da Escola Superior de Gestão de Santarém.
 
-Professor-adjunto Jorge Manuel Xavier dos Santos Honório, da Escola Superior de Gestão de Santarém.
+Professor-adjunto [nome], da Escola Superior de Gestão de Santarém.
 
 Vogais suplentes:
 
-Professora-adjunta Ana Cláudia Gaboleiro Charana, da Escola Superior Agrária de Santarém.
+Professora-adjunta [nome], da Escola Superior Agrária de Santarém.
 
-Professora-adjunta Ana Maria Ambrósio Paulo, da Escola Superior Agrária de Santarém.
+Professora-adjunta [nome], da Escola Superior Agrária de Santarém.
 
-Professor-adjunto Manuel Mendes de Sousa Adaixo, da Escola Superior Agrária de Santarém.
+Professor-adjunto [nome], da Escola Superior Agrária de Santarém.
 
 2 de Julho de 2001. - O Presidente, Jorge Alberto Guerra Justino.

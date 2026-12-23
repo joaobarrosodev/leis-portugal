@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2179/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 16 508/2010, inserto no Diário da República, 2.ª série, n.º 161, de 19 de Agosto de 2010, rectifica-se que onde se lê «Presidente: José Luís da Silva Ribeiro, Técnico Especialista de 1.ª classe de Fisioterapia da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Grande Porto VI - Porto Ocidental [...] 1.º vogal suplente: Lurdes Conceição Sebastião, Técnica Especialista de 1.ª classe de Fisioterapia da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Grande Porto VI - Porto Ocidental [...] 2.º vogal suplente: Ana Cristina Neves Duarte Nunes Barata, Técnica Especialista de 1.ª classe de Fisioterapia da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Alto Trás-os-Montes I - Nordeste» deve ler-se «Presidente - José Luís da Silva Ribeiro, técnico especialista de 1.ª classe de fisioterapia, da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Grande Porto VII - Porto Oriental [...] 1.º vogal suplente - Lurdes Conceição Sebastião, técnica especialista de 1.ª classe de fisioterapia, da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Grande Porto VII - Porto Oriental [...] 2.º vogal suplente - Ana Cristina Neves Duarte Nunes Barata, técnica de 1.ª classe de fisioterapia, da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Alto Trás-os-Montes I - Nordeste.».
+Por ter sido publicado com inexactidão o aviso n.º 16 508/2010, inserto no Diário da República, 2.ª série, n.º 161, de 19 de Agosto de 2010, rectifica-se que onde se lê «Presidente: [nome], Técnico Especialista de 1.ª classe de Fisioterapia da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Grande Porto VI - Porto Ocidental [...] 1.º vogal suplente: [nome], Técnica Especialista de 1.ª classe de Fisioterapia da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Grande Porto VI - Porto Ocidental [...] 2.º vogal suplente: [nome], Técnica Especialista de 1.ª classe de Fisioterapia da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Alto Trás-os-Montes I - Nordeste» deve ler-se «Presidente - [nome], técnico especialista de 1.ª classe de fisioterapia, da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Grande Porto VII - Porto Oriental [...] 1.º vogal suplente - [nome], técnica especialista de 1.ª classe de fisioterapia, da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Grande Porto VII - Porto Oriental [...] 2.º vogal suplente - [nome], técnica de 1.ª classe de fisioterapia, da carreira técnica de diagnóstico e terapêutica, do Agrupamento dos Centros de Saúde do Alto Trás-os-Montes I - Nordeste.».
 
 12 de Outubro de 2010. - A Directora, Maria Judite de Castro Oliveira.
 

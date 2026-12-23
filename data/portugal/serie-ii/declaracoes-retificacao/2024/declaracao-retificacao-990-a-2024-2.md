@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Assim, onde se lê:
 | ULS do Médio Tejo, E. P. E. | 28 |  |
 | ULS do Oeste, E. P. E. | 40 |  |
 | Hospital das Forças Armadas Polo Lisboa a) | 8 |  |
-| Hospital de Cascais Dr. José de Almeida | 12 |  |
+| Hospital de Cascais Dr. [nome] | 12 |  |
 | [...] |  |  |
 | Total Geral | 2215 |  |
 
@@ -165,7 +167,7 @@ deve ler-se:
 | ULS do Médio Tejo, E. P. E. | 28 |  |
 | ULS do Oeste, E. P. E. | 40 |  |
 | Hospital das Forças Armadas Polo Lisboa a) | 8 |  |
-| Hospital de Cascais Dr. José de Almeida | 12 |  |
+| Hospital de Cascais Dr. [nome] | 12 |  |
 | [...] |  |  |
 | Total Geral | 2199 |  |
 

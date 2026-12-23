@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2023051:por
 title: Deliberação n.º 228/2008
 short_title: null
-summary: Regresso ao serviço da auxiliar de alimentação, Rosa de Fátima da Costa Leitão, após licença sem vencimento de longa
-  duração
+summary: Regresso ao serviço da auxiliar de alimentação, [nome], após licença sem vencimento de longa duração
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração de 19 de Dezembro de 2007:
 
-Rosa de Fátima da Costa Leitão, auxiliar de alimentação da carreira de pessoal dos serviços gerais deste Hospital - autorizada o regresso ao serviço, após licença sem vencimento de longa duração, com efeitos a partir de 1 de Janeiro de 2008. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], auxiliar de alimentação da carreira de pessoal dos serviços gerais deste Hospital - autorizada o regresso ao serviço, após licença sem vencimento de longa duração, com efeitos a partir de 1 de Janeiro de 2008. (Isento de fiscalização prévia do Tribunal de Contas).
 
 3 de Janeiro de 2008. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

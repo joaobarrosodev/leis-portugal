@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Para os devidos efeitos, declara-se que o [Aviso (extrato) n.º 15852/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15852-2022-187245671), publicado no Diário da República, 2.ª série, n.º 154, de 10 de agosto de 2022, saiu com incorreção, que assim se retifica:
 
-Onde se lê «Dr. Henrique João Tavares Fias Sá e Melo» deve ler-se «Dr. Henrique João Tavares Frias Sá e Melo».
+Onde se lê «Dr. [nome]» deve ler-se «Dr. [nome]».
 
 11 de agosto de 2022. - A Diretora do Departamento de Gestão e Administração Geral, Sara Magalhães.
 

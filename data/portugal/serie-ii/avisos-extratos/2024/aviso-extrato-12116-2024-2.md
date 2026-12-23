@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Celebração de contrato de trabalho em funções públicas por tempo indetermin
 
 Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que, na sequência do procedimento concursais aberto por aviso publicado no Diário da República, 2.ª série, n.º 125, de 29 de junho de 2024, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a partir de 15 de abril de 2024, com a remuneração de 1.915,46 € correspondente à 4.ª posição remuneratória da categoria e ao nível remuneratório 26 da tabela remuneratória única, com o seguinte trabalhador:
 
-Patrícia Joana Martins Canteiro: Técnico Superior - Direito.
+[nome]: Técnico Superior - Direito.
 
 Tratando-se da carreira de Técnico Superior, em conformidade com o n.º 1 do artigo 46.º da LTFP, conjugado com o Acordo Coletivo de Trabalho n.º 1/2009, de 28 de setembro, os trabalhadores ficam sujeitos a um período experimental de 180 dias.
 

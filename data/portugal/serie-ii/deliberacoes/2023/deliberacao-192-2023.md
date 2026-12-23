@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207629367:por
 title: Deliberação n.º 192/2023
 short_title: null
-summary: Delegação de competências do Conselho Geral na Dr.ª Lara Roque Figueiredo, na Dr.ª Sandra Maria Santos e na Dr.ª
-  Margarida Godinho Costa
+summary: Delegação de competências do Conselho Geral na Dr.ª [nome], na Dr.ª [nome] e na Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +116,7 @@ validation:
 
 # Deliberação n.º 192/2023
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 10 de janeiro de 2023, deliberou, ao abrigo das disposições conjugadas do n.º 1 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2 do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, alterado pela [Lei n.º 23/2020](https://diariodarepublica.pt/dr/detalhe/lei/23-2020-137261492), de 6 de julho, delegar na Senhora Dra. Lara Roque Figueiredo, na Senhora Dra. Sandra Maria Santos e na Senhora Dra. Margarida Godinho Costa, as competências conferidas ao Conselho Geral, pelas alíneas a), b) e c) do n.º 2 do artigo 1.º do Regulamento de Organização e Funcionamento do Sistema do Acesso ao Direito e aos Tribunais na Ordem dos Advogados - [Regulamento n.º 330-A/2008](https://diariodarepublica.pt/dr/detalhe/regulamento/330-a-2008-2289659), de 24 de junho, com as alterações constantes da [Deliberação n.º 1733/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/1733-2010-1598112), de 27 de setembro, da [Deliberação n.º 1551/2015](https://diariodarepublica.pt/dr/detalhe/deliberacao/1551-2015-69955561), de 6 de agosto, da [Deliberação n.º 230/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/230-2017-106659051), de 27 de março e da [Deliberação n.º 907/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/907-2022-187258583), de 10 de agosto, para proceder à nomeação, notificação e substituição de Advogado e Advogado Estagiário, para decidir das vicissitudes criadas na plataforma informática pelos Advogados e Advogados Estagiários, com exceção da prevista no artigo 54.º, n.º 1, alínea p), do EOA, para recusar nova nomeação decorrente de inviabilidade da ação ou da falta de colaboração do beneficiário, bem como para homologar despesas no âmbito do Sistema do Acesso ao Direito e aos Tribunais na Ordem dos Advogados e para decidir os pedidos de inscrição tardia no âmbito da candidatura ao Sistema de Acesso ao Direito e aos Tribunais.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 10 de janeiro de 2023, deliberou, ao abrigo das disposições conjugadas do n.º 1 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2 do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, alterado pela [Lei n.º 23/2020](https://diariodarepublica.pt/dr/detalhe/lei/23-2020-137261492), de 6 de julho, delegar na Senhora Dra. [nome], na Senhora Dra. [nome] e na Senhora Dra. [nome], as competências conferidas ao Conselho Geral, pelas alíneas a), b) e c) do n.º 2 do artigo 1.º do Regulamento de Organização e Funcionamento do Sistema do Acesso ao Direito e aos Tribunais na Ordem dos Advogados - [Regulamento n.º 330-A/2008](https://diariodarepublica.pt/dr/detalhe/regulamento/330-a-2008-2289659), de 24 de junho, com as alterações constantes da [Deliberação n.º 1733/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/1733-2010-1598112), de 27 de setembro, da [Deliberação n.º 1551/2015](https://diariodarepublica.pt/dr/detalhe/deliberacao/1551-2015-69955561), de 6 de agosto, da [Deliberação n.º 230/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/230-2017-106659051), de 27 de março e da [Deliberação n.º 907/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/907-2022-187258583), de 10 de agosto, para proceder à nomeação, notificação e substituição de Advogado e Advogado Estagiário, para decidir das vicissitudes criadas na plataforma informática pelos Advogados e Advogados Estagiários, com exceção da prevista no artigo 54.º, n.º 1, alínea p), do EOA, para recusar nova nomeação decorrente de inviabilidade da ação ou da falta de colaboração do beneficiário, bem como para homologar despesas no âmbito do Sistema do Acesso ao Direito e aos Tribunais na Ordem dos Advogados e para decidir os pedidos de inscrição tardia no âmbito da candidatura ao Sistema de Acesso ao Direito e aos Tribunais.
 
 7 de fevereiro de 2023. - A Presidente do Conselho Geral, Fernanda de Almeida Pinheiro.
 

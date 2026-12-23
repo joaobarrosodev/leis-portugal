@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,8 +75,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2312043:por
-  label: "Exonerado António José da Graça Carneiro Jacinto (nomeado pelo presente diploma) pela RES.29/2000(2ªSÉRIE).2000.01.21.PCM,\
-    \ DR.IIS [32] de 08/Fev/2000\0\0"
+  label: "Exonerado [nome] (nomeado pelo presente diploma) pela RES.29/2000(2ªSÉRIE).2000.01.21.PCM, DR.IIS [32] de 08/Fev/2000\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/29-2000-2312043
   date: '2000-01-21'
 article_structure:

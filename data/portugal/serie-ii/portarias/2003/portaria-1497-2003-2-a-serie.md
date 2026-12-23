@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,23 +91,23 @@ validation:
 
 Portaria n.º 1497/2003 (2.ª série). - Por portaria de 15 de Outubro de 2003 do general Chefe do Estado-Maior do Exército, foram graduados ao posto de capitão, nos termos do artigo 69.º do EMFAR, os seguintes militares:
 
-TEN INF 31402993, João Paulo Maia Martins.
+TEN INF [número], [nome].
 
-TEN INF 23379693, José Paulo Silva Bartolomeu.
+TEN INF [número], [nome].
 
-TEN ART 10096989, Pedro José Fernandes Seabra da Silva.
+TEN ART [número], [nome].
 
-TEN ART 03928991, Carlos Miguel Cruto Roque.
+TEN ART [número], [nome].
 
-TEN ART 38670891, Luís Miguel Claro Sardinha.
+TEN ART [número], [nome].
 
-TEN ENG 23406193, José Fernando Barbosa de Sousa.
+TEN ENG [número], [nome].
 
-TEN TM 24793391, Jorge Miguel da Encarnação Vinagreiro.
+TEN TM [número], [nome].
 
-TEN MED 34307491, Nuno Bessa Pinto Leite.
+TEN MED [número], [nome].
 
-TEN ADMIL 22309491, Rita Isabel Mendonça da Luz.
+TEN ADMIL [número], [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2003, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

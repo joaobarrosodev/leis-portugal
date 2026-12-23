@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1245/2004
 
-Deliberação n.º 1245/2004. - 1 - Ao abrigo dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração do Hospital de Santa Maria delega na enfermeira-directora, Ana Paula Dias Costa Fernandes, as seguintes responsabilidades e poderes:
+Deliberação n.º 1245/2004. - 1 - Ao abrigo dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração do Hospital de Santa Maria delega na enfermeira-directora, [nome], as seguintes responsabilidades e poderes:
 
 1.1 - Praticar todos os actos subsequentes à abertura de concursos referentes à carreira de pessoal de enfermagem e auxiliar de acção médica dependentes da direcção de enfermagem, excepto a decisão dos recursos hierárquicos interpostos e a homologação das listas de classificação final;
 
@@ -102,4 +104,4 @@ Deliberação n.º 1245/2004. - 1 - Ao abrigo dos artigos 35.º, 36.º e 37.º d
 
 2 - A presente deliberação produz efeitos reportados a 1 de Junho de 2004 e com ela ficam ratificados todos os actos que, no uso dos poderes delegados, tenham sido praticados entretanto pela enfermeira-directora.
 
-30 de Setembro de 2004. - O Conselho de Administração: Alberto Conde Moreno, presidente - A. J. Albino Freire, administrador - Alfredo Vicente Pereira, administrador - J. Mendes do Vale, director clínico - Ana Paula Fernandes, enfermeira-directora.
+30 de Setembro de 2004. - O Conselho de Administração: Alberto Conde Moreno, presidente - A. J. Albino Freire, administrador - Alfredo Vicente Pereira, administrador - [nome], director clínico - [nome], enfermeira-directora.

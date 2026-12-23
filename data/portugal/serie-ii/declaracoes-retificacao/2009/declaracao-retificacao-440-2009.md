@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1371316:por
 title: Declaração de Rectificação n.º 440/2009
 short_title: null
-summary: Rectificação do despacho de nomeação de Luís Fernando Rainho Alves Torgo
+summary: Rectificação do despacho de nomeação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 440/2009
 
-Para os devidos efeitos se rectifica que no [Despacho (extracto) n.º 4384/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/4384-2009-3571386), publicado no Diário da República, 2.ª série, n.º 24, de 4 de Fevereiro de 2009, na página 5122 e relativa ao Doutor Luís Fernando Rainho Alves Torgo onde se lê "...Professor Auxiliar, de nomeação definitiva, da Faculdade de Ciências..." deve ler-se "...Professor Auxiliar, de nomeação definitiva, da Faculdade de Economia ..."
+Para os devidos efeitos se rectifica que no [Despacho (extracto) n.º 4384/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/4384-2009-3571386), publicado no Diário da República, 2.ª série, n.º 24, de 4 de Fevereiro de 2009, na página 5122 e relativa ao Doutor [nome] onde se lê "...Professor Auxiliar, de nomeação definitiva, da Faculdade de Ciências..." deve ler-se "...Professor Auxiliar, de nomeação definitiva, da Faculdade de Economia ..."
 
 5 de Fevereiro de 2009. - O Reitor, José Carlos Diogo Marques dos Santos.

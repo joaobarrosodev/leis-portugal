@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,41 +97,41 @@ No ponto VIII do edital, onde se lê:
 
 Presidente:
 
-Doutor Álvaro Francisco Rodrigues Garrido, Professor Catedrático e Diretor da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], Professor Catedrático e Diretor da Faculdade de Economia da Universidade de Coimbra.
 
 Vogais:
 
-Doutora Maria Eduarda Barroso Gonçalves, Professora Catedrática Aposentada do ISCTE - Instituto Universitário de Lisboa.
+Doutora [nome], Professora Catedrática Aposentada do ISCTE - Instituto Universitário de Lisboa.
 
-Doutora Mariana França Gouveia, Professora Catedrática da Faculdade de Direito de Universidade Nova de Lisboa.
+Doutora [nome], Professora Catedrática da Faculdade de Direito de Universidade Nova de Lisboa.
 
-Doutor Eduardo Manuel Hintze da Paz Ferreira, Professor Catedrático da Faculdade de Direito da Universidade de Lisboa.
+Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Lisboa.
 
-Doutor Rui Manuel Pinto Duarte, Professor Catedrático Convidado da Escola de Lisboa da Faculdade de Direito da Universidade Católica Portuguesa.
+Doutor [nome], Professor Catedrático Convidado da Escola de Lisboa da Faculdade de Direito da Universidade Católica Portuguesa.
 
-Doutora Maria Manuel de Lemos Leitão Marques, Professora Catedrática da Faculdade de Economia da Universidade de Coimbra.
+Doutora [nome], Professora Catedrática da Faculdade de Economia da Universidade de Coimbra.
 
-Doutor José Manuel Marques da Silva Pureza, Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.»
+Doutor [nome], Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.»
 
 deve ler-se:
 
 «VIII - Júri do concurso:
 
-Presidente: Doutor Álvaro Francisco Rodrigues Garrido, Professor Catedrático e Diretor da Faculdade de Economia da Universidade de Coimbra.
+Presidente: Doutor [nome], Professor Catedrático e Diretor da Faculdade de Economia da Universidade de Coimbra.
 
 Vogais:
 
-Doutora Maria Eduarda Barroso Gonçalves, Professora Catedrática Aposentada do ISCTE - Instituto Universitário de Lisboa.
+Doutora [nome], Professora Catedrática Aposentada do ISCTE - Instituto Universitário de Lisboa.
 
-Doutora Mariana França Gouveia, Professora Catedrática da Faculdade de Direito de Universidade Nova de Lisboa.
+Doutora [nome], Professora Catedrática da Faculdade de Direito de Universidade Nova de Lisboa.
 
-Doutor Eduardo Manuel Hintze da Paz Ferreira, Professor Catedrático da Faculdade de Direito da Universidade de Lisboa.
+Doutor [nome], Professor Catedrático da Faculdade de Direito da Universidade de Lisboa.
 
-Doutor Rui Manuel Pinto Duarte, Professor Catedrático Convidado da Escola de Lisboa da Faculdade de Direito da Universidade Católica Portuguesa.
+Doutor [nome], Professor Catedrático Convidado da Escola de Lisboa da Faculdade de Direito da Universidade Católica Portuguesa.
 
-Doutora Maria Manuel de Lemos Leitão Marques, Professora Catedrática Jubilada da Faculdade de Economia da Universidade de Coimbra.
+Doutora [nome], Professora Catedrática Jubilada da Faculdade de Economia da Universidade de Coimbra.
 
-Doutor José Manuel Marques da Silva Pureza, Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.»
+Doutor [nome], Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.»
 
 30 de setembro de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

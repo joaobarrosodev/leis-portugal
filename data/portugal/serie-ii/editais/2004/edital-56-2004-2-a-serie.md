@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,14 +162,14 @@ Presidente - Prof.ª Doutora Maria Ana de Carvalho Viana Baptista, professora-co
 
 Vogais efectivos:
 
-Prof. Doutor Carlos Manuel Pereira Cabrita, professor catedrático da Universidade da Beira Interior.
+Prof. [nome], professor catedrático da Universidade da Beira Interior.
 
-Prof. Doutor Manuel Alves de Bacelar Vaz Guedes, professor associado com agregação da Faculdade de Engenharia, da Universidade do Porto.
+Prof. [nome], professor associado com agregação da Faculdade de Engenharia, da Universidade do Porto.
 
-Prof. Doutor João Manuel Ferreira Calado, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Prof. Doutor Elmano da Fonseca Margato, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Vogal suplente - Professor José Maria Almeida Novais, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Vogal suplente - Professor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
 15 de Janeiro de 2004. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1326/2002 - AP. - Por deliberação do conselho de administração de 15 de Maio de 2002:
 
-Anabela Teixeira Barradas Santos, Graça Manuela Ferreira Gonçalves Veiga, Maria Olímpia Gonçalves Pinto Gomes e Octávio Manuel Marques Ferreira, assistentes administrativos, escalão 5, índice 230, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeados, precedendo concurso, assistentes administrativos principais, escalão 4, índice 245, do quadro do mesmo Subgrupo Hospitalar, ficando exonerados do anterior lugar, desde a data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], assistentes administrativos, escalão 5, índice 230, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeados, precedendo concurso, assistentes administrativos principais, escalão 4, índice 245, do quadro do mesmo Subgrupo Hospitalar, ficando exonerados do anterior lugar, desde a data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Maio de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8919-1923-319086
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8919-1923-319086
+  content_url: https://files.diariodarepublica.pt/1s/1923/06/12800/06410642.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:20:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7946ff8a29c23360806b19ac9253285371320aa9d2a14e435ce2fc88eb1bd765
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:20:46Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8919
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/12800/06410642.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/12800/06410642.pdf)
+
+Sob proposta do Presidente do Ministério e Ministro do Interior, tendo ouvido o Conselho de Ministros, com fundamento no artigo 46.º da lei n.º 1:355, de 15 de Setembro de 1922, e para execução do disposto no decreto n.º 8:704, de 13 de Março de 1923, e na portaria n.º. 3:520, de 28 do mesmo mês e ano, que concederam melhoria. de vencimentos &0 pessoal dos serviços de emigração e ao pessoal aposentado das polícias: hei por bem decretar que no Ministério das Finanças seja aberto, a favor do Ministério do Interior, um crédito especial da quantia de 1:402.000$, destinada a reforçar a dotação inscrita no capitulo 1.º da despesa extraordinária do orcamento do segundo dos referidos Ministérios, fixada para o corrente ano económico por lei n.º 1:278, de 30 de Junho de 1928.
+
+Êste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de harmonia com as disposições da alínea a) do n.º 2.º do artigo 10.º do decreto-lei n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 16 de Junho de 1923. — ANTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva— António Abranches Ferrão — Vitorino Máximo de. Carvalho QGuimarâes — Fernando Augusto Freiria — Vitor Ilugo de Azevedo Coutinho — Domingos Leite Pereira — João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraita — Abel Fontoura da Costa.
+
+DECT TT <TD

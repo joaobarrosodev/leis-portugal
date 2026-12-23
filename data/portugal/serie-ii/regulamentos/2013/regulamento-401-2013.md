@@ -4,7 +4,7 @@ id: pt:dre:1423113:por
 title: Regulamento n.º 401/2013
 short_title: null
 summary: Regulamento de Frequência, Avaliação e Aproveitamento dos Estudantes do 1.º Ciclo de Estudos do CLE da Escola Superior
-  de Enfermagem Dr. José Timóteo Montalvão Machado
+  de Enfermagem Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ validation:
 
 # Regulamento n.º 401/2013
 
-Regulamento de frequência, avaliação e aproveitamento dos estudantes do 1.º ciclo de estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+Regulamento de frequência, avaliação e aproveitamento dos estudantes do 1.º ciclo de estudos do Curso de Licenciatura em Enfermagem da Escola Superior de Enfermagem Dr. [nome].
 
 Preâmbulo
 
-O presente documento de frequência, avaliação e aproveitamento dos estudantes do 1.º ciclo de estudos do Curso de Licenciatura em Enfermagem (CLE) da Escola Superior de Enfermagem José Timóteo Montalvão Machado (ESEDJTMM), obedece aos princípios descritos na legislação vigente: [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), Artigo 14.º de 24 de março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200) de 25 de Junho e pelo [Decreto-Lei n.º 230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773) de 14 de Setembro.
+O presente documento de frequência, avaliação e aproveitamento dos estudantes do 1.º ciclo de estudos do Curso de Licenciatura em Enfermagem (CLE) da Escola Superior de Enfermagem [nome] (ESEDJTMM), obedece aos princípios descritos na legislação vigente: [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), Artigo 14.º de 24 de março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200) de 25 de Junho e pelo [Decreto-Lei n.º 230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773) de 14 de Setembro.
 
 ###### Artigo 1.º — Objeto e âmbito
 

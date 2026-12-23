@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2623756:por
 title: Portaria n.º 561/2013
 short_title: null
-summary: Prorrogação da comissão de serviço do capitão-de-fragata Rui de Oliveira de Encarnação
+summary: Prorrogação da comissão de serviço do capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 561/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, prorrogar até 20 de dezembro de 2013, a comissão de serviço do capitão-de-fragata (25485) Rui de Oliveira de Encarnação, no cargo "Adjunto da EU no Estado-Maior da Missão Militar OTAN e EU - MILREP", em Bruxelas, Reino da Bélgica, para que foi nomeado pela Portaria n.º 605/2010, de 20 de julho, publicada no Diário da República, 2.ª Série, n.º 153, de 09 de agosto de 2010;
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, prorrogar até 20 de dezembro de 2013, a comissão de serviço do capitão-de-fragata ([número]) [nome], no cargo "Adjunto da EU no Estado-Maior da Missão Militar OTAN e EU - MILREP", em Bruxelas, Reino da Bélgica, para que foi nomeado pela Portaria n.º 605/2010, de 20 de julho, publicada no Diário da República, 2.ª Série, n.º 153, de 09 de agosto de 2010;
 
 A presente portaria produz efeitos a partir de 01 de agosto de 2013. (Isenta de visto do Tribunal de Contas.)
 

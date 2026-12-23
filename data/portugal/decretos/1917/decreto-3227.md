@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3227-1917-500204
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3227-1917-500204
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/10700/05090509.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:41:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8b19e1ef270b5c3824ff1f0f06a29999da30653a9c6448baf61de673ad0be9a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:41:22Z'
+  checked_at: '2026-12-23T14:46:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3227
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/10700/05090509.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/10700/05090509.pdf)
+
+Atendendo à urgente necessidade do determinar por forma, precisa a natureza das molas a aplicar nos artefactos de onro ou prata;
+
+Usando da facuidade que me confere o n.º 3.º do artigo 47.º da Constituição Política dà República Portuguesa:
+
+Hei por bom, sob proposta do Presidente do Ministério e Ministro das Finanças, fundada no parecer do prosidenta do.Conselho Administrativo da Casa da Moeda e Papel Selado, que acompanhou as resoluções unânimes da comissão expressamente nomeada, por portaria de 21 do Junho último, para estudar o assunto, decretar:
+
+Artigo 1.º As molas dos artefactos de ouro devem ser de ouro do toque dos mesmos artefactos, com excepção das molas das cigarreiras, fosforeiras, botões de punho, botões de peito e lunetas dos lorgnons, que poderão ser de aço.
+
+§ único. Poderão também ser de aço as molas dos artefactos de ouro aos quais se reconheça ser impossível aplicar molas de ouro. Esta impossibilidade deve ser apreciada pela Casa da Moeda, depois de ouvir as Contrastarias e as classes de ourives que julgar conveniente.
+
+Art. 2.º Os artefactos de ouro que contenham molas devem ser apresentados nas Contrastarias, para ensaio e marea, completamente acabados, sendo dispensada a marca de fábrica nas respectivas molas.
+
+Art. 3.º Às molas dos artefactos de prata poderão ser de aço ou outro qualgúer metal.
+
+Art. 4.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério oe Ministro das Kinanças assim o tenha entendido e faça executar. Paços do Govôêrno da República, 4 de Julho de 1917.— BeRNAR-DINO MACHADO — Áfonso Costa.

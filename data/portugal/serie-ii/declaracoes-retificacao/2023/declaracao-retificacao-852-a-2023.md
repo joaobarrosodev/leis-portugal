@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -255,7 +257,7 @@ Assim, onde se lê:
 | Centro Hospitalar Universitário de Lisboa Norte, E. P. E. b)... | 2 |
 | Hospital Garcia de Orta, E. P. E... | 1 |
 | Hospital Prof. Dr. Fernando Fonseca, E. P. E... | 1 |
-| Instituto de Oftalmologia Dr. Gama Pinto... | 1 |
+| Instituto de Oftalmologia Dr. [nome]... | 1 |
 | Administração Regional de Saúde do Alentejo, I. P... | 1 |
 | Hospital Espírito Santo de Évora, E. P. E... | 1 |
 | Administração Regional de Saúde do Centro, I. P... | 5 |
@@ -462,7 +464,7 @@ deve ler-se:
 | Centro Hospitalar Universitário de Lisboa Norte, E. P. E. b)... | 2 |
 | Hospital Garcia de Orta, E. P. E... | 1 |
 | Hospital Prof. Dr. Fernando Fonseca, E. P. E... | 1 |
-| Instituto de Oftalmologia Dr. Gama Pinto... | 1 |
+| Instituto de Oftalmologia Dr. [nome]... | 1 |
 | Administração Regional de Saúde do Alentejo, I. P... | 1 |
 | Hospital Espírito Santo de Évora, E. P. E... | 1 |
 | Administração Regional de Saúde do Centro, I. P... | 5 |

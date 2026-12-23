@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Declaração n.º 52/2008
 
-Declara-se que fica sem efeito a inclusão de João Ferreira Chorincas, sapador bombeiro da Câmara Municipal de Lisboa, no Diário da República, n.º 163, de 24 de Agosto de 2007 (aviso n.º 15 450/2007, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], sapador bombeiro da Câmara Municipal de Lisboa, no Diário da República, n.º 163, de 24 de Agosto de 2007 (aviso n.º 15 450/2007, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Maria Conceição Teixeira Ribeiro Peixoto, professora do Agrupamento Vertical de Escolas de Amarante, no Diário da República, n.º 212, de 5 de Novembro de 2007 (aviso n.º 21 460/2007, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrupamento Vertical de Escolas de Amarante, no Diário da República, n.º 212, de 5 de Novembro de 2007 (aviso n.º 21 460/2007, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Maria Augusta Pires Silva Loureiro, professora do Agrupamento de Escolas do Viso, no Diário da República, n.º 235, de 6 de Dezembro de 2007 (aviso n.º 23 677/2007, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrupamento de Escolas do Viso, no Diário da República, n.º 235, de 6 de Dezembro de 2007 (aviso n.º 23 677/2007, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 25 de Janeiro de 2008. - O Presidente do Conselho Directivo, Francisco Bandeira.

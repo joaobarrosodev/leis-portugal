@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Regulamento n.º 27/2004
 
-Regulamento n.º 27/2004. - Importa definir as condições de utilização e exploração das instalações desportivas do Complexo Desportivo da Lapa, adiante designado por CDLP, com equipamentos privilegiados para o treino e a prática desportiva de alunos, de atletas e de outros agentes desportivos organizados, seja em grupos informais seja em escolas, clubes, associações ou federações desportivas.
+Regulamento n.º 27/2004. - Importa definir as condições de utilização e exploração das instalações desportivas do Complexo Desportivo [nome], adiante designado por CDLP, com equipamentos privilegiados para o treino e a prática desportiva de alunos, de atletas e de outros agentes desportivos organizados, seja em grupos informais seja em escolas, clubes, associações ou federações desportivas.
 
 O presente regulamento enquadra-se na missão atribuída ao Instituto do Desporto de Portugal, adiante designado por IDP, de acordo com o previsto no [Decreto-Lei n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2003-580670), de 7 de Maio.
 
@@ -110,11 +112,11 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado da Juventude e Desportos, ao abrigo do artigo 14.º do [Decreto-Lei n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2003-580670), de 7 de Maio, o seguinte:
 
-Regulamento de utilização e exploração das instalações desportivas do Complexo Desportivo da Lapa
+Regulamento de utilização e exploração das instalações desportivas do Complexo Desportivo [nome]
 
 ###### Artigo 1.º
 
-1 - As instalações desportivas do Complexo Desportivo da Lapa (CDLP), adiante designadas por IDCDLP, compreendem as seguintes unidades: sala de reuniões, piscina, ginásio, sala de exercício, saunas, pavilhão desportivo e salas de treinos de lutas amadoras, esgrima, halterofilismo e judo.
+1 - As instalações desportivas do Complexo Desportivo [nome] (CDLP), adiante designadas por IDCDLP, compreendem as seguintes unidades: sala de reuniões, piscina, ginásio, sala de exercício, saunas, pavilhão desportivo e salas de treinos de lutas amadoras, esgrima, halterofilismo e judo.
 
 2 - As IDCDLP acima mencionadas destinam-se a:
 

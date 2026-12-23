@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12980-1949-266790
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12980-1949-266790
+  content_url: https://files.diariodarepublica.pt/1s/1949/11/23800/07810781.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:14:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8efd66f1f44cd522b7af0980a30488324bb7ece1ba367b3cbac4e9e69e25f729
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:14:18Z'
+  checked_at: '2026-12-23T14:49:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12980
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/11/23800/07810781.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/11/23800/07810781.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, fixar para a estação radiotelegráfica naval de Faro a seguinte lotação :
+
+Oficiais
+
+Primeiro ou segundo-tenente (R) ...... 1
+
+Sargentos e praças do Corpo de Marinheiros da Armada
+
+2.º brigada
+
+Primeiro ou segundo-sargento condutor de máquinas (0). «Lc cc.
+
+Primeiros ou segundos-sargentos radiotelegrafistas. . cc cc.
+
+cel O (6 [A Rn Primeiro, segundo-sargento ou cabo artífice radiotelegrafista (D) . ..
+
+Cabos radiotelegrafistas
+
+Primeiros-marinheiros radiotelegrafistas. 4 Segundos-marinheiros radiotelegrafistas. . 4 Primeiros-grumetes radiotelegrafistas. 4 Primeiros ou segundos-marinheiros foguei-
+
+TOS. cc
+
+Primeiros ou segundos-marinheiros torpedeiros. ....cccccccccc. 2 09
+
+8.º brigada
+
+Cabo do serviço geral (c) . ......
+
+Primeiro ou segundo-marinheiro do serviço geral(d). sc cc.
+
+Segundo-cozinheiro . . .....c...
+
+Segundos-grumetes (0). +... .....
+
+Totd . cc... 89 (a) Este sargento terá a seu cargo a condução e conservação dos motores das estações de Faro e Sagres.
+
+(0) Este artifice terá a seu cargo a assistência técnica do material radioeléctrico das estações de Faro e Sagres, assim como do material radiotelefónico das capitanias do Sul e colaborará no serviço de inspecção aos equipamentos da marinha mercante.
+
+c) Oriundo da classe de artilheiros.
+
+d) Oriundo da classe de manobra.
+
+e) Uma das praças deve ter o ofício de barbeiro.
+
+Ministério da Marinha, 9 de Novembro de 1949.— O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

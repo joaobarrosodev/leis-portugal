@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1271/2002
 
-Deliberação n.º 1271/2002. - Delegação de competências. - A comissão executiva, nos termos e ao abrigo do disposto no artigo 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, no artigo 31.º do Estatuto do Pessoal, aprovado pela [Portaria n.º 66/90](https://diariodarepublica.pt/dr/detalhe/portaria/66-1990-335397), de 27 de Janeiro, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, delibera delegar no director do Departamento de Formação Profissional, Dr. Victor Manuel de Sousa Gil, sem prejuízo do direito de avocação, competência para, no âmbito das atribuições que incumbem ao Departamento que dirige:
+Deliberação n.º 1271/2002. - Delegação de competências. - A comissão executiva, nos termos e ao abrigo do disposto no artigo 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, no artigo 31.º do Estatuto do Pessoal, aprovado pela [Portaria n.º 66/90](https://diariodarepublica.pt/dr/detalhe/portaria/66-1990-335397), de 27 de Janeiro, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, delibera delegar no director do Departamento de Formação Profissional, Dr. [nome], sem prejuízo do direito de avocação, competência para, no âmbito das atribuições que incumbem ao Departamento que dirige:
 
 a) Assinar a correspondência e expediente necessários ao bom funcionamento dos serviços em actos de gestão corrente, cumprindo as normas legais e de relacionamento interinstitucional, com excepção da correspondência e demais documentos destinados aos órgãos de soberania e respectivos titulares, às entidades e organismos internacionais, ao Provedor de Justiça, aos tribunais e às confederações patronais e sindicais;
 

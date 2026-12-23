@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ Assim, nos termos do disposto nos n.os 9 e 10 do artigo 45.º do [Decreto-Lei n.
 
 2 - Autorizar que o eventual saldo correspondente ao montante indicado para os anos de 2023, 2024 e 2025 transite para o ano económico subsequente, de acordo com a respetiva execução e hiato temporal da conclusão do procedimento pré-contratual e contratual que se venham a verificar.
 
-3 - Os encargos financeiros resultantes da execução da presente portaria serão satisfeitos por conta de verbas inscritas e a inscrever nos orçamentos das entidades Ação Governativa e Gestão Administrativa e Financeira do Ministério dos Negócios Estrangeiros e Camões - Instituto da Cooperação e da Língua, I. P.
+3 - Os encargos financeiros resultantes da execução da presente portaria serão satisfeitos por conta de verbas inscritas e a inscrever nos orçamentos das entidades Ação Governativa e Gestão Administrativa e Financeira do Ministério dos Negócios Estrangeiros [nome] - Instituto da Cooperação e da Língua, I. P.
 
 4 - Nos presentes termos reprograma-se a distribuição dos encargos previstos na [Resolução do Conselho de Ministros n.º 119/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/119-2022-204072674), publicada no Diário da República, 1.ª série, n.º 231, de 30 de novembro de 2022.
 

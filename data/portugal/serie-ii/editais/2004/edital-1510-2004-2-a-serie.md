@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,10 +126,10 @@ Presidente - Professor-coordenador Válter Victorino Lemos, presidente do Instit
 
 Vogais:
 
-Prof. Doutor António Campos Pires Caiado, professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Prof. [nome], professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Prof. Doutor Francisco João Caldeira Tomatas, professor-adjunto do Instituto Politécnico de Portalegre.
+Prof. [nome], professor-adjunto do Instituto Politécnico de Portalegre.
 
-Prof. Doutor Fernando José Pega Magro, professor-adjunto do Instituto Politécnico da Guarda.
+Prof. [nome], professor-adjunto do Instituto Politécnico da Guarda.
 
 28 de Julho de 2004. - O Presidente, Válter Victorino Lemos.

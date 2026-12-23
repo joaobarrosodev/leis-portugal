@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5547-1928-588642
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5547-1928-588642
+  content_url: https://files.diariodarepublica.pt/1s/1928/08/18200/16801680.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:02:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 72a3e948a92f315f0f4c34a060bc73a95f0cc8a4faf5391a5e19b628a9f5c651
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:02:36Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5547
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/18200/16801680.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/18200/16801680.pdf)
+
+Sendo indispensável rectificar os prazos de duração da. fiscalização dos conselhos administrativos estabelecidos. pelo n.º 4.º das instruções mandadas publicar pela portaria n.º 775, de 1916:
+
+Manda o Govêrno da República Portuguesa, pelo Mi-' nistro da Guerra:
+
+Que o n.º 4.º da citada portaria passe a ter a seguinte redacção :
+
+4.º Em. harmonia com o citado artigo 1T1.º é n.º 2.º do artigo 218.º do referido decreto de 25 de, Maio de 1911, os prazos máximos de duração para cada fiscalização normal passada às unidades e estabelecimentos militares para efeito de abonos de ajuda de eusto passam .desde 1 de Agosto do cor-' rento ano a ser os seguintes :
+
+a) Manutenção Mikitar, oficinas gerais de fardamento e calçado e arsenais, sem prazo fixado ;
+
+b) Outros estabelecimentos produtores, Agência Militar e depósitos gerais, oito dias úteis; .
+
+c) Regimentos, hospitais de 1.º classe, escolas e institutos, Direeções Gerais do Ministério da Guerra, seis dias; o d) Batalhões, grupos do artilharia ou cavalaria, hospitais de 2.º classe, cinco dias;
+
+e) Batarias independentes, companhias de saúde, de administração militar e de trem automóvel ou hipomóvel, Asilo de Inválidos, Conselho Tutelar, quatro dias;
+
+f) Comandos militares, presídios e casas de re-. clusão, hospitais de 3.º classe, direcções das armas e serviços, coudelarias militares, esquadrilhas e grupos de aviação, carreiras de tiro, serviços gráficos e companhias independentes não mencionadas no número anterior, três dias;
+
+9) Companhias de reformadas e escola de es-' grima, um dia.
+
+Quando as fiscalizações, por casos imprevistos e devidamente justificados, hajam de abranger mais dom semestro, será aumentado o prazo para cada semestró de mais de três dias para as- unidades e estabelocimentos mencionados nas alineas 5), c) e d); dois dias para as alíneas e) e f) e um dia para a alinoa 9).
+
+Paços do Govêrno da Gepública, 8 dê Agosto - de 1928. — O Ministro da Guerra, Júlio Ernesto de Morais Sarmento.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Resolução n.º 26/2002 (2.ª série)
 
-Resolução n.º 26/2002 (2.ª série). - Pela [Resolução do Conselho de Ministros n.º 102/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/102-2001-521975), publicada no Diário da República, 2.ª série, de 29 de Agosto de 2001, foi criada a autoridade nacional para efeitos no Tratado de Proibição Total de Ensaios Nucleares e designado presidente daquela autoridade nacional o ministro plenipotenciário de 1.ª classe Dr. Alberto Maria Gonçalves Vieira Borges.
+Resolução n.º 26/2002 (2.ª série). - Pela [Resolução do Conselho de Ministros n.º 102/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/102-2001-521975), publicada no Diário da República, 2.ª série, de 29 de Agosto de 2001, foi criada a autoridade nacional para efeitos no Tratado de Proibição Total de Ensaios Nucleares e designado presidente daquela autoridade nacional o ministro plenipotenciário de 1.ª classe Dr. [nome].
 
 Considerando que o Ministério da Ciência e da Tecnologia tem instrumentos susceptíveis de promover investigação no âmbito do objecto do Tratado de Proibição Total de Ensaios Nucleares, capazes de optimizar a utilização dos resultados da rede mundial de detecção e monitorização dos ensaios nucleares, e, além disso, tem na sua tutela os laboratórios de Estado com competência para apoiar a implementação do Tratado;
 

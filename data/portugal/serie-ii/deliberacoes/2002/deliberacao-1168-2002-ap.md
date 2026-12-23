@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1168/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 17 de Abril de 2002:
 
-Joana Isabel Corredoura Reis, Maria Filomena de Carvalho Postiço Silva, Maria Helena Lopes Martins, Patrícia Maria Fernandes Couteiro, Sandra Cristina Francisco Ferreira, Sandra Isabel Mendes Brandão, Susi Paula de Jesus Pereira Gracioso e Tânia Isabel Marujo Pereira, enfermeiras do nível 1 do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 30 de Maio e 1 de Junho de 2002.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiras do nível 1 do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 30 de Maio e 1 de Junho de 2002.
 
 24 de Abril de 2002. - Pelo Conselho de Administração, a Enfermeira-Directora, Adelina Lopes.

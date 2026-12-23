@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 76/2006. - Por deliberação do conselho de administração deste Centro Hospitalar de 14 de Dezembro de 2005:
 
-Lucinda Graziela Alves de Vasconcelos, técnica de informática do grau 1, nível 3 - designada para coordenar técnicos do serviço de informática, com efeitos a partir de 15 de Dezembro de 2005.
+[nome], técnica de informática do grau 1, nível 3 - designada para coordenar técnicos do serviço de informática, com efeitos a partir de 15 de Dezembro de 2005.
 
 30 de Dezembro de 2005. - O Director de Gestão de Recursos Humanos, Amadeu Martins M. Antas.

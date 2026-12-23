@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,15 +122,15 @@ Assim, nos termos do disposto no artigo 14.º e no n.º 4 do artigo 13.º, ambos
 
 1 - Designar, em cumprimento dos limites definidos nos n.os 16 e 19 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, até ao encerramento do programa, em regime de comissão de serviço, como consultores do PESSOAS 2030:
 
-Alexandra Catarina Cardoso de Oliveira Chamusca, na área da comunicação e imagem, com o nível remuneratório 34 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024;
+[nome], na área da comunicação e imagem, com o nível remuneratório 34 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024;
 
-Isabel Maria Oliveira Miranda, na área do planeamento e monitorização estratégica, com o nível remuneratório 34 da TRU, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024;
+[nome], na área do planeamento e monitorização estratégica, com o nível remuneratório 34 da TRU, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024;
 
-Gonçalo Correia Fonseca, na área jurídica, com o nível remuneratório 32 da TRU, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024;
+[nome], na área jurídica, com o nível remuneratório 32 da TRU, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024;
 
-Vítor Carlos Almeida Silva, na área jurídica com o nível remuneratório 32 da TRU, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024;
+[nome], na área jurídica com o nível remuneratório 32 da TRU, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024;
 
-Ricardo Evangelista Magalhães da Costa, na área da gestão financeira e contabilidade, com o nível remuneratório 29 da TRU, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024.
+[nome], na área da gestão financeira e contabilidade, com o nível remuneratório 29 da TRU, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024.
 
 2 - Os designados possuem o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do PESSOAS 2030, bem como reconhecida aptidão para o exercício das funções descritas, conforme resulta das notas curriculares anexas à presente deliberação.
 
@@ -136,47 +138,11 @@ Ricardo Evangelista Magalhães da Costa, na área da gestão financeira e contab
 
 Visto e aprovado em 14 de dezembro de 2023.
 
-18 de dezembro de 2023. - Pela Comissão Diretiva do PESSOAS 2030, a Presidente, Ana Isabel Mota da Silva.
+18 de dezembro de 2023. - Pela Comissão Diretiva do PESSOAS 2030, a Presidente, [nome].
 
 Notas curriculares
 
-Alexandra Catarina Cardoso de Oliveira Chamusca
-
-Data de Nascimento: 23 de setembro de 1970
-
-Habilitações
-
-2017-2018 - FLAG PROFESSIONAL de Marketing Digital;
-
-1996 - Laboratório de atores - DITIRAMBUS;
-
-1995 - Curso de Escrita Criativa | IFICT - Instituto de Formação, Investigação e Conhecimento Teatral;
-
-1994-1995 - Curso de Formação de Atores | IFICT - Instituto de Formação, Investigação e Conhecimento Teatral;
-
-1989 - 12.º ano, Humanísticas - Literatura Portuguesa, Inglês e Alemão.
-
-Experiência Profissional
-
-2020-2023 - Assessoria de Comunicação - Secretaria-Geral da Educação e Ciência: colaboração com o PESSOAS 2030 na área da comunicação e colaboração com o PO CH na área da comunicação;
-
-2015-2020 - Sócio-gerente VANITYPIXEL - Comunicação Lda.: gestão de projetos de design gráfico e comunicação, assessoria em projetos de arquitetura e design para espaços institucionais, promocionais e comunicacionais, criação de conteúdos escritos e storytelling;
-
-2005-2015 - Account Manager COR D'ÁGUA - Design para comunicar: gestão de projetos de design e produção gráfica e de comunicação empresarial;
-
-1995-2005 - Account Manager OLIGRAFE - Produções Gráficas. Lda.: gestão de projetos design e produção gráfica e de comunicação empresarial;
-
-Account Executive na IMPRIMÁTICA - Produções Gráficas. Lda.: assessoria na realização de projetos de design e produção gráfica;
-
-Produtora na TV 7 COLINAS - Audiovisuais, Lda. - Lisboa, Portugal: produção de programas de entretenimento;
-
-1988 - Secretaria dos Serviços Comerciais da COMPAVE, S. A.
-
-Isabel Maria Oliveira Miranda
-
-Data de nascimento: 26 de setembro de 1979
-
-Habilitações
+[…]
 
 16-06-2022 - ISCTE - Pós-Graduação em Avaliação de Políticas Públicas;
 
@@ -188,7 +154,7 @@ Abril 2021-dezembro 2023 - Valor partilhado, Lda.: analista de avaliação e mon
 
 Janeiro 2019-maio 2019 - 4CHANGE: mentora na Edição de 2018 da Prototipagem do Projeto Comunidade Impacto Social;
 
-Junho 2004-março 2021 - Cáritas Paroquial de Coruche, tendo desempenhado as seguintes funções:
+Junho 2004-março 2021 - [nome], tendo desempenhado as seguintes funções:
 
 Novembro 2018-março 2021 - Direção Técnica do Centro de Atividades de Tempos Livres (ATL) e dinamização de projeto "Vê se atinas!" - sala de apoio ao estudo;
 
@@ -212,9 +178,9 @@ Junho 2004-março 2006 - Diretora Técnica da instituição e do ATL;
 
 Agosto 2003-maio 2004 - Santa Casa da Misericórdia de Coruche - Estágio Profissional de Psicologia.
 
-Gonçalo Correia Fonseca
+[nome]
 
-Data de Nascimento: 4 de janeiro de 1991
+Data de Nascimento: [data]
 
 Habilitações
 
@@ -224,7 +190,7 @@ Habilitações
 
 2010-2015 - Licenciatura em Direito pela Faculdade de Direito da Universidade do Porto;
 
-Certificações/Qualificações Advogado - Cédula Profissional n.º 60771P; Certified Data Practitioner pela Irish Computer Society.
+Certificações/Qualificações Advogado - Cédula Profissional n.º [número]; Certified Data Practitioner pela [nome].
 
 Experiência Profissional
 
@@ -234,13 +200,13 @@ Junho 2022-dezembro 2022 - Técnico Jurídico Sénior - Advogado in House na Asc
 
 Dezembro 2020-junho 2022 - Técnico Superior Jurídico-Legal - Apoio à Contratação Pública nas Águas do Norte, S. A.;
 
-Junho 2019-dezembro 2020 - Advogado por conta própria no escritório Gonçalo Fonseca, Advogado;
+Junho 2019-dezembro 2020 - Advogado por conta própria no escritório [nome], Advogado;
 
-Fevereiro 2018-junho 2019 - Advogado-Estagiário na sociedade de advogados Miguel Veiga, Neiva Santos e Associados - Sociedades de Advogados, SP, RL;
+Fevereiro 2018-junho 2019 - Advogado-Estagiário na sociedade de advogados [nome], [nome] - Sociedades de Advogados, SP, RL;
 
-Setembro 2015-fevereiro 2018 - Advogado-Estagiário no escritório de advogados Carlos Costa & isabel Costa, Advogados.
+Setembro 2015-fevereiro 2018 - Advogado-Estagiário no escritório de advogados [nome] & isabel [nome], Advogados.
 
-Vítor Carlos Almeida da Silva
+[nome]
 
 5 de abril de 1995
 
@@ -256,15 +222,15 @@ Abril 2023-dezembro 2023 - colaborou como Jurista no POISE e no PESSOAS 2030, at
 
 Março 2021-março de 2023 - Jurista na Delicateplan - Consultoria e Engenharia, Lda.
 
-Ricardo Evangelista Magalhães da Costa
+[nome]
 
-Data de Nascimento: 22 de setembro de 1995
+Data de Nascimento: [data]
 
 Habilitações
 
 2014-2018 - Licenciatura em Contabilidade pelo Instituto Politécnico de Bragança - Escola Superior de Tecnologia e Gestão;
 
-Certificações/Qualificações Ordem dos Técnicos Oficiais de Contas (TOC) - Cédula Profissional n.º 96227.
+Certificações/Qualificações Ordem dos Técnicos Oficiais de Contas (TOC) - Cédula Profissional n.º [número].
 
 Experiência Profissional
 

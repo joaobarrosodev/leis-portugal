@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Portaria n.º 195/2005 (2.ª série)
 
-Portaria n.º 195/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes o 1SAR SM NIM 14228784, Hilário Fernandes Coutinho de Sousa, do QG/RMN, nos termos do n.º 6 do artigo 206.º, conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) (EMFAR), de 25 de Junho, com a nova redacção dada pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, a partir de 2 de Setembro de 2004.
+Portaria n.º 195/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes o 1SAR SM NIM [número], [nome], do QG/RMN, nos termos do n.º 6 do artigo 206.º, conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) (EMFAR), de 25 de Junho, com a nova redacção dada pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, a partir de 2 de Setembro de 2004.
 
 14 de Dezembro de 2004. - O Chefe do Estado-Maior do Exército, Luís Vasco Valença Pinto, general.

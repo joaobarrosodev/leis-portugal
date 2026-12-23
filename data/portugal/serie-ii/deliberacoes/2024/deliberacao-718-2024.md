@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,48 +98,16 @@ validation:
 
 3 - Assim, e uma vez que, nos termos do n.º 10, do artigo 14.º, do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, os secretários técnicos e os coordenadores de equipas de projeto são livremente designados e exonerados pelas comissões diretivas das autoridades de gestão, a Comissão Diretiva do COMPETE 2030 delibera o seguinte:
 
-a) Exonerar o Mestre Francisco Jorge Samúdio Gomes Ramires de coordenador de equipa de projeto da Unidade de Planeamento, Avaliação e Estratégia (UPAE) e
+a) Exonerar o Mestre [nome] de coordenador de equipa de projeto da Unidade de Planeamento, Avaliação e Estratégia (UPAE) e
 
-b) Designar o Mestre Francisco Jorge Samúdio Gomes Ramires, cuja nota curricular se anexa, para o cargo de Secretário Técnico da Unidade de Planeamento, Avaliação e Estratégia, com efeitos a 1 de fevereiro de 2024.
+b) Designar o Mestre [nome], cuja nota curricular se anexa, para o cargo de Secretário Técnico da Unidade de Planeamento, Avaliação e Estratégia, com efeitos a 1 de fevereiro de 2024.
 
 4 - A presente deliberação deve ser objeto de divulgação no Diário da República.
 
 15 de maio de 2024. - O Presidente da Comissão Diretiva, Nuno Mangas.
 
-## ANEXO — Nota Curricular de Francisco Jorge Samúdio Gomes Ramires
+## ANEXO — Nota Curricular de [nome]
 
-I - Dados pessoais:
-
-Nome: Francisco Jorge Samúdio Gomes Ramires.
-
-Data de nascimento: 17 de abril de 1968.
-
-II - Habilitações académicas:
-
-2014 - Curso Avançado de Gestão Pública (CAGEP) pelo Instituto Nacional de Administração (INA); 1997 - Mestrado em Gestão e Estratégia Industrial pelo Instituto Superior de Economia e Gestão (ISEG), da Universidade Técnica de Lisboa (UTL);
-
-1993 - Licenciatura em Economia, pelo Instituto Superior de Economia e Gestão (ISEG), da Universidade Técnica de Lisboa (UTL).
-
-III - Atividade profissional:
-
-Desde 22 de maio de 2023 - Coordenador de Equipa de Projeto da Unidade de Planeamento, Avaliação e Estratégia do PITD - COMPETE 2030;
-
-De janeiro de 2022 a 21 de maio de 2023 - Coordenador da Unidade de “Fundos 2021-27” do Programa Operacional Competitividade e Internacionalização (POCI/COMPETE 2020), integrado no Portugal 2020 (2014/2020);
-
-De junho de 2021 a dezembro de 2021 - Técnico Superior na área de Planeamento, Avaliação e Monitorização do Programa Operacional Competitividade e Internacionalização (POCI/COMPETE 2020), integrado no Portugal 2020 (2014/2020);
-
-De junho de 2020 a maio de 2021 - Técnico Especialista no Gabinete do Ministro do Planeamento do XXII Governo Constitucional;
-
-De outubro de 2019 a junho de 2020 - Técnico Especialista no Gabinete do Ministro de Estado e das Finanças do XXII Governo Constitucional;
-
-De dezembro de 2015 a outubro de 2019 - Técnico Especialista no Gabinete do Ministro das Finanças do XXI Governo Constitucional;
-
-De outubro de 2012 a dezembro de 2015 - Coordenador das áreas dos Apoios à Modernização da Administração Pública e da Assistência Técnica do Programa Operacional Fatores de Competitividade (POFC/COMPETE), integrado no QREN (2007/2013) e do Programa Operacional Competitividade e Internacionalização (POCI/COMPETE 2020), integrado no Portugal 2020 (2014/2020);
-
-De outubro de 2008 a setembro de 2012 - Secretário Técnico responsável pelas áreas dos Apoios à Modernização da Administração Pública e Assistência Técnica do Programa Operacional Fatores de Competitividade (POFC/COMPETE), integrado no QREN (2007/2013);
-
-De maio de 2001 a setembro de 2008 - Assessor de coordenação no Gabinete de Coordenação de Parcerias e Formação Profissional do POE/PRIME - Programa de Incentivos à Modernização da Economia (QCA III);
-
-De maio de 1994 a abril de 2001 - Técnico Superior na área de Coordenação, Planeamento e Avaliação do Gabinete do Gestor do PEDIP II - Programa Estratégico de Dinamização e Modernização da Indústria Portuguesa (QCA II).
+[…]
 
 317702667

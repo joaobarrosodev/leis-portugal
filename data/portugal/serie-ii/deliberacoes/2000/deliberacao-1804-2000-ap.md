@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1804/2000 - AP. - Por deliberação do conselho de administração de 21 de Setembro de 2000:
 
-Ana Maria da Ponte Fravica, com a categoria de enfermeira supervisora do quadro de pessoal deste Hospital - autorizada a prorrogação por mais seis meses de regime de horário acrescido desde 1 de Outubro de 2000 e até 31 de Março de 2001.
+[nome], com a categoria de enfermeira supervisora do quadro de pessoal deste Hospital - autorizada a prorrogação por mais seis meses de regime de horário acrescido desde 1 de Outubro de 2000 e até 31 de Março de 2001.
 
 27 de Setembro de 2000. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

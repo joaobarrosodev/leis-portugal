@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ O Anexo I ao referido Regulamento foi alterado pelo [Regulamento n.º 379-A/2016
 
 Verificou-se, no entanto, que esse Anexo contém algumas inexatidões, tendo sido, por isso, necessário proceder a alguns ajustamentos.
 
-Assim, é retificado em todo o anexo as inexatidões dos formatos dos tipos de dados utilizados, quer na estrutura do XSD (XSD SCHEMA), quer nas regras de mapeamento (Regras de mapeamento para o modelo de dados da entidade exploradora), bem como a revisão dos comentários aos elementos e atributos, na CRIAÇÃO SISTEMÁTICA DE REPORTES, II. ESPECIFICAÇÃO DOS TIPOS DE RECOLHA DE DADOS para todas as categorias de dados V.1 Schema RESF_, V.2 Schema JGDR_, V.3 Schema SESS_, V.4 Schema AJOG_ e V.5 Schema TRAN_.
+Assim, é retificado em todo o anexo as inexatidões dos formatos dos tipos de dados utilizados, quer na estrutura do XSD (XSD SCHEMA), quer nas regras de mapeamento (Regras de mapeamento para o modelo de dados da entidade exploradora), bem como a revisão dos comentários aos elementos e atributos, na CRIAÇÃO SISTEMÁTICA DE REPORTES, II. ESPECIFICAÇÃO DOS TIPOS DE RECOLHA DE DADOS para todas as categorias de dados V.1 Schema RESF_, V.2 Schema JGDR_, V.3 Schema SESS_, V.4 Schema AJOG_ e V.5 [nome]_.
 
 No II. CRIAÇÃO DE FICHEIROS DE DADOS DE JOGO, procedeu-se também a um ajustamento da hora limite para a colocação diária dos ficheiros de report no SAFE pelas Entidades Exploradoras, passando da 01:00 AM para as 04:00 AM.
 
@@ -180,7 +182,7 @@ O processo de encriptação do ficheiro encontra-se descrito no sub capítulo "p
 
 2 - Recolha da lista de jogadores autoexcluidos do SRIJ
 
-As entidades exploradoras devem invocar periodicamente o WebService ListaExcluidos para proceder à recolha da lista de jogadores autoexcluídos do SRIJ. Em seguida detalhar-se-á o WSDL correspondente a esse serviço:
+As entidades exploradoras devem invocar periodicamente o [nome] para proceder à recolha da lista de jogadores autoexcluídos do SRIJ. Em seguida detalhar-se-á o WSDL correspondente a esse serviço:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2018/02/029000000/0463904654.pdf)
 
@@ -208,7 +210,7 @@ b) Através da consulta em tempo real de uma base de dados de uma entidade públ
 
 Validação através do cartão de cidadão ou da chave móvel digital
 
-A entidade exploradora deve garantir a utilização do mecanismo de registo de jogador autenticação.gov.pt (https://autenticacao.gov.pt/fa/Default.aspx) no seu sistema técnico de jogo, disponibilizado pela Agência para a Modernização Administrativa, IP (AMA I. P.).
+A entidade exploradora deve garantir a utilização do mecanismo de registo de jogador autenticação.gov.pt (https://autenticacao.gov.pt/fa/Default.aspx) no seu sistema técnico de jogo, disponibilizado pela Agência para a Modernização Administrativa, IP ([nome]).
 
 No seguimento da emissão de cada licença de exploração de jogo online, o SRIJ irá enviar à AMA, I. P. a identificação da entidade exploradora licenciada, que deve por sua vez contactar esta agência e seguir os procedimentos necessários para integrar no processo de registo do seu sistema técnico de jogo um processo de validação baseado no serviço autenticação.gov.pt.
 
@@ -316,7 +318,7 @@ III - PROCESSO DE ENCRIPTAÇÃO DE FICHEIROS DE DADOS
 
 O registo de dados no SAFE é agrupado em categorias predefinidas. Cada uma dessas categorias deve ser assinada, comprimida e encriptada pela entidade exploradora utilizando para tal o formato e os procedimentos descritos no modelo de dados do SRIJ.
 
-O SRIJ disponibiliza às entidades exploradoras certificados PKI Multicert 128 bits SSL/HTTPS para assinar, comprimir e encriptar os ficheiros comprimidos gravados e subsquentemente retidos no SAFE.
+O SRIJ disponibiliza às entidades exploradoras certificados [nome] 128 bits SSL/HTTPS para assinar, comprimir e encriptar os ficheiros comprimidos gravados e subsquentemente retidos no SAFE.
 
 Os certificados Multicert 128 bits SSL/HTTPS são gerados de acordo com os seguintes requisitos:
 
@@ -338,7 +340,7 @@ E possuem as seguintes características técnicas:
 
 . 2048-bit RSA keys;
 
-. Hash Algorithm - SHA256;
+. [nome] - SHA256;
 
 . Shelf Life de 3 anos;
 
@@ -386,9 +388,9 @@ Esta categoria deve incluir o reporte financeiro completo da atividade de jogo o
 
 Filename rules
 
-NORMAL RESF_YYYYMMDD_[GameVault _code].xml
+NORMAL [nome] _code].xml
 
-REPROCESSED RESF_YYYYMMDD_[GameVault _code]rp.xml
+[nome] _code]rp.xml
 
 Exemplo: RESF_20150402_2AA.xml
 
@@ -464,7 +466,7 @@ tip_pag - Código de tipo de pagamento associado a conta de jogador online.
 
 id_cidadao - Identificador de cidadão do jogador online.
 
-id_tipocid - ID do tipo de identificador de cidadão. 0 BI, 1 CARTAO CIDADAO, 2 PASSAPORTE, 3 NUMERO IDENTIFIC FISCAL, 4 OUTRO.
+id_tipocid - ID do tipo de identificador de cidadão. 0 BI, 1 [nome], 2 PASSAPORTE, 3 NUMERO IDENTIFIC FISCAL, 4 OUTRO.
 
 timestp_reg - Timestamp de registo de alterações de dados do jogador online. Formato: YYYYMMDDHHMMSS
 
@@ -504,7 +506,7 @@ Filename rules
 
 NORMAL SESS_YYYYMMDDHH24_[GameVault _code].xml
 
-REPROCESSED SESS_YYYYMMDDHH24_[GameVault _code]rp.xml
+[nome]_YYYYMMDDHH24_[GameVault _code]rp.xml
 
 Example: SESS_2015040221_2AA.xml
 
@@ -544,7 +546,7 @@ Filename rules
 
 NORMAL A JOG_YYYYMMDDHH24_[GameVault _code].xml
 
-REPROCESSED AJOG_YYYYMMDDHH24_[GameVault _code]rp.xml
+[nome]_YYYYMMDDHH24_[GameVault _code]rp.xml
 
 Example: AJOG_2015040221_2AA.xml
 
@@ -736,7 +738,7 @@ cartas_p - Lista de cartas existentes no ponto, separadas por hifen.
 
 cartas_b - Lista de cartas existentes na banca, separadas por hifen.
 
-a_local - Local de aposta. 4 Ponto 3 Empate 5 Banca diferencial - Diferencial aplicado pela mesa de jogo. Apenas Ponto e Banca Macau.
+a_local - Local de aposta. 4 Ponto 3 Empate 5 Banca diferencial - Diferencial aplicado pela mesa de jogo. Apenas Ponto e [nome].
 
 pontuacao_p - Pontuação ponto.
 
@@ -1182,15 +1184,15 @@ r_valor - Valor do reembolso, em euros.
 
 r_saldo_fim - Valor do saldo, em euros, depois do reembolso de aposta.
 
-V.5 Schema TRAN_
+V.5 [nome]_
 
 Esta categoria inclui o registo das transações registadas na conta do jogador no sistema técnico de jogo. A entidade exploradora deve produzir um ficheiro por cada hora do dia a que respeita o reporte.
 
 Filename rules
 
-NORMAL TRAN_YYYYMMDDHH24_[GameVault _code].xml
+[nome]_YYYYMMDDHH24_[GameVault _code].xml
 
-REPROCESSED TRAN_YYYYMMDDHH24_[GameVault _code]rp.xml
+[nome]_YYYYMMDDHH24_[GameVault _code]rp.xml
 
 Example: TRAN_2015040214_2AA.xml
 
@@ -1232,9 +1234,9 @@ Esta categoria deve incluir informação sobre os pedidos de autoexclusão regis
 
 Filename rules
 
-NORMAL EXCL_YYYYMMDD_[GameVault _code].xml
+NORMAL [nome] _code].xml
 
-REPROCESSED EXCL_YYYYMMDD_[GameVault _code]rp.xml
+[nome] _code]rp.xml
 
 Example: EXCL_20150405_1AA.xml
 
@@ -1256,7 +1258,7 @@ id_ficheiro - Identificador do ficheiro XML proveniente da entidade exploradora 
 
 cod_cofre - Código externo de cofre de dados do jogo online.
 
-IdTipoCid - ID do tipo de identificador de cidadão. 0 BI, 1 CARTAO CIDADAO, 2 PASSAPORTE, 3 NUMERO IDENTIFIC FISCAL, 4 OUTRO.
+IdTipoCid - ID do tipo de identificador de cidadão. 0 BI, 1 [nome], 2 PASSAPORTE, 3 NUMERO IDENTIFIC FISCAL, 4 OUTRO.
 
 IdCidadao - Identificador de cidadão auto excluído.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Para os devidos efeitos se torna público que por ter saído com incorreção o [Aviso n.º 17475/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/17475-2024-877062531), publicado no Diário da República, 2.ª série, n.º 157, parte H, de 14 de agosto de 2024, retifica-se o seguinte:
 
-Onde se lê "Filipe Manuel Inácio Morgado" deve ler-se "Filipe Miguel Inácio Morgado".
+Onde se lê "[nome]" deve ler-se "[nome]".
 
 19 de agosto de 2024. - A Presidente da Câmara, Rosa Cristina Gonçalves da Palma.
 

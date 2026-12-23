@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,42 +86,42 @@ validation:
 
 Por deliberação do conselho de administração do Hospital do Divino Espírito Santo, E. P. E., de Ponta Delgada, de 4 de Junho de 2007, foram nomeados os seguintes directores de serviço, com efeitos a 1 de Junho de 2007:
 
-Dr. Rui San-Bento Sousa Almeida, director do serviço de medicina interna.
+Dr. [nome], director do serviço de medicina interna.
 
-Dr. Cidálio Jorge Cruz, director do serviço de neurocirurgia.
+Dr. [nome], director do serviço de neurocirurgia.
 
-Dr. João Francisco Silva Vasconcelos, director do serviço de neurologia.
+Dr. [nome], director do serviço de neurologia.
 
-Dr.ª Maria Paula Congumbreiro Sousa Barbosa, directora do serviço de oftalmologia.
+Dr.ª [nome], directora do serviço de oftalmologia.
 
-Dr. Manuel António Carvalho Simões, director do serviço de ortopedia.
+Dr. [nome], director do serviço de ortopedia.
 
-Dr. José Carlos Silveira Soares, director de serviço de otorrinolaringologia.
+Dr. [nome], director de serviço de otorrinolaringologia.
 
-Dr. Carlos Eduardo Pereira Duarte, director do serviço de dermatologia.
+Dr. [nome], director do serviço de dermatologia.
 
-Dr. Francisco Manuel Melo Mota, director do serviço de pediatria.
+Dr. [nome], director do serviço de pediatria.
 
-Dr. José Manuel Dias Pereira, director do serviço de pneumologia.
+Dr. [nome], director do serviço de pneumologia.
 
-Dr. Carlos Eduardo Vicente Paz Ferreira, director do serviço de psiquiatria.
+Dr. [nome], director do serviço de psiquiatria.
 
-Dr.ª Rosa Maria Rocha Almeida Cruz, directora do serviço de radiologia.
+Dr.ª [nome], directora do serviço de radiologia.
 
-Dr. Guilherme António Almas Figueiredo, director do serviço de reumatologia.
+Dr. [nome], director do serviço de reumatologia.
 
-Dr. Manuel Fragoso Tavares Rebimbas, director do serviço de urologia.
+Dr. [nome], director do serviço de urologia.
 
-Dr.ª Karyne Leslay Hyde, directora do serviço de patologia clínica.
+Dr.ª [nome], directora do serviço de patologia clínica.
 
-Dr. Fernando José Dias Carneiro, director do serviço de urgência.
+Dr. [nome], director do serviço de urgência.
 
-Dr. Luís Filipe Silveira Amarante Dias, director da unidade de oncologia.
+Dr. [nome], director da unidade de oncologia.
 
-Dr. Fernando Oliveira Coelho da Silva, director do bloco operatório.
+Dr. [nome], director do bloco operatório.
 
-Dr. Guilherme António Almas Figueiredo, director da consulta externa.
+Dr. [nome], director da consulta externa.
 
-Dr.ª Madalena Arruda Silva Melo, directora do serviço de farmácia.
+Dr.ª [nome], directora do serviço de farmácia.
 
 5 de Julho de 2007. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

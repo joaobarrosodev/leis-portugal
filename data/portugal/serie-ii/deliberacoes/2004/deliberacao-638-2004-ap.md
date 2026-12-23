@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,36 +88,36 @@ Deliberação n.º 638/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Águas Santas:
 
-Cristina Isabel Sousa Teixeira - com início em 5 de Setembro de 2003.
+[nome] - com início em 5 de Setembro de 2003.
 
 Centro de Saúde de Baião:
 
-Paula Cristina Oliveira Nogueira - com início em 2 de Setembro de 2003.
+[nome] - com início em 2 de Setembro de 2003.
 
 Centro de Saúde dos Carvalhos:
 
-Anabela Conceição Coelho Buisson Fernandes Silva - com início em 2 de Setembro de 2003.
+[nome] - com início em 2 de Setembro de 2003.
 
 Centro de Saúde da Foz do Douro:
 
-Carlos Miguel Cerqueira Saraiva - com início em 12 de Setembro de 2003.
+[nome] - com início em 12 de Setembro de 2003.
 
 Centro de Saúde de Gondomar - R. R. E. de Sete Caminhos:
 
-Carla Isabel Neves Martins - com início em 2 de Setembro de 2003.
+[nome] - com início em 2 de Setembro de 2003.
 
-Fernanda Maria Santos Neves Oliveira - com início em 2 de Setembro de 2003.
+[nome] - com início em 2 de Setembro de 2003.
 
 Centro de Saúde da Maia:
 
-Paula Cristina Santos Romano Silva - com início em 3 de Outubro de 2003.
+[nome] - com início em 3 de Outubro de 2003.
 
 Centro de Saúde da Paranhos:
 
-Christiane Alessandra Ramos Ferreira - com início em 29 de Agosto de 2003.
+[nome] - com início em 29 de Agosto de 2003.
 
 Centro de Saúde das Termas de São Vicente:
 
-Elsa Solange Ferreira Neves - com início em 9 de Outubro de 2003.
+[nome] - com início em 9 de Outubro de 2003.
 
 4 de Março de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

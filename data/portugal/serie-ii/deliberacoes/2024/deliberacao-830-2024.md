@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:870012149:por
 title: Deliberação n.º 830/2024
 short_title: null
-summary: Designação de Ana Jovita Martelo Correia Lopes no cargo de chefe de equipa de Inscrição e Enquadramento de Pessoas
-  Coletivas do Centro Distrital de Lisboa.
+summary: Designação de [nome] no cargo de chefe de equipa de Inscrição e Enquadramento de Pessoas Coletivas do Centro Distrital
+  de Lisboa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 O Conselho Diretivo deliberou em 9 de maio de 2024, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, artigo 27.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, em regime de substituição, a seguinte trabalhadora do mapa de pessoal do ISS, I. P., que detém a competência técnica e aptidão para o exercício das referidas funções, conforme evidencia a respetiva nota curricular, anexa à deliberação:
 
-1 - Licenciada Ana Jovita Martelo Correia Lopes, técnica superior, no cargo de Chefe de Equipa de Inscrição e Enquadramento de Pessoas Coletivas, do Núcleo de Identificação e Qualificação, da Unidade Identificação, Qualificação e Contribuições, do Centro Distrital de Lisboa.
+1 - Licenciada [nome], técnica superior, no cargo de Chefe de Equipa de Inscrição e Enquadramento de Pessoas Coletivas, do Núcleo de Identificação e Qualificação, da Unidade Identificação, Qualificação e Contribuições, do Centro Distrital de Lisboa.
 
 2 - A presente deliberação produz efeitos a 13 de maio de 2024.
 
@@ -101,16 +103,6 @@ O Conselho Diretivo deliberou em 9 de maio de 2024, nos termos e ao abrigo do di
 
 Nota curricular
 
-Ana Jovita Martelo Correia Lopes, nascida em 1980, é licenciada em Gestão de Empresas, pela Universidade Moderna.
-
-É técnica superior do Setor de Gestão da Dívida, do Centro Distrital de Lisboa, desde novembro de 2023.
-
-De fevereiro de 2022 a outubro de 2023 integrou o Núcleo de Gestão da Dívida, sendo anteriormente trabalhadora da Equipa de Cobranças de Entidades Empregadoras.
-
-Entrou em maio de 2021 para o Instituto da Segurança Social, I. P., como técnica superior.
-
-Em 2022 foi covencedora do primeiro Prémio de Inovação ISS, I. P.
-
-Exerceu funções no setor privado, de 1999 a 2021, passando pela Associação Externato Santa Joana, onde foi chefe do Departamento Administrativo, e pela Liga dos Amigos de Sesimbra, onde desempenhou cargos como coordenadora de marketing e publicidade, redatora e editora do Jornal O Sesimbrense.
+[…]
 
 317765134

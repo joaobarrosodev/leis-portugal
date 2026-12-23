@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7861-1934-467391
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7861-1934-467391
+  content_url: https://files.diariodarepublica.pt/1s/1934/07/17400/14011401.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:46:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 710db71d212ed347ac6d8e29d29d75bb1cef9f6cf8b1a794a470359cdb4dfdae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:46:36Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7861
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/17400/14011401.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/17400/14011401.pdf)
+
+Tendo-se verificado que muitas instituições de assistôncia particular não têm os seus quadros aprovados, tanto no que respeita a categoria e designação do pessoal como aos seus vencimentos, com flagrante desobediência do que está disposto nos artigos 438.º e 439.º do Código Administrativo de 1896, foi superiormerite determinado que aquelas instituições deveriam sujeitar, no mais breve espaço de tempo, à aprovação superior o quadro do seu pessoal, não podendo entretanto obter aprovação dos seus orçamentos;
+
+Considerando porém que, sendo muitos ainda os quadros a aprovar (apesar de a maioria das instituições terem, neste ponto, a sua situação legalizada), a exigência a que acabamos de nos referir poderia trazer graves prejuízos às instituições de caridade, com a consequente demora na aprovação dos seus orçamentos; e, final. mente,
+
+Considerando que se poderia, sem grande inconveniente, estabelecer um prazo para as instituições que não tenham o seu quadro aprovado conseguirem tal aprovação sem prejuízo da boa marcha dos seus negócios, aprovando-se imediatamente os respectivos orçamentos ;
+
+Vistas as informações oficiais:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que seja concedido o prazo de seis meses, a contar da data da publicação dêste diploma, para as instituições de assistência privada que não tenham dado ainda cumprimento ao disposto nos artigos 438.º e 439.º do Código Administrativo obterem aprovação do quadro do seu pessoal, podendo entretanto as entidades a quem compete a apreciação dos seus orcamentos e contas aprová-los com-dispensa daquela formalidade.
+
+Ministério do Interior, 26 de Julho de 1934. — O Ministro do Interior, Antonino Raúl da Mata Gomes Pereira.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,7 +177,7 @@ c) A não apresentação dos meios de prova tem como consequência a aplicação
 
 2 - Os agendamentos dos serviços/tratamentos são efetuados pela Junta de Freguesia da Misericórdia mediante a disponibilidade do hospital veterinário e facultadas ao freguês;
 
-3 - O Voucher Veterinário é utilizável no Hospital Veterinário de São Bento, sito Rua de São Bento n.º 358 A, 1200 Lisboa (contacto: 213 972 997). Os utentes terão de se deslocar pelos seus meios, não sendo assegurado transporte.
+3 - O Voucher Veterinário é utilizável no Hospital Veterinário de São Bento, sito Rua de São Bento n.º 358 A, 1200 Lisboa (contacto: [número]). Os utentes terão de se deslocar pelos seus meios, não sendo assegurado transporte.
 
 ###### Artigo 5.º — Duração
 

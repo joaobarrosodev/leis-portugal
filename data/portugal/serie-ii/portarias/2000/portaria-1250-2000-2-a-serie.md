@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 1250/2000 (2.ª série)
 
-Portaria n.º 1250/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 2 do artigo 240.º e dos n.os 1 e 2 do artigo 233.º, ambas do CJM, nomear o TGEN NIM 42477862, António Marques Abrantes dos Santos, e o MGEN NIM 02234264, Luís Augusto Sequeira, juiz presidente e juiz vogal, respectivamente, do 1.º Tribunal Militar Territorial do Porto, para o julgamento do processo n.º 18/99, que corre seus termos naquele Tribunal.
+Portaria n.º 1250/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 2 do artigo 240.º e dos n.os 1 e 2 do artigo 233.º, ambas do CJM, nomear o TGEN NIM [número], [nome], e o MGEN NIM [número], [nome], juiz presidente e juiz vogal, respectivamente, do 1.º Tribunal Militar Territorial do Porto, para o julgamento do processo n.º 18/99, que corre seus termos naquele Tribunal.
 
 31 de Julho de 2000. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

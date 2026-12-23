@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ O presente regulamento estabelece as normas relativas à atribuição de prémio
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-1 - O presente regulamento define e regula a atribuição de prémios de mérito escolar aos melhores alunos do 6.º, do 9.º e do 12.º ano do Agrupamento de Escolas Padre José Augusto da Fonseca e do prémio de acesso ao ensino superior.
+1 - O presente regulamento define e regula a atribuição de prémios de mérito escolar aos melhores alunos do 6.º, do 9.º e do 12.º ano do Agrupamento de Escolas [nome] e do prémio de acesso ao ensino superior.
 
 2 - Os prémios a atribuir pelo Município de Aguiar da Beira assentam nos princípios da pessoalidade, da territorialidade e da temporalidade.
 
@@ -138,13 +140,13 @@ a) Residam no concelho de Aguiar da Beira e tenham concluído, no ano letivo ant
 
 b) Não residindo no concelho de Aguiar da Beira, tenham concluído, no ano letivo anterior, o 6.º, o 9.º ou o 12.º ano de escolaridade em estabelecimento de ensino sedeado na área geográfica do Município de Aguiar da Beira;
 
-c) Residam no concelho de Aguiar da Beira e não tenham frequentado o estabelecimento de ensino sedeado na área geográfica do Município de Aguiar da Beira, por falta de oferta na área formativa pretendida pelo aluno, devidamente comprovada pelo Agrupamento de Escolas Padre José Augusto da Fonseca.
+c) Residam no concelho de Aguiar da Beira e não tenham frequentado o estabelecimento de ensino sedeado na área geográfica do Município de Aguiar da Beira, por falta de oferta na área formativa pretendida pelo aluno, devidamente comprovada pelo Agrupamento de Escolas [nome].
 
 ###### Artigo 4.º — Seleção dos candidatos para atribuição de prémios de mérito escolar
 
-1 - A seleção dos alunos para a atribuição dos prémios de mérito escolar compete, em exclusivo, à Direção do Agrupamento de Escolas Padre José Augusto da Fonseca, a qual deve atender à classificação média final de todas as disciplinas, incluindo Educação Física, arredondada às décimas.
+1 - A seleção dos alunos para a atribuição dos prémios de mérito escolar compete, em exclusivo, à Direção do Agrupamento de Escolas [nome], a qual deve atender à classificação média final de todas as disciplinas, incluindo Educação Física, arredondada às décimas.
 
-2 - A Direção do Agrupamento de Escolas Padre José Augusto da Fonseca deve comunicar ao Município de Aguiar da Beira quais os alunos premiados, até ao final do mês de julho de cada ano.
+2 - A Direção do Agrupamento de Escolas [nome] deve comunicar ao Município de Aguiar da Beira quais os alunos premiados, até ao final do mês de julho de cada ano.
 
 3 - Verificando-se uma situação de igualdade entre candidatos, os critérios de desempate são os seguintes:
 
@@ -158,7 +160,7 @@ b) a menor idade do candidato.
 
 a) Independentemente de residirem, ou não, no concelho de Aguiar da Beira, tenham concluído o 10.º, 11.º e 12.º ano de escolaridade em estabelecimento de ensino sedeado na área geográfica do Município de Aguiar da Beira;
 
-b) Residam no concelho de Aguiar da Beira e não tenham concluído o 10.º, 11.º e 12.º ano de escolaridade em estabelecimento de ensino sedeado na área geográfica do Município de Aguiar da Beira, por falta de oferta na área formativa pretendida pelo aluno, devidamente comprovada, pelo Agrupamento de Escolas Padre José Augusto da Fonseca;
+b) Residam no concelho de Aguiar da Beira e não tenham concluído o 10.º, 11.º e 12.º ano de escolaridade em estabelecimento de ensino sedeado na área geográfica do Município de Aguiar da Beira, por falta de oferta na área formativa pretendida pelo aluno, devidamente comprovada, pelo Agrupamento de Escolas [nome];
 
 2 - O prémio de acesso ao ensino superior é, ainda, concedido a todos os alunos que, preenchendo os requisitos previstos na alínea a) ou b) do número anterior, ingressem em cursos técnicos superiores profissionais, designadamente TeSP, independentemente de conferirem, ou não, graus académicos.
 
@@ -174,7 +176,7 @@ Os montantes a atribuir por cada prémio serão fixados, anualmente, por deliber
 
 ###### Artigo 7.º — Distribuição dos prémios
 
-A distribuição dos prémios realizar-se-á em sessão pública, em data e hora a acordar entre o Município de Aguiar da Beira e o Agrupamento de Escolas Padre José Augusto da Fonseca.
+A distribuição dos prémios realizar-se-á em sessão pública, em data e hora a acordar entre o Município de Aguiar da Beira e o Agrupamento de Escolas [nome].
 
 ###### Artigo 8.º — Divulgação dos premiados
 

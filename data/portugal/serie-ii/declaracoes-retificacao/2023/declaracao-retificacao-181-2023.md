@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, o [Despacho n.º 2542/2023](https://diariodarepublica.pt/dr/detalhe/despacho/2542-2023-207690902), 2.º série, n.º 38, de 22 de fevereiro de 2022, procede-se à retificação do mesmo, nos seguintes termos:
 
-Onde se lê «Mário André Rodrigues, contratado como assistente convidado, a 65 %» deve ler-se «Mário André Rodrigues, contratado como professor adjunto convidado, a 65 %».
+Onde se lê «[nome], contratado como assistente convidado, a 65 %» deve ler-se «[nome], contratado como professor adjunto convidado, a 65 %».
 
 23 de fevereiro de 2023. - O Presidente, João Miguel Raimundo Peres Moutão.
 

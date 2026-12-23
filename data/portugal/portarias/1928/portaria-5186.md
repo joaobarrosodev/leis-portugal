@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5186-1928-650708
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5186-1928-650708
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/02400/02260227.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:03:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eacff51f081261ab6afcdadd7c5d1f21b92e63c4a63bf261b22e8aaff279f826
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:03:42Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5186
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/02400/02260227.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/02400/02260227.pdf)
+
+Tendo o diploma legislativo n.º 53, de T de Setem-: bro de 1923, do Estado da Índia autorizado os médicos habilitados pela Escola Médico-Cirúrgica de Nova Goa a usar o título de licenciados em Medicina e Cirárgia, representado por iniciais correspondentes em qualquer . língua estrangeira quando exerçam clínica fora do território português ;
+
+Verificando-se porém que a licenciatura em medi-' cina é um grau académico que só as Universidades conferem aos seus alunos, nos termos do artigo 95.º do decreto n.º 12:426, de 2 de Outubro de 1926, e que a Escola Médico-Cirúrgiea de Nova Goa apenas pode conferir o diploma de médico-cirurgião, pela mesma forma que as antigas Escolas Médicas de Lisboa e Pórto, de maneira que, tendo de se representar êsse título por iniciais, estas devem ser M. C. (médico-cirnrgião):
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, a quem cabe a fiscalização do Govêrno e administração de cada colónia (base 10.º do decreto n.º 12:421, de 2 de Outubro de 1926), rejeitar o citado diploma legislativo n.º 53 de 1923.
+
+Para ser publicado no «Boletim Oficial» do Estado da India.
+
+Paços do Govêrno da República, 27 de Janeiro, de 1928. O Ministro das Colônias, Artur Jvens Ferraz.

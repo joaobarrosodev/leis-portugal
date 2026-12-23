@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,7 +155,7 @@ Assim, tendo por normas habilitantes as disposições conjugadas no n.º 7 do ar
 
 1 - O local e o período de funcionamento da Festanima são fixados anualmente, por despacho do Presidente da Junta.
 
-2 - Sem prejuízo de alteração pela Junta de Freguesia, a Festanima tem lugar na Avenida Belo Horizonte (escarpas de Santos Nicolau), em Setúbal, com a duração de dez dias e o seguinte horário de funcionamento:
+2 - Sem prejuízo de alteração pela Junta de Freguesia, a Festanima tem lugar na Avenida Belo Horizonte (escarpas de [nome]), em Setúbal, com a duração de dez dias e o seguinte horário de funcionamento:
 
 a) De domingo a quinta-feira: das 18 às 24 horas;
 

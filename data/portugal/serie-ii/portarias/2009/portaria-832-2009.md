@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao regime de contrato em seguida mencionados, sejam promovidos no posto de ASPOF, nos termos da alínea a) do n.º 1 do artigo 296.º e alínea a) do artigo 304.º, ambos do EMFAR, com a redacção que lhes foi dada pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, por terem concluído com aproveitamento a Instrução Complementar da respectiva especialidade:
 
-ASPOFG TMAEQ 133006 D, Miguel Alexandre Mendes Sobreira, COFA
+ASPOFG TMAEQ [número] D, [nome], COFA
 
-ASPOFG TMAEQ 136398 A, Cláudia de Vasconcelos Freitas, DMA
+ASPOFG TMAEQ [número] A, [nome], DMA
 
-ASPOFG TMAEQ 133007 B, Vítor Bruno da Costa Pereira, BA11
+ASPOFG TMAEQ [número] B, [nome], BA11
 
 Contam a antiguidade e os efeitos administrativos desde 20 de Dezembro de 2008.
 
-3 de Agosto de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+3 de Agosto de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202206231

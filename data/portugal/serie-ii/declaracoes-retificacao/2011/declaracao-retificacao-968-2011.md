@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 968/2011
 
-Por ter saído com inexactidão o aviso n.º 29 043/2008, publicado no Diário da República, 2.ª série, n.º 237, de 9 de Dezembro de 2008, rectifica-se que, a p. 49 356, onde se lê «Virgínia Maria Afoito Moreira Machado, assistente administrativa principal,» deve ler-se «Virgínia Maria Afoito Moreira Machado, assistente administrativa especialista,».
+Por ter saído com inexactidão o aviso n.º 29 043/2008, publicado no Diário da República, 2.ª série, n.º 237, de 9 de Dezembro de 2008, rectifica-se que, a p. 49 356, onde se lê «[nome], assistente administrativa principal,» deve ler-se «[nome], assistente administrativa especialista,».
 
 31 de Maio de 2011. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

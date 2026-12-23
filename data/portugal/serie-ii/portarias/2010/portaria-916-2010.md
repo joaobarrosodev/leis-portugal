@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1132634:por
 title: Portaria n.º 916/2010
 short_title: null
-summary: Promoção a major do capitão NIM 03928991, Carlos Roque
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 16 de Julho de 2010 de S. Ex.ª o Chefe do Estado-Maior do Exército foi promovido ao posto de Major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:
 
-Cap Art 03928991 - Carlos Miguel Cruto Roque.
+Cap Art [número] - [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 31 de Dezembro de 2009, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Fica na situação de Supranumerário no respectivo Quadro Especial, nos termos da alínea c) do n.º 2 do artigo 174.º do EMFAR.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda da Maj Art 10096989 - Pedro José Fernandes Seabra da Silva e à direita do Maj Art 38670891 - Luís Miguel Claro Sardinha.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda da [nome] [número] - [nome] e à direita do [nome] [número] - [nome].
 
 DARH, em Porto, 22 de Setembro de 2010. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Data de contrato - 30 de Setembro de 2004.
 
 1.3 - Rede de águas residuais domésticas da povoação do Chávelho:
 
-Joaquim Rodrigues da Silva & Filhos, Lda.; número de identificação fiscal 501583173.
+[nome] & Filhos, Lda.; número de identificação fiscal [número].
 
 Valor - 199 495,75 euros, mais IVA; série de preços.
 
@@ -180,7 +182,7 @@ Data de contrato - 11 de Novembro de 2004.
 
 2.6 - Beneficiação de caminhos e estradas no concelho de Figueiró dos Vinhos - freguesias de Aguda, Campelo e Arega:
 
-Isidoro Correia da Silva, Lda., Ansião, número de identificação fiscal 500142549.
+[nome], Lda., Ansião, número de identificação fiscal [número].
 
 Valor - 69 060,60 euros, mais IVA; série de preços.
 
@@ -206,7 +208,7 @@ Data de contrato - 13 de Fevereiro de 2003.
 
 3.1 - Construção de Ponto de Água em Aguda/Saonda:
 
-F. Martins - Construções e Obras Públicas, Lda., número de identificação fiscal 503061174.
+[nome] - Construções e Obras Públicas, Lda., número de identificação fiscal [número].
 
 Valor - 8680 euros, mais IVA; preço global.
 

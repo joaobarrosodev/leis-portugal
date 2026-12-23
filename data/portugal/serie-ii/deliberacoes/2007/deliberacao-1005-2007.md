@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2352991:por
 title: Deliberação n.º 1005/2007
 short_title: null
-summary: Licença sem vencimento de longa duração de Maria de Jesus Gonçalves Teixeira Ribeiro, auxiliar de apoio e vigilância
+summary: Licença sem vencimento de longa duração de [nome], auxiliar de apoio e vigilância
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1005/2007
 
-Por deliberação de 29 de Março de 2007 do conselho de administração da Administração Regional de Saúde do Norte, foi a Maria de Jesus Gonçalves Teixeira Ribeiro, auxiliar de apoio e vigilância do Centro de Saúde de Vieira do Minho, autorizado o pedido de licença sem vencimento de longa duração, com efeitos a 1 de Julho de 2007. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Por deliberação de 29 de Março de 2007 do conselho de administração da Administração Regional de Saúde do Norte, foi a [nome], auxiliar de apoio e vigilância do Centro de Saúde de Vieira do Minho, autorizado o pedido de licença sem vencimento de longa duração, com efeitos a 1 de Julho de 2007. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 11 de Maio de 2007. - O Coordenador, José Agostinho Dias de Castro e Freitas.

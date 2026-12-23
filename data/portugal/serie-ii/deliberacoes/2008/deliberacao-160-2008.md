@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2154434:por
 title: Deliberação n.º 160/2008
 short_title: null
-summary: Prorrogação de horário acrescido da enfermeira Maria Conceição Vargas
+summary: Prorrogação de horário acrescido da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 160/2008
 
-Por deliberação de 30/10/2007, do Conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a prorrogação do regime de horário acrescido à Enfermeira Graduada - Maria Conceição Correia Vargas, pelo período de um ano e com efeitos a 01/07/2007. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Por deliberação de 30/10/2007, do Conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a prorrogação do regime de horário acrescido à Enfermeira Graduada - [nome], pelo período de um ano e com efeitos a 01/07/2007. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 7 de Janeiro de 2008. - O Coordenador, José Agostinho Dias de Castro e Freitas.

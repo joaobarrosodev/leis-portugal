@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,10 +94,10 @@ validation:
 
 Portaria n.º 167/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º, de acordo com o artigo 130.º e o n.º 1 do artigo 214.º do Estatuto dos Militares das Forças Armadas posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, ingressar na categoria de oficial na classe de músicos o seguinte militar:
 
-6312991, 1SAR B Délio Alexandre Coelho Gonçalves.
+[número], 1SAR B [nome].
 
 Fica no posto de subtenente a contar de 20 de Dezembro de 2002, data a partir da qual conta a respectiva antiguidade e lhe são devidos os respectivos vencimentos do novo posto, de acordo com a alínea c) do n.º 1 e o n.º 2 do artigo 68.º do EMFAR, ficando colocado no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório nos termos dos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Este militar, uma vez promovido e tal como vai ordenado, deverá ser colocado na lista de antiguidade e classe à esquerda do 242171, capitão-tenente da classe de músicos Carlos da Silva Ribeiro.
+Este militar, uma vez promovido e tal como vai ordenado, deverá ser colocado na lista de antiguidade e classe à esquerda do [número], capitão-tenente da classe de músicos [nome].
 
 20 de Janeiro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

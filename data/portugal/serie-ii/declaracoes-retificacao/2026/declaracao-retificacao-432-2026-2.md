@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 432/2026/2
 
-Na [Declaração (extrato) n.º 27/2026/2](https://diariodarepublica.pt/dr/detalhe/declaracao-extrato/27-2026-1086825291), publicada no Diário da República, 2.ª série, n.º 76, de 20 de abril de 2026, por ter saído com inexatidão, retifica-se que onde se lê «[...] renova-se a nomeação da Dr.ª Sofia Ferreira Lopes de Campos Coelho, como juíza de paz no Julgado de Paz de Sintra [...]» deve ler-se «[...] renova-se a nomeação da Dr.ª Sofia Ferreira Lopes de Campos Coelho, como juíza de paz no Julgado de Paz de Lisboa [...]».
+Na [Declaração (extrato) n.º 27/2026/2](https://diariodarepublica.pt/dr/detalhe/declaracao-extrato/27-2026-1086825291), publicada no Diário da República, 2.ª série, n.º 76, de 20 de abril de 2026, por ter saído com inexatidão, retifica-se que onde se lê «[...] renova-se a nomeação da Dr.ª [nome], como juíza de paz no Julgado de Paz de Sintra [...]» deve ler-se «[...] renova-se a nomeação da Dr.ª [nome], como juíza de paz no Julgado de Paz de Lisboa [...]».
 
 27 de abril de 2026. - O Presidente do Conselho dos Julgados de Paz, Vítor Gomes, juiz conselheiro.
 

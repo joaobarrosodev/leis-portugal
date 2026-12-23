@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Resolução n.º 6/2000 (2.ª série). - A Secção Regional da Madeira do Tribu
 
 Não obstante o referido Edifício Funchal 2000 ter sido adquirido por escritura pública celebrada em 25 de Janeiro de 1989, para instalação dos serviços antes mencionados, a verdade é que o cumprimento das atribuições de ambas as instituições passa, na actualidade, pela mútua expansão de instalações físicas, como condição fundamental para a promoção de serviços de qualidade e de melhorias de produtividade dos recursos de cada organismo.
 
-Reconhecida essa carência de espaços pelos responsáveis máximos de ambos os organismos públicos, foi proposta a aquisição do imóvel em compropriedade, para o Estado e para o Cofre da Secção Regional da Madeira do Tribunal de Contas, criado pela [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto, denominado Solar dos Esmeraldos, sito na Rua do Esmeraldo, 20 a 38, freguesia da Sé, no concelho do Funchal, Região Autónoma da Madeira, para instalação da Secção Regional da Madeira do Tribunal de Contas.
+Reconhecida essa carência de espaços pelos responsáveis máximos de ambos os organismos públicos, foi proposta a aquisição do imóvel em compropriedade, para o Estado e para o Cofre da Secção Regional da Madeira do Tribunal de Contas, criado pela [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto, denominado Solar dos Esmeraldos, sito na Rua [morada] a 38, freguesia da Sé, no concelho do Funchal, Região Autónoma da Madeira, para instalação da Secção Regional da Madeira do Tribunal de Contas.
 
 Nessa conformidade, considerando que a Secção Regional da Madeira do Tribunal de Contas necessita urgentemente de ampliar e melhorar as suas instalações e, bem assim, que o imóvel em questão reveste a dignidade para o efeito e reúne as condições necessárias para essa finalidade;
 
@@ -122,7 +124,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Autorizar, ao abrigo do n.º 2 do artigo 1.º do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 227/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1985-183014), de 4 de Julho, a aquisição do imóvel, sito na Rua do Esmeraldo, 20 a 38, freguesia da Sé, concelho do Funchal, inscrito na matriz predial urbana da freguesia da Sé, sob o artigo 177, descrito na Conservatória do Registo Predial do Funchal, sob o n.º 4933, na proporção de 71,43% para o Estado Português e de 28,57% para o Cofre Privativo da Secção Regional da Madeira, pelo montante de 980 000 000$00, correspondente a 4 888 219,39 euros, para instalação da Secção Regional da Madeira do Tribunal de Contas.
+Autorizar, ao abrigo do n.º 2 do artigo 1.º do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 227/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1985-183014), de 4 de Julho, a aquisição do imóvel, sito na Rua [morada] a 38, freguesia da Sé, concelho do Funchal, inscrito na matriz predial urbana da freguesia da Sé, sob o artigo [número], descrito na Conservatória do Registo Predial do Funchal, sob o n.º [número], na proporção de 71,43% para o Estado Português e de 28,57% para o Cofre Privativo da Secção Regional da Madeira, pelo montante de 980 000 000$00, correspondente a 4 888 219,39 euros, para instalação da Secção Regional da Madeira do Tribunal de Contas.
 
 O encargo global da aquisição, no montante de 980 000 000$00, inclui 90 000 000$00, correspondente a 448 918,11 euros, como valor do recheio, considerado de grande interesse histórico e artístico, permitindo manter a identidade histórica do imóvel.
 

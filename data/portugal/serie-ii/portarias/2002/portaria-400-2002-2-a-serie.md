@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,23 +113,23 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Ilídio Filipe Carreira.
+[nome].
 
-José Vicente da Silva Lavado Alves.
+[nome].
 
 Representantes dos agricultores:
 
-João Lopes Espadinha.
+[nome].
 
-César Augusto Barros Cardigos.
+[nome].
 
 Autarca de freguesia:
 
-Manuel Maria Pequito Cardoso.
+[nome].
 
 Representante da Direcção Regional de Agricultura do Ribatejo e Oeste:
 
-Joaquim Pedro Barreiros Nunes de Menezes.
+[nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

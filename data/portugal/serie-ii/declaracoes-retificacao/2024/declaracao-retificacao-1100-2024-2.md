@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Retifica o [Aviso n.º 20043/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/20043-2024-887093145), publicado no publicado no Diário da República, 2.ª série, n.º 174, de 9 de setembro de 2024
 
-Por ter sido publicado com inexatidão o [Aviso n.º 20043/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/20043-2024-887093145), deste Município, publicado no Dário da República, 2.ª série, n.º 174, de 9 de setembro de 2024, retifica-se que onde se lê «Maria Filipa Teixeira Sousa Pinto» deve ler-se «Maria Filipa Teixeira Sousa».
+Por ter sido publicado com inexatidão o [Aviso n.º 20043/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/20043-2024-887093145), deste Município, publicado no [nome], 2.ª série, n.º 174, de 9 de setembro de 2024, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 3 de dezembro de 2024. - A Chefe da Divisão Administrativa e de Recursos Humanos, em regime de substituição, Zita Graça Teixeira Pereira.
 

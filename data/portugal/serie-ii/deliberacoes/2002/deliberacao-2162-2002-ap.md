@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2162/2002 - AP. - Por deliberação de 27 de Setembro de 2002 do conselho de administração deste Hospital:
 
-Maria Alice Chorão Freitas Braga Santos Guedes, assistente hospitalar de pediatria do quadro de pessoal deste Hospital - autorizada, a tempo parcial, a equiparação a bolseiro, no País, no período de 15 de Setembro a 15 de Dezembro de 2002.
+[nome], assistente hospitalar de pediatria do quadro de pessoal deste Hospital - autorizada, a tempo parcial, a equiparação a bolseiro, no País, no período de 15 de Setembro a 15 de Dezembro de 2002.
 
 14 de Outubro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1156/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 13 de Junho de 2000:
 
-Autorizada a transição para a categoria de enfermeira graduada, escalão 1, índice 112, da enfermeira, Ana Paula Cima Piñeiro da Cruz, nos termos do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 28 de Novembro, com a nova redacção do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, e particularmente da circular normativa do Departamento de Recursos Humanos da Saúde n.º 7/99, de 19 de Agosto, ponto 3 (contagem integral de tempo efectivo de funções de enfermeira), com efeitos a 1 de Julho de 1998. (Isento de fiscalização prévia do Tribunal de Contas.)
+Autorizada a transição para a categoria de enfermeira graduada, escalão 1, índice 112, da enfermeira, [nome], nos termos do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 28 de Novembro, com a nova redacção do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, e particularmente da circular normativa do Departamento de Recursos Humanos da Saúde n.º 7/99, de 19 de Agosto, ponto 3 (contagem integral de tempo efectivo de funções de enfermeira), com efeitos a 1 de Julho de 1998. (Isento de fiscalização prévia do Tribunal de Contas.)
 
-20 de Junho de 2000. - O Enfermeiro-Director, Porfírio Martins Ferreira Gil.
+20 de Junho de 2000. - O Enfermeiro-Director, [nome].

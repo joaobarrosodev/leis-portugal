@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ O complexo inclui uma área alargada na serra de Olelas, estando ainda hoje por 
 
 Na "coroada" da serra, na zona designada localmente como "Castelo", regista-se a presença de uma área de habitat com uma longa sequência de ocupação, iniciada no Neolítico antigo, evidência confirmada pela presença de cerâmicas de decoração incisa e impressa em várias plataformas. Os níveis do Neolítico final (finais do 4.º milénio a.n.e.) encontram-se profusamente documentados nesta área. Durante o 3.º milénio a.n.e., no topo, local de elevada visibilidade e defensabilidade para a área da ribeira de Cheleiros, foram erigidas estruturas de fortificação, com planta de forma quadrangular, estando identificados três torreões arredondados e respectivas entradas.
 
-No vale da Calada, regista-se a presença de três grutas, as Grutas 1 e 2 da Cova da Raposa e a Cova Grande. Trata-se de abrigos que foram sumariamente explorados por Mello Nogueira que aí recolheu espólio arqueológico atribuível ao Neolítico, bem como vestígios antropológicos.
+No vale da Calada, regista-se a presença de três grutas, as Grutas 1 e 2 da Cova da Raposa e a Cova Grande. Trata-se de abrigos que foram sumariamente explorados por [nome] que aí recolheu espólio arqueológico atribuível ao Neolítico, bem como vestígios antropológicos.
 
 A classificação do Complexo arqueológico de Olelas reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitectónica e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica ou científica. Tendo em vista a necessidade de manter o sítio como testemunho de vivências e do que representa para a memória colectiva, e atendendo a que apresenta sensibilidade arqueológica máxima, nos termos da alínea c) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, apenas podem ser consideradas ações de investigação e tendentes à sua valorização (fruição e interpretação) (Área 1).
 

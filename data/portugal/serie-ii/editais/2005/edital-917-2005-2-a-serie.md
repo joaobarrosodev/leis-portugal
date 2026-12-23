@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,19 +188,19 @@ g) Outras experiências consideradas relevantes.
 
 13 - O júri de concurso terá a seguinte composição, pertencendo todos os seus elementos ao quadro da Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa:
 
-Presidente - Laudicena da Conceição Pinheiro, professora-adjunta.
+Presidente - [nome], professora-adjunta.
 
 Vogais efectivos:
 
-Maria Alice dos Santos Curado, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Maria da Graça Vinagre da Graça, professora-coordenadora.
+[nome], professora-coordenadora.
 
 Vogais suplentes:
 
-Maria Cecília Martins Gaspar Barroqueiro, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Maria José Tavares de Pina Borges Ferreira, professora-coordenadora.
+[nome], professora-coordenadora.
 
 14 - O 1.º vogal efectivo substituirá o presidente do júri nas suas faltas e impedimentos.
 

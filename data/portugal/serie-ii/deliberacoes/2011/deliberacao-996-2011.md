@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Ao abrigo do disposto, conjugadamente, na alínea b) da deliberação de 06 de Maio de 2008 e da deliberação de 23 de Novembro de 2010, ambas do Conselho de Direcção dos Serviços Sociais da Guarda Nacional Republicana (SSGNR) e no Despacho n.º 02/GP, de 06 de Maio de 2008, do Exmo. Presidente dos SSGNR e de harmonia com o disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro e alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, determino o seguinte:
 
-1 - Subdelego, sem prejuízo dos poderes de avocação e superintendência, no Chefe da Repartição Administrativa e Financeira (RAF), Major de Administração Militar, Rui Jorge Ferreira Lima Letras, a competência para a prática dos seguintes actos:
+1 - Subdelego, sem prejuízo dos poderes de avocação e superintendência, no Chefe da Repartição Administrativa e Financeira (RAF), Major de Administração Militar, [nome], a competência para a prática dos seguintes actos:
 
 a) Autorizar a realização das despesas, e o respectivo pagamento, que hajam de se efectuar com as empreitadas de obras públicas e com a locação e a aquisição de bens e serviços, até ao limite de (euro) 40 000,00, nos termos da alínea b) do n.º 1, da alínea b) do n.º 2 e da alínea b) do n.º 3, todos do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 

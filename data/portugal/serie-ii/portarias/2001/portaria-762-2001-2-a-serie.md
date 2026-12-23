@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 Portaria n.º 762/2001 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria de Lurdes Pedreiro Barata, pertencente ao quadro de pessoal do Instituto António Sérgio do Sector Cooperativo, cessou, em 19 de Setembro de 1998, a comissão de serviço em que exerceu as funções de chefe da Divisão de Relações Internacionais da Direcção-Geral do Turismo e reúne os requisitos legais para provimento na categoria de assessor;
+Considerando que a licenciada [nome], pertencente ao quadro de pessoal do Instituto António [nome], cessou, em 19 de Setembro de 1998, a comissão de serviço em que exerceu as funções de chefe da Divisão de Relações Internacionais da Direcção-Geral do Turismo e reúne os requisitos legais para provimento na categoria de assessor;
 
 Manda o Governo, pelos Ministros do Trabalho e da Solidariedade e da Reforma do Estado e da Administração Pública, o seguinte:
 
-1.º É criado no quadro de pessoal do Instituto António Sérgio do Sector Cooperativo, constante do mapa V anexo ao [Decreto-Lei n.º 272/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1991-681593), de 7 de Agosto, um lugar de assessor da carreira técnica superior, a extinguir quando vagar.
+1.º É criado no quadro de pessoal do Instituto António [nome], constante do mapa V anexo ao [Decreto-Lei n.º 272/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1991-681593), de 7 de Agosto, um lugar de assessor da carreira técnica superior, a extinguir quando vagar.
 
 2.º A criação do lugar referido no número anterior produz efeitos desde 19 de Setembro de 1998.
 

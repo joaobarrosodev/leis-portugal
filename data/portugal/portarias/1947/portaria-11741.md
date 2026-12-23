@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11741-1947-414441
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11741-1947-414441
+  content_url: https://files.diariodarepublica.pt/1s/1947/03/05300/01950195.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:10:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8d45a9af5638cb23cac80c4b1f908fc683ab961550c568365a61c023dcfaf31f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:10:09Z'
+  checked_at: '2026-12-23T14:49:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11741
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/03/05300/01950195.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/03/05300/01950195.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 13.º do decreto n.º 35:770, de 29 de Julho de 1946, abrir na colónia de Cabo Verde um crédito especial de 31.440$, destinado ao pagamento dos vencimentos dos ajudantes de escrivão da comarea de Sotavento, criados pelo artigo 67.º do decreto n.º 35:177, de 1 de Agosto de 1946, saindo a da tabela de despesa ordinária do orçamento geral daquela colónia em vigor:
+
+CAPÍTULO 4.º
+
+Artigo 10.9, n.º 1), alínea a) «Remunerações certas ao pessoal em exercício — Pessoal dus quadros aprovados por lei -- Ve cimentos». . . .... 0... 3.000$00 Artigo 43.º, n.º 1), alínea a) «Remunerações certas
+
+20 pessual em exercício — Pessoal dos quadros aprovados por lei — Vencimentos». . . . .. 0... 11,660800 Artigo 87.º, n.º 1), alivea a) «Remunerações certas ao pessual em exorcício — Pessual dos quadros aprovados por lei.-- Vencimentos». . . ....... 10.820$00
+
+CAPÍTULO 6.º
+
+Artigo 151.9, n.º 1), alinea a) «Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovades por lei --- Vencimentos». . . ... cc... 4.160$00
+
+CAPÍTULO 9.º
+
+Artigo 212.0, n.º 1), alínea a) «Remunerações certas ao pessoal em exercicio — Pessoal dos quadros aprovadus por lei — Vencimentos». +. cc cc. 1.800$00
+
+31.440$00 Para ser publicada no «Boletim Oficial» da colónia de Cabo Verde.
+
+Ministério das Colónias, 7 de Março de 1947, — O Ministro das Celónias, Teófilo Duarte.

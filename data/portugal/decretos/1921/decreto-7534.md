@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7534-1921-511419
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7534-1921-511419
+  content_url: https://files.diariodarepublica.pt/1s/1921/06/11500/08010802.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:53:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 90cd40775281a1e66da0ab12a38dfcadc7280b659989aecb46bf050054d05e08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:53:00Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7534
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/11500/08010802.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/11500/08010802.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos. termos do artigo 104.º da lei de 20 de Abril de 1911: Hei por bem decretar que à Junta de Freguesia de Teixoso, concelho de Covilhã, distrito de Castelo Branco, sejam cedidos, a titulo definitivo, toda a antiga residência paroquial, hoje em ruínas, bem assim dois pátios que dela fazem parte e o respectivo quintal, a fim de ali se instalarem diversos serviços públicos, como um pôsto da guarda. republicana, e pôsto do registo civil, e o juízo de paz. A cedência é feita mediante a importência, ou indemnização, para os efeitos do citado artigo, de 4808, que a entidade cessionária pagará à Comissão Central de Execução da Lei da Separação, por intermédio da Comissão sua delegada na Covilhã, em quatro prestações iguais, sendo a primeira satisfeita no acto da entrega do prédio, a segunda no prazo de quatro meses, a eontar da data dêste decreto, e a terceira é quarta, respectivamente, nos prazos de oito e doze meses, a contar da mesma data. Caducará, porém, esta cedência, sem direito a qualquer indemnização ao corpo administrativo cessionário, se êste não efectuar os pagamentos nos prazos indicados ou se der aos bens cedidos aplicação diversa da que fica estatuída.
+
+Paços do Govêrno da República, 6 de Junho de 1921. —Axrónio José DE ALseiDAa — José do Vale de Matos Cid.

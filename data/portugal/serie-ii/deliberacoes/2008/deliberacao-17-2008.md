@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1624030:por
 title: Deliberação n.º 17/2008
 short_title: null
-summary: Nomeação de Teresa Mafalda Gonçalves Pontes de Sousa Antunes Guimarães e de Vânia Cristina Leite de Castro e Mesquita
-  Machado na categoria de assistente de pediatria da carreira médica hospitalar
+summary: Nomeação de [nome] na categoria de assistente de pediatria da carreira médica hospitalar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de administração de 22 de Novembro de 2007:
 
-Teresa Mafalda Gonçalves Pontes de Sousa Antunes Guimarães e Vânia Cristina Leite de Castro e Mesquita Machado, assistentes eventuais de pediatria deste Hospital - nomeadas definitivamente, precedendo concurso, na categoria de assistente de pediatria, escalão 1, índice 120, da carreira médica hospitalar, do quadro de pessoal deste Hospital, no regime de trabalho de tempo completo, ficando exoneradas do lugar que ocupam, com efeitos à data da posse no novo lugar.
+[nome], assistentes eventuais de pediatria deste Hospital - nomeadas definitivamente, precedendo concurso, na categoria de assistente de pediatria, escalão 1, índice 120, da carreira médica hospitalar, do quadro de pessoal deste Hospital, no regime de trabalho de tempo completo, ficando exoneradas do lugar que ocupam, com efeitos à data da posse no novo lugar.
 
 (Isentos de fiscalização prévia do Tribunal de Contas).
 

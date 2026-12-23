@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -201,15 +203,15 @@ EPS = entrevista profissional de selecção.
 
 19 - Composição do júri do concurso:
 
-Presidente - António Miguel Ventura Pina, vice-presidente da Câmara Municipal.
+Presidente - [nome], vice-presidente da Câmara Municipal.
 
 Vogais efectivos:
 
-Carla Maria Leal Santos Martins, directora de departamento de Administração Geral, e Abel Renato Caldeira Gomes, 2.º comandante operacional distrital de Faro da Autoridade Nacional de Protecção Civil.
+[nome], directora de departamento de Administração Geral, e [nome], 2.º comandante operacional distrital de Faro da Autoridade Nacional de Protecção Civil.
 
 Vogais suplentes:
 
-Susana Maria Santos Silva, chefe de divisão de Contratação Pública, e Maria da Conceição da Graça Eusébio Feliciano, chefe de divisão Administrativa.
+[nome], chefe de divisão de Contratação Pública, e [nome], chefe de divisão Administrativa.
 
 6 de Janeiro de 2011. - O Presidente da Câmara, Francisco José Fernandes Leal.
 

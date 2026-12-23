@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,17 +161,17 @@ Proficiência nas línguas inglesa e portuguesa (faladas e escritas);
 
 12 - Membros do júri:
 
-Presidente: Maria Madalena dos Santos Alves, Presidente da FCT, I. P.;
+Presidente: [nome], Presidente da FCT, I. P.;
 
 Vogais:
 
-Francisco João Duarte Cordeiro Correia dos Santos, Vice-Presidente da FCT, I. P.;
+[nome], Vice-Presidente da FCT, I. P.;
 
-Maria Paula Pires dos Santos Diogo, Vogal da FCT, I. P;
+[nome], Vogal da FCT, I. P;
 
-Álvaro Ferreira da Silva, Professor Catedrático, Nova School of Business and Economics da Universidade Nova de Lisboa;
+[nome], Professor Catedrático, Nova School of Business and Economics da Universidade Nova de Lisboa;
 
-Anália Torres, Professora Catedrática do Instituto Superior Ciências Sociais e Políticas da Universidade de Lisboa.
+[nome], Professora Catedrática do Instituto Superior Ciências Sociais e Políticas da Universidade de Lisboa.
 
 13 - Método(s) e critérios de seleção
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107850
 title: Autorização da CNPD n.º 7972/2017
 short_title: null
-summary: Vítor Manuel Guerreiro Serrão — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vítor Manuel Guerreiro Serrão'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 11822/ 2017
 AUTORIZAÇÃO N.º 7972/ 2017
-Vítor Manuel Guerreiro Serrão, proprietária de ourivesaria/joalharia/leiloeira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação D&J, Jóias e endereço Rua João XXI, 16-A 2790-369 Queijas
+[nome], proprietária de ourivesaria/joalharia/leiloeira, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação D&J, Jóias e endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Locais de atendimento ao público/ Balcão/ Zonas de exposição de artigos/ Montras/ Zonas da caixa/
 Há visualização das imagens em tempo real.
@@ -94,11 +94,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Vítor Manuel Guerreiro Serrão
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Rua João XXI, 16-A 2790-369 Queijas
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

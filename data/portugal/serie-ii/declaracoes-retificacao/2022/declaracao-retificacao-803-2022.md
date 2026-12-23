@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,45 +94,45 @@ No ponto viii - júri do concurso - do edital, onde se lê:
 
 «VIII - Júri do concurso:
 
-Presidente: José Pedro Leitão Ferreira, professor catedrático da Universidade de Coimbra.
+Presidente: [nome], professor catedrático da Universidade de Coimbra.
 
 Vogais:
 
-José Manuel Fragoso Alves Diniz, professor catedrático aposentado da Faculdade de Motricidade Humana da Universidade de Lisboa.
+[nome], professor catedrático aposentado da Faculdade de Motricidade Humana da Universidade de Lisboa.
 
-Francisco Alberto Arruda Carreiro da Costa, professor catedrático da Universidade Lusófona de Lisboa.
+[nome], professor catedrático da Universidade Lusófona de Lisboa.
 
-José Carlos Gomes de Carvalho Leitão, professor associado com agregação da Escola de Ciências da Vida e do Ambiente da Universidade de Trás-os-Montes e Alto Douro.
+[nome], professor associado com agregação da Escola de Ciências da Vida e do Ambiente da Universidade de Trás-os-Montes e Alto Douro.
 
-Daniel Almeida Marinho, professor associado com agregação da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior
+[nome], professor associado com agregação da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior
 
-Raúl Agostinho Simões Martins, professor associado com agregação da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
+[nome], professor associado com agregação da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
 
-Manuel João Cerdeira Coelho e Silva, Professor Catedrático da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
+[nome], Professor Catedrático da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a presidente do júri será substituído/a pelo Doutor Luís José Proença de Figueiredo Neves, professor catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a vogal Manuel João Cerdeira Coelho e Silva, Professor Catedrático da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a presidente do júri será substituído/a pelo Doutor [nome], professor catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a vogal [nome], Professor Catedrático da Universidade de Coimbra.»
 
 deve ler-se:
 
 «VIII - Júri do concurso:
 
-Presidente: José Pedro Leitão Ferreira, professor associado da Universidade de Coimbra.
+Presidente: [nome], professor associado da Universidade de Coimbra.
 
 Vogais:
 
-José Manuel Fragoso Alves Diniz, professor catedrático aposentado da Faculdade de Motricidade Humana da Universidade de Lisboa.
+[nome], professor catedrático aposentado da Faculdade de Motricidade Humana da Universidade de Lisboa.
 
-Francisco Alberto Arruda Carreiro da Costa, professor catedrático da Universidade Lusófona de Lisboa.
+[nome], professor catedrático da Universidade Lusófona de Lisboa.
 
-José Carlos Gomes de Carvalho Leitão, professor associado com agregação da Escola de Ciências da Vida e do Ambiente da Universidade de Trás-os-Montes e Alto Douro.
+[nome], professor associado com agregação da Escola de Ciências da Vida e do Ambiente da Universidade de Trás-os-Montes e Alto Douro.
 
-Daniel Almeida Marinho, professor associado com agregação da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior.
+[nome], professor associado com agregação da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior.
 
-Manuel João Cerdeira Coelho e Silva, professor catedrático da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
+[nome], professor catedrático da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
 
-Raúl Agostinho Simões Martins, professor associado com agregação da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
+[nome], professor associado com agregação da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a presidente do júri será substituído/a pelo Doutor Luís José Proença de Figueiredo Neves, professor catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a vogal Manuel João Cerdeira Coelho e Silva, Professor Catedrático da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a presidente do júri será substituído/a pelo Doutor [nome], professor catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a vogal [nome], Professor Catedrático da Universidade de Coimbra.»
 
 16 de setembro de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

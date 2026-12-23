@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,61 +88,61 @@ Por deliberação de 30 de Novembro de 2006 do conselho de administração deste
 
 Enfermeiras-supervisoras:
 
-Elisa Teresa Matos.
+[nome].
 
-Maria Alberta Fernandes Pacheco Aguiar.
+[nome].
 
-Teresa Assunção Correia Trigo Dias.
+[nome].
 
 Enfermeiros-chefes:
 
-Anabela Julieta Pires Rego Lopes.
+[nome].
 
-António José da Silva Amorim.
+[nome].
 
-Cecília Augusta Reis da Silva Ramos.
+[nome].
 
-Dalila Olinda Sá Gomes Costa Brito.
+[nome].
 
-Eurípedes Veríssimo Direito Leocádio.
+[nome].
 
-Isabel Maria Ferraz Almeida Fernandes.
+[nome].
 
-José António Jorge Miranda.
+[nome].
 
-Laura Lucília dos Santos Neves.
+[nome].
 
-Leopoldina Maria Correia da Cunha Mendes.
+[nome].
 
-Lucília Maria Botelho Albuquerque Valente Silva.
+[nome].
 
-Manuela Maria Ferreira Rios.
+[nome].
 
-Maria Amélia Nogueira Rodrigues.
+[nome].
 
-Maria da Conceição Teixeira Pires Sequeira.
+[nome].
 
-Maria da Conceição Correia Duarte Torres.
+[nome].
 
-Maria de Fátima Alves de Oliveira Lopes.
+[nome].
 
-Maria Fátima Rodrigues Gonçalves.
+[nome].
 
-Maria Luísa Gonzalez Oliveira.
+[nome].
 
-Marília Sofia Sousa Alves Costa.
+[nome].
 
-Natália Clemência Gonçalves Martins.
+[nome].
 
-Olinda Fátima Gonçalves Baltazar Fontoura.
+[nome].
 
-Pedro Manuel Lopes.
+[nome].
 
-Paulo Eduardo da Costa Lima Poças.
+[nome].
 
 Enfermeira especialista:
 
-Graça Maria Pires Marta.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

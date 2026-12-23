@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3240897:por
-  label: "Exonerado o Doutor Henrique Francisco Vieira de Almeida Machado Jorge pela RES.40/99(2ª SÉRIE).1999.03.11.PCM, DR.IIS\
-    \ [80] de 06/Abr/1999\0\0"
+  label: "Exonerado o Doutor [nome] pela RES.40/99(2ª SÉRIE).1999.03.11.PCM, DR.IIS [80] de 06/Abr/1999\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/40-1999-3240897
   date: '1999-03-11'
 article_structure:

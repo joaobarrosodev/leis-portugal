@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -3591,7 +3593,7 @@ b) Caso o período de parto também abranja os exames de época especial, a estu
 
 c) Se o período de parto coincidir com a época de recurso de exames e a estudante não se apresentar, nessa época, a exame de nenhuma UC, poderá realizar exames na época especial.
 
-##### SUBSECÇÃO II — Estatuto de Mãe e Pai Estudante
+##### SUBSECÇÃO II — Estatuto de [nome]
 
 ###### Artigo 224.º — Âmbito
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,37 +92,37 @@ Onde se lê:
 
 «10 - Composição identificação do júri:
 
-Presidente: Professor Abel Viriato Conde de Amorim, presidente da ENIDH.
+Presidente: Professor [nome], presidente da ENIDH.
 
 Vogais efectivos:
 
-Professor Carlos Alberto Sousa Coutinho, vice-presidente da ENIDH, que substituirá o presidente de júri nas suas faltas e impedimentos.
+Professor [nome], vice-presidente da ENIDH, que substituirá o presidente de júri nas suas faltas e impedimentos.
 
-Mestre Luís Manuel Lameiro Santos, administrador da ENIDH.
+Mestre [nome], administrador da ENIDH.
 
 Vogais suplentes:
 
-Professor Victor Manuel Semedo Gonçalves, vice-presidente da ENIDH.
+Professor [nome], vice-presidente da ENIDH.
 
-Professor Eduardo da Silva Martins, vogal do conselho de gestão da ENIDH.»
+Professor [nome], vogal do conselho de gestão da ENIDH.»
 
 deve ler-se:
 
 «10 - Composição identificação do júri:
 
-Presidente: Professor Carlos Alberto Sousa Coutinho, vice-presidente da ENIDH.
+Presidente: Professor [nome], vice-presidente da ENIDH.
 
 Vogais efectivos:
 
-Professor Eduardo da Silva Martins, vogal do conselho de gestão da ENIDH, que substituirá o presidente de júri nas suas faltas e impedimentos.
+Professor [nome], vogal do conselho de gestão da ENIDH, que substituirá o presidente de júri nas suas faltas e impedimentos.
 
-Mestre Luís Manuel Lameiro Santos, administrador da ENIDH.
+Mestre [nome], administrador da ENIDH.
 
 Vogais suplentes:
 
-Professor Victor Manuel Semedo Gonçalves, vice-presidente da ENIDH.
+Professor [nome], vice-presidente da ENIDH.
 
-Dra. Maria Purfica Cruz Rebelo, técnica superior, da carreira técnica superior da ENIDH.»
+Dra. [nome], técnica superior, da carreira técnica superior da ENIDH.»
 
 22 de Outubro de 2009. - O Presidente, Abel Viriato Conde de Amorim.
 

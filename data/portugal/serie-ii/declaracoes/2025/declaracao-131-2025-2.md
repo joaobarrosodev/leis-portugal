@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ Estrutura Ecológica Municipal - âmbito e regime de ocupação
 
 2 - [...]
 
-a) Área Prioritária 1 - área estruturante de proteção e conservação, inserida no sítio de importância PTCON00054 - Fernão Ferro/Lagoa de Albufeira, área sujeita ao regime do Plano Setorial da Rede Natura 2000, bem como, inserida na Sub-região homogénea Arribas-Arrábida do PROFLVT;
+a) Área Prioritária 1 - área estruturante de proteção e conservação, inserida no sítio de importância PTCON00054 - [nome]/Lagoa de Albufeira, área sujeita ao regime do Plano Setorial da Rede Natura 2000, bem como, inserida na Sub-região homogénea Arribas-Arrábida do PROFLVT;
 
 b) [...]
 
@@ -556,7 +558,7 @@ Termos de Referência Específicos para Redução de Ruído
 
 [...]
 
-UOPG 44 - Flor da Mata Norte
+UOPG 44 - [nome]
 
 Termos de Referência Gerais
 
@@ -566,7 +568,7 @@ Termos de Referência Gerais
 
 3 - [...]
 
-4 - O desenvolvimento das operações urbanísticas permitidas na UOPG 44 - Flor da Mata Norte, que incidam nas ARPSI, deve aplicar as normas descritas no PGRI, designadamente: Normas aplicáveis no caso de “Novas Edificações em solo urbano”, Normas para “Projetos de Interesse Estratégico”, Normas para “Novos Edifícios Sensíveis”, Normas para “Infraestruturas ligadas à água” e Normas para “Infraestruturas Territoriais”.
+4 - O desenvolvimento das operações urbanísticas permitidas na UOPG 44 - [nome], que incidam nas ARPSI, deve aplicar as normas descritas no PGRI, designadamente: Normas aplicáveis no caso de “Novas Edificações em solo urbano”, Normas para “Projetos de Interesse Estratégico”, Normas para “Novos Edifícios Sensíveis”, Normas para “Infraestruturas ligadas à água” e Normas para “Infraestruturas Territoriais”.
 
 Termos de Referência Específicos para Redução de Ruído
 
@@ -780,7 +782,7 @@ Termos de Referência Específicos para Redução de Ruído
 
 [...]
 
-UOPG 64 - Fernão Ferro Centro
+UOPG 64 - [nome]
 
 Termos de Referência Gerais
 
@@ -798,7 +800,7 @@ Termos de Referência Gerais
 
 7 - [...]
 
-8 - O desenvolvimento das operações urbanísticas permitidas na UOPG 64 - Fernão Ferro Centro, que incidam nas ARPSI, deve aplicar as normas descritas no PGRI, designadamente: Normas aplicáveis no caso de “Novas Edificações em solo urbano”, Normas para ”Reconstrução Pós catástrofe”, Normas para a “Reabilitação”, Normas para “Projetos de Interesse Estratégico”, Normas para “Novos Edifícios Sensíveis”, Normas para “Infraestruturas ligadas à água” e Normas para “Infraestruturas Territoriais”.
+8 - O desenvolvimento das operações urbanísticas permitidas na UOPG 64 - [nome], que incidam nas ARPSI, deve aplicar as normas descritas no PGRI, designadamente: Normas aplicáveis no caso de “Novas Edificações em solo urbano”, Normas para ”Reconstrução Pós catástrofe”, Normas para a “Reabilitação”, Normas para “Projetos de Interesse Estratégico”, Normas para “Novos Edifícios Sensíveis”, Normas para “Infraestruturas ligadas à água” e Normas para “Infraestruturas Territoriais”.
 
 Termos de Referência Específicos para Redução de Ruído
 
@@ -808,7 +810,7 @@ Termos de Referência Específicos para Redução de Ruído
 
 [...]
 
-UOPG 65 - Fernão Ferro Poente
+UOPG 65 - [nome]
 
 Termos de Referência Gerais
 
@@ -848,7 +850,7 @@ i) [...]
 
 9 - [...]
 
-10 - O desenvolvimento das operações urbanísticas permitidas na UOPG 65 - Fernão Ferro Poente, que incidam nas ARPSI, deve aplicar as normas descritas no PGRI, designadamente: Normas aplicáveis no caso de “Novas Edificações em solo urbano”, Normas para ”Reconstrução Pós catástrofe”, Normas para a “Reabilitação”, Normas para “Projetos de Interesse Estratégico”, Normas para “Novos Edifícios Sensíveis”, Normas para “Infraestruturas ligadas à água” e Normas para “Infraestruturas Territoriais”.
+10 - O desenvolvimento das operações urbanísticas permitidas na UOPG 65 - [nome], que incidam nas ARPSI, deve aplicar as normas descritas no PGRI, designadamente: Normas aplicáveis no caso de “Novas Edificações em solo urbano”, Normas para ”Reconstrução Pós catástrofe”, Normas para a “Reabilitação”, Normas para “Projetos de Interesse Estratégico”, Normas para “Novos Edifícios Sensíveis”, Normas para “Infraestruturas ligadas à água” e Normas para “Infraestruturas Territoriais”.
 
 Termos de Referência Específicos para Redução de Ruído
 

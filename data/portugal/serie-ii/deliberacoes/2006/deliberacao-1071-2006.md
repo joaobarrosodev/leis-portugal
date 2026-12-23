@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1071/2006
 
-A firma Glaxo Wellcome Farmacêutica, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Quomem, Comprimido de libertação prolongada a 150 mg, concedida em 19 de Maio de 2000, consubstanciada na autorização com os registos n.os 3199882, 3199981, 3200086, 3200185 e 3200284, requereu ao INFARMED a revogação do mesmo, conforme ofício de 3 de Maio de 2006.
+A firma [nome], Lda., titular da autorização de introdução no mercado (AIM) do medicamento Quomem, Comprimido de libertação prolongada a 150 mg, concedida em 19 de Maio de 2000, consubstanciada na autorização com os registos n.os 3199882, 3199981, 3200086, 3200185 e 3200284, requereu ao INFARMED a revogação do mesmo, conforme ofício de 3 de Maio de 2006.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

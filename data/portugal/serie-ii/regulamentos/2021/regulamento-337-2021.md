@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ validation:
 
 # Regulamento n.º 337/2021
 
-Projeto de Regulamento do Prémio Municipal Maria de Lourdes Pintasilgo
+Projeto de Regulamento do Prémio Municipal Maria de Lourdes [nome]
 
-Manuel Jorge Séneca da Luz Valamatos dos Reis, Presidente da Câmara Municipal de Abrantes, faz público, no uso das competências conferidas pelas alíneas b) e t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12/09, e em cumprimento e para os efeitos do disposto no artigo 56.º do mesmo Anexo e no n.º 1 do artigo 101.º do Código de Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que por deliberação da Câmara Municipal de Abrantes, tomada na reunião de 26 de janeiro de 2021, foi aprovado o Projeto de Regulamento do Prémio Municipal Maria de Lourdes Pintasilgo, que aqui se publicita.
+Manuel Jorge Séneca da Luz Valamatos dos Reis, Presidente da Câmara Municipal de Abrantes, faz público, no uso das competências conferidas pelas alíneas b) e t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12/09, e em cumprimento e para os efeitos do disposto no artigo 56.º do mesmo Anexo e no n.º 1 do artigo 101.º do Código de Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que por deliberação da Câmara Municipal de Abrantes, tomada na reunião de 26 de janeiro de 2021, foi aprovado o Projeto de Regulamento do Prémio Municipal Maria de Lourdes [nome], que aqui se publicita.
 
 O presente projeto é submetido a consulta pública para recolha de sugestões durante o período de 30 úteis a contar da data da publicação na 2.ª série do Diário da República, podendo o mesmo ser consultado na Divisão do Desenvolvimento Social do Município de Abrantes e na Internet, no sítio institucional do Município de Abrantes, em www.cmabrantes.pt.
 
@@ -113,9 +115,9 @@ Projeto de Regulamento Prémio Municipal Maria de Lourdes Pintasilgo
 
 Preâmbulo
 
-O Prémio Municipal Maria de Lourdes Pintasilgo é uma iniciativa do Município de Abrantes cuja designação tem origem no nome de uma mulher Abrantina, que foi a primeira e única mulher, até ao momento, a ocupar o cargo de primeira-ministra em Portugal.
+O Prémio Municipal Maria de Lourdes [nome] é uma iniciativa do Município de Abrantes cuja designação tem origem no nome de uma mulher Abrantina, que foi a primeira e única mulher, até ao momento, a ocupar o cargo de primeira-ministra em Portugal.
 
-Maria de Lurdes Pintasilgo é reconhecida a nível nacional e internacional por defender diversas causas, entre as quais relacionadas com questões sociais, justiça social e intervenção das mulheres na sociedade.
+[nome] é reconhecida a nível nacional e internacional por defender diversas causas, entre as quais relacionadas com questões sociais, justiça social e intervenção das mulheres na sociedade.
 
 O Prémio destina-se a distinguir entidades públicas e/ou privadas com boas práticas na integração da dimensão da Igualdade de Género, quer na sua organização ou funcionamento, quer nas atividades por si desenvolvidas.
 
@@ -127,7 +129,7 @@ Conforme consagrado nos artigos 1.º e 9.º da Constituição da República Port
 
 1 - O presente regulamento tem como objeto estabelecer o conjunto de regras que regulam a atribuição do Prémio Municipal Maria de Lurdes Pintassilgo.
 
-2 - O Prémio Municipal Maria de Lourdes Pintasilgo visa distinguir instituições e entidades públicas e/ou privadas do concelho de Abrantes que implementem boas práticas na integração de medidas na promoção da igualdade e conciliação das necessidades quotidianas dos/as seus/suas trabalhadores/as com a atividade profissional, bem como a promoção do seu bem-estar físico e emocional.
+2 - O Prémio Municipal Maria de Lourdes [nome] visa distinguir instituições e entidades públicas e/ou privadas do concelho de Abrantes que implementem boas práticas na integração de medidas na promoção da igualdade e conciliação das necessidades quotidianas dos/as seus/suas trabalhadores/as com a atividade profissional, bem como a promoção do seu bem-estar físico e emocional.
 
 ###### Artigo 2.º — Objetivos
 
@@ -141,11 +143,11 @@ Conforme consagrado nos artigos 1.º e 9.º da Constituição da República Port
 
 ###### Artigo 3.º — Destinatários/as
 
-Podem ser candidatas ao Prémio Municipal Maria de Lourdes Pintasilgo todas as entidades públicas e/ou privadas sediadas no concelho de Abrantes, desde que estejam legalmente constituídas.
+Podem ser candidatas ao Prémio Municipal Maria de Lourdes [nome] todas as entidades públicas e/ou privadas sediadas no concelho de Abrantes, desde que estejam legalmente constituídas.
 
 ###### Artigo 4.º — Periodicidade
 
-1 - O Prémio Municipal Maria de Lourdes Pintasilgo será concedido bienalmente, com início no ano 2021.
+1 - O Prémio Municipal Maria de Lourdes [nome] será concedido bienalmente, com início no ano 2021.
 
 2 - O calendário de cada ciclo será aprovado pela CM no início de cada biénio e divulgado publicamente pelos meios habituais.
 

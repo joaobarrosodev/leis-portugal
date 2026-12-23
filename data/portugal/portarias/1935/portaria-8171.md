@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8171-1935-581448
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8171-1935-581448
+  content_url: https://files.diariodarepublica.pt/1s/1935/07/16200/10211021.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:51:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4ccc79a99f0daebc11de6f567c2e035fd78f9b326aff0716ec63d825839a6b49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,74 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:51:39Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8171
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/16200/10211021.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/16200/10211021.pdf)
+
+Tendo em vista o disposto nos artigos 4.º, 114.º e seguintes do decreto n.º 22:369, de 30 de Março de 1933: manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que seja aprovado o modélo F da estatística provisória dos serviços do ensino primário oficial.
+
+Ministério da Instração Pública, 16 de Julho de 1935. — O Ministro da Instrução Pública, Eusébio Tamagnini de Matos Encarnação.
+
+Modêlo n.º 628 do catálogo-Diversos MAPA F (Exclusivo da Imprensa Nacional de Lisboa)
+
+ENSINO PRIMÁRIO OFICIAL
+
+Distrito escolar de ...
+
+Estatística provisória
+
+Ano civil de 198... +
+
+Serviço da Secretaria da Inspecção no mês de ...
+
+I— Execução de expediente
+
+Oficios e notas expedidas :
+
+1) Para a Direcção Geral. +... cc... . 2) Para as direcções de zonas ou delegações nos concelhos + cccllllcllc cc 3) Para as direcções das escolas. . . ........ 4) Para outras entidades . . ....ccccceo. Posses conferidas ...
+
+Certidões e diplomas :
+
+Passados ...; ficam pendentes ...
+
+Diuturnidades :
+
+Informadas ...; ficam pendentes ...
+
+Il — Resolução de assuntos
+
+Resolvidos neste mês Ficaram aínda Processos : pela
+
+Secretaria pendentes da Inspecção
+
+1) De criação, impedimento ou extinção de estabelecimentos ou lugares. ..ccicccrc.
+
+2) De entrada em funcionamento
+
+3) De concurso. . .........
+
+4) De aposentação . ........
+
+Soma .. ...
+
+Secretaria da Inspecção do Distrito Escolar de .. em ... de... de 198...
+
+O Chefe da Secretaria, Este mapa deve dar entrada na Direcção Geral até ao dia 5 do mês seguinte áquele a que respeita.
+
+—— soee»— —
+
+IO." Repartição da Direcção Geral da Contabilidade Pública

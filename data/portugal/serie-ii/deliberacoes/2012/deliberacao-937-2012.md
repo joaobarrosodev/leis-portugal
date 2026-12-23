@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Período experimental
 
 Por deliberação do Conselho Diretivo do INAC, I. P., de 26.01.2012, torna-se público que, nos termos do n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, conjugado com os n.º 2 do artigo 73.º, n.º 1 do artigo 75.º e alínea c) do artigo 76.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, em conjugação com a cláusula 6.ª do acordo Coletivo de Trabalho n.º 1/2009, de 24 de setembro, e do Regulamento de Extensão n.º 1-A/2010, de 1 de março, as trabalhadoras abaixo identificadas, concluíram com sucesso o período experimental, na sequência da celebração com este Instituto, de contrato de trabalho em funções públicas por tempo indeterminado:
 
-Carla Judite Alves Aleixo Mendeiros - 17 valores.
+[nome] - 17 valores.
 
-Maria Augusta Tavares Pessoa - 14 valores.
+[nome] - 14 valores.
 
-Maria Paula Reixa da Cruz Silva - 15 valores.
+[nome] - 15 valores.
 
 02 de abril de 2012. - O Vogal do Conselho Diretivo, Paulo de Andrade.
 

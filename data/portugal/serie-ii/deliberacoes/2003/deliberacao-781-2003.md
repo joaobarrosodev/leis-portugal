@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,6 +132,6 @@ Deliberação n.º 781/2003. - Tendo em consideração o despacho n.º 6633/2003
 
 3 - Este despacho produz efeitos desde o dia 5 de Dezembro de 2002, ficando por este meio ratificados todos os actos praticados pelos despachos proferidos pelo conselho de administração desde aquela data.
 
-4 - O conselho de administração é constituído pelos licenciados Fernando Mimoso Negrão, Cecília Escarameia, Daniel Polónio e Fernando Mendes.
+4 - O conselho de administração é constituído pelos licenciados Fernando Mimoso Negrão, [nome], [nome].
 
 14 de Maio de 2003. - O Presidente do Conselho de Administração, Fernando Mimoso Negrão.

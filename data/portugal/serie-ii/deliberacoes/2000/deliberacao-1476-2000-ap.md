@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1476/2000 - AP. - Por deliberação de 7 de Julho de 2000 do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência:
 
-Fátima Alexandra Rodrigues Simões Leandro, enfermeira de nível I, do quadro de pessoal da Direcção Regional do Algarve do Serviço de Prevenção e Tratamento da Toxicodependência - autorizada a sua transferência ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e pela nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, para a mesma categoria, para o quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos à data da aceitação.
+[nome], enfermeira de nível I, do quadro de pessoal da Direcção Regional do Algarve do Serviço de Prevenção e Tratamento da Toxicodependência - autorizada a sua transferência ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e pela nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, para a mesma categoria, para o quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos à data da aceitação.
 
 18 de Julho de 2000. - A Presidente, Maria da Luz Vaz Patto.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -482,7 +484,7 @@ c) Material cerâmico policromático e ou com motivos desenhados.
 
 ###### Artigo 29.º — Cálculo do valor da compensação em numerário nos loteamentos
 
-O valor, em numerário, da compensação a pagar ao Município será determinado de acordo com a fórmula constante no Regulamento das Taxas Municipais de Mourão, prevista no artigo 12 do Anexo II (Tabela de Taxas de Urbanismo).
+O valor, em numerário, da compensação a pagar ao Município será determinado de acordo com a fórmula constante no Regulamento das Taxas Municipais [nome], prevista no artigo 12 do Anexo II (Tabela de Taxas de Urbanismo).
 
 ###### Artigo 30.º — Cálculo do valor da compensação em numerário nas operações urbanísticas de impacte relevante e semelhantes a um loteamento
 

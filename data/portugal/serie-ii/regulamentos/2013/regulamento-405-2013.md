@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Regulamento n.º 405/2013
 
-Dr. Rui Miguel Rocha da Cruz, presidente da câmara municipal de Vagos:
+Dr. [nome], presidente da câmara municipal de Vagos:
 
 Torna público que a Assembleia Municipal de Vagos, em sessão ordinária de 28 de fevereiro de 2013, sob proposta da Câmara Municipal de Vagos, aprovada em reunião ordinária de 2 de outubro de 2012, deliberou, por unanimidade, aprovar o "Regulamento de Atribuição de Subsídios às Associações Culturais, Socioeducativas, Artísticas, Recreativas e Humanitárias de Vagos", documento que esteve em apreciação pública, conforme publicação no Diário da República, 2.ª série, n.º 28, de 8 de fevereiro de 2013.
 

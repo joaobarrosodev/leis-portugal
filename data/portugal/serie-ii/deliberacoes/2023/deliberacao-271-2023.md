@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ validation:
 
 # Deliberação n.º 271/2023
 
-Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E. de 16 de fevereiro de 2023, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro gestor para serviços ou unidades das áreas de saúde materna e obstétrica, a preencher por enfermeiros detentores da especialidade de saúde materna e obstétrica, da carreira de enfermagem e especial de enfermagem, no âmbito do mapa de pessoal do Hospital - Garcia de Orta, E. P. E., a que se reporta o [Aviso (extrato) n.º 16176/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16176-2022-187454946), publicado na 2.ª série do Diário da República, n.º 157, de 16 de agosto.
+Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E. de 16 de fevereiro de 2023, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro gestor para serviços ou unidades das áreas de saúde materna e obstétrica, a preencher por enfermeiros detentores da especialidade de saúde materna e obstétrica, da carreira de enfermagem e especial de enfermagem, no âmbito do mapa de pessoal do Hospital - [nome], E. P. E., a que se reporta o [Aviso (extrato) n.º 16176/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16176-2022-187454946), publicado na 2.ª série do Diário da República, n.º 157, de 16 de agosto.
 
-1 - Elisabete Garcia da Cunha dos Santos - 14,84 valores;
+1 - [nome] - 14,84 valores;
 
-2 - Helena Maria Roque Marchão - 13,57 valores;
+2 - [nome] - 13,57 valores;
 
-3 - Marta Cristina Belmonte Pereira - 10,83 valores.
+3 - [nome] - 10,83 valores.
 
 A presente homologação será disponibilizada na página eletrónica do Hospital Garcia de Orta, E. P. E.
 

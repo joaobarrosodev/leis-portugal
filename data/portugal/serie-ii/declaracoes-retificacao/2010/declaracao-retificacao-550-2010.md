@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 550/2010
 
-Por despacho da directora do Agrupamento de Escolas Gomes Teixeira, no uso de competências delegadas pelo despacho n.º 10 969/2008, de 15 de Abril, rectifica-se que do aviso n.º 20 207/2008, publicado no Diário da República, n.º 136, de 16 de Julho de 2008, onde foram publicados os nomes dos docentes de nomeação definitiva para a categoria de professor titular, deve ser eliminado o nome da docente Maria João Alves Beça Oliveira e Silva do Departamento de Expressões, que por lapso constou indevidamente da lista.
+Por despacho da directora do Agrupamento de Escolas [nome], no uso de competências delegadas pelo despacho n.º 10 969/2008, de 15 de Abril, rectifica-se que do aviso n.º 20 207/2008, publicado no Diário da República, n.º 136, de 16 de Julho de 2008, onde foram publicados os nomes dos docentes de nomeação definitiva para a categoria de professor titular, deve ser eliminado o nome da docente [nome] do Departamento de Expressões, que por lapso constou indevidamente da lista.
 
 12 de Março de 2010. - A Directora, Maria Manuela Rocha Pinto.
 

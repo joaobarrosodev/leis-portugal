@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1157/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 18 de Março de 2002:
 
-Maria Margarida Leandro de Oliveira, enfermeira - autorizada a cessação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Abril de 2002.
+[nome], enfermeira - autorizada a cessação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Abril de 2002.
 
 30 de Abril de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

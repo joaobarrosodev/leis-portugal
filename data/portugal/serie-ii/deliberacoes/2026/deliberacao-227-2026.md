@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1065985408:por
 title: Deliberação n.º 227/2026
 short_title: null
-summary: Delegação de poderes do conselho de administração nos seus membros no âmbito da ­gestão do Fundo de Garantia Automóvel
+summary: Delegação de poderes do conselho de administração nos seus membros no âmbito da gestão do Fundo de Garantia Automóvel
   (FGA).
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Delegação de poderes
 
 Ao abrigo do disposto na alínea a) do n.º 9 do artigo 16.º e no artigo 18.º, ambos dos Estatutos da Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), aprovados pelo [Decreto-Lei n.º 1/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), de 6 de janeiro, no artigo 47.º do [Decreto-Lei n.º 291/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-2007-640637), de 21 de agosto, bem como nos artigos 44.º a 50.º e 55.º do Código de Procedimento Administrativo, aplicável à ASF por força da alínea a) do n.º 2 do artigo 2.º dos seus Estatutos, o Conselho de Administração delibera o seguinte:
 
-1 - Delegar nos membros do Conselho de Administração da ASF Gabriel Rodrigo Ribeiro Tavares Bernardino, Rui Nuno Garcia de Pina Neves Baleiras, José Diogo Duarte Santos de Alarcão e Silva e Maria Paula dos Reis Vaz Freire os seguintes poderes no âmbito da gestão do Fundo de Garantia Automóvel (FGA), os quais podem ser exercidos com os limites e condições impostas na presente delegação:
+1 - Delegar nos membros do Conselho de Administração da ASF [nome], [nome], [nome] os seguintes poderes no âmbito da gestão do Fundo de Garantia Automóvel (FGA), os quais podem ser exercidos com os limites e condições impostas na presente delegação:
 
 a) Decidir, nos termos dos artigos 47.º e seguintes do [Decreto-Lei n.º 291/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-2007-640637), de 21 de agosto, sobre a reparação dos danos causados por responsável desconhecido ou isento da obrigação de seguro em razão do veículo em si mesmo, ou por responsável incumpridor da obrigação de seguro de responsabilidade civil automóvel, e autorizar o pagamento das indemnizações que caibam ao FGA decorrentes de acidentes rodoviários;
 
@@ -127,7 +129,7 @@ h) Autorizar o pagamento de despesas gerais.
 | Limite decisório (por processo) para autorizar o pagamento de despesas de gestão | 10 000,00 € | 30 000,00 € |
 | Limite decisório (por despesa individualizada) para autorizar o pagamento de despesas gerais | 10 000,00 € | 30 000,00 € |
 
-3 - Autorizar a Administradora Maria Paula dos Reis Vaz Freire a subdelegar e a autorizar a subdelegação dos poderes referidos nos números anteriores com os seguintes limites e condições:
+3 - Autorizar a Administradora [nome] a subdelegar e a autorizar a subdelegação dos poderes referidos nos números anteriores com os seguintes limites e condições:
 
 | Limite decisório (por processo) para a decisão da regularização de processos de sinistros extrajudiciais ou judiciais ou de processos de reembolsos extrajudiciais ou judiciais | 250 000,00 € |
 | --- | --- |
@@ -135,7 +137,7 @@ h) Autorizar o pagamento de despesas gerais.
 | Limite decisório (por processo) para autorizar o pagamento de despesas de gestão | 5 000,00 € |
 | Limite decisório (por despesa individualizada) para autorizar o pagamento de despesas gerais | 2 500,00 € |
 
-4 - Delegar na Administradora Maria Paula dos Reis Vaz Freire, com a faculdade de subdelegar e de autorizar a subdelegação, com os limites e condições impostas na presente delegação, os seguintes poderes no âmbito da gestão do FGA:
+4 - Delegar na Administradora [nome], com a faculdade de subdelegar e de autorizar a subdelegação, com os limites e condições impostas na presente delegação, os seguintes poderes no âmbito da gestão do FGA:
 
 a) Assegurar a prática pela ASF de todos os atos necessários no âmbito da gestão do FGA, exercendo os seus direitos e obrigações;
 
@@ -163,7 +165,7 @@ viii) Atribuir credenciais para representação do FGA em diligências judiciais
 
 e) Assinar as declarações normalizadas destinadas ao Instituto da Mobilidade e dos Transportes, I. P. que exijam o reconhecimento pelo selo branco em uso na ASF.
 
-5 - Delegar na Diretora do Fundo de Garantia Automóvel (FGA), Isabel Cristina Baptista Carrola, com a faculdade de subdelegar, com os limites e condições impostas na presente delegação, os seguintes poderes no âmbito da gestão do FGA:
+5 - Delegar na Diretora do Fundo de Garantia Automóvel (FGA), [nome], com a faculdade de subdelegar, com os limites e condições impostas na presente delegação, os seguintes poderes no âmbito da gestão do FGA:
 
 a) Assegurar a prática pela ASF de todos os atos necessários no âmbito da gestão do FGA, exercendo os seus direitos e obrigações;
 
@@ -201,7 +203,7 @@ g) Os poderes referidos nos n.os 1 e 2, com os seguintes limites e condições:
 | Limite decisório (por processo) para autorizar o pagamento de despesas de gestão | 5 000,00 € |
 | Limite decisório (por despesa individualizada) para autorizar o pagamento de despesas gerais | 2 500,00 € |
 
-6 - Delegar na Diretora do Departamento Financeiro (DFI), Carla Maria Marques Pereira Ferreira, os seguintes poderes:
+6 - Delegar na Diretora do Departamento Financeiro (DFI), [nome], os seguintes poderes:
 
 a) Autorizar e proceder a pagamentos de indemnizações, de despesas de gestão e de despesas gerais, desde que previamente aprovadas ou autorizadas nos termos da presente delegação, e após verificar a legalidade do documento de suporte da despesa e a existência de disponibilidade orçamental e de tesouraria;
 

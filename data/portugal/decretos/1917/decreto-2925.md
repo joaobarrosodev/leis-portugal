@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2925-1917-227838
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2925-1917-227838
+  content_url: https://files.diariodarepublica.pt/1s/1917/01/00400/00250025.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:39:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 469ad9487712a5f0270467cbaac24eb2d60332755eb9860972a8e83bc5ff4d01
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:39:59Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2925
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/00400/00250025.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/00400/00250025.pdf)
+
+Com fandamento nas disposições do artigo 2.º da lei n.º 561, de.6 de.Junho de 1916, e com observância das prescrições da lei de 27 de Junho do 1913: hei por bem, sob proposta do Ministro das Finanças, e tendo onvido o-Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º À Junta do Crédito Público procederá desde já à criação da importância nominal de 100:000 contos em títulos de dívida interna consolidada, com o juro do semestre corrente e seguintes.
+
+Art. 2.º Os titulos emitidos serão entregues à Caixa Geral de Depósitos para o efeito de os mobilizar, vendendo-os divectamento ou por intermédio de entidades competentes, como e quando lhe fôr indicado pelo Ministro das Finanças.
+
+Art. 3.º.0 produto da venda dos títulos será entregue ao Banco de Portugal para crédito do Estado na conta -do suprimentos, reduzindo-se da respectiva importância o limite máximo da circulação fiduciária fixado no decreto n.º B:910, de 28 de Dezembro de 1916.
+
+Art. 4,º Ficam revogadas as disposições em contrário, Os Ministros de todas as Repartições assim -o tenham entendido e façam executar, Paços do Govêrno da República, 5 de Janeiro de 1917. BERXARDINO MACHADO — António José de Almeida — Brás Mousinho de Albuquerque-— Luis de Mesquita Carvalho — Afonso Costa — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Augusto Luis Vieira: Soares — Francisco José Fernandes Costa — Joaguim Pedro Martins — Antônio Maria do Silva..

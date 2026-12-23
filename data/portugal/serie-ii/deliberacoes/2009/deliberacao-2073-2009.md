@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 2073/2009
 
-O conselho de gestão da Faculdade de Ciências da Universidade de Lisboa reuniu no dia 17 de Junho de 2009, com as presenças do director, Prof. Doutor José Manuel Pinto Paixão, que presidiu, e dos vogais, Doutor António Sá Fonseca, subdirector, e licenciada Ana Bela Rocha, secretária-coordenadora.
+O conselho de gestão da Faculdade de Ciências da Universidade de Lisboa reuniu no dia 17 de Junho de 2009, com as presenças do director, Prof. Doutor José Manuel Pinto Paixão, que presidiu, e dos vogais, Doutor [nome], subdirector, e licenciada [nome], secretária-coordenadora.
 
 Ao abrigo do artigo n.º 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, de acordo com os artigos 45.º e 47.º dos Estatutos da Faculdade de Ciências da Universidade de Lisboa, publicados em anexo ao despacho n.º 4642/2009, do reitor da Universidade de Lisboa, no Diário da República, 2.ª série, n.º 26, de 6 de Fevereiro de 2009, e ainda nos termos dos artigos 17.º e 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, o conselho de gestão da Faculdade de Ciências da Universidade de Lisboa deliberou o seguinte:
 
@@ -98,11 +100,11 @@ Ao abrigo do artigo n.º 95.º da [Lei n.º 62/2007](https://diariodarepublica.p
 
 a) No director, Prof. Doutor José Manuel Pinto Paixão, a competência para autorizar despesas previstas na alínea b) do n.º 1, na alínea b) do n.º 2 e na alínea b) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de (euro) 125 000;
 
-b) No subdirector, Doutor António Sá Fonseca, a competência para autorizar despesas previstas na alínea b) do n.º 1, na alínea b) do n.º 2 e na alínea b) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de (euro) 75 000;
+b) No subdirector, Doutor [nome], a competência para autorizar despesas previstas na alínea b) do n.º 1, na alínea b) do n.º 2 e na alínea b) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante de (euro) 75 000;
 
-c) Na secretária-coordenadora, licenciada Ana Bela Rocha, a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de (euro) 10 000;
+c) Na secretária-coordenadora, licenciada [nome], a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de (euro) 10 000;
 
-d) Na directora dos Serviços Financeiros e Patrimoniais, mestre Olga Pacheco Silveira, a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de (euro) 10 000.
+d) Na directora dos Serviços Financeiros e Patrimoniais, mestre [nome], a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de (euro) 10 000.
 
 Os montantes referidos não incluem o imposto sobre o valor acrescentado (IVA).
 

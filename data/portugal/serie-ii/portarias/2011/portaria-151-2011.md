@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3407309:por
 title: Portaria n.º 151/2011
 short_title: null
-summary: Passagem à situação de reserva do TCOR MAT NIM 15854485, Helder Faísca Guerreiro
+summary: Passagem à situação de reserva do TCOR MAT NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 151/2011
 
-Manda o Chefe do Estado-Maior do Exército que o TCOR MAT NIM 15854485, Helder Faísca Guerreiro, transite para a situação de reserva, nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR, conjugado com o n.º 2 do artigo 3.º do Decreto-Lei n.º 166/05 de 23Set., devendo ser considerado nesta situação desde 31 de Outubro de 2010.
+Manda o Chefe do Estado-Maior do Exército que o TCOR MAT NIM [número], [nome], transite para a situação de reserva, nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR, conjugado com o n.º 2 do artigo 3.º do Decreto-Lei n.º 166/05 de 23Set., devendo ser considerado nesta situação desde 31 de Outubro de 2010.
 
 29 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior do Exército, o Comandante do Pessoal do Exército, Eduardo Manuel de Lima Pinto, tenente-general.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1163/2004. - Por deliberação do plenário do Conselho Superior da Magistratura de 13 de Julho de 2004 foram efectuadas as seguintes nomeações para o Supremo Tribunal de Justiça:
 
-Dr. Custódio Pinto Montes, juiz desembargador do Tribunal da Relação do Porto - nomeado juiz conselheiro do Supremo Tribunal de Justiça.
+Dr. [nome], juiz desembargador do Tribunal da Relação do Porto - nomeado juiz conselheiro do Supremo Tribunal de Justiça.
 
-Dr. Manuel Joaquim Sousa Peixoto, juiz desembargador do Tribunal da Relação do Porto - nomeado juiz conselheiro do Supremo Tribunal de Justiça.
+Dr. [nome], juiz desembargador do Tribunal da Relação do Porto - nomeado juiz conselheiro do Supremo Tribunal de Justiça.
 
-20 de Julho de 2004. - O Juiz-Secretário, José Eduardo Sapateiro.
+20 de Julho de 2004. - O Juiz-Secretário, [nome].

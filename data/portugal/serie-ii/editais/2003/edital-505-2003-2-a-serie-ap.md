@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Torna público que, no uso da competência prevista na alínea a) do n.º 2 do a
 
 Para constar se passou o presente e outros de igual teor que vão ser afixados nos lugares do costume em todo o concelho.
 
-E eu, José Caldas Rodrigues, chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 20 de Maio de 2003. - O Presidente da Câmara, António Rodrigues Mendonça.
 

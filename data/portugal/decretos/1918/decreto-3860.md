@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3860-1918-405100
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3860-1918-405100
+  content_url: https://files.diariodarepublica.pt/1s/1918/02/03500/01340134.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:06:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5ba6002dc80df852e9a0272957f75ce4a34a6a1a028097eb125d03c96db6a63a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:06:21Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3860
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/03500/01340134.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/03500/01340134.pdf)
+
+Considerando que as receitas da Administração do Pôrto de Lisboa são insuficientes para acudir aos servicos da exploração, de forma a atender-so ao encaretimento da vida, que tem de ser suportado pelo seu pessoal;
+
+Considerando por outra parte que não pode deixar de manter-se o agravamento da percentagem aplicada a todas as contas, dentro dum limite que não afecte exageradamente o comércio: -
+
+Hei por bem decretar, sob proposta do Ministro do Comércio, o seguinte: .
+
+Artigo 1.º É elevada a 75 por cento a percentagem a quo se refere o artigo 2.º do decreto n.º 3:226, de 30 de Junho de 1917, que deve incidir sôbre todas as contas de receita da exploração do pôrto de Lisboa, excluídas as respeitantes às disposições do decreto n.º 3:062, de 30 de -Março de 1917, as que se referem ao tráfego e armazenagem das mercadorias descarregadas dos navios ex-alemães, e as que sejam baseadas em contratos existentes.
+
+Art. 2.º À percentagem a que se refere o artigo anterior entra em vigor imediatamente e será mantida até 30 de Junho próximo.
+
+Os Ministros das Finanças e do Comércio assimi o tenham entendido e façam executar. Paços do Govêrno da República, 22 de Fevereiro de 1918. — Sidónio Pais — António dos Santos Viegas — Francisco Xavier Esteves.

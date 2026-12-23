@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,42 +86,42 @@ validation:
 
 Deliberação n.º 1621/2002 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 6 de Junho de 2002, foi prorrogado o regime de horário acrescido de quarenta e duas horas semanais iniciado em 16 de Julho de 2001, pelo período de mais um ano, com efeitos a 16 de Junho de 2002, aos seguintes profissionais desta Maternidade:
 
-Esmeralda Maria Mealha Martins Pereira ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Hélder Francisco Silva Rego ... Enfermeiro especialista.
+[nome] ... Enfermeiro especialista.
 
-Maria Graças Cosme Soares ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Ariete Margarida Abreu Figueiredo ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Branca Dias Martins Alves ... Enfermeira graduada.
+Branca Dias [nome] ... Enfermeira graduada.
 
-Célia Maria Marques Barroso ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Dora Cristina Loura Gardete ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Ivete Ferreira Rodrigues Amorim ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Fátima Santos Batista Gomes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Fátima Teixeira Pereira Martins Grácio. ... Enfermeira graduada.
+[nome]. ... Enfermeira graduada.
 
-Maria José Patrício Salgado Guilherme Pinto Mendes. ... Enfermeira graduada.
+[nome]. ... Enfermeira graduada.
 
-Maria Teresa Barreiros Ramos Freixo ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Odete Antónia Ourives Rolão Gervásio ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Purificação Maria Marques Ferreira Santos ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Teresa Amorim Mendes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Dina Lopes Calado ... Enfermeira.
+[nome] ... Enfermeira.
 
-Filipa Isabel Santos Martins Guerreiro ... Enfermeira.
+[nome] ... Enfermeira.
 
-Helena Maria Merendeiro Ribau ... Enfermeira.
+[nome] ... Enfermeira.
 
-Isabel Maria Duarte Viçoso ... Enfermeira.
+[nome] ... Enfermeira.
 
 1 de Julho de 2002. - O Administrador-Delegado, Leonel Rodrigues.

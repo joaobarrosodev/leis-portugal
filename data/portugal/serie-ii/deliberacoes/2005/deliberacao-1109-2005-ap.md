@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,32 +88,32 @@ Deliberação n.º 1109/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Baião:
 
-Alexandra Sofia Mota Félix Ferreira - início em 20 de Novembro de 2004.
+[nome] - início em 20 de Novembro de 2004.
 
-Ana Rita Ferreira Santos - início em 1 de Dezembro de 2004.
+[nome] - início em 1 de Dezembro de 2004.
 
-Carla Sofia Ferreira Santos - início em 1 de Dezembro de 2004.
+[nome] - início em 1 de Dezembro de 2004.
 
-Cláudia Andrea Costa Gonçalves - início em 6 de Dezembro de 2004.
+[nome] - início em 6 de Dezembro de 2004.
 
-Joaquim António Cardoso Almeida - início em 16 de Novembro de 2004.
+[nome] - início em 16 de Novembro de 2004.
 
-Liliana Marisa Pinto Sampaio Alves - início em 1 de Dezembro de 2004.
+[nome] - início em 1 de Dezembro de 2004.
 
 Centro de Saúde de Lousada:
 
-Ana Cristina Lemos Pereira - início em 20 de Novembro de 2004.
+[nome] - início em 20 de Novembro de 2004.
 
-Ana Isabel Ribeiro Peixoto - início em 20 de Novembro de 2004.
+[nome] - início em 20 de Novembro de 2004.
 
-Célia Fernanda Silva Soares - início em 6 de Dezembro de 2004.
+[nome] - início em 6 de Dezembro de 2004.
 
-Estela Luciana Cardoso Vieira - início em 20 de Novembro de 2004.
+[nome] - início em 20 de Novembro de 2004.
 
-Gisela Patrícia Barbosa Monteiro - início em 30 de Dezembro de 2004.
+[nome] - início em 30 de Dezembro de 2004.
 
-Maria Alice Freire Teixeira - início em 5 de Outubro de 2000.
+[nome] - início em 5 de Outubro de 2000.
 
-Nuno Alexandre Batista Meireles - início em 20 de Novembro de 2004.
+[nome] - início em 20 de Novembro de 2004.
 
 1 de Março de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão e Recursos Humanos, Maria Leonor Eirado.

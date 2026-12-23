@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ A organização interna da CCDR Lisboa e Vale do Tejo, I. P, consta dos estatuto
 
 Pelo [Aviso (extrato) n.º 24600/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/24600-2025-937999626), publicado na 2.ª série do Diário da República de 06 de outubro de 2025, este Instituto abriu procedimento concursal para o cargo de direção intermédia de 2.º grau da Divisão de Investigação e Dinamização Cultural da Unidade de Cultura, procedimento que se encontra concluído, conforme resulta da ata de reunião do júri desse procedimento, datada de 20 de janeiro de 2026.
 
-Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação da Licenciada Rita Isabel Monteiro Jerónimo da Silva, para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Investigação e Dinamização Cultural da Unidade de Cultura, da CCDR Lisboa e Vale do Tejo, I. P.
+Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação da Licenciada [nome], para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Investigação e Dinamização Cultural da Unidade de Cultura, da CCDR Lisboa e Vale do Tejo, I. P.
 
-O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 22 de janeiro de 2026, deliberou por unanimidade, pela designação da Licenciada Rita Isabel Monteiro Jerónimo da Silva, para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Investigação e Dinamização Cultural da Unidade de Cultura, da CCDR Lisboa e Vale do Tejo, I. P., em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
+O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 22 de janeiro de 2026, deliberou por unanimidade, pela designação da Licenciada [nome], para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Investigação e Dinamização Cultural da Unidade de Cultura, da CCDR Lisboa e Vale do Tejo, I. P., em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
 
 A presente designação é efetuada em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 
@@ -117,12 +119,6 @@ A presente deliberação produz efeitos no dia 1 de fevereiro de 2026.
 
 Nota curricular
 
-Rita Jerónimo, licenciada em Antropologia Social pelo Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE), mestre em Antropologia, na especialidade de Patrimónios e Identidades, pela mesma instituição, e com Diploma de Estudos Avançados em Antropologia pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
-
-Desenvolveu atividade profissional maioritariamente na Administração Pública, com especial incidência nas áreas do património cultural, museus, património cultural imaterial e políticas culturais. Exerceu funções de Subdiretora-Geral da Direção-Geral do Património Cultural (2020-2023), tendo coordenado a definição e implementação da Estratégia Nacional para o Património Cultural Imaterial e da Rede Nacional do Património Cultural Imaterial, bem como projetos estruturantes no setor museológico.
-
-Foi técnica especialista no Gabinete da Ministra da Cultura (2018-2020) e assessora da Direção-Geral das Artes e coordenadora da equipa do Programa Nacional Saber Fazer Portugal (2024-2025). Exerceu igualmente funções técnicas e de coordenação em diversas autarquias e serviços desconcentrados do Ministério da Cultura.
-
-É investigadora do Centro em Rede de Investigação em Antropologia (CRIA), autora de várias publicações nas áreas do património cultural e artes e ofícios tradicionais, e docente convidada em cursos de ensino superior. Desde outubro de 2025, exerce funções como técnica superior na Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., na área da cultura.
+[…]
 
 319958236

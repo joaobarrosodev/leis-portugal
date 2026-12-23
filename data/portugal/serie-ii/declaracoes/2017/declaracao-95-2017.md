@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 95/2017
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 26.º do [Decreto-Lei n.º 273/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2009-490964), de 1 de outubro, declara-se que o contrato-programa de desenvolvimento desportivo n.º CP/464/PRID/2017, publicado no Diário da República, 2.ª série, n.º 207, de 26-10-2017, celebrado entre o Instituto Português do Desporto e Juventude, I. P., e o Sport Nisa e Benfica - Programa de Reabilitação de Instalações Desportivas 2017, cessou a sua vigência em 25-102017, a pedido dos interessados.
+Nos termos do disposto na alínea b) do n.º 1 do artigo 26.º do [Decreto-Lei n.º 273/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2009-490964), de 1 de outubro, declara-se que o contrato-programa de desenvolvimento desportivo n.º CP/464/PRID/2017, publicado no Diário da República, 2.ª série, n.º 207, de 26-10-2017, celebrado entre o Instituto Português do Desporto e Juventude, I. P., e o [nome] - Programa de Reabilitação de Instalações Desportivas 2017, cessou a sua vigência em 25-102017, a pedido dos interessados.
 
 5 de dezembro de 2017. - O Presidente do Conselho Diretivo do Instituto Português do Desporto e Juventude, I. P., Augusto Fontes Baganha.
 

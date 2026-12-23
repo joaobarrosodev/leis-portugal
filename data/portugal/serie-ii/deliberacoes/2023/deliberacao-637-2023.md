@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Subdelegação de competências na coordenação do Setor de Aquisições de Investimentos e de Fornecimento de Serviços, do Serviço de Aprovisionamento do Centro Hospitalar e Universitário de Coimbra, E. P. E.
 
-Nos termos da autorização conferida pela deliberação do Conselho de Administração, de 06/08/2020, publicada no Diário da República, 2.ª série, n.º 4 de 7 de janeiro de 2021, revogo a subdelegação de competências atribuída ao Dr. Alexandre Miguel Couceiro Cardoso Santos, no âmbito das funções exercidas na Coordenação do Setor de Aquisições de Investimentos e de Fornecimento de Serviços, do Serviço de Aprovisionamento, do Centro Hospitalar e Universitário de Coimbra, E. P. E., e subdelego na Dr.ª Ana Vanessa Fernandes Gonzalez Rosete Tomás Ribeiro, nomeada para a mesma coordenação, em sua substituição:
+Nos termos da autorização conferida pela deliberação do Conselho de Administração, de 06/08/2020, publicada no Diário da República, 2.ª série, n.º 4 de 7 de janeiro de 2021, revogo a subdelegação de competências atribuída ao Dr. [nome], no âmbito das funções exercidas na Coordenação do Setor de Aquisições de Investimentos e de Fornecimento de Serviços, do Serviço de Aprovisionamento, do Centro Hospitalar e Universitário de Coimbra, E. P. E., e subdelego na Dr.ª [nome], nomeada para a mesma coordenação, em sua substituição:
 
 a) Autorizar despesa até ao valor de 75.000 (euro) (setenta e cinco mil euros), nos termos previstos no artigo 109.º do Código dos Contratos Públicos, para aquisição e locação de bens e serviços, praticando todos os atos inerentes, incluindo a adjudicação.
 

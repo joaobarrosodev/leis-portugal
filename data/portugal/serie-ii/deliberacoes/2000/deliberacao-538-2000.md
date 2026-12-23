@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 538/2000. - Por deliberação do conselho de administração deste Hospital de 12 de Abril de 2000, foi homologada a lista de classificação final referente ao concurso para provimento de um lugar de assistente de anestesiologia, aberto por aviso publicado no Diário da República, 2.ª série, n.º 302, de 30 de Dezembro de 1999, para um lugar do quadro de pessoal deste Hospital:
 
-1.º Maria Jorge dos Santos - 15,74 valores.
+1.º [nome] - 15,74 valores.
 
-2.º Maria Manuela Simões Ramos dos Santos - 15,60 valores.
+2.º [nome] - 15,60 valores.
 
 Da presente lista há direito a recurso, nos termos do n.º 35 da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro.
 

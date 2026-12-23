@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -613,7 +615,7 @@ c) Proceder à verificação da identidade dos premiados.
 
 ## ANEXO E — Declaração para maiores de idade
 
-Nome ___, portador(a) do número de documento de identificação n.º ___, residente na Rua ___ n.º ___ em ___ declaro, para os devidos efeitos, que recebi da Entidade ___ o prémio do concurso denominado ___, que me foi atribuído no sorteio realizado em __/__/__ e que é constituído por (descrição do prémio identificado no regulamento).
+Nome ___, portador(a) do número de documento de identificação n.º ___, residente na [morada] declaro, para os devidos efeitos, que recebi da Entidade ___ o prémio do concurso denominado ___, que me foi atribuído no sorteio realizado em __/__/__ e que é constituído por (descrição do prémio identificado no regulamento).
 
 Esta declaração não substitui, nem dispensa, o recibo que seja exigido pela promotora do concurso.
 
@@ -625,7 +627,7 @@ ___
 
 ## ANEXO F — Declaração para menores de idade
 
-Nome ___, portador(a) do número de documento de identificação n.º ___, residente na Rua ___ n.º ___ em ___ declaro, para os devidos efeitos, que recebi da Entidade ___ para ser entregue ao meu filho menor de idade (nome), o prémio do concurso denominado ___, que lhe foi atribuído no sorteio realizado em ___/___/___ e que é constituído por (descrição do prémio identificado no regulamento).
+Nome ___, portador(a) do número de documento de identificação n.º ___, residente na [morada] declaro, para os devidos efeitos, que recebi da Entidade ___ para ser entregue ao meu filho menor de idade (nome), o prémio do concurso denominado ___, que lhe foi atribuído no sorteio realizado em ___/___/___ e que é constituído por (descrição do prémio identificado no regulamento).
 
 Esta declaração não substitui, nem dispensa, o recibo que seja exigido pela promotora do concurso.
 
@@ -637,7 +639,7 @@ ___
 
 Por último, torna público que o presente Projeto de Regulamento Municipal de Exploração de Modalidades Afins de Jogos de Fortuna ou Azar e Outras Formas de Jogo do Município de Valença para além de ser publicado na 2.ª série do Diário da República e na página do Município, também será afixado nos lugares públicos do estilo.
 
-E eu, Paula Cristina Pinheiro Vasconcelos Mateus, Chefe de Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
 
 17 de janeiro de 2023. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

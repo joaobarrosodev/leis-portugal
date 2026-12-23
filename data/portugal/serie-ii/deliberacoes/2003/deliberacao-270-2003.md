@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 270/2003. - Por deliberação de 17 de Janeiro de 2003 do conselho de administração do Hospital Pedro Hispano, S. A.:
 
-Amador Francisco Cocco da Fonseca, assistente de cirurgia geral - promovido a assistente graduado de cirurgia geral através de processo de avaliação curricular, com efeitos reportados a 12 de Janeiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de cirurgia geral - promovido a assistente graduado de cirurgia geral através de processo de avaliação curricular, com efeitos reportados a 12 de Janeiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Fevereiro de 2003. - A Vogal Executiva, Cristina Fiuza Branco.

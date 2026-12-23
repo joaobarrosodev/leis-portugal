@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, e no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, do [Decreto-Lei n.º 215/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2007-638538), de 29 de Maio, da Portaria n.º 639/2007, de 30 de Maio, alterada pela [Portaria n.º 1329-C/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1329-c-2010-617133), de 30 de Dezembro, do [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de Fevereiro e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, que aprovaram, respectivamente, a Lei-quadro dos Institutos Públicos, o diploma orgânico e os estatutos do IGFSS, I. P., a alteração aos Estatutos, a criação das Secções de Processo Executivo do Sistema de Segurança Social e o regime das despesas públicas, o Conselho Directivo do mesmo Instituto delibera:
 
-1 - Delegar no director da Direcção de Recuperação Extraordinária do Departamento de Gestão da Dívida, Lic. José António Mota Gomes, a competência para a prática dos seguintes actos, no âmbito da respectiva Direcção:
+1 - Delegar no director da Direcção de Recuperação Extraordinária do Departamento de Gestão da Dívida, Lic. [nome], a competência para a prática dos seguintes actos, no âmbito da respectiva Direcção:
 
 1.1 - Justificar faltas, nos termos legais e regulamentares;
 
@@ -118,7 +120,7 @@ Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Admin
 
 1.6 - Autorizar, no âmbito de processos de regularização de dívidas, a realização de avaliações ao património dos contribuintes por técnicos avaliadores especializados, após prévia assunção pelos mesmos do pagamento das despesas inerentes à avaliação.
 
-2 - Delegar na directora da Direcção de Recuperação Executiva do Departamento de Gestão da Dívida, Lic. Sónia Cristina dos Santos Loureiro Ferreira, a competência para a prática dos seguintes actos, no âmbito da respectiva Direcção:
+2 - Delegar na directora da Direcção de Recuperação Executiva do Departamento de Gestão da Dívida, Lic. [nome], a competência para a prática dos seguintes actos, no âmbito da respectiva Direcção:
 
 2.1 - Justificar faltas, nos termos legais e regulamentares;
 
@@ -142,7 +144,7 @@ Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Admin
 
 2.11 - Assinar os modelos, impressos, requerimentos e declarações para os serviços de finanças, conservatórias, câmaras municipais e outras entidades, qualquer que seja o acto requerido;
 
-3 - Delegar na coordenadora do Núcleo de Controlo Executivo, Lic. Anabela Sofia Lourenço Santos, a competência para a prática dos seguintes actos, no âmbito do respectivo Núcleo:
+3 - Delegar na coordenadora do Núcleo de Controlo Executivo, Lic. [nome], a competência para a prática dos seguintes actos, no âmbito do respectivo Núcleo:
 
 3.1 - Justificar faltas, nos termos legais e regulamentares;
 
@@ -150,7 +152,7 @@ Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Admin
 
 3.3 - Autorizar o gozo de férias.
 
-4 - Delegar nos Coordenadores das Secções de Processo Executivo do Sistema de Segurança Social, adiante abreviadamente designadas por Secções de Processo, Lic. Rosa Maria Oliveira Almeida (Aveiro), Lic. Paula Cristina das Dores Guerreiro Roque (Beja), Lic. Maria de Fátima Pires Fernandes Ferreira (Braga), Lic. Helena Patrícia Pires Cabral Fortes (Bragança), Lic. Sandra Isabel Nunes Filipe (Castelo Branco), Lic. Sofia Isabel das Neves Domingues (Coimbra), Lic. Carla Maria Pereira da Silva (Évora), Lic. Maria Alexandra Cruz de Sousa (Faro), Lic. António Manuel Pina Fonseca (Guarda), Lic. Mário João Natividade Francisco (Leiria), Lic. Carla Irene Costa Farto (Lisboa I), Lic. Iva Carla Sousa Maia (Lisboa II), Lic. Cristina Maria Biscaya (Portalegre), Lic. Manuela Cristina do Vale Teixeira (Porto I), Lic. Maria João de Oliveira Vieira Barbosa, (Porto II), Lic. Ana Maria Varela Braz (Santarém), Lic. Ana Cristina Viegas Pata Casa Branca (Setúbal), Lic. Maria Filomena Dias Fernandes (Viana do Castelo), Lic. Maria João Rodrigues Fernandes (Vila Real), Lic. Alexandra Maria Viçoso (Viseu) e Lic. Bárbara Plácido Veloso de Jesus Barreiros (SPET100), relativamente ao pessoal e aos serviços das respectivas Secções de Processo Executivo, a competência para a prática dos seguintes actos:
+4 - Delegar nos Coordenadores das Secções de Processo Executivo do Sistema de Segurança Social, adiante abreviadamente designadas por Secções de Processo, Lic. [nome] (Aveiro), Lic. [nome] (Beja), Lic. [nome] (Braga), Lic. [nome] (Bragança), Lic. [nome] (Castelo Branco), Lic. [nome] (Coimbra), Lic. [nome] (Évora), Lic. [nome] (Faro), Lic. [nome] (Guarda), Lic. [nome] (Leiria), Lic. [nome] (Lisboa I), Lic. [nome] (Lisboa II), Lic. [nome] (Portalegre), Lic. [nome] (Porto I), Lic. [nome], (Porto II), Lic. [nome] (Santarém), Lic. [nome] Casa Branca (Setúbal), Lic. [nome] (Viana do Castelo), Lic. [nome] (Vila Real), Lic. [nome] (Viseu) e Lic. [nome] (SPET100), relativamente ao pessoal e aos serviços das respectivas Secções de Processo Executivo, a competência para a prática dos seguintes actos:
 
 4.1 - Autorizar despesas com aquisições de bens e serviços decorrentes da actividade da respectiva unidade orgânica até ao montante de (euro)250, 00 (duzentos e cinquenta euros), desde que não se trate de aquisições da competência do Departamento de Apoio Técnico ou a sua urgência o justifique;
 
@@ -198,7 +200,7 @@ Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Admin
 
 9 - Determinar que as competências ora delegadas no Coordenador da Secção de Processo SPET100, no âmbito do n.º 4.10 da presente delegação de competências, têm âmbito geográfico nacional.
 
-10 - Determinar que as competências delegadas no âmbito no n.º 4 da presente deliberação podem ser exercidas, relativamente a todas as Secções de Processo Executivo, pela Directora da Direcção de Recuperação Executiva, Lic. Sónia Cristina dos Santos Loureiro Ferreira.
+10 - Determinar que as competências delegadas no âmbito no n.º 4 da presente deliberação podem ser exercidas, relativamente a todas as Secções de Processo Executivo, pela Directora da Direcção de Recuperação Executiva, Lic. [nome].
 
 11 - Nos termos do disposto no artigo 36.º do Código do Procedimento Administrativo, as competências ora delegadas podem ser objecto de subdelegação, com excepção das constantes dos pontos 2.1 a 2.7, 2.,11, 2.12 e 2.15.
 
@@ -206,13 +208,13 @@ Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Admin
 
 13 - Excepcionam-se do número anterior as seguintes situações:
 
-13.1 - A delegação de competências na Lic. Iva Carla de Sousa Maia produz efeitos a 1 de Março de 2011, ficando ratificados todos os actos praticados pela Lic. Sónia Cristina dos Santos Loureiro Ferreira, no âmbito das competências ora delegadas relativamente à Secção de Processo de Lisboa II, no período compreendido entre 1 de Janeiro e 28 de Fevereiro de 2011, nos termos do artigo 137.º do Código do Procedimento Administrativo;
+13.1 - A delegação de competências na Lic. [nome] produz efeitos a 1 de Março de 2011, ficando ratificados todos os actos praticados pela Lic. [nome], no âmbito das competências ora delegadas relativamente à Secção de Processo de Lisboa II, no período compreendido entre 1 de Janeiro e 28 de Fevereiro de 2011, nos termos do artigo 137.º do Código do Procedimento Administrativo;
 
-13.2 - A delegação de competências na Lic. Maria João Vieira de Oliveira Barbosa produz efeitos a 1 de Abril de 2011, ficando ratificados todos os actos praticados pela Lic. Manuela Cristina do Vale Teixeira, no âmbito das competências ora delegadas relativamente à Secção de Processo Executivo do Porto II, no período compreendido entre 1 de Janeiro e 31 de Março de 2011, nos termos do artigo 137.º do Código do Procedimento Administrativo;
+13.2 - A delegação de competências na Lic. [nome] produz efeitos a 1 de Abril de 2011, ficando ratificados todos os actos praticados pela Lic. [nome], no âmbito das competências ora delegadas relativamente à Secção de Processo Executivo do Porto II, no período compreendido entre 1 de Janeiro e 31 de Março de 2011, nos termos do artigo 137.º do Código do Procedimento Administrativo;
 
-13.3 - A delegação de competências na Licenciada Bárbara Plácido Veloso de Jesus Barreiros, no âmbito da Secção de Processo SPET100, produz efeitos a 1 de Março de 2011;
+13.3 - A delegação de competências na Licenciada [nome], no âmbito da Secção de Processo SPET100, produz efeitos a 1 de Março de 2011;
 
-13.4 - A delegação de competências na Licenciada Helena Patrícia Pires Cabral Fortes, no âmbito da Secção de Processo de Bragança, produz efeitos a 1 de Abril de 2011.
+13.4 - A delegação de competências na Licenciada [nome], no âmbito da Secção de Processo de Bragança, produz efeitos a 1 de Abril de 2011.
 
 25 de Agosto de 2011. - O Presidente do Conselho Directivo, José Augusto Antunes Gaspar.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 188/2013
 
-Declara-se que fica sem efeito a inclusão de António Álvaro Cerqueira Pinto, assistente técnico da Câmara Municipal de Amarante, publicada no Diário da República, n.º 70, 2.ª série, de 8 de abril de 2011 (aviso n.º 8632/2011) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assistente técnico da Câmara Municipal de Amarante, publicada no Diário da República, n.º 70, 2.ª série, de 8 de abril de 2011 (aviso n.º 8632/2011) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 30 de agosto de 2013. - O Diretor Central, Serafim R. Amorim.
 

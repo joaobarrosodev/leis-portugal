@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20843-1932-523777
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20843-1932-523777
+  content_url: https://files.diariodarepublica.pt/1s/1932/01/02500/02340234.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:02:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cc024568c715c2696543374eb253a0dac634e58344172448000694515279c859
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:02:19Z'
+  checked_at: '2026-12-23T14:48:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20843
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/02500/02340234.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/02500/02340234.pdf)
+
+Tornando-se necessário reforçar uma dotação da Escola Comercial de Gil Vicente, de Setúbal, inscrita no orçamento para 1931-1932;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como leio seguinte:
+
+Artigo 1.º É reforçada com a importância de 6.000 a verba inscrita no artigo 698.º «Aquisições de utilização permanente», n.º 1) «Aquisição de móveis», alínea a) «Máquinas, aparelhos, instrumentos e utensílios», do orçamento do Ministério da Instrução Pública para o ano económico de 1931-1932, em relação à Escola Comercial de Gil Vicente, de Setúbal.
+
+Art. 2.º São anuladas nas dotações da mesma Escola, no referido orçamento, as importâncias seguintes:
+
+Artigo 698.º — Aquisições de utilização permanente:
+
+1) Aquisição de móveis: .
+
+b) Mobiliário . cc ccccrc 2.000,00 Artigo 699.º — Despesas de conservação e aproveitamento do material:
+
+1) De móveis:
+
+a) Máquinas, aparelhos, instrumentos é utensílios +... .ccccccc.. 250800 b) Mobiliário. . cc. cc cc... 250800 Artigo 700.º — Material de consumo corrente:
+
+1) Matérias primas para as oficinas. . . ... 1.000$00 3) Diversos não especificados, incluindo artigos de expediente, etc. +. . cc c.cscco. 500800 Artigo 701.º — Despesas de higiene, saúde e confôrto:
+
+1) Luz, aquecimento, água, lavagem, limpeza e outras despesas +. cc cris 1.500$00 Artigo 705.º — Encargos administrativos :
+
+1) Restituições . ...ccccccc cc. 500800
+
+6.000$00 Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 30 de Janeiro de 1982. — ANTÓNIO ÓscAR DE Fragoso CarmoNA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa— José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus — Luiz Antônio de Magalháis Correia — João Antunes Quimardis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima. Imrzunsa Nacronar DE LisBOA

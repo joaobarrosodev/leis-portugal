@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,7 +212,7 @@ a) Via eletrónica, para o endereço eletrónico secretariado@jf-fozdoarelho.pt 
 
 b) Presencialmente na sede da Junta de Freguesia, durante o horário de funcionamento das mesmas, até à data-limite do prazo de entrega de propostas;
 
-c) Através de correio postal dirigido à Comissão de Acompanhamento do OP - Junta de Freguesia da Foz do Arelho, Rua Almeida Grandella n.º 8 P, 2500-487 Foz do Arelho. Só serão válidas as propostas cujo carimbo postal corresponda à data-limite do prazo de entrega das propostas.
+c) Através de correio postal dirigido à Comissão de Acompanhamento do OP - Junta de Freguesia da Foz do Arelho, Rua [morada] P, [morada] Foz do Arelho. Só serão válidas as propostas cujo carimbo postal corresponda à data-limite do prazo de entrega das propostas.
 
 5 - Não são consideradas válidas as propostas entregues por outras vias nem as que excedam o prazo previsto para esse efeito.
 

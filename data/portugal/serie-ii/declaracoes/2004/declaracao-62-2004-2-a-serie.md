@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Declaração n.º 62/2004 (2.ª série). - Nos termos do disposto no n.º 1 do a
 
 Associação de Estudantes do IPGuarda ... 7673,62
 
-Associação C. Copituna D'Oppidana ... 560
+Associação [nome] ... 560
 
 Escola Superior de Tecnologia e Gestão ... 542,50
 
@@ -100,14 +102,14 @@ Associação de Estudantes de Enfermagem ... 45
 
 Instituto Politécnico da Guarda ... 377,85
 
-Ricardo Jorge Cardoso ... 250
+[nome] ... 250
 
-Paula Alexandra Santos Guelho ... 125
+[nome] ... 125
 
-João Carlos Quintaneiro ... 118,75
+[nome] ... 118,75
 
-Marco Sérgio Marques Vieira ... 100
+[nome] ... 100
 
-Rui Pedro Ramos ... 175
+[nome] ... 175
 
 3 de Março de 2004. - O Administrador, António José Martins Afonso.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Nos termos do disposto no n.º 4 do artigo 25.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que a lista unitária de ordenação final dos candidatos ao procedimento concursal comum, para preenchimento de um posto de trabalho na carreira e categoria de assistente, na área funcional de apoio à experimentação, do mapa de pessoal deste Laboratório Nacional, homologada por deliberação do Conselho Diretivo do LNEC, I. P., de 2026-08-07, foi publicitada em 2026-08-07, na página eletrónica do LNEC.
 
-10 de agosto 2026. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
+10 de agosto 2026. - A Diretora de Serviços de Recursos Humanos e Logística, [nome].
 
 320031752

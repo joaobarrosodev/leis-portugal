@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,66 +98,66 @@ Ratificados os contratos de trabalho a termo certo, celebrados ao abrigo do disp
 
 Com efeitos a 19 de Agosto de 2002:
 
-Maria João Esteves Gonçalves Marquês.
+[nome].
 
 Com efeitos a 26 de Agosto de 2002:
 
-Maria Del Mar Ginés Jimenéz.
+[nome].
 
 Com efeitos a 2 de Setembro de 2002:
 
-Anaíde Cruz Paz Romão Castro.
+[nome].
 
-Iolanda Marina Oliveira Costa.
+[nome].
 
-Lina Maria Reis Silva.
+[nome].
 
-Maura Lígia Matos Fernandes Oliveira.
+[nome].
 
-Marta Malheiro Casimiro.
+[nome].
 
-Sara Ribeiro Silva Oliveira.
+[nome].
 
-Sandra Patrícia Marçal Garcez.
+[nome].
 
 Com efeitos a 9 de Setembro de 2002:
 
-Mónica Alexandra Pinto Tomé Santos.
+[nome].
 
 Com efeitos a 16 de Setembro de 2002:
 
-Andreia Sofia Lopes Borralho Mouquinho.
+[nome].
 
-Cláudia Alexandra Sequeira Barros Guedes.
+[nome].
 
 Com efeitos a 23 de Setembro de 2002:
 
-Ana Maria Santos Moita.
+[nome].
 
-Maria Sofia Ferreira Veloso.
+[nome].
 
 Com efeitos a 3 de Outubro de 2002:
 
-Vera Lúcia Morais Rodrigues.
+[nome].
 
 Com efeitos a 8 de Outubro de 2002:
 
-Laura Almudena Moreno Uchoa.
+[nome].
 
 Com efeitos a 14 de Outubro de 2002:
 
-Catarina Alexandra Ferreira Fernandes.
+[nome].
 
 Com efeitos a 29 de Outubro de 2002:
 
-Susana Alexandra Fernandes Correia.
+[nome].
 
 Com efeitos a 12 de Novembro de 2002:
 
-Ana Rita Simões Cavacas d'Almeida-Cruz.
+[nome].
 
 Com efeitos a 8 de Novembro de 2002:
 
-Sara Cristina Rodrigues Carapeto.
+[nome].
 
 2 de Abril de 2003. - Pelo Conselho de Administração, a Enfermeira-Directora, Adelina Lopes.

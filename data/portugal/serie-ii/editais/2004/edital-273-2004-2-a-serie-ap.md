@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Preâmbulo
 
 Desta forma, o município de Santiago do Cacém pretende vir a prestar pública homenagem e a reconhecer publicamente o papel por estes desempenhado, criando para tão nobre propósito a atribuição de um conjunto de condecorações que, de alguma maneira, consiga consagrar e ainda mais prestigiar todos aqueles que com estas insígnias venham a ser futuramente agraciados.
 
-As condecorações a atribuir tomam a forma de chave da cidade, medalha de honra do município e medalha de mérito do município, da autoria do escultor e medalhista Helder Batista. O acto da atribuição será devidamente fundamentado pelo Regulamento de Atribuição de Condecorações do Município de Santiago do Cacém.
+As condecorações a atribuir tomam a forma de chave da cidade, medalha de honra do município e medalha de mérito do município, da autoria do escultor e medalhista [nome]. O acto da atribuição será devidamente fundamentado pelo Regulamento de Atribuição de Condecorações do Município de Santiago do Cacém.
 
 Assim, nos termos do artigo 241.º da Constituição da República Portuguesa, e no uso da competência prevista nos artigos 53.º, n.º 2, alínea a), e 64.º, n.º 6, alínea a), ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia Municipal, em sessão realizada no dia 24 de Fevereiro de 2004, sob proposta da Câmara Municipal, aprovou o seguinte Regulamento de Atribuição de Condecorações pelo Município de Santiago do Cacém.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:661154:por
 title: Decreto do Presidente da República n.º 50/84
 short_title: null
-summary: Reduz, por indulto, a pena residual que se encontra fixada para Alexandre Pinto de Barros
+summary: Reduz, por indulto, a pena residual que se encontra fixada para [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 28 de Fevereiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-A pena residual que, após o benefício dos perdões legais e da amnistia, se encontra fixada para Alexandre Pinto de Barros no processo n.º 1499/79, da 2.ª Secção do 3.º Juízo do Tribunal Judicial de Vila Nova de Gaia, é reduzida, por indulto, em 1 ano de prisão.
+A pena residual que, após o benefício dos perdões legais e da amnistia, se encontra fixada para [nome] no processo n.º [número], da 2.ª Secção do 3.º Juízo do Tribunal Judicial de Vila Nova de Gaia, é reduzida, por indulto, em 1 ano de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

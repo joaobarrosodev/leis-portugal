@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 221/2000 - AP. - Por deliberação do conselho de administração de 23 de Julho de 1999:
 
-Autorizada a passagem ao regime de dedicação exclusiva, com horário acrescido de 42 horas semanais, com efeitos a 23 de Julho de 1999, à assistente de medicina interna, do quadro deste Subgrupo Hospitalar, Dr.ª Helena Maria Brazão Costa Correia Monteiro.
+Autorizada a passagem ao regime de dedicação exclusiva, com horário acrescido de 42 horas semanais, com efeitos a 23 de Julho de 1999, à assistente de medicina interna, do quadro deste Subgrupo Hospitalar, Dr.ª [nome].
 
 5 de Janeiro de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

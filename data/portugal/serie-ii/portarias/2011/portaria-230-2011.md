@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1906476:por
 title: Portaria n.º 230/2011
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TINF 057508-K, Manuel António da Costa Castro
+summary: Promoção ao posto de MAJ do CAP TINF [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Quadro de Oficiais TINF
 
 Major:
 
-CAP TINF Q 057508-K, Manuel António da Costa Castro BA6.
+CAP TINF Q [número], [nome] BA6.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TINF 057591-H, José Francisco Braga Machado, verificada em 20JUL09.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TINF [número], [nome], verificada em 20JUL09.
 
 FConta a antiguidade e os efeitos administrativos desde 20JUL09.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-17 de Setembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+17 de Setembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204200743

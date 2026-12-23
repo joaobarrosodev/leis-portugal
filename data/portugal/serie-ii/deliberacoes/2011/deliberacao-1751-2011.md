@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2569908:por
 title: Deliberação n.º 1751/2011
 short_title: null
-summary: Mobilidade interna intercarreiras - Hélder Rogério Vasco do Carmo
+summary: Mobilidade interna intercarreiras - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto da Droga e da Toxicodependência, IP de 28/04/2011:
 
-Nos termos dos artigos 60.º a 63.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro - Helder Rogério Vasco do Carmo, em regime de contrato de trabalho em funções públicas por tempo indeterminado, com a categoria de Assistente Técnico do Mapa de Pessoal da Delegação Regional do Norte do I. D. T., I. P., passa, em regime de mobilidade interna intercarreiras, a exercer funções com a categoria de Técnico Superior, com a remuneração mensal de 854,77 (euro), correspondente à categoria de origem, nos termos da alínea d) do n.º 2 do artigo 24.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro, na posição remuneratória entre a 3.ª e 4.ª, e ao nível remuneratório entre o 8.º e 9.º, com início a 1 de Junho de 2011 e pelo período de dezoito meses.
+Nos termos dos artigos 60.º a 63.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro - [nome], em regime de contrato de trabalho em funções públicas por tempo indeterminado, com a categoria de Assistente Técnico do Mapa de Pessoal da Delegação Regional do Norte do I. D. T., I. P., passa, em regime de mobilidade interna intercarreiras, a exercer funções com a categoria de Técnico Superior, com a remuneração mensal de 854,77 (euro), correspondente à categoria de origem, nos termos da alínea d) do n.º 2 do artigo 24.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro, na posição remuneratória entre a 3.ª e 4.ª, e ao nível remuneratório entre o 8.º e 9.º, com início a 1 de Junho de 2011 e pelo período de dezoito meses.
 
-31/08/2011. - O Delegado da Delegação Regional do Norte do IDT, IP, Dr. Adelino Vale Ferreira.
+31/08/2011. - O Delegado da Delegação Regional do Norte do IDT, IP, Dr. [nome].
 
 205091703

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Deliberação n.º 276/2004 - AP. - Por deliberação de 20 de Novembro de 2003 do conselho de administração do Hospital do Conde do Bracial, ratificada por deliberação de 5 de Dezembro de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Rui Miguel Pereira Plácido Raposo, técnico de 2.ª classe de análises clínicas e saúde pública, contratado a termo certo - autorizada a renovação, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início a 18 de Novembro de 2003.
+[nome], técnico de 2.ª classe de análises clínicas e saúde pública, contratado a termo certo - autorizada a renovação, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início a 18 de Novembro de 2003.
 
-Carla Alexandra Nunes Pinheiro, enfermeira, contratada a termo certo - autorizada a renovação, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início a 3 de Dezembro de 2003.
+[nome], enfermeira, contratada a termo certo - autorizada a renovação, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início a 3 de Dezembro de 2003.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

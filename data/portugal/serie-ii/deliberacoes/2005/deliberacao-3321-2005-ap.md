@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 3321/2005 - AP. - Por despacho do vogal do conselho de administração da Administração Regional de Saúde do Norte de 17 de Agosto de 2005, com parecer favorável das instituições intervenientes:
 
-Maria Deolinda da Silva Nogueira Teixeira Gomes, assistente administrativa especialista - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde do Norte - SRS-Braga - Centro de Saúde de Famalicão, para o quadro de pessoal do Centro Hospitalar da Póvoa de Varzim/Vila do Conde, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho.
+[nome], assistente administrativa especialista - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde do Norte - SRS-Braga - Centro de Saúde de Famalicão, para o quadro de pessoal do Centro Hospitalar da Póvoa de Varzim/Vila do Conde, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho.
 
 9 de Setembro de 2005. - O Vogal do Conselho de Administração, António Paraíso Almeida Machado.

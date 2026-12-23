@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Proposta de Regulamento para Atribuição e Gestão de Fogos da Renda Social
 
-Ana Cristina ribeiro, Presidente da Câmara Municipal de Salvaterra de Magos, torna público, de harmonia com o artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a alteração introduzida pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que por deliberação tomada em reunião camarária de 17/02/2010, e para efeitos do prescrito no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, que se encontra em apreciação pública, pelo prazo de 30 dias contados da data da publicação deste anúncio na 2.ª série do Diário da República, a Proposta de Regulamento para Atribuição e Gestão de Fogos da Renda Social, prevista nos termos do artigo 112.º e 241.º da Constituição da República Portuguesa, alínea a) do n.º 2 do artigo 53.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18/9, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504) de 11/1, e [Decreto Regulamentar n.º 50/77](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/50-1977-255250), de 11/8, a seguir transcrita a qual poderá ser consultada nos serviços da Câmara Municipal de Salvaterra de Magos, dentro das horas de expediente dos mesmos, devendo os interessados dirigir, por escrito, as suas sugestões à Presidente da Câmara Municipal de Salvaterra de Magos, Praça da República, 2120-072 Salvaterra de Magos.
+[nome] ribeiro, Presidente da Câmara Municipal de Salvaterra de Magos, torna público, de harmonia com o artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a alteração introduzida pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que por deliberação tomada em reunião camarária de 17/02/2010, e para efeitos do prescrito no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, que se encontra em apreciação pública, pelo prazo de 30 dias contados da data da publicação deste anúncio na 2.ª série do Diário da República, a Proposta de Regulamento para Atribuição e Gestão de Fogos da Renda Social, prevista nos termos do artigo 112.º e 241.º da Constituição da República Portuguesa, alínea a) do n.º 2 do artigo 53.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18/9, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504) de 11/1, e [Decreto Regulamentar n.º 50/77](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/50-1977-255250), de 11/8, a seguir transcrita a qual poderá ser consultada nos serviços da Câmara Municipal de Salvaterra de Magos, dentro das horas de expediente dos mesmos, devendo os interessados dirigir, por escrito, as suas sugestões à Presidente da Câmara Municipal de Salvaterra de Magos, Praça da República, 2120-072 Salvaterra de Magos.
 
 Regulamento para Atribuição e Gestão de Fogos de Renda Social
 

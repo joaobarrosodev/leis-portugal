@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Por ter sido publicado com inexactidão, solicita-se a rectificação do [Despac
 
 Onde se lê:
 
-"Licenciada Nadja Mueller de Ossio, Leitora, desta Faculdade, concedida equiparação a bolseiro fora do País, no período de 09 de Junho a 09 de Julho de 2009 ..."
+"Licenciada [nome], Leitora, desta Faculdade, concedida equiparação a bolseiro fora do País, no período de 09 de Junho a 09 de Julho de 2009 ..."
 
 Deve ler-se:
 

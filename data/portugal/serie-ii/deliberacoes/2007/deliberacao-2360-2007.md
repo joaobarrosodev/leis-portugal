@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Delegação de competências
 
-Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do disposto no despacho n.º 16 465/2006 da Secretária de Estado Adjunta e da Saúde de 21 de Julho de 2006 (D.R.II, de 14/8/2006) e do n.º 4, do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o Conselho de administração do Hospital de Joaquim Urbano, na sua sessão de 30 de Outubro de 2007, deliberou subdelegar e delegar no Presidente do Conselho de administração, Dr. Jorge Nobre Mourão e no vogal executivo do mesmo Conselho, Manuel Jorge Correia Caneca, as seguintes competências:
+Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do disposto no despacho n.º 16 465/2006 da Secretária de Estado Adjunta e da Saúde de 21 de Julho de 2006 (D.R.II, de 14/8/2006) e do n.º 4, do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o Conselho de administração do Hospital de Joaquim Urbano, na sua sessão de 30 de Outubro de 2007, deliberou subdelegar e delegar no Presidente do Conselho de administração, Dr. Jorge Nobre Mourão e no vogal executivo do mesmo Conselho, [nome], as seguintes competências:
 
 Subdelegações:
 
@@ -168,7 +170,7 @@ Delegações:
 
 6.14 - Assinar declarações e outros documentos relativos a estágios profissionais e a acordos ocupacionais no âmbito da cooperação com os Centros de Emprego.
 
-2.º Delibera, igualmente, o conselho de administração delegar no vogal não executivo Director Clínico, Dr. Rui Manuel do Rosário Sarmento e Castro, as seguintes competências:
+2.º Delibera, igualmente, o conselho de administração delegar no vogal não executivo Director Clínico, Dr. [nome], as seguintes competências:
 
 1 - Justificar ou injustificar faltas de pessoal médico, bem como licenças de maternidade;
 
@@ -180,7 +182,7 @@ Delegações:
 
 5 - Avaliar e autorizar os pedidos do estatuto de trabalhador-estudante.
 
-3.º Delibera, finalmente, o mesmo Conselho de administração delegar na vogal não executiva Enfermeira Directora, Dr.ª Sónia Veloso Trevisan, as seguintes competências:
+3.º Delibera, finalmente, o mesmo Conselho de administração delegar na vogal não executiva Enfermeira Directora, Dr.ª [nome], as seguintes competências:
 
 1 - Justificar ou injustificar faltas de enfermeiros, bem como autorizar licenças de maternidade;
 

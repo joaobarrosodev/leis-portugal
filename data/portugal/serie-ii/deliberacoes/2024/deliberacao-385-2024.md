@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857348377:por
 title: Deliberação n.º 385/2024
 short_title: null
-summary: Nomeação da licenciada Sónia Maria Gomes de Almada Pereira, em regime de substituição, como diretora dos Serviços
-  de Ligação à Sociedade Civil.
+summary: Nomeação da licenciada [nome], em regime de substituição, como diretora dos Serviços de Ligação à Sociedade Civil.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Sónia Maria Gomes de Almada Pereira, em regime de substituição, como Diretora de Serviços de Ligação à Sociedade Civil (SOCIV), na dependência hierárquica do conselho diretivo da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços de Ligação à Sociedade Civil (SOCIV), na dependência hierárquica do conselho diretivo da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços de Ligação à Sociedade Civil (SOCIV), o cargo de dirigente intermédio de 2.º grau.
 
@@ -111,32 +112,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Sónia Maria Gomes de Almada Pereira, nascida a 1 de setembro de 1979, em Cabo Verde.
-
-Habilitações académicas e formação complementar mais relevante:
-
-2021 - Curso FORGEP - Programa de Formação em Gestão Pública - ISCTE - Instituto Universitário de Lisboa;
-
-1998-2004 - Licenciatura em Política Social, pelo Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa;
-
-2012 - Curso de Formação Igualdade de Género e Violência de Género, pela Comissão para a Igualdade de Género;
-
-2016 - Curso de Formação em Liderança e Motivação pelo Alto Comissariado para as Migrações;
-
-2017 - Curso de Formação de Inglês para apresentações e Conversação pelo INA - Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas;
-
-2019 - Curso de Formação de Formadores de Português Língua Estrangeira (PLE) em Contextos Multiculturais pelo Conselho Português para os Refugiados.
-
-Experiência profissional mais relevante:
-
-2020 a 2023 - Dirigente intermédio de 2.º Grau - Coordenadora do Núcleo de Ligação às Associações - Alto Comissariado para as Migrações, I. P.;
-
-2019 até setembro de 2020 - Responsável pelo Gabinete de Apoio à Inserção Profissional, Ensino Superior e Qualificação - Alto Comissariado para as Migrações, I. P.;
-
-2018 até setembro de 2020 - Responsável pelo Gabinete de Assuntos Sociais e Inclusão - Alto Comissariado para as Migrações, I. P.;
-
-2014-2018 - Coordenadora do Gabinete de Assuntos Sociais e Inclusão - Alto Comissariado para as Migrações, I. P.;
-
-2008-2014 - Coordenadora da Linha SOS Imigrante e Serviço de Tradução Telefónica - Alto Comissariado para as Migrações, I. P.
+[…]
 
 317476791

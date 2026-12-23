@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ validation:
 
 # Portaria n.º 1392/2001 (2.ª série)
 
-Portaria n.º 1392/2001 (2.ª série). - O quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Coimbra, Centro de Saúde de São Martinho do Bispo, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, carece de ser alterado, de modo a permitir a colocação do médico Eduardo Pereira Francisco.
+Portaria n.º 1392/2001 (2.ª série). - O quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Coimbra, Centro de Saúde de São Martinho do Bispo, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, carece de ser alterado, de modo a permitir a colocação do médico [nome].
 
 Assim:
 

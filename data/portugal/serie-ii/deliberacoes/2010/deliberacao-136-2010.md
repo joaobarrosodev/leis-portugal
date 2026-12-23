@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Prof.ª Doutora Maria Helena Vaz de Carvalho Nazaré, Reitora da Universidade de
 
 Prof. Doutor António Manuel de Brito Ferrari Almeida, Vice-Reitor;
 
-Dra. Maria de Fátima Moreira Duarte, Administradora desta Universidade;
+Dra. [nome], Administradora desta Universidade;
 
-Mestre Fernando Ferreira Batista, Director dos Serviços de Gestão de Recursos Humanos e Financeiros.
+Mestre [nome], Director dos Serviços de Gestão de Recursos Humanos e Financeiros.
 
 12 de Janeiro de 2010. - O Presidente do Conselho de Curadores, Francisco Luís Murteira Nabo.
 

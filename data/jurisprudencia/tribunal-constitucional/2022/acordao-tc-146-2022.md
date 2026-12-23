@@ -191,7 +191,7 @@ Pelo que se requer a V. Ex.ªs a admissão do Recurso para o Tribunal Constituci
 
 «1. Nos presentes autos, a ora reclamante, A., veio apresentar reclamação (cfr. fls. 64-68 dos autos), para este Tribunal Constitucional, do despacho de não admissão do recurso de constitucionalidade, de 8 de novembro de 2021, proferido pela Ilustre Desembargadora Relatora do Tribunal da Relação de Évora (cfr. fls. 58-60 dos autos).
 
-2. A ora reclamante foi oportunamente condenada, em 1ª instância, pela prática de 1 crime de lenocínio, previsto e punido pelo artigo 169º, nºs 1 e 2, alíneas c) e d) do Código Penal, na pena de 4 anos de prisão efetiva e no pagamento de indemnização à vítima, Viviana Patrícia Demétrio Garcia, no valor de € 3.000.
+2. A ora reclamante foi oportunamente condenada, em 1ª instância, pela prática de 1 crime de lenocínio, previsto e punido pelo artigo 169º, nºs 1 e 2, alíneas c) e d) do Código Penal, na pena de 4 anos de prisão efetiva e no pagamento de indemnização à vítima, [nome], no valor de € 3.000.
 
 3. Inconformada, a arguido interpôs recurso deste Acórdão para o Tribunal da Relação de Évora.
 

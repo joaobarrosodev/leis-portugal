@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/960-1914-489534
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/960-1914-489534
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/19200/10131013.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:33:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 40268233824223708f5bba8e0d9d2556e12c8c43ee9dbea61f7c9b6f28fcca97
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:33:39Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 960
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/19200/10131013.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/19200/10131013.pdf)
+
+Atendendo ao que representou a Câmara Municipal do concelho de Bragança e tendo em vista o disposto no artigo 1.º do decreto com fôrça de lei de 28 de Novembro de 1907: hei por bem, sob proposta do Ministro da Justiça, decretar que seja declarado sem efeito o decreto de 30 de Setembro de 1912, pelo qual foi transferido dos respectivos juízes de paz para o. juiz de direito da co-marca de Bragança os jnlgamentos das contravenções e transgressões das posturas municipais do referido concelho.
+
+Dado nos Paços do Govêrno da República, e publicado em" 20 de Outubro de 1914.== Manuel de Arriaga = Eduardo Augusto de Sousa Monteiro.

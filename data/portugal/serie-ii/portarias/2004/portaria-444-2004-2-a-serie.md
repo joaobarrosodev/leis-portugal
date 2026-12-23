@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 444/2004 (2.ª série)
 
-Portaria n.º 444/2004 (2.ª série). - Considerando que em 29 de Novembro de 2002 cessou a comissão de serviço o licenciado Carlos Manuel Gomes Matos da Silva, técnico superior de 1.ª classe da carreira de engenheiro, à data a exercer o cargo de chefe de divisão, no quadro de pessoal da Direcção Regional de Agricultura de Trás-os-Montes, mantendo-se no entanto no exercício de funções dirigentes, em regime de gestão corrente, até 29 de Maio de 2003;
+Portaria n.º 444/2004 (2.ª série). - Considerando que em 29 de Novembro de 2002 cessou a comissão de serviço o licenciado [nome], técnico superior de 1.ª classe da carreira de engenheiro, à data a exercer o cargo de chefe de divisão, no quadro de pessoal da Direcção Regional de Agricultura de Trás-os-Montes, mantendo-se no entanto no exercício de funções dirigentes, em regime de gestão corrente, até 29 de Maio de 2003;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 4, 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 

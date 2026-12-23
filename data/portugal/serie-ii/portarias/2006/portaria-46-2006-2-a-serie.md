@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Capitão:
 
 Quadro de oficiais NAV:
 
-TEN NAV Q 111358-F, Paulo Alexandre Remédio da Silva Coutinho, BA 6.
+TEN NAV Q [número], [nome], BA 6.
 
 Quadro de oficiais TMMT:
 
-TEN TMMT Q 088272-A, Carlos Alberto Pereira Távora, GEAFA.
+TEN TMMT Q [número], [nome], GEAFA.
 
 Contam a antiguidade e os efeitos administrativos desde 2 de Outubro de 2005.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 135/2004. - Por deliberação do conselho de administração do Hospital de São Gonçalo, S. A., de 13 de Janeiro de 2004:
 
-Maria da Conceição Peixoto Soares e Maria da Graça Teixeira Pinheiro - nomeadas, precedendo concurso interno limitado de acesso, costureiras principais da carreira de operário qualificado do quadro de pessoal do Hospital de São Gonçalo, S. A. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome] - nomeadas, precedendo concurso interno limitado de acesso, costureiras principais da carreira de operário qualificado do quadro de pessoal do Hospital de São Gonçalo, S. A. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 14 de Janeiro de 2004. - O Presidente do Conselho de Administração, Carlos Alberto Vaz.

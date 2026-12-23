@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,29 +87,29 @@ validation:
 
 Portaria n.º 690/2006 (2.ª série). - Por portaria de 7 de Março de 2006 do GEN CEME, foram graduados ao posto de aspirante a oficial aluno, nos termos do artigo 69.º do EMFAR e do despacho n.º 66/CEME/01, de 14 de Março, os seguintes militares:
 
-1SAR TM 06866290, Sérgio Filipe Campos da Costa.
+1SAR TM [número], [nome].
 
-1SAR TM 04120391, Vítor Manuel Faria Fernandes.
+1SAR TM [número], [nome].
 
-1SAR SGE 11528990, Luís Manuel Almeida Saraiva.
+1SAR SGE [número], [nome].
 
-1SAR SMAT 08598692, Nuno Filipe da Silva Proença.
+1SAR SMAT [número], [nome].
 
-1SAR TM 03899592, Carlos Manuel Fernandes Martins.
+1SAR TM [número], [nome].
 
-1SAR SGE 04271992, Miguel Ângelo Costa Branco.
+1SAR SGE [número], [nome].
 
-1SAR CAV 04639693, Rui Manuel de Almeida Tomaz.
+1SAR CAV [número], [nome].
 
-1SAR SGE 20948191, Pedro Luís Peralta Amaro Delicado.
+1SAR SGE [número], [nome].
 
-1SAR TM 19854392, Fernando Manuel Figueiredo Correia.
+1SAR TM [número], [nome].
 
-1SAR CAV 01622792, Jorge Alexandre O Malheiro de Macedo.
+1SAR CAV [número], [nome] O Malheiro de Macedo.
 
-1SAR TRANS 39916691, Pedro Manuel Lourenço Fernandes.
+1SAR TRANS [número], [nome].
 
-1SAR SMAT 22734193, José Luís Matos Oliveira.
+1SAR SMAT [número], [nome].
 
 Contam a graduação no posto de aspirante a oficial aluno, desde 6 de Março de 2006, sem prejuízo do regime remuneratório mais favorável.
 

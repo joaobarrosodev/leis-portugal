@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:143720:por
 title: Decreto do Presidente da República n.º 4/85
 short_title: null
-summary: Extingue, por indulto, a pena acessória de expulsão do País aplicada a Marcelo Carlos de Almeida
+summary: Extingue, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 10 de Janeiro
 
 Ouvido o Governo, o Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-É extinta, por indulto, a pena acessória de expulsão do País aplicada a Marcelo Carlos de Almeida pelo Acórdão de 16 de Fevereiro de 1983 do Tribunal Colectivo da Comarca de Loures, proferido no processo n.º 83/82 da 1.º Secção do 1.º Juízo.
+É extinta, por indulto, a pena acessória de expulsão do País aplicada a [nome] pelo Acórdão de 16 de Fevereiro de 1983 do Tribunal Colectivo da Comarca de Loures, proferido no processo n.º [número] da 1.º Secção do 1.º Juízo.
 
 Assinado em 22 de Dezembro de 1984.
 

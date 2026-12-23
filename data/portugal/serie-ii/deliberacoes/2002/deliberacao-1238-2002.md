@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1238/2002. - Por deliberação da direcção de 10 de Julho de 2002:
 
-Américo Alberto Louro de Sousa, técnico de 1.ª classe, de nomeação definitiva, da carreira de técnico experimentador - transita para a categoria de técnico de informática do grau 1, nível 2, ficando integrado no escalão 1, índice 370, com efeitos a partir da data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 1.ª classe, de nomeação definitiva, da carreira de técnico experimentador - transita para a categoria de técnico de informática do grau 1, nível 2, ficando integrado no escalão 1, índice 370, com efeitos a partir da data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Julho de 2002. - Pela Direcção, o Presidente, José Manuel Catarino.

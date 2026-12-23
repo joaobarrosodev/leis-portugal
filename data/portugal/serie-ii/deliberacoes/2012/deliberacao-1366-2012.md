@@ -4,8 +4,8 @@ id: pt:dre:1520831:por
 title: Deliberação n.º 1366/2012
 short_title: null
 summary: Procedimento concursal comum para preenchimento de 91 postos de trabalho de assistente técnico, da carreira de assistente
-  técnico, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Paula Maria da Silva Barros Lopes
-  na categoria de assistente técnico da carreira de assistente técnico, do mapa de pessoal do ACES Baixo Vouga II
+  técnico, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de assistente
+  técnico da carreira de assistente técnico, do mapa de pessoal do ACES Baixo Vouga II
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, IP de 10 de maio de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 91 postos de trabalho de Assistente Técnico, da carreira de Assistente Técnico, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com Paula Maria da Silva Barros Lopes na categoria de Assistente Técnico da carreira de Assistente Técnico, do mapa de pessoal do ACES Baixo Vouga II da Administração Regional do Centro, I, correspondente à posição(ões) remuneratória(s) 4.ª/5.ª, nível(eis) remuneratório(s) 9/10, da tabela remuneratória única da carreira de Assistente Técnico, a que corresponde a remuneração de 923,42 (euro) com efeitos a 1 de junho de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 91 postos de trabalho de Assistente Técnico, da carreira de Assistente Técnico, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de Assistente Técnico da carreira de Assistente Técnico, do mapa de pessoal do ACES Baixo Vouga II da Administração Regional do Centro, I, correspondente à posição(ões) remuneratória(s) 4.ª/5.ª, nível(eis) remuneratório(s) 9/10, da tabela remuneratória única da carreira de Assistente Técnico, a que corresponde a remuneração de 923,42 (euro) com efeitos a 1 de junho de 2012.
 
 27 de setembro de 2012. - O Presidente do Conselho Diretivo da ARSC, I. P., Dr. José Manuel Azenha Tereso.
 

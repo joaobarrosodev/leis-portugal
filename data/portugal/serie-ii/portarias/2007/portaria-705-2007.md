@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,23 +102,23 @@ Quadro de oficiais PILAV:
 
 Coronel:
 
-CORG PILAV ADCN 049877-H, Mário Rui Aguiar dos Santos - CDNATO.
+[nome] [número], [nome] - CDNATO.
 
-TCOR PILAV ADCN 049885-J, Eurico Fernando Justino Craveiro PR.
+TCOR PILAV ADCN [número], [nome].
 
-TCOR PILAV ADCN 049894-H, Alexandre Paulo Menezes Figueiredo - HQ SACT.
+TCOR PILAV ADCN [número], [nome] - HQ SACT.
 
-TCOR PILAV ADCN 043537-G, José Augusto de Barros Ferreira IMS.
+TCOR PILAV ADCN [número], [nome].
 
-TCOR PILAV ADCN 049895-F, Rui Manuel Pires de Brito Elvas - RPPUE.
+TCOR PILAV ADCN [número], [nome] - RPPUE.
 
-TCOR PILAV ADCN 048213-H, Vítor César Soares Vieira SHAPE-M.
+TCOR PILAV ADCN [número], [nome].
 
-TCOR PILAV ADCN 038685-F, Jorge Esteves Pereira Nunes dos Santos - ADBRASIL.
+TCOR PILAV ADCN [número], [nome] - ADBRASIL.
 
-TCOR PILAV Q 042240-B, José Carlos Turíbio Sameiro - COFA.
+TCOR PILAV Q [número], [nome] - COFA.
 
-Os primeiros sete oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o oitavo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV 035165-C, António Manuel Barbas Fernandes, verificada em 1 de Junho de 2007.
+Os primeiros sete oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o oitavo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV [número], [nome], verificada em 1 de Junho de 2007.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Junho de 2007.
 

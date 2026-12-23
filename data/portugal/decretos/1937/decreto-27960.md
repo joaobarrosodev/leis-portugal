@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:427987:por
 title: Decreto n.º 27960
 short_title: null
-summary: Abre um crédito destinado ao pagamento de indemnização por prejuízos morais e materiais a Joaquim Lopes Novo, fixada
-  por sentenças do tribunal da comarca de Pombal
+summary: Abre um crédito destinado ao pagamento de indemnização por prejuízos morais e materiais a [nome], fixada por sentenças
+  do tribunal da comarca de Pombal
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

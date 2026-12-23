@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ validation:
 
 # Edital n.º 119/2006 (2.ª série) - AP
 
-Edital n.º 119/2006 (2.ª série) - AP. - Após discussão pública, em cumprimento do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e no seguimento da proposta da Câmara Municipal, nos termos da alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, foi aprovado em sessão ordinária da Assembleia Municipal, de 30 de Setembro de 2005, o Regulamento do Recupera Vinhais - Programa Municipal de Apoio e Incentivo à Recuperação e Reabilitação de Edifícios do Concelho de Vinhais, que entra em vigor 15 dias após a sua publicação.
+Edital n.º 119/2006 (2.ª série) - AP. - Após discussão pública, em cumprimento do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e no seguimento da proposta da Câmara Municipal, nos termos da alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, foi aprovado em sessão ordinária da Assembleia Municipal, de 30 de Setembro de 2005, o Regulamento do [nome] - Programa Municipal de Apoio e Incentivo à Recuperação e Reabilitação de Edifícios do Concelho de Vinhais, que entra em vigor 15 dias após a sua publicação.
 
 11 de Novembro de 2005. - O Presidente da Câmara, Américo Jaime Afonso Pereira.
 
 ## ANEXO
 
-Regulamento do Recupera Vinhais - Programa Municipal de Apoio e Incentivo à Recuperação e Reabilitação de Edifícios do Concelho de Vinhais.
+Regulamento do [nome] - Programa Municipal de Apoio e Incentivo à Recuperação e Reabilitação de Edifícios do Concelho de Vinhais.
 
 Preâmbulo
 
@@ -110,11 +112,11 @@ A identificação dos sítios e das pessoas passa pela preservação e construç
 
 Parte deste património construído apresenta patologias várias e avançado estado de degradação. Cumpre aos seus proprietários zelar pela sua requalificação, de modo a renovar as suas potencialidades habitacionais, acrescendo-lhe nível de conforto compatível com o habitar contemporâneo. A renovação urbana passa pela recuperação do construído, bem como dos níveis de sociabilidade que lhe são associados.
 
-É, pois, intuito da Câmara Municipal de Vinhais incentivar os particulares, associando-se a eles, numa atitude que considera verdadeiramente pedagógica. O Recupera Vinhais - Programa Municipal de Apoio e Incentivo à Recuperação e Reabilitação de Edifícios do Concelho de Vinhais pretende ser um complemento à iniciativa privada e a outros programas de apoio, de nível nacional, existentes e outros que venham a perfilar-se.
+É, pois, intuito da Câmara Municipal de Vinhais incentivar os particulares, associando-se a eles, numa atitude que considera verdadeiramente pedagógica. O [nome] - Programa Municipal de Apoio e Incentivo à Recuperação e Reabilitação de Edifícios do Concelho de Vinhais pretende ser um complemento à iniciativa privada e a outros programas de apoio, de nível nacional, existentes e outros que venham a perfilar-se.
 
 Não obstante a importância dos problemas sociais e económicos, geralmente associados à degradação física dos edifícios, não é no âmbito deste Programa que se pretende encontrar um equilíbrio social, pelo menos de forma directa. Existem programas nacionais com esse carácter. Trata-se de uma aposta clara na harmonia do crescimento do(s) conjunto(s) urbano(s), memória colectiva e móbil da reestruturação, planeada, do concelho de Vinhais. O potencial turístico do concelho é evidente, dadas as suas características naturais e construídas. Zelar pela estética dos edifícios de relevância arquitectónica, urbana, cultural e simbólica é, indubitavelmente, uma responsabilidade de todos, que a todos beneficiará.
 
-O Recupera Vinhais representa, assim, o empenho directo e o esforço da Câmara Municipal de Vinhais na recuperação do património do seu concelho, e uma campanha de sensibilização e motivação para esta tarefa de interesse da comunidade.
+O [nome] representa, assim, o empenho directo e o esforço da Câmara Municipal de Vinhais na recuperação do património do seu concelho, e uma campanha de sensibilização e motivação para esta tarefa de interesse da comunidade.
 
 Assim, para efeitos do disposto no n.º 8 do artigo 112.º da Constituição da República Portuguesa e com fundamento no artigo 241.º do mesmo diploma e nos artigos 13.º, n.º 1, alínea i), e 24.º, alínea c), da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, e dos artigos 53.º, n.º 2, alínea a), e 64.º, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, sob proposta da Câmara Municipal, a Assembleia Municipal de Vinhais, em sessão, aprovou o seguinte Regulamento:
 
@@ -122,11 +124,11 @@ Assim, para efeitos do disposto no n.º 8 do artigo 112.º da Constituição da 
 
 ###### Artigo 1.º — Objecto
 
-O presente Regulamento define o regime a que obedece a concessão de apoios técnicos e financeiros, enquanto medida de incentivo à recuperação e reabilitação de edifícios com valor arquitectónico, urbano, cultural e social, promovida pela Câmara Municipal de Vinhais, designado por Recupera Vinhais.
+O presente Regulamento define o regime a que obedece a concessão de apoios técnicos e financeiros, enquanto medida de incentivo à recuperação e reabilitação de edifícios com valor arquitectónico, urbano, cultural e social, promovida pela Câmara Municipal de Vinhais, designado por [nome].
 
 ###### Artigo 2.º — Área de intervenção
 
-O Recupera Vinhais aplica-se a todo o concelho de Vinhais, com as seguintes especificidades:
+O [nome] aplica-se a todo o concelho de Vinhais, com as seguintes especificidades:
 
 a) No centro histórico de Vinhais (Castelo de Vinhais e respectiva zona de protecção), os edifícios que melhor poderão beneficiar do presente Programa serão identificados em planta do centro histórico e fichas de levantamento existentes;
 
@@ -136,7 +138,7 @@ c) No resto do concelho, os edifícios que poderão beneficiar do presente Progr
 
 ###### Artigo 3.º — Destinatários
 
-São destinatários do Recupera Vinhais:
+São destinatários do [nome]:
 
 a) Proprietários;
 
@@ -146,13 +148,13 @@ c) Administrações de condomínio, legalmente constituídas, para obras no exte
 
 ###### Artigo 4.º — Âmbito
 
-1 - Apenas poderão ser alvo de apoio do Recupera Vinhais os edifícios com fins exclusivamente habitacionais, a não ser que se trate de edifícios mistos (por exemplo, rés-do-chão com comércio e restantes pisos com habitação) e as obras a candidatar não contemplem os espaços comerciais, à excepção das fachadas, quando consideradas na globalidade do edifício.
+1 - Apenas poderão ser alvo de apoio do [nome] os edifícios com fins exclusivamente habitacionais, a não ser que se trate de edifícios mistos (por exemplo, rés-do-chão com comércio e restantes pisos com habitação) e as obras a candidatar não contemplem os espaços comerciais, à excepção das fachadas, quando consideradas na globalidade do edifício.
 
 2 - Só poderão beneficiar do presente Programa os edifícios com licença de construção e licença de utilização, quando exigível no momento da construção.
 
-3 - No caso de edifícios que não tenham licença de construção e ou licença de utilização, só poderão beneficiar do Recupera Vinhais os edifícios que, sujeitos às obras em causa a candidatar, possam reunir condições para a atribuição das referidas licenças.
+3 - No caso de edifícios que não tenham licença de construção e ou licença de utilização, só poderão beneficiar do [nome] os edifícios que, sujeitos às obras em causa a candidatar, possam reunir condições para a atribuição das referidas licenças.
 
-4 - A determinação dos edifícios passíveis de beneficiar do Recupera Vinhais far-se-á caso a caso, nos termos do processo estipulado no capítulo III ("Procedimento") do presente Regulamento.
+4 - A determinação dos edifícios passíveis de beneficiar do [nome] far-se-á caso a caso, nos termos do processo estipulado no capítulo III ("Procedimento") do presente Regulamento.
 
 ### CAPÍTULO II — Apoios
 
@@ -160,11 +162,11 @@ c) Administrações de condomínio, legalmente constituídas, para obras no exte
 
 1 - Os apoios previstos no presente Regulamento são concedidos pela Câmara Municipal de Vinhais e têm carácter de complementaridade ao autofinanciamento.
 
-2 - É condição de atribuição dos apoios no âmbito do Recupera Vinhais a apresentação de consulta e candidatura, nos termos do presente Regulamento, à Câmara Municipal de Vinhais e respectiva aprovação por parte desta.
+2 - É condição de atribuição dos apoios no âmbito do [nome] a apresentação de consulta e candidatura, nos termos do presente Regulamento, à Câmara Municipal de Vinhais e respectiva aprovação por parte desta.
 
 ###### Artigo 6.º — Intervenções elegíveis (comparticipáveis)
 
-1 - As intervenções elegíveis para efeitos do Recupera Vinhais são as discriminadas no anexo I - Quadro.
+1 - As intervenções elegíveis para efeitos do [nome] são as discriminadas no anexo I - Quadro.
 
 2 - Em caso algum serão financiadas:
 
@@ -200,7 +202,7 @@ d) Dar parecer no âmbito da fase da consulta e da fase da candidatura;
 
 e) A correcção da listagem de obras e do orçamento apresentado na candidatura;
 
-f) Fiscalizar e controlar as intervenções levadas a efeito no âmbito do Recupera Vinhais;
+f) Fiscalizar e controlar as intervenções levadas a efeito no âmbito do [nome];
 
 g) A verificação da conclusão física e financeira da obra;
 
@@ -228,7 +230,7 @@ j) Solicitar informações ou esclarecimentos, em qualquer fase do procedimento.
 
 ###### Artigo 9.º — Fases
 
-O procedimento do Recupera Vinhais divide-se nas duas seguintes fases:
+O procedimento do [nome] divide-se nas duas seguintes fases:
 
 a) A primeira fase consiste numa consulta, feita à Câmara Municipal de Vinhais, por parte do(s) interessado(s), nos termos do disposto na secção I do presente capítulo;
 
@@ -304,7 +306,7 @@ k) Indicação do adjudicatário (empreiteiro) das obras;
 
 l) Descrição dos materiais a utilizar;
 
-m) Declaração de autorização de uso de informação gráfica e escrita, respeitante à obra de recuperação e reabilitação pela Câmara Municipal de Vinhais, com fins exclusivamente pedagógicos e informativos, inerentes ao Recupera Vinhais;
+m) Declaração de autorização de uso de informação gráfica e escrita, respeitante à obra de recuperação e reabilitação pela Câmara Municipal de Vinhais, com fins exclusivamente pedagógicos e informativos, inerentes ao [nome];
 
 n) Declaração de compromisso do início e termo da obra conforme o disposto no artigo 17.º do presente Regulamento.
 
@@ -376,7 +378,7 @@ a) 90 dias a contar da data do conhecimento da aprovação da candidatura; ou b)
 
 3 - Os prazos mencionados nos números anteriores apenas poderão ser ultrapassados em casos excepcionais, após exposição dirigida ao presidente da Câmara Municipal de Vinhais, na qual os interessados apresentam as razões pelo incumprimento dos prazos estipulados, e desde que, ouvida a CATE, aquele considere que os motivos apresentados são justificáveis, estabelecendo, assim, novos prazos. Esta situação apenas poderá ocorrer uma única vez.
 
-4 - Caso os prazos mencionados nos n.os 1 e 2 do presente artigo sejam ultrapassados, sem que se tenha verificado a circunstância do número anterior, o candidato perderá o direito ao subsídio, devendo entregar todos os valores entretanto recebidos ao abrigo do Recupera Vinhais.
+4 - Caso os prazos mencionados nos n.os 1 e 2 do presente artigo sejam ultrapassados, sem que se tenha verificado a circunstância do número anterior, o candidato perderá o direito ao subsídio, devendo entregar todos os valores entretanto recebidos ao abrigo do [nome].
 
 ### CAPÍTULO IV — Financiamento
 
@@ -394,13 +396,13 @@ b) Os restantes 50% do incentivo, após a verificação da conclusão física e 
 
 ###### Artigo 19.º — Modo de distribuição dos apoios financeiros
 
-O valor anual, previsto para a concretização do Recupera Vinhais, será distribuído do seguinte modo: primeiro, será atribuído à candidatura classificada em 1.º lugar, nos termos do artigo 15.º do presente Regulamento; em seguida, à classificação em 2.º lugar, e assim sucessivamente, até se esgotar o referido valor.
+O valor anual, previsto para a concretização do [nome], será distribuído do seguinte modo: primeiro, será atribuído à candidatura classificada em 1.º lugar, nos termos do artigo 15.º do presente Regulamento; em seguida, à classificação em 2.º lugar, e assim sucessivamente, até se esgotar o referido valor.
 
 ###### Artigo 20.º — Outros benefícios
 
-1 - Ficam isentos do pagamento de taxas municipais, relativas ao licenciamento de obras, os interessados cujos projectos de obras tenham sido aprovados no âmbito do Recupera Vinhais.
+1 - Ficam isentos do pagamento de taxas municipais, relativas ao licenciamento de obras, os interessados cujos projectos de obras tenham sido aprovados no âmbito do [nome].
 
-2 - Os processos de candidatura aprovados mas que não tenham recebido o apoio financeiro do Recupera Vinhais, por se ter esgotado o valor previsto pela Câmara Municipal de Vinhais, no orçamento para o ano da respectiva candidatura, beneficiarão da isenção da taxa correspondente ao licenciamento da obra, caso os interessados procedam, a suas próprias expensas e independentemente do apoio deste Programa, à execução das obras no prazo de um ano a contar da apresentação da respectiva candidatura.
+2 - Os processos de candidatura aprovados mas que não tenham recebido o apoio financeiro do [nome], por se ter esgotado o valor previsto pela Câmara Municipal de Vinhais, no orçamento para o ano da respectiva candidatura, beneficiarão da isenção da taxa correspondente ao licenciamento da obra, caso os interessados procedam, a suas próprias expensas e independentemente do apoio deste Programa, à execução das obras no prazo de um ano a contar da apresentação da respectiva candidatura.
 
 Caso venha a comprovar-se que a obra não foi realizada de acordo com o projecto aprovado, o valor correspondente à taxa inicialmente isentada terá de ser pago à Câmara Municipal de Vinhais e demais sanções previstas na lei geral.
 
@@ -442,25 +444,25 @@ Os prazos, previstos no presente Regulamento, não se suspendem aos sábados, do
 
 ###### Artigo 25.º — Publicidade
 
-As intervenções que beneficiem da contribuição financeira do Recupera Vinhais estão obrigadas a publicitar, em local visível, o apoio, com placa, cujo modelo será fornecido pela Câmara Municipal de Vinhais.
+As intervenções que beneficiem da contribuição financeira do [nome] estão obrigadas a publicitar, em local visível, o apoio, com placa, cujo modelo será fornecido pela Câmara Municipal de Vinhais.
 
 ###### Artigo 26.º — Candidaturas de anos anteriores
 
-1 - Os processos de candidatura aprovados mas que não tenham recebido apoio financeiro, por se ter, entretanto, esgotado o orçamento previsto para o Recupera Vinhais, passarão para o ano seguinte, sujeitando-se a nova apreciação e classificação, nos termos do previsto no presente Regulamento.
+1 - Os processos de candidatura aprovados mas que não tenham recebido apoio financeiro, por se ter, entretanto, esgotado o orçamento previsto para o [nome], passarão para o ano seguinte, sujeitando-se a nova apreciação e classificação, nos termos do previsto no presente Regulamento.
 
 2 - Para efeitos do disposto no número anterior, deverão os interessados manifestar o seu interesse na nova candidatura, corrigindo os elementos ou entregando os documentos que, pelo decurso do prazo, tenham perdido a sua validade.
 
 ###### Artigo 27.º — Meios financeiros
 
-1 - A Câmara Municipal de Vinhais inscreverá anualmente no seu orçamento e plano de actividades os meios financeiros destinados à concretização do Recupera Vinhais.
+1 - A Câmara Municipal de Vinhais inscreverá anualmente no seu orçamento e plano de actividades os meios financeiros destinados à concretização do [nome].
 
 2 - O valor limite referido no n.º 3 do artigo 8.º será anualmente revisto, no momento referido no número anterior, em função do valor global previsto para esse ano, não podendo, nunca, ser inferior ao estabelecido neste Regulamento.
 
 ###### Artigo 28.º — Outros apoios
 
-1 - Os apoios concedidos ao abrigo do Recupera Vinhais podem ser cumulados com outros subsídios, apoios, financiamentos ou comparticipações.
+1 - Os apoios concedidos ao abrigo do [nome] podem ser cumulados com outros subsídios, apoios, financiamentos ou comparticipações.
 
-2 - A um mesmo fogo não pode ser aprovada mais de uma candidatura, no âmbito do Recupera Vinhais, no prazo de oito anos.
+2 - A um mesmo fogo não pode ser aprovada mais de uma candidatura, no âmbito do [nome], no prazo de oito anos.
 
 ###### Artigo 29.º — Competências
 

@@ -110,7 +110,7 @@ I – Relatório.
 
 8. Tais cartas vieram a ser devolvidas ao tribunal com anotação do carteiro de que, por as dimensões das cartas serem superiores ao receptáculo, tinha sido deixado aviso em 16/10/03 para o Destinatário proceder ao levantamento na Estação. [...]
 
-13. Com o requerimento referido em 9. [arguição de nulidades] o ora Agravante juntou procuração, datada de 15/9/05, em que se identifica como “residente no Bairro das Teixugueiras, Bloco …, concelho de Vizela (4815-543)”. […]
+13. Com o requerimento referido em 9. [arguição de nulidades] o ora Agravante juntou procuração, datada de 15/9/05, em que se identifica como “residente no [morada])”. […]
 
 III — O Direito:
 

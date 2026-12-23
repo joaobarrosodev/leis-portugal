@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Entende-se por:
 
 2 - Registo do utilizador - Processo de adesão ao serviço BOB, com a emissão subsequente do cartão BOB, nos locais e meios disponibilizados para o efeito, e que se materializa com a celebração do contrato entre o utilizador e Município de Oliveira do Bairro (seguidamente apenas identificado pelo acrónimo MOB), de acordo com o presente regulamento e demais legislação em vigor aplicável.
 
-3 - Cartão BOB - Cartão de utilizador emitido pelo MOB com a adesão ao serviço.
+3 - [nome] - Cartão de utilizador emitido pelo MOB com a adesão ao serviço.
 
 4 - Utilizador - Toda a pessoa singular, com idade igual ou superior a 18 anos, ou, no caso de serem menores de idade, mediante a apresentação do termo de responsabilidade (devidamente assinado por quem exerce o poder paternal) e que pode ser classificado em dois tipos:
 
@@ -370,7 +372,7 @@ b) Sítio da internet: www.cm-olb.pt/bob;
 
 c) Endereço de correspondência: Município de Oliveira do Bairro, Praça do Município, 3770-851 Oliveira do Bairro;
 
-d) Telefone n.º: (+351) 234 732 100.
+d) Telefone n.º: (+351) [número].
 
 ###### Artigo 14.º — Fiscalização
 

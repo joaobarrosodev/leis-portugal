@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -248,7 +250,7 @@ e) questões relacionadas com a proteção civil.
 
 ## Título de acesso
 
-No regime de rotatividade, o utilizador retira o título de acesso ao estacionamento na máquina de entrada do parque, no acesso existente na confluência entre as ruas 5 de Outubro e Serpa Pinto.
+No regime de rotatividade, o utilizador retira o título de acesso ao estacionamento na máquina de entrada do parque, no acesso existente na confluência entre as ruas 5 de Outubro e [nome].
 
 ###### Artigo 12.º — Perda ou extravio do título de acesso
 
@@ -454,7 +456,7 @@ Fica sujeito a limitação de tempo e ao pagamento de uma taxa, o estacionamento
 
 a) Rua Batalhoz, até ao cruzamento com a rua de Rio Maior;
 
-b) Rua Luís de Camões, até ao cruzamento com a rua Manuel Gomes da Silva;
+b) Rua Luís de Camões, até ao cruzamento com a rua [nome];
 
 c) Praça 15 de Dezembro, estacionamento junto ao edifício da câmara municipal;
 

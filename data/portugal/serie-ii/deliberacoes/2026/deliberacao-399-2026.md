@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1080170150:por
 title: Deliberação n.º 399/2026
 short_title: null
-summary: Ratificação dos atos de gestão do vice-presidente José Manuel Pereira Alho.
+summary: Ratificação dos atos de gestão do vice-presidente [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 399/2026
 
-O Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., em sua reunião ordinária datada de 18 de março de 2026, tendo presente o momento de transição de pastas decorrente do ato de designação dos Vice-Presidentes deste Instituto e sua entrada em funções, tal como resultou da Resolução do Conselho de Ministros do dia 27 de fevereiro de 2026, e considerando a necessidade de se operarem, do ponto de vista técnico a validação das credenciais nas plataformas em uso no domínio ambiental, do novo Vice-Presidente designado para a área do Ambiente, ratifica os atos de gestão praticados pelo Vice-Presidente José Manuel Pereira Alho, no período temporal que medeia entre os dias 2 e 9 de março de 2026, nos processos administrativos que tramitam na Unidade de Ambiente, Conservação da Natureza e Biodiversidade.
+O Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., em sua reunião ordinária datada de 18 de março de 2026, tendo presente o momento de transição de pastas decorrente do ato de designação dos Vice-Presidentes deste Instituto e sua entrada em funções, tal como resultou da Resolução do Conselho de Ministros do dia 27 de fevereiro de 2026, e considerando a necessidade de se operarem, do ponto de vista técnico a validação das credenciais nas plataformas em uso no domínio ambiental, do novo Vice-Presidente designado para a área do Ambiente, ratifica os atos de gestão praticados pelo Vice-Presidente [nome], no período temporal que medeia entre os dias 2 e 9 de março de 2026, nos processos administrativos que tramitam na Unidade de Ambiente, Conservação da Natureza e Biodiversidade.
 
 19 de março de 2026. - A Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., Teresa Almeida.
 

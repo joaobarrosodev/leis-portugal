@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 1424/2001 (2.ª série). - Por portaria de 20 de Julho de 2001 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugados com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o seguinte oficial:
 
-MAJ ART (REF) (31159752) Orlando Ventura Mendonça.
+MAJ ART (REF) ([número]) [nome].
 
 Com a aplicação da citada lei, compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -109,7 +111,7 @@ Tenente-coronel, com a antiguidade de 1 de Outubro de 1976;
 
 Coronel, com a antiguidade de 30 de Setembro de 1981.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de artilharia (51370311) Rodolfo António Cabrita Bacelar de Begonha e à direita do coronel de artilharia (51186711) José Augusto Barroso da Silva.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de artilharia ([número]) [nome] e à direita do coronel de artilharia ([número]) [nome].
 
 Considerando a antiguidade no posto de coronel (30 de Setembro de 1981) e a data em que foi desligado do serviço (1 de Outubro de 1985), tem direito à remuneração pelo seu posto com 4+AC (diuturnidades). Os efeitos financeiros da presente correcção produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 2013, ingressar no Quadro Permanente da Arma de Engenharia no posto de tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Alferes aluno, 00730506, Alberto José Correia dos Santos - 14,62
+Alferes aluno, [número], [nome] - 14,62
 
-Alferes aluno, 16644506, Mário Jorge Moreira Vicente - 14,48
+Alferes aluno, [número], [nome] - 14,48
 
-Alferes aluno, 05337905, Tomas Santos Damião - 14,04
+Alferes aluno, [número], [nome] - 14,04
 
-Alferes aluno, 05790604, André Henrique Patrício Botica - 12,72
+Alferes aluno, [número], [nome] - 12,72
 
 Contam a antiguidade no posto de Alferes desde 01 de outubro de 2011.
 

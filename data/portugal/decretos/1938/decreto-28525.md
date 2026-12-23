@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28525-1938-230146
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28525-1938-230146
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/06200/05740574.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:41:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 48a499b23681c09b0255dad4eab2650fa7899712b2ee2c98e26850e6f8aa01b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:41:35Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28525
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06200/05740574.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06200/05740574.pdf)
+
+Considerando que pelo § único do artigo 1.º do decreto-lei n.º 20:618, de 4 de Dezembro de 1931, foi mandada reservar para a construção de casas para 0 pessoal das linhas férreas do Estado a quantia de 7:500.000$ do empréstimo de 100:000.000$ para melhoramentos nas referidas linhas, autorizado pelo citado diploma;
+
+Considerando que de conta da citada verba foram despendidas as seguintes quantias: .
+
+Ano econômico de 1933-1934, ........ TÍ9.874$29 Ano económico de 1934-1935. . . ..... 3:855.261$90 Ano económico de 1936... . . ... cc... 2:490.485$90 Ano econômico de 1937 ....ccco... 387.878$42
+
+7:253.500$51 Saldo . cc... 246.499$49
+
+7:500.000$00 Considerando que importa inscrever no actual orçamento o saldo existente, a fim de ter a devida aplicação;
+
+Com fundamento no artigo 2.º do decreto n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo; .
+
+Usando. da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º No capitulo 8.º e n.º 3) do artigo 49.º do orçamento do Ministério das Obras Públicas e Comunicações em vigor para o corrente ano económico é inscrita a quantia de 246.499$49, onde constituirá a alínea d), sob a rubrica «Construção de casas para o pessoal dos Caminhos de Ferro do Estado», nos termos dos decretos n.ºº 20:618, de 4 de Dezembro de 1931, e 22:776, de 29 de Junho de 1933. -
+
+Art. 2.º No orçamento das receitas do Estado é inscrita igual importância no capítulo 9.º, artigo 241.º-B, sob a rubrica «Produto do empréstimo» e sub-rubrica «Obras e melhoramentos nas linhas férreas do Estado».
+
+ste crédito foi registado na Direeção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como precéitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Março de 1938. — António Óscar DE Fragoso CARMONA — Ántómio de Oliveira Salazar — Mário Pais de Sousa —' Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carnero Pacheco—dJoão Pinto da Costa Leite — Rafael da Silva Neves Duque.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1891/2003. - Por deliberação do conselho de administração da Unidade Local de Saúde de Matosinhos, S. A., de 19 de Novembro de 2003:
 
-Maria da Nazaré Amado de Lima Bessa e Maria da Conceição Veiga Guimarães, enfermeiras especialistas em enfermagem de saúde materna e obstétrica desta instituição - autorizadas a acumular funções a partir de 10 e de 13 de Outubro de 2003, respectivamente. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiras especialistas em enfermagem de saúde materna e obstétrica desta instituição - autorizadas a acumular funções a partir de 10 e de 13 de Outubro de 2003, respectivamente. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 26 de Novembro de 2003. - A Administradora, Cristina Fiuza Branco.

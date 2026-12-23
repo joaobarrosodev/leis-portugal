@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31466-1941-358696
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31466-1941-358696
+  content_url: https://files.diariodarepublica.pt/1s/1941/08/18900/07540754.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8f70305031f965a09080a406925a72963539a358c8803ff80815e83c82645adf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:02Z'
+  checked_at: '2026-12-23T14:48:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31466
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/08/18900/07540754.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/08/18900/07540754.pdf)
+
+Considerando que, por despacho do Cónselho de Ministros, foi aprovada a proposta do Instituto Português de Combustíveis para a realização, por empreitadas, de trabalhos de sondagens geológicas para reconhecimento do jazigo carbonífero do Moinho da Ordem ;
+
+Considerando que a execução dêstes trabalhos poderá abranger o any económico de 1942;
+
+Considerando que há necessidade de executar os referidos trabalhos e autorizar a entidade competente a celebrar os contratos necessários;
+
+Tendo em vista o disposto no § único do artigo 4º do decreto lei n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno. decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o Instituto Português de Combustíveis a celebrar contrato com a Socióté Anonyme Belge d'Entreprise de Forage et de Fonçage Foraky para a execução de uma empreitada do sondagens geológicas na concessão mineira do Moinho da Ordem até à quantia de 750.75085.
+
+Art. 2.º Não poderá porém o Instituto Português de Combustíveis despender com esta empreitada no ano dr 1941 quantia superior a 200.000$, pagando-so em 1942 o saldo que se verificar para complemento da empreitada.
+
+Publique-se e cumpra-se como nôle se contém.
+
+Paços do Govêrno da República, 15 de Agosto de 1941. — AxtÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite —-Rafael da Silva Neves Duque.

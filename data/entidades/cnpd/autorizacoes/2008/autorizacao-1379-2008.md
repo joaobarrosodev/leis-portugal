@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5601
 title: Autorização da CNPD n.º 1379/2008
 short_title: null
-summary: ANTÓNIO JOSÉ FREITAS DOS SANTOS — Investigação Científica sobre "Afecto Positivo e o Desenvolvimento Sócie Emocional
-  da Criança"
+summary: '[nome] — Investigação Científica sobre "Afecto Positivo e o Desenvolvimento Sócie Emocional da Criança"'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO JOSÉ FREITAS DOS SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 4388/2008
-AUTORIZAÇÃON° 1379/08 1 - António José Freitas dos Santos, professor associado, investigador principal
+AUTORIZAÇÃON° 1379/08 1 [nome], professor associado, investigador principal
 UIPCDE do Instituto Superior de Psicologia Aplicada, vem notificar à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de obter dados desenvolvimentais que podem documentar (ou não) os resultados respeitantes às relações preditivas entre a expressividade afectiva e o comportamento adaptativo, personalidade, sucesso social e académico no período pré-escolar, e os domínios da saúde que têm sido referidos para adultos.
 O estudo está inserido num projecto de investigação denominado "Afecto Positivo e o
@@ -109,7 +108,7 @@ O fundamento de legitimidade será o consentimento expresso e escrito dos pais o
 A declaração de consentimento deverá ser guardada pelo responsável pelo projecto de investigação.
 As medidas de segurança adoptadas parecem ajustadas e é garantida a confidencialidade dos resultados do estudo.
 3 - Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.°1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: António José Freitas dos Santos
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 
 COMISSAO NACIONAL
@@ -133,7 +132,7 @@ Eduardo Campos bellope
 Ana Roque
 Carlos Campos Lobo
 Recent
-Helena Delgado António (relatora)
+Helena Delgado [nome] (relatora)
 Vasco Almeida sas talves
 Luís Lingnau Silveira (Presidente)
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

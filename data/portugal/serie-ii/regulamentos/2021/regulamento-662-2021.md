@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -436,7 +438,7 @@ Aprovado na reunião do executivo da União das Freguesias de Viana do Castelo (
 
 28 de junho de 2021. - O Presidente da União das Freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela, José António Gonçalves Ramos.
 
-Freguesia de Santa Maria Maior e Monserrate e Meadela
+Freguesia de Santa Maria Maior e [nome]
 
 ## ANEXO I — Tabela de taxas - Ano 2021
 

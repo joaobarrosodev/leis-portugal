@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Quadros de oficiais ENGAER:
 
 ALF GRAD em TEN:
 
-TENG ENGAER (125345-L) Joana Luís Torres da Rocha - AFA.
+TENG ENGAER ([número]) [nome] - AFA.
 
-TENG ENGAER (125660-C) Bruno Sertório Dias Marado - DMA.
+TENG ENGAER ([número]) [nome] - DMA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2000.
 

@@ -58,7 +58,7 @@ class HttpClient:
                 if attempt == self.max_retries:
                     raise FetchError(f"Falha de acesso a {url}: {exc}") from exc
             else:
-                retryable = response.status_code >= 500 or response.status_code in (202, 429)
+                retryable = response.status_code >= 500 or response.status_code in {202, 429}
                 if not retryable:
                     if response.status_code != 200:
                         raise FetchError(f"HTTP {response.status_code} para {url}")

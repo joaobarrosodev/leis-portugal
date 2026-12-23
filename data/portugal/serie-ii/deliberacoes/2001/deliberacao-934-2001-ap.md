@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 934/2001 - AP. - Por deliberação do conselho de administração de 30 de Março de 2001:
 
-Balbina Amélia Pinto Nunes de Freitas, assessora de farmácia - promovida, precedendo concurso, a assessora superior, índice 195. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assessora de farmácia - promovida, precedendo concurso, a assessora superior, índice 195. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Abril de 2001. - A Administradora-Delegada, Maria de Lourdes Caixaria Bastos.

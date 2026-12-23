@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 436/2002
 
-Deliberação n.º 436/2002. - A firma Merk Genéricos - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Cefaclor Merck, cápsula dura - 500 mg, concedida em 3 de Setembro de 1981, consubstanciada na autorização com os registos n.os 9534917, 9534941 e 9534958.
+Deliberação n.º 436/2002. - A firma Merk Genéricos - Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], cápsula dura - 500 mg, concedida em 3 de Setembro de 1981, consubstanciada na autorização com os registos n.os [número], 9534941 e 9534958.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Cefaclor Merck, cápsula dura - 500 mg, nas apresentações de blister - 16 unidades, blister - 32 unidades e blister - 100 unidades.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], cápsula dura - 500 mg, nas apresentações de blister - 16 unidades, blister - 32 unidades e blister - 100 unidades.
 
-Assim, a pedido da sociedade Merk Genéricos - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Cefaclor Merck, cápsula dura - 500 mg, consubstanciada nos registos n.os 9534917, 9534941 e 9534958, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade Merk Genéricos - Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], cápsula dura - 500 mg, consubstanciada nos registos n.os [número], [número] e [número], e anular os respectivos registos no INFARMED.
 
 14 de Fevereiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

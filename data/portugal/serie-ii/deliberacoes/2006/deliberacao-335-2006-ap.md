@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 335/2006 - AP. - Por deliberação do conselho de administração de 15 de Fevereiro de 2006:
 
-Maria Teresa Batista e Silva Coelho - nomeada, precedendo concurso, técnica principal, área de farmácia, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal deste Hospital, escalão 2, índice 165, ficando exonerada da situação anteiror, com efeitos à data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica principal, área de farmácia, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal deste Hospital, escalão 2, índice 165, ficando exonerada da situação anteiror, com efeitos à data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Fevereiro de 2006. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

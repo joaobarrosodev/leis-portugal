@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 17/2002 (2.ª série) - AP. - Por despacho do conselho de administração do Hospital de Cândido de Figueiredo, Tondela, de 9 de Maio de 2002:
 
-Anabela Nunes Gomes Viegas, enfermeira especialista - autorizada a prorrogação do regime de trabalho de horário acrescido, quarenta e duas horas semanais, com efeitos a 15 de Abril de 2002, pelo período de mais um ano. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista - autorizada a prorrogação do regime de trabalho de horário acrescido, quarenta e duas horas semanais, com efeitos a 15 de Abril de 2002, pelo período de mais um ano. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Maio de 2002. - O Administrador-Delegado, José Manuel Lopes Martins.

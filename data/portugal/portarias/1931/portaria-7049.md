@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7049-1931-211423
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7049-1931-211423
+  content_url: https://files.diariodarepublica.pt/1s/1931/03/05800/04330433.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:32:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4841a92e704909a2631dfb74f888c86761c5541742800008377fd39c3ece8df5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:32:36Z'
+  checked_at: '2026-12-23T14:48:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7049
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/05800/04330433.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/05800/04330433.pdf)
+
+Não tendo sido na promulgação do diploma legislativo n.º 158, de 29 de Dezembro de 1930, da colónia de
+
+Macau, publicado no Boletim Oficial n.º 1, de 3 de Janeiro do corrente ano, que abriu um crédito de 1:550 patacas para pagamento das despesas resultantes da representação da colónia no 8.º Congresso de Medicina do
+
+Extremo Oriente, integralmente observadas as instruções emanadas dôste Ministério: manda o Govêrno da
+
+República Portuguesa, velo Ministro das Colónias, nos termos do n.º 9.º da alínea b) da base x das bases orgânicas da administração colonial, aprovadas por deereto com força de lei n.º 15:241, de 24 de Março de
+
+IxreEnsa NACIONAL DE LI8BOA 1928, declarar nulo o citado diploma legislativo da colónia de Macau n.º 153, de 29 de Dezembro de 1930.
+
+Para ser publicada no «Boletim Oficial» da colónia de Macau,
+
+Paços do Govêrno da República, 9 de Março de 1931. —O Ministro das Colónias, Armindo Rodrigues Monteiro.
+
+CCD, MOS DCD Den?

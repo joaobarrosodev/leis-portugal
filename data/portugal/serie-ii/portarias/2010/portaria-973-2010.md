@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2587307:por
 title: Portaria n.º 973/2010
 short_title: null
-summary: Promoção a major do capitão NIM 13319184, Amorim Piteira
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,14 +87,14 @@ validation:
 
 Por portaria de 18 de Outubro de 2010 de SExa o Chefe do Estado-Maior do Exército foi promovido ao posto de Major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:
 
-Cap TPSSECR 13319184 - Amorim dos Santos Piteira.
+Cap TPSSECR [número] - [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 01 de Outubro de 2010, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do Decreto-Lei n.º 296/2processo009 de 14 de Outubro.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do Maj TPSSECR 05532279 - António da Fonseca Ferreira.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do [nome] [número] - [nome].
 
-DARH, em Porto 22 de Outubro de 2010. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV
+DARH, em Porto 22 de Outubro de 2010. - O Chefe da Repartição, [nome], COR CAV
 
 203983081

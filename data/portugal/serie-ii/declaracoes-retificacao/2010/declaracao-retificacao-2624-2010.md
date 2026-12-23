@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Rectificação do despacho n.º 18462/2010, publicado no Diário da República, 
 
 Por ter saído com inexactidão o despacho n.º 18462/2010, publicado no Diário da República, 2.ª série, n.º 239, de 13 de Dezembro de 2010, que foi publicado com algumas incorrecções, assim se rectifica no n.º 5 do despacho, onde se lê:
 
-«Técnico Superior Joaquim Carlos Alcobia dos Santos
+«Técnico Superior [nome]
 
 Avaliação de Desempenho de 2009 - Menção qualitativa. Relevante
 
@@ -96,7 +98,7 @@ Fica posicionada na 6.ª posição remuneratória da carreira de assistente téc
 
 deve ler-se:
 
-«Técnico superior Joaquim Carlos Alcobia dos Santos:
+«Técnico superior [nome]:
 
 Avaliação de Desempenho de 2009 - Menção qualitativa. Relevante;
 

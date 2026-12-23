@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Considerando a deliberação anterior relativa à criação das unidades flexív
 
 Considerando a vacatura dos lugares por força do estabelecido na alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, o Conselho Diretivo delibera, nos termos dos n.os 1 e 2 do artigo 27.º da mesma lei:
 
-1 - Proceder à nomeação, em regime de substituição, do dirigente intermédio de 2.º grau a Licenciada Maria Gorete Velho Cabral de Medeiros Costa no cargo de Chefe de Divisão da Divisão de Aquisições, Logística e Património (DALP).
+1 - Proceder à nomeação, em regime de substituição, do dirigente intermédio de 2.º grau a Licenciada [nome] no cargo de Chefe de Divisão da Divisão de Aquisições, Logística e Património (DALP).
 
 2 - A nomeada tem o perfil pretendido para prosseguir as atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do respetivo cargo de acordo com a nota curricular anexa.
 

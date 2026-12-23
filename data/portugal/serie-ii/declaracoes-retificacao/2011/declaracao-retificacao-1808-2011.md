@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1808/2011
 
-Para os devidos efeitos se torna público que, no aviso n.º 22132/2011, publicado no Diário da República, 2.ª série, n.º 215, de 9 de Novembro de 2011, respeitante ao procedimento concursal comum destinado ao recrutamento de um assistente operacional na modalidade de relação jurídica de emprego público por tempo indeterminado, onde se lê «2.º Luís Manuel Marques dos Santos» deve ler-se «2.º Luís Manuel Marques Rino».
+Para os devidos efeitos se torna público que, no aviso n.º 22132/2011, publicado no Diário da República, 2.ª série, n.º 215, de 9 de Novembro de 2011, respeitante ao procedimento concursal comum destinado ao recrutamento de um assistente operacional na modalidade de relação jurídica de emprego público por tempo indeterminado, onde se lê «2.º [nome]» deve ler-se «2.º [nome]».
 
 10 de Novembro de 2011. - O Presidente da Câmara, João Salgueiro.
 

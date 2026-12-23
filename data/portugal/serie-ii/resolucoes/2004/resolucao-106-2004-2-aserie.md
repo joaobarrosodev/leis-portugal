@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ validation:
 
 # Resolução n.º 106/2004 (2.ª série)
 
-Resolução n.º 106/2004 (2.ª série). - Considerando os motivos de ordem pessoal apresentados pelo Prof. Doutor António Ressano Garcia Lamas, nomeado presidente da estrutura de missão Faro Capital Nacional da Cultura 2005 pela [Resolução do Conselho de Ministros n.º 96/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2004-525203), de 19 de Julho, que o impedem de assegurar, com carácter de permanência, as funções que lhe foram cometidas no âmbito daquela resolução, cumpre substituí-lo no exercício desse cargo.
+Resolução n.º 106/2004 (2.ª série). - Considerando os motivos de ordem pessoal apresentados pelo Prof. [nome], nomeado presidente da estrutura de missão Faro Capital Nacional da Cultura 2005 pela [Resolução do Conselho de Ministros n.º 96/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2004-525203), de 19 de Julho, que o impedem de assegurar, com carácter de permanência, as funções que lhe foram cometidas no âmbito daquela resolução, cumpre substituí-lo no exercício desse cargo.
 
 Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição e ao abrigo do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o Prof. Doutor António Ressano Garcia Lamas do cargo de presidente da estrutura de missão Faro Capital Nacional da Cultura 2005.
+1 - Exonerar, a seu pedido, o Prof. [nome] do cargo de presidente da estrutura de missão Faro Capital Nacional da Cultura 2005.
 
-2 - Nomear, sob proposta da Ministra da Cultura, o Prof. Doutor António Rosa Mendes para o cargo de presidente da estrutura de missão Faro Capital Nacional da Cultura 2005.
+2 - Nomear, sob proposta da Ministra da Cultura, o Prof. [nome] para o cargo de presidente da estrutura de missão Faro Capital Nacional da Cultura 2005.
 
 3 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 
@@ -114,7 +116,7 @@ Nos termos da alínea g) do artigo 199.º da Constituição e ao abrigo do artig
 
 Curriculum vitae sumário
 
-Nome: António Manuel Nunes Rosa Mendes.
+Nome: [nome].
 
 Data e local de nascimento: 21 de Maio de 1954, Vila Nova de Cacela, Vila Real de Santo António.
 
@@ -136,10 +138,10 @@ Director do Departamento de História, Arqueologia e Património Regente das dis
 
 3 - Principais publicações:
 
-Ribeiro Sanches e o Marquês de Pombal. Intelectuais e Poder no Absolutismo Esclarecido, Cascais, Patrimonia Histórica, 1998;
+[nome] e o Marquês de Pombal. Intelectuais e Poder no Absolutismo Esclarecido, Cascais, Patrimonia Histórica, 1998;
 
-Na História de Portugal, dirigida por José Mattoso, vol. III, capítulo "A vida cultural";
+Na História de Portugal, dirigida por [nome], vol. III, capítulo "A vida cultural";
 
-Na História de Portugal, dirigida por João Medina, vol. VII, capítulos "Colégio Real dos Nobres de Lisboa", "Biblioteca Pública da Corte", "Luís António Verney", "Ribeiro Sanches" e "Estrangeirados e exilados do iluminismo português";
+Na História de Portugal, dirigida por [nome], vol. VII, capítulos "Colégio Real dos Nobres de Lisboa", "Biblioteca Pública da Corte", "[nome]", "[nome]" e "Estrangeirados e exilados do iluminismo português";
 
-"A peregrinação e a peregrinação de Fernão Mendes Pinto", in Mare Liberum, n.º 15, Junho de 1998.
+"A peregrinação e a peregrinação de [nome]", in Mare Liberum, n.º 15, Junho de 1998.

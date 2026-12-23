@@ -186,7 +186,7 @@ Nota Curricular
 
 Nome: Paula Cristina Meira Lourenço;
 
-Data de Nascimento: 27 de julho de 1973.
+Data de Nascimento: [data].
 
 2 - Formação académica e profissional:
 
@@ -206,7 +206,7 @@ Nota curricular
 
 Nome: Sandro Miguel Ferreira Mendonça;
 
-Data de Nascimento: 3 de agosto de 1975.
+Data de Nascimento: [data].
 
 2 - Formação académica e profissional:
 

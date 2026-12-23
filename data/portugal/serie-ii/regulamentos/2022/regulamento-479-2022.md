@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ A incubadora de Empresas de Base não Tecnológica da Beirã constitui-se como i
 
 1 - A incubadora de empresas da Beirã apresenta como missão a dinamização da atividade económica através do apoio à constituição, instalação e desenvolvimento de ideias de empreendedores individuais, micro e pequenas empresas na sua fase embrionária e de consolidação, proporcionando-lhes condições físicas e técnicas para o seu crescimento e afirmação no território, bem como incentivar empresas já constituídas para o desenvolvimento de produtos e serviços.
 
-2 - Constituem objetivos primordiais da Incubadora de Empresas da Beirã:
+2 - Constituem objetivos primordiais da Incubadora de Empresas [nome]:
 
 Fomentar o empreendedorismo, incentivar e apoiar a criação de empresas, principalmente de caráter inovador e com potencial de crescimento;
 
@@ -153,7 +155,7 @@ A incubadora de empresas de Beirã destina-se a fomentar a instalação e a perm
 
 ###### Artigo 5.º — Órgão de Gestão
 
-A Gestão da Incubadora de Empresas da Beirã é assegurada pelo Município de Marvão, a quem compete assegurar os recursos técnicos, financeiros e humanos necessários ao normal funcionamento da Incubadora.
+A Gestão da Incubadora de Empresas [nome] é assegurada pelo Município de Marvão, a quem compete assegurar os recursos técnicos, financeiros e humanos necessários ao normal funcionamento da Incubadora.
 
 ### CAPÍTULO II — Destinatários
 
@@ -285,7 +287,7 @@ f) As cláusulas de rescisão ou exclusão.
 
 ###### Artigo 16.º — Instalações
 
-1 - A incubadora de empresas de Beirã situa-se em edifício anexo à Antiga Estação Ferroviária da Beirã/Marvão.
+1 - A incubadora de empresas de Beirã situa-se em edifício anexo à Antiga Estação Ferroviária [nome]/Marvão.
 
 2 - A incubadora dispõe dos seguintes espaços:
 

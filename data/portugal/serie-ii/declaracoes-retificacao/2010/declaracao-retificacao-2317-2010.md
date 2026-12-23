@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2317/2010
 
 Procedimento concursal para a assistente técnico CTTI
 
-Por ter saído com inexactidão o aviso n.º 22394/2010, publicado no Diário da República, 2.ª série n.º 214, de 4 de Novembro de 2010, rectifica-se, na parte que interessa, que onde se lê «Maria Clara Morais de Andrade Canteiro» deve-se ler «Maria Clara Pereira Morais Andrade Canteiro».
+Por ter saído com inexactidão o aviso n.º 22394/2010, publicado no Diário da República, 2.ª série n.º 214, de 4 de Novembro de 2010, rectifica-se, na parte que interessa, que onde se lê «[nome]» deve-se ler «[nome]».
 
 5 de Novembro de 2010. - O Presidente da Comissão Administrativa Provisória, Teodoro de Assunção Bernardo Roque.
 

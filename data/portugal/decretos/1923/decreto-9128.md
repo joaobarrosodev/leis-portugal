@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9128-1923-379297
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9128-1923-379297
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/20100/10631063.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dad974e12f741ad7051865742b855ed7281ad5ecc84ea1a6794de2558df81260
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:26Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9128
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20100/10631063.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20100/10631063.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no & 1.º do artigo 11.º do decreto n.º 5:519, de 8 de Maio de 1919, e de harmonia com o § 2.º do mesmo artigo:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+É transferida da verba de 700.000$, inscrita no capitulo 1.º, artigo 8.-A, do orçamento do Ministério das Finanças aprovado para o ano económico de 1922-1923, para o orçamento do mesmo Ministério em vigor no ano económico de 1923-1924, a quantia de 213.027$75, a qual deverá ser inscrita no capítulo 1.º, em novo artigo numerado 8.º-A, sob a rubrica «Despesas preparatórias a realizar pela Direcção Geral da Fazenda Pública para a efectivação do empréstimo interno consolidado de 6 1/2 por cento, ouro, autorizado pela lei n.º 1:424, de 15 de Maio de 1923».
+
+O Presidente do Ministério e Ministro do Interior e interino da Guerra e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 20 de Setembro de 1923. — AnTÓnio José DE ALMEIDA — Antônio Maria da Silva— António Abranches Ferrão — Francisco Gonçalves Velhinho Correia — Abel Fontoura da Costa — Domingos Leite Pereira — João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Joaquim António de Melo Castro Ribeiro. 1

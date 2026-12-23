@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,25 +86,25 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 177/2026, de 29 de dezembro, publicado no Diário da República, 2.ª série, n.º 3, de 6 de janeiro de 2026, retifica-se que onde se lê:
 
-«24198 Adrian Melo de Melo (no quadro)
+«[número] [nome] (no quadro)
 
-21197 Rui Filipe da Silva Pereira da Terra (adido ao quadro)
+[número] [nome] (adido ao quadro)
 
-24303 Fernando José Vieira Pereira (adido ao quadro)
+[número] [nome] (adido ao quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 26 de dezembro de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes da promoção ao posto imediato do 23993 Capitão-de-fragata da classe de Marinha Bruno Ricardo Amaral Henriques e do 25190 Capitão-de-fragata da classe de Marinha Rui Miguel Pinto da Silva. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 24803 Capitão-de-fragata da classe de Marinha Rogério Gonçalo e Castello-Branco dos Santos.»
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 26 de dezembro de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes da promoção ao posto imediato do [número] Capitão-de-fragata da classe de Marinha [nome] e do [número] Capitão-de-fragata da classe de Marinha [nome]. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] Capitão-de-fragata da classe de Marinha [nome].»
 
 deve ler-se:
 
-«24198 Adrian Melo de Melo (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 23 de dezembro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 20993 Capitão-de-fragata da classe de Marinha João Paulo Nogueira Madaleno Galocha. Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 24803 Capitão-de-fragata da classe de Marinha Rogério Gonçalo e Castello-Branco dos Santos.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 23 de dezembro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Capitão-de-fragata da classe de Marinha [nome]. Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Capitão-de-fragata da classe de Marinha [nome].
 
-21197 Rui Filipe da Silva Pereira da Terra (adido ao quadro)
+[número] [nome] (adido ao quadro)
 
-24303 Fernando José Vieira Pereira (adido ao quadro)
+[número] [nome] (adido ao quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 26 de dezembro de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 23993 Capitão-de-fragata da classe de Marinha Bruno Ricardo Amaral Henriques. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 24198 Capitão-de-fragata da classe de Marinha Adrian Melo de Melo.»
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 26 de dezembro de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Capitão-de-fragata da classe de Marinha [nome]. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] Capitão-de-fragata da classe de Marinha [nome].»
 
 7 de janeiro de 2026. - O Almirante Chefe do Estado-Maior da Armada, Jorge Nobre de Sousa, Almirante.
 

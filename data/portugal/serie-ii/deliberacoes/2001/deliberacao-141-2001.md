@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ Deliberação n.º 141/2001. - Em cumprimento do preceituado no n.º 66 da secç
 
 Valores
 
-1.º Dr. Fernando José de Araújo Gomes ... 18,7
+1.º Dr. [nome] ... 18,7
 
-2.º Dr. Adriano Artur Pires Saraiva de Aguilar ... 18,5
+2.º Dr. [nome] ... 18,5
 
-3.º Dr.ª Maria Alcina Ferreira Vaz S. S. Granate ... 18
+3.º Dr.ª [nome] ... 18
 
-4.º Dr.ª Maria Isabel Mendes Dias Menezes da Silva ... 17,5
+4.º Dr.ª [nome] ... 17,5
 
-5.º Dr. Carlos Alberto Marques Rodrigues ... 13
+5.º Dr. [nome] ... 13
 
 Nos termos do n.º 67 da secção VII da portaria já referida, os candidatos dispõem de 10 dias úteis contados após a publicação da lista para recorrerem, com efeito suspensivo, para o Secretário de Estado dos Recursos Humanos e da Modernização da Saúde.
 
-22 de Janeiro de 2001. - A Técnica Superior, Elsa Mesquita.
+22 de Janeiro de 2001. - A Técnica Superior, [nome].

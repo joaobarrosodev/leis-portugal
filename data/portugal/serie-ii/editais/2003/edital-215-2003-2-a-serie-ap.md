@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -731,7 +733,7 @@ d) Quaisquer rasuras só serão aceites se forem de pequena monta e estiverem de
 
 2 - Cada peça instrutora do pedido de licenciamento é apresentada, salvo o disposto nos artigos seguintes, sem prejuízo de outras cópias necessárias à consulta de outras entidades que se devam pronunciar sobre o licenciamento.
 
-3 - Todas as parcelas de terrenos ou lotes junto das estradas regionais, na área do domínio público marítimo, junto aos ribeiros e nas do parque natural (Chão da Ribeira) são necessários na instrução de qualquer pedido cinco cópias (arquitectura). Nos restantes casos são necessários três exemplares.
+3 - Todas as parcelas de terrenos ou lotes junto das estradas regionais, na área do domínio público marítimo, junto aos ribeiros e nas do parque natural ([nome]) são necessários na instrução de qualquer pedido cinco cópias (arquitectura). Nos restantes casos são necessários três exemplares.
 
 4 - Projectos de especialidades:
 

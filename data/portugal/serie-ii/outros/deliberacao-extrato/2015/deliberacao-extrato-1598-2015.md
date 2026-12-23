@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,47 +120,47 @@ Extinção das unidades orgânicas do IHRU, I. P., e cessação de funções dos
 
 Dirigentes intermédios de 1.º grau:
 
-Licenciado Vasco Manuel Amorim de Oliveira Folha, no cargo de diretor da Direção de Financiamentos e Programas (DFP)
+Licenciado [nome], no cargo de diretor da Direção de Financiamentos e Programas (DFP)
 
-Licenciada Maria Paula de Almeida Pereira, no cargo de diretora da Direção de Gestão do Património (DGP)
+Licenciada [nome], no cargo de diretora da Direção de Gestão do Património (DGP)
 
-Licenciada Sónia Marisa Silva Rodrigues Araújo, no cargo de diretora da Direção de Gestão Financeira (DGF)
+Licenciada [nome], no cargo de diretora da Direção de Gestão Financeira (DGF)
 
-Licenciada Elsa Sofia Dias dos Santos Sales, no cargo de diretora da Direção de Administração e Recursos Humanos (DARH)
+Licenciada [nome], no cargo de diretora da Direção de Administração e Recursos Humanos (DARH)
 
-Licenciada Isabel Maria Martins Dias, no cargo de diretora da Direção Jurídica (DJ)
+Licenciada [nome], no cargo de diretora da Direção Jurídica (DJ)
 
-Licenciada Ana Maria Machado Ribeiro, no cargo de diretora da Delegação do Porto (DP)
+Licenciada [nome], no cargo de diretora da Delegação do Porto (DP)
 
 Dirigentes intermédios de 2.º grau:
 
-Licenciado Paulo Jorge Alves dos Reis, no cargo de coordenador do Departamento de Financiamentos e Programas do Sul (DFPS)
+Licenciado [nome], no cargo de coordenador do Departamento de Financiamentos e Programas do Sul (DFPS)
 
-Licenciado Angenor Esteves Afonso, no cargo de coordenador do Departamento de Incentivos ao Arrendamento (DIA)
+Licenciado [nome], no cargo de coordenador do Departamento de Incentivos ao Arrendamento (DIA)
 
-Licenciado Jorge Manuel Fernandes Lopes Dias, no cargo de coordenador do Departamento de Gestão do Património do Sul (DGPS)
+Licenciado [nome], no cargo de coordenador do Departamento de Gestão do Património do Sul (DGPS)
 
-Licenciado Rui Manuel Lavadinho Estríbio, no cargo de coordenador do Departamento de Gestão de Obras (DGO)
+Licenciado [nome], no cargo de coordenador do Departamento de Gestão de Obras (DGO)
 
-Licenciado Ricardo Ferreira Alves de Seabra, no cargo de coordenador do Departamento de Crédito e Controlo de Gestão (DCCG)
+Licenciado [nome], no cargo de coordenador do Departamento de Crédito e Controlo de Gestão (DCCG)
 
-Bacharel António Joaquim Pereira da Silva, no cargo de coordenador do Departamento de Contabilidade e Tesouraria (DCT)
+Bacharel [nome], no cargo de coordenador do Departamento de Contabilidade e Tesouraria (DCT)
 
-Licenciado Pedro Manuel Martins Battlle y Font, no cargo de coordenador do Departamento Administrativo (DA)
+Licenciado [nome], no cargo de coordenador do Departamento Administrativo (DA)
 
-Licenciada Maria de Lourdes Santa Comba Castro, no cargo de coordenadora do Departamento de Recursos Humanos (DRH)
+Licenciada [nome], no cargo de coordenadora do Departamento de Recursos Humanos (DRH)
 
-Licenciada Maria Olívia Guerra Mira Frederico Delgado, no cargo de coordenadora do Departamento de Contratação e Garantias (DCG)
+Licenciada [nome], no cargo de coordenadora do Departamento de Contratação e Garantias (DCG)
 
-Mestre Diogo Carrasqueiras Pereira, no cargo de coordenador do Departamento de Gestão do Património do Norte (DGPN)
+Mestre [nome], no cargo de coordenador do Departamento de Gestão do Património do Norte (DGPN)
 
-Licenciada Carla Maria de Fraga Benera, no cargo de coordenadora do Gabinete de Comunicação e Assessoria (GCA)
+Licenciada [nome], no cargo de coordenadora do Gabinete de Comunicação e Assessoria (GCA)
 
-Licenciado António José Dias Correia Moreira, no cargo de coordenador do Gabinete de Sistemas de informação (GSI)
+Licenciado [nome], no cargo de coordenador do Gabinete de Sistemas de informação (GSI)
 
-Licenciada Lúcia da Conceição Ferreira de Sousa, no cargo de coordenadora do Gabinete de Recuperação de Crédito (GRC)
+Licenciada [nome], no cargo de coordenadora do Gabinete de Recuperação de Crédito (GRC)
 
-Licenciada Maria Teresa Lourenço da Silva Leal Ferreira, no cargo de coordenadora do Observatório da Habitação e da Reabilitação Urbana (OHRU)
+Licenciada [nome], no cargo de coordenadora do Observatório da Habitação e da Reabilitação Urbana (OHRU)
 
 3 - As funções nos cargos dos dirigentes intermédios atrás referidos cessaram a 15 de julho de 2015.
 

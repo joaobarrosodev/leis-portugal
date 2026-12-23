@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ A Janela manuelina integrada num prédio na Rua Direita encontra-se classificada
 
 O Pelourinho de Aljubarrota encontra-se classificado como imóvel de interesse público (IIP), conforme Decreto n.º 23 122, publicado no Diário do Governo, I Série, n.º 231, de 11 de outubro de 1933.
 
-Os imóveis situam-se em grande proximidade, contribuindo para definir a zona antiga de Aljubarrota. A Igreja de Nossa Senhora dos Prazeres, de recuada fundação (presumivelmente trecentista), constitui o mais antigo templo da vila e um dos mais importantes marcos medievais deste território. A janela manuelina e o pelourinho, igualmente datável do reinado de D. Manuel, e cuja relação é assim reforçada pela origem coeva, constituem, juntamente com o templo referido, o núcleo patrimonial fundamental deste centro histórico, unindo as vertentes religiosa, administrativa e civil.
+Os imóveis situam-se em grande proximidade, contribuindo para definir a zona antiga de Aljubarrota. A Igreja de Nossa Senhora dos Prazeres, de recuada fundação (presumivelmente trecentista), constitui o mais antigo templo da vila e um dos mais importantes marcos medievais deste território. A janela manuelina e o pelourinho, igualmente datável do reinado de [nome], e cuja relação é assim reforçada pela origem coeva, constituem, juntamente com o templo referido, o núcleo patrimonial fundamental deste centro histórico, unindo as vertentes religiosa, administrativa e civil.
 
 Assim, o presente diploma define uma zona especial de proteção (ZEP) que tem em consideração o enquadramento dos imóveis, e os nexos históricos, urbanísticos e de proximidade entre estes, e a existência de outros elementos arquitetónicos com valor patrimonial na malha urbana envolvente.
 

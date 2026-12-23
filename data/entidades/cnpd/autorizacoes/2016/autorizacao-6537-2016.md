@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:92609
 title: Autorização da CNPD n.º 6537/2016
 short_title: null
-summary: Drª Andréa Gomes dos Santos Martins — Gestão de Clientes
+summary: '[nome] — Gestão de Clientes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Drª Andréa Gomes dos Santos Martins'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n. 6720/2016 " /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 6537 12016 1. O Pedido
-Dra Andréa Gomes dos Santos Martins, vem notificar à Comissão Nacional de
+Dra [nome], vem notificar à Comissão Nacional de
 Protecção de Dados (CNPD), um tratamento de dados pessoais com a finalidade de gestão de clientes.
 A requerente dedica-se à atividade de medicina dentária.
 Do pedido de autorização verifica-se que:
@@ -121,7 +121,7 @@ Independentemente das medidas de segurança adotadas pela entidade responsável 
 3. Conclusão
 Assim, nos termos das disposições conjugadas do artigo 7.° n.º 4, 27.° n.º1, alínea a)
 do n.º 1 do artigo 28.° e artigo 30.° da LPDP, autoriza-se o tratamento de dados supra referido nos seguintes termos:
-Responsável: Dra Andréa Gomes dos Santos Martins;
+Responsável: [nome];
 Categoria de dados tratados: nome, data de nascimento, morada, n.° do cartão de cidadão (documento de identificação), NIF, n.º do cartão de utente e dados de saúde;
 Finalidade: gestão de clientes;
 Comunicação de dados a terceiros: não se verifica;

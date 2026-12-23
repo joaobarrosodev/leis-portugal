@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,12 +148,12 @@ d) Ter realizado estudos na área de Turismo Rural e Emigração, Retorno e Dese
 
 11 - Júri do concurso:
 
-Presidente - Dr.ª Carlota Maria de Carvalho Lemos Borges, professora-adjunta do Departamento de Matemática, Informática e Economia da Escola Superior Agrária de Viseu.
+Presidente - Dr.ª [nome], professora-adjunta do Departamento de Matemática, Informática e Economia da Escola Superior Agrária de Viseu.
 
 Vogais efectivos:
 
-Engenheiro Vítor João Pereira Martinho, professor-adjunto do Departamento de Matemática, Informática e Economia da Escola Superior Agrária de Viseu.
+Engenheiro [nome], professor-adjunto do Departamento de Matemática, Informática e Economia da Escola Superior Agrária de Viseu.
 
-Engenheiro Pedro Rodrigues, professor-adjunto do Departamento de Zootecnia e Engenharia Rural da Escola Superior Agrária de Viseu.
+Engenheiro [nome], professor-adjunto do Departamento de Zootecnia e Engenharia Rural da Escola Superior Agrária de Viseu.
 
 18 de Outubro de 2004. - O Presidente, João Pedro de Barros.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44794
 title: Autorização da CNPD n.º 4595/2012
 short_title: null
-summary: Vitor Manuel Pereira Figueiredo Henriques — Prescrição electrónica
+summary: '[nome] — Prescrição electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vitor Manuel Pereira Figueiredo Henriques'
+- 'Entidade: [nome]'
 - 'Texto incompleto: 4 de 8 página(s) do PDF sem texto (digitalização sem OCR).'
 language: por
 version:
@@ -83,7 +83,7 @@ ProC. n.
 _
 AUTORIZAÇAO N° Lt J::/~!J /2012
 I. Pedido de autorização
-Vítor Manuel Pereira Figueiredo Henriques notificou à CNPD um tratamento de dados pessoais decorrente do registo da prescrição medicamentosa através de receita electrónica.
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da prescrição medicamentosa através de receita electrónica.
 No quadro da prescrição electrónica há comunicação de dados para a ACSS, no âmbito do
 Sistema de Conferência de Facturas de Medicamentos. Será utilizada a aplicação informática
 Orkos, propriedade da Leverage, Lda.
@@ -141,7 +141,7 @@ Dias úteis das 10 às 13h duvidas@cnpd.pl
 COMIssAo NAaONAL
 DEPROTECçAo DEDADOS
 Termos do tratamento:
-1. Responsável: Vítor Manuel Pereira Figueiredo Henriques 2. Categorias de dados pessoais tratados: nome, sexo, data de nascimento, n.o de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: nome, sexo, data de nascimento, n.o de
 BI/Passaporte/Cartão do Cidadão, NIF, NISS, n.o de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados sobre os medicamentos prescritos, meios complementares de diagnóstico, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável.
 4. Entidades a quem podem ser transmitidos: ACSS, no âmbito do Sistema de Conferência de Facturas de Medicamentos, sem transmissão de dados pessoais dos utentes.
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação escrita ou pessoal. A informação de saúde é revelada por «intermediação médica» (cf. artigo 11.° n.o5 da

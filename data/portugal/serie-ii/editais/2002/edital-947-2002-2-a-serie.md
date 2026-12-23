@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 947/2002 (2.ª série)
 
-Edital n.º 947/2002 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde, criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - A mestra Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra (ESTESC), tendo em conta as deliberações do conselho científico da ESTESC e a competente aprovação de vagas por parte da tutela ministerial, faz saber que se encontra aberto concurso para acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde dos cursos abaixo discriminados (criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho), nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro, que aprovou o Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde:
+Edital n.º 947/2002 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde, criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - A mestra [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra (ESTESC), tendo em conta as deliberações do conselho científico da ESTESC e a competente aprovação de vagas por parte da tutela ministerial, faz saber que se encontra aberto concurso para acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde dos cursos abaixo discriminados (criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho), nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro, que aprovou o Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde:
 
 Análises Clínicas e de Saúde Pública;
 
@@ -324,39 +326,39 @@ O não cumprimento destas normas é motivo para exclusão da candidatura.
 
 8 - Constituição do júri:
 
-Professor-adjunto Graciano do Nascimento Nobre Paulo (presidente).
+Professor-adjunto [nome] (presidente).
 
-Professor-adjunto Adelino Manuel Moreira dos Santos.
+Professor-adjunto [nome].
 
-Professor-adjunto António Carlos Peres Saraiva.
+Professor-adjunto [nome].
 
-Professor-adjunto Francisco José Cerqueira Alves.
+Professor-adjunto [nome].
 
-Professor-adjunto Jorge Manuel dos Santos Conde.
+Professor-adjunto [nome].
 
-Professora-adjunta Lúcia Maria Simões Fernandes Costa.
+Professora-adjunta [nome].
 
-Professor-adjunto Luís Manuel das Neves Silva Cavalheiro.
+Professor-adjunto [nome].
 
-Professora-adjunta Margarida Maria Tenente Pocinho.
+Professora-adjunta [nome].
 
-Professora-adjunta Maria José Fernandes Morais.
+Professora-adjunta [nome].
 
-Professora-adjunta Zaida Moreira dos Santos Chieira Mariano Pego.
+Professora-adjunta [nome].
 
-Assistente Ana Maria Conceição Ferreira.
+Assistente [nome].
 
-Assistente Ana Paula Gomes Fonseca.
+Assistente [nome].
 
-Assistente Hélder José da Silva Simões.
+Assistente [nome].
 
-Assistente João José Morais Joaquim.
+Assistente [nome].
 
-Assistente Liliana Carvalho Pereira.
+Assistente [nome].
 
-Assistente Paulo Júlio Moreira Caseiro.
+Assistente [nome].
 
-Assistente Rui Miguel Monteiro Soles Gonçalves.
+Assistente [nome].
 
 9 - Calendário escolar:
 

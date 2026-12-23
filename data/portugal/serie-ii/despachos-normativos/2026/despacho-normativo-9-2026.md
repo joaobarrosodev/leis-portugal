@@ -4,7 +4,7 @@ id: pt:dre:1154310743:por
 title: Despacho Normativo n.º 9/2026
 short_title: null
 summary: Abertura, ao abrigo do Programa Crescer com o Turismo, do Aviso Específico de Concurso Rede de Refúgios Climáticos
-  ― «Stay Cool».
+  ― «[nome]».
 jurisdiction: portugal
 territory: null
 document_type: despacho-normativo
@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 A Agenda para a Ação Climática no Turismo 2030 identifica a adaptação às alterações climáticas, em particular às ondas de calor, cada vez mais frequentes e intensas, como uma prioridade estratégica para o setor do turismo. Os fenómenos de calor extremo têm impactos diretos na atividade turística, designadamente a redução do conforto e da mobilidade de residentes e turistas, o aumento dos riscos para a saúde de públicos mais vulneráveis e a diminuição da atratividade dos destinos turísticos nacionais.
 
-Neste contexto, o Turismo de Portugal, I. P., desenvolveu o Programa Rede de Refúgios Climáticos - «Stay Cool», como solução de adaptação climática com aplicação direta na atividade turística, a implementar em articulação com as Entidades Regionais de Turismo e com as autarquias.
+Neste contexto, o Turismo de Portugal, I. P., desenvolveu o Programa Rede de Refúgios Climáticos - «[nome]», como solução de adaptação climática com aplicação direta na atividade turística, a implementar em articulação com as Entidades Regionais de Turismo e com as autarquias.
 
 O Programa visa criar uma rede nacional de espaços seguros e termicamente confortáveis, que funcionem como refúgios climáticos em períodos de calor extremo, protegendo residentes e visitantes, contribuindo para o reforço da resiliência dos destinos e a valorização da oferta turística em contexto de adaptação climática, através da criação e adaptação de infraestruturas e espaços públicos.
 
@@ -108,7 +110,7 @@ Atendendo ao papel e às competências dos municípios na gestão do território
 
 O Programa «Crescer com o Turismo», criado e regulamentado pela [Portaria n.º 50/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/50-2025-908074086), de 20 de fevereiro, na sua redação atual, prevê na alínea a) do n.º 1 do artigo 4.º do respetivo Regulamento o enquadramento de projetos que visem reforçar a competitividade turística dos territórios, designadamente através da redução da sua vulnerabilidade face aos efeitos das alterações climáticas.
 
-Deste modo, através do lançamento de um aviso específico dirigido às autarquias, pretende-se apoiar técnica e financeiramente a identificação, qualificação, sinalização e gestão de refúgios climáticos, promovendo uma rede territorialmente integrada e articulada com o Turismo de Portugal, I. P., e as Entidades Regionais de Turismo e assegurando, por esta via, a operacionalização no terreno do Programa Rede de Refúgios Climáticos - «Stay Cool».
+Deste modo, através do lançamento de um aviso específico dirigido às autarquias, pretende-se apoiar técnica e financeiramente a identificação, qualificação, sinalização e gestão de refúgios climáticos, promovendo uma rede territorialmente integrada e articulada com o Turismo de Portugal, I. P., e as Entidades Regionais de Turismo e assegurando, por esta via, a operacionalização no terreno do Programa Rede de Refúgios Climáticos - «[nome]».
 
 Assim, sob proposta do Turismo de Portugal, I. P., ao abrigo do disposto n.º 2 do artigo 11.º da [Portaria n.º 50/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/50-2025-908074086), de 20 de fevereiro, na sua redação atual, e no exercício da competência que me foi delegada pelo Ministro da Economia e da Coesão Territorial, através do Despacho n.º 9421/2025, de 29 de julho, publicado no Diário da República, 2.ª série, n.º 152, de 8 de agosto de 2025, determino o seguinte:
 
@@ -126,11 +128,11 @@ O presente despacho normativo entra em vigor no dia seguinte ao da sua publicaç
 
 ###### Artigo 1.º — Objeto
 
-1 - É aberto, ao abrigo do Programa Crescer com o Turismo, que se rege pelo disposto na [Portaria n.º 50/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/50-2025-908074086), de 20 de fevereiro, na sua redação atual, o aviso de concurso específico para candidaturas de projetos que tenham como objetivo criar e qualificar refúgios climáticos integrados, ou a integrar, na Rede de Refúgios Climáticos - «Stay Cool».
+1 - É aberto, ao abrigo do Programa Crescer com o Turismo, que se rege pelo disposto na [Portaria n.º 50/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/50-2025-908074086), de 20 de fevereiro, na sua redação atual, o aviso de concurso específico para candidaturas de projetos que tenham como objetivo criar e qualificar refúgios climáticos integrados, ou a integrar, na Rede de Refúgios Climáticos - «[nome]».
 
 2 - Entende-se por refúgios climáticos os espaços interiores e exteriores, gratuitos e termicamente confortáveis durante períodos de calor extremo, que proporcionam aos visitantes e residentes, zonas de descanso e acesso a água potável, sem prejuízo de outros requisitos complementares.
 
-3 - São requisitos obrigatórios de um refúgio climático da Rede «Stay Cool», os seguintes:
+3 - São requisitos obrigatórios de um refúgio climático da Rede «[nome]», os seguintes:
 
 a) Acesso gratuito - Sem condicionamento a consumo ou pagamento, durante os períodos de calor extremo;
 
@@ -140,7 +142,7 @@ c) Zonas de descanso - Lugares sentados disponíveis adequados à capacidade;
 
 d) Água potável - Disponível no espaço (bebedouro ou dispensador, por exemplo) ou nas imediatas proximidades;
 
-e) Sinalética da rede - Identificação clara e visível com logótipo comum da rede nacional (Selo Stay Cool);
+e) Sinalética da rede - Identificação clara e visível com logótipo comum da rede nacional (Selo [nome]);
 
 f) Conforto térmico - Climatização ou ventilação que assegure condições adequadas de conforto térmico (preferencialmente entre 20°C e 27°C) no caso dos espaços interiores, ou, sombra significativa (natural ou artificial) e condições de arrefecimento - vegetação densa, jogos de água, piscinas ou proximidade de planos de água, no caso dos espaços exteriores.
 
@@ -160,7 +162,7 @@ São beneficiários do presente aviso as câmara municipais e as juntas de fregu
 
 a) Destinarem-se à criação ou qualificação de refúgios climáticos, que cumpram os requisitos constantes nos n.os2 e 3 do artigo 1.º;
 
-b) Estarem integrados, ou comprometerem-se a integrar, a Rede de Refúgios Climáticos - «Stay Cool»;
+b) Estarem integrados, ou comprometerem-se a integrar, a Rede de Refúgios Climáticos - «[nome]»;
 
 c) Não se iniciarem antes da data da apresentação da candidatura com exceção dos adiantamentos para sinalização, até ao máximo de 50 % do respetivo custo;
 
@@ -234,7 +236,7 @@ d) Criação ou adaptação de um espaço reservado a fraldário e apoio à amam
 
 1.6 - Identificação, comunicação e gestão espacial:
 
-a) Sinalética exterior padronizada para identificação imediata como membro da «Rede de Refúgios Climáticos» - Selo «Stay Cool»;
+a) Sinalética exterior padronizada para identificação imediata como membro da «Rede de Refúgios Climáticos» - Selo «[nome]»;
 
 b) Painéis informativos multilingues com recomendações adequadas aos utentes;
 

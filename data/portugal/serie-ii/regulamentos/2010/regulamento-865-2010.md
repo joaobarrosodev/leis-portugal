@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -498,7 +500,7 @@ n) Pormenores de construção;
 
 2 - Com vista a garantir a acessibilidade e a mobilidade deve ser assegurada, nas operações de loteamento, a interligação e a compatibilização dos espaços públicos com as áreas urbanas adjacentes, promovendo a criação de percursos contínuos.
 
-3 - As soluções adoptadas em matéria de acessibilidade devem obedecer ao disposto no [Decreto-Lei n.º 163/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2006-538624), de 8 de Agosto, e ao Regulamento Municipal de Eliminação de Barreiras Arquitectónicas para Pessoas com Mobilidade Condicionada.
+3 - As soluções adoptadas em matéria de acessibilidade devem obedecer ao disposto no [Decreto-Lei n.º 163/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2006-538624), de 8 de Agosto, e ao Regulamento Municipal de Eliminação de [nome] para Pessoas com Mobilidade Condicionada.
 
 ###### Artigo 12.º — Ciclovias
 
@@ -1030,7 +1032,7 @@ Todos os anos deverão ser efectuadas duas adubações com adubo composto, à ra
 
 b) Herbáceas e Arbustos
 
-A execução de adubações de cobertura com adubo composto deverá ter lugar no início da Primavera e do Outono, após ser efectuada a monda e sacha do terreno.
+A execução de adubações de cobertura com adubo composto deverá ter lugar no início da [nome], após ser efectuada a monda e sacha do terreno.
 
 c) Árvores em caldeira
 
@@ -1046,7 +1048,7 @@ Anualmente será efectuada uma adubação com adubo nitro-amoniacal no início d
 
 a) Não será permitido o uso de herbicidas.
 
-b) As zonas arbustivas e herbáceas deverão ser periodicamente sachadas e ou mondadas sobretudo durante a Primavera e Outono.
+b) As zonas arbustivas e herbáceas deverão ser periodicamente sachadas e ou mondadas sobretudo durante a [nome].
 
 c) A operação de monda é feita à mão ou com um sacho e consiste na eliminação de toda e qualquer erva daninha, de forma a evitar a concorrência com as plantas cultivadas.
 
@@ -1134,7 +1136,7 @@ a) Sempre que necessário, deverá proceder-se à aplicação de herbicidas sele
 
 b) Deverá remover-se as manchas de trevo ou outras infestantes com uma área superior a 0,50 m2. Posteriormente, estas deverão ser mondadas e ressemeadas.
 
-c) Se se verificarem manchas no relvado resultantes de doenças, sobretudo no fim da Primavera e do Verão, deverá proceder-se à aplicação dos respectivos tratamentos fitossanitários.
+c) Se se verificarem manchas no relvado resultantes de doenças, sobretudo no fim da [nome], deverá proceder-se à aplicação dos respectivos tratamentos fitossanitários.
 
 2.6.3 - Arejamento, escarificação e rolagem de relvados:
 
@@ -1152,7 +1154,7 @@ c) Após a cobertura das sementes terá lugar a primeira rega, devendo a água s
 
 d) Sempre que a área da pelada ultrapasse os 50 cm de lado, deverá ser delimitada e preparada uma área, com largura mínima de 50 cm, para ser reposta com tapete de relva, de modo a abranger toda a zona danificada.
 
-e) A ressementeira dos relvados e ou a colocação de tapetes de relva deverá efectuar-se em condições climatéricas frescas ou húmidas, naturais (Primavera e Outono) ou artificiais (rega), para que o relvado possa recuperar rapidamente. Não deverá, no entanto, haver uma humidade excessiva.
+e) A ressementeira dos relvados e ou a colocação de tapetes de relva deverá efectuar-se em condições climatéricas frescas ou húmidas, naturais ([nome]) ou artificiais (rega), para que o relvado possa recuperar rapidamente. Não deverá, no entanto, haver uma humidade excessiva.
 
 f) As ressementeiras e reposições com tapete de relva deverão ocorrer logo a seguir ao corte da relva.
 
@@ -1168,7 +1170,7 @@ a) Sendo o prado uma zona com menos manutenção do que os relvados, a frequênc
 
 b) Tratando-se de uma zona de prado constituída maioritariamente por trevo, deverá ser sujeita a 1 (um) ou 2 (dois) cortes anuais.
 
-c) As zonas de prado com maior diversidade florística e revestimento natural deverão ser sujeitas a 4 (quatro) ou 5 (cinco) cortes anuais, devendo estes ser concentrados no período da Primavera e Verão.
+c) As zonas de prado com maior diversidade florística e revestimento natural deverão ser sujeitas a 4 (quatro) ou 5 (cinco) cortes anuais, devendo estes ser concentrados no período da [nome].
 
 d) Periodicamente, num mínimo de 3 (três) vezes por ano, deverá ser efectuado o corte do rebordo das zonas de prado, com pá francesa ou máquina apropriada, para evitar a invasão dos caminhos e canteiros adjacentes.
 
@@ -1176,7 +1178,7 @@ d) Periodicamente, num mínimo de 3 (três) vezes por ano, deverá ser efectuado
 
 a) Todas as peladas existentes no prado, mesmo que resultem de obras, deverão ser ressemeadas.
 
-b) Todos os trabalhos de ressementeira dos prados deverão efectuar-se em condições climatéricas frescas e húmidas, naturais (Primavera e Outono) ou artificiais (rega), para que o relvado possa recuperar rapidamente. Não deverá, no entanto, haver uma humidade excessiva no solo.
+b) Todos os trabalhos de ressementeira dos prados deverão efectuar-se em condições climatéricas frescas e húmidas, naturais ([nome]) ou artificiais (rega), para que o relvado possa recuperar rapidamente. Não deverá, no entanto, haver uma humidade excessiva no solo.
 
 c) Para a ressementeira delimitar-se-á a área a ressemear, após o que deverá ser bem remexida a superfície do solo com uma forquilha, fertilizar-se do mesmo modo que o indicado para as herbáceas, adicionar uma porção de terra viva de modo a repor o nível do terreno, após a compactação (prevendo o abatimento daquela) e, em seguida, efectuar a sementeira. Depois do espalhamento das sementes, manual ou mecanicamente, segue-se o enterramento das mesmas, que pode ser feito picando a superfície do terreno com ancinho. Após a cobertura das sementes terá lugar a primeira rega, devendo a água ser bem pulverizada e distribuída com cuidado e uniformidade.
 

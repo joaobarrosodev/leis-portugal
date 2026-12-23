@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1414/2024
 
-Tendo sido efetuada uma análise circunstanciada do respetivo desempenho e dos resultados obtidos evidenciados, designadamente, no relatório de demonstração das atividades prosseguidas e dos resultados alcançados, de acordo com o n.º 2 do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprovou o Estatuto do Pessoal Dirigente, o Conselho Diretivo delibera renovar, nos termos do artigo 24.º do mesmo diploma legal, pelo período de 3 anos, a comissão de serviço relativa ao cargo de Coordenadora da Área de Relações Externas e Comunicação, da doutorada Maria Helena dos Reis Silveirinha, com efeitos a 01 de novembro de 2024.
+Tendo sido efetuada uma análise circunstanciada do respetivo desempenho e dos resultados obtidos evidenciados, designadamente, no relatório de demonstração das atividades prosseguidas e dos resultados alcançados, de acordo com o n.º 2 do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprovou o Estatuto do Pessoal Dirigente, o Conselho Diretivo delibera renovar, nos termos do artigo 24.º do mesmo diploma legal, pelo período de 3 anos, a comissão de serviço relativa ao cargo de Coordenadora da Área de Relações Externas e Comunicação, da doutorada [nome], com efeitos a 01 de novembro de 2024.
 
 17 de outubro de 2024. - A Vice-Presidente do Conselho Diretivo do Instituto de Informática, I. P., Carla Sofia Sobral da Costa Coelho.
 

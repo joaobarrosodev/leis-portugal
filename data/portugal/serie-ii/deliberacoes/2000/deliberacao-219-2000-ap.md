@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,30 +88,30 @@ Deliberação n.º 219/2000 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a prorrogação do regime de horário acrescido (42 horas semanais), aos enfermeiros abaixo indicados, a partir das datas e períodos adiante indicados:
 
-Paula Maria Pereira dos Santos - 6 de Outubro de 1999 (seis meses).
+[nome] - 6 de Outubro de 1999 (seis meses).
 
-Susana Assmus Fernandes - 6 de Outubro de 1999 (seis meses).
+[nome] - 6 de Outubro de 1999 (seis meses).
 
-Ângela Maria Duarte Ferreira - 6 de Outubro de 1999 (seis meses).
+[nome] - 6 de Outubro de 1999 (seis meses).
 
-Marília Fátima Santos Feteira - 12 de Outubro de 1999 (seis meses).
+[nome] - 12 de Outubro de 1999 (seis meses).
 
 Por despacho da administradora-delegada do Hospital de Santa Marta de 30 de Novembro de 1999:
 
 Autorizada a prorrogação do regime de horário acrescido (42 horas semanais), aos enfermeiros abaixo indicados, a partir das datas e períodos adiante indicados:
 
-Cristina Paula Assunção Soares - 1 de Dezembro de 1999 (seis meses).
+[nome] - 1 de Dezembro de 1999 (seis meses).
 
-Paulo Manuel Bento Fernandes - 1 de Dezembro de 1999 (seis meses).
+[nome] - 1 de Dezembro de 1999 (seis meses).
 
-Célia da Graça Morgado Palmeiro - 1 de Dezembro de 1999 (seis meses).
+[nome] - 1 de Dezembro de 1999 (seis meses).
 
-Carina Mateus Barreiros - 1 de Dezembro de 1999 (seis meses).
+[nome] - 1 de Dezembro de 1999 (seis meses).
 
-Cecília da Conceição Marques - 29 de Dezembro de 1999 (seis meses).
+[nome] - 29 de Dezembro de 1999 (seis meses).
 
-José Luís Francisco Conceição - 16 de Dezembro de 1999 (seis meses).
+[nome] - 16 de Dezembro de 1999 (seis meses).
 
-Rosa da Silva Carvalho - 17 de Dezembro de 1999 (um ano).
+[nome] - 17 de Dezembro de 1999 (um ano).
 
 5 de Janeiro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

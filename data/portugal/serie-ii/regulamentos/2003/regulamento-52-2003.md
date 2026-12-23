@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ Norma regulamentar
 
 2 - A informação referida no número anterior deve ser prestada através do preenchimento do ficheiro Activos_FP_####MMAAAA, disponibilizado pelo Instituto de Seguros de Portugal, cujo desenho se encontra em anexo.
 
-3 - Após o seu correcto preenchimento, as entidades gestoras devem remeter ao Instituto de Seguros de Portugal o ficheiro atrás referido, através de e-mail para o endereço estatistica@isp.pt, substituindo #### pelo código da entidade gestora de fundos de pensões, MM pelo mês e AAAA pelo ano a que respeita o reporte.
+3 - Após o seu correcto preenchimento, as entidades gestoras devem remeter ao Instituto de Seguros de Portugal o ficheiro atrás referido, através de e-mail para o endereço [número], substituindo #### pelo código da entidade gestora de fundos de pensões, MM pelo mês e AAAA pelo ano a que respeita o reporte.
 
 4 - Em conformidade com o disposto no n.º 1 do artigo 44.º do [Decreto-Lei n.º 475/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/475-1999-683064), de 9 de Novembro, a informação a prestar respeitante à situação em 31 de Dezembro deve ser certificada por um revisor/auditor, devendo o respectivo relatório ser remetido ao Instituto de Seguros de Portugal o mais tardar até ao dia 30 de Abril do ano seguinte.
 
@@ -163,17 +165,17 @@ Actividade: preencher, quando aplicável, com o ISO 3166 do país (com o código
 
 Grupo económico
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Código de grupo económico: código numérico sequencial. O código 1 deverá ser o do grupo económico da entidade reportante (entidade gestora).
 
 Carteira
 
-As rubricas de outros activos deverão ser reportadas numa única linha, com excepção daquelas que devem ser reportadas por entidade. Assim, por exemplo, os empréstimos concedidos aos participantes do fundo deverão ser reportados com o código 007000000000, sendo o valor total reportado numa única linha, enquanto que os depósitos a prazo depositados na entidade 1234567 deverão ser reportados pelo seu valor total numa linha com o código base 002123456700.
+As rubricas de outros activos deverão ser reportadas numa única linha, com excepção daquelas que devem ser reportadas por entidade. Assim, por exemplo, os empréstimos concedidos aos participantes do fundo deverão ser reportados com o código [número], sendo o valor total reportado numa única linha, enquanto que os depósitos a prazo depositados na entidade 1234567 deverão ser reportados pelo seu valor total numa linha com o código base [número].
 
 No preenchimento dos códigos base deve ainda ser tido em consideração que neste ficheiro devem ser reportados os derivados utilizados para cobertura de risco de activos reportados neste ficheiro. Assim, cada contrato de derivado deve ser reportado na linha imediatamente a seguir ao activo base cujo risco esteja a cobrir, com o mesmo código base daquele activo e com o CIC correspondente ao tipo de derivado. Caso o contrato de derivado esteja a cobrir o risco de mais de um activo, o procedimento referido deve ser efectuado na linha seguinte ao activo de maior valor coberto por esse contrato.
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Sequência: número sequencial com início em 1 por cada fundo.
 
@@ -209,7 +211,7 @@ VAA: preencher com VAA quando se tratar de um título de rendimento fixo que se 
 
 Mapa (excepto PPA e PPR, PPE e PPRE)
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Admitidos à negociação numa bolsa da UE ou da OCDE: acções, obrigações convertíveis ou que confiram direito à subscrição de acções, ou ainda quaisquer outros instrumentos que confiram o direito à sua subscrição ou que permitam uma exposição aos mercados accionistas, designadamente warrants e participações em instituições de investimento colectivo cuja política de investimento seja constituída maioritariamente por acções, admitidos à negociação numa bolsa de valores ou em outro mercado regulamentado de Estado membro da União Europeia ou em mercado análogo de país da OCDE.
 
@@ -223,7 +225,7 @@ Activos expressos em moedas distintas do euro: activos expressos em moedas disti
 
 Mapa limites (excepto PPA e PPR, PPE e PPRE)
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Acções e outros instrumentos que permitam uma exposição aos mercados accionistas: um máximo de 55% pode ser representado por acções, por obrigações convertíveis ou que confiram direito à subscrição de acções, ou ainda por quaisquer outros instrumentos que confiram o direito à sua subscrição ou que permitam uma exposição aos mercados accionistas, designadamente warrants e participações em instituições de investimento colectivo cuja política de investimento seja constituída maioritariamente por acções.
 
@@ -239,7 +241,7 @@ Activos expressos em moedas distintas do euro: um máximo de 30% pode ser repres
 
 Mapa limites PPRE
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Acções e outros instrumentos que permitam uma exposição aos mercados accionistas: um máximo de 45% pode ser representado por acções, por obrigações convertíveis ou que confiram direito à subscrição de acções, ou ainda por quaisquer outros instrumentos que confiram o direito à sua subscrição, ou que permitam uma exposição aos mercados accionistas, designadamente warrants e participações em instituições de investimento colectivo cuja política de investimento seja constituída maioritariamente por acções.
 
@@ -255,7 +257,7 @@ Créditos decorrentes de empréstimos hipotecários: um máximo de 20% pode ser 
 
 Mapa limites PPA
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Acções e títulos de participação cotados em bolsa de valores nacional e unidades de participação em FIM, cujo património seja constituído por um mínimo de 50% de acções cotadas em bolsa de valores nacional: as acções e títulos de participação cotados em bolsa de valores nacional e as unidades de participação em fundos de investimento mobiliário cujo património seja constituído por um mínimo de 50% de acções cotadas em bolsa de valores nacional devem corresponder, no mínimo, a 75% do valor global do fundo.
 

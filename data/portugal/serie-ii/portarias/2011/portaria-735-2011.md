@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2805122:por
 title: Portaria n.º 735/2011
 short_title: null
-summary: Ingresso do TEN TABST 133153-B, Sérgio Alexandre Vilela Campão
+summary: Ingresso do TEN TABST [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais TABST
 
 ALF GRAD TEN, o:
 
-TEN TABST 133153 B Sérgio Alexandre Vilela Campão - DAT.
+TEN TABST [número] B [nome] - DAT.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2009.
 
 Preenche vaga em aberto no respectivo Quadro.
 
-É colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TABST 131597-J Pedro Miguel Mendes Marques.
+É colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TABST [número] [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

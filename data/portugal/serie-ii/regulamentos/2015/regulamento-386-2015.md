@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -581,7 +583,7 @@ Aprovado pelo Conselho Científico, em 15 de junho de 2015.
 
 Homologado pelo Presidente do ISCSP, em 19 de junho de 2015.
 
-19 de junho de 2015. - O Presidente, Prof. Cat. Manuel Meirinho.
+19 de junho de 2015. - O Presidente, Prof. Cat. [nome].
 
 ## ANEXO A — Estrutura do Projeto de Tese de Doutoramento
 

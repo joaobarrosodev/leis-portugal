@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Delegação de competências do Conselho de Administração
 
 Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído nos Estatutos dos centros hospitalares, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, conjugado com n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, que aprova o regime jurídico do setor público empresarial, o Conselho de Administração do Centro Hospitalar Universitário Lisboa Central, E. P. E., na sua reunião de 22 de junho de 2023, deliberou delegar os seguintes poderes e competências, a serem exercidos em conformidade com as normas e procedimentos internos vigentes:
 
-1 - No Vogal Executivo, João Luís da Costa Rito Dias Martins, delega as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+1 - No Vogal Executivo, [nome], delega as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Área de Gestão Hoteleira;
 

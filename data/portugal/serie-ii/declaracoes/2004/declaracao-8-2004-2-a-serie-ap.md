@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 8/2004 (2.ª série) - AP. - Por despacho do conselho de administração do Hospital de São Teotónio, S. A., de Viseu, e do Hospital de Cândido de Figueiredo, Tondela, de 5 e 15 de Janeiro de 2004, respectivamente:
 
-José Amadeu Martins Marques, técnico de diagnóstico e terapêutica de 2.ª classe, área de radiologia do quadro de pessoal do Hospital de São Teotónio, S. A., de Viseu - autorizada a acumulação de funções em regime parcial, com o horário de dezoito horas semanais, no Hospital de Cândido de Figueiredo, com efeitos reportados a 1 de Dezembro de 2003, pelo período necessário à conclusão de um concurso em curso, sendo a remuneração proporcional. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de diagnóstico e terapêutica de 2.ª classe, área de radiologia do quadro de pessoal do Hospital de São Teotónio, S. A., de Viseu - autorizada a acumulação de funções em regime parcial, com o horário de dezoito horas semanais, no Hospital de Cândido de Figueiredo, com efeitos reportados a 1 de Dezembro de 2003, pelo período necessário à conclusão de um concurso em curso, sendo a remuneração proporcional. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Janeiro de 2004. - O Presidente do Conselho de Administração, Carlos Fernando Ermida Rebelo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 595/2004 (2.ª série) - AP. - Desafectação do domínio público municipal para o domínio privado do município, de um troço do caminho dos Ribeiros, sito em Lourosa, na freguesia de Macieira de Cambra, para a obra de alargamento do caminho das Rãs, sito na mesma freguesia. - António Alberto Almeida de Matos Gomes, vice-presidente da Câmara Municipal de Vale de Cambra:
 
-Faz saber, de acordo com o estipulado na alínea v) do n.º 1 do artigo 68.º e do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Vale de Cambra, em sessão ordinária realizada no dia 2 de Julho de 2004, mediante proposta da Câmara Municipal de Vale de Cambra, tomada em sua reunião ordinária de 21 de Junho de 2004, aprovou a desafectação do domínio público para o domínio privado do município, de um troço do caminho dos Ribeiros, sito em Lourosa, na freguesia de Macieira de Cambra, com a extensão de 28 m e a área de 95 m2, destinado a permuta com uma parcela de terreno cedida, por Mário Manuel dos Santos Barbosa, para a obra de alargamento do caminho das Rãs, sito na mesma freguesia, devidamente identificado na planta que se anexa.
+Faz saber, de acordo com o estipulado na alínea v) do n.º 1 do artigo 68.º e do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Vale de Cambra, em sessão ordinária realizada no dia 2 de Julho de 2004, mediante proposta da Câmara Municipal de Vale de Cambra, tomada em sua reunião ordinária de 21 de Junho de 2004, aprovou a desafectação do domínio público para o domínio privado do município, de um troço do caminho dos Ribeiros, sito em Lourosa, na freguesia de Macieira de Cambra, com a extensão de 28 m e a área de 95 m2, destinado a permuta com uma parcela de terreno cedida, por [nome], para a obra de alargamento do caminho das Rãs, sito na mesma freguesia, devidamente identificado na planta que se anexa.
 
 Para constar e devidos efeitos se publica este e outros de igual teor que vão ser afixados nos locais do costume, publicado num jornal da região e na 2.ª série do Diário da República.
 

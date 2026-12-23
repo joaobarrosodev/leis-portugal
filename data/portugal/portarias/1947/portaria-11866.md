@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (5 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11866-1947-185772
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11866-1947-185772
+  content_url: https://files.diariodarepublica.pt/1s/1947/06/12600/04990503.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:09:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dc1a0471ddba09182a9485b950031083b630709128f263d2fe5a5e827a45b504
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,240 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:09:29Z'
+  checked_at: '2026-12-23T14:49:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11866
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/12600/04990503.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/12600/04990503.pdf)
+
+Ponderada a conveniência de regulamentar, dentro da doutrina informadora das portarias n.º 10:779, 10:908 e 10:904, respectivamente de 24 de Novembro de 1944 e 24 de Março de 1945, os cartões de identidade a emitir pelos organismos corporativos dependentes do Tnstituto Nacional do Trabalho e Previdência :
+
+Manda o Governo da República Portuguesa, pelo Ministro do Interior e pelo Subsecretário de Estado das
+
+Corporações e Previdência Social:
+
+1.º Criar, conforme os modelos E;/G, E/S, E/C e E/P anexos a esta portaria, cartões de identidade, a emitir, respectivamente, pelos (Gtrémios, Sindicatos Nacionais,
+
+Casas do Povo e Casas dos Pescadores.
+
+2.º Os cartões, que terão uma das faces uniforme
+
+(figura A), imprimindo-se na outra os dizeres (figuras 1,
+
+2 e 3) correspondentes a cada modelo, medem 07,15 ><
+
+><0",11, são dobrados ao meio e impressos a preto, em certa Figura A cartolina verde-claro, rosa e branco, conforme a entidade a que so destinam: corpos gerentes, funcionários e sócios. -
+
+3.º No listel do ovalado da figura A serão impressas, em uma ou mais linhas, a designação e a sede do organismo que emite o cartão e ao centro o respectivo emblema. . :
+
+Nos cartões destinados aos corpos gerentes a impressão far-se-á a ouro.
+
+4.º Os organismos citados no n.º 1.º ficam obrigados a possuir é a manter permanentemente actualizado um registo dos cartões que passarem, contendo o nome, data do nascimento, filiação, estado, profissão, fotografia do interessado e mais elementos -de identificação julgados convenientes, registo que será patente à fiscalização dás autoridades competentes, sob pena de multa de 5008.
+
+5.º A não restituição, ao organismo emitente, de qualquer dos cartões criados por esta portaria, terminado que seja o prazo de validade, ou a sua exibição ilegitima, será punida com a multa de 1008, independentemente da responsabilidade criminal.
+
+As multas a que se referem os n.º 4.º e 5.º serão aplicadas por simples despacho do governador civil do respectivo distrito, destinando-se 50 por cento ao cofre privativo do governo civil e 50 por cento ao autuante ou denunciante, quando o houver.
+
+Ministério do Interior e Subsecretariado de Estado das Corporações e Previdência Social, 3 de Junho de 1947. O Ministro do Interior, Augusto Cancella de Abreu. — O Subsecretário de Estado das Corporações e Previdência Social, António Júlio de Castro Fernandes. eee II] a mito, o tom o tt e
+
+(a) Grémio d..., Sindicato Nacional d..., Casa do Povo d..., Casa dos Pescadores d...
+
+CARTAO DE IDENTIDADE.
+
+DE MEMBRO
+
+Modelo E/G
+
+DOS CORPOS GERENTES *
+
+Triônio de 149...-49...
+
+Nome .
+
+Cargo ...
+
+Empresa representado ... cr de... de 19...
+
+Assinatura do titular, O Presidente da Assembleia Geral,
+
+CARTÃO DE IDENTIDADE
+
+DE EMPREGADO
+
+Nome ...
+
+Categoria ...
+
+Assinatura do titular, -
+
+Figura 1 cede... de 19...
+
+O Presidente da Direcção, Figura 2
+
+CARTÃO DE IDENTIDADE Sócio n.º ..
+
+DE: sócio
+
+(a) ...
+
+Sede ...
+
+Nome do representante ...
+
+o
+
+Assinatura do representante, crer de co, de 9...
+
+. O Presidente da Direcção,
+
+(a) Entidade associada,
+
+Figura 8
+
+Modelo E/S CARTÃO DE IDENTIDADE
+
+DE MEMBRO
+
+DOS CORPOS GERENTES
+
+Triénio de 19...-19...
+
+Nome ...
+
+Cargo ...
+
+Assinatura do titular,
+
+Figura 2 CARTÃO DE IDENTIDADE
+
+DE EMPREGADO
+
+Categoria ...
+
+Assinatura do titular,
+
+Figura 3 CARTÃO DE IDENTIDADE
+
+DE sócio
+
+Nome ...
+
+Categoria profissional ...
+
+Assinatura do sócio,
+
+Figura 3 “oco de... de 19...
+
+O Presidente da Assemblela Geral,
+
+O Presidente da Direcção, O Presidente da Direcção,
+
+CARTÃO DE IDENTIDADE
+
+DE MEMBRO
+
+DOS CORPOS GERENTES
+
+Triénio de 19...-19...
+
+Nome ...
+
+Cargo ...
+
+Assinatura do titular,
+
+CARTÃO DE IDENTIDADE.
+
+DE EMPREGADO
+
+Modelo E/C cv de... de 19...
+
+O Presidente da Assembleia Geral, Figura 1
+
+Nome ... : *
+
+Cutegoria ...
+
+Assinatura do titular, .
+
+voce de... de 19...
+
+O Presidente da Direcção, Figura 2
+
+CARTÃO DE IDENTIDADE Sócio n.º
+
+DE SÓCIO ... (9)
+
+Nome ...
+
+Profissão ...
+
+Residência ...
+
+Assinatura do sócio,
+
+(a) Protector, contribuinte ou efectivo.
+
+come de... de 19...
+
+O Presidente da Direcção, Figura 3
+
+3 DE JUNHO DE 1947 o 503
+
+CARTÃO DE IDENTIDADE ,
+
+DE MEMBRO
+
+DOS CORPOS GERENTES
+
+Nome ...
+
+Cargo ...
+
+Assinatura do titular,
+
+Figura 1 CARTÃO DE IDENTIDADE
+
+DE EMPREGADO
+
+Nome ...
+
+Categoria ...
+
+Assinatura do titular,
+
+Figura 2 Modelo E/P -
+
+, .- de... de 19... *
+
+O Presidente da Direcção, cooper de co. de 19...
+
+O Presidente da Direcção,
+
+CARTÃO DE IDENTIDADE Sócio n.º
+
+DE SÓCIO ... (a)
+
+Nome ...
+
+Profissão ...
+
+Residência ...
+
+Assinatura do sócio, compoce de co. de 19...
+
+O Presidente da Direcção,
+
+(a) Protector ou efectivo. ...

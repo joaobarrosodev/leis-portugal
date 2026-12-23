@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,39 +90,39 @@ validation:
 
 Por deliberação de 30 de Dezembro de 2008 do Conselho Directivo do Instituto Portuário e dos Transportes Marítimos, I. P.:
 
-António dos Santos Carapinha Gordo - nomeado, precedendo concurso, Inspector Superior Assessor, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Inspector Superior Assessor, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-José Manuel Vargas Baptista - nomeado, precedendo concurso, Inspector Superior Assessor, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Inspector Superior Assessor, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-João Fortunato Cruz Alves - nomeado, precedendo concurso, Inspector Superior Assessor, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Inspector Superior Assessor, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Mário Silva - nomeado, precedendo concurso, Inspector Superior Assessor, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Inspector Superior Assessor, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Paulo Jorge Cruz Tavares Saraiva Parracho - nomeado, precedendo concurso, Inspector Superior Assessor, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Inspector Superior Assessor, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria Manuel Nogueira da Costa Matos - nomeada, precedendo concurso, Assessor Principal, da carreira de engenheiro civil, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, Assessor Principal, da carreira de engenheiro civil, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Alexandre Manuel Gameira dos Santos Ferreira - nomeado, precedendo concurso, Assessor, da carreira de engenheiro civil, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Assessor, da carreira de engenheiro civil, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Amândio Jorge Gonçalves Vieira - nomeado, precedendo concurso, Técnico Profissional Especialista Principal, da carreira de técnico-profissional, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Técnico Profissional Especialista Principal, da carreira de técnico-profissional, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-José António Ramalhal Lopes - nomeado, precedendo concurso, Técnico Profissional Especialista, da carreira de técnico-profissional, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Técnico Profissional Especialista, da carreira de técnico-profissional, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-José Manuel dos Santos Sousa Magalhães - nomeado, precedendo concurso, Técnico Profissional Especialista Principal, da carreira de topógrafo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Técnico Profissional Especialista Principal, da carreira de topógrafo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-António Manuel Silva Contente - nomeado, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Daniel Alberto Lopes Pereira de Melo - nomeado, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria Rosa Gomes Soares Patrício - nomeada, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria Teresa Rossini Pinto da Costa Justo - nomeada, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Sara Maria Teixeira Graça Monteiro - nomeada, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria de Lurdes Dias Ferreira Cerqueira - nomeada, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria Helena Apolinário Machado - nomeada, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, assistente administrativo especialista, da carreira de assistente administrativo, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas)
 

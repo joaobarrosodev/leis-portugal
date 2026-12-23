@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1751/2006
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 2 de Novembro de 2006, e do director-geral dos Edifícios e Monumentos Nacionais de 20 de Novembro de 2006, foi transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Isabel Adriana Geraldes da Cunha Lopes, assistente administrativa especialista do quadro de pessoal da Direcção Regional dos Edifícios e Monumentos do Norte, produzindo efeitos a 1 de Janeiro de 2007, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 2 de Novembro de 2006, e do director-geral dos Edifícios e Monumentos Nacionais de 20 de Novembro de 2006, foi transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., [nome], assistente administrativa especialista do quadro de pessoal da Direcção Regional dos Edifícios e Monumentos do Norte, produzindo efeitos a 1 de Janeiro de 2007, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Novembro de 2006. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

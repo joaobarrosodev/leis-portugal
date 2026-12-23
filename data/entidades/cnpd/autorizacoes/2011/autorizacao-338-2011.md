@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:26966
 title: Autorização da CNPD n.º 338/2011
 short_title: null
-summary: Orquídia Agostinha Pereira da Silva Ferreia — Proj. de Mestrado (avaliar a aceitabilidade das refeições escolares
-  em cranças do 1º ciclo, através de desperdicio de alimentos)…
+summary: '[nome] — Proj. de Mestrado (avaliar a aceitabilidade das refeições escolares em cranças do 1º ciclo, através de
+  desperdicio de alimentos)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Orquídia Agostinha Pereira da Silva Ferreia'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 318/2011
 AUTORIZAÇÃO N.º 338 12011
-Orquídea Agostinha Pereira da Silva Ferreira, no âmbito da sua tese de mestrado, notificou à
+[nome], no âmbito da sua tese de mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar a aceitabilidade das refeições escolares em crianças do 1.° ciclo através do desperdício de alimentos e as suas relações com a autopercepção da criança, grau de satisfação, avaliação antropométrica e estilos de vida.
 Serão incluídos no estudo os alunos do 1.° Ciclo do Centro Escolar da Lixa - Concelho de
 Felgueiras, a cujos representantes legais a investigadora solicitará consentimento informado para a participação no estudo das crianças.
@@ -104,7 +104,7 @@ O fundamento de legitimidade será o consentimento expresso dos legais represent
 Porque haverá recolha de dados de menores, o estudo deve ter sempre em conta o superior interesse da criança.
 Os representantes legais têm de dar consentimento expresso para a comunicação dos dados ao Centro de Saúde.
 Assim, tendo em atenção o disposto nas disposições combinadas do n.º 2 do artigo 7.°, do n.º1 do artigo 27°, da al. a) do n.º 1 do artigo 28° e do art. 30° da Lei n.° 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que tundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Orquídea Agostinha Pereira da Silva Ferreira
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para avaliar a aceitabilidade das refeições escolares em crianças do 1.° ciclo através do desperdício de alimentos e as suas relações com a autopercepção da criança, grau de satisfação, avaliação antropométrica e estilos de vida.
 Categoria de Dados pessoais tratados: código de participante, dados sócio-demográficos (data de nascimento e sexo), dados antropométricos (peso, altura, perímetro da cintura), n.° de horas de sono/dia, prática de actividade física, habilitações literárias e profissão dos pais, percepção do desperdício, grau de satisfação e motivos de rejeição de alimentos.
 Entidades a quem podem ser comunicados: Centro de Saúde de Felgueiras, Extensão de

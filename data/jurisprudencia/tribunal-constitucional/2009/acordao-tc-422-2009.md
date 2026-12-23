@@ -567,7 +567,7 @@ Em suma, a impugnante insistiu que não foi devidamente notificada do teor da de
 
 Por sua vez, dos documentos juntos aos presentes autos pelo impugnado, resulta que:
 
-i) A deliberação impugnada – que foi aprovada na reunião da Comissão Política Nacional do PSD, em 2 de Julho de 2009 – foi notificada, mediante carta expedida, com registo postal (sem aviso de recepção) e dirigida a José António Sousa e Silva, para a sede do Partido Social Democrata, com morada na Rua Dr. José Jardim, n.º 32, 2410-124 Leiria;
+i) A deliberação impugnada – que foi aprovada na reunião da Comissão Política Nacional do PSD, em 2 de Julho de 2009 – foi notificada, mediante carta expedida, com registo postal (sem aviso de recepção) e dirigida a José António Sousa e Silva, para a sede do Partido Social Democrata, com morada na [morada];
 
 ii) A referida carta foi recebida em 13 de Julho de 2009, pelas 16h41, conforme se comprova pelo registo postal junto aos autos pelo impugnado.
 

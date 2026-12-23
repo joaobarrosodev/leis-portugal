@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:223145799:por
 title: Deliberação n.º 1056/2023
 short_title: null
-summary: Equiparação a bolseiro parcial, 21 horas semanais - Hugo Manuel Cerejo Felgueiras Mendonça
+summary: Equiparação a bolseiro parcial, 21 horas semanais - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 18 de setembro de 2023 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E.
 
-Hugo Manuel Cerejo Felgueiras Mendonça - autorizada a equiparação a bolseiro parcial, 21 horas semanais para a frequência de aulas nos 1.º e 2.º semestres e para o ensino clínico, mantendo a atividade no local de trabalho nas restantes horas e cumprindo o seu horário de 35h/semanais nas férias escolares, para frequentar o Curso do Mestrado em Enfermagem na Área de Especialização - Enfermagem Médico Cirúrgica na área de Enfermagem à Pessoa em Situação Crónica, para o ano letivo de 2023-2023. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a equiparação a bolseiro parcial, 21 horas semanais para a frequência de aulas nos 1.º e 2.º semestres e para o ensino clínico, mantendo a atividade no local de trabalho nas restantes horas e cumprindo o seu horário de 35h/semanais nas férias escolares, para frequentar o Curso do Mestrado em Enfermagem na Área de Especialização - Enfermagem Médico Cirúrgica na área de Enfermagem à Pessoa em Situação Crónica, para o ano letivo de 2023-2023. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2023-09-27. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

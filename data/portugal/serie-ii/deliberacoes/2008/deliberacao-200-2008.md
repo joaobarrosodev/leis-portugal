@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1146,7 +1148,7 @@ Usos compatíveis: são os usos que podem coexistir na mesma unidade (lote, parc
 
 2 CESUR, Grupo de Habitação e Urbanização (2000), "Regulamento do Plano de Pormenor do Núcleo Antigo de Alcochete - Versão Final", Lisboa. CESUR, Grupo de Dinâmicas Espaciais e Ambiente (2001), "Regulamento do Plano de Pormenor da Zona de Expansão Norte de Sines - Proposta", Lisboa.
 
-3 Rodrigues, Maria João Madeira; Sousa, Pedro Fialho de; Bonifácio, Horácio Manuel Pereira (1990),"Vocabulário técnico e crítico de arquitectura", Quimera Editores, Coimbra.
+3 Rodrigues, [nome]; Sousa, [nome] de; Bonifácio, [nome] (1990),"Vocabulário técnico e crítico de arquitectura", Quimera Editores, Coimbra.
 
 4 Sistema de gestão territorial e seus instrumentos, regime jurídico da urbanização e edificação.
 

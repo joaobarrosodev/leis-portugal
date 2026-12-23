@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:812140:por
 title: Deliberação n.º 1393/2009
 short_title: null
-summary: Designa a licenciada Almerinda Purificação Freitas Rodrigues Marques presidente do conselho clínico do Agrupamento
-  de Centros de Saúde Baixo Mondego III
+summary: Designa a licenciada [nome] presidente do conselho clínico do Agrupamento de Centros de Saúde Baixo Mondego III
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,17 +94,17 @@ validation:
 
 Nos termos do disposto no artigo25.º do Dec-[Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/lei/28-2008-456484) de 22 de Fevereiro, delibera-se o seguinte:
 
-1 - Designar para presidente do conselho clínico do ACES Baixo Mondego III a Licenciada Almerinda Purificação Freitas Rodrigues Marques, Assistente Graduada Medicina Geral e Familiar, cuja nota biográfica se anexa, com base na proposta do director executivo.
+1 - Designar para presidente do conselho clínico do ACES Baixo Mondego III a Licenciada [nome], Assistente Graduada Medicina Geral e Familiar, cuja nota biográfica se anexa, com base na proposta do director executivo.
 
 2 - O presente despacho produz efeitos à data da sua assinatura.
 
 17 de Abril de 2009. - O Conselho Directivo: João Pedro Pimentel, presidente - Rosa Reis Marques, vice-presidente - Joaquim Gomes da Silva, vogal - Mário Rui Ferreira, vogal.
 
-Nome: Almerinda da Purificação Freitas Rodrigues Marques
+Nome: [nome]
 
-Nome clínico: Almerinda Rodrigues
+Nome clínico: [nome]
 
-Data de nascimento: 18 de Março de 1960; Naturalidade: Lisboa
+Data de nascimento: [data]; Naturalidade: Lisboa
 
 Estado civil: Casada
 

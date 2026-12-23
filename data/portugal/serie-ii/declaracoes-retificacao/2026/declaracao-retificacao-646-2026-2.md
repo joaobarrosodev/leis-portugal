@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Onde se lê:
 | Unidade orgânica | Nome | Carreira | Tipo de vínculo | Mobilidade | Origem | Atribuição principal | Serviço integrador |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
-| CCN | Pedro Filipe Machado Sobral | Especialista B1* | CIT tempo Indeterminado |  | FCT, I. P. | Conhecimento Cientifico | AI2 E. P. E. |
+| CCN | [nome] | Especialista B1* | CIT tempo Indeterminado |  | FCT, I. P. | Conhecimento Cientifico | AI2 E. P. E. |
 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
 
 deve ler-se:
@@ -113,7 +115,7 @@ deve ler-se:
 | Unidade orgânica | Nome | Carreira | Tipo de vínculo | Mobilidade | Origem | Atribuição principal | Serviço integrador |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
-| CCN | Pedro Filipe Machado Sobral | Especialista B1* | CIT tempo Incerto PRR |  | FCT, I. P. | Conhecimento Científico | AI2 E. P. E. |
+| CCN | [nome] | Especialista B1* | CIT tempo Incerto PRR |  | FCT, I. P. | Conhecimento Científico | AI2 E. P. E. |
 | [...] | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
 
 21 de julho de 2026. - O Diretor-Adjunto da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, SA, Vítor Hugo Faria.

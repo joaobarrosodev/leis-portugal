@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:203731105:por
 title: Portaria n.º 812/2022
 short_title: null
-summary: Nomeação do Capitão-de-Fragata Francisco Maria da Câmara de Assunção para o cargo de «IMS NCI 0160-Staff Officer
-  (Information Services/Data Link)», no Internacional Military Staff, em Bruxelas, Bélgica
+summary: Nomeação do Capitão-de-Fragata [nome] para o cargo de «IMS NCI 0160-Staff Officer (Information Services/Data Link)»,
+  no Internacional Military Staff, em Bruxelas, Bélgica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º e dos artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dre/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear o 23691, CFR EN-AEL Francisco Maria da Câmara de Assunção, para o cargo «IMS NCI 0160 - Staff Officer (Information Services/Data Link)», no Internacional Military Staff (IMS), em Bruxelas, Bélgica em substituição do 20289, CFR EN-AEL Luís Filipe do Amaral Arsénio, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número], CFR EN-AEL [nome], para o cargo «IMS NCI 0160 - Staff Officer (Information Services/Data Link)», no Internacional Military Staff (IMS), em Bruxelas, Bélgica em substituição do [número], CFR EN-AEL [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

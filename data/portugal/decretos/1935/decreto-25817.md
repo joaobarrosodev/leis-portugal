@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25817-1935-535462
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25817-1935-535462
+  content_url: https://files.diariodarepublica.pt/1s/1935/09/20500/13231323.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:26:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c568ab79ec2316365fb2aea78da8c8917f6fb81852d18b89289fe07abd254c88
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:26:56Z'
+  checked_at: '2026-12-23T14:48:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25817
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/09/20500/13231323.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/09/20500/13231323.pdf)
+
+O decreto n.º 20:742, de 2 de Janeiro de 1932, criou um liceu municipal anexo ao curso agrícola professado na Escola Prática de Agricultura do Conde do S. Bento, em Santo Tirso. À experiência porém demonstrou que o funcionaméento conjunto das duas escolas, de índoles diversas, não é possível sem prejuízo dum e doutro ensino, não podendo mesmo manter-se a situação actual sem que se observem inconvenientes muito graves, segundo representou o conselho escolar.
+
+Por isso, tendo em: vista o disposto no artigo 1.º do decreto-lei n.º 21:706, do 17 de Setembro de 1932;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta é eu promulgo o seguinte:
+
+Artigo 1.º O liceu municipal criado na vila de Santo Tirso pelo decreto n.º 20:742, do 2 de Janeiro de 1932, é separado da Escola Prática de Agricultura do Conde de S. Bento e passará a reger-se pelas disposições legais respeitantes a liceus municipais.
+
+Art. 2.º O liceu a que so refere o artigo anterior será de frequência mixta e. emquanto não fôr fixada a respeetiva zona de influência. pedagógica, podorão nêle efeetuar-so matrículas independentemente de prova de residência.
+
+Art. 3.º A inscrição de alunos da 2.º e 3.º classes para o próximo ano escolar poderá efectuar-se até ao dia 25 do mês de Setembro e as matrículas dêsses alunos deverio efectuar-se até ao último dia dêsse mês.
+
+Art. 4.º Poderão ser requeridos exames de admissão à 1.º classe até ao mesmo dia 25 de Setembro, independentemente de prova de residência; as provas dêsses exames realizar-se-ão nos dias 1 e 2 de Outubro, sendo os resultados anunciados no dia 3 e devendo as matrículas efectuar-se até ao dia 5.
+
+Art. 5.º Emquanto não fôr nomeado reitor, desempenhará as respectivas funções o director da Escola Prática de Agricultura do Conde de S. Bento:
+
+8 único. A Câmara Municipal de Santo Tirso deverá fornecer edifício apropriado para o funcionamento do liceu, bem como o necessário mobiliário e material didáctico, até ao fm do ano corrente, e entretanto o liceu funcionará no edifício da referida Escola Prática.
+
+Art. 6.º Sorão admitidos requerimentos para nomeação de professores provisórios até ao dia 20 do mês de Setembro próximo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Setembro de 1985.— AxtÓxIO ÓSCAR DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — Eusébio Tamagnini de Matos Encarnação.

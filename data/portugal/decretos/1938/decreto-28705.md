@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28705-1938-366213
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28705-1938-366213
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/12000/08960896.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:30:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 126ea42cfe402f4a4834838e70671d51cd1244e964b52c9d5f78a835e71f0284
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:30:53Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28705
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/12000/08960896.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/12000/08960896.pdf)
+
+Considerando que se torna necessário adquirir munições de exercício para as peças de 120 milimetros na. casa Vickers-Armstrong, Ltd.;
+
+Considerando que uma das cláusulas do contrato a realizar entre o Govêrno Português e a firma adjudicatária é o modo de pagamento ;
+
+Considerando que pelas cláusulas do referido contrato de fornecimento os encargos contraídos deverão ser satisfeitos durante os anos de 1938 e 1939, sendo no primeiro 60 por cento da importância total e no ano seguinte 40 por cento;
+
+Considerando que na alinea e) do n.º 2) do artigo 112.º, capitulo 4.º, do orçamento do Ministério da Marinha para o ano económico de 1938 está inscrita uma verba onde tem cabimento a importância total das referidas munições;
+
+Com fundamento nas disposições da alínea «) do artigo 30.º do decreto n.º 22:257, de 25 de Fevereiro de 1933, e do artigo 4.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935;
+
+Usando da faculdade conterida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º E autorizado o Ministério da Marinha, por intermédio do conselho administrativo da Direcção dos Serviços do Material de Guerra e Tiro Naval, a celebrar com a casa Vickers-Armstrong, Ltd., o contrato para o fornecimento de munições de exercício para peças de 120 milímetros. = a
+
+Art. 2.º Fica autorizado o Ministério da Marinha a inscrever no seu orçamento para o ano económico de 1939 a quantia necessária ao pagamento da terceira e última prestação, nos termos do referido contrato.
+
+Publique-se e cumpra-se como nêle se contém.
+
+“Paços do Govêrno da República, 26 de Maio de 1988. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — António Farim Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+“MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS

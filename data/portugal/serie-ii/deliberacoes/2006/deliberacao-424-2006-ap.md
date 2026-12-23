@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 424/2006 - AP. - Por deliberação de 8 de Março de 2006 do conselho de administração do Hospital do Litoral Alentejano:
 
-Dr.ª Izilda Maria Pestana Gomes Matos Viegas, assistente de medicina do quadro de pessoal do Hospital José Joaquim Fernandes - Beja, em comisão de serviço no Hospital do Litoral Alentejano - nomeada adjunta da directora clínica com efeitos à data da deliberação. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assistente de medicina do quadro de pessoal do Hospital José [nome] - Beja, em comisão de serviço no Hospital do Litoral Alentejano - nomeada adjunta da directora clínica com efeitos à data da deliberação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Março de 2006. - A Presidente do Conselho de Administração, Adelaide Belo.

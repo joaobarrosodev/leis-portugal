@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Declaração de rectificação n.º 2877/2009
 
-Por ter sido publicado com inexactidão o despacho n.º 24958/2009, de 4 de Novembro, publicado no Diário da República, 2.ª série, n.º 221, de 13 de Novembro de 2009, que nomeia a licenciada Ana Sofia Pereira da Silveira para exercer as funções de adjunta do Gabinete do Ministro das Obras Públicas, Transportes e Comunicações, rectifica-se que, no n.º 1, onde se lê «[...] ficando autorizada a exercer as actividades previstas na alíneas a) e b) do n.º 2 do [Decreto-Lei n.º 196/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-1993-283772), de 27 de Maio» deve ler-se «[...] ficando autorizada a exercer as actividades previstas nas alíneas a) e b) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 196/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-1993-283772), de 27 de Maio».
+Por ter sido publicado com inexactidão o despacho n.º 24958/2009, de 4 de Novembro, publicado no Diário da República, 2.ª série, n.º 221, de 13 de Novembro de 2009, que nomeia a licenciada [nome] para exercer as funções de adjunta do Gabinete do Ministro das Obras Públicas, Transportes e Comunicações, rectifica-se que, no n.º 1, onde se lê «[...] ficando autorizada a exercer as actividades previstas na alíneas a) e b) do n.º 2 do [Decreto-Lei n.º 196/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-1993-283772), de 27 de Maio» deve ler-se «[...] ficando autorizada a exercer as actividades previstas nas alíneas a) e b) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 196/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-1993-283772), de 27 de Maio».
 
 13 de Novembro de 2009. - O Secretário-Geral, Santos Cardoso.
 

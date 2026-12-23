@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 199/2026/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 2457/2026, no Diário da República, 2.ª série, n.º 28, de 10 de fevereiro de 2026, referente à renovação da comissão de serviço de Maria da Graça Pires Campos no cargo de chefe de divisão do Laboratório de Físico-Química do Departamento de Riscos Alimentares e Laboratoriais, da Autoridade de Segurança Alimentar e Económica, retifica-se que onde se lê «da Licenciada Maria da Graça Pires Campos» deve ler-se «da Mestre Maria da Graça Pires Campos».
+Por ter sido publicado com inexatidão o Despacho n.º 2457/2026, no Diário da República, 2.ª série, n.º 28, de 10 de fevereiro de 2026, referente à renovação da comissão de serviço de [nome] no cargo de chefe de divisão do Laboratório de Físico-Química do Departamento de Riscos Alimentares e Laboratoriais, da Autoridade de Segurança Alimentar e Económica, retifica-se que onde se lê «da Licenciada [nome]» deve ler-se «da Mestre [nome]».
 
 A presente retificação reporta os seus efeitos à data de produção de efeitos do ato retificado.
 

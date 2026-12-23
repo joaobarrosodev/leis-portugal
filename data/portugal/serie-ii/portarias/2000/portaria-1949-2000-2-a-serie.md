@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Portaria n.º 1949/2000 (2.ª série)
 
-Portaria n.º 1949/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada que os candidatos licenciados em Medicina 4100300, ASP GRAD João Nuno Maia Rodrigues da Silva, 7100500, Sandra Cláudia de Sousa Magalhães Morgado, 7100400, Paulo Alexandre Henriques Cardoso da Costa, 7100200, Samuel David Gonçalves Vieira Mendes, e 7100300, Luís Miguel Vieira de Oliveira, sejam aumentados ao efectivo da Marinha e graduados no posto de subtenente a contar de 9 de Novembro de 2000, de harmonia com o disposto no n.º 4 do artigo 242.º do EMFAR, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, e no n.º 23.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, data a partir da qual lhes são devidos os respectivos vencimentos, de acordo com o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do respectivo posto de graduação.
+Portaria n.º 1949/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada que os candidatos licenciados em Medicina [número], ASP GRAD [nome], [número], [nome], [número], [nome], [número], [nome], e [número], [nome], sejam aumentados ao efectivo da Marinha e graduados no posto de subtenente a contar de 9 de Novembro de 2000, de harmonia com o disposto no n.º 4 do artigo 242.º do EMFAR, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, e no n.º 23.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, data a partir da qual lhes são devidos os respectivos vencimentos, de acordo com o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do respectivo posto de graduação.
 
 29 de Novembro de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

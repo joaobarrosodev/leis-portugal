@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 2171/2000 - AP. - Por deliberação de 29 de Junho de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Fernando Justo Tiago Lage e Fernando Manuel Moura Coutinho Torrinha - nomeados definitivamente, em resultado de concurso, chefes de serviço de radiologia do quadro deste Centro, ficando exonerados da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeados definitivamente, em resultado de concurso, chefes de serviço de radiologia do quadro deste Centro, ficando exonerados da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
-João Manuel Andrade Olias - nomeado definitivamente, em resultado de concurso, chefe de serviço de otorrinolaringologia do quadro deste Centro, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeado definitivamente, em resultado de concurso, chefe de serviço de otorrinolaringologia do quadro deste Centro, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
-Ana Isabel Pinto Ferreira e Susana Isabel Canhestro Assunção Bonito - nomeadas provisoriamente, por urgente conveniência de serviço, em resultado de concurso, técnicas de radiologia de 2.ª classe do quadro deste Centro, com efeitos 30 de Junho de 2000.
+[nome] - nomeadas provisoriamente, por urgente conveniência de serviço, em resultado de concurso, técnicas de radiologia de 2.ª classe do quadro deste Centro, com efeitos 30 de Junho de 2000.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

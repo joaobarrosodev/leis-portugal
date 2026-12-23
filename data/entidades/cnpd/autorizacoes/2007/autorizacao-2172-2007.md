@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:384
 title: Autorização da CNPD n.º 2172/2007
 short_title: null
-summary: MARIA DE LURDES GONÇALVES MELO LINDO - BAR A TECELAGEM — Videovigilância
+summary: '[nome] - BAR A TECELAGEM — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE LURDES GONÇALVES MELO LINDO - BAR A TECELAGEM'
+- 'Entidade: [nome] - BAR A TECELAGEM'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 2945/06
-AUTORIZAÇÃO N.° 217Z /2007 1. A empresa Maria de Lurdes Gonçalves Melo Lindo - Bar a Tecelagem veio notificar os tratamentos de videovigilância.
+AUTORIZAÇÃO N.° 217Z /2007 1. A empresa [nome] - Bar a Tecelagem veio notificar os tratamentos de videovigilância.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se colocar câmaras no interior do bar (incluindo zona de fumadores), esplanada, sala de matraquilhos (zona de exposição de trabalhos com acesso ao exterior), entrada do bar frente do edifício e quarto de arrumações.
 Através da deliberação n.º 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -95,7 +95,7 @@ DE PROTECÇAO DE DADOS 2. Verifica-se que a utilização do sistema agora notifi
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (*).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria de Lurdes Gonçalves Melo Lindo - Bar a
+1. Responsável pelo tratamento - [nome] - Bar a
 Tecelagem.
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

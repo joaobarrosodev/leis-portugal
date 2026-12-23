@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Edital n.º 1431/2003 (2.ª série)
 
-Edital n.º 1431/2003 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 18 de Novembro de 2003, e dada sem efeitos a suspensão da inscrição do Dr. Joaquim Santos Pinto (cédula profissional n.º 2612-P), que consta no edital n.º 1677/2002, publicado no Diário da República, 2.ª série, n.º 291, de 17 de Dezembro, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 1431/2003 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 18 de Novembro de 2003, e dada sem efeitos a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), que consta no edital n.º [número], publicado no Diário da República, 2.ª série, n.º 291, de 17 de Dezembro, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 20 de Novembro de 2003. - O Bastonário, José Miguel Júdice.

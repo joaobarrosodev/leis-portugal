@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ As vantagens que permitiam uma maior regularidade do trabalho da azenha em termo
 
 A partir da década de 1950 os moinhos começaram a entrar em decadência, devido nomeadamente: à florestação dos montes que impossibilitava que o vento chegasse com força às velas; à substituição do milho por outras culturas; à mecanização dos sistemas de moagem e proliferação das padarias que passaram a abastecer as aldeias de pão.
 
-Atualmente, encontramos moinhos de vento na Serra da Atalhada, Arroteia, Serras da Aveleira e Roxo, Gavinhos, Paradela de Lorvão e Portela de Oliveira. Existem moinhos de água no Rio Alva e nas ribeiras de Arcos, Carvalhais, Gondelim, Aveledo, Carvalho, Ameal, Lorvão e Presa.
+Atualmente, encontramos moinhos de vento na Serra da Atalhada, Arroteia, [nome], Gavinhos, [nome]. Existem moinhos de água no Rio Alva e nas ribeiras de Arcos, Carvalhais, Gondelim, Aveledo, Carvalho, Ameal, Lorvão e Presa.
 
-Com o objetivo de preservar a história dos moinhos de vento e de água e a memória dos seus moleiros, a Câmara Municipal de Penacova fez o aproveitamento na Portela de Oliveira, do espaço molinológico onde se insere o Museu do Moinho Vitorino Nemésio. Com o mesmo objetivo foi elaborado o presente regulamento.
+Com o objetivo de preservar a história dos moinhos de vento e de água e a memória dos seus moleiros, a Câmara Municipal de Penacova fez o aproveitamento na Portela de Oliveira, do espaço molinológico onde se insere o Museu do Moinho [nome]. Com o mesmo objetivo foi elaborado o presente regulamento.
 
-A história da produção de cal do concelho de Penacova remontará aos séc. XVII e XVIII, período em que se terá dado a construção do Forno do Pisão, nas proximidades de Lorvão, visando suprimir as necessidades do Mosteiro. Nas fontes escritas, os fornos de cal de Penacova são referidos a partir de 1860, indicando a expansão da produção de cal, para além da zona de influência do Mosteiro. A cal estaria presente, em representação do concelho, na Exposição Distrital de Coimbra de 1869 e no IV Congresso Beirão realizado em 1929.
+A história da produção de cal do concelho de Penacova remontará aos séc. XVII e XVIII, período em que se terá dado a construção do Forno do Pisão, nas proximidades de Lorvão, visando suprimir as necessidades do Mosteiro. Nas fontes escritas, os fornos de cal de Penacova são referidos a partir de 1860, indicando a expansão da produção de cal, para além da zona de influência do Mosteiro. A cal estaria presente, em representação do concelho, na Exposição Distrital de Coimbra de 1869 e no [nome] realizado em 1929.
 
 Ainda que possuindo diferentes estados de conservação, quem nos visita, poderá, ainda hoje, aperceber-se da importância desta indústria bem patente nos 23 fornos de cal ainda existentes no concelho, distribuídos por Ferrados, Sernelha, Arroeiras-Riba de Cima, Lorvão, Carregal-Fríumes, Galiana e, obviamente, no Casal de Santo Amaro, onde se localiza o maior e melhor conservado conjunto: 10 fornos, localizados em 2 núcleos distintos.
 
@@ -152,13 +154,13 @@ ii) Arroteia;
 
 iii) Aveleira;
 
-iv) Roxo;
+iv) [nome];
 
 v) Gavinhos;
 
 vi) Paradela e Lorvão;
 
-vii) Portela de Oliveira.
+vii) [nome].
 
 b) Aos moinhos de água, localizados:
 

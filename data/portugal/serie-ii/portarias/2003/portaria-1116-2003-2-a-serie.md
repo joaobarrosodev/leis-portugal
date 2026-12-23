@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,12 +95,12 @@ validation:
 
 Portaria n.º 1116/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 17 de Junho de 2003, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP SM Tecn.Man.Mat.Auto RC (00829097) Gonçalo Fernandes Rocha.
+ASP SM Tecn.Man.Mat.Auto RC ([número]) [nome].
 
-ASP AM Intendência RC (02616298) Luís Filipe Rego Viriato Vale Ascenção.
+ASP AM Intendência RC ([número]) [nome].
 
-ASP C CC RC (12377298) Nuno Miguel Matos e Lemos P. Guedes.
+ASP C CC RC ([número]) [nome].
 
-ASP SP Programador RC (19596899) Nuno Miguel Paulino da Silva.
+ASP SP Programador RC ([número]) [nome].
 
-7 de Agosto de 2003. - Por Subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Jorge Manuel Álvaro Conde Rendeiro, COR INF.
+7 de Agosto de 2003. - Por Subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

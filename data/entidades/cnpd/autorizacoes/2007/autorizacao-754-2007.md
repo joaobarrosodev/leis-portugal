@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2709
 title: Autorização da CNPD n.º 754/2007
 short_title: null
-summary: MARIA DA CONCEIÇÃO DO MONTE FERREIRA MONIZ BOTELHO (FARMÁCIA SÃO ROQUE) — Videovigilância
+summary: '[nome] (FARMÁCIA SÃO ROQUE) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DA CONCEIÇÃO DO MONTE FERREIRA MONIZ BOTELHO (FARMÁCIA SÃO ROQUE)'
+- 'Entidade: [nome] (FARMÁCIA SÃO ROQUE)'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 952/06
 AUTORIZAÇÃO N.º 754 /2007
 I - Pedido:
-1. Maria da Conceição do Monte Ferreira (Farmácia São Roque) veio notificar o tratamento de videovigilância a realizar na sua farmácia sita no Largo do Poço
+[nome] (Farmácia São Roque) veio notificar o tratamento de videovigilância a realizar na sua farmácia sita no [morada]
 Velho, 15, S. Roque, 9500 Ponta Delgada, Açores.
 A Requerente declara que não existe comissão de trabalhadores.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -127,7 +127,7 @@ Vem, ainda, a entidade requerente sustentar que existe uma janela no local, no e
 CNPD admite a instalação dessa câmara, após o período normal de trabalho do estabelecimento, isto é, em horário nocturno, salvaguardando o local. Isto porque durante o período diurno se supõe que ou o escritório está a ser utilizado por quem a ele tem acesso reservado ou se encontra encerrado.
 III - Conclusões:
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria da Conceição do Monte Ferreira (Farmácia
+1. Responsável pelo tratamento - [nome] (Farmácia
 São Roque)
 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39825-1954-679210
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39825-1954-679210
+  content_url: https://files.diariodarepublica.pt/1s/1954/09/21100/11041104.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:22:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 562b91ef95d4d0f35dbcfce45743ac5b85ee4c438019d37e40296c7bf7565f2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -88,18 +91,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:22:15Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39825
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/21100/11041104.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/21100/11041104.pdf)
+
+A definição de leite constante do artigo 2.º do Decreto n.º 36974 tem originado dúvidas de interpretação, sendo frequente o entendimento de que só poderá licitamente ser vendido como leite o produto entregue nas condições do citado artigo.
+
+Esta interpretação poderia conduzir a identificar o leite cuja gordura tivesse sido normalizada e o leite produzido por animais insuficientemente alimentados.
+
+Ora a disposição aludida limita-se a estabelecer a norma a que a produção deve subordinar-se para a entrega de leite próprio para consumo.
+
+De resto, aquela definição consta da legislação de quase todos os países e, no entanto, a normalização pratica-se, pelo menos, na Inglaterra, na Suíça, na Noruega, na Suécia, na Dinamarca, na Bélgica, na Alemanha, por vezes até muito abaixo do limite fixado nas nossas leis, como é o caso da Holanda, em que se estabeleceu o teor butiroso de 2,5 por cento.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. É aditado ao artigo 3.º do Decreto n.º 36 974, de 17 de Julho de 1948, o seguinte parágrafo:
+
+§ 4.º É permitida a normalização do teor butiroso do leite comum para os limites fixados na alínea b) deste artigo, desde que se efectue nos postos que exerçam funções de concentração ou nas centrais leiteiras e pastorizadoras.
+
+Publique-se e cumpra-se como nele se contém.
+
+"Paços do Governo da República, 22 de Setembro de 1954. — Fraxcisco Higino CRAavEIRO Lopes — António de Oliveira Salazar — Ulisses Cruz de Aguiar Cortês.

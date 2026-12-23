@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -322,7 +324,7 @@ b) A criação do espaço de recreio e lazer não carece da aprovação do plano
 
 ###### Artigo 15.º — Servidões administrativas e restrições de utilidade pública
 
-1 - Para além do que se estabelece no presente Regulamento para as áreas compreendidas nas RAN e REN, para os espaços-canais referidos no artigo 13.º, bem como para as ocorrências patrimoniais referidas no artigo 12.º, consideram-se ainda as seguintes servidões administrativas e restrições de utilidade pública, tal como se encontram representadas na carta de condicionantes, para as quais vigora o estipulado na lei:
+1 - Para além do que se estabelece no presente Regulamento para as áreas compreendidas nas [nome], para os espaços-canais referidos no artigo 13.º, bem como para as ocorrências patrimoniais referidas no artigo 12.º, consideram-se ainda as seguintes servidões administrativas e restrições de utilidade pública, tal como se encontram representadas na carta de condicionantes, para as quais vigora o estipulado na lei:
 
 a) Domínio público hídrico;
 

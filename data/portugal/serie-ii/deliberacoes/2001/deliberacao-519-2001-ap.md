@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,41 +90,41 @@ Autorizada a prorrogação do regime de horário acrescido, pelo período de 1 d
 
 Centro de Saúde da Figueira da Foz:
 
-Cristina Maria dos Reis Medina Pais Alves.
+[nome].
 
-Denisa Vitorino Carvalho Alves Ferreira.
+[nome].
 
-João Duarte Pedrosa Mendes.
+[nome].
 
-José Morais de Freitas.
+[nome].
 
-Maria Adelaide da Silva de Oliveira Gil Salgado.
+[nome].
 
-Maria Fernanda Silva Dias Alves.
+[nome].
 
-Maria Natália Custódio Caiano.
+[nome].
 
 Centro de Saúde de Mira:
 
-Maria Celeste Marques Caetano.
+[nome].
 
-Marília Lourenço Simões.
+[nome].
 
 Centro de Saúde de Montemor-o-Velho:
 
-Alamiro Azenha Saltão.
+[nome].
 
-Carmina Pessoa Cadima Cruz Lopes.
+[nome].
 
-Elisa Maria Jorge Machado Paredes.
+[nome].
 
-Filomena Maria Lourenço Ferreira Lopes Gonçalves.
+[nome].
 
-Isabel Maria Batista Rodrigues.
+[nome].
 
-Maria Madalena de Oliveira Madaleno Azul Mendes.
+[nome].
 
-Silvina de Jesus Jorge.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

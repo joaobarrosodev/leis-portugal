@@ -92,7 +92,7 @@ No requerimento de interposição de recurso, o Ministério Público afirma que 
 
 É o seguinte o teor da decisão recorrida:
 
-«A., SA, veio requerer a declaração de insolvência de B., residente na Rua …, …, ..., Apelação, alegando ter um crédito sobre a requerida resultante de capital em dívida de dois empréstimos concedidos à requerida e marido, garantidos por hipoteca.
+«A., SA, veio requerer a declaração de insolvência de B., residente na [morada] requerida resultante de capital em dívida de dois empréstimos concedidos à requerida e marido, garantidos por hipoteca.
 
 A questão que se coloca nesta sede é a da competência em razão da matéria deste Tribunal.
 

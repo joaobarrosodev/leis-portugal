@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:39241
 title: Autorização da CNPD n.º 12442/2011
 short_title: null
-summary: Ana Luisa Fernandes Neves Soares — estudo observacional para avaliar o risco cardiovascular na hipertensão associada
-  à obesidade
+summary: '[nome] — estudo observacional para avaliar o risco cardiovascular na hipertensão associada à obesidade'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Luisa Fernandes Neves Soares'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 14029/2011
 AUTORIZAÇÃO N.º 244Z12011
 I. Do Pedido
-Ana Luísa Fernandes Neves Soares, no âmbito da sua Tese de Doutoramento, notificou a
+[nome], no âmbito da sua Tese de Doutoramento, notificou a
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o risco cardiovascular na hipertensão associada à obesidade.
 O estudo será constituído por duas fases. Na primeira fase, serão incluídos no estudo 600 indivíduos, entre os 40 e os 70 anos de idade, com o diagnóstico conhecido de hipertensão arterial, inscritos na Unidade de Saúde Familiar Camélias, aleatoriamente seleccionados.
 Os indivíduos da amostra serão convidados pela investigadora, por via telefónica, a comparecer na Unidade de Saúde Familiar, para uma entrevista presencial com um investigador. Preferencialmente a entrevista será marcada na data de uma consulta do doente, de modo a evitar custos de deslocação para este último.
@@ -112,7 +111,7 @@ Da Conclusão
 Assim, nos termos conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida
 Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ana Luísa Fernandes Neves Soares
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

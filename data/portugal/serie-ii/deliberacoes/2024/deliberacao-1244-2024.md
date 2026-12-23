@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Por sua vez, delegação e a subdelegação de competências constituem instrume
 
 Ao abrigo do disposto no artigo 44.º e n.º 1 do artigo 46.º do Código do Procedimento Administrativo, do n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, do n.º 1 do artigo 109.º e artigo 110.º do Código do Contratos Públicos e do n.º 3 do artigo 5.º do [Decreto-Lei n.º 43/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2012-542864), de 23 de fevereiro, e no Ponto 13 da ata n.º 43/CD/2024 de 19 de agosto, o Conselho Diretivo da AMA delibera:
 
-1 - Delegar na Diretora do Departamento de Administração Geral, dirigente intermédio do 1.º grau, Ana Lúcia Ferreira Pimenta, a competência para:
+1 - Delegar na Diretora do Departamento de Administração Geral, dirigente intermédio do 1.º grau, [nome], a competência para:
 
 a) Autorizar as alterações orçamentais ao orçamento de funcionamento e de investimento da AMA, IP,
 

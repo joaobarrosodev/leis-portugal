@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 # Portaria n.º 1213/2001 (2.ª série)
 
-Portaria n.º 1213/2001 (2.ª série). - Louvo o capitão-de-fragata NIM 304472, José António Almeida da Costa Andrade, pela forma notável e muito dedicada, assim como pelos excelentes atributos profissionais e pessoais revelados no decurso do período em que esteve ao meu serviço, na qualidade de assessor militar para a Marinha.
+Portaria n.º 1213/2001 (2.ª série). - Louvo o capitão-de-fragata NIM [número], [nome], pela forma notável e muito dedicada, assim como pelos excelentes atributos profissionais e pessoais revelados no decurso do período em que esteve ao meu serviço, na qualidade de assessor militar para a Marinha.
 
 Durante o período em que exerceu funções, mostrou-se um indispensável assessor no âmbito específico dos assuntos da Marinha e, sobretudo, pela qualidade dos diversos estudos, informações, pareceres e publicações que foi incumbido de elaborar, face à inteligência, ao equilíbrio e ao sentido da realidade inerentes às suas propostas de solução.
 
@@ -98,10 +100,10 @@ No amplo conjunto de qualidades pessoais que caracterizam a sua personalidade, o
 
 A consciência e a noção correcta das questões ligadas à sua área de actividade, a vontade de bem servir e a sua disponibilidade permanente foram a tónica da sua acção, que, aliadas à sobriedade de atitudes, integridade de carácter, franqueza e lealdade para com todos os que com ele privaram, proporcionaram os bons resultados no seu contributo para a minha acção governativa.
 
-Deste modo, é-me particularmente grato reputar o comandante Costa Andrade de excelente oficial, que muito dignifica e enobrece o seu ramo e qualificar os seus serviços, em prol dos superiores interesses nacionais, como extraordinários, relevantes e muito distintos, dos quais resultou lustre e honra para as Forças Armadas e para a Defesa Nacional.
+Deste modo, é-me particularmente grato reputar o comandante Costa [nome] de excelente oficial, que muito dignifica e enobrece o seu ramo e qualificar os seus serviços, em prol dos superiores interesses nacionais, como extraordinários, relevantes e muito distintos, dos quais resultou lustre e honra para as Forças Armadas e para a Defesa Nacional.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-fragata NIM 304472, José António Almeida da Costa Andrade.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-fragata NIM [número], [nome].
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

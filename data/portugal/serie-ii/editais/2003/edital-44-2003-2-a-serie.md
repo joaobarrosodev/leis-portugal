@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,19 +176,19 @@ f) Outras experiências consideradas relevantes.
 
 7 - O júri do concurso terá a seguinte composição:
 
-Presidente - Maria José Baltazar dos Reis Pinto Gouveia, professora-coordenadora da Escola Superior de Enfermagem de Faro.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Faro.
 
 Vogais efectivos:
 
-1.º Idalina Maria da Palma Correia Ranhola, professora-adjunta da Escola Superior de Enfermagem de Beja.
+1.º [nome], professora-adjunta da Escola Superior de Enfermagem de Beja.
 
-2.º Maria Teresa Guadalupe Sousa Pataca Carapinha Santos, professora-adjunta da Escola Superior de Enfermagem de São João de Deus, Évora.
+2.º [nome], professora-adjunta da Escola Superior de Enfermagem de São João de Deus, Évora.
 
 Vogais suplentes:
 
-1.º Maria Margarida Tomás Cândido Boavida Malcata, professora-adjunta da Escola Superior de Enfermagem de Portalegre.
+1.º [nome], professora-adjunta da Escola Superior de Enfermagem de Portalegre.
 
-2.º Gertrudes Maria Carola Silva, professora-adjunta da Escola Superior de Enfermagem de São João de Deus, Évora.
+2.º [nome], professora-adjunta da Escola Superior de Enfermagem de São João de Deus, Évora.
 
 7.1 - O 1.º vogal efectivo substitui o presidente nas suas faltas e impedimentos.
 

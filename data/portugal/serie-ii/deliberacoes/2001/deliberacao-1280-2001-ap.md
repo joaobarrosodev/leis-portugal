@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 1280/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a renovação do horário acrescido de quarenta e duas horas semanais, por três meses, com início em 1 de Maio de 2001, aos seguintes enfermeiros do serviço de neonatologia:
 
-Maria Adelaide Pereira - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Maria Albertina Faria Silva - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Celeste Rainha Castro Lobo - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Fátima Machado Gonçalves - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria José Carvalho Ferreira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Lurdes Alves Senra - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Rosa Maria Mendes Castro - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Susana Raquel Correia Lopes Reis - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
 30 de Maio de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

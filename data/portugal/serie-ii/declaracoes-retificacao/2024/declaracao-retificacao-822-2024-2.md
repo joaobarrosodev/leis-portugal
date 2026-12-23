@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 822/2024/2
 
-Por ter saído com inexatidão o [Aviso n.º 21133/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21133-2024-888686998), publicado no Diário da República, 2.ª série, n.º 185, de 24 de setembro de 2024, retifica-se que, onde se lê "José Carlos Pacheco Pereira" deve ler-se "José Carlos Pacheco da Silva".
+Por ter saído com inexatidão o [Aviso n.º 21133/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21133-2024-888686998), publicado no Diário da República, 2.ª série, n.º 185, de 24 de setembro de 2024, retifica-se que, onde se lê "[nome]" deve ler-se "[nome]".
 
 24 de setembro de 2024. - A Presidente do Conselho Geral, Elisabete Maria Tavares Carreira.
 

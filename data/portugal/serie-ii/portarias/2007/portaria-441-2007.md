@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1467662:por
 title: Portaria n.º 441/2007
 short_title: null
-summary: Concede a medalha de cobre de coragem, abnegação e humanidade aos nadadores-salvadores Bruno Silva e Fábio Mestrinho
+summary: Concede a medalha de cobre de coragem, abnegação e humanidade aos nadadores-salvadores [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 441/2007
 
-Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade aos nadadores-salvadores Bruno Silva e Fábio Mestrinho pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na praia da Zambujeira do Mar em 23 de Outubro de 2006 onde, ao verificarem que duas banhistas se encontravam isoladas, em difícil situação, sobre umas rochas quase submersas, uma a cerca de 150 m e outra a cerca de 200 m da praia, lançaram-se à água para as socorrer, enfrentando uma ondulação com 3 a 4 m e as fortíssimas correntes que se faziam sentir, subiram às rochas, colocaram cintos de salvação nas banhistas e, com a ajuda de uns cabos dos bombeiros, conduziram-nas de regresso à praia, tendo assim resgatado com vida essas banhistas e constituindo esta acção um importante serviço na salvação de náufragos.
+Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade aos nadadores-salvadores [nome] pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na praia da Zambujeira do Mar em 23 de Outubro de 2006 onde, ao verificarem que duas banhistas se encontravam isoladas, em difícil situação, sobre umas rochas quase submersas, uma a cerca de 150 m e outra a cerca de 200 m da praia, lançaram-se à água para as socorrer, enfrentando uma ondulação com 3 a 4 m e as fortíssimas correntes que se faziam sentir, subiram às rochas, colocaram cintos de salvação nas banhistas e, com a ajuda de uns cabos dos bombeiros, conduziram-nas de regresso à praia, tendo assim resgatado com vida essas banhistas e constituindo esta acção um importante serviço na salvação de náufragos.
 
 19 de Abril de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

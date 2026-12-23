@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Para os devidos efeitos se torna público que tendo sido publicado com inexactid
 
 No ponto 26 do referido aviso - Composição e identificação do júri, assim onde se lê:
 
-"Posto de trabalho B e H: Eng.º José António (...).", deverá ler-se "Posto de trabalho B e H: Presidente - Eng.º José António (...).";
+"Posto de trabalho B e H: Eng.º [nome] (...).", deverá ler-se "Posto de trabalho B e H: Presidente - Eng.º [nome] (...).";
 
-"Posto de trabalho C: Dr. José Miguel (...).", deverá ler-se "Posto de trabalho C: Presidente - Dr. José Miguel (...).";
+"Posto de trabalho C: Dr. [nome] (...).", deverá ler-se "Posto de trabalho C: Presidente - Dr. [nome] (...).";
 
-"Posto de trabalho E: Eng.º José António (...).", deverá ler-se "Posto de trabalho E: Presidente - Eng.º José António (...).";
+"Posto de trabalho E: Eng.º [nome] (...).", deverá ler-se "Posto de trabalho E: Presidente - Eng.º [nome] (...).";
 
-"Posto de trabalho F: Eng.º José António (...).", deverá ler-se "Posto de trabalho F: Presidente - Eng.º José António (...).";
+"Posto de trabalho F: Eng.º [nome] (...).", deverá ler-se "Posto de trabalho F: Presidente - Eng.º [nome] (...).";
 
-"Posto de trabalho G: Dr. José Miguel (...).", deverá ler-se "Posto de trabalho G: Presidente - Dr. José Miguel (...).";
+"Posto de trabalho G: Dr. [nome] (...).", deverá ler-se "Posto de trabalho G: Presidente - Dr. [nome] (...).";
 
-"Posto de trabalho I: Eng.º José António (...).", deverá ler-se "Posto de trabalho I: Presidente - Eng.º José António (...).".
+"Posto de trabalho I: Eng.º [nome] (...).", deverá ler-se "Posto de trabalho I: Presidente - Eng.º [nome] (...).".
 
 No ponto 27 do referido aviso, assim onde se lê "Nos termos do n.º 3 do artigo 3.º do [Decreto-Lei n.º 29/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2001-315563) (...).", deverá ler-se "Nos termos do n.º 3 do artigo 3.º do [Decreto-Lei n.º 29/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2001-315563) (...). E nos termos do n.º 2 do mesmo artigo nos concursos em que o número de lugares a preencher seja inferior a 10 e igual ou superior a três, é garantida a reserva de um lugar para candidatos com deficiência."
 

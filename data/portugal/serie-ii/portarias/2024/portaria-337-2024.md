@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,15 +126,15 @@ A Secretaria-Geral do Ministério da Administração Interna é a entidade respo
 
 Neste contexto, a área governativa da Administração Interna procura estabelecer parcerias de colaboração com as autarquias locais para a execução das responsabilidades de construção e reabilitação de instalações e edifícios.
 
-Considerando que os municípios constituem parceiros privilegiados do Governo na manutenção de um Estado seguro e dando cumprimento à programação prevista no [Decreto-Lei n.º 54/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2022-187413390), de 12 de agosto, torna-se necessária a celebração de um contrato de cooperação interadministrativo entre a área governativa da administração interna, através da Secretaria-Geral do Ministério da Administração Interna com o Município de Moura, tendo em vista a empreitada de reabilitação da Esquadra da PSP de Moura.
+Considerando que os municípios constituem parceiros privilegiados do Governo na manutenção de um Estado seguro e dando cumprimento à programação prevista no [Decreto-Lei n.º 54/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2022-187413390), de 12 de agosto, torna-se necessária a celebração de um contrato de cooperação interadministrativo entre a área governativa da administração interna, através da Secretaria-Geral do Ministério da Administração Interna com o Município de Moura, tendo em vista a empreitada de reabilitação da Esquadra da PSP [nome].
 
-O encargo orçamental decorrente da contratação de empreitada e da fiscalização e coordenação de segurança em obra para a reabilitação da Esquadra da PSP de Moura, durante os anos económicos 2024 e 2025, tem o valor global de 692 869,18 EUR (seiscentos e noventa e dois mil, oitocentos e sessenta e nove euros e dezoito cêntimos), ao qual acresce IVA à taxa legal em vigor.
+O encargo orçamental decorrente da contratação de empreitada e da fiscalização e coordenação de segurança em obra para a reabilitação da Esquadra da PSP [nome], durante os anos económicos 2024 e 2025, tem o valor global de 692 869,18 EUR (seiscentos e noventa e dois mil, oitocentos e sessenta e nove euros e dezoito cêntimos), ao qual acresce IVA à taxa legal em vigor.
 
 Assim, considerando que a autorização para a assunção de encargos plurianuais prevista no n.º 2 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual, no âmbito das medidas de infraestruturas, armamento e equipamento de proteção individual do [Decreto-Lei n.º 54/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2022-187413390), de 12 de agosto, desde que a entidade não tenha pagamentos em atraso, é da competência do membro do Governo responsável pela área setorial, nos termos do disposto no n.º 7 do artigo 44.º do [Decreto-Lei n.º 17/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2024-839477381), de 19 de janeiro, conjugado com o disposto no artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, e no n.º 2 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual, manda o Governo, pela Secretária de Estado da Administração Interna, no uso das competências delegadas nos termos da alínea e) do n.º 4 do [Despacho n.º 6605/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6605-2022-183941535), publicado no Diário da República, 2.ª série, n.º 101, de 25 de maio de 2022, o seguinte:
 
 ###### Artigo 1.º
 
-Fica a Secretaria-Geral do Ministério da Administração Interna autorizada a assumir os encargos orçamentais relativos ao Contrato de Cooperação Interadministrativo com o Município de Moura, tendo em vista a empreitada de reabilitação da Esquadra da PSP de Moura, para os anos de 2024 e 2025, até ao montante máximo de 692 869,18 EUR(seiscentos e noventa e dois mil, oitocentos e sessenta e nove euros e dezoito cêntimos), valor ao qual acresce IVA à taxa legal em vigor.
+Fica a Secretaria-Geral do Ministério da Administração Interna autorizada a assumir os encargos orçamentais relativos ao Contrato de Cooperação Interadministrativo com o Município de Moura, tendo em vista a empreitada de reabilitação da Esquadra da PSP [nome], para os anos de 2024 e 2025, até ao montante máximo de 692 869,18 EUR(seiscentos e noventa e dois mil, oitocentos e sessenta e nove euros e dezoito cêntimos), valor ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

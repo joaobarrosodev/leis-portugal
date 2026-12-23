@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,40 +98,40 @@ Capitão:
 
 Quadro de Oficiais ENGAER
 
-TEN ENGAER 127734-A Bruno Miguel Tavares Carreiro DMA
+TEN ENGAER [número] [nome]
 
 Quadro de Oficiais ENGAED
 
-TEN ENGAED 127760-L Adelaide Catarina Franco Gaspar Paiva Gonçalves AFA
+TEN ENGAED [número] [nome]
 
-TEN ENGAED 127745-G João Henrique Andrade Cardoso DI
+TEN ENGAED [número] [nome]
 
 Quadro de Oficiais ENGEL
 
-TEN ENGEL 127725-B André de Almeida Campos DE
+TEN ENGEL [número] [nome] DE
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
-TEN MED 134049-C João Pedro Torres de Carvalho Teixeira de Vasconcelos DS
+TEN MED [número] [nome]
 
 Quadro de Oficiais PSI
 
-TEN PSI 120630-D Cristina Paula de Almeida Fachada CPSIFA
+TEN PSI [número] [nome]
 
-TEN PSI 126154-B Sandra Maria Guerreiro Branquinho Arvelos CPSIFA
+TEN PSI [número] [nome]
 
 Quadro de Oficiais ADMAER
 
-TEN ADMAER 112236-D Luís Manuel Madeira Godinho DFFA
+TEN ADMAER [número] [nome]
 
-TEN ADMAER 127751-A Ana Carina da Costa e Silva Martins Esteves DFFA
+TEN ADMAER [número] [nome]
 
 Quadro de Oficiais JUR
 
-TEN JUR 130004-A Anabela Pereira Brandão DP
+TEN JUR [número] [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12 do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-1 de Outubro de 2008. - Por Delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+1 de Outubro de 2008. - Por Delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

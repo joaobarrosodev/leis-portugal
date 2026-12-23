@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,33 +112,33 @@ O n.º 1 da portaria n.º 1253/2006, publicada no Diário da República, 2.ª s�
 
 Representantes dos caçadores:
 
-Carlos Alberto da Conceição Silva.
+[nome].
 
-José Carlos Fernandes Sousa.
+[nome].
 
-José Joaquim Messias Calado.
+[nome].
 
 Representantes dos agricultores:
 
-António Francisco Figueiras.
+[nome].
 
-João António Rio Rosa Bravo.
+[nome].
 
 Representante das organizações não governamentais do ambiente:
 
-João Luís Monteiro Valadares Seixas.
+[nome].
 
 Autarca de freguesia:
 
-Joaquim Pedro Martins Parreira Cruz.
+[nome].
 
 Representante da Autoridade Florestal Nacional:
 
-José da Silva Gomes Rodrigues.
+[nome].
 
 Representante do Instituto da Conservação da Natureza e da Biodiversidade:
 
-Raquel Ventura.».
+[nome].».
 
 22 de Abril de 2009. - Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Ascenso Luís Seixas Simões, Secretário de Estado do Desenvolvimento Rural e das Florestas.
 

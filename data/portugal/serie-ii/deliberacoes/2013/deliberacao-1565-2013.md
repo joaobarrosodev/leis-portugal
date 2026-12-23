@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1496424:por
 title: Deliberação n.º 1565/2013
 short_title: null
-summary: Delegação e subdelegação de funções na licenciada Gabriela Cristina Lopes de Almeida Barbosa, como diretora técnica
-  do CED D. Maria Pia
+summary: Delegação e subdelegação de funções na licenciada [nome], como diretora técnica do [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +98,11 @@ validation:
 
 O [Decreto-Lei n.º 77/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2012-553937), de 26 de março definiu a missão e as atribuições da Casa Pia de Lisboa, I. P. (CPL, I. P.), tendo a Portaria n.º 24/2013, de 24 de janeiro procedido à definição da organização interna desta Instituição, prevendo este diploma, no n.º 3 do seu artigo 2.º, que os diretores executivos podem ser coadjuvados por diretores técnicos, cargos de direção intermédia de 3.º grau, os quais exercem as funções que lhe sejam delegadas ou subdelegadas.
 
-Assim, e considerando a necessidade de garantir o bom funcionamento do Centro de Educação e Desenvolvimento D. Maria Pia da CPL, I. P., assegurando uma gestão mais célere e desburocratizada dos serviços do CED, nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro e da deliberação n.º 650/2013, publicada no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro, foram delegadas e subdelegadas por despacho de 24 de abril de 2013, do diretor executivo Manuel António Ramalho Ventura de 24 de abril de 2013, na licenciada Gabriela Cristina Lopes de Almeida Barbosa, diretora técnica cargo intermédio de 3.º grau, as competências para a prática dos seguintes atos:
+Assim, e considerando a necessidade de garantir o bom funcionamento do Centro de Educação e Desenvolvimento [nome], I. P., assegurando uma gestão mais célere e desburocratizada dos serviços do CED, nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro e da deliberação n.º 650/2013, publicada no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro, foram delegadas e subdelegadas por despacho de 24 de abril de 2013, do diretor executivo [nome] de 24 de abril de 2013, na licenciada [nome], diretora técnica cargo intermédio de 3.º grau, as competências para a prática dos seguintes atos:
 
 1 - Em matéria de processos de gestão, e no âmbito do ensino secundário e FIDC:
 
-1.1 - Intervir nos processos de planeamento e controlo, no âmbito dos quais apresenta contributos para o projeto socioeducativo, plano de ação e relatório anual do CED D. Maria Pia, assegurando a respetiva monitorização.
+1.1 - Intervir nos processos de planeamento e controlo, no âmbito dos quais apresenta contributos para o projeto socioeducativo, plano de ação e relatório anual do [nome], assegurando a respetiva monitorização.
 
 1.2 - Intervir no processo de gestão de recursos humanos, no âmbito dos colaboradores avaliados pelo SIADAP, competindo-lhe:
 
@@ -135,7 +136,7 @@ Assim, e considerando a necessidade de garantir o bom funcionamento do Centro de
 
 3.4 - Identificar as necessidades de matérias-primas e equipamentos no âmbito do ensino secundário e FICD.
 
-4 - Nos termos do artigo 41, n.º 2 do Código do Procedimento Administrativo, fica designada a diretora técnica, Gabriela Cristina Lopes de Almeida Barbosa, para substituir o diretor executivo nas ausências, faltas ou impedimentos.
+4 - Nos termos do artigo 41, n.º 2 do Código do Procedimento Administrativo, fica designada a diretora técnica, [nome], para substituir o diretor executivo nas ausências, faltas ou impedimentos.
 
 5 - As delegações de competências aqui estabelecidas realizam-se sem prejuízo do poder de superintendência e de avocação e produzem efeitos a 1 de abril de 2013, considerando-se desde já ratificados todos os atos entretanto praticados pela diretora técnica que se incluam no âmbito desta delegação de competências.
 

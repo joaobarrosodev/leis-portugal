@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,29 +94,29 @@ Onde se lê:
 
 «Composição do júri:
 
-Presidente: Lara Marlene Fernandes Quintela, técnico superior das áreas de diagnóstico e terapêutica especialista de Audiologia, da Unidade Local de Saúde de Matosinhos.
+Presidente: [nome], técnico superior das áreas de diagnóstico e terapêutica especialista de Audiologia, da Unidade Local de Saúde de Matosinhos.
 
-1.º Vogal efetivo: Cátia Pereira Lameira, técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde Viseu Dão-Lafões, E. P. E.;
+1.º Vogal efetivo: [nome], técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde Viseu Dão-Lafões, E. P. E.;
 
-2.º Vogal efetivo: Ana Cristina Fernandes Lopes, técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde de Coimbra;
+2.º Vogal efetivo: [nome], técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde de Coimbra;
 
-1.º Vogal: Ana Cristina Fernandes Lopes, técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde Coimbra;
+1.º Vogal: [nome], técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde Coimbra;
 
-2.º Vogal: Jacinta Ramos Borges, técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde da Guarda.»
+2.º Vogal: [nome], técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde da Guarda.»
 
 deve ler-se:
 
 «Composição do júri:
 
-Presidente: Lara Marlene Fernandes Quintela, técnico superior das áreas de diagnóstico e terapêutica especialista de Audiologia, da Unidade Local de Saúde de Matosinhos.
+Presidente: [nome], técnico superior das áreas de diagnóstico e terapêutica especialista de Audiologia, da Unidade Local de Saúde de Matosinhos.
 
-1.ª Vogal Efetiva: Cátia Pereira Lameira, técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde Viseu Dão-Lafões, E. P. E.
+1.ª Vogal Efetiva: [nome], técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde Viseu Dão-Lafões, E. P. E.
 
-2.ª Vogal Efetiva: Sofia da Silva Ferreira, técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde Viseu Dão-Lafões, E. P. E.
+2.ª Vogal Efetiva: [nome], técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde Viseu Dão-Lafões, E. P. E.
 
-1.ª Vogal Suplente: Ana Cristina Fernandes Lopes, técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde Coimbra.
+1.ª Vogal Suplente: [nome], técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde Coimbra.
 
-2.ª Vogal Suplente: Jacinta Ramos Borges, técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde da Guarda.»
+2.ª Vogal Suplente: [nome], técnico superior das áreas de diagnóstico e terapêutica de Audiologia, da Unidade Local de Saúde da Guarda.»
 
 25 de maio de 2026. - O Diretor dos Recursos Humanos, Fernando José Andrade Ferreira de Almeida.
 

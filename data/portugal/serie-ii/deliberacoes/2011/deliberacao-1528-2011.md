@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1075841:por
 title: Deliberação n.º 1528/2011
 short_title: null
-summary: Nomeação da licenciada Maria Alzira Custódio Vaz no cargo de directora do Departamento de Estudos Recursos Humanos
-  e Administração Geral da ARSC, I. P.
+summary: Nomeação da licenciada [nome] no cargo de directora do Departamento de Estudos Recursos Humanos e Administração Geral
+  da ARSC, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Por aviso publicado no Diário da República, 2.ª série, n.º 197 de 11 de Outubro de 2010 e na Bolsa de Emprego Publico (BEP) publicitou a Administração Regional de Saúde do Centro, I. P (ARSC) o procedimento concursal comum para provimento do cargo de Director do Departamento de Estudos, Recursos Humanos e Administração Geral, do Cargo de Direcção Intermédia de 1.º Grau da ARSC, IP dando assim cumprimento aos procedimentos prévios estabelecidos nos n.os 1 e 2 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto;
 
-Considerando que, o júri do procedimento concursal para provimento do cargo de Direcção Intermédia de 1.º Grau do Departamento de Estudos, Recursos Humanos e Administração Geral, tendo concluído a aplicação dos métodos de selecção, que foram a avaliação curricular e a entrevista pública, elaborou proposta de nomeação da Licenciada Maria Alzira Vaz, invocando as razões de escolha deste candidato;
+Considerando que, o júri do procedimento concursal para provimento do cargo de Direcção Intermédia de 1.º Grau do Departamento de Estudos, Recursos Humanos e Administração Geral, tendo concluído a aplicação dos métodos de selecção, que foram a avaliação curricular e a entrevista pública, elaborou proposta de nomeação da Licenciada [nome], invocando as razões de escolha deste candidato;
 
 Considerando que, os fundamentos da escolha desta candidata assentaram em juízo ponderado dos referidos métodos de selecção, e nos respectivos critérios de apreciação previamente definidos, de acordo com a avaliação e fundamentação que constam das deliberações do júri exaradas nas actas que integram o procedimento concursal;
 
@@ -105,82 +107,12 @@ Considerando que, de acordo com a avaliação do júri, a referida técnica supe
 
 Considerando que a apreciação do mérito da candidata resultou da conjugação da reconhecida experiência, formação e qualificação profissionais no âmbito das actividades a desenvolver pelo Departamento de Estudos, Recursos Humanos e Administração Geral, com um perfil que denota bons conhecimentos da gestão por objectivos e visão estratégica, bem como capacidade de liderança, orientação para os resultados, sentido de responsabilidade, capacidade de inovação, abertura à mudança e a novos desafios, demonstrando ainda no decurso da entrevista que o curriculum apresentado, do qual se publica síntese ilustrativa, corresponde às funções do cargo;
 
-Por isso, e nos termos dos n.os 8 e 9 do artigo 21.º da lei invocada, nomeia-se em comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, a técnica superior do mapa de pessoal da Universidade de Coimbra - Estrutura Central, Dr.ª Maria Alzira Vaz, no cargo de Director do Departamento de Estudos, Recursos Humanos e Administração Geral, com efeitos a 11 de Abril de 2011.
+Por isso, e nos termos dos n.os 8 e 9 do artigo 21.º da lei invocada, nomeia-se em comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, a técnica superior do mapa de pessoal da Universidade de Coimbra - Estrutura Central, Dr.ª [nome], no cargo de Director do Departamento de Estudos, Recursos Humanos e Administração Geral, com efeitos a 11 de Abril de 2011.
 
 22 de Março de 2011. - O Presidente do Conselho Directivo, Dr. João Pedro Pimentel.
 
 Nota curricular
 
-Maria Alzira Custódio Vaz
-
-1986 - Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra.
-
-2005 - Curso de Pós-Graduação em Direito do Trabalho, pelo Instituto de Direito das Empresas e do Trabalho - Faculdade de Direito da Universidade de Coimbra.
-
-2008 - Curso de Gestão Pública para Dirigentes da Administração Pública - FORGEP - pelo Instituto Nacional de Administração (INA).
-
-1986 - Estágio de Advocacia.
-
-1987 - Estágio em Gestão de Recursos Humanos, pelo Instituto de Emprego e Formação Profissional (IEFP), com parte prática realizada nas Fábricas Triunfo, S. A.
-
-1996/97 - Estágio para Ingresso na Carreira de Inspecção Superior do quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho.
-
-Experiência profissional
-
-2000/2011 - Universidade de Coimbra
-
-Desde Janeiro de 2011 - Cargo: Chefe de Divisão da Formação e Desenvolvimento.
-
-De Janeiro de 2004 a Janeiro de 2011 - Cargo: Chefe de Divisão de Recursos Humanos.
-
-Outras atribuições/responsabilidades:
-
-Participação em projectos:
-
-Elemento do Conselho da Qualidade dos Serviços certificados da Administração da Universidade.
-
-Elemento do Grupo de Trabalho para criação do sistema de avaliação de desempenho da Universidade de Coimbra - SIADAP (nomeação por despacho reitoral).
-
-Elemento representativo da Administração, no Grupo de Trabalho de apoio ao processo de Reconversão Profissional (nomeação por despacho reitoral).
-
-Elemento do Grupo de Trabalho constituído para análise do Quadro de Pessoal, resultante da reestruturação dos Serviços da Estrutura Central desta Universidade (nomeação por despacho reitoral).
-
-Acompanhamento do projecto de instalação do sistema informático SAP-HR.
-
-Participação em grupos de trabalho para auto-avaliação dos serviços.
-
-Orientação de estágios profissionais.
-
-Presidente e vogal de júris em vários concursos.
-
-Intervenção em seminários:
-
-Palestrante em Seminário: Painel sobre a Certificação da Qualidade, segundo a Norma NP EN ISO9001:2000, da Administração da Universidade de Coimbra, no seminário "Qualidade nos Serviços Públicos - Um Novo Desafio", realizado pela Vice-Presidência do Governo Regional da Madeira, em 21 de Outubro de 2003.
-
-Palestrante em dois seminários: "O Processo de Procura de Emprego" - abordado na perspectiva de um Gestor de Recursos Humanos.
-
-2000/2004 - Técnica Superior: responsável pelos serviços da Divisão de Pessoal da Administração da Universidade de Coimbra.
-
-1996/1999 - Instituto de Desenvolvimento e Inspecção das Condições de Trabalho
-
-1997/1999 - Cargo: Inspectora do Trabalho, na Delegação de S. João da Madeira do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho (IDICT).
-
-1996/1997 - De Dezembro de 1996 a Dezembro de 1997: Frequência de estágio para ingresso na carreira de inspecção superior do grupo de pessoal técnico de inspecção.
-
-1994/1996 - Sócia gerente de uma sociedade comercial.
-
-1989/1994 - Grupo Triunfo - Cargo: Directora de Recursos Humanos. Responsável pela Gestão de Recursos Humanos das várias Empresas do Grupo Triunfo.
-
-De Janeiro a Agosto de 1993 - Cargo: Responsável pelo Departamento de Recursos Humanos da Área Norte
-
-De Janeiro de 1991 a Agosto de 1993 - Cargo: Assessora para Assuntos de Pessoal do Director Geral
-
-De Fevereiro a Dezembro de 1990 - Cargo: Adjunta do Director de Pessoal
-
-1987/1988 - Docente do Ensino Secundário:
-
-Escola Secundária da Quinta das Flores em Coimbra
-
-Escola Secundária de Oliveira do Hospital
+[…]
 
 204549741

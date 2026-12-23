@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 1758/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida mencionado seja promovido ao posto de coronel, sendo corrigidas as antiguidades nos diferentes postos por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, considerando a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro:
 
-TCOR PILAV REF 000288-H, Pedro Manuel Caldeira de Castel-Branco Giraldes.
+TCOR PILAV REF [número], [nome].
 
 Com a aplicação do referido diploma legal, compete-lhe a correcção de antiguidade conforme se indica:
 
@@ -112,7 +114,7 @@ Tenente-coronel, com a antiguidade de 13 de Maio de 1974;
 
 Coronel, com a antiguidade de 4 de Novembro de 1978.
 
-Fica intercalado na escala de antiguidade da sua especialidade à esquerda do então COR/PILAV 000153-J, Fernando Pedroso de Almeida, e à direita do então COR/PILAV 000154-G, Manuel José Alvarenga de Sousa Santos.
+Fica intercalado na escala de antiguidade da sua especialidade à esquerda do então COR/PILAV [número], [nome], e à direita do então COR/PILAV [número], [nome].
 
 É integrado no escalão 4 da estrutura remuneratória do respectivo posto, nos termos da alínea a) do n.º 1 do artigo 10.º do [Decreto-Lei n.º 307/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-1991-674437), de 17 de Agosto.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Deliberação n.º 2078/2009
 
-Projecto de execução da Escola EB1+JI Custódia Marques, em Porto Salvo, e projecto de execução da Escola EB1+JI Gomes Freire de Andrade, em Oeiras
+Projecto de execução da Escola EB1+JI [nome], em Porto Salvo, e projecto de execução da Escola EB1+JI [nome], em Oeiras
 
-Nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Oeiras, na sua reunião realizada em 1 de Junho de 2009, deliberou, no âmbito do Plano de Relançamento da Economia Europeia, considerar e aprovar a aquisição de projectos de execução das Escolas EB1+JI Custódia Marques, em Porto Salvo, e EB1+JI Gomes Freire de Andrade, em Oeiras, como uma acção integrada no eixo prioritário da «Modernização do Parque Escolar», e estabelecer a prioridade destes investimentos, nos termos do disposto no n.º 5 do artigo 1.º do já citado diploma legal, com vista a adoptar-se o procedimento por ajuste directo.
+Nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Oeiras, na sua reunião realizada em 1 de Junho de 2009, deliberou, no âmbito do Plano de Relançamento da Economia Europeia, considerar e aprovar a aquisição de projectos de execução das Escolas EB1+JI [nome], em Porto Salvo, e EB1+JI [nome], em Oeiras, como uma acção integrada no eixo prioritário da «Modernização do Parque Escolar», e estabelecer a prioridade destes investimentos, nos termos do disposto no n.º 5 do artigo 1.º do já citado diploma legal, com vista a adoptar-se o procedimento por ajuste directo.
 
 6 de Julho de 2009. - O Vice-Presidente, Paulo Vistas.
 

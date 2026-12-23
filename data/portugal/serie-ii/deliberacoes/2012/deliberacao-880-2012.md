@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1611334:por
 title: Deliberação n.º 880/2012
 short_title: null
-summary: Redução de uma hora do horário semanal de Maria Manuela Jesus Antunes
+summary: Redução de uma hora do horário semanal de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 880/2012
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 15 de fevereiro de 2012, foi autorizada a Maria Manuela Jesus Antunes, Assistente Graduada Hospitalar de Pediatria, a redução de uma hora do seu horário semanal (de 36 horas para 35 horas), ao abrigo do n.º 10, do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de março, com alteração dada pelo [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de fevereiro, aplicável nos termos do artigo 32.º n.º 3 c), do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), com efeitos a 15 de fevereiro de 2012.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 15 de fevereiro de 2012, foi autorizada a [nome], Assistente Graduada Hospitalar de Pediatria, a redução de uma hora do seu horário semanal (de 36 horas para 35 horas), ao abrigo do n.º 10, do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de março, com alteração dada pelo [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de fevereiro, aplicável nos termos do artigo 32.º n.º 3 c), do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), com efeitos a 15 de fevereiro de 2012.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

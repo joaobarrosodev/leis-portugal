@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3402-1917-495760
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3402-1917-495760
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/16800/09420942.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:37:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 48d2dc3f7041481774abafbb9a03ab121354f69a984ea14d8117a44efb61d0ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:37:12Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3402
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16800/09420942.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16800/09420942.pdf)
+
+Atendendo ao que representou o governador da província de Cabo Verde, mostrando a necessidade de elevar o número de remadores das embarcações de serviço no Pôrto Grande de 8. Vicente e no da Praia, e bem assim de criar dois delegados da capitania dos portos, em Pedra Badejo (S. Tiago) e Mosteiros (Fogo), bem como o lugar de sota-patrão dos vapores de visita do pôrto de S. Vicente; e, ponderando igualmente que, tendo sido extinto o lugar de delegado maritimo do pórto da Praia, o qual por lei era encarregado gratuitamente das funções de observador do pôsto meteorológico da mesma cidade, se torna preciso remunerar o individuo que exercer essas iunções;
+
+Ouvido o Conselho de Ministros; e
+
+Usando da faculdade conferida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte: .
+
+Artigo 1.º É elevado a dezasseis o número de remadores do Pôrto Grande de S. Vicente, e a seis 0 número de remadores da patronia-mor do pôrto da Praia.
+
+Art. 2.º São fixados em 903 anuais os vencimentos dos remadores do pórto da Praia.
+
+Art. 3.º E elevado de dois o número de delegados da capitania dos portos secundários, a fim de servirem em Pedra Badejo (8. Tiago) e Mosteiros (Fogo).
+
+Art. 4.º E criado o lugar de sota-patrão para os vapores de visita no Pôrto Grande de 8. Vicente, com o vencimento anual de 2408.
+
+Art. 5.º É fixada a gratificação do indivíduo que exercer as funções de observador do pôsto meteorológico da cidade da Praia em 2008 anuais.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Setembro de 1917. — BerN4RDINO MACHADO — Ernesto Jardim de Vilhena.

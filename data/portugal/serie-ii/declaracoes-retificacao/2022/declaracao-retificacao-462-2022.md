@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 462/2022
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 87, de 5 de maio de 2022, o [Despacho (extrato) n.º 5428/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5428-2022-183000907), retifica-se que onde se lê «Isabel Martins de Castro - em regime de tempo parcial a 30 %» deve ler-se «Isabel Martins de Castro - em regime de tempo parcial a 35 %».
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 87, de 5 de maio de 2022, o [Despacho (extrato) n.º 5428/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5428-2022-183000907), retifica-se que onde se lê «[nome] - em regime de tempo parcial a 30 %» deve ler-se «[nome] - em regime de tempo parcial a 35 %».
 
 10 de maio de 2022. - O Vice-Presidente, António da Cruz Belo.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:66528
 title: Autorização da CNPD n.º 6214/2014
 short_title: null
-summary: Paula Leiria Pinto — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paula Leiria Pinto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 6214 12014
 Pedido
-Paula Leiria Pinto notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo da Obstrução e Inflamação das Vias Aéreas na Asma, na Idade Pré-escolar".
+[nome] notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo da Obstrução e Inflamação das Vias Aéreas na Asma, na Idade Pré-escolar".
 O objetivo do estudo é avaliar a associação entre controlo de asma, obstrução brônquica e inflamação das vias aéreas, nas crianças em idade pré-escolar, no período inter-crise.
 As categorias de dados recolhidos são as seguintes: código do participante; dados sociodemográficos (idade; sexo; raça; data de nascimento; grau de escolaridade dos pais); história clínica (sintomas, antecedentes pessoais); antecedentes familiares, medicação; estudo funcional respiratório (espirometria); oscilometria de impulso;
 medição da temperatura do ar exalado; recolha do condensado de ar exalado, para avaliação da inflamação das vias respiratórias.
@@ -138,7 +138,7 @@ A responsável declarou a existência de interconexão de dados. Analisado o pro
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 al. a) da LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e não é excessiva, com excepção do número de telefone para contactos ao longo do estudo (ponto 8 do questionário) e código postal completo (ponto 70), pois constituem dados susceptíveis de identificar o titular.
 IV. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo, nos seguintes termos:
-Responsável pelo tratamento: Paula Leiria Pinto;
+Responsável pelo tratamento: [nome];
 Finalidade: "Estudo da Obstrução e Inflamação das Vias Aéreas na Asma, na Idade
 Pré-escolar".
 Rua de São Bento, 148-3° • 1200-821 LISBOA

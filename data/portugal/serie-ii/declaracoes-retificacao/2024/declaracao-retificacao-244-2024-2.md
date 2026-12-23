@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexatidão o [Aviso n.º 354/2024](https://diariodarepublica
 
 Assim, onde se lê:
 
-"Qualquer interessado pode apresentar, durante o período de consulta pública, por escrito, sugestões, que possam ser relevantes para o procedimento, as quais deverão ser dirigidas à Chefe de Divisão de Bem-Estar Animal e Segurança Alimentar, Dra. Catarina Fonseca e poderão ser entregues nas Unidades de Atendimento ao Público do Concelho ou enviadas através do mail: almadainforma@cm.almada.pt"
+"Qualquer interessado pode apresentar, durante o período de consulta pública, por escrito, sugestões, que possam ser relevantes para o procedimento, as quais deverão ser dirigidas à Chefe de Divisão de Bem-Estar Animal e Segurança Alimentar, Dra. [nome] e poderão ser entregues nas Unidades de Atendimento ao Público do Concelho ou enviadas através do mail: almadainforma@cm.almada.pt"
 
 deve ler-se:
 
-"Qualquer interessado pode apresentar, durante o período de consulta pública, por escrito, sugestões, que possam ser relevantes para o procedimento, as quais deverão ser dirigidas à chefe de divisão de Bem-Estar Animal e Segurança Alimentar, Dr.ª Catarina Fonseca, e poderão ser entregues nas Unidades de Atendimento ao Público do Concelho ou enviadas através do mail: almadainforma@cm-almada.pt"
+"Qualquer interessado pode apresentar, durante o período de consulta pública, por escrito, sugestões, que possam ser relevantes para o procedimento, as quais deverão ser dirigidas à chefe de divisão de Bem-Estar Animal e Segurança Alimentar, Dr.ª [nome], e poderão ser entregues nas Unidades de Atendimento ao Público do Concelho ou enviadas através do mail: almadainforma@cm-almada.pt"
 
 Considerando a presente declaração de retificação, o prazo de 30 dias úteis concedido para efeitos de consulta pública deverá ser contado a partir do primeiro dia útil imediatamente seguinte a esta publicação.
 

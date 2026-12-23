@@ -4,8 +4,7 @@ id: pt:dre:3669090:por
 title: Declaração de Rectificação n.º 220/2011
 short_title: null
 summary: Rectificação do despacho n.º 1497/2011, publicado no Diário da República, 2.ª série, n.º 12, de 18 de Janeiro de
-  2011, referente à criação do curso pós-graduado de Especialização em Tradução e Retroversão do Inglês, da Universidade de
-  Lisboa
+  2011, referente à criação do curso pós-graduado de Especialização em Tradução e [nome], da Universidade de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 220/2011
 
-Por ter sido publicado com inexactidão o despacho reitoral n.º R-101-2010 (15), de 1 de Outubro, no Diário da República, 2.ª série, n.º 12, de 18 de Janeiro de 2011, o despacho n.º 1497/2011, referente à criação do curso pós-graduado de Especialização em Tradução e Retroversão do Inglês, rectifica-se que no n.º 1, Nas condições de funcionamento e avaliação, onde se lê «aprovado com avaliação numérica de 0 a 20» deve ler-se «aprovado com avaliação numérica de 10 a 20».
+Por ter sido publicado com inexactidão o despacho reitoral n.º R-101-2010 (15), de 1 de Outubro, no Diário da República, 2.ª série, n.º 12, de 18 de Janeiro de 2011, o despacho n.º 1497/2011, referente à criação do curso pós-graduado de Especialização em Tradução e [nome], rectifica-se que no n.º 1, Nas condições de funcionamento e avaliação, onde se lê «aprovado com avaliação numérica de 0 a 20» deve ler-se «aprovado com avaliação numérica de 10 a 20».
 
 18 de Janeiro de 2011. - O Vice-Reitor, Prof. Doutor António Vasconcelos Tavares.
 

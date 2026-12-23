@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4118-1924-542790
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4118-1924-542790
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/14700/09250925.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:27:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6b7a2aa0521550b1e63e9e95887fcf3d88e322b0b7ddee3cdb64b761fa2225cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:27:47Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4118
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/14700/09250925.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/14700/09250925.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que, nos termos do artigo 5.º do decreto n.º 3:856, de '22 de Fevereiro de 1918, com referência ao artigo 89.º da lei de 20 de Abril de 1911, da portaria n.º 3:092, de 18 de Fevereiro de 1922, e mais legislação aplicável, seja cedido, 2 titulo. precário e gratuito, para o exercicio do culto público católico, à Corporação Beneficente da Capela de Pedrouços o edifício da capela de Nossa Senhora da: Natividade, sito no lugar de Pedrouços, freguesia de Águas. Santas, concelho da Maia, distrito do Porto, bem come todos os seus móveis, paramentos e alfaias.
+
+A entrega dos bens cedidos será feita pela Junta de Freguesia de Águas Saútas, com intervenção do. delegado do Govêrno, mediante inventário em triplicado, acompanhado de têrmo de responsabilidade, mencionando a quan tia que a Corporação Beneficente da Capela de Pedrouços se obriga a inscrever no seu orçamento anual para ocorrer às despesas com a guarda, conservação e-seguro, em nome do Estado, dos bens cedidos,. observando-se & disposto nos artigos 107.º e 108.º da citada lei de 20 de Abril de 1911.
+
+Paços do Govêrno da República, 3 de Julho. de-1924.. — 2 Ministro da Justiça e dos Cultos, José Domingues dos: antos.

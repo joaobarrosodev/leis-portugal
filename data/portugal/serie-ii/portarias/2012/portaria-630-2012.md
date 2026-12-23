@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 630/2012
 
-O Edifício da Caixa Geral de Depósitos de Castelo Branco foi projetado por Luís Cristino da Silva, integrando uma série de filiais executadas pelo arquiteto para a instituição financeira entre 1938 e 1943.
+O Edifício da Caixa Geral de Depósitos de Castelo Branco foi projetado por [nome], integrando uma série de filiais executadas pelo arquiteto para a instituição financeira entre 1938 e 1943.
 
 De planta retangular, o edifício é composto por dois corpos. O corpo principal, alongado, apresenta fachada principal simétrica, cuja entrada é servida por escadaria e rematada por beiral e pináculos. O frontão monumental distingue-se por um trabalho decorativo bastante elaborado. A fachada lateral caracteriza-se por uma sequência ritmada de colunas e janelas. O corpo lateral é formado por uma sequência de blocos prismáticos.
 

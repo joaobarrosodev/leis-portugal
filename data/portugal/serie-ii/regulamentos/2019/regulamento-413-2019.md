@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,15 +122,15 @@ Nesta conformidade, ao abrigo do disposto no artigo 241.º da Constituição da 
 
 1 - O presente Regulamento destina-se a estabelecer as normas de atribuição de lugares, gestão e funcionamento das feiras e mercados de rua na Freguesia da Misericórdia, que se designam por:
 
-a) Feira de Artesanato e Velharias do Príncipe Real;
+a) Feira de Artesanato e Velharias do [nome];
 
-b) Feira de Produtos Biológicos do Príncipe Real;
+b) Feira de Produtos Biológicos do [nome];
 
 c) Mercados "Portugal Real";
 
 d) Mercados "Sabor de Perdição";
 
-e) Feira de Antiguidades e Velharias da D. Luís I;
+e) Feira de Antiguidades e Velharias da [nome] I;
 
 f) Feiras ou Mercados Ocasionais.
 
@@ -178,11 +180,11 @@ b) Comprovativo de submissão da mera comunicação prévia de acesso à ativida
 
 3 - O não cumprimento das normas do presente Regulamento, do Regulamento Geral das Feiras do Concelho de Lisboa em vigor e do disposto no [Decreto-Lei n.º 42/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2008-247227), de 10 de março a par das restantes normas aplicáveis ao setor e das demais sanções previstas no Presente Regulamento ou nos diplomas legais e regulamentares aplicáveis, originará procedimento contra-ordenacional, a instruir pelas entidades competentes.
 
-### CAPÍTULO II — Feira de Artesanato e Velharias do Príncipe Real
+### CAPÍTULO II — Feira de Artesanato e Velharias do [nome]
 
 ###### Artigo 7.º — Objetivos
 
-1 - A Feira de Artesanato e Velharias do Príncipe Real (adiante designada FAVPR) tem como principais objetivos:
+1 - A Feira de Artesanato e Velharias do [nome] (adiante designada FAVPR) tem como principais objetivos:
 
 a) Divulgar o artesanato de autor através da promoção da qualidade e autenticidade dos trabalhos e dos respetivos criadores nas áreas da cerâmica, joalharia, moda, ilustração, pintura, escultura, fotografia, design, alimentação e plantas entre outros;
 
@@ -192,7 +194,7 @@ b) Promover a exposição de antiguidades, alfarrabismo e colecionismo de rigor,
 
 ###### Artigo 8.º — Periodicidade e horário, localização, lugares e obrigações específicas
 
-1 - A FAVPR ocorre todos os meses, no último sábado de cada mês e na segunda-feira seguinte, das 10h00 às 18h00, nos arruamentos periféricos do Jardim França Borges (Príncipe Real);
+1 - A FAVPR ocorre todos os meses, no último sábado de cada mês e na segunda-feira seguinte, das 10h00 às 18h00, nos arruamentos periféricos do Jardim [nome] ([nome]);
 
 2 - A FAVPR dispõe dos lugares, que são divulgados através de planta, quando da abertura do procedimento do sorteio público referido no ponto 2. do Artigo 9.º;
 
@@ -256,17 +258,17 @@ O participante deverá comunicar ao serviço competente, com 30 dias de anteced�
 
 4 - As taxas poderão ser pagas por opção do participante, mensal, trimestral ou anualmente.
 
-### CAPÍTULO III — Feira de Produtos Biológicos do Príncipe Real
+### CAPÍTULO III — Feira de Produtos Biológicos do [nome]
 
 ###### Artigo 13.º — Objetivos
 
-1 - A Feira de Produtos Biológicos do Príncipe Real (adiante designada FPBPR) tem como principal objetivo a divulgação e promoção de produtos biológicos;
+1 - A Feira de Produtos Biológicos do [nome] (adiante designada FPBPR) tem como principal objetivo a divulgação e promoção de produtos biológicos;
 
 2 - Atento ao disposto no ponto anterior, na FPBPR só podem ser transacionados produtos biológicos (ou seja, os produtos com certificado de modo de produção biológica).
 
 ###### Artigo 14.º — Periodicidade e horário, localização, lugares e obrigações específicas
 
-1 - A FPBPR ocorre todos os sábados das 9h00 às 15h00, nos arruamentos periféricos do Jardim França Borges (Príncipe Real);
+1 - A FPBPR ocorre todos os sábados das 9h00 às 15h00, nos arruamentos periféricos do Jardim [nome] ([nome]);
 
 2 - A FPBPR dispõe de lugares de 9 m2 (3 m/3 m), que são divulgados através de planta, quando da abertura do procedimento do sorteio público referido no ponto 2. do Artigo 15.º;
 
@@ -330,13 +332,13 @@ O participante deverá comunicar ao serviço competente, com 30 dias de anteced�
 
 2 - Realizam-se dois mercados "Portugal Real", os quais têm as seguintes designações:
 
-a) Mercado "Portugal Real" do Príncipe Real, adiante designada por "MPRPR";
+a) Mercado "Portugal Real" do [nome], adiante designada por "MPRPR";
 
-b) Mercado "Portugal Real" da D. Luís I, adiante designada por "MPRDL".
+b) Mercado "Portugal Real" da [nome] I, adiante designada por "MPRDL".
 
 ###### Artigo 20.º — Localizações, periodicidade, horário de funcionamento, lugares e montagem
 
-1 - O "MPRPR" ocorre todos os meses, durante dois dias, no terceiro sábado de cada mês e na sexta-feira imediatamente anterior, das 10h00 às 18h00, no Jardim França Borges (Praça do Príncipe Real);
+1 - O "MPRPR" ocorre todos os meses, durante dois dias, no terceiro sábado de cada mês e na sexta-feira imediatamente anterior, das 10h00 às 18h00, no Jardim [nome] (Praça do Príncipe Real);
 
 2 - O "MPRDL" ocorre todos os meses, durante dois dias, no quarto sábado de cada mês e na sexta-feira imediatamente anterior, das 10h00 às 18h00, no Jardim Sá da Bandeira (Praça D. Luís I);
 
@@ -386,13 +388,13 @@ Couro/Vime, Artes Plásticas, Ilustração/Fotografia, Casa/Decoração, Cerâmi
 
 2 - Realizam-se dois mercados "Sabor de Perdição", os quais têm as seguintes designações:
 
-a) Mercado "Sabor de Perdição" do Príncipe Real, adiante designada por "MSPPR";
+a) Mercado "Sabor de Perdição" do [nome], adiante designada por "MSPPR";
 
 b) Mercado "Sabor de Perdição" do Cais do Sodré, adiante designada por "MSPCS".
 
 ###### Artigo 25.º — Localizações, periodicidade, horário de funcionamento, lugares e montagem
 
-1 - O "MSPPR" ocorre todos os meses, durante dois dias, no primeiro sábado de cada mês e na sexta-feira imediatamente anterior, das 10h00 às 18h00, no Jardim França Borges (Praça do Príncipe Real);
+1 - O "MSPPR" ocorre todos os meses, durante dois dias, no primeiro sábado de cada mês e na sexta-feira imediatamente anterior, das 10h00 às 18h00, no Jardim [nome] (Praça do Príncipe Real);
 
 2 - O "MSPCS" ocorre todos os meses, durante dois dias, no quarto sábado de cada mês e na sexta-feira imediatamente anterior, das 10h00 às 18h00, num local da zona do Cais do Sodré);
 
@@ -426,11 +428,11 @@ b) Mercado "Sabor de Perdição" do Cais do Sodré, adiante designada por "MSPCS
 
 5 - O participante deve comprovar o pagamento da taxa, sempre que exigido.
 
-### CAPÍTULO VI — Feira de Antiguidades e Velharias da D. Luís I
+### CAPÍTULO VI — Feira de Antiguidades e Velharias da [nome] I
 
 ###### Artigo 28.º — Objetivos
 
-1 - A Feira de Antiguidades e Velharias da D. Luís I, adiante designada por "FAVDL", tem como principal objetivo promover a exposição de antiguidades, alfarrabismo e colecionismo de rigor, de prestígio e genuínos;
+1 - A Feira de Antiguidades e Velharias da [nome] I, adiante designada por "FAVDL", tem como principal objetivo promover a exposição de antiguidades, alfarrabismo e colecionismo de rigor, de prestígio e genuínos;
 
 ###### Artigo 29.º — Localização, lugares, periodicidade e horário de funcionamento
 
@@ -506,7 +508,7 @@ As Feiras Ocasionais (adiante designadas por FO) são entendidas como feiras/mer
 
 ###### Artigo 37.º — Disposições transitórias
 
-O presente regulamento revoga todas as disposições anteriores referentes à Feira de Artesanato e Velharias do Príncipe Real (FAVPR) e à Feira de Produtos Biológicos do Príncipe Real (FPBPR).
+O presente regulamento revoga todas as disposições anteriores referentes à Feira de Artesanato e Velharias do [nome] (FAVPR) e à Feira de Produtos Biológicos do [nome] (FPBPR).
 
 ###### Artigo 38.º — Entrada em vigor
 

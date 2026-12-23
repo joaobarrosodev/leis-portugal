@@ -5,8 +5,8 @@ title: Resolução n.º 152/2022
 short_title: null
 summary: Autoriza, no âmbito da recuperação de créditos e outros ativos financeiros da Região, detidos pela Direção Regional
   do Orçamento e Tesouro, à anulação dos créditos, no valor de 26.063,81€ (vinte e seis mil, sessenta e três euros e oitenta
-  e um cêntimos), relativamente a Paula Maria Costa Rios, ex-docente da Escola Básica e Secundária da Povoação, por não se
-  justificar a sua recuperação.
+  e um cêntimos), relativamente a [nome], ex-docente da Escola Básica e Secundária da Povoação, por não se justificar a sua
+  recuperação.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -38,7 +38,8 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ validation:
 
 Resolução do Conselho do Governo n.º 152/2022 de 5 de setembro de 2022
 
-No âmbito do Decreto Regulamentar Regional n.º 2/2000/A, de 22 de janeiro, que define as normas relativas à criação de incentivos de pessoal docente, foi atribuída a Paula Maria Costa Rios, docente à data, na Escola Básica e Secundária da Povoação, a bonificação de juros bancários em empréstimos para aquisição e ou beneficiação de casa própria, nos termos conjugados da alínea b) do artigo 2º e artigo 4.º do citado diploma.
+No âmbito do Decreto Regulamentar Regional n.º 2/2000/A, de 22 de janeiro, que define as normas relativas à criação de incentivos de pessoal docente, foi atribuída a [nome], docente à data, na Escola Básica e Secundária da Povoação, a bonificação de juros bancários em empréstimos para aquisição e ou beneficiação de casa própria, nos termos conjugados da alínea b) do artigo 2º e artigo 4.º do citado diploma.
 
 A escassos 4 meses do termo do período de 5 anos a que estava obrigada a cumprir por força do n.º 5 do artigo 4.º do supramencionado diploma, a docente vendeu a habitação objeto de bonificação de juros devido a um processo de partilha de bens por motivo de separação e divórcio, não tendo procedido ao registo do ónus na respetiva conservatória do Registo Predial, tal como determina o n.º 6 do artigo 4.º do Decreto Regulamentar Regional n.º 2/2000/A, de 22 de janeiro, circunstância que teria impedido a venda do mesmo.
 
@@ -109,7 +110,7 @@ A docente foi notificada para a reposição do montante de 26.063,81€ (vinte e
 
 Assim, nos termos da alínea a) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com a alínea b) do artigo 20.º do Decreto Legislativo Regional n.º 38/2021/A de 23 de dezembro, que aprova o Orçamento da Região Autónoma dos Açores para o ano de 2022, o Governo Regional resolve:
 
-1 - Autorizar no âmbito da recuperação de créditos e outros ativos financeiros da Região, detidos pela Direção Regional do Orçamento e Tesouro, à anulação dos créditos, no valor de 26.063,81€ (vinte e seis mil, sessenta e três euros e oitenta e um cêntimos), relativamente a Paula Maria Costa Rios, ex-docente da Escola Básica e Secundária da Povoação, por não se justificar a sua recuperação.
+1 - Autorizar no âmbito da recuperação de créditos e outros ativos financeiros da Região, detidos pela Direção Regional do Orçamento e Tesouro, à anulação dos créditos, no valor de 26.063,81€ (vinte e seis mil, sessenta e três euros e oitenta e um cêntimos), relativamente a [nome], ex-docente da Escola Básica e Secundária da Povoação, por não se justificar a sua recuperação.
 
 2 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
 

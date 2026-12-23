@@ -4,8 +4,7 @@ id: pt:dre:926498295:por
 title: Declaração de Retificação n.º 681/2025/2
 short_title: null
 summary: Retifica o Aviso n.º 11326/2025, publicado no Diário da República, 2.ª série, n.º 85, de 5 de maio de 2025, relativo
-  à consolidação da mobilidade intercarreiras do inspetor André Maia Marques Pereira Nabais, na carreira e categoria de técnico
-  superior.
+  à consolidação da mobilidade intercarreiras do inspetor [nome], na carreira e categoria de técnico superior.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 681/2025/2
 
-Para os devidos efeitos se declara que o Aviso n.º 11326/2025, publicado no Diário da República, 2.ª série, n.º 85, de 5 de maio de 2025, relativo à consolidação da mobilidade intercarreiras do inspetor André Maia Marques Pereira Nabais, na carreira e categoria de técnico superior, saiu com a seguinte inexatidão, que assim se retifica:
+Para os devidos efeitos se declara que o Aviso n.º 11326/2025, publicado no Diário da República, 2.ª série, n.º 85, de 5 de maio de 2025, relativo à consolidação da mobilidade intercarreiras do inspetor [nome], na carreira e categoria de técnico superior, saiu com a seguinte inexatidão, que assim se retifica:
 
 Onde se lê:
 

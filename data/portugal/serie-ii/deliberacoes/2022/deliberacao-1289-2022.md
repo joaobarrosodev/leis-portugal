@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:203898525:por
 title: Deliberação n.º 1289/2022
 short_title: null
-summary: Cessação da comissão de serviço do licenciado António João Costa Santos Coelho no cargo de diretor do Departamento
-  de Administração de Benefícios (DAB) da ADSE, I. P.
+summary: Cessação da comissão de serviço do licenciado [nome] no cargo de diretor do Departamento de Administração de Benefícios
+  (DAB) da ADSE, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1289/2022
 
-1 - Considerando que se encontra a ser exercido, em regime de comissão de serviço, ao abrigo do Estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, o cargo Diretor de Serviços do Departamento de Departamento de Administração de Benefícios pelo licenciado António João Costa Santos Coelho;
+1 - Considerando que se encontra a ser exercido, em regime de comissão de serviço, ao abrigo do Estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, o cargo Diretor de Serviços do Departamento de Departamento de Administração de Benefícios pelo licenciado [nome];
 
 2 - O Conselho Diretivo delibera:
 

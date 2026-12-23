@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2136/2000 - AP. - Por deliberação do conselho de administração de 13 de Novembro de 2000:
 
-Maria Lúcia Andrade Duarte Reis e Judite Maria Gonçalves - nomeadas definitivamente após concurso. técnicas especialistas de ortóptica. (Isento de fiscalização prévia do Tribunal de Contas nos termos da alínea b) do n.º 1 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome] - nomeadas definitivamente após concurso. técnicas especialistas de ortóptica. (Isento de fiscalização prévia do Tribunal de Contas nos termos da alínea b) do n.º 1 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 15 de Novembro de 2000. - O Director, Carlos Alberto Vaz.

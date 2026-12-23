@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37212-1948-368841
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37212-1948-368841
+  content_url: https://files.diariodarepublica.pt/1s/1948/12/28800/14601460.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:35:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b40be02b88af724ebc812182ba8dbf688ceaeea5d49dfa59e00a017f0e5cbdec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:35:30Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37212
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/28800/14601460.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/28800/14601460.pdf)
+
+Tendo em vista as disposições do Decreto-Lei n.º 37:028, de 25 de Agosto de 1948;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º O artigo 307.º do Decreto n.º 37:029, de
+
+25 de Agosto de 1948, passa a ter a seguinte redacção :
+
+1. Quando para a regência dos trabalhos de uma oficina ou curso prático não haja mestre no quadro da escola ou o lugar se encontre vago ou o seu titular impedido, pode o ensino ser assegurado por profissional de reconhecida competência, contratado para cada ano escolar, mediante prévia proposta do director, com parecer favorável do conselho escolar.
+
+2. O disposto no número anterior é também aplicável aos casos em que o pessoal docente em serviço na escola não possa encarregar-se da regência dos trabalhos oficinais ou dos cursos práticos incluídos no ensino complementar de aprendizagem ou de aperfeiçoamento.
+
+Art. 2.º Ao artigo 325.º do mesmo decreto são acrescentados os seguintes números:
+
+5. Os mestres contratados ao abrigo do disposto no artigo 307.º têm direito, nos meses em que prestarem serviço, ao vencimento fixado por lei para a categoria correspondente dos quadros das escolas.
+
+6. A remuneração dos professores, contramestres ou auxiliares provisórios, bem como dos mestres a que se refere o número anterior, aos quais não seja possível atribuir todo o serviço obrigatório, será proporcional ao número de horas de serviço que lhes foi distribuído, tomando como base o vencie eee mamae eee pras mento mensal fixado para as categorias correspondentes.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 13 de Dezembro de 1948. — António Óscar DE FRAGOSO CARMONA — intónto de Oliveira Salazar — João Pinto da Costa Leite — Fernando Andrade Pires de Lima.

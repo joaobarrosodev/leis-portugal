@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,27 +94,27 @@ Torna-se público que o Ministro da Economia e da Coesão Territorial, por despa
 | N.º parcela | Proprietário(s) | Outros interessados | Área (m2) | Matriz(Freguesia de Palhaça) | N.º da descrição do registo predial |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rústico | Urbano |  |  |  |  |  |
-| 1 | Maria Anunciação Geraldo Cura Lourenço casada com Manuel Martins Lourenço | - | 3.638,97 | 818 |  | 1743 |
-| 2 | Amadeu da Silva Tarrafo casado com Silvina MartinsManuel Martins Lourenço casado com Maria Anunciação Geraldo Cura Lourenço | - | 6.866,96 | 819 |  | 985 |
-| 3 | Herdeiros de José Simões RuivoMaria Ferreira Martins [cabeça de casal da herança]Rosa Simões Martinez Fernandes casada com Luís Filipe de Jesus FernandesMarisol Simões Martins Coutinho casada com Jorge Manuel Caniçais Coutinho | - | 2.139,99 | 820 |  | Não descrito |
-| 4 | Carlos da Cruz Dantas da Cunha, casado com Lília Maria Ferreira Martins de Cunha | - | 3.237,23 | 821 |  | 2797 |
-| 5 | Herdeiros de José Martins EsgueiraMaria Rosa Ferreira Ruivo, viúva [cabeça de casal da herança]Luísa Maria Ferreira Martins, viúvaFernanda Vera Ruivo Esgueira casada com Fernando Fontes FazendeiroMaria da Graça Ferreira Martins Cura, viúva | - | 1.257,73 | 826 |  | 3407 |
-| 12 | Maria da Conceição Martins Picado casada com Fernando Dias Simões Picado | - | 7.856,03 | 859 |  | 2542 |
-| 13 | Gustavo Fernando Freitas casado com Dina Teresa Tavares Lourenço | - | 2.301,49 | 864 |  | 3233 |
-| 15 | Manuel Martins Lourenço casado com Maria Anunciação Geraldo Cura Lourenço | - | 2.017,62 | 867 |  | 2058 |
-| 29 | Herdeiros de Helena de Almeida Santos Croce e marido Rafaele CroceGiuseppina de Almeida Croce e SantosÂngelo de Almeida Croce | - | 4189,79 | 1135 |  | Não descrito |
-|  | Herdeiros de António Cavaco de Sousa HelenaMaria Adelaide de Almeida Marques Helena [cabeça de casal da herança]Ana Paula Marques de Sousa Helena Abade casada com José António da Silva Oliveira AbadeAntónio Sérgio Marques Sousa Helena, divorciado |  |  |  |  |  |
-| 30 | Herdeiros de João Simões Melão e mulher Maria Cidália de OliveiraOrlando de Oliveira Simões [cabeça de Casal da Herança] casado com Maria Odete Lopes dos SantosMaria Zélia de Oliveira Simões casada com Albino Vidal FerreiraLicínio de Oliveira Simões, viúvo |  | 3.908,41 | 1141 |  | Não descrito |
-| 32 | Herdeiros de João Romão da ConceiçãoEster Martins Ruivo,[cabeça de Casal da Herança], viúvaIdália Maria Ruivo da Conceição, divorciadaJeanette Ruivo da Cruz, divorciadaSinaí Ruivo da Cruz, solteira |  | 3.397,38 | 1143 |  | 1410 |
-| 33 | Herdeiros de Mário Martins e mulher Elisabeta Rosa de Jesus LoureiroHorácio Loureiro Martins casado com Sandra Isabel Pinto Fernandes LoureiroMário Manuel Loureiro Martins, divorciado |  | 2.530,17 | 146 |  | Não descrito |
-| 34 | Herdeiros de Mário Martins e de Elisabeta Rosa de Jesus LoureiroHorácio Loureiro Martins casado com Sandra Isabel Pinto Fernandes LoureiroMário Manuel Loureiro Martins, divorciado |  | 2.534,66 | 1147 |  | Não descrito |
-| 35 | Herdeiros de Mário Martins de JesusRosa Caniçais da Mota de Jesus, viúva [cabeça de Casal da Herança]Maria Gorette de Jesus da MotaDoris Esmerinda de Jesus Simões casada com Paulo Manuel Ruivo SimõesMarisol de Jesus, solteira | - | 189,49 | 1173 |  | 164 |
-| 40 | Fernando José Martins Silva casado com Natalina Maria Pinheiro de Almeida e Silva |  | 362,43 | 1179 |  | 2285 |
-| 42 | Herdeiros de Mário Martins e mulher Elisabeta Rosa de Jesus LoureiroHorácio Loureiro Martins casado com Sandra Isabel Pinto Fernandes LoureiroMário Manuel Loureiro Martins, divorciado |  | 212,89 | 1438 |  | Não descrito |
-| 43 | Arménio Moreira da Silva casado com Isilda da Conceição Pinhal | - | 569,33 | 1664 |  | 4750 |
-| 44 | Maria Isabel da Conceição Simões Pereira casada com Vítor Manuel Vieira Pereira | - | 145,94 | 1665 |  | 3350 |
-| 46 | Herdeiros de Mário MirandaMaria José Tavares Capão Miranda [cabeça de casal da Herança]Mário José Capão Miranda casado com Eliana MirandaGeorge Capão MirandaMichael Capão Miranda |  | 163,93 | 1789 |  | 2766 |
-| 48 | Fernando José Martins da Silva casado com Natalina Maria Pinheiro de Almeida e Silva |  | 333,15 | 1791 |  | 2286 |
+| 1 | [nome] casada com [nome] | - | 3.638,97 | 818 |  | 1743 |
+| 2 | [nome] casado com [nome] casado com [nome] | - | 6.866,96 | 819 |  | 985 |
+| 3 | Herdeiros de [nome] [cabeça de casal da herança][nome] casada com [nome] casada com [nome] | - | 2.139,99 | 820 |  | Não descrito |
+| 4 | [nome], casado com [nome] | - | 3.237,23 | 821 |  | 2797 |
+| 5 | Herdeiros de [nome], viúva [cabeça de casal da herança][nome], viúvaFernanda [nome] casada com [nome], viúva | - | 1.257,73 | 826 |  | 3407 |
+| 12 | [nome] casada com [nome] | - | 7.856,03 | 859 |  | 2542 |
+| 13 | [nome] casado com [nome] | - | 2.301,49 | 864 |  | 3233 |
+| 15 | [nome] casado com [nome] | - | 2.017,62 | 867 |  | 2058 |
+| 29 | Herdeiros de [nome] e marido Rafaele CroceGiuseppina de Almeida [nome] e SantosÂngelo de Almeida [nome] | - | 4189,79 | 1135 |  | Não descrito |
+|  | Herdeiros de [nome] [cabeça de casal da herança][nome] casada com [nome], divorciado |  |  |  |  |  |
+| 30 | Herdeiros de [nome] e mulher [nome] [cabeça de Casal da Herança] casado com [nome] casada com [nome], viúvo |  | 3.908,41 | 1141 |  | Não descrito |
+| 32 | Herdeiros de [nome],[cabeça de Casal da Herança], viúvaIdália [nome], divorciadaJeanette [nome], divorciadaSinaí [nome], solteira |  | 3.397,38 | 1143 |  | 1410 |
+| 33 | Herdeiros de [nome] e mulher [nome] casado com [nome], divorciado |  | 2.530,17 | 146 |  | Não descrito |
+| 34 | Herdeiros de [nome] casado com [nome], divorciado |  | 2.534,66 | 1147 |  | Não descrito |
+| 35 | Herdeiros de [nome], viúva [cabeça de Casal da Herança][nome] casada com [nome], solteira | - | 189,49 | 1173 |  | 164 |
+| 40 | [nome] casado com [nome] |  | 362,43 | 1179 |  | 2285 |
+| 42 | Herdeiros de [nome] e mulher [nome] casado com [nome], divorciado |  | 212,89 | 1438 |  | Não descrito |
+| 43 | [nome] casado com [nome] | - | 569,33 | 1664 |  | 4750 |
+| 44 | [nome] casada com [nome] | - | 145,94 | 1665 |  | 3350 |
+| 46 | Herdeiros de [nome] [cabeça de casal da Herança][nome] casado com [nome] |  | 163,93 | 1789 |  | 2766 |
+| 48 | [nome] casado com [nome] |  | 333,15 | 1791 |  | 2286 |
 
 A expropriação destina-se à execução do “Projeto de Ampliação/Extensão da Zona Industrial da Palhaça” - Município de Oliveira do Bairro.
 

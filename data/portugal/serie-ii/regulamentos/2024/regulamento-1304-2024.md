@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1903,7 +1905,7 @@ m) Promover um plano específico para a gestão de talentos que promova o refor�
 
 n) Assegurar a gestão do Sistema Integrado de Gestão e Avaliação do Desempenho na Administração Pública (SIADAP) em conformidade com os objetivos estratégicos e operacionais do município, garantindo a correta aplicação dos respetivos instrumentos.
 
-1.2 - Núcleo de Felicidade Laboral (NFL):
+1.2 - Núcleo de [nome] (NFL):
 
 a) Implementar projetos de responsabilidade social interna e o respeito pela diversidade e equidade;
 
@@ -3935,7 +3937,7 @@ c) Promover a gestão integrada da orla ribeirinha de Oeiras (praias e passeio m
 
 d) Analisar os diversos pedidos de licenciamento da orla ribeirinha de Oeiras (praias e passeio marítimo) e propor as taxas adequadas aos mesmos;
 
-e) Apresentar propostas de melhoria das praias municipais e elaborar as respetivas candidaturas que permitam alcançar e/ou manter galardões como a Bandeira Azul, Praia Acessível e Praia Saudável nas zonas balneares;
+e) Apresentar propostas de melhoria das praias municipais e elaborar as respetivas candidaturas que permitam alcançar e/ou manter galardões como a Bandeira Azul, [nome] nas zonas balneares;
 
 f) Assegurar a assistência a banhistas, sem prejuízo da definição técnica das condições de segurança, salvamento e assistência a definir pela entidade competente;
 
@@ -4435,7 +4437,7 @@ j) Dar pareceres técnicos, na sua área de atuação, relativamente à instala�
 
 a) Afirmar nacional e internacionalmente o Templo da Poesia e o Parque dos Poetas, produzindo e disseminando um conjunto alargado de conteúdos e dinamizando um conjunto regular e sistemático de atividades de caráter educativo sobre a vida e obra dos poetas aí representados;
 
-b) Através da Livraria Galeria Municipal Verney, dinamizar atividades ligadas à literatura e ao pensamento; realizar regularmente exposições de artes plásticas de pintores locais, sempre que possível, associadas à temática da literatura; promover o conhecimento da Coleção Neves e Sousa; realizar atividades ligadas às temáticas da diversidade cultural;
+b) Através da Livraria Galeria Municipal Verney, dinamizar atividades ligadas à literatura e ao pensamento; realizar regularmente exposições de artes plásticas de pintores locais, sempre que possível, associadas à temática da literatura; promover o conhecimento da Coleção [nome]; realizar atividades ligadas às temáticas da diversidade cultural;
 
 c) Realizar, de forma regular e diversificada, atividades que conduzam à promoção da língua portuguesa nas suas diversas expressões (literatura, música, teatro, cinema, oralidade, etc.) dando uma especial atenção à poesia;
 

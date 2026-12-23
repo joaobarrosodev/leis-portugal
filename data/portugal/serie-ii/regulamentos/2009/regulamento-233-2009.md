@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ b) Por Convite directo ou em representação de entidades convidadas, todos os a
 
 - Sociedade Nacional de Belas Artes, sita em Rua Barata Salgueiro, n.º 36, em Lisboa
 
-- Cooperativa Árvore, sita em Rua Azevedo de Albuquerque, n.º 1, no Porto
+- Cooperativa Árvore, sita em Rua [morada], no Porto
 
 2 - O envio pelo correio da Ficha de Candidatura e respectivos anexos, poderão ser solicitados pelo Candidato no prazo de, pelo menos, 15 dias antes da data fixada para a entrega das obras.
 
@@ -166,7 +168,7 @@ b) Por Convite directo ou em representação de entidades convidadas, todos os a
 
 1 - A entrega das obras decorrerá no período de 27 de Abril a 14 de Maio de 2010, inclusive, excepto 2.as feiras, no seguinte local e horário:
 
-- Celeiro da Patriarcal Largo Camões, n.º 130 - Vila Franca de Xira
+- Celeiro da Patriarcal Largo [morada] - Vila Franca de Xira
 
 - Horário de 3.ª a 6.ª feira, das 9h30m às 12h30m e das 14h00m às 17h00m
 
@@ -266,9 +268,9 @@ c) Prémio para o melhor conjunto de trabalhos sobre o tema "Tauromaquia", no va
 
 6 - Qualquer pedido de informação complementar poderá ser obtido:
 
-- morada - Rua Dr. Vasco Moniz, n.º 17 - 2600-273 Vila Franca de Xira
+- morada - Rua [morada] - [morada] Vila Franca de Xira
 
-- Contacto telefónico - 263 287 600 e Fax - 263 287 605
+- Contacto telefónico - [número] e Fax - [número]
 
 - e-mail - cultura@cm-vfxira.pt
 

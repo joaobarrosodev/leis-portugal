@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do [Decreto-Lei n.º 97/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1990-333284), de 13 de Março, a cessão a título definitivo ao município de Lamego da parcela de terreno com 236,50 m2, para beneficiação da Rua de Sobral Cid, a destacar do aquartelamento da Guarda Nacional Republicana de Lamego inscrito na matriz predial urbana da freguesia de Almacave sob o artigo 1239, descrito na Conservatória do Registo Predial de Lamego descrito sob o n.º 48 195, a fl. 5 v.º do livro B-131, e inscrito a favor do Estado.
+1.º Autorizar, nos termos do [Decreto-Lei n.º 97/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1990-333284), de 13 de Março, a cessão a título definitivo ao município de Lamego da parcela de terreno com 236,50 m2, para beneficiação da Rua de Sobral Cid, a destacar do aquartelamento da Guarda Nacional Republicana de Lamego inscrito na matriz predial urbana da freguesia de Almacave sob o artigo [número], descrito na Conservatória do Registo Predial de Lamego descrito sob o n.º [número] 195, a fl. 5 v.º do livro B-131, e inscrito a favor do Estado.
 
 2.º Reconhecer o interesse público da cessão, uma vez que se destina a integrar o domínio público rodoviário.
 

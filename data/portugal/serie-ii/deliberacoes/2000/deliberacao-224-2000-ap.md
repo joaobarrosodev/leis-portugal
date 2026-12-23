@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 224/2000 - AP. - Por deliberação do conselho de administração de 22 de Novembro de 1999:
 
-Eugénio Jorge Ribeiro Teófilo, Francisco Miguel Brito Robalo Ferreira, Isabel Maria Gomes Germano Leitão, Maria de Fátima Ramos Lampreia Dores Gomes Dias, Maria José Narciso Reis Goes e Maria Leonor de Castro e Abreu Ribeiro, assistentes eventuais de medicina interna, escalão 1, índice 118, no Subgrupo Hospitalar dos Capuchos e Desterro - nomeados, precedendo concurso, assistentes de medicina interna, escalão 1, índice 118, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 22 de Novembro de 1999, por ter sido declarada a urgente conveniência de serviço.
+[nome], [nome], [nome], [nome], [nome], assistentes eventuais de medicina interna, escalão 1, índice 118, no Subgrupo Hospitalar dos Capuchos e Desterro - nomeados, precedendo concurso, assistentes de medicina interna, escalão 1, índice 118, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 22 de Novembro de 1999, por ter sido declarada a urgente conveniência de serviço.
 
 11 de Janeiro de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

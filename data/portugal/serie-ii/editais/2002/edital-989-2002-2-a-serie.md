@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,10 +186,10 @@ Presidente - Professor-coordenador Jorge Alberto Guerra Justino, presidente do I
 
 Vogais:
 
-1.º Professor catedrático Luís Alberto Santos Pereira, do Instituto Superior de Agronomia.
+1.º Professor catedrático [nome], do Instituto Superior de Agronomia.
 
-2.º Professor catedrático Dionísio Afonso Gonçalves, da Escola Superior Agrária de Bragança.
+2.º Professor catedrático [nome], da Escola Superior Agrária de Bragança.
 
-3.º Professor associado José Luís Monteiro Teixeira, do Instituto Superior de Agronomia.
+3.º Professor associado [nome], do Instituto Superior de Agronomia.
 
 3 de Julho de 2002. - O Presidente, Jorge Alberto Guerra Justino.

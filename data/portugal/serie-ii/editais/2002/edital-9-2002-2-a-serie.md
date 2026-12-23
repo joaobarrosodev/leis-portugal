@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Edital n.º 9/2002 (2.ª série)
 
-Edital n.º 9/2002 (2.ª série). - Por despacho de 11 de Abril de 2001 do reitor da Universidade da Madeira, é constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte o júri das provas de mestrado em Matemática para o Ensino, cujo tema é "Teoria dos números e criptografia RSA", requeridas pelo Dr. João Evangelista Freitas Nunes:
+Edital n.º 9/2002 (2.ª série). - Por despacho de 11 de Abril de 2001 do reitor da Universidade da Madeira, é constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte o júri das provas de mestrado em Matemática para o Ensino, cujo tema é "Teoria dos números e criptografia RSA", requeridas pelo Dr. [nome]:
 
-Presidente - Prof.ª Doutora Margarida Maria Coelho Ribeiro de Faria, professora associada do Departamento de Matemática da Universidade da Madeira (coordenadora do mestrado em Matemática para o Ensino).
+Presidente - Prof.ª [nome], professora associada do Departamento de Matemática da Universidade da Madeira (coordenadora do mestrado em Matemática para o Ensino).
 
 Vogais:
 
-Prof. Doutor Jorge Nuno Monteiro de Oliveira e Silva (orientador), professor auxiliar da Faculdade de Ciências da Universidade de Lisboa.
+Prof. [nome] (orientador), professor auxiliar da Faculdade de Ciências da Universidade de Lisboa.
 
-Prof. Doutor Pedro Miguel Rosa Dias Duarte, professor auxiliar da Faculdade de Ciências da Universidade de Lisboa.
+Prof. [nome], professor auxiliar da Faculdade de Ciências da Universidade de Lisboa.
 
-Prof. Doutor José Luís da Silva, professor auxiliar do Departamento de Matemática da Universidade da Madeira.
+Prof. [nome], professor auxiliar do Departamento de Matemática da Universidade da Madeira.
 
 4 de Dezembro de 2001. - Pela Responsável pelo Sector Académico, (Assinatura ilegível.)

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ b) O artigo 8.º do Regulamento passa a ter a seguinte redação:
 
 2 - As taxas a pagar pela utilização dos espaços em causa estão previstas no anexo III ao presente Regulamento.
 
-3 - Sem prejuízo do disposto o artigo 3.º, é concedida isenção de pagamento da taxa referente ao Polidesportivo Eduardo Bairrada sempre que se verifique:
+3 - Sem prejuízo do disposto o artigo 3.º, é concedida isenção de pagamento da taxa referente ao Polidesportivo [nome] sempre que se verifique:
 
 a) A sua utilização para a realização de jogos ou provas oficiais levadas a efeito pelas coletividades sediadas na freguesia;
 
@@ -132,7 +134,7 @@ c) A tabela do anexo III ao RTGT passa a ter a seguinte redação:
 | Casalinho Verde | Sala de desporto | 12,00 | 16,00 | 32,00 |
 | 2 de Maio Azul | 2 de Maio Azul | 12,00 | 16,00 | 32,00 |
 | Casa da Cultura | Sala multiúsos | 12,00 | 16,00 | 32,00 |
-| Polidesportivo Eduardo Bairrada | Polidesportivo | 20,00 |  |  |
+| Polidesportivo [nome] | Polidesportivo | 20,00 |  |  |
 
 (1) Aos particulares residentes na freguesia ou titulares do cartão “Minha Ajuda” é aplicada a dedução de 25 % sobre os valores constantes da tabela.
 

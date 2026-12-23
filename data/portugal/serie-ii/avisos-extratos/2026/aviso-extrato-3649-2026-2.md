@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Lista unitária de classificação e ordenação final do candidato aprovado do 
 
 | Ordenação | Nome | DTC | DP | OA | CF |
 | --- | --- | --- | --- | --- | --- |
-| 1.º | António Luís Gomes Gonçalves | 70,00 | 60,00 | 20,00 | 56,00 |
+| 1.º | [nome] | 70,00 | 60,00 | 20,00 | 56,00 |
 
 11 de fevereiro de 2026. - O Presidente do Instituto Politécnico de Bragança, Prof. Doutor Orlando Isidoro Afonso Rodrigues.
 

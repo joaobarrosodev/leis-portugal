@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,44 +86,44 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente, em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, os seguintes segundos-tenentes da classe de Marinha:
 
-20398, Teotónio José Pires Barroqueiro;
+[número], [nome];
 
-20098, Sofia Isabel Nunes de Miranda;
+[número], [nome];
 
-23097, Vítor Manuel Videira Pinto;
+[número], [nome];
 
-22398, Ricardo Jorge Madeira Gonçalves;
+[número], [nome];
 
-20698, Alexandre Rogério da Silva Algarvio;
+[número], [nome];
 
-21197, Rui Filipe da Silva Pereira da Terra;
+[número], [nome];
 
-23497, Bruno Alexandre Cortes Banha;
+[número], [nome];
 
-22098, Ruben Robalo Rodrigues;
+[número], [nome];
 
-9355294, Sérgio Franco Leitão;
+[número], [nome];
 
-22298, João Filipe Afonso Martins;
+[número], [nome];
 
-22598, José Manuel Marques Coelho;
+[número], [nome];
 
-23198, Gisela Catarina Vaz Antunes;
+[número], [nome];
 
-22198, Nuno José Figueiredo Agreiro;
+[número], [nome];
 
-20298, Rui MIGUEL Machado Martins;
+[número], [nome];
 
-22897, José Alberto Batista Ventura;
+[número], [nome];
 
-9317496, João Carlos Filipe de Almeida;
+[número], [nome];
 
-23397, Eduardo Ivan de Sousa Santos;
+[número], [nome];
 
-21598, Jorge Mendes Valente;
+[número], [nome];
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2008, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 22797, primeiro-tenente da classe de Marinha Rogério Mendes Valente.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], primeiro-tenente da classe de Marinha [nome].
 
 2 de Dezembro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

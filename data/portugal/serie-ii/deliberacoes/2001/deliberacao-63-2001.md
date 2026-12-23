@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 63/2001. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 14 de Novembro de 2000:
 
-Maria Natália Bichardo Brandão, contratada a termo certo desde 10 de Julho de 2000 para o desempenho de funções de auxiliar de serviços gerais - renovado o contrato pelo período de seis meses, com efeitos a partir de 10 de Janeiro de 2001.
+[nome], contratada a termo certo desde 10 de Julho de 2000 para o desempenho de funções de auxiliar de serviços gerais - renovado o contrato pelo período de seis meses, com efeitos a partir de 10 de Janeiro de 2001.
 
-Ana Sofia Mendes Estanqueiro, contratada a termo certo desde 3 de Julho de 2000 para o exercício de funções técnicas superiores na área de sociologia - renovado o contrato pelo período de seis meses, com efeitos a partir de 3 de Janeiro de 2001.
+[nome], contratada a termo certo desde 3 de Julho de 2000 para o exercício de funções técnicas superiores na área de sociologia - renovado o contrato pelo período de seis meses, com efeitos a partir de 3 de Janeiro de 2001.
 
-Elsa Sofia Ramos Silva Santos, Maria Inácia Nepomuceno Lucas, Maria Olga Encarnação Correia, Patrícia Alexandra Henriques Branco e Sara Bétina Dias Marques, contratadas a termo certo desde 15 de Junho de 2000 para o exercício de funções técnicas superiores na área de economia e gestão de empresas - renovados os contratos pelo período de seis meses, com efeitos a partir de 15 de Dezembro de 2000.
+[nome], [nome], [nome], [nome], contratadas a termo certo desde 15 de Junho de 2000 para o exercício de funções técnicas superiores na área de economia e gestão de empresas - renovados os contratos pelo período de seis meses, com efeitos a partir de 15 de Dezembro de 2000.
 
-Ana Isabel Bragança Santos, contratada a termo certo desde 3 de Julho de 2000 para o exercício de funções técnicas superiores, área de serviço social - renovado o contrato pelo período de seis meses, com efeitos a partir de 3 de Janeiro de 2001.
+[nome], contratada a termo certo desde 3 de Julho de 2000 para o exercício de funções técnicas superiores, área de serviço social - renovado o contrato pelo período de seis meses, com efeitos a partir de 3 de Janeiro de 2001.
 
 (Isento de visto do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Declaração n.º 119/2001 (2.ª série):
 
-Maria José Russo Amareleja Neto - declara-se que, em 20 de Março de 2001, foi, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a sua nomeação como assistente administrativa, em comissão de serviço, do Tribunal da Relação de Lisboa.
+[nome] - declara-se que, em 20 de Março de 2001, foi, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a sua nomeação como assistente administrativa, em comissão de serviço, do Tribunal da Relação de Lisboa.
 
-Mário Jorge da Ponte Carreiro - declara-se que, em 20 de Março de 2001, foi, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a sua nomeação como assistente administrativo, em comissão de serviço, do Tribunal da Relação de Lisboa.
+[nome] - declara-se que, em 20 de Março de 2001, foi, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a sua nomeação como assistente administrativo, em comissão de serviço, do Tribunal da Relação de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

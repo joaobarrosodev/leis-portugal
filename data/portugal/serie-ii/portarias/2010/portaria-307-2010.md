@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2336661:por
 title: Portaria n.º 307/2010
 short_title: null
-summary: Promoção a capitão do tenente NIM 17357696, Nuno Gois
+summary: Promoção a capitão do tenente NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por portaria de 7 de Agosto de 2009 do major-general director de Administração de Recursos Humanos, no uso da subdelegação de competências do tenente-general ajudante-general do Exército, por delegação do general Chefe do Estado-Maior do Exército conferida pelo despacho n.º 4316/2007, de 31 de Janeiro, e publicado no Diário da República, 2.º série, n.º 49, de 9 de Março de 2007, foi promovido ao posto de capitão, nos termos do n.º 1 do artigo 183.º e da alínea b) do n.º 1 do artigo 217.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas no artigo 56.º, no n.º 1 do artigo 60.º e no artigo 239.º do referido Estatuto, o seguinte militar:
 
-TEN TM 17357696 - Nuno Manuel Gonçalves Casteleiro de Gois.
+TEN TM [número] - [nome].
 
 Este oficial conta a antiguidade no novo posto desde 1 de Outubro de 2008, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Fica inscrito na lista geral de antiguidade do seu quadro especial à esquerda do CAP TM 33831892 - Vítor Manuel Roxo Vicente Custódio.
+Fica inscrito na lista geral de antiguidade do seu quadro especial à esquerda do CAP TM [número] - [nome].
 
 22 de Março de 2010. - O Chefe da Repartição, José António da Fonseca e Sousa, COR INF.
 

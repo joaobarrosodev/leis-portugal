@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ deve ler-se:
 
 e onde se lê:
 
-«[...] termo resolutivo certo na categoria de Professor Adjunto Convidado, de Pedro Filipe Marques Torrezão [...]»
+«[...] termo resolutivo certo na categoria de Professor Adjunto Convidado, de [nome] [...]»
 
 deve ler-se:
 
-«[...] termo resolutivo certo na categoria de assistente convidado de Pedro Filipe Marques Torrezão [...]»
+«[...] termo resolutivo certo na categoria de assistente convidado de [nome] [...]»
 
 14 de agosto de 2025. - O Presidente, João Miguel Raimundo Peres Moutão.
 

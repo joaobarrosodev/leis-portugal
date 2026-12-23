@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1088/2004
 
-Deliberação n.º 1088/2004. - 1 - Por deliberação da direcção de 6 de Julho de 2004, e ao abrigo e nos termos do artigo 8.º da Lei Orgânica do Laboratório Nacional de Engenharia Civil, aprovada pelo [Decreto-Lei n.º 422/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1999-667357), de 21 de Outubro, e do artigo 35.º, n.º 1, do Código do Procedimento Administrativo, delega-se na coordenadora das Obras Sociais e Culturais, Maria Antónia Gonçalves da Cruz Pereira Carvalho, a competência para:
+Deliberação n.º 1088/2004. - 1 - Por deliberação da direcção de 6 de Julho de 2004, e ao abrigo e nos termos do artigo 8.º da Lei Orgânica do Laboratório Nacional de Engenharia Civil, aprovada pelo [Decreto-Lei n.º 422/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1999-667357), de 21 de Outubro, e do artigo 35.º, n.º 1, do Código do Procedimento Administrativo, delega-se na coordenadora das Obras Sociais e Culturais, [nome], a competência para:
 
 1.1 - Em matéria de gestão de pessoal das Obras Sociais e Culturais:
 

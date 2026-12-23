@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,14 +110,14 @@ Quadro de oficiais ENGEL
 
 Major:
 
-CAP ENGEL ADCN 077209-H, Carlos Manuel Rodrigues da Silva - OGMA, S. A.
+CAP ENGEL ADCN [número], [nome] - OGMA, S. A.
 
-CAP ENGEL Q 079262-E, Domingos Manuel Lopes de Matos - DE.
+CAP ENGEL Q [número], [nome] - DE.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ ENGEL 039633-J, José António Fernandes da Mota, verificada em 1 de Março de 1999.
+O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ ENGEL [número], [nome], verificada em 1 de Março de 1999.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Março de 1999.
 
 À data, são integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 14.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro, aditado pelo n.º 1 do artigo 5.º do [Decreto-Lei n.º 98/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1992-515599), de 28 de Maio.
 
-8 de Novembro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, António José Vaz Afonso, TGEN/PILAV.
+8 de Novembro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, [nome], TGEN/PILAV.

@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 517/2002 (2.ª série)
 
-Edital n.º 517/2002 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 27 de Dezembro de 2001, é dada sem efeito a suspensão do Dr. Sílvio Carvalho Santos, publicada no Diário da República, 2.ª série, n.º 22, de 26 de Janeiro de 2002, edital n.º 404/2002, tendo sido nesta data feitos todos os averbamentos e comunicações.
+Edital n.º 517/2002 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 27 de Dezembro de 2001, é dada sem efeito a suspensão do Dr. [nome], publicada no Diário da República, 2.ª série, n.º 22, de 26 de Janeiro de 2002, edital n.º 404/2002, tendo sido nesta data feitos todos os averbamentos e comunicações.
 
 30 de Janeiro de 2002. - O Bastonário, José Miguel Júdice.

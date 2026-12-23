@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836905467:por
 title: Deliberação n.º 51/2024
 short_title: null
-summary: Nomeação, em regime de substituição, para cargo de direção intermédia de 2.º grau da licenciada Patrícia Raquel Louro
-  Gonçalves Pinto de Jesus
+summary: Nomeação, em regime de substituição, para cargo de direção intermédia de 2.º grau da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Encontrando-se vago o cargo de Secretário do Conselho Diretivo, previsto no artigo 13.º, n.º 2, do [Decreto-Lei n.º 196/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2012-175335), de 23 de agosto e no artigo 2.º, n.º 3, dos Estatutos do Instituto de Informática, aprovados pela Portaria n.º 138/2013, de 2 de abril, o Conselho Diretivo delibera, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o seguinte:
 
-1 - Nomear, em regime de substituição, a licenciada Patrícia Raquel Louro Gonçalves Pinto de Jesus, como Secretária do Conselho Diretivo do Instituto de Informática, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 1 de dezembro de 2023, por deter a competência técnica e a aptidão para o exercício das referidas funções, conforme evidencia a respetiva nota curricular anexa à presente Deliberação;
+1 - Nomear, em regime de substituição, a licenciada [nome], como Secretária do Conselho Diretivo do Instituto de Informática, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 1 de dezembro de 2023, por deter a competência técnica e a aptidão para o exercício das referidas funções, conforme evidencia a respetiva nota curricular anexa à presente Deliberação;
 
 2 - O mencionado cargo tem as seguintes competências:
 
@@ -111,7 +112,7 @@ e) Coordenar a equipa de secretariado e a equipa de motoristas.
 
 Nota curricular
 
-Patrícia Raquel Louro Gonçalves Pinto de Jesus, nascida a 23 de novembro de 1981, natural de Pombal. Licenciada em Ciência Política, Pós-Graduada em Comunicação e Marketing Político. Concluiu a parte curricular do Mestrado em Ciência Política (área de especialização em Ciência Política Aplicada), todos pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa. Participou em várias ações de formação e seminários, destacando -se entre outros, o Programa de Formação em Gestão Pública (FORGEP), o Curso sobre «O Código do Procedimento Administrativo»; Curso «Utilitário de Apresentação Gráfica»; Conferência «Promoção de uma Cultura Organizacional conciliadora»; Curso «Procedimentos de Ajuste Direto, Consulta Prévia e Concurso Público após a Revisão de CCP»; Curso de Formação Profissional de Reforma Administrativa de Lisboa: Perfil Técnico de Atendimento. Desempenhou funções no Ministério dos Negócios Estrangeiros de 2006 a 2011. De 2011 a 2018, desempenhou funções no âmbito de ação das autarquias locais nas Juntas de Freguesia de Benfica, no apoio aos órgãos executivos, e de São Domingos de Benfica, no apoio aos órgãos executivos, comunicação e imagem. Desempenhou funções de Técnica Superior na Direção-Geral do Património Cultural, no Departamento de Planeamento, Gestão e Controlo, na elaboração de documentos estratégicos e de controlo, de 2018 a 2019. Desempenhou, desde 2019 até novembro de 2023, funções de Coordenadora da Área de Apoio ao Conselho Diretivo, Comunicação e Sustentabilidade.
+[…]
 
 27 de dezembro de 2023. - A Presidente do Conselho Diretivo do Instituto de Informática, I. P., Paula Margarida Barrocas Salgado.
 

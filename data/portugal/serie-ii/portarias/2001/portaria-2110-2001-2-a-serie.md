@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Portaria n.º 2110/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais ENGAER:
 
-MGEN ENGAER ADCN 000439-B, Eugénio Alexandre Rita Leitão Chaveiro - OGMA, S. A.
+MGEN ENGAER ADCN [número], [nome] - OGMA, S. A.
 
 Conta esta situação desde 5 de Novembro de 2001.
 

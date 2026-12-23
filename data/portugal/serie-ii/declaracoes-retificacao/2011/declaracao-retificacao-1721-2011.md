@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,19 +96,19 @@ Presidente - reitor da Universidade do Minho.
 
 Vogais:
 
-Doutora Carlinda Maria Ferreira Alves Faustino Leite, professora catedrática da Faculdade de Psicologia e Ciências da Educação da Universidade do Porto;
+Doutora [nome], professora catedrática da Faculdade de Psicologia e Ciências da Educação da Universidade do Porto;
 
-Doutor António Mendes dos Santos Moderno, professor catedrático aposentado do Departamento de Educação da Universidade de Aveiro;
+Doutor [nome], professor catedrático aposentado do Departamento de Educação da Universidade de Aveiro;
 
-Doutor Fernando Ribeiro Gonçalves, professor catedrático da Universidade do Algarve;
+Doutor [nome], professor catedrático da Universidade do Algarve;
 
-Doutora Jesus Maria Angélica Fernandes Sousa, professora catedrática da Universidade da Madeira;
+[nome], professora catedrática da Universidade da Madeira;
 
-Doutor Cândido Manuel Varela de Freitas, professor catedrático aposentado da Universidade do Minho;
+Doutor [nome], professor catedrático aposentado da Universidade do Minho;
 
-Doutor Paulo Maria Bastos Silva Dias, professor catedrático do Instituto de Educação da Universidade do Minho;
+Doutor [nome], professor catedrático do Instituto de Educação da Universidade do Minho;
 
-Doutor Júlio Cabero Amenara, professor catedrático da Faculdade de Ciências da Educação da Universidade de Sevilha.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Educação da Universidade de Sevilha.
 
 3.2 - As deliberações são tomadas por maioria absoluta dos votos dos membros do júri presentes à reunião, não sendo permitidas abstenções.»
 

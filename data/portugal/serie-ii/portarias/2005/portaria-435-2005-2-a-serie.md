@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Portaria n.º 435/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de segundo-tenente os seguintes subtenentes da classe de fuzileiros em regime de contrato, que satisfazem as condições gerais e especiais de promoção fixadas e previstas nos artigos 299.º e 305.º do mencionado Estatuto, a contar de 9 de Fevereiro de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto:
 
-9602600, STEN FZ RC Leonel Alexandre Calixto.
+[número], [nome].
 
-9602300, STEN FZ RC Paulo Jorge da Conceição Domingues.
+[número], [nome].
 
-9601500, STEN FZ RC Rui Pedro Duarte de Almeida.
+[número], [nome].
 
-9602200, STEN FZ RC Firmino Carlos Afonso Gago.
+[número], [nome].
 
-102200, STEN FZ RC Filipe Daniel de Almeida Figueiredo.
+[número], [nome].
 
-9601400, STEN FZ RC João António Alves de Góis.
+[número], [nome].
 
-9602500, STEN FZ RC Luís Miguel de Amaral Neto.
+[número], [nome].
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9601000, 2TEN FZ RC Ricardo Telmo Rodrigues Trigó.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], 2TEN FZ RC [nome].
 
 22 de Março de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

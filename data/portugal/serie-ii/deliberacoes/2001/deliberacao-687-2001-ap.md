@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 687/2001 - AP. - Por deliberação do conselho de administração de 30 de Novembro de 2000:
 
-Ana Luísa Fontoura Teixeira, auxiliar de acção médica - concedida licença sem vencimento por um período de 90 dias, nos termos dos artigos 74.º e 75.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com início em 1 de Dezembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica - concedida licença sem vencimento por um período de 90 dias, nos termos dos artigos 74.º e 75.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com início em 1 de Dezembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Março de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

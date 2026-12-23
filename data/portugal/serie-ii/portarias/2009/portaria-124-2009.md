@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3191266:por
 title: Portaria n.º 124/2009
 short_title: null
-summary: Promoção ao posto de TEN do TENG ENGEL 128160-H Daniel Bernardo Coutinho
+summary: Promoção ao posto de TEN do TENG ENGEL [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,10 +98,10 @@ Quadro de Oficiais ENGEL
 
 Tenente:
 
-TENG ENGEL 128160 H, Daniel Bernardo Coutinho, AFA.
+TENG ENGEL [número] H, [nome], AFA.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2007.
 
 Mantém o escalão remuneratório em que se encontra.
 
-18 de Junho de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+18 de Junho de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

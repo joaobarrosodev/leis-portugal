@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10544-1925-436819
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10544-1925-436819
+  content_url: https://files.diariodarepublica.pt/1s/1925/02/03400/01690169.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:38:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4a515abdb1e1a89111b59ecc127d6f5757acc2bd0404d38a4cbea97f496d6599
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:38:46Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10544
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03400/01690169.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03400/01690169.pdf)
+
+Considerando que o artigo 4.º do decreto n.º 8:112, de 19 de Abril de 1922, não determina a época em que devem ser datadas e visadas as declarações de carga para serem admitidas nas alíândegas portuguesas, o quo origina uma incerteza prejudicial aos interêsses do comér-. cio;
+
+Usando da autorização concedida pelo artigo 11.º da tabela dos emolumentos consulares de 12 de Dezembro de 1921: :
+
+Hei por bem, sob proposta dos Ministros de todas as Repartições, decretar o seguinte:
+
+Artigo 1.º As declarações de carga só serão recebidas nos consulados e vice-consulados de Portugal até o décimo dia depois da saída do navio que transporta as mercadorias nelas descritas. ”
+
+Art. 2.º As declarações de carga serão visadas dentro de quarenta e oito horas decorridas desde a sua apresentação. . -
+
+$ tnico. Se por doença, acumulação de serviço ou outro caso de fôrça maior Esto prazo tiver de ser excepcionalmente excedido, o respectivo funcionário assim o deelarará nus três exemplares da deelaração de carga.
+
+Art. 3.º Êste decreto entra em vigor em 1 do Abril próximo em todos os“ postos consulares portugueses.
+
+Art. 4.º Fiea revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrne da República, 13 de Fevereiro de 1925. — ManveL Teixeira Gones — José Domingues dos Santos — Pedro Augusto Pereira de Castro — Manuel Gregório Pestana Júnior — Helder. Armando dos Santos Ribeiro— João de Barros — Plínio Octávio de Sant' Anna e Silva — Carlos Eugénio de Vasconcelos — António Joaquim de Sousa Júnior — João de Deus Ramos — Ezequiel -de Campos.
+
+Besouro KER CA
+
+MINISTÉRIO EO COMÉRCIO E COMUNICAÇÕES

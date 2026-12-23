@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Regulamento n.º 448/2008
 
-Por despacho de 01 de Agosto de 2008, do Vice-Presidente (em substituição do Presidente - cf. n.º 2, do artigo 15.º, dos Estatutos do IPG, [Despacho Normativo n.º 765/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/765-1994-546779), de 25 de Novembro, e Despacho n.º 44/P.IPG/08, de 25 de Julho de 2008), Prof. Doutor Fernando Augusto de Sá Neves dos Santos, foi homologado o Regulamento de Transição dos cursos de Licenciatura e de Licenciatura Bietápica ministrados na Escola Superior de Saúde do Instituto Politécnico da Guarda o aprovado pelo conselho científico em 19 de Junho de 2008, cujo texto integral se publica em anexo.
+Por despacho de 01 de Agosto de 2008, do Vice-Presidente (em substituição do Presidente - cf. n.º 2, do artigo 15.º, dos Estatutos do IPG, [Despacho Normativo n.º 765/94](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/765-1994-546779), de 25 de Novembro, e Despacho n.º 44/P.IPG/08, de 25 de Julho de 2008), Prof. [nome], foi homologado o Regulamento de Transição dos cursos de Licenciatura e de Licenciatura Bietápica ministrados na Escola Superior de Saúde do Instituto Politécnico da Guarda o aprovado pelo conselho científico em 19 de Junho de 2008, cujo texto integral se publica em anexo.
 
 4 de Agosto de 2008. - O Vice-Presidente, em substituição do Presidente, Fernando Augusto de Sá Neves dos Santos.
 

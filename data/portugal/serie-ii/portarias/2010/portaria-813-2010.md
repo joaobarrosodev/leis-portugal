@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,14 +87,14 @@ validation:
 
 Manda S. Exa. o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 02 Julho 2010, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-Asp RC NIM 18726802, Gonçalo Braisinha Sebastião da Costa Baiôa - HMR 2;
+Asp RC NIM [número], [nome] - HMR 2;
 
-Asp RC NIM 06089402, Rute Sofia de Sousa Gomes - UnAp/CID;
+Asp RC NIM [número], [nome] - UnAp/CID;
 
-Asp RC NIM 07819605, Sara Maria Carreira Paulino - UnAp/CID;
+Asp RC NIM [número], [nome] - UnAp/CID;
 
-Asp RC NIM 07999599, Bruno Gonçalo dos Santos Adão - UnAp/CmdLog.
+Asp RC NIM [número], [nome] - UnAp/CmdLog.
 
-Ministério da Defesa Nacional, 25 de Agosto de 2010. - Por subdelegação do Exmo. MGEN DARH, após subdelegação do Exmo TGEN AGE, por delegação de S. Exa. o GEN CEME, o Chefe da Repartição de Pessoal Militar, Francisco Xavier Ferreira de Sousa, COR CAV.
+Ministério da Defesa Nacional, 25 de Agosto de 2010. - Por subdelegação do Exmo. MGEN DARH, após subdelegação do Exmo TGEN AGE, por delegação de S. Exa. o GEN CEME, o Chefe da Repartição de Pessoal Militar, [nome], COR CAV.
 
 203791938

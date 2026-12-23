@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2629538:por
 title: Deliberação n.º 255/2011
 short_title: null
-summary: Acumulação de funções privadas de Maria Paula Madeira Morgado Silva Gonçalves Franco
+summary: Acumulação de funções privadas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 255/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 05 de Janeiro de 2011, foi autorizado a Maria Paula Madeira Morgado Silva Gonçalves Franco, Enfermeira, o exercício de funções no Hospital Particular do Algarve, em regime de acumulação de funções privadas, pelo período de um ano, ao abrigo dos artigos 28.º e 29.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 05 de Janeiro de 2011, foi autorizado a [nome], Enfermeira, o exercício de funções no Hospital Particular do Algarve, em regime de acumulação de funções privadas, pelo período de um ano, ao abrigo dos artigos 28.º e 29.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

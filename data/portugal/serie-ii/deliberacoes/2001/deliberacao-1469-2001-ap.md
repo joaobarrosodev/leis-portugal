@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1469/2001 - AP. - Por deliberação do conselho de administração de 12 de Julho de 2001:
 
-Marisol dos Santos Pinhal Lopes, médica pediatra - celebrado contrato de trabalho a termo certo, por urgente conveniência de serviço, ao abrigo dos n.os 2 e 3 do artigo 18.º-A do Estatuto do SNS, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo máximo de três meses, renovável por um único e igual período, a partir de 11 de Julho de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], médica pediatra - celebrado contrato de trabalho a termo certo, por urgente conveniência de serviço, ao abrigo dos n.os 2 e 3 do artigo 18.º-A do Estatuto do SNS, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo máximo de três meses, renovável por um único e igual período, a partir de 11 de Julho de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Julho de 2001. - O Administrador Hospitalar, Fernando Neto.

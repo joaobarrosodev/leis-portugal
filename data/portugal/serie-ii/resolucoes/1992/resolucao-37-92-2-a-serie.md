@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,8 +76,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1985484:por
-  label: "Declarada a cessação de funções do vogal do Conselho de Administração do ICP, lic. António Robalo de Almeida, pelo\
-    \ DESP.SEHC24/96.1996.04.30.SEHC-MEPAT DR.IIS [124] DE 28/MAI/1996\0\0"
+  label: "Declarada a cessação de funções do vogal do Conselho de Administração do ICP, lic. [nome], pelo DESP.SEHC24/96.1996.04.30.SEHC-MEPAT\
+    \ DR.IIS [124] DE 28/MAI/1996\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/sehc24-1996-1985484
   date: '1996-04-30'
 article_structure:

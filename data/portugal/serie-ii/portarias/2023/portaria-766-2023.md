@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:225353929:por
 title: Portaria n.º 766/2023
 short_title: null
-summary: Nomeação do Tenente-Coronel Sandro José Robalo Geraldes para o cargo «TSC PPOX 0200 - Section Head (Warfare Development
-  Agenda)», no SACT HQ, em Norfolk, Estados Unidos da América
+summary: Nomeação do Tenente-Coronel [nome] para o cargo «TSC PPOX 0200 - Section Head (Warfare Development Agenda)», no SACT
+  HQ, em Norfolk, Estados Unidos da América
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear o 04548994 TCOR ART Sandro José Robalo Geraldes para o cargo «TSC PPOX 0200 - Section Head (Warfare Development Agenda)», no SACT HQ, em Norfolk, EUA, em substituição do 05562291 COR INF António Manuel de Matos Grilo, que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] TCOR ART [nome] para o cargo «TSC PPOX 0200 - Section Head (Warfare Development Agenda)», no SACT HQ, em Norfolk, EUA, em substituição do [número] COR INF [nome], que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo da eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

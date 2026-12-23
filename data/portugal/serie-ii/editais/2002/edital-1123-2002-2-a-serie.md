@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,20 +146,20 @@ Presidente - Mestre Luís Manuel Vicente Ferreira Simões, professor-coordenador
 
 Vogais efectivos:
 
-Professor Pedro João Valente Dias Guerreiro, professor associado da Universidade Nova de Lisboa - Faculdade de Ciências e Tecnologia.
+Professor [nome], professor associado da Universidade Nova de Lisboa - Faculdade de Ciências e Tecnologia.
 
-Professor Fernando Henrique Corte Real Mira da Silva, professor auxiliar do Instituto Superior Técnico.
+Professor [nome], professor auxiliar do Instituto Superior Técnico.
 
-Professor Fernando Manuel Gomes de Sousa, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Professor Hélder Jorge Pinheiro Pita, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Professor Pedro Alexandre de Seia e Cunha Ribeiro Pereira, professor-adjunto do Instituto Superior de Engenharia de Lisboa.
+Professor [nome], professor-adjunto do Instituto Superior de Engenharia de Lisboa.
 
 Vogais suplentes:
 
-Professor Walter Jorge Mendes Vieira, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Professor Jorge Manuel Rodrigues Martins Pião, professor-adjunto do Instituto Superior de Engenharia de Lisboa.
+Professor [nome], professor-adjunto do Instituto Superior de Engenharia de Lisboa.
 
 26 de Setembro de 2002. - Pelo Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

@@ -4,8 +4,7 @@ id: pt:dre:275004:por
 title: Decreto n.º 5735
 short_title: null
 summary: Decreto n.º 5735, abrindo um crédito na província de Angola para pagamento da ajuda de custo permanente ao engenheiro
-  José Augusto Artur Fernandes Tôrres, pelo exercício de director da Fiscalização do Caminho de Ferro de Benguela, desde 19
-  de Março a 30 de Junho de 1913
+  [nome], pelo exercício de director da Fiscalização do Caminho de Ferro de Benguela, desde 19 de Março a 30 de Junho de 1913
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

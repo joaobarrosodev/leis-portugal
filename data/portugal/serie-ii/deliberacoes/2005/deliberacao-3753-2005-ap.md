@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3753/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Setembro de 2005:
 
-António Eduardo Mendes Gil Lopes Figueiredo, interno do internato complementar de pediatria médica, a exercer funções neste Hospital com contrato administrativo de provimento - autorizada a licença sem vencimento por 90 dias, nos termos do n.º 1 do artigo 37.º da [Portaria n.º 696/95](https://diariodarepublica.pt/dr/detalhe/portaria/696-1995-474719), de 30 de Junho, com início em 27 de Setembro e término em 26 de Dezembro de 2005.
+[nome], interno do internato complementar de pediatria médica, a exercer funções neste Hospital com contrato administrativo de provimento - autorizada a licença sem vencimento por 90 dias, nos termos do n.º 1 do artigo 37.º da [Portaria n.º 696/95](https://diariodarepublica.pt/dr/detalhe/portaria/696-1995-474719), de 30 de Junho, com início em 27 de Setembro e término em 26 de Dezembro de 2005.
 
 14 de Outubro de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

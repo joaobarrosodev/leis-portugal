@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do conselho de administração do Centro Hospitalar do Médio Ave, E. P. E., de 31 de Maio de 2007, foram nomeados directores do departamento do Centro Hospitalar do Médio Ave, E. P. E., os seguintes médicos:
 
-Departamento de ambulatório - Dr.ª Maria de Fátima Campos Figueiredo, chefe de serviço de anestesiologia.
+Departamento de ambulatório - Dr.ª [nome], chefe de serviço de anestesiologia.
 
-Departamento cirúrgico - Dr. Acácio da Silva Figueiredo, chefe de serviço de cirurgia geral.
+Departamento cirúrgico - Dr. [nome], chefe de serviço de cirurgia geral.
 
-Departamento de medicina - Dr.ª Maria Helena Rodrigues, assistente graduada de medicina interna.
+Departamento de medicina - Dr.ª [nome], assistente graduada de medicina interna.
 
 Com efeitos a partir da data da respectiva deliberação.
 

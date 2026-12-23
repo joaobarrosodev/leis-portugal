@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1965397:por
 title: Portaria n.º 763/2008
 short_title: null
-summary: Condecoração do coronel Carlos Silva
+summary: Condecoração do coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 763/2008
 
-Louvo o coronel de infantaria NIM 06979783, Carlos Manuel Alves Batalha da Silva, pela forma extremamente competente e profissional como, ao longo do último ano, exerceu funções no Grupo de Planeamento Permanente do Ministério da Defesa Nacional em apoio à preparação e exercício da Presidência Portuguesa do Conselho da União Europeia (GPPPPUE), que teve lugar entre Julho e Dezembro de 2007.
+Louvo o coronel de infantaria NIM [número], [nome], pela forma extremamente competente e profissional como, ao longo do último ano, exerceu funções no Grupo de Planeamento Permanente do Ministério da Defesa Nacional em apoio à preparação e exercício da Presidência Portuguesa do Conselho da União Europeia (GPPPPUE), que teve lugar entre Julho e Dezembro de 2007.
 
-Responsável, durante aquele período particularmente importante e extraordinariamente exigente, pela coordenação de conteúdos no âmbito da Política Europeia de Segurança e Defesa (PESD), o coronel Batalha da Silva soube aproveitar da melhor forma a rica e vasta experiência adquirida ao longo de mais de três anos no desempenho das funções de assessor no Departamento de Relações Multilaterais da Direcção-Geral de Política de Defesa Nacional (DRM/DGPDN), onde foi directamente responsável pelos assuntos relativos às áreas da União Europeia e da Iniciativa 5 + 5 Defesa.
+Responsável, durante aquele período particularmente importante e extraordinariamente exigente, pela coordenação de conteúdos no âmbito da Política Europeia de Segurança e Defesa (PESD), o coronel [nome] soube aproveitar da melhor forma a rica e vasta experiência adquirida ao longo de mais de três anos no desempenho das funções de assessor no Departamento de Relações Multilaterais da Direcção-Geral de Política de Defesa Nacional (DRM/DGPDN), onde foi directamente responsável pelos assuntos relativos às áreas da União Europeia e da Iniciativa 5 + 5 Defesa.
 
 As acções que desenvolveu no âmbito da preparação da Presidência Portuguesa da UE, designadamente contribuindo para a elaboração do mandato e do programa da Presidência Portuguesa relativo à PESD, bem como os inúmeros contactos e acções de coordenação efectuados com os congéneres alemão e esloveno, com os responsáveis da Representação Permanente de Portugal junto da UE e do próprio Conselho da UE, foram instrumentais para o êxito da passagem de testemunho da Presidência Alemã e para o melhor início da Presidência Portuguesa nesta área.
 
@@ -98,8 +100,8 @@ Neste contexto, é de realçar a forma notável como manteve uma excelente artic
 
 É ainda de realçar o grande dinamismo que sempre evidenciou, na realização das tarefas que lhe foram directamente cometidas e na coordenação do trabalho em equipa, o que, aliado a uma permanente disponibilidade e espírito construtivo, lhe granjeou a estima, o respeito e admiração dos seus pares e superiores hierárquicos, contribuindo de forma decisiva para o cumprimento da missão da DGPDN.
 
-Nesta ocasião e atento quanto precede, considero um imperativo de elementar justiça manifestar publicamente o meu reconhecimento pela elevada competência, extraordinário desempenho e relevantes qualidades pessoais evidenciadas pelo coronel Batalha da Silva, tendo, como resultado da sua acção, contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Nesta ocasião e atento quanto precede, considero um imperativo de elementar justiça manifestar publicamente o meu reconhecimento pela elevada competência, extraordinário desempenho e relevantes qualidades pessoais evidenciadas pelo coronel [nome], tendo, como resultado da sua acção, contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento ao disposto nos artigos 25.º e 26.º e na alínea a) do n.º 1 do artigo 27.º do mesmo Regulamento, concedo a medalha da Defesa Nacional de 1.ª classe ao coronel de infantaria (NIM 06979783) Carlos Manuel Alves Batalha da Silva.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento ao disposto nos artigos 25.º e 26.º e na alínea a) do n.º 1 do artigo 27.º do mesmo Regulamento, concedo a medalha da Defesa Nacional de 1.ª classe ao coronel de infantaria (NIM [número]) [nome].
 
 30 de Julho de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,8 @@ relationships:
   date: '2018-07-16'
 - type: amended_by
   target: pt:dre:123328899:por
-  label: Substituído por Hélder António Guerra de Sousa Silva, o membro efetivo do Comité das Regiões Álvaro dos Santos Amaro,
-    nomeado pelo presente diploma, pelo(a) Resolução do Conselho de Ministros n.º 117/2019 - Diário da República n.º 137/2019,
-    Série I de 2019-07-19
+  label: Substituído por [nome], o membro efetivo do Comité das Regiões [nome], nomeado pelo presente diploma, pelo(a) Resolução
+    do Conselho de Ministros n.º 117/2019 - Diário da República n.º 137/2019, Série I de 2019-07-19
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao-conselho-ministros/117-2019-123328899
   date: '2019-07-19'
 - type: cites
@@ -189,7 +190,7 @@ d) Francisco Manuel Lopes, presidente da Câmara Municipal de Lamego;
 
 e) Isaura Maria Elias Crisóstomo Bernardino Morais, presidente da Câmara Municipal de Rio Maior;
 
-f) João Carlos Cunha e Silva, vice-presidente do Governo Regional da Madeira;
+f) [nome], vice-presidente do Governo Regional da Madeira;
 
 g) Luís Manuel dos Santos Correia, presidente da Câmara Municipal de Castelo Branco;
 
@@ -197,7 +198,7 @@ h) Luís Miguel Correia Antunes, presidente da Câmara Municipal de Lousã;
 
 i) Paulo Jorge Frazão Batista Santos, presidente da Câmara Municipal da Batalha;
 
-j) Rodrigo Vasconcelos de Oliveira, subsecretário regional da Presidência para as Relações Externas do Governo Regional dos Açores;
+j) [nome], subsecretário regional da Presidência para as Relações Externas do Governo Regional dos Açores;
 
 k) Vítor Manuel Chaves de Caro Proença, presidente da Câmara Municipal de Alcácer do Sal;
 

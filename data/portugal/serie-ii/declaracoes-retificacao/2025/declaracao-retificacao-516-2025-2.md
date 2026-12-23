@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ Ao abrigo do artigo 19.º dos Estatutos da NOVA FCSH, publicados em anexo ao Des
 
 Assim, nos n.os1, 3 e 4, onde se lê:
 
-«1 - Nomeio Subdiretor para o Planeamento, Qualidade e Transformação Digital o Prof. Doutor Daniel Ribeiro Alves, nele delegando as competências para coordenar, dirigir e praticar os atos e decisões referentes à Divisão de Planeamento e Qualidade e à Divisão de Informática e Transformação Digital.
+«1 - Nomeio Subdiretor para o Planeamento, Qualidade e Transformação Digital o Prof. [nome], nele delegando as competências para coordenar, dirigir e praticar os atos e decisões referentes à Divisão de Planeamento e Qualidade e à Divisão de Informática e Transformação Digital.
 
-3 - Delego competências na Prof.ª Doutora Ana Alexandra Gonçalves de Veloso e Matos para presidir ao Conselho Pedagógico.
+3 - Delego competências na Prof.ª [nome] para presidir ao Conselho Pedagógico.
 
 4 - O presente despacho entra em vigor à data da sua publicação, produzindo efeitos a 12 de março de 2025, considerando-se ratificados todos os atos que, no âmbito dos poderes agora delegados, tenham sido praticados pelo Subdiretor para o Planeamento, Qualidade e Transformação Digital e pela Presidente do Conselho Pedagógico supra identificados, durante o período de 12 de março de 2025 até à vigência do presente ato.»
 
 deve ler-se:
 
-«1 - Nomeio subdiretor para o Planeamento, Qualidade e Transformação Digital o Prof. Doutor Daniel Ribeiro Alves, nele delegando as competências para coordenar, dirigir e praticar os atos e decisões referentes à Divisão de Planeamento e Qualidade e à Divisão de Informática e Transformação Digital, e para presidir o Conselho Pedagógico, com possibilidade de subdelegar.
+«1 - Nomeio subdiretor para o Planeamento, Qualidade e Transformação Digital o Prof. [nome], nele delegando as competências para coordenar, dirigir e praticar os atos e decisões referentes à Divisão de Planeamento e Qualidade e à Divisão de Informática e Transformação Digital, e para presidir o Conselho Pedagógico, com possibilidade de subdelegar.
 
 3 - (Revogado.)
 

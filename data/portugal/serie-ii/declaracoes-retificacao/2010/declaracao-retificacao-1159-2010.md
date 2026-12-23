@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,14 +93,14 @@ No 4.º Juízo Cível do Tribunal da Comarca de Braga, no dia 3 de Março de 201
 
 Por o anúncio n.º 4205/2010 ter sido publicado por inexactidão no Diário da República, 2.ª série, n.º 89, de 7 de Maio de 2010, rectifica-se que onde se lê:
 
-«São administradores do Devedor: José Santollala Pinto, residente na Rua Cândido de Oliveira, n.º 3-2.º Dt. Frente, Braga,
+«São administradores do Devedor: [nome], residente na [morada]
 
-Maria do Rosário Lobo Guerra de Araújo Serra, residente na Rua do Sol Poente, n.º 655-F, Leça da Palmeira, Matosinhos.»
+[nome], residente na [morada]»
 
 deve ler-se:
 
-«É administrador do devedor Alípio José Santollala Pinto, residente na Rua de Cândido de Oliveira, 3, 2.º, direito frente, Braga.»
+«É administrador do devedor Alípio [nome], residente na [morada]»
 
-7 de Junho de 2010. - O Juiz de Direito, Pedro Miguel Silva Rodrigues. - O Oficial de Justiça, Liliana M. A. S. S. Fernandes.
+7 de Junho de 2010. - O Juiz de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 303347806

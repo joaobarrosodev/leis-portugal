@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Para cumprimento do disposto nos n.os1, alínea d), e 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que os seguintes trabalhadores, em regime de contrato de trabalho em funções públicas por tempo indeterminado, cessaram funções por motivo de aposentação, em 2025-02-01:
 
-Álvaro Manuel de Araújo da Cunha Vale e Azevedo, investigador principal, posicionado entre a 74.ª e a 75.ª posição remuneratória e no nível 260;
+[nome], investigador principal, posicionado entre a 74.ª e a 75.ª posição remuneratória e no nível 260;
 
-Joaquina Maria de Almeida Dias Fernandes das Neves, coordenadora técnica, da carreira de assistente técnica, posicionada na 3.ª posição remuneratória e no nível 20.
+[nome], coordenadora técnica, da carreira de assistente técnica, posicionada na 3.ª posição remuneratória e no nível 20.
 
 3 de fevereiro de 2025. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

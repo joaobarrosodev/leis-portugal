@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Assim, no referido [Despacho n.º 4328/2022](https://diariodarepublica.pt/dr/det
 
 «1 - [...] ACES Cávado III - Barcelos/Esposende:
 
-Dr.ª Filipa Raquel Torres Moreira, Assistente da Carreira Especial Médica de Saúde Pública, com efeitos a 02/11/2021.»
+Dr.ª [nome], Assistente da Carreira Especial Médica de Saúde Pública, com efeitos a 02/11/2021.»
 
 deve ler-se:
 
 «1 - [...] ACES Cávado III - Barcelos/Esposende:
 
-Dr.ª Filipa Raquel Torres Moreira, Assistente da Carreira Especial Médica de Saúde Pública, com efeitos a 02/11/2020.»
+Dr.ª [nome], Assistente da Carreira Especial Médica de Saúde Pública, com efeitos a 02/11/2020.»
 
 5 de julho de 2022. - A Diretora-Geral da Saúde, Maria da Graça Gregório de Freitas.
 

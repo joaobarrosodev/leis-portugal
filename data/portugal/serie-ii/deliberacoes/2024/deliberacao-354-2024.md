@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ A Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, 
 
 As atribuições e competências prosseguidas por esta unidade, assumem atualmente, na Administração Pública e nas CCDR, I. P. uma importância assaz vital e essencial, pelo que importa dotar a mencionada unidade com o necessário e adequado dirigente intermédio de 1.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Nuno Filipe Lopes Casas Novas, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Diretor da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, deste instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Diretor da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, deste instituto.
 
-Assim e para o preenchimento e exercício do lugar de Diretor, cargo de direção intermédia de 1.º grau, da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, depois de ponderado o curriculum e desempenho do Licenciado em Informática de Gestão e Pós-graduado em Administração Pública, Nuno Filipe Lopes Casas Novas, o Conselho Diretivo, em reunião datada de 14 de fevereiro de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
+Assim e para o preenchimento e exercício do lugar de Diretor, cargo de direção intermédia de 1.º grau, da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, depois de ponderado o curriculum e desempenho do Licenciado em Informática de Gestão e Pós-graduado em Administração Pública, [nome], o Conselho Diretivo, em reunião datada de 14 de fevereiro de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
@@ -119,13 +121,13 @@ A nota curricular consta em anexo.
 
 28 de fevereiro de 2024. - A Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., Maria Teresa Mourão de Almeida.
 
-Nuno Filipe Lopes Casas Novas
+[nome]
 
 1 - Dados pessoais:
 
-Nome: Nuno Filipe Lopes Casas Novas.
+Nome: [nome].
 
-Data de nascimento: 5 de outubro de 1975.
+Data de nascimento: [data].
 
 2 - Habilitações Académicas:
 

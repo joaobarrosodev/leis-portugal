@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ Deliberação n.º 1449/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, pelo período de seis meses, a partir de 1 de Julho de 2001, aos seguintes enfermeiros:
 
-Acúrsio Silva Neves.
+[nome].
 
-José Carlos Castro Marques.
+[nome].
 
-Maria Anunciação Paiva Silva.
+[nome].
 
-Maria Clara Farinha Ferreira.
+[nome].
 
-Maria João Almeida Milheiro Duarte.
+[nome].
 
-Nuno Filipe Silvestre Marques Pedro.
+[nome].
 
-Rogério Alves Oliveira Santos.
+[nome].
 
-Susana Isabel Santos Pereira Gusmão.
+[nome].
 
-Vera Mónica Nunes Valério Batista.
+[nome].
 
-Vítor Jorge Silva Ferreira.
+[nome].
 
 10 de Julho de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:81146
 title: Autorização da CNPD n.º 8199/2015
 short_title: null
-summary: Maria Luisa Cordeiro Rolo Laborinho dos Santos Alves — Estudo observacional sobre a avaliação do efeito da prática
-  do xadrez no rendiemnto académico dos alunos.
+summary: '[nome] — Estudo observacional sobre a avaliação do efeito da prática do xadrez no rendiemnto académico dos alunos.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Luisa Cordeiro Rolo Laborinho dos Santos Alves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Proc. n.9 15075/2014 1 f
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 3/99 12015 1. Do Pedido
-Maria Luisa Cordeiro Rolo Laborinho dos Santos Alves, no âmbito da sua tese de doutoramento, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a avaliação do efeito da prática do xadrez no rendimento académico dos alunos.
+[nome], no âmbito da sua tese de doutoramento, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a avaliação do efeito da prática do xadrez no rendimento académico dos alunos.
 A participação no estudo consistirá no preenchimento de um questionário em dois momentos distanciados no tempo, bem como no registo das classificações obtidas ao longo do ano letivo. Serão também recolhidos os seguintes dados: idade, ano de escolaridade, género, atividades extracurriculares (escolha múltipla), nível de xadrez e escolaridade dos pais.
 O estudo compreende duas fases, sendo a primeira fase de constituição de dois grupos de alunos (o grupo alvo, relativo alunos que praticam a atividade de xadrez escolar e grupo de controlo, relativo a alunos com caraterísticas semelhantes ao grupo alvo, mas que não irão desenvolver a atividade de xadrez escolar) e a segunda fase na aplicação dos questionários supra referidos.
 A investigadora contará com a colaboração dos professores de desporto escolar, de escolas onde a prática da modalidade é significativa.
@@ -118,7 +117,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alinea b) do mesmo artigo).
 II. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Luisa Cordeiro Rolo Laborinho dos Santos Alves
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional de avaliação do efeito da prática do xadrez no rendimento académico dos alunos
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (idade, género), classificações obtidas ao longo do ano letivo, ano de escolaridade, género, atividades extracurriculares (escolha múltipla), nível de xadrez, respostas aos questionários e escolaridade dos pais.
 Entidades a quem podem ser comunicados: Não há.

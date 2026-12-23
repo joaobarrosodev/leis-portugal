@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2596-1916-269004
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2596-1916-269004
+  content_url: https://files.diariodarepublica.pt/1s/1916/08/17200/08230823.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:28:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70d87e32371c88735c494defcea33dbfe33217187856f8490173363967d4056b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:28:22Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2596
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/17200/08230823.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/17200/08230823.pdf)
+
+Havendo toda a vantagem, para a boa ordem no serviço dos faróis, que os faroleiros usem uniforme apropriado: hei por bem decretar, sob proposta do Ministro da Marinha, que seja adoptado o plano de uniformes para o pessoal de faróis, que baixa assinado pelo director geral da marinha.
+
+Paços do Govêrno da República, 26 de Agosto de 1916. — BerxARDINO MAcHADO — Vitor Hugo de Ázevedo Coutinho. o
+
+Plano de uniformes para o pessoal de faróis, a que se refere o decreto desta data
+
+Uniforme n.º 1. — Calça, colete e jaquetão de pano azul, sendo êste assertoado e com duas ordens de cinco botões de âncora, iguais ao padrão usado na armada e dois botões pequenos em cada manga. Boné azul do padrão usado pelos oficiais inferiores da armada. Capa branca no verão. Emblema do boné: a esfera armilar bordada a ouro com 15 milímetros de diâmetro encimando ums elípse almofadada de 07,032 x 0",024 com fando preto, sóbre c qual assenta uma tórre de farol dêlo junto.
+
+Uniforme n.º 2. — Calça e dólman cinzentos iguais “os dos oficiais inferiores da armada. Boné cinzento com o mesmo emblema.
+
+Distintivos. — São usados no boné. Os primeiros faroleiros terão três galões dourados de 10 milímetros até a altura dos extremos da pala do boné. Os segundos faroleiros dois galões e os auxiliares um. Os supras não terão galões.
+
+Em serriço ou no recinto do farol o uso do uniforme é facultativo mas o do boné obrigatório.
+
+Direcção Geral da Marinha, 26 de Agosto de 1916. — Pelo Director Geral, Augusto Eduardo Neuparth.
+
+Modêio a que se refere o plano de uniformes para 6 pessoal de faróis aid coa 8EA Esfera armilar e escudo, q «tro.
+
+Factos luminosos, e ottrn.
+
+Tôrre, prato.
+
+Janelas e porta, q ouro.
+
+Gereadura, dois fios, a orra. .

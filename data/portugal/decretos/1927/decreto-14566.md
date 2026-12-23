@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14566-1927-679609
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14566-1927-679609
+  content_url: https://files.diariodarepublica.pt/1s/1927/11/25000/21952195.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:23:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c317f54c059c3fb757233ddc861f1c032b9cbc67665eb17bbd0fdbc2cf21e5ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:23:07Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14566
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/25000/21952195.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/25000/21952195.pdf)
+
+Considerando quo no Instituto Superior Técnico sempro houve, por disposição expressa do seu regulamento, duas épocas de exames finais: uma em Julho, outra em Ontabro, sendo esta segunda época reservada para às alunos que não tiverem comparecido à primeira;
+
+Considerando que assim a lei n.º 1:369, de 21 de Setembro de 1922, que criou uma segunda época do exames para os alunos que na primeira época tivessem sido reprovados ou se não tivessem apresentado a exame, não tem razão que justifique a suí aplicação ao Instituto Superior Técnico, porque isso equivale a criar neste estabelecimento de ensino superior, não uma segunda mas uma terceira época de exames, o que é manifestamente anti-pedagógico e injustificável; -
+
+Usando da faculdade que me confere o u.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro do 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º E revogada, na parte em que se refere ao Instituto Superior Técnico, a lei n.º 1:369, de 21 de Setembro de 1922. .
+
+§ único. Excepcionalmente, no princípio do presento ano lectivo, será ainda permitida a realização dos exames de que trata a citada lei, nos termos, prazos e condições a fixar pela direcção do mesmo Instituto.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrea de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da. República, em 2 de Novembro de 1927. — AxTóxIO Ós-CAR DE Fragoso Carmona — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Artur Ivens Ferraz — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+DDD DIC 2 «x»

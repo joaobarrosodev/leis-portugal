@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Mestrado em Ensino da Educação Física nos Ensinos Básico e Secundário
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2018/08/155000000/2214722149.pdf)
 
-Mestrado em Ergonomia, Exercício e Saúde, Gestão do Desporto, Reabilitação Psicomotora, Treino de Alto Rendimento e Treino Desportivo
+Mestrado em Ergonomia, [nome], Gestão do Desporto, Reabilitação Psicomotora, Treino de Alto Rendimento e Treino Desportivo
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2018/08/155000000/2214722149.pdf)
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:271634:por
 title: Decreto n.º 5681
 short_title: null
-summary: Decreto n.º 5681, colocando a professora Jesuína dos Anjos na escola do sexo feminino de Domingos José de Morais,
-  da vila de Sintra
+summary: Decreto n.º 5681, colocando a professora [nome] na escola do sexo feminino de Domingos José de Morais, da vila de
+  Sintra
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

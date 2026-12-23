@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:292706:por
 title: Decreto do Presidente da República n.º 100-D/2004
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Natalya Chaykovska
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Natalya Chaykovska, de 31 anos de idade, no processo n.º 147/00.3JBLSB, da 1.ª Vara de Competência Mista de Sintra, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 31 anos de idade, no processo n.º [número], da 1.ª Vara de Competência Mista de Sintra, é revogada, por indulto, por razões humanitárias.
 
 Assinado em 22 de Dezembro de 2004.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14921-1954-634093
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14921-1954-634093
+  content_url: https://files.diariodarepublica.pt/1s/1954/06/12300/06560656.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:41:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ecf49cfa912488b598f412f58fa550ff7b62ceaf132ba18e42ec835f247dad5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:41:35Z'
+  checked_at: '2026-12-23T14:49:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14921
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/06/12300/06560656.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/06/12300/06560656.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do & 1.º do artigo 17.º do Decreto n.º 20 260, de 31 de Agosto de 1931, incluir, para os devidos efeitos, as categorias dos funcionários dos serviços de portos, caminhos de ferro e transportes da província de Angola abaixo discriminadas nas seguintes classes da tabela anexa ao referido decreto:
+
+Classe x — subchefe de cais.
+
+Classe xr — despachante de voo, despachante de tráfego de 1.º classe, taxador de 1.º classe, chefe de secção de motorizados e chefe de estação principal.
+
+Classe xy — taxador de 2.º classe, despachante de tráfego de 2.º classe, chefe de guardas, cobrador e maquinista de automotoras de 1.º classe.
+
+Classe xvi — taxador de 3.º classe o maquinista de automotoras de 2.º classe.
+
+Classe xvir — subchefe de guardas e agulheiro-chefe. Classe xvim — assistente de bordo.
+
+Ministério do Ultramar, 7 de Junho de 1954. — Pelo Ministro do Ultramar, Raul Jorge Rodrigues Ventura, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de todas as províncias ultramarinas.— R. Ventura.

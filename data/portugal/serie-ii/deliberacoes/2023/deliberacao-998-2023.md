@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222547421:por
 title: Deliberação n.º 998/2023
 short_title: null
-summary: Subdelegação de competência na presidente do conselho de administração, Dr.ª Eva Falcão,para a autorização da assunção
+summary: Subdelegação de competência na presidente do conselho de administração, Dr.ª [nome],para a autorização da assunção
   de compromissos plurianuais a que se refere a alínea a) do n.º 1 do artigo 6.º da Lei dos Compromissos e dos Pagamentos
   em Atraso
 jurisdiction: portugal
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

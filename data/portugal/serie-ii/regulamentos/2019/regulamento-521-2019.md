@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:122639036:por
 title: Regulamento n.º 521/2019
 short_title: null
-summary: Promoção da Castanha e do Castanheiro
+summary: Promoção da [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Norma justificativa
 
-Promoção da Castanha e do Castanheiro
+Promoção da [nome]
 
 Os Municípios, enquanto autarquias locais, tem por objetivo primordial a prossecução dos interesses próprios e comuns dos respetivos munícipes.
 

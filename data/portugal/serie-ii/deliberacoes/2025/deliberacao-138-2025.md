@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:905291938:por
 title: Deliberação n.º 138/2025
 short_title: null
-summary: Delegação de competências no diretor, Dr. Jorge Humberto Azevedo Monteiro Silva, e na técnica superior, Dr.ª Olga
-  Maria Pires Igreja.
+summary: Delegação de competências no diretor, Dr. [nome], e na técnica superior, Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,9 +128,9 @@ Considerando que é, igualmente, necessário atribuir competências a pessoa sin
 
 Considerando que se torna necessária a publicação de delegação de competências no Diário da República, o Conselho Diretivo delibera, ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, do n.º 3 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, que aprovou a Lei -Quadro dos Institutos Públicos, com a redação dada pelo [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 de junho, bem como ao abrigo do art. 5.º da Lei Orgânica do Laboratório Nacional de Energia e Geologia, I. P. (LNEG, I. P.), aprovada pelo [Decreto-Lei n.º 129/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2014-56384881), de 29 de agosto e nos Estatutos do mesmo Instituto, aprovados pela Portaria n.º 81/2015 de 18 de março, nos Despachos n.os2985/2016 e 2986/2016, publicados no Diário da República, 2.ª série, de 26 de fevereiro de 2016 e art. 1.º da [Deliberação n.º 382/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/382-2017-107009550), de 16 de maio, o seguinte:
 
-1) Atribuir ao Diretor do Gabinete Jurídico e da Contratação (GJC), Dr. Jorge Humberto Azevedo Monteiro Silva, com o perfil de “Utilizador Autorizado - por Delegação de Competência”, de modo a proceder à inscrição na respetiva plataforma, os poderes de representação necessários, para efeitos de acesso e remessa de processos de Fiscalização Prévia e Concomitante, utilização da Plataforma eContas e aceder à área do portal dedicada às MECP (Medidas Especiais de Contratação Pública), nos termos e para os efeitos previstos nas Resoluções n.º 3/2022 - PG, n.º 4/2022 -PG e n.º 4/2024, do Tribunal de Contas;
+1) Atribuir ao Diretor do Gabinete Jurídico e da Contratação (GJC), Dr. [nome], com o perfil de “Utilizador Autorizado - por Delegação de Competência”, de modo a proceder à inscrição na respetiva plataforma, os poderes de representação necessários, para efeitos de acesso e remessa de processos de Fiscalização Prévia e Concomitante, utilização da Plataforma eContas e aceder à área do portal dedicada às MECP (Medidas Especiais de Contratação Pública), nos termos e para os efeitos previstos nas Resoluções n.º 3/2022 - PG, n.º 4/2022 -PG e n.º 4/2024, do Tribunal de Contas;
 
-2) Atribuir à Técnica Superior, Dra. Olga Maria Pires Igreja, competências a fim de proceder à sua inscrição e submissão da prestação de contas na plataforma eContas do Tribunal de Contas, na qualidade de «Utilizador», sem prejuízo de outros utilizadores que venha a ser necessário registar;
+2) Atribuir à Técnica Superior, Dra. [nome], competências a fim de proceder à sua inscrição e submissão da prestação de contas na plataforma eContas do Tribunal de Contas, na qualidade de «Utilizador», sem prejuízo de outros utilizadores que venha a ser necessário registar;
 
 3) A presente deliberação produz efeitos imediatos.
 

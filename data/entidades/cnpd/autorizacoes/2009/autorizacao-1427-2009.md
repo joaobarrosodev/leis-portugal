@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15384
 title: Autorização da CNPD n.º 1427/2009
 short_title: null
-summary: LEONOR MARIA G. C. M. ALMEIDA CORAGEM — Sifarma
+summary: '[nome] — Sifarma'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LEONOR MARIA G. C. M. ALMEIDA CORAGEM'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,8 +78,8 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 11289/2008
-AUTORIZAÇÃO N. 1427 /2009 1. A Associação Nacional das Farmácias e a Farmácia Gaspar de «Leonor Dias Gaspar
-M.A. Coragem» vieram solicitar autorização para o tratamento de dados no âmbito do
+AUTORIZAÇÃO N. 1427 /2009 1. A Associação Nacional das Farmácias e a Farmácia Gaspar de «[nome] Dias Gaspar
+M.A. [nome]» vieram solicitar autorização para o tratamento de dados no âmbito do
 SIFARMA. Na Deliberação n.º 19/2002, de 5 de Fevereiro, a CNPD delimitou as condições em que podem ser tratados os dados pessoais no âmbito do SIFARMA.
 2. Através da Autorização n.º 169/2002, de 7 de Outubro, aprovou a CNPD uma «Autorização Geral» que servirá de enquadramento ao tratamento realizado pela ANF e pelas respectivas farmácias, enquanto responsáveis conjuntos pelo tratamento, nos termos do artigo 3.° alínea d) da Lei 67/98, de 26 de Outubro.
 O «Módulo Central» - da responsabilidade da ANF - não permite a esta entidade ter acesso a dados nominativos, tendo apenas acesso ao «código de barras» em poder dos utentes, sem que seja possível a sua identificação.
@@ -136,7 +136,7 @@ DE PROTECÇAO DE DADOS 6. Eventuais interconexões: O Sistema não se limita a t
 Lisboa, 23 de MORCO de 2009
 Luís Barroso
 Luís Paiva de Andrade
-, Ana Roque, Carlos, Lobo, Helena António, Vasco Almeida, (Relator)
+, Ana Roque, Carlos, Lobo, Helena António, Vasco [nome], (Relator)
 Luís Língnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

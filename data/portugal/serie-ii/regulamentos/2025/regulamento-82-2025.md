@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:903162104:por
 title: Regulamento n.º 82/2025
 short_title: null
-summary: Altera o Regulamento do Programa «Diverte-te Comigo».
+summary: Altera o Regulamento do Programa «[nome]».
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Regulamento n.º 82/2025
 
-2.ª Alteração ao Regulamento do Programa «Diverte-Te Comigo»
+2.ª Alteração ao Regulamento do Programa «[nome]»
 
 Preâmbulo
 
@@ -110,7 +112,7 @@ Regulamento “Diverte-te comigo”
 
 ###### Artigo 1.º
 
-Os artigos 7.º, 8.º e 26.º do Regulamento “Diverte-te Comigo” passam a ter a seguinte redação:
+Os artigos 7.º, 8.º e 26.º do Regulamento “[nome]” passam a ter a seguinte redação:
 
 «Artigo 7.º
 

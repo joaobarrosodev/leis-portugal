@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17830-1930-433607
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17830-1930-433607
+  content_url: https://files.diariodarepublica.pt/1s/1930/01/00500/00170018.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:32:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eb131818cc7f5fc115995375a93b670a73b2f1d579891992a533d13c5b4ea207
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:32:38Z'
+  checked_at: '2026-12-23T14:48:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17830
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/00500/00170018.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/00500/00170018.pdf)
+
+Tornando-se desnécessária à existência nos. Agôres de um délegado especial do Govêrno;
+
+Considerando que: os assuntos de carácter reservado comuns a todo o território do arquipélago podem ser tratados pelo govêrno militar dos Açõres ;
+
+Usando da faculdade que me confere 0 n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto ho artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob próposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte :
+
+Artigo 1.º São extintos 6 cargo de delegado especial do. Govêrno no arquipélago dos Açõres e respectiva repartição de gabinete.
+
+Art. 2.º Os assuntos de carácter reservado comuns. a todo o arquipélago serão tratados pelo governador militar dos Açõres, que receberá, na parte respeitante, o arquivo da delegacia e ficará dependente, quanto aos assuntos desta natureza, do Ministro do Interior.
+
+Art. 8.º O delegado especial do Govêrno nos Açôres e pessoal da repartição do gabinete terão o destino previsto na loi geral que lhes diz respeito.
+
+& único. O arquivo da. delegacia estará entregue ao governador militar dos Açóres e governadores civis do arquipélago, no prazo de vinte dias contados da entrada em vigor do presente decreto. .
+
+. Art. 4.º No orçamento do Ministério do Interior para o corrente ano econômico são mantidas as dotações consignadas nos artigos 44.º, 45.º, 46.º e 41.º do capitulo 3.º, com aplicação às despesas que pelas respecti-vas rubricas venham a efectuar-se pelo govêrno militar dos Açõres para os fins indicados no presente decreto.
+
+Art. 5:º Fica revogada a legislação em contrário e em especial os decretos n.º 14:402 e 15:118, respectivamento de 7 de Outubro de 1927 e 5 de Março de 1928.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle sé contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos. Paços do Govêrno da República, em 3 de Janeiro de 1980.— AnTóNIO ÓSCAR DE Fragoso CarMoNA — Ariur Ivens Ferraz — Luis Maria Lopes da Fonseca — António de Oliveira Salazar — Hamilcar Barcínio Pinto — Luts António de Magalhães Correia — Jaime da Fonseca Monteiro -- João Antunes Guimardes — Eduardo Augusto Marques — Vitor Hugo Duarte de Lemos -— Henrique Linhares de Lima.

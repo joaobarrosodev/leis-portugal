@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:23809
 title: Autorização da CNPD n.º 2876/2010
 short_title: null
-summary: ISABEL MARGARIDA MOURA MESQUITA — Estudo clinico- Avaliação do papel dos transportadores de monocarboxilatos (MCTs)
-  na proliferação e invasão do cancro do pâncreas…
+summary: '[nome] — Estudo clinico- Avaliação do papel dos transportadores de monocarboxilatos (MCTs) na proliferação e invasão
+  do cancro do pâncreas…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL MARGARIDA MOURA MESQUITA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 3780/2010
 AUTORIZAÇÃO N.º 287/2010
-Isabel Margarida Moura Mesquita notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospectivo para avaliar o papel dos transportadores de monocarboxilatos (MCT's) na proliferação e invasão do cancro do pancreas.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospectivo para avaliar o papel dos transportadores de monocarboxilatos (MCT's) na proliferação e invasão do cancro do pancreas.
 Serão incluídos no estudo os doentes com a patologia que frequentem a consulta nos centros participantes. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 A investigadora principal, após o consentimento dos titulares, consultará os seus processos clinicos, bem como utilizará o material biológico recolhido no Serviço de Anatomia Patológica para realização de exames e análises. Não será constituído um biobanco com aquele material biológico.
 Os dados serão recolhidos num caderno de recolha de dados em formato Web.
@@ -99,7 +99,7 @@ PÂNCREAS" pretende-se avaliar, à semelhança do que está demonstrado em outro
 É nesta circunstância que o trabalho em epígrafe, que se consubstancia na recolha de dados clínicos bem como na análise de amostras biológicas de peças cirúrgicas de indivíduos, maioritariamente já falecidos, se declara interesse público".
 Assim, nos termos do artigo 28°, n.º1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Isabel Margarida Moura Mesquita
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional retrospectivo para avaliar o papel dos transportadores de monocarboxilatos (MCT's) na proliferação e invasão do cancro do pâncreas.
 Categoria de Dados pessoais tratados: código do doente, dados sócio-demográficos (idade e sexo), antecedentes patológicos, antecedentes cirúrgicos, queixa principal, exames auxiliares de diagnósticos, localização (imagem e dimensões), imagiologia, marcadores bioquímicos no diagnostico, terapêutica neoadjuvante, marcadores bioquímicos pré-operatórios, cirurgia, ressecção, complicações pós-operatórias, mortalidade pós-operatória, histologia, terapêutica adjuvante, mortalidade, .
 Entidades a quem podem ser comunicados: Não há.

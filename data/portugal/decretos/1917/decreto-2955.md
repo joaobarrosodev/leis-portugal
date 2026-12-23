@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2955-1917-263484
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2955-1917-263484
+  content_url: https://files.diariodarepublica.pt/1s/1917/01/01400/00730073.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a64ed7c6a7424be0f651fd7f9e68b8079264909db19b782d0352b57aacf7bf29
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:33Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2955
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/01400/00730073.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/01400/00730073.pdf)
+
+Atendendo a que o decreto de 27 de Maio de 1911 eriob na comarca de Coimbra uma Tutoria da Infância, com Refúgio Anexo, cuja organização foi posteriormente completada pelos decretos n.º 722 e 897, de 22 de Julho e 29 do Setembro de 1914; .
+
+Atendendo a que o funcionamento desta instituição está previsto na lei orçamental de 31 do Agosto de 1915, que convenientemente a dotou no capitulo 7.º do orçamento . da despesa do Ministório da Justiça e dos Cultos;
+
+Atendendo à necessidade de destinar à sua instalação uma das propriedades do Estado, com edifícios c terrenos apropriados ;
+
+Atendendo ao parecer da Comissão Jurisdicional dos Bens das Extintas Congregações Religiosas:
+
+Hei por bem, sob proposta dos Ministros da Justiça e das Finanças, decretar o seguinte:
+
+Artigo 1.º O edificio e côrca do extinto Convento ou Colégio das Ursulinas, na cidade de Coimbra, fica na posse e uso do Ministério da Justiça, a fim de neles ser instalada a Tutoria da Infância e Refúgio Anexo, da comarea de Coimbra.
+
+Art. 2.º Para êste efeito, à Comissão Jurisdicional dos Bens das Extintas Congregações Religiosas fará déles entrega, precedendo inventário, ao juiz de direito presidente da referida tutoria, que no acto representará o Ministro da Justiça.
+
+Os Ministros da Justiça e das Finanças assim o tenham entendido e façam executar. Paços do Govêrno da República, 25 de Janeiro de 19017. — BekNARDINO MAcravo —-Luis de Mesguita Carvalho — Afonso Costa.

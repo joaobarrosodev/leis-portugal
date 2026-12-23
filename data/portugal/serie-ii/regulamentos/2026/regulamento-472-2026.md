@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -562,9 +564,9 @@ c) Outros elementos que os candidatos julguem de interesse para a apreciação d
 
 1 - A formação do estudante em mobilidade internacional é objeto de reconhecimento com base no boletim de transcrição de notas obtido junto da instituição de acolhimento, após verificação da sua concordância com o contrato de estudos (Learning agreement) e com o Plano de Reconhecimento Académico aprovados antes do início da mobilidade.
 
-2 - Atualmente, a Atlântica gere os contratos de aprendizagem dos seus estudantes através da plataforma ‘Erasmus Without Paper’. Assim, os contratos de aprendizagem devem ser elaborados pelo estudante utilizando a plataforma Online Learning Agreement (OLA), devendo ser assinados pelo próprio estudante, bem como pelos responsáveis da instituição de origem e da instituição de acolhimento. Caso a instituição de acolhimento ainda não disponha de uma plataforma online funcional, deverá ser elaborado um contrato de aprendizagem em formato tradicional. Este contrato deverá ser redigido em inglês e assinado pelo estudante e pelas duas instituições envolvidas.
+2 - Atualmente, a Atlântica gere os contratos de aprendizagem dos seus estudantes através da plataforma ‘[nome]’. Assim, os contratos de aprendizagem devem ser elaborados pelo estudante utilizando a plataforma Online Learning Agreement (OLA), devendo ser assinados pelo próprio estudante, bem como pelos responsáveis da instituição de origem e da instituição de acolhimento. Caso a instituição de acolhimento ainda não disponha de uma plataforma online funcional, deverá ser elaborado um contrato de aprendizagem em formato tradicional. Este contrato deverá ser redigido em inglês e assinado pelo estudante e pelas duas instituições envolvidas.
 
-3 - Enquanto a funcionalidade de submissão de notas na plataforma ‘Erasmus Without Paper’ não estiver plenamente operacional, é da responsabilidade do estudante entregar ao GRI o boletim de transcrição de notas emitido pela instituição de acolhimento. Este documento deve incluir a escala de avaliação utilizada nessa instituição, bem como a nota mínima necessária para aprovação.
+3 - Enquanto a funcionalidade de submissão de notas na plataforma ‘[nome]’ não estiver plenamente operacional, é da responsabilidade do estudante entregar ao GRI o boletim de transcrição de notas emitido pela instituição de acolhimento. Este documento deve incluir a escala de avaliação utilizada nessa instituição, bem como a nota mínima necessária para aprovação.
 
 4 - Compete ao coordenador académico de mobilidade garantir o equilíbrio de créditos entre a instituição de origem e a instituição de acolhimento.
 
@@ -3075,7 +3077,7 @@ b) Depósito legal de um exemplar em papel na Biblioteca Nacional, da responsabi
 
 5 - Quando os parceiros são estrangeiros, a Atlântica submete o ciclo de estudos para acreditação pela A3ES, como faz com qualquer outro, limitando-se a indicar que funcionará em parceria, nomeando os parceiros e indicando as formas de articulação, incluindo lecionação, a adotar no desenvolvimento do curso.
 
-6 - Os mestrados Erasmus Mundus e os Mestrados Europeus são casos particulares de ciclos de estudo em associação que, sem prejuízo do estabelecido na respetiva legislação, se orientam por este Regulamento.
+6 - Os mestrados [nome] e os Mestrados Europeus são casos particulares de ciclos de estudo em associação que, sem prejuízo do estabelecido na respetiva legislação, se orientam por este Regulamento.
 
 ###### Artigo 172.º — Gestão de ciclos de estudos em associação
 

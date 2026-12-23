@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,24 +87,24 @@ validation:
 
 Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do artigo 304.º, do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os seguintes cadetes graduados em aspirante da classe de fuzileiros em regime de contrato:
 
-9600707, Pedro Rogério Ribeiro de Sousa;
+[número], [nome];
 
-9600607, Leandro Gabriel Castro Mendes;
+[número], [nome];
 
-9601107, Bruno Alexandre Cançado Tasanis;
+[número], [nome];
 
-9600307, Daniel Valentim de Sousa Rabaça;
+[número], [nome];
 
-9600407, Luís Miguel Capelas Martins;
+[número], [nome];
 
-9600807, Victor Manuel Santinha Ferreira;
+[número], [nome];
 
-9601307, Edmar Alexandre Gomes de Araújo Fernandes e Gama;
+[número], [nome];
 
-9601207, Frederico Miguel Correia Fialho;
+[número], [nome];
 
 que concluíram com aproveitamento a instrução militar, a contar de 24 de Setembro de 2007, data a partir da qual deixam de estar graduados, lhes é contada a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9816306, STEN FZ RC António Augusto Silva Lapa.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], [nome].
 
 16 de Outubro de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

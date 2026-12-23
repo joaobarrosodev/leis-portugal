@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,41 +90,41 @@ Onde se lê:
 
 «16 - Composição do júri: O júri, nomeado pelo Despacho n.º 6919/2025, de 26 de junho de 2025, é constituído pelos seguintes elementos:
 
-Presidente: Doutor Paulo Reis Branco Pardal, por delegação de competências, Professor Coordenador da Escola Superior Agrária de Santarém, do Instituto Politécnico de Santarém.
+Presidente: Doutor [nome], por delegação de competências, Professor Coordenador da Escola Superior Agrária de Santarém, do Instituto Politécnico de Santarém.
 
 Vogais efetivos:
 
-Doutor António José Faria Raimundo, Professor Coordenador da Escola Superior Agrária do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de Júri nas suas ausências e impedimentos;
+Doutor [nome], Professor Coordenador da Escola Superior Agrária do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de Júri nas suas ausências e impedimentos;
 
-Doutor Manuel Vicente de Freitas Martins, Professor Coordenador da Escola Superior Agrária do Instituto Politécnico de Castelo Branco;
+Doutor [nome], Professor Coordenador da Escola Superior Agrária do Instituto Politécnico de Castelo Branco;
 
-Doutora Carolina Maria Balão da Silva, Professora Coordenadora da Escola Superior de Biociências de Elvas, do Instituto Politécnico de Portalegre;
+Doutora [nome], Professora Coordenadora da Escola Superior de Biociências de Elvas, do Instituto Politécnico de Portalegre;
 
-Doutora Maria Rosa Rebordão Simões Crisóstomo, Professora Coordenadora da Escola Superior Agrária do Instituto Politécnico de Coimbra.
+Doutora [nome], Professora Coordenadora da Escola Superior Agrária do Instituto Politécnico de Coimbra.
 
 Vogal Suplente:
 
-Doutora Helena Maria Vala Correia, Professora Coordenadora com Agregação da Escola Superior Agrária do Instituto Politécnico de Viseu.»
+Doutora [nome], Professora Coordenadora com Agregação da Escola Superior Agrária do Instituto Politécnico de Viseu.»
 
 deve ler-se:
 
 «16 - Composição do júri: o júri, nomeado pelo Despacho n.º 6919/2025, de 26 de junho de 2025, é constituído pelos seguintes elementos:
 
-Presidente: Doutor Paulo Reis Branco Pardal, por delegação de competências, professor coordenador da Escola Superior Agrária de Santarém, do Instituto Politécnico de Santarém.
+Presidente: Doutor [nome], por delegação de competências, professor coordenador da Escola Superior Agrária de Santarém, do Instituto Politécnico de Santarém.
 
 Vogais efetivos:
 
-Doutor António José Faria Raimundo, professor coordenador da Escola Superior Agrária do Instituto Politécnico de Santarém, substituindo o presidente de júri nas suas ausências e impedimentos;
+Doutor [nome], professor coordenador da Escola Superior Agrária do Instituto Politécnico de Santarém, substituindo o presidente de júri nas suas ausências e impedimentos;
 
-Doutor Manuel Vicente de Freitas Martins, professor coordenador aposentado da Escola Superior Agrária do Instituto Politécnico de Castelo Branco;
+Doutor [nome], professor coordenador aposentado da Escola Superior Agrária do Instituto Politécnico de Castelo Branco;
 
-Doutora Carolina Maria Balão da Silva, professora coordenadora da Escola Superior de Biociências de Elvas, do Instituto Politécnico de Portalegre;
+Doutora [nome], professora coordenadora da Escola Superior de Biociências de Elvas, do Instituto Politécnico de Portalegre;
 
-Doutora Maria Rosa Rebordão Simões Crisóstomo, professora coordenadora da Escola Superior Agrária do Instituto Politécnico de Coimbra.
+Doutora [nome], professora coordenadora da Escola Superior Agrária do Instituto Politécnico de Coimbra.
 
 Vogal suplente:
 
-Doutora Helena Maria Vala Correia, professora coordenadora com agregação da Escola Superior Agrária do Instituto Politécnico de Viseu.»
+Doutora [nome], professora coordenadora com agregação da Escola Superior Agrária do Instituto Politécnico de Viseu.»
 
 23 de setembro de 2025. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

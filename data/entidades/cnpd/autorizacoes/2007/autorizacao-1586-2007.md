@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1687
 title: Autorização da CNPD n.º 1586/2007
 short_title: null
-summary: PETER JOSE MADERA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PETER JOSE MADERA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n° 2981/06
 AUTORIZAÇÃO N. 8/2007
 I. O pedido
-Peter Josef Madera veio notificar o tratamento de videovigilância em funcionamento na sua propriedade.
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
 elaborou o projecto de autorização de 18 de Dezembro de 2006, no sentido de não autorizar a recolha de imagens na via pública, tendo sido o requerente notificado do referido projecto, através do ofício n.º 6533, de 19 de Dezembro de 2006, nos termos e para os efeitos do disposto no artigo 100.º do Código do Procedimento
 Administrativo.
@@ -115,7 +115,7 @@ Acontece que a CNPD continua a entender que tal captação é excessiva e despro
 Adverte-se ainda o responsável que a presente decisão implica a proibição de captação e gravação de imagens na via pública, podendo ficar, em caso de incumprimento sujeito ao crime de desobediência qualificada, nos termos do nº1 do artigo 46° da Lei n°67/98 de 26 de Outubro.
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se parcialmente a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Peter Josef Madera.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832

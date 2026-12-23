@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 722/2002 - AP. - Por deliberação da comissão de gestão do Centro Psiquiátrico de Recuperação de Arnes de 19 de Fevereiro de 2002:
 
-Armanda Aparência da Silva Antunes, enfermeira graduada, Licínia Maria Gonçalves Neves dos Santos, enfermeira graduada, Rosa Maria Fernandes Garcia Mendes, enfermeira graduada, Graça Maria de Oliveira Figueiredo, enfermeira graduada, Vítor José Lourenço Pinto, enfermeiro graduado, João Paulo Gaspar Monteiro, enfermeiro de nível 1 e Sandra Cristina Rosinha Mateus, enfermeira de nível 1 - autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, pelo prazo de cinco meses, com efeitos a partir de 1 de Março de 2002.
+[nome], enfermeira graduada, [nome], enfermeira graduada, [nome], enfermeira graduada, [nome], enfermeira graduada, [nome], enfermeiro graduado, [nome], enfermeiro de nível 1 e [nome], enfermeira de nível 1 - autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, pelo prazo de cinco meses, com efeitos a partir de 1 de Março de 2002.
 
 28 de Fevereiro de 2002. - A Presidente da Comissão de Gestão, Maria Luísa de Oliveira Rosa.

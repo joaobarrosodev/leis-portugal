@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Regulamento de Visitação da Quinta Pedagógica de São Paulo
 
 Preâmbulo
 
-A realidade da Região de Setúbal, marcada pela forte concentração urbana, bem como o progressivo afastamento das crianças e jovens do meio rural, com a crescente distância física entre o conhecimento e a prática, nomeadamente na comunhão com a natureza, numa sociedade cada vez mais digitalizada, constituem fundamentos para o desenvolvimento, há mais de uma década, do projeto da AMRS Quinta Pedagógica de São Paulo.
+A realidade da Região de Setúbal, marcada pela forte concentração urbana, bem como o progressivo afastamento das crianças e jovens do meio rural, com a crescente distância física entre o conhecimento e a prática, nomeadamente na comunhão com a natureza, numa sociedade cada vez mais digitalizada, constituem fundamentos para o desenvolvimento, há mais de uma década, do projeto da [nome] de São Paulo.
 
 Assente na premissa de que o conhecimento é um instrumento de formação do indivíduo e transformador da relação que, principalmente, crianças e jovens têm diariamente com o meio que os rodeia, a Quinta Pedagógica de São Paulo pretende constituir-se como uma oferta educativa disponível para professores e alunos das escolas da Região de Setúbal, bem como um espaço de aprendizagem e enriquecimento aberto à população.
 
@@ -182,7 +184,7 @@ A visita será confirmada mediante disponibilidade de agenda, preferencialmente 
 
 ###### Artigo 11.º — Desmarcação da visita
 
-1 - A desistência da visita por parte do requerente deverá ser comunicada para o e-mail quinta.pedagogica@amrs.pt, com uma antecedência mínima de 24 horas.
+1 - A desistência da visita por parte do requerente deverá ser comunicada para o e-mail [número], com uma antecedência mínima de 24 horas.
 
 2 - A AMRS reserva-se o direito de cancelar a visita caso as condições climatéricas não sejam favoráveis ou por qualquer outro motivo em que se verifique não estarem reunidas as condições para que seja realizada a visita, nomeadamente por razões de segurança, operacionais ou de força maior.
 
@@ -230,7 +232,7 @@ A visita é confirmada mediante disponibilidade, preferencialmente por correio e
 
 ###### Artigo 19.º — Desmarcação da visita
 
-1 - A desistência da visita por parte do requerente deverá ser comunicada para o e-mail quinta.pedagogica@amrs.pt, com uma antecedência mínima de 24 horas.
+1 - A desistência da visita por parte do requerente deverá ser comunicada para o e-mail [número], com uma antecedência mínima de 24 horas.
 
 2 - A AMRS reserva-se o direito de cancelar a visita caso as condições climatéricas não sejam favoráveis ou por motivos de segurança, operacionais ou de força maior que impeçam a sua realização.
 

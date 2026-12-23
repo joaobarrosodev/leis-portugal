@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -122,11 +124,11 @@ Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguin
 
 1 - Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Santa Marta de Penaguião dos seguintes prédios:
 
-a) Prédio rústico com a área de 218 m2, inscrito na matriz predial sob o artigo 382-E, da freguesia da Cumieira e descrito na Conservatória do Registo Predial de Santa Marta de Penaguião sob o n.º 00969/291092, onde se encontra implantada a sede da Banda Musical da Cumieira;
+a) Prédio rústico com a área de 218 m2, inscrito na matriz predial sob o artigo [número]E, da freguesia da Cumieira e descrito na Conservatória do Registo Predial de Santa Marta de Penaguião sob o n.º [número], onde se encontra implantada a sede da Banda Musical da Cumieira;
 
-b) Prédio rústico com a área de 156 m2, inscrito na matriz predial sob o artigo 384-E, da freguesia da Cumieira, onde se encontra implantada a sede da Junta de Freguesia da Cumieira;
+b) Prédio rústico com a área de 156 m2, inscrito na matriz predial sob o artigo [número]E, da freguesia da Cumieira, onde se encontra implantada a sede da Junta de Freguesia da Cumieira;
 
-c) Prédio urbano com a área de 58 m2, inscrito na matriz predial urbana sob o artigo 501, da freguesia da Cumieira, onde se encontra implantada a sede do Sporting Clube da Cumieira.
+c) Prédio urbano com a área de 58 m2, inscrito na matriz predial urbana sob o artigo [número], da freguesia da Cumieira, onde se encontra implantada a sede do Sporting Clube da Cumieira.
 
 > Alterado pelo/a [Portaria n.º 638/2005 (2.ª série)](https://diariodarepublica.pt/dr/detalhe/portaria/638-2005-3004100), publicado em 2005-06-07.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ O apoio é atribuído de acordo com o rendimento do agregado familiar (IRS) tend
 
 ###### Artigo 6.º — Processo de Candidatura
 
-A candidatura a este apoio é feita presencialmente nas Secretarias da UFPC, sitas: na Rua Almirante Reis, n.º 126, em Palhais e na Praceta da Mina, n.º 3, em Coina, pelos requerentes referidos no artigo 6.º e com a apresentação dos seguintes documentos:
+A candidatura a este apoio é feita presencialmente nas Secretarias da UFPC, sitas: na Rua [morada], em Palhais e na Praceta [morada], em Coina, pelos requerentes referidos no artigo 6.º e com a apresentação dos seguintes documentos:
 
 a) Formulário individual de apoio às fichas adotadas, cedido pela UFPC, devidamente preenchidas;
 

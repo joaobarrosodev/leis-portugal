@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 627/2001 - AP. - Por deliberação de 8 de Fevereiro de 2001 do conselho de administração:
 
-Dr.ª Maria de Fátima Madureira Jordão, chefe de serviço de pediatria do quadro de pessoal deste Hospital - nomeada como directora do referido serviço, a partir de 1 de Fevereiro de 2001, inclusive, com direito a acréscimo salarial (10%) previsto nos n.os 1 e 2 do artigo 44.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, em substituição do Dr. António Augusto da Gama Brandão, por este ter terminado as suas funções como médico e director de serviço de pediatria deste Hospital.
+Dr.ª [nome], chefe de serviço de pediatria do quadro de pessoal deste Hospital - nomeada como directora do referido serviço, a partir de 1 de Fevereiro de 2001, inclusive, com direito a acréscimo salarial (10%) previsto nos n.os 1 e 2 do artigo 44.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, em substituição do Dr. [nome], por este ter terminado as suas funções como médico e director de serviço de pediatria deste Hospital.
 
 16 de Fevereiro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

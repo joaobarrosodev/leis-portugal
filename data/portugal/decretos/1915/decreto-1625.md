@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1625-1915-409875
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1625-1915-409875
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/10900/05130513.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:07:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ddffa45a646d3c2c6461a4b7cfa114015bbcca87624ccf425a0f8deab07263de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:07:39Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1625
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/10900/05130513.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/10900/05130513.pdf)
+
+Atendendo a que o decreto de 27 de Novembro de 1914 se encontra hoje em pleno vigor, por virtude do decreto de 13 de Abril de 1915 ter sido declarado irrito e nulo por decreto de 24-dy Maio próximo passado ; e.
+
+Considerando que, embora aquele diploma conecdesse aos Hospitais Civis de Lisboa autonomia técnica « administrativa, se não pronunciou todavia sôbre a forma como deveriam ser organizados os seus serviços forenses, nem acêrca da entidade a quem a respectiva exceução deveria pertencer; e,
+
+Considerando ainda que o contencioso privativo dos hospitais se fundiu, em consequência do disposto na lei de 25 de Maio de 1911, com o serviço geral do contencioso da Provedoria da Assistência; e,
+
+Consideraddo por último que, tratando-se dum service de interêsse do Estado, c dada a identidade do objeetivo, que caracteriza as duas instituições, ambas depenlentes v sob a imediata superintendência do Ministério do Interior, nenhuma razão há que sc oponha, antes é le conveniência mútua, a que a Repartição do Contencioso da Provedoria da Assistência continue tendo a seu cargo os trabalhos forenses dos referidos hospitais:
+
+llei por bem, sob proposta do Ministro do Interior, decretar o seguinte: . o
+
+Artigo 1.º À representação em juízo dos Ilospitais Civts de Lisboa, embora pertença à comissão «lirectora los mesmos hospitais, será exercida por intermédio do pessoal privativo da Repartição do Contencioso da Provedoria da Assistência, subsistindo em pleno vigor o que sôbre a matéria preceitua .o artigo 11.º, § 1.º, da lei de 25 de Maio de 1911.
+
+Art. 2.º Fica revogada a legislação em contrário. Dado nos Paços do Govêrno da República, c publicado em 9 de Junho de 1915. Joaguim Trófilo Braga — José de Castro. ss

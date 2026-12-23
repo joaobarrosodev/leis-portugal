@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Declaração n.º 76/2013
 
-Dr.ª Sofia Ferreira Lopes de Campos: nomeada, Juíza de Paz, conforme requereu, por deliberação de 19 de março de 2013, do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
+Dr.ª [nome]: nomeada, Juíza de Paz, conforme requereu, por deliberação de 19 de março de 2013, do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
 
 Sem necessidade de nova posse, visto que continua colocada no Julgado de Paz de Sintra.
 
-Dr.ª Maria Manuela Alves Cardoso Ferreira de Freitas: nomeada, Juíza de Paz, conforme requereu, por deliberação de 19 de março de 2013, do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
+Dr.ª [nome]: nomeada, Juíza de Paz, conforme requereu, por deliberação de 19 de março de 2013, do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
 
 Sem necessidade de nova posse, visto que continua colocada no Julgado de Paz de Miranda do Corvo.
 
-21 de março de 2013. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+21 de março de 2013. - O Presidente, [nome], juiz conselheiro.
 
 206845208

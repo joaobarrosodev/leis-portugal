@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2298/2010
 
-Por ter saído com inexactidão o n.º 19 do edital n.º 1083/2010, publicado no Diário da República, 2.ª série, n.º 211, de 29 de Outubro de 2010, rectifica-se que onde se lê «2.º Vogal Efectivo: Rafaela Cota da Silva, técnica superior do ISEC» deve ler-se «2.º vogal efectivo: Rafaela Cota da Silva, técnica superior da ESEC».
+Por ter saído com inexactidão o n.º 19 do edital n.º 1083/2010, publicado no Diário da República, 2.ª série, n.º 211, de 29 de Outubro de 2010, rectifica-se que onde se lê «2.º Vogal Efectivo: [nome], técnica superior do ISEC» deve ler-se «2.º vogal efectivo: [nome], técnica superior da ESEC».
 
 3 de Novembro de 2010. - O Vice-Presidente, João Benjamim Rodrigues Pereira.
 

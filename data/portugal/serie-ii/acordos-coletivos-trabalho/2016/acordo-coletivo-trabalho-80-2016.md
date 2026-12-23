@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -353,13 +355,13 @@ Porto, 22 de abril de 2014.
 
 Pela Entidade Empregadora Pública,
 
-Junta de Freguesia de Campanhã, O Presidente - Ernesto Fortunato Neves dos Santos.
+Junta de Freguesia de Campanhã, O Presidente - [nome].
 
 Pela Associação Sindical,
 
 Pelo Sindicato dos Trabalhadores do Estado e de Entidades do Setor Público:
 
-Manuel da Silva Teixeira (Secretário Geral do STEESP) e Manuel Jesus Carvalho (Vice Secretário Geral do STEESP), na qualidade de membros do Secretariado Nacional - al. B) n.º 1 do artigo 52.º e n.º 3 do artigo 58.º dos Estatutos.
+[nome] (Secretário Geral do STEESP) e [nome] (Vice Secretário Geral do STEESP), na qualidade de membros do Secretariado Nacional - al. B) n.º 1 do artigo 52.º e n.º 3 do artigo 58.º dos Estatutos.
 
 Depositado em 18 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 437/2015, a fls. 93 do Livro n.º 1.
 

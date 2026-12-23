@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -540,7 +542,7 @@ Telefone: ___ Email: ___
 
 | FALECIDO |
 | --- |
-| Nome: ___Última Residencia: ___Código Postal: ___ / ___ ___ Estado Civil: ___Local de falecimento: ___Data de Falecimento: ___ /___ /___que se encontra no Cemitério/Centro Funerário de:___ Jazigo Particular  Jazigo Municipal  Sepultura Perpétua  Sepultura Temporária Ossário Particular  Ossário Municipal  Columbário Aeróbiade ser inumado em: Jazigo Particular  Jazigo Municipal  Sepultura Perpétua  Sepultura Temporária Ossário Particular  Ossário Municipal  Cendrário AeróbiaColocado em N.º:___ Secção: ___ Talhão: ___ Rua: ___Cemitério/Centro Funerário de: ___ Cinzas entregues à Agência Funerária Cinzas entregues ao requerente___, ___ de ___ de ___.(Local e data do requerimento)___(Assinatura do requerente) |
+| Nome: ___[nome]: ___Código Postal: ___ / ___ ___ Estado Civil: ___Local de falecimento: ___Data de Falecimento: ___ /___ /___que se encontra no Cemitério/Centro Funerário de:___ Jazigo Particular  Jazigo Municipal  Sepultura Perpétua  Sepultura Temporária Ossário Particular  Ossário Municipal  Columbário Aeróbiade ser inumado em: Jazigo Particular  Jazigo Municipal  Sepultura Perpétua  Sepultura Temporária Ossário Particular  Ossário Municipal  Cendrário AeróbiaColocado em N.º:___ Secção: ___ Talhão: ___ Rua: ___Cemitério/Centro Funerário de: ___ Cinzas entregues à Agência Funerária Cinzas entregues ao requerente___, ___ de ___ de ___.(Local e data do requerimento)___(Assinatura do requerente) |
 
 | DESPACHOS |
 | --- |

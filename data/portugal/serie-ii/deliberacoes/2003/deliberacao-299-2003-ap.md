@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 299/2003 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins de 15 de Janeiro de 2003:
 
-Dr.ª Maria Adelaide Veloso Lucas Queirós de Campos - nomeada definitivamente assistente graduada de cirurgia geral, escalão 1, índice 145, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, na Guarda, após concurso de provimento, em regime de exclusividade, quarenta e duas horas semanais.
+Dr.ª [nome] - nomeada definitivamente assistente graduada de cirurgia geral, escalão 1, índice 145, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, na Guarda, após concurso de provimento, em regime de exclusividade, quarenta e duas horas semanais.
 
 17 de Janeiro de 2003. - A Directora, Isabel Maria Raposo Garção Pires.

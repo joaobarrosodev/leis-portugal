@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1848/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 13 de Setembro de 2001:
 
-Ana Alexandra Carvalheira dos Santos, técnica superior de 2.ª classe, da carreira de técnica superior, área de psicologia clínica - autorizada a rescisão do contrato de trabalho a termo certo, nos termos do [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro, com efeitos a partir de 30 de Setembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de 2.ª classe, da carreira de técnica superior, área de psicologia clínica - autorizada a rescisão do contrato de trabalho a termo certo, nos termos do [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro, com efeitos a partir de 30 de Setembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Setembro de 2001. - A Presidente, Maria da Luz Vaz Patto.

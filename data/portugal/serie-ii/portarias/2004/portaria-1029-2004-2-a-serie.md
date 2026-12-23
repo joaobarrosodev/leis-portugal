@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ validation:
 
 # Portaria n.º 1029/2004 (2.ª série)
 
-Portaria n.º 1029/2004 (2.ª série). - Pela [Portaria n.º 363/76](https://diariodarepublica.pt/dr/detalhe/portaria/363-1976-427099), de 12 de Junho, foi expropriado a Francisco Manuel Pina o prédio rústico denominado "Carapeteiro" com a área de 68,80 ha, inscrito na matriz sob o artigo 1 da secção C da freguesia e concelho de Alter do Chão.
+Portaria n.º 1029/2004 (2.ª série). - Pela [Portaria n.º 363/76](https://diariodarepublica.pt/dr/detalhe/portaria/363-1976-427099), de 12 de Junho, foi expropriado a [nome] o prédio rústico denominado "Carapeteiro" com a área de 68,80 ha, inscrito na matriz sob o artigo [número] da secção C da freguesia e concelho de Alter do Chão.
 
-Na sequência do pedido de reversão do lote 4, com área de 13,25 ha, formulado por Helena da Graça Pina, herdeira do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado estarem preenchidos os requisitos para a reversão.
+Na sequência do pedido de reversão do lote 4, com área de 13,25 ha, formulado por [nome], herdeira do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado estarem preenchidos os requisitos para a reversão.
 
 Nestes termos:
 
-Manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, Pescas e Florestas, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, reverter a área de 13,25 ha, parte do prédio rústico denominado "Carapeteiro", inscrito na matriz sob o artigo 1 da secção C, da freguesia e concelho de Alter do Chão, determinando para o efeito a derrogação da [Portaria n.º 363/76](https://diariodarepublica.pt/dr/detalhe/portaria/363-1976-427099), de 12 de Junho, na parte em que expropria tal área.
+Manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, Pescas e Florestas, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, reverter a área de 13,25 ha, parte do prédio rústico denominado "Carapeteiro", inscrito na matriz sob o artigo [número] da secção C, da freguesia e concelho de Alter do Chão, determinando para o efeito a derrogação da [Portaria n.º 363/76](https://diariodarepublica.pt/dr/detalhe/portaria/363-1976-427099), de 12 de Junho, na parte em que expropria tal área.
 
 3 de Setembro de 2004. - O Primeiro-Ministro, Pedro Miguel de Santana Lopes. - O Ministro da Agricultura, Pescas e Florestas, Carlos Henrique da Costa Neves.

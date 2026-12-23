@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Irmandade da Santa Casa da Misericórdia de Álvaro
 
 ###### Artigo 1
 
-1 - Irmandade da Misericórdia de Álvaro também denominada Santa Casa da Misericórdia ou, simplesmente, Misericórdia, é uma associação pública de fiéis, constituída na ordem jurídica canónica, com o objectivo de praticar a solidariedade social, concretizada nas obras da Misericórdia, e realizar actos de culto católico, de harmonia com o disposto neste Compromisso.
+1 - [nome] também denominada Santa Casa da Misericórdia ou, simplesmente, Misericórdia, é uma associação pública de fiéis, constituída na ordem jurídica canónica, com o objectivo de praticar a solidariedade social, concretizada nas obras da Misericórdia, e realizar actos de culto católico, de harmonia com o disposto neste Compromisso.
 
 2 - No campo social, exercerá a sua acção através da prática das catorze obras de Misericórdia, tanto corporais como espirituais, e no sector especificamente religioso, exercerá as actividades que constarem deste Compromisso e as mais que vierem a ser consideradas convenientes.
 

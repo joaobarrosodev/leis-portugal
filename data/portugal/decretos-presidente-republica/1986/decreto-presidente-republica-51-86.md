@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:172574:por
 title: Decreto do Presidente da República n.º 51/86
 short_title: null
-summary: Reduz, por indulto, em seis meses de prisão a pena residual de prisão aplicada a Anselmo Fernando Pereira Martins
-  no processo n.º 226/84 da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Paços de Ferreira
+summary: Reduz, por indulto, em seis meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número]
+  da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Paços de Ferreira
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Anselmo Fernando Pereira Martins, de 19 anos de idade, no processo n.º 226/84 da 2.ª Secção do 2.º juízo do Tribunal Judicial da Comarca de Paços de Ferreira é reduzida, por indulto, em seis meses de prisão.
+A pena residual de prisão aplicada a [nome], de 19 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º juízo do Tribunal Judicial da Comarca de Paços de Ferreira é reduzida, por indulto, em seis meses de prisão.
 
 Assinado em 22 de Dezembro de 1986.
 

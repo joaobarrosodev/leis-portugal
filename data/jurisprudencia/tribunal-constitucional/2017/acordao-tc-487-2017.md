@@ -283,7 +283,7 @@ Candidatura: Assembleia De Freguesia de Fafe
 
 Os cidadãos subscritores da presente propositura declaram, por sua honra, para efeitos do disposto no n.º 3 do artigo 19.º da Lei Orgânica n.º 1/2001, de 14 de agosto, serem proponentes da candidatura à eleição acima identificada, manifestando a sua vontade de aceitar e apoiar a lista constituída pelos cidadãos que constam da lista anexa.
 
-Primeiro proponente: (Nome completo): Fernando Paulo Teixeira Soares, CC/BI n.º 09632152-0ZY3, / (freguesia/letra/número de eleitor) União de Freguesias de Antime e Silvares S Clemente/A/2830
+Primeiro proponente: (Nome completo): Fernando Paulo Teixeira Soares, CC/BI n.º [número], / (freguesia/letra/número de eleitor) União de Freguesias de Antime e Silvares S Clemente/A/2830
 
 (Assinatura) [consta assinatura manuscrita]”.
 

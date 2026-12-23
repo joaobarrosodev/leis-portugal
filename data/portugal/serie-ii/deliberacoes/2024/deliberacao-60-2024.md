@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e do n.º 2.º do artigo 9.º da Lei Orgânica, aprovada em anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, o conselho diretivo da Comissão de Coordenação e Desenvolvimento Regional do Algarve, I. P., deliberou o seguinte:
 
-Delegar no Presidente, José Apolinário Nunes Portada, sem prejuízo do poder de avocação e com a faculdade de subdelegação, as seguintes competências:
+Delegar no Presidente, [nome], sem prejuízo do poder de avocação e com a faculdade de subdelegação, as seguintes competências:
 
 1) Exercer as competências que estão atribuídas à CCDR, I. P., no âmbito da missão e das suas atribuições;
 
@@ -128,6 +130,6 @@ Delegar no Presidente, José Apolinário Nunes Portada, sem prejuízo do poder d
 
 17) A presente deliberação produz efeitos a 1 de junho de 2023.
 
-28 de dezembro de 2023. - Pelo Conselho Diretivo, o Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Algarve, I. P., José Apolinário Nunes Portada.
+28 de dezembro de 2023. - Pelo Conselho Diretivo, o Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Algarve, I. P., [nome].
 
 317207619

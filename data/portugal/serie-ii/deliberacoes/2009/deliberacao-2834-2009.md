@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 2834/2009
 
-O Conselho Geral da Universidade de Coimbra, em sua reunião de 13 de Julho de 2009, deliberou, sob proposta do Reitor e ao abrigo do disposto no n.º 2 do 73.º, conjugado com o artigo 55.º, ambos dos Estatutos da Universidade de Coimbra, designar para o cargo de Provedor do Estudante da Universidade de Coimbra o Professor Doutor Rogério Augusto da Costa Pereira Leal.
+O Conselho Geral da Universidade de Coimbra, em sua reunião de 13 de Julho de 2009, deliberou, sob proposta do Reitor e ao abrigo do disposto no n.º 2 do 73.º, conjugado com o artigo 55.º, ambos dos Estatutos da Universidade de Coimbra, designar para o cargo de Provedor do Estudante da Universidade de Coimbra o Professor Doutor [nome].
 
 6 de Outubro de 2009. - O Presidente do Conselho Geral, Artur Santos Silva.
 

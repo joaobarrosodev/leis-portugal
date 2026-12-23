@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:916178249:por
 title: Deliberação n.º 603/2025
 short_title: null
-summary: Delibera expressar louvor à assistente técnica Rosa Maria Charrua Chemela Oliveira.
+summary: Delibera expressar louvor à assistente técnica [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Deliberação n.º 603/2025
 
-Considerando ter cessado funções no Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), por aposentação, o Conselho Diretivo do IMT, I. P., em reunião de 9 de abril de 2025, deliberou expressar público louvor à assistente técnica Rosa Maria Charrua Chemela Oliveira, pela competência, profissionalismo, dedicação e lealdade com que desempenhou funções ao longo da sua carreira de mais de 34 anos ao serviço da Administração Pública.
+Considerando ter cessado funções no Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), por aposentação, o Conselho Diretivo do IMT, I. P., em reunião de 9 de abril de 2025, deliberou expressar público louvor à assistente técnica [nome], pela competência, profissionalismo, dedicação e lealdade com que desempenhou funções ao longo da sua carreira de mais de 34 anos ao serviço da Administração Pública.
 
-Desde 2007 ao serviço do IMT, I. P. e das entidades que lhe deram origem, a assistente técnica Rosa Maria Charrua Chemela Oliveira colocou o conhecimento adquirido ao serviço do interesse público, conhecimento que partilhou com todos os colegas da equipa, permitindo criar bases sólidas para que todos possam continuar a prosperar. O seu sentido de responsabilidade, de rigor e disponibilidade permanente aliadas às características pessoais e profissionais de quem sempre pautou o seu trabalho pelo rigor e pela perseverança, nunca desistindo de resolver qualquer problema que surgisse, conquistou o respeito e estima de todos quantos com ela trabalharam, pelo que o seu exemplo e contributo para a consecução da missão do IMT, é claramente merecedor de público louvor.
+Desde 2007 ao serviço do IMT, I. P. e das entidades que lhe deram origem, a assistente técnica [nome] colocou o conhecimento adquirido ao serviço do interesse público, conhecimento que partilhou com todos os colegas da equipa, permitindo criar bases sólidas para que todos possam continuar a prosperar. O seu sentido de responsabilidade, de rigor e disponibilidade permanente aliadas às características pessoais e profissionais de quem sempre pautou o seu trabalho pelo rigor e pela perseverança, nunca desistindo de resolver qualquer problema que surgisse, conquistou o respeito e estima de todos quantos com ela trabalharam, pelo que o seu exemplo e contributo para a consecução da missão do IMT, é claramente merecedor de público louvor.
 
 15 de abril de 2025. - O Conselho Diretivo: João Jesus Caetano, presidente. - Pedro Miguel Guerreiro da Silva, vogal. - Maria da Luz Rodrigues António, vogal.
 

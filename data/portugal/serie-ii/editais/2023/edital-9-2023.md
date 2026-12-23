@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:205694736:por
 title: Edital n.º 9/2023
 short_title: null
-summary: Determina a suspensão por tempo indeterminado da inscrição na Ordem dos Advogados do Dr. Nuno Afonso da Costa, cédula
-  profissional n.º 19405L
+summary: Determina a suspensão por tempo indeterminado da inscrição na Ordem dos Advogados do Dr. [nome], cédula profissional
+  n.º [número]
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -87,7 +87,7 @@ validation:
 
 # Edital n.º 9/2023
 
-Alexandra Bordalo Gonçalves, Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados, faz saber, nos termos do artigo 202.º do Estatuto da Ordem dos Advogados ([Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273) de 9 de setembro) que, no âmbito dos autos de processo disciplinar n.º 1360/2015-L/D, que correram termos neste Conselho de Deontologia e nos quais é arguido o Senhor Dr. Nuno David Fernandes Afonso da Costa, Advogado com cédula profissional n.º 19405L, que usa o nome profissional de Nuno Afonso da Costa foi determinada a suspensão por tempo indeterminado da inscrição do Senhor Advogado arguido, em razão do incumprimento da sanção de multa em que foi condenado, por aplicação da alínea b) do artigo 143.º do mesmo diploma legal. Tal medida de suspensão iniciou a produção de efeitos em 15/12/2022, mantendo-se até ao pagamento integral da sanção.
+Alexandra Bordalo Gonçalves, Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados, faz saber, nos termos do artigo 202.º do Estatuto da Ordem dos Advogados ([Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273) de 9 de setembro) que, no âmbito dos autos de processo disciplinar n.º [número], que correram termos neste Conselho de Deontologia e nos quais é arguido o Senhor Dr. [nome], Advogado com cédula profissional n.º [número], que usa o nome profissional de [nome] foi determinada a suspensão por tempo indeterminado da inscrição do Senhor Advogado arguido, em razão do incumprimento da sanção de multa em que foi condenado, por aplicação da alínea b) do artigo 143.º do mesmo diploma legal. Tal medida de suspensão iniciou a produção de efeitos em 15/12/2022, mantendo-se até ao pagamento integral da sanção.
 
 16 de dezembro de 2022. - A Presidente do Conselho de Deontologia de Lisboa, Alexandra Bordalo Gonçalves.
 

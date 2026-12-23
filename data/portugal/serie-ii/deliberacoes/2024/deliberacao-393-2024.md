@@ -32,7 +32,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:886307324:por#n-9'
     detail: 9 - É revogada a [Deliberação n.º 393/2024], publicada no Diário da República, 2.ª série, n.º 62, de 27 de março.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ validation:
 
 # Deliberação n.º 393/2024
 
-Considerando a alteração da composição dos membros do Conselho Diretivo do Instituto Nacional de Administração, I. P. (INA, I. P.), decorrente da nomeação do Mestre António Abel da Silva Carreira nos termos do [Despacho n.º 7897/2023](https://diariodarepublica.pt/dr/detalhe/despacho/7897-2023-216596534), da Ministra da Presidência e do Ministro das Finanças, publicado no Diário da República, 2.ª série, n.º 149, de 2 de agosto de 2023, retroagindo a respetiva produção de efeitos a 17 de julho de 2023;
+Considerando a alteração da composição dos membros do Conselho Diretivo do Instituto Nacional de Administração, I. P. (INA, I. P.), decorrente da nomeação do Mestre [nome] nos termos do [Despacho n.º 7897/2023](https://diariodarepublica.pt/dr/detalhe/despacho/7897-2023-216596534), da Ministra da Presidência e do Ministro das Finanças, publicado no Diário da República, 2.ª série, n.º 149, de 2 de agosto de 2023, retroagindo a respetiva produção de efeitos a 17 de julho de 2023;
 
 Considerando que entre o INA, I. P. e a Estrutura de Missão Recuperar Portugal foi outorgado contrato, que tem como objeto a concessão de um apoio financeiro destinado a financiar a realização do investimento TD C19-i07.01 designado por Capacitação da Administração Pública - INA enquadrado na Componente C19 - Administração Pública - Capacitação, Digitalização, Interoperabilidade e Cibersegurança, do Plano de Recuperação e Resiliência, cuja responsabilidade de execução está cometida a este Instituto, enquanto beneficiário intermediário e final;
 
@@ -137,7 +139,7 @@ Considerando o novo enquadramento definido na [Portaria n.º 669/2022](https://d
 
 1.1.1 - Direção de Serviços de Formação e Qualificação;
 
-1.2 - Vogal do Conselho Diretivo, Mestre António Abel Carreira da Silva:
+1.2 - Vogal do Conselho Diretivo, Mestre [nome]:
 
 1.2.1 - Direção de Conhecimento, Inovação e Desenvolvimento;
 
@@ -145,15 +147,15 @@ Considerando o novo enquadramento definido na [Portaria n.º 669/2022](https://d
 
 1.2.3 - Presidência do Conselho Editorial do INA, por delegação da Presidente do Conselho Diretivo;
 
-1.3 - Vogal do Conselho Diretivo, Mestre Miguel Martins Agrochão:
+1.3 - Vogal do Conselho Diretivo, Mestre [nome]:
 
 1.3.1 - Direção de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais.
 
 2 - Em matéria de suplência dos membros do Conselho Diretivo observa-se o seguinte:
 
-2.1 - A Presidente do Conselho Diretivo é substituída nos termos do n.º 3 do artigo 19.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, pelo Vogal do Conselho Diretivo Mestre Miguel Martins Agrochão;
+2.1 - A Presidente do Conselho Diretivo é substituída nos termos do n.º 3 do artigo 19.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, pelo Vogal do Conselho Diretivo Mestre [nome];
 
-2.2 - O Vogal do Conselho Diretivo Mestre Miguel Martins Agrochão é substituído pelo Vogal Mestre António Abel Carreira da Silva.
+2.2 - O Vogal do Conselho Diretivo Mestre [nome] é substituído pelo Vogal Mestre [nome].
 
 2.3 - Nas ausências, faltas e impedimentos de um dos Vogais do Conselho Diretivo, a sua suplência é assegurada pela Presidente do Conselho Diretivo, incluindo o exercício das competências ora delegadas.
 
@@ -185,7 +187,7 @@ Considerando o novo enquadramento definido na [Portaria n.º 669/2022](https://d
 
 3.5 - Outorgar os contratos, acordos e protocolos, no âmbito das matérias delegadas, cuja celebração tenha sido previamente autorizada.
 
-4 - São ainda delegadas no Vogal do Conselho Diretivo Mestre Miguel Martins Agrochão, as seguintes competências:
+4 - São ainda delegadas no Vogal do Conselho Diretivo Mestre [nome], as seguintes competências:
 
 4.1 - Promover a elaboração, monitorização e controlo dos instrumentos de gestão financeiros do INA, I. P., nomeadamente o Orçamento e Conta de Gerência;
 
@@ -223,7 +225,7 @@ Considerando o novo enquadramento definido na [Portaria n.º 669/2022](https://d
 
 5.1.3 - Proceder ao controlo efetivo da assiduidade, pontualidade e cumprimento do período normal de trabalho, justificar e considerar injustificadas faltas do pessoal dos trabalhadores da Direção a seu cargo.
 
-5.2 - Na Diretora da Direção de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais, Dra. Susana Alexandra de Almeida Martins, os poderes para a prática de atos respeitantes às matérias que se passam a indicar:
+5.2 - Na Diretora da Direção de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais, Dra. [nome], os poderes para a prática de atos respeitantes às matérias que se passam a indicar:
 
 5.2.1 - Autorizar, decidir, contratar, adjudicar a realização de despesas com a aquisição de bens e serviços, até ao limite de 5.000 euros (cinco mil euros);
 

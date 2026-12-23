@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:934159270:por
 title: Despacho (extrato) n.º 10512/2025
 short_title: null
-summary: Consolidação da mobilidade na categoria da técnica superior Oriana Marlita Machado Fernandes no Agrupamento de Escolas
-  de Resende.
+summary: Consolidação da mobilidade na categoria da técnica superior [nome] no Agrupamento de Escolas [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 10512/2025
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho de 27 de agosto de 2025 (no uso de competência delegada pelo Despacho n.º 513/2024, de 18 de janeiro), foi autorizada a consolidação da mobilidade na categoria da técnica superior Oriana Marlita Machado Fernandes, no Agrupamento de Escolas de Resende, nos termos do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, mantendo a posição remuneratória.
+Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho de 27 de agosto de 2025 (no uso de competência delegada pelo Despacho n.º 513/2024, de 18 de janeiro), foi autorizada a consolidação da mobilidade na categoria da técnica superior [nome], no Agrupamento de Escolas [nome], nos termos do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, mantendo a posição remuneratória.
 
 1 de setembro de 2025. - A Subdiretora-Geral da Administração Escolar, Joana Maria Cachopas Fialho Gião.
 

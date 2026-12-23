@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,10 +184,10 @@ f) Trabalhos de investigação técnicos ou didácticos e outros elementos que p
 
 Professor-adjunto licenciado Júlio César Duarte Ferrolho, presidente do conselho directivo do Instituto Superior de Contabilidade e Administração de Lisboa, que presidirá.
 
-Professora-adjunta mestra Margarida Maria Solteiro Martins Pinheiro, do Instituto Superior de Contabilidade e Administração de Aveiro.
+Professora-adjunta mestra [nome], do Instituto Superior de Contabilidade e Administração de Aveiro.
 
-Professor-adjunto licenciado Francisco Luís Ferreira Figueira de Faria, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Professor-adjunto licenciado [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
-Professor-adjunto licenciado Domingos da Silva Ferreira, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Professor-adjunto licenciado [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
 10 de Setembro de 2003. - O Presidente do Conselho Directivo, Júlio César Duarte Ferrolho.

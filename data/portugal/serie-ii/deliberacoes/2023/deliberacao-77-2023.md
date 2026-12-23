@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ Direção-Geral (DG) dos Recursos Naturais, Segurança e Serviços Marítimos (D
 
 DG de Energia e Geologia (DGEG/MAAC)
 
-DG de Estatísticas da Educação e Ciência (DGEEC/Med e MCTES)
+DG de Estatísticas da Educação e Ciência (DGEEC/[nome])
 
 DG da Política de Justiça (DGPJ/MJ)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Portaria n.º 916/2006 (2.ª série)
 
-Portaria n.º 916/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e atento o disposto no n.º 1 do artigo 4.º deste mesmo decreto-lei conjugado com o artigo 166.º do EMFAR, aumentar ao efectivo da Marinha e graduar no posto de subtenente, nos termos do n.º 23.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os candidatos licenciados em Medicina 7100106, Carla Cristina Clemente Rodrigues Pinto, e 7100206, Alípio Garcia Pestana Araújo, especialistas em medicina interna, a contar de 17 de Abril de 2006, data a partir da qual lhes são devidos os respectivos vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do n.º 2 do artigo 68.º e do artigo 69.º do EMFAR.
+Portaria n.º 916/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e atento o disposto no n.º 1 do artigo 4.º deste mesmo decreto-lei conjugado com o artigo 166.º do EMFAR, aumentar ao efectivo da Marinha e graduar no posto de subtenente, nos termos do n.º 23.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os candidatos licenciados em Medicina [número], [nome], e [número], [nome], especialistas em medicina interna, a contar de 17 de Abril de 2006, data a partir da qual lhes são devidos os respectivos vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do n.º 2 do artigo 68.º e do artigo 69.º do EMFAR.
 
 3 de Maio de 2006. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

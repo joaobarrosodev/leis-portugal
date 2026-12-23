@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1191540:por
 title: Declaração de Rectificação n.º 1486/2009
 short_title: null
-summary: Rectificação de publicação, relativa à contratação do licenciado Delfim José Gomes Ferreira Sardo, como assistente
-  convidado a 30 %
+summary: Rectificação de publicação, relativa à contratação do licenciado [nome], como assistente convidado a 30 %
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1486/2009
 
-Para os devidos efeitos se rectifica que na publicação inserta no Diário da República, 2.ª série, n.º 150, de 5 de Agosto de 2008, relativa à contratação do licenciado Delfim José Gomes Ferreira Sardo, como assistente convidado a 30 %, onde se lê"...com efeitos a partir de 23 de Abril de 2008" deve ler-se"...com efeitos a partir de 20 de Maio de 2008.
+Para os devidos efeitos se rectifica que na publicação inserta no Diário da República, 2.ª série, n.º 150, de 5 de Agosto de 2008, relativa à contratação do licenciado [nome], como assistente convidado a 30 %, onde se lê"...com efeitos a partir de 23 de Abril de 2008" deve ler-se"...com efeitos a partir de 20 de Maio de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202013649:por
 title: Deliberação n.º 1068/2022
 short_title: null
-summary: Cessação de funções da coordenadora da Unidade de Contabilidade, Susana Isabel da Silva Gonçalves Tomé
+summary: Cessação de funções da coordenadora da Unidade de Contabilidade, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1068/2022
 
-O n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, prevê que a designação em substituição pode cessar, a qualquer momento, por decisão da entidade competente para o efeito. Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), deliberou: Determinar, com efeitos a partir de 23 de agosto de 2022, a cessação de funções da licenciada Susana Isabel da Silva Gonçalves Tomé do cargo Coordenadora da Unidade de Contabilidade da ACSS, I. P., em regime de substituição, para o qual foi designada com efeitos a 1 de maio de 2020, nos termos da [Deliberação n.º 703/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/703-2020-136804677) publicada no Diário da República, 2.ª série, n.º 124/2020, de 29 de junho.
+O n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, prevê que a designação em substituição pode cessar, a qualquer momento, por decisão da entidade competente para o efeito. Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), deliberou: Determinar, com efeitos a partir de 23 de agosto de 2022, a cessação de funções da licenciada [nome] do cargo Coordenadora da Unidade de Contabilidade da ACSS, I. P., em regime de substituição, para o qual foi designada com efeitos a 1 de maio de 2020, nos termos da [Deliberação n.º 703/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/703-2020-136804677) publicada no Diário da República, 2.ª série, n.º 124/2020, de 29 de junho.
 
 28 de setembro de 2022. - A Diretora do Departamento de Gestão e Administração Geral, Sara Magalhães.
 

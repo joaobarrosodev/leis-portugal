@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,27 +95,27 @@ A necessidade de identificar oportunidades de melhoria na gestão dos recursos c
 
 O [Despacho n.º 12083/2011](https://diariodarepublica.pt/dr/detalhe/despacho/12083-2011-2569618), de 15 de Setembro de 2011, proferido por Suas. Exas., os Senhores Ministros das Finanças e da Saúde, veio estabelecer que A celebração ou a renovação de contratos de trabalho ou de prestação de serviços de profissionais de saúde, pelos hospitais, centros hospitalares e unidades locais de saúde integrados no sector empresarial do Estado, está, independentemente da sua modalidade, sujeita à apresentação prévia ao Ministro da Saúde de informação detalhada e casuística que, fundamentadamente, demonstre a imprescindibilidade da contratação. O citado despacho estabelece ainda um conjunto de informação a apresentar com aquele pedido. E que A informação prévia referida no número anterior é submetida pela entidade que se propõe contratar à administração regional de saúde da respectiva área geográfica de influência que, por sua vez, se considerar a contratação imperiosa, a deverá submeter a despacho de concordância do Ministro da Saúde, acompanhada de uma apreciação clara e objectiva que demonstre estarem preenchidos os critérios de necessidade de recrutamento.
 
-A urgência desta medida implica que seja adoptado um esforço de apreciação pontual de cada pedido submetido a parecer do Conselho Directivo da ARS Norte, I. P. Não prejudica, contudo, que, sejam adoptadas, no curto prazo, medidas de normalização e harmonização que originem futuramente critérios de orientação na apreciação dos pedidos em causa baseada em evidência, permitindo obter, através do próprio processo de apreciação, uma conclusão clara e objectiva como determina o despacho.
+A urgência desta medida implica que seja adoptado um esforço de apreciação pontual de cada pedido submetido a parecer do Conselho [nome], I. P. Não prejudica, contudo, que, sejam adoptadas, no curto prazo, medidas de normalização e harmonização que originem futuramente critérios de orientação na apreciação dos pedidos em causa baseada em evidência, permitindo obter, através do próprio processo de apreciação, uma conclusão clara e objectiva como determina o despacho.
 
 Para o efeito, o Conselho Directivo da Administração Regional de Saúde do Norte, I. P., deliberou, em reunião de 20 de Outubro de 2011, a criação de um grupo de trabalho, cuja experiência profissional seja representativa das várias perspectivas envolvidas, constituído por um conjunto de profissionais dos estabelecimentos visados e desta Administração Regional de Saúde que: a) analise e identifique o conjunto de indicadores e critérios pertinentes à apreciação das necessidades dos serviços; b) formule padrões normalizados e ponderados que constituam uma referência para orientar as instituições e o Conselho Directivo da ARS na formulação e apreciação de tais pedidos de renovação de contratos e novas contratações; c) proponha um procedimento de apreciação de tais pedidos de forma clara e objectiva.
 
 Mais foi deliberado que integram o referido grupo de trabalho:
 
-Dr. Ponciano Oliveira, que o coordenará;
+Dr. [nome], que o coordenará;
 
-Dr. Fernando Tavares;
+Dr. [nome];
 
-Dra. Maria José Marques;
+Dra. [nome];
 
-Dra. Fernanda Oliveira;
+Dra. [nome];
 
-Dr. José Carlos Leitão;
+Dr. [nome];
 
-Dr. João Oliveira;
+Dr. [nome];
 
-Dr. Henrique Capelas;
+Dr. [nome];
 
-Dr. João Lobo;
+Dr. [nome];
 
 Foi fixado em 15 de Dezembro de 2011 o prazo para a conclusão dos trabalhos e entrega da proposta ao Conselho Directivo desta ARS, I. P.
 

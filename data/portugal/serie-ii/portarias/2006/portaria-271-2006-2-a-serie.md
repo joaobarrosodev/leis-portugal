@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Portaria n.º 271/2006 (2.ª série). - Por portaria de 14 de Dezembro de 2005 do GEN CEME, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, ingressou nos QP do serviço de material e foi promovida ao posto de alferes e tenente a seguinte militar:
 
-TEN 17598397, Liliana Maria Pereira Ribeiro - 13,39 valores.
+TEN [número], [nome] - 13,39 valores.
 
 Conta a antiguidade no posto de alferes desde 1 de Outubro de 2003.
 

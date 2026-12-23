@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58204
 title: Autorização da CNPD n.º 7655/2013
 short_title: null
-summary: MARIA DO CARMO DA SILVEIRA MONTEIRO — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DO CARMO DA SILVEIRA MONTEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,13 +79,13 @@ Proc.2584/10 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 7655/2013
-Maria do Carmo da Silveira Monteiro veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Rua de São Mamede, 1254, em Serzedo (Farmácia Confiança).
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada]).
 Não existe comissão de trabalhadores.
 O sistema é constituído por 5 câmaras que abrangem a zona de atendimento ao público, zona de acesso condicionado para conferência de encomendas e zona de armazenamento de medicamentos.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.° 1, alínea c), da Lei n.º 67/98, de 26 de outubro - LPD).
 Considera-se, por isso, legítimo o tratamento (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Maria do Carmo da Silveira Monteiro.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 4. Comunicação de imagens - As imagens só podem ser tratadas nos termos da lel processual penal. Detetada a eventual infração penal, o responsável, juntamente com a participação, enviar à autoridade judiciária ou ao órgão da polícia criminal competentes as imagens recolhidas. Noutras situações em que as autoridades solicitem acesso às imagens, tal só poderá ocorrer, no âmbito de processo judicial devidamente identificado, em cumprimento do despacho tundamentado da autoridade judiciária competente. Fora destas condições não pode o responsável comunicar as imagens.

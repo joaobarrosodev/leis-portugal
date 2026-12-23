@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,68 +88,68 @@ Deliberação n.º 905/2002 - AP. - Por deliberação do conselho de administra�
 
 Autorizado o regime de horário acrescido pelo período de seis meses, com efeitos a partir de 1 de Março de 2002, aos seguintes enfermeiros:
 
-Amélia Oliveira Rodrigues Sousa.
+[nome].
 
-Ana Jesus Cardoso.
+[nome].
 
-Ana Maria Gil Santos Silva Figueiredo.
+[nome].
 
-Ana Paula Pereira Sá.
+[nome].
 
-Ascenção Anjos Lopes Rodrigues.
+[nome].
 
-Cassilda Maria Antunes Gomes.
+[nome].
 
-Célia Rosário Carneiro Silva.
+[nome].
 
-Daniela Maria Costa Balbeira.
+[nome].
 
-Emília Júlia Carneiro Andrade.
+[nome].
 
-Emília Maria Costa Oliveira Fontes.
+[nome].
 
-Guilhermina Moreira Martins.
+[nome].
 
-Isaura Maria Oliveira Torres Silva.
+[nome].
 
-Joaquim Silva Martins.
+[nome].
 
-Laurinda Fernanda Carvalho Osório .
+[nome] .
 
-Manuel Costa Novais.
+[nome].
 
-Manuela Carmo Peixoto Carneiro.
+[nome].
 
-Márcia Martins Guimarães.
+[nome].
 
-Maria Amélia Matos Carneiro.
+[nome].
 
-Maria Assunção Gouveia Silva.
+[nome].
 
-Maria Carmo Lopes Sousa Nogueira.
+[nome].
 
-Maria Emília Gomes Martins.
+[nome].
 
-Maria Fernanda Silva Serra Marques.
+[nome].
 
-Maria Graça Silva Marques.
+[nome].
 
-Maria Isménia Silva Pereira.
+[nome].
 
-Maria Júlia Silva Dias.
+[nome].
 
-Maria Lurdes Lopes Teixeira Magalhães.
+[nome].
 
-Maria Rosa Barros Vieira Gonçalves.
+[nome].
 
-Marisa Carvalho Arcipreste.
+[nome].
 
-Marta Nazaré Sousa Ribeiro.
+[nome].
 
-Paula Cristina Teixeira Antunes Serdoura.
+[nome].
 
-Paula Francisca Couto Rodrigues.
+[nome].
 
-Susana Cristina Martins Carneiro.
+[nome].
 
 20 de Março de 2002. - O Administrador-Delegado, Carlos Alberto.

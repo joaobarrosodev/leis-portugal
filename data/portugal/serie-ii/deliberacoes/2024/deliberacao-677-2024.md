@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 | Prova de ingresso | Países de origem/Sistemas<br>Internacionais de Ensino | Exame estrangeiro considerado homólogo | Instituições, estabelecimentos de ensino **e** cursos superiores<br>para cujo acesso se aplica **o** artigo 20.**º**-**A** |
 | --- | --- | --- | --- |
 | 01 Alemão | Todos | Alemão - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
-|  | EUA - AP Exams | AP German Language and Culture |  |
+|  | EUA - AP Exams | AP [nome] and Culture |  |
 | 02 Biologia e Geologia | Todos | Biologia - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado com as seguintes exceções:Licenciaturas em Geologia;Licenciatura em Engenharia Geológica;Licenciatura em Engenharia Geológica e de Minas. |
 |  | EUA - CLEP | Biology |  |
 |  | África do Sul | Life Sciences |  |
@@ -186,18 +188,18 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | França | Sciences de la Vie et de la Terre - Terminale Bac Géneral |  |
 |  |  | Sciences de la Vie et de la Terre - Exame Local |  |
 |  |  | Biologie-Ecologie - Terminale Bac Géneral | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado com as seguintes exceções:Licenciaturas em Geologia;Licenciatura em Engenharia Geológica;Licenciatura em Engenharia Geológica e de Minas; |
-|  | Écologie Agronomie et Territoires - Terminale Bac Géneral |  |  |
-|  | Luxemburgo | Biologie Humaine |  |
+|  | [nome] et Territoires - Terminale Bac Géneral |  |  |
+|  | Luxemburgo | [nome] |  |
 |  | Suíça | Sciences Naturelles |  |
-|  | Chile | PAES Ciencias (Prueba de Acesso a la Educacion Superior) |  |
+|  | Chile | [nome] (Prueba de Acesso a la Educacion Superior) |  |
 | 02 Biologia e Geologia | Todos | Geologia - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Para os seguintes ciclos de estudo:Licenciaturas em Geologia;Licenciatura em Engenharia Geológica;Licenciatura em Engenharia Geológica e de Minas. |
 | 03 Desenho | Todos | Desenho - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 |  | África do Sul | Visual Arts |  |
-|  | Alemanha | Kunst |  |
-|  |  | Bildende Kunst |  |
+|  | Alemanha | [nome] |  |
+|  |  | [nome] |  |
 |  | Escolas Europeias | Educação Artística - Art |  |
 |  | Espanha | Dibujo Técnico II |  |
-|  |  | Dibujo Artistico |  |
+|  |  | [nome] |  |
 |  | EUA - AP Exams | AP Drawing |  |
 |  |  | AP 2-D Art and Design |  |
 |  |  | AP 3-D Art and Design |  |
@@ -219,14 +221,14 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | França | Sciences Economiques et Sociales -Terminale Bac Géneral |  |
 |  |  | Économie et Droit |  |
 |  | International Baccalaureate Diploma (IB Diploma) | Business and Management - Sl/Hl |  |
-|  | Luxemburgo | Économie Politique |  |
+|  | Luxemburgo | [nome] |  |
 |  |  | Économie de Gestion |  |
 |  | Reino Unido - GCE | Business Studies |  |
 |  | Cambridge Assessment International Education | Business |  |
 |  | Suíça | Introduction à L’ Économie et Droit |  |
 |  |  | Economia e Societá |  |
 | 05 Espanhol | Todos | Espanhol - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
-|  | Espanha | Comentario de Texto (Lengua Castellana Y Literatura Ii) |  |
+|  | Espanha | Comentario de Texto ([nome]) |  |
 |  | Cambridge Assessment International Education | Spanish-Literature |  |
 |  | EUA - AP Exams | AP Spanish Literature and Culture |  |
 |  |  | AP Spanish Language and Culture |  |
@@ -238,7 +240,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | Todos | Física - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Ciclos de Estudos da área de Educação e Formação CNAEF de Engenharia, Indústrias Transformadoras e Construção (CNAEF 5), os ciclos de estudo da área CNAEF 851 e, ainda, os ciclos de estudo de Engenharia das áreas CNAEF 620 e 862 |
 |  | Todos | Química - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Ciclos de Estudos da área de Educação e Formação CNAEF de Saúde e Proteção Social (CNAEF 7) e, ainda, os ciclos de estudo da área CNAEF 640 |
 |  | África do Sul | Physical Sciences | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
-|  | Chile | PAES Ciencias (Prueba de Acesso a la Educacion Superior) |  |
+|  | Chile | [nome] (Prueba de Acesso a la Educacion Superior) |  |
 |  | EUA - AP Exames | AP Physics 1: Algebra Based + AP Chemistry |  |
 |  | França | Sciences Physiques et Chimie- Terminale Bac Géneral |  |
 |  |  | Physique-Chimie - Exame Local |  |
@@ -252,7 +254,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 | 09 Geografia | Todos | Geografia - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 |  | África do Sul | World Geography |  |
 |  | França | Histoire et Geographie- Terminale Bac Géneral |  |
-|  |  | Histoire et Geographie - Bac Francês Internacional - Secção Portuguesa |  |
+|  |  | Histoire et Geographie - [nome] - Secção Portuguesa |  |
 | 10 Geometria Descritiva | Todos | Geometria Descritiva - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 |  | África do Sul | Engineering Graphics and Design do National Senior Certificate |  |
 |  | Espanha | Dibujo Técnico II |  |
@@ -264,15 +266,15 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  |  | AP European History |  |
 |  | França | Histoire et Géographie- Terminale Bac Géneral |  |
 |  |  | Histoire - Géographie/Géopolitique et Sciences Politiques- Terminale Bac Géneral |  |
-|  |  | Histoire et Geographie - Bac Francês Internacional - Secção Portuguesa |  |
+|  |  | Histoire et Geographie - [nome] - Secção Portuguesa |  |
 |  | International Baccalaureate Diploma (IB Diploma) | History of Africa And The Middle East |  |
 |  | History of The Americas |  |  |
-|  |  | History of Asia And Oceania |  |
+|  |  | History of [nome] |  |
 |  |  | History of Europe |  |
-|  | Luxemburgo | Connaissances du Monde Contemporain |  |
+|  | Luxemburgo | Connaissances du Monde [nome] |  |
 |  | Suíça | História/Ciência Política |  |
 | 12 História da Cultura e das Artes | Todos | História da Cultura e das Artes - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
-|  | Alemanha | Kunst |  |
+|  | Alemanha | [nome] |  |
 |  | Espanha | Historia del Arte |  |
 |  | EUA - AP Exams | AP Art History |  |
 |  | Suíça | Histoire de L’art (Option) |  |
@@ -284,21 +286,21 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | English Literature - Sl/Hl |  |  |
 |  | Cambridge Assessment International Education | English Language and Literature |  |
 |  | English Literature |  |  |
-|  | França | Langues, Littératures et Cultures Étrangères et Regionales - Anglais, Monde Contemporain de Terminale Générale |  |
-|  |  | Langues, Littératures et Cultures Étrangères et Regionales - Anglais de Terminale Générale |  |
+|  | França | Langues, Littératures et Cultures Étrangères et Regionales - Anglais, [nome] |  |
+|  |  | Langues, Littératures et Cultures Étrangères et Regionales - [nome] |  |
 | 15 Literatura Portuguesa | Todos | Literatura Portuguesa - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 |  | Alemanha | Portugiesisch |  |
 |  | Escolas Europeias | Português |  |
 |  | Espanha | Portugués |  |
-|  | França | Portugais LVA - BAC Francês Internacional - Secção portuguesa |  |
-|  |  | Approfondissement Culturel et Linguistique En Portugais - Bac ­Francês Internacional - Secção Portuguesa |  |
+|  | França | [nome] - BAC [nome] - Secção portuguesa |  |
+|  |  | [nome] et Linguistique En Portugais - [nome] - Secção Portuguesa |  |
 |  | International Baccalaureate Diploma (IB Diploma) | Portuguese Language and Literature - HL/SL |  |
 | 16 Matemática | Todos | Matemática - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 |  | África do Sul | Mathematics-Further |  |
 |  | Áustria | Mathematik - Matura |  |
 |  | Bélgica | Mathematiques |  |
 |  | Canadá | Advanced Functions |  |
-|  | Andorra | Prova Oficial De Batxillerat (POB) Matemàtiques Cientificotecniques |  |
+|  | Andorra | Prova Oficial De Batxillerat (POB) [nome] |  |
 |  | Escócia | SQA - Higher Matematics |  |
 |  | Escolas Europeias | Matemática 3 Períodos |  |
 |  |  | Matemática 5 Períodos |  |
@@ -318,8 +320,8 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | Reino Unido | Further Mathematics |  |
 |  | Cambridge Assessment International Education | Mathematics - Further |  |
 |  | Rússia | Математике |  |
-|  | Suíça | Mathématiques - Maturité Fédérale Suisse |  |
-|  |  | Mathématiques - Maturité Gymnasiale Suisse |  |
+|  | Suíça | Mathématiques - [nome] |  |
+|  |  | Mathématiques - [nome] |  |
 |  | Ucrânia | Algebra - алгебра |  |
 |  | Namíbia | Mathematics do Namibia Senior Secondary Certificate |  |
 |  | Austrália | Maths: General Mathematics |  |
@@ -332,11 +334,11 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | Nepal | Matemática - NEB (National Examinations Board) |  |
 |  | West African Senior School Certificate Examination (Wassce) | Further Mathematics |  |
 |  | General Mathematics |  |  |
-|  | Tunísia | MathématiquesSection MathématiquesSection Sciences ExpérimentalesSection Sciences TechniquesSection Sciences de L’informatiqueSection Economie et Gestion |  |
+|  | Tunísia | [nome] de L’informatiqueSection Economie et Gestion |  |
 | 17 Matemática Aplicada às Ciências Sociais | Todos | Matemática Aplicada âs Ciências Sociais - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 |  | Todos | Matemática - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. |  |
-|  | Andorra | Prova Oficial de Batxillerat (POB) Matemàtiques Aplicades a les Ciences Socials |  |
-|  |  | Prova Oficial de Batxillerat (POB) Matemàtiques Cientificotecniques |  |
+|  | Andorra | Prova Oficial de Batxillerat (POB) [nome] a les [nome] |  |
+|  |  | Prova Oficial de Batxillerat (POB) [nome] |  |
 |  | África do Sul | Matematics-Further |  |
 |  | Áustria | Mathematik - Matura |  |
 |  | Bélgica | Mathematiques |  |
@@ -368,26 +370,26 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  |  | Maths: Specialist Mathematics |  |
 |  | Roménia | Matemática Mate-Info |  |
 |  |  | Matemática - Real Natural Science |  |
-|  | Suiça | Mathématiques - Maturité Fédérale Suisse |  |
-|  |  | Mathématiques - Maturité Gymnasiale Suisse |  |
+|  | Suiça | Mathématiques - [nome] |  |
+|  |  | Mathématiques - [nome] |  |
 |  | Eslovénia | Matematika - Splošna Matura/Mathematics - General Matura |  |
 |  | Líbano | Mathématiques |  |
 |  | Nepal | Matemática - NEB (National Examinations Board) |  |
 |  | West African Senior School Certificate Examination (Wassce) | Further Mathematics |  |
 |  | General Mathematics |  |  |
-|  | Tunísia | Mathématiques:Section MathématiquesSection Sciences ExpérimentalesSection Sciences Techniques |  |
+|  | Tunísia | Mathématiques:[nome] |  |
 |  |  | Section Sciences de L’informatiqueSection Economie et GestionSection Lettres |  |
 | 18 Português | Todos | Português - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 |  | Cabo Verde | Língua Portuguesa PGI |  |
-|  | França | Portugais LVA (exame local Liceu Francês em Portugal) |  |
-|  |  | Portugais LVA - BAC Francês Internacional - Secção Portuguesa |  |
-|  |  | Approfondissement Culturel et Linguistique en Portugais - BAC Francês Internacional - Secção portuguesa |  |
+|  | França | [nome] (exame local Liceu Francês em Portugal) |  |
+|  |  | [nome] - BAC [nome] - Secção Portuguesa |  |
+|  |  | [nome] et Linguistique en Portugais - BAC [nome] - Secção portuguesa |  |
 |  | International Baccalaureate Diploma (IB Diploma) | Portuguese Literature - HL/SL |  |
 |  | Portuguese Language and Literature HL/SL |  |  |
 | 19 Matemática A | Todos | Matemática A - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 |  | África do Sul | Mathematics |  |
 |  | Alemanha | Mathematik |  |
-|  | Andorra | Prova Oficial de Batxillerat (POB) Matematiques Cientificotecniques |  |
+|  | Andorra | Prova Oficial de Batxillerat (POB) [nome] |  |
 |  | Austrália | Maths: General Mathematics |  |
 |  |  | Maths: Mathematical Methods |  |
 |  |  | Maths: Specialist Mathematics |  |
@@ -404,7 +406,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | Escolas Europeias | Matemática 3 Períodos |  |
 |  |  | Matemática 5 Períodos |  |
 |  | Espanha | Matemáticas II |  |
-|  |  | Matemáticas Aplicadas a las Ciencias Sociales II (e aprovação na disciplina de Ampliación de las Matemáticas Aplicadas a las ­Ciencias Sociales II) |  |
+|  |  | Matemáticas Aplicadas a las Ciencias Sociales II (e aprovação na disciplina de Ampliación de las Matemáticas Aplicadas a las Ciencias Sociales II) |  |
 |  | França | Mathematiques - Terminale Bac Géneral |  |
 |  | Índia | Mathematics |  |
 |  | International Baccalaureate Diploma (IB Diploma) | Mathematics Analyses and AproacheS - HL/SL |  |
@@ -421,13 +423,13 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | Roménia | Matemática Mate-Info |  |
 |  |  | Matemática - Real Natural Science |  |
 |  | Rússia | Математике |  |
-|  | Suíça | Mathématiques - Maturité Fédérale Suisse |  |
-|  |  | Mathématiques - Maturité Gymnasiale Suisse |  |
+|  | Suíça | Mathématiques - [nome] |  |
+|  |  | Mathématiques - [nome] |  |
 |  | Eslovénia | Matematika - Splošna Matura/Mathematics - General Matura |  |
 |  | Líbano | Mathématiques |  |
 |  | Nepal | Matemática - NEB (National Examinations Board) |  |
 |  | West African Senior School Certificate Examination (Wassce) | Further Mathematics |  |
-|  | Tunísia | Mathématiques:Section MathématiquesSection Sciences ExpérimentalesSection Sciences TechniquesSection Sciences de L’informatique |  |
+|  | Tunísia | Mathématiques:[nome] de L’informatique |  |
 
 Nota Importante:
 

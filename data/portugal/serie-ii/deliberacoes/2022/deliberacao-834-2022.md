@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-13T13:56:29Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -104,21 +108,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota curricular
 
-Ana Isabel da Costa Magalhães nasceu a 27 de março de 1980, filha de José Rogério Moura Magalhães e Maria Cândida Leite Costa Magalhães. Detentora da categoria de Enfermeira Especialista em Enfermagem de Reabilitação, exercendo funções no ACES do Alto Ave.
-
-2001 - Bacharelato em Enfermagem na Escola Superior de Enfermagem Jean Piaget Nordeste (nota final - 15 valores). Iniciou a sua atividade nos cuidados de saúde primários, no Centro de Saúde de Celorico de Basto.
-
-2002 - Licenciatura em Enfermagem na Escola Superior de Enfermagem Jean Piaget Nordeste - nota final de 15 valores.
-
-2007 - Coordenadora da Equipa Coordenadora Local do ACES Ave I - Terras de Basto (Fafe, Cabeceiras de Basto e Mondim de Basto), no âmbito da Rede Nacional de Cuidados Continuados Integrados.
-
-2011 - Curso de Especialização em Enfermagem de Reabilitação, na Universidade do Minho - Braga - nota final de 17 valores.
-
-2013 - Coordenadora da Equipa Coordenadora Local do ACES Alto Ave (Guimarães/Vizela/Terras de Basto), no âmbito da Rede Nacional de Cuidados Continuados Integrados.
-
-2014 - Pós-Graduação em Gestão de Unidades de Saúde, na Universidade do Minho - Braga - nota final de 16 valores.
-
-2016 - Assessora do Conselho Clínico e de Saúde do ACES do Alto Ave até à data.
+[…]
 
 13/07/2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 851/2011
 
-Por ter saído com inexactidão o aviso (extracto) n.º 8459/2011, publicado no Diário da República, 2.ª série, n.º 68, de 6 de Abril de 2011, a p. 15 911, referente à celebração de contrato por tempo indeterminado para o exercício de funções públicas com Helena Maria Silva Ferreira, para ocupação de um posto de trabalho na categoria e carreira de assistente técnico, posição remuneratória 11, no mapa de pessoal deste Instituto - Centro Distrital de Leiria, rectifica-se que onde se lê «posição remuneratória 11» deve ler-se «na posição remuneratória 6, nível 11».
+Por ter saído com inexactidão o aviso (extracto) n.º 8459/2011, publicado no Diário da República, 2.ª série, n.º 68, de 6 de Abril de 2011, a p. 15 911, referente à celebração de contrato por tempo indeterminado para o exercício de funções públicas com [nome], para ocupação de um posto de trabalho na categoria e carreira de assistente técnico, posição remuneratória 11, no mapa de pessoal deste Instituto - Centro Distrital de Leiria, rectifica-se que onde se lê «posição remuneratória 11» deve ler-se «na posição remuneratória 6, nível 11».
 
 18 de Abril de 2011. - O Vogal do Conselho Directivo Responsável pelo Pelouro dos Recursos Humanos, António Nogueira de Lemos.
 

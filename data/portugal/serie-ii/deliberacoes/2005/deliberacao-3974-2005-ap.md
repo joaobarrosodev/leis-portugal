@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3974/2005 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda de 11 de Novembro de 2005:
 
-Dr. António Augusto Lima Barros Raposo - nomeado definitivamente chefe do serviço de cardiologia, escalão 3, índice 195, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, após concurso de provimento, por urgente conveniência de serviço, com efeitos a 11 de Novembro de 2005, em regime de tempo completo (trinta e cinco horas semanais), considerando-se exonerado da categoria anterior a partir desta data.
+Dr. [nome] - nomeado definitivamente chefe do serviço de cardiologia, escalão 3, índice 195, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, após concurso de provimento, por urgente conveniência de serviço, com efeitos a 11 de Novembro de 2005, em regime de tempo completo (trinta e cinco horas semanais), considerando-se exonerado da categoria anterior a partir desta data.
 
 14 de Novembro de 2005. - A Vogal Executiva do Conselho de Administração, Maria Manuel dos Santos Bandarra Veiga.

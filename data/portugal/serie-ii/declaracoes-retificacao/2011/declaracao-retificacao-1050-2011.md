@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ STANAG 3993 (Air Control Terms and Definitions).
 
 AAP 6 (NATO Glossary for Terms and Definitions);
 
-ACO Manual 75-2-1 'Fighting Edge' Air-to-Air Training Rules;
+[nome] 75-2-1 'Fighting Edge' Air-to-Air Training Rules;
 
 AIP Portugal;
 
@@ -140,7 +142,7 @@ AIP Militar.
 
 AAP 6 (NATO Glossary for Terms and Definitions);
 
-ACO Manual 75-2-1 "Fighting Edge" Air-to-Air Training Rules;
+[nome] 75-2-1 "Fighting Edge" Air-to-Air Training Rules;
 
 AIP Portugal;
 
@@ -152,6 +154,6 @@ AJP 3.3.5 Doctrine for Joint AirSpace Control;
 
 AJP - 3.3 Allied Joint Doctrine for Air and Space Operations.»
 
-16 de Junho de 2011. - O Presidente da Comissão de Admissão, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+16 de Junho de 2011. - O Presidente da Comissão de Admissão, [nome], MGEN/PILAV.
 
 204806268

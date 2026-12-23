@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1571427:por
 title: Portaria n.º 289/2012
 short_title: null
-summary: Nomeia o capitão-tenente M Humberto Renato da Silva Rocha para o cargo de capitão do Porto da Póvoa do Varzim e de
-  Vila do Conde
+summary: Nomeia o capitão-tenente M [nome] para o cargo de capitão do Porto da Póvoa do Varzim e de Vila do Conde
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Portaria n.º 289/2012
 
-Manda o Chefe do Estado-Maior da Armada, nomear o 25087 Capitão-tenente da classe de Marinha Humberto Renato da Silva Rocha, para o cargo de capitão do Porto da Póvoa do Varzim e de Vila do Conde, em substituição do 24588 Capitão-tenente da classe de Marinha Manuel Ernesto de Sá Coutinho, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Chefe do Estado-Maior da Armada, nomear o [número] Capitão-tenente da classe de Marinha [nome], para o cargo de capitão do Porto da Póvoa do Varzim e de Vila do Conde, em substituição do [número] Capitão-tenente da classe de Marinha [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 03-05-2010. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, Almirante.
 

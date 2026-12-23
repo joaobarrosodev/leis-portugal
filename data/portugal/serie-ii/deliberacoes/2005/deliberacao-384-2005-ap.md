@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ Deliberação n.º 384/2005 - AP. - Por deliberação de 10 de Novembro de 2004 
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro, Unidade de Oliveira do Douro:
 
-Anabela Irene Pena - início em 26 de Julho de 2004.
+[nome] - início em 26 de Julho de 2004.
 
-Vasyl Dupriychuk - início em 3 de Maio de 2004.
+[nome] - início em 3 de Maio de 2004.
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro, Unidade de Soares dos Reis:
 
-Andriy Sobchenko - início em 31 de Maio de 2004.
+[nome] - início em 31 de Maio de 2004.
 
 Centro de Saúde de Rio Tinto e São Pedro da Cova, Unidade de Rio Rinto:
 
-Sónia Alexandra Lopes Marcelo Silva - início em 26 de Julho de 2004.
+[nome] - início em 26 de Julho de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas, Unidade de Modivas:
 
-Fernando António Camarinha Saraiva Albano - início em 26 de Julho de 2004.
+[nome] - início em 26 de Julho de 2004.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Lucila Digna Lojo Redondo - início em 26 de Julho de 2004.
+[nome] - início em 26 de Julho de 2004.
 
 17 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

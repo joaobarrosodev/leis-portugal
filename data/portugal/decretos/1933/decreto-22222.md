@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22222-1933-267418
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22222-1933-267418
+  content_url: https://files.diariodarepublica.pt/1s/1933/02/04000/02050206.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:24:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e840141b6db22a8449dd8d99d590db977a45637aa93a497f1fb9424e150dda69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:24:11Z'
+  checked_at: '2026-12-23T14:48:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22222
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/02/04000/02050206.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/02/04000/02050206.pdf)
+
+Tendo dado entrada nos cofres do Estado a quantia de 619.981$39 proveniente do auxílio prestado ao vapor Meerkerk pelo navio de salvação Patrão Lopes;
+
+Tornando-se necessário reforçar a verba orçamental destinada a modificações e grandes reparações de navios, bem como a destinada a docagens não feitas no Arsenal, etc., do orçamento do Ministério da Marinha para o corrente ano económico ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n:º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, 0 se guinte:
+
+Artigo 1.º São reforçadas com as quantias de 519.9819539 e 100.000, respectivamente, as verbas de 1:000.000$ e 450.000$ inscritas no capítulo 8.º do orçamento do Ministério da Marinha para o corrente ano económico, artigos 192.º «Material de consumo corrente», n.º 1) «Matérias primas, etc.», alinea a) «Para modificações o grandes reparações de navios», o 220.º «Despesas de conservação e aproveitamento do material», n.º 1) «De semoventes», alínea a) «Docagens não feitas no Arsenal, reboques, acostagens e despesas inerentes».
+
+Art. 2.º No capítulo 4.º do orçamento das receitas para o ano econômico de 1932-1983, no grupo «Serviços militares», será adicionada a importância de 619.981$39 à verba inscrita no artigo 119.º «Propriedades militares e diversas receitas».
+
+Art. 3.º Ésto decreto entra imediatamente em vigor 6 revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da Ropública, em 16 de Fevereiro de 1933. - ANTÓNIO ÓSCAR DE Fracoso CarmoNA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimarais — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires,
+
+LOCO SOSDSSSOSO GOIS

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Delegação de competências no director do Centro de Responsabilidade Integrado (CRI) de Cirurgia Cardiotorácica
 
-Nos termos dos artigos 35.º e seguintes do Código do Procedimento Administrativo, do n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e dos artigos 17.º e 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, o Conselho de Administração dos Hospitais da Universidade de Coimbra, em reunião de 21 de Fevereiro de 2008, deliberou delegar no director do Centro de Responsabilidade Integrado (CRI) de Cirurgia Cardiotorácica, Prof. Doutor Manuel de Jesus Antunes, a competência para a prática dos seguintes actos:
+Nos termos dos artigos 35.º e seguintes do Código do Procedimento Administrativo, do n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e dos artigos 17.º e 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, o Conselho de Administração dos Hospitais da Universidade de Coimbra, em reunião de 21 de Fevereiro de 2008, deliberou delegar no director do Centro de Responsabilidade Integrado (CRI) de Cirurgia Cardiotorácica, Prof. [nome], a competência para a prática dos seguintes actos:
 
 1) Conceder, ao pessoal do CRI, licenças sem vencimento até 90 dias, ao abrigo dos artigos 74.º e 75.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março;
 
@@ -112,7 +114,7 @@ Nos termos dos artigos 35.º e seguintes do Código do Procedimento Administrati
 
 7) Dentro dos limites contratualizados e cumprindo o disposto no artigo 38.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, autorizar as despesas com aquisições de bens e serviços e empreitadas de obras públicas para o CRI até ao montante de (euro) 50.000, previstas nos n.º 1 e 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho e, dentro desse limite, praticar todos os actos subsequentes em estreita colaboração com o Director do Serviço de Aprovisionamento dos Hospitais da Universidade de Coimbra.
 
-O Director do CRI, Prof. Doutor Manuel de Jesus Antunes, fica autorizado a subdelegar todas ou parte das competências que por este despacho lhe são delegadas ou subdelegadas.
+O Director do CRI, Prof. [nome], fica autorizado a subdelegar todas ou parte das competências que por este despacho lhe são delegadas ou subdelegadas.
 
 O presente despacho produz efeitos a partir da presente data (21.02.2008).
 

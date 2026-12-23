@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Nos termos do disposto no n.º 3 do artigo 3.º do [Decreto-Lei n.º 34/2015](ht
 
 As características de identificação das ambulâncias são determinadas pelo artigo 19.º do Regulamento de Transporte de Doentes (RTD), publicado pela Portaria n.º 260/2014 de 15 de dezembro e alterado pela Portaria n.º 96/2018 de 6 de abril.
 
-A [Deliberação n.º 705/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/705-2019-122605190), de 18 de junho, que aprovou o regulamento de caracterização das ambulâncias em PEM e das AEM do INEM, I. P., foi alterado pela primeira vez pela Deliberação n.º 489/2021, de 14 de maio, para clarificação das respetivas inscrições.
+A [Deliberação n.º 705/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/705-2019-122605190), de 18 de junho, que aprovou o regulamento de caracterização das ambulâncias em [nome], I. P., foi alterado pela primeira vez pela Deliberação n.º 489/2021, de 14 de maio, para clarificação das respetivas inscrições.
 
 A caracterização das ambulâncias tem o propósito de identificar inequivocamente a natureza do veículo, aumentar o seu reconhecimento, e, por conseguinte, a segurança dos profissionais, nomeadamente em condições de visibilidade deficitária, mas também e sem condicionamento da sua função primária, ser ferramenta de promoção da literacia em saúde.
 

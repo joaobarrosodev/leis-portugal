@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 457/2000 - AP. - Por deliberação do conselho de administração de 2 de Janeiro de 2000:
 
-Ainara Aviléz Rodriguez - contratada, em regime de contrato administrativo de provimento, por urgente conveniência de serviço, como enfermeira, nível 1, com início de funções em 22 de Fevereiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - contratada, em regime de contrato administrativo de provimento, por urgente conveniência de serviço, como enfermeira, nível 1, com início de funções em 22 de Fevereiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2 de Março de 2000. - O Administrador-Delegado, Vítor Carvalho Mota.

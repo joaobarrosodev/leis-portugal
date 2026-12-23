@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ Por ter saído com inexatidão o [Aviso n.º 23803/2022](https://diariodarepubli
 
 Assim, onde se lê:
 
-«Sumário: Designação do técnico de informática, do grau 1, nível 1, Carlos Manuel Neves Baptista, no exercício da função de coordenador técnico.
+«Sumário: Designação do técnico de informática, do grau 1, nível 1, [nome], no exercício da função de coordenador técnico.
 
-[...] designo o técnico de informática, do grau 1, nível 1, Carlos Manuel Neves Baptista, no exercício da função de coordenador técnico pelo período de dois anos»
+[...] designo o técnico de informática, do grau 1, nível 1, [nome], no exercício da função de coordenador técnico pelo período de dois anos»
 
 deve ler-se:
 
-«Sumário: Designação do técnico de informática, do grau 1, nível 1, Carlos Manuel Neves Baptista, no exercício da função de coordenador de projeto.
+«Sumário: Designação do técnico de informática, do grau 1, nível 1, [nome], no exercício da função de coordenador de projeto.
 
-[...] designo o técnico de informática, do grau 1, nível 1, Carlos Manuel Neves Baptista, no exercício da função de coordenador de projeto pelo período de dois anos»
+[...] designo o técnico de informática, do grau 1, nível 1, [nome], no exercício da função de coordenador de projeto pelo período de dois anos»
 
 20 de dezembro de 2022. - O Presidente da Câmara, Vítor Costa, Prof. Doutor.
 

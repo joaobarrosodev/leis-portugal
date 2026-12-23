@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 Procedimento concursal, com caráter urgente, conducente ao recrutamento de pessoal médico para preenchimento de postos de trabalho na categoria de assistente na área de exercício profissional hospitalar
 
-Nos termos do estabelecido no artigo 15.º do [Decreto-Lei n.º 176/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2009-493009), de 4 de agosto, na sua redação atual e no [Decreto-Lei n.º 41/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2024-869623319), de 21 de junho, alterado pelo [Decreto-Lei n.º 109/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2024-900706886), de 19 de dezembro e do Despacho n.º 4741-A/2025, de 16 de abril de 2025 do Sr. Ministro de Estado e das Finanças e da Sr.ª Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 76, de 17 de abril de 2025 e por deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Alentejo, E. P. E., de 31 de dezembro de 2024, torna-se público que se encontra aberto procedimento concursal comum urgente, destinado ao preenchimento de 3 (três) postos de trabalho, na categoria de assistente da carreira médica para a área hospitalar, para a constituição de relação jurídica de emprego público, mediante celebração de contrato individual de trabalho sem termo, ao abrigo do Código do Trabalho, do mapa de pessoal da Unidade Local de Saúde de Alto Alentejo, E. P. E.
+Nos termos do estabelecido no artigo 15.º do [Decreto-Lei n.º 176/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2009-493009), de 4 de agosto, na sua redação atual e no [Decreto-Lei n.º 41/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2024-869623319), de 21 de junho, alterado pelo [Decreto-Lei n.º 109/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2024-900706886), de 19 de dezembro e do Despacho n.º 4741-A/2025, de 16 de abril de 2025 do Sr. Ministro de Estado e das Finanças e da Sr.ª [nome], publicado no Diário da República, 2.ª série, n.º 76, de 17 de abril de 2025 e por deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Alentejo, E. P. E., de 31 de dezembro de 2024, torna-se público que se encontra aberto procedimento concursal comum urgente, destinado ao preenchimento de 3 (três) postos de trabalho, na categoria de assistente da carreira médica para a área hospitalar, para a constituição de relação jurídica de emprego público, mediante celebração de contrato individual de trabalho sem termo, ao abrigo do Código do Trabalho, do mapa de pessoal da Unidade Local de Saúde de Alto Alentejo, E. P. E.
 
 1 - Identificação da referência, especialidade e número de postos de trabalho:
 
@@ -216,27 +218,27 @@ i) Outros elementos relevantes para apreciação da candidatura.
 
 Referência A - Especialidade de Cirurgia Geral (1 vaga):
 
-Presidente: Dr. Miguel Angel Fernandez Romero, assistente graduado hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+Presidente: Dr. [nome], assistente graduado hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
-1.º Vogal Efetivo: Dr. Nuno Filipe Cardoso Pratas, assistente hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+1.º Vogal Efetivo: Dr. [nome], assistente hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
-2.º Vogal Efetivo: Dr.ª Marta Fátima Oliveira Lourenço Reia, assistente hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+2.º Vogal Efetivo: Dr.ª [nome], assistente hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
-1.º Vogal Suplente: Dr.ª Sara Mónica Morgado Morais, assistente hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+1.º Vogal Suplente: Dr.ª [nome], assistente hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
-2.º Vogal Suplente: Dr.ª Miguel Filipe Galvão Brito, hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.
+2.º Vogal Suplente: Dr.ª [nome], hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.
 
 Referência B - Especialidade de Medicina Interna (2 vagas):
 
-Presidente: Dr.ª Aida Cordero Botejara, assistente graduada hospitalar de Medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+Presidente: Dr.ª [nome], assistente graduada hospitalar de Medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
-1.º Vogal Efetivo: Dr.ª Isabel Cristina Ensina Lavadinho, assistente graduada hospitalar de Medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+1.º Vogal Efetivo: Dr.ª [nome], assistente graduada hospitalar de Medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
-2.º Vogal Efetivo: Dr. José Manuel Del Aguila de Los Rios, assistente graduado sénior hospitalar de Medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+2.º Vogal Efetivo: Dr. [nome], assistente graduado sénior hospitalar de Medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
 1.º Vogal Suplente: Dr. Sócrates Vargas Naranjo, assistente hospitalar de Medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
-2.º Vogal Suplente: Dr. Rúben Gonçalo Guerreiro Raimundo, assistente hospitalar de Medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.
+2.º Vogal Suplente: Dr. [nome], assistente hospitalar de Medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.
 
 O primeiro vogal efetivo substitui o presidente nas suas ausências e impedimentos.
 

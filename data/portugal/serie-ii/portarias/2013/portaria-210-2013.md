@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 A Clínica Heliântia integra-se no conjunto de equipamentos hospitalares construídos entre finais do século XIX e princípios do século XX, dentro de um movimento europeu de construção de sanatórios modernos e funcionais de que tinha igualmente resultado a construção do vizinho Sanatório Marítimo do Norte. De acordo com as teorias que defendiam o poder terapêutico da natureza e as propriedades higiénicas da água do mar e da luz solar, o imóvel ergue-se no Pinhal de Francelos, nas proximidades da praia, marcando a paisagem com o impacto da sua estrutura modernista icónica.
 
-Inaugurada em 1930 pelo médico Joaquim Gomes Ferreira Alves e projetada pelo arquiteto Francisco de Oliveira Ferreira, a Clínica Heliântia foi concebida de acordo com os modelos de algumas clínicas suíças famosas na área da Helioterapia, e edificada segundo os parâmetros mais exigentes desta nova tipologia arquitetónica, afirmando-se na arquitetura contemporânea e influenciando outros projetos nacionais. A sua conceção em função da luz solar fica evidente na diversidade e escalonamento volumétrico, nas varandas abertas, cujos pilares ritmam toda a estrutura, e na cobertura plana, em terraço, revestida com lajes de betão. Destaca-se ainda a utilização do girassol, ou Helianthus, como elemento decorativo, remetendo para o nome e para a principal função terapêutica da clínica.
+Inaugurada em 1930 pelo médico [nome] e projetada pelo arquiteto [nome], a Clínica Heliântia foi concebida de acordo com os modelos de algumas clínicas suíças famosas na área da Helioterapia, e edificada segundo os parâmetros mais exigentes desta nova tipologia arquitetónica, afirmando-se na arquitetura contemporânea e influenciando outros projetos nacionais. A sua conceção em função da luz solar fica evidente na diversidade e escalonamento volumétrico, nas varandas abertas, cujos pilares ritmam toda a estrutura, e na cobertura plana, em terraço, revestida com lajes de betão. Destaca-se ainda a utilização do girassol, ou Helianthus, como elemento decorativo, remetendo para o nome e para a principal função terapêutica da clínica.
 
 A classificação da Clínica Heliântia reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao valor estético, técnico e material intrínseco do bem, à sua conceção arquitetónica, urbanística e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica e científica.
 

@@ -134,7 +134,7 @@ Nota curricular
 
 Dados biográficos:
 
-Maria do Rosário Girão Fernandes, nascida em 1 de dezembro de 1988.
+Maria do Rosário Girão Fernandes, nascida em [data].
 
 Habilitações:
 

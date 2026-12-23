@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1350695:por
 title: Declaração de Rectificação n.º 785/2009
 short_title: null
-summary: Rectificação da designação do júri para provas de doutoramento de Jorge Ferreira Dias de Figueiredo
+summary: Rectificação da designação do júri para provas de doutoramento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 785/2009
 
-Por ter saído com inexactidão a publicação inserta na 2.ª série do Diário da República n.º 20 de 2009-1-29, [Despacho (extracto) n.º 3695/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/3695-2009-3681925), referente à nomeação do júri para provas de doutoramento no ramo de Ciências da Comunicação requeridas por Jorge Ferreira Dias de Figueiredo, rectifica-se que onde se lê «...Licenciado Gil Baptista Ferreira, assistente do Instituto Politécnico de Coimbra...», deve ler-se «...Doutor Gil Baptista Ferreira, assistente do Instituto Politécnico de Coimbra...».
+Por ter saído com inexactidão a publicação inserta na 2.ª série do Diário da República n.º 20 de 2009-1-29, [Despacho (extracto) n.º 3695/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/3695-2009-3681925), referente à nomeação do júri para provas de doutoramento no ramo de Ciências da Comunicação requeridas por [nome], rectifica-se que onde se lê «...Licenciado [nome], assistente do Instituto Politécnico de Coimbra...», deve ler-se «...Doutor [nome], assistente do Instituto Politécnico de Coimbra...».
 
 26 de Fevereiro de 2009. - O Reitor, Manuel José dos Santos Silva.

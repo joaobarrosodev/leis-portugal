@@ -4,7 +4,7 @@ id: pt:dre:886180634:por
 title: Despacho (extrato) n.º 10154/2024
 short_title: null
 summary: Contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, na categoria de professor
-  associado, da Doutora Maria Alfredo Ferreira Freitas Lopes Moreira.
+  associado, da Doutora [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por despacho de 19/12/2023, do Reitor da Universidade do Minho:
 
-Doutora Maria Alfredo Ferreira Freitas Lopes Moreira - autorizado o contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, na categoria de Professor Associado, na área disciplinar de Literacia, Didática e Supervisão, do Instituto de Educação, do mapa de pessoal da Universidade do Minho, na sequência de procedimento concursal, com efeitos a partir de 19/12/2023, com direito à remuneração base de 3.925,04€, correspondente ao nível remuneratório entre 64/65, da tabela remuneratória única. (Isento de Fiscalização Prévia do TC).
+Doutora [nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, na categoria de Professor Associado, na área disciplinar de Literacia, Didática e Supervisão, do Instituto de Educação, do mapa de pessoal da Universidade do Minho, na sequência de procedimento concursal, com efeitos a partir de 19/12/2023, com direito à remuneração base de 3.925,04€, correspondente ao nível remuneratório entre 64/65, da tabela remuneratória única. (Isento de Fiscalização Prévia do TC).
 
 8 de agosto de 2024. - A Diretora de Serviços, Aleida Lopes Vaz Carvalho.
 

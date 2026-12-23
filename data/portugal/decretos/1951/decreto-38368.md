@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38368-1951-584592
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38368-1951-584592
+  content_url: https://files.diariodarepublica.pt/1s/1951/08/16500/06580659.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:23:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7968d4f5d50e2b4662b31576b1f1c1cbfda38b80116837147b0d63b3d3653f9a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,68 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:23:07Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38368
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/08/16500/06580659.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/08/16500/06580659.pdf)
+
+Tornando-se necessário e urgente tomar medidas no sentido de legalizar algumas despesas feitas e que, mercê de certas circunstâncias, não foram contabilizadas dentro dos prazos legais ;
+
+Atendendo ainda a que algumas medidas se destinam a habilitar a Administração a satisfazer às necessidades de determinados serviços e a que outras visam sômente esclarecer situações criadas que não estavam dentro do espírito de uniformidade, sempre conveniente e indispensável;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º É o Governo de Cabo Verde autorizado a abrir, observadas as disposições legais e aplicáveis, o crédito especial necessário para legalizar as despesas com os vencimentos do pessoal contratado não pertencente ao quadro do Liceu Cl Eanes, relativas ao ano corrente, servindo de contrapartida disponibilidades ou recursos orçamentais e, na sua falta, os saldos das contas de exercícios findos.
+
+Art. 2.º São eliminados nos serviços de saúde de 8. Tomé e Principe os lugares referidos no artigo 18.º do Decreto n.º 37:638, de 7 de Dezembro de 1949.
+
+Art. 3.º É criada na tabela de despesa ordinária do orçamento geral em vigor de S. Tomé e Príncipe a rubrica seguinte :
+
+Despesas com o pessoal:
+
+Remunerações certas ao pessoal em exercício:
+
+Pessoal contratado:
+
+Para satisfação dos encargos criados pelo artigo 1.º do Decreto n.º 36:528, de 4 de Outubro de 1947 ....... —-.§ único. A dotação inscrita no orçamento geral em vigor para fazer face aos encargos dos lugares eliminados pelo artigo 2.º do presente decreto é transferida para a rubrica criada pelo presente artigo.
+
+Art. 4.º Os encargos com móveis e utensílios para as cadeias comarcis são suportados pelos orçamentos privativos dos corpos administrativos.
+
+Art. 5.º Para efeitos do disposto no artigo 5.º do Decreto n.º 38:041, de 8 de Novembro de 1950, os ajudantes de observador constantes da tabela IH anexa ao mesmo decreto, em Moçambique, abrangem também os ajudantes de observador radiotelegrafistas.
+
+Art. 6.º Na tabela de despesa ordinária do orçamento geral de Moçambique em vigor é criada a rubrica seguinte:
+
+Encargos gerais:
+
+Despesas com comunicações:
+
+Despesas com os telefones de todos os serviços:
+
+a) Taxas de assinaturas . . +... —b) Chamadas telefônicas . . ..... —-Art. 7.º Ficam os governadores-gerais e de província autorizados a abrir, observadas as disposições legais aplicáveis, os créditos especiais necessários para suportar os encargos criados pelos artigos anteriores do presente decreto, servindo de contrapartida disponibilidades ou recursos orçamentais e, na sua falta, os saldos das contas de exercícios findos.
+
+Art. 8.º Ficam os governadores-gerais de Angola e Moçambique autorizados a abrir, observadas as disposições legais aplicáveis, um crédito especial, respectivamente, de 6.108$20 e 8.092$80, para fazer face aos. encargos do ano de 1950 com a quotização do Office International des Epizooties, servindo de contrapartida disponibilidades ou recursos orçamentais e, na sua falta, os saldos das contas de exercícios findos.
+
+Art. 9.º Fica o governador de Timor autorizado a abrir, observadas as disposições legais aplicáveis, um crédito especial da quantia de & 1.976,94, destinado a legalizar despesas provenientes de uma passagem para o Estado da Índia, fornecida em 1946 pela província de Macau, por conta daquela, servindo de contrapartida os saldos das contas de exercícios findos.
+
+Art. 10.º Fica o governador de Timor autorizado a abrir, observadas as disposições legais aplicáveis, um crédito especial de & 1.038,62, destinado a legalizar despesas relativas a fardamento e calçado e subsídios de demora em portos de escala abonados a pessoal dos serviços militares em 1949, servindo de contrapartida disponibilidades ou recursos orçamentais e, na sua falta, os saldos das contas de exercícios findos.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 6 de Agosto de 1951. — Anróxio DE OLiveIrA SALAZAR — Manuel Maria Sarmento Rodrigues.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas. — M. M. Sarmento Rodrigues.
+
+e et ee te a O rr e

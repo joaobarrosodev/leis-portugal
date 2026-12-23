@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 1006/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Dezembro de 2004:
 
-Maria Isabel Marques dos Santos, técnica de 2.ª classe da carreira de técnico de diagnóstico e terapêutica, área funcional de terapia da fala, do quadro do Hospital de D. Estefânia - nomeada, precedendo concurso, técnica de 1.ª classe da carreira de técnico de diagnóstico e terapêutica, área funcional de terapia da fala, escalão 4, índice 145, do quadro do Hospital de D. Estefânia.
+[nome], técnica de 2.ª classe da carreira de técnico de diagnóstico e terapêutica, área funcional de terapia da fala, do quadro do Hospital de D. Estefânia - nomeada, precedendo concurso, técnica de 1.ª classe da carreira de técnico de diagnóstico e terapêutica, área funcional de terapia da fala, escalão 4, índice 145, do quadro do Hospital de D. Estefânia.
 
 A presente nomeação produz efeitos à data da aceitação da nomeação.
 

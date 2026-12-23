@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração n.º 37/2017
 
-Torna-se público que a Assembleia Municipal de Paredes, por deliberação tomada em sua sessão ordinária acontecida em 13 de fevereiro de 2017, deliberou declarar a Utilidade Pública e atribuir o caráter de Urgência com a consequente autorização de posse administrativa imediata à expropriação de uma parcela de terreno, delimitada e identificada na planta anexa, a qual se destina à implementação da obra de «Construção de Passeios na Avenida de S. Tomé, em Bitarães». A parcela a expropriar é propriedade de Maria Emília Murça Alves, António Carlos da Costa Alves e António Fernando de Oliveira, prédio inscrito na Matriz Predial Rústica da freguesia de Paredes sob o artigo 1841, com inscrição e descrição na Conservatória do Registo Predial de Paredes sob o n.º 670/19960731, sendo a área a expropriar de 51,50 m2 - cinquenta e um metros e cinquenta centímetros quadrados (expropriação parcial).
+Torna-se público que a Assembleia Municipal de Paredes, por deliberação tomada em sua sessão ordinária acontecida em 13 de fevereiro de 2017, deliberou declarar a Utilidade Pública e atribuir o caráter de Urgência com a consequente autorização de posse administrativa imediata à expropriação de uma parcela de terreno, delimitada e identificada na planta anexa, a qual se destina à implementação da obra de «Construção de Passeios na Avenida de S. Tomé, em Bitarães». A parcela a expropriar é propriedade de [nome], [nome], prédio inscrito na Matriz Predial Rústica da freguesia de Paredes sob o artigo [número], com inscrição e descrição na Conservatória do Registo Predial de Paredes sob o n.º 670/19960731, sendo a área a expropriar de 51,50 m2 - cinquenta e um metros e cinquenta centímetros quadrados (expropriação parcial).
 
 No que concerne à habilitação da autarquia para requerer a declaração de utilidade pública e urgência da expropriação, aquela é-lhe conferida designadamente pelo conteúdo da alínea vv) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, como também do teor dos n.os 2 e 3 do artigo 14.º, do n.º 1 do artigo 15.º e do n.º 1 do artigo 19.º do Código das Expropriações em vigor ([Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885) de 18 de setembro), bem como pelo teor do artigo 103.º, capitulo V da Lei 2110 de 19 de agosto de 1961, fundamentando-se finalmente nos restantes justificativos, de facto e de direito, integrantes do concernente processo administrativo - Processo 2/2017.
 

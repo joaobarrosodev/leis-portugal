@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2889734:por
 title: Portaria n.º 294/2013
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 3.ª classe, à técnica de informática Graça Maria Olinda dos Santos Amorim
+summary: Concessão da medalha da defesa nacional, de 3.ª classe, à técnica de informática [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 294/2013
 
-Louvo a Técnica de Informática Graça Maria Olinda dos Santos Amorim, pela forma zelosa, competente e dedicada como desempenhou as suas funções no meu Gabinete, no período compreendido entre 21 de junho de 2011 e 1 de maio de 2013.
+Louvo a Técnica de Informática [nome], pela forma zelosa, competente e dedicada como desempenhou as suas funções no meu Gabinete, no período compreendido entre 21 de junho de 2011 e 1 de maio de 2013.
 
 Revelando uma participação ativa e proficiente no desempenho das funções de técnica especialista, elemento de ligação operacional do Gabinete do Ministro da Defesa Nacional com o Centro de Gestão da Rede Informática do Governo, demonstrou sempre elevadas capacidades técnicas e espírito de bem servir.
 
@@ -94,9 +96,9 @@ Profissional generosa e empenhada atuou permanentemente com alto sentido de miss
 
 Sempre bem disposta, contribuiu constantemente para um profícuo ambiente de trabalho, granjeando estima e consideração de todos os que com ela privaram.
 
-Pelas razões expostas, é de inteira justiça reconhecer publicamente o desempenho da Técnica de Informática Graça Amorim que com elevada competência técnico-profissional e relevantes qualidades pessoais contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, é de inteira justiça reconhecer publicamente o desempenho da Técnica de Informática [nome] que com elevada competência técnico-profissional e relevantes qualidades pessoais contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, 26.º e alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 3.ª classe, à Técnica de Informática Graça Maria Olinda dos Santos Amorim.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, 26.º e alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 3.ª classe, à Técnica de Informática [nome].
 
 29 de abril de 2013. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,19 +126,19 @@ f) Seis exemplares do curriculum vitae detalhado e quaisquer documentos que prov
 
 5 - O júri do concurso, nomeado por meu despacho de 12 de Fevereiro de 2001, terá a seguinte composição:
 
-Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Presidente - Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais:
 
-Prof. Doutor Alberto Vaz Cunha Simões da Silva, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Prof. Doutor Júlio Martins Montalvão e Silva, professor catedrático do Instituto Superior Técnico.
+Prof. [nome], professor catedrático do Instituto Superior Técnico.
 
-Prof. Doutor Fernando António Pina da Silva, professor associado do Instituto Superior Técnico.
+Prof. [nome], professor associado do Instituto Superior Técnico.
 
-Prof. Doutor João Manuel Candeias Travassos, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Prof. [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-O presidente será substituído nos seus impedimentos pelo Prof. Doutor Alberto Vaz Cunha Simões da Silva.
+O presidente será substituído nos seus impedimentos pelo Prof. [nome].
 
 6 - O concurso é válido apenas para o preenchimento do lugar em referência.
 

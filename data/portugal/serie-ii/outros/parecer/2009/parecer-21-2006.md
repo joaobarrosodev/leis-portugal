@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,9 +238,9 @@ Assim, «o acto de nomeação como escrivão auxiliar definitivo, ao ser proferi
 
 III
 
-1 - O progresso na carreira profissional é, segundo Gomes Canotilho e Vital Moreira (4), um dos "níveis de realização" em que se desdobra a "liberdade de escolha da profissão", consagrada, como direito fundamental, no artigo 47.º da Constituição, e que não consiste apenas, conforme referem, «em poder escolher livremente a profissão desejada». Também o âmbito normativo-constitucional do n.º 2 do mesmo preceito, embora expressamente referente ao direito de acesso à função pública, abrange, segundo os mesmos Autores, o direito às promoções dentro da carreira.
+1 - O progresso na carreira profissional é, segundo [nome] (4), um dos "níveis de realização" em que se desdobra a "liberdade de escolha da profissão", consagrada, como direito fundamental, no artigo 47.º da Constituição, e que não consiste apenas, conforme referem, «em poder escolher livremente a profissão desejada». Também o âmbito normativo-constitucional do n.º 2 do mesmo preceito, embora expressamente referente ao direito de acesso à função pública, abrange, segundo os mesmos Autores, o direito às promoções dentro da carreira.
 
-Contudo, o "direito à carreira" não é necessariamente, como têm evidenciado diversos Autores, um "direito à promoção", esclarecendo Veiga e Moura (5), que «o nosso ordenamento jurídico não assegura a nenhum funcionário ou agente o direito de aceder à categoria superior da respectiva carreira, pelo que não há um direito à promoção mas apenas uma expectativa jurídica em ser promovido»; mas, ao não automatismo da promoção, contrapõe-se «a faculdade garantida por lei ao funcionário que integre um quadro de progredir em vantagens profissionais, segundo a sua capacidade e o seu tempo de serviço» (6).
+Contudo, o "direito à carreira" não é necessariamente, como têm evidenciado diversos Autores, um "direito à promoção", esclarecendo [nome] (5), que «o nosso ordenamento jurídico não assegura a nenhum funcionário ou agente o direito de aceder à categoria superior da respectiva carreira, pelo que não há um direito à promoção mas apenas uma expectativa jurídica em ser promovido»; mas, ao não automatismo da promoção, contrapõe-se «a faculdade garantida por lei ao funcionário que integre um quadro de progredir em vantagens profissionais, segundo a sua capacidade e o seu tempo de serviço» (6).
 
 2 - Exposta esta "ideia chave" e, num primeiro enquadramento da matéria que constitui objecto deste parecer, convém conhecer, desde já, as linhas gerais e o conteúdo dos principais conceitos operatórios que, no âmbito do funcionalismo público, enformam, ainda, o regime de organização e estruturação dos respectivos quadros de pessoal. Isto sem prejuízo das especialidades decorrentes do Estatuto dos Funcionários de Justiça de que, mais adiante, daremos conta.
 
@@ -452,7 +454,7 @@ Refira-se ainda que esse diploma previa já que a progressão, em qualquer das e
 
 Pode, pois, afirmar-se, que a diferenciação remuneratória estabelecida para os funcionários provisórios a que alude este parecer não corresponde à criação de uma nova categoria, pelo que, dentro da mesma categoria existe um grupo de funcionários que, em virtude da natureza provisória da sua nomeação, e pelo período de tempo em que esta se mantiver, auferem segundo um índice remuneratório inferior aos demais funcionários da mesma categoria, com nomeação definitiva.
 
-Também a menção aos estagiários, feita em coluna própria do mesmo mapa II, anexo ao EFJ, não corresponde a qualquer categoria (ou cargo (18)), já que respeita aos candidatos em procedimento de admissão que, em determinada fase de estágio ou formação nas secretarias dos tribunais, têm direito a auferir uma bolsa, cujo valor corresponde ao índice aí fixado. Não obstante a sua inclusão numa coluna intitulada "categoria/cargo", os estagiários não ocupam ainda qualquer lugar nos quadros, nem são detentores de uma categoria, encontrando-se numa fase de aprendizagem, no âmbito de um procedimento faseado, que poderá culminar ou não com o provimento numa categoria de ingresso. Como refere João Alfaia (19), o estagiário é «um candidato a funcionário ou agente».
+Também a menção aos estagiários, feita em coluna própria do mesmo mapa II, anexo ao EFJ, não corresponde a qualquer categoria (ou cargo (18)), já que respeita aos candidatos em procedimento de admissão que, em determinada fase de estágio ou formação nas secretarias dos tribunais, têm direito a auferir uma bolsa, cujo valor corresponde ao índice aí fixado. Não obstante a sua inclusão numa coluna intitulada "categoria/cargo", os estagiários não ocupam ainda qualquer lugar nos quadros, nem são detentores de uma categoria, encontrando-se numa fase de aprendizagem, no âmbito de um procedimento faseado, que poderá culminar ou não com o provimento numa categoria de ingresso. Como refere [nome] (19), o estagiário é «um candidato a funcionário ou agente».
 
 A terminologia adoptada no referido mapa, quer no que respeita a "categorias/cargos", quer - como veremos, adiante, neste parecer - no que respeita a "índices/escalões", revela-se, nalguns casos, algo imprecisa, mas não tem a virtualidade de alterar, por si, as normas que criam e estabelecem a denominação das categorias que integram as respectivas carreiras, nem as normas que estabelecem o modo de progressão nessas mesmas categorias. De facto, as normas remuneratórias pressupõem e devem conformar-se com as normas que definem e caracterizam as categorias.
 
@@ -486,11 +488,11 @@ b) A nomeação após frequência de estágio de duração igual ou superior a u
 
 10 - Sem prejuízo do regime de estágio, o funcionário que durante o período probatório não revelar aptidão para o desempenho de funções pode ser exonerado a todo o tempo, por despacho da entidade que o tiver nomeado (22).»
 
-Segundo Paulo Veiga e Moura (23), «A especificidade e a responsabilidade das tarefas públicas justificam que quem ingresse na função pública seja submetido a um período probatório, destinado a assegurar a sua aptidão e idoneidade para o desempenho de tais tarefas». O mesmo Autor esclarece que, em caso de exoneração, o respectivo despacho deve ser fundamentado, explicitando quais e de que forma as funções foram deficientemente executadas e os termos em que o deviam ter sido.
+Segundo [nome] (23), «A especificidade e a responsabilidade das tarefas públicas justificam que quem ingresse na função pública seja submetido a um período probatório, destinado a assegurar a sua aptidão e idoneidade para o desempenho de tais tarefas». O mesmo Autor esclarece que, em caso de exoneração, o respectivo despacho deve ser fundamentado, explicitando quais e de que forma as funções foram deficientemente executadas e os termos em que o deviam ter sido.
 
 2 - O provimento provisório e os agentes provisórios eram figuras já previstas no Código Administrativo (artigos 469.º e 480.º) e no Estatuto do Funcionalismo Ultramarino (artigo 27.º) e constituía o modo normal de nomeação para lugares de ingresso de quem ainda não detivesse a qualidade de funcionário.
 
-Conforme esclarece Marcello Caetano (24), estes agentes «ocupam desde o início um lugar do quadro e, gozando de todos os direitos do funcionário, integram-se na hierarquia em cujos postos pode ser promovido». Ainda segundo o mesmo Autor, distinguem-se dos estagiários, enquanto «indivíduos admitidos nos serviços administrativos em regime de estágio, isto é, de aprendizagem profissional» e cujo tirocínio «tem curta duração e deve ser anterior ao ingresso nos quadros».
+Conforme esclarece [nome] (24), estes agentes «ocupam desde o início um lugar do quadro e, gozando de todos os direitos do funcionário, integram-se na hierarquia em cujos postos pode ser promovido». Ainda segundo o mesmo Autor, distinguem-se dos estagiários, enquanto «indivíduos admitidos nos serviços administrativos em regime de estágio, isto é, de aprendizagem profissional» e cujo tirocínio «tem curta duração e deve ser anterior ao ingresso nos quadros».
 
 Sendo a nomeação o acto administrativo que designa um indivíduo para preencher um lugar do quadro, pode ser definitiva ou, como refere o mesmo Autor, «ficar sujeita a confirmação, dependente da verificação de certos factos ou do decurso de certo prazo, e então é provisória» (25).
 
@@ -536,7 +538,7 @@ Face ao exposto, extraem-se as seguintes conclusões:
 
 3.ª Consequentemente, o tempo de serviço prestado no período probatório a que alude a 1.ª conclusão, com exercício das funções próprias da categoria em que o funcionário está investido, integra o módulo de tempo necessário para a progressão nessa categoria, pelo que, decorridos três anos, o funcionário está em condições de ascender ao escalão seguinte.
 
-Este parecer foi votado na sessão do conselho consultivo da Procuradoria-Geral da República, de 19 de Junho de 2008. - Fernando José Matos Pinto Monteiro - Maria de Fátima da Graça Carvalho (relatora) - José Luís Paquim Pereira Coutinho - Fernando Bento - Maria Manuela Flores Ferreira - José David Pimentel Marcos - Alberto Esteves Remédio - Maria Helena Borges Gouveia Amaral.
+Este parecer foi votado na sessão do conselho consultivo da Procuradoria-Geral da República, de 19 de Junho de 2008. - [nome] - [nome] (relatora) - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Este parecer foi homologado por despacho de SS. Ex.ª o Secretário de Estado Adjunto e da Justiça, de 6 de Março de 2009.
 
@@ -554,19 +556,19 @@ Está conforme.
 
 (5) Função Pública - Regime Jurídico, Direitos e Deveres dos Funcionários e Agentes, Coimbra Editora, 2.ª edição, 2001, I volume, página 423. No mesmo sentido, cf. parecer n.º 99/98, de 25 de Fevereiro, deste Conselho.
 
-(6) Marcello Caetano, Manual de Direito Administrativo, Almedina, Coimbra, 1980, volume II, página 785 e seguintes.
+(6) [nome], Manual de Direito Administrativo, Almedina, Coimbra, 1980, volume II, página 785 e seguintes.
 
 (7) Publicado no Diário da República, 2.ª série, de 17 de Dezembro de 2003. Cf. também, entre outros, os pareceres n.º 60/93, de 22 de Outubro de 1993, publicado no Diário da República, 2.ª série, de 28 de Junho de 1995; n.º 104/2005, de 18 de Janeiro de 2007; n.º 14/99, de 16 de Junho de 2000, publicado no Diário da República, 2.ª série, de 2 de Fevereiro de 2001; e n.º 331/2000, de 16 de Fevereiro de 2004, publicado no Diário da República, 2.ª série, de 3 de Março de 2005.
 
 (X1) Não obstante a publicação do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, que veio estabelecer novas regras sobre o regime geral de estruturação das carreiras na função pública, o artigo 36.º, alínea b), manteve em vigor os preceitos (artigos 1.º a 14.º) deste [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), relativos às definições, conceitos e noções estruturantes.
 
-(X2) Sobre os sistemas de carreira e de emprego, vide Ana Fernanda Neves, Relação Jurídica de Emprego Público, Coimbra Editora, 1999, págs. 67 a 73.
+(X2) Sobre os sistemas de carreira e de emprego, vide [nome], Relação Jurídica de Emprego Público, Coimbra Editora, 1999, págs. 67 a 73.
 
-(X3) Sobre estes conceitos estruturantes, vide Marcello Caetano, Manual de Direito Administrativo, Volume II, Livraria Almedina, Coimbra, 1980, págs. 649 a 653; João Alfaia, Conceitos Fundamentais do Regime Jurídico do Funcionalismo Público, I Volume, Livraria Almedina, Coimbra, 1985, pág. 51 e segs. e Paulo Veiga e Moura, Função Pública - Regime Jurídico, Direitos e Deveres dos Funcionários e Agentes, 1.º Volume, Coimbra Editora, 2.ª edição, 2001, págs. 68 e 69. Estes conceitos têm sido apreciados, com alguma frequência, pelo Conselho Consultivo, como sucedeu, nomeadamente, nos Pareceres n.º 13/94, publicado no Diário da República, 2.ª série, de 18.01.1996, n.º 13/94 complementar, n.º 55/95, publicado no Diário da República, 2.ª série, de 29.08.1996, e n.º 99/98, de 25 de Fevereiro de 1999.
+(X3) Sobre estes conceitos estruturantes, vide [nome], Manual de Direito Administrativo, Volume II, Livraria Almedina, Coimbra, 1980, págs. 649 a 653; [nome], Conceitos Fundamentais do Regime Jurídico do Funcionalismo Público, I Volume, Livraria Almedina, Coimbra, 1985, pág. 51 e segs. e [nome], Função Pública - Regime Jurídico, Direitos e Deveres dos Funcionários e Agentes, 1.º Volume, Coimbra Editora, 2.ª edição, 2001, págs. 68 e 69. Estes conceitos têm sido apreciados, com alguma frequência, pelo Conselho Consultivo, como sucedeu, nomeadamente, nos Pareceres n.º 13/94, publicado no Diário da República, 2.ª série, de 18.01.1996, n.º 13/94 complementar, n.º 55/95, publicado no Diário da República, 2.ª série, de 29.08.1996, e n.º 99/98, de 25 de Fevereiro de 1999.
 
 (X4) Citado Parecer n.º 99/98, de 25 de Fevereiro de 1999.
 
-(X5) Paulo Veiga e Moura, ob. cit., pág. 423.
+(X5) [nome], ob. cit., pág. 423.
 
 (8) Alterado pelas Leis n.º 30-C/92, de 28 de Dezembro; n.º 25/98, de 26 de Maio; n.º 10/2004, de 22 de Março; n.º 23/2004, de 22 de Junho; e n.º 57/2004, de 4 de Março. A [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, determina a revogação deste diploma na data da entrada em vigor do Regime do Contrato de Trabalho em Funções Públicas.
 
@@ -590,7 +592,7 @@ Existe ainda um regime especial de ingresso para os funcionários da Direcção-
 
 (17) Alterado pelo [Decreto-Lei n.º 223/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-1998-424692), de 17 de Julho. Revogado (excepto artigo 7.º) pelo [Decreto-Lei n.º 343/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653), de 26 de Agosto.
 
-(18) Segundo João Alfaia (obra citada, volume I, página 44), cargo «é o conjunto abstracto de funções que incumbe ao titular do lugar exercer». Já lugar «é o emprego ou posição jurídica que um funcionário ou agente ocupa numa pessoa colectiva de direito público». Trata-se, pois, conforme evidencia o Autor, de conceitos distintos, se bem que "estreitamente ligados".
+(18) Segundo [nome] (obra citada, volume I, página 44), cargo «é o conjunto abstracto de funções que incumbe ao titular do lugar exercer». Já lugar «é o emprego ou posição jurídica que um funcionário ou agente ocupa numa pessoa colectiva de direito público». Trata-se, pois, conforme evidencia o Autor, de conceitos distintos, se bem que "estreitamente ligados".
 
 (19) Obra citada, volume I, página 146.
 

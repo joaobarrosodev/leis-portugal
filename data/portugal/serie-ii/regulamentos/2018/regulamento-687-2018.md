@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ O presente regulamento tem por objeto a definição das regras de utilização e
 
 ###### Artigo 2.º — Localização e número de lugares
 
-1 - O parque fica situado na Av. Tenente Coronel Melo Antunes, 320, em Cascais, conforme Anexo I ao presente regulamento.
+1 - O parque fica situado na Av. [morada], em Cascais, conforme Anexo I ao presente regulamento.
 
 2 - O Parque dispõe de 362 (trezentos e sessenta e dois) lugares devidamente assinalados, dos quais 03 (três) lugares reservados a pessoas portadoras de deficiência, situados à saída pedonal poente e outros 10 (dez) lugares à REFER Património - Administração e Gestão Imobiliária, S. A., e/ou a outras entidades por esta indicadas.
 

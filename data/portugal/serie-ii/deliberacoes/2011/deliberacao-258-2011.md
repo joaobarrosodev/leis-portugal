@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2629542:por
 title: Deliberação n.º 258/2011
 short_title: null
-summary: Horário a tempo parcial da Dr.ª Mónica Dinis
+summary: Horário a tempo parcial da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 13/01/2011:
 
-Mónica Ribeiro dos Santos Alves Dinis, Assistente Hospitalar de Radiologia, em Regime de Contrato Funções Públicas deste Hospital - autorizado horário a tempo parcial, ao abrigo do artigo 55.º da lei n.º 7/2009 de 12/2, por um período de um ano com início em 8 de Fevereiro de 2011.
+[nome], Assistente Hospitalar de Radiologia, em Regime de Contrato Funções Públicas deste Hospital - autorizado horário a tempo parcial, ao abrigo do artigo 55.º da lei n.º 7/2009 de 12/2, por um período de um ano com início em 8 de Fevereiro de 2011.
 
-17 de Janeiro de 2011. - A Técnica Superior, Jacinta Charneca.
+17 de Janeiro de 2011. - A Técnica Superior, [nome].
 
 204233476

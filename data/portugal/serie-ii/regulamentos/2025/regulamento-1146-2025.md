@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ A componente de integração da atividade da pastorícia assume-se como um servi
 
 A fixação da população nas aldeias assume um papel primordial, de forma a manter a coesão territorial, a humanização das paisagens, as atividades da economia rural associadas à autenticidade do destino turístico como forma de potenciar economicamente os recursos e os produtos endógenos.
 
-O nível de pastorícia influência a paisagem natural e cultural que caracteriza os Sítios da Rede NATURA 2000 da Freita e Arada, Montemuro e do Rio Paiva bem como da área classificada, ao abrigo de compromissos internacionais, do território Arouca Geoparque Mundial da UNESCO.
+O nível de pastorícia influência a paisagem natural e cultural que caracteriza os Sítios da Rede NATURA 2000 da Freita e Arada, [nome] bem como da área classificada, ao abrigo de compromissos internacionais, do território Arouca Geoparque Mundial da UNESCO.
 
 Neste contexto, a concessão de apoio financeiro aos produtores pecuários, com o propósito de apoiar a sua fixação e rejuvenescimento e dinamizar a atividade económica local contribuindo para o equilíbrio dos ecossistemas, configura um meio idóneo para permitir o incremento das condições de produtividade, quer em qualidade, quer em quantidade, na medida em que os custos de exploração são atenuados, encontrando-se tal medida plenamente justificada no âmbito das atribuições autárquicas.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2501067:por
 title: Deliberação n.º 1076/2007
 short_title: null
-summary: Transferência de quadro de pessoal de Filipa Maria Magalhães Gonçalves
+summary: Transferência de quadro de pessoal de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1076/2007
 
-Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 4 de Janeiro de 2007 e do conselho directivo da Administração Regional de Saúde do Centro, I. P., de 12 de Fevereiro de 2007, é transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Filipa Maria Magalhães Gonçalves, assistente administrativa do quadro de pessoal da Administração Regional de Saúde do Centro/Sub-Região de Saúde de Coimbra, com efeitos a 1 de Abril de 2007, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 4 de Janeiro de 2007 e do conselho directivo da Administração Regional de Saúde do Centro, I. P., de 12 de Fevereiro de 2007, é transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., [nome], assistente administrativa do quadro de pessoal da Administração Regional de Saúde do Centro/Sub-Região de Saúde de Coimbra, com efeitos a 1 de Abril de 2007, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Março de 2007. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

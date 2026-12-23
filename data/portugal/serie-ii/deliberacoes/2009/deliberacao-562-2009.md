@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 562/2009
 
-Por despacho do Conselho de Administração do Centro Hospitalar de Coimbra, E.P.E., de 22.12.2008, no uso da competência delegada (Isento de Fiscalização Prévia do Tribunal de Contas), foi autorizado a acumular funções públicas na Escola Superior de Enfermagem de Coimbra, Nelson Grilo Pinão, Enfermeiro Graduado (Nível 1) do quadro de pessoal do Centro Hospitalar de Coimbra, E.P.E.
+Por despacho do Conselho de Administração do Centro Hospitalar de Coimbra, E.P.E., de 22.12.2008, no uso da competência delegada (Isento de Fiscalização Prévia do Tribunal de Contas), foi autorizado a acumular funções públicas na Escola Superior de Enfermagem de Coimbra, [nome], Enfermeiro Graduado (Nível 1) do quadro de pessoal do Centro Hospitalar de Coimbra, E.P.E.
 
 16 de Fevereiro de 2009. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Teixeira.

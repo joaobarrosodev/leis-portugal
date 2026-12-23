@@ -4,7 +4,7 @@ id: pt:dre:3676279:por
 title: Declaração de Rectificação n.º 754/2011
 short_title: null
 summary: Rectifica o despacho de nomeação do júri da equivalência ao grau de doutor em Patologia e Genética Molecular, do
-  Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto, requerida pela licenciada Rozany Mucha Dufloth
+  Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto, requerida pela licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 754/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 75, de 15 de Abril de 2011, a p. 17 394 (despacho n.º 6435/2011), o despacho de nomeação do júri da equivalência ao grau de doutor em Patologia e Genética Molecular, do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto, requerida pela licenciada Rozany Mucha Dufloth, rectifica-se que onde se lê «Doutor Manuel António Rodrigues Teixeira, Professor Catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto.» deve ler-se «Doutor Manuel António Rodrigues Teixeira, professor catedrático convidado do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.»
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 75, de 15 de Abril de 2011, a p. 17 394 (despacho n.º 6435/2011), o despacho de nomeação do júri da equivalência ao grau de doutor em Patologia e Genética Molecular, do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto, requerida pela licenciada [nome], rectifica-se que onde se lê «Doutor [nome], Professor Catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto.» deve ler-se «Doutor [nome], professor catedrático convidado do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.»
 
 18 de Abril de 2011. - O Reitor, Prof. Doutor José Carlos Diogo Marques dos Santos.
 

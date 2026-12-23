@@ -4,8 +4,8 @@ id: pt:dre:581653:por
 title: Decreto n.º 25682
 short_title: null
 summary: Autoriza a Junta de Freguesia de S. João de Negrilhos, concelho de Aljustrel, a aceitar e administrar o legado deixado
-  por Manuel da Silva Figueiredo, para instituïção de um prémio de 40$00 e outro de 20$00, anuais, destinados aos primeiros
-  e segundos alunos mais classificados em cada uma das três escolas do ensino primário da referida freguesia
+  por [nome], para instituïção de um prémio de 40$00 e outro de 20$00, anuais, destinados aos primeiros e segundos alunos
+  mais classificados em cada uma das três escolas do ensino primário da referida freguesia
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

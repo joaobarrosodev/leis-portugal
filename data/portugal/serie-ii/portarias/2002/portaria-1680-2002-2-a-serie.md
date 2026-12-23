@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Portaria n.º 1680/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, interino, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante os seguintes cadetes da classe de técnicos superiores navais em regime de contrato:
 
-9101702, Ana Marta Ribeiro da Costa Mateus.
+[número], [nome].
 
-9101202, João Alexandre Horta Raposo.
+[número], [nome].
 
-9101602, Cristina Isabel Mendes da Costa.
+[número], [nome].
 
-9101102, João Nuno Esteves Pina.
+[número], [nome].
 
-9101502, Nuno Miguel Pereira de Morais.
+[número], [nome].
 
-9101402, Jorge Manuel Vieira Cavaco.
+[número], [nome].
 
 Estes oficiais concluíram com aproveitamento a instrução militar, a contar de 18 de Outubro de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9100902, aspirante da classe de técnicos superiores navais em regime de contrato Ana Isabel Marques Gouveia.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], aspirante da classe de técnicos superiores navais em regime de contrato [nome].
 
 6 de Novembro de 2002. - O Chefe do Estado-Maior da Armada, interino, Francisco António Torres Vidal Abreu, vice-almirante.

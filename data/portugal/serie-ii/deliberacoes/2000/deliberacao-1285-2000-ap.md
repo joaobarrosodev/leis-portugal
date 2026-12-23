@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1285/2000 - AP. - Por deliberação do conselho de administração de 8 de Junho de 2000:
 
-Maria José Esteves Pereira Mendes, enfermeira do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais a partir de 27 de Março de 2000, pelo período de um ano.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais a partir de 27 de Março de 2000, pelo período de um ano.
 
 28 de Junho de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

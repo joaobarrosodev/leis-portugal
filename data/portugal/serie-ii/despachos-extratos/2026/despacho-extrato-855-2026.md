@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 356/2025
 
 | Nome | Data de Nascimento |
 | --- | --- |
-| Dalete Nunes Santos Oliveira Leite | 29/11/1986 |
-| Sílvia Regina Barreto Pessoa de Souza Leão | 13/08/1983 |
-| Leandro Queiroz Machado | 16/12/1991 |
-| Gilberto Agostinho de Andrade | 15/05/1994 |
-| Natalia da Rocha Andrade | 04/12/1986 |
-| Hugo António Monteiro de Oliveira | 23/03/1985 |
-| Andreza Cristine Viana Silva Monteiro | 16/11/1987 |
-| Raquel Santos Pereira Chaves | 08/02/1982 |
-| Fernanda Rodrigues de Oliveira | 14/08/1996 |
-| Erivelto Tagliari | 24/10/1975 |
-| Watila Pinto Pereira | 07/06/1987 |
-| Cleidiana da Silva Costa | 02/10/1976 |
-| Abelardo Paz | 18/02/1972 |
-| Davi do Espírito Santo Souza | 07/07/1988 |
-| Tatiane Correa Belisario | 13/02/1990 |
-| Geovane Martin Belisário | 15/10/1984 |
-| Gilmar Alencar Teodoro | 29/09/1982 |
-| Leandra de Moura Rocha | 18/08/1993 |
-| Bruno Amaral Nunes | 07/07/1991 |
-| Fabio Gomides Ramunno | 22/06/1980 |
-| Alessandra de Lima Teixeira Ramunno | 14/02/1987 |
-| Simone Ferreira da Silva | 20/11/1977 |
-| Izabella Felix da Silva | 07/04/1991 |
-| José Newton Torres | 10/08/1954 |
-| Amim Tavares dos Reis | 10/05/1988 |
-| Karla Izabela Sena E Silva | 17/02/1996 |
-| Maria Angélica Araújo | 04/07/1990 |
-| Eudilene dos Santos Rodrigues | 25/12/1982 |
-| Flávia Micaela da Rocha | 24/03/1994 |
-| Aparecido Brandão da Silva | 24/07/1978 |
-| Ana Lúcia Almeida | 28/03/1970 |
-| Adrya Millena Vasconcelos Xavier | 13/01/1998 |
-| Lucas do Carmo Lima | 23/12/1985 |
-| Priscilla Viturino Santos Rolim Costa | 01/09/1983 |
-| Flávio Santos Costa | 12/08/1978 |
-| Diorgenes Silva Lourenço | 08/06/1982 |
-| Edilza Feliciano da Silva | 04/11/1965 |
-| Patrick Alves Nascimento | 20/01/2000 |
-| Marília Gorgulho Silva Reis | 01/10/1990 |
-| Juarez Reinaldo Leal | 24/01/1973 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 13 de janeiro de 2026. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

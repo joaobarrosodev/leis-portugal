@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1727
 title: Autorização da CNPD n.º 482/2008
 short_title: null
-summary: Prof Doutor José António Delgado Alves — Ensaio Clínico
+summary: Prof Doutor [nome] — Ensaio Clínico
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Prof Doutor José António Delgado Alves'
+- 'Entidade: Prof Doutor [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 5232/2007
 AUTORIZAÇÃO N.º 482/08
-O Prof. Doutor José António Delgado Alves notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão do ensaio clínico com medicamentos de uso humano para avaliar a sua eficácia em doentes com dislipidémia (Protocolo FCM 01 -
+O [nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão do ensaio clínico com medicamentos de uso humano para avaliar a sua eficácia em doentes com dislipidémia (Protocolo FCM 01 -
 FARMOI).
 Trata-se de «...um estudo exploratório, cruzado, aleatorizado, em dupla ocultação, controlado com placebo...» que tem como objectivo «...comparar o efeito do Niaspan com placebo na actividade de uma enzima (paraoxonase), marcadores de oxidação plasmáticos e anticorpos anti-HDL baixo e excesso de gorduras no sangue».
 Este estudo terá a duração de 31 semanas e cada doente será avaliado em 13 visitas.
@@ -102,7 +102,7 @@ No caso em apreço, a notificação enquadra-se no âmbito tipificado pela refer
 Deliberação.
 A informação tratada é recolhida de forma lícita (art.º 5.°, n.º1, al. a) da ei 67/98, para finalidades determinadas, explícitas e legítimas (cf. Al. b) do mesmo artigo) e a informação recolhida não é excessiva.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a) e 30.° da Lei n.°67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Prof. Doutor José António Delgado Alves
+Responsável pelo tratamento: [nome]
 Finalidade: gestão do ensaio clínico com medicamentos de uso humano para avaliar a sua eficácia em doentes com dislipidémia (Protocolo FCM 01 - FARM01).
 Categoria de Dados Pessoais tratados: Iniciais do doente e n.º específico do estudo, data de nascimento, sexo, dados de saúde e nome do investigador.
 Entidades a quem podem ser comunicados: não há
@@ -122,7 +122,7 @@ Lisboa) 25 de Março de 2008 tade
 Luís Barroso
 Ana Roque
 Quartafe
-Helena Delgado António
+Helena [nome]
 Eduardo Campos
 Vasco Almeida
 Luís Lingnau da Silveira (Presidente)

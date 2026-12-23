@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Manamá (Bahrein), dependente da CR de Riade;
 
 Argentina:
 
-Casa de Portugal Nossa Senhora de Fátima, em La Plata, Comodoro Rivadavia e Rosário, dependentes da CR de Buenos Aires;
+Casa de Portugal Nossa Senhora de Fátima, em La Plata, [nome], dependentes da [nome];
 
 Austrália:
 
@@ -120,7 +122,7 @@ Londrina, dependente da CR de Curitiba;
 
 Fortaleza, dependente da CR do Recife;
 
-Vitória, dependente da CR do Rio de Janeiro;
+[nome], dependente da CR do Rio de Janeiro;
 
 Canadá:
 
@@ -128,7 +130,7 @@ Cidade de Quebeque, dependente da CR de Montreal;
 
 Brantford, Cambridge, Chatam, Elliot, Lake, Hamilton, Kingston, Kitchener, Leamington, London, Oakville, Oshawa, Sault Ste. Marie, Simcoe, Strathroy, Sudbury, Thunder Bay, Windsor e Winnipeg, dependentes da CR de Toronto;
 
-Calgary, Castlegar, Edmonton, Kitimat, Osoyoos, Prince George e Vitória, dependentes da CR de Vancôver;
+Calgary, Castlegar, Edmonton, Kitimat, Osoyoos, [nome], dependentes da CR de Vancôver;
 
 Colômbia:
 
@@ -136,7 +138,7 @@ Guayaquil (Equador), dependente da CR de Bogotá;
 
 Espanha:
 
-Badajoz, Leão e Salamanca, dependentes da CR de Madrid;
+Badajoz, [nome], dependentes da CR de Madrid;
 
 Huelva, dependente da CR de Sevilha;
 
@@ -148,7 +150,7 @@ Filadélfia, dependente da CR de Newark;
 
 Waterbury, dependente da CR de Nova Iorque;
 
-Los Angeles, dependente da CR de São Francisco;
+[nome], dependente da CR de São Francisco;
 
 Moçambique:
 
@@ -160,7 +162,7 @@ Haia, dependente da CR de Roterdão;
 
 Reino Unido:
 
-Guernsey, Manchester e Saint Helier (Jersey), dependentes da CR de Londres;
+Guernsey, [nome] (Jersey), dependentes da CR de Londres;
 
 Suécia:
 
@@ -172,9 +174,9 @@ Sion, dependente da CR de Genebra;
 
 Venezuela:
 
-Barcelona (Puerto la Cruz), Ciudad Bolivar, Ciudad Guayana (Puerto Ordaz), Cumaná, El Tigre, La Guaira, Aruba e Curação (Antilhas Holandesas), dependentes da CR de Caracas;
+Barcelona (Puerto la Cruz), [nome], [nome] ([nome]), Cumaná, El Tigre, La Guaira, Aruba e Curação ([nome]), dependentes da CR de Caracas;
 
-Maracaibo, Maracay, Barinas, Puerto Fijo, Mérida, Barquísemeto e San Cristobal, dependentes da CR de Valência;
+Maracaibo, Maracay, Barinas, [nome], Mérida, [nome], dependentes da CR de Valência;
 
 República Democrática do Congo:
 

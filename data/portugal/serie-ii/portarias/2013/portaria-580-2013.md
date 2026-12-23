@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,8 +138,8 @@ Nestes termos, e em conformidade com o disposto no n.º 1 do artigo 22.º do [De
 
 4.º A presente portaria produz efeitos desde a data da sua assinatura.
 
-16 de agosto de 2013. - O Secretário de Estado Adjunto e do Orçamento (por delegação de S. Ex.ª a MEF, [Despacho n.º 9459/2013](https://diariodarepublica.pt/dr/detalhe/despacho/9459-2013-3095530), DR, 2.ª série, n.º 138, de 19/07/2013), Hélder Manuel Gomes dos Reis. -
+16 de agosto de 2013. - O Secretário de Estado Adjunto e do Orçamento (por delegação de S. Ex.ª a MEF, [Despacho n.º 9459/2013](https://diariodarepublica.pt/dr/detalhe/despacho/9459-2013-3095530), DR, 2.ª série, n.º 138, de 19/07/2013), [nome]. -
 
-O Secretário de Estado do Ensino e da Administração Escolar (por delegação de S. Ex.ª o MEC, [Despacho n.º 4654/2013](https://diariodarepublica.pt/dr/detalhe/despacho/4654-2013-1148201), DR, 2.ª série, n.º 65, de 03/04/2013), João Casanova de Almeida.
+O Secretário de Estado do Ensino e da Administração Escolar (por delegação de S. Ex.ª o MEC, [Despacho n.º 4654/2013](https://diariodarepublica.pt/dr/detalhe/despacho/4654-2013-1148201), DR, 2.ª série, n.º 65, de 03/04/2013), [nome].
 
 207206127

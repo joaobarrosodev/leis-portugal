@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 808/2011
 
-Por ter saído com inexactidão o aviso n.º 9842/2011, publicado no Diário da República, 2.ª série, n.º 83, de 29 de Abril de 2011, rectifica-se que onde se lê «2.º Ana Margarida Pratas Vale Vaz - 12,20 Valores», deve ler-se «2.º Ana Margarida Pratas Vale Vaz - 17,20 valores».
+Por ter saído com inexactidão o aviso n.º 9842/2011, publicado no Diário da República, 2.ª série, n.º 83, de 29 de Abril de 2011, rectifica-se que onde se lê «2.º [nome] - 12,20 Valores», deve ler-se «2.º [nome] - 17,20 valores».
 
 2 de Maio de 2011. - O Vice-Presidente, Graciano Paulo.
 

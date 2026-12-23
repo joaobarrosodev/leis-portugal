@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:283727:por
 title: Decreto do Presidente da República n.º 28-O/83
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a José Luís Marcelino
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-A pena residual de 16 anos, 3 meses e 9 dias de prisão aplicada a José Luís Marcelino no processo n.º 3169/75 da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Setúbal é reduzida, por indulto, em 4 anos de prisão.
+A pena residual de 16 anos, 3 meses e 9 dias de prisão aplicada a [nome] no processo n.º [número] da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Setúbal é reduzida, por indulto, em 4 anos de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

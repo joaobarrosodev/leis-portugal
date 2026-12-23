@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16149-1928-604265
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16149-1928-604265
+  content_url: https://files.diariodarepublica.pt/1s/1928/11/26600/23542355.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:00:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8c7497cb3118f5946b83ee6ca58809eadb3042baabc7603081c2ab3f8c65707
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:00:41Z'
+  checked_at: '2026-12-23T14:48:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16149
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/26600/23542355.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/26600/23542355.pdf)
+
+Atendendo às representações feitas ao Govêrno;
+
+“Considerando que são dignas de protecção, por parte Tor To NET DT do Estado, todas as iniciativas que tendam a valorizar as nossas riquezas;
+
+Considerando que a existência no País de águas com emanações de rádio em dissolação, eminentemente próprias para usos terapêuticos, pode, pelo aumento da sua exportação, contribuir para o equilíbrio da balança econômica ;
+
+Considerando que ao desenvolvimento das emprêsas exportadoras sobremodo interessa a estabilidade dos direitos que oneram a saída, dos produtos ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hoi por bem decretar, para valer como lei, o seguinte: Artigo 1.º Às emprêsas actualmente existentes e às que no País se constituírem, no prazo dé dois anos, para a exploração e exportação de ágnas com emanações de rádio em dissolução é garantida, por um período de quinze anos, a contar da data da publicação do presente decreto, a manutenção dos actuais direitos que incidem sôbre a exportação daquelas águas.
+
+8 único. No caso de os direitos de que trata Gste artigo virem a ser aumentados, terão aquelas emprêsas direito a ser reembolsadas das importâncias que a mais forem obrigadas a pagar.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com. fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do-Govêrno da República, 17 de Novembro de 1928. — ANTÓNIO ÓSCAR DE Fragoso CarMoNA — José Vicente de Freitas — Mário de Figueiredo — António de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Aníbal de Mesquita Guimarães — José Bacelar Bebiano — Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo.
+
+ECDCLLODALDDDODDSODASSOSSDL

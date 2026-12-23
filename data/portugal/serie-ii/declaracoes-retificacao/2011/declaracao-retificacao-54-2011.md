@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 54/2011
 
-Por ter saído com inexactidão o aviso (extracto) n.º 27 510/2010, publicado no Diário da República, 2.ª série, n.º 251, de 29 de Dezembro de 2010, a pp. 63 038 e 63 039, referente à autorização da celebração de contrato por tempo indeterminado para o exercício de funções públicas com Eduarda Maria Oliveira Rodrigues, na carreira e categoria de assistente técnico do mapa de pessoal do Centro Distrital de Braga do Instituto da Segurança Social, I. P., rectifica-se que onde se lê «com efeitos ao 4º dia útil seguinte ao da publicação no Diário da República.» deve ler-se «com efeitos a 31 de Dezembro de 2010.».
+Por ter saído com inexactidão o aviso (extracto) n.º 27 510/2010, publicado no Diário da República, 2.ª série, n.º 251, de 29 de Dezembro de 2010, a pp. 63 038 e 63 039, referente à autorização da celebração de contrato por tempo indeterminado para o exercício de funções públicas com [nome], na carreira e categoria de assistente técnico do mapa de pessoal do Centro Distrital de Braga do Instituto da Segurança Social, I. P., rectifica-se que onde se lê «com efeitos ao 4º dia útil seguinte ao da publicação no Diário da República.» deve ler-se «com efeitos a 31 de Dezembro de 2010.».
 
 29 de Dezembro de 2010. - A Directora da Unidade de Gestão Administrativa de Recursos Humanos do Departamento de Recursos Humanos, Lurdes Lourenço.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Edital n.º 1701/2004 (2.ª série)
 
-Edital n.º 1701/2004 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, conjugado com os Decretos-Leis n.os [166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, e [204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, torna-se público que, por despacho de 19 de Julho de 2004 da presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, sob proposta do conselho científico, se encontra aberto, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, concurso documental interno geral para o provimento de uma vaga de professor-adjunto da carreira de pessoal docente do ensino superior politécnico existente no quadro de pessoal da Escola, aprovado pela [Portaria n.º 472/99](https://diariodarepublica.pt/dr/detalhe/portaria/472-1999-392586), de 29 de Junho, na área científica de Enfermagem ao Adulto e Idoso.
+Edital n.º 1701/2004 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, conjugado com os Decretos-Leis n.os [166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, e [204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, torna-se público que, por despacho de 19 de Julho de 2004 da presidente do conselho directivo da Escola Superior de Enfermagem de [nome], sob proposta do conselho científico, se encontra aberto, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, concurso documental interno geral para o provimento de uma vaga de professor-adjunto da carreira de pessoal docente do ensino superior politécnico existente no quadro de pessoal da Escola, aprovado pela [Portaria n.º 472/99](https://diariodarepublica.pt/dr/detalhe/portaria/472-1999-392586), de 29 de Junho, na área científica de Enfermagem ao Adulto e Idoso.
 
 2 - O concurso é válido exclusivamente para o lugar posto a concurso, caducando com o respectivo provimento.
 
@@ -114,7 +116,7 @@ Edital n.º 1701/2004 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Le
 
 4 - Conteúdo funcional - o descrito no n.º 4 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-5 - Local de trabalho - Escola Superior de Enfermagem de Maria Fernanda Resende e noutros locais onde a Escola desenvolve as suas actividades.
+5 - Local de trabalho - Escola Superior de Enfermagem de [nome] e noutros locais onde a Escola desenvolve as suas actividades.
 
 6 - Vencimento e regalias sociais - de acordo com a tabela remuneratória da carreira docente do ensino superior politécnico e demais legislação aplicável aos direitos dos funcionários públicos.
 
@@ -136,7 +138,7 @@ Possuir o grau de mestre.
 
 8.1 - As candidaturas deverão ser formalizadas mediante requerimento segundo as regras estabelecidas no artigo 30.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho.
 
-8.2 - O requerimento a solicitar a admissão ao concurso é dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, entregue pessoalmente na Secção de Pessoal, Expediente Geral e Arquivo ou remetido pelo correio, em carta registada com aviso de recepção, para a referida Escola, sita na Avenida do Brasil, 53-B, 1700-063 Lisboa, dele constando os seguintes elementos:
+8.2 - O requerimento a solicitar a admissão ao concurso é dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de [nome], entregue pessoalmente na Secção de Pessoal, Expediente Geral e Arquivo ou remetido pelo correio, em carta registada com aviso de recepção, para a referida Escola, sita na Avenida do Brasil, 53-B, 1700-063 Lisboa, dele constando os seguintes elementos:
 
 a) Identificação completa (nome completo, filiação, naturalidade, estado civil, data de nascimento, número e data do bilhete de identidade e serviço emissor, número fiscal de contribuinte, residência e telefone);
 
@@ -184,29 +186,29 @@ f) Trabalhos realizados, apresentados e ou publicados;
 
 g) Frequência de acções de formação, duração, data e local, bem como outros elementos que permitam avaliar a sua relevância na área científica do concurso.
 
-8.4 - Aos candidatos que exercem funções na Escola Superior de Enfermagem de Maria Fernanda Resende é dispensada a apresentação dos documentos referidos nas alíneas a), c) e d) do n.º 8.3 desde que constem do seu processo individual.
+8.4 - Aos candidatos que exercem funções na Escola Superior de Enfermagem de [nome] é dispensada a apresentação dos documentos referidos nas alíneas a), c) e d) do n.º 8.3 desde que constem do seu processo individual.
 
 9 - O não cumprimento do preconizado no presente edital ou a entrega dos documentos fora de prazo implica a exclusão dos candidatos.
 
 10 - O júri reserva-se a possibilidade de solicitar informações complementares, ou realizar entrevista, se tal for considerado necessário.
 
-11 - A divulgação da lista de aprovação dos candidatos far-se-á por afixação no quadro de informação geral existente no rés-do-chão do edifício da Escola Superior de Enfermagem de Maria Fernanda Resende, sita na Avenida do Brasil, 53-B, 1700-063 Lisboa, após publicação do respectivo edital no Diário da República.
+11 - A divulgação da lista de aprovação dos candidatos far-se-á por afixação no quadro de informação geral existente no rés-do-chão do edifício da Escola Superior de Enfermagem de [nome], sita na Avenida do Brasil, 53-B, 1700-063 Lisboa, após publicação do respectivo edital no Diário da República.
 
-12 - O júri do concurso é constituído pelos seguintes docentes da Escola Superior de Enfermagem de Maria Fernanda Resende:
+12 - O júri do concurso é constituído pelos seguintes docentes da Escola Superior de Enfermagem de [nome]:
 
-Presidente - Professora-coordenadora Maria Margarida de Almeida Oliveira e Sousa Ribas de Matos.
+Presidente - Professora-coordenadora [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Maria de Lourdes Martins Saraiva da Silva Nunes.
+Professora-adjunta [nome].
 
-Professor-adjunto João Carlos Barreiros dos Santos.
+Professor-adjunto [nome].
 
 Vogais suplentes:
 
-Professor-adjunto Manuel António Esteves Pereira.
+Professor-adjunto [nome].
 
-Professora-adjunta Idalina Delfina Gomes.
+Professora-adjunta [nome].
 
 12.1 - O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

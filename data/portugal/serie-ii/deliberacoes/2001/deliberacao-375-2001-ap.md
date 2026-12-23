@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,20 +94,20 @@ validation:
 
 Deliberação n.º 375/2001 - AP. - Por deliberação do conselho de administração de 16 de Janeiro de 2001, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, foram nomeados definitivamente, precedendo concurso, na categoria de enfermeiro-chefe da carreira de enfermagem do quadro de pessoal do Hospital de Garcia de Orta, os enfermeiros a seguir identificados, com efeitos a partir do dia 22 de Janeiro de 2001:
 
-Emília da Conceição Nogueira de Almeida Pinheiro.
+[nome].
 
-Rosália Maria Gomes Marques.
+[nome].
 
-Rui Miguel Gonçalves Rosado.
+[nome].
 
-José Rodrigues Martins Saraiva.
+[nome].
 
-Maria Leonor Figueira Monteiro.
+[nome].
 
-Mário João Azul Cavaleiro.
+[nome].
 
-Maria Fernanda Valente Cardoso Dias Carvalho.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 
-22 de Janeiro de 2001. - A Técnica Superior, Elsa Mesquita.
+22 de Janeiro de 2001. - A Técnica Superior, [nome].

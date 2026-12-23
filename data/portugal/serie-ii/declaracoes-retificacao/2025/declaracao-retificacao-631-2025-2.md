@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,8 +97,8 @@ Onde se lê, no n.º 4, alínea b):
 
 deve ler-se:
 
-«Autorizar a condução de viaturas ligeiras da Marinha ao pessoal do MPCISN TESV que preste serviço nos respetivos departamentos marítimos e nos órgãos na sua dependência não pertencentes à carreira de motorista e possuidor de carta de condução, nos termos do artigo 50.º das Normas Relativas a Viaturas da Marinha, aprovadas pelo Despacho n.º 18/94, de 16 de fevereiro, do Almirante Chefe do Estado-Maior da Armada.»
+«Autorizar a condução de viaturas ligeiras da Marinha ao pessoal do [nome] que preste serviço nos respetivos departamentos marítimos e nos órgãos na sua dependência não pertencentes à carreira de motorista e possuidor de carta de condução, nos termos do artigo 50.º das Normas Relativas a Viaturas da Marinha, aprovadas pelo Despacho n.º 18/94, de 16 de fevereiro, do Almirante Chefe do Estado-Maior da Armada.»
 
-1 de julho de 2025. - O Chefe do Departamento Marítimo do Centro, Paulo Alexandre Rodrigues Vicente, Capitão-de-Mar-e-Guerra.
+1 de julho de 2025. - O Chefe do Departamento Marítimo do Centro, [nome], Capitão-de-Mar-e-Guerra.
 
 319255178

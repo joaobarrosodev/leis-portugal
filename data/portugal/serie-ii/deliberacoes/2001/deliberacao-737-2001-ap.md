@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 737/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 9 de Março de 2001:
 
-José Amadeu Martins Marques e Ana Paula Ribeiro Cruz, técnicos de 2.ª classe de radiologia, do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeados, precedendo concurso público, técnicos de 1.ª classe de radiologia, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Março de 2001, cessando nesta data a categoria anterior. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnicos de 2.ª classe de radiologia, do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeados, precedendo concurso público, técnicos de 1.ª classe de radiologia, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Março de 2001, cessando nesta data a categoria anterior. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 13 de Março de 2001. - O Administrador-Delegado, José Manuel Lopes Martins.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2248098:por
 title: Portaria n.º 625/2012
 short_title: null
-summary: Concessão de louvor e medalha da defesa nacional, de 3.ª classe, ao sargento-mor Vítor Miguel Marques Alves
+summary: Concessão de louvor e medalha da defesa nacional, de 3.ª classe, ao sargento-mor [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 625/2012
 
-Louvo o sargento-mor, NIM 02939178, Vítor Miguel Marques Alves, pela forma altamente competente, dedicada e empenhada como desempenhou as diferentes funções que lhe foram acometidas na Divisão de Estudos e de Apoio à Gestão (DEAG) da Direção-Geral de Política de Defesa Nacional (DGPDN), desde 6 de setembro de 2010 a 17 de setembro de 2012.
+Louvo o sargento-mor, NIM [número], [nome], pela forma altamente competente, dedicada e empenhada como desempenhou as diferentes funções que lhe foram acometidas na Divisão de Estudos e de Apoio à Gestão (DEAG) da Direção-Geral de Política de Defesa Nacional (DGPDN), desde 6 de setembro de 2010 a 17 de setembro de 2012.
 
-Durante este período de tempo, o sargento-mor Vitor Alves revelou excecionais qualidades humanas e pessoais, onde se destaca o elevado caráter, sólida formação moral, forte sentido de disciplina e de responsabilidade, lealdade, espírito de equipa, características essenciais para o excelente desempenho das funções que exerceu na DEAG.
+Durante este período de tempo, o sargento-mor [nome] revelou excecionais qualidades humanas e pessoais, onde se destaca o elevado caráter, sólida formação moral, forte sentido de disciplina e de responsabilidade, lealdade, espírito de equipa, características essenciais para o excelente desempenho das funções que exerceu na DEAG.
 
-Acrescem ainda reconhecidas qualidades técnicas. O sargento-mor Vítor Alves é um militar dotado de sólidos conhecimentos linguísticos, elevada cultura geral e militar, pautando, desde sempre, a sua atuação com iniciativa, grande diligência no tratamento das matérias que o envolveram, permanente disponibilidade e compromisso com o serviço, antecipando eventuais problemas e propondo soluções, consubstanciando um desempenho global irrepreensível nas matérias que lhe foram sendo acometidas, sobretudo na área das relações públicas e protocolo desta Direção-Geral e do Ministério da Defesa Nacional (MDN).
+Acrescem ainda reconhecidas qualidades técnicas. O sargento-mor [nome] é um militar dotado de sólidos conhecimentos linguísticos, elevada cultura geral e militar, pautando, desde sempre, a sua atuação com iniciativa, grande diligência no tratamento das matérias que o envolveram, permanente disponibilidade e compromisso com o serviço, antecipando eventuais problemas e propondo soluções, consubstanciando um desempenho global irrepreensível nas matérias que lhe foram sendo acometidas, sobretudo na área das relações públicas e protocolo desta Direção-Geral e do Ministério da Defesa Nacional (MDN).
 
-É, pois, de inteira justiça testemunhar publicamente o apreço pelos serviços prestados com exemplar correção, brio e notável zelo pautando a sua ação pela prática continuada de valores como a dignidade, a simplicidade e a frontalidade, tendo o sargento-mor Vítor Alves desempenhado as suas funções de forma segura, coerente e orientada de acordo com as determinações superiores. Interiorizou com singular nobreza a sua condição militar, sobrepondo, ao longo da sua comissão nesta Direção-Geral, os seus interesses pessoais aos do serviço, tendo resultando num contributo muito valioso para o reforço da credibilidade, do prestígio e da missão da DGPDN e, consequentemente, do MDN.
+É, pois, de inteira justiça testemunhar publicamente o apreço pelos serviços prestados com exemplar correção, brio e notável zelo pautando a sua ação pela prática continuada de valores como a dignidade, a simplicidade e a frontalidade, tendo o sargento-mor [nome] desempenhado as suas funções de forma segura, coerente e orientada de acordo com as determinações superiores. Interiorizou com singular nobreza a sua condição militar, sobrepondo, ao longo da sua comissão nesta Direção-Geral, os seus interesses pessoais aos do serviço, tendo resultando num contributo muito valioso para o reforço da credibilidade, do prestígio e da missão da DGPDN e, consequentemente, do MDN.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, 26.º e alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 3.ª classe, ao sargento-mor Vítor Miguel Marques Alves.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, 26.º e alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 3.ª classe, ao sargento-mor [nome].
 
 11 de outubro de 2012. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

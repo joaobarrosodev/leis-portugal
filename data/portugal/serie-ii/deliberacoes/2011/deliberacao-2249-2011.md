@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ validation:
 
 Considerando:
 
-A) A homologação da eleição do Presidente da Escola Superior de Hotelaria e Turismo do Estoril (ESHTE) por [Despacho n.º 19109/2009](https://diariodarepublica.pt/dr/detalhe/despacho/19109-2009-2623164), de 18 de Agosto de 2009 de S. Ex.ª o Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 159, de 18 de Agosto, e a subsequente tomada de posse pelo Presidente da ESHTE, Professor Doutor Fernando João de Matos Moreira;
+A) A homologação da eleição do Presidente da Escola Superior de Hotelaria e Turismo do Estoril (ESHTE) por [Despacho n.º 19109/2009](https://diariodarepublica.pt/dr/detalhe/despacho/19109-2009-2623164), de 18 de Agosto de 2009 de S. Ex.ª o Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 159, de 18 de Agosto, e a subsequente tomada de posse pelo Presidente da ESHTE, Professor Doutor [nome];
 
 B) Atendendo à necessidade de assegurar a gestão diária da ESHTE, na vertente financeira, patrimonial e de recursos humanos, existe a necessidade de delegação das referidas competências, tendo em conta:
 
@@ -231,7 +233,7 @@ f) Autorizar o abate de bens móveis com valor contabilístico zero;
 
 6 - No uso das delegações previstas nos números anteriores será sempre observado o princípio segundo qual a competência para autorizar o pagamento caberá a entidade diversa da que procede ao pagamento da despesa.
 
-7 - Delegar na Administradora dos Serviços de Acção Social, Dr.ª Cristina Maria Santos dos Santos:
+7 - Delegar na Administradora dos Serviços de Acção Social, Dr.ª [nome]:
 
 7.1 - No âmbito da gestão financeira:
 

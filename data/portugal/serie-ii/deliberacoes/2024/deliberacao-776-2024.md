@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409442:por
 title: Deliberação n.º 776/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Lídia Maria Ferreira Martins no cargo de chefe de Divisão de Cooperação Territorial,
-  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe de Divisão de Cooperação Territorial, da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/ 2024, deliberou:
 
-1 - Nomear em regime de substituição Lídia Maria Ferreira Martins, no cargo de Chefe de Divisão de Cooperação Territorial.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Cooperação Territorial.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,30 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Lídia Maria Ferreira Martins, residente em Coimbra;
-
-Data de nascimento: 30 de dezembro de 1967.
-
-2 - Habilitações literárias:
-
-Licenciatura em Psicologia, área de Psicologia do Trabalho edas Organizações, pela Universidade de Coimbra, com classificação final de BOM, média de 15 valores (quinze), concluída em 14 de outubro de 1992;
-
-Formação complementar: CADAP - Curso de Alta Direção em Administração Pública (530h), concluído com a classificação final de 16,9; tendo frequentado ações de formação em diversos domínios, contratação pública, desenvolvimento regional, cooperação territorial, entre outras.
-
-3 - Experiência profissional:
-
-Desde 2007, técnica superior na Direção de Serviço de Desenvolvimento Regional, Comissão de Coordenação e Desenvolvimento Regional do Centro (CCDRC), a desempenhar funções na área da cooperação territorial europeia; 2009, nomeada técnica superior principal do quadro privativo da CCDRC;
-
-2000-2007 Estrutura de Apoio Técnico do Programa Operacional da Região Centro; da ex-CCRC (Comissão de Coordenação da Região Centro);
-
-2000, nomeada técnica superior de 1.ª classe do quadro privativo da ex-CCRC;
-
-1999, Integração no quadro privativo da ex-CCRC como técnica superior de 2.ª classe;
-
-1994-2000: técnica superior a desempenhar funções no Programa Piloto “Recuperação de Aldeias Históricas de Portugal”, ex-CCRC.
-
-Outras atividades: Membro efetivo do Conselho Coordenador da Associação Graal, eleita em Assembleia-Geral, entre 2012 e 2019; formadora nas áreas da psicologia, motivação, liderança, comunicação e relações interpessoais e resolução de conflitos em cursos de nível 3 e 5.
+[…]
 
 317752588

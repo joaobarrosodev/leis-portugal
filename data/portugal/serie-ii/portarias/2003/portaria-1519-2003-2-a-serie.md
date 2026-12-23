@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Portaria n.º 1519/2003 (2.ª série)
 
-Portaria n.º 1519/2003 (2.ª série). - Considerando que a Câmara Municipal de Paços de Ferreira solicitou a cedência de uma parcela de terreno com a área de 2607,61 m2, sita no Princípio do Monte, freguesia e concelho de Paços de Ferreira, que se encontra inscrita na matriz predial rústica sob o artigo 816 e descrita na Conservatória do Registo Predial de Paços de Ferreira sob o n.º 15 561;
+Portaria n.º 1519/2003 (2.ª série). - Considerando que a Câmara Municipal de Paços de Ferreira solicitou a cedência de uma parcela de terreno com a área de 2607,61 m2, sita no Princípio do Monte, freguesia e concelho de Paços de Ferreira, que se encontra inscrita na matriz predial rústica sob o artigo [número] e descrita na Conservatória do Registo Predial de Paços de Ferreira sob o n.º [número] 561;
 
-Considerando que pela portaria n.º 1145/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 179, de 4 de Agosto de 2000, foi autorizada, por lapso, a cedência da parcela de terreno descrita na Conservatória do Registo Predial sob o n.º 15 661, em vez de 15 561:
+Considerando que pela portaria n.º 1145/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 179, de 4 de Agosto de 2000, foi autorizada, por lapso, a cedência da parcela de terreno descrita na Conservatória do Registo Predial sob o n.º [número] 661, em vez de 15 561:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município de Paços de Ferreira de uma parcela de terreno com a área de 2607,61 m2, sita no Princípio do Monte, freguesia e concelho de Paços de Ferreira, que se encontra inscrita na matriz predial rústica sob o artigo 816 e descrita na Conservatória do Registo Predial de Paços de Ferreira sob o n.º 15 561.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município de Paços de Ferreira de uma parcela de terreno com a área de 2607,61 m2, sita no Princípio do Monte, freguesia e concelho de Paços de Ferreira, que se encontra inscrita na matriz predial rústica sob o artigo [número] e descrita na Conservatória do Registo Predial de Paços de Ferreira sob o n.º [número] 561.
 
 2.º Reconhecer a utilidade pública da cessão em virtude de a mesma já ter sido destinada à construção da variante sul à EN 207, entre Paços de Ferreira e Freamunde.
 

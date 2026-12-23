@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,53 +104,15 @@ Considerando:
 
 Assim, ao abrigo dos artigos 2.º e 3.º dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para a Unidade de Gestão Financeira, em regime de substituição e até à conclusão dos respetivos procedimentos concursais para recrutamento e provimento, sem prejuízo do direito de opção pelo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, as seguintes trabalhadoras, que detêm a competência técnica e aptidão para o exercício das funções, conforme evidenciam as respetivas notas curriculares em anexo:
 
-A licenciada, Maria Ilda Brum Costa, no cargo de Coordenadora de Núcleo do Núcleo de Gestão Financeira;
+A licenciada, [nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão Financeira;
 
-A mestre, Paula Alexandra de Jesus Massi Real Moreno, no cargo de Coordenadora de Núcleo do Núcleo de Contabilidade e Apoio à Gestão.
+A mestre, [nome], no cargo de Coordenadora de Núcleo do Núcleo de Contabilidade e Apoio à Gestão.
 
 A presente deliberação produz efeitos a 1 de novembro de 2026.
 
 Notas Curriculares
 
-Maria Ilda Brum da Costa
-
-Nascida em 29 de dezembro de 1978.
-
-Licenciada em Gestão e Administração Pública com especialização em Planeamento e Controlo de Gestão pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa.
-
-Curso de Estudos Avançados em Gestão Pública (CEAGP).
-
-Programa de Formação em Gestão Pública (FORGEP).
-
-Ingressou no IEFP, I. P., em maio de 2016, como Técnica Superior na Direção de Serviços de Gestão Administrativa e Financeira, exercendo funções de apoio operacional, vertente financeira, no âmbito da conceção e implementação do Sistema de Gestão de Candidaturas. Em março de 2017, Técnica Superior no Núcleo de Contabilidade e Apoio à Gestão, destacando funções de apoio aos serviços regionais e locais na vertente da contabilidade orçamental, patrimonial e analítica, na lógica de serviços partilhados; participação na elaboração das demonstrações financeiras e outros mapas de caráter legal no âmbito do encerramento de contas; análise consolidada de contas e proposta de regularização; análise e validação financeira de elementos a submeter no âmbito da prestação de contas PT2020; participação na conceção e implementação do novo Sistema de Informação de Apoio às Áreas Orçamental, Financeira e Administrativa do IEFP, IP.
-
-Desde 1 de outubro de 2020 até 31 de outubro de 2026, desempenha funções de Coordenadora de Núcleo do Núcleo de Contabilidade Financeira e Orçamental da Direção de Serviços de Gestão Administrativa e Financeira do Departamento de Planeamento, Gestão e Controlo do IEFP, I. P.
-
-Paula Alexandra de Jesus Massi Real Moreno
-
-Habilitações literárias:
-
-Mestrado em Gestão e Políticas Públicas pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa
-
-Licenciatura em Contabilidade e Administração Pública pelo Instituto de Estudos Superiores de Contabilidade.
-
-Experiência profissional:
-
-Desde junho 2021 - Coordenadora do Núcleo de Contabilidade e Apoio à Gestão, no DPG do Instituto de Emprego e Formação Profissional, I. P.
-
-De junho de 2019 a junho de 2021 - Técnica superior, no DPG do Instituto de Emprego e Formação Profissional, I. P.
-
-De janeiro de 2011 a maio de 2019 - Coordenadora do Gabinete de Gestão Orçamental e Investimentos do DGF do Instituto Nacional de Emergência Médica, I. P.
-
-De novembro de 2010 a dezembro de 2010 - Técnica Superior da DSG, da DRLVT do Instituto de Emprego e Formação Profissional, I. P.
-
-De setembro de 2007 a outubro de 2010 - Coordenadora do Núcleo de Gestão/Unidade de Serviços Partilhados do Centro de Emprego de Alcântara do Instituto do Emprego e Formação Profissional, I. P.
-
-De abril de 2007 a agosto de 2007 - Técnica Superior no Centro de Emprego de Alcântara do Instituto de Emprego e Formação Profissional, I. P.
-
-De julho de 2000 a março de 2007 - Técnica Administrativa, da DSAF da DRLVT do Instituto de Emprego e Formação Profissional, I. P.
-
-Formação relevante em diversas áreas, nomeadamente: Programa de Formação em Gestão Pública (FORGEP), Novo Código da Contratação Pública, Contabilidade Orçamental e Patrimonial, no âmbito do SNC-AP.
+[…]
 
 2026-11-18. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

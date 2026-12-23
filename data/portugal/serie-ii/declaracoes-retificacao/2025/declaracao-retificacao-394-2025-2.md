@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Retifica o [Aviso n.º 7917/2025/2](https://diariodarepublica.pt/dr/detalhe/avis
 
 Torna-se público, para os devidos efeitos, que o [Aviso n.º 7917/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/7917-2025-912294197), publicado no Diário da República, 2.ª série, n.º 59, de 25 de março de 2025, referente à designação dos membros da Equipa Multidisciplinar de Apoio ao Investidor e respetivo chefe de equipa, saiu com inexatidões que assim se retificam:
 
-Na nota curricular da chefe de equipa, onde se lê: «Nome: Sandra de Oliveira Fernandes» deve ler-se: «Sandrina Fernandes Oliveira».
+Na nota curricular da chefe de equipa, onde se lê: «Nome: [nome]» deve ler-se: «[nome]».
 
 9 de abril de 2025. - O Presidente da Câmara, Frederico de Oliveira Castro, Dr.
 

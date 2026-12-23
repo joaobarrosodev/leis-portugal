@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,21 +84,21 @@ validation:
 
 # Regulamento n.º 462/2009
 
-Vanda Cristina Lopes Nunes, presidente da Câmara Municipal de Alpiarça, torna público que o Regulamento da Biblioteca Municipal de Alpiarça - Dr. Hermínio Duarte Paciência, foi aprovado pela Assembleia Municipal de Alpiarça, em sessão de vinte e dois de Junho de dois mil e nove, sob proposta da Câmara Municipal.
+Vanda Cristina Lopes Nunes, presidente da Câmara Municipal de Alpiarça, torna público que o Regulamento da Biblioteca Municipal de Alpiarça - Dr. [nome], foi aprovado pela Assembleia Municipal de Alpiarça, em sessão de vinte e dois de Junho de dois mil e nove, sob proposta da Câmara Municipal.
 
 As referidas alterações foram submetidas a apreciação pública nos termos legais.
 
-Regulamento da Biblioteca Municipal - Dr. Hermínio Duarte Paciência
+Regulamento da Biblioteca Municipal - Dr. [nome]
 
 ### CAPÍTULO I — Definição e objectivos gerais
 
 ###### Artigo 1.º — Definição
 
-A Biblioteca Municipal de Alpiarça, Dr. Hermínio Duarte Paciência, é um serviço público de natureza informativa da Câmara Municipal de Alpiarça que deve assumir-se, como "elemento tendencialmente superador da desigualdade de oportunidades de acesso às fontes de informação oferecidas pela sociedade a cada indivíduo, seja essa desigualdade ditada por razões sociais, culturais, regionais ou outras"(1), regendo-se o seu funcionamento pelas normas definidas pelo presente regulamento que se baseia no Manifesto da Unesco sobre as bibliotecas públicas e nos princípios orientadores da Rede Nacional de Bibliotecas Públicas.
+A Biblioteca Municipal de Alpiarça, Dr. [nome], é um serviço público de natureza informativa da Câmara Municipal de Alpiarça que deve assumir-se, como "elemento tendencialmente superador da desigualdade de oportunidades de acesso às fontes de informação oferecidas pela sociedade a cada indivíduo, seja essa desigualdade ditada por razões sociais, culturais, regionais ou outras"(1), regendo-se o seu funcionamento pelas normas definidas pelo presente regulamento que se baseia no Manifesto da Unesco sobre as bibliotecas públicas e nos princípios orientadores da Rede Nacional de Bibliotecas Públicas.
 
 ###### Artigo 2.º — Objectivos gerais
 
-São objectivos gerais da Biblioteca Municipal de Alpiarça, Dr. Hermínio Duarte Paciência:
+São objectivos gerais da Biblioteca Municipal de Alpiarça, Dr. [nome]:
 
 a) Facultar o acesso às fontes de informação quaisquer que seja o seu suporte ou origem;
 
@@ -114,7 +116,7 @@ f) O desenvolvimento de parcerias com as escolas e associações do Concelho ten
 
 ###### Artigo 3.º — Actividades internas
 
-Para a concretização dos objectivos gerais deve a Biblioteca Municipal de Alpiarça, Dr. Hermínio Duarte Paciência, desenvolver as seguintes actividades internas:
+Para a concretização dos objectivos gerais deve a Biblioteca Municipal de Alpiarça, Dr. [nome], desenvolver as seguintes actividades internas:
 
 a) Tratamento biblioteconómico do seu fundo documental;
 
@@ -126,7 +128,7 @@ d) Criação de oportunidades de formação e aperfeiçoamento dos seus funcion�
 
 ###### Artigo 4.º — Actividades externas
 
-Para a concretização dos objectivos gerais deve a Biblioteca Municipal de Alpiarça, Dr. Hermínio Duarte Paciência, desenvolver as seguintes actividades voltadas para a comunidade:
+Para a concretização dos objectivos gerais deve a Biblioteca Municipal de Alpiarça, Dr. [nome], desenvolver as seguintes actividades voltadas para a comunidade:
 
 a) Promoção de exposições, colóquios, conferências, acções de formação para os mais diversos sectores de actividade do Concelho;
 
@@ -152,7 +154,7 @@ c) São também excepções ao previsto na alínea a), as possíveis cedências 
 
 ###### Artigo 6.º — Áreas funcionais
 
-A Biblioteca Municipal de Alpiarça, Dr. Hermínio Duarte Paciência, é constituída pelas seguintes áreas funcionais:
+A Biblioteca Municipal de Alpiarça, Dr. [nome], é constituída pelas seguintes áreas funcionais:
 
 a) Átrio/Recepção;
 

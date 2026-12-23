@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 918/2022
 
-O prédio descrito na Conservatória do Registo Predial de Olhão sob o n.º 2671/20161205 da freguesia de Pechão e inscrito na matriz predial rústica da referida freguesia sob o artigo n.º 27 da secção N1-N2, sito em Bela-Mandil, concelho de Olhão, encontra-se inscrito a favor de Cláudia Mendonça Pedro, casada com Manuel Leiria Amaro, que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, vieram requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º DLPC.DOV.00012.2019.
+O prédio descrito na Conservatória do Registo Predial de Olhão sob o n.º [número] da freguesia de Pechão e inscrito na matriz predial rústica da referida freguesia sob o artigo n.º [número] da secção N1-N2, sito em Bela-Mandil, concelho de Olhão, encontra-se inscrito a favor de [nome], casada com [nome], que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, vieram requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º DLPC.DOV.00012.2019.
 
 Dando cumprimento ao disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, na sua redação atual, e no artigo 4.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, importa proceder à nomeação da comissão de delimitação.
 
@@ -116,7 +118,7 @@ Nos termos do disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://d
 
 ###### Artigo 1.º — Comissão de delimitação
 
-1 - É constituída a comissão de delimitação do processo de delimitação do domínio público hídrico na confrontação com o prédio sito em Bela-Mandil, freguesia de Pechão, concelho de Olhão, descrito na Conservatória do Registo Predial de Olhão sob o n.º 2671/20161205 da freguesia de Pechão.
+1 - É constituída a comissão de delimitação do processo de delimitação do domínio público hídrico na confrontação com o prédio sito em Bela-Mandil, freguesia de Pechão, concelho de Olhão, descrito na Conservatória do Registo Predial de Olhão sob o n.º [número] da freguesia de Pechão.
 
 2 - A comissão de delimitação referida no número anterior é composta por:
 

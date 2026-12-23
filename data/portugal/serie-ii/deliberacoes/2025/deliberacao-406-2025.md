@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ A Unidade de Serviços Jurídicos e de Apoio à Administração Local, integra a
 
 As atribuições e competências prosseguidas por esta Unidade e pela divisão em causa, por força da natureza jurídica do Instituto, revestem-se de maior e significativa complexidade, pelo que importa dotar a mencionada divisão com o necessário e adequado dirigente intermédio de 2.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Tatiana Isabel Silva Penedo Alexandre, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Apoio Jurídico, da Unidade de Serviços Jurídicos e de Apoio à Administração Local, deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Apoio Jurídico, da Unidade de Serviços Jurídicos e de Apoio à Administração Local, deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Apoio Jurídico da Unidade de Serviços Jurídicos e de Apoio à Administração Local, depois de ponderado o curriculum e desempenho da Licenciada em Direito, Tatiana Isabel Silva Penedo Alexandre, o Conselho Diretivo deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Apoio Jurídico da Unidade de Serviços Jurídicos e de Apoio à Administração Local, depois de ponderado o curriculum e desempenho da Licenciada em Direito, [nome], o Conselho Diretivo deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
 
 A presente nomeação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
@@ -117,44 +119,6 @@ A presente deliberação produz efeitos a 1 de março de 2025.
 
 Nota Curricular
 
-I - Dados de Identificação
-
-Nome: Tatiana Isabel Silva Penedo Alexandre.
-
-Data de nascimento: 3 de agosto de 1982.
-
-II - Habilitações Académicas e formação complementar mais relevante:
-
-2009 - Agregação “Ordem dos Advogados”, Conselho Regional de Lisboa, Advogada com a Cédula Profissional suspensa a seu pedido.
-
-2006 - Licenciatura pré-Bolonha, pela Faculdade de Direito - Escola de Lisboa, da “Universidade Católica Portuguesa”, com Especialização na área Forense.
-
-III - Experiência profissional:
-
-De 01 de novembro de 2024 até ao momento - Técnica Superior, em mobilidade, na Unidade de Serviços Jurídicos e de Apoio à Administração Local, da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P.
-
-De 03 de abril de 2024 a 31 de outubro de 2024 - Técnica Superior, na Divisão Jurídica, da Direção-Geral das Autarquias Locais.
-
-De 12 de setembro de 2022 a 02 de abril de 2024 - Chefe do Gabinete, do Secretário de Estado da Administração Local e Ordenamento do Território, Ministério da Coesão Territorial, XXIII Governo Constitucional.
-
-De 1 de abril de 2022 a 11 de setembro de 2022 - Adjunta, no Gabinete do Secretário de Estado da Administração Local e Ordenamento do Território, Ministério da Coesão Territorial, XXIII Governo Constitucional.
-
-De 14 de fevereiro de 2022 a 31 de março de 2022 - Chefe de Divisão, em substituição, da Divisão de Administração Organizacional, da Câmara Municipal do Montijo.
-
-De 1 de junho de 2021 a 13 de fevereiro de 2022 - Técnica superior, na Divisão de Apoio Jurídico, da Direção-Geral das Autarquias Locais.
-
-De 1 de março a 31 de maio de 2021 - Técnica superior, no Departamento de Planeamento e Gestão Urbanística, da Câmara Municipal de Vila Franca de Xira.
-
-De 26 de outubro de 2019 a 28 de fevereiro de 2021 - Técnica especialista, no Gabinete do Secretário de Estado Adjunto e do Desenvolvimento Regional, Ministério da Coesão Territorial, do XXII Governo Constitucional.
-
-De 5 de janeiro de 2018 a 21 de outubro de 2019 - Técnica especialista, no Gabinete do Secretário de Estado das Autarquias Locais, Ministério da Administração Interna, do XXI Governo Constitucional.
-
-De 8 de janeiro de 2016 a 20 de outubro de 2017 - Técnica especialista, no Gabinete da Secretária de Estado para a Cidadania e a Igualdade, Ministro-Adjunto, do XXI Governo Constitucional.
-
-De 23 de novembro de 2015 a 31 de dezembro de 2015 - Jurista, no âmbito de protocolo de colaboração entre a Universidade Católica Portuguesa e a Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território.
-
-De 1 de julho de 2008 a 30 de setembro de 2015 - Jurista, no âmbito de protocolo de colaboração entre a Universidade Católica Portuguesa e a Autoridade Nacional de Segurança Rodoviária.
-
-De 2006 a 2016 - Advogada estagiária e Advogada em sociedade e em prática individual.
+[…]
 
 318781782

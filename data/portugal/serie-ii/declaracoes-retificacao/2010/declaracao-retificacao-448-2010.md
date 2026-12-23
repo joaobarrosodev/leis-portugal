@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,29 +124,29 @@ No n.º 16, onde se lê:
 
 «Composição do júri:
 
-Presidente - Isabel Catarina Caçador Sabino, Vice-Presidente da CMB.
+Presidente - [nome], Vice-Presidente da CMB.
 
-Vogais efectivos: Jacinto Domingos Mendes Saramago, Chefe da Divisão de Acção Sócio-Cultural, que substituirá o presidente nas suas faltas e impedimentos e CMB e Dalila de Fátima Martins Guerra, chefe da Divisão de Obras e Serviços Urbanos do Município de Barrancos.
+Vogais efectivos: [nome], Chefe da Divisão de Acção Sócio-Cultural, que substituirá o presidente nas suas faltas e impedimentos e CMB e [nome], chefe da Divisão de Obras e Serviços Urbanos do Município de Barrancos.
 
-Vogais suplentes: Domingas Fernandes Segão, técnica superior da Divisão de Acção Sócio-Cultural e Manuel Damião Godinho, Coordenador Técnico na área de Recursos Humanos do Município de Barrancos»
+Vogais suplentes: [nome], técnica superior da Divisão de Acção Sócio-Cultural e [nome], Coordenador Técnico na área de Recursos Humanos do Município de Barrancos»
 
 deve ler-se:
 
 «Composição do júri:
 
-Presidente - Jacinto Domingos Mendes Saramago, chefe da Divisão de Acção Sócio-Cultural.
+Presidente - [nome], chefe da Divisão de Acção Sócio-Cultural.
 
 Vogais efectivos:
 
-Dalila de Fátima Martins Guerra, chefe da Divisão de Obras e Serviços Urbanos do Município de Barrancos, que substituirá o presidente nas suas faltas e impedimentos.
+[nome], chefe da Divisão de Obras e Serviços Urbanos do Município de Barrancos, que substituirá o presidente nas suas faltas e impedimentos.
 
-Domingas Fernandes Segão, técnica superior da Divisão de Acção Sócio-Cultural.
+[nome], técnica superior da Divisão de Acção Sócio-Cultural.
 
 Vogais suplentes:
 
-Célia do Carmo Baleizão Chamorro Escrevente, técnica superior da DASC.
+[nome], técnica superior da DASC.
 
-Rui Miguel Ramos Domingues, técnico superior da DAF.»
+[nome], técnico superior da DAF.»
 
 15 de Fevereiro de 2010. - O Presidente, António Pica Terreno.
 

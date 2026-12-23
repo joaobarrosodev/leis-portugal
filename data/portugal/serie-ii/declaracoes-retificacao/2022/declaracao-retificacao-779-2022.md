@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Declaração de Retificação n.º 779/2022
 
-Para os devidos efeitos, declara-se que o [Despacho n.º 6773/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6773-2022-184052559), de 10 de maio, «Designo como técnico especialista do meu Gabinete o mestre Nuno Miguel Gaspar Marques Rosa», publicado no Diário da República, 2.ª série, n.º 103, de 27 de maio de 2022, saiu com a seguinte incorreção, que assim se retifica:
+Para os devidos efeitos, declara-se que o [Despacho n.º 6773/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6773-2022-184052559), de 10 de maio, «Designo como técnico especialista do meu Gabinete o mestre [nome]», publicado no Diário da República, 2.ª série, n.º 103, de 27 de maio de 2022, saiu com a seguinte incorreção, que assim se retifica:
 
 No n.º 5, onde se lê «5 - Nos termos do n.º 3 do artigo 11.º do referido decreto-lei, o presente despacho produz efeitos a 1 de abril de 2019.» deve ler-se «5 - Nos termos do n.º 3 do artigo 11.º do referido decreto-lei, o presente despacho produz efeitos a 1 de abril de 2022.».
 

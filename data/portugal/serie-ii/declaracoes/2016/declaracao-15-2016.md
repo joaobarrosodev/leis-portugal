@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,10 +97,10 @@ validation:
 
 # Declaração n.º 15/2016
 
-Dr.ª Paula Cristina Freitas Casimiro Barbosa, juíza de paz do julgado de paz do Porto, renovada a sua nomeação como juíza de paz, agora por mais cinco anos, a contar do termo do precedente prazo de nomeação, conforme requereu, nos termos do n.º 3 do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07, considerados os pressupostos legais da renomeação. Sem necessidade de nova posse, visto que continua colocado no mesmo julgado de paz.
+Dr.ª [nome], juíza de paz do julgado de paz do Porto, renovada a sua nomeação como juíza de paz, agora por mais cinco anos, a contar do termo do precedente prazo de nomeação, conforme requereu, nos termos do n.º 3 do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07, considerados os pressupostos legais da renomeação. Sem necessidade de nova posse, visto que continua colocado no mesmo julgado de paz.
 
 Deliberação do Conselho dos Julgados de Paz de 24 de fevereiro de 2016.
 
-25 de fevereiro de 2016. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+25 de fevereiro de 2016. - O Presidente, [nome], Juiz Conselheiro.
 
 209385677

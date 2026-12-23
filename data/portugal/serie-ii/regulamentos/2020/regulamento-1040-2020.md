@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -615,7 +617,7 @@ d) O Comandante da Companhia dos Bombeiros Sapadores de Santarém;
 
 e) O Comandante dos Bombeiros Voluntários de Santarém;
 
-f) O Comandante dos Bombeiros Voluntários de Pernes;
+f) O Comandante dos Bombeiros Voluntários [nome];
 
 g) O Comandante dos Bombeiros Voluntários de Alcanede;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1790/2006
 
-Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 4 de Dezembro de 2006, foram nomeadas definitivamente enfermeiras especialistas do quadro de pessoal deste Hospital Cristina Isabel Rodrigues Eusébio e Irene Maria Amaral Garcia da Silva, às quais corresponde o escalão 3, índice 175, da estrutura remuneratória da carreira de enfermagem, considerando-se exoneradas da anterior categoria à data da aceitação do novo lugar.
+Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 4 de Dezembro de 2006, foram nomeadas definitivamente enfermeiras especialistas do quadro de pessoal deste Hospital Cristina [nome], às quais corresponde o escalão 3, índice 175, da estrutura remuneratória da carreira de enfermagem, considerando-se exoneradas da anterior categoria à data da aceitação do novo lugar.
 
 6 de Dezembro de 2006. - A Vogal Executiva do Conselho de Administração, Maria Manuela dos Santos Bandarra Veiga.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2020034:por
 title: Deliberação n.º 2433/2008
 short_title: null
-summary: Autorizada licença sem vencimento à assistente de pediatria Dr.ª Cláudia Maria Pereira Pedrosa
+summary: Autorizada licença sem vencimento à assistente de pediatria Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E.P.E. de 30/07/2008:
 
-Cláudia Maria Pereira Pedrosa, Assistente de Pediatria - autorizada a licença sem vencimento de longa duração nos termos do artigo 78.º do Dec. [Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353) de 31/3, com efeitos a 01/09/2008.
+[nome], Assistente de Pediatria - autorizada a licença sem vencimento de longa duração nos termos do artigo 78.º do Dec. [Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353) de 31/3, com efeitos a 01/09/2008.
 
 2 de Setembro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,23 +96,23 @@ validation:
 
 # Deliberação n.º 455/2006
 
-Deliberação n.º 455/2006. - Considerando que a Farmácia Oriental de Lisboa, propriedade da Dr.ª Maria Luísa Xardoné do Vale Soeiro (herdeiros), é detentora do alvará n.º 3138, datado de 11 de Junho de 1975, com instalações sitas na Rua de Alves Torgo, 2-B, na freguesia de São Jorge de Arroios, concelho de Lisboa, distrito de Lisboa;
+Deliberação n.º 455/2006. - Considerando que a Farmácia Oriental de Lisboa, propriedade da Dr.ª [nome] (herdeiros), é detentora do alvará n.º 3138, datado de 11 de Junho de 1975, com instalações sitas na Rua [morada], na freguesia de São Jorge de Arroios, concelho de Lisboa, distrito de Lisboa;
 
-Considerando que Maria Filomena do Valle Pires Soeiro, na qualidade de herdeira, solicitou a emissão de uma segunda via do alvará, por o mesmo se encontrar extraviado;
+Considerando que [nome], na qualidade de herdeira, solicitou a emissão de uma segunda via do alvará, por o mesmo se encontrar extraviado;
 
-Considerando que, por acordo de cessão de exploração e cessão de posição contratual datado de 1 de Setembro de 2005, a propriedade da Farmácia Oriental de Lisboa, com o alvará n.º 3138, passou a ser explorada pela sociedade Raquel Nicolau Miranda, Sociedade Unipessoal, Lda., cuja sócia é a farmacêutica Dr.ª Raquel Nicolau Miranda;
+Considerando que, por acordo de cessão de exploração e cessão de posição contratual datado de 1 de Setembro de 2005, a propriedade da Farmácia Oriental de Lisboa, com o alvará n.º 3138, passou a ser explorada pela sociedade [nome], Sociedade Unipessoal, Lda., cuja sócia é a farmacêutica Dr.ª [nome];
 
 Considerando que foi compulsado o processo da Farmácia Oriental de Lisboa e no mesmo não se encontra o original do alvará n.º 3138;
 
 Considerando que as farmácias só podem funcionar mediante alvará emitido pelo INFARMED;
 
-Considerando que a emissão de uma segunda via do alvará n.º 3138, o qual se encontra extraviado, não se afigura como sendo a forma mais eficaz e segura de acautelar e assegurar os direitos do seu titular, Dr.ª Maria Luísa Xardoné do Vale Soeiro (herdeiros):
+Considerando que a emissão de uma segunda via do alvará n.º 3138, o qual se encontra extraviado, não se afigura como sendo a forma mais eficaz e segura de acautelar e assegurar os direitos do seu titular, Dr.ª [nome] (herdeiros):
 
 Assim, ao abrigo do disposto nas alíneas j) e l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e nos termos dos artigos 39.º, 46.º, 48.º, 49.º e 50.º, todos do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, e do n.º 1 da base II da [Lei n.º 2125](https://diariodarepublica.pt/dr/detalhe/lei/2125-1965-238264), de 20 de Março de 1965, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) delibera:
 
-1 - Ordenar o cancelamento do alvará n.º 3138, com fundamento no seu extravio, atribuído à Farmácia Oriental de Lisboa, sita na Rua de Alves Torgo, 2-B, na freguesia de São Jorge de Arroios, concelho de Lisboa, distrito de Lisboa, o qual fica, a partir da presente data, cancelado para todos os efeitos legais, incluindo os de registo, transmissão ou transacção da propriedade da Farmácia.
+1 - Ordenar o cancelamento do alvará n.º 3138, com fundamento no seu extravio, atribuído à Farmácia Oriental de Lisboa, sita na Rua [morada], na freguesia de São Jorge de Arroios, concelho de Lisboa, distrito de Lisboa, o qual fica, a partir da presente data, cancelado para todos os efeitos legais, incluindo os de registo, transmissão ou transacção da propriedade da Farmácia.
 
-2 - Ordenar a emissão de novo alvará a atribuir à Farmácia Oriental de Lisboa, sita na Rua de Alves Torgo, 2-B, na freguesia de São Jorge de Arroios, concelho de Lisboa, distrito de Lisboa, a qual passa a ser titular do alvará n.º 4838, propriedade da Dr.ª Maria Luísa Xardoné do Vale Soeiro (herdeiros), com efeitos a partir da publicação da presente deliberação no Diário da República.
+2 - Ordenar a emissão de novo alvará a atribuir à Farmácia Oriental de Lisboa, sita na Rua [morada], na freguesia de São Jorge de Arroios, concelho de Lisboa, distrito de Lisboa, a qual passa a ser titular do alvará n.º 4838, propriedade da Dr.ª [nome] (herdeiros), com efeitos a partir da publicação da presente deliberação no Diário da República.
 
 Mais delibera que se proceda a publicação, no Diário da República, da presente deliberação.
 

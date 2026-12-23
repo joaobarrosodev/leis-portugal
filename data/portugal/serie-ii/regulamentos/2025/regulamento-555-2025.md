@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ A presente alteração entra em vigor no dia seguinte após a sua publicação n
 
 A presente regulamento foi aprovado por unanimidade na reunião da Junta de Freguesia de São Martinho, realizada no pretérito dia 10 de outubro de 2024, em conformidade com o estabelecido na alínea h) do n.º 1 do artigo 16.º do Anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
-10 de outubro de 2024. - O Presidente da Junta de Freguesia, Marco Paulo Teixeira Gonçalves. - A Secretária da Junta de Freguesia, Rosa Marina de Castro da Silva. - A Tesoureira da Junta de Freguesia, Paula Freitas Menezes. - Miguel Raposo de Sousa Jorge Silva, vogal. - Rute Nádia Moniz Caires, vogal. - Alfredo Filipe Spínola Fernandes Correia, vogal. - Lívio Rómulo Soares Coelho.
+10 de outubro de 2024. - O Presidente da Junta de Freguesia, Marco Paulo Teixeira Gonçalves. - A Secretária da Junta de Freguesia, Rosa Marina de Castro da Silva. - A Tesoureira da Junta de Freguesia, [nome]. - Miguel Raposo de Sousa Jorge Silva, vogal. - Rute Nádia Moniz Caires, vogal. - Alfredo Filipe Spínola Fernandes Correia, vogal. - [nome].
 
 Aprovado em sessão extraordinária da Assembleia de Freguesia, realizada no dia 23 de outubro de 2024, em conformidade com o preceituado na alínea f) do n.º 1 do artigo 9.º do Anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 

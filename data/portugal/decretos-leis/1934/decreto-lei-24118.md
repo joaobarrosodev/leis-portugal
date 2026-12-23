@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24118-1934-475109
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24118-1934-475109
+  content_url: https://files.diariodarepublica.pt/1s/1934/06/15101/12021202.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e2bce687bb2056855c0b4c26986f13853402526462b67ccf704c670dc0e0da83
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:14Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24118
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/15101/12021202.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/15101/12021202.pdf)
+
+Devendo as receitas dos portos do Douro e Leixões exceder em 1:500.000$ as previstas para o corrente ano económico, é devendo também aumentar correspondentemente as despesas dos referidos portos ;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É reforçada com 1:500.000%4 a dotação do capítulo 10.º «Administração dos portos do Douro e Leixões», do orçamento do Ministério das Obras Públicas e Comunicações em vigor para o ano económico de 1933-1934, assim distribuída:
+
+Artigo 99.º — Despesas com o pessoal . . . . .. 610.300$00 Artigo 101.º — Pagamento de serviços. . .... 30.50030) Artigo 102.º — Diversos encargos. ... ..... 859.200 800
+
+Total como acima. . . . 1:500.000$00 Art. 2.º No orçamento das receitas do Estado, e no capítalo 5.º, será inscrita igual quantia no artigo 140.º-A. « Administração dos portos do Douro e Leixões».
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da Ropública, 29 de Junho de 1934. — AnTÓNIO OscAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira— Manuel Rodrigues Júnior — Lutz Alberto de Oliveira— Anibal de Mesquita Guimarãis — José Caeiro da Mata-— Duarte Pacheco — Armindo Rodrtques Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Quetmado Franco de Sousa.

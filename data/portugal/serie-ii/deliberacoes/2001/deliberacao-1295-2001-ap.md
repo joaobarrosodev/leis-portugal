@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1295/2001 - AP. - Por deliberação de 11 de Maio de 2001 do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência:
 
-Maria Teresa de Almeida Baptista do Vale Antunes, assistente administrativa especialista do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - nomeada, em regime de comissão de serviço extraordinária, pelo período de um ano, com efeitos a partir de 1 de Junho de 2001, ao abrigo da alínea a) do n.º 2 do Código do Procedimento Administrativo, para a realização de estágio de ingresso na carreira técnica superior, área de gestão financeira, do mesmo quadro de pessoal. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa especialista do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - nomeada, em regime de comissão de serviço extraordinária, pelo período de um ano, com efeitos a partir de 1 de Junho de 2001, ao abrigo da alínea a) do n.º 2 do Código do Procedimento Administrativo, para a realização de estágio de ingresso na carreira técnica superior, área de gestão financeira, do mesmo quadro de pessoal. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Junho de 2001. - A Vogal, Adelaide Maria Carvalho China.

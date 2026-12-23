@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 68/2001 - AP. - Por deliberação do conselho de administração de 30 de Novembro de 2000:
 
-Ana Paula Henriques Fernandes Costa Ramos - nomeada técnica principal, ortoptista, 1.º escalão, índice 155. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada técnica principal, ortoptista, 1.º escalão, índice 155. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Dezembro de 2000. - O Chefe de Repartição, por competência delegada, Domingos Moreira Lopes.

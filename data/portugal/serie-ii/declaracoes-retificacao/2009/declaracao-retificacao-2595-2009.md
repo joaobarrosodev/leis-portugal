@@ -4,7 +4,7 @@ id: pt:dre:2325327:por
 title: Declaração de Rectificação n.º 2595/2009
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 21 845/2009, publicado no Diário da República, 2.ª série, de 30 de Setembro de
-  2009, referente à permuta dos escrivães auxiliares Rui Miguel Folgôa de Melo Rodrigues e César Eduardo Bergano Gomes Pica
+  2009, referente à permuta dos escrivães auxiliares [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2595/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 190, de 30 de Setembro de 2009, a p. 39 762, o despacho (extracto) n.º 21 845/2009, rectifica-se que onde se lê «Rui Miguel Folgôa de Melo Rodrigues, escrivão auxiliar do Tribunal de Comarca e de Instrução Criminal de Évora - autorizada a permuta para idêntico lugar do Tribunal de Comarca de Moura.» deve ler-se «Rui Miguel Folgôa de Melo Rodrigues, escrivão auxiliar do Tribunal da Comarca de Moura - autorizada a permuta para idêntico lugar do Tribunal da Comarca e de Instrução Criminal de Évora.» e onde se lê «César Eduardo Bergano Gomes Pica, escrivão auxiliar do Tribunal de Comarca de Moura - autorizada a permuta para idêntico lugar do Tribunal de Comarca e de Instrução Criminal de Évora.» deve ler-se «César Eduardo Bergano Gomes Pica, escrivão auxiliar do Tribunal da Comarca e Instrução Criminal de Évora - autorizada a permuta para idêntico lugar do Tribunal da Comarca de Moura.»
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 190, de 30 de Setembro de 2009, a p. 39 762, o despacho (extracto) n.º 21 845/2009, rectifica-se que onde se lê «[nome], escrivão auxiliar do Tribunal de Comarca e de Instrução Criminal de Évora - autorizada a permuta para idêntico lugar do Tribunal de Comarca de Moura.» deve ler-se «[nome], escrivão auxiliar do Tribunal da Comarca de Moura - autorizada a permuta para idêntico lugar do Tribunal da Comarca e de Instrução Criminal de Évora.» e onde se lê «[nome], escrivão auxiliar do Tribunal de Comarca de Moura - autorizada a permuta para idêntico lugar do Tribunal de Comarca e de Instrução Criminal de Évora.» deve ler-se «[nome], escrivão auxiliar do Tribunal da Comarca e Instrução Criminal de Évora - autorizada a permuta para idêntico lugar do Tribunal da Comarca de Moura.»
 
 12 de Outubro de 2009. - A Directora de Serviços, Helena Almeida.
 

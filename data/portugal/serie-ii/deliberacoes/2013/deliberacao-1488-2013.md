@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -215,7 +217,7 @@ Constituição do Ficheiro Nacional de Alojamentos (FNA), com base de amostragem
 
 Cumprimento dos programas de reestruturação de duas operações estatísticas de grande impacto na atividade do INE, o Inquérito Anual à Produção Industrial e o Sistema de Informação das Operações Urbanísticas;
 
-Realização e apresentação dos principais resultados do Inquérito à Justiça Económica, lançado pela primeira vez em Portugal, no âmbito de uma parceria entre o INE e a Fundação Francisco Manuel dos Santos (atividade extra PA2012);
+Realização e apresentação dos principais resultados do Inquérito à Justiça Económica, lançado pela primeira vez em Portugal, no âmbito de uma parceria entre o INE e a Fundação [nome] (atividade extra PA2012);
 
 Preparação do Inquérito à Fecundidade 2013 (atividade extra PA2012);
 
@@ -227,7 +229,7 @@ Realização e disponibilização dos resultados do Inquérito ao Transporte Rod
 
 No âmbito da difusão estatística:
 
-Taxa de execução de 93,3 % de disponibilização de informação estatística no prazo, para o conjunto do INE e Entidades com delegação de competências, representando um aumento de 1,8 p. p. face ao ano transato;
+Taxa de execução de 93,3 % de disponibilização de informação estatística no prazo, para o conjunto do [nome] com delegação de competências, representando um aumento de 1,8 p. p. face ao ano transato;
 
 Divulgação antecipada dos resultados definitivos dos Censos 2011, no Portal das Estatísticas Oficiais;
 
@@ -235,7 +237,7 @@ Divulgação antecipada das tábuas completas de mortalidade para Portugal 2000-
 
 Divulgação dos resultados da 2.ª edição do Inquérito à Educação e Formação de Adultos 2011;
 
-Divulgação dos resultados preliminares da Conta Satélite para a Economia Social, projeto desenvolvido em parceria com a Cooperativa António Sérgio para a Economia Social;
+Divulgação dos resultados preliminares da Conta Satélite para a Economia Social, projeto desenvolvido em parceria com a Cooperativa [nome] para a Economia Social;
 
 Divulgação de três estudos decorrentes da reestruturação das Estatísticas das Empresas: "Empresas em Portugal 2010", "Evolução do Setor Empresarial em Portugal 2004-2010", e"Empresas agrícolas: o futuro da agricultura portuguesa?";
 
@@ -253,7 +255,7 @@ No âmbito da cooperação estatística com os Países da CPLP:
 
 Concretização das ações de formação através do programa de Capacitação dos Sistemas Estatísticos Nacionais dos PALOP e Timor-Leste - Fase 1, cuja procura superou as expectativas previstas;
 
-Elaboração das "Estatísticas da CPLP-2012", publicação submetida à V Conferência Estatística da CPLP, realizada em Luanda, de 22 a 23 de junho de 2012, na qual estão compiladas as principais estatísticas disponíveis para os países da CPLP (Angola, Brasil, Cabo Verde, Guiné-Bissau, Moçambique, Portugal, S. Tomé e Príncipe e Timor Leste).
+Elaboração das "Estatísticas da CPLP-2012", publicação submetida à V Conferência Estatística da CPLP, realizada em Luanda, de 22 a 23 de junho de 2012, na qual estão compiladas as principais estatísticas disponíveis para os países da CPLP (Angola, Brasil, Cabo Verde, Guiné-Bissau, Moçambique, Portugal, [nome] Leste).
 
 Banco de Portugal
 
@@ -291,7 +293,7 @@ Na qualidade de Delegação do INE o SREA esteve envolvido em 74 operações est
 
 Projetos de âmbito regional em destaque:
 
-Continuação da cooperação com as Canárias e a Madeira nos trabalhos de conclusão de dois projetos do Programa da UE de cooperação transnacional: Contrimac - trimestralização do PIB regional, tendo sido feita a apresentação na SPEE do CSE e Metamac - inclusão da Metainformação na difusão da informação;
+Continuação da cooperação com as Canárias e a Madeira nos trabalhos de conclusão de dois projetos do Programa da UE de cooperação transnacional: Contrimac - trimestralização do PIB regional, tendo sido feita a apresentação na [nome] - inclusão da Metainformação na difusão da informação;
 
 Desenvolvimento de um Indicador Coincidente sobre a evolução infra-anual da atividade económica regional;
 
@@ -375,7 +377,7 @@ Entidades com Delegação de Competências do INE - 136
 
 (1) Instituto Nacional de Estatística, Banco de Portugal e Serviço Regional de Estatística dos Açores e Direção Regional de Estatística da Madeira (para as estatísticas de âmbito estritamente regional) e Entidades com Delegação de Competências do INE no âmbito da [Lei n.º 22/2008](https://diariodarepublica.pt/dr/detalhe/lei/22-2008-249237) de 13 de maio: a Direção-Geral dos Recursos Naturais, Segurança e Serviços Marítimos (MAMAOT), a Direção-Geral de Energia e Geologia (MEE), a Direção-Geral de Estatísticas da Educação e Ciência (MEC) e a Direção-Geral da Política de Justiça (MJ).
 
-O Relatório de Atividades do INE incorpora ainda a produção e difusão nas áreas do emprego e formação profissional objeto de protocolo de delegação de competências com o Gabinete de Estratégia e Planeamento do ex-MTSS, atualmente da responsabilidade do Gabinete de Estratégia e Estudos do MEE, cujo protocolo de delegação de competências se encontra em negociação.
+O Relatório de Atividades [nome] incorpora ainda a produção e difusão nas áreas do emprego e formação profissional objeto de protocolo de delegação de competências com o Gabinete de Estratégia e Planeamento do ex-MTSS, atualmente da responsabilidade do Gabinete de Estratégia e Estudos do MEE, cujo protocolo de delegação de competências se encontra em negociação.
 
 (2) Inclui os custos afetos à atividade do CSE.
 

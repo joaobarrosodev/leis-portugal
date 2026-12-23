@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:55025018:por
 title: Portaria n.º 560/2014
 short_title: null
-summary: Prorroga a comissão de serviço do Inspetor da Polícia Judiciária António José Coelho Duarte Alves, como oficial de
-  ligação para a EUROPOL
+summary: Prorroga a comissão de serviço do Inspetor da Polícia Judiciária [nome], como oficial de ligação para a EUROPOL
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,9 +75,9 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:73301245:por
-  label: Prorrogada, a partir de 22.01.2016 e por um período de três anos, a comissão de serviço do Inspetor António José
-    Coelho Duarte Alves, como oficial de ligação para a EUROPOL, cuja nomeação foi efetuada pela Port 192/2007 de 07-fev,
-    posteriormente prorrogada pela presente, pelo(a) Portaria n.º 16/2016 - Diário da República n.º 18/2016, Série II de 2016-01-27
+  label: Prorrogada, a partir de 22.01.2016 e por um período de três anos, a comissão de serviço do Inspetor [nome], como
+    oficial de ligação para a EUROPOL, cuja nomeação foi efetuada pela Port 192/2007 de 07-fev, posteriormente prorrogada
+    pela presente, pelo(a) Portaria n.º 16/2016 - Diário da República n.º 18/2016, Série II de 2016-01-27
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/16-2016-73301245
   date: '2016-01-27'
 - type: cites
@@ -103,7 +104,7 @@ Nos termos do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarep
 
 A ação dos oficiais de ligação tem um papel de decisiva importância na luta contra o crime organizado de natureza transnacional, em especial em áreas como o combate ao tráfico de estupefacientes e crimes relacionados, e ao terrorismo.
 
-Neste contexto, torna-se necessário decidir acerca da prorrogação da comissão de serviço do Inspetor António José Coelho Duarte Alves, nomeado oficial de ligação para a EUROPOL através da Portaria n.º 193/2007, de 22 de janeiro, publicada no Diário da República, 2.ª Série, n.º 27, de 7 de fevereiro, e anteriormente prorrogada pela Portaria n.º 50/2010, de 5 de janeiro, publicada no Diário da República, 2.ª Série, n.º 10, de 15 de janeiro.
+Neste contexto, torna-se necessário decidir acerca da prorrogação da comissão de serviço do Inspetor [nome], nomeado oficial de ligação para a EUROPOL através da Portaria n.º 193/2007, de 22 de janeiro, publicada no Diário da República, 2.ª Série, n.º 27, de 7 de fevereiro, e anteriormente prorrogada pela Portaria n.º 50/2010, de 5 de janeiro, publicada no Diário da República, 2.ª Série, n.º 10, de 15 de janeiro.
 
 Decorre do disposto no n.º 2 do artigo 145.º do referido diploma que é permitida a prorrogação da comissão de serviço, havendo para o efeito que considerar que o Inspetor está perfeitamente adaptado às suas funções, demonstrou ser detentor de perfil adequado e continua a revelar elevados níveis de desempenho.
 
@@ -111,7 +112,7 @@ Assim, ao abrigo do disposto no artigo 145.º do [Decreto-Lei n.º 275-A/2000](h
 
 ###### Artigo único
 
-É prorrogada, a partir de 22 de janeiro de 2013 e por um período de três anos, a comissão de serviço do Inspetor António José Coelho Duarte Alves, como oficial de ligação para a EUROPOL.
+É prorrogada, a partir de 22 de janeiro de 2013 e por um período de três anos, a comissão de serviço do Inspetor [nome], como oficial de ligação para a EUROPOL.
 
 19 de junho de 2014. - A Ministra da Justiça, Paula Maria von Hafe Teixeira da Cruz. - O Secretário de Estado dos Negócios Estrangeiros e da Cooperação, Luís Álvaro Barbosa de Campos Ferreira.
 

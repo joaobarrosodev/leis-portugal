@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ João Carlos da Silva Simões, Presidente da União das Freguesias de Alcoutim e
 
 Mais torno público que o projeto de regulamento encontra-se afixado na sede e delegação da Freguesia, Rua do Caminho Velho s/n, edifício da antiga escola primária em Alcoutim e na delegação do Pereiro, EN 124, 8970-304 Pereiro, onde pode ser consultado e sobre ele formular quaisquer sugestões, reclamações ou observações.
 
-Os eventuais contributos podem ser endereçados para o fax 281546127, endereço eletrónico ufap.geral@gmail.com, ou para as moradas acima referidas.
+Os eventuais contributos podem ser endereçados para o fax [número], endereço eletrónico [número], ou para as moradas acima referidas.
 
 Para constar se lavrou o presente edital e outros de igual teor que vão ser afixados nos lugares de estilo.
 

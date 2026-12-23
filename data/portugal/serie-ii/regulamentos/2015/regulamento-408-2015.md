@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,7 +165,7 @@ O presente Regulamento tem por objeto a definição das condições gerais de or
 
 1 - Os interessados na ocupação de um lugar na Feira anual de outubro deverão apresentar a sua candidatura, corretamente instruída, durante o período estabelecido para o efeito, em impresso próprio e em conformidade com o que mais se dispõe no presente Regulamento.
 
-2 - As candidaturas deverão ser dirigidas à Câmara Municipal de Vila Franca de Xira, Comissão coordenadora da feira anual de outubro - Serviço de Turismo - rua Dr. Manuel de Arriaga, 24 rc, 2600-186 Vila Franca de Xira até ao termo do prazo indicado no edital referido no artigo anterior.
+2 - As candidaturas deverão ser dirigidas à Câmara Municipal de Vila Franca de Xira, Comissão coordenadora da feira anual de outubro - Serviço de Turismo - rua Dr. [nome], 24 rc, 2600-186 Vila Franca de Xira até ao termo do prazo indicado no edital referido no artigo anterior.
 
 3 - Não serão admitidas as candidaturas recebidas após a data e hora limite indicadas no edital referido no n.º 2 deste artigo, não sendo também permitidas instalações de jogos de fortuna ou azar, entendendo-se por estes aqueles cujo resultado assente exclusiva ou fundamentalmente na sorte, ou quaisquer outros que pela natureza da atividade envolvam risco ou probabilidade de perda de dinheiro ou outros valores economicamente avaliáveis.
 
@@ -199,7 +201,7 @@ j) Original do certificado de inspeção emitido pela entidade competente comple
 
 3 - A seleção dos candidatos será realizada com base nos critérios estabelecidos no artigo 7.º do presente Regulamento.
 
-4 - Efetuada a atribuição provisória dos lugares por adjudicação, será afixada uma listagem ordenada dos candidatos selecionados na entrada do edifício sito na rua Dr. Manuel de Arriaga n.º 24, rc e publicada no site da câmara municipal, sem prejuízo do disposto no número seguinte.
+4 - Efetuada a atribuição provisória dos lugares por adjudicação, será afixada uma listagem ordenada dos candidatos selecionados na entrada do edifício sito na rua Dr. [nome] n.º 24, rc e publicada no site da câmara municipal, sem prejuízo do disposto no número seguinte.
 
 5 - Os candidatos a quem forem atribuídos lugares têm 10 dias úteis a contar da data de afixação da listagem na entrada do edifício mencionado no número anterior, para se pronunciarem por escrito sobre o projeto de decisão constante da mesma.
 

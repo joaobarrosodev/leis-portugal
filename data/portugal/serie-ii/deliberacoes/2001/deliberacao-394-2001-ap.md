@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 394/2001 - AP. - Por deliberação do conselho de administração de 18 de Janeiro de 2001:
 
-Emílio Gomes Venâncio - nomeado em comissão de serviço, por urgente conveniência de serviço, com efeitos a 22 de Janeiro de 2001, precedendo concurso, para a categoria de tesoureiro do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos da alínea a) do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e dos Decretos-Leis n.os [353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, e [404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde o escalão 1, índice 250.
+[nome] - nomeado em comissão de serviço, por urgente conveniência de serviço, com efeitos a 22 de Janeiro de 2001, precedendo concurso, para a categoria de tesoureiro do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos da alínea a) do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e dos Decretos-Leis n.os [353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, e [404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde o escalão 1, índice 250.
 
 19 de Janeiro de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

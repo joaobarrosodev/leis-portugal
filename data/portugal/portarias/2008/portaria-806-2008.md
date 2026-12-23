@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:455148:por
 title: Portaria n.º 806/2008
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Maria do Resgate Teixeira de Mello Mouzinho Almadanim a zona de caça turística
-  da Herdade dos Fartos, englobando o prédio rústico denominado Herdade dos Fartos, sito na freguesia de São Cristóvão, município
-  de Montemor-o-Novo (processo n.º 4974-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade dos Fartos, englobando o prédio
+  rústico denominado Herdade dos Fartos, sito na freguesia de São Cristóvão, município de Montemor-o-Novo (processo n.º 4974-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -114,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Montemor-o-Novo:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos de igual duração, a Maria do Resgate Teixeira de Mello Mousinho Almadanim, com o número de identificação fiscal 152406964 e sede na Avenida de Gago Coutinho, 11, 7050-096 Montemor-o-Novo, a zona de caça turística da Herdade dos Fartos (processo n.º 4974-DGRF), englobando o prédio rústico denominado Herdade dos Fartos, sito na freguesia de São Cristóvão, município de Montemor-o-Novo, com a área de 714 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos de igual duração, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade dos Fartos (processo n.º 4974-DGRF), englobando o prédio rústico denominado Herdade dos Fartos, sito na freguesia de São Cristóvão, município de Montemor-o-Novo, com a área de 714 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A concessão de terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até ao máximo de 10 % da área total da zona de caça.
 

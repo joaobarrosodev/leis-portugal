@@ -4,8 +4,7 @@ id: pt:dre:2777585:por
 title: Resolução n.º 113/2001 (2.ª série)
 short_title: null
 summary: Exonera, a seu pedido, do cargo de gestor do eixo prioritário do Fundo Social Europeu (FSE) do Programa Operacional
-  de Assistência Técnica ao QCA III o licenciado Francisco Ventura Ramos e procede à nomeação do licenciado António Luís Alves
-  Landeira para o mesmo cargo
+  de Assistência Técnica ao QCA III o licenciado [nome] e procede à nomeação do licenciado [nome] para o mesmo cargo
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -80,7 +81,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:3117243:por
-  label: "Exonerado António Luís Alves Landeira pela RES.59/2002(2ªSÉRIE).2002.06.12.PCM DR.IIS [163] de 17/Jul/2002\0\0"
+  label: "Exonerado [nome] pela RES.59/2002(2ªSÉRIE).2002.06.12.PCM DR.IIS [163] de 17/Jul/2002\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/59-2002-3117243
   date: '2002-06-12'
 - type: cites
@@ -109,16 +110,16 @@ No âmbito do QCA III, foi aprovado, através da Decisão da Comissão Europeia 
 
 Dispõe ainda o Programa Operacional que a gestão do eixo prioritário relativo ao FSE incumbe ao presidente do Instituto de Gestão do Fundo Social Europeu.
 
-Neste contexto, foi nomeado, nos termos do artigo 12.º, n.º 2, do anexo I à Resolução de Conselho de Ministros n.º 27/2000, de 16 de Maio, o licenciado Francisco Ventura Ramos como gestor do eixo prioritário do FSE do Programa Operacional de Assistência Técnica ao QCA III.
+Neste contexto, foi nomeado, nos termos do artigo 12.º, n.º 2, do anexo I à Resolução de Conselho de Ministros n.º 27/2000, de 16 de Maio, o licenciado [nome] como gestor do eixo prioritário do FSE do Programa Operacional de Assistência Técnica ao QCA III.
 
-Considerando que o licenciado Francisco Ventura Ramos foi exonerado, a seu pedido, do cargo de presidente do Instituto de Gestão do Fundo Social Europeu, torna-se necessário exonerá-lo do cargo de gestor do eixo prioritário do FSE do Programa de Assistência Técnica ao QCA III e consequentemente nomear o novo gestor deste eixo.
+Considerando que o licenciado [nome] foi exonerado, a seu pedido, do cargo de presidente do Instituto de Gestão do Fundo Social Europeu, torna-se necessário exonerá-lo do cargo de gestor do eixo prioritário do FSE do Programa de Assistência Técnica ao QCA III e consequentemente nomear o novo gestor deste eixo.
 
 Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o gestor do eixo prioritário do Fundo Social Europeu do Programa de Assistência Técnica ao QCA III, licenciado Francisco Ventura Ramos, com efeitos a partir de 5 de Julho de 2001.
+1 - Exonerar, a seu pedido, o gestor do eixo prioritário do Fundo Social Europeu do Programa de Assistência Técnica ao QCA III, licenciado [nome], com efeitos a partir de 5 de Julho de 2001.
 
-2 - Nomear gestor do eixo prioritário do Fundo Social Europeu do Programa de Assistência Técnica ao QCA III o licenciado António Luís Alves Landeira, que exercerá as funções em apreço a título gratuito e junto do Ministro do Trabalho e da Solidariedade, com efeitos a partir da data da sua nomeação como presidente do Instituto de Gestão do Fundo Social Europeu, com efeitos a partir de 1 de Agosto de 2001.
+2 - Nomear gestor do eixo prioritário do Fundo Social Europeu do Programa de Assistência Técnica ao QCA III o licenciado [nome], que exercerá as funções em apreço a título gratuito e junto do Ministro do Trabalho e da Solidariedade, com efeitos a partir da data da sua nomeação como presidente do Instituto de Gestão do Fundo Social Europeu, com efeitos a partir de 1 de Agosto de 2001.
 
 23 de Agosto de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

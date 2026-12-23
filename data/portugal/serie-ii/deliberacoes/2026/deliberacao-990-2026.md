@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1163084300:por
 title: Deliberação n.º 990/2026
 short_title: null
-summary: Designação, em regime de substituição, de Elisabete da Conceição Alves Cancela Vieira para o cargo de diretora da
-  Unidade de Contratação Pública.
+summary: Designação, em regime de substituição, de [nome] para o cargo de diretora da Unidade de Contratação Pública.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 # Deliberação n.º 990/2026
 
-Ao abrigo do disposto no n.º 1 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugado com o n.º 2 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, o Conselho Diretivo da Casa Pia de Lisboa, I. P., deliberou, em reunião de 5 de agosto de 2026, designar, em regime de substituição, Elisabete da Conceição Alves Cancela Vieira para exercer o cargo de Diretora da Unidade de Contratação Pública, criada pela [Deliberação n.º 832/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/832-2026-1150573758), de 22 de julho, cargo de direção intermédia de 2.º grau, com efeitos a 1 de setembro de 2026.
+Ao abrigo do disposto no n.º 1 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugado com o n.º 2 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, o Conselho Diretivo da Casa Pia de Lisboa, I. P., deliberou, em reunião de 5 de agosto de 2026, designar, em regime de substituição, [nome] para exercer o cargo de Diretora da Unidade de Contratação Pública, criada pela [Deliberação n.º 832/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/832-2026-1150573758), de 22 de julho, cargo de direção intermédia de 2.º grau, com efeitos a 1 de setembro de 2026.
 
 Foi ainda autorizada à designada a opção pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, nos termos do n.º 3 do artigo 31.º do referido Estatuto do Pessoal Dirigente.
 
@@ -105,14 +106,6 @@ A nota curricular da designada é publicada em anexo à presente deliberação, 
 
 ## ANEXO — Nota curricular
 
-Elisabete da Conceição Alves Cancela Vieira é licenciada em Administração Regional e Autárquica pela Universidade Independente de Lisboa e possui uma pós-graduação em Direito e Prática da Contratação Pública pela Universidade Católica Portuguesa.
-
-Frequentou diversas ações de formação no âmbito das funções exercidas, designadamente nas áreas do Código dos Contratos Públicos, compras e plataformas eletrónicas, logística, compras ecológicas, gestão e fiscalização de contratos, aprovisionamento, chefia, liderança e gestão de equipas.
-
-Iniciou o seu percurso profissional na Administração Pública na Câmara Municipal de Rio Maior. Em 1993 ingressou nos Serviços Municipalizados de Água e Saneamento de Sintra, onde, entre maio de 2001 e abril de 2025, exerceu funções na carreira de técnico superior na Divisão Financeira e Contratação do Departamento Administrativo e Financeiro.
-
-Desde maio de 2025 exerce funções na carreira e categoria de técnico superior na Divisão de Gestão Financeira da Direção de Serviços de Informação, Gestão e Administração da Direção-Geral de Agricultura e Desenvolvimento Rural.
-
-Ao longo do seu percurso profissional adquiriu experiência consolidada nas áreas da gestão financeira, contratação pública, compras públicas, aprovisionamento, logística, gestão e acompanhamento de contratos e organização administrativa.
+[…]
 
 320035341

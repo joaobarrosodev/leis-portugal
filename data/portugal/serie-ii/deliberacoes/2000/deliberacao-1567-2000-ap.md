@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1567/2000 - AP. - Por deliberação dos conselhos das Administrações Regionais de Saúde de Lisboa e Vale do Tejo e do Centro de 7 de Junho e de 29 de Junho de 2000, respectivamente:
 
-Emília Maria da Costa Cruz, enfermeira do quadro de pessoal do Hospital de Pulido Valente - autorizada a requisição neste Hospital, por mais um ano. (Isenta de visto do Tribunal de Contas.)
+[nome], enfermeira do quadro de pessoal do Hospital de Pulido Valente - autorizada a requisição neste Hospital, por mais um ano. (Isenta de visto do Tribunal de Contas.)
 
 17 de Agosto de 2000. - O Presidente do Conselho de Administração, Jorge Manuel Oliveira Santos.

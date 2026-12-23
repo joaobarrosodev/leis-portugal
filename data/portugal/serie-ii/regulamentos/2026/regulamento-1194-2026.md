@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -708,19 +710,19 @@ O presente regulamento entra em vigor e produz efeitos no 30.º dia após a data
 
 Os Parques de Estacionamento apresentam, atualmente, a seguinte capacidade:
 
-a) Capitão Leitão, com capacidade para estacionamento de 100 veículos automóveis, distribuídos por 4 pisos, com 3 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo, dispondo igualmente 16 lugares para bicicleta em biciparque;
+a) [nome], com capacidade para estacionamento de 100 veículos automóveis, distribuídos por 4 pisos, com 3 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo, dispondo igualmente 16 lugares para bicicleta em biciparque;
 
-b) Conde Ferreira, com capacidade para estacionamento de 215 veículos automóveis, distribuídos por 3 pisos, com 4 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo, dispondo igualmente 16 lugares para bicicleta em biciparque;
+b) [nome], com capacidade para estacionamento de 215 veículos automóveis, distribuídos por 3 pisos, com 4 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo, dispondo igualmente 16 lugares para bicicleta em biciparque;
 
-c) Bento Gonçalves com capacidade para estacionamento de 142 veículos automóveis, distribuídos por 2 pisos, com 4 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo;
+c) [nome] com capacidade para estacionamento de 142 veículos automóveis, distribuídos por 2 pisos, com 4 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo;
 
-d) Luísa Sigeia com capacidade para estacionamento de 158 veículos automóveis, distribuídos por 3 pisos, com 4 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo dispondo igualmente 16 lugares para bicicleta em biciparque;
+d) [nome] com capacidade para estacionamento de 158 veículos automóveis, distribuídos por 3 pisos, com 4 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo dispondo igualmente 16 lugares para bicicleta em biciparque;
 
 e) Laranjeiro, com capacidade para estacionamento de 153 veículos automóveis, distribuídos por 2 pisos, com 4 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo, dispondo igualmente 16 lugares para bicicleta em biciparque;
 
 f) Afonso Henriques com capacidade para estacionamento de 55 veículos automóveis, distribuídos por 1 piso, com 3 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo;
 
-g) Comandante António Feio, com capacidade para estacionamento de 110 veículos automóveis, distribuídos por 3 pisos, com 5 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo.
+g) Comandante [nome], com capacidade para estacionamento de 110 veículos automóveis, distribuídos por 3 pisos, com 5 lugares destinados a pessoas de mobilidade reduzida, grávidas e acompanhantes de crianças de colo.
 
 ## ANEXO II — Tarifário Geral dos Regimes de Utilização
 

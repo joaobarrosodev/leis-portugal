@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1636671:por
 title: Despacho (extracto) n.º 2801/2009
 short_title: null
-summary: Nomeação, mediante reclassificação, na categoria de assistente administrativo da auxiliar administrativa Orlanda
-  Igerski
+summary: Nomeação, mediante reclassificação, na categoria de assistente administrativo da auxiliar administrativa [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Despacho (extracto) n.º 2801/2009
 
-Orlanda Aparecida Igerski - Auxiliar Administrativa do Quadro Único de Vinculação do Pessoal dos Serviços Externos do Ministério dos Negócios Estrangeiros - pessoal administrativo, afecta ao Consulado de Portugal em Curitiba.
+[nome] - Auxiliar Administrativa do Quadro Único de Vinculação do Pessoal dos Serviços Externos do Ministério dos Negócios Estrangeiros - pessoal administrativo, afecta ao Consulado de Portugal em Curitiba.
 
 Despacho do Secretário-Geral de 18 de Dezembro de 2008, nomeando-a definitivamente, mediante reclassificação, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de Assistente Administrativa.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 370/2000 (2.ª série)
 
-Portaria n.º 370/2000 (2.ª série). - Mandam o Chefe do Estado-Maior General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar a contar de 20 de Janeiro de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 245580, cabo L Carlos Alberto Paraíso da Silva, do cargo "SJE-8123 - staff assistant disbursing (Ex E-4403)" sendo na mesma data substituído pelo 139469 1 SAR L, António Eduardo Mendes Moreira, no Quartel-General Regional Sul do Atlântico.
+Portaria n.º 370/2000 (2.ª série). - Mandam o Chefe do Estado-Maior General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar a contar de 20 de Janeiro de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número], cabo L [nome], do cargo "SJE-8123 - staff assistant disbursing (Ex E-4403)" sendo na mesma data substituído pelo [número] SAR L, [nome], no Quartel-General Regional Sul do Atlântico.
 
 2 de Março de 2000. - O Chefe do Estado-Maior General das Forças Armadas, Gabriel Augusto do Espírito Santo, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

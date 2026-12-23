@@ -107,19 +107,19 @@ Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da C
 
 Artigo único. É mantida a validade dos contratos de compra e venda a que se referem as escrituras a seguir indicadas se no prazo de três meses, contados da publicação dêste decreto-lei, fôr efectuado o pagamento das sisas devidas:
 
-Escritura de 8 de Dezembro de 1933, lavrada a fl. 97 v do liv. n.º 543/4 de notas para actos e contratos entre vivos do cartório do notário da cidade de Lisboa, Alberto Carlos de Pinho, em que foi comprador Luiz de Carvalho e Silva.
+Escritura de 8 de Dezembro de 1933, lavrada a fl. 97 v do liv. n.º 543/4 de notas para actos e contratos entre vivos do cartório do notário da cidade de Lisboa, Alberto Carlos de Pinho, em que foi comprador [nome].
 
-De 27 de Dezembro de 1933, lavrada de fls. 21 v a 23 v do liv. n.º 1:290 de notas do cartório do notário de Lisboa, Manuel Facco Viana, em que foi comprador o Dr. Raúl da Costa Gonçalves, como representante de seus filhos menores José Manuel Arsénio Tavares Dias da Costa Gonçalves, Nuno Arsénio Tavares Dias da Costa Gonçalves, Rui Arsénio Tavares Dias da Costa Gonçalves, Maria das Dores Arsénio Tavares Dias da Costa Gonçalves, Maria da Conceição Arsénio Tavares Dias da Costa Gonçalves e Maria da Graça Arsénio Tavares Dias da Costa Gonçalves.
+De 27 de Dezembro de 1933, lavrada de fls. 21 v a 23 v do liv. n.º 1:290 de notas do cartório do notário de Lisboa, Manuel Facco Viana, em que foi comprador o Dr. [nome], como representante de seus filhos menores [nome], [nome], [nome], [nome], [nome] e [nome].
 
-De 14 de Julho de 1933, lavrada a fl. 32 v do liv. n.º 1:272 de notas do cartório do mesmo notário, em que foi compradora D. Elsa Beatrice Santos.
+De 14 de Julho de 1933, lavrada a fl. 32 v do liv. n.º 1:272 de notas do cartório do mesmo notário, em que foi compradora D. [nome].
 
-De 27 de Novembro de 1933, lavrada a fl. 93 do liv. n.º 94-A de notas do cartório do notário da mesma cidade Mário Rodrigues, em que foi comprador o Dr. Manuel Antunes Prior.
+De 27 de Novembro de 1933, lavrada a fl. 93 do liv. n.º 94-A de notas do cartório do notário da mesma cidade Mário Rodrigues, em que foi comprador o Dr. [nome].
 
-De 31 de Outubro de 1933, lavrada a fl. 56 do liv. n.º 94-A de notas do cartório do notário da mesma cidade Eugénio de Carvalho e Silva, em que foram compradores António Augusto Baptista e espôsa, representados por José Maria de Sousa Lima.
+De 31 de Outubro de 1933, lavrada a fl. 56 do liv. n.º 94-A de notas do cartório do notário da mesma cidade Eugénio de Carvalho e Silva, em que foram compradores [nome] e espôsa, representados por [nome].
 
-De 18 de Setembro de 1933, lavrada a fl. 38 v do liv. n.º 1:363 de notas do cartório do notário da mesma cidade Maia Mendes, em que foi compradora D. Adelaide Soares de Azevedo.
+De 18 de Setembro de 1933, lavrada a fl. 38 v do liv. n.º 1:363 de notas do cartório do notário da mesma cidade Maia Mendes, em que foi compradora D. [nome].
 
-De 1 de Março de 1933, lavrada a fl. 112 v do liv. n.º 560 de notas do cartório do notário da mesma cidade José António de Azevedo Borralho Júnior, em que foi comprador Alípio Leitão.
+De 1 de Março de 1933, lavrada a fl. 112 v do liv. n.º 560 de notas do cartório do notário da mesma cidade José António de Azevedo Borralho Júnior, em que foi comprador [nome].
 
 Publique-se e cumpra-se como nêle se contém.
 

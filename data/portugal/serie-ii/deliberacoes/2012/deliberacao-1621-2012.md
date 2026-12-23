@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1669288:por
 title: Deliberação n.º 1621/2012
 short_title: null
-summary: Dr. João Miguel Gouveia Franco - designado, em regime de substituição, em cargo de direção intermédia de 1.º grau
+summary: Dr. [nome] - designado, em regime de substituição, em cargo de direção intermédia de 1.º grau
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal, I. P. (INML, I. P.), em sessão de 24 de julho de 2012:
 
-Dr. João Miguel Gouveia Franco, assessor de medicina legal - designado para o cargo de diretor do Serviço de Toxicologia Forense da Delegação do Centro do INML, I. P., em regime de substituição, com efeitos a partir de 6 de agosto de 2012, nos termos das disposições conjugadas do artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterado e republicado pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, e do n.º 1 do artigo 11.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de abril.
+Dr. [nome], assessor de medicina legal - designado para o cargo de diretor do Serviço de Toxicologia Forense da Delegação do Centro do INML, I. P., em regime de substituição, com efeitos a partir de 6 de agosto de 2012, nos termos das disposições conjugadas do artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterado e republicado pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, e do n.º 1 do artigo 11.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de abril.
 
 (Não carece de visto ou declaração de conformidade do Tribunal de Contas.)
 

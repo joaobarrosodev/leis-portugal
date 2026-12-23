@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1095/2004 - AP. - Por deliberação de 4 de Abril de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Sviatlana Mikhailovna Hryshkina, clínica geral - ratificada a celebração de contrato de trabalho a termo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, com início em 20 de Fevereiro de 2004.
+[nome], clínica geral - ratificada a celebração de contrato de trabalho a termo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, com início em 20 de Fevereiro de 2004.
 
 26 de Maio de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

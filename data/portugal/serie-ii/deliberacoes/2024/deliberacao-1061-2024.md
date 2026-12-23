@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:877061499:por
 title: Deliberação n.º 1061/2024
 short_title: null
-summary: Homologa a deliberação do júri das provas de habilitação na área de aquacultura do Doutor Pedro Marques Pousão Ferreira.
+summary: Homologa a deliberação do júri das provas de habilitação na área de aquacultura do Doutor [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1061/2024
 
-Nos termos e para os efeitos do disposto no n.º 5 do artigo 35.º do Estatuto da Carreira de Investigação Científica, aprovado pelo [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de abril, na sua redação atual, dá-se adequada publicidade à deliberação do Conselho Diretivo deste instituto, exarada no ponto 2 da ata n.º 65/2024, de 2 de julho, através da qual foi homologada com efeitos a 28 de junho de 2024, a deliberação do júri das provas de habilitação na área de aquacultura, do Doutor Pedro Marques Pousão Ferreira, o qual foi aprovado por unanimidade.
+Nos termos e para os efeitos do disposto no n.º 5 do artigo 35.º do Estatuto da Carreira de Investigação Científica, aprovado pelo [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de abril, na sua redação atual, dá-se adequada publicidade à deliberação do Conselho Diretivo deste instituto, exarada no ponto 2 da ata n.º 65/2024, de 2 de julho, através da qual foi homologada com efeitos a 28 de junho de 2024, a deliberação do júri das provas de habilitação na área de aquacultura, do Doutor [nome], o qual foi aprovado por unanimidade.
 
 5 de julho de 2024. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

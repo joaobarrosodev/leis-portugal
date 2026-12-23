@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Considerando que:
 
 A [Resolução do Conselho de Ministros n.º 1/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2025-904259273), publicada na 1.ª série do Diário da República, n.º 13, de 20 de janeiro de 2025, designou o Vice-Presidente do Conselho de Administração da AMT, Ricardo Ferreira Reis, que iniciou o seu mandato a 1 de março de 2025;
 
-A [Resolução do Conselho de Ministros n.º 63/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2025-911303072), publicada na 1.ª série do Diário da República, n.º 54, de 18 de março de 2025, designou o Vogal do Conselho de Administração da AMT, Luís Trindade Santos, que iniciou funções a 1 de abril de 2025;
+A [Resolução do Conselho de Ministros n.º 63/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2025-911303072), publicada na 1.ª série do Diário da República, n.º 54, de 18 de março de 2025, designou o Vogal do Conselho de Administração da AMT, [nome], que iniciou funções a 1 de abril de 2025;
 
 A [Deliberação n.º 994/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/994-2025-927366452), de 17 de julho de 2025, publicada na 2.ª série do Diário da República, n.º 147, de 1 de agosto de 2025, procedeu à distribuição de pelouros e delegação de competências nos membros do Conselho de Administração da AMT;
 
@@ -135,7 +137,7 @@ ii) Autorizar, dentro dos limites legais em vigor, as alterações orçamentais 
 
 iii) Decidir da cobrança coerciva de taxas e contribuições, ou quaisquer outras dívidas nos termos da lei.
 
-4 - Delegar na Vogal do Conselho de Administração, Paula Braz Machado, os poderes e competências para dirigir, fiscalizar e praticar todos os atos de gestão corrente sobre as matérias do(a):
+4 - Delegar na Vogal do Conselho de Administração, [nome], os poderes e competências para dirigir, fiscalizar e praticar todos os atos de gestão corrente sobre as matérias do(a):
 
 a) [...]
 
@@ -171,7 +173,7 @@ iv) Preparação dos processos de contraordenação para efeitos de execução c
 
 5 - [...]
 
-6 - Delegar no Vogal do Conselho de Administração, Luís Trindade Santos, os poderes e competências para dirigir, fiscalizar e praticar todos os atos de gestão corrente sobre as matérias do(a):
+6 - Delegar no Vogal do Conselho de Administração, [nome], os poderes e competências para dirigir, fiscalizar e praticar todos os atos de gestão corrente sobre as matérias do(a):
 
 a) [...]
 
@@ -217,7 +219,7 @@ iv) Autorizar despesas referentes ao pagamento de taxas de justiça;
 
 v) Assinar os contratos de aquisição de bens e serviços em representação da AMT.
 
-7 - Delegar no Vogal do Conselho de Administração, Luís Trindade Santos, no âmbito dos procedimentos promovidos ao abrigo do CCP, a competência para autorizar despesas com locação, aquisição de bens e serviços e realização de empreitadas e praticar os demais atos da competência do órgão competente, incluindo adjudicação, para a decisão de contratar, bem como as competências do contraente público em sede de execução de contratos, salvaguardadas as disposições legais e regulamentares aplicáveis, bem como autorizar a assunção de compromissos plurianuais até ao limite máximo de 20 000,00 (vinte mil euros), acrescido de IVA à taxa legal em vigor.
+7 - Delegar no Vogal do Conselho de Administração, [nome], no âmbito dos procedimentos promovidos ao abrigo do CCP, a competência para autorizar despesas com locação, aquisição de bens e serviços e realização de empreitadas e praticar os demais atos da competência do órgão competente, incluindo adjudicação, para a decisão de contratar, bem como as competências do contraente público em sede de execução de contratos, salvaguardadas as disposições legais e regulamentares aplicáveis, bem como autorizar a assunção de compromissos plurianuais até ao limite máximo de 20 000,00 (vinte mil euros), acrescido de IVA à taxa legal em vigor.
 
 8 - [...]
 

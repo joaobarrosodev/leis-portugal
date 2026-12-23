@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ validation:
 
 Nos termos do Anexo II do Despacho n.º 3186/2024, publicado no DR, 2.ª série, n.º 61, de 26 de março, que autorizou a abertura do presente procedimento, e o disposto no artigo 20.º, n.º 1, do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de abril, sob proposta do Conselho Científico do Laboratório Nacional de Energia e Geologia, I. P., torna-se público que por deliberação de 04 de outubro de 2024 do Conselho Diretivo, foi nomeado o Júri do concurso externo para recrutamento de 1 (um) investigador auxiliar na área científica de Recursos Endógenos (para a transição energética), aplicação de métodos analíticos de inteligência artificial e análise de risco climático (e outros), com a seguinte composição:
 
-Presidente: Maria Teresa Costa Pereira da Silva Ponce de Leão - Professora Auxiliar e Presidente do Conselho Diretivo do Laboratório Nacional de Energia e Geologia, I. P.
+Presidente: [nome] - Professora Auxiliar e Presidente do Conselho Diretivo do Laboratório Nacional de Energia e Geologia, I. P.
 
 Vogais:
 
-Helder José Perdigão Gonçalves - Investigador Principal com Habilitação e Vogal do Conselho Diretivo do Laboratório Nacional de Energia e Geologia, I. P.
+[nome] - Investigador Principal com Habilitação e Vogal do Conselho Diretivo do Laboratório Nacional de Energia e Geologia, I. P.
 
-Karen Hanghoj - Presidente do British Geological Survey e Professora Honorária da University College London.
+[nome] - Presidente do British Geological Survey e Professora Honorária da University College London.
 
-Paula Fernanda Varandas Ferreira - Professora Associada da Universidade do Minho.
+[nome] - Professora Associada da Universidade do Minho.
 
-Rui Ferreira dos Santos - Professor Catedrático da Universidade Nova de Lisboa.
+[nome] - Professor Catedrático da Universidade Nova de Lisboa.
 
 26 de outubro de 2024. - A Presidente do Conselho Diretivo, Teresa Ponce de Leão.
 

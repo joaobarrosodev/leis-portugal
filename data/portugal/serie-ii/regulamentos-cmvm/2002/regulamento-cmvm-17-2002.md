@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Regulamento da CMVM n.º 17/2002. - Altera o artigo 58.º do [Regulamento da CMV
 
 Mantêm-se os princípios da definição do prazo de validade das ordens pelos investidores e, em caso de silêncio destes, da validade para o dia em que são transmitidas. No entanto, alarga-se até um ano o prazo de validade que as ordens podem ter. Contudo, confere-se aos intermediários financeiros a possibilidade de estabelecerem prazos de validade inferiores.
 
-Assim, nos termos da alínea b) do artigo 353.º do Código dos Valores Mobiliários, ouvidas a Euronext Lisbon, a Associação Portuguesa de Bancos e a Associação Portuguesa de Sociedades Corretoras e Financeiras de Corretagem, o Conselho Directivo da Comissão do Mercado de Valores Mobiliários aprovou o seguinte Regulamento:
+Assim, nos termos da alínea b) do artigo 353.º do Código dos Valores Mobiliários, ouvidas a [nome], a Associação Portuguesa de Bancos e a Associação Portuguesa de Sociedades [nome], o Conselho Directivo da Comissão do Mercado de Valores Mobiliários aprovou o seguinte Regulamento:
 
 ###### Artigo 1.º
 

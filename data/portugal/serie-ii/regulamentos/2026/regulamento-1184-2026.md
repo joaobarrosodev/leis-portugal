@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -286,7 +288,7 @@ Minuta de Acordo de Doutoramento em Regime de Cotutela Internacional, em portugu
 | --- | --- | --- |
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1173180181/1173180016.png) |  |  |
 | Minuta de Acordo de Doutoramento em Regime de Cotutela Internacional |  | Template for International Cotutelle Doctoral Agreement |
-| Com o objetivo comum de promover a cooperação científica entre os programas de investigação e favorecer a mobilidade de doutorandos entre as Universidades,O Iscte - Instituto Universitário de Lisboa (Iscte), Portugal, situado na Av. Das Forças Armadas, 1649-026 Lisboa, Portugal, e representado pela Professora Doutora Maria Helena Chaves Carreiras, Reitora, |  | With the shared objective of promoting scientific cooperation between research programmes and fostering doctoral student mobility between universities,Iscte - University Institute of Lisbon (Iscte), Portugal, located at Av. das Forças Armadas, 1649-026 Lisbon, Portugal, represented by Professor Maria Helena Chaves Carreiras, Rector, |
+| Com o objetivo comum de promover a cooperação científica entre os programas de investigação e favorecer a mobilidade de doutorandos entre as Universidades,O Iscte - Instituto Universitário de Lisboa (Iscte), Portugal, situado na Av. Das Forças Armadas, 1649-026 Lisboa, Portugal, e representado pela Professora Doutora Maria Helena Chaves Carreiras, Reitora, |  | With the shared objective of promoting scientific cooperation between research programmes and fostering doctoral student mobility between universities,Iscte - University Institute of Lisbon (Iscte), Portugal, located at Av. [morada]-026 Lisbon, Portugal, represented by Professor [nome], Rector, |
 | e a Universidade de XXXXX, situada na XXX, e representada por XXXXX, |  | and XXXXX University, located at XXXXX, represented by XXXXX, |
 | celebram o presente acordo de doutoramento em regime de cotutela internacional em [área científica], de (nome do/a estudante), nascido/a em XXX, de nacionalidade XXX, com o documento de identificação n.º XXX. |  | hereby enter into this International Cotutelle Doctoral Agreement in the field of [scientific field], concerning [student’s full name], born in XXXXX, holding XXXXX nationality, and identified by passport/identification document no. XXXXX. |
 | Enquadramento legislativo |  | Legal framework |
@@ -302,11 +304,11 @@ Minuta de Acordo de Doutoramento em Regime de Cotutela Internacional, em portugu
 | O(A) estudante de doutoramento deverá efetuar um período de trabalho em cada uma das instituições parceiras, sob a responsabilidade de um(a) orientador(a) de cada instituição, que exercerá todas as suas funções em colaboração com os(as) outros(as) orientador(es) de tese.O período de trabalho realizado no Iscte terá a duração mínima de 1 ano letivo (correspondente a pelo menos 9 meses de presença efetiva), devendo este decorrer em momento posterior à assinatura do presente acordo. |  | The doctoral student shall undertake periods of study and research at each partner institution under the supervision of one supervisor appointed by each institution. Each supervisor shall perform their duties in close collaboration with the other thesis supervisor(s).The period spent at Iscte shall correspond to a minimum of one academic year (equivalent to at least nine months of effective presence) and shall take place after the signature of this Agreement. |
 | O(A) estudante de doutoramento estará nas instituições, durante:No Iscte:- 1.º Semestre XXXX/XXXX- 2.º Semestre XXXX/XXXX…Total (meses): XXUniversidade de XXXX:- 1.º Semestre XXXX/XXXX- 2.º Semestre XXXX/XXXX…Total (meses): XX |  | The doctoral student shall be present at the institutions, during:At Iscte:- 1st Semester XXXX/XXXX- 2nd Semester XXXX/XXXX…Total (months): XXUniversity of XXXX:- 1st Semester XXXX/XXXX- 2nd Semester XXXX/XXXX…Total (months): XX |
 | Termos e condições financeiras |  | Financial terms and conditions |
-| Artigo 4.º - Taxas devidas pela matrícula, inscrição e frequência |  | Article 4 - Fees and Tuition Costs |
+| Artigo 4.º - Taxas devidas pela matrícula, inscrição e frequência |  | Article 4 - Fees and [nome] |
 | 1 - É da responsabilidade do(a) estudante de doutoramento o pagamento das taxas administrativas exigidas por cada universidade para assegurar a sua condição de estudante regular, nomeadamente as referidas à taxa de matrícula e de seguro escolar aplicável. |  | 1 - The doctoral student shall be responsible for paying, at both institutions, any administrative fees required to maintain regular student status, including enrolment and student insurance fees. |
 | 2 - O pagamento das propinas de doutoramento é da responsabilidade do(a) estudante de doutoramento que o efetua em conformidade com o período de permanência em cada instituição, repartido da seguinte forma: |  | 2 - Tuition fees shall be borne by the doctoral student and paid according to the period spent at each institution, as follows: |
 | No Iscte:XXXXNa Universidade de:XXXX |  | At Iscte:XXXXAt XXXX University:XXXX |
-| Artigo 5.º - Despesas de deslocação e alojamento/estadia |  | Article 5 - Travel and Accommodation Expenses |
+| Artigo 5.º - Despesas de deslocação e alojamento/estadia |  | Article 5 - Travel and [nome] |
 | Serão da responsabilidade do(a) estudante de doutoramento as despesas de deslocação, e de alojamento/estadia resultantes do programa de estudos, incluindo as relativas à defesa da tese, quando aplicável. |  | The doctoral student shall be responsible for all travel, accommodation, and subsistence expenses arising from the programme of study and research, including expenses related to the thesis defence, where applicable. |
 | Artigo 6.º - Visto e seguro de saúde |  | Article 6 - Visa and Health Insurance |
 | São da responsabilidade do(a) estudante de doutoramento, anteriormente à execução do período de estudos na instituição parceira, todos os procedimentos e encargos relativos à obtenção de visto e à subscrição de um seguro de saúde válido para a duração da estadia. |  | Prior to undertaking any period of study or research at the partner institution, the doctoral student shall be responsible for all procedures and costs associated with obtaining the required visa and maintaining valid health insurance covering the entire duration of the stay. |
@@ -350,7 +352,7 @@ Minuta de Acordo de Doutoramento em Regime de Cotutela Internacional, em portugu
 | No Iscte: | At XXXXXXX University: |
 | Orientador(a) de TeseData: | SupervisorDate: |
 | Diretor(a) do Programa DoutoralData: | Director of the Doctoral ProgramDate: |
-| Maria Helena Chaves CarreirasReitoraData: | XXXXXRectorDate: |
+| [nome]: | XXXXXRectorDate: |
 | XXXThe studentDate: |  |
 
 Minuta de Formulário para recolha de dados a incluir no Acordo de Doutoramento em Regime de Cotutela Internacional, em português e inglês

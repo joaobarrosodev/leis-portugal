@@ -4,7 +4,7 @@ id: pt:dre:928825106:por
 title: Regulamento n.º 994/2025
 short_title: null
 summary: Alteração ao Regulamento do Concurso Especial de Acesso e Ingresso de Estudantes Internacionais na Escola Superior
-  de Saúde Egas Moniz (ESSEM).
+  de Saúde [nome] (ESSEM).
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ validation:
 
 # Regulamento n.º 994/2025
 
-A Egas Moniz - Cooperativa de Ensino Superior, CRL, entidade instituidora da Escola Superior de Saúde Egas Moniz (ESSEM), ao abrigo do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual, torna público a alteração ao [Regulamento n.º 500/2025](https://diariodarepublica.pt/dr/detalhe/regulamento/500-2025-915280902), de 17 de abril, publicado no Diário da República n.º 76, 2.ª série, referente ao Concurso Especial de Acesso e Ingresso de Estudantes Internacionais na ESSEM, após aprovação pelos órgãos competentes deste estabelecimento de ensino.
+A Egas Moniz - Cooperativa de Ensino Superior, CRL, entidade instituidora da Escola Superior de Saúde [nome] (ESSEM), ao abrigo do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual, torna público a alteração ao [Regulamento n.º 500/2025](https://diariodarepublica.pt/dr/detalhe/regulamento/500-2025-915280902), de 17 de abril, publicado no Diário da República n.º 76, 2.ª série, referente ao Concurso Especial de Acesso e Ingresso de Estudantes Internacionais na ESSEM, após aprovação pelos órgãos competentes deste estabelecimento de ensino.
 
 7 de agosto de 2025. - O Presidente da Direção, José João Baltazar Mendes.
 
@@ -129,7 +131,7 @@ Regulamento do Concurso Especial de Acesso e Ingresso de Estudantes Internaciona
 
 ###### Artigo 1.º — Objeto e Âmbito
 
-1 - O presente Regulamento disciplina o concurso especial de acesso e ingresso do estudante internacional à Escola Superior de Saúde Egas Moniz (adiante ESSEM), no âmbito do estabelecido no [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual.
+1 - O presente Regulamento disciplina o concurso especial de acesso e ingresso do estudante internacional à Escola Superior de Saúde [nome] (adiante ESSEM), no âmbito do estabelecido no [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual.
 
 2 - O disposto no presente Regulamento aplica-se aos ciclos de estudos conducentes ao grau de licenciado, adiante genericamente designados por cursos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Procedimento concursal de recrutamento e contratação de doutorado
 
-Nos termos do disposto do artigo 11.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, torna-se público que a Universidade de Aveiro vai proceder à abertura, pelo prazo de dez dias úteis a contar da presente publicação, do concurso Ref.ª CDL-CTTRI-146-SGRH/2024, de âmbito internacional, para recrutamento de dois lugares de Investigador Doutorado de Nível Inicial para o exercício de atividades de investigação na área científica de Biologia, com vista a: I) trabalho de amostragem em rios do interior da Nigéria para colheita de organismos aquáticos, com vista ao seu cultivo e experimentação laboratorial; II) desenvolvimento e implementação de metodologias para a biossíntese de nanopartículas metálicas usando extratos naturais e síntese de nanopartículas poliméricas (e. g., quitosano) assim como a sua caracterização através de diferentes técnicas (e. g., espectroscopia UV-Vis, SEM, TEM, EDS, AFM, FTIR, XRD, ICP-MS, DLS, Nanoindentação); III) testagem da eficácia das (nano)partículas obtidas em estirpes virulentas de bactérias patogénicas em sistemas de aquacultura (testagem em biofilmes bacterianos e expressão de genes de virulência), no âmbito do projeto ENIGMA - Eco-friendly Nanotechnology in fIsh health manaGement for sustainable aquaculture developMent in Africa, com a referência FCT AGA-KHAN/541749315/2019, suportado pelos orçamentos da Aga Khan Development Network e da Fundação para a Ciência e a Tecnologia, na sua componente de Orçamento de Estado.
+Nos termos do disposto do artigo 11.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, torna-se público que a Universidade de Aveiro vai proceder à abertura, pelo prazo de dez dias úteis a contar da presente publicação, do concurso Ref.ª CDL-CTTRI-146-SGRH/2024, de âmbito internacional, para recrutamento de dois lugares de Investigador Doutorado de Nível Inicial para o exercício de atividades de investigação na área científica de Biologia, com vista a: I) trabalho de amostragem em rios do interior da Nigéria para colheita de organismos aquáticos, com vista ao seu cultivo e experimentação laboratorial; II) desenvolvimento e implementação de metodologias para a biossíntese de nanopartículas metálicas usando extratos naturais e síntese de nanopartículas poliméricas (e. g., quitosano) assim como a sua caracterização através de diferentes técnicas (e. g., espectroscopia UV-Vis, SEM, TEM, EDS, AFM, FTIR, XRD, ICP-MS, DLS, Nanoindentação); III) testagem da eficácia das (nano)partículas obtidas em estirpes virulentas de bactérias patogénicas em sistemas de aquacultura (testagem em biofilmes bacterianos e expressão de genes de virulência), no âmbito do projeto ENIGMA - Eco-friendly Nanotechnology in fIsh health manaGement for sustainable aquaculture developMent in Africa, com a referência FCT AGA-KHAN/541749315/2019, suportado pelos orçamentos da [nome] para a Ciência e a Tecnologia, na sua componente de Orçamento de Estado.
 
 O aviso integral deste procedimento estará disponível na Bolsa de Emprego Público, no sítio eletrónico da FCT: http://www.euraxess.pt/ e no sítio eletrónico da Universidade de Aveiro: https://www.ua.pt/pt/sgrh/pessoal-investigador-novos-concursos-e-ofertas.
 

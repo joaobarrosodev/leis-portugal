@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T14:16:48Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -96,26 +100,6 @@ Por não ter sido publicada a nota curricular referente à deliberação (extrac
 
 Nota curricular
 
-Nome - Maria da Luz Carvalho dos Santos Pereira.
-
-Data de nascimento - 22 de Outubro de 1958.
-
-Licenciatura em Medicina pela Faculdade de Medicina de Lisboa em 1982.
-
-Grau de consultor/assistente graduada em medicina geral e familiar em 1998.
-
-Pós-graduação em Gestão e Organização em Cuidados de Saúde Primários em 2008.
-
-Coordenadora da Extensão de Saúde de Fernão Ferro, CS Seixal de 1992 a 2006.
-
-Liderança do Projecto ALFA em 1996.
-
-Membro do grupo técnico para a reforma dos cuidados de saúde primários em 2005.
-
-Coordenadora da Unidade de Saúde Familiar FFmais de Junho de 2006 a Novembro de 2009.
-
-Orientadora do internato médico de medicina geral e familiar desde 2001.
-
-Actualmente, médica de família na Unidade de Saúde Familiar FFmais e coordenadora do Programa de Capacitação do Utente.
+[…]
 
 203433714

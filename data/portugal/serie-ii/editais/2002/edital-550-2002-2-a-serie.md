@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,17 +140,17 @@ Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, presidente do Institut
 
 Vogais efectivos:
 
-Professor Manuel Marques Crisóstomo, professor auxiliar da Universidade de Coimbra.
+Professor [nome], professor auxiliar da Universidade de Coimbra.
 
-Mestre João António de Sousa Pereira, professor-coordenador do Instituto Politécnico de Tomar.
+Mestre [nome], professor-coordenador do Instituto Politécnico de Tomar.
 
-Mestre Nuno José Valente Lopes Madeira, professor-coordenador do Instituto Politécnico de Tomar.
+Mestre [nome], professor-coordenador do Instituto Politécnico de Tomar.
 
 Vogal suplente:
 
-Mestre Luís Miguel Merca Fernandes, professor-coordenador do Instituto Politécnico de Tomar.
+Mestre [nome], professor-coordenador do Instituto Politécnico de Tomar.
 
-O presidente será substituído nos seus impedimentos pelo vogal professor-coordenador João António de Sousa Pereira.
+O presidente será substituído nos seus impedimentos pelo vogal professor-coordenador [nome].
 
 7 - O concurso é válido apenas para o preenchimento do lugar em referência.
 

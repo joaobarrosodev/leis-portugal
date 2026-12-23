@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 101/2002 (2.ª série)
 
-Declaração n.º 101/2002 (2.ª série). - Torna-se público, nos termos do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que a Assembleia Municipal do Crato, por deliberação de 25 de Fevereiro de 2000, aprovou a alteração de regime simplificado ao Regulamento do Plano de Pormenor da Fonte do Crespo, publicado no Diário da República, 2.ª série, n.º 195, de 25 de Agosto de 1992.
+Declaração n.º 101/2002 (2.ª série). - Torna-se público, nos termos do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que a Assembleia Municipal do Crato, por deliberação de 25 de Fevereiro de 2000, aprovou a alteração de regime simplificado ao Regulamento do Plano de Pormenor da Fonte [nome], publicado no Diário da República, 2.ª série, n.º 195, de 25 de Agosto de 1992.
 
 A referida alteração incidiu apenas sobre o artigo 10.º do Regulamento de modo a possibilitar, nalguns casos, a construção de alpendres nos lotes.
 
@@ -100,7 +102,7 @@ Certidão
 
 Dr. João do Carmo Dias, presidente da Assembleia Municipal supra:
 
-Certifico, após consulta de todos os elementos da Assembleia Municipal do Crato a meu cargo, designadamente a acta n.º 1/2000 correspondente à sessão ordinária realizada em 25 de Fevereiro de 2000, que a Assembleia Municipal do Crato, na citada reunião, aprovou, por unanimidade, a alteração ao Regulamento do Plano de Pormenor da Fonte do Crespo, de acordo com a deliberação n.º 65, acta n.º 4/2000, da Câmara Municipal, da qual anexo fotocópia.
+Certifico, após consulta de todos os elementos da Assembleia Municipal do Crato a meu cargo, designadamente a acta n.º 1/2000 correspondente à sessão ordinária realizada em 25 de Fevereiro de 2000, que a Assembleia Municipal do Crato, na citada reunião, aprovou, por unanimidade, a alteração ao Regulamento do Plano de Pormenor da Fonte [nome], de acordo com a deliberação n.º 65, acta n.º 4/2000, da Câmara Municipal, da qual anexo fotocópia.
 
 Por ser verdade e para constar passei a presente certidão que assino e autentico com o selo branco em uso neste município.
 
@@ -108,7 +110,7 @@ Paços do Concelho do Crato, 14 de Novembro de 2001. - O Presidente da Assemblei
 
 "Artigo 10.º
 
-1 - Em toda a área do Plano de Pormenor da Fonte do Crespo é interdita a construção de anexos.
+1 - Em toda a área do Plano de Pormenor da Fonte [nome] é interdita a construção de anexos.
 
 2 - É permitida, contudo, a construção de alpendres autónomos, subordinada às seguintes condicionantes:
 

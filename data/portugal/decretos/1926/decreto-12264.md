@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12264-1926-164828
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12264-1926-164828
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/19600/12621263.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:07:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6016635b87ef9697942a25999799e2fccf69c37bfa9565dead14d9d54afbcbd4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:07:27Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12264
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/19600/12621263.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/19600/12621263.pdf)
+
+Tornando-se necessário regular a situação e direitos dos funcionários ou ompregados, civis, de nomeação precedida de concurso e interina ou provisória:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Os funcionários ou empregados, civis, que, tendo precedido concurso, hajam sido providos na sorventia de cargos públicos, nas colónias, consideram-se de nomeação definitiva, em relação a êsses cargos.
+
+Art. 2.º Os funcionários ou empregados, civis, de nomeação interina ou provisória, apenas têm direito aos vencimentos que legalmente lhes competirem, pelo exercício dos respectivos lugares, nas colónias, emquanto os exercerem. Só depois de haverem sido competentemente confirmados, por diploma legal, devidamente publicado, é que passam a ter os direitos e regalias gerais comuns a todos os funcionários ou empregados de nomeação definitiva.
+
+Art. 3.º À confirmação dos funcionários ou empregados, civis, a que se refere o artigo antecedente, ainda que êles estejam nas condições legais de a obterem, não é de modo algum obrigatória, podendo o Govêrno da metrópole ou os governos ultramarinos concedê-la ou não, segundo os interêsses ou conveniências do Estado.
+
+Art. 4.º Logo que os funcionários ou empregados, civis, de nomeação interina ou provisória, deixem de exercer os respectivos lugares, nas colónias, quer por estes haverem sido extintos, quer por qualquer outro motivo, resolução do Govêrno da metrópole ou dos governos ultramarinos, consideram-se imediatamente exonerados dêsses lugares, sem dependência de prévio despacho, não tendo direito a qualquer reclamação ou indemnização, competindo-lhes apenas, por conta do Estado, o abono de passagens a que porventura tenham direito, nos precisos termos do decreto n.º 12:209, de 27 de Agosto de 1926.
+
+Art. 5.º Fica revogada a legislação em contrário, geral e especial.
+
+Detormina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar é correr.
+
+Para ser publicado nos «Boletins Oficiais» de to-«+ das as colónias.
+
+Dado nos Paços do Govêrno da República, 4 de Setembro de 1926. — António Óxcar de Fragoso Carmona — Munuel Rodrigues Júnior — João Jusé Sinel de C'irdes— Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

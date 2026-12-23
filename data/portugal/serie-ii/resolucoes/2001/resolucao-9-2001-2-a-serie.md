@@ -4,8 +4,7 @@ id: pt:dre:2370182:por
 title: Resolução n.º 9/2001 (2.ª série)
 short_title: null
 summary: Aprova a aquisição para o Instituto da Cooperação Portuguesa da fracção autónoma designada pela letra O, correspondente
-  ao rés-do-chão do imóvel sito na Avenida da Liberdade, 192 e 192-A, e na Rua de Rodrigues Sampaio, 3-A, 3-B, 3 e 3-C, em
-  Lisboa
+  ao rés-do-chão do imóvel sito na Avenida da Liberdade, 192 e 192-A, e na Rua [morada], 3-B, 3 e 3-C, em Lisboa
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 # Resolução n.º 9/2001 (2.ª série)
 
-Resolução n.º 9/2001 (2.ª série). - O Instituto da Cooperação Portuguesa pretende adquirir a fracção autónoma designada pela letra O, correspondente ao rés-do-chão do imóvel sito na Avenida da Liberdade, 192 e 192-A, e na Rua de Rodrigues Sampaio, 3-A, 3-B, 3 e 3-C em Lisboa, com vista à concentração dos seus serviços dispersos por cinco edifícios.
+Resolução n.º 9/2001 (2.ª série). - O Instituto da Cooperação Portuguesa pretende adquirir a fracção autónoma designada pela letra O, correspondente ao rés-do-chão do imóvel sito na Avenida da Liberdade, 192 e 192-A, e na Rua [morada], 3-B, 3 e 3-C em Lisboa, com vista à concentração dos seus serviços dispersos por cinco edifícios.
 
 A referida fracção reúne as condições mais vantajosas para solucionar o problema de instalações do Instituto da Cooperação Portuguesa, tanto pela localização como pela área.
 
@@ -107,7 +108,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar o Instituto da Cooperação Portuguesa a adquirir, nos termos do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, a fracção autónoma designada pela letra O, correspondente ao rés-do-chão do imóvel sito na Avenida da Liberdade, 192 e 192-A, e na Rua de Rodrigues Sampaio, 3-A, 3-B, 3 e 3-C, em Lisboa, inscrito na matriz predial urbana da freguesia do Coração de Jesus sob o artigo 633 e descrito na 5.ª Conservatória do Registo Predial de Lisboa sob o n.º 3231, a fl. 173 do livro B-9, pela importância de 87 500 000$00, correspondente a 436 448,16 euros, com dispensa da realização de oferta pública prevista no n.º 3 da [Resolução do Conselho de Ministros n.º 20/83](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/20-1983-308559), de 31 de Janeiro.
+1 - Autorizar o Instituto da Cooperação Portuguesa a adquirir, nos termos do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, a fracção autónoma designada pela letra O, correspondente ao rés-do-chão do imóvel sito na Avenida [morada] e 192-A, e na Rua [morada], 3-B, 3 e 3-C, em Lisboa, inscrito na matriz predial urbana da freguesia do Coração de Jesus sob o artigo [número] e descrito na 5.ª Conservatória do Registo Predial de Lisboa sob o n.º 3231, a fl. 173 do livro B-9, pela importância de 87 500 000$00, correspondente a 436 448,16 euros, com dispensa da realização de oferta pública prevista no n.º 3 da [Resolução do Conselho de Ministros n.º 20/83](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/20-1983-308559), de 31 de Janeiro.
 
 2 - A despesa com a aquisição no montante de 87 500 000$00, correspondente a 436 448,16 euros, será suportada por verbas inscritas no orçamento privativo do Instituto da Cooperação Portuguesa para o ano 2000 - PIDDAC - cap. 2, div. 02, subdivisão 03, do Projecto Novas Instalações do ICP C.E. 07.01.03, conforme o mapa n.º 1 do OE/2000.
 

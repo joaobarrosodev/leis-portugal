@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -195,7 +197,7 @@ Durante os meses de outubro/novembro de cada ano civil, a DRH promoverá a reali
 
 1 - Atendendo às orientações estratégicas da CMB e ao levantamento das necessidades de formação efetuado, a DRH procederá, à elaboração do Plano de Formação Interna, doravante abreviadamente designado por PFI.
 
-2 - O PFI será submetido à aprovação da Chefia de Divisão e posteriormente ao Dirigente Máximo do Serviço.
+2 - O PFI será submetido à aprovação da Chefia de Divisão e posteriormente ao Dirigente [nome].
 
 3 - Após a sua aprovação, o PFI será divulgado por todos os Dirigentes.
 
@@ -333,7 +335,7 @@ b) Avaliação da Ação de Formação - visa analisar o grau de satisfação gl
 
 2 - Compete à DRH, proceder à análise de cada reclamação e produzir informação escrita sobre os factos que constam da reclamação, e submeter a despacho do Dirigente responsável pelo Serviço.
 
-3 - Compete ao Dirigente Máximo do Serviço avaliar as reclamações, de forma a perceber os seus fundamentos e causas para resolução do problema, além de definir medidas que sejam necessárias para melhorar a qualidade do serviço.
+3 - Compete ao Dirigente [nome] avaliar as reclamações, de forma a perceber os seus fundamentos e causas para resolução do problema, além de definir medidas que sejam necessárias para melhorar a qualidade do serviço.
 
 4 - A CMB deverá, na medida do possível, responder ao reclamante no prazo de 15 dias a contar da data da receção da reclamação.
 

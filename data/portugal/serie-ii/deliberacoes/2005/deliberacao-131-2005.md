@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,4 +110,4 @@ e) As normas constantes dos artigos 35.º a 41.º do Código do Procedimento Adm
 
 o conselho administrativo do Instituto Politécnico de Leiria, reunido em 21 de Janeiro de 2005, deliberou delegar no presidente do Instituto Politécnico de Leiria, no período de 21 a 28 de Janeiro de 2005, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao conselho administrativo.
 
-21 de Janeiro de 2005. - O Presidente, Luciano Rodrigues de Almeida. - Os Vice-Presidentes: João Paulo dos Santos Marques - Nuno André Oliveira Mangas Pereira. - A Administradora, Eugénia Maria Lucas Ribeiro.
+21 de Janeiro de 2005. - O Presidente, Luciano Rodrigues de Almeida. - Os Vice-Presidentes: [nome] - [nome]. - A Administradora, Eugénia Maria Lucas Ribeiro.

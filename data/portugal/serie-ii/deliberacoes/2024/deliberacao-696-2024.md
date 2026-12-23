@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865809883:por
 title: Deliberação n.º 696/2024
 short_title: null
-summary: Designação, em regime de substituição, do licenciado Paulo Renato Marques Pinto para o cargo de direção intermédia
-  de 2.º grau de coordenador do Gabinete de Sistemas e Tecnologias de Informação.
+summary: Designação, em regime de substituição, do licenciado [nome] para o cargo de direção intermédia de 2.º grau de coordenador
+  do Gabinete de Sistemas e Tecnologias de Informação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,44 +109,14 @@ Importa, por isso, proceder à designação das(os) Coordenadoras(es) dos Gabine
 
 Assim:
 
-Considerando que, o Licenciado Paulo Renato Marques Pinto, Técnico Superior do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Gabinete de Sistemas e Tecnologias de Informação da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
+Considerando que, o Licenciado [nome], Técnico Superior do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Gabinete de Sistemas e Tecnologias de Informação da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
 
-O Conselho Diretivo designou, em regime de substituição, o Licenciado Paulo Renato Marques Pinto, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenador do Gabinete de Sistemas e Tecnologias de Informação da Área de Suporte do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, o Licenciado [nome], nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenador do Gabinete de Sistemas e Tecnologias de Informação da Área de Suporte do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Dados Pessoais:
-
-Nome: Paulo Renato Marques Pinto.
-
-Data de nascimento: 3 de julho de 1964.
-
-Habilitações literárias:
-
-Licenciatura em Informática de Gestão, pelo Instituto Superior de Línguas e Administração, Lisboa. Experiência profissional:
-
-Desde fevereiro de 2019 é coordenador do Gabinete de Sistemas de Informação e Telecomunicações do Instituto Nacional de Emergência Médica (INEM), I. P. em regime de substituição;
-
-De maio de 2018 a fevereiro de 2019 - Chefe de Divisão de Redes e Infraestruturas na Câmara Municipal de Almada em regime de substituição;
-
-De março 2016 a abril de 2018 Técnico superior na Administração Regional de Saúde de Lisboa e Vale do Tejo no Gabinete de Sistemas de Informação e Tecnologias.
-
-De março de 2013 a fevereiro de 2016 Assessor do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo para a área de Informática
-
-De maio de 2012 a fevereiro de 2013, Coordenador do Gabinete de Sistemas de Informação e Telecomunicações do Instituto Nacional de Emergência Médica (INEM), I. P.;
-
-De outubro de 2006 a maio de 2012, Diretor de Departamento Telecomunicações e Informática, no Instituto Nacional de Emergência Médica (INEM), I. P.;
-
-De novembro 2005 a setembro de 2006, Coordenador do Departamento de Telecomunicações e Informática, no Instituto Nacional de Emergência Médica (INEM), I. P.;
-
-De outubro 2001 a junho de 2003, Consultor no projeto de implementação da estrutura informática da ING - Direct Instituição Bancária Holandesa;
-
-De outubro de 1998 a setembro de 2001, Diretor de Projeto de Informática, na Câmara Municipal de Almada;
-
-De janeiro de 1996 a setembro de 1998, especialista na área de tecnologias na Caixa Sistemas de Informação (grupo CGD);
-
-De outubro de 1993 a dezembro de 1995, Administrador do Sistema Unix, no Instituto Superior Técnico, LEMAC-CDC.
+[…]
 
 317684491

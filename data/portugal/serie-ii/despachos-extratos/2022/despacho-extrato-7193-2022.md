@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Por despachos da presidente do Instituto Politécnico de Setúbal, proferidos na
 
 De 28/09/2020:
 
-João Miguel Guerreiro Dias Alves Lourenço - celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor coordenador, em regime de exclusividade, precedido de concurso documental, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 3.611,83 (euro), correspondente ao Escalão 2, Índice 210 com efeitos a partir de 01/10/2020, considerando-se sem efeito a situação jurídico funcional anterior.
+[nome] - celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor coordenador, em regime de exclusividade, precedido de concurso documental, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 3.611,83 (euro), correspondente ao Escalão 2, Índice 210 com efeitos a partir de 01/10/2020, considerando-se sem efeito a situação jurídico funcional anterior.
 
 De 28/09/2020 retificado por despacho de 06/10/2020:
 
-Tito Gerardo Batoreo Amaral - celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor coordenador, em regime de exclusividade, precedido de concurso documental, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 3.611,83,00 (euro), correspondente ao Escalão 1, Índice 220 com efeitos a partir de 01/10/2020, considerando-se sem efeito a situação jurídico funcional anterior.
+[nome] - celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor coordenador, em regime de exclusividade, precedido de concurso documental, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 3.611,83,00 (euro), correspondente ao Escalão 1, Índice 220 com efeitos a partir de 01/10/2020, considerando-se sem efeito a situação jurídico funcional anterior.
 
 De 22/10/2020:
 
-Pedro Filipe do Carmo Cunha - celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor coordenador, em regime de exclusividade, precedido de concurso documental, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 3.776,00 (euro), correspondente ao Escalão 2, Índice 230 com efeitos a partir de 01/11/2020, considerando-se sem efeito a situação jurídico funcional anterior.
+[nome] - celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor coordenador, em regime de exclusividade, precedido de concurso documental, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 3.776,00 (euro), correspondente ao Escalão 2, Índice 230 com efeitos a partir de 01/11/2020, considerando-se sem efeito a situação jurídico funcional anterior.
 
-Célio Gabriel Figueiredo Pina - celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor coordenador, em regime de exclusividade, precedido de concurso documental, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 3.611,83 (euro), correspondente ao Escalão 1, Índice 220 com efeitos a partir de 01/11/2020, considerando-se sem efeito a situação jurídico funcional anterior.
+[nome] - celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor coordenador, em regime de exclusividade, precedido de concurso documental, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 3.611,83 (euro), correspondente ao Escalão 1, Índice 220 com efeitos a partir de 01/11/2020, considerando-se sem efeito a situação jurídico funcional anterior.
 
 23 de maio de 2022. - A Administradora, Doutora Lurdes Pedro.
 

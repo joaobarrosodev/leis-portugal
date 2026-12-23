@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,19 +102,19 @@ Quadro de oficiais TPAA:
 
 ALF:
 
-ASPOFG TPAA 123648-C, Rui Pedro Martins Madeira, DP.
+ASPOFG TPAA [número], [nome], DP.
 
 ALF GRAD TEN:
 
-TEN TPAA 128127-F, Nélson Bruno Cruz Raimundo Duque Pereira, CFMTFA (*).
+TEN TPAA [número], [nome], CFMTFA (*).
 
-TEN TPAA 102371-D, Nélson Jorge da Costa Cipriano, CPSIFA (*).
+TEN TPAA [número], [nome], CPSIFA (*).
 
 ALF:
 
-ASPOFG TPAA 076197-E, António Joaquim Lopes Casadinho, DGMFA.
+ASPOFG TPAA [número], [nome], DGMFA.
 
-ASPOFG TPAA 093411-K, Paulo Jorge Ferreira Lopes, DP.
+ASPOFG TPAA [número], [nome], DP.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

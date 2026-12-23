@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:115177
 title: Autorização da CNPD n.º 935/2018
 short_title: null
-summary: Jaime Duarte Costa Silva de Sousa — Finalidade . Estudo sobre " As Politicas Educativas no Espectro da Inclusão/Escola
-  Inclusiva»
+summary: '[nome] — Finalidade . Estudo sobre " As Politicas Educativas no Espectro da Inclusão/Escola Inclusiva»'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Jaime Duarte Costa Silva de Sousa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Processo n. 13991/2017
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Autorização n.° 935/2018
-Jaime Duarte Costa Silva de Sousa, no âmbito da tese de doutoramento, notificou à
+[nome], no âmbito da tese de doutoramento, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo de sobre «As Políticas Educativas no Espectro da
 Inclusão/Escola Inclusiva».
 Serão participantes os três diretores dos agrupamentos de escolas de Fafe, aos quais serão efetuadas entrevistas sobre a perceção das políticas educativas inclusivas. Serão também participantes todos os professores dos diferentes níveis de ensino dos referidos agrupamentos, que aceitem participar no estudo.
@@ -98,12 +97,12 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n.º 13991/2017 | 1v.
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do artigo 30.° da LPD, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável - Jaime Duarte Costa Silva de Sousa;
+Responsável - [nome];
 Finalidade - Estudo de sobre «As Políticas Educativas no Espectro da Inclusão/Escola
 Inclusiva»;
 Categoria de dados pessoais tratados - Código do participante, gravação das entrevistas, dados demográficos (sexo e idade), dados profissionais (categoria profissional, habilitações literárias, funções que desempenha, dados quantitativos da experiência com alunos com necessidades educativas especiais, existência e formação específica em educação especial), dados relativos à perceção das dificuldades face à educação inclusiva, respostas educativas, perspetiva sobre a inclusão em turmas regulares e trabalho colaborativo;
 Exercício do direito de acesso - Através do investigador por escrito para o endereço
-Urbanização do Assento, Lote 9, 4820-526 Fafe:
+[morada]:
 Comunicações, interconexões e fluxos transfronteiriços de dados pessoais identificáveis no destinatário - Não existem;
 Prazo máximo de conservação dos dados - A chave que produziu o código que permite a identificação indireta do titular dos dados deve ser eliminada 5 anos após o fim do estudo
 Lisboa, 23 de janeiro de 2018

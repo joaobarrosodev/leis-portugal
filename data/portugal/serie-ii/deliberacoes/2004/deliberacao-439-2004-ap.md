@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,37 +98,37 @@ Celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do 
 
 Auxiliares de acção médica:
 
-Anita Pinto Brunhoso - 28 de Abril de 2003.
+[nome] - 28 de Abril de 2003.
 
-Jorge Manuel Ferreira do Nascimento - 16 de Maio de 2003.
+[nome] - 16 de Maio de 2003.
 
-Lúcia Maria Teixeira Pereira - 5 de Maio de 2003.
+[nome] - 5 de Maio de 2003.
 
-Luís Filipe de Oliveira Nascimento - 16 de Abril de 2003.
+[nome] - [data].
 
-Luzia João Moreno Cortiço Gonçalves - 5 de Junho de 2003.
+[nome] - 5 de Junho de 2003.
 
-Manuela das Dores Gonçalves Fernandes - 28 de Maio de 2003.
+[nome] - 28 de Maio de 2003.
 
-Maria João Rodrigues Pereira Ferreira Esteves Rueda - 16 de Abril de 2003.
+[nome] - 16 de Abril de 2003.
 
-Ricardo Jorge Ferreira Marcelino - 5 de Junho de 2003.
+[nome] - 5 de Junho de 2003.
 
-Sandra Isabel Ramos Castelo - 16 de Junho de 2003.
+[nome] - 16 de Junho de 2003.
 
-Susana Alexandra Vasco de Oliveira - 12 de Maio de 2003.
+[nome] - 12 de Maio de 2003.
 
-Telma Catarina Matos Peixe - 13 de Maio de 2003.
+[nome] - 13 de Maio de 2003.
 
 Auxiliares de apoio e vigilância:
 
-Luís Miguel dos Santos Freire - 12 de Maio de 2003.
+[nome] - 12 de Maio de 2003.
 
-Marcelo Augusto Pereira - 5 de Maio de 2003.
+[nome] - 5 de Maio de 2003.
 
-Sandra Isabel Barreira Meias Figueira Olho Azul - 29 de Abril de 2003.
+[nome] - 29 de Abril de 2003.
 
-Vítor Manuel Veiga - 9 de Junho de 2003.
+[nome] - 9 de Junho de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

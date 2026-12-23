@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/754-1914-283286
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/754-1914-283286
+  content_url: https://files.diariodarepublica.pt/1s/1914/08/14001/00010001.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:43:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 86d09d0e6f5df4dbc00c7b4d6eabf4dd3eedbe60aeb9b25a7d79d5b7ceb55f52
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:43:44Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 754
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/14001/00010001.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/14001/00010001.pdf)
+
+Usando das faculdades conferidas ao Poder Executivo pela lei n.º 275, de 8 dp mês corrente, dó Congresso da República: hei por bem, tendo ouvido o Conselho de Ministros, sob proposta do Ministro da Guerra, decretar que os saldos existentes em 30 de Junho último, dos créditos extraordinários abertos a favor do Ministério da Guerra, sejam transferidos para o orçamento do mesmo Ministério, para o ano económico de 1914-1915.
+
+O presente decreto será publicado no Diário do Gotêrmo depois de registado na Direeção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições, assim o tenham entendido c façam executar. Dado nos Paços do Govêrno da República, em 12 de Agosto de 1914. = Manuel de Arriaga == Bernardino Machado == Eduardo de Sousa Monteiro == António dos Santos Lucas == António Júlio da Costa Pereira de Eça= Augusto Eduardo Neuparth == 4. Freire de Andrade=-João Maria de Almeida Lima = Mlfredo Augusto Lisboa de Lima==José de Matos Sobral Cid. ) emma

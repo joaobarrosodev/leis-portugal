@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Poder-se-ia enumerar, como fatores de atração de turistas ao nosso país, as c
 
 Os dados oficiais, mais atuais, do Instituto Nacional de Estatística, relativos ao ano de 2016, refletem exatamente que "o número de hóspedes totalizou 21,3 milhões e as dormidas 59,4 milhões, correspondendo a aumentos de 11,1 % e 11,6 %, respetivamente (+10,9 % e +9,1 % no ano anterior). O mercado interno gerou 17,5 milhões de dormidas (+7,8 %), correspondendo a 29,4 % do total. Os mercados externos apresentaram um crescimento superior (+13,3 %) e atingiram 41,9 milhões de dormidas (70,6 % do total)".
 
-Basta verificar, vg., que, entre 1990 e 2016, o número de entradas de turistas em alojamentos turísticos coletivos passou de 4.434.728 (quatro milhões quatrocentos e trinta e quatro mil setecentas e vinte e oito) pessoas para 12.343.982 (doze milhões trezentas e quarenta e três mil novecentas e oitenta e duas) pessoas, segundo dados da Fundação Francisco Manuel dos Santos.
+Basta verificar, vg., que, entre 1990 e 2016, o número de entradas de turistas em alojamentos turísticos coletivos passou de 4.434.728 (quatro milhões quatrocentos e trinta e quatro mil setecentas e vinte e oito) pessoas para 12.343.982 (doze milhões trezentas e quarenta e três mil novecentas e oitenta e duas) pessoas, segundo dados da Fundação [nome].
 
 Refere igualmente o Instituto Nacional de Estatística que a Área Metropolitana de Lisboa é a segunda região do país a concentrar mais turistas, só superada pelo Algarve, mas, ainda assim, totalizando 24,9 % das dormidas totais de 2016.
 

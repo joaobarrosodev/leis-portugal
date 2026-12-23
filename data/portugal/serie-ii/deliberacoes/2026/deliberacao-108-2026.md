@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ A organização interna da CCDR Lisboa e Vale do Tejo, I. P, consta dos estatuto
 
 Pelo [Aviso (extrato) n.º 23055/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/23055-2025-935613555), publicado na 2.ª série do Diário da República de 18 de setembro de 2025, este Instituto abriu procedimento concursal para o cargo de direção intermédia de 2.º grau da Divisão de Conservação da Natureza e Licenciamento Ambiental, da Unidade de Ambiente, Conservação da Natureza e Biodiversidade procedimento que se encontra concluído, conforme resulta da ata de reunião do júri desse procedimento, datada de 12 de dezembro de 2025.
 
-Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação da Licenciada Dyana Raquel Pereira Reto Borges, para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Conservação da Natureza e Licenciamento Ambiental, da Unidade de Ambiente, Conservação da Natureza e Biodiversidade da CCDR Lisboa e Vale do Tejo, I. P.
+Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação da Licenciada [nome], para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Conservação da Natureza e Licenciamento Ambiental, da Unidade de Ambiente, Conservação da Natureza e Biodiversidade da CCDR Lisboa e Vale do Tejo, I. P.
 
-O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 8 de janeiro de 2026, deliberou por unanimidade, pela designação da Licenciada Dyana Raquel Pereira Reto Borges, para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Conservação da Natureza e Licenciamento Ambiental, da Unidade de Ambiente, Conservação da Natureza e Biodiversidade da CCDR Lisboa e Vale do Tejo, I. P. em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
+O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 8 de janeiro de 2026, deliberou por unanimidade, pela designação da Licenciada [nome], para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Conservação da Natureza e Licenciamento Ambiental, da Unidade de Ambiente, Conservação da Natureza e Biodiversidade da CCDR Lisboa e Vale do Tejo, I. P. em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
 
 A presente designação é efetuada em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 
@@ -117,38 +119,6 @@ A presente deliberação produz efeitos no dia seguinte à data da sua tomada.
 
 Nota curricular
 
-1) Identificação:
-
-Nome: Dyana Raquel Pereira Reto Borges.
-
-Data de nascimento: 16 de julho de 1985.
-
-Nacionalidade: Portuguesa.
-
-2) Dados académicos:
-
-Licenciatura em Biologia - ramo Ambiental, pela Faculdade de Ciências de Lisboa;
-
-Mestrado em Ecologia e Gestão Ambiental, pela Faculdade de Ciências de Lisboa.
-
-3) Dados profissionais:
-
-Entre maio de 2019 até à presente data desempenhou funções de dirigente intermédio de 2.º grau enquanto Chefe da Divisão de Licenciamento Ambiental (atual Divisão de Conservação da Natureza e Licenciamento Ambiental), a qual integra a Direção de Serviços de Ambiente (atual Unidade de Ambiente, Conservação da Natureza e Biodiversidade) da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo (atual CCDRLVT, IP.).
-
-Competências no processo de licenciamento das operações de gestão de resíduos, nas quais também se incluem os aterros e as operações de remediação de solos de locais contaminados; no licenciamento ambiental, no âmbito da Prevenção e Controlo Integrado de Poluição (PCIP) e COV; no licenciamento industrial no âmbito do SIR e da pesquisa e exploração de massas minerais; na emissão de pareceres no âmbito do Regime da Prevenção e Controlo das Emissões de poluentes para o Ar (emissões gasosas); na emissão de pareceres sobre planos municipais e intermunicipais de ação para a gestão de resíduos, nomeadamente sobre os Planos de Ação do PERSU apresentados pelos sistemas de gestão de resíduos urbanos e as autarquias; no processo de elaboração e acompanhamento dos Planos de Cogestão de Áreas Protegidas.
-
-Participou em diversas ações de formação no âmbito do Licenciamento Único Ambiental, Simplex, Conservação da Natureza, Liderança e Avaliação de Equipas.
-
-Entre janeiro de 2018 e abril de 2019 desempenhou funções de Técnica Superior na Unidade de Apoio à Gestão do ACES Estuário do Tejo, como membro integrante do Grupo de Intervenção Farmacêutica e com competências na área de gestão de material de consumo clínico e farmacêutico e apoio logístico do Grupo de intervenção farmacêutica.
-
-Entre fevereiro de 2011 e dezembro de 2017 exerceu funções de técnica superior na Divisão de Licenciamento Ambiental da Direção de Serviços de Ambiente da CCDRLVT, com competências no licenciamento de operadores de gestão de resíduos (OGR) e aterros; no licenciamento industrial (SIR) e massas minerais; participação no processo de licenciamento ambiental no âmbito do regime de prevenção e controlo integrados da poluição (PCIP) e COV; na gestão de processos no âmbito do Regime Extraordinário de Regularização das Atividades Económicas (RERAE); na análise das emissões gasosas para o ar e respetivas chaminés; no acompanhamento da monitorização das lixeiras encerradas; no acompanhamento da implementação do PERSU 2020 e apoio na avaliação dos Planos de Ação do PERSU apresentados pelos sistemas e autarquias. No âmbito da avaliação e licenciamento ambiental integrou equipas de projetos e grupos de trabalho.
-
-Participou em diversas ações de formação nas áreas de medição, controlo e gestão de odores, responsabilidade ambiental, emissões industriais e licenciamento único ambiental.
-
-Entre janeiro de 2010 e junho de 2010, lecionou as disciplinas de Biologia e Geologia e de Ciências Naturais no Externato João Alberto Faria.
-
-Em 2008/2009 desempenhou funções de investigadora no Projeto Eficácia de Medidas de Minimização dos Efeitos Negativos das Autoestradas (BRISA/FCUL), financiado pela BRISA Autoestradas de Portugal S. A. e pela Fundação da Faculdade de Ciências. Com apoio do Centro de Biologia Ambiental da Faculdade de Ciências da Universidade de Lisboa.
-
-Coautoria em vários artigos científicos sobre o tema.
+[…]
 
 319955714

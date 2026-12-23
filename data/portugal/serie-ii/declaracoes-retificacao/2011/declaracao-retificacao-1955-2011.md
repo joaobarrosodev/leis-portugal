@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1955/2011
 
-Por ter sido publicado com inexactidão o despacho n.º 14704/2011, no Diário da República, 2.ª série, n.º 208, de 28 de Outubro de 2011, dados referentes à assistente operacional Maria João Leal Costa, que passou a desempenhar funções de assistente técnica, ao abrigo da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro, n.º 3, artigo 60.º, rectifica-se que onde se lê «em situação de mobilidade interna intercategorias» deve ler-se «em situação de mobilidade interna intercarreiras».
+Por ter sido publicado com inexactidão o despacho n.º 14704/2011, no Diário da República, 2.ª série, n.º 208, de 28 de Outubro de 2011, dados referentes à assistente operacional [nome], que passou a desempenhar funções de assistente técnica, ao abrigo da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro, n.º 3, artigo 60.º, rectifica-se que onde se lê «em situação de mobilidade interna intercategorias» deve ler-se «em situação de mobilidade interna intercarreiras».
 
 1 de Setembro de 2011. - A Directora, Emília Maria Gil.
 

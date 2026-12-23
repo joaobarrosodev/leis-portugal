@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Edital n.º 174/2002 (2.ª série) - AP. - Alteração da licença da operação
 
 Torna público, nos termos do n.º 2 do artigo 27.º e artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682) de 16 de Dezembro, e do n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que o período de abertura da discussão pública da alteração ao alvará n.º 15/73, do loteamento sito no lugar da Estivada, freguesia de Fânzeres, e a que respeita o processo n.º 2857/69, em nome de Contínua - Sociedade de Construções, S. C. A. R. L., terá a duração de 15 dias e iniciar-se-á no 16.º dia posterior ao da publicação deste edital no Diário da República.
 
-A alteração ao loteamento requerida por Gervásio de Freitas Machado, consiste relativamente ao lote n.º 23, no aumento do número de fogos de um para três; da construção de uma cave sob a garagem, alterando a sua área de construção de 36 m2 para 72 m2 e da construção de um anexo ao fundo do lote com a área de implantação e de construção de 13 m2.
+A alteração ao loteamento requerida por [nome], consiste relativamente ao lote n.º 23, no aumento do número de fogos de um para três; da construção de uma cave sob a garagem, alterando a sua área de construção de 36 m2 para 72 m2 e da construção de um anexo ao fundo do lote com a área de implantação e de construção de 13 m2.
 
 As reclamações, observações ou sugestões à referida alteração, deverão ser apresentadas por escrito, através de requerimento dirigido ao presidente da Câmara Municipal de Gondomar, devidamente identificado o seu subscritor e entregue pessoalmente ou remetido através do seguro do correio no Departamento de Gestão Urbanística e Obras Particulares, sito na Rua dos Combatentes da Grande Guerra, 93, 4420-091 Gondomar, podendo o respectivo processo ser consultado no mesmo Departamento, todos os dias úteis, das 9 às 12 horas e das 14 às 17 horas.
 

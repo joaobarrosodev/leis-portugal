@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,17 +104,17 @@ Prorrogação da nomeação, em regime de substituição, para os cargos de dire
 
 Para os devidos efeitos, conforme o disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, por Despachos de 27 de agosto de 2026, proferidos no uso da competência conferida ao abrigo da alínea a), do n.º 2, do artigo 35.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual e nos termos do disposto no artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, adaptada à Administração Local, pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, na sua redação atual, foram prorrogadas as nomeações, em regime de substituição, dos seguintes técnicos superiores, em virtude de se encontrarem em curso os procedimentos concursais tendentes à nomeação de novos titulares:
 
-Ana Isabel Lopes Guerreiro Cortes, para o cargo de Direção Intermédia de 2.º grau - Chefe da Divisão de Obras e Gestão Territorial (DOGT) - com efeitos a partir de 30 de julho de 2026 (inclusive) e até à conclusão do referido concurso;
+[nome], para o cargo de Direção Intermédia de 2.º grau - Chefe da Divisão de Obras e Gestão Territorial (DOGT) - com efeitos a partir de 30 de julho de 2026 (inclusive) e até à conclusão do referido concurso;
 
-Nelson Ricardo Diogo Santos, para o cargo de Direção Intermédia de 2.º grau - Chefe da Divisão de Ambiente e Serviços Urbanos (DASU) - com efeitos a partir de 30 de julho de 2026 (inclusive) e até à conclusão do referido concurso;
+[nome], para o cargo de Direção Intermédia de 2.º grau - Chefe da Divisão de Ambiente e Serviços Urbanos (DASU) - com efeitos a partir de 30 de julho de 2026 (inclusive) e até à conclusão do referido concurso;
 
-Gilberto da Silva Guerreiro, para o cargo de Direção Intermédia de 2.º grau - Chefe da Divisão de Contratação Pública e Gestão de Transportes (DCPGT), com efeitos a partir de 30 de julho de 2026 (inclusive) e até à conclusão do referido concurso;
+[nome], para o cargo de Direção Intermédia de 2.º grau - Chefe da Divisão de Contratação Pública e Gestão de Transportes (DCPGT), com efeitos a partir de 30 de julho de 2026 (inclusive) e até à conclusão do referido concurso;
 
-Laura Cristina Lopes Guerreiro, para o cargo de Direção Intermédia de 3.º grau - Chefe da Unidade de Intervenção Social e Saúde (UOISS), com efeitos a partir de 30 de julho de 2026 (inclusive) e até à conclusão do referido concurso;
+[nome], para o cargo de Direção Intermédia de 3.º grau - Chefe da Unidade de Intervenção Social e Saúde (UOISS), com efeitos a partir de 30 de julho de 2026 (inclusive) e até à conclusão do referido concurso;
 
-Maria Margarida Romão Martins, para o cargo de Direção Intermédia de 3.º grau - Chefe da Unidade de Unidade de Educação (UOE), com efeitos a partir de 30 de julho de 2026 (inclusive) e até à conclusão do referido concurso;
+[nome], para o cargo de Direção Intermédia de 3.º grau - Chefe da Unidade de Unidade de Educação (UOE), com efeitos a partir de 30 de julho de 2026 (inclusive) e até à conclusão do referido concurso;
 
-Luís Manuel dos Santos Godinho, para o cargo de Direção Intermédia de 3.º grau - Chefe da Unidade de Gestão Operacional de Serviços e Equipamentos (UOGOSE), com efeitos a partir de 30 de agosto de 2026 (inclusive) e até à conclusão do referido concurso.
+[nome], para o cargo de Direção Intermédia de 3.º grau - Chefe da Unidade de Gestão Operacional de Serviços e Equipamentos (UOGOSE), com efeitos a partir de 30 de agosto de 2026 (inclusive) e até à conclusão do referido concurso.
 
 27 de agosto de 2026. - O Presidente da Câmara, Dr. José Tadeu Sebastião Figueira de Freitas.
 

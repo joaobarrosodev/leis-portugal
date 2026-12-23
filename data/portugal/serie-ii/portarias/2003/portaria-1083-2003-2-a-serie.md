@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1083/2003 (2.ª série)
 
-Portaria n.º 1083/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 258.º, 233.º, n.º 2, e 259.º, todos os Código de Justiça Militar, na titularidade do cargo de defensor oficioso do 3.º Tribunal Militar Territorial de Lisboa, o CAP SGE NIM 06738778, Manuel Ribeiro Batista Mendes.
+Portaria n.º 1083/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 258.º, 233.º, n.º 2, e 259.º, todos os Código de Justiça Militar, na titularidade do cargo de defensor oficioso do 3.º Tribunal Militar Territorial de Lisboa, o CAP SGE NIM [número], [nome].
 
 Inicia a comissão de serviço (biénio) em 16 de Setembro de 2003 e termina-a em 15 de Setembro de 2005.
 

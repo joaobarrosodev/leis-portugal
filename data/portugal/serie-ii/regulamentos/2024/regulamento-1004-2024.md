@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -751,41 +753,41 @@ a) O n.º 6 do artigo 8.º;
 
 b) A alínea c) do n.º 2 do artigo 11.º;
 
-c) O Subtópico EQPSB 5.5 do Tópico EQPSB 5 do Módulo 8 da Secção 1 do Anexo II;
+c) O [nome] 5.5 do Tópico EQPSB 5 do Módulo 8 da Secção 1 do Anexo II;
 
 d) A Secção 2 do Anexo II;
 
 e) O Tópico ATM 11 do Módulo 3 da Secção 3 do Anexo II;
 
-f) O Subtópico HUM 3.3 do Tópico HUM 3 do Módulo 7 da Secção 3 do Anexo II;
+f) O [nome] 3.3 do Tópico HUM 3 do Módulo 7 da Secção 3 do Anexo II;
 
-g) O Subtópico HUM 5.2 do Tópico HUM 5 do Módulo 7 da Secção 3 do Anexo II;
+g) O [nome] 5.2 do Tópico HUM 5 do Módulo 7 da Secção 3 do Anexo II;
 
-h) Os Subtópicos HUM 6.3 e 6.4 do Tópico HUM 6 do Módulo 7 da Secção 3 do Anexo II;
+h) [nome] 6.3 e 6.4 do Tópico HUM 6 do Módulo 7 da Secção 3 do Anexo II;
 
-i) O Subtópico HUM 3.3 do Tópico HUM 3 do Módulo 7 da Secção 4 do Anexo II;
+i) O [nome] 3.3 do Tópico HUM 3 do Módulo 7 da Secção 4 do Anexo II;
 
-j) O Subtópico HUM 5.2 do tópico HUM 5 do Módulo 7 da Secção 4 do Anexo II;
+j) O [nome] 5.2 do tópico HUM 5 do Módulo 7 da Secção 4 do Anexo II;
 
-k) Os Subtópicos HUM 6.3 e 6.4 do tópico HUM 6 do Módulo 7 da Secção 4 do Anexo II;
+k) [nome] 6.3 e 6.4 do tópico HUM 6 do Módulo 7 da Secção 4 do Anexo II;
 
-l) O Subtópico HUM 3.3 do Tópico HUM 3 do Módulo 7 da Secção 5 do Anexo II;
+l) O [nome] 3.3 do Tópico HUM 3 do Módulo 7 da Secção 5 do Anexo II;
 
-m) O Subtópico HUM 5.2 do tópico HUM 5 do Módulo 7 da Secção 5 do Anexo II;
+m) O [nome] 5.2 do tópico HUM 5 do Módulo 7 da Secção 5 do Anexo II;
 
-n) Os Subtópicos HUM 6.3 e 6.4 do tópico HUM 6 do Módulo 7 da Secção 5 do Anexo II;
+n) [nome] 6.3 e 6.4 do tópico HUM 6 do Módulo 7 da Secção 5 do Anexo II;
 
-o) O Subtópico HUM 3.3 do Tópico HUM 3 do Módulo 7 da Secção 6 do Anexo II;
+o) O [nome] 3.3 do Tópico HUM 3 do Módulo 7 da Secção 6 do Anexo II;
 
-p) O Subtópico HUM 5.2 do tópico HUM 5 do Módulo 7 da Secção 6 do Anexo II;
+p) O [nome] 5.2 do tópico HUM 5 do Módulo 7 da Secção 6 do Anexo II;
 
-q) Os Subtópicos HUM 6.3 e 6.4 do tópico HUM 6 do Módulo 7 da Secção 6 do Anexo II;
+q) [nome] 6.3 e 6.4 do tópico HUM 6 do Módulo 7 da Secção 6 do Anexo II;
 
-r) O Subtópico HUM 3.3 do Tópico HUM 3 do Módulo 7 da Secção 7 do Anexo II;
+r) O [nome] 3.3 do Tópico HUM 3 do Módulo 7 da Secção 7 do Anexo II;
 
-s) O Subtópico HUM 5.2 do tópico HUM 5 do Módulo 7 da Secção 7 do Anexo II;
+s) O [nome] 5.2 do tópico HUM 5 do Módulo 7 da Secção 7 do Anexo II;
 
-t) Os Subtópicos HUM 6.3 e 6.4 do tópico HUM 6 do Módulo 7 da Secção 7 do Anexo II.
+t) [nome] 6.3 e 6.4 do tópico HUM 6 do Módulo 7 da Secção 7 do Anexo II.
 
 ###### Artigo 5.º — Republicação
 
@@ -795,7 +797,7 @@ t) Os Subtópicos HUM 6.3 e 6.4 do tópico HUM 6 do Módulo 7 da Secção 7 do A
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-10 de julho de 2024. - A Autoridade Aeronáutica Nacional, João Guilherme Rosado Cartaxo Alves, General.
+10 de julho de 2024. - A Autoridade Aeronáutica Nacional, [nome], General.
 
 ## ANEXO I — (a que se refere o artigo 2.º)
 
@@ -811,477 +813,477 @@ Módulo 1: […]
 
 Tópico INTRB 1 - […]
 
-Subtópico INTRB 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico INTRB 1.2 - […]
+[nome] 1.2 - […]
 
-Subtópico INTRB 1.3 - […]
+[nome] 1.3 - […]
 
 Tópico INTRB 2 - […]
 
-Subtópico INTRB 2.1 - Conteúdo, metodologia e organização do curso
+[nome] 2.1 - Conteúdo, metodologia e organização do curso
 
-Subtópico INTRB 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico INTRB 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico INTRB 3 - […]
 
-Subtópico INTRB 3.1 - […]
+[nome] 3.1 - […]
 
 Módulo 2: […]
 
 Tópico LAWB 1 - […]
 
-Subtópico LAWB 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico LAWB 2 - […]
 
-Subtópico LAWB 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico LAWB 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico LAWB 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico LAWB 3 - […]
 
-Subtópico LAWB 3.1 - Autoridades nacionais
+[nome] 3.1 - Autoridades nacionais
 
-Subtópico LAWB 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico LAWB 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico LAWB 3.4 - […]
+[nome] 3.4 - […]
 
 Tópico LAWB 4 - […]
 
-Subtópico LAWB 4.1 - […]
+[nome] 4.1 - […]
 
-Subtópico LAWB 4.2 - […]
+[nome] 4.2 - […]
 
 Tópico LAWB 5 - […]
 
-Subtópico LAWB 5.1 - […]
+[nome] 5.1 - […]
 
-Subtópico LAWB 5.2 - […]
+[nome] 5.2 - […]
 
-Subtópico LAWB 5.3 - Panorâmica dos ANS
+[nome] 5.3 - Panorâmica dos ANS
 
-Subtópico LAWB 5.4 - Panorâmica dos ATS
+[nome] 5.4 - Panorâmica dos ATS
 
-Subtópico LAWB 5.5 - Panorâmica da gestão da informação aeronáutica (AIM)
+[nome] 5.5 - Panorâmica da gestão da informação aeronáutica (AIM)
 
-Subtópico LAWB 5.6 - (Anterior Subtópico LAWB 5.4.)
+[nome] 5.6 - (Anterior [nome] 5.4.)
 
-Subtópico LAWB 5.7 - (Anterior Subtópico LAWB 5.5.)
+[nome] 5.7 - (Anterior [nome] 5.5.)
 
-Subtópico LAWB 5.8 - (Anterior Subtópico LAWB 5.6.)
+[nome] 5.8 - (Anterior [nome] 5.6.)
 
-Subtópico LAWB 5.9 - (Anterior Subtópico LAWB 5.7.)
+[nome] 5.9 - (Anterior [nome] 5.7.)
 
-Subtópico LAWB 5.10 - (Anterior Subtópico LAWB 5.8.)
+[nome] 5.10 - (Anterior [nome] 5.8.)
 
-Subtópico LAWB 5.11 - (Anterior Subtópico LAWB 5.9.)
+[nome] 5.11 - (Anterior [nome] 5.9.)
 
 Módulo 3: […]
 
 Tópico ATMB 1 - […]
 
-Subtópico ATMB 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico ATMB 1.2 - […]
+[nome] 1.2 - […]
 
-Subtópico ATMB 1.3 - […]
+[nome] 1.3 - […]
 
-Subtópico ATMB 1.4 - […]
+[nome] 1.4 - […]
 
-Subtópico ATMB 1.5 - […]
+[nome] 1.5 - […]
 
-Subtópico ATMB 1.6 - […]
+[nome] 1.6 - […]
 
-Subtópico ATMB 1.7 - […]
+[nome] 1.7 - […]
 
 Tópico ATMB 2 - […]
 
-Subtópico ATMB 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico ATMB 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico ATMB 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico ATMB 3 - […]
 
-Subtópico ATMB 3.1 - […]
+[nome] 3.1 - […]
 
 Tópico ATMB 4 - Autorizações ATC e instruções ATC
 
-Subtópico ATMB 4.1 - Tipo e conteúdo das autorizações ATC
+[nome] 4.1 - Tipo e conteúdo das autorizações ATC
 
-Subtópico ATMB 4.2 - Instruções ATC
+[nome] 4.2 - Instruções ATC
 
 Tópico ATMB 5 - […]
 
-Subtópico ATMB 5.1 - […]
+[nome] 5.1 - […]
 
-Subtópico ATMB 5.2 - […]
+[nome] 5.2 - […]
 
-Subtópico ATMB 5.3 - […]
+[nome] 5.3 - […]
 
 Tópico ATMB 6 - […]
 
-Subtópico ATMB 6.1 - […]
+[nome] 6.1 - […]
 
-Subtópico ATMB 6.2 - […]
+[nome] 6.2 - […]
 
 Tópico ATMB 7 - Separações
 
-Subtópico ATMB 7.1 - […]
+[nome] 7.1 - […]
 
-Subtópico ATMB 7.2 - […]
+[nome] 7.2 - […]
 
-Subtópico ATMB 7.3 - […]
+[nome] 7.3 - […]
 
-Subtópico ATMB 7.4 - […]
+[nome] 7.4 - […]
 
-Subtópico ATMB 7.5 - Separação baseada em sistemas de vigilância ATS
+[nome] 7.5 - Separação baseada em sistemas de vigilância ATS
 
-Subtópico ATMB 7.6 - Separação de turbulência de rasto
+[nome] 7.6 - Separação de turbulência de rasto
 
 Tópico ATMB 8 - Redes de segurança de bordo e terrestres
 
-Subtópico ATMB 8.1 - Redes de segurança de bordo
+[nome] 8.1 - Redes de segurança de bordo
 
-Subtópico ATMB 8.2 - Redes de segurança terrestres
+[nome] 8.2 - Redes de segurança terrestres
 
 Tópico ATMB 9 - […]
 
-Subtópico ATMB 9.1 - […]
+[nome] 9.1 - […]
 
-Subtópico ATMB 9.2 - […]
+[nome] 9.2 - […]
 
-Subtópico ATMB 9.3 - […]
+[nome] 9.3 - […]
 
-Subtópico ATMB 9.4 - […]
+[nome] 9.4 - […]
 
 Tópico ATMB 10 - […]
 
-Subtópico ATMB 10.1 - […]
+[nome] 10.1 - […]
 
-Subtópico ATMB 10.2 - Especificações para a gestão do OAT IFR
+[nome] 10.2 - Especificações para a gestão do OAT IFR
 
-Subtópico ATMB 10.3 - Especificações para a prestação dos ATS ao OAT
+[nome] 10.3 - Especificações para a prestação dos ATS ao OAT
 
-Subtópico ATMB 10.4 - […]
+[nome] 10.4 - […]
 
 Módulo 4: […]
 
 Tópico METB 1 - […]
 
-Subtópico METB 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico METB 1.2 - […]
+[nome] 1.2 - […]
 
-Subtópico METB 1.3 - […]
+[nome] 1.3 - […]
 
 Tópico METB 2 - […]
 
-Subtópico METB 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico METB 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico METB 2.3 - […]
+[nome] 2.3 - […]
 
-Subtópico METB 2.4 - […]
+[nome] 2.4 - […]
 
-Subtópico METB 2.5 - […]
+[nome] 2.5 - […]
 
 Tópico METB 3 - […]
 
-Subtópico METB 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico METB 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico METB 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico METB 3.4 - […]
+[nome] 3.4 - […]
 
 Tópico METB 4 - […]
 
-Subtópico METB 4.1 - […]
+[nome] 4.1 - […]
 
-Subtópico METB 4.2 - […]
+[nome] 4.2 - […]
 
-Subtópico METB 4.3 - […]
+[nome] 4.3 - […]
 
-Subtópico METB 4.4 - […]
+[nome] 4.4 - […]
 
 Tópico METB 5 - […]
 
-Subtópico METB 5.1 - […]
+[nome] 5.1 - […]
 
 Módulo 5: […]
 
 Tópico NAVB 1 - […]
 
-Subtópico NAVB 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico NAVB 1.2 - […]
+[nome] 1.2 - […]
 
 Tópico NAVB 2 - A Terra
 
-Subtópico NAVB 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico NAVB 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico NAVB 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico NAVB 3 - […]
 
-Subtópico NAVB 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico NAVB 3.2 - […]
+[nome] 3.2 - […]
 
 Tópico NAVB 4 - […]
 
-Subtópico NAVB 4.1 - […]
+[nome] 4.1 - […]
 
-Subtópico NAVB 4.2 - […]
+[nome] 4.2 - […]
 
-Subtópico NAVB 4.3 - […]
+[nome] 4.3 - […]
 
-Subtópico NAVB 4.4 - […]
+[nome] 4.4 - […]
 
 Tópico NAVB 5 - […]
 
-Subtópico NAVB 5.1 - […]
+[nome] 5.1 - […]
 
-Subtópico NAVB 5.2 - […]
+[nome] 5.2 - […]
 
-Subtópico NAVB 5.3 - […]
+[nome] 5.3 - […]
 
-Subtópico NAVB 5.4 - […]
+[nome] 5.4 - […]
 
 Tópico NAVB 6 - […]
 
-Subtópico NAVB 6.1 - […]
+[nome] 6.1 - […]
 
-Subtópico NAVB 6.2 - […]
+[nome] 6.2 - […]
 
-Subtópico NAVB 6.3 - […]
+[nome] 6.3 - […]
 
 Tópico NAVB 7 - […]
 
-Subtópico NAVB 7.1 - […]
+[nome] 7.1 - […]
 
 Módulo 6: […]
 
 Tópico ACFTB 1 - […]
 
-Subtópico ACFTB 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico ACFTB 1.2 - […]
+[nome] 1.2 - […]
 
 Tópico ACFTB 2 - […]
 
-Subtópico ACFTB 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico ACFTB 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico ACFTB 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico ACFTB 3 - […]
 
-Subtópico ACFTB 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ACFTB 3.2 - Categorias de turbulência de rasto
+[nome] 3.2 - Categorias de turbulência de rasto
 
-Subtópico ACFTB 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ACFTB 3.4 - […]
+[nome] 3.4 - […]
 
 Tópico ACFTB 4 - […]
 
-Subtópico ACFTB 4.1 - […]
+[nome] 4.1 - […]
 
-Subtópico ACFTB 4.2 - […]
+[nome] 4.2 - […]
 
 Tópico ACFTB 5 - […]
 
-Subtópico ACFTB 5.1 - […]
+[nome] 5.1 - […]
 
-Subtópico ACFTB 5.2 - […]
+[nome] 5.2 - […]
 
-Subtópico ACFTB 5.3 - […]
+[nome] 5.3 - […]
 
-Subtópico ACFTB 5.4 - Motores elétricos
+[nome] 5.4 - Motores elétricos
 
-Subtópico ACFTB 5.5 - Fontes de energia utilizada na aviação
+[nome] 5.5 - Fontes de energia utilizada na aviação
 
 Tópico ACFTB 6 - […]
 
-Subtópico ACFTB 6.1 - […]
+[nome] 6.1 - […]
 
-Subtópico ACFTB 6.2 - […]
+[nome] 6.2 - […]
 
-Subtópico ACFTB 6.3 - […]
+[nome] 6.3 - […]
 
-Subtópico ACFTB 6.4 - Elementos e sistemas das aeronaves
+[nome] 6.4 - Elementos e sistemas das aeronaves
 
 Tópico ACFTB 7 - […]
 
-Subtópico ACFTB 7.1 - […]
+[nome] 7.1 - […]
 
-Subtópico ACFTB 7.2 - […]
+[nome] 7.2 - […]
 
-Subtópico ACFTB 7.3 - […]
+[nome] 7.3 - […]
 
-Subtópico ACFTB 7.4 - […]
+[nome] 7.4 - […]
 
-Subtópico ACFTB 7.5 - […]
+[nome] 7.5 - […]
 
-Subtópico ACFTB 7.6 - […]
+[nome] 7.6 - […]
 
-Subtópico ACFTB 7.7 - […]
+[nome] 7.7 - […]
 
 Módulo 7: […]
 
 Tópico HUMB 1 - Introdução ao comportamento humano
 
-Subtópico HUMB 1.1 - Pertinência dos fatores humanos para o ATC
+[nome] 1.1 - Pertinência dos fatores humanos para o ATC
 
 Tópico HUMB 2 - Saúde e bem-estar
 
-Subtópico HUMB 2.1 - Aptidão para o serviço
+[nome] 2.1 - Aptidão para o serviço
 
-Subtópico HUMB 2.2 - Stress e fadiga
+[nome] 2.2 - Stress e fadiga
 
-Subtópico HUMB 2.3 - Consumo de substâncias e responsabilidade
+[nome] 2.3 - Consumo de substâncias e responsabilidade
 
 Tópico HUMB 3 - (Anterior Tópico HUMB 2.)
 
-Subtópico HUMB 3.1 - (Anterior Subtópico HUMB 2.1.)
+[nome] 3.1 - (Anterior [nome] 2.1.)
 
-Subtópico HUMB 3.2 - (Anterior Subtópico HUMB 2.2.)
+[nome] 3.2 - (Anterior [nome] 2.2.)
 
 Tópico HUMB 4 - (Anterior Tópico HUMB 3.)
 
-Subtópico HUMB 4.1 - (Anterior Subtópico HUMB 3.2.)
+[nome] 4.1 - (Anterior [nome] 3.2.)
 
-Subtópico HUMB 4.2 - (Anterior Subtópico HUMB 3.3.)
+[nome] 4.2 - (Anterior [nome] 3.3.)
 
 Tópico HUMB 5 - Trabalho de equipa
 
-Subtópico HUMB 5.1 - Trabalho de equipa e funções da equipa
+[nome] 5.1 - Trabalho de equipa e funções da equipa
 
 Tópico HUMB 6 - (Anterior Tópico HUMB 4.)
 
-Subtópico HUMB 6.1 - Comunicação no âmbito do ATC
+[nome] 6.1 - Comunicação no âmbito do ATC
 
-Subtópico HUMB 6.2 - (Anterior Subtópico HUMB 4.3.)
+[nome] 6.2 - (Anterior [nome] 4.3.)
 
 Módulo 8: […]
 
 Tópico EQPSB 1 - Equipamentos ATC
 
-Subtópico EQPSB 1.1 - Principais tipos de equipamentos ATC
+[nome] 1.1 - Principais tipos de equipamentos ATC
 
 Tópico EQPSB 2 - […]
 
-Subtópico EQPSB 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico EQPSB 2.2 - […]
+[nome] 2.2 - […]
 
 Tópico EQPSB 3 - […]
 
-Subtópico EQPSB 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico EQPSB 3.2 - Comunicações de voz entre unidades/posições ATS e outros
+[nome] 3.2 - Comunicações de voz entre unidades/posições ATS e outros
 
-Subtópico EQPSB 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico EQPSB 3.4 - […]
+[nome] 3.4 - […]
 
 Tópico EQPSB 4 - […]
 
-Subtópico EQPSB 4.1 - […]
+[nome] 4.1 - […]
 
 Tópico EQPSB 5 - […]
 
-Subtópico EQPSB 5.1 - […]
+[nome] 5.1 - […]
 
-Subtópico EQPSB 5.2 - […]
+[nome] 5.2 - […]
 
-Subtópico EQPSB 5.3 - […]
+[nome] 5.3 - […]
 
-Subtópico EQPSB 5.4 - […]
+[nome] 5.4 - […]
 
-Subtópico EQPSB 5.5 - (Revogado.)
+[nome] 5.5 - (Revogado.)
 
 Tópico EQPSB 6 - […]
 
-Subtópico EQPSB 6.1 - […]
+[nome] 6.1 - […]
 
-Subtópico EQPSB 6.2 - […]
+[nome] 6.2 - […]
 
 Tópico EQPSB 7 - […]
 
-Subtópico EQPSB 7.1 - […]
+[nome] 7.1 - […]
 
-Subtópico EQPSB 7.2 - […]
+[nome] 7.2 - […]
 
 Tópico EQPSB 8 - Tratamento dos dados
 
-Subtópico EQPSB 8.1 - […]
+[nome] 8.1 - […]
 
-Subtópico EQPSB 8.2 - […]
+[nome] 8.2 - […]
 
-Subtópico EQPSB 8.3 - Tratamento de dados de voo
+[nome] 8.3 - Tratamento de dados de voo
 
 Tópico EQPSB 9 - […]
 
-Subtópico EQPSB 9.1 - […]
+[nome] 9.1 - […]
 
 Tópico EQPSB 10 - Automatização dos ATS
 
-Subtópico EQPSB 10.1 - […]
+[nome] 10.1 - […]
 
-Subtópico EQPSB 10.2 - […]
+[nome] 10.2 - […]
 
-Subtópico EQPSB 10.3 - […]
+[nome] 10.3 - […]
 
-Subtópico EQPSB 10.4 - […]
+[nome] 10.4 - […]
 
 Tópico EQPSB 11 - […]
 
-Subtópico EQPSB 11.1 - […]
+[nome] 11.1 - […]
 
-Subtópico EQPSB 11.2 - […]
+[nome] 11.2 - […]
 
-Subtópico EQPSB 11.3 - […]
+[nome] 11.3 - […]
 
-Subtópico EQPSB 11.4 - Controlo de área
+[nome] 11.4 - Controlo de área
 
 Módulo 9: Ambiente profissional
 
 Tópico PENB 1 - […]
 
-Subtópico PENB 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico PENB 2 - […]
 
-Subtópico PENB 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico PENB 2.2 - Aviação militar
+[nome] 2.2 - Aviação militar
 
-Subtópico PENB 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico PENB 3 - […]
 
-Subtópico PENB 3.1 - ATS enquanto prestador de serviços
+[nome] 3.1 - ATS enquanto prestador de serviços
 
 Tópico PENB 4 - […]
 
-Subtópico PENB 4.1 - […]
+[nome] 4.1 - […]
 
 #### Secção 2 - (Revogada.)
 
@@ -1297,19 +1299,19 @@ Módulo 1: […]
 
 Tópico INTR 1 - […]
 
-Subtópico INTR 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico INTR 1.2 - […]
+[nome] 1.2 - […]
 
-Subtópico INTR 1.3 - […]
+[nome] 1.3 - […]
 
 Tópico INTR 2 - Introdução ao curso de formação em ATC
 
-Subtópico INTR 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico INTR 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico INTR 2.3 - […]
+[nome] 2.3 - […]
 
 Módulo 2: […]
 
@@ -1431,13 +1433,13 @@ Módulo 4: […]
 
 Tópico MET 1 - […]
 
-Subtópico MET 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico MET 2 - […]
 
-Subtópico MET 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico MET 2.2 - […]
+[nome] 2.2 - […]
 
 Módulo 5: […]
 
@@ -1461,111 +1463,111 @@ Módulo 6: […]
 
 Tópico ACFT 1 - […]
 
-Subtópico ACFT 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico ACFT 2 - […]
 
-Subtópico ACFT 2.1 - Turbulência de rasto
+[nome] 2.1 - Turbulência de rasto
 
-Subtópico ACFT 2.2 - […]
+[nome] 2.2 - […]
 
 Tópico ACFT 3 - […]
 
-Subtópico ACFT 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ACFT 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico ACFT 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ACFT 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico ACFT 3.5 - […]
+[nome] 3.5 - […]
 
 Tópico ACFT 4 - […]
 
-Subtópico ACFT 4.1 - […]
+[nome] 4.1 - […]
 
-Subtópico ACFT 4.2 - […]
+[nome] 4.2 - […]
 
 Módulo 7: Fatores humanos
 
 Tópico HUM 1 - Tratamento da informação
 
-Subtópico HUM 1.1 - Cognição e fatores que a influenciam
+[nome] 1.1 - Cognição e fatores que a influenciam
 
-Subtópico HUM 1.2 - Conhecimento da situação
+[nome] 1.2 - Conhecimento da situação
 
-Subtópico HUM 1.3 - Tomada de decisões
+[nome] 1.3 - Tomada de decisões
 
 Tópico HUM 2 - Fatores que afetam a saúde e o bem-estar
 
-Subtópico HUM 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico HUM 2.2 - (Anterior Subtópico 4.1.)
+[nome] 2.2 - (Anterior Subtópico 4.1.)
 
 Tópico HUM 3 - Gestão de ameaças e erros
 
-Subtópico HUM 3.1 - Quadro de gestão de ameaças e erros
+[nome] 3.1 - Quadro de gestão de ameaças e erros
 
-Subtópico HUM 3.2 - Gestão de ameaças e erros aplicada
+[nome] 3.2 - Gestão de ameaças e erros aplicada
 
-Subtópico HUM 3.3 - (Revogado.)
+[nome] 3.3 - (Revogado.)
 
 Tópico HUM 4 - Trabalho de equipa
 
-Subtópico HUM 4.1 - Vantagens do trabalho de equipa
+[nome] 4.1 - Vantagens do trabalho de equipa
 
-Subtópico HUM 4.2 - Gestão de conflitos
+[nome] 4.2 - Gestão de conflitos
 
 Tópico HUM 5 - Sistema
 
-Subtópico HUM 5.1 - Conceito de sistemas em ATM/ANS
+[nome] 5.1 - Conceito de sistemas em ATM/ANS
 
-Subtópico HUM 5.2 - (Revogado.)
+[nome] 5.2 - (Revogado.)
 
 TÓPICO HUM 6 - Comunicação
 
-Subtópico HUM 6.1 - Comunicação eficaz
+[nome] 6.1 - Comunicação eficaz
 
-Subtópico HUM 6.2 - Retorno de informação eficaz
+[nome] 6.2 - Retorno de informação eficaz
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
-Subtópico HUM 6.4 - (Revogado.)
+[nome] 6.4 - (Revogado.)
 
 Módulo 8: […]
 
 Tópico EQPS 1 - Comunicações de voz
 
-Subtópico EQPS 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico EQPS 1.2 - Outras comunicações de voz
+[nome] 1.2 - Outras comunicações de voz
 
 Tópico EQPS 2 - […]
 
-Subtópico EQPS 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico EQPS 2.2 - […]
+[nome] 2.2 - […]
 
 Tópico EQPS 3 - […]
 
-Subtópico EQPS 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico EQPS 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico EQPS 3.3 - […]
+[nome] 3.3 - […]
 
 Tópico EQPS 4 - […]
 
-Subtópico EQPS 4.1 - […]
+[nome] 4.1 - […]
 
 Tópico EQPS 5 - […]
 
-Subtópico EQPS 5.1 - […]
+[nome] 5.1 - […]
 
-Subtópico EQPS 5.2 - […]
+[nome] 5.2 - […]
 
-Subtópico EQPS 5.3 - […]
+[nome] 5.3 - […]
 
 Módulo 9: […]
 
@@ -1593,53 +1595,53 @@ Módulo 10: […]
 
 ABES 1 - […]
 
-Subtópico ABES 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico ABES 2 - […]
 
-Subtópico ABES 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico ABES 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico ABES 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico ABES 3 - […]
 
-Subtópico ABES 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ABES 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico ABES 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ABES 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico ABES 3.5 - […]
+[nome] 3.5 - […]
 
-Subtópico ABES 3.6 - Interceção de aeronaves civis
+[nome] 3.6 - Interceção de aeronaves civis
 
 Módulo 11: […]
 
-Tópico AGA 1 - […]
+[nome] 1 - […]
 
-Subtópico AGA 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico AGA 1.2 - […]
+[nome] 1.2 - […]
 
-Tópico AGA 2 - […]
+[nome] 2 - […]
 
-Subtópico AGA 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico AGA 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico AGA 2.3 - […]
+[nome] 2.3 - […]
 
-Tópico AGA 3 - […]
+[nome] 3 - […]
 
-Subtópico AGA 3.1 - […]
+[nome] 3.1 - […]
 
-Tópico AGA 4 - […]
+[nome] 4 - […]
 
-Subtópico AGA 4.1 - […]
+[nome] 4.1 - […]
 
 #### Secção 4 - […] — […]
 
@@ -1671,19 +1673,19 @@ Módulo 1: […]
 
 Tópico INTR 1 - […]
 
-Subtópico INTR 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico INTR 1.2 - […]
+[nome] 1.2 - […]
 
-Subtópico INTR 1.3 - […]
+[nome] 1.3 - […]
 
 Tópico INTR 2 - Introdução ao curso de formação ATC
 
-Subtópico INTR 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico INTR 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico INTR 2.3 - […]
+[nome] 2.3 - […]
 
 Módulo 2: […]
 
@@ -1787,11 +1789,11 @@ Módulo 4: […]
 
 Tópico MET 1 - […]
 
-Subtópico MET 1.1 - […]
+[nome] 1.1 - […]
 
 MET 2 - […]
 
-Subtópico MET 2.1 […]
+[nome] 2.1 […]
 
 Módulo 5: […]
 
@@ -1817,111 +1819,111 @@ Módulo 6: […]
 
 Tópico ACFT 1 - […]
 
-Subtópico ACFT 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico ACFT 2 - […]
 
-Subtópico ACFT 2.1 - Turbulência de rasto
+[nome] 2.1 - Turbulência de rasto
 
-Subtópico ACFT 2.2 - […]
+[nome] 2.2 - […]
 
 Tópico ACFT 3 - Fatores que afetam o desempenho das aeronaves
 
-Subtópico ACFT 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ACFT 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico ACFT 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ACFT 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico ACFT 3.5 - […]
+[nome] 3.5 - […]
 
-Subtópico ACFT 3.6 - […]
+[nome] 3.6 - […]
 
 Tópico ACFT 4 - […]
 
-Subtópico ACFT 4.1 - […]
+[nome] 4.1 - […]
 
 Módulo 7: Fatores humanos
 
 Tópico HUM 1 - Tratamento da informação
 
-Subtópico HUM 1.1 - Cognição e fatores que a influenciam
+[nome] 1.1 - Cognição e fatores que a influenciam
 
-Subtópico HUM 1.2 - Conhecimento da situação
+[nome] 1.2 - Conhecimento da situação
 
-Subtópico HUM 1.3 - Tomada de decisões
+[nome] 1.3 - Tomada de decisões
 
 Tópico HUM 2 - Fatores que afetam a saúde e o bem-estar
 
-Subtópico HUM 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico HUM 2.2 - (Anterior Subtópico HUM 4.1.)
+[nome] 2.2 - (Anterior [nome] 4.1.)
 
 Tópico HUM 3 - Gestão de ameaças e erros
 
-Subtópico HUM 3.1 - Quadro de gestão de ameaças e erros
+[nome] 3.1 - Quadro de gestão de ameaças e erros
 
-Subtópico HUM 3.2 - Gestão de ameaças e erros aplicada
+[nome] 3.2 - Gestão de ameaças e erros aplicada
 
-Subtópico HUM 3.3 - (Revogado.)
+[nome] 3.3 - (Revogado.)
 
 Tópico HUM 4 - Trabalho de equipa
 
-Subtópico HUM 4.1 - Vantagens do trabalho de equipa
+[nome] 4.1 - Vantagens do trabalho de equipa
 
-Subtópico HUM 4.2 - Gestão de conflitos
+[nome] 4.2 - Gestão de conflitos
 
 Tópico HUM 5 - Sistema
 
-Subtópico HUM 5.1 - Conceito de sistemas em ATM/ANS
+[nome] 5.1 - Conceito de sistemas em ATM/ANS
 
-Subtópico HUM 5.2 - (Revogado.)
+[nome] 5.2 - (Revogado.)
 
 Tópico HUM 6 - Comunicação
 
-Subtópico HUM 6.1 - Comunicação eficaz
+[nome] 6.1 - Comunicação eficaz
 
-Subtópico HUM 6.2 - Retorno de informação eficaz
+[nome] 6.2 - Retorno de informação eficaz
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
-Subtópico HUM 6.4 - (Revogado.)
+[nome] 6.4 - (Revogado.)
 
 Módulo 8: […]
 
 Tópico EQPS 1 - Comunicações de voz
 
-Subtópico EQPS 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico EQPS 1.2 - Outras comunicações de voz
+[nome] 1.2 - Outras comunicações de voz
 
 Tópico EQPS 2 - […]
 
-Subtópico EQPS 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico EQPS 2.2 - […]
+[nome] 2.2 - […]
 
 Tópico EQPS 3 - […]
 
-Subtópico EQPS 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico EQPS 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico EQPS 3.3 - […]
+[nome] 3.3 - […]
 
 Tópico EQPS 4 - […]
 
-Subtópico EQPS 4.1 - […]
+[nome] 4.1 - […]
 
 Tópico EQPS 5 - […]
 
-Subtópico EQPS 5.1 - […]
+[nome] 5.1 - […]
 
-Subtópico EQPS 5.2 - […]
+[nome] 5.2 - […]
 
-Subtópico EQPS 5.3 - […]
+[nome] 5.3 - […]
 
 Módulo 9: […]
 
@@ -1949,53 +1951,53 @@ Módulo 10: […]
 
 Tópico ABES 1 - […]
 
-Subtópico ABES 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico ABES 2 - […]
 
-Subtópico ABES 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico ABES 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico ABES 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico ABES 3 - […]
 
-Subtópico ABES 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ABES 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico ABES 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ABES 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico ABES 3.5 - […]
+[nome] 3.5 - […]
 
-Subtópico ABES 3.6 - Interceção de aeronaves civis
+[nome] 3.6 - Interceção de aeronaves civis
 
 Módulo 11: […]
 
-Tópico AGA 1 - […]
+[nome] 1 - […]
 
-Subtópico AGA 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico AGA 1.2 - […]
+[nome] 1.2 - […]
 
-Tópico AGA 2 - […]
+[nome] 2 - […]
 
-Subtópico AGA 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico AGA 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico AGA 2.3 - […]
+[nome] 2.3 - […]
 
-Tópico AGA 3 - […]
+[nome] 3 - […]
 
-Subtópico AGA 3.1 - […]
+[nome] 3.1 - […]
 
-Tópico AGA 4 - […]
+[nome] 4 - […]
 
-Subtópico AGA 4.1 - […]
+[nome] 4.1 - […]
 
 #### Secção 5 - […] — Qualificação controlo de área convencional (ACP)
 
@@ -2025,19 +2027,19 @@ Módulo 1: […]
 
 Tópico INTR 1 - […]
 
-Subtópico INTR 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico INTR 1.2 - […]
+[nome] 1.2 - […]
 
-Subtópico INTR 1.3 - […]
+[nome] 1.3 - […]
 
 Tópico INTR 2 - […]
 
-Subtópico INTR 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico INTR 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico INTR 2.3 - […]
+[nome] 2.3 - […]
 
 Módulo 2: […]
 
@@ -2143,7 +2145,7 @@ Tópico MET 1.1 - […]
 
 Tópico MET 2 - […]
 
-Subtópico MET 2.1 - […]
+[nome] 2.1 - […]
 
 Módulo 5: […]
 
@@ -2163,107 +2165,107 @@ Módulo 6: […]
 
 Tópico ACFT 1 - […]
 
-Subtópico ACFT 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico ACFT 2 - […]
 
-Subtópico ACFT 2.1 - Turbulência de rasto
+[nome] 2.1 - Turbulência de rasto
 
 Tópico ACFT 3 - […]
 
-Subtópico ACFT 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ACFT 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico ACFT 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ACFT 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico ACFT 3.5 - […]
+[nome] 3.5 - […]
 
 Tópico ACFT 4 - […]
 
-Subtópico ACFT 4.1 Dados de desempenho […]
+[nome] 4.1 Dados de desempenho […]
 
 Módulo 7: Fatores humanos
 
 Tópico HUM 1 - Tratamento da informação
 
-Subtópico HUM 1.1 - Cognição e fatores que a influenciam
+[nome] 1.1 - Cognição e fatores que a influenciam
 
-Subtópico HUM 1.2 - Conhecimento da situação
+[nome] 1.2 - Conhecimento da situação
 
-Subtópico HUM 1.3 - Tomada de decisões
+[nome] 1.3 - Tomada de decisões
 
 Tópico HUM 2 - Fatores que afetam a saúde e o bem-estar
 
-Subtópico HUM 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico HUM 2.2 - (Anterior Subtópico HUM 4.1.)
+[nome] 2.2 - (Anterior [nome] 4.1.)
 
 Tópico HUM 3 - Gestão de ameaças e erros
 
-Subtópico HUM 3.1 - Quadro de gestão de ameaças e erros
+[nome] 3.1 - Quadro de gestão de ameaças e erros
 
-Subtópico HUM 3.2 - Gestão de ameaças e erros aplicada
+[nome] 3.2 - Gestão de ameaças e erros aplicada
 
-Subtópico HUM 3.3 - (Revogado.)
+[nome] 3.3 - (Revogado.)
 
 Tópico HUM 4 - Trabalho de equipa
 
-Subtópico HUM 4.1 - Vantagens do trabalho de equipa
+[nome] 4.1 - Vantagens do trabalho de equipa
 
-Subtópico HUM 4.2 - Gestão de conflitos
+[nome] 4.2 - Gestão de conflitos
 
 Tópico HUM 5 - Sistema
 
-Subtópico HUM 5.1 - Conceito de sistemas em ATM/ANS
+[nome] 5.1 - Conceito de sistemas em ATM/ANS
 
-Subtópico HUM 5.2 - (Revogado.)
+[nome] 5.2 - (Revogado.)
 
 Tópico HUM 6 - Comunicação
 
-Subtópico HUM 6.1 - Comunicação eficaz
+[nome] 6.1 - Comunicação eficaz
 
-Subtópico HUM 6.2 - Retorno de informação eficaz
+[nome] 6.2 - Retorno de informação eficaz
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
 Módulo 8: […]
 
 Tópico EQPS 1 - Comunicações de voz
 
-Subtópico EQPS 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico EQPS 1.2 - Outras comunicações de voz
+[nome] 1.2 - Outras comunicações de voz
 
 Tópico EQPS 2 - […]
 
-Subtópico EQPS 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico EQPS 2.2 - […]
+[nome] 2.2 - […]
 
 Tópico EQPS 3 - […]
 
-Subtópico EQPS 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico EQPS 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico EQPS 3.3 - […]
+[nome] 3.3 - […]
 
 Tópico EQPS 4 - […]
 
-Subtópico EQPS 4.1 - […]
+[nome] 4.1 - […]
 
 Tópico EQPS 5 - […]
 
-Subtópico EQPS 5.1 - […]
+[nome] 5.1 - […]
 
-Subtópico EQPS 5.2 - […]
+[nome] 5.2 - […]
 
-Subtópico EQPS 5.3 - […]
+[nome] 5.3 - […]
 
 Módulo 9: […]
 
@@ -2289,29 +2291,29 @@ Módulo 10: […]
 
 Tópico ABES 1 - […]
 
-Subtópico ABES 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico ABES 2 - […]
 
-Subtópico ABES 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico ABES 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico ABES 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico ABES 3 - […]
 
-Subtópico ABES 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ABES 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico ABES 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ABES 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico ABES 3.5 - […]
+[nome] 3.5 - […]
 
-Subtópico ABES 3.6 - Interceção de aeronaves civis
+[nome] 3.6 - Interceção de aeronaves civis
 
 #### Secção 6 - […] — […]
 
@@ -2323,19 +2325,19 @@ Módulo 1: […]
 
 Tópico INTR 1 - […]
 
-Subtópico INTR 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico INTR 1.2 - […]
+[nome] 1.2 - […]
 
-Subtópico INTR 1.3 - […]
+[nome] 1.3 - […]
 
 Tópico INTR 2 - […]
 
-Subtópico INTR 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico INTR 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico INTR 2.3 - […]
+[nome] 2.3 - […]
 
 Módulo 2: Direito da aviação
 
@@ -2461,11 +2463,11 @@ Módulo 4: […]
 
 Tópico MET 1 - […]
 
-Subtópico MET 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico MET 2 - […]
 
-Subtópico MET 2.1 - […]
+[nome] 2.1 - […]
 
 Módulo 5: […]
 
@@ -2491,119 +2493,119 @@ Módulo 6: […]
 
 Tópico ACFT 1 - […]
 
-Subtópico ACFT 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico ACFT 2 - […]
 
-Subtópico ACFT 2.1 - Turbulência de rasto
+[nome] 2.1 - Turbulência de rasto
 
-Subtópico ACFT 2.2 - […]
+[nome] 2.2 - […]
 
 Tópico ACFT 3 - […]
 
-Subtópico ACFT 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ACFT 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico ACFT 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ACFT 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico ACFT 3.5 - […]
+[nome] 3.5 - […]
 
-Subtópico ACFT 3.6 - […]
+[nome] 3.6 - […]
 
 Tópico ACFT 4 - […]
 
-Subtópico ACFT 4.1 - […]
+[nome] 4.1 - […]
 
 Módulo 7: Fatores humanos
 
 Tópico HUM 1 - Tratamento da informação
 
-Subtópico HUM 1.1 - Cognição e fatores que a influenciam
+[nome] 1.1 - Cognição e fatores que a influenciam
 
-Subtópico HUM 1.2 - Conhecimento da situação
+[nome] 1.2 - Conhecimento da situação
 
-Subtópico HUM 1.3 - Tomada de decisões
+[nome] 1.3 - Tomada de decisões
 
 Tópico HUM 2 - Fatores que afetam a saúde e o bem-estar
 
-Subtópico HUM 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico HUM 2.2 - (Anterior Subtópico 4.1.)
+[nome] 2.2 - (Anterior Subtópico 4.1.)
 
 Tópico HUM 3 - Gestão de ameaças e erros
 
-Subtópico HUM 3.1 - Quadro de gestão de ameaças e erros
+[nome] 3.1 - Quadro de gestão de ameaças e erros
 
-Subtópico HUM 3.2 - Gestão de ameaças e erros aplicada
+[nome] 3.2 - Gestão de ameaças e erros aplicada
 
-Subtópico HUM 3.3 - (Revogado.)
+[nome] 3.3 - (Revogado.)
 
 Tópico HUM 4 - Trabalho de equipa
 
-Subtópico HUM 4.1 - Vantagens do trabalho de equipa
+[nome] 4.1 - Vantagens do trabalho de equipa
 
-Subtópico HUM 4.2 - Gestão de conflitos
+[nome] 4.2 - Gestão de conflitos
 
 Tópico HUM 5 - Sistema
 
-Subtópico HUM 5.1 - Conceito de sistemas em ATM/ANS
+[nome] 5.1 - Conceito de sistemas em ATM/ANS
 
-Subtópico HUM 5.2 - (Revogado.)
+[nome] 5.2 - (Revogado.)
 
 Tópico HUM 6 - Comunicação
 
-Subtópico HUM 6.1 - Comunicação eficaz
+[nome] 6.1 - Comunicação eficaz
 
-Subtópico HUM 6.2 - Retorno de informação eficaz
+[nome] 6.2 - Retorno de informação eficaz
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
-Subtópico HUM 6.4 - (Revogado.)
+[nome] 6.4 - (Revogado.)
 
 Módulo 8: […]
 
 Tópico EQPS 1 - Comunicações de voz
 
-Subtópico EQPS 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico EQPS 1.2 - Outras comunicações de voz
+[nome] 1.2 - Outras comunicações de voz
 
 Tópico EQPS 2 - […]
 
-Subtópico EQPS 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico EQPS 2.2 - […]
+[nome] 2.2 - […]
 
 Tópico EQPS 3 - […]
 
-Subtópico EQPS 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico EQPS 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico EQPS 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico EQPS 3.4 Utilização do sistema de vigilância ATS
+[nome] 3.4 Utilização do sistema de vigilância ATS
 
-Subtópico EQPS 3.5 - […]
+[nome] 3.5 - […]
 
 Tópico EQPS 4 - […]
 
-Subtópico EQPS 4.1 - […]
+[nome] 4.1 - […]
 
 Tópico EQPS 5 - […]
 
-Subtópico EQPS 5.1 - […]
+[nome] 5.1 - […]
 
-Subtópico EQPS 5.2 - […]
+[nome] 5.2 - […]
 
-Subtópico EQPS 5.3 - […]
+[nome] 5.3 - […]
 
-Subtópico EQPS 5.4 - […]
+[nome] 5.4 - […]
 
-Subtópico EQPS 5.5 - Degradação do sistema de tratamento ATC
+[nome] 5.5 - Degradação do sistema de tratamento ATC
 
 Módulo 9: […]
 
@@ -2631,55 +2633,55 @@ Módulo 10: […]
 
 Tópico ABES 1 - […]
 
-Subtópico ABES 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico ABES 2 - […]
 
-Subtópico ABES 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico ABES 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico ABES 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico ABES 3 - […]
 
-Subtópico ABES 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ABES 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico ABES 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ABES 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico ABES 3.5 - […]
+[nome] 3.5 - […]
 
-Subtópico ABES 3.6 - Falha do transponder
+[nome] 3.6 - Falha do transponder
 
-Subtópico ABES 3.7 - Interceção de aeronaves civis
+[nome] 3.7 - Interceção de aeronaves civis
 
 Módulo 11: […]
 
-Tópico AGA 1 - […]
+[nome] 1 - […]
 
-Subtópico AGA 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico AGA 1.2 - […]
+[nome] 1.2 - […]
 
-Tópico AGA 2 - […]
+[nome] 2 - […]
 
-Subtópico AGA 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico AGA 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico AGA 2.3 - […]
+[nome] 2.3 - […]
 
-Tópico AGA 3 - […]
+[nome] 3 - […]
 
-Subtópico AGA 3.1 - […]
+[nome] 3.1 - […]
 
-Tópico AGA 4 - […]
+[nome] 4 - […]
 
-Subtópico AGA 4.1 - […]
+[nome] 4.1 - […]
 
 #### Secção 7 - […] — Qualificação controlo de área com vigilância (ACS)
 
@@ -2709,19 +2711,19 @@ Módulo 1: […]
 
 Tópico INTR 1 - […]
 
-Subtópico INTR 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico INTR 1.2 - […]
+[nome] 1.2 - […]
 
-Subtópico INTR 1.3 - […]
+[nome] 1.3 - […]
 
 Tópico INTR 2 - […]
 
-Subtópico INTR 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico INTR 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico INTR 2.3 - […]
+[nome] 2.3 - […]
 
 Módulo 2: […]
 
@@ -2845,11 +2847,11 @@ Módulo 4: […]
 
 Tópico MET 1 - […]
 
-Subtópico MET 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico MET 2 - […]
 
-Subtópico MET 2.1 - […]
+[nome] 2.1 - […]
 
 Módulo 5: […]
 
@@ -2869,115 +2871,115 @@ Módulo 6: […]
 
 Tópico ACFT 1 - […]
 
-Subtópico ACFT 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico ACFT 2 - […]
 
-Subtópico ACFT 2.1 - Turbulência de rasto
+[nome] 2.1 - Turbulência de rasto
 
 Tópico ACFT 3 - […]
 
-Subtópico ACFT 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ACFT 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico ACFT 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ACFT 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico ACFT 3.5 - […]
+[nome] 3.5 - […]
 
 Tópico ACFT 4 - […]
 
-Subtópico ACFT 4.1 - […]
+[nome] 4.1 - […]
 
 Módulo 7: […]
 
 Tópico HUM 1 - Tratamento da informação
 
-Subtópico HUM 1.1 - Cognição e fatores que a influenciam
+[nome] 1.1 - Cognição e fatores que a influenciam
 
-Subtópico HUM 1.2 - Conhecimento da situação
+[nome] 1.2 - Conhecimento da situação
 
-Subtópico HUM 1.3 - Tomada de decisões
+[nome] 1.3 - Tomada de decisões
 
 Tópico HUM 2 - Fatores que afetam a saúde e o bem-estar
 
-Subtópico HUM 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico HUM 2.2 - (Anterior subtópico 4.1.)
+[nome] 2.2 - (Anterior subtópico 4.1.)
 
 Tópico HUM 3 - Gestão de ameaças e erros
 
-Subtópico HUM 3.1 - Quadro de gestão de ameaças e erros
+[nome] 3.1 - Quadro de gestão de ameaças e erros
 
-Subtópico HUM 3.2 - Gestão de ameaças e erros aplicada
+[nome] 3.2 - Gestão de ameaças e erros aplicada
 
-Subtópico HUM 3.3 - (Revogado.)
+[nome] 3.3 - (Revogado.)
 
 Tópico HUM 4 - Trabalho de equipa
 
-Subtópico HUM 4.1 - Vantagens do trabalho de equipa
+[nome] 4.1 - Vantagens do trabalho de equipa
 
-Subtópico HUM 4.2 - Gestão de conflitos
+[nome] 4.2 - Gestão de conflitos
 
 Tópico HUM 5 - Sistema
 
-Subtópico HUM 5.1 - Conceito de sistemas em ATM/ANS
+[nome] 5.1 - Conceito de sistemas em ATM/ANS
 
-Subtópico HUM 5.2 - (Revogado.)
+[nome] 5.2 - (Revogado.)
 
 Tópico HUM 6 - Comunicação
 
-Subtópico HUM 6.1 - Comunicação eficaz
+[nome] 6.1 - Comunicação eficaz
 
-Subtópico HUM 6.2 - Retorno de informação eficaz
+[nome] 6.2 - Retorno de informação eficaz
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
-Subtópico HUM 6.4 - (Revogado.)
+[nome] 6.4 - (Revogado.)
 
 Módulo 8: […]
 
 Tópico EQPS 1 - Comunicações de voz
 
-Subtópico EQPS 1.1 - […]
+[nome] 1.1 - […]
 
-Subtópico EQPS 1.2 - Outras comunicações de voz
+[nome] 1.2 - Outras comunicações de voz
 
 Tópico EQPS 2 - […]
 
-Subtópico EQPS 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico EQPS 2.2 - […]
+[nome] 2.2 - […]
 
 Tópico EQPS 3 - […]
 
-Subtópico EQPS 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico EQPS 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico EQPS 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico EQPS 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico EQPS 3.5 - […]
+[nome] 3.5 - […]
 
 Tópico EQPS 4 - […]
 
-Subtópico EQPS 4.1 - […]
+[nome] 4.1 - […]
 
 Tópico EQPS 5 - […]
 
-Subtópico EQPS 5.1 - […]
+[nome] 5.1 - […]
 
-Subtópico EQPS 5.2 - […]
+[nome] 5.2 - […]
 
-Subtópico EQPS 5.3 - […]
+[nome] 5.3 - […]
 
-Subtópico EQPS 5.4 - […]
+[nome] 5.4 - […]
 
-Subtópico EQPS 5.5 - […]
+[nome] 5.5 - […]
 
 Módulo 9: […]
 
@@ -3003,31 +3005,31 @@ Módulo 10: Situações anómalas e de emergência
 
 Tópico ABES 1 - […]
 
-Subtópico ABES 1.1 - […]
+[nome] 1.1 - […]
 
 Tópico ABES 2 - […]
 
-Subtópico ABES 2.1 - […]
+[nome] 2.1 - […]
 
-Subtópico ABES 2.2 - […]
+[nome] 2.2 - […]
 
-Subtópico ABES 2.3 - […]
+[nome] 2.3 - […]
 
 Tópico ABES 3 - […]
 
-Subtópico ABES 3.1 - […]
+[nome] 3.1 - […]
 
-Subtópico ABES 3.2 - […]
+[nome] 3.2 - […]
 
-Subtópico ABES 3.3 - […]
+[nome] 3.3 - […]
 
-Subtópico ABES 3.4 - […]
+[nome] 3.4 - […]
 
-Subtópico ABES 3.5 - […]
+[nome] 3.5 - […]
 
-Subtópico ABES 3.6 - […]
+[nome] 3.6 - […]
 
-Subtópico ABES 3.7 - Interceção de aeronaves civis"
+[nome] 3.7 - Interceção de aeronaves civis"
 
 ## ANEXO II — (a que se refere o artigo 5.º)
 
@@ -4148,477 +4150,477 @@ Módulo 1: Introdução ao curso
 
 Tópico INTRB 1 - Gestão do curso
 
-Subtópico INTRB 1.1 - Introdução ao curso
+[nome] 1.1 - Introdução ao curso
 
-Subtópico INTRB 1.2 - Administração do curso
+[nome] 1.2 - Administração do curso
 
-Subtópico INTRB 1.3 - Material de estudo e documentação de formação
+[nome] 1.3 - Material de estudo e documentação de formação
 
 Tópico INTRB 2 - Introdução ao curso de formação em ATC
 
-Subtópico INTRB 2.1 - Conteúdo, metodologia e organização do curso
+[nome] 2.1 - Conteúdo, metodologia e organização do curso
 
-Subtópico INTRB 2.2 - Espírito da formação
+[nome] 2.2 - Espírito da formação
 
-Subtópico INTRB 2.3 - Procedimentos de avaliação
+[nome] 2.3 - Procedimentos de avaliação
 
 Tópico INTRB 3 - Introdução ao futuro dos ATCO
 
-Subtópico INTRB 3.1 - Perspetiva de trabalho
+[nome] 3.1 - Perspetiva de trabalho
 
 Módulo 2: Direito da aviação
 
 Tópico LAWB 1 - Introdução ao direito da aviação
 
-Subtópico LAWB 1.1 - Importância do direito da aviação
+[nome] 1.1 - Importância do direito da aviação
 
 Tópico LAWB 2 - Organizações internacionais
 
-Subtópico LAWB 2.1 - ICAO
+[nome] 2.1 - ICAO
 
-Subtópico LAWB 2.2 - Agências europeias e outras
+[nome] 2.2 - Agências europeias e outras
 
-Subtópico LAWB 2.3 - Associações do setor da aviação
+[nome] 2.3 - Associações do setor da aviação
 
 Tópico LAWB 3 - Organizações nacionais
 
-Subtópico LAWB 3.1 - Autoridades nacionais
+[nome] 3.1 - Autoridades nacionais
 
-Subtópico LAWB 3.2 - Procedimentos legislativos nacionais
+[nome] 3.2 - Procedimentos legislativos nacionais
 
-Subtópico LAWB 3.3 - Autoridades competentes
+[nome] 3.3 - Autoridades competentes
 
-Subtópico LAWB 3.4 - Associações nacionais do setor da aviação
+[nome] 3.4 - Associações nacionais do setor da aviação
 
 Tópico LAWB 4 - Gestão da segurança dos ATS
 
-Subtópico LAWB 4.1 - Regulamentação em matéria de segurança
+[nome] 4.1 - Regulamentação em matéria de segurança
 
-Subtópico LAWB 4.2 - Sistema de gestão da segurança
+[nome] 4.2 - Sistema de gestão da segurança
 
 Tópico LAWB 5 - Regras e regulamentação
 
-Subtópico LAWB 5.1 - Unidades de medida
+[nome] 5.1 - Unidades de medida
 
-Subtópico LAWB 5.2 - Licenciamento/certificação dos ATCO
+[nome] 5.2 - Licenciamento/certificação dos ATCO
 
-Subtópico LAWB 5.3 - Panorâmica dos ANS
+[nome] 5.3 - Panorâmica dos ANS
 
-Subtópico LAWB 5.4 - Panorâmica dos ATS
+[nome] 5.4 - Panorâmica dos ATS
 
-Subtópico LAWB 5.5 - Panorâmica da gestão da informação aeronáutica (AIM)
+[nome] 5.5 - Panorâmica da gestão da informação aeronáutica (AIM)
 
-Subtópico LAWB 5.6 - Regras do ar
+[nome] 5.6 - Regras do ar
 
-Subtópico LAWB 5.7 - Espaço aéreo e rotas dos ATS
+[nome] 5.7 - Espaço aéreo e rotas dos ATS
 
-Subtópico LAWB 5.8 - Plano de voo
+[nome] 5.8 - Plano de voo
 
-Subtópico LAWB 5.9 - Aeródromos
+[nome] 5.9 - Aeródromos
 
-Subtópico LAWB 5.10 - Procedimentos de espera para voos IFR
+[nome] 5.10 - Procedimentos de espera para voos IFR
 
-Subtópico LAWB 5.11 - Procedimentos de espera para voos VFR
+[nome] 5.11 - Procedimentos de espera para voos VFR
 
 Módulo 3: Gestão do tráfego aéreo
 
 Tópico ATMB 1 - Gestão do tráfego aéreo
 
-Subtópico ATMB 1.1 - Aplicação de unidades de medida
+[nome] 1.1 - Aplicação de unidades de medida
 
-Subtópico ATMB 1.2 - Serviço de controlo de tráfego aéreo (ATC)
+[nome] 1.2 - Serviço de controlo de tráfego aéreo (ATC)
 
-Subtópico ATMB 1.3 - Serviço de informação de voo (FIS)
+[nome] 1.3 - Serviço de informação de voo (FIS)
 
-Subtópico ATMB 1.4 - Serviço de alerta
+[nome] 1.4 - Serviço de alerta
 
-Subtópico ATMB 1.5 - Serviço consultivo de tráfego aéreo
+[nome] 1.5 - Serviço consultivo de tráfego aéreo
 
-Subtópico ATMB 1.6 - Capacidade do sistema dos ATS e gestão do fluxo de tráfego aéreo
+[nome] 1.6 - Capacidade do sistema dos ATS e gestão do fluxo de tráfego aéreo
 
-Subtópico ATMB 1.7 - Gestão do espaço aéreo (ASM)
+[nome] 1.7 - Gestão do espaço aéreo (ASM)
 
 Tópico ATMB 2 - Altimetria e atribuição de nível
 
-Subtópico ATMB 2.1 - Altimetria
+[nome] 2.1 - Altimetria
 
-Subtópico ATMB 2.2 - Nível de transição
+[nome] 2.2 - Nível de transição
 
-Subtópico ATMB 2.3 - Atribuição de nível
+[nome] 2.3 - Atribuição de nível
 
 Tópico ATMB 3 - Radiotelefonia (RTF)
 
-Subtópico ATMB 3.1 - Procedimentos operacionais gerais de RTF
+[nome] 3.1 - Procedimentos operacionais gerais de RTF
 
 Tópico ATMB 4 - Autorizações ATC e instruções ATC
 
-Subtópico ATMB 4.1 - Tipo e conteúdo das autorizações ATC
+[nome] 4.1 - Tipo e conteúdo das autorizações ATC
 
-Subtópico ATMB 4.2 - Instruções ATC
+[nome] 4.2 - Instruções ATC
 
 Tópico ATMB 5 - Coordenação
 
-Subtópico ATMB 5.1 - Princípios, tipos e conteúdo da coordenação
+[nome] 5.1 - Princípios, tipos e conteúdo da coordenação
 
-Subtópico ATMB 5.2 - Necessidade de coordenação
+[nome] 5.2 - Necessidade de coordenação
 
-Subtópico ATMB 5.3 - Meios de coordenação
+[nome] 5.3 - Meios de coordenação
 
 Tópico ATMB 6 - Apresentação dos dados
 
-Subtópico ATMB 6.1 - Extração dos dados
+[nome] 6.1 - Extração dos dados
 
-Subtópico ATMB 6.2 - Gestão dos dados
+[nome] 6.2 - Gestão dos dados
 
 Tópico ATMB 7 - Separações
 
-Subtópico ATMB 7.1 - Separação vertical e procedimentos
+[nome] 7.1 - Separação vertical e procedimentos
 
-Subtópico ATMB 7.2 - Separação horizontal e procedimentos
+[nome] 7.2 - Separação horizontal e procedimentos
 
-Subtópico ATMB 7.3 - Separação visual
+[nome] 7.3 - Separação visual
 
-Subtópico ATMB 7.4 - Separação no aeródromo e procedimentos
+[nome] 7.4 - Separação no aeródromo e procedimentos
 
-Subtópico ATMB 7.5 - Separação baseada em sistemas de vigilância ATS
+[nome] 7.5 - Separação baseada em sistemas de vigilância ATS
 
-Subtópico ATMB 7.6 - Separação de turbulência de rasto
+[nome] 7.6 - Separação de turbulência de rasto
 
 Tópico ATMB 8 - Redes de segurança de bordo e terrestres
 
-Subtópico ATMB 8.1 - Redes de segurança de bordo
+[nome] 8.1 - Redes de segurança de bordo
 
-Subtópico ATMB 8.2 - Redes de segurança terrestres
+[nome] 8.2 - Redes de segurança terrestres
 
 Tópico ATMB 9 - Competências práticas de base
 
-Subtópico ATMB 9.1 - Procedimentos de gestão do tráfego
+[nome] 9.1 - Procedimentos de gestão do tráfego
 
-Subtópico ATMB 9.2 - Competências práticas de base aplicáveis a todas as qualificações
+[nome] 9.2 - Competências práticas de base aplicáveis a todas as qualificações
 
-Subtópico ATMB 9.3 - Competências práticas de base aplicáveis aos aeródromos
+[nome] 9.3 - Competências práticas de base aplicáveis aos aeródromos
 
-Subtópico ATMB 9.4 - Competências práticas de base aplicáveis à vigilância
+[nome] 9.4 - Competências práticas de base aplicáveis à vigilância
 
 Tópico ATMB 10 - Tráfego aéreo operacional (OAT)
 
-Subtópico ATMB 10.1 - Introdução ao EUROAT
+[nome] 10.1 - Introdução ao EUROAT
 
-Subtópico ATMB 10.2 - Especificações para a gestão do OAT IFR
+[nome] 10.2 - Especificações para a gestão do OAT IFR
 
-Subtópico ATMB 10.3 - Especificações para a prestação dos ATS ao OAT
+[nome] 10.3 - Especificações para a prestação dos ATS ao OAT
 
-Subtópico ATMB 10.4 - Familiarização com os procedimentos nacionais aplicáveis ao OAT
+[nome] 10.4 - Familiarização com os procedimentos nacionais aplicáveis ao OAT
 
 Módulo 4: Meteorologia
 
 Tópico METB 1 - Introdução à meteorologia
 
-Subtópico METB 1.1 - Aplicação de unidades de medida
+[nome] 1.1 - Aplicação de unidades de medida
 
-Subtópico METB 1.2 - Aviação e meteorologia
+[nome] 1.2 - Aviação e meteorologia
 
-Subtópico METB 1.3 - Organização do serviço meteorológico
+[nome] 1.3 - Organização do serviço meteorológico
 
 Tópico METB 2 - Atmosfera
 
-Subtópico METB 2.1 - Composição e estrutura
+[nome] 2.1 - Composição e estrutura
 
-Subtópico METB 2.2 - Atmosfera-padrão
+[nome] 2.2 - Atmosfera-padrão
 
-Subtópico METB 2.3 - Calor e temperatura
+[nome] 2.3 - Calor e temperatura
 
-Subtópico METB 2.4 - Água na atmosfera
+[nome] 2.4 - Água na atmosfera
 
-Subtópico METB 2.5 - Pressão atmosférica
+[nome] 2.5 - Pressão atmosférica
 
 Tópico METB 3 - Circulação atmosférica
 
-Subtópico METB 3.1 - Circulação geral do ar
+[nome] 3.1 - Circulação geral do ar
 
-Subtópico METB 3.2 - Massas de ar e sistemas frontais
+[nome] 3.2 - Massas de ar e sistemas frontais
 
-Subtópico METB 3.3 - Sistemas em mesoescala
+[nome] 3.3 - Sistemas em mesoescala
 
-Subtópico METB 3.4 - Vento
+[nome] 3.4 - Vento
 
 Tópico METB 4 - Fenómenos meteorológicos
 
-Subtópico METB 4.1 - Nuvens
+[nome] 4.1 - Nuvens
 
-Subtópico METB 4.2 - Tipos de precipitação
+[nome] 4.2 - Tipos de precipitação
 
-Subtópico METB 4.3 - Visibilidade
+[nome] 4.3 - Visibilidade
 
-Subtópico METB 4.4 - Riscos meteorológicos
+[nome] 4.4 - Riscos meteorológicos
 
 Tópico METB 5 - Informações meteorológicas destinadas à aviação
 
-Subtópico METB 5.1 - Mensagens e relatórios
+[nome] 5.1 - Mensagens e relatórios
 
 Módulo 5: Navegação
 
 Tópico NAVB 1 - Introdução à navegação
 
-Subtópico NAVB 1.1 - Aplicação de unidades de medida
+[nome] 1.1 - Aplicação de unidades de medida
 
-Subtópico NAVB 1.2 - Objetivo e utilização da navegação
+[nome] 1.2 - Objetivo e utilização da navegação
 
 Tópico NAVB 2 - A Terra
 
-Subtópico NAVB 2.1 - Posição e movimento da Terra
+[nome] 2.1 - Posição e movimento da Terra
 
-Subtópico NAVB 2.2 - Sistema de coordenadas, direção e distância
+[nome] 2.2 - Sistema de coordenadas, direção e distância
 
-Subtópico NAVB 2.3 - Magnetismo
+[nome] 2.3 - Magnetismo
 
 Tópico NAVB 3 - Mapas e cartas aeronáuticas
 
-Subtópico NAVB 3.1 - Cartografia e projeções
+[nome] 3.1 - Cartografia e projeções
 
-Subtópico NAVB 3.2 - Mapas e gráficos utilizados na aviação
+[nome] 3.2 - Mapas e gráficos utilizados na aviação
 
 Tópico NAVB 4 - Princípios básicos da navegação
 
-Subtópico NAVB 4.1 - Influência do vento
+[nome] 4.1 - Influência do vento
 
-Subtópico NAVB 4.2 - Velocidade
+[nome] 4.2 - Velocidade
 
-Subtópico NAVB 4.3 - Navegação à vista
+[nome] 4.3 - Navegação à vista
 
-Subtópico NAVB 4.4 - Aspetos do planeamento de voo relacionados com a navegação
+[nome] 4.4 - Aspetos do planeamento de voo relacionados com a navegação
 
 Tópico NAVB 5 - Navegação por instrumentos
 
-Subtópico NAVB 5.1 - Sistemas terrestres
+[nome] 5.1 - Sistemas terrestres
 
-Subtópico NAVB 5.2 - Sistemas de navegação por inércia
+[nome] 5.2 - Sistemas de navegação por inércia
 
-Subtópico NAVB 5.3 - Sistemas por satélite
+[nome] 5.3 - Sistemas por satélite
 
-Subtópico NAVB 5.4 - Procedimentos de aproximação por instrumentos
+[nome] 5.4 - Procedimentos de aproximação por instrumentos
 
 Tópico NAVB 6 - Navegação baseada no desempenho (PBN)
 
-Subtópico NAVB 6.1 - Princípios e benefícios da navegação de área
+[nome] 6.1 - Princípios e benefícios da navegação de área
 
-Subtópico NAVB 6.2 - Introdução à PBN
+[nome] 6.2 - Introdução à PBN
 
-Subtópico NAVB 6.3 - Aplicações da PBN
+[nome] 6.3 - Aplicações da PBN
 
 Tópico NAVB 7 - Evolução da navegação
 
-Subtópico NAVB 7.1 - Evolução futura
+[nome] 7.1 - Evolução futura
 
 Módulo 6: Aeronaves
 
 Tópico ACFTB 1 - Introdução às aeronaves
 
-Subtópico ACFTB 1.1 - Aplicação de unidades de medida
+[nome] 1.1 - Aplicação de unidades de medida
 
-Subtópico ACFTB 1.2 - Aviação e aeronaves
+[nome] 1.2 - Aviação e aeronaves
 
 Tópico ACFTB 2 - Princípios de voo
 
-Subtópico ACFTB 2.1 - Forças exercidas na aeronave
+[nome] 2.1 - Forças exercidas na aeronave
 
-Subtópico ACFTB 2.2 - Componentes estruturais e controlo da aeronave
+[nome] 2.2 - Componentes estruturais e controlo da aeronave
 
-Subtópico ACFTB 2.3 - Envolvente de voo
+[nome] 2.3 - Envolvente de voo
 
 Tópico ACFTB 3 - Categorias de aeronaves
 
-Subtópico ACFTB 3.1 - Categorias de aeronaves
+[nome] 3.1 - Categorias de aeronaves
 
-Subtópico ACFTB 3.2 - Categorias de turbulência de rasto
+[nome] 3.2 - Categorias de turbulência de rasto
 
-Subtópico ACFTB 3.3 - Categorias ICAO de aproximação
+[nome] 3.3 - Categorias ICAO de aproximação
 
-Subtópico ACFTB 3.4 - Categorias ambientais
+[nome] 3.4 - Categorias ambientais
 
 Tópico ACFTB 4 - Dados sobre as aeronaves
 
-Subtópico ACFTB 4.1 - Reconhecimento
+[nome] 4.1 - Reconhecimento
 
-Subtópico ACFTB 4.2 - Dados de desempenho
+[nome] 4.2 - Dados de desempenho
 
 Tópico ACFTB 5 - Motores das aeronaves
 
-Subtópico ACFTB 5.1 - Motores de pistão
+[nome] 5.1 - Motores de pistão
 
-Subtópico ACFTB 5.2 - Motores a reação
+[nome] 5.2 - Motores a reação
 
-Subtópico ACFTB 5.3 - Motores turbopropulsores
+[nome] 5.3 - Motores turbopropulsores
 
-Subtópico ACFTB 5.4 - Motores elétricos
+[nome] 5.4 - Motores elétricos
 
-Subtópico ACFTB 5.5 - Fontes de energia utilizada na aviação
+[nome] 5.5 - Fontes de energia utilizada na aviação
 
 Tópico ACFTB 6 - Sistemas e instrumentos para aeronaves
 
-Subtópico ACFTB 6.1 - Instrumentos de voo
+[nome] 6.1 - Instrumentos de voo
 
-Subtópico ACFTB 6.2 - Instrumentos de navegação
+[nome] 6.2 - Instrumentos de navegação
 
-Subtópico ACFTB 6.3 - Instrumentos do motor
+[nome] 6.3 - Instrumentos do motor
 
-Subtópico ACFTB 6.4 - Elementos e sistemas das aeronaves
+[nome] 6.4 - Elementos e sistemas das aeronaves
 
 Tópico ACFTB 7 - Fatores que afetam o desempenho das aeronaves
 
-Subtópico ACFTB 7.1 - Fatores relacionados com a descolagem
+[nome] 7.1 - Fatores relacionados com a descolagem
 
-Subtópico ACFTB 7.2 - Fatores relacionados com a subida
+[nome] 7.2 - Fatores relacionados com a subida
 
-Subtópico ACFTB 7.3 - Fatores relacionados com o modo de cruzeiro
+[nome] 7.3 - Fatores relacionados com o modo de cruzeiro
 
-Subtópico ACFTB 7.4 - Fatores relacionados com a descida e a aproximação inicial
+[nome] 7.4 - Fatores relacionados com a descida e a aproximação inicial
 
-Subtópico ACFTB 7.5 - Fatores relacionados com a aproximação final e a aterragem
+[nome] 7.5 - Fatores relacionados com a aproximação final e a aterragem
 
-Subtópico ACFTB 7.6 - Fatores económicos
+[nome] 7.6 - Fatores económicos
 
-Subtópico ACFTB 7.7 - Fatores ambientais
+[nome] 7.7 - Fatores ambientais
 
 Módulo 7: Fatores humanos
 
 Tópico HUMB 1 - Introdução ao comportamento humano
 
-Subtópico HUMB 1.1 - Pertinência dos fatores humanos para o ATC
+[nome] 1.1 - Pertinência dos fatores humanos para o ATC
 
 Tópico HUMB 2 - Saúde e bem-estar
 
-Subtópico HUMB 2.1 - Aptidão para o serviço
+[nome] 2.1 - Aptidão para o serviço
 
-Subtópico HUMB 2.2 - Stress e fadiga
+[nome] 2.2 - Stress e fadiga
 
-Subtópico HUMB 2.3 - Consumo de substâncias e responsabilidade
+[nome] 2.3 - Consumo de substâncias e responsabilidade
 
 Tópico HUMB 3 - Comportamento humano
 
-Subtópico HUMB 3.1 - Comportamento individual
+[nome] 3.1 - Comportamento individual
 
-Subtópico HUMB 3.2 - Cultura de segurança e conduta profissional
+[nome] 3.2 - Cultura de segurança e conduta profissional
 
 Tópico HUMB 4 - Erro humano
 
-Subtópico HUMB 4.1 - Definição de erro humano
+[nome] 4.1 - Definição de erro humano
 
-Subtópico HUMB 4.2 - Classificação do erro humano
+[nome] 4.2 - Classificação do erro humano
 
 Tópico HUMB 5 - Trabalho de equipa
 
-Subtópico HUMB 5.1 - Trabalho de equipa e funções da equipa
+[nome] 5.1 - Trabalho de equipa e funções da equipa
 
 Tópico HUMB 6 - Comunicação
 
-Subtópico HUMB 6.1 - Comunicação no âmbito do ATC
+[nome] 6.1 - Comunicação no âmbito do ATC
 
-Subtópico HUMB 6.2 - Modos de comunicação
+[nome] 6.2 - Modos de comunicação
 
 Módulo 8: Equipamentos e sistemas
 
 Tópico EQPSB 1 - Equipamentos ATC
 
-Subtópico EQPSB 1.1 - Principais tipos de equipamentos ATC
+[nome] 1.1 - Principais tipos de equipamentos ATC
 
 Tópico EQPSB 2 - Rádio
 
-Subtópico EQPSB 2.1 - Aspetos teóricos da rádio
+[nome] 2.1 - Aspetos teóricos da rádio
 
-Subtópico EQPSB 2.2 - Radiogoniometria
+[nome] 2.2 - Radiogoniometria
 
 Tópico EQPSB 3 - Equipamentos de comunicação
 
-Subtópico EQPSB 3.1 - Radiocomunicações
+[nome] 3.1 - Radiocomunicações
 
-Subtópico EQPSB 3.2 - Comunicações de voz entre unidades/posições ATS e outros
+[nome] 3.2 - Comunicações de voz entre unidades/posições ATS e outros
 
-Subtópico EQPSB 3.3 - Comunicações via ligações de dados
+[nome] 3.3 - Comunicações via ligações de dados
 
-Subtópico EQPSB 3.4 - Comunicações dos operadores aéreos
+[nome] 3.4 - Comunicações dos operadores aéreos
 
 Tópico EQPSB 4 - Introdução à vigilância
 
-Subtópico EQPSB 4.1 - Conceito de vigilância nos ATS
+[nome] 4.1 - Conceito de vigilância nos ATS
 
 Tópico EQPSB 5 - Radar
 
-Subtópico EQPSB 5.1 - Princípios de funcionamento do radar
+[nome] 5.1 - Princípios de funcionamento do radar
 
-Subtópico EQPSB 5.2 - Radar primário
+[nome] 5.2 - Radar primário
 
-Subtópico EQPSB 5.3 - Radar secundário
+[nome] 5.3 - Radar secundário
 
-Subtópico EQPSB 5.4 - Utilização de radares
+[nome] 5.4 - Utilização de radares
 
-Subtópico EQPSB 5.5 - (Revogado.)
+[nome] 5.5 - (Revogado.)
 
 Tópico EQPSB 6 - Vigilância automática dependente (ADS)
 
-Subtópico EQPSB 6.1 - Princípios da vigilância automática dependente
+[nome] 6.1 - Princípios da vigilância automática dependente
 
-Subtópico EQPSB 6.2 Utilização da vigilância automática dependente
+[nome] 6.2 Utilização da vigilância automática dependente
 
 Tópico EQPSB 7 - Multilateração
 
-Subtópico EQPSB 7.1 - Princípios de multilateração
+[nome] 7.1 - Princípios de multilateração
 
-Subtópico EQPSB 7.2 - Utilização da multilateração
+[nome] 7.2 - Utilização da multilateração
 
 Tópico EQPSB 8 - Tratamento dos dados
 
-Subtópico EQPSB 8.1 - Ligação em rede de dados de vigilância
+[nome] 8.1 - Ligação em rede de dados de vigilância
 
-Subtópico EQPSB 8.2 - Princípios de funcionamento da ligação em rede de dados de vigilância
+[nome] 8.2 - Princípios de funcionamento da ligação em rede de dados de vigilância
 
-Subtópico EQPSB 8.3 - Tratamento de dados de voo
+[nome] 8.3 - Tratamento de dados de voo
 
 Tópico EQPSB 9 - Equipamentos futuros
 
-Subtópico EQPSB 9.1 - Novos progressos
+[nome] 9.1 - Novos progressos
 
 Tópico EQPSB 10 - Automatização dos ATS
 
-Subtópico EQPSB 10.1 - Princípios de automatização
+[nome] 10.1 - Princípios de automatização
 
-Subtópico EQPSB 10.2 - Rede de telecomunicações fixas aeronáuticas (AFTN)
+[nome] 10.2 - Rede de telecomunicações fixas aeronáuticas (AFTN)
 
-Subtópico EQPSB 10.3 - Intercâmbio de dados em linha
+[nome] 10.3 - Intercâmbio de dados em linha
 
-Subtópico EQPSB 10.4 - Sistemas utilizados para a divulgação automática de informações
+[nome] 10.4 - Sistemas utilizados para a divulgação automática de informações
 
 Tópico EQPSB 11 - Posições de trabalho
 
-Subtópico EQPSB 11.1 - Equipamentos nas posições de trabalho
+[nome] 11.1 - Equipamentos nas posições de trabalho
 
-Subtópico EQPSB 11.2 - Controlo de aeródromo
+[nome] 11.2 - Controlo de aeródromo
 
-Subtópico EQPSB 11.3 - Controlo de aproximação
+[nome] 11.3 - Controlo de aproximação
 
-Subtópico EQPSB 11.4 - Controlo de área
+[nome] 11.4 - Controlo de área
 
 Módulo 9: Ambiente profissional
 
 Tópico PENB 1 - Familiarização
 
-Subtópico PENB 1.1 - Instalações dos ATS e do aeródromo
+[nome] 1.1 - Instalações dos ATS e do aeródromo
 
 Tópico PENB 2 - Utilizadores do espaço aéreo
 
-Subtópico PENB 2.1 - Aviação civil
+[nome] 2.1 - Aviação civil
 
-Subtópico PENB 2.2 - Aviação militar
+[nome] 2.2 - Aviação militar
 
-Subtópico PENB 2.3 - Expectativas e exigências dos pilotos
+[nome] 2.3 - Expectativas e exigências dos pilotos
 
 Tópico PENB 3 - Relações com os utilizadores
 
-Subtópico PENB 3.1 - ATS enquanto prestador de serviços
+[nome] 3.1 - ATS enquanto prestador de serviços
 
 Tópico PENB 4 - Proteção ambiental
 
-Subtópico PENB 4.1 - Proteção ambiental
+[nome] 4.1 - Proteção ambiental
 
 #### Secção 2 - (Revogada.)
 
@@ -4654,19 +4656,19 @@ Módulo 1: Introdução ao curso
 
 Tópico INTR 1 - Gestão do curso
 
-Subtópico INTR 1.1 - Introdução ao curso
+[nome] 1.1 - Introdução ao curso
 
-Subtópico INTR 1.2 - Administração do curso
+[nome] 1.2 - Administração do curso
 
-Subtópico INTR 1.3 Material de estudo e documentação de formação
+[nome] 1.3 Material de estudo e documentação de formação
 
 Tópico INTR 2 - Introdução ao curso de formação em ATC
 
-Subtópico INTR 2.1 - Conteúdo e organização do curso
+[nome] 2.1 - Conteúdo e organização do curso
 
-Subtópico INTR 2.2 - Espírito da formação
+[nome] 2.2 - Espírito da formação
 
-Subtópico INTR 2.3 - Procedimentos de avaliação
+[nome] 2.3 - Procedimentos de avaliação
 
 Módulo 2: Direito da aviação
 
@@ -4788,13 +4790,13 @@ Módulo 4: Meteorologia
 
 Tópico MET 1 - Fenómenos meteorológicos
 
-Subtópico MET 1.1 - Fenómenos meteorológicos
+[nome] 1.1 - Fenómenos meteorológicos
 
 Tópico MET 2 - Fontes de dados meteorológicos
 
-Subtópico MET 2.1 - Instrumentos meteorológicos
+[nome] 2.1 - Instrumentos meteorológicos
 
-Subtópico MET 2.2 - Outras fontes de dados meteorológicos
+[nome] 2.2 - Outras fontes de dados meteorológicos
 
 Módulo 5: Navegação
 
@@ -4818,111 +4820,111 @@ Módulo 6: Aeronaves
 
 Tópico ACFT 1 - Instrumentos das aeronaves
 
-Subtópico ACFT 1.1 - Instrumentos das aeronaves
+[nome] 1.1 - Instrumentos das aeronaves
 
 Tópico ACFT 2 - Categorias de aeronaves
 
-Subtópico ACFT 2.1 - Turbulência de rasto
+[nome] 2.1 - Turbulência de rasto
 
-Subtópico ACFT 2.2 - Aplicação das categorias ICAO de aproximação
+[nome] 2.2 - Aplicação das categorias ICAO de aproximação
 
 Tópico ACFT 3 - Fatores que afetam o desempenho das aeronaves
 
-Subtópico ACFT 3.1 - Fatores relacionados com a descolagem
+[nome] 3.1 - Fatores relacionados com a descolagem
 
-Subtópico ACFT 3.2 - Fatores relacionados com a subida
+[nome] 3.2 - Fatores relacionados com a subida
 
-Subtópico ACFT 3.3 - Fatores relacionados com a aproximação final e a aterragem
+[nome] 3.3 - Fatores relacionados com a aproximação final e a aterragem
 
-Subtópico ACFT 3.4 - Fatores económicos
+[nome] 3.4 - Fatores económicos
 
-Subtópico ACFT 3.5 - Fatores ambientais
+[nome] 3.5 - Fatores ambientais
 
 Tópico ACFT 4 - Dados sobre as aeronaves
 
-Subtópico ACFT 4.1 - Reconhecimento dos tipos de aeronave
+[nome] 4.1 - Reconhecimento dos tipos de aeronave
 
-Subtópico ACFT 4.2 - Dados de desempenho
+[nome] 4.2 - Dados de desempenho
 
 Módulo 7: Fatores humanos
 
 Tópico HUM 1 - Tratamento da informação
 
-Subtópico HUM 1.1 - Cognição e fatores que a influenciam
+[nome] 1.1 - Cognição e fatores que a influenciam
 
-Subtópico HUM 1.2 - Conhecimento da situação
+[nome] 1.2 - Conhecimento da situação
 
-Subtópico HUM 1.3 - Tomada de decisões
+[nome] 1.3 - Tomada de decisões
 
 Tópico HUM 2 - Fatores que afetam a saúde e o bem-estar
 
-Subtópico HUM 2.1 - Fadiga
+[nome] 2.1 - Fadiga
 
-Subtópico HUM 2.2 - Stress
+[nome] 2.2 - Stress
 
 Tópico HUM 3 - Gestão de ameaças e erros
 
-Subtópico HUM 3.1 - Quadro de gestão de ameaças e erros
+[nome] 3.1 - Quadro de gestão de ameaças e erros
 
-Subtópico HUM 3.2 - Gestão de ameaças e erros aplicada
+[nome] 3.2 - Gestão de ameaças e erros aplicada
 
-Subtópico HUM 3.3 - (Revogado.)
+[nome] 3.3 - (Revogado.)
 
 Tópico HUM 4 - Trabalho de equipa
 
-Subtópico HUM 4.1 - Vantagens do trabalho de equipa
+[nome] 4.1 - Vantagens do trabalho de equipa
 
-Subtópico HUM 4.2 - Gestão de conflitos
+[nome] 4.2 - Gestão de conflitos
 
 Tópico HUM 5 - Sistema
 
-Subtópico HUM 5.1 - Conceito de sistemas em ATM/ANS
+[nome] 5.1 - Conceito de sistemas em ATM/ANS
 
-Subtópico HUM 5.2 - (Revogado.)
+[nome] 5.2 - (Revogado.)
 
 Tópico HUM 6 - Comunicação
 
-Subtópico HUM 6.1 - Comunicação eficaz
+[nome] 6.1 - Comunicação eficaz
 
-Subtópico HUM 6.2 - Retorno de informação eficaz
+[nome] 6.2 - Retorno de informação eficaz
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
-Subtópico HUM 6.4 - (Revogado.)
+[nome] 6.4 - (Revogado.)
 
 Módulo 8: Equipamentos e sistemas
 
 Tópico EQPS 1 - Comunicações de voz
 
-Subtópico EQPS 1.1 - Radiocomunicações
+[nome] 1.1 - Radiocomunicações
 
-Subtópico EQPS 1.2 - Outras comunicações de voz
+[nome] 1.2 - Outras comunicações de voz
 
 Tópico EQPS 2 - Automatização dos ATS
 
-Subtópico EQPS 2.1 - Rede de telecomunicações fixas aeronáuticas (AFTN)
+[nome] 2.1 - Rede de telecomunicações fixas aeronáuticas (AFTN)
 
-Subtópico EQPS 2.2 - Intercâmbio automático de dados
+[nome] 2.2 - Intercâmbio automático de dados
 
 Tópico EQPS 3 - Posição de trabalho do controlador
 
-Subtópico EQPS 3.1 - Funcionamento e controlo dos equipamentos
+[nome] 3.1 - Funcionamento e controlo dos equipamentos
 
-Subtópico EQPS 3.2 - Monitores de situação e sistemas de informação
+[nome] 3.2 - Monitores de situação e sistemas de informação
 
-Subtópico EQPS 3.3 - Sistemas de dados de voo
+[nome] 3.3 - Sistemas de dados de voo
 
 Tópico EQPS 4 - Equipamentos futuros
 
-Subtópico EQPS 4.1 - Novos progressos
+[nome] 4.1 - Novos progressos
 
 Tópico EQPS 5 - Limitações e degradação de equipamentos e sistemas
 
-Subtópico EQPS 5.1 - Reação a limitações
+[nome] 5.1 - Reação a limitações
 
-Subtópico EQPS 5.2 - Degradação de equipamentos de comunicação
+[nome] 5.2 - Degradação de equipamentos de comunicação
 
-Subtópico EQPS 5.3 - Degradação de equipamentos de navegação
+[nome] 5.3 - Degradação de equipamentos de navegação
 
 Módulo 9: Ambiente profissional
 
@@ -4950,53 +4952,53 @@ Módulo 10: Situações anómalas e de emergência
 
 Tópico ABES 1 - Situações anómalas e de emergência (ABES)
 
-Subtópico ABES 1.1 - Panorâmica das ABES
+[nome] 1.1 - Panorâmica das ABES
 
 Tópico ABES 2 - Melhoria das competências
 
-Subtópico ABES 2.1 - Eficácia da comunicação
+[nome] 2.1 - Eficácia da comunicação
 
-Subtópico ABES 2.2 - Prevenção da sobrecarga mental
+[nome] 2.2 - Prevenção da sobrecarga mental
 
-Subtópico ABES 2.3 - Cooperação ar/solo
+[nome] 2.3 - Cooperação ar/solo
 
 Tópico ABES 3 - Procedimentos para situações anómalas e de emergência
 
-Subtópico ABES 3.1 - Aplicação de procedimentos para ABES
+[nome] 3.1 - Aplicação de procedimentos para ABES
 
-Subtópico ABES 3.2 - Falha rádio
+[nome] 3.2 - Falha rádio
 
-Subtópico ABES 3.3 - Interferência ilícita e ameaça de bomba em aeronave
+[nome] 3.3 - Interferência ilícita e ameaça de bomba em aeronave
 
-Subtópico ABES 3.4 - Aeronaves perdidas ou não identificadas
+[nome] 3.4 - Aeronaves perdidas ou não identificadas
 
-Subtópico ABES 3.5 - Incursão na pista
+[nome] 3.5 - Incursão na pista
 
-Subtópico ABES 3.6 - Interceção de aeronaves civis
+[nome] 3.6 - Interceção de aeronaves civis
 
 Módulo 11: Aeródromos
 
-Tópico AGA 1 - Dados, configuração e coordenação do aeródromo
+[nome] 1 - Dados, configuração e coordenação do aeródromo
 
-Subtópico AGA 1.1 - Definições
+[nome] 1.1 - Definições
 
-Subtópico AGA 1.2 - Coordenação
+[nome] 1.2 - Coordenação
 
-Tópico AGA 2 - Área de movimento
+[nome] 2 - Área de movimento
 
-Subtópico AGA 2.1 - Área de movimento
+[nome] 2.1 - Área de movimento
 
-Subtópico AGA 2.2 - Área de manobra
+[nome] 2.2 - Área de manobra
 
-Subtópico AGA 2.3 - Pistas
+[nome] 2.3 - Pistas
 
-Tópico AGA 3 - Obstáculos
+[nome] 3 - Obstáculos
 
-Subtópico AGA 3.1 - Espaço aéreo livre de obstáculos em torno dos aeródromos
+[nome] 3.1 - Espaço aéreo livre de obstáculos em torno dos aeródromos
 
-Tópico AGA 4 - Equipamentos diversos
+[nome] 4 - Equipamentos diversos
 
-Subtópico AGA 4.1 - Localização
+[nome] 4.1 - Localização
 
 Secção 4 - Formação de qualificação
 
@@ -5030,19 +5032,19 @@ Módulo 1: Introdução ao curso
 
 Tópico INTR 1 - Gestão do curso
 
-Subtópico INTR 1.1 - Introdução ao curso
+[nome] 1.1 - Introdução ao curso
 
-Subtópico INTR 1.2 - Administração do curso
+[nome] 1.2 - Administração do curso
 
-Subtópico INTR 1.3 - Material de estudo e documentação de formação
+[nome] 1.3 - Material de estudo e documentação de formação
 
 Tópico INTR 2 - Introdução ao curso de formação ATC
 
-Subtópico INTR 2.1 - Conteúdo e organização do curso
+[nome] 2.1 - Conteúdo e organização do curso
 
-Subtópico INTR 2.2 - Espírito da formação
+[nome] 2.2 - Espírito da formação
 
-Subtópico INTR 2.3 - Procedimentos de avaliação
+[nome] 2.3 - Procedimentos de avaliação
 
 Módulo 2: Direito da aviação
 
@@ -5146,11 +5148,11 @@ Módulo 4: Meteorologia
 
 Tópico MET 1 - Fenómenos meteorológicos
 
-Subtópico MET 1.1 - Fenómenos meteorológicos
+[nome] 1.1 - Fenómenos meteorológicos
 
 TÓPICO MET 2 - Fontes de dados meteorológicos
 
-Subtópico MET 2.1 - Fontes de informações meteorológicas
+[nome] 2.1 - Fontes de informações meteorológicas
 
 Módulo 5: Navegação
 
@@ -5176,111 +5178,111 @@ Módulo 6: Aeronaves
 
 Tópico ACFT 1 - Instrumentos das aeronaves
 
-Subtópico ACFT 1.1 - Instrumentos das aeronaves
+[nome] 1.1 - Instrumentos das aeronaves
 
 Tópico ACFT 2 - Categorias de aeronaves
 
-Subtópico ACFT 2.1 - Turbulência de rasto
+[nome] 2.1 - Turbulência de rasto
 
-Subtópico ACFT 2.2 - Aplicação das categorias ICAO de aproximação
+[nome] 2.2 - Aplicação das categorias ICAO de aproximação
 
 Tópico ACFT 3 - Fatores que afetam o desempenho das aeronaves
 
-Subtópico ACFT 3.1 - Fatores relacionados com a subida
+[nome] 3.1 - Fatores relacionados com a subida
 
-Subtópico ACFT 3.2 - Fatores relacionados com o modo de cruzeiro
+[nome] 3.2 - Fatores relacionados com o modo de cruzeiro
 
-Subtópico ACFT 3.3 - Fatores relacionados com a descida e a aproximação inicial
+[nome] 3.3 - Fatores relacionados com a descida e a aproximação inicial
 
-Subtópico ACFT 3.4 - Fatores relacionados com a aproximação final e a aterragem
+[nome] 3.4 - Fatores relacionados com a aproximação final e a aterragem
 
-Subtópico ACFT 3.5 - Fatores económicos
+[nome] 3.5 - Fatores económicos
 
-Subtópico ACFT 3.6 - Fatores ambientais
+[nome] 3.6 - Fatores ambientais
 
 Tópico ACFT 4 - Dados sobre as aeronaves
 
-Subtópico ACFT 4.1 - Dados de desempenho
+[nome] 4.1 - Dados de desempenho
 
 Módulo 7: Fatores humanos
 
 Tópico HUM 1 - Tratamento da informação
 
-Subtópico HUM 1.1 - Cognição e fatores que a influenciam
+[nome] 1.1 - Cognição e fatores que a influenciam
 
-Subtópico HUM 1.2 - Conhecimento da situação
+[nome] 1.2 - Conhecimento da situação
 
-Subtópico HUM 1.3 - Tomada de decisões
+[nome] 1.3 - Tomada de decisões
 
 Tópico HUM 2 - Fatores que afetam a saúde e o bem-estar
 
-Subtópico HUM 2.1 - Fadiga
+[nome] 2.1 - Fadiga
 
-Subtópico HUM 2.2 - Stress
+[nome] 2.2 - Stress
 
 Tópico HUM 3 - Gestão de ameaças e erros
 
-Subtópico HUM 3.1 - Quadro de gestão de ameaças e erros
+[nome] 3.1 - Quadro de gestão de ameaças e erros
 
-Subtópico HUM 3.2 - Gestão de ameaças e erros aplicada
+[nome] 3.2 - Gestão de ameaças e erros aplicada
 
-Subtópico HUM 3.3 - (Revogado.)
+[nome] 3.3 - (Revogado.)
 
 Tópico HUM 4 - Trabalho de equipa
 
-Subtópico HUM 4.1 - Vantagens do trabalho de equipa
+[nome] 4.1 - Vantagens do trabalho de equipa
 
-Subtópico HUM 4.2 - Gestão de conflitos
+[nome] 4.2 - Gestão de conflitos
 
 Tópico HUM 5 - Sistema
 
-Subtópico HUM 5.1 - Conceito de sistemas em ATM/ANS
+[nome] 5.1 - Conceito de sistemas em ATM/ANS
 
-Subtópico HUM 5.2 - (Revogado.)
+[nome] 5.2 - (Revogado.)
 
 Tópico HUM 6 - Comunicação
 
-Subtópico HUM 6.1 - Comunicação eficaz
+[nome] 6.1 - Comunicação eficaz
 
-Subtópico HUM 6.2 - Retorno de informação eficaz
+[nome] 6.2 - Retorno de informação eficaz
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
-Subtópico HUM 6.4 - (Revogado.)
+[nome] 6.4 - (Revogado.)
 
 Módulo 8: Equipamentos e sistemas
 
 Tópico EQPS 1 - Comunicações de voz
 
-Subtópico EQPS 1.1 - Radiocomunicações
+[nome] 1.1 - Radiocomunicações
 
-Subtópico EQPS 1.2 - Outras comunicações de voz
+[nome] 1.2 - Outras comunicações de voz
 
 Tópico EQPS 2 - Automatização dos ATS
 
-Subtópico EQPS 2.1 - Rede de telecomunicações fixas aeronáuticas (AFTN)
+[nome] 2.1 - Rede de telecomunicações fixas aeronáuticas (AFTN)
 
-Subtópico EQPS 2.2 - Intercâmbio automático de dados
+[nome] 2.2 - Intercâmbio automático de dados
 
 Tópico EQPS 3 - Posição de trabalho do controlador
 
-Subtópico EQPS 3.1 - Funcionamento e controlo dos equipamentos
+[nome] 3.1 - Funcionamento e controlo dos equipamentos
 
-Subtópico EQPS 3.2 - Monitores de situação e sistemas de informação
+[nome] 3.2 - Monitores de situação e sistemas de informação
 
-Subtópico EQPS 3.3 - Sistemas de dados de voo
+[nome] 3.3 - Sistemas de dados de voo
 
 Tópico EQPS 4 - Equipamentos futuros
 
-Subtópico EQPS 4.1 - Novos progressos
+[nome] 4.1 - Novos progressos
 
 Tópico EQPS 5 - Limitações e degradação de equipamentos e sistemas
 
-Subtópico EQPS 5.1 - Reação a limitações
+[nome] 5.1 - Reação a limitações
 
-Subtópico EQPS 5.2 - Degradação de equipamentos de comunicação
+[nome] 5.2 - Degradação de equipamentos de comunicação
 
-Subtópico EQPS 5.3 - Degradação de equipamentos de navegação
+[nome] 5.3 - Degradação de equipamentos de navegação
 
 Módulo 9: Ambiente profissional
 
@@ -5308,53 +5310,53 @@ Módulo 10: Situações anómalas e de emergência
 
 Tópico ABES 1 - Situações anómalas e de emergência (ABES)
 
-Subtópico ABES 1.1 - Panorâmica das ABES
+[nome] 1.1 - Panorâmica das ABES
 
 Tópico ABES 2 - Melhoria das competências
 
-Subtópico ABES 2.1 - Eficácia da comunicação
+[nome] 2.1 - Eficácia da comunicação
 
-Subtópico ABES 2.2 - Prevenção da sobrecarga mental
+[nome] 2.2 - Prevenção da sobrecarga mental
 
-Subtópico ABES 2.3 - Cooperação ar/solo
+[nome] 2.3 - Cooperação ar/solo
 
 Tópico ABES 3 - Procedimentos para situações anómalas e de emergência
 
-Subtópico ABES 3.1 - Aplicação de procedimentos para ABES
+[nome] 3.1 - Aplicação de procedimentos para ABES
 
-Subtópico ABES 3.2 - Falha rádio
+[nome] 3.2 - Falha rádio
 
-Subtópico ABES 3.3 - Interferência ilícita e ameaça de bomba em aeronave
+[nome] 3.3 - Interferência ilícita e ameaça de bomba em aeronave
 
-Subtópico ABES 3.4 - Aeronaves perdidas ou não identificadas
+[nome] 3.4 - Aeronaves perdidas ou não identificadas
 
-Subtópico ABES 3.5 - Desvios
+[nome] 3.5 - Desvios
 
-Subtópico ABES 3.6 - Interceção de aeronaves civis
+[nome] 3.6 - Interceção de aeronaves civis
 
 Módulo 11: Aeródromos
 
-Tópico AGA 1 - Dados, configuração e coordenação no aeródromo
+[nome] 1 - Dados, configuração e coordenação no aeródromo
 
-Subtópico AGA 1.1 - Definições
+[nome] 1.1 - Definições
 
-Subtópico AGA 1.2 - Coordenação
+[nome] 1.2 - Coordenação
 
-Tópico AGA 2 - Área de movimento
+[nome] 2 - Área de movimento
 
-Subtópico AGA 2.1 - Área de movimento
+[nome] 2.1 - Área de movimento
 
-Subtópico AGA 2.2 - Área de manobra
+[nome] 2.2 - Área de manobra
 
-Subtópico AGA 2.3 - Pistas
+[nome] 2.3 - Pistas
 
-Tópico AGA 3 - Obstáculos
+[nome] 3 - Obstáculos
 
-Subtópico AGA 3.1 - Espaço aéreo livre de obstáculos em torno dos aeródromos
+[nome] 3.1 - Espaço aéreo livre de obstáculos em torno dos aeródromos
 
-Tópico AGA 4 - Equipamentos diversos
+[nome] 4 - Equipamentos diversos
 
-Subtópico AGA 4.1 - Localização
+[nome] 4.1 - Localização
 
 Secção 5 - Formação de qualificação
 
@@ -5386,19 +5388,19 @@ Módulo 1: Introdução ao curso
 
 Tópico INTR 1 - Gestão do curso
 
-Subtópico INTR 1.1 - Introdução ao curso
+[nome] 1.1 - Introdução ao curso
 
-Subtópico INTR 1.2 - Administração do curso
+[nome] 1.2 - Administração do curso
 
-Subtópico INTR 1.3 - Material de estudo e documentação de formação
+[nome] 1.3 - Material de estudo e documentação de formação
 
 Tópico INTR 2 - Introdução ao curso de formação em ATC
 
-Subtópico INTR 2.1 - Conteúdo e organização do curso
+[nome] 2.1 - Conteúdo e organização do curso
 
-Subtópico INTR 2.2 - Espírito da formação
+[nome] 2.2 - Espírito da formação
 
-Subtópico INTR 2.3 - Procedimentos de avaliação
+[nome] 2.3 - Procedimentos de avaliação
 
 Módulo 2: Direito da aviação
 
@@ -5504,7 +5506,7 @@ Tópico MET 1.1 - Fenómenos meteorológicos
 
 Tópico MET 2 - Fontes de dados meteorológicos
 
-Subtópico MET 2.1 - Fontes de informações meteorológicas
+[nome] 2.1 - Fontes de informações meteorológicas
 
 Módulo 5: Navegação
 
@@ -5524,107 +5526,107 @@ Módulo 6: Aeronaves
 
 Tópico ACFT 1 - Instrumentos das aeronaves
 
-Subtópico ACFT 1.1 - Instrumentos das aeronaves
+[nome] 1.1 - Instrumentos das aeronaves
 
 Tópico ACFT 2 - Categorias de aeronaves
 
-Subtópico ACFT 2.1 - Turbulência de rasto
+[nome] 2.1 - Turbulência de rasto
 
 Tópico ACFT 3 - Fatores que afetam o desempenho das aeronaves
 
-Subtópico ACFT 3.1 - Fatores relacionados com a subida
+[nome] 3.1 - Fatores relacionados com a subida
 
-Subtópico ACFT 3.2 - Fatores relacionados com o modo de cruzeiro
+[nome] 3.2 - Fatores relacionados com o modo de cruzeiro
 
-Subtópico ACFT 3.3 - Fatores relacionados com a descida
+[nome] 3.3 - Fatores relacionados com a descida
 
-Subtópico ACFT 3.4 - Fatores económicos
+[nome] 3.4 - Fatores económicos
 
-Subtópico ACFT 3.5 - Fatores ambientais
+[nome] 3.5 - Fatores ambientais
 
 Tópico ACFT 4 - Dados sobre as aeronaves
 
-Subtópico ACFT 4.1 - Dados de desempenho
+[nome] 4.1 - Dados de desempenho
 
 Módulo 7: Fatores humanos
 
 Tópico HUM 1 - Tratamento da informação
 
-Subtópico HUM 1.1 - Cognição e fatores que a influenciam
+[nome] 1.1 - Cognição e fatores que a influenciam
 
-Subtópico HUM 1.2 - Conhecimento da situação
+[nome] 1.2 - Conhecimento da situação
 
-Subtópico HUM 1.3 - Tomada de decisões
+[nome] 1.3 - Tomada de decisões
 
 Tópico HUM 2 - Fatores que afetam a saúde e o bem-estar
 
-Subtópico HUM 2.1 - Fadiga
+[nome] 2.1 - Fadiga
 
-Subtópico HUM 2.2 - Stress
+[nome] 2.2 - Stress
 
 Tópico HUM 3 - Gestão de ameaças e erros
 
-Subtópico HUM 3.1 - Quadro de gestão de ameaças e erros
+[nome] 3.1 - Quadro de gestão de ameaças e erros
 
-Subtópico HUM 3.2 - Gestão de ameaças e erros aplicada
+[nome] 3.2 - Gestão de ameaças e erros aplicada
 
-Subtópico HUM 3.3 - (Revogado.)
+[nome] 3.3 - (Revogado.)
 
 Tópico HUM 4 - Trabalho de equipa
 
-Subtópico HUM 4.1 - Vantagens do trabalho de equipa
+[nome] 4.1 - Vantagens do trabalho de equipa
 
-Subtópico HUM 4.2 - Gestão de conflitos
+[nome] 4.2 - Gestão de conflitos
 
 Tópico HUM 5 - Sistema
 
-Subtópico HUM 5.1 - Conceito de sistemas em ATM/ANS
+[nome] 5.1 - Conceito de sistemas em ATM/ANS
 
-Subtópico HUM 5.2 - (Revogado.)
+[nome] 5.2 - (Revogado.)
 
 Tópico HUM 6 - Comunicação
 
-Subtópico HUM 6.1 - Comunicação eficaz
+[nome] 6.1 - Comunicação eficaz
 
-Subtópico HUM 6.2 - Retorno de informação eficaz
+[nome] 6.2 - Retorno de informação eficaz
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
 Módulo 8: Equipamentos e sistemas
 
 Tópico EQPS 1 - Comunicações de voz
 
-Subtópico EQPS 1.1 - Radiocomunicações
+[nome] 1.1 - Radiocomunicações
 
-Subtópico EQPS 1.2 - Outras comunicações de voz
+[nome] 1.2 - Outras comunicações de voz
 
 Tópico EQPS 2 - Automatização dos ATS
 
-Subtópico EQPS 2.1 - Rede de telecomunicações fixas aeronáuticas (AFTN)
+[nome] 2.1 - Rede de telecomunicações fixas aeronáuticas (AFTN)
 
-Subtópico EQPS 2.2 - Intercâmbio automático de dados
+[nome] 2.2 - Intercâmbio automático de dados
 
 Tópico EQPS 3 - Posição de trabalho do controlador
 
-Subtópico EQPS 3.1 - Funcionamento e controlo dos equipamentos
+[nome] 3.1 - Funcionamento e controlo dos equipamentos
 
-Subtópico EQPS 3.2 - Monitores de situação e sistemas de informação
+[nome] 3.2 - Monitores de situação e sistemas de informação
 
-Subtópico EQPS 3.3 - Sistemas de dados de voo
+[nome] 3.3 - Sistemas de dados de voo
 
 Tópico EQPS 4 - Equipamentos futuros
 
-Subtópico EQPS 4.1 - Novos progressos
+[nome] 4.1 - Novos progressos
 
 Tópico EQPS 5 - Limitações e degradação de equipamentos e sistemas
 
-Subtópico EQPS 5.1 - Reação a limitações
+[nome] 5.1 - Reação a limitações
 
-Subtópico EQPS 5.2 - Degradação de equipamentos de comunicação
+[nome] 5.2 - Degradação de equipamentos de comunicação
 
-Subtópico EQPS 5.3 - Degradação de equipamentos de navegação
+[nome] 5.3 - Degradação de equipamentos de navegação
 
 Módulo 9: Ambiente profissional
 
@@ -5650,29 +5652,29 @@ Módulo 10: Situações anómalas e de emergência (ABES)
 
 Tópico ABES 1 - Situações anómalas e de emergência
 
-Subtópico ABES 1.1 - Panorâmica das ABES
+[nome] 1.1 - Panorâmica das ABES
 
 Tópico ABES 2 - Melhoria das competências
 
-Subtópico ABES 2.1 - Eficácia da comunicação
+[nome] 2.1 - Eficácia da comunicação
 
-Subtópico ABES 2.2 - Prevenção da sobrecarga mental
+[nome] 2.2 - Prevenção da sobrecarga mental
 
-Subtópico ABES 2.3 - Cooperação ar/solo
+[nome] 2.3 - Cooperação ar/solo
 
 Tópico ABES 3 - Procedimentos para situações anómalas e de emergência
 
-Subtópico ABES 3.1 - Aplicação de procedimentos para ABES
+[nome] 3.1 - Aplicação de procedimentos para ABES
 
-Subtópico ABES 3.2 - Falha rádio
+[nome] 3.2 - Falha rádio
 
-Subtópico ABES 3.3 - Interferência ilícita e ameaça de bomba em aeronave
+[nome] 3.3 - Interferência ilícita e ameaça de bomba em aeronave
 
-Subtópico ABES 3.4 - Aeronaves perdidas ou não identificadas
+[nome] 3.4 - Aeronaves perdidas ou não identificadas
 
-Subtópico ABES 3.5 - Desvios
+[nome] 3.5 - Desvios
 
-Subtópico ABES 3.6 - Interceção de aeronaves civis
+[nome] 3.6 - Interceção de aeronaves civis
 
 Secção 6 - Formação de Qualificação
 
@@ -5706,19 +5708,19 @@ Módulo 1: Introdução ao curso
 
 Tópico INTR 1 - Gestão do curso
 
-Subtópico INTR 1.1 - Introdução ao curso
+[nome] 1.1 - Introdução ao curso
 
-Subtópico INTR 1.2 - Administração do curso
+[nome] 1.2 - Administração do curso
 
-Subtópico INTR 1.3 - Material de estudo e documentação de formação
+[nome] 1.3 - Material de estudo e documentação de formação
 
 Tópico INTR 2 - Introdução ao curso de formação em ATC
 
-Subtópico INTR 2.1 - Conteúdo e organização do curso
+[nome] 2.1 - Conteúdo e organização do curso
 
-Subtópico INTR 2.2 - Espírito da formação
+[nome] 2.2 - Espírito da formação
 
-Subtópico INTR 2.3 - Procedimentos de avaliação
+[nome] 2.3 - Procedimentos de avaliação
 
 Módulo 2: Direito da aviação
 
@@ -5844,11 +5846,11 @@ Módulo 4: Meteorologia
 
 Tópico MET 1 - Fenómenos meteorológicos
 
-Subtópico MET 1.1 - Fenómenos meteorológicos
+[nome] 1.1 - Fenómenos meteorológicos
 
 Tópico MET 2 - Fontes de dados meteorológicos
 
-Subtópico MET 2.1 Fontes de informações meteorológicas
+[nome] 2.1 Fontes de informações meteorológicas
 
 Módulo 5: Navegação
 
@@ -5874,119 +5876,119 @@ Módulo 6: Aeronaves
 
 Tópico ACFT 1 - Instrumentos das aeronaves
 
-Subtópico ACFT 1.1 - Instrumentos das aeronaves
+[nome] 1.1 - Instrumentos das aeronaves
 
 Tópico ACFT 2 - Categorias de aeronaves
 
-Subtópico ACFT 2.1 - Turbulência de rasto
+[nome] 2.1 - Turbulência de rasto
 
-Subtópico ACFT 2.2 - Aplicação das categorias ICAO de aproximação
+[nome] 2.2 - Aplicação das categorias ICAO de aproximação
 
 Tópico ACFT 3 - Fatores que afetam o desempenho das aeronaves
 
-Subtópico ACFT 3.1 - Fatores relacionados com a subida
+[nome] 3.1 - Fatores relacionados com a subida
 
-Subtópico ACFT 3.2 - Fatores relacionados com o modo de cruzeiro
+[nome] 3.2 - Fatores relacionados com o modo de cruzeiro
 
-Subtópico ACFT 3.3 - Fatores relacionados com a descida e a aproximação inicial
+[nome] 3.3 - Fatores relacionados com a descida e a aproximação inicial
 
-Subtópico ACFT 3.4 - Fatores relacionados com a aproximação final e a aterragem
+[nome] 3.4 - Fatores relacionados com a aproximação final e a aterragem
 
-Subtópico ACFT 3.5 - Fatores económicos
+[nome] 3.5 - Fatores económicos
 
-Subtópico ACFT 3.6 - Fatores ambientais
+[nome] 3.6 - Fatores ambientais
 
 Tópico ACFT 4 - Dados sobre as aeronaves
 
-Subtópico ACFT 4.1 - Dados de desempenho
+[nome] 4.1 - Dados de desempenho
 
 Módulo 7: Fatores humanos
 
 Tópico HUM 1 - Tratamento da informação
 
-Subtópico HUM 1.1 - Cognição e fatores que a influenciam
+[nome] 1.1 - Cognição e fatores que a influenciam
 
-Subtópico HUM 1.2 - Conhecimento da situação
+[nome] 1.2 - Conhecimento da situação
 
-Subtópico HUM 1.3 - Tomada de decisões
+[nome] 1.3 - Tomada de decisões
 
 Tópico HUM 2 - Fatores que afetam a saúde e o bem-estar
 
-Subtópico HUM 2.1 - Fadiga
+[nome] 2.1 - Fadiga
 
-Subtópico HUM 2.2 - Stress
+[nome] 2.2 - Stress
 
 Tópico HUM 3 - Gestão de ameaças e erros
 
-Subtópico HUM 3.1 - Quadro de gestão de ameaças e erros
+[nome] 3.1 - Quadro de gestão de ameaças e erros
 
-Subtópico HUM 3.2 - Gestão de ameaças e erros aplicada
+[nome] 3.2 - Gestão de ameaças e erros aplicada
 
-Subtópico HUM 3.3 - (Revogado.)
+[nome] 3.3 - (Revogado.)
 
 Tópico HUM 4 - Trabalho de equipa
 
-Subtópico HUM 4.1 - Vantagens do trabalho de equipa
+[nome] 4.1 - Vantagens do trabalho de equipa
 
-Subtópico HUM 4.2 - Gestão de conflitos
+[nome] 4.2 - Gestão de conflitos
 
 Tópico HUM 5 - Sistema
 
-Subtópico HUM 5.1 - Conceito de sistemas em ATM/ANS
+[nome] 5.1 - Conceito de sistemas em ATM/ANS
 
-Subtópico HUM 5.2 - (Revogado.)
+[nome] 5.2 - (Revogado.)
 
 Tópico HUM 6 - Comunicação
 
-Subtópico HUM 6.1 - Comunicação eficaz
+[nome] 6.1 - Comunicação eficaz
 
-Subtópico HUM 6.2 - Retorno de informação eficaz
+[nome] 6.2 - Retorno de informação eficaz
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
-Subtópico HUM 6.4 - (Revogado.)
+[nome] 6.4 - (Revogado.)
 
 Módulo 8: Equipamentos e sistemas
 
 Tópico EQPS 1 - Comunicações de voz
 
-Subtópico EQPS 1.1 - Radiocomunicações
+[nome] 1.1 - Radiocomunicações
 
-Subtópico EQPS 1.2 - Outras comunicações de voz
+[nome] 1.2 - Outras comunicações de voz
 
 Tópico EQPS 2 - Automatização dos ATS
 
-Subtópico EQPS 2.1 - Rede de telecomunicações fixas aeronáuticas (AFTN)
+[nome] 2.1 - Rede de telecomunicações fixas aeronáuticas (AFTN)
 
-Subtópico EQPS 2.2 - Intercâmbio automático de dados
+[nome] 2.2 - Intercâmbio automático de dados
 
 Tópico EQPS 3 - Posição de trabalho do controlador
 
-Subtópico EQPS 3.1 - Funcionamento e controlo dos equipamentos
+[nome] 3.1 - Funcionamento e controlo dos equipamentos
 
-Subtópico EQPS 3.2 - Monitores de situação e sistemas de informação
+[nome] 3.2 - Monitores de situação e sistemas de informação
 
-Subtópico EQPS 3.3 - Sistemas de dados de voo
+[nome] 3.3 - Sistemas de dados de voo
 
-Subtópico EQPS 3.4 - Utilização do sistema de vigilância ATS
+[nome] 3.4 - Utilização do sistema de vigilância ATS
 
-Subtópico EQPS 3.5 - Sistemas avançados
+[nome] 3.5 - Sistemas avançados
 
 Tópico EQPS 4 - Equipamentos futuros
 
-Subtópico EQPS 4.1 - Novos progressos
+[nome] 4.1 - Novos progressos
 
 Tópico EQPS 5 - Limitações e degradação de equipamentos e sistemas
 
-Subtópico EQPS 5.1 - Reação a limitações
+[nome] 5.1 - Reação a limitações
 
-Subtópico EQPS 5.2 - Degradação de equipamentos de comunicação
+[nome] 5.2 - Degradação de equipamentos de comunicação
 
-Subtópico EQPS 5.3 - Degradação de equipamentos de navegação
+[nome] 5.3 - Degradação de equipamentos de navegação
 
-Subtópico EQPS 5.4 - Degradação de equipamentos de vigilância
+[nome] 5.4 - Degradação de equipamentos de vigilância
 
-Subtópico EQPS 5.5 - Degradação do sistema de tratamento ATC
+[nome] 5.5 - Degradação do sistema de tratamento ATC
 
 Módulo 9: Ambiente profissional
 
@@ -6014,55 +6016,55 @@ Módulo 10: Situações anómalas e de emergência
 
 Tópico ABES 1 - Situações anómalas e de emergência (ABES)
 
-Subtópico ABES 1.1 - Panorâmica das ABES
+[nome] 1.1 - Panorâmica das ABES
 
 Tópico ABES 2 - Melhoria das competências
 
-Subtópico ABES 2.1 - Eficácia da comunicação
+[nome] 2.1 - Eficácia da comunicação
 
-Subtópico ABES 2.2 - Prevenção da sobrecarga mental
+[nome] 2.2 - Prevenção da sobrecarga mental
 
-Subtópico ABES 2.3 - Cooperação ar/solo
+[nome] 2.3 - Cooperação ar/solo
 
 Tópico ABES 3 - Procedimentos para situações anómalas e de emergência
 
-Subtópico ABES 3.1 - Aplicação de procedimentos para ABES
+[nome] 3.1 - Aplicação de procedimentos para ABES
 
-Subtópico ABES 3.2 - Falha rádio
+[nome] 3.2 - Falha rádio
 
-Subtópico ABES 3.3 - Interferência ilícita e ameaça de bomba em aeronave
+[nome] 3.3 - Interferência ilícita e ameaça de bomba em aeronave
 
-Subtópico ABES 3.4 - Aeronaves perdidas ou não identificadas
+[nome] 3.4 - Aeronaves perdidas ou não identificadas
 
-Subtópico ABES 3.5 - Desvios
+[nome] 3.5 - Desvios
 
-Subtópico ABES 3.6 - Falha do transponder
+[nome] 3.6 - Falha do transponder
 
-Subtópico ABES 3.7 - Interceção de aeronaves civis
+[nome] 3.7 - Interceção de aeronaves civis
 
 Módulo 11: Aeródromos
 
-Tópico AGA 1 - Dados, configuração e coordenação no aeródromo
+[nome] 1 - Dados, configuração e coordenação no aeródromo
 
-Subtópico AGA 1.1 - Definições
+[nome] 1.1 - Definições
 
-Subtópico AGA 1.2 - Coordenação
+[nome] 1.2 - Coordenação
 
-Tópico AGA 2 - Área de movimento
+[nome] 2 - Área de movimento
 
-Subtópico AGA 2.1 - Área de movimento
+[nome] 2.1 - Área de movimento
 
-Subtópico AGA 2.2 - Área de manobra
+[nome] 2.2 - Área de manobra
 
-Subtópico AGA 2.3 - Pistas
+[nome] 2.3 - Pistas
 
-Tópico AGA 3 - Obstáculos
+[nome] 3 - Obstáculos
 
-Subtópico AGA 3.1 - Espaço aéreo livre de obstáculos em torno dos aeródromos
+[nome] 3.1 - Espaço aéreo livre de obstáculos em torno dos aeródromos
 
-Tópico AGA 4 - Equipamentos diversos
+[nome] 4 - Equipamentos diversos
 
-Subtópico AGA 4.1 - Localização
+[nome] 4.1 - Localização
 
 Secção 7 - Formação de qualificação
 
@@ -6094,19 +6096,19 @@ Módulo 1: Introdução ao curso
 
 Tópico INTR 1 - Gestão do curso
 
-Subtópico INTR 1.1 - Introdução ao curso
+[nome] 1.1 - Introdução ao curso
 
-Subtópico INTR 1.2 - Administração do curso
+[nome] 1.2 - Administração do curso
 
-Subtópico INTR 1.3 - Material de estudo e documentação de formação
+[nome] 1.3 - Material de estudo e documentação de formação
 
 Tópico INTR 2 - Introdução ao curso de formação em ATC
 
-Subtópico INTR 2.1 - Conteúdo e organização do curso
+[nome] 2.1 - Conteúdo e organização do curso
 
-Subtópico INTR 2.2 - Espírito da formação
+[nome] 2.2 - Espírito da formação
 
-Subtópico INTR 2.3 - Procedimentos de avaliação
+[nome] 2.3 - Procedimentos de avaliação
 
 Módulo 2: Direito da aviação
 
@@ -6230,11 +6232,11 @@ Módulo 4: Meteorologia
 
 Tópico MET 1 - Fenómenos meteorológicos
 
-Subtópico MET 1.1 - Fenómenos meteorológicos
+[nome] 1.1 - Fenómenos meteorológicos
 
 Tópico MET 2 - Fontes de dados meteorológicos
 
-Subtópico MET 2.1 - Fontes de informações meteorológicas
+[nome] 2.1 - Fontes de informações meteorológicas
 
 Módulo 5: Navegação
 
@@ -6254,115 +6256,115 @@ Módulo 6: Aeronaves
 
 Tópico ACFT 1 - Instrumentos das aeronaves
 
-Subtópico ACFT 1.1 - Instrumentos das aeronaves
+[nome] 1.1 - Instrumentos das aeronaves
 
 Tópico ACFT 2 - Categorias de aeronaves
 
-Subtópico ACFT 2.1 - Turbulência de rasto
+[nome] 2.1 - Turbulência de rasto
 
 Tópico ACFT 3 - Fatores que afetam o desempenho das aeronaves
 
-Subtópico ACFT 3.1 - Fatores relacionados com a subida
+[nome] 3.1 - Fatores relacionados com a subida
 
-Subtópico ACFT 3.2 - Fatores relacionados com o modo de cruzeiro
+[nome] 3.2 - Fatores relacionados com o modo de cruzeiro
 
-Subtópico ACFT 3.3 - Fatores relacionados com a descida
+[nome] 3.3 - Fatores relacionados com a descida
 
-Subtópico ACFT 3.4 - Fatores económicos
+[nome] 3.4 - Fatores económicos
 
-Subtópico ACFT 3.5 - Fatores ambientais
+[nome] 3.5 - Fatores ambientais
 
 Tópico ACFT 4 - Dados sobre as aeronaves
 
-Subtópico ACFT 4.1 - Dados de desempenho
+[nome] 4.1 - Dados de desempenho
 
 Módulo 7: Fatores humanos
 
 Tópico HUM 1 - Tratamento da informação
 
-Subtópico HUM 1.1 - Cognição e fatores que a influenciam
+[nome] 1.1 - Cognição e fatores que a influenciam
 
-Subtópico HUM 1.2 - Conhecimento da situação
+[nome] 1.2 - Conhecimento da situação
 
-Subtópico HUM 1.3 - Tomada de decisões
+[nome] 1.3 - Tomada de decisões
 
 Tópico HUM 2 - Fatores que afetam a saúde e o bem-estar
 
-Subtópico HUM 2.1 - Fadiga
+[nome] 2.1 - Fadiga
 
-Subtópico HUM 2.2 - Stress
+[nome] 2.2 - Stress
 
 Tópico HUM 3 - Gestão de ameaças e erros
 
-Subtópico HUM 3.1 - Quadro de gestão de ameaças e erros
+[nome] 3.1 - Quadro de gestão de ameaças e erros
 
-Subtópico HUM 3.2 - Gestão de ameaças e erros aplicada
+[nome] 3.2 - Gestão de ameaças e erros aplicada
 
-Subtópico HUM 3.3 - (Revogado.)
+[nome] 3.3 - (Revogado.)
 
 Tópico HUM 4 - Trabalho de equipa
 
-Subtópico HUM 4.1 - Vantagens do trabalho de equipa
+[nome] 4.1 - Vantagens do trabalho de equipa
 
-Subtópico HUM 4.2 - Gestão de conflitos
+[nome] 4.2 - Gestão de conflitos
 
 Tópico HUM 5 - Sistema
 
-Subtópico HUM 5.1 - Conceito de sistemas em ATM/ANS
+[nome] 5.1 - Conceito de sistemas em ATM/ANS
 
-Subtópico HUM 5.2 - (Revogado.)
+[nome] 5.2 - (Revogado.)
 
 Tópico HUM 6 - Comunicação
 
-Subtópico HUM 6.1 - Comunicação eficaz
+[nome] 6.1 - Comunicação eficaz
 
-Subtópico HUM 6.2 - Retorno de informação eficaz
+[nome] 6.2 - Retorno de informação eficaz
 
-Subtópico HUM 6.3 - (Revogado.)
+[nome] 6.3 - (Revogado.)
 
-Subtópico HUM 6.4 - (Revogado.)
+[nome] 6.4 - (Revogado.)
 
 Módulo 8: Equipamentos e sistemas
 
 Tópico EQPS 1 - Comunicações de voz
 
-Subtópico EQPS 1.1 - Radiocomunicações
+[nome] 1.1 - Radiocomunicações
 
-Subtópico EQPS 1.2 - Outras comunicações de voz
+[nome] 1.2 - Outras comunicações de voz
 
 Tópico EQPS 2 - Automatização dos ATS
 
-Subtópico EQPS 2.1 - Rede de telecomunicações fixas aeronáuticas (AFTN)
+[nome] 2.1 - Rede de telecomunicações fixas aeronáuticas (AFTN)
 
-Subtópico EQPS 2.2 - Intercâmbio automático de dados
+[nome] 2.2 - Intercâmbio automático de dados
 
 Tópico EQPS 3 - Posição de trabalho do controlador
 
-Subtópico EQPS 3.1 - Funcionamento e controlo dos equipamentos
+[nome] 3.1 - Funcionamento e controlo dos equipamentos
 
-Subtópico EQPS 3.2 - Monitores de situação e sistemas de informação
+[nome] 3.2 - Monitores de situação e sistemas de informação
 
-Subtópico EQPS 3.3 - Sistemas de dados de voo
+[nome] 3.3 - Sistemas de dados de voo
 
-Subtópico EQPS 3.4 - Utilização do sistema de vigilância dos ATS
+[nome] 3.4 - Utilização do sistema de vigilância dos ATS
 
-Subtópico EQPS 3.5 - Sistemas avançados
+[nome] 3.5 - Sistemas avançados
 
 Tópico EQPS 4 - Equipamentos futuros
 
-Subtópico EQPS 4.1 - Novos progressos
+[nome] 4.1 - Novos progressos
 
 Tópico EQPS 5 - Limitações e degradação de equipamentos e sistemas
 
-Subtópico EQPS 5.1 - Reação a limitações
+[nome] 5.1 - Reação a limitações
 
-Subtópico EQPS 5.2 - Degradação de equipamentos de comunicação
+[nome] 5.2 - Degradação de equipamentos de comunicação
 
-Subtópico EQPS 5.3 - Degradação de equipamentos de navegação
+[nome] 5.3 - Degradação de equipamentos de navegação
 
-Subtópico EQPS 5.4 - Degradação de equipamentos de vigilância
+[nome] 5.4 - Degradação de equipamentos de vigilância
 
-Subtópico EQPS 5.5 - Degradação do sistema de tratamento do ATC
+[nome] 5.5 - Degradação do sistema de tratamento do ATC
 
 Módulo 9: Ambiente profissional
 
@@ -6388,31 +6390,31 @@ Módulo 10: Situações anómalas e de emergência
 
 Tópico ABES 1 - Situações anómalas e de emergência (ABES)
 
-Subtópico ABES 1.1 - Panorâmica das ABES
+[nome] 1.1 - Panorâmica das ABES
 
 Tópico ABES 2 - Melhoria das competências
 
-Subtópico ABES 2.1 - Eficácia da comunicação
+[nome] 2.1 - Eficácia da comunicação
 
-Subtópico ABES 2.2 - Prevenção da sobrecarga mental
+[nome] 2.2 - Prevenção da sobrecarga mental
 
-Subtópico ABES 2.3 - Cooperação ar/solo
+[nome] 2.3 - Cooperação ar/solo
 
 TÓPICO ABES 3 - Procedimentos para situações anómalas e de emergência
 
-Subtópico ABES 3.1 - Aplicação de procedimentos para ABES
+[nome] 3.1 - Aplicação de procedimentos para ABES
 
-Subtópico ABES 3.2 - Falha rádio
+[nome] 3.2 - Falha rádio
 
-Subtópico ABES 3.3 - Interferência ilícita e ameaça de bomba em aeronave
+[nome] 3.3 - Interferência ilícita e ameaça de bomba em aeronave
 
-Subtópico ABES 3.4 - Aeronaves perdidas ou não identificadas
+[nome] 3.4 - Aeronaves perdidas ou não identificadas
 
-Subtópico ABES 3.5 - Desvios
+[nome] 3.5 - Desvios
 
-Subtópico ABES 3.6 - Falha do transponder
+[nome] 3.6 - Falha do transponder
 
-Subtópico ABES 3.7 - Interceção de aeronaves civis
+[nome] 3.7 - Interceção de aeronaves civis
 
 ## ANEXO III — Listagem a que se refere o n.º 5 do artigo 51.º
 

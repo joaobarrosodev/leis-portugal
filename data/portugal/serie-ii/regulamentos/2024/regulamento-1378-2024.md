@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -389,7 +391,7 @@ e) Manter os dados pessoais objeto de tratamento estritamente confidenciais, gar
 
 2 - O Município de Odivelas, é o Responsável pelo Tratamento de Dados (RTD), na recolha e tratamento de dados gerais, no âmbito do Programa Municipal de Apoio ao Cuidadores Informais, e compromete-se a apagar os dados pessoais recolhidos, após dois anos do início da candidatura.
 
-3 - A Encarregada de Proteção de Dados (EPD) poderá ser contactada através do endereço protecaodedados@cm-odivelas.pt ou via postal para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso, Urbanização da Ribeirada, 2675-432 Odivelas.
+3 - A Encarregada de Proteção de Dados (EPD) poderá ser contactada através do endereço protecaodedados@cm-odivelas.pt ou via postal para a morada Avenida [morada] Piso, Urbanização [morada] Odivelas.
 
 ###### Artigo 21.º — Entrada em Vigor
 

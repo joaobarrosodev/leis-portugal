@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,9 +162,9 @@ h) Informação sobre se comercializa produtos notificados no CPNP;
 
 i) Informação sobre se comercializa produtos notificados no CIAV e Infarmed.
 
-4 - A segunda componente do registo é efetuada no sistema eletrónico de Gestão de Receitas e Cobrança de Taxas. O pedido de acesso ao sistema é efetuado através do "Modelo de Declaração" constante da página 4 do "Manual do SRCT" que se encontra disponível na página do INFARMED, I. P. em: http://www.infarmed.pt/portal/page/portal/INFARMED/TAXAS/INTRODUCAO_DE_FICHEIR OS/TAB9059/SRCT_PRODUTOS_SAUDE_V2.pdf
+4 - A segunda componente do registo é efetuada no sistema eletrónico de Gestão de Receitas e Cobrança de Taxas. O pedido de acesso ao sistema é efetuado através do "Modelo de Declaração" constante da página 4 do "Manual do SRCT" que se encontra disponível na página do INFARMED, I. P. em: http://www.infarmed.pt/portal/page/portal/INFARMED/TAXAS/[nome]/TAB9059/SRCT_[nome]_V2.pdf
 
-Esta declaração deverá ser preenchida com a informação assinalada e enviada para o endereço de e-mail: taxa.04@infarmed.pt.
+Esta declaração deverá ser preenchida com a informação assinalada e enviada para o endereço de e-mail: [número].
 
 Após receção dos dados de acesso as entidades devem comunicar em cada mês, o volume de vendas, ao qual será automaticamente aplicada a taxa sobre comercialização de produtos cosméticos e de higiene corporal, obtendo-se assim o valor mensal a pagar.
 

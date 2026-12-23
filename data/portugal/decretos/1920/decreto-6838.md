@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6838-1920-346690
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6838-1920-346690
+  content_url: https://files.diariodarepublica.pt/1s/1920/08/16000/09940994.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:52:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3565d207e6a7b4ac3946fc17009f8f1c90fc06dbb0d689133108f8e467f1a960
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:52:21Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6838
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/16000/09940994.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/16000/09940994.pdf)
+
+Atendendo no que representoa a Comissão Executiva da Junta Geral do distrito de Ponta Delgada, acêrca da netual oxiguidado das taxas a aplicar, tanto a nacionais como a «estrangeiros, de internamento no hospital de isolamento da mesma eidade, fixadas pelo decreto n.º ):866, do 1º de Junho de 1919, é não sendo possivel manter aquelas taxas em vista da enorme elevação que presentemente têm atingido Os prucos dos géncros alimentícios, medicamentos, transporto c o aumento de vencimentos no pessoal de enfermagem: he: por hem, sob proposta do Ministro do Trabalho, e ouvidas as estações compeientes, aprovar a seguinte tabela das novas tasas a aplicar tanto a nacionais como a estrangeiros, por dia, ot fracção igual ou superior a doze horas, de internamento no hospital de isolamento de Ponta Delgada: .
+
+Passageiros de 1.º classe, 7520; e
+
+Idem de 2.º classe, 58;
+
+Idem de 3.º classe, 33;
+
+Menores de Sete anos incompletos, metade da taxa dz classe onde estiverem inscritos.
+
+Fica por êste modo revogado o citaic decreto n.º 5:R6f de 12: de Junho de 1919. ,
+
+O Ministro do Trabalho assim o tenha entendido e faço executar. Paços do Governo da República, 19 de Agosto de 1920. — Axtúsio José DE ÁLMEDA — Júlio Ernesto de Lima Duque. =

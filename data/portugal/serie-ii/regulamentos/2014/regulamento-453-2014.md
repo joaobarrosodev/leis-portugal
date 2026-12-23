@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 453/2014
 
-Dr. Carlos Alexandre Henriques Saldanha, Chefe de Divisão de Administração Urbanismo e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 21 de novembro de 2013.
+Dr. [nome], Chefe de Divisão de Administração Urbanismo e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 21 de novembro de 2013.
 
 Torna público que, a Assembleia Municipal de Elvas, em sessão ordinária de 29 de setembro de 2014, aprovou o Regulamento Municipal de Apoio à Formação Ativa oportunamente aprovado em reunião de Câmara Municipal realizada no dia 24 de setembro de 2014 e para os efeitos legais é feita a presente publicação do referido regulamento.
 

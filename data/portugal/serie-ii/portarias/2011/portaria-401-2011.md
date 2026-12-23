@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ De acordo com os critérios e os pressupostos de classificação previstos na [L
 
 Assim, tendo em conta a necessidade de assegurar medidas especiais sobre o património cultural nacional, no quadro da obrigação do Estado de proteger e valorizar esse mesmo património cultural, o Governo entende que os bens a classificar através desta portaria devem ser objecto de especial protecção.
 
-A área arqueológica do Torrão, constituída pelo sítio do Cabeço do Torrão, pela anta do Torrão, classificada como monumento nacional em 1939, pelo povoado do Chão dos Picões, pela anta da Cegonha, por um monumento megalítico (cromeleque), bem como por dois sítios de vestígios romanos e pelo povoado de Castelejo, apresenta-se como um conjunto coerente, em termos de organização espacial, que pode contribuir significativamente para um melhor conhecimento não só das relações entre habitats e necrópoles do sudoeste peninsular, como da própria evolução do conceito de ocupação do território, manifestado pela proximidade de estações de diferentes períodos.
+A área arqueológica do Torrão, constituída pelo sítio do Cabeço do Torrão, pela anta do Torrão, classificada como monumento nacional em 1939, pelo povoado do [nome], pela anta da Cegonha, por um monumento megalítico (cromeleque), bem como por dois sítios de vestígios romanos e pelo povoado de Castelejo, apresenta-se como um conjunto coerente, em termos de organização espacial, que pode contribuir significativamente para um melhor conhecimento não só das relações entre habitats e necrópoles do sudoeste peninsular, como da própria evolução do conceito de ocupação do território, manifestado pela proximidade de estações de diferentes períodos.
 
 O Cerro da Mangancha é um importante povoado de grande potencialidade arqueológica, com registo de ocupações, comprovadas pelas estruturas existentes e pelo espólio recolhido, que abarcam, pelo menos, desde o Bronze Final até à Época Romana. A sua localização, em pleno couto mineiro de Aljustrel, permite relacioná-lo com a exploração de minério praticada em toda esta área.
 
@@ -185,15 +187,15 @@ O local foi objecto sondagem arqueológica nos anos 60 do século xx. Embora cer
 
 A Lapa dos Esteios, jardim com os objectos nele integrados, situa-se na Quinta das Canas, no lugar das Lajes, freguesia de Santa Clara, em Coimbra, na margem esquerda do rio Mondego.
 
-A antiga Quinta das Canas pertenceu outrora a D. José Maria de Vasconcelos e Silva e Carvajal (família Sá de Miranda) a quem foi concedido o título de Visconde de Canas de Senhorim por D. Luís, pelo decreto de 29 de Abril de 1865. Mais tarde, foi feito conde do mesmo título.
+A antiga Quinta das Canas pertenceu outrora a [nome] (família Sá de Miranda) a quem foi concedido o título de Visconde de Canas de Senhorim por [nome], pelo decreto de 29 de Abril de 1865. Mais tarde, foi feito conde do mesmo título.
 
 A situação privilegiada deste local e os gostos literários do proprietário contribuíram para o transformar num retiro ideal para os estudantes, que aqui celebravam as festas de despedida dos seus cursos. Também aqui foram celebradas as Maias.
 
-Em meados do século xix foi aqui celebrada a Festa de Maio/da Primavera, de que António Feliciano de Castilho foi animador, e que ficou famosa na história literária da cidade. Quarenta anos, quando este aqui voltou, o conde ergueu uma pequena memória que ainda hoje se conserva nos jardins.
+Em meados do século xix foi aqui celebrada a Festa de Maio/da Primavera, de que [nome] foi animador, e que ficou famosa na história literária da cidade. Quarenta anos, quando este aqui voltou, o conde ergueu uma pequena memória que ainda hoje se conserva nos jardins.
 
-Mais tarde, a quinta foi adquirida pelo conselheiro José Dias Ferreira, lente da Universidade de Coimbra, par do reino e ministro de estado honorário, que aqui realizou grandes obras, antes de 1906.
+Mais tarde, a quinta foi adquirida pelo conselheiro [nome], lente da Universidade de Coimbra, par do reino e ministro de estado honorário, que aqui realizou grandes obras, antes de 1906.
 
-Destacam-se no local as lápides alusivas a determinados vultos e ou comemorativas, como o já mencionado Feliciano de Castilho, João de Lemos, Tomás Ribeiro, as diversas estátuas, os vários recantos com carácter romântico, na descida até ao rio Mondego, a lapa propriamente dita, bem como importantes espécies arbóreas.
+Destacam-se no local as lápides alusivas a determinados vultos e ou comemorativas, como o já mencionado [nome], [nome], [nome], as diversas estátuas, os vários recantos com carácter romântico, na descida até ao rio Mondego, a lapa propriamente dita, bem como importantes espécies arbóreas.
 
 A zona especial de protecção definida teve em conta, quer a implantação do conjunto, de magnífica situação paisagística, quer a sua relação com o rio Mondego e as vistas para o outro lado da cidade. Paralelamente, foi igualmente ponderado o seu enquadramento urbanístico, nomeadamente a realidade urbana local, bem como o facto da implantação da obra da Ponte Rainha Santa Isabel ter ocupado parte da propriedade pertencente ao Grupo Fiscal da Brigada Fiscal de Coimbra da Guarda Nacional Republicana.
 

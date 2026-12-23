@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 899/2002 - AP. - Por despacho da administradora-delegada do Hospital de Santa Marta de 8 de Fevereiro de 2002:
 
-Maria do Céu Onofre Custódio Pernas, enfermeira graduada do quadro deste Hospital - autorizada a passar ao regime de horário acrescido (quarenta e duas horas semanais), pelo período de seis meses, a partir de 1 de Março de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro deste Hospital - autorizada a passar ao regime de horário acrescido (quarenta e duas horas semanais), pelo período de seis meses, a partir de 1 de Março de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 8 de Fevereiro de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

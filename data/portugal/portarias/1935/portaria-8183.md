@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8183-1935-581812
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8183-1935-581812
+  content_url: https://files.diariodarepublica.pt/1s/1935/07/17400/11091109.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:51:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 713fa14afae97475ca119d83cd9576507247af20abb7719abc98cae1e89648d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:51:52Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8183
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/17400/11091109.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/17400/11091109.pdf)
+
+Tendo-se suscitado dúvidas sôbre se a faculdade concedida ao Supremo Tribunal de Justiça, pelo n.º 6.º do artigo 36.º do Código do Processo Penal — de ordenar, quando julgar necessário, que qualquer processo criminal seja julgado em comarca diversa daquela que seria competente — se refere apenas aos julgamentos realizados nos tribunais de juízos de direito ou também aos julgamentos nas Relações quando estas conheçam em 1.º instância;
+
+Considerando que os motivos de ordem social que justificam aquele preceito de lei são comuns a todos os tribunais, podendo até dizer-se que o restrito número de pessoas categorizadas que os tribunais da Relação julgam em 1.º instância justifica, por maioria de razão, a translação da sua competência :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça, esclarecer que o preceito do n.º 6.º do artigo 36.º do Código do Processo Penal se aplica aos processos criminais de que as Relações conhecem em 1.º instância.
+
+Ministério da Justiça, 27 de Julho de 1935. — O Ministro da Justiça, Monuel Rodrigues Júnior.

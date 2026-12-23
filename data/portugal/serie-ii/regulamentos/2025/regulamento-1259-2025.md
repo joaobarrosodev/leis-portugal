@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -229,6 +231,6 @@ O presente regulamento entra em vigor na data da sua aprovação pelo Juiz Presi
 
 Aprovado em 10/10/2025.
 
-10 de outubro de 2025. - A Juíza Desembargadora Presidente da Zona Geográfica de Lisboa e Ilhas, Cristina Travassos Bento.
+10 de outubro de 2025. - A Juíza Desembargadora Presidente da Zona Geográfica de Lisboa e Ilhas, [nome].
 
 319843838

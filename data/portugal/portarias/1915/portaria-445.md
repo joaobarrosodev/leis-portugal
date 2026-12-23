@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:410760:por
 title: Portaria n.º 445
 short_title: null
-summary: Portaria n.º 445, concedendo ao cidadão Gregório Penim Falcão o usufruto do local sito na costa da serra da Arrábida
-  denominado «Lagosteira», para a exploração da pesca de sardinha
+summary: Portaria n.º 445, concedendo ao cidadão [nome] o usufruto do local sito na costa da serra da Arrábida denominado
+  «Lagosteira», para a exploração da pesca de sardinha
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

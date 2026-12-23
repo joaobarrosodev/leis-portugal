@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Deliberação n.º 1241/2000 - AP. - Por deliberação de 25 de Maio de 2000 do 
 
 Autorizada a renovação do regime de horário acrescido, por mais três meses, com início em 1 de Junho de 2000, aos seguintes enfermeiros:
 
-José Manuel Peixoto Silva - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Maria Conceição Rodrigues Rocha Veiga - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-António Azevedo Mirra - enfermeiro graduado transitado.
+[nome] - enfermeiro graduado transitado.
 
-Anabela Oliveira Leite Fernandes - enfermeira graduada transitada.
+[nome] - enfermeira graduada transitada.
 
-Joaquim Alberto Gonçalves Barroso - enfermeiro graduado transitado.
+[nome] - enfermeiro graduado transitado.
 
-Joaquim Manuel Matos Andrade - enfermeiro especialista.
+[nome] - enfermeiro especialista.
 
-Luís Gonzaga Oliveira Miranda - enfermeiro, nível 1.
+[nome] - enfermeiro, nível 1.
 
-Susana Paula Silva Martins Pimenta - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Júlio Salazar Guedes Carvalho - enfermeiro graduado transitado.
+[nome] - enfermeiro graduado transitado.
 
 (Isentos de fiscalização do Tribunal de Contas.)
 

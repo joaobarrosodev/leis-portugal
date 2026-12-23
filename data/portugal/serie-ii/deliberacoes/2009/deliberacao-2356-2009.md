@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Grândola, conforme despacho do presidente da Câmara datado de 21 de Abril de 2009, foi autorizado no âmbito do Plano de Relançamento da Economia Europeia consagrado através do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 Fevereiro, considerar como uma das suas grandes prioridades, a renovação e requalificação do Parque Escolar, promovendo a construção, remodelação e ampliação das escolas existentes no concelho de Grândola, designadamente, e no caso concreto a construção do "Centro Escolar do Carvalhal", estabelecendo a prioridade de cada um destes investimentos como acções integradas no eixo prioritário da "Modernização do Parque Escolar", nos termos do n.º 5 do artigo 1.º do referido diploma, com vista a seguir-se os procedimentos por ajuste directo consignado no mesmo artigo para o Centro Escolar anteriormente referido.
 
-Com vista a assegurar a transparência e alcançar o melhor para o interesse público, nos termos do artigo 6.º do diploma supra referenciado, autorizou-se ainda através do mesmo despacho a abertura do procedimento de empreitada relativo ao Centro Escolar em questão por ajuste directo com convite às seguintes empresas: Carlos Costa, Construções, Lda., A. C. Nunes - Soc. Unipessoal, Lda., e Engibeta Engenharia e Construção, Lda.
+Com vista a assegurar a transparência e alcançar o melhor para o interesse público, nos termos do artigo 6.º do diploma supra referenciado, autorizou-se ainda através do mesmo despacho a abertura do procedimento de empreitada relativo ao Centro Escolar em questão por ajuste directo com convite às seguintes empresas: [nome], Construções, Lda., [nome] - Soc. Unipessoal, Lda., e Engibeta Engenharia e Construção, Lda.
 
 25 de Junho de 2009. - O Presidente da Câmara, Carlos Beato.
 

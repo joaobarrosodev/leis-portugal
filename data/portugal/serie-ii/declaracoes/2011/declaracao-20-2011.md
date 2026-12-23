@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 20/2011
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna de 25 de Junho de 2010, foi punido com a pena disciplinar de cento e cinquenta (150) dias de Suspensão agravada, nos termos dos artigos 20.º, 21.º, 27.º, alínea d), 31.º n.º 1 e n.º 2 alíneas a), b) e c) e 41.º n.os 1 e 2 alínea b) do RDGNR, por violação dos deveres gerais de obediência, de proficiência, de zelo e de correcção, conforme o preceituado nos artigos 8.º, n.º 1 e n.º 2, alíneas a), c), d) e f), 9.º, n.º 1 e n.º 2 alínea a), 11.º, n.º 1, alínea a) e n.º 2 alíneas c) e d), 12.º, n.º 1 e 2, alínea b) e 14.º, n.º 2, alínea a), todos do Regulamento de Disciplina da Guarda Nacional Republicana, e o disposto nos artigos 3.º, 7.º e 8.º do Código Deontológico do Serviço Policial aprovado pela [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 28 de Fevereiro, o Guarda de Infantaria n.º 2020038 - Ricardo Jorge Araújo Vieira, do Comando Territorial do Porto, da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administração Interna de 25 de Junho de 2010, foi punido com a pena disciplinar de cento e cinquenta (150) dias de Suspensão agravada, nos termos dos artigos 20.º, 21.º, 27.º, alínea d), 31.º n.º 1 e n.º 2 alíneas a), b) e c) e 41.º n.os 1 e 2 alínea b) do RDGNR, por violação dos deveres gerais de obediência, de proficiência, de zelo e de correcção, conforme o preceituado nos artigos 8.º, n.º 1 e n.º 2, alíneas a), c), d) e f), 9.º, n.º 1 e n.º 2 alínea a), 11.º, n.º 1, alínea a) e n.º 2 alíneas c) e d), 12.º, n.º 1 e 2, alínea b) e 14.º, n.º 2, alínea a), todos do Regulamento de Disciplina da Guarda Nacional Republicana, e o disposto nos artigos 3.º, 7.º e 8.º do Código Deontológico do Serviço Policial aprovado pela [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 28 de Fevereiro, o Guarda de Infantaria n.º [número] - [nome], do Comando Territorial do Porto, da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 

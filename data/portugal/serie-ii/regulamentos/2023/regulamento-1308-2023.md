@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -473,7 +475,7 @@ a) Informação sobre o número, tipologia e utilização das viaturas de que a 
 
 b) A utilização prevista para o material desportivo e/ou viatura a adquirir;
 
-c) Orçamento para a aquisição da viatura e indicação do regime de IVA e Imposto Automóvel aplicáveis;
+c) Orçamento para a aquisição da viatura e indicação do regime de [nome] aplicáveis;
 
 d) Orçamento para a aquisição do material desportivo;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1009/2000. - Concurso n.º 53/99 - assistente de pediatria. - Em cumprimento do n.º 34 da secção VII do Regulamento dos Concursos de Provimento na Categoria de Assistente da Carreira Médica Hospitalar, aprovado pela [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, torna-se pública a lista de classificação final, devidamente homologada por deliberação do conselho de administração de 14 de Junho de 2000, dos candidatos ao concurso de provimento, a que se refere o aviso inserto no Diário da República, 2.ª série, n.º 11, de 14 de Janeiro de 2000:
 
-1.º Dr.ª Maria Dolores de Gouveia Barros - 17 valores.
+1.º Dr.ª [nome] - 17 valores.
 
-2.º Dr.ª Ana Maria Salteiro Marques Casimiro Malta - 16,8 valores.
+2.º Dr.ª [nome] - 16,8 valores.
 
 Nos termos do n.º 35 da secção VII da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, os candidatos dispõem de 10 dias úteis a contar da data da publicação da lista de classificação final para recorrer, com efeito suspensivo, para a Ministra da Saúde, devendo o recurso ser apresentado ao conselho de administração deste Hospital.
 

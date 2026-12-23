@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1160/2001 - AP. - Por deliberações do conselho de administr
 
 De 30 de Março de 2001:
 
-Isabel Maria Ramos Balça, enfermeira, Maria Adelaide Ladeiras Gregório Rodrigues, enfermeira, e Margarida Marília Pessanha Seixas Sobral, enfermeira especialista, a exercerem funções no Centro de Saúde de São João da Pesqueira - autorizada a prática do regime de trabalho de horário acrescido, com início em 1 de Maio de 2001, pelo período de um ano.
+[nome], enfermeira, [nome], enfermeira, e [nome], enfermeira especialista, a exercerem funções no Centro de Saúde de São João da Pesqueira - autorizada a prática do regime de trabalho de horário acrescido, com início em 1 de Maio de 2001, pelo período de um ano.
 
 De 19 de Abril de 2001:
 
-António Carlos Saraiva Esteves de Carvalho, enfermeiro especialista, e Edite da Conceição Lourenço Alves, enfermeira, a exercerem funções no Centro de Saúde de Penedono - autorizada a prorrogação da prática do regime de trabalho de horário acrescido, com início em 4 de Abril de 2001, pelo período de um ano.
+[nome], enfermeiro especialista, e [nome], enfermeira, a exercerem funções no Centro de Saúde de Penedono - autorizada a prorrogação da prática do regime de trabalho de horário acrescido, com início em 4 de Abril de 2001, pelo período de um ano.
 
 29 de Maio de 2001. - O Coordenador, Fernando Alberto Tomás Nascimento Girão.

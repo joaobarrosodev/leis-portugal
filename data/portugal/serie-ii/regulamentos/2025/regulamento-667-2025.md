@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,7 +223,7 @@ d) Data e assinatura do requerente ou de outrem a seu rogo, o qual deve apresent
 
 1 - Os requerimentos devem ser dirigidos à Presidente da União das Freguesias, a quem, salvo disposição legal em contrário, corresponde a competência para decidir todas as pretensões a que se refere o presente Regulamento.
 
-2 - Salvo disposição legal em contrário, os requerimentos/exposições podem ser apresentados em mão, ou enviados por correio, e-mail para a uniao.freguesias.palhaisecoina@gmail.com, no entanto para se dar seguimento à emissão de Atestados ou outros, é necessário que se proceda ao pagamento prévio da Taxa respetiva junto dos serviços (Secretarias) da União das Freguesias de Palhais e Coina.
+2 - Salvo disposição legal em contrário, os requerimentos/exposições podem ser apresentados em mão, ou enviados por correio, e-mail para a [número], no entanto para se dar seguimento à emissão de Atestados ou outros, é necessário que se proceda ao pagamento prévio da Taxa respetiva junto dos serviços (Secretarias) da União das Freguesias de Palhais e Coina.
 
 3 - Sempre que exista modelo aprovado para o efeito, publicado no site institucional da União das Freguesias, os requerimentos devem ser apresentados em conformidade com esse modelo.
 
@@ -695,19 +697,19 @@ Em consagração desse princípio e nesse âmbito, o Regime Geral das Taxas das 
 
 Aprovação no Órgão Executivo em 27/março/2025
 
-Presidente _Naciolinda Miranda Botas Neves Silvestre
+Presidente _[nome]
 
-Secretário _Juvenal Neves Silvestre
+Secretário _[nome]
 
-Tesoureiro _Luís Jorge Arcadinho da Silva
+Tesoureiro _[nome]
 
 Aprovação no Órgão Deliberativo em 10 /abril /2025
 
-Presidente _João Filipe de Assunção Salvado
+Presidente _[nome]
 
-1.ª Secretária _Patrícia Isabel Mendes dos Reis Nunes
+1.ª Secretária _[nome]
 
-2.ª Secretária _Ana Maria Caria Geraldes
+2.ª Secretária _[nome]
 
 10 de abril de 2025. - A Presidente da União das Freguesias de Palhais e Coina, Naciolinda Miranda Botas Neves Silvestre.
 

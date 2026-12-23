@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 355/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 18 de Janeiro de 2000:
 
-Maria Emília Gomes do Amaral, assistente graduada de otorrinolaringologia, da carreira médica hospitalar, do quadro de pessoal deste Hospital - nomeada, precedendo concurso público, chefe de serviço de otorrinolaringologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções a partir da data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
+[nome], assistente graduada de otorrinolaringologia, da carreira médica hospitalar, do quadro de pessoal deste Hospital - nomeada, precedendo concurso público, chefe de serviço de otorrinolaringologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções a partir da data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
 
 25 de Janeiro de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ validation:
 
 Deliberação n.º 852/2000. - Na sequência da sua deliberação de 22 de Julho de 1996, e em alteração da deliberação de 11 de Janeiro de 1996, de delegação de competências nos delegados regionais, publicada no Diário da República, 2.ª série, n.º 69, de 21 de Março de 1996, a comissão executiva do Instituto do Emprego e Formação Profissional, sem prejuízo do direito de avocação e ao abrigo do disposto nos artigos 12.º, alínea e), e 21.º, n.º 3, do Estatuto do IEFP, aprovado pelo decreto-lei n.º 247/85, de 12 de Julho, delibera que as competências delegadas no âmbito das instalações em cada um dos delegados regionais a seguir indicados:
 
-Norte - Dr. Carlos Joaquim de Oliveira Marques Borrego;
+Norte - Dr. [nome];
 
-Centro - Dr. António Manuel Gil Leitão;
+Centro - Dr. [nome];
 
-Alentejo - Dr.ª Maria Gabriela Caixeiro da Silva;
+Alentejo - Dr.ª [nome];
 
-Algarve - Dr. Francisco Rosa Lúcio de Sousa;
+Algarve - Dr. [nome];
 
 passam, no âmbito das respectivas regiões, a ser as seguintes:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assim:
 
 Nos termos do artigo 13.º dos Estatutos da Autoridade Nacional da Aviação Civil, aprovados em anexo ao [Decreto-Lei n.º 40/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2015-66761450), de 16 de março, e dos n.os 2 e 3 do artigo 17.º da [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto, que aprovou a lei-quadro das entidades reguladoras, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar, sob proposta do Ministro do Planeamento e das Infraestruturas, a mestre Tânia Sarmento da Silva Reis Cardoso Simões, por um mandato de seis anos, para o cargo de vogal do conselho de administração da Autoridade Nacional da Aviação Civil, cuja idoneidade, competência técnica, aptidão, experiência profissional e formação para o adequado exercício das respetivas funções são evidenciados na respetiva nota curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Designar, sob proposta do Ministro do Planeamento e das Infraestruturas, a mestre [nome], por um mandato de seis anos, para o cargo de vogal do conselho de administração da Autoridade Nacional da Aviação Civil, cuja idoneidade, competência técnica, aptidão, experiência profissional e formação para o adequado exercício das respetivas funções são evidenciados na respetiva nota curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Determinar que a presente resolução produz efeitos a 1 de outubro de 2016.
 
@@ -116,38 +118,6 @@ Nos termos do artigo 13.º dos Estatutos da Autoridade Nacional da Aviação Civ
 
 ## ANEXO — Nota curricular
 
-1 - Dados Pessoais:
-
-Nome: Tânia Sarmento da Silva Reis Cardoso Simões
-
-Data de Nascimento: 16 de junho de 1972
-
-Naturalidade: Lisboa
-
-2 - Formação Académica:
-
-Licenciatura em Direito da Faculdade de Direito da Universidade de Lisboa;
-
-Mestrado em Direito Europeu da Faculdade de Direito da Universidade de Lisboa;
-
-Pós-graduação em Direito Europeu da Concorrência do King's College, Londres;
-
-Pós-graduação em Direito Europeu e Estudos Económicos do Collège des Hautes Études Européennes Miguel Servet da Universidade Paris I - Panthéon-Sorbonne.
-
-3 - Experiência Profissional:
-
-De abril a setembro de 2016, jurista na Unidade Especial de Avaliação de Políticas Públicas da Autoridade da Concorrência;
-
-De 2009 a 2016, jurista no Departamento de Controlo de Concentrações da Autoridade da Concorrência;
-
-De 1995 a 2012, assistente na Faculdade de Direito de Lisboa;
-
-De 2003 a 2009, jurista no Departamento dos Mercados Regulados e de Auxílios de Estado da Autoridade da Concorrência;
-
-De 2000 a 2002, adjunta do Gabinete do Ministro da Justiça do XIV Governo Constitucional Português;
-
-Em 1997, estágio de assessoria jurídica no âmbito do Núcleo de Sistema Financeiro do Departamento Jurídico do Banco de Portugal;
-
-De 1995 a 1997, estágio de advocacia na Vieira de Almeida & Associados - Sociedade de Advogados.
+[…]
 
 209929519

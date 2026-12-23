@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,12 +152,12 @@ h) Listagem de toda a documentação que acompanha a candidatura.
 
 14 - O júri terá a constituição que a seguir se refere, sendo o presidente substituído nas suas faltas e ou impedimentos pelo primeiro vogal:
 
-Presidente - Professor-coordenador Francisco José Freire Lucas, da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
+Presidente - Professor-coordenador [nome], da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
 
 Vogais:
 
-Professor associado Válter José da Guia Lúcio, da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Professor associado [nome], da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Professora-adjunta Maria Teresa Durães Albuquerque, da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
+Professora-adjunta [nome], da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
 
 30 de Abril de 2004. - O Presidente, Válter Victorino Lemos.

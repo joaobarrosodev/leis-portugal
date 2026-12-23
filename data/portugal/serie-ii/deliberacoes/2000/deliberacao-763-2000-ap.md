@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,52 +90,52 @@ Autorizada a prorrogação, por mais um ano, do regime de horário acrescido, ao
 
 Com efeitos a 8 de Janeiro de 2000:
 
-Alberto Francisco Araújo Silva.
+[nome].
 
-Alzira Teixeira Gomes Almeida.
+[nome].
 
-Ana Cristina Meireles Silva.
+[nome].
 
-Ana Maria Lourenço Alves.
+[nome].
 
-Ana Pires Pereira Costa.
+[nome].
 
-Anabela Ferreira Rente Tomé.
+[nome].
 
-Branca Celeste Gonçalves Teixeira.
+Branca [nome].
 
-Maria Cristina Matos Oliveira Coimbra.
+[nome].
 
-Graça Maria Pires Marta.
+[nome].
 
-Helena Maria Pereira de Jesus.
+[nome].
 
-Luísa Maria Vilhena Pereira Silva Pires.
+[nome].
 
-Maria Angelina Gomes Ferreira Barros Vieira.
+[nome].
 
-Maria Aurora Silva V. M. S. Lemos.
+[nome].
 
-Maria Beatriz Maia Gonçalves.
+[nome].
 
-Maria Belinha Sá Bruno Sousa.
+[nome].
 
-Maria Conceição Ferreira Lopes Rodrigues.
+[nome].
 
-Maria Irene Gomes Santos.
+[nome].
 
-Maria José Silva Ferreira Ribeiro Ferreira.
+[nome].
 
-Maria Madalena Meireles Carneiro Pacheco.
+[nome].
 
-Noémia Maria Oliveira Leite Dias.
+[nome].
 
-Rute Isabel Guimarães Sousa Moreira.
+[nome].
 
 Com efeitos a 14 de Janeiro de 2000:
 
-Eurípedes Veríssimo Direito Leocádio.
+[nome].
 
-Pedro Manuel Lopes.
+[nome].
 
 6 de Abril de 2000. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

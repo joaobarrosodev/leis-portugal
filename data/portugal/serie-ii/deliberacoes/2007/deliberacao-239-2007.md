@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do Conselho Superior do Ministério Público de 26 de Janeiro de 2007 foram autorizadas as renovações das comissões de serviço aos seguintes magistrados:
 
-Licenciado Alberto Mário Coelho Braga Temido, procurador-geral distrital de Coimbra, com efeitos a partir de 23 de Fevereiro de 2007.
+Licenciado [nome], procurador-geral distrital de Coimbra, com efeitos a partir de 23 de Fevereiro de 2007.
 
-Licenciada Maria Cândida Guimarães Pinto de Almeida, directora do Departamento Central de Investigação e Acção Penal, com efeitos a partir de 9 de Março de 2007.
+Licenciada [nome], directora do Departamento Central de Investigação e Acção Penal, com efeitos a partir de 9 de Março de 2007.
 
-Licenciado Carlos Francisco Lopes do Rêgo, procurador-geral-adjunto nos supremos tribunais, com efeitos a partir de 10 de Março de 2007.
+Licenciado [nome], procurador-geral-adjunto nos supremos tribunais, com efeitos a partir de 10 de Março de 2007.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

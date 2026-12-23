@@ -4,7 +4,7 @@ id: pt:dre:206269295:por
 title: Deliberação n.º 89/2023
 short_title: null
 summary: Assunção de encargos plurianuais para o fornecimento de eletricidade para as instalações do ISCTE e da Residência
-  Universitária Professor José Pinto Peixoto
+  Universitária Professor [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 89/2023
 
-O ISCTE - Instituto Universitário de Lisboa, necessita contratar o fornecimento de eletricidade para as Instalações do ISCTE e da Residência Universitária Professor José Pinto Peixoto, para manter a normalidade do funcionamento das escolas, unidades de investigação, serviços gerais e reitoria.
+O ISCTE - Instituto Universitário de Lisboa, necessita contratar o fornecimento de eletricidade para as Instalações do ISCTE e da Residência Universitária Professor [nome], para manter a normalidade do funcionamento das escolas, unidades de investigação, serviços gerais e reitoria.
 
 Considerando que a referida aquisição tem associada uma dotação de 1 219 512,20 (euro) (um milhão duzentos e dezanove mil quinhentos e doze euros e vinte cêntimos), incluído todas as taxas, à exceção do IVA, o qual deverá acrescer, calculado à taxa em vigor;
 

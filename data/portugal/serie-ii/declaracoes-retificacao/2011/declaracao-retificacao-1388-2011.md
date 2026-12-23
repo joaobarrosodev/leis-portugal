@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 1388/2011
 
 Para os devidos efeitos se rectifica que, no edital n.º 820/2011, publicado no Diário da República, 2.ª série, n.º 160, de 22 de Agosto de 2011, relativo à abertura de concurso documental para dois professores associados da área disciplinar de Ciências Biológicas da Faculdade de Farmácia da Universidade do Porto, a p. 34554, no que diz respeito à constituição do júri, onde se lê:
 
-«Professora Doutora Natércia Aurora Almeida Teixeira, Professora Catedrática do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto»
+«Professora [nome], Professora Catedrática do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto»
 
 deve ler-se:
 
-«Prof.ª Doutora Natércia Aurora Almeida Teixeira, professora catedrática da Faculdade de Farmácia da Universidade do Porto»
+«Prof.ª [nome], professora catedrática da Faculdade de Farmácia da Universidade do Porto»
 
 2 de Setembro de 2011. - O Reitor, José C. D. Marques dos Santos.
 

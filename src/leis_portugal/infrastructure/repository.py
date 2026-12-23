@@ -13,7 +13,7 @@ import os
 import threading
 from collections.abc import Callable, Iterator
 from concurrent.futures import ProcessPoolExecutor
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any
 
@@ -22,9 +22,11 @@ from leis_portugal.domain.history import FRAGMENT_BLOCK_BYTES, FRAGMENT_BLOCK_SC
 from leis_portugal.domain.identifiers import parse_celex, slugify
 from leis_portugal.domain.record import SOURCE_GAP_PREFIX, LegalRecord, Relationship, merge_relationships
 from leis_portugal.errors import InvalidRecord, StorageError
+from leis_portugal.infrastructure.clean_summaries import apply_clean_summary, load_clean_summaries
 from leis_portugal.infrastructure.config import load_document_types
 from leis_portugal.infrastructure.manual_texts import ManualText, apply_manual_text, load_manual_texts
 from leis_portugal.infrastructure.markdown import read_markdown_record, read_record_id, render_markdown, write_if_changed
+from leis_portugal.infrastructure.particulares import limpar_registo, repor_cortes
 from leis_portugal.infrastructure.schema import SchemaValidator
 
 
@@ -101,6 +103,9 @@ class SavePolicy:
 DEFAULT_POLICY = SavePolicy()
 
 
+CUTS_KEPT_WARNING = "A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior."
+
+
 def _scan_id(path: str) -> tuple[str | None, str]:
     return read_record_id(path), path
 
@@ -108,13 +113,17 @@ def _scan_id(path: str) -> tuple[str | None, str]:
 class Acervo:
     """O acervo em disco, a partir da raiz do repositório."""
 
-    def __init__(self, root: str | Path, *, types: DocumentTypeRegistry | None = None) -> None:
+    def __init__(self, root: str | Path, *, types: DocumentTypeRegistry | None = None, index: dict[str, Path] | None = None) -> None:
+        """`index` evita ler todos os registos a quem já sabe quais lhe interessam."""
         self.root = Path(root).resolve()
         self.data = self.root / "data"
         self.types = types or load_document_types(self.root)
         self.schema = SchemaValidator(self.root)
-        self._index: dict[str, Path] | None = None
+        self._index = index
         self._manual_texts: dict[str, ManualText] | None = None
+        self._clean_summaries: dict[str, str] | None = None
+        self._first_names: frozenset[str] | None = None
+        self._surnames: frozenset[str] | None = None
         self._lock = threading.Lock()
         self._path_locks: dict[Path, threading.Lock] = {}
         self._path_locks_lock = threading.Lock()
@@ -283,10 +292,54 @@ class Acervo:
             self._manual_texts = load_manual_texts(self.root)
         return self._manual_texts
 
+    def clean_summaries(self) -> dict[str, str]:
+        """Os sumários sem dados de particulares (`reports/sumarios-sem-particulares.jsonl`), lidos uma vez."""
+        if self._clean_summaries is None:
+            self._clean_summaries = load_clean_summaries(self.root)
+        return self._clean_summaries
+
+    def first_names(self) -> frozenset[str]:
+        """Os nomes próprios de `config/nomes-proprios.txt`, em minúsculas, lidos uma vez."""
+        if self._first_names is None:
+            self._first_names = self._name_list("nomes-proprios.txt")
+        return self._first_names
+
+    def surnames(self) -> frozenset[str]:
+        """Os apelidos de `config/apelidos.txt`, em minúsculas, lidos uma vez."""
+        if self._surnames is None:
+            self._surnames = self._name_list("apelidos.txt")
+        return self._surnames
+
+    def _name_list(self, filename: str) -> frozenset[str]:
+        path = self.root / "config" / filename
+        lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+        return frozenset(line.strip().casefold() for line in lines if line.strip() and not line.startswith("#"))
+
+    def cut_private_data(self, record: LegalRecord, body: str, path: Path) -> str:
+        """Tira os dados de particulares que a fonte volta a servir: os cortes já feitos no ficheiro, e os tipos de ato com regra."""
+        if path.exists():
+            existing, existing_body = self.read(path)
+            if record.same_document(existing.id):
+                kept = repor_cortes(body, existing_body)
+                if kept is None:
+                    record.validation.warnings.append(CUTS_KEPT_WARNING)
+                body = existing_body if kept is None else kept
+                if existing.summary and record.summary:
+                    record.summary = repor_cortes(record.summary, existing.summary) or existing.summary
+                if existing.title and record.title:
+                    record.title = repor_cortes(record.title, existing.title) or existing.title
+                if existing.short_title and record.short_title:
+                    record.short_title = repor_cortes(record.short_title, existing.short_title) or existing.short_title
+                labels = [relation.label for relation in existing.relationships or [] if relation.label]
+                record.relationships = [replace(relation, label=_label_as_cut(relation.label, labels)) for relation in record.relationships or []]
+        return limpar_registo(record, body, self.first_names(), self.surnames())[0]
+
     def write(self, record: LegalRecord, body: str, path: Path) -> bool:
         """Valida e grava tal como está (sem juntar com o existente), salvo o texto de um registo da
-        lista de textos manuais, que é sempre o transcrito."""
+        lista de textos manuais, que é sempre o transcrito, e o sumário de um da lista de sumários limpos."""
         body = apply_manual_text(record, body, self.manual_texts())
+        body = apply_clean_summary(record, body, self.clean_summaries())
+        body = self.cut_private_data(record, body, path)
         self.validate(record)
         changed = write_if_changed(path, render_markdown(record.to_dict(), body))
         self.remember(record.id, path)
@@ -326,6 +379,8 @@ class Acervo:
 
         # O texto transcrito do PDF oficial prevalece sobre o que a fonte serve (`reports/textos-manuais.jsonl`).
         body = apply_manual_text(record, body, self.manual_texts())
+        body = apply_clean_summary(record, body, self.clean_summaries())
+        body = self.cut_private_data(record, body, target)
         if policy.enrich:
             policy.enrich(record, body)
         changed = write_if_changed(target, render_markdown(record.to_dict(), body))
@@ -360,6 +415,7 @@ class Acervo:
         """Grava o histórico num só ficheiro ou, se passar de `HISTORY_MAX_BYTES`, num
         índice e em blocos de fragmentos (ver `leis_portugal.domain.history`)."""
         path = self.history_path(record_path)
+        _keep_history_cuts(history, self.read_history(record_path))
         blocks_dir = self.history_blocks_path(record_path)
         fragments = history.get("fragments") or {}
         sizes = fragment_sizes(fragments)
@@ -394,6 +450,24 @@ class Acervo:
                 yield path, json.loads(path.read_text(encoding="utf-8"))
             except (OSError, ValueError):
                 continue
+
+
+def _label_as_cut(label: str | None, existing: list[str]) -> str | None:
+    """O rótulo de uma relação, com os cortes do mesmo rótulo já gravado."""
+    if not label or label in existing:
+        return label
+    return next((kept for old in existing if (kept := repor_cortes(label, old)) not in (None, label)), label)
+
+
+def _keep_history_cuts(history: dict[str, Any], existing: dict[str, Any] | None) -> None:
+    """Tira de cada fragmento o que já se tinha tirado do fragmento gravado com a mesma chave."""
+    saved = (existing or {}).get("fragments") or {}
+    for key, fragment in (history.get("fragments") or {}).items():
+        for name in ("heading", "markdown"):
+            before = saved.get(key, {}).get(name)
+            if before and fragment.get(name):
+                kept = repor_cortes(fragment[name], before)
+                fragment[name] = before if kept is None else kept
 
 
 def _rename_key(data: dict[str, Any], old: str, new: str, value: Any) -> dict[str, Any]:

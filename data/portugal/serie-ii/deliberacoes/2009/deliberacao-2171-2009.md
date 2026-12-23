@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Braga na sua reunião realizada no dia 14/05/2009, deliberou, no âmbito do Plano de Relançamento da Economia Europeia consagrado através do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, considerar o Jardim de Infância da Ponte Pedrinha - Lomar, como uma acção integrada no eixo prioritário da "Modernização do Parque Escolar" e estabelecer a prioridade deste investimento, nos termos do n.º 5 do artigo 1.º do referido diploma, com vista a seguir-se o procedimento por Ajuste Directo, consignado no seu artigo 5.º
 
-Nos termos definidos no artigo 6.º de tal diploma legal deliberou-se em reunião ordinária realizada em 05/03/2009 proceder ao convite das seguintes entidades: BRACOCIL - Construções, Lda.; Cari, Lda.; Cifil, Lda.; Construbracara - Construções, Lda.; Construções R. & F. Oliveira, Lda.; Construções Europa Ar-Lindo, S. A.; Fernando Augusto da Silva, Lda.; Freitas Costa & Filhos, Lda.; Henrique Silva & Filhos, Lda.; J. Prudêncio - Impermeabilizações e Isolamentos, Lda.; Joaquim Macedo de Lima, Lda.; João Fernandes da Silva, S.A e TZERO - Sociedade de Construções, Lda.
+Nos termos definidos no artigo 6.º de tal diploma legal deliberou-se em reunião ordinária realizada em 05/03/2009 proceder ao convite das seguintes entidades: BRACOCIL - Construções, Lda.; Cari, Lda.; Cifil, Lda.; Construbracara - Construções, Lda.; Construções R. & [nome], Lda.; Construções Europa Ar-Lindo, S. A.; [nome], Lda.; [nome] & Filhos, Lda.; [nome] & Filhos, Lda.; [nome] - Impermeabilizações e Isolamentos, Lda.; [nome], Lda.; [nome], S.A e TZERO - Sociedade de Construções, Lda.
 
 15 de Julho de 2009. - O Presidente da Câmara, Francisco Soares Mesquita Machado.
 

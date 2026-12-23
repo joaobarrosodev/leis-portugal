@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 Deliberação n.º 1170/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 27 de Janeiro de 2005, foram autorizadas as renovações dos contratos de trabalho a termo certo, celebrados ao abrigo do n.º 4 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com os profissionais abaixo mencionados e com efeitos às datas indicadas:
 
-Sofia Mafalda Carvalho Elias, técnica profissional de 2.ª classe - 26 de Julho de 2004.
+[nome], técnica profissional de 2.ª classe - 26 de Julho de 2004.
 
-Dinora Cristina Ferreira de Sousa, técnica profissional de 2.ª classe - 6 de Agosto de 2004.
+[nome], técnica profissional de 2.ª classe - 6 de Agosto de 2004.
 
-Mariana Isabel Ramos Oliveira, técnica profissional de 2.ª classe - 6 de Agosto de 2004.
+[nome], técnica profissional de 2.ª classe - 6 de Agosto de 2004.
 
-Marta Salomé Garcia Rodrigues Dias, técnica profissional de 2.ª classe - 6 de Agosto de 2004.
+[nome], técnica profissional de 2.ª classe - 6 de Agosto de 2004.
 
-Maria da Conceição G. Mendes Boga, técnica superior do regime geral - 1 de Agosto de 2004.
+[nome], técnica superior do regime geral - 1 de Agosto de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

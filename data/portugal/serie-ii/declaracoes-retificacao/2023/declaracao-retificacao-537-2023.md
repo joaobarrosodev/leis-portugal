@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Doutor Diogo Gaspar Teixeira de Oliveira e Silva - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure em regime de exclusividade, na categoria de Professor Catedrático.»
+«Doutor [nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure em regime de exclusividade, na categoria de Professor Catedrático.»
 
 deve ler-se:
 
-«Doutor Diogo Gaspar Teixeira de Oliveira e Silva - autorizado o contrato de trabalho em funções públicas por tempo indeterminado em período experimental, em regime de exclusividade, na categoria de Professor Catedrático.»
+«Doutor [nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado em período experimental, em regime de exclusividade, na categoria de Professor Catedrático.»
 
 11 de julho de 2023. - A Vice-Presidente para a Gestão Administrativa, Prof.ª Helena Geirinhas Ramos.
 

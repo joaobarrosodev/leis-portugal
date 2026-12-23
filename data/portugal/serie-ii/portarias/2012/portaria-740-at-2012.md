@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 740-AT/2012
 
-A Anta de Vale de Romeiras 1 integra o património megalítico do concelho de Monforte, inserindo-se globalmente nas características do Megalitismo do Norte Alentejano. O Megalitismo funerário ortostático constitui evidência das primeiras sociedades camponesas em toda a Europa Ocidental, sendo particularmente representativo o conjunto de sepulcros ainda conservados no Alentejo, integráveis genericamente no 4.º e 3.º milénios a.C. A Anta de Vale de Romeiras 1 foi identificada na primeira década do século XX, estando referenciada na obra de Georg e Vera Leisner. Trata-se de um sepulcro megalítico de câmara poligonal e corredor, ainda com mamoa pétrea conservada. Apresenta ainda os sete esteios graníticos da câmara, seis dos quais in situ. Para além destes elementos, observam-se três esteios no lado sul do corredor.
+A Anta de Vale de Romeiras 1 integra o património megalítico do concelho de Monforte, inserindo-se globalmente nas características do [nome]. O Megalitismo funerário ortostático constitui evidência das primeiras sociedades camponesas em toda a Europa Ocidental, sendo particularmente representativo o conjunto de sepulcros ainda conservados no Alentejo, integráveis genericamente no 4.º e 3.º milénios a.C. A Anta de Vale de Romeiras 1 foi identificada na primeira década do século XX, estando referenciada na obra de [nome]. Trata-se de um sepulcro megalítico de câmara poligonal e corredor, ainda com mamoa pétrea conservada. Apresenta ainda os sete esteios graníticos da câmara, seis dos quais in situ. Para além destes elementos, observam-se três esteios no lado sul do corredor.
 
 A classificação da Anta de Vale de Romeiras 1 reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: a importância do bem do ponto de vista da investigação histórica e científica e a concepção arquitectónica, urbanística e paisagística.
 

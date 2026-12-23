@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7365-1921-361558
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7365-1921-361558
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03900/01910192.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ef17c50c9bb0aba2839cfab0d02fe2c0b3b085b5101ce873adfe634838e493ba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:03Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7365
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03900/01910192.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03900/01910192.pdf)
+
+Nos termos do artigo 438.º do Código Administrativo de 1896: hei por bem elevar os vencimentos anuais dos empregados da Ordem Terceira de Nossa Senhora do Carmo, da cidade de Viseu, nas seguintes proporções: 1 Secretário e recebedor de juros—de 100800 a 160800 1 Padre comissário — de 9800 a 18500.
+
+1 Padre sacristão — de 50300 a 100400.
+
+3 Capelães dos domingos e dias santificados (eada um). -de 66400 a 993800.
+
+1 Organista— de 40500 a 60800.
+
+1 Guarda do templo e jardineiro — de 100800 a 150800. 2 Coreiros (cada um) — de 10800 a 20800.
+
+1 Guarda-portão — de 10500 a 20800.
+
+Fica apenas alterado nesta parte o decreto de 8 de Julho de 1912, que aprovou o quadro do pessoal da reforida corporação.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Govêrno da Ropública, 23 de Fevereiro de 1921. — AnróniIO José DE ALMEIDA —José Domingues dos Santos.

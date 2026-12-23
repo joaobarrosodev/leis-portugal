@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 519/2002 - AP. - Por deliberação de 17 de Outubro de 2001 do conselho de administração:
 
-António Manuel Coisinha Gonçalves, enfermeiro do quadro de pessoal deste Centro - autorizada a cessação do horário de quarenta e duas horas, a partir de 1 de Janeiro de 2001.
+[nome], enfermeiro do quadro de pessoal deste Centro - autorizada a cessação do horário de quarenta e duas horas, a partir de 1 de Janeiro de 2001.
 
 20 de Novembro de 2001. - A Chefe de Divisão de Gestão de Efectivos e Formação Profissional, Ana Luísa Figueiras.

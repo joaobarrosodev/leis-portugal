@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15239-1928-646149
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15239-1928-646149
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/06900/05830584.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:39:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b68cc94407fbd021cd1b29eb0a136e5ab7c89f209da568539f997ee82fb25f9f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:39:21Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15239
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06900/05830584.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06900/05830584.pdf)
+
+Convindo uniformizar os horários de diversos serviços a bordo dos navios suxtos no Tejo, e atendendo às conveniências que a prática tem demonstrado ; .
+
+Usando da faculdade que mo confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro da Marinha:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É substituído pelo horário que vai anexo a ôste decreto, e baixa assinado pelo Ministro da Marinha, o horário n.º 5 do regulamento geral para o serviço dos navios da armada, pôsto em execução pelo decreto n.º 2:525, de 20 de Julho de 1916.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinba assim o tenha entendido e faça executar. Paços do Govêrno da República, 24 de Março de 1928. — António Óscar DE FRAgosO CARMONA— Agnelo Portela.
+
+Horário de serviço no Tejo E Alvorada e faxina do macas. . +... .. 6,80 Formatura e arrumação de macas . . . ... 6,45 Rancheiros . . ..ccl cce 6,50 Caf6. cc ccclllrc cc - 6,55 Baldeação ....ccccc cc a 7,10 Instrução. +. ..ccccc cr cvs. 7,15 Lavagem de corpos (depois da baldeação).
+
+Faxina de bataria e limpezas (depois do navio enxuto). . .
+
+Embarque'das praças com licença . .,. .«. 800 Instrução (alto) +... cc ccclc co. 8,15 Vestir aguarda +... cc... e... 8,80 Render a guarda. +... cc cc cc... 9,00 Rancheiros ao pão. . .. cc. cc... 95 Rancheiros . ....ccccccccc... 930 Almôço. . ....ccccccccccc co 940 Vestir a guarnição (em seguida ao almôço).
+
+Embarque dos oficiais interiores . +... ... 10,00 Render o serviço (excepto o oficial). . . . . . 10,80 Embarque dos oficiais. . . . ........ 11,00 Formatura geral. +... .. cc... 115 Visita sanitária +. ccccccc cc 11,20 Revista do material. . . . .. cc. cc. 11,25 Render o serviço (o oficial) . +... 11,80 Instrução, exercícios e serviços gerais, das11,80às . 15,45 Rancheiros +... ..ccccrccc cc. 15,55 Licença dos oficiais e oficiais inferiores . . . . 16,00 Jantar. ...ccccclcc cc cc cc. 16,10 Vestir as licenças +... cc... c cc... 16,40 Revista das praças com licença. . . ..... 16,55 Saída das praças com licença +... ..... 17,00 Formatura e distribuição de macas . . . ... 20,80 Silêncio. ...cccclcc cc. 21,80
+
+Nota a) Aos sábados não há instrução, aproveitando-se o tempo correspondente para as revistas regulamentares e tratamento de uniformes, findo o que o pessoal pode sair com licença.
+
+b) Aos domingos e dias feriados não há igualmente instrução e findas as revistas normais e rendidos osserviços o pessoal pode sair com licença.
+
+c) Do 9 de Abril a 1 de Outubro os serviços até as oito horas são adiantados de uma hora, salvo se a hora legal fôr adiantada da mesma fracção de tempo.
+
+Paços do Govêrno da República, 24 de Março de 1928. — O Ministro da Marinha. Agnelo Portela,
+
+EDDIE
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

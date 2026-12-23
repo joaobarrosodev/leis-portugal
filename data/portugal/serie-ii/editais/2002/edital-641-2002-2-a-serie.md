@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 641/2002 (2.ª série)
 
-Edital n.º 641/2002 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 7 de Março de 2002, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Gestão apresentado pelo licenciado Frederico de Almeida Passadouro:
+Edital n.º 641/2002 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 7 de Março de 2002, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Gestão apresentado pelo licenciado [nome]:
 
-Presidente - Doutor João Luís Correia Duque, professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Presidente - Doutor [nome], professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Jacinto António Setúbal Vidigal da Silva, professor associado da Universidade de Évora.
+Doutor [nome], professor associado da Universidade de Évora.
 
-Doutor José António de Azevedo Pereira, professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 12 de Março de 2002. - O Presidente do Conselho Científico, (Assinatura ilegível.)

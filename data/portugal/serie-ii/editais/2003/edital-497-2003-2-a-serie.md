@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,18 +162,18 @@ g) Curriculum vitae detalhado, datado e assinado, donde constem graus académico
 
 7 - As candidaturas serão apreciadas pelo júri constituído por:
 
-Presidente - Prof. Doutor Alexandre Gomes Cerveira, professor catedrático do Departamento de Ciências Exactas e Tecnológicas.
+Presidente - Prof. [nome], professor catedrático do Departamento de Ciências Exactas e Tecnológicas.
 
 Vogais efectivos:
 
-Prof.ª Doutora Teresa Paula Costa Azinheira Oliveira, professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
+Prof.ª [nome], professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
 
-Mestre Rafael Silva Sasportes, assistente do Departamento de Ciências Exactas e Tecnológicas.
+Mestre [nome], assistente do Departamento de Ciências Exactas e Tecnológicas.
 
 Vogais suplentes:
 
-Prof. Doutor João Jorge Ribeiro Soares Gonçalves de Araújo, professor auxiliar do Departamento de Ciências Exactas e Tecnológicas.
+Prof. [nome], professor auxiliar do Departamento de Ciências Exactas e Tecnológicas.
 
-Prof.ª Doutora Maria João Chaves Marques Cunha Oliveira, professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
+Prof.ª [nome], professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
 
 24 de Março de 2003. - A Reitora, Maria José Ferro Tavares.

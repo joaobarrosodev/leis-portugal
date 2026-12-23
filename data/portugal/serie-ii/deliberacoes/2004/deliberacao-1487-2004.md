@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1487/2004
 
-Deliberação n.º 1487/2004. - Em reunião de 2 de Novembro do conselho de administração do Centro Regional de Oncologia de Lisboa do Instituto Português de Oncologia Francisco Gentil, S. A. foi deliberado autorizar o pedido de licença sem vencimento de longa duração à técnica superior de 2.ª nos serviços farmacêuticos Ana Maria Nunes Soares Leandro, a partir de 15 de Novembro de 2004.
+Deliberação n.º 1487/2004. - Em reunião de 2 de Novembro do conselho de administração do Centro Regional de Oncologia de Lisboa do Instituto Português de Oncologia Francisco Gentil, S. A. foi deliberado autorizar o pedido de licença sem vencimento de longa duração à técnica superior de 2.ª nos serviços farmacêuticos [nome], a partir de 15 de Novembro de 2004.
 
 24 de Novembro de 2004. - O Administrador Executivo, Eduardo Melo.

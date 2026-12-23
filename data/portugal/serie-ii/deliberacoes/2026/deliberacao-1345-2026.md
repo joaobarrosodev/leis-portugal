@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Sistemas de Pensões, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada Maria do Rosário Martins Fernandes, para exercer, em regime de substituição, o cargo de Diretora da Unidade de Sistemas de Pensões.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada [nome], para exercer, em regime de substituição, o cargo de Diretora da Unidade de Sistemas de Pensões.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -117,18 +119,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Maria do Rosário Martins Fernandes, nascida a 14 de dezembro de 1975, em Loriga, Seia, é licenciada em Informática de Gestão pela Universidade Autónoma de Lisboa, desde 1997.
-
-Possui diversas formações, das quais se destacam “Liderança Autêntica”, “Orientação para Resultados” e “Gestão de Âmbito e Calendário em Projetos”. Possui ainda certificação em “Gestão de Projetos - Nível D” e “Oracle Application Developer”.
-
-Percurso profissional:
-
-Desde janeiro de 2018, exerce funções de Chefe de Equipa Multidisciplinar do Sistema de Informação de Pensões, no Instituto de Informática, I. P.
-
-Entre setembro de 2015 e dezembro de 2017, exerceu funções como responsável pelo projeto de Gestão de Relações Internacionais, no Instituto de Informática, I. P.
-
-Entre janeiro de 2001 e agosto de 2015, exerceu funções como consultora sénior na Novabase, tendo participado em diversos projetos para vários organismos da Administração Pública, designadamente o Instituto de Informática, I. P., o Instituto dos Registos e do Notariado, I. P. e a Santa Casa da Misericórdia de Lisboa.
-
-Entre fevereiro de 1998 e dezembro de 2000, exerceu funções de consultora na Edisoft, S. A., tendo participado maioritariamente em projetos para a Marinha de Guerra Portuguesa.
+[…]
 
 320066363

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -254,19 +256,19 @@ O Regulamento entra em vigor após aprovação em reunião da CE e após homolog
 
 Os membros da Comissão de Ética:
 
-Maria Filomena Rabaça Roque Botelho (Universidade de Coimbra) - Presidente;
+[nome] (Universidade de Coimbra) - Presidente;
 
-Rogério Manuel Clemente Rodrigues (Escola Superior de Enfermagem de Coimbra) - Vice-Presidente;
+[nome] (Escola Superior de Enfermagem de Coimbra) - Vice-Presidente;
 
-Ana Margarida Coelho Abrantes (Universidade de Coimbra);
+[nome] (Universidade de Coimbra);
 
-Sofia Raquel Teixeira Nunes (Entidade Reguladora da Saúde no Departamento de Qualidade e Fiscalização);
+[nome] (Entidade Reguladora da Saúde no Departamento de Qualidade e Fiscalização);
 
-Marília Maria Andrade da Conceição e Neves (Escola Superior de Enfermagem de Coimbra);
+[nome] (Escola Superior de Enfermagem de Coimbra);
 
-Carla Liliana Ferreira Barbosa (Advocacia);
+[nome] (Advocacia);
 
-Rui Santos Cruz (Escola Superior de Tecnologia da Saúde de Coimbra)
+[nome] (Escola Superior de Tecnologia da Saúde de Coimbra)
 
 7 de junho de 2021. - A Presidente, Prof.ª Doutora Aida Maria de Oliveira Cruz Mendes.
 

@@ -4,7 +4,7 @@ id: pt:dre:872471628:por
 title: Despacho (extrato) n.º 7975/2024
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de 90 dias,
-  com Daniel Pedro Travessa Guerreiro.
+  com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por meu despacho de 17 de maio de 2024:
 
-Daniel Pedro Travessa Guerreiro - na sequência de procedimento concursal, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de 90 dias, na categoria de Assistente Técnico do mapa de pessoal do Instituto Politécnico de Beja, com a remuneração de 821,83 € (oitocentos e vinte e um euros e oitenta e três cêntimos) correspondente à 1.ª posição remuneratória e ao nível remuneratório 5 da tabela única, com efeitos a 3 de junho de 2024.
+[nome] - na sequência de procedimento concursal, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de 90 dias, na categoria de Assistente Técnico do mapa de pessoal do Instituto Politécnico de Beja, com a remuneração de 821,83 € (oitocentos e vinte e um euros e oitenta e três cêntimos) correspondente à 1.ª posição remuneratória e ao nível remuneratório 5 da tabela única, com efeitos a 3 de junho de 2024.
 
 6 de junho de 2024. - A Presidente do Instituto Politécnico de Beja, Maria de Fátima Nunes de Carvalho.
 

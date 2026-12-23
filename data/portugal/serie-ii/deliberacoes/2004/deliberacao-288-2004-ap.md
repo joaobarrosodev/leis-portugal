@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 288/2004 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 30 de Dezembro de 2003:
 
-Isabel da Conceição Pinela, enfermeira graduada do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - prorrogado o regime de horário acrescido de quarenta e duas horas semanais até final de Janeiro de 2004.
+[nome], enfermeira graduada do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - prorrogado o regime de horário acrescido de quarenta e duas horas semanais até final de Janeiro de 2004.
 
 9 de Janeiro de 2004. - O Vogal do Conselho de Administração, Amândio Antunes.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Portaria n.º 1412/2001 (2.ª série). - Por portaria de 18 de Julho de 2001 do general CEME, foram graduados no posto de alferes, nos termos do artigo 69.º do EMFAR, conjugado com o n.º 23 da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os seguintes militares:
 
-ALF GRAD MED 25450291, Sónia Nogueira Lima da Silva.
+ALF GRAD MED [número], [nome].
 
-ALF GRAD MED 00940093, Isabel Maria Dias Guerreiro.
+ALF GRAD MED [número], [nome].
 
-ALF GRAD MED 34307491, Nuno Bessa Pinto Leite.
+ALF GRAD MED [número], [nome].
 
-ALF GRAD FARM 20776893, Paulo César Esteves dos Santos.
+ALF GRAD FARM [número], [nome].
 
 Contam a graduação no posto de alferes desde 9 de Julho de 2001, data a partir da qual têm direito aos vencimentos de alferes em RC.
 

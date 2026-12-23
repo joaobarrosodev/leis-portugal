@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182135305:por
 title: Portaria n.º 473/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª Marina Raquel de Castro Friaças Paulo
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 473/2022
 
-Louvo a Dr.ª Marina Raquel de Castro Friaças Paulo pela forma extremamente competente, profissional e de elevado sentido de serviço público com que desempenhou as exigentes funções de assessora de comunicação no meu Gabinete, assim como no apoio aos Gabinetes do Secretário de Estado Adjunto e da Defesa Nacional e da Secretária de Estado de Recursos Humanos e Antigos Combatentes.
+Louvo a Dr.ª [nome] pela forma extremamente competente, profissional e de elevado sentido de serviço público com que desempenhou as exigentes funções de assessora de comunicação no meu Gabinete, assim como no apoio aos Gabinetes do Secretário de Estado Adjunto e da Defesa Nacional e da Secretária de Estado de Recursos Humanos e Antigos Combatentes.
 
-Detentora de um empenho e dedicação irrepreensíveis, a Dr.ª Marina de Castro revelou ser uma profissional muito experiente e sempre disponível para aprofundar e diversificar o seu conhecimento, valorizando assim a sua atuação no acompanhamento das matérias mediáticas referentes ao universo da defesa nacional.
+Detentora de um empenho e dedicação irrepreensíveis, a Dr.ª [nome] revelou ser uma profissional muito experiente e sempre disponível para aprofundar e diversificar o seu conhecimento, valorizando assim a sua atuação no acompanhamento das matérias mediáticas referentes ao universo da defesa nacional.
 
 Da sua ação destaca-se a articulação constante e informada com as diversas entidades da defesa e as diferentes áreas governativas, sendo de realçar o diálogo próximo que encetou com as Forças Armadas. As suas qualidades pessoais de ponderação e serenidade, aliadas a uma sólida cultura geral, revelaram-se estratégicas para responder às múltiplas solicitações dos jornalistas, mantendo com estes uma postura correta, imparcial e pedagógica.
 
@@ -96,9 +98,9 @@ Devo, ainda, realçar o seu papel de liderança e proatividade no quadro da divu
 
 Dotada de inexcedíveis qualidades, são de evidenciar o espírito de equipa, o sentido de missão, a lealdade, generosidade e disponibilidade que coloca em todas as suas tarefas, características reconhecidas por todos os que com ela trabalham.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento à Dr.ª Marina Raquel de Castro Friaças Paulo, que, pela sua elevada competência profissional, brio, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento à Dr.ª [nome], que, pela sua elevada competência profissional, brio, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e o n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª Marina Raquel de Castro Friaças Paulo.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e o n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

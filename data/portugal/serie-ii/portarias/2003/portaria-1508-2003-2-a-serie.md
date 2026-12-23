@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1508/2003 (2.ª série)
 
-Portaria n.º 1508/2003 (2.ª série). - Mandam os Chefes do Estado-Maior-General das Forças Armadas, do Estado-Maior da Armada e do Estado-Maior da Força Aérea exonerar, a contar de 24 de Novembro de 2003, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o MAJ TOMET 043604-G, Carlos Alberto Diogo da Costa Paizinho, do cargo SJ-3152 meteorological officer, sendo na mesma data substituído pelo MAJ TOMET 043608-K, António João Ferreira Nunes, no Quartel-General Regional Sul do Atlântico (RHQ-SOUTHLANT).
+Portaria n.º 1508/2003 (2.ª série). - Mandam os Chefes do Estado-Maior-General das Forças Armadas, do Estado-Maior da Armada e do Estado-Maior da Força Aérea exonerar, a contar de 24 de Novembro de 2003, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o MAJ TOMET [número], [nome], do cargo SJ-3152 meteorological officer, sendo na mesma data substituído pelo MAJ TOMET [número], [nome], no Quartel-General Regional Sul do Atlântico (RHQ-SOUTHLANT).
 
 26 de Novembro de 2003. - O Chefe do Estado-Maior-General das Forças Armadas, José Manuel Garcia Mendes Cabeçadas, almirante. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante. - O Chefe do Estado-Maior da Força Aérea Interino, (Assinatura ilegível.)

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,37 +209,37 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 2 - Delegar no presidente do conselho diretivo, Luís Miguel Gaudêncio Simões de Souto Barreiros, com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho diretivo, autorizar as despesas e o pagamento previsto nos n.os1.1 a 1.3 até aos limites de € 249 000,00, € 299 000,00 e € 997 000,00, respetivamente, ao abrigo do n.º 3 do artigo 38.º da LQIP.
 
-3 - Delegar na vice-presidente do conselho diretivo, Ana Luísa Gomes Figueiredo Rodrigues com a faculdade de subdelegar, as competências para:
+3 - Delegar na vice-presidente do conselho diretivo, [nome] com a faculdade de subdelegar, as competências para:
 
 3.1 - Dirigir e acompanhar as atividades desenvolvidas pelo Gabinete de Auditoria (GAU), pelo Departamento de Controlo (DCO), pelo Departamento de Gestão e Controlo Integrado (DGI).
 
 3.2 - Aprovar os apoios financeiros decorrentes de protocolos celebrados com entidades reconhecidas/delegadas, designadamente nos termos do [Decreto-Lei n.º 22/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2013-258684), de 15 de fevereiro, na sua redação atual, para efeitos do disposto no segundo parágrafo do n.º 1 do artigo 9.º do Regulamento (UE) 2021/2116, do Parlamento Europeu e do Conselho, de 2 de dezembro de 2021, na alínea D.1) da parte 1 do Anexo I ao Regulamento Delegado (UE) 2022/127, da Comissão, de 7 de dezembro de 2022, e no n.º 3 do artigo 64.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, e autorizar as respetivas despesas, bem como praticar todos os atos necessários aos indicados fins, até ao limite de € 1 000 000,00 por entidade.
 
-4 - Delegar na vogal do conselho diretivo, Maria Fernanda Dionísio Ricardo Almeida, com a faculdade de subdelegar, as competências para:
+4 - Delegar na vogal do conselho diretivo, [nome], com a faculdade de subdelegar, as competências para:
 
 4.1 - Dirigir e acompanhar as atividades desenvolvidas pelo Departamento de Apoios ao Investimento (DAI), pelo Departamento de Apoios de Mercado (DAM) e pelo Departamento Jurídico (DJU);
 
-4.2 - Aprovar as candidaturas e a respetiva despesa, relativas a apoios financeiros concedidos por fundos da União Europeia e/ou nacionais geridos pelo DAI e DAM, bem como praticar todos os atos necessários aos indicados fins, nos termos das alíneas f) e g) do n.º 2 do artigo 5.º da Lei Orgânica, até ao limite de € 5 000 000,00 por operação;
+4.2 - Aprovar as candidaturas e a respetiva despesa, relativas a apoios financeiros concedidos por fundos da União Europeia e/ou nacionais geridos pelo [nome], bem como praticar todos os atos necessários aos indicados fins, nos termos das alíneas f) e g) do n.º 2 do artigo 5.º da Lei Orgânica, até ao limite de € 5 000 000,00 por operação;
 
-4.3 - Autorizar os pagamentos das ajudas e dos apoios financeiros concedidos por fundos da União Europeia e ou nacionais geridos pelo DAI e DAM, nos termos das alíneas f) e g) do n.º 2 do artigo 5.º da Lei Orgânica, até ao limite de € 5 000 000,00 por operação;
+4.3 - Autorizar os pagamentos das ajudas e dos apoios financeiros concedidos por fundos da União Europeia e ou nacionais geridos pelo [nome], nos termos das alíneas f) e g) do n.º 2 do artigo 5.º da Lei Orgânica, até ao limite de € 5 000 000,00 por operação;
 
 4.4 - Autorizar a liberação, a alteração e a execução de garantias constituídas no âmbito dos processos de pagamento referidos no número anterior, até ao limite de € 500 000,00 por beneficiário;
 
 4.5 - Decidir a aplicação de coimas, admoestações, sanções acessórias ou arquivamentos dos processos de contraordenação, nos termos da alínea h) do n.º 2 do artigo 5.º da Lei Orgânica;
 
-4.6 - Reconhecer a incobrabilidade de créditos geridos pelo DAI e DAM, até ao limite de € 500 000,00 por beneficiário, nos termos dos respetivos regimes legais;
+4.6 - Reconhecer a incobrabilidade de créditos geridos pelo [nome], até ao limite de € 500 000,00 por beneficiário, nos termos dos respetivos regimes legais;
 
-4.7 - Decidir a reposição de valores indevidamente recebidos e dos demais valores associados no âmbito do procedimento de pagamento de subsídios, ajudas, prémios ou outros apoios geridos pelo DAI e DAM e, ainda, praticar os atos de execução necessários à sua cobrança até ao limite de € 500 000,00 por beneficiário;
+4.7 - Decidir a reposição de valores indevidamente recebidos e dos demais valores associados no âmbito do procedimento de pagamento de subsídios, ajudas, prémios ou outros apoios geridos pelo [nome] e, ainda, praticar os atos de execução necessários à sua cobrança até ao limite de € 500 000,00 por beneficiário;
 
-4.8 - Decidir o reembolso dos valores cobrados e/ou recebidos em excesso, ainda não creditados aos respetivos beneficiários, no âmbito do procedimento de reposição de valores indevidamente recebidos dos processos geridos pelo DAI e DAM;
+4.8 - Decidir o reembolso dos valores cobrados e/ou recebidos em excesso, ainda não creditados aos respetivos beneficiários, no âmbito do procedimento de reposição de valores indevidamente recebidos dos processos geridos pelo [nome];
 
-4.9 - Emitir certidões de dívida para cobrança coerciva, até ao montante de € 500 000,00 por processo de recuperação de verbas geridas pelo DAI e DAM, nos termos do disposto do artigo 12.º da Lei Orgânica e da demais legislação aplicável;
+4.9 - Emitir certidões de dívida para cobrança coerciva, até ao montante de € 500 000,00 por processo de recuperação de verbas geridas pelo [nome], nos termos do disposto do artigo 12.º da Lei Orgânica e da demais legislação aplicável;
 
-4.10 - Decidir reduções de apoios, sanções e exclusões de beneficiários, no âmbito dos regimes de apoio geridos pelo DAI e DAM, até ao limite de € 500 000,00 por beneficiário.
+4.10 - Decidir reduções de apoios, sanções e exclusões de beneficiários, no âmbito dos regimes de apoio geridos pelo [nome], até ao limite de € 500 000,00 por beneficiário.
 
 4.11 - Autorizar a prestação de caução, no âmbito de processo judicial e de acordo com o respetivo regime legal, até ao limite de € 100 000,00 por processo.
 
-5 - Delegar no vogal do conselho diretivo, João Mourão Rosa, com a faculdade de subdelegar, as competências para:
+5 - Delegar no vogal do conselho diretivo, [nome], com a faculdade de subdelegar, as competências para:
 
 5.1 - Dirigir e acompanhar as atividades desenvolvidas pelo Departamento Financeiro (DFI), pelo Departamento de Administração e Gestão de Recursos (DGR) e superintender a área de Segurança do Sistema de Informação (CSSI).
 
@@ -259,7 +261,7 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 5.10 - Autorizar, nos termos legais, a prática das diversas modalidades de horário de trabalho.
 
-6 - Subdelegar no vogal do conselho diretivo, João Mourão Rosa, com a faculdade de subdelegar, as competências para:
+6 - Subdelegar no vogal do conselho diretivo, [nome], com a faculdade de subdelegar, as competências para:
 
 6.1 - Autorizar a assunção de compromissos plurianuais, nos termos da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, que aprova as regras aplicáveis à assunção de compromissos e aos pagamentos em atraso das entidades públicas, conjugada com o n.º 2 artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, e no artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, todos na sua redação atual, sem prejuízo da autorização a conferir pelo membro do Governo responsável pela área das finanças;
 
@@ -267,13 +269,13 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 6.3 - Autorizar, nos termos do disposto no n.º 2 do artigo 17.º da [Lei n.º 45-A/2024](https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918), de 31 de dezembro, e nas Leis de Orçamento do Estado que se lhes seguirem, desde que mantenham redação idêntica à deste normativo legal, em situações excecionais, e desde que demonstrada a impossibilidade de satisfação das necessidades por via de recursos próprios, a aquisição de serviços cujo objeto sejam estudos, pareceres, projetos, serviços de consultoria ou outros trabalhos especializados, sem prejuízo das consultas obrigatórias previstas na lei.
 
-7 - Delegar no presidente, na vice-presidente e nos vogais do conselho diretivo, respetivamente, Luís Miguel Gaudêncio Simões de Souto Barreiros, Ana Luísa Gomes Figueiredo Rodrigues, Maria Fernanda Dionísio Ricardo Almeida e João Mourão Rosa, com a faculdade de subdelegar, as competências para individualmente:
+7 - Delegar no presidente, na vice-presidente e nos vogais do conselho diretivo, respetivamente, Luís Miguel Gaudêncio Simões de Souto Barreiros, [nome], [nome], com a faculdade de subdelegar, as competências para individualmente:
 
 7.1 - Autorizar deslocações em serviço de trabalhadores que exercem funções públicas no IFAP, I. P., bem como, todas as correspondentes despesas associadas a essas deslocações, designadamente ajudas de custo, despesas de transporte e despesas de alojamento e refeições, se for o caso, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, na sua redação atual, e do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 26 de julho, na sua redação atual;
 
 7.2 - Autorizar a prestação e o pagamento de trabalho extraordinário, nos termos do n.º 2 do artigo 120.º da LTFP.
 
-8 - Subdelegar no presidente, na vice-presidente e nos vogais do conselho diretivo, respetivamente, Luís Miguel Gaudêncio Simões de Souto Barreiros, Ana Luísa Gomes Figueiredo Rodrigues, Maria Fernanda Dionísio Ricardo Almeida e João Mourão Rosa com a faculdade de subdelegar, as competências para individualmente:
+8 - Subdelegar no presidente, na vice-presidente e nos vogais do conselho diretivo, respetivamente, Luís Miguel Gaudêncio Simões de Souto Barreiros, [nome], [nome] com a faculdade de subdelegar, as competências para individualmente:
 
 8.1 - Autorizar a condução de viaturas do Estado, nos termos do disposto no n.º 3 do artigo
 
@@ -285,9 +287,9 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 8.4 - Autorizar, em casos excecionais de representação, que os encargos com o alojamento e alimentação inerentes a deslocações em território nacional, em serviço público possam ser satisfeitos contra documento comprovativo das despesas efetuadas, não havendo, nesse caso, lugar ao abono de ajudas de custo, nos termos do artigo 33.º do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, na sua redação atual, conjugado com a [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728), de 5 de maio;
 
-9 - Delegar no presidente, na vice-presidente e nos vogais do conselho diretivo, respetivamente, Luís Miguel Gaudêncio Simões de Souto Barreiros, Ana Luísa Gomes Figueiredo Rodrigues, Maria Fernanda Dionísio Ricardo Almeida e João Mourão Rosa, com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho diretivo, movimentar as contas bancárias tituladas pelo IFAP, I. P., na Agência de Gestão da Tesouraria e da Dívida Pública-IGCP, E. P. E., (IGCP, E. P. E.) ou em outras instituições bancárias, para sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar tudo o necessário ao mencionado fim de movimentação dessas contas.
+9 - Delegar no presidente, na vice-presidente e nos vogais do conselho diretivo, respetivamente, Luís Miguel Gaudêncio Simões de Souto Barreiros, [nome], [nome], com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho diretivo, movimentar as contas bancárias tituladas pelo IFAP, I. P., na Agência de Gestão da Tesouraria e da Dívida Pública-IGCP, E. P. E., (IGCP, E. P. E.) ou em outras instituições bancárias, para sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar tudo o necessário ao mencionado fim de movimentação dessas contas.
 
-10 - Delegar na vice-presidente e nos vogais do conselho diretivo, respetivamente, Ana Luísa Gomes Figueiredo Rodrigues, Maria Fernanda Dionísio Ricardo Almeida e João Mourão Rosa, com a faculdade de subdelegar, as competências para, individualmente:
+10 - Delegar na vice-presidente e nos vogais do conselho diretivo, respetivamente, [nome], [nome], com a faculdade de subdelegar, as competências para, individualmente:
 
 10.1 - Autorizar as despesas com a aquisição de bens e serviços, no âmbito do orçamento de funcionamento, de acordo com as suas atribuições e competências e outorgar ou denunciar os contratos de aquisição de bens e serviços, até ao limite de € 100 000,00, nos termos da alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, conjugado com o n.º 3 do artigo 109.º do CCP;
 
@@ -295,17 +297,17 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 10.3 - Autorizar as despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, até ao limite de € 500 000,00, nos termos da alínea b) do n.º 3 do artigo 17.º do mesmo [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), conjugado com o n.º 3 do artigo 109.º do CCP.
 
-11 - Delegar na vice-presidente e nos vogais do conselho diretivo, respetivamente, Ana Luísa Gomes Figueiredo Rodrigues, Maria Fernanda Dionísio Ricardo Almeida e João Mourão Rosa, com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho diretivo, autorizar as despesas previstas nos n.os10.1. a 10.3. até aos limites de € 150 000,00, € 250 000,00 e € 750 000,00, respetivamente, ao abrigo do n.º 3 do artigo 38.º da LQIP.
+11 - Delegar na vice-presidente e nos vogais do conselho diretivo, respetivamente, [nome], [nome], com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho diretivo, autorizar as despesas previstas nos n.os10.1. a 10.3. até aos limites de € 150 000,00, € 250 000,00 e € 750 000,00, respetivamente, ao abrigo do n.º 3 do artigo 38.º da LQIP.
 
 12 - Designar a suplência dos membros do conselho diretivo em caso de ausência, falta ou impedimento, nos termos do artigo 42.º do CPA, nos seguintes termos:
 
-12.1 - A vice-presidente, Ana Luísa Gomes Figueiredo Rodrigues é suplente do presidente, Luís Miguel Gaudêncio Simões de Souto Barreiros;
+12.1 - A vice-presidente, [nome] é suplente do presidente, Luís Miguel Gaudêncio Simões de Souto Barreiros;
 
-12.2 - A vogal, Maria Fernanda Dionísio Ricardo Almeida é suplente da vice-presidente, Ana Luísa Gomes Figueiredo Rodrigues;
+12.2 - A vogal, [nome] é suplente da vice-presidente, [nome];
 
-12.3 - O vogal, João Mourão Rosa é suplente da vogal, Maria Fernanda Dionísio Ricardo Almeida;
+12.3 - O vogal, [nome] é suplente da vogal, [nome];
 
-12.4 - O presidente, Luís Miguel Gaudêncio Simões de Souto Barreiros é suplente do vogal, João Mourão Rosa.
+12.4 - O presidente, Luís Miguel Gaudêncio Simões de Souto Barreiros é suplente do vogal, [nome].
 
 13 - Determinar que a presente deliberação entra em vigor no dia seguinte ao da sua publicação e produz efeitos a 17 de setembro de 2025, ficando ratificados todos os atos praticados no âmbito das competências abrangidas pela presente deliberação, desde aquela data até à sua entrada em vigor.
 

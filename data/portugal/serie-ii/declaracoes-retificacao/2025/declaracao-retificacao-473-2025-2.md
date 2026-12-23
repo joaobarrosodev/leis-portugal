@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicada com inexatidão na 2.ª série do Diário da República, 
 
 Na alínea d), onde se lê:
 
-«Professor Doutor Cristina Mário Ferreira Monte»
+«Professor Doutor [nome]»
 
 deve ler-se:
 
-«Professor Doutor Mário Ferreira Monte»
+«Professor Doutor [nome]»
 
 9 de maio de 2025. - O Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, Jorge Miguel Barroso de Aragão Seia.
 

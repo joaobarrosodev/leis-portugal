@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 573/2024/2
 
-Por ter sido publicado com inexatidão no Despacho n.º 2562/2024, publicado no Diário da República, 2.ª série, n.º 51, de 12 de março de 2024, retifica-se que onde se lê "5368, Assistente Técnica, Francisca Maria Cortinha Martins. Estado-Maior-General das Forças Armadas de 09 de janeiro de 2024." deve ler-se "5368, Técnica de Informática de grau 3, nível 2, Francisca Maria Cortinha Martins. Estado-Maior-General das Forças Armadas de 09 de janeiro de 2024.".
+Por ter sido publicado com inexatidão no Despacho n.º 2562/2024, publicado no Diário da República, 2.ª série, n.º 51, de 12 de março de 2024, retifica-se que onde se lê "5368, Assistente Técnica, [nome]. Estado-Maior-General das Forças Armadas de 09 de janeiro de 2024." deve ler-se "5368, Técnica de Informática de grau 3, nível 2, [nome]. Estado-Maior-General das Forças Armadas de 09 de janeiro de 2024.".
 
 20 de junho de 2024. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

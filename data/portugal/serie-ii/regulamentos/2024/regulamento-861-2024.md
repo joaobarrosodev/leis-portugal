@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O Regulamento de Remunerações dos Cargos do Conselho de Supervisão da Ordem d
 
 Para cumprimento daquele preceito legal e por decisão do Conselho Diretivo Nacional n.º 5 do artigo 125.º do EOE (“A remuneração dos cargos do conselho de supervisão, quando aplicável, é aprovada pela assembleia de representantes, sob proposta do conselho diretivo nacional.”) - tornou-se necessário proceder à elaboração do Regulamento que define as remunerações dos cargos a desempenhar pelos cinco membros com direito de voto do Conselho de Supervisão da Ordem dos Engenheiros.
 
-A presente versão estará patente no portal da Ordem dos Engenheiros para efeito de recolha de comentários no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão estará patente no portal da Ordem dos Engenheiros para efeito de recolha de comentários no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ###### Artigo 1.º — Objeto
 

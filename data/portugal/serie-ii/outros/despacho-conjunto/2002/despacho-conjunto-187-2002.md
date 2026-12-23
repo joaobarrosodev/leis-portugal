@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Despacho conjunto n.º 187/2002. - Considerando o disposto no artigo 1.º do [Decreto-Lei n.º 392/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/392-1999-670992), de 1 de Outubro;
 
-Considerando que Maria Margarida Eusébio Morgado Coutinho Rato, técnica superior principal do quadro de pessoal do Instituto Nacional de Engenharia e Tecnologia Industrial, exerceu ininterruptamente funções de chefia na Administração Pública de Macau, no período compreendido entre 12 de Outubro de 1987 e 3 de Junho de 1996;
+Considerando que [nome], técnica superior principal do quadro de pessoal do Instituto Nacional de Engenharia e Tecnologia Industrial, exerceu ininterruptamente funções de chefia na Administração Pública de Macau, no período compreendido entre 12 de Outubro de 1987 e 3 de Junho de 1996;
 
 Considerando que, nos termos do n.º 1 do artigo 2.º e do n.º 1 do artigo 3.º do citado diploma legal, reúne os requisitos exigidos para o provimento na categoria de assessor e requereu a criação do respectivo lugar;
 

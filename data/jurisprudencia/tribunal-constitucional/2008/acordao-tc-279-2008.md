@@ -93,7 +93,7 @@ Por despacho saneador de 30 de Maio de 2005, foram considerados provados os segu
 
 “Encontram-se provados, nos presentes autos, com relevância para a boa decisão da causa, os seguintes factos:
 
-A) O autor é filho da ré C., tendo nascido a 08.07.1967.
+A) O autor é filho da ré C., tendo nascido a [data].
 
 B) A referida C. foi casada em primeiras núpcias com o réu B. em 16.08.1956, de quem se divorciou em 18.05. 1984.
 

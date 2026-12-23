@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 390/2001 (2.ª série)
 
-Portaria n.º 390/2001 (2.ª série). - Louvo o major-general do Exército José Luís Pinto Ramalho pela forma notável e muito competente como desempenhou as funções de chefe do meu Gabinete.
+Portaria n.º 390/2001 (2.ª série). - Louvo o major-general do Exército [nome] pela forma notável e muito competente como desempenhou as funções de chefe do meu Gabinete.
 
 Militar dotado de forte e vincada personalidade, possuidor de grande experiência profissional, em especial na área de assessoria aos mais elevados níveis de decisão, demonstrou no desempenho das funções de chefe do meu Gabinete as suas já reconhecidas qualidades pessoais, espírito de missão e de bem servir, excepcional mérito militar e extraordinário bom senso.
 
@@ -104,10 +106,10 @@ Por fim, a sua administração em matéria de infra-estruturas e condições de 
 
 No seu relacionamento com os membros do Governo e com os elementos do Gabinete cultivou o melhor espírito de cooperação, a atitude de cordialidade e o permanente exercício de afabilidade e bom trato, dentro da firmeza de posições e carácter de exigência que, mesmo a título pessoal, lhe são reconhecidas.
 
-Por tudo isso, considero justo realçar publicamente os serviços prestados pelo major-general Pinto Ramalho como chefe do meu Gabinete, classificando também os serviços por si prestados como extraordinários, relevantes e distintíssimos, que dão honra e lustre às Forças Armadas, à defesa nacional e ao País.
+Por tudo isso, considero justo realçar publicamente os serviços prestados pelo major-general [nome] como chefe do meu Gabinete, classificando também os serviços por si prestados como extraordinários, relevantes e distintíssimos, que dão honra e lustre às Forças Armadas, à defesa nacional e ao País.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos do artigo 22.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o major-general José Luís Pinto Ramalho.
+Manda o Ministro da Defesa Nacional, nos termos do artigo 22.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o major-general [nome].
 
 14 de Fevereiro de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

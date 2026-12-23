@@ -4,7 +4,7 @@ id: pt:dre:852762936:por
 title: Portaria n.º 262/2024
 short_title: null
 summary: Autoriza o Centro Hospitalar Universitário de Lisboa Central, E. P. E., a assumir um encargo plurianual referente
-  à aquisição de Cateteres Balão C Droga Angioplastia Periférica
+  à aquisição de [nome] C Droga Angioplastia Periférica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,13 +120,13 @@ validation:
 
 # Portaria n.º 262/2024
 
-O Centro Hospitalar Universitário de Lisboa Central, E. P. E., necessita de proceder à aquisição de Cateteres Balão C Droga Angioplastia Periférica, celebrando para o efeito o respetivo contrato pelo período de 12 (doze) meses, com execução em ano económico distinto do início do procedimento, pelo que se torna necessária autorização para assunção de compromisso plurianual.
+O Centro Hospitalar Universitário de Lisboa Central, E. P. E., necessita de proceder à aquisição de [nome] C Droga Angioplastia Periférica, celebrando para o efeito o respetivo contrato pelo período de 12 (doze) meses, com execução em ano económico distinto do início do procedimento, pelo que se torna necessária autorização para assunção de compromisso plurianual.
 
 Assim:
 
 Manda o Governo, pela Secretária de Estado do Orçamento e pelo Secretário de Estado da Saúde, ao abrigo do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, alterado e republicado pelo [Decreto-Lei n.º 99/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), de 2 de junho, o seguinte:
 
-1 - Fica o Centro Hospitalar Universitário de Lisboa Central, E. P. E., autorizado a assumir um encargo plurianual até ao montante de 103 670,00 EUR (cento e três mil e seiscentos e setenta euros), a que acresce IVA à taxa legal em vigor, referente à aquisição de Cateteres Balão C Droga Angioplastia Periférica.
+1 - Fica o Centro Hospitalar Universitário de Lisboa Central, E. P. E., autorizado a assumir um encargo plurianual até ao montante de 103 670,00 EUR (cento e três mil e seiscentos e setenta euros), a que acresce IVA à taxa legal em vigor, referente à aquisição de [nome] C Droga Angioplastia Periférica.
 
 2 - O encargo resultante do contrato não excederá, no ano económico de 2024, a importância de 103 670,00 EUR, a que acresce IVA à taxa legal em vigor.
 

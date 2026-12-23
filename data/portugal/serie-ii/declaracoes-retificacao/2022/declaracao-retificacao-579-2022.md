@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 «Vogais suplentes:
 
-António Augusto Martins da Rocha Oliveira Aguiar, Professor Coordenador da Escola de Música e Artes do Espetáculo do Instituto Politécnico do Porto.»
+[nome], Professor Coordenador da Escola de Música e Artes do Espetáculo do Instituto Politécnico do Porto.»
 
 deve ler-se:
 
 «Vogais suplentes:
 
-António Augusto Martins da Rocha Oliveira Aguiar, professor coordenador da Escola de Música e Artes do Espetáculo do Instituto Politécnico do Porto;
+[nome], professor coordenador da Escola de Música e Artes do Espetáculo do Instituto Politécnico do Porto;
 
-João Manuel Neves Vaz, professor coordenador da Escola Superior de Música do Instituto Politécnico de Lisboa.»
+[nome], professor coordenador da Escola Superior de Música do Instituto Politécnico de Lisboa.»
 
 21 de junho de 2022. - O Vice-Presidente, Prof. Doutor António José da Cruz Belo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1659/2004 - AP. - Por deliberação do conselho de administração de 15 de Julho de 2004:
 
-Maria José Capelão Rodrigues Oliveira, chefe de serviços gerais do quadro de pessoal deste Hospital - autorizada a passagem à situação de licença sem vencimento pelo prazo de 90 dias, com efeitos a 3 de Agosto de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de serviços gerais do quadro de pessoal deste Hospital - autorizada a passagem à situação de licença sem vencimento pelo prazo de 90 dias, com efeitos a 3 de Agosto de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Julho de 2004. - O Vogal Executivo, Nuno Valença Ferreira.

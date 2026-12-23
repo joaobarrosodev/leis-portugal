@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 927/2006
 
-Por deliberação do conselho de administração de 12 de Abril de 2006, António Albino Paulo, Carla Sofia Soares Loureiro e Zélia Cristina Moura Fernandes, enfermeiros graduados, e Paula Cristina Moura Ferraz, enfermeira, foram autorizados a acumular funções privadas.
+Por deliberação do conselho de administração de 12 de Abril de 2006, [nome], [nome], enfermeiros graduados, e [nome], enfermeira, foram autorizados a acumular funções privadas.
 
 31 de Maio de 2006. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

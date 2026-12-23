@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28962-1938-353303
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28962-1938-353303
+  content_url: https://files.diariodarepublica.pt/1s/1938/08/20000/12591260.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:06:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 14ed122610f3df0075371b5985e04b50cfc3c00d550c0995ed6222593bdd0040
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:06:38Z'
+  checked_at: '2026-12-23T14:48:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28962
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/20000/12591260.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/20000/12591260.pdf)
+
+Por decreto n.º 25:026, de 9 de Fevereiro de 1935, foi aprovado o plaúo geral das estradas municipais publicado em diversos suplementos ao Diário do Govêrno, 2.º série, de 1933, e de entre estes o publicado no suplemento ao Diário do Govêrno n.º 177, 2.º série, de 2 de Agosto dêste mesmo ano, onde no n.º 9 de ordem se descreve a estrada designada Borda de Agua das Ribeiras às Quatro Águas, com a extensão de 1:948 metros, de entre as do concelho de Tavira.
+
+. Reconhecendo-se no entanto vantagem em que a mesma estrada passe para o domínio da Junta Autónoma dos Portos de Sotavento do Algarve, segundo proposta da Câmara Municipal de Tavira e acôrdo daquela Junta;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte :
+
+Artigo único. Passa para o domínio da Junta Autónoma dos Portos de Sotavento do Algarve a estrada designada Borda de Água das Ribeiras às Quatro Águas, na extensão de 1:948 metros, descrita sob o n.º 9 de ordem, de entre as do concelho de Tavira, no mapa publicado no suplemento ao' Diário do Govêrno, 2.º série, de 2 de Agosto de 1933, aprovado pelo decreto n.º 25:026, de 9 de Fevereiro de 1935.
+
+§ único. A Junta Autónoma dos Portos de Sotavento do Algarve dará execução ao projecto aprovado, datado de 25 de Junho de 1937, organizado pela Direcção Hidráulica do Guadiana, para alargamento e pavimentação da mesma estrada, aprovado por portaria de 25 de Julho de 1938, sendo as expropriações a fazer, constantes do mesmo projecto, dê conta da Câmara Municipal de Tavira, que entregará à Junta os terrenos necessários à execução do mesmo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Agosto de 1938. — Axróxio DE OLiveIRA SALAZAR — Mário Pais de Sousa — Manuel Ontins de Bettencourt — Duarte Pacheco.

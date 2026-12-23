@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Retifica a [Deliberação (extrato) n.º 502/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/502-2023-212905222), publicada no Diário da República, 2.ª série, n.º 91, de 11 de maio de 2023
 
-Ao abrigo do disposto nos n.os 2 e 3 do artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, declara-se que a [Deliberação (extrato) n.º 502/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/502-2023-212905222), publicada no Diário da República, 2.ª série, n.º 91, de 11 de maio de 203, que nomeia o técnico superior especialista Daniel Monteiro Guimarães, saiu com a seguinte inexatidão, que assim se retifica.
+Ao abrigo do disposto nos n.os 2 e 3 do artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, declara-se que a [Deliberação (extrato) n.º 502/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/502-2023-212905222), publicada no Diário da República, 2.ª série, n.º 91, de 11 de maio de 203, que nomeia o técnico superior especialista [nome], saiu com a seguinte inexatidão, que assim se retifica.
 
 Onde se lê «Coordenador da área de Saúde Ambiental do Departamento de Saúde Pública - Serviços Centrais da ARSLVT, I. P.» deve ler-se «Coordenador dos Técnicos Superiores de Diagnóstico e Terapêutica, área de Saúde Ambiental, do Departamento de Saúde Pública da ARSLVT, I. P.».
 

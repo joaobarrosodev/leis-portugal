@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Quadro de Oficiais TOCART
 
 ALF GRAD TEN, os:
 
-TEN TMMT 131346 A Rogério Filipe Rodrigues Furtado BA11
+TEN TMMT [número] A [nome] BA11
 
-TEN TPAA 132066 B Marta Cristina Valente Ribeiro Coimbra BA4
+TEN TPAA [número] B [nome] BA4
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2010.
 

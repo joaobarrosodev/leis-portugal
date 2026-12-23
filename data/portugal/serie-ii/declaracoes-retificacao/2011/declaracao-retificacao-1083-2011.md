@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Nos termos do n.º 2 do artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 28 de Julho, e alterado pelo [Despacho Normativo n.º 13/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2009-1142925), de 19 de Março, declara-se que o aviso n.º 11693/2011, de 13 de Maio, publicado no Diário da República, 2.ª série, n.º 103, de 27 de Maio de 2011, saiu com a seguinte inexactidão, que, mediante declaração da entidade emitente, assim se rectifica:
 
-Na alínea b) do n.º 6, onde se lê «Nas faltas e impedimentos do chefe de departamento de Operações, António Jesus Bastos Estima, serei substituído pelo chefe de departamento de Licenciamento de Pessoal e Formação, Alberto Fernando.» deve ler-se «Nas faltas e impedimentos do chefe de departamento de Operações, António Jesus Bastos Estima, serei substituído pelo chefe de departamento de Licenciamento de Pessoal e Formação, Alberto Fernando, e pelo chefe de departamento de Controlo da Navegabilidade, Victor Manuel Rodrigues Rosa, nas faltas e impedimentos daqueles.».
+Na alínea b) do n.º 6, onde se lê «Nas faltas e impedimentos do chefe de departamento de Operações, [nome], serei substituído pelo chefe de departamento de Licenciamento de Pessoal e Formação, [nome].» deve ler-se «Nas faltas e impedimentos do chefe de departamento de Operações, [nome], serei substituído pelo chefe de departamento de Licenciamento de Pessoal e Formação, [nome], e pelo chefe de departamento de Controlo da Navegabilidade, [nome], nas faltas e impedimentos daqueles.».
 
 13 de Maio de 2011. - O Director de Segurança Operacional, José Silvério Medeiros da Rocha e Cunha.
 

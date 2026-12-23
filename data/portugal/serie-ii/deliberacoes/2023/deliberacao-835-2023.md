@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ c) À prossecução das competências que estão cometidas ao Gabinete de Planea
 
 d) À realização de despesa até ao limite de cinco mil euros.
 
-3 - Na Vogal do Conselho Diretivo, Paula Pedro Loureiro, as competências que são legalmente atribuídas relativamente:
+3 - Na Vogal do Conselho Diretivo, [nome], as competências que são legalmente atribuídas relativamente:
 
 a) À prossecução das competências que estão cometidas à Direção de Serviços de Planeamento e Gestão e que se encontram definidas n.º 1, 2, 3, 4, e 6 do artigo 5.º do anexo à Portaria n.º 194/2012, de 20 de junho, alterada pela Portaria n.º 215/2018, de 19 de julho;
 
@@ -126,7 +128,7 @@ b) À realização de despesa até ao limite de cinco mil euros, exceto nos proc
 
 c) À autorização de todos os pedidos de pagamento e alterações orçamentais.
 
-4 - No Vogal do Conselho Diretivo, Joaquim José de Sousa Coelho Ramos, as competências que são legalmente atribuídas relativamente
+4 - No Vogal do Conselho Diretivo, [nome], as competências que são legalmente atribuídas relativamente
 
 a) À prossecução das competências que estão cometidas à Direção de Serviços da Língua e que se encontram definidas no artigo 2.º-C e D do anexo da Portaria n.º 194/2012, de 20 de junho, alterada pela Portaria n.º 215/2018, de 19 de julho;
 
@@ -136,7 +138,7 @@ c) À prossecução das competências que estão cometidas ao Gabinete de Planea
 
 d) À realização de despesa até ao limite de cinco mil euros.
 
-5 - O Conselho Diretivo permite ao Presidente do Conselho Diretivo do Camões I. P. a subdelegação de poderes, nos termos do artigo 46.ª e seguintes do CPA.
+5 - O Conselho Diretivo permite ao Presidente do Conselho Diretivo do [nome] a subdelegação de poderes, nos termos do artigo 46.ª e seguintes do CPA.
 
 6 - A presente delegação não preclude os poderes de avocação e revogação conferidos por lei ao Conselho Diretivo do Camões, I. P..
 

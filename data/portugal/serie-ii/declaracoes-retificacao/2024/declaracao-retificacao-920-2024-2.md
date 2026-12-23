@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Celebração de contrato por tempo indeterminado e início do período experimental
 
-Por ter sido publicado com inexatidão o [Aviso n.º 15566/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/15566-2024-873448217), no Diário da República, 2.ª série, n.º 143, de 25 de julho de 2024, retifica-se o mesmo, pelo que onde se lê "torno público que será celebrado o contrato de trabalho em funções públicas por tempo indeterminado, sujeito a período experimental, com o trabalhador Nuno Miguel Contente Fernandes, com efeitos a 01/07/2024" deve ler-se "torno público que será celebrado o contrato de trabalho em funções públicas por tempo indeterminado, sujeito a período experimental, com o trabalhador Nuno Miguel Contente Fernandes, com efeitos a 19/07/2024".
+Por ter sido publicado com inexatidão o [Aviso n.º 15566/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/15566-2024-873448217), no Diário da República, 2.ª série, n.º 143, de 25 de julho de 2024, retifica-se o mesmo, pelo que onde se lê "torno público que será celebrado o contrato de trabalho em funções públicas por tempo indeterminado, sujeito a período experimental, com o trabalhador [nome], com efeitos a 01/07/2024" deve ler-se "torno público que será celebrado o contrato de trabalho em funções públicas por tempo indeterminado, sujeito a período experimental, com o trabalhador [nome], com efeitos a 19/07/2024".
 
 26 de agosto de 2024. - O Presidente, Luís Pedro Alves Caetano Newton Parreira.
 

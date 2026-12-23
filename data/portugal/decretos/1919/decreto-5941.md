@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5941-1919-367652
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5941-1919-367652
+  content_url: https://files.diariodarepublica.pt/1s/1919/07/13100/17361736.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:33:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d6f29de02e7ec6674ae5729b62e1c6d424b22c157a21152520cafb1835f4c02
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:33:30Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5941
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/13100/17361736.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/13100/17361736.pdf)
+
+Atendendo a reclamações que foram presentes ao Go-. vêrno e usando da autorização concedida pela lei n.º 373, de 2 de Setembro de 1915: . .
+
+Hei por bom, sob proposta dos Ministros das Finanças e dos Abastecimentos, decretar o seguinte:
+
+Artigo 1.º E estabelocida uma sobretaxa de 830 por quilograma aos direitos das mercadorias compreendidas nos artigos 111, 112 o 113 da pauta de importação. .
+
+Art. 2.º..A oxportação de minério de estanho fica-su-. jeita a uma sobretaxa do 420 por quilograma. -
+
+Os Ministros das Finanças e dos Abastucimentos assim o-tenham entendido e façam executar. Paços do Govôrno da República, 23 de Junho do 1919. Jão Do CanTO E Castro SiLVA AxTUNES — Amilcar da silva Ramada, Curto — Luís de Brito. Guimardes.
+
+SPSIPIS IPA SPP

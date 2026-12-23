@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 956/2000 - AP. - Por deliberação do conselho de administração de 6 de Março de 2000 e ratificação do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 16 de Maio de 2000:
 
-Celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único igual período, com início em 8 de Março de 2000, com Paula Cristina Fael Oliveira Valério, para exercer as funções correspondentes à categoria de auxiliar de acção médica da carreira de pessoal dos serviços gerais.
+Celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único igual período, com início em 8 de Março de 2000, com [nome], para exercer as funções correspondentes à categoria de auxiliar de acção médica da carreira de pessoal dos serviços gerais.
 
 26 de Maio de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

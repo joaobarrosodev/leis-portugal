@@ -126,7 +126,7 @@ Presidência do Conselho de Ministros, 5 de julho de 2018. - Pelo Primeiro-Minis
 
 ## ANEXO — Notas curriculares
 
-Helena Isabel Duarte e Pinho, nasceu a 12 de julho de 1962, em Sever do Vouga.
+Helena Isabel Duarte e Pinho, nasceu a [data], em Sever do Vouga.
 
 Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Coimbra em 1986. Internato Complementar de Cirurgia Geral no Hospital S. Teotónio de Viseu (1987-1994). Assistente Hospitalar no Hospital Cândido de Figueiredo de Tondela (HCFT) (1995-1996) e Hospital S. Teotónio de Viseu (HSTV) (1996-2004). Assistente Hospitalar Graduado a 12/03/2004. Grau de Consultor a 30/12/2005. Membro fundador da Equipa de Cirurgia Hepato-Bilio-Pancreática do S. de Cirurgia 1 do Centro Hospitalar Tondela-Viseu (CHTV) (2010-214). Grau de Assistente Graduado Sénior a 14/06/2016.
 
@@ -136,7 +136,7 @@ Membro da Comissão de Ética no HCFT (1995-1996); Membro da Comissão de Qualid
 
 Formação técnica avançada em Cirurgia geral, incluindo cirurgia laparoscópica e cirurgia Hepato-Bilio-Pancreátia. Frequentou programa de Alta Direção para Dirigentes de Saúde (PADIS), em Coimbra, da AESE (2014). Pós-Graduação em Gestão e Administração de Serviços de Saúde, em Viseu, Escola Superior de Saúde de Viseu (2015-2016). Curso de Codificação ICD9 (2014) e ICD10 (2018). Participou como palestrante em diversas reuniões científicas, com vários artigos publicados em revistas da especialidade.
 
-Nuno Miguel Domingues Duarte, nasceu a 27 de agosto de 1969.
+Nuno Miguel Domingues Duarte, nasceu a [data].
 
 Habilitações Académicas e Profissionais:
 

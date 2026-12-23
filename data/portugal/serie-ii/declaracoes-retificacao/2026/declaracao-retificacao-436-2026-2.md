@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ Por ter saído com inexatidão o [Aviso n.º 11473/2026/2](https://diariodarepub
 
 No 4.º parágrafo, é eliminada a seguinte frase: «O posicionamento remuneratório será efetuado nos termos do artigo 38.º da LTFP.»
 
-20 de maio de 2026. - O Diretor do Agrupamento de Escolas Maria do Carmo Serrote, Rui Pereira.
+20 de maio de 2026. - O Diretor do Agrupamento de Escolas [nome], Rui Pereira.
 
 320002311

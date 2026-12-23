@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4404-1918-172117
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4404-1918-172117
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/13000/09010901.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b483d0af9fdffb6becee7777ce45823e953bfb31dd40cda65afcefc9aa008ebd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:26Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4404
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13000/09010901.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13000/09010901.pdf)
+
+Considerando que 2os magistrados judiciais foram aumentados os seus vencimentos pelo decreto n.º 3:968. de 22 de Março último, sendo justo e equitativo que êsse aumento se torne extensivo aos auditores dos Tribunais Militares Teérritoriais e do Tribunal de Marinha ;
+
+Considerando que os vencimentos do juiz relator do Supremo “l'ribunal Militar e do seu adjunto já sofreram êsse aumento por, nos termos do artigo 87.º do Código do Processo Criminal Militar, serem os seus vencimentos iguais respectivamente aos que competirem aos juizes do Supremo Tribunal de Justiça e aos juízes da Relação de Lisboa;
+
+Considerando que os auditores dos referidos tribunais militares exercem funções de instrução e julgamento dos processos, como acontece com os juízes de investigação criminal de Lisboa e do Pórto:
+
+Em nome da Nação, o Governo da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte: '
+
+Artigo 1.º O artigo 5t.º do Código do Processo Criminal Militar passa a ter a seguinte redacção:
+
+«Artigo 54.º Os auditores que servirem nos Tribunais Militares Territoriais e no de Marinha vencerão o ordenado anual de 1.800$».
+
+Art. 2.º Estes vencimentos serão abonados desde 1 de Abril do corrente ano, nos termos do artigo 81.º do de-. creto n.º 3:968, de 22 de Março do mesmo ano.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir c guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 4 de Junho de 1918. — Sipóxio Pais —.João Tamagnini de Sousa Barbosa--Alberto Osório de Castro- - Amilcar “Castro de Abreu e Mota — José Carlos da Maia — Joaquim do Espirito Santo Lima — .Joaquim Mendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhiies — Ilenrique Forbes de Bessa — Eduardo Fernandes de Oliveira: — Antônio Maria de Azevedo Machado Santos.

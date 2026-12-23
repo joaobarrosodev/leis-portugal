@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40735-1956-232321
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40735-1956-232321
+  content_url: https://files.diariodarepublica.pt/1s/1956/08/17800/13111312.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:43:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5b0ea58bacb0dd38fd4c0d3c607ad9224bf7eab8c1203386e950ae9420ef03bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:43:06Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40735
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/08/17800/13111312.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/08/17800/13111312.pdf)
+
+Pelo Decreto n.º 40387, de 19 de Novembro de 1955, foram fixados os quantitativos de diversas verbas atribuídas à Junta das Missões Geográficas e de Investigações do Ultramar nos orçamentos das províncias ultramarinas para o corrente ano.
+
+Reconhece-se a necessidade de transferir de umas para outras das referidas verbas algumas importâncias.
+
+Nestes termos, e tendo em conta a urgência que há em satisfazer o que foi proposto por aquele organismo :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do & 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º Fica o Governo da Guiné autorizado a reforçar com a quantia de 260.000$ a verba do capítulo 12.º, artigo 287.º, n.º 3), alínea a), 1.º, da tabela de despesa extraordinária do orçamento geral em vigor, por transferência de igual quantia da dos mesmos capitulo, artigo e número, alínea a), 2.º, da mesma tabela de despesa.
+
+Art. 2.º Fica o Governo-Geral de Angola autorizado a reforçar com a quantia de 1:000.000$ a verba do capítulo 10.º, artigo 1230.º, n.º 7), alínea 5), 1), e com 750.000$ a dos mesmos capítulo, artigo e número, alínea 6), 3), da tabela de despesa ordinária do orçamento geral em vigor, por transferência de iguais quan-“ tias da dos mesmos capítulo, artigo e número, alínea b), 4), da mesma tabela de despesa,
+
+Art. 3.º Fica o Governo-Geral de Moçambique autorizado a reforçar com a quantia de 900.000$ a verba do capítulo 10.º, artigo 1444.º, n.º 8), alínea b), da tabela de despesa ordinária do orçamento geral em vigor, por transferôncia de igual quantia da dos mesmos capítulo, artigo e número, alínea c), da mesma tabela de despesa.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Agosto de 1956. — AnrÓNIO DE OLIVEIRA SALAZAR,
+
+Para ser publicado no Boletim Oficial da Guiné,
+
+Angola e Moçambique. — Oliveira Salazar.

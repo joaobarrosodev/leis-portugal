@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 318/2006 - AP. - Por deliberação do conselho de administração de 3 de Fevereiro de 2006:
 
-Alice Maria Pinto Ribeiro e Sónia Maria Mangericão Leite Gonçalves, assistentes principais de saúde, ramo de psicologia clínica - nomeadas definitivamente, precedendo concurso, assessoras, ramo de psicologia clínica.
+[nome], assistentes principais de saúde, ramo de psicologia clínica - nomeadas definitivamente, precedendo concurso, assessoras, ramo de psicologia clínica.
 
-Ana Maria Loureiro de Sousa Lopez Gonzaga, técnica de diagnóstico e terapêutica principal, área de terapia ocupacional - nomeada definitivamente, precedendo concurso, técnica de diagnóstico e terapêutica especialista, área de terapia ocupacional.
+[nome], técnica de diagnóstico e terapêutica principal, área de terapia ocupacional - nomeada definitivamente, precedendo concurso, técnica de diagnóstico e terapêutica especialista, área de terapia ocupacional.
 
-Patrícia Maria Ferreira Amaral, técnica de diagnóstico e terapêutica de 1.ª classe, área de terapia ocupacional - nomeada definitivamente, precedendo concurso, técnica de diagnóstico e terapêutica principal, área de terapia ocupacional.
+[nome], técnica de diagnóstico e terapêutica de 1.ª classe, área de terapia ocupacional - nomeada definitivamente, precedendo concurso, técnica de diagnóstico e terapêutica principal, área de terapia ocupacional.
 
-Serafim Emanuel Bento da Silva, técnico profissional especialista, desenhador - nomeado definitivamente, precedendo concurso, técnico profissional especialista principal, desenhador. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico profissional especialista, desenhador - nomeado definitivamente, precedendo concurso, técnico profissional especialista principal, desenhador. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Fevereiro de 2006. - O Vogal Executivo, Nuno Valença Ferreira.

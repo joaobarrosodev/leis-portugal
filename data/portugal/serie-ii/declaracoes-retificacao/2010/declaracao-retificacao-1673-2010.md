@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Por ter saído com inexactidão o aviso n.º 16 055/2010, publicado no Diário d
 
 Assim, onde se lê «ocupação de um posto de trabalho na carreira de assistente operacional (apoio administrativo no pavilhão desportivo)» deve ler-se «ocupação de um posto de trabalho na carreira de assistente operacional (apoio administrativo na recepção das piscinas municipais)».
 
-11 de Agosto de 2010. - No impedimento legal do Presidente da Câmara, o Vice-Presidente da Câmara, João José Pescador de Matos Fanha Vieira.
+11 de Agosto de 2010. - No impedimento legal do Presidente da Câmara, o Vice-Presidente da Câmara, [nome].
 
 303591251

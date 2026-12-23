@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ A Câmara tomou conhecimento e considerando a informação do Gabinete de Planea
 
 2 - Proceder à publicação da presente decisão na 2.ª série do Diário da República, em dois jornais nacionais, um local e por edital, em cumprimento do disposto no n.º 2 do artigo 48.º, n.º 2 do artigo 77.º, alínea b) do n.º 3 do artigo 148.º e n.º 2 do artigo 149.º do citado RJIGT;
 
-3 - Solicitar à CCDR-LVT o acompanhamento do processo, nos termos do disposto no n.º 7 do artigo 75.º do RJIGT e indicar como interlocutor da Câmara Municipal a arquitecta Sónia Lopes, que assegurará a articulação com aquela entidade;
+3 - Solicitar à CCDR-LVT o acompanhamento do processo, nos termos do disposto no n.º 7 do artigo 75.º do RJIGT e indicar como interlocutor da Câmara Municipal a arquitecta [nome], que assegurará a articulação com aquela entidade;
 
 4 - Disponibilizar o processo, para consulta dos interessados, no Gabinete de Planeamento e Urbanismo, sito no edifício dos Paços do Concelho, onde poderão ser prestados os esclarecimentos necessários, podendo ser formuladas sugestões e apresentadas informações sobre quaisquer questões que possam ser consideradas no âmbito do respectivo procedimento de elaboração, conforme prevê o n.º 2 do artigo 77.º do RJIGT;
 

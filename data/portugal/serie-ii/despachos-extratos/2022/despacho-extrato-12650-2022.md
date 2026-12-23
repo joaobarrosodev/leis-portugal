@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202846264:por
 title: Despacho (extrato) n.º 12650/2022
 short_title: null
-summary: Nomeação da escrivã auxiliar Anabela Teixeira dos Santos
+summary: Nomeação da escrivã auxiliar [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -94,4 +96,4 @@ validation:
 
 Por despacho da Presidente do Supremo Tribunal Administrativo, de 18 de outubro de 2022:
 
-Anabela Teixeira dos Santos, Escrivã Auxiliar - nomeada, em comissão de serviço e pelo período de três anos, ao abrigo do disposto no artigo 54.º do Estatuto dos Funcionários de Justiça, para exercer funções no Supremo Tribunal Administrativo, com efeitos a partir de 1 de novembro de 2022.
+[nome], Escrivã Auxiliar - nomeada, em comissão de serviço e pelo período de três anos, ao abrigo do disposto no artigo 54.º do Estatuto dos Funcionários de Justiça, para exercer funções no Supremo Tribunal Administrativo, com efeitos a partir de 1 de novembro de 2022.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2223948:por
 title: Portaria n.º 498/2011
 short_title: null
-summary: Concessão da medalha de serviços distintos, grau cobre, ao sargento-ajudante José António Venade da Rocha
+summary: Concessão da medalha de serviços distintos, grau cobre, ao sargento-ajudante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 498/2011
 
-Louvo o sargento-ajudante ETC, NII 403686, José António Venade da Rocha pelo excelente desempenho, excepcionais qualidades técnico-profissionais e virtudes militares, como exerceu as suas funções na delegação da missão da construção dos submarinos em Kiel, na Alemanha.
+Louvo o sargento-ajudante ETC, NII [número], [nome] pelo excelente desempenho, excepcionais qualidades técnico-profissionais e virtudes militares, como exerceu as suas funções na delegação da missão da construção dos submarinos em Kiel, na Alemanha.
 
 Durante mais de cinco anos exerceu o cargo de adjunto dos responsáveis técnicos pelas áreas dos sistemas de armas, comunicações internas e externas, guerra electrónica, sistemas optrónicos e periscópio, no âmbito das responsabilidades cometidas a esta missão de acompanhamento e fiscalização do contrato de aquisição de submarinos.
 
-Militar dotado de um equilibrado conjunto de qualidades técnico-profissionais, militares e humanas, o sargento-ajudante Venade da Rocha demonstrou, ao longo destes mais de cinco anos de projecto, uma elevada determinação e capacidade de trabalho, disponibilidade constante para o serviço e elevado espírito de missão na persecução dos objectivos estabelecidos superiormente, para o que muito contribuiu a sua elevada experiência profissional adquirida ao longo de mais de 17 anos de dedicação exclusiva à arma submarina.
+Militar dotado de um equilibrado conjunto de qualidades técnico-profissionais, militares e humanas, o sargento-ajudante [nome] demonstrou, ao longo destes mais de cinco anos de projecto, uma elevada determinação e capacidade de trabalho, disponibilidade constante para o serviço e elevado espírito de missão na persecução dos objectivos estabelecidos superiormente, para o que muito contribuiu a sua elevada experiência profissional adquirida ao longo de mais de 17 anos de dedicação exclusiva à arma submarina.
 
-O sargento-ajudante Venade da Rocha, no âmbito das suas actividades, divididas entre o controlo de qualidade da aceitação dos equipamentos e sistemas para os submarinos nos diversos fabricantes, no acompanhamento da instalação dos equipamentos a bordo e no acompanhamento das provas a cais e no mar de ambos os submarinos, desenvolveu a sua actividade de forma altamente qualificada, fruto do seu empenho, formação técnico-naval, determinação, rigor, espírito de missão e total dedicação ao serviço, garantindo deste modo o rigoroso cumprimento do contracto de aquisição dos submarinos da classe Tridente.
+O sargento-ajudante [nome], no âmbito das suas actividades, divididas entre o controlo de qualidade da aceitação dos equipamentos e sistemas para os submarinos nos diversos fabricantes, no acompanhamento da instalação dos equipamentos a bordo e no acompanhamento das provas a cais e no mar de ambos os submarinos, desenvolveu a sua actividade de forma altamente qualificada, fruto do seu empenho, formação técnico-naval, determinação, rigor, espírito de missão e total dedicação ao serviço, garantindo deste modo o rigoroso cumprimento do contracto de aquisição dos submarinos da classe Tridente.
 
-Por imperativos de serviço, o sargento-ajudante Venade da Rocha desempenhou funções que inicialmente não lhe estavam atribuídas, quer por formação, quer por vocação, assumindo-as com total espírito de entrega e profissionalismo, das quais se relevam o sistema de lançamento de armas, o sistema de embarque, transporte e carregamento de armas e o sistema de contramedidas anti-torpédicas. A todos estes sistemas prestou redobrada atenção, com dedicado estudo técnico das soluções contratadas, observação e acompanhamento na instalação e provas aos sistemas, respectivamente, demonstrando rigor e exigência no cumprimento do contrato de aquisição, qualidades que lhe granjearam o respeito e admiração dos camaradas e dos técnicos do estaleiro.
+Por imperativos de serviço, o sargento-ajudante [nome] desempenhou funções que inicialmente não lhe estavam atribuídas, quer por formação, quer por vocação, assumindo-as com total espírito de entrega e profissionalismo, das quais se relevam o sistema de lançamento de armas, o sistema de embarque, transporte e carregamento de armas e o sistema de contramedidas anti-torpédicas. A todos estes sistemas prestou redobrada atenção, com dedicado estudo técnico das soluções contratadas, observação e acompanhamento na instalação e provas aos sistemas, respectivamente, demonstrando rigor e exigência no cumprimento do contrato de aquisição, qualidades que lhe granjearam o respeito e admiração dos camaradas e dos técnicos do estaleiro.
 
-Pelo excelente desempenho e pelas qualidades cívicas e militares evidenciadas, postura íntegra, respeitadora, leal, com espírito de abnegação e de camaradagem e cooperação, o sargento-ajudante José António Venade da Rocha é merecedor de ser destacado publicamente, devendo os serviços por si prestados ser considerados extraordinários e importantes, dos quais resultou honra e lustre para a missão da construção dos submarinos, para a Marinha e para o Ministério da Defesa Nacional.
+Pelo excelente desempenho e pelas qualidades cívicas e militares evidenciadas, postura íntegra, respeitadora, leal, com espírito de abnegação e de camaradagem e cooperação, o sargento-ajudante [nome] é merecedor de ser destacado publicamente, devendo os serviços por si prestados ser considerados extraordinários e importantes, dos quais resultou honra e lustre para a missão da construção dos submarinos, para a Marinha e para o Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea a) do n.º 1 do artigo 17.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau cobre, ao sargento-ajudante José António Venade da Rocha.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea a) do n.º 1 do artigo 17.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau cobre, ao sargento-ajudante [nome].
 
 21 de Março de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

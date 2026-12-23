@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -451,6 +453,6 @@ Aprovado na reunião da Junta de Freguesia, em 6 de maio de 2026.
 
 Aprovado na sessão da Assembleia de Freguesia, em 28 de setembro de 2026.
 
-2 de outubro de 2026. - O Presidente da Junta de Freguesia, Vasco Luís Quaresma Simões Fernandes. - A Secretária da Junta de Freguesia, Paula Cristina Martinho Ribeiro. - A Tesoureira da Junta de Freguesia, Ana da Purificação Alves Amaro Castelo. - O Presidente da Assembleia de Freguesia, Fernando António Neves Cepinha Belo. - A 1.ª Secretária da Assembleia de Freguesia, Iris Bona Pereira. - O 2.º Secretário da Assembleia de Freguesia, Tiago Miguel Rodrigues Oliveira.
+2 de outubro de 2026. - O Presidente da Junta de Freguesia, Vasco Luís Quaresma Simões Fernandes. - A Secretária da Junta de Freguesia, Paula Cristina Martinho Ribeiro. - A Tesoureira da Junta de Freguesia, [nome]. - O Presidente da Assembleia de Freguesia, Fernando António Neves Cepinha Belo. - A 1.ª Secretária da Assembleia de Freguesia, Iris Bona Pereira. - O 2.º Secretário da Assembleia de Freguesia, Tiago Miguel Rodrigues Oliveira.
 
 320049577

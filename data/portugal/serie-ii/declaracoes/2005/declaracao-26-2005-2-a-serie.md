@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 26/2005 (2.ª série)
 
-Declaração n.º 26/2005 (2.ª série). - Para os devidos efeitos se declara que, por ter sido publicado indevidamente, deve ser considerado nulo e sem qualquer efeito o despacho (extracto) n.º 27 415/2004, inserto no Diário da República, 2.ª série, n.º 305, de 31 de Dezembro de 2004, a p. 19 466, referente à licenciada Maria Raquel de Assunção Gonçalves e Silva.
+Declaração n.º 26/2005 (2.ª série). - Para os devidos efeitos se declara que, por ter sido publicado indevidamente, deve ser considerado nulo e sem qualquer efeito o despacho (extracto) n.º 27 415/2004, inserto no Diário da República, 2.ª série, n.º 305, de 31 de Dezembro de 2004, a p. [número], referente à licenciada [nome].
 
 18 de Janeiro de 2005. - O Director de Serviços de Pessoal e Expediente, Arnaldo Azevedo.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,10 +105,10 @@ validation:
 
 O Conselho de Acompanhamento dos Julgados de Paz deliberou, em 21 de Outubro de 2010, a seguinte nomeação de Juiz de Paz por um triénio, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07:
 
-[Deliberação n.º 43/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/43-2010-2259858) - Dr. João Paulo Cunha Rendeiro Chumbinho, Juiz de Paz do Julgado de Paz de Lisboa, nomeado, conforme requereu, Juiz de Paz durante o triénio a começar após finalizar o que, actualmente, cumpre, considerando designadamente, a deliberação deste Conselho consequente à avaliação que lhe foi feita, análise dos relatórios mensais e ponderação global que faz da sua actividade, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07.
+[Deliberação n.º 43/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/43-2010-2259858) - Dr. [nome], Juiz de Paz do Julgado de Paz de Lisboa, nomeado, conforme requereu, Juiz de Paz durante o triénio a começar após finalizar o que, actualmente, cumpre, considerando designadamente, a deliberação deste Conselho consequente à avaliação que lhe foi feita, análise dos relatórios mensais e ponderação global que faz da sua actividade, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07.
 
 Sem necessidade de nova posse, visto que continua no Julgado de Paz onde se encontra.
 
-Lisboa, 4 de Novembro de 2010. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+Lisboa, 4 de Novembro de 2010. - O Presidente, [nome], juiz conselheiro.
 
 203897238

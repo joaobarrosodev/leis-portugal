@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,25 +88,25 @@ validation:
 
 # Declaração n.º 16/2005 (2.ª série) - AP
 
-Declaração n.º 16/2005 (2.ª série) - AP. - Em cumprimento do disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal de Castelo Branco, na sessão ordinária de 17 de Junho de 2005, com base na resolução da Câmara Municipal de Castelo Branco de 17 de Junho de 2005, e tendo em vista a concretização do plano de pormenor das zonas ZUE-V e ZUR-X (Quinta Pires Marques) do Plano Geral de Urbanização de Castelo Branco, ratificado por resolução do Conselho de Ministros n.º 109-C/2000, que se tornou eficaz com a publicação em Diário da República, 1.ª série B, n.º 192, de 21 de Agosto de 2000, deliberou, nos termos dos n.os 2 e 3 do artigo 14.º, do referido código, declarar a utilidade pública da expropriação, com carácter de urgência e autorização da posse administrativa da parcela de terreno, constante da planta em anexo, com a área de 1219 m2, que faz parte do prédio rústico, inscrito na matriz predial rústica sob o n.º 135, da secção AQ, freguesia e concelho de Castelo Branco, sito no lugar da Feiteira, com a área total de 68 250 m2, confrontando a Norte com estrada, João Afonso e Joaquim Nunes da Cruz, sul, Joaquim Caroço Barata, Nascente, Maria Cândida Gonçalves T. Vicente, João Afonso e Joaquim Nunes da Cruz, Poente, estrada, descrito na Conservatória do Registo Predial de Castelo Branco com o n.º 04165/180696, necessária e destinada à concretização da obra "EN 233 - Requalificação entre a Avenida de Espanha e o IC8".
+Declaração n.º 16/2005 (2.ª série) - AP. - Em cumprimento do disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal de Castelo Branco, na sessão ordinária de 17 de Junho de 2005, com base na resolução da Câmara Municipal de Castelo Branco de 17 de Junho de 2005, e tendo em vista a concretização do plano de pormenor das zonas ZUE-V e ZUR-X (Quinta Pires Marques) do Plano Geral de Urbanização de Castelo Branco, ratificado por resolução do Conselho de Ministros n.º 109-C/2000, que se tornou eficaz com a publicação em Diário da República, 1.ª série B, n.º 192, de 21 de Agosto de 2000, deliberou, nos termos dos n.os 2 e 3 do artigo 14.º, do referido código, declarar a utilidade pública da expropriação, com carácter de urgência e autorização da posse administrativa da parcela de terreno, constante da planta em anexo, com a área de 1219 m2, que faz parte do prédio rústico, inscrito na matriz predial rústica sob o n.º [número], da secção AQ, freguesia e concelho de Castelo Branco, sito no lugar da Feiteira, com a área total de 68 250 m2, confrontando a Norte com estrada, [nome], sul, [nome], Nascente, [nome], [nome], Poente, estrada, descrito na Conservatória do Registo Predial de Castelo Branco com o n.º [número], necessária e destinada à concretização da obra "EN 233 - Requalificação entre a Avenida de Espanha e o IC8".
 
 A previsão do montante dos encargos a suportar com a expropriação de acordo com o relatório de avaliação efectuado pelo perito é de 26 964,00 euros.
 
-São proprietários da parcela por sucessão, os herdeiros de Francisco Teodósio Martins 1/2 e os herdeiros de Manuel Rodrigues 1/2:
+São proprietários da parcela por sucessão, os [nome] 1/2 e os [nome] 1/2:
 
-Herdeiros de Francisco Teodósio Martins:
+[nome]:
 
-António Nunes Martins, casado, residente em Rua Engenheiro Frederico Ulrich, 3, 1.º, direito, Castelo Branco;
+[nome], casado, residente em [morada];
 
-Augusta Nunes Martins Gonçalves, casada, residente na Rua da Palmeira, 60, Castelo Branco.
+[nome], casada, residente na [morada].
 
-Herdeiros de Manuel Rodrigues:
+[nome]:
 
-Felícia Paula Reis Rodrigues, viúva, residente na Praceta do Montinho, Castelo Branco;
+[nome], viúva, residente na [morada];
 
-Manuel Sanches Antunes Miguel, residente na Rua António Patrício, 188, 2.º, esquerdo, Porto;
+[nome], residente na [morada];
 
-Ana Cristina Rodrigues Sanches Vieira Pouzada, casada, residente na Rua Pedro Homem de Melo, 187, habitação 23, Porto.
+[nome], casada, residente na [morada].
 
 A expropriação limita-se ao necessário para a realização do seu fim, ou seja, à execução do arruamento no sentido de proceder à requalificação entre a Avenida de Espanha e o IC8.
 

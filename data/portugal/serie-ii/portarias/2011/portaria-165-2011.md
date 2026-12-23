@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3407336:por
 title: Portaria n.º 165/2011
 short_title: null
-summary: Passagem à situação de reforma do TCOR MED RES-QPfe 064554-A, Manuel Jacinto
+summary: Passagem à situação de reforma do TCOR MED RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,14 +90,14 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado passe à situação de reforma, nos termos da alínea b) do n.º 1 do Artigo 159.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo Decreto-Lei n.º 197-A/03, de 30 de Agosto, e pelo Decreto-Lei n.º 166/05, de 23 de Setembro, tendo em consideração as disposições transitórias previstas no Artigo 3.º do último diploma e a norma interpretativa estatuída no artigo 2 do Decreto-Lei n.º 239/06, de 22 de Dezembro:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
-TCOR MED RES-QPfe 064554-A, Manuel Jacinto - MOB.
+TCOR MED RES-QPfe [número], [nome] - MOB.
 
 Conta esta situação desde 30 de Dezembro de 2010.
 
 Transita para o ARQC desde a mesma data.
 
-4 de Janeiro de 2011. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Valdemar Oliveira Cabral, MGEN/PILAV.
+4 de Janeiro de 2011. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.
 
 204165266

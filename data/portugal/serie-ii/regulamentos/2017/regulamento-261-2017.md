@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ validation:
 
 O ISLA - Santarém, Educação e Cultura, Sociedade Unipessoal, Lda., entidade instituidora do ISLA - Instituto Superior de Gestão e Administração de Santarém, procede nos termos do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, à publicação do Regulamento de Creditação do Instituto Superior de Gestão e Administração de Santarém.
 
-7 de fevereiro de 2017. - O Gerente, Manuel de Almeida Damásio.
+7 de fevereiro de 2017. - O Gerente, [nome].
 
 Regulamento de Creditação do ISLA - Instituto Superior de Gestão e Administração de Santarém
 

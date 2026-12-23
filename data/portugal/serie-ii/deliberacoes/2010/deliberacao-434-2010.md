@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1767047:por
 title: Deliberação n.º 434/2010
 short_title: null
-summary: Criação do curso de Mestrado Erasmus Mundus em Ecohidrologia
+summary: Criação do curso de Mestrado [nome] em Ecohidrologia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,29 +102,29 @@ Ao abrigo do disposto na alínea e) do artigo 17.º dos Estatutos da Universidad
 
 Criação
 
-A Universidade do Algarve através da Faculdade de Ciências do Mar e do Ambiente, confere o curso de Mestrado Erasmus Mundus em Ecohidrologia, e ministra o 2.º ciclo de estudos a ele conducente.
+A Universidade do Algarve através da Faculdade de Ciências do Mar e do Ambiente, confere o curso de Mestrado [nome] em Ecohidrologia, e ministra o 2.º ciclo de estudos a ele conducente.
 
 2.º
 
 Âmbito
 
-1 - Esta deliberação é aplicável ao Mestrado Erasmus Mundus em Ecohidrologia, adiante designado por curso, que é ministrado por um consórcio de cinco Instituições de Ensino Superior, designadamente a Universidade do Algarve (Portugal), a University of Lodz (Polónia), a National University of la Plata (Argentina), o UNESCO-IHE Institute for Water Education (Holanda), e a University of Kiel (Alemanha).
+1 - Esta deliberação é aplicável ao Mestrado [nome] em Ecohidrologia, adiante designado por curso, que é ministrado por um consórcio de cinco Instituições de Ensino Superior, designadamente a Universidade do Algarve (Portugal), a University of Lodz (Polónia), a National University of la Plata (Argentina), o UNESCO-IHE Institute for Water Education (Holanda), e a University of Kiel (Alemanha).
 
-2 - O curso obedece ao formalismo de um curso Erasmus Mundus, nos termos do [Decreto-Lei n.º 67/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2005-573311), de 15 de Março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de Junho e ao Protocolo de Associação estabelecido entre os parceiros do Consórcio, que se anexa.
+2 - O curso obedece ao formalismo de um curso [nome], nos termos do [Decreto-Lei n.º 67/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2005-573311), de 15 de Março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de Junho e ao Protocolo de Associação estabelecido entre os parceiros do Consórcio, que se anexa.
 
 3.º
 
 Objectivos do curso
 
-O curso de Mestrado Erasmus Mundus em Ecohidrologia, tem como objectivos principais: 1) possibilitar a mobilidade de alunos e de docentes permitindo aos alunos beneficiar das competências e perícias dos parceiros do consórcio de 5 Instituições de Ensino Superior Internacionais (localizadas nos seguintes países: Portugal, Alemanha, Polónia, Holanda e Argentina), mas também com mestrados e investigação na área da ecologia e hidrologia; 2) qualificar estudantes de mestrado de forma a poderem avaliar e compreender o funcionamento dos ecossistemas aquáticos sob a influência de processos naturais e ou antropogénicos, mas também que permitam o desenho e a implementação de soluções criativas baseadas, quer no funcionamento dos ecossistemas, quer nos processos envolvidos nas águas doces e costeiras; 3) qualificá-los com conhecimentos que possibilitem a compreensão da importância social e económica dos ecossistemas aquáticos, e sejam capazes de desenvolver trabalhos de investigação ou outro tipo de aplicações que se mostrem necessárias para apoiar ou implementar medidas de adaptação ou de conservação, para uma Gestão Sustentável dos ambientes aquáticos.
+O curso de Mestrado [nome] em Ecohidrologia, tem como objectivos principais: 1) possibilitar a mobilidade de alunos e de docentes permitindo aos alunos beneficiar das competências e perícias dos parceiros do consórcio de 5 Instituições de Ensino Superior Internacionais (localizadas nos seguintes países: Portugal, Alemanha, Polónia, Holanda e Argentina), mas também com mestrados e investigação na área da ecologia e hidrologia; 2) qualificar estudantes de mestrado de forma a poderem avaliar e compreender o funcionamento dos ecossistemas aquáticos sob a influência de processos naturais e ou antropogénicos, mas também que permitam o desenho e a implementação de soluções criativas baseadas, quer no funcionamento dos ecossistemas, quer nos processos envolvidos nas águas doces e costeiras; 3) qualificá-los com conhecimentos que possibilitem a compreensão da importância social e económica dos ecossistemas aquáticos, e sejam capazes de desenvolver trabalhos de investigação ou outro tipo de aplicações que se mostrem necessárias para apoiar ou implementar medidas de adaptação ou de conservação, para uma Gestão Sustentável dos ambientes aquáticos.
 
 4.º
 
 Organização e duração do curso
 
-1 - O curso de Mestrado em Mestrado Erasmus Mundus em Ecohidrologia, adiante simplesmente designado por curso, ou por ECOHYD, organiza-se em Unidades Curriculares de mestrado previamente existentes, nas Universidades do Consórcio: (a) Universidade do Algarve (Portugal), nos Mestrados em Oceanografia, Ecologia, Biologia Marinha, Engenharia de Recursos Hídricos e Engenharia do Ambiente; (b) University of Lodz (Polónia), nos Mestrado em Ecologia Aplicada, Mestrado em Ecologia Urbana, Mestrado em Conservação integrada dos ecossistemas aquáticos e monitorização ambiental; (c) National University of la Plata (Argentina), no Mestrado em Ecohidrologia; (d) UNESCO-IHE Institute for Water Education (Holanda), nos Mestrado em Ciências Aquáticas e Engenharia e Mestrado em Gestão dos Recursos Aquáticos; (e) University of Kiel (Alemanha), no Mestrado em Gestão da Água.
+1 - O curso de Mestrado em Mestrado [nome] em Ecohidrologia, adiante simplesmente designado por curso, ou por ECOHYD, organiza-se em Unidades Curriculares de mestrado previamente existentes, nas Universidades do Consórcio: (a) Universidade do Algarve (Portugal), nos Mestrados em Oceanografia, Ecologia, Biologia Marinha, Engenharia de Recursos Hídricos e Engenharia do Ambiente; (b) University of Lodz (Polónia), nos Mestrado em Ecologia Aplicada, Mestrado em Ecologia Urbana, Mestrado em Conservação integrada dos ecossistemas aquáticos e monitorização ambiental; (c) National University of la Plata (Argentina), no Mestrado em Ecohidrologia; (d) UNESCO-IHE Institute for Water Education (Holanda), nos Mestrado em Ciências Aquáticas e Engenharia e Mestrado em Gestão dos Recursos Aquáticos; (e) University of Kiel (Alemanha), no Mestrado em Gestão da Água.
 
-2 - Todos os parceiros do consórcio criaram programas de intercâmbio ERASMUS BILATERAL AGREEMENT (estudantes e docentes) com a Universidade do Algarve (Coordenadora da proposta).
+2 - Todos os parceiros do consórcio criaram programas de intercâmbio [nome] (estudantes e docentes) com a Universidade do Algarve (Coordenadora da proposta).
 
 3 - As Instituições de Ensino Superior (IES) designadas por (a) e (b) leccionaram em simultâneo o 1.º semestre e parte do 2.º semestre do curso, após o que os alunos se deslocarão para outra IES (c) a fim de frequentarem a parte restante do 2.º semestre. O 3.º semestre será leccionado em simultâneo, nas IES designadas por (d) e (e). O 4.º semestre, que inclui a finalização da dissertação, pode ser realizado em qualquer IES europeia do consórcio (a, b, d, e).
 
@@ -156,7 +158,7 @@ d) Os detentores de um currículo escolar, científico ou profissional, que seja
 
 Normas Regulamentares do Curso
 
-As matérias respeitantes à organização e funcionamento do curso reger-se-ão pelo disposto no Regulamento de Cursos de Actualização, Aperfeiçoamento, Especialização e Formação Especializada e de Programas de Formação Avançada da Universidade do Algarve, aprovado por Despacho Reitoral de 8 de Junho de 2007, publicado na 2.ª série do Diário da República n.º 164, de 27 de Agosto. Em casos em que estas normas entrem em conflito com as regras de organização Erasmus Mundus, de acordo com a candidatura aprovada pela União Europeia, tem prevalência a última.
+As matérias respeitantes à organização e funcionamento do curso reger-se-ão pelo disposto no Regulamento de Cursos de Actualização, Aperfeiçoamento, Especialização e Formação Especializada e de Programas de Formação Avançada da Universidade do Algarve, aprovado por Despacho Reitoral de 8 de Junho de 2007, publicado na 2.ª série do Diário da República n.º 164, de 27 de Agosto. Em casos em que estas normas entrem em conflito com as regras de organização [nome], de acordo com a candidatura aprovada pela União Europeia, tem prevalência a última.
 
 8.º
 
@@ -172,7 +174,7 @@ A presente deliberação aplicar-se-á a partir do ano lectivo de 2009-2010.
 
 2 - Unidade orgânica (faculdade, escola, instituto, etc.): Faculdade de Ciências do Mar e do Ambiente.
 
-3 - Curso: Mestrado Erasmus Mundus em Ecohidrologia.
+3 - Curso: Mestrado [nome] em Ecohidrologia.
 
 4 - Grau ou diploma: Mestre.
 
@@ -188,7 +190,7 @@ São apresentados dois percursos alternativos: (1) Especialização em Gestão I
 
 9 - Áreas científicas e créditos que devem ser reunidos para a obtenção do grau ou diploma:
 
-Mestrado Erasmus Mundus em Ecohidrologia
+Mestrado [nome] em Ecohidrologia
 
 Especialização em Gestão Integrada da Água
 
@@ -210,7 +212,7 @@ Universidade do Algarve
 
 Faculdade de Ciências do Mar e do Ambiente
 
-Erasmus Mundus em Ecohidrologia: especialização em Gestão Integrada da Água
+[nome] em Ecohidrologia: especialização em Gestão Integrada da Água
 
 1.º ano/1.º semestre
 
@@ -236,7 +238,7 @@ QUADRO N.º 4
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/02/040000000/0873908742.pdf)
 
-Erasmus Mundus em Ecohidrologia: especialização em Engenharia Aquática
+[nome] em Ecohidrologia: especialização em Engenharia Aquática
 
 QUADRO N.º 1
 

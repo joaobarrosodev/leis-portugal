@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 75/2001 (2.ª série)
 
-Edital n.º 75/2001 (2.ª série). - 1 - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, e 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, está aberto, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, concurso documental para admissão de um assistente para cadeiras da área da Física (Física Geral, Física Aplicada, Biofísica e afins) da Escola Superior de Tecnologia da Saúde de Coimbra.
+Edital n.º 75/2001 (2.ª série). - 1 - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, e 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, está aberto, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, concurso documental para admissão de um assistente para cadeiras da área da Física (Física Geral, Física Aplicada, Biofísica e afins) da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 2 - Ao presente concurso podem candidatar-se indivíduos vinculados ou não à Administração Pública detentores de licenciatura em Física ou Engenharia Física, sendo um facto de valorização os mestrados em Engenharia Biomédica ou Biofísica. O concurso é aberto ao abrigo do descongelamento de admissões efectuado pelo despacho conjunto n.º 619-A/99 e no âmbito da quota distribuída a esta Escola por despacho da Ministra da Saúde de 7 de Setembro de 1999, comunicada através do ofício n.º 7800 da directora-geral do Departamento de Recursos Humanos da Saúde.
 
@@ -170,12 +172,12 @@ f) Adequação do currículo profissional para se integrar nos projectos de inte
 
 12 - Precedendo solicitação ao conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Prof.ª Doutora Maria Filomena Rabaça Roque Botelho, professora associada da Faculdade de Medicina da Universidade de Coimbra.
+Presidente - Prof.ª [nome], professora associada da Faculdade de Medicina da Universidade de Coimbra.
 
 Vogais:
 
-Professor Adriano José Rocha Pedroso de Lima, professor associado do Departamento de Física da Universidade de Coimbra.
+Professor [nome], professor associado do Departamento de Física da Universidade de Coimbra.
 
-Célia Maria Freitas Gomes, assistente de investigação da Faculdade de Medicina da Universidade de Coimbra.
+[nome], assistente de investigação da Faculdade de Medicina da Universidade de Coimbra.
 
 23 de Janeiro de 2001. - A Directora, Maria de Fátima Carvalho Rosado.

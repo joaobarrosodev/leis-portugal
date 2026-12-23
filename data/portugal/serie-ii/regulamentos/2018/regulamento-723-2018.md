@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -401,7 +403,7 @@ Taxa Turística e nível de incentivo
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2018/10/207000000/2885728861.pdf)
 
-(1) Por exemplo: os Arranjos Urbanísticos e Equipamento Recreativo nas zonas de incidência turística ou Requalificação da Praia da Manta Rota cujos custos são já imputados às taxas urbanísticas e ao IMI.
+(1) Por exemplo: os Arranjos Urbanísticos e Equipamento Recreativo nas zonas de incidência turística ou Requalificação da [nome] cujos custos são já imputados às taxas urbanísticas e ao IMI.
 
 (2) Uma estimativa muito grosseira dos custos indiretos aponta para um valor que não ultrapassa os 3 % dos custos diretos totais que foram apurados.
 

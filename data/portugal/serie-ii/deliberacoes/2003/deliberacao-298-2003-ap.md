@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 298/2003 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins de 15 de Janeiro de 2003:
 
-Dr. Paulo Aleandre Arroja de Almeida, assistente de psiquiatria - nomeado no cargo de director de serviço de psiquiatria, com efeitos a partir de 1 de Fevereiro de 2003, em substituição do Dr. António Manuel Gomes, por o mesmo ter apresentado o seu pedido de exoneração.
+Dr. [nome], assistente de psiquiatria - nomeado no cargo de director de serviço de psiquiatria, com efeitos a partir de 1 de Fevereiro de 2003, em substituição do Dr. [nome], por o mesmo ter apresentado o seu pedido de exoneração.
 
 17 de Janeiro de 2003. - A Directora, Isabel Maria Raposo Garção Pires.

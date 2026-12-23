@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107428
 title: Autorização da CNPD n.º 7532/2017
 short_title: null
-summary: José Miguel Teixeira de Faria — Gestão de processos clínicos e prescrição medicamentosa eletrónica
+summary: '[nome] — Gestão de processos clínicos e prescrição medicamentosa eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Miguel Teixeira de Faria'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,9 +80,9 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7532 12017
 I - O Pedido
-José Miguel Teixeira de Faria, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
+[nome], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Como dados pessoais registados vêm referidos: nome, morada, telefone fixo, telemóvel, idade, n.º de utente do SNS, profissão, NIF, email, n.º de beneficiário, os quais são recolhidos de forma direta, presencialmente e por telefone.
-Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitam presencialmente no endereço Praceta Tomás da Anunciação, n.° 38, r/c Dto, 2675-454 Odivelas.
+Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitam presencialmente no endereço [morada].
 A requerente não indica comunicação de dados a terceiros.
 Não se verificam fluxos internacionais de dados para países terceiros nem são indicadas interconexões de tratamentos.
 No formulário de notificação não são indicadas medidas de segurança a implementar.
@@ -139,11 +139,10 @@ Prescrição eletrónica de medicamentos - pelos prazos previstos no art.º 13.�
 Portaria.
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015 de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: José Miguel Teixeira de Faria.
+Responsável: [nome].
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Categorias de dados pessoais tratados: dados enunciados no artigo 9.°, n.º 1 da Portaria, nome, morada, telefone fixo, telemóvel, idade, n.º de utente do SNS, profissão, NIF, email, n.° de beneficiário.
-Forma de exercício do direito de acesso e retificação: presencialmente no endereço Praceta
-Tomás da Anunciação, n.º 38, r/c Dto, 2675-454 Odivelas.
+Forma de exercício do direito de acesso e retificação: presencialmente no endereço [morada].
 Comunicação de dados a terceiros: à ACSS, I.P.
 Interconexão de dados: Com o Registo Nacional de Utentes e com a Base de Dados
 Nacional de Prescrições.

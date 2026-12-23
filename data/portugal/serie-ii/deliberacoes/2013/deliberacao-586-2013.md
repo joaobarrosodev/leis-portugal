@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 Por deliberação do Conselho Diretivo, da ARS Alentejo, I. P., proferida em 18/01/2013, nos termos do n.º 6 do artigo 25.º, do [Decreto-Lei n.º 253/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), de 27 de novembro, foram designados vogais do conselho clínico, do ACES do Alentejo Central, os seguintes profissionais:
 
-Agostinho Petronilho Simão, assistente graduado de saúde pública;
+[nome], assistente graduado de saúde pública;
 
-Fernando Manuel Pinheiro Roques, enfermeiro chefe;
+[nome], enfermeiro chefe;
 
-Cláudia Maria Figueiras Grade, assistente de saúde, área de psicologia clínica.
+[nome], assistente de saúde, área de psicologia clínica.
 
 14 de fevereiro de 2013. - A Vogal do Conselho Diretivo, Paula Alexandra Ângelo Ribeiro Marques.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:225050717:por
 title: Deliberação n.º 1201/2023
 short_title: null
-summary: Subdelegação de competências na diretora interna do Serviço de Gestão de Recursos Humanos, Dr.ª Susana Isabel da
-  Costa Braz
+summary: Subdelegação de competências na diretora interna do Serviço de Gestão de Recursos Humanos, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Subdelegação de competências na Diretora Interna do Serviço de Gestão de Re
 
 Considerando a delegação de competências que o Conselho de Administração efetuou no seu Presidente, deliberado em Reunião do Conselho de Administração n.º 26/2021, de 03 de novembro de 2021, e no uso da faculdade de subdelegação, prevista na mesma, e ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial.
 
-Por despacho de subdelegação de competências, datada de 20 de outubro de 2023, e por deliberação do Conselho de Administração em reunião havida na mesma data. Subdelego na Diretora Interna do Serviço de Gestão de Recursos Humanos, Senhora Dr.ª Susana Isabel da Costa Braz, as seguintes competências:
+Por despacho de subdelegação de competências, datada de 20 de outubro de 2023, e por deliberação do Conselho de Administração em reunião havida na mesma data. Subdelego na Diretora Interna do Serviço de Gestão de Recursos Humanos, Senhora Dr.ª [nome], as seguintes competências:
 
 Avaliação das chefias dos Serviços que superintendo, como ainda dos demais colaboradores afetos ao Secretariado do Conselho de Administração, Serviço de Auditoria, Gabinete de Comunicação e ao Serviço de Assuntos Jurídicos e Gestão de Contratos, nos termos previstos na [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro, na sua redação em vigor.
 

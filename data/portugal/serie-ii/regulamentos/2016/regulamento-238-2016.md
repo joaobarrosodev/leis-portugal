@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -468,7 +470,7 @@ Planta do Tecnoparque
 
 Declaração
 
-...(nome), estado civil, com residência na Rua..., freguesia de..., concelho de..., portador do cartão de cidadão n.º..., válido até... e emitido por.../pessoa coletiva e contribuinte fiscal..., na qualidade de... (gerente/administrador) da sociedade comercial com a firma..., pessoa coletiva n.º ..., com sede na Rua..., freguesia de..., concelho de..., declara conhecer e aceitar o regulamento LAGOA INVESTE.
+...(nome), estado civil, com residência na [morada].., freguesia de..., concelho de..., portador do cartão de cidadão n.º..., válido até... e emitido por.../pessoa coletiva e contribuinte fiscal..., na qualidade de... (gerente/administrador) da sociedade comercial com a firma..., pessoa coletiva n.º ..., com sede na Rua..., freguesia de..., concelho de..., declara conhecer e aceitar o regulamento LAGOA INVESTE.
 
 Data
 

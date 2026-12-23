@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8460
 title: Autorização da CNPD n.º 1904/2008
 short_title: null
-summary: ANA ISABEL BORREGAS TOMAZ PAULOS — Videovigilância - Farmácia
+summary: '[nome] — Videovigilância - Farmácia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA ISABEL BORREGAS TOMAZ PAULOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1486/08
-AUTORIZAÇÃO N.° 1904/2008 1. Ana Isabel Borregas Tomaz Paulos (Farmácia Paulos) veio notificar o tratamento de videovigilância a realizar na sua farmácia.
+AUTORIZAÇÃO N.° 1904/2008 1. [nome] (Farmácia [nome]) veio notificar o tratamento de videovigilância a realizar na sua farmácia.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras na entrada, frente e traseira.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -98,8 +98,8 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do
 Código do Trabalho(').
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Ana Isabel Borregas Tomaz Paulos (Farmácia
-Paulos).
+1. Responsável pelo tratamento - [nome] (Farmácia
+[nome]).
 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 (†) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

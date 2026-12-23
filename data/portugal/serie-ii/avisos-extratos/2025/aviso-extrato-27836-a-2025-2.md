@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,17 +135,17 @@ d) Os candidatos que ingressem na carreira, quando já possuam vínculo de contr
 
 a) Presidente - Mestre Jorge Rodrigues da Ponte, Presidente do Conselho Diretivo do IRN, I. P.;
 
-b) 1.º Vogal efetivo - Lic. Carlos Manuel Santana Vidigal, Conservador de registos e membro do Conselho Consultivo do IRN, I. P.;
+b) 1.º Vogal efetivo - Lic. [nome], Conservador de registos e membro do Conselho Consultivo do IRN, I. P.;
 
-c) 2.º Vogal efetivo - Lic. António Manuel Fernandes Lopes, Conservador de registos e membro do Conselho Consultivo do IRN, I. P.;
+c) 2.º Vogal efetivo - Lic. [nome], Conservador de registos e membro do Conselho Consultivo do IRN, I. P.;
 
-d) 3.ª Vogal efetivo: Lic. Paula Marina Oliveira Calado Almeida Lopes, conservadora de registos em funções na Conservatória do Registo Civil de Coimbra;
+d) 3.ª Vogal efetivo: Lic. [nome], conservadora de registos em funções na Conservatória do Registo Civil de Coimbra;
 
-e) 4.º Vogal efetivo: Professor Doutor Jorge Manuel da Silva Sampaio, docente da Faculdade de Direito da Universidade de Lisboa.
+e) 4.º Vogal efetivo: Professor Doutor [nome], docente da Faculdade de Direito da Universidade de Lisboa.
 
-f) 1.ª Vogal suplente: Lic. Ana Viriato Sommer Ribeiro, conservadora de Registos e membro do Conselho Consultivo do IRN, I. P.;
+f) 1.ª Vogal suplente: Lic. [nome], conservadora de Registos e membro do Conselho Consultivo do IRN, I. P.;
 
-g) 2.ª Vogal suplente: Lic. Isabel Maria Brochado Morais, conservadora de Registos de registos em funções no Registo Nacional de Pessoas Coletivas;
+g) 2.ª Vogal suplente: Lic. [nome], conservadora de Registos de registos em funções no Registo Nacional de Pessoas Coletivas;
 
 h) O presidente do júri será substituído, nas suas faltas e impedimentos, pelo primeiro vogal efetivo.
 

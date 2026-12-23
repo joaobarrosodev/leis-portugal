@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2943240:por
 title: Declaração de Rectificação n.º 1452/2009
 short_title: null
-summary: Rectificação do despacho n.º 11 936/2009, referente ao Prof. Doutor Armando José Nunes Harrington Sena
+summary: Rectificação do despacho n.º 11 936/2009, referente ao Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 1452/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 95, de 18 de Maio de 2009, o despacho (extracto] n.º 11 936/2009, referente ao Prof. Doutor Armando José Nunes Harrington Sena, rectifica-se que onde se lê «Por meu despacho de 20 de Abril de 2009» deve ler-se «Por meu despacho de 7 de Maio de 2009».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 95, de 18 de Maio de 2009, o despacho (extracto] n.º 11 936/2009, referente ao Prof. [nome], rectifica-se que onde se lê «Por meu despacho de 20 de Abril de 2009» deve ler-se «Por meu despacho de 7 de Maio de 2009».
 
-2 de Junho de 2009. - O Director, J. M. Caldas de Almeida.
+2 de Junho de 2009. - O Director, [nome].
 
 201868941

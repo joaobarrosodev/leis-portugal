@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por ter saído com inexactidão o aviso n.º 17 327/2010, publicado no Diário da República, 2.ª série, n.º 170, de 1 de Setembro de 2010, a p. 45 759,onde se lê «procedimentos concursais comuns com vista a constituição de relação jurídica de emprego público por tempo determinado» deve ler-se «procedimentos concursais comuns com vista a constituição de relação jurídica de emprego público por tempo determinado - termo resolutivo, ao abrigo da alínea h) do n.º 1 do artigo 93.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, pelo prazo de seis meses, eventualmente renovável, não podendo exceder três anos, em conformidade com o previsto no mapa de pessoal aprovado.»
 
-1 de Setembro de 2010. - O Vice-Presidente da Câmara de Ferreira do Alentejo, Dr. Nuno Filipe Paiva Bidarra de Carvalho Pancada.
+1 de Setembro de 2010. - O Vice-Presidente da Câmara de [nome], Dr. Nuno Filipe Paiva Bidarra de Carvalho Pancada.
 
 303657697

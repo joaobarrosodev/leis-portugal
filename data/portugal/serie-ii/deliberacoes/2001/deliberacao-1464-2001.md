@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Deliberação n.º 1464/2001. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 10 de Agosto de 2001 e em conformidade com o disposto na secção VI, alínea b), do n.º 1 do artigo 44.º, do Código do Procedimento Administrativo ([Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro), foi alterado o júri do concurso externo geral de ingresso para 45 lugares de auxiliar de acção médica da carreira de pessoal dos serviços gerais, aberto pelo aviso n.º 1626/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 24, de 29 de Janeiro de 2001, e sua rectificação n.º 470/2001, publicada no Diário da República, 2.ª série, n.º 44, de 21 de Fevereiro de 2001, o qual passa a ter a seguinte constituição:
 
-Presidente - Maria Amélia Alves Moreira Ramalhão, enfermeira especialista do IPO - Porto.
+Presidente - [nome], enfermeira especialista do IPO - Porto.
 
 Vogais efectivos:
 
-Carla Paula Gonçalves Teixeira, enfermeira especialista do IPO - Porto.
+[nome], enfermeira especialista do IPO - Porto.
 
-Esmeralda Maria Sousa Nunes, enfermeira especialista do IPO - Porto.
+[nome], enfermeira especialista do IPO - Porto.
 
 Vogais suplentes:
 
-Laurinda Ferreira da Costa, encarregada de sector do IPO - Porto.
+[nome], encarregada de sector do IPO - Porto.
 
-Jorge Manuel Gonçalves Cunha, auxiliar de acção médica do IPO - Porto.
+[nome], auxiliar de acção médica do IPO - Porto.
 
 13 de Agosto de 2001. - A Administradora-Delegada, Elizabete Castela.

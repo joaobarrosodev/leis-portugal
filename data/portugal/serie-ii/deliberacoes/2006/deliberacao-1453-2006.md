@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1453/2006
 
-Por deliberação do conselho de administração de 7 de Setembro de 2006, foi autorizada a licença sem vencimento de longa duração a Cristina Maria de Carvalho Sousa Castela, enfermeira graduada do quadro de pessoal do Hospital de D. Estefânia, ao abrigo do disposto no artigo 73.º, conjugado com os artigos 78.º e 79.º, do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1999-544615), de 11 de Agosto, com início em 13 de Setembro de 2006.
+Por deliberação do conselho de administração de 7 de Setembro de 2006, foi autorizada a licença sem vencimento de longa duração a [nome], enfermeira graduada do quadro de pessoal do Hospital de D. Estefânia, ao abrigo do disposto no artigo 73.º, conjugado com os artigos 78.º e 79.º, do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1999-544615), de 11 de Agosto, com início em 13 de Setembro de 2006.
 
 21 de Setembro de 2006. - A Vogal Executiva, Ana Cristina Andrade.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 676/2001 (2.ª série)
 
-Edital n.º 676/2001 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, conjugado com o [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, e o [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, torna-se público que, por despacho de 30 de Julho de 2001 da presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, sob proposta do conselho científico, se encontra aberto, pelo prazo de 20 dias úteis a contar da data da publicação do presente edital no Diário da República, concurso documental interno geral para provimento de uma vaga de professor-adjunto da carreira de pessoal docente do ensino superior politécnico existente no quadro de pessoal da Escola ([Portaria n.º 472/99](https://diariodarepublica.pt/dr/detalhe/portaria/472-1999-392586), de 29 de Junho), na área científica de Enfermagem de Saúde Mental e Psiquiátrica.
+Edital n.º 676/2001 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, conjugado com o [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, e o [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, torna-se público que, por despacho de 30 de Julho de 2001 da presidente do conselho directivo da Escola Superior de Enfermagem de [nome], sob proposta do conselho científico, se encontra aberto, pelo prazo de 20 dias úteis a contar da data da publicação do presente edital no Diário da República, concurso documental interno geral para provimento de uma vaga de professor-adjunto da carreira de pessoal docente do ensino superior politécnico existente no quadro de pessoal da Escola ([Portaria n.º 472/99](https://diariodarepublica.pt/dr/detalhe/portaria/472-1999-392586), de 29 de Junho), na área científica de Enfermagem de Saúde Mental e Psiquiátrica.
 
 2 - O concurso é válido exclusivamente para o lugar posto a concurso, caducando com o respectivo provimento.
 
@@ -110,7 +112,7 @@ Edital n.º 676/2001 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei
 
 4 - Conteúdo funcional - o descrito no n.º 4 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-5 - Local de trabalho - Escola Superior de Enfermagem de Maria Fernanda Resende e noutros locais onde a Escola desenvolve as suas actividades.
+5 - Local de trabalho - Escola Superior de Enfermagem de [nome] e noutros locais onde a Escola desenvolve as suas actividades.
 
 6 - Vencimento e regalias sociais - de acordo com a tabela remuneratória da carreira docente do ensino superior politécnico e demais legislação aplicável aos direitos dos funcionários públicos.
 
@@ -126,7 +128,7 @@ Possuir o grau de mestre.
 
 8 - Formalização da candidatura:
 
-8.1 - O requerimento a solicitar admissão ao concurso é dirigido ao presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, entregue pessoalmente na secretaria ou remetido pelo correio, em carta registada com aviso de recepção, para a referida Escola, sita na Avenida do Brasil, 53-B, 1700-063 Lisboa, dele constando os seguintes elementos:
+8.1 - O requerimento a solicitar admissão ao concurso é dirigido ao presidente do conselho directivo da Escola Superior de Enfermagem de [nome], entregue pessoalmente na secretaria ou remetido pelo correio, em carta registada com aviso de recepção, para a referida Escola, sita na Avenida do Brasil, 53-B, 1700-063 Lisboa, dele constando os seguintes elementos:
 
 a) Identificação completa (nome completo, filiação, naturalidade, estado civil, data de nascimento, número e data do bilhete de identidade e serviço emissor, número fiscal de contribuinte, residência e telefone);
 
@@ -180,23 +182,23 @@ f) Frequência de acções de formação, duração, data, local, bem como outro
 
 11 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal for considerado necessário.
 
-12 - A divulgação da lista de aprovação dos candidatos far-se-á por afixação no expositor da secretaria da Escola Superior de Enfermagem de Maria Fernanda Resende, após publicação do respectivo edital no Diário da República.
+12 - A divulgação da lista de aprovação dos candidatos far-se-á por afixação no expositor da secretaria da Escola Superior de Enfermagem de [nome], após publicação do respectivo edital no Diário da República.
 
-13 - O júri do concurso terá a seguinte composição, pertencendo todos os seus elementos ao quadro de pessoal da Escola Superior de Enfermagem de Maria Fernanda Resende:
+13 - O júri do concurso terá a seguinte composição, pertencendo todos os seus elementos ao quadro de pessoal da Escola Superior de Enfermagem de [nome]:
 
-Presidente - Professora-coordenadora Maria da Conceição Pina Teixeira.
+Presidente - Professora-coordenadora [nome].
 
 Vogais efectivos:
 
-Professora-coordenadora Maria de Jesus Guerreiro Valeriano Pereira.
+Professora-coordenadora [nome].
 
-Professora-adjunta Lila Alberta Fontes Pereira de Melo Anjos.
+Professora-adjunta [nome].
 
 Vogais suplentes:
 
-Professora-coordenadora Maria Teresa dos Santos Rebelo.
+Professora-coordenadora [nome].
 
-Professora-adjunta Maria da Conceição Lima Anjo.
+Professora-adjunta [nome].
 
 13.1 - O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

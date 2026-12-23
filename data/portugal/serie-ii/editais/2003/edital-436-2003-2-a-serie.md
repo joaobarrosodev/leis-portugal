@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 436/2003 (2.ª série)
 
-Edital n.º 436/2003 (2.ª série). - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra, faz saber que:
+Edital n.º 436/2003 (2.ª série). - [nome], directora da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra, faz saber que:
 
 1 - Autorizado por seu despacho de 19 de Março de 2003, no uso de competência própria, nos termos da alínea i) do artigo 23.º do [Decreto-Lei n.º 24/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1994-495503), de 27 de Janeiro, se encontra aberto, pelo prazo de 30 dias consecutivos contados a partir da data da publicação do presente edital no Diário da República, concurso documental para o recrutamento de um professor-adjunto para o mapa de pessoal da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra, no âmbito das unidades curriculares da área cientifica de Ciências Laboratoriais Aplicadas na Saúde, na vertente de Química Clínica e Biologia Celular, em conformidade com os artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho.
 
@@ -186,19 +188,19 @@ e) Adequação do currículo profissional para se integrar nos projectos de inte
 
 16 - Após deliberação do conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - António Fernando Salgueiro Amaral, professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
+Presidente - [nome], professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais efectivos:
 
-Maria José Fernandes Morais, professora-adjunta da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra.
 
-Zaida Moreira dos Santos Chieira Mariano Pego, professora-adjunta da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra.
 
 Vogais suplentes:
 
-Ana Cristina Tavares Paixão dos Santos Girão, professora-adjunta da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra.
 
-Maria de Fátima Carvalho Rosado, professora-adjunta da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Coimbra.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

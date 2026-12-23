@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,15 +112,15 @@ Cópia de parte de minuta da acta da sessão ordinária da Assembleia Municipal 
 
 Foi efectuada uma introdução pelo Sr. Presidente da Assembleia, tendo sido solicitados esclarecimentos à Câmara.
 
-O Sr. Presidente da Câmara passou a palavra ao Sr. Engenheiro Vítor Carvalheira, o qual prestou os esclarecimentos pretendidos.
+O Sr. Presidente da Câmara passou a palavra ao Sr. Engenheiro [nome], o qual prestou os esclarecimentos pretendidos.
 
-Pelos Srs. António Lourenço, Maria da Piedade Policarpo e Eurico Sequeira foram solicitados alguns esclarecimentos sobre a instalação do posto de abastecimento de combustíveis, aos quais o Sr. Engenheiro Vítor Carvalheira tornou a esclarecer.
+Pelos Srs. [nome], [nome] foram solicitados alguns esclarecimentos sobre a instalação do posto de abastecimento de combustíveis, aos quais o Sr. Engenheiro [nome] tornou a esclarecer.
 
 O Sr. Presidente da Assembleia abordou as contrapartidas da urbanização da Quinta dos Barris, a caracterização da tipologia dos edifícios, todos os pareceres favoráveis, a construção da escola secundária e a cedência de terreno para instalação do posto de abastecimento de combustíveis.
 
 Submetido à votação, foi o mesmo aprovado, por maioria, com 10 votos a favor, 7 votos contra e 1 abstenção.
 
-Foram apresentadas declarações de voto pela deputada Maria da Piedade Policarpo e pelo presidente da Assembleia.
+Foram apresentadas declarações de voto pela deputada [nome] e pelo presidente da Assembleia.
 
 Regulamento do Plano de Pormenor da Quinta dos Barris - Alcochete
 

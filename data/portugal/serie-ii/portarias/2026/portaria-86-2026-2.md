@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1051704481:por
 title: Portaria n.º 86/2026/2
 short_title: null
-summary: Louva e concede a Medalha de Serviços Distintos, grau prata, ao 23482, Capitão-de-Mar-e-Guerra, Luís Pedro Correia
-  Policarpo.
+summary: Louva e concede a Medalha de Serviços Distintos, grau prata, ao [número], Capitão-de-Mar-e-Guerra, [nome].
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +88,9 @@ validation:
 
 # Portaria n.º 86/2026/2
 
-Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o 23482, Capitão-de-Mar-e-Guerra, Luís Pedro Correia Policarpo, pelos serviços excecionais, relevantes e distintos prestados ao Estado Português e às Forças Armadas, ao longo de cerca de quarenta anos, marcados por elevado profissionalismo, competência técnica, lealdade institucional e permanente dedicação à causa pública.
+Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o [número], Capitão-de-Mar-e-Guerra, [nome], pelos serviços excecionais, relevantes e distintos prestados ao Estado Português e às Forças Armadas, ao longo de cerca de quarenta anos, marcados por elevado profissionalismo, competência técnica, lealdade institucional e permanente dedicação à causa pública.
 
-Licenciado em Ciências Militares Navais pela Escola Naval, o Capitão-de-Mar-e-Guerra Luís Policarpo construiu um percurso profissional de elevado nível, sustentado numa sólida formação académica e técnica, tendo-se especializado de forma muito relevante em diversas áreas, nomeadamente guerra eletrónica, planeamento, cibersegurança e gestão de crises.
+Licenciado em Ciências Militares Navais pela Escola Naval, o Capitão-de-Mar-e-Guerra [nome] construiu um percurso profissional de elevado nível, sustentado numa sólida formação académica e técnica, tendo-se especializado de forma muito relevante em diversas áreas, nomeadamente guerra eletrónica, planeamento, cibersegurança e gestão de crises.
 
 Ao longo da sua carreira, evidenciou excecionais capacidades de análise, planeamento, liderança e aconselhamento, destacando-se no desempenho das funções de assessor militar do General Chefe do Estado-Maior-General das Forças Armadas, Oficial de Estado-Maior na Divisão de Operações do Estado-Maior-General das Forças Armadas e Oficial de Planeamento e de Informações em comandos nacionais e da Organização do Tratado do Atlântico Norte (OTAN).
 
@@ -99,9 +100,9 @@ Destacou-se ainda pela condução exemplar dos exercícios de elevada relevânci
 
 É igualmente de enaltecer a sua ação na coordenação de reuniões bilaterais e multilaterais no contexto da responsabilidade nacional pelo desenvolvimento do Processo de Planeamento da OTAN (NDPP), bem como na elaboração dos contributos de apoio às cimeiras, reuniões ministeriais e encontros dos diretores de Política de Defesa, evidenciando elevado domínio técnico e visão estratégica.
 
-Pela ampla diversidade e elevada relevância das funções desempenhadas, pelo excecional desempenho demonstrado ao longo de toda a sua carreira e pela afirmação constante de elevadas qualidades pessoais, morais e profissionais, o Capitão-de-Mar-e-Guerra Luís Pedro Correia Policarpo é amplamente merecedor de público louvor. Os serviços por si prestados contribuíram de forma altamente honrosa e distinta para o prestígio das Forças Armadas, da Defesa Nacional e de Portugal, pelo que devem ser considerados extraordinários, relevantes e distintos.
+Pela ampla diversidade e elevada relevância das funções desempenhadas, pelo excecional desempenho demonstrado ao longo de toda a sua carreira e pela afirmação constante de elevadas qualidades pessoais, morais e profissionais, o Capitão-de-Mar-e-Guerra [nome] é amplamente merecedor de público louvor. Os serviços por si prestados contribuíram de forma altamente honrosa e distinta para o prestígio das Forças Armadas, da Defesa Nacional e de Portugal, pelo que devem ser considerados extraordinários, relevantes e distintos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Serviços Distintos, grau prata, ao 23482, Capitão-de-Mar-e-Guerra, Luís Pedro Correia Policarpo.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Serviços Distintos, grau prata, ao [número], Capitão-de-Mar-e-Guerra, [nome].
 
 11 de fevereiro de 2026. - O Ministro da Defesa Nacional, Nuno Melo.
 

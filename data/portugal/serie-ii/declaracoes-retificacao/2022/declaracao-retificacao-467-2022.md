@@ -4,8 +4,7 @@ id: pt:dre:183796766:por
 title: Declaração de Retificação n.º 467/2022
 short_title: null
 summary: Republicação do anexo do Despacho n.º 5336/2022, de 22 de abril, publicado no Diário da República, 2.ª série, n.º
-  86, de 4 de maio de 2022, que designa para exercer as funções de técnica especialista do Gabinete a Doutora Marta Sofia
-  Verdasca de Andrade
+  86, de 4 de maio de 2022, que designa para exercer as funções de técnica especialista do Gabinete a Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,44 +98,12 @@ validation:
 
 # Declaração de Retificação n.º 467/2022
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 86, de 4 de maio de 2022, o anexo do [Despacho n.º 5336/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5336-2022-182937611), de 22 de abril de 2022, que, em conformidade com o disposto no seu n.º 4 do mencionado despacho e ao abrigo do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designa para exercer as funções de técnica especialista do Gabinete, a Doutora Marta Sofia Verdasca de Andrade, procede-se à republicação integral deste anexo, que contém a respetiva nota curricular.
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 86, de 4 de maio de 2022, o anexo do [Despacho n.º 5336/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5336-2022-182937611), de 22 de abril de 2022, que, em conformidade com o disposto no seu n.º 4 do mencionado despacho e ao abrigo do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designa para exercer as funções de técnica especialista do Gabinete, a Doutora [nome], procede-se à republicação integral deste anexo, que contém a respetiva nota curricular.
 
 11 de maio de 2022. - O Ministro das Finanças, Fernando Medina Maciel Almeida Correia.
 
 ## ANEXO — Nota curricular
 
-1 - Dados pessoais:
-
-Nome: Marta Sofia Verdasca de Andrade;
-
-Data de nascimento: 28 de novembro de 1982.
-
-2 - Formação académica:
-
-Mestre em Finanças pela Nova School of Business & Economics (2015);
-
-Doutorada em Gestión de la Globalización y adaptación al cambio Facultad de Ciencias Economicas y Empresariales de la Universidad de Sevilla, com defesa de tese sobre o tema «Gestión del Conocimiento: La eficiencia técnica de los hospitales portugueses» (2012);
-
-Programa Avançado em Parcerias Público-Privadas pela Universidade Católica Portuguesa (2006);
-
-Mestre em Gestión de la Globalización y adaptación al cambio pela Facultad de Ciencias Economicas y Empresariales de la Universidad de Sevilla (2006);
-
-Licenciada em Economia pela Faculdade de Economia da Universidade Nova de Lisboa (Nova School of Business & Economics) (2004).
-
-3 - Experiência profissional:
-
-Técnica especialista do Gabinete da Secretária de Estado do Orçamento do XXII Governo Constitucional (de junho de 2020 a março de 2022);
-
-Técnica especialista do Gabinete do Ministro de Estado e das Finanças do XXII Governo Constitucional (de outubro de 2019 a junho de 2020)
-
-Técnica especialista do Gabinete do Ministro das Finanças do XXI Governo Constitucional (de janeiro de 2016 a outubro de 2019);
-
-Coordenadora do Núcleo de Gestão Orçamental do Instituto de Gestão Financeira e Equipamentos da Justiça (de novembro de 2014 a janeiro de 2016);
-
-Técnica superior da Direção-Geral do Orçamento (2009-2014);
-
-Responsável pela Área Financeira e de Recursos Humanos da Embaixada dos Países Baixos em Lisboa (2007);
-
-Financial controller and reporting junior do Grupo Português de Saúde (2005-2006).
+[…]
 
 315320464

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -489,7 +491,7 @@ Motivo da consulta: Investigação Trabalhos académicos Outro
 
 Descrição do pedido:
 
-Reprodução: Sim Não Sob a forma de:
+Reprodução: [nome] a forma de:
 
 Dispositivo digital de uso pessoal:
 

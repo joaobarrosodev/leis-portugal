@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1335/2003 - AP. - Por deliberação do conselho de administração de 11 de Julho de 2003:
 
-Rosa Isabel Soares Sousa e Sandrine de Almeida - nomeadas, após concurso externo geral de ingresso, técnicas de 2.ª classe, escalão 1, índice 112 da carreira técnica de diagnóstico e terapêutica, áreas de análises clínicas e de saúde pública e cardiopneumologia, respectivamente, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeadas, após concurso externo geral de ingresso, técnicas de 2.ª classe, escalão 1, índice 112 da carreira técnica de diagnóstico e terapêutica, áreas de análises clínicas e de saúde pública e cardiopneumologia, respectivamente, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Agosto de 2003. - O Administrador-Delegado, António Augusto Paul.

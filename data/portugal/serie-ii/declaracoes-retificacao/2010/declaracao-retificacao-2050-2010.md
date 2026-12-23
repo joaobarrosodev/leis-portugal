@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ Declaração de rectificação n.º 2050/2010
 
 Através do aviso n.º 15 726/2010, publicado no Diário da República, 2.ª série, n.º 152, de 6 de Agosto de 2010, foi aberto procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego pública por tempo indeterminado para o preenchimento de 11 postos de trabalho de técnico superior, área de serviço social, no âmbito regional do mapa de pessoal da ARS Algarve, I. P.
 
-Considerando que o pedido de Elisabete Marta Rodrigues Fortunato de escusa de presidente do júri foi deferido, nos termos do artigo 50.º do CPA, por despacho do presidente do conselho directivo de 23 de Setembro de 2010, torna-se pública a nova composição do júri:
+Considerando que o pedido de [nome] de escusa de presidente do júri foi deferido, nos termos do artigo 50.º do CPA, por despacho do presidente do conselho directivo de 23 de Setembro de 2010, torna-se pública a nova composição do júri:
 
-«Presidente - Sandra Marisa Ferreira Castro Sequeiros, técnica superior de serviço social - ACES Barlavento.
+«Presidente - [nome], técnica superior de serviço social - ACES Barlavento.
 
 Vogais efectivos:
 
-1.º Maria Manuela Pedro Gonçalves, técnica superior de serviço social - ACES Sotavento.
+1.º [nome], técnica superior de serviço social - ACES Sotavento.
 
-2.º Alice Maria dos Reis Calado Gomes, técnica superior de serviço social - ACES Barlavento.
+2.º [nome], técnica superior de serviço social - ACES Barlavento.
 
 Vogais suplentes:
 
-1.º Sílvia Duarte Correia da Rosa, técnica superior de serviço social - ACES Central.
+1.º [nome], técnica superior de serviço social - ACES Central.
 
-2.º Sandra de Fátima Nobre Vaz, técnica superior de serviço social - ACES Central.»
+2.º [nome], técnica superior de serviço social - ACES Central.»
 
 23 de Setembro de 2010. - O Presidente do Conselho Directivo, Rui Eugénio Ferreira Lourenço.
 

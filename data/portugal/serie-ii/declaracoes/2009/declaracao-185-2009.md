@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 185/2009
 
-Declara-se que fica sem efeito a inclusão da ex-subscritora Maria Helena Pimenta Costa Machado Gameiro Santos, professora, no Diário da República, n.º 237, de 9 de Dezembro de 2008 (aviso n.º 29 043/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão da ex-subscritora [nome], professora, no Diário da República, n.º 237, de 9 de Dezembro de 2008 (aviso n.º 29 043/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 29 de Maio de 2009. - O Vogal do Conselho Directivo, Norberto Rosa.
 

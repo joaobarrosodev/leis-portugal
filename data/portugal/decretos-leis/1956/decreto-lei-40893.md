@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40893-1956-299775
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40893-1956-299775
+  content_url: https://files.diariodarepublica.pt/1s/1956/12/26700/18851885.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:22:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0ed3c8446d56bc65c12689c7928fbb7490aa8ed73014561c085df628c8cd9889
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:22:30Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40893
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/26700/18851885.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/26700/18851885.pdf)
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Fica o Instituto Nacional de Estatística autorizado a recrutar os indivíduos julgados indispensáveis à execução de quaisquer inquéritos estatísticos e trabalhos ordenados ou aprovados pela Presidência do Conselho.
+
+§ único. A admissão e o despedimento dos indivíduos n que se refere o corpo deste artigo serão efectuados por simples despacho ministerial e com dispensa de quaisquer formalidades legais, incluindo o visto do Tribunal de Contas.
+
+Art. 2.º Os indivíduos admitidos ao abrigo deste decreto-lei serão abonados duma remuneração mensal, variável conforme os trabalhos a que forem destinados.
+
+§ 1.º A remuneração para os indivíduos executantes nunca será superior à dos aspirantes do quadro do Instituto Nacional de Estatística.
+
+§ 2.º Para os indivíduos que não sejam apenas executantes e a quem forem cometidas funções de direcção ou orientação nestes trabalhos ou inquéritos ser-lhes-á atribuída uma rTemuneração nunca superior à do grupo L do artigo 12.º do Decreto-Lei n.º 26 115, de 23 de Novembro de 1935.
+
+Art. 3.º Aos agentes e demais indivíduos encarregados da distribuição, recolha e centralização dos instrumentos de notação utilizados nestes inquéritos ou trabalhos poderão ser também atribuídas remunerações.
+
+Art. 4.º Os abonos referidos nos artigos 2.º e 3.º deste decreto-lei serão, sob proposta do director do Instituto, fixados pelo Ministro da Presidência, mediante acordo do Ministro das Finanças.
+
+Art. 5.º Todas as despesas resultantes destes trabalhos ou inquéritos serão processadas e mandadas pagar de conta de verba global especialmente inscrita para este fim no orçamento do Ministério das Finanças.
+
+Art..6.º Fica revogado o Decreto-Lei n.º 39 534, de 9 de Fevereiro de 1954.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 10 de Dezembro de 1956. — Francisco HriGINO CravEIRO Lores- António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negretros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aquiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.
+
+Para ser presente à Assembleia Nacional.

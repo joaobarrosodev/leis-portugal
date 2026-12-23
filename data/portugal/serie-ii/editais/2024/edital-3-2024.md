@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,7 +147,7 @@ Nos termos do disposto nos artigos 3.º, 5.º, 10.º-B, 15.º, 15.º-A, 17.º e 
 
 7.3 - Deverá ser detentor do requisito referido em 7.1 até à data do termo do prazo para a apresentação das candidaturas ao presente concurso.
 
-8 - Candidaturas - As candidaturas deverão ser formalizadas mediante requerimento dirigido ao Senhor Presidente do Instituto Politécnico de Lisboa e remetidas para o seguinte endereço eletrónico: cd.pa.dm.EPEAE.05@isel.pt.
+8 - Candidaturas - As candidaturas deverão ser formalizadas mediante requerimento dirigido ao Senhor Presidente do Instituto Politécnico de Lisboa e remetidas para o seguinte endereço eletrónico: [número].
 
 9 - Elementos a constar do requerimento - Dos requerimentos deverão constar, obrigatoriamente, os seguintes elementos: nome completo, filiação, data e local de nascimento, número e data do bilhete de identidade/cartão do cidadão, residência e número de telefone, estado civil, grau académico e respetiva classificação final, categoria profissional e cargo que atualmente ocupa, identificação do concurso a que se candidata e Diário da República que publicita o presente edital, e ainda, todos os elementos que permitam ajuizar sobre aptidões dos interessados.
 
@@ -205,23 +207,23 @@ k) Outras experiências consideradas relevantes para o concurso.
 
 13 - Júri - Por despacho do Presidente do Instituto Politécnico de Lisboa, de 26.10.2023 publicado pelo [Despacho n.º 11362/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11362-2023-223899970), no Diário da República, 2.ª série, N.º 215, de 7 de novembro, retificado pela [Declaração de Retificação n.º 926/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/926-2023-229911859) publicada no Diário da República, 2.ª série, n.º 238, de 12 de dezembro, o Júri terá a seguinte composição:
 
-Presidente: José Leonel Linhares da Rocha, Professor Coordenador e Presidente do Departamento de Matemática do Instituto Superior de Engenharia de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+Presidente: [nome], Professor Coordenador e Presidente do Departamento de Matemática do Instituto Superior de Engenharia de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais Efetivos:
 
-Manuel González Scotto, Professor Catedrático do Instituto Superior Técnico, da Universidade de Lisboa;
+[nome], Professor Catedrático do Instituto Superior Técnico, da Universidade de Lisboa;
 
-Paulo de Jesus Infante dos Santos, Professor Associado da Escola de Ciências e Tecnologia da Universidade de Évora;
+[nome], Professor Associado da Escola de Ciências e Tecnologia da Universidade de Évora;
 
-Isabel Cristina Maciel Natário, Professora Associada da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+[nome], Professora Associada da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Sandra Maria da Silva Figueiredo Aleixo, Professora Coordenadora com Agregação, do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+[nome], Professora Coordenadora com Agregação, do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
 Vogais Suplentes:
 
-Sandra Cristina Dias Nunes, Professora Coordenadora da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
+[nome], Professora Coordenadora da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
 
-José Manuel de Oliveira Pires, Professor Coordenador do Instituto Superior de Contabilidade e Administração de Lisboa, do Instituto Politécnico de Lisboa.
+[nome], Professor Coordenador do Instituto Superior de Contabilidade e Administração de Lisboa, do Instituto Politécnico de Lisboa.
 
 14 - Critérios de seleção e ordenação dos candidatos - Em conformidade com o disposto no artigo 15.º-A e 23.º do ECPDESP, e no artigo 26.º do [Despacho n.º 1979/2010](https://diariodarepublica.pt/dr/detalhe/despacho/1979-2010-2857794), publicado no Diário da República, 2.ª série, n.º 19, de 28 de janeiro, retificado pela Declaração de Retificação n.º 244/2010, publicada no Diário da República, 2.ª série, n.º 26, de 8 de fevereiro, o Júri aprovou os seguintes critérios, indicadores e ponderações, com vista à avaliação e seriação dos candidatos, devendo o respetivo curriculum vitae ser organizado e ordenado de acordo com os mesmos. Cada membro do Júri valoriza cada uma das componentes seguintes para cada candidato.
 

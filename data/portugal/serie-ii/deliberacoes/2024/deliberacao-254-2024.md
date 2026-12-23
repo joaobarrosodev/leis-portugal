@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +108,9 @@ Para a Unidade de Cultura, foram criadas duas divisões: a Divisão de Patrimón
 
 Com as novas atribuições e transferência de competências em matéria de Cultura, cometidas à CCDR Lisboa e Vale do Tejo, I. P., importa dotar a referida Unidade de Cultura com o necessário e adequado dirigente intermédio de 1.º grau;
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Cristina Alexandra Polena Pacheco, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Diretora da Unidade de Cultura deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Diretora da Unidade de Cultura deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Diretora, cargo de direção intermédia de 1.º grau, da Unidade de Cultura, depois de ponderado o curriculum e desempenho da Mestre Cristina Alexandra Polena Pacheco, o Conselho Diretivo deliberou pela sua designação em regime de substituição, com efeitos a 22 de janeiro de 2024, para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Diretora, cargo de direção intermédia de 1.º grau, da Unidade de Cultura, depois de ponderado o curriculum e desempenho da Mestre [nome], o Conselho Diretivo deliberou pela sua designação em regime de substituição, com efeitos a 22 de janeiro de 2024, para o exercício do cargo.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
@@ -118,22 +120,6 @@ A nota curricular consta em anexo.
 
 Nota Curricular
 
-Dados Pessoais
-
-Nome: Cristina Alexandra Polena Pacheco
-
-Data de nascimento: 18 de agosto de 1973
-
-Habilitações académicas e Formação Profissional
-
-Licenciatura em História pela Faculdade de Letras da Universidade de Lisboa (1995)
-
-Mestrado em História Contemporânea, pela Faculdade de Letras da Universidade de Lisboa. (1999)
-
-Curso de Gestão Pública na Administração Local (GEPAL), ministrado pela Fundação CEFA (2015)
-
-Experiência Profissional
-
-Chefe de Divisão de Museus, Monumentos, Palácios e Credenciação do Departamento de Museus, Monumentos e Palácios da Direção-Geral do Património Cultural (12 de setembro de 2022 a 31 de dezembro de 2023); Chefe de Divisão de Museus e Credenciação do Departamento de Museus, Conservação e Credenciação da Direção-Geral do Património Cultural (01 de agosto de 2018 a 11 de setembro de 2022); Técnica Superior do Departamento de Museus, Conservação e Credenciação da Direção Geral do Património Cultural (01 de dezembro de 2017 a 31 de julho de 2018); Técnica Superior da Divisão de Promoção de Saúde do Departamento de Desenvolvimento e Habitação Social da Câmara Municipal de Cascais (2015-2017); Chefe de Divisão de Animação, Promoção e Patrimónios Culturais da Câmara Municipal de Cascais (2014-2015), unidade orgânica que compreendia a gestão de Museus, Património Histórico-Cultural, Auditórios Municipais, Bibliotecas Municipais, Biblioteca Digital, Rede de Bibliotecas Escolares, Programação Cultural, Protocolos e Parcerias, Coletividades de Cultura e Recreio e Setor de Apoio à Edição; Chefe de Divisão de Animação e Promoção Cultural da Câmara Municipal de Cascais (2013-2014), unidade orgânica que compreendia a gestão de Bibliotecas Municipais, Biblioteca Digital, Rede de Bibliotecas Escolares, Auditórios Municipais e Programação Cultural, Protocolos e Parcerias; Chefe de Divisão de Bibliotecas e Arquivos da Câmara Municipal de Cascais (2011-2012), unidade orgânica que compreendia a gestão de Bibliotecas Municipais, Rede de Bibliotecas Escolares, Arquivo Histórico e Intermédio; Chefe de Gabinete do Presidente da Câmara Municipal de Cascais (2005-2011); Técnica Superior do Instituto de Cultura e Estudos Sociais, em Cascais (1998-2005).
+[…]
 
 317344655

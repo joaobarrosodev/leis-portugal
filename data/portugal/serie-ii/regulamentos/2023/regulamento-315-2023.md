@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1303,61 +1305,61 @@ Para constar e surtir os devidos efeitos se publica a presente alteração, que 
 
 ## ANEXO A — Pontos de apoio social descentralizado
 
-Associação de Sol. Social e Cul. para o Desenvolvimento de Rans | Técnico: Daniela Brito
+Associação de Sol. Social e Cul. para o Desenvolvimento de Rans | Técnico: [nome]
 
-Telefone: 255 720 133/918 655 191 | E-mail: asscdrans@gmail.com
+Telefone: [número]/[número] | E-mail: [número]
 
-Associação de Solidariedade Social de Vila Cova | Técnico: Carmo Barbosa
+Associação de Solidariedade Social de Vila Cova | Técnico: [nome]
 
-Telefone: 255 941 313/924 402 898 | E-mail: a.s.s.vilacova@gmail.com
+Telefone: [número]/[número] | E-mail: [número]
 
-Associação para o Desenvolvimento de Lagares | Técnico: Daniela Pereira
+Associação para o Desenvolvimento de Lagares | Técnico: [nome]
 
-Telefone: 255 752 382/ 912 343 221 | E-mail: geral.rc@adlagares.com
+Telefone: [número]/ [número] | E-mail: geral.rc@adlagares.com
 
-Associação para o Desenvolvimento de Boelhe | Técnico: Liliana Santos
+Associação para o Desenvolvimento de Boelhe | Técnico: [nome]
 
-Telefone: 255 941 110 | E-mail: adfboelhe@gmail.com
+Telefone: [número] | E-mail: [número]
 
-Associação para o Desenvolvimento Duas Igrejas | Técnico: Fernanda Nogueira
+Associação para o Desenvolvimento Duas Igrejas | Técnico: [nome]
 
-Telefone: 919 341 334 | E-mail: addi@sapo.pt
+Telefone: [número] | E-mail: [número]
 
-Associação para o Desenvolvimento da Freguesia de Rio Mau | Técnico: Daniela Soares
+Associação para o Desenvolvimento da Freguesia de Rio Mau | Técnico: [nome]
 
-Telefone: 255 677 100/961 026 622 | E-mail: aapdfriomau@gmail.com
+Telefone: [número]/[número] | E-mail: [número]
 
-Associação para o Desenvolvimento de Paço de Sousa | Técnico: Ana Nunes
+Associação para o Desenvolvimento de Paço de Sousa | Técnico: [nome]
 
-Telefone: 255 094 797/912 758195 | E-mail: assdvps@gmail.com
+Telefone: [número]/[número] | E-mail: [número]
 
-Associação para o Desenvolvimento de Rio de Moinhos | Técnico: Ana Augusta Silva
+Associação para o Desenvolvimento de Rio de Moinhos | Técnico: [nome]
 
-Telefone: 255 610 510 | E-mail: adrm1994@gmail.com
+Telefone: [número] | E-mail: [número]
 
-Associação para o Desenvolvimento de S. Mamede de Canelas | Técnico: Tânia Pinto
+Associação para o Desenvolvimento de S. Mamede de Canelas | Técnico: [nome]
 
-Telefone: 255 617 060/968 998 819 | E-mail: a.d.s.m.c@sapo.pt
+Telefone: [número]/[número] | E-mail: [número]
 
-Casa do Povo de Peroselo | Técnico: Liane Correia
+Casa do Povo de Peroselo | Técnico: [nome]
 
-Telefone: 255 941 077 | E-mail: casa.povo.peroselo@mail.telepac.pt
+Telefone: [número] | E-mail: [número]
 
-Centro Social e Cultural de Abragão | Técnico: Afonso Rocha
+Centro Social e Cultural de Abragão | Técnico: [nome]
 
-Telefone: 255 942 856 | E-mail: cscabragao@iol.pt
+Telefone: [número] | E-mail: [número]
 
-Centro Social e Paroquial Imaculado Coração de Maria de Irivo | Técnico: Margarida Moreira
+Centro Social e Paroquial Imaculado Coração de Maria de Irivo | Técnico: [nome]
 
-Telefone: 255 755 900 | E-mail: geral@cicm.pt
+Telefone: [número] | E-mail: geral@cicm.pt
 
-Centro Social e Paroquial St. Estevão de Oldrões | Técnico: Elisabete Rocha
+Centro Social e Paroquial St. [nome] | Técnico: [nome]
 
-Telefone: 255 616 633 | E-mail: csp.oldroes@gmail.com
+Telefone: [número] | E-mail: [número]
 
-Centro Social de Recezinhos - CSR | Técnico: Joana Sousa
+Centro Social de Recezinhos - CSR | Técnico: [nome]
 
-Telefone: 255 735 269 | E-mail: csrecesinhos@gmail.com
+Telefone: [número] | E-mail: [número]
 
 ## ANEXO B — Documentos gerais
 
@@ -1403,25 +1405,25 @@ Outros documentos que a Câmara Municipal de Penafiel considere necessários.
 
 Balcão Social Associação para o Desenvolvimento de Lagares
 
-Tlf. 255 752 382 - Daniela Pereira
+Tlf. [número] - [nome]
 
 Atendimento: terças e quintas-feiras das 14:30 às 16:30h
 
 Loja Social da Associação de Solidariedade Social de Vila Cova
 
-Tlf. 255 941 313 - Carmo Barbosa
+Tlf. [número] - [nome]
 
 Atendimento: quinta-feira das 14:00 às 16:00h
 
-Loja Solidária do Pinheiro
+[nome]
 
-Tlf. 255 612 871/255 612 774 /918 446 364 - Manuel Luís
+Tlf. 255 612 871/255 612 774 /[número] - [nome]
 
 Atendimento: terças e quintas-feiras das 20:00 às 21:00h
 
 Loja Social - Penafiel Solidário em Rio de Moinhos
 
-Tlf. 914 088 670 - Germano Ferreira
+Tlf. [número] - [nome]
 
 Atendimento: terças e quintas-feiras das 16:00 às 18:00h e sábados das 10:00 às 12:00h
 
@@ -1433,13 +1435,13 @@ Atendimento: segundas-feiras das 09:00h às 12:30h
 
 Loja Social do Centro Social e Paroquial Sto. Estevão de Oldrões
 
-Tlf. 255 616 633 - Elisabete Rocha
+Tlf. [número] - [nome]
 
 Atendimento: segunda a sexta-feira das 09:00h às 13:00h e das 14:00h às 17:30h
 
 Loja Social de Paço de Sousa
 
-Tlf. 912 163 569 - Miguel Rodrigues
+Tlf. [número] - [nome]
 
 Atendimento: Sextas e Sábados das 15.00h às 17.00h
 

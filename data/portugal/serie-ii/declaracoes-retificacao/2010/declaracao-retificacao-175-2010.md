@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 175/2010
 
 Por ter saído com inexactidão o despacho (extracto) n.º 1064/2010, inserto no Diário da República, 2.ª série, n.º 10, de 15 de Janeiro, a p. 2199, rectifica-se que, onde se lê «enfermeiro principal» deve ler-se «enfermeiro-chefe».
 
-Data: 22 de Janeiro de 2010. - Nome: José Albino e Silva, Cargo: Vogal Executivo.
+Data: 22 de Janeiro de 2010. - Nome: [nome]: Vogal Executivo.
 
 202832176

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,14 +76,14 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:56919643:por
-  label: Tornada pública a renovação da nomeação como Juiz de Paz de Perpétua Isabel dos Santos Pereira pelo(a) Declaração
-    n.º 161/2014 - Diário da República n.º 180/2014, Série II de 2014-09-18
+  label: Tornada pública a renovação da nomeação como Juiz de Paz de [nome] pelo(a) Declaração n.º 161/2014 - Diário da República
+    n.º 180/2014, Série II de 2014-09-18
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/161-2014-56919643
   date: '2014-09-18'
 - type: amended_by
   target: pt:dre:56919644:por
-  label: Tornada pública a renovação da nomeação como Juiz de Paz de Daniela dos Santos Costa Braga de Oliveira pelo(a) Declaração
-    n.º 162/2014 - Diário da República n.º 180/2014, Série II de 2014-09-18
+  label: Tornada pública a renovação da nomeação como Juiz de Paz de [nome] pelo(a) Declaração n.º 162/2014 - Diário da República
+    n.º 180/2014, Série II de 2014-09-18
   source: null
   date: '2014-09-18'
 article_structure:
@@ -102,14 +104,14 @@ validation:
 
 O Conselho de Acompanhamento dos Julgados de Paz deliberou, em 13 de Outubro de 2011, as seguintes nomeações de juízas de paz por um triénio:
 
-Deliberação n.º 56/2011. - Atento o disposto no artigo 25.º da Lei n.º 78/2011, de 13 de Julho, o Conselho de Acompanhamento dos Julgados de Paz delibera ratificar o deferimento do respectivo requerimento da juíza de paz Dr.ª Perpétua Isabel dos Santos Pereira e nomeação para um novo triénio, como juíza de paz, iniciado após o termo do anterior triénio.
+Deliberação n.º 56/2011. - Atento o disposto no artigo 25.º da Lei n.º 78/2011, de 13 de Julho, o Conselho de Acompanhamento dos Julgados de Paz delibera ratificar o deferimento do respectivo requerimento da juíza de paz Dr.ª [nome] e nomeação para um novo triénio, como juíza de paz, iniciado após o termo do anterior triénio.
 
 Sem necessidade de nova posse, visto que continua no mesmo Julgado de Paz de Terras de Bouro.
 
-Deliberação n.º 57/2011. - Atento o disposto no artigo 25.º da Lei n.º 78/2011, de 13 de Julho, o Conselho de Acompanhamento dos Julgados de Paz delibera ratificar o deferimento do respectivo requerimento da juíza de paz Dr.ª Daniela dos Santos Costa e nomeação para um novo triénio, como juíza de paz, iniciado após o termo do anterior triénio.
+Deliberação n.º 57/2011. - Atento o disposto no artigo 25.º da Lei n.º 78/2011, de 13 de Julho, o Conselho de Acompanhamento dos Julgados de Paz delibera ratificar o deferimento do respectivo requerimento da juíza de paz Dr.ª [nome] e nomeação para um novo triénio, como juíza de paz, iniciado após o termo do anterior triénio.
 
 Sem necessidade de nova posse, visto que continua no mesmo Julgado de Paz de Agrupamento de concelhos sediado em Tarouca.
 
-19 de Outubro de 2011 - O Presidente, J. O. Cardona Ferreira.
+19 de Outubro de 2011 - O Presidente, [nome].
 
 205258831

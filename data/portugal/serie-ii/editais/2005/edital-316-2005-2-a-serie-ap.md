@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,7 +167,7 @@ Preâmbulo
 
 O [Decreto-Lei n.º 295/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-1998-241646), de 22 de Setembro, que transpôs para o direito interno a Directiva n.º 95/16/CE, de 29 de Junho, e que veio uniformizar os princípios gerais de segurança a que devem obedecer os ascensores e respectivos componentes de segurança e definir os requisitos necessários à sua colocação no mercado, assim como a avaliação de conformidade e marcação CE de conformidade, apenas regula a concepção, o fabrico, a instalação, os ensaios e o controlo final das instalações.
 
-Mantém-se em vigor, relativamente ao licenciamento e à fiscalização das condições de segurança dos elevadores, ascensores e monta-cargas, o [Decreto-Lei n.º 131/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1987-662150), de 17 de Março, que aprovou o Regulamento do Exercício da Actividade das Associações Inspectoras de Elevadores Eléctricos, aprovado pelo Decreto-Lei n.º 513/70, de 30 de Outubro, alterado pelo [Decreto Regulamentar n.º 13/80](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-1980-473932), de 16 de Maio, para os novos elevadores. Simplesmente, as disposições do [Decreto-Lei n.º 131/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1987-662150), de 17 de Março, com a redacção conferida pelo [Decreto-Lei n.º 110/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-1991-475949), de 18 de Março, não se aplicam aos elevadores instalados a partir de 1 de Julho de 1999, segundo se estabelece no [Decreto-Lei n.º 295/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-1998-241646), de 22 de Setembro, pelo que se impõe regular as condições de manutenção dos elevadores instalados a partir daquela data.
+Mantém-se em vigor, relativamente ao licenciamento e à fiscalização das condições de segurança dos elevadores, ascensores e monta-cargas, o [Decreto-Lei n.º 131/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1987-662150), de 17 de Março, que aprovou o Regulamento do Exercício da Actividade das Associações [nome], aprovado pelo Decreto-Lei n.º 513/70, de 30 de Outubro, alterado pelo [Decreto Regulamentar n.º 13/80](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-1980-473932), de 16 de Maio, para os novos elevadores. Simplesmente, as disposições do [Decreto-Lei n.º 131/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1987-662150), de 17 de Março, com a redacção conferida pelo [Decreto-Lei n.º 110/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-1991-475949), de 18 de Março, não se aplicam aos elevadores instalados a partir de 1 de Julho de 1999, segundo se estabelece no [Decreto-Lei n.º 295/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-1998-241646), de 22 de Setembro, pelo que se impõe regular as condições de manutenção dos elevadores instalados a partir daquela data.
 
 No que respeita aos monta-cargas, escadas mecânicas e tapetes rolantes, o [Decreto-Lei n.º 320/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2001-577359), de 12 de Dezembro, relativamente às regras de colocação no mercado e entrada em serviço das máquinas e respectivos componentes de segurança, transpôs para o direito interno a Directiva n.º 98/37/CE, de 22 de Junho, e reuniu num só diploma as disposições legais e regulamentares em vigor na matéria.
 
@@ -285,7 +287,7 @@ e) Entidade inspectora (EI) a empresa habilitada a efectuar inspecções a insta
 
 ###### Artigo 9.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daqueles, devem participar, por escrito, à Câmara Municipal todos os acidentes ocorridos em instalações, no prazo máximo de três dias após a ocorrência, devendo esta comunicação ser imediata no caso de haver vítimas mortais.
+1 - [nome] e os proprietários das instalações, directamente ou através daqueles, devem participar, por escrito, à Câmara Municipal todos os acidentes ocorridos em instalações, no prazo máximo de três dias após a ocorrência, devendo esta comunicação ser imediata no caso de haver vítimas mortais.
 
 2 - Sempre que dos acidentes resultem mortes, ferimentos graves ou prejuízos materiais importantes, a EI procede à imediata imobilização e selagem das instalações, mediante determinação da Câmara Municipal, até ser feita uma inspecção às instalações a fim de ser elaborado relatório técnico que faça a descrição pormenorizada do acidente e até à supressão das deficiências das instalações.
 
@@ -327,7 +329,7 @@ e) Entidade inspectora (EI) a empresa habilitada a efectuar inspecções a insta
 
 2 - A primeira listagem a apresentar pelos instaladores, nos termos do número anterior, deve incluir todas as instalações colocadas em serviço após a publicação do [Decreto-Lei n.º 295/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-1998-241646), de 22 de Setembro.
 
-3 - As EMA devem entregar na Câmara Municipal, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações cuja manutenção sejam responsáveis.
+3 - [nome] devem entregar na Câmara Municipal, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações cuja manutenção sejam responsáveis.
 
 4 - A DPOM deverá organizar e manter actualizada uma listagem das datas em que devem ser requeridas e realizadas as inspecções periódicas, para efeitos do disposto no artigo 13.º, n.º 1, alínea b), do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro.
 

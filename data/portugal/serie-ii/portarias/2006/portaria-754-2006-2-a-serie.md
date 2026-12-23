@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -130,23 +132,23 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-António Martinho Rascoa Sarmento.
+[nome].
 
-Jorge Dias Firmino.
+[nome].
 
-Mário Fernando Rodrigues Bernardo.
+[nome].
 
 Representantes dos agricultores:
 
-Inácio José Saianda.
+[nome].
 
-José João Gomes Aldeagas.
+[nome].
 
-Representante das zonas de caça turísticas - Augusto Carneiro de Calça e Pina.
+Representante das zonas de caça turísticas - [nome].
 
-Autarca de freguesia - Joaquim Manuel Varela Pereira.
+Autarca de freguesia - [nome].
 
-Representante da Autoridade Florestal Nacional - Viriato Pascoal Lopes Alves.
+Representante da Autoridade Florestal Nacional - [nome].
 
 > Alterado pelo/a [Portaria n.º 1150/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1150-2009-2598875), publicado em 2009-11-02.
 

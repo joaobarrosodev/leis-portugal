@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 371/2003 (2.ª série)
 
-Portaria n.º 371/2003 (2.ª série). - Considerando que a licenciada Elisabete Lemos Costa Farinha Salgueiro, técnica superior de 1.ª classe, exerceu o cargo de chefe de divisão desde 16 de Janeiro de 1991 até 15 de Março de 1994;
+Portaria n.º 371/2003 (2.ª série). - Considerando que a licenciada [nome], técnica superior de 1.ª classe, exerceu o cargo de chefe de divisão desde 16 de Janeiro de 1991 até 15 de Março de 1994;
 
 Considerando que iniciou novas funções dirigentes em 15 de Março de 1994 e que, mantendo-se no seu exercício, requereu a criação antecipada do lugar de assessor principal;
 

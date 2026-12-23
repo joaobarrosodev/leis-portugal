@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:871917096:por
 title: Deliberação n.º 895/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Maria Adelaide Machado da Silva Loio no cargo de chefe da Divisão de Gestão
-  de Recursos Humanos da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Gestão de Recursos Humanos da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Maria Adelaide Machado da Silva Loio, no cargo de Chefe de Divisão de Gestão de Recursos Humanos.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Gestão de Recursos Humanos.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,36 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Maria Adelaide Machado da Silva Loio, natural de Coimbra, nascida a 2 de dezembro de 1963.
-
-2 - Habilitações literárias:
-
-Licenciatura em Geografia (Área de especialização em Ordenamento do Território e Desenvolvimento) pela Faculdades de Letras da Universidade de Coimbra, em 1999;
-
-Curso de Pós-Graduação em Direito do Emprego Público da Faculdade de Direito da Universidade de Coimbra, em 2009;
-
-Curso de Especialização em Gestão de Recursos Humanos, em 2017/2018
-
-3 - Experiência Profissional:
-
-1986-1999 - Oficial Administrativa na Secção de Pessoal da Divisão de Organização e Recursos Humanos da Comissão de Coordenação da Região Centro;
-
-1999-2000 - Estágio da carreira Técnica Superior na área de recursos humanos na Divisão de Organização e Recursos Humanos da Comissão de Coordenação da Região Centro;
-
-2000-2001 - Técnica Superior de 2.ª classe na Divisão de Organização e Recursos Humanos da Comissão de Coordenação e Desenvolvimento Regional do Centro;
-
-2001-2005 - Técnica Superior na Estrutura de Apoio Técnico ao Programa Operacional da Região Centro do III Quadro Comunitário de Apoio, nos Eixo I - Medida 1.1., 1.2, 1.3, 1.4 e Eixo II - AIBT "Ações Inovadoras de Dinamização das Aldeias" e na AIBT "Pinhal Interior";
-
-2005-2009 - Assessora no Gabinete de Apoio à Presidência da CCDRC;
-
-2009-2023 - Chefe de Divisão de Organização e Recursos Humanos.
-
-4 - Outras atividades:
-
-Recolha de elementos Estatísticos para o artigo "Apontamentos para a identificação de uma cidade: território, demografia e sociedade", de Rui Jacinto no livro: "A Guarda Formosa na Primeira Metade do Séc. XX", Coordenação de Jaime Ferreira;
-
-Apresentação da comunicação "Coimbra: cidade vivida vs cidade percecionada. Da Realidade à Utopia", em coautoria com Margarida Franca, sob coordenação da Prof. Doutor Fernanda Cravidão no V Colóquio de Geografia de Coimbra: os patrimónios e os lugares em 29 de abril de 2005.
+[…]
 
 317753487

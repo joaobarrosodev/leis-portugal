@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,14 +162,14 @@ j) Quatro exemplares dos diplomas dos cursos referido nos curriculum vitae.
 
 11 - O júri tem a seguinte composição:
 
-Presidente - Victor Manuel Fernandes Mendes, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Presidente - [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-Elmano da Fonseca Margato, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+[nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Constantino Vital Sopa Soares, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+[nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - Acácio João Galhardo Baptista, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - [nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
 17 de Outubro de 2003. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

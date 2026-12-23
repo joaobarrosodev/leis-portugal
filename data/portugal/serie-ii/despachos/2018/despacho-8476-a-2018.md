@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ A concretização destes objetivos partiu do reconhecimento da extensão dos doc
 
 Acresce que os documentos curriculares para o ensino básico e para o ensino secundário, aplicados ao longo das últimas três décadas, careciam de articulação entre si, tanto numa abordagem vertical como horizontal, bem como de uma atualização, já que, dada a sua dispersão temporal, resultaram de visões do currículo distintas e, em muitas situações, contraditórias.
 
-Neste enquadramento, tornou-se premente uma reorganização curricular, em convergência com o Perfil dos Alunos à Saída da Escolaridade Obrigatória. Com este propósito, num processo de estreita articulação com associações de professores e sociedades científicas, em parceria com peritos e outras entidades, foram identificadas aprendizagens essenciais, que permitissem uma efetiva flexibilização e gestão curriculares por parte das escolas e dos docentes.
+Neste enquadramento, tornou-se premente uma reorganização curricular, em convergência com o Perfil dos Alunos à [nome]. Com este propósito, num processo de estreita articulação com associações de professores e sociedades científicas, em parceria com peritos e outras entidades, foram identificadas aprendizagens essenciais, que permitissem uma efetiva flexibilização e gestão curriculares por parte das escolas e dos docentes.
 
 Estas aprendizagens essenciais correspondem a um conjunto comum de conhecimentos a adquirir, identificados como os conteúdos de conhecimento disciplinar estruturado, indispensáveis, articulados conceptualmente, relevantes e significativos, bem como de capacidades e atitudes a desenvolver obrigatoriamente por todos os alunos em cada área disciplinar ou disciplina, tendo, em regra, por referência o ano de escolaridade ou de formação. Os documentos designados por Aprendizagens Essenciais apresentam, ainda, o racional específico de cada disciplina, bem como as ações estratégicas de ensino orientadas para o Perfil dos Alunos, visando o desenvolvimento das áreas de competências nele inscritas.
 

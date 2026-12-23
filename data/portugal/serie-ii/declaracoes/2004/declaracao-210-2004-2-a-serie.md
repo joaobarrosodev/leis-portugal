@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Esta alteração foi registada em 20 de Julho de 2004 com o n.º 05.08.01.00/01-
 
 Minuta aprovada de parte da acta da sessão ordinária do dia 22 de Dezembro de 2003 com continuação em 8 de Janeiro de 2004.
 
-Ao 8.º dia do mês de Janeiro de 2004, nesta cidade de Albufeira, no Edifício dos Paços do Concelho do Município, realizou-se a continuação da sessão ordinária sob a presidência do seu presidente, Carlos Silva e Sousa, achando-se presente os membros Carlos Eduardo da Silva e Sousa, Pedro Manuel Trovão Ferro, Francisco João Magalhães Calhau, Vítor José Cabrita Neto, Carlos Duarte Vieira Gabriel, José Manuel Bota Sequeira, Manuel dos Anjos Meirinho, Carlos Sérgio Vieira Quintino, Fernando José dos Santos Anastácio, Miguel Alexandre Correia Mesquita, Fernando Cabrita Neves, Ricardo Jorge Coelho Clemente da Silva, Adriano Duarte de Horta e Nogueira Ferrão, Paulo Alexandre Figueiredo Freitas, Rui Miguel de Sousa Serôdio Bernardo, Francelina da Luz Rodrigues Lourenço, Hélder José Coelho Guerreiro, Adolfo Miguel Gregório, Manuel José Guerreiro Gonçalves, Francisco José Pereira Oliveira, Vítor José Correia Maria Vieira, presidente da Junta de Freguesia de Albufeira, presidente da Junta de Freguesia de Ferreiras, presidente da Junta de Freguesia da Guia e presidente da Junta de Freguesia de Paderne.
+Ao 8.º dia do mês de Janeiro de 2004, nesta cidade de Albufeira, no Edifício dos Paços do Concelho do Município, realizou-se a continuação da sessão ordinária sob a presidência do seu presidente, [nome], achando-se presente os membros [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], presidente da Junta de Freguesia de Albufeira, presidente da Junta de Freguesia de Ferreiras, presidente da Junta de Freguesia da Guia e presidente da Junta de Freguesia de Paderne.
 
 Da ordem de trabalhos, cuja convocatória foi atempadamente distribuída a cada um dos membros desta assembleia, constavam 12 pontos dos quais se transcreve a parte referente ao 12.º:
 

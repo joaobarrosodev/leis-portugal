@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais PILAV
 
-Alferes, o ASPOFG PILAV 134569 K, Jorge Eduardo Oliveira da Silva - AFA.
+Alferes, o ASPOFG PILAV [número] K, [nome] - AFA.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 

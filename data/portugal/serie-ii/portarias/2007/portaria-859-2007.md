@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2673380:por
 title: Portaria n.º 859/2007
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ MED (086014-L) Gilberto Abrantes Trindade
+summary: Promoção ao posto de TCOR do MAJ MED ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais MED:
 
 Tenente-coronel:
 
-MAJ MED Q (086014-L) Gilberto Abrantes Trindade, DS.
+MAJ MED Q ([número]) [nome], DS.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR MED (074470-A) João Pedro Sousa Martins Deyrieux Centeno, verificada em 1 de Agosto de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR MED ([número]) [nome], verificada em 1 de Agosto de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Agosto de 2007.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Regulamento n.º 176/2024
 
-Festival da Canção Infanto-Juvenil "Baleia de Marfim"
+Festival da Canção Infanto-Juvenil "[nome] de Marfim"
 
 Preâmbulo
 
@@ -102,11 +104,11 @@ Tendo presente o quadro atual de atribuições e competências das autarquias lo
 
 Cabe então às autarquias locais o apoio a atividades culturais de interesse municipal, bem como a projetos ou iniciativas, no âmbito cultural e recreativo, que possam ter um contributo significativo na promoção e afirmação do Município das Lajes do Pico, dando-lhe maior visibilidade nesta área.
 
-Tendo em consideração a consideração a dinâmica artístico musical do Município das Lajes do Pico, intitulado Concelho da Música, e tendo presente o atual quadro legal de atribuições e competências das autarquias locais, nomeadamente o estabelecido nos arts. 23.º/2, e) e 33.º/1, u) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, visando-se apoiar ou comparticipar, pelos meios adequados, no apoio a atividades de interesse municipal, de natureza social e cultural, decidiu proceder a uma redação do Regulamento do Festival da Canção Infanto-Juvenil "Baleia de Marfim".
+Tendo em consideração a consideração a dinâmica artístico musical do Município das Lajes do Pico, intitulado Concelho da Música, e tendo presente o atual quadro legal de atribuições e competências das autarquias locais, nomeadamente o estabelecido nos arts. 23.º/2, e) e 33.º/1, u) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, visando-se apoiar ou comparticipar, pelos meios adequados, no apoio a atividades de interesse municipal, de natureza social e cultural, decidiu proceder a uma redação do Regulamento do Festival da Canção Infanto-Juvenil "[nome] de Marfim".
 
-O Festival da Canção Infanto-juvenil Baleia de Marfim realiza-se desde 1997, com o objetivo de estimular nas crianças o gosto pela música, através da interpretação de temas originais adequados à sua faixa etária, contribuindo também para o aparecimento de novos autores e compositores de temas musicais infantis.
+O Festival da [nome] realiza-se desde 1997, com o objetivo de estimular nas crianças o gosto pela música, através da interpretação de temas originais adequados à sua faixa etária, contribuindo também para o aparecimento de novos autores e compositores de temas musicais infantis.
 
-Nestes termos a Câmara Municipal aprova e propõe para futura aprovação por parte da Assembleia Municipal, de acordo com o que resulta da aplicação conjugada dos artigos 241.º da Constituição da República Portuguesa e ao abrigo do artigo 33.º, n.º 1, alínea k) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o seguinte projeto de Regulamento do Festival da Canção Infanto-juvenil "Baleia de Marfim" (e que, apesar de se tratar da aprovação de um regulamento municipal, não contempla matéria ou disposições suscetíveis de afetar de modo direto e imediato direitos e interesses legalmente protegidos dos cidadãos; antes pelo contrário, as matérias que visa concretamente disciplinar revelam de uma manifesta liberalidade do Município, o que, por natureza, não é suscetível de ser ajustado com o universo potencial de interessados a que se destina, não tendo repercussão negativa ou condicionante sobre direitos e interesses legalmente protegidos dos cidadãos. Por consequência, à luz do atualmente disposto nos arts. 100.º e 101.º do novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, encontram-se dispensadas quer a audiência de interessados, quer a consulta pública).
+Nestes termos a Câmara Municipal aprova e propõe para futura aprovação por parte da Assembleia Municipal, de acordo com o que resulta da aplicação conjugada dos artigos 241.º da Constituição da República Portuguesa e ao abrigo do artigo 33.º, n.º 1, alínea k) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o seguinte projeto de Regulamento do Festival da Canção Infanto-juvenil "[nome] de Marfim" (e que, apesar de se tratar da aprovação de um regulamento municipal, não contempla matéria ou disposições suscetíveis de afetar de modo direto e imediato direitos e interesses legalmente protegidos dos cidadãos; antes pelo contrário, as matérias que visa concretamente disciplinar revelam de uma manifesta liberalidade do Município, o que, por natureza, não é suscetível de ser ajustado com o universo potencial de interessados a que se destina, não tendo repercussão negativa ou condicionante sobre direitos e interesses legalmente protegidos dos cidadãos. Por consequência, à luz do atualmente disposto nos arts. 100.º e 101.º do novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, encontram-se dispensadas quer a audiência de interessados, quer a consulta pública).
 
 Regulamento
 
@@ -118,7 +120,7 @@ e 241.º da Constituição da República, e nos artigos 23.º, n.º 1 e n. º 2,
 
 ###### Artigo 2.º — Natureza e Fim
 
-1 - O Festival da Canção infanto-juvenil "Baleia de Marfim" é uma organização anual da Câmara Municipal das Lajes do Pico que tem como fim:
+1 - O Festival da Canção infanto-juvenil "[nome] de Marfim" é uma organização anual da Câmara Municipal das Lajes do Pico que tem como fim:
 
 Contribuir para a criação e divulgação de temas musicais inéditos compostos para crianças e jovens e por eles interpretados publicamente;
 
@@ -160,7 +162,7 @@ A Comissão Organizadora é composta por uma equipa responsável pela produção
 
 ###### Artigo 6.º — Inscrições
 
-1 - A inscrição dos participantes é da responsabilidade dos seus Encarregados de Educação, ou seu representante legal, e deve ser feita através do preenchimento de impresso próprio, apenso a este regulamento, e posteriormente entregue ao cuidado da Comissão Organizadora do Festival da Canção Infanto-juvenil "Baleia de Marfim";
+1 - A inscrição dos participantes é da responsabilidade dos seus Encarregados de Educação, ou seu representante legal, e deve ser feita através do preenchimento de impresso próprio, apenso a este regulamento, e posteriormente entregue ao cuidado da Comissão Organizadora do Festival da Canção Infanto-juvenil "[nome] de Marfim";
 
 2 - A data-limite para a entrega das inscrições, bem como o(s) formato(s) e o(s) endereço(s) em que deverão ser entregues, serão devidas e atempadamente definidos, em cada edição, pela respetiva Comissão Organizadora;
 
@@ -176,7 +178,7 @@ Gravação percetível da canção, interpretada pelo(s) concorrente(s) em forma
 
 Partitura com a melodia (voz e piano) e harmonia cifrada (acordes), assim como a letra da canção colocada corretamente debaixo da melodia, com indicação dos autores;
 
-Caso o encarregado de educação tenha alguma dificuldade na apresentação da partitura cifrada, na criação do arranjo instrumental ou na criação da letra da canção, o mesmo poderá, antecipadamente, contactar a Comissão Organizadora do Festival e solicitar ajuda. O Festival da Canção Infanto-juvenil "Baleia de Marfim" conta com a colaboração de um banco de compositores e autores disponíveis para ajudar nestas questões;
+Caso o encarregado de educação tenha alguma dificuldade na apresentação da partitura cifrada, na criação do arranjo instrumental ou na criação da letra da canção, o mesmo poderá, antecipadamente, contactar a Comissão Organizadora do Festival e solicitar ajuda. O Festival da Canção Infanto-juvenil "[nome] de Marfim" conta com a colaboração de um banco de compositores e autores disponíveis para ajudar nestas questões;
 
 O arranjo instrumental deverá obedecer à composição da orquestra, fixada anualmente para cada edição;
 
@@ -226,7 +228,7 @@ A sua adequação à temática proposta de acordo com a categoria correspondente
 
 ###### Artigo 9.º — Prémios
 
-1 - Será vencedora e distinguir-se-á com o prémio principal, 1.º Prémio Baleia de Marfim, em cada uma das categorias a concurso, a criança/ jovem ou o grupo que maior pontuação obtiver por parte dos jurados.
+1 - Será vencedora e distinguir-se-á com o prémio principal, 1.º Prémio [nome], em cada uma das categorias a concurso, a criança/ jovem ou o grupo que maior pontuação obtiver por parte dos jurados.
 
 2 - Serão atribuídos ainda os seguintes prémios:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Esta alteração foi registada em 19 de Agosto de 2004, com o n.º 03.10.01.00/0
 
 Certidão
 
-Eduardo Manuel Romero Dias Marques, 1.º secretário da Assembleia Municipal de Alcobaça; certifica que na sessão ordinária realizada no dia 20 de Fevereiro de 2004, foi aprovada em minuta a seguinte deliberação (ausentaram-se da sala os Srs. José Lourenço Severino e Maria Isabel Granada Santos):
+Eduardo Manuel Romero Dias Marques, 1.º secretário da Assembleia Municipal de Alcobaça; certifica que na sessão ordinária realizada no dia 20 de Fevereiro de 2004, foi aprovada em minuta a seguinte deliberação (ausentaram-se da sala os Srs. [nome]):
 
 Plano de Pormenor da Quinta da Cova da Onça, em Alcobaça
 
@@ -116,6 +118,6 @@ Está conforme o original.
 
 Assembleia Municipal de Alcobaça, 21 de Fevereiro de 2003.
 
-O Primeiro Secretário da Assembleia Municipal, Eduardo Manuel Romero Dias Marques.
+O Primeiro Secretário da Assembleia Municipal, [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/09/213000000/1378713787.pdf)

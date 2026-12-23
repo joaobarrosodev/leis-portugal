@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ e) Fluência verbal.
 
 12 - A remuneração é efetuada de acordo com o disposto no n.º 4 do artigo 3.º do RO/CADA, isto é, pela "posição remuneratória imediatamente seguinte da respetiva categoria ou carreira".
 
-13 - O júri é composto pelo Dr. Rui Álvaro de Figueiredo Ribeiro, Secretário da Comissão, que preside, pelo Dr. David Paulo Lira Caldeira e pela Dra. Sara Sofia Candeias Santiago Romão, ambos assessores jurídicos da CADA, sendo suplente a Dra. Maria Fernanda Pires Rodrigues, assessora jurídica da CADA.
+13 - O júri é composto pelo Dr. [nome], Secretário da Comissão, que preside, pelo Dr. [nome] e pela Dra. [nome], ambos assessores jurídicos da CADA, sendo suplente a Dra. [nome], assessora jurídica da CADA.
 
 14 - Os candidatos classificados podem ser providos por despacho do Presidente da CADA.
 

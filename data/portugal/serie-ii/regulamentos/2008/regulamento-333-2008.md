@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ b) Fotocópia do Bilhete de Identidade (fotocópia simples e apresentação do o
 
 c) Justificação da candidatura, através de carta manuscrita;
 
-d) Certificado comprovativo da realização dos exames nacionais (Ficha ENES) das disciplinas específicas exigidas para o ingresso ao curso;
+d) Certificado comprovativo da realização dos exames nacionais ([nome]) das disciplinas específicas exigidas para o ingresso ao curso;
 
 e) Certificado do último estabelecimento de ensino superior em que esteve matriculado, referindo o curso em que esteve inscrito e ano lectivo da última inscrição (para estudantes de estabelecimentos de ensino superior nacionais);
 

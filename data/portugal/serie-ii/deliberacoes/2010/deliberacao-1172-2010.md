@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ validation:
 
 Projecto de Regulamento Municipal de Urbanização e Edificação
 
-Nuno Miguel Fernandes Mocinha, vice-presidente da Câmara Municipal de Elvas, torna público que, em cumprimento da deliberação camarária tomada em reunião ordinária realizada no dia 23 de Junho de 2010, e nos termos do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e posteriores alterações, nomeadamente, a redacção dada pelo Decreto -[Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), de 30 de Março, e ainda nos termos do artigo 118.º do Código de Procedimento Administrativo, que durante 30 dias úteis a contar da data da publicação no Diário da República, é submetido a inquérito publico o Projecto de Regulamento Municipal de Urbanização e de Edificação, aplicar no Municipio de Elvas.
+[nome], vice-presidente da Câmara Municipal de Elvas, torna público que, em cumprimento da deliberação camarária tomada em reunião ordinária realizada no dia 23 de Junho de 2010, e nos termos do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e posteriores alterações, nomeadamente, a redacção dada pelo Decreto -[Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), de 30 de Março, e ainda nos termos do artigo 118.º do Código de Procedimento Administrativo, que durante 30 dias úteis a contar da data da publicação no Diário da República, é submetido a inquérito publico o Projecto de Regulamento Municipal de Urbanização e de Edificação, aplicar no Municipio de Elvas.
 
 O referido projecto de regulamento, encontra-se patente ao público no atendimento da Divisão de Administração Urbanística, no edifício da Câmara Municipal de Elvas, situado na Rua Isabel Maria Picão, onde poderá ser consultado durante o horário normal de expediente, durante o período de inquérito público.
 

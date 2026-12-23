@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,25 +101,13 @@ validation:
 
 # Deliberação n.º 163/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, Américo Augusto Silva Paulino, no cargo de Director de Centro do Centro de Emprego e Formação Profissional da Guarda da Delegação Regional do Centro, cargo de direcção intermédia de 1.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, [nome], no cargo de Director de Centro do Centro de Emprego e Formação Profissional da Guarda da Delegação Regional do Centro, cargo de direcção intermédia de 1.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, o licenciado ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota Curricular
 
-Américo Augusto Silva Paulino, nascido a 12 de Agosto de 1952.
-
-Licenciado em Filosofia pela Universidade de Coimbra.
-
-Mestre em Desenvolvimento Regional e Transfronteiriço pela Universidade da Beira Interior.
-
-No período compreendido entre Setembro de 2005 e 8 de Dezembro de 2010, exerceu o cargo de Director de Centro do Centro de Emprego de Pinhel.
-
-De 22 de Março de 1996 a 29 de Julho de 2002, exerceu o cargo de Director de Centro do Director do Centro de Emprego e Formação Profissional da Guarda.
-
-De Dezembro de 1993 a Março de 1996, exerceu o cargo de Chefe de Serviços de Formação do Centro de Emprego e Formação Profissional da Guarda.
-
-Desde Maio de 2003 - Presidente do Conselho de Administração do Centro de Formação Profissional para a Indústria dos Lanifícios (CILAN).
+[…]
 
 Em 2 de Setembro de 1985 - Ingresso na Carreira de Conselheiro de Orientação Profissional do IEFP. Categoria de Conselheiro de Orientação Profissional Consultor desde Novembro de 1995.
 

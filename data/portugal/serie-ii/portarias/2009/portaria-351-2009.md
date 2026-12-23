@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de Oficiais TINF
 
 Coronel:
 
-TCOR TINF ADCN 032101-L José Manuel Carvalho Ribeiro -IASFA.
+TCOR TINF ADCN [número] [nome] -IASFA.
 
-TCOR TINF ADCN 032116-J José Manuel Morais Codeço - MAI.
+TCOR TINF ADCN [número] [nome] - MAI.
 
-TCOR TINF Q 032108-H José Casimiro Fernandes Lopes - CPESFA.
+TCOR TINF Q [número] [nome] - CPESFA.
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação adido em comissão normal do COR TINF 018023-J Eduardo Manuel Saraiva Monteiro, verificada em 22SET08.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação adido em comissão normal do COR TINF [número] [nome], verificada em 22SET08.
 
 Contam a antiguidade e os efeitos administrativos desde 22SET08.
 

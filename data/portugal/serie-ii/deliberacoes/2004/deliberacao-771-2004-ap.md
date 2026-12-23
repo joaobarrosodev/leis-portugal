@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 771/2004 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 9 de Março de 2004, proferida por competência subdelegada, nos termos do disposto no n.º 1.4 do despacho de delegação de competências n.º 21 428/2002 do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002:
 
-Paula Cristina da Silva Ferreira Duarte Miguel, auxiliar de acção médica do quadro de pessoal desta Maternidade - autorizada uma licença sem vencimento de longa duração, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as posteriores alterações, com efeitos a partir de 9 de Março de 2004.
+[nome], auxiliar de acção médica do quadro de pessoal desta Maternidade - autorizada uma licença sem vencimento de longa duração, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as posteriores alterações, com efeitos a partir de 9 de Março de 2004.
 
 12 de Março de 2004. - O Vogal do Conselho de Administração, Amândio Antunes.

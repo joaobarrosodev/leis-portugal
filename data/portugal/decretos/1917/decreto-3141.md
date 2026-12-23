@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3141-1917-268782
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3141-1917-268782
+  content_url: https://files.diariodarepublica.pt/1s/1917/05/07700/03500350.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2d38454f8bf5a5a109689ea4987dcc07841c1b04a988cb5c42184ef89be8ecc0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:28Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3141
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/07700/03500350.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/07700/03500350.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 104.º do decreto com força de lei de 20 de Abril de 1911, tendo em consideração o interêsse público a que a cedência visa e o direito de expropriação que à entidade cessionária assistia, e depois de praticadas. todas as diligências necessárias para acaute-Jar os interêsses do Estado: hei por bem decretar que à Junta da freguesia de S. João de Ver, do concelho da Feira, distrito de Aveiro, sejam cedidos, a titulo definitivo, 1:344"2,70 de terreno do Campo da Tenda, qne foi do antigo passal do pároco, a fim de serem aplicados 781 metros quadrados à edificação de uma escola primária e respectivo quintal, e 563"2,70 à abertura de uma rua pública que dê ligação entre o caminho que vai para a igreja paroquial e a estrada municipal de Beire, à Fonte Sêca, conforme se vô da planta junta ao processo respectivo.
+
+A referida cedência ao sobredito corpo administrativo é feita pela quantia ou indemnização única de 134547 (810 por metro quadrado), a satisfazer à Comissão delegada da Comissão Central de Execução da Lei da Separação no concelho da Feira, no acto da posse do roferido terreno.
+
+A Junta cessionária ficará obrigada a fazer a vedação ao longo da nova rua, das duas partes em que fica dividido o Campo da Tenda, devendo a vedação ser feita por uma parede apropriada que tenha, pelo menos, 17,10 de altura e 0,80 de espessura, e construída acto contínuo à abertura da dita rua.
+
+- Paços do Govêrno da República, 17 de Maio de 1917.--BeENARDINO MACHADO — Alexandre Braga.

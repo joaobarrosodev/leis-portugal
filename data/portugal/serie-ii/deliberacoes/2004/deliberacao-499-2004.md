@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 499/2004
 
-Deliberação n.º 499/2004. - Em reunião de 1 de Abril de 2004, o conselho directivo do INETI deliberou designar o Prof. Doutor Miguel Marques Magalhães Ramalho, investigador-coordenador do quadro do ex-IGM, responsável pelo Departamento de Geologia e pelos Núcleos de Biblioteca, Litoteca e Museu Geológico, unidades orgânicas da estrutura do ex-IGM.
+Deliberação n.º 499/2004. - Em reunião de 1 de Abril de 2004, o conselho directivo do INETI deliberou designar o Prof. [nome], investigador-coordenador do quadro do ex-IGM, responsável pelo Departamento de Geologia e pelos Núcleos de Biblioteca, Litoteca e Museu Geológico, unidades orgânicas da estrutura do ex-IGM.
 
 5 de Abril de 2004. - O Presidente do Conselho Directivo, Alcides Rodrigues Pereira.

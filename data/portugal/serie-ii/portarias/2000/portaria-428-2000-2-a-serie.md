@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TABST:
 
 Coronel:
 
-TCOR TABST ADCN 000887-H, Augusto Manuel Coimbra do Amaral - EMGFA.
+TCOR TABST ADCN [número], [nome] - EMGFA.
 
-TCOR TABST Q 000888-F, Eduardo Arménio Ferreira Semedo - DGMFA.
+TCOR TABST Q [número], [nome] - DGMFA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TABST 000886-K, António Manuel Veiga, verificada em 30 de Novembro de 1999.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TABST [número], [nome], verificada em 30 de Novembro de 1999.
 
 Contam a antiguidade e os efeitos administrativos desde 30 de Novembro de 1999.
 

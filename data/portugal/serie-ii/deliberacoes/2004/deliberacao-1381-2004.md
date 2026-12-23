@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1381/2004. - Por despacho do presidente do conselho de administração de 4 de Novembro de 2004:
 
-Maria da Conceição Pereira Guerra Martins, enfermeira graduada - concedida a alteração de horário de trabalho de trinta e cinco horas para vinte horas semanais, nos termos do artigo 19.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, a partir de 1 de Novembro de 2004. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome], enfermeira graduada - concedida a alteração de horário de trabalho de trinta e cinco horas para vinte horas semanais, nos termos do artigo 19.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, a partir de 1 de Novembro de 2004. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 5 de Novembro de 2004. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Teixeira.

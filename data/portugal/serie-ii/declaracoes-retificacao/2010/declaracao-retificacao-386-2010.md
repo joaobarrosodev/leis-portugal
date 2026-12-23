@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 386/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 27, de 9 de Fevereiro de 2010, o despacho (extracto) n.º 2630/2010, rectifica-se que onde se lê «delego no Assistente Técnico Nomeado em substituição do Chefe dos Serviços de Administração Escolar, António Manuel Tão Ferraz» deve ler-se «delego no assistente técnico em mobilidade interna, enquanto chefe dos Serviços de Administração Escolar, António Manuel Tão Ferraz».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 27, de 9 de Fevereiro de 2010, o despacho (extracto) n.º 2630/2010, rectifica-se que onde se lê «delego no Assistente Técnico Nomeado em substituição do Chefe dos Serviços de Administração Escolar, [nome]» deve ler-se «delego no assistente técnico em mobilidade interna, enquanto chefe dos Serviços de Administração Escolar, [nome]».
 
 22 de Fevereiro de 2010. - O Director, António Manuel Santos d'Almeida Magalhães.
 

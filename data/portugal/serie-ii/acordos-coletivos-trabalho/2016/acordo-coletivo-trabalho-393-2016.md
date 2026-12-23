@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -318,15 +320,15 @@ Pelo Empregador Público:
 
 Julieta de Fátima Camões dos Santos Romão, Presidente da União de Freguesias de Santa Vitória e Mombeja.
 
-Joaquim Anacleto Raposo Ramos, Secretário da União de Freguesias de Santa Vitória e Mombeja.
+[nome], Secretário da União de Freguesias de Santa Vitória e Mombeja.
 
-Cláudio Manuel Martins Tavares, Tesoureiro da União de Freguesias de Santa Vitória e Mombeja.
+[nome], Tesoureiro da União de Freguesias de Santa Vitória e Mombeja.
 
 Pela Associação Sindical:
 
-Vasco de Brito Soares Santana, Membro da Direção Nacional e mandatário do STAL.
+[nome], Membro da Direção Nacional e mandatário do STAL.
 
-Henrique Jesus Robalo Vilallonga, Membro da Direção Nacional e mandatário do STAL.
+[nome], Membro da Direção Nacional e mandatário do STAL.
 
 Depositado em 12 de agosto de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 251/2016, a fls. 39 do Livro n.º 2.
 

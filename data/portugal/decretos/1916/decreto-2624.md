@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2624-1916-269251
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2624-1916-269251
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/18700/08750875.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0518d048841fd08f1a7e54c7a1c7347cccd6cd256736b4134ac61beecbe4d2c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:02Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2624
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/18700/08750875.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/18700/08750875.pdf)
+
+Achando-se montado o serviço de defesa do pôrto de Lisboa, sob a dependência da Divisão Naval de Detesa e Instrução, e sendo necessário e urgente regular a situacão em que devem ser considerados, durante o actual estado do guerra, os oficiais interiores e praças do corpo de marinheiros da armada que fazem parto daquele servivo, os que de futuro venham a ser empregados nos servicos de defesa doutros portos e bem assim os oficiais das diversas classes da armada que estão empregados no serviço de fiscalização das docas;
+
+Usando da faculdade que me confere o n.º 4.º do artigo 47.º da Constituição Política da República Portuguesa :
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º Emguanto durar o actual estado de guerra, a todos os oficiais inferiores da armada e praças do corpo de marinheiros da armada que fizerem parte da Superintendência da Defesa Submarina, Superintendência das Barragens Interiores, Esquadrilha de Patrulhas o Fiscalização das Docas, serviços estes que constituem o de defesa do pôrto de Lisboa, será contado como de embarviços. ,
+
+§ único. E extensivo aos oficiais inferiores da armada e praças do corpo de marinheiros da armada empregados no serviço de defesa doutros portos do continente e ilhas adjacentes o disposto no artigo 1.º
+
+Art. 2.º E extensivo aos oficiais das diversas classes da armada em serviço de fiscalização das docas o disposto no artigo 1.º do presente decreto.
+
+Art. 8.º À contagem do tempo de embarque, a que se refero o presente decreto e o decreto n.º 2:601, de 1 do corrente mês, far-se há desde as datas em que principiou o funcionamento dos serviços indicados nos mesmos decretos.
+
+Art. 4.º Fica revogada a legislação em contrário. Paços do Govêrno da República, 14 de Setembro de 1916. — BeRNARDINO MACHADO — Vitor Hugo de Aztvedo (Coutinho. PO q O da

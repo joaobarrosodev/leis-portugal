@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2257384:por
 title: Declaração n.º 125/2008
 short_title: null
-summary: Medidas preventivas para a área de intervenção do Plano de Pormenor da Aldeia do Bacelo
+summary: Medidas preventivas para a área de intervenção do Plano de Pormenor da [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Declaração n.º 125/2008
 
-Torna-se público que, em Assembleia Municipal de Palmela realizada no dia 30 de Junho de 2006, foi aprovado o estabelecimento de medidas preventivas para a área de intervenção do Plano de Pormenor da Aldeia do Bacelo em Quinta do Anjo, com o seguinte regulamento, pelo prazo de dois anos, prorrogável por um ano, com início na data da sua publicação no Diário da República.
+Torna-se público que, em Assembleia Municipal de Palmela realizada no dia 30 de Junho de 2006, foi aprovado o estabelecimento de medidas preventivas para a área de intervenção do Plano de Pormenor da [nome] em Quinta do Anjo, com o seguinte regulamento, pelo prazo de dois anos, prorrogável por um ano, com início na data da sua publicação no Diário da República.
 
-Regulamento das medidas preventivas para a área de intervenção do Plano de Pormenor da Aldeia do Bacelo
+Regulamento das medidas preventivas para a área de intervenção do Plano de Pormenor da [nome]
 
 ###### Artigo 1.º — Âmbito territorial
 
-Estabelecem-se medidas preventivas para a área, delimitada em planta anexa, correspondente à área de intervenção do Plano de Pormenor da Aldeia do Bacelo em Quinta do Anjo.
+Estabelecem-se medidas preventivas para a área, delimitada em planta anexa, correspondente à área de intervenção do Plano de Pormenor da [nome] em Quinta do Anjo.
 
 ###### Artigo 2.º — Âmbito material
 
@@ -116,7 +118,7 @@ a) Forem revogadas;
 
 b) Decorrer o prazo fixado para a sua vigência;
 
-c) Entrar em vigor o Plano de Pormenor da Aldeia do Bacelo em Quinta do Anjo;
+c) Entrar em vigor o Plano de Pormenor da [nome] em Quinta do Anjo;
 
 d) A Câmara Municipal de Palmela abandonar a intenção de elaborar o Plano referido em c).
 

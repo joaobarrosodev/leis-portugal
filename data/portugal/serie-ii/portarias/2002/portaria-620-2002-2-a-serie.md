@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 620/2002 (2.ª série)
 
-Portaria n.º 620/2002 (2.ª série). - Considerando que o licenciado Domingos Manuel Fonseca de Almeida Machado, com a categoria de assessor da carreira técnica superior do quadro de pessoal do Instituto da Cooperação Portuguesa, a exercer, em comissão de serviço, o cargo de director de serviços do Gabinete de Relações Públicas e Internacionais da Assembleia da República, reúne os requisitos legais para o acesso à categoria de assessor principal e requereu a criação do respectivo lugar;
+Portaria n.º 620/2002 (2.ª série). - Considerando que o licenciado [nome], com a categoria de assessor da carreira técnica superior do quadro de pessoal do Instituto da Cooperação Portuguesa, a exercer, em comissão de serviço, o cargo de director de serviços do Gabinete de Relações Públicas e Internacionais da Assembleia da República, reúne os requisitos legais para o acesso à categoria de assessor principal e requereu a criação do respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

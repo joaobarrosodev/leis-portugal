@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:225050395:por
 title: Deliberação n.º 1188/2023
 short_title: null
-summary: Cessação da designação, em regime de substituição, do licenciado João Tapadas Esteves, no cargo de coordenador de
-  núcleo
+summary: Cessação da designação, em regime de substituição, do licenciado [nome], no cargo de coordenador de núcleo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +96,11 @@ validation:
 
 # Deliberação n.º 1188/2023
 
-Considerando que pela Deliberação IMT-CD/2022/2087, de 21 de dezembro foi designado em regime de substituição para o cargo de coordenador do Núcleo de Atendimento Público integrado na Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo, do Instituto da Mobilidade e dos Transportes, I. P., o licenciado João Tapadas Esteves;
+Considerando que pela Deliberação IMT-CD/2022/2087, de 21 de dezembro foi designado em regime de substituição para o cargo de coordenador do Núcleo de Atendimento Público integrado na Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo, do Instituto da Mobilidade e dos Transportes, I. P., o licenciado [nome];
 
 Considerando que, nos termos do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada em anexo à [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro a substituição pode cessar, a qualquer momento, por decisão da entidade competente ou a pedido do substituto;
 
-O Conselho Diretivo do IMT, I. P., em reunião ordinária, realizada no dia 4 de outubro de 2023, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou dar por finda a seu pedido, a designação, em regime de substituição, do licenciado João Tapadas Esteves, técnico superior do mapa de pessoal do IMT, I. P., no cargo de Coordenador do Núcleo de Atendimento Público da Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 3.º grau, com efeitos a 9 de outubro de 2023.
+O Conselho Diretivo do IMT, I. P., em reunião ordinária, realizada no dia 4 de outubro de 2023, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou dar por finda a seu pedido, a designação, em regime de substituição, do licenciado [nome], técnico superior do mapa de pessoal do IMT, I. P., no cargo de Coordenador do Núcleo de Atendimento Público da Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 3.º grau, com efeitos a 9 de outubro de 2023.
 
 17 de outubro de 2023. - O Vogal, Pedro Miguel Silva. - 31 de outubro de 2023. - A Vogal, Maria da Luz António.
 

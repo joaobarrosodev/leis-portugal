@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,11 +119,11 @@ Ponto 16 onde se lê
 
 «Composição do júri do procedimento concursal B - Contrato a termo resolutivo a tempo parcial, Vogais efectivos:
 
-Técnica Superior, Professor José António Graça Morais;
+Técnica Superior, Professor [nome];
 
 Vogais suplentes:
 
-Dra. Maria José Gomes Nogueira Almeida»
+Dra. [nome]»
 
 deve ler-se:
 
@@ -129,11 +131,11 @@ deve ler-se:
 
 Vogais efectivos:
 
-Vice-Presidente do Conselho Executivo do Agrupamento Vertical de Escolas de Alfena, Professor Titular, José António da Graça Morais.
+Vice-Presidente do Conselho Executivo do Agrupamento Vertical de Escolas de Alfena, Professor Titular, [nome].
 
 Vogais suplentes:
 
-Técnica Superior, Dra. Maria José Almeida.»
+Técnica Superior, Dra. [nome].»
 
 2 de Julho de 2009. - O Presidente da Câmara, Fernando Horácio Moreira Pereira de Melo.
 

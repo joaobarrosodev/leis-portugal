@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,23 +97,23 @@ Em cumprimento das regras relativas à composição do Júri previstas no artigo
 
 Ponto 10: onde se lê:
 
-«Presidente do Júri - José Júlio Rosa de Oliveira - Secretário da Junta de Freguesia de S.Teotónio.
+«Presidente do Júri - [nome] - Secretário da Junta de Freguesia de S.Teotónio.
 
 Vogais suplentes:
 
-1.º Maria José Oliveira dos Reis - Assistente Técnico, que substituirá o presidente nas suas faltas e impedimentos.
+1.º [nome] - Assistente Técnico, que substituirá o presidente nas suas faltas e impedimentos.
 
-2.º Maria Júlia Figueirinha Marreiros de Jesus - Assistente Técnico»
+2.º [nome] - Assistente Técnico»
 
 deve ler-se:
 
-«Presidente do Júri: Maria José Oliveira dos Reis - Assistente Técnico na Freguesia de S.Teotónio.
+«Presidente do Júri: [nome] - Assistente Técnico na Freguesia de S.Teotónio.
 
 Vogais suplentes:
 
-1.º Cláudia Sofia da Silva Marques - Técnico Superior da Freguesia de S. Teotónio, que substituirá a Presidente nas suas faltas e impedimentos.
+1.º [nome] - Técnico Superior da Freguesia de S. Teotónio, que substituirá a Presidente nas suas faltas e impedimentos.
 
-2.º Dilar de Jesus Guerreiro Duarte - Assistente Técnico da Freguesia de S. Teotónio»
+2.º [nome] - Assistente Técnico da Freguesia de S. Teotónio»
 
 31 de Julho de 2009. - O Presidente, José Manuel dos Reis Guerreiro.
 

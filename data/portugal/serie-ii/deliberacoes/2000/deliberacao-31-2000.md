@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 31/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo e despacho do general Chefe do Estado-Maior do Exército de 14 de Setembro e 18 de Novembro de 1999, respectivamente:
 
-Maria Felisberta Azenha da Silva Pinto, assistente administrativa principal do quadro do Quartel General da Região Militar Sul - transferida para idêntico lugar do quadro do Centro Regional de Segurança Social do Alentejo. (Não carece de fiscalização do Tribunal de Contas.)
+[nome], assistente administrativa principal do quadro do Quartel General da Região Militar Sul - transferida para idêntico lugar do quadro do Centro Regional de Segurança Social do Alentejo. (Não carece de fiscalização do Tribunal de Contas.)
 
 20 de Dezembro de 1999. - O Presidente do Conselho Directivo, José Eliseu Pinto.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2390721:por
 title: Portaria n.º 426/2007
 short_title: null
-summary: Louvor concedido ao tenente-coronel NIM 14735284, José Manuel Peres de Almeida
+summary: Louvor concedido ao tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 426/2007
 
-Louvo o tenente-coronel NIM 14735284, José Manuel Peres de Almeida, pela forma excepcionalmente competente, extremamente dedicada e altamente eficiente como desempenhou, durante mais de dois anos, as funções de chefe de divisão de Assuntos do Serviço Militar da Direcção de Serviços de Coordenação Jurídico-Estatutária da Direcção-Geral de Pessoal e Recrutamento Militar do Ministério da Defesa Nacional.
+Louvo o tenente-coronel NIM [número], [nome], pela forma excepcionalmente competente, extremamente dedicada e altamente eficiente como desempenhou, durante mais de dois anos, as funções de chefe de divisão de Assuntos do Serviço Militar da Direcção de Serviços de Coordenação Jurídico-Estatutária da Direcção-Geral de Pessoal e Recrutamento Militar do Ministério da Defesa Nacional.
 
 Oficial muito estudioso e com sólidos conhecimentos técnicos e profissionais, revelou em todas as circunstâncias uma excelente capacidade de organização, uma invulgar capacidade para prever e planear ao nível mais elevado uma muito boa visão global dos problemas, uma excepcional capacidade de adaptação às mais variadas situações e um querer muito forte, constante e consistente na consecução dos objectivos que na área dos assuntos militares foram traçados pela Direcção-Geral.
 
-A acção do tenente-coronel Peres de Almeida ficará indelevelmente ligada ao estudo profundo da Lei do Serviço Militar e respectivo Regulamento, não só através da procura de soluções tendentes ao aperfeiçoamento e harmonização destes dois pilares normativos do actual modelo de serviço militar, com os diversos diplomas que lhes são complementares, como também da apresentação de propostas de medidas de elevado interesse que certamente irão ser levadas em linha de conta em futuras alterações legislativas a efectuar no sentido de melhor se responder às exigências da actual conjuntura.
+A acção do tenente-coronel [nome] ficará indelevelmente ligada ao estudo profundo da Lei do Serviço Militar e respectivo Regulamento, não só através da procura de soluções tendentes ao aperfeiçoamento e harmonização destes dois pilares normativos do actual modelo de serviço militar, com os diversos diplomas que lhes são complementares, como também da apresentação de propostas de medidas de elevado interesse que certamente irão ser levadas em linha de conta em futuras alterações legislativas a efectuar no sentido de melhor se responder às exigências da actual conjuntura.
 
 Destaca-se igualmente a forma eficiente e eficaz como conduziu os projectos que estavam atribuídos à sua Divisão no âmbito do Dia da Defesa Nacional, designadamente os relacionados com as situações de dispensa e de incumprimento daquele dever militar, sendo ainda de realçar o seu importante contributo nas acções de supervisão efectuadas no terreno, consubstanciado num conjunto de propostas de inquestionável valor.
 
@@ -98,8 +100,8 @@ No âmbito do apoio técnico que a Direcção-Geral tem prestado ao nível da co
 
 Em todas as tarefas que lhe foram cometidas, além do seu inquestionável espírito de missão, do permanente sentido do dever e da disciplina, e das evidentes qualidades de abnegação, revelou inata capacidade de liderança e gestão, extrema coerência e firmeza nos seus actos, constante procura de situações de equilíbrio e elevada aptidão para gerar consensos.
 
-Oficial de elevada craveira e de inexcedível brio profissional, soube o tenente-coronel Peres de Almeida criar à sua volta um excelente e profícuo ambiente de trabalho, tendo conquistado naturalmente a estima e consideração de todos os que com ele privaram, sendo de elementar justiça manifestar público reconhecimento das suas excepcionais qualidades e virtudes militares, consubstanciadas na afirmação constante de elevados dotes de carácter, lealdade, espírito de sacrifício, obediência e competência profissional, levando-me a considerar o seu desempenho de muito elevado mérito.
+Oficial de elevada craveira e de inexcedível brio profissional, soube o tenente-coronel [nome] criar à sua volta um excelente e profícuo ambiente de trabalho, tendo conquistado naturalmente a estima e consideração de todos os que com ele privaram, sendo de elementar justiça manifestar público reconhecimento das suas excepcionais qualidades e virtudes militares, consubstanciadas na afirmação constante de elevados dotes de carácter, lealdade, espírito de sacrifício, obediência e competência profissional, levando-me a considerar o seu desempenho de muito elevado mérito.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no n.º 2 do artigo 23.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de mérito militar de 2.ª classe ao tenente-coronel NIM 14735284, José Manuel Peres de Almeida.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no n.º 2 do artigo 23.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de mérito militar de 2.ª classe ao tenente-coronel NIM [número], [nome].
 
 9 de Fevereiro de 2007. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

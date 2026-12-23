@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,7 +172,7 @@ As entidades envolvidas na manutenção de aeronaves militares, incluindo os pro
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-6 de abril de 2016. - A Autoridade Aeronáutica Nacional, Manuel Teixeira Rolo, General.
+6 de abril de 2016. - A Autoridade Aeronáutica Nacional, [nome], General.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/05/088000000/1443414451.pdf)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 1748/2001 - AP. - Por deliberação do conselho de administração do Hospital de Garcia de Orta de 31 de Julho de 2001, foi autorizado o horário acrescido (quarenta e duas horas semanais), com efeitos a 1 de Agosto de 2001, aos enfermeiros abaixo mencionados:
 
-Ana Cristina Santos Patricio Ciuro.
+[nome].
 
-Audrei Yara Silveira Flores.
+[nome].
 
-Bruno Manuel Pereira Rito.
+[nome].
 
-Carla Alexandra Oliveira Viegas.
+[nome].
 
-Maria Cristina Oliveira Moás.
+[nome].
 
 11 de Setembro de 2001. - O Chefe de Secção da Administração de Pessoal, Maria Carmo Martins.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1338/2003 (2.ª série)
 
-Portaria n.º 1338/2003 (2.ª série). - Mandam os Chefes dos Estados-Maiores do Exército e da Força Aérea, nos termos das disposições conjugadas dos artigos 233.º, n.º 3, e 237.º, n.º 1, ambos do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, nomear para titularidade do cargo de juiz-presidente do 3.º Tribunal Militar Territorial de Lisboa, o coronel PILAV 001988-H, Manuel João dos Santos Brazão.
+Portaria n.º 1338/2003 (2.ª série). - Mandam os Chefes dos Estados-Maiores do Exército e da Força Aérea, nos termos das disposições conjugadas dos artigos 233.º, n.º 3, e 237.º, n.º 1, ambos do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, nomear para titularidade do cargo de juiz-presidente do 3.º Tribunal Militar Territorial de Lisboa, o coronel PILAV [número], [nome].
 
 Inicia a comissão de serviço (biénio) em 16 de Outubro de 2003 e termina-a, previsivelmente, em 15 de Outubro de 2005.
 

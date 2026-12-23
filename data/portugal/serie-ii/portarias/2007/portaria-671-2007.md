@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3433080:por
 title: Portaria n.º 671/2007
 short_title: null
-summary: Promoção ao posto de TCOR dos MAJ ADMAER (082182-K) Luís Filipe Jesus de Faria e MAJ ADMAER (082184-F) Alexandre
-  Rosa de Oliveira Borges
+summary: Promoção ao posto de TCOR dos MAJ ADMAER ([número]) [nome] ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +102,11 @@ Quadro de oficiais ADMAER
 
 Tenente-coronel:
 
-MAJ ADMAER ADCN (082182-K) Luís Filipe Jesus de Faria - JHQL;
+MAJ ADMAER ADCN ([número]) [nome] - JHQL;
 
-MAJ ADMAER Q (082184-F) Alexandre Rosa de Oliveira Borges - BA5.
+MAJ ADMAER Q ([número]) [nome] - BA5.
 
-O 1.º oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o 2.º oficial ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR ADMAER (062281-J) Agostinho do Nascimento Ribeiro, verificada em 4 de Junho de 2007.
+O 1.º oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o 2.º oficial ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR ADMAER ([número]) [nome], verificada em 4 de Junho de 2007.
 
 Contam a antiguidade e os efeitos administrativos desde 4 de Junho de 2007.
 

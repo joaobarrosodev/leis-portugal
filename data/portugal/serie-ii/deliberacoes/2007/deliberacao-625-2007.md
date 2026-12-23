@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 625/2007
 
-Por deliberação do conselho de administração de 14 de Março de 2007, Maria de Fátima Cardoso Marques Benevides, Domingos Miguel Fernandes Moreira, Cristina Irene Faria de Sousa Monteiro Santos, Maria de Fátima Amaral Ferreira, Filipe José Gomes da Mota, Maria Elisabete Silva Nogueira, Cármen Salomé Ranhola Ferreira Lourenço e Sílvia Almeida Barbosa, auxiliares de acção médica, foram nomeados definitivamente, precedendo concurso, auxiliares de acção médica principal do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 14 de Março de 2007, [nome], [nome], [nome], [nome], [nome], [nome], [nome], auxiliares de acção médica, foram nomeados definitivamente, precedendo concurso, auxiliares de acção médica principal do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Março de 2007. - O Vogal Executivo, Nuno Valença Pinto Ferreira.

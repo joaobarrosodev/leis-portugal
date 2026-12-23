@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8466-1936-360698
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8466-1936-360698
+  content_url: https://files.diariodarepublica.pt/1s/1936/06/14200/06930693.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:33:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 71553c5e6b030eb5c5952fcf333817734f0cef062d02ef5e8072fc1c2f036e53
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:33:30Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8466
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/06/14200/06930693.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/06/14200/06930693.pdf)
+
+A determinação do nivel de líquidos contidos em reservatórios aferidos, e consequentemente as capacidades dêstes a diferentes alturas, faz-se empregando sondas devidamente graduadas, não fazendo portanto sentido que estes instrumentos de medida não sejam também aferidos.
+
+Torna-se por isso indispensável autorizar, nos termos do artigo 6.º do decreto n.º 9:051, de 11 de Agosto de 1923, o uso das sondas utilizadas na determinação do nivel dos líquidos contidos nos reservatórios de armazonagem, sob regime afiançado, e bem assim em todas as outras medições que sirvam de base a transacções comerciais.
+
+Como a aferição das sondas tem de realizar-se em laboratório provido de comparador especial de precisão, que presentemente só existe na Inspecção de Pesos o Meas:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio é Indústria, o seguinte:
+
+1.º Autorizar o usu de sondas, com a forma indicada no desenho anexo, que faz parte integrante desta portaria, para a determinação do nivel dos líquidos armazenados em reservatórios sob regime afiançado e bem assim para outras medições semelhantes que sirvam de base 4 transacções comerciais; )
+
+2.º Fazer a aferição destas sondas todos os anos, na oficina central da Inspecção de Pesos e Medidas, durante os meses de Maio a Julho;
+
+3.º Cobrar para as sondas até 10 metros de comprimento a taxa de 208 e para as sondas com mais de 10 metros de comprimento a taxa de aferição de 308.
+
+Ministério do Coméreio e Indústria, 19 de Junho de 1936. — O Ministro do Comércio e Indústria, Pedro Teotônio Pereira.

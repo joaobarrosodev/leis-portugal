@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por despacho de 12 de Novembro de 2007 do Sr. Coordenador Sub-Regional, por delegação:
 
-Hugo Luís Patrocínio Nereu - Assistente da Carreira dos Técnicos Superiores de Saúde, Ramo de Engenharia Sanitária, do quadro dos Serviços de âmbito Sub-Regional da Sub-Região de Saúde Beja. nomeado após concurso interno de acesso, Assistente Principal da Carreira dos Técnicos Superiores de Saúde - Ramo de Engenharia Sanitária, para o quadro dos Serviços de âmbito Sub-Regional da Sub-Região de Saúde de Beja. (Isento de fiscalização prévia do T.C.)
+[nome] - Assistente da Carreira dos Técnicos Superiores de Saúde, Ramo de Engenharia Sanitária, do quadro dos Serviços de âmbito Sub-Regional da Sub-Região de Saúde Beja. nomeado após concurso interno de acesso, Assistente Principal da Carreira dos Técnicos Superiores de Saúde - Ramo de Engenharia Sanitária, para o quadro dos Serviços de âmbito Sub-Regional da Sub-Região de Saúde de Beja. (Isento de fiscalização prévia do T.C.)
 
 13 de Dezembro de 2007. - O Coordenador, João José da Silva de Pina Manique.

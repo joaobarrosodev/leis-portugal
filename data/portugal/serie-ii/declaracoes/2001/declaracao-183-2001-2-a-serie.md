@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Associação Banda 25 de Março, com sede em Lamas de Podence, Macedo de Cavalei
 
 Associação Desportiva Fazendense, com sede em Fazendas de Almeirim, Almeirim;
 
-Associação Recreativa, Cultural e Desportiva Junqueira Futebol Clube, com sede em Santa Cruz do Bispo, Matosinhos;
+Associação Recreativa, Cultural e Desportiva [nome], com sede em Santa Cruz do Bispo, Matosinhos;
 
 Clube Desportivo de Tondela, com sede em Tondela;
 

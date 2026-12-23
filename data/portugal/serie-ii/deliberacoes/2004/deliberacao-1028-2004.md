@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 1028/2004
 
-Deliberação n.º 1028/2004. - Considerando que a licenciada Maria José Antunes dos Santos Machado, e após análise circunstanciada do respectivo desempenho e dos resultados obtidos através do competente relatório de direcção, apresenta elevada preparação técnica e experiência comprovada na efectiva prática do desempenho de funções como directora da Direcção de Serviços Farmacêuticos para prosseguir os objectivos que lhe são inerentes:
+Deliberação n.º 1028/2004. - Considerando que a licenciada [nome], e após análise circunstanciada do respectivo desempenho e dos resultados obtidos através do competente relatório de direcção, apresenta elevada preparação técnica e experiência comprovada na efectiva prática do desempenho de funções como directora da Direcção de Serviços Farmacêuticos para prosseguir os objectivos que lhe são inerentes:
 
-Os membros do conselho de administração deliberam nos termos do disposto nos n.os 3 e 4 do artigo 21.º e no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, autorizar a renovação da nomeação, em comissão de serviço, como directora da Direcção de Serviços Farmacêuticos do Centro Hospitalar de Lisboa (Zona Central), Hospital de São José, à licenciada Maria José Antunes dos Santos Machado.
+Os membros do conselho de administração deliberam nos termos do disposto nos n.os 3 e 4 do artigo 21.º e no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, autorizar a renovação da nomeação, em comissão de serviço, como directora da Direcção de Serviços Farmacêuticos do Centro Hospitalar de Lisboa (Zona Central), Hospital de São José, à licenciada [nome].
 
 A presente nomeação produz efeitos reportados a 9 de Abril de 2004.
 
@@ -98,40 +100,4 @@ A presente nomeação produz efeitos reportados a 9 de Abril de 2004.
 
 Nota curricular
 
-Identificação:
-
-Nome - Maria José Antunes dos Santos Machado;
-
-Naturalidade - freguesia de São Sebastião da Pedreira, Lisboa;
-
-Nacionalidade - portuguesa;
-
-Data de nascimento - 17 de Maio de 1948.
-
-Qualificações académicas:
-
-Licenciatura em Farmácia pela Faculdade de Farmácia da Universidade Clássica de Lisboa, concluída no ano lectivo de 1971-1972;
-
-Cours de Pharmacocinétique e Pharmacie Clinique da Universidade Católica de Luvaima, na Bélgica, concluída em 1992;
-
-Título de especialista em Farmácia Hospitalar, conferido pela Ordem dos Farmacêuticos.
-
-Formação profissional - Participação nos cursos de Metodologia de Calidad Assistencial da Fudacion Avedis Donabedian, Factores de Qualidade nos Serviços Públicos do INA, Oncologia Clínica na Universidade Católica de Lisboa, e em inúmeros outros, em Portugal e no estrangeiro, subordinados aos temas farmácia hospitalar, farmácia clínica, liderança, comportamento organizacional, resolução de conflitos, gestão de recursos humanos, gestão de stocks em farmácia hospitalar, entre outros.
-
-Experiência profissional:
-
-Início da carreira profissional nos serviços farmacêuticos do Hospital de São José em 1973, com percurso pelas seguintes áreas:
-
-1973-1975 - Laboratório de Controlo de Qualidade;
-
-1975-1981 - Sector de Farmacotecnia (produção);
-
-1981-1986 - Sector de Distribuição de Medicamentos;
-
-1986-1998 - Centro de Informação de Medicamentos;
-
-1998-2000 - Sector de Gestão de Stocks/Aquisição de Medicamentos;
-
-De Maio de 2000 até ao presente - directora de serviços Farmacêuticos do Centro Hospitalar de Lisboa (Zona Central), Hospital de São José.
-
-Membro de diversas comissões técnicas, no âmbito do Hospital de São José e do Ministério da Saúde, nomeadamente da Comissão de Farmácia e Terapêutica, Comissão de Humanização e Qualidade e Comissão dos Derivados do Plasma.
+[…]

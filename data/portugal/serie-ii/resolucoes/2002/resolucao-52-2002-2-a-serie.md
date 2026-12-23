@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro da Economia, para o cargo de vogal do conselho de administração do Instituto Nacional da Propriedade Industrial o licenciado José Paulo Gomes Serrão.
+1 - Nomear, sob proposta do Ministro da Economia, para o cargo de vogal do conselho de administração do Instituto Nacional da Propriedade Industrial o licenciado [nome].
 
 2 - A presente nomeação produz efeitos no 1.º dia útil imediato à sua aprovação.
 
@@ -110,4 +112,4 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 Curriculum vitae
 
-José Paulo Gomes Serrão - Faculdade de Direito da Universidade de Coimbra; pós-graduação in Legal Aspects of European Integration, Europa Institute da Universidade de Amesterdão. INPI desde 1981, chefe da Divisão das Marcas Nacionais de 1987 a 2000; chefe do Departamento das Marcas Internacionais e Comunitárias de 2000 a Março de 2002; chefe do Departamento de Exame na Direcção de Marcas desde 1 de Março de 2002. Docente universitário nas áreas do Direito da Publicidade e do Marketing e da Comunicação Social no ISEIT. Instituto Superior de Estudos Interdisciplinares e Transdisciplinares do Instituto Piaget; docente convidado no curso de pós-graduação em Direito da Propriedade Industrial, na Universidade Moderna. Autor de vários artigos sobre os temas relacionados com a propriedade industrial. Delegado na Conferência Diplomática sobre o Tratado do Direito de Marcas e nas reuniões internacionais da Organização Mundial da Propriedade Intelectual (OMPI) e da Organização Mundial do Comércio (OMC) e na Comissão da UE.
+[…]

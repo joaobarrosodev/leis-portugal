@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1115/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 27 de Abril de 2001:
 
-Cristina Ferreira das Neves, enfermeira do quadro de pessoal do Centro Hospitalar de Coimbra - autorizado o regime de acumulação de funções de dezassete horas e trinta minutos semanais, na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - CAT de Pombal, com efeitos de 2 de Maio de 2001.
+[nome], enfermeira do quadro de pessoal do Centro Hospitalar de Coimbra - autorizado o regime de acumulação de funções de dezassete horas e trinta minutos semanais, na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - [nome], com efeitos de 2 de Maio de 2001.
 
 9 de Maio de 2001. - A Presidente, Maria da Luz Vaz Patto.

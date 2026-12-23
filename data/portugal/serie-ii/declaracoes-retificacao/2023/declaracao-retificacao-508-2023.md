@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 508/2023
 
-Nos termos do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, declara-se que o [Despacho n.º 6618/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6618-2023-214560960), publicado no Diário da República, 2.ª série, n.º 118, de 20 de junho de 2023, relativo à consolidação definitiva da mobilidade do técnico de informática Nuno Manuel Dias Hino, saiu com as seguintes inexatidões, mediante declaração da entidade emitente, que assim se retificam:
+Nos termos do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, declara-se que o [Despacho n.º 6618/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6618-2023-214560960), publicado no Diário da República, 2.ª série, n.º 118, de 20 de junho de 2023, relativo à consolidação definitiva da mobilidade do técnico de informática [nome], saiu com as seguintes inexatidões, mediante declaração da entidade emitente, que assim se retificam:
 
 No sumário onde se lê «técnico superior» deve ler-se «técnico de informática».
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,14 +87,14 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 30-10-2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC - NIM 05785998 - Ana Rita Nogueiro Gomes Morais Borges - RA 4;
+ASP RC - NIM [número] - [nome] - RA 4;
 
-ASP RC - NIM 03136299 - Cláudia Sofia da Silva Fidalgo - BtrAAA/BrigMec;
+ASP RC - NIM [número] - [nome] - BtrAAA/BrigMec;
 
-ASP RC - NIM 15959797 - Erica Silva Coelho - EPI;
+ASP RC - NIM [número] - [nome] - EPI;
 
-ASP RC - NIM 04606798 - Iolanda Gisela Conde Fernandes - CSTancos/ST*Margarida;
+ASP RC - NIM [número] - [nome] - CSTancos/ST*[nome];
 
-ASP RC - NIM 01632698 - Mariana Morais Présia de Paiva - CSTancos/ST*Margarida.
+ASP RC - NIM [número] - [nome] - CSTancos/ST*[nome].
 
-14 de Janeiro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+14 de Janeiro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

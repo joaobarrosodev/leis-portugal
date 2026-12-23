@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -171,19 +173,19 @@ d) Os candidatos pertencentes aos diversos serviços da ARS do Centro, I. P., s�
 
 12 - O júri terá a seguinte composição:
 
-Presidente - José Manuel Barreira Saraiva, técnico especialista de cardiopneumologia do Centro de Saúde de Celas do ACES do Baixo Mondego I.
+Presidente - [nome], técnico especialista de cardiopneumologia do Centro de Saúde de Celas do ACES do Baixo Mondego I.
 
 Vogais efectivos:
 
-Margarida Rosa Oliveira Simões Pinho, técnica especialista de cardiopneumologia do Centro de Saúde de Celas do ACES do Baixo Mondego I, que substituirá o presidente nas suas faltas e impedimentos.
+[nome], técnica especialista de cardiopneumologia do Centro de Saúde de Celas do ACES do Baixo Mondego I, que substituirá o presidente nas suas faltas e impedimentos.
 
-Maria da Graça Herdade Barreiros, técnica especialista de cardiopneumologia dos Hospitais da Universidade de Coimbra, E. P. E.
+[nome], técnica especialista de cardiopneumologia dos Hospitais da Universidade de Coimbra, E. P. E.
 
 Vogais suplentes:
 
-Helder Manuel Ventura da Costa, técnico de 1.ª classe de cardiopneumologia do Centro Hospitalar de Coimbra, E. P. E.
+[nome], técnico de 1.ª classe de cardiopneumologia do Centro Hospitalar de Coimbra, E. P. E.
 
-Ana Paula Miranda Oliveira, técnica de 2.ª classe de cardiopneumologia dos Hospitais da Universidade de Coimbra, E. P. E.
+[nome], técnica de 2.ª classe de cardiopneumologia dos Hospitais da Universidade de Coimbra, E. P. E.
 
 30 de Dezembro de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

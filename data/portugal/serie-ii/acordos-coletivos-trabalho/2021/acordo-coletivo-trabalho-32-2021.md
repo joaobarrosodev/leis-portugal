@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Considerando ainda que os anteriores constrangimentos financeiros do Município 
 
 Pelo Empregador Público, José Agostinho Ribau Esteves, na qualidade de Presidente da Câmara Municipal de Aveiro;
 
-Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, José Ribeiro Jacinto dos Santos, na qualidade de Membro do Secretario Nacional do SINTAP e mandatário do SINTAP, e António Duarte Oliveira e Silva, na qualidade de Membro do Secretario Nacional do SINTAP e mandatário do SINTAP.
+Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, [nome], na qualidade de Membro do Secretario Nacional do SINTAP e mandatário do SINTAP, e [nome], na qualidade de Membro do Secretario Nacional do SINTAP e mandatário do SINTAP.
 
-Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, António Augusto Pires da Conceição, na qualidade de Coordenador da Direção Regional de Aveiro, Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de Janeiro de 2014, e João Manuel Claro dos Santos, na qualidade de Vice-Coordenador da Direção Regional de Aveiro, Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, [nome], na qualidade de Coordenador da Direção Regional de Aveiro, Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de Janeiro de 2014, e [nome], na qualidade de Vice-Coordenador da Direção Regional de Aveiro, Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -590,15 +592,15 @@ Pelas Associações Sindicais:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Ribeiro Jacinto dos Santos, Membro do Secretario Nacional do SINTAP; e
+[nome], Membro do Secretario Nacional do SINTAP; e
 
-António Duarte Oliveira e Silva, Membro do Secretario Nacional do SINTAP.
+[nome], Membro do Secretario Nacional do SINTAP.
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-António Augusto Pires da Conceição, Coordenador da Direção Regional de Aveiro e Membro da Direção Nacional; e
+[nome], Coordenador da Direção Regional de Aveiro e Membro da Direção Nacional; e
 
-João Manuel Claro dos Santos, Vice-Coordenador da Direção Regional de Aveiro e Membro da Direção Nacional.
+[nome], Vice-Coordenador da Direção Regional de Aveiro e Membro da Direção Nacional.
 
 Depositado em 11 de maio de 2021, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 14/2021, a fls. 25 do Livro n.º 3.
 

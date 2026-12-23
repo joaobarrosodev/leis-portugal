@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1897828:por
 title: Declaração n.º 184/2012
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Maria Filomena Rodrigues Gonçalves
-  na categoria de enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros de Saúde Pinhal
-  Interior Norte I, na sequência de procedimento concursal comum para preenchimento de 34 postos de trabalho
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de enfermeiro,
+  da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros de Saúde Pinhal Interior Norte I, na sequência
+  de procedimento concursal comum para preenchimento de 34 postos de trabalho
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, I. P., de 29 de março de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 34 postos de trabalho para a categoria de Enfermeiro, da carreira especial de enfermagem, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Maria Filomena Rodrigues Gonçalves na categoria de Enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros de Saúde Pinhal Interior Norte I da Administração Regional do Centro, I. P., posicionada no nível 15 da tabela remuneratória única a que corresponde a remuneração de 1.201,48 (euro), com efeitos a 11 de maio de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 34 postos de trabalho para a categoria de Enfermeiro, da carreira especial de enfermagem, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de Enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros de Saúde Pinhal Interior Norte I da Administração Regional do Centro, I. P., posicionada no nível 15 da tabela remuneratória única a que corresponde a remuneração de 1.201,48 (euro), com efeitos a 11 de maio de 2012.
 
 13 de setembro de 2012. - O Presidente do Conselho de Diretivo da ARSC, I. P., Dr. José Manuel Azenha Tereso.
 

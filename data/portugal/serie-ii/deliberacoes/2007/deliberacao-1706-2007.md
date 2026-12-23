@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1070221:por
 title: Deliberação n.º 1706/2007
 short_title: null
-summary: Delegação de poderes na Dr.ª Margarida Bentes de Oliveira
+summary: Delegação de poderes na Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1706/2007
 
-O conselho directivo do Instituto Nacional de Emergência Médica, I. P., (INEM) delibera, ao abrigo do disposto no n.º 1 do artigo 13.º dos Estatutos do INEM, aprovados pelo [Decreto-Lei n.º 167/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2003-651282), de 29 de Julho, delegar, sem faculdade de subdelegação, na directora de serviços licenciada Margarida Maria Soares Bentes de Oliveira e Costa os seguintes poderes:
+O conselho directivo do Instituto Nacional de Emergência Médica, I. P., (INEM) delibera, ao abrigo do disposto no n.º 1 do artigo 13.º dos Estatutos do INEM, aprovados pelo [Decreto-Lei n.º 167/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2003-651282), de 29 de Julho, delegar, sem faculdade de subdelegação, na directora de serviços licenciada [nome] os seguintes poderes:
 
 1 - Autorizar despesas com aquisição de bens e serviços até ao valor de Euro 25 000 e praticar todos os actos que no âmbito do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, devam ser praticados pela entidade competente para a autorização das despesas;
 

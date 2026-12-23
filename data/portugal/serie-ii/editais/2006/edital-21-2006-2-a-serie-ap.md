@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1072,7 +1074,7 @@ Todos os serviços devem observar, designadamente, o previsto no Plano Oficial d
 
 1.4 - Gerir os PMOT, estudando e propondo a sua eventual actualização;
 
-1.5 - Acompanhar os Planos de Pormenor do Couto Mineiro Rio, da Zona Industrial do Fundão, do Castelo Novo, da Zona Antiga do Fundão e da Aldeia Nova do Cabo;
+1.5 - Acompanhar os Planos de Pormenor do [nome], da Zona Industrial do Fundão, do Castelo Novo, da Zona Antiga do Fundão e da Aldeia Nova do Cabo;
 
 1.6 - Elaborar e ou acompanhar os planos de aldeia de Castelo Novo, Alcaide, Alpedrinha, Aldeia Nova do Cabo, Aldeia de Joanes, Capinha, Souto da Casa, Alcongosta, Barroca, Janeiro de Cima, Telhado, Peroviseu, Fatela e Donas;
 

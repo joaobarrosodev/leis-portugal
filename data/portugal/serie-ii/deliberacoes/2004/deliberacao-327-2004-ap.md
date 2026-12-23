@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 327/2004 - AP. - Por deliberações do conselho de administração de 31 de Dezembro de 2003:
 
-Henrique Manuel Noronha Lima Teles - cessa as funções de adjunto do director clínico, com efeitos a 31 de Dezembro de 2003.
+[nome] - cessa as funções de adjunto do director clínico, com efeitos a 31 de Dezembro de 2003.
 
-Jorge Almeida Reis - cessa as funções de adjunto do director clínico, com efeitos a 31 de Dezembro de 2003.
+[nome] - cessa as funções de adjunto do director clínico, com efeitos a 31 de Dezembro de 2003.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

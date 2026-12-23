@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 88/2001 (2.ª série)
 
-Portaria n.º 88/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 217.º do EMFAR, os capitães-de-fragata da classe de marinha 55368, Américo Artur Pinto Bastos (adido ao quadro), 56469, João da Cruz de Carvalho Abreu (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 20 de Dezembro de 2000, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data resultante da passagem à situação de reserva do 37562, capitão-de-mar-e-guerra da classe de marinha Henrique Luís Monteiro Marques, ficando colocados no 1.º escalão do novo posto, mantendo-se o 55368, capitão-de-fragata da classe de marinha Américo Artur Pinto Bastos, na situação de adido ao quadro em comissão normal no novo posto, de harmonia com o artigo 192.º do EMFAR.
+Portaria n.º 88/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 217.º do EMFAR, os capitães-de-fragata da classe de marinha [número], [nome] (adido ao quadro), [número], [nome] (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 20 de Dezembro de 2000, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data resultante da passagem à situação de reserva do [número], capitão-de-mar-e-guerra da classe de marinha [nome], ficando colocados no 1.º escalão do novo posto, mantendo-se o [número], capitão-de-fragata da classe de marinha [nome], na situação de adido ao quadro em comissão normal no novo posto, de harmonia com o artigo 192.º do EMFAR.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 55267, capitão-de-mar-e-guerra da classe de marinha Augusto César da Gama Ferreira de Carvalho.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-mar-e-guerra da classe de marinha [nome].
 
 12 de Janeiro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

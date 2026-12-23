@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1245576:por
 title: Deliberação n.º 1042/2010
 short_title: null
-summary: Delegação de poderes no vogal do conselho directivo do ISS, I. P., José Manuel Pinheiro da Silva e Sá
+summary: Delegação de poderes no vogal do conselho directivo do ISS, I. P., [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Com a saída de um dos vogais, o conselho directivo do ISS, IP, viu-se forçado a proceder à redistribuição da gestão das áreas de actuação do ISS, IP pelos restantes membros do Conselho Directivo.
 
-Precedida da indispensável proposta do respectivo Presidente, essa redistribuição foi operada pela deliberação n.º 100/09, de 17 de Dezembro, do Conselho Directivo, amplamente publicitada na Intranet do organismo, cabendo ao Vogal José Manuel Pinheiro da Silva e Sá as áreas de actuação decorrentes do conteúdo funcional do Gabinete de Apoio a programas (GAP) e do Gabinete de Gestão de Informação (GGI), áreas essas que, para além da Equipa de Projecto Gestão Documental e Arquivo, acrescem às que originariamente lhe tinham sido atribuídas e cujo desenvolvimento vem assegurando.
+Precedida da indispensável proposta do respectivo Presidente, essa redistribuição foi operada pela deliberação n.º 100/09, de 17 de Dezembro, do Conselho Directivo, amplamente publicitada na Intranet do organismo, cabendo ao Vogal [nome] as áreas de actuação decorrentes do conteúdo funcional do Gabinete de Apoio a programas (GAP) e do Gabinete de Gestão de Informação (GGI), áreas essas que, para além da Equipa de Projecto Gestão Documental e Arquivo, acrescem às que originariamente lhe tinham sido atribuídas e cujo desenvolvimento vem assegurando.
 
 Certo é, porém, que, sendo a competência definida por lei ou regulamento, nos termos do artigo 29.º do CPA, os poderes inerentes a essa gestão são titulados pelo conselho directivo, que, por seu turno e por a lei o permitir, os tem vindo a delegar nos membros sucessivamente responsáveis pelos correspondentes pelouros.
 
@@ -96,7 +98,7 @@ Particularmente no caso do Gabinete de Apoio a Programas (GAP), em que se está 
 
 Sendo certo que as decisões prévias, intercalares e finais desses processos recaem no conselho directivo, é evidente que aquele propósito não poderá ser alcançado. Isto por se tratar de um órgão colegial, legalmente sujeito a normas rígidas que, de modo imperativo, se impõem ao seu funcionamento, circunstância que aconselha a que se delegue a implementação e o desenvolvimentos de todos os programas e medidas no membro que ora é responsável pela área de actuação em que se movem os serviços operativos do organismo encarregados da execução das tarefas próprias e típicas dessa mesma área.
 
-1 - Nestes termos, ao abrigo do preceituado no artigo 35.º do CPA e no artigo 5.º, n.º 4 da orgânica do ISS, IP, aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 30 de Maio, na redacção actual, e à excepção da Equipa de Projecto CLDS, o Conselho Directivo delibera delegar no Vogal José Manuel Pinheiro da Silva e Sá, com a faculdade de subdelegar, os poderes necessários para, relativamente ao Gabinete de Apoio a Programas (GAP), que, tal como resulta do artigo 21.º da Portaria n.º 638/32007, de 30 de Maio, tem por missão, de entre outras, preparar as candidaturas do ISS a fundos e programas europeus e apoiar a execução das candidaturas aprovadas, bem como gerir os programas de que o ISS, I. P. é entidade gestora, praticar todos os actos necessários à missão institucional de ente público legalmente encarregado do financiamento público dos projectos e acções apresentadas pelas entidades destinatárias desse financiamento, da gestão administrativa, técnica e financeira desses projectos e acções e, bem assim, da fiscalização da sua execução, designadamente:
+1 - Nestes termos, ao abrigo do preceituado no artigo 35.º do CPA e no artigo 5.º, n.º 4 da orgânica do ISS, IP, aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 30 de Maio, na redacção actual, e à excepção da Equipa de Projecto CLDS, o Conselho Directivo delibera delegar no Vogal [nome], com a faculdade de subdelegar, os poderes necessários para, relativamente ao Gabinete de Apoio a Programas (GAP), que, tal como resulta do artigo 21.º da Portaria n.º 638/32007, de 30 de Maio, tem por missão, de entre outras, preparar as candidaturas do ISS a fundos e programas europeus e apoiar a execução das candidaturas aprovadas, bem como gerir os programas de que o ISS, I. P. é entidade gestora, praticar todos os actos necessários à missão institucional de ente público legalmente encarregado do financiamento público dos projectos e acções apresentadas pelas entidades destinatárias desse financiamento, da gestão administrativa, técnica e financeira desses projectos e acções e, bem assim, da fiscalização da sua execução, designadamente:
 
 1.1 - Autorizar a alteração/reprogramação das candidaturas apresentadas;
 
@@ -146,6 +148,6 @@ Sendo certo que as decisões prévias, intercalares e finais desses processos re
 
 4 - A presente deliberação, que entra imediatamente em vigor, produz efeitos reportados a 17 de Dezembro de 2009, e por força dela e do disposto no artigo 137.º do CPA, ficam ratificados todos os actos entretanto praticados pelo referido dirigente no âmbito das matérias por ela abrangidas.
 
-Data: 10.Fevereiro.2010. - Nome: Edmundo Martinho, cargo: Presidente, Pelo Conselho Directivo.
+Data: 10.Fevereiro.2010. - Nome: [nome], cargo: Presidente, Pelo Conselho Directivo.
 
 203361373

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Por ter saído com inexatidão o Edital (extrato) n.º 417/2026, publicado no Di
 
 [...]
 
-Vogais: [...] Doutora Luísa Margarida Cagica Carvalho, Professora Associada com Agregação, Departamento de Economia e Gestão da Escola Superior de Ciências Empresariais, Instituto Politécnico de Setúbal;»
+Vogais: [...] Doutora [nome], Professora Associada com Agregação, Departamento de Economia e Gestão da Escola Superior de Ciências Empresariais, Instituto Politécnico de Setúbal;»
 
 deve ler-se:
 
@@ -97,7 +99,7 @@ deve ler-se:
 
 [...]
 
-Vogais: [...] Doutora Luísa Margarida Cagica Carvalho, Professora Coordenadora com Agregação, Departamento de Economia e Gestão da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.»
+Vogais: [...] Doutora [nome], Professora Coordenadora com Agregação, Departamento de Economia e Gestão da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.»
 
 8 de maio de 2026. - A Administradora da Universidade de Évora, Ana Cristina Centeno.
 

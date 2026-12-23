@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3285565:por
 title: Portaria n.º 612/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 2.ª classe ao licenciado Vasco Queiroz Seruya
+summary: Concessão da medalha da defesa nacional de 2.ª classe ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 612/2011
 
-Ao cessar as minhas funções como ministro da Defesa Nacional louvo o licenciado Vasco Queiroz Seruya pelo profissionalismo, competência e dedicação com que desempenhou as funções de adjunto diplomático no meu Gabinete.
+Ao cessar as minhas funções como ministro da Defesa Nacional louvo o licenciado [nome] pelo profissionalismo, competência e dedicação com que desempenhou as funções de adjunto diplomático no meu Gabinete.
 
 O seu conhecimento e a sua experiência diplomática foram muito importantes para mim e o conjunto do Ministério, tendo sido o elemento de ligação por excelência com o Ministério dos Negócios Estrangeiros, uma ligação tanto mais importante quanto é por demais sabida a importância das relações externas de defesa para a nossa política europeia e internacional. Foi também decisivo para a recolha atempada da informação relevante nesta área, bem como para a preparação e organização dos contactos internacionais.
 
-Atento quanto precede, expresso o meu público reconhecimento pela forma altamente meritória como o licenciado Vasco Queiroz Seruya desempenhou as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento quanto precede, expresso o meu público reconhecimento pela forma altamente meritória como o licenciado [nome] desempenhou as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao licenciado Vasco Queiroz Seruya.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao licenciado [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

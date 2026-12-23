@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32221-1942-315677
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32221-1942-315677
+  content_url: https://files.diariodarepublica.pt/1s/1942/08/19800/11091109.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:14:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e63270f1ad06dfbc2404f8d5c3042a247ebbccaf22e28b311eaa454f20f50f8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:14:29Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32221
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/19800/11091109.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/19800/11091109.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Os artigos 8.º e 11.º do decreto n.º 28:738, de 6 de Junho de 1988, são substituídos pelos seguintes:
+
+Ártigo 8.º Serão oportunamente alistados no Corpo de Alunos da Armada como guardas-marinhas médicos os candidatos que pela sua classificação estiverem dentro do número de vacaturas que nessa data existirem no quadro de saúde naval.
+
+§ único. Poderão igualmente ser alistados, na mesma ou diferente ocasião, outros candidatos, no número e conforme convier ao serviço, a fim de se habilitarem a ingressar no quadro quando haja vacaturas, se então tiverem idade inferior a vinte e nove anos, ou a pertencer à reserva naval.
+
+Artigo, 11.º Um ano após o seu alistamento, se tiverem concluído os tirocínios, ou na data em que os concluírem, se fôr passado mais de um ano, os guardas-marinhas médicos por cujos relatórios e informações se verifique possuírem as necessárias qualidades para o serviçe da armada serão, com a antiguidade resultante da classificação referida no artigo 7.º, promovidos a segundos tenentes para preenchimento das vacaturas existentes, ou passarão à reserva naval no pôsto de segundo tenente; os outros serão simplesmente abatidos ao efectivo do Corpo de Alunos da Armada.
+
+§ único. A proposta de promoção e de passagem à reserva naval será feita pelo primeiro comandante do Corpo de Alunos da. Armada, com fundamento nas informações e outros elementos respei-“tantes aos tirocínios. Pela Superintendência serão lavradas as respectivas portarias se a proposta tiver obtido a concordância do Ministro.
+
+Publique-se e cumpra-se como nêle se contém. Paços do Govêrno da República, 25 de Agosto de 1942. — AnTóNIO ÓSCAR DE FRAGoOsO CARMONA — Ántónio de Oliveira Salazar — Manuel Ortins de Bettencourt.
+
+PO000000000000000000000000000000 000 0000€0000600

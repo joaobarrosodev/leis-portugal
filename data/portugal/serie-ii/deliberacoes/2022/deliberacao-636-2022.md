@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Assim, de harmonia com o disposto no n.º 3 do artigo 95.º da [Lei n.º 62/2007
 
 1 - O Conselho de Gestão desta Universidade delega, sem prejuízo dos poderes de avocação e revogação e sem possibilidade de subdelegação, nos Coordenadores dos Laboratórios Associados Instituto de Materiais de Aveiro (CICECO) e o Centro de Estudos do Ambiente e do Mar (CESAM) e seguidamente indicados:
 
-Professor Doutor João Manuel da Costa e Araújo Pereira Coutinho, CICECO;
+Professor Doutor [nome], CICECO;
 
-Professor Doutor Amadeu Mortágua Velho da Maia Soares, CESAM;
+Professor Doutor [nome], CESAM;
 
 a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam asseguradas a cabimentação e o compromisso orçamentais:
 

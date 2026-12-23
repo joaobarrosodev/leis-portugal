@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 660/2000 (2.ª série)
 
-Portaria n.º 660/2000 (2.ª série). - Louvo o capitão TMMA 064826-E, Aires Manuel Tavares Marques, pela forma extraordinariamente competente como desempenhou, em acumulação, as funções de chefe da equipa de apoio e instalações constituído para preparar a Reunião Informal dos Ministros da Defesa da União Europeia 2000.
+Portaria n.º 660/2000 (2.ª série). - Louvo o capitão TMMA [número], [nome], pela forma extraordinariamente competente como desempenhou, em acumulação, as funções de chefe da equipa de apoio e instalações constituído para preparar a Reunião Informal dos Ministros da Defesa da União Europeia 2000.
 
 Oficial muito responsável, dinâmico, organizado e com elevado espírito de bem servir, coube-lhe apoiar todas as outras equipas através da área de imagem e divulgação que chefia, bem como preparar todas as instalações onde decorreu a Reunião, o alojamento das delegações e todo o material de apoio.
 
-O capitão Aires Marques soube congregar todos os esforços e aptidões da sua pequena equipa de colaboradores, planeou de forma cuidada e rigorosa as actividades, acompanhou permanentemente as suas acções e, sobretudo, soube manter um contacto estreito com a unidade hoteleira por forma a renegociar os contratos face às constantes alterações solicitadas pelas delegações, conseguindo reduzir, significativamente, a estimativa de custos.
+O capitão [nome] soube congregar todos os esforços e aptidões da sua pequena equipa de colaboradores, planeou de forma cuidada e rigorosa as actividades, acompanhou permanentemente as suas acções e, sobretudo, soube manter um contacto estreito com a unidade hoteleira por forma a renegociar os contratos face às constantes alterações solicitadas pelas delegações, conseguindo reduzir, significativamente, a estimativa de custos.
 
-Oficial de muito fácil relacionamento, leal, disciplinado, com notável aptidão para a gestão de recursos, o capitão Aires Marques dignificou as Forças Armadas e o País e merece que os seus serviços sejam considerados relevantes e de elevado mérito.
+Oficial de muito fácil relacionamento, leal, disciplinado, com notável aptidão para a gestão de recursos, o capitão [nome] dignificou as Forças Armadas e o País e merece que os seus serviços sejam considerados relevantes e de elevado mérito.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos do artigo 39.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de mérito militar de 3.ª classe o capitão TMMA 064826-E, Aires Manuel Tavares Marques.
+Manda o Ministro da Defesa Nacional, nos termos do artigo 39.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de mérito militar de 3.ª classe o capitão TMMA [número], [nome].
 
 24 de Março de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

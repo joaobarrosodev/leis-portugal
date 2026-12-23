@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ b) Sala de espetáculos, auditório com capacidade para 282 lugares sentados e 4
 
 c) Área técnica do palco com 156,3 m2, e sala de arrumos - área destinada à organização, técnicos de palco e atores;
 
-d) Régie e Sala de projeção - área técnica destinada aos técnicos da especialidade;
+d) [nome] de projeção - área técnica destinada aos técnicos da especialidade;
 
 e) Cabine de material técnico - área técnica destinada aos técnicos da especialidade;
 

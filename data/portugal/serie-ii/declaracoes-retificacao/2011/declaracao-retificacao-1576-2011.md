@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2472419:por
 title: Declaração de Rectificação n.º 1576/2011
 short_title: null
-summary: Rectifica o despacho de nomeação de Elsa Maria Fernandes dos Santos
+summary: Rectifica o despacho de nomeação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,7 +78,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T14:32:46Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -90,32 +94,6 @@ Por não ter sido publicado no despacho n.º 13239/2011, publicado no Diário da
 
 Nota curricular
 
-Nome - Elsa Maria Fernandes dos Santos.
-
-Nacionalidade - portuguesa.
-
-Naturalidade - Lorvão/Penacova.
-
-Data de nascimento - 3 de Abril de 1968.
-
-Categoria profissional - técnica superior.
-
-Habilitações académicas - licenciatura em Sociologia pela Universidade Autónoma de Lisboa, tendo concluído com média final de 14 (catorze) valores.
-
-Formação pós-licenciatura:
-
-Diploma de especialização em Implementação da Common Assessement Framework (CAF), Instituto Nacional de Administração, 2005;
-
-Diversos cursos de formação profissional e seminários, designadamente nas áreas da gestão e administração pública, da gestão organizacional, da gestão da qualidade, ambiente e segurança, da gestão financeira e contabilidade, das tecnologias de informação e línguas.
-
-Experiência profissional:
-
-De 1 de Julho de 2008 a 31 de Março de 2010 - exerceu funções como chefe de divisão, em comissão de serviço, na Secretaria-Geral do Ministério da Defesa Nacional, na Divisão de Organização;
-
-De 1 de Março de 2003 a 30 de Junho de 2008 - exerceu funções como técnica superior principal e técnica superior de 1.ª classe na Secretaria-Geral do actual Ministério da Ciência, Tecnologia e Ensino Superior, na Direcção de Serviços e Recursos, no Núcleo de Gestão Organizacional, Inovação Administrativa e Qualidade e na Unidade Ministerial de Compras;
-
-Coordenou o Núcleo de Gestão Organizacional, Inovação Administrativa e Qualidade e exerceu funções de gestora operacional da qualidade, coordenando a implementação do Sistema de Gestão da Qualidade da Secretaria-Geral no âmbito da Certificação em Qualidade segundo a Norma ISO 9001:2000, sendo, também, auditora interna da qualidade;
-
-De 4 de Maio, de 1995 a 28 de Fevereiro de 2003 - exerceu funções como técnica superior de 1.ª classe e técnica superior de 2.ª classe na Universidade Aberta, no Centro de Estudos de Ensino a Distância, na Vice-Reitoria e no Gabinete de Planeamento e de Gestão de Assessoria a Reitoria.
+[…]
 
 205237617

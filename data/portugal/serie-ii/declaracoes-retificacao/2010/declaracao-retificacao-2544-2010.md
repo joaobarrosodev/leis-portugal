@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 2544/2010
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 223, de 17 de Novembro de 2010, a. p. 56484, o aviso (extracto) n.º 23640/2010, rectifica-se que onde se lê:
 
-«Lígia Maria Vieira Belo Marcelino, Leiria - 2 SF
+«[nome], Leiria - 2 SF
 
-Lisdália Liliana Cruz Vieira, Seixal - 2 SF»
+[nome], Seixal - 2 SF»
 
 deve ler-se:
 
-«Lígia Maria Vieira Belo Marcelino, Sintra - 4 SF
+«[nome], Sintra - 4 SF
 
-Lisdália Liliana Cruz Vieira, Amares»
+[nome], Amares»
 
 29 de Novembro de 2010. - O Director de Serviços, Laudelino Pinheiro.
 

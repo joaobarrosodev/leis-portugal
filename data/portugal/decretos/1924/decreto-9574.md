@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9574-1924-652329
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9574-1924-652329
+  content_url: https://files.diariodarepublica.pt/1s/1924/04/07600/05060506.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:52:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b0284adfd69b168430968e17e59988d1cb8f9cbc1da4347532de890cb34e16eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:52:35Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9574
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/07600/05060506.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/07600/05060506.pdf)
+
+Tendo-se reconhecido a conveniência e vantagem, sob o ponto de vista económico, de altérar a redacção do arfigo de do decreto n.º “1:057, de 18 de Novembro de 194: .
+
+Hei por bem, sob proposta do Ministro da Guerra, “aprovar o mandar pôr em execução o seguinte :
+
+Artigo 1.º O artigo 5.º do decreto n.º 1:057, de 18 de Novembro de 1914, publicado no Diário do Govêrmo n.º 216, 1.º sérig e da mesma data, passa à ter a seguinte redacção :
+
+As arrematações dos imóveis serão feitas, em regra, num dos conselhos administrativos ou eventuais das unidades ou estabelecimentos militares mais próximos, e a dos móveis onde o Ministério da Guerra entender conveniente, devendo todas ser precedidas da necessária publicidade segundo as instruções que regulam estas vendas.
+
+Art. 2.º Fica revogada a legislação em contrário. “O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 5 de Abril de 1924, — Maxver, TEI-XEIRA Gomes — Américo Olavo Correia de Acevedo.
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

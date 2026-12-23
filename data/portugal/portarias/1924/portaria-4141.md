@@ -30,6 +30,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4141-1924-549237
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4141-1924-549237
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/16200/10041005.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:32:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b64b122cb2ab82693b55cbe56ef5448086ef88aed90e55c25d06dd06efd57b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:32:52Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4141
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/16200/10041005.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/16200/10041005.pdf)
+
+Considerando que a lei n.º 1:448, de 12 de «lho de 1928, preceitua, no seu artigo 2.º, que aos profe. cores primários efectivos que frequentam ou venham a frequentar quaisquer cursos são apenas aplicáveis as dir posições da lei n.º 488, de 28 de Fevereiro de 1916;
+
+Considerando que esta última lei determina que os Toe feridos professóres ficam, desde a data da respectiva “1005 tt em meme aa aan matrícula, na situação de licença especial, até que terminem os cursos ou abandonem a sua fregiiência, devendo as suas escolas, emquanto durar o impedimento dêles, ser providas interinamente;
+
+Atendendo a que cumpre evitar a perturbação que resultaria para o ensino nas escolas primárias da substituição de professores nos últimos dias do ano lectivo:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, observar o seguinte:
+
+1.º Os. professores primários efectivos na situação de ' licença especial, a que se refere a lei n.º 488, de 28 de Fevereiro de 1916, só devem retomar o serviço das suas escolas no princípio do ano escolar imediato àquele em que terminem os respectivos cursos;
+
+2.º Quando abandonem os cursos em que estejam matriculados, deverão os professores apresentar-se imediatamento ao serviço das suas escolas, excepto se êsso abandono tiver lugar na última época lectiva, não devendo, neste caso, retomar o serviço senão no princípio do ano escolar imediato. :
+
+Paços do Govêrno da República, 21 de Julho de 1924. — O Ministro da Instrução Pública, António de “Abranches Ferrão.
+
+ESPESSAS DDD CDA OO

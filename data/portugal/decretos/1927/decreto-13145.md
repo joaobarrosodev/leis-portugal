@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13145-1927-459263
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13145-1927-459263
+  content_url: https://files.diariodarepublica.pt/1s/1927/02/03200/02220222.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:03:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3147c92883ad8f46ea029b5d9d424f6de0e71b54109bec987a76b1a8bc4f78b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:03:32Z'
+  checked_at: '2026-12-23T14:47:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13145
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/02/03200/02220222.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/02/03200/02220222.pdf)
+
+Considerando que os sargentos habilitados com os cursos da Escola Central de Sargentos, reorganizados pelo decreto n.º 12:992, de 7 de Janeiro de 1927, são promovidos a aspirantes a oficial logo que terminem o respectivo curso;
+
+Considerando que há actualmente sargentos já habilitados com o curso da Escola Central de Sargentos que, por serem mais antigos, não devem ser preteridos pelos futuros aspirantes a oficial;
+
+Considerando a conveniência de fazer preceder o acesso a alferes de um tirocínio prático do oficialato;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 19:740, de 26 de Novembro de 1926, sob proposta do Ministro da Guerra: hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º São desde já promovidos a aspirantes a ofcial todos os sargentos ajudantes das diversas armas e serviços, habilitados com o curso da Escola Central de Sargentos, que satisfaçam às condições gerais do promoção, de aptidão física e bom comportamento moral é civil, nos termos da lei de 12 de Junho de 1901, e tenham boas informações dos seus chefes.
+
+Art: 2.º Os primeiros sargentos das diversas armas é serviços serão promovidos a aspirantes a oficial quando completem todas as condições actualmente exigidas para a promoção ao pôsto de sargento ajudante e lhes competir a promoção a êste pôsto.
+
+§ único. Os primeiros sargentos das diversas armas é serviços, já habilitados com o curso da Escola Central de Sargentos, que forem mais antigos do que alguns sargentos da respectiva arma ou serviço que complete o curso a que se refere o decreto n.º 12:992, de 7 de Janeiro de 1927, serão logo promovidos a aspirantes a oficial, embora lhes não tenha competido ainda a promoção a sargento ajudante.
+
+Art. 3.º São igualmente promovidos a aspirantes a oficial os primeiros sargentos dos serviços onde não há o pôsto de sargento ajudante, logo que satisfaçam a todas as condições actualmente exigidas para a promoção a alferes do seu quadro.
+
+Art. 4.º Os aspirantes a oficial promovidos nos termos dêste decreto desempenharão, sob o comando ou direcção de oficiais, todos os serviços que estão estabelecidos para os oficiais subalternos dos quadros respectivos, com excepção das funções de jurados nos tribunais militares, não podendo ser nomeados para o comando de fôrças isoladas fora da localidade em que se aquartele om estacione a unidade, fracção ou destacamento de que façam parte, nem exercer a chefia da repartição ou a direcção de serviços.
+
+§ único. Estes aspirantes a oficial poderão, conforme as necessidades do serviço, desempenhar as funções actualmente a cargo dos sargentos ajudantes.
+
+Art. 5.º A promoção a alteres dêstes aspirantes a oficial será regulada pela legislação que actualmente rege as promoções dos sargentos ajudantes e primeiros sargentos ao oficialato nos diferentes quadros.
+
+Art. 6.º Os aspirantes a oficial promovidos nos termos dêsto decreto conservarão os vencimentos correspondentes aos seus actuais postos, nos termos da legislação vigente,
+
+Art. 7.º Os aspirantes a oficial promovidos nos termos dêsto decreto continuam a ser contados no quadro dos sargentos ajudantes ou primeiros sargentos dos serviços onde não há o pôsto de sargento ajudante, até que sejam promovidos a alferes ou pretoridos na promoção a êste pôsto por terem atingido a idade legal.
+
+Art. 8.º Fica revogada a legislação em contrário. Detormina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrga de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 16 de Fevereiro de 1927. — António Os-CAR DE Fragoso CARMONA— Adriano da Costa Macedo — Munuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo— António Maria de Bettencourt odrigues— Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa. -
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

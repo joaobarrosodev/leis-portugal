@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3396966:por
 title: Resolução n.º 20/2008
 short_title: null
-summary: Nomeia a licenciada Maria Teodora Osório Pereira Cardoso para o cargo de administradora do Banco de Portugal
+summary: Nomeia a licenciada [nome] para o cargo de administradora do Banco de Portugal
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Nos termos do n.º 1 do artigo 27.º da Lei Orgânica do Banco de Portugal, apro
 
 Ao abrigo do disposto no n.º 1 do artigo 33.º da Lei Orgânica do Banco de Portugal, o conselho de administração é composto pelo governador, que preside, por um ou dois vice-governadores e por três a cinco administradores.
 
-Pela resolução do Conselho de Ministros n.º 14/2008 (2.ª série), de 24 de Abril, foi exonerado, a seu pedido, o Prof. Doutor Manuel Ramos de Sousa Sebastião do cargo de administrador do Banco de Portugal, tendo assumido, pela mesma resolução, as funções de presidente do conselho da Autoridade da Concorrência.
+Pela resolução do Conselho de Ministros n.º 14/2008 (2.ª série), de 24 de Abril, foi exonerado, a seu pedido, o Prof. [nome] do cargo de administrador do Banco de Portugal, tendo assumido, pela mesma resolução, as funções de presidente do conselho da Autoridade da Concorrência.
 
 Torna-se, assim, necessário proceder à nomeação de um administrador para o conselho de administração do Banco de Portugal
 
@@ -113,7 +115,7 @@ Assim:
 
 Nos termos do n.º 1 do artigo 27.º da Lei Orgânica do Banco de Portugal, aprovada pela [Lei n.º 5/98](https://diariodarepublica.pt/dr/detalhe/lei/5-1998-225375), de 31 de Janeiro, alterada pelos Decretos-Leis n.os [118/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2001-164212), de 17 de Abril, [50/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2004-553879), de 10 de Março, e [39/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2007-517844), de 20 de Fevereiro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças, a licenciada Maria Teodora Osório Pereira Cardoso para o cargo de administradora do Banco de Portugal.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças, a licenciada [nome] para o cargo de administradora do Banco de Portugal.
 
 2 - Determinar que a presente resolução produz efeitos desde 11 de Junho de 2008.
 

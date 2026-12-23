@@ -4,7 +4,7 @@ id: pt:dre:2459027:por
 title: Deliberação n.º 428/2009
 short_title: null
 summary: Passagem ao regime de prestação de trabalho designado por semana de quatro dias, da assistente de gastrenterologia,
-  Maria Raquel Pinheiro dos Santos Gonçalves
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Por deliberação do Conselho de Administração de 21 de Outubro de 2008:
 
-Maria Raquel Pinheiro dos Santos Gonçalves, assistente de gastrenterologia da carreira médica hospitalar deste Hospital - autorizada a passagem ao regime de prestação de trabalho designado por semana de quatro dias, com efeitos a partir de 1 de Janeiro de 2009. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de gastrenterologia da carreira médica hospitalar deste Hospital - autorizada a passagem ao regime de prestação de trabalho designado por semana de quatro dias, com efeitos a partir de 1 de Janeiro de 2009. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Janeiro de 2009. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

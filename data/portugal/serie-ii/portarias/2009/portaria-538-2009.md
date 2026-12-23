@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3360406:por
 title: Portaria n.º 538/2009
 short_title: null
-summary: Promoção a tenente RC do alferes RC NIM 00061798, Floriano Freitas
+summary: Promoção a tenente RC do alferes RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 16 de Março de 2009, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o Alferes a seguir mencionado:
 
-ALF RC NIM 00061798 - Floriano Manuel Granja de Freitas -CTOE.
+ALF RC NIM [número] - [nome] -CTOE.
 
-14 de Abril de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+14 de Abril de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.
 
 201740936

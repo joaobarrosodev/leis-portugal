@@ -4,9 +4,9 @@ id: pt:dre:204052:por
 title: Decreto n.º 5527
 short_title: null
 summary: Decreto n.º 5527, anulando o decreto de 22 de Dezembro de 1917, publicado no Diário do Govêrno n.º 301, 2.ª série,
-  que tirou efeitos à nomeação do bacharel Félix Morais Barreira para o cargo de secretário geral do distrito administrativo
-  de Viana do Castelo e nomeou para êsse lugar o bacharel José da Silva Fiadeiro; colocando no referido lugar o citado bacharel;
-  e colocando no Govêrno Civil de Coimbra o actual secretário do Govêrno Civil de Viana do Castelo
+  que tirou efeitos à nomeação do bacharel [nome] para o cargo de secretário geral do distrito administrativo de Viana do
+  Castelo e nomeou para êsse lugar o bacharel [nome]; colocando no referido lugar o citado bacharel; e colocando no Govêrno
+  Civil de Coimbra o actual secretário do Govêrno Civil de Viana do Castelo
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

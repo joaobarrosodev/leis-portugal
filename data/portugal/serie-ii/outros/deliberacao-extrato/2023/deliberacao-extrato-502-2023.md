@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:212905222:por
 title: Deliberação (extrato) n.º 502/2023
 short_title: null
-summary: Nomeado o técnico superior especialista Daniel Monteiro Guimarães para coordenador da área de saúde ambiental do
-  Departamento de Saúde Pública - Serviços Centrais da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
+summary: Nomeado o técnico superior especialista [nome] para coordenador da área de saúde ambiental do Departamento de Saúde
+  Pública - Serviços Centrais da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação (extrato) n.º 502/2023
 
-Nos termos e ao abrigo do n.º 1 do artigo 3.º do [Decreto-Lei n.º 22/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2012-543922), de 30 de janeiro, no n.º 1, alínea a), artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro e do Anexo I da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, nas redações atuais, conjugados com o artigo 1.º e nos n.os 1, 2, 5 e 7 do artigo 12.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, na redação atual, e do n.º 6 do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de fevereiro, por força do estatuído no n.º 2, artigo 22.º, in fine, do diploma legal acima mencionado, por [Deliberação n.º 338/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/338-2023-210931898), de 18 de janeiro, o Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P. (ARSLVT, I. P.) nomeou, em comissão de serviço, pelo mandato de três anos, renováveis, o profissional Daniel Monteiro Guimarães, Técnico Superior Especialista da Carreira Especial de Técnico Superior de Diagnóstico e Terapêutica, para Coordenador da área de Saúde Ambiental do Departamento de Saúde Pública - Serviços Centrais da ARSLVT, I. P., com efeitos a 18/01/2023.
+Nos termos e ao abrigo do n.º 1 do artigo 3.º do [Decreto-Lei n.º 22/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2012-543922), de 30 de janeiro, no n.º 1, alínea a), artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro e do Anexo I da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, nas redações atuais, conjugados com o artigo 1.º e nos n.os 1, 2, 5 e 7 do artigo 12.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, na redação atual, e do n.º 6 do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de fevereiro, por força do estatuído no n.º 2, artigo 22.º, in fine, do diploma legal acima mencionado, por [Deliberação n.º 338/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/338-2023-210931898), de 18 de janeiro, o Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P. (ARSLVT, I. P.) nomeou, em comissão de serviço, pelo mandato de três anos, renováveis, o profissional [nome], Técnico Superior Especialista da Carreira Especial de Técnico Superior de Diagnóstico e Terapêutica, para Coordenador da área de Saúde Ambiental do Departamento de Saúde Pública - Serviços Centrais da ARSLVT, I. P., com efeitos a 18/01/2023.
 
 Nota curricular em anexo.
 
@@ -115,50 +117,6 @@ Nota curricular em anexo.
 
 Nota Curricular
 
-1 - Dados Pessoais
-
-Nome: Daniel Monteiro Guimarães
-
-Data de Nascimento: 04/08/1970
-
-Nacionalidade: Portuguesa
-
-Cédula profissional n.º: C-010127178
-
-2 - Formação Académica
-
-Licenciatura em Saúde Ambiental, pela Escola Superior de Tecnologias da Saúde de Lisboa - 2000;
-
-Curso de Especialização em Segurança, Higiene e Saúde no Trabalho, pelo Instituto Superior Técnico - 1998;
-
-Bacharelato em Saúde Ambiental, pela Escola Superior de Tecnologias da Saúde de Lisboa - 1994;
-
-3 - Formação Profissional
-
-Ação de Formação - "Formação Sanidade Internacional - Recomendações Healthy Gateways - procedimentos para vigilância de Vetores e Atividades de Controlo nos PoE", realizada pela Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., em 2022;
-
-Ação de Formação - "Programa Nacional de Vigilância de Vetores Culicídeos - REVIVE", realizado pelo Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P.; em 2008;
-
-Curso de Formação - "Implementação de Regulamento Sanitário Internacional", realizado pela Administração Regional de saúde do Norte, I. P., em 2008;
-
-Curso de Formação Pedagógica de Formadores, pelo Instituto de Emprego e Formação Profissional - 1998.
-
-4 - Experiência profissional
-
-Técnico Superior de Diagnóstico e Terapêutica Especialista de Saúde Ambiental no Departamento de Saúde Pública desde agosto de 1997, desenvolvendo grande parte das suas atividades no Serviço de Sanidade Internacional desde agosto de 1998;
-
-Técnico de Diagnóstico e Terapêutica de Saúde Ambiental no Centro de Saúde da Azambuja em 1997;
-
-Técnico de Diagnóstico e Terapêutica de Saúde Ambiental no Centro de Saúde de Loures de 1994 até 1997;
-
-Docente da Escola Superior de Tecnologias da Saúde de Lisboa das Unidades Curriculares Gestão Sanitária do Habitat e Gestão Sanitária do Ambiente nos anos letivos 1997/1998, 1998/1999 e 1999/2000;
-
-Responsável pelo Estágio de Aprendizagem II do Curso de Saúde Ambiental da Escola Superior de Tecnologias da Saúde de Lisboa em 1998/1999;
-
-Orientador de Projeto de Investigação no Curso de Saúde Ambiental da Escola Superior de Tecnologias da Saúde de Lisboa em 1998/1999;
-
-Monitor de estágio do Curso de Saúde Ambiental da Escola Superior de Tecnologias da Saúde de Lisboa em 1995/1996 e 1997/1998;
-
-Formador em várias entidades, nas áreas de Segurança, Higiene e Saúde no Trabalho, Socorrismo e 1.os Socorros e Ambiente e Conservação da Natureza, nos anos 1996, 1997, 1999, 2000, 2002, 2003 e 2004.
+[…]
 
 316306737

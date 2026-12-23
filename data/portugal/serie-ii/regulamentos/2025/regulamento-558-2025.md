@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -573,7 +575,7 @@ Locarno Film Festival
 
 International Film Festival Rotterdam
 
-Festival de San Sebastián
+Festival de [nome]
 
 Sundance Film Festival
 
@@ -583,9 +585,9 @@ Venice International Film Festival
 
 Grupo II
 
-Ann Arbor Film Festival
+[nome]
 
-Bafici - Buenos Aires Festival Internacional de Cine Independiente
+Bafici - [nome] Internacional de Cine Independiente
 
 Busan International Film Festival
 
@@ -619,15 +621,15 @@ Zinebi - Festival Internacional de Cine Documentary y Cortometraje de Bilbao
 
 Prémios
 
-Annie Awards
+[nome]
 
 BAFTA - British Academy Film Awards
 
 César du Cinéma
 
-European Animation Awards - Emile Awards
+European Animation Awards - [nome]
 
-Emmy Awards
+[nome]
 
 European Film Awards - EFA
 
@@ -635,13 +637,13 @@ Golden Globe Awards
 
 Oscar (Academy Awards)
 
-Premios Ariel
+[nome]
 
 Premios Goya
 
-Prémios Quirino
+[nome]
 
-Rose d’Or Awards
+[nome]
 
 Festivais Internacionais em Território Nacional
 
@@ -725,7 +727,7 @@ Declaração relativa ao previsto no n.º 2 do artigo 11.º do [Decreto-Lei n.º
 
 Pessoa coletiva com fins lucrativos e representante legal (todos os representantes legais)
 
-Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na Introduzir Morada, na qualidade de representante legal de Nome da Firma, pessoa coletiva n.º N.º Identificação fiscal com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
+Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na [morada], na qualidade de representante legal de Nome da Firma, pessoa coletiva n.º N.º Identificação fiscal com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
 
 a) Não se encontra em estado de insolvência, declarada por sentença judicial, em fase de liquidação, dissolução ou cessação de atividade, sujeita a qualquer meio preventivo de liquidação de patrimónios ou em qualquer situação análoga, nem tem o respetivo processo pendente, salvo se se encontrar abrangida por um plano de recuperação de empresa previsto na lei;
 
@@ -743,7 +745,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Os titulares dos seus órgãos sociais não foram condenados por sentença transitada em julgado por algum dos seguintes crimes, ou já ocorreu a respetiva reabilitação:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -757,7 +759,7 @@ vi) Trabalho infantil e outras formas de tráfico de seres humanos, tal como def
 
 Mais declara:
 
-1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na Introduzir Morada, na qualidade de representante legal de Nome da Firma, pessoa coletiva n.º N.º Identificação fiscal, com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que:
+1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na [morada], na qualidade de representante legal de Nome da Firma, pessoa coletiva n.º N.º Identificação fiscal, com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que:
 
 a) Não se encontra em estado de insolvência, declarada por sentença judicial, em fase de liquidação, dissolução ou cessação de atividade, sujeito(a) a qualquer meio preventivo de liquidação de patrimónios ou em qualquer situação análoga, nem tem o respetivo processo pendente;
 
@@ -775,7 +777,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Não foi condenado(a) por sentença transitada em julgado por algum dos seguintes crimes:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008; ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008; ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
 iii) Fraude, na aceção do artigo 1.º da Convenção relativa à Proteção dos Interesses Financeiros das Comunidades Europeias;
 
@@ -805,7 +807,7 @@ Declaração relativa ao previsto no n.º 3 do artigo 11.º do [Decreto-Lei n.º
 
 Pessoa coletiva sem fins lucrativos
 
-1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na Introduzir Morada, na qualidade de representante legal de pessoa coletiva sem fins lucrativos, pessoa coletiva n.º N.º Identificação fiscal, com sede na sede da pessoa coletiva sem fins lucrativos, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
+1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na [morada], na qualidade de representante legal de pessoa coletiva sem fins lucrativos, pessoa coletiva n.º N.º Identificação fiscal, com sede na sede da pessoa coletiva sem fins lucrativos, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
 
 a) Não se encontra em estado de insolvência, declarada por sentença judicial, em fase de liquidação, dissolução ou cessação de atividade, sujeita a qualquer meio preventivo de liquidação de patrimónios ou em qualquer situação análoga, nem tem o respetivo processo pendente, salvo se se encontrar abrangida por um plano de recuperação de empresa previsto na lei;
 
@@ -823,7 +825,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Os titulares dos seus órgãos sociais não foram condenados por sentença transitada em julgado por algum dos seguintes crimes, ou já ocorreu a respetiva reabilitação:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -4865,7 +4867,7 @@ Festivais Internacionais
 | International Film Festival Rotterdam |  |
 | Longas-Metragens em qualquer Secção | 10 000,00 € |
 | Curtas-Metragens em qualquer Secção | 5 000,00 € |
-| Festival de San Sebastián |  |
+| Festival de [nome] |  |
 | Longas-Metragens - Secção Oficial a Concurso | 10 000,00 € |
 | Longas-Metragens - Secção Oficial fora de Concurso | 5 000,00 € |
 | Longas-Metragens - Nuev@s Director@s | 4 000,00 € |
@@ -4886,10 +4888,10 @@ Festivais Internacionais
 | Metragens - Settimana Internazionale Della Critica | 10 000,00 € |
 | Longas-Metragens - Giornatte degli Autori | 10 000,00 € |
 | Outras Secções Competitivas ou Não Competitivas | 4 000,00 € |
-| Ann Arbour Film Festival |  |
+| [nome] |  |
 | Secções Competitivas | 10 000,00 € |
 | Outras Secções Competitivas ou não Competitivas | 4 000,00 € |
-| Bafici - Buenos Aires Festival Internacional de Cine Independiente |  |
+| Bafici - [nome] Internacional de Cine Independiente |  |
 | Longas-Metragens em Competição | 10 000,00 € |
 | Outras Secções Competitivas ou não Competitivas | 4 000,00 € |
 | Busan International Film Festival |  |
@@ -4951,16 +4953,16 @@ Prémios Internacionais
 
 |  |  |
 | --- | --- |
-| Annie Awards |  |
+| [nome] |  |
 | Longas-Metragens: Qualquer categoria em que sejam nomeadas | 5 000,00 € |
 | Curtas-Metragens: Qualquer categoria em que sejam nomeadas | 3 000,00 € |
 | BAFTA - British Academy Film Awards |  |
 | Qualquer obra selecionada | 3 000,00 € |
 | César du Cinéma |  |
 | Qualquer obra selecionada | 3 000,00 € |
-| European Animation Awards - Emile Awards | 5 000,00 € |
+| European Animation Awards - [nome] | 5 000,00 € |
 | Qualquer obra selecionada |  |
-| Emmy Awards |  |
+| [nome] |  |
 | Programa nomeado para as categorias: Arts Programming, Comedy, Documentary, Drama, Series, TV Movies/Mini-Series | 5 000,00 € |
 | European Film Awards - EFA |  |
 | Longas-Metragens: Qualquer categoria em que sejam finalistas | 4 000,00 € |
@@ -4974,7 +4976,7 @@ Prémios Internacionais
 
 60 000,00 €/máx.
 
-Premios Ariel
+[nome]
 
 Qualquer LM nacional previamente selecionada
 
@@ -4986,13 +4988,13 @@ Qualquer LM nacional previamente selecionada
 
 3 000,00 €
 
-Premios Quirino
+[nome]
 
 Qualquer obra selecionada
 
 3 000,00 €
 
-Rose d’Or
+[nome]
 
 Programas finalistas na categoria Arts (documentaires)
 

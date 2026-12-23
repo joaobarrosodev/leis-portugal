@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,15 +118,15 @@ h) Caberá, assim, ao Conselho de Administração, exercer as competências atri
 
 i) Assim, de forma a evitar a paralisação da gestão corrente do CICCOPN, afigura-se imperativo que o Conselho de Administração se substitua, de forma meramente temporária e transitória, nas competências exercidas pelo Diretor/a;
 
-j) Adicionalmente, é pretensão do Conselho de Administração delegar as competências atribuídas ao Diretor/a, de forma temporária e meramente transitória, aos trabalhadores que exercem, atualmente, os cargos de Coordenadores das Academias da Maia e Prior Velho, Dr. Ricardo Oliveira e Arq.ª Regina Vaz, de forma a permitir que o Conselho de Administração pratique todos as atos tendentes à realização das atribuições e competências do Centro de Formação, bem como a obrigação de garantir o bom funcionamento do CICCOPN;
+j) Adicionalmente, é pretensão do Conselho de Administração delegar as competências atribuídas ao Diretor/a, de forma temporária e meramente transitória, aos trabalhadores que exercem, atualmente, os cargos de Coordenadores das Academias da Maia e Prior Velho, Dr. [nome].ª [nome], de forma a permitir que o Conselho de Administração pratique todos as atos tendentes à realização das atribuições e competências do Centro de Formação, bem como a obrigação de garantir o bom funcionamento do CICCOPN;
 
 k) A delegação das competências inerentes ao cargo de Diretor/a nos trabalhadores que exercem, atualmente, as funções de Coordenadores das Academias permitirá, de igual forma, continuar a assegurar, de forma ininterrupta, a atividade do Centro de Formação, com a finalidade de responder às necessidades permanentes relacionadas com a atividade diária do CICCOPN;
 
 l) A delegação das competências inerentes ao cargo de Diretor/a nos Coordenadores das Academias permitirá responder, de forma imediata e sem qualquer interregno temporal, às necessidades permanentes do CICCOPN;
 
-m) No dia 03 de novembro de 2025, o Conselho de Administração delegou, através de deliberação, de forma temporária e transitória, e apenas até à data em que a nomeação do Diretor/a for efetuada pelo membro do Governo competente para o efeito, as competências inerentes ao cargo de Diretor/a nos Coordenadores das Academias da Maia e Prior Velho, Dr. Ricardo Oliveira e Arq.ª Regina Vaz;
+m) No dia 03 de novembro de 2025, o Conselho de Administração delegou, através de deliberação, de forma temporária e transitória, e apenas até à data em que a nomeação do Diretor/a for efetuada pelo membro do Governo competente para o efeito, as competências inerentes ao cargo de Diretor/a nos Coordenadores das Academias da Maia e Prior Velho, Dr. [nome].ª [nome];
 
-n) O Conselho de Administração pretende ainda delegar nos trabalhadores Dr. Ricardo Oliveira e Arq.ª Regina Vaz, de forma meramente temporária e até à nomeação do Diretor/a do CICCOPN por membro do Governo competente para o efeito, as competências inerentes à gestão da formação, as competências inerentes à gestão financeira, em cumprimento do orçamento aprovado, e as competências referentes a gestão de recursos humanos, designadamente:
+n) O Conselho de Administração pretende ainda delegar nos trabalhadores Dr. [nome].ª [nome], de forma meramente temporária e até à nomeação do Diretor/a do CICCOPN por membro do Governo competente para o efeito, as competências inerentes à gestão da formação, as competências inerentes à gestão financeira, em cumprimento do orçamento aprovado, e as competências referentes a gestão de recursos humanos, designadamente:
 
 Subscrever pedidos de financiamento, bem como assinar os respetivos termos de aceitação/ responsabilidade e pedidos de pagamento;
 
@@ -160,7 +162,7 @@ Outorgar contratos de trabalho, suas alterações e resolução, aprovadas pelo 
 
 Razões pelas quais,
 
-O Conselho de Administração do CICCOPN, ao abrigo do disposto no Protocolo que criou o Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas (CICCOPN), delibera ainda delegar nos Coordenadores de Academia Dr. Ricardo Oliveira e Arq.ª Regina Vaz as competências para, no âmbito das respetivas Academias, exercerem as funções inerentes ao cargo de Diretor/a, nos termos previstos na alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas (CICCOPN), homologado pela [Portaria n.º 108/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/108-2025-910702652), de 13 de março e do artigo 44.º do CPA.
+O Conselho de Administração do CICCOPN, ao abrigo do disposto no Protocolo que criou o Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas (CICCOPN), delibera ainda delegar nos Coordenadores de Academia Dr. [nome].ª [nome] as competências para, no âmbito das respetivas Academias, exercerem as funções inerentes ao cargo de Diretor/a, nos termos previstos na alínea d) da cláusula VIII do protocolo que criou o Centro de Formação Profissional da Indústria de Construção Civil e Obras Públicas (CICCOPN), homologado pela [Portaria n.º 108/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/108-2025-910702652), de 13 de março e do artigo 44.º do CPA.
 
 O Conselho de Administração do CICCOPN delibera ainda que a delegação de competências nos referidos trabalhadores apenas vigorará até a nomeação do novo Diretor/a, por despacho do membro do Governo competente para o efeito, nos termos do n.º 4 do Ponto VII da [Portaria n.º 108/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/108-2025-910702652), de 13 de março.
 

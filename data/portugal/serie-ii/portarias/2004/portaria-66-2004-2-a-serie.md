@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,47 +94,47 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Infantaria:
 
-Tenente (1930724) Gonçalo Nuno S. Gonçalves Carvalho.
+Tenente ([número]) [nome].
 
-Tenente (1930727) João Carlos Silva Fernandes.
+Tenente ([número]) [nome].
 
-Tenente (1930726) Rogério Paulo Magro Copeto.
+Tenente ([número]) [nome].
 
-Tenente (1930725) António Maciel da Silva.
+Tenente ([número]) [nome].
 
-Tenente (1920814) Nuno Manuel Gouveia Magro.
+Tenente ([número]) [nome].
 
-Tenente (1930734) António Manuel Barradas Ludovino.
+Tenente ([número]) [nome].
 
-Tenente (1930732) Paulo Daniel Duarte Machado.
+Tenente ([número]) [nome].
 
-Tenente (1930735) António Manuel da Silva Ramos.
+Tenente ([número]) [nome].
 
-Tenente (1930730) José Manuel Marques Dias.
+Tenente ([número]) [nome].
 
-Tenente (1930728) João Miguel Ribeiro de Brito.
+Tenente ([número]) [nome].
 
-Tenente (1930731) Adérito Dionísio Ribeiro dos Santos.
+Tenente ([número]) [nome].
 
-Tenente (1930737) Marco André Costa Pinto.
+Tenente ([número]) [nome].
 
 Cavalaria:
 
-Tenente (1930729) Carlos Manuel Santos H. Almeida.
+Tenente ([número]) [nome].
 
-Tenente (1930733) Lauro Augusto Dias Marinho.
+Tenente ([número]) [nome].
 
-Tenente (1930741) Paulo Jorge Paredes Vilela.
+Tenente ([número]) [nome].
 
-Tenente (1930738) Jorge Manuel Ferreira.
+Tenente ([número]) [nome].
 
-Tenente (1930739) Marco Paulo A. de Rodrigues Gonçalves.
+Tenente ([número]) [nome].
 
 Serviço de administração militar:
 
-Tenente (1930743) Carla Cristina M. Chambel T. Domingos.
+Tenente ([número]) [nome].
 
-Tenente (1930742) José Anacleto Silva Capelo.
+Tenente ([número]) [nome].
 
 Os oficiais acima referidos contam a antiguidade relativa ao posto de capitão e têm direito a perceber os vencimentos inerentes àquele posto desde 1 de Outubro de 2003, data em que reuniram as condições de promoção, em conformidade com o disposto na alínea a) do n.º 1 do artigo 125.º e no n.º 2 do artigo 133.º, ambos do mencionado Estatuto dos Militares da Guarda Nacional Republicana.
 

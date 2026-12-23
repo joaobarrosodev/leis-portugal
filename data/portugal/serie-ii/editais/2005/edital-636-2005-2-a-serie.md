@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,19 +160,19 @@ h) Lista completa dos documentos apresentados.
 
 12 - Constituição do júri:
 
-Presidente - Professora-coordenadora Maria José Baltazar Pinto Gouveia.
+Presidente - Professora-coordenadora [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Helena Maria Guerreiro José.
+Professora-adjunta [nome].
 
-Professora-adjunta Filomena Adelaide Pereira Sabino Matos.
+Professora-adjunta [nome].
 
 Vogais suplentes:
 
-Professora-adjunta Maria Adelaide Soares Paiva.
+Professora-adjunta [nome].
 
-Professora-adjunta Maria Isabel Mateus da Silva Gonçalves Martins.
+Professora-adjunta [nome].
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

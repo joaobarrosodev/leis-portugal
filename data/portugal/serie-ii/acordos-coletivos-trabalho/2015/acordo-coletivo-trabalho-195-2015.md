@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ Considerando que a Freguesia da Azinhaga do Ribatejo, demonstra o seu empenho na
 
 Pelo Empregador Público:
 
-Sr. Vítor Manuel da Guia, Presidente da Junta de Freguesia da Azinhaga do Ribatejo;
+Sr. [nome], Presidente da Junta de Freguesia da Azinhaga do Ribatejo;
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP:
 
-Sr. Mário Henriques dos Santos, na qualidade de Mandatário e Secretário Nacional do SINTAP; Sr. Joaquim Grácio Morgado, na qualidade de Mandatário e Secretário Nacional do SINTAP;
+Sr. [nome], na qualidade de Mandatário e Secretário Nacional do SINTAP; Sr. [nome], na qualidade de Mandatário e Secretário Nacional do SINTAP;
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -571,15 +573,15 @@ Resolução de conflitos coletivos
 
 Pelo Empregador Público:
 
-Vítor Manuel da Guia, Presidente da Junta de Freguesia da Azinhaga do Ribatejo.
+[nome], Presidente da Junta de Freguesia da Azinhaga do Ribatejo.
 
 Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP:
 
-Mário Henriques dos Santos.
+[nome].
 
-Joaquim Grácio Morgado.
+[nome].
 
 Depositado em 3 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 183/2015, a fls. 58 do Livro n.º 1.
 

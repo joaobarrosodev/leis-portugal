@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10918-1925-211242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10918-1925-211242
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/15000/07680768.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:18:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c481a422d8893633b4c1d243c36d138d8ad226510f6084f13fdda02861a351f5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:18:00Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10918
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/15000/07680768.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/15000/07680768.pdf)
+
+Considerando que a alínea c) do artigo 40.º do regulamento para a instrução do exército metropolitano exige como condição para a frequência da Escola Preparatória . de Oficiais Milicianos nos quadros auxiliares de engenharia, artilharia e administração militar que os candidatos ' possuam o curso da Escola Central de Sargentos; mas
+
+Considerando que durante a Grande Guerra foi dispensada a frequência do curso da Escola Central de Sargentos para a promoção a sargento ajudante:
+
+Hei por bem decretar, sob proposta do Ministro da Guerra, que aos sargentos ajudantes de engenharia, artilharia e administração militar, promovidos a êste pôsto com dispensa do curso da Escola Central de Sargentos, é permitida a frequência da Escola Preparatória de Oficiais Milicianos sem aquela habilitação.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 8 de Julho de 1925. — MAnuEL TerxeIRA Comes — António Maria da Silva.
+
+Direcção Geral dos Serviços Administrativo do Exército -

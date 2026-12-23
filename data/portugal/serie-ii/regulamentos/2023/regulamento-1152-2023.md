@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ O [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei
 
 ###### Artigo 2.º — Creditação
 
-1 - Tendo em vista o prosseguimento de estudos para a obtenção de grau ou diploma, nomeadamente, os ciclos de estudos conducentes aos graus de Licenciado, os Cursos de Pós-licenciatura de Especialização em Enfermagem, os Cursos Superiores Técnico Profissionais e os ciclos de estudos conducentes ao grau de Mestre, a Escola Superior de Enfermagem S José de Cluny, nos termos do Artigo 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), republicado através do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), credita:
+1 - Tendo em vista o prosseguimento de estudos para a obtenção de grau ou diploma, nomeadamente, os ciclos de estudos conducentes aos graus de Licenciado, os Cursos de Pós-licenciatura de Especialização em Enfermagem, os Cursos Superiores Técnico Profissionais e os ciclos de estudos conducentes ao grau de Mestre, a Escola Superior de Enfermagem S [nome], nos termos do Artigo 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), republicado através do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), credita:
 
 a) A formação realizada no âmbito de outros ciclos de estudos superiores conferentes de grau em estabelecimentos de ensino superior nacionais ou estrangeiros, quer a obtida no quadro da organização decorrente do Processo de Bolonha, quer a obtida anteriormente;
 

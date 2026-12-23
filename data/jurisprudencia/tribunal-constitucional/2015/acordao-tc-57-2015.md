@@ -199,7 +199,7 @@ Pese embora o máximo respeito que nos merece o mui douto despacho proferido, pa
 
 20.º - Devem assim ser alterados os factos provados, considerando-se que os requeridos estão a ocupar os imóveis propriedade da requerente contra a sua vontade.
 
-21.º Acresce que, a testemunha Isabel Serra, cujo depoimento ficou gravado em CD, de 00:00:01, referiu … o sr armando e a mulher são pessoas educadas…
+21.º Acresce que, a testemunha [nome], cujo depoimento ficou gravado em CD, de 00:00:01, referiu … o sr armando e a mulher são pessoas educadas…
 
 22.º Só isto não chega para concluir que o que referiram as testemunhas B. e C. foi infirmado, pelo que deveria manter-se provada esta factualidade dada como assente na primeira decisão.
 

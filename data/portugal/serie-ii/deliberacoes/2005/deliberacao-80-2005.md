@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 80/2005. - Por despacho do director da Faculdade de Medicina de 5 de Janeiro de 2005:
 
-Licenciada Susana Maria de Sousa Almeida Sobrinho Simões, assistente convidada a 40% - concedida equiparação a bolseiro sem vencimento fora do País no período de 2 de Janeiro de 2005 a 1 de Janeiro de 2006.
+Licenciada [nome], assistente convidada a 40% - concedida equiparação a bolseiro sem vencimento fora do País no período de 2 de Janeiro de 2005 a 1 de Janeiro de 2006.
 
 10 de Janeiro de 2005. - O Secretário, Manuel Sobral Torres.

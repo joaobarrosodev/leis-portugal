@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:840850159:por
 title: Deliberação n.º 208/2024
 short_title: null
-summary: Subdelegação de competências do presidente do conselho de administração na vogal executiva Dr.ª Susana Isabel da
-  Costa Braz, na sua ausência, falta ou impedimentos
+summary: Subdelegação de competências do presidente do conselho de administração na vogal executiva Dr.ª [nome], na sua ausência,
+  falta ou impedimentos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ validation:
 
 # Deliberação n.º 208/2024
 
-Subdelegação de competências do Presidente do Conselho de Administração na Vogal Executiva Dr.ª Susana Isabel da Costa Braz, na sua ausência, falta ou impedimentos
+Subdelegação de competências do Presidente do Conselho de Administração na Vogal Executiva Dr.ª [nome], na sua ausência, falta ou impedimentos
 
 Nos termos previstos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial, o Conselho de Administração da Unidade Local de Saúde do Estuário do Tejo, E. P. E., delega a seguinte competência:
 
-1 - Nas faltas e impedimentos do Presidente do Conselho de Administração, as competências próprias e delegadas deste serão exercidas pela Vogal Executiva do Conselho de Administração, a Senhora Dra. Susana Isabel da Costa Braz, sem prejuízo das competências que estejam subdelegadas.
+1 - Nas faltas e impedimentos do Presidente do Conselho de Administração, as competências próprias e delegadas deste serão exercidas pela Vogal Executiva do Conselho de Administração, a Senhora Dra. [nome], sem prejuízo das competências que estejam subdelegadas.
 
 A presente Deliberação produz efeitos a 01 de janeiro de 2024, considerando-se ratificados todos os atos entretanto praticados pelos delegados e que estejam de acordo com os termos da presente delegação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 2909/2005 - AP:
 
-Dr.ª Maria Adelaide Veloso Lucas Queirós de Campos, assistente graduada de cirurgia geral - nomeada adjunta do director clínico para a Direcção dos Serviços de Urgência e VMER, por proposta do director clínico e deliberação do conselho de administração de 11 de Julho de 2005.
+Dr.ª [nome], assistente graduada de cirurgia geral - nomeada adjunta do director clínico para a Direcção dos Serviços de Urgência e VMER, por proposta do director clínico e deliberação do conselho de administração de 11 de Julho de 2005.
 
-Dr. João José Santiago Alves Correia, chefe de serviço de medicina interna - nomeado adjunto do director clínico para a Direcção dos Serviços de Consulta Externa e Internato Médico, por proposta do director clínico e deliberação do conselho de administração de 11 de Julho de 2005.
+Dr. [nome], chefe de serviço de medicina interna - nomeado adjunto do director clínico para a Direcção dos Serviços de Consulta Externa e Internato Médico, por proposta do director clínico e deliberação do conselho de administração de 11 de Julho de 2005.
 
-Dr. Raul Amaral dos Santos Osório, assistente graduado da O. R. L. - nomeado adjunto do director clínico para a Direcção do Bloco Operatório, por proposta do director clínico e deliberação do conselho de administração de 11 de Julho de 2005.
+Dr. [nome], assistente graduado da O. R. L. - nomeado adjunto do director clínico para a Direcção do Bloco Operatório, por proposta do director clínico e deliberação do conselho de administração de 11 de Julho de 2005.
 
 20 de Julho de 2005. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

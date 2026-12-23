@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 273/2010
 
-Por ter saído com inexactidão, no Diário da República, 2.ª série, n.º 17, de 26 de Janeiro de 2010, o despacho n.º 1763/2010, rectifica-se que onde se lê «delego, sem possibilidade de subdelegação, as funções de avaliador da Chefe dos Serviços de Administração Escolar e do Encarregado Operacional na Subdirectora, Isabel Maria Neto das Neves» deve ler-se «delego, sem possibilidade de subdelegação, as funções de avaliador da chefe dos Serviços de Administração Escolar e do encarregado operacional na subdirectora, Isabel Maria Neto das Neves.
+Por ter saído com inexactidão, no Diário da República, 2.ª série, n.º 17, de 26 de Janeiro de 2010, o despacho n.º 1763/2010, rectifica-se que onde se lê «delego, sem possibilidade de subdelegação, as funções de avaliador da Chefe dos Serviços de Administração Escolar e do Encarregado Operacional na Subdirectora, [nome]» deve ler-se «delego, sem possibilidade de subdelegação, as funções de avaliador da chefe dos Serviços de Administração Escolar e do encarregado operacional na subdirectora, [nome].
 
 Declaro ainda ratificar todos os actos praticados desde 1 de Fevereiro de 2009 no âmbito da avaliação do pessoal não docente.».
 

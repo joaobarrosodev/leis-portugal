@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ O presente Regulamento disciplina a realização das provas especialmente destin
 
 1 - A avaliação tem como objectivo facultar o acesso ao ensino superior aos indivíduos maiores de 23 anos que, não sendo titulares da habilitação de acesso ao ensino superior, façam prova de capacidade para a sua frequência através da realização de provas especialmente adequadas, realizadas pelos estabelecimentos de ensino superior.
 
-2 - As avaliações realizam-se para o acesso aos cursos de licenciatura em funcionamento na Escola Superior de Educação Jean Piaget - Arcozelo.
+2 - As avaliações realizam-se para o acesso aos cursos de licenciatura em funcionamento na Escola Superior de Educação [nome] - Arcozelo.
 
 ### CAPÍTULO II — Admissão, inscrição e prazos
 
@@ -136,9 +138,9 @@ d) Fotocópia simples do bilhete de identidade.
 
 ###### Artigo 5.º — Prazos para a inscrição e realização das avaliações
 
-1 - O prazo de inscrição e o calendário geral de realização das provas são fixados pela direcção da Escola Superior de Educação Jean Piaget - Arcozelo, constando de edital a afixar em local próprio, divulgado em pelo menos num jornal de circulação nacional e em dois jornais de circulação regional e através da página web da Escola/Instituto.
+1 - O prazo de inscrição e o calendário geral de realização das provas são fixados pela direcção da Escola Superior de Educação [nome] - Arcozelo, constando de edital a afixar em local próprio, divulgado em pelo menos num jornal de circulação nacional e em dois jornais de circulação regional e através da página web da Escola/Instituto.
 
-2 - O calendário abrange todas as acções relacionadas com as provas, incluindo os intervalos dentro dos quais devem ser fixados os prazos cuja determinação seja da competência da direcção da Escola Superior de Educação Jean Piaget - Arcozelo.
+2 - O calendário abrange todas as acções relacionadas com as provas, incluindo os intervalos dentro dos quais devem ser fixados os prazos cuja determinação seja da competência da direcção da Escola Superior de Educação [nome] - Arcozelo.
 
 ### CAPÍTULO III — Objecto e estrutura das provas
 

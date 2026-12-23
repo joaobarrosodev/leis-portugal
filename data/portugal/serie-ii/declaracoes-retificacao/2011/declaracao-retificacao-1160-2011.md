@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,19 +196,19 @@ d) Interesse pela valorização e actualização profissional.
 
 12 - Composição do júri:
 
-Presidente - Professor Doutor Fernando Pedro Lopes Boavida Fernandes.
+Presidente - Professor Doutor [nome].
 
 Vogais efectivos:
 
-Licenciado Mário José Alcobaça Simões Bernardes.
+Licenciado [nome].
 
-Licenciada Maria Amélia Angélico Choupina Ferreira da Mota.
+Licenciada [nome].
 
 Vogais suplentes:
 
-Licenciado Jorge Filipe Batista China.
+Licenciado [nome].
 
-Licenciado João Maria Montesuma Carvalho de Sá Marta.
+Licenciado [nome].
 
 O presidente do júri será substituído nas suas faltas ou impedimentos pelo vogal efectivo indicado em 1.º lugar.
 
@@ -226,23 +228,23 @@ Bibliografia recomendada
 
 A bibliografia recomendada é a seguinte:
 
-Programming Python, Mark Lutz, ed. O'Reilly, 2006.
+Programming Python, [nome], ed. O'Reilly, 2006.
 
-Python Cookbook, Alex Martelli, Anna Martelli Ravenscroft, David Ascher, ed. O'Reilly, 2005.
+Python Cookbook, [nome], [nome], [nome], ed. O'Reilly, 2005.
 
-The repoze.bfg Web Application Framework, Chris McDonough, ed. Agendaless Consulting, 2010.
+The repoze.bfg Web Application Framework, [nome], ed. Agendaless Consulting, 2010.
 
-Essential SQLAlchemy, Rick Copeland, ed. O'Reilly, 2008.
+Essential SQLAlchemy, [nome], ed. O'Reilly, 2008.
 
-MongoDB - The Definitive Guide, Kristine Chodorow, Michael Dirolf, ed. O'Reilly, 2010.
+MongoDB - The Definitive Guide, [nome], [nome], ed. O'Reilly, 2010.
 
-HTML5 - Up and Running, Mark Pilgrim, ed. O'Reilly, 2010.
+HTML5 - Up and Running, [nome], ed. O'Reilly, 2010.
 
-CSS Cookbook, Christopher Schmitt, ed. O'Reilly, 2009.
+CSS Cookbook, [nome], ed. O'Reilly, 2009.
 
-Javascript - The Definitive Guide, David Flanagan, ed. O'Reilly, 2011.
+Javascript - The Definitive Guide, [nome], ed. O'Reilly, 2011.
 
-Ajax - The Definitive Guide, Anthony T. Holdener III, ed. O'Reilly, 2008.
+Ajax - The Definitive Guide, [nome], ed. O'Reilly, 2008.
 
 30 de Junho de 2011. - O Vice-Reitor, Henrique dos Santos Carmo Madeira.
 

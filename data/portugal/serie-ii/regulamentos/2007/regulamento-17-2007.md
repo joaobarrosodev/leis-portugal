@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2424,7 +2426,7 @@ Pelo estacionamento efectuado em parques municipais, que não disponham de regul
 
 5) Zonas de estacionamento de duração limitada:
 
-5.1) Utilização dos espaços de estacionamento com parcómetros nas Ruas de Serpa Pinto, do Conselheiro Veloso da Cruz, do General Torres, de Jau e de Luís de Camões e nas Avenidas de Diogo Leite e de Ramos Pinto e respectiva área delimitada pelas mesmas, das 0 às 24 horas, de segunda-feira a domingo, com um limite máximo de duas horas:
+5.1) Utilização dos espaços de estacionamento com parcómetros nas Ruas de Serpa Pinto, do Conselheiro [nome], do General [nome], de Jau e de Luís de Camões e nas Avenidas de [nome] e respectiva área delimitada pelas mesmas, das 0 às 24 horas, de segunda-feira a domingo, com um limite máximo de duas horas:
 
 5.1.1) Veículos ligeiros ... 0,70
 
@@ -2446,7 +2448,7 @@ Notas
 
 Pelo estacionamento privativo em domínio público sujeito a um horário predefinido das 8 às 20 horas (doze horas diárias) serão cobradas as seguintes taxas referentes ao escalão I ou II consoante a respectiva localização:
 
-1) Escalão I [estacionamento efectuado em arruamento da zona interior à delimitada pelos seguintes arruamentos: IC 1, IC 2 (troço compreendido entre o IC 1 e a Avenida da República) e na Avenida da República, bem como na Rua de Rodrigues de Freitas, Rua de Dionísio de Pinho, Rua de Marciano de Azuaga, Alameda da Serra do Pilar, Rua de 14 de Outubro, Rua de José Meneres, Rua de José Rocha, Rua de Macau, Rua de São Tomé e Príncipe, Rua do Parque 1.º de Maio, Rua dos Combatentes, Rua de Joaquim Nicolau de Almeida, Rua de Conceição Fernandes, Rua de Soares dos Reis, Rua do Club dos Caçadores e Rua das Camélias):
+1) Escalão I [estacionamento efectuado em arruamento da zona interior à delimitada pelos seguintes arruamentos: IC 1, IC 2 (troço compreendido entre o IC 1 e a Avenida da República) e na Avenida da República, bem como na Rua de Rodrigues de Freitas, Rua de Dionísio de Pinho, Rua de Marciano de Azuaga, Alameda da Serra do Pilar, Rua de 14 de Outubro, Rua de José Meneres, Rua de José Rocha, Rua de Macau, Rua de São Tomé e Príncipe, Rua [morada].º de Maio, Rua dos Combatentes, Rua de Joaquim Nicolau de Almeida, Rua de Conceição Fernandes, Rua de Soares dos Reis, Rua do Club dos Caçadores e Rua das Camélias):
 
 1.1) Por ano e por lugar ... 1 841,40
 
@@ -2512,7 +2514,7 @@ Nos casos de interrupção de trânsito e impedimento de estacionamento, à ocup
 
 1.1) Na área interior aos seguintes arruamentos (incluindo os mesmos): Avenida de D. João II, VL 9, Avenida de Vasco da Gama (ex-EN 222), Rua de Mariz, Rua do Monte da Virgem, Rua das Carvalheiras, Rua do Escultor Alves de Sousa, Rua dos Heróis do Ultramar, Rua de Salgueiro Maia (Capitão de Abril), Rua da Serpente, IC 2 e IC 1, por dia ou fracção ... 71,70
 
-1.2) Na área interior aos seguintes arruamentos (incluindo os mesmos e excluindo os arruamentos mencionados no n.º 1): Rua do Engenheiro José Rocha e Melo, Rua dos Heróis da Pátria (ex-EN 109), Rua de Oliva Teles, Rua do Clube de Futebol de São Félix da Marinha, Rua de São Mamede, Rua de 25 de Abril, Avenida do Dr. Moreira de Sousa (EN 1), Rua da Cruz de Carrais, Rua de Fofim d'Aquém, Rua de Santa Marinha, Rua de Ponte Pereiro, EN 222, Rua de 5 de Outubro, Rua da Escola Central, Rua de Miguel Bombarda e Rua do Paço, por dia ou fracção ... 41
+1.2) Na área interior aos seguintes arruamentos (incluindo os mesmos e excluindo os arruamentos mencionados no n.º 1): Rua do Engenheiro [nome], Rua dos Heróis da Pátria (ex-EN 109), Rua de Oliva Teles, Rua do Clube de Futebol de São Félix da Marinha, Rua de São Mamede, Rua de 25 de Abril, Avenida do Dr. Moreira de Sousa (EN 1), Rua da Cruz de Carrais, Rua de Fofim d'Aquém, Rua de Santa Marinha, Rua de Ponte Pereiro, EN 222, Rua de 5 de Outubro, Rua da Escola Central, Rua de Miguel Bombarda e Rua do Paço, por dia ou fracção ... 41
 
 1.3) Nos arruamentos não referidos no n.os 1.1 e 1.2 ... 20,50
 

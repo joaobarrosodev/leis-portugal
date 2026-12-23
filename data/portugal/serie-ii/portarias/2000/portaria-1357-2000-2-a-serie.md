@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,6 +101,6 @@ validation:
 
 # Portaria n.º 1357/2000 (2.ª série)
 
-Portaria n.º 1357/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros e da Defesa Nacional por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 2.º do [Decreto-Lei n.º 172/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2000-336153), de 8 de Agosto, nomear, com efeitos a partir de 10 de Janeiro de 2000, o CAP PILAV 092057-G, António José Proença Calha Ideias, para o cargo de oficial para intercâmbio, treino e formação junto da Força Aérea belga, na base aérea de Kleine-Brogel, na Bélgica.
+Portaria n.º 1357/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros e da Defesa Nacional por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 2.º do [Decreto-Lei n.º 172/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2000-336153), de 8 de Agosto, nomear, com efeitos a partir de 10 de Janeiro de 2000, o CAP PILAV [número], [nome], para o cargo de oficial para intercâmbio, treino e formação junto da Força Aérea belga, na base aérea de Kleine-Brogel, na Bélgica.
 
 28 de Agosto de 2000. - O Ministro dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -130,21 +132,21 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-Albino Soares Pinto Silvano.
+[nome].
 
-Milton Augusto Morais.
+[nome].
 
 Representantes dos agricultores:
 
-José António Santos Bernardo.
+[nome].
 
-Otília Pizarro.
+[nome].
 
-Autarca de freguesia - Alfredo António Sampaio.
+Autarca de freguesia - [nome].
 
-Representante da Autoridade Florestal Nacional - António José Pereira Baptista.
+Representante da Autoridade Florestal Nacional - [nome].
 
-Representante das associações de defesa do ambiente - Mário Pereira Gonçalves.
+Representante das associações de defesa do ambiente - [nome].
 
 > Alterado pelo/a [Portaria n.º 1059/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1059-2009-3227984), publicado em 2009-10-23.
 

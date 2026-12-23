@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180270953:por
 title: Declaração de Retificação n.º 189/2022
 short_title: null
-summary: Retifica o Aviso n.º 11415/2021, relativo ao nome da trabalhadora Graziela de Sousa Amaro Caiado Rodrigues
+summary: Retifica o Aviso n.º 11415/2021, relativo ao nome da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 189/2022
 
-Por ter saído com inexatidão no [Aviso n.º 11415/2021](https://diariodarepublica.pt/dr/detalhe/aviso/11415-2021-165456908), publicado no Diário da República, 2.ª série, n.º 118, de 21 de junho de 2021, retifica-se que onde se lê «Graciete de Sousa Amaro Caiado Rodrigues» deve ler-se «Graziela de Sousa Amaro Caiado Rodrigues».
+Por ter saído com inexatidão no [Aviso n.º 11415/2021](https://diariodarepublica.pt/dr/detalhe/aviso/11415-2021-165456908), publicado no Diário da República, 2.ª série, n.º 118, de 21 de junho de 2021, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 23 de fevereiro de 2022. - O Administrador da Ação Social, António Joaquim Godinho Cabecinha.
 

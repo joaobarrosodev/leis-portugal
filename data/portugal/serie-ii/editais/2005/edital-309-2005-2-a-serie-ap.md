@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 309/2005 (2.ª série) - AP
 
-Edital n.º 309/2005 (2.ª série) - AP. - Pedro Luís Filipe, director do Departamento de Administração Geral e Finanças:
+Edital n.º 309/2005 (2.ª série) - AP. - [nome], director do Departamento de Administração Geral e Finanças:
 
 Torno público, no uso dos poderes que me foram delegados pela presidente da Câmara Municipal de Almada, através do seu despacho n.º 165/2002, de 26 de Março do referido ano, que a Câmara Municipal de Almada, na sua reunião de 16 de Março de 2005, e a Assembleia Municipal, na sessão de 31 de Março de 2005, aprovaram o Regulamento dos Mercados Retalhistas Municipais.
 

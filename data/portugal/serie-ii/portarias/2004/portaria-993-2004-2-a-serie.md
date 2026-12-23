@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Portaria n.º 993/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do artigo 304.º, do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes graduados em aspirante da classe de fuzileiros em regime de contrato que concluíram com aproveitamento a instrução militar, a contar de 30 de Julho de 2004, data a partir da qual deixam de estar graduados, lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR:
 
-9600204, CAD GRAD ASPOF FZ RC Ricardo Jorge Ribeiro Tonet.
+[número], [nome].
 
-9815103, 2GR FZ CAD GRAD ASPOF FZ RC Carlos Manuel Machado Costa.
+[número], 2GR [nome].
 
-9600104, CAD GRAD ASPOF FZ RC Nuno José Cândido Dias.
+[número], [nome].
 
-9600504, CAD GRAD ASPOF FZ RC Sérgio Manuel Fialho Burjaca.
+[número], [nome].
 
-9600604, CAD GRAD ASPOF FZ RC David José Borges Calisto.
+[número], [nome].
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9602501, subtenente da classe de fuzileiros em regime de contrato João Rui Morais Batista.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de fuzileiros em regime de contrato [nome].
 
 19 de Agosto de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

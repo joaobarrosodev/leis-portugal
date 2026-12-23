@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 395/2006 - AP. - Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 9 de Março de 2006:
 
-Maria Carla Silva Barreto - nomeada assistente de anestesiologia, em regie de trabalho de tempo completo, 1.º escalão, índice 120, com efeitos a 9 de Março de 2006.
+[nome] - nomeada assistente de anestesiologia, em regie de trabalho de tempo completo, 1.º escalão, índice 120, com efeitos a 9 de Março de 2006.
 
-Ana Maria Melo de Oliveira Duarte - nomeada assistente graduada de ginecologia/obstetrícia, em regie de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 2 de Setembro de 2004.
+[nome] - nomeada assistente graduada de ginecologia/obstetrícia, em regie de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 2 de Setembro de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

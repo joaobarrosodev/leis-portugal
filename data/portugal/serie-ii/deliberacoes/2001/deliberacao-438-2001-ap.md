@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 438/2001 - AP. - Por deliberação do conselho de administração de 23 de Janeiro de 2001:
 
-Dr.ª Maria do Carmo Nogueira Delgado Grifo, assistente de otorrinolaringologia do Hospital de Évora - nomeada definitivamente, na sequência de concurso de provimento, assistente de otorrinolaringologia do quadro deste Hospital, em regime de tempo completo.
+Dr.ª [nome], assistente de otorrinolaringologia do Hospital de Évora - nomeada definitivamente, na sequência de concurso de provimento, assistente de otorrinolaringologia do quadro deste Hospital, em regime de tempo completo.
 
 Ao abrigo e nos termos do n.º 1 do artigo 127.º e da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, é atribuída à presente deliberação eficácia reportada a 1 de Fevereiro de 2001.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de rectificação n.º 277/2009
 
-Para os devidos efeitos se torna público que, no [Aviso n.º 709/2009](https://diariodarepublica.pt/dr/detalhe/aviso/709-2009-2110610), publicado no Diário da República, 2.ª série - n.º 6 de 9 de Janeiro, onde se lê «Ana Margarida dos Santos Mesquita - 1.ª classe, área de Planeamento Regional e Urbano, da carreira de Técnico superior do grupo de pessoal técnico superior, ficando posicionado no índice 460, escalão 1» deve ler-se «Ana Margarida dos Santos Mesquita - Técnica Superior de 1.ª classe, área de Planeamento Regional e Urbano, da carreira de Técnico superior do grupo de pessoal técnico superior, ficando posicionado no índice 460, escalão 1» e no [Aviso n.º 710/2009](https://diariodarepublica.pt/dr/detalhe/aviso/710-2009-2110611), publicado no Diário da República, 2.ª série - n.º 6 de 9 de Janeiro, onde se lê «Isabel Cristina Neto Morais - Técnico Superior de 1.ª classe, da carreira Técnico Superior, não adjectivado, do grupo pessoal Técnico Superior, área de Economia, ficando posicionada no índice 510, escalão 1» deve ler-se «Isabel Cristina Neto Morais - Técnico Superior de 1.ª classe, da carreira Técnico Superior, não adjectivado, do grupo pessoal Técnico Superior, área de Economia, ficando posicionada no índice 460, escalão 1».
+Para os devidos efeitos se torna público que, no [Aviso n.º 709/2009](https://diariodarepublica.pt/dr/detalhe/aviso/709-2009-2110610), publicado no Diário da República, 2.ª série - n.º 6 de 9 de Janeiro, onde se lê «[nome] - 1.ª classe, área de Planeamento Regional e Urbano, da carreira de Técnico superior do grupo de pessoal técnico superior, ficando posicionado no índice 460, escalão 1» deve ler-se «[nome] - Técnica Superior de 1.ª classe, área de Planeamento Regional e Urbano, da carreira de Técnico superior do grupo de pessoal técnico superior, ficando posicionado no índice 460, escalão 1» e no [Aviso n.º 710/2009](https://diariodarepublica.pt/dr/detalhe/aviso/710-2009-2110611), publicado no Diário da República, 2.ª série - n.º 6 de 9 de Janeiro, onde se lê «[nome] - Técnico Superior de 1.ª classe, da carreira Técnico Superior, não adjectivado, do grupo pessoal Técnico Superior, área de Economia, ficando posicionada no índice 510, escalão 1» deve ler-se «[nome] - Técnico Superior de 1.ª classe, da carreira Técnico Superior, não adjectivado, do grupo pessoal Técnico Superior, área de Economia, ficando posicionada no índice 460, escalão 1».
 
 13 de Janeiro de 2009. - O Vereador, com competências delegadas, Manuel de Jesus Martins.
 

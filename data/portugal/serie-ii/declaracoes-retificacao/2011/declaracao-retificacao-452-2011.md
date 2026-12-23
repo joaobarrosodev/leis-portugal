@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 452/2011
 
 A publicação da deliberação (extracto) n.º 438/2011 no Diário da República, 2.ª série, n.º 30, de 11 de Fevereiro de 2011, a p. 7763, saiu com incorrecção.
 
-Assim, rectifica-se que onde se lê «Susana Margarida Santos Silva» deve ler-se «Susana Maria Santos Silva».
+Assim, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 15 de Fevereiro de 2011. - O Presidente do Conselho de Administração, Fernando Almeida.
 

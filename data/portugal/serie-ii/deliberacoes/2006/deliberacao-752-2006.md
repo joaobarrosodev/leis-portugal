@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 752/2006. - A Assembleia Geral da Caixa Geral de Depósitos, S. A., na sua reunião de 12 de Maio de 2006, deliberou autorizar, com efeitos desde a data de início de acumulação de funções:
 
-a) O exercício pelo presidente do conselho de administração, Dr. Carlos Jorge Ramalho dos Santos Ferreira, do cargo de administrador não executivo da EDP - Energias de Portugal, S. A., e de vogal da respectiva comissão de auditoria, no mandato de 2006-2008, sem auferir pessoalmente qualquer remuneração;
+a) O exercício pelo presidente do conselho de administração, Dr. [nome], do cargo de administrador não executivo da EDP - Energias de Portugal, S. A., e de vogal da respectiva comissão de auditoria, no mandato de 2006-2008, sem auferir pessoalmente qualquer remuneração;
 
-b) O exercício pelo vogal do conselho de administração Dr. Norberto Emílio Sequeira da Rosa do cargo de administrador não executivo da SIBS - Sociedade Interbancária de Serviços, S. A., no mandato de 2004-2006, sem auferir pessoalmente qualquer remuneração;
+b) O exercício pelo vogal do conselho de administração Dr. [nome] do cargo de administrador não executivo da SIBS - Sociedade Interbancária de Serviços, S. A., no mandato de 2004-2006, sem auferir pessoalmente qualquer remuneração;
 
-c) O exercício pelo vogal do conselho de administração Dr. Armando António Martins Vara do cargo de administrador não executivo da Portugal Telecom, SGPS, S. A., no mandato de 2006-2008, sem auferir pessoalmente qualquer remuneração;
+c) O exercício pelo vogal do conselho de administração Dr. [nome] do cargo de administrador não executivo da Portugal Telecom, SGPS, S. A., no mandato de 2006-2008, sem auferir pessoalmente qualquer remuneração;
 
 por considerar que o exercício, em acumulação, dos cargos de administrador da Caixa Geral de Depósitos, S. A., com os cargos identificados em sociedades participadas pela Caixa Geral de Depósitos, S. A., não é susceptível de prejudicar o desempenho de cargos de administração na Caixa Geral de Depósitos, S. A.
 

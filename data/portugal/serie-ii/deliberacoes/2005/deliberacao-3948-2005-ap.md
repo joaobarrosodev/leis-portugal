@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3948/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 11 de Outubro de 2005:
 
-Maria Rosa Sousa Costa Frutuoso - autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas, com início em 19 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas, com início em 19 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Novembro de 2005. - Pelo Conselho de Administração, o Vogal Executivo, Luís Matias.

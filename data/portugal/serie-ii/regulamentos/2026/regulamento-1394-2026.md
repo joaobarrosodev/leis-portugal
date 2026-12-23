@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -301,7 +303,7 @@ No exercício das suas competências, a Câmara Municipal pode impor condicionam
 
 ###### Artigo 12.º — Obras em locais e aldeias serranas
 
-1 - Para efeitos do presente Regulamento, designam-se por “locais e aldeias serranas” as zonas inseridas em área do Parque Natural das Serras de Aire e Candeeiros, constituídos predominantemente por morfologia, paisagem, vias e edificações com características rurais, nomeadamente as localidades de Portela de Vale de Espinho, Arrabal do Arrimal, Casal de Vale Ventos, Telhados Grandes, Alvados, Barrenta, Alcaria e Casais dos Vales.
+1 - Para efeitos do presente Regulamento, designam-se por “locais e aldeias serranas” as zonas inseridas em área do Parque Natural das Serras de Aire e Candeeiros, constituídos predominantemente por morfologia, paisagem, vias e edificações com características rurais, nomeadamente as localidades de Portela de Vale de Espinho, Arrabal do Arrimal, Casal de Vale Ventos, Telhados Grandes, Alvados, Barrenta, [nome].
 
 2 - Por forma a salvaguardar a proteção e promoção dos valores arquitetónicos, ambientais e paisagísticos dos “locais e aldeias serranas” referidos no número anterior, nas operações urbanísticas de construção, reconstrução, alteração e ampliação podem ser impostos condicionamentos de ordem arquitetónica, construtiva, estética e ambiental, designadamente:
 

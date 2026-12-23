@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ validation:
 
 Portaria n.º 164/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º, de acordo com o artigo 130.º e o n.º 1 do artigo 214.º do Estatuto dos Militares das Forças Armadas posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, ingressar na categoria de oficial na classe de técnicos de saúde os seguintes sargentos:
 
-167982, 1SAR HE António Ernesto Camarinha Martins.
+[número], 1SAR HE [nome].
 
-237483, 1SAR HP Paulo Jorge de Lima Campos Reis.
+[número], 1SAR HP [nome].
 
-770182, 1SAR HE António Manuel Poças Rascão.
+[número], 1SAR HE [nome].
 
 Ficam no posto de subtenente a contar de 20 de Dezembro de 2002, data a partir da qual conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, de acordo com a alínea c) do n.º 1 e o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório, nos termos dos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do 203677, segundo-tenente da classe de técnicos de saúde José Guilherme Pontes Leitão.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do [número], segundo-tenente da classe de técnicos de saúde [nome].
 
 20 de Janeiro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

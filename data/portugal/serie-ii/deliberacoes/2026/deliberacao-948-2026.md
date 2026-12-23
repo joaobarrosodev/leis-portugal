@@ -4,7 +4,7 @@ id: pt:dre:1160749676:por
 title: Deliberação n.º 948/2026
 short_title: null
 summary: Nomeação em regime de comissão de serviço para o cargo de diretora do Serviço de Gestão Hoteleira da Unidade Local
-  de Saúde de Braga, E. P. E., da Eng.ª Márcia Alexandra da Silva Coelho.
+  de Saúde de Braga, E. P. E., da Eng.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 948/2026
 
-Em cumprimento da deliberação do Conselho de Administração da Unidade local de Saúde de Braga, E. P. E., datada de 23/07/2026, e tendo em conta a não aceitação da nomeação do 1.º classificado da manifestação de interesse em causa, sob proposta da comissão de análise designada para o efeito, torna-se público que foi concluído Procedimento de acolhimento de manifestações de interesse ― área gestão organizacional - Diretor(a) do Serviço de Gestão Hoteleira, aberto pelo [Aviso (extrato) n.º 4606/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/4606-2026-1065266125), publicado no Diário da República, 2.ª série, n.º 43, de 03 de março, tendo sido agora nomeada a Eng.ª Márcia Alexandra da Silva Coelho, em regime de comissão de serviço, como Diretor do Serviço de Gestão Hoteleira, com efeitos a 01 setembro de 2026.
+Em cumprimento da deliberação do Conselho de Administração da Unidade local de Saúde de Braga, E. P. E., datada de 23/07/2026, e tendo em conta a não aceitação da nomeação do 1.º classificado da manifestação de interesse em causa, sob proposta da comissão de análise designada para o efeito, torna-se público que foi concluído Procedimento de acolhimento de manifestações de interesse ― área gestão organizacional - Diretor(a) do Serviço de Gestão Hoteleira, aberto pelo [Aviso (extrato) n.º 4606/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/4606-2026-1065266125), publicado no Diário da República, 2.ª série, n.º 43, de 03 de março, tendo sido agora nomeada a Eng.ª [nome], em regime de comissão de serviço, como Diretor do Serviço de Gestão Hoteleira, com efeitos a 01 setembro de 2026.
 
 23 de julho de 2026. - O Presidente do Conselho de Administração, Américo dos Santos Afonso.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Nos termos do disposto na alínea c) do n.º 1 e n.º 2, ambos do artigo 54.º d
 
 [...]
 
-12) Emanuel Teixeira de Queirós Aguiar Marçal
+12) [nome]
 
 [...]»
 
@@ -103,7 +105,7 @@ Nos termos do disposto na alínea c) do n.º 1 e n.º 2, ambos do artigo 54.º d
 
 [...]
 
-12) Emanuel Teixeira de Queiroz Aguiar Marçalo
+12) [nome]
 
 [...]»
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 349/2022
 
-Por ter saído com inexatidão o [Aviso n.º 7389/2022](https://diariodarepublica.pt/dr/detalhe/aviso/7389-2022-181901633), publicado no Diário da República, 2.ª série, n.º 71, de 11 de abril de 2022, retifica-se que onde se lê «Humberto da Silva Marques» deve ler-se «Filipe Miguel Alves Correia Daniel».
+Por ter saído com inexatidão o [Aviso n.º 7389/2022](https://diariodarepublica.pt/dr/detalhe/aviso/7389-2022-181901633), publicado no Diário da República, 2.ª série, n.º 71, de 11 de abril de 2022, retifica-se que onde se lê «[nome]» deve ler-se «Filipe Miguel Alves Correia Daniel».
 
 11 de abril de 2022. - O Presidente da Câmara Municipal de Óbidos, Filipe Miguel Alves Correia Daniel.
 

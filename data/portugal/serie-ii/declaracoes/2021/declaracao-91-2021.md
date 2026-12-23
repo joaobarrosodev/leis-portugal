@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Alteração por adaptação do Plano Diretor Municipal de Vinhais
 
-Luís dos Santos Fernandes, Presidente da Câmara Municipal de Vinhais torna público, nos termos do n.º 1 do artigo 90.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio que, em sessão da Assembleia Municipal realizada no dia 28 de junho de 2021, foi tomado conhecimento da deliberação da Câmara Municipal efetuada em reunião ordinária datada de 11 de junho de 2021, no sentido de proceder à 1.ª revisão do PDM de Vinhais - Transposição dos Planos Especiais nomeadamente do Parque Natural de Montesinho (POPNM) para o regulamento do PDM Vinhais.
+Luís dos Santos Fernandes, Presidente da Câmara Municipal de Vinhais torna público, nos termos do n.º 1 do artigo 90.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio que, em sessão da Assembleia Municipal realizada no dia 28 de junho de 2021, foi tomado conhecimento da deliberação da Câmara Municipal efetuada em reunião ordinária datada de 11 de junho de 2021, no sentido de proceder à 1.ª revisão do PDM de Vinhais - Transposição dos Planos Especiais nomeadamente do Parque Natural de Montesinho (POPNM) para o regulamento do [nome].
 
 A alteração aprovada consiste na transposição das definições do POPNM que não constavam do Regulamento do PDM e no aditamento do Capítulo XII, que incorpora todas as regras do POPNM aplicáveis à área do município.
 

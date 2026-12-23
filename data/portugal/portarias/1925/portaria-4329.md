@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4329-1925-436441
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4329-1925-436441
+  content_url: https://files.diariodarepublica.pt/1s/1925/01/01300/00740075.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:29:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d4092ab6160e59ef1e4918c10b238b6cd0af838b1f0165f85851cf4a5c61785b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:29:50Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4329
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01300/00740075.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01300/00740075.pdf)
+
+Tondo sido concedida, pela portaria n.º 2:396, de 12 do Agosto de 1920; à Câmara Municipal de Coimbra a quantia de 10.000$ para organização dos serviços anti-tábicos, e havendo a portaria n.º 3:856, de 28 de Dezembro de 1923, determinado que a. referida Câmara Municipa! entregasse à Junta Geral do respectivo distrito a dita soma. do 10.000$, visto o primeiro daquelos 1? DE JANEIRO DE 1925 corpos administrativos não ter podido montar tais serviços, e o segundo ter avocado à si à sua crioção, do acôrdo com a Faculdade de Medicina; é
+
+Atendendo, por um lado, a que a Câmara de Coimbra ainda não entregou à Junta Geral do distrito os 10.000$ e, pelo ontro, a que melhor cabe a exclusiva organização de tais servicos à Faculdade de Medicina, por intermédio do Laboratório de Patologia Geral, ao qual para tal fim já foi consignada uma importante verba:
+
+Manda o Govêrno da República Portuguosa, pelo Ministro do Trabalho, que seja revogada a citada portaria n.º 3:856, e que a quantia concedida pela portaria n.º 2:396 à Câmara Municipal de Coimbra seja por esta entregue à Faculdade do Medicina da Universidade respectiva, a qual a fará inscrever no seu orçamento sob a rubrica: «Ao Laboratório de Patologia Geral da Faculdade de Medicina de Coimbra, para fundo de organização dos serviços anti-rábicos».
+
+Paços do Govêrno da República, 17 de Janeiro de
+
+1925. — O Ministro do Trabalho, João de Deus Ramos.
+
+ImprEeNsa NACIONAL DE LIsBOA

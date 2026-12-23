@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -595,7 +597,7 @@ Princípio que vem explicitado no art. 4.º do RGTAL:
 
 2 - O valor das taxas, respeitando a necessária proporcionalidade, pode ser fixado com base em critérios de desincentivo à prática de certos atos ou operações.
 
-Ou seja, passa a ser necessário ter em conta o princípio da proporcionalidade, que de acordo com o Prof. Diogo Freitas do Amaral (Curso de Direito Administrativo, pág. 129 e seguintes) «é o princípio segundo o qual a limitação de bens ou interesses privados por atos dos poderes públicos dever ser adequada e necessária aos fins concretos que tais atos prosseguem, bem como tolerável quando confrontada com aqueles fins».
+Ou seja, passa a ser necessário ter em conta o princípio da proporcionalidade, que de acordo com o Prof. [nome] (Curso de Direito Administrativo, pág. 129 e seguintes) «é o princípio segundo o qual a limitação de bens ou interesses privados por atos dos poderes públicos dever ser adequada e necessária aos fins concretos que tais atos prosseguem, bem como tolerável quando confrontada com aqueles fins».
 
 Perdemos algum tempo com esta questão porque ela é nodal para toda a avaliação da implementação da presente lei, a qual estabelece algumas balizas, ao definir que a taxa não deve ultrapassar o custo da atividade pública local ou o benefício auferido pelo particular. Por outras palavras, devemos ponderar o custo para a Freguesia e o valor que o ato tem para o cidadão.
 

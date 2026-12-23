@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ Assim e com vista à normalização da composição das chefias do Secretariado 
 
 1 - Designar os titulares dos seguintes cargos:
 
-1.1 - Coordenador da Equipa de Projeto de Controlo e Gestão Financeira, o licenciado Ruben Paulo Ventura Bravo;
+1.1 - Coordenador da Equipa de Projeto de Controlo e Gestão Financeira, o licenciado [nome];
 
-1.2 - Coordenadora da Equipa de Projeto de Monitorização e Sistemas de Informação, a mestre Marisa Isabel da Conceição Castilho, cessando o cargo de Coordenadora da Equipa de Gestão e Avaliação, por força da sua extinção decorrente da entrada em vigor da Deliberação n.º 06/2025, de 22 de janeiro.
+1.2 - Coordenadora da Equipa de Projeto de Monitorização e Sistemas de Informação, a mestre [nome], cessando o cargo de Coordenadora da Equipa de Gestão e Avaliação, por força da sua extinção decorrente da entrada em vigor da Deliberação n.º 06/2025, de 22 de janeiro.
 
 2 - As designações agora efetuadas fundamentam-se na reconhecida aptidão, competência técnica, experiência e formação profissional dos designados, conforme se evidencia nas respetivas notas curriculares publicadas em anexo à presente deliberação e que dele fazem parte integrante.
 
@@ -109,72 +111,6 @@ Assim e com vista à normalização da composição das chefias do Secretariado 
 
 Notas Curriculares
 
-Ruben Paulo Ventura Bravo
-
-1 - Dados pessoais
-
-Nome: Ruben Paulo Ventura Bravo
-
-Data de Nascimento: 06 de outubro de 1981
-
-2 - Habilitações Académicas
-
-Licenciatura em Gestão de Empresas pela Universidade de Évora
-
-3 - Experiência Profissional
-
-Outubro de 2023 até ao presente - Técnico Superior da Unidade de Monitorização e Controlo do Programa Regional do Alentejo 2030
-
-Agosto de 2023 - outubro de 2023 - Técnico Superior - Serviços da Reitoria - Divisão de Planeamento e Garantia da Qualidade
-
-Janeiro de 2014 - agosto de 2023 - Chefe da Divisão Financeira da Universidade de Évora
-
-Outubro de 2013 - dezembro de 2013 - Coordenador da Divisão Financeira da Universidade de Évora
-
-Julho de 2005 - setembro de 2013 - Técnico Superior na Divisão Financeira da Universidade de Évora
-
-Outubro de 2004 - junho de 2005 - Estágio Profissional IEFP na Divisão Financeira da Universidade de Évora
-
-4 - Formação profissional
-
-Curso de formação em Gestão Pública (FORGEP)
-
-Curso de Especialização em Compras e Contratação Pública
-
-Marisa Isabel da Conceição Castilho
-
-1 - Dados Pessoais
-
-Nome: Marisa Isabel da Conceição Castilho
-
-Data de Nascimento: 20 de outubro de 1979, Santiago Maior - Beja
-
-2 - Habilitações Académicas
-
-Licenciatura em Gestão de Empresas pela Universidade de Évora (2001);
-
-Pós-Graduação em Gestão pelo Valor pela Associação Portuguesa para a Análise do Valor (2004);
-
-Mestrado em Gestão (Área de Especialização Sector Público Administrativo), pela Universidade de Évora (2010).
-
-3 - Experiência Profissional
-
-Desde setembro de 2023 até ao presente - Coordenadora da Equipa de Projeto de Gestão e Avaliação, integrada na Unidade de Monitorização e Controlo da Autoridade de Gestão do Programa Regional do Alentejo 2030;
-
-De abril de 2023 até setembro de 2023 - Coordenadora da Equipa de Projeto de Avaliação e Sistemas de Informação, integrada na Unidade de Monitorização e Controlo da Autoridade de Gestão do Programa Regional do Alentejo 2030;
-
-De março de 2018 a abril de 2023 - Técnica Superior na Unidade de Coordenação e Controlo do Programa Operacional Regional do Alentejo 2020;
-
-De julho de 2008 a fevereiro de 2018 - Técnica Superior na Divisão de Recursos Humanos da Universidade de Évora;
-
-De fevereiro de 2003 a junho de 2008 - Contrato de Avença com a Universidade de Évora;
-
-De outubro de 2003 a fevereiro de 2003 - Consultora Técnica de Sistemas de Informação no Gabinete de Estudos e Divulgação Informática;
-
-4 - Formação Profissional
-
-Curso de formação em Gestão Pública (FORGEP)
-
-Técnica Oficial de Contas
+[…]
 
 318687003

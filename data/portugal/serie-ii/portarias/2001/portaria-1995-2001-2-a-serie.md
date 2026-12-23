@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 1995/2001 (2.ª série)
 
-Portaria n.º 1995/2001 (2.ª série). - Considerando que em 30 de Junho de 2000 cessou funções dirigentes o licenciado José Manuel Merino da Fonseca e Castro, à data secretário da Faculdade de Belas-Artes da Universidade de Lisboa;
+Portaria n.º 1995/2001 (2.ª série). - Considerando que em 30 de Junho de 2000 cessou funções dirigentes o licenciado [nome], à data secretário da Faculdade de Belas-Artes da Universidade de Lisboa;
 
 Considerando o disposto na alínea a) do n.º 2 e n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

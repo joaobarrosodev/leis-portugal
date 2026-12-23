@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7475-1921-359696
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7475-1921-359696
+  content_url: https://files.diariodarepublica.pt/1s/1921/04/09000/06670667.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:17:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff4d37e910bba8aaff33ee85cac348d081395eea76aae3473d84745fa9dde95f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:17:58Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7475
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/09000/06670667.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/09000/06670667.pdf)
+
+Considerando que em algumas repartições de finanças se interpretou que o prazo das reclamações sôbre contribuições industrial e predial rústica terminava em 31 de Março, quando êsse prazo só deve terminar em 30 de Abril, visto que os referidos cofres só abriram para a cobrança voluntária das mesmas contribuições em 1 de Fevereiro último ;
+
+Considerando que, em virtude da errada aplicação dos factores criados por decreto de 30 de Junho de 1911, e que só agora chegou ao conhecimento público pela publicação do acórdão do Tribunal Superior do Contencioso das Contribuições e Impostos, de 16 de Abril, publicado ein 21 do mesmo mês, muitos contribuintes deixaram de reclamar no prazo devido contra essa aplicação ;
+
+Considerando o que me representaram as associações comerciais, industriais e agrícolas do país;
+
+Usando da faculdade que me confero o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, e n.º 5:524, de 8 de Maio do mesmo ano:
+
+Hei por bem, sob proposta do Ministro das Finanças, decretar o seguinte:
+
+Artigo 1.º E prorrogado até 31 de Maio de 1921 o prazo para as reclamações de que trata o artigo 1.º do decreto n.º 3:179, de 6 de Junho de 1917, e artigo 2.º da lei n.º 1:096, de 28 de Dezembro de 1920, e artigo 19.º do Código da Contribuição Predial, no que respeita à contribuição predial rústica.
+
+Art..2.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças o faça publicar e correr. Pacos do Gevêrno da República, 30 de Abril de 1921. — ANTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva.

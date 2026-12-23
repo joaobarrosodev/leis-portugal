@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ O Regulamento da FICABEIRA - Feira Industrial, Comercial e Agrícola da Beira Se
 
 3 - O presente regulamento estipula as regras gerais aplicáveis à FICABEIRA e à Feira do Mont’Alto, sem prejuízo de regras específicas estabelecidas na Lei e aplicáveis concretamente a cada situação ou setor e ainda de diretivas emitidas pela Comissão Organizadora.
 
-4 - A organização da FICABEIRA e da Feira Mont’Alto é gerida por uma Comissão Organizadora, designada para o efeito pelo Presidente da Câmara Municipal.
+4 - A organização da [nome] é gerida por uma Comissão Organizadora, designada para o efeito pelo Presidente da Câmara Municipal.
 
 ###### Artigo 2.º — Comissão Organizadora
 
@@ -160,7 +162,7 @@ a) Apreciar as candidaturas apresentadas e propor as respetivas adjudicações a
 
 b) Fixar a concreta localização e atribuição dos espaços destinados à participação no evento, de acordo com critérios pré-estabelecidos;
 
-c) Decidir sobre quaisquer assuntos relacionados com a FICABEIRA e Feira do Mont’Alto, que lhe sejam submetidos para apreciação;
+c) Decidir sobre quaisquer assuntos relacionados com a [nome], que lhe sejam submetidos para apreciação;
 
 d) Convidar diretamente interessados para a ocupação de lugares vagos da mesma classe de Participação.
 

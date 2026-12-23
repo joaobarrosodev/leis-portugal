@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,7 +230,7 @@ validation:
 
 # Regulamento n.º 910/2021
 
-Fernando Fidalgo Caçoilo, licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo,
+[nome], licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo,
 
 Faz público que a Assembleia Municipal de Ílhavo, em sessão ordinária de setembro, realizada a 10 de setembro de 2021, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 08 de setembro de 2021, aprovou o Regulamento Municipal de Taxas e Outras Receitas de Ílhavo.
 
@@ -362,7 +364,7 @@ Considerando que estabelece o artigo 141.º do Código do Procedimento Administr
 
 Considerando que estabelece o n.º 2 do mesmo artigo que os efeitos dos regulamentos não podem reportar-se a data anterior àquela a que se reporta a lei habilitante;
 
-Considerando que, como bem estabelece o Prof. Carlos Morais In Novidades em Matéria da Disciplina dos Regulamentos no Código do Procedimento Administrativo, disponível em http://www.cej.mj.pt/cej/recursos/fich-pdf/cpa/Carlos_Morais.pdf, «deduz-se do disposto no n.º 1 do artigo 141.º [do CPA] que a retroatividade dos efeitos dos regulamentos é legalmente admissível nos casos em que o seu conteúdo não seja desfavorável ao administrado, nos termos e nas situações expressamente enunciadas no mesmo preceito. Em qualquer caso, adverte o n.º 2 desse artigo que os efeitos do regulamento não podem reportar-se a data anterior àquela a que se reporta a lei habilitante, valendo esta regra sobre a delimitação temporal da cobertura da legalidade regulamentar, seja para os regulamentos independentes seja, por razões lógicas e por maioria de razão, para os regulamentos de execução.
+Considerando que, como bem estabelece o Prof. [nome] em Matéria da Disciplina dos Regulamentos no Código do Procedimento Administrativo, disponível em http://www.cej.mj.pt/cej/recursos/fich-pdf/cpa/[nome].pdf, «deduz-se do disposto no n.º 1 do artigo 141.º [do CPA] que a retroatividade dos efeitos dos regulamentos é legalmente admissível nos casos em que o seu conteúdo não seja desfavorável ao administrado, nos termos e nas situações expressamente enunciadas no mesmo preceito. Em qualquer caso, adverte o n.º 2 desse artigo que os efeitos do regulamento não podem reportar-se a data anterior àquela a que se reporta a lei habilitante, valendo esta regra sobre a delimitação temporal da cobertura da legalidade regulamentar, seja para os regulamentos independentes seja, por razões lógicas e por maioria de razão, para os regulamentos de execução.
 
 No que em particular respeita aos pressupostos em que a eficácia retroativa das normas regulamentares não é admissível, o n.º 1 do artigo 141.º proíbe nos regulamentos que imponham encargos, deveres, ónus, sujeições e sanções, que causem prejuízos ou que restrinjam ou que afetem condição do exercício de direitos ou interesses legalmente protegidos. Trata-se de uma refração do princípio constitucional da segurança jurídica inerente ao Estado de direito democrático (artigo 2.º da CRP) bem como do subprincípio da tutela da confiança (que o n.º 2 do artigo 10.º do novo CPA permite, até certo ponto, reconduzir ao princípio da boa fé).»
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -481,7 +483,7 @@ d) O regulamento que crie taxas municipais contém obrigatoriamente a fundamenta
 
 IV - Metodologia
 
-A fundamentação económico-financeira das taxas municipais é um tema que nunca atraiu grande atenção por parte dos economistas em Portugal. De facto, ao consultar a literatura especializada em finanças públicas e locais, não se encontram muitos trabalhos sobre esta matéria. Uma exceção são os trabalhos desenvolvidos e coordenados por José Silva Costa, professor catedrático da Faculdade de Economia da Universidade do Porto, nos meados da década de 90, que continuam a servir como referência para este tipo de investigação.
+A fundamentação económico-financeira das taxas municipais é um tema que nunca atraiu grande atenção por parte dos economistas em Portugal. De facto, ao consultar a literatura especializada em finanças públicas e locais, não se encontram muitos trabalhos sobre esta matéria. Uma exceção são os trabalhos desenvolvidos e coordenados por [nome], professor catedrático da Faculdade de Economia da Universidade do Porto, nos meados da década de 90, que continuam a servir como referência para este tipo de investigação.
 
 Ao analisar a bibliografia existente, conclui-se de imediato que existe uma diversidade de referenciais de fixação dessas taxas. Em certos casos, o referencial é o custo da contrapartida, mas em muitos outros é considerado o benefício, o custo oportunidade, a capacidade económica, as externalidades negativas ou até mesmo o mercado2.
 
@@ -628,9 +630,9 @@ Além disso, ao adotar uma abordagem prudente na fixação do valor da taxa, o M
 
 1 Elaborado com base em informações disponíveis até ao dia 28 de abril de 2024.
 
-2 Costa, José S. (1995), “Uma Proposta de Metodologia de Revisão da Tabela de Taxas dos Municípios Portugueses”, Revista de Administração Local, n.º 146. Costa, José S., Mário R. Silva, Joaquim S. Carvalho e Armando D. Gomes (1998), Taxas e Tarifas Municipais, ISFEP (Estudo elaborado para a Comissão de Coordenação da Região Norte).
+2 Costa, [nome] (1995), “Uma Proposta de Metodologia de Revisão da Tabela de Taxas dos Municípios Portugueses”, Revista de Administração Local, n.º 146. Costa, [nome], [nome], [nome] (1998), Taxas e Tarifas Municipais, ISFEP (Estudo elaborado para a Comissão de Coordenação da Região Norte).
 
-3 Relatório de Contabilidade de Gestão 2023 (NCP 27) - Município de Machico, da autoria da empresa Smart Vision ― Assessores e Auditores Estratégicos Lda.
+3 Relatório de Contabilidade de Gestão 2023 (NCP 27) - Município de Machico, da autoria da empresa Smart Vision ― Assessores e Auditores [nome].
 
 4 Disponíveis em: https://estatistica.madeira.gov.pt/download-now/economica/turismo-pt/turismo-publicacoes-pt.html
 

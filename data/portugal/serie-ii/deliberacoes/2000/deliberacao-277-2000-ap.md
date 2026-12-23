@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,72 +88,72 @@ Deliberação n.º 277/2000 - AP. - Por deliberação do conselho de administra�
 
 Concedida a renovação do regime de trabalho de horário acrescido, pelo período de seis meses, aos seguintes enfermeiros:
 
-Acácio Valverde Borges.
+[nome].
 
-Adélia Oliveira Jerónimo Marques.
+[nome].
 
-Agostinho Dinis.
+[nome].
 
-Alcina Rosa Moreira Teixeira.
+[nome].
 
-Ana Cristina Paula Carvalho Nogueira Coelho.
+[nome].
 
-Ana Maria Fernandes Mouta Rodrigues.
+[nome].
 
-Benilde Margarida João.
+[nome].
 
-Clarinda Silva Costa.
+[nome].
 
-Dilar Saudade Ferraz Filipe.
+[nome].
 
-Emília dos Anjos Paiva Pinto Correia.
+[nome].
 
-Filomena de Castro Paiva Fernandes.
+[nome].
 
-Isabel Maria Portela Lopes de Campos.
+[nome].
 
-José António Paiva Botelho.
+[nome].
 
-José Artur Reis Pimentel.
+[nome].
 
-José Augusto Almeida Pereira.
+[nome].
 
-José da Conceição César Osório.
+[nome].
 
-José Manuel Lourenço Correia.
+[nome].
 
-Justa do Céu Azevedo Barros.
+Justa do [nome].
 
-Manuel Leonel Tavares Ferreira.
+[nome].
 
-Maria Antonieta Azeredo Albergaria Samara Marques Luís.
+[nome].
 
-Maria Conceição Rodrigues Antunes Almeida.
+[nome].
 
-Maria Fátima Ferreira Assunção.
+[nome].
 
-Maria de Lurdes Marques Almeida e Silva.
+[nome].
 
-Maria do Carmo Oliveira Fernandes Pereira Carvalho.
+[nome].
 
-Maria Guilhermina Santos Valverde Costa.
+[nome].
 
-Maria Idalina Pacheco Gonçalves.
+[nome].
 
-Maria Isabel Carvalho Silva Figueiredo.
+[nome].
 
-Maria José Quintela Claro da Fonseca.
+[nome].
 
-Maria Laura Brasileiro.
+[nome].
 
-Maria Mota Silva Lopes Luís.
+[nome].
 
-Matilde da Conceição Preto.
+[nome].
 
-Paulo Miguel Gomes dos Santos.
+[nome].
 
-Teresa Maria de Jesus Pereira.
+[nome].
 
-Vasco Luís de Castro Cunha.
+[nome].
 
 19 de Janeiro de 2000. - O Director, António Manuel Marques Luís.

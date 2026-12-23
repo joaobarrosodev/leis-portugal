@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,23 +95,23 @@ validation:
 
 Por despacho do Presidente do Conselho Diretivo do INSA, IP, ao abrigo do artigo 29.º do [Decreto-Lei n.º 414/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1991-344424), de 22 de outubro, com as alterações introduzidas pelo [Decreto-Lei n.º 501/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), de 19 de novembro, foi autorizada a prestação de trabalho na modalidade de horário acrescido, aos técnicos superiores de saúde infra indicados e com efeitos à data referida:
 
-Ana Maria Lopes Marcão, assistente principal, ramo de genética - 01/07/2026
+[nome], assistente principal, ramo de genética - 01/07/2026
 
-Aureliano Jorge Madureira Dias, assistente, ramo de genética - 01/07/2026
+[nome], assistente, ramo de genética - 01/07/2026
 
-Clarisse Rodrigues Sousa Diniz, assistente, ramo de laboratório - 02/06/2025
+[nome], assistente, ramo de laboratório - 02/06/2025
 
-Filipa Margarida Barroso Ferreira, assessora, ramo de laboratório - 01/07/2026
+[nome], assessora, ramo de laboratório - 01/07/2026
 
-Glória de Fátima Cardoso Silva Isidro, assessora, ramo de genética - 03/02/2025
+[nome], assessora, ramo de genética - 03/02/2025
 
-José Cândido Oliveira Alves Ferrão, assistente, ramo de laboratório - 01/12/2025
+[nome], assistente, ramo de laboratório - 01/12/2025
 
-Luís Miguel Ramos Vieira, assessor superior, ramo de genética - 01/11/2025
+[nome], assessor superior, ramo de genética - 01/11/2025
 
-Maria Margarida Calado Palma Borges Passanha, assessora, ramo de laboratório - 01/03/2026
+[nome], assessora, ramo de laboratório - 01/03/2026
 
-Sandra Isabel Rodrigues Baptista da Costa, assistente, ramo de laboratório - 12/11/2025
+[nome], assistente, ramo de laboratório - 12/11/2025
 
 18 de junho de 2026. - A Diretora de Gestão de Recursos Humanos, Paula Caires da Luz.
 

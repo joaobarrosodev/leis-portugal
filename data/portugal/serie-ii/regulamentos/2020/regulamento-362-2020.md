@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Alteração ao Regulamento de Trânsito de Vila Viçosa
 
 Nota Justificativa
 
-A - Tendo em conta as alterações verificadas com o funcionamento da Unidade de Cuidados Continuados do Núcleo de Vila Viçosa da Cruz Vermelha Portuguesa, no Olival do Macaco e do Judeu, e a desativação de alguns serviços prestados nas instalações na Rua Dr. Couto Jardim, em Vila Viçosa, torna-se necessário proceder à adequação de trânsito para parqueamento junto a estas instalações;
+A - Tendo em conta as alterações verificadas com o funcionamento da Unidade de Cuidados Continuados do Núcleo de Vila Viçosa da Cruz Vermelha Portuguesa, no [nome], e a desativação de alguns serviços prestados nas instalações na Rua Dr. Couto Jardim, em Vila Viçosa, torna-se necessário proceder à adequação de trânsito para parqueamento junto a estas instalações;
 
 B - Tendo em conta a rearborização da Rua Capitão Ramalho Ortigão com laranjeiras;
 
-C - Tendo em conta que o munícipe Luís Paulino, morador na Rua Dr. Couto Jardim, 39-A, em Vila Viçosa, requereu lugar de estacionamento junto à moradia, apresentando, para o efeito, documentação comprovativa de incapacidade multiúsos e cartão de estacionamento para pessoa com deficiência.
+C - Tendo em conta que o munícipe [nome], morador na [morada], requereu lugar de estacionamento junto à moradia, apresentando, para o efeito, documentação comprovativa de incapacidade multiúsos e cartão de estacionamento para pessoa com deficiência.
 
 Propõe-se alterar o Regulamento de Trânsito de Vila Viçosa, da forma seguinte:
 

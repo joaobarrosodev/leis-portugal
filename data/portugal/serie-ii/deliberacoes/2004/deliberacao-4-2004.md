@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Deliberação n.º 4/2004. - Por deliberação de 20 de Outubro de 2003 do conselho de administração deste Hospital:
 
-Maria João França e Silva de Matos Águas - nomeada definitivamente, precedendo concurso interno geral de acesso, na categoria de chefe de serviço de infecciologia, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho de tempo completo (trinta e cinco horas semanais), ficando exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome] - nomeada definitivamente, precedendo concurso interno geral de acesso, na categoria de chefe de serviço de infecciologia, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho de tempo completo (trinta e cinco horas semanais), ficando exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
 4 de Novembro de 2003. - Pelo Conselho de Administração, Paulo Martins.

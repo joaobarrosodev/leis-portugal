@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 784/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 25 de Maio de 2000:
 
-Carla José Candeias Lança, Luísa Maria da Costa Serrudo e Maria de Fátima Tição Pereira, contratadas a termo certo desde 14 de Junho de 1999, para o exercício de funções de técnicas superiores de 2.ª classe no âmbito dos NAIC - área jurídica - renovados os contratos pelo período de um ano, com efeitos a partir de 14 de Junho de 2000.
+[nome], [nome], contratadas a termo certo desde 14 de Junho de 1999, para o exercício de funções de técnicas superiores de 2.ª classe no âmbito dos NAIC - área jurídica - renovados os contratos pelo período de um ano, com efeitos a partir de 14 de Junho de 2000.
 
-Maria Georgina Madeira de Moura, contratada a termo certo desde 14 de Junho de 1999, para o exercício de funções de técnica superior de 2.ª classe no âmbito da fiscalização de empresas - área jurídica - renovado o contrato pelo período de um ano, com efeitos a partir de 14 de Junho de 2000.
+[nome], contratada a termo certo desde 14 de Junho de 1999, para o exercício de funções de técnica superior de 2.ª classe no âmbito da fiscalização de empresas - área jurídica - renovado o contrato pelo período de um ano, com efeitos a partir de 14 de Junho de 2000.
 
-Ana Isabel Chorão Bilé, João Carlos Mourão Pastorinho Rosa e Paula Cristina André Figueira, contratados a termo certo desde 14 de Junho de 1999, para o exercício de funções de técnicos superiores de 2.ª classe no âmbito da fiscalização de empresas - área de gestão - renovados os contratos pelo período de um ano, com efeitos a partir de 14 de Junho de 2000.
+[nome], [nome], contratados a termo certo desde 14 de Junho de 1999, para o exercício de funções de técnicos superiores de 2.ª classe no âmbito da fiscalização de empresas - área de gestão - renovados os contratos pelo período de um ano, com efeitos a partir de 14 de Junho de 2000.
 
-Catarina de Fátima Carvalho Lopes, contratada a termo certo desde 20 de Junho de 1999, para o exercício de funções de assistente administrativo no âmbito dos NAIC - renovado o contrato pelo período de um ano, com efeitos a partir de 20 de Julho de 2000.
+[nome], contratada a termo certo desde 20 de Junho de 1999, para o exercício de funções de assistente administrativo no âmbito dos NAIC - renovado o contrato pelo período de um ano, com efeitos a partir de 20 de Julho de 2000.
 
-Tomaz Francisco Sacristão Corexo, contratado a termo certo desde 29 de Novembro de 1999, para o exercício de funções de assistente administrativo no âmbito dos NAIC - renovado o contrato pelo período de seis meses, com efeitos a partir de 29 de Maio de 2000.
+[nome], contratado a termo certo desde 29 de Novembro de 1999, para o exercício de funções de assistente administrativo no âmbito dos NAIC - renovado o contrato pelo período de seis meses, com efeitos a partir de 29 de Maio de 2000.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

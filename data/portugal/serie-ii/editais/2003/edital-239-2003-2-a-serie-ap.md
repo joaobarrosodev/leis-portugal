@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 239/2003 (2.ª série) - AP
 
-Edital n.º 239/2003 (2.ª série) - AP. - Teresa Maria da Silva Pais Zambujo, presidente, em exercício, da Câmara Municipal de Oeiras:
+Edital n.º 239/2003 (2.ª série) - AP. - [nome], presidente, em exercício, da Câmara Municipal de Oeiras:
 
 Faz público que esta Câmara Municipal, em reunião ordinária realizada no dia 29 de Janeiro de 2003, deliberou, no uso das competências fixadas na alínea a) do n.º 7 do artigo 64.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, com as alterações da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprovar e submeter à Assembleia Municipal a alteração do Regulamento Geral das Zonas de Estacionamento de Duração Limitada, que seguidamente se transcreve:
 

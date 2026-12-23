@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Nos termos do disposto no artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o [Aviso n.º 20379/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/20379-2024-887629422), publicado no Diário da República, 2.ª série, n.º 178, de 13 de setembro de 2024, foi publicado com inexatidões, pelo que se procede à respetiva retificação nos termos seguintes:
 
-Onde se lê "Alice Maria Mateus Pereira" deve ler-se "Joana Isabel Silveira Russo Lopes".
+Onde se lê "[nome]" deve ler-se "[nome]".
 
-19 de setembro de 2024. - O Chefe do Departamento de Recursos Humanos, José Jorge de Sousa Marinho, Coronel de Infantaria.
+19 de setembro de 2024. - O Chefe do Departamento de Recursos Humanos, [nome], Coronel de Infantaria.
 
 318144432

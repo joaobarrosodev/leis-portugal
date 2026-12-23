@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Declara-se que o [Aviso n.º 3296/2024](https://diariodarepublica.pt/dr/detalhe/
 
 Onde se lê:
 
-"Zornitsa Angelova Ilieva, Técnica superior - 18,62 valores"
+"[nome], Técnica superior - 18,62 valores"
 
 deve ler-se:
 
-"Zornitsa Angelova Ilieva, técnica superior."
+"[nome], técnica superior."
 
 9 de fevereiro de 2024. - O Presidente da Câmara Municipal, António Miguel Costa Baptista.
 

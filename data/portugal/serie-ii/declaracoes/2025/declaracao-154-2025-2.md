@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 154/2025/2
 
-Declara-se para efeitos do disposto no n.º 2 do artigo 6.º da [Lei n.º 43/2004](https://diariodarepublica.pt/dr/detalhe/lei/43-2004-480712), de 18 de agosto, na sua redação atual, que Luís José Durão Barroso renunciou ao mandato de vogal da Comissão Nacional de Proteção de Dados, com efeitos a partir de 29 de outubro de 2025.
+Declara-se para efeitos do disposto no n.º 2 do artigo 6.º da [Lei n.º 43/2004](https://diariodarepublica.pt/dr/detalhe/lei/43-2004-480712), de 18 de agosto, na sua redação atual, que [nome] renunciou ao mandato de vogal da Comissão Nacional de Proteção de Dados, com efeitos a partir de 29 de outubro de 2025.
 
 28 de outubro de 2025. - A Presidente da Comissão Nacional de Proteção de Dados, Paula Cristina Meira Lourenço.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ Assim, no n.º 15, onde se lê:
 
 «Composição do júri:
 
-Presidente - Francisco José Caipirra Covas, chefe da divisão administrativa/financeira.
+Presidente - [nome], chefe da divisão administrativa/financeira.
 
-Vogais efectivos - Sérgio Paulo Fernandes Correia, técnico superior, e Elsa Cristina Guerreiro Lopes Agostinho, técnico superior.
+Vogais efectivos - [nome], técnico superior, e [nome], técnico superior.
 
-Vogais suplentes - Jorge Manuel Monteiro Marques Heitor, chefe de divisão da DOMA, e Manuel Pedro Ferreira de Oliveira Teixeira, encarregado operacional.»
+Vogais suplentes - [nome], chefe de divisão da DOMA, e [nome], encarregado operacional.»
 
 deve ler-se:
 
 «Composição do júri:
 
-Presidente - Francisco José Caipirra Covas, chefe da divisão administrativa/financeira.
+Presidente - [nome], chefe da divisão administrativa/financeira.
 
-Vogais efectivos - Sérgio Paulo Fernandes Correia, técnico superior, e Maria Helena Garcia Espadinha Calhau Alves Teixeira, técnico superior.
+Vogais efectivos - [nome], técnico superior, e [nome], técnico superior.
 
-Vogais suplentes - Jorge Manuel Monteiro Marques Heitor, chefe de divisão da DOMA, e Manuel Pedro Ferreira de Oliveira Teixeira, encarregado operacional.»
+Vogais suplentes - [nome], chefe de divisão da DOMA, e [nome], encarregado operacional.»
 
 5 de Fevereiro de 2010. - O Presidente da Câmara, Máximo de Jesus Afonso Ferreira.
 

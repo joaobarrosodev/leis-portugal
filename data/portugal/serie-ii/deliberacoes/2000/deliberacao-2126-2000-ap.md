@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2126/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 2 de Novembro de 2000:
 
-Dr. Álvaro António Guerra Laranjeira Santos, assistente hospitalar de cirurgia cardiotorácica do quadro do Hospital de Santa Marta, na situação de licença sem vencimento de longa duração - autorizado o regresso ao serviço de origem, nos termos do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 3 de Novembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente hospitalar de cirurgia cardiotorácica do quadro do Hospital de Santa Marta, na situação de licença sem vencimento de longa duração - autorizado o regresso ao serviço de origem, nos termos do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 3 de Novembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Novembro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

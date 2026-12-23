@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -775,11 +777,11 @@ d) Redigir números ou caracteres ilegíveis.
 
 a) Portable document format (pdf) preferencialmente na versão PDF/A e com conteúdo pesquisável, quando se trate de documento escrito;
 
-b) Moving Pictures Expert Group 4 Part 14 (MP4) com codificação vídeo H.264 AVC e codificação áudio MPEG-2 audio Layer III (MP3) OU Advanced Audio Coding (AAC), quando se trate de documento vídeo;
+b) Moving Pictures Expert Group 4 Part 14 (MP4) com codificação vídeo H.264 AVC e codificação áudio MPEG-2 audio Layer III (MP3) [nome] (AAC), quando se trate de documento vídeo;
 
 c) Preferencialmente Tagged Image File Format (TIFF) ou Portable Network Graphics (PNG) e Joint Photographic Experts Group (JPEG), quando o documento seja exclusivamente uma imagem;
 
-d) MPEG-2 Audio Layer III (MP3) ou Ogg Encapsulation Format Version 0 (OGG) com codificação áudio Vorbis I, quando se trate de documento áudio;
+d) MPEG-2 Audio Layer III (MP3) ou [nome] 0 (OGG) com codificação áudio Vorbis I, quando se trate de documento áudio;
 
 e) Formatos DWFx, DWG, e DXF, quando se trate de desenhos técnicos.
 

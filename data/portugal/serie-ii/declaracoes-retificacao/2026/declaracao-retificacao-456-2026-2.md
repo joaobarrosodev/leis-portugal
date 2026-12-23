@@ -4,7 +4,7 @@ id: pt:dre:1128499246:por
 title: Declaração de Retificação n.º 456/2026/2
 short_title: null
 summary: Retifica o Aviso (extrato) n.º 11971/2026/2, de 21 de maio, referente ao procedimento concursal comum para o preenchimento
-  de um posto de trabalho no Agrupamento de Escolas Luísa Todi, mediante celebração de contrato de trabalho em funções públicas
+  de um posto de trabalho no Agrupamento de Escolas [nome], mediante celebração de contrato de trabalho em funções públicas
   por tempo indeterminado, na carreira/categoria de técnico superior.
 jurisdiction: portugal
 territory: null
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 # Declaração de Retificação n.º 456/2026/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 30 de abril de 2026, e obtido parecer favorável da entidade emitente, declara-se que o [Aviso (extrato) n.º 11971/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11971-2026-1124912019), publicado no Diário da República, 2.ª série, n.º 98, de 21 de maio de 2026, referente ao procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas Luísa Todi, mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de técnico superior, saiu com uma inexatidão no texto, pelo que se procede à sua retificação, nos seguintes termos:
+Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 30 de abril de 2026, e obtido parecer favorável da entidade emitente, declara-se que o [Aviso (extrato) n.º 11971/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11971-2026-1124912019), publicado no Diário da República, 2.ª série, n.º 98, de 21 de maio de 2026, referente ao procedimento concursal comum para o preenchimento de um posto de trabalho no Agrupamento de Escolas [nome], mediante celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira/categoria de técnico superior, saiu com uma inexatidão no texto, pelo que se procede à sua retificação, nos seguintes termos:
 
 Onde se lê:
 
-«[...] torna-se público que, por despacho da Diretora do Agrupamento de Escolas Luísa Todi, Fernanda Cristina Baltazar de Lemos, de 24/04/2026 [...]»
+«[...] torna-se público que, por despacho da Diretora do Agrupamento de Escolas [nome], [nome], de 24/04/2026 [...]»
 
 deve ler-se:
 
-«[...] torna-se público que, por despacho da Diretora do Agrupamento de Escolas Luísa Todi, Fernanda Cristina Baltazar de Lemos, de 05/05/2026 [...]»
+«[...] torna-se público que, por despacho da Diretora do Agrupamento de Escolas [nome], [nome], de 05/05/2026 [...]»
 
 27 de maio de 2026. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, SA, Bruno Pereira.
 

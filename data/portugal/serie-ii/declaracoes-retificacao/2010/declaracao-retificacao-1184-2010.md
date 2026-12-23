@@ -4,8 +4,8 @@ id: pt:dre:3620798:por
 title: Declaração de Rectificação n.º 1184/2010
 short_title: null
 summary: Declara sem efeito o despacho n.º 9081/2010, de 27 de Abril, publicado no Diário da República, 2.ª série, n.º 102,
-  de 26 de Maio de 2010, referente à homologação da eleição do professor-coordenador João Manuel Simões da Rocha para presidente
-  do Instituto Superior de Engenharia do Porto
+  de 26 de Maio de 2010, referente à homologação da eleição do professor-coordenador [nome] para presidente do Instituto Superior
+  de Engenharia do Porto
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1184/2010
 
-Por ter sido publicado em duplicado, declara-se sem efeito o despacho n.º 9081/2010, de 27 de Abril, publicado no Diário da República, 2.ª série, n.º 102, de 26 de Maio de 2010, referente à homologação da eleição do professor-coordenador João Manuel Simões da Rocha para presidente do Instituto Superior de Engenharia do Porto.
+Por ter sido publicado em duplicado, declara-se sem efeito o despacho n.º 9081/2010, de 27 de Abril, publicado no Diário da República, 2.ª série, n.º 102, de 26 de Maio de 2010, referente à homologação da eleição do professor-coordenador [nome] para presidente do Instituto Superior de Engenharia do Porto.
 
 27 de Maio de 2010. - A Presidente, Rosário Gamboa.
 

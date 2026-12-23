@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Despacho n.º 695/2009
 
-Por despacho da vogal do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., Dr.ª Isabel Oliveira de 17.12.2008, precedendo concurso interno de acesso limitado para provimento de um lugar na categoria de técnico superior principal da carreira técnica superior do regime geral, da área de planeamento, foi nomeada definitivamente, a candidata, Alda Rosa Vieira da Silva, na categoria de técnico superior principal, da carreira técnica superior do regime geral, da área de planeamento, para um lugar constante dos mapas de pessoal da Administração Regional de Saúde do Norte, I. P./Serviços de Âmbito Regional, nos termos do n.º 1 do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho conjugado com o n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e, com a alínea c) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro.
+Por despacho da vogal do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., Dr.ª [nome] de 17.12.2008, precedendo concurso interno de acesso limitado para provimento de um lugar na categoria de técnico superior principal da carreira técnica superior do regime geral, da área de planeamento, foi nomeada definitivamente, a candidata, [nome], na categoria de técnico superior principal, da carreira técnica superior do regime geral, da área de planeamento, para um lugar constante dos mapas de pessoal da Administração Regional de Saúde do Norte, I. P./Serviços de Âmbito Regional, nos termos do n.º 1 do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho conjugado com o n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e, com a alínea c) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro.
 
 18 de Dezembro de 2008. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.

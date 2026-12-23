@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 1083/2002 (2.ª série)
 
-Edital n.º 1083/2002 (2.ª série). - 1 - O Doutor Augusto Manuel Carvalho Albuquerque Barroso, professor catedrático e presidente do conselho científico da Faculdade de Ciências da Universidade de Lisboa, faz saber que, perante esta Faculdade, pelo prazo de 15 dias úteis a contar do dia imediato ao da publicação deste edital no Diário da República, está aberto concurso documental para recrutamento de um professor auxiliar/assistente, em regime de substituição, por um ano, para a área de Recursos Minerais e Mineralogia do Departamento de Geologia, nos termos e ao abrigo da alínea c) do artigo 2.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, conjugado com os artigos 11.º, 12.º e 73.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, alterado, por ratificação, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e aí republicado em anexo, e demais legislação vigente.
+Edital n.º 1083/2002 (2.ª série). - 1 - O Doutor [nome], professor catedrático e presidente do conselho científico da Faculdade de Ciências da Universidade de Lisboa, faz saber que, perante esta Faculdade, pelo prazo de 15 dias úteis a contar do dia imediato ao da publicação deste edital no Diário da República, está aberto concurso documental para recrutamento de um professor auxiliar/assistente, em regime de substituição, por um ano, para a área de Recursos Minerais e Mineralogia do Departamento de Geologia, nos termos e ao abrigo da alínea c) do artigo 2.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, conjugado com os artigos 11.º, 12.º e 73.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, alterado, por ratificação, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e aí republicado em anexo, e demais legislação vigente.
 
 2 - O concurso é válido para a vaga indicada, caducando com o seu preenchimento.
 
@@ -152,11 +154,11 @@ b) Apreciação do currículo académico e científico do candidato, bem como a 
 
 8 - As candidaturas serão apreciadas pelo júri constituído por:
 
-Prof. Doutor Manuel Oliveira da Silva, professor catedrático, presidente do Departamento de Geologia.
+Prof. [nome], professor catedrático, presidente do Departamento de Geologia.
 
-Prof. Doutor Fernando José Arraiano de Sousa Barriga, professor catedrático do Departamento de Geologia.
+Prof. [nome], professor catedrático do Departamento de Geologia.
 
-Prof. Doutor António Manuel Nunes Mateus, professor associado do Departamento de Geologia.
+Prof. [nome], professor associado do Departamento de Geologia.
 
 9 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos através de ofício registado.
 

@@ -4,8 +4,8 @@ id: pt:dre:3096165:por
 title: Declaração de Rectificação n.º 1425/2010
 short_title: null
 summary: Rectifica os dados publicados incorrectamente no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009,
-  da docente Maria Laurinda Gonçalves Lopes Silva, que realizou a profissionalização em serviço, no ensino público, nos termos
-  do despacho n.º 7718/2007, de 15 de Março
+  da docente [nome], que realizou a profissionalização em serviço, no ensino público, nos termos do despacho n.º 7718/2007,
+  de 15 de Março
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1425/2010
 
-Por terem sido publicados incorrectamente no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, dados referentes à docente Maria Laurinda Gonçalves Lopes Silva, que realizou a profissionalização em serviço, no ensino público, nos termos do despacho n.º 7718/2007, de 15 de Março, publicado no Diário da República, 2.ª série, n.º 81, de 26 de Abril de 2007, rectifica-se que onde se lê:
+Por terem sido publicados incorrectamente no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, dados referentes à docente [nome], que realizou a profissionalização em serviço, no ensino público, nos termos do despacho n.º 7718/2007, de 15 de Março, publicado no Diário da República, 2.ª série, n.º 81, de 26 de Abril de 2007, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/07/138000000/3869338693.pdf)
 

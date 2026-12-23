@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Manda o Governo, pelo Ministro de Estado e dos Negócios Estrangeiros, ao abrigo
 
 ###### Artigo único
 
-1- Ficam autorizados a praticar operações de recenseamento eleitoral, atos de registo civil e notariado e emissão de documentos de viagem, os titulares dos Consulados Honorários de Portugal em Los Angeles, Waterbury/Naugatuck, Nassau, San Juan de Puerto Rico e Santo Domingo.
+1- Ficam autorizados a praticar operações de recenseamento eleitoral, atos de registo civil e notariado e emissão de documentos de viagem, os titulares dos Consulados Honorários de Portugal em [nome], Waterbury/Naugatuck, Nassau, [nome].
 
 2- Ficam autorizados a praticar operações de recenseamento eleitoral e atos de registo civil e de notariado, os titulares dos Consulados Honorários em Chicago, Houston e Hawai.
 

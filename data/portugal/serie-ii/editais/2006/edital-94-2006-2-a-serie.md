@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,19 +142,19 @@ Edital n.º 94/2006 (2.ª série). - Concurso documental para provimento de um l
 
 11 - Composição do júri:
 
-Presidente - Professor-coordenador João Manuel Galhanas Mendes.
+Presidente - Professor-coordenador [nome].
 
 Vogais efectivos:
 
-Professor-coordenador Rogério Manuel Ferrinho Ferreira, que substituirá o presidente nas suas faltas e impedimentos.
+Professor-coordenador [nome], que substituirá o presidente nas suas faltas e impedimentos.
 
-Professora-adjunta Ana Maria Leitão Pinto da Fonseca.
+Professora-adjunta [nome].
 
 Vogais suplentes:
 
-Professora-coordenadora Maria de Guadalupe Picareta Mestrinho.
+Professora-coordenadora [nome].
 
-Professora-adjunta Maria Margarida Ferreira Martins Coelho.
+Professora-adjunta [nome].
 
 12 - As candidaturas devem ser formalizadas mediante requerimento, em papel normalizado, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de São João de Deus, entregue nos Serviços Administrativos ou enviado, registado com aviso de recepção, até ao termo do prazo, para o Largo do Senhor da Pobreza, 7000-811 Évora. Do requerimento deverá constar:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, conjugado com o n.º 1 do artigo 55.º do [Decreto-Lei n.º 40-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178), de 27 de Fevereiro, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, o Dr. Pedro Antunes de Almeida como representante, não residente, de Portugal junto da Organização Mundial de Turismo (OMT), em Madrid.
+1 - Nomear, sob proposta do Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, o Dr. [nome] como representante, não residente, de Portugal junto da Organização Mundial de Turismo (OMT), em Madrid.
 
 2 - Estabelecer que a presente nomeação não implica o provimento de vaga na respectiva categoria da carreira diplomática.
 

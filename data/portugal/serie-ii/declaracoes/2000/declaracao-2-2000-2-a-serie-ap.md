@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Declaração n.º 2/2000 (2.ª série) - AP. - Por despacho do director clínico, no uso da competência atribuída no n.º 4 do artigo 12.º do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480), de 22 de Janeiro:
 
-Dr. Joaquim de Almeida, assistente hospitalar - nomeado, como adjunto da directora clínica, com efeitos a 23 de Dezembro de 1999, e autorizado a receber a percentagem de 10%, resultante das referidas funções, artigo 61.º e alínea b) do n.º 1 do artigo 44.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de fiscalização do Tribunal de Contas.)
+Dr. [nome], assistente hospitalar - nomeado, como adjunto da directora clínica, com efeitos a 23 de Dezembro de 1999, e autorizado a receber a percentagem de 10%, resultante das referidas funções, artigo 61.º e alínea b) do n.º 1 do artigo 44.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de fiscalização do Tribunal de Contas.)
 
 25 de Janeiro de 2000. - A Presidente do Conselho de Administração, Ana Paula Briosa e Mota.

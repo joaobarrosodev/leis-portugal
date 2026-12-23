@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:877061193:por
 title: Deliberação n.º 1058/2024
 short_title: null
-summary: Nomeação da licenciada Lisdália de Figueiredo Ferreira Ribeiro, em regime de substituição, como coordenadora da Unidade
-  de Apoio aos Recursos Humanos (UARH) na dependência hierárquica da Direção de Serviços de Recursos Humanos.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Apoio aos Recursos Humanos
+  (UARH) na dependência hierárquica da Direção de Serviços de Recursos Humanos.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integração, Migrações e Asilo, IP (AIMA,IP), aprovados pelo [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448) de 2 de junho e pela [Portaria n.º 324-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/324-a-2023-223473624) de 27 de outubro, compete ao conselho diretivo orientar e coordenar superiormente a atividade da AIMA IP, e assegurar a prossecução das suas atribuições. Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, IP (AIMA, IP), na sua sessão de 24 de julho de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação, da Licenciada Lisdália de Figueiredo Ferreira Ribeiro, em regime de substituição, como Coordenadora da Unidade de Apoio aos Recursos Humanos (UARH) na dependência hierárquica da Direção de Serviços de Recursos Humanos, do Departamento Financeiro e de Recursos Humanos.
+1 - Proceder à nomeação, da Licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Apoio aos Recursos Humanos (UARH) na dependência hierárquica da Direção de Serviços de Recursos Humanos, do Departamento Financeiro e de Recursos Humanos.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Unidade de Apoio aos Recursos Humanos (UARH), da AIMA, IP, o cargo de dirigente intermédio de 3.º grau.
 
@@ -109,26 +111,6 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 ## ANEXO — Nota Curricular
 
-Nome: Lisdália Marisa de Figueiredo Ferreira Ribeiro
-
-Data e local de nascimento: 22.06.1973 - Huambo, Angola
-
-Habilitações Académicas: Licenciatura em Gestão (1999)
-
-Pós-Graduação em Gestão Avançada de Recursos Humanos (2007)
-
-Experiência profissional:
-
-Entre as funções que já desempenhou, destacam-se:
-
-Chefe de Núcleo de Recursos Humanos no Serviço de Estrangeiros e Fronteiras - de setembro de 2017 a setembro de 2023
-
-Emissão de pareceres relacionados com toda a área de Recursos Humanos, dentro da Administração Pública, respondendo a questões e dúvidas colocadas pelos organismos do Ministério da Economia e da Inovação
-
-Responsável pelo tratamento e atualização do portal SigaMe, respeitante aos funcionários colocados em SME - Situação de Mobilidade Especial
-
-Gestão do Backoffice SigaMe - aplicação referente a todos os funcionários em SME Secretaria Geral do Ministério da Economia
-
-Técnica Superior de 1.ª Classe, nomeada após Concurso - Coordenadora do Serviço de Gestão de Recursos Humanos - Designada em cargo equiparado a Coordenador do Serviço de Gestão de Recursos Humanos (cargo equiparado a Chefe de Divisão) - Instituto Nacional de Formação Turística
+[…]
 
 317946412

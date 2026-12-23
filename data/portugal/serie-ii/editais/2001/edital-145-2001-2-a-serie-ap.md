@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Edital n.º 145/2001 (2.ª série) - AP. - José Costa Silva, presidente da Junta de Freguesia de Carvalhosa, concelho de Paços de Ferreira:
 
-Faço público, em cumprimento da deliberação tomada em reunião ordinária da Junta de Freguesia de 28 de Fevereiro de 2001, que encontrando-se no estado de abandono a sepultura sita no cemitério n.º 1, 2.º quarteirão direito, com o n.º 44 e desconhecendo-se os herdeiros da concessionária da mesma, Rita Carneiro Leal, a quem foi passado título de 26 de Julho de 1953, o seguinte:
+Faço público, em cumprimento da deliberação tomada em reunião ordinária da Junta de Freguesia de 28 de Fevereiro de 2001, que encontrando-se no estado de abandono a sepultura sita no cemitério n.º 1, 2.º quarteirão direito, com o n.º 44 e desconhecendo-se os herdeiros da concessionária da mesma, [nome], a quem foi passado título de 26 de Julho de 1953, o seguinte:
 
-São citados os herdeiros de Rita Ferreira Leal, a quem foi passado o título datado de 26 de Julho de 1953, para concessão da sepultura sita no cemitério n.º 1, 2.º quarteirão direito, com o n.º 44, para que, de acordo com o artigo 42.º do Regulamento do Cemitério de Carvalhosa, exibam no prazo de 60 dias, perante esta Junta de Freguesia, os documentos comprovativos de posse e habilitação à herança deixada por aquela.
+São citados os herdeiros de [nome], a quem foi passado o título datado de 26 de Julho de 1953, para concessão da sepultura sita no cemitério n.º 1, 2.º quarteirão direito, com o n.º 44, para que, de acordo com o artigo 42.º do Regulamento do Cemitério de Carvalhosa, exibam no prazo de 60 dias, perante esta Junta de Freguesia, os documentos comprovativos de posse e habilitação à herança deixada por aquela.
 
 Findo o prazo e não tendo sido reclamada a posse pelos herdeiros, será declarada a prescrição da referida sepultura a favor da Junta de Freguesia, de acordo com o artigo 42.º e seguintes do referido Regulamento, e alínea c) do n.º 6 do artigo 34.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro.
 

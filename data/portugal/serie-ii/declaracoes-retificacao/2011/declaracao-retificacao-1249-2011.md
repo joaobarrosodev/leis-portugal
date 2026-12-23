@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1249/2011
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 1410/2011, publicada no Diário da República, 2.ª série, n.º 150, de 5 de Agosto de 2011, a p. 32431, rectifica-se que onde se lê «Dr. João Beato Oliveira de Sousa, juiz desembargador, em comissão permanente de serviço na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte, mas destacado na Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul - dado por findo o destacamento na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte, com efeitos a partir de 1 de Setembro de 2011» deve ler-se «Dr. João Beato Oliveira de Sousa, juiz desembargador, em comissão permanente de serviço na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte, mas destacado na Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul - dado por findo o destacamento na Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul, com efeitos a partir de 1 de Setembro de 2011».
+Por ter saído com inexactidão a deliberação (extracto) n.º 1410/2011, publicada no Diário da República, 2.ª série, n.º 150, de 5 de Agosto de 2011, a p. [número], rectifica-se que onde se lê «Dr. [nome], juiz desembargador, em comissão permanente de serviço na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte, mas destacado na Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul - dado por findo o destacamento na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte, com efeitos a partir de 1 de Setembro de 2011» deve ler-se «Dr. [nome], juiz desembargador, em comissão permanente de serviço na Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte, mas destacado na Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul - dado por findo o destacamento na Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul, com efeitos a partir de 1 de Setembro de 2011».
 
 5 de Agosto de 2011. - O Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, Lúcio Alberto de Assunção Barbosa.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Assim, e nos termos do n.º 2 do referido diploma legal, os interessados poderã
 
 O documento está disponível, para consulta, na Divisão de Planeamento Físico, sito na Rua do Marquês de Tomar, Edifício Escavação, no horário normal de expediente.
 
-E eu, Paulo Manuel Oliveira Matos Diogo, chefe de divisão, o subscrevi.
+E eu, [nome], chefe de divisão, o subscrevi.
 
 29 de Novembro de 2001. - O Presidente da Câmara, António Paulino Silva Paiva.
 

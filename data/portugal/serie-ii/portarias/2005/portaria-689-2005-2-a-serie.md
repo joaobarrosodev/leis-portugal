@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,30 +96,30 @@ Portaria n.º 689/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 RHL-OFI:
 
-ASPOFG RHL-OFI 133148-F, Rodolfo Francisco dos Santos - BA 11.
+[nome] [número], [nome] - BA 11.
 
-ASPOFG RHL-OFI 133171-L, Filipa Alexandra Ferreira da Costa - CRM.
+[nome] [número], [nome] - CRM.
 
-ASPOFG RHL-OFI 133189-C, Rita Soares de Sousa Branco - BA 4.
+[nome] [número], [nome] - BA 4.
 
-ASPOFG RHL-OFI 133166-D, Maria de La Salete Faustino Timoteo - CRM.
+[nome] [número], [nome] - CRM.
 
-ASPOFG RHL-OFI 133165-F, Vivian Anabela Pinto da Silva Hutchinson - CZAA.
+[nome] [número], [nome] - CZAA.
 
-ASPOFG RHL-OFI 133169-J, Débora Alexandra de Matos Castro - CRM.
+[nome] [número], [nome] - CRM.
 
-ASPOFG RHL-OFI 133170-B, Marina Xavier Martins - CRM.
+[nome] [número], [nome] - CRM.
 
-ASPOFG RHL-OFI 133172-J, Carla Sofia Leão Nogueira - CRM.
+[nome] [número], [nome] - CRM.
 
-ASPOFG RHL-OFI 133173-G, Sandra Cristina Bernardes Mendes - CRM.
+[nome] [número], [nome] - CRM.
 
-ASPOFG RHL-OFI 133230-K, Daniela Filipa Alves dos Anjos Morato Lourenço - CRM.
+[nome] [número], [nome] - CRM.
 
-ASPOFG RHL-OFI 133076-E, Ana Carolina da Costa Matos - CRM.
+[nome] [número], [nome] - CRM.
 
-ASPOFG RHL-OFI 132843-D, Rita Pereira Rodrigues da Silva - CLAFA.
+[nome] [número], [nome] - CLAFA.
 
 Contam a antiguidade e os efeitos administrativos desde 18 de Dezembro de 2004.
 
-17 de Maio de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+17 de Maio de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

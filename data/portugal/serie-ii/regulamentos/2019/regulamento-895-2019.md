@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1000,7 +1002,7 @@ O presente regulamento é objeto de divulgação na rede interna da Cinemateca e
 
 O presente regulamento entra em vigor no dia da sua publicação.
 
-O Diretor, José Manuel Correia Costa. - O Subdiretor, Rui Manuel Cartaxo Machado.
+O Diretor, [nome]. - O Subdiretor, [nome].
 
 ## ANEXO — (a que se refere o artigo 10.º)
 

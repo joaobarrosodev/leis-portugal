@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1209/2003 - AP. - Por deliberação do conselho de administração do Hospital Dr. Francisco Zagalo de 17 de Julho de 2003 e precedendo concurso interno condicionado de acesso:
 
-Maria Manuela da Silva Malho - nomeada, com efeitos a partir de 17 de Julho de 2003, para lugar do quadro de pessoal na categoria de chefe de serviço de medicina interna da carreira médica hospitalar, continuando a praticar o regime de exclusividade de quarenta e duas horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, com efeitos a partir de 17 de Julho de 2003, para lugar do quadro de pessoal na categoria de chefe de serviço de medicina interna da carreira médica hospitalar, continuando a praticar o regime de exclusividade de quarenta e duas horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 8 de Agosto de 2003. - O Administrador-Delegado, Jorge Nobre Mourão.

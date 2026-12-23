@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:204852260:por
 title: Despacho (extrato) n.º 14401/2022
 short_title: null
-summary: Nomeação de Ana Cristina Viegas Mendes e de Paulo Alexandre Barros Pimenta para o Grupo Parlamentar do Chega
+summary: Nomeação de [nome] para o Grupo Parlamentar do Chega
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -96,12 +98,12 @@ validation:
 
 # Despacho (extrato) n.º 14401/2022
 
-Por despacho do Presidente do Grupo Parlamentar do Partido Chega, Deputado Pedro Pinto, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, são nomeados os seguintes funcionários:
+Por despacho do Presidente do Grupo Parlamentar do Partido Chega, Deputado [nome], nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, são nomeados os seguintes funcionários:
 
 Despacho de 8 de novembro de 2022:
 
-Ana Cristina Viegas Mendes - para o cargo de assessora de comunicação do Grupo Parlamentar do Chega, com efeitos a partir do dia 14 de novembro de 2022.
+[nome] - para o cargo de assessora de comunicação do Grupo Parlamentar do Chega, com efeitos a partir do dia 14 de novembro de 2022.
 
 Despacho de 9 de novembro de 2022:
 
-Paulo Alexandre Matos Pimenta - para o cargo de assessor de comunicação do Grupo Parlamentar do Chega, com efeitos a partir do dia 14 de novembro de 2022.
+[nome] - para o cargo de assessor de comunicação do Grupo Parlamentar do Chega, com efeitos a partir do dia 14 de novembro de 2022.

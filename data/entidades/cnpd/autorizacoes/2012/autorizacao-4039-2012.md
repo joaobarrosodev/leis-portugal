@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44223
 title: Autorização da CNPD n.º 4039/2012
 short_title: null
-summary: Maria Raquel Mendes Pereira Vieira Macedo — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Raquel Mendes Pereira Vieira Macedo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 16525/2011
 AUTORIZAÇÃO N.° LO 39 12012
 Do Pedido
-Maria Raquel Mendes Pereira Vieira Macedo notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para estudar as Migrações globais e doenças importadas: estudo epidemiológico dos trânsitos da doença de Hansen entre
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para estudar as Migrações globais e doenças importadas: estudo epidemiológico dos trânsitos da doença de Hansen entre
 Portugal e Brasil: 2005-2010".
 O objetivo principal do estudo é caracterizar o perfil epidemiológico e socioeconómico dos indivíduos de nacionalidade brasileira, portadores de doença de Hansen e diagnosticados ou em tratamento no Hospital Curry Cabral, em Portugal, no período de 2005-2010.
 Este estudo pretende também realizar no Brasil uma investigação epidemiológica dos casos diagnosticados em Portugal, pelo que a equipa de investigação será composta por elementos de ambos os países. Os investigadores brasileiros procederão a uma pesquisa dos familiares dos pacientes no Brasil constantes do SINAN (Sistema Nacional de Informação de Agravos de
@@ -119,7 +119,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Maria Raquel Mendes Pereira Vieira Macedo
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a contribuição de diversos marcadores genéticos na variabilidade funcional das plaquetas e a sua possível utilização como indicadores de risco trombótico.
 Categoria de Dados pessoais tratados: código do participante, dados sócio-demográficos (ano de nascimento, sexo, Unidade Federada de nascimento no Brasil, escolaridade, situação laboral em Portugal, profissão no Brasil, migrações anteriores no Brasil, agregado familiar a habitar em Portugal, redes sociais em Portugal, casos de preconceito em Portugal), nome da mãe, ano de entrada em Portugal, ano de aparecimento dos primeiros sintomas, tempo de sintomatologia pré-diagnóstico, ano de diagnóstico, local de diagnóstico, ano de inscrição na consulta de Hansen do Hospital Curry Cabral, seguimento na consulta de Hansen, local onde recebeu tratamento, duração do tratamento, interrupções, antecedentes familiares e seu grau de parentesco, tempo de convívio, forma clínica, terapia OMS, reações, sequelas neurológicas, ósseas e oculares e grau de conhecimento da doença.
 Entidades a quem podem ser comunicados: Não há.

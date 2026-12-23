@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ Assim, ao abrigo do disposto no artigo 241.º, da Constituição da República P
 
 ###### Artigo 1.º — Conceito de colónia CED e objetivos
 
-1 - Colónia CED são colónias de gatos, localizadas em locais especialmente designados para o efeito, no âmbito de programas de captura, esterilização e devolução (CED) ao local de origem, como forma de gestão da população de gatos errantes.
+1 - [nome] são colónias de gatos, localizadas em locais especialmente designados para o efeito, no âmbito de programas de captura, esterilização e devolução (CED) ao local de origem, como forma de gestão da população de gatos errantes.
 
 2 - As colónias CED têm como objetivos basilares o controlo da reprodução e da sanidade dos gatos que as integram, bem como das condições de “alojamento” dos mesmos, com vista à melhoria das condições de salubridade dos espaços públicos (face à situação prévia), respeitando estes animais, muitas vezes assilvestrados, enquanto seres sencientes, até que ocorra naturalmente a extinção da colónia.
 

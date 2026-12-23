@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 51/2004
 
-Deliberação n.º 51/2004. - Delegação de competências. - Ao abrigo das disposições conjugadas do artigo 5.º do [Decreto-Lei n.º 250/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2002-450618), de 21 de Novembro, e do n.º 1 do artigo 13.º do [Decreto-Lei n.º 78/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1998-198118), de 27 de Março, e em conformidade com o estatuído nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o conselho de administração do Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP) e do Instituto Nacional de Intervenção e Garantia Agrícola (INGA), na sua reunião de 28 de Agosto de 2003, deliberou delegar no director coordenador de Recursos Humanos e Organização, mestre Damasceno Dias, as seguintes competências:
+Deliberação n.º 51/2004. - Delegação de competências. - Ao abrigo das disposições conjugadas do artigo 5.º do [Decreto-Lei n.º 250/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2002-450618), de 21 de Novembro, e do n.º 1 do artigo 13.º do [Decreto-Lei n.º 78/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1998-198118), de 27 de Março, e em conformidade com o estatuído nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o conselho de administração do Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP) e do Instituto Nacional de Intervenção e Garantia Agrícola (INGA), na sua reunião de 28 de Agosto de 2003, deliberou delegar no director coordenador de Recursos Humanos e Organização, mestre [nome], as seguintes competências:
 
 1 - Competências gerais de gestão:
 

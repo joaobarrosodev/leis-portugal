@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Edital n.º 314/2002 (2.ª série) - AP
 
-Edital n.º 314/2002 (2.ª série) - AP. - Engenheiro Batista Tavares, presidente do conselho de administração da Associação de Municípios do Alto Tâmega:
+Edital n.º 314/2002 (2.ª série) - AP. - Engenheiro [nome], presidente do conselho de administração da Associação de Municípios do Alto Tâmega:
 
 Torna público, nos termos e para os efeitos do n.º 3 do artigo 7.º da [Lei n.º 172/99](https://diariodarepublica.pt/dr/detalhe/lei/172-1999-558209), de 21 de Setembro, conjugado com o artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, que, de acordo com as deliberações do conselho de administração e da Assembleia Intermunicipal de 8 de Abril de 2002 e 26 de Abril de 2002, respectivamente, foi aprovado o Regulamento do Controlo Metrológico, cujo teor é o seguinte:
 

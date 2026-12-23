@@ -42,7 +42,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:1078476409:por#art-37'
     detail: É revogado o [Regulamento n.º 402/2018] denominado “Regulamento de Apoio ao Movimento Associativo”, publicado
       na 2.ª série do Diário da República, n.º 216, de 03 de julho de 2018.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -521,7 +523,7 @@ A cedência de viaturas está sujeita ao estipulado no regulamento específico e
 
 ###### Artigo 32.º — Cedência de infraestruturas/instalações
 
-1 - Por cedência de infraestruturas e instalações entende-se a disponibilização de espaços e equipamentos coletivos como Complexo Desportivo Bráulio França, Polidesportivo de Gaula, entre outros, por um período de tempo previamente estabelecido;
+1 - Por cedência de infraestruturas e instalações entende-se a disponibilização de espaços e equipamentos coletivos como Complexo Desportivo [nome], Polidesportivo de Gaula, entre outros, por um período de tempo previamente estabelecido;
 
 2 - A cedência destas instalações está condicionada à disponibilidade e programação da Câmara. A sua utilização está sujeita às regras específicas de funcionamento, e, caso estejam sujeitas a taxa, as instituições podem ser isentas do pagamento destas, mediante deliberação de Câmara;
 
@@ -567,7 +569,7 @@ A cedência de viaturas está sujeita ao estipulado no regulamento específico e
 
 5 - Só podem fazer parte do processo de candidatura as atividades que se realizam no ano civil a que se reporta o apoio.
 
-6 - As candidaturas devem ser formalizadas por escrito, sob a forma de projeto fundamentado, pessoalmente junto da Secretaria-Geral, ou expedidas por correio registado, com aviso de receção, para a Câmara Municipal de Santa Cruz, sita à praça Dr. João Abel de Freitas, 9100-157 Santa Cruz, nos prazos previstos no presente regulamento, instruídas com os seguintes documentos:
+6 - As candidaturas devem ser formalizadas por escrito, sob a forma de projeto fundamentado, pessoalmente junto da Secretaria-Geral, ou expedidas por correio registado, com aviso de receção, para a Câmara Municipal de Santa Cruz, sita à praça Dr. [nome], 9100-157 Santa Cruz, nos prazos previstos no presente regulamento, instruídas com os seguintes documentos:
 
 a) Cópia do Diário da República onde conste a publicação dos estatutos, se aplicável;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53568
 title: Autorização da CNPD n.º 3227/2013
 short_title: null
-summary: Elizabete Marília de Jesus Pereira Mascarenhas — Obtenção do grau de mestre em Psicologia Educacional
+summary: '[nome] — Obtenção do grau de mestre em Psicologia Educacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Elizabete Marília de Jesus Pereira Mascarenhas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 3227 12013
 I. Do Pedido
-Elizabete Marília de Jesus Pereira Mascarenhas, no âmbito da sua Dissertação de
+[nome], no âmbito da sua Dissertação de
 Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para avaliar a estabilidade da postura corporal e sua evolução em jovens e crianças com dislexia.
 O estudo pretende incluir trinta e seis alunos a frequentar as escolas de ensino básico e secundário de Faro, que tenham sido sinalizados com dislexia pelas escolas, com idades compreendidas entre os quinze e os dezoito anos.
 O estudo será constituído por duas fases. Na primeira fase, a participação no estudo consiste na análise do perfil de controlo postural com recurso a craneocorpografia, a ter lugar no Hospital de Portimão, na prova de análise e despiste da dislexia (Protocolo

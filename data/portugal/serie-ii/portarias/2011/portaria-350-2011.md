@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1332306:por
 title: Portaria n.º 350/2011
 short_title: null
-summary: Concede a medalha de coragem, abnegação e humanidade, grau prata, ao cabo Istvan Den Tyn, da marinha belga
+summary: Concede a medalha de coragem, abnegação e humanidade, grau prata, ao cabo [nome], da marinha belga
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 350/2011
 
-Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do Director do Instituto de Socorros a Náufragos, que seja concedida a medalha de coragem, abnegação e humanidade, grau prata, ao 9316027 cabo Istvan Den Tyn, da Marinha Belga, pelo relevante serviço prestado na salvação de náufragos, bem patenteado no salvamento do sargento Pascal de Cuypere, ocorrido quando, num mergulho à profundidade de 75 metros, se apercebeu que este perdera os sentidos, e esgotadas as hipóteses de o fazer regressar à consciência, não hesitou em arriscar a própria vida para salvar a do seu camarada, e, demonstrando grande presença de espírito, coragem, abnegação e humanidade, executou um subida de emergência, sem paragem de descompressão, salvando, desta forma, o sargento Pascal Cuypere.
+Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do Director do Instituto de Socorros a Náufragos, que seja concedida a medalha de coragem, abnegação e humanidade, grau prata, ao [número] cabo [nome], da Marinha Belga, pelo relevante serviço prestado na salvação de náufragos, bem patenteado no salvamento do sargento [nome], ocorrido quando, num mergulho à profundidade de 75 metros, se apercebeu que este perdera os sentidos, e esgotadas as hipóteses de o fazer regressar à consciência, não hesitou em arriscar a própria vida para salvar a do seu camarada, e, demonstrando grande presença de espírito, coragem, abnegação e humanidade, executou um subida de emergência, sem paragem de descompressão, salvando, desta forma, o sargento [nome].
 
 27-01-2011. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

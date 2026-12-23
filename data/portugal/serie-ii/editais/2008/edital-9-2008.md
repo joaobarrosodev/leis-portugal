@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 9/2008
 
-Doutor Jorge Manuel Moreira Gonçalves, Professor Catedrático da Faculdade de Farmácia da Universidade do Porto, Vice-Reitor da mesma Universidade:
+Doutor [nome], Professor Catedrático da Faculdade de Farmácia da Universidade do Porto, Vice-Reitor da mesma Universidade:
 
 Faço saber que, por meu despacho de 5 de Dezembro de 2007, no uso de competência delegada publicada no Diário da República, 2.ª série, n.º 164 de 25 de Agosto de 2006, pelo prazo de 30 dias úteis a contar da publicação do presente edital no Diário da República, se abre concurso documental para o provimento de 1 vaga de Professor Associado do Grupo I (Cirurgia e Medicina Oral) da Faculdade de Medicina Dentária desta Universidade.
 
@@ -190,17 +192,17 @@ A avaliação do relatório tomará em consideração a clareza da sua estrutura
 
 V - O Júri tem a seguinte constituição
 
-Presidente: Jorge Manuel Moreira Gonçalves - Vice-Reitor da Universidade do Porto
+Presidente: [nome] - Vice-Reitor da Universidade do Porto
 
-Vogais: - Prof. Doutor João Manuel Aquino Marques - Professor Catedrático da Faculdade de Medicina Dentária da Universidade de Lisboa;
+Vogais: - Prof. [nome] - Professor Catedrático da Faculdade de Medicina Dentária da Universidade de Lisboa;
 
-- Prof. Doutor Arlindo Pereira Almeida - Professor Catedrático da Faculdade de Medicina Dentária da Universidade de Lisboa;
+- Prof. [nome] - Professor Catedrático da Faculdade de Medicina Dentária da Universidade de Lisboa;
 
-- Prof. Doutor António Cabral de Campos Felino - Professor Catedrático da Faculdade de Medicina Dentária da Universidade do Porto;
+- Prof. [nome] - Professor Catedrático da Faculdade de Medicina Dentária da Universidade do Porto;
 
-- Prof. Doutor João Fernando Costa Carvalho - Professor Catedrático da Faculdade de Medicina Dentária da Universidade do Porto;
+- Prof. [nome] - Professor Catedrático da Faculdade de Medicina Dentária da Universidade do Porto;
 
-- Prof. Doutor Miguel Fernando Silva Gonçalves Pinto - Professor Associado da Faculdade de Medicina Dentária da Universidade do Porto.
+- Prof. [nome] - Professor Associado da Faculdade de Medicina Dentária da Universidade do Porto.
 
 VI - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

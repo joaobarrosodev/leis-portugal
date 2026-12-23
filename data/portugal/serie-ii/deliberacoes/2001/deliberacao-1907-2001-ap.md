@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1907/2001 - AP. - Por deliberação de 12 de Setembro de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria Margarida Ribeiro de Sousa Amorim, enfermeira-chefe da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Baião - autorizada a atribuição do regime de horário acrescido, quarenta e duas horas semanais, com início em 1 de Junho de 2001.
+[nome], enfermeira-chefe da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Baião - autorizada a atribuição do regime de horário acrescido, quarenta e duas horas semanais, com início em 1 de Junho de 2001.
 
 11 de Outubro de 2001. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

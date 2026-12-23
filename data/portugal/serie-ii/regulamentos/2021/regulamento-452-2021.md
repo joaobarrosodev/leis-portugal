@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ O PMDFCI de Águeda, na sua componente não reservada, é publicado através do 
 
 5 de maio de 2021. - O Presidente da Câmara Municipal de Águeda, Jorge Henrique Fernandes de Almeida.
 
-Regulamento do Plano Municipal de Defesa da Floresta Contra Incêndios de Águeda
+Regulamento do Plano Municipal de Defesa da Floresta Contra Incêndios [nome]
 
 ###### Artigo 1.º — Âmbito Territorial
 
-O Plano Municipal de Defesa da Floresta Contra Incêndios de Águeda, adiante designado por PMDFCI de Águeda, ou plano, de âmbito municipal ou intermunicipal, na sua área de abrangência, contêm as ações necessárias à defesa da floresta contra incêndios e, para além das ações de prevenção, incluem a previsão e a programação integrada das intervenções das diferentes entidades envolvidas perante a eventual ocorrência de incêndio.
+O Plano Municipal de Defesa da Floresta Contra Incêndios [nome], adiante designado por PMDFCI de Águeda, ou plano, de âmbito municipal ou intermunicipal, na sua área de abrangência, contêm as ações necessárias à defesa da floresta contra incêndios e, para além das ações de prevenção, incluem a previsão e a programação integrada das intervenções das diferentes entidades envolvidas perante a eventual ocorrência de incêndio.
 
 ###### Artigo 2.º — Enquadramento
 

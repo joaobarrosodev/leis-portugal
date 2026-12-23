@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 288/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 29 de Fevereiro de 2000:
 
-Maria da Graça Damasceno Lourenço - contratada a termo certo, pelo período de seis meses, com início em 16 de Março de 2000, para o exercício de funções de técnica superior de 2.ª classe. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - contratada a termo certo, pelo período de seis meses, com início em 16 de Março de 2000, para o exercício de funções de técnica superior de 2.ª classe. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Março de 2000. - O Vogal do Conselho Directivo, Carlos Silva Barbas.

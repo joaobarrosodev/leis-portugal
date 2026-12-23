@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,17 +106,17 @@ Onde se lê:
 
 "Nos termos e para os efeitos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas, torna-se público que, na sequência de procedimento concursal de regularização ao abrigo do [Decreto-Lei n.º 34/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2018-115312062), de 15 de maio, foram integradas em lugares do mapa de pessoal específico da Agência para o Desenvolvimento e Coesão, I. P., e celebrados os respetivos contratos de trabalho em funções públicas por tempo indeterminado, com efeitos a 1 de fevereiro de 2024, que ficaram dispensadas do período experimental:
 
-Ana Margarida Cabeçadas Neto Roque Clara Alarcão, carreira técnica superior, 2.ª posição remuneratória, nível remuneratório 15;
+[nome], carreira técnica superior, 2.ª posição remuneratória, nível remuneratório 15;
 
-Maria do Céu Nobre Lourenço Lages, carreira técnica superior, 2.ª posição remuneratória, nível remuneratório 15;"
+[nome], carreira técnica superior, 2.ª posição remuneratória, nível remuneratório 15;"
 
 deve ler-se:
 
 "Nos termos e para os efeitos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas, torna-se público que, na sequência de procedimento concursal de regularização ao abrigo do [Decreto-Lei n.º 34/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2018-115312062), de 15 de maio, foram integradas em lugares do mapa de pessoal específico da Agência para o Desenvolvimento e Coesão, I. P., e celebrados em 01/08/2019 os respetivos contratos de trabalho em funções públicas por tempo indeterminado, que só produziram os seus efeitos a 1 de fevereiro de 2024, que ficaram dispensadas do período experimental:
 
-Ana Margarida Cabeçadas Neto Roque Clara Alarcão, carreira técnica superior, 1.ª posição remuneratória, nível remuneratório 16 (aplicação do [Decreto-Lei n.º 13/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2024-836437685), de 10 de janeiro);
+[nome], carreira técnica superior, 1.ª posição remuneratória, nível remuneratório 16 (aplicação do [Decreto-Lei n.º 13/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2024-836437685), de 10 de janeiro);
 
-Maria do Céu Nobre Lourenço Lages, carreira técnica superior, 1.ª posição remuneratória, nível remuneratório 16 (aplicação do [Decreto-Lei n.º 13/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2024-836437685), de 10 de janeiro);"
+[nome], carreira técnica superior, 1.ª posição remuneratória, nível remuneratório 16 (aplicação do [Decreto-Lei n.º 13/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2024-836437685), de 10 de janeiro);"
 
 25 de julho de 2024. - A Coordenadora do Núcleo de Gestão de Pessoas, Carla Rocha.
 

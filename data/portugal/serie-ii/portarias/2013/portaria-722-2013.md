@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2593919:por
 title: Portaria n.º 722/2013
 short_title: null
-summary: Prorrogação da comissão de serviço do Coronel PILAV Tito Augusto Pimenta Quintanilha Mendonça
+summary: Prorrogação da comissão de serviço do Coronel PILAV [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Portaria n.º 722/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, prorrogar por um ano a comissão de serviço do Coronel PILAV(059472-F) Tito Augusto Pimenta de Quintanilha e Mendonça, no cargo de "Adido de Defesa" junto da Embaixada de Portugal em Madrid, Reino de Espanha, para que foi nomeado pela Portaria n.º 489/2010, de 14 de junho de 2010, publicada no Diário da República (2.ª série), n.º 130, de 07 de julho de 2010.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, prorrogar por um ano a comissão de serviço do Coronel PILAV([número]) [nome], no cargo de "Adido de Defesa" junto da Embaixada de Portugal em Madrid, Reino de Espanha, para que foi nomeado pela Portaria n.º 489/2010, de 14 de junho de 2010, publicada no Diário da República (2.ª série), n.º 130, de 07 de julho de 2010.
 
 A presente portaria produz efeitos a partir de 01 de novembro de 2013. (Isenta de visto do Tribunal de Contas.)
 

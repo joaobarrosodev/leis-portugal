@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:898710436:por
 title: Regulamento n.º 1395/2024
 short_title: null
-summary: Aprova o Regulamento de Criação e Aplicação de Taxa Turística para o Município Lagoa­‑Açores.
+summary: Aprova o Regulamento de Criação e Aplicação de Taxa Turística para o Município Lagoa‑Açores.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -252,7 +254,7 @@ d) Para comprovar a situação prevista pela alínea d) do número anterior, doc
 
 1 - As entidades responsáveis dos empreendimentos turísticos e alojamentos locais devem comunicar os valores cobrados, até ao dia 15 (quinze) do mês seguinte àquele a que respeitam as Taxas Turísticas cobradas, através da plataforma disponibilizada para o efeito pelo município, e de acordo com a metodologia vigente.
 
-2 - Em caso de indisponibilidade de plataforma, a comunicação a remeter nos termos do número anterior, poderá ser efetuada via email para taxa.turistica@lagoa-acores.pt.
+2 - Em caso de indisponibilidade de plataforma, a comunicação a remeter nos termos do número anterior, poderá ser efetuada via email para [número].
 
 3 - As Entidades Responsáveis pela cobrança da Taxa Turística devem registar-se na plataforma eletrónica, até 30 dias após iniciarem a sua atividade ou da entrada em vigor do Regulamento e respetivo funcionamento da plataforma.
 

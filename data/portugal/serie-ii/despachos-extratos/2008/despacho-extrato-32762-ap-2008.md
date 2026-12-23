@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extracto) n.º 32762-AP/2008
 
-Por meu despacho de 30 de Dezembro de 2008: Maria João Gomes Ribeiro Teixeira, Antónia de Jesus Mendes Cardoso de Sousa Cardona, Paulo Alexandre Cunha Lopes, Ana Jacinta Brás de Carvalho Albuquerque, técnicos profissionais principais do quadro de pessoal do ex-Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, nomeados definitivamente, na categoria de técnico profissional especialista do mesmo quadro de pessoal, com efeitos a partir da data do despacho, nos termos da alínea a) do n.º 2 do artigo 128.º do CPA, ficando exonerados da anterior categoria a partir da mesma data.
+Por meu despacho de 30 de Dezembro de 2008: [nome], [nome], [nome], [nome], técnicos profissionais principais do quadro de pessoal do ex-Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, nomeados definitivamente, na categoria de técnico profissional especialista do mesmo quadro de pessoal, com efeitos a partir da data do despacho, nos termos da alínea a) do n.º 2 do artigo 128.º do CPA, ficando exonerados da anterior categoria a partir da mesma data.
 
 (Isentos de fiscalização prévia do TC)
 

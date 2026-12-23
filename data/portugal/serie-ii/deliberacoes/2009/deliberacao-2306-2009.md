@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 37.º do Código do Procedimento Administrativo (CPA), do [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), de 26 de Julho, que aprovou a orgânica do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P. (INFARMED, I. P.), dos estatutos do INFARMED, I. P., aprovados pela Portaria n.º 810/2007, de 27 de Julho, o Conselho Directivo do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P. (INFARMED), delibera:
 
-1 - Delegar, nos termos do n.º 2 do artigo 36.º do CPA, respectivamente, no seu Presidente, Prof. Doutor Vasco António de Jesus Maria, e, nos casos de ausência, falta ou impedimento deste, no seu Vice-Presidente Prof. Doutor Hélder Dias Mota Filipe a competência para decidir os pedidos de avaliação prévia do valor terapêutico acrescentado e da vantagem económica, para efeito de utilização de medicamentos a nível dos hospitais do Serviço Nacional de Saúde, nos termos do [Decreto-Lei n.º 195/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2006-541800), de 3 de Outubro.
+1 - Delegar, nos termos do n.º 2 do artigo 36.º do CPA, respectivamente, no seu Presidente, Prof. [nome], e, nos casos de ausência, falta ou impedimento deste, no seu Vice-Presidente Prof. [nome] a competência para decidir os pedidos de avaliação prévia do valor terapêutico acrescentado e da vantagem económica, para efeito de utilização de medicamentos a nível dos hospitais do Serviço Nacional de Saúde, nos termos do [Decreto-Lei n.º 195/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2006-541800), de 3 de Outubro.
 
 2 - A presente delegação não prejudica os poderes de avocação e superintendência do conselho directivo no âmbito dos poderes subdelegados, bem como das suas competências próprias.
 

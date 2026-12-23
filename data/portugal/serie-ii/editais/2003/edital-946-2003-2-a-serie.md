@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,11 +168,11 @@ Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, presidente do Institut
 
 Vogais efectivos:
 
-Prof. Doutor Luís Miguel Merca Fernandes, professor-coordenador da Escola Superior de Tecnologia de Tomar.
+Prof. [nome], professor-coordenador da Escola Superior de Tecnologia de Tomar.
 
-Prof. Doutor Pedro João Coimbra Martins, professor-coordenador do Instituto Superior de Contabilidade e Administração de Coimbra.
+Prof. Doutor [nome], professor-coordenador do Instituto Superior de Contabilidade e Administração de Coimbra.
 
-Mestre Nuno José Valente Lopes Madeira, professor-coordenador da Escola Superior de Tecnologia de Tomar.
+Mestre [nome], professor-coordenador da Escola Superior de Tecnologia de Tomar.
 
 9 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

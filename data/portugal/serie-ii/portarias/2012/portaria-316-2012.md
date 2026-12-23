@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,115 +110,115 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército promover ao posto de ALFERES, nos termos dos artigos 56.º, 60.º e 305.º, n.º 1, alínea a), do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazerem as condições gerais e especiais de promoção, os Aspirantes a Oficial em regime de contrato a seguir mencionados:
 
-ASP 00313000, Diana Alexandra Fernandes Santos.
+ASP [número], [nome].
 
-ASP 00425903, Tiago Filipe da Silva Ribeiro.
+ASP [número], [nome].
 
-ASP 00571502, Joel Artur da Silva Ferreira.
+ASP [número], [nome].
 
-ASP 00589602, Luís Filipe Catarino Franqueira.
+ASP [número], [nome].
 
-ASP 00740300, Rita Patrícia Saraiva Marques.
+ASP [número], [nome].
 
-ASP 01235103, Hugo Manuel Lopes Cruz Araújo Nova.
+ASP [número], [nome].
 
-ASP 01607100, Eurico André Mota Magalhães Pinto.
+ASP [número], [nome].
 
-ASP 01973205, Carlos Miguel Gonçalves Ramos.
+ASP [número], [nome].
 
-ASP 02219800, Sérgio Daniel Salgado Oliveira.
+ASP [número], [nome].
 
-ASP 02506802, Liliana Dos Santos Barros.
+ASP [número], [nome].
 
-ASP 02666000, Diofanto Augusto Luís.
+ASP [número], [nome].
 
-ASP 02809203, Hugo Alberto Maria da Costa.
+ASP [número], [nome].
 
-ASP 02836801, Duarte Gil Marques Pinto.
+ASP [número], [nome].
 
-ASP 03115906, Agostinho José Beça Moreira.
+ASP [número], [nome].
 
-ASP 03710500, Cristina Mariana Fidalgo Pereira.
+ASP [número], [nome].
 
-ASP 03913504, João Pedro Oliveira Leal.
+ASP [número], [nome].
 
-ASP 04013002, Edgar Dinis Jesus Vaz.
+ASP [número], [nome].
 
-ASP 05023703, José Rodrigo Mariz Araújo.
+ASP [número], [nome].
 
-ASP 05396102, Maria Arlete Sampaio Costa
+ASP [número], [nome]
 
-ASP 05721202, Ricardo Miguel Rodrigues da Costa.
+ASP [número], [nome].
 
-ASP 07431900, Ricardo Jorge Gonçalves Maia da Silva.
+ASP [número], [nome].
 
-ASP 07517000, Liliana dos Santos Fernandes.
+ASP [número], [nome].
 
-ASP 08326204, David Samuel Santos Soares.
+ASP [número], [nome].
 
-ASP 08394001, João Filipe Domingues Lopes.
+ASP [número], [nome].
 
-ASP 08492102, Ana Cristina Viveiros Teixeira.
+ASP [número], [nome].
 
-ASP 08555303, Bruno Ivo Silva Dias.
+ASP [número], [nome].
 
-ASP 08881606, Ana Carina Pinto de Oliveira.
+ASP [número], [nome].
 
-ASP 09079402, Carlos Ruben Malheiro de Castro.
+ASP [número], [nome].
 
-ASP 09127803, Célio Cláudio Pereira Correia.
+ASP [número], [nome].
 
-ASP 09395400, Cátia Sofia Cid Passos.
+ASP [número], [nome].
 
-ASP 09472303, Filipe Miguel Pereira Laginhas Loureiro Abrantes.
+ASP [número], [nome].
 
-ASP 09933302, Hélio Luís Santos Martinho.
+ASP [número], [nome].
 
-ASP 10005604, Tiago Alexandre Ferreira da Costa.
+ASP [número], [nome].
 
-ASP 10238504, Elvio Teixeira Correia.
+ASP [número], [nome].
 
-ASP 10306700, Cândido Encarnação Peres.
+ASP [número], [nome].
 
-ASP 10358504, Daniel Filipe Pacheco Ribeiro.
+ASP [número], [nome].
 
-ASP 10388300, António Henrique Neto Ribeiro de Azevedo.
+ASP [número], [nome].
 
-ASP 10845703, Bruno José Garcia Jorge.
+ASP [número], [nome].
 
-ASP 11025806, Carlos Manuel Silvério Beato.
+ASP [número], [nome].
 
-ASP 11419704, Rui Filipe de Brito Camacho Duarte.
+ASP [número], [nome].
 
-ASP 11734702, Gil Manuel Canelas dos Santos.
+ASP [número], [nome].
 
-ASP 12089200, Marco Ivan Leão Botelho.
+ASP [número], [nome].
 
-ASP 13570002, Tiago Emanuel Coutinho dos Santos
+ASP [número], [nome]
 
-ASP 13892702, Mário Daniel dos Ramos Soares
+ASP [número], [nome]
 
-ASP 14786103, Vítor Hugo Fontes Loio.
+ASP [número], [nome].
 
-ASP 15512603, Nuno José Santos Martins Gonçalves.
+ASP [número], [nome].
 
-ASP 16997802, Sérgio Galeno Fonseca Rosa Brito.
+ASP [número], [nome].
 
-ASP 17116806, Manuel Alberto Félix Dias.
+ASP [número], [nome].
 
-ASP 17912405, Ana Sofia Sardo Cachapa.
+ASP [número], [nome].
 
-ASP 18231601, Rui Pedro Silva Carvalho.
+ASP [número], [nome].
 
-ASP 18260903, Sandra Filipa Sousa Ferreira.
+ASP [número], [nome].
 
-ASP 18815402, Paulo Jorge da Costa Pinheiro.
+ASP [número], [nome].
 
-ASP 19475705, Filipe José da Fonseca Barroqueiro.
+ASP [número], [nome].
 
-ASP 19659603, André Alexandre Salgueiro Paralta.
+ASP [número], [nome].
 
-ASP 19733204, André Gomes Sousa.
+ASP [número], [nome].
 
 Os referidos oficiais contam a antiguidade do novo posto desde 1 de março de 2012, ficando integrados na primeira posição da estrutura remuneratória do posto de Alferes, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

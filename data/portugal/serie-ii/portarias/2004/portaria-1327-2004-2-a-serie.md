@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1327/2004 (2.ª série)
 
-Portaria n.º 1327/2004 (2.ª série). - O capitão-de-mar-e-guerra médico naval, NII 307076, Fernando David desempenhou as funções de médico da unidade com o cargo de chefe do Serviço de Saúde do Estado-Maior-General das Forças Armadas.
+Portaria n.º 1327/2004 (2.ª série). - O capitão-de-mar-e-guerra médico naval, NII [número], [nome] desempenhou as funções de médico da unidade com o cargo de chefe do Serviço de Saúde do Estado-Maior-General das Forças Armadas.
 
 No desempenho das suas funções, no EMGFA, importa acrescentar e dar o adequado ênfase ao incondicional apoio médico que prestou ao meu Gabinete.
 
@@ -94,8 +96,8 @@ O seu empenho pessoal pautou-se sempre por parâmetros de altruísmo que, em mui
 
 Estas suas características pessoais, aliadas ao excelente profissionalismo demonstrado no acompanhamento de casos clínicos mais sensíveis, granjearam a estima e o reconhecimento de todos aqueles que com ele tiveram o privilégio de privar, e mais ainda daqueles que por razões de saúde foram por ele acompanhados.
 
-É, pois, da mais elementar justiça louvar o Dr. Fernando David, e assim dar público testemunho do meu apreço, gratidão e amizade, pelos elevados serviços prestados como médico no âmbito do Ministério da Defesa Nacional, reiterando a forma competente e altruísta com que sempre pautou o seu desempenho, qualidades que constituem um exemplo e que muito dignificam as Forças Armadas e que resultam em honra e lustre para a defesa nacional.
+É, pois, da mais elementar justiça louvar o Dr. [nome], e assim dar público testemunho do meu apreço, gratidão e amizade, pelos elevados serviços prestados como médico no âmbito do Ministério da Defesa Nacional, reiterando a forma competente e altruísta com que sempre pautou o seu desempenho, qualidades que constituem um exemplo e que muito dignificam as Forças Armadas e que resultam em honra e lustre para a defesa nacional.
 
-Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e da alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o capitão-de-mar-e-guerra Fernando David.
+Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e da alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o capitão-de-mar-e-guerra [nome].
 
 20 de Outubro de 2004. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

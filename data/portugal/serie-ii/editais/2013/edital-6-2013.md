@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,19 +196,19 @@ ii) O exercício de cargos e funções em instituições de ensino superior.
 
 16 - Júri - o júri é composto por 6 elementos:
 
-Presidente: Maria da Conceição Saraiva da Silva Costa Bento - Presidente da Escola Superior de Enfermagem de Coimbra.
+Presidente: [nome] - Presidente da Escola Superior de Enfermagem de Coimbra.
 
 Vogais:
 
-Abel Avelino de Paiva e Silva - Professor Coordenador da Escola Superior de Enfermagem do Porto - Doutorado em Enfermagem;
+[nome] - Professor Coordenador da Escola Superior de Enfermagem do Porto - Doutorado em Enfermagem;
 
-Maria dos Anjos Pereira Lopes Fernandes Veiga - Professora Coordenadora da Escola Superior de Enfermagem de Lisboa - Doutorada em Enfermagem;
+[nome] - Professora Coordenadora da Escola Superior de Enfermagem de Lisboa - Doutorada em Enfermagem;
 
-Maria Manuela Ferreira Pereira da Silva Martins - Professora Coordenadora da Escola Superior de Enfermagem do Porto - Doutorada em Enfermagem;
+[nome] - Professora Coordenadora da Escola Superior de Enfermagem do Porto - Doutorada em Enfermagem;
 
-Maria Manuela Geraldes Gândara Janeiro Salvado - Professora Coordenadora da Escola Superior de Enfermagem de Lisboa - Doutorada em Enfermagem;
+[nome] - Professora Coordenadora da Escola Superior de Enfermagem de Lisboa - Doutorada em Enfermagem;
 
-Maria Neto da Cruz Leitão - Professora Coordenadora da Escola Superior de Enfermagem de Coimbra - Doutorada em Enfermagem.
+[nome] - Professora Coordenadora da Escola Superior de Enfermagem de Coimbra - Doutorada em Enfermagem.
 
 17 - Substituição da presidente do Júri - A presidente do júri, nas suas ausências e impedimentos, é substituído por um vogal por ela designado.
 

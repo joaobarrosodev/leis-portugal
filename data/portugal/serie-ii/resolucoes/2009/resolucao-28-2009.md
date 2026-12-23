@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 9.º dos Estatutos da Frente Tejo, S. A., aprovados pelo [Decreto-Lei n.º 117/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2008-456519), de 9 de Julho, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear como vogal do conselho de administração da sociedade Frente Tejo, S. A., o licenciado Luís Pedro Gonçalves Catarino, até ao termo do mandato dos órgãos sociais nomeados pela [Resolução n.º 32/2008](https://diariodarepublica.pt/dr/detalhe/resolucao/32-2008-983085), de 12 de Setembro.
+1 - Nomear como vogal do conselho de administração da sociedade Frente Tejo, S. A., o licenciado [nome], até ao termo do mandato dos órgãos sociais nomeados pela [Resolução n.º 32/2008](https://diariodarepublica.pt/dr/detalhe/resolucao/32-2008-983085), de 12 de Setembro.
 
 2 - Determinar, nos termos do artigo 9.º dos Estatutos da Frente Tejo, S. A., aprovados pelo [Decreto-Lei n.º 117/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2008-456519), de 9 de Julho, que o vogal do conselho de administração agora nomeado exerce funções executivas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ A Universidade Nova de Lisboa, através da Faculdade de Ciências Sociais e Huma
 
 O curso de pós-graduação em Jardins e Paisagem da Faculdade de Ciências Sociais e Humanas, adiante designado por "Curso", visa o aprofundamento da formação profissional e teórica em Jardins e Paisagem, designadamente:
 
-1) Formar especialistas nos diversos domínios dos estudos de Jardins e Paisagem; seguindo o modelo dos Garden and Landscape Studies de Dumbarton Oaks da Harvard University em Washington, D. C.; de vários cursos relacionados com o tema da University of Greenwich e da École Nationale Supérieur du Paysage em Versailles), colmatando assim uma lacuna no tecido académico nacional;
+1) Formar especialistas nos diversos domínios dos estudos de Jardins e Paisagem; seguindo o modelo dos Garden and [nome] em Washington, D. C.; de vários cursos relacionados com o tema da University of [nome] du Paysage em Versailles), colmatando assim uma lacuna no tecido académico nacional;
 
 2) Ensinar de forma aprofundada História dos Jardins e disciplinas relacionadas como a Geografia e a Arquitetura Paisagista e o estudo de outras paisagens e jardins cultural e artisticamente significantes de todo o Mundo desde a Antiguidade até ao presente;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,128 +86,128 @@ validation:
 
 Deliberação n.º 287/2004 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 30 de Dezembro de 2003, foi prorrogado por mais seis meses, contados a partir de 1 de Janeiro de 2004, o regime de horário acrescido aos seguintes enfermeiros desta Maternidade:
 
-Ana Cristina Gomes Lopes Pereira Neto - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Ana Cristina Ranha dos Santos - enfermeira.
+[nome] - enfermeira.
 
-Anabela de Jesus Sousa Silva - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Ângela Maria Palma Santos - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-António Manuel da Costa Maurício - enfermeiro especialista.
+[nome] - enfermeiro especialista.
 
-Ariete Margarida Abreu Figueiredo - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Branca Dias Martins Alves - enfermeira graduada.
+Branca Dias [nome] - enfermeira graduada.
 
-Cecília Maria Lopes Rodrigues Marques - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Célia Maria Marques Barroso - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Cristina Maria Almeida Mira Trindade Sobreiro - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Dina Lopes Calado - enfermeira.
+[nome] - enfermeira.
 
-Dora Cristina Loura Gardete - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Emília Lopes Francisco Coelho - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Esmeralda Maria Mealha Martins Pereira - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Filipa Silveira Machado do Soveral Rodrigues - enfermeira.
+[nome] - enfermeira.
 
-Hélder Francisco Silva Rego - enfermeiro especialista.
+[nome] - enfermeiro especialista.
 
-Helena Maria Merendeiro Ribau - enfermeira.
+[nome] - enfermeira.
 
-Idalina da Silva Pereira Vicente - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Isabel Maria Silva Rodrigues Domingues - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Isménia de Jesus Moreno - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Ivete Ferreira Rodrigues Amorim - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Jorge Manuel Santos Martins - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Lina Maria Reis da Silva - enfermeira.
+[nome] - enfermeira.
 
-Lucinda Amélia Mano Reverendo Rodrigues - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Luís Filipe Rodrigues Pedro - enfermeiro.
+[nome] - enfermeiro.
 
-Maria Fátima Teixeira Pereira Martins Grácio - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria José Patrício S. G. Pinto Mendes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Margareth Rosa Oliveira Nunes Durão - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Almerinda Aires Batista - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Clarisse Amado Couto - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Cristina Melo Martins - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria de Fátima Andrade Trindade Morais - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria de Jesus Carvalho Testa - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria de Lurdes Roios - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Eduarda Nunes Vargas - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Fátima Gonçalves Vasconcelos Luís - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Fátima Santos Batista Gomes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Helena Portássio Delgadinho Miranda - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Hermínia Amaral - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Jesus Neves Andrade - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Leopoldina Jorge Leitão Moreira - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Luísa Vieira Martinho - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Manuela Bento Imperadeiro - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Manuela Ferreira Neves Santos Mendes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Perpétua Serafim Chasse Santo - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Raquel Vieira Lino Nunes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Teresa Barreiro Ramos Freixo - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Teresa Bravo Portas Faias - enfermeira.
+[nome] - enfermeira.
 
-Maria Teresa Ramalhinho Cruz - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Matilde Maria Monteiro Faria Morgado - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Odete Antónia Ourives Rolão Gervásio - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Oscar Puerto Bellido - enfermeiro.
+[nome] - enfermeiro.
 
-Paula Sofia Colaço Gomes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Rosa Sofia Valério Gomes Sobreiro - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Rosália Maria Conceição Raposo - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Sandra Cristina da Conceição Branquinho - enfermeira.
+[nome] - enfermeira.
 
-Sandra Isabel Malheiro Castanho - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Sandrina Arnelas Vassalo Peixoto - enfermeira.
+[nome] - enfermeira.
 
-Sofia Isabel Correia Pimenta - enfermeira.
+[nome] - enfermeira.
 
-Tânia Soraia Bravo Lopes - enfermeira.
+[nome] - enfermeira.
 
-Teresa Amorim Mendes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Vanda Cristina Duarte Santos - enfermeira.
+[nome] - enfermeira.
 
 9 de Janeiro de 2004. - O Vogal do Conselho de Administração, Amândio Antunes.

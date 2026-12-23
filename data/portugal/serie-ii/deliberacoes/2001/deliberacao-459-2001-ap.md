@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 459/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 25 de Janeiro de 2001:
 
-Carlos Manuel Simões de Carvalho, assistente hospitalar de psiquiatria do quadro de pessoal do Hospital de Sousa Martins - autorizada a cessação do regime de acumulação de funções, na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, CAT da Guarda, com efeitos a 1 de Janeiro de 2001.
+[nome], assistente hospitalar de psiquiatria do quadro de pessoal do Hospital de Sousa Martins - autorizada a cessação do regime de acumulação de funções, na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, [nome], com efeitos a 1 de Janeiro de 2001.
 
 30 de Janeiro de 2001. - A Presidente, Maria da Luz Vaz Patto.

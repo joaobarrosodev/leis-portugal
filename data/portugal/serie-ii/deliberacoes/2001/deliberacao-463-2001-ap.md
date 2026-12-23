@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,20 +94,20 @@ validation:
 
 Deliberação n.º 463/2001 - AP. - O conselho de administração, nos termos da proposta do director clínico de 10 de Janeiro de 2001 e de acordo com o n.º 2 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e do artigo 29.º do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480), deliberou nomear para director dos Serviços Clínicos:
 
-Dr. Carlos João Sande e Santos Teixeira, chefe de serviço - anestesiologia.
+Dr. [nome], chefe de serviço - anestesiologia.
 
-Dr. António Carlos Besteiro Mexedo, chefe de serviço - cirurgia geral.
+Dr. [nome], chefe de serviço - cirurgia geral.
 
-Dr. José António Alexandrino Seabra, assistente graduado - medicina interna.
+Dr. [nome], assistente graduado - medicina interna.
 
-Dr.ª Maria Teresa Costa Lima Pinto Mayer, chefe de serviço - obstetrícia/ginecologia.
+Dr.ª [nome], chefe de serviço - obstetrícia/ginecologia.
 
-Dr. Manuel António Correia Martins, chefe de serviço - ortopedia.
+Dr. [nome], chefe de serviço - ortopedia.
 
-Dr.ª Isabel Portela Afonso Ferreira, assistente - patologia clínica.
+Dr.ª [nome], assistente - patologia clínica.
 
-Dr. Jorge Manuel Vasconcelos Tavares Moreira, chefe de serviço - pediatria.
+Dr. [nome], chefe de serviço - pediatria.
 
-Dr.ª Maria Luísa Reis Santos Oliveira Reis Freitas, assistente - radiologia.
+Dr.ª [nome], assistente - radiologia.
 
 5 de Fevereiro de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

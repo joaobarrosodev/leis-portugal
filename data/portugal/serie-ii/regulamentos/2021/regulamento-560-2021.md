@@ -42,7 +42,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:213069611:por#art-20'
     detail: O presente Regulamento revoga o [Regulamento n.º 560/2021], publicado no Diário da República, 2.ª série, n.º 115
       de 16 de junho de 2021.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -201,7 +203,7 @@ No ato de matrícula ou de renovação de matrícula, o diretor do agrupamento d
 
 3 - As alterações e anulação de inscrição, se submetidas até 5 dias úteis antes do final do mês, serão válidas a partir do dia 1 do mês seguinte.
 
-4 - As alterações e anulação de inscrição devem ser remetidas, por correio eletrónico para eti@cm-vfxira.pt.
+4 - As alterações e anulação de inscrição devem ser remetidas, por correio eletrónico para [número].
 
 5 - Na frequência das AAAF e CAF é dada prioridade aos alunos que já frequentaram uma destas valências no ano anterior, no mesmo estabelecimento de educação e ensino.
 

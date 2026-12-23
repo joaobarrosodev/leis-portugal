@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,31 +88,31 @@ Declaração de rectificação n.º 2618/2010
 
 Por ter saído com inexactidão, no Diário da República, 2.ª série, n.º 214, de 4 de Novembro, o aviso n.º 22365/2010, a lista de candidatos admitidos e excluídos ao procedimento concursal para o preenchimento de três postos de trabalho na carreira de enfermagem, na categoria de enfermeiro, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Agrupamento de Centros de Saúde da Península de Setúbal III - Arco Ribeirinho, onde se lê:
 
-«Susana Patrícia Alberto Ramos dos Santos.
+«[nome].
 
-Tânia Alexandra Loureiro Marques.
+[nome].
 
-Vera Cristina Esteves Brazão.»
+[nome].»
 
 deve ler-se:
 
-«Susana Patrícia Alberto Ramos dos Santos.
+«[nome].
 
-Vera Cristina Esteves Brazão.»
+[nome].»
 
 E, onde se lê:
 
-«Sara Natário Vicente.
+«[nome].
 
-Vanessa Alexandra Loureiro Saudades Correia.»
+[nome].»
 
 deve ler-se:
 
-«Sara Natário Vicente.
+«[nome].
 
-Tânia Alexandra Loureiro Marques.
+[nome].
 
-Vanessa Alexandra Loureiro Saudades Correia.»
+[nome].»
 
 7 de Dezembro de 2010. - A Presidente do Júri, Aida Maria Diniz Pereira.
 

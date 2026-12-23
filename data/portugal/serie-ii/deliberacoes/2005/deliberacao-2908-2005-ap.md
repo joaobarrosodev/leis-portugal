@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,21 +96,21 @@ Deliberação n.º 2908/2005 - AP. - Por deliberação do presidente do conselho
 
 Enfermeiro de nível I:
 
-Telmo Henrique Cardoso Cunha - 7 de Abril de 2005.
+[nome] - 7 de Abril de 2005.
 
 Auxiliares de apoio e vigilância:
 
-Elisabete da Silva Castro - 24 de Abril de 2005.
+[nome] - 24 de Abril de 2005.
 
-Maria de Fátima dos Santos e Silva - 24 de Abril de 2005.
+[nome] - 24 de Abril de 2005.
 
-Rosa Maria Moutinho Rodrigues - 24 de Abril de 2005.
+[nome] - 24 de Abril de 2005.
 
-Isabel Maria Ferreira dos Santos Pinto - 26 de Abril de 2005.
+[nome] - 26 de Abril de 2005.
 
-Maria do Céu Sousa Barros Moreira - 8 de Maio de 2005.
+[nome] - 8 de Maio de 2005.
 
-Carla Cristina Pinto Alves Oliveira - 10 de Maio de 2005.
+[nome] - 10 de Maio de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

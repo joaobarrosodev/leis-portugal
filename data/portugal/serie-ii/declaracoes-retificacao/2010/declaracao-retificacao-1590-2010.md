@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ Procedimento concursal comum de recrutamento para o preenchimento de dois postos
 
 2 - Reserva de recrutamento - Em virtude de não ter sido ainda publicitado qualquer procedimento concursal para constituição de reserva de recrutamento, e até à sua publicitação, fica temporariamente dispensada a obrigatoriedade da consulta prévia à Entidade Centralizadora para Constituição de Reservas de Recrutamento (ECCRC), prevista no n.º 1 do artigo 4.º e no artigo 54.º da Portaria.
 
-3 - Local de trabalho - As funções inerentes aos lugares a ocupar serão exercidas na Direcção-Geral das Actividades Económicas (DGAE), sita na Avenida Visconde de Valmor n.º 72, 1069-041 Lisboa.
+3 - Local de trabalho - As funções inerentes aos lugares a ocupar serão exercidas na Direcção-Geral das Actividades Económicas (DGAE), sita na Avenida [morada], [morada] Lisboa.
 
 4 - Publicitação - Nos termos do disposto no n.º 1 do artigo 19.º da Portaria, o presente aviso encontra-se disponível na Bolsa de Emprego Público (www.bep.gov.pt) para consulta a partir do 1.º dia útil seguinte à publicação no Diário da República, 2.ª série, na página electrónica da Direcção-Geral das Actividades Económicas, em www.dgae.min-economia.pt e por extracto, no prazo máximo de 3 dias úteis contado da mesma data, num jornal de expansão nacional.
 
@@ -259,13 +261,13 @@ Na entrevista profissional de selecção são adoptados os níveis de classifica
 
 19 - Composição do Júri:
 
-Presidente do Júri: Licenciada Marta Porto Lima Basto Alpendre, Chefe de Divisão de Relações Económicas Externas (DREE) da DGAE.
+Presidente do Júri: Licenciada [nome], Chefe de Divisão de Relações Económicas Externas (DREE) da DGAE.
 
-1.º Vogal efectivo: Licenciada Sandra Maria de Azevedo Ferreira Sant'ana, Chefe de Divisão de Estudos, Planeamento e Formação de Recursos Humanos da Secretaria-Geral do MEID, que substituirá a Presidente nas suas faltas e impedimentos.
+1.º Vogal efectivo: Licenciada [nome], Chefe de Divisão de Estudos, Planeamento e Formação de Recursos Humanos da Secretaria-Geral do MEID, que substituirá a Presidente nas suas faltas e impedimentos.
 
-2.º Vogal efectivo: Mestre Rui Pedro Conceição Reis Pereira, Chefe de Divisão de Investimento, Serviços e Novos Temas do Comércio Internacional da DGAE.
+2.º Vogal efectivo: Mestre [nome], Chefe de Divisão de Investimento, Serviços e Novos Temas do Comércio Internacional da DGAE.
 
-Vogais suplentes: Licenciada Ana Sofia Araújo de Oliveira Ribeiro Alves, Chefe de Divisão de Competitividade e Mercado Interno, e Licenciada Maria da Conceição Martins, Técnico Superior da DGAE.
+Vogais suplentes: Licenciada [nome], Chefe de Divisão de Competitividade e Mercado Interno, e Licenciada [nome], Técnico Superior da DGAE.
 
 Lisboa, 20 de Abril de 2010. - O Director-Geral, Mário Lobo.
 

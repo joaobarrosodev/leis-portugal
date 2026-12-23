@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ c) O monte do Senhor da Boa Morte, incluindo a Ermida do Senhor da Boa Morte, um
 
 A Anta da Carrajola, ou Anta da Carrajola 1, ou Anta 1 da Herdade da Carrajola, situa-se no concelho de Monforte, zona de uma grande riqueza megalítica, o que demonstra uma ocupação humana que remonta à Pré-História, graças à fertilidade dos solos, aos cursos de água existentes e à riqueza cinegética da região.
 
-Esta anta foi intervencionada em primeiro lugar por António Tomás Pires, no início do século xx; entre 1995 e 2001 foi desenvolvido por Rui Boaventura e Carla Lopes um projecto de investigação dedicado às comunidades pré-históricas dos iv e iii milénios na região de Monforte.
+Esta anta foi intervencionada em primeiro lugar por [nome], no início do século xx; entre 1995 e 2001 foi desenvolvido por [nome] um projecto de investigação dedicado às comunidades pré-históricas dos iv e iii milénios na região de Monforte.
 
 É composta por câmara, com um grande esteio de cabeceira, seis esteios laterais, vestígios de corredor e de tumulu; quanto ao chapéu não existe qualquer indício.
 
@@ -161,7 +163,7 @@ Este monumento megalítico é de grande importância para o conhecimento do povo
 
 O Castro de Chibanes localiza-se no Parque Natural da Arrábida, na crista da serra do Louro, ocupando uma estreita rechã do relevo monoclinal da pré-Arrábida, exposta a norte, e abrange uma área de aproximadamente 1 ha. O povoado domina uma grande extensão da planície aluvial do Tejo e vale dos Barris, de grande fertilidade agrícola.
 
-Esta estação arqueológica deverá ter sido descoberta nos inícios do século xx, por Marques da Costa, que aí efectuou escavações que permitiram avaliar o seu elevado potencial, apresentando à época uma planta com a sua eventual delimitação.
+Esta estação arqueológica deverá ter sido descoberta nos inícios do século xx, por [nome], que aí efectuou escavações que permitiram avaliar o seu elevado potencial, apresentando à época uma planta com a sua eventual delimitação.
 
 Os últimos trabalhos arqueológicos foram realizados entre 1996 e 2001, pelo Museu de Arqueologia e Etnografia do Distrito de Setúbal, e permitiram identificar e delimitar com maior rigor a sequência ocupacional, bem como a área do povoado nas suas distintas fases.
 
@@ -187,7 +189,7 @@ A delimitação da zona especial de protecção (ZEP) tem em conta o contexto or
 
 Com áreas de povoamento, necrópoles e santuário, a elevação onde se encontra o monte do Senhor da Boa Morte revela-se um sítio de elevado interesse histórico, arqueológico e antropológico, que nos conta a trajectória cultural das comunidades que desde há séculos ali se fixaram, tirando partido das condições geográficas do local. Um talude íngreme virado para o rio Tejo e para o nascente e uma ravina a poente separando-a de Monte Gordo, de cota superior, dão-lhe uma posição defensiva privilegiada.
 
-D. Sancho I concedeu foral aos moradores do Castelo de Povos em Janeiro de 1195, confirmando-se a ocupação do monte em época anterior ao início da nacionalidade, testemunhada pelos vestígios arqueológicos do período islâmico.
+[nome] I concedeu foral aos moradores do Castelo de Povos em Janeiro de 1195, confirmando-se a ocupação do monte em época anterior ao início da nacionalidade, testemunhada pelos vestígios arqueológicos do período islâmico.
 
 O interior da capela-mor da ermida e o tipo de cúpula que a cobre, coroada por um crescente e com contrafortes encimados por pirâmides, rodeadas de almenas, apresentam soluções arquitectónicas raras a norte do Tejo. Segundo alguns autores, tratar-se-ia de um oratório ou morábito aproveitado, a que se acrescentou posteriormente a nave e o resto do corpo da igreja.
 

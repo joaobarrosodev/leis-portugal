@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1095304998:por
 title: Declaração de Retificação n.º 357/2026/2
 short_title: null
-summary: Retifica o Despacho n.º 3580/2026, que procede à consolidação da mobilidade na categoria da técnica superior Sofia
-  de Fátima Rega Gomes.
+summary: Retifica o Despacho n.º 3580/2026, que procede à consolidação da mobilidade na categoria da técnica superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +88,19 @@ validation:
 
 # Declaração de Retificação n.º 357/2026/2
 
-Consolidação da mobilidade na categoria da técnica superior Sofia de Fátima Rega Gomes
+Consolidação da mobilidade na categoria da técnica superior [nome]
 
-Por ter sido publicado com inexatidão o Despacho n.º 3580/2026, de 19 de março, no Diário da República, 2.ª série, n.º 55, que procede à consolidação da mobilidade na categoria da técnica superior Sofia de Fátima Rega Gomes, procede-se à retificação nos seguintes termos:
+Por ter sido publicado com inexatidão o Despacho n.º 3580/2026, de 19 de março, no Diário da República, 2.ª série, n.º 55, que procede à consolidação da mobilidade na categoria da técnica superior [nome], procede-se à retificação nos seguintes termos:
 
 Onde se lê:
 
-«Para os devidos efeitos, torna-se público que, por despacho do Diretor, Professor Doutor Eduardo Vera-Cruz Pinto de 01 de outubro de 2024, e após anuência da Reitoria da Universidade de Lisboa, foi autorizada a consolidação da mobilidade na categoria da técnica superior Sofia de Fátima Rega Gomes, no mapa de pessoal da Faculdade de Direito da Universidade de Lisboa, nos termos do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.
+«Para os devidos efeitos, torna-se público que, por despacho do Diretor, Professor Doutor [nome] de 01 de outubro de 2024, e após anuência da Reitoria da Universidade de Lisboa, foi autorizada a consolidação da mobilidade na categoria da técnica superior [nome], no mapa de pessoal da Faculdade de Direito da Universidade de Lisboa, nos termos do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.
 
 A referida consolidação produz efeitos à data do meu despacho [...]»
 
 deve ler-se:
 
-«Para os devidos efeitos, torna-se público que, por despacho do Diretor, Professor Doutor Eduardo Vera-Cruz Pinto de 01 de outubro de 2024, e após anuência da Faculdade de Letras da Universidade de Lisboa, foi autorizada a consolidação da mobilidade na categoria da técnica superior Sofia de Fátima Rega Gomes, no mapa de pessoal da Faculdade de Direito da Universidade de Lisboa, nos termos do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.
+«Para os devidos efeitos, torna-se público que, por despacho do Diretor, Professor Doutor [nome] de 01 de outubro de 2024, e após anuência da Faculdade de Letras da Universidade de Lisboa, foi autorizada a consolidação da mobilidade na categoria da técnica superior [nome], no mapa de pessoal da Faculdade de Direito da Universidade de Lisboa, nos termos do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.
 
 A referida consolidação produz efeitos à data do meu despacho [...].»
 

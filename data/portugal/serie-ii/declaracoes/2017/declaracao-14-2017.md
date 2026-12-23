@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -560,7 +562,7 @@ i) As atividades de turismo de natureza na área da Reserva Natural do Estuário
 
 1 - Os espaços agrícolas de produção tipo I de nível I correspondem aos espaços da área terrestre de proteção parcial integrados na RNET que contêm valores naturais e paisagísticos relevantes e de sensibilidade ecológica moderada, incluindo espaços que constituem o enquadramento ou transição para a área estuarina, podendo conter elementos estruturantes da paisagem.
 
-2 - Estes espaços compreendem as áreas agrícolas da Lezíria Sul de Vila Franca de Xira a sul da vala da Saragoça/caminho do Manuel dos Santos até à Ponta da Erva (contornando a oeste o corredouro do Pontal a norte do mouchão das Garças, e a este o caminho entre as valas I e II do Juncal do Sul).
+2 - Estes espaços compreendem as áreas agrícolas da Lezíria Sul de Vila Franca de Xira a sul da vala da Saragoça/caminho do [nome] até à Ponta da Erva (contornando a oeste o corredouro do Pontal a norte do mouchão das Garças, e a este o caminho entre as valas I e II do Juncal do Sul).
 
 3 - Constituem objetivos prioritários destas áreas a preservação e valorização dos valores de natureza biológica e paisagísticas relevantes para a garantia da biodiversidade e a manutenção das utilizações tradicionais do solo e dos recursos hídricos.
 
@@ -1054,7 +1056,7 @@ iv) As intervenções previstas devem ser precedidas de unidades de execução p
 
 a) Objetivos:
 
-i) Promover a alteração do limite da Servidão da Reserva de Margas e Calcários, junto da Direção Geral de Energia e Geologia, que emitiu parecer favorável à presente proposta de ocupação, com vista à reconversão urbanística dos loteamentos ilegais no quadro da Lei das AUGI;
+i) Promover a alteração do limite da Servidão da Reserva de [nome], junto da Direção Geral de Energia e Geologia, que emitiu parecer favorável à presente proposta de ocupação, com vista à reconversão urbanística dos loteamentos ilegais no quadro da Lei das AUGI;
 
 ii) Estruturar e programar a ocupação urbana articulada com a reconversão urbanística prevista para a U70B - Zona Alta de Arcena, com um desenho urbano coerente e que proporcione ambientes aprazíveis com espaços verdes e equipamentos de utilização coletiva;
 
@@ -1094,7 +1096,7 @@ iii) Na ocupação da U39 - Quinta do Alferes e Anexo ao Solo Rural abrangido pe
 
 iv) A ocupação da U48 - Quinta do Moinho de Ferro fica condicionada à execução da obra de regularização integral do Rio Crós-Cós;
 
-v) A ocupação da U70B - Zona Alta de Arcena, na área abrangida pela servidão da Reserva de Margas e Calcários, encontra-se dependente da concretização da alteração ao limite desta Servidão e da definição da gestão do processo de permutas, no quadro da execução da U70A - Zona a Reestruturar de Arcena;
+v) A ocupação da U70B - Zona Alta de Arcena, na área abrangida pela servidão da Reserva de [nome], encontra-se dependente da concretização da alteração ao limite desta Servidão e da definição da gestão do processo de permutas, no quadro da execução da U70A - Zona a Reestruturar de Arcena;
 
 vi) Os sistemas de execução das Unidades Operativas de Planeamento e Gestão U32 a U69 e U70B a U73 regem-se pelo disposto na [Lei n.º 91/95](https://diariodarepublica.pt/dr/detalhe/lei/91-1995-547220), de 2 de setembro, com a redação atualizada ou outra que a venha alterar;
 

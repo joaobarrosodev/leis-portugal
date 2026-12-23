@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,13 +170,13 @@ e) Acções de formação complementares em áreas consideradas relevantes.
 
 9 - O júri do concurso terá a seguinte composição:
 
-Presidente - Mestre Graça Maria de Oliveira Tomaz, professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda.
+Presidente - Mestre [nome], professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda.
 
 Vogais:
 
-Mestre Maria Cecília dos Santos Rosa, professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda.
+Mestre [nome], professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda.
 
-Mestre Natália Maria de Oliveira Pratas Rodrigues, professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda.
+Mestre [nome], professora-adjunta de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico da Guarda.
 
 9 - Os processos de candidatura podem ser entregues na Secção de Expediente do Instituto Politécnico da Guarda ou enviados pelo correio com registo e aviso de recepção, para a Avenida do Dr. Francisco de Sá Carneiro, 50, 6300-559 Guarda.
 

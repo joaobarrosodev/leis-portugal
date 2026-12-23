@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857145473:por
 title: Deliberação n.º 381/2024
 short_title: null
-summary: Nomeação da licenciada Maria Isabel Dias Gomes Cunha, em regime de substituição, como diretora de serviços de Promoção
-  da Língua Portuguesa.
+summary: Nomeação da licenciada [nome], em regime de substituição, como diretora de serviços de Promoção da Língua Portuguesa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Maria Isabel Dias Gomes Cunha em regime de substituição como Diretora de Serviços de Promoção da Língua Portuguesa (PLPt), na dependência hierárquica do Departamento de Integração de Migrantes da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome] em regime de substituição como Diretora de Serviços de Promoção da Língua Portuguesa (PLPt), na dependência hierárquica do Departamento de Integração de Migrantes da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços de Promoção da Língua Portuguesa (PLPt), o cargo de dirigente intermédio de 2.º grau.
 
@@ -111,32 +112,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Maria Isabel Dias Gomes Cunha, nascida a 29 de junho de 1981, natural de S. Jorge de Arroios, Lisboa.
-
-Habilitações Literárias:
-
-Licenciatura em Publicidade e Marketing (Ramo de Marketing), pela Escola Superior de Comunicação Social (2003);
-
-Pós-graduação em Gestão de Projetos Culturais, pela Escola Superior de Educação Jean Piaget (2008).
-
-Experiência Profissional:
-
-Desde janeiro de 2021 - técnica superior (com funções de coordenação), responsável pelo Gabinete de Promoção da Aprendizagem da Língua Portuguesa (GLPt), do Alto Comissariado para as Migrações, I. P. (ACM, I. P.);
-
-De outubro de 2020 a dezembro de 2020 - técnica superior na Equipa de Projeto sobre Desigualdades Intersecionais (EPDI), do Alto Comissariado para as Migrações, I. P. (ACM, I. P.);
-
-De setembro de 2018 a setembro de 2020 - técnica superior no Núcleo para o Diálogo Intercultural, do Alto Comissariado para as Migrações, I. P. (ACM, I. P.);
-
-De 2016 a setembro de 2018 - coordenadora do Gabinete Programa PPT - Português para Todos | Núcleo para o Diálogo Intercultural, do Alto Comissariado para as Migrações, I. P. (ACM, I. P.);
-
-De 2009 a 2015 - coordenadora (em regime de nomeação) do Gabinete de Apoio Técnico às Associações de Imigrantes (GATAI), do Alto Comissariado para as Migrações, I. P. (ACM, I. P.);
-
-2008 - técnica de publicidade e marketing (em regime de nomeação) na Equipa responsável pelo Ano Europeu do Diálogo Intercultural, do Alto Comissariado para a Imigração e Diálogo Intercultural, I. P. (ACIDI, I. P.);
-
-De agosto de 2007 a dezembro de 2007 - técnica de publicidade e marketing (em regime de nomeação) no Gabinete de Comunicação do Alto Comissariado para a Imigração e Diálogo Intercultural, I. P. (ACIDI, I. P.);
-
-De 2002 a 2007 - coordenadora de projetos de intervenção comunitária, no Centro Social 6 de Maio;
-
-De 2001 a 2003 - técnica (“Mãe de Bairro”) no âmbito do Projeto “O Caleidoscópio”, integrado no Programa “Ser Criança”, promovido pela Associação Cultural Moinho da Juventude.
+[…]
 
 317476467

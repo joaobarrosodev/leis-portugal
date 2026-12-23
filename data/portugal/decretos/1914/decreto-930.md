@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/930-1914-488482
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/930-1914-488482
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/18100/09180918.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:32:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6ae8ae96c52f1f96591ffbb1296ea71d089e8c018d29f8c66737605abe0d231e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:32:43Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 930
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18100/09180918.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/18100/09180918.pdf)
+
+Considerando as condições especiais em que se encontra o comércio da província de Angola, condições. agravadas recentemente em conseghência do estado anormal dos mercados europeus consumidores dos produtos, que constituem exportação da mesma província;
+
+Atendendo a que o regime aduaneiro de armazenagem geral é, pela sua natureza, aquele que mais garantias pode dar ao comércio, na valorização imediata dos seus produtos, permitindo, de harmonia com o decreto de 23 de Agosto de 1888, a emissão warrants: '
+
+Hei por bem, sob proposta do Ministro das Colónias ouvido o Conselho de Ministros, e nos termos da lei de 8 de Agosto último, decretar o seguinte:
+
+Artigo 1.º Fica o governador geral dá província de Ângola, ouvido o Conselho do Govêrnó, autorizado a estabelecer, junto das casas fiscais de Loanda e Benguela, o regime de armazêns gerais a géneros de exportação colJonial. )
+
+Art. 2.º O mesmo governador, ouvido o Conselho do Govêrno, determinará as providências necessárias, públicando os regulamentos indispensáveis para que, dentro do mais” curto "espaço de tempo possível, 6 referido regime, se torre efectivo.
+
+Art. 3.º Fica revogada a legislação em contrário. Dado nos Paços do Governo dá República, e publicado em 6 de Outubro de 1914. =Marixel de-Arriaga= Bernardino Machado == Eduardo Augusto da Silva Monteiro = António dos Santos Lucas = Manuel Joaquim Pereira de Eça Augusto Eduardo Neuparth== À. Freire de Andrade=-João Maria. de Almeida Lima == Alfredo Augusto Lisboa de Lima == José de Matos Sobral Cid.

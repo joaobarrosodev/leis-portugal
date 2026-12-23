@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Regulamento da Paisagem Protegida Local do Sousa Superior
 
 Nota justificativa
 
-O vale do Rio Sousa, no concelho de Lousada, caracteriza-se por uma organização fragmentada de diversos usos do solo que confere à paisagem o aspeto de mosaico agroflorestal. Nos solos férteis das planícies aluviais localizam-se campos agrícolas, mormente de milho e vinha, pontuados por povoamentos florestais diversificados e com grande predominância de espécies autóctones. Os espaços artificializados surgem de forma esparsa, com preponderância nas altitudes intermédias, de 200 a 300 m.
+O vale do [nome], no concelho de Lousada, caracteriza-se por uma organização fragmentada de diversos usos do solo que confere à paisagem o aspeto de mosaico agroflorestal. Nos solos férteis das planícies aluviais localizam-se campos agrícolas, mormente de milho e vinha, pontuados por povoamentos florestais diversificados e com grande predominância de espécies autóctones. Os espaços artificializados surgem de forma esparsa, com preponderância nas altitudes intermédias, de 200 a 300 m.
 
 Este é um território profundamente moldado pela mão humana, que, sabiamente, soube cultivar a beleza da ruralidade. Métodos agrícolas tradicionais são ainda hoje mantidos, como a lavra com burro, a moagem tradicional do cereal em moinho de água ou a compartimentação das parcelas agrícolas com a vinha do enforcado. O quadro cultural é acrescentado pelos bordados, a cestaria e o folclore. Estas expressões rurais sobreviveram à modernização do concelho e representam singularidades que rareiam, no contexto de uma população periurbana.
 

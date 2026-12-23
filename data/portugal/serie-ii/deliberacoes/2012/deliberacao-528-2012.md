@@ -4,8 +4,7 @@ id: pt:dre:1088993:por
 title: Deliberação n.º 528/2012
 short_title: null
 summary: Procedimento concursal comum para preenchimento de 11 postos de trabalho para categoria de enfermeiro, da carreira
-  especial de enfermagem - autoriza a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Dora
-  Filipa Nascimento Marques
+  especial de enfermagem - autoriza a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, IP de 16 de fevereiro de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 11 postos de trabalho para categoria de Enfermeiro, da carreira especial de enfermagem, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Dora Filipa Nascimento Marques, na categoria de Enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do ACES Cova da Beira da Administração Regional do Centro, IP, posicionada entre o nível 11 e 12 da tabela remuneratória única a que corresponde a remuneração de 1.020,06 (euro), com efeitos a 7 de março de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 11 postos de trabalho para categoria de Enfermeiro, da carreira especial de enfermagem, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de Enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do ACES Cova da Beira da Administração Regional do Centro, IP, posicionada entre o nível 11 e 12 da tabela remuneratória única a que corresponde a remuneração de 1.020,06 (euro), com efeitos a 7 de março de 2012.
 
 30 de março de 2012. - O Presidente do Conselho Diretivo da ARSC, I. P., Dr. José Manuel Azenha Tereso.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3237-1917-499831
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3237-1917-499831
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/11100/05200520.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:41:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 050c5945aac7657a4a581ac43544c9c2d7d542961d511f662f6cc8f32edf0723
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:41:04Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3237
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11100/05200520.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11100/05200520.pdf)
+
+Tornando-se necessário proceder à eleição dos vereadores da Câmara Municipal do concelho da Marinha Grande, criado pela lei n.º 644, de 20 de Janeiro do corrente ano, e bem assim do competente procurador à Junta Geral do distrito de Leiria: hei por bem, sob proposta do Ministro do Interior, e no uso da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, fixar o dia 19 de Agosto do corrente ano para a realização dos referidos actos eleitorais.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 9 de Julho de 1917, — BerxanpINO MACHADO — Artur R. de Almeida Ribeiro. om

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 132/2003 - AP. - Por deliberação do conselho de administra�
 
 De 1 de Janeiro a 30 de Junho de 2003:
 
-Maria Goretti Pereira de Oliveira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Assunção Gomes de Magalhães, enfermeira especialista.
+[nome], enfermeira especialista.
 
 De 1 de Dezembro de 2002 a 31 de Maio de 2003:
 
-Helena Maria Leite Sousa Coelho, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Cristina Fernandes Ferreira da Silva, enfermeira especialista.
+[nome], enfermeira especialista.
 
 18 de Dezembro de 2002. - O Director, Pedro dos Reis Pedroso de Lima.

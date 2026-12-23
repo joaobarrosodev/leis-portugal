@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:262348:por
 title: Portaria n.º 25/2007
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a José Mousinho de Vasconcelos Almadanim, a zona de caça turística da Herdade
-  de Garcia, englobando vários prédios rústicos sitos na freguesia de Lavre, município de Montemor-o-Novo (processo n.º 4489-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome], a zona de caça turística da Herdade de Garcia, englobando vários
+  prédios rústicos sitos na freguesia de Lavre, município de Montemor-o-Novo (processo n.º 4489-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Montemor-o-Novo:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um período igual, a José Mousinho de Vasconcelos Almadanim, com o número de pessoa colectiva 150669623 e com sede na Rua do Calvário, 27, 7050 Montemor-o-Novo, a zona de caça turística da Herdade de Garcia (processo n.º 4489-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Lavre, município de Montemor-o-Novo, com a área de 504 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um período igual, a [nome], com o número de pessoa colectiva [número] e com sede na [morada], a zona de caça turística da Herdade de Garcia (processo n.º 4489-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Lavre, município de Montemor-o-Novo, com a área de 504 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

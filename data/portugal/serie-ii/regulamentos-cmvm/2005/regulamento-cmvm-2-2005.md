@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,7 +215,7 @@ Prevê-se a possibilidade de os fundos terem as suas operações registadas nas 
 
 1.3.5 - Particularidades relativas aos fundos mistos
 
-Os FII mistos comportam uma componente fixa, composta por um número fixo de UP, tal como os fundos fechados, e uma componente variável, aberta à subscrição e resgate. Todavia, as UP assim emitidas não seguem o regime dos fundos abertos.
+[nome] mistos comportam uma componente fixa, composta por um número fixo de UP, tal como os fundos fechados, e uma componente variável, aberta à subscrição e resgate. Todavia, as UP assim emitidas não seguem o regime dos fundos abertos.
 
 Em qualquer altura, a sua emissão é efectuada pelo valor fixado no regulamento de gestão do fundo. Da mesma forma, o seu resgate/reembolso efectuar-se-á segundo esse mesmo valor, qualquer que haja sido o comportamento do fundo. Por forma a remunerar estas UP, o regulamento de gestão deve definir os termos subjacentes à determinação do rendimento prioritário a pagar aos detentores destas UP.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,43 +89,43 @@ validation:
 
 # Deliberação n.º 17/2023
 
-Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E. de 09 de dezembro de 2022, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 19 (dezanove) postos de trabalho de enfermeiro especialista, da carreira de enfermagem e especial de enfermagem de Reabilitação, no âmbito do mapa de pessoal do Hospital - Garcia de Orta, E. P. E., a que se reporta o [Aviso (extrato) n.º 12759/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12759-2022-185229314), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
+Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E. de 09 de dezembro de 2022, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 19 (dezanove) postos de trabalho de enfermeiro especialista, da carreira de enfermagem e especial de enfermagem de Reabilitação, no âmbito do mapa de pessoal do Hospital - [nome], E. P. E., a que se reporta o [Aviso (extrato) n.º 12759/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12759-2022-185229314), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
 
-1 - Raquel de Jesus Mocinho Espadaneira - 15,20 valores;
+1 - [nome] - 15,20 valores;
 
-2 - Sónia Alexandra Abrantes Loureiro - 14,95 valores;
+2 - [nome] - 14,95 valores;
 
-3 - Ana Sofia Mota Chicaro Gonçalves - 14,80 valores;
+3 - [nome] - 14,80 valores;
 
-4 - Tânia Isabel Gil Caeiro Franco - 13,25 valores;
+4 - [nome] - 13,25 valores;
 
-5 - Gonçalo Luís Coelho Dias Rosa - 13,10 valores;
+5 - [nome] - 13,10 valores;
 
-6 - Marlene da Fonseca Pereira Monteiro - 12,50 valores;
+6 - [nome] - 12,50 valores;
 
-7 - Ricardo José Lourenço Almeida - 12,10 valores;
+7 - [nome] - 12,10 valores;
 
-8 - Ana Filipa Costa Lança - 12,00 valores;
+8 - [nome] - 12,00 valores;
 
-9 - Marisa Isabel Gonçalves Sousa Brás - 11,90 valores
+9 - [nome] - 11,90 valores
 
-10 - Almerinda Silva Carvalho Viana - 11,40 valores;
+10 - [nome] - 11,40 valores;
 
-11 - Susana Cristina Courela - 11,20 valores;
+11 - [nome] - 11,20 valores;
 
-12 - Joana Filipa Rego Medeiros - 10,75 valores;
+12 - [nome] - 10,75 valores;
 
-13 - Cátia Sofia da Silva Rodrigues Leite Fidalgo - 10,40 valores;
+13 - [nome] - 10,40 valores;
 
-14 - Mara Sofia Queimadelas Ferreira - 10,35;
+14 - [nome] - 10,35;
 
-15 - Luís Manuel Rodrigues Bento - 10,30;
+15 - [nome] - 10,30;
 
-16 - Ana Isabel Martins Nunes Afonso - 10,25 valores;
+16 - [nome] - 10,25 valores;
 
-17 - Clara Filipa Henriques de Assis - 10,00 valores;
+17 - [nome] - 10,00 valores;
 
-18 - Catarina Ferreira Vicente Amador - 9,80 valores;
+18 - [nome] - 9,80 valores;
 
 A presente homologação será disponibilizada na página eletrónica do Hospital Garcia de Orta, E. P. E.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ c) Um elemento da Unidade Orgânica Municipal com competência na área do despo
 
 d) O Diretor do Serviço de Desporto da ilha do Faial;
 
-e) Um representante da ESMA, EBI e EPH;
+e) Um representante da ESMA, [nome];
 
 f) Um representante de uma entidade que promova o Desporto Adaptado no concelho;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44561
 title: Autorização da CNPD n.º 4305/2012
 short_title: null
-summary: Maria Adelaide Azevedo Alves Rocha Mendes dos Santos — ACTIVIDADE EDUCATIVA
+summary: '[nome] — ACTIVIDADE EDUCATIVA'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Adelaide Azevedo Alves Rocha Mendes dos Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 3948/2012
 AUTORIZAÇÃON° 4305 12012
 I. Do Pedido
-Maria Adelaide Azevedo Alves Rocha Mendes dos Santos, no âmbito da sua Tese de
+[nome], no âmbito da sua Tese de
 Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sobre "Relacionamento interpessoal professor-aluno e a criação de climas de sala de aula positivos".
 O estudo pretende observar turmas do 2.° e 3.° Ciclo de Aveiras de Cima através da gravação áudio e vídeo das aulas, entrevistar os professores e aplicar questionários aos alunos para avaliação dos seus professores.
 Após o registo em formato vídeo de quatro aulas, a aplicação da Escala de Otimismo académico e do Questionário da Interação dos Professores (QIP), os professores irão realizar uma ação de formação intitulada "Ecologia da sala de aula: relacionamento interpessoal e comunicacional do professor com o grupo-turma e a criação de ambientes de aprendizagem positivos". No final da ação de formação, serão gravadas novamente quatro aulas e serão aplicados novamente os questionários.
@@ -114,7 +114,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n°2 do artigo 7°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.° da Lei n.° 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Adelaide Azevedo Alves Rocha Mendes dos Santos
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo sobre "Relacionamento interpessoal professor-aluno e a criação de climas de sala de aula positivos".
 Categoria de Dados pessoais tratados: Filmagens da sala de aula e respostas aos questionários de avaliação da atitude dos professores.
 Entidades a quem podem ser comunicados: Não há.

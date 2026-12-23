@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 637/2003. - Delegação e subdelegação de competências. - Em complemento da deliberação n.º 446/2003, publicada no Diário da República, 2.ª série, n.º 68, de 21 de Março de 2003, publica-se, quanto à delegação e subdelegação de competências do conselho de administração do Centro Hospitalar de Vila Nova de Gaia:
 
-3 - Na enfermeira-directora, enfermeira Filomena Maria Gonçalves Macedo:
+3 - Na enfermeira-directora, enfermeira [nome]:
 
 3.1 - Praticar todos os actos subsequentes à abertura de concursos referentes à carreira de pessoal de enfermagem, excepto a decisão dos recursos hierárquicos interpostos e a homologação das listas de classificação final;
 

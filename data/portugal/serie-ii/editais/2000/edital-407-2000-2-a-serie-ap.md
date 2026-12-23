@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Edital n.º 407/2000 (2.ª série) - AP. - Benefícios transferidos para pessoas
 
 Associação Académica de Coimbra - atribuição de subsídio: 50 000$ - deliberação de 21 de Março de 2000.
 
-Associação Cultural e Recreativa de Lameira d'Ordem - atribuição de subsídio: 100 000$ - deliberação de 18 de Abril de 2000.
+Associação Cultural e Recreativa de [nome] - atribuição de subsídio: 100 000$ - deliberação de 18 de Abril de 2000.
 
 Associação Desportiva e Cultural de Proença-a-Nova - atribuição de subsídios: 1 000 000$ - deliberação de 7 de Setembro de 1999 (4.ª prestação) e 5 000 000$ - deliberação de 15 de Fevereiro de 2000.
 
-Associação Desportiva, Cultural e Recreativa de Cerejeira - atribuição de subsídios: 100 000$ - deliberação de 18 de Abril de 2000 e 245 000$ - deliberação de 18 de Janeiro de 2000.
+Associação Desportiva, Cultural e Recreativa [nome] - atribuição de subsídios: 100 000$ - deliberação de 18 de Abril de 2000 e 245 000$ - deliberação de 18 de Janeiro de 2000.
 
 Associação Humanitária dos Bombeiros Voluntários de Proença-a-Nova - atribuição de subsídio: 2 500 000$ - deliberação de 8 de Março de 2000.
 
@@ -114,7 +116,7 @@ Comissão de Festas de Giesteiras - atribuição de subsídio: 100 000$ - delibe
 
 Comissão de Festas de Vale da Mua - atribuição de subsídio: 100 000$ - deliberação de 18 de Abril de 2000.
 
-Comissão de Festas de Chão do Galego - atribuição de subsídio: 100 000$ - deliberação de 18 de Abril de 2000.
+Comissão de Festas de [nome] - atribuição de subsídio: 100 000$ - deliberação de 18 de Abril de 2000.
 
 Companhia de Teatro de Montes da Senhora - atribuição de subsídio: 1 000 000$ - deliberação de 18 de Abril de 2000.
 
@@ -126,7 +128,7 @@ Escola E. B. 2,3/S de Proença-a-Nova - atribuição de subsídios: 750 000$ e 2
 
 Fábrica da Igreja Paroquial de Proença-a-Nova - atribuição de subsídio: 100 000$ - deliberação de 18 de Abril de 2000.
 
-Fernando Alves Cardoso e Henrique Francisco Lourenço Ladeira, residentes em Proença-a-Nova e Corgas, respectivamente - atribuição de indemnização por danos causados nas suas propriedades: 100 000$ - deliberação de 8 de Março de 2000.
+[nome], residentes em Proença-a-Nova e Corgas, respectivamente - atribuição de indemnização por danos causados nas suas propriedades: 100 000$ - deliberação de 8 de Março de 2000.
 
 Grupo Coral de Proença-a-Nova - atribuição de subsídio: 1 000 000$ - deliberação de 15 de Fevereiro de 2000.
 
@@ -134,9 +136,9 @@ Instituto de S. Tiago - Cooperativa de Ensino, CRL, de Sobreira Formosa - atribu
 
 Núcleo de Juventude do Concelho de Proença-a-Nova - atribuição de subsídio - 1 000 000$ - deliberação de 6 de Junho de 2000.
 
-Pinhal Maior - Associação Desenvolvimento do Pinhal Interior Sul - Sertã - comparticipação financeira dos meses de Janeiro a Junho: 1 519 452$.
+Pinhal Maior - Associação Desenvolvimento do Pinhal Interior Sul - Sertã - comparticipação financeira dos meses de Janeiro a Junho: [número]$.
 
-Maria de Lurdes de Cristo e Silva Rodrigues Paisana, de Proença-a-Nova - atribuição de indemnização por prejuízos causados na sua propriedade: 3 500 000$ - deliberação de 8 de Março de 2000.
+[nome], de Proença-a-Nova - atribuição de indemnização por prejuízos causados na sua propriedade: 3 500 000$ - deliberação de 8 de Março de 2000.
 
 Santa Casa da Misericórdia de Proença-a-Nova - atribuição de subsídio: 200 000$ - deliberação de 1 de Fevereiro de 2000.
 

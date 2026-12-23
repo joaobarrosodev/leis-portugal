@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1668/2003 - AP
 
-Deliberação n.º 1668/2003 - AP. - Por deliberação de 23 de Outubro de 2003 do conselho de administração do Hospital do Conde do Bracial, foi autorizada a reclassificação conforme entendimento do Departamento da Modernização e Recursos da Saúde, da auxiliar de acção médica principal Maria José Matias Pereira Martins, para a categoria de assistente administrativo, 1.º escalão, índice 195, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos a 1 de Novembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1668/2003 - AP. - Por deliberação de 23 de Outubro de 2003 do conselho de administração do Hospital do Conde do Bracial, foi autorizada a reclassificação conforme entendimento do Departamento da Modernização e Recursos da Saúde, da auxiliar de acção médica principal [nome], para a categoria de assistente administrativo, 1.º escalão, índice 195, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos a 1 de Novembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Outubro de 2003. - O Presidente do Conselho de Administração, Luís Duarte.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2210953:por
 title: Deliberação n.º 1566/2007
 short_title: null
-summary: Nomeação de Alice Maria Ribeiro de Sousa como técnica de 2.ª classe
+summary: Nomeação de [nome] como técnica de 2.ª classe
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1566/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 8 de Junho de 2007, foi reclassificada Alice Maria Ribeiro de Sousa, assistente administrativo principal do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., por aplicação do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de técnica de 2.ª classe do mesmo quadro de pessoal, após parecer favorável da Secretaria-Geral do Ministério do Trabalho e da Solidariedade Social, ficando com a presente nomeação posicionada no escalão 1, índice 295. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 8 de Junho de 2007, foi reclassificada [nome], assistente administrativo principal do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., por aplicação do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de técnica de 2.ª classe do mesmo quadro de pessoal, após parecer favorável da Secretaria-Geral do Ministério do Trabalho e da Solidariedade Social, ficando com a presente nomeação posicionada no escalão 1, índice 295. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Julho de 2007. - A Directora do Gabinete de Recursos Humanos, Isabel Grilo.

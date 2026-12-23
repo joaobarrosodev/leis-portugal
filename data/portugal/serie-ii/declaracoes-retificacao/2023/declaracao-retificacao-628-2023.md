@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 153, de 8 de agosto de 2023, retifica-se a [Deliberação (extrato) n.º 772/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/772-2023-216831076), e, assim, onde se lê:
 
-«Licenciada Maria José Azevedo da Silva - Viana do Castelo/Ponte de Lima»
+«Licenciada [nome] - Viana do Castelo/Ponte de Lima»
 
 deve ler-se:
 
-«Licenciada Maria José Azevedo da Silva - Braga/Guimarães»
+«Licenciada [nome] - Braga/Guimarães»
 
 10 de agosto de 2023. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

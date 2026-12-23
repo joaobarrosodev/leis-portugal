@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação de 23 de Maio de 2006 do conselho de administração deste Instituto:
 
-Foi Anabela Rodrigues Costa, assistente de cirurgia geral do quadro de pessoal deste Instituto, nomeada adjunta do director clínico com efeitos reportados a 1 de Março de 2006.
+Foi [nome], assistente de cirurgia geral do quadro de pessoal deste Instituto, nomeada adjunta do director clínico com efeitos reportados a 1 de Março de 2006.
 
-Foi Maria Margarida Paiva Cardoso Teixeira Pimparel, assistente de oncologia médica do quadro de pessoal deste Instituto, nomeada adjunta do director clínico com efeitos reportados a 1 de Março de 2006.
+Foi [nome], assistente de oncologia médica do quadro de pessoal deste Instituto, nomeada adjunta do director clínico com efeitos reportados a 1 de Março de 2006.
 
-Foi Óscar Marques Vilão, chefe de serviço de medicina interna do quadro de pessoal deste Instituto, nomeado adjunto do director clínico com efeitos reportados a 1 de Março de 2006.
+Foi [nome], chefe de serviço de medicina interna do quadro de pessoal deste Instituto, nomeado adjunto do director clínico com efeitos reportados a 1 de Março de 2006.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Preâmbulo
 
 A prática regular e orientada de atividades físicas e desportivas é, reconhecidamente, um fator de promoção, de desenvolvimento e de manutenção dos índices de saúde, de educação e de cultura da sociedade contemporânea, contribuindo para o seu equilíbrio, bem-estar e desenvolvimento harmonioso. A sua crescente importância vincula e responsabiliza as autarquias na criação de condições que possibilitem e potenciem o acesso às atividades físicas e desportivas. O Município de Vagos tem, ao longo dos anos, valorizado este desígnio mediante a promoção e a dinamização de iniciativas, bem como disponibilizando e regulamentando, nos termos da lei, as suas instalações adstritas a este contexto.
 
-Atualmente, os munícipes têm ao seu dispor um Complexo Desportivo Municipal que engloba o Estádio Municipal, a Piscina Municipal e o Pavilhão Desportivo Municipal Dr. João Rocha. Urge, por isso, proceder à uniformização de normas de funcionamento e de conduta, de princípios de gestão e de regimes de utilização das diferentes instalações, convergindo num único documento os diversos regulamentos, deliberações e despachos anteriormente produzidos a este respeito, adequando-os à legislação em vigor.
+Atualmente, os munícipes têm ao seu dispor um Complexo Desportivo Municipal que engloba o Estádio Municipal, a Piscina Municipal e o Pavilhão Desportivo Municipal Dr. [nome]. Urge, por isso, proceder à uniformização de normas de funcionamento e de conduta, de princípios de gestão e de regimes de utilização das diferentes instalações, convergindo num único documento os diversos regulamentos, deliberações e despachos anteriormente produzidos a este respeito, adequando-os à legislação em vigor.
 
 Assim, nos termos do disposto no artigo 241.º da Constituição da República Portuguesa, no artigo 118.º do Código do Procedimento Administrativo, nas alíneas g) do n.º 1 artigo 25.º e k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, é elaborado o seguinte regulamento o qual foi aprovado pela Assembleia Municipal na sua reunião de 28 de fevereiro de 2014, sob proposta da Câmara Municipal na sua reunião de 5 de fevereiro de 2014, tendo o mesmo sido objeto de apreciação pública, através de publicação de edital no Diário da República.
 
@@ -140,7 +142,7 @@ O presente regulamento é elaborado ao abrigo do disposto nos artigos 79.º e 24
 
 3 - Para efeitos de aplicação do presente regulamento, consideram-se instalações do CDMV:
 
-a) O Pavilhão Desportivo Municipal Dr. João Rocha;
+a) O Pavilhão Desportivo Municipal Dr. [nome];
 
 b) A Piscina Municipal de Vagos;
 
@@ -312,7 +314,7 @@ u) Fazer lume ou foguear.
 
 3 - Sem prejuízo do disposto nos n.os 1 e 2 do presente artigo, na Piscina Municipal de Vagos, a ingestão de alimentos e de bebidas apenas é permitida nas áreas destinadas aos bares e nos espaços restritos aos funcionários do Município de Vagos.
 
-4 - Sem prejuízo do disposto nos n.os 1 e 2 do presente artigo, no Pavilhão Desportivo Municipal Dr. João Rocha e no Estádio Municipal de Vagos, a ingestão de alimentos e de bebidas apenas é permitida nas áreas destinadas aos bares, nas bancadas e nos espaços restritos aos funcionários do Município de Vagos.
+4 - Sem prejuízo do disposto nos n.os 1 e 2 do presente artigo, no Pavilhão Desportivo Municipal Dr. [nome] e no Estádio Municipal de Vagos, a ingestão de alimentos e de bebidas apenas é permitida nas áreas destinadas aos bares, nas bancadas e nos espaços restritos aos funcionários do Município de Vagos.
 
 5 - Constitui exceção aos n.os 3 e 4 do presente artigo, o consumo de alimentos ou de bebidas adequadas às boas práticas de nutrição desportiva.
 
@@ -756,11 +758,11 @@ c) A ocorrência de qualquer uma das situações previstas no n.º 7 do artigo 7
 
 ### Capítulo IV — Instalações do CDMV
 
-#### Secção I — Pavilhão Desportivo Municipal Dr. João Rocha
+#### Secção I — Pavilhão Desportivo Municipal Dr. [nome]
 
 ###### Artigo 32.º — Composição da instalação
 
-1 - O Pavilhão Desportivo Municipal Dr. João Rocha inclui os seguintes espaços:
+1 - O Pavilhão Desportivo Municipal Dr. [nome] inclui os seguintes espaços:
 
 a) De uso desportivo:
 
@@ -792,7 +794,7 @@ x) Bancada com lotação aproximada de 3000 lugares.
 
 ###### Artigo 33.º — Normas complementares de utilização
 
-1 - Com o objetivo de preservar as condições de prática, estão definidas as seguintes normas complementares de utilização do Pavilhão Desportivo Municipal Dr. João Rocha:
+1 - Com o objetivo de preservar as condições de prática, estão definidas as seguintes normas complementares de utilização do Pavilhão Desportivo Municipal Dr. [nome]:
 
 a) A utilização do anel de circulação do 1.º piso para atividades físicas e desportivas apenas é permitida se as mesmas forem devidamente enquadradas tecnicamente;
 
@@ -804,7 +806,7 @@ d) Os utentes deverão verificar, antes do início da utilização e de acordo c
 
 e) Nos espaços desportivos em que tal for relevante, cabe ao Diretor Técnico da instalação definir a lotação de utilização dos mesmos, podendo ainda autorizar a sua alteração por excesso ou defeito, em função do tipo de atividade desportiva e da especificidade da prática;
 
-f) No Pavilhão Desportivo Municipal Dr. João Rocha é proibido:
+f) No Pavilhão Desportivo Municipal Dr. [nome] é proibido:
 
 i) Mascar pastilhas elásticas nos espaços de uso desportivo a que se refere a alínea a) do artigo 32.º do presente regulamento;
 

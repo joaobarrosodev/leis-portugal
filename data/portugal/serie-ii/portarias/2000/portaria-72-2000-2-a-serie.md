@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais PIL:
 
 Major:
 
-CAP PIL Q 032091-K, Francisco Sérgio Ribeiro Monteiro - BA6.
+CAP PIL Q [número], [nome] - BA6.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ PIL 017955-J, João Manuel Sebastião Pereira Cristo, verificada em 10 de Setembro de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ PIL [número], [nome], verificada em 10 de Setembro de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 10 de Setembro de 1999.
 

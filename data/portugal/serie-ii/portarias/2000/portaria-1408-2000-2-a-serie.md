@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Portaria n.º 1408/2000 (2.ª série)
 
-Portaria n.º 1408/2000 (2.ª série). - A Fundação Ricardo do Espírito Santo Silva (FRESS) foi instituída pelo [Decreto-Lei n.º 39190](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39190-1953-528393), de 27 de Abril de 1953, tendo por finalidade a defesa das artes decorativas portuguesas, pela manutenção e aperfeiçoamento das suas características tradicionais, pela educação do gosto público e pelo desenvolvimento da sensibilidade artística e cultural dos artífices.
+Portaria n.º 1408/2000 (2.ª série). - A Fundação [nome] (FRESS) foi instituída pelo [Decreto-Lei n.º 39190](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39190-1953-528393), de 27 de Abril de 1953, tendo por finalidade a defesa das artes decorativas portuguesas, pela manutenção e aperfeiçoamento das suas características tradicionais, pela educação do gosto público e pelo desenvolvimento da sensibilidade artística e cultural dos artífices.
 
 Em 1954, necessitando de alargar as suas instalações e com vista ao cumprimento dos elevados objectivos que legalmente lhe estão cometidos, foi solicitada a intervenção do Ministro das Finanças no sentido de ser adquirido pelo Estado o edifício contíguo à sua sede, para ser integrado no património da FRESS, em ordem a nele se instalarem as suas oficinas, que, à data, funcionavam em precárias condições e manifesto risco para as obras de arte expostas no museu-escola.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê, no quadro:
 
 | Nome | Carreira/Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Data de início<br>do contrato | Data despacho |
 | --- | --- | --- | --- | --- | --- |
-| Luís Miguel dos Santos Ataíde | Técnico de Sistemas e Tecnologias de Informação | 1.ª | 10 | 01/03/2024 | 24/09/2024 |
+| [nome] | Técnico de Sistemas e Tecnologias de Informação | 1.ª | 10 | 01/03/2024 | 24/09/2024 |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Data de início<br>do contrato | Data despacho |
 | --- | --- | --- | --- | --- | --- |
-| Luís Miguel dos Anjos Ataíde | Técnico de Sistemas e Tecnologias de Informação | 1.ª | 10 | 01/03/2024 | 24/09/2024 |
+| [nome] | Técnico de Sistemas e Tecnologias de Informação | 1.ª | 10 | 01/03/2024 | 24/09/2024 |
 
 31/10/2024. - O Chefe da RGPC/DPC, José Manuel Ferreira Ribeiro, TCOR INF.
 

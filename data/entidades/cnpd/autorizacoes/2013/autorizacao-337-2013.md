@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50553
 title: Autorização da CNPD n.º 337/2013
 short_title: null
-summary: José Diez Carvalho — Gestão de processos clínicos e prescrição medicamentosa eletrónica
+summary: '[nome] — Gestão de processos clínicos e prescrição medicamentosa eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Diez Carvalho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 337 / 2013
 I. Pedido de autorização
-José Diez Carvalho notificou à CNPD um tratamento de dados pessoais decorrente do registo no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:, a) Registo clínico;
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:, a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão de consultas d) Faturação.
 No quadro da prescrição eletrónica há comunicação de dados para a ACSS, no âmbito do Sistema de Conferência de Faturas de Medicamentos. Será utilizada a aplicação informática iMED, propriedade da Academia de Informática Brava, Engenharia de
@@ -153,7 +153,7 @@ DE PROTECÇAO DE DADOS
 III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - cf. n.º4 do artigo 7.°, al. a) do n.º 1 do art. 28.°, al. b) do n.º 1 do art. 23.° e art. 30.º da LPD - com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: José Diez Carvalho 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
 BI/Passaporte/Carta de Condução, NIF, n.° de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico,
 MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos
 Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de faturação.

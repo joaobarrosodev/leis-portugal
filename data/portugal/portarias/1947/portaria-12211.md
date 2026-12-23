@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12211-1947-634725
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12211-1947-634725
+  content_url: https://files.diariodarepublica.pt/1s/1947/12/29700/13711372.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:42:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e8cbab34c388d9b14c1b9408eb0331e180688c9339b2c1df3eda865a85d3e4ba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:42:43Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12211
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/29700/13711372.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/29700/13711372.pdf)
+
+Por não subsistirem já as circunstâncias excepcionais que motivaram o ser cometida à Junta Nacional do Vinho - a função de regular superiormente o comércio e a distribuição de sulfato de cobre e demais fungicidas, a qual, aliás, se reconhece ter" o referido organismo desempenhádo cabalmente e com proveito para a economia nacional: manda o Governo da República Portuguesa, pelo Ministro da Bconomia, o seguinte:
+
+1.º É revogada a portaria n.º 10:247, de 6 de Novembro de 1942. o,
+
+2.º A Junta Nacional do Vinho promoverá, por conta do Fundo de abastecimento, criado pelo decreto n.º 36:501, de 9 de Setembro de 1947, a venda das existências de fungicidas cúpricos em seu poder e praticará todos os actos necessários para apuramento do saldo do Fundo de compensação criado pela portaria n.º 10:054, de 24 de Março de 1942, tudo com vista ao disposto no artigo 1.º do mesmo decreto. -
+
+Ministério da Economia, 23 de Dezembro de 1947.— Pelo Ministro da Economia, José Augusto Correia de Barros, Subsecretário de Estado do Comércio e Indústria.
+
+Despacho
+
+Em determinado momento verificou-se no País um comércio intenso de bolota, praticado à margem dos moldes tradicionais, isto é, o produto era desviado para a alimentação do gado bovino, cavalar e muar, quer directamente, quer para a constituição de rações compostas, com manifesto prejuízo para a engorda dos suínos, onde tem a sua natural e justificada aplicação.
+
+Esta situação anormal criou a necessidade de, pelo despacho deste Ministério de 9 de Outubro de 1944, condicionar o trânsito do aludido produto e proibir que fosse encorporado na composição das farinhas alimentares.
+
+Pode-se considerar actualmente a situação normalizada nesto particular e nada justifica que se mantenha o mesmo regime de condicionamento de trânsito, embora se reconheça ainda a necessidade de manter a proibição do uso dessa forragem na confecção das farinhas alimentares.
+
+Nestas condições, determino o seguinte:
+
+a) Que fique livre o trânsito de bolota em todo o País; b) Que as fábricas de farinhas alimentares continuem “abrangidas pela segunda parte do despacho de 9 de Outubro de 1944; mantendo-se por isso a proibição de utilizar a bolota na composição das suas farinhas.
+
+Ministério da Economia, 19 de Dezembro de 1947. — Pelo Ministro da Economia, José Augusto Correia de Barros, Subsecretário de Estado do Comércio e Indústria.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 59/2001 - AP. - Por despacho de 3 de Novembro de 2000 do vogal do conselho de administração da Administração Regional de Saúde do Norte:
 
-Alice Maria Machado Azevedo e Maria Madalena Ribas de Oliveira, enfermeira e enfermeira graduada - autorizada a transferência do Hospital Conde de São Bento - Santo Tirso, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centros de Saúde de Santo Tirso e da Trofa, respectivamente.
+[nome], enfermeira e enfermeira graduada - autorizada a transferência do Hospital Conde de São Bento - Santo Tirso, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centros de Saúde de Santo Tirso e da Trofa, respectivamente.
 
 30 de Novembro de 2000. - Pelo Coordenador da Sub-Região, a Directora de Serviços, Maria Elisa F. Silva Nata.

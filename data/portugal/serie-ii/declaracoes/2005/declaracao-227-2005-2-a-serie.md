@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 227/2005 (2.ª série):
 
-Dr. Abel Sequeira da Silva Teixeira, técnico superior assessor principal do quadro de pessoal da Direcção-Geral dos Impostos - reduzido à lista de classificação final do concurso interno de acesso geral para a categoria de assessor principal da carreira de técnico superior do quadro de pessoal da Direcção-Geral da Saúde, por não ter comparecido para aceitação do lugar, no prazo legal, nos termos da alínea b) do artigo 42.º, do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, ficando assim sem efeito a nomeação constante do despacho (extracto) n.º 4526/2005 (2.ª série) - AP, publicado no apêndice n.º 101, ao Diário da República, 2.ª série, n.º 141, de 25 de Julho de 2005.
+Dr. [nome], técnico superior assessor principal do quadro de pessoal da Direcção-Geral dos Impostos - reduzido à lista de classificação final do concurso interno de acesso geral para a categoria de assessor principal da carreira de técnico superior do quadro de pessoal da Direcção-Geral da Saúde, por não ter comparecido para aceitação do lugar, no prazo legal, nos termos da alínea b) do artigo 42.º, do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, ficando assim sem efeito a nomeação constante do despacho (extracto) n.º 4526/2005 (2.ª série) - AP, publicado no apêndice n.º 101, ao Diário da República, 2.ª série, n.º 141, de 25 de Julho de 2005.
 
 15 de Setembro de 2005. - Pela Chefe de Repartição, a Chefe de Secção, Sofia Serra.

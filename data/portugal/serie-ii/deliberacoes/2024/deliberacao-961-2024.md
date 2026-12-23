@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873179982:por
 title: Deliberação n.º 961/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Eugénio José Fernandes Santiago no cargo de chefe da Divisão de Cooperação
-  Técnica e Financeira com a Administração Local, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Cooperação Técnica e Financeira com
+  a Administração Local, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Eugénio José Fernandes Santiago, no cargo de Chefe de Divisão de Cooperação Técnica e Financeira com a Administração Local.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Cooperação Técnica e Financeira com a Administração Local.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,38 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Eugénio José Fernandes Santiago;
-
-Data de nascimento: 26 de março de 1961.
-
-2 - Habilitações literárias:
-
-Licenciatura em Engenharia Civil pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra, na opção de hidráulica (concluída em 1986);
-
-Pós-graduação em “Segurança no Trabalho da Construção - Gestão e Coordenação”; Pós-graduação em “Hidráulica Urbana”.
-
-3 - Experiência profissional:
-
-Comissão de Coordenação e Desenvolvimento Regional do Centro desde 2003 (Chefe da Divisão de Cooperação Técnica e Financeira, desde 16 de maio de 2007);
-
-Direção Regional do Ambiente e Ordenamento do Território do Centro (2001 a 2003);
-
-Direção Regional do Ambiente do Centro (1993 a 2001);
-
-Direção de Serviços Regionais de Hidráulica do Mondego (1988 a 1993);
-
-Atividade privada entre 1986 e 1988 (Termovouga - Sociedade Comercial de Materiais de Construção, L.da, Mesaco - Gabinete de Apoio à Qualidade e Inovação na Construção, L.da, H. Hagen-Sociedade de Construções, L.da, António Gonçalves Barata, L.da);
-
-Atividade liberal (de 1986 a 2016);
-
-Atividade docente no Ensino Superior (ISEIT-Instituto Superior de Estudos Interculturais e Transdisciplinares (Instituto Piaget) - 2000 a 2001;
-
-Escola Superior Agrária de Coimbra (ESAC) /Instituto Politécnico de Coimbra - 2002 a 2009);
-
-Patrono de estágio de licenciados em engenharia civil e engenharia do ambiente no âmbito da Ordem dos Engenheiros (Região Centro) - desde 2001;
-
-Membro da Ordem dos Engenheiros da Região Centro.
+[…]
 
 317753535

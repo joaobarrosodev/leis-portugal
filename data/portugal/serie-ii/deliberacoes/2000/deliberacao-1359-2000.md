@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 1359/2000. - Por deliberação do conselho de administração deste Hospital de 18 de Setembro de 2000, foi homologada a lista de classificação final referente ao concurso interno de acesso para provimento de um lugar de chefe de serviço de anestesiologia, aberto por aviso publicado no Diário da República, 2.ª série, n.º 136, de 14 de Junho de 2000, para lugar do quadro de pessoal deste Hospital, sendo:
 
-1.ª e única Maria Helena Terra Dias da Silva - 17,01 valores.
+1.ª e única [nome] - 17,01 valores.
 
 Da presente lista há direito a recurso nos termos legais.
 

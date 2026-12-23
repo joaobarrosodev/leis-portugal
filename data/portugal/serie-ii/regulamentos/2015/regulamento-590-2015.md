@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 # Regulamento n.º 590/2015
 
-Regulamento da Biblioteca Municipal Afonso Lopes Vieira
+Regulamento da Biblioteca Municipal Afonso Lopes [nome]
 
-Raul Castro, Presidente da Câmara Municipal de Leiria, torna público, nos termos do disposto no n.º 1 do artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Leiria, em sua sessão ordinária de 29 de junho de 2015, e sob proposta da Câmara Municipal de 26 de maio de 2015, aprovou, por unanimidade, o Regulamento da Biblioteca Municipal Afonso Lopes Vieira, a qual a seguir se transcreve:
+Raul Castro, Presidente da Câmara Municipal de Leiria, torna público, nos termos do disposto no n.º 1 do artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Leiria, em sua sessão ordinária de 29 de junho de 2015, e sob proposta da Câmara Municipal de 26 de maio de 2015, aprovou, por unanimidade, o Regulamento da Biblioteca Municipal Afonso Lopes [nome], a qual a seguir se transcreve:
 
 Regulamento da Biblioteca Municipal Afonso Lopes Vieira
 
@@ -112,7 +114,7 @@ Considerando as novas tecnologias de informação, como meio privilegiado de ace
 
 Considerando que só através de um eficaz funcionamento e de uma rigorosa gestão é possível dar cumprimento aos princípios consagrados no Manifesto da UNESCO sobre bibliotecas públicas;
 
-Considerando que o Município de Leiria dispõe de uma biblioteca pública, designada por Biblioteca Municipal Afonso Lopes Vieira;
+Considerando que o Município de Leiria dispõe de uma biblioteca pública, designada por Biblioteca Municipal Afonso Lopes [nome];
 
 Considerando que se impõe a fixação de regras de funcionamento e de normas de gestão, com inegáveis vantagens para todos os utilizadores e também para os trabalhadores da biblioteca;
 
@@ -124,13 +126,13 @@ Considerando que compete às câmaras municipais criar, construir e gerir equipa
 
 Considerando que compete à Câmara Municipal de Leiria elaborar e submeter à aprovação da Assembleia Municipal os projetos de regulamentos externos do Município, no uso das competências previstas na alínea k) do n.º 1 do artigo 33.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro;
 
-Nestes termos, foi elaborado o presente projeto de Regulamento da Biblioteca Municipal Afonso Lopes Vieira, que, em cumprimento do disposto no artigo 101.º do Código do Procedimento Administrativo, foi submetido a apreciação pública pelo prazo de 30 dias, contados da publicação no Diário da República, procedendo-se igualmente à sua publicitação por edital a afixar nos locais de estilo, por extrato ou aviso em dois jornais regionais e no sítio da internet do Município de Leiria em www.cm-leiria.pt, sendo agora levado à aprovação da Assembleia Municipal de Leiria, órgão municipal a quem compete, nos termos do disposto na alínea g) do n.º 1 do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovar as posturas e os regulamentos com eficácia externa do Município.
+Nestes termos, foi elaborado o presente projeto de Regulamento da Biblioteca Municipal Afonso Lopes [nome], que, em cumprimento do disposto no artigo 101.º do Código do Procedimento Administrativo, foi submetido a apreciação pública pelo prazo de 30 dias, contados da publicação no Diário da República, procedendo-se igualmente à sua publicitação por edital a afixar nos locais de estilo, por extrato ou aviso em dois jornais regionais e no sítio da internet do Município de Leiria em www.cm-leiria.pt, sendo agora levado à aprovação da Assembleia Municipal de Leiria, órgão municipal a quem compete, nos termos do disposto na alínea g) do n.º 1 do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovar as posturas e os regulamentos com eficácia externa do Município.
 
 ### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece as regras de funcionamento e as normas de gestão da Biblioteca Municipal Afonso Lopes Vieira, adiante designada apenas por Biblioteca Municipal, sita no Largo Cândido dos Reis, n.º 6, [endereço eletrónico: biblioteca.municipal@cm-leiria.pt] no centro histórico da cidade de Leiria, como serviço público de leitura e de informação.
+O presente regulamento estabelece as regras de funcionamento e as normas de gestão da Biblioteca Municipal Afonso Lopes [nome], adiante designada apenas por Biblioteca Municipal, sita no Largo Cândido dos Reis, n.º 6, [endereço eletrónico: biblioteca.municipal@cm-leiria.pt] no centro histórico da cidade de Leiria, como serviço público de leitura e de informação.
 
 ###### Artigo 2.º — Objetivos
 
@@ -300,9 +302,9 @@ d) Livros deteriorados cujo estado de preservação exijam o acesso condicionado
 
 e) Manuscritos;
 
-f) Todas as obras pertencentes à Livraria de Afonso Lopes Vieira;
+f) Todas as obras pertencentes à [nome];
 
-g) Todos os documentos pertencentes aos Espólios de Afonso Lopes Vieira e de Carlos Eugénio;
+g) Todos os documentos pertencentes aos Espólios de [nome];
 
 h) Os documentos que integrem o Fundo Documental de Interesse Local (ou, simplesmente, Fundo Local) e dos quais a Biblioteca Municipal possua apenas um único exemplar, entendendo-se por Fundo Documental de Interesse Local o conjunto de todas as obras, qualquer que seja o seu suporte, que tenham sido publicadas no concelho de Leiria e produzidas por Leirienses, residentes ou não na área do concelho, e, ainda, aquelas cujo conteúdo contribua, direta ou indiretamente, para o melhor conhecimento da herança e memória locais do Concelho de Leiria e da identidade cultural da região.
 
@@ -436,7 +438,7 @@ Documentos obsoletos e com conteúdos desatualizados.
 
 1 - O utilizador que não proceda à entrega dos documentos dentro do prazo estabelecido, incluindo-se neste o prazo de tolerância, fica automaticamente inibido de recorrer ao serviço de empréstimo domiciliário pelo período de 15 dias.
 
-2 - A Biblioteca Municipal Afonso Lopes Vieira pode propor a inibição temporária ou definitiva da inscrição como utilizador, nas situações seguintes:
+2 - A Biblioteca Municipal Afonso Lopes [nome] pode propor a inibição temporária ou definitiva da inscrição como utilizador, nas situações seguintes:
 
 a) Se o utilizador não cumprir, de forma reiterada, os prazos fixados para a entrega de documentos;
 

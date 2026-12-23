@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 153/2016
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 20 de outubro de 2016, foi aplicada ao 1.º Sargento na reforma NM 1760847, António Loureiro Moço, a pena disciplinar de separação de serviço, prevista nas disposições conjugadas dos artigos 27.º, n.º 2 alínea e), 33.º, 34.º n.º 3, 41.º, n.º 2 alínea c) e 43.º, todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro e alterado pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto. (Esta Declaração é feita nos termos do artigo 36.º, n.º 3, do Regulamento de Disciplina da Guarda Nacional Republicana aprovado em anexo à [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, com as alterações introduzidas pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto.)
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 20 de outubro de 2016, foi aplicada ao 1.º Sargento na reforma NM [número], [nome], a pena disciplinar de separação de serviço, prevista nas disposições conjugadas dos artigos 27.º, n.º 2 alínea e), 33.º, 34.º n.º 3, 41.º, n.º 2 alínea c) e 43.º, todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro e alterado pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto. (Esta Declaração é feita nos termos do artigo 36.º, n.º 3, do Regulamento de Disciplina da Guarda Nacional Republicana aprovado em anexo à [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, com as alterações introduzidas pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto.)
 
 31 de outubro de 2016. - O Diretor de Justiça e Disciplina, José Carlos Alves Gorgulho Santos, Coronel.
 

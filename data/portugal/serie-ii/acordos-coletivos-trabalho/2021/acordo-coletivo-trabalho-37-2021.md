@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ O Sindicato dos Trabalhadores do Município de Lisboa tem um já longo conhecime
 
 Nos termos e ao abrigo do disposto no n.º 2 do art. 14.º da Lei Geral do Trabalho em Funções Públicas aprovada pelo art. 2.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20/6, no seu Anexo que dela faz parte integrante, é estabelecido o presente Acordo Coletivo de Empregador Público:
 
-Pelo Empregador Público: Carla Cristina Ferreira Madeira, Presidente da Junta de Freguesia da Misericórdia; e
+Pelo Empregador Público: [nome], Presidente da Junta de Freguesia da Misericórdia; e
 
-Pelo Sindicato dos Trabalhadores do Município de Lisboa: José Vitor dos Reis, Presidente da Direção; Delfino Navalho Serras, Comissão Executiva.
+Pelo Sindicato dos Trabalhadores do Município de Lisboa: [nome], Presidente da Direção; [nome], Comissão Executiva.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -513,13 +515,13 @@ Lisboa, aos 14 de maio de 2021.
 
 Pelo Empregador Público (Freguesia da Misericórdia):
 
-Carla Cristina Ferreira Madeira, Presidente da Junta de Freguesia da Misericórdia.
+[nome], Presidente da Junta de Freguesia da Misericórdia.
 
 Pela Associação Sindical (Sindicato dos Trabalhadores do Município de Lisboa - STML):
 
-José Vítor Reis, Presidente da Direção do STML.
+[nome], Presidente da Direção do STML.
 
-Delfino Navalha Serras, Membro da Comissão Executiva.
+[nome], Membro da Comissão Executiva.
 
 Depositado em 15 de junho de 2021, nos termos do artigo 368.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 21/2021, a fls. 26 do Livro n.º 3.
 

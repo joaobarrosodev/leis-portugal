@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:895231164:por
 title: Deliberação n.º 1438/2024
 short_title: null
-summary: Nomeação da licenciada Maria Susete Vicente António Lopes, em regime de substituição, como coordenadora da Unidade
-  de Apoio à Gestão das Lojas AIMA Sul e Ilhas V.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Apoio à Gestão das Lojas
+  AIMA Sul e Ilhas V.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 2 de junho de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Aceitar a cessação da nomeação, da mestre Paula Maria Nunes de Medeiros, em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas V (UGALSI V), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P., com efeitos a 1 de junho de 2024.
+1 - Aceitar a cessação da nomeação, da mestre [nome], em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas V (UGALSI V), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P., com efeitos a 1 de junho de 2024.
 
-2 - Proceder à nomeação da licenciada Maria Susete Vicente António Lopes, em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas V (UGALSI V), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P.
+2 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas V (UGALSI V), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 3 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, à Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas V (UGALSI V), o cargo de dirigente intermédio de 3.º grau.
 
@@ -113,21 +115,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 2 de junho de 2024,
 
 ## ANEXO — Nota curricular
 
-Dados pessoais:
-
-Maria Susete Vicente António Lopes, nascida a 19 de março de 1962, natural de Santarém.
-
-Habilitações académicas:
-
-2013 - Licenciatura em Estudos Clássicos;
-
-2007 - Formação em Secretariado, Técnicas de Secretariado e Informática para secretariado.
-
-Experiência profissional:
-
-2024-Presente - Responsável pela LC Faro, Agência Integração para as Migrações e Asilo;
-
-2022-2023 (Técnica Superior) Serviço de Estrangeiros e Fronteiras - Loja do Cidadão de Faro; Atendimento ao público. Concessão de Títulos de Residência;
+[…]
 
 01/06/2021 - Iniciou funções como Técnica Superior na mobilidade intercarreiras na categoria de Técnica Superior Serviço de Estrangeiros e Fronteiras;
 
@@ -143,7 +131,7 @@ Elaboração de projetos de sentido provável de indeferimento nos termos dos ar
 
 Análise de processos de pedidos de concessão e renovação de ARI;
 
-Gestão e elaboração de base de dados relativa a todos os processos ARI Estatística ARI;
+Gestão e elaboração de base de dados relativa a todos os processos [nome];
 
 Pedidos de informação ao GADR de possíveis cidadãos com RC positivo.
 

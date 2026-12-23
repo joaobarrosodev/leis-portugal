@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,25 +96,25 @@ Deliberação n.º 427/2004 - AP. - Por deliberação de sessão de 5 de Junho d
 
 Celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de auxiliar de acção médica, com efeitos às datas indicadas:
 
-Ana Paula dos Santos de Campos Brites - 1 de Julho de 2003.
+[nome] - 1 de Julho de 2003.
 
-Ana Sofia Casca Lopes Rigueira - 10 de Julho de 2003.
+[nome] - 10 de Julho de 2003.
 
-Cristina Maria Rebelo Monteiro de Brito - 8 de Agosto de 2003.
+[nome] - 8 de Agosto de 2003.
 
-Isabel Maria Palha Coelho da Rocha Freitas - 1 de Julho de 2003.
+[nome] - 1 de Julho de 2003.
 
-Lídia Lopes Dias - 11 de Julho de 2003.
+[nome] - 11 de Julho de 2003.
 
-Luís Filipe Gomes Carvalho - 1 de Julho de 2003.
+[nome] - 1 de Julho de 2003.
 
-Maria do Céu Borges Camilo Pinto - 1 de Agosto de 2003.
+[nome] - 1 de Agosto de 2003.
 
-Maria Manuela de Jesus Governo - 15 de Julho de 2003.
+[nome] - 15 de Julho de 2003.
 
-Maria Rosa Matres Moreno - 10 de Julho de 2003.
+[nome] - 10 de Julho de 2003.
 
-Paula Irene Valente Furtado Cardoso - 15 de Julho de 2003.
+[nome] - 15 de Julho de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

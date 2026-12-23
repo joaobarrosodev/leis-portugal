@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Acordo Coletivo de Entidade Empregadora Pública celebrado entre o Município de
 
 Entre o Município de Almada - Câmara Municipal, com o NIF 500051054 e sede no Largo Luís de Camões, 2800-158 Almada, representado por Joaquim Estêvão Miguel Judas, portador do CC n.º e com domicilio profissional na mesma morada, na qualidade de Presidente da Câmara Municipal e de dirigente máximo dos respetivos serviços, por força do disposto no artigo 2.º, n.º 2, alínea a) do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de setembro,
 
-E o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, com o NIF 500977658 e sede na Avenida Luís Bivar, n.º 12, 1069-140 Lisboa, representado por Carlos Alexandre de Melo Ohen, portador do CC n.º 06617158, e por Paula dos Anjos Pardal Bravo, portadora do CC n.º 08498660, ambos dirigentes sindicais com domicilio escolhida na sede do Sindicato e por este devidamente mandatados,
+E o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, com o NIF [número] e sede na [morada] por [nome], portador do CC n.º [número], e por [nome], portadora do CC n.º [número], ambos dirigentes sindicais com domicilio escolhida na sede do Sindicato e por este devidamente mandatados,
 
 é celebrado o Acordo Coletivo de Entidade Empregadora Pública entre o Município de Almada - Câmara Municipal e o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas:
 
@@ -362,7 +364,7 @@ Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas:
 
-Carlos Alexandre de Melo Ohen e Paula dos Anjos Pardal Bravo, ambos na qualidade de mandatários
+[nome], ambos na qualidade de mandatários
 
 Depositado em 20 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 62/ 2016, a fls. 12, do Livro n.º 2.
 

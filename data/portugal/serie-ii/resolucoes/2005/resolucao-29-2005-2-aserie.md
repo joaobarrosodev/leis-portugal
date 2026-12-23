@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,8 +80,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1808093:por
-  label: "Exonerado o licenciado Luís Lopes Laranjo, pela RES.63/2005(2ªSérie).15.09.2005.PCM, DR.IIS [189] de 30.09.2005\0\
-    \0"
+  label: "Exonerado o licenciado [nome], pela RES.63/2005(2ªSérie).15.09.2005.PCM, DR.IIS [189] de 30.09.2005\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/63-2005-1808093
   date: '2005-09-15'
 - type: cites
@@ -110,10 +111,10 @@ Assim:
 
 Nos termos do artigo 8.º do [Decreto-Lei n.º 473/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/473-1999-682985), de 8 de Novembro, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve nomear o conselho directivo da Comissão do Mercado de Valores Mobiliários, por um período de cinco anos, com a seguinte composição:
 
-a) Presidente, Prof. Doutor Fernando Teixeira dos Santos;
+a) Presidente, Prof. [nome];
 
-b) Vice-presidente, licenciado Luís Lopes Laranjo;
+b) Vice-presidente, licenciado [nome];
 
-c) Vogais, mestre Amadeu José Ferreira, mestre Carlos Manuel Costa Pina e licenciado Rui Ambrósio Tribolet.
+c) Vogais, mestre [nome], mestre [nome] e licenciado [nome].
 
 24 de Maio de 2005. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.

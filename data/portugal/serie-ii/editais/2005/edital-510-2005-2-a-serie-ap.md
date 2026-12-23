@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -191,7 +193,7 @@ w) Localidade ou aglomerado - zona com edificações e cujos limites são assina
 
 1 - O disposto no presente Regulamento é aplicável ao trânsito em todas as vias de domínio público dentro do perímetro urbano da vila de Celorico da Beira, definido no ponto dois deste artigo.
 
-2 - Para efeitos da sua aplicação neste Regulamento, o perímetro urbano da vila de Celorico da Beira corresponde ao que se encontra demarcado nas cartas do Plano Director Municipal, à excepção da área assinalada a nascente da Estrada Nacional 17 e a sul do IP5 (A25), na área envolvente à Estrada Municipal n.º 553 em direcção a Aldeia da Serra.
+2 - Para efeitos da sua aplicação neste Regulamento, o perímetro urbano da vila de Celorico da Beira corresponde ao que se encontra demarcado nas cartas do Plano Director Municipal, à excepção da área assinalada a nascente da Estrada [morada] e a sul do IP5 (A25), na área envolvente à Estrada [morada] em direcção a Aldeia da Serra.
 
 ###### Artigo 5.º — Circulação proibida
 
@@ -873,7 +875,7 @@ Sentido único desde a intersecção da Rua de São Pedro até à Praça de Sant
 
 Estacionamento:
 
-(H1a) - Estacionamento autorizado no local assinalado, lado direito, sentido sul-norte, a seguir às Vivendas Belita.
+(H1a) - Estacionamento autorizado no local assinalado, lado direito, sentido sul-norte, a seguir às [nome].
 
 Zona de estacionamento de duração limitada:
 
@@ -1251,17 +1253,17 @@ Espelho, em frente à Rua do Picoto;
 
 (2-H12) - Telefone;
 
-(C15) - Estacionamento proibido a partir do café "Ti Manel", sentido sul/norte;
+(C15) - Estacionamento proibido a partir do café "[nome]", sentido sul/norte;
 
 (C15) - Estacionamento proibido a partir da cabeleireira, junto à Caixa Geral de Depósitos, sentido sul/norte;
 
 (C15) - Estacionamento proibido a partir da casa de roupas de criança, sentido norte/sul;
 
-(C15) - Estacionamento proibido a partir da Farmácia Duarte Dias, sentido norte/sul.
+(C15) - Estacionamento proibido a partir da Farmácia [nome], sentido norte/sul.
 
 (C15) - Estacionamento proibido lado direito, sentido sul/norte, junto ao edifício dos antigos correios;
 
-(C15) - Estacionamento proibido lado direito, sentido norte/sul, junto à loja "Bazar Isabel".
+(C15) - Estacionamento proibido lado direito, sentido norte/sul, junto à loja "[nome]".
 
 1.18 - Rua 25 de Abril:
 
@@ -1847,7 +1849,7 @@ Espelho em frente à Rua Maria Augusta Mocho, junto ao Grémio;
 
 Espelho em frente ao parque privativo dos Bombeiros Voluntários;
 
-(C15) - Estacionamento proibido, junto à garagem do Dr. Cameira;
+(C15) - Estacionamento proibido, junto à garagem do Dr. [nome];
 
 2 Sinais luminosos intermitentes de saída de Bombeiros (vermelho/amarelo);
 
@@ -3103,7 +3105,7 @@ Outra sinalização:
 
 (2-C1) - Sentido proibido do lado esquerdo do separador quem vai em direcção à Rotunda de Vale de Azares.
 
-1.92 - Estrada Nacional 16/Ratoeira:
+1.92 - Estrada [morada]/Ratoeira:
 
 Circulação:
 
@@ -3243,7 +3245,7 @@ A25 - direita;
 
 Guarda - direita;
 
-Vilar Formoso - direita.
+[nome] - direita.
 
 N17 - direita;
 
@@ -3251,7 +3253,7 @@ Coimbra - direita.
 
 J2:
 
-Casas Soeiro - direita.
+[nome] - direita.
 
 J1:
 
@@ -3259,7 +3261,7 @@ A25 - esquerda;
 
 Guarda - esquerda;
 
-Vilar Formoso - esquerda.
+[nome] - esquerda.
 
 N17 - esquerda;
 
@@ -3267,7 +3269,7 @@ Coimbra - esquerda.
 
 J2:
 
-Casas Soeiro - esquerda;
+[nome] - esquerda;
 
 Campismo - esquerda;
 
@@ -3279,7 +3281,7 @@ A25 - direita;
 
 Guarda - direita;
 
-Vilar Formoso - direita.
+[nome] - direita.
 
 N17 - direita;
 
@@ -3289,7 +3291,7 @@ J2:
 
 CCT - direita;
 
-Casas Soeiro - direita.
+[nome] - direita.
 
 J1:
 
@@ -3871,11 +3873,11 @@ Espelho;
 
 (B1) - Cedência de passagem com painel adicional (modelo 1-150m);
 
-(B1) - Cedência de passagem na intersecção com a Estrada Nacional 17;
+(B1) - Cedência de passagem na intersecção com a Estrada [morada];
 
-(B2) - Sinal de STOP na intersecção com a com a Estrada Nacional 17.
+(B2) - Sinal de STOP na intersecção com a com a Estrada [morada].
 
-(C3o) - Trânsito proibido a veículos com reboque de dois ou mais eixos, com peso superior a 5 toneladas, de quem entra pela Estrada Nacional 17.
+(C3o) - Trânsito proibido a veículos com reboque de dois ou mais eixos, com peso superior a 5 toneladas, de quem entra pela Estrada [morada].
 
 2.23 - Loteamento São Francisco:
 
@@ -3891,7 +3893,7 @@ Outra sinalização:
 
 (B2) - Sinal de STOP para quem vai para a Avenida da Carreira.
 
-(C3o) - Trânsito proibido a veículos com reboque de dois ou mais eixos, com peso superior a 5 toneladas, de quem entra pela Estrada Nacional 17.
+(C3o) - Trânsito proibido a veículos com reboque de dois ou mais eixos, com peso superior a 5 toneladas, de quem entra pela Estrada [morada].
 
 2.24 - Rua Quinta dos Cedros:
 
@@ -3907,7 +3909,7 @@ Outra sinalização:
 
 (B2) - Sinal de STOP para quem vai para a Avenida Casas de Soeiro.
 
-2.25 - Estrada Nacional 17:
+2.25 - Estrada [morada]:
 
 Circulação:
 
@@ -4107,7 +4109,7 @@ A25 - direita;
 
 Aveiro - direita;
 
-Vilar Formoso - direita.
+[nome] - direita.
 
 J2:
 

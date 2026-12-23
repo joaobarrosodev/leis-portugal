@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Torna-se público que, por despacho da Presidente do Instituto Superior de Engen
 
 | Graduação | Nome Candidato/a | Classificação Final |
 | --- | --- | --- |
-| 1.º | Tayenne Dias de Lima | 58 |
-| 2.º | Solange Maria Fortuna Lucas | 28 |
+| 1.º | [nome] | 58 |
+| 2.º | [nome] | 28 |
 
-11 de março de 2025. - A Responsável da Divisão de Recursos Humanos, Joana Miranda.
+11 de março de 2025. - A Responsável da Divisão de Recursos Humanos, [nome].
 
 318803935

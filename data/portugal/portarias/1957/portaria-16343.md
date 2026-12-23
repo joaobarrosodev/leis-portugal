@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16343-1957-278919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16343-1957-278919
+  content_url: https://files.diariodarepublica.pt/1s/1957/07/15600/07090709.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:23:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f2fb20707a2b616969910e2c076f68f6bedb36042b79eccd40aeeeef981edea9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:23:42Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16343
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/07/15600/07090709.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/07/15600/07090709.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos dos artigos 11.º, alinea À), 13.º e 16.º do Decreto n.º 35 770, de 29 de Julho de 1946, conjugados com o artigo 5.º do Decreto n.º 40 712, de 1 de Agosto de 1956, que o Governo da província de “Pimor:
+
+1.º Abra um crédito especial de 2:310.530$38, tomando “como contrapartida os saldos das contas de exercícios findos, destinado a satisfuzer os encargos com a continuação da construção do pavilhão central do edifício das repartições públicas.
+
+2.º Abra um crédito especial de 3:716.425$11, tomando como contrapartida disponibilidades do subsídio reembolsável autorizado pelo Decreto-Lei n.º 40 379, de 15 de Novembro de 1955, destinado a reforçar, com as quantias que se indicam, as seguintes verbas da tabela de despesa extraordinária do orçamento geral em vigor:
+
+CAPÍTULO 12.º
+
+Artigo 249.º «Plano de Fomento — Prograna de execução da
+
+1º fase, 1957 (Leis n.ºº 2058 e 2077, respectivamente de 29 de Dezembro de 1952 e 27 de Maio de 1955»:
+
+N.º 1) «Aproveitamento de recursos e povoamento»:
+
+Alínea a) «Reconstrução na cidade de Dili» 1:276.3460487 Alinea 6) «Reconstrução no interior». .. 727.156$00 Alínea ec) «Fomento agro-pecuário» 1:585.223$12 N.º 2) «Comunicações e transportes» :
+
+Alinea b) «Estradas e pontes». . .... 127.699$12
+
+3:716.425$11 Ministério do Ultramar, 11 de Julho de 1957. — Pelo Ministro do Ultramar, Curlos Aus Abecasis, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de Timor. —
+
+Carlos Abecasis.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24218
 title: Autorização da CNPD n.º 3124/2010
 short_title: null
-summary: PATRÍCIA ESPINHEIRA SÁ MACIEL — Estudo Clínico...
+summary: '[nome] — Estudo Clínico...'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PATRÍCIA ESPINHEIRA SÁ MACIEL'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 2133/2010
 AUTORIZAÇÃO N.° 3124 12010
-Patrícia Espinheira Sá Maciel notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo clínico e genético em crianças com atraso mental para identificar correlações entre genótipos e fenótipos, bem como validar a utilidade de um painel de genes e da metodologia aCGH para diagnóstico genético em contexto clínico ('Estudo genético do Atraso Mental").
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo clínico e genético em crianças com atraso mental para identificar correlações entre genótipos e fenótipos, bem como validar a utilidade de um painel de genes e da metodologia aCGH para diagnóstico genético em contexto clínico ('Estudo genético do Atraso Mental").
 Serão incluídas no estudo crianças com atraso mental sem diagnóstico etiológico conhecido que frequentem a consulta de Neuropediatria no Hospital Geral de Santo António, a consulta de Genética Médica no Centro de Genética Médica (INSA) ou a consulta de Desenvolvimento do Hospital Pediátrico de Coimbra. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 O estudo implica a recolha de uma amostra de sangue ou de saliva das crianças e dos pais, se estes também consentirem, que será analisada no Instituto de Ciências da Vida e da Saúde da
 Universidade do Minho, assim como uma avaliação cognitiva por uma psicóloga.
@@ -104,7 +104,7 @@ Salienta-se, que havendo absoluta necessidade de se usarem amostras identificada
 Quanto à recolha de consentimento para utilização do material biológico em futuros estudos, nada obsta a que seja recolhido consentimento para que o titular autorize futuros contactos para esse fim. Esta possibilidade não prejudica a obrigação de notificação à CNPD de eventuais futuros estudos e a obtenção de consentimento expresso do titular para tais tratamentos.
 Assim, nos termos do artigo 28°, n.º1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clinicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Patrícia Espinheira Sá Maciel
+Responsável pelo tratamento: [nome]
 Finalidade: estudo clínico e genético em crianças com atraso mental para identificar correlações entre genótipos e fenótipos, bem como validar a utilidade de um painel de genes e da metodologia aCGH para diagnóstico genético em contexto clínico ("Estudo genético do
 Atraso Mental").
 Categoria de Dados pessoais tratados: código do doente, análise genética médica, análise neuropediátrica, análise psicológica, análise de genética molecular.

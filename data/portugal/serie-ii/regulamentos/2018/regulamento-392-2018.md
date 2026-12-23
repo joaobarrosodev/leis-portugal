@@ -41,7 +41,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:911688722:por#art-56'
     detail: c) O [Regulamento n.º 392/2018], de 28 de junho.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ A Assembleia Geral da Ordem dos Enfermeiros, reunida em sessão extraordinária 
 
 1 - O presente Regulamento define o regime aplicável à inscrição, à atribuição dos títulos de enfermeiro e de enfermeiro especialista e à emissão de cédula profissional pela Ordem dos Enfermeiros, doravante Ordem.
 
-2 - Os procedimentos de inscrição, de atribuição dos títulos de enfermeiro e de enfermeiro especialista e de emissão de cédula profissional regem-se pelo Estatuto da Ordem dos Enfermeiros, aprovado pelo [Decreto-Lei n.º 104/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-1998-175784), de 21 de abril, com as alterações introduzidas pela [Lei n.º 111/2009](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), de 16 de setembro e pela [Lei n.º 156/2015](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), de 16 de setembro, pelo presente Regulamento e demais legislação aplicável.
+2 - Os procedimentos de inscrição, de atribuição dos títulos de enfermeiro e de enfermeiro especialista e de emissão de cédula profissional regem-se pelo Estatuto da Ordem dos Enfermeiros, aprovado pelo [Decreto-Lei n.º [número]](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-1998-175784), de 21 de abril, com as alterações introduzidas pela [Lei n.º 111/2009](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), de 16 de setembro e pela [Lei n.º 156/2015](https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896), de 16 de setembro, pelo presente Regulamento e demais legislação aplicável.
 
 ###### Artigo 2.º — Membros
 

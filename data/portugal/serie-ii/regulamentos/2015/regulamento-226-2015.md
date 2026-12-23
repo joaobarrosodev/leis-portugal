@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -243,7 +245,7 @@ e) A revogação por mútuo acordo.
 
 ###### Artigo 14.º — Casos omissos
 
-Os casos omissos neste regulamento são resolvidos nos termos dos princípios e normas constantes na legislação nacional ou comunitária aplicável, bem como de outros regulamentos do ISA e da Universidade de Lisboa.
+Os casos omissos neste regulamento são resolvidos nos termos dos princípios e normas constantes na legislação nacional ou comunitária aplicável, bem como de outros regulamentos do [nome].
 
 ###### Artigo 15.º — Entrada em vigor e produção de efeitos
 

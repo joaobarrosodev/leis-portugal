@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,8 +104,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:175816929:por
-  label: Alterados os anexos i, ii, iii e iv pelo(a) Despacho n.º 12123-M/2021 - Diário da República n.º 239/2021, 2º Suplemento,
-    Série II de 2021-12-13
+  label: Alterados os anexos i, ii, iii e iv pelo(a) Despacho n.º 12123-M/[número] - Diário da República n.º 239/2021, 2º
+    Suplemento, Série II de 2021-12-13
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/12123-m-2021-175816929
   date: '2021-12-13'
 - type: cites

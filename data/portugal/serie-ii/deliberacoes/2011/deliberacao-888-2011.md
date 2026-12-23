@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,41 +97,13 @@ validation:
 
 # Deliberação n.º 888/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 28 de Fevereiro de 2011, nos termos e ao abrigo dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela Lei n.º 64-a/2008, de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, Fernando do Nascimento Rodrigues Calado, no cargo de Director de Centro do Centro de Formação Profissional de Bragança da Delegação Regional do Norte, cargo de direcção intermédia de 1.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 28 de Fevereiro de 2011, nos termos e ao abrigo dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela Lei n.º 64-a/2008, de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, [nome], no cargo de Director de Centro do Centro de Formação Profissional de Bragança da Delegação Regional do Norte, cargo de direcção intermédia de 1.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, o licenciado ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota Curricular
 
-Fernando do Nascimento Rodrigues Calado, nascido a 18 de Abril de 1951.
-
-Licenciado em Filosofia, pela Faculdade de Letras da Universidade do Porto.
-
-Concluiu o Plano Curricular do Doutoramento em Sociologia, pela Faculdade de Sociologia da Universidade de Valladolid.
-
-Em 1977, exerceu funções como Professor convidado na Escola do Magistério Primário de Bragança.
-
-No período compreendido entre 1978 e 1981, exerceu funções como Professor Provisório nas Escolas Preparatórias de Macedo de Cavaleiros, Penedono, Valpaços, Bragança e Escola Secundária da Sé de Bragança.
-
-Em 1982, exerceu funções de Animador Cultural no Fundo de Apoio aos Organismos Juvenis (FAOJ).
-
-No período compreendido entre 1983 e 1985, fez o Estágio Pedagógico para Professor de Filosofia na Escola Secundária da Sé em Bragança.
-
-Desde 1985, É Professor de Filosofia de Nomeação Definitiva na Escola Secundária Abade de Baçal em Bragança.
-
-No período compreendido entre 1996 e 1999, exerceu o Cargo de Delegado dos Assuntos Consulares do Distrito de Bragança.
-
-No período compreendido entre 2000 e 2002, exerceu o Cargo de Coordenador do Centro da Área Educativa do Distrito de Bragança.
-
-Foi Professor do Ensino Superior na Escola Superior de Enfermagem de Bragança e no Instituto Piaget de Macedo de Cavaleiros
-
-No período compreendido entre 2005 e 2009, exerceu o cargo de Director de Centro do Centro de Formação Profissional de Bragança.
-
-No período compreendido entre 29 de Dezembro de 2009 e 26 de Fevereiro de 2010, exerceu em regime de substituição, o cargo de Director de Centro do Centro de Formação Profissional de Bragança.
-
-No período compreendido entre 27 de Fevereiro de 2010 e até à presente data, exerceu em regime de substituição, o cargo de Director de Centro do Centro de Formação Profissional de Bragança.
-
-Tem quatro livros e vários trabalhos científicos publicados.
+[…]
 
 2011-03-25. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,6 +124,6 @@ Serão aplicadas reduções em todas as taxas e licenças desta subsecção, da 
 
 Para constar se lavrou o presente edital e outros de igual teor que vão ser afixados nos lugares de estilo.
 
-E eu, Maria de Lourdes da Silva Amieiro Miranda Coelho, chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 16 de Novembro de 2000. - O Vice-Presidente da Câmara, Fernando Jorge dos Santos Ferreira Torres.

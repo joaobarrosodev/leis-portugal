@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3591408:por
 title: Declaração n.º 99/2010
 short_title: null
-summary: Concessão da medalha prateada de dador benévolo de sangue ao cabo de cavalaria n.º 1830605, Francisco José Araújo
-  Lança, da Unidade de Segurança e Honras de Estado, desta Guarda
+summary: Concessão da medalha prateada de dador benévolo de sangue ao cabo de cavalaria n.º [número], [nome], da Unidade de
+  Segurança e Honras de Estado, desta Guarda
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por despacho do Ministro da Administração Interna de 22 de Fevereiro de 2010:
 
-Francisco José Araújo Correia Lança, cabo de cavalaria n.º 1830605, da Unidade de Segurança e Honras de Estado da Guarda Nacional Republicana, foi autorizado a aceitar e usar a medalha prateada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], cabo de cavalaria n.º [número], da Unidade de Segurança e Honras de Estado da Guarda Nacional Republicana, foi autorizado a aceitar e usar a medalha prateada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 7 de Abril de 2010. - O Director de Justiça e Disciplina, em substituição, José Fernando Magalhães Gaspar, tenente-coronel de infantaria.
 

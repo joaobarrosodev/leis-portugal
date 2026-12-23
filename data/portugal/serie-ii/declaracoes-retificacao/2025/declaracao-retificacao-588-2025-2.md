@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,69 +88,69 @@ Por ter saído com inexatidão o Despacho n.º 6488/2025, de 30 de maio, publica
 
 «[...] Da classe de Técnicos Superiores Navais:
 
-9103313 Joana Correia Vicente Firmo (no quadro)
+[número] [nome] (no quadro)
 
-9104613 Rui Jorge Ramos Ferreira (no quadro)
+[número] [nome] (no quadro)
 
-9103113 Joana Filipa Palmeira Rodrigues (no quadro)
+[número] [nome] (no quadro)
 
-9100813 Neuza Cátia Filipe Perpétuo (no quadro)
+[número] [nome] (no quadro)
 
-9816304 Paulo Nuno Marçal Guedes (no quadro)
+[número] [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 12 de março de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, resultantes, em 13 de agosto de 2023, da promoção ao posto imediato da 9102205 Primeiro-tenente da classe de Técnico Superior Naval Olívia Maria César de Sousa Cafum Boieiro e em 1 de janeiro de 2024, da atualização dos quadros especiais, conforme despacho do Almirante Chefe do Estado-Maior da Armada, n.º 20/24 de 25 de março. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9101009 Primeiro-tenente da classe de Técnico Superior Naval Ana Filipa Pinho Gomes.
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 12 de março de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, resultantes, em 13 de agosto de 2023, da promoção ao posto imediato da [número] Primeiro-tenente da classe de Técnico Superior Naval [nome] e em 1 de janeiro de 2024, da atualização dos quadros especiais, conforme despacho do Almirante Chefe do Estado-Maior da Armada, n.º 20/24 de 25 de março. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] Primeiro-tenente da classe de Técnico Superior Naval [nome].
 
 Da classe do Serviço Técnico:
 
-9104913 João Miguel Correia Amaral Pedro (no quadro)
+[número] [nome] (no quadro)
 
-9105110 Duarte José Oliveira Santos (no quadro)
+[número] [nome] (no quadro)
 
-9104113 Tiago Filipe Cardoso Pereira (no quadro)
+[número] [nome] (no quadro)
 
-9336705 Dália Carina Gonçalves Carvalho Ribeiro (no quadro)
+[número] [nome] (no quadro)
 
-9105213 Luís Miguel Gaspar Merca (no quadro)
+[número] [nome] (no quadro)
 
-9600510 Ricardo Duarte Arsénio da Fonseca (no quadro)
+[número] [nome] (no quadro)
 
-9100815 Ricardo Silva Ferreira (no quadro)
+[número] [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 12 de março de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas em 1 de janeiro de 2024, resultantes da promoção ao posto imediato da 9101706 Primeiro-tenente da classe do Serviço Técnico Sónia Alexandra Pereira Godinho, do 104097 Primeiro-tenente da classe do Serviço Técnico Bruno Ricardo Marques Guerreiro, do 9331696 Primeiro-tenente da classe do Serviço Técnico Nuno Miguel dos Santos Caeiro e do 405187 Primeiro-tenente da classe do Serviço Técnico João Paulo Lopes Diz e da atualização dos quadros especiais, conforme despacho do Almirante Chefe do Estado-Maior da Armada, n.º 20/24 de 25 de março. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9314906 Primeiro-tenente da classe do Serviço Técnico Ana Filipa Lopes Rodrigues Amaral. [...]»
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 12 de março de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas em 1 de janeiro de 2024, resultantes da promoção ao posto imediato da [número] Primeiro-tenente da classe do Serviço Técnico [nome], do [número] Primeiro-tenente da classe do Serviço Técnico [nome], do [número] Primeiro-tenente da classe do Serviço Técnico [nome] e do [número] Primeiro-tenente da classe do Serviço Técnico [nome] e da atualização dos quadros especiais, conforme despacho do Almirante Chefe do Estado-Maior da Armada, n.º 20/24 de 25 de março. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] Primeiro-tenente da classe do Serviço Técnico [nome]. [...]»
 
 deve ler-se:
 
 «[...] Da classe de Técnicos Superiores Navais:
 
-9103313 Joana Correia Vicente Firmo (no quadro)
+[número] [nome] (no quadro)
 
-9104613 Rui Jorge Ramos Ferreira (no quadro)
+[número] [nome] (no quadro)
 
-9103113 Joana Filipa Palmeira Rodrigues (no quadro)
+[número] [nome] (no quadro)
 
-9100813 Neuza Cátia Filipe Perpétuo (no quadro)
+[número] [nome] (no quadro)
 
-9816304 Paulo Nuno Marçal Guedes (no quadro)
+[número] [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 12 de março de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, resultantes, em 13 de agosto de 2023, da promoção ao posto imediato da 9102205 Primeiro-tenente da classe de Técnicos Superiores Navais Olívia Maria César de Sousa Cafum Boieiro, em 16 de fevereiro de 2024, da passagem à situação de adido ao quadro da 9105207 Primeiro-tenente da classe de Técnicos Superiores Navais Sónia Alexandra Rosa Lage e em 5 de abril de 2024, da promoção ao posto imediato da 9103004 Primeiro-tenente da classe de Técnicos Superiores Navais Ivone Cristina Coelho Carapeta, da 9100104 Primeiro-tenente da classe de Técnicos Superiores Navais Filipa Cassiano Marques Pereira e da 9100705 Primeiro-tenente da classe de Técnicos Superiores Navais Marlene Rodrigues Domingues. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9101009 Primeiro-tenente da classe de Técnicos Superiores Navais Ana Filipa Pinho Gomes.
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 12 de março de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, resultantes, em 13 de agosto de 2023, da promoção ao posto imediato da [número] Primeiro-tenente da classe de Técnicos Superiores Navais [nome], em 16 de fevereiro de 2024, da passagem à situação de adido ao quadro da [número] Primeiro-tenente da classe de Técnicos Superiores Navais [nome] e em 5 de abril de 2024, da promoção ao posto imediato da [número] Primeiro-tenente da classe de Técnicos Superiores Navais [nome], da [número] Primeiro-tenente da classe de Técnicos Superiores Navais [nome] e da [número] Primeiro-tenente da classe de Técnicos Superiores Navais [nome]. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] Primeiro-tenente da classe de Técnicos Superiores Navais [nome].
 
 Da classe do Serviço Técnico:
 
-9104913 João Miguel Correia Amaral Pedro (no quadro)
+[número] [nome] (no quadro)
 
-9105110 Duarte José Oliveira Santos (no quadro)
+[número] [nome] (no quadro)
 
-9104113 Tiago Filipe Cardoso Pereira (no quadro)
+[número] [nome] (no quadro)
 
-9336705 Dália Carina Gonçalves Carvalho Ribeiro (no quadro)
+[número] [nome] (no quadro)
 
-9105213 Luís Miguel Gaspar Merca (no quadro)
+[número] [nome] (no quadro)
 
-9600510 Ricardo Duarte Arsénio da Fonseca (no quadro)
+[número] [nome] (no quadro)
 
-9100815 Ricardo Silva Ferreira (no quadro)
+[número] [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 12 de março de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, resultantes da promoção ao posto imediato, em 1 de outubro de 2023, do 9327595 Primeiro-tenente da classe do Serviço Técnico Sandro Cristiano Pereira Ventura, do 356992 Primeiro-tenente da classe do Serviço Técnico Marco Alexandre da Costa de Sousa, do 9310993 Primeiro-tenente da classe do Serviço Técnico Gonçalo Nunes Rodrigues de Vilas Boas Potes, da 9320893 Primeiro-tenente da classe do Serviço Técnico Carla Sofia Martins Antunes, em 1 de janeiro de 2024, do 6302591 Primeiro-tenente da classe do Serviço Técnico Fernando Jorge Coelho Barroso, da 9101706 Primeiro-tenente da classe do Serviço Técnico Sónia Alexandra Pereira Godinho e do 104097 Primeiro-tenente da classe do Serviço Técnico Bruno Ricardo Marques Guerreiro. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9314906 Primeiro-tenente da classe do Serviço Técnico Ana Filipa Lopes Rodrigues Amaral. [...]»
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 12 de março de 2025, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas, resultantes da promoção ao posto imediato, em 1 de outubro de 2023, do [número] Primeiro-tenente da classe do Serviço Técnico [nome], do [número] Primeiro-tenente da classe do Serviço Técnico [nome], do [número] Primeiro-tenente da classe do Serviço Técnico [nome], da [número] Primeiro-tenente da classe do Serviço Técnico [nome], em 1 de janeiro de 2024, do [número] Primeiro-tenente da classe do Serviço Técnico [nome], da [número] Primeiro-tenente da classe do Serviço Técnico [nome] e do [número] Primeiro-tenente da classe do Serviço Técnico [nome]. Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] Primeiro-tenente da classe do Serviço Técnico [nome]. [...]»
 
 16 de junho de 2025. - O Almirante Chefe do Estado-Maior da Armada, Jorge Nobre de Sousa, Almirante.
 

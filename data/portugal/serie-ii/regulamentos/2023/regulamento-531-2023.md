@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -449,7 +451,7 @@ Com a entrada em vigor do presente regulamento, são revogadas todas as normas p
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/05/093000000/0053800564.pdf)
 
-## ANEXO A — Feira das Festas do Senhor Jesus dos Navegantes de Paço de Arcos
+## ANEXO A — Feira das Festas do Senhor [nome] de Paço de Arcos
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/05/093000000/0053800564.pdf)
 
@@ -717,7 +719,7 @@ Taxas a aplicar:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/05/093000000/0053800564.pdf)
 
-5 - Feiras das Festas do Senhor Jesus dos Navegantes de Paço de Arcos e Festas de N.ª Senhora das Dores de Laveiras, de Caxias
+5 - Feiras das Festas do Senhor [nome] de N.ª Senhora das Dores de Laveiras, de Caxias
 
 Elaboração do Processo
 
@@ -737,7 +739,7 @@ Taxa a aplicar: 14,25 (euro)
 
 Taxas a aplicar para ocupação dos espaços de Feira:
 
-5.1 - Feira das Festas de Paço de Arcos - anexo A
+5.1 - Feira das Festas de [nome] - anexo A
 
 5.2 - Feira das Festas de Laveiras - Caxias - anexo B
 

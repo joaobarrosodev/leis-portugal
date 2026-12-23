@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42547-1959-429995
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42547-1959-429995
+  content_url: https://files.diariodarepublica.pt/1s/1959/10/22600/12011201.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:43:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1425684345023417550e38af6567cd4d0f7f23a2a3cb5c9cb4b00bf1fe6e0c81
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:43:06Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42547
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/22600/12011201.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/22600/12011201.pdf)
+
+Considerando o que foi informado pelo Ministério da Economia; :
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo de-creta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Fica o Ministro das Finanças autorizado a isentar de direitos 40 000 t de sulfato de amónio a : importar do estrangeiro, das quais 385 000 t pela Companhia União Fabril, S. A. R. L., e 5000 t pela Sapec — Société Anonyme de Produits et Engrais Chimiques du Portugal, em contrapartida da exportação de igual quantidade de sulfato de amónio nacional — 20 000 t e 15 000 t, respectivamente para o estrangeiro e províncias ultramarinas, pela primeira das citadas firmas e, pela segunda, as 5000 t, indistintamente com um ou outro destino.
+
+Art. 2.º Será isento de direitos de exportação o sulfato de amónio macional a que se refere o artigo anterior. :
+
+Art. 3.º Os despachos de importação do sulfato de amónio estrangeiro, bem como os de exportação de igual produto nacional, serão liquidados com isenção de direitos à medida que se verificar que foi efectuada a exportação a que alude o artigo 1.º
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 1 de Outubro de 1959. — AMÉRICO Deus RopriIGUES THOMAZ — António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa— Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo.

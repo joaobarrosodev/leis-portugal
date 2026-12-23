@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +108,9 @@ O pagamento do alojamento nestas circunstâncias é antecipado, sendo utilizada 
 
 O Setor de Alojamento dos SASUTAD enquadra os seguintes alojamentos:
 
-a) Residência universitária de Codessais, na Rua Diogo Dias Ferreira, 5000-559 Vila Real;
+a) Residência universitária de Codessais, na Rua [morada]-559 Vila Real;
 
-b) Parque residencial Além Rio, blocos A, B, C e D, na Rua Ator Ruy de Carvalho, 5000-542 Vila Real. O bloco A tem algumas normas próprias, anexas ao presente regulamento. O alojamento no bloco A é onerado com uma sobretaxa e a seleção obedece a regras próprias.
+b) Parque residencial Além Rio, blocos A, B, C e D, na Rua [morada]-542 Vila Real. O bloco A tem algumas normas próprias, anexas ao presente regulamento. O alojamento no bloco A é onerado com uma sobretaxa e a seleção obedece a regras próprias.
 
 ### Capítulo 1 — Disposições Gerais
 

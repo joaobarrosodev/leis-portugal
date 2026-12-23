@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ e) Precauções especiais de conservação;
 
 f) Comprovativo do pagamento da taxa devida.
 
-2 - A composição quantitativa referida na alínea c) do número anterior deverá ser apresentada de acordo com as recomendações da Organização Mundial de Saúde (OMS), Global Initiative for Asthma (GINA) ou Allergic Rhinitis and its Impact on Asthma (ARIA).
+2 - A composição quantitativa referida na alínea c) do número anterior deverá ser apresentada de acordo com as recomendações da Organização Mundial de Saúde (OMS), Global Initiative for Asthma (GINA) ou [nome] and its Impact on Asthma (ARIA).
 
 3 - O requerimento é acompanhado dos elementos e documentos, constantes do anexo I ao presente regulamento, do qual faz parte integrante, em formato CTD e redigidos em língua portuguesa ou inglesa.
 

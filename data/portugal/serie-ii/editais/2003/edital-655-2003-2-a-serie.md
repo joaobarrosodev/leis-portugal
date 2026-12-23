@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Edital n.º 655/2003 (2.ª série)
 
-Edital n.º 655/2003 (2.ª série). - Por despacho do presidente da Escola de Engenharia da Universidade do Minho de 14 de Abril de 2003, proferido por delegação de competência conferida pelo despacho RT-51/98, de 20 de Julho, publicado no Diário da República, 2.ª série, n.º 188, de 17 de Agosto de 1998, são designados, nos termos do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, para fazerem parte do júri para apreciação do pedido de equivalência ao grau de mestre, requerido pela licenciada Ana Paula de Almeida Areias, os seguintes professores:
+Edital n.º 655/2003 (2.ª série). - Por despacho do presidente da Escola de Engenharia da Universidade do Minho de 14 de Abril de 2003, proferido por delegação de competência conferida pelo despacho RT-51/98, de 20 de Julho, publicado no Diário da República, 2.ª série, n.º 188, de 17 de Agosto de 1998, são designados, nos termos do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, para fazerem parte do júri para apreciação do pedido de equivalência ao grau de mestre, requerido pela licenciada [nome], os seguintes professores:
 
-Presidente - Doutor António Gomes Correia, professor catedrático do Departamento de Engenharia Civil da Escola de Engenharia da Universidade do Minho.
+Presidente - Doutor [nome], professor catedrático do Departamento de Engenharia Civil da Escola de Engenharia da Universidade do Minho.
 
 Vogais:
 
-Doutor Jorge Nuno Veiga de Almeida e Sousa, professor auxiliar do Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor auxiliar do Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Francisco Ferreira Martins, professor associado do Departamento de Engenharia Civil da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor associado do Departamento de Engenharia Civil da Escola de Engenharia da Universidade do Minho.
 
 14 de Abril de 2003. - O Presidente, António Sérgio Pouzada.

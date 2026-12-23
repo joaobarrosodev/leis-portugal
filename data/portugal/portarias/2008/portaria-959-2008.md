@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:453557:por
 title: Portaria n.º 959/2008
 short_title: null
-summary: Concessiona, pelo período de seis anos, à CAÇALEGRE de António Simão Garção de Jesus, a zona de caça turística da
-  Herdade da Misericórdia, englobando vários prédios rústicos sitos nas freguesias de Urra, São Lourenço e Fortios, município
-  de Portalegre (processo n.º 4825-DGRF)
+summary: Concessiona, pelo período de seis anos, à [nome], a zona de caça turística da Herdade da Misericórdia, englobando
+  vários prédios rústicos sitos nas freguesias de Urra, São Lourenço e Fortios, município de Portalegre (processo n.º 4825-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -123,7 +122,7 @@ Ouvido o Conselho Cinegético Municipal de Portalegre:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, à CAÇALEGRE de António Simão Garção de Jesus, com o número de identificação fiscal 107612720 e sede na Rua de Guilherme Gomes Fernandes, 39, 7300 Portalegre, a zona de caça turística da Herdade da Misericórdia (processo n.º 4825-DGRF), englobando vários prédios rústicos sitos nas freguesias de Urra, São Lourenço e Fortios, município de Portalegre, com a área de 408 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, à [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade da Misericórdia (processo n.º 4825-DGRF), englobando vários prédios rústicos sitos nas freguesias de Urra, São Lourenço e Fortios, município de Portalegre, com a área de 408 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

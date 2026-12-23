@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,57 +88,57 @@ validation:
 
 # Portaria n.º 2194/2001 (2.ª série)
 
-Portaria n.º 2194/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do corpo de alunos da Escola Naval e promover ao posto de guarda-marinha das classes de marinha, engenheiros navais, administração naval e fuzileiros, a contar de 1 de Outubro de 2001, os aspirantes do curso CALM Pereira da Silva 1996-2001, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 2194/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do corpo de alunos da Escola Naval e promover ao posto de guarda-marinha das classes de marinha, engenheiros navais, administração naval e fuzileiros, a contar de 1 de Outubro de 2001, os aspirantes do curso CALM [nome] 1996-2001, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
 Marinha:
 
-20396, Pedro Miguel Vitoriano Saldanha Junceiro.
+[número], [nome].
 
-20996, David Esteves Maroco de Freitas Moura.
+[número], [nome].
 
-21096, José Eduardo Sousa Luís.
+[número], [nome].
 
-23995, Gustavo Pedro Osório das Neves Cabrita.
+[número], [nome].
 
-23795, André Bruno Cardoso de Morais.
+[número], [nome].
 
-23895, Luís Miguel Zorreta Padilha Rosado.
+[número], [nome].
 
-20496, Pedro Luís Fernandes da Palma.
+[número], [nome].
 
 Engenheiros navais:
 
-20796, António Gonçalo do Vale Batista (ENAEL).
+[número], [nome] (ENAEL).
 
-21396, Ricardo André Santana Gonçalves (ENAEL).
+[número], [nome] (ENAEL).
 
-23196, Jorge Miguel Marcelino Ruivo (ENMEC).
+[número], [nome] (ENMEC).
 
-24195, Vítor Luís Estevinho Maltez (ENMEC).
+[número], [nome] (ENMEC).
 
-21595, Ricardo Filipe dos Santos Martins (ENMEC).
+[número], [nome] (ENMEC).
 
 Administração naval:
 
-21596, João Miguel Pereira Monteiro.
+[número], [nome].
 
-22596, Paula Sofia Ovelha da Costa Teles.
+[número], [nome].
 
-21496, Sónia Cristina Almeida Dias.
+[número], [nome].
 
-23295, Cláudio Filipe Bonjour Mendes.
+[número], [nome].
 
-22496, Luís Filipe Teixeira Alves Teixeira.
+[número], [nome].
 
 Fuzileiros:
 
-6801692, Ernesto António de Jesus Alves.
+[número], [nome].
 
-23395, Mário Jorge Simões Ferreira Vilaça.
+[número], [nome].
 
-22196, Filipe da Rocha Rei.
+[número], [nome].
 
-Estes oficiais, uma vez promovidos, serão colocados na escala de antiguidade do seu posto e classe pela ordem como vão indicados, deixando de estar abrangido pelo n.º 2 do artigo 241.º do Regulamento da Escola Naval o militar 6801692, Ernesto António de Jesus Alves.
+Estes oficiais, uma vez promovidos, serão colocados na escala de antiguidade do seu posto e classe pela ordem como vão indicados, deixando de estar abrangido pelo n.º 2 do artigo 241.º do Regulamento da Escola Naval o militar [número], [nome].
 
 Os vencimentos do novo posto são devidos a partir de 1 de Outubro de 2001, nos termos do n.º 2 do artigo 70.º do Estatuto dos Militares das Forças Armadas.
 

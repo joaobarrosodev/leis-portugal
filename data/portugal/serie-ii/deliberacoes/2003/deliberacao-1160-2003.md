@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,10 +104,10 @@ Deliberação n.º 1160/2003. - Por deliberação do conselho de administração
 
 De 16 de Julho de 2003:
 
-Lucinda Maria Pereira Ventura de Oliveira, assistente de medicina interna do Hospital José Joaquim Fernandes, Beja - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de assistente de medicina interna, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais), ficando exonerada do lugar anterior a partir da data de aceitação do novo lugar.
+[nome], assistente de medicina interna do Hospital José [nome], Beja - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de assistente de medicina interna, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais), ficando exonerada do lugar anterior a partir da data de aceitação do novo lugar.
 
 De 18 de Julho de 2003:
 
-Ana Teresinha Duarte Rodrigues, Júlio Manuel Martins Pires, Maria Cristina Fagundes de Menezes, Maria Gorete Freitas Rocha Tralhão e António Manuel Leitão Gramaço - nomeados definitivamente, precedendo concurso interno de acesso limitado, na categoria de técnico principal de radiologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
+[nome], [nome], [nome], [nome] - nomeados definitivamente, precedendo concurso interno de acesso limitado, na categoria de técnico principal de radiologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
 
 28 de Julho de 2003. - Pelo Conselho de Administração, Paulo Martins.

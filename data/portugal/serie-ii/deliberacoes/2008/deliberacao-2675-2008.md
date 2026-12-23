@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1538944:por
 title: Deliberação n.º 2675/2008
 short_title: null
-summary: Rescisão do contrato da assistente eventual de pedopsiquiatria Maria Filipa Dias da Silva
+summary: Rescisão do contrato da assistente eventual de pedopsiquiatria [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 9 de Setembro de 2008:
 
-Maria Filipa Dias da Silva, assistente eventual de pedopsiquiatria deste Hospital, em regime de contrato administrativo de provimento - autorizada a rescisão do respectivo contrato, a seu pedido, com efeitos a partir de 30 de Agosto de 2008.
+[nome], assistente eventual de pedopsiquiatria deste Hospital, em regime de contrato administrativo de provimento - autorizada a rescisão do respectivo contrato, a seu pedido, com efeitos a partir de 30 de Agosto de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

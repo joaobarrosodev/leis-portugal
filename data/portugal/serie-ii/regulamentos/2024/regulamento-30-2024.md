@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Regulamento n.º 30/2024
 
-Eng.º Vasco Nuno Magalhães Velho de Almeida Ferraz, Presidente da Câmara Municipal de Ponte de Lima, torna público que: nos termos e para os efeitos do disposto no artigo 136.º, n.os 1, 2 e 3, conjugado com o artigo 139.º do Código do Procedimento Administrativo, artigo 25, n.º 1, als. b), g), h), i), r) e n.º 2, al. k), artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de Setembro, na sua redação atual, conjugado com o artigo 139.º, do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, foi aprovado, pela Câmara Municipal em 14 de novembro de 2023, e pela Assembleia Municipal em 16 de dezembro de 2023, o Regulamento do Parque Desportivo e de Lazer Via Foral D. Teresa.
+Eng.º Vasco Nuno Magalhães Velho de Almeida Ferraz, Presidente da Câmara Municipal de Ponte de Lima, torna público que: nos termos e para os efeitos do disposto no artigo 136.º, n.os 1, 2 e 3, conjugado com o artigo 139.º do Código do Procedimento Administrativo, artigo 25, n.º 1, als. b), g), h), i), r) e n.º 2, al. k), artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de Setembro, na sua redação atual, conjugado com o artigo 139.º, do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, foi aprovado, pela Câmara Municipal em 14 de novembro de 2023, e pela Assembleia Municipal em 16 de dezembro de 2023, o Regulamento do Parque Desportivo e de Lazer Via Foral D. [nome].
 
 O projeto de regulamento foi objeto de consulta pública, conforme deliberado pela Câmara Municipal na sua reunião de 26 de junho de 2023, nos termos previstos no artigo 101.º do Código do Procedimento Administrativo, [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que o aprovou, através de [Edital n.º 1516/2023](https://diariodarepublica.pt/dr/detalhe/edital/1516-2023-219919985), publicado no Diário da República, 2.ª serie, Parte H, n.º 157, de 14 de agosto de 2023.
 
@@ -138,11 +140,11 @@ O presente regulamento foi elaborado ao abrigo do disposto no artigo 241.º da C
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-O presente regulamento estabelece o regime de organização, funcionamento e utilização do Parque desportivo e de lazer Via Foral D. Teresa, sito na Rua do Sobral, 4990-126 Ponte de Lima.
+O presente regulamento estabelece o regime de organização, funcionamento e utilização do Parque desportivo e de lazer Via [nome], sito na Rua [morada]-126 Ponte de Lima.
 
 ###### Artigo 3.º — Competência e Administração
 
-O parque Desportivo e de Lazer Via Foral D. Teresa é propriedade do Município de Ponte de Lima, entidade responsável pela sua gestão, administração e manutenção.
+O parque Desportivo e de Lazer Via [nome] é propriedade do Município de Ponte de Lima, entidade responsável pela sua gestão, administração e manutenção.
 
 ###### Artigo 4.º — Modalidades Desportivas
 
@@ -168,7 +170,7 @@ b) Horário de inverno - 08h00 às 22h00.
 
 ###### Artigo 6.º — Encerramento
 
-1 - O Parque Desportivo e de Lazer da via Foral D. Teresa pode encerrar a todo o tempo, por razões de força maior, nomeadamente para realização de obras de manutenção, reparações, limpeza e por razões de saúde pública, mediante aviso prévio aos utilizadores.
+1 - O Parque Desportivo e de Lazer da via [nome] pode encerrar a todo o tempo, por razões de força maior, nomeadamente para realização de obras de manutenção, reparações, limpeza e por razões de saúde pública, mediante aviso prévio aos utilizadores.
 
 2 - Sempre que se justifique, particularmente para a realização de eventos de caráter excecional, poderá suspender-se a regular atividade desportiva do Parque Desportivo e de Lazer mediante aviso prévio aos utilizadores.
 
@@ -236,7 +238,7 @@ b) O período e horários de utilização das instalações.
 
 ###### Artigo 12.º — Manutenção e limpeza
 
-1 - O Município de Ponte de Lima assegura a manutenção e limpeza das instalações do Parque Desportivo e de Lazer da via Foral D. Teresa.
+1 - O Município de Ponte de Lima assegura a manutenção e limpeza das instalações do Parque Desportivo e de Lazer da via [nome].
 
 2 - Sem prejuízo do estabelecido no n.º 1, os utilizadores das instalações são responsáveis por deixar os espaços utilizados nas mesmas condições em que os encontraram no início da atividade.
 

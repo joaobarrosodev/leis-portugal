@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4762-1918-169385
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4762-1918-169385
+  content_url: https://files.diariodarepublica.pt/1s/1918/09/19000/15741574.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:13:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e6beed629373257caa3eaac67da0959dc3e108d0addd00e7d9057edb11067b7f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:13:48Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4762
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/19000/15741574.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/19000/15741574.pdf)
+
+Em virtude das disposições dos decretos n.º 3:937, 3:057, 4:395, 4:445 e 4:540, respectivamente, de 16 e 90 de Março, de 30 de Maio e de 10 e 27 de Junho do corrente ano, as despesas relativas à extinção de acridids e à compra de máquinas, instrumentos e motores agricolas deviam ser pagas pela verba inscrita no orçamento da Secretaria de Eistado das Subsistôncias e
+
+“Tránsportes para satisfação dos encargos resultantes da crise económica ;
+
+Considerando que à Secretaria de Estado das Subsistências e Transportes foi extinta pelo decreto n.º 4:630. de 14 de Julho último; , "Usando das autorizações concedidas pelas leis n.º 373, de 2 de Setembro de 1915, c 491, de 12 de Março de 1916:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, seguinte:
+
+Art. 1.º É aberto na Secretaria de Estado das Finanças, a favor da Secretaria de Estado da Agricultura, um crédito especial da quantia de 250.000$, para pagamento dos encargos respeitantes à extinção de acrídios, e bem assim para a satisfação das despesas já efectuadas e a efectuar com a compra, transporte, montagem e experiôncias de máquinas, instrumentos e motores agrícolas destinados aos estabelecimentos 6 serviços dependentes da última das referidas Secretarias de Estado.
+
+Art. 2.º A importância designada no artigo 1.º é inscrita no orçamento da Secretaria de Estado da Agricultura para o corrente ano económico pela forma seguinte :
+
+“Despesa extraordinária
+
+CAPÍTULO XII
+
+Extinção de acrídios
+
+Artigo 13.º
+
+Despesas de pessoal e outras relativas à extinção de acrídios. . ...cccllccc ca 6.000 5
+
+Máquinas agricolas artigo 34.º
+
+Despesas efectuadas e a efeétuar com à aquisição, mon tagem e experiências de máquinas, instrumentos e motores agricolas . .....cccclcc. OW
+
+Total... cc... 250.000$ Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a, execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumy'rir € guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições u façam publicar. Paços do Govêrno da República, 30 de Agosto de 1918. — Spóxio Pais — João Tamaguini de Sousa Barbosa — Alberto Osório de Castro — Amilcar de Castrô Abreu e Mota— Joaquim do Espirito Santo Lima — Joaquim Mendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira.
+
+DE SUDO AAA IA PS SOS O A ÃO AT

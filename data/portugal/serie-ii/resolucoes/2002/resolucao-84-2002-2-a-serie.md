@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, no cargo de vogal do conselho de administração do Instituto Nacional de Aviação Civil o licenciado Hernâni Machado Duarte, que para o efeito é requisitado à Inspecção-Geral de Finanças.
+1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, no cargo de vogal do conselho de administração do Instituto Nacional de Aviação Civil o licenciado [nome], que para o efeito é requisitado à Inspecção-Geral de Finanças.
 
 2 - A presente resolução produz efeitos a partir de 2 de Dezembro de 2002.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 68/2024
 
-Por ter sido publicado, com inexatidão, no Diário da República, 2.ª série, n.º 234, de 5 de dezembro de 2023, o [Aviso (extrato) n.º 23582/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/23582-2023-225214722), referente à nomeação, em comissão de serviço, da licenciada Maria Leonor Baptista e Ferro Pereira como conservadora-adjunta da Conservatória dos Registos Centrais, retifica-se que:
+Por ter sido publicado, com inexatidão, no Diário da República, 2.ª série, n.º 234, de 5 de dezembro de 2023, o [Aviso (extrato) n.º 23582/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/23582-2023-225214722), referente à nomeação, em comissão de serviço, da licenciada [nome] como conservadora-adjunta da Conservatória dos Registos Centrais, retifica-se que:
 
 Onde se lê:
 

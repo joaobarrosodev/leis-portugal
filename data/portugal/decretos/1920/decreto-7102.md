@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7102-1920-393417
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7102-1920-393417
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/22700/15581558.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:51:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eeb66cbac0ebdf2ed36c70a943fca0c4d05c30f6fbad5258c2e847e6ddce77dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:51:49Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7102
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/22700/15581558.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/22700/15581558.pdf)
+
+Tornando-se necessário, a bem do serviço, modificar as circunscrições dos Consulados de Portugal em Espanháã e seus territórios, e tendo em vista o disposto no. § 1.º do artigo 9.º do regulamento consular pórtuguês de 7 de Março de 1920: hei por bem decretar que as mesmas circunscrições sejam demarcadas pela forma seguinte:
+
+Consulado em Aiamonte: Cidade de Aiamonte e Ilha Cristina.
+
+Consulado em Badajoz: Província de Badajoz.
+
+Consulado em Barcelona: Províncias de Navarra, Huesca, Lerida, Gerona, Barcelona, Tarragona, Teruel Castillon e Baleares. ?
+
+Consulado em Bilbau : Província de Biscaia.
+
+Consulado em Caceres: A parte da provincia do mesmo nome que fica a leste de 6º e 22º do meridiano de Greenwich.
+
+Consulado em Cadiz: Províncias de Cadiz, Cordova, Granada, Alméria, Murcia, Alicante e Jaen.
+
+Consulado na Corunha: Província da Corunha.
+
+Consulado em Fernando Pó: Ilha do mesmo nome. Consulado em Huelva: Província de Huelva, excepto Aiamonte e Ilha Cristina.
+
+Consulado em Las Palmas: Ilhas de Gran Canária, Fuerteventura e Lanzarote:
+
+Consulado em Madrid: Províncias de Zamora, Scgóvia, Ávila, Guadalajara, Cuenca, Toledo, Ciudad Real, Albacete, Burgos, Madrid e Soria. j
+
+Consulado em Málaga: Província de Malaga.
+
+Consulado em Orense: Província de Orense.
+
+Consulado em Salamanca: Provincia de Salamanca. Consulado em Saragoça: Província de Saragoça.
+
+Consulado em Sevilha: Provincia de Sevilha.
+
+Consulado em Tenerife: Ilhas de Tenerife, Palma, Hierro e Gomera.
+
+Consulado em Tuy: Cidade de Tuy.
+
+Consulado em Valência: Província de Valência.
+
+Consulado em Valência de Alcântara: À parte da Província de Caceres que fica a oeste de 6º e 22! do meridiano de Greenwich.
+
+Consulado em Valladolid: Província de Valladolid. Consulado em Vigo: Províncias de Pontevedra, Lugo, Oviedo, Leon, Santander, Guipuzcoa, Alava, Palência e Logroiio.
+
+O Ministro, interino, dos Negócios Estrangeiros o faça publicar. Paços do Govêrno da República, 14 de Outubro de 1920. — AnTóxiO José DE ALMEIDA — Helder Armando dos Santos Ribeiro.
+
+MIT S IOPSLDA GHsS OS. 4a º

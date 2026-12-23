@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:104561
 title: Autorização da CNPD n.º 4681/2017
 short_title: null
-summary: 'Catharine Stephanie Falch — Estudo - Complexidade da Farmacoterapia de Idosos a Viver na Comunidade: um Estudo sobre
-  Fatores Associados e o Impacto da Intervenção Farmacêutica.'
+summary: '[nome] — Estudo - Complexidade da Farmacoterapia de Idosos a Viver na Comunidade: um Estudo sobre Fatores Associados
+  e o Impacto da Intervenção Farmacêutica.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catharine Stephanie Falch'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 4681
 /2017
 I. Pedido
-Catharine Stephanie Falch, no âmbito de Doutoramento em Ciências Farmacêuticas, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de um estudo intitulado "Complexidade da Farmacoterapia de Idosos a Viver na
+[nome], no âmbito de Doutoramento em Ciências Farmacêuticas, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de um estudo intitulado "Complexidade da Farmacoterapia de Idosos a Viver na
 Comunidade: um Estudo sobre Fatores Associados e o Impacto da Intervenção
 Farmacêutica".
 O farmacêutico comunitário, como especialista do medicamento e com um acesso privilegiado aos doentes, incluindo a população idosa, pode ter um papel fundamental na otimização dos seus tratamentos. Estes podem ser conseguidos através da revisão da medicação, com determinação do Índice de Complexidade da Farmacoterapia (ICFT), identificação de doentes com ICFT elevado, deteção de medicamentos potencialmente inapropriados (MPIs) e/ou medicamentos potencialmente omissos (MPOs), e posterior sugestão de simplificações do regime farmacoterapêutico (ex.: redução da frequência das tomas ou uso de associações de fármacos) ao médico de família, com o intuito de melhorar a adesão e a qualidade de vida.
@@ -138,7 +138,7 @@ Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 
 Processo n.° 12639/2016 | 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS reproduzidos e que fundamentam esta decisão, e ainda das condição acima referidas, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Catharine Stephanie Falch;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Complexidade da Farmacoterapia de Idosos a Viver na
 Comunidade: um Estudo sobre Fatores Associados e o Impacto da Intervenção
 Farmacêutica";

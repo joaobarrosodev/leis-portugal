@@ -5,7 +5,7 @@ title: Portaria n.º 650-A/2023
 short_title: null
 summary: Autoriza a Construção Pública, E. P. E., a assumir os encargos relativos aos contratos de empreitada de conceção-construção
   dos edifícios para habitação lotes A2, A3, A4, A5, A6, A7, A8, C1, C2, C3, C4, C5 e C6, a edificar na Ex-Estação Radionaval
-  «Comandante Nunes Ribeiro», polo recetor de Algés
+  «Comandante [nome]», polo recetor de Algés
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -33,7 +33,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:808130630:por#n-5'
     detail: 5 - É revogada a [Portaria n.º 650-A/2023], de 7 de novembro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,11 +121,11 @@ validation:
 
 # Portaria n.º 650-A/2023
 
-Considerando que a Construção Pública, E. P. E., celebrou um protocolo de colaboração com o Instituto da Habitação e da Reabilitação Urbana, I. P., com o propósito de regular os termos da cooperação institucional entre as Partes, na prossecução, desenvolvimento e concretização de projetos de habitação pública a custos acessíveis (investimento RE-C02-i05) e foi por este Instituto mandatada para promover a construção dos edifícios para habitação lotes A2, A3, A4, A5, A6, A7, A8, C1, C2, C3, C4, C5 e C6, a edificar na Ex-Estação Radionaval «Comandante Nunes Ribeiro», polo recetor de Algés, sito no Alto de Algés, em Oeiras, na Rua de Vítor Duarte Pedroso, União das Freguesias de Algés, Linda-a-Velha e Cruz Quebrada - Dafundo, mediante a celebração de contrato interadministrativo específico;
+Considerando que a Construção Pública, E. P. E., celebrou um protocolo de colaboração com o Instituto da Habitação e da Reabilitação Urbana, I. P., com o propósito de regular os termos da cooperação institucional entre as Partes, na prossecução, desenvolvimento e concretização de projetos de habitação pública a custos acessíveis (investimento RE-C02-i05) e foi por este Instituto mandatada para promover a construção dos edifícios para habitação lotes A2, A3, A4, A5, A6, A7, A8, C1, C2, C3, C4, C5 e C6, a edificar na Ex-Estação Radionaval «Comandante [nome]», polo recetor de Algés, sito no Alto de Algés, em Oeiras, na Rua de Vítor Duarte Pedroso, União das Freguesias de Algés, Linda-a-Velha e Cruz Quebrada - Dafundo, mediante a celebração de contrato interadministrativo específico;
 
 Considerando que o projeto que visa a construção dos referidos edifícios foi aprovado no âmbito do Plano de Recuperação e Resiliência, tendo sido contratualizado entre a Estrutura de Missão «Recuperar Portugal» e o Instituto da Habitação e da Reabilitação Urbana, I. P.;
 
-Considerando que a Construção Pública, E. P. E., tem necessidade de contratar a empreitada de conceção-construção dos edifícios para habitação lotes A2, A3, A4, A5, A6, A7, A8, C1, C2, C3, C4, C5 e C6, a edificar na Ex-Estação Radionaval «Comandante Nunes Ribeiro», polo recetor de Algés, sito no Alto de Algés, em Oeiras, na Rua de Vítor Duarte Pedroso, União das Freguesias de Algés, Linda-a-Velha e Cruz Quebrada - Dafundo;
+Considerando que a Construção Pública, E. P. E., tem necessidade de contratar a empreitada de conceção-construção dos edifícios para habitação lotes A2, A3, A4, A5, A6, A7, A8, C1, C2, C3, C4, C5 e C6, a edificar na Ex-Estação Radionaval «Comandante [nome]», polo recetor de Algés, sito no Alto de Algés, em Oeiras, na Rua de Vítor Duarte Pedroso, União das Freguesias de Algés, Linda-a-Velha e Cruz Quebrada - Dafundo;
 
 Considerando que a Construção Pública, E. P. E., está integrada no subsetor da administração central, assumindo a natureza de entidade pública reclassificada, por força do n.º 4 do artigo 2.º da [Lei n.º 151/2015](https://diariodarepublica.pt/dr/detalhe/lei/151-2015-70262477), de 11 de setembro (Lei de Enquadramento Orçamental), na sua redação atual;
 
@@ -131,7 +133,7 @@ Considerando que dos contratos a celebrar resultará um encargo global máximo d
 
 Nestes termos, e em conformidade com o disposto na alínea c) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, na sua redação atual, e na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, conjugado com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, manda o Governo, pela Secretária de Estado da Habitação, ao abrigo dos poderes que lhe estão delegados pela subalínea v) da alínea a) do n.º 1 e da alínea c) do n.º 2 do [Despacho n.º 7880/2023](https://diariodarepublica.pt/dr/detalhe/despacho/7880-2023-216492377), de 18 de julho, publicado no Diário da República, 2.ª série, n.º 148, de 1 de agosto de 2023, o seguinte:
 
-1 - Fica a Construção Pública, E. P. E., autorizada a assumir os encargos relativos aos contratos de empreitada de conceção-construção dos edifícios para habitação lotes A2, A3, A4, A5, A6, A7, A8, C1, C2, C3, C4, C5 e C6, a edificar na Ex-Estação Radionaval «Comandante Nunes Ribeiro», polo recetor de Algés, sito no Alto de Algés, em Oeiras, na Rua de Vítor Duarte Pedroso, União das Freguesias de Algés, Linda-a-Velha e Cruz Quebrada - Dafundo, até ao montante global máximo de 59 345 575,08 (euro) (cinquenta e nove milhões, trezentos e quarenta e cinco mil, quinhentos e setenta e cinco euros e oito cêntimos), a acrescer do IVA à taxa legal em vigor.
+1 - Fica a Construção Pública, E. P. E., autorizada a assumir os encargos relativos aos contratos de empreitada de conceção-construção dos edifícios para habitação lotes A2, A3, A4, A5, A6, A7, A8, C1, C2, C3, C4, C5 e C6, a edificar na Ex-Estação Radionaval «Comandante [nome]», polo recetor de Algés, sito no Alto de Algés, em Oeiras, na Rua de Vítor Duarte Pedroso, União das Freguesias de Algés, Linda-a-Velha e Cruz Quebrada - Dafundo, até ao montante global máximo de 59 345 575,08 (euro) (cinquenta e nove milhões, trezentos e quarenta e cinco mil, quinhentos e setenta e cinco euros e oito cêntimos), a acrescer do IVA à taxa legal em vigor.
 
 2 - Os encargos orçamentais decorrentes da execução dos contratos referidos no número anterior têm a seguinte repartição:
 

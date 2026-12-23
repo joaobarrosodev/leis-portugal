@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1956/2000 - AP. - Por deliberação do conselho de administração de 8 de Setembro de 2000:
 
-Elsa Maria Bernardo Lourenço, Clara Sofia Martins Lopes Faria e Maria Adelaide Cabeleira Antunes Santos - nomeadas definitivamente e por urgente conveniência de serviço desde 1 de Outubro de 2000, enfermeiras do nível 1, do quadro de pessoal deste Hospital. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome] - nomeadas definitivamente e por urgente conveniência de serviço desde 1 de Outubro de 2000, enfermeiras do nível 1, do quadro de pessoal deste Hospital. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 23 de Outubro de 2000. - O Presidente, José Manuel Bento Sampaio.

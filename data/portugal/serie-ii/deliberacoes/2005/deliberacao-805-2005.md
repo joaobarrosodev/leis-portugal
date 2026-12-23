@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 805/2005
 
-Deliberação n.º 805/2005. - A firma ALPHARMA APS, titular da autorização de introdução no mercado (AIM) do medicamento Tramadol Alpharma, 50 mg, comprimidos efervescentes, comprimido efervescente, 50 mg, concedida em 19 de Fevereiro de 2002, consubstanciada na autorização com os registos n.os 3858487, 3858586, 3858289 e 3858388, Quinapril Alpharma, 20 mg, comprimidos revestidos, comprimido revestido por película, 20 mg, concedida em 28 de Janeiro de 2005, e Quinapril Alpharma, 40 mg, comprimidos revestidos, comprimido revestido por película, 40 mg, concedida em 28 de Janeiro de 2005, requereu ao INFARMED a revogação dos mesmos.
+Deliberação n.º 805/2005. - A firma ALPHARMA APS, titular da autorização de introdução no mercado (AIM) do medicamento [nome], 50 mg, comprimidos efervescentes, comprimido efervescente, 50 mg, concedida em 19 de Fevereiro de 2002, consubstanciada na autorização com os registos n.os [número], [número], [número] e [número], [nome], 20 mg, comprimidos revestidos, comprimido revestido por película, 20 mg, concedida em 28 de Janeiro de 2005, e [nome], 40 mg, comprimidos revestidos, comprimido revestido por película, 40 mg, concedida em 28 de Janeiro de 2005, requereu ao INFARMED a revogação dos mesmos.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

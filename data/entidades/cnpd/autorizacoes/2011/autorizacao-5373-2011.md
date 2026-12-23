@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32045
 title: Autorização da CNPD n.º 5373/2011
 short_title: null
-summary: Joana Catarina da Cruz Mendes Branquinho — estudo observacional - no âmbito da Tese de Doutoramento
+summary: '[nome] — estudo observacional - no âmbito da Tese de Doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joana Catarina da Cruz Mendes Branquinho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 4313/2011
 AUTORIZAÇÃO N.° S373
 /2011
-Joana Catarina da Cruz Mendes Branquinho, no âmbito da sua Tese de
+[nome], no âmbito da sua Tese de
 Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a prestação de cuidados paliativos e em fim de vida nas Unidades de Neonatologia.
 Com este estudo pretende-se recolher impressões pessoais dos médicos especialistas nesta área, com vista a estabelecer orientações quanto aos cuidados paliativos nas
 Unidades de Neonatologia.
@@ -104,7 +104,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Relativamente às fotografias dos menores, foi solicitado o consentimento aos legais representantes.
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Joana Catarina da Cruz Mendes Branquinho
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a prestação de cuidados paliativos e em fim de vida nas Unidades de Neonatologia.
 Categoria de Dados pessoais tratados: E-mail, idade, sexo, n.º de anos de actividade enquanto neonatologista, hospital e distrito onde exerce funções, questões sobre as opções pessoais quanto ao planeamento de cuidados paliativos e fotografias de recém-nascidos.
 Entidades a quem podem ser comunicados: Não há.

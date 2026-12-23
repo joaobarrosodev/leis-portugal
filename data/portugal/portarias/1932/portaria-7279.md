@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7279-1932-523782
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7279-1932-523782
+  content_url: https://files.diariodarepublica.pt/1s/1932/01/02500/02280229.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:07:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b0079348d0501c91e8b66a755d55cb79ae360e5c0d854c34a99657fb466d67c2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:07:51Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7279
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/02500/02280229.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/02500/02280229.pdf)
+
+ofensa da boa ordem e disciplina do Instituto, e bem Manda o Govêrno da República Portuguesa, polo Miassim quando houver reincidência no cometimento nistro da Marinha, que a lotação da canhoneira Dio, de faltas. em estado de meio armamento, aprovada pela portaria —[D[[D""————— — mm ————————— em —— meme n.º 7:237, de 5 de Dezembro último, seja aumentada de um marinheiro torpedeiro ou cabo torpedeiro.
+
+Paços do Govêrno da República, 30 de Janeiro de
+
+1932.-- O Ministro da Marinha, Luiz António de Magalhãis Correia.
+
+EXDEOCO CEDO DOCK ALI AR ra
+
+MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS

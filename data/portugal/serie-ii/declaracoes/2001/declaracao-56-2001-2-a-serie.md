@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 56/2001 (2.ª série)
 
-Declaração n.º 56/2001 (2.ª série). - Declara-se que, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, as nomeações provisórias e por urgente conveniência de serviço dos assistentes administrativos da Direcção-Geral dos Serviços Judiciários Vera Mónica da Costa Dias, Eduardo Saraiva Lourenço e Fernando Manuel Rodrigues Mesquita e que as nomeações em comissão e por urgente conveniência de serviço dos assistentes administrativos da mesma Direcção-Geral Eunice Maria Pinto Oliveira Pereira, Ana Cristina Moreira da Silva, Rosa Branca dos Santos Teles Andrade, Maria Adelaide Silva Ferreira Cabreiro, Maria Rosa Teixeira de Magalhães Valido, Ana Maria Ribeiro Pratas, Carla Alexandra Alão de Almeida, Ana Isabel Carreto Leitão Sequeira, Helena Jesus de Almeida Pires e Ana Paula Camilo Monteiro Santinho foram convertidas em definitivas, com efeitos a partir de 24 de Janeiro de 2001.
+Declaração n.º 56/2001 (2.ª série). - Declara-se que, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, as nomeações provisórias e por urgente conveniência de serviço dos assistentes administrativos da Direcção-Geral dos Serviços Judiciários [nome], [nome] e que as nomeações em comissão e por urgente conveniência de serviço dos assistentes administrativos da mesma Direcção-Geral [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] foram convertidas em definitivas, com efeitos a partir de 24 de Janeiro de 2001.
 
 24 de Janeiro de 2001. - O Subdirector-Geral, Jorge Brandão Pires.

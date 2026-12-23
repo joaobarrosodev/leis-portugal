@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Atualização diária do acervo: DRE (1.ª Série e cinco tipos da 2.ª) e EUR-Lex (Jornal Oficial) de um
+# Atualização diária do acervo: DRE (1.ª Série e nove tipos da 2.ª) e EUR-Lex (Jornal Oficial) de um
 # intervalo de datas; acórdãos do Tribunal Constitucional e decisões da CNPD novos
 # (do ano anterior e do atual, porque o site publica com atraso); ligação
 # Portugal–UE, validação e relatórios.
@@ -76,6 +76,11 @@ run leis-portugal collect dre --from "$FROM" --to "$TO" || por_datas_ok=0
 # sitemaps do DRE, não pela lista diária da 1.ª Série. --limit trava a recolha se
 # houver um atraso grande acumulado.
 run leis-portugal collect dre --missing --types regulamento,deliberacao,acordo-coletivo-trabalho,edital,declaracao --limit 300
+# Portarias, resoluções, despachos normativos e retificações da 2.ª Série: muitos trazem nomes de
+# pessoas (louvores, nomeações, júris), por isso cortam-se os dados de particulares antes de gravar, e
+# o ato aparece sempre (services/atos_com_pessoas.py). Lê-se o sumário de cada número do Diário, porque os sitemaps
+# não listam tudo, e relê-se a última semana para apanhar o que falhou.
+run leis-portugal collect dre-serie2-diaria --from "$FROM" --to "$TO" --reread-days 7 --source-grace 7
 # O CELLAR lista atos ainda sem texto português ou sem metadados, e às vezes responde com a
 # lista incompleta ou vazia sem dar erro: de 30/11 a 21/12/2026 ficaram 28 atos para trás. Por
 # isso relê-se a lista dos 30 dias anteriores e pede-se o que falta. Um ato que falha fica em
@@ -114,4 +119,7 @@ else
 fi
 
 run leis-portugal reports
+# As contagens escritas no site, no README e no COMUNICACAO.md; sem isto o tests/test_site.py falha em todos os PR
+# quando o acervo cresce mais de 2 %.
+run leis-portugal contagens
 exit $status

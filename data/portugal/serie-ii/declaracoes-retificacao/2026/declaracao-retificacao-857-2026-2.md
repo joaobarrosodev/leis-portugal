@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 193, de 6 de outubro de 2026, retifica-se o Despacho n.º 12083/2026, pelo que, onde se lê:
 
-«C) A presente delegação produz efeitos a partir da data da respetiva publicação no Diário da República, ficando por este meio expressamente ratificados todos os atos praticados pelo secretário-adjunto, mestre Rui Nuno Almeida Dias Fernandes, que se incluam no âmbito dos poderes agora subdelegados, desde o dia 1 de Outubro de 2026, nos termos do artigo 164.º do Código do Procedimento Administrativo.»;
+«C) A presente delegação produz efeitos a partir da data da respetiva publicação no Diário da República, ficando por este meio expressamente ratificados todos os atos praticados pelo secretário-adjunto, mestre [nome], que se incluam no âmbito dos poderes agora subdelegados, desde o dia 1 de Outubro de 2026, nos termos do artigo 164.º do Código do Procedimento Administrativo.»;
 
 deve ler-se:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +91,8 @@ validation:
 
 Portaria n.º 1430/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de aspirante desde 8 de Maio de 2001, nos termos do n.º 1 do artigo 352.º do EMFAR, com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e os efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-Asp Grad S Med. Geral EXT SEN (23036792) Hugo Pinto Vilela.
+Asp Grad S Med. Geral EXT SEN ([número]) [nome].
 
-Asp Grad S Med. Geral EXT SEN (25552292) Bruno Manuel Leitão Nogueira.
+Asp Grad S Med. Geral EXT SEN ([número]) [nome].
 
-31 de Julho de 2001. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Manuel Cardoso Ferreira, COR INF CMD.
+31 de Julho de 2001. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF CMD.

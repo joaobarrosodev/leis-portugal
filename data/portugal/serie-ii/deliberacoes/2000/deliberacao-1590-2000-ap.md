@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Deliberação n.º 1590/2000 - AP. - Por deliberação do conselho de administra
 
 Nomeadas provisoriamente, precedido de concurso, nos lugares de secretárias-recepcionistas de 2.ª classe, do grupo de pessoal técnico-profissional, do quadro de pessoal deste Centro:
 
-Maria Lina Marques Moreira.
+[nome].
 
-Paula Maria Cardoso Azevedo Silva Santos.
+[nome].
 
-Rosa Clara Gomes Lopes.
+[nome].
 
 Nomeadas provisoriamente, precedido de concurso, nos lugares de assistentes principais (ramo de física hospitalar), da carreira técnica superior de saúde, do quadro de pessoal deste Centro:
 
-Ana Rita Leitão Costa Figueira.
+[nome].
 
-Joana Borges Lencart e Silva.
+[nome].
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

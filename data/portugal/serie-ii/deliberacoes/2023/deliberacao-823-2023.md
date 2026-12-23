@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Assim, nos termos do n.º 10 do citado artigo 14.º do [Decreto-Lei n.º 5/2023]
 
 1 - Designar como secretários técnicos do PAT 2030:
 
-a) Licenciado António José Costa Romenos Dieb, para a Unidade Apoio à Gestão;
+a) Licenciado [nome], para a Unidade Apoio à Gestão;
 
-b) Licenciado Nuno António Mariano Magalhães, para a Unidade Gestão de Negócio.
+b) Licenciado [nome], para a Unidade Gestão de Negócio.
 
 2 - As notas curriculares dos designados fundamentam a aptidão, competência técnica, experiência profissional para o exercício do cargo e são publicadas em anexo à presente deliberação.
 
@@ -122,56 +124,8 @@ b) Licenciado Nuno António Mariano Magalhães, para a Unidade Gestão de Negóc
 
 26 de julho de 2023. - A Presidente da Comissão Diretiva da Autoridade de Gestão do Programa de Assistência Técnica 2030, Cláudia Sofia de Almeida Gaspar Joaquim.
 
-Nota curricular de António José Costa Romenos Dieb
+Nota curricular de [nome]
 
-1 - Dados pessoais: Nome: António José Costa Romenos Dieb
-
-2 - Habilitações académicas: Licenciatura em Sociologia e Curso de Especialização em Gestão de Recursos Humanos. Entre outra formação complementar inclui-se o CAGEP - Curso Avançado de Gestão Pública.
-
-3 - Experiência profissional:
-
-Iniciou a atividade profissional em 1988, tendo ao longo dos anos desempenhado diversas funções no setor privado, de entre as quais se referem as de Técnico Coordenador de Formação Profissional da AIP/Núcleo Empresarial de Évora (1989/1990), Assistente Comercial da Companhia de Seguros Mundial Confiança, S. A. (1990/1993), Chefe de Departamento de Recursos Humanos da CAPLE, C. R. L. (agroalimentar) (1993/1994), Diretor-Geral do Centro Tecnológico CEVALOR (1999/2012), Diretor Executivo da Escola Tecnológica das Pedras Naturais (1997/2012), Diretor Executivo da Valor Pedra-Cluster da Pedra Natural (janeiro/2009 e janeiro/2012).
-
-Foi Coordenador de diferentes Iniciativas de Planeamento e Desenvolvimento Sectorial e Intersectorial.
-
-Teve também atividade profissional (2002/2012) como Membro de Comissão Técnica do Sistema Nacional de Certificação Profissional, Representante Português no Comité Técnico de Formação da European Federation of Natural Stone Industries e Sector Leader da Ornamental and Dimensional Stones Network.
-
-No setor público, entre outras funções, foi Vereador da Câmara Municipal de Évora (sem funções executivas) (2005-2013); foi ainda Administrador da empresa de gestão habitacional Habévora EMM (2006/2009).
-
-Foi Presidente da Comissão de Coordenação e Desenvolvimento Regional do Alentejo e, da Comissão Diretiva do Programa Operacional Regional (entre 2012-2015).
-
-Foi Presidente da EUROACE - Euro Região (2014-2015).
-
-Exerceu as funções de Presidente do Conselho Diretivo da Agência para o Desenvolvimento e Coesão, I. P., e de Presidente da Comissão Diretiva do Programa Operacional de Assistência Técnica 2020 (2015-2020).
-
-Foi Conselheiro, designado pelo Governo, do CES - Conselho Económico e Social (2017-2020).
-
-Exerce as funções de Secretário Técnico (Dirigente) do Programa Operacional de Assistência Técnica (desde 2020- ...).
-
-Nota curricular de Nuno António Mariano Magalhães
-
-1 - Dados pessoais: Nome: Nuno António Mariano Magalhães
-
-2 - Habilitações académicas:
-
-1997 - Licenciatura em Gestão de Empresas, pela Universidade Lusíada de Lisboa;
-
-2017 - CAGEP - Curso Avançado de Gestão Pública.
-
-3 - Experiência profissional:
-
-Coordenador Operacional da equipa de projeto do Programa Operacional de Assistência Técnica 2020.
-
-Secretário técnico, em regime de substituição, do Programa Operacional de Assistência Técnica do Fundo Social Europeu (2014-2016).
-
-Técnico Superior do Programa Operacional de Assistência Técnica do Fundo Social Europeu (2008-2014).
-
-Técnico Superior Principal do Programa Operacional da Saúde - Saúde XXI - QCA III (2000-2008).
-
-Técnico Superior na Intervenção Operacional da Saúde - QCA II (1998-1999).
-
-Técnico na Associação Comercial do Concelho de Cascais (1998).
-
-Colaborador no Subprograma Integrar - QCA II (1997).
+[…]
 
 316723158

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:965991:por
 title: Portaria n.º 246/2010
 short_title: null
-summary: Nomeação do tenente-coronel Jorge Manuel Ferreira Pimenta para o cargo AGK 01M 0010 BRANCH CHIEF na NAEW&C FC E3A
-  Component em Geilenkirchen, Alemanha
+summary: Nomeação do tenente-coronel [nome] para o cargo AGK 01M 0010 BRANCH CHIEF na NAEW&C FC E3A Component em Geilenkirchen,
+  Alemanha
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Manda o Governo, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º e dos artigos 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março:
 
-1 - Nomear o tenente-coronel NAV 037797-L, Jorge Manuel Ferreira Pimenta, para o cargo AGK 01M 0010 BRANCH CHIEF na NAEW&C FC E3A Component em Geilenkirchen, Alemanha.
+1 - Nomear o tenente-coronel NAV [número], [nome], para o cargo AGK 01M 0010 BRANCH CHIEF na NAEW&C FC E3A Component em Geilenkirchen, Alemanha.
 
-2 - Exonerar o coronel NAV 019759-K, José Luís Romão Alves Mendes, desse mesmo cargo, para o qual foi nomeado pela portaria n.º 1883/2006, de 24 de Novembro, publicada na 2.ª série do Diário da República, n.º 240, de 15 de Dezembro de 2006.
+2 - Exonerar o coronel NAV [número], [nome], desse mesmo cargo, para o qual foi nomeado pela portaria n.º 1883/2006, de 24 de Novembro, publicada na 2.ª série do Diário da República, n.º 240, de 15 de Dezembro de 2006.
 
 A presente portaria produz efeitos a partir de 1 de Outubro de 2009.
 

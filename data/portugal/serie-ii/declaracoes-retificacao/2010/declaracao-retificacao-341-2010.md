@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 341/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 29, de 11 de Fevereiro de 2010, o aviso n.º 3038/2010, para publicação da lista unitária de ordenação final do procedimento concursal comum para quatro postos de trabalho de técnico superior do Centro de Histocompatibilidade do Sul, rectifica-se que onde se lê «Ref. A3 - Olga Isabel Abade Nunes» deve ler-se «Olga Isabel Nunes Abade» e onde se lê « Ref. A3 - Ricardo José Ribeiro Escada» deve ler-se «Ref. A3 - Ricardo Jorge Ribeiro Escada».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 29, de 11 de Fevereiro de 2010, o aviso n.º 3038/2010, para publicação da lista unitária de ordenação final do procedimento concursal comum para quatro postos de trabalho de técnico superior do Centro de Histocompatibilidade do Sul, rectifica-se que onde se lê «Ref. A3 - [nome]» deve ler-se «[nome]» e onde se lê « Ref. A3 - [nome]» deve ler-se «Ref. A3 - [nome]».
 
 12 de Fevereiro de 2010. - O Director, Hélder Trindade.
 

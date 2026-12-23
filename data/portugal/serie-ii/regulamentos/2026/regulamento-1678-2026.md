@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -778,7 +780,7 @@ b) A realização da recolha em condições condicionadas ou com encargos adicio
 
 2 - O estacionamento prolongado (lay up) de embarcações não referidas no número anterior, nas zonas de estacionamento prolongado especiais identificadas no Regulamento da Autoridade Portuária, e de acordo com este, implica o pagamento da TUP indicada no n.º 1 do Artigo 9.º, com uma redução de 40 %. Estas embarcações não podem beneficiar de qualquer outra redução no âmbito da TUP.
 
-###### Artigo 30.º — Escalas com Diferentes Situações e Prioridades na Aplicação de Reduções TUP
+###### Artigo 30.º — Escalas com Diferentes Situações e Prioridades na Aplicação de [nome]
 
 1 - Navios que entram e permanecem no porto em uma única situação de escala são faturadas nas condições definidas para a respetiva situação.
 

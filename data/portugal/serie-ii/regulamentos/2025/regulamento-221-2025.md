@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -254,7 +256,7 @@ d) Informar a Câmara Municipal de qualquer situação que possa comprometer a e
 
 3 - Os dados pessoais ficarão na posse do Gabinete de Juventude durante o prazo de um ano - sendo posteriormente enviados para o Setor de Arquivo Municipal e Arquivo Histórico (SAMAH), onde ficarão conservados durante 5 anos até à sua eliminação.
 
-4 - Qualquer reclamação deverá ser dirigida para o Encarregado de Proteção de Dados da Câmara Municipal, através dos seguintes meios: endereço eletrónico (protecaodedados@cm-odivelas.pt), ou contacto telefónico (219 320 000).
+4 - Qualquer reclamação deverá ser dirigida para o Encarregado de Proteção de Dados da Câmara Municipal, através dos seguintes meios: endereço eletrónico (protecaodedados@cm-odivelas.pt), ou contacto telefónico ([número]).
 
 ###### Artigo 14.º — (Normas complementares)
 

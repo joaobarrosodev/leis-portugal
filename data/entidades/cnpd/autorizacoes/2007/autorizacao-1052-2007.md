@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2337
 title: Autorização da CNPD n.º 1052/2007
 short_title: null
-summary: MARTINHO PIMENTA — Estudo Observacional
+summary: '[nome] — Estudo Observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARTINHO PIMENTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 3574/06
 AUTORIZAÇÃO N.° (0212007
-O Dr. Martinho Pimenta, médico do Hospital Miguel Bombarda, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional, para avaliar a latência e amplitude da onda P300 (pós estimulo auditivo) em doentes com demência e correlacioná-las com os resultados da avaliação nuropsicológica.
+O Dr. [nome], médico do Hospital Miguel Bombarda, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional, para avaliar a latência e amplitude da onda P300 (pós estimulo auditivo) em doentes com demência e correlacioná-las com os resultados da avaliação nuropsicológica.
 A empresa KeyPoint, Consultoria Científica, SA é a entidade encarregada da elaboração, realização e análise do estudo, sendo os dados e relatório do estudo entregues ao responsável do tratamento no final.
 Serão incluídos no estudo doentes com diagnóstico de alterações cognitivas moderadas ou demência ligeira, que recorram ao Hospital Miguel Bombarda para avaliação neuropsicológica. Os doentes serão acompanhados durante um período de 6 meses.
 Será solicitado o consentimento para a sua participação no estudo e consequente recolha de dados pessoais.
@@ -96,7 +96,7 @@ No caso em apreço, a notificação enquadra-se no âmbito tipificado pela Delib
 A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. al. b) do mesmo artigo) e a informação recolhida não é excessiva.
 O fundamento de legitimidade será o consentimento do titular dos dados. No entanto, dada a natureza da patologia dos doentes objecto do estudo, o médico investigador deverá aferir as condições concretas de capacidade do doente no momento da prestação do direito de informação e obtenção do consentimento. Caso o doente esteja judicialmente interditado, o consentimento terá de ser prestado pelo representante legal do doente.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.° 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Dr. Martinho Pimenta
+Responsável pelo tratamento: Dr. [nome]
 Finalidade: estudo nacional observacional, multicêntrico e transversal para avaliar a prevalência de factores de risco cardiovascular, em doentes com esquizofrenia.
 Categoria de Dados pessoais tratados: estudo observacional, para avaliar a latência e amplitude da onda P300 (pós estimulo auditivo) em doentes com demência e correlacioná-las com os resultados da avaliação nuropsicológica
 Entidades a quem podem ser comunicados: Não há.

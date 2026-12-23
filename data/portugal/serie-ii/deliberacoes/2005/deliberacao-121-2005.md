@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 121/2005. - Por deliberação do conselho de administração deste Hospital de 21 de Julho de 2004, exarada na acta n.º 26, sob a deliberação n.º 7:
 
-Fausto Manuel Vigário Santos Fernandes, chefe de serviço de otorrinolaringologia do quadro de pessoal deste Hospital - nomeado director de serviço de otorrinolaringologia, com efeitos a 21 de Março de 2004, termo da anterior comissão de serviço, nomeação esta que ficará suspensa enquanto durar a comissão de serviço como director clínico do Hospital, iniciada em 21 de Janeiro de 2003, nos termos conjugados dos artigos 41.º n.os 1 e 2, do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, 10.º, n.º 4, e 15.º, do n.º 1, do [Decreto-Lei n.º 285/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/285-2002-438193), de 10 de Dezembro, e 391.º e 398.º do Código das Sociedades Comerciais.
+[nome], chefe de serviço de otorrinolaringologia do quadro de pessoal deste Hospital - nomeado director de serviço de otorrinolaringologia, com efeitos a 21 de Março de 2004, termo da anterior comissão de serviço, nomeação esta que ficará suspensa enquanto durar a comissão de serviço como director clínico do Hospital, iniciada em 21 de Janeiro de 2003, nos termos conjugados dos artigos 41.º n.os 1 e 2, do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, 10.º, n.º 4, e 15.º, do n.º 1, do [Decreto-Lei n.º 285/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/285-2002-438193), de 10 de Dezembro, e 391.º e 398.º do Código das Sociedades Comerciais.
 
 14 de Janeiro de 2005. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

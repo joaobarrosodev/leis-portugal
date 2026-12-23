@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -485,7 +487,7 @@ Em tudo o que não estiver disposto no presente regulamento e nos dois anexos qu
 
 1 - O Município de Odivelas é o responsável pelo tratamento de dados pessoais, procedendo ao tratamento dos dados dos proprietários dos veículos e seus representantes, nos termos deste Regulamento, podendo esse tratamento ser realizado por sistemas manuais ou automatizados, com base no cumprimento de obrigações legais.
 
-2 - Todos os sujeitos podem exercer os seus direitos de informação, de reclamação ou de proteção de dados, designadamente os direitos de acesso, retificação, oposição, limitação de tratamento, portabilidade ou apagamento, através de pedido de exercício desses direitos formulado, por escrito, ao Encarregado de Proteção de Dados (EPD), através do endereço proteçãodedados@cm-odivelas.pt, ou via correio postal, para Avenida Amália Rodrigues, n.º 27, 6.ºPiso, Urbanização da Ribeirada, 2675-432 Odivelas, assim como apresentar reclamação à autoridade nacional de controlo - Comissão Nacional de Proteção de Dados.
+2 - Todos os sujeitos podem exercer os seus direitos de informação, de reclamação ou de proteção de dados, designadamente os direitos de acesso, retificação, oposição, limitação de tratamento, portabilidade ou apagamento, através de pedido de exercício desses direitos formulado, por escrito, ao Encarregado de Proteção de Dados (EPD), através do endereço proteçãodedados@cm-odivelas.pt, ou via correio postal, para Avenida [morada], 6.ºPiso, Urbanização [morada] Odivelas, assim como apresentar reclamação à autoridade nacional de controlo - Comissão Nacional de Proteção de Dados.
 
 3 - Os dados pessoais podem ser fornecidos a autoridades judiciais, policiais ou administrativas, para cumprimento de obrigações legais a que o Município de Odivelas esteja sujeito.
 

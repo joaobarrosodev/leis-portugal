@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 542/2003 (2.ª série)
 
-Edital n.º 542/2003 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 3 de Abril de 2003, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em História Económica e Social apresentado pelo licenciado João Paulo Salazar Dias:
+Edital n.º 542/2003 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 3 de Abril de 2003, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em História Económica e Social apresentado pelo licenciado [nome]:
 
-Presidente - Doutora Ana Bela Ferreira Macias Nunes, professora catedrática do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Presidente - Doutora [nome], professora catedrática do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor José Maria Freire Brandão de Brito, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor António Jorge Pais Costa Pinto, investigador auxiliar com agregação do Instituto de Ciências Sociais da Universidade de Lisboa.
+Doutor [nome], investigador auxiliar com agregação do Instituto de Ciências Sociais da Universidade de Lisboa.
 
 4 de Abril de 2003. - O Presidente do Conselho Científico, (Assinatura ilegível.)

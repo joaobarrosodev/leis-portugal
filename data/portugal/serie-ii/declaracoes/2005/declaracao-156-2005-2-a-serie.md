@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 156/2005 (2.ª série)
 
-Declaração n.º 156/2005 (2.ª série). - É anulado o aviso n.º 6336/2005, publicado no Diário da República, 2.ª série, n.º 123, de 29 de Junho de 2005, a p. 9492, respeitante à conselheira de embaixada Dr.ª Liliana de Melo Mascarenhas Neto de Gouveia Araújo.
+Declaração n.º 156/2005 (2.ª série). - É anulado o aviso n.º 6336/2005, publicado no Diário da República, 2.ª série, n.º 123, de 29 de Junho de 2005, a p. 9492, respeitante à conselheira de embaixada Dr.ª [nome].
 
 1 de Julho de 2005. - A Chefe de Divisão, Conceição Pilar.

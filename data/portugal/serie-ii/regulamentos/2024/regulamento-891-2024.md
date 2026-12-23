@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -390,7 +392,7 @@ e) Isenções, totais ou parciais, aplicáveis e referência aos fundamentos do 
 
 2 - Nos casos de autoliquidação, deve o sujeito passivo:
 
-a) Depositar na conta bancária titulada pelo Município da Lousã com o IBAN PT50 0035 0408 00004946932 30, o valor calculado nos termos do presente Regulamento, quando a Município não liquide a taxa no prazo estipulado;
+a) Depositar na conta bancária titulada pelo Município da Lousã com o IBAN [número] 30, o valor calculado nos termos do presente Regulamento, quando a Município não liquide a taxa no prazo estipulado;
 
 b) Remeter cópia do documento comprovativo do pagamento ao Município, preferencialmente através do e-mail tesouraria@cm-lousa.pt, sob pena de o pagamento não ser considerado por impossibilidade de identificação do sujeito passivo, devendo esta cópia ser apresentada sempre que solicitada;
 
@@ -1141,7 +1143,7 @@ Os casos omissos e as dúvidas suscitadas na aplicação do presente Regulamento
 | 11.4 | Chinelos | a) | 6,50 |
 | 11.5 | Óculos | a) | 3,50 |
 | 12 | Situações não previstas nos números anteriores, autorizadas pela Câmara Municipal | d) |  |
-|  | Artigo 34.ºPiscina Municipal Parque Carlos Reis |  |  |
+|  | Artigo 34.ºPiscina Municipal Parque Carlos [nome] |  |  |
 | 1 | Utilização, por classe etária: |  |  |
 | 1.1 | Pessoas com idades compreendidas entre os 0 e os 5 anos (inclusive) | d) | Isento. |
 | 1.2 | Pessoas com idades compreendidas entre os 6 e os 17 anos (inclusive) e igual ou superior aos 60 anos: |  |  |
@@ -1173,16 +1175,16 @@ Os casos omissos e as dúvidas suscitadas na aplicação do presente Regulamento
 | 1 | Auditório da Biblioteca Municipal: |  |  |
 | 1.1 | Cedência, por hora ou fração | a) | 10,00 |
 | 1.2 | Acresce ao montante anterior, a utilização das instalações fora do horário de funcionamento das instalações, por hora ou fração | a) | 5,00 |
-| 2 | Auditório do Museu Etnográfico Dr. Louzã Henriques: |  |  |
+| 2 | Auditório do Museu Etnográfico Dr. [nome]: |  |  |
 | 2.1 | Cedência, por hora ou fração | a) | 7,00 |
 | 2.2 | Acresce ao montante anterior, a utilização das instalações fora do horário de funcionamento das instalações, por hora ou fração | a) | 3,50 |
 | 3 | Auditório do Museu Municipal Prof. Álvaro Viana de Lemos: |  |  |
 | 3.1 | Cedência, por hora ou fração | a) | 8,00 |
 | 3.2 | Acresce ao montante anterior, a utilização das instalações fora do horário de funcionamento das instalações, por hora ou fração | a) | 4,00 |
-| 4. | Auditório da Casa-Museu Carlos Reis |  |  |
+| 4. | Auditório da Casa-Museu [nome] |  |  |
 | 4.1 | Cedência, por hora ou fração | a) | 13,00 |
 | 4.2 | Acresce ao montante anterior, a utilização das instalações fora do horário de funcionamento das instalações, por hora ou fração | a) | 6,50 |
-| 5 | Núcleo de Gastronomia e Doçaria Regional - Lagar Mirita Sales: |  |  |
+| 5 | Núcleo de Gastronomia e Doçaria Regional - [nome]: |  |  |
 | 5.1 | Cedência, por hora ou fração | a) | 25,00 |
 | 5.2 | Acresce ao montante anterior, a utilização das instalações fora do horário de funcionamento das instalações, por hora ou fração | a) | 12,50 |
 | 6 | Parque Municipal de Exposições: |  |  |
@@ -1190,16 +1192,16 @@ Os casos omissos e as dúvidas suscitadas na aplicação do presente Regulamento
 | 6.2 | Acresce ao montante anterior, por montagem/desmontagem, por hora | a) | 13,50 |
 | 8 | Cedência de outros espaços municipais não identificados anteriormente, por m2 ou fração e por hora ou fração | a) | 0,50 |
 |  | Artigo 36.ºEspaços Municipais - Diversos |  |  |
-| 1 | Museu Etnográfico Dr. Louzã Henriques: |  |  |
+| 1 | Museu Etnográfico Dr. [nome]: |  |  |
 | 1.1 | Ingresso de entrada | d) | 1,00 |
 | 1.2 | Visita guiada, por grupo | d) | 10,00 |
 | 2 | Museu Municipal Prof. Álvaro Viana de Lemos: |  |  |
 | 2.1 | Ingresso de entrada | d) | 0,80 |
 | 2.2 | Visita guiada, por grupo | d) | 10,00 |
-| 3 | Núcleo de Gastronomia e Doçaria Regional - Lagar Mirita Sales: |  |  |
+| 3 | Núcleo de Gastronomia e Doçaria Regional - [nome]: |  |  |
 | 3.1 | Ingresso de entrada | d) | 0,70 |
 | 3.2 | Visita guiada, por grupo | d) | 10,00 |
-| 4 | Casal da Lagartixa - Casa-Museu Carlos Reis: |  |  |
+| 4 | Casal da Lagartixa - Casa-Museu [nome]: |  |  |
 | 4.1 | Ingresso de entrada | d) | 1,00 |
 | 4.2 | Visita guiada, por grupo | d) | 10,00 |
 | 5 | Castelo da Lousã: |  |  |
@@ -1970,7 +1972,7 @@ Nota. - Considera-se dia, a disponibilização do espaço por um período superi
 | 11.5 | Óculos |  |  | 2,36 | 2,36 | 1,14 |  |  |  | 3,50 |
 | 12 | Situações não previstas nos números anteriores, autorizadas pela Câmara Municipal |  |  |  |  |  |  |  |  |  |
 
-###### Artigo 34.º — Piscina Municipal Parque Carlos Reis
+###### Artigo 34.º — Piscina Municipal Parque Carlos [nome]
 
 | Descrição | CAD | COP | OC | CAPL | BPART | DESINC | CSOCIAL | INCENT | Valor |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2009,16 +2011,16 @@ Nota. - Considera-se dia, a disponibilização do espaço por um período superi
 | 1 | Auditório da Biblioteca Municipal: |  |  |  |  |  |  |  |  |  |
 | 1.1 | Cedência, por hora ou fração |  |  | 4,57 | 4,57 | 5,43 |  |  |  | 10,00 |
 | 1.2 | Acresce ao montante anterior, a utilização das instalações fora do horário de funcionamento das instalações, por hora ou fração |  |  |  |  | 5,00 |  |  |  | 5,00 |
-| 2 | Auditório do Museu Etnográfico Dr. Louzã Henriques: |  |  |  |  |  |  |  |  |  |
+| 2 | Auditório do Museu Etnográfico Dr. [nome]: |  |  |  |  |  |  |  |  |  |
 | 2.1 | Cedência, por hora ou fração |  |  | 1,23 | 1,23 | 5,77 |  |  |  | 7,00 |
 | 2.2 | Acresce ao montante anterior, a utilização das instalações fora do horário de funcionamento das instalações, por hora ou fração |  |  |  |  | 3,50 |  |  |  | 3,50 |
 | 3 | Auditório do Museu Municipal Prof. Álvaro Viana de Lemos: |  |  |  |  |  |  |  |  |  |
 | 3.1 | Cedência, por hora ou fração |  |  | 2,06 | 2,06 | 5,94 |  |  |  | 8,00 |
 | 3.2 | Acresce ao montante anterior, a utilização das instalações fora do horário de funcionamento das instalações, por hora ou fração |  |  |  |  | 4,00 |  |  |  | 4,00 |
-| 4. | Auditório da Casa-Museu Carlos Reis: |  |  |  |  |  |  |  |  |  |
+| 4. | Auditório da Casa-Museu [nome]: |  |  |  |  |  |  |  |  |  |
 | 4.1 | Cedência, por hora ou fração |  |  | 11,93 | 11,93 | 1,07 |  |  |  | 13,00 |
 | 4.2 | Acresce ao montante anterior, a utilização das instalações fora do horário de funcionamento das instalações, por hora ou fração |  |  |  |  | 6,50 |  |  |  | 6,50 |
-| 5 | Núcleo de Gastronomia e Doçaria Regional - Lagar Mirita Sales: |  |  |  |  |  |  |  |  |  |
+| 5 | Núcleo de Gastronomia e Doçaria Regional - [nome]: |  |  |  |  |  |  |  |  |  |
 | 5.1 | Cedência, por hora ou fração |  |  | 19,97 | 19,97 | 5,03 |  |  |  | 25,00 |
 | 5.2 | Acresce ao montante anterior, a utilização das instalações fora do horário de funcionamento das instalações, por hora ou fração |  |  |  |  | 12,50 |  |  |  | 12,50 |
 | 6 | Parque Municipal de Exposições: |  |  |  |  |  |  |  |  |  |
@@ -2030,16 +2032,16 @@ Nota. - Considera-se dia, a disponibilização do espaço por um período superi
 
 | Descrição | CAD | COP | OC | CAPL | BPART | DESINC | CSOCIAL | INCENT | Valor |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Museu Etnográfico Dr. Louzã Henriques: |  |  |  |  |  |  |  |  |  |
+| 1 | Museu Etnográfico Dr. [nome]: |  |  |  |  |  |  |  |  |  |
 | 1.1 | Ingresso de entrada |  |  | 1,22 | 1,22 |  |  | 0,22 |  | 1,00 |
 | 1.2 | Visita guiada, por grupo |  | 12,60 | 0,48 | 13,08 |  |  | 3,08 |  | 10,00 |
 | 2 | Museu Municipal Prof. Álvaro Viana de Lemos: |  |  |  |  |  |  |  |  |  |
 | 2.1 | Ingresso de entrada |  |  | 1,08 | 1,08 |  |  | 0,28 |  | 0,80 |
 | 2.2 | Visita guiada, por grupo |  | 12,60 | 0,48 | 13,08 |  |  | 3,08 |  | 10,00 |
-| 3 | Núcleo de Gastronomia e Doçaria Regional - Lagar Mirita Sales: |  |  |  |  |  |  |  |  |  |
+| 3 | Núcleo de Gastronomia e Doçaria Regional - [nome]: |  |  |  |  |  |  |  |  |  |
 | 3.1 | Ingresso de entrada |  |  | 1,04 | 1,04 |  |  | 0,34 |  | 0,70 |
 | 3.2 | Visita guiada, por grupo |  | 12,60 | 0,48 | 13,08 |  |  | 3,08 |  | 10,00 |
-| 4 | Casal da Lagartixa - Casa-Museu Carlos Reis: |  |  |  |  |  |  |  |  |  |
+| 4 | Casal da Lagartixa - Casa-Museu [nome]: |  |  |  |  |  |  |  |  |  |
 | 4.1 | Ingresso de entrada |  |  | 1,08 | 1,08 |  |  | 0,08 |  | 1,00 |
 | 4.2 | Visita guiada, por grupo |  | 12,60 | 0,48 | 13,08 |  |  | 3,08 |  | 10,00 |
 | 5 | Castelo da Lousã: |  |  |  |  |  |  |  |  |  |

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Termos em que, em sua reunião de 13.02.2012, e por unanimidade dos membros pres
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente regulamento, sob a designação de Regimento do Conselho de Ética e Deontologia da Universidade de Aveiro, contém a disciplina da organização e funcionamento do Conselho de Ética e Deontologia da Universidade de Aveiro (adiante abreviadamente designados por, respetivamente, CED e Universidade) e é elaborado e aprovado por este órgão colegial no uso dos poderes que para o efeito detém, nos termos gerais de direito e em conformidade com o artigo 14.º, n.º 2, dos Estatutos da Universidade de Aveiro (adiante abreviadamente designados por Estatutos), e, bem assim, de harmonia com as regras enquadradoras definidas pelo Conselho Geral da Universidade de Aveiro (adiante abreviadamente designado por Conselho Geral) ao abrigo dos artigos 18.º, n.º 1, alínea i), e 31.º, n.º 2, dos mesmos Estatutos.
+1 - O presente regulamento, sob a designação de Regimento do Conselho de Ética e Deontologia da Universidade de Aveiro, contém a disciplina da organização e funcionamento do Conselho de Ética e Deontologia da Universidade de Aveiro (adiante abreviadamente designados por, respetivamente, [nome]) e é elaborado e aprovado por este órgão colegial no uso dos poderes que para o efeito detém, nos termos gerais de direito e em conformidade com o artigo 14.º, n.º 2, dos Estatutos da Universidade de Aveiro (adiante abreviadamente designados por Estatutos), e, bem assim, de harmonia com as regras enquadradoras definidas pelo Conselho Geral da Universidade de Aveiro (adiante abreviadamente designado por Conselho Geral) ao abrigo dos artigos 18.º, n.º 1, alínea i), e 31.º, n.º 2, dos mesmos Estatutos.
 
 2 - As normas legais e estatutárias, no âmbito de abrangência a que se refere o número anterior, são de aplicação direta quando de caráter imperativo, prevalecendo, em caso de contradição e ou colisão, sobre as do presente Regimento.
 

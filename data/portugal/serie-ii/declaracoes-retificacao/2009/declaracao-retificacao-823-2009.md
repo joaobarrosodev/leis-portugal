@@ -4,7 +4,7 @@ id: pt:dre:2124233:por
 title: Declaração de Rectificação n.º 823/2009
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 5685/2009, publicado no Diário da República, 2.ª série, n.º 35, de 19 de
-  Fevereiro de 2009, referente à reclassificação profissional de Elisa Lucinda Godinho de Matos Mamede
+  Fevereiro de 2009, referente à reclassificação profissional de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 823/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 5685/2009 no Diário da República, 2.ª série, n.º 35, de 19 de Fevereiro de 2009, referente à reclassificação profissional da funcionária Elisa Lucinda Godinho de Matos Mamede, na categoria de auxiliar de acção educativa, rectifica -se que onde se lê:
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 5685/2009 no Diário da República, 2.ª série, n.º 35, de 19 de Fevereiro de 2009, referente à reclassificação profissional da funcionária [nome], na categoria de auxiliar de acção educativa, rectifica -se que onde se lê:
 
 "do quadro de vinculação de pessoal não docente do distrito de Faro"
 

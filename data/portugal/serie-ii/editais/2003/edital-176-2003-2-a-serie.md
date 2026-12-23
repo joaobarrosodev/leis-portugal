@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 176/2003 (2.ª série)
 
-Edital n.º 176/2003 (2.ª série). - O Doutor Carlos Manuel Gaspar Leitão, juiz desembargador presidente do Tribunal da Relação de Coimbra e da comissão de elaboração das listas de gestores e liquidatários desse distrito judicial, faz saber que os gestores/liquidatários judiciais, gestores e liquidatários judiciais que constam da lista publicada no Diário da República, 2.ª série, n.º 88, de 15 de Abril de 1998, deverão requerer a renovação da sua inscrição até 30 de Abril de 2003, conforme o previsto no n.º 1 do artigo 3.º do mesmo diploma e a deliberação da comissão de 30 de Janeiro corrente.
+Edital n.º 176/2003 (2.ª série). - O Doutor [nome], juiz desembargador presidente do Tribunal da Relação de Coimbra e da comissão de elaboração das listas de gestores e liquidatários desse distrito judicial, faz saber que os gestores/liquidatários judiciais, gestores e liquidatários judiciais que constam da lista publicada no Diário da República, 2.ª série, n.º 88, de 15 de Abril de 1998, deverão requerer a renovação da sua inscrição até 30 de Abril de 2003, conforme o previsto no n.º 1 do artigo 3.º do mesmo diploma e a deliberação da comissão de 30 de Janeiro corrente.
 
 Deverão apresentar uma declaração assinada, sob compromisso de honra, em como não estão inscritos, nem requereram a sua inscrição, por outro distrito judicial.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 472/2022
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 8825/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8825-2022-182786113), publicado no Diário da República, 2.ª série, n.º 84, de 2 de maio de 2022, retifica-se que, onde se lê «1) BEP - OE201912/0790: Fernando José de Almeida Pinto, [...] com efeitos a 1 de outubro de 2021» deve ler-se «1) BEP - OE201912/0790: Fernando José de Almeida Paiva Pinto, [...] com efeitos a 15 de maio de 2021».
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 8825/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8825-2022-182786113), publicado no Diário da República, 2.ª série, n.º 84, de 2 de maio de 2022, retifica-se que, onde se lê «1) BEP - OE201912/0790: [nome], [...] com efeitos a 1 de outubro de 2021» deve ler-se «1) BEP - OE201912/0790: [nome], [...] com efeitos a 15 de maio de 2021».
 
 12 de maio de 2022. - O Presidente do Conselho Diretivo, Francisco Lima.
 

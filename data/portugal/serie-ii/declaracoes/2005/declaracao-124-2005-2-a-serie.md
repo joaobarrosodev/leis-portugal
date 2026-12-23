@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Mariano Alfredo Sadio de Campos, chefe de divisão Administrativa e Financeira d
 
 Presente para aprovação o Plano de Pormenor do Núcleo Histórico de Fronteira, depois de ser sujeito a discussão pública, que terminou sem que houvesse qualquer reclamação ou sugestão, tendo sido aprovado previamente pelo órgão executivo da autarquia.
 
-Posta a votação, foi o mesmo aprovado por maioria, com a abstenção do deputado municipal engenheiro Coutinho."
+Posta a votação, foi o mesmo aprovado por maioria, com a abstenção do deputado municipal engenheiro [nome]."
 
 2 de Março de 2004. - O Chefe de Divisão Administrativa e Financeira, Mariano Alfredo Sadio de Campos.
 

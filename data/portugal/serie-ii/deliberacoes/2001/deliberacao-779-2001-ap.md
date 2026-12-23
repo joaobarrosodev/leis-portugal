@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 779/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 9 de Março de 2001, no uso de competências delegadas:
 
-Margarida Maria Tomé Osório e Maria do Carmo Costa Bento Soares, auxiliares de acção médica do quadro de pessoal deste Centro - reclassificadas para a categoria de assistente administrativo da carreira de assistente administrativo, escalão 1, índice 191, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], auxiliares de acção médica do quadro de pessoal deste Centro - reclassificadas para a categoria de assistente administrativo da carreira de assistente administrativo, escalão 1, índice 191, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
 13 de Março de 2001. - A Administradora-Delegada, Elizabete Castela.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 2629/2009
 
 Para os devidos efeitos se rectifica o aviso n.º 17979/2009, publicado no Diário da República, 2.ª série, n.º 198, de 13 de Outubro de 2009, nos seguintes termos:
 
-Onde se lê «por meu despacho de hoje» deverá ler-se «por meu despacho de 10 de Agosto de 2009» e onde se lê «nomeio, pelo período de 60 dias, em regime de substituição, por urgente conveniência de serviço, a técnica superior, desta Câmara Municipal, Lúcia Cristina de Almeida Militão, como chefe da Divisão da Cultura, do Departamento de Assuntos Culturais e Sociais, com efeitos à data do meu despacho» deverá ler-se «nomeio, em regime de substituição, a técnica superior Lúcia Cristina de Almeida Militão, do quadro de pessoal desta Autarquia, no cargo de chefe de divisão de Cultura, Desporto e Turismo, com efeitos a partir de 17 de Agosto de 2009 e até 11 de Outubro de 2009».
+Onde se lê «por meu despacho de hoje» deverá ler-se «por meu despacho de 10 de Agosto de 2009» e onde se lê «nomeio, pelo período de 60 dias, em regime de substituição, por urgente conveniência de serviço, a técnica superior, desta Câmara Municipal, [nome], como chefe da Divisão da Cultura, do Departamento de Assuntos Culturais e Sociais, com efeitos à data do meu despacho» deverá ler-se «nomeio, em regime de substituição, a técnica superior [nome], do quadro de pessoal desta Autarquia, no cargo de chefe de divisão de Cultura, Desporto e Turismo, com efeitos a partir de 17 de Agosto de 2009 e até 11 de Outubro de 2009».
 
 14 de Outubro de 2009. - O Vereador, com competência delegada e subdelegada do Presidente da Câmara, Ricardo Gonçalves Ribeiro Gonçalves.
 

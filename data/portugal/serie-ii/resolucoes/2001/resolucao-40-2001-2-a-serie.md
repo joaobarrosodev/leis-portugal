@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Resolução n.º 40/2001 (2.ª série). - Nos termos do artigo 6.º, n.º 1, do Decreto-Lei n.º 464/82, de 9 de Dezembro, aplicado por via do artigo 8.º, n.º 1, dos Estatutos do Instituto das Estradas de Portugal - IEP, do artigo 8.º, n.º 1, dos Estatutos do Instituto para a Conservação Rodoviária - ICOR e do artigo 8.º, n.º 1, dos Estatutos do Instituto para a Conservação e Exploração da Rede Rodoviária - ICERR, anexos ao [Decreto-Lei n.º 237/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-1999-393003), de 25 de Junho, compete ao Conselho de Ministros exonerar os membros do conselho de administração daqueles institutos.
 
-Considerando que na sequência do trágico acidente decorrente da queda da ponte Hintze Ribeiro, todos os membros dos conselhos de administração, por deliberação unânime adoptada em 8 de Março de 2001, colocaram os respectivos cargos à disposição do Governo;
+Considerando que na sequência do trágico acidente decorrente da queda da ponte [nome], todos os membros dos conselhos de administração, por deliberação unânime adoptada em 8 de Março de 2001, colocaram os respectivos cargos à disposição do Governo;
 
 Considerando que, na mesma data, o presidente dos conselhos de administração dos referidos institutos apresentou formalmente o seu pedido de demissão;
 
@@ -109,13 +111,13 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1.º Exonerar do cargo de presidente do conselho de administração do IEP - Instituto das Estradas de Portugal o engenheiro António Augusto de Figueiredo da Silva Martins.
+1.º Exonerar do cargo de presidente do conselho de administração do IEP - Instituto das Estradas de Portugal o engenheiro [nome].
 
-2.º Exonerar dos cargos de vogal do conselho de administração do IEP - Instituto das Estradas de Portugal, de vogal executivo do ICERR - Instituto para a Conservação e Exploração da Rede Rodoviária e de administrador-delegado do ICOR - Instituto para a Construção Rodoviária o arquitecto Guilherme Luís Faria Câncio Martins.
+2.º Exonerar dos cargos de vogal do conselho de administração do IEP - Instituto das Estradas de Portugal, de vogal executivo do ICERR - Instituto para a Conservação e Exploração da Rede Rodoviária e de administrador-delegado do ICOR - Instituto para a Construção Rodoviária o arquitecto [nome].
 
-3.º Exonerar dos cargos de vogal do conselho de administração do IEP - Instituto das Estradas de Portugal, de vogal executivo do ICERR - Instituto para a Conservação e Exploração da Rede Rodoviária e de vogal executivo do ICOR - Instituto para a Construção Rodoviária o licenciado Rui Filipe de Moura Gomes.
+3.º Exonerar dos cargos de vogal do conselho de administração do IEP - Instituto das Estradas de Portugal, de vogal executivo do ICERR - Instituto para a Conservação e Exploração da Rede Rodoviária e de vogal executivo do ICOR - Instituto para a Construção Rodoviária o licenciado [nome].
 
-4.º Exonerar do cargo de vice-presidente do ICERR - Instituto para a Conservação e Exploração da Rede Rodoviária o licenciado Victor Manuel Bento Baptista.
+4.º Exonerar do cargo de vice-presidente do ICERR - Instituto para a Conservação e Exploração da Rede Rodoviária o licenciado [nome].
 
 5.º A presente resolução produz efeitos a partir de 14 de Março de 2001.
 

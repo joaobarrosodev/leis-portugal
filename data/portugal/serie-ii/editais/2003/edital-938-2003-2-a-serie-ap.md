@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ validation:
 
 Edital n.º 938/2003 (2.ª série) - AP. - A Câmara Municipal de Vinhais, na sua reunião ordinária de 20 de Outubro de 2003, deliberou submeter a discussão pública, o presente projecto de Regulamento sobre o Licenciamento de Actividades Diversas, em cumprimento do artigo 118.º do Código do Procedimento Administrativo.
 
-As sugestões podem ser apresentadas, durante o prazo de 30 dias, contados da publicação deste edital no Diário da República, presencialmente, ou por correio, na Divisão Administrativa e Financeira, Paços do Município, Rua das Freiras, 13, 5320-326 Vinhais, todos os dias úteis, das 9 às 16 horas, através do número de fax 273771108, ou pelo endereço electrónico c.m.vinhais@mail.telepac.pt.
+As sugestões podem ser apresentadas, durante o prazo de 30 dias, contados da publicação deste edital no Diário da República, presencialmente, ou por correio, na Divisão Administrativa e Financeira, Paços do Município, Rua das Freiras, 13, 5320-326 Vinhais, todos os dias úteis, das 9 às 16 horas, através do número de fax [número], ou pelo endereço electrónico [número].
 
 5 de Novembro de 2003. - O Presidente da Câmara, José Carlos Taveira.
 

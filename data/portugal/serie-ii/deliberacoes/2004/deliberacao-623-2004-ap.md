@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,78 +88,78 @@ Deliberação n.º 623/2004 - AP. - Por deliberação do conselho de administra�
 
 Serviços de âmbito sub-regional:
 
-Isabel Conceição Pinto Monteiro Palha - com início em 22 de Setembro de 2003.
+[nome] - com início em 22 de Setembro de 2003.
 
-Centro de Saúde de Arcozelo - RRE de Aguda:
+Centro de Saúde de Arcozelo - [nome]:
 
-Ana Paula Silva Vieira - com início em 25 de Agosto de 2003.
+[nome] - com início em 25 de Agosto de 2003.
 
 Centro de Saúde de Baião:
 
-Elisabete Cardoso Monteiro Pereira - com início em 8 de Setembro de 2003.
+[nome] - com início em 8 de Setembro de 2003.
 
-Maria da Graça Gomes - com início em 8 de Setembro de 2003.
+[nome] - com início em 8 de Setembro de 2003.
 
-Sandra Isabel Magalhães Azevedo - com início em 8 de Setembro de 2003.
+[nome] - com início em 8 de Setembro de 2003.
 
 Centro de Saúde de Barão do Corvo:
 
-Fernanda Maria Moura Silva Rocha - com início em 15 de Setembro de 2003.
+[nome] - com início em 15 de Setembro de 2003.
 
 Centro de Saúde da Boa Nova:
 
-Anabela Abreu Silva - com início em 15 de Setembro de 2003.
+[nome] - com início em 15 de Setembro de 2003.
 
-Maria Helena Silva Leal - com início em 15 de Setembro de 2003.
+[nome] - com início em 15 de Setembro de 2003.
 
-Mimosa Rodrigues Alves Torgo Martins - com início em 8 de Setembro de 2003.
+[nome] - com início em 8 de Setembro de 2003.
 
 Centro de Saúde dos Carvalhos:
 
-Maria Conceição Tavares Dias - com início em 13 de Agosto de 2003.
+[nome] - com início em 13 de Agosto de 2003.
 
 Centro de Saúde da Carvalhosa:
 
-Teresa Rosa Silva Fernandes - com início em 29 de Agosto de 2003.
+[nome] - com início em 29 de Agosto de 2003.
 
 Centro de Saúde da Foz do Douro:
 
-Maria Irene Varela - com início em 19 de Setembro de 2003.
+[nome] - com início em 19 de Setembro de 2003.
 
-Marta Sofia Vieira Costa - com início em 19 de Setembro de 2003.
+[nome] - com início em 19 de Setembro de 2003.
 
 Centro de Saúde de Oliveira do Douro:
 
-Angelina Oliveira Dias Pinho - com início em 3 de Setembro de 2003.
+[nome] - com início em 3 de Setembro de 2003.
 
 Centro de Saúde de Paranhos:
 
-Laurinda Lima Martins Teixeira - com início em 13 de Agosto de 2003.
+[nome] - com início em 13 de Agosto de 2003.
 
-Maria de Lurdes Silva Noval - com início em 13 de Agosto de 2003.
+[nome] - com início em 13 de Agosto de 2003.
 
-Vânia Emanuela Moreira Silva - com início em 14 de Agosto de 2003.
+[nome] - com início em 14 de Agosto de 2003.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Leonédia Augusta Santos Niz - com início em 17 de Setembro de 2003.
+[nome] - com início em 17 de Setembro de 2003.
 
 Centro de Saúde de Santo Tirso:
 
-Isabel Maria Vieira Esteves Rodrigues - com início em 29 de Setembro de 2003.
+[nome] - com início em 29 de Setembro de 2003.
 
-Maria Luísa Pereira Silva - com início em 29 de Setembro de 2003.
+[nome] - com início em 29 de Setembro de 2003.
 
 Centro de Saúde de Soares dos Reis:
 
-Beatriz Silva Ferreira Costa - com início em 22 de Setembro de 2003.
+[nome] - com início em 22 de Setembro de 2003.
 
 Centro de Saúde de Termas de São Vicente:
 
-Isaura Natalina Rocha Cancela - com início em 15 de Setembro de 2003.
+[nome] - com início em 15 de Setembro de 2003.
 
 Centro de Saúde de Valongo:
 
-Laura Maria Silva Barbosa - com início em 29 de Setembro de 2003.
+[nome] - com início em 29 de Setembro de 2003.
 
 27 de Fevereiro de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

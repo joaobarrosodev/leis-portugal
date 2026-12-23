@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Em cumprimento do disposto no artigo 46.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que, os trabalhadores abaixo identificados, concluíram, com sucesso, o período experimental decorrido na sequência da celebração do contrato de trabalho em funções públicas por tempo indeterminado, com o Instituto dos Registos e do Notariado, I. P., para o desempenho de funções na carreira e categoria de Especialista de Sistemas e Tecnologias de Informação, no Gabinete de Sistemas, Tecnologia e Inovação, tendo sido homologada a avaliação final, por meu despacho de 21 de fevereiro de 2025, no uso de poderes subdelegados:
 
-Carlos Manuel Cancela Guedes da Silva Lopes
+[nome]
 
-Nuno Mendonça Duarte Pinto
+[nome]
 
-Pedro Miguel Rodrigues Rôlo Pereira
+[nome]
 
-Pedro Miguel Santos Vieira
+[nome]
 
 24 de fevereiro de 2025. - A Diretora do Departamento de Recursos Humanos, Maria Manuel Borges Meruje.
 

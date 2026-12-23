@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 678/2001 - AP. - Por deliberação do conselho de administração de 28 de Junho de 2000:
 
-Maria de Lurdes Farela Marques, com a categoria de auxiliar de alimentação - reclassificada para a categoria de cozinheira, de acordo com o previsto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos reportados à data da deliberação. (Não estão sujeitos à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1 da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome], com a categoria de auxiliar de alimentação - reclassificada para a categoria de cozinheira, de acordo com o previsto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos reportados à data da deliberação. (Não estão sujeitos à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1 da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 19 de Fevereiro de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

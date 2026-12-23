@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ Determino a abertura, pelo prazo de 30 dias úteis a contar da data de publicaç
 
 5) Conteúdo funcional - O descrito no n.º 4 do artigo 3.º do ECPDESP.
 
-6) Local de trabalho - Escola Superior de Enfermagem do Porto (polo cidade do Porto, polo Dona Ana Guedes e polo São João) e demais locais onde a Escola desenvolva a sua atividade.
+6) Local de trabalho - Escola Superior de Enfermagem do Porto (polo cidade do Porto, polo [nome] e polo São João) e demais locais onde a Escola desenvolva a sua atividade.
 
 7) Posicionamento remuneratório - será determinado de acordo com o previsto no [Decreto-Lei n.º 408/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1989-673395), de 18 de novembro, alterado pelo [Decreto-Lei n.º 76/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-1996-435392), de 18 de junho, e pelo [Decreto-Lei n.º 212/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-1997-209596), de 16 de agosto, e no artigo 38.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro.
 
@@ -240,19 +242,19 @@ ii) O exercício de cargos e funções em instituições de ensino superior.
 
 Presidente:
 
-Paulo José Parente Gonçalves - Presidente da Escola Superior de Enfermagem do Porto;
+[nome] - Presidente da Escola Superior de Enfermagem do Porto;
 
 Vogais:
 
-António Luís Rodrigues Faria de Carvalho, Professor Coordenador da ESEP;
+[nome], Professor Coordenador da ESEP;
 
-Bárbara Pereira Gomes, Professora Coordenadora da ESEP;
+[nome], Professora Coordenadora da ESEP;
 
-Fernando Manuel Dias Henrique, Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
+[nome], Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
 
-Maria Aurora Gonçalves Pereira, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Viana do Castelo;
+[nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Viana do Castelo;
 
-José Santos Costa, Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Viseu.
+[nome], Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Viseu.
 
 19) Substituição do presidente do Júri - O presidente do júri, nas suas ausências ou impedimentos, é substituído por um vogal por ele designado.
 

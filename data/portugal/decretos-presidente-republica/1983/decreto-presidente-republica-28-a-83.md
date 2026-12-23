@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:283714:por
 title: Decreto do Presidente da República n.º 28-A/83
 short_title: null
-summary: Reduz, por indulto, a pena aplicada a António Joaquim Fonseca
+summary: Reduz, por indulto, a pena aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-A pena aplicada a António Joaquim Fonseca no processo n.º 68/78 do Tribunal Judicial da Comarca de Moncorvo é reduzida, por indulto, em 4 anos de prisão maior, face ao disposto no artigo 83.º do actual Código Penal.
+A pena aplicada a [nome] no processo n.º [número] do Tribunal Judicial da Comarca de Moncorvo é reduzida, por indulto, em 4 anos de prisão maior, face ao disposto no artigo 83.º do actual Código Penal.
 
 Assinado em 22 de Dezembro de 1983.
 

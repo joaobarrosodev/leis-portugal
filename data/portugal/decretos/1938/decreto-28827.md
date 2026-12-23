@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:365107:por
 title: Decreto n.º 28827
 short_title: null
-summary: Autoriza o pagamento a Manuel Jacinto Pacheco da importância da alimentação que forneceu a deportados políticos no
-  mês de Junho de 1926, por ordem do Govêrno Civil do distrito de Ponta Delgada
+summary: Autoriza o pagamento a [nome] da importância da alimentação que forneceu a deportados políticos no mês de Junho de
+  1926, por ordem do Govêrno Civil do distrito de Ponta Delgada
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

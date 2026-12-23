@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1780/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a renovação do horário acrescido de quarenta e duas horas semanais, por um período de três meses, com início em 1 de Setembro de 2001, aos seguintes enfermeiros (coordenação de serviços - Adjuntos da Direcção de Enfermagem):
 
-Maria Eugénia Guedes Sótano Teixeira Freitas.
+[nome].
 
-Isabel Maria Castro Pinho Ribeiro Gonçalves.
+[nome].
 
-Américo Jorge Marinho Lopes.
+[nome].
 
-Joaquim Fernando Carvalho Rocha.
+[nome].
 
 30 de Agosto de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

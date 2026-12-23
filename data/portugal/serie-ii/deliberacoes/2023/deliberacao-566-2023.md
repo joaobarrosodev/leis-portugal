@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,13 +124,13 @@ Assim, nos termos do n.º 10 do citado artigo 14.º do DL n.º 5/2023, de 25 de 
 
 1 - São, desde já, designados como coordenadores de equipas de projeto do Programa Regional de Lisboa 2030:
 
-a) A Licenciada Carla Maria Escudero Antunes, reportando à Comissão Diretiva, com funções na área de comunicação para o encerramento do Programa Operacional Lisboa 2020 e implementação do Programa Lisboa 2030, bem como para apoio às demais tarefas de encerramento e arranque dos supra aludidos períodos de programação, remunerada pelo montante equivalente ao nível 53 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
+a) A Licenciada [nome], reportando à Comissão Diretiva, com funções na área de comunicação para o encerramento do Programa Operacional Lisboa 2020 e implementação do Programa Lisboa 2030, bem como para apoio às demais tarefas de encerramento e arranque dos supra aludidos períodos de programação, remunerada pelo montante equivalente ao nível 53 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
 
-b) O Licenciado Tiago Manuel Conceição Mateus da Cruz, afeto à Unidade de Gestão Controlo e Auditoria (UG CA), com funções no âmbito do acompanhamento e monitorização de investimentos PRR, bem como para apoio às tarefas de encerramento e arranque dos supra aludidos períodos de programação, no âmbito dessa Unidade, remunerado pelo montante equivalente ao nível 50 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
+b) O Licenciado [nome], afeto à Unidade de Gestão Controlo e Auditoria (UG CA), com funções no âmbito do acompanhamento e monitorização de investimentos PRR, bem como para apoio às tarefas de encerramento e arranque dos supra aludidos períodos de programação, no âmbito dessa Unidade, remunerado pelo montante equivalente ao nível 50 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
 
-c) A Licenciada Rosalina Maria Alves de Castro, afeta à Unidade de Gestão Competitividade e Inovação (UG CI), com funções no âmbito do encerramento do Lisboa 2020, designadamente no âmbito dos Eixos 1 e 2, e implementação dos sistemas de apoio contemplados nos Objetivos Específicos 1.1 (investigação e inovação) e 1.3 (investimento produtivo) do Lisboa 2030, remunerada pelo montante equivalente ao nível 30 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
+c) A Licenciada [nome], afeta à Unidade de Gestão Competitividade e Inovação (UG CI), com funções no âmbito do encerramento do Lisboa 2020, designadamente no âmbito dos Eixos 1 e 2, e implementação dos sistemas de apoio contemplados nos Objetivos Específicos 1.1 (investigação e inovação) e 1.3 (investimento produtivo) do Lisboa 2030, remunerada pelo montante equivalente ao nível 30 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
 
-d) A Licenciada Margarida Cristina Marques Gouveia Barata, afeta à Unidade de Gestão Demografia e Inclusão (UG DI), com funções no âmbito do encerramento do Lisboa 2020, designadamente no âmbito dos Eixos FSE, e implementação das medidas do Objetivo de Política 4 (FSE) do Lisboa 2030, remunerada pelo montante equivalente ao nível 41 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
+d) A Licenciada [nome], afeta à Unidade de Gestão Demografia e Inclusão (UG DI), com funções no âmbito do encerramento do Lisboa 2020, designadamente no âmbito dos Eixos FSE, e implementação das medidas do Objetivo de Política 4 (FSE) do Lisboa 2030, remunerada pelo montante equivalente ao nível 41 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
 
 2 - As notas curriculares dos designados fundamentam a aptidão, competência técnica, experiência profissional para o exercício do cargo e são publicadas em anexo à presente deliberação;
 
@@ -136,13 +138,13 @@ d) A Licenciada Margarida Cristina Marques Gouveia Barata, afeta à Unidade de G
 
 8 de maio de 2023. - A Presidente da Comissão Diretiva da Autoridade de Gestão do Programa Regional de Lisboa 2030, Teresa Almeida.
 
-Nota curricular síntese de Carla Maria Escudero Antunes
+Nota curricular síntese de [nome]
 
 I - Dados Pessoais:
 
-Nome: Carla Maria Escudero Antunes
+Nome: [nome]
 
-Data de nascimento: 21 de setembro de 1971
+Data de nascimento: [data]
 
 Naturalidade: Lisboa, Portugal.
 
@@ -178,13 +180,13 @@ Liderança e Trabalho de Equipa - GPP - Gabinete de Planeamento, Políticas e Ad
 
 Código do Procedimento Administrativo GPP - Gabinete de Planeamento, Políticas e Administração Geral -novembro e dezembro de 2018
 
-Nota curricular síntese de Tiago Manuel Conceição Mateus da Cruz
+Nota curricular síntese de [nome]
 
 1 - Dados pessoais:
 
-Nome: Tiago Manuel Conceição Mateus da Cruz;
+Nome: [nome];
 
-Data de nascimento: 30 de maio de 1973.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -220,9 +222,9 @@ Desde 2022, outubro - Coordenador do Programa Operacional Regional Lisboa 2020;
 
 2001-2008 - Técnico superior na Direção Municipal de Finanças da Câmara Municipal de Lisboa, após estágio de 12 meses;
 
-1999-2001 - Assessor da Direção da empresa "Odin Textil, Lda.";
+1999-2001 - Assessor da Direção da empresa "[nome], Lda.";
 
-1996-1998 - Chefe de Secção no Departamento Administrativo/Contabilidade da empresa "Casa Marítima - Agentes de Navegação, S. A.", após estágio de 12 meses na "Orey Antunes - Transportes e Navegação, Lda.";
+1996-1998 - Chefe de Secção no Departamento Administrativo/Contabilidade da empresa "Casa Marítima - Agentes de Navegação, S. A.", após estágio de 12 meses na "[nome] - Transportes e Navegação, Lda.";
 
 1994-1996 - Técnico na empresa "Notainfor - Contabilidade e Assessoria, Lda."
 
@@ -230,7 +232,7 @@ Desde 2022, outubro - Coordenador do Programa Operacional Regional Lisboa 2020;
 
 Membro da Ordem dos Contabilistas Certificados desde 1996.
 
-Nota Curricular Síntese de Rosalina Maria Alves de Castro
+Nota Curricular Síntese de [nome]
 
 Habilitações Literárias:
 
@@ -254,7 +256,7 @@ Desde 2021 - Coordenadora de equipa de Projeto do PORLisboa 2020
 
 1999 - 2000 - Câmara Municipal de Borba - Arquiteta da Divisão de Arquitetura, Urbanismo e Serviços Urbanos (DAUSU).
 
-1997 - 1998 - Execução em parceria do projeto de arquitetura do Complexo Habitacional Rosa do Tejo, cooperativa de habitação CRL, ZI do Parque das Nações.
+1997 - 1998 - Execução em parceria do projeto de arquitetura do Complexo Habitacional [nome], cooperativa de habitação CRL, ZI do Parque das Nações.
 
 1997 - Câmara Municipal das Lajes do Pico - Arquiteta coordenadora do Plano de Pormenor de Salvaguarda das Lajes do Pico.
 
@@ -266,56 +268,8 @@ Desde 2021 - Coordenadora de equipa de Projeto do PORLisboa 2020
 
 1990 - 1991 - Docente da Escola Secundária Patrício Prazeres.
 
-Nota Curricular de Margarida Cristina Marques Gouveia Barata
+Nota Curricular de [nome]
 
-1 - Habilitações Académicas
-
-1990 - Licenciatura em Gestão e Administração Pública, com especialização na área da Administração Urbana e Municipal, pelo Instituto Superior de Ciências Sociais e Políticas da UTL-Universidade Técnica de Lisboa. Trabalho de Investigação - Tese de Licenciatura subordinada ao tema "A Formação Profissional na Administração Pública".
-
-2 - Formação Profissional
-
-1988 - Curso de Gestão Pública Global ministrado pelo Sindicato dos Quadros Técnicos do Estado
-
-1989 - Curso de Modernas Técnicas de Administração e Gestão de Empresas ministrado pelo Instituto Superior Técnico
-
-1992 - Seminário Empresas, Serviços e Desenvolvimento na RLVT ministrado pela CCDRLVT
-
-1992 - Conferência Science, Technologie et Cohésion de la Communauté, Comissão Europeia, Bruxelas
-
-1996 - Curso de Desenvolvimento Regional e Planeamento Municipal ministrado pela CCDRLVT
-
-3 - Experiência Profissional
-
-Jan.90/ dez.90 - Desempenho de funções técnicas e administrativas em empresa privada do ramo da eletricidade e construção civil "João Jacinto Tomé, Lda.";
-
-3 dez.90 - Ingresso na Função pública, na Comissão de Coordenação da Região de LVT (Ministério do Planeamento e da Administração do Território) como Técnica Superior de 2.ª classe e posteriormente como Técnica Superior de 1.ª Classe, nomeada definitivamente em 25-10-1999 (D.R. II n.º 249), exercendo funções na Direção Regional de Planeamento e Desenvolvimento;
-
-Colaboração na preparação dos estudos de Avaliação do impacto das ações financiadas pelos Fundos Estruturais no período de 1986-1993, na RLVT;
-
-Técnica coordenadora da Intervenção Recuperação dos Centros Rurais, integrada no Quadro do Programa das Iniciativas de Desenvolvimento Local e na esfera de atuação do PPDR-Programa Promoção do Potencial de Desenvolvimento Regional;
-
-Técnica responsável pelo Sistema de Incentivos Regionais - SIR - inserido no Subprograma 2-Incentivos Regionais e Locais do PPDR;
-
-Colaboração no âmbito dos trabalhos de preparação do PNDES-Plano Nacional de Desenvolvimento Económico e Social e do Plano de Desenvolvimento Regional para o período 2000-2006;
-
-Colaboração no âmbito dos trabalhos de preparação e elaboração do Programa Operacional da Região de Lisboa e Vale do Tejo (PORLVT), documento a apresentar para negociação do QCA III (2000-2006) em Bruxelas;
-
-2000-2006 - Técnica Superior da Estrutura de Apoio Técnico do PORLVT-QCAIII, no âmbito das intervenções FEDER e do FSE;
-
-2007-2013 - Técnica Superior no âmbito das intervenções do QREN;
-
-2014 - Técnica Superior no âmbito das intervenções do Quadro Comunitário PT 2020, no âmbito de tipologias FEDER e FSE, com destaque para as intervenções no domínio das DLBC - Intervenções de Desenvolvimento Local de Base Comunitária;
-
-Maio 2015 - Inicio de funções como Técnica Superior na Unidade de Gestão FSE - Domínios da Inclusão Social e Emprego e Capital Humano;
-
-Desde julho 2018 - Funções como Coordenadora de Projeto do PO Regional do Lisboa 2020, na área da Unidade de Gestão: Domínio ISE-CH - UGDFSE (ISE -CH).
-
-4 - Representações
-
-i) Representante da CCDRLVT na Comissão de Acompanhamento do Projeto "Implementação e Qualificação de Agências de Desenvolvimento Regional em Portugal"-IQADE e IQADE II, inserido no PPDR-Programa de Promoção do Potencial de Desenvolvimento Regional;
-
-ii) Representante da CCDRLVT na Comissão de Acompanhamento do Programa de Iniciativa Comunitária LEADER II e acompanhamento de visitas ao local;
-
-iii) Representante da CCDRLVT no Grupo de Trabalho de Avaliação do contributo do PT 2020 para a melhoria do Sucesso Escolar, redução do Abandono Escolar precoce e melhoria da Empregabilidade dos jovens, coordenado pelo POCH e ADC.
+[…]
 
 316476521

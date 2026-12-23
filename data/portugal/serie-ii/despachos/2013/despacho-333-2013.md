@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1794151:por
 title: Despacho n.º 333/2013
 short_title: null
-summary: Licenciada Maria Teresa de Araújo Matos - designação, em regime de substituição, no cargo de chefe de Divisão de
-  Gestão de Recursos Materiais e Financeiros
+summary: Licenciada [nome] - designação, em regime de substituição, no cargo de chefe de Divisão de Gestão de Recursos Materiais
+  e Financeiros
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ O [Decreto-Lei n.º 163/2012](https://diariodarepublica.pt/dr/detalhe/decreto-le
 
 Considerando a vacatura do cargo de Chefe de Divisão de Gestão de Recursos Materiais e Financeiros da Direção-Geral da Política de Justiça, torna-se necessário proceder à designação, em regime de substituição, de um chefe de divisão até à designação de novo titular, de modo a assegurar o regular funcionamento dos serviços.
 
-Considerando que a licenciada Maria Teresa de Araújo Matos reúne o perfil profissional adequado e ser dotada da necessária competência e aptidão para o exercício da função, conforme resulta da respetiva nota curricular anexa ao presente despacho:
+Considerando que a licenciada [nome] reúne o perfil profissional adequado e ser dotada da necessária competência e aptidão para o exercício da função, conforme resulta da respetiva nota curricular anexa ao presente despacho:
 
-1 - Designo, em regime de substituição, no cargo de Chefe de Divisão de Gestão de Recursos Materiais e Financeiros da Direção-Geral da Política de Justiça, a licenciada Maria Teresa de Araújo Matos, técnica superior do Instituto das Tecnologias de Informação na Justiça, atual, I. P., ao abrigo dos artigos 7.º, 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
+1 - Designo, em regime de substituição, no cargo de Chefe de Divisão de Gestão de Recursos Materiais e Financeiros da Direção-Geral da Política de Justiça, a licenciada [nome], técnica superior do Instituto das Tecnologias de Informação na Justiça, atual, I. P., ao abrigo dos artigos 7.º, 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
 
 2 - O presente despacho produz efeitos a 1 de janeiro de 2013.
 
@@ -109,34 +111,6 @@ Considerando que a licenciada Maria Teresa de Araújo Matos reúne o perfil prof
 
 Nota curricular
 
-Nome: Maria Teresa de Araújo Matos
-
-Data de Nascimento: 02/07/1960
-
-Formação Académica:
-
-Licenciatura em Contabilidade e Administração no ramo da Fiscalidade, pelo Instituto Superior de Contabilidade e Administração de Lisboa (ISCAL);
-
-Componente curricular do Mestrado em Economia Social e Solidária, pelo Instituto Superior de Ciências do Trabalho e da Empresa - Instituto Universitário de Lisboa (ISCTE-IUL).
-
-Formação Profissional:
-
-Frequência de diversas ações de formação profissional nas áreas da administração pública, gestão e finanças;
-
-Participação em diversos grupos de trabalho em matérias atinentes ao exercício das suas funções.
-
-Experiência Profissional:
-
-1980 - Início de funções como eventual no Gabinete do Registo Nacional (GRN);
-
-1987 - Ingresso na administração pública, como técnica auxiliar de 2.ªclasse do Gabinete de Estudos e Planeamento do Ministério da Justiça (GEPMJ);
-
-2006 - Ingresso na carreira técnica da Direção-Geral da Política da Justiça (DGPJ);
-
-2007 - Ingresso na carreira técnica superior da Direção-Geral da Política da Justiça (DGPJ);
-
-2010 - Em regime de mobilidade desempenhou funções como técnica superior na Estrutura de Missão para a Gestão de Fundos Comunitários do Ministério da Administração Interna (EMGFC-MAI);
-
-2010 - Atual - Ingresso na carreira técnica superior do Instituto das Tecnologias de Informação na Justiça (ITIJ).
+[…]
 
 206635531

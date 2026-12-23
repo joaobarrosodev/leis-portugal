@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1001/2002
 
-Deliberação n.º 1001/2002. - Delegação de competências da comissão executiva na delegada regional do Alentejo. - A comissão executiva deste Instituto, nos termos e ao abrigo do disposto nos artigos 12.º, n.º 2, e 21.º, n.º 3, do Estatuto do Instituto do Emprego e Formação Profissional (IEFP), aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e no artigo 35.º, n.º 2, do CPA, sem prejuízo do direito de avocação, delibera delegar na delegada regional do Alentejo, Dr.ª Maria Gabriela Caixeiro Martins da Silva, competência para, na área da respectiva região, exercer os seguintes poderes:
+Deliberação n.º 1001/2002. - Delegação de competências da comissão executiva na delegada regional do Alentejo. - A comissão executiva deste Instituto, nos termos e ao abrigo do disposto nos artigos 12.º, n.º 2, e 21.º, n.º 3, do Estatuto do Instituto do Emprego e Formação Profissional (IEFP), aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e no artigo 35.º, n.º 2, do CPA, sem prejuízo do direito de avocação, delibera delegar na delegada regional do Alentejo, Dr.ª [nome], competência para, na área da respectiva região, exercer os seguintes poderes:
 
 1 - Outorgar e rescindir os contratos de concessão de incentivos, autorizar as despesas, promover o reembolso dos incentivos concedidos, no âmbito da [Portaria n.º 1122/99](https://diariodarepublica.pt/dr/detalhe/portaria/1122-1999-291898), de 29 de Dezembro, com as alterações introduzidas pela [Portaria n.º 664/2001](https://diariodarepublica.pt/dr/detalhe/portaria/664-2001-348688), de 28 de Junho (Fundo de Apoio ao Investimento no Alentejo - FAIA), recorrendo, se necessário, à cobrança coerciva através do envio às repartições de finanças competentes dos pedidos de execução, acompanhados da documentação adequada.
 

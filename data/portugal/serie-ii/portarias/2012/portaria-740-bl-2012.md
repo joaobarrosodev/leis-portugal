@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 A Igreja de São Bartolomeu da Charneca foi construída no século XVII, sobre um templo dedicado ao Espírito Santo do qual restaram alguns elementos góticos e manuelinos integrados na construção atual.
 
-O edifício, de linhas singelas, sofreu alterações relevantes após o terramoto de 1755, mas o seu interior conserva a riqueza artística e o impacto da campanha decorativa barroca de finais de Seiscentos. Para além dos diversos elementos de talha, as paredes estão revestidas por lambris de azulejo de padrão enxaquetado em verde e branco encimados por um ciclo de telas seiscentistas atribuíveis ao pintor régio Bento Coelho da Silveira. Na capela-mor destacam-se sobretudo os painéis de azulejos figurativos azuis e brancos pintados por Gabriel del Barco, datados de 1696.
+O edifício, de linhas singelas, sofreu alterações relevantes após o terramoto de 1755, mas o seu interior conserva a riqueza artística e o impacto da campanha decorativa barroca de finais de Seiscentos. Para além dos diversos elementos de talha, as paredes estão revestidas por lambris de azulejo de padrão enxaquetado em verde e branco encimados por um ciclo de telas seiscentistas atribuíveis ao pintor régio [nome]. Na capela-mor destacam-se sobretudo os painéis de azulejos figurativos azuis e brancos pintados por [nome], datados de 1696.
 
 A classificação da Igreja de São Bartolomeu da Charneca reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bom, o seu interesse como testemunho simbólico ou religioso, o seu valor estético, técnico e material intrínseco e a sua conceção arquitetónica e urbanística.
 

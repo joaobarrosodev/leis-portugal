@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Quadro de oficiais MED:
 
 Tenente:
 
-ALF MED (130179-K) Jorge Humberto Correia Guardado, ISFA.
+ALF MED ([número]) [nome], ISFA.
 
-ALF MED (130180-C) Bruno Miguel Baião Fidalgo Ferreira, BA1.
+ALF MED ([número]) [nome], BA1.
 
-ALF MED (130173-L) Maria Leonor Brito de Arriaga Correia Guedes, BA1.
+ALF MED ([número]) [nome], BA1.
 
-ALF MED (130178-A) Luís Carlos Cascais Moreira de Ascenção Gargate, BA6.
+ALF MED ([número]) [nome], BA6.
 
-ALF MED (130164-A) Edite Maria Ferreira Mendes Cardoso e Serra, ISFA.
+ALF MED ([número]) [nome], ISFA.
 
-ALF MED (130172-B) Ana Maria Almeida, BA5.
+ALF MED ([número]) [nome], BA5.
 
-ALF MED (130165-K) Elsa Maria Cortez Fonseca, BA11.
+ALF MED ([número]) [nome], BA11.
 
-ALF MED (130176-E) Cláudio Alexandre da Silva Caiado, CFMTFA.
+ALF MED ([número]) [nome], CFMTFA.
 
 Contam a antiguidade desde 1 de Outubro de 1999 e os efeitos administrativos desde 15 de Dezembro de 2000.
 

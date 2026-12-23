@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -963,16 +965,16 @@ O presente Regulamento entra em vigor no quinto dia após a sua publicação no 
 | v) Entidades exteriores ao concelho | 31,87 |
 | vi) Escolas de natação e Associações/Clubes do concelho | 21,38 |
 | d) Na utilização das piscinas municipais, os grupos organizados de instituições pertencentes ao Concelho têm entrada gratuita e os restantes um desconto de 50 % sobre os preços em vigor, desde que previamente autorizados | |
-| e) Sábados e Domingos Diurno | |
+| e) Sábados e [nome] | |
 | i) Escolas do 2.º e 3.º Ciclo do Ensino Básico e Secundário | 23,69 |
 | ii) Instituições de Solidariedade Social do Concelho e outras Associações e Organizações (ONGs) de Solidariedade, de apoio ao desenvolvimento local e social e educacional (quando não for cobrada taxa ao praticante) | Grátis |
 | iii) Equipas/grupos de deficientes | Grátis |
 | iv) Serviços Sociais dos Trabalhadores do Município de V. Novas | Grátis |
 | v) Entidades exteriores ao concelho | 35,55 |
 | vi) Escolas de natação e Associações/Clubes do concelho | 26,72 |
-| f) Entradas individuais - Sábados e Domingos Período diurno - por cada período de 40 minutos | |
+| f) Entradas individuais - Sábados e [nome] diurno - por cada período de 40 minutos | |
 | i) Entradas individuais - a partir dos 12 anos | 1,84 |
-| g) Sábados e Domingos Noturno | |
+| g) Sábados e [nome] | |
 | i) Escolas do 2.º e 3.º Ciclo do Ensino Básico e Secundário | 32,06 |
 | ii) Instituições de Solidariedade Social do Concelho e outras Associações e Organizações (ONGs) de Solidariedade, de apoio ao desenvolvimento local e social e educacional (quando não for cobrada taxa ao praticante) | Grátis |
 | iii) Equipas/grupos de deficientes | Grátis |
@@ -1579,16 +1581,16 @@ Município de Vendas Novas
 | v) Entidades exteriores ao concelho | 30,91 | 5,94 | 18,69 | 1,29 | 31,87 | 31,87 |
 | vi) Escolas de natação e Associações/Clubes do concelho | 20,74 | 3,23 | 18,15 | 1,00 | 21,38 | 21,38 |
 | d) Na utilização das piscinas municipais, os grupos organizados de instituições pertencentes ao Concelho têm entrada gratuita e os restantes um desconto de 50 % sobre os preços em vigor, desde que previamente autorizados | | | | | | |
-| e) Sábados e Domingos Diurno | | | | | | |
+| e) Sábados e [nome] | | | | | | |
 | i) Escolas do 2.º e 3.º Ciclo do Ensino Básico e Secundário | 22,98 | 5,16 | 18,53 | 1,00 | 23,69 | 23,69 |
 | ii) Instituições de Solidariedade Social do Concelho e outras Associações e Organizações (ONGs) de Solidariedade, de apoio ao desenvolvimento local e social e educacional (quando não for cobrada taxa ao praticante) | Grátis | | | | Grátis | Grátis |
 | iii) Equipas/grupos de deficientes | Grátis | | | | Grátis | Grátis |
 | iv) Serviços Sociais dos Trabalhadores do Município de V. Novas | Grátis | | | | Grátis | Grátis |
 | v) Entidades exteriores ao concelho | 34,48 | 6,94 | 18,69 | 1,39 | 35,55 | 35,55 |
 | vi) Escolas de natação e Associações/Clubes do concelho | 25,92 | 5,16 | 18,53 | 1,13 | 26,72 | 26,72 |
-| f) Entradas individuais - Sábados e Domingos Período diurno - por cada período de 40 minutos | | | | | | |
+| f) Entradas individuais - Sábados e [nome] diurno - por cada período de 40 minutos | | | | | | |
 | i) Entradas individuais - a partir dos 12 anos | 1,78 | 0,24 | 1,60 | 1,00 | 1,84 | 1,84 |
-| g) Sábados e Domingos Noturno | | | | | | |
+| g) Sábados e [nome] | | | | | | |
 | i) Escolas do 2.º e 3.º Ciclo do Ensino Básico e Secundário | 31,10 | 5,94 | 18,69 | 1,30 | 32,06 | 32,06 |
 | ii) Instituições de Solidariedade Social do Concelho e outras Associações e Organizações (ONGs) de Solidariedade, de apoio ao desenvolvimento local e social e educacional (quando não for cobrada taxa ao praticante) | Grátis | | | | Grátis | Grátis |
 | iii) Equipas/grupos de deficientes | Grátis | | | | Grátis | Grátis |

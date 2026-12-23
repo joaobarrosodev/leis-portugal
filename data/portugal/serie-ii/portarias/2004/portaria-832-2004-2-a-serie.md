@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 832/2004 (2.ª série)
 
-Portaria n.º 832/2004 (2.ª série). - Pela portaria n.º 1201/2000 (2.ª série), de 28 de Julho, publicada no Diário da República, 2.ª série, n.º 184, de 10 de Agosto de 2000, foi autorizada a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao Lar D. Pedro V do edifício onde funcionou o Tribunal da Praia da Vitória, sito no Largo do Conde da Praia, freguesia de Santa Cruz, concelho de Praia da Vitória, inscrito na matriz predial urbana da referida freguesia sob o artigo 613, descrito na Conservatória do Registo Predial de Praia da Vitória sob o n.º 02686/030197, destinado à prossecução dos fins prosseguidos pelo citado Lar, mediante a compensação de 15 000 000$.
+Portaria n.º 832/2004 (2.ª série). - Pela portaria n.º 1201/2000 (2.ª série), de 28 de Julho, publicada no Diário da República, 2.ª série, n.º 184, de 10 de Agosto de 2000, foi autorizada a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao Lar [nome] V do edifício onde funcionou o Tribunal da Praia da Vitória, sito no Largo do Conde da Praia, freguesia de Santa Cruz, concelho de Praia da Vitória, inscrito na matriz predial urbana da referida freguesia sob o artigo [número], descrito na Conservatória do Registo Predial de Praia da Vitória sob o n.º [número], destinado à prossecução dos fins prosseguidos pelo citado Lar, mediante a compensação de 15 000 000$.
 
 Pelo n.º 4.º da referida portaria a cessão fica sujeita ao estipulado no artigo 2.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, revertendo o prédio à posse do Estado se no prazo de dois anos não for afecto ao fim que justifica a cessão.
 

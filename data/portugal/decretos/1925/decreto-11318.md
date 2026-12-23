@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11318-1925-203418
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11318-1925-203418
+  content_url: https://files.diariodarepublica.pt/1s/1925/12/26100/18031803.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:52:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c3c221221d1a2600b2580704fdcf9f1469c0b64ae37fd5233fb6b9cd0deb709
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:52:15Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11318
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26100/18031803.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26100/18031803.pdf)
+
+Considerando indispensável e conveniente para os interêsses do Estado, da fiscalização e das populações interessadas alterar em relação às ilhas adjacentes o preço legal de 815 estabelecido pela condição 3.º do artigo 1.º do decreto n.º 11:078, de 15 de Setembro último, para a venda ao público de fósforos de fabrico nacional; usando das autorizações concedidas ao Govêrno pela Jei n.º 1:770: hei por bem decretar o seguinte: o
+
+Art. 1.º É fixado, de um modo geral, em mais 405 sôbre o preço de venda no continente o preço legal de venda ao público, nas ilhas adjacentes, de cada caixinha de quarenta fósforos de produção nacional.
+
+Art. 2.º A inobservância do disposto no artigo anterior constitui delito de transgressio, que será punido nos termos do decreto n.º 2 de 27 de Setembro de 1894 o mais legislação aplicável.
+
+s 1803 Art. 8.º fiste decreto entra imediatamente em vigor o revoga a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 7 de Dezembro de 1925. — MaxveL Terxema Gomes — António Alberto Toôrres Garcia.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ Edital n.º 255/2004 (2.ª série) - AP. - Dr. António Carlos Figueiredo, presi
 
 Torna público que, em cumprimento das deliberações da Câmara Municipal de 10 de Fevereiro de 2004 e da Assembleia Municipal de 27 de Fevereiro de 2004, foi aprovado o Regulamento de Resíduos Sólidos, Higiene e Limpeza Pública, o qual entra em vigor no prazo de 30 dias após a sua publicação no Diário da República.
 
-Para constar se lavrou este edital e outros de igual teor, que vão ser afixados nos locais do costume e ainda nos jornais Notícias de Lafões e Gazeta da Beira.
+Para constar se lavrou este edital e outros de igual teor, que vão ser afixados nos locais do costume e ainda nos jornais Notícias de [nome].
 
 3 de Março de 2004. - O Presidente da Câmara, António Carlos Figueiredo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,13 +116,13 @@ Delegação de competências do conselho diretivo do INE, I. P., nos diretores d
 
 Ao abrigo do disposto no artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, nos artigos 44.º a 50.º do Código do Procedimento Administrativo, no artigo 109.º do Código dos Contratos Públicos, no artigo 29.º da [Lei n.º 22/2008](https://diariodarepublica.pt/dr/detalhe/lei/22-2008-249237), de 13 de maio e no n.º 4 do artigo 7.º do [Decreto-Lei n.º 136/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2012-178531), de 2 de julho, o Conselho Diretivo do Instituto Nacional de Estatística delibera delegar as seguintes competências:
 
-1 - Nos Diretores de Departamento: Paulo Jesus Saraiva Santos, Sónia Manuela Ferreira Leite Soutelo Torres e Pedro Miguel Guerreiro Oliveira; nos Diretores-adjuntos: Paulo Jorge Conceição Henriques e Idílio Luís Freire; nos Delegados: Paulo José Gomes de Brito, Gilberto Inácio Cavaco, António Pedro Mendonça Martins Remelhe e Nuno Brito Simões Vasco; nos Diretores de Serviço diretamente dependentes do Conselho Diretivo: Rui Filipe Vieira Pedroso Pimenta, Maria Conceição Correntes Veiga, Magda Fernanda Martins Ribeiro, Ana Dulce Duarte Pinto, Maria Manuela Ribeiro Martins e José Alberto Pinto Martins e na Coordenadora da equipa de projeto: Paula Cristina Pinto Paulino, na Secretária do Conselho Superior de Estatística: Cláudia Conceição Mendes Antunes Pina.
+1 - Nos Diretores de Departamento: [nome], [nome]; nos Diretores-adjuntos: [nome]; nos Delegados: [nome], [nome], [nome]; nos Diretores de Serviço diretamente dependentes do Conselho Diretivo: [nome], [nome], [nome], [nome], [nome] e na Coordenadora da equipa de projeto: [nome], na Secretária do Conselho Superior de Estatística: [nome].
 
 a) A autorização prévia das deslocações em território nacional, bem como o processamento das respetivas despesas de transporte e ajudas de custo;
 
 b) A autorização do processamento das despesas de transporte e ajudas de custo nas deslocações ao estrangeiro.
 
-2 - No diretor-adjunto do Departamento de Administração Financeira e Patrimonial, Paulo Jorge da Conceição Henriques:
+2 - No diretor-adjunto do Departamento de Administração Financeira e Patrimonial, [nome]:
 
 a) A autorização das despesas de táxi efetuadas, a título excecional, pelos representantes da Direção Regional de Estatística da Madeira ou do Serviço Regional de Estatística dos Açores no Conselho Superior de Estatística, nas deslocações em serviço, nomeadamente quando, fundamentadamente, não seja possível a deslocação em transportes públicos, de acordo com o previsto no regime de ajudas de custo ([Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril);
 
@@ -130,9 +132,9 @@ c) Realizar pagamentos até aos montantes máximos referidos na alínea b) do n.
 
 E ainda:
 
-a) Subdelega no Diretor do Serviço de Logística, José Júlio da Costa Robalo, autorização de despesas correntes inscritas no orçamento de funcionamento, até ao valor de € 2 500,00, acrescido de IVA à taxa legal em vigor, por despesa.
+a) Subdelega no Diretor do Serviço de Logística, [nome], autorização de despesas correntes inscritas no orçamento de funcionamento, até ao valor de € 2 500,00, acrescido de IVA à taxa legal em vigor, por despesa.
 
-3 - No diretor de serviço do Departamento de Recursos Humanos, Rui Filipe Vieira Pedroso Pimenta:
+3 - No diretor de serviço do Departamento de Recursos Humanos, [nome]:
 
 a) A assinatura e rescisão dos contratos de trabalho, incluindo os contratos de teletrabalho, dos acordos de cedência de interesse público, dos contratos de prestação de serviços a celebrar com os entrevistadores, dos contratos de bolsa e dos protocolos de estágios profissionais;
 
@@ -144,19 +146,19 @@ d) A qualificação dos acidentes de serviço e a autorização do respetivo pro
 
 4 - Delegar a competência para a assinatura e rescisão dos contratos de prestação de serviços a celebrar com os entrevistadores ou recenseadores, nas respetivas áreas geográficas (NUTS II), nos seguintes dirigentes:
 
-a) Paulo de Jesus Saraiva dos Santos, Diretor do Departamento de Recolha e Gestão de Dados (Área Metropolitana de Lisboa, Região Autónoma dos Açores e Região Autónoma da Madeira);
+a) [nome], Diretor do Departamento de Recolha e Gestão de Dados (Área Metropolitana de Lisboa, Região Autónoma dos Açores e Região Autónoma da Madeira);
 
-b) António Pedro Mendonça Martins Remelhe, Delegado da Delegação do INE do Porto (Região Norte);
+b) [nome], Delegado da Delegação do [nome] (Região Norte);
 
-c) Paulo José Gomes Brito, Delegado da Delegação do INE de Coimbra (Região Centro);
+c) [nome], Delegado da Delegação do [nome] (Região Centro);
 
-d) Gilberto Inácio Cavaco, Delegado da Delegação do INE de Évora (Região do Alentejo);
+d) [nome], Delegado da Delegação do [nome] (Região do Alentejo);
 
-e) Nuno Brito Simões Vasco, Delegado da Delegação do INE de Faro (Região do Algarve).
+e) [nome], Delegado da Delegação do [nome] (Região do Algarve).
 
-5 - Delegar no Diretor do Departamento de Recolha e Gestão de Dados, Paulo Jesus Saraiva Santos, a instrução de processos de contraordenação estatística e aplicação das respetivas coimas.
+5 - Delegar no Diretor do Departamento de Recolha e Gestão de Dados, [nome], a instrução de processos de contraordenação estatística e aplicação das respetivas coimas.
 
-6 - Delegar na Diretora do Núcleo de Comunicação às Empresas do Departamento de Recolha e Gestão de Dados, Glória Jesus Santos Carrilho, competência de assinatura para instrução de processos de contraordenação estatística, designadamente:
+6 - Delegar na Diretora do Núcleo de Comunicação às Empresas do Departamento de Recolha e Gestão de Dados, [nome], competência de assinatura para instrução de processos de contraordenação estatística, designadamente:
 
 a) Assinatura de notificações dos processos de contraordenação estatística e expediente relacionado;
 

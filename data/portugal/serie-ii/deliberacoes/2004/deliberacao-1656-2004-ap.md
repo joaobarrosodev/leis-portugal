@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Deliberação n.º 1656/2004 - AP. - Por deliberação do presidente do conselho
 
 Técnica de diagnóstico e terapêutica (cardiopneumologia):
 
-Elisabete Pereira dos Santos - 2 de Maio de 2004.
+[nome] - 2 de Maio de 2004.
 
 Técnica de diagnóstico e terapêutica (farmácia):
 
-Tatiana Sofia da Quinta Vidal Aguiar - 2 de Maio de 2004.
+[nome] - 2 de Maio de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

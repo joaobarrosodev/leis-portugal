@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,14 +140,14 @@ b) Possuir experiência docente no ensino superior.
 
 Júri do concurso:
 
-Presidente - Mestre Jorge Manuel Fraga de Mendonça, professor-adjunto da Escola Superior de Educação de Viseu.
+Presidente - Mestre [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
 Vogais efectivos:
 
-Mestre Dulce Ricardina Mendes de Barros, professora-adjunta da Escola Superior de Educação de Viseu.
+Mestre [nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
-Mestre Luís Filipe Ferreira da Bandeira Calheiros, professor-adjunto da Escola Superior de Educação de Viseu.
+Mestre [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
-Vogal suplente - Mestre Francisco Rúbio, professor-adjunto da Escola Superior de Educação de Coimbra.
+Vogal suplente - Mestre [nome], professor-adjunto da Escola Superior de Educação de Coimbra.
 
 12 de Julho de 2005. - O Presidente, João Pedro de Barros.

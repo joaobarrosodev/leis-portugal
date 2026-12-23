@@ -4,7 +4,7 @@ id: pt:dre:207539995:por
 title: Deliberação n.º 176/2023
 short_title: null
 summary: Delegação de competências no presidente do conselho científico do Instituto de Educação da Universidade de Lisboa,
-  Prof. Doutor Luís Miguel de Figueiredo Silva de Carvalho
+  Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 176/2023
 
-O Conselho Científico do Instituto de Educação da Universidade de Lisboa, na sua reunião de 26 de janeiro de 2023, ao abrigo do disposto do n.º 3 do artigo 31.º dos respetivos estatutos, publicados em anexo ao [Despacho n.º 16290/2013](https://diariodarepublica.pt/dr/detalhe/despacho/16290-2013-3648498) no Diário da República, 2.ª série, n.º 243, de 16 de dezembro, e ainda nos termos do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, deliberou delegar no seu Presidente, Professor Doutor Luís Miguel de Figueiredo Silva de Carvalho, as seguinte competências:
+O Conselho Científico do Instituto de Educação da Universidade de Lisboa, na sua reunião de 26 de janeiro de 2023, ao abrigo do disposto do n.º 3 do artigo 31.º dos respetivos estatutos, publicados em anexo ao [Despacho n.º 16290/2013](https://diariodarepublica.pt/dr/detalhe/despacho/16290-2013-3648498) no Diário da República, 2.ª série, n.º 243, de 16 de dezembro, e ainda nos termos do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, deliberou delegar no seu Presidente, Professor Doutor [nome], as seguinte competências:
 
 a) Designar o júri a que se refere o n.º 1 do artigo 16.º do Regulamento de Ingresso e Acesso para Estudantes Internacionais da Universidade de Lisboa;
 

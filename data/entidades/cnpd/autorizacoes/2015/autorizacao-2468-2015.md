@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75313
 title: Autorização da CNPD n.º 2468/2015
 short_title: null
-summary: José Carlos Diez Carvalho — Gestão de processos clínicos e prescrição medicamentosa eletrónica.
+summary: '[nome] — Gestão de processos clínicos e prescrição medicamentosa eletrónica.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Carlos Diez Carvalho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 2112/2015 | 1 p
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 2468/2015 1 - O Pedido
-José Carlos Diez Carvalho, notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome], notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Como dados pessoais registados indicam-se: Dados de saúde, marcação de consultas e facturação, tais como: Fotografia, nome completo, data de nascimento, morada completa, nacionalidade, género, estado civil, filiação, n.º do Serviço Nacional de Saúde, subsistemas de saúde, seguros de saúde, número do Cartão do Cidadão/Bilhete de
 Identidade/Passaporte, Número de Identificação Fiscal, contacto de telemóvel/telefone, email, profissão, local de profissão, habilitações literárias e formação, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, alergias, dados biométricos e vitais, dados sobre os medicamentos prescritos, dados da receita, número da receita, data da prescrição, tipo de receita: renovável/não renovável, notas e avaliação de enfermagem, pareceres médicos, actos médicos, processo cirúrgico). São ainda registados os dados de marcação e de faturação.
@@ -151,7 +151,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo n° 2112/2015 | 5
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável: José Carlos Diez Carvalho
+Responsável: [nome]
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Categorias de dados pessoais tratados: dados requeridos, com a especificação de que os relativos a: fotografia, estado civil, profissão, local de profissão, habilitações literárias e formação e dados biométricos apenas podem ser recolhidos facultativamente. Acrescem os dados enunciados no artigo 7° da Portaria n° 198/2011, de 18 de maio, alterada pela
 Portaria n.° 46/2012, de 13 de fevereiro.

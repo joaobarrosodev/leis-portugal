@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1212/2003 - AP. - Por deliberação do conselho de administração de 23 de Julho de 2003:
 
-João José Arrobas Cardoso das Neves, assistente graduado de ortopedia - autorizada a cessação do regime de exclusividade de quarenta e duas horas semanais, com efeitos a partir de 1 de Agosto de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de ortopedia - autorizada a cessação do regime de exclusividade de quarenta e duas horas semanais, com efeitos a partir de 1 de Agosto de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Agosto de 2003. - O Director, Alfredo Lacerda Cabral.

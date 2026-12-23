@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35853-1946-150720
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35853-1946-150720
+  content_url: https://files.diariodarepublica.pt/1s/1946/09/20300/08220822.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:44:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c261883ee3544ec9e9f40350a3fcac908fc446faa8802609ac9b2443debeb5ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:44:56Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35853
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/20300/08220822.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/20300/08220822.pdf)
+
+Tendo-se verificado na execução das portarias n.º 7, de 1 de Setembro de 1945, e 17, de 23 de Outubro do mesmo ano, publicadas respectivamente em Moçambique e Angola, que na fixação do quantitativo do subsídio de estudo na metrópole, criado pelas mesmas portarias, se deve atender ao número de filhos a cargo dos pais dos pretendentes, como já está estabelecido para determinação do limite de proventos até ao qual pode ser feita a sua concessão ;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português, e nos termos do seu 82., por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. O quantitativo do subsídio de estudo na metrópole, instituído em Moçambique pela portaria n.º 7, de 1 de Setembro de 1945, e em Angola pela portaria n.º 17, de 23 de Outubro do mesmo ano, será de 5008 mensais por cada aluno que siga na metrópole os cursos referidos no artigo 1.º das mesmas portarias, podendo-ser elevado até 1.000$ quando destinado a órfãos sem rendimentos ou quando os proventos dos pais não excedam 3.500 líquidos mensais em Moçambique ou 2.100,00 líquidos mensais em Angola.
+
+§ único. Os limites dos proventos fixados na parte final do corpo do presente artigo serão aumentados de 5008 por cada filho legitimo, de menor idade, a cargo dos pais na colónia ou na metrópole, para cuja educação não seja dado subsídio pelo Estado.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» das colónias de Angola e Moçambique.
+
+Paços do Governo da República, 7 de Setembro de 1946. — AntTÓNiIO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Marcello José das Neves Alves Caetano.

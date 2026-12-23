@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -427,7 +429,7 @@ Campo 8 - Data da transmissão
 
 . Remuneração convencional do capital social (artigo 81.º da lei n.º 67-A/2007, de 31 de Dezembro);
 
-. Eliminação da dupla tributação económica dos lucros distribuídos por sociedades residentes nos PALOP e Timor-Leste (artigo 42.º do EBF);
+. Eliminação da dupla tributação económica dos lucros distribuídos por sociedades residentes nos [morada] (artigo 42.º do EBF);
 
 . Majorações aplicadas nos termos dos incentivos fiscais à interioridade [artigo 43.º, n.º 1, alíneas c) e d) do EBF];
 

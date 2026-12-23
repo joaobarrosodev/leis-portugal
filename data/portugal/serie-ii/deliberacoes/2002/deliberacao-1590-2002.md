@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1590/2002
 
-Deliberação n.º 1590/2002. - Prosseguindo a orientação já anteriormente traçada no sentido de uma descentralização progressiva de poderes e responsabilidades que o disponibilize para as missões de concepção e estruturação estratégicas deste Instituto, o conselho de direcção do INEM deliberou, ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, delegar na Dr.ª Alice da Conceição Zamora Lúzio, a quem foi atribuída a função de coordenar os serviços do INEM na região de saúde do Centro, os poderes seguintes, os quais devem ser exercidos relativamente aos assuntos respeitantes aos mesmos serviços:
+Deliberação n.º 1590/2002. - Prosseguindo a orientação já anteriormente traçada no sentido de uma descentralização progressiva de poderes e responsabilidades que o disponibilize para as missões de concepção e estruturação estratégicas deste Instituto, o conselho de direcção do INEM deliberou, ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, delegar na Dr.ª [nome], a quem foi atribuída a função de coordenar os serviços do INEM na região de saúde do Centro, os poderes seguintes, os quais devem ser exercidos relativamente aos assuntos respeitantes aos mesmos serviços:
 
 1 - Determinar a prestação de trabalho extraordinário sempre que, por razões de imperiosa urgência, não seja viável a obtenção atempada de autorização prévia para a mesma prestação, devendo nesses casos a decisão ser submetida a ratificação do conselho de direcção;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Declaração de utilidade pública e urgência da expropriação de uma parcela 
 
 Manuel Jorge Séneca da Luz Valamatos dos Reis, Presidente da Câmara Municipal de Abrantes:
 
-Torna público que a Assembleia Municipal de Abrantes, por deliberação tomada na sessão realizada no dia 23-02-2024, por solicitação da Câmara Municipal, em cumprimento da deliberação camarária de 07-02-2024, deliberou declarar a utilidade pública e urgência da expropriação de uma parcela de terreno, com a área de 1.822 m2, sita em Pego, na mesma freguesia, deste concelho, a desanexar do prédio urbano inscrito na matriz predial rústica sob o artigo 4 da seção P, e do descrito na Conservatória do Registo Predial de Abrantes sob o n.º 00101. O prédio é propriedade de Maria Inês Lisboa Moura Neves e Rita Maria Proença Lisboa Moura Neves, com reserva de usufruto vitalícia a favor de Maria Stela de Castro e Ataíde Proença Lisboa Moura Neves.
+Torna público que a Assembleia Municipal de Abrantes, por deliberação tomada na sessão realizada no dia 23-02-2024, por solicitação da Câmara Municipal, em cumprimento da deliberação camarária de 07-02-2024, deliberou declarar a utilidade pública e urgência da expropriação de uma parcela de terreno, com a área de 1.822 m2, sita em Pego, na mesma freguesia, deste concelho, a desanexar do prédio urbano inscrito na matriz predial rústica sob o artigo [número] da seção P, e do descrito na Conservatória do Registo Predial de Abrantes sob o n.º [número]. O prédio é propriedade de [nome], com reserva de usufruto vitalícia a favor de [nome].
 
 A urgência desta expropriação fundamenta-se na necessidade das obras de urbanização serem consideradas absolutamente indispensáveis à ampliação do cemitério, tendo em conta a situação existente e a consequente impossibilidade de dar resposta às necessidades daquela freguesia, a previsão dos encargos a suportar com a presente expropriação é de 61.185€ (sessenta e um mil cento e oitenta e cinco euros), conforme relatório elaborado por perito da lista oficial, a parcela está definida no Plano de Urbanização do Pego como solo urbanizável - espaços de uso especial - equipamento proposto, considerando-se assim a sua aquisição necessária para concretização de plano de urbanização.
 

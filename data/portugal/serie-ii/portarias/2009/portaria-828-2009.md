@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1728061:por
 title: Portaria n.º 828/2009
 short_title: null
-summary: Nomeação do capitão-de-fragata Boliqueime da Conceição
+summary: Nomeação do capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 828/2009
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, nomear o capitão-de-fragata M (24386) Fernando Manuel Boliqueime da Conceição no cargo «OMN PPX 0030 - Staff Officer Maritime Operations» no CC-MAR HQ, em Northwood, Reino Unido, em substituição do capitão-de-mar-e-guerra M (22080) Fernando Jorge Ferreira Seuanes, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, nomear o capitão-de-fragata M ([número]) [nome] no cargo «OMN PPX 0030 - Staff Officer Maritime Operations» no CC-MAR HQ, em Northwood, Reino Unido, em substituição do capitão-de-mar-e-guerra M ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma.
 

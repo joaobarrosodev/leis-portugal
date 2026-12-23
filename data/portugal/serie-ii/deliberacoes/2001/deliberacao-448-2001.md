@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,10 +102,10 @@ validation:
 
 Deliberação n.º 448/2001. - Torna-se público que o conselho administrativo do Instituto Superior de Contabilidade e Administração de Coimbra, em reunião de 8 de Fevereiro de 2001, deliberou, ao abrigo do estatuído no artigo 23.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro:
 
-1 - Delegar no presidente do conselho administrativo, professor-adjunto mestre José Manuel Seabra Benzinho da Silva, as competências que lhe estão atribuídas para a prática de todos os actos decisórios no âmbito do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
+1 - Delegar no presidente do conselho administrativo, professor-adjunto mestre [nome], as competências que lhe estão atribuídas para a prática de todos os actos decisórios no âmbito do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-2 - Delegar no vice-presidente do conselho administrativo, professor-adjunto engenheiro Fausto Luís Gomes do Carmo Rocha, a competência para autorizar a realização de despesas com aquisição de serviço e bens até ao montante de 500 contos.
+2 - Delegar no vice-presidente do conselho administrativo, professor-adjunto engenheiro [nome], a competência para autorizar a realização de despesas com aquisição de serviço e bens até ao montante de 500 contos.
 
-3 - Delegar no secretário, Dr. João Manuel de Carvalho Góis Ramalho, a competência para autorizar a realização de despesas com aquisição de serviços e bens até ao montante de 500 contos.
+3 - Delegar no secretário, Dr. [nome], a competência para autorizar a realização de despesas com aquisição de serviços e bens até ao montante de 500 contos.
 
 8 de Fevereiro de 2001. - O Presidente do Conselho Administrativo, José Manuel Seabra Benzinho.

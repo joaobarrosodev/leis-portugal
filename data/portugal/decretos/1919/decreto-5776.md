@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5776-1919-275227
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5776-1919-275227
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09816/12761277.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d6b31559e2050acaf90e605102c86466fdfedd6eb972aaaa6b7e856cd519ee4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:05Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5776
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09816/12761277.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09816/12761277.pdf)
+
+Tendo em atenção o que foi representado pela Comissão Municipal Administrativa do coneelho de Sever do Vouga, distrito de Aveiro, pedindo a passagem, para cargo do Estado, da estrada manicipal constraída entre a sede do concelho e a estação de Paradela, no caminho de ferro do Vale do Vouga:
+
+Considerando que de facto o trôgo de estrada indicado, que dá acesso da sede do concelho ao caminho de ferro e Valeo do Vonga, segue aproximadamente a directriz da estrada distrital n.º 68, de Talhadas por Sever a Baralhas e a Oliveira de Azeméis : .
+
+Em nome da Nação, o Governo da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte; o
+
+Artigo '1.º O trôço de estrada municipal construído entre a vila de Sever do Vouga e 'a estação de Paradela no caminho de ferro do Valo do Vouga, passa a cargo | do Estado e fica fazendo parte da estrada distrital n.º 68, das Talhadas por Sever, a Baralhas e Oliveira de Azeméis. ,
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todas as auturidades, a quem o conhecimento é a execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir tam inteiramenté como nele se contêm.
+
+Os Ministros de todas as Repartições assim o tenham ententido e façam executar. Paços do Covêrno da Repáblica, 10 de Maio de 1919. — João po Canto E CasTRO Siuva ANTUNES — Domingos Leite Pereira — António. Joaquim Granjo — imilcar da Silta Ramada Curto — António Maria Baptista — Vitur José de Deus de Mácedo Pinto —-Navier da Silva Júnior — Júlio do Patrocínio Martins — Jodo Lupes Soares — Leonardo José Cuimabra — Jurge de Vasconcelos Nunes — Luis de Brito fruimarães.
+
+Direcção Geral do Enslno Industrial e Comercial

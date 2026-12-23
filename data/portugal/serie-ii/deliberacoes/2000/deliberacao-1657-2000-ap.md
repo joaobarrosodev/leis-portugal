@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1657/2000 - AP. - Por deliberação de 11 de Agosto de 2000 do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência:
 
-António Júlio Simões da Silva, assistente graduado da carreira médica de clínica geral do quadro de pessoal da Sub-Região de Saúde de Viseu - Centro de Saúde de Viseu 2 - nomeado definitivamente, precedendo concurso, na categoria de chefe de serviço da carreira médica de clínica geral, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, considerando-se exonerado do cargo anterior com efeitos à data de início de funções. (Isento de visto do Tribunal de Contas.)
+[nome], assistente graduado da carreira médica de clínica geral do quadro de pessoal da Sub-Região de Saúde de Viseu - Centro de Saúde de Viseu 2 - nomeado definitivamente, precedendo concurso, na categoria de chefe de serviço da carreira médica de clínica geral, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, considerando-se exonerado do cargo anterior com efeitos à data de início de funções. (Isento de visto do Tribunal de Contas.)
 
 5 de Setembro de 2000. - Pela Presidente, a Vogal, Adelaide Maria Carvalho China.

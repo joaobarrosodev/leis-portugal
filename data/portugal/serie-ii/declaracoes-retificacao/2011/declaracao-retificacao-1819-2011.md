@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1819/2011
 
-Para os devidos efeitos, torna-se público que o aviso n.º 19 967/2011, publicado no Diário da República, 2.ª série, n.º 193, de 7 de Outubro de 2011, a p. 39 872, saiu com inexactidão. Assim, onde se lê «Composição do júri: Presidente - Rui Miguel Pita Santos Rato, Técnico Superior; Vogais efectivos - Patrícia Carla Pereira Baptista, Técnica Superior, que substituirá o Presidente do júri nas suas faltas e impedimentos e Maria Clara Ferreira Ribeiro de Carvalho Oliveira, Coordenadora Técnica; Vogais suplentes - Joaquim António Rodrigues Pereira, Director do Departamento Operativo e Maria Alexandra Reis Subtil, Técnica Superior.» deve ler-se «Composição do júri: presidente - Rui Miguel Pita Santos Rato, técnico superior; vogais efectivos - Patrícia Carla Pereira Baptista, técnica superior, que substituirá o presidente do júri nas suas faltas e impedimentos, e Ana Isabel da Cruz Brázia, directora do Departamento Administrativo e Financeiro, em regime de substituição; vogais suplentes - Joaquim António Rodrigues Pereira, director do Departamento Operativo, e Maria Alexandra Reis Subtil, técnica superior.».
+Para os devidos efeitos, torna-se público que o aviso n.º 19 967/2011, publicado no Diário da República, 2.ª série, n.º 193, de 7 de Outubro de 2011, a p. 39 872, saiu com inexactidão. Assim, onde se lê «Composição do júri: Presidente - [nome], Técnico Superior; Vogais efectivos - [nome], Técnica Superior, que substituirá o Presidente do júri nas suas faltas e impedimentos e [nome], Coordenadora Técnica; Vogais suplentes - [nome], Director do Departamento Operativo e [nome], Técnica Superior.» deve ler-se «Composição do júri: presidente - [nome], técnico superior; vogais efectivos - [nome], técnica superior, que substituirá o presidente do júri nas suas faltas e impedimentos, e [nome], directora do Departamento Administrativo e Financeiro, em regime de substituição; vogais suplentes - [nome], director do Departamento Operativo, e [nome], técnica superior.».
 
 4 de Novembro de 2011. - O Presidente da Câmara, Jorge Manuel da Cunha Mendes Riso.
 

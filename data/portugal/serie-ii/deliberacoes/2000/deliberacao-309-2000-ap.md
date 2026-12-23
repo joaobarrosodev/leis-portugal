@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 309/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 12 de Janeiro de 2000:
 
-Dr.ª Maria da Graça Silva Cantante Nogueira Santos, assistente eventual de cardiologia pediátrica do Hospital de Santa Marta - nomeada assistente hospitalar de cardiologia pediátrica do quadro do mesmo Hospital, em regime de dedicação exclusiva, 42 horas semanais, a partir de 12 de Janeiro de 2000, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assistente eventual de cardiologia pediátrica do Hospital de Santa Marta - nomeada assistente hospitalar de cardiologia pediátrica do quadro do mesmo Hospital, em regime de dedicação exclusiva, 42 horas semanais, a partir de 12 de Janeiro de 2000, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Janeiro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

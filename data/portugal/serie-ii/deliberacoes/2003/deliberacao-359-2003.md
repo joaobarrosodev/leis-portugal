@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Regulamento do Curso de Mestrado em Medicina Dentária Conservadora pela Faculda
 
 A Universidade do Porto, através da Faculdade de Medicina Dentária, confere o grau de mestre em Medicina Dentária Conservadora com opção pelas seguintes áreas de especialização:
 
-a) Dentisteria Operatória;
+a) [nome];
 
 b) Endodontia;
 
@@ -278,15 +280,15 @@ Endodontia I ... 2,5
 
 Endodontia II ... 2,5
 
-Dentisteria Operatória I ... 2,5
+[nome] I ... 2,5
 
-Dentisteria Operatória II ... 2,5
+[nome] ... 2,5
 
 Fisiatria e Ergonomia ... 0,5
 
 Imagiologia ... 0,5
 
-Métodos de Investigação em Dentisteria Operatória ... 0,5
+Métodos de Investigação em [nome] ... 0,5
 
 Métodos de Investigação em Endodontia ... 0,5
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/698-1914-487109
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/698-1914-487109
+  content_url: https://files.diariodarepublica.pt/1s/1914/07/12800/05890590.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:31:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8b9437be281e9ccf69ec3104839826933296fa3efcb8653076252820d1f05a54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:31:06Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 698
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/12800/05890590.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/12800/05890590.pdf)
+
+Sob proposta do Ministro de Instrução Pública, com fundamento no artigo 4.º do decreto de 23 de Dezembro de 1907, usando da faculdade concedida ao Govêrno pela alínea h), do- n.º 10.º, do artigo 3.º da 3.º carta, de lei de 9 de Setembro de 1908, e nos termos do artigo 4.º da lei de 29 de Abril de 1918: -
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar que noq Ministério das Finanças, guardadas as prescrições do artigo 1.º do decreto n.º 2, de 15 de Deremete aa tata ate] —— mm zembro de 1894, seja aberto, a favor do Ministério de Instrução Pública, um crédito especial, devidamente registado na Direcção Geral da Contabilidade Pública, da quantia de 90.000$, importância de parte do empréstimo contraído na Caixa Geral de Depósitos, nos termos do artigo 1.º do citado decreto de 23 de Dezembro de 1907, que será entregue no Banco de Portugal como Caixa Geral do Tesouro, a fim de ocorrer no ano económico de 1913-1914 a despesas com a construção duma escola normal primária c duma escola primária.
+
+A importância dêste crédito será descrita no capitulo 3.º da despesa extraordinária do Ministério de Instrução Pública, autorizada para o ano econômico de 1913-1914, sob as rubricas seguintes:
+
+Construção duma escola normal primária. . 80.000$ Construção duma escola primária . .... 10.000$
+
+90.000$ Devendo escriturar-se em receita a importância correspondente à das despesas que mensalmente se forem efectuando, sob a seguinte epígrafe: «Produto de parte do empréstimo realizado pelo contrato de 26 de Dezembro de 1907, nos termos do artigo 1.º do decreto de 23 de Dezembro de 1907».
+
+O Conselho: Superior da Administração Financeira do Estado julgou êste crédito nos termos legais de ser decretado.
+
+Os Ministros de todas as repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, em 30 de Maio e publicado em 29 de Julho de 1914.== Manuel de Arriaga= Bernardino Machado == Manuel Monteiro = Tomás Cabreira== A. Freire de Andrade=António Júlio da Costa Pereira de Eça= Augusto Eduardo Neuparth == Alfredo Augusto Lisboa de Lima== José de Matos Sobral Cid.

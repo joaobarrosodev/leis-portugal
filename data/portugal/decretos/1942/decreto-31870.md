@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31870-1942-168865
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31870-1942-168865
+  content_url: https://files.diariodarepublica.pt/1s/1942/01/02100/01000100.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:13:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 946db042f6cdf571ce0ae431a59f31f81000041cbf2dea3c14f88bc06a0dd68f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:13:08Z'
+  checked_at: '2026-12-23T14:48:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31870
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/02100/01000100.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/02100/01000100.pdf)
+
+Dispõem os regulamentos das correspondências telegráficas que os expedidores dos telegramas façam determinadas declarações, não só relativamente à linguagem em que so encontrem redigidos os mesmos telegramas, mas também quanto ao significado dos respectivos textos. ,
+
+Não prevêem os regulamentos; porém, as sanções a aplicar nos casos de essas declarações não serem verdadeiras. Por isso:
+
+Usando da faculdade conferida pelo n.º 3.º do artiro 109.º da Constituição, o Governo decreta o eu promulgo o soguinte:
+
+Artigo único. Os expedidores ou os destinatários dos telegramas que fizerem falsas declarações relativamente . à linguagem em que êsses telegramas estiverem redigidos, ou de qualquer modo tentarem iludir o verdadeiro significado dos respectivos textos, incorrerão na multa do importância correspondente a dez vezes o custo do telegrama, calculado pela taxa ordinária aplicável ao número total de palavras.
+
+§ único. O pagamento voluntário ou coercivo da multa referida neste artigo não isenta o infractor de quaisquer uutros procedimentos legais a que o administrador geral dos correios, telégrafos e telefones julgue dever recorrer com base na prestação do falsas declarações.
+
+Publique-se e cumpra so como nêle se contém.
+
+Paços do Govôrno da República, 26 de Janeiro de 1942. — AxtÓNIO OSCAR DE FRAGOSO CARMONA — Antônio de Oliveira Salazar — Duarte Pacheco.
+
+IGOGDODO GOOD ADOOS OG 0-0

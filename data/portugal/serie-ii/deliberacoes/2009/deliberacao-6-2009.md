@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1626114:por
 title: Deliberação n.º 6/2009
 short_title: null
-summary: Nomeação para Técnico Superior Principal - Anabela Soares Cavadas Chau
+summary: Nomeação para Técnico Superior Principal - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Deliberação n.º 6/2009
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E. datado de 12 de Outubro de 2008, e considerando que a licenciada Anabela Soares Cavadas Chau, Técnica Superior de 1ª Classe, da carreira de técnico superior do regime geral do quadro residual de pessoal do Hospital Distrital de Lagos - Centro Hospitalar do Barlavento Algarvio, E.P.E., desempenhou funções de dirigente no período compreendido entre 29 de Março de 2004 a 29 de Março de 2007 na Câmara Municipal de Vila do Bispo.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E. datado de 12 de Outubro de 2008, e considerando que a licenciada [nome], Técnica Superior de 1ª Classe, da carreira de técnico superior do regime geral do quadro residual de pessoal do Hospital Distrital de Lagos - Centro Hospitalar do Barlavento Algarvio, E.P.E., desempenhou funções de dirigente no período compreendido entre 29 de Março de 2004 a 29 de Março de 2007 na Câmara Municipal de Vila do Bispo.
 
-Ao abrigo do disposto nos nºs 1 e 2 do artigo 30º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335) de 30 de Agosto, e após parecer favorável da Administração Central do Sistema de Saúde, confirmado por despacho do Director -Coordenador da área de Recursos Humanos, nomeia-se a licenciada Anabela Soares Cavadas Chau, na categoria de Técnica Superior Principal, da carreira de Técnico Superior do Regime Geral, do quadro residual de pessoal do Hospital Distrital de Lagos, aprovado pela [Portaria n.º 299/93](https://diariodarepublica.pt/dr/detalhe/portaria/299-1993-634326) de 16 de Março, ficando posicionada no escalão 1, índice 510.
+Ao abrigo do disposto nos nºs 1 e 2 do artigo 30º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335) de 30 de Agosto, e após parecer favorável da Administração Central do Sistema de Saúde, confirmado por despacho do Director -Coordenador da área de Recursos Humanos, nomeia-se a licenciada [nome], na categoria de Técnica Superior Principal, da carreira de Técnico Superior do Regime Geral, do quadro residual de pessoal do Hospital Distrital de Lagos, aprovado pela [Portaria n.º 299/93](https://diariodarepublica.pt/dr/detalhe/portaria/299-1993-634326) de 16 de Março, ficando posicionada no escalão 1, índice 510.
 
 Nos termos dos nºs 2 e 6 da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335) de 30 de Agosto, a antiguidade na categoria de Técnico Superior Principal reporta-se a 30 de Março de 2007.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Regulamento Municipal do Parque de Estacionamento do Hipódromo
 
 Preâmbulo
 
-Importa proceder à definição das regras de utilização e de funcionamento do Parque de Estacionamento do Hipódromo Manuel Possolo sitos em Cascais.
+Importa proceder à definição das regras de utilização e de funcionamento do Parque de Estacionamento do [nome] sitos em Cascais.
 
 No que respeita à ponderação de custos e benefícios das medidas projetadas, acentua-se, desde logo, a natureza social das mais-valias decorrentes da escassez de estacionamento no concelho, em especial, em Cascais, indo ao encontro dos interesses dos Munícipes, de quem trabalha em Cascais e dos cerca de 1,2 milhões de turistas que anualmente visitam esta vila.
 

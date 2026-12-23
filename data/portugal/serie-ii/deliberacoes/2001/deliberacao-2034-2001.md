@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 2034/2001
 
-Deliberação n.º 2034/2001. - Por deliberação de 12 de Julho de 2001, o conselho de administração do INFARMED renovou as autorizações de introdução no mercado (AIM) dos medicamentos Humulins, cujo titular é a Lilly Farma - Produtos Famacêuticos, Lda.
+Deliberação n.º 2034/2001. - Por deliberação de 12 de Julho de 2001, o conselho de administração do INFARMED renovou as autorizações de introdução no mercado (AIM) dos medicamentos Humulins, cujo titular é a [nome] - Produtos Famacêuticos, Lda.
 
 A referida deliberação contém algumas incorrecções, dado que nem todos os números de registo foram referidos.
 

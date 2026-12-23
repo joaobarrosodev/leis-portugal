@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 01 | 03 | 17 | União das freguesias de Arcos e Mogofores | Arcos e Mogofores |
 | 01 | 03 | 18 | União das freguesias de Tamengos, Aguim e Óis do Bairro | Tamengos, Aguim e Óis do Bairro |
 | 01 | 04 |  | Arouca | Arouca |
-| 01 | 04 | 02 | Alvarenga | Alvarenga |
+| 01 | 04 | 02 | [nome] | [nome] |
 | 01 | 04 | 07 | Chave | Chave |
 | 01 | 04 | 09 | Escariz | Escariz |
 | 01 | 04 | 11 | Fermedo | Fermedo |
@@ -218,7 +220,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 01 | 05 | 13 | Santa Joana | Santa Joana |
 | 01 | 05 | 15 | Eixo e Eirol | Eixo e Eirol |
 | 01 | 05 | 16 | Requeixo, Nossa Senhora de Fátima e Nariz | Requeixo, Nossa Senhora de Fátima e Nariz |
-| 01 | 05 | 17 | União das freguesias de Glória e Vera Cruz | Glória e Vera Cruz |
+| 01 | 05 | 17 | União das freguesias de Glória e [nome] | [nome] |
 | 01 | 06 |  | Castelo de Paiva | Castelo de Paiva |
 | 01 | 06 | 02 | Fornos | Fornos |
 | 01 | 06 | 06 | Real | Real |
@@ -251,7 +253,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 01 | 09 | 13 | Lourosa | Lourosa |
 | 01 | 09 | 14 | Milheirós de Poiares | Milheirós de Poiares |
 | 01 | 09 | 16 | Mozelos | Mozelos |
-| 01 | 09 | 17 | Nogueira da Regedoura | Nogueira da Regedoura |
+| 01 | 09 | 17 | [nome] | [nome] |
 | 01 | 09 | 18 | São Paio de Oleiros | São Paio de Oleiros |
 | 01 | 09 | 19 | Paços de Brandão | Paços de Brandão |
 | 01 | 09 | 21 | Rio Meão | Rio Meão |
@@ -321,7 +323,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 01 | 16 |  | São João da Madeira | São João da Madeira |
 | 01 | 16 | 01 | São João da Madeira | São João da Madeira |
 | 01 | 17 |  | Sever do Vouga | Sever do Vouga |
-| 01 | 17 | 02 | Couto de Esteves | Couto de Esteves |
+| 01 | 17 | 02 | [nome] | [nome] |
 | 01 | 17 | 04 | Pessegueiro do Vouga | Pessegueiro do Vouga |
 | 01 | 17 | 05 | Rocas do Vouga | Rocas do Vouga |
 | 01 | 17 | 06 | Sever do Vouga | Sever do Vouga |
@@ -363,11 +365,11 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 02 | 02 | 06 | São Barnabé | São Barnabé |
 | 02 | 02 | 08 | Aldeia dos Fernandes | Aldeia dos Fernandes |
 | 02 | 02 | 11 | Almodôvar | Almodôvar |
-| 02 | 02 | 12 | Gomes Aires | Gomes Aires |
+| 02 | 02 | 12 | [nome] | [nome] |
 | 02 | 02 | 13 | Santa Clara-a-Nova | Santa Clara-a-Nova |
-| 02 | 02 | 14 | Senhora da Graça dos Padrões | Senhora da Graça dos Padrões |
-| 02 | 03 |  | Alvito | Alvito |
-| 02 | 03 | 01 | Alvito | Alvito |
+| 02 | 02 | 14 | Senhora da [nome] | Senhora da [nome] |
+| 02 | 03 |  | [nome] | [nome] |
+| 02 | 03 | 01 | [nome] | [nome] |
 | 02 | 03 | 02 | Vila Nova da Baronia | Vila Nova da Baronia |
 | 02 | 04 |  | Barrancos | Barrancos |
 | 02 | 04 | 01 | Barrancos | Barrancos |
@@ -409,7 +411,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 02 | 09 | 05 | Santana de Cambas | Santana de Cambas |
 | 02 | 09 | 06 | São João dos Caldeireiros | São João dos Caldeireiros |
 | 02 | 09 | 10 | União das freguesias de São Miguel do Pinheiro, São Pedro de Solis e São Sebastião dos Carros | S.Mig. Pinheiro, S.Pedro Solis, S.Sebastião Carros |
-| 02 | 10 |  | Moura | Moura |
+| 02 | 10 |  | [nome] | [nome] |
 | 02 | 10 | 01 | Amareleja | Amareleja |
 | 02 | 10 | 02 | Póvoa de São Miguel | Póvoa de São Miguel |
 | 02 | 10 | 08 | Sobral da Adiça | Sobral da Adiça |
@@ -507,12 +509,12 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 03 | 02 | 68 | Galegos (Santa Maria) | Galegos (Santa Maria) |
 | 03 | 02 | 72 | Galegos (São Martinho) | Galegos (São Martinho) |
 | 03 | 02 | 77 | Tamel (São Veríssimo) | Tamel (São Veríssimo) |
-| 03 | 02 | 79 | Silva | Silva |
+| 03 | 02 | 79 | [nome] | [nome] |
 | 03 | 02 | 82 | Ucha | Ucha |
 | 03 | 02 | 83 | Várzea | Várzea |
 | 03 | 02 | 87 | Vila Seca | Vila Seca |
 | 03 | 02 | 90 | União das freguesias de Alheira e Igreja Nova | Alheira e Igreja Nova |
-| 03 | 02 | 91 | União das freguesias de Alvito (São Pedro e São Martinho) e Couto | Alvito (São Pedro e São Martinho) e Couto |
+| 03 | 02 | 91 | União das freguesias de Alvito (São Pedro e São Martinho) e Couto | [nome] (São Pedro e São Martinho) e Couto |
 | 03 | 02 | 92 | União das freguesias de Areias de Vilar e Encourados | Areias de Vilar e Encourados |
 | 03 | 02 | 94 | União das freguesias de Campo e Tamel (São Pedro Fins) | Campo e Tamel (São Pedro Fins) |
 | 03 | 02 | 95 | União das freguesias de Carreira e Fonte Coberta | Carreira e Fonte Coberta |
@@ -542,7 +544,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 03 | 03 | 22 | Lamas | Lamas |
 | 03 | 03 | 25 | Mire de Tibães | Mire de Tibães |
 | 03 | 03 | 30 | Padim da Graça | Padim da Graça |
-| 03 | 03 | 31 | Palmeira | Palmeira |
+| 03 | 03 | 31 | [nome] | [nome] |
 | 03 | 03 | 34 | Pedralva | Pedralva |
 | 03 | 03 | 36 | Priscos | Priscos |
 | 03 | 03 | 38 | Ruilhe | Ruilhe |
@@ -573,7 +575,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 03 | 03 | 81 | União das freguesias de Vilaça e Fradelos | Vilaça e Fradelos |
 | 03 | 04 |  | Cabeceiras de Basto | Cabeceiras de Basto |
 | 03 | 04 | 01 | Abadim | Abadim |
-| 03 | 04 | 04 | Basto | Basto |
+| 03 | 04 | 04 | [nome] | [nome] |
 | 03 | 04 | 05 | Bucos | Bucos |
 | 03 | 04 | 06 | Cabeceiras de Basto | Cabeceiras de Basto |
 | 03 | 04 | 07 | Cavez | Cavez |
@@ -592,15 +594,15 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 03 | 05 | 03 | Borba de Montanha | Borba de Montanha |
 | 03 | 05 | 08 | Codeçoso | Codeçoso |
 | 03 | 05 | 10 | Fervença | Fervença |
-| 03 | 05 | 15 | Moreira do Castelo | Moreira do Castelo |
+| 03 | 05 | 15 | [nome] | [nome] |
 | 03 | 05 | 17 | Rego | Rego |
 | 03 | 05 | 18 | Ribas | Ribas |
-| 03 | 05 | 20 | Basto (São Clemente) | Basto (São Clemente) |
+| 03 | 05 | 20 | [nome] (São Clemente) | [nome] (São Clemente) |
 | 03 | 05 | 21 | Vale de Bouro | Vale de Bouro |
 | 03 | 05 | 23 | União das freguesias de Britelo, Gémeos e Ourilhe | Britelo, Gémeos e Ourilhe |
 | 03 | 05 | 24 | União das freguesias de Caçarilhe e Infesta | Caçarilhe e Infesta |
 | 03 | 05 | 25 | União das freguesias de Canedo de Basto e Corgo | Canedo de Basto e Corgo |
-| 03 | 05 | 26 | União das freguesias de Carvalho e Basto (Santa Tecla) | Carvalho e Basto (Santa Tecla) |
+| 03 | 05 | 26 | União das freguesias de Carvalho e Basto (Santa Tecla) | [nome] (Santa Tecla) |
 | 03 | 05 | 27 | União das freguesias de Veade, Gagos e Molares | Veade, Gagos e Molares |
 | 03 | 06 |  | Esposende | Esposende |
 | 03 | 06 | 01 | Antas | Antas |
@@ -719,7 +721,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 03 | 09 | 30 | União das freguesias de Águas Santas e Moure | Águas Santas e Moure |
 | 03 | 09 | 31 | União das freguesias de Calvos e Frades | Calvos e Frades |
 | 03 | 09 | 32 | União das freguesias de Campos e Louredo | Campos e Louredo |
-| 03 | 09 | 33 | União das freguesias de Esperança e Brunhais | Esperança e Brunhais |
+| 03 | 09 | 33 | União das freguesias de Esperança e Brunhais | [nome] |
 | 03 | 09 | 34 | União das freguesias de Fonte Arcada e Oliveira | Fonte Arcada e Oliveira |
 | 03 | 09 | 35 | União das freguesias de Verim, Friande e Ajude | Verim, Friande e Ajude |
 | 03 | 10 |  | Terras de Bouro | Terras de Bouro |
@@ -750,7 +752,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 03 | 11 | 18 | Tabuaças | Tabuaças |
 | 03 | 11 | 20 | Vieira do Minho | Vieira do Minho |
 | 03 | 11 | 22 | União das freguesias de Anissó e Soutelo | Anissó e Soutelo |
-| 03 | 11 | 23 | União das freguesias de Anjos e Vilar do Chão | Anjos e Vilar do Chão |
+| 03 | 11 | 23 | União das freguesias de Anjos e Vilar do Chão | [nome] |
 | 03 | 11 | 24 | União das freguesias de Caniçada e Soengas | Caniçada e Soengas |
 | 03 | 11 | 25 | União das freguesias de Ruivães e Campos | Ruivães e Campos |
 | 03 | 11 | 26 | União das freguesias de Ventosa e Cova | Ventosa e Cova |
@@ -824,7 +826,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 03 | 13 | 64 | União das freguesias de Marrancos e Arcozelo | Marrancos e Arcozelo |
 | 03 | 13 | 65 | União das freguesias de Oriz (Santa Marinha) e Oriz (São Miguel) | Oriz (Santa Marinha) e Oriz (São Miguel) |
 | 03 | 13 | 66 | União das freguesias de Pico de Regalados, Gondiães e Mós | Pico de Regalados, Gondiães e Mós |
-| 03 | 13 | 67 | União das freguesias de Sande, Vilarinho, Barros e Gomide | Sande, Vilarinho, Barros e Gomide |
+| 03 | 13 | 67 | União das freguesias de Sande, Vilarinho, Barros e Gomide | Sande, Vilarinho, [nome] |
 | 03 | 13 | 68 | União das freguesias de Valbom (São Pedro), Passô e Valbom (São Martinho) | Valbom (São Pedro), Passô e Valbom (São Martinho) |
 | 03 | 13 | 69 | União das freguesias do Vade | Vade |
 | 03 | 13 | 70 | Vila Verde e Barbudo | Vila Verde e Barbudo |
@@ -844,7 +846,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 04 | 01 | 19 | Vilarelhos | Vilarelhos |
 | 04 | 01 | 20 | Vilares de Vilariça | Vilares de Vilariça |
 | 04 | 01 | 21 | União das freguesias de Agrobom, Saldonha e Vale Pereiro | Agrobom, Saldonha e Vale Pereiro |
-| 04 | 01 | 22 | União das freguesias de Eucisia, Gouveia e Valverde | Eucisia, Gouveia e Valverde |
+| 04 | 01 | 22 | União das freguesias de Eucisia, Gouveia e Valverde | Eucisia, [nome] |
 | 04 | 01 | 23 | União das freguesias de Ferradosa e Sendim da Serra | Ferradosa e Sendim da Serra |
 | 04 | 01 | 24 | União das freguesias de Gebelim e Soeima | Gebelim e Soeima |
 | 04 | 01 | 25 | União das freguesias de Parada e Sendim da Ribeira | Parada e Sendim da Ribeira |
@@ -953,7 +955,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 04 | 06 | 18 | União das freguesias de Constantim e Cicouro | Constantim e Cicouro |
 | 04 | 06 | 19 | União das freguesias de Ifanes e Paradela | Ifanes e Paradela |
 | 04 | 06 | 20 | União das freguesias de Sendim e Atenor | Sendim e Atenor |
-| 04 | 06 | 21 | União das freguesias de Silva e Águas Vivas | Silva e Águas Vivas |
+| 04 | 06 | 21 | União das freguesias de Silva e Águas Vivas | [nome] e Águas Vivas |
 | 04 | 07 |  | Mirandela | Mirandela |
 | 04 | 07 | 01 | Abambres | Abambres |
 | 04 | 07 | 02 | Abreiro | Abreiro |
@@ -983,7 +985,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 04 | 07 | 38 | União das freguesias de Avantos e Romeu | Avantos e Romeu |
 | 04 | 07 | 39 | União das freguesias de Avidagos, Navalho e Pereira | Avidagos, Navalho e Pereira |
 | 04 | 07 | 40 | União das freguesias de Barcel, Marmelos e Valverde da Gestosa | Barcel, Marmelos e Valverde da Gestosa |
-| 04 | 07 | 41 | União das freguesias de Franco e Vila Boa | Franco e Vila Boa |
+| 04 | 07 | 41 | União das freguesias de Franco e Vila Boa | [nome] |
 | 04 | 07 | 42 | União das freguesias de Freixeda e Vila Verde | Freixeda e Vila Verde |
 | 04 | 08 |  | Mogadouro | Mogadouro |
 | 04 | 08 | 01 | Azinhoso | Azinhoso |
@@ -1012,7 +1014,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 04 | 09 | 03 | Cabeça Boa | Cabeça Boa |
 | 04 | 09 | 05 | Carviçais | Carviçais |
 | 04 | 09 | 06 | Castedo | Castedo |
-| 04 | 09 | 09 | Horta da Vilariça | Horta da Vilariça |
+| 04 | 09 | 09 | [nome] | [nome] |
 | 04 | 09 | 10 | Larinho | Larinho |
 | 04 | 09 | 11 | Lousa | Lousa |
 | 04 | 09 | 13 | Mós | Mós |
@@ -1062,13 +1064,13 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 04 | 12 | 27 | Vale das Fontes | Vale das Fontes |
 | 04 | 12 | 29 | Vila Boa de Ousilhão | Vila Boa de Ousilhão |
 | 04 | 12 | 30 | Vila Verde | Vila Verde |
-| 04 | 12 | 32 | Vilar de Ossos | Vilar de Ossos |
-| 04 | 12 | 33 | Vilar de Peregrinos | Vilar de Peregrinos |
+| 04 | 12 | 32 | [nome] de Ossos | [nome] de Ossos |
+| 04 | 12 | 33 | [nome] de Peregrinos | [nome] de Peregrinos |
 | 04 | 12 | 34 | Vilar Seco de Lomba | Vilar Seco de Lomba |
 | 04 | 12 | 35 | Vinhais | Vinhais |
 | 04 | 12 | 36 | União das freguesias de Curopos e Vale de Janeiro | Curopos e Vale de Janeiro |
 | 04 | 12 | 37 | União das freguesias de Moimenta e Montouto | Moimenta e Montouto |
-| 04 | 12 | 38 | União das freguesias de Nunes e Ousilhão | Nunes e Ousilhão |
+| 04 | 12 | 38 | União das freguesias de Nunes e Ousilhão | [nome] |
 | 04 | 12 | 39 | União das freguesias de Quirás e Pinheiro Novo | Quirás e Pinheiro Novo |
 | 04 | 12 | 40 | União das freguesias de Sobreiro de Baixo e Alvaredos | Sobreiro de Baixo e Alvaredos |
 | 04 | 12 | 41 | União das freguesias de Soeira, Fresulfe e Mofreita | Soeira, Fresulfe e Mofreita |
@@ -1143,7 +1145,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 05 | 04 | 16 | Fatela | Fatela |
 | 05 | 04 | 19 | Lavacolhos | Lavacolhos |
 | 05 | 04 | 20 | Orca | Orca |
-| 05 | 04 | 21 | Pêro Viseu | Pêro Viseu |
+| 05 | 04 | 21 | [nome] | [nome] |
 | 05 | 04 | 24 | Silvares | Silvares |
 | 05 | 04 | 25 | Soalheira | Soalheira |
 | 05 | 04 | 26 | Souto da Casa | Souto da Casa |
@@ -1153,7 +1155,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 05 | 04 | 33 | União das freguesias de Janeiro de Cima e Bogas de Baixo | Janeiro de Cima e Bogas de Baixo |
 | 05 | 04 | 34 | União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo | Fundão, Valverde, Donas, A. Joanes, A. Nova Cabo |
 | 05 | 04 | 35 | União das freguesias de Póvoa de Atalaia e Atalaia do Campo | Póvoa de Atalaia e Atalaia do Campo |
-| 05 | 04 | 36 | União das freguesias de Vale de Prazeres e Mata da Rainha | Vale de Prazeres e Mata da Rainha |
+| 05 | 04 | 36 | União das freguesias de Vale de Prazeres e Mata da Rainha | Vale de [nome] |
 | 05 | 05 |  | Idanha-a-Nova | Idanha-a-Nova |
 | 05 | 05 | 02 | Aldeia de Santa Margarida | Aldeia de Santa Margarida |
 | 05 | 05 | 05 | Ladoeiro | Ladoeiro |
@@ -1187,13 +1189,13 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 05 | 07 | 10 | Penamacor | Penamacor |
 | 05 | 07 | 11 | Salvador | Salvador |
 | 05 | 07 | 12 | Vale da Senhora da Póvoa | Vale da Senhora da Póvoa |
-| 05 | 07 | 13 | União das freguesias de Aldeia do Bispo, Águas e Aldeia de João Pires | Aldeia do Bispo, Águas e Aldeia de João Pires |
+| 05 | 07 | 13 | União das freguesias de Aldeia do Bispo, [nome] | Aldeia do Bispo, [nome] |
 | 05 | 07 | 14 | União das freguesias de Pedrógão de São Pedro e Bemposta | Pedrógão de São Pedro e Bemposta |
 | 05 | 08 |  | Proença-a-Nova | Proença-a-Nova |
 | 05 | 08 | 02 | Montes da Senhora | Montes da Senhora |
 | 05 | 08 | 05 | São Pedro do Esteval | São Pedro do Esteval |
 | 05 | 08 | 07 | União das freguesias de Proença-a-Nova e Peral | Proença-a-Nova e Peral |
-| 05 | 08 | 08 | União das freguesias de Sobreira Formosa e Alvito da Beira | Sobreira Formosa e Alvito da Beira |
+| 05 | 08 | 08 | União das freguesias de Sobreira Formosa e Alvito da Beira | [nome] |
 | 05 | 09 |  | Sertã | Sertã |
 | 05 | 09 | 01 | Cabeçudo | Cabeçudo |
 | 05 | 09 | 02 | Carvalhal | Carvalhal |
@@ -1204,7 +1206,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 05 | 09 | 14 | Várzea dos Cavaleiros | Várzea dos Cavaleiros |
 | 05 | 09 | 15 | União das freguesias de Cernache do Bonjardim, Nesperal e Palhais | Cernache do Bonjardim, Nesperal e Palhais |
 | 05 | 09 | 16 | União das freguesias de Cumeada e Marmeleiro | Cumeada e Marmeleiro |
-| 05 | 09 | 17 | União das freguesias de Ermida e Figueiredo | Ermida e Figueiredo |
+| 05 | 09 | 17 | União das freguesias de Ermida e Figueiredo | [nome] |
 | 05 | 10 |  | Vila de Rei | Vila de Rei |
 | 05 | 10 | 01 | Fundada | Fundada |
 | 05 | 10 | 02 | São João do Peso | São João do Peso |
@@ -1227,7 +1229,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 06 | 01 | 15 | Sarzedo | Sarzedo |
 | 06 | 01 | 16 | Secarias | Secarias |
 | 06 | 01 | 19 | União das freguesias de Cepos e Teixeira | Cepos e Teixeira |
-| 06 | 01 | 20 | União das freguesias de Cerdeira e Moura da Serra | Cerdeira e Moura da Serra |
+| 06 | 01 | 20 | União das freguesias de Cerdeira e Moura da Serra | [nome] |
 | 06 | 01 | 21 | União das freguesias de Côja e Barril de Alva | Côja e Barril de Alva |
 | 06 | 01 | 22 | União das freguesias de Vila Cova de Alva e Anseriz | Vila Cova de Alva e Anseriz |
 | 06 | 02 |  | Cantanhede | Cantanhede |
@@ -1316,7 +1318,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 06 | 10 | 02 | Arazede | Arazede |
 | 06 | 10 | 03 | Carapinheira | Carapinheira |
 | 06 | 10 | 05 | Liceia | Liceia |
-| 06 | 10 | 06 | Meãs do Campo | Meãs do Campo |
+| 06 | 10 | 06 | [nome] | [nome] |
 | 06 | 10 | 08 | Pereira | Pereira |
 | 06 | 10 | 09 | Santo Varão | Santo Varão |
 | 06 | 10 | 10 | Seixo de Gatões | Seixo de Gatões |
@@ -1398,7 +1400,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 07 | 01 | 03 | Santiago Maior | Santiago Maior |
 | 07 | 01 | 04 | Capelins (Santo António) | Capelins (Santo António) |
 | 07 | 01 | 05 | Terena (São Pedro) | Terena (São Pedro) |
-| 07 | 01 | 07 | União das freguesias de Alandroal (Nossa Senhora da Conceição), São Brás dos Matos (Mina do Bugalho) e Juromenha (Nossa Senhora do Loreto) | N.S. Conceição, S.Brás Matos, Juromenha |
+| 07 | 01 | 07 | União das freguesias de Alandroal (Nossa Senhora da Conceição), São Brás dos Matos (Mina do Bugalho) e Juromenha (Nossa Senhora do Loreto) | N.S. Conceição, S.[nome], Juromenha |
 | 07 | 02 |  | Arraiolos | Arraiolos |
 | 07 | 02 | 01 | Arraiolos | Arraiolos |
 | 07 | 02 | 02 | Igrejinha | Igrejinha |
@@ -1415,7 +1417,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 07 | 04 | 01 | Arcos | Arcos |
 | 07 | 04 | 02 | Glória | Glória |
 | 07 | 04 | 04 | Évora Monte (Santa Maria) | Évora Monte (Santa Maria) |
-| 07 | 04 | 11 | São Domingos de Ana Loura | São Domingos de Ana Loura |
+| 07 | 04 | 11 | São Domingos de [nome] | São Domingos de [nome] |
 | 07 | 04 | 13 | Veiros | Veiros |
 | 07 | 04 | 14 | União das freguesias de Estremoz (Santa Maria e Santo André) | Estremoz (Santa Maria e Santo André) |
 | 07 | 04 | 15 | União das freguesias de São Bento do Cortiço e Santo Estêvão | São Bento do Cortiço e Santo Estêvão |
@@ -1631,7 +1633,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 09 | 04 | 18 | União das freguesias de Algodres, Vale de Afonsinho e Vilar de Amargo | Algodres, Vale de Afonsinho e Vilar de Amargo |
 | 09 | 04 | 19 | União das freguesias de Almofala e Escarigo | Almofala e Escarigo |
 | 09 | 04 | 20 | União das freguesias de Cinco Vilas e Reigada | Cinco Vilas e Reigada |
-| 09 | 04 | 21 | União das freguesias de Freixeda do Torrão, Quintã de Pêro Martins e Penha de Águia | Freixeda Torrão, Quintã Pêro Martins, Penha Águia |
+| 09 | 04 | 21 | União das freguesias de Freixeda do Torrão, [nome] | Freixeda Torrão, [nome], Penha Águia |
 | 09 | 04 | 22 | União das freguesias do Colmeal e Vilar Torpim | Colmeal e Vilar Torpim |
 | 09 | 05 |  | Fornos de Algodres | Fornos de Algodres |
 | 09 | 05 | 01 | Algodres | Algodres |
@@ -1676,9 +1678,9 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 09 | 07 | 14 | Codesseiro | Codesseiro |
 | 09 | 07 | 16 | Faia | Faia |
 | 09 | 07 | 17 | Famalicão | Famalicão |
-| 09 | 07 | 18 | Fernão Joanes | Fernão Joanes |
-| 09 | 07 | 21 | Gonçalo Bocas | Gonçalo Bocas |
-| 09 | 07 | 22 | João Antão | João Antão |
+| 09 | 07 | 18 | [nome] | [nome] |
+| 09 | 07 | 21 | [nome] | [nome] |
+| 09 | 07 | 22 | [nome] | [nome] |
 | 09 | 07 | 23 | Maçainhas | Maçainhas |
 | 09 | 07 | 24 | Marmeleiro | Marmeleiro |
 | 09 | 07 | 25 | Meios | Meios |
@@ -1703,7 +1705,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 09 | 07 | 60 | Jarmelo São Pedro | Jarmelo São Pedro |
 | 09 | 07 | 61 | União de freguesias de Avelãs de Ambom e Rocamondo | Avelãs de Ambom e Rocamondo |
 | 09 | 07 | 62 | União de freguesias de Corujeira e Trinta | Corujeira e Trinta |
-| 09 | 07 | 63 | União de freguesias de Mizarela, Pêro Soares e Vila Soeiro | Mizarela, Pêro Soares e Vila Soeiro |
+| 09 | 07 | 63 | União de freguesias de Mizarela, [nome] | Mizarela, [nome] |
 | 09 | 07 | 64 | União de freguesias de Pousade e Albardo | Pousade e Albardo |
 | 09 | 07 | 65 | União de freguesias de Rochoso e Monte Margarida | Rochoso e Monte Margarida |
 | 09 | 07 | 66 | Adão | Adão |
@@ -1733,7 +1735,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 09 | 10 | 15 | Pala | Pala |
 | 09 | 10 | 17 | Pinhel | Pinhel |
 | 09 | 10 | 18 | Pínzio | Pínzio |
-| 09 | 10 | 24 | Souro Pires | Souro Pires |
+| 09 | 10 | 24 | [nome] | [nome] |
 | 09 | 10 | 27 | Vascoveiro | Vascoveiro |
 | 09 | 10 | 28 | Agregação das freguesias Sul de Pinhel | Agregação das freguesias Sul de Pinhel |
 | 09 | 10 | 32 | Alto do Palurdo | Alto do Palurdo |
@@ -1808,7 +1810,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 09 | 13 | 09 | Granja | Granja |
 | 09 | 13 | 10 | Guilheiro | Guilheiro |
 | 09 | 13 | 11 | Moimentinha | Moimentinha |
-| 09 | 13 | 12 | Moreira de Rei | Moreira de Rei |
+| 09 | 13 | 12 | [nome] | [nome] |
 | 09 | 13 | 13 | Palhais | Palhais |
 | 09 | 13 | 14 | Póvoa do Concelho | Póvoa do Concelho |
 | 09 | 13 | 15 | Reboleiro | Reboleiro |
@@ -1853,7 +1855,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 10 | 01 | 23 | União das freguesias de Pataias e Martingança | Pataias e Martingança |
 | 10 | 02 |  | Alvaiázere | Alvaiázere |
 | 10 | 02 | 01 | Almoster | Almoster |
-| 10 | 02 | 04 | Maçãs de Dona Maria | Maçãs de Dona Maria |
+| 10 | 02 | 04 | Maçãs de Dona [nome] | Maçãs de Dona [nome] |
 | 10 | 02 | 05 | Pelmá | Pelmá |
 | 10 | 02 | 08 | Alvaiázere | Alvaiázere |
 | 10 | 02 | 09 | Pussos São Pedro | Pussos São Pedro |
@@ -1999,8 +2001,8 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 11 | 04 | 01 | Alguber | Alguber |
 | 11 | 04 | 07 | Peral | Peral |
 | 11 | 04 | 09 | Vermelha | Vermelha |
-| 11 | 04 | 10 | Vilar | Vilar |
-| 11 | 04 | 11 | União das freguesias do Cadaval e Pêro Moniz | Cadaval e Pêro Moniz |
+| 11 | 04 | 10 | [nome] | [nome] |
+| 11 | 04 | 11 | União das freguesias do Cadaval e Pêro Moniz | [nome] |
 | 11 | 04 | 12 | União das freguesias de Lamas e Cercal | Lamas e Cercal |
 | 11 | 04 | 13 | União das freguesias de Painho e Figueiros | Painho e Figueiros |
 | 11 | 05 |  | Cascais | Cascais |
@@ -2084,7 +2086,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 11 | 11 | 29 | Almargem do Bispo | Almargem do Bispo |
 | 11 | 11 | 30 | Belas | Belas |
 | 11 | 11 | 31 | Montelavar | Montelavar |
-| 11 | 11 | 32 | Pêro Pinheiro | Pêro Pinheiro |
+| 11 | 11 | 32 | [nome] | [nome] |
 | 11 | 11 | 33 | Queluz | Queluz |
 | 11 | 11 | 34 | São João das Lampas | São João das Lampas |
 | 11 | 11 | 35 | Terrugem | Terrugem |
@@ -2237,7 +2239,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 13 | 01 | 39 | Vila Chã do Marão | Vila Chã do Marão |
 | 13 | 01 | 41 | União das freguesias de Aboadela, Sanche e Várzea | Aboadela, Sanche e Várzea |
 | 13 | 01 | 42 | União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão | Amarante (São Gonçalo), Madalena, Cepelos e Gatão |
-| 13 | 01 | 43 | União das freguesias de Bustelo, Carneiro e Carvalho de Rei | Bustelo, Carneiro e Carvalho de Rei |
+| 13 | 01 | 43 | União das freguesias de Bustelo, Carneiro e [nome] | Bustelo, [nome] |
 | 13 | 01 | 44 | União das freguesias de Figueiró (Santiago e Santa Cristina) | Figueiró (Santiago e Santa Cristina) |
 | 13 | 01 | 45 | União das freguesias de Freixo de Cima e de Baixo | Freixo de Cima e de Baixo |
 | 13 | 01 | 46 | União das freguesias de Olo e Canadelo | Olo e Canadelo |
@@ -2257,7 +2259,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 13 | 02 | 23 | União das freguesias de Campelo e Ovil | Campelo e Ovil |
 | 13 | 02 | 24 | União das freguesias de Loivos da Ribeira e Tresouras | Loivos da Ribeira e Tresouras |
 | 13 | 02 | 25 | União das freguesias de Santa Cruz do Douro e São Tomé de Covelas | Santa Cruz do Douro e São Tomé de Covelas |
-| 13 | 02 | 26 | União das freguesias de Teixeira e Teixeiró | Teixeira e Teixeiró |
+| 13 | 02 | 26 | União das freguesias de Teixeira e Teixeiró | [nome] |
 | 13 | 03 |  | Felgueiras | Felgueiras |
 | 13 | 03 | 01 | Aião | Aião |
 | 13 | 03 | 02 | Airães | Airães |
@@ -2296,25 +2298,25 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 13 | 05 | 15 | Nevogilde | Nevogilde |
 | 13 | 05 | 24 | Sousela | Sousela |
 | 13 | 05 | 25 | Torno | Torno |
-| 13 | 05 | 26 | Vilar do Torno e Alentém | Vilar do Torno e Alentém |
+| 13 | 05 | 26 | [nome] do Torno e Alentém | [nome] do Torno e Alentém |
 | 13 | 05 | 27 | União das freguesias de Cernadelo e Lousada (São Miguel e Santa Margarida) | Cernadelo e Lousada (São Miguel e Santa Margarida) |
 | 13 | 05 | 28 | União das freguesias de Cristelos, Boim e Ordem | Cristelos, Boim e Ordem |
 | 13 | 05 | 29 | União das freguesias de Figueiras e Covas | Figueiras e Covas |
 | 13 | 05 | 31 | União das freguesias de Nespereira e Casais | Nespereira e Casais |
-| 13 | 05 | 32 | União das freguesias de Silvares, Pias, Nogueira e Alvarenga | Silvares, Pias, Nogueira e Alvarenga |
+| 13 | 05 | 32 | União das freguesias de Silvares, Pias, Nogueira e Alvarenga | Silvares, Pias, [nome] |
 | 13 | 05 | 33 | Barrosas (Santo Estêvão) | Barrosas (Santo Estêvão) |
 | 13 | 05 | 34 | Lustosa | Lustosa |
 | 13 | 06 |  | Maia | Maia |
 | 13 | 06 | 01 | Águas Santas | Águas Santas |
 | 13 | 06 | 03 | Folgosa | Folgosa |
 | 13 | 06 | 08 | Milheirós | Milheirós |
-| 13 | 06 | 09 | Moreira | Moreira |
+| 13 | 06 | 09 | [nome] | [nome] |
 | 13 | 06 | 13 | São Pedro Fins | São Pedro Fins |
 | 13 | 06 | 16 | Vila Nova da Telha | Vila Nova da Telha |
 | 13 | 06 | 17 | Pedrouços | Pedrouços |
 | 13 | 06 | 18 | Castêlo da Maia | Castêlo da Maia |
 | 13 | 06 | 19 | Cidade da Maia | Cidade da Maia |
-| 13 | 06 | 20 | Nogueira e Silva Escura | Nogueira e Silva Escura |
+| 13 | 06 | 20 | [nome] | [nome] |
 | 13 | 07 |  | Marco de Canaveses | Marco de Canaveses |
 | 13 | 07 | 04 | Banho e Carvalhosa | Banho e Carvalhosa |
 | 13 | 07 | 05 | Constance | Constance |
@@ -2440,11 +2442,11 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 13 | 14 | 19 | Roriz | Roriz |
 | 13 | 14 | 30 | Negrelos (São Tomé) | Negrelos (São Tomé) |
 | 13 | 14 | 32 | Vilarinho | Vilarinho |
-| 13 | 14 | 33 | União das freguesias de Areias, Sequeiró, Lama e Palmeira | Areias, Sequeiró, Lama e Palmeira |
+| 13 | 14 | 33 | União das freguesias de Areias, Sequeiró, Lama e Palmeira | Areias, Sequeiró, [nome] |
 | 13 | 14 | 34 | Vila Nova do Campo | Vila Nova do Campo |
 | 13 | 14 | 35 | União das freguesias de Carreira e Refojos de Riba de Ave | Carreira e Refojos de Riba de Ave |
 | 13 | 14 | 36 | União das freguesias de Lamelas e Guimarei | Lamelas e Guimarei |
-| 13 | 14 | 37 | União das freguesias de Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães | St.Tirso, Couto (S.Cristina e S.Miguel) e Burgães |
+| 13 | 14 | 37 | União das freguesias de Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães | St.Tirso, Couto (S.[nome]) e Burgães |
 | 13 | 15 |  | Valongo | Valongo |
 | 13 | 15 | 01 | Alfena | Alfena |
 | 13 | 15 | 03 | Ermesinde | Ermesinde |
@@ -2465,10 +2467,10 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 13 | 16 | 17 | Modivas | Modivas |
 | 13 | 16 | 27 | Vila Chã | Vila Chã |
 | 13 | 16 | 28 | Vila do Conde | Vila do Conde |
-| 13 | 16 | 30 | Vilar de Pinheiro | Vilar de Pinheiro |
+| 13 | 16 | 30 | [nome] | [nome] |
 | 13 | 16 | 31 | União das freguesias de Bagunte, Ferreiró, Outeiro Maior e Parada | Bagunte, Ferreiró, Outeiro Maior e Parada |
 | 13 | 16 | 36 | União das freguesias de Touguinha e Touguinhó | Touguinha e Touguinhó |
-| 13 | 16 | 37 | União das freguesias de Vilar e Mosteiró | Vilar e Mosteiró |
+| 13 | 16 | 37 | União das freguesias de Vilar e Mosteiró | [nome] |
 | 13 | 16 | 38 | Arcos | Arcos |
 | 13 | 16 | 39 | Canidelo | Canidelo |
 | 13 | 16 | 40 | Fornelo | Fornelo |
@@ -2644,7 +2646,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 14 | 18 | 14 | Sabacheira | Sabacheira |
 | 14 | 18 | 17 | União das freguesias de Além da Ribeira e Pedreira | Além da Ribeira e Pedreira |
 | 14 | 18 | 18 | União das freguesias de Casais e Alviobeira | Casais e Alviobeira |
-| 14 | 18 | 19 | União das freguesias de Madalena e Beselga | Madalena e Beselga |
+| 14 | 18 | 19 | União das freguesias de Madalena e Beselga | [nome] |
 | 14 | 18 | 21 | União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais | São João Baptista e Santa Maria dos Olivais |
 | 14 | 18 | 22 | Junceira | Junceira |
 | 14 | 18 | 23 | Serra | Serra |
@@ -2738,7 +2740,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 15 | 10 |  | Seixal | Seixal |
 | 15 | 10 | 02 | Amora | Amora |
 | 15 | 10 | 05 | Corroios | Corroios |
-| 15 | 10 | 06 | Fernão Ferro | Fernão Ferro |
+| 15 | 10 | 06 | [nome] | [nome] |
 | 15 | 10 | 08 | Arrentela | Arrentela |
 | 15 | 10 | 09 | Paio Pires | Paio Pires |
 | 15 | 10 | 10 | Seixal | Seixal |
@@ -2801,7 +2803,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 16 | 02 | 14 | Riba de Âncora | Riba de Âncora |
 | 16 | 02 | 15 | Seixas | Seixas |
 | 16 | 02 | 17 | Vila Praia de Âncora | Vila Praia de Âncora |
-| 16 | 02 | 18 | Vilar de Mouros | Vilar de Mouros |
+| 16 | 02 | 18 | [nome] de Mouros | [nome] de Mouros |
 | 16 | 02 | 20 | Vile | Vile |
 | 16 | 02 | 21 | União das freguesias de Arga (Baixo, Cima e São João) | Arga (Baixo, Cima e São João) |
 | 16 | 02 | 22 | União das freguesias de Caminha (Matriz) e Vilarelho | Caminha (Matriz) e Vilarelho |
@@ -2831,7 +2833,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 16 | 04 | 10 | Lara | Lara |
 | 16 | 04 | 11 | Longos Vales | Longos Vales |
 | 16 | 04 | 15 | Merufe | Merufe |
-| 16 | 04 | 18 | Moreira | Moreira |
+| 16 | 04 | 18 | [nome] | [nome] |
 | 16 | 04 | 20 | Pias | Pias |
 | 16 | 04 | 21 | Pinheiros | Pinheiros |
 | 16 | 04 | 22 | Podame | Podame |
@@ -2851,7 +2853,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 16 | 05 | 01 | Agualonga | Agualonga |
 | 16 | 05 | 03 | Castanheira | Castanheira |
 | 16 | 05 | 05 | Coura | Coura |
-| 16 | 05 | 07 | Cunha | Cunha |
+| 16 | 05 | 07 | [nome] | [nome] |
 | 16 | 05 | 10 | Infesta | Infesta |
 | 16 | 05 | 13 | Mozelos | Mozelos |
 | 16 | 05 | 14 | Padornelo | Padornelo |
@@ -2879,7 +2881,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 16 | 06 | 24 | Vade (São Tomé) | Vade (São Tomé) |
 | 16 | 06 | 26 | União das freguesias de Crasto, Ruivos e Grovelas | Crasto, Ruivos e Grovelas |
 | 16 | 06 | 27 | União das freguesias de Entre Ambos-os-Rios, Ermida e Germil | Entre Ambos-os-Rios, Ermida e Germil |
-| 16 | 06 | 28 | União das freguesias de Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães | Ponte da Barca, V.N. Muía, Paço Vedro Magalhães |
+| 16 | 06 | 28 | União das freguesias de Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães | Ponte da Barca, V.N. Muía, [nome] |
 | 16 | 06 | 29 | União das freguesias de Touvedo (São Lourenço e Salvador) | Touvedo (São Lourenço e Salvador) |
 | 16 | 06 | 30 | União das freguesias de Vila Chã (São João Baptista e Santiago) | Vila Chã (São João Baptista e Santiago) |
 | 16 | 07 |  | Ponte de Lima | Ponte de Lima |
@@ -2917,13 +2919,13 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 16 | 07 | 53 | Ardegão, Freixo e Mato | Ardegão, Freixo e Mato |
 | 16 | 07 | 55 | Bárrio e Cepões | Bárrio e Cepões |
 | 16 | 07 | 56 | Cabaços e Fojo Lobal | Cabaços e Fojo Lobal |
-| 16 | 07 | 57 | Cabração e Moreira do Lima | Cabração e Moreira do Lima |
+| 16 | 07 | 57 | [nome] | [nome] |
 | 16 | 07 | 58 | Fornelos e Queijada | Fornelos e Queijada |
 | 16 | 07 | 59 | Labrujó, Rendufe e Vilar do Monte | Labrujó, Rendufe e Vilar do Monte |
-| 16 | 07 | 60 | Navió e Vitorino dos Piães | Navió e Vitorino dos Piães |
+| 16 | 07 | 60 | [nome] | [nome] |
 | 16 | 07 | 61 | Gaifar | Gaifar |
 | 16 | 07 | 62 | Sandiães | Sandiães |
-| 16 | 07 | 63 | Vilar das Almas | Vilar das Almas |
+| 16 | 07 | 63 | [nome] das Almas | [nome] das Almas |
 | 16 | 08 |  | Valença | Valença |
 | 16 | 08 | 02 | Boivão | Boivão |
 | 16 | 08 | 03 | Cerdal | Cerdal |
@@ -2960,7 +2962,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 16 | 09 | 45 | União das freguesias de Nogueira, Meixedo e Vilar de Murteda | Nogueira, Meixedo e Vilar de Murteda |
 | 16 | 09 | 46 | União das freguesias de Subportela, Deocriste e Portela Susã | Subportela, Deocriste e Portela Susã |
 | 16 | 09 | 47 | União das freguesias de Torre e Vila Mou | Torre e Vila Mou |
-| 16 | 09 | 48 | União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela | Santa Maria Maior e Monserrate e Meadela |
+| 16 | 09 | 48 | União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela | Santa Maria Maior e [nome] |
 | 16 | 09 | 49 | Barroselas | Barroselas |
 | 16 | 09 | 50 | Cardielos | Cardielos |
 | 16 | 09 | 51 | Carvoeiro | Carvoeiro |
@@ -2990,8 +2992,8 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 17 | 01 | 14 | São Mamede de Ribatua | São Mamede de Ribatua |
 | 17 | 01 | 16 | Vila Chã | Vila Chã |
 | 17 | 01 | 17 | Vila Verde | Vila Verde |
-| 17 | 01 | 18 | Vilar de Maçada | Vilar de Maçada |
-| 17 | 01 | 20 | União das freguesias de Carlão e Amieiro | Carlão e Amieiro |
+| 17 | 01 | 18 | [nome] | [nome] |
+| 17 | 01 | 20 | União das freguesias de Carlão e Amieiro | [nome] |
 | 17 | 01 | 21 | União das freguesias de Castedo e Cotas | Castedo e Cotas |
 | 17 | 01 | 22 | União das freguesias de Pópulo e Ribalonga | Pópulo e Ribalonga |
 | 17 | 01 | 23 | União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas | Vale Mendiz, Casal Loivos, Vilarinho Cotas |
@@ -3001,11 +3003,11 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 17 | 02 | 10 | Dornelas | Dornelas |
 | 17 | 02 | 13 | Pinho | Pinho |
 | 17 | 02 | 15 | Sapiãos | Sapiãos |
-| 17 | 02 | 17 | Alturas do Barroso e Cerdedo | Alturas do Barroso e Cerdedo |
+| 17 | 02 | 17 | Alturas do [nome] | Alturas do [nome] |
 | 17 | 02 | 18 | Ardãos e Bobadela | Ardãos e Bobadela |
 | 17 | 02 | 19 | Boticas e Granja | Boticas e Granja |
 | 17 | 02 | 20 | Codessoso, Curros e Fiães do Tâmega | Codessoso, Curros e Fiães do Tâmega |
-| 17 | 02 | 21 | Vilar e Viveiro | Vilar e Viveiro |
+| 17 | 02 | 21 | [nome] e Viveiro | [nome] e Viveiro |
 | 17 | 03 |  | Chaves | Chaves |
 | 17 | 03 | 01 | Águas Frias | Águas Frias |
 | 17 | 03 | 02 | Anelhe | Anelhe |
@@ -3014,10 +3016,10 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 17 | 03 | 10 | Curalha | Curalha |
 | 17 | 03 | 12 | Ervededo | Ervededo |
 | 17 | 03 | 13 | Faiões | Faiões |
-| 17 | 03 | 14 | Lama de Arcos | Lama de Arcos |
+| 17 | 03 | 14 | [nome] | [nome] |
 | 17 | 03 | 16 | Mairos | Mairos |
 | 17 | 03 | 17 | Moreiras | Moreiras |
-| 17 | 03 | 18 | Nogueira da Montanha | Nogueira da Montanha |
+| 17 | 03 | 18 | [nome] | [nome] |
 | 17 | 03 | 20 | Oura | Oura |
 | 17 | 03 | 21 | Outeiro Seco | Outeiro Seco |
 | 17 | 03 | 22 | Paradela | Paradela |
@@ -3031,18 +3033,18 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 17 | 03 | 40 | Tronco | Tronco |
 | 17 | 03 | 41 | Vale de Anta | Vale de Anta |
 | 17 | 03 | 43 | Vila Verde da Raia | Vila Verde da Raia |
-| 17 | 03 | 44 | Vilar de Nantes | Vilar de Nantes |
+| 17 | 03 | 44 | [nome] de Nantes | [nome] de Nantes |
 | 17 | 03 | 45 | Vilarelho da Raia | Vilarelho da Raia |
 | 17 | 03 | 47 | Vilas Boas | Vilas Boas |
 | 17 | 03 | 48 | Vilela Seca | Vilela Seca |
 | 17 | 03 | 49 | Vilela do Tâmega | Vilela do Tâmega |
 | 17 | 03 | 50 | Santa Maria Maior | Santa Maria Maior |
 | 17 | 03 | 53 | Planalto de Monforte (União das freguesias de Oucidres e Bobadela) | Planalto de Monforte (Oucidres e Bobadela) |
-| 17 | 03 | 54 | União das freguesias da Madalena e Samaiões | Madalena e Samaiões |
+| 17 | 03 | 54 | União das freguesias da Madalena e Samaiões | [nome] |
 | 17 | 03 | 55 | União das freguesias das Eiras, São Julião de Montenegro e Cela | Eiras, São Julião de Montenegro e Cela |
 | 17 | 03 | 56 | União das freguesias de Calvão e Soutelinho da Raia | Calvão e Soutelinho da Raia |
 | 17 | 03 | 57 | União das freguesias de Loivos e Póvoa de Agrações | Loivos e Póvoa de Agrações |
-| 17 | 03 | 58 | União das freguesias de Santa Cruz/Trindade e Sanjurge | Santa Cruz/Trindade e Sanjurge |
+| 17 | 03 | 58 | União das freguesias de Santa Cruz/[nome] | Santa Cruz/[nome] |
 | 17 | 03 | 59 | União das freguesias de Soutelo e Seara Velha | Soutelo e Seara Velha |
 | 17 | 03 | 60 | União das freguesias de Travancas e Roriz | Travancas e Roriz |
 | 17 | 03 | 61 | Vidago (União das freguesias de Vidago, Arcossó, Selhariz e Vilarinho das Paranheiras) | Vidago, Arcossó, Selhariz, Vilarinho Paranheiras |
@@ -3092,14 +3094,14 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 17 | 07 | 05 | Murça | Murça |
 | 17 | 07 | 08 | Valongo de Milhais | Valongo de Milhais |
 | 17 | 07 | 10 | União das freguesias de Carva e Vilares | Carva e Vilares |
-| 17 | 07 | 11 | União das freguesias de Noura e Palheiros | Noura e Palheiros |
+| 17 | 07 | 11 | União das freguesias de Noura e Palheiros | [nome] |
 | 17 | 08 |  | Peso da Régua | Peso da Régua |
 | 17 | 08 | 02 | Fontelas | Fontelas |
 | 17 | 08 | 05 | Loureiro | Loureiro |
 | 17 | 08 | 09 | Sedielos | Sedielos |
 | 17 | 08 | 10 | Vilarinho dos Freires | Vilarinho dos Freires |
 | 17 | 08 | 13 | União das freguesias de Galafura e Covelinhas | Galafura e Covelinhas |
-| 17 | 08 | 14 | União das freguesias de Moura Morta e Vinhós | Moura Morta e Vinhós |
+| 17 | 08 | 14 | União das freguesias de Moura Morta e Vinhós | [nome] |
 | 17 | 08 | 15 | União das freguesias de Peso da Régua e Godim | Peso da Régua e Godim |
 | 17 | 08 | 17 | Canelas | Canelas |
 | 17 | 08 | 18 | Poiares | Poiares |
@@ -3151,7 +3153,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 17 | 12 | 24 | Serapicos | Serapicos |
 | 17 | 12 | 27 | Vales | Vales |
 | 17 | 12 | 29 | Vassal | Vassal |
-| 17 | 12 | 30 | Veiga de Lila | Veiga de Lila |
+| 17 | 12 | 30 | [nome] | [nome] |
 | 17 | 12 | 31 | Vilarandelo | Vilarandelo |
 | 17 | 12 | 32 | Carrazedo de Montenegro e Curros | Carrazedo de Montenegro e Curros |
 | 17 | 12 | 33 | Lebução, Fiães e Nozelos | Lebução, Fiães e Nozelos |
@@ -3190,7 +3192,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 17 | 14 | 32 | União das freguesias de Borbela e Lamas de Olo | Borbela e Lamas de Olo |
 | 17 | 14 | 33 | União das freguesias de Constantim e Vale de Nogueiras | Constantim e Vale de Nogueiras |
 | 17 | 14 | 34 | União das freguesias de Mouçós e Lamares | Mouçós e Lamares |
-| 17 | 14 | 35 | União das freguesias de Nogueira e Ermida | Nogueira e Ermida |
+| 17 | 14 | 35 | União das freguesias de Nogueira e Ermida | [nome] |
 | 17 | 14 | 36 | União das freguesias de Pena, Quintã e Vila Cova | Pena, Quintã e Vila Cova |
 | 17 | 14 | 37 | União das freguesias de São Tomé do Castelo e Justes | São Tomé do Castelo e Justes |
 | 17 | 14 | 38 | Vila Real | Vila Real |
@@ -3229,7 +3231,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 18 | 03 | 19 | Pinheiro | Pinheiro |
 | 18 | 03 | 22 | São Joaninho | São Joaninho |
 | 18 | 03 | 23 | União das freguesias de Mamouros, Alva e Ribolhos | Mamouros, Alva e Ribolhos |
-| 18 | 03 | 24 | União das freguesias de Mezio e Moura Morta | Mezio e Moura Morta |
+| 18 | 03 | 24 | União das freguesias de Mezio e Moura Morta | [nome] |
 | 18 | 03 | 25 | União das freguesias de Parada de Ester e Ester | Parada de Ester e Ester |
 | 18 | 03 | 26 | União das freguesias de Picão e Ermida | Picão e Ermida |
 | 18 | 03 | 27 | União das freguesias de Reriz e Gafanhão | Reriz e Gafanhão |
@@ -3270,13 +3272,13 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 18 | 06 |  | Mangualde | Mangualde |
 | 18 | 06 | 01 | Abrunhosa-a-Velha | Abrunhosa-a-Velha |
 | 18 | 06 | 02 | Alcafache | Alcafache |
-| 18 | 06 | 05 | Cunha Baixa | Cunha Baixa |
+| 18 | 06 | 05 | [nome] | [nome] |
 | 18 | 06 | 06 | Espinho | Espinho |
 | 18 | 06 | 07 | Fornos de Maceira Dão | Fornos de Maceira Dão |
 | 18 | 06 | 08 | Freixiosa | Freixiosa |
 | 18 | 06 | 14 | Quintela de Azurara | Quintela de Azurara |
 | 18 | 06 | 16 | São João da Fresta | São João da Fresta |
-| 18 | 06 | 19 | União das freguesias de Mangualde, Mesquitela e Cunha Alta | Mangualde, Mesquitela e Cunha Alta |
+| 18 | 06 | 19 | União das freguesias de Mangualde, Mesquitela e Cunha Alta | Mangualde, [nome] |
 | 18 | 06 | 20 | União das freguesias de Moimenta de Maceira Dão e Lobelhe do Mato | Moimenta de Maceira Dão e Lobelhe do Mato |
 | 18 | 06 | 21 | União das freguesias de Santiago de Cassurrães e Póvoa de Cervães | Santiago de Cassurrães e Póvoa de Cervães |
 | 18 | 06 | 22 | União das freguesias de Tavares (Chãs, Várzea e Travanca) | Tavares (Chãs, Várzea e Travanca) |
@@ -3293,7 +3295,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 18 | 07 | 16 | Vila da Rua | Vila da Rua |
 | 18 | 07 | 17 | Sarzedo | Sarzedo |
 | 18 | 07 | 19 | Sever | Sever |
-| 18 | 07 | 20 | Vilar | Vilar |
+| 18 | 07 | 20 | [nome] | [nome] |
 | 18 | 07 | 21 | União das freguesias de Paradinha e Nagosa | Paradinha e Nagosa |
 | 18 | 07 | 22 | União das freguesias de Pêra Velha, Aldeia de Nacomba e Ariz | Pêra Velha, Aldeia de Nacomba e Ariz |
 | 18 | 07 | 23 | União das freguesias de Peva e Segões | Peva e Segões |
@@ -3335,7 +3337,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 18 | 11 | 14 | União das freguesias de Antas e Matela | Antas e Matela |
 | 18 | 11 | 15 | União das freguesias de Vila Cova do Covelo/Mareco | Vila Cova do Covelo/Mareco |
 | 18 | 12 |  | Penedono | Penedono |
-| 18 | 12 | 02 | Beselga | Beselga |
+| 18 | 12 | 02 | [nome] | [nome] |
 | 18 | 12 | 03 | Castainço | Castainço |
 | 18 | 12 | 07 | Penela da Beira | Penela da Beira |
 | 18 | 12 | 08 | Póvoa de Penela | Póvoa de Penela |
@@ -3402,7 +3404,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 18 | 18 | 01 | Arnas | Arnas |
 | 18 | 18 | 02 | Carregal | Carregal |
 | 18 | 18 | 03 | Chosendo | Chosendo |
-| 18 | 18 | 04 | Cunha | Cunha |
+| 18 | 18 | 04 | [nome] | [nome] |
 | 18 | 18 | 06 | Faia | Faia |
 | 18 | 18 | 10 | Granjal | Granjal |
 | 18 | 18 | 11 | Lamosa | Lamosa |
@@ -3481,13 +3483,13 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 18 | 23 | 21 | Ranhados | Ranhados |
 | 18 | 23 | 22 | Ribafeita | Ribafeita |
 | 18 | 23 | 23 | Rio de Loba | Rio de Loba |
-| 18 | 23 | 25 | Santos Evos | Santos Evos |
+| 18 | 23 | 25 | [nome] | [nome] |
 | 18 | 23 | 27 | São João de Lourosa | São João de Lourosa |
 | 18 | 23 | 29 | São Pedro de France | São Pedro de France |
 | 18 | 23 | 35 | União das freguesias de Barreiros e Cepões | Barreiros e Cepões |
 | 18 | 23 | 36 | União das freguesias de Boa Aldeia, Farminhão e Torredeita | Boa Aldeia, Farminhão e Torredeita |
 | 18 | 23 | 37 | Coutos de Viseu | Coutos de Viseu |
-| 18 | 23 | 38 | Freguesia de Fail e Vila Chã de Sá | Fail e Vila Chã de Sá |
+| 18 | 23 | 38 | Freguesia de Fail e Vila Chã de Sá | [nome] |
 | 18 | 23 | 39 | Repeses e São Salvador | Repeses e São Salvador |
 | 18 | 23 | 40 | São Cipriano e Vil de Souto | São Cipriano e Vil de Souto |
 | 18 | 23 | 41 | Viseu | Viseu |
@@ -3678,7 +3680,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 43 | 02 | 08 | Quatro Ribeiras | Quatro Ribeiras |
 | 43 | 02 | 09 | São Brás | São Brás |
 | 43 | 02 | 10 | Vila Nova | Vila Nova |
-| 43 | 02 | 11 | Porto Martins | Porto Martins |
+| 43 | 02 | 11 | Porto [nome] | Porto [nome] |
 | 44 |  |  | Ilha Graciosa | Ilha Graciosa |
 | 44 | 01 |  | Santa Cruz da Graciosa | Santa Cruz da Graciosa |
 | 44 | 01 | 01 | Guadalupe | Guadalupe |
@@ -3730,7 +3732,7 @@ Transferência de unidades territoriais entre dois níveis - é eliminado o cód
 | 47 | 01 | 06 | Horta (Angústias) | Horta (Angústias) |
 | 47 | 01 | 07 | Horta (Conceição) | Horta (Conceição) |
 | 47 | 01 | 08 | Horta (Matriz) | Horta (Matriz) |
-| 47 | 01 | 09 | Pedro Miguel | Pedro Miguel |
+| 47 | 01 | 09 | [nome] | [nome] |
 | 47 | 01 | 10 | Praia do Almoxarife | Praia do Almoxarife |
 | 47 | 01 | 11 | Praia do Norte | Praia do Norte |
 | 47 | 01 | 12 | Ribeirinha | Ribeirinha |

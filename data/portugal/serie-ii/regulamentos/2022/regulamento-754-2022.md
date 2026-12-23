@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,6 +210,6 @@ Cabe à Câmara Municipal resolver, mediante deliberação todas as dúvidas e o
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República, aplicando-se a partir do ano letivo 2022/2023.
 
-9 de maio de 2022. - O Presidente da Câmara Municipal. José Carlos Pimentel Mendes.
+9 de maio de 2022. - O Presidente da Câmara Municipal. [nome].
 
 315549185

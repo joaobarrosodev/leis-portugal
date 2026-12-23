@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ Por ter saído inexata a publicação no Diário da República, 2.ª série, n.�
 
 | « | Nome | Data de nascimento |  |
 | --- | --- | --- | --- |
-|  | Maria Glauciane Ferreira Melo | 06/11/1983 | » |
+|  | [nome] | [data] | » |
 
 deve ler-se:
 
 | « | Nome | Data de nascimento |  |
 | --- | --- | --- | --- |
-|  | Maria Glauciane Ferreira Melo Gonçalves | 06/11/1983 | » |
+|  | [nome] | [data] | » |
 
 11 de agosto de 2025. - O Vogal do Conselho Diretivo, Dr. Mário Luís Magalhães Pedro.
 

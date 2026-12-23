@@ -6,9 +6,9 @@ short_title: null
 summary: O Conselho Distrital de Coimbra delibera, ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º do Código
   de Procedimento Administrativo (Decreto-Lei n.º 442/91, de 15 de novembro, com as alterações introduzidas pelo Decreto Lei
   n.º 6/96, de 31 de janeiro) e da alínea x) do n.º 1 e n.º 2 do artigo 50.º do EOA, aprovado pela Lei n.º 15/2005, de 26
-  de janeiro, delegar na vogal, Dr.ª Paula Fernando, no que respeita à área dos Agrupamentos de Delegações de Coimbra e Castelo
-  Branco, bem como à área das comarcas não abrangidas pela delegação de competências nas delegações, todas as competências
-  que lhe estão cometidas no âmbito do apoio judiciário
+  de janeiro, delegar na vogal, Dr.ª [nome], no que respeita à área dos Agrupamentos de Delegações de Coimbra e Castelo Branco,
+  bem como à área das comarcas não abrangidas pela delegação de competências nas delegações, todas as competências que lhe
+  estão cometidas no âmbito do apoio judiciário
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -30,7 +30,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Deliberação n.º 638/2014
 
-O Conselho Distrital de Coimbra delibera, ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º do Código de Procedimento Administrativo (Decreto Lei n.º 442/91, de 15 de novembro, com as alterações introduzidas pelo Decreto [Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/lei/6-1996-621342), de 31 de janeiro) e da alínea x) do n.º 1 e n.º 2 do artigo 50.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, delegar na Vogal, Dra. Paula Fernando, no que respeita à área dos Agrupamentos de Delegações de Coimbra e Castelo Branco, bem como à área das Comarcas não abrangidas pela delegação de competências nas Delegações, todas as competências que lhe estão cometidas no âmbito do apoio judiciário, quer por força de disposições estatutárias, quer por força da lei de Acesso ao Direito e aos Tribunais ([Lei n.º 34/2004](https://diariodarepublica.pt/dr/detalhe/lei/34-2004-502394), de 29/07, na redação da [Lei n.º 47](https://diariodarepublica.pt/dr/detalhe/lei/47-1913-590721), 2007, de 28 de agosto) e diplomas complementares e regulamentares, nomeadamente:
+O Conselho Distrital de Coimbra delibera, ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º do Código de Procedimento Administrativo (Decreto Lei n.º 442/91, de 15 de novembro, com as alterações introduzidas pelo Decreto [Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/lei/6-1996-621342), de 31 de janeiro) e da alínea x) do n.º 1 e n.º 2 do artigo 50.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, delegar na Vogal, Dra. [nome], no que respeita à área dos Agrupamentos de Delegações de Coimbra e Castelo Branco, bem como à área das Comarcas não abrangidas pela delegação de competências nas Delegações, todas as competências que lhe estão cometidas no âmbito do apoio judiciário, quer por força de disposições estatutárias, quer por força da lei de Acesso ao Direito e aos Tribunais ([Lei n.º 34/2004](https://diariodarepublica.pt/dr/detalhe/lei/34-2004-502394), de 29/07, na redação da [Lei n.º 47](https://diariodarepublica.pt/dr/detalhe/lei/47-1913-590721), 2007, de 28 de agosto) e diplomas complementares e regulamentares, nomeadamente:
 
 1 - Proceder à nomeação, notificação e substituição de patrono;
 

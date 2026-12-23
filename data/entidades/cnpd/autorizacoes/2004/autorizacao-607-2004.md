@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8957
 title: Autorização da CNPD n.º 607/2004
 short_title: null
-summary: FARMÁCIA POPULAR - MARIA CELINA DE AREIA CAPITÃO COUTO — Videovigilância
+summary: FARMÁCIA POPULAR - [nome] — Videovigilância
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FARMÁCIA POPULAR - MARIA CELINA DE AREIA CAPITÃO COUTO'
+- 'Entidade: FARMÁCIA POPULAR - [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 2.131/02
-AUTORIZAÇÃO N.° 667/04 1. Maria Celina de Areia Capitão Couto veio notificar a CNPD da recolha de imagens com vista à segurança das suas instalações farmacêuticas e protecção de pessoas e bens.
+AUTORIZAÇÃO N.° 667/04 1. [nome] veio notificar a CNPD da recolha de imagens com vista à segurança das suas instalações farmacêuticas e protecção de pessoas e bens.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir in concreto os pressupostos aludidos na citada
@@ -102,7 +102,7 @@ Sendo certo que o tratamento de som ou imagem e a finalidade delineada pelo resp
 Nestas circunstâncias, e em termos gerais, não se afigura que devam prevalecer os direitos, liberdades e garantias dos titulares sobre o interesse do responsável Requerente.
 4. Em Conclusão:
 - Face ao que antecede, decide-se considerar como legítimo o tratamento, autorizando-se, por consequência, a recolha de dados (artigo 8.° n.° 2 e 28.° n.º 1 al. a) da Lei 67/98), devendo ser observadas, ainda, as seguintes condições:
-1. Responsável: Maria Celina de Areia Capitão Couto;
+1. Responsável: [nome];
 () O artigo 8.° n.° 2, da Lei n° 67/98, de 26 de Outubro, obriga, como condição a ponderar pela CNPD, a que «não prevaleçam os direitos, liberdades e garantias dos titulares dos dados». Em termos de investigação criminal, o êxito das diligências de observação e vigilância está dependente da ignorância por parte do visado de facto de que está a ser objecto de escutas, de gravação de som e de imagem.
 Rua de São Bento, 148 - 3.°
 - 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832

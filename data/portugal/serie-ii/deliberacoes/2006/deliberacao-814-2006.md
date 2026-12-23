@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 814/2006. - Por despachos do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 10 de Maio de 2006 e do director-geral dos Edifícios e Monumentos Nacionais de 29 de Maio de 2006:
 
-Paulo Augusto Amaral Gomes, engenheiro electrotécnico assessor principal do quadro de pessoal da Direcção-Geral dos Edifícios e Monumentos Nacionais - transferido para o lugar de técnico superior assessor principal do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, reportando efeitos a 1 de Junho de 2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], engenheiro electrotécnico assessor principal do quadro de pessoal da Direcção-Geral dos Edifícios e Monumentos Nacionais - transferido para o lugar de técnico superior assessor principal do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, reportando efeitos a 1 de Junho de 2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Junho de 2006. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

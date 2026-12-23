@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1293/2010
 
-Por ter saído com inexactidão o despacho n.º 10 715/2010, publicado no Diário da República de 28 de Junho de 2010, rectifica-se que onde se lê «Claudino Cerdeira Brandão, Carla da Graça Sousa Certeira e Cláudio Oliveira Cardos» deve ler-se «Claudina Cerdeira Brandão, Carla da Graça Sousa Pereira e Cláudio Oliveira Cardoso».
+Por ter saído com inexactidão o despacho n.º 10 715/2010, publicado no Diário da República de 28 de Junho de 2010, rectifica-se que onde se lê «[nome], [nome]» deve ler-se «[nome], [nome]».
 
 28 de Junho de 2010. - A Directora, Cristina Maria Rodrigues da Silveira.
 

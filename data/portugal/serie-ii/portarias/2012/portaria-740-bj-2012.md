@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ validation:
 
 A Escola Monumento D. Luís I, da autoria do arquiteto Adães Bermudes, foi construída entre 1901 e 1902, representando o projeto-tipo de arquitetura civil educacional do início do século XX destinado ao sexo feminino.
 
-De planta tripartida, com corpo central de dois pisos ladeado por dois volumes térreos simétricos, o edifício caracteriza-se por uma funcionalidade racional, com o corpo central destinado a zona de acolhimento e zona de habitação do professor, e os corpos laterais com função de salas de aula e espaços utilitários. As fachadas são marcadas pela abertura de vãos, em arco abatido com aduelas azuis e brancas, e os frisos decorados com azulejos policromos. No edifício principal, a entrada é coroada por frontão com o escudo real e o busto do Rei D. Luís.
+De planta tripartida, com corpo central de dois pisos ladeado por dois volumes térreos simétricos, o edifício caracteriza-se por uma funcionalidade racional, com o corpo central destinado a zona de acolhimento e zona de habitação do professor, e os corpos laterais com função de salas de aula e espaços utilitários. As fachadas são marcadas pela abertura de vãos, em arco abatido com aduelas azuis e brancas, e os frisos decorados com azulejos policromos. No edifício principal, a entrada é coroada por frontão com o escudo real e o busto do Rei [nome].
 
 A classificação da Escola Monumento D. Luís I reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o génio do respetivo criador; o valor técnico do bem; a conceção arquitetónica; a extensão do bem e o que nela se reflete do ponto de vista da memória coletiva.
 
-A zona especial de proteção (ZEP) tem em consideração a envolvente do imóvel, a malha urbana e os seus edifícios, contemporâneos à construção da escola. A sua fixação visa proteger a área circundante do monumento, nomeadamente o núcleo histórico, que enquadra o Museu do Mar e a Casa das Histórias de Paula Rego.
+A zona especial de proteção (ZEP) tem em consideração a envolvente do imóvel, a malha urbana e os seus edifícios, contemporâneos à construção da escola. A sua fixação visa proteger a área circundante do monumento, nomeadamente o núcleo histórico, que enquadra o Museu do Mar e a Casa das Histórias de [nome].
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, e nos artigos 25.º e 45.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, de acordo com o disposto nos artigos 100.º e seguintes do Código do Procedimento Administrativo.
 

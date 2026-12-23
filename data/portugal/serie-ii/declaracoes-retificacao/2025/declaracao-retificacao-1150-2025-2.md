@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ Onde se lê:
 
 | Nome | Carreira/Categoria | Motivo | Data de efeito |
 | --- | --- | --- | --- |
-| Anabela Maria Pinto Cardoso da Fonseca | Técnico Superior | Rescisão | 17/02/2025 |
-| Duarte Guerreiro Filipe | Técnica | Falecimento | 15/10/2025 |
-| Marco António Botelho Pantoquilho | Técnica | Aposentação | 01/03/2025 |
+| [nome] | Técnico Superior | Rescisão | 17/02/2025 |
+| [nome] | Técnica | Falecimento | 15/10/2025 |
+| [nome] | Técnica | Aposentação | 01/03/2025 |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Motivo | Data de efeito |
 | --- | --- | --- | --- |
-| Anabela Maria Pinto Cardoso da Fonseca | Técnico Superior | Rescisão | 07/02/2025 |
-| Duarte Guerreiro Filipe | Técnica | Falecimento | 03/10/2025 |
-| Marco António Botelho Pantoquilho | Técnica | Aposentação | 21/03/2025 |
+| [nome] | Técnico Superior | Rescisão | 07/02/2025 |
+| [nome] | Técnica | Falecimento | 03/10/2025 |
+| [nome] | Técnica | Aposentação | 21/03/2025 |
 
 12 de dezembro de 2025. - O Presidente do Conselho Diretivo do Instituto de Informática, I. P., Luís Miguel Bernardo Farrajota.
 

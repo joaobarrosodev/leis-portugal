@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ validation:
 
 Deliberação n.º 165/2000 - AP. - Por deliberação de 21 de Dezembro de 1999 do conselho de administração, nos termos do disposto no artigo 6.º, do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do Mapa II, anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578):
 
-Maria José Lima Gezaro de Deus Morais, chefe de secção - nomeada, provisoriamente, na categoria de chefe de repartição, área de serviços financeiros, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir da data da publicação em Diário da República. A nomeação efectuou-se ao abrigo do artigo 6.º do [Decreto-Lei n.º 265/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1988-378358), de 28 de Julho, e nos Decretos-Leis n.os [204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, [353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, [225/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-1991-659288), de 18 de Julho, e [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
+[nome], chefe de secção - nomeada, provisoriamente, na categoria de chefe de repartição, área de serviços financeiros, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir da data da publicação em Diário da República. A nomeação efectuou-se ao abrigo do artigo 6.º do [Decreto-Lei n.º 265/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1988-378358), de 28 de Julho, e nos Decretos-Leis n.os [204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, [353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, [225/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-1991-659288), de 18 de Julho, e [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 
 27 de Dezembro de 1999. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

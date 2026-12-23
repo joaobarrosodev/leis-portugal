@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2020/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 17 de Setembro de 2004:
 
-Teresa Maria Domingos Francisco, técnica de análises clínicas e saúde pública do quadro do Hospital de D. Estefânia - autorizada a cessação do regime de acumulação de funções na base das dezanove horas semanais com o Hospital de Egas Moniz, S. A., com efeitos a 1 de Outubro de 2004.
+[nome], técnica de análises clínicas e saúde pública do quadro do Hospital de D. Estefânia - autorizada a cessação do regime de acumulação de funções na base das dezanove horas semanais com o Hospital de Egas Moniz, S. A., com efeitos a 1 de Outubro de 2004.
 
 30 de Setembro de 2004. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

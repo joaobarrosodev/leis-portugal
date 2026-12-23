@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ Presidente: Doutora Ana Maria de Melo Sampaio de Freitas, Vice-reitora da Univer
 
 Vogais:
 
-Doutor Manuel Rui Fernandes Azevedo Alves, Professor Coordenador na Escola Superior de Tecnologia e Gestão, Instituto Politécnico de Viana do Castelo.
+Doutor [nome], Professor Coordenador na Escola Superior de Tecnologia e Gestão, Instituto Politécnico de Viana do Castelo.
 
-Doutora Maria Manuel Gil Figueiredo Leitão Silva, Professora Coordenadora na Escola Superior de Turismo e Tecnologia do Mar do Instituto Politécnico de Leiria.
+Doutora [nome], Professora Coordenadora na Escola Superior de Turismo e Tecnologia do Mar do Instituto Politécnico de Leiria.
 
-Doutor Rui Manuel Machado Costa, Professor Coordenador da Escola Superior Agrária de Coimbra do Instituto Politécnico de Coimbra.
+Doutor [nome], Professor Coordenador da Escola Superior Agrária de Coimbra do Instituto Politécnico de Coimbra.
 
-Doutora Ana Cristina Oliveira Lopes Figueira, Professora Coordenadora no Instituto Superior de Engenharia da Universidade do Algarve.
+Doutora [nome], Professora Coordenadora no Instituto Superior de Engenharia da Universidade do Algarve.
 
-Doutora Célia Maria Brito Quintas, Professora Coordenadora do Instituto Superior de Engenharia da Universidade do Algarve
+Doutora [nome], Professora Coordenadora do Instituto Superior de Engenharia da Universidade do Algarve
 
 VIII - [...]"
 
@@ -120,21 +122,21 @@ Presidente: Doutora Ana Maria de Melo Sampaio de Freitas, Vice-reitora da Univer
 
 Vogais:
 
-Doutor Manuel Rui Fernandes Azevedo Alves, Professor Coordenador na Escola Superior de Tecnologia e Gestão, Instituto Politécnico de Viana do Castelo.
+Doutor [nome], Professor Coordenador na Escola Superior de Tecnologia e Gestão, Instituto Politécnico de Viana do Castelo.
 
-Doutora Maria Manuel Gil Figueiredo Leitão Silva, Professora Coordenadora na Escola Superior de Turismo e Tecnologia do Mar do Instituto Politécnico de Leiria.
+Doutora [nome], Professora Coordenadora na Escola Superior de Turismo e Tecnologia do Mar do Instituto Politécnico de Leiria.
 
-Doutor Rui Manuel Machado Costa, Professor Coordenador da Escola Superior Agrária de Coimbra do Instituto Politécnico de Coimbra.
+Doutor [nome], Professor Coordenador da Escola Superior Agrária de Coimbra do Instituto Politécnico de Coimbra.
 
-Doutora Ana Cristina Oliveira Lopes Figueira, Professora Coordenadora no Instituto Superior de Engenharia da Universidade do Algarve.
+Doutora [nome], Professora Coordenadora no Instituto Superior de Engenharia da Universidade do Algarve.
 
-Doutora Célia Maria Brito Quintas, Professora Coordenadora do Instituto Superior de Engenharia da Universidade do Algarve.
+Doutora [nome], Professora Coordenadora do Instituto Superior de Engenharia da Universidade do Algarve.
 
 Vogais Suplentes:
 
-Doutora Maria Manuela de Lemos Vaz Velho, Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Viana do Castelo.
+Doutora [nome], Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Viana do Castelo.
 
-Doutor Vasco Augusto Pilão Cadavaz, Professor Coordenador da Escola Superior Agrária do Instituto Politécnico de Bragança.
+Doutor [nome], Professor Coordenador da Escola Superior Agrária do Instituto Politécnico de Bragança.
 
 VIII - [...]"
 

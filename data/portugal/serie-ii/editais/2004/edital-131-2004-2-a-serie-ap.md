@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,7 +258,7 @@ Lado direito, sentido sul-norte, desde a entrada do jardim até ao entroncamento
 
 Outra sinalização:
 
-Obrigatoriedade de contornar a placa na entrada para a Rua de 25 de Abril - Pinto da Mota;
+Obrigatoriedade de contornar a placa na entrada para a Rua de 25 de Abril - [nome];
 
 Passagens para peões ao longo da via.
 
@@ -292,7 +294,7 @@ Proibido virar para a Rua de Domingos Aguiar.
 
 Estacionamento:
 
-Inexistente até ao entroncamento com a EN 101, excepto em frente ao Edifício Bruxelas e ao Prédio do Abel Pedrosa;
+Inexistente até ao entroncamento com a EN 101, excepto em frente ao Edifício Bruxelas e ao Prédio do [nome];
 
 No troço entre a bifurcação com a EN 101 (Monção) e o cruzamento do Senhor dos Esquecidos, é permitido o estacionamento no lado esquerdo, sentido poente-nascente.
 
@@ -322,7 +324,7 @@ Sinalização de rotunda;
 
 Passagens para peões ao longo da via.
 
-1.5 - Estrada Nacional 13:
+1.5 - Estrada [morada]:
 
 Circulação:
 
@@ -344,7 +346,7 @@ Circulação:
 
 Dois sentidos;
 
-Proibido virar para a Rua da Cidade Nova, 6 e 7, e para a Rua da Urbanização Cidade Nova e rua de acesso ao cento de saúde.
+Proibido virar para a Rua [morada] e 7, e para a Rua da Urbanização Cidade Nova e rua de acesso ao cento de saúde.
 
 Estacionamento:
 
@@ -630,7 +632,7 @@ Sinal de STOP nas saídas para a EN 101;
 
 Sinal de sentido proibido na saída da EN 101 para o Largo de Acácio Fernandes;
 
-Sinais de STOP nas saídas das Ruas da Formiga e da Chancelaria.
+Sinais de STOP nas saídas das Ruas da [nome].
 
 1.24 - Rua da Boavista:
 
@@ -924,7 +926,7 @@ Sinal de STOP na rua de ligação com a Rua de José Maria Gonçalves.
 
 Circulação:
 
-Um sentido desde a Rua de Frei Santa Rosa de Viterbo até à Pastelaria Lua de Mel.
+Um sentido desde a Rua de Frei Santa Rosa de Viterbo até à Pastelaria [nome].
 
 Estacionamento:
 

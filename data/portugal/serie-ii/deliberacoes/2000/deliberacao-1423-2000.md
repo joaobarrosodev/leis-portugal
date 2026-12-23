@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 1423/2000. - Por deliberação do conselho de administração deste Hospital de 2 de Novembro de 2000, foi homologada a lista de classificação final referente ao concurso interno de ingresso para provimento de um lugar na categoria de assistente de radiologia, aberto por aviso publicado no Diário da República, 2.ª série, n.º 201, de 31 de Agosto de 2000, para lugar do quadro de pessoal deste Hospital, sendo:
 
-1.º e único candidato - José António Gonçalves Sebastião - 17,5 valores.
+1.º e único candidato - [nome] - 17,5 valores.
 
 Da presente lista há direito a recurso, nos termos legais.
 

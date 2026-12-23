@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Celebração de Adendas aos Contratos na sequência de Alteração de Posicionam
 
 Para cumprimento do estipulado no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que se procedeu à celebração de adendas aos contratos de trabalho por tempo indeterminado com as trabalhadoras infra designadas, na sequência de alteração de posição remuneratória, ao abrigo do [Decreto-Lei n.º 75/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2023-221029890), de 29 de agosto (acelerador de carreiras), com efeitos a 01/01/2025.
 
-Helena Cristina dos Santos Gonçalves da Silva, carreira e categoria de Assistente Técnica, 5.ª posição remuneratória e nível remuneratório n.º 11.
+[nome], carreira e categoria de Assistente Técnica, 5.ª posição remuneratória e nível remuneratório n.º 11.
 
-Maria de Jesus Coelho Carrasquinho Cabrita, carreira e categoria de Assistente Técnica, 8.ª posição remuneratória e nível remuneratório n.º 14.
+[nome], carreira e categoria de Assistente Técnica, 8.ª posição remuneratória e nível remuneratório n.º 14.
 
-Maria Elvira Faustino Lucas Soares, carreira e categoria de Assistente Operacional, 2.ª posição remuneratória e nível remuneratório n.º 6.
+[nome], carreira e categoria de Assistente Operacional, 2.ª posição remuneratória e nível remuneratório n.º 6.
 
-Maria Otília Faustino Martins Gonçalves, carreira e categoria de Assistente Operacional, 2.ª posição remuneratória e nível remuneratório n.º 6.
+[nome], carreira e categoria de Assistente Operacional, 2.ª posição remuneratória e nível remuneratório n.º 6.
 
 26 de junho de 2025. - O Presidente da Junta de Freguesia de Alcantarilha e Pêra, Roberto Nuno Santos Cabrita.
 

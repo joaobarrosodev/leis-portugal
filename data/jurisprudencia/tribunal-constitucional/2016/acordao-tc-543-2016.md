@@ -203,7 +203,7 @@ Quanto à segunda questão, refere o Ministério Público que a sua natureza nã
 
 Nestes termos, conclui pugnando pelo indeferimento da reclamação.
 
-5. O recorrido Carlos Coelho optou por não responder.
+5. O recorrido [nome] optou por não responder.
 
 Cumpre apreciar e decidir.
 

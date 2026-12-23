@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Ricardo Aroca, professor catedrático da Escola Técnica Superior de Arquitectura, da Universidade Politécnica de Madrid.
+Doutor [nome], professor catedrático da Escola Técnica Superior de Arquitectura, da Universidade Politécnica de Madrid.
 
-Doutor Erzio Giuriani, professor catedrático da Facultá de Engenharia da Universidade de Brescia.
+Doutor [nome], professor catedrático da Facultá de Engenharia da Universidade de Brescia.
 
-Doutor Joaquim Azevedo Figueiras, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor Manuel Américo Gonçalves da Silva, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor António José Luís dos Reis, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Carlos de Souza Oliveira, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Jorge Manuel Fonseca Perloiro, professor catedrático da Faculdade de Arquitectura, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura, da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

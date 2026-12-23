@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1774/2002 - AP. - Por deliberação de 23 de Abril de 2002 do conselho de administração deste Centro:
 
-Maria Clara Paulo Lourenço e Teresa Margarida da Silva Flores Carreira, enfermeiras graduadas, nível 1, do quadro dos HUC - nomeadas definitivamente enfermeiras graduadas, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 3 de Junho de 2002, mediante prévia aprovação em concurso.
+[nome], enfermeiras graduadas, nível 1, do quadro dos HUC - nomeadas definitivamente enfermeiras graduadas, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 3 de Junho de 2002, mediante prévia aprovação em concurso.
 
-Anabela Maria Paiva do Vale Leitão Nunes, enfermeira graduada, nível 1, do quadro do Centro Hospitalar de Coimbra - nomeada definitivamente enfermeira graduada, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 3 de Junho de 2002, mediante prévia aprovação em concurso.
+[nome], enfermeira graduada, nível 1, do quadro do Centro Hospitalar de Coimbra - nomeada definitivamente enfermeira graduada, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 3 de Junho de 2002, mediante prévia aprovação em concurso.
 
-Ana Cecília Conceição Lopes, Maria Clara de Matos Pina, Maria João Oliveira Nunes e Maria Paula dos Santos Pinto, enfermeiras graduadas, nível 1, do quadro dos HUC - nomeadas definitivamente enfermeiras graduadas, nível 1, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], [nome], [nome], enfermeiras graduadas, nível 1, do quadro dos HUC - nomeadas definitivamente enfermeiras graduadas, nível 1, do quadro deste Centro, mediante prévia aprovação em concurso.
 
-Odete Susana de Sousa Lourenço Conde, enfermeira graduada, nível 1, do quadro do Centro Psiquiátrico de Recuperação de Arnes - nomeada definitivamente enfermeira graduada, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 17 de Julho de 2002, mediante prévia aprovação em concurso.
+[nome], enfermeira graduada, nível 1, do quadro do Centro Psiquiátrico de Recuperação de Arnes - nomeada definitivamente enfermeira graduada, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 17 de Julho de 2002, mediante prévia aprovação em concurso.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

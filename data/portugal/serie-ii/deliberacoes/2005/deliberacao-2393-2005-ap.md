@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 2393/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Baião:
 
-Jorge Manuel Freitas Queirós - início em 13 de Janeiro de 2005.
+[nome] - início em 13 de Janeiro de 2005.
 
 Centro de Saúde do Castelo da Maia:
 
-Ana João Carneiro - início em 20 de Janeiro de 2005.
+[nome] - início em 20 de Janeiro de 2005.
 
-Sandra Conceição Silva Pais - início em 20 de Janeiro de 2005.
+[nome] - início em 20 de Janeiro de 2005.
 
 Centro de Saúde da Maia e Águas Santas, Unidade da Maia:
 
-Ana Isabel Moura Pinto - início em 3 de Janeiro de 2005.
+[nome] - início em 3 de Janeiro de 2005.
 
-Anabela Silva Gadelhe - início em 3 de Janeiro de 2005.
+[nome] - início em 3 de Janeiro de 2005.
 
-Patrícia Maria Páscoa Canhota - início em 3 de Janeiro de 2005.
+[nome] - início em 3 de Janeiro de 2005.
 
 20 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

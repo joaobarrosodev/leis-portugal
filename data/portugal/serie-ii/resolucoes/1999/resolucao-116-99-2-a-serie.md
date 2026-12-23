@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ relationships:
   date: '2000-08-24'
 - type: amended_by
   target: pt:dre:1688615:por
-  label: "Exonerado Vitor Manuel Bento Baptista pela RES.40/2001(2ªSÉRIE).2001.03.15.PCM, DR.IIS [73] de 27/Mar/2001\0\0"
+  label: "Exonerado [nome] pela RES.40/2001(2ªSÉRIE).2001.03.15.PCM, DR.IIS [73] de 27/Mar/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/40-2001-1688615
   date: '2001-03-15'
 article_structure:

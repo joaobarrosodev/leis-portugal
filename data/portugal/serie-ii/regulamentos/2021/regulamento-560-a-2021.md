@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,7 +155,7 @@ O presente regulamento estabelece os procedimentos para a atribuição de bolsas
 
 1 - Até dez dias úteis após a entrada em vigor do presente Regulamento, os bolseiros de investigação diretamente financiados pela FCT e cujos planos de trabalhos tenham sido gravemente prejudicados em virtude da suspensão de atividades presenciais determinada pela doença COVID-19 submetem requerimento no sentido de solicitar a atribuição da bolsa excecional de mitigação de impactos da COVID-19.
 
-2 - O requerimento referido no número anterior deve ser enviado por correio eletrónico para bolsasexcecionais@fct.pt e conter, para além da identificação completa do bolseiro e referência da bolsa em causa, uma exposição completa e detalhada dos motivos pelos quais o desenvolvimento do plano de trabalhos foi gravemente prejudicado pela suspensão das atividades presenciais e outras limitações inerentes à crise pandémica, acompanhada dos necessários elementos probatórios, nomeadamente pareceres dos respetivos orientadores científicos.
+2 - O requerimento referido no número anterior deve ser enviado por correio eletrónico para [número] e conter, para além da identificação completa do bolseiro e referência da bolsa em causa, uma exposição completa e detalhada dos motivos pelos quais o desenvolvimento do plano de trabalhos foi gravemente prejudicado pela suspensão das atividades presenciais e outras limitações inerentes à crise pandémica, acompanhada dos necessários elementos probatórios, nomeadamente pareceres dos respetivos orientadores científicos.
 
 3 - Os requerimentos são analisados pela comissão de avaliação prevista no artigo 4.º, que emite parecer sobre os mesmos e os remete ao Conselho Diretivo da FCT, a quem compete a decisão final.
 

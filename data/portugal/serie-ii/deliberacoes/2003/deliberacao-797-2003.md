@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 797/2003
 
-Deliberação n.º 797/2003. - Pedido de autorização para o exercício de actividade de televisão por cabo e satélite para um canal temático de cobertura nacional denominado "Lusomundo Gallery". - 1 - A TV Cabo Audiovisuais, S. A., fez a entrega, em 24 de Janeiro de 2003, no Instituto da Comunicação Social (ICS), de um pedido de autorização para o exercício da actividade de televisão por cabo e satélite, através de um canal temático de cobertura nacional e de acesso condicionado, denominado "Lusomundo Gallery".
+Deliberação n.º 797/2003. - Pedido de autorização para o exercício de actividade de televisão por cabo e satélite para um canal temático de cobertura nacional denominado "[nome]". - 1 - A TV Cabo Audiovisuais, S. A., fez a entrega, em 24 de Janeiro de 2003, no Instituto da Comunicação Social (ICS), de um pedido de autorização para o exercício da actividade de televisão por cabo e satélite, através de um canal temático de cobertura nacional e de acesso condicionado, denominado "[nome]".
 
 2 - Realizada pelo ICS a fase inicial de instrução do correspondente processo, em 31 de Março de 2003 foi o mesmo recebido nesta Alta Autoridade para a Comunicação Social (AACS), órgão competente para decisão sobre o requerido, por força do artigo 13.º, n.º 1, da [Lei n.º 31-A/98](https://diariodarepublica.pt/dr/detalhe/lei/31-a-1998-601991), de 14 de Julho.
 
@@ -100,7 +102,7 @@ Deliberação n.º 797/2003. - Pedido de autorização para o exercício de acti
 
 3.2 - À verificação da viabilidade económica do projecto, por ofício datado de 16 de Abril, dirigido à requerente;
 
-3.3 - Ao esclarecimento das consequências da inclusão do "Lusomundo Gallery" nas redes de cabo e satélite em termos da eventual exclusão de algum dos canais actualmente oferecidos pelas mesmas, por ofício datado de 16 de Abril, dirigido à CATVP - TV Cabo Portugal, S. A.;
+3.3 - Ao esclarecimento das consequências da inclusão do "[nome]" nas redes de cabo e satélite em termos da eventual exclusão de algum dos canais actualmente oferecidos pelas mesmas, por ofício datado de 16 de Abril, dirigido à CATVP - TV Cabo Portugal, S. A.;
 
 3.4 - À conformidade da programação do futuro canal com as disposições da directiva "Televisão sem Fronteiras", plasmadas nos artigos 37.º e 38.º da Lei da Televisão, relativas à produção europeia e à produção independente, por ofício datado de 8 de Maio, dirigido à requerente.
 
@@ -116,7 +118,7 @@ b) A viabilidade económica que, em função do estudo económico e financeiro a
 
 7 - Mostram-se igualmente juntos ao processo os elementos necessários à sua instrução, de que se destacam:
 
-a) A memória descritiva do projecto, que se consubstancia num canal temático, de cobertura nacional e acesso condicionado, denominado "Lusomundo Gallery", cuja programação assenta em obras cinematográficas, predominantemente de produção americana, com uma antiguidade média superior a cinco anos; serão incorporadas na programação obras de origem europeia que se adeqúem à natureza do canal e às preferências do respectivo público, salvaguardando a viabilidade económica do projecto; toda a programação não originariamente em língua portuguesa será totalmente legendada ou dobrada em português; o projecto prevê a emissão de publicidade, mas esta não será exibida durante a transmissão das obras cinematográficas;
+a) A memória descritiva do projecto, que se consubstancia num canal temático, de cobertura nacional e acesso condicionado, denominado "[nome]", cuja programação assenta em obras cinematográficas, predominantemente de produção americana, com uma antiguidade média superior a cinco anos; serão incorporadas na programação obras de origem europeia que se adeqúem à natureza do canal e às preferências do respectivo público, salvaguardando a viabilidade económica do projecto; toda a programação não originariamente em língua portuguesa será totalmente legendada ou dobrada em português; o projecto prevê a emissão de publicidade, mas esta não será exibida durante a transmissão das obras cinematográficas;
 
 b) O estudo económico e financeiro das condições de exploração do canal, demonstrativo da cobertura, por capitais próprios, em montante não inferior a 25% do valor do investimento global referente à actividade que o operador se propõe desenvolver;
 
@@ -134,7 +136,7 @@ h) Os documentos de prestação de contas comprovativos de que a requerente disp
 
 i) As declarações comprovativas da ausência de dívidas ao Estado e à segurança social.
 
-8 - A requerente junta, ainda, o título de acesso à rede a que se refere o n.º 1 do artigo 12.º do [Decreto-Lei n.º 237/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-1998-431467), consubstanciado em declaração da CATVP - TV Cabo Portugal, S. A., que garante, nos termos de contrato a celebrar com a TV Cabo Audiovisuais, S. A., a inclusão do canal temático "Lusomundo Gallery" nos serviços das redes de cabo das empresas operadoras de que é accionista única ou maioritária, bem como no serviço satélite DHT, assegurando assim a respectiva cobertura nacional.
+8 - A requerente junta, ainda, o título de acesso à rede a que se refere o n.º 1 do artigo 12.º do [Decreto-Lei n.º 237/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-1998-431467), consubstanciado em declaração da CATVP - TV Cabo Portugal, S. A., que garante, nos termos de contrato a celebrar com a TV Cabo Audiovisuais, S. A., a inclusão do canal temático "[nome]" nos serviços das redes de cabo das empresas operadoras de que é accionista única ou maioritária, bem como no serviço satélite DHT, assegurando assim a respectiva cobertura nacional.
 
 9 - Integra igualmente o processo a prova da prestação da caução no valor Euro 500 000, por meio de garantia bancária do Banco Espírito Santo, dando, assim, satisfação ao disposto no n.º 4 do artigo 8.º do decreto-lei antes citado.
 
@@ -150,7 +152,7 @@ O número de horas de emissão previsto (vinte e quatro horas diárias) excede l
 
 13 - Em conclusão:
 
-Tendo apreciado a candidatura apresentada pela TV Cabo Audiovisuais, S. A., para exploração de um canal televisivo por cabo e satélite com a designação "Lusomundo Gallery";
+Tendo apreciado a candidatura apresentada pela TV Cabo Audiovisuais, S. A., para exploração de um canal televisivo por cabo e satélite com a designação "[nome]";
 
 Verificadas a qualidade técnica e a viabilidade económica do projecto, em obediência ao disposto no artigo 15.º, n.º 1, da [Lei n.º 31-A/98](https://diariodarepublica.pt/dr/detalhe/lei/31-a-1998-601991), de 14 de Julho;
 
@@ -166,10 +168,10 @@ Tendo presentes as obrigações do canal em matéria de difusão de obras de pro
 
 A Alta Autoridade para a Comunicação Social delibera:
 
-1) Conceder, ao abrigo da competência que lhe é conferida pelo artigo 13.º da [Lei n.º 31-A/98](https://diariodarepublica.pt/dr/detalhe/lei/31-a-1998-601991), de 14 de Julho, autorização de acesso à actividade televisiva à TV Cabo Audiovisuais, S. A., para exploração de um canal denominado "Lusomundo Gallery", nos termos e condições e com as características constantes do projecto apresentado.
+1) Conceder, ao abrigo da competência que lhe é conferida pelo artigo 13.º da [Lei n.º 31-A/98](https://diariodarepublica.pt/dr/detalhe/lei/31-a-1998-601991), de 14 de Julho, autorização de acesso à actividade televisiva à TV Cabo Audiovisuais, S. A., para exploração de um canal denominado "[nome]", nos termos e condições e com as características constantes do projecto apresentado.
 
 2) Determinar, nos termos, do disposto no artigo 7.º da [Lei n.º 31-A/98](https://diariodarepublica.pt/dr/detalhe/lei/31-a-1998-601991), de 14 de Julho, que o referido canal seja classificado como temático, de cobertura nacional e de acesso condicionado.
 
-Esta deliberação foi aprovada por maioria com votos a favor de José Garibaldi (relator), Armando Torres Paulo (presidente), Sebastião Lima Rego e Joel Frederico da Silveira (com declaração de voto), contra de Artur Portela e Carlos Veiga Pereira (com declaração de voto) e abstenção de João Amaral.
+Esta deliberação foi aprovada por maioria com votos a favor de [nome] (relator), [nome] (presidente), [nome] (com declaração de voto), contra de [nome] (com declaração de voto) e abstenção de [nome].
 
 22 de Maio de 2003. - O Presidente, Armando Torres Paulo.

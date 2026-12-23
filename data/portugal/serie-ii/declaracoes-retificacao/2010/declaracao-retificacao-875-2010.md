@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 875/2010
 
-Ao abrigo do disposto nos n.os 1 e 2 do artigo 9.º do Regulamento de Publicações de Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, rectifica-se o contrato (extracto) n.º 242/2010, publicado no Diário da República, 2.ª série, n.º 80, de 26 de Abril de 2010. Assim, no tipo de informação onde se lê «Maria José Roque Santos Pinto Almeida Lino» deve ler-se «Maria José Roque Santos Pinto Almeida Eusébio».
+Ao abrigo do disposto nos n.os 1 e 2 do artigo 9.º do Regulamento de Publicações de Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, rectifica-se o contrato (extracto) n.º 242/2010, publicado no Diário da República, 2.ª série, n.º 80, de 26 de Abril de 2010. Assim, no tipo de informação onde se lê «[nome]» deve ler-se «[nome]».
 
 26 de Abril de 2010. - A Chefe de Divisão do Expediente e Pessoal, Alda Bebiano Ribeiro.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ A agricultura familiar, um modelo agrícola praticado por pequenos proprietário
 
 A poluição, o uso excessivo dos recursos naturais, a destruição de habitats e ecossistemas, são algumas das ameaças à biodiversidade, surgindo a agricultura biológica como um agente promotor da biodiversidade, uma vez que não recorre a pesticidas sintéticos e herbicidas nocivos.
 
-O Município de Fafe, em parceria com a Confraria da Vitela Assada à Moda de Fafe, iniciou em dezembro de 2020, oficialmente, o processo de qualificação do prato Vitela Assada à Moda de Fafe como Especialidade Tradicional Garantida (ETG), com o objetivo de valorizar este prato tradicional;
+O Município de Fafe, em parceria com a [nome] à Moda de Fafe, iniciou em dezembro de 2020, oficialmente, o processo de qualificação do prato [nome] à Moda de Fafe como Especialidade Tradicional Garantida (ETG), com o objetivo de valorizar este prato tradicional;
 
 Assim, considerando que, nos termos do disposto no n.º 1 e alínea m) do n.º 2 do artigo 23.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, constitui atribuição do Município a promoção e salvaguarda dos interesses das respetivas populações e a promoção do desenvolvimento e que, de acordo com o disposto na alínea ff) do n.º 1 do artigo 33.º da referida lei, compete à Câmara Municipal promover e apoiar o desenvolvimento de atividades e a realização de eventos relacionados com a atividade económica de interesse municipal, elabora-se o presente Regulamento com vista a estabelecer os procedimentos necessários para aceder ao apoio financeiro, a conceder aos Produtores Agropecuários do concelho de Fafe.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 128/2023
 
-Ao abrigo das disposições conjugadas do artigo 44.º, n.º 1 do Código do Procedimento Administrativo aprovado pelo DL n.º 4/2015, de 7 de janeiro, do artigo 54.º,n.º 1, alínea k) e n.º 2 do Estatuto da Ordem dos Advogados aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273) de 9 de setembro e do artigo 109.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, com as alterações subsequentes, o Conselho Regional de Lisboa da Ordem dos Advogados, reunido em sessão plenária em 18 de janeiro de 2023, delibera, delegar no seu Presidente, Dr. João Massano, e nos seus Vice-Presidentes, Dr.ª Dora Isabel Baptista, Dr. Paulo Brandão e Dr. Tiago Félix da Costa, atuando isolada ou conjuntamente e com a faculdade de subdelegação em qualquer um dos Vogais do Conselho Regional de Lisboa, a competência para a prática dos seguintes atos:
+Ao abrigo das disposições conjugadas do artigo 44.º, n.º 1 do Código do Procedimento Administrativo aprovado pelo DL n.º 4/2015, de 7 de janeiro, do artigo 54.º,n.º 1, alínea k) e n.º 2 do Estatuto da Ordem dos Advogados aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273) de 9 de setembro e do artigo 109.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, com as alterações subsequentes, o Conselho Regional de Lisboa da Ordem dos Advogados, reunido em sessão plenária em 18 de janeiro de 2023, delibera, delegar no seu Presidente, Dr. João Massano, e nos seus Vice-Presidentes, Dr.ª [nome], Dr. [nome]. [nome], atuando isolada ou conjuntamente e com a faculdade de subdelegação em qualquer um dos Vogais do Conselho Regional de Lisboa, a competência para a prática dos seguintes atos:
 
 1 - Autorizar as despesas e o pagamento com a aquisição de bens e serviços, no âmbito do orçamento e de créditos extraordinários;
 
@@ -157,7 +159,7 @@ Ao abrigo das disposições conjugadas do artigo 44.º, n.º 1 do Código do Pro
 
 3.6 - Tomar todas as demais decisões do contraente público previstas no referido Código no decurso da execução dos contratos;
 
-4 - Esta delegação de competências produz efeitos a partir de 12 de janeiro de 2023 ficando assim ratificados, todos os atos, entretanto praticados pelo Presidente do Conselho Regional, Dr. João Massano, e pelos Vice-Presidentes Dr.ª Dora Isabel Baptista, Dr. Paulo Brandão e Dr. Tiago Félix da Costa, que se incluam no âmbito da mesma.
+4 - Esta delegação de competências produz efeitos a partir de 12 de janeiro de 2023 ficando assim ratificados, todos os atos, entretanto praticados pelo Presidente do Conselho Regional, Dr. João Massano, e pelos Vice-Presidentes Dr.ª [nome], Dr. [nome]. [nome], que se incluam no âmbito da mesma.
 
 18 de janeiro de 2023. - O Presidente do Conselho Regional de Lisboa, João Massano.
 

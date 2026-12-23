@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,6 +122,6 @@ Fórmula com as respectivas ponderações:
 
 CF = ((2 x HA) + (3 x NCE) + (6 x EP) + (4 x OECR) + (2 x AC))/20
 
-A Presidente do Júri, Odília dos Santos Baltazar. - O 1.º Vogal Efectivo, Luísa Maria do Rosário da Graça Delfino Rodrigues. - O 2.º Vogal Efectivo, Áurea Gonçalves Mota Longo Gomes.
+A Presidente do Júri, [nome]. - O 1.º Vogal Efectivo, [nome]. - O 2.º Vogal Efectivo, [nome].
 
 202816819

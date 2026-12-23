@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Preâmbulo
 
 Considerando que a diminuição da natalidade, o envelhecimento e o decréscimo populacional são um problema preocupante na freguesia, motivado pela falta de fixação de jovens na freguesia, a Junta de Freguesia de Ribeira Chã pretende adotar medidas com vista a apoiar a natalidade na freguesia.
 
-A implementação do Vale Compras Bebé e do Cabaz “Bebé Feliz” é uma medida que visa apoiar a natalidade, especificamente, destinado aos recém-nascidos com registo de naturalidade na Ribeira Chã.
+A implementação do Vale Compras Bebé e do Cabaz “[nome]” é uma medida que visa apoiar a natalidade, especificamente, destinado aos recém-nascidos com registo de naturalidade na Ribeira Chã.
 
 ###### Artigo 1.º — Âmbito e objetivo
 
@@ -131,7 +133,7 @@ A implementação do Vale Compras Bebé e do Cabaz “Bebé Feliz” é uma medi
 
 2 - O apoio à natalidade efetua-se através da atribuição de um Vale de Compras, para adquirir produtos em estabelecimentos do comércio tradicional, sempre que um recém-nascido tenha registo de naturalidade na Freguesia da Ribeira Chã, até ao limite da verba inscrita para este efeito no orçamento anual da Junta de Freguesia.
 
-3 - Será, também, atribuído um Cabaz “Bebé Feliz”, com os produtos indispensáveis à higiene do bebé, nomeadamente, fraldas, creme de fraldas, toalhitas, leite de corpo, gel de banho, shampoo, cotonetes e soro fisiológico.
+3 - Será, também, atribuído um Cabaz “[nome]”, com os produtos indispensáveis à higiene do bebé, nomeadamente, fraldas, creme de fraldas, toalhitas, leite de corpo, gel de banho, shampoo, cotonetes e soro fisiológico.
 
 ###### Artigo 2.º — Aplicação e beneficiários
 
@@ -163,7 +165,7 @@ c) Que a criança resida efetivamente com o requerente ou requerentes.
 
 a) Entrega de 150€ (cento e cinquenta euros) de 2 Vales Compras Bebé. Cada Vale no valor de 75€ (setenta e cinco euros). Os Vales Compras têm de ser, obrigatoriamente, trocados por produtos específicos para o bebé em estabelecimentos do comércio tradicional, aderentes a este projeto;
 
-b) Entrega de um Cabaz “Bebé Feliz” no montante de 125€ (cento e vinte e cinco euros).
+b) Entrega de um Cabaz “[nome]” no montante de 125€ (cento e vinte e cinco euros).
 
 ###### Artigo 5.º — Candidatura
 

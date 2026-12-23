@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 801/2005
 
-Deliberação n.º 801/2005. - A firma SANDOZ, G. m. b. H., titular da autorização de introdução no mercado (AIM) do medicamento Carvedilol Sandoz 12,5 mg comprimidos, comprimidos 12,5 mg, concedida em 22 de Março de 2004, Carvedilol Sandoz 25 mg comprimidos, comprimidos 25 mg, concedida em 22 de Março de 2004, Carvedilol Sandoz 3,125 mg comprimidos, comprimidos 3,125 mg, concedida em 22 de Março de 2004, Carvedilol Sandoz 6,25 mg comprimidos, comprimidos 6,25 mg, concedida em 22 de Março de 2004, Diclofenac Sódico Sandoz 100 mg comprimidos de libertação prolongada, comprimido de libertação prolongada 100 mg, concedida em 22 de Março de 2004, Diclofenac Sódico Sandoz 100 mg comprimidos de libertação prolongada, comprimido de libertação prolongada 50 mg, concedida em 26 de Novembro de 1999, e Diclofenac Sódico Sandoz 75 mg comprimidos de libertação prolongada, comprimido de libertação prolongada 75 mg, concedida em 26 de Novembro de 1999, requereu ao INFARMED a revogação dos mesmos.
+Deliberação n.º 801/2005. - A firma SANDOZ, G. m. b. H., titular da autorização de introdução no mercado (AIM) do medicamento [nome] 12,5 mg comprimidos, comprimidos 12,5 mg, concedida em 22 de Março de 2004, [nome] 25 mg comprimidos, comprimidos 25 mg, concedida em 22 de Março de 2004, [nome] 3,125 mg comprimidos, comprimidos 3,125 mg, concedida em 22 de Março de 2004, [nome] 6,25 mg comprimidos, comprimidos 6,25 mg, concedida em 22 de Março de 2004, [nome] 100 mg comprimidos de libertação prolongada, comprimido de libertação prolongada 100 mg, concedida em 22 de Março de 2004, [nome] 100 mg comprimidos de libertação prolongada, comprimido de libertação prolongada 50 mg, concedida em 26 de Novembro de 1999, e [nome] 75 mg comprimidos de libertação prolongada, comprimido de libertação prolongada 75 mg, concedida em 26 de Novembro de 1999, requereu ao INFARMED a revogação dos mesmos.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo Administrativo, o conselho de administração do INFARMED delibera revogar a AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

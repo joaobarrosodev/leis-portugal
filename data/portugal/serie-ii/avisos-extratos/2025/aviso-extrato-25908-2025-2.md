@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:940388079:por
 title: Aviso (extrato) n.º 25908/2025/2
 short_title: null
-summary: Extinção de vínculo do trabalhador João Pedro Neves de Mendonça Pimentel.
+summary: Extinção de vínculo do trabalhador [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 25908/2025/2
 
-Dr.ª Luísa Maria Neves Salgueiro, Presidente da Câmara Municipal de Matosinhos, faz público que, foi extinto o vinculo de emprego publico do trabalhador desta Autarquia, João Pedro Neves de Mendonça Pimentel, com contrato de trabalho em funções públicas por tempo indeterminado, na carreira e categoria de Técnico Superior, a desempenhar funções na Divisão de Edifícios Municipais, por iniciativa do próprio, com efeitos a partir do dia 28 de outubro de 2025, nos termos previstos no artigo 304.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na atual redação.
+Dr.ª Luísa Maria Neves Salgueiro, Presidente da Câmara Municipal de Matosinhos, faz público que, foi extinto o vinculo de emprego publico do trabalhador desta Autarquia, [nome], com contrato de trabalho em funções públicas por tempo indeterminado, na carreira e categoria de Técnico Superior, a desempenhar funções na Divisão de Edifícios Municipais, por iniciativa do próprio, com efeitos a partir do dia 28 de outubro de 2025, nos termos previstos no artigo 304.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na atual redação.
 
 3 de outubro de 2025. - A Presidente da Câmara, Luísa Salgueiro, Dr.ª
 

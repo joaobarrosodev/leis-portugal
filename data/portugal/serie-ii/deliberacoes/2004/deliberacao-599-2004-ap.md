@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Deliberação n.º 599/2004 - AP. - Por deliberação de 28 de Janeiro de 2004 d
 
 Centro de Saúde de Cantanhede:
 
-Cristina Margarida de Almeida Gonçalves Serafim Pinheiro.
+[nome].
 
 Centro de Saúde de Eiras:
 
-Isabel Maria Marcelino de Melo Nunes.
+[nome].
 
 Centro de Saúde de Fernão de Magalhães:
 
-Ana Paula da Luz Figueira Franco Gedeão.
+[nome].
 
-Carla Iolanda Prata dos Santos.
+[nome].
 
 Centro de Saúde de Norton de Matos:
 
-Carla Alexandra Veiga Correia.
+[nome].
 
-Maria Benedita Silva Portugal Vasconcelos Ferreira.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

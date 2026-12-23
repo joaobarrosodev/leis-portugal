@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2452527:por
 title: Portaria n.º 193/2007
 short_title: null
-summary: Nomeação do inspector de escalão 5 António José Coelho Duarte Alves como oficial de ligação para a EUROPOL
+summary: Nomeação do inspector de escalão 5 [nome] como oficial de ligação para a EUROPOL
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -80,17 +82,17 @@ relationships:
   date: '2010-01-15'
 - type: amended_by
   target: pt:dre:55025018:por
-  label: Prorrogada, a partir de 22.01.2013, e por um período de três anos, a comissão de serviço do inspetor António José
-    Coelho Duarte Alves, como oficial de ligação para a EUROPOL, nomeado pelo presente diploma, com a prorrogação efetuada
-    pela Port 50/2010 de 15-jan, pelo(a) Portaria n.º 560/2014 - Diário da República n.º 133/2014, Série II de 2014-07-14
+  label: Prorrogada, a partir de 22.01.2013, e por um período de três anos, a comissão de serviço do inspetor [nome], como
+    oficial de ligação para a EUROPOL, nomeado pelo presente diploma, com a prorrogação efetuada pela Port 50/2010 de 15-jan,
+    pelo(a) Portaria n.º 560/2014 - Diário da República n.º 133/2014, Série II de 2014-07-14
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/560-2014-55025018
   date: '2014-07-14'
 - type: amended_by
   target: pt:dre:73301245:por
-  label: Prorrogada, a partir de 22.01.2016 e por um período de três anos, a comissão de serviço do Inspetor António José
-    Coelho Duarte Alves, como oficial de ligação para a EUROPOL, cuja nomeação foi efetuada pela presente portaria, e posteriormente
-    prorrogada pelas Port 50/2010 de 15-jan e 560/2014 de 14-jul, pelo(a) Portaria n.º 16/2016 - Diário da República n.º 18/2016,
-    Série II de 2016-01-27
+  label: Prorrogada, a partir de 22.01.2016 e por um período de três anos, a comissão de serviço do Inspetor [nome], como
+    oficial de ligação para a EUROPOL, cuja nomeação foi efetuada pela presente portaria, e posteriormente prorrogada pelas
+    Port 50/2010 de 15-jan e 560/2014 de 14-jul, pelo(a) Portaria n.º 16/2016 - Diário da República n.º 18/2016, Série II
+    de 2016-01-27
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/16-2016-73301245
   date: '2016-01-27'
 - type: cites
@@ -125,7 +127,7 @@ Considerando que a acção dos oficiais de ligação tem um papel de decisiva im
 
 Assim, ao abrigo do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Justiça, o seguinte:
 
-1 - É nomeado oficial de ligação para a EUROPOL o inspector de escalão 5 António José Coelho Duarte Alves.
+1 - É nomeado oficial de ligação para a EUROPOL o inspector de escalão 5 [nome].
 
 2 - A nomeação é feita em regime de comissão de serviço, por três anos prorrogáveis.
 

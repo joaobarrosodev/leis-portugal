@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -818,6 +820,6 @@ n) Promover ações de informação e sensibilização jurídica destinadas aos 
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-2 de setembro de 2026. - O Conselho de Gestão: Pedro José Madaleno Passos, presidente da Faculdade de Motricidade Humana da Universidade de Lisboa - António Paulo Pereira Ferreira, vice-presidente da Faculdade de Motricidade Humana da Universidade de Lisboa - Luís Manuel Lameiro Santos, diretor executivo da Faculdade de Motricidade Humana da Universidade de Lisboa - Carlos Alberto Simões Dias David, chefe da Divisão de Apoio Técnico da Faculdade de Motricidade Humana da Universidade de Lisboa.
+2 de setembro de 2026. - O Conselho de Gestão: Pedro José Madaleno Passos, presidente da Faculdade de Motricidade Humana da Universidade de Lisboa - António Paulo Pereira Ferreira, vice-presidente da Faculdade de Motricidade Humana da Universidade de Lisboa - [nome], diretor executivo da Faculdade de Motricidade Humana da Universidade de Lisboa - [nome], chefe da Divisão de Apoio Técnico da Faculdade de Motricidade Humana da Universidade de Lisboa.
 
 320039593

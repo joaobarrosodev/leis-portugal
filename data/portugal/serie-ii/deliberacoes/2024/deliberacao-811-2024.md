@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:869609168:por
 title: Deliberação n.º 811/2024
 short_title: null
-summary: Nomeação de diretor de serviço de infecciologia ― Dr.ª Cláudia Margarida Figueiredo da Silva Franco.
+summary: Nomeação de diretor de serviço de infecciologia ― Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Conclusão do processo de recrutamento de diretor de serviço de Infecciologia
 
-Sob proposta da Comissão de Avaliação designada para o efeito, foi concluído o processo de recrutamento de um diretor de serviço de infecciologia, aberto no dia 15 de abril de 2024, tendo sido nomeada por deliberação do Conselho de Administração de 29/05/2024, a Dr.ª Cláudia Margarida Figueiredo da Silva Franco, Diretora do Serviço de Infecciologia, em regime de Comissão de Serviço, com produção de efeitos a 01/06/2024.
+Sob proposta da Comissão de Avaliação designada para o efeito, foi concluído o processo de recrutamento de um diretor de serviço de infecciologia, aberto no dia 15 de abril de 2024, tendo sido nomeada por deliberação do Conselho de Administração de 29/05/2024, a Dr.ª [nome], Diretora do Serviço de Infecciologia, em regime de Comissão de Serviço, com produção de efeitos a 01/06/2024.
 
 03/06/2024. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

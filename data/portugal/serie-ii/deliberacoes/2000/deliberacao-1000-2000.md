@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Deliberação n.º 1000/2000
 
-Deliberação n.º 1000/2000. - 1 - Ao abrigo do artigo 35.º do Código do Procedimento Administrativo, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 23.º dos Estatutos da Escola Superior de Comunicação Social, o conselho directivo da Escola Superior de Comunicação Social delega no presidente do conselho, professor-adjunto Fernando Leopoldo Severino Otero, a competência para:
+Deliberação n.º 1000/2000. - 1 - Ao abrigo do artigo 35.º do Código do Procedimento Administrativo, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 23.º dos Estatutos da Escola Superior de Comunicação Social, o conselho directivo da Escola Superior de Comunicação Social delega no presidente do conselho, professor-adjunto [nome], a competência para:
 
 a) Autorizar despesas com locação e aquisição de bens e serviços até ao montante de 40 000 000$00, bem como a escolha prévia do tipo de procedimento, de acordo com os critérios fixados no [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-2 - O presidente será substituído, nas suas faltas e impedimentos temporários, pelo vice-presidente Adelino Baptista da Cruz.
+2 - O presidente será substituído, nas suas faltas e impedimentos temporários, pelo vice-presidente [nome].
 
 3 - O presidente pode subdelegar a competência referida na alínea a) do n.º 1 até ao limite de 20 000 000$00 nos vice-presidentes do conselho directivo.
 
@@ -102,4 +104,4 @@ a) Autorizar despesas com locação e aquisição de bens e serviços até ao mo
 
 5 - A presente delegação de competências produz efeitos a partir da data da sua publicação no Diário da República, considerando-se ratificados todos os actos praticados pelo presidente e pelos restantes membros do conselho, nas matérias delegadas, desde o início dos respectivos mandatos.
 
-20 de Julho de 2000. - O Conselho Directivo: Fernando Leopoldo Severino Otero - António da Cruz Belo - Adelino Baptista da Cruz - Anabela de Almeida Costa - Vítor Manuel Dias Martins Lobato.
+20 de Julho de 2000. - O Conselho Directivo: [nome] - [nome] - [nome] - [nome] - [nome].

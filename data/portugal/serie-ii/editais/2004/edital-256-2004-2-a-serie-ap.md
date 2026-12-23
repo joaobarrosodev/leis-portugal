@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ h) Por cada quarto ou fracção em empreendimentos de turismo no espaço rural -
 
 1 - ...
 
-2 - A taxa de conservação de esgotos será calculada com base no disposto no artigo 14.º [Decreto-Lei n.º 287/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), de 12 de Novembro (CIMI e CIMT).
+2 - A taxa de conservação de esgotos será calculada com base no disposto no artigo 14.º [Decreto-Lei n.º 287/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), de 12 de Novembro ([nome]).
 
 ###### Artigo 20.º — [...]
 

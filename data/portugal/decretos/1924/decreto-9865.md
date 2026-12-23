@@ -29,6 +29,9 @@ legal_status: unknown
 notes:
 - A 1.ª série n.º 141 é de quinta-feira 26 de Junho de 1924, e não quarta-feira 26 de Junho de 1924, como, por lapso, foi
   publicado.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9865-1924-543340
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9865-1924-543340
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/14100/08960896.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:34:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 906caaf133eff972be08f82b76eca13a842bf881b09fbce747dea28003f6e9a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:34:09Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9865
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14100/08960896.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14100/08960896.pdf)
+
+Nos termos da autorização que concede o n.º 1.º do artigo 84.º da lei de 9 de Setembro de 1908, sob proposta do Ministro do Interior, tendo ouvido o Conselho de Ministros e para execução da lei n.º 1:581, de 11 de Abril de 1924: hei pur bem decretar que no Ministério das Finanças seja aberto, a favor do Ministério do Interior, um crédito especial da quantia de 2:721.684$50, destinada a satisfazer os encargos constantes da citada lei abaixo dosignados, quantia que reforçará as competentes dotações do orçamento da despesa do segundo dos referidos Ministérios do ano económico de 1923-1924, pela seguinte forma:
+
+Na despesa ordinária :
+
+Capítulo 4.º, artigo 24.º — Despesa variávei do pessoal — Grati-“ficações a chaufeurs, professores e instrutores das policias de segurança pública de Lisboa e Pôrto :
+
+Para a de Lisboa a... q. e. 5.245$60
+
+Pura ado Pôrto. . ....v cc... 1.439$20
+
+Na despesa extraordinária:
+
+Capítulo 1.º — Melhoria de vençimontos . + . . . 2:500,000800 Capítulo 2.º — Compensação para fardamento 308 chefes, cabos, guardas e agentes de todos os serviços policiais. cc. cccrr cce 215.000$00 Este crédito foi registado na Direcção Geral da Contabilidado Pública, nos termos do artigo 1.º do decreto n.º 2, de 15 de Dezembro de 1894, e examinado q visado pelo Conselho Superior de Finanças, de harmonia com as disposições da alínea 4) do n.º 2,º do axtigo 10.º do decreto-lei n.º 5:525, do 8 de Maio de 1919.
+
+“ O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido o façam executar. Paços do Govôruo da Repábliea, 2! de Junho de 1924. .— MaxtEL TEIXEIRA Gomes — Álvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso — José Damingues dos Santos -— Américo Olavo Correia de Azevedo — Fernando Augusto Pereira da Silva — Domingos Leite Pereira Nuno Simões — Martano Martins — Helder Armando dos Santos Ribeiro — Júlio Ernesto de Lima Dugue-— Joaquim Antônio ds Melo e Castro Ribeiro.
+
+CXDEDOEGD ACAO

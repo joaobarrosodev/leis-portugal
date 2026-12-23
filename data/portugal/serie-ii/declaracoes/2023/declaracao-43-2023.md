@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 43/2023
 
-Declara-se que fica sem efeito a inclusão de Rui Manuel Martins Rei, professor do Agrup Esc Marinha Grande Poente, publicada no Diário da República, n.º 69, 2.ª série, de 6 de abril de 2023 (aviso n.º 7160/2023) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professor do Agrup Esc Marinha Grande Poente, publicada no Diário da República, n.º 69, 2.ª série, de 6 de abril de 2023 (aviso n.º 7160/2023) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2023-04-28. - O Diretor Central, Vasco Sérgio Costa.
 

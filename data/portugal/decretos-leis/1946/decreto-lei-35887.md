@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35887-1946-543746
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35887-1946-543746
+  content_url: https://files.diariodarepublica.pt/1s/1946/10/22301/09160916.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:26:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1cbc8fcbe1040b2ec8b37d6692efd1648e3770876d1674aa82a16de8160ca2aa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:26:30Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35887
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/22301/09160916.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/22301/09160916.pdf)
+
+Atendendo ano agravamento de preços nas diárias dos hotéis e pensões;
+
+Tendo em vista que esse agravamento se reflecte com mais intensidade nas ajudas de custo de menores quantitativos ;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À percentagem de aumento referida no artigo 15.º do decreto-lei n.º 33:834, de 4 de Agosto de 1944, a incidir, transitóriamente, nas ajudas de custo constantes da tabela anexa a esse diploma, passa a ter as seguintes modificações:
+
+Até aos grupos das categorias C a F (inclusive):
+
+À percentagem de 20 passa a ser de — 80 V/ Para as restantes categorias passa a ser de. à 1. o 40 S§ 1.º Serão concedidas idênticas percentagens às tabelas anexas aos decretos n.º* 34:366, de 3 de Janeiro de 1945, 34:372, de 9 do Janeiro de 1945, 34:380, de 16 de Janeiro de 1945, 34:412, de 14 de Fevereiro de 1945, 34:419, de 23 de Fevereiro de 1945, e 35:758, de 23 de Julho de 1946, sob proposta dos Ministros das respectivas pastas, com o acordo do Ministro das Finanças, sob parecer «da Direcção Geral da Contabilidade Pública.
+
+§ 2.º Os aumentos concedidos nos termos do parágrafo anterior sorão publicados no Diário do Governo.
+
+Árt. 2.º Este diploma entra em vigor em 1 de On tubro de 1946.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 1 de Outubro de 1946. — AnTóNIO Óscar DE FraGOSo CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Fer- . reira — João Pinto da Costa Leite Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu— Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.

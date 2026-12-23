@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -884,7 +886,7 @@ Com a entrada em vigor do presente regulamento é revogado o Regulamento de Elei
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-16 de dezembro de 2017. - A Mesa da Assembleia de Representantes: Eng.º Fernando Ferreira Santo - Eng.ª Cristina Ferreira Xavier de Brito Machado (em substituição da Eng.ª Maria Teresa Costa Pereira da Silva Ponce de Leão) - Eng.º Octávio Magalhães Borges Alexandrino (em substituição da Eng.ª Maria Helena Pêgo Terêncio Martins Antunes).
+16 de dezembro de 2017. - A Mesa da Assembleia de Representantes: Eng.º [nome] - Eng.ª [nome] (em substituição da Eng.ª [nome]) - Eng.º [nome] (em substituição da Eng.ª [nome]).
 
 ## ANEXO I — Formulário de subscrição de candidatura de nível nacional
 

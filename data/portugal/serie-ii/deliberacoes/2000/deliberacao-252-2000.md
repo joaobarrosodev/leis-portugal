@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 252/2000. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 14 de Fevereiro de 2000:
 
-Licenciado Edgar Gouveia Valente, juiz de direito, a exercer, em comissão de serviço, as funções de juiz auxiliar no Tribunal Tributário de 1.ª Instância de Lisboa - renovada a referida comissão por mais um ano, com efeitos a partir de 19 de Fevereiro de 2000, passando aquelas funções a ser exercidas no Tribunal Tributário de 1.ª Instância de Leiria. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], juiz de direito, a exercer, em comissão de serviço, as funções de juiz auxiliar no Tribunal Tributário de 1.ª Instância de Lisboa - renovada a referida comissão por mais um ano, com efeitos a partir de 19 de Fevereiro de 2000, passando aquelas funções a ser exercidas no Tribunal Tributário de 1.ª Instância de Leiria. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 9 de Março de 2000. - O Presidente, Manuel Fernando dos Santos Serra.

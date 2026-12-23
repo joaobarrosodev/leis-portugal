@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ Assim:
 
 Ao abrigo do disposto nos n.os 1 e 2 do artigo 9.º dos Estatutos do Instituto Regulador de Águas e Resíduos, aprovados em anexo ao [Decreto-Lei n.º 362/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/362-1998-229307), de 18 de Novembro, e nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o engenheiro Jaime Fernando de Melo Baptista presidente do conselho directivo do Instituto Regulador de Águas e Resíduos e autorizar a opção pela remuneração correspondente à do lugar de origem.
+1 - Nomear, sob proposta do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o engenheiro [nome] presidente do conselho directivo do Instituto Regulador de Águas e Resíduos e autorizar a opção pela remuneração correspondente à do lugar de origem.
 
-2 - Nomear a engenheira Dulce dos Prazeres Fidalgo Álvaro Pássaro vogal do conselho directivo do Instituto Regulador de Águas e Resíduos.
+2 - Nomear a engenheira [nome] vogal do conselho directivo do Instituto Regulador de Águas e Resíduos.
 
 3 - A presente resolução produz efeitos desde 19 de Março de 2009.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1262/2025
 
-A XIX Comissão Nacional de Eleições delibera, nos termos do n.º 2 do artigo 5.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de dezembro, designar como seus delegados, para a Região Autónoma dos Açores, a juíza de direito Vanessa Rodrigues Baptista da Silva e, para a Região Autónoma da Madeira, o juiz de direito Alexandre Leonel Cordeiro Azadinho.
+A XIX Comissão Nacional de Eleições delibera, nos termos do n.º 2 do artigo 5.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de dezembro, designar como seus delegados, para a Região Autónoma dos Açores, a juíza de direito [nome] e, para a Região Autónoma da Madeira, o juiz de direito [nome].
 
 30 de setembro de 2025. - O Presidente, Juiz Conselheiro João Carlos Pires Trindade.
 

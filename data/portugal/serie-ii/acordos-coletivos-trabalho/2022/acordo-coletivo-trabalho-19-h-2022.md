@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -708,17 +710,17 @@ Pelo Empregador Público:
 
 A Secretária de Estado da Administração Interna, Patrícia Alexandra Costa Gaspar.
 
-O Presidente da Autoridade Nacional de Emergência e Proteção Civil, José Manuel Duarte da Costa
+O Presidente da Autoridade Nacional de Emergência e Proteção Civil, [nome]
 
 Pelas Associações Sindicais:
 
-O Secretário Nacional e mandatário da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, José Ribeiro Jacinto dos Santos.
+O Secretário Nacional e mandatário da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, [nome].
 
-O Secretário Nacional e mandatário do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, José Ribeiro Jacinto dos Santos O Membro do Secretariado Nacional e mandatário do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, Pedro Manuel Dias Salvado.
+O Secretário Nacional e mandatário do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, [nome] O Membro do Secretariado Nacional e mandatário do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, [nome].
 
-O Presidente e mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais, Sérgio Rui Martins Carvalho.
+O Presidente e mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais, [nome].
 
-O Vice-Presidente e mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais, Fernando Gabriel Dias Curto.
+O Vice-Presidente e mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais, [nome].
 
 Depositado em 14 de março de 2022, nos termos do artigo 368.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 7/2022, a fls. 34 do Livro n.º 3.
 

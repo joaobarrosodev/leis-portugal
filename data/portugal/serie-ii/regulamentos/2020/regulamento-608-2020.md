@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:138735033:por
 title: Regulamento n.º 608/2020
 short_title: null
-summary: Regulamento do Concurso para a Criação de Uma Obra de Arte Pública para o Passeio do Mestre de Avis D. João I, em
-  Avis
+summary: Regulamento do Concurso para a Criação de Uma Obra de Arte Pública para o Passeio do Mestre de [nome] I, em Avis
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +88,19 @@ validation:
 
 # Regulamento n.º 608/2020
 
-Nuno Paulo Augusto da Silva, Presidente da Câmara Municipal de Avis, torna público, nos termos e para os efeitos do disposto na alínea k), do n.º 1, do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que foi deliberado, na reunião da Câmara Municipal de Avis de 22 de janeiro de 2020, e na sessão da Assembleia Municipal de Avis de 28 de fevereiro de 2020, a aprovação do Regulamento do Concurso para a Criação de uma Obra de Arte Pública para o Passeio do Mestre de Avis D. João I, em Avis, nos termos da alínea g) do n.º 1 do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+Nuno Paulo Augusto da Silva, Presidente da Câmara Municipal de Avis, torna público, nos termos e para os efeitos do disposto na alínea k), do n.º 1, do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que foi deliberado, na reunião da Câmara Municipal de Avis de 22 de janeiro de 2020, e na sessão da Assembleia Municipal de Avis de 28 de fevereiro de 2020, a aprovação do Regulamento do Concurso para a Criação de uma Obra de Arte Pública para o Passeio do Mestre de [nome] I, em Avis, nos termos da alínea g) do n.º 1 do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 O presente Regulamento, que agora se publica, foi, previamente à sua aprovação, objeto de período de consulta pública, publicado no Diário da República n.º 147/2018, Série II de 2018-08-01 e na página oficial da internet do Município, em cumprimento do disposto no artigo 139.º do Novo Código do Procedimento Administrativo. Torna-se, ainda, público que o Regulamento entra em vigor 5 dias após a sua publicação no Diário da República.
 
 22 de junho de 2019. - O Presidente da Câmara Municipal de Avis, Nuno Paulo Augusto da Silva.
 
-Regulamento do Concurso para a Criação de uma Obra de Arte Pública para o Passeio do Mestre de Avis D. João I, em Avis
+Regulamento do Concurso para a Criação de uma Obra de Arte Pública para o Passeio do Mestre de [nome] I, em Avis
 
 A arte pública não pode ser reduzida à simplificação de um objeto construído. A colocação de um elemento num determinado local tem que ter em conta o espaço público nas suas diversas relações de escala, proporção e material de construção, tendo em atenção que a sua presença passará a constituir um referencial na paisagem urbana.
 
-O nome de Avis é indissociável da 2.ª Dinastia de Portugal e do nome do Rei D. João I, O de Boa Memória, e Mestre de Avis. No Centro Histórico de Avis existem diversos topónimos que refletem a presença da Ordem Militar de Avis neste local e um espaço público que tem o mesmo nome desta personalidade: Passeio do Mestre de Avis D. João I. Este espaço situa-se numa zona privilegiada da malha urbana, fazendo a ligação entre o espaço medieval e a expansão urbana do início do século XX. Por outro lado, possui uma vista panorâmica sobre a paisagem a sul, sendo também visível ao longe para quem circula na área mais baixa da vila. Outrora, existiam duas palmeiras no eixo central, que por razões fitossanitárias e de segurança, tiveram que ser cortadas, tendo-se perdido estes elementos simbólicos da imagem urbana.
+O nome de Avis é indissociável da 2.ª Dinastia de Portugal e do nome do Rei [nome] I, O de Boa Memória, e Mestre de Avis. No Centro Histórico de Avis existem diversos topónimos que refletem a presença da Ordem Militar de Avis neste local e um espaço público que tem o mesmo nome desta personalidade: Passeio do Mestre de [nome] Este espaço situa-se numa zona privilegiada da malha urbana, fazendo a ligação entre o espaço medieval e a expansão urbana do início do século XX. Por outro lado, possui uma vista panorâmica sobre a paisagem a sul, sendo também visível ao longe para quem circula na área mais baixa da vila. Outrora, existiam duas palmeiras no eixo central, que por razões fitossanitárias e de segurança, tiveram que ser cortadas, tendo-se perdido estes elementos simbólicos da imagem urbana.
 
-Como forma de homenagear esta figura ímpar da nossa história, o Município de Avis, na prossecução das suas competências em matéria de valorização do património e promoção cultural, decidiu criar uma obra de arte pública que represente D. João, Mestre de Avis e Rei de Portugal, estabelecendo para o efeito um concurso para a criação desta peça escultórica, cujas regras e normas serão definidas pelo presente regulamento. A obra de arte, necessariamente, de caráter simbólico, deve evocar a memória histórica desta personagem, mas deve ser contextualizada no presente, olhando para o futuro, numa visão atual, contemporânea e integradora da sociedade atual.
+Como forma de homenagear esta figura ímpar da nossa história, o Município de Avis, na prossecução das suas competências em matéria de valorização do património e promoção cultural, decidiu criar uma obra de arte pública que represente [nome], Mestre de Avis e Rei de Portugal, estabelecendo para o efeito um concurso para a criação desta peça escultórica, cujas regras e normas serão definidas pelo presente regulamento. A obra de arte, necessariamente, de caráter simbólico, deve evocar a memória histórica desta personagem, mas deve ser contextualizada no presente, olhando para o futuro, numa visão atual, contemporânea e integradora da sociedade atual.
 
 Em cumprimento do disposto no artigo 101.º do Código do Procedimento Administrativo, o regulamento foi objeto de consulta pública, pelo prazo de 30 dias.
 
@@ -109,15 +110,15 @@ O presente regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 ###### Artigo 2.º — Objeto
 
-1 - O presente regulamento tem por objeto estabelecer as regras a que deve obedecer o concurso para a criação de uma obra de arte pública representativa de D. João, Mestre de Avis e Rei de Portugal, que o Município de Avis decidiu promover, tendo presente o valor simbólico que esta figura representa para a história de Portugal e, em particular, para o concelho de Avis.
+1 - O presente regulamento tem por objeto estabelecer as regras a que deve obedecer o concurso para a criação de uma obra de arte pública representativa de [nome], Mestre de Avis e Rei de Portugal, que o Município de Avis decidiu promover, tendo presente o valor simbólico que esta figura representa para a história de Portugal e, em particular, para o concelho de Avis.
 
 2 - O objeto do concurso é a conceção desta obra de arte, para posterior adjudicação de contrato para aquisição de serviços para a sua execução, por ajuste direto adotado ao abrigo do disposto na alínea g) do n.º 1 do artigo 27.º do CCP na sua atual redação.
 
 ###### Artigo 3.º — Especificações Técnicas
 
-1 - Pretende-se a criação de uma obra escultórica tridimensional com 3 m de altura que constitua uma representação simbólica de evocação e valorização de D. João.
+1 - Pretende-se a criação de uma obra escultórica tridimensional com 3 m de altura que constitua uma representação simbólica de evocação e valorização de [nome].
 
-2 - O local de implantação da obra de arte pública será o Passeio do Mestre D. João I, que se situa entre a Rua José António José de Almeida, a norte e a Avenida da Liberdade, a sul, numa área inclinada, entre os dois primeiros lances de escadas que está, atualmente, revestida com pedra de granito, conforme planta do anexo I.
+2 - O local de implantação da obra de arte pública será o Passeio do Mestre [nome] I, que se situa entre a Rua José António José de Almeida, a norte e a Avenida da Liberdade, a sul, numa área inclinada, entre os dois primeiros lances de escadas que está, atualmente, revestida com pedra de granito, conforme planta do anexo I.
 
 3 - A memória descritiva deverá referir obrigatoriamente o tipo ou os tipos de materiais utilizados, dando-se preferência a materiais resistentes de grande durabilidade temporal, a técnica de construção, o prazo e o custo estimados para a execução da obra.
 
@@ -159,11 +160,11 @@ A candidatura deverá integrar obrigatoriamente os seguintes elementos:
 
 2 - A figuração nos suportes de qualquer marca, assinatura, rubrica ou qualquer elemento que leve à identificação visível do concorrente será motivo de desclassificação.
 
-3 - As propostas e os elementos referidos no n.º 1 e no n.º 2 do artigo 6.º deverão ser entregues num volume fechado sem qualquer identificação do concorrente e com menção exterior "Concurso para a criação de uma obra de arte pública no Jardim Passeio do Mestre D. João I" - Projeto, Maqueta e Memória Descritiva.
+3 - As propostas e os elementos referidos no n.º 1 e no n.º 2 do artigo 6.º deverão ser entregues num volume fechado sem qualquer identificação do concorrente e com menção exterior "Concurso para a criação de uma obra de arte pública no Jardim Passeio do Mestre [nome] I" - Projeto, Maqueta e Memória Descritiva.
 
 4 - Conjuntamente com este invólucro existirá outro com as mesmas características onde constará a palavra "Concorrente" e que conterá no interior a identificação do concorrente e os elementos referidos nos números 3, 4 e 5 do artigo 6.º
 
-5 - Os dois invólucros serão encerrados num outro volume exterior, opaco e fechado, com menção exterior "Júri do Concurso para a criação de uma obra de arte pública no Jardim Passeio do Mestre D. João I em Avis".
+5 - Os dois invólucros serão encerrados num outro volume exterior, opaco e fechado, com menção exterior "Júri do Concurso para a criação de uma obra de arte pública no Jardim Passeio do Mestre [nome] I em Avis".
 
 6 - As candidaturas deverão ser entregues na Câmara Municipal de Avis, Largo Cândido dos Reis, apartado 25, 7480-999 Avis.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:923681723:por
 title: Despacho (extrato) n.º 7546/2025
 short_title: null
-summary: Autoriza a mobilidade estatutária referente ao docente João Antero Gonçalves Ferreira, pelo período de um ano, com
-  efeitos a partir de 1 de setembro de 2022.
+summary: Autoriza a mobilidade estatutária referente ao docente [nome], pelo período de um ano, com efeitos a partir de 1
+  de setembro de 2022.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 7546/2025
 
-Por despachos de 27.10.2022 e 22.07.2022, do Reitor da Universidade do Minho e da Sr.ª Subdiretora-Geral da Administração Escolar, respetivamente, foi autorizada a mobilidade estatutária referente ao docente João Antero Gonçalves Ferreira, pelo período de um ano, com efeitos a partir de 01.09.2022. (Isento de Fiscalização Prévia do TC.)
+Por despachos de 27.10.2022 e 22.07.2022, do Reitor da Universidade do Minho e da Sr.ª Subdiretora-Geral da Administração Escolar, respetivamente, foi autorizada a mobilidade estatutária referente ao docente [nome], pelo período de um ano, com efeitos a partir de 01.09.2022. (Isento de Fiscalização Prévia do TC.)
 
 16 de junho de 2025. - A Diretora de Serviços, Aleida Lopes Vaz Carvalho.
 

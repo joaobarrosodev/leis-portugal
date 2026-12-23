@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2328072:por
 title: Declaração de Rectificação n.º 1199/2009
 short_title: null
-summary: Rectificação do nome da instituição a que pertence o elemento do júri Doutor José António Marques Morgado
+summary: Rectificação do nome da instituição a que pertence o elemento do júri Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1199/2009
 
-Por ter saído com inexactidão a categoria dos elementos do júri no edital n.º 154/2009, Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2009, rectifica-se que onde se lê «Doutor José António Marques Morgado - professor auxiliar do Instituto Superior de Psicologia Aplicada de Beja» deve ler-se «Doutor José António Marques Morgado - professor auxiliar do Instituto Superior de Psicologia Aplicada de Lisboa».
+Por ter saído com inexactidão a categoria dos elementos do júri no edital n.º 154/2009, Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2009, rectifica-se que onde se lê «Doutor [nome] - professor auxiliar do Instituto Superior de Psicologia Aplicada de Beja» deve ler-se «Doutor [nome] - professor auxiliar do Instituto Superior de Psicologia Aplicada de Lisboa».
 
 28 de Abril de 2009. - A Presidente do Conselho Directivo, Maria Cristina da Cunha Santos Loureiro.
 

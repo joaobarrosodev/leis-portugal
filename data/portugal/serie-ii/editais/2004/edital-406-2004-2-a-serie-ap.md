@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Torna público, em cumprimento do disposto no n.º 1 do artigo 91.º do [Decreto
 
 Concluída a elaboração do estudo global para a UNOR 2, e atendendo à informação emanada pela Comissão de Coordenação e Desenvolvimento Regional do Alentejo, definiu-se que para a referida UNOR 2 poderá ser elaborado um único plano de pormenor na modalidade simplificada de plano de intervenção em espaço rural, atendendo ao disposto no n.º 1 do artigo 91.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, adoptando assim a figura de plano prevista na alínea a) do n.º 2 do mesmo diploma.
 
-A área a sujeitar a plano de pormenor corresponde ao limite da UNOR 2 previsto na planta de zonamento geral do mesmo estudo, com excepção da zona industrial existente do Alto dos Bacelos, cujo plano de pormenor se encontra em revisão e foi elaborado em sintonia com o estudo global da UNOR 2; a zona industrial futura da Horta Nova e o aglomerado urbano do Barro Branco.
+A área a sujeitar a plano de pormenor corresponde ao limite da UNOR 2 previsto na planta de zonamento geral do mesmo estudo, com excepção da zona industrial existente do Alto dos Bacelos, cujo plano de pormenor se encontra em revisão e foi elaborado em sintonia com o estudo global da UNOR 2; a zona industrial futura da [nome] e o aglomerado urbano do Barro Branco.
 
 O prazo para elaboração da proposta de plano é de 120 dias.
 

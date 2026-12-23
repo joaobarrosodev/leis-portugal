@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1998/2000 - AP. - Por deliberação de 30 de Maio de 2000 do conselho de administração do Hospital do Conde de Bertiandos:
 
-Engenheiro António Carlos Pontes Vieira - celebrado contrato administrativo de provimento, além do quadro, em regime de comissão de serviço extraordinária, como estagiário para ingresso na carreira de engenheiro, área funcional de instalações e equipamento, do grupo de pessoal técnico superior, precedendo concurso, com efeitos reportados a 1 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
+Engenheiro [nome] - celebrado contrato administrativo de provimento, além do quadro, em regime de comissão de serviço extraordinária, como estagiário para ingresso na carreira de engenheiro, área funcional de instalações e equipamento, do grupo de pessoal técnico superior, precedendo concurso, com efeitos reportados a 1 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Novembro de 2000. - O Presidente do Conselho de Administração, Domingos Pinto de Araújo.

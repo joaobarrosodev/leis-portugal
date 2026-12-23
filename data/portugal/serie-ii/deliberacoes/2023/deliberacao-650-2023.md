@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Em conformidade com o estipulado nos artigos 69.º a 76.º do Código do Procedi
 
 1 - Repartir pelos seus membros os pelouros, da seguinte forma:
 
-1.1 - Ao presidente do conselho diretivo, mestre Rodrigo João de Oliveira de Campos Ramos:
+1.1 - Ao presidente do conselho diretivo, mestre [nome]:
 
 a) Gabinete de Investigação e Desenvolvimento;
 
@@ -119,13 +121,13 @@ b) Unidade de Coordenação e Gestão de Parcerias;
 
 c) Gabinete de Apoio Técnico.
 
-1.2 - À vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller: (Pelouros)
+1.2 - À vice-presidente do conselho diretivo, mestre [nome]: (Pelouros)
 
 a) Unidade de Investigação, Formação e Desenvolvimento;
 
 b) Unidade de Planeamento, Controlo e Gestão Administrativa e Financeira.
 
-2 - No presidente do conselho diretivo, mestre Rodrigo João de Oliveira de Campos Ramos, e na vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller, para além das competências previstas no Estatuto do Pessoal Dirigente dos Serviços e órgãos da Administração Central, Local e Regional do Estado:
+2 - No presidente do conselho diretivo, mestre [nome], e na vice-presidente do conselho diretivo, mestre [nome], para além das competências previstas no Estatuto do Pessoal Dirigente dos Serviços e órgãos da Administração Central, Local e Regional do Estado:
 
 2.1 - Emitir orientações e diretrizes específicas nas áreas do INR, I. P., cujo pelouro lhe tenha sido atribuído pelo conselho diretivo;
 
@@ -149,7 +151,7 @@ b) Unidade de Planeamento, Controlo e Gestão Administrativa e Financeira.
 
 2.11 - Autorizar a atribuição de apoios no âmbito do financiamento ao movimento associativo, bem como eventuais devoluções de verbas decorrentes das análises técnicas e financeiras efetuadas.
 
-3 - No presidente do conselho diretivo, mestre Rodrigo João de Oliveira de Campos Ramos:
+3 - No presidente do conselho diretivo, mestre [nome]:
 
 3.1 - Assinar os contratos previstos em plano de atividades objeto de aprovação ministerial ou de homologação;
 
@@ -157,7 +159,7 @@ b) Unidade de Planeamento, Controlo e Gestão Administrativa e Financeira.
 
 3.3 - Representação do INR, I. P., em todos os atos públicos que este intervenha.
 
-4 - Na vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller:
+4 - Na vice-presidente do conselho diretivo, mestre [nome]:
 
 4.1 - Assinar ordens de pagamento e de recebimento;
 
@@ -215,9 +217,9 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 6 - Nas suas faltas e impedimentos:
 
-6.1 - A vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller, substitui o presidente do conselho diretivo, mestre Rodrigo João de Oliveira de Campos Ramos;
+6.1 - A vice-presidente do conselho diretivo, mestre [nome], substitui o presidente do conselho diretivo, mestre [nome];
 
-6.2 - O presidente do conselho diretivo, mestre Rodrigo João de Oliveira de Campos Ramos, substitui a vice-presidente do conselho diretivo, mestre Marina Cardoso Van Zeller.
+6.2 - O presidente do conselho diretivo, mestre [nome], substitui a vice-presidente do conselho diretivo, mestre [nome].
 
 7 - Nos titulares dos cargos de direção intermédia responsáveis pelas unidades orgânicas do Instituto Nacional para a Reabilitação, I. P.:
 

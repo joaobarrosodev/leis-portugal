@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2108/2010
 
-Por ter saído com inexactidão a deliberação n.º 1636/2010, publicada no Diário da República, 2.ª série, n.º 178, de 13 de Setembro de 2010, rectifica-se que onde se lê «Maria José Casas Novas Patacão, para exercer funções de enfermeiro,» deve ler-se «Maria José Casas Novas Patacão, para exercer funções de técnica de dietética,».
+Por ter saído com inexactidão a deliberação n.º 1636/2010, publicada no Diário da República, 2.ª série, n.º 178, de 13 de Setembro de 2010, rectifica-se que onde se lê «[nome], para exercer funções de enfermeiro,» deve ler-se «[nome], para exercer funções de técnica de dietética,».
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 367/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Vinhais:
 
-Maria Isabel Gonçalves Lousada Alves, auxiliar de apoio e vigilância - início em 13 de Agosto de 2004.
+[nome], auxiliar de apoio e vigilância - início em 13 de Agosto de 2004.
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Olívia Fernanda Estácio Araújo Rodrigues, auxiliar de apoio e vigilância - início em 4 de Agosto de 2004.
+[nome], auxiliar de apoio e vigilância - início em 4 de Agosto de 2004.
 
 Sede da S. R. S. Bragança:
 
-Maria Helena Vale Cortinhas Parente, auxiliar de apoio e vigilância - início em 6 de Agosto de 2004.
+[nome], auxiliar de apoio e vigilância - início em 6 de Agosto de 2004.
 
 Centro de Saúde de Vimioso:
 
-Ana Maria Carvalho Forneiro, auxiliar de apoio e vigilância - início em 10 de Agosto de 2004.
+[nome], auxiliar de apoio e vigilância - início em 10 de Agosto de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,7 +246,7 @@ Poderá, no entanto, mediante solicitação escrita, e análise prévia do Munic
 
 7 - A decoração interior das frações autónomas caberá aos operadores económicos, sendo de privilegiar a adoção de materiais nobres, como, a título de exemplo, a madeira, o aço e as vergas naturais.
 
-8 - As esplanadas das plataformas inferior e superior serão dotadas de mobiliário uniforme, preconizando-se a cadeira do mestre Gonçalo Rodrigues dos Santos (tipo "Portuguesa"), e mesas de linha idêntica, com cor semelhante à aplicada no mobiliário da plataforma intermédia, como solução base, sem prejuízo de poder adotar-se uma solução diferenciada, com aplicação de materiais nobres, desde que daí advenha uma valorização estética do espaço.
+8 - As esplanadas das plataformas inferior e superior serão dotadas de mobiliário uniforme, preconizando-se a cadeira do mestre [nome] (tipo "Portuguesa"), e mesas de linha idêntica, com cor semelhante à aplicada no mobiliário da plataforma intermédia, como solução base, sem prejuízo de poder adotar-se uma solução diferenciada, com aplicação de materiais nobres, desde que daí advenha uma valorização estética do espaço.
 
 9 - A esplanada da plataforma intermédia será apetrechada com mobiliário idêntico ao restante, de acordo com o já definido em sede de empreitada.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,12 +158,12 @@ Presidente - Maria Celeste da Silva Gomes Marques, presidente do conselho direct
 
 Vogais:
 
-Abel Avelino de Paiva e Silva, professor-coordenador da Escola Superior de Enfermagem de São João.
+[nome], professor-coordenador da Escola Superior de Enfermagem de São João.
 
-Ana Maria Guedes Lameiras Mendes Alves, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
-Maria Fernanda Neves Cardoso Pereira, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
-Paulo José Parente Gonçalves, professor-coordenador da Escola Superior de Enfermagem de São João.
+[nome], professor-coordenador da Escola Superior de Enfermagem de São João.
 
 18 de Janeiro de 2002. - A Presidente do Conselho Directivo, Maria Celeste da Silva Gomes Marques.

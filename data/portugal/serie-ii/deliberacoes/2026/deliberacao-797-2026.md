@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,13 +226,13 @@ No domínio da qualidade e segurança da informação, o INE manteve a certifica
 
 A recolha de informação continuou a evoluir para modelos digitais, verificando-se que 98,8 % das respostas das empresas foram obtidas por via eletrónica através do WebInq, consolidando-se igualmente os modos CATI e CAWI na recolha junto das famílias.
 
-Na produção estatística, verificou-se a disponibilização de 98,5 % da informação estatística prevista no Plano de Atividades (o INE disponibilizou no total 98,4 % do total das ocorrências previstas; e as EDC 98,8 %), com 97,3 % no calendário previsto ou com antecipação, para o conjunto do INE e EDC.
+Na produção estatística, verificou-se a disponibilização de 98,5 % da informação estatística prevista no Plano de Atividades (o INE disponibilizou no total 98,4 % do total das ocorrências previstas; e as EDC 98,8 %), com 97,3 % no calendário previsto ou com antecipação, para o conjunto do [nome].
 
 As EDC continuaram também a investir na modernização da difusão estatística, através da criação de dashboards interativos, novas soluções tecnológicas de divulgação de dados e reforço da integração de informação administrativa.
 
 No plano internacional, o INE participou ativamente nas estruturas do Sistema Estatístico Europeu, em grupos de trabalho internacionais e em iniciativas de cooperação com países de língua portuguesa, mantendo igualmente o acompanhamento dos indicadores associados aos Objetivos de Desenvolvimento Sustentável.
 
-Em 2025, o conjunto do INE e das EDC envolveu 645,8 trabalhadores equivalentes a tempo integral (559,0 do INE e 86,8 das EDC) e registou um custo total de atividades de 41,8 milhões de euros na ótica da Contabilidade Patrimonial, 85,4 % da responsabilidade do INE.
+Em 2025, o conjunto do [nome] envolveu 645,8 trabalhadores equivalentes a tempo integral (559,0 do INE e 86,8 das EDC) e registou um custo total de atividades de 41,8 milhões de euros na ótica da Contabilidade Patrimonial, 85,4 % da responsabilidade do INE.
 
 O desempenho global alcançado pelo INE no âmbito do Quadro de Avaliação e Responsabilização para 2025 foi de 114,523 %, sustentando a proposta da atribuição da menção de “Bom”.
 

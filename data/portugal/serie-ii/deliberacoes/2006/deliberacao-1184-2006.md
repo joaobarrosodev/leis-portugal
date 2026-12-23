@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1184/2006
 
-Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 7 de Agosto de 2006, foram os auxiliares de acção médica Alexandra Maria Brites Reis, Ana Cristina Guimarães Oliveira Coelho, Anabela Margarida Alves de Aguiar Taborda Lontro, Anabela Oliveira Correia Delgadinho, António Pedro Azevedo Lima, Armando Jorge Silva Coelho, Armando Sousa Mendes, Beleza Marília da Silva de Oliveira, Carla Sofia Curado Camarão, Cecílio Bernardes Cardoso, Clarinda Maria Dias Rodrigues Azenha, Cláudia Maria Lopes Correia, Cristina Maria Carvalho Roque Lourenço, Deolinda Gil Rosa, Dulce da Silva Pinho Noite, Francisco José Henriques Figueiredo Alves, Hélder Fernando Ferreira Borges, Idália Maria Silva Curado, Isabel Maria Melo Macedo Branco, José Eduardo Martins Pereira, Ludovina Antunes Marques de Oliveira, Luís Fernando Santos Lopes, Luís Filipe Bernardo Santos, Margarida Isabel Gomes de Morais, Margarida Isabel Sousa Pereira, Maria Alexandra Pinto Silva Maia, Maria da Conceição Bento da Costa e Silva, Maria Eduarda Gomes Custódio Figueiredo, Maria de Fátima Durães Correia Cordeiro, Maria de Fátima Silva Ferreira Marinheiro, Maria da Graça Serra Monteiro Fernandes, Maria Graziela Cação Cravo Batista, Maria Helena Rodrigues Lopes Pedrosa Carmelino, Maria Isabel Oliveira Silva Figueiredo, Maria João Semedo Pereira da Silva, Maria Madalena Vieira Simões de Carvalho Campos, Maria Rosa Domingues Sequeira Ferreira, Mário João da Silva Campos, Olga Maria Cunha Rodrigues Fernandes, Olga Maria da Silva Oliveira, Paula Alexandra Simões da Conceição, Rui Humberto Lopes Faria e Sara Maria Santos Maia nomeados auxiliares de acção médica principal do quadro de pessoal deste Hospital, precedendo concurso, ficando exonerados da categoria anterior a partir da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 7 de Agosto de 2006, foram os auxiliares de acção médica [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] nomeados auxiliares de acção médica principal do quadro de pessoal deste Hospital, precedendo concurso, ficando exonerados da categoria anterior a partir da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
 
 22 de Agosto de 2006. - A Vogal do Conselho de Administração, Isabel Bento.

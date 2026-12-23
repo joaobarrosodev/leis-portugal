@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:102466
 title: Autorização da CNPD n.º 2596/2017
 short_title: null
-summary: Marilda Cardoso Da Silva — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marilda Cardoso Da Silva'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 3970/ 2017
 AUTORIZAÇÃO N.º 2596/ 2017
-Marilda Cardoso Da Silva, proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação inferior a 200 lugares, abrangido pelo Decreto-Lei n.º 135/2014, de 8 de setembro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação HABITOS e lotação de 40 lugares, localiza-se no seguinte endereço Rua 5 de Outubro,71 7050-355 Montemor o novo
+[nome], proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação inferior a 200 lugares, abrangido pelo Decreto-Lei n.º 135/2014, de 8 de setembro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação HABITOS e lotação de 40 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Locais de pagamento.
 Há visualização das imagens em tempo real.
@@ -96,11 +96,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 Lei n.º103/2015, de 24 de agosto - LPD) e à atividade desenvolvida.
 Deste modo, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto no n.º 2 do artigo 7.º, na alínea a) do n.º 1 do artigo 28.º e no n.º 1 do artigo 30.º da
 LPD nos seguintes termos:
-Responsável Marilda Cardoso Da Silva
+Responsável [nome]
 Finalidade Proteção de pessoas e bens.
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto:Rua 5 de Outubro,71 7050-355 Montemor o novo
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das gravações
 As gravações só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as gravações efetuadas.

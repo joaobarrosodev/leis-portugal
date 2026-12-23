@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:402920:por
 title: Decreto n.º 4204
 short_title: null
-summary: Decreto n.º 4204, fixando os abonos que devem ser feitos ao engenheiro do corpo de engenharia industrial José dos
-  Santos Salvador Viegas e ao condutor auxiliar do mesmo corpo Joaquim Augusto Cardoso, em virtude de serviços desempenhados
-  no Ministério do Trabalho pelos ditos funcionários
+summary: Decreto n.º 4204, fixando os abonos que devem ser feitos ao engenheiro do corpo de engenharia industrial [nome] e
+  ao condutor auxiliar do mesmo corpo [nome], em virtude de serviços desempenhados no Ministério do Trabalho pelos ditos funcionários
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

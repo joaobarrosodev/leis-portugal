@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7282-1921-362945
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7282-1921-362945
+  content_url: https://files.diariodarepublica.pt/1s/1921/01/02100/00640064.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c72f0d0f9fc1390d1856118ce2579875e1ad00d1e59f0cdbe1c15cc26f42c940
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:46Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7282
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/02100/00640064.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/02100/00640064.pdf)
+
+Com fandamento no decreto n.º 1:875, de 4 de Setembro de 1915, e no decreto n.º 6:194, de 81 de Oatubro de 1919, que regulou os serviços do Laboratório de Bacteriologia do Porto; Po
+
+Sob proposta dos Ministros das Finanças, da Instrução . Pública e do Trabalho:
+
+Hei por bom decretar, tendo ouvido o Conselho de Ministros, que sejam transferidos dos artigos 17.º, 19.º e 21.º do capítulo 5.º da proposta orçamental do Ministério do Trabalho, para o ano econômico do 1920-1921, os saldos das dotações respeitantes às despesas de pessoal e de material do Laboratório do Bacteriologia do Pórto, passando a constituir dotação do Ministério da Instrução Pública, devendo. ser descritos na respectiva proposta orçamental, nos termos seguintes :
+
+Capítulo 5.º
+
+Instrução universitária
+
+Universidade do Pôrto
+
+Estabelecimentos anexos à Faculdade de Medicina
+
+Laboratório de Bacteriologia do Pórto
+
+Artigo 36.º — Pessoal do quadro. . ......... 2.030$35 Artigo 40.º — Material e 2.200$00
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Janeiro de 1921.—- António José DE ALMEIDA — Liberato Damião Ribeiro Pinto — Artur Alberto Camacho Lopes Car doso — Franeisco Pinto da Cunha Leal — Álvaro Xavier de Castro —dJilio do Patrocínio Martins — Domingos Leite Pereira — António Joaquim Ferreira da Fonseca — Antônio de Paiva Gomes — Augusto Pereira Nobre — José Domingues dos Santos — João Gonçalves.

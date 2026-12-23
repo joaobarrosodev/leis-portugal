@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,35 +98,35 @@ Consideradas finalizadas as diligências preparatórias necessárias, é aprovad
 
 a) Por indicação do Bastonário:
 
-Dr. Luís Cunha Miranda;
+Dr. [nome];
 
-Dr. Miguel Andrade;
+Dr. [nome];
 
-Dr. Rufino Silva;
+Dr. [nome];
 
-Dr.ª Isabel Marques Brandão;
+Dr.ª [nome];
 
-Dr. Joaquim Raposo.
+Dr. [nome].
 
 b) Por indicação da Assembleia de Representantes:
 
-Dr.ª Ana Ribeiro Cunha;
+Dr.ª [nome];
 
-Dr. Raul Osório;
+Dr. [nome];
 
-Dr. Jorge Barroso Dias.
+Dr. [nome].
 
 c) Por indicação do Conselho Regional Norte:
 
-Dr. Tiago Meirinhos.
+Dr. [nome].
 
 d) Por indicação do Conselho Regional Centro:
 
-Dr.ª Anabela Inácio Pereira.
+Dr.ª [nome].
 
 e) Por indicação do Conselho Regional Sul:
 
-Dr. João Dias Ferreira.
+Dr. [nome].
 
 Encontrando-se o “Observatório do Ato Médico” assim habilitado a iniciar plenamente funções, determina-se a publicação da presente deliberação, para os devidos efeitos, no Diário da República.
 

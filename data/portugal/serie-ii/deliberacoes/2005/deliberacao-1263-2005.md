@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1263/2005
 
-Deliberação n.º 1263/2005. - No uso da faculdade conferida pelo artigo 36.º do Código do Procedimento Administrativo e do artigo 6.º, n.º 4, do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração, em sessão de 29 de Agosto de 2005, delibera delegar no administrador hospitalar licenciado António Júlio da Silva Paulino a competência para a prática dos seguintes actos, relativamente às áreas dos serviços de aprovisionamento, serviços de instalações e equipamentos, serviços farmacêuticos e serviços hoteleiros:
+Deliberação n.º 1263/2005. - No uso da faculdade conferida pelo artigo 36.º do Código do Procedimento Administrativo e do artigo 6.º, n.º 4, do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração, em sessão de 29 de Agosto de 2005, delibera delegar no administrador hospitalar licenciado [nome] a competência para a prática dos seguintes actos, relativamente às áreas dos serviços de aprovisionamento, serviços de instalações e equipamentos, serviços farmacêuticos e serviços hoteleiros:
 
 1) Autorizar o início do procedimento relativamente a aquisição de bens e serviços previamente autorizados ou quando se trate meramente de reposição de stocks;
 

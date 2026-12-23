@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Procedimento concursal comum para o preenchimento de um posto de trabalho na cat
 
 No aviso n.º 26 599/2010, publicado no Diário da República, 2.ª série, n.º 244, de 20 de Dezembro de 2010, faz-se a seguinte correcção:
 
-No n.º 22 - composição do júri -, rectifica-se que onde se lê: «1.º Vogal suplente, Isabel Maria Noura do Sacramento Ribeiro, Especialista-Adjunta;» deve ler-se: «1.º vogal suplente - Isabel Cristina Fonseca Ribeiro, especialista-adjunta;».
+No n.º 22 - composição do júri -, rectifica-se que onde se lê: «1.º Vogal suplente, [nome], Especialista-Adjunta;» deve ler-se: «1.º vogal suplente - [nome], especialista-adjunta;».
 
 3 de Janeiro de 2011. - Pela Directora da Unidade, o Chefe de Área, António Barbosa.
 

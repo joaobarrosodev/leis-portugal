@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 1017/2005. - Por despacho do director da Faculdade de 4 de Ju
 
 Concedida equiparação a bolseiro fora do País:
 
-Ao Doutor António Carlos Freitas Ribeiro Saraiva, professor catedrático - no período de 11 a 14 de Julho de 2005.
+[nome], professor catedrático - no período de 11 a 14 de Julho de 2005.
 
-Ao licenciado Joaquim Jorge Gonçalves Ferreira, assistente convidado - no período de 2 a 9 de Julho de 2005.
+Ao licenciado [nome], assistente convidado - no período de 2 a 9 de Julho de 2005.
 
 6 de Julho de 2005. - O Secretário, Manuel Sobral Torres.

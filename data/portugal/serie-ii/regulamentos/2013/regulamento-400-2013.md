@@ -4,7 +4,7 @@ id: pt:dre:1423112:por
 title: Regulamento n.º 400/2013
 short_title: null
 summary: Altera o Regulamento para Inscrição e Frequência em Unidades Curriculares Isoladas dos Cursos Ministrados na Escola
-  Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+  Superior de Enfermagem Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,19 +133,19 @@ validation:
 
 # Regulamento n.º 400/2013
 
-Regulamento para Inscrição e Frequência em Unidades Curriculares Isoladas dos Cursos Ministrados na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento para Inscrição e Frequência em Unidades Curriculares Isoladas dos Cursos Ministrados na Escola Superior de Enfermagem Dr. [nome]
 
 Alteração ao [Regulamento n.º 132/2012](https://diariodarepublica.pt/dr/detalhe/regulamento/132-2012-3466865), de 28 de março
 
-Tendo-se procedido à alteração do Regulamento para inscrição e frequência em unidades curriculares isoladas dos cursos ministrados na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado, publicado no Diário da República, 2.ª série, n.º 63, de 28 de março de 2012, republique-se na íntegra o referido Regulamento com as alterações introduzidas.
+Tendo-se procedido à alteração do Regulamento para inscrição e frequência em unidades curriculares isoladas dos cursos ministrados na Escola Superior de Enfermagem Dr. [nome], publicado no Diário da República, 2.ª série, n.º 63, de 28 de março de 2012, republique-se na íntegra o referido Regulamento com as alterações introduzidas.
 
-Regulamento para Inscrição e Frequência em Unidades Curriculares Isoladas dos Cursos Ministrados na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+Regulamento para Inscrição e Frequência em Unidades Curriculares Isoladas dos Cursos Ministrados na Escola Superior de Enfermagem Dr. [nome].
 
 Preâmbulo
 
 A crescente importância da formação e aprendizagem ao longo da vida e a necessidade de favorecer a mobilidade e a flexibilidade do percurso das pessoas, aos níveis profissional e académico, são vetores nucleares do novo paradigma de formação preconizado na Declaração de Bolonha.
 
-Neste sentido, a Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM) no cumprimento da sua autonomia científica, pedagógica e administrativa que a legislação em vigor lhe confere como estabelecimento de ensino superior politécnico, estabelece o regulamento para a inscrição e frequência de UCI dos seus cursos. O mesmo obedece aos princípios consignados na legislação em vigor: [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387) de 24 de março, [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200) de 25 de junho; Portaria 401/2007 de 5 de abril; [Regulamento n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/regulamento/157-2007-2427823) de 24 de julho; [Regulamento n.º 135/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/135-2006-2761661) de 14 de julho; [Lei n.º 90/2001](https://diariodarepublica.pt/dr/detalhe/lei/90-2001-516044) de 20 de agosto; [Decreto-Lei n.º 353/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1999-582195) de 3 de setembro; [Portaria n.º 799-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/799-d-1999-581591) de 18 de setembro; [Lei n.º 116/97](https://diariodarepublica.pt/dr/detalhe/lei/116-1997-675641) de 4 de novembro; [Decreto-Lei n.º 328/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1997-406491) de 27 de novembro; [Decreto-Lei n.º 152/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-1991-594678) de 23 de abril; [Portaria n.º 886/83](https://diariodarepublica.pt/dr/detalhe/portaria/886-1983-442317) de 22 de setembro.
+Neste sentido, a Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM) no cumprimento da sua autonomia científica, pedagógica e administrativa que a legislação em vigor lhe confere como estabelecimento de ensino superior politécnico, estabelece o regulamento para a inscrição e frequência de UCI dos seus cursos. O mesmo obedece aos princípios consignados na legislação em vigor: [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387) de 24 de março, [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200) de 25 de junho; Portaria 401/2007 de 5 de abril; [Regulamento n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/regulamento/157-2007-2427823) de 24 de julho; [Regulamento n.º 135/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/135-2006-2761661) de 14 de julho; [Lei n.º 90/2001](https://diariodarepublica.pt/dr/detalhe/lei/90-2001-516044) de 20 de agosto; [Decreto-Lei n.º 353/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1999-582195) de 3 de setembro; [Portaria n.º 799-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/799-d-1999-581591) de 18 de setembro; [Lei n.º 116/97](https://diariodarepublica.pt/dr/detalhe/lei/116-1997-675641) de 4 de novembro; [Decreto-Lei n.º 328/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1997-406491) de 27 de novembro; [Decreto-Lei n.º 152/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-1991-594678) de 23 de abril; [Portaria n.º 886/83](https://diariodarepublica.pt/dr/detalhe/portaria/886-1983-442317) de 22 de setembro.
 
 ### CAPÍTULO I — Disposições gerais
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38963
 title: Autorização da CNPD n.º 12176/2011
 short_title: null
-summary: Cláudia Alexandra Parreira Bulhões — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cláudia Alexandra Parreira Bulhões'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 11314/2011
 AUTORIZAÇÃON.° 12|76 12011
 Do Pedido
-Cláudia Alexandra Parreira Bulhões notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a influência da disfunção tiroideia na cognição e estado de humor do idoso.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a influência da disfunção tiroideia na cognição e estado de humor do idoso.
 Serão incluídos no estudo 264 indivíduos com idade igual ou superior a 65 anos, inscritos na
 Unidade de Saúde Familiar da Ponte, seleccionados aleatoriamente.
 A equipa de investigadores no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada na Unidade de Saúde Familiar em local de acesso reservado.
@@ -106,7 +106,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Cláudia Alexandra Parreira Bulhões
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a influência da disfunção tiroideia na cognição e estado de humor do idoso.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (género, data de nascimento, anos de escolaridade), medicação, avaliação do estado mental, escala de ansiedade e depressão e resultados de análises laboratoriais.
 Entidades a quem podem ser comunicados: Não há.

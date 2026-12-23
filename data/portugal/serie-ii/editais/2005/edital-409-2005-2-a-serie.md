@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,19 +152,19 @@ e) Experiência lectiva de Educação Física no ensino básico (2.º e 3.º cic
 
 14 - O júri que apreciará as candidaturas foi designado pelo conselho científico da Escola Superior de Educação de Coimbra, tendo a seguinte constituição:
 
-Presidente - Doutor José Augusto Alves, professor-coordenador com agregação da Escola Superior de Desporto de Rio Maior, do Instituto Politécnico de Santarém.
+Presidente - Doutor [nome], professor-coordenador com agregação da Escola Superior de Desporto de Rio Maior, do Instituto Politécnico de Santarém.
 
 Vogais efectivos:
 
-Doutor Rui Manuel Sousa Mendes, professor-coordenador da Escola Superior de Educação do Instituto Superior Politécnico de Coimbra.
+Doutor [nome], professor-coordenador da Escola Superior de Educação do Instituto Superior Politécnico de Coimbra.
 
-Mestre Maria Clotilde da Cruz David, professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Coimbra.
+Mestre [nome], professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Coimbra.
 
 Vogais suplentes:
 
-Doutor Carlos Alberto Serrão dos Santos Januário, professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutora Susana Isabel Vicente Ramos, professora auxiliar da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
+Doutora [nome], professora auxiliar da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

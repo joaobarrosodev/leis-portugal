@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 398/2001. - Por deliberação do Conselho Superior do Ministério Público de 31 de Janeiro de 2001, foram renovadas, por mais três anos, com efeitos a partir de 20 de Fevereiro do corrente ano, as comissões de serviço que vêm exercendo os seguintes magistrados:
 
-Licenciado Francisco António Vasconcelos Pimenta do Vale, procurador-geral-adjunto nos supremos tribunais.
+Licenciado [nome], procurador-geral-adjunto nos supremos tribunais.
 
-Licenciado Nuno Manuel Pimentel Lobo Ferreira, procurador-geral-adjunto nos supremos tribunais.
+Licenciado [nome], procurador-geral-adjunto nos supremos tribunais.
 
-Licenciada Madalena Gonçalves Robalo, procuradora-geral-adjunta nos supremos tribunais.
+Licenciada [nome], procuradora-geral-adjunta nos supremos tribunais.
 
-Licenciado António Bernardino Peixoto Madureira, procurador-geral-adjunto a exercer funções de inspector do Ministério Público.
+Licenciado [nome], procurador-geral-adjunto a exercer funções de inspector do Ministério Público.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

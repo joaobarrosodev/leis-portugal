@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1132294074:por
 title: Deliberação n.º 663/2026
 short_title: null
-summary: Nomeação em regime de substituição da licenciada Vera Lúcia Afonso Póvoas no cargo de dirigente intermédio de 2.º
-  grau.
+summary: Nomeação em regime de substituição da licenciada [nome] no cargo de dirigente intermédio de 2.º grau.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,59 +92,11 @@ validation:
 
 # Deliberação n.º 663/2026
 
-Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna -se público que o Conselho Diretivo, na sua reunião de 23 de abril de 2026, deliberou proceder à nomeação, em regime de substituição, da Lic. Vera Lúcia Afonso Póvoas no cargo de dirigente intermédio de 2.º grau, para o exercício do cargo de Chefe da Divisão de Contratação, ao abrigo do n.º 1, do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, com efeitos a 1 de maio de 2026.
+Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna -se público que o Conselho Diretivo, na sua reunião de 23 de abril de 2026, deliberou proceder à nomeação, em regime de substituição, da Lic. [nome] no cargo de dirigente intermédio de 2.º grau, para o exercício do cargo de Chefe da Divisão de Contratação, ao abrigo do n.º 1, do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, com efeitos a 1 de maio de 2026.
 
 Síntese curricular
 
-Dados pessoais:
-
-Nome: Vera Lúcia Afonso Póvoas
-
-Data de nascimento: 3 de julho de 1982
-
-Naturalidade: Portalegre
-
-Nacionalidade: Portuguesa
-
-Habilitações académicas e profissionais:
-
-Licenciatura em Direito, Faculdade de Direito da Universidade Nova de Lisboa, Área Forense, Área da Administração Pública e Área Empresarial (De 2000 a 2005);
-
-Estágio de Advocacia - Frequência do 2.º curso de estágio de 2005 (De 17 de outubro de 2005 a 17 de outubro de 2007);
-
-Curso de Especialização em Insolvência e Recuperação de Empresas, Universidade Portucalense
-
-Executive master’s in law and management - Pós-Graduação, Nova - School of Business & Economics (de 16 de janeiro de 2013 a 30 de junho de 2016)
-
-Curso de Especialização em Contratação Pública nas Autarquias Locais (Associação Portuguesa dos Contratos Públicos, 2024)
-
-Experiência profissional:
-
-AIMA, I. P. - Diretora de Serviços da Contratação Pública (07 de julho de 2025 a 30 de abril de 2026);
-
-Junta de Freguesia de Avenidas Novas - Coordenadora do Serviço de Aprovisionamento (4 de novembro de 2019 a 31 de agosto de 2021) e Coordenadora do Setor do Aprovisionamento e Contratação Pública (10 de setembro de 2021 até 06 de julho de 2025);
-
-Formadora certificada (detentora de CCP - Certificado de Competências Pedagógicas), com experiência formativa na área da Contratação Pública (desde setembro de 2021);
-
-Advocacia, Prática Isolada (1 de janeiro de 2017 a 31 de agosto de 2021);
-
-Advocacia, Garrigues Portugal (29 de abril de 2019 a 28 de junho de 2019);
-
-Advocacia, Altamira Real Estate (19 de julho de 2018 a 13 de março de 2019);
-
-Advocacia, Hipoges Iberia Armando Castanheira & Associados - Sociedade de Advogados, RL (4 de janeiro de 2017 a 13 de julho de 2018);
-
-Advocacia, Whitestar Asset Solutions S. A. (8 de novembro de 2010 a 31 de dezembro de 2016);
-
-Advocacia, Pedro Raposo e Associados - Sociedade de Advogados, RL (1 de junho de 2009 a 5 de novembro de 2010);
-
-Advocacia, Oriol Pena, Santos, Viana e Associados - Sociedade de Advogados, RL (2 de novembro de 2006 a 31 de maio de 2009);
-
-Departamento de Desinvestimento de Instituição Bancária - Banco Espírito Santo (30 de julho de 2007 a 10 de agosto de 2007 e de 4 a 18 de agosto de 2008);
-
-Estágio de Advocacia, Athayde de Tavares & Pereira da Rosa - Sociedade de Advogados, RL (2 de maio de 2005 a 1 de novembro de 2006);
-
-Assessoria Jurídica - Escritório de Solicitadoria, (1 de fevereiro de 2005 a 1 de maio de 2005).
+[…]
 
 3 de junho de 2026. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

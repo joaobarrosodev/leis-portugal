@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Deliberação n.º 364/2005 - AP. - Por deliberação do conselho de administra�
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Sónia Alexandra Calvão Guedes, técnica superior de 2.ª classe - início em 1 de Julho de 2004.
+[nome], técnica superior de 2.ª classe - início em 1 de Julho de 2004.
 
-Fernando Manuel Claudino Gonçalves, técnico superior de 2.ª classe - início em 1 de Julho de 2004.
+[nome], técnico superior de 2.ª classe - início em 1 de Julho de 2004.
 
 Centro de Saúde de Mogadouro:
 
-Javier Cepeda Casado, clínica geral - início em 2 de Junho de 2004.
+[nome], clínica geral - início em 2 de Junho de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

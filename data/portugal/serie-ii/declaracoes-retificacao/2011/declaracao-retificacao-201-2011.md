@@ -4,7 +4,7 @@ id: pt:dre:2854775:por
 title: Declaração de Rectificação n.º 201/2011
 short_title: null
 summary: Rectifica a publicação da celebração do contrato de trabalho em funções públicas por tempo indeterminado celebrado
-  com a Prof.ª Doutora Cláudia Patrícia de Almeida Seabra Moreira, para a Escola Superior de Tecnologia e Gestão de Viseu
+  com a Prof.ª [nome], para a Escola Superior de Tecnologia e Gestão de Viseu
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

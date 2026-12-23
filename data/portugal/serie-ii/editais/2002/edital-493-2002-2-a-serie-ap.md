@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Fundada em 18 de Março de 1911, a Biblioteca Municipal Camilo Castelo Branco é
 
 Seis meses após a implantação da 1.ª República, a criação da biblioteca municipal, feita por decreto do governo provisório, sob proposta da Câmara Municipal, representou um importante passo na democratização do acesso dos famalicenses à cultura.
 
-Desde então, a biblioteca municipal tornou-se uma instituição de referência na vida cultural famalicense, o que levou ilustres famalicenses a confiarem-lhe os seus espólios bibliográficos, como foi o caso do visconde de Pindela, Sousa Fernandes, José de Azevedo Menezes, Júlio Brandão, Nuno Simões, Vasco de Carvalho e Armando Bacelar, entre outros.
+Desde então, a biblioteca municipal tornou-se uma instituição de referência na vida cultural famalicense, o que levou ilustres famalicenses a confiarem-lhe os seus espólios bibliográficos, como foi o caso do visconde de Pindela, [nome], [nome], [nome], [nome], [nome], entre outros.
 
 Nas décadas de 80 e 90, a biblioteca municipal adquiriu uma nova dinâmica, através da construção de um edifício próprio, das actividades de animação cultural e, sobretudo, da promoção do livro como instrumento ao serviço do conhecimento e do lazer.
 

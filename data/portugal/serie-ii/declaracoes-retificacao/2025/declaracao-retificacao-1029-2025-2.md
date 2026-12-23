@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Para os devidos efeitos, se declara que o [Aviso n.º 26100/2025/2](https://diar
 
 Onde se lê:
 
-«[...] Andreia Isabel Pereira Teixeira [...]»
+«[...] [nome] [...]»
 
 deve ler-se:
 
-«[...] Andreia Isabel Teixeira Guedes [...]»
+«[...] [nome] [...]»
 
 20 de outubro de 2025. - O Presidente da Câmara, Luís Reguengo Machado.
 

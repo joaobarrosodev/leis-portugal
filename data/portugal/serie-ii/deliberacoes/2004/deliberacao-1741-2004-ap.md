@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1741/2004 - AP. - Por deliberação de 21 de Julho de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Diana Gabriela Manada Baía Alves Correia - autorizado o contrato de trabalho a termo certo como técnica superior, área de psicologia, para o Projecto Autoestima, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a 26 de Julho de 2004.
+[nome] - autorizado o contrato de trabalho a termo certo como técnica superior, área de psicologia, para o Projecto Autoestima, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a 26 de Julho de 2004.
 
 4 de Agosto de 2004. - Pelo Conselho de Administração, o Presidente, José Avides Moreira.

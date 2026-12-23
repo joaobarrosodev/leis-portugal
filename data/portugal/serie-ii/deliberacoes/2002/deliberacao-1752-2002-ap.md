@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1752/2002 - AP. - Por deliberação de 3 de Julho de 2002 do conselho de administração deste Hospital:
 
-Númia Correa Fernández e Isabel Maria Sousa Nóia de Mendonça Bello, assistentes eventuais de radiologia do Hospital de Garcia de Orta e do Hospital Distrital do Montijo, respectivamente - nomeadas definitivamente, precedendo concurso, assistentes de radiologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de Garcia de Orta, em regime de trabalho de tempo completo (trinta e cinco horas semanais).
+[nome], assistentes eventuais de radiologia do Hospital de Garcia de Orta e do Hospital Distrital do Montijo, respectivamente - nomeadas definitivamente, precedendo concurso, assistentes de radiologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de Garcia de Orta, em regime de trabalho de tempo completo (trinta e cinco horas semanais).
 
-Rosa Maria da Costa Pais Monteiro, técnica superior principal - nomeada definitivamente, precedendo concurso interno de acesso circunscrito, na categoria de assessora, da carreira técnica superior, do quadro de pessoal do Hospital de Garcia de Orta.
+[nome], técnica superior principal - nomeada definitivamente, precedendo concurso interno de acesso circunscrito, na categoria de assessora, da carreira técnica superior, do quadro de pessoal do Hospital de Garcia de Orta.
 
-Pedro Luís Quaresma Tomás Pontes, assistente administrativo principal - nomeado definitivamente, precedendo concurso interno de acesso misto, na categoria de assistente administrativo especialista, do quadro de pessoal do Hospital de Garcia de Orta.
+[nome], assistente administrativo principal - nomeado definitivamente, precedendo concurso interno de acesso misto, na categoria de assistente administrativo especialista, do quadro de pessoal do Hospital de Garcia de Orta.
 
-Maria Aldora Neto de Quintal Gonçalves, técnica principal de terapia da fala - nomeada definitivamente, precedendo concurso interno de acesso circunscrito, técnica especialista de teparapia da fala, da carreia de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta.
+[nome], técnica principal de terapia da fala - nomeada definitivamente, precedendo concurso interno de acesso circunscrito, técnica especialista de teparapia da fala, da carreia de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

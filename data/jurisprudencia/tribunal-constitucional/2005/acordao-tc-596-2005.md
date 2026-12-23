@@ -293,7 +293,7 @@ b) a obtenção de tal quitação apenas foi possível após os interessados ter
 
 § Se a Alfândega de Setúbal era a estância aduaneira de partida, se foi esta autoridade aduaneira que foi enganada de modo fraudulento, e se não era àquela estância aduaneira que competia dar a quitação, como se pode afirmar que esta foi obtida de forma fraudulenta?
 
-§ Vejam-se também a fls., 448-450, e a título de exemplo, as declarações insuspeitas, da testemunha Paula Pinto, arrolada pela Alfândega de Setúbal.
+§ Vejam-se também a fls., 448-450, e a título de exemplo, as declarações insuspeitas, da testemunha [nome], arrolada pela Alfândega de Setúbal.
 
 § Não é por acaso que tal testemunha, no último parágrafo da página 449 declara, por duas vezes, que “em face da documentação recebida fez o apuramento da operação” e que só mais tarde havia sido descoberto que a “documentação que havia servido para o apuramento da operação era falsa”.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -171,7 +173,7 @@ A Câmara Municipal de Penamacor, no âmbito das atribuições imputadas às aut
 
 ###### Artigo 7.º — Requisição de transporte escolar
 
-1 - A Câmara Municipal de Penamacor fornecerá ao Agrupamento de Escolas Ribeiro Sanches os impressos para requisição de transporte escolar ou de comparticipação no valor do passe.
+1 - A Câmara Municipal de Penamacor fornecerá ao Agrupamento de Escolas [nome] os impressos para requisição de transporte escolar ou de comparticipação no valor do passe.
 
 2 - Os impressos de candidatura deverão ser preenchidos pelos encarregados de educação dos alunos, ou pela própria escola e devidamente instruídos com comprovativos da morada de residência.
 

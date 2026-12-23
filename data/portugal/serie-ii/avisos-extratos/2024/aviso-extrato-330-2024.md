@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,10 +99,10 @@ Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diarioda
 | ACES | Nome | Data de início<br>de funções | Júri do período experimental de Função |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| Lisboa Ocidental e Oeiras. | Vanda Cristina Vieira Monteiro Pinho. | 15-05-2023 | Presidente: Maria Graça Gonçalves David Coelho Moura, TSDT Especialista Principal;<br>Vogais Efetivos: Ana Maria Soares Lopes, que substituirá o presidente nas suas faltas ou impedimentos e José Manuel Santos Relvas, ambos TSDT Especialistas;<br>Vogais Suplentes: Carla Sofia Ascensão Ribeiro e Jorge Manuel Santos Silva Brázia, ambas TSDT Especialistas. |
-| Oeste Norte... | Sabina Ribeiro Ramalho... | Presidente: Célia Maria Lima Moreira, TSDT Especialista;<br>Vogais Efetivos: Ana Margarida Cortinhal Parreira da Silva Cruz, que substituirá o presidente nas suas faltas ou impedimentos e Jorge Manuel Santos e Silva Martins da Brázia, ambos TSDT Especialistas;<br>Vogais Suplentes: Delmira Gertrudes Simões Regra, e Sílvia Leandra Zambujo Caeiro, ambas TSDT Especialistas. |  |
-| Oeste Sul... | Maria João Afonso Fernandes Frusoni. |  |  |
-| Sintra... | Célia Maria Monteiro Russo Antunes. | Presidente: Ana Margarida Cortinhal Parreira da Silva Cruz, TSDT Especialista;<br>Vogais Efetivos: Célia Maria Lima Moreira, TSDT Especialista, que substituirá o presidente nas suas faltas ou impedimentos e Maria Graça Gonçalves David Coelho Moura, TSDT Especialista Principal;<br>Vogais Suplentes: Jorge Manuel Santos Silva Brázia e José Manuel Santos Relvas, ambos TSDT Especialistas. |  |
+| Lisboa Ocidental e Oeiras. | [nome] | 15-05-2023 | Presidente: [nome], TSDT Especialista Principal;<br>Vogais Efetivos: [nome], que substituirá o presidente nas suas faltas ou impedimentos e [nome], ambos TSDT Especialistas;<br>Vogais Suplentes: [nome], ambas TSDT Especialistas. |
+| Oeste Norte... | [nome] | Presidente: [nome], TSDT Especialista;<br>Vogais Efetivos: [nome], que substituirá o presidente nas suas faltas ou impedimentos e [nome], ambos TSDT Especialistas;<br>Vogais Suplentes: [nome], e [nome], ambas TSDT Especialistas. |  |
+| Oeste Sul... | [nome] |  |  |
+| Sintra... | [nome] | Presidente: [nome], TSDT Especialista;<br>Vogais Efetivos: [nome], TSDT Especialista, que substituirá o presidente nas suas faltas ou impedimentos e [nome], TSDT Especialista Principal;<br>Vogais Suplentes: [nome], ambos TSDT Especialistas. |  |
 
 O período experimental iniciou-se com a celebração do contrato e tem a duração de 90 dias, correspondente à duração determinada pelo disposto no n.º 1 do artigo 16.º, do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto.
 

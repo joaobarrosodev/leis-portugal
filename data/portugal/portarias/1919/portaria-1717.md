@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1717-1919-204999
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1717-1919-204999
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06300/04850486.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:24:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c4db81921f42dcf753ebb3b12f5be31556b4c24ffb0719b8de4cd4e202b29b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:24:19Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1717
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06300/04850486.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06300/04850486.pdf)
+
+Com fundamento no decreto-lei n.º 5:174, de 26 de Fevereiro último: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho; nos termos do artigo 2.º do referido diploma :.
+
+1.º Que seja concedido à comissão directora dos trabalhos de construção do liceu feminino da cidade de Lis-A86 boa, nomeada por portaria de 18 de Novembro de 1914, o subsídio de 14.500$, cuja importância será liquidada de conta da verba de 105.000$, inscrita no aludido decreto n.º 5:174, sob a rubrica «Trabalhos públicos do Estado ou de auxílio aos municípios».
+
+-2º Que a 11.º Repartição da Direcção Geral da Contabilidade Pública processe e autorize o pagamento da referida quantia logo que receba daquela comirysão uma cópia do novo contrato elaborado com o empreiteiro, documento que deverá conter as seguintes cláusulas, alêm das que figuravam no contrato substituído :
+
+a) Elevar à quantia de 14.500$, o preço da empreitada geral adjudicada em concurso em 1915;
+
+b) Elevar o prêço da empreitada parcial que faz parte daquele contrato a 135.000$, que ficam compreendidos no prêço da empreitada geral; - ' c) Que o empreiteiro obriga-se a distribuir dois terços dos lucros líquidos da empreitada, havendo-os, por todo o pessoal operário que nela tenha trabalhado, distribulcão, garantida com os décimos retidos, que só será feita depois de concluídos os trabalhos da empreitada geral é devidamente aceites pela comissão;
+
+d) Que a distribuição será proporcional, para cada operário, à totalidade do salário recebido, ficando com direito ao recebimento da respectiva percentagem as viúvas ou órfãos dos operários falecidos;
+
+e) Que o empreiteiro, alêm da fiscalização a que está sujeito pelo contrato, para a qual terá uma escrita em ordem, aceitará a fiscalização das despesas relativas à empreitada por um delegado dos operários interessados nos lucros, podendo o mesmo assistir à abertura das propostas para os concursos dos fornecimentos ; f) Que o empreiteiro será desde já intégralmente pago das empreitadas parciais executadas e cujos trabalhos hajam sido devidamente aceites ;
+
+9) Que havendo qualguer desacôrdo entre operários e empreiteiros, será êste resolvido por árbitros e superiormente pela comissão,
+
+Paços do Covêrno da República, 20 de Março de 1919. —0 Ministro do Trabalho, Augusto- Dias da Silva.

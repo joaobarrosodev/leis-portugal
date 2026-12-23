@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,19 +184,19 @@ h) Outros aspectos do seu currículo pessoal relevantes para o exercício da fun
 
 8 - As candidaturas serão apreciadas pelo júri, constituído da seguinte forma:
 
-Doutor José Alberto Quartau, professor catedrático.
+Doutor [nome], professor catedrático.
 
-Doutor Eduardo Crespo, professor catedrático.
+Doutor [nome], professor catedrático.
 
-Doutora Maria João Collares Pereira, professora catedrática.
+Doutora [nome], professora catedrática.
 
-Doutor Pedro Duarte Rodrigues, professor catedrático.
+Doutor [nome], professor catedrático.
 
-Doutora Maria José Costa, professora catedrática.
+Doutora [nome], professora catedrática.
 
-Doutora Maria da Luz Mathias, professora catedrática.
+Doutora [nome], professora catedrática.
 
-Doutor Pedro Ré, professor associado com agregação.
+Doutor [nome], professor associado com agregação.
 
 9 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos através de ofício registado.
 

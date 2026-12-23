@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:176412623:por
 title: Decreto do Presidente da República n.º 104-A/2021
 short_title: null
-summary: É indultado da pena acessória de expulsão do território nacional, aplicada a Nemtanu Marcel Grigore no proc.º n.º
-  739/09.5TBTVR, por razões humanitárias
+summary: É indultado da pena acessória de expulsão do território nacional, aplicada a [nome] no proc.º n.º [número], por razões
+  humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado da pena acessória de expulsão do território nacional, aplicada a Nemtanu Marcel Grigore no proc.º n.º 739/09.5TBTVR, por razões humanitárias.
+É indultado da pena acessória de expulsão do território nacional, aplicada a [nome] no proc.º n.º [número], por razões humanitárias.
 
 Assinado em 22 de dezembro de 2021.
 

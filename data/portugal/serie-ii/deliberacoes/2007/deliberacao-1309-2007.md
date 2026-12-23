@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1928494:por
 title: Deliberação n.º 1309/2007
 short_title: null
-summary: Licença sem vencimento de Luís Miguel Cordeiro
+summary: Licença sem vencimento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1309/2007
 
-Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 2 de Maio de 2007, e por despacho do Secretário Regional dos Assuntos Sociais de 16 de Maio de 2007, foi autorizada a licença sem vencimento por um ano, nos termos do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, ao fisioterapeuta de 2.ª classe Luís Miguel Martins do Vale Cordeiro, com início em 15 de Junho de 2007.
+Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 2 de Maio de 2007, e por despacho do Secretário Regional dos Assuntos Sociais de 16 de Maio de 2007, foi autorizada a licença sem vencimento por um ano, nos termos do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, ao fisioterapeuta de 2.ª classe [nome], com início em 15 de Junho de 2007.
 
 12 de Junho de 2007. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 766/2002 (2.ª série)
 
-Portaria n.º 766/2002 (2.ª série). - Considernado que a licenciada Iria Júlia Antunes Marques Bilreiro Esteves Caetano, técnica superior de 1.ª classe, da carreira técnica superior, do quadro de pessoal do Instituto Português do Património Arquitectónico, em exercício de funções dirigentes no cargo de directora do Panteão Nacional, equiparado a director de serviços, tinha direito à criação do lugar de assessor com efeitos reportados a 17 de Maio de 1997, por aplicação da redacção primitiva da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, com fundamento na cessação, naquela data, da comissão de serviço em que se encontrava nomeada à data da publicação do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, nos termos previstos no seu artigo 3.º, mantido em vigor por força da alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
+Portaria n.º 766/2002 (2.ª série). - Considernado que a licenciada [nome], técnica superior de 1.ª classe, da carreira técnica superior, do quadro de pessoal do Instituto Português do Património Arquitectónico, em exercício de funções dirigentes no cargo de directora do Panteão Nacional, equiparado a director de serviços, tinha direito à criação do lugar de assessor com efeitos reportados a 17 de Maio de 1997, por aplicação da redacção primitiva da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, com fundamento na cessação, naquela data, da comissão de serviço em que se encontrava nomeada à data da publicação do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, nos termos previstos no seu artigo 3.º, mantido em vigor por força da alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
 Considerando que a mesma fez, no exercício ininterrupto das funções dirigentes para que foi nomeada após a publicação do citado [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), um módelo de tempo de serviço, reunindo deste modo os requisitos para ascender à categoria de assessor principal nos termos do actual estatuto do pessoal dirigente:
 

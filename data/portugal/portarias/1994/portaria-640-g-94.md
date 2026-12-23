@@ -149,9 +149,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de Castanheira do Ribatejo e Vila Franca de Xira, município de Vila Franca de Xira, com uma área de 190,6577 ha.
 
-2.º Pelo presente diploma é concessionada, pelo período de seis anos, a Amadeu Dias, entidade equiparada a pessoa colectiva com o n.º 800420292 e sede na Quinta Grande, Alfragide, Amadora, a zona de caça turística da Quinta da Tapada e outras (processo n.º 1656 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de seis anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Quinta da Tapada e outras (processo n.º 1656 do Instituto Florestal).
 
-3.º Amadeu Dias, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

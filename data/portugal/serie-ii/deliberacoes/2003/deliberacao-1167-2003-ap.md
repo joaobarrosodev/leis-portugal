@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 1167/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 26 de Junho de 2003, foi autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, por dois meses, a partir de 1 de Junho de 2003, aos seguintes enfermeiros:
 
-Alcina Sousa Santos.
+[nome].
 
-Cristiana Sofia Gonçalves Casado.
+[nome].
 
-Nélia Cristina Costa Ferreira Pereira.
+[nome].
 
-José Carlos Castro Marques.
+[nome].
 
-Luís Miguel Coelho Ferreira Agostinho.
+[nome].
 
-Maria Clara Farinha Pereira.
+[nome].
 
-Sandra Isabel Jorge Ferreira.
+[nome].
 
 8 de Agosto de 2003. - A Administradora-Delegada, Maria do Rosário Sabino.

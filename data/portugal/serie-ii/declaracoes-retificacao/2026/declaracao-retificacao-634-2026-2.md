@@ -4,8 +4,7 @@ id: pt:dre:1150573735:por
 title: Declaração de Retificação n.º 634/2026/2
 short_title: null
 summary: Retifica o Despacho n.º 8427/2026, de 30 de junho, publicado no Diário da República, 2.ª série, n.º 127, de 3 de
-  julho de 2026, que designa para exercer funções de motorista no Gabinete do Secretário de Estado da Proteção Civil Luís
-  Miguel do Carmo Lampreia.
+  julho de 2026, que designa para exercer funções de motorista no Gabinete do Secretário de Estado da Proteção Civil [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +93,9 @@ validation:
 
 # Declaração de Retificação n.º 634/2026/2
 
-Retificação do Despacho n.º 8427/2026, de 30 de junho, publicado no Diário da República, 2.ª série, n.º 127, de 3 de julho de 2026, que designa para exercer funções de motorista no Gabinete do Secretário de Estado da Proteção Civil Luís Miguel do Carmo Lampreia
+Retificação do Despacho n.º 8427/2026, de 30 de junho, publicado no Diário da República, 2.ª série, n.º 127, de 3 de julho de 2026, que designa para exercer funções de motorista no Gabinete do Secretário de Estado da Proteção Civil [nome]
 
-Ao abrigo do disposto nos n.os1 e 2 do artigo 174.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, com os efeitos retroativos previstos e sob a mesma forma e publicidade do ato retificado, considerando a existência de inexatidão constante do Despacho, de designação, n.º 8427/2026, de 30 de junho, publicado no Diário da República, 2.ª série, n.º 127, de 3 de julho de 2026, o qual designou Luís Miguel do Carmo Lampreia para o exercício das funções de motorista do meu Gabinete, procede-se à sua retificação nos seguintes termos:
+Ao abrigo do disposto nos n.os1 e 2 do artigo 174.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, com os efeitos retroativos previstos e sob a mesma forma e publicidade do ato retificado, considerando a existência de inexatidão constante do Despacho, de designação, n.º 8427/2026, de 30 de junho, publicado no Diário da República, 2.ª série, n.º 127, de 3 de julho de 2026, o qual designou [nome] para o exercício das funções de motorista do meu Gabinete, procede-se à sua retificação nos seguintes termos:
 
 1 - O Despacho n.º 8427/2026, de 30 de junho, publicado no Diário da República, 2.ª série, n.º 127, de 3 de julho de 2026, passa a ter a seguinte redação:
 

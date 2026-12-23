@@ -4,8 +4,7 @@ id: pt:dre:1232822:por
 title: Declaração de Rectificação n.º 1021/2009
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 9120/2009, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril
-  de 2009, respeitante à nomeação do Doutor José António Ferreira Machado no cargo de director da Faculdade de Economia desta
-  Universidade
+  de 2009, respeitante à nomeação do Doutor [nome] no cargo de director da Faculdade de Economia desta Universidade
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1021/2009
 
-Por ter saído com inexactidão o [Despacho (extracto) n.º 9120/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/9120-2009-1143512), publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, referente à nomeação do Doutor José António Ferreira Machado no cargo de Director da Faculdade de Economia da Universidade Nova de Lisboa, onde se lê ... pelo período de quatro anos, com efeitos a partir da data do despacho." deve ler-se "... pelo período de três anos, com efeitos a partir da data do despacho."
+Por ter saído com inexactidão o [Despacho (extracto) n.º 9120/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/9120-2009-1143512), publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, referente à nomeação do Doutor [nome] no cargo de Director da Faculdade de Economia da Universidade Nova de Lisboa, onde se lê ... pelo período de quatro anos, com efeitos a partir da data do despacho." deve ler-se "... pelo período de três anos, com efeitos a partir da data do despacho."
 
 1 de Abril de 2009. - A Administradora, Fernanda Cabanelas Antão.
 

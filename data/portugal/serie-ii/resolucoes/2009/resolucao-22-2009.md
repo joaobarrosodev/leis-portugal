@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ Neste contexto, o PEERS-AML-CL tem como modelo de referência o Plano Nacional d
 
 O PEERS-AML-CL é complementado por um Programa de Auto-Protecção e Resiliência (PAPER) o qual se destina a divulgar o Plano e a antecipar as respostas das comunidades locais e da sociedade, no seu conjunto, às consequências de um evento sísmico com elevada gravidade. O PAPER visa implementar uma dimensão de autoprotecção sustentada na mobilização cívica e em comportamentos previsíveis, em que os indivíduos e os grupos sociais organizados por empatia e proximidade serão peças fundamentais nos cenários de catástrofe, através de uma actuação metódica e de um voluntarismo responsável e auto-disciplinado.
 
-A existência do PEERS-AML-CL encontra-se justificada pela própria história desta região a qual tem associados diversos registos de fenómenos sísmicos que, com maior ou menor impacte, causaram danos e consequências severas, deixando marcas na memória colectiva dos portugueses. De entre os inúmeros registos de actividade sísmica sentida, gerada tanto no limite geodinâmico entre a placa Africana e Euro-Asiática como em fontes sísmicas mais próximas da AML e CL, sobressaem, pelo peso simbólico que lhes estão associados, o célebre terramoto de 1755 (considerado internacionalmente como a primeira catástrofe da era moderna) e, numa escala mais regional, o sismo de Benavente de 1909.
+A existência do PEERS-AML-CL encontra-se justificada pela própria história desta região a qual tem associados diversos registos de fenómenos sísmicos que, com maior ou menor impacte, causaram danos e consequências severas, deixando marcas na memória colectiva dos portugueses. De entre os inúmeros registos de actividade sísmica sentida, gerada tanto no limite geodinâmico entre a placa Africana e Euro-Asiática como em fontes sísmicas mais próximas da [nome], sobressaem, pelo peso simbólico que lhes estão associados, o célebre terramoto de 1755 (considerado internacionalmente como a primeira catástrofe da era moderna) e, numa escala mais regional, o sismo de Benavente de 1909.
 
 A importância da Área Metropolitana de Lisboa no contexto do país é por demais evidente pelas características urbanas, sociais, económicas e políticas deste território. Para além de uma forte concentração demográfica, animada por intensos fluxos e movimentos pendulares diários, localizam-se nesta área os principais órgãos de decisão política e administrativa do país, a par das estruturas e administrações de importantes grupos económicos e financeiros que tornam esta região um espaço vital e sensível em situações de emergência. Jogam-se aqui, por efeito da potencial ameaça sísmica, não só consequências de ordem local e regional, mas também efeitos ao nível nacional.
 
@@ -178,7 +180,7 @@ iii) Neste tipo de emergência é vulgar assistir-se a atrasos e interrupções 
 
 2 - Âmbito de aplicação
 
-O presente Plano tem um âmbito de aplicação territorial a toda a Área Metropolitana de Lisboa e Concelhos Limítrofes (Figura 1), correspondente aos municípios de Alenquer, Amadora, Arruda dos Vinhos, Azambuja, Cascais, Lisboa, Loures, Mafra, Odivelas, Oeiras, Sintra, Sobral de Monte Agraço, Torres Vedras e Vila Franca de Xira (distrito de Lisboa), Benavente, Cartaxo e Salvaterra de Magos (distrito de Santarém), Alcochete, Almada, Barreiro, Moita, Montijo, Palmela, Seixal, Sesimbra e Setúbal (distrito de Setúbal).
+O presente Plano tem um âmbito de aplicação territorial a toda a Área Metropolitana de Lisboa e Concelhos Limítrofes (Figura 1), correspondente aos municípios de Alenquer, Amadora, Arruda dos Vinhos, Azambuja, Cascais, Lisboa, Loures, Mafra, Odivelas, Oeiras, Sintra, Sobral de Monte Agraço, Torres Vedras e Vila Franca de Xira (distrito de Lisboa), Benavente, [nome] (distrito de Santarém), Alcochete, Almada, Barreiro, Moita, Montijo, Palmela, Seixal, Sesimbra e Setúbal (distrito de Setúbal).
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/10/206000000/4302543054.pdf)
 
@@ -236,9 +238,9 @@ Para efeitos do disposto no parágrafo anterior, e atenta a especificidade da oc
 
 Sem prejuízo das competências de activação definidas no número anterior, o PEERS-AML-CL será activado automaticamente desde que verificados um dos seguintes pressupostos:
 
-Evento sísmico com epicentro na AML CL e com magnitude igual ou superior a 6,1 na Escala de Richter;
+Evento sísmico com epicentro na [nome] e com magnitude igual ou superior a 6,1 na Escala de Richter;
 
-Evento sísmico sentido na AML CL com estimativa de intensidade máxima, obtida a partir de medidas instrumentais, igual ou superior a VIII na Escala de Mercalli modificada (independentemente da localização do epicentro).
+Evento sísmico sentido na [nome] com estimativa de intensidade máxima, obtida a partir de medidas instrumentais, igual ou superior a VIII na Escala de Mercalli modificada (independentemente da localização do epicentro).
 
 Independentemente dos critérios anteriores, os procedimentos previstos no Plano são automaticamente accionados ao fim de 120 minutos se não existir outra informação em contrário. Nesta situação, e em caso de o nível de decisão nacional não se encontrar operacional, os distritos de Lisboa, Santarém e Setúbal e o município de Lisboa ficarão autónomos em termos de qualquer intervenção.
 
@@ -604,7 +606,7 @@ ZCRDis Santarém - Parque de Estacionamento do CNEMA (Santarém);
 
 ZCRDis Setúbal - Terminal LIDL (Marateca);
 
-ZCRMun Lisboa - Anfiteatro Keil do Amaral (Monsanto).
+ZCRMun Lisboa - Anfiteatro [nome] (Monsanto).
 
 Paralelamente, os restantes 25 municípios abrangidos pela área do presente Plano definirão ZCR necessárias à intervenção, nas quais se localizarão temporariamente meios e recursos disponíveis sem missão imediata ou terá lugar a concentração de recursos solicitados pelo PCMun ao PCDis. Nestas ZCR será mantido um sistema de apoio logístico e assistência pré-hospitalar às forças de intervenção.
 

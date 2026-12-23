@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 569/2000
 
-Deliberação n.º 569/2000. - Conforme acta da reunião de 17 de Janeiro de 2000, que se encontra arquivada, o conselho administrativo da Escola Superior de Enfermagem de Francisco Gentil (ESEnfFG), ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, deliberou delegar na sua presidente, professora-adjunta Maria Teresa Silva Santos Figueira, com a faculdade de subdelegar, as seguintes competências:
+Deliberação n.º 569/2000. - Conforme acta da reunião de 17 de Janeiro de 2000, que se encontra arquivada, o conselho administrativo da Escola Superior de Enfermagem de Francisco Gentil (ESEnfFG), ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, deliberou delegar na sua presidente, professora-adjunta [nome], com a faculdade de subdelegar, as seguintes competências:
 
 Autorizar a contratação de formadores externos, bem como a despesa daí resultante, até ao limite do ajuste directo;
 

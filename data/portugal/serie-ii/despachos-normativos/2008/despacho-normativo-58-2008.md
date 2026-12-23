@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,7 +246,7 @@ c) Escola Superior de Educação de Castelo Branco (ESECB);
 
 d) Escola Superior de Gestão de Idanha-a-Nova (ESGIN);
 
-e) Escola Superior de Saúde Dr. Lopes Dias (ESALD);
+e) Escola Superior de Saúde Dr. [nome] (ESALD);
 
 f) Escola Superior de Tecnologia de Castelo Branco (ESTCB);
 

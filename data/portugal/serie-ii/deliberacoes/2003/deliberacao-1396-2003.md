@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -392,7 +394,7 @@ b) A deliberação n.º 287/97, de 30 de Setembro, que introduz alterações à 
 
 c) A deliberação n.º 948/99, de 30 de Dezembro, que introduz alterações à deliberação n.º 287/97.
 
-20 de Agosto de 2003. - Pelo Vice-Reitor, o Vice-Reitor, J. Sousa Lopes.
+20 de Agosto de 2003. - Pelo Vice-Reitor, o Vice-Reitor, [nome].
 
 ## ANEXO I — Estrutura curricular
 
@@ -426,11 +428,11 @@ Teoria das Matrizes ... E/A (ver nota *) ... 1 ... 9 ... 3
 
 Representações Lineares de Grupos Topológicos ... E/A (ver nota *) ... 1 ... 9 ... 3
 
-Teoria Algébrica das Linguagens Racionais ... E ... 2 ... 9 ... 3
+Teoria [nome] das Linguagens Racionais ... E ... 2 ... 9 ... 3
 
 Reticulados Livres ... E/A (ver nota *) ... 2 ... 9 ... 3
 
-Reticulados e Álgebras Universais (ver nota **) ... E ... 2 ... 9 ... 3
+[nome] (ver nota **) ... E ... 2 ... 9 ... 3
 
 Lógica Matemática (ver nota **) ... E ... 2 ... 9 ... 3
 
@@ -440,13 +442,13 @@ Seminário ... S ... A ... 6 ... 2
 
 Área de especialização de Geometria e Topologia:
 
-Grupos de Lie e Espaços Homogéneos ... E ... 1 ... 9 ... 3
+Grupos de [nome] ... E ... 1 ... 9 ... 3
 
-Métodos Efectivos em Álgebra Comutativa e Geometria Algébrica ... E/A (ver nota *) ... 2 ... 9 ... 3
+Métodos Efectivos em [nome] ... E/A (ver nota *) ... 2 ... 9 ... 3
 
 Geometria Riemmaniana (ver nota **) ... E ... 2 ... 9 ... 3
 
-Topologia Algébrica (ver nota **) ... E ... 2 ... 9 ... 3
+Topologia [nome] (ver nota **) ... E ... 2 ... 9 ... 3
 
 Seminário ... S ... A ... 6 ... 2
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,60 +92,10 @@ validation:
 
 # Deliberação n.º 1963/2008
 
-Na sequência da publicitação da oferta de emprego público para selecção de um titular de cargo de direcção intermédia de 2.º grau, designadamente Chefe de Departamento de Relações Internacionais do Instituto Nacional da Propriedade Industrial, e verificados os requisitos legais para o provimento daquele lugar, nos termos do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e face ao currículo que se publica, foi nomeada pelo Digníssimo Conselho Directivo, em regime de comissão de serviço por três anos, para o exercício do cargo de Chefe de Departamento de Relações Internacionais, com efeitos a partir de 26/06/2008, a licenciada Maria Luísa Colaço António Sam Pedro Araújo, Técnica Superior do Quadro do Pessoal do INPI.
+Na sequência da publicitação da oferta de emprego público para selecção de um titular de cargo de direcção intermédia de 2.º grau, designadamente Chefe de Departamento de Relações Internacionais do Instituto Nacional da Propriedade Industrial, e verificados os requisitos legais para o provimento daquele lugar, nos termos do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e face ao currículo que se publica, foi nomeada pelo Digníssimo Conselho Directivo, em regime de comissão de serviço por três anos, para o exercício do cargo de Chefe de Departamento de Relações Internacionais, com efeitos a partir de 26/06/2008, a licenciada [nome], Técnica Superior do Quadro do Pessoal do INPI.
 
 27 de Junho de 2008. - O Director de Organização e Gestão, Elpídio Santos.
 
 Nota curricular
 
-Nome: Maria Luísa Colaço António Sam Pedro Araújo
-
-Data de Nascimento: 09/07/1952
-
-Estado Civil: casada
-
-Formação académica e profissional:
-
-Académica:
-
-Licenciatura em Línguas e Literaturas Modernas, pela Faculdade de Letras da Universidade de Lisboa;
-
-Pós-Graduação em Especialização em Ciências Documentais (Biblioteca e Documentação)
-
-Profissional:
-
-Entre muitas formações profissionais destacam-se as seguintes:
-
-Curso de Formação de Formadores, INETI, em 1994
-
-Técnicas de Comunicação em Público, INA, em 1996
-
-Curso "Implementação da Função, estratégias e planos de marketing nos serviço públicos", INA, em 2003
-
-Seminário de Alta Direcção, INA, Oeiras em 2004
-
-Curso "Design of innovation support compaings", OEB, Newport, em 2005
-
-Auditorias da Qualidade, Ogimatech em 2005
-
-Curso processo de actualização de Conteúdos do Portal do Cidadão", INA, em 2005
-
-SIADAP para avaliadores, Paradoxo Humano, Lisboa, em 2006
-
-Experiência Profissional:
-
-De 1970 a 1972 - Banco Pinto e Sotto Mayor, Luanda - sector de Estrangeiros;
-
-De 1973 a 1977 - Professora no ensino oficial em Angola;
-
-De 1977.ª 1985 - Técnica Auxiliar Principal - Instituto Nacional da Propriedade Industrial, na Direcção de Patentes;
-
-Desde 1985 que integra a Careira Técnica Superior do quadro de pessoal do Instituto Nacional da Propriedade;
-
-De 5 de Julho de 1990 a 30 de Setembro de 1999 - Chefe de Divisão de Informação e divulgação do INPI;
-
-De 01 de Outubro de 1999 a 17 de Junho de 2007 - Chefe de Departamento de Informação e divulgação do Instituto Nacional da Propriedade industrial;
-
-De 18 de Junho de 2007 a 25 de Junho de 2008 - Chefe de Departamento de Relações Internacionais do Instituto Nacional da Propriedade Industrial.
-
-(Isento de fiscalização prévia do TC.)
+[…]

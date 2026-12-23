@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 2237/2011
 
-Faz-se público que, conforme despacho n.º 60/2011, de 21 de Novembro de 2011, do Presidente da Câmara, proferido no uso da competência que lhe confere a alínea a) do n.º 2, do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, observados todos os requisitos legais exigidos, nomeou o assistente operacional, António Manuel Costa Guimarães, responsável do Grupo de Trabalho Brigada Operacional (GTBO), com efeitos a partir de 21 de Novembro de 2011, tal como a seguir se publica.
+Faz-se público que, conforme despacho n.º 60/2011, de 21 de Novembro de 2011, do Presidente da Câmara, proferido no uso da competência que lhe confere a alínea a) do n.º 2, do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, observados todos os requisitos legais exigidos, nomeou o assistente operacional, [nome], responsável do Grupo de Trabalho Brigada Operacional (GTBO), com efeitos a partir de 21 de Novembro de 2011, tal como a seguir se publica.
 
 21 de Novembro de 2011. - O Vereador com competência delegada, Domingos Ribeiro Pereira.
 

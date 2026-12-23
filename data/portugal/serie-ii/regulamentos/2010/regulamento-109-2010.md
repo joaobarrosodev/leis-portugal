@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,11 +166,11 @@ O presente Regulamento é elaborado ao abrigo e nos termos do disposto no artigo
 
 a) Campo de Futebol Municipal da Penha;
 
-b) Campo de Futebol Municipal da Horta da Areia;
+b) Campo de Futebol Municipal da [nome];
 
 c) Campo de Futebol 7 Municipal do Montenegro;
 
-d) Pavilhão Desportivo Municipal D. Afonso III;
+d) Pavilhão Desportivo Municipal [nome];
 
 e) Complexo de Piscinas Municipais;
 
@@ -560,11 +562,11 @@ Pavilhão Desportivo Municipal
 
 ###### Artigo 37.º — Disposições Gerais
 
-O Pavilhão Desportivo Municipal D. Afonso III, é propriedade do Instituto de Desporto de Portugal, sendo a sua gestão da responsabilidade da Câmara Municipal de Faro, nos termos acordados por protocolo celebrado em Junho de 1998 com o Instituto de Desporto de Portugal, e homologado pelo Secretário de Estado do Desporto a 8 de Outubro de 1998.
+O Pavilhão Desportivo Municipal [nome], é propriedade do Instituto de Desporto de Portugal, sendo a sua gestão da responsabilidade da Câmara Municipal de Faro, nos termos acordados por protocolo celebrado em Junho de 1998 com o Instituto de Desporto de Portugal, e homologado pelo Secretário de Estado do Desporto a 8 de Outubro de 1998.
 
 ###### Artigo 38.º — Horário de Funcionamento
 
-1 - O Pavilhão Desportivo Municipal D. Afonso III funciona durante toda a semana, sendo o horário limitado entre as 18h00 e as 24h00, à excepção dos feriados, cujo horário é das 9h00 às 13h e das 15h00 às 18h00.
+1 - O Pavilhão Desportivo Municipal [nome] funciona durante toda a semana, sendo o horário limitado entre as 18h00 e as 24h00, à excepção dos feriados, cujo horário é das 9h00 às 13h e das 15h00 às 18h00.
 
 2 - Exceptuam-se os dias a seguir indicados em que as instalações se encontram encerradas:
 

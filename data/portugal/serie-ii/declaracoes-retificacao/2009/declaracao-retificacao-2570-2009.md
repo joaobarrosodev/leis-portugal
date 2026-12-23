@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Mediante declaração da entidade emitente e em virtude de ter sido publicado co
 
 Onde se lê:
 
-Elisa Maria Soares de Almeida, assistente administrativo especialista, do quadro da Administração Regional de Saúde do Centro, IP, Serviços do âmbito da Sub-região de Saúde de Viseu, pelo período de dez anos, com início em 1 de Agosto de 2008;
+[nome], assistente administrativo especialista, do quadro da Administração Regional de Saúde do Centro, IP, Serviços do âmbito da Sub-região de Saúde de Viseu, pelo período de dez anos, com início em 1 de Agosto de 2008;
 
 Deve ler-se:
 
-Elisa Maria Soares de Almeida, assistente administrativo especialista, do quadro da Administração Regional de Saúde do Centro, IP, Serviços do âmbito da Sub-região de Saúde de Viseu, pelo período de dez anos, com início em 1 de Setembro de 2008;
+[nome], assistente administrativo especialista, do quadro da Administração Regional de Saúde do Centro, IP, Serviços do âmbito da Sub-região de Saúde de Viseu, pelo período de dez anos, com início em 1 de Setembro de 2008;
 
 21 de Setembro de 2009. - O Secretário-Geral, João Nabais.
 

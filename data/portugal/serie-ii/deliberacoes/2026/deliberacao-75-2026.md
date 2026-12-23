@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1019913951:por
 title: Deliberação n.º 75/2026
 short_title: null
-summary: Nomeia o licenciado Nelson Alexandre Neves Simões, em regime de substituição, como coordenador da Unidade de Património,
-  Logística e Expediente (UPLE), cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços
-  de Património (DSPAT), do Departamento de Administração Geral (DAG), da AIMA, I. P.
+summary: Nomeia o licenciado [nome], em regime de substituição, como coordenador da Unidade de Património, Logística e Expediente
+  (UPLE), cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Património (DSPAT),
+  do Departamento de Administração Geral (DAG), da AIMA, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 20 de novembro de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, deliberou:
 
-1 - Proceder à nomeação do licenciado, Nelson Alexandre Neves Simões, em regime de substituição, como Coordenador da Unidade de Património, Logística e Expediente (UPLE), cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Património (DSPAT), do Departamento de Administração Geral (DAG), da AIMA, I. P.
+1 - Proceder à nomeação do licenciado, [nome], em regime de substituição, como Coordenador da Unidade de Património, Logística e Expediente (UPLE), cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Património (DSPAT), do Departamento de Administração Geral (DAG), da AIMA, I. P.
 
 2 - O nomeado possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, da qual faz parte integrante.
 
@@ -110,12 +112,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 20 de novembro de 2
 
 Nota curricular
 
-Nelson Alexandre Neves Simões, nascido em Aveiro, em 9 de novembro de 1985, é Licenciado em Gestão de Recursos Humanos pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa (2020).
-
-Conta ainda com a seguinte formação complementar relevante: smartDOCS® v4 - Utilização; Formação Especializada em Contratação Pública; Oficina Pratica de Elaboração de Peças do Procedimento; O Regime Geral Da Contratação Pública; Sistema de Normalização Contabilística e Introdução ao código de contas e normas contabilísticas; Gestão do Tempo, da Motivação e da Produtividade em Contexto de Trabalho à Distância; Gestão Emocional das Equipas à Distância: Inteligência Emocional; Plano de Emergência - Definição; Comunicação, Moderação, Técnicas de Apresentação e Visualização; Ergonomia no Posto de Trabalho; Comunicação Interpessoal e Assertividade; Fundamentos Gerais de Segurança no Trabalho; Fundamentos Gerais de Higiene do Trabalho; Liderança e Gestão de Equipas; Gestão Integrada de Recursos Humanos; Informática - Folha de Cálculo e Base de Dados; Gestão de Stocks com Excel; Excel Aplicado à Análise Financeira; A autoconfiança e a Inteligência Emocional como Geradores de Sucesso.
-
-No que respeita ao seu percurso profissional, entre agosto de 2009 e março de 2020 trabalhou no setor privado, tendo 16 de março de 2020 ingressado na Administração Pública, com a categoria Assistente Técnico, no mapa de pessoal da Escola Superior de Enfermagem de Lisboa (ESEL).
-
-Na Administração Pública, exerceu funções na ESEL no Núcleo de Aprovisionamento e Património como Assistente Técnico (março 2020-setembro 2022) e como Técnico Superior (setembro 2022-setembro 2024), na Autoridade Nacional de Segurança Rodoviária (ANSR), como Técnico Superior no Núcleo de Contratação Pública (outubro 2024-janeiro 2025) e como Coordenador na Secção de Contratação Pública (fevereiro 2025-presente), com funções nomeadamente de: preparar e submeter a autorização superior propostas de Aquisição de Bens e Serviços; Lançamento e manutenção do imobilizado; receber os pedidos de material dos serviços e proceder à sua distribuição após conferência de acordo com a fatura; garantir a manutenção e organização do armazém; acompanhamento de todas as manutenções ao nível de assistências técnicas, reparação e conservação; lançamento de faturas; elaboração e validação de Peças de Procedimento; lançamento de Procedimentos Concursais; lançamento de faturas; participação em Júris de Concursos Públicos de Aquisição de Bens e Serviços e de Procedimentos Concursais de Recursos Humanos; publicação de anúncios no Diário da República e no Jornal Oficial da União Europeia; publicitação de contratos em BaseGov; distribuição de procedimentos pelos elementos da secção e validação da documentação produzida; elaboração de mapas de teletrabalho e controlo de assiduidade; elaboração e validação de Informações para apoio na tomada de decisão superior e para envio à Tutela.
+[…]
 
 319952166

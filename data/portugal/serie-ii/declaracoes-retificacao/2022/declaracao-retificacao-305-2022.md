@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,19 +100,19 @@ deve ler-se:
 
 Onde se lê:
 
-«[...] 2 - No Vogal, Helder Jaime Marques Duarte de Almeida, a coordenação do Serviço de Aprovisionamento e Logística, Serviços Hoteleiros, Gabinete Jurídico, Gabinete de Gestão de Projetos, Unidade de Gestão de Prestadores de Serviços, Serviço de Assistência Espiritual e Religiosa e Gabinete de Património, incluindo a competência para: [...]»
+«[...] 2 - No Vogal, [nome], a coordenação do Serviço de Aprovisionamento e Logística, Serviços Hoteleiros, Gabinete Jurídico, Gabinete de Gestão de Projetos, Unidade de Gestão de Prestadores de Serviços, Serviço de Assistência Espiritual e Religiosa e Gabinete de Património, incluindo a competência para: [...]»
 
 deve ler-se:
 
-«[...] 2 - No vogal Helder Jaime Marques Duarte de Almeida, a coordenação do Serviço de Aprovisionamento e Logística, Serviços Hoteleiros, Gabinete Jurídico, Gabinete de Gestão de Projetos, Serviço de Assistência Espiritual e Religiosa e Gabinete de Património, incluindo a competência para: [...]»
+«[...] 2 - No vogal [nome], a coordenação do Serviço de Aprovisionamento e Logística, Serviços Hoteleiros, Gabinete Jurídico, Gabinete de Gestão de Projetos, Serviço de Assistência Espiritual e Religiosa e Gabinete de Património, incluindo a competência para: [...]»
 
 Onde se lê:
 
-«[...] 3 - No Vogal, Carlos António Contreiras Nunes Borges Sobral, as competências de coordenação do Serviço Financeiro, Serviço de Sistemas de Informação e Comunicação, Serviço de Instalações e Equipamentos e Serviço de Auditoria Interna, incluindo a competência para: [...]»
+«[...] 3 - No Vogal, [nome], as competências de coordenação do Serviço Financeiro, Serviço de Sistemas de Informação e Comunicação, Serviço de Instalações e Equipamentos e Serviço de Auditoria Interna, incluindo a competência para: [...]»
 
 deve ler-se:
 
-«[...] 3 - No vogal Carlos António Contreiras Nunes Borges Sobral, as competências de coordenação do Serviço Financeiro, Serviço de Sistemas de Informação e Comunicação e Serviço de Instalações e Equipamentos, incluindo a competência para: [...]».
+«[...] 3 - No vogal [nome], as competências de coordenação do Serviço Financeiro, Serviço de Sistemas de Informação e Comunicação e Serviço de Instalações e Equipamentos, incluindo a competência para: [...]».
 
 30 de março de 2022. - A Presidente do Conselho de Administração, Dr.ª Elsa Maria Baião Ferreira Airoso Banza.
 

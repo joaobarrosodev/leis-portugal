@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando que:
 
 Delibera:
 
-1 - Delegar no Diretor Delegado da APAL-SIM, António Manuel Pina Fonseca, ao abrigo do artigo 15.º, n.º 1, da [Lei n.º 50/2012](https://diariodarepublica.pt/dr/detalhe/lei/50-2012-174825), as seguintes competências integradas no bloco de poderes próprios deste órgão colegial, com caráter transversal a toda a estrutura:
+1 - Delegar no Diretor Delegado da APAL-SIM, [nome], ao abrigo do artigo 15.º, n.º 1, da [Lei n.º 50/2012](https://diariodarepublica.pt/dr/detalhe/lei/50-2012-174825), as seguintes competências integradas no bloco de poderes próprios deste órgão colegial, com caráter transversal a toda a estrutura:
 
 a) Promover a execução material de todas as deliberações tomadas pelo Conselho de Administração, coordenando a sua implementação prática e transversal em todas as Divisões, Unidades, Secções e Serviços da entidade, e assegurar o respetivo reporte regular ao coletivo do Conselho;
 

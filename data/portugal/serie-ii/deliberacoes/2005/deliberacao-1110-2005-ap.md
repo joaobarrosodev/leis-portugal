@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 1110/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Arcozelo e Boa Nova, Unidade de Arcozelo:
 
-Libânia Ferreira Marques - início em 23 de Novembro de 2004.
+[nome] - início em 23 de Novembro de 2004.
 
-Luís Miguel Correia Ferreira - início em 23 de Novembro de 2004.
+[nome] - início em 23 de Novembro de 2004.
 
-Marta Isabel Duarte Ferreira - início em 23 de Novembro de 2004.
+[nome] - início em 23 de Novembro de 2004.
 
 Centro de Saúde dos Carvalhos:
 
-Cristina Maria Novais Silva - início em 2 de Dezembro de 2004.
+[nome] - início em 2 de Dezembro de 2004.
 
-Dulce Marlene Silva Pereira - início em 2 de Dezembro de 2004.
+[nome] - início em 2 de Dezembro de 2004.
 
-Ivo Costa Gomes - início em 2 de Dezembro de 2004.
+[nome] - início em 2 de Dezembro de 2004.
 
-Luzia Conceição Oliveira Ferreira - início em 23 de Novembro de 2004.
+[nome] - início em 23 de Novembro de 2004.
 
-Patrícia Sousa Alves - início em 30 de Novembro de 2004.
+[nome] - início em 30 de Novembro de 2004.
 
-Rosinda Patrícia Silva Oliveira - início em 2 de Dezembro de 2004.
+[nome] - início em 2 de Dezembro de 2004.
 
 Centro de Saúde de Santo Tirso:
 
-Sandra Filipa Pinto Costa - início em 30 de Novembro de 2004.
+[nome] - início em 30 de Novembro de 2004.
 
 1 de Março de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

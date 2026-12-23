@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ Autorizada a prorrogação do regime de horário acrescido, no período de 1 de 
 
 Centro de Saúde de Tábua:
 
-Luísa Maria Branco Rodrigues Brito.
+[nome].
 
-Eduarda Maria Berenguel dos Santos Soares Albergaria.
+[nome].
 
-Maria de Lurdes Vale Martins Borges.
+[nome].
 
-Maria Odete Borges Gonçalves e Gonçalves.
+[nome].
 
-Angelina Maria Silva Simões.
+[nome].
 
-Ernesto Manuel Julião Gomes.
+[nome].
 
-Fernando Ernesto Rodrigues Branco de Brito.
+[nome].
 
-Mário Carlos Almeida Santos.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:894206771:por
 title: Deliberação n.º 1423/2024
 short_title: null
-summary: Nomeia, em regime de substituição, Pedro Ivo Cerqueira de Carvalho no cargo de chefe de divisão de Investimento do
-  Interior.
+summary: Nomeia, em regime de substituição, [nome] no cargo de chefe de divisão de Investimento do Interior.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ validation:
 
 # Deliberação n.º 1423/2024
 
-Em virtude da cessação da comissão de serviço, no cargo de direção intermédia de 2.º grau - Chefe de Divisão de Investimento do Interior, da licenciada Ana Maria Duarte Serejo, ao abrigo do disposto na alínea i) do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045) de 22 de dezembro, e alterada pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157) de 3 de setembro, e face à necessidade de dar continuidade às atribuições daquela unidade orgânica, é designado, nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o licenciado Pedro Ivo Cerqueira de Carvalho, técnico superior do mapa de pessoal da CCDRC, I. P., para exercer, em regime de substituição, o cargo de Chefe de Divisão de Investimento do Interior, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+Em virtude da cessação da comissão de serviço, no cargo de direção intermédia de 2.º grau - Chefe de Divisão de Investimento do Interior, da licenciada [nome], ao abrigo do disposto na alínea i) do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045) de 22 de dezembro, e alterada pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157) de 3 de setembro, e face à necessidade de dar continuidade às atribuições daquela unidade orgânica, é designado, nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o licenciado [nome], técnico superior do mapa de pessoal da CCDRC, I. P., para exercer, em regime de substituição, o cargo de Chefe de Divisão de Investimento do Interior, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 
 O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa à presente deliberação.
 
@@ -111,32 +112,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Pedro Ivo Cerqueira de Carvalho;
-
-Data de nascimento: 03 de setembro de 1980;
-
-Naturalidade: Coimbra.
-
-2 - Habilitações literárias:
-
-Curso de Estudos Avançados em Gestão Pública (CEAGP), pelo Instituto Nacional de Administração, I. P., concluído em 2015;
-
-Licenciatura em Engenharia do Ambiente, pela Universidade do Algarve, concluída em 2007.
-
-3 - Experiência profissional:
-
-De junho a outubro de 2024, Técnico Superior na Divisão de Fluxos Específicos e do Mercado de Resíduos do Departamento de Resíduos da Agência Portuguesa do Ambiente, I. P.;
-
-De setembro de 2021 a março de 2024, Chefe de Divisão de Investimento da Guarda da DRAP Centro;
-
-Em 2015 iniciou funções como Técnico Superior na Direção de Serviços de Investimento da Direção Regional de Agricultura e Pescas do Centro (DRAP Centro);
-
-De 2010 até 2011, Estágio Profissional - Engenheiro do Ambiente, no Departamento de Fluxos Específicos e do Mercado de Resíduos na Agência Portuguesa do Ambiente, I. P.
-
-4 - Formação profissional:
-
-Curso de Formação Pedagógica Inicial de Formadores; Curso de Técnico Superior (CAP V) de Segurança e Higiene no Trabalho; Formação em Liderança e Motivação de Equipas; Participação em diversas ações de formação profissional, colóquios e seminários no âmbito do desenvolvimento regional, nomeadamente dos programas PRODER e PDR2020; Participação em diversas ações de divulgação sobre o PDR2020; Participação em diversas ações de formação da responsabilidade do IFAP, I. P. relativas à análise de pedidos de pagamento no âmbito do PRODER e PDR2020.
+[…]
 
 318276106

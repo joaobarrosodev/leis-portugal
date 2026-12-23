@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1448215:por
 title: Deliberação n.º 1283/2007
 short_title: null
-summary: Delegação e subdelegações de competências no no Dr. Norberto Queiroz e Dr. Carlos Canhota
+summary: Delegação e subdelegações de competências no no Dr. [nome]. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por despacho do Primeiro-Ministro e do Ministro da Saúde de 26 de Fevereiro de 2007, foi alterada a composição do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, tendo sido nomeados dois novos vogais para os lugares entretanto declarados vagos.
 
-I - Nestes termos, no uso das faculdades conferidas pelo n.º 3 do artigo 6.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, pelo artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, pelos despachos do Secretário de Estado da Saúde n.os 15 177/2006 (2.ª série), de 26 de Junho, publicado no Diário da República, 2.ª série, n.º 135, de 14 de Julho de 2006, e 4449/2007 (2.ª série), de 11 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 50, de 12 de Março de 2006, pelos despachos da Secretária de Estado Adjunta e da Saúde n.os 16 464/2006 (2.ª série), de 21 de Julho, publicado no Diário da República, 2.ª série, n.º 156, de 14 de Agosto, e 6650/2007 (2.ª série), publicado no Diário da República, n.º 67, de 4 de Abril de 2007, e em conformidade com o disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho de administração deliberou delegar e subdelegar nos vogais licenciados António Norberto da Costa Carregal Queiroz e Carlos Manuel Nogueira da Canhota todas as competências previstas na deliberação n.º 1392/2006, de 13 de Setembro, publicada no Diário da República, 2.ª série, n.º 193, de 6 de Outubro de 2006.
+I - Nestes termos, no uso das faculdades conferidas pelo n.º 3 do artigo 6.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, pelo artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, pelos despachos do Secretário de Estado da Saúde n.os 15 177/2006 (2.ª série), de 26 de Junho, publicado no Diário da República, 2.ª série, n.º 135, de 14 de Julho de 2006, e 4449/2007 (2.ª série), de 11 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 50, de 12 de Março de 2006, pelos despachos da Secretária de Estado Adjunta e da Saúde n.os 16 464/2006 (2.ª série), de 21 de Julho, publicado no Diário da República, 2.ª série, n.º 156, de 14 de Agosto, e 6650/2007 (2.ª série), publicado no Diário da República, n.º 67, de 4 de Abril de 2007, e em conformidade com o disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho de administração deliberou delegar e subdelegar nos vogais licenciados [nome] todas as competências previstas na deliberação n.º 1392/2006, de 13 de Setembro, publicada no Diário da República, 2.ª série, n.º 193, de 6 de Outubro de 2006.
 
 II - A presente deliberação produz efeitos a 26 de Fevereiro de 2007, ficando por este meio ratificados todos os actos que, no âmbito dos poderes delegados e subdelegados, tenham sido praticados pelos referidos dirigentes.
 

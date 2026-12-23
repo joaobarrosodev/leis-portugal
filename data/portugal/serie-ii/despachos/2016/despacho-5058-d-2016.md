@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,7 +167,7 @@ Ao abrigo do disposto no artigo 1.º, nas alíneas a) e b) do artigo 2.º, no ar
 
 6 - A aplicação do disposto no presente despacho, é monitorizada pelas Administrações Regionais de Saúde em articulação com o INEM, I. P.
 
-7 - São revogados o n.º 6.7 do artigo 4.º do [Despacho n.º 10319/2014](https://diariodarepublica.pt/dr/detalhe/despacho/10319-2014-55606457), publicado no Diário da República n.º 153, 2.º série, de 11 de agosto, na referência a "e complementando o Serviço de Transporte Regional de Doentes Críticos do INEM", as alíneas e) e f) do n.º 1, esta última apenas na referência a "em complementaridade com o TrDC", e o n.º 6 do [Despacho n.º 10109/2014](https://diariodarepublica.pt/dr/detalhe/despacho/10109-2014-55119526), publicado no Diário da República n.º 150, 2.ª série, de 6 de agosto.
+7 - São revogados o n.º 6.7 do artigo 4.º do [Despacho n.º 10319/2014](https://diariodarepublica.pt/dr/detalhe/despacho/10319-2014-55606457), publicado no Diário da República n.º 153, 2.º série, de 11 de agosto, na referência a "e complementando o Serviço de Transporte Regional de Doentes Críticos [nome]", as alíneas e) e f) do n.º 1, esta última apenas na referência a "em complementaridade com o TrDC", e o n.º 6 do [Despacho n.º 10109/2014](https://diariodarepublica.pt/dr/detalhe/despacho/10109-2014-55119526), publicado no Diário da República n.º 150, 2.ª série, de 6 de agosto.
 
 8 - O presente despacho produz efeitos a partir do dia seguinte ao da sua publicação, com exceção do disposto no n.º 5, que só produz efeitos noventa dias após a data da sua publicação.
 

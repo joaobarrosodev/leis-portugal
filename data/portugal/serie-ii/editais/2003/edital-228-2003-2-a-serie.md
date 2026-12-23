@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,21 +166,21 @@ h) Três exemplares do curriculum vitae detalhado e quaisquer outros documentos 
 
 14 - Composição do júri:
 
-Presidente - Ermelindo Manuel Bernardo Peixoto, professor catedrático do Departamento de Ciências da Educação da Universidade dos Açores.
+Presidente - [nome], professor catedrático do Departamento de Ciências da Educação da Universidade dos Açores.
 
 Vogais efectivos:
 
-António José dos Santos Branco Vasco, professor associado da Faculdade de Psicologia e Ciências da Educação da Universidade de Lisboa.
+[nome], professor associado da Faculdade de Psicologia e Ciências da Educação da Universidade de Lisboa.
 
-Delfina da Conceição Cera Soares Tomé de Andrade, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
 Vogais suplentes:
 
-Helena Maria Águeda Marujo, professora auxiliar da Faculdade de Psicologia e Ciências da Educação da Universidade de Lisboa.
+[nome], professora auxiliar da Faculdade de Psicologia e Ciências da Educação da Universidade de Lisboa.
 
-Maria Leonor Machado Melo Raposo, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
-Maria Susana França e Sousa Pacheco, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1568/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu, de 27 de Julho de 2000:
 
-Maria José de Almeida de Ferrão Oliveira, enfermeira especialista em enfermagem, área de saúde materna e obstétrica, do quadro de pessoal da Sub-Região de Saúde de Viseu - nomeada, precedendo concurso público, enfermeira especialista em enfermagem, área de sáude materna e obstétrica, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com início de funções a 1 de Agosto de 2000, com exoneração das anteriores funções nesta data. (Isenta de visto do Tribunal de Contas.)
+[nome], enfermeira especialista em enfermagem, área de saúde materna e obstétrica, do quadro de pessoal da Sub-Região de Saúde de Viseu - nomeada, precedendo concurso público, enfermeira especialista em enfermagem, área de sáude materna e obstétrica, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com início de funções a 1 de Agosto de 2000, com exoneração das anteriores funções nesta data. (Isenta de visto do Tribunal de Contas.)
 
-Maria Teresa de Sousa Ferreira Gomes, enfermeira especialista em enfermagem, área de saúde materna e obstétrica, do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada, precedendo concurso público, enfermeira especialista em enfermagem, área de sáude materna e obstétrica, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com início de funções a 1 de Agosto de 2000, com exoneração das anteriores funções nesta data. (Isenta de visto do Tribunal de Contas.)
+[nome], enfermeira especialista em enfermagem, área de saúde materna e obstétrica, do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada, precedendo concurso público, enfermeira especialista em enfermagem, área de sáude materna e obstétrica, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com início de funções a 1 de Agosto de 2000, com exoneração das anteriores funções nesta data. (Isenta de visto do Tribunal de Contas.)
 
 17 de Agosto de 2000. - O Presidente do Conselho de Administração, Jorge Manuel Oliveira Santos.

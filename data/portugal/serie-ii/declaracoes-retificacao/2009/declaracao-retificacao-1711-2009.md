@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1711/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 196, de 14 de Maio de 2009, o despacho (extracto) n.º 11691/2009, rectifica-se que onde se lê «Por despacho de 27 de Março de 2009 do Director da Faculdade de Ciências da Universidade do Porto, proferido por delegação de competências, publicada no D.R. 2.ª série n.º 12, de 17 de Janeiro de 2007, foi a Doutora Ana Rita Jordão Bentes Cabrita, nomeada definitivamente como Professora Auxiliar desta Faculdade, com efeitos a partir de 16 de Setembro de 2009 (Não carece de visto de Tribunal de Contas. Não são devidos emolumentos).» deve ler-se «Por despacho de 27 de Março de 2009 do Director da Faculdade de Ciências da Universidade do Porto, proferido por delegação de competências, publicada no D.R. 2.ª série n.º 12, de 17 de Janeiro de 2007, foi a Doutora Ana Rita Jordão Bentes Cabrita, nomeada definitivamente como Professora Auxiliar desta Faculdade, com efeitos a partir de 16 de Setembro de 2009, e, consequentemente, foi autorizado o contrato de trabalho em regime de funções públicas, por tempo indeterminado, para a carreira docente, na mesma categoria, posicionada no 1.º escalão, índice 195, da respectiva escala salarial, com efeitos a partir da mesma data (Não carece de visto de Tribunal de Contas. Não são devidos emolumentos).».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 196, de 14 de Maio de 2009, o despacho (extracto) n.º 11691/2009, rectifica-se que onde se lê «Por despacho de 27 de Março de 2009 do Director da Faculdade de Ciências da Universidade do Porto, proferido por delegação de competências, publicada no D.R. 2.ª série n.º 12, de 17 de Janeiro de 2007, foi a Doutora [nome], nomeada definitivamente como Professora Auxiliar desta Faculdade, com efeitos a partir de 16 de Setembro de 2009 (Não carece de visto de Tribunal de Contas. Não são devidos emolumentos).» deve ler-se «Por despacho de 27 de Março de 2009 do Director da Faculdade de Ciências da Universidade do Porto, proferido por delegação de competências, publicada no D.R. 2.ª série n.º 12, de 17 de Janeiro de 2007, foi a Doutora [nome], nomeada definitivamente como Professora Auxiliar desta Faculdade, com efeitos a partir de 16 de Setembro de 2009, e, consequentemente, foi autorizado o contrato de trabalho em regime de funções públicas, por tempo indeterminado, para a carreira docente, na mesma categoria, posicionada no 1.º escalão, índice 195, da respectiva escala salarial, com efeitos a partir da mesma data (Não carece de visto de Tribunal de Contas. Não são devidos emolumentos).».
 
 10 de Julho de 2009. - A Chefe de Divisão, Prazeres Freitas.
 

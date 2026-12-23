@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,20 +96,20 @@ Portaria n.º 940/2006 (2.ª série). - Manda o chefe do Estado-Maior da Força 
 
 RHL-OFI:
 
-ASPOFG RHL-OFI 134032 J, Petra Alexandre Miguel Marques - CPSIFA.
+[nome] [número] J, [nome] - CPSIFA.
 
-ASPOFG RHL-OFI 134034 E, Ana Patrícia Correia Gomes - CPSIFA.
+[nome] [número] E, [nome] - CPSIFA.
 
-ASPOFG RHL-OFI 134033 G, Daniela Patrícia Monteiro Freixo - CFMTFA.
+[nome] [número] G, [nome] - CFMTFA.
 
-ASPOFG RHL-OFI 133988 F, Pedro Miguel Carvalho Pimentel - AHFA.
+[nome] [número] F, [nome] - AHFA.
 
-ASPOFG RHL-OFI 133991 F, Jorge Manuel Melenas da Palma - DI.
+[nome] [número] F, [nome] - DI.
 
-ASPOFG RHL-OFI 133990 H, Jorge Alexandre Pereira Lopes - DI.
+[nome] [número] H, [nome] - DI.
 
-ASPOFG RHL-OFI 133439 F, Rui Pedro Portugal Mestre - CRM.
+[nome] [número] F, [nome] - CRM.
 
 Contam a antiguidade e os efeitos administrativos desde 17 de Dezembro de 2005.
 
-19 de Abril de 2006. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+19 de Abril de 2006. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

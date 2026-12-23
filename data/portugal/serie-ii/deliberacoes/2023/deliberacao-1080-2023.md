@@ -4,7 +4,7 @@ id: pt:dre:223317433:por
 title: Deliberação n.º 1080/2023
 short_title: null
 summary: Assunção de encargos plurianuais para a fornecimento de água aos edifícios do Campus do ISCTE - Instituto Universitário
-  de Lisboa e da Residência Universitária Professor José Pinto Peixoto
+  de Lisboa e da Residência Universitária Professor [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

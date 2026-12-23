@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,16 +170,16 @@ Rua do Professor Álvaro Rodrigues (Hospital de Magalhães Lemos), 4149 Porto.
 
 10 - O júri do concurso tem a seguinte composição:
 
-Presidente - Maria Carolina Silva Tavares Costa e Silva, professora associada do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
+Presidente - [nome], professora associada do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
 
 Vogais efectivos:
 
-Maria Cristina Damas Argel de Melo, professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
 
-João António Neves Gil, professor-adjunto da Escola Superior de Alcoitão.
+[nome], professor-adjunto da Escola Superior de Alcoitão.
 
 Vogal suplente:
 
-Maria Teresa Pena Escudeiro de Oliveira Bastos, professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
 
 22 de Outubro de 2001. - A Directora, Maria Carolina S. T. Costa e Silva.

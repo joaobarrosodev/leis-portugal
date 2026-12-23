@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ b) ...
 
 2 - ...
 
-a) Solicitar previamente ao Banco de Portugal a disponibilização do correspondente ficheiro, através de mensagem de correio eletrónico dirigida para o endereço das.aia.npb@bportugal.pt;
+a) Solicitar previamente ao Banco de Portugal a disponibilização do correspondente ficheiro, através de mensagem de correio eletrónico dirigida para o endereço [número];
 
 b) ...
 
@@ -188,13 +190,13 @@ vi) Funções cometidas.
 
 b) As alterações que se verifiquem relativamente aos elementos informativos previstos no n.º 11.2 do RPB que integra o Anexo deste Aviso.
 
-2 - A comunicação das alterações previstas no número anterior deve ser efetuada por envio de mensagem de correio eletrónico, para o endereço das.aia.npb@bportugal.pt.
+2 - A comunicação das alterações previstas no número anterior deve ser efetuada por envio de mensagem de correio eletrónico, para o endereço [número].
 
 Artigo 6.º
 
 [...]
 
-Quaisquer pedidos de informação ou esclarecimento relacionados com a aplicação deste Aviso devem ser dirigidos ao Departamento de Averiguação e Ação Sancionatória do Banco de Portugal, Núcleo de Prevenção do Branqueamento, através do endereço de correio eletrónico das.aia.npb@bportugal.pt.»
+Quaisquer pedidos de informação ou esclarecimento relacionados com a aplicação deste Aviso devem ser dirigidos ao Departamento de Averiguação e Ação Sancionatória do Banco de Portugal, Núcleo de Prevenção do Branqueamento, através do endereço de correio eletrónico [número].»
 
 ###### Artigo 2.º — Alterações ao Anexo ao [Aviso do Banco de Portugal n.º 9/2012](https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/9-2012-832913)
 
@@ -674,13 +676,13 @@ d) Cargo/função da pessoa, estrutura interna ou entidade designada.
 
 12.1 - Com referência (i) ao período compreendido entre 1 de janeiro e 31 de maio do período de referência anterior ao do presente RPB, (ii) ao período compreendido entre 1 de janeiro do período de referência anterior ao do presente RPB e 31 de dezembro do período de referência do presente RPB e (iii) ao período compreendido entre 1 de janeiro e 31 de maio do período de referência do presente RPB, informação sobre:
 
-a) Contravalor em euros das operações de compra - efetuadas com clientes - de Dólares Canadianos, de Dólares dos Estados Unidos, de Francos Suíços, de Libras Esterlinas, de Reais do Brasil e, em termos agregados, de outras divisas;
+a) Contravalor em euros das operações de compra - efetuadas com clientes - de [nome], de Dólares dos Estados Unidos, de Francos Suíços, de [nome], de Reais do Brasil e, em termos agregados, de outras divisas;
 
-b) Contravalor em euros das operações de venda - efetuadas com clientes - de Dólares Canadianos, de Dólares dos Estados Unidos, de Francos Suíços, de Libras Esterlinas, de Reais do Brasil e, em termos agregados, de outras divisas;
+b) Contravalor em euros das operações de venda - efetuadas com clientes - de [nome], de Dólares dos Estados Unidos, de Francos Suíços, de [nome], de Reais do Brasil e, em termos agregados, de outras divisas;
 
-c) Contravalor em euros das operações de compra - efetuadas com o sistema financeiro - de Dólares Canadianos, de Dólares dos Estados Unidos, de Francos Suíços, de Libras Esterlinas, de Reais do Brasil e, em termos agregados, de outras divisas;
+c) Contravalor em euros das operações de compra - efetuadas com o sistema financeiro - de [nome], de Dólares dos Estados Unidos, de Francos Suíços, de [nome], de Reais do Brasil e, em termos agregados, de outras divisas;
 
-d) Contravalor em euros das operações de venda - efetuadas com o sistema financeiro - de Dólares Canadianos, de Dólares dos Estados Unidos, de Francos Suíços, de Libras Esterlinas, de Reais do Brasil e, em termos agregados, de outras divisas.
+d) Contravalor em euros das operações de venda - efetuadas com o sistema financeiro - de [nome], de Dólares dos Estados Unidos, de Francos Suíços, de [nome], de Reais do Brasil e, em termos agregados, de outras divisas.
 
 13 - Informação específica sobre operações de envio de fundos realizadas por instituições de pagamento, por agências de câmbio que atuem na qualidade de agentes de instituições de pagamento nacionais ou estrangeiras e por outras entidades que prestem serviços financeiros:
 

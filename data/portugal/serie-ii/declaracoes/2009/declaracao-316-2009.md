@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 316/2009
 
-Ao abrigo do despacho do Senhor Director Regional Adjunto de 17/06/2009, declaro que tomou posse no cargo de Directora da Escola Secundária de Sebastião da Gama, a docente Maria da Conceição Basílio de Lima Crispim Pereira Rosado, em reunião do Conselho Geral Transitório, no dia 14 de Julho de 2009, conforme o previsto no n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
+Ao abrigo do despacho do Senhor Director Regional Adjunto de 17/06/2009, declaro que tomou posse no cargo de Directora da Escola Secundária de Sebastião da Gama, a docente [nome], em reunião do Conselho Geral Transitório, no dia 14 de Julho de 2009, conforme o previsto no n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
 
 20 de Julho de 2009. - A Presidente do Conselho Geral Transitório, Maria Zaida de Jesus Camalhão.
 

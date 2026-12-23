@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14269-1927-676396
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14269-1927-676396
+  content_url: https://files.diariodarepublica.pt/1s/1927/09/20200/18441845.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:16:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6646961162dcf19cdbbd480119224be03fc6003bce5e03e7a25095f0f917af9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:16:06Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14269
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/20200/18441845.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/20200/18441845.pdf)
+
+Tendo a comissão administrativa da Câmara Manieipal do concelho da Barquinha representado no sentido de ser dada nova denominação à freguesia de Paio de Pele, que presentemente é mais conhecida por freguesia - da Praia do Ribatejo;
+
+Considerando que Paio de Pele é um pequeno local que fica numa extremidade da freguesia, sem valor algum apreciativo;
+
+Considerando que a freguesia de Paio de Pele, que é constituída por vários lugarejos, tem a sua sede na Praia, povoação esta de uma excepcional importância pelo seu movimento industrial e comorcial, com caminho de ferro e boas vias de comunicação;
+
+Considerando ainda que a Administração" Geral dos Correios e Telégrafos vem atribuindo àquela freguesia a designação de Praia-Golegã, tendo já antes adoptado a de Praia de Santaróm, isto no sentido de evitar confusões na.distribuíição da correspondência;
+
+Considerando, por último, que a Companhia dos Caminhos de Ferro Portugueses, no intuito também de evitar confuaõdes, já lez a substituição na sua escrita e por meio de letreiros nos seus edifícios pela sua actual denominação — freguesia da Praia do Ribatejo, como vulgarmeute é conhecida ;
+
+Atendendo à informação favorável prestada pelo governador civil do distrito de Santarém;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º A freguosia de Paio de Pele, do concelho da Barquinha, passa de ora avante a denominar-se freguesia de Praia do Ribatejo.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente conto nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 9 de Setembro de 1927. — ANTÓNIO Óscar DE Fragoso Caumona — .Jusé Vicente de Freitas — Ma... nuel Podrigues Júnior — Jodo José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo 43 DK SETEMBRO DE 1997
+
+Portela — António Maria de Bettencourt Rodrigues-— drtur Ivens Ferraz — João Belo — Josi Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

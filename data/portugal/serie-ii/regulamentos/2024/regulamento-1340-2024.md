@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -226,7 +228,7 @@ Quadro n.º 3
 | T | TP | PL | TC | S | E | OT | O | Horas totais<br>de contacto |  |  |  |  |  |  |  |  |
 | Opções Condicionadas 1 | Tempos e Identidades | EL | 1.º | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | (a) |
 | Pensamento Tecnológico | EC | 1.º | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | (a) |  |
-| Mitos e Modelos Heroicos | EL | 1.º | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | (a) |  |
+| [nome] | EL | 1.º | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | (a) |  |
 | Opções Condicionadas 2 | Culturas da Imagem | EC | 1.º | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | (b) |
 | Paisagens e Fronteiras | EL | 1.º | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | (b) |  |
 | Modalidades da Ficção | EL | 1.º | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | (b) |  |

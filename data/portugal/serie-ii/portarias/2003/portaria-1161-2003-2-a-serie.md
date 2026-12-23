@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1161/2003 (2.ª série)
 
-Portaria n.º 1161/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao (9802796) primeiro-marinheiro FZ António Rui Brito Rodrigues da Silva, constante da relação junta a esta portaria, da qual faz parte integrante.
+Portaria n.º 1161/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao ([número]) primeiro-marinheiro FZ [nome], constante da relação junta a esta portaria, da qual faz parte integrante.
 
 21 de Agosto de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Medalha de cobre de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-Primeiro-marinheiro FZ, 9802796, António Rui Brito Rodrigues da Silva. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na Praia Nova, na Costa da Caparica, em 13 de Junho de 2003, onde enfrentando um mau estado de mar, com arrojo e determinação e com risco da própria vida, se lançou à água para socorrer um praticante de windsurf que tinha perdido o controlo da vela e não conseguia regressar a terra pelos próprios meios, nadando até ao local em que se encontrava esse praticante de surf, tendo-o resgatado com vida, constituindo esta acção um importante serviço na salvação de náufragos.
+Primeiro-marinheiro FZ, [número], [nome]. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na Praia Nova, na Costa da Caparica, em 13 de Junho de 2003, onde enfrentando um mau estado de mar, com arrojo e determinação e com risco da própria vida, se lançou à água para socorrer um praticante de windsurf que tinha perdido o controlo da vela e não conseguia regressar a terra pelos próprios meios, nadando até ao local em que se encontrava esse praticante de surf, tendo-o resgatado com vida, constituindo esta acção um importante serviço na salvação de náufragos.

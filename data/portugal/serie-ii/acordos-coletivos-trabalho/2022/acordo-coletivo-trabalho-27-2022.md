@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +99,9 @@ Considerando que a Junta de Freguesia de Pampilhosa da Serra, empenhada na maior
 
 E considerando ainda a necessidade de gerir de forma mais eficiente as horas de trabalho a cumprir pelos trabalhadores em estrito respeito dos planos de contingência financeira que não pode deixar de ser assegurado;
 
-É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público, também designado de ACEP, entre a Junta de Freguesia de Pampilhosa da Serra, representada pelo Presidente da Junta de Freguesia de Pampilhosa da Serra, Nuno Miguel Marques Nunes de Almeida, e o SINTAP - Sindicato dos Trabalhadores da
+É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público, também designado de ACEP, entre a Junta de Freguesia de Pampilhosa da Serra, representada pelo Presidente da Junta de Freguesia de Pampilhosa da Serra, [nome], e o SINTAP - Sindicato dos Trabalhadores da
 
-Administração Pública e de Entidades com Fins Públicos representado pelo Secretário Nacional, José Ribeiro Jacinto Santos e pelo Secretário Nacional, Gonçalo Miguel Cruz Mendes, na qualidade de mandatários.
+Administração Pública e de Entidades com Fins Públicos representado pelo Secretário Nacional, [nome] e pelo Secretário Nacional, [nome], na qualidade de mandatários.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -677,15 +679,15 @@ Pampilhosa da Serra, 14 de março de 2022.
 
 Pelo Empregador Público:
 
-Nuno Miguel Marques Nunes de Almeida, Presidente da Junta de Freguesia de Pampilhosa da Serra.
+[nome], Presidente da Junta de Freguesia de Pampilhosa da Serra.
 
 Pela Associação Sindical:
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com fins Públicos, na qualidade de mandatários:
 
-José Ribeiro Jacinto dos Santos.
+[nome].
 
-Gonçalo Miguel Cruz Mendes.
+[nome].
 
 Depositado em 26 de abril de 2022, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 14/2022, a fls. 35 do Livro n.º 3.
 

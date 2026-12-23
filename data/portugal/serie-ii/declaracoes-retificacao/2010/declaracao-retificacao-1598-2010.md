@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,10 +91,10 @@ Processo de insolvência n.º 3553/10.1TBBRG
 
 No Tribunal Judicial de Braga, 4.º Juízo Cível, no dia 28 de Junho de 2010, pelas 16 horas 56 minutos, foi proferida sentença de declaração de insolvência do devedor:
 
-Decisão Maria José Araújo Rodrigues, titular do número de identificação fiscal 162222874, com residência na Rua de António Cruz, 38, 3.º, esquerdo, Braga.
+[nome], titular do número de identificação fiscal [número], com residência na [morada].
 
 Por ter sido publicado por inexactidão o prazo para reclamar créditos no anúncio n.º 6968//2010, publicado no Diário da República, 2.ª série, n.º 140, de 21 de Julho de 2010, rectifica-se que onde se lê «O prazo para reclamação de créditos foi fixado em 3 dias» deve ler-se «O prazo para reclamação de créditos foi fixado em 30 dias».
 
-22 de Julho de 2010. - O Juiz de Direito, Pedro Miguel Silva Rodrigues. - O Oficial de Justiça, Liliana M. A. S. S. Fernandes.
+22 de Julho de 2010. - O Juiz de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 303520384

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 909/2000 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Torres Novas de 20 de Janeiro de 2000:
 
-Estêvão da Costa - nomeado, definitivamente, assistente hospitalar de ginecologia/obstetrícia do quadro do Hospital Distrital de Torres Novas, nos termos do [Decreto-Lei n.º 195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho. O lugar é a extinguir quando vagar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, definitivamente, assistente hospitalar de ginecologia/obstetrícia do quadro do Hospital Distrital de Torres Novas, nos termos do [Decreto-Lei n.º 195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho. O lugar é a extinguir quando vagar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Maio de 2000. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

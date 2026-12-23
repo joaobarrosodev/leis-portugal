@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 394/2024/2
 
-Por ter saído com inexatidão o [Aviso n.º 7298/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/7298-2024-859244842), publicado no Diário da República, 2.ª série, n.º 68, de 5 de abril de 2024, retifica-se que, a p. 1, onde se lê "Ruben Jesus Camilo, operador parlamentar de sistemas especialista" deve ler-se "Ruben Jesus Camilo, operador parlamentar de sistemas chefe".
+Por ter saído com inexatidão o [Aviso n.º 7298/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/7298-2024-859244842), publicado no Diário da República, 2.ª série, n.º 68, de 5 de abril de 2024, retifica-se que, a p. 1, onde se lê "[nome], operador parlamentar de sistemas especialista" deve ler-se "[nome], operador parlamentar de sistemas chefe".
 
 2024-05-31. - O Diretor Central, Vasco Sérgio Costa.
 

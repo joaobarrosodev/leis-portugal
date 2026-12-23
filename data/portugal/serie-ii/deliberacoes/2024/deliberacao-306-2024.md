@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:854546346:por
 title: Deliberação n.º 306/2024
 short_title: null
-summary: Designa, em regime de substituição, Maurício Loureiro Alexandre no cargo de diretor do Departamento de Contratualização
-  da Direção Executiva do Serviço Nacional de Saúde, I. P.
+summary: Designa, em regime de substituição, [nome] no cargo de diretor do Departamento de Contratualização da Direção Executiva
+  do Serviço Nacional de Saúde, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Com a vacatura do cargo de Diretor do Departamento de Contratualização, torna-
 
 Assim, o Conselho de Gestão da DE-SNS, na sua reunião de 18 de janeiro de 2024, deliberou:
 
-1 - Designar, em regime de substituição, o licenciado Maurício Loureiro Alexandre, no cargo de Diretor do Departamento de Contratualização da Direção Executiva do Serviço Nacional de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Designar, em regime de substituição, o licenciado [nome], no cargo de Diretor do Departamento de Contratualização da Direção Executiva do Serviço Nacional de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente designação produz efeitos a partir de 1 de março de 2024.
 
@@ -115,50 +117,6 @@ Assim, o Conselho de Gestão da DE-SNS, na sua reunião de 18 de janeiro de 2024
 
 ## ANEXO — Nota Curricular
 
-I - Dados pessoais:
-
-Nome: Maurício Loureiro Alexandre;
-
-Data de nascimento: 13 de outubro de 1975
-
-II - Habilitações literárias:
-
-Licenciatura em Economia pela Faculdade de Economia da Universidade de Coimbra.
-
-PADIS - Programa de Alta Direção de Instituições de Saúde - AESE Business School.
-
-DEGP - Diploma de Especialização em Gestão Pública - INA, I. P.
-
-CADAP - Curso de Alta Direção em Administração Pública - INA, I. P.
-
-CEAGP - Curso de Estudos Avançados em Gestão Pública - INA, I. P.
-
-III - Situação profissional:
-
-Diretor do Departamento de Planeamento e Contratualização da Administração Regional de Saúde do Centro, I. P.
-
-IV - Experiência profissional relevante:
-
-Desde 2012, Diretor do Departamento de Planeamento e Contratualização da Administração Regional de Saúde do Centro, I. P.
-
-De 2010 a 2012, Diretor do Departamento de Contratualização da Administração Regional de Saúde do Centro, I. P.
-
-De 2002 a 2010, Técnico Superior da Administração Regional de Saúde do Centro, I. P., nas áreas financeira e de gestão de projetos de investimento.
-
-De 2000 a 2001, Gestor de Conta no Banco BPI.
-
-Desde 2020, docente do Módulo “Contratualização” no Mestrado em Enfermagem (Especialização em Gestão) e Pós-Graduação em Gestão de Unidades de Saúde - Escola Superior de Enfermagem de Coimbra.
-
-De 2017 a 2021, docente responsável do Módulo “Sistemas de Saúde, Financiamento e Contratualização” na Pós-Graduação em Gestão da Saúde - ISLA Leiria.
-
-Desde 2012, Membro do Conselho Coordenador de Avaliação (CCA) da ARSC, I. P.
-
-De 2014 a 2018, Membro da Comissão Paritária da Administração Regional de Saúde do Centro, I. P.
-
-De 2012 a 2013, Coordenador da Unidade Regional de Inscritos em Cirurgia e Unidade Regional da Consulta a Tempo e Horas.
-
-Orientador de estágios curriculares de mestrado das Faculdades de Direito e Economia da Universidade de Coimbra.
-
-Orador/formador em ações na área da contratualização de serviços de saúde, quer em instituições de ensino superior, quer em instituições de saúde.
+[…]
 
 317370307

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 José Manuel Almeida de Medeiros, vereador da Câmara Municipal de Ponta Delgada, com competências delegadas pela presidente da Câmara, torna público que a Assembleia Municipal de Ponta Delgada, por deliberação tomada em sessão ordinária realizada em 7 de Setembro de 2006, a pedido da Câmara Municipal de Ponta Delgada, declarou a utilidade pública para efeitos de expropriação da parcela de terreno abaixo identificada:
 
-Prédio rústico com a área de 342,25 m2, sito na freguesia de São Roque, concelho de Ponta Delgada, inscrito na matriz predial rústica sob o artigo 45, secção B, da respectiva freguesia, pertencente a Lacticínios do Loreto, S. A., com sede na Rua da Pranchinha, 72, Ponta Delgada.
+Prédio rústico com a área de 342,25 m2, sito na freguesia de São Roque, concelho de Ponta Delgada, inscrito na matriz predial rústica sob o artigo [número], secção B, da respectiva freguesia, pertencente a Lacticínios do Loreto, S. A., com sede na Rua da Pranchinha, 72, Ponta Delgada.
 
-A expropriação tem por fim o alargamento da via do Entroncamento da Canada do Bonfim com o caminho velho do Pico da Pedra.
+A expropriação tem por fim o alargamento da via do Entroncamento da [nome] com o caminho velho do Pico da Pedra.
 
 Aquela deliberação foi tomada ao abrigo do n.º 2 do artigo 14.º da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, considerando que o projecto em apreço está previsto no Plano de Urbanização de Ponta Delgada e Áreas Envolventes em vigor.
 

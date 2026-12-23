@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1600/2002
 
-Deliberação n.º 1600/2002. - A firma LABESFAL - Laboratórios Almiro, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Frutose 30%, solução injectável, 3000 mg/10 ml, concedida em 23 de Outubro de 1990, consubstanciada na autorização com os registos n.os 9764878, 9764902 e 9764936.
+Deliberação n.º 1600/2002. - A firma LABESFAL - [nome], S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Frutose 30%, solução injectável, 3000 mg/10 ml, concedida em 23 de Outubro de 1990, consubstanciada na autorização com os registos n.os 9764878, 9764902 e 9764936.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Frutose 30%, solução injectável, 3000 mg/10 ml, nas apresentações de ampola de 6 unidades, ampola de 12 unidades e ampola de 100 unidades.
 
-Assim, a pedido da sociedade LABESFAL - Laboratórios Almiro, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Frutose 30%, solução injectável, 3000 mg/10 ml, consubstanciada nos registos n.os 9764878, 9764902 e 9764936, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade LABESFAL - [nome], S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Frutose 30%, solução injectável, 3000 mg/10 ml, consubstanciada nos registos n.os 9764878, 9764902 e 9764936, e anular os respectivos registos no INFARMED.
 
 8 de Outubro de 2002. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - A. Marques da Costa, vice-presidente - Manuel M. Neves Dias, vogal - Alexandra Bordalo, vogal.

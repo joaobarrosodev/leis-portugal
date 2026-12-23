@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Para conhecimento do interessado torna-se pública, após homologação do Conse
 
 Lista de ordenação final:
 
-1.º Rosa Maria Grilo Arantes, classificação de 13,29 (treze vírgula vinte e nove valores);
+1.º [nome], classificação de 13,29 (treze vírgula vinte e nove valores);
 
-2.º Joaquim Jorge Ribeiro Correia, classificação de 12,62 (doze vírgula sessenta e dois valores).
+2.º [nome], classificação de 12,62 (doze vírgula sessenta e dois valores).
 
 Do despacho de homologação cabe recurso administrativo, nos termos da legislação em vigor.
 

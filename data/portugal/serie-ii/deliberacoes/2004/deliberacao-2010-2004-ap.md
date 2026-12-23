@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2010/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 29 de Julho de 2004:
 
-Elisa Teresa Matos, Maria Alberta Fernandes Pacheco Aguiar e Teresa de Assunção Correia Trigo Dias, enfermeiras supervisoras - nomeadas adjuntas da enfermeira-directora, com efeitos a 29 de Julho de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], enfermeiras supervisoras - nomeadas adjuntas da enfermeira-directora, com efeitos a 29 de Julho de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Setembro de 2004. - O Chefe de Repartição, por competência subdelegada, Domingos Moreira Lopes.

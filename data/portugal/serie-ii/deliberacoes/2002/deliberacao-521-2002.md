@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 521/2002
 
-Deliberação n.º 521/2002. - Deliberação sobre a transmissão de alvará para o exercício de radiodifusão sonora de RBL - Rádio Beira Litoral, CRL, para RADIBELI - Produções Radiofónicas, Lda.. - 1 - Em 1 de Outubro de 2001, deu entrada na Alta Autoridade para a Comunicação Social (AACS), um pedido de transmissão do alvará para o exercício de radiodifusão sonora, de que é titular RBL - Rádio Beira Litoral, CRL, na frequência de 101,7 MHz do concelho de Montemor-o-Velho, a favor de RADIBELI - Produções Radiofónicas, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
+Deliberação n.º 521/2002. - Deliberação sobre a transmissão de alvará para o exercício de radiodifusão sonora de RBL - Rádio Beira Litoral, CRL, para RADIBELI - Produções [nome], Lda.. - 1 - Em 1 de Outubro de 2001, deu entrada na Alta Autoridade para a Comunicação Social (AACS), um pedido de transmissão do alvará para o exercício de radiodifusão sonora, de que é titular RBL - Rádio Beira Litoral, CRL, na frequência de 101,7 MHz do concelho de Montemor-o-Velho, a favor de RADIBELI - Produções [nome], Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
 
 2 - A AACS, para cumprimento desta sua atribuição, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes documentos:
 
@@ -108,7 +110,7 @@ c) Cópia do alvará para o exercício de radiodifusão sonora, no concelho de M
 
 d) Cópia da licença radioeléctrica para serviço de radiodifusão sonora, passada pelo Instituto de Comunicações de Portugal, para emitir em FM, na frequência de 101,7 MHz;
 
-2.2 - Da entidade adquirente, RADIBELI - Produções Radiofónicas, Lda.:
+2.2 - Da entidade adquirente, RADIBELI - Produções [nome], Lda.:
 
 a) Cópia dos respectivos estatutos;
 
@@ -124,22 +126,22 @@ f) Estatuto editorial.
 
 3 - Da análise dos referidos elementos, conclui-se que:
 
-3.1 - A RBL - Rádio Beira Litoral, CRL, deseja transmitir o seu alvará que detém há mais de três anos, para a RADIBELI Produções Radiofónicas, Lda., pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio;
+3.1 - A RBL - Rádio Beira Litoral, CRL, deseja transmitir o seu alvará que detém há mais de três anos, para a [nome], Lda., pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio;
 
-3.2 - A RADIBELI - Produções Radiofónicas, Lda., é uma pessoa colectiva, satisfazendo assim o exigido pelo disposto no n.º 1 do artigo 2.º do decreto-lei acima referido.
+3.2 - A RADIBELI - Produções [nome], Lda., é uma pessoa colectiva, satisfazendo assim o exigido pelo disposto no n.º 1 do artigo 2.º do decreto-lei acima referido.
 
-3.3 - A RADIBELI - Produções Radiofónicas, Lda., e os seus associados não detêm participação em mais de cinco operadores de radiodifusão, respeitando assim o referido no n.º 1 do artigo 3.º do citado decreto-lei.
+3.3 - A RADIBELI - Produções [nome], Lda., e os seus associados não detêm participação em mais de cinco operadores de radiodifusão, respeitando assim o referido no n.º 1 do artigo 3.º do citado decreto-lei.
 
-3.4 - A RADIBELI - Produções Radiofónicas, Lda., propõe-se emitir vinte e quatro horas diárias e de acordo com as linhas gerais de programação divulgadas, esta inclui designadamente, informação local e regional; com espaços formativos, educativos, culturais e recreativos nos termos previstos nos n.os 1 e 2 do artigo 12.º-B da [Lei n.º 2/97](https://diariodarepublica.pt/dr/detalhe/lei/2-1997-582407), de 18 de Janeiro.
+3.4 - A RADIBELI - Produções [nome], Lda., propõe-se emitir vinte e quatro horas diárias e de acordo com as linhas gerais de programação divulgadas, esta inclui designadamente, informação local e regional; com espaços formativos, educativos, culturais e recreativos nos termos previstos nos n.os 1 e 2 do artigo 12.º-B da [Lei n.º 2/97](https://diariodarepublica.pt/dr/detalhe/lei/2-1997-582407), de 18 de Janeiro.
 
 3.5 - A grelha de programas que se propõem emitir, as linhas gerais de programação e o respectivo horário são ajustados a este tipo de operador.
 
-3.6 - De acordo com o seu estatuto editorial, a RADIBELI - Produções Radiofónicas, Lda., assume-se uma emissora ideologicamente independente e autónoma de qualquer poder instituído, pautando o exercício da sua actividade pelo garante do rigor isenção, objectividade e pluralismo na informação que emite, regendo-se por parâmetros de deontologia e ética, cumprindo assim com o estabelecido no n.º 4 do artigo 8.º da [Lei n.º 2/97](https://diariodarepublica.pt/dr/detalhe/lei/2-1997-582407), de 18 de Janeiro.
+3.6 - De acordo com o seu estatuto editorial, a RADIBELI - Produções [nome], Lda., assume-se uma emissora ideologicamente independente e autónoma de qualquer poder instituído, pautando o exercício da sua actividade pelo garante do rigor isenção, objectividade e pluralismo na informação que emite, regendo-se por parâmetros de deontologia e ética, cumprindo assim com o estabelecido no n.º 4 do artigo 8.º da [Lei n.º 2/97](https://diariodarepublica.pt/dr/detalhe/lei/2-1997-582407), de 18 de Janeiro.
 
 3.7 - Analisado o estudo de viabilidade económico-financeiro apresentado, verifica-se que estão satisfeitas as condições do parecer favorável desta Alta Autoridade.
 
-4 - Nestes termos, a Alta Autoridade para a Comunicação Social, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora da RBL - Rádio Beira Litoral, CRL, a favor de RADIBELI - Produções Radiofónicas, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará, do concelho de Montemor-o-Velho, que emite em FM, na frequência de 101,7 MHz.
+4 - Nestes termos, a Alta Autoridade para a Comunicação Social, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora da RBL - Rádio Beira Litoral, CRL, a favor de RADIBELI - Produções [nome], Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará, do concelho de Montemor-o-Velho, que emite em FM, na frequência de 101,7 MHz.
 
-Esta deliberação foi aprovada por maioria, com votos de Fátima Resende (relatora), juiz-conselheiro Armando Torres Paulo (presidente), José Garibaldi, Sebastião Lima Rego, Maria de Lurdes Monteiro, Jorge Pegado Liz e José Manuel Mendes e a abstenção de Carlos Veiga Pereira.
+Esta deliberação foi aprovada por maioria, com votos de [nome] (relatora), juiz-conselheiro [nome] (presidente), [nome], [nome], [nome], [nome] e a abstenção de [nome].
 
 6 de Março de 2002. - O Presidente, Armando Torres Paulo, juiz-conselheiro.

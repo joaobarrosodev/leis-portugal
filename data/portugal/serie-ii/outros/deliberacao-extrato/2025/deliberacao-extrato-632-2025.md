@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação (extrato) n.º 632/2025
 
-Procede-se à publicação do extrato da Deliberação do Conselho Diretivo, de 16 de abril de 2025, ao abrigo do n.º 1 do artigo 5.º do Anexo à Portaria n.º 99/2015, de 1 de abril, que aprovou a prorrogação, com efeitos a 1 de maio de 2025 e pelo período de um ano, do funcionamento da Equipa Multidisciplinar de Estudos Internacionais e da designação como chefe de equipa da licenciada Ana Cristina Cabral de Freitas Martins Monteiro.
+Procede-se à publicação do extrato da Deliberação do Conselho Diretivo, de 16 de abril de 2025, ao abrigo do n.º 1 do artigo 5.º do Anexo à Portaria n.º 99/2015, de 1 de abril, que aprovou a prorrogação, com efeitos a 1 de maio de 2025 e pelo período de um ano, do funcionamento da Equipa Multidisciplinar de Estudos Internacionais e da designação como chefe de equipa da licenciada [nome].
 
 7 de maio de 2025. - O Presidente do Conselho Diretivo, Luís Pereira dos Santos.
 

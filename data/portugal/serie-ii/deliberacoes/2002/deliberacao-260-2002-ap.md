@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 260/2002 - AP. - Por deliberação do conselho de administração de 19 de Setembro de 2001, foi concedido o regime de trabalho e horário acrescido, com início em 1 de Outubro de 2001 e pelo período de três meses, aos seguintes enfermeiros:
 
-Alice Jacinta Monteiro Barreira.
+[nome].
 
-António Abel Trigo Moutinho.
+[nome].
 
-Armanda Maria Freitas Mendes Almeida.
+[nome].
 
-Fernanda Maria Ruano Alves.
+[nome].
 
-Isabel Ana Rosa Magalhães.
+[nome].
 
-João Francisco de Castro.
+[nome].
 
-Maria Cândida Valente Cardoso.
+[nome].
 
-Maria Manuela Pedroso Rodrigues Paulino.
+[nome].
 
-Sónia Cristina Silva Pereira.
+[nome].
 
 27 de Dezembro de 2001. - O Director, António Manuel Marques Luís.

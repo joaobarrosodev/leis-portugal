@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 721/2009
 
 Rectificação ao aviso n.º 235/2009, publicado no Diário de República, n.º 3, de 6 de Janeiro, relativo à reclassificação profissional de trabalhador:
 
-Onde se lê: reclassificação profissional de João Carlos Lourenço Fernandes, deve ler-se reclassificação profissional de José Carlos Lourenço Fernandes.
+Onde se lê: reclassificação profissional de [nome], deve ler-se reclassificação profissional de [nome].
 
 25 de Fevereiro de 2009. - O Presidente da Câmara, Paulo Tito Delgado Morgado.
 

@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -512,7 +514,7 @@ Segundo Outorgante: ..., residente na ... na localidade de ..., concelho de ...,
 
 É celebrado e reciprocamente aceite, este Contrato de Arrendamento Rural, que se regerá pelas seguintes cláusulas:
 
-1.ª O Primeiro Outorgante declarou, na qualidade em que outorga, que a União de Freguesias de Zebreira e Segura, sua representada, é dona e legítima possuidora das parcelas de terreno identificadas, sitas no prédio rústico denominado "Herdade do Soudo", o qual se encontra inscrito na matriz sob o artigo 18 e 19 da secção B-B4, a seguir identificadas:
+1.ª O Primeiro Outorgante declarou, na qualidade em que outorga, que a União de Freguesias de Zebreira e Segura, sua representada, é dona e legítima possuidora das parcelas de terreno identificadas, sitas no prédio rústico denominado "Herdade do Soudo", o qual se encontra inscrito na matriz sob o artigo [número] da secção B-B[número], a seguir identificadas:
 
 Parcelas:
 

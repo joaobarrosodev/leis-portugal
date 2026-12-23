@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:923681435:por
 title: Aviso (extrato) n.º 16565/2025/2
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Isabel Marina Carvalho Paulo Ribeiro para o cargo de diretora
-  de Serviços Financeiros, da Direção-Geral da Administração da Justiça.
+summary: Designação, em regime de substituição, da licenciada [nome] para o cargo de diretora de Serviços Financeiros, da
+  Direção-Geral da Administração da Justiça.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Aviso (extrato) n.º 16565/2025/2
 
-Em cumprimento do disposto na alínea a) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho de 26.06.2025, ao abrigo do disposto no n.º 1 e n.º 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atualizada, foi designada em regime de substituição, para o cargo de Diretora de Serviços Financeiros, da Direção-Geral da Administração da Justiça, a Licenciada Isabel Marina Carvalho Paulo Ribeiro, Técnica Superior da Divisão de Gestão dos Tribunais, da Direção-Geral da Administração da Justiça, atualmente designada no cargo de Chefe de Divisão de Gestão Financeira, da Direção-Geral da Administração da Justiça, em regime de substituição, com efeitos a 09.07.2025.
+Em cumprimento do disposto na alínea a) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho de 26.06.2025, ao abrigo do disposto no n.º 1 e n.º 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atualizada, foi designada em regime de substituição, para o cargo de Diretora de Serviços Financeiros, da Direção-Geral da Administração da Justiça, a Licenciada [nome], Técnica Superior da Divisão de Gestão dos Tribunais, da Direção-Geral da Administração da Justiça, atualmente designada no cargo de Chefe de Divisão de Gestão Financeira, da Direção-Geral da Administração da Justiça, em regime de substituição, com efeitos a 09.07.2025.
 
 O despacho de designação fundamentou-se no facto da designada possuir os requisitos legais e revelar aptidão pessoal e técnica para o exercício de cargos dirigentes e competência na área funcional da referida unidade orgânica nuclear, conforme evidenciado na nota curricular anexa.
 
@@ -99,36 +101,6 @@ O despacho de designação fundamentou-se no facto da designada possuir os requi
 
 ## ANEXO — Nota Curricular
 
-I - Identificação:
-
-Nome: Isabel Marina Carvalho Paulo Ribeiro.
-
-Data de Nascimento: 15 de outubro de 1975.
-
-Nacionalidade: Portuguesa.
-
-Categoria: Técnica superior.
-
-II - Formação Académica:
-
-Licenciatura em Ciências Sociais.
-
-Pós-graduação em “Gestão financeira no setor público”.
-
-III - Experiência Profissional:
-
-De 01 de setembro de 1998 a 31 de maio de 2006, desempenhou funções na Divisão Financeira do IQF;
-
-De 01 de junho de 2006 a 31 de dezembro de 2011 colaborador na Divisão Gestão Financeira da DGITA, tendo desempenhado funções de execução e acompanhamento dos orçamentos OE e PIDDAC;
-
-De 01 de janeiro 2012 a 31 de maio de 2019 como colaborador na Direção de Serviços de Gestão de Recursos Financeiros na Autoridade Tributária e Aduaneira;
-
-De 01 de junho de 2019 a 01 de maio de 2024, como técnica superior na Divisão de Gestão dos Tribunais da Direção dos Serviços Financeiros na DGAJ;
-
-De 02 de maio até à presente data, a exercer funções de Chefe de Divisão da Divisão de Gestão Financeira da Direção Serviços Financeiros na DGAJ, em regime de substituição.
-
-IV - Formação Profissional:
-
-Diploma de especialização em aquisição pública de bens e serviços - INA.
+[…]
 
 319234158

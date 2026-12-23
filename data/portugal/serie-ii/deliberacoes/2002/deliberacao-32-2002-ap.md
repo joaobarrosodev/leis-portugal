@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 32/2002 - AP
 
-Deliberação n.º 32/2002 - AP. - Por deliberação de 31 de Julho de 2001 do conselho de administração do Hospital Garcia de Orta, foi autorizado o regime de horário acrescido de quarenta e duas horas, com efeitos a 15 de Agosto de 2001, à enfermeira Carla Isabel Soares Reis.
+Deliberação n.º 32/2002 - AP. - Por deliberação de 31 de Julho de 2001 do conselho de administração do Hospital Garcia de Orta, foi autorizado o regime de horário acrescido de quarenta e duas horas, com efeitos a 15 de Agosto de 2001, à enfermeira [nome].
 
 29 de Novembro de 2001. - A Chefe de Secção da Administração de Pessoal, Maria Carmo Martins.

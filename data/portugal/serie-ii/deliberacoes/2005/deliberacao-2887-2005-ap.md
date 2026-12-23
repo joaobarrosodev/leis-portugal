@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 2887/2005 - AP. - Por despacho de 8 de Junho de 2005 da vogal
 
 Centro de Saúde de Paredes e Rebordosa, Unidade de Rebordosa:
 
-Alexandra Rosário Silva Seabra - início em 14 de Março de 2005.
+[nome] - início em 14 de Março de 2005.
 
-Carlos Alberto Sousa Bessa - início em 8 de Março de 2005.
+[nome] - início em 8 de Março de 2005.
 
-Cláudia Sofia Cunha Coelho - início em 15 de Março de 2005.
+[nome] - início em 15 de Março de 2005.
 
-Fernando Emanuel Oliveira Ferreira - início em 4 de Março de 2005.
+[nome] - início em 4 de Março de 2005.
 
-Hélio Alexandre Nunes Jesus - início em 15 de Março de 2005.
+[nome] - início em 15 de Março de 2005.
 
 13 de Julho de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

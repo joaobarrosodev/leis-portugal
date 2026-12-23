@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por portaria de 03 de Outubro de 2011 de S. Ex.ª o Chefe do Estado-Maior do Exército, após Despacho de 3 de Outubro de 2011 de S. Ex.ª o Secretário de Estado Adjunto e da Defesa Nacional exarado sobre Oficio da DGPRM, ingressou no Quadro Permanente do Serviço de Saúde - Farmácia e foi promovido ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, o seguinte militar:
 
-Tenente aluno 08976303, Pedro Miguel Carias Neto - 13,95
+Tenente aluno [número], [nome] - 13,95
 
 Conta a antiguidade no posto de Alferes desde 01 de Outubro de 2009.
 

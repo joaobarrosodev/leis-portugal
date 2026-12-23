@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -288,11 +290,11 @@ c) Fotocópias a cores - 1 euro.
 
 a) Venda do livro Levantamento Arqueológico do Concelho de Vila de Rei - 8 euros;
 
-b) Venda do livro Vila de Rei e o seu Passado - Monografia, da autoria de Fonseca Gaspar - 4,75 euros;
+b) Venda do livro Vila de Rei e o seu Passado - Monografia, da autoria de [nome] - 4,75 euros;
 
 c) Venda do livro Receitas da Nossa Terra - 3,40 euros;
 
-d) Venda do livro Forais de Vila de Rei, da autoria de Fonseca Gaspar - 3,80 euros.
+d) Venda do livro Forais de Vila de Rei, da autoria de [nome] - 3,80 euros.
 
 23) Venda ao público de material diverso:
 
@@ -530,7 +532,7 @@ e) Cópia transparente A3 - 25,10 euros;
 
 f) Cópia transparente em formato superior a A3, por cada decímetro quadrado ou fracção - 1,25 euros.
 
-3 - De cartas do PDM, incluindo cartas da RAN e REN:
+3 - De cartas do PDM, incluindo cartas da [nome]:
 
 a) Cópia opaca A4 - 2,50 euros;
 
@@ -1318,7 +1320,7 @@ e) Compressor - por hora ou fracção - 18,85 euros;
 
 f) Retroescavadora Volvo BM, por hora ou fracção - 50,25 euros;
 
-g) Bulldozer Liebherr - por hora ou fracção - 62,80 euros;
+g) [nome] - por hora ou fracção - 62,80 euros;
 
 h) Stands de exposição (casos excepcionais) por metro quadrado - 2,50 euros;
 

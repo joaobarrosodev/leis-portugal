@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:877061776:por
 title: Regulamento n.º 900/2024
 short_title: null
-summary: Altera o Regulamento da Residência de Estudantes de Santiago dos Serviços de Ação Social do Instituto Politécnico
-  de Setúbal.
+summary: Altera o Regulamento da Residência de Estudantes [nome] dos Serviços de Ação Social do Instituto Politécnico de Setúbal.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,19 +102,19 @@ O principal propósito dos Serviços de Ação Social no Ensino Superior, e conc
 
 Por outro lado, sabemos também que o perfil de estudante que hoje ingressa nas instituições de ensino superior (IES) se alterou muito nos últimos anos, colocando-se hoje enormes desafios às IES e também aos respetivos Serviços de Ação Social, enquanto estrutura dedicada ao apoio às/aos estudantes. Esse diferente perfil de estudante também se repercute ao nível do alojamento, tendo aumentado o nível de exigência das/os estudantes, partindo da aceção, que perfilhamos, de que o acesso a alojamento a preços acessíveis é um direito e não um benefício.
 
-Por todas estas razões, o IPS irá reabilitar e ampliar a atual Residência de Estudantes de Santiago, dotando-a de melhores condições para acolher as/os estudantes, proporcionando um espaço, não só de dormir, mas um espaço de estudo, convívio, aprendizagem e partilha de experiências.
+Por todas estas razões, o IPS irá reabilitar e ampliar a atual Residência de Estudantes [nome], dotando-a de melhores condições para acolher as/os estudantes, proporcionando um espaço, não só de dormir, mas um espaço de estudo, convívio, aprendizagem e partilha de experiências.
 
 Neste contexto, e não obstante a necessidade de uma revisão mais profunda do presente Regulamento, aquando da conclusão da empreitada, considera-se necessária a introdução de alterações ao Regulamento em vigor, adaptando-o a uma nova realidade que, já hoje, se verifica.
 
-A Residência de Estudantes de Santiago destina-se, prioritariamente, a alojar estudantes deslocadas/os que frequentem as Escolas Superiores do Instituto Politécnico de Setúbal (IPS)e que beneficiem de Bolsa de Estudo, visando proporcionar alojamento de qualidade e a preços acessíveis, durante o período em que decorrem as atividades letivas.
+A Residência de Estudantes [nome] destina-se, prioritariamente, a alojar estudantes deslocadas/os que frequentem as Escolas Superiores do Instituto Politécnico de Setúbal (IPS)e que beneficiem de Bolsa de Estudo, visando proporcionar alojamento de qualidade e a preços acessíveis, durante o período em que decorrem as atividades letivas.
 
-Mediante disponibilidade, para além desta tipologia de estudante, a Residência de Estudantes de Santiago poderá albergar outras/os estudantes do Instituto Politécnico de Setúbal, assim como estudantes de outras Instituições de Ensino Superior (IES), em casos excecionais e devidamente fundamentados, bem como pessoal docente e de investigação que com o IPS colabore.
+Mediante disponibilidade, para além desta tipologia de estudante, a Residência de Estudantes [nome] poderá albergar outras/os estudantes do Instituto Politécnico de Setúbal, assim como estudantes de outras Instituições de Ensino Superior (IES), em casos excecionais e devidamente fundamentados, bem como pessoal docente e de investigação que com o IPS colabore.
 
 O funcionamento da Residência de Estudantes obedece às normas constantes no presente regulamento, garantindo-se desta forma um ambiente de saudável convivência e respeito mútuo, proporcionando a todas/os as/os residentes as melhores condições de vida e de estudo.
 
 O presente regulamento assenta nos princípios do respeito pela dignidade humana, autonomia e responsabilidade, cabendo aos residentes assegurar uma conduta adequada à vivência em comunidade.
 
-Nestes termos, a Residência de Estudantes de Santiago constitui um dos meios através dos quais os SAS/IPS contribuem para facilitar a inclusão das/os as/os estudantes e o respetivo sucesso escolar.
+Nestes termos, a Residência de Estudantes [nome] constitui um dos meios através dos quais os SAS/IPS contribuem para facilitar a inclusão das/os as/os estudantes e o respetivo sucesso escolar.
 
 Aprovado em reunião do Conselho de Ação Social e homologado pela Presidente do IPS, em 10 de julho de 2024.
 
@@ -121,7 +122,7 @@ Aprovado em reunião do Conselho de Ação Social e homologado pela Presidente d
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece as normas e princípios a que obedece o funcionamento da Residência de Estudantes de Santiago, doravante designada por RESAS.
+O presente regulamento estabelece as normas e princípios a que obedece o funcionamento da Residência de Estudantes [nome], doravante designada por RESAS.
 
 ###### Artigo 2.º — Natureza e Tipologia de Alojamento
 
@@ -191,9 +192,9 @@ a) Apresentar a candidatura de acordo com o Edital;
 
 b) Não ter dívidas para com os SAS/IPS;
 
-c) Não estar a decorrer período de suspensão da qualidade de residente nas Residências dos SAS/IPS, por força de aplicação de sanção disciplinar;
+c) Não estar a decorrer período de suspensão da qualidade de residente nas [morada]/IPS, por força de aplicação de sanção disciplinar;
 
-d) Não ter beneficiado de alojamento na Residência de Estudantes de Santiago mais de oito anos, seguidos ou interpolados, nos termos do disposto no artigo 14.º do presente Regulamento.
+d) Não ter beneficiado de alojamento na Residência de Estudantes [nome] mais de oito anos, seguidos ou interpolados, nos termos do disposto no artigo 14.º do presente Regulamento.
 
 2 - As candidaturas que não cumpram com o estabelecido no número anterior, serão objeto de rejeição liminar.
 

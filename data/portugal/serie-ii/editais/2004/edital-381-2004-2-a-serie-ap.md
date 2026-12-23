@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 381/2004 (2.ª série) - AP. - Desafectação do domínio público municipal para o domínio privado do município de uma parcela de terreno de cultivo, com a área de 40 m2, sita no lugar da Barca, freguesia de Cortes, município de Monção. - Dr. José Emílio Pedreira Moreira, presidente da Câmara Municipal de Monção:
 
-Faz saber, de acordo com o estipulado na alínea v) do n.º 1 do artigo 68.º e do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Monção, ao abrigo artigo 53.º, n.º 4, alínea b), do referido diploma legal, na sua sessão ordinária de 27 de Fevereiro de 2004, mediante proposta da Câmara Municipal de Monção, tomada em sua reunião ordinária de 18 de Fevereiro de 2004, aprovou a desafectação do domínio público para o privado do município, da parcela de terreno de cultivo, com a área de 40 m2, sita no lugar da Barca, freguesia de Cortes, concelho de Monção, a confrontar do norte e nascente com Abel Afonso, do sul com Henrique da Luz e do ponte com caminho, parcela constituída pelas ruínas de um moinho, com paredes de alvenaria de granito, devidamente identificada em planta existente no processo.
+Faz saber, de acordo com o estipulado na alínea v) do n.º 1 do artigo 68.º e do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Monção, ao abrigo artigo 53.º, n.º 4, alínea b), do referido diploma legal, na sua sessão ordinária de 27 de Fevereiro de 2004, mediante proposta da Câmara Municipal de Monção, tomada em sua reunião ordinária de 18 de Fevereiro de 2004, aprovou a desafectação do domínio público para o privado do município, da parcela de terreno de cultivo, com a área de 40 m2, sita no lugar da Barca, freguesia de Cortes, concelho de Monção, a confrontar do norte e nascente com [nome], do sul com [nome] e do ponte com caminho, parcela constituída pelas ruínas de um moinho, com paredes de alvenaria de granito, devidamente identificada em planta existente no processo.
 
 As reclamações poderão ser apresentadas, por escrito, na Divisão de Serviços Jurídicos e Económicos desta edilidade, num prazo de 20 dias a contar da publicação deste edital no Diário da República.
 

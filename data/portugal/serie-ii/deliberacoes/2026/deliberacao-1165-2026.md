@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1180100635:por
 title: Deliberação n.º 1165/2026
 short_title: null
-summary: Autorização de exercício de competências no Eng.º Pedro Guimarães, do Centro de Formação Profissional da Indústria
-  Têxtil, Vestuário, Confeção e Lanifícios (MODATEX).
+summary: Autorização de exercício de competências no Eng.º [nome], do Centro de Formação Profissional da Indústria Têxtil,
+  Vestuário, Confeção e Lanifícios (MODATEX).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1165/2026
 
-O Conselho de Administração, com vista a assegurar o regular funcionamento do Centro, delibera por unanimidade que, até ser nomeado novo Diretor, o mesmo será substituído, nos termos do disposto no n.º 2 do artigo 42.º do Código do Procedimento Administrativo, pelo segundo mais antigo do nível hierárquico imediatamente inferior ao daquele, Engenheiro Pedro Guimarães, cargo que este exercerá a título provisório e em regime de suplência, mantendo-se as delegações de competências efetuadas por este Conselho de Administração nos termos da [Deliberação n.º 1244/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/1244-2023-230098109), publicada no Diário da República, 2.ª série, n.º 240, de 14 de dezembro de 2023, incluindo os poderes de subdelegação e cujos pontos a seguir se enunciam:
+O Conselho de Administração, com vista a assegurar o regular funcionamento do Centro, delibera por unanimidade que, até ser nomeado novo Diretor, o mesmo será substituído, nos termos do disposto no n.º 2 do artigo 42.º do Código do Procedimento Administrativo, pelo segundo mais antigo do nível hierárquico imediatamente inferior ao daquele, Engenheiro [nome], cargo que este exercerá a título provisório e em regime de suplência, mantendo-se as delegações de competências efetuadas por este Conselho de Administração nos termos da [Deliberação n.º 1244/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/1244-2023-230098109), publicada no Diário da República, 2.ª série, n.º 240, de 14 de dezembro de 2023, incluindo os poderes de subdelegação e cujos pontos a seguir se enunciam:
 
 1 - Em matéria de gestão corrente
 

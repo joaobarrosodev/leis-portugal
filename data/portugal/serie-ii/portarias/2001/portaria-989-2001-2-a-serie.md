@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 989/2001 (2.ª série)
 
-Portaria n.º 989/2001 (2.ª série). - Considerando que em 15 de Março de 1994 cessou o exercício de funções dirigentes o bacharel José António Duarte Pais Varela, à data chefe de divisão da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Viseu;
+Portaria n.º 989/2001 (2.ª série). - Considerando que em 15 de Março de 1994 cessou o exercício de funções dirigentes o bacharel [nome], à data chefe de divisão da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Viseu;
 
 Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

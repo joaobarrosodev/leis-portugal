@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 225/2006. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E., de 31 de Janeiro de 2006, no uso de competências delegadas:
 
-Júlia Maria Ferreira Silva Guedes - promovida, precedendo concurso, no lugar de técnico principal de radioterapia, da carreira técnica de diagnóstico e terapêutica no regime de tempo completo, trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior na data de aceitação do novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - promovida, precedendo concurso, no lugar de técnico principal de radioterapia, da carreira técnica de diagnóstico e terapêutica no regime de tempo completo, trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior na data de aceitação do novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 31 de Janeiro de 2006. - O Presidente do Conselho de Administração, Laranja Pontes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,49 +88,49 @@ validation:
 
 # Portaria n.º 1810/2000 (2.ª série)
 
-Portaria n.º 1810/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial os cadetes do curso CALM Pereira da Silva que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 11 de Setembro de 2000, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1810/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial os cadetes do curso CALM [nome] que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 11 de Setembro de 2000, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
-20 396 - Pedro Miguel Vitoriano Saldanha Junceiro.
+[número] - [nome].
 
-21596 - João Miguel Pereira Monteiro (AN).
+[número] - [nome] (AN).
 
-22596 - Paula Sofia Ovelha da Costa Teles (AN).
+[número] - [nome] (AN).
 
-20796 - António Gonçalo do Vale Batista (EN-AEL).
+[número] - [nome] (EN-AEL).
 
-21396 - Ricardo André Santana Gonçalves (EN-AEL).
+[número] - [nome] (EN-AEL).
 
-23196 - Jorge Miguel Marcelino Ruivo (EN-MEC).
+[número] - [nome] (EN-MEC).
 
-24195 - Vítor Luís Estevinho Maltez (EN-MEC).
+[número] - [nome] (EN-MEC).
 
-21496 - Sónia Cristina Almeida Dias (AN).
+[número] - [nome] (AN).
 
-23295 - Cláudio Filipe Bonjour Mendes (AN).
+[número] - [nome] (AN).
 
-20996 - David Esteves Maroco de Freitas Moura.
+[número] - [nome].
 
-22496 - Luís Filipe Teixeira Alves Teixeira (AN).
+[número] - [nome] (AN).
 
-23995 - Gustavo Pedro Osório das Neves Cabrita.
+[número] - [nome].
 
-23395 - Mário Jorge Simões Ferreira Vilaça (FZ).
+[número] - [nome] (FZ).
 
-22196 - Filipe da Rocha Rei (FZ).
+[número] - [nome] (FZ).
 
-21096 - José Eduardo Sousa Luís.
+[número] - [nome].
 
-23795 - André Bruno Cardoso de Morais.
+[número] - [nome].
 
-23895 - Luís Miguel Zorreta Padilha Rosado.
+[número] - [nome].
 
-21595 - Ricardo Filipe dos Santos Martins (EN-MEC).
+[número] - [nome] (EN-MEC).
 
-20496 - Pedro Luís Fernandes da Palma.
+[número] - [nome].
 
-23595 - Sérgio Ferreira Capela Godinho.
+[número] - [nome].
 
-22995 - Filipe Alexandre Ribeiro Pereira dos Reis (EN-MEC).
+[número] - [nome] (EN-MEC).
 
 Os vencimentos do novo posto são devidos a partir de 11 de Setembro de 2000, nos termos do n.º 2 do artigo 70.º do Estatuto dos Militares das Forças Armadas.
 

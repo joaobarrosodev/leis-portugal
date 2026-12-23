@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7615-1921-509791
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7615-1921-509791
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/15200/09910991.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:51:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2c32ccbdd38c742c65865fd89c6c2579d7b493c1ee1d5023355ebab9f4012a47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:51:07Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7615
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15200/09910991.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15200/09910991.pdf)
+
+Tendo-se verificado não haver necessidade das providências adoptadas no decreto n.º 7:583, quanto à autorização para caçar às rôlas no concelho de Portel desde 15 de Julho do corrente ano; visto o disposto na lei n.º 754, de 1 de Agosto de 1917, e que é contrária à lei de 7 de Agosto de 1913 a caça indígena antes de 1 de Setembro e portanto não estar de harmíonia com esta última lei a autorização para a abertura da aludida caça em 15 de Agosto próximo, concedida pelo mencionado decreto: hei por bem annlar o mencionado decreto n.º 7:583 na parte que se refere às autorizações da abertura da caça às rôlas no concelho de Portel em 15 do corrente mês e à indigena em 15 de Agosto próximo.
+
+Fica assim alterado o decreto n.º 7:583, subsistindo a antorização no mesmo concedida para o uso do furão ha caça do coelho na próxima época venatória.
+
+O Ministro do Interior assim o faça executar. Paços do CGovêrno da República, 27 de Julho de 1921. — ANTÓNIO JOSÉ DE ALMEIDA — Abel Hipólito.

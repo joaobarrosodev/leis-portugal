@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,58 +95,14 @@ validation:
 
 Considerando que, de acordo com o disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi concluído o procedimento concursal para a seleção e provimento do cargo de direção intermédia de 2.º grau, de Coordenador para o Gabinete de Relações Internacionais e Cooperação (GRIC), do Instituto para os Comportamentos Aditivos e as Dependências, I. P. (ICAD, I. P.), aberto pelo [Aviso (extrato) n.º 9516/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/9516-2025-914375185), publicitado no Diário da República, 2.ª série, n.º 70, de 09 de abril de 2025 e na Bolsa de Emprego Público com o código de oferta OE202504/0445;
 
-Considerando que o júri, na ata n.º 3, propôs fundamentadamente a designação da Licenciada, Ana Sofia Borrego Soares dos Santos Silva Dores, por considerar que a candidata revelou possuir o perfil indicado para o exercício do cargo e que a mesma apresenta habilitações académicas e formação profissional nas áreas do cargo a prover e comprovada experiência profissional no exercício de cargos dirigentes e no exercício de funções na área das dependências, revelando uma motivação muito elevada para o exercício do cargo, uma total identificação com a missão, visão e valores do ICAD e muito elevados conhecimentos ao nível dos instrumentos de gestão tendo demonstrado igualmente uma muito elevada capacidade de liderança e dinamização de equipas, bem como de focalização na orientação para os resultados e responsabilidade e compromisso com o serviço;
+Considerando que o júri, na ata n.º 3, propôs fundamentadamente a designação da Licenciada, [nome], por considerar que a candidata revelou possuir o perfil indicado para o exercício do cargo e que a mesma apresenta habilitações académicas e formação profissional nas áreas do cargo a prover e comprovada experiência profissional no exercício de cargos dirigentes e no exercício de funções na área das dependências, revelando uma motivação muito elevada para o exercício do cargo, uma total identificação com a missão, visão e valores do ICAD e muito elevados conhecimentos ao nível dos instrumentos de gestão tendo demonstrado igualmente uma muito elevada capacidade de liderança e dinamização de equipas, bem como de focalização na orientação para os resultados e responsabilidade e compromisso com o serviço;
 
-Nos termos dos números 9, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo, em reunião de 27 de junho de 2025, deliberou aprovar a proposta e designar, em comissão de serviço pelo período de três anos, renovável por iguais períodos, a Licenciada, Ana Sofia Borrego Soares dos Santos Silva Dores, para o exercício do cargo de Coordenadora do Gabinete de Relações Internacionais e Cooperação (GRIC), com efeitos à data da deliberação;
+Nos termos dos números 9, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo, em reunião de 27 de junho de 2025, deliberou aprovar a proposta e designar, em comissão de serviço pelo período de três anos, renovável por iguais períodos, a Licenciada, [nome], para o exercício do cargo de Coordenadora do Gabinete de Relações Internacionais e Cooperação (GRIC), com efeitos à data da deliberação;
 
 30 de junho de 2025. - O Presidente do Conselho Diretivo, João Castel-Branco Goulão.
 
 Nota curricular
 
-Nome: Ana Sofia Borrego Soares dos Santos Silva Dores.
-
-Naturalidade e data de nascimento: Lisboa, 29/01/1972
-
-Formação Académica:
-
-Licenciatura em Relações Internacionais, pelo Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa;
-
-Pós-graduação em Estudos Europeus, pela Universidade Católica Portuguesa;
-
-Curso FORGEP - Programa de Formação em Gestão Pública, pelo Instituto Nacional de Administração Pública.
-
-Exercício de cargos de dirigente desde 2003.
-
-Principais funções desempenhadas enquanto dirigente:
-
-Assegurar a representação nacional em organismos internacionais (União Europeia, Nações Unidas e Conselho da Europa);
-
-Responder aos compromissos do Estado Português decorrentes de instrumentos internacionais;
-
-Garantir a execução das obrigações enquanto Ponto Focal Nacional da Agência da União Europeia sobre Drogas (EUDA);
-
-Desenvolver atividades de cooperação com entidades congéneres e analisar as implicações resultantes da participação de Portugal em acordos, protocolos e memorandos de entendimento e projetos de cooperação;
-
-Coordenar a participação nacional em projetos internacionais;
-
-Promover a divulgação da política nacional em matéria de comportamentos aditivos e dependências, de projetos e de boas práticas;
-
-Coordenar e participar em grupos de trabalho interministeriais (Coordenadora da Subcomissão Relações Internacionais e Cooperação, no âmbito da Comissão Técnica para os Comportamentos Aditivos e as Dependências);
-
-Organizar eventos e reuniões internacionais;
-
-Chefe do Ponto Focal Português da Agência da União Europeia sobre Drogas (EUDA);
-
-Correspondente Permanente do Grupo Pompidou do Conselho da Europa;
-
-Membro suplente no Conselho de Administração da Agência da União Europeia sobre Drogas (EUDA);
-
-Co-Presidente do Organising Committee da European Conference on Addictive Behaviours and Dependencies;
-
-Membro do Programme Committee da European Conference on Addictive Behaviours and Dependencies.
-
-Formação profissional:
-
-Frequência de ações de formação profissional nas áreas de direito internacional e comunitário, política e assuntos internacionais, cooperação e governança europeia, línguas estrangeiras, desenvolvimento pessoal, tecnologias de informação e cibersegurança.
+[…]
 
 319243992

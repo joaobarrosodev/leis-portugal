@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6110-1929-356334
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6110-1929-356334
+  content_url: https://files.diariodarepublica.pt/1s/1929/04/09000/10151015.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:26:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 71d62376ba5b0a3666ff6180bbdb9b1c4fdf5eb491a621bdb86e4638cc6b47eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:26:59Z'
+  checked_at: '2026-12-23T14:48:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6110
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/04/09000/10151015.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/04/09000/10151015.pdf)
+
+Atendendo a que se têm suscitado dúvidas sôbre a contagem da antiguidade dos funcionários adidos das extintas auditorias fiscais, a que se refero o decreto n.º 14:568, de 12 de Novembro de 1927, quando do seu ingresso noutros quadros, dúvidas estas que já determinaram, numa e noutra colónia, a aplicação de um critório que não se coaduna com disposições do decreto n.º 11:745, de 16 de Junho de 1926, que mandou que aos funcionários em questão ficassem mantidos todos os direitos e regalias;
+
+Considerando quo não é justo que êsses funcionários percam a antiguidade, quer na classe que lhes compete, quer na do seu ingresso, pelo facto de passarem a pertencer a outro quadro, onde possivelmente existom funcionários das mesmas categorias mais modernos do que êstes, e, por êsse facto, venham a ser prejudicados nas suas promoções :
+
+Manda o Govêrno da República Portaguesa, pelo Ministro das Colônias, esclarecer que a antiguidade dos funcionários adidos das extintas auditorias fiscais, a que se refero o decreto n.º 14:568, de 12 de Novembro de 1927, seja contada, para todos os efeitos, incluindo o da promoção, desde a data de suas posses nas respectivas categorias, ou nas imediatamente inferiores, quando o ingresso no quadro diferente se efectivo em categoria imediatamente superior à que tinham, por não haver nesse quadro a correspondente categoria.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 19 de Abril do 1929, — O Ministro das Colônias, José Bacelar Bebiane. DOT DETAIL EID IADE es

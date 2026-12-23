@@ -4,7 +4,7 @@ id: pt:dre:1365178:por
 title: Declaração de Rectificação n.º 1873/2009
 short_title: null
 summary: Rectifica a deliberação (extracto) n.º 2229/2009, de 29 de Julho, referente a licença sem vencimento de longa duração
-  de Cristina Encarnação Silva Cabrita Fernandes do mapa de pessoal do Centro Hospitalar de Setúbal, E. P. E.
+  de [nome] do mapa de pessoal do Centro Hospitalar de Setúbal, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1873/2009
 
-Por ter sido publicada com inexactidão a deliberação (extracto) n.º 2229/2009, no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2009, a p. 30 227, referente à licença sem vencimento da assistente técnica Cristina Encarnação Silva Cabrita Fernandes do mapa de pessoal do Centro Hospitalar de Setúbal, E. P. E., rectifica-se onde se lê «15 de Maio de 2008 e 13 de Maio de 2008», deve ler-se «15 de Maio de 2009 e 13 de Maio de 2009»
+Por ter sido publicada com inexactidão a deliberação (extracto) n.º 2229/2009, no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2009, a p. 30 227, referente à licença sem vencimento da assistente técnica [nome] do mapa de pessoal do Centro Hospitalar de Setúbal, E. P. E., rectifica-se onde se lê «15 de Maio de 2008 e 13 de Maio de 2008», deve ler-se «15 de Maio de 2009 e 13 de Maio de 2009»
 
 31 de Julho de 2009. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.
 

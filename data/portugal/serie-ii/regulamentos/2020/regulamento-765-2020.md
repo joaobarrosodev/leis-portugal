@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Luísa Maria Neves Salgueiro, presidente da Câmara Municipal de Matosinhos torn
 
 Preâmbulo
 
-A cidade de Matosinhos constitui uma referência nacional, no âmbito do setor da restauração tendo inclusive uma marca registada para o efeito - World Best Fish.
+A cidade de Matosinhos constitui uma referência nacional, no âmbito do setor da restauração tendo inclusive uma marca registada para o efeito - [nome].
 
 O turismo gastronómico constitui uma das grandes alavancas económicas do concelho, e em face do surto de COVID-19 foi um dos setores económicos mais afetadas pela pandemia.
 

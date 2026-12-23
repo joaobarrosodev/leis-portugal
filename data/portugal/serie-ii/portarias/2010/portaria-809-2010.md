@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,22 +87,22 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado Maior do Exército promover ao Posto de Tenente desde 10 de Julho de 2010, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ALF RC NIM 03326699 Dulce Isabel Campanha Camões - GCC/BrigInt;
+ALF RC NIM [número] [nome] - GCC/BrigInt;
 
-ALF RC NIM 01837297 Rui Miguel Nunes Sousa - UnAp/BrigInt;
+ALF RC NIM [número] [nome] - UnAp/BrigInt;
 
-ALF RC NIM 09562297 Rosa Manuela Monteiro Marinho - 1BIMec/BrigInt;
+ALF RC NIM [número] [nome] - 1BIMec/BrigInt;
 
-ALF RC NIM 01052298 Marco Filipe de Almeida Rodrigues - RI 14;
+ALF RC NIM [número] [nome] - RI 14;
 
-ALF RC NIM 19941499 Mauro Miguel dos Santos Azenha - RI 14;
+ALF RC NIM [número] [nome] - RI 14;
 
-ALF RC NIM 08912898 Inês Sofia dos Santos - DGME;
+ALF RC NIM [número] [nome] - DGME;
 
-ALF RC NIM 18352298 Vítor Lázaro Gomes Palhôco - CPAE;
+ALF RC NIM [número] [nome] - CPAE;
 
-ALF RC NIM 05302701 Fanny Assunção Dinis Silva - EPS.
+ALF RC NIM [número] [nome] - EPS.
 
-Ministério da Defesa Nacional, 15 de Julho de 2010. - Por subdelegação do Exmo. Major-General DARH, após subdelegação do Exmo. Tenente-General AGE, por delegação de S. Ex.ª o General CEME, o Chefe da Repartição de Pessoal Militar, José António da Fonseca e Sousa, COR INF.
+Ministério da Defesa Nacional, 15 de Julho de 2010. - Por subdelegação do Exmo. Major-General DARH, após subdelegação do Exmo. Tenente-General AGE, por delegação de S. Ex.ª o General CEME, o Chefe da Repartição de Pessoal Militar, [nome], COR INF.
 
 203791905

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -248,7 +250,7 @@ O presente despacho estabelece as regras a que deve obedecer a organização do 
 
 ###### Artigo 2.º — Princípios
 
-Com vista à melhoria da qualidade das aprendizagens dos alunos, de modo a garantir que todos adquirem os conhecimentos e desenvolvem as capacidades e atitudes que contribuem para alcançar as competências previstas no Perfil dos Alunos à Saída da Escolaridade Obrigatória, na organização do ano letivo, designadamente na distribuição do serviço docente, devem os diretores observar, entre outros, os seguintes princípios:
+Com vista à melhoria da qualidade das aprendizagens dos alunos, de modo a garantir que todos adquirem os conhecimentos e desenvolvem as capacidades e atitudes que contribuem para alcançar as competências previstas no Perfil dos Alunos à [nome], na organização do ano letivo, designadamente na distribuição do serviço docente, devem os diretores observar, entre outros, os seguintes princípios:
 
 a) Definição de regras e procedimentos que permitam a constituição de equipas educativas de modo a potenciar o trabalho colaborativo e interdisciplinar no planeamento e realização conjunta das atividades letivas, bem como na avaliação do ensino e das aprendizagens;
 
@@ -488,7 +490,7 @@ d) Atividades de manutenção e gestão dos recursos tecnológicos, bem como de 
 
 ###### Artigo 11.º — Medidas
 
-1 - As medidas de reforço da autonomia e das possibilidades de flexibilidade no desenvolvimento do currículo visam possibilitar a melhoria das aprendizagens dos alunos, garantindo que todos alcançam as competências previstas no Perfil dos Alunos à Saída da Escolaridade Obrigatória.
+1 - As medidas de reforço da autonomia e das possibilidades de flexibilidade no desenvolvimento do currículo visam possibilitar a melhoria das aprendizagens dos alunos, garantindo que todos alcançam as competências previstas no Perfil dos Alunos à [nome].
 
 2 - Nos casos em que a equipa de docentes da turma identificar necessidades específicas de acesso às aprendizagens curriculares, a abordagem multinível permite o recurso a medidas universais, seletivas e adicionais.
 

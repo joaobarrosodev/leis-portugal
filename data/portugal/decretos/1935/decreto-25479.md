@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25479-1935-576941
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25479-1935-576941
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/13000/08410841.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:15:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d3612607c3a96a0ff9e390a1203c4212b83a1a412311b647b855fb87e84e277
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:15:16Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25479
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/13000/08410841.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/13000/08410841.pdf)
+
+O governador geral de Angola, em 6 de Março de 1934, pediu telegraficamente ao Ministério das Colónias autorização para, nos termos do artigo 8.º do decreto n.º 22:851,. nomear professores provisórios para o Liceu Central de Salvador Correia e para o Licea Nacional da Huíla, de harmonia com as necessidades do ensino.
+
+Preguntado sôbre se, nos termos da legislação em vigor, havia cabimento de verba para fazer face às despesas resultantes das nomeações, respondeu o mesmo governador afirmativamente, comunicando ainda, em 2 de Abril, que ia fazer as nomeações interinas para 08 nomeados entrarem no exercício das suas funções no comêço do ano lectivo, e pedindo autorização para lhes fixar os vencimentos. Em resposta foi-lhe determinado que os vencimentos dos professores interinos não podiam exceder o limite estabelecido na lei.
+
+Os serviços de Fazenda da colónia porém suscitaram dúvidas sôbre a regularidade e número das nomeações, o que levou o govêrno da colónia a consultar o Tribunal Administrativo; da demora dêste na emissão do seu parecer (só o deu em 23 de Maio) resultou serem publicadas as respectivas portarias, com data de 1 de Junho, no Boletim Oficial n.º 22, 2.º sórie, de 2 do mesmo mês; os interessados ficaram por isso inibidos de receber os vencimentos correspondentes aos meses de Abril e Maio.
+
+Considerando que a demora na publicação das portarias resultou, assim, de motivos por que não podem ser responsáveis os professores nomeados, que se limitaram a exercer as funções em que foram investidos e que as necessidades do ensino reclamavam, pelo que é de elementar equidade que se providencie no sentido de se lhes pagar a legal remuneração do seu trabalho, pois não devem sofrer as consequências de uma situação para que não contribuíram ;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo n.º 8.º do 8 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, por motivo de urgência, nos termos do & 2.º do mesmo artigo, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º É o governador geral de Angola autorizado a mandar liquidar os vencimentos, correspondentes aos meses de Abril e Maio do ano de 1934, dos professores provisórios e interinos dos Liceus Central de Salvador Correia e Nacional da Huíla, nomeados por portarias de 1 de Junho do mesmo ano, publicadas no Boletim Oficial n.º 22, 2,º série.
+
+Art. 2.º Para cumprimento do disposto no artigo anterior será aberto na colónia, cumpridas as formalidades legais, um crédito especial, nos termos da alínea 9) do 8 2.º do artigo 165.º da Carta Orgânica do Império Colonial Português.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+Paços do Govêrno da República, 7 de Junho de 1935. — AxróxiOo Óscar DE FRAGOSO CARMONA — Antónto de Oliveira Salazar — José Silvestre Ferreira Bossa.

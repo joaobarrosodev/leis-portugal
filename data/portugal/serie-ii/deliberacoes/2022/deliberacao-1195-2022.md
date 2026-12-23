@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,13 @@ validation:
 
 # Deliberação n.º 1195/2022
 
-Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. Fernando Augusto Pacheco Malheiro do ACES Tâmega II - Vale do Sousa Sul, por deliberação de 25 de fevereiro de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designada, a título excecional, a profissional abaixo identificada como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, a produzir efeitos à data de 1 de janeiro de 2022, em função de reconhecida competência e experiência profissional para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
+Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. [nome] do ACES Tâmega II - Vale do Sousa Sul, por deliberação de 25 de fevereiro de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designada, a título excecional, a profissional abaixo identificada como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, a produzir efeitos à data de 1 de janeiro de 2022, em função de reconhecida competência e experiência profissional para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/11/212000000/0011300113.pdf)
 
 Nota Curricular
 
-Dagmara Kondek Paiva nasceu em 1982, é licenciada em Medicina, pelo Instituto de Ciências Biomédicas Abel Salazar (2006) e doutorada em Saúde Pública, pela Faculdade de Medicina da Universidade do Porto, com a tese «Lost in translation: health literacy in type 2 diabetes mellitus care» (2018).
-
-Experiência profissional: Especialista em Medicina Geral e Familiar desde 2011, tendo exercido funções como médica de família na UCSP Tâmega e Douro do ACES Tâmega II - Vale do Sousa Sul (2011-2012 e 2019-atualidade), na USF Baião do ACES Tâmega I - Baixo Tâmega (2012) e na USF Monte Murado - ACES Grande Porto VIII - Espinho/Gaia (2012-2019), onde fez parte do Conselho Técnico da Unidade. Diretora de Internato na Coordenação de Internato de Medicina Geral e Familiar da Zona Norte (2019-2021), elemento de júri de provas de Avaliação Final de Medicina Geral e Familiar (2015-2020), membro do Júri da Prova Teórica de Avaliação Final de Medicina Geral e Familiar (desde 2019).
-
-Atividades letivas: Formadora da Coordenação de Internato de Medicina Geral e Familiar da Zona Norte (2013-2017), formadora da Universidade Católica Portuguesa (desde 2018), docente voluntária da Faculdade de Medicina da Universidade do Porto em cursos de Mestrado e Doutoramento (desde 2012), arguente de provas de Mestrado na Universidade do Porto (desde 2021).
-
-Atividades de investigação: Membro fundador do Grupo de Estudos e Reflexão em Medicina Narrativa (GERMEN), investigadora doutorada integrada da Unidade de Investigação em Epidemiologia - Instituto de Saúde Pública da Universidade do Porto (EPIUnit) e do Laboratório para a Investigação Integrativa e Translacional em Saúde Populacional (ITR). Autora de várias publicações em revistas com revisão interpares e capítulos de livro na área da saúde. Revisora de várias revistas científicas nacionais e internacionais. Colaborou na organização, no júri científico e como moderadora e palestrante em diferentes encontros científicos.
+[…]
 
 24/10/2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

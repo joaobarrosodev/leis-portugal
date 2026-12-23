@@ -4,7 +4,7 @@ id: pt:dre:223206437:por
 title: Deliberação n.º 1060/2023
 short_title: null
 summary: Autorização de renovação de licença sem remuneração, pelo período de um ano, da técnica superior de serviço social
-  Maria Clara Firmo Pimenta
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Por deliberação do conselho de administração do CHUC, EPE, de 21-09-2023, fo
 | Nome do profissional | Categoria | Data da produção de efeitos |
 | --- | --- | --- |
 |  |  |  |
-| Maria Clara Firmo Pimenta... | Técnica Superior de Serviço Social... | 01-10-2023 |
+| [nome]... | Técnica Superior de Serviço Social... | 01-10-2023 |
 
 03-10-2023. - O Diretor do Serviço de Gestão de Recursos Humanos, Carlos Gante.
 

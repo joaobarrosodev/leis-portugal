@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Quadro de oficiais PILAV:
 
 Capitão:
 
-CAPG PILAV Q 086045-L, Carlos Alberto Nunes Lourenço - BA5.
+CAPG PILAV Q [número], [nome] - BA5.
 
-CAPG PILAV Q 092057-G, António José Proença Calha Ideias - BA5.
+CAPG PILAV Q [número], [nome] - BA5.
 
-CAPG PILAV Q 092070-D, Francisco Manuel Ferreira Nobre Dionísio - BA5.
+CAPG PILAV Q [número], [nome] - BA5.
 
 Contam a antiguidade e os efeitos administrativos do posto de promoção desde 1 de Outubro de 1999.
 
-Os dois primeiros oficiais ficam colocados na lista de antiguidade, pela ordem indicada, respectivamente à direita e à esquerda do CAP PILAV 091812-B, Ricardo Manuel Paz Olímpio de Oliveira, da BA11, enquanto o terceiro-oficial fica colocado na respectiva lista de antiguidade imediatamente à esquerda do CAP PILAV 092083-F, Orlando Amílcar Gonçalves Vidal, da BA1.
+Os dois primeiros oficiais ficam colocados na lista de antiguidade, pela ordem indicada, respectivamente à direita e à esquerda do CAP PILAV [número], [nome], da BA11, enquanto o terceiro-oficial fica colocado na respectiva lista de antiguidade imediatamente à esquerda do CAP PILAV [número], [nome], da BA1.
 
 São todos integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos dos n.os 1 e 6 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

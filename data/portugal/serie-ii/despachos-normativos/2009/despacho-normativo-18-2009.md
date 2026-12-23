@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -179,7 +181,7 @@ l) Patrocinar a ligação aos antigos alunos, bem como a participação de outra
 
 ###### Artigo 3.º — Denominação internacional e símbolos
 
-1 - A denominação internacional do ISCTE-IUL é ISCTE - Lisbon University Institute.
+1 - A denominação internacional do ISCTE-IUL é ISCTE - [nome].
 
 2 - O ISCTE-IUL tem símbolos próprios definidos pelo Conselho Geral e protegidos por lei.
 

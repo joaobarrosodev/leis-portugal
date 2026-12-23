@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:917699:por
 title: Deliberação n.º 354/2011
 short_title: null
-summary: Licença sem remuneração de longa duração - técnico de diagnóstico e terapêutica Artur Cruz
+summary: Licença sem remuneração de longa duração - técnico de diagnóstico e terapêutica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 354/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar Vila Nova de Gaia /Espinho, E. P. E. de 23/12/2010, concedida licença sem retribuição (na modalidade de licença sem vencimento de longa duração), ao abrigo do disposto do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, com efeitos a 1/01/2011, ao Técnico de 1.ª Classe de Radiologia Artur Baptista Duarte da Cruz.
+Por deliberação do Conselho de Administração do Centro Hospitalar Vila Nova de Gaia /Espinho, E. P. E. de 23/12/2010, concedida licença sem retribuição (na modalidade de licença sem vencimento de longa duração), ao abrigo do disposto do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, com efeitos a 1/01/2011, ao Técnico de 1.ª Classe de Radiologia [nome].
 
 31-01-2011. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.
 

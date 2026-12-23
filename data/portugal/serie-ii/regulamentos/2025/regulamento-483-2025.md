@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -474,7 +476,7 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação na 
 
 1 - Para a especialidade de Endodontia são definidas as seguintes áreas:
 
-a) Terapia Pulpar Vital
+a) Terapia [nome]
 
 Proteção pulpar direta
 
@@ -482,7 +484,7 @@ Pulpotomia parcial
 
 Pulpotomia total
 
-b) Procedimentos Endodônticos Regenerativos
+b) Procedimentos [nome]
 
 c) Tratamento de dentes imaturos
 
@@ -502,7 +504,7 @@ Variações Anatómicas
 
 Anomalias de desenvolvimento
 
-f) Retratamento Endodôntico Não Cirúrgico
+f) [nome]
 
 Tratamento Prévio
 
@@ -522,7 +524,7 @@ Externa
 
 Cervical Invasiva
 
-h) Microcirurgia Endodôntica
+h) [nome]
 
 2 - Para a especialidade de Prostodontia são definidas as seguintes áreas:
 

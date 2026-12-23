@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1664,7 +1666,7 @@ Nota. - A torneira para ramais de edifícios multifamiliares ficará no passeio 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2014/06/118000000/1628916306.pdf)
 
-## ANEXO VII — Marco de Incêndio
+## ANEXO VII — [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2014/06/118000000/1628916306.pdf)
 

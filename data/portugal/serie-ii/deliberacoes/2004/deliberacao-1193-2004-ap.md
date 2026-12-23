@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,30 +90,30 @@ Ratificados os contratos de trabalho a termo certo, celebrados pelo período de 
 
 Centro de Saúde de Lousada:
 
-Ana Cristina Lemos Pereira - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Ana Isabel Ribeiro Peixoto - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Célia Fernanda Silva Soares - início em 1 e Março de 2004.
+[nome] - início em 1 e Março de 2004.
 
-Estela Luciana Cardoso Vieira - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Nuno Alexandre Batista Meireles - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas:
 
-Patrícia Cristina Fernandes Costa - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Raquel Susana Ferreira Guedes - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
 Centro de Saúde de Paredes:
 
-Alexandra Rosário Silva Seabra - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
-Cláudia Sofia Cunha Coelho - início em 3 de Março de 2004.
+[nome] - início em 3 de Março de 2004.
 
-Fernando Emanuel Oliveira Ferreira - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
-Fernado Alexandre Nunes Jesus - início em 3 de Março de 2004.
+[nome] - início em 3 de Março de 2004.
 
 9 de Junho de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

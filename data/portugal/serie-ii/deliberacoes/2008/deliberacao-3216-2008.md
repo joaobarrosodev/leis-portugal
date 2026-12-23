@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:975936:por
 title: Deliberação n.º 3216/2008
 short_title: null
-summary: Equiparação a bolseiro enfermeira Alexandra Jacinto
+summary: Equiparação a bolseiro enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 13.11.2008:
 
-Alexandra Rosa Guerreiro Rodrigues Jacinto, Enfermeira Graduada do Quadro deste Hospital - autorizada a equiparação a bolseiro a tempo parcial para o período de 06.01.2009 a Janeiro de 2010, no âmbito do curso de Pós-Licenciatura de Especialização em Enfermagem de Reabilitação.
+[nome], Enfermeira Graduada do Quadro deste Hospital - autorizada a equiparação a bolseiro a tempo parcial para o período de 06.01.2009 a Janeiro de 2010, no âmbito do curso de Pós-Licenciatura de Especialização em Enfermagem de Reabilitação.
 
-20 Novembro de 2008. - A Chefe de Repartição, Maria Noémia R Sequeira Santos.
+20 Novembro de 2008. - A Chefe de Repartição, [nome] R [nome].

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1540/2007
 
-Nos termos do disposto no n.º 2 do artigo 20.º do Estatuto do Instituto do Emprego e Formação Profissional, I. P. (IEFP, I. P.), aprovado em anexo à Portaria n.º 637/2007, de 30 de Maio, o conselho directivo, após audição do conselho de administração do IEFP, I. P., delibera nomear delegado regional do Norte o licenciado Avelino de Araújo Leite, delegado regional do Centro o licenciado Armando Manuel Nunes da Silva, delegada regional de Lisboa e Vale do Tejo a licenciada Catarina Isabel Santos Silva Campos, delegada regional do Alentejo a licenciada Ana Maria Férias Paixão Duarte, delegado regional do Algarve o licenciado Alberto Eduardo da Silva e Melo, subdelegados regionais do Norte a licenciada Ana Maria Martins Rodrigues e o licenciado José Manuel Almeida de Castro, subdelegados regionais do Centro o licenciado José Simões Soares e o licenciado João Evangelista Cleto Cravino, subdelegados regionais de Lisboa e Vale do Tejo o licenciado Vítor Hugo Santos Coelho e o licenciado Adelino Alberto Sá Bento Coelho, subdelegados regionais do Alentejo o licenciado Arnaldo Pereira Gonçalves Frade e o licenciado Carlos Alberto Martins Vintém e subdelegada regional do Algarve a licenciada Maria Fernanda Fontes Ferreira dos Santos.
+Nos termos do disposto no n.º 2 do artigo 20.º do Estatuto do Instituto do Emprego e Formação Profissional, I. P. (IEFP, I. P.), aprovado em anexo à Portaria n.º 637/2007, de 30 de Maio, o conselho directivo, após audição do conselho de administração do IEFP, I. P., delibera nomear delegado regional do Norte o licenciado [nome], delegado regional do Centro o licenciado [nome], delegada regional de Lisboa e Vale do Tejo a licenciada [nome], delegada regional do Alentejo a licenciada [nome], delegado regional do Algarve o licenciado [nome], subdelegados regionais do Norte a licenciada [nome] e o licenciado [nome], subdelegados regionais do Centro o licenciado [nome] e o licenciado [nome], subdelegados regionais de Lisboa e Vale do Tejo o licenciado [nome] e o licenciado [nome], subdelegados regionais do Alentejo o licenciado [nome] e o licenciado [nome] e subdelegada regional do Algarve a licenciada [nome].
 
 Em cumprimento do n.º 2 do artigo 20.º do citado Estatuto, o conselho directivo submete as presentes nomeações à aprovação do Secretário de Estado do Emprego e da Formação Profissional.
 

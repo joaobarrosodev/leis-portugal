@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 «Lista de classificação final:
 
-Prof. Doutor José Pedro Henriques de Figueiredo - 19,3 valores»
+Prof. [nome] - 19,3 valores»
 
 deve ler-se:
 
 «Lista de classificação final:
 
-Prof. Doutor José Pedro Henriques de Figueiredo - 19,4 valores.»
+Prof. [nome] - 19,4 valores.»
 
 23/12/2024. - O Diretor do Departamento de Gestão de Recursos Humanos, Carlos Gante.
 

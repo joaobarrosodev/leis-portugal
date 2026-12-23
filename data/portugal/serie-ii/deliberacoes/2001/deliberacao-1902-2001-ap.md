@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1902/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 7 de Agosto de 2001:
 
-Maria Luísa Beires Plácido Portal, enfermeira de nível 1, do quadro de pessoal deste Centro - autorizado o regresso da situação de licença sem vencimento de longa duração, com efeitos a partir de 1 de Agosto de 2001, nos termos do n.º 3 do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], enfermeira de nível 1, do quadro de pessoal deste Centro - autorizado o regresso da situação de licença sem vencimento de longa duração, com efeitos a partir de 1 de Agosto de 2001, nos termos do n.º 3 do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 4 de Outubro de 2001. - A Administradora-Delegada, Elizabete Castela.

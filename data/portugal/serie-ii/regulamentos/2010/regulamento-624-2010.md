@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 Dr. José Inácio Marques Eduardo, Presidente da Câmara Municipal de Lagoa (Algarve):
 
-Torna público que, a Assembleia Municipal, em sua sessão ordinária realizada no dia 28 de Junho de 2010, aprovou sob proposta da Câmara Municipal aprovada na reunião ordinária de 16 de Março de 2010 o "Regulamento e Tabela de Taxas e Licenças Municipais", cujo projecto foi nos termos do artigo 118.º do Código do Procedimento Administrativo submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no "Jornal Gazeta de Lagoa", em 2 de Abril de 2010 e no Diário da República, 2.ª série, n.º 64 de 1 de Abril de 2010
+Torna público que, a Assembleia Municipal, em sua sessão ordinária realizada no dia 28 de Junho de 2010, aprovou sob proposta da Câmara Municipal aprovada na reunião ordinária de 16 de Março de 2010 o "Regulamento e Tabela de Taxas e Licenças Municipais", cujo projecto foi nos termos do artigo 118.º do Código do Procedimento Administrativo submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no "Jornal [nome]", em 2 de Abril de 2010 e no Diário da República, 2.ª série, n.º 64 de 1 de Abril de 2010
 
 Estando assim cumpridos todos os requisitos necessários, a seguir se publica o mencionado Regulamento e respectivos anexos que entrará em vigor no dia seguinte à sua publicação no Diário da República.
 

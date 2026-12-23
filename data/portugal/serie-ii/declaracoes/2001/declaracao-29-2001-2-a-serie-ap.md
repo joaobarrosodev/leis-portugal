@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 29/2001 (2.ª série) - AP
 
-Declaração n.º 29/2001 (2.ª série) - AP. - Declaração de utilidade pública com carácter de urgência de expropriação. - Nos termos e para os efeitos do artigo 17.º, n.os 1 e 3, do Código das Expropriações, faz-se público que a Assembleia Municipal de Almeirim, reunida em sessão ordinária no dia 24 de Setembro de 2001, deliberou por unanimidade declaração de utilidade pública com carácter de urgência para efeitos de expropriação de um prédio urbano sito na Rua de Febo Moniz, 11, em Almeirim, composto de rés-do-chão para adega e quintal com 112 m2, descrito na Conservatória do Registo Predial sob o n.º 5028 da freguesia de Almeirim e inscrito na matriz urbana da mesma freguesia sob o artigo 885, de que é proprietário Alfredo Joaquim Venâncio Cantarrilha, conforme escritura de partilha celebrada a 18 de Maio de 1995, a fl. 53 v.º do livro n.º 501-D do Cartório Notarial de Almeirim, devendo a obra ter início em 30 de Outubro de 2001 e estar concluída até 31 de Janeiro de 2002, o que confere à Câmara Municipal de Almeirim a possibilidade de tomar posse administrativa do referido prédio.
+Declaração n.º 29/2001 (2.ª série) - AP. - Declaração de utilidade pública com carácter de urgência de expropriação. - Nos termos e para os efeitos do artigo 17.º, n.os 1 e 3, do Código das Expropriações, faz-se público que a Assembleia Municipal de Almeirim, reunida em sessão ordinária no dia 24 de Setembro de 2001, deliberou por unanimidade declaração de utilidade pública com carácter de urgência para efeitos de expropriação de um prédio urbano sito na Rua [morada], em Almeirim, composto de rés-do-chão para adega e quintal com 112 m2, descrito na Conservatória do Registo Predial sob o n.º [número] da freguesia de Almeirim e inscrito na matriz urbana da mesma freguesia sob o artigo [número], de que é proprietário [nome], conforme escritura de partilha celebrada a 18 de Maio de 1995, a fl. 53 v.º do livro n.º 501-D do Cartório Notarial de Almeirim, devendo a obra ter início em 30 de Outubro de 2001 e estar concluída até 31 de Janeiro de 2002, o que confere à Câmara Municipal de Almeirim a possibilidade de tomar posse administrativa do referido prédio.
 
 A urgência da declaração de utilidade pública justifica-se pela necessidade de encontrar alternativa de estacionamento dentro do centro da cidade, considerando que em breve se irão iniciar as obras de construção do parque estacionamento subterrâneo do Largo de Lourenço de Carvalho o que, no imediato, resultará na perda de um grande número de lugares de estacionamento no centro cívico da cidade.
 

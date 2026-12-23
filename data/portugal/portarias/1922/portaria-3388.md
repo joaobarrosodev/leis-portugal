@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3388-1922-208022
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3388-1922-208022
+  content_url: https://files.diariodarepublica.pt/1s/1922/11/24600/14031403.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:29:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f26a578938cfebee9ce852de515562c20f7ea53dc18ea2c20a984c57bf6c7c51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:29:01Z'
+  checked_at: '2026-12-23T14:46:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3388
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/24600/14031403.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/24600/14031403.pdf)
+
+Querendo demonstrar o interôêsse que sempre mereceu ao país a institaição do tiro civil, como base essencial 'do exército miliciano, e prestar sentida homenagem à memória do ilustre e infatigável propagandista dessa ' instituíção, inteligente e activo reformador da nossa carreira de tiro de Pedrouços e devotado organizador dos concorsos anuais de tiro: manda o Govêrno da Repúhlica Portuguesa, pelo Ministro da Guerra, que à carreira de tiro de Pedronços seja dado o nome de «Carreira de Tiro Tenonte-coronel Ducla Soares». :
+
+Paços do Govêrno da República, 28 de Novembro de 1922.— António Xavier Correta Barreto.

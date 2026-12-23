@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -197,7 +199,7 @@ g) «Titular de dados»: Pessoa singular identificada ou identificável a quem o
 
 ###### Artigo 4.º — Responsável pelo Tratamento
 
-O responsável pelo tratamento dos dados é a Freguesia de Boliqueime, contactável através do site https://www.freguesiadeboliqueime.pt ou via correio eletrónico geral@freguesiadeboliqueime.pt, ou pelo telefone:+351 289366295 e ainda presencialmente.
+O responsável pelo tratamento dos dados é a Freguesia de Boliqueime, contactável através do site https://www.freguesiadeboliqueime.pt ou via correio eletrónico geral@freguesiadeboliqueime.pt, ou pelo telefone:+[número] e ainda presencialmente.
 
 ###### Artigo 5.º — Encarregado de Proteção de Dados
 
@@ -865,9 +867,9 @@ O(A) Funcionário(a)
 
 ## ANEXO I - C — Informação sobre o tratamento de dados e direitos dos titulares
 
-Responsável pelo tratamento de dados pessoais: Freguesia de Boliqueime, com sede na Rua Dr. João Baptista Ramos Faísca, n.º 29 1.º ― 8100-070 Boliqueime, contactável através do Website www.freguesiadeboliqueime.pt ou correio eletrónico: geral@freguesiadeboliqueime.pt ou pelo telefone n.º 289 366 295, ou ainda presencialmente no horário de funcionamento da Freguesia de Boliqueime.
+Responsável pelo tratamento de dados pessoais: Freguesia de Boliqueime, com sede na Rua Dr. João Baptista Ramos Faísca, n.º 29 1.º ― 8100-070 Boliqueime, contactável através do Website www.freguesiadeboliqueime.pt ou correio eletrónico: geral@freguesiadeboliqueime.pt ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Freguesia de Boliqueime.
 
-Encarregado de proteção de dados: O encarregado de proteção de dados da Freguesia de Boliqueime, contactável através do correio eletrónico: dpo@freguesiadeboliqueime.pt ou pelo telefone n.º 289 366 295, ou ainda presencialmente no horário de funcionamento da Freguesia de Boliqueime.
+Encarregado de proteção de dados: O encarregado de proteção de dados da Freguesia de Boliqueime, contactável através do correio eletrónico: dpo@freguesiadeboliqueime.pt ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Freguesia de Boliqueime.
 
 Finalidade do tratamento: A tramitação nos serviços da freguesia, por exigência legal, de procedimentos administrativos ou contratuais seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1025,7 +1027,7 @@ Contactos eletrónicos com a Freguesia: Os contactos eletrónicos devem ser util
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Freguesia, na prossecução das suas obrigações legais.
 
-Responsável pelo tratamento: Freguesia de Boliqueime, contactável através do Website http://www.freguesiadeboliqueime.pt ou do e-mail: geral@freguesiadeboliqueime.pt ou do telefone: 289 366 295 ou ainda, presencialmente, na morada indicada.
+Responsável pelo tratamento: Freguesia de Boliqueime, contactável através do Website http://www.freguesiadeboliqueime.pt ou do e-mail: geral@freguesiadeboliqueime.pt ou do telefone: [número] ou ainda, presencialmente, na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços da Freguesia, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O cumprimento pela Freguesia das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública enquanto órgão de administração pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1067,7 +1069,7 @@ O(A) Titular
 
 Responsável pelo tratamento: Freguesia de Boliqueime
 
-Encarregado de Proteção de Dados: O Encarregado de Proteção de Dados da Freguesia, contactável através do correio eletrónico: dpo@freguesiadeboliqueime.pt ou pelo telefone n.º 289 366 295, ou ainda presencialmente no horário de funcionamento da Freguesia.
+Encarregado de Proteção de Dados: O Encarregado de Proteção de Dados da Freguesia, contactável através do correio eletrónico: dpo@freguesiadeboliqueime.pt ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Freguesia.
 
 Finalidade do tratamento de dados: A tramitação nos serviços da freguesia, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 

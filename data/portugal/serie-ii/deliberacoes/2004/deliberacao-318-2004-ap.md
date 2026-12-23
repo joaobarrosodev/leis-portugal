@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 318/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 30 de Outubro de 2003, ratificado pelo conselho de administração da Administração Regional de Saúde do Centro em 8 de Janeiro de 2004:
 
-Sónia Alexandra Elias Conceição Sousa Santos Teixeira, assistente administrativa - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com este Centro Hospitalar com efeitos de 1 de Novembro de 2003 a 31 de Janeiro de 2004.
+[nome], assistente administrativa - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com este Centro Hospitalar com efeitos de 1 de Novembro de 2003 a 31 de Janeiro de 2004.
 
 26 de Janeiro de 2004. - A Vogal Executiva do Conselho de Administração, Maria do Rosário S. Sabino.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -98,7 +100,7 @@ Ordem do Mérito
 
 Grã-Cruz
 
-Embaixador Nuno Vaultier Mathias.
+[nome].
 
 Por alvará de 29 de dezembro de 2021:
 
@@ -106,13 +108,13 @@ Ordem Militar de Avis
 
 Grande-Oficial
 
-Coronel Pedro Miguel do Vale Cruz.
+Coronel [nome].
 
 Ordem do Mérito
 
 Grande-Oficial
 
-Dr.ª Vanda Maria Dias Stelzer Sequeira.
+Dr.ª [nome].
 
 Por alvará de 27 de dezembro de 2021:
 
@@ -120,7 +122,7 @@ Ordem do Mérito
 
 Membro Honorário
 
-DEHONIANOS - Província Portuguesa dos Sacerdotes do Coração de Jesus.
+DEHONIANOS - Província Portuguesa dos [nome].
 
 Por alvará de 14 de dezembro de 2021:
 
@@ -128,7 +130,7 @@ Ordem da Instrução Pública
 
 Grã-Cruz
 
-Dr. Fernando Soares Gomes da Silva.
+Dr. [nome].
 
 Por alvará de 6 de dezembro de 2021:
 
@@ -144,7 +146,7 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Dr. João Maurício Fernandes Salgueiro.
+Dr. [nome].
 
 Por Alvará de 4 de dezembro de 2021:
 
@@ -152,7 +154,7 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Fernando de Sousa Botelho de Albuquerque.
+[nome].
 
 Por alvará de 30 de novembro de 2021:
 
@@ -160,7 +162,7 @@ Ordem do Mérito
 
 Grã-Cruz
 
-Dr. Francisco José Queiroz de Barros de Lacerda.
+Dr. [nome].
 
 Por alvará de 25 de novembro de 2021:
 
@@ -178,13 +180,13 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Prof. Doutor António Manuel da Cruz Serra.
+Prof. [nome].
 
 Ordem da Liberdade
 
 Grã-Cruz
 
-Dr.ª Joana Morais Sarmento de Barros do Nascimento Baptista.
+Dr.ª [nome].
 
 Por alvará de 22 de novembro de 2021:
 
@@ -192,21 +194,21 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Mário Costa Martins de Carvalho.
+[nome].
 
 Por alvará de 16 de novembro de 2021:
 
-Ordem Militar de Sant'Iago da Espada
+Ordem Militar de Sant'[nome]
 
 Grã-Cruz
 
-Prof. Doutor José Augusto Rodrigues França, a título póstumo.
+Prof. [nome], a título póstumo.
 
 Ordem do Mérito
 
 Grã-Cruz
 
-Embaixador Jaume Serra Serra.
+[nome].
 
 Por alvará de 7 de novembro de 2021:
 
@@ -214,7 +216,7 @@ Ordem do Mérito
 
 Comendador
 
-Engenheiro Bernardo José Ferreira Reis.
+Engenheiro [nome].
 
 Por alvará de 27 de outubro de 2021:
 
@@ -222,7 +224,7 @@ Ordem do Mérito
 
 Oficial
 
-Hipólito Rodrigues Branco
+[nome]
 
 Por alvará de 23 de outubro de 2021:
 
@@ -238,21 +240,21 @@ Ordem Militar de Avis
 
 Grande-Oficial
 
-Major-General Rui José dos Santos Pedroso Pinheiro de Freitas.
+Major-General [nome].
 
 Comendador
 
-Tenente-Coronel Maria Isabel Correia Pinto da Rocha Sousa.
+Tenente-Coronel [nome].
 
-Tenente-Coronel Paulo Manuel Correia Rodrigues Alves.
+Tenente-Coronel [nome].
 
 Oficial
 
-Major António Joaquim Lopes Casadinho.
+Major [nome].
 
 Cavaleiro
 
-Capitão Carlos Augusto Martins Policarpo.
+[nome].
 
 Por alvará de 3 de dezembro de 2019:
 
@@ -268,4 +270,4 @@ Ordem do Mérito
 
 Grã-Cruz
 
-Embaixador António Pedro da Vinha Rodrigues da Silva.
+[nome].

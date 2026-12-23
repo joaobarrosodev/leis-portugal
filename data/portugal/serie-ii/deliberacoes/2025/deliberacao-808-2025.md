@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Nos termos do n.º 2 do artigo 1.º da Portaria n.º 267/2012, de 31 de agosto, alterada pela Portaria n.º 306/2015, de 23 de setembro e pela [Portaria n.º 4/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/4-2025-901998026), de 3 de janeiro, que, em desenvolvimento do [Decreto-Lei n.º 46/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2012-542588), de 24 de fevereiro, aprovou os Estatutos do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P., e com a aprovação do novo Regulamento Interno do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P., em anexo à [Deliberação n.º 395-A/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/395-a-2025-910933620), de 14 de março, que prevê a criação, modificação ou extinção de unidades orgânicas flexíveis, integradas ou não nas Direções, em aditamento à [Deliberação n.º 126/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/126-2025-905121152), de 28 de janeiro, o Conselho Diretivo do INFARMED, I. P., delibera o seguinte:
 
-1 - Delegar, com a faculdade de subdelegar, no seu vice-presidente, Dr. Carlos Lima Alves, as competências relativas à esfera de intervenção da Unidade de Investigação Clínica (UIC).
+1 - Delegar, com a faculdade de subdelegar, no seu vice-presidente, Dr. [nome], as competências relativas à esfera de intervenção da Unidade de Investigação Clínica (UIC).
 
 2 - No caso de ausência, falta ou impedimento do vice-presidente, ficam subdelegadas no presidente as competências referidas no número anterior.
 

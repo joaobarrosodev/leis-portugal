@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 346/2005 (2.ª série)
 
-Portaria n.º 346/2005 (2.ª série). - O Dr. José Luís Nogueira de Brito desempenhou o mandato de presidente nacional da Cruz Vermelha Portuguesa desde Julho de 2003 com dedicação, zelo e elevado empenho. Sublinho a competência e a sobriedade com que, desinteressadamente, exerceu esta ímpar função.
+Portaria n.º 346/2005 (2.ª série). - O Dr. [nome] desempenhou o mandato de presidente nacional da Cruz Vermelha Portuguesa desde Julho de 2003 com dedicação, zelo e elevado empenho. Sublinho a competência e a sobriedade com que, desinteressadamente, exerceu esta ímpar função.
 
 Dotado de elevadas qualidades pessoais e humanas aliadas a um profissionalismo exemplar foi o garante do sucesso de um mandato exemplar na Cruz Vermelha Portuguesa.
 
@@ -94,10 +96,10 @@ Estas suas características de elevada competência profissional, profundos conh
 
 Fazendo jus às suas extraordinárias qualidades profissionais e pessoais, e ainda fruto de uma carreira com provas dadas no desempenho de funções da mais alta responsabilidade, foi possível criar as condições necessárias para que fosse reconhecido o trabalho desenvolvido durante a sua presidência na Cruz Vermelha Portuguesa, tanto nas áreas social como na institucional e na financeira.
 
-É assim de elementar justiça realçar as características de altíssimo profissionalismo e competência pessoal que o Dr. Nogueira de Brito colocou no exigente cumprimento das funções de presidente da Cruz Vermelha Portuguesa. Estas suas características aliadas a um elevado sentido de bem servir creditam-no como um colaborador de elevadíssimo mérito.
+É assim de elementar justiça realçar as características de altíssimo profissionalismo e competência pessoal que o Dr. [nome] colocou no exigente cumprimento das funções de presidente da Cruz Vermelha Portuguesa. Estas suas características aliadas a um elevado sentido de bem servir creditam-no como um colaborador de elevadíssimo mérito.
 
 Assim:
 
-Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe o Dr. José Luís Nogueira de Brito.
+Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe o Dr. [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

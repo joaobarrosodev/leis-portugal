@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1874/2009
 
-Carlos Manuel Lopes Raimundo, Director do Agrupamento, nomeia para o cargo de Adjunta do Director, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, Cristina Maria Nascimento Cavaco Neto, com início a 02 de Junho de 2009.
+[nome], Director do Agrupamento, nomeia para o cargo de Adjunta do Director, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, [nome], com início a 02 de Junho de 2009.
 
 25 de Junho de 2009. - O Director, Carlos Manuel Lopes Raimundo.
 

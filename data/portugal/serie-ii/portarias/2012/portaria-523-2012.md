@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,41 +98,41 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 9878-B/2012, de 20 de julho, dos Ministros de Estado e das Finanças e da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os guardas-marinhas da classe de engenheiros navais:
 
-20005, Germano Gonçalves Capela;
+[número], [nome];
 
-20605, João Guilherme Cercas Filipe;
+[número], [nome];
 
-22305, Nuno Alexandre Antunes Martins Pessanha Santos;
+[número], [nome];
 
-21805, Carlos Manuel Pimenta Imperadeiro;
+[número], [nome];
 
-24905, Ricardo Filipe Torpes Limão;
+[número], [nome];
 
-22505, Tiago Miguel Cunha Gomes;
+[número], [nome];
 
-22905, Tiago Manuel Alves Rodrigues;
+[número], [nome];
 
-22605, Artur Baptista Claro;
+[número], [nome];
 
-26005, Pedro Lino Santana;
+[número], [nome];
 
-24904, Sandro Filipe Perdigão Lemos;
+[número], [nome];
 
-23505, Carlos Jorge Martelo Correia;
+[número], [nome];
 
-21604, David Miguel Albino Pina;
+[número], [nome];
 
-22805, Miguel José Roxo Felício;
+[número], [nome];
 
-27004, Pedro Alexandre de Jesus Rodrigues;
+[número], [nome];
 
-26704, Diogo António Correia de Oliveira;
+[número], [nome];
 
-23204, João Francisco Pedro Graça da Mota;
+[número], [nome];
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de outubro de 2012, data a partir da qual lhes conta a respetiva antiguidade de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele Estatuto. A promoção produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos do n.º 1 e n.º 3 do artigo 20.º-A da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pela [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 21704, segundo-tenente da classe de engenheiros navais João Daniel Santos Gardete.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de engenheiros navais [nome].
 
 27 de setembro de 2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

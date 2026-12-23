@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3188692:por
 title: Portaria n.º 797/2009
 short_title: null
-summary: Concede a medalha da Defesa Nacional ao TCOR João Caldas
+summary: Concede a medalha da Defesa Nacional ao TCOR [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 797/2009
 
-Atento o louvor concedido pelo director do Instituto de Estudos Superiores Militares ao tenente-coronel PILAV NIP 074398-E, João Manuel Cardeiro Caldas, em 8 de Julho de 2009;
+Atento o louvor concedido pelo director do Instituto de Estudos Superiores Militares ao tenente-coronel PILAV NIP [número], [nome], em 8 de Julho de 2009;
 
-Considerando que os serviços prestados pelo tenente-coronel PILAV João Manuel Cardeiro Caldas cumprem a finalidade expressa no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
+Considerando que os serviços prestados pelo tenente-coronel PILAV [nome] cumprem a finalidade expressa no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
 
-Concedo, sob proposta do director do Instituto de Estudos Superiores Militares, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento ainda o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do mesmo diploma, a medalha da Defesa Nacional de 2ª classe ao tenente-coronel PILAV NIP 074398-E, João Manuel Cardeiro Caldas.
+Concedo, sob proposta do director do Instituto de Estudos Superiores Militares, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento ainda o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do mesmo diploma, a medalha da Defesa Nacional de 2ª classe ao tenente-coronel PILAV NIP [número], [nome].
 
 30 de Julho de 2009. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.
 

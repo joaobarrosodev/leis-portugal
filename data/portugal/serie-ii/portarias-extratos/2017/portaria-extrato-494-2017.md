@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:114424588:por
 title: Portaria (extrato) n.º 494/2017
 short_title: null
-summary: Portaria referente à designação do Dr. António José Albuquerque Alvaleide como representante da Associação Portuguesa
-  de Seguradores na comissão de acompanhamento do Fundo de Acidentes de Trabalho e à cessação de funções na mesma comissão
-  do Dr. Tomé Pedroso
+summary: Portaria referente à designação do Dr. [nome] como representante da Associação Portuguesa de Seguradores na comissão
+  de acompanhamento do Fundo de Acidentes de Trabalho e à cessação de funções na mesma comissão do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +102,11 @@ validation:
 
 # Portaria (extrato) n.º 494/2017
 
-Pela [Portaria n.º 1156/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1156-2003-484090), publicada no Diário da República n.º 202, 2.ª série, de 2 de setembro de 2003, foi nomeado o Dr. Tomé Pedroso como representante da Associação Portuguesa de Seguradores na comissão de acompanhamento do Fundo de Acidentes de Trabalho.
+Pela [Portaria n.º 1156/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1156-2003-484090), publicada no Diário da República n.º 202, 2.ª série, de 2 de setembro de 2003, foi nomeado o Dr. [nome] como representante da Associação Portuguesa de Seguradores na comissão de acompanhamento do Fundo de Acidentes de Trabalho.
 
 Revelando-se necessário proceder à substituição deste membro, mostra-se necessário alterar a constituição da comissão de acompanhamento do Fundo de Acidentes do Trabalho.
 
-Atento o exposto, manda o Governo, pelo Secretário de Estado Adjunto e das Finanças, nos termos do disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de abril, e da alínea j) do n.º 5 do [Despacho n.º 3493/2017](https://diariodarepublica.pt/dr/detalhe/despacho/3493-2017-106929978), publicado no Diário da República, 2.ª série, n.º 81, de 26 de abril, que a comissão de acompanhamento do Fundo de Acidentes de Trabalho passe a integrar o Dr. António José Albuquerque Alvaleide, como representante da Associação Portuguesa de Seguradores, cessando funções na mesma comissão o Dr. Tomé Pedroso.
+Atento o exposto, manda o Governo, pelo Secretário de Estado Adjunto e das Finanças, nos termos do disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de abril, e da alínea j) do n.º 5 do [Despacho n.º 3493/2017](https://diariodarepublica.pt/dr/detalhe/despacho/3493-2017-106929978), publicado no Diário da República, 2.ª série, n.º 81, de 26 de abril, que a comissão de acompanhamento do Fundo de Acidentes de Trabalho passe a integrar o Dr. [nome], como representante da Associação Portuguesa de Seguradores, cessando funções na mesma comissão o Dr. [nome].
 
 29 de novembro de 2017. - O Secretário de Estado Adjunto e das Finanças, Ricardo Emanuel Martins Mourinho Félix.
 

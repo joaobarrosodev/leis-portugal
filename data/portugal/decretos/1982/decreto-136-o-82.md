@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:676777:por
 title: Decreto n.º 136-O/82
 short_title: null
-summary: Comuta a pena residual de prisão maior aplicada a Arménio da Purificação Caseiro
+summary: Comuta a pena residual de prisão maior aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -91,7 +91,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena residual de 14 anos, 4 meses e 24 dias de prisão maior, aplicada a Arménio da Purificação Caseiro pelo Acórdão de 16 de Dezembro de 1978 do Tribunal Judicial da Comarca de Mirandela, proferido no processo n.º 274/78, para a pena de 12 anos, 4 meses e 24 dias de prisão maior, sem prejuízo do perdão cominado na [Lei n.º 17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho.
+É comutada a pena residual de 14 anos, 4 meses e 24 dias de prisão maior, aplicada a [nome] pelo Acórdão de 16 de Dezembro de 1978 do Tribunal Judicial da Comarca de Mirandela, proferido no processo n.º [número], para a pena de 12 anos, 4 meses e 24 dias de prisão maior, sem prejuízo do perdão cominado na [Lei n.º 17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho.
 
 Assinado em 22 de Dezembro de 1982.
 

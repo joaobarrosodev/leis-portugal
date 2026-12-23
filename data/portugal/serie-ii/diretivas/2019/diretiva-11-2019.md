@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,7 +159,7 @@ Foram ouvidos os interessados. Nestes termos, ao abrigo do artigo 31.º dos Esta
 
 3 - A presente Diretiva entra em vigor no dia seguinte à sua publicação no Diário da República, sem prejuízo da sua divulgação prévia na página da ERSE na internet, produzindo efeitos a 1 de maio de 2019.
 
-11 de abril de 2019. - Pelo Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+11 de abril de 2019. - Pelo Conselho de Administração: [nome] - [nome] - [nome].
 
 ## ANEXO — Termos e Condições do Mecanismo de Venda de Energia Elétrica da Produção em Regime Especial por Parte de Comercializador de Último Recurso
 

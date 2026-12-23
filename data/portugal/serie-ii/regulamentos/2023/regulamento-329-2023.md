@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ O investimento previsto numa recuperação económica que se pretende baseada na
 
 O contributo da formação superior para a elevação social de jovens de territórios económica e socialmente desfavorecidos, constrangidos por discriminações múltiplas (meta assumida no Plano nacional «Portugal contra o Racismo», que prevê, neste âmbito, a mobilização de candidaturas de IES que contemplem incentivos ou medidas destinadas a estudantes oriundos/as de escolas TEIP), conforme previsto no Apelo à mobilização das Instituições do Ensino Superior para o Impulso Jovens STEAM na área da igualdade e não discriminação, subscrito pela Secretária de Estado para a Cidadania e a Igualdade, de 4 de agosto de 2021;
 
-O intuito de aumento da graduação superior de jovens em áreas STEAM subjacente ao Aviso N.º 01/PRR/2021, incluindo a adoção de medidas concretas para incentivar o ingresso de mulheres estudantes no Ensino Superior, reconhecido na comunidade U.Porto pelo facto de permanecerem masculinizadas áreas como o desporto, as engenharias e, de forma menos pronunciada, as ciências (vide resultados do «Relatório Final GIA.UP - Gender Impact Assessment UPorto 2021», da autoria de LOPES e FREITAS);
+O intuito de aumento da graduação superior de jovens em áreas STEAM subjacente ao Aviso N.º 01/PRR/2021, incluindo a adoção de medidas concretas para incentivar o ingresso de mulheres estudantes no Ensino Superior, reconhecido na comunidade U.Porto pelo facto de permanecerem masculinizadas áreas como o desporto, as engenharias e, de forma menos pronunciada, as ciências (vide resultados do «Relatório [nome].UP - Gender Impact Assessment UPorto 2021», da autoria de [nome]);
 
 As metas nacionais de alcance de 60 % dos jovens de 20 anos a participar no Ensino Superior a 2030 e de 50 % de graduados do ensino superior entre a população de 30-34 anos no período homólogo (quando em 2020 era 51 % e 47 %, respetivamente), bem como o aumento em cinco vezes do número de adultos em formação ao longo da vida, em articulação com empregadores.
 

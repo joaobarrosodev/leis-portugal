@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Declaração de rectificação n.º 1475/2009
 
-Por ter sido publicado com inexactidão o despacho n.º 4410/2007, de 12 de Março, publicado no Diário da República, 2.ª série, n.º 50, de 12 de Março de 2007, relativo à desafectação do domínio público ferroviário, sob gestão da REFER, E. P., de uma parcela de terreno, rectifica-se que, no n.º 1, onde se lê «do artigo rústico 339, da secção L» deve ler-se «do artigo rústico 339, da secção B».
+Por ter sido publicado com inexactidão o despacho n.º 4410/2007, de 12 de Março, publicado no Diário da República, 2.ª série, n.º 50, de 12 de Março de 2007, relativo à desafectação do domínio público ferroviário, sob gestão da REFER, E. P., de uma parcela de terreno, rectifica-se que, no n.º 1, onde se lê «do artigo rústico [número], da secção L» deve ler-se «do artigo rústico [número], da secção B».
 
 4 de Junho de 2009. - O Secretário-Geral, Santos Cardoso.
 

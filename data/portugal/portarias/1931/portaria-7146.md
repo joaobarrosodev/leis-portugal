@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7146-1931-530003
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7146-1931-530003
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/16000/15001500.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:14:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bbccb68e5421bfc38f5db7accd7fd200836fb603b3bd22ae9205ee3d721a865f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:14:52Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7146
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/16000/15001500.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/16000/15001500.pdf)
+
+Tendo o artigo 103.º do decreto n.º 10:191, de 17 de Outubro de 1924, criado o cargo «de ecónomo do serviço radiotelegráfico da armada;
+
+Havendo necessidade de fixar a gratificação que corresponde à nova comissão de serviço em terra;
+
+Sob proposta da Comissão Permanente Liquidatária de Responsabilidades, ouvida por fôrça do disposto no $ qo artigo 21.º do decreto n.º 5:571, de 10 de Maio de 1919:
+
+Manda o Govêrno da República Pcrtuguesa, pelo Ministro da Marinha; que o referido cargo se considere descrito na alínea m) da tabela anexa ao decreto n.º 9:820, de 18 de Junho de 1924.
+
+Paços do Govêrno da República, 18 de Julho de 1931. — O Ministro da Marinha, Luiz António de Magalhãis Correia.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1104/2006
 
-Por deliberação do conselho de administração de 24 de Maio de 2006, foi reconduzido como director do Departamento de Pediatria José de Deus Lourenço Gomes, chefe de serviço de pediatria médica, nos termos do n.º 3 do artigo 42.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a redacção introduzida pelo n.º 1 do artigo 41.º do [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro, funções que desempenha desde 15 de Julho de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 24 de Maio de 2006, foi reconduzido como director do Departamento de Pediatria [nome], chefe de serviço de pediatria médica, nos termos do n.º 3 do artigo 42.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a redacção introduzida pelo n.º 1 do artigo 41.º do [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro, funções que desempenha desde 15 de Julho de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Julho de 2006. - O Vogal Executivo do Conselho de Administração, António Paul.

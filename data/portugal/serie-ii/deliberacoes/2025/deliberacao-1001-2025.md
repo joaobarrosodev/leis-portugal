@@ -4,7 +4,7 @@ id: pt:dre:927634619:por
 title: Deliberação n.º 1001/2025
 short_title: null
 summary: Designação, em regime de substituição, no cargo de administradora da Administração da Região Hidrográfica do Tejo
-  e Oeste da Agência Portuguesa do Ambiente, IP (APA, IP) da mestre Maria Teresa Carvalhal Ponce Álvares Vieira.
+  e Oeste da Agência Portuguesa do Ambiente, IP (APA, IP) da mestre [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação n.º 1001/2025
 
-Designação, em regime de substituição, no cargo de Administradora da Administração da Região Hidrográfica do Tejo e Oeste da Agência Portuguesa do Ambiente, I. P. (APA, I. P.) da Mestre Maria Teresa Carvalhal Ponce Álvares Vieira
+Designação, em regime de substituição, no cargo de Administradora da Administração da Região Hidrográfica do Tejo e Oeste da Agência Portuguesa do Ambiente, I. P. (APA, I. P.) da Mestre [nome]
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelos [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto, [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro, [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7 de dezembro e [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -115,7 +117,7 @@ Considerando a vacatura do lugar de Administrador da Administração da Região 
 
 O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, da Mestre Maria Teresa Carvalhal Ponces Álvares Vieira, no cargo de Administradora da Administração da Região Hidrográfica do Tejo e Oeste;
+Proceder à designação, em regime de substituição, da Mestre [nome], no cargo de Administradora da Administração da Região Hidrográfica do Tejo e Oeste;
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -127,54 +129,6 @@ A presente deliberação foi aprovada na reunião do Conselho Diretivo da APA, I
 
 Síntese curricular
 
-Dados pessoais:
-
-Nome: Maria Teresa de Carvalhal Soares Ponce Álvares Vieira
-
-Data de Nascimento: 25 de fevereiro de 1965
-
-Habilitações académicas:
-
-Licenciada em Engenharia Biofísica pela Universidade de Évora (1993).
-
-Mestre em Hidráulica e Recursos Hídricos pelo Instituto Superior Técnico (1997).
-
-Estudos Avançados em Restauro e Gestão Fluvial pela Universidade Técnica de Lisboa Programa Doutoral com coordenação conjunta do Instituto Superior Técnico, Instituto Superior de Agronomia e Faculdade de Arquitetura, em articulação com a Universidade da Califórnia, Berkeley e a Universidade Complutense de Madrid (2011).
-
-Formação complementar:
-
-Programa de Formação em Gestão Pública (FORGEP), promovido pelo INA (2018).
-
-Formação profissional na área da Gestão da Qualidade, Normas ISO e Auditorias Internas (ações promovidas pela Iberogestão e INA, em 2010, 2011, 2013 e 2014).
-
-Inteligência Artificial na Administração Pública na sociedade e serviços públicos, promovido pelo INA (2025).
-
-Liderança promotora de bem-estar, Carla Rocha Comunicação, formação de dirigentes no âmbito da Norma 4552/2022 (Conciliação entre a Vida Profissional, Pessoal e Familiar) e da certificação do Sistema de Gestão do Bem-Estar dos trabalhadores da APA (2024).
-
-Gestão Stress Profissional, promovido pela SGA e Significado (2020).
-
-Cursos teórico-práticos de equipamentos de monitorização de Recursos Hídricos e Topobatimetria (entre 1998 e 2001).
-
-Formação em Sistemas de Informação Geográfica, Análise Espacial de Dados para as Ciências de Ambiente, Gestão de Bases de Dados Geográficas, ArcGIS online, entre outros.
-
-Atividade profissional:
-
-Chefe de Divisão de Ordenamento e Valorização do Departamento do Litoral e Proteção Costeira (DLPC/DOV) de 1 de agosto de 2015 a dezembro de 2019 e de abril de 2022 à presente data.
-
-Diretora de Departamento (Litoral e Proteção Costeira) em regime de substituição, de janeiro de 2020 a março de 2022.
-
-Técnica Superior da Divisão de Ordenamento e Valorização do Departamento do Litoral e Proteção Costeira (DLPC/DOV), de maio de 2012 a julho de 2015.
-
-Chefe de Gabinete de Sistemas de Informação da ARH Tejo, I. P., de fevereiro de 2011 a maio de 2012.
-
-Responsável da Qualidade do processo de implementação do Sistema de Gestão da Qualidade da ARH do Tejo, I. P. no âmbito da Norma NP EN ISO 9001:2008.
-
-Técnica Superior do Departamento de Planeamento, Informação e Comunicação e Gabinete do Estado das Águas da ARH do Tejo, I. P., de outubro de 2008 a fevereiro de 2011.
-
-Técnica Superior da Divisão de Administração de Utilizações do Departamento de Ordenamento e Regulação do Domínio Hídrico (DORDH/DAU), de setembro de 2007 a setembro de 2008.
-
-Técnica Superior da Divisão de Estudos e Avaliação da Direção de Serviços de Utilizações do Domínio Hídrico (DSUDH/DEA), de maio de 2005 a julho de 2007, integrada no Secretariado Técnico da Comissão de Acompanhamento Ambiental das Infraestruturas de Alqueva (CAIA).
-
-Técnica Superior da Direção de Serviços de Recursos Hídricos do INAG, I. P., de março de 1992 a abril de 2005.
+[…]
 
 319374775

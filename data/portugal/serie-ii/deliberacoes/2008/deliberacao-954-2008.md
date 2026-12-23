@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,15 +119,15 @@ Deliberação de delegação de competências do conselho directivo do Instituto
 
 O conselho directivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a Orgânica do Instituto do Emprego e Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., e do estabelecido nos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo, delibera delegar em cada um dos delegados regionais a seguir indicados:
 
-Licenciado Avelino de Araújo Leite - Região Norte;
+Licenciado [nome] - Região Norte;
 
-Licenciado Armando Manuel Nunes da Silva - Região Centro;
+Licenciado [nome] - Região Centro;
 
-Licenciada Catarina Isabel Santos Silva Campos - Região Lisboa e Vale do Tejo;
+Licenciada [nome] - Região Lisboa e Vale do Tejo;
 
-Licenciada Ana Maria Férias Paixão Duarte - Região Alentejo;
+Licenciada [nome] - Região Alentejo;
 
-Licenciado Alberto Eduardo da Silva e Melo - Região Algarve:
+Licenciado [nome] - Região Algarve:
 
 competência para, no âmbito das respectivas regiões, exercerem os seguintes poderes:
 
@@ -271,6 +273,6 @@ e) O cumprimento das instruções emanadas do conselho directivo.
 
 5.6 - A presente delegação de competências é de aplicação imediata, considerando-se expressamente ratificados pelo conselho directivo os actos que se mostrem conformes, praticados pelos delegados até à presente data.
 
-5.7 - Consideram-se ainda expressamente ratificados pelo conselho directivo os actos praticados pelo dirigente, Engenheiro Rui Sílvio Tenreiro Patrício, desde que esses actos se mostrem conformes com a presente delegação de competências.
+5.7 - Consideram-se ainda expressamente ratificados pelo conselho directivo os actos praticados pelo dirigente, Engenheiro [nome], desde que esses actos se mostrem conformes com a presente delegação de competências.
 
 24 de Março de 2008. - Pelo Conselho Directivo, Isabel Maria de Araújo Flor Brites Lopes.

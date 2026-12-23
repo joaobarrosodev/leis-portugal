@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,11 +151,11 @@ Neste sentido, ao abrigo do disposto no artigo 13.º, artigo 14.º, artigo 337.�
 
 Pelo Empregador Público:
 
-Joaquim António Lopes Serrão, Presidente da Junta de Freguesia de Sines.
+[nome], Presidente da Junta de Freguesia de Sines.
 
 Pelo STAL:
 
-Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins - com sede Nacional na Rua D. Luís I, n.º 20 F, 1249-126 Lisboa, contribuinte n.º 500912742, é, neste ato, de acordo com a credencial assinada pelos membros da Direção Nacional, José Joaquim de Miranda Correia, Presidente do Sindicato e João Carlos Quintino Samina Coelho, Vice Tesoureiro do Sindicato representados por Ricardo Jorge Oliveira Balona, Dirigente Nacional e José Agostinho Rodrigues Santana, Dirigente Nacional.
+Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins - com sede Nacional na Rua D. Luís I, n.º 20 F, 1249-126 Lisboa, contribuinte n.º 500912742, é, neste ato, de acordo com a credencial assinada pelos membros da Direção Nacional, [nome], Presidente do Sindicato e [nome], Vice Tesoureiro do Sindicato representados por [nome], Dirigente Nacional e [nome], Dirigente Nacional.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -655,15 +657,15 @@ Pelo Empregador Público:
 
 Pela Freguesia de Sines:
 
-O Presidente da Junta de Freguesia, Joaquim António Lopes Serrão.
+O Presidente da Junta de Freguesia, [nome].
 
 Pela Associação Sindical:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Ricardo Jorge Oliveira Balona, na Qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
+[nome], na Qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
-José Agostinho Rodrigues Santana, na Qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
+[nome], na Qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
 Depositado em 22 de novembro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 173/2018, a fl. 97 do Livro n.º 2.
 

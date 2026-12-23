@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Deliberação
 
 Ponto 2.3 - Apresentação, discussão e votação da proposta da Câmara sobre a 5.ª alteração ao Plano Diretor Municipal de Pombal.
 
-O Senhor Presidente da Assembleia deu a palavra ao Senhor Vice-Presidente da Câmara que usou da palavra como se segue:
+O Senhor Presidente da Assembleia deu a palavra ao Senhor [nome] que usou da palavra como se segue:
 
 "Partilhando convosco, fica na minha memória que acabámos de assistir à reprovação do reforço de dotação orçamental de cento e sessenta mil euros para a requalificação do caminho municipal 1016 que liga a estrada nacional 342 com os Casais do Porto - Valarinho, pelo senhor Presidente de Junta do Louriçal.
 
@@ -123,11 +125,11 @@ São ações que já foram aprovadas pela Assembleia, tiveram em discussão púb
 
 Colocado este assunto a discussão, inscreveram-se os seguintes membros:
 
-Odete Alves, que fez uso da palavra para dizer o seguinte:
+[nome], que fez uso da palavra para dizer o seguinte:
 
 "Nós, quando fomos agora convocados para esta assembleia, foi-nos remetida uma cópia, um pequeno extracto duma reunião de Câmara em que, no fundo, se menciona a alteração do Plano Director Municipal - Aprovação, e é dada a informação da divisão de urbanismo, que basicamente sugere que a Câmara delibere ponderar os resultados da discussão publica e manter a proposta de alteração ao regulamento. Só que não seguiu essa proposta de alteração ao Regulamento, portanto nós não podemos debruçar-nos sobre ela, razão pela qual temos que nos abster neste ponto, por falta de suporte documental para convenientemente o podermos fazer."
 
-José Neves, usou da palavra como se segue:
+[nome], usou da palavra como se segue:
 
 "Permitam que responda ao reparo da parte do senhor presidente em exercício, de que eu apesar de ter votado contra, votei contra na generalidade e não votei contra àquele item em especifico. Votei contra na generalidade e por uma questão de coerência porque também votei contra as opções do plano para 2013.
 

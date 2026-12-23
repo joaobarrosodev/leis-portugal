@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30981999:por
 title: Resolução n.º 238/86
 short_title: null
-summary: "Autoriza o Engenheiro Agrónomo, Reginaldo Humberto Nunes de Melo, na situação de aposentado, a exercer funções docentes\
-  \ na Escola Secundária das Laranjeiras.\0"
+summary: Autoriza o Engenheiro Agrónomo, [nome], na situação de aposentado, a exercer funções docentes na Escola Secundária
+  das Laranjeiras.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

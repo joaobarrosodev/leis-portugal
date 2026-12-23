@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ Onde se lê, no quadro:
 | Nome | Carreira/<br>Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Data de início<br>do contrato | Data<br>Despacho | Entidade |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
-| Miguel André Pereira Jardim de Andrade. | Técnico Superior... | 2.ª | 16 | 01/03/2023 | 16/11/2023 | MGen DARH |
+| [nome] | Técnico Superior... | 2.ª | 16 | 01/03/2023 | 16/11/2023 | MGen DARH |
 
 deve ler-se:
 
 | Nome | Carreira/<br>Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Data de início<br>do contrato | Data<br>Despacho | Entidade |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
-| Miguel André Pereira Jardim de Andrade. | Técnico Superior... | 2.ª | 16 | 01/05/2023 | 16/11/2023 | MGen DARH |
+| [nome] | Técnico Superior... | 2.ª | 16 | 01/05/2023 | 16/11/2023 | MGen DARH |
 
-19 de dezembro de 2023. - O Chefe da Divisão de Pessoal Civil, em regime de suplência, TCor. Art. Rodolfo Luís Carvalho Martins Gomes.
+19 de dezembro de 2023. - O Chefe da Divisão de Pessoal Civil, em regime de suplência, TCor. Art. [nome].
 
 317236796

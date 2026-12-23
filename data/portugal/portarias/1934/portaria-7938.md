@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7938-1934-446122
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7938-1934-446122
+  content_url: https://files.diariodarepublica.pt/1s/1934/11/27700/20372038.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:38:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 79af21535fb757648ed9620ef43b5caafaf39b3aca007a3e09f849415d9c8480
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:38:02Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7938
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27700/20372038.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27700/20372038.pdf)
+
+O decreto n.º 21:681, de 15 de Setembro de 1932, determinou que fôssem excluídos da frequência dos estabelecimentos de ensino dependentes do Ministério da Instrução Pública os alunos que durante três anos sucessivos, ou cinco alternados, não tenham obtido aprovacio em nenhuma disciplina on classe, e um parecer do Conselho Superior de Instração Pública, homologado por despacho de 19 de Junho de 1933, publicado no Diávio do Govêrno n.º 149, 1.º série, de 5 de Julho do mesmo ano, estabeleceu a doutrina de que o mesmo princípio deve aplicar-se aos externos que se apresentem a exames. “e
+
+Ora, sendo justo impedir da frequência dos estabelecimentos oficiais os alunos que repetidamente tenham dado provas de incapacidade ou de falta de aplicação, não 6 igualmente justo que ôsses alunos, se conseguirem depois, corrigindo-se, e por esfôrço próprio ou recebendo ensino particular, obter conhecimentos, sejam inibidos de prestar provas públicas do sen saber, porque o exame a que sejam submetidos em nada afecta a disciplina ou regularidade dos serviços.
+
+Por estes motivos, c atendendo a que O decreto n.º 21:681 só alude à freqiiôncia dos estabelecimentos de ensino, e não a exames:
+
+Manda o Govêrno da República Portuguesa, polo Mivistro da Instração Pública, declarar sem efeito o referido despacho de 19 de Junho de 1933, ficando estabelecido que o facto de um aluno não ter obtido aprovação em três anos seguidos, ou cinco alternados, não o inibe de requerer exames como externo.
+
+Ministério da Instrução Pública, 24 de Novembro de : 1934. O Ministro da Instrução Pública, Eusébio Tamagnini de Matos Encarnação.
+
+COS COST SOCOS DISSE

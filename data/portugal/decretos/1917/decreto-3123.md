@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3123-1917-271028
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3123-1917-271028
+  content_url: https://files.diariodarepublica.pt/1s/1917/05/07300/03380339.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:33:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2fe29af0fadc6e042ba846a74ed35085588f41fc34ede22b488d058e8cda59dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:33:54Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3123
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/07300/03380339.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/07300/03380339.pdf)
+
+Tendo em atenção o disposto na Jei n.º 480, de 7 de Fevereiro de 1916, e usando das faculdades conferidas por essa lei e pelas leis n.º 373, de 2 de Setembro de 1915, e n.º 491, de 12 de Março de 1916, e ainda pelo n.º 7.º do artigo 2.º do decreto n.º 2:258, de 4 de Março . de 1917;
+
+Tendo ouvido o Conselho de Ministros:
+
+Hei por bem decretar o seguinto:
+
+Artigo 1.º Para melhor garantia do abastecimento do pais o efectuar compras de géneros, o Ministério do Trabalho e Previdência Social poderá utilizar, alêm da Seesão de Subsistências Públicas, quaisquer corporações de reconhecida competência, tais como associações de agricultores e sindicatos agricolas. .
+
+Art. 2.º Para as compras efectuadas por conta do Ministório do Trabalho e Previdência Social é declarada suspensa a tabela do preço do trigo estabelecida pelo deereto n.º 2:010, de 2 de Novembro de 1915, e a determinação que fixou o preço do milho.
+
+Art. 3.º Fica o Govêrno autorizado a tomar de sua conta O trigo, o milho ou qualquer outro cereal panificável e as respectivas farinhas, existentes nas fábricas de moagens e padarias, aos preços actualmente em vigor, ou, à sua escolha, àqueles que, por documentos bastantes, se prove terem sido os de aquisição, acrescidos das despesas justificadas.
+
+Art. 4.º Quando fôr reconhecido que assim é necessário para melhor garantir a alimentação pública, o Ministro do Trabalho e Previdência Social poderá permitir no fabrico de pão a adição, à farinha de trigo, de quaisquer outras farinhas panificáveis, detorminando as proporções em que essa adição se deve realizar.
+
+Art. 5.º O Ministro do Trabalho é Previdência Social estabelecerá os pregos de venda dos cereais e farinhas em harmonia com os preços da sua aquisição, e regulará os tipos e preços do pão nos termos do artigo 4.º.
+
+do decreto n.º 2:097 e do § 4.º do artigo 10.º do decreto n.º 2:691.
+
+: § 1.º O Govêrno podorá cobrar ou pagar ou tomar a seu cargo as diferenças entre os preços de aquisição dos cereais e farinhas e os estabelecidos para venda.
+
+§ 2.º O Ministro do Trabalho e Previdência Social poderá delegar a fixação dos preços de farinhas e de pão nas câmaras municipais on em comissões apropriadas, ficando contudo sujeitos êsses preços à sua aprovação.
+
+Art. 6.º O Govêrno poderá fiscalizar as quantidades de farinhas fabricadas e regular a sua integral distribuição.
+
+Art. 7.º É instituída em Lisboa, dependente do Ministério do Trabalho e Previdência social, uma comissão de distribuição de ceriais e farinhas, constituída por um representante do Ministério do Trabalho e Previdência Social, outro do Ministério do Fomento, o Presidente da
+
+Câmara Municipal de Lisboa, um representante da Associação Central da Agricultura Portuguesa e outro da indústria da moagom, podendo o Govêrno instituir outras comissões, desta delegadas, nos diversos distritos ou localidades do pais.
+
+§ único. O Govêrno, pelo Ministério do Trabalho e
+
+Previdência Social, regulamêntará o funcionamento das comissões criadas por êste artigo.
+
+PA PMDIIDIDIDDDPLLDIID SSDO M AS
+
+Art. 8.º Oportunamente o Govêrno regulará o comércio dos cereais da futura colheita.
+
+Art. 9.º Este decreto entra imediatamente em vigor, ficando revogadas as disposições em contrário.
+
+O Presidente do Ministério e Ministro das Finanças é os Ministros de todas as Repartições assim o tenham entendido e o façam executar. Paços do Govêrno da República, 12 de Maio de 1917. — BerxaRDINO MACHADO — Afonso Costa— Artur R. de Almeida Ribeiro — Alexandre Braga—José António Arantes Pedroso— Augusto Luís Vieira Soares — Herculano Jorge Galhardo-— Ernesto Jardim de Vilhena-—José Maria Vilhena Barbosa des Magalhães — Eduardo Alberto Lima Basto.
+
+Direcção Geral do Trabalho e Previdência Social

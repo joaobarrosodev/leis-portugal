@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ A [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-2567693
 
 Atendendo às especificidades dos serviços que o Município do Machico presta aos seus munícipes e utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, definindo-se assim as modalidades de horários a estabelecer no Município de Machico.
 
-Neste sentido, é estabelecido o presente acordo coletivo de empregador público, entre o Município de Machico, representado pelo seu Presidente, Ricardo Miguel Nunes Franco, a FESAP - Federação de Sindicatos da Administração Publica e de Entidades com Fins Públicos, representada por Ricardo Jorge Teixeira de Freitas.
+Neste sentido, é estabelecido o presente acordo coletivo de empregador público, entre o Município de Machico, representado pelo seu Presidente, [nome], a FESAP - Federação de Sindicatos da Administração Publica e de Entidades com Fins Públicos, representada por [nome].
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -507,11 +509,11 @@ Dr. João Cunha e Silva, na qualidade de Vice-presidente do Governo Regional da 
 
 Dr. José Manuel Ventura Garcês, na qualidade de Secretário Regional do Plano e Finanças, responsável pela área das finanças.
 
-Sr. Ricardo Franco, na qualidade de presidente e representante da Câmara Municipal de Machico
+Sr. [nome], na qualidade de presidente e representante da Câmara Municipal de Machico
 
 Pela Associação Sindical - FESAP:
 
-Sr. Ricardo Jorge Teixeira de Freitas, na qualidade de mandatário da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos
+Sr. [nome], na qualidade de mandatário da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos
 
 Depositado em 11 de fevereiro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 9/2015, a fls. 34 do livro n.º 1.
 

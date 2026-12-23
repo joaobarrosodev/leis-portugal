@@ -4,7 +4,7 @@ id: pt:dre:2542149:por
 title: Declaração de Rectificação n.º 1743/2009
 short_title: null
 summary: Rectificação do aviso da publicação da celebração de contrato de trabalho em funções públicas por tempo indeterminado
-  da licenciada Laura Maria Martins Vaz Ramires Vieira da Silva
+  da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1743/2009
 
-Por ter havido lapso na publicação inserta no Diário da República, 2.ª série, n.º 119 de 23 de Junho de 2009 - despacho (extracto) n.º 14113/2009 na página 24505, referente à Licenciada Laura Maria Martins Vaz Ramires Vieira da Silva, rectifica-se que onde se lê: ...escalão 1, indíce 550" deve ler-se: "...escalão 1, índice 500".
+Por ter havido lapso na publicação inserta no Diário da República, 2.ª série, n.º 119 de 23 de Junho de 2009 - despacho (extracto) n.º 14113/2009 na página [número], referente à Licenciada [nome], rectifica-se que onde se lê: ...escalão 1, indíce 550" deve ler-se: "...escalão 1, índice 500".
 
 9 de Julho de 2009. - O Director, Luís Miguel Santos.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2041326:por
 title: Declaração de Rectificação n.º 681/2009
 short_title: null
-summary: 'Declaração de rectificação: autorizadas as celebrações dos contratos, precedidos de concurso, com Maria da Luz da
-  Encarnação Cruz Guerreiro e Luís Manuel de Carvalho Ramos, como operários principais, altamente qualificados'
+summary: 'Declaração de rectificação: autorizadas as celebrações dos contratos, precedidos de concurso, com [nome], como operários
+  principais, altamente qualificados'
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 681/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 16, de 23 de Janeiro de 2009, o despacho n.º 3169/2009, onde se lê «foram autorizadas as celebrações dos contratos administrativos de provimento, precedidas de concurso, com Maria da Luz da Encarnação Cruz Guerreiro e Luís Manuel de Carvalho Ramos, como operários principais altamente qualificados para o Instituto Politécnico de Lisboa, pelo período de um ano, renovável nos termos da lei, com efeitos a partir de 1 de Janeiro de 2009, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, auferindo a remuneração ilíquida de acordo com o sistema em vigor.» deve ler-se «foram autorizadas as celebrações dos contratos de trabalho em funções públicas por tempo indeterminado, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, precedidas de concurso, com Maria da Luz da Encarnação Cruz Guerreiro e Luís Manuel de Carvalho Ramos, como operários principais altamente qualificados para o Instituto Politécnico de Lisboa, com efeitos a partir de 1 de Janeiro de 2009, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor.». (Não carece de fiscalização prévia.)
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 16, de 23 de Janeiro de 2009, o despacho n.º 3169/2009, onde se lê «foram autorizadas as celebrações dos contratos administrativos de provimento, precedidas de concurso, com [nome], como operários principais altamente qualificados para o Instituto Politécnico de Lisboa, pelo período de um ano, renovável nos termos da lei, com efeitos a partir de 1 de Janeiro de 2009, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, auferindo a remuneração ilíquida de acordo com o sistema em vigor.» deve ler-se «foram autorizadas as celebrações dos contratos de trabalho em funções públicas por tempo indeterminado, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, precedidas de concurso, com [nome], como operários principais altamente qualificados para o Instituto Politécnico de Lisboa, com efeitos a partir de 1 de Janeiro de 2009, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor.». (Não carece de fiscalização prévia.)
 
 28 de Janeiro de 2009. - O Administrador, António José Carvalho Marques.

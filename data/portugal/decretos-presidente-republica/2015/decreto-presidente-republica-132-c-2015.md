@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:72962673:por
 title: Decreto do Presidente da República n.º 132-C/2015
 short_title: null
-summary: Revoga por indulto a pena acessória de expulsão do País aplicada a Adilson Borges Varela
+summary: Revoga por indulto a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Adilson Borges Varela, de 27 anos de idade, no Proc.º n.º 1165/11.1TAPTM, da Comarca de Faro - Portimão - Inst. Central - 2.ª Secção Criminal - Juiz 3, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 27 anos de idade, no Proc.º n.º [número], da Comarca de Faro - Portimão - Inst. Central - 2.ª Secção Criminal - Juiz 3, é revogada, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

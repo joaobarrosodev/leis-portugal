@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Preâmbulo
 
 O Regime de Contrato de Trabalho em Funções Públicas, doravante abreviadamente designado por RCTFP, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho.
 
-Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre o Município de Albufeira, representado pelo Presidente da Câmara Municipal, Dr. José Carlos Martins Rolo, e o Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, representado pelo seu Presidente, Dr. Leodolfo Bettencourt Picanço.
+Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre o Município de Albufeira, representado pelo Presidente da Câmara Municipal, Dr. José Carlos Martins Rolo, e o Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, representado pelo seu Presidente, Dr. [nome].
 
 Face ao disposto na alínea b), do n.º 3, do artigo 347.º, do RCTFP, o presente ACEEP é ainda outorgado pelo Secretário de Estado da Administração Pública, Dr. Hélder Rosalino.
 
@@ -519,7 +521,7 @@ O Secretário de Estado da Administração Pública, Hélder Manuel Sebastião R
 
 Pela Associação Sindical:
 
-O Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, Leodolfo Bettencourt Picanço,
+O Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, [nome],
 
 Depositado em 22 de abril de 2013, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 5/2013, a fl. 5 do livro n.º 1.
 

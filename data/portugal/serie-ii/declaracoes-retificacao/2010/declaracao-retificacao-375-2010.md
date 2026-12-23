@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,19 +96,19 @@ deve ler-se:
 
 Para além disto, torna-se público que, pelo meu despacho n.º 4/2010, de 4 de Fevereiro, o júri do concurso passa a ter a seguinte composição:
 
-Presidente - Dr.ª Ana Maria do Rio Vila-Chã, chefe de divisão de Recursos Humanos.
+Presidente - Dr.ª [nome], chefe de divisão de Recursos Humanos.
 
 Vogais efectivos:
 
-Dr.ª Célia Alberta Martins Portela, chefe de divisão de Finanças e Gestão Financeira.
+Dr.ª [nome], chefe de divisão de Finanças e Gestão Financeira.
 
-Dr.ª Lia Mara Campos Carvalho, técnica superior.
+Dr.ª [nome], técnica superior.
 
 Vogais suplentes:
 
-Dr.ª Marta Alexandra da Silva Melo Maciel, técnica superior.
+Dr.ª [nome], técnica superior.
 
-Dr.ª Filipa Alexandra Maia Lopes, técnica superior.
+Dr.ª [nome], técnica superior.
 
 Assim, prorroga-se por mais 10 dias úteis, a contar da presente publicação, o prazo para apresentação de candidaturas.
 

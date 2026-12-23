@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 149/2004 (2.ª série)
 
-Portaria n.º 149/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes o 1SAR SM NIM 13565381, Alexandrino Emanuel Teixeira Correia, do QG/GML, nos termos do n.º 6 do artigo 206.º, conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto (EMFAR), a partir de 2 de Dezembro de 2003.
+Portaria n.º 149/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes o 1SAR SM NIM [número], [nome], do QG/GML, nos termos do n.º 6 do artigo 206.º, conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto (EMFAR), a partir de 2 de Dezembro de 2003.
 
 22 de Dezembro de 2003. - O Chefe do Estado-Maior do Exército, Luís Vasco Valença Pinto, general.

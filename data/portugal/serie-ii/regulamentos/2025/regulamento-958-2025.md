@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Nestes termos é elaborado o presente Projeto de Regulamento, em conformidade co
 
 1 - O presente regulamento tem aplicabilidade em toda a área geográfica da Freguesia de Dardavaz, cujo objetivo estrutural consiste na atribuição de apoios e benefícios sociais especialmente direcionados à natalidade, adoção e às famílias.
 
-2 - O presente regulamento aplica-se a todas as crianças nascidas e residentes em Dardavaz no que respeita à natalidade e adoção, assim como todas as crianças, residentes ou não, que frequentem o Jardim de Infância e a Escola Básica de Freguesia de Dardavaz.
+2 - O presente regulamento aplica-se a todas as crianças nascidas e residentes em [morada] no que respeita à natalidade e adoção, assim como todas as crianças, residentes ou não, que frequentem o Jardim de Infância e a Escola Básica de Freguesia de Dardavaz.
 
 As medidas de apoio financeiro às famílias no âmbito das políticas de incentivo à natalidade, concretizam-se através da atribuição de um subsídio de (euro) 250,00 (duzentos e cinquenta euros) e vale ou presente com valor nunca superior a (euro) 50,00 (cinquenta euros) a receber no primeiro ano de vida da criança.
 
@@ -266,7 +268,7 @@ Aprovado por unanimidade, na reunião do executivo realizado a 6 de dezembro de 
 
 Aprovado por unanimidade em Assembleia de Freguesia de Dardavaz, realizada no dia 21 de dezembro de 2024 e concluída a 28 de dezembro de 2024.
 
-A Presidente da Junta de Freguesia de Dardavaz, Ana Maria Marques Tavares de Leão.
+A Presidente da Junta de Freguesia de Dardavaz, [nome].
 
 29 de julho de 2025. - O Vogal Executivo da Junta de Freguesia, Tesoureiro, António Manuel Ferreira dos Santos.
 

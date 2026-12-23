@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:570349:por
 title: Decreto n.º 5/81
 short_title: null
-summary: Comuta a pena de doze anos e seis meses de prisão maior imposta a João do Carmo Alves
+summary: Comuta a pena de doze anos e seis meses de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 9 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de doze anos e seis meses de prisão maior imposta a João do Carmo Alves, em cúmulo jurídico, pelo Acórdão de 31 de Maio de 1978 do 2.º Juízo Criminal de Lisboa (processo n.º 59/74) para a pena de dez anos de prisão maior.
+É comutada a pena de doze anos e seis meses de prisão maior imposta a [nome], em cúmulo jurídico, pelo Acórdão de 31 de Maio de 1978 do 2.º Juízo Criminal de Lisboa (processo n.º [número] para a pena de dez anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1980.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 20/2003 (2.ª série) - AP. - Por despachos do conselho de administração do Hospital de São Teotónio, S. A., de Viseu, e do Hospital de Cândido de Figueiredo, Tondela, de 18 de Junho e de 16 de Julho de 2003, respectivamente:
 
-José Amadeu Martins Marques, técnico de diagnóstico e terapêutica de 2.ª classe, área de radiologia, do quadro de pessoal do Hospital de São Teotónio, S. A., de Viseu - autorizada a acumulação de funções, em regime parcial, com o horário de dezoito horas semanais, no Hospital de Cândido de Figueiredo, com efeitos de 1 de Agosto a 30 de Setembro de 2003, sendo a remuneração proporcional. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de diagnóstico e terapêutica de 2.ª classe, área de radiologia, do quadro de pessoal do Hospital de São Teotónio, S. A., de Viseu - autorizada a acumulação de funções, em regime parcial, com o horário de dezoito horas semanais, no Hospital de Cândido de Figueiredo, com efeitos de 1 de Agosto a 30 de Setembro de 2003, sendo a remuneração proporcional. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 29 de Julho de 2003. - O Administrador-Delegado, José Manuel Lopes Martins.

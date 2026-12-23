@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,29 +93,29 @@ No n.º 29 do [Aviso n.º 9229/2026/2](https://diariodarepublica.pt/dr/detalhe/a
 
 «29 - Composição do júri do procedimento:
 
-Presidente - Carla Maria Neto Furão Figueira, adjunta da Direção;
+Presidente - [nome], adjunta da Direção;
 
-1.º Vogal efetivo - Carla Alexandra Espada Faias Pinheiro, coordenadora da Educação Especial que substituirá o Presidente nas suas ausências e impedimentos;
+1.º Vogal efetivo - [nome], coordenadora da Educação Especial que substituirá o Presidente nas suas ausências e impedimentos;
 
-2.º Vogal efetivo - Vítor Manuel Carvalho Martinho, Coordenador do SPO;
+2.º Vogal efetivo - [nome], Coordenador do SPO;
 
-1.º Vogal suplente - Maria José Lopes Bispo, Coordenadora de Estabelecimento;
+1.º Vogal suplente - [nome], Coordenadora de Estabelecimento;
 
-2.º Vogal suplente - Maria de Fátima Moreira Borges, Coordenadora de Diretores de Turma»
+2.º Vogal suplente - [nome], Coordenadora de Diretores de Turma»
 
 deve ler-se:
 
 «29 - Composição do júri do procedimento:
 
-Presidente - Célia de Jesus Casaca Pinheiro Moreira, Psicóloga Câmara Municipal de Benavente;
+Presidente - [nome], Psicóloga Câmara Municipal de Benavente;
 
-1.º Vogal efetivo - Carla Maria Neto Furão Figueira, adjunta da Direção que substituirá o Presidente nas suas ausências e impedimentos;
+1.º Vogal efetivo - [nome], adjunta da Direção que substituirá o Presidente nas suas ausências e impedimentos;
 
-2.º Vogal efetivo - Carla Alexandra Espada Faias Pinheiro, coordenadora da Educação Especial;
+2.º Vogal efetivo - [nome], coordenadora da Educação Especial;
 
-1.º Vogal suplente - Maria José Lopes Bispo, Coordenadora de Estabelecimento;
+1.º Vogal suplente - [nome], Coordenadora de Estabelecimento;
 
-2.º Vogal suplente - Maria de Fátima Moreira Borges, Coordenadora de Diretores de Turma.»
+2.º Vogal suplente - [nome], Coordenadora de Diretores de Turma.»
 
 29 de junho de 2026. - A Diretora do Agrupamento de Escolas de Samora Correia, Luísa Carvalho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1546/2011
 
-Para os devidos efeitos se torna público que o aviso n.º 7413/2011, desta Câmara Municipal, inserto no Diário da República, 2.ª série, n.º 59, de 24 de Março de 2011, foi publicado com inexactidão, pelo que se rectifica que onde se lê «João Augusto Caldas Rodrigues, na carreira e categoria de assistente operacional (canalizador)» deve ler-se «João Augusto Caldas Rodrigues, na carreira e categoria de assistente operacional (mecânico electricista)».
+Para os devidos efeitos se torna público que o aviso n.º 7413/2011, desta Câmara Municipal, inserto no Diário da República, 2.ª série, n.º 59, de 24 de Março de 2011, foi publicado com inexactidão, pelo que se rectifica que onde se lê «[nome], na carreira e categoria de assistente operacional (canalizador)» deve ler-se «[nome], na carreira e categoria de assistente operacional (mecânico electricista)».
 
 3 de Outubro de 2011. - O Presidente da Câmara, Francisco Rodrigues de Araújo.
 

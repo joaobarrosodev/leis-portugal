@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Quadro de Oficiais TINF:
 
 ALF GRAD TEN, os:
 
-TEN TINF 133389-F, Carlos Jorge Mazaroto Pombeiro - DCSI.
+TEN TINF [número], [nome] - DCSI.
 
-TEN TINF 134440-E, Fernando Manuel dos Santos Fonseca - DCSI.
+TEN TINF [número], [nome] - DCSI.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2009.
 
 Preenchem vagas em aberto no respectivo Quadro.
 
-O primeiro militar é colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TINF 131756-D Pedro Duarte Faia Morgado e o segundo imediatamente à esquerda do ALF/TINF 129973-F Eduardo Manuel Coelho Luís.
+O primeiro militar é colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TINF [número] [nome] e o segundo imediatamente à esquerda do ALF/TINF [número] [nome].
 
 Mantêm o escalão remuneratório em que se encontram.
 

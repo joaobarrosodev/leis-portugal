@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ validation:
 
 1 - Considerando:
 
-a) A ausência do presidente, Prof. Luciano Rodrigues de Almeida, nos dias 8 a 12 de Setembro de 2008, por motivos de serviços;
+a) A ausência do presidente, Prof. [nome], nos dias 8 a 12 de Setembro de 2008, por motivos de serviços;
 
-b) A ausência dos vice-presidentes, Prof. João Paulo dos Santos Marques e Prof. Nuno André Oliveira Mangas Pereira, nos dias 8 a 10 de Setembro de 2008, e nos dias 10 a 12 de Setembro, respectivamente, por motivos de serviço;
+b) A ausência dos vice-presidentes, Prof. [nome]. Nuno André Oliveira Mangas Pereira, nos dias 8 a 10 de Setembro de 2008, e nos dias 10 a 12 de Setembro, respectivamente, por motivos de serviço;
 
 c) A necessidade de assegurar a gestão corrente do Instituto Politécnico de Leiria durante esse período;
 
@@ -121,7 +123,7 @@ O conselho administrativo do Instituto Politécnico de Leiria, reunido em 4 de S
 
 2 - No vice-presidente do Instituto Politécnico de Leiria, Prof. Nuno André Oliveira Mangas Pereira, no período de 8 e 9 de Setembro de 2008;
 
-3 - Na administradora do Instituto Politécnico de Leiria, Eugénia Maria Lucas Ribeiro, no dia 10 de Setembro de 2008;
+3 - Na administradora do Instituto Politécnico de Leiria, [nome], no dia 10 de Setembro de 2008;
 
 4 - No vice-presidente do Instituto Politécnico de Leiria, Prof. João Paulo dos Santos Marques, no período de 11 e 12 de Setembro de 2008:
 

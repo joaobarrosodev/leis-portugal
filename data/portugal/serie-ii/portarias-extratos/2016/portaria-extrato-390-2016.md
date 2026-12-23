@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75702037:por
 title: Portaria (extrato) n.º 390/2016
 short_title: null
-summary: Concessão de Medalha Serviços Distintos, Grau Prata, ao CFR Bruno António Teixeira Rodrigues Ferreira Teles
+summary: Concessão de Medalha Serviços Distintos, Grau Prata, ao CFR [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria (extrato) n.º 390/2016
 
-Louvo o 22389 Capitão-de-Fragata Bruno António Teixeira Rodrigues Ferreira Teles, pela forma extraordinariamente competente e empenhada como desempenhou, entre 6 de dezembro de 2013 e 12 de outubro de 2016, as funções que lhe foram atribuídas na Direção de Serviços de Cooperação no Domínio da Defesa da Direção-Geral de Política de Defesa Nacional (DGPDN).
+Louvo o [número] Capitão-de-Fragata [nome], pela forma extraordinariamente competente e empenhada como desempenhou, entre 6 de dezembro de 2013 e 12 de outubro de 2016, as funções que lhe foram atribuídas na Direção de Serviços de Cooperação no Domínio da Defesa da Direção-Geral de Política de Defesa Nacional (DGPDN).
 
-Neste período, em que exerceu as funções de gestor dos Programas-Quadro da cooperação técnico-militar (CTM) com Angola e com Cabo Verde, o Capitão-de-Fragata Bruno Teles revelou excecional dedicação e competência na área do planeamento, coordenação e avaliação da execução da política de CTM, mercê dos seus notáveis conhecimentos e da sua permanente dedicação e espírito de bem servir.
+Neste período, em que exerceu as funções de gestor dos Programas-Quadro da cooperação técnico-militar (CTM) com Angola e com Cabo Verde, o Capitão-de-Fragata [nome] revelou excecional dedicação e competência na área do planeamento, coordenação e avaliação da execução da política de CTM, mercê dos seus notáveis conhecimentos e da sua permanente dedicação e espírito de bem servir.
 
 Militar metódico, sereno e com grande capacidade organizativa, durante a sua permanência na DGPDN, demonstrou de forma inequívoca um excecional zelo e aptidão para bem servir nas mais diversas circunstâncias, sendo de salientar que a sua ação contribuiu decisivamente para o sucesso da implementação de uma nova metodologia e de um novo modelo organizacional para a condução da cooperação bilateral no domínio da Defesa com os países de língua portuguesa.
 
 Relevam-se, ainda, as suas qualidades humanas e a perseverança da ação enquanto responsável direto pelo apoio aos assessores militares afetos aos projetos de CTM pelos quais era responsável, denotando, de forma extraordinária, uma preocupação constante pela sua segurança, bem-estar e melhoria das condições de desempenho das respetivas missões.
 
-Atendendo à sua irrepreensível conduta, lealdade, honestidade intelectual e permanente e esclarecido apoio ao Diretor-Geral de Política de Defesa Nacional e às demais unidades orgânicas da DGPDN, merece o Capitão-de-Fragata Bruno Teles a estima e o respeito de todos os que com ele tiveram o privilégio de trabalhar.
+Atendendo à sua irrepreensível conduta, lealdade, honestidade intelectual e permanente e esclarecido apoio ao Diretor-Geral de Política de Defesa Nacional e às demais unidades orgânicas da DGPDN, merece o Capitão-de-Fragata [nome] a estima e o respeito de todos os que com ele tiveram o privilégio de trabalhar.
 
-Pelo acima exposto, pelas suas excecionais qualidades pessoais e militares e pelo seu excelente nível de desempenho, considero de toda a justiça dar público testemunho da forma como o Capitão-de-Fragata Bruno Teles desempenhou as suas funções na DGPDN, dela resultando prestígio, honra e lustre para as Forças Armadas e para Portugal, devendo tais serviços ser considerados extraordinários, relevantes e distintos.
+Pelo acima exposto, pelas suas excecionais qualidades pessoais e militares e pelo seu excelente nível de desempenho, considero de toda a justiça dar público testemunho da forma como o Capitão-de-Fragata [nome] desempenhou as suas funções na DGPDN, dela resultando prestígio, honra e lustre para as Forças Armadas e para Portugal, devendo tais serviços ser considerados extraordinários, relevantes e distintos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha de serviços distintos, de grau prata, ao 22389 Capitão-de-Fragata Bruno António Teixeira Rodrigues Ferreira Teles.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha de serviços distintos, de grau prata, ao [número] Capitão-de-Fragata [nome].
 
 25 de outubro de 2016. - O Ministro da Defesa Nacional, José Alberto de Azeredo Ferreira Lopes.
 

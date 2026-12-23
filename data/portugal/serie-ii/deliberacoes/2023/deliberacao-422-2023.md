@@ -4,7 +4,7 @@ id: pt:dre:211996464:por
 title: Deliberação n.º 422/2023
 short_title: null
 summary: Manutenção do Gabinete de Apoio às Políticas da Água e Litoral, abreviadamente designado GAPAL na estrutura da orgânica
-  da Agência Portuguesa do Ambiente, I. P., e renovação da designação do licenciado Nuno Borges Vidal como chefe do Gabinete
+  da Agência Portuguesa do Ambiente, I. P., e renovação da designação do licenciado [nome] como chefe do Gabinete
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Deliberação n.º 422/2023
 
-Manutenção do Gabinete de Apoio às Políticas da Água e Litoral, abreviadamente designado GAPAL na estrutura da orgânica da Agência Portuguesa do Ambiente, I. P. e renovação da designação do licenciado Nuno Borges Vidal como Chefe do Gabinete
+Manutenção do Gabinete de Apoio às Políticas da Água e Litoral, abreviadamente designado GAPAL na estrutura da orgânica da Agência Portuguesa do Ambiente, I. P. e renovação da designação do licenciado [nome] como Chefe do Gabinete
 
 Considerando o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto e pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 3 de dezembro e a Portaria n.º 108/2013, de 15 de março, com a redação que lhe foi conferida pela Portaria n.º 170/2019, de 31 de maio, que aprovaram, respetivamente a Lei Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -129,7 +131,7 @@ O Conselho Diretivo da APA, I. P. delibera, ao abrigo do disposto no n.º 2 do a
 
 1 - Manter o Gabinete de Apoio às Políticas da Água e Litoral, abreviadamente designado GAPAL, com as mesmas competências, pelo período de 3 anos, a iniciar a 1 de abril de 2023;
 
-2 - Renovar a designação do licenciado Nuno Borges Vidal como Chefe do Gabinete de Apoio às Políticas da Água e Litoral, ficando equiparado, para efeitos remuneratórios, a dirigente intermédio de 2.º grau, porquanto o designado tem o perfil pretendido para prosseguir as atribuições e objetivos dos serviços e é dotado da necessária competência e aptidão para o exercício das respetivas funções, de acordo com a nota curricular anexa;
+2 - Renovar a designação do licenciado [nome] como Chefe do Gabinete de Apoio às Políticas da Água e Litoral, ficando equiparado, para efeitos remuneratórios, a dirigente intermédio de 2.º grau, porquanto o designado tem o perfil pretendido para prosseguir as atribuições e objetivos dos serviços e é dotado da necessária competência e aptidão para o exercício das respetivas funções, de acordo com a nota curricular anexa;
 
 3 - Determinar que os recursos humanos a afetar ao Gabinete de Apoio às Políticas da Água e Litoral são definidos por Deliberação do Conselho Diretivo;
 
@@ -139,56 +141,6 @@ O Conselho Diretivo da APA, I. P. delibera, ao abrigo do disposto no n.º 2 do a
 
 Nota Curricular
 
-Dados Pessoais:
-
-Nome: Nuno Borges Vidal
-
-Data de Nascimento: 02 de maio de 1975
-
-Habilitações Académicas:
-
-Licenciatura em Engenharia Química pela Faculdade de Engenharia da Universidade do Porto/FEUP (1993-1998)
-
-Atividade Profissional:
-
-Desde abril de 2020 desempenha funções de chefe do Gabinete de Apoio às Políticas da Água e Litoral, garantindo o apoio técnico ao conselho diretivo, na área da gestão dos recursos hídricos e Litoral e a articulação da informação disponibilizada pelos Departamentos e Divisões da APA com competências nos recursos hídricos e litoral.
-
-De maio de 2018 até março de 2019 desempenhou funções de assessoria técnica ao Conselho Diretivo da Agência Portuguesa do Ambiente, incluindo apoio logístico, técnico e multimédia.
-
-Articulação a nível nacional com os vários Departamentos, na área da gestão dos recursos hídricos e Litoral, bem como com os restantes serviços competentes dos organismos públicos dotados de atribuições no domínio hídrico.
-
-De agosto de 2010 a abril de 2018, Técnico Superior da ARH do Norte, I. P., situação que se manteve após a fusão com a Agência Portuguesa do Ambiente, I. P. em 2012 e até maio de 2018, onde desempenhou funções na área do licenciamento e fiscalização de utilizações dos recursos hídricos, apoio técnico na aplicação do regime económico-financeiro dos recursos hídricos (TRH), bem como avaliação e emissão de pareceres no âmbito do regime de Avaliação de Impacte Ambiental.
-
-Desde outubro 2000 a junho 2010, colaborador técnico na DRA/Norte, transitando para a DRAOT-N, CCDR-N e ARH do Norte, I. P. e desempenhando funções na área da gestão dos recursos hídricos, focadas no controlo da poluição e na apreciação de projetos relativos ao licenciamento da utilização do domínio hídrico (descarga de águas residuais); análise dos descritores relacionados com os recursos hídricos em sede de licenciamento industrial (RELAI/REAI), Avaliação de Impacte Ambiental (AIA) e Prevenção e Controlo integrados de Poluição (PCIP).
-
-De janeiro a setembro de 2000, bolseiro no âmbito do Programa de Estágios Internacionais Contacto3@ICEP, na empresa espanhola Barnices Valentine, S. A. do Grupo CIN, em Barcelona (Espanha).
-
-De outubro de 1998 a outubro de 1999, bolseiro de investigação associado ao Departamento de Ciências e Engenharia do Ambiente da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa, no âmbito do Projeto Monitamb.
-
-Formação complementar relevante:
-
-Formação "Dano significativo para os recursos hídricos: Índice técnico-científico de esclarecimento do ilícito (Itc)", sede APA, 2023 (14 horas)
-
-"Responsabilidade Ambiental", Ana Salgueiro, Unipessoal, sede APA, 2015 (35 horas) "Hidráulica e Reabilitação Fluvial", Faculdade de Engenharia da Universidade do Porto, Porto, 2015 (24 horas)
-
-"Arcgis Desktop I e II", ESRI Portugal, Porto, 2010 (28 horas)
-
-"Curso de Formação Pedagógica Inicial de Formadores", atual certificado de competências pedagógicas de formador (CCP) - Certificado n.º EDF 17167/2003 DC, Porto (105 horas)
-
-"Curso Prático de Direito Ambiental", Espaço Atlântico - Formação Financeira S. A., Vila Nova de Gaia, 2002 (80 horas)
-
-Curso "Aplicação da Norma ISO 14001 (Sistemas de Gestão Ambiental), sede Ordem dos Engenheiros Região Norte, Porto, 2001 (15 horas)
-
-Experiência Formativa/orador:
-
-Formador em Ambiente do Módulo "Licenciamento das Utilizações do Recursos Hídricos", sede Ordem dos Engenheiros Região Norte, Porto, 2017
-
-Formador no Curso de "Legislação e Gestão Ambiental", instalações Nova Etapa - Consultores em Gestão e Recursos Humanos, Lda., Porto, 2005 (32 horas)
-
-Formador no Curso de "Ambiente, Higiene e Segurança no Trabalho", sede da Espaço Atlântico - Formação Financeira S. A., Vila Nova de Gaia, 2002 (8 horas)
-
-Outras habilitações:
-
-Utilizador avançado do software de apresentações não lineares e conversacionais Prezi Classic e Prezi Next Curso de Formação Profissional - software "Freehand", GoFLAG, SA, Porto, 2009 (33 hrs)
+[…]
 
 316337817

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -442,7 +444,7 @@ b) Com caráter pontual.
 
 a) Escola de Natação da Câmara Municipal de Bombarral;
 
-b) Agrupamento de Escolas Fernão do Pó para atividades curriculares, extracurriculares, designadamente do Desporto Escolar;
+b) Agrupamento de Escolas [nome] para atividades curriculares, extracurriculares, designadamente do Desporto Escolar;
 
 c) Atividades desportivas promovidas/apoiadas pela Câmara Municipal de Bombarral;
 

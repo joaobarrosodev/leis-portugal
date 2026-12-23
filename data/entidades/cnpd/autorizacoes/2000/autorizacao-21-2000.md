@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10399
 title: Autorização da CNPD n.º 21/2000
 short_title: null
-summary: JESUÍNA GONÇALVES NETO — Acesso à BDRE, processo judicial
+summary: '[nome] — Acesso à BDRE, processo judicial'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JESUÍNA GONÇALVES NETO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ AUTORIZAÇÃO N.º 21/2000
 I
 FRANCISCO JOSÉ CRAVO, advogado, vem requerer à Comissão Nacional de
 Protecção de Dados (CNPD), para efeitos de instrução de acção judicial, que esta entidade se digne informar se o cidadão identificado nos autos se encontra recenseado em Lisboa e, em caso afirmativo, qual a Freguesia de recenseamento, bem como o n.º de eleitor. Visa-se, portanto, informação sobre o local de recenseamento e o n.º de eleitor.
-Junto ao processo foi, outrossim, enviada uma carta da cidadã Jesuina Gonçalves Neto, na qual solicita que a CNPD autorize o Secretariado dos Assuntos para o Processo
+Junto ao processo foi, outrossim, enviada uma carta da cidadã [nome], na qual solicita que a CNPD autorize o Secretariado dos Assuntos para o Processo
 Eleitoral (STAPE) a ceder informação sobre o local de recenseamento de um terceiro, bem como a respectiva data, explicitando-se que a informação se destina a ser junta a um processo judicial pendente no Tribunal Judicial de Beja (acção de despejo).
 Do que se trata pois é de um acesso a dados pessoais de terceiro, constantes da Base de
 Dados do Recenseamento Eleitoral.

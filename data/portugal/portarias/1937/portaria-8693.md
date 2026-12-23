@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8693-1937-420025
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8693-1937-420025
+  content_url: https://files.diariodarepublica.pt/1s/1937/04/09900/04000400.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2147143a6c4de53f1a473db4c1ba59dc085835c443ce113be6eabae1e3ed2c57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:35Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8693
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/09900/04000400.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/09900/04000400.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colônias, nos termos do artigo 7.º do decreto n.º 23:367, de 18 de Dezembro de 19:33, que a verba da alínca 4) do n.º 3) do artigo 240.º, capítulo 10.º, «Passagenus de ou para o exterior: por quaisquer outros motivos: da métrópolo para a colónia», da tabela de despesa do orçamento geral da colónia de Macau: para o corrente ano econômico seja reforçada com a importância do $ 20:000,00, utilizando-se as seguintes disponibilidades do mesmo capítulo 10.º da referida tabela de despesa: $ 5:000,00 do n.º 3) do artigo 240.º «Passagens de ou para o exterior: a) por motivo de licença graciosa: da metrópole para a colónia»; & 7:000.00 do n.º 4) do artigo 240.º «Subsídios de viagem e de demora em portos do escula inerentes às deslocações fura da colónia : a pagar na metrópole»; & 8:C00,00 do n.º 7) do artigo 241.º -«Diforenças de câmbio e outras despesas de transforência de fundos: a pagar na metrópole».
+
+Para ser publicada no «Boletim Oficial» da colénta de Macau.
+
+- Ministério das Colónias, 29 de Abril de 1937. — O Ministro das Colônias, Francisco José Vieira Machado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais PILAV:
 
 Tenente-coronel:
 
-MAJ PILAV Q 038732-A, Carlos Acácio Gonçalves Augusto, BA 6.
+MAJ PILAV Q [número], [nome], BA 6.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR PILAV 059489-L, José Paulo Fernandes Rosado, verificada em 1 de Julho de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR PILAV [número], [nome], verificada em 1 de Julho de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Julho de 2004.
 

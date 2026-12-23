@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Regulamento Interno da Casa do Passal - Museu Aristides de Sousa Mendes
 
 #### SECÇÃO II — CONCEITO E VOCAÇÃO
 
-1 - A Casa do Passal tem como missão estudar e investigar, documentar, conservar, interpretar, expor e divulgar a memória e legado de Aristides de Sousa Mendes, “Justo entre as Nações”, e a importância e significado da casa enquanto lugar de acolhimento e proteção de muitos refugiados salvos por este Diplomata, promovendo, de igual modo, o conhecimento, interpretação, documentação, exposição e divulgação da história do Holocausto europeu e das histórias de vida dos refugiados salvos por Aristides Sousa Mendes no seu ato de coragem, preservando, também, a memória de outros Justos entre as Nações e a memória das vítimas, e estimulando uma profunda reflexão sobre as questões morais e éticas inerentes ao Holocausto.
+1 - A Casa do Passal tem como missão estudar e investigar, documentar, conservar, interpretar, expor e divulgar a memória e legado de Aristides de Sousa Mendes, “Justo entre as Nações”, e a importância e significado da casa enquanto lugar de acolhimento e proteção de muitos refugiados salvos por este Diplomata, promovendo, de igual modo, o conhecimento, interpretação, documentação, exposição e divulgação da história do Holocausto europeu e das histórias de vida dos refugiados salvos por [nome] no seu ato de coragem, preservando, também, a memória de outros Justos entre as Nações e a memória das vítimas, e estimulando uma profunda reflexão sobre as questões morais e éticas inerentes ao Holocausto.
 
 2 - A Casa do Passal assume-se como um espaço de relevância cultural, pedagógica e social que evoca histórias e memórias promovendo, deste modo, valores humanistas, com objetivos científicos, culturais, educativos e lúdicos e com finalidades de democratização da cultura, de promoção da cidadania e de desenvolvimento da sociedade. Para além disso, tal como está previsto nos estatutos da Fundação Aristides de Sousa Mendes, igualmente possuirá como missão principal a divulgação e defesa dos Direitos Humanos e do ideário democrático moderno, os quais inspiram não só a memória, mas igualmente o olhar prospetivo dos seus conteúdos expositivos e outros
 

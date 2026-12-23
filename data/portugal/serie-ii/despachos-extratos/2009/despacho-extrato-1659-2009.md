@@ -4,7 +4,7 @@ id: pt:dre:2373554:por
 title: Despacho (extracto) n.º 1659/2009
 short_title: null
 summary: Anulação de colocação em situação de mobilidade especial (SME) do técnico principal da carreira de engenheiro técnico
-  agrário Manuel Carlos Martins
+  agrário [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Despacho (extracto) n.º 1659/2009
 
-Tendo sido revogado anulatoriamente, o despacho de colocação em mobilidade especial (SME) do técnico principal da carreira de Engenheiro Técnico Agrário, Manuel Carlos Martins, o qual entretanto reiniciou funções no seguimento de procedimento de selecção, ao abrigo dos artigos 34.º e 41.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, através do despacho (extracto) n.º 32196/2008, publicado in Diário da República, 2.ª série, de 17 de Dezembro de 2008, deixa o mesmo de integrar a referida lista nominativa, aprovada por meu despacho de 7 de Dezembro de 2007, publicada in Diário da República, 2.ª série, n.º 246 de 21 de Dezembro de 2008, com efeitos retroactivos a 7 de Dezembro de 2007.
+Tendo sido revogado anulatoriamente, o despacho de colocação em mobilidade especial (SME) do técnico principal da carreira de Engenheiro Técnico Agrário, [nome], o qual entretanto reiniciou funções no seguimento de procedimento de selecção, ao abrigo dos artigos 34.º e 41.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, através do despacho (extracto) n.º 32196/2008, publicado in Diário da República, 2.ª série, de 17 de Dezembro de 2008, deixa o mesmo de integrar a referida lista nominativa, aprovada por meu despacho de 7 de Dezembro de 2007, publicada in Diário da República, 2.ª série, n.º 246 de 21 de Dezembro de 2008, com efeitos retroactivos a 7 de Dezembro de 2007.
 
 10 de Dezembro de 2008. - O Director Regional, Rui Salgueiro Ramos Moreira.

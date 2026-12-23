@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,6 +139,6 @@ Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2010, d
 
 Ficam inscritos na lista geral de antiguidades do seu Quadro Especial nos termos do n.º 2 do artigo 177.º do EMFAR.
 
-DARH, em Porto, 05 de Novembro de 2010. - O Chefe da Repartição Francisco Xavier Ferreira de Sousa COR CAV.
+DARH, em Porto, 05 de Novembro de 2010. - O Chefe da Repartição [nome].
 
 203982839

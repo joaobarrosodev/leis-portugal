@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2373795:por
 title: Deliberação n.º 136/2009
 short_title: null
-summary: Nomeação de Manuel Sequeira
+summary: Nomeação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho Directivo da Administração Regional de Saúde do Centro, IP, de 29 de Dezembro de 2008:
 
-Manuel Cortesão Sequeira, nomeado, na sequência de concurso interno de acesso limitado, para a categoria de Técnica de 1ª classe - área contabilidade do quadro de pessoal da Administração Regional de Saúde do Centro, IP, escalão 1, índice 340 e após confirmação de cabimento orçamental, ficando exonerado da categoria anterior à data da tomada de aceitação.
+[nome], nomeado, na sequência de concurso interno de acesso limitado, para a categoria de Técnica de 1ª classe - área contabilidade do quadro de pessoal da Administração Regional de Saúde do Centro, IP, escalão 1, índice 340 e após confirmação de cabimento orçamental, ficando exonerado da categoria anterior à data da tomada de aceitação.
 
 (Isento de Fiscalização prévia do Tribunal de Contas).
 

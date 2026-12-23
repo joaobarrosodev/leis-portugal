@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1614664:por
 title: Deliberação n.º 1854/2009
 short_title: null
-summary: Nomeação para adjunta de direcção da professora Sílvia Lemos do Agrupamento de Escolas de Alapraia
+summary: Nomeação para adjunta de direcção da professora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1854/2009
 
-Ludovina Pereira de Jesus, Directora do Agrupamento de Escolas de Alapraia, nomeia para o cargo de Adjunta de Direcção, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril e [Despacho n.º 9745/2009](https://diariodarepublica.pt/dr/detalhe/despacho/9745-2009-1232481) de 8 de Abril, Sílvia Maria Cardigos Baptista de Morais Lemos, com início no dia 14 de Abril de 2009.
+[nome], Directora do Agrupamento de Escolas de Alapraia, nomeia para o cargo de Adjunta de Direcção, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril e [Despacho n.º 9745/2009](https://diariodarepublica.pt/dr/detalhe/despacho/9745-2009-1232481) de 8 de Abril, [nome], com início no dia 14 de Abril de 2009.
 
 23 de Junho de 2009. - A Directora, Ludovina Pereira de Jesus.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,9 +119,9 @@ Município de Leiria, representado pelo Presidente da Câmara Municipal, Dr. Rau
 
 e as Associações Sindicais:
 
-Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP), José Joaquim Abraão e Ângelo Feijão Monforte, respetivamente, na qualidade de Secretário Geral, Membro do Secretariado Nacional e Mandatário;
+Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP), [nome], respetivamente, na qualidade de Secretário Geral, Membro do Secretariado Nacional e Mandatário;
 
-Sindicato Nacional dos Bombeiros Profissionais (SNBP), Sérgio Rui Martins Carvalho e Fernando Gabriel Dias Curto, respetivamente, na qualidade de Presidente, de VicePresidente e de mandatários do SNBP.
+Sindicato Nacional dos Bombeiros Profissionais (SNBP), [nome], respetivamente, na qualidade de Presidente, de VicePresidente e de mandatários do SNBP.
 
 ### CAPÍTULO I — Âmbito de aplicação e vigência
 
@@ -507,13 +509,13 @@ Dr. Raul Miguel de Castro, Presidente da Câmara Municipal de Leiria.
 
 Pelas Associações Sindicais:
 
-José Joaquim Abraão, na qualidade de Secretário-Geral e mandatário do SINTAP.
+[nome], na qualidade de Secretário-Geral e mandatário do SINTAP.
 
-Ângelo Feijão Monforte, na qualidade de Membro do Secretariado Nacional e Mandatário do SINTAP.
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário do SINTAP.
 
-Sérgio Rui Martins Carvalho, na qualidade de Presidente e mandatário do SNBP.
+[nome], na qualidade de Presidente e mandatário do SNBP.
 
-Fernando Gabriel Dias Curto, na qualidade de Vice-Presidente e mandatário do SNBP.
+[nome], na qualidade de Vice-Presidente e mandatário do SNBP.
 
 Depositado em 5 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 78/2015, a fls. 44 do livro n.º 1.
 

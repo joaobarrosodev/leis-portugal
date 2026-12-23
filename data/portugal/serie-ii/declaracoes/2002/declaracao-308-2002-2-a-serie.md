@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 308/2002 (2.ª série)
 
-Declaração n.º 308/2002 (2.ª série). - Declara-se que, em eleição realizada no dia 25 de Setembro de 2002 para membros, efectivo e suplente, do Conselho Superior dos Tribunais Administrativos e Fiscais, a que se refere o n.º 1, alínea f), e o n.º 3 do artigo 99.º do ETAF, foram eleitos, como efectivo, o juiz Paulo Jorge Rijo Ferreira e, como suplente, a juíza Maria Isabel Sousa Ribeiro Silva.
+Declaração n.º 308/2002 (2.ª série). - Declara-se que, em eleição realizada no dia 25 de Setembro de 2002 para membros, efectivo e suplente, do Conselho Superior dos Tribunais Administrativos e Fiscais, a que se refere o n.º 1, alínea f), e o n.º 3 do artigo 99.º do ETAF, foram eleitos, como efectivo, o juiz [nome] e, como suplente, a juíza [nome].
 
 25 de Setembro de 2002. - Pelo Presidente, o Vogal e Vice-Presidente do Supremo Tribunal Administrativo, Fernando Manuel Azevedo Moreira.

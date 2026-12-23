@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1738/2002. - Por deliberação do conselho directivo do Centro Nacional de Protecção contra os Riscos Profissionais de 4 de Dezembro de 2002, com despacho de concordância prévia de 5 de Novembro de 2002 do presidente do conselho directivo do Instituto Superior de Contabilidade e Administração do Porto:
 
-Amélia Idalina Silva Coimbra Macieira, assistente administrativa do quadro de pessoal do Instituto Superior de Contabilidade e Administração do Porto - transferida, com idêntica categoria, para o quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa do quadro de pessoal do Instituto Superior de Contabilidade e Administração do Porto - transferida, com idêntica categoria, para o quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Dezembro de 2002. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:212905246:por
 title: Deliberação n.º 504/2023
 short_title: null
-summary: Delegação de competências do conselho de administração no presidente, Dr. António José da Silva Pimenta Marinho
+summary: Delegação de competências do conselho de administração no presidente, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 504/2023
 
-Deliberação do Conselho de Administração da ERS de delegação de competências no Presidente, Dr. António José da Silva Pimenta Marinho
+Deliberação do Conselho de Administração da ERS de delegação de competências no Presidente, Dr. [nome]
 
 Nos termos do disposto no n.º 1 do artigo 44.º do Código de Procedimento Administrativo, conjugado com o estabelecido no n.º 6 do artigo 40.º dos Estatutos da ERS, aprovados em anexo ao [Decreto-Lei n.º 126/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2014-56304800), de 22 de agosto, o Conselho de Administração delibera delegar no Presidente do Conselho de Administração da Entidade Reguladora da Saúde, Dr. António José da Silva Pimenta Marinho, com a faculdade de subdelegar, os poderes necessários para a prática dos atos previstos no artigo 26.º e no n.º 3 do artigo 56.º, ambos dos Estatutos da ERS, aprovados em anexo ao [Decreto-Lei n.º 126/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2014-56304800), de 22 de agosto, no n.º 3 do artigo 12.º, nos artigos 16.º, 19.º e 20.º, todos do [Regulamento n.º 66/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/66-2015-66479037), de 11 de fevereiro, e ainda no n.º 1 do artigo 15.º do [Regulamento n.º 14/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/14-2020-127910200), de 9 de janeiro:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Subdelegação de competências
 
 Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, e do preceituado nos artigos 7.º n.º 3 dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 26 de Agosto, e no uso da autorização conferida pelo n.º 6 da deliberação do Conselho de Administração n.º 2631/2009 publicada na 2.ª série do DR de 16 de Setembro, subdelego nos responsáveis dos serviços adiante enunciados, competências para a prática dos seguintes actos:
 
-1 - No Dr. Paulo Jorge de Almeida Gonçalves Teixeira, Director dos Serviços Financeiros:
+1 - No Dr. [nome], Director dos Serviços Financeiros:
 
 1.1 - Assegurar os trabalhos de elaboração dos orçamentos;
 
@@ -118,7 +120,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 1.11 - Autorizar a inscrição e participação do pessoal afecto às áreas sob a sua responsabilidade em estágios, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, desde que dos mesmos não resultem quaisquer encargos;
 
-2 - Na Dr.ª Célia Maria Fonseca dos Santos, Coordenadora do Sector de Aplicações, do Serviço de Informática:
+2 - Na Dr.ª [nome], Coordenadora do Sector de Aplicações, do Serviço de Informática:
 
 2.1 - Autorizar despesas ou actos que, necessários ao exercício das suas funções, não excedam o valor ou a responsabilidade de (euro) 100,00, desde que tenham cabimento orçamental;
 
@@ -132,7 +134,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 2.6 - Autorizar a inscrição e participação do pessoal afecto às áreas sob a sua responsabilidade em estágios, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, desde que dos mesmos não resultem quaisquer encargos;
 
-3 - No Técnico João Carlos Modesto Parra, Coordenador do Sector de Redes e Infra-estrutura, do Serviço de Informática:
+3 - No Técnico [nome], Coordenador do Sector de Redes e Infra-estrutura, do Serviço de Informática:
 
 3.1 - Autorizar despesas ou actos que, necessários ao exercício das suas funções, não excedam o valor ou a responsabilidade de (euro) 100,00, desde que exista cabimento orçamental;
 
@@ -146,7 +148,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 3.6 - Autorizar a inscrição e participação do pessoal afecto às áreas sob a sua responsabilidade em estágios, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, desde que dos mesmos não resultem quaisquer encargos;
 
-4 - Na Dr.ª Cristina Vaz, Coordenadora do Gabinete de Auditoria Planeamento e Controlo de Gestão:
+4 - Na Dr.ª [nome], Coordenadora do Gabinete de Auditoria Planeamento e Controlo de Gestão:
 
 4.1 - Coordenar a elaboração dos planos anuais e plurianuais do Hospital, em colaboração com os restantes serviços envolvidos nessa elaboração;
 
@@ -166,7 +168,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 4.9 - Autorizar despesas ou actos que, necessários ao exercício das suas funções, não excedam o valor ou a responsabilidade de (euro) 100,00, desde que tenham cabimento orçamental;
 
-5 - Na Dr.ª Emília Parreira, Coordenadora da Comissão Executiva do Centro de Formação, Investigação e Conhecimento:
+5 - Na Dr.ª [nome], Coordenadora da Comissão Executiva do Centro de Formação, Investigação e Conhecimento:
 
 5.1 - Coordenar a implementação e proceder à avaliação dos Planos de Formação;
 
@@ -188,7 +190,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 5.10 - Autorizar despesas ou actos que, necessários ao exercício das suas funções, não excedam o valor ou a responsabilidade de (euro) 100,00, desde que tenham cabimento orçamental;
 
-6 - No Dr. Ilídio Anastácio, Coordenador do Gabinete de Estatística:
+6 - No Dr. [nome], Coordenador do Gabinete de Estatística:
 
 6.1 - Colaborar na elaboração dos planos anuais e plurianuais do Hospital, quando solicitado pelos serviços responsáveis por essa elaboração;
 
@@ -204,7 +206,7 @@ Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Admin
 
 6.7 - Autorizar despesas ou actos que, necessários ao exercício das suas funções, não excedam o valor ou a responsabilidade de (euro) 100,00, desde que tenham cabimento orçamental;
 
-7 - As presentes delegações não excluem a competência do vogal executivo do Conselho de Administração, Francisco Manuel Dionísio Serra, assim como do próprio Conselho de Administração enquanto órgão colectivo, para tomar resoluções sobre os mesmos assuntos.
+7 - As presentes delegações não excluem a competência do vogal executivo do Conselho de Administração, [nome], assim como do próprio Conselho de Administração enquanto órgão colectivo, para tomar resoluções sobre os mesmos assuntos.
 
 8 - As competências agora delegadas e subdelegadas poderão ainda ser sujeitas a subdelegação nos responsáveis de Secção, quando existam, nos termos legais.
 

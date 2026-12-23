@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Portaria n.º 1575/2001 (2.ª série). - Por portaria de 11 de Setembro de 2001 do GEN CEME ingressou nos QP do quadro especial de farmácia desde 24 de Agosto de 2001, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, nas vagas autorizadas pelo despacho n.º 19 849/2000, de 21 de Setembro, do MDN, sendo promovido ao posto de alferes, o seguinte militar:
 
-ALF GRAD FARM 20776893, Paulo César Esteves dos Santos.
+ALF GRAD FARM [número], [nome].
 
 Conta a antiguidade de alferes desde 1 de Outubro de 2000.
 

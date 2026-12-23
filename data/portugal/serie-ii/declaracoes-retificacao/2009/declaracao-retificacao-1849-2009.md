@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Assim, no n.º 30, onde se lê:
 
 «Composição do júri do concurso:
 
-Presidente - Carla Maria Pereira Cabrita Silva Farinha, Directora do Departamento de Administração e Finanças.»
+Presidente - [nome], Directora do Departamento de Administração e Finanças.»
 
 deve ler-se:
 
 «Composição do júri do concurso:
 
-Presidente - Carla Maria Pereira Cabrita Silva Farinha, Directora do Departamento de Administração e Finanças, em regime de substituição.»
+Presidente - [nome], Directora do Departamento de Administração e Finanças, em regime de substituição.»
 
 27 de Julho de 2009. - Por delegação do Presidente da Câmara, o Vice-Presidente da Câmara, José Carlos Martins Rolo.
 

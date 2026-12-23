@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26504-1936-690221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26504-1936-690221
+  content_url: https://files.diariodarepublica.pt/1s/1936/04/08000/03980399.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: beb230513f5050b5bfd75ea6ec5eb4e85e6f43b83f7abf890ea5b35f25cc8e43
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:59Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26504
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/04/08000/03980399.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/04/08000/03980399.pdf)
+
+Na fiscalização da construção de novas linhas e da exocução de melhoramentos diversos nas rêdes do Minho e Douro e do Sul e Sueste têm sido aproveitados os serviços de antigos mestres de cobras, encarregados de obras e outros funcionários adidos dos Caminhos de Ferro do Estado, euja experiência em tais serviços permitiu uma utilização vantujosa des seis conhecimentos na execução de tam melindrosa missão. *
+
+Pelo § 1.º do artigo 8.º do decreto n.º 26:115, de 238, de Novembro de 1935, os adidos que não forem colocados nos quadros serão dispensados do serviço até 31 de Março de 1936, mas não pode o Estado dispensar neste momento o serviço daqueles fancionários, pois se encontram em curso muitas obras que os mesmos estão fiscalizando. |
+
+Procura por isso o presente decreto arranjar uma solução transitória que concilie, na medida do possível, os interêsses do Estado e os dos referidos funcionários.
+
+E assim:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O pessoal adido dos Caminhos de Ferro do Estado, actualmente em serviço na Direcção Geral de Caminhos de Ferro, desempenhando funções de fiscalização em construção de novas linhas e na execução de melhoramentos nas rêdes do Estado, continuará a perceber, desde 1 de Abril corrente e emquanto se mantiver nesta situação, os vencimentos qne lhe.têm sido abonados. | a |
+
+§ 1.º Os vencimentos do pessoal referido neste artigo continuarão a ser satisfeitos pelas dotações das obras em que exercerem funções de fiscalização.
+
+§ 2.º Dentro de quinze dias, a partir da publicação do presente decreto, deverá ser publicada no Diário do Govêrno uma lista do pessoal nestas condições aprovada Ror portaria do Ministro das Obras Públicas e Comunicações.
+
+Árt. 2.º São aplicáveis a estes adidos, à medida que deixarem de exercer as referidas funções de fiscalização, as disposições do artigo 9.º do decreto n.º 26:115, de 98 de Novembro de 1935. :
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 6 de Abril de 1836. — AnTÓNIO Óscar DE ÉFracoso CARMONA — An-. tónio de Oliveira Salazar — Mário País de Sousa —
+
+Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado -— António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

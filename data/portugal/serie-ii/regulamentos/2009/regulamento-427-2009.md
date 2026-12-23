@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -317,7 +319,7 @@ c) Em caso de desistência da candidatura nos termos admitidos no n.º 4 do arti
 
 1 - Os interessados podem solicitar, dentro do prazo de entrega das candidaturas e até 10 dias antes do mesmo terminar, esclarecimentos sobre quaisquer dúvidas surgidas na interpretação de quaisquer documentos conformadores do processo de leilão.
 
-2 - Os pedidos de esclarecimento devem ser apresentados no serviço de atendimento ao público da sede do ICP-ANACOM, nos dias úteis entre as 9 e as 16 horas, por escrito, contra recibo comprovativo da entrega, podendo igualmente ser enviados por carta registada com aviso de recepção ou preferencialmente por via electrónica, para o endereço leilaobwa@anacom.pt, em qualquer dos casos dirigidos ao presidente da Comissão.
+2 - Os pedidos de esclarecimento devem ser apresentados no serviço de atendimento ao público da sede do ICP-ANACOM, nos dias úteis entre as 9 e as 16 horas, por escrito, contra recibo comprovativo da entrega, podendo igualmente ser enviados por carta registada com aviso de recepção ou preferencialmente por via electrónica, para o endereço [número], em qualquer dos casos dirigidos ao presidente da Comissão.
 
 3 - Os esclarecimentos são prestados pela Comissão pela mesma via que tenha sido utilizada pelo candidato e expedidos no prazo máximo de 5 dias após a data de recepção referida no número anterior.
 
@@ -391,7 +393,7 @@ A Comissão verifica, no prazo de 5 dias contado do termo do prazo para apresent
 
 3 - O ICP-ANACOM notifica todos os candidatos da respectiva admissão ou exclusão do leilão por carta registada com aviso de recepção, e divulga no seu sítio de Internet a lista dos candidatos admitidos e excluídos do leilão.
 
-4 - Os candidatos admitidos ao leilão podem, no prazo máximo de 3 dias após a data de recepção da notificação referida no número anterior, desistir da candidatura apresentada mediante comunicação dirigida ao Presidente do Conselho de Administração do ICP-ANACOM, de onde conste, expressamente a vontade de desistir, a qual deve ser apresentada no serviço de atendimento ao público da sede do ICP-ANACOM, nos dias úteis entre as 9 e as 16 horas, por escrito, contra recibo comprovativo da entrega, podendo igualmente ser enviada por carta registada com aviso de recepção ou preferencialmente por via electrónica, para o endereço leilaobwa@anacom.pt.
+4 - Os candidatos admitidos ao leilão podem, no prazo máximo de 3 dias após a data de recepção da notificação referida no número anterior, desistir da candidatura apresentada mediante comunicação dirigida ao Presidente do Conselho de Administração do ICP-ANACOM, de onde conste, expressamente a vontade de desistir, a qual deve ser apresentada no serviço de atendimento ao público da sede do ICP-ANACOM, nos dias úteis entre as 9 e as 16 horas, por escrito, contra recibo comprovativo da entrega, podendo igualmente ser enviada por carta registada com aviso de recepção ou preferencialmente por via electrónica, para o endereço [número].
 
 #### Secção II — Fase de distribuição
 

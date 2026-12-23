@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2310-a-1916-610728
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2310-a-1916-610728
+  content_url: https://files.diariodarepublica.pt/1s/1916/04/06400/02980299.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:08:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5726af5105f740fce79e528b1453a23dd42b536baf71bc443218c4b1e6b4adf7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:08:26Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2310-A
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/04/06400/02980299.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/04/06400/02980299.pdf)
+
+Sob proposta do Mintstro da Marinha, e tendo em vista o disposto nos artigos 395.º e 398.º do Código Civil: hei por bem decretar o seguinte:
+
+Artigo 1.º As assinaturas dos requerimentos em que sejam pedidas concessões para a pesca nas águas públicas, ou em que seja pedida a renovação dessas concessões, serão reconhecidas nos termos do artigo 83.º e seus. números do decreto de 14 de Setembro de 1900.
+
+Art. 2.º O concessionário que não residir na localidade em que tenha a sua sede a capitania ou delegaçãocom jurisdição nas águas onde lhe fôr feita a concessão constituirá um procurador, residente naquela localidade, que o represente, para todos os efeitos das leis e regulamentos da pesca, perante as respectivas autoridades marítimas.
+
+§ único. A procuração ficará arquivada na sede da respectiva capitania ou delegação.
+
+Art. 3.º Aquele que pretender uma concessão para a pesca nas águas públicas deverá juntar, ao seu requerimento, documento pelo qual se prove que está no pleno gõôzo dos seus direitos civis.
+
+Art. 4.º Fica revogada a legislação em contrário. Paços do CGovêrno da República, 31 de Março de 1916. — Bernardino Machado — Vitor Hugo de Azevedo Coutinho.

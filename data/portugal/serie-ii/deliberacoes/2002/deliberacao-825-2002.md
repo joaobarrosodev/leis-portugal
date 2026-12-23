@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,4 +122,4 @@ f) Contribuir para a preparação de um código de direitos e deveres a respeita
 
 O provedor do estudante poderá solicitar ao presidente do conselho directivo, ou director, de uma unidade orgânica em que ocorram litígios a assessoria de um professor dessa unidade orgânica, sendo a nomeação deste assessor feita de comum acordo entre o provedor e o presidente do conselho directivo, ou director.
 
-18 de Abril de 2002. - Pelo Reitor, o Vice-Reitor, Daniel Filipe de Lima Mouro.
+18 de Abril de 2002. - Pelo Reitor, o Vice-Reitor, [nome].

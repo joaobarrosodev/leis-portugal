@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Procedimento por Ajuste Directo
 
 Engenheiro Francisco Ivo de Lima Portela, Presidente da Câmara Municipal de Tábua, torna público, nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, a deliberação tomada pela Câmara Municipal em reunião de 24 de Dezembro de 2009, do seguinte teor:
 
-"DELIB. N.º 121 A - Presente o projecto de execução do "Centro Educativo de Tábua" - projecto de alterações - e a informação técnica n.º 034/2009 do Senhor Eng.º José Lima, Chefe da Divisão de Obras, Serviços Urbanos e Ambiente, com a concordância do Senhor Director de DOUMA, Eng.º Pedro Rodrigues, datada de 21 de Dezembro de 2009, em anexo.
+"DELIB. N.º 121 A - Presente o projecto de execução do "Centro Educativo de Tábua" - projecto de alterações - e a informação técnica n.º 034/2009 do Senhor Eng.º [nome], Chefe da Divisão de Obras, Serviços Urbanos e Ambiente, com a concordância do Senhor Director de DOUMA, Eng.º [nome], datada de 21 de Dezembro de 2009, em anexo.
 
 Posto o assunto à consideração da Câmara, foi deliberado por unanimidade, o seguinte:
 
@@ -120,7 +122,7 @@ Posto o assunto à consideração da Câmara, foi deliberado por unanimidade, o 
 
 - Está a decorrer entre o Município de Tábua e a Autoridade de Gestão do Programa Operacional Regional do Centro a formalização de um contrato de concessão de financiamento para a construção do Centro Educativo de Tábua;
 
-- A informação técnica do Senhor Eng.º José Lima, Chefe da Divisão de Obras, Serviços Urbanos e Ambiente, com a concordância do Senhor Director de DOUMA, Eng.º Pedro Rodrigues, acima mencionada, pela qual se observa que a estimativa orçamental da obra se contém nos limites previstos no n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro;
+- A informação técnica do Senhor Eng.º [nome], Chefe da Divisão de Obras, Serviços Urbanos e Ambiente, com a concordância do Senhor Director de DOUMA, Eng.º [nome], acima mencionada, pela qual se observa que a estimativa orçamental da obra se contém nos limites previstos no n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro;
 
 Com base nos pressupostos atrás enunciados e nos termos e para os efeitos do disposto nos n.os 1, a), 2,3, 5 e 7 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, e ainda do n.º 1 do artigo 5º e do artigo 6º ambos do mesmo diploma, estabelecer como enquadrável no eixo prioritário "Modernização do Parque Escolar" o investimento denominado "Centro Educativo de Tábua" e adoptar o procedimento de ajuste directo para execução da empreitada desse investimento.
 

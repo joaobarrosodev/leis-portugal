@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10254-1924-559826
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10254-1924-559826
+  content_url: https://files.diariodarepublica.pt/1s/1924/11/25000/16301631.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:56:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 765adc982b454e43990c80306e65d883cfd4edcb90e2a5696b638f87d19d8166
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:56:28Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10254
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25000/16301631.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25000/16301631.pdf)
+
+i Sob proposta do Ministro das Finanças, com fundamento no & 1.º do artigo 11.º do decreto n.º 5:519, de TT teta i——e a mea tre 8 de Maio de 1919, e de harmonia com o & 2.º do mesmo artigo:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+É transferido o saldo de 5.710 da verba de 6.000$ inscrita na despesa extraordinária do orçamento deste Ministério aprovado para o ano económico de 1923-1924, no capítulo 20.º, artigo 89.º-A, sob a rubrica «Despesas com a limpeza de mobiliário e Gabinete do Ministro», para a proposta orçamental do mesmo Ministério para o actual ano económico de 1924-1925, devendo a referida quantia reforçar a verba de 3.000$ inscrita na despesa. extraordinária da aludida proposta orçamental para 1924-1925, sob a mesma rubrica, no capítulo 20.º, artigo 91.º
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 6 de Novembro de 1924, — MAnvEL TEIXEIRA GOMES — Alfredo Rodrigues Gaspar — João Catanho de Meneses — Daniel José Rodrigues — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva — Vitorino Henriques Godinho — Henrique Sátiro Lopes Pires Monteiro — cilvaro António de Bulhão Pato — António de Abranches Ferrão — Rodolfo Xavier da Silva — António . Alberto Torres Garcia.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58811
 title: Autorização da CNPD n.º 8261/2013
 short_title: null
-summary: SÉRGIO MIGUEL RODRIGUES MELO — gestão de clientes
+summary: '[nome] — gestão de clientes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SÉRGIO MIGUEL RODRIGUES MELO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ AUTORIZAÇÃO N.º 8261 12013
 Na sequência do Projeto de Autorização N.º 401/2013, vem a Comissão Nacional de
 Protecção de Dados converter em Autorização o referido Projeto.
 1. Do Pedido
-Sérgio Miguel Rodrigues Melo notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão de clientes.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão de clientes.
 O responsável pelo tratamento de dados dedica-se à prestação de serviços de optometria e contactologia.
 A gestão de clientes implica, neste caso, a recolha e tratamento de dados de identificação e de saúde, designadamente, o nome, n.º do bilhete de identidade/Cartão do Cidadão, validade, nacionalidade, NIF, morada, 2.ª morada (caso exista), contactos telefónicos, endereço de correio eletrónico, género, data de nascimento, naturalidade, profissão, n.º de filhos, n.º de Cartão Privillege, usa óculos de sol ou lentes de contacto, conduz, utiliza o computador, usa óculos graduados, dados bancários (apenas se houver recurso a financiamento - chave do banco, n.° de conta bancária, autorização de débito direto, IBAN, titular da conta), historial clínico (n.º de serviço, tipo, data da última revisão do optometrista, anamnese, tipo de visão, eixo, cilindro, esfera, eixo e potência do prisma, adição, AV Mono, AV Bino, usou anteriormente algum produto para correção, antecedentes médicos gerais e oculares, medicação habitual, graduação, revisões, provas oculares) e dados de faturação.
 Os dados de saúde são tratados por técnicos de saúde, estando esta informação apenas disponível mediante a introdução de uma palavra-passe.
@@ -137,7 +137,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alinea b) do
 Esta Comissão entende que os dados supra referidos são excessivos atendendo a finalidade declarada pela responsável pelo tratamento de gestão de clientes. Deste modo, por extravasarem os principios da finalidade e da necessidade, não se autoriza a recolha da 2.ª morada e do n.° de filhos. Relativamente à naturalidade e à profissão dos clientes, a sua recolha deverá ser dados facultativa, devendo tal facto constar do boletim de recolha de dados.
 Da Conclusão
 Assim, de acordo com o disposto no n.º 4 do artigo 7.°, na alínea a) do n.° 1 do artigo 28.º e no n.º 1 do artigo 30.º da Lei de Protecção de Dados, a CNPD autoriza o tratamento de dados pessoais, nos seguintes termos e com as seguintes condições:
-Responsável pelo tratamento: Sérgio Miguel Rodrigues Melo
+Responsável pelo tratamento: [nome]
 Finalidade: Gestão de clientes.
 Categoria de Dados pessoais tratados: nome, n.º do bilhete de identidade/Cartão do
 Cidadão, validade, nacionalidade, NIF. morada, contactos telefónicos, endereço de correio eletrónico, género, data de nascimento, naturalidade (facultativo), profissão (facultativo), n.° de Cartão Privillege, usa óculos de sol ou lentes de contacto, conduz, utiliza o computador, usa óculos graduados, dados bancários (apenas se houver recurso a financiamento - chave do banco, n.º de conta bancária, autorização de débito direto, IBAN, titular da conta), historial clínico (n.º de serviço, tipo, data da última

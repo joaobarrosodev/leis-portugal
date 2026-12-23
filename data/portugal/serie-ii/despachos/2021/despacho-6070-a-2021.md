@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -518,7 +520,7 @@ d) O cumprimento da condição referida na subalínea i) da alínea c) deve ser 
 
 e) O cumprimento das condições referidas nas subalíneas ii) e iii) da alínea c) baseia-se em auto declaração, na forma de uma ficha técnica ou declaração assinada pelo fabricante do material, devendo esta ser devidamente suportada pela informação da composição dos seus produtos e origem das matérias-primas;
 
-f) No caso de sistemas External Thermal Insulation Composite System (ETICS), os requisitos referidos anteriormente sobre as características do material dizem apenas respeito à placa isolante da solução;
+f) No caso de sistemas [nome] System (ETICS), os requisitos referidos anteriormente sobre as características do material dizem apenas respeito à placa isolante da solução;
 
 g) A aplicação de sistemas ETICS deve seguir regras de boas práticas aplicáveis, designadamente as previstas no «Manual ETICS»(2) publicado pela Associação Portuguesa dos Fabricantes de Argamassas e ETICS;
 

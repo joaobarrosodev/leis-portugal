@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 201/2012
 
-Declara-se que fica sem efeito a inclusão de Maria Luísa Aleixo Travassos, professora do Agrupamento de Escolas D. José I, publicada no Diário da República, 2.ª série, n.º 172, de 5 de setembro de 2012 (aviso n.º 11789/2012) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrupamento de Escolas [nome] I, publicada no Diário da República, 2.ª série, n.º 172, de 5 de setembro de 2012 (aviso n.º 11789/2012) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2012-09-28. - O Presidente do Conselho Diretivo, Norberto Sequeira da Rosa.
 

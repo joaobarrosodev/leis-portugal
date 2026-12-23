@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Considerando que o Município de Ponte de Lima, empenhado na maior eficácia e e
 
 O presente ACEP responde, assim, às necessidades dos trabalhadores e simultaneamente permite implementar um novo modelo, um novo paradigma, de gestão dos serviços do Município de Ponte de Lima, que acompanhe o fenómeno da globalização, e que possibilita uma maior aproximação aos cidadãos e às suas necessidades, através da adoção de um instrumento que permita uma maior flexibilidade da gestão pública.
 
-Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre o Município de Ponte de Lima, representado pelo Presidente da Câmara Municipal, Eng.º Victor Manuel Alves Mendes; o Sindicato dos Trabalhadores e Técnicos de Serviços do Norte - STTS, representado por Mário Rui Alves Domingos Cunha, na qualidade de mandatário; o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, representado por Fernando Gonçalves Fraga, na qualidade de mandatário; o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte - STFPSN, representado por Cláudia Isabel Leite Monteiro Lima e Telmo Ricardo Fernandes Morais Teixeira, na qualidade de mandatários; e o Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte - STAAEZN, representado por Humberto Jorge Anjos Salgado Melo, na qualidade de mandatário.
+Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre o Município de Ponte de Lima, representado pelo Presidente da Câmara Municipal, Eng.º Victor Manuel Alves Mendes; o Sindicato dos Trabalhadores e Técnicos de Serviços do Norte - STTS, representado por [nome], na qualidade de mandatário; o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, representado por [nome], na qualidade de mandatário; o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte - STFPSN, representado por [nome], na qualidade de mandatários; e o Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte - STAAEZN, representado por [nome], na qualidade de mandatário.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -619,21 +621,21 @@ Pelas Associações Sindicais:
 
 Pelo STTS, Sindicato dos Trabalhadores e Técnicos de Serviços do Norte:
 
-Mário Rui Alves Domingos Cunha, Secretário-Geral do STTS, Sindicato dos Trabalhadores e Técnicos de Serviços do Norte, na qualidade de mandatário.
+[nome], Secretário-Geral do STTS, Sindicato dos Trabalhadores e Técnicos de Serviços do Norte, na qualidade de mandatário.
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
+[nome], Vice-Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Cláudia Isabel Leite Monteiro Lima, Membro Dirigente do STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, na qualidade de mandatária, e
+[nome], Membro Dirigente do STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, na qualidade de mandatária, e
 
-Telmo Ricardo Fernandes Morais Teixeira, Membro Dirigente do STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, na qualidade de mandatário.
+[nome], Membro Dirigente do STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, na qualidade de mandatário.
 
 Pelo STAAE ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte:
 
-Humberto Jorge Anjos Salgado Melo, Membro da Direção do STAAE ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte na qualidade de mandatário.
+[nome], Membro da Direção do STAAE ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares da Educação da Zona Norte na qualidade de mandatário.
 
 Depositado em 13 de julho de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 118/2018, a fls. 90 do Livro n.º 2.
 

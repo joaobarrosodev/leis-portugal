@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ m) Loja do Cidadão de Odivelas;
 
 n) Loja do Cidadão do Porto;
 
-o) Loja do Cidadão do Saldanha;
+o) [nome];
 
 p) Loja do Cidadão de Tavira;
 
@@ -133,11 +135,11 @@ t) Espaço de Registo de Bragança;
 
 u) Espaço de Registo de Évora;
 
-v) Espaço de Registo de Loulé;
+v) Espaço de Registo [nome];
 
 w) Espaço de Registo da Marinha Grande;
 
-x) Espaço de Registo de Pombal;
+x) Espaço de Registo [nome];
 
 y) Espaço de Registo Portalegre;
 
@@ -193,7 +195,7 @@ m) Loja do Cidadão de Odivelas;
 
 n) Loja do Cidadão do Porto;
 
-o) Loja do Cidadão do Saldanha;
+o) [nome];
 
 p) Loja do Cidadão de Tavira;
 
@@ -207,11 +209,11 @@ t) Espaço de Registo de Bragança;
 
 u) Espaço de Registo de Évora;
 
-v) Espaço de Registo de Loulé;
+v) Espaço de Registo [nome];
 
 w) Espaço de Registo da Marinha Grande;
 
-x) Espaço de Registo de Pombal;
+x) Espaço de Registo [nome];
 
 y) Espaço de Registo Portalegre;
 

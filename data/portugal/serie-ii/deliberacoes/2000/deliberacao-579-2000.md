@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 579/2000. - Por deliberação de 31 de Dezembro de 1999 do conselho de administração da Administração Regional de Saúde do Centro:
 
-José Luís Sacadura Biscaia da Silva Pinto, assistente graduado da carreira médica de clínica geral - autorizada a equiparação a bolseiro a tempo inteiro nos períodos de 28 de Fevereiro a 10 de Março, de 7 de Maio a 2 de Junho, de 8 de Outubro a 3 de Novembro e de 3 a 29 de Dezembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado da carreira médica de clínica geral - autorizada a equiparação a bolseiro a tempo inteiro nos períodos de 28 de Fevereiro a 10 de Março, de 7 de Maio a 2 de Junho, de 8 de Outubro a 3 de Novembro e de 3 a 29 de Dezembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Março de 2000. - A Coordenadora Sub-Regional, Maria Hermínia Simões.

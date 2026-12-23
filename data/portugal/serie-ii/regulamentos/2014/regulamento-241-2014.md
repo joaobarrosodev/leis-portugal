@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -260,7 +262,7 @@ Qualquer esclarecimento poderá ser solicitado através dos seguintes contactos:
 
 Câmara Municipal de Mértola, Praça Luís de Camões 7750-329 Mértola
 
-Telefone: 286 610 100/Fax: 286 610 101
+Telefone: [número]/Fax: [número]
 
 e-mail: geral@cm-mertola.pt
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1666/2003 - AP. - Por deliberação do conselho de administração de 1 de Outubro de 2003:
 
-Dr. Jorge Manuel Gomes Pinto Viana, assistente graduado de neurologia, escalão 3, índice 170, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, trinta e cinco horas semanais - nomeado, precedendo concurso, chefe de serviço de neurologia, escalão 1, índice 175, do quadro do mesmo Subgrupo Hospitalar, desde 1 de Outubro de 2003, mantendo o mesmo regime, ficando exonerado do anterior lugar desde a mesma data, tendo sido obtida confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
+Dr. [nome], assistente graduado de neurologia, escalão 3, índice 170, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, trinta e cinco horas semanais - nomeado, precedendo concurso, chefe de serviço de neurologia, escalão 1, índice 175, do quadro do mesmo Subgrupo Hospitalar, desde 1 de Outubro de 2003, mantendo o mesmo regime, ficando exonerado do anterior lugar desde a mesma data, tendo sido obtida confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
 
 3 de Novembro de 2003. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1578/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 29 de Agosto de 2003:
 
-Isabel Fautino Balbino, enfermeira graduada do quadro de pessoal deste Centro Hospitalar - autorizado o regime de tempo parcial de vinte e quatro horas semanais, ao abrigo da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com início a 1 de Outubro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal deste Centro Hospitalar - autorizado o regime de tempo parcial de vinte e quatro horas semanais, ao abrigo da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com início a 1 de Outubro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Outubro de 2003. - O Presidente do Conselho de Administração, Vasco Rui Rodrigues de Noronha Trancoso.

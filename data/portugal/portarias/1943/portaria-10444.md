@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10444-1943-397947
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10444-1943-397947
+  content_url: https://files.diariodarepublica.pt/1s/1943/07/14500/04530454.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:00:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c79407d87734b535e0f286de62af357c26a1b0fdf39ebc9ddd39fa9dfc98f65c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:00:51Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10444
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/07/14500/04530454.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/07/14500/04530454.pdf)
+
+Manda o CGovêrno da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, anular, a contar de 1 de Janeiro de 1943, os vencimentos atribuídos ao pessoal assalariado do Consulado em Hong-Kong pela portaria n.º 10:326, de 2 de Fevereiro do ano corrente, é alterar, a partir de 1 de Abril de 1943 e pela forma abaixo indicada, o pessoal em sorviço no Consulado Geral em Londres e no Consulado em Madrid:
+
+Ordenados mensais
+
+Londres: Libras
+
+Vice-cônsul. . . cc cc. 43-"0-00 . Chanceler. +. cc cc cc... 8388-00-00
+
+Chanceler. +... cc cc. 38-00-09
+
+Eseriturário. «cc cc cc. 33-00-01)
+
+Empregado. «cc cc 2500-00
+
+Dactilógrafo +... 25-00-00
+
+Coutinuo . «cc... 7-00-00 2093-00-00 a tt e e a
+
+Madrid: Pesotas
+
+Vice-cônsul. «cc cs * 1:500
+
+Chanceler. . cc cr cs. 1:200
+
+Escriturário. . cc cce. 750
+
+Escriturário. +. cc ace 750 A:200 Ministório dos Negócios Estrangeiros, 14 de Julho de 1943. — O Ministro dos Negócios Estrangeiros, António de Olmeira Salazar.
+
+(Não carece de visto ou anotação do Tribanal de Contas).

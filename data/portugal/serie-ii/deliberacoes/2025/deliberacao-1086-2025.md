@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:933333396:por
 title: Deliberação n.º 1086/2025
 short_title: null
-summary: Delegação de poderes do conselho de administração no âmbito da gestão do Fundo de ­Acidentes de Trabalho (FAT).
+summary: Delegação de poderes do conselho de administração no âmbito da gestão do Fundo de Acidentes de Trabalho (FAT).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Delegações de poderes
 
 Ao abrigo do disposto na alínea b) do n.º 9 do artigo 16.º e no artigo 18.º, ambos dos Estatutos da Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), aprovados pelo artigo 3.º do [Decreto-Lei n.º 1/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), de 6 de janeiro, no n.º 1 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de abril, bem como nos artigos 44.º a 50.º e 55.º do Código do Procedimento Administrativo, aplicável à ASF por força da alínea a) do n.º 2 do artigo 2.º dos seus Estatutos, o Conselho de Administração delibera o seguinte:
 
-1 - Delegar na Administradora Maria Paula dos Reis Vaz Freire, com a faculdade de subdelegar, nos termos e condições abaixo enunciados, e com os limites e condições impostos na presente delegação, os seguintes poderes no âmbito da gestão do Fundo de Acidentes de Trabalho (FAT):
+1 - Delegar na Administradora [nome], com a faculdade de subdelegar, nos termos e condições abaixo enunciados, e com os limites e condições impostos na presente delegação, os seguintes poderes no âmbito da gestão do Fundo de Acidentes de Trabalho (FAT):
 
 a) Representar o FAT, designadamente em juízo, e exercer os seus direitos e obrigações;
 
@@ -158,7 +160,7 @@ u) Assinar a correspondência e o expediente necessários à execução das deli
 
 v) Receber citações, notificações e outras comunicações judiciais dirigidas ao FAT, por via eletrónica, na área digital de acesso reservado prevista no n.º 1 do artigo 1.º do [Decreto-Lei n.º 91/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2024-897548402), de 22 de novembro, e regulamentação complementar, usando para o efeito o atributo público certificado, nos termos da legislação aplicável, com o especial poder de «receção e levantamento de correspondência postal», bem como os poderes para aceder e consultar a mencionada área digital de acesso reservado e o endereço de correio eletrónico à mesma associado.
 
-2 - Delegar na Diretora do Departamento Financeiro (DFI) Carla Maria Marques Pereira Ferreira, os seguintes poderes:
+2 - Delegar na Diretora do Departamento Financeiro (DFI) [nome], os seguintes poderes:
 
 a) Autorizar ou proceder a pagamentos de despesas do FAT que sejam devidas nos termos da lei, incluindo despesas de gestão e despesas gerais, desde que previamente aprovadas ou autorizadas nos termos da presente delegação, e após verificação da legalidade do documento de suporte da despesa e da existência de disponibilidade orçamental e de tesouraria;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 113/2003 (2.ª série)
 
-Declaração n.º 113/2003 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 02.18.23.00/01.03.PP, em 25 de Fevereiro de 2003, o Plano de Pormenor da Envolvente Urbana do Rio Pavia, integrado no âmbito do Programa Polis, no município de Viseu, ratificado pela [Resolução do Conselho de Ministros n.º 23/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/23-2003-190591), publicada no Diário da República, 1.ª série-B, n.º 42, de 19 de Fevereiro de 2003.
+Declaração n.º 113/2003 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 02.18.23.00/01.03.PP, em 25 de Fevereiro de 2003, o Plano de Pormenor da Envolvente Urbana do [nome], integrado no âmbito do Programa Polis, no município de Viseu, ratificado pela [Resolução do Conselho de Ministros n.º 23/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/23-2003-190591), publicada no Diário da República, 1.ª série-B, n.º 42, de 19 de Fevereiro de 2003.
 
 28 de Fevereiro de 2003. - O Director-Geral, João Biencard Cruz.

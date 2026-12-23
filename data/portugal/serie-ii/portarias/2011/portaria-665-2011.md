@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Quadro de Oficiais PILAV
 
 Alferes, os:
 
-ASPOFG - PILAV - 133613 - E - Carlos Alberto Ferreira Fonseca - AFA
+ASPOFG - PILAV - [número] - E - [nome] - AFA
 
-ASPOFG - PILAV - 133618 - F - Miguel Flausino Pereira Branco - AFA
+ASPOFG - PILAV - [número] - F - [nome] - AFA
 
-ASPOFG - PILAV - 133612 - G - Alexandre Vieira Dos Santos Gil - AFA
+ASPOFG - PILAV - [número] - G - [nome] - AFA
 
-ASPOFG - PILAV - 133539 - B - Nélson Filipe Duro Matos - AFA
+ASPOFG - PILAV - [número] - B - [nome] - AFA
 
-ASPOFG - PILAV - 132974 - L - Mário Miguel Nunes Gonçalves - AFA
+ASPOFG - PILAV - [número] - L - [nome] - AFA
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT2010.
 

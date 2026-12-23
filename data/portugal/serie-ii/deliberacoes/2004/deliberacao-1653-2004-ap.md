@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 1653/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 11 de Maio de 2004, foi renovado o regime de horário acrescido (quarenta e duas horas semanais), pelo período de um ano, com efeitos a 1 de Junho de 2004, aos enfermeiros abaixo indicados:
 
-Alzira dos Santos Sousa Videira de Sá.
+[nome].
 
-Ana Margarida Rebelo Veiga Narciso.
+[nome].
 
-Ana Paula Lourenço Salvado.
+[nome].
 
-Carlos Alberto Rodrigues Craveiro Antunes.
+[nome].
 
-João Carlos da Cruz Leitão.
+[nome].
 
-Luís Miguel Douradinho Mendes.
+[nome].
 
-Maria Fernanda Santos Caiado.
+[nome].
 
-Maria Manuela Gomes Pedroso Patão.
+[nome].
 
-Paula Cristina Taneco de Carvalho Rodrigues.
+[nome].
 
 9 de Julho de 2004. - O Presidente do Conselho de Administração, Serafim Machado e Sousa.

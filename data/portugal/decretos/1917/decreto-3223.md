@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3223-1917-500265
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3223-1917-500265
+  content_url: https://files.diariodarepublica.pt/1s/1917/06/10600/05050506.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:41:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 30936ce09715ef817a937af77b19ea5085711017194844a2d028beaa177bf285
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:41:39Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3223
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/10600/05050506.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/10600/05050506.pdf)
+
+'Pornando-se necessário reforçar, no capítulo 3.º do orcamento da despesa do Ministério do Fomento relativo ao corrente ano económico, a verba destinada a estudos e comissões extraordinárias no país e no estrangeiro, é havendo disponibilidades na dotação consignada a custeio de exposições e concursos:
+
+Hei por bem, sob proposta do Ministro do Fomento, com fundamento no n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908 e ouvido o Conselho de Ministros, decretar que do artigo 43.º para O artigo 44.º do mesmo capítulo, do referido orçamento, scjá transferida a quantia de 3002, que no respectivo desenvolvimento, sob a rubrica «Custeio de exposições e concursos pecuários», será deduzida da verba de 7.000$, para ser adicionada "à de 2.500$, «Estudos e comissões extraordinárias no país e no estrangeiro».
+
+Êiste decreto será registado na Direcção Geral da Contabilidade Pública antes de publicado no Diário do. G'ovêrno em harmonia com o precoituado no mesmo n.º 5.º do artigo 25.º da citada lei.
+
+O Presidente do Ministério e Ministro das Finanças e interino da Guerra e os Ministros das demais Repartições assim o tenham cntendido e façam executar. Paços do Govêrno da República, 30 de Junho de 1917. — BERNARpiso MacHano — Afonso Costa— Artur R. de -Umeida Ribeiro — Alexandre Braga — José Antônio Arantes Pedroso — Augusto Luís Vieira Soares — Herculano Jorge Galhardo — lirnesto Jardim de Vilhena — José Maria hilhena Barbosa de Magalhães —Eduardo Alberto Lima Basto. . .
+
+Registado na Direcção Geral da Contabilidade Pública, em 27 de Junho de 1917.
+
+PR em (7 mm a]

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9681-1924-545222
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9681-1924-545222
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10600/06550655.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:36:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 02bb9bc1c03cc33e91c6cb99a1bf57fcaf3d0bedf18748eff59b5e76d7e1f253
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:36:59Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9681
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10600/06550655.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10600/06550655.pdf)
+
+Tendo o artigo 1.º do decreto n.º 9:240, de 14 de Novembro de 1923, fixado o dia 1 de Julho para comêço da aplicação das percentagens fixadas nesse diploma para execução do disposto no § 4.º do artigo 6.º da lei n.º 1:452;
+
+Atendendo a que essas percentagens substituíram o cálculo do que trata o § 2.º do artigo 6.º da mesma lei e que o aumento resultante da doutrina dêste parágrafo se tornou efectivo desde 1 de Janeiro de 1923, por determinação expressa no § 3.º do mesmo artigo;
+
+Considerando que todas as determinações publicadas em consequência da lei n.º 1:452 tiveram execução desde o dia 1 de Janeiro de 1923, pelo que seria injusta esta excepção, que limita os benefícios devidos aos oficiais do exército e da armada:
+
+Hei por bem, usando da competência conferida pelo artigo +3.º da lei n.º 1:355 o artigo 9.º da lei n.º 1:356, decretar o seguinte:
+
+Artigo 1.º As percentagens constantes da tabela publicada pelo decreto n.º 9:240, de 14 do Novembro de 1923, para determinar as melhorias que competem aos oficiais do exército o da armada, tanto do activo, como do quadro de reserva ou reformados, serão aplicadas desde o dia 1 de Janeiro de 1923, como se procedeu nos casos semelhantes para com todas as outras classes.
+
+Art. 2.º O pagamento das diferenças resultantes da aplicação dêste decreto e os saques respectivos só deverão ser cfectuados no mês de Julho-do corrento ano.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério o Ministro das Finanças e os Ministros do Interior, Guerra e Marinha assim o tenham entendido e façam publicar. Paços do Govêrno da República, 14 de Maio de 1924. — ManuEL TEIXEIRA Goxes — Alvaro Xavier «le Castro — Alfredo Ernesto de Sá Cardoso — Américo Olavo Correia de Azevedo — Fernando Augusto Pereira da Silva.
+
+EDS DECADA DDD

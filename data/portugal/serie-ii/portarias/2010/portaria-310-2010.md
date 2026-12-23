@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2119018:por
 title: Portaria n.º 310/2010
 short_title: null
-summary: Nomeação do capitão-de-mar-e-guerra António Henrique Maló Rocha de Freitas
+summary: Nomeação do capitão-de-mar-e-guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, com as alterações introduzidas pelos Decretos-Leis n.os [95/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-1985-325092), de 3 de Abril, e [62/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1990-332907), de 20 de Fevereiro:
 
-Nomear o capitão-de-mar-e-guerra da classe de Marinha (304571) António Henrique Maló Rocha de Freitas, para o cargo vice-chefe da Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, em substituição do coronel de cavalaria (02952479) Luís Manuel Prostes Villa de Brito, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Nomear o capitão-de-mar-e-guerra da classe de Marinha ([número]) [nome], para o cargo vice-chefe da Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, em substituição do coronel de cavalaria ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 8.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 1 de Agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ No seu percurso de criação de infra-estruturas básicas, o município de Ouré
 
 O investimento efectuado e o previsto em órgãos de tratamento, em emissários e em redes é de grande vulto e, embora tenha tido já grande incidência nos últimos anos, prolongar-se-á seguramente ainda por alguns outros, a menos que a administração central ajude o município neste esforço, o que, de todo, não aconteceu até aqui.
 
-Após a construção das ETAR do Nabão e de Seiça será construída a curto prazo a ETAR de Fátima pela empresa já criada SIMLIS.
+Após a construção das [nome] será construída a curto prazo a ETAR de Fátima pela empresa já criada SIMLIS.
 
 Com estas três ETAR o concelho ficará coberto na sua quase totalidade por sistemas de tratamento de esgotos. Ao longo dos próximos anos serão efectuados investimentos em redes no montante de alguns milhões de contos.
 

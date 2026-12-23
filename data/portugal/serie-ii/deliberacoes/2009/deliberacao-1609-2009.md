@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ validation:
 
 # Deliberação n.º 1609/2009
 
-O Conselho Geral Transitório do Agrupamento Vertical de Escolas Ordem de Sant'Iago, reunido no dia 14 de Maio de 2009, elegeu para Director do Agrupamento o professor Pedro Miguel Pereira Florêncio, nos termos do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
+O Conselho Geral Transitório do Agrupamento Vertical de Escolas Ordem de Sant'Iago, reunido no dia 14 de Maio de 2009, elegeu para Director do Agrupamento o professor [nome], nos termos do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
 
-O resultado da eleição foi homologado nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, por despacho do Senhor Director Regional Adjunto, Joaquim Barbosa, datado de 26 de Maio de 2009.
+O resultado da eleição foi homologado nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, por despacho do Senhor Director Regional Adjunto, [nome], datado de 26 de Maio de 2009.
 
-O Director eleito, Pedro Miguel Pereira Florêncio, vai tomar posse perante o Conselho Geral Transitório, no dia 29 de Junho de 2009, nos termos do n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
+O Director eleito, [nome], vai tomar posse perante o Conselho Geral Transitório, no dia 29 de Junho de 2009, nos termos do n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril.
 
 3 de Junho de 2009. - O Presidente do Conselho Geral Transitório, Cândido Sabino Domingos.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13060-1927-461180
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13060-1927-461180
+  content_url: https://files.diariodarepublica.pt/1s/1927/01/01900/01100111.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:05:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a3e9cf54a8ab3682bf74933afe8a53ff04a0fdfdf582a3c0385064574ceef3a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:05:41Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13060
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/01900/01100111.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/01900/01100111.pdf)
+
+Tornando-se necessário proceder a alguns estudos e trabalhos preparatórios da Exposição Portuguesa em Sevilha, que demandam despesas, e sendo conveniente que se não protele a sua realização para que em devido tempo o nosso País possa comparecer devidamente ao referido certame : .
+
+Hei por bem, sob próposta do Ministro do Coméreio e Comunicações, tendo ouvido o Conselho de Ministros - é usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto-lei n.º 12:740, de 26 de Novembro de 1926, decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças,.a favor do do Comércio e Comunicações, um crédito especial de 200.000$, a fim de custear as despesas preliminares a realizar com a representação de Portugal na Exposição Internacional de Sevilha.
+
+-§ único. A importância de que se trata será inscrita no orçamento do segundo dos referidos Ministérios em vigor para o actual ano económico, pela forma seguinte: '
+
+CAPÍTULO 29.º
+
+Exposição Internacional de Sevilha
+
+Artigo 169.º
+
+Exposição Internacional de Sevilha :
+
+Para pagamento das despesas preliminares a realizar com êste cortame, incluindo pessoal e material 200.000$00 Artigo 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrca de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 21 do Janeiro de 1927. — AntóxIO ÓSCAR pe Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdes de Passos e Sousa — Jaime Afreixo— Antônio Maria de Bettencourt Rodrigues — úlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+ESSO IO PDTI OT CCO SSSTDS

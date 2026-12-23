@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -319,7 +321,7 @@ b) As cessações ou não renovações do contrato de trabalho por iniciativa do
 
 c) Sócios que deixem de constar da declaração de remunerações entregue na Segurança Social.
 
-4 - Para efeitos do controlo do cumprimento das obrigações referidas nos números anteriores, os beneficiários devem enviar ao responsável pela direção do procedimento, através do endereço capoiocovid-19@cm-santana.com, até ao final do terceiro mês seguinte à decisão referida no n.º 1 do artigo 9.º do presente regulamento, a seguinte informação, consoante o seu caso:
+4 - Para efeitos do controlo do cumprimento das obrigações referidas nos números anteriores, os beneficiários devem enviar ao responsável pela direção do procedimento, através do endereço [número], até ao final do terceiro mês seguinte à decisão referida no n.º 1 do artigo 9.º do presente regulamento, a seguinte informação, consoante o seu caso:
 
 a) Caso o beneficiário seja uma empresa, certidão permanente da empresa - apenas nos casos em que a certidão entregue aquando da apresentação da candidatura tiver caducado;
 

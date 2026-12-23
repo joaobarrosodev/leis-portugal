@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1587565:por
 title: Declaração de Rectificação n.º 2378/2009
 short_title: null
-summary: Rectificação das equiparações a bolseiro dos Doutores Fani Neto e Filipe Monteiro
+summary: Rectificação das equiparações a bolseiro dos Doutores [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2378/2009
 
-Por ter saído com inexactidão o despacho (extracto) n.º 20 595/2009, relativo à equiparação a bolseiro de vários docentes, publicado no Diário da República, 2.ª série, n.º 177, de 11 de Setembro de 2009, a p. 37 392, rectifica-se que onde se lê «concedida equiparação a bolseiro fora do País ao Doutor Filipe Almeida Monteiro» deve ler-se «concedida equiparação a bolseiro no País ao Doutor Filipe Almeida Monteiro» e onde se lê «Doutora Fani Lourença Moreira Neto, professora auxiliar convidada» deve ler-se «Doutora Fani Lourença Moreira Neto, professora auxiliar».
+Por ter saído com inexactidão o despacho (extracto) n.º 20 595/2009, relativo à equiparação a bolseiro de vários docentes, publicado no Diário da República, 2.ª série, n.º 177, de 11 de Setembro de 2009, a p. 37 392, rectifica-se que onde se lê «concedida equiparação a bolseiro fora do País ao Doutor [nome]» deve ler-se «concedida equiparação a bolseiro no País ao Doutor [nome]» e onde se lê «Doutora [nome], professora auxiliar convidada» deve ler-se «Doutora [nome], professora auxiliar».
 
 15 de Setembro de 2009. - O Secretário, Manuel Sobral Torres.
 

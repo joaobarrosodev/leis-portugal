@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 34/2001 (2.ª série)
 
-Declaração n.º 34/2001 (2.ª série). - Por ter saído com inexactidão o aviso n.º 16 811/2000, publicado no Diário da República, 2.ª série, n.º 277, de 30 de Novembro de 2000, a pp. 19 366 e 19 368, relativo à abertura de concurso para um lugar de assistente administrativo do quadro de pessoal do Centro de Histocompatibilidade do Sul, rectifica-se que onde se lê "Vogais suplentes - [...] António Manuel Pereira Carvalho, chefe de secção do Centro de Histocompatibilidade do Sul." deve ler-se "Vogais suplentes - [...] António Manuel Pereira Carvalho, chefe de secção do Centro de Histocompatibilidade do Centro.".
+Declaração n.º 34/2001 (2.ª série). - Por ter saído com inexactidão o aviso n.º 16 811/2000, publicado no Diário da República, 2.ª série, n.º 277, de 30 de Novembro de 2000, a pp. 19 366 e 19 368, relativo à abertura de concurso para um lugar de assistente administrativo do quadro de pessoal do Centro de Histocompatibilidade do Sul, rectifica-se que onde se lê "Vogais suplentes - [...] [nome], chefe de secção do Centro de Histocompatibilidade do Sul." deve ler-se "Vogais suplentes - [...] [nome], chefe de secção do Centro de Histocompatibilidade do Centro.".
 
 15 de Janeiro de 2001. - O Director, Hélder Trindade.

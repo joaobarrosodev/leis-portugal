@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TINF:
 
-ASPOFG TINF 134441-C, Ana Raquel Maia Alves, CFMTFA
+ASPOFG TINF [número], [nome], CFMTFA
 
-ASPOFG TINF 134440-E, Fernando Manuel dos Santos Fonseca, AFA
+ASPOFG TINF [número], [nome], AFA
 
 Contam a antiguidade e os efeitos administrativos desde 08JUL06.
 
-22 de Fevereiro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+22 de Fevereiro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

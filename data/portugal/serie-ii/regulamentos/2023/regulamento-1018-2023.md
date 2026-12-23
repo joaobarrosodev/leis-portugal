@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:221579024:por
 title: Regulamento n.º 1018/2023
 short_title: null
-summary: Aprova o Regulamento dos Cemitérios da Freguesia (Cemitério de Oliveira e de Boassas)
+summary: Aprova o Regulamento dos Cemitérios da Freguesia (Cemitério de [nome])
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,13 +118,13 @@ validation:
 
 # Regulamento n.º 1018/2023
 
-Telmo Manuel de Almeida Osório, Presidente da Junta de Freguesia de Oliveira do Douro, torna público, nos termos e para os efeitos das disposições conjugadas do artigo 139.º do Código do Procedimento Administrativo, aprovado e publicado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro e do artigo 56.º do Regime Jurídico das Autarquias Locais, aprovado e publicado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia de Freguesia de Oliveira do Douro, em sessão ordinária de 24 de junho de 2023, sob proposta aprovada pela Junta de Freguesia na sua reunião ordinária de 25 de fevereiro de 2023, deliberou aprovar o Regulamento dos Cemitérios da Freguesia (Cemitério de Oliveira e de Boassas), o qual foi objeto de consulta pública por um período de 30 dias, com a respetiva publicação do [Edital n.º 583/2023](https://diariodarepublica.pt/dr/detalhe/edital/583-2023-211800049), no Diário da República, 2.ª série n.º 74, de 14 de abril de 2023, o qual entrará em vigor no dia seguinte à sua publicação no Diário da República.
+Telmo Manuel de Almeida Osório, Presidente da Junta de Freguesia de Oliveira do Douro, torna público, nos termos e para os efeitos das disposições conjugadas do artigo 139.º do Código do Procedimento Administrativo, aprovado e publicado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro e do artigo 56.º do Regime Jurídico das Autarquias Locais, aprovado e publicado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia de Freguesia de Oliveira do Douro, em sessão ordinária de 24 de junho de 2023, sob proposta aprovada pela Junta de Freguesia na sua reunião ordinária de 25 de fevereiro de 2023, deliberou aprovar o Regulamento dos Cemitérios da Freguesia (Cemitério de [nome]), o qual foi objeto de consulta pública por um período de 30 dias, com a respetiva publicação do [Edital n.º 583/2023](https://diariodarepublica.pt/dr/detalhe/edital/583-2023-211800049), no Diário da República, 2.ª série n.º 74, de 14 de abril de 2023, o qual entrará em vigor no dia seguinte à sua publicação no Diário da República.
 
 E para constar e demais efeitos, se publica o presente aviso e se afixam editais de igual teor nos lugares públicos do costume.
 
 16 de agosto de 2023. - O Presidente da Junta de Freguesia, Telmo Manuel de Almeida Osório.
 
-Regulamento dos Cemitérios da Freguesia (Cemitério de Oliveira e de Boassas)
+Regulamento dos Cemitérios da Freguesia (Cemitério de [nome])
 
 Preâmbulo
 

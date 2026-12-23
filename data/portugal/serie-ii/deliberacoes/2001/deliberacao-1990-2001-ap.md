@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,44 +88,44 @@ Deliberação n.º 1990/2001 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria
 
-Alexandrina Miquelina Moreno ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Maria Luísa Leitão Cunha Rego ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-Alice Oliveira Tabanês Coelho ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Clarisse Monteiro Gomes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Fausta Assunção Castro ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Filomena Maria Ribeiro Lima Coimbra ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Margarida Lúcia Guerreiro Gonçalves Lopes ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Clara Nunes Ginja Barreiro ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Glória Pinheiro Gonçalves Trindade Enfermeira graduada.
+[nome] graduada.
 
-Maria José Cosme Domingues Cotta ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Luísa Salvador Evaristo Santa ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Luísa Sequeira Sá Meneses Umbelina ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Maria Manuela Lopes Garcia ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Natália de Jesus Sousa Ferreira ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Olga Maria Rodrigues Costa Cardoso ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Rosinda Martins Oliveira ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Silvina Damásia Correa Pinheiro Silva ... Enfermeira graduada.
+[nome] ... Enfermeira graduada.
 
-Geórgia Irene Sequeira ... Enfermeira.
+[nome] ... Enfermeira.
 
-Maria Emília Santos Sanhá ... Enfermeira.
+[nome] ... Enfermeira.
 
-Maria Joana Paulo Quimpolo ... Enfermeira.
+[nome] ... Enfermeira.
 
 24 de Outubro de 2001. - O Administrador-Delegado, Leonel Rodrigues.

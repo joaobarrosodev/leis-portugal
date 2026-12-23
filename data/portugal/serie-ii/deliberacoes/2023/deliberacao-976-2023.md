@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:222367410:por
 title: Deliberação n.º 976/2023
 short_title: null
-summary: Delegação de competências na vogal do conselho de administração Sandra Bela de Oliveira Martins, no âmbito da Plataforma
-  eContas (Tribunal de Contas)
+summary: Delegação de competências na vogal do conselho de administração [nome], no âmbito da Plataforma eContas (Tribunal
+  de Contas)
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 940/2023](https://diariodarepublica.pt/dr/detalhe/despacho/940-2023-206250058), publicado no Diário da República, 2.ª série, n.º 14, de 19 de janeiro de 2023, a p. 39, retifica-se que onde se lê:
 
-«Este militarizado, uma vez promovido, deverá ser colocado na lista de antiguidade na categoria de maquinista chefe do TM do grupo 4 - TM do QPMM, à esquerda do 34000587 maquinista chefe do TM Basílio Pires Gonçalves.»
+«Este militarizado, uma vez promovido, deverá ser colocado na lista de antiguidade na categoria de maquinista chefe do TM do grupo 4 - TM do QPMM, à esquerda do [número] maquinista chefe do TM [nome].»
 
 deve ler-se:
 
-«Este militarizado, uma vez promovido, deverá ser colocado na lista de antiguidade na categoria de cabo da ponte do TM do grupo 4 - TM do QPMM, à esquerda do 34000286 cabo ponte do TM Leopoldo Manuel Monteiro de Melo e Sousa Baltazar.»
+«Este militarizado, uma vez promovido, deverá ser colocado na lista de antiguidade na categoria de cabo da ponte do TM do grupo 4 - TM do QPMM, à esquerda do [número] cabo ponte do [nome].»
 
 20 de janeiro de 2023. - O Diretor de Pessoal, António José de Jesus Neves Correia, Comodoro.
 

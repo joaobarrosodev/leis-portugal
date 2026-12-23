@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:871917093:por
 title: Deliberação n.º 892/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Margarida Maria Boavista Vieira Marques Teixeira no cargo de diretora da
-  Unidade de Coordenação Territorial, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de diretora da Unidade de Coordenação Territorial, da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição Margarida Maria Boavista Vieira Marques Teixeira, no cargo de Diretora da Unidade de Coordenação Territorial.
+1 - Nomear em regime de substituição [nome], no cargo de Diretora da Unidade de Coordenação Territorial.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,46 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Margarida Maria Boavista Vieira Marques Teixeira;
-
-Data de nascimento: 18 de outubro de 1964;
-
-Naturalidade: Leiria;
-
-Membro da Ordem dos Engenheiros, C. P. n.º 33215;
-
-Coordenadora do Conselho Regional do Centro da Ordem dos Engenheiros do Colégio de Agronómica, 2007-2010, e vogal nos mandatos de 2010-2022.
-
-2 - Habilitações literárias:
-
-Licenciatura em Agronomia, especialidade de Economia Agrária e Sociologia Rural, Instituto Superior de Agronomia - ISA (1982-1987);
-
-Pós-graduação em Economia Agrária e Sociologia Rural (1992 -ISA).
-
-3 - Experiência profissional:
-
-1987 - Integrou a equipa técnica da empresa CINAT para elaboração do Programa Específico para o Desenvolvimento da Agricultura Portuguesa (PEDAP) com o objetivo de formação e reforço da capacidade técnica do setor agrícola intitulado "Programa de apoio à modernização da agricultura - PAMA";
-
-1988 - Integrou a equipa do projeto de investigação "Política fundiária e transformação da agricultura no noroeste de Portugal", da Fundação Luso-Americana, do Departamento de Economia Agrária e Sociologia Rural do Instituto Superior de Agronomia (ISA) e das Universidades de Tucson, Arizona e Stanford, Califórnia (EUA);
-
-1989-1991 - Técnica superior da Divisão de Planeamento, Programação e Controlo de Gabinete de Planeamento Agrário Regional da DRABL;
-
-1991-1997 - Técnica superior da Zona Agrária do Pinhal Litoral da DRABL;
-
-1997-2001 - Técnica superior da Direção de Serviços de Desenvolvimento Rural da DRABL;
-
-2001-2008 - Presidente da Comissão Administrativa da Associação de Regantes e Beneficiários do Vale do Lis, por despacho do Sr. Secretário de Estado do Desenvolvimento Rural n.º 16953/2001, do DR de 15-08-2001;
-
-2002-2005 - Diretora de Serviços de Desenvolvimento Rural da DRABL;
-
-2005-2007 - Técnica superior da Direção de Serviços de Desenvolvimento Rural da DRABL;
-
-De 2007 a 2024 - Chefe de Delegação de Leiria da DRAP Centro.
-
-4 - Formação profissional:
-
-Formação de Equipas Técnicas dos PDAR’s, DRABL, 1989; Formadores em Política Agrícola Comum e Desenvolvimento Rural (IEADR), 1994; Modernização de Técnicas e Equipamentos em Agricultura de Regadio, Instituto Superior de Agronomia (ISA), 1998; Avaliação Ambiental dos Sistemas Agrários (DGADR), 1999; Formação SIADAP, INA, 2004; FORGEP, INA, 2007; Arquitetura e Caracterização de Processos, Desenho e Modelação de Processos, CCG da Universidade do Minho, 2016, Iniciação ao QGIS, Ordem dos Engenheiros Região Centro (2023).
+[…]
 
 317753308

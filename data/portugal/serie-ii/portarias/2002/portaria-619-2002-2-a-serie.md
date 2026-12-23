@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 619/2002 (2.ª série)
 
-Portaria n.º 619/2002 (2.ª série). - Considerando que a mestra Maria Madalena Freire de Avelar Barbosa, chefe de divisão do quadro de pessoal da Comissão para a Igualdade e para os Direitos das Mulheres, funções que vem exercendo continuada e ininterruptamente desde 14 de Fevereiro de 1992, reúne os requisitos necessários para o acesso à categoria de assessor principal;
+Portaria n.º 619/2002 (2.ª série). - Considerando que a mestra [nome], chefe de divisão do quadro de pessoal da Comissão para a Igualdade e para os Direitos das Mulheres, funções que vem exercendo continuada e ininterruptamente desde 14 de Fevereiro de 1992, reúne os requisitos necessários para o acesso à categoria de assessor principal;
 
 Considerando o disposto no n.º 1 do artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, mantido em vigor nos termos da alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

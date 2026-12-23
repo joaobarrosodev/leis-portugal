@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -555,7 +557,7 @@ n) Cooperar com o Município de Arcos de Valdevez para o bom funcionamento dos s
 
 3 - Nos termos da legislação em vigor, a distância prevista no número anterior é aumentada até 200 metros nas áreas predominantemente rurais (freguesias), classificadas pelo Instituto Nacional de Estatística, a seguir identificadas:
 
-Ázere, Cabana Maior, Cabreiro, Couto, Gavieira, Gondoriz, Miranda, Monte Redondo, Padroso, Rio Frio, Sabadim, Senharei, Sistelo, Soajo, Vale, União das freguesias de Álvora e Loureda, União das freguesias de Eiras e Mei, União das freguesias de Grade e Carralcova, União das freguesias de Portela e Extremo, União das freguesias de S. Jorge e Ermelo e União das freguesias de Vilela, S. Cosme e S. Damião e Sá.
+Ázere, Cabana Maior, Cabreiro, Couto, Gavieira, Gondoriz, Miranda, Monte Redondo, Padroso, Rio Frio, Sabadim, Senharei, Sistelo, Soajo, Vale, União das freguesias de Álvora e Loureda, União das freguesias de Eiras e Mei, União das freguesias de Grade e Carralcova, União das freguesias de Portela e Extremo, União das freguesias de S. Jorge e Ermelo e União das freguesias de Vilela, S. Cosme e [nome].
 
 4 - A disponibilidade do serviço de resíduos urbanos é condição para a aplicação da tarifa de disponibilidade.
 

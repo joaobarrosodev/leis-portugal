@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2139861:por
 title: Deliberação n.º 201/2012
 short_title: null
-summary: Nomeação do chefe da equipa multidisciplinar de cooperação transfronteiriça, licenciado João Manuel Sanches Morgado
-  Bule
+summary: Nomeação do chefe da equipa multidisciplinar de cooperação transfronteiriça, licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +116,7 @@ Assim, nos termos do n.º 2 do artigo 22.º da [Lei n.º 4/2004](https://diariod
 
 1 - É constituída a equipa multidisciplinar dedicada à cooperação transfronteiriça, que constitui, de entre a cooperação territorial europeia, uma área operativa bem identificada e que é desenvolvida essencialmente numa lógica de projeto;
 
-2 - É designado como chefe da equipa multidisciplinar de cooperação transfronteiriça, o licenciado João Manuel Sanches Morgado Bule, com efeitos a 1 de agosto de 2011;
+2 - É designado como chefe da equipa multidisciplinar de cooperação transfronteiriça, o licenciado [nome], com efeitos a 1 de agosto de 2011;
 
 3 - O período de duração da referida equipa multidisciplinar é de um ano.
 

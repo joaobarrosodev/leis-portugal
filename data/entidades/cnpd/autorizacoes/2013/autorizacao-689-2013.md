@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50922
 title: Autorização da CNPD n.º 689/2013
 short_title: null
-summary: Ana Catarina Mateus dos Santos Felicíssimo — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Catarina Mateus dos Santos Felicíssimo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON: 689/2015
 I. Do Pedido
-Ana Catarina Mateus dos Santos Felicissimo, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a "Avaliação do conhecimento sobre a saúde oral na gravidez e infância - perspetiva do médico e dos pais".
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a "Avaliação do conhecimento sobre a saúde oral na gravidez e infância - perspetiva do médico e dos pais".
 Serão incluídos no estudo aproximadamente cinquenta grávidas, cinquenta mães/pais, quinze médicos pediatras e dezanove médicos ginecologistas/Obstetras do Hospital
 SAMS - Serviços de Assistência Médico-Social/Sindicato dos Bancários do Sul e Ilhas (SAMS/SBSI) e Centro Clínico dos SAMS - Fialho de Almeida.
 A participação no estudo consiste na resposta a um inquérito a realizar pela investigadora.
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (cfr. al. a) do n.º1 do ar
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, al. a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ana Catarina Mateus dos Santos Felicíssimo
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Avaliação do conhecimento sobre a saúde oral na gravidez e infância - perspetiva do médico e dos pais".
 Categoria de Dados pessoais tratados:
 - dos profissionais de saúde: código do participante, idade, sexo, considerações técnicas sobre a saúde oral;

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 1094/2004
 
-Deliberação n.º 1094/2004. - Nos termos e ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do artigo 13.º, n.º 1, dos Estatutos do Instituto Nacional de Emergência Médica, aprovados pelo [Decreto-Lei n.º 167/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2003-651282), de 29 de Julho, e considerando o previsto nos artigos 3.º, n.º 2, alínea m), e 10.º, alínea m), dos referidos Estatutos, bem como o n.º 31 da [Portaria n.º 1147/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1147-2001-614364), de 28 de Setembro, na redacção da [Portaria n.º 1301-A/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1301-a-2002-241977), da mesma data, o conselho directivo delega no seu vogal licenciado José Pedro Godinho Oliveira Lopes, sem a faculdade de subdelegar, os seguintes poderes:
+Deliberação n.º 1094/2004. - Nos termos e ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do artigo 13.º, n.º 1, dos Estatutos do Instituto Nacional de Emergência Médica, aprovados pelo [Decreto-Lei n.º 167/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2003-651282), de 29 de Julho, e considerando o previsto nos artigos 3.º, n.º 2, alínea m), e 10.º, alínea m), dos referidos Estatutos, bem como o n.º 31 da [Portaria n.º 1147/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1147-2001-614364), de 28 de Setembro, na redacção da [Portaria n.º 1301-A/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1301-a-2002-241977), da mesma data, o conselho directivo delega no seu vogal licenciado [nome], sem a faculdade de subdelegar, os seguintes poderes:
 
 1) Determinar a instrução de processos de contra-ordenação, bem como as diligências necessárias para a sua conclusão e a consequente submissão a decisão final;
 

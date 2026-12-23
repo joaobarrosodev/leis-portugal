@@ -81,6 +81,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/614e9335-f623-406c-987c-c5924e385170
   date: '1977-01-31'
 - type: cited_by
+  target: pt:dre:106677487:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:1095504:por
   label: null
   source: null

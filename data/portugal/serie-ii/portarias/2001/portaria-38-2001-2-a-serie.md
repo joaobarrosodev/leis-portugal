@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 38/2001 (2.ª série)
 
-Portaria n.º 38/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente, nos termos da alínea c) do n.º 1 do artigo 171.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, o CAP SS/MED NIM 03943887, Carlos Alberto André Palos.
+Portaria n.º 38/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente, nos termos da alínea c) do n.º 1 do artigo 171.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, o CAP SS/[nome] [número], [nome].
 
 Deve ser considerado nesta situação desde 1 de Dezembro de 2000.
 

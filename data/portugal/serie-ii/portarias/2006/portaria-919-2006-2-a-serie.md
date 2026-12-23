@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Portaria n.º 919/2006 (2.ª série)
 
-Portaria n.º 919/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigfo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diutunidade, ao posto de segundo-tenente os subtenentes da classe de técnicos superiores navais em regime de contrato 9101301, STEN TSN RC Luís Quaresma dos Santos, 9100901, STEN TSN RC Inês Isabel Vicente Caetano, 9102001, STEN TSN RC Cláudia Alexandre Vitorino Caeiro, 9101601, STEN TSN RC Carla Cristina Martins Pica, 9101201, STEN TSN RC José Miguel Pereira Moreira, 9101101, STEN TSN RC Sérgio Filipe Santos Nota Moreira, 9101801, STEN TSN RC Amália Luísa Oeiras de Oliveira, 9101901, STEN TSN RC José Manuel Correia Laia Gomes de Carvalho, 9102101, STEN TSN RC Pedro Alexandre Correia Ramos da Costa, 9101701, STEN TSN RC Vasco Miguel da Silva Gama Frade de Almeida e 9101501, STEN TSN RC Cecília Margarida Alcobia Granja Pereira Rodrigues, que satisfazem as condições gerais e especiais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 14 de Dezembro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
+Portaria n.º 919/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigfo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diutunidade, ao posto de segundo-tenente os subtenentes da classe de técnicos superiores navais em regime de contrato [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome] e [número], [nome], que satisfazem as condições gerais e especiais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 14 de Dezembro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9100501, segundo-tenente da classe de técnicos superiores navais em regime de contrato Dulce Maria Salema Rodrigues.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de técnicos superiores navais em regime de contrato [nome].
 
 Esta portaria anula e substitui a portaria n.º 409/2006, publicada no Diário da República, 2.ª série, n.º 40, de 24 de Fevereiro de 2006.
 

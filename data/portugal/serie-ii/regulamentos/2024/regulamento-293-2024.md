@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ A implementação deste incentivo pela Junta de Freguesia de Azambujeira e Malaq
 
 a) Apoiar o prosseguimento de estudos a estudantes economicamente carenciados e com aproveitamento escolar que, por falta de condições económicas se veem impossibilitados de o fazer;
 
-b) Colaborar na formação de quadros técnicos superiores, residentes nas Freguesias da Azambujeira e Malaqueijo, contribuindo para um maior e mais equilibrado desenvolvimento socioeconómico e cultural.
+b) Colaborar na formação de quadros técnicos superiores, residentes nas [morada] da Azambujeira e Malaqueijo, contribuindo para um maior e mais equilibrado desenvolvimento socioeconómico e cultural.
 
 ###### Artigo 3.º — Bolsa de Estudo e Forma de Pagamento
 

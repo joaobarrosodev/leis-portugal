@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ V - Os candidatos pertencentes à Universidade de Aveiro ficam dispensados da ap
 
 VI - A Reitoria comunicará aos candidatos o despacho de admissão ou não admissão ao concurso, o qual se baseará no preenchimento por parte daqueles das condições para tal estabelecidas.
 
-VII - O concurso destina-se, de acordo com o estabelecido no artigo 38.º do ECDU, a averiguar o mérito da obra científica dos candidatos, a sua capacidade de investigação e o valor da actividade pedagógica já desenvolvida, na observância do consagrado nos artigos 48.º e 49.º, n.º 2, sendo dada preferência aos candidatos com especialização nas áreas de Espectroscopia, Propriedades Magnéticas e Eléctricas de Sólidos, Óptica e Optoelectrónica e Meteorologia e Oceanografia Física.
+VII - O concurso destina-se, de acordo com o estabelecido no artigo 38.º do ECDU, a averiguar o mérito da obra científica dos candidatos, a sua capacidade de investigação e o valor da actividade pedagógica já desenvolvida, na observância do consagrado nos artigos 48.º e 49.º, n.º 2, sendo dada preferência aos candidatos com especialização nas áreas de Espectroscopia, Propriedades [nome], Óptica e Optoelectrónica e Meteorologia e Oceanografia Física.
 
 VIII - A este concurso é ainda aplicável o disposto nos artigos 46.º a 48.º, n.º 2, 49.º e 50.º a 52.º do ECDU, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho.
 

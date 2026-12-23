@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,37 +132,37 @@ As alterações ora efectuadas prendem-se com os seguintes motivos:
 
 Alpiarça, 8 de Junho de 2001. - A Vereadora do Pelouro, Maria Gabriela Pinhão Coutinho.
 
-(nota 1) Irene Pereira do Céu, de vassoureiro, para cantoneiro de limpeza;
+(nota 1) [nome], de vassoureiro, para cantoneiro de limpeza;
 
-Maria Carvalho Pires, de vassoureiro, para cantoneiro de limpeza;
+[nome], de vassoureiro, para cantoneiro de limpeza;
 
-Maria Carolina Fragata Francisco, de vassoureiro, para cantoneiro de limpeza;
+[nome], de vassoureiro, para cantoneiro de limpeza;
 
-Maria Celestina Duarte Favas Ramos, de vassoureiro, para cantoneiro de fimpeza;
+[nome], de vassoureiro, para cantoneiro de fimpeza;
 
-Maria Gabriela Sanfona Castelo Fialho, de vassoureiro, para cantoneiro de limpeza;
+[nome], de vassoureiro, para cantoneiro de limpeza;
 
-Maria Celeste Simões Rodrigues, de auxiliar de serviços gerais, para cantoneiro de limpeza;
+[nome], de auxiliar de serviços gerais, para cantoneiro de limpeza;
 
-Maria Fátima Ferreira Agostinho, de auxiliar de serviços gerais, para cantoneiro de limpeza;
+[nome], de auxiliar de serviços gerais, para cantoneiro de limpeza;
 
-Ernestino Borges Simão, de cabouqueiro, para cantoneiro de limpeza;
+[nome], de cabouqueiro, para cantoneiro de limpeza;
 
-Fernando Lagarto da Costa, de cabouqueiro, para cantoneiro de limpeza;
+[nome], de cabouqueiro, para cantoneiro de limpeza;
 
-Francisco Joaquim Carriço Almeida Gago, de cabouqueiro, para cantoneiro de limpeza;
+[nome], de cabouqueiro, para cantoneiro de limpeza;
 
-Manuel Pereira Mira, de cabouqueiro, para cantoneiro de limpeza;
+[nome], de cabouqueiro, para cantoneiro de limpeza;
 
-João Soares Pereira, de cabouqueiro, para cantoneiro de arruamentos;
+[nome], de cabouqueiro, para cantoneiro de arruamentos;
 
-Fernando José Casaca Agostinho, de cabouqueiro, para calceteiro;
+[nome], de cabouqueiro, para calceteiro;
 
-António Céu Alfaiate, de carpinteiro, para marceneiro;
+[nome], de carpinteiro, para marceneiro;
 
-Julieta Maria Ferreira Branha, de auxiliar de serviços gerais, para cozinheiro;
+[nome], de auxiliar de serviços gerais, para cozinheiro;
 
-Maria Luísa Bravo Farinha C. Malacho, de auxiliar de serviços gerais, para cozinheiro.
+[nome], de auxiliar de serviços gerais, para cozinheiro.
 
 Notas explicativas
 

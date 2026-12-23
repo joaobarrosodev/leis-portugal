@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Nos termos do disposto nos artigos 44.º e 47.º do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n. 4/2015, de 7 de janeiro, e ao abrigo do disposto no ponto 7 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, delego, sem possibilidade de subdelegação, na subdiretora e nos adjuntos as seguintes competências:
 
-Na Subdiretora, Carla Maria Santos Oliveira Castelo Branco:
+Na Subdiretora, [nome]:
 
 a) Substituir o Diretor, nas suas ausências e impedimentos, em todas as competências previstas no [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, alterado pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho;
 
@@ -111,7 +113,7 @@ g) Convocar e presidir às reuniões que entenda necessárias para o bom funcion
 
 h) Efetuar o despacho do expediente.
 
-No Adjunto, Carlos Januário Martins Fernandes:
+No Adjunto, [nome]:
 
 a) Coordenar e superintender o funcionamento da Equipa Multidisciplinar de Apoio à Educação Inclusiva;
 
@@ -127,13 +129,13 @@ f) Convocar e presidir às reuniões que entenda necessárias para o bom funcion
 
 g) Efetuar o despacho do expediente.
 
-No Adjunto, Carlos José Pinho de Araújo:
+No Adjunto, [nome]:
 
 a) Coadjuvar o Diretor na constituição de turmas, nas matrículas e na avaliação dos alunos;
 
-b) Autorizar as mudanças de turma e transferências de escola dos alunos, nos termos da lei e das orientações internas, em articulação com o Diretor e o Adjunto Carlos Januário Martins Fernandes;
+b) Autorizar as mudanças de turma e transferências de escola dos alunos, nos termos da lei e das orientações internas, em articulação com o Diretor e o Adjunto [nome];
 
-c) Gerir as plataformas eletrónicas da Micro Abreu e SIGE, ou outras que as substituam;
+c) Gerir as plataformas eletrónicas da Micro [nome], ou outras que as substituam;
 
 d) Gerir a plataforma eletrónica SIGO;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,11 +141,11 @@ Considerando a estrutura interna da Entidade de Serviços Partilhados da Adminis
 
 Considerando que a Direção de Administração Geral é uma unidade orgânica da eSPap, I. P. dirigida por um diretor administrativo, nos termos do artigo 1.º n.º 2, alínea b) e artigo 3.º n.º 2 da Portaria n.º 275/2012, de 10 de setembro;
 
-Considerando que, por deliberação do Conselho Diretivo da eSPap datada de 11 de setembro de 2012, o licenciado João Miguel Martins Ribeiro foi designado Diretor da Direção de Administração Geral;
+Considerando que, por deliberação do Conselho Diretivo da eSPap datada de 11 de setembro de 2012, o licenciado [nome] foi designado Diretor da Direção de Administração Geral;
 
 O conselho diretivo da eSPap, I. P., ao abrigo do disposto nos artigos 35.º e 37.º do Código do Procedimento Administrativo e do disposto no artigo 5.º n.º 3 do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, no âmbito das competências próprias previstas no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, e pelos Decretos-Leis n.os [200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, e [105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, pelo [Decreto-Lei n.º 40/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2011-278762), de 22 de março, pela [Resolução da Assembleia da República n.º 86/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/86-2011-276851), de 11 de abril, pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, e pela [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de 9 de julho, delibera:
 
-1 - Delegar no Diretor de Administração Geral da eSPap, I. P., o licenciado João Miguel Martins Ribeiro, as seguintes competências:
+1 - Delegar no Diretor de Administração Geral da eSPap, I. P., o licenciado [nome], as seguintes competências:
 
 a) Assinar a correspondência relacionada da eSPap, I. P., com excepção daquela que for dirigida a membros do Governo;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2212,7 +2214,7 @@ Até à aprovação e entrada em vigor do Regulamento Perequativo de Taxas e Enc
 
 a) Instituição bancária: Banco Santander Totta S. A.;
 
-b) IBAN: PT50 0018 000310026730020 32;
+b) IBAN: [número] 32;
 
 c) Órgão à ordem do qual deve ser efetuado o pagamento: Município de Chaves/Câmara Municipal de Chaves.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Assim, ao abrigo do disposto n.º 1 do artigo 12.º e da alínea n) do n.º 3 do
 
 Manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
-1 - É autorizado o Chefe do Estado-Maior-General das Forças Armadas, a aprontar, sustentar e empregar o contingente nacional de apoio à ISAF com o respetivo comandante, perfazendo um efetivo máximo de 235 militares no TO, integrando a Advisor Team (AT) de Divisão (12 militares), as Equipas de Formadores/Instrutores (20 militares), a Unidade de Apoio (93 militares), a Força de Proteção (FP) para o KAIA FP (65 militares), a Célula de Informações Militares (6 militares) e o pessoal destacado no QG e no KAIA (32 militares). As equipas de Formadores/Instrutores incluem uma componente da Guarda Nacional Republicana, com 15 militares;
+1 - É autorizado o Chefe do Estado-Maior-General das Forças Armadas, a aprontar, sustentar e empregar o contingente nacional de apoio à ISAF com o respetivo comandante, perfazendo um efetivo máximo de 235 militares no TO, integrando a Advisor Team (AT) de Divisão (12 militares), as Equipas de Formadores/Instrutores (20 militares), a Unidade de Apoio (93 militares), a Força de Proteção (FP) para o [nome] (65 militares), a Célula de Informações Militares (6 militares) e o pessoal destacado no QG e no KAIA (32 militares). As equipas de Formadores/Instrutores incluem uma componente da Guarda Nacional Republicana, com 15 militares;
 
 2 - É revogada a [Portaria n.º 416/2011](https://diariodarepublica.pt/dr/detalhe/portaria/416-2011-2222411), do Ministro da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 52, de 15 de março de 2011.
 

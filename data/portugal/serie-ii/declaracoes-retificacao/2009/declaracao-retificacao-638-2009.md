@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 638/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 4901/2009 Diário da República, 2.ª série, n.º 28, de 10 de Fevereiro de 2009, rectifica-se que onde se lê «o aditamento ao contrato administrativo de provimento de Sónia Marisa Branco Lopes, técnico-profissional de 2.ª classe - área de Biblioteca e Documentação, na categoria de técnico-profissional de 1.ª classe - área de Biblioteca e Documentação, da carreira técnico-profissional, do grupo de pessoal não docente» deve ler-se «o provimento de Sónia Marisa Branco Lopes, técnico-profissional de 2.ª classe - área de Biblioteca e Documentação, na categoria de técnico-profissional de 1.ª classe - área de Biblioteca e Documentação, da carreira técnico-profissional, do quadro de pessoal não docente da Escola Superior de Saúde».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 4901/2009 Diário da República, 2.ª série, n.º 28, de 10 de Fevereiro de 2009, rectifica-se que onde se lê «o aditamento ao contrato administrativo de provimento de [nome], técnico-profissional de 2.ª classe - área de Biblioteca e Documentação, na categoria de técnico-profissional de 1.ª classe - área de Biblioteca e Documentação, da carreira técnico-profissional, do grupo de pessoal não docente» deve ler-se «o provimento de [nome], técnico-profissional de 2.ª classe - área de Biblioteca e Documentação, na categoria de técnico-profissional de 1.ª classe - área de Biblioteca e Documentação, da carreira técnico-profissional, do quadro de pessoal não docente da Escola Superior de Saúde».
 
 20 de Fevereiro de 2009. - O Presidente em Exercício, João Paulo dos Santos Marques.

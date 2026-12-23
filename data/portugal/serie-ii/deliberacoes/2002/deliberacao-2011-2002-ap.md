@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,37 +88,37 @@ Deliberação n.º 2011/2002 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Vinhais:
 
-Sandra Isabel Romariz Maia - início em 1 de Agosto de 2002.
+[nome] - início em 1 de Agosto de 2002.
 
 Centro de Saúde de Miranda do Douro:
 
-Anabela Gouveia Preto - início em 1 de Agosto de 2002.
+[nome] - início em 1 de Agosto de 2002.
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Fábia Maria Freire Santos - início em 1 de Agosto de 2002.
+[nome] - início em 1 de Agosto de 2002.
 
 Centro de Saúde de Torre de Moncorvo:
 
-Sílvia Maria Piçarra Fernandes - início em 1 de Agosto de 2002.
+[nome] - início em 1 de Agosto de 2002.
 
-Maria Angeles Martinez Perez - início em 19 de Agosto de 2002.
+[nome] - início em 19 de Agosto de 2002.
 
-Laura Lorenzo Vazquez - início em 26 de Agosto de 2002.
+[nome] - início em 26 de Agosto de 2002.
 
 Centro de Saúde de Vila Flor:
 
-Clementina da Assunção Paulo Lopes - início em 12 de Agosto de 2002.
+[nome] - início em 12 de Agosto de 2002.
 
-Vera Lúcia Miranda Teixeira - início em 21 de Agosto de 2002.
+[nome] - início em 21 de Agosto de 2002.
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Camino Isabel Alvarez Perez - início em 20 de Agosto de 2002.
+[nome] - início em 20 de Agosto de 2002.
 
 Centro de Saúde de Alfândega da Fé:
 
-Ana Margarida Correia Macedo - início em 22 de Agosto de 2002.
+[nome] - início em 22 de Agosto de 2002.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

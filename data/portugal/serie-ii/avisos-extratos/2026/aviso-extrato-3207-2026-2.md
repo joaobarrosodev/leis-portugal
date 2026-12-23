@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1049506624:por
 title: Aviso (extrato) n.º 3207/2026/2
 short_title: null
-summary: Consolidação da mobilidade interna na categoria do técnico superior Rui Filipe Garcia Gonçalves.
+summary: Consolidação da mobilidade interna na categoria do técnico superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 3207/2026/2
 
-Para os efeitos previstos na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, por autorização dos elementos do Conselho Diretivo de 17 e 20 de janeiro de 2025, foi determinada a consolidação da mobilidade interna na categoria iniciada em 18 de março de 2023, do trabalhador Rui Filipe Garcia Gonçalves, integrado na carreira a categoria gerais de técnico superior, que obteve o acordo do serviço de origem comunicado em 27 de fevereiro de 2025 pelo Senhor Diretor da Faculdade de Farmácia da Universidade do Porto, nos termos do artigo 99.º do anexo à referida Lei.
+Para os efeitos previstos na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, por autorização dos elementos do Conselho Diretivo de 17 e 20 de janeiro de 2025, foi determinada a consolidação da mobilidade interna na categoria iniciada em 18 de março de 2023, do trabalhador [nome], integrado na carreira a categoria gerais de técnico superior, que obteve o acordo do serviço de origem comunicado em 27 de fevereiro de 2025 pelo Senhor Diretor da Faculdade de Farmácia da Universidade do Porto, nos termos do artigo 99.º do anexo à referida Lei.
 
 O trabalhador encontra-se entre a 1.ª e a 2.ª posição remuneratória, nível remuneratório 20 da Tabela Remuneratória Única da carreira e categoria gerais de técnico superior, sendo integrado no mapa de pessoal do Instituto dos Vinhos do Douro e do Porto, I. P. com efeitos a 18 de março de 2025.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:887971035:por
 title: Despacho (extrato) n.º 10933/2024
 short_title: null
-summary: Designação, delegação e subdelegação de competências no diretor nacional-adjunto Carlos Alberto Lopes Farinha.
+summary: Designação, delegação e subdelegação de competências no diretor nacional-adjunto [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ validation:
 
 # Despacho (extrato) n.º 10933/2024
 
-Por despacho de 04 de setembro de 2024, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. Luís Neves:
+Por despacho de 04 de setembro de 2024, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. [nome]:
 
 1 - Nos termos da alínea b) do artigo 21.º, do n.º 2 do artigo 22.º e do artigo 24.º do [Decreto-Lei n.º 137/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), de 13 de setembro, na sua redação atual (LOPJ), e ao abrigo do disposto nos artigos 42.º e 44.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro:
 
 1.1 - Nas faltas ou impedimentos do Diretor Nacional é designado em substituição, de entre os que se encontrem em exercício de funções no período respetivo, o Diretor Nacional-Adjunto com maior antiguidade.
 
-1.2 - É designado o Diretor Nacional-Adjunto, Carlos Alberto Lopes Farinha, para dirigir superiormente as seguintes unidades orgânicas da Polícia Judiciária (PJ):
+1.2 - É designado o Diretor Nacional-Adjunto, [nome], para dirigir superiormente as seguintes unidades orgânicas da Polícia Judiciária (PJ):
 
 a) O Departamento de Investigação Criminal da Madeira;
 
@@ -130,7 +132,7 @@ e) A Unidade de Perícia Financeira e Contabilística;
 
 f) A Unidade de Perícia Tecnológica e Informática.
 
-1.3 - São delegadas no Diretor Nacional-Adjunto, Carlos Alberto Lopes Farinha, as seguintes competências:
+1.3 - São delegadas no Diretor Nacional-Adjunto, [nome], as seguintes competências:
 
 No âmbito da atividade global da PJ:
 

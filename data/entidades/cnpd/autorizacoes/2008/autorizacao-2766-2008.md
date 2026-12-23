@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10827
 title: Autorização da CNPD n.º 2766/2008
 short_title: null
-summary: ISABEL CRISTINA QUEIROS FERNANDES DA COSTA (FARMÁCIA DOS ARCOS) — Videovigilância, farmácia
+summary: '[nome] (FARMÁCIA DOS ARCOS) — Videovigilância, farmácia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL CRISTINA QUEIROS FERNANDES DA COSTA (FARMÁCIA DOS ARCOS)'
+- 'Entidade: [nome] (FARMÁCIA DOS ARCOS)'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 2109/07
 AUTORIZAÇÃO N.° 2766 /2008
-I - O Pedido 1. Isabel Cristina Queirós Fernandes da Costa (Farmácia dos Arcos) veio notificar o tratamento de videovigilância a realizar na sua farmácia.
+[nome] veio notificar o tratamento de videovigilância a realizar na sua farmácia.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 8 câmaras em zonas de atendimento, entrada, escritório, área de verificação de encomendas e entrada do armazém.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -118,7 +118,7 @@ Face ao exposto, a CNPD entendeu, no projecto de autorização que foi remetido 
 No entanto, a entidade requerente veio sustentar que quem acede ao local é apenas a entidade empregadora e que ali se encontra material eléctrico e há, ainda, acesso ao exterior através de uma janela, pelo que, a CNPD admite a colocação da referida câmara.
 III - Conclusões:
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Isabel Cristina Queirós Fernandes da Costa (Farmácia dos Arcos).
+1. Responsável pelo tratamento - [nome] (Farmácia dos Arcos).
 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

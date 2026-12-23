@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3166-1917-268852
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3166-1917-268852
+  content_url: https://files.diariodarepublica.pt/1s/1917/05/08500/03790379.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 057814e44793385659510890689096d4fbfd1ec9d2cfde0d9bf95b7c3a6634e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:53Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3166
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/08500/03790379.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/08500/03790379.pdf)
+
+Atendendo a que quando da publicação da decreto n.º 2:423, de 2 de Junho de 1916, existia no quadro dos empregados civis da Direcção Geral de Marinha, reorganizado pelo decreto n.º 1:060, de 18 de Novembro de 1914, uma vacatura que não foi preenchida em contormidade do artigo 5.º do decreto de 28 de Março de 1911: hei por bem, sob proposta do Ministro da Marinha, decretar que o quadro dos oficiais do secretariado naval seja aumentado de um guarda-marinha.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Maio de 1917. — BeRsARDINO MACHADO — José António Arantes Pedroso. a

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,100 +98,16 @@ E nos termos do artigo 3.º da Portaria n.º 407/2023 de 5 de dezembro, o Consel
 
 1 - O Conselho Diretivo, em reunião de 3 de janeiro de 2024, deliberou, sob proposta do Presidente, e atendendo ao elevado prestígio e à experiência e elevadas competências demonstradas nos respetivos percursos profissionais, conforme evidenciado nas notas curriculares em anexo, cooptar como Vice-Presidentes da CCDR - Norte, IP, até ao limite do mandato em curso do Presidente:
 
-Jorge Miguel Meleiro Sobrado, com início de funções a 01.02.2024.
+[nome], com início de funções a 01.02.2024.
 
-Ana Margarida Lemos Gomes, com início de funções a 04.03.2024.
+[nome], com início de funções a 04.03.2024.
 
-2 - Ao abrigo do disposto no n.º 7 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, foi na mesma reunião por mim designado o Vice-Presidente Beraldino José Vilarinho Pinto para substituir o Presidente nas competências próprias e delegadas nas suas faltas e impedimentos.
+2 - Ao abrigo do disposto no n.º 7 do artigo 13.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, foi na mesma reunião por mim designado o Vice-Presidente [nome] para substituir o Presidente nas competências próprias e delegadas nas suas faltas e impedimentos.
 
 24 de janeiro de 2024. - O Presidente do Conselho Diretivo da CCDR Norte, I. P., António Augusto Magalhães da Cunha.
 
 Notas curriculares
 
-Jorge Miguel Meleiro Sobrado
-
-Nascido a 15 de maio de 1976, no Porto.
-
-Habilitações académicas: 1998: licenciado em Ciências da Comunicação, pela Universidade da Beira Interior.
-
-Experiência profissional:
-
-Entre dezembro de 2022 e dezembro de 2023, exerceu as funções de Diretor do Museu e das Bibliotecas Municipais do Porto (ÁGORA - Cultura e Desporto do Porto, E. M.), assumindo a partir de dezembro de 2023 e até à data as responsabilidades de Diretor Municipal de Cultura e Património, em regime de substituição, na Câmara Municipal do Porto (coma direção do Museu e das Bibliotecas do Porto, entre outras funções delegadas e subdelegadas de administração e direção do Presidente da Câmara Municipal).
-
-Entre março de 2021 e novembro de 2022, exerceu as funções de Secretário Técnico de Estratégia, Comunicação e Relações Institucionais do NORTE 2020, e assessor do Presidente da CCDR - Norte (comissão de Coordenação e Desenvolvimento Regional do Norte).
-
-Entre outubro de 2017 e fevereiro de 2021 exerceu as funções de Vereador da Cultura, Património, Ciência, Turismo e Marketing Territorial da Câmara Municipal de Viseu, tendo desempenhado nesse contexto os cargos de diretor da associação «Viseu Marca»; presidente da assembleia geral da Sociedade de Reabilitação Urbana Viseu Novo, diretor da Associação de Municípios da Rota da Nacional 2 e presidente da direção da Associação Orquestra Filarmonia das Beiras;
-
-Entre 2016 e 2019, foi gestor da Feira de São Mateus (Viseu);
-
-Entre 2013 e 2017 esteve designado adjunto do Presidente da Câmara Municipal de Viseu;
-
-Entre 2012 e 2013 foi assessor do Gabinete do Secretário de Estado Adjunto, da Economia e Desenvolvimento Regional e do Secretário de Estado do Desenvolvimento Regional do XIX Governo Constitucional, e assessor do Gabinete da Presidente da Assembleia da República.
-
-Entre 2008 e 2011 foi diretor do Gabinete de Marketing e Comunicação da CCDR Norte;
-
-Entre 2007 e 2008 integrou o «Grupo de Trabalho para o Programa Operacional do Norte 2007/2013»;
-
-Entre 2006 e 2007 foi coordenador da ação de marketing territorial «Aldeias Vinhateiras do Douro - Comunicação e Promoção para a Sustentabilidade» do projeto «Aldeias Vinhateiras do Douro», aprovado no programa operacional ON - Operação Norte;
-
-Entre 2007 e 2013 foi membro da rede comunitária de comunicação e informação dos fundos estruturais «INFORM» da Comissão Europeia (DG REGIO);
-
-Entre 2005 e 2006 foi membro do «Grupo de Trabalho NORTE 2015»;
-
-Entre 2002 e 2006 foi Perito Externo da Comissão Europeia (DG REGIO) para a informação e comunicação dos fundos estruturais;
-
-Entre 2000 e 2008 foi coordenador técnico do Gabinete de Comunicação da CCDR Norte;
-
-Entre 1999 e 2000 foi prestador de serviços da CCDR-Norte e da Assembleia das Regiões Europeias Vitícolas (AREV);
-
-Desde 1999 é quadro superior da CCDR Norte.
-
-Colaborações científicas:
-
-Desde 2009, é professor auxiliar convidado da Faculdade de Engenharia da Universidade do Porto (FEUP);
-
-Desde 2022, é professor convidado na Universidade Lusófona do Porto.
-
-Desde 2022, é coordenador de pós-graduações na Coimbra Business School (ISCAC) e na European Business School (ISAG).
-
-É formador de Políticas Públicas, Marketing Territorial e Protocolo de Estado.
-
-Colaborou com a Coimbra Business School (ISCAC) e a European Business School (ISAG).
-
-Ana Margarida Lemos Gomes
-
-Nacionalidade: Portuguesa
-
-Data de nascimento: 22-06-1990
-
-Habilitações académicas:
-
-2014 - Mestrado em Economia, pela Nova School of Business and Economics, da Universidade Nova de Lisboa;
-
-2012 - Licenciatura em Economia, pela Faculdade de Economia e Gestão, da Universidade Católica Portuguesa.
-
-Formação complementar mais relevante:
-
-«Health Economics and Policy», pela London School of Economics and Political Science;
-
-Participação no Programa «International Visitor Leadership Program», do Departamento de Estado dos EUA;
-
-«Macroeconomic Management and Financial Sector Issues», pelo Institute for Capacity Development, do Fundo Monetário Internacional.
-
-Experiência profissional mais relevante:
-
-Desde 2023 - Vogal da Comissão Diretiva do Programa Inovação e Transição Digital (COMPETE 2030);
-
-2021-2023 - Vogal da Comissão Diretiva do Programa Operacional Competitividade e Internacionalização (COMPETE 2020);
-
-2018-2021 - Adjunta e Chefe do Gabinete em substituição, do Gabinete do Secretário de Estado da Economia e do Gabinete do Secretário de Estado Adjunto e da Economia, dos XXI e XXII Governos Constitucionais;
-
-2015-2018 - Adjunta do Gabinete do Secretário de Estado Adjunto e do Comércio, do XXI Governo Constitucional;
-
-2014-2018 - Assistente Convidada na Nova School of Business and Economics;
-
-2015 - Economista na Agência de Gestão da Tesouraria e da Dívida Pública (IGCP, E. P. E.);
-
-2014-2015 - Economista no Fundo Monetário Internacional.
+[…]
 
 317300825

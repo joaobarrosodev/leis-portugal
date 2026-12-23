@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ i) Despesas inerentes a Deslocações em Serviço, salvo quando o FM for constit
 
 j) Aquisições de serviços a pessoas singulares;
 
-k) Aquisições com IVA Autoliquidado, contudo, no âmbito de um pedido de compra, se de todo não for possível recorrer a fornecedores nacionais, pode ser solicitada a emissão de MBNet para utilização em compras online ao estrangeiro, sendo da responsabilidade do requerente a obtenção em tempo útil de documento fiscalmente válido para regularização da despesa;
+k) Aquisições com [nome], contudo, no âmbito de um pedido de compra, se de todo não for possível recorrer a fornecedores nacionais, pode ser solicitada a emissão de MBNet para utilização em compras online ao estrangeiro, sendo da responsabilidade do requerente a obtenção em tempo útil de documento fiscalmente válido para regularização da despesa;
 
 l) Despesas cujo montante seja superior ao montante disponível do respetivo FM.
 

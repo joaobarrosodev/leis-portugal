@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:400415:por
 title: Decreto n.º 33044
 short_title: null
-summary: Aprova e declara de utilidade pública a concessão outorgada pela Câmara Municipal de Guimarãis à sociedade Bernardino
-  Jordão, Filhos & C.ª, Limitada, com sede em Guimarãis, para distribuïção de energia eléctrica para iluminação pública e
-  particular, fôrça motriz e outros usos na área do concelho de Guimarãis, com exclusão de diversas freguesias
+summary: Aprova e declara de utilidade pública a concessão outorgada pela Câmara Municipal de Guimarãis à sociedade [nome],
+  Filhos & C.ª, Limitada, com sede em Guimarãis, para distribuïção de energia eléctrica para iluminação pública e particular,
+  fôrça motriz e outros usos na área do concelho de Guimarãis, com exclusão de diversas freguesias
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

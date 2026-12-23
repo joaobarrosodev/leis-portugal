@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:225094159:por
 title: Portaria n.º 739/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 2.ª Classe, ao Capitão-Tenente Cláudio Filipe Bonjour Mendes
+summary: Louva e concede a Medalha da Defesa Nacional, 2.ª Classe, ao Capitão-Tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 739/2023
 
-Louvo, por proposta do secretário-geral do Ministério da Defesa Nacional, o 23295, Capitão-Tenente de Administração Naval Cláudio Filipe Bonjour Mendes, pela extraordinária dedicação, excecionais qualidades e virtudes militares, elevada competência profissional e eficiência demonstrada ao longo dos quatro anos em que desempenhou as funções de especialista do Sistema Integrado de Gestão do Ministério da Defesa Nacional (SIGDN), na Área Técnica de Informação Financeira (ATIF) da Direção de Serviços dos Sistemas de Informação da Secretaria-Geral do Ministério da Defesa Nacional (SGMDN).
+Louvo, por proposta do secretário-geral do Ministério da Defesa Nacional, o [número], Capitão-Tenente de Administração Naval [nome], pela extraordinária dedicação, excecionais qualidades e virtudes militares, elevada competência profissional e eficiência demonstrada ao longo dos quatro anos em que desempenhou as funções de especialista do Sistema Integrado de Gestão do Ministério da Defesa Nacional (SIGDN), na Área Técnica de Informação Financeira (ATIF) da Direção de Serviços dos Sistemas de Informação da Secretaria-Geral do Ministério da Defesa Nacional (SGMDN).
 
-Militar muito frontal, detentor de uma sólida formação militar, o CTEN Bonjour Mendes soube aliar de forma muito proficiente a sua grande capacidade de trabalho e espírito de equipa, à sua elevada motivação, sentido da responsabilidade e do cumprimento do dever e dedicação, permitindo-lhe, ao longo destes quatro anos, dar resposta às muitas e diversificadas solicitações com particular eficácia, eficiência e pragmatismo. O Comandante Bonjour Mendes afirmou-se igualmente pela sua conduta moral, espírito de cooperação, sentido de disciplina e foco no cumprimento das funções que lhe foram confiadas, bem evidentes na determinação e motivação colocadas na melhoria contínua do SIGDN, com particular enfoque no apoio aos utilizadores na sua adaptação funcional ao novo e complexo desafio contabilístico da Administração Pública, o Sistema de Normalização Contabilística da Administração Pública (SNC-AP), implementado no sistema.
+Militar muito frontal, detentor de uma sólida formação militar, o [nome] soube aliar de forma muito proficiente a sua grande capacidade de trabalho e espírito de equipa, à sua elevada motivação, sentido da responsabilidade e do cumprimento do dever e dedicação, permitindo-lhe, ao longo destes quatro anos, dar resposta às muitas e diversificadas solicitações com particular eficácia, eficiência e pragmatismo. O Comandante [nome] afirmou-se igualmente pela sua conduta moral, espírito de cooperação, sentido de disciplina e foco no cumprimento das funções que lhe foram confiadas, bem evidentes na determinação e motivação colocadas na melhoria contínua do SIGDN, com particular enfoque no apoio aos utilizadores na sua adaptação funcional ao novo e complexo desafio contabilístico da Administração Pública, o Sistema de Normalização Contabilística da Administração Pública (SNC-AP), implementado no sistema.
 
 Este seu desempenho foi contínuo e sustentadamente demonstrado ao longo do período temporal em que serviu na SGMDN, o que contribuiu de forma decisiva para encontrar as melhores soluções para os problemas técnicos e funcionais que se colocam constantemente a uma área que presta serviços partilhados e transversais a todas as entidades da defesa nacional utilizadoras do SIGDN.
 
-Oficial superior disciplinado, competente, empenhado e depositário de firmes qualidades humanas, militares, sociais e profissionais, contribuiu não só para um harmonioso e entusiástico ambiente de trabalho no seio da equipa, como também para a prossecução dos objetivos superiormente fixados para a ATIF do SIGDN, obtendo reconhecimento, estima e consideração de todos os que consigo se relacionaram.
+Oficial superior disciplinado, competente, empenhado e depositário de firmes qualidades humanas, militares, sociais e profissionais, contribuiu não só para um harmonioso e entusiástico ambiente de trabalho no seio da equipa, como também para a prossecução dos objetivos superiormente fixados para a [nome], obtendo reconhecimento, estima e consideração de todos os que consigo se relacionaram.
 
-Pelas relevantes qualidades e virtudes militares evidenciadas ao longo dos últimos quatro anos, pela afirmação constante de elevados dotes de carácter, espírito de sacrifício, lealdade, extraordinário desempenho, elevada competência e espírito de missão e de bem-servir, os serviços prestados pelo Comandante Bonjour Mendes são merecedores de público louvor, contribuindo de forma extremamente relevante para a eficiência, prestígio e cumprimento da missão da Secretaria-Geral e, consequentemente, do Ministério da Defesa Nacional.
+Pelas relevantes qualidades e virtudes militares evidenciadas ao longo dos últimos quatro anos, pela afirmação constante de elevados dotes de carácter, espírito de sacrifício, lealdade, extraordinário desempenho, elevada competência e espírito de missão e de bem-servir, os serviços prestados pelo Comandante [nome] são merecedores de público louvor, contribuindo de forma extremamente relevante para a eficiência, prestígio e cumprimento da missão da Secretaria-Geral e, consequentemente, do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 2.ª Classe, ao 23295, Capitão-Tenente de Administração Naval Cláudio Filipe Bonjour Mendes.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 2.ª Classe, ao [número], Capitão-Tenente de Administração Naval [nome].
 
 10 de novembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

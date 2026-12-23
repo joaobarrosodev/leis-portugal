@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 894/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 1 de Agosto de 2001, cessaram as funções de responsáveis pela formação em serviço as seguintes enfermeiras especialistas:
 
-Maria da Conceição Rodrigues Tavares da Silva - cessou as funções como formadora, que vinha exercendo desde 1 de Fevereiro de 1999, a partir da data em que completou três anos nessas funções, 28 de Fevereiro de 2002.
+[nome] - cessou as funções como formadora, que vinha exercendo desde 1 de Fevereiro de 1999, a partir da data em que completou três anos nessas funções, 28 de Fevereiro de 2002.
 
-Mónica Viana Macedo - cessou as funções como formadora, que vinha exercendo desde 1 de Janeiro de 1999, a partir da data em que completou três anos nessas funções, 31 de Janeiro de 2002.
+[nome] - cessou as funções como formadora, que vinha exercendo desde 1 de Janeiro de 1999, a partir da data em que completou três anos nessas funções, 31 de Janeiro de 2002.
 
 25 de Março de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

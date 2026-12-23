@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 834/2010
 
-No aviso desta Câmara Municipal n.º 7705/2010, publicado no Diário da República, 2.ª série, n.º 74, de 16 de Abril de 2010, onde se lê «Ref. A - 1 Técnico Superior (Arquitecto) (M/F), para prestar funções na Divisão Obras Municipais e Manutenção» deve ler-se «Ref. A - 1 Técnico Superior (Arquitecto) (M/F), para prestar funções na Divisão de Planeamento», onde se lê «Ref. B - 1 Técnico Superior (Engenheiro Electrotécnico) (M/F), para prestar funções na Divisão de Planeamento» deve ler-se «Ref. B - 1 Técnico Superior (Engenheiro Electrotécnico) (M/F), para prestar funções na Divisão de Obras Municipais e Manutenção», onde se lê «Ref. F - 1 Assistentes Técnicos (M/F) para prestar funções na Divisão de Recursos Humanos» deve ler-se «Ref. F - 1 Assistente Técnico (M/F) para prestar funções na Divisão de Recursos Humanos», onde se lê «Ref. G - 1 Assistentes Técnicos (M/F) para prestar funções na Divisão de Recursos Humanos» deve ler-se «Ref. G - 1 Assistente Técnico (M/F) para prestar funções na Divisão de Recursos Humanos», onde se lê «Habilitações Literárias: Ref. A - Licenciatura em Engenharia Electrotécnica ou similar. Ref. B - Licenciatura em Arquitectura» deve ler-se «Ref. A - Licenciatura em Arquitectura. Ref. B - Licenciatura em Engenharia Electrotécnica ou similar», onde se lê «Ref. E - Vogais efectivos: Sérgio Miguel Almeida Soares» deve ler-se «Ref. E - Vogais efectivos: Sérgio Miguel Santos Soares».
+No aviso desta Câmara Municipal n.º 7705/2010, publicado no Diário da República, 2.ª série, n.º 74, de 16 de Abril de 2010, onde se lê «Ref. A - 1 Técnico Superior (Arquitecto) (M/F), para prestar funções na Divisão Obras Municipais e Manutenção» deve ler-se «Ref. A - 1 Técnico Superior (Arquitecto) (M/F), para prestar funções na Divisão de Planeamento», onde se lê «Ref. B - 1 Técnico Superior (Engenheiro Electrotécnico) (M/F), para prestar funções na Divisão de Planeamento» deve ler-se «Ref. B - 1 Técnico Superior (Engenheiro Electrotécnico) (M/F), para prestar funções na Divisão de Obras Municipais e Manutenção», onde se lê «Ref. F - 1 Assistentes Técnicos (M/F) para prestar funções na Divisão de Recursos Humanos» deve ler-se «Ref. F - 1 Assistente Técnico (M/F) para prestar funções na Divisão de Recursos Humanos», onde se lê «Ref. G - 1 Assistentes Técnicos (M/F) para prestar funções na Divisão de Recursos Humanos» deve ler-se «Ref. G - 1 Assistente Técnico (M/F) para prestar funções na Divisão de Recursos Humanos», onde se lê «Habilitações Literárias: Ref. A - Licenciatura em Engenharia Electrotécnica ou similar. Ref. B - Licenciatura em Arquitectura» deve ler-se «Ref. A - Licenciatura em Arquitectura. Ref. B - Licenciatura em Engenharia Electrotécnica ou similar», onde se lê «Ref. E - Vogais efectivos: [nome]» deve ler-se «Ref. E - Vogais efectivos: [nome]».
 
 16 de Abril de 2010. - O Presidente da Câmara, José António Bastos da Silva.
 

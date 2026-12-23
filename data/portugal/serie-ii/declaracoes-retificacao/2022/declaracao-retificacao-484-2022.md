@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Retifica o [Aviso (extrato) n.º 9449/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/9449-2022-183242246), publicado no Diário da República, 2.ª série, n.º 90, de 10 de maio de 2022
 
-Por ter saído publicado com inexatidão o sumário do [Aviso (extrato) n.º 9449/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/9449-2022-183242246), publicado no Diário da República, 2.ª série n.º 90, de 10 de maio de 2022, retifica-se que onde se lê «procedimento concursal a termo certo - assistentes técnicos (animadores socioeconómicos) - Agrupamentos de Escolas de Montijo e Poeta Joaquim Serra» deve ler-se «procedimento concursal a termo certo - assistentes técnicos (animadores socioeducativos) - Agrupamentos de Escolas de Montijo e Poeta Joaquim Serra».
+Por ter saído publicado com inexatidão o sumário do [Aviso (extrato) n.º 9449/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/9449-2022-183242246), publicado no Diário da República, 2.ª série n.º 90, de 10 de maio de 2022, retifica-se que onde se lê «procedimento concursal a termo certo - assistentes técnicos (animadores socioeconómicos) - Agrupamentos de Escolas de [nome]» deve ler-se «procedimento concursal a termo certo - assistentes técnicos (animadores socioeducativos) - Agrupamentos de Escolas de [nome]».
 
 10 de maio de 2022. - O Presidente da Câmara, Nuno Ribeiro Canta.
 

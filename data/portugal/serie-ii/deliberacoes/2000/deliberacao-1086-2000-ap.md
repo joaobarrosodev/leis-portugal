@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1086/2000 - AP. - Por deliberação de 26 de Abril de 2000 do director de Serviços de Gestão de Recursos Humanos, por subdelegação de competências:
 
-Maria de Fátima Correia Morais, enfermeira graduada do quadro de pessoal deste Centro - autorizada a prorrogação do regime de horário acrescido de 42 horas semanais, a partir de 6 de Maio de 2000, pelo período de um ano.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizada a prorrogação do regime de horário acrescido de 42 horas semanais, a partir de 6 de Maio de 2000, pelo período de um ano.
 
-Maria Josefa Ribeiro Carlos, enfermeira do quadro de pessoal deste Centro - autorizada a prorrogação do regime de horário acrescido de 42 horas semanais, a partir de 11 de Maio de 2000, pelo período de um ano.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizada a prorrogação do regime de horário acrescido de 42 horas semanais, a partir de 11 de Maio de 2000, pelo período de um ano.
 
 1 de Junho de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

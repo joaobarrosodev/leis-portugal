@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1281016:por
 title: Declaração de Rectificação n.º 2888/2009
 short_title: null
-summary: Rectifica o aviso (extracto) n.º 20 243/2009 - Liliana Maria Marques Chadeca
+summary: Rectifica o aviso (extracto) n.º 20 243/2009 - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 2888/2009
 
-Por ter sido publicado com inexactidão o aviso (extracto) n.º 20 243/2009, no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, rectifica-se que onde se lê «Por despacho do Conselho de Administração do Centro Hospitalar de Lisboa Ocidental, E.P.E., de 17.09.2009 e na sequência de processo disciplinar, foi deliberado aplicar a Liliana Maria Marques Chadeca, Assistente Operacional, a exercer funções no Hospital Egas Moniz, a pena de despedimento por facto imputável ao trabalhador, prevista no artigo 18.º, n.º 1, alínea g) da [Lei n.º 58/2009](https://diariodarepublica.pt/dr/detalhe/lei/58-2009-493984), de 09 de Setembro» deve ler-se «Por despacho do Conselho de Administração do Centro Hospitalar de Lisboa Ocidental, E.P.E., de 17.09.2009 e na sequência de processo disciplinar, foi deliberado aplicar a Liliana Maria Marques Chadeca, Assistente Operacional, a exercer funções no Hospital Egas Moniz, a pena de despedimento por facto imputável ao trabalhador, prevista no artigo 18.º, n.º 1, alínea g) da [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014), de 09 de Setembro». (Isento de fiscalização do Tribunal de Contas.)
+Por ter sido publicado com inexactidão o aviso (extracto) n.º 20 243/2009, no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, rectifica-se que onde se lê «Por despacho do Conselho de Administração do Centro Hospitalar de Lisboa Ocidental, E.P.E., de 17.09.2009 e na sequência de processo disciplinar, foi deliberado aplicar a [nome], Assistente Operacional, a exercer funções no Hospital Egas Moniz, a pena de despedimento por facto imputável ao trabalhador, prevista no artigo 18.º, n.º 1, alínea g) da [Lei n.º 58/2009](https://diariodarepublica.pt/dr/detalhe/lei/58-2009-493984), de 09 de Setembro» deve ler-se «Por despacho do Conselho de Administração do Centro Hospitalar de Lisboa Ocidental, E.P.E., de 17.09.2009 e na sequência de processo disciplinar, foi deliberado aplicar a [nome], Assistente Operacional, a exercer funções no Hospital Egas Moniz, a pena de despedimento por facto imputável ao trabalhador, prevista no artigo 18.º, n.º 1, alínea g) da [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014), de 09 de Setembro». (Isento de fiscalização do Tribunal de Contas.)
 
 13 de Novembro de 2009. - A Vogal Executiva do Conselho de Administração, Maria Celeste Silva.
 

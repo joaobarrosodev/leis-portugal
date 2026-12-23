@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -814,19 +816,19 @@ No âmbito da aplicação do Regulamento de Apoio a Iniciativas Económicas de I
 
 1 - O pedido de informação prévia para a realização de operação de loteamento deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84)
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84)
 
 ###### Artigo 52.º — Comunicação Prévia
 
 1 - O pedido de comunicação prévia para a realização de operação de loteamento deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84)
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84)
 
 ###### Artigo 53.º — Licenciamento
 
 1 - O pedido de licenciamento para a realização de operação de loteamento deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 54.º — Receção provisória
 
@@ -850,19 +852,19 @@ Pode admitir-se a receção provisória parcial quando a Câmara Municipal recon
 
 1 - O pedido de informação prévia para a realização de obras de urbanização deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 57.º — Comunicação prévia
 
 1 - O pedido de comunicação prévia para a realização de obras de urbanização deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 58.º — Licenciamento
 
 1 - O pedido de licenciamento para a realização de obras de urbanização deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 59.º — Receção provisória
 
@@ -886,19 +888,19 @@ Pode admitir-se a receção provisória parcial quando a Câmara Municipal recon
 
 1 - O pedido de informação prévia para a realização de obras de edificação deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 62.º — Comunicação prévia
 
 1 - O pedido de comunicação prévia para a realização de obras de edificação deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 63.º — Licenciamento
 
 1 - O pedido de licenciamento para a realização de obras de edificação deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ##### SUBSECÇÃO IV — Obras de demolição
 
@@ -906,19 +908,19 @@ Pode admitir-se a receção provisória parcial quando a Câmara Municipal recon
 
 1 - O pedido de informação prévia para a realização de obras de demolição deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 65.º — Comunicação prévia
 
 1 - O pedido de comunicação prévia para a realização de obras de demolição deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 66.º — Licenciamento
 
 1 - O pedido de licenciamento para a realização de obras de demolição deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 67.º — Conclusão da obra de edificação
 
@@ -942,13 +944,13 @@ A autorização de utilização deve ser requerida pelo titular da licença ou c
 
 1 - O pedido de informação prévia sobre a autorização de utilização e alteração de utilização de deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 70.º — Licenciamento ou comunicação prévia de autorização de utilização e alteração de utilização
 
 1 - O pedido de licenciamento ou comunicação prévia de autorização de utilização e alteração de utilização de deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ##### SUBSECÇÃO VI — Remodelação de terrenos
 
@@ -956,19 +958,19 @@ A autorização de utilização deve ser requerida pelo titular da licença ou c
 
 1 - O pedido de informação prévia sobre a remodelação de terrenos deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 72.º — Comunicação prévia
 
 1 - O pedido de comunicação prévia sobre a remodelação de terrenos deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 73.º — Licenciamento
 
 1 - O pedido de licenciamento sobre a remodelação de terrenos deve ser instruído com os elementos que constam da Portaria em vigor sobre a matéria, sendo que os mesmos deverão ser entregues em suporte de papel e em suporte digital.
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ##### SUBSECÇÃO VII — Procedimentos e situações especiais
 
@@ -1080,7 +1082,7 @@ iii) Implantação rigorosa das edificações existentes, com indicação do uso
 
 e) No caso de o destaque incidir sobre terreno com construção erigida, deverá ser identificado o respetivo processo de obras correspondente ao licenciamento da edificação(ões).
 
-2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção Hayford Gauss, datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
+2 - O requerente deverá apresentar, juntamente com os elementos referidos no n.º 1, levantamento topográfico georreferenciado no sistema de projeção [nome], datum 73 IPCC, em formato digital DWG, levantamento esse que, para o caso de necessidade de consulta à CCDRC, deverá ser enviado com indicações de coordenadas militares (Datum Lisboa), ou coordenadas gráficas (Datrum WGS 84).
 
 ###### Artigo 77.º — Obras de demolição, escavação e contenção periférica
 
@@ -1394,7 +1396,7 @@ d) Advertência para as consequências do não pagamento.
 
 6 - Para efeitos do previsto no presente artigo, quando esteja em causa autoliquidação de taxas ou compensações no âmbito do Regime Jurídico de Urbanização e Edificação, o depósito deve ser concretizado à ordem da Câmara Municipal de Arganil, junto da Caixa Geral Depósitos através do;
 
-a) NIB 003501050000000173054
+a) NIB [número]
 
 b) IBAM 003501050000000173054
 

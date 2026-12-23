@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ deve constar (eliminando-se as duas referências à Universidade dos Açores):
 
 «Relativamente às 77 Instituições de Ensino Superior (IES) [...] apenas foi identificado um total de 3 M(euro) de fundos do OE fora do IGCP em situação de incumprimento, referentes designadamente à Universidade do Minho (2,7 M(euro)), ao Instituto Politécnico de Viana do Castelo (212 m(euro)) e à Universidade de Lisboa - Reitoria (124 m(euro)). Em contraditório, o Instituto Politécnico de Viana do Castelo e a Universidade de Lisboa - Reitoria vieram [...]».
 
-13 de novembro de 2023. - A Juíza Conselheira do Tribunal de Contas, Ana Leal Furtado.
+13 de novembro de 2023. - A Juíza Conselheira do Tribunal de Contas, [nome].
 
 317086687

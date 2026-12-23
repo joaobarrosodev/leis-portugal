@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 238/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 290 de Novembro de 2001, foi autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Janeiro de 2002, por seis meses, às seguintes enfermeiras:
 
-Maria Gabriela Pereira de Oliveira.
+[nome].
 
-Isabel Conceição Vinhas Silva.
+[nome].
 
-Elsa Maria de Jesus Almeida.
+[nome].
 
 26 de Dezembro de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

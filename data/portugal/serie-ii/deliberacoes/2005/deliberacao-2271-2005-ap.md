@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2271/2005 - AP. - Por deliberação da comissão de gestão do Centro Psiquiátrico de Recuperação de Arnes de 20 de Janeiro de 2005:
 
-Álvaro Ferreira Isidoro, enfermeiro graduado - autorizado o exercício de funções em regime de horário acrescido, pelo período de seis meses, com efeitos a 1 de Fevereiro de 2005.
+[nome], enfermeiro graduado - autorizado o exercício de funções em regime de horário acrescido, pelo período de seis meses, com efeitos a 1 de Fevereiro de 2005.
 
 18 de Maio de 2005. - O Vogal Executivo da Comissão de Gestão, José Luís Cardoso Prazeres Pais.

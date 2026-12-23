@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Programa Operacional Valorização do Território - Deliberação da Comissão D
 
 Ao abrigo da alínea aa) do artigo 45.º do [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2007-640354), de 17 de Setembro, na redacção dada pelo [Decreto-Lei n.º 74/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2008-249865), de 22 de Abril, e ao abrigo do [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), publicado na 2.ª Série do DR, de 8 de Julho de 2008, do Senhor Ministro das Obras Públicas, Transportes e Comunicações, a Comissão Directiva do Programa Operacional Valorização do Território (POVT) deliberou em 4 de Setembro de 2008, o seguinte:
 
-1 - Subdelegar todas as competências relativas à Intervenção Operacional da Saúde XXI, delegadas na Comissão Directiva através do [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, com excepção das competências referidas nos pontos 2 e 3 da presente deliberação, na Presidente da Comissão Directiva do POVT, Helena Pinheiro Azevedo, e em caso de ausência ou impedimento no Vogal Executivo Germano Martins;
+1 - Subdelegar todas as competências relativas à Intervenção Operacional da Saúde XXI, delegadas na Comissão Directiva através do [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, com excepção das competências referidas nos pontos 2 e 3 da presente deliberação, na Presidente da Comissão Directiva do POVT, [nome], e em caso de ausência ou impedimento no Vogal Executivo [nome];
 
-2 - Subdelegar no Coordenador de Eixo do POS XXI, Dr. Hugo Mesquita, competências para a prática dos seguintes actos:
+2 - Subdelegar no Coordenador de Eixo do POS XXI, Dr. [nome], competências para a prática dos seguintes actos:
 
 a) Verificar a despesa elegível apresentada pelos executores para validação da Presidente da Comissão Directiva;
 
@@ -112,7 +114,7 @@ d) Autorizar o abono do vencimento do exercício perdido por motivo de doença;
 
 e) Assegurar a gestão da correspondência corrente, nomeadamente a assinatura da correspondência a expedir para o exterior e despachar a correspondência recebida pelos respectivos técnicos, à excepção da correspondência trocada com as Autoridades Nacionais e Comunitárias responsáveis pelos Fundos Comunitários bem como a relativa ao Controlo de 1.º nível.
 
-3 - Subdelegar na Chefe de Projecto Dr.ª Isabel Martins, as competências relativas ao Controlo de 1.º Nível do PO Saúde XXI, até ao respectivo encerramento, com salvaguarda das exigências específicas de separação de funções, reportando à Presidente da Comissão Directiva;
+3 - Subdelegar na Chefe de Projecto Dr.ª [nome], as competências relativas ao Controlo de 1.º Nível do PO Saúde XXI, até ao respectivo encerramento, com salvaguarda das exigências específicas de separação de funções, reportando à Presidente da Comissão Directiva;
 
 4 - As competências subdelegadas respeitantes às alíneas d), e) e f) do n.º 2 do [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), ficam limitadas ao montante de 25.000(euro) (sem IVA);
 

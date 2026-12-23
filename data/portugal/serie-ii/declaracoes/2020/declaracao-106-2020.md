@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 106/2020
 
-Declara-se que fica sem efeito a inclusão de João Fernando Martins Antunes, enfermeiro do Hospital da Senhora da Oliveira, Guimarães, E. P. E., publicada no Diário da República, n.º 219, 2.ª série, de 10 de novembro de 2020 ([Aviso n.º 18162/2020](https://diariodarepublica.pt/dr/detalhe/aviso/18162-2020-148085427)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], enfermeiro do Hospital da Senhora da Oliveira, Guimarães, E. P. E., publicada no Diário da República, n.º 219, 2.ª série, de 10 de novembro de 2020 ([Aviso n.º 18162/2020](https://diariodarepublica.pt/dr/detalhe/aviso/18162-2020-148085427)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 4 de dezembro de 2020. - O Diretor Central, Vasco Sérgio Costa.
 

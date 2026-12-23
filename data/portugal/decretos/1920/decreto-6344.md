@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6344-1920-633075
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6344-1920-633075
+  content_url: https://files.diariodarepublica.pt/1s/1920/01/01200/00490049.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:29:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dbc7d94c7a4892cb6d8897e1ad1dc7a9d67020b16ad780621d7339b3e69729cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:29:19Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6344
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/01200/00490049.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/01200/00490049.pdf)
+
+Sob proposta do Ministro da Marinha, com fundamento ,no n.º 5.º do artigo 25.º da carta de lei de 9 de Setembro de 1908, tendo ouvido o Conselho de Ministros: hei por bem decretar que do capítulo 2.º, artigo 9.º, «Despesas gerais da armada», da rubrica «Combustíveis diversos», seja transferida a quantia de 100.000$ para, respectivamente, reforçar com as importâncias de 70.000$ e 80.000$ as dotações dos artigos 13.º e 19.º do mesmo capítulo, que faz parte da proposta orçamental apresentada no Congresso Nacional para 0 corrente ano econômico de 1919-1920.
+
+O presente decreto será publicado no Diário do Govêrno, depois de registado na Direcção Geral da Contabilidade Pública.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 14 de Janeiro de 1920. — Antônio José DE ALMEIDA — Alfredo Ernesto de Sá Cardoso — artur Alberto Camacho Lopes Cardoso— António Maria da Silva — Helder Armando dos Santos Ribeiro — João Carlos de Melo Barreto — Ernesto Júlio Navarro — Álvaro de Castro — Joaquim José de Oliveira —. José Domingues dos Santos.

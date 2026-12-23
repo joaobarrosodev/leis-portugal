@@ -4,8 +4,7 @@ id: pt:dre:2222107:por
 title: Declaração de Rectificação n.º 747/2010
 short_title: null
 summary: Rectificação do despacho de constituição do júri do pedido de equivalência ao grau de Doutor no ramo de Medicina,
-  especialidade de ginecologia e obstetrícia, da Faculdade de Medicina desta Universidade, requerido pelo licenciado Maurício
-  Augusto Silva Magalhães Costa
+  especialidade de ginecologia e obstetrícia, da Faculdade de Medicina desta Universidade, requerido pelo licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 747/2010
 
-Por ter sido publicado com inexactidão o despacho n.º 6165/2010, publicado no Diário da República, 2.ª série, n.º 67, de 7 de Abril de 2010, do pedido de equivalência ao grau de doutor no ramo de Medicina, especialidade de Ginecologia e Obstetrícia, da Faculdade de Medicina desta Universidade, requeridas pelo licenciado Maurício Augusto Silva Magalhães Costa, rectifica-se que onde se lê «Por despacho de 25 de Março» deve ler-se «Por despacho de 4 de Novembro».
+Por ter sido publicado com inexactidão o despacho n.º 6165/2010, publicado no Diário da República, 2.ª série, n.º 67, de 7 de Abril de 2010, do pedido de equivalência ao grau de doutor no ramo de Medicina, especialidade de Ginecologia e Obstetrícia, da Faculdade de Medicina desta Universidade, requeridas pelo licenciado [nome], rectifica-se que onde se lê «Por despacho de 25 de Março» deve ler-se «Por despacho de 4 de Novembro».
 
 12 de Abril de 2010. - O Reitor, António Sampaio da Nóvoa.
 

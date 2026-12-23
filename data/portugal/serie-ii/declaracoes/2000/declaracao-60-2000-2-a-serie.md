@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 60/2000 (2.ª série)
 
-Declaração n.º 60/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Paços de Ferreira, declarou a utilidade pública e atribuiu carácter urgente à expropriação de uma parcela de terreno com a área de 460 m2, identificada na planta anexa, pertencente a Manuel Joaquim Teixeira da Fonseca Cardoso e a Regina Maria Alves Bentes da Fonseca Cardoso Machado, sita no lugar de Pias, na vila de Frazão.
+Declaração n.º 60/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Paços de Ferreira, declarou a utilidade pública e atribuiu carácter urgente à expropriação de uma parcela de terreno com a área de 460 m2, identificada na planta anexa, pertencente a [nome] e a [nome], sita no lugar de Pias, na vila de Frazão.
 
 A expropriação destina-se à execução do projecto de prolongamento do arruamento entre a Rua do Cemitério e a Escola Primária de Pias, na vila de Frazão, em Paços de Ferreira.
 

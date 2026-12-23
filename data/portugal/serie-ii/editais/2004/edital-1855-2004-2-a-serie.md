@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -250,19 +252,19 @@ c) Experiência profissional, em que se pondera o desempenho efectivo de funçõ
 
 24 - Composição do júri:
 
-Presidente - Agnelo Soares Pinto da Costa, secretário da Escola Superior de Educação de Viseu.
+Presidente - [nome], secretário da Escola Superior de Educação de Viseu.
 
 Vogais efectivos:
 
-Maria de Lurdes Martins Almeida Neves, técnica superior principal da Escola Superior de Educação de Viseu.
+[nome], técnica superior principal da Escola Superior de Educação de Viseu.
 
-Prof. Doutora Maria de Jesus Martins Fonseca, presidente do conselho directivo da Escola Superior de Educação de Viseu.
+Prof. [nome], presidente do conselho directivo da Escola Superior de Educação de Viseu.
 
 Vogais suplentes:
 
-Dr.ª Maria Ascensão Abrantes, coordenadora do CEDOC.
+Dr.ª [nome], coordenadora do CEDOC.
 
-Dr. Paulo Medeiros, técnico superior do Instituto Politécnico de Viseu.
+Dr. [nome], técnico superior do Instituto Politécnico de Viseu.
 
 O 1.º vogal efectivo substituirá o presidente do júri nas suas faltas e impedimentos.
 

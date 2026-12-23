@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 810/2005 (2.ª série)
 
-Portaria n.º 810/2005 (2.ª série). - Louvo o coronel de artilharia NIM 13078471, José António Machado Alves de Matos, pela forma altamente dedicada, eficiente, permanente disponibilidade e inexcedível sentido de responsabilidade como desempenhou as funções de director técnico do Projecto n.º 1, "Apoio técnico à organização superior da defesa e das forças de defesa de Moçambique", inscrito no Programa Quadro da Cooperação Técnico-Militar Luso-Moçambicana.
+Portaria n.º 810/2005 (2.ª série). - Louvo o coronel de artilharia NIM [número], [nome], pela forma altamente dedicada, eficiente, permanente disponibilidade e inexcedível sentido de responsabilidade como desempenhou as funções de director técnico do Projecto n.º 1, "Apoio técnico à organização superior da defesa e das forças de defesa de Moçambique", inscrito no Programa Quadro da Cooperação Técnico-Militar Luso-Moçambicana.
 
 Mercê do seu empenho pessoal e do elevado profissionalismo com que efectuou inúmeros pareceres e propostas sobre as mais diversas matérias com que a Cooperação Técnico-Militar se vê confrontada, contribuiu em permanência para a consolidação do Projecto, que dirigiu, revelando, a par de um excepcional sentido do dever, elevadas capacidades de análise e síntese, atributos que foram de enorme utilidade para informação e apoio para a tomada de decisão do director-geral de Política de Defesa Nacional, nomeadamente nos assuntos que relevam do apoio à organização, modernização e funcionamento do Sistema de Defesa Nacional Moçambicano, bem como das suas Forças Armadas.
 
@@ -96,12 +98,12 @@ Ao longo do período da sua missão, merece ainda destaque a sensibilidade e o p
 
 Possuidor de reconhecida verticalidade, extremamente sensato e ponderado, agindo com inegável lealdade e elevado espírito de missão, esmerado no trato e sabendo estimular o bom relacionamento pessoal, reuniu com naturalidade a estima, o respeito e a admiração dos oficiais nacionais e moçambicanos que com ele lidaram continuamente.
 
-Do excelente desempenho das suas funções resultou o reconhecimento público de autoridades políticas e militares de Moçambique e neste contexto são de relevar os encómios que o Ministro da Defesa Nacional da República de Moçambique achou por bem registar no que se refere ao coronel Alves de Matos.
+Do excelente desempenho das suas funções resultou o reconhecimento público de autoridades políticas e militares de Moçambique e neste contexto são de relevar os encómios que o Ministro da Defesa Nacional da República de Moçambique achou por bem registar no que se refere ao coronel [nome].
 
-Oficial de elevadas qualidades pessoais e profissionais, onde sobrelevam vincados dotes de carácter e lealdade, detentor de profundos conhecimentos nas áreas da cooperação técnico-militar e de elevado sentido de serviço e espírito de missão, e que o creditam para o exercício de funções de maior responsabilidade, o coronel Alves de Matos no desempenho das suas funções revelou qualidades que o creditam como um distinto oficial do Exército e de que, inequivocamente, resultou honra e lustre para as Forças Armadas e para Portugal, devendo os serviços por si prestados ser considerados como relevantes, extraordinários e distintos.
+Oficial de elevadas qualidades pessoais e profissionais, onde sobrelevam vincados dotes de carácter e lealdade, detentor de profundos conhecimentos nas áreas da cooperação técnico-militar e de elevado sentido de serviço e espírito de missão, e que o creditam para o exercício de funções de maior responsabilidade, o coronel [nome] no desempenho das suas funções revelou qualidades que o creditam como um distinto oficial do Exército e de que, inequivocamente, resultou honra e lustre para as Forças Armadas e para Portugal, devendo os serviços por si prestados ser considerados como relevantes, extraordinários e distintos.
 
 Assim:
 
-Atento o presente louvor, manda o Governo, pelo Ministro da Defesa Nacional, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de serviços distintos de prata o coronel de artilharia NIM 13078471, José António Machado Alves de Matos.
+Atento o presente louvor, manda o Governo, pelo Ministro da Defesa Nacional, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de serviços distintos de prata o coronel de artilharia NIM [número], [nome].
 
 1 de Junho de 2005. - O Ministro da Defesa Nacional, Luís Filipe Marques Amado.

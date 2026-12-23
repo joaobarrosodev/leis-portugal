@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,7 @@ Onde se lê:
 
 «Nota Curricular - [...]
 
-a) IGOT - Instituto de Geografia Ordenamento do Território - Mestrado de Geografia Humana - A frequentar;
-
-[...]»
-
-deve ler-se:
-
-«a) - [...] IGOT - Instituto de Geografia Ordenamento do Território - Mestrado de Geografia Humana - Suspenso;»
+[…]
 
 29 de outubro de 2025. - A Secretária de Estado da Administração Pública, Marisa da Luz Bento Garrido Marques Oliveira.
 

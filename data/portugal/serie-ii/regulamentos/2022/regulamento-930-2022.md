@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -385,7 +387,7 @@ a) Tanque principal com 6 pistas e com as seguintes dimensões: 25 metros de com
 
 b) Tanque de aprendizagem com 4 pistas e com as seguintes dimensões: 16 metros de comprimento por 8 metros de largura, e profundidade entre 0,7 metros a 1,30 metros.
 
-1.6 - Piscina Municipal Baptista Pereira - Alhandra
+1.6 - Piscina Municipal Baptista [nome] - Alhandra
 
 a) Tanque principal com 6 pistas e com as seguintes dimensões: 25 metros de comprimento por 12,50 metros de largura, e profundidade entre e profundidade entre 1,40 metros e 2,20 metros;
 
@@ -471,7 +473,7 @@ b) 12 alunos é o número máximo para 1 professor/treinador por espaço, nas au
 
 c) Se a turma/classe for constituída por mais de 10 (bebés e AMA até aos 6 anos), 12 (AMA no nível inicial para maiores de 6 anos) ou 15 alunos (restantes), deve ser obrigatoriamente enquadrada no mínimo por 2 professores e lecionada em 2 espaços de aula.
 
-7 - Relativamente à lecionação das atividades da hidroginástica e de fitness aquático, é permitido que 1 técnico possa enquadrar mais que 15 alunos, desde que seja respeitado um número máximo de 15 alunos por cada pista nas piscinas municipais de Alverca, Quinta das Drogas, Póvoa de Santa Iria e Baptista Pereira. Nas piscinas de Vila Franca de Xira e Forte da Casa, atendendo à profundidade constante dos espaços de aula e consequente maior espaço de prática disponível, é permitido que 1 técnico possa enquadrar mais de 15 alunos em cada pista.
+7 - Relativamente à lecionação das atividades da hidroginástica e de fitness aquático, é permitido que 1 técnico possa enquadrar mais que 15 alunos, desde que seja respeitado um número máximo de 15 alunos por cada pista nas piscinas municipais de Alverca, Quinta das Drogas, Póvoa de Santa Iria e [nome]. Nas piscinas de Vila Franca de Xira e Forte da Casa, atendendo à profundidade constante dos espaços de aula e consequente maior espaço de prática disponível, é permitido que 1 técnico possa enquadrar mais de 15 alunos em cada pista.
 
 8 - No que diz respeito ao desenvolvimento das atividades de índole terapêutica por parte do MVFX, a definição do número máximo de utentes por classe compete à direção técnica de cada piscina, em articulação com o técnico responsável pelo enquadramento. Tal deve-se à especificidade deste tipo de atividade e à necessidade de individualização da intervenção técnica à situação particular de cada utente.
 
@@ -1195,7 +1197,7 @@ b) Os utentes que se inscrevem pela primeira vez em atividades enquadradas, nos 
 
 7 - A utilização livre das piscinas apresenta as seguintes características:
 
-7.1 - As piscinas municipais da Póvoa de Santa Iria, Forte da Casa, Alverca, Baptista Pereira e Vila Franca de Xira, disponibilizam no mínimo, uma pista para a utilização livre, durante todo o seu horário de funcionamento;
+7.1 - As piscinas municipais da Póvoa de Santa Iria, Forte da Casa, Alverca, [nome], disponibilizam no mínimo, uma pista para a utilização livre, durante todo o seu horário de funcionamento;
 
 7.2 - Na Piscina Municipal da Quinta das Drogas em Alverca do Ribatejo, só é disponibilizada utilização livre, durante o período de encerramento anual da Piscina Municipal de Alverca, tendo em consideração o tipo de atividade que nesta se desenvolve e a existência de 2 piscinas municipais no mesmo espaço territorial de cobertura;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1125716822:por
 title: Deliberação n.º 609/2026
 short_title: null
-summary: Renovação da comissão de serviço do dirigente intermédio de 2.º grau, Pedro António Gancedo Terrinha.
+summary: Renovação da comissão de serviço do dirigente intermédio de 2.º grau, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 1 - Nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do pessoal dirigente dos serviços e organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, dá-se adequada publicidade à deliberação do Conselho Diretivo deste Instituto de 14 de maio de 2026, exarada no ponto 1 da Ata n.º 60.
 
-2 - Nessa conformidade foi renovada a comissão de serviço do Doutor Pedro António Gancedo Terrinha, por mais três anos, como Chefe da Divisão de Geologia e Georrecursos Marinhos, com efeitos a 26 de junho de 2026.
+2 - Nessa conformidade foi renovada a comissão de serviço do Doutor [nome], por mais três anos, como Chefe da Divisão de Geologia e Georrecursos Marinhos, com efeitos a 26 de junho de 2026.
 
 19 de maio de 2026. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1467648:por
 title: Portaria n.º 427/2007
 short_title: null
-summary: Concede a medalha de cobre de coragem, abnegação e humanidade a Luís Paulo Medina Garcia, António Manuel Garcia e
-  José Alberto da Silveira
+summary: Concede a medalha de cobre de coragem, abnegação e humanidade a [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Portaria n.º 427/2007
 
-Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a Luís Paulo Medina Garcia, António Manuel Garcia e José Alberto da Silveira pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada no porto do Comprido, ilha do Faial, na madrugada de 1 de Outubro de 2005, onde, tripulando a embarcação de recreio Marshall e pondo em perigo a própria vida devido às condições de mar alteroso que tiveram de enfrentar, com a utilização de um aparelho lança-cabos e de bóias circulares, conseguiram resgatar com vida dois pescadores desportivos que se encontravam isolados em cima de rochedos e sem possibilidades de regressar a terra pelos seus próprios meios, constituindo esta acção um importante serviço no salvamento de náufragos.
+Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a [nome], [nome] pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada no porto do Comprido, ilha do Faial, na madrugada de 1 de Outubro de 2005, onde, tripulando a embarcação de recreio Marshall e pondo em perigo a própria vida devido às condições de mar alteroso que tiveram de enfrentar, com a utilização de um aparelho lança-cabos e de bóias circulares, conseguiram resgatar com vida dois pescadores desportivos que se encontravam isolados em cima de rochedos e sem possibilidades de regressar a terra pelos seus próprios meios, constituindo esta acção um importante serviço no salvamento de náufragos.
 
 19 de Abril de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Por portaria de 27 de Agosto de 2010 do Major-General Director de Administraçã
 
 Técnico de manutenção de Material
 
-Tenente 00663589 - Paulo Alexandre Viegas Correia Andrade
+Tenente [número] - [nome]
 
 Técnico de Enfermagem, Diagnóstico e Terapêutica
 
-Tenente 03857790 - Carlos Plácido Cruz Monteiro
+Tenente [número] - [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2009, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

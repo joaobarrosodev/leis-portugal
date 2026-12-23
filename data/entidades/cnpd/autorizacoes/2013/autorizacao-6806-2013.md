@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57350
 title: Autorização da CNPD n.º 6806/2013
 short_title: null
-summary: Marta Maria Chambel dos Santos Teixeira — Tese de Mestrado
+summary: '[nome] — Tese de Mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marta Maria Chambel dos Santos Teixeira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 6806 12013
 I. Do Pedido
-Marta Maria Chambel dos Santos Teixeira, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a inclusão dos alunos com necessidades educativas especiais nas aulas de Educação Visual e Educação Tecnológica.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a inclusão dos alunos com necessidades educativas especiais nas aulas de Educação Visual e Educação Tecnológica.
 O estudo pretende entrevistar professores do 2.° ciclo das disciplinas em análise, que lecionem no agrupamento de Vila Verde, sobre a transição da Educação Visual e
 Tecnológica para duas disciplinas autónomas.
 A participação no estudo consiste na realização de uma entrevista semi-estruturada pela investigadora, que será gravada em formato áudio.
@@ -106,7 +106,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Marta Maria Chambel dos Santos Teixeira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a inclusão dos alunos com necessidades educativas especiais nas aulas de Educação Visual e Educação Tecnológica.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

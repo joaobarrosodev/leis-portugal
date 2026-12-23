@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 660/2011
 
-Por ter sido publicado com inexactidão o aviso n.º 23 049/2010, inserto no Diário da República, 2.ª série, n.º 219, de 11 de Novembro de 2010, rectifica-se que onde se lê «Sandra Maria Costa Bastos» deve ler-se «Sandra Maria Bastos Costa».
+Por ter sido publicado com inexactidão o aviso n.º 23 049/2010, inserto no Diário da República, 2.ª série, n.º 219, de 11 de Novembro de 2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 29 de Março de 2011. - A Directora, Adília Maria Rosa Fonseca Ferreira da Cruz.
 

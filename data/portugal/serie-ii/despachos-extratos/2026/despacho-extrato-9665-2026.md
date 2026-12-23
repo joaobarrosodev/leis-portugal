@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1153504706:por
 title: Despacho (extrato) n.º 9665/2026
 short_title: null
-summary: Conclusão do período experimental do assistente técnico Carlos Miguel Jordão Marques.
+summary: Conclusão do período experimental do assistente técnico [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 9665/2026
 
-Por despacho, datado de 25 de junho de 2026, e para efeitos do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (doravante designada por LTFP), declara-se que o trabalhador Carlos Miguel Jordão Marques concluiu, com sucesso, o período experimental na carreira e categoria de assistente técnico, de acordo com o processo de avaliação elaborado nos termos do disposto no n.º 3 do artigo 46.º da LTFP, o qual se encontra arquivado no respetivo processo individual.
+Por despacho, datado de 25 de junho de 2026, e para efeitos do disposto nos artigos 45.º e 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (doravante designada por LTFP), declara-se que o trabalhador [nome] concluiu, com sucesso, o período experimental na carreira e categoria de assistente técnico, de acordo com o processo de avaliação elaborado nos termos do disposto no n.º 3 do artigo 46.º da LTFP, o qual se encontra arquivado no respetivo processo individual.
 
 24 de julho de 2026. - A Presidente do Conselho Diretivo, Margarida Correia de Oliveira.
 

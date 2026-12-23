@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:105295
 title: Autorização da CNPD n.º 5400/2017
 short_title: null
-summary: Lúcia Gualdina Almeida Matos — Investigação em arte e ciências sociais e humanas, especificamente produção artística,
-  museologia, conservação e curadoria de arte contemporânea.
+summary: '[nome] — Investigação em arte e ciências sociais e humanas, especificamente produção artística, museologia, conservação
+  e curadoria de arte contemporânea.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Lúcia Gualdina Almeida Matos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 5400 12017
 I. Pedido
-Lúcia Gualdina Almeida Matos notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de realização de um estudo designado "New Approaches in the Conservation of Contemporary Art (NACCA)".
 Este estudo enquadra-se num projeto de investigação internacional coordenado pela
 Universidade de Maastricht e financiado pela União europeia no âmbito do Programa Horizon 2020. Deste projeto resultarão 15 teses de doutoramento em várias universidades europeias que integram o consórcio, em pareceria com museus e instituições congéneres.
@@ -130,7 +130,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 d
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da
 LPDP, e ainda da condição acima referida, consignando-se o seguinte:
-Responsável pelo tratamento: Lúcia Gualdina Almeida Matos;
+Responsável pelo tratamento: [nome];
 Finalidade: "New Approaches in the Conservation of Contemporary Art (NACCA)",
 Categoria de Dados pessoais tratados: código de participação; voz; imagem; instituição em que trabalha; profissão; anos de carreira; práticas museológicas;
 Formas de exercício do direito de acesso e retificação: Junto do responsável pelo tratamento dos dados;

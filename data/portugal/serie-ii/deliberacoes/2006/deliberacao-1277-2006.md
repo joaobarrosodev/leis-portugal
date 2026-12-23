@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1277/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 13 de Julho de 2006, foi exonerado, a seu pedido, Mário Augusto Sanches Morais de Almeida, assistente hospitalar graduado pertencente ao quadro de pessoal do Hospital de D. Estefânia, nos termos do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 3 de Agosto de 2006.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 13 de Julho de 2006, foi exonerado, a seu pedido, [nome], assistente hospitalar graduado pertencente ao quadro de pessoal do Hospital de D. Estefânia, nos termos do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 3 de Agosto de 2006.
 
 9 de Agosto de 2006. - A Vogal Executiva, Ana Cristina Andrade.

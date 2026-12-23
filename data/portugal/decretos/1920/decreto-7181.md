@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7181-1920-394345
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7181-1920-394345
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/24200/16501650.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:52:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aa8a965512c13b565ad32d9c30ea604c5c419ae6caa6c43fd87fdf50a0ad33e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:52:49Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7181
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/24200/16501650.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/24200/16501650.pdf)
+
+Considerando que a guarda fiscal faz parte integrante do exército e que o seu pessoal graduado tem de possuir, alêm dos conhecimentos próprios do serviço fiscal, os do serviço militar; ,
+
+Considerando que pela legislação vigente os cursos de habilitação para sargentos só. podem frequentar-se nas aulas regimentais das unidades do exército; mas
+
+Considerando que, sem grave prejuízo para 0 serviço da guarda fiscal, atendendo à sua dispersão, não pode aplicar-se tal princípio à mesma guarda, como já foi reconhecido relativamento à guarda nacional republicana; 6 -
+
+Atendendo a que a tam prestimosa corporação se devem facultar todos os meios para que, sem prejuízo dos serviços que lhe estão cometidos, possa adquirir as habilitações necessárias ao acesso aos postos inferiores :
+
+Hei por bem, sob proposta dos Ministros das Finanças e da Guerra, decretar o seguinte:
+
+Artigo 1.º K autorizada a criação, na guarda fiscal, de aulas regimentais, em tudo equivalentes às que funcionam nas unidades do exército, e em número e locais que o respectivo comando geral julgue necessários.
+
+Art. 2.º As aulas regimentais da guarda fiscal reger-se hão pelo regulamento de 30 de Dezembro de” 1915, aprovado por portaria da mesma data, no que rêspeita, aos programas por que devem ser regidos os cursos, sua duração e exames.
+
+Art. 3.º Fica 0 comando geral da guarda fiscal autorizado a regulamentar o serviço interno de cada escola, ou grupo do escolas, de cada. batalhão.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministros das Finanças e da Guerra assim o tenham “entendido e façam executar. Paços do Governo da República, 19 de Novembro de 1920. — AnTÓNxIO JOSÉ DE ALMEIDA — Inocêncio Camacho Rodrigues — Helder Armando dos Santos Ribeiro. .

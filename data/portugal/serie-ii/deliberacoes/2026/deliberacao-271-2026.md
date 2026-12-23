@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1071582391:por
 title: Deliberação n.º 271/2026
 short_title: null
-summary: Homologação da eleição da Prof.ª Doutora Maria Helena Chaves Carreiras como reitora do ISCTE ― Instituto Universitário
-  de Lisboa, para o mandato 2026-2030.
+summary: Homologação da eleição da Prof.ª [nome] como reitora do ISCTE ― Instituto Universitário de Lisboa, para o mandato
+  2026-2030.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 271/2026
 
-Em reunião realizada a 6 de março de 2026, o Conselho de Curadores deliberou, no exercício da competência consagrada na alínea c) do artigo 9.º dos Estatutos da Fundação ISCTE, publicados em anexo ao Decreto-Lei n.º 95 /2009, de 27 de abril, homologar, por unanimidade, a deliberação do Conselho Geral de 20 de fevereiro de 2026, referente à eleição da Senhora Professora Doutora Maria Helena Chaves Carreiras como Reitora do ISCTE - Instituto Universitário de Lisboa, para o mandato 2026-2030.
+Em reunião realizada a 6 de março de 2026, o Conselho de Curadores deliberou, no exercício da competência consagrada na alínea c) do artigo 9.º dos Estatutos da Fundação ISCTE, publicados em anexo ao Decreto-Lei n.º 95 /2009, de 27 de abril, homologar, por unanimidade, a deliberação do Conselho Geral de 20 de fevereiro de 2026, referente à eleição da Senhora [nome] como Reitora do ISCTE - Instituto Universitário de Lisboa, para o mandato 2026-2030.
 
 6 de março de 2026. - O Presidente do Conselho de Curadores, José António de Melo Pinto Ribeiro.
 

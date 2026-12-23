@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 255/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Ianka da Silva Santana | 17/04/1997 |
-| José Ramos Cruz do Nascimento | 07/01/1975 |
-| Maria Ione Semechechem | 25/07/1977 |
-| Ketlyn Maria Maciel de Brito | 03/02/2002 |
-| Cassio Wanderson Ribeiro Silva | 23/08/1969 |
-| Enilda Pereira Rangel | 05/03/1978 |
-| Uanderson Rangel Ribeiro | 08/12/2001 |
-| Alexsandra Alves de Oliveira Rangel | 21/04/2002 |
-| Thiago Roberto Feliciano de Freitas | 13/11/1990 |
-| Eudes Silvano da Silva | 11/03/1982 |
-| Thiago Guilherme Feital Blondet | 30/04/1984 |
-| Renata da Rocha Thimoteo Blondet | 03/11/1983 |
-| Shaiane Pinto Gonçalves | 08/12/1989 |
-| Alex Louzada Dos Santos | 07/10/1988 |
-| Kamila Gabriela Bernardes Pecla | 08/02/1999 |
-| Luanna Nascimento Bezerra da Rocha | 01/03/1993 |
-| Marilia Isabely da Silva Soares | 03/07/2003 |
-| Marcelo Lopes Cardoso | 16/10/1985 |
-| Audinéia Prestes da Silva | 09/08/1990 |
-| Moises da Silva Justino | 01/03/1981 |
-| Edmilson Lopes Amorim | 15/05/1986 |
-| Rafaela Soares Viana | 22/02/1989 |
-| Andrea de Oliveira Marques | 21/11/1979 |
-| Thais de Oliveira Toledo | 23/02/1981 |
-| Nathalia Pereira Simoes | 23/04/1996 |
-| Cátia Fernanda Prestes Brustolim | 22/07/1982 |
-| Kevin Kennedy de Padua Oliveira | 26/05/1999 |
-| Alexandre Freitas Lima da Silva | 01/01/2003 |
-| Camila Allana dos Santos | 13/04/1991 |
-| Amandio de Souza Eça | 06/02/1949 |
-| Maria Victoria Zandona Leite Vieira | 29/05/2003 |
-| Caio César Agostinho Barros Da | 28/09/1989 |
-| Cristiano Jose dos Santos Araujo | 04/06/1990 |
-| Pamela Regina dos Santos | 19/11/1983 |
-| Jane Claudia Barbosa dos Santos | 14/03/1978 |
-| Felipe Alves da Silva | 31/07/1986 |
-| Patricia Nayanne de Sousa Felix | 02/07/1992 |
-| Erika Cristina Souza Cavaleiro de Macedo | 27/12/1985 |
-| Cristiano Guimarães Reis | 25/12/1978 |
-| Elisabeth Maria de Souza Coe Maeda | 16/03/1954 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 10 de outubro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

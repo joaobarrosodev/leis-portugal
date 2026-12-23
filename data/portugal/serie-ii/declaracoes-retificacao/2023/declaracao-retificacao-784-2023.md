@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 784/2023
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 165, de 25 de agosto de 2023, o [Despacho (extrato) n.º 8637/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/8637-2023-220340934), referente à autorização da consolidação da mobilidade interna da técnica superior Sandra Cristina Silva Pinto Gouveia Simões, retifica-se que onde se lê:
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 165, de 25 de agosto de 2023, o [Despacho (extrato) n.º 8637/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/8637-2023-220340934), referente à autorização da consolidação da mobilidade interna da técnica superior [nome], retifica-se que onde se lê:
 
 «[...] do mapa de pessoal do Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências (SICAD), para a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.»
 

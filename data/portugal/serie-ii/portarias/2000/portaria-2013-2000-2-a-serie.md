@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 2013/2000 (2.ª série). - Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, que a portaria n.º 1357/2000 (2.ª série) passe a ter a seguinte redacção:
 
-"[...] nos termos do artigo 2.º do [Decreto-Lei n.º 172/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2000-336153), de 8 de Agosto, e do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o despacho A-244/86-X, de 17 de Novembro, dos Ministros da Defesa Nacional e das Finanças, nomear, com efeitos a partir de 10 de Janeiro de 2000, o CAP PILAV 092057-G, António José Proença Calha Ideias, para o cargo de oficial para intercâmbio, treino e formação junto da Força Aérea belga."
+"[...] nos termos do artigo 2.º do [Decreto-Lei n.º 172/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2000-336153), de 8 de Agosto, e do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o despacho A-244/86-X, de 17 de Novembro, dos Ministros da Defesa Nacional e das Finanças, nomear, com efeitos a partir de 10 de Janeiro de 2000, o CAP PILAV [número], [nome], para o cargo de oficial para intercâmbio, treino e formação junto da Força Aérea belga."
 
 É revogada a portaria n.º 1357/2000 (2.ª série), de 28 de Agosto, publicada no Diário da República, 2.ª série, n.º 208, de 8 de Setembro de 2000.
 

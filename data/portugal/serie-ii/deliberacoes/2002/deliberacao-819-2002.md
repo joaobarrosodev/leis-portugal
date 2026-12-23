@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Entrada em vigor
 
 O curso entra em funcionamento a partir do ano lectivo de 2002-2003.
 
-16 de Abril de 2002. - O Vice-Reitor, J. F. David Ferreira.
+16 de Abril de 2002. - O Vice-Reitor, [nome].
 
 ## ANEXO
 
@@ -264,7 +266,7 @@ Current Topic (every semester) ...5 ... 10 ... 1
 
 Biochemistry ... 25 ... 45 ... 7
 
-Cell Biology & General Histology ... 25 ... 45 ... 7
+[nome] & General Histology ... 25 ... 45 ... 7
 
 Biophysics ... 14 ... 26 ... 4
 
@@ -278,7 +280,7 @@ Instrumental Analysis ... 24 ... 46 ... 7
 
 Immunology ... 18 ... 36 ... 5
 
-Cell Culture ... 7 ... 14 ... 3
+[nome] ... 7 ... 14 ... 3
 
 Molecular Biology ... 28 ... 56 ... 8
 
@@ -294,7 +296,7 @@ Pharmacology & Toxicology ... 20 ... 40 ... 6
 
 Biotechnological ... 20 ... 40 ... 6
 
-Molecular & Genetic Diagnostics ... 25 ... 45 ... 7
+Molecular & [nome] ... 25 ... 45 ... 7
 
 Current Topic (every semester) ... 3 ... 7 ... 1
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2262957:por
 title: Portaria n.º 23/2011
 short_title: null
-summary: Promove a capitã ENGAER (119832-H) Isabel Alexandra Menau Machado ao posto de major
+summary: Promove a capitã ENGAER ([número]) [nome] ao posto de major
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,10 +104,10 @@ Ocupa vaga em aberto no respectivo quadro especial.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT2010.
 
-Fica colocado na respectiva lista de antiguidades à direita do MAJ ENGAER 119384-J Luís Miguel Mouta Meireles.
+Fica colocado na respectiva lista de antiguidades à direita do MAJ ENGAER [número] [nome].
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-Alfragide, 20 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante Carlos José Tia MGEN/PILAV.
+Alfragide, 20 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante [nome]/PILAV.
 
 204127722

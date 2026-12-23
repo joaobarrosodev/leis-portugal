@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1186808:por
 title: Declaração de Rectificação n.º 541/2010
 short_title: null
-summary: Rectifica o despacho de nomeação de Helena Margarida Ferreira
+summary: Rectifica o despacho de nomeação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por ter sido o despacho n.º 3558/2010 publicado incompleto no Diário da Repúb
 
 Assim, rectifica -se que onde se lê:
 
-«Designo, ao abrigo da alínea p) do n.º 4 do Artigo 13.º dos Estatutos do Instituto Superior Técnico, a Professora Helena Margarida Machado da Silva Ramos Ferreira como presidente do Centro de Estudos de Hidrossistemas (CEHIDRO).»
+«Designo, ao abrigo da alínea p) do n.º 4 do Artigo 13.º dos Estatutos do Instituto Superior Técnico, a Professora [nome] como presidente do Centro de Estudos de Hidrossistemas (CEHIDRO).»
 
 deve ler-se:
 
-«Designo, ao abrigo da alínea p) do n.º 4 do artigo 13.º dos Estatutos do Instituto Superior Técnico, a Professora Helena Margarida Machado da Silva Ramos Ferreira como presidente do Centro de Estudos de Hidrossistemas (CEHIDRO), com efeitos a 21 de Julho de 2009.»
+«Designo, ao abrigo da alínea p) do n.º 4 do artigo 13.º dos Estatutos do Instituto Superior Técnico, a Professora [nome] como presidente do Centro de Estudos de Hidrossistemas (CEHIDRO), com efeitos a 21 de Julho de 2009.»
 
 11 de Março de 2010. - O Presidente, António Manuel da Cruz Serra.
 

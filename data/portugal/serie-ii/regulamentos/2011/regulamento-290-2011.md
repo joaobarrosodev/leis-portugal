@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -552,7 +554,7 @@ O presente regulamento entra em vigor no dia imediato ao da sua publicação no 
 
 Bragança,
 
-O Presidente do IPB, João Alberto Sobrinho Teixeira.
+O Presidente do IPB, [nome].
 
 ## ANEXO I — Calendário indicativo do processo de recrutamento e selecção
 
@@ -752,6 +754,6 @@ e) Actividades de participação em projectos e acções de interesse social.
 
 f) Participação em projectos e organizações nacionais e internacionais de interesse científico, profissional ou cultural.
 
-3 de Maio de 2011. - O Presidente do Instituto Politécnico de Bragança - Prof. Doutor João Alberto Sobrinho Teixeira.
+3 de Maio de 2011. - O Presidente do Instituto Politécnico de Bragança - Prof. [nome].
 
 204637091

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865594691:por
 title: Deliberação n.º 686/2024
 short_title: null
-summary: Designação, em regime de substituição, do licenciado Nelson Macário da Costa para o cargo de direção intermédia de
-  2.º grau de coordenador do Gabinete de Regulação do Transporte de Doentes.
+summary: Designação, em regime de substituição, do licenciado [nome] para o cargo de direção intermédia de 2.º grau de coordenador
+  do Gabinete de Regulação do Transporte de Doentes.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,70 +109,14 @@ Importa, por isso, proceder à designação das(os) Coordenadoras(es) dos Gabine
 
 Assim:
 
-Considerando que, o Licenciado Nelson Macário da Costa, Técnico Superior do mapa de pessoal do INEM, I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Regulação do Transporte de Doentes da Área de Regulação, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante.
+Considerando que, o Licenciado [nome], Técnico Superior do mapa de pessoal do INEM, I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Regulação do Transporte de Doentes da Área de Regulação, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante.
 
-O Conselho Diretivo designou, em regime de substituição, o Licenciado Nelson Macário da Costa, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenador do Gabinete de Regulação do Transporte de Doentes da Área de Regulação, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, o Licenciado [nome], nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenador do Gabinete de Regulação do Transporte de Doentes da Área de Regulação, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Dados Pessoais:
-
-Nelson Macário da Costa
-
-Data de nascimento: 27 de agosto de 1985
-
-Habilitações académicas:
-
-Licenciatura em Gestão no Instituto Superior de Economia e Gestão (ISEG) da Universidade de Lisboa.
-
-Situação e experiência profissional:
-
-Técnico Superior do Gabinete de Logística e Operações do INEM, I. P., área de controlo da atividade de transporte de doentes (desde 2019)
-
-Técnico de Emergência Pré-Hospitalar/Técnico de Ambulância de Emergência no Gabinete de Logística e Operações do INEM, I. P., área de controlo da atividade de transporte de doentes (2011-2019)
-
-Técnico de Ambulância de Emergência no Departamento de Emergência Médica do INEM, I. P. (2010-2011)
-
-Técnico de Ambulância de Emergência na Delegação Regional de Lisboa e Vale do Tejo do INEM, I. P. (2006-2010)
-
-Formação:
-
-Liderança e Gestão de Pessoas, AESE Business School (2023)
-
-Programa de Alta Direção em Instituições de Saúde, AESE Business School (2023)
-
-Gestor de contrato, CEACP - Comité de Estudo e Auditoria da contratação Pública (2021)
-
-Academia de Direção INEM, Mousetrick (2019)
-
-Curso de Qualificação de Auditores Internos da Qualidade, APCER - Associação Portuguesa de Certificação (2016)
-
-Curso de formação Profissional “Auditoria Interno da Qualidade”, SINASE (2010)
-
-Atividades:
-
-Membro do comité de conformidade anticorrupção do INEM, I. P. (desde 2022)
-
-Membro do grupo de trabalho para a conceção e desenvolvimento dos veículos de emergência do INEM, I. P. (desde 2022)
-
-Membro da comissão de melhoria contínua do INEM, I. P. (2022)
-
-Representante do INEM no grupo de trabalho para a área do transporte não urgente de doentes na ACSS (2021)
-
-Vogal da Comissão técnica n.º 210 “Sistemas de emergência e transporte de doentes”, em representação do INEM, no Instituto Português da Qualidade (desde 2016)
-
-Coordenador dos programas de fiscalização e auditoria da atividade de transporte de dentes no INEM, I. P. (desde 2015)
-
-Representante do INEM no grupo de trabalho revisão da regulamentação do transporte de doentes no Ministério da Saúde (2012)
-
-Responsável pelo controlo da atividade de transporte de doentes no INEM, I. P. (desde 2011)
-
-Auditor Interno do sistema de gestão no INEM, I. P. (desde 2011)
-
-Autor do plano de reorganização da rede de ambulâncias de emergência no INEM, I. P. (2011)
-
-Vogal da comissão de seleção de técnicos de ambulância de emergência no INEM, I. P. (2009-2014)
+[…]
 
 317684442

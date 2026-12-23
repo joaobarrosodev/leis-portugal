@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 37/2006. - Por deliberação de 14 de Setembro de 2005 do conselho de administração da Unidade Local de Saúde de Matosinhos, S. A.:
 
-Maria Helena Aroso Costa Belchior, assistente de ginecologia/obstetrícia - autorizada a trabalhar em regime de trinta e cinco horas semanais, a partir de 1 de Dezembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de ginecologia/obstetrícia - autorizada a trabalhar em regime de trinta e cinco horas semanais, a partir de 1 de Dezembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Dezembro de 2005. - O Presidente do Conselho de Administração, Nuno Morujão.

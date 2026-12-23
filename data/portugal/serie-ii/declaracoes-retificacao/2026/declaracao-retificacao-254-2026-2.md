@@ -4,8 +4,7 @@ id: pt:dre:1080130497:por
 title: Declaração de Retificação n.º 254/2026/2
 short_title: null
 summary: Retifica o Despacho n.º 3426/2026, de 17 de março, que renova a comissão de serviço do Cabo-Mor da Guarda Nacional
-  Republicana Paulo Jorge Dinis Rebisco para o exercício de funções no Ponto Único de Contacto para a Cooperação Policial
-  Internacional.
+  [nome] para o exercício de funções no Ponto Único de Contacto para a Cooperação Policial Internacional.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,23 +101,23 @@ Ao abrigo do disposto na alínea f) do n.º 3 do artigo 5.º do anexo i do [Decr
 
 No sumário, onde se lê:
 
-«Renova a comissão de serviço do Cabo-Chefe da Guarda Nacional Republicana Paulo Jorge Dinis Rebisco para o exercício de funções no Ponto Único de Contacto para a Cooperação Policial Internacional.»
+«Renova a comissão de serviço do Cabo-Chefe da Guarda Nacional [nome] para o exercício de funções no Ponto Único de Contacto para a Cooperação Policial Internacional.»
 
 deve ler-se:
 
-«Renova a comissão de serviço do Cabo-Mor da Guarda Nacional Republicana Paulo Jorge Dinis Rebisco para o exercício de funções no Ponto Único de Contacto para a Cooperação Policial Internacional.»
+«Renova a comissão de serviço do Cabo-Mor da Guarda Nacional [nome] para o exercício de funções no Ponto Único de Contacto para a Cooperação Policial Internacional.»
 
 e onde se lê:
 
-«Nestes termos, considerando que o Cabo-Chefe da Guarda Nacional Republicana Paulo Jorge Dinis Rebisco completa os três anos da comissão de serviço no PUC-CPI, ao abrigo das disposições conjugadas dos artigos 2.º, n.º 5, e 5.º, n.º 1 e n.º 2, do [Decreto-Lei n.º 10/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2020-130114092), de 11 de março, e conforme acordado com o comandante-geral da Guarda Nacional Republicana, determino:
+«Nestes termos, considerando que o Cabo-Chefe da Guarda Nacional [nome] completa os três anos da comissão de serviço no PUC-CPI, ao abrigo das disposições conjugadas dos artigos 2.º, n.º 5, e 5.º, n.º 1 e n.º 2, do [Decreto-Lei n.º 10/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2020-130114092), de 11 de março, e conforme acordado com o comandante-geral da Guarda Nacional Republicana, determino:
 
-1 - A renovação da comissão de serviço do Cabo-Chefe da Guarda Nacional Republicana Paulo Jorge Dinis Rebisco, por mais três anos, para o exercício de funções no PUC-CPI.»
+1 - A renovação da comissão de serviço do Cabo-Chefe da Guarda Nacional [nome], por mais três anos, para o exercício de funções no PUC-CPI.»
 
 deve ler-se:
 
-«Nestes termos, considerando que o Cabo-Mor da Guarda Nacional Republicana Paulo Jorge Dinis Rebisco completa os três anos da comissão de serviço no PUC-CPI, ao abrigo das disposições conjugadas dos artigos 2.º, n.º 5, e 5.º, n.º 1 e n.º 2, do [Decreto-Lei n.º 10/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2020-130114092), de 11 de março, e conforme acordado com o comandante-geral da Guarda Nacional Republicana, determino:
+«Nestes termos, considerando que o Cabo-Mor da Guarda Nacional [nome] completa os três anos da comissão de serviço no PUC-CPI, ao abrigo das disposições conjugadas dos artigos 2.º, n.º 5, e 5.º, n.º 1 e n.º 2, do [Decreto-Lei n.º 10/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2020-130114092), de 11 de março, e conforme acordado com o comandante-geral da Guarda Nacional Republicana, determino:
 
-1 - A renovação da comissão de serviço do Cabo-Mor da Guarda Nacional Republicana Paulo Jorge Dinis Rebisco, por mais três anos, para o exercício de funções no PUC-CPI.»
+1 - A renovação da comissão de serviço do Cabo-Mor da Guarda Nacional [nome], por mais três anos, para o exercício de funções no PUC-CPI.»
 
 23 de março de 2026. - O Secretário-Geral Adjunto, Joaquim Cruz.
 

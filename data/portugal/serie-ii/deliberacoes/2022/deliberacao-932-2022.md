@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:192202031:por
 title: Deliberação n.º 932/2022
 short_title: null
-summary: Nomeação do licenciado Rui Manuel Palmeiro Trindade no cargo de coordenador técnico da área dos Sistemas de Informação
-  e Comunicação
+summary: Nomeação do licenciado [nome] no cargo de coordenador técnico da área dos Sistemas de Informação e Comunicação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 932/2022
 
-Torna-se público que o Conselho Diretivo, em 14/07/2022, deliberou nomear o Licenciado Rui Manuel Palmeiro Trindade, no cargo de Coordenador Técnico da área dos Sistemas de Informação e Comunicação, por um período de dois anos, nos termos e para os efeitos consignados no artigo 14.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de março.
+Torna-se público que o Conselho Diretivo, em 14/07/2022, deliberou nomear o Licenciado [nome], no cargo de Coordenador Técnico da área dos Sistemas de Informação e Comunicação, por um período de dois anos, nos termos e para os efeitos consignados no artigo 14.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de março.
 
 19/07/2022. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 

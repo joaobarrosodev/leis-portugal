@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Por ter sido publicado com inexactidão o despacho n.º 23018/2003, publicado no
 
 «5.º - 17
 
-Eduardo Alberto da Silva Gonçalves - 13,3»
+[nome] - 13,3»
 
 deve ler-se:
 
 «Grupo 39 - Informática
 
-Eduardo Alberto da Silva Gonçalves - 13,3»
+[nome] - 13,3»
 
 18 de Abril de 2011. - A Presidente da CAP, Maria Paula Dias da Silva Couto.
 

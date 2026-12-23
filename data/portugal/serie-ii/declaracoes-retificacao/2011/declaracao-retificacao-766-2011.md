@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,31 +94,31 @@ Por ter sido publicado com inexactidão o aviso n.º 9119/2011, inserto no Diár
 
 «Em cumprimento do disposto na alínea a) do n.º 1 do artº. 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na sequência do Procedimento concursal comum na modalidade de contrato de trabalho por tempo indeterminado para a categoria/carreira de Assistente Operacional na área funcional de Motorista de Transportes Colectivos, aberto por aviso n.º 5460/2010, publicado na 2.ª série do Diário da República, n.º 52, de 16 de Março de 2010, homologuei em 30 de Março de 2011 a conclusão com sucesso dos períodos experimentais dos seguintes trabalhadores:
 
-- António Massano Vicente;
+- [nome];
 
-- João António Cardoso Costa;
+- [nome];
 
-- João Tomás da Cruz Batista;
+- [nome];
 
-- Tiago Manuel Martins Hilário;
+- [nome];
 
-- António Manuel Marques Teixeira;
+- [nome];
 
-- José Monteiro Cravo.»
+- [nome].»
 
 deve ler-se:
 
 «Em cumprimento do disposto na alínea a) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e na sequência do procedimento concursal comum na modalidade de contrato de trabalho por tempo indeterminado para a categoria/carreira de assistente operacional na área funcional de motorista de transportes colectivos aberto pelo aviso n.º 5460/2010, publicado na 2.ª série do Diário da República, n.º 52, de 16 de Março de 2010, homologuei em 30 de Março de 2011 a conclusão com sucesso dos períodos experimentais dos seguintes trabalhadores:
 
-- António Massano Vicente;
+- [nome];
 
-- João António Cardoso Costa;
+- [nome];
 
-- João Tomás da Cruz Batista;
+- [nome];
 
-- Tiago Manuel Martins Hilário;
+- [nome];
 
-- António Manuel Marques Teixeira.»
+- [nome].»
 
 18 de Abril de 2011. - O Presidente da Câmara Municipal, Joaquim Carlos Dias Valente.
 

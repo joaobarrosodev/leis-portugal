@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 927/2002
 
-Deliberação n.º 927/2002. - Deliberação de delegação de competências da comissão executiva do Instituto do Emprego e Formação Profissional na delegada regional de Lisboa e Vale do Tejo. - A comissão executiva, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto nos artigos 12.º, n.º 2, e 21.º, n.º 3, do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, no artigo 31.º do seu Estatuto do Pessoal, aprovado pela [Portaria n.º 66/90](https://diariodarepublica.pt/dr/detalhe/portaria/66-1990-335397), de 27 de Janeiro, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, delibera delegar na delegada regional de Lisboa e Vale do Tejo, nomeada em regime de substituição, Dr.ª Maximina Rosa Dias Carapinha Alcobia São Pedro Ribeiro, competência para, no âmbito da respectiva Região, exercer os seguintes poderes:
+Deliberação n.º 927/2002. - Deliberação de delegação de competências da comissão executiva do Instituto do Emprego e Formação Profissional na delegada regional de Lisboa e Vale do Tejo. - A comissão executiva, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto nos artigos 12.º, n.º 2, e 21.º, n.º 3, do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, no artigo 31.º do seu Estatuto do Pessoal, aprovado pela [Portaria n.º 66/90](https://diariodarepublica.pt/dr/detalhe/portaria/66-1990-335397), de 27 de Janeiro, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, delibera delegar na delegada regional de Lisboa e Vale do Tejo, nomeada em regime de substituição, Dr.ª [nome], competência para, no âmbito da respectiva Região, exercer os seguintes poderes:
 
 1 - No âmbito geral:
 

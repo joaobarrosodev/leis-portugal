@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,9 +122,9 @@ Nesse quadro e face à situação de emergência de saúde pública de âmbito i
 
 A Organização para a Cooperação e Desenvolvimento Económico (OCDE), ainda recentemente avisou que o impacto da pandemia da COVID-19 no mundo está a superar as suas piores previsões económicas e pediu um esforço coordenado de governos, autoridades regionais e bancos centrais.
 
-Segundo o secretário-geral da OCDE, Ángel Gurría, a pandemia da COVID-19 é o terceiro choque económico, financeiro e social do século XXI, depois dos atentados do 11 de setembro de 2001, nos Estados Unidos, e da crise financeira global de 2008. Como consequências dos efeitos da COVID-19, Ángel Gurría enumerou a suspensão da produção nos países afetados, com repercussões nas cadeias mundiais de abastecimento, e uma forte quebra no consumo.
+Segundo o secretário-geral da OCDE, [nome], a pandemia da COVID-19 é o terceiro choque económico, financeiro e social do século XXI, depois dos atentados do 11 de setembro de 2001, nos Estados Unidos, e da crise financeira global de 2008. Como consequências dos efeitos da COVID-19, [nome] enumerou a suspensão da produção nos países afetados, com repercussões nas cadeias mundiais de abastecimento, e uma forte quebra no consumo.
 
-Também o ex-ministro Augusto Mateus, strategic consultant da EY Parthenon, afirmou recentemente que "estamos perante uma crise económica de proporções nunca antes vistas, cujo alcance total ainda não é totalmente conhecido, mas cujos impactos económicos têm o potencial de ser mais negativos do que tem vindo a ser avançado". "As respostas de política pública terão de ser corajosas e não se ficar pelos instrumentos convencionais, sendo importante que se perceba que, ao contrário do que alguns parecem acreditar, estamos perante uma realidade bastante distinta da de uma economia de guerra", acrescenta.
+Também o ex-ministro [nome], strategic consultant da EY Parthenon, afirmou recentemente que "estamos perante uma crise económica de proporções nunca antes vistas, cujo alcance total ainda não é totalmente conhecido, mas cujos impactos económicos têm o potencial de ser mais negativos do que tem vindo a ser avançado". "As respostas de política pública terão de ser corajosas e não se ficar pelos instrumentos convencionais, sendo importante que se perceba que, ao contrário do que alguns parecem acreditar, estamos perante uma realidade bastante distinta da de uma economia de guerra", acrescenta.
 
 É neste âmbito que surge a necessidade de criação do Fundo de Apoio à Coesão Social e ao Desenvolvimento Económico da Região de Leiria (FARLEI), destinado a apoiar a recuperação da atividade económica e a minimizar os efeitos sociais da grave crise pós COVID-19.
 

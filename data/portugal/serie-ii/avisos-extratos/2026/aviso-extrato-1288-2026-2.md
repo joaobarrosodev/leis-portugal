@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 Período experimental do vínculo de emprego público no âmbito do Procedimento concursal comum para a constituição de relação jurídica de emprego público, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, tendo em vista o preenchimento de um posto de trabalho da carreira/categoria de Técnico Superior - área de Educação Social.
 
-Bruno Miguel de Moura Ferreira, Presidente da Câmara Municipal de Mondim de Basto, no uso da competência própria prevista na alínea a) do n.º 2 do artigo 35.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos termos do n.º 6 do artigo 46.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, homologa a conclusão, com sucesso, do período experimental da Técnica Superior Ana Cláudia da Costa Brites, plasmada na Ata n.º 2 que remete para uma avaliação final de 18 valores.
+Bruno Miguel de Moura Ferreira, Presidente da Câmara Municipal de Mondim de Basto, no uso da competência própria prevista na alínea a) do n.º 2 do artigo 35.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos termos do n.º 6 do artigo 46.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, homologa a conclusão, com sucesso, do período experimental da Técnica Superior [nome], plasmada na Ata n.º 2 que remete para uma avaliação final de 18 valores.
 
 12 de janeiro de 2026. - O Presidente da Câmara Municipal, Bruno Miguel de Moura Ferreira.
 

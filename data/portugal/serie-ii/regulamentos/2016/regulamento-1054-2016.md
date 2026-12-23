@@ -47,7 +47,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:877328129:por#art-11'
     detail: É revogado o [Regulamento n.º 1054/2016] (Regulamento das Delegações Distritais e Insulares), publicado no Diário
       da República, 2.ª série, n.º 223, 21 de novembro de 2016.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,6 +238,6 @@ Em tudo o que o presente Regulamento for omisso, aplicar-se-á o Estatuto da Ord
 
 2 - É revogado o Regulamento das Delegações Distritais, aprovado pelo conselho diretivo nacional, na reunião de 25 de fevereiro de 1999 e alterado pelo conselho diretivo nacional, em 22 de junho de 2001.
 
-8 de outubro de 2016. - O Presidente da Mesa da Assembleia de Representantes, Engenheiro Fernando Ferreira Santo. - A Vice-Presidente da Mesa da Assembleia de Representantes, Engenheira Maria Teresa C. P. da Silva Ponce de Leão (em substituição, Engenheiro Gerardo José Sampaio Silva Saraiva de Meneses). - A Secretária da Mesa da Assembleia de Representantes, Engenheira Maria Helena Pêgo Terêncio.
+8 de outubro de 2016. - O Presidente da Mesa da Assembleia de Representantes, Engenheiro Fernando Ferreira Santo. - A Vice-Presidente da Mesa da Assembleia de Representantes, Engenheira Maria Teresa C. P. da Silva Ponce de Leão (em substituição, Engenheiro [nome]). - A Secretária da Mesa da Assembleia de Representantes, Engenheira Maria Helena Pêgo Terêncio.
 
 210016057

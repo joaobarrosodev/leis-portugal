@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 119/2003 - AP. - Por deliberação de 5 de Dezembro de 2002 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Manuel António Gomes Ventura, técnico superior de 2.ª classe, do quadro de pessoal do Serviço de Prevenção e Tratamento da Toxicodependência/Direcção Regional do Centro - autorizada a manutenção da acumulação de funções no Centro de Atendimento de Jovens, no regime de nove horas semanais, pelo prazo de um ano. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico superior de 2.ª classe, do quadro de pessoal do Serviço de Prevenção e Tratamento da Toxicodependência/Direcção Regional do Centro - autorizada a manutenção da acumulação de funções no Centro de Atendimento de Jovens, no regime de nove horas semanais, pelo prazo de um ano. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Dezembro de 2002. - O Coordenador, Fernando José Lopes de Almeida.

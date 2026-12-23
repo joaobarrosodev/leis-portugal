@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1037828:por
 title: Deliberação n.º 330/2007
 short_title: null
-summary: Nomeação das assistentes graduadas de psiquiatria Rosa Idalina Tavares da Encarnação e Maria Cristina de Castro Brito
-  Paz de Amorim
+summary: Nomeação das assistentes graduadas de psiquiatria [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 330/2007
 
-Por deliberação do conselho de administração de 20 de Dezembro de 2006, foram Rosa Idalina Tavares da Encarnação e Maria Cristina de Castro Brito Paz de Amorim, assistentes graduadas de psiquiatria, nomeadas definitivamente, precedendo concurso, assistente graduadas de psiquiatria do quadro de pessoal deste Hospital, com efeitos a partir de 1 de Fevereiro de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 20 de Dezembro de 2006, foram [nome], assistentes graduadas de psiquiatria, nomeadas definitivamente, precedendo concurso, assistente graduadas de psiquiatria do quadro de pessoal deste Hospital, com efeitos a partir de 1 de Fevereiro de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Fevereiro de 2007. - O Presidente do Conselho de Administração, António Alfredo de Sá Leuschner Fernandes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ validation:
 
 # Deliberação n.º 1198/2022
 
-Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., de 13 de outubro de 2022 e nos termos do disposto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, republicado pelo [Decreto-Lei n.º 137/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2013-500071), de 7 de outubro e alterado pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro, foram designados Vogais do Conselho Clínico e de Saúde do Agrupamento de Centros de Saúde Algarve III - Sotavento, Catarina José Rodrigues Gouveia, Assistente da Carreira Médica de Saúde Pública, com efeitos a 7 de outubro de 2022, Maria Natália de Oliveira Santos Fadigas Perestrelo, Enfermeira, habilitada com o título de especialista em Saúde Comunitária, com efeitos a 3 de maio de 2022 e Maria Manuela Pedro Gonçalves, Técnica Superior da área de Serviço Social, com efeitos a 3 de maio de 2022, pelo período de três anos, ratificando todos os atos praticados até à presente data, cujas notas curriculares se anexam.
+Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., de 13 de outubro de 2022 e nos termos do disposto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, republicado pelo [Decreto-Lei n.º 137/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2013-500071), de 7 de outubro e alterado pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro, foram designados Vogais do Conselho Clínico e de Saúde do Agrupamento de Centros de Saúde Algarve III - Sotavento, [nome], Assistente da Carreira Médica de Saúde Pública, com efeitos a 7 de outubro de 2022, [nome], Enfermeira, habilitada com o título de especialista em Saúde Comunitária, com efeitos a 3 de maio de 2022 e [nome], Técnica Superior da área de Serviço Social, com efeitos a 3 de maio de 2022, pelo período de três anos, ratificando todos os atos praticados até à presente data, cujas notas curriculares se anexam.
 
-Catarina José Rodrigues Gouveia
+[nome]
 
 Formação Académica e Profissional
 
@@ -126,11 +128,11 @@ Durante o triénio 2017 e 2021 fez parte da Comissão de Médicos Internos de Sa
 
 Desde 2021 é membro da Mesa de Assembleia Geral da Associação Nacional dos Médicos de Saúde Pública.
 
-Maria Natália de Oliveira Santos Fadigas Perestrelo
+[nome]
 
-Data de Nascimento, 24 de fevereiro de 1962
+Data de Nascimento, [data]
 
-Enfermeira Especialista em Enfermagem Comunitária com Competências Acrescidas Avançada em Gestão, com Cédula Profissional na Ordem dos Enfermeiros n.º 24656.
+Enfermeira Especialista em Enfermagem Comunitária com Competências Acrescidas Avançada em Gestão, com Cédula Profissional na Ordem dos Enfermeiros n.º [número].
 
 Habilitações Académicas
 
@@ -140,7 +142,7 @@ Grau de Mestre em Enfermagem Comunitária- Universidade de Évora, em dezembro d
 
 Curso de Pós-licenciatura em Especialização em Enfermagem Comunitária- Universidade de Évora, em janeiro de 2010;
 
-Licenciatura em Enfermagem- Escola Superior de Enfermagem de D. Ana Guedes, em março de 2003;
+Licenciatura em Enfermagem- Escola Superior de Enfermagem de [nome], em março de 2003;
 
 Curso de Enfermagem Geral- Escola Superior de Enfermagem Calouste Gulbenkian de Braga, em dezembro de 1989.
 
@@ -166,9 +168,9 @@ Membro de Júris nomeados por deliberação do Conselho Diretivo da ARS Algarve,
 
 Por deliberação do Conselho Diretivo da ARS Algarve, I. P., nomeado Avaliador para o processo de avaliação profissional por ponderação curricular no âmbito do SIADAP 3 - Enfermagem, relativo ao biénio 2015/2016.
 
-Maria Manuela Pedro Gonçalves
+[nome]
 
-Nascida a 1 de novembro de 1961
+Nascida a [data]
 
 Natural de Vila Nova de Cacela - Vila Real Stº António
 
@@ -182,7 +184,7 @@ Curso PACES TEAM - Programa Avançado para Conselhos Clínicos dos ACES (2009-20
 
 Experiência profissional:
 
-Em janeiro 1999 colocada como Técnica Superior de Serviço Social nos Centro de Saúde de Vila Rela Stº António e Castro Marim
+Em janeiro 1999 colocada como Técnica Superior de Serviço Social nos Centro de Saúde de Vila Rela Stº [nome]
 
 2022 - Vogal do Conselho Clínico e da Saúde do ACES Algarve III - Sotavente por períodos de 3 anos consecutivos por deliberação do Conselho Diretivo da Administração Regional de Saúde do Algarve, IP, datada a 15/04/2009 com efeitos à data deliberação.
 
@@ -194,7 +196,7 @@ Em janeiro 1999 colocada como Técnica Superior de Serviço Social nos Centro de
 
 1999-2009 Responsável do Gabinete do Utente do Centro de Saúde de Vila Real de Stº António
 
-2006/2007 e 2010/2011 -Orientadora e tutora de estágios de Serviço Social nos Centro de Saúde de Vila Real de Stº António e Tavira no âmbito do programa de estágios profissionais da administração Pública PEPAC
+2006/2007 e 2010/2011 -Orientadora e tutora de estágios de Serviço Social nos Centro de Saúde de Vila Real de Stº [nome] no âmbito do programa de estágios profissionais da administração Pública PEPAC
 
 Gestora do Manual da Qualidade na receção e admissão da utente no SAP
 

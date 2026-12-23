@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 929/2006
 
-Por deliberação do conselho de administração de 3 de Maio de 2006, foi autorizada a acumulação de funções a José da Conceição César Osório, enfermeiro graduado, no Estabelecimento Prisional Regional de Lamego.
+Por deliberação do conselho de administração de 3 de Maio de 2006, foi autorizada a acumulação de funções a [nome], enfermeiro graduado, no Estabelecimento Prisional Regional de Lamego.
 
 9 de Junho de 2006. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

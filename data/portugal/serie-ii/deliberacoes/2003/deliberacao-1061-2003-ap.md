@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1061/2003 - AP. - Por deliberações dos conselhos de administração das Administrações Regionais de Saúde de Lisboa e Vale do Tejo e do Centro de 18 de Junho e de 19 de Maio de 2003, respectivamente, com a concordância da administradora-delegada do Centro Hospitalar das Caldas da Rainha no seu despacho de 12 de Abril de 2003 e do administrador hospitalar do Hospital de São José no seu despacho de 29 de Janeiro de 2003:
 
-Maria Saudade Morgado Manuel Fernandes, auxiliar de acção médica principal - autorizada a transferência para o Centro Hospitalar das Caldas da Rainha ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica principal - autorizada a transferência para o Centro Hospitalar das Caldas da Rainha ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Julho de 2003. - O Presidente do Conselho de Administração, Vasco Rui Rodrigues de Noronha Trancoso.

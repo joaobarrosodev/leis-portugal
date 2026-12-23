@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 «[...] no período compreendido entre 1 a 30 de Setembro de 2009:
 
-Maria Manuela Ferreira de Freitas Costa, Assistente Graduada de Medicina Geral e Familiar, em 1-9-2009 - Escalão 2 Índice 160.
+[nome], Assistente Graduada de Medicina Geral e Familiar, em 1-9-2009 - Escalão 2 Índice 160.
 
-Jacinta Maria Teixeira Moura Cunha, Assistente Operacional, em 1-9-2009 - Entre 8.ª e a 9.ª Posição Remuneratória.»
+[nome], Assistente Operacional, em 1-9-2009 - Entre 8.ª e a 9.ª Posição Remuneratória.»
 
 deve ler-se:
 
 «[...] no período compreendido entre 1 de Setembro e 30 de Outubro de 2009:
 
-Jacinta Maria Teixeira Moura Cunha, assistente operacional, em 1 de Setembro de 2009 - entre a 8.ª e a 9.ª posição remuneratória.
+[nome], assistente operacional, em 1 de Setembro de 2009 - entre a 8.ª e a 9.ª posição remuneratória.
 
-Maria Manuela Ferreira de Freitas Costa, assistente graduada de medicina geral e familiar, em 1 de Outubro de 2009 - escalão 2, índice 160.»
+[nome], assistente graduada de medicina geral e familiar, em 1 de Outubro de 2009 - escalão 2, índice 160.»
 
 10 de Novembro de 2009. - A Directora do Departamento de Recursos Humanos, Maria de Lurdes Andrade.
 

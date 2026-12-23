@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 135/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Jean Mourão Oliveira | 17/02/1980 |
-| Claudete de Assis Carvalho | 21/08/1977 |
-| Monise Macedo Batista Catarina | 10/05/1972 |
-| Ernande Ferreira Gomes | 09/11/1990 |
-| Sonia Maria Brum da Costa | 27/12/1963 |
-| Alessandra Ferreira Martins | 01/08/1983 |
-| Washington Santos de Freitas | 25/02/1989 |
-| Rodolfo Xavier Gonçalves | 26/06/1991 |
-| Geraldo Antônio Dias Pinto Júnior | 05/01/1987 |
-| João Barbosa da Silva | 20/10/1978 |
-| Dean Jeferson Soares | 13/09/1979 |
-| Kristiane Karina Fontes Arcieri | 13/04/1970 |
-| Marco Aurelio Lima de Carvalho | 08/11/1970 |
-| Bruno Kawan Antônio da Silveira | 13/04/1998 |
-| Andressa Bezerra Pereira | 05/02/2002 |
-| Airton Silva Mesquita Filho | 04/06/1998 |
-| Delman Carvalho | 22/08/1973 |
-| Julio Cezar de Moraes Villar | 19/03/1988 |
-| Gildazio Silva de Souza | 07/09/1994 |
-| Rizia Lopes de Oliveira | 13/10/1978 |
-| Talles Eduardo de Lima | 16/04/1990 |
-| Lauriane Batista Diniz | 04/10/1991 |
-| Natalia Ribeiro Aguiar | 06/07/1987 |
-| Alan Chaves da Silva | 22/12/1990 |
-| César Carlos de Oliveira de Souza | 29/09/1989 |
-| Felipe Nishimoto Lopes | 20/07/1993 |
-| Francisca Flavia Souto de Souza | 16/09/1975 |
-| Maria Aparecida Queiroz | 05/06/1982 |
-| Fernando Vinicius Nunes dos Santos | 20/03/1989 |
-| José Luiz da Silva | 16/05/1986 |
-| Waldirene de Souza Moura | 27/04/1979 |
-| Jair Gustavo Martins Quirino | 27/07/1994 |
-| Taisa da Silva santana Rodrigues | 17/06/1987 |
-| Francielle Pinheiro Ferreira | 28/12/1992 |
-| Dirlis Fernandes da Silva | 04/06/1998 |
-| Michelle Leite Navarro | 29/11/1974 |
-| Camila Santos Fernandes | 07/11/1998 |
-| Maksuel dos Santos da Silva | 09/12/1987 |
-| Aline Vaz Batista Soares | 31/08/1990 |
-| Marcelo Batista Lima | 07/02/1982 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 1 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

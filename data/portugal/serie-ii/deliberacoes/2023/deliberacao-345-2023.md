@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 345/2023
 
-Em reunião ordinária, realizada no dia 2 de fevereiro de 2023, em que estiveram presentes todos os seus membros, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua versão atualizada, e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua versão atualizada, delibera delegar, com a faculdade de subdelegar, nos Diretores Executivos (DE) dos Centros de Educação e Desenvolvimento (CED) de Santa Clara, Raquel Menezes Carvalho Mendes de Campos Trindade, de CED Santa Catarina, Maria Leonor Gonçalves Fechas, do CED Jacob Rodrigues Pereira, António José Lopes Ferreira, do CED D. Maria Pia, Manuel António Ramalho Ventura, do CED D. Nuno Álvares Pereira, Maria Isabel Arruda de Sá, do CED Nossa Senhora da Conceição, Ana Mafalda Sardinha Freitas Caetano Nunes, do CED Pina Manique, Maria Teresa Pereira Coelho, do CED António Aurélio da Costa Ferreira, Sónia Cristina Raposo dos Santos Esperto, a competência para, no âmbito de atuação dos respetivos CED, a prática dos seguintes atos:
+Em reunião ordinária, realizada no dia 2 de fevereiro de 2023, em que estiveram presentes todos os seus membros, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua versão atualizada, e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua versão atualizada, delibera delegar, com a faculdade de subdelegar, nos Diretores Executivos (DE) dos Centros de Educação e Desenvolvimento (CED) de Santa Clara, [nome], de [nome], [nome], do [nome], [nome], do [nome], [nome], do [nome] Nuno Álvares Pereira, [nome], do [nome] Senhora da Conceição, [nome], do [nome], [nome], do [nome], [nome], a competência para, no âmbito de atuação dos respetivos CED, a prática dos seguintes atos:
 
 1 - Em matéria de gestão de Recursos Humanos, e desde que observados os condicionalismos legais, os regulamentos aplicáveis e as orientações do Conselho Diretivo sobre a matéria:
 
@@ -121,13 +123,13 @@ Em reunião ordinária, realizada no dia 2 de fevereiro de 2023, em que estivera
 
 5 - Deliberou ainda o Conselho Diretivo delegar:
 
-5.1 - Na Diretora do Departamento de Apoio à Coordenação (DAC), Sandra Isabel Silva Veiga, no Diretor do Departamento de Serviços Partilhados (DSP), Álvaro Eduardo da Costa Amaral, na Diretora de Unidade de Qualidade e Auditoria (UQA), Margarida de Menezes Marcão Cavalheiro das Neves, na Diretora de Unidade de Recursos Humanos (URH), Cláudia Marisa do Nascimento Barquinha Tavares Matos Silva e no Diretor da Unidade de Assuntos Jurídicos e Contencioso (UAJC), Nelson José dos Santos Alves, a competência para, no âmbito de atuação das respetivas direções e unidades praticarem os atos referidos nos pontos 1. e 2. da presente deliberação.
+5.1 - Na Diretora do Departamento de Apoio à Coordenação (DAC), [nome], no Diretor do Departamento de Serviços Partilhados (DSP), [nome], na Diretora de Unidade de Qualidade e Auditoria (UQA), [nome], na Diretora de Unidade de Recursos Humanos (URH), [nome] e no Diretor da Unidade de Assuntos Jurídicos e Contencioso (UAJC), [nome], a competência para, no âmbito de atuação das respetivas direções e unidades praticarem os atos referidos nos pontos 1. e 2. da presente deliberação.
 
-5.2 - No Diretor de Departamento de Serviços Partilhados, Álvaro Eduardo da Costa Amaral, em matéria de despesa e contratação pública, a competência para a prática de todos os atos referidos no ponto 2. da presente deliberação com empreitadas de obras públicas, até ao montante de (euro) 20.000,00 e com todos os procedimentos de locação e aquisição de bens e serviços independentemente da área de atuação do Departamento que dirige, até ao mesmo limite de (euro) 20.000,00 e a competência para praticar os atos referidos nos pontos 3. e 4. da presente deliberação.
+5.2 - No Diretor de Departamento de Serviços Partilhados, [nome], em matéria de despesa e contratação pública, a competência para a prática de todos os atos referidos no ponto 2. da presente deliberação com empreitadas de obras públicas, até ao montante de (euro) 20.000,00 e com todos os procedimentos de locação e aquisição de bens e serviços independentemente da área de atuação do Departamento que dirige, até ao mesmo limite de (euro) 20.000,00 e a competência para praticar os atos referidos nos pontos 3. e 4. da presente deliberação.
 
-5.3 - No Diretor do Centro Cultural Casapiano (CCC), João Francisco Marinho Louro a competência para a prática de todos os atos referidos nos pontos 1. a 3. da presente deliberação.
+5.3 - No Diretor do Centro Cultural Casapiano (CCC), [nome] a competência para a prática de todos os atos referidos nos pontos 1. a 3. da presente deliberação.
 
-5.4 - No Diretor da UAJC, Nelson José dos Santos Alves, a competência para a autorizar as despesas relacionadas com custas judiciais, taxas de justiça e pedidos de certidões no âmbito dos processos judiciais em que o CPL, I. P. seja parte, até ao montante de (euro) 750,00.
+5.4 - No Diretor da UAJC, [nome], a competência para a autorizar as despesas relacionadas com custas judiciais, taxas de justiça e pedidos de certidões no âmbito dos processos judiciais em que o CPL, I. P. seja parte, até ao montante de (euro) 750,00.
 
 6 - O presente despacho produz efeitos imediatos, ficando ratificados todos os atos praticados pelos referidos dirigentes que se incluam no âmbito da presente delegação, desde o dia 15 de dezembro de 2022.
 

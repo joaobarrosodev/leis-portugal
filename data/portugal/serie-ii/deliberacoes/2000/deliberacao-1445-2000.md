@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1445/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo e despacho do director dos Serviços de Recursos Humanos da Direcção Regional de Educação do Alentejo de 30 de Maio e de 21 de Julho de 2000, respectivamente:
 
-Maria Violante Gama Caldeira Barroso, professora do 1.º ciclo do ensino básico do quadro da Escola Básica 1 de Degolados - requisitada, no ano lectivo 2000-2001, para o exercício de funções no no Centro Regional de Segurança Social do Alentejo, com efeitos a partir de 1 de Setembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], professora do 1.º ciclo do ensino básico do quadro da Escola Básica 1 de Degolados - requisitada, no ano lectivo 2000-2001, para o exercício de funções no no Centro Regional de Segurança Social do Alentejo, com efeitos a partir de 1 de Setembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Novembro de 2000. - O Presidente do Conselho Directivo, José Eliseu Pinto.

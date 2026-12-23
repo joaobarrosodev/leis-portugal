@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 262/2000 (2.ª série)
 
-Declaração n.º 262/2000 (2.ª série). - Sob proposta do coordenador responsável da unidade de I&D, IBILI, Prof. Doutor João José Pedroso de Lima, no uso dos poderes que me foram delegados como presidente do conselho directivo da Faculdade de Medicina da Universidade de Coimbra, por despacho do reitor da Universidade de Coimbra, publicado no Diário da República, 2.ª série, n.º 104, de 5 de Maio de 2000, subdelego no Prof. Doutor João José Pedroso de Lima competência para autorizar a realização de despesas com aquisição de bens e serviços dentro do orçamento do financiamento plurianual da FCT, até ao montante de 2 500 000$00, e para pagamento das mesmas, até ao montante de 1 000 000$00.
+Declaração n.º 262/2000 (2.ª série). - Sob proposta do coordenador responsável da unidade de I&D, IBILI, Prof. [nome], no uso dos poderes que me foram delegados como presidente do conselho directivo da Faculdade de Medicina da Universidade de Coimbra, por despacho do reitor da Universidade de Coimbra, publicado no Diário da República, 2.ª série, n.º 104, de 5 de Maio de 2000, subdelego no Prof. [nome] competência para autorizar a realização de despesas com aquisição de bens e serviços dentro do orçamento do financiamento plurianual da FCT, até ao montante de 2 500 000$00, e para pagamento das mesmas, até ao montante de 1 000 000$00.
 
 12 de Julho de 2000. - O Presidente do Conselho Directivo, José G. F. Cunha Vaz.

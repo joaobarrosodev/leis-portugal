@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 # Edital n.º 288/2004 (2.ª série) - AP
 
-Edital n.º 288/2004 (2.ª série) - AP. - Após discussão pública, em cumprimento do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e no seguimento da proposta da Câmara Municipal, nos termos da alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, foi aprovado, em sessão ordinária da Assembleia Municipal datada de 27 de Fevereiro de 2004, o Regulamento Espaço Internet de Vinhais, o qual entra em vigor 15 dias após a sua publicação.
+Edital n.º 288/2004 (2.ª série) - AP. - Após discussão pública, em cumprimento do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e no seguimento da proposta da Câmara Municipal, nos termos da alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, foi aprovado, em sessão ordinária da Assembleia Municipal datada de 27 de Fevereiro de 2004, o Regulamento Espaço Internet [nome], o qual entra em vigor 15 dias após a sua publicação.
 
 16 de Março de 2004. - O Presidente da Câmara, José Carlos Taveira.
 
-Espaço Internet de Vinhais
+Espaço Internet [nome]
 
 Introdução
 
@@ -166,9 +168,9 @@ a) O espaço internet vinhais (EIV) da Câmara Municipal de Vinhais (CMV) tem co
 
 b) Trata-se de um espaço público, de acesso gratuito a novas tecnologias e inclui uma vertente de oferta de formação, tendo como objectivo a aquisição de competências básicas em tecnologias de informação.
 
-c) As regras definidas neste documento aplicam-se a todos os que utilizem os recursos informáticos disponíveis no Espaço Internet Vinhais.
+c) As regras definidas neste documento aplicam-se a todos os que utilizem os recursos informáticos disponíveis no Espaço [nome].
 
-d) Considera-se os serviços de informática (SI) da Câmara Municipal de Vinhais, como o responsável pela gestão dos recursos existentes no Espaço Internet Vinhais.
+d) Considera-se os serviços de informática (SI) da Câmara Municipal de Vinhais, como o responsável pela gestão dos recursos existentes no Espaço [nome].
 
 Recursos disponibilizados
 
@@ -202,11 +204,11 @@ Este espaço é de todo e sobretudo dos que o utilizam. Assim, serão os própri
 
 a) Condições de acesso:
 
-O acesso aos recursos disponibilizados no Espaço Internet Vinhais é gratuito;
+O acesso aos recursos disponibilizados no Espaço [nome] é gratuito;
 
-O funcionamento do Espaço Internet Vinhais está limitado ao horário afixado mensalmente por edital);
+O funcionamento do Espaço [nome] está limitado ao horário afixado mensalmente por edital);
 
-O direito de acesso a um equipamento do Espaço Internet Vinhais é pessoal e intransferível;
+O direito de acesso a um equipamento do Espaço [nome] é pessoal e intransferível;
 
 O acesso para cada utilizador está limitado a noventa minutos por turno (manhã, tarde ou noite), salvo se não houver lista de espera;
 
@@ -236,7 +238,7 @@ Os serviços de informática reservam-se o direito de apagar qualquer documento 
 
 Para efectuar downloads de ficheiros a partir da internet está instalado nos PC's o software gozilla o qual permite recuperar downloads interrompidos bem como aumentar a rapidez dos mesmos. Ao efectuar downloads os ficheiros devem ser guardados na pasta "Meus documentos". Só em casos excepcionais pode ser feito o download de ficheiros com tamanho superior a 1 MB;
 
-Salvo os casos citados abaixo, em nenhuma situação deverá um utilizador ligar ou desligar um equipamento do Espaço Internet Vinhais;
+Salvo os casos citados abaixo, em nenhuma situação deverá um utilizador ligar ou desligar um equipamento do Espaço [nome];
 
 Os primeiros utilizadores que utilizarem os computadores pessoais e no caso destes se encontrarem desligados, devem ligá-los de maneira apropriada antes do seu uso;
 
@@ -248,17 +250,17 @@ d) Respeito dos princípios de funcionamento:
 
 O uso de contas às quais ele não tem acesso legítimo;
 
-Interromper o funcionamento da rede do Espaço Internet Vinhais ou de um equipamento ligado à mesma;
+Interromper o funcionamento da rede do Espaço [nome] ou de um equipamento ligado à mesma;
 
 Aceder a informações privadas a outro utilizador;
 
 Modificar, destruir ou copiar arquivos de outro utilizador;
 
-Impedir ou limitar um outro utilizador no acesso da rede do Espaço Internet Vinhais;
+Impedir ou limitar um outro utilizador no acesso da rede do Espaço [nome];
 
 Interceptar qualquer comunicação entre dois utilizadores.
 
-Os utilizadores não podem usar os meios disponíveis no Espaço Internet Vinhais para transmitir, distribuir ou guardar materiais que:
+Os utilizadores não podem usar os meios disponíveis no Espaço [nome] para transmitir, distribuir ou guardar materiais que:
 
 Violem qualquer lei aplicável;
 
@@ -276,15 +278,15 @@ a) Limpeza e cuidado:
 
 O local onde se encontram os equipamentos deve ser mantido limpo e ordenado;
 
-O utilizador não deverá fumar, comer ou beber na sala do Espaço Internet Vinhais;
+O utilizador não deverá fumar, comer ou beber na sala do Espaço [nome];
 
 b) Ordem e silêncio:
 
 Os utilizadores que estiverem dentro das salas onde se encontram os equipamentos devem evitar de fazer barulho, permitindo a concentração dos outros;
 
-Todo o tipo de diversão electrónica deve ser evitada, para não perturbar a ordem do local e para não desperdiçar a rede do Espaço Internet Vinhais com actividades que não são do interesse do Espaço Internet Vinhais.
+Todo o tipo de diversão electrónica deve ser evitada, para não perturbar a ordem do local e para não desperdiçar a rede do Espaço [nome] com actividades que não são do interesse do Espaço [nome].
 
-c) E-mail - os utilizadores não podem usar os meios disponíveis no Espaço Internet Vinhais para:
+c) E-mail - os utilizadores não podem usar os meios disponíveis no Espaço [nome] para:
 
 Enviar mensagens de e-mail que são excessivas e ou pretendem molestar ou aborrecer outros;
 
@@ -298,7 +300,7 @@ Enviar ou receber e-mails que violem as políticas de utilização aceitáveis d
 
 d) MIRC - é esperado das pessoas, que utilizam o MIRC, como meio de comunicação, um comportamento responsável, digno e respeitoso para com os outros utilizadores, mesmo participando de um ambiente virtual onde não há regras específicas.
 
-e) Os utilizadores estão proibidos - de violar ou tentar violar a segurança da rede do Espaço Internet Vinhais, incluindo:
+e) Os utilizadores estão proibidos - de violar ou tentar violar a segurança da rede do Espaço [nome], incluindo:
 
 Aceder a dados a que não é previsto ter acesso, ou aceder a um servidor ou conta a que o utilizador não está autorizado;
 
@@ -310,11 +312,11 @@ Forjar qualquer cabeçalho de pacote TCP/IP, ou qualquer parte da informação d
 
 Agir de forma a obter serviços a que o utilizador não tem direito.
 
-f) Os funcionários que prestam serviços no Espaço Internet Vinhais deverão ser respeitados e suas solicitações acatadas, quando visarem o bom andamento das actividades.
+f) Os funcionários que prestam serviços no Espaço [nome] deverão ser respeitados e suas solicitações acatadas, quando visarem o bom andamento das actividades.
 
-g) Os serviços de informática da CMV não monitorizam permanentemente a rede do Espaço Internet Vinhais, mas reservam-se o direito de o fazer.
+g) Os serviços de informática da CMV não monitorizam permanentemente a rede do Espaço [nome], mas reservam-se o direito de o fazer.
 
-h) É mantido no Espaço Internet Vinhais um livro onde poderão ser registradas as ocorrências e sugestões por parte de quem desejar.
+h) É mantido no Espaço [nome] um livro onde poderão ser registradas as ocorrências e sugestões por parte de quem desejar.
 
 Fiscalização
 

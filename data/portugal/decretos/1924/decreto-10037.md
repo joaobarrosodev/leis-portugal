@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10037-1924-546632
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10037-1924-546632
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/19100/11241125.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:37:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aee9f319f300a067750b367083327f61b637b07c571dbce0e516cfbbfce02501
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:37:39Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10037
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/19100/11241125.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/19100/11241125.pdf)
+
+Considerando que o movimento judicial na comarca de Felgueiras não justifica a existência de quatro ofícios de escrivães de direito; i
+
+Considerando que se acha vago o lugar de escrivão substituto do terceiro ofício, existindo, porém, o escrivão substituído do mesmo ofício e provido o respectivo lugar de oficial de diligências com oficial substituto e com oficial substituído, existindo ainda oficiais de diligências substituto e substituído no primeiro ofício da mesma comarca, cumprindo providenciar de forma a harmonizar a - situação econômica dos funcionários com as necessidades, e regularidade do serviço; e
+
+Atendendo ao parecer do Conselho Superior Judiciário, favorável à extinção de um dos ofícios ;
+
+Hei por bem, sob proposta do Ministro da Justiça é dos Cultos, e fundado no artigo 1.º da lei n.º 1:344, de 26 de Agosto de 1922, decretar o seguinte: .
+
+Artigo 1.º E extinto o actual terceiro ofício de eserivão do juízo de direito da comarca de Felgueiras, de-1125 Dr et te O e e e e Sa pe mt vendo o arquivo do respectivo cartório ser distribuido pelos três ofícios restantes, passando o actual quarto oficio a denominar-se terceiro e conservando os outros as mesmas denominações.
+
+Art. 2.º O actual escrivão substituído do oficio agora extinto ficará percebendo um oitavo dos emolumentos que devessem ser contados aos três-escrivães dos ofícios que ficam subsistindo, devendo fazer-se a respectiva discriminação em todas as contas dos processos e papéis avulsos. :
+
+Art. 3.º Emquanto existirem providos os quatro lugares de oficiais de diligências do juízo de direito da comarca de Felgueiras será o serviço dos três cartórios pertencente aos oficiais de diligências distribuído igualmente pelos quatro, conforme determinação do juiz de direito da mesma comarca, continuando a comparticipar os oficiais substituídos nos emolumentos que deveriam ser contados aos respectivos substitutos.
+
+Art. 4.º Será provido como substituto na primeira vaga de oficial de diligências que se der em qualquer dos ofícios que ficam existindo, sem prejuízo dos direitos do respectivo substituído, o actual oficial substituto do oficio extinto, se ainda então estiver ao serviço.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Ministro da Justiça e dos Cultos assim o tenha en tendido e faça executar. Paços do Govêrno da República, 25 de Agosto de 1924. — ManvuEL TEIXEIRA GOmes — João Catanho de Meneses.

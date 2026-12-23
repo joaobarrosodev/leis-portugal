@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,7 +206,7 @@ O presente Regulamento estabelece as regras a que obedece o serviço de abasteci
 
 ###### Artigo 3.º — Âmbito
 
-O presente Regulamento aplica-se em toda a área do Município de Trancoso às atividades de ­conceção, projeto, construção e exploração dos sistemas públicos e prediais de abastecimento de água.
+O presente Regulamento aplica-se em toda a área do Município de Trancoso às atividades de conceção, projeto, construção e exploração dos sistemas públicos e prediais de abastecimento de água.
 
 ###### Artigo 4.º — Legislação aplicável
 
@@ -226,13 +228,13 @@ g) A [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366
 
 h) O [Decreto-Lei n.º 156/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2005-143320), de 15 de setembro (obrigatoriedade de disponibilização do livro de reclamações);
 
-i) A [Lei n.º 144/2015](https://diariodarepublica.pt/dr/detalhe/lei/144-2015-70215248), de 8 de setembro (procedimentos de resolução extrajudicial de litígios ­promovidos por uma entidade de resolução alternativa de litígios ou entidade de RAL).
+i) A [Lei n.º 144/2015](https://diariodarepublica.pt/dr/detalhe/lei/144-2015-70215248), de 8 de setembro (procedimentos de resolução extrajudicial de litígios promovidos por uma entidade de resolução alternativa de litígios ou entidade de RAL).
 
 2 - A conceção e o dimensionamento das redes prediais podem ser feitos de acordo com o estabelecido nas Normas Europeias aplicáveis, desde que não contrariem o estipulado na legislação portuguesa.
 
 ###### Artigo 5.º — Entidade Titular e Entidade Gestora do Sistema
 
-1 - O Município de Trancoso é a Entidade Titular que, nos termos da lei, tem por atribuição ­assegurar a provisão do serviço de água no respetivo território, bem como a conceção, construção renovação e reabilitação do sistema publico de abastecimento.
+1 - O Município de Trancoso é a Entidade Titular que, nos termos da lei, tem por atribuição assegurar a provisão do serviço de água no respetivo território, bem como a conceção, construção renovação e reabilitação do sistema publico de abastecimento.
 
 2 - Em toda a área do Município de Trancoso a Entidade Gestora responsável pela exploração do sistema público de abastecimento de água é a Águas da Teja, S. A.
 
@@ -266,13 +268,13 @@ f) "Casos fortuitos ou de força maior": todo e qualquer acontecimento imprevis�
 
 g) "Caudal": volume, expresso em m3, de água numa dada secção num determinado período de tempo;
 
-h) "Classe metrológica": define os intervalos de caudal onde determinado contador deve ­funcionar em condições normais de utilização, isto é, em regime permanente e em regime intermitente, sem exceder os erros máximos admissíveis (A diretiva 2004/22/CE, transposta para o ordenamento jurídico Português através do [Decreto-Lei n.º 192/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2006-541586), de 26 de setembro, e, no que se refere a contadores de água, a Portaria n.º 21/2007, de 5 de janeiro, prescreve a extinção do conceito "classes metrológicas", substituindo-as pela relação entre o caudal permanente e o caudal mínimo (Q3/Q1);
+h) "Classe metrológica": define os intervalos de caudal onde determinado contador deve funcionar em condições normais de utilização, isto é, em regime permanente e em regime intermitente, sem exceder os erros máximos admissíveis (A diretiva 2004/22/CE, transposta para o ordenamento jurídico Português através do [Decreto-Lei n.º 192/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2006-541586), de 26 de setembro, e, no que se refere a contadores de água, a Portaria n.º 21/2007, de 5 de janeiro, prescreve a extinção do conceito "classes metrológicas", substituindo-as pela relação entre o caudal permanente e o caudal mínimo (Q3/Q1);
 
 i) "Consumidor": utilizador do serviço a quem a água é fornecida para uso não profissional;
 
 j) "Contador": instrumento concebido para medir, totalizar e indicar o volume, nas condições da medição, da água que passa através do transdutor de medição;
 
-k) "Contador diferencial": contador cujo consumo que lhe está especificamente associado é ­também medido por contador colocado a montante;
+k) "Contador diferencial": contador cujo consumo que lhe está especificamente associado é também medido por contador colocado a montante;
 
 l) "Contador totalizador": contador que, para além de medir o consumo que lhe está especificamente associado, mede consumos dos contadores diferenciais instalados a jusante;
 
@@ -308,7 +310,7 @@ aa) "Serviço": exploração e gestão do sistema público municipal de abasteci
 
 bb) "Serviços auxiliares": serviços prestados pela Entidade Gestora, de carácter conexo com os serviços de águas, mas que pela sua natureza, nomeadamente pelo facto de serem prestados pontualmente por solicitação do utilizador ou de terceiro, ou de resultarem de incumprimento contratual por parte do utilizador, são objeto de faturação específica;
 
-cc) "Sistema de distribuição predial" ou "rede predial": canalizações, órgãos e equipamentos ­prediais que prolongam o ramal de ligação até aos dispositivos de utilização do prédio;
+cc) "Sistema de distribuição predial" ou "rede predial": canalizações, órgãos e equipamentos prediais que prolongam o ramal de ligação até aos dispositivos de utilização do prédio;
 
 dd) "Sistema público de abastecimento de água" ou "rede pública": sistema de canalizações, órgãos e equipamentos, destinados à distribuição de água para consumo humano, instalado, em regra, na via pública, em terrenos da Entidade Gestora ou em outros, cuja ocupação seja do interesse público, incluindo os ramais de ligação às redes prediais;
 
@@ -330,7 +332,7 @@ ii) "Válvula de corte ao prédio": válvula de seccionamento, destinada a secci
 
 1 - A simbologia dos sistemas públicos e prediais a utilizar é a indicada nos anexos I, II, III, VIII, e XIII do [Decreto Regulamentar n.º 23/95](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/23-1995-431873), de 23 de agosto.
 
-2 - As unidades em que são expressas as diversas grandezas devem observar a legislação ­portuguesa.
+2 - As unidades em que são expressas as diversas grandezas devem observar a legislação portuguesa.
 
 ###### Artigo 8.º — Regulamentação Técnica
 
@@ -512,7 +514,7 @@ c) Efetuar o respetivo contrato de fornecimento, abandonando para efeitos de con
 
 6 - O ramal de ligação entra em serviço logo que sejam desativadas as eventuais ligações da rede predial às captações particulares.
 
-7 - A Entidade Gestora comunica à autoridade ambiental competente as áreas servidas pela ­respetiva rede pública na sequência da sua entrada em funcionamento.
+7 - A Entidade Gestora comunica à autoridade ambiental competente as áreas servidas pela respetiva rede pública na sequência da sua entrada em funcionamento.
 
 ###### Artigo 17.º — Dispensa de ligação
 
@@ -558,7 +560,7 @@ e) Determinação por parte da autoridade de saúde e/ou da autoridade competent
 
 2 - A entidade gestora comunica aos utilizadores, com a antecedência mínima de 48 horas, qualquer interrupção programada no abastecimento de água, através do respetivo sítio da Internet e por comunicação individual ou a afixação de avisos/editais, ou a difusão de anúncios nos meios de comunicação social.
 
-3 - Quando ocorrer qualquer interrupção não programada no abastecimento de água aos ­utilizadores, a Entidade Gestora informa os utilizadores que o solicitem da duração estimada da interrupção, sem prejuízo da disponibilização desta informação no respetivo sítio da Internet e do atendimento telefónico, obrigatoriamente em situações com duração superior a 4 horas e, no caso de utilizadores especiais, tais como hospitais, adota medidas específicas no sentido de mitigar o impacto dessa interrupção.
+3 - Quando ocorrer qualquer interrupção não programada no abastecimento de água aos utilizadores, a Entidade Gestora informa os utilizadores que o solicitem da duração estimada da interrupção, sem prejuízo da disponibilização desta informação no respetivo sítio da Internet e do atendimento telefónico, obrigatoriamente em situações com duração superior a 4 horas e, no caso de utilizadores especiais, tais como hospitais, adota medidas específicas no sentido de mitigar o impacto dessa interrupção.
 
 4 - Em qualquer caso, a Entidade Gestora está obrigada a mobilizar todos os meios adequados à reposição do serviço no menor período de tempo possível e a tomar as medidas que estiverem ao seu alcance para minimizar os inconvenientes e os incómodos causados aos utilizadores dos serviços.
 
@@ -596,7 +598,7 @@ j) Em outros casos previstos na lei.
 
 4 - A inspeção que se refere a alínea b) do n.º 1 está sujeita ao seguinte procedimento:
 
-a) Os sistemas prediais ficam sujeitos a ações de inspeção da entidade gestora sempre que haja reclamações de utilizadores, perigos de contaminação ou poluição, ou suspeita de fraude ou de ­consumos não medidos.
+a) Os sistemas prediais ficam sujeitos a ações de inspeção da entidade gestora sempre que haja reclamações de utilizadores, perigos de contaminação ou poluição, ou suspeita de fraude ou de consumos não medidos.
 
 b) Para efeitos previstos no número anterior, o proprietário, usufrutuário, comodatário e/ou arrendatário permite o livre acesso à entidade gestora desde que avisado, por carta registada ou outro meio equivalente, com uma antecedência mínima de oito dias, da data e intervalo horário, com amplitude máxima de duas horas, previstos para a inspeção e da cominação da interrupção do serviço no caso de não ser possível a realização da inspeção na data indicada ou de o utilizador não indicar uma data alternativa;
 
@@ -606,13 +608,13 @@ d) Em função da natureza das circunstâncias referidas na alínea b) do n.º 1
 
 5 - A interrupção com base na alínea h) do n.º 1, só pode ter lugar após pré-aviso escrito, enviado por correio registado, certificado de entrega digital ou outro meio equivalente com uma antecedência mínima de 20 dias relativamente à data em que a mesma poderá ocorrer;
 
-a) No aviso prévio referido no número anterior devem constar a identificação da(s) fatura(s) e ­respetivo valor cujo atraso no pagamento justifica a interrupção do fornecimento ou da recolha, os meios ao dispor do utilizador para evitar a interrupção e para a retoma do mesmo, incluindo a tarifa aplicável ao restabelecimento;
+a) No aviso prévio referido no número anterior devem constar a identificação da(s) fatura(s) e respetivo valor cujo atraso no pagamento justifica a interrupção do fornecimento ou da recolha, os meios ao dispor do utilizador para evitar a interrupção e para a retoma do mesmo, incluindo a tarifa aplicável ao restabelecimento;
 
 b) O serviço não pode ser interrompido por falta de pagamento dos valores em dívida quando seja invocada a prescrição ou a caducidade, nos termos e pelos meios previstos na lei.
 
 6 - No caso previsto nas alíneas d), f) e g) do n.º 1, a interrupção pode ser feita imediatamente.
 
-7 - Sem prejuízo do disposto no número anterior, não podem ser realizadas interrupções do ­serviço em datas que não permitam, por motivo imputável à Entidade Gestora, que o utilizador regularize a ­situação no dia imediatamente seguinte, quando o restabelecimento dependa dessa regularização.
+7 - Sem prejuízo do disposto no número anterior, não podem ser realizadas interrupções do serviço em datas que não permitam, por motivo imputável à Entidade Gestora, que o utilizador regularize a situação no dia imediatamente seguinte, quando o restabelecimento dependa dessa regularização.
 
 8 - No momento da interrupção a entidade gestora deposita no local do consumo documento informando da sua realização e motivo para a mesma.
 
@@ -680,7 +682,7 @@ d) Utilização de um sistema tarifário adequado, que incentive um uso eficient
 
 ###### Artigo 26.º — Rede de distribuição predial
 
-Ao nível da rede de distribuição predial de água, os proprietários e os utilizadores promovem ­medidas do uso eficiente da água, designadamente:
+Ao nível da rede de distribuição predial de água, os proprietários e os utilizadores promovem medidas do uso eficiente da água, designadamente:
 
 a) Eliminação das perdas nas redes de distribuição predial de água;
 
@@ -692,7 +694,7 @@ d) Reutilização ou uso de água de qualidade inferior, quando adequado, sem ri
 
 ###### Artigo 27.º — Usos em instalações residenciais e coletivas
 
-Ao nível dos usos em instalações residenciais e coletivas, os proprietários e os utilizadores ­promovem medidas do uso eficiente da água, designadamente:
+Ao nível dos usos em instalações residenciais e coletivas, os proprietários e os utilizadores promovem medidas do uso eficiente da água, designadamente:
 
 a) Uso adequado da água;
 
@@ -770,7 +772,7 @@ Nenhum ramal de ligação pode entrar em serviço sem que as redes de distribui�
 
 1 - É da responsabilidade do autor do projeto das redes de distribuição predial a recolha de elementos de base para a elaboração dos projetos, devendo a Entidade Gestora fornecer toda a informação relevante, designadamente a existência ou não de redes públicas, as pressões máxima e mínima na rede pública de água e a localização da válvula de corte, regra geral, junto ao limite da propriedade, nos termos da legislação em vigor.
 
-2 - O projeto da rede de distribuição predial está sujeito a consulta da Entidade Gestora, para ­efeitos de parecer ou aprovação, nos termos do artigo 13.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, na redação que lhe foi conferida pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, apenas nas situações em que o mesmo não se faça acompanhar por um termo de responsabilidade subscrito por um técnico autor do projeto legalmente habilitado que ateste o cumprimento das normas legais e regulamentares aplicáveis, seguindo o conteúdo previsto no n.º 4 do presente artigo e no Anexo I.
+2 - O projeto da rede de distribuição predial está sujeito a consulta da Entidade Gestora, para efeitos de parecer ou aprovação, nos termos do artigo 13.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, na redação que lhe foi conferida pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, apenas nas situações em que o mesmo não se faça acompanhar por um termo de responsabilidade subscrito por um técnico autor do projeto legalmente habilitado que ateste o cumprimento das normas legais e regulamentares aplicáveis, seguindo o conteúdo previsto no n.º 4 do presente artigo e no Anexo I.
 
 3 - O disposto no número anterior não prejudica a verificação aleatória dos projetos nele referidos bem como a sua rejeição.
 
@@ -786,7 +788,7 @@ c) Que o tipo de material utilizado na rede predial não provoca alterações da
 
 ###### Artigo 36.º — Execução, inspeção, ensaios das obras das redes de distribuição predial
 
-1 - A execução das redes de distribuição predial é da responsabilidade dos proprietários, em ­harmonia com os projetos referidos no artigo anterior.
+1 - A execução das redes de distribuição predial é da responsabilidade dos proprietários, em harmonia com os projetos referidos no artigo anterior.
 
 2 - A realização de vistoria pela Entidade Gestora, destinada a atestar a conformidade da execução dos projetos de redes de distribuição predial com o projeto aprovado ou apresentado, prévia à emissão da licença de utilização do imóvel, pode ser dispensada mediante a emissão de termo de responsabilidade por técnico legalmente habilitado para esse efeito, de acordo com o respetivo regime legal, que ateste essa conformidade.
 
@@ -828,7 +830,7 @@ Ao consumo médio apurado nos termos do artigo 48.º aplicam-se as tarifas dos r
 
 3 - A responsabilidade pela construção de novos hidrantes é da Entidade Titular.
 
-4 - Cabe à Entidade Titular promover a substituição das bocas-de-incêndio instaladas nas ­fachadas dos edifícios por marcos de água instalados na via pública em locais designados me conjunto pela ­Entidade Gestora, serviços de proteção civil e corpos de bombeiros e ligados diretamente à rede pública.
+4 - Cabe à Entidade Titular promover a substituição das bocas-de-incêndio instaladas nas fachadas dos edifícios por marcos de água instalados na via pública em locais designados me conjunto pela Entidade Gestora, serviços de proteção civil e corpos de bombeiros e ligados diretamente à rede pública.
 
 5 - Qualquer uso dos mesmos só pode ser efetuado por serviços da proteção civil ou bombeiros, exclusivamente para o combate a incêndios urbanos e outras entidades sob autorização da Entidade Gestora e deve ser comunicado com a justificação de uso a esta nas 48 horas seguintes, juntamente com a estimativa de gasto ocorrida.
 
@@ -862,7 +864,7 @@ As válvulas de corte e dispositivos de tomada de água para serviço de incênd
 
 4 - Com exceção dos danos resultantes da normal utilização, o utilizador responde por todos os danos, deterioração ou perda do contador, salvo se provocados por causa que não lhe seja imputável e desde que dê conhecimento imediato à entidade gestora.
 
-5 - Para além da responsabilidade criminal que daí resultar, o utilizador responde ainda pelos ­prejuízos causados em consequência do emprego de qualquer meio capaz de interferir com o funcionamento ou marcação do contador, salvo se provar que aqueles prejuízos não lhe são imputáveis.
+5 - Para além da responsabilidade criminal que daí resultar, o utilizador responde ainda pelos prejuízos causados em consequência do emprego de qualquer meio capaz de interferir com o funcionamento ou marcação do contador, salvo se provar que aqueles prejuízos não lhe são imputáveis.
 
 ###### Artigo 43.º — Tipo de contadores
 
@@ -902,7 +904,7 @@ c) A perda de carga.
 
 5 - No caso de ser necessária a substituição de contadores por motivos de anomalia, exploração e controlo metrológico, a entidade gestora avisa o utilizador, com uma antecedência mínima de dez dias, da data e do período previsível para a deslocação, que não ultrapasse as duas horas, assim como da cominação da suspensão do fornecimento no caso de não ser possível a substituição na data indicada ou de o utilizador não indicar uma data alternativa para o efeito, a ser acordada com a entidade gestora para o efeito. O aviso prévio é dispensado quando seja possível o acesso ao contador e o utilizador se encontre no local de consumo.
 
-6 - Na data da substituição é entregue no local um documento de onde constem as leituras dos valores registados pelo contador substituído e pelo contador que, a partir desse momento, passa a ­registar o consumo de água.
+6 - Na data da substituição é entregue no local um documento de onde constem as leituras dos valores registados pelo contador substituído e pelo contador que, a partir desse momento, passa a registar o consumo de água.
 
 7 - A Entidade Gestora é responsável pelos custos incorridos com a substituição ou reparação dos contadores conforme artigos 42.º e 46.º
 
@@ -912,7 +914,7 @@ c) A perda de carga.
 
 2 - Com exceção dos danos resultantes da normal utilização, o utilizador responde por todos os danos, deterioração ou perda do contador, salvo se provocados por causa que lhe não seja imputável e desde que dê conhecimento imediato à Entidade Gestora.
 
-3 - Para além da responsabilidade criminal que daí resultar, o utilizador responde ainda pelos ­prejuízos causados em consequência do emprego de qualquer meio capaz de interferir com o funcionamento ou marcação do contador, salvo se provar que aqueles prejuízos não lhe são imputáveis, bem como é responsável pelo pagamento dos valores devidos pela reposição da situação previstos no tarifário.
+3 - Para além da responsabilidade criminal que daí resultar, o utilizador responde ainda pelos prejuízos causados em consequência do emprego de qualquer meio capaz de interferir com o funcionamento ou marcação do contador, salvo se provar que aqueles prejuízos não lhe são imputáveis, bem como é responsável pelo pagamento dos valores devidos pela reposição da situação previstos no tarifário.
 
 ###### Artigo 47.º — Leituras
 
@@ -936,9 +938,9 @@ a) Em função do consumo médio apurado entre as duas últimas leituras reais e
 
 b) Em função do consumo médio do período homólogo do ano anterior quando o histórico de consumos revele a existência de sazonalidade;
 
-c) Em função do consumo médio de utilizadores com características similares no âmbito do ­território municipal verificado no ano anterior, na ausência de qualquer leitura subsequente à instalação do contador.
+c) Em função do consumo médio de utilizadores com características similares no âmbito do território municipal verificado no ano anterior, na ausência de qualquer leitura subsequente à instalação do contador.
 
-2 - Para efeitos do cálculo do consumo médio referido na alínea a) do número anterior, a entidade gestora deve apurar os m3 consumidos entre as duas últimas leituras que efetuou e dividir pelo número de dias decorridos entre as mesmas, multiplicando o consumo diário assim obtido pelos dias que ­pretende faturar por estimativa.
+2 - Para efeitos do cálculo do consumo médio referido na alínea a) do número anterior, a entidade gestora deve apurar os m3 consumidos entre as duas últimas leituras que efetuou e dividir pelo número de dias decorridos entre as mesmas, multiplicando o consumo diário assim obtido pelos dias que pretende faturar por estimativa.
 
 ### CAPÍTULO IV — CONTRATO COM O UTILIZADOR
 
@@ -976,7 +978,7 @@ b) A transmissão da posição contratual pressupõe ainda um pedido escrito, e 
 
 c) Caso se verifique a transmissão da posição contratual nos termos previstos no número anterior, o novo titular assume todos os direitos e obrigações do anterior titular, designadamente a responsabilidade por consumos já registados, bem como o direito a quaisquer créditos existentes.
 
-6 - Se o último titular ativo do contrato e o requerente de novo contrato coincidirem na mesma ­pessoa, aplica-se o regime da suspensão e reinício do contrato a pedido do utilizador previsto no artigo 53.º
+6 - Se o último titular ativo do contrato e o requerente de novo contrato coincidirem na mesma pessoa, aplica-se o regime da suspensão e reinício do contrato a pedido do utilizador previsto no artigo 53.º
 
 7 - Não pode ser recusada a celebração de contrato de fornecimento com base na existência de dívidas emergentes de:
 
@@ -988,7 +990,7 @@ a) Contrato distinto com outro utilizador que tenha anteriormente ocupado o mesm
 
 ###### Artigo 50.º — Contratos especiais
 
-1 - São objeto de contratos especiais os serviços de fornecimento de água que, devido ao seu ­elevado impacto nas redes de distribuição, devam ter um tratamento específico, designadamente, ­hospitais, escolas, quartéis, complexos industriais e comerciais e grandes conjuntos imobiliários.
+1 - São objeto de contratos especiais os serviços de fornecimento de água que, devido ao seu elevado impacto nas redes de distribuição, devam ter um tratamento específico, designadamente, hospitais, escolas, quartéis, complexos industriais e comerciais e grandes conjuntos imobiliários.
 
 2 - Podem ainda ser definidas condições especiais para os fornecimentos temporários ou sazonais de água nas seguintes situações:
 
@@ -1122,7 +1124,7 @@ d) Suspensão e reinício da ligação do serviço por incumprimento do utilizad
 
 e) Suspensão e reinício da ligação do serviço a pedido do utilizador;
 
-f) Verificação extraordinária de contador a pedido do utilizador, salvo quando se comprove a ­respetiva avaria por motivo não imputável ao utilizador;
+f) Verificação extraordinária de contador a pedido do utilizador, salvo quando se comprove a respetiva avaria por motivo não imputável ao utilizador;
 
 g) Ligação temporária ao sistema público, designadamente para abastecimento a estaleiros e obras e zonas de concentração populacional temporária;
 
@@ -1132,11 +1134,11 @@ i) Fornecimento de água em autotanques, salvo quando justificado por interrupç
 
 j) Fiscalização, verificação e reposição de anomalias da responsabilidade do utilizador.
 
-4 - Podem ainda ser executados e cobrados outros serviços a pedido do utilizador, nomeadamente, reparações no sistema predial ou domiciliário de abastecimento, analises de projetos, análises de ­qualidade de água, leituras extraordinárias, entre outras.
+4 - Podem ainda ser executados e cobrados outros serviços a pedido do utilizador, nomeadamente, reparações no sistema predial ou domiciliário de abastecimento, analises de projetos, análises de qualidade de água, leituras extraordinárias, entre outras.
 
 5 - Nos casos em que haja emissão do aviso de suspensão do serviço por incumprimento do utilizador e este proceda ao pagamento dos valores em dívida antes que a mesma ocorra, não há lugar à cobrança da tarifa prevista na alínea e) do número anterior.
 
-6 - Estando os serviços da Entidade Gestora no local de consumo para efetuar a suspensão do serviço por incumprimento do utilizador, e este presente, pode este solicitar a imediata reabertura, ­existindo lugar à cobrança da tarifa prevista na alínea e) do número anterior, podendo ser incluída na fatura periódica seguinte.
+6 - Estando os serviços da Entidade Gestora no local de consumo para efetuar a suspensão do serviço por incumprimento do utilizador, e este presente, pode este solicitar a imediata reabertura, existindo lugar à cobrança da tarifa prevista na alínea e) do número anterior, podendo ser incluída na fatura periódica seguinte.
 
 ###### Artigo 60.º — Tarifa fixa
 
@@ -1144,7 +1146,7 @@ j) Fiscalização, verificação e reposição de anomalias da responsabilidade 
 
 2 - Aos utilizadores finais domésticos cujo contador possua diâmetro nominal superior a um Q3 de 4 m3/h aplica-se a tarifa fixa prevista para os utilizadores não-domésticos.
 
-3 - Existindo consumos nas partes comuns de prédios em propriedade horizontal e sendo os ­mesmos medidos por um contador totalizador, é devida pelo condomínio uma tarifa fixa cujo valor é determinado em função do Q3 do contador diferencial que seria necessário para medir aqueles consumos.
+3 - Existindo consumos nas partes comuns de prédios em propriedade horizontal e sendo os mesmos medidos por um contador totalizador, é devida pelo condomínio uma tarifa fixa cujo valor é determinado em função do Q3 do contador diferencial que seria necessário para medir aqueles consumos.
 
 4 - Não é devida tarifa fixa se não existirem dispositivos de utilização nas partes comuns associados aos contadores totalizadores.
 
@@ -1162,7 +1164,7 @@ e) 5.º nível: Q3 seja > que 50 m3/h e menor ou = a 100 m3/h.
 
 As tarifas fixas aplicáveis a utilizadores finais cujos contadores possuam um Q3 superior a 100 m3/h devem ser estabelecidas também de forma progressiva.
 
-6 - Enquanto coexistam os dois referenciais apresentados na tabela abaixo (DN e Q3) os ­utilizadores quanto à tarifa de fixa que lhe é aplicada, devem guiar-se pela mesma, fazendo-se notar que para os novos contadores instalados não existe correlação formal entre o Q3 de um contador e o DN com que este se encontra construído, podendo, para um dado Q3, haver contadores de diferentes DN e vice-versa:
+6 - Enquanto coexistam os dois referenciais apresentados na tabela abaixo (DN e Q3) os utilizadores quanto à tarifa de fixa que lhe é aplicada, devem guiar-se pela mesma, fazendo-se notar que para os novos contadores instalados não existe correlação formal entre o Q3 de um contador e o DN com que este se encontra construído, podendo, para um dado Q3, haver contadores de diferentes DN e vice-versa:
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/868730140/868730214.png) |
 | --- |
@@ -1415,7 +1417,7 @@ c) O uso indevido ou dano a qualquer obra ou equipamento dos sistemas públicos.
 
 2 - Constitui ainda contraordenação punível com coima de € 500 a € 3 000, no caso de pessoas singulares, e de € 2 500 a € 44 000 (valores propostos e que podem ser adaptados, respeitando os limites impostos pelo n.º 2 do artigo 90.º-B da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro), no caso de pessoas coletivas, a interligação de redes ou depósitos com origem em captações próprias a redes públicas de distribuição de água.
 
-3 - Constitui contraordenação, punível com coima de € 250 a € 1 500, no caso de pessoas ­singulares, e de € 1 250 a € 22 000, no caso de pessoas coletivas (valores propostos que podem ser adaptados, ­respeitando os limites impostos pelo n.º 2 do artigo 90.º-B da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro), a ­prática dos seguintes atos ou omissões por parte dos proprietários de edifícios abrangidos por sistemas públicos ou dos utilizadores dos serviços:
+3 - Constitui contraordenação, punível com coima de € 250 a € 1 500, no caso de pessoas singulares, e de € 1 250 a € 22 000, no caso de pessoas coletivas (valores propostos que podem ser adaptados, respeitando os limites impostos pelo n.º 2 do artigo 90.º-B da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro), a prática dos seguintes atos ou omissões por parte dos proprietários de edifícios abrangidos por sistemas públicos ou dos utilizadores dos serviços:
 
 a) A permissão da ligação e abastecimento de água a terceiros, quando não autorizados pela Entidade Gestora;
 
@@ -1457,7 +1459,7 @@ O produto das coimas aplicadas é repartido em partes iguais entre a Entidade Ti
 
 5 - A reclamação não tem efeito suspensivo, exceto na situação prevista no n.º 5 do artigo 69.º do presente Regulamento.
 
-6 - Conforme artigo 18.º da [Lei n.º 144/2015](https://diariodarepublica.pt/dr/detalhe/lei/144-2015-70215248), de 8 de setembro, os utilizadores que sejam ­pessoas singulares, podem submeter eventuais conflitos de consumo que os oponham à entidade gestora à apreciação do tribunal arbitral do Centro Nacional de Informação e Arbitragem (CNIACC), Rua D. Afonso Henriques, 1, 4700-030, Braga, telefone: 253 619 107, endereço eletrónico: geral@cniacc.pt.
+6 - Conforme artigo 18.º da [Lei n.º 144/2015](https://diariodarepublica.pt/dr/detalhe/lei/144-2015-70215248), de 8 de setembro, os utilizadores que sejam pessoas singulares, podem submeter eventuais conflitos de consumo que os oponham à entidade gestora à apreciação do tribunal arbitral do Centro Nacional de Informação e Arbitragem (CNIACC), Rua D. Afonso Henriques, 1, 4700-030, Braga, telefone: [número], endereço eletrónico: geral@cniacc.pt.
 
 7 - Quando as partes, em caso de litígio optem por recorrer a mecanismos de resolução extrajudicial de conflitos, suspendem-se, no seu decurso, os prazos previstos nos n. os 1 e 4 do artigo 10.º da Lei dos Serviços Públicos Essenciais, aprovada pela [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366), de 26 de julho, na redação em vigor.
 
@@ -1479,7 +1481,7 @@ O produto das coimas aplicadas é repartido em partes iguais entre a Entidade Ti
 
 ###### Artigo 80.º — Julgados de paz
 
-Sem prejuízo do disposto no artigo anterior, os conflitos de consumo entre as entidades gestoras e os utilizadores finais emergentes do relacionamento comercial previsto no presente Regulamento podem ser submetidos ao Julgado de Paz de Trancoso, nos termos da legislação aplicável.
+Sem prejuízo do disposto no artigo anterior, os conflitos de consumo entre as entidades gestoras e os utilizadores finais emergentes do relacionamento comercial previsto no presente Regulamento podem ser submetidos ao Julgado de Paz [nome], nos termos da legislação aplicável.
 
 ### CAPÍTULO VIII — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
@@ -1499,7 +1501,7 @@ Após a entrada em vigor deste Regulamento fica automaticamente revogado o Regul
 
 (artigo 42.º do presente Regulamento e artigo 10.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, com a redação dada pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março)
 
-(Nome e habilitação do autor do projeto) …, residente em …, telefone n.º …, portador do BI n.º …, emitido em …, pelo Arquivo de Identificação de …, contribuinte n.º …, inscrito na (indicar associação pública de natureza profissional, quando for o caso) …, sob o n.º …, declara, para efeitos do disposto no n.º 1 do artigo 10.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682) de 16 de dezembro, com a redação dada pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, que o projeto de … (identificação de qual o tipo de operação urbanística, projeto de arquitetura ou de especialidade em questão), de que é autor, relativo à obra de … ­(Identificação da natureza da operação urbanística a realizar), localizada em … (localização da obra (rua, número de polícia e freguesia), cujo … (indicar se se trata de licenciamento ou autorização) foi requerido por … (indicação do nome/designação e morada do requerente), observa:
+(Nome e habilitação do autor do projeto) …, residente em …, telefone n.º …, portador do BI n.º …, emitido em …, pelo Arquivo de Identificação de …, contribuinte n.º …, inscrito na (indicar associação pública de natureza profissional, quando for o caso) …, sob o n.º …, declara, para efeitos do disposto no n.º 1 do artigo 10.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682) de 16 de dezembro, com a redação dada pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, que o projeto de … (identificação de qual o tipo de operação urbanística, projeto de arquitetura ou de especialidade em questão), de que é autor, relativo à obra de … (Identificação da natureza da operação urbanística a realizar), localizada em … (localização da obra (rua, número de polícia e freguesia), cujo … (indicar se se trata de licenciamento ou autorização) foi requerido por … (indicação do nome/designação e morada do requerente), observa:
 
 a) As normas legais e regulamentares aplicáveis, designadamente... (discriminar designadamente, as normas técnicas gerais e específicas de construção, os instrumentos de gestão territorial, o alvará de loteamento ou a informação prévia, quando aplicáveis, bem como justificar fundamentadamente as razões da não observância de normas técnicas e regulamentares nos casos previstos no n.º 5 do artigo 10.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, na redação que lhe foi conferida pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257) de 4 de junho);
 
@@ -1515,7 +1517,7 @@ c) a manutenção do nível de proteção da saúde humana com o material adotad
 
 (artigo 43.º)
 
-(Nome) …, (categoria profissional) …, residente em …, n.º …, (andar) …, (localidade) …, (código ­postal), …, inscrito no (organismo sindical ou ordem) …, e na (nome da entidade titular do sistema público de água) sob o n.º …, declara, sob compromisso de honra, ser o técnico responsável pela obra, comprovando estarem os sistemas prediais em conformidade com o projeto, normas técnicas gerais específicas de construção, bem como as disposições regulamentares aplicáveis e em condições de serem ligados à rede pública.
+(Nome) …, (categoria profissional) …, residente em …, n.º …, (andar) …, (localidade) …, (código postal), …, inscrito no (organismo sindical ou ordem) …, e na (nome da entidade titular do sistema público de água) sob o n.º …, declara, sob compromisso de honra, ser o técnico responsável pela obra, comprovando estarem os sistemas prediais em conformidade com o projeto, normas técnicas gerais específicas de construção, bem como as disposições regulamentares aplicáveis e em condições de serem ligados à rede pública.
 
 (Local), … de … de …
 
@@ -1546,7 +1548,7 @@ c) Níveis de serviço "Intervenção em caso de rotura":
 
 | Métrica | Penalidade a favor do Utilizador |
 | --- | --- |
-| Tempo de reparação em 95 % (após tempo de chegada) | Se não cumprido o valor global mensal, dedução de 1 m3 por cada cliente afetado por falta de água ­superior ao tempo definido na fatura seguinte |
+| Tempo de reparação em 95 % (após tempo de chegada) | Se não cumprido o valor global mensal, dedução de 1 m3 por cada cliente afetado por falta de água superior ao tempo definido na fatura seguinte |
 | Tempo de água cortada após pagamento em 95 % | Se não cumprido o valor global mensal, dedução do valor da tarifa de reabertura cobrado aos clientes afetados na fatura seguinte |
 
 21 de maio de 2024. - O Presidente da Câmara, Amílcar José Nunes Salvador.

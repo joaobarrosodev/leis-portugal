@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Tendo também em consideração que o Clube Desportivo Vilarense é uma das asso
 
 Considerando também que esta associação pretende realizar, ao longo dos próximos anos, investimentos de vulto na melhoria das suas instalações desportivas, incluindo a instalação de um relvado sintético,
 
-A Câmara Municipal de Ourém, representada pelo seu presidente, Dr. David Pereira Catarino, adiante designada por primeiro outorgante e Clube Desportivo Vilarense representado pelo seu presidente da direcção Engenheiro Júlio Armindo Aniceto Pires e adiante designado por segundo outorgante, celebram entre si o presente contrato-programa que se regerá pelas cláusulas seguintes:
+A Câmara Municipal de Ourém, representada pelo seu presidente, Dr. David Pereira Catarino, adiante designada por primeiro outorgante e Clube Desportivo Vilarense representado pelo seu presidente da direcção Engenheiro [nome] e adiante designado por segundo outorgante, celebram entre si o presente contrato-programa que se regerá pelas cláusulas seguintes:
 
 Cláusula I
 
@@ -138,9 +140,9 @@ Cláusula IV
 
 Regime de comparticipações
 
-O primeiro outorgante, a título de comparticipação, obriga-se a transferir para a conta n.º 0038 0298 05600447771 16 junto do BANIF - Banco Internacional do Funchal, até aos dias 25 de Dezembro, de Março, de Junho e de Setembro a importância constante do mapa anexo (anexo II), valor correspondente à prestação a liquidar pelo segundo outorgante, durante 20 trimestres, isto é, até 25 de Setembro de 2009.
+O primeiro outorgante, a título de comparticipação, obriga-se a transferir para a conta n.º [número] junto do BANIF - Banco Internacional do Funchal, até aos dias 25 de Dezembro, de Março, de Junho e de Setembro a importância constante do mapa anexo (anexo II), valor correspondente à prestação a liquidar pelo segundo outorgante, durante 20 trimestres, isto é, até 25 de Setembro de 2009.
 
-O segundo outorgante emitirá ordem de transferência irrevogável, a partir da conta n.º 0038 0298 05600447771 16 junto do BANIF - Banco Internacional do Funchal, a favor do mesmo banco, para liquidação das prestações correspondentes à operação de crédito contratada para apoio aos investimentos referidos.
+O segundo outorgante emitirá ordem de transferência irrevogável, a partir da conta n.º [número] junto do BANIF - Banco Internacional do Funchal, a favor do mesmo banco, para liquidação das prestações correspondentes à operação de crédito contratada para apoio aos investimentos referidos.
 
 O segundo outorgante obriga-se a manter a conta referida no n.º 1 da cláusula IV exclusivamente para os movimentos respeitantes ao presente contrato-programa.
 

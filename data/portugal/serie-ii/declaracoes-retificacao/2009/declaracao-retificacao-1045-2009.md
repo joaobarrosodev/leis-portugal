@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por ter sido publicado com inexactidão o nome de um vogal efectivo do júri do concurso de provas públicas para recrutamento de um professor coordenador para a Escola Superior Agrária de Santarém, deste Instituto, [Edital n.º 324/2009](https://diariodarepublica.pt/dr/detalhe/edital/324-2009-3458409), inserido no Diário da República 2.ª Série, n.º 63, de 31 de Março de 2009, rectifica-se:
 
-Onde se lê: "Doutor João Boavida Canada, professor coordenador da Escola Superior Agrária, do Instituto Politécnico de Beja";
+Onde se lê: "Doutor [nome], professor coordenador da Escola Superior Agrária, do Instituto Politécnico de Beja";
 
-Deve ler-se: "Doutor João da Silva Boavida Canada, professor coordenador da Escola Superior Agrária, do Instituto Politécnico de Beja".
+Deve ler-se: "Doutor [nome], professor coordenador da Escola Superior Agrária, do Instituto Politécnico de Beja".
 
 6 de Abril de 2009. - O Administrador, Pedro Maria Nogueira Carvalho.
 

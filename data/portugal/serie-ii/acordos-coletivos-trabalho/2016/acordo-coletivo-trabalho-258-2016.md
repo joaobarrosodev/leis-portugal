@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -317,15 +319,15 @@ Resolução de Conflitos Coletivos
 
 Pelo Empregador Público:
 
-João António Filipe Campolargo, Presidente da Junta de Freguesia de S. Salvador - Ílhavo.
+[nome], Presidente da Junta de Freguesia de S. Salvador - Ílhavo.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-António Augusto Pires da Conceição, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
-João Manuel Claro dos Santos, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 14 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 47/2016, a fl. 10 do Livro n.º 2.
 

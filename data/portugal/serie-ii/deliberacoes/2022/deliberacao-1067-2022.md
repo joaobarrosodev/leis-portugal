@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202013648:por
 title: Deliberação n.º 1067/2022
 short_title: null
-summary: Nomeação em regime de substituição como diretora do Departamento de Gestão Financeira de Susana Isabel da Silva Gonçalves
-  Tomé
+summary: Nomeação em regime de substituição como diretora do Departamento de Gestão Financeira de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,38 +104,12 @@ Com a vacatura do cargo de Diretor do Departamento de Gestão Financeira, torna-
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), deliberou:
 
-Nomear em regime de substituição, com efeitos a 24 de agosto de 2022, a licenciada Susana Isabel da Silva Gonçalves Tomé no cargo de Diretora do Departamento de Gestão Financeira da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+Nomear em regime de substituição, com efeitos a 24 de agosto de 2022, a licenciada [nome] no cargo de Diretora do Departamento de Gestão Financeira da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 28 de setembro de 2022. - A Diretora do Departamento de Gestão e Administração Geral, Sara Magalhães.
 
 Nota curricular
 
-Dados Pessoais:
-
-Nome: Susana Isabel da Silva Gonçalves Tomé
-
-Local e Data de nascimento: Moita, 19 de março de 1977
-
-Habilitações académicas:
-
-Licenciatura em Gestão de Empresas, pelo Instituto Superior de Línguas e Administração (1995/2000)
-
-Experiência profissional relevante para o exercício das funções:
-
-Coordenadora da Unidade de Contabilidade e Tesouraria, da Administração Central do Sistema de Saúde, I. P. de 16 de maio de 2020 a 23 de agosto de 2022;
-
-Coordenadora do Gabinete de Gestão Orçamental e Investimentos, do Instituto Nacional de Emergência Médica, I. P. de 5 de janeiro a 15 de maio de 2020;
-
-Técnica superior na Administração Central do Sistema de Saúde, I. P. de 1 de fevereiro de 2017 a 4 de janeiro de 2020, onde exerce funções na Unidade de Controlo e Orçamento no Departamento Financeiro;
-
-Técnica superior no Alto Comissariado para as Migrações, I. P. de 1 de dezembro de 2005 a 30 de janeiro de 2017, onde exerceu funções na Departamento Financeiro;
-
-Técnica superior na Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P. de 1 de julho de 2010 a 30 de novembro de 2015 onde exerceu funções no Departamento de Gestão e Administração Geral na Unidade de Gestão Financeira.
-
-Formação complementar mais relevante:
-
-FORGEP - 19.ª edição, IPSS_ISCTE
-
-Formação em SNC-AP, Formação em Preparação e Elaboração do Orçamento nos Serviços Públicos, Formação em Contabilidade POCMS e Gestão Orçamental, e ainda Formação Pedagógica Inicial de Formadores.
+[…]
 
 315740652

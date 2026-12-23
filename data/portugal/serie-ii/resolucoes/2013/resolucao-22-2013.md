@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,11 +111,11 @@ Os membros do conselho de administração são nomeados por resolução do Conse
 
 Nos termos do artigo 13.º dos Estatutos da Autoridade da Concorrência, o mandato dos membros do conselho tem a duração de cinco anos.
 
-Considerando que através da [Resolução n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/resolucao/14-2008-3663163), publicada na 2.ª série do Diário da República, de 24 de abril, foram nomeados, respetivamente, para os cargos de presidente e vogais do conselho da Autoridade da Concorrência, Manuel Ramos de Sousa Sebastião, Jaime Serrão Andrez e João Espírito Santo Noronha, e que os respetivos mandatos se encontram findos.
+Considerando que através da [Resolução n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/resolucao/14-2008-3663163), publicada na 2.ª série do Diário da República, de 24 de abril, foram nomeados, respetivamente, para os cargos de presidente e vogais do conselho da Autoridade da Concorrência, [nome], [nome], e que os respetivos mandatos se encontram findos.
 
 Tendo presente que, nos termos do disposto nos artigos 13.º e 15.º dos Estatutos da Autoridade da Concorrência, os mandatos dos membros do conselho cessam no termo do respetivo prazo, se não houver lugar à sua renovação, mantendo-se os respetivos titulares no exercício de funções até à sua efetiva substituição.
 
-Verificando-se, assim, o termo dos mandatos de todos os membros do conselho da Autoridade da Concorrência, torna-se necessário, atenta a missão e as atribuições da referida Autoridade, proceder à nomeação de novos membros do conselho, pelo que se procede à nomeação do presidente e de um vogal, mantendo-se em exercício de funções até à sua efetiva substituição Jaime Serrão Andrez.
+Verificando-se, assim, o termo dos mandatos de todos os membros do conselho da Autoridade da Concorrência, torna-se necessário, atenta a missão e as atribuições da referida Autoridade, proceder à nomeação de novos membros do conselho, pelo que se procede à nomeação do presidente e de um vogal, mantendo-se em exercício de funções até à sua efetiva substituição [nome].
 
 Foi ouvida, nos termos do n.º 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e retificado pela Declaração de Retificação n.º 2/2012, de 25 de janeiro, a Comissão de Recrutamento e Seleção para a Administração Pública, que se pronunciou favoravelmente sobre as nomeações constantes da presente resolução.
 
@@ -131,15 +133,15 @@ Nos termos do n.º 2 do artigo 12.º dos Estatutos da Autoridade da Concorrênci
 
 1 - Dados Pessoais:
 
-Nome: António Júlio Leitão Ferreira Gomes
+Nome: [nome]
 
-Data de Nascimento: 22/03/1973
+Data de Nascimento: [data]
 
 Nacionalidade: Portuguesa
 
 2 - Formação Académica:
 
-2009 - Course for Competition Authority Economists
+2009 - Course for [nome]
 
 2005 - PhD in Economics pela Universidade de York, Reino Unido
 
@@ -173,9 +175,9 @@ Nota curricular - Vogal
 
 1 - Dados Pessoais:
 
-Nome: Nuno Rocha de Carvalho
+Nome: [nome]
 
-Data de Nascimento: 13 de maio de 1977
+Data de Nascimento: [data]
 
 Naturalidade: Lisboa, Portugal
 
@@ -191,12 +193,12 @@ Junho 2008 até ao presente - Diretor Jurídico da Sagestamo - Sociedade Gestora
 
 Abril 2003 a junho 2008 - Advogado sénior no Departamento
 
-Imobiliário, na Uría Menéndez Abogados, S.L.P. - Sucursal em Portugal (Lisboa)
+Imobiliário, na [nome], S.L.P. - Sucursal em Portugal (Lisboa)
 
-Outubro 2002 a Abril 2003 - Advogado júnior destacado no Departamento de Direito Imobiliário, Madrid, na Uría Menéndez Abogados, S.L.P.
+Outubro 2002 a Abril 2003 - Advogado júnior destacado no Departamento de Direito Imobiliário, Madrid, na [nome], S.L.P.
 
-Junho 2002 a setembro 2002 - Advogado inserido no Departamento de Direito Comercial, Lisboa, na Uría Menéndez Abogados, S.L.P. - Sucursal em Portugal
+Junho 2002 a setembro 2002 - Advogado inserido no Departamento de Direito Comercial, Lisboa, na [nome], S.L.P. - Sucursal em Portugal
 
-Setembro 2000 a junho 2002 - estágio de advocacia na José Maria Calheiros e Associados - Sociedade de Advogados
+Setembro 2000 a junho 2002 - estágio de advocacia na [nome] - Sociedade de Advogados
 
 207209765

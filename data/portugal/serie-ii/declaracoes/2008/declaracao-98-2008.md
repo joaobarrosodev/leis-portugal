@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2202285:por
 title: Declaração n.º 98/2008
 short_title: null
-summary: Punição aplicada a militar da GNR, cabo n.º 1940669 - Luís Miguel da Encarnação Simões
+summary: Punição aplicada a militar da GNR, cabo n.º [número] - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 98/2008
 
-Por despacho de SS. Ex.ª o Secretário de Estado da Administração Interna, de 22 de Fevereiro de 2008, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do n.º 1, do artigo 12.º, conjugado com a al. a), do n.º 2 do mesmo artigo, do n.º 1, artigo 13.º, conjugado com a al. a), do n.º 2 do mesmo artigo, do n.º 1, do artigo 14.º, conjugado com a al. a), do n.º 2 do mesmo artigo, todos do RDGNR, da al. e) do artigo 14.º do EMGNR, aprovado pelo D.L. 265/93, de 31 de Julho, aplicado por força do n.º 3, do artigo 8.º, do Regulamento de Disciplina da Guarda Nacional Republicana, o Cabo n.º 1940669 - Luís Miguel da Encarnação Simões, da Brigada de Trânsito da Guarda Nacional Republicana.
+Por despacho de SS. Ex.ª o Secretário de Estado da Administração Interna, de 22 de Fevereiro de 2008, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do n.º 1, do artigo 12.º, conjugado com a al. a), do n.º 2 do mesmo artigo, do n.º 1, artigo 13.º, conjugado com a al. a), do n.º 2 do mesmo artigo, do n.º 1, do artigo 14.º, conjugado com a al. a), do n.º 2 do mesmo artigo, todos do RDGNR, da al. e) do artigo 14.º do EMGNR, aprovado pelo D.L. 265/93, de 31 de Julho, aplicado por força do n.º 3, do artigo 8.º, do Regulamento de Disciplina da Guarda Nacional Republicana, o Cabo n.º [número] - [nome], da Brigada de Trânsito da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
 

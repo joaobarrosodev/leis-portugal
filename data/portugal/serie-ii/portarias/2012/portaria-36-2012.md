@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1701261:por
 title: Portaria n.º 36/2012
 short_title: null
-summary: Nomeação do Sargento-Chefe INF Armando Eduardo de Almeida Pascoal, em substituição do Sargento-Ajudante SGE Joaquim
-  José Reiçadas Benjamim
+summary: Nomeação do Sargento-Chefe [nome], em substituição do Sargento-Ajudante SGE [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +93,7 @@ validation:
 
 # Portaria n.º 36/2012
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 01 de agosto, e da [Portaria n.º 524/89](https://diariodarepublica.pt/dr/detalhe/portaria/524-1989-619683), de 10 de julho, nomear o sargento-chefe INF (14441080) Armando Eduardo de Almeida Pascoal, para o cargo de Amanuense/arquivista na Representação Militar Nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, em substituição do sargento-ajudante SGE (05474984) Joaquim José Reiçadas Benjamim, que fica exonerado do referido cargo pela presente portaria, na data em que o sargento agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 01 de agosto, e da [Portaria n.º 524/89](https://diariodarepublica.pt/dr/detalhe/portaria/524-1989-619683), de 10 de julho, nomear o sargento-chefe INF ([número]) [nome], para o cargo de Amanuense/arquivista na Representação Militar Nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, em substituição do sargento-ajudante SGE ([número]) [nome], que fica exonerado do referido cargo pela presente portaria, na data em que o sargento agora nomeado assuma funções.
 
 Nos termos do artigo 8.º, n.º 1, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 01 de agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

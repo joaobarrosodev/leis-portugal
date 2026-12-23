@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,7 +211,7 @@ O presente Regulamento entra em vigor depois de decorridos 15 dias após a sua p
 
 ## ANEXO I — Pedido de utilização do local de armazenamento de cacos
 
-Eu ..., representante legal da empresa ..., domiciliada em ..., exercendo a actividade ..., tendo tomado conhecimento do Regulamento de Depósito de Cacos da Câmara Municipal das Caldas da Rainha, venho por este meio solicitar licença de utilização de armazenagem de cacos nas instalações da Câmara Municipal, sitas em São Cristóvão, freguesia de Nossa Senhora do Pópulo, deste concelho.
+Eu ..., representante legal da empresa ..., domiciliada em ..., exercendo a actividade ..., tendo tomado conhecimento do Regulamento de Depósito de [nome] Municipal das Caldas da Rainha, venho por este meio solicitar licença de utilização de armazenagem de cacos nas instalações da Câmara Municipal, sitas em São Cristóvão, freguesia de Nossa Senhora do Pópulo, deste concelho.
 
 Anexamos guia de depósito/cheque ou caução no valor de ...$00.
 

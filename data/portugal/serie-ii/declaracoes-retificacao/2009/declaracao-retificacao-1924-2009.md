@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,50 +88,12 @@ validation:
 
 # Declaração de rectificação n.º 1924/2009
 
-Por ter sido omitida a nota curricular da licenciada Maria Teresa Lemos Spencer Salomão, nomeada, em regime de substituição, para o cargo de direcção intermédia de 1.º grau, da Direcção de Serviços de Organização e Qualidade desta Secretaria-Geral, a que se refere o [Despacho n.º 16527/2009](https://diariodarepublica.pt/dr/detalhe/despacho/16527-2009-3108149), publicado no Diário da República, 2.ª série n.º 139, de 21 de Julho de 2009, pág. 28462, agora se publica.
+Por ter sido omitida a nota curricular da licenciada [nome], nomeada, em regime de substituição, para o cargo de direcção intermédia de 1.º grau, da Direcção de Serviços de Organização e Qualidade desta Secretaria-Geral, a que se refere o [Despacho n.º 16527/2009](https://diariodarepublica.pt/dr/detalhe/despacho/16527-2009-3108149), publicado no Diário da República, 2.ª série n.º 139, de 21 de Julho de 2009, pág. 28462, agora se publica.
 
 29 de Julho de 2009. - O Secretário-Geral, A. Mira dos Santos.
 
 Nota Curricular
 
-1 - Dados pessoais
-
-Nome: Maria Teresa Lemos Spencer Salomão
-
-Data de nascimento: 19 de Dezembro de 1969
-
-2 - Habilitações Literárias
-
-Licenciatura em Sociologia, na variante de especialização de Sociologia Industrial, das Organizações e do Trabalho, pela Universidade Autónoma de Lisboa (1987-1992);
-
-Pós-graduação em Gestão da Qualidade, pela Universidade Aberta (1996-1997: conclusão da componente curricular do 1.º curso de Mestrado em Gestão da Qualidade).
-
-3 - Experiência profissional
-
-Desempenhou funções como Técnica Superior nos seguintes organismos:
-
-Desde Novembro de 2008 - Secretaria-Geral do Ministério da Administração Interna: Direcção de Serviços de Modernização e Qualificação;
-
-De Janeiro de 2005 a Novembro de 2008 - Secretaria-Geral do Ministério da Economia e da Inovação: Direcção de Serviços de Organização e Qualidade e Direcção de Serviços de Auditoria e Controlo Interno;
-
-De Janeiro a Dezembro de 2004 - Gabinete de Gestão do Ministério da Economia - GAGEST: Direcção de Serviços de Organização e Qualidade;
-
-De Julho de 2002 a Dezembro de 2003 - Secretaria-Geral do Ministério da Economia: Direcção de Serviços de Desenvolvimento Organizacional e Qualidade;
-
-De Maio de 1994 a Junho de 2002 - Instituto Português da Qualidade - IPQ: Equipa de Projectos Especiais/Cooperação e Direcção de Serviços de Acreditação;
-
-De entre as actividades desenvolvidas, salientam-se as seguintes:
-
-Desenvolvimento de medidas de racionalização de circuitos, metodologias e instrumentos de gestão, através do mapeamento e redesenho de procedimentos;
-
-Membro da Equipa de Auto-Avaliação CAF - Estrutura Comum de Avaliação - participação num autodiagnóstico organizacional;
-
-Realização de auditorias, nomeadamente na área da qualidade e do Sistema de Controlo Interno da Administração Financeira do Estado;
-
-Colaboração na definição dos requisitos técnicos de várias aplicações informáticas, nomeadamente de planeamento e de controlo da execução dos objectivos, na óptica do SIADAP, de gestão de atendimento e de gestão documental;
-
-Representante do IPQ em entidades nacionais e internacionais na área da qualidade e do ambiente, nomeadamente na EA-European Co-operation for Accreditation, no CNQ (Conselho Nacional da Qualidade), na RELACRE (Associação de Laboratórios Acreditados de Portugal) e na CT 150 (Comissão Técnica de Normalização "Gestão Ambiental");
-
-Vários artigos publicados em revista nacional na área da qualidade, como autora e co-autora.
+[…]
 
 202158442

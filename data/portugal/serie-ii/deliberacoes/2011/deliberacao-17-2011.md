@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1622191:por
 title: Deliberação n.º 17/2011
 short_title: null
-summary: Autoriza a concessão de licença sem remuneração ao assistente de ortopedia Manuel Vieira da Silva
+summary: Autoriza a concessão de licença sem remuneração ao assistente de ortopedia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 17/2011
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., de 28-10-2010, no uso de competência delegada, foi autorizada a concessão de licença sem remuneração ao Assistente de Ortopedia Manuel Vieira da Silva, do quadro de pessoal médico deste Centro Hospitalar com efeitos a 1 de Novembro de 2010, para celebração de contrato individual de trabalho com a Escala Braga - Entidade Gestora do Estabelecimento, S. A., nos termos dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15/01, do artigo 18.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29/12 e de harmonia com o previsto na alínea a) do n.º 4 do artigo 35.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010) de 4 de Agosto.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., de 28-10-2010, no uso de competência delegada, foi autorizada a concessão de licença sem remuneração ao Assistente de Ortopedia [nome], do quadro de pessoal médico deste Centro Hospitalar com efeitos a 1 de Novembro de 2010, para celebração de contrato individual de trabalho com a Escala Braga - Entidade Gestora do Estabelecimento, S. A., nos termos dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15/01, do artigo 18.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29/12 e de harmonia com o previsto na alínea a) do n.º 4 do artigo 35.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010) de 4 de Agosto.
 
 2 de Dezembro de 2010. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

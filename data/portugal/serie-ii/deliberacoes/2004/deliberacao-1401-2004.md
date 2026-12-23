@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -80,64 +82,18 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-13T11:02:34Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
 # Deliberação n.º 1401/2004
 
-Deliberação n.º 1401/2004. - Por deliberação de 21 de Outubro de 2004, o conselho de administração do Centro Hospitalar de Lisboa (Zona Central) nomeou, em comissão de serviço, o Dr. Inácio Francisco Simões de Oliveira, assessor principal do quadro de pessoal da Direcção-Geral dos Serviços Prisionais, no lugar de director de serviços de Gestão de Recursos Humanos do mesmo Centro, do quadro de pessoal transitóio do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos a partir de 2 de Novembro de 2004, por preencher os requisitos legais de provimento, se enquadrar no perfil pretendido e beneficiar da preferência referida no aviso que publicitou o respectivo procedimento de recrutamento e selecção, nos termos do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, conforme a síntese curricular junta. (Não carece de declaração prévia de conformidade do Tribunal de Contas.)
+Deliberação n.º 1401/2004. - Por deliberação de 21 de Outubro de 2004, o conselho de administração do Centro Hospitalar de Lisboa (Zona Central) nomeou, em comissão de serviço, o Dr. [nome], assessor principal do quadro de pessoal da Direcção-Geral dos Serviços Prisionais, no lugar de director de serviços de Gestão de Recursos Humanos do mesmo Centro, do quadro de pessoal transitóio do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos a partir de 2 de Novembro de 2004, por preencher os requisitos legais de provimento, se enquadrar no perfil pretendido e beneficiar da preferência referida no aviso que publicitou o respectivo procedimento de recrutamento e selecção, nos termos do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, conforme a síntese curricular junta. (Não carece de declaração prévia de conformidade do Tribunal de Contas.)
 
 8 de Novembro de 2004. - Pelo Conselho de Administração, o Vogal Executivo, Francisco Oliveira.
 
 Síntese curricular
 
-Nome - Inácio Francisco Simões de Oliveira.
-
-Data de nascimento - 29 de Janeiro de 1953.
-
-Estado civil - casado.
-
-Morada - Rua das Meloas, 27, 1.º, esquerdo, 2800-465 Almada.
-
-Telefones - 919480285; 212595565; 213038693.
-
-Habilitações literárias e profissionais:
-
-Licenciatura em Direito pela Faculdade de Direito de Lisboa, em 15 de Julho de 1983. Inscrição suspensa na Ordem dos Advogados;
-
-Admissão na função pública - 20 de Janeiro de 1972;
-
-Ingresso na carreira técnica superior - 2 de Outubro de 1984;
-
-Cargo actual - director de serviços de Administração e Gestão de Recursos Humanos da Secretaria-Geral do Ministério da Defesa Nacional desde 11 de Agosto de 1999, em comissão de serviço;
-
-Categoria e serviço de origem - assessor principal, com vínculo definitivo ao quadro de pessoal técnico superior da Direcção-Geral dos Serviços Prisionais.
-
-Experiência profissional anterior:
-
-a) Em serviços da área da saúde:
-
-Director de Serviços de Gestão de Recursos Humanos do Hospital Garcia de Orta, em Almada, de 17 de Agosto de 1994 a 16 de Agosto de 1997, em comissão de serviço;
-
-Consultor jurídico do Hospital Garcia de Orta de 1 de Março de 1992 a 16 de Agosto de 1994;
-
-Inspector da Inspecção-Geral da Saúde de 18 de Março de 1986 a 3 de Setembro de 1991;
-
-b) Noutros serviços:
-
-Consultor do Sindicato dos Quadros Técnicos do Estado desde Março de 2000;
-
-Adjunto do director do Estabelecimento Prisional Central do Linhó de 17 de Agosto de 1997 a 10 de Agosto de 1999;
-
-Inspector dos Serviços Prisionais de 4 de Setembro de 1991 a 16 de Agosto de 1994;
-
-Consultor jurídico da Associação Sindical dos Trabalhadores dos Serviços Prisionais de Setembro de 1994 a Julho de 1997;
-
-Ténico superior na Divisão de Gestão de Recursos Humanos da Direcção-Geral de Segurança Social de 2 de Outubro de 1984 a 17 de Março de 1986;
-
-Consultor jurídico do Sindicato dos Quadros da Aviação Comercial no ano de 1984;
-
-Funcionário dos Serviços de Contribuintes e de Contencioso de Cobranças do ex-Centro Regional de Segurança Social de Lisboa de 1 de Abril de 1972 a 1 de Outubro de 1984;
-
-Funcionário do Instituto Nacional de Estatística de 20 de Janeiro a 31 de Março de 1972.
+[…]

@@ -4,7 +4,7 @@ id: pt:dre:989257862:por
 title: Deliberação n.º 1549/2025
 short_title: null
 summary: Delegação de competências do conselho diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e
-  Vale do Tejo, I. P., no vice-presidente do conselho diretivo, Joaquim Sardinha.
+  Vale do Tejo, I. P., no vice-presidente do conselho diretivo, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 O Conselho Diretivo, da CCDR Lisboa e Vale do Tejo, I. P., no âmbito da delegação de competências conferida pelo Despacho n.º 5895/2024, de 24 de maio de 2024, publicado no Diário da República, 2.ª série, n.º 101, conjugado com disposto nos artigos 44.º a 47.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, visando uma maior agilização e celeridade dos procedimentos, que não ficam assim dependentes das reuniões quinzenais do referido Órgão, determinou, em reunião de Conselho Diretivo, de 24 de novembro de 2025, através da Deliberação 102/2025, delegar, nos termos do artigo 109.º do Código dos Contratos Públicos (CCP), aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, todas as competências atribuídas para a decisão de contratar, sem prejuízo do disposto na parte final no n.º 2 do artigo 69.º do CCP, nos termos seguintes:
 
-1 - Delegar, no Vice-Presidente, Joaquim Francisco da Silva Sardinha, todas as competências atribuídas para a decisão de contratar, sem prejuízo do disposto na parte final no n.º 2 do artigo 69.º do CCP, referente ao procedimento de aquisição de empreitada para Empreitada de Reabilitação e Requalificação dos Edifícios e Infraestruturas do Polo de Inovação para a Conservação e Valorização da Diversidade da Videira (Pegões).
+1 - Delegar, no Vice-Presidente, [nome], todas as competências atribuídas para a decisão de contratar, sem prejuízo do disposto na parte final no n.º 2 do artigo 69.º do CCP, referente ao procedimento de aquisição de empreitada para Empreitada de Reabilitação e Requalificação dos Edifícios e Infraestruturas do Polo de Inovação para a Conservação e Valorização da Diversidade [nome] (Pegões).
 
 2 - A presente deliberação produz efeitos a partir de 24 de novembro de 2025.
 

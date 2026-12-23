@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,20 +91,20 @@ validation:
 
 Portaria n.º 1057/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 3 de Agosto de 2004, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e os efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF SP secretariado RC (03774595) Anasilda Miranda da Silva Machado.
+ALF SP secretariado RC ([número]) [nome].
 
-ALF C PE RC (14839597) António Cândido da Silva Gomes.
+ALF C PE RC ([número]) [nome].
 
-ALF SP secretariado RC (06336099) Carla Alexandra Oliveira Faustino.
+ALF SP secretariado RC ([número]) [nome].
 
-ALF A camp. info. obs. ligac. RC (05133497) Gonçalo Nuno Santana Basílio.
+ALF A camp. info. obs. ligac. RC ([número]) [nome].
 
-ALF I Transm. Infantaria RC (07324998) Lisa Maria Pereira Monteiro.
+ALF I Transm. Infantaria RC ([número]) Lisa [nome].
 
-ALF I atirador RC (17000995) Luís Filipe Cardoso Pinto.
+ALF I atirador RC ([número]) [nome].
 
-ALF SM Tecn. man. mat. auto RC (15968694) Nuno Miguel da Silva Palminha dos Santos.
+[nome]. man. mat. auto RC ([número]) [nome].
 
-ALF I armas Pes. mort. RC (20642293) Paulo Jorge Lisboa Ribeiro.
+ALF I armas Pes. mort. RC ([número]) [nome].
 
-6 de Setembro de 2004. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Rui Garcia Simões, TCOR INF.
+6 de Setembro de 2004. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], TCOR INF.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -872,7 +874,7 @@ c) Topo norte da Rua de António Capa;
 
 d) Topo norte da Rua do Dr. Sousa Martins;
 
-e) Topo norte da Rua Alm. Cândido dos Reis;
+e) Topo norte da Rua Alm. [nome];
 
 f) Topo norte da Rua do Dr. Oliveira Martins.
 
@@ -886,7 +888,7 @@ c) Topo sul da Rua do 1.º de Maio;
 
 d) Topo sul da Rua do Dr. Sousa Martins;
 
-e) Topo sul da Rua do Alm. Cândido dos Reis;
+e) Topo sul da Rua do Alm. [nome];
 
 f) Topo sul da Rua de D. Pedro V;
 

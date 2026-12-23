@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:3076150:por
-title: Regulamento n.º 118-M/2007
+title: Regulamento n.º 118-M/[número]
 short_title: null
 summary: Regulamento de Trânsito e de Estacionamento de Duração Limitada
 jurisdiction: portugal
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
   errors: []
 ---
 
-# Regulamento n.º 118-M/2007
+# Regulamento n.º 118-M/[número]
 
 Para os devidos efeitos, faz-se público que, em reunião da Câmara Municipal de Valongo, realizada em 19 de Abril de 2007, foi aprovado o Regulamento de Trânsito e de Estacionamento de Duração Limitada, nos termos abaixo referidos, tendo sido dado conhecimento do mesmo à Assembleia Municipal, na sessão ordinária de 30 de Abril de 2007:
 

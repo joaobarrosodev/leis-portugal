@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Declaração de rectificação n.º 1669/2010
 
 Por ter saído com inexactidão o aviso n.º 14 619/2010, respeitante ao procedimento concursal para o preenchimento de três postos de trabalho na carreira e categoria de assistente técnico do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., serviços de âmbito regional, publicado no Diário da República, 2.ª série, n.º 142, de 23 de Julho de 2010, rectifica-se que onde se lê:
 
-«2.º Vogal - Manuela Conceição Rodrigues, Assistente Técnico, Serviços de Âmbito Regional»
+«2.º Vogal - [nome], Assistente Técnico, Serviços de Âmbito Regional»
 
 deve ler -se:
 
-«2.º vogal - Maria Manuela Salema Rodrigues, assistente técnica, serviços de âmbito regional.»
+«2.º vogal - [nome], assistente técnica, serviços de âmbito regional.»
 
 9 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ Por despacho do secretário-geral do Ministério da Saúde de 13 de Abril de 200
 
 Alteração do júri do concurso interno de acesso para a categoria de um técnico de diagnóstico e terapêutica de 1.ª classe, área de cardiopneumologia, (aviso n.º 20410/2007, publicado no Diário da República, 2.ª, n.º 204, de 23 de Outubro de 2007):
 
-Presidente: - Maria Luísa de Carvalho Ribeiro, técnica especialista do Hospital José Luciano de Castro, Anadia.
+Presidente: - [nome], técnica especialista do Hospital José [nome], Anadia.
 
-1.º vogal efectivo - Maria de Lurdes Oliveira da Silva, técnica principal do Hospital Dr. Francisco Zagalo, Ovar.
+1.º vogal efectivo - [nome], técnica principal do Hospital Dr. Francisco Zagalo, Ovar.
 
-2.º vogal efectivo: - Lúcia Fernanda Jesus Ferreira, técnica de 1.ª classe do Hospital Infante D. Pedro.
+2.º vogal efectivo: - [nome], técnica de 1.ª classe do Hospital Infante D. Pedro.
 
-1.º vogal suplente: - Catarina Isabel Gabriel, técnica de 1.ª classe do Hospital Infante D. Pedro.
+1.º vogal suplente: - [nome], técnica de 1.ª classe do Hospital Infante D. Pedro.
 
-2.º vogal suplente: - Maria de Lurdes Pessoa da Silva Ruivo, técnico especialista de 1.ª classe do Hospital Arcebispo João Crisóstomo, Cantanhede.
+2.º vogal suplente: - [nome], técnico especialista de 1.ª classe do Hospital Arcebispo [nome], Cantanhede.
 
 21 de Dezembro de 2009. - A Presidente do Conselho de Administração, Ana Lúcia Castro.
 

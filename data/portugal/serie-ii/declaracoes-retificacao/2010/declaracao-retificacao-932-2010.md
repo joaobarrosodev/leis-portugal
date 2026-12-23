@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Declaração de rectificação n.º 932/2010
 
-Por não ter sido publicado (por lapso informático) o Projecto de Regulamento da Biblioteca Municipal de Chamusca Ruy Gomes da Silva, anexo ao aviso n.º 8989/2010, publicado no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2010, publica-se novamente, em anexo, o aviso e o Projecto de Regulamento.
+Por não ter sido publicado (por lapso informático) o Projecto de Regulamento da Biblioteca Municipal de Chamusca [nome], anexo ao aviso n.º 8989/2010, publicado no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2010, publica-se novamente, em anexo, o aviso e o Projecto de Regulamento.
 
 5 de Maio de 2010. - O Presidente da Câmara, Sérgio Morais da Conceição Carrinho.
 
 ## ANEXO
 
-Sérgio Morais da Conceição Carrinho, presidente da Câmara Municipal de Chamusca, torna público que, nos termos e para os efeitos do disposto no artigo 118.º do Código do Procedimento Administrativo e durante o período de 30 dias a contar do dia seguinte ao da publicação deste aviso no Diário da República, 2.ª série, é submetido a apreciação pública o Projecto de Regulamento de Biblioteca Municipal de Chamusca Ruy Gomes da Silva, que foi presente à reunião ordinária pública desta Câmara Municipal realizada em 12 de Abril de 2010.
+Sérgio Morais da Conceição Carrinho, presidente da Câmara Municipal de Chamusca, torna público que, nos termos e para os efeitos do disposto no artigo 118.º do Código do Procedimento Administrativo e durante o período de 30 dias a contar do dia seguinte ao da publicação deste aviso no Diário da República, 2.ª série, é submetido a apreciação pública o Projecto de Regulamento de Biblioteca Municipal de Chamusca [nome], que foi presente à reunião ordinária pública desta Câmara Municipal realizada em 12 de Abril de 2010.
 
 Durante o referido período poderão os interessados consultar, na Biblioteca Municipal de Chamusca e Juntas de Freguesia do Concelho, nas horas normais de expediente e em www.cm-chamusca.pt, o mencionado projecto de Regulamento e sobre ele formular quaisquer sugestões, reclamações ou observações, as quais deverão ser dirigidas, por escrito, ao Presidente da Câmara Municipal.
 
 Chamusca, 15 de Abril de 2010. - O Presidente da Câmara, Sérgio Morais da Conceição Carrinho.
 
-Projecto de Regulamento de Biblioteca Municipal de Chamusca Ruy Gomes da Silva
+Projecto de Regulamento de Biblioteca Municipal de Chamusca [nome]
 
 Preâmbulo
 
-A Biblioteca Municipal da Chamusca Ruy Gomes da Silva é um serviço público prestado pelo Município a toda a população chamusquense. Este organismo visa principalmente possibilitar e contribuir para o plano de desenvolvimento e elevação do nível de formação social e cultural da comunidade, na perspectiva de construir uma sociedade democrática, justa e solidária.
+A Biblioteca Municipal da Chamusca [nome] é um serviço público prestado pelo Município a toda a população chamusquense. Este organismo visa principalmente possibilitar e contribuir para o plano de desenvolvimento e elevação do nível de formação social e cultural da comunidade, na perspectiva de construir uma sociedade democrática, justa e solidária.
 
 ### Capítulo I — Âmbito e estrutura
 
@@ -124,7 +126,7 @@ e) Contribuir para a ocupação dos tempos livres.
 
 ###### Artigo 3.º — Actividades
 
-1 - Com vista à prossecução dos seus objectivos gerais, a Biblioteca Municipal da Chamusca Ruy Gomes da Silva, desenvolverá, entre outras, as seguintes actividades:
+1 - Com vista à prossecução dos seus objectivos gerais, a Biblioteca Municipal da Chamusca [nome], desenvolverá, entre outras, as seguintes actividades:
 
 a) Actualização permanente do seu fundo documental: livros, periódicos, CD-ROM's, CD's áudio e DVD's, de acordo com as recomendações internacionais, de forma a evitar o rápido envelhecimento dos fundos;
 
@@ -300,7 +302,7 @@ e) Utilizar o telemóvel nas salas de leitura, devendo este estar no modo de sil
 
 ###### Artigo 11.º — Serviços prestados
 
-1 - Os serviços prestados pela Biblioteca Municipal da Chamusca Ruy Gomes da Silva são inteiramente gratuitos com excepção de tudo o que é tabelado e consta especificamente neste Regulamento e Tabela de Taxas.
+1 - Os serviços prestados pela Biblioteca Municipal da Chamusca [nome] são inteiramente gratuitos com excepção de tudo o que é tabelado e consta especificamente neste Regulamento e Tabela de Taxas.
 
 2 - A Biblioteca Municipal está dotada de serviço de fotocópias e poderá ser usada para reproduções dos fundos aí existentes mediante o pagamento da respectiva taxa (consultar Tabela de Taxas), com observância das normas constantes do Código dos Direitos de Autor, Direitos Conexos e respectiva legislação complementar.
 

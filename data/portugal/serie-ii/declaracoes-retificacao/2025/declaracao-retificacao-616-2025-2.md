@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ Onde se lê:
 
 | « | Caraterização do posto de trabalho | Nome | Carreira | Categoria | Nível remuneratório | Observações |
 | --- | --- | --- | --- | --- | --- | --- |
-| Funções de natureza executiva, de caráter manual ou mecânico, enquadradas em diretivas gerais bem definidas e com graus de complexidade variáveis;Execução de tarefas de apoio elementares, indispensáveis ao funcionamento dos órgãos e serviços, podendo comportar esforço físico;Responsabilidade pelos equipamentos sob sua guarda e pela sua correta utilização, procedendo, quando necessário, à manutenção e reparação dos mesmos. | Albino Cruz Baptista Ferreira | Assistente operacional | Assistente operacional | 5 | a) |  |
+| Funções de natureza executiva, de caráter manual ou mecânico, enquadradas em diretivas gerais bem definidas e com graus de complexidade variáveis;Execução de tarefas de apoio elementares, indispensáveis ao funcionamento dos órgãos e serviços, podendo comportar esforço físico;Responsabilidade pelos equipamentos sob sua guarda e pela sua correta utilização, procedendo, quando necessário, à manutenção e reparação dos mesmos. | [nome] | Assistente operacional | Assistente operacional | 5 | a) |  |
 | […] | […] | […] | - | - |  |  |
-| Lídia Maria Teixeira Dias Pereira Barbosa | Assistente operacional | Assistente operacional | 5 | a) | » |  |
+| [nome] | Assistente operacional | Assistente operacional | 5 | a) | » |  |
 
 deve ler-se:
 
 | « | Caraterização do posto de trabalho | Nome | Carreira | Categoria | Nível remuneratório | Observações |
 | --- | --- | --- | --- | --- | --- | --- |
-| Funções de natureza executiva, de caráter manual ou mecânico, enquadradas em diretivas gerais bem definidas e com graus de complexidade variáveis;Execução de tarefas de apoio elementares, indispensáveis ao funcionamento dos órgãos e serviços, podendo comportar esforço físico;Responsabilidade pelos equipamentos sob sua guarda e pela sua correta utilização, procedendo, quando necessário, à manutenção e reparação dos mesmos. | Albino Cruz Baptista Ferreira | Assistente operacional | Assistente operacional | 5 | d) |  |
+| Funções de natureza executiva, de caráter manual ou mecânico, enquadradas em diretivas gerais bem definidas e com graus de complexidade variáveis;Execução de tarefas de apoio elementares, indispensáveis ao funcionamento dos órgãos e serviços, podendo comportar esforço físico;Responsabilidade pelos equipamentos sob sua guarda e pela sua correta utilização, procedendo, quando necessário, à manutenção e reparação dos mesmos. | [nome] | Assistente operacional | Assistente operacional | 5 | d) |  |
 | […] | […] | […] | - | - |  |  |
-| Lídia Maria Teixeira Dias Pereira Barbosa | Assistente operacional | Assistente operacional | 5 | d) |  |  |
+| [nome] | Assistente operacional | Assistente operacional | 5 | d) |  |  |
 
 [...]
 
@@ -108,6 +110,6 @@ d) Trabalhador(a) em mobilidade interna com contrato de trabalho em funções p�
 
 Nos termos e ao abrigo dos poderes e competências conferidas pela Secretária de Estado da Gestão da Saúde, através do Despacho n.º 3517/2025, publicado no Diário da República, 2.ª série, n.º 56, de 20 de março de 2025, procedo à publicitação do presente ato.
 
-26 de junho de 2025. - O Dirigente Máximo, André Filipe de Sousa da Trindade Ferreira.
+26 de junho de 2025. - O Dirigente Máximo, [nome].
 
 319228861

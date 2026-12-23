@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:106471272:por
 title: Regulamento n.º 97/2017
 short_title: null
-summary: Regulamento do Concurso de Poesia Agostinho Gomes
+summary: Regulamento do Concurso de Poesia [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,17 +101,17 @@ validation:
 
 # Regulamento n.º 97/2017
 
-António Isidro Marques Figueiredo, Presidente da Câmara Municipal de Oliveira de Azeméis, torna público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, (aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro), e pela alínea c) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) (e posteriores alterações), de 12 de setembro, a Assembleia Municipal em sessão ordinária de 14 de novembro de 2016, sob proposta da Câmara Municipal na sua reunião ordinária de 29 de setembro de 2016, aprovou o Regulamento do Concurso de Poesia Agostinho Gomes.
+António Isidro Marques Figueiredo, Presidente da Câmara Municipal de Oliveira de Azeméis, torna público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, (aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro), e pela alínea c) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) (e posteriores alterações), de 12 de setembro, a Assembleia Municipal em sessão ordinária de 14 de novembro de 2016, sob proposta da Câmara Municipal na sua reunião ordinária de 29 de setembro de 2016, aprovou o Regulamento do Concurso de Poesia [nome].
 
 20 de janeiro de 2017. - O Presidente da Câmara Municipal, António Isidro Marques Figueiredo, Dr.
 
-Regulamento do Concurso de Poesia Agostinho Gomes
+Regulamento do Concurso de Poesia [nome]
 
 Preâmbulo
 
-Agostinho Gomes nasceu na freguesia de Couto de Cucujães, deste Município de Oliveira de Azeméis, a 7 de janeiro de 1918 e faleceu a 11 de julho de 1998 em Mafamude, Vila Nova de Gaia. Após a instrução primária e secundária, frequentou a Faculdade de Letras da Universidade de Coimbra, onde concluiu a licenciatura em Filologia Românica e o curso de Ciências Pedagógicas, exercendo professorado em diversos estabelecimentos de ensino. Para além da colaboração em diversos jornais e revistas como autor literário, está integrado em diversas antologias e foi traduzido e objeto de críticas literárias em França, Bélgica e Espanha, tendo publicado vários livros e destacando-se como poeta.
+[nome] nasceu na freguesia de Couto de Cucujães, deste Município de Oliveira de Azeméis, a [data] e faleceu a 11 de julho de 1998 em Mafamude, Vila Nova de Gaia. Após a instrução primária e secundária, frequentou a Faculdade de Letras da Universidade de Coimbra, onde concluiu a licenciatura em Filologia Românica e o curso de Ciências Pedagógicas, exercendo professorado em diversos estabelecimentos de ensino. Para além da colaboração em diversos jornais e revistas como autor literário, está integrado em diversas antologias e foi traduzido e objeto de críticas literárias em França, [nome], tendo publicado vários livros e destacando-se como poeta.
 
-Considerando as atribuições que estão acometidas às Autarquias Locais, de âmbito cultural, a Câmara Municipal de Oliveira de Azeméis, com a participação da Junta de Freguesia da Vila de Cucujães e o Núcleo de Atletismo de Cucujães, entendeu instituir o Concurso de Poesia Agostinho Gomes, destinando a estimular e a desenvolver a poesia, bem como homenagear o grande poeta do município, consolidando uma atividade que estimula o envolvimento efetivo das pessoas.
+Considerando as atribuições que estão acometidas às Autarquias Locais, de âmbito cultural, a Câmara Municipal de Oliveira de Azeméis, com a participação da Junta de Freguesia da Vila de Cucujães e o Núcleo de Atletismo de Cucujães, entendeu instituir o Concurso de Poesia [nome], destinando a estimular e a desenvolver a poesia, bem como homenagear o grande poeta do município, consolidando uma atividade que estimula o envolvimento efetivo das pessoas.
 
 Sendo uma das competências da câmara municipal nos termos da alínea u) do artigo 33.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, apoiar atividades de natureza social, cultural, educativa, entre outras, está presente na elaboração do presente regulamento a prossecução das competências da câmara municipal, que tem subjacente o interesse público e o respeito pelo princípio da proporcionalidade, de acordo com o qual aquelas não devem ultrapassar o custo da atividade pública local ou o benefício auferido pelo particular.
 
@@ -125,7 +127,7 @@ Assim, e no âmbito do poder regulamentar conferido às Câmaras Municipais para
 
 Instituição
 
-O Município de Oliveira de Azeméis, através dos serviços da Biblioteca Municipal Ferreira de Castro, institui pelo presente regulamento o Concurso de Poesia Agostinho Gomes, com a participação da Junta de Freguesia da Vila de Cucujães, do Núcleo de Atletismo de Cucujães e outras entidades que se vierem a mostrar interessadas e sejam aceites por deliberação da Câmara Municipal de Oliveira de Azeméis.
+O Município de Oliveira de Azeméis, através dos serviços da Biblioteca Municipal Ferreira de Castro, institui pelo presente regulamento o Concurso de Poesia [nome], com a participação da Junta de Freguesia da Vila de Cucujães, do Núcleo de Atletismo de Cucujães e outras entidades que se vierem a mostrar interessadas e sejam aceites por deliberação da Câmara Municipal de Oliveira de Azeméis.
 
 ###### Artigo 2.º — Objetivo e periodicidade
 
@@ -151,7 +153,7 @@ d) Devem ser enviadas seis cópias, no caso de envio por correio normal;
 
 ###### Artigo 4.º — Modo de apresentação de candidaturas
 
-1 - Os trabalhos devem ser assinados com pseudónimo e apresentados em envelope fechado, sem qualquer identificação, em cujo rosto se deve escrever "Candidatura ao Concurso de Poesia Agostinho Gomes".
+1 - Os trabalhos devem ser assinados com pseudónimo e apresentados em envelope fechado, sem qualquer identificação, em cujo rosto se deve escrever "Candidatura ao Concurso de Poesia [nome]".
 
 2 - Cada envelope postal corresponde a uma e só uma candidatura.
 
@@ -175,7 +177,7 @@ Contacto telefónico.
 
 ###### Artigo 5.º — Local e prazo de entrega
 
-1 - As candidaturas podem ser entregues pessoalmente na Biblioteca Municipal Ferreira de Castro, através do correio eletrónico para concurso.agostinhogomes@bm-ferreiradecastro.com ou através do correio para a seguinte morada:
+1 - As candidaturas podem ser entregues pessoalmente na Biblioteca Municipal Ferreira de Castro, através do correio eletrónico para [número] ou através do correio para a seguinte morada:
 
 Biblioteca Municipal Ferreira de Castro
 

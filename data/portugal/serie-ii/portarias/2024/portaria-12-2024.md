@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836524293:por
 title: Portaria n.º 12/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 3.ª classe, ao Tenente Ricardo Jorge Santos Silvano
+summary: Louva e concede a Medalha da Defesa Nacional, 3.ª classe, ao Tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 12/2024
 
-Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, o 141161-G, Tenente, Recursos Humanos e Logística, Ricardo Jorge Santos Silvano, pela elevada competência técnico-profissional e relevantes qualidades pessoais demonstradas, ao longo dos últimos três anos, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
+Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, o [número], Tenente, Recursos Humanos e Logística, [nome], pela elevada competência técnico-profissional e relevantes qualidades pessoais demonstradas, ao longo dos últimos três anos, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
 
-No exercício das suas funções de chefe de Centro de Divulgação do Dia da Defesa Nacional, o Tenente Ricardo Silvano demonstrou relevante espírito de missão, associado a excelentes qualidades pedagógicas e inegáveis capacidades de liderança, as quais muito contribuíram para uma maior e melhor sensibilização para a temática da Defesa Nacional e do conhecimento das Forças Armadas Portuguesas junto dos jovens convocados a esse dever militar.
+No exercício das suas funções de chefe de Centro de Divulgação do Dia da Defesa Nacional, o Tenente [nome] demonstrou relevante espírito de missão, associado a excelentes qualidades pedagógicas e inegáveis capacidades de liderança, as quais muito contribuíram para uma maior e melhor sensibilização para a temática da Defesa Nacional e do conhecimento das Forças Armadas Portuguesas junto dos jovens convocados a esse dever militar.
 
 No desempenho das tarefas que lhe foram atribuídas, o militar evidenciou características de um oficial extremamente bem formado, competente, não só a nível militar como também na área da comunicação, tendo demonstrado, em todas as circunstâncias, uma conduta profissional irrepreensível, um excecional sentido do dever e uma permanente dedicação e disponibilidade para o serviço.
 
-Oficial disciplinado, responsável, dotado de uma inabalável vontade de bem servir, o Tenente Ricardo Silvano destacou-se, ainda, por elevados dotes de caráter, numa clara afirmação de saber estar e saber ser, tendo mantido sempre na sua relação com superiores e pares uma sã camaradagem, respeito, consideração e admiração de todos os que com ele conviveram, contribuindo para um clima de confiança, de participação e cooperação nas equipas que integrou.
+Oficial disciplinado, responsável, dotado de uma inabalável vontade de bem servir, o Tenente [nome] destacou-se, ainda, por elevados dotes de caráter, numa clara afirmação de saber estar e saber ser, tendo mantido sempre na sua relação com superiores e pares uma sã camaradagem, respeito, consideração e admiração de todos os que com ele conviveram, contribuindo para um clima de confiança, de participação e cooperação nas equipas que integrou.
 
-Pelas razões expostas, manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pelo Tenente Ricardo Silvano, que tem contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pelo Tenente [nome], que tem contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea c) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), na sua redação atual, concedo a Medalha da Defesa Nacional, de 3.ª classe, ao NIP 141161-G, Tenente, Recursos Humanos e Logística, Ricardo Jorge Santos Silvano.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea c) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), na sua redação atual, concedo a Medalha da Defesa Nacional, de 3.ª classe, ao NIP [número], Tenente, Recursos Humanos e Logística, [nome].
 
 4 de dezembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

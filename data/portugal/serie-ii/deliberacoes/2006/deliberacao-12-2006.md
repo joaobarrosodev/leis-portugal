@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 12/2006
 
-Deliberação n.º 12/2006. - A firma Orion Corporation, titular da autorização de introdução no mercado (AIM) do medicamento Diviseq, Comprimido a 2 mg+(10 mg+2 mg)+1 mg, concedida em 24 de Janeiro de 2001, consubstanciada na autorização com os registos n.os 3466984 e 3467081, requereu ao INFARMED a revogação da mesma, conforme ofício de 6 de Maio de 2005.
+Deliberação n.º 12/2006. - A firma [nome], titular da autorização de introdução no mercado (AIM) do medicamento Diviseq, Comprimido a 2 mg+(10 mg+2 mg)+1 mg, concedida em 24 de Janeiro de 2001, consubstanciada na autorização com os registos n.os 3466984 e 3467081, requereu ao INFARMED a revogação da mesma, conforme ofício de 6 de Maio de 2005.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

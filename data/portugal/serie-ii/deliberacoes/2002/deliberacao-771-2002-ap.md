@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 771/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 31 de Janeiro de 2001:
 
-Dina Fernanda Barreiros de Oliveira e Maria Salete Martins Figueiredo - nomeadas, precedendo concurso público, auxiliares de acção médica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Fevereiro de 2002, por conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeadas, precedendo concurso público, auxiliares de acção médica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Fevereiro de 2002, por conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Março de 2002. - O Chefe de Repartição de Pessoal, António Martins da Silva.

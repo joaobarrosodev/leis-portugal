@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,10 +150,10 @@ Presidente - Prof. Doutor João Pedro de Barros, presidente do IPV.
 
 Vogais efectivos:
 
-Prof. Doutor Alberto Manuel Vara Branco, professor-coordenador da Escola Superior de Educação de Viseu.
+Prof. [nome], professor-coordenador da Escola Superior de Educação de Viseu.
 
-Doutora Maria Teresa Osório Antas de Barros, professora-adjunta da Escola Superior de Educação de Viseu.
+Doutora [nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
-Vogal suplente - Prof.ª Doutora Ana Paula de Oliveira Cardoso, professora-adjunta da Escola Superior de Educação de Viseu.
+Vogal suplente - Prof.ª [nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
 30 de Outubro de 2002. - O Presidente, João Pedro de Barros.

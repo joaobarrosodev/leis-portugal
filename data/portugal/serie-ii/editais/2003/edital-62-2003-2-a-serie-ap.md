@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Edital n.º 62/2003 (2.ª série) - AP
 
-Edital n.º 62/2003 (2.ª série) - AP. - Plano de Pormenor de Parada de Todeia. - José Augusto Granja Rodrigues da Fonseca, presidente da Câmara Municipal do concelho de Paredes:
+Edital n.º 62/2003 (2.ª série) - AP. - Plano de Pormenor de [nome]. - José Augusto Granja Rodrigues da Fonseca, presidente da Câmara Municipal do concelho de Paredes:
 
-Torna público que, em conformidade com a deliberação do executivo desta Câmara Municipal, tomada na sua reunião ordinária de 25 de Novembro de 2002, foi deliberado, por unanimidade, e nos termos e para efeitos do preconizado no n.º 1 do artigo 74.º e n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Dezembro, a elaboração do Plano de Pormenor de Parada de Todeia, estabelecendo como prazo máximo para a elaboração seis meses.
+Torna público que, em conformidade com a deliberação do executivo desta Câmara Municipal, tomada na sua reunião ordinária de 25 de Novembro de 2002, foi deliberado, por unanimidade, e nos termos e para efeitos do preconizado no n.º 1 do artigo 74.º e n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Dezembro, a elaboração do Plano de Pormenor de [nome], estabelecendo como prazo máximo para a elaboração seis meses.
 
 1 - Qualquer interessado poderá apresentar, por escrito, sugestões ou informações sobre quaisquer questões que possam ser consideradas no âmbito do respectivo processo de elaboração, durante 30 dias úteis, que terão início no 16.º dia posterior à data de publicação deste aviso no Diário da República.
 

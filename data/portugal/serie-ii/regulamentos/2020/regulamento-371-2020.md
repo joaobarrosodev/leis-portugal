@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1991,7 +1993,7 @@ d) Comprovativos relativos à ficha curricular;
 
 e) Declaração de autorização de residência em Portugal (obrigatório para candidatos nascidos fora do espaço da União Europeia);
 
-f) Ficha ENES (obrigatório para candidatos que já tenham frequentado o ensino superior em Portugal).
+f) [nome] (obrigatório para candidatos que já tenham frequentado o ensino superior em Portugal).
 
 ###### Artigo 98.º — Prazo de inscrição e calendário de realização das provas
 
@@ -3651,7 +3653,7 @@ b) Caso o período de parto também abranja a época especial, a estudante tem a
 
 c) Se o período de parto coincidir com a época de recurso e a estudante não se apresentar, nessa época, à avaliação final de nenhuma UC, poderá realizar provas de avaliação final na época especial.
 
-##### SUBSECÇÃO II — Estatuto de Mãe e Pai Estudante
+##### SUBSECÇÃO II — Estatuto de [nome]
 
 ###### Artigo 223.º — Âmbito
 

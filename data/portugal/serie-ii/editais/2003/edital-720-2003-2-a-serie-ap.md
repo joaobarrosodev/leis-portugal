@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Edital n.º 720/2003 (2.ª série) - AP. - Desafectação do domínio público para o domínio privado do município. - Berta Maria Correia de Almeida de Melo Cabral, presidente da Câmara Municipal de Ponta Delgada:
 
-Faz saber, de acordo com o estipulado na alínea v) do n.º 1 do artigo 68.º e do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Ponta Delgada, em sessão ordinária realizada no dia 30 de Junho de 2003, mediante proposta da Câmara Municipal aprovada em sua reunião ordinária 11 de Junho de 2003, aprovou a desafectação do domínio público para o domínio privado do município, da parcela de terreno com a área de 125,37 m2, sito na Canada dos Valados, freguesia de Relva, a confrontar a norte com Região Autónoma dos Açores, a sul e nascente com Maria da Conceição da Costa Macedo Freitas e a poente com Canada dos Valados, a desanexar da ficha 1390 da freguesia de Relva, devidamente identificado na planta que se anexa.
+Faz saber, de acordo com o estipulado na alínea v) do n.º 1 do artigo 68.º e do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Ponta Delgada, em sessão ordinária realizada no dia 30 de Junho de 2003, mediante proposta da Câmara Municipal aprovada em sua reunião ordinária 11 de Junho de 2003, aprovou a desafectação do domínio público para o domínio privado do município, da parcela de terreno com a área de 125,37 m2, sito na Canada dos Valados, freguesia de Relva, a confrontar a norte com Região Autónoma dos Açores, a sul e nascente com [nome] e a poente com Canada dos Valados, a desanexar da ficha 1390 da freguesia de Relva, devidamente identificado na planta que se anexa.
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos locais do costume e publicado na 2.ª série do Diário da República.
 
-E eu, Lúcia da Conceição Dias Sequeira, chefe da Divisão Financeira, o subscrevi.
+E eu, [nome], chefe da Divisão Financeira, o subscrevi.
 
 24 de Julho de 2003. - A Presidente da Câmara, Berta Maria Correia de Almeida de Melo Cabral.
 

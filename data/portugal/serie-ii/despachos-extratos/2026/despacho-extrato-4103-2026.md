@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1078818063:por
 title: Despacho (extrato) n.º 4103/2026
 short_title: null
-summary: Nomeação e subdelegação de competências no presidente da Secção Autónoma n.º 2, Major-General Gilberto Lopes Garcia.
+summary: Nomeação e subdelegação de competências no presidente da Secção Autónoma n.º 2, Major-General [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 ###### Artigo único
 
-Por despacho de 25 de fevereiro de 2026, do Tenente-General Ajudante-General do Exército, subdelego no Major-General Gilberto Lopes Garcia, o exercício das funções de Presidente da Secção Autónoma n.º 2 (SA 4) do Conselho Coordenador da Avaliação do Exército - SIADAP, bem como a competência para a prática dos seguintes atos:
+Por despacho de 25 de fevereiro de 2026, do Tenente-General Ajudante-General do Exército, subdelego no Major-General [nome], o exercício das funções de Presidente da Secção Autónoma n.º 2 (SA 4) do Conselho Coordenador da Avaliação do Exército - SIADAP, bem como a competência para a prática dos seguintes atos:
 
 a) Validar as avaliações de “Desempenho Muito Bom”, “Desempenho Bom”, “Desempenho Regular” e “Desempenho Inadequado”, bem como proceder ao reconhecimento do “Desempenho Excelente”;
 
@@ -110,6 +112,6 @@ i) Proceder a nova avaliação, conforme estipulado no n.º 3 do artigo 73.º do
 
 Produção de efeitos - este despacho produz efeitos desde 25 de fevereiro, ficando por este meio ratificados todos os atos praticados pelo Presidente da SA4, desde 18 de dezembro de 2025, entretanto proferidos sobre as matérias ora objeto de delegação.
 
-4 de março de 2026. - O Chefe da Divisão, Miguel Pires Rodrigues, Cor Eng.
+4 de março de 2026. - O Chefe da Divisão, [nome], Cor Eng.
 
 319976092

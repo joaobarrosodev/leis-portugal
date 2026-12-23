@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409444:por
 title: Deliberação n.º 778/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Patrícia Alexandra Antunes Mendes no cargo de chefe de Divisão de Salvaguarda,
-  Gestão e Conhecimento do Património Cultural, da ­Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe de Divisão de Salvaguarda, Gestão e Conhecimento
+  do Património Cultural, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Patrícia Alexandra Antunes Mendes, no cargo de Chefe de Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,26 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Patrícia Alexandra Antunes Mendes;
-
-Data de nascimento: 16 de maio de 1971.
-
-2 - Habilitações literárias:
-
-Arquiteta, licenciada pela Faculdade de Arquitetura da Universidade do Porto (FAUP) em 1995, com Pós-graduação em Reabilitação Urbana e Gestão de Centros Históricos, pelo Instituto Superior de Entre Douro e Vouga em 2006 e Curso de Estudos Avançados em Território pela FAUP em 2023. Atualmente, é doutoranda no Programa de Doutoramento em Arquitetura da FAUP;
-
-Para além de outras formações profissionais, possui o Curso de Estudos e Formação para Altos Dirigentes da Administração Local.
-
-3 - Experiência profissional:
-
-A sua experiência profissional teve início em 1995 tendo desenvolvido a sua atividade essencialmente na administração pública;
-
-Entre 1996 e 1998, desempenhou as funções de arquiteta no Gabinete Técnico Local do Espinhal, que laborou na Câmara Municipal de Penela;
-
-A 18 de novembro de 1999 integrou o quadro de pessoal da Câmara Municipal de Penela, como Técnica Superior - Arquiteta;
-
-Foi coordenadora do Gabinete de Planeamento Urbanístico e Projetos da Câmara Municipal de Penela (2007 a 2017), e Chefe da Divisão de Planeamento e Gestão Territorial na Câmara Municipal de Montemor-o-Velho, (2017/2019). Exerceu funções como técnica superior na Direção Regional da Cultura do Centro entre 1 de abril de 2020 e 31 de dezembro de 2023, tendo assumido desde o dia 1 de abril de 2022 a coordenação da equipa da salvaguarda.
+[…]
 
 317752636

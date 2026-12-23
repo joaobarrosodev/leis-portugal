@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1033/2012
 
-Nos termos do n.º 1 do artigo 27.º e para os efeitos da alínea a) do n.º 1 do artigo 30.º, ambos dos Estatutos do ICP-ANACOM, publicados em anexo ao [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de dezembro, o Conselho de Administração deliberou, em 19 de julho de 2012, delegar no Senhor Dr. Fernando Manuel Carreiras, Diretor Financeiro e Administrativo, os poderes necessários para outorgar os contratos e respetivas adendas contratuais, em que o ICP-ANACOM seja parte.
+Nos termos do n.º 1 do artigo 27.º e para os efeitos da alínea a) do n.º 1 do artigo 30.º, ambos dos Estatutos do ICP-ANACOM, publicados em anexo ao [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de dezembro, o Conselho de Administração deliberou, em 19 de julho de 2012, delegar no Senhor Dr. [nome], Diretor Financeiro e Administrativo, os poderes necessários para outorgar os contratos e respetivas adendas contratuais, em que o ICP-ANACOM seja parte.
 
 A presente deliberação produz efeitos a partir da data da sua publicação, considerando-se ratificados todos os atos praticados após a caducidade da delegação de competências anterior (deliberação n.º 2418/2007, Diário da República, 2.ª série, n.º 243, de 18 de dezembro de 2007, p. 36 425).
 

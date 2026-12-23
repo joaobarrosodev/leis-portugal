@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 330/2001 (2.ª série):
 
-Fernando Manuel Simões de Almeida, docente do quadro transitório da Escola Náutica Infante D. Henrique - apresentado neste serviço em 1 de Setembro de 2001 por ter terminado a licença especial que lhe havia sido concedida em 1 de Setembro de 1999, para prestar serviço em Macau.
+[nome], docente do quadro transitório da Escola Náutica Infante D. Henrique - apresentado neste serviço em 1 de Setembro de 2001 por ter terminado a licença especial que lhe havia sido concedida em 1 de Setembro de 1999, para prestar serviço em Macau.
 
 11 de Outubro de 2001. - O Director, João Manuel Reverendo da Silva.

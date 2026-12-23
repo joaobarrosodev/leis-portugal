@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Delegação de Competências
 
 Nos termos do artigo 35.º a 41.º do Código do Procedimento Administrativo conjugado com o artigo 8.º alínea e) da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 Janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335) de 30 de Agosto e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747) de 31 de Dezembro e do artigo 56.º dos Estatutos da Faculdade de Belas-Artes da Universidade de Lisboa, publicados em 6 de Fevereiro de 2009 no Diário da República, 2.ª série, n.º 26 e rectificados em D. R. de 25 de Fevereiro de 2009, 2.ª série n.º 39, delego:
 
-1 - Na Chefe da Divisão Financeira e Patrimonial da Faculdade de Belas-Artes da Universidade de Lisboa, Cristina da Silva Figueira Fernandes, a competência para a prática dos seguintes actos aplicados a pessoal hierarquicamente a eles subordinado:
+1 - Na Chefe da Divisão Financeira e Patrimonial da Faculdade de Belas-Artes da Universidade de Lisboa, [nome], a competência para a prática dos seguintes actos aplicados a pessoal hierarquicamente a eles subordinado:
 
 a) Autorizar o gozo e a acumulação de férias e aprovar o respectivo plano anual.
 

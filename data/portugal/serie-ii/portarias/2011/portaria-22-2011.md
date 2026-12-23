@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ Contam a antiguidade e os efeitos administrativos desde 06DEZ2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-Alfragide, 20 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante Carlos José Tia MGEN/PILAV.
+Alfragide, 20 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante [nome]/PILAV.
 
 204127828

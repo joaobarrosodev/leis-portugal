@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TMMA
 
 Tenente-coronel:
 
-MAJ TMMA Q 007072-G, Luís Armando Faria Costa - DMA.
+MAJ TMMA Q [número], [nome] - DMA.
 
-MAJ TMMA Q 006600-B, Pedro José Piteira Paulino - IGFA.
+MAJ TMMA Q [número], [nome] - IGFA.
 
-Preenchem as vagas de TCOR TMMA que, nos termos do n.º 5 do artigo 166.º do EMFAR, estavam sendo transitoriamente ocupadas, respectivamente, pelos MAJ TMMA 060270-B, Francisco Manuel Palhinhas dos Santos, e 059729-F, Luís Manuel Martins de Oliveira, os quais passam a ocupar as vagas de MAJ abertas por estas promoções.
+Preenchem as vagas de TCOR TMMA que, nos termos do n.º 5 do artigo 166.º do EMFAR, estavam sendo transitoriamente ocupadas, respectivamente, pelos MAJ TMMA [número], [nome], e [número], [nome], os quais passam a ocupar as vagas de MAJ abertas por estas promoções.
 
 Contam a antiguidade e os efeitos administrativos desde 22 de Março de 2000.
 

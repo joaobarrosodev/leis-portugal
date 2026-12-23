@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 711/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 24 de Março de 2003 e com a anuência do conselho de administração do Centro Hospitalar de Torres Vedras de 1 de Abril de 2003:
 
-Rosa Maximina da Conceição Batista, enfermeira - autorizada a acumulação de funções de doze horas semanais na Maternidade do Dr. Alfredo da Costa, nos termos do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e no artigo 8.º do [Decreto-Lei n.º 413/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1983-443076), de 23 de Dezembro, com produção de efeitos a partir de 5 de Maio de 2003.
+[nome], enfermeira - autorizada a acumulação de funções de doze horas semanais na Maternidade do Dr. Alfredo da Costa, nos termos do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e no artigo 8.º do [Decreto-Lei n.º 413/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1983-443076), de 23 de Dezembro, com produção de efeitos a partir de 5 de Maio de 2003.
 
 13 de Maio de 2003. - O Administrador-Delegado, Leonel Rodrigues.

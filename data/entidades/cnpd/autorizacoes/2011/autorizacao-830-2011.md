@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:27548
 title: Autorização da CNPD n.º 830/2011
 short_title: null
-summary: JOSÉ ALBINO DE ABREU CARVALHO MESQUITA — ALERT
+summary: '[nome] — ALERT'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ ALBINO DE ABREU CARVALHO MESQUITA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 9392/2010
-AUTORIZAÇÃO N° 830 / 2011 1. Pedido de autorização 1. José Albino de Abreu Carvalho Mesquita notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação ALERT®PRIVATE PRACTICE ONLINE, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+AUTORIZAÇÃO N° 830 / 2011 1. [nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação ALERT®PRIVATE PRACTICE ONLINE, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo da actividade clínica relacionado com cada episódio de consulta;
 b) Prescrição medicamentosa através de receita electrónica;
 c) Avaliação em tempo real e diferido do "funcionamento da consulta, dos pontos de vista clínico e financeiro";
@@ -163,7 +163,7 @@ II. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - cf. artigos 7.° n.° 2, e n.º4, 28.° n.° 1 al.
 a), 23.° n.º 1 al. b) e 30° da Lei n.º 67/98 - com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: José Albino de Abreu Carvalho Mesquita
+1. Responsável: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1852285:por
 title: Despacho (extracto) n.º 3220/2009
 short_title: null
-summary: Nomeação como técnica superior da DAS do mapa de pessoal dos SSAP de Natacha Luísa de Faria Camacho Silva Castro
+summary: Nomeação como técnica superior da DAS do mapa de pessoal dos [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 3220/2009
 
-Na sequência de Homologação da Lista de Classificação Final em 29 de Dezembro de 2008, por meu despacho de 15 do corrente, nomeio, precedendo concurso e após confirmação de cabimento orçamental, nos termos da Resolução do Conselho de Ministros n.º97/2002, a Licenciada Natacha Luísa de Faria Camacho Silva Castro, do Mapa de Pessoal da Faculdade de Ciências da Universidade de Lisboa, para exercer as funções de Técnica Superior na Divisão de Acção Social, do Mapa de Pessoal destes Serviços Sociais, cuja posição remuneratória se situa entre a 3.ª e a 4.ª e o nível remuneratório entre 19 e 23, a que corresponde o vencimento mensal de (euro) 1 579,01.
+Na sequência de Homologação da Lista de Classificação Final em 29 de Dezembro de 2008, por meu despacho de 15 do corrente, nomeio, precedendo concurso e após confirmação de cabimento orçamental, nos termos da Resolução do Conselho de Ministros n.º97/2002, a Licenciada [nome], do Mapa de Pessoal da Faculdade de Ciências da Universidade de Lisboa, para exercer as funções de Técnica Superior na Divisão de Acção Social, do Mapa de Pessoal destes Serviços Sociais, cuja posição remuneratória se situa entre a 3.ª e a 4.ª e o nível remuneratório entre 19 e 23, a que corresponde o vencimento mensal de (euro) 1 579,01.
 
 16 de Janeiro de 2009. - O Presidente, Humberto Jorge Alves Meirinhos.

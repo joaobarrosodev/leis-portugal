@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 635/2001 (2.ª série)
 
-Edital n.º 635/2001 (2.ª série). - Fica notificado o Dr. José Augusto Vasques, portador da cédula profissional n.º 11 583, emitida pelo Conselho Distrital de Lisboa, que, por despacho de 31 de Julho de 2001 do bastonário da Ordem dos Advogados, e ao abrigo do artigo 11.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, foi levantada a suspensão da inscrição, tendo sido nesta data feitos todos os averbamentos e comunicações.
+Edital n.º 635/2001 (2.ª série). - Fica notificado o Dr. [nome], portador da cédula profissional n.º [número], emitida pelo Conselho Distrital de Lisboa, que, por despacho de 31 de Julho de 2001 do bastonário da Ordem dos Advogados, e ao abrigo do artigo 11.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, foi levantada a suspensão da inscrição, tendo sido nesta data feitos todos os averbamentos e comunicações.
 
 22 de Agosto de 2001. - O Vice-Presidente, Germano Marques da Silva.

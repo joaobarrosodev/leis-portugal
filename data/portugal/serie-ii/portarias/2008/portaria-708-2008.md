@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2658696:por
 title: Portaria n.º 708/2008
 short_title: null
-summary: Condecoração - medalha de serviços distintos - grau prata - tenente-coronel de artilharia Vítor Hugo Dias de Almeida
+summary: Condecoração - medalha de serviços distintos - grau prata - tenente-coronel de artilharia [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 708/2008
 
-Louvo o tenente-coronel de artilharia (19881486), Vítor Hugo Dias de Almeida pela extraordinária competência, elevado sentido das responsabilidades e grande capacidade de trabalho revelados durante o período em que prestou serviço no Instituto de Altos Estudos Militares (IAEM) e, nos dois últimos anos, no Instituto de Estudos Superiores Militares (IESM).
+Louvo o tenente-coronel de artilharia ([número]), [nome] pela extraordinária competência, elevado sentido das responsabilidades e grande capacidade de trabalho revelados durante o período em que prestou serviço no Instituto de Altos Estudos Militares (IAEM) e, nos dois últimos anos, no Instituto de Estudos Superiores Militares (IESM).
 
-Possuidor de consolidados saberes técnicos e notável aptidão profissional, o tenente-coronel Dias de Almeida desempenhou funções docentes na área de Ensino de Administração, como professor de disciplinas nos campos da Logística, Formação e Comunicação e Relações com os Media, tendo evidenciado, a par de reconhecidas qualidades pedagógicas, grande dinamismo e voluntariedade, atributos que lhe permitiram realizar uma acção formativa de destacado mérito e valor.
+Possuidor de consolidados saberes técnicos e notável aptidão profissional, o tenente-coronel [nome] desempenhou funções docentes na área de Ensino de Administração, como professor de disciplinas nos campos da Logística, Formação e Comunicação e Relações com os Media, tendo evidenciado, a par de reconhecidas qualidades pedagógicas, grande dinamismo e voluntariedade, atributos que lhe permitiram realizar uma acção formativa de destacado mérito e valor.
 
-Permanentemente interessado em melhorar e aprofundar os seus conhecimentos para mais facilmente levar a cabo as actividades académicas da sua responsabilidade, o tenente-coronel Dias de Almeida demonstrou, ainda, uma atitude de inexcedível entrega e disponibilidade para bem servir ao, cumulativamente com as funções no IESM, ter frequentado e concluído com aproveitamento, uma pós-graduação em Gestão e Avaliação da Formação, no Instituto Superior de Línguas e Administração.
+Permanentemente interessado em melhorar e aprofundar os seus conhecimentos para mais facilmente levar a cabo as actividades académicas da sua responsabilidade, o tenente-coronel [nome] demonstrou, ainda, uma atitude de inexcedível entrega e disponibilidade para bem servir ao, cumulativamente com as funções no IESM, ter frequentado e concluído com aproveitamento, uma pós-graduação em Gestão e Avaliação da Formação, no Instituto Superior de Línguas e Administração.
 
 Nomeado director técnico do Projecto de Apoio ao Funcionamento do Instituto Superior de Ensino Militar (ISEM) de Luanda, no âmbito da cooperação técnico-militar com a República de Angola, chefiou eficientemente a equipa que, durante um ano, permaneceu nesse país dando um importante contributo à formação dos oficiais das Forças Armadas Angolanas, desempenho este que mereceu, da parte da Direcção do ISEM, os mais rasgados encómios.
 
-As exemplares qualidades de abnegação e obediência que possui, o excepcional espírito missão evidenciado no cumprimento das múltiplas tarefas a seu cargo e a forma superior como exerceu funções no Instituto de Estudos Superiores Militares e que em muito concorreram para o lustre e honra das Forças Armadas e da Defesa Nacional, confirmam o tenente-coronel Dias de Almeida como um oficial apto ao exercício de funções de maior responsabilidade e risco e merecedor que os serviços por si prestados sejam publicamente reconhecidos e classificados como relevantes, extraordinários e distintos.
+As exemplares qualidades de abnegação e obediência que possui, o excepcional espírito missão evidenciado no cumprimento das múltiplas tarefas a seu cargo e a forma superior como exerceu funções no Instituto de Estudos Superiores Militares e que em muito concorreram para o lustre e honra das Forças Armadas e da Defesa Nacional, confirmam o tenente-coronel [nome] como um oficial apto ao exercício de funções de maior responsabilidade e risco e merecedor que os serviços por si prestados sejam publicamente reconhecidos e classificados como relevantes, extraordinários e distintos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel de artilharia (19881486), Vítor Hugo Dias de Almeida.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel de artilharia ([número]), [nome].
 
 17 de Julho de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

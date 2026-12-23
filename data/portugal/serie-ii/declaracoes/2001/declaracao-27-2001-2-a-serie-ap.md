@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 27/2001 (2.ª série) - AP
 
-Declaração n.º 27/2001 (2.ª série) - AP. - Por deliberação de 6 de Setembro de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil, declara-se nulo o despacho de 15 de Novembro de 2001 do administrador-delegado do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil, publicado no Diário da República, 2.ª série, n.º 33, apêndice n.º 17, de 8 de Fevereiro de 2001, a nomear o funcionário Abel Gomes, encarregado da carreira de pessoal operário qualificado.
+Declaração n.º 27/2001 (2.ª série) - AP. - Por deliberação de 6 de Setembro de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil, declara-se nulo o despacho de 15 de Novembro de 2001 do administrador-delegado do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil, publicado no Diário da República, 2.ª série, n.º 33, apêndice n.º 17, de 8 de Fevereiro de 2001, a nomear o funcionário [nome], encarregado da carreira de pessoal operário qualificado.
 
 14 de Setembro de 2001. - A Chefe de Divisão de Gestão de Efectivos e Formação Profissional, em regime de substituição, Ana Luísa Figueiras.

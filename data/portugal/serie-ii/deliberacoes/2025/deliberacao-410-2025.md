@@ -5,7 +5,7 @@ title: Deliberação n.º 410/2025
 short_title: null
 summary: Designação, em regime de substituição, temporariamente e por ausência do dirigente detentor do lugar, para o cargo
   de dirigente intermédio de 2.º grau de coordenador da área de Receitas e Contas do Departamento de Gestão de Aplicações
-  do licenciado João Alexandre Lopes de Oliveira.
+  do licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,13 @@ validation:
 
 # Deliberação n.º 410/2025
 
-Por deliberação do Conselho Diretivo do Instituto de Informática, I. P., de 29 de novembro de 2024, ao abrigo do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (EPD), na sua atual redação, por reunir os requisitos legais, é designado, em regime de substituição, temporariamente e por ausência do dirigente detentor do lugar, para o cargo de dirigente intermédio de 2.º grau de Coordenador da Área de Receitas e Contas do Departamento de Gestão de Aplicações, o licenciado João Alexandre Lopes de Oliveira, cuja competência técnica, experiência profissional e formação, se afiguram plenamente adequadas ao desempenho do cargo, como resulta da respetiva nota curricular que se publica em anexo.
+Por deliberação do Conselho Diretivo do Instituto de Informática, I. P., de 29 de novembro de 2024, ao abrigo do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (EPD), na sua atual redação, por reunir os requisitos legais, é designado, em regime de substituição, temporariamente e por ausência do dirigente detentor do lugar, para o cargo de dirigente intermédio de 2.º grau de Coordenador da Área de Receitas e Contas do Departamento de Gestão de Aplicações, o licenciado [nome], cuja competência técnica, experiência profissional e formação, se afiguram plenamente adequadas ao desempenho do cargo, como resulta da respetiva nota curricular que se publica em anexo.
 
 A presente deliberação produz efeitos a 01 de dezembro de 2024, inclusive.
 
 Nota Curricular
 
-João Alexandre Lopes de Oliveira, nascido a 24 de dezembro de 1976, em Lisboa, licenciado em Psicologia Social e das organizações pelo ISPA: Instituto Superior de Psicologia Aplicada e pós-graduado em Sistemas e Tecnologias de Informação para as Organizações pelo ISEG - Instituto Superior de Economia e Gestão.
-
-Possui formação em gestão de projetos, reengenharia e gestão de processos, análise e conceção de sistemas, metodologia Agile e Scrum Master.
-
-Percurso profissional no setor Público desde agosto de 2000, até a presente data, tendo assumido responsabilidades enquanto gestor de projeto em diversos subsistemas da Área de Receita e Contas, dos quais se destacam os subsistemas de Conta Integrada e Citações Eletrónicas de Credores.
-
-Desde 2022 que é chefe da equipa multidisciplinar para o programa da Simplificação Ciclo Contributivo da Segurança Social.
+[…]
 
 11 de março de 2025. - A Vice-Presidente do Conselho Diretivo do Instituto de Informática, I. P., Carla Sofia Sobral da Costa Coelho.
 

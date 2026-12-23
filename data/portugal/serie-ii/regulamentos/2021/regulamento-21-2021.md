@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ i) Comprovativo do recibo da renda e ou cópia do contrato de arrendamento;
 
 j) Declaração do Contabilista Certificado (CC) ou Revisor Oficial de Contas (ROC) para efeitos de demonstração e comprovação dos critérios de elegibilidade nos termos dos números do artigo 5.º do presente regulamento;
 
-k) Certidão de não existência de dívidas à Segurança Social, podendo também serem disponibilizadas ao Município de Proença-a-Nova autorização para confirmação eletrónica da respetiva situação contributiva (NIPC: 505377802 NISS: 20003511801);
+k) Certidão de não existência de dívidas à Segurança Social, podendo também serem disponibilizadas ao Município de Proença-a-Nova autorização para confirmação eletrónica da respetiva situação contributiva (NIPC: 505377802 NISS: [número]);
 
 l) Certidão de não existência de dívidas à Autoridade Tributária e Aduaneira, podendo também serem disponibilizadas ao Município de Proença-a-Nova autorização para confirmação eletrónica da respetiva situação contributiva (NIPC: 505377802);
 

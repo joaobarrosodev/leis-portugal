@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,55 +88,55 @@ validation:
 
 # Portaria n.º 1735/2000 (2.ª série)
 
-Portaria n.º 1735/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do Corpo de Alunos da Escola Naval e promover ao posto de guarda-marinha das classes de marinha, engenheiros navais, administração naval e fuzileiros, a contar de 1 de Outubro de 2000, os aspirantes do curso CALM Carlos Testa 1995-2000, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1735/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do Corpo de Alunos da Escola Naval e promover ao posto de guarda-marinha das classes de marinha, engenheiros navais, administração naval e fuzileiros, a contar de 1 de Outubro de 2000, os aspirantes do curso CALM [nome] 1995-2000, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
 Marinha:
 
-20495, Humberto Arbona Palmeiro Santos Rocha.
+[número], [nome].
 
-20095, António José de Oliveira Pereira.
+[número], [nome].
 
-850790, Paulo Sérgio Gomes Agostinho.
+[número], [nome].
 
-23394, Nélson Manuel dos Santos Martins.
+[número], [nome].
 
-21795, Pedro Nuno dos Santos Robalo.
+[número], [nome].
 
-23095, Ricardo Miguel Farto Pires Vicente.
+[número], [nome].
 
-21694, Pedro Miguel Cervaens Costa.
+[número], [nome].
 
-23695, João Pedro Nunes das Neves Simões.
+[número], [nome].
 
 Engenheiros navais:
 
-21895, Paulo Alexandre Morais Almas (ENMEC).
+[número], [nome] (ENMEC).
 
-20794, Frederico Válter Resende de Oliveira Batista (ENMEC).
+[número], [nome] (ENMEC).
 
-22895, Mário Rui Monteiro Marques (ENAEL).
+[número], [nome] (ENAEL).
 
-22795, Nuno Alexandre do Amaral Moreira (ENAEL).
+[número], [nome] (ENAEL).
 
-20695, Pedro Luís Araújo Costa (ENAEL).
+[número], [nome] (ENAEL).
 
-22994, Humberto Miguel Machado Bento Duarte Afonso (ENMEC).
+[número], [nome] (ENMEC).
 
 Administração naval:
 
-20595, David Gaspar Mota.
+[número], [nome].
 
-21695, Sónia dos Santos Monteiro Cavaco.
+[número], [nome].
 
-22095, Bruno Alexandre Vilhena Lúcio.
+[número], [nome].
 
 Fuzileiros:
 
-21295, Ricardo Alexandre Pereira da Silva.
+[número], [nome].
 
-23994, Bastian de Freitas.
+[número], [nome].
 
-Estes oficiais, uma vez promovidos, serão colocados na escala de antiguidade do seu posto e classe pela ordem como vão indicados, deixando de estar abrangido pelo n.º 2 do artigo 241.º do Regulamento da Escola Naval o militar 850790, Paulo Sérgio Gomes Agostinho.
+Estes oficiais, uma vez promovidos, serão colocados na escala de antiguidade do seu posto e classe pela ordem como vão indicados, deixando de estar abrangido pelo n.º 2 do artigo 241.º do Regulamento da Escola Naval o militar [número], [nome].
 
 Os vencimentos do novo posto são devidos a partir de 1 de Outubro de 2000, nos termos do n.º 2 do artigo 70.º do Estatuto Militar das Forças Armadas.
 

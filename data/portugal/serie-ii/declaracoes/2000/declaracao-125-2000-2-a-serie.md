@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 125/2000 (2.ª série)
 
-Declaração n.º 125/2000 (2.ª série). - Para os devidos efeitos, publica-se que em virtude de Maria Manuela Simões Henriques ter apresentado desistência do lugar de técnico de 2.ª classe de anatomia patológica, citológica e tanatológica da carreira técnica de diagnóstico e terapêutica, em cujo concurso externo geral, aberto por aviso publicado no Diário da República, 2.ª série, n.º 20, de 25 de Janeiro de 1999, ficou classificada em 3.º lugar, é a mesma retirada da lista de classificação final.
+Declaração n.º 125/2000 (2.ª série). - Para os devidos efeitos, publica-se que em virtude de [nome] ter apresentado desistência do lugar de técnico de 2.ª classe de anatomia patológica, citológica e tanatológica da carreira técnica de diagnóstico e terapêutica, em cujo concurso externo geral, aberto por aviso publicado no Diário da República, 2.ª série, n.º 20, de 25 de Janeiro de 1999, ficou classificada em 3.º lugar, é a mesma retirada da lista de classificação final.
 
 27 de Março de 2000. - O Administrador-Delegado, Lino Henrique Soares Mesquita Machado.

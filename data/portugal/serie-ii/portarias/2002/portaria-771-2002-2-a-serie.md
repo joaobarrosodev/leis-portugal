@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 771/2002 (2.ª série)
 
-Portaria n.º 771/2002 (2.ª série). - Considerando que o almirante Francisco Rapallo Comendador, durante os anos em que exerceu as funções de almirante de la flota (Alflot), colaborou de forma especialmente distinta com a Marinha Portuguesa, ao privilegiar o estreitamento dos laços e interesses comuns, manifestando um total empenhamento e permanente disponibilidade para o reforço da cooperação e amizade que unem os dois países ibéricos, concedo, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, a medalha da cruz naval de 1.ª classe ao almirante da Armada Espanhola Don Francisco Rapallo Comendador.
+Portaria n.º 771/2002 (2.ª série). - Considerando que o almirante [nome], durante os anos em que exerceu as funções de almirante de la flota (Alflot), colaborou de forma especialmente distinta com a Marinha Portuguesa, ao privilegiar o estreitamento dos laços e interesses comuns, manifestando um total empenhamento e permanente disponibilidade para o reforço da cooperação e amizade que unem os dois países ibéricos, concedo, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, a medalha da cruz naval de 1.ª classe ao almirante da Armada Espanhola [nome].
 
 2 de Maio de 2002. - O Chefe do Estado-Maior da Armada, interino, Luís M. L. Mota e Silva, vice-almirante.

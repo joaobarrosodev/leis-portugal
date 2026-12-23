@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,14 +164,14 @@ Presidente - Dr. Nuno Manuel Grilo de Oliveira, professor-adjunto de nomeação 
 
 Vogais efectivos:
 
-Prof. Doutor José Luís Miralles Marcelo, professor da Universidade da Estremadura.
+Prof. [nome], professor da Universidade da Estremadura.
 
-Mestre Francisco João Caldeira Tomatas, professor-adjunto de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Portalegre, área de Ciências Empresariais.
+Mestre [nome], professor-adjunto de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Portalegre, área de Ciências Empresariais.
 
 Vogais suplentes:
 
-Prof. Doutor José Luís Miralles Quiros, professor da Universidade da Estremadura.
+Prof. [nome], professor da Universidade da Estremadura.
 
-Engenheiro Manuel António Gonçalves Ramos, professor-adjunto de nomeação definitiva da Escola Superior de Gestão de Santarém do Instituto Politécnico de Santarém.
+Engenheiro [nome], professor-adjunto de nomeação definitiva da Escola Superior de Gestão de Santarém do Instituto Politécnico de Santarém.
 
 9 de Setembro de 2002. - O Presidente, Nuno Manuel Grilo de Oliveira.

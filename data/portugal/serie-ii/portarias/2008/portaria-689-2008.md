@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,13 +125,13 @@ Os perímetros de protecção visam prevenir, reduzir e controlar a poluição d
 
 Todas as captações de água subterrânea destinadas ao abastecimento público de água para consumo humano estão sujeitas às regras estabelecidas no [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro.
 
-Tendo a entidade gestora Águas do Sado, S. A., apresentado e a Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo elaborado, ao abrigo do n.º 2 do artigo 4.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, a proposta de delimitação e respectivos condicionamentos dos perímetros de protecção para as captações de água subterrânea nos denominados pólo de captação de Pinhal de Negreiros, pólo de captação da Quinta do Peru, pólo de captação de Poço Mouro, pólo de captação de Santas, pólo de captação de Faralhão, pólo de captação de Algeruz e pólo de captação de Pinhal das Espanholas, compete agora ao Governo aprovar aquelas zonas de protecção.
+Tendo a entidade gestora Águas do Sado, S. A., apresentado e a Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo elaborado, ao abrigo do n.º 2 do artigo 4.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, a proposta de delimitação e respectivos condicionamentos dos perímetros de protecção para as captações de água subterrânea nos denominados pólo de captação de Pinhal de Negreiros, pólo de captação da Quinta do Peru, pólo de captação de [nome], pólo de captação de Santas, pólo de captação de Faralhão, pólo de captação de Algeruz e pólo de captação de Pinhal das Espanholas, compete agora ao Governo aprovar aquelas zonas de protecção.
 
 Assim:
 
 Nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, na redacção dada pelo [Decreto-Lei n.º 226-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237), de 31 de Maio, manda o Governo, pelo Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o seguinte:
 
-1 - É aprovada a delimitação dos perímetros de protecção das captações de água da sociedade Águas do Sado, S. A., designadas por JK4, JK14, JK15 e PS1 do pólo de captação de Pinhal de Negreiros, JK12 e JK13 do pólo de captação da Quinta do Peru, JK5, JK6 e JK9 do pólo de captação de Poço Mouro, AC1 e AC2 do pólo de captação de Santas, JK1 e JK11 do pólo de captação de Faralhão, AC1, JK1, JK2, JK10 e PS3 do pólo de captação de Algeruz e PS1, PS2 e PS3 do pólo de captação de Pinhal das Espanholas, cujas coordenadas constam do anexo i à presente portaria, da qual faz parte integrante.
+1 - É aprovada a delimitação dos perímetros de protecção das captações de água da sociedade Águas do Sado, S. A., designadas por JK4, JK14, JK15 e PS1 do pólo de captação de Pinhal de Negreiros, JK12 e JK13 do pólo de captação da Quinta do Peru, JK5, JK6 e JK9 do pólo de captação de [nome], AC1 e AC2 do pólo de captação de Santas, JK1 e JK11 do pólo de captação de Faralhão, AC1, JK1, JK2, JK10 e PS3 do pólo de captação de Algeruz e PS1, PS2 e PS3 do pólo de captação de Pinhal das Espanholas, cujas coordenadas constam do anexo i à presente portaria, da qual faz parte integrante.
 
 2 - Os perímetros de protecção das captações de água referidas no número anterior obedecem ao disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, e são constituídos por zonas de protecção imediata, zonas de protecção intermédia e zonas de protecção alargada.
 
@@ -245,7 +247,7 @@ viii) Nos depósitos de sucata existentes deve ser assegurada a impermeabilizaç
 
 ## ANEXO II — Zona de protecção imediata
 
-Pólo de captação de Pinhal de Negreiros Captação JK4
+Pólo de captação de [nome] JK4
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/07/140000000/3243532441.pdf)
 
@@ -267,7 +269,7 @@ Captação JK12 e JK13
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/07/140000000/3243532441.pdf)
 
-Pólo de captação de Poço Mouro
+Pólo de captação de [nome]
 
 Captação JK5
 
@@ -347,7 +349,7 @@ Pólo de captação de Quinta do Peru
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/07/140000000/3243532441.pdf)
 
-Pólo de captação de Poço Mouro
+Pólo de captação de [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/07/140000000/3243532441.pdf)
 
@@ -393,7 +395,7 @@ Captação JK12 e JK13
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/07/140000000/3243532441.pdf)
 
-Pólo de captação de Poço Mouro
+Pólo de captação de [nome]
 
 Captação JK5
 
@@ -473,7 +475,7 @@ Captação JK12 e JK13
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/07/140000000/3243532441.pdf)
 
-Pólo de captação de Poço Mouro
+Pólo de captação de [nome]
 
 Captação JK5, JK6 e JK9
 

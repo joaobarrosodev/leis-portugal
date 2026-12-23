@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -229,7 +231,7 @@ São elementos importantes face à prevenção e controlo da infeção, entre ou
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/06/123000000/1724017243.pdf)
 
-(1) BEDNAR, D - Developing clinical guidelines: an interview with Ada Jacox, ANNA Journal 20(2), 121-126.
+(1) BEDNAR, D - Developing clinical guidelines: an interview with [nome], [nome] 20(2), 121-126.
 
 (2) GRIMSHAW, J; RUSSEL, I - Achieving health gain through clinical guidelines. Developing scientifically valid guidelines, Quality in health care 2, 243-248.
 

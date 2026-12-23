@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,29 +94,29 @@ Considerando que o [Aviso n.º 3105/2025/2](https://diariodarepublica.pt/dr/deta
 
 Assim, no n.º 12 do [Aviso n.º 3105/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3105-2025-905851771), na composição júri, onde se lê:
 
-«Doutor Diego Palacios Cerezales, Professor Titular da Universidad Complutense de Madrid;
+«Doutor [nome], Professor Titular da Universidad Complutense de Madrid;
 
-Doutor Manuel Vicente de Sousa Lima Loff, Professor Associado da Faculdade de Letras da Universidade do Porto;
+Doutor [nome], Professor Associado da Faculdade de Letras da Universidade do Porto;
 
-Doutor Ricardo Paes Mamede, Professor Associado do ISCTE - Instituto Universitário de Lisboa;
+Doutor [nome], Professor Associado do ISCTE - Instituto Universitário de Lisboa;
 
-Doutora Ana Cordeiro Santos, Investigadora Principal do Centro de Estudos Sociais da Universidade de Coimbra;
+Doutora [nome], Investigadora Principal do Centro de Estudos Sociais da Universidade de Coimbra;
 
-Doutor Luciano Amaral, Professor Associado na Nova School of Business and Economics;
+Doutor [nome], Professor Associado na Nova School of Business and Economics;
 
-Doutor Daniel Ribeiro Alves, Professor Associado com Agregação, Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
+Doutor [nome], Professor Associado com Agregação, Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
 
 deve ler-se:
 
-«Doutor Diego Palacios Cerezales, Professor Titular da Universidad Complutense de Madrid;
+«Doutor [nome], Professor Titular da Universidad Complutense de Madrid;
 
-Doutor Manuel Vicente de Sousa Lima Loff, Professor Associado da Faculdade de Letras da Universidade do Porto;
+Doutor [nome], Professor Associado da Faculdade de Letras da Universidade do Porto;
 
-Doutor Ricardo Paes Mamede, Professor Associado do ISCTE - Instituto Universitário de Lisboa;
+Doutor [nome], Professor Associado do ISCTE - Instituto Universitário de Lisboa;
 
-Doutor Luciano Amaral, Professor Associado na Nova School of Business and Economics;
+Doutor [nome], Professor Associado na Nova School of Business and Economics;
 
-Doutor Daniel Ribeiro Alves, Professor Associado com Agregação, Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
+Doutor [nome], Professor Associado com Agregação, Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.»
 
 4 de julho de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

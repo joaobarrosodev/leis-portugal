@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:101100
 title: Autorização da CNPD n.º 1353/2017
 short_title: null
-summary: Ana Isabel Vaz Ferreira — Estudo sobre a "Relação entre o Aleitamento Materno e a Obsidade Infantil nos Açores".
+summary: '[nome] — Estudo sobre a "Relação entre o Aleitamento Materno e a Obsidade Infantil nos Açores".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Isabel Vaz Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 1353 12017
 I. Pedido
-Ana Isabel Vaz Ferreira, no âmbito de Tese de Mestrado pela Faculdade de Medicina da Universidade de Coimbra notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo sobre a "Relação entre o Aleitamento Materno e a Obesidade Infantil nos Açores".
+[nome], no âmbito de Tese de Mestrado pela Faculdade de Medicina da Universidade de Coimbra notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo sobre a "Relação entre o Aleitamento Materno e a Obesidade Infantil nos Açores".
 O estudo tem como objetivos apurar a relação entre o aleitamento materno e a obesidade infantil numa população de crianças em idade escolar da Região Autónoma dos Açores, caracterizar a prevalência e duração do aleitamento materno (aleitamento exclusivo até aos 6 meses e aleitamento até aos 2 anos) bem como a prevalência do excesso de peso e obesidade nas crianças em idade escolar e ainda investigar outras variáveis associadas a risco aumentado de obesidade.
 Os participantes serão aproximadamente 200 crianças entre os 5 e os 10 anos, inscritas nos diferentes centros de saúde da Região Autónoma dos Açores, que realizem a consulta de saúde infantil e cujos pais consintam na participação no estudo.
 A participação no estudo consistirá na recolha de dados antropométricos durante a consulta de saúde infantil e no preenchimento de um questionário pela mãe.
@@ -118,7 +118,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º 1 alíne
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados Pessoais, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Isabel Vaz Ferreira.
+Responsável pelo tratamento: [nome].
 Finalidade: estudo "Relação entre o Aleitamento Materno e a Obesidade Infantil nos
 Açores".
 Categoria de Dados pessoais tratados: código de participação; peso e altura; tempo de gestação, diabetes gestacional, hábitos tabágicos maternos durante a gravidez, peso ao nascimento, amamentação, atividade física e idade, peso, altura e escolaridade da mãe.

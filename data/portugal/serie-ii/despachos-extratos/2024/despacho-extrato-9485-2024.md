@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:884785008:por
 title: Despacho (extrato) n.º 9485/2024
 short_title: null
-summary: Designação de Amílcar António Eusébio Mota, inspetor tributário e aduaneiro, no cargo de chefe da Divisão de Planeamento
-  e Coordenação da Direção de Finanças de Aveiro, em comissão de serviço, pelo período de três anos, com efeitos a 1 de agosto
-  de 2024.
+summary: Designação de [nome], inspetor tributário e aduaneiro, no cargo de chefe da Divisão de Planeamento e Coordenação
+  da Direção de Finanças de Aveiro, em comissão de serviço, pelo período de três anos, com efeitos a 1 de agosto de 2024.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +97,11 @@ validation:
 
 # Despacho (extrato) n.º 9485/2024
 
-Tendo sido dado cumprimento ao estabelecido nos n.os1 e 2 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação introduzida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 03 de setembro e concluído o procedimento concursal de recrutamento e seleção para o cargo de chefe de divisão, da Divisão de Planeamento e Coordenação (DPC), da Direção de Finanças de Aveiro, cargo de direção intermédia de 2.º grau, publicado no Diário da República n.º 81, 2.ª série, de 24 de abril de 2024, o júri, na ata final que integra o respetivo procedimento concursal, propôs, fundamentadamente, a designação do inspetor tributário e aduaneiro Amílcar António Eusébio Mota, por reunir as condições exigidas para o cargo a prover.
+Tendo sido dado cumprimento ao estabelecido nos n.os1 e 2 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação introduzida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 03 de setembro e concluído o procedimento concursal de recrutamento e seleção para o cargo de chefe de divisão, da Divisão de Planeamento e Coordenação (DPC), da Direção de Finanças de Aveiro, cargo de direção intermédia de 2.º grau, publicado no Diário da República n.º 81, 2.ª série, de 24 de abril de 2024, o júri, na ata final que integra o respetivo procedimento concursal, propôs, fundamentadamente, a designação do inspetor tributário e aduaneiro [nome], por reunir as condições exigidas para o cargo a prover.
 
 Considerando os fundamentos apresentados pelo júri, o candidato revelou que é o que melhor se adequa à missão por possuir competência técnica e aptidão para o exercício do cargo a prover, bem como experiência e formação relacionadas com as atividades a desenvolver.
 
-Nestes termos, e atento o disposto nos n.os9 e 10 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação introduzida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 03 de setembro, concordo com a proposta do júri, pelo que designo no cargo de chefe da Divisão de Planeamento e Coordenação (DPC) da Direção de Finanças de Aveiro, em comissão de serviço, pelo período de três anos, o inspetor tributário e aduaneiro Amílcar António Eusébio Mota, com efeitos a 01 de agosto de 2024.
+Nestes termos, e atento o disposto nos n.os9 e 10 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação introduzida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 03 de setembro, concordo com a proposta do júri, pelo que designo no cargo de chefe da Divisão de Planeamento e Coordenação (DPC) da Direção de Finanças de Aveiro, em comissão de serviço, pelo período de três anos, o inspetor tributário e aduaneiro [nome], com efeitos a 01 de agosto de 2024.
 
 30 de julho de 2024. - A Diretora-Geral, Helena Maria José Alves Borges.
 

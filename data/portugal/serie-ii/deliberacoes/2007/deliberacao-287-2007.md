@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1659237:por
 title: Deliberação n.º 287/2007
 short_title: null
-summary: Promoção de Maria Clara Rodrigues Jacinto a técnica especialista de fisioterapia
+summary: Promoção de [nome] a técnica especialista de fisioterapia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 287/2007
 
-Por deliberação do conselho de administração do Hospital de Santa Marta, E. P. E., de 24 de Janeiro de 2007, foi promovida a técnica especialista de fisioterapia do quadro do Hospital de Santa Marta, E. P. E., Maria Clara Rodrigues Jacinto, técnica principal de fisioterapia do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+Por deliberação do conselho de administração do Hospital de Santa Marta, E. P. E., de 24 de Janeiro de 2007, foi promovida a técnica especialista de fisioterapia do quadro do Hospital de Santa Marta, E. P. E., [nome], técnica principal de fisioterapia do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 26 de Janeiro de 2007. - A Vogal do Conselho de Administração, Laura Silveira.

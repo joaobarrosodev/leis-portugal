@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 302/2018
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor de Departamento Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 26 de outubro de 2017.
+Dr. [nome], Diretor de Departamento Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 26 de outubro de 2017.
 
 Torna público que, a Assembleia Municipal de Elvas, em sua sessão ordinária de 14 de dezembro de 2017, aprovou o Regulamento de Cronista Oficial da Cidade de Elvas oportunamente aprovado em reunião de Câmara Municipal realizada no dia 22 de novembro de 2017 e para os efeitos legais é feita a presente publicação do referido regulamento.
 
@@ -104,7 +106,7 @@ Regulamento de Cronista Oficial da Cidade de Elvas
 
 Preâmbulo
 
-A figura do Cronista Oficial tem larga tradição na história peninsular, associada tanto à narração dos factos mais destacados de cada reinado como à aventura do descobrimento e colonização das novas terras na Índia, África e América. Grandes nomes da cultura portuguesa mereceram essa nomeação, tais como, Rui de Pina, Fernão Lopes, Garcia de Resende, Eanes de Zurara, Pero Vaz de Caminha, Damião de Goes, Duarte Correia, entre outros. Em Elvas destacam-se as figuras de Aires Varela, Vitorino de Almada, António Tomás Pires e Eurico Gama. Com o passar do tempo, foi mudando a maneira de entender e fazer a crónica, mudando também a figura e tipologia do cronista.
+A figura do Cronista Oficial tem larga tradição na história peninsular, associada tanto à narração dos factos mais destacados de cada reinado como à aventura do descobrimento e colonização das novas terras na Índia, África e América. Grandes nomes da cultura portuguesa mereceram essa nomeação, tais como, [nome], [nome], [nome], Eanes de Zurara, [nome], [nome], [nome], entre outros. Em Elvas destacam-se as figuras de [nome], [nome], [nome]. Com o passar do tempo, foi mudando a maneira de entender e fazer a crónica, mudando também a figura e tipologia do cronista.
 
 É por isso que não se deve pretender uma rigorosa uniformidade no momento de designar a pessoa eleita para este nobre trabalho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,8 +100,8 @@ Assim:
 
 Manda o Governo, pelo Ministro das Finanças, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, o seguinte:
 
-1.º A comissão de acompanhamento do Fundo de Acidentes de Trabalho passará a integrar como representante do Ministério do Trabalho e da Solidariedade o Dr. José Clemente Geraldes, em substituição do Dr. José Afonso de Mouralak Ribeiro de Castro.
+1.º A comissão de acompanhamento do Fundo de Acidentes de Trabalho passará a integrar como representante do Ministério do Trabalho e da Solidariedade o Dr. [nome], em substituição do Dr. [nome].
 
-2.º Ao abrigo da alínea g) do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, é designada a Dr.ª Célia Maria de Jesus Gomes Correia de Matos em substituição do Dr. Luís Sequeira Sanches.
+2.º Ao abrigo da alínea g) do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, é designada a Dr.ª [nome] em substituição do Dr. [nome].
 
 6 de Abril de 2000. - Pelo Ministro das Finanças, António do Pranto Nogueira Leite, Secretário de Estado do Tesouro e das Finanças.

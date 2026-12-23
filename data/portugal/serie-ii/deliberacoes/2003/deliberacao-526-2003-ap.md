@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 526/2003 - AP. - Por deliberações do conselho de administração de 17 de Fevereiro de 2003:
 
-António Gomes Alves de Moura - nomeado assistente graduado de cirurgia geral, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 13 de Maio de 2002.
+[nome] - nomeado assistente graduado de cirurgia geral, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 13 de Maio de 2002.
 
-Enrique José Luís Dias - nomeado assistente graduado de medicina interna, em regime de trabalho de dedicação exclusiva, 1.º escalão, índice 145, com efeitos a 17 de Maio de 2002.
+[nome] - nomeado assistente graduado de medicina interna, em regime de trabalho de dedicação exclusiva, 1.º escalão, índice 145, com efeitos a 17 de Maio de 2002.
 
-Vítor Manuel Margarido Paixão Dias - nomeado assistente graduado de medicina interna, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 17 de Maio de 2002.
+[nome] - nomeado assistente graduado de medicina interna, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 17 de Maio de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

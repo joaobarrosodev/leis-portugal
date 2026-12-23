@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Faz público que, em sessão ordinária de 19 de Dezembro de 2003 da Assembleia 
 
 Posta à discussão, esta proposta foi aprovada por unanimidade, dos membros em efectividade de funções, nos termos dos n.os 2 e 3 do artigo 14.º do Código das Expropriações, declarando a utilidade pública da expropriação com carácter urgente e autorização de posse administrativa, nos termos e com os fundamentos das deliberações da Câmara Municipal de 3 e 24 de Novembro de 2003, das seguintes parcelas:
 
-Parcela n.º 51, com a área de 2226 m2 do prédio rústico, composto de cultura com videiras em ramadas, com a área de 4990 m2, a norte, com Lacto Lusa, Lda., nascente, com Manuel Martins de Bastos, a sul, com Manuel Marques Bandeira e poente, com Horácio Martins, inscrito na matriz predial da freguesia de São Pedro de Castelões, concelho de Vale de Cambra, sob o artigo 8448, omisso nas Conservatórias do Registo Predial de Vale de Cambra e Oliveira de Azeméis. O prédio é propriedade de António Correia de Bastos, Abílio Correia de Bastos e mulher, Maria Imelda Reis Santos, Alcinda Soares de Bastos e marido, Manuel Henriques de Almeida, Manuel Correia de Bastos e mulher, Lúcia Soares Henriques, Evaristo Nunes Rodrigues e mulher, Maria Benilde Gomes de Almeida;
+Parcela n.º 51, com a área de 2226 m2 do prédio rústico, composto de cultura com videiras em ramadas, com a área de 4990 m2, a norte, com Lacto Lusa, Lda., nascente, com [nome], a sul, com [nome] e poente, com [nome], inscrito na matriz predial da freguesia de São Pedro de Castelões, concelho de Vale de Cambra, sob o artigo 8448, omisso nas Conservatórias do Registo Predial de Vale de Cambra e Oliveira de Azeméis. O prédio é propriedade de [nome], [nome] e mulher, [nome], [nome] e marido, [nome], [nome] e mulher, [nome], [nome] e mulher, [nome];
 
-Parcela n.º 56.2, com a área de 297,47 m2 do prédio integrado em aglomerado urbano da freguesia de São Pedro de Castelões, concelho de Vale de Cambra, omisso na respectiva matriz predial bem como nas Conservatórias do Registo Predial de Vale de Cambra e Oliveira de Azeméis. O prédio é propriedade de herdeiros de Ernesto Moreira Dias (Maria Natália Ferreira Nadais, Eduardo Moreira Dias e mulher, Maria Olinda Almeida Dias, Maria Helena Moreira Dias e marido, Paulo Arnaldo Monteiro Pinto Silva, Maria Adélia Moreira Dias e marido, Arlindo Ferreira, Rosa Margarida Nadais Dias e marido, David Matias Ribeiro, António Jorge Nadais Dias e mulher, Maria Augusta Fonseca de Pinho, Hermínia da Conceição Nadais, solteira, Carolina Augusta Nadais e marido, Rafael Correia de Sousa, Lucinda da Silva e marido, Miguel de Oliveira, Emídio Soares Ferreira Nadais e mulher, Belmira Augusta de Almeida, Manuel Ferreira Nadais e mulher, Maria Helena Bastos Fernandes).
+Parcela n.º 56.2, com a área de 297,47 m2 do prédio integrado em aglomerado urbano da freguesia de São Pedro de Castelões, concelho de Vale de Cambra, omisso na respectiva matriz predial bem como nas Conservatórias do Registo Predial de Vale de Cambra e Oliveira de Azeméis. O prédio é propriedade de herdeiros de [nome] ([nome], [nome] e mulher, [nome], [nome] e marido, [nome], [nome] e marido, [nome], [nome] e marido, [nome], [nome] e mulher, [nome], [nome], solteira, [nome] e marido, [nome], [nome] e marido, [nome], [nome] e mulher, [nome], [nome] e mulher, [nome]).
 
 Para conhecimento geral se publica o presente edital para ser afixados nos lugares públicos deste concelho.
 
-E eu, Maria Edite Ferreira da Cruz, chefe da secção, o subscrevi.
+E eu, [nome], chefe da secção, o subscrevi.
 
 19 de Dezembro de 2003. - O Presidente da Assembleia Municipal, Damião Martins de Castro.
 

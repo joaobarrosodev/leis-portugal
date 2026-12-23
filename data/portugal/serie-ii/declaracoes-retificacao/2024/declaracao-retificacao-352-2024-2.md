@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Nos termos do disposto nos n.os2 a 4 do artigo 11.º do Regulamento de Publicaç
 
 Onde se lê:
 
-"Considerando que, na sequência desse procedimento, o respetivo júri, [...], para o cargo em causa, Dulce Maria de Almeida Cunha, em ata datada de 6 de dezembro de 2024."
+"Considerando que, na sequência desse procedimento, o respetivo júri, [...], para o cargo em causa, [nome], em ata datada de 6 de dezembro de 2024."
 
 deve ler-se:
 
-"Considerando que, na sequência desse procedimento, o respetivo júri, [...], para o cargo em causa, Dulce Maria de Almeida Cunha, em ata datada de 6 de dezembro de 2023."
+"Considerando que, na sequência desse procedimento, o respetivo júri, [...], para o cargo em causa, [nome], em ata datada de 6 de dezembro de 2023."
 
 9 de maio de 2024. - O Presidente do Instituto Superior Técnico, Prof. Rogério Anacleto Cordeiro Colaço.
 

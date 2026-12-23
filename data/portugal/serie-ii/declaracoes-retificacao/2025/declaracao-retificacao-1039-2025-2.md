@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 1039/2025/2
 
-Retifica-se a [Deliberação (extrato) n.º 1415/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1415-2025-944919832), publicada no Diário da República, 2.ª série, n.º 216, de 7 de novembro de 2025, onde se lê «Elisabete Alexandra Pinheiro Alves» deve ler-se «Elisabete Alexandra Pinheiro Pires».
+Retifica-se a [Deliberação (extrato) n.º 1415/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1415-2025-944919832), publicada no Diário da República, 2.ª série, n.º 216, de 7 de novembro de 2025, onde se lê «[nome]» deve ler-se «[nome]».
 
 10 de novembro de 2025. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 100/2002 - AP. - Por deliberações do conselho de administração de 29 de Novembro de 2001:
 
-Dr. José Manuel Leite Castro Fraga - renovada a comissão de serviço no cargo de director do serviço de gastrenterologia, com efeitos a 25 de Setembro de 2001.
+Dr. [nome] - renovada a comissão de serviço no cargo de director do serviço de gastrenterologia, com efeitos a 25 de Setembro de 2001.
 
-Dr. José Augusto Costa Martins - renovada a comissão de serviço no cargo de director de serviço de oftalmologia, com efeitos a 25 de Setembro de 2001.
+Dr. [nome] - renovada a comissão de serviço no cargo de director de serviço de oftalmologia, com efeitos a 25 de Setembro de 2001.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

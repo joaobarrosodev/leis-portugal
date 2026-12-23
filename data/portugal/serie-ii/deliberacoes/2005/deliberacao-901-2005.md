@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 901/2005
 
-Deliberação n.º 901/2005. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 20 de Junho de 2005, foi delegada no seu presidente, juiz conselheiro Manuel Fernando dos Santos Serra, a competência para a concessão de autorização de residência, no âmbito do artigo 8.º do Estatuto dos Magistrados Judiciais, aplicável na jurisdição administrativa e fiscal por força do artigo 57.º do Estatuto dos Tribunais Administrativos e Fiscais, tendo sido ratificados todos os actos até agora praticados no apontado domínio.
+Deliberação n.º 901/2005. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 20 de Junho de 2005, foi delegada no seu presidente, juiz conselheiro [nome], a competência para a concessão de autorização de residência, no âmbito do artigo 8.º do Estatuto dos Magistrados Judiciais, aplicável na jurisdição administrativa e fiscal por força do artigo 57.º do Estatuto dos Tribunais Administrativos e Fiscais, tendo sido ratificados todos os actos até agora praticados no apontado domínio.
 
 21 de Junho de 2005. - O Presidente, Manuel Fernando dos Santos Serra.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:30181
 title: Autorização da CNPD n.º 3470/2011
 short_title: null
-summary: Fernando José Soares Pinto Filho — Videovigilância - Hotelaria - Largo da Freira - Oliveira de Frades
+summary: '[nome] — Videovigilância - Hotelaria - Largo da Freira - Oliveira de Frades'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fernando José Soares Pinto Filho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 930/07
 AUTORIZAÇÃO N.° 347(g2011
-I - O pedido 1. Fernando José Soares Pinto Filho veio notificar os tratamentos de videovigilância na sua Residencial (Largo da Feira - Oliveira de Frades)
+[nome] veio notificar os tratamentos de videovigilância na sua Residencial (Largo da Feira - Oliveira de Frades)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras nos corredores de acesso aos quartos e a acessos às instalações sanitárias.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -130,7 +130,7 @@ Assim sendo, a CNPD mantém o entendimento vertido no projecto de autorização 
 Mais se acrescenta que não obstante não existir controlo humano nos acessos à residencial a CNPD possibilidade a recolocação das câmaras para que se capta apenas os acessos à residencial sem que se capte nunca as zonas supra citadas.
 III - Conclusões:
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Fernando José Soares Pinto Filho.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4.

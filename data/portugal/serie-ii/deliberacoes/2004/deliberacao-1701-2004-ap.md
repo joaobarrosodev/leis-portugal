@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1701/2004 - AP. - Por deliberação de 14 de Julho de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-António José de Sousa Matos, enfermeiro graduado do quadro de pessoal do Instituto Nacional de Emergência Médica (INEM) - autorizada a transferência para o Centro de Saúde de Norton de Matos desta Sub-Região de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, com efeitos a 1 de Julho de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro graduado do quadro de pessoal do Instituto Nacional de Emergência Médica (INEM) - autorizada a transferência para o Centro de Saúde de Norton de Matos desta Sub-Região de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, com efeitos a 1 de Julho de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 9 de Agosto de 2004. - O Coordenador, Luiz Miguel Santiago.

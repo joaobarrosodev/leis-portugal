@@ -169,7 +169,7 @@ Pelo exposto, acordam nesta Secção Criminal do Supremo Tribunal de Justiça em
 
 3. Em 27.09.2025, o recorrente interpôs, junto deste Tribunal, o recurso de constitucionalidade que agora se aprecia. Fê-lo nos seguintes termos:
 
-«A., contribuinte fiscal nº …., com domicílio na Rua …., nº …, …, … ARCOZELO VNG,
+«A., contribuinte fiscal nº …., com domicílio na [morada],
 
 não se conformando com o douto acórdão proferido na providência de habeas corpus identificada em epígrafe, dele interpõe recurso para o TRIBUNAL CONSTITUCIONAL, ao abrigo do disposto no artº 70º, 1, b), 2 e 3, LTC, com subida imediata, nos próprios autos e efeito suspensivo (artigoºs 408º, 1, a), CPP, 72º, b), e 78º, LTC),
 

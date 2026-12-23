@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 654/2002 (2.ª série)
 
-Portaria n.º 654/2002 (2.ª série). - Considerando que a licenciada Fátima Maria Morais Jerónimo, administradora prisional do 4.º grau, da carreira da administração prisional do quadro de pessoal da Direcção-Geral dos Serviços Prisionais, cessou, em 13 de Outubro de 2000, o exercício de funções em cargo dirigente como directora de estabelecimento prisional regional, cargo equiparado a chefe de divisão;
+Portaria n.º 654/2002 (2.ª série). - Considerando que a licenciada [nome], administradora prisional do 4.º grau, da carreira da administração prisional do quadro de pessoal da Direcção-Geral dos Serviços Prisionais, cessou, em 13 de Outubro de 2000, o exercício de funções em cargo dirigente como directora de estabelecimento prisional regional, cargo equiparado a chefe de divisão;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

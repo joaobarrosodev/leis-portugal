@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,7 +221,7 @@ Plano de estudos da especialização em Ciência e Sistemas de Informação Geog
 | --- | --- | --- | --- | --- | --- |
 | Total | Contacto (*) |  |  |  |  |
 |  |  |  |  |  |  |
-| Base de Dados Geoespaciais/Geospatial Databases. | GI | 1.º ano/1.º semestre... | 210,0 | TP - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |
+| Base de Dados Geoespaciais/[nome]. | GI | 1.º ano/1.º semestre... | 210,0 | TP - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |
 | Estatística Espacial/Spatial Statistics... | CDE | 1.º ano/1.º semestre... | 210,0 | TP - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |
 | Visualização e Análise de Dados Espaciais/Geospatial Data Analysis and Visualization. | CDE | 1.º ano/1.º semestre... | 210,0 | TP - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |
 | Ciências Cartográficas e Aquisição de Dados/Cartographic Sciences and Data Acquisition. | CDE | 1.º ano/1.º semestre... | 210,0 | T - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |
@@ -241,7 +243,7 @@ Plano de estudos da especialização em Ciência dos Dados Geoespaciais/Geospati
 | Total | Contacto (*) |  |  |  |  |
 |  |  |  |  |  |  |
 | Ciência e Sistemas de Informação Geográfica/Geographic Information Systems and Science. | CSO | 1.º ano/1.º semestre... | 210 | T - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |
-| Base de Dados Geoespaciais/Geospatial Databases. | GI | 1.º ano/1.º semestre... | 210,0 | TP - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |
+| Base de Dados Geoespaciais/[nome]. | GI | 1.º ano/1.º semestre... | 210,0 | TP - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |
 | Estatística Espacial/Spatial Statistics... | CDE | 1.º ano/1.º semestre... | 210,0 | TP - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |
 | Programação Geoespacial/Geospatial Programming. | GI | 1.º ano/1.º semestre... | 210,0 | TP - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |
 | Data Mining Geoespacial/Geospatial Data Mining. | CDE | 1.º ano/2.º semestre... | 210,0 | T - 8,0; S - 3,0; OT - 3,0; O - 2,0 | 7,5 |

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Edital n.º 326/2001 (2.ª série) - AP. - Alteração ao Regulamento de Trânsi
 
 Faz saber, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, que a Assembleia Municipal de Vila Franca de Xira na sua sessão ordinária de 25 de Junho de 2001, sob proposta da Câmara Municipal aprovada na sua reunião de 30 de Maio de 2001, deliberou aprovar a seguinte alteração ao Regulamento de Trânsito do Concelho de Vila Franca de Xira, anexo para a freguesia de Vialonga:
 
-Proibição de circulação a veículos de peso superior a 3,5 t, excepto para cargas e descargas, nas Ruas do Casal dos Mortais e Professora Maria Barradas, sitas na Urbanização do Casal dos Mortais e Cotrim.
+Proibição de circulação a veículos de peso superior a 3,5 t, excepto para cargas e descargas, nas Ruas do [nome], sitas na Urbanização do [nome].
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos locais de costume e publicado na 2.ª série do Diário da República.
 
-E eu, Maria Paula Cordeiro Ascensão, directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral, o subscrevi.
 
 28 de Junho de 2001. - A Presidente da Câmara, Maria da Luz Gameiro Beja Ferreira Rosinha.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2265922:por
 title: Portaria n.º 28/2008
 short_title: null
-summary: Abate ao QP do capitão MED NIM 01926691, António Francisco Martingo Serdoura
+summary: Abate ao QP do capitão [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 28/2008
 
-Por Portaria de 11 de Dezembro de 2007 do Ajudante General do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007 de S. Ex.ª o GEN CEME, inserto no Diário da República n.º 49 - 2.ª série - de 09MAR07, foi abatido aos Quadros Permanentes o CAP MED NIM 01926691 - António Francisco Martingo Serdoura, da RRRD/DARH, nos termos da alínea d) do nº.º 1 do artigo 170.º do EMFAR, a partir de 28 de Novembro de 2007.
+Por Portaria de 11 de Dezembro de 2007 do Ajudante General do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007 de S. Ex.ª o GEN CEME, inserto no Diário da República n.º 49 - 2.ª série - de 09MAR07, foi abatido aos Quadros Permanentes o CAP MED NIM [número] - [nome], da RRRD/DARH, nos termos da alínea d) do nº.º 1 do artigo 170.º do EMFAR, a partir de 28 de Novembro de 2007.
 
 13 de Dezembro de 2007. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,11 +150,11 @@ Assim:
 
 Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, alterado e republicado pelo [Decreto-Lei n.º 244/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2012-191998), de 9 de novembro, dos n.os 2 e 3 do artigo 13.º e da alínea c) do n.º 3 do artigo 20.º, do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e retificado pela Declaração de Retificação n.º 2/2012, de 25 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, Carlos Alberto Vaz, Emanuel José de Jesus Pereira Magalhães de Barros, José Gaspar Pinto de Andrade Pais, João Luís Barros da Silva(diretor clínico) e Jorge Luciano Leite Monteiro(enfermeiro-diretor), respetivamente para os cargos de presidente e de vogais executivos do conselho de administração do Centro Hospitalar do Tâmega e Sousa, E.P.E, cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
+1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, [nome], [nome], [nome], [nome](diretor clínico) e [nome](enfermeiro-diretor), respetivamente para os cargos de presidente e de vogais executivos do conselho de administração do Centro Hospitalar do Tâmega e Sousa, E.P.E, cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
-2 - Autorizar o nomeado José Gaspar Pinto de Andrade Pais a exercer a atividade de docência.
+2 - Autorizar o nomeado [nome] a exercer a atividade de docência.
 
-3 - Autorizar o nomeado João Luís Barros da Silva a optar pelo vencimento do lugar de origem, nos termos do n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e retificado pela Declaração de Retificação n.º 2/2012, de 25 de janeiro.
+3 - Autorizar o nomeado [nome] a optar pelo vencimento do lugar de origem, nos termos do n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e retificado pela Declaração de Retificação n.º 2/2012, de 25 de janeiro.
 
 4 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua publicação.
 
@@ -160,9 +162,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Carlos Alberto Vaz
-
-Experiência Profissional:15.03.2010 - ...03.2013 - Reconduzido no cargo de Presidente do Conselho de Administração do Centro Hospitalar de Trás-os-Montes e Alto Douro, E.P.E; 01.03.2007- 13.03.2010 - Presidente do Conselho de Administração do Centro Hospitalar de Trás-os-Montes e Alto Douro, E.P.E; 31.12.2005 - 01.03.2007 - Presidente do Conselho de Administração do Centro Hospitalar de Vila Real/Peso da Régua, E.P.E.
+[…]
 
 20.06.2005 - Presidente do Conselho de Administração do Centro Hospitalar de Vila Real/Peso da Régua, S.A; 09.12.2002 - Eleito Presidente do Conselho de Administração do Hospital São Gonçalo. S.A; 09.05.1996 - Presidente do Conselho de Administração do Hospital Distrital de Bragança, acumulando as funções de Administrador Delegado; 26.02.1993 - Reconduzido por Sua Excelência O Ministro da Saúde, como Presidente do Conselho de Administração do Hospital Distrital de Mirandela, acumulando as funções de Administrador Delegado; 26.02.1990 - Nomeado Presidente do Conselho de Administração do Hospital Distrital de Mirandela, acumulando também as funções de Administrador Delegado; 19.08.1988 - Nomeado Administrador Delegado do Conselho de Administração do Hospital Distrital de Mirandela; 01.10.1988 - Tomou posse do lugar de Administrador do Hospital de Macedo de Cavaleiros; 30.07.1985 - 12.12.1986 - Hospital Distrital de Bragança, tendo tomado posse do lugar de Administrador do quadro único de Administradores Hospitalares.
 
@@ -174,7 +174,7 @@ Out.1983 - Jul.1985 - Ingressa na Escola Nacional de Saúde Pública, onde frequ
 
 1983 - Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra. Classificação final de 12 valores.
 
-Emanuel José de Jesus Pereira Magalhães de Barros
+[nome]
 
 Experiência Profissional
 
@@ -206,7 +206,7 @@ Formação académica
 
 1996: Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra, na área de Jurídico Políticas.
 
-José Gaspar Pinto de Andrade Pais, casado, três filhos, nasceu em Lisboa, a 1 de julho 1971;
+[nome], casado, três filhos, nasceu em Lisboa, a [data];
 
 Habilitações e Formação: Mestrando em Economia, U. Lusíada, Porto (2011/2013);
 
@@ -244,7 +244,7 @@ Estágio de Administração Hospitalar, na Maternidade Dr. Alfredo da Costa, Set
 
 Assessor do C. A. de junho 1998 a setembro 2000, Gestão Financeira de setembro 2000 a maio 2001 e de setembro 2002 a maio 2003, no Hospital de Curry Cabral, em Lisboa;
 
-João Luís Barros da Silva, 54 anos natural e residente em Bustelo- Penafiel.
+[nome], 54 anos natural e residente em [morada].
 
 Em 1985 concluiu a Licenciatura em Medicina pela Faculdade de Medicina do Porto.
 
@@ -256,7 +256,7 @@ Em 1995 adquire o Grau de Consultor em Cirurgia Geral e desde então desempenha 
 
 Em 1996 é nomeado membro da Comissão Oncológica e mandatado para a realização de Protocolos interinstitucionais no âmbito da Oncologia
 
-Em 1997 é nomeado Diretor da Consulta Externa do HPA-VS e CHTS-EPE, cargo que exerce até 2002
+Em 1997 é nomeado Diretor da Consulta Externa do [nome], cargo que exerce até 2002
 
 Em 2002 realiza Pós Graduação em Gestão de Serviços de Saúde com reconhecimento pela Ordem dos Médicos.
 
@@ -276,11 +276,11 @@ Desde 2003 é Médico Adjunto do Comando dos Bombeiros Voluntários de Penafiel
 
 Participação ativa em Estudos científicos Internacionais e trabalhos publicados
 
-Jorge Luciano Leite Monteiro
+[nome]
 
 Travessa da Estrada Real - Pombeiro- Telões- 4600-757 Amarante
 
-Português, nascido a 03/11/1963
+Português, nascido a [data]
 
 Educação e Formação
 

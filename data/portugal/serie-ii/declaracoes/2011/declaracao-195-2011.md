@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,27 +91,27 @@ validation:
 
 Por ter sido alterada a composição do júri do concurso documental internacional para provimento de uma vaga de professor associado, na área científica de Matemática, do Departamento de Matemática da Faculdade de Ciências e Tecnologia desta Universidade, publicado no Diário da República, 2.ª série, n.º 128, de 6-07-2011, [Edital n.º 667/2011](https://diariodarepublica.pt/dr/detalhe/edital/667-2011-1832791), página 28435, de novo se publica a constituição do júri.
 
-"Presidente -Vice-Reitor, Professor Doutor Henrique Santos do Carmo Madeira
+"Presidente -Vice-Reitor, Professor Doutor [nome]
 
 Vogais
 
-Doutor Luís Fernando Sanchez Rodrigues, Professor Catedrático do Departamento de Matemática da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Matemática da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Pedro Ventura Alves da Silva, Professor Catedrático do Departamento de Matemática Pura da Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático do Departamento de Matemática Pura da Faculdade de Ciências da Universidade do Porto;
 
-Doutor Jorge Manuel Martins Rocha, Professor Catedrático do Departamento de Matemática Pura da Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático do Departamento de Matemática Pura da Faculdade de Ciências da Universidade do Porto;
 
-Doutor Rui Loja Fernandes, Professor Catedrático do Departamento de Matemática do Instituto Superior Técnico da Universidade Técnica de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Matemática do Instituto Superior Técnico da Universidade Técnica de Lisboa;
 
-Doutor Domingos Moreira Cardoso, Professor Catedrático do Departamento de Matemática da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático do Departamento de Matemática da Universidade de Aveiro;
 
-Doutora Maria Paula Martins Serra de Oliveira, Professora Catedrática do Departamento de Matemática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática do Departamento de Matemática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutora Maria de Nazaré Simões Quadros Mendes Lopes, Professora Catedrática do Departamento de Matemática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática do Departamento de Matemática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutora Maria Manuela Oliveira de Sousa Antunes Sobral, Professora Catedrática do Departamento de Matemática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática do Departamento de Matemática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor José Miguel Dordio Martinho de Almeida Urbano, Professor Catedrático do Departamento de Matemática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra."
+Doutor [nome], Professor Catedrático do Departamento de Matemática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra."
 
 27.07.2011. - O Reitor, Prof. Doutor João Gabriel Monteiro de Carvalho e Silva.
 

@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,8 +76,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3454670:por
-  label: "Exonerado o Dr. José António Cardoso Veloso e o Prof. Doutor Luís Miguel Couceiro Pizarro Beleza, nomeados no presente\
-    \ diploma, pela RES.15/94IIS.28.06.1994.PCM, DR.IIS [147]2ºSupl de 28.06.1994\0\0"
+  label: "Exonerado o Dr. [nome] e o Prof. [nome], nomeados no presente diploma, pela RES.15/94IIS.28.06.1994.PCM, DR.IIS\
+    \ [147]2ºSupl de 28.06.1994\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/15-1994-3454670
   date: '1994-06-28'
 article_structure:

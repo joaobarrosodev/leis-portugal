@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1644/2010
 
-Por ter saído com inexactidão o n.º 23 do edital n.º 794/2010, publicado no Diário da República, 2.ª série, n.º 153, de 9 de Agosto de 2010, no que diz respeito ao 2.º vogal suplente, rectifica-se que onde se lê «2.º vogal suplente: Joana Lobo de Mesquita Simões Pires Fernandes, técnica superior da ESEC» deve ler-se «2.º vogal suplente: Joana Lobo de Mesquita Simões Pires Fernandes, vice-presidente da ESEC».
+Por ter saído com inexactidão o n.º 23 do edital n.º 794/2010, publicado no Diário da República, 2.ª série, n.º 153, de 9 de Agosto de 2010, no que diz respeito ao 2.º vogal suplente, rectifica-se que onde se lê «2.º vogal suplente: [nome], técnica superior da ESEC» deve ler-se «2.º vogal suplente: [nome], vice-presidente da ESEC».
 
 9 de Agosto de 2010. - O Vice-Presidente, João Benjamim Rodrigues Pereira.
 

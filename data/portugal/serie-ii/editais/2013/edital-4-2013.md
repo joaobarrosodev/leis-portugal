@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Delimitação da «área de reabilitação urbana 2 - Azambuja»
 
 Joaquim António Sousa Neves Ramos, Presidente da Câmara Municipal de Azambuja, torna público, que a Assembleia Municipal em sessão extraordinária realizada em 12 de dezembro de 2012, deliberou, nos termos do n.º 1, do artigo 13.º do Regime Jurídico da Reabilitação Urbana (RJRU), aprovado pelo [Decreto-Lei n.º 307/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2009-483155), de 23 de outubro na redação dada pela [Lei n.º 32/2012](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306), de 14 de agosto, aprovar a delimitação da área de reabilitação urbana 2 - Azambuja.
 
-Nos termos da aprovação, os limites da área de reabilitação urbana 2 - Azambuja são: a norte as propriedades na Rua Victor Coutinho da Costa, Travessa do Matadouro e Rua da Olaria, a sul Estrada Nacional 3, Rua Doutor Joaquim Vilela e Rua Engenheiro Moniz da Maia, a Este Rua de Trás da Igreja e Rua Boavida Canada e a Oeste pela Rua de Trás dos Quintais.
+Nos termos da aprovação, os limites da área de reabilitação urbana 2 - Azambuja são: a norte as propriedades na Rua Victor Coutinho da Costa, Travessa do Matadouro e Rua da Olaria, a sul Estrada [morada], Rua Doutor Joaquim Vilela e Rua Engenheiro Moniz da Maia, a Este Rua de Trás da Igreja e Rua Boavida Canada e a Oeste pela Rua de Trás dos Quintais.
 
 Mais se informa que, nos termos do n.º 4, do artigo 13.º do [Decreto-Lei n.º 307/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2009-483155), de 23 de outubro na redação dada pela [Lei n.º 32/2012](https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306), de 14 de agosto, os elementos que acompanham o projeto de delimitação da área de reabilitação poderão ser consultados no sítio da internet da Câmara Municipal de Azambuja (www.cm-azambuja.pt), na Unidade de Atendimento ao Público (UAP), balcão do atendimento do edifício do Departamento de Urbanismo desta Câmara Municipal, sito na Travessa da Rainha, 3 - 2050-343 Azambuja e na sede da Junta de Freguesia de Azambuja sita Rua da Junta de Freguesia, n.º 3 - 2050-397 Azambuja nas horas normais de expediente, entre as 9 horas e as 16 horas e 30 minutos até ao dia 18 de janeiro de 2013.
 

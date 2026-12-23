@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,14 +98,14 @@ Quadro de oficiais PSI:
 
 MAJ:
 
-MAJ/TPAA 033972-F, António Alberto Rodrigues Surrador - CPSIFA.
+MAJ/TPAA [número], [nome] - CPSIFA.
 
 Nos termos da alínea b) do n.º 1 do artigo 179.º do mesmo Estatuto, mantém o posto e a antiguidade que possuía como MAJ/TPAA (1 de Setembro de 2001).
 
 Preenche vaga em aberto no respectivo quadro, constante no despacho n.º 41/03/A, do CEMFA, de 17 de Outubro.
 
-Fica colocado imediatamente à esquerda do MAJ/PSI 033971-H, Paulo Manuel Baptista da Mota Marques.
+Fica colocado imediatamente à esquerda do MAJ/PSI [número], [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 
-19 de Novembro de 2003. - O Chefe do Estado-Maior da Força Aérea Interino, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+19 de Novembro de 2003. - O Chefe do Estado-Maior da Força Aérea Interino, [nome], TGEN/PILAV.

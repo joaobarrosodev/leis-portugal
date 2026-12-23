@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,7 +198,7 @@ a) Área classificada no âmbito da Rede natura 2000 - PTCON0045 - Sítio Sicó/
 
 b) Parque de Merendas da Praia Fluvial da Louçainha;
 
-c) Espaço Natural da Pedra da Ferida;
+c) Espaço Natural da [nome];
 
 d) Montado da Ferraria de São João;
 
@@ -294,7 +296,7 @@ Esta área classificada como sitio de importância comunitária abrange no conce
 
 Parque de Merendas da Praia Fluvial da Louçainha
 
-A Praia Fluvial da Louçainha e todo o seu espaço natural, representa um dos mais importantes pontos turísticos e aprazíveis do concelho de Penela, sendo hoje uma importante Praia Fluvial, inserida no roteiro das Aldeias do Xisto e dinamizada pela qualidade das suas águas, tendo atribuição há vários anos da chancela da Bandeira Azul, que exibe a par da classificação de Praia Acessível. Esta praia insere-se num espaço físico natural que integra áreas de diversidade biológica e de elevado valor paisagístico.
+A [nome] e todo o seu espaço natural, representa um dos mais importantes pontos turísticos e aprazíveis do concelho de Penela, sendo hoje uma importante Praia Fluvial, inserida no roteiro das Aldeias do Xisto e dinamizada pela qualidade das suas águas, tendo atribuição há vários anos da chancela da Bandeira Azul, que exibe a par da classificação de Praia Acessível. Esta praia insere-se num espaço físico natural que integra áreas de diversidade biológica e de elevado valor paisagístico.
 
 Pedra da Ferida
 

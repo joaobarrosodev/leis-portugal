@@ -167,7 +167,7 @@ Programa Operacional Regional de Lisboa
 
 Nome: António Jorge Nunes
 
-Data de nascimento: 24 de julho de 1953
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -187,7 +187,7 @@ Técnico superior do município de Torre de Moncorvo, no período de 1978 a 1979
 
 Nome: José António Moura de Campos
 
-Data de nascimento: 23 de abril de 1953
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 

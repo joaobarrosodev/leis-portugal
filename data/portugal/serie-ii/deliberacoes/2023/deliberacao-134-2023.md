@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:207062874:por
 title: Deliberação n.º 134/2023
 short_title: null
-summary: Nomeação em regime de substituição da mestre Sara Ismail Alidina no cargo de coordenadora da Unidade de Planeamento,
-  Gestão, Recrutamento e Monitorização de Recursos Humanos da Saúde da Administração Central do Sistema de Saúde, I. P.
+summary: Nomeação em regime de substituição da mestre [nome] no cargo de coordenadora da Unidade de Planeamento, Gestão, Recrutamento
+  e Monitorização de Recursos Humanos da Saúde da Administração Central do Sistema de Saúde, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,46 +103,12 @@ A designação em regime de substituição dos cargos de direção intermédia d
 
 Com a vacatura do cargo de Coordenadora da Unidade de Planeamento, Gestão, Recrutamento e Monitorização de Recursos Humanos da Saúde, torna-se necessário, proceder à nomeação de um dirigente em regime de substituição.
 
-Assim, o Conselho Diretivo delibera nomear em regime de substituição a mestre Sara Ismail Alidina no cargo de Coordenadora da Unidade de Planeamento, Gestão, Recrutamento e Monitorização de Recursos Humanos da Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo, com efeitos a 23 de janeiro de 2023.
+Assim, o Conselho Diretivo delibera nomear em regime de substituição a mestre [nome] no cargo de Coordenadora da Unidade de Planeamento, Gestão, Recrutamento e Monitorização de Recursos Humanos da Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo, com efeitos a 23 de janeiro de 2023.
 
 30 de janeiro de 2023. - O Presidente do Conselho Diretivo, Victor Herdeiro.
 
 ## ANEXO — Nota curricular
 
-Dados pessoais:
-
-Nome: Sara Ismail Alidina
-
-Data de nascimento: 30 de outubro de 1988
-
-Naturalidade: Lisboa
-
-Formação académica:
-
-Frequência da Pós-Graduação em Health Management, pela Universidade Europeia (2022-2023)
-
-Mestre em Gestão pelo ISCTE-IUL (2009-2011)
-
-Licenciada em Gestão de Recursos Humanos pelo ISCTE-IUL (2006-2009)
-
-Percurso profissional:
-
-Técnica Superior no Departamento de Gestão e Planeamento de Recursos Humanos na Saúde na Administração Central do Sistema de Saúde, I. P. (desde novembro de 2016)
-
-Técnica de Recursos Humanos na Johnson & Johnson Consumer Healthcare (agosto de 2013 a outubro de 2016)
-
-Estagiária/ Técnica de Recursos Humanos Jr. no Departamento de Recursos Humanos da Janssen Farmacêutica (outubro 2011 a agosto 2013)
-
-Estagiária no Departamento de Recursos Humanos do Banco de Portugal (outubro 2010 a setembro de 2011)
-
-Formação relevante:
-
-Formação em Power BI (2022)
-
-Formação em People Analytics (2021)
-
-Participação no programa "Erasmus na Administração Pública" (2021)
-
-Formações no domínio de ferramentas da Microsoft, nomeadamente excel, visio e project.
+[…]
 
 316117618

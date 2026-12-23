@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Onde se lê:
 
 [...]
 
-Prof. Doutor Paulo Jorge Tente da Rocha Santos Osório, Professor Catedrático da Faculdade de Artes e Letras da Universidade da Beira Interior;»
+Prof. [nome], Professor Catedrático da Faculdade de Artes e Letras da Universidade da Beira Interior;»
 
 Deve ler-se:
 
@@ -103,7 +105,7 @@ Deve ler-se:
 
 [...]
 
-Prof. Doutor Paulo José Tente da Rocha Santos Osório, Professor Catedrático da Faculdade de Artes e Letras da Universidade da Beira Interior;»
+Prof. [nome], Professor Catedrático da Faculdade de Artes e Letras da Universidade da Beira Interior;»
 
 2 de maio de 2022. - O Reitor, Prof. Doutor António Manuel de Sousa Pereira.
 

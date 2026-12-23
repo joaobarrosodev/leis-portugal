@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54239
 title: Autorização da CNPD n.º 3900/2013
 short_title: null
-summary: Filipa Alexandra dos Reis Machado Rodrigues — Estudo científico- tese de doutoramento da Faculdade de Belas Artes-Universidade
-  de Lisboa
+summary: '[nome] — Estudo científico- tese de doutoramento da Faculdade de Belas Artes-Universidade de Lisboa'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Filipa Alexandra dos Reis Machado Rodrigues'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 3900
 /2013 1. Do Pedido
-Filipa Alexandra dos Reis Machado Rodrigues, no âmbito da sua Tese de
+[nome], no âmbito da sua Tese de
 Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre o tema da Educação Artística como dinâmica de inclusão escolar de alunos com necessidades educativas especiais.
 O estudo tem como objetivo aferir o impacto da área de Educação e Expressão
 Plástica no currículo específico individual e na melhoria da inclusão dos alunos na turma e na escola, nomeadamente aquando da frequência da disciplina de Educação
@@ -125,7 +124,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legitimas (cfr. alinea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Filipa Alexandra dos Reis Machado Rodrigues
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o tema da Educação Artística como dinâmica de inclusão escolar de alunos com necessidades educativas especiais.
 Categoria de Dados pessoais tratados:
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -146,7 +145,7 @@ Transferências de dados para países terceiros: Não há.
 Prazo de conservação dos dados: Os dados pessoais e as gravações áudio e vídeo devem ser destruídos um mês após a defesa da Tese.
 Lisboa, 21 de maio de 2013
 Ana Roque, Helena Delgado António, Carlos Campos Lobo, Luís Barroso, Luís Paiva de Andrade, Vasco Almeida (Relator)
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

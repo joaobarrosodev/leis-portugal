@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -372,11 +374,11 @@ Toda a informação prevista no Regulamento deve ser disponibilizada a título g
 
 1 - Para os efeitos do disposto no n.º 3 do artigo 47.º da Lei das Comunicações Eletrónicas, logo que iniciem a sua atividade, as empresas devem comunicar à ANACOM, por via eletrónica, para o endereço
 
-dee.stats@anacom.pt, os endereços URL do sítio e das demais páginas na Internet nas quais, em cumprimento do disposto na alínea a) do n.º 4 do artigo 3.º, procederão à publicação das suas ofertas e correspondentes condições contratuais típicas e à disponibilização das fichas de informação simplificada associadas, bem como qualquer alteração posterior dos mesmos endereços com uma antecedência mínima de 5 dias úteis relativamente à sua ativação.
+[número], os endereços URL do sítio e das demais páginas na Internet nas quais, em cumprimento do disposto na alínea a) do n.º 4 do artigo 3.º, procederão à publicação das suas ofertas e correspondentes condições contratuais típicas e à disponibilização das fichas de informação simplificada associadas, bem como qualquer alteração posterior dos mesmos endereços com uma antecedência mínima de 5 dias úteis relativamente à sua ativação.
 
 2 - Para os efeitos do disposto no n.º 18 do artigo 48.º da Lei das Comunicações Eletrónicas, o depósito dos exemplares das condições contratuais típicas deve ser realizado:
 
-a) Exclusivamente por via eletrónica, para o endereço contratos@anacom.pt com a indicação, em relação a cada exemplar, dos seguintes elementos:
+a) Exclusivamente por via eletrónica, para o endereço [número] com a indicação, em relação a cada exemplar, dos seguintes elementos:
 
 i) Designação da empresa;
 
@@ -394,7 +396,7 @@ b) Em formato PDF com permissão de pesquisa, de cópia e de impressão.
 
 2 - O Regulamento aplica-se aos contratos celebrados ou alterados após a implementação prevista no número anterior.
 
-3 - As empresas devem comunicar à ANACOM, por via eletrónica, para o endereço dee.stats@anacom.pt, a implementação das obrigações previstas no presente Regulamento no dia útil seguinte ao da sua implementação.
+3 - As empresas devem comunicar à ANACOM, por via eletrónica, para o endereço [número], a implementação das obrigações previstas no presente Regulamento no dia útil seguinte ao da sua implementação.
 
 4 - Com a entrada em vigor do Regulamento são revogadas:
 

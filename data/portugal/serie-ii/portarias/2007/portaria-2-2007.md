@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1991518:por
 title: Portaria n.º 2/2007
 short_title: null
-summary: Concede medalha de cobre de coragem, abnegação e humanidade ao 34001096, ajudante-manobra TM Vítor Manuel Fonseca
-  Ferrão Dias
+summary: Concede medalha de cobre de coragem, abnegação e humanidade ao [número], ajudante-manobra TM [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Portaria n.º 2/2007
 
-Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, constante da relação adjunta desta portaria, da qual faz parte integrante, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao 34001096, ajudante-manobra TM Vítor Manuel Fonseca Ferrão Dias.
+Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, constante da relação adjunta desta portaria, da qual faz parte integrante, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao [número], ajudante-manobra TM [nome].
 
 29 de Novembro de 2006. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 
@@ -91,4 +92,4 @@ Medalha de cobre de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-34001096, ajudante-manobra TM Vítor Manuel Fonseca Ferrão Dias. ... Pela extraordinária e pronta decisão, elevada coragem, espírito de sacrifício e perseverança demonstrados no dia 9 de Agosto de 2006 no Porto de Pipas, onde, ao aperceber-se que um indivíduo teria caído inadvertidamente à água, se atirou ao mar em seu socorro, e tendo seguidamente encontrado a vítima a boiar na água a cerca de 5 m do cais, onde a colocou na posição lateral de segurança e iniciou manobras de reanimação e suporte básico de vida, conseguindo assim salvar a vida a este indivíduo, constituindo esta acção um importante serviço no âmbito de salvamento de náufragos.
+[número], ajudante-manobra TM [nome]. ... Pela extraordinária e pronta decisão, elevada coragem, espírito de sacrifício e perseverança demonstrados no dia 9 de Agosto de 2006 no Porto de Pipas, onde, ao aperceber-se que um indivíduo teria caído inadvertidamente à água, se atirou ao mar em seu socorro, e tendo seguidamente encontrado a vítima a boiar na água a cerca de 5 m do cais, onde a colocou na posição lateral de segurança e iniciou manobras de reanimação e suporte básico de vida, conseguindo assim salvar a vida a este indivíduo, constituindo esta acção um importante serviço no âmbito de salvamento de náufragos.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Assunção de encargos plurianuais para a execução da empreitada de renovaçã
 
 O ISCTE - Instituto Universitário de Lisboa, verifica a necessidade de proceder à renovação e substituição de telhas de fibrocimento no edifício E1, pelo que pretende efetuar a "empreitada de renovação e substituição de telhas de fibrocimento no edifício E1 do Iscte - Instituto Universitário de Lisboa ", cuja execução contratual está prevista ocorrer em 2022 e 2023.
 
-A empreitada em apreço foi objeto de "Candidatura 2022-03-Substituição da cobertura do edifício Sedas Nunes, Edifício 1, no ISCTE-IUL, Lisboa", ao Fundo de Reabilitação e Conservação Patrimonial, tendo sido apurada uma comparticipação financeira a atribuir pelo Fundo no valor de 455.275,72(euro), correspondente a uma taxa de financiamento de 76 % da despesa elegível (599.047,00(euro)), incluindo IVA à taxa legal de 6 %.
+A empreitada em apreço foi objeto de "Candidatura 2022-03-Substituição da cobertura do edifício [nome], Edifício 1, no ISCTE-IUL, Lisboa", ao Fundo de Reabilitação e Conservação Patrimonial, tendo sido apurada uma comparticipação financeira a atribuir pelo Fundo no valor de 455.275,72(euro), correspondente a uma taxa de financiamento de 76 % da despesa elegível (599.047,00(euro)), incluindo IVA à taxa legal de 6 %.
 
 Considerando que a concretização de tal processo de contratação dará origem a encargos orçamentais em dois anos económicos 2022 e 2023, deverá cumprir-se o disposto na [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho e Decreto-Lei n.º 197/1999, de 8 de junho;
 

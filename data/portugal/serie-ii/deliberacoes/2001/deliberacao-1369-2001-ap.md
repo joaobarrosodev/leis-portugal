@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1369/2001 - AP
 
-Deliberação n.º 1369/2001 - AP. - Por deliberação de 2 de Maio de 2001 do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil foi autorizada a prorrogação do regime de horário acrescido a partir de 15 de Maio de 2001 até 14 de Maio de 2002 à enfermeira Paula da Graça Aires Gonçalves Pereira.
+Deliberação n.º 1369/2001 - AP. - Por deliberação de 2 de Maio de 2001 do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil foi autorizada a prorrogação do regime de horário acrescido a partir de 15 de Maio de 2001 até 14 de Maio de 2002 à enfermeira [nome].
 
 21 de Junho de 2001. - A Administradora-Delegada, Elizabete Castela.

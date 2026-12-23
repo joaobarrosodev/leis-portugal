@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Deliberação n.º 1667/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Novembro de 2006, foi à assistente hospitalar de pediatria médica Alexandra Araújo Marques da Silva Couto, com contrato administrativo de provimento na Faculdade de Medicina de Lisboa, autorizada a acumulação de funções públicas, de vinte e quatro horas semanais, com o Hospital de D. Estefânia, ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e pelo artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 7 de Dezembro de 2006.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Novembro de 2006, foi à assistente hospitalar de pediatria médica [nome], com contrato administrativo de provimento na Faculdade de Medicina de Lisboa, autorizada a acumulação de funções públicas, de vinte e quatro horas semanais, com o Hospital de D. Estefânia, ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e pelo artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 7 de Dezembro de 2006.
 
 15 de Novembro de 2006. - A Vogal Executiva, Ana Cristina Andrade.

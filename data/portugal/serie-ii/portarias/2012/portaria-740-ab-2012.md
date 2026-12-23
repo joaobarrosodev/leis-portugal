@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2213962:por
 title: Portaria n.º 740-AB/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Palácio Real de D. João V e Capela Real de Vendas Novas, na Avenida
-  da República, Vendas Novas, freguesia e concelho de Vendas Novas, distrito de Évora, e fixa a zona especial de proteção
-  do mesmo monumento
+summary: Classifica como monumento de interesse público o [nome] V e Capela Real de Vendas Novas, na Avenida da República,
+  Vendas Novas, freguesia e concelho de Vendas Novas, distrito de Évora, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,15 +102,15 @@ validation:
 
 # Portaria n.º 740-AB/2012
 
-O Palácio Real de D. João V, em Vendas Novas, foi mandado construir por este monarca para acomodar o séquito real nas viagens entre Lisboa e Badajoz, aquando da célebre troca das princesas D. Maria Bárbara de Bragança e D. Mariana Vitória de Bourbon na fronteira do Caia, em substituição da pousada da Casa de Bragança que aí existia desde o século XVI.
+O [nome] V, em Vendas Novas, foi mandado construir por este monarca para acomodar o séquito real nas viagens entre Lisboa e Badajoz, aquando da célebre troca das princesas [nome] na fronteira do Caia, em substituição da pousada da Casa de Bragança que aí existia desde o século XVI.
 
 O edifício, cuja construção arrancou em 1728, apresenta uma tipologia barroca austera e conservadora, na linha tradicional da arquitetura portuguesa seiscentista, nitidamente influenciada pela filiação militar dos autores do projeto. A extensa frente, com mais de cem metros de comprimento, integra uma capela palatina cuja fachada singela se conjuga com a interessante decoração interior, onde pontuam painéis historiados azuis e brancos, característicos da primeira metade do século XVIII, e diversos elementos em talha.
 
-Deve-se a D. Pedro V a iniciativa de aí instalar na segunda metade do século XIX um estabelecimento militar de instrução prática, causa das muitas alterações sofridas pelo conjunto. Embora pouco reste da feição original deste grandioso palácio, muito louvado na sua época pelo fausto e conforto dos interiores, são ainda de destacar as pinturas dos tetos em trompe l'oeil, com temáticas profanas, de gosto cortesão e grande riqueza cromática e efeito decorativo.
+Deve-se a [nome] V a iniciativa de aí instalar na segunda metade do século XIX um estabelecimento militar de instrução prática, causa das muitas alterações sofridas pelo conjunto. Embora pouco reste da feição original deste grandioso palácio, muito louvado na sua época pelo fausto e conforto dos interiores, são ainda de destacar as pinturas dos tetos em trompe l'oeil, com temáticas profanas, de gosto cortesão e grande riqueza cromática e efeito decorativo.
 
 Mesmo depois de perdida a sua primitiva função, o imóvel desempenhou ainda um importante papel no desenvolvimento urbano de Vendas Novas, localidade que se desenvolveu em torno deste edifício e da estrada real que lhe dava acesso, ligando Aldeia Galega e Montemor-o-Novo. Continua a constituir hoje em dia um testemunho arquitetónico e iconográfico de inegável interesse histórico e patrimonial.
 
-A classificação do Palácio Real de D. João V e Capela Real de Vendas Novas reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem; o seu interesse como testemunho notável de vivências ou factos históricos; o seu valor estético, técnico e material intrínseco; a sua conceção arquitetónica e urbanística; a sua extensão e o que nela se reflete do ponto de vista da memória coletiva.
+A classificação do [nome] V e Capela Real de Vendas Novas reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem; o seu interesse como testemunho notável de vivências ou factos históricos; o seu valor estético, técnico e material intrínseco; a sua conceção arquitetónica e urbanística; a sua extensão e o que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção (ZEP) tem em consideração a implantação do imóvel e a sua utilização atual, e a sua fixação visa salvaguardar uma leitura de vistas adequada.
 
@@ -121,7 +122,7 @@ Sob proposta dos serviços competentes, ao abrigo do disposto nos artigos 15.º,
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Palácio Real de D. João V e Capela Real de Vendas Novas, na Avenida da República, Vendas Novas, freguesia e concelho de Vendas Novas, distrito de Évora, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o [nome] V e Capela Real de Vendas Novas, na Avenida da República, Vendas Novas, freguesia e concelho de Vendas Novas, distrito de Évora, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

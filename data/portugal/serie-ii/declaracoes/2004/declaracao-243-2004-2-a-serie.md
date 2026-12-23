@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Declaração n.º 243/2004 (2.ª série). - Declara-se que, nos termos do artigo 20.º do despacho n.º 52/94-IPL, de 28 de Dezembro (Estatutos da Escola Superior de Dança), foi eleito o respectivo conselho directivo, cujos resultados foram homologados em 14 de Julho de 2004:
 
-Presidente - Mestre Fernando Jorge Palácios Perez Crespo, professor-adjunto.
+Presidente - Mestre [nome], professor-adjunto.
 
-Vice-Presidente - Licenciado Luís Filipe Carraça da Silva, equiparado a professor-adjunto.
+Vice-Presidente - Licenciado [nome], equiparado a professor-adjunto.
 
-Vice-Presidente - Licenciada Ofélia Maria Rodrigues Vargas Cardoso, equiparada a professora-adjunta.
+Vice-Presidente - Licenciada [nome], equiparada a professora-adjunta.
 
-Representante do pessoal não docente - Maria Zélia de Jesus Carlos Carvalho.
+Representante do pessoal não docente - [nome].
 
-Representante dos discentes - Paulo Alexandre Neves Guerreiro.
+Representante dos discentes - [nome].
 
 (Não carece de fiscalização prévia.)
 

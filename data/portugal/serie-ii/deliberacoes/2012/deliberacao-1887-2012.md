@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -229,7 +231,7 @@ Aos catorze dias de novembro de 2012 e ao abrigo do disposto nos artigos 35.º a
 
 6 - A presente deliberação produz efeitos a partir de 18 de setembro de 2012, ratificando-se, por este meio, todos os atos entretanto praticados no âmbito dos poderes agora delegados.
 
-14 de novembro de 2012. - O Conselho de Administração: Dr. António Alfredo de Sá Leuschner Fernandes, presidente - Dr. José Alberto Oliveira Castro Peixoto, vogal executivo - Dr. Joaquim da Silva Ramos, diretor clínico, vogal executivo - Enf. João Ernesto Teles Pires, enfermeiro diretor, vogal executivo.
+14 de novembro de 2012. - O Conselho de Administração: Dr. António Alfredo de Sá Leuschner Fernandes, presidente - Dr. José Alberto Oliveira Castro Peixoto, vogal executivo - Dr. [nome], diretor clínico, vogal executivo - Enf. [nome], enfermeiro diretor, vogal executivo.
 
 4 de dezembro de 2012. - O Presidente do Conselho de Administração, António Alfredo de Sá Leuschner Fernandes.
 

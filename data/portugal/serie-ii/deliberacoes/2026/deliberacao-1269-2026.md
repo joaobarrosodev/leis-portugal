@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1194836192:por
 title: Deliberação n.º 1269/2026
 short_title: null
-summary: Delegação de competências na administradora, Doutora Cátia Cerqueira, para autorização de isenções ou reduções de
-  preço de utilização temporária dos espaços, nos termos previstos no Regulamento de Cedência de Utilização Temporária de
-  Espaços para Atividades e Eventos da Universidade do Minho.
+summary: Delegação de competências na administradora, Doutora [nome], para autorização de isenções ou reduções de preço de
+  utilização temporária dos espaços, nos termos previstos no Regulamento de Cedência de Utilização Temporária de Espaços para
+  Atividades e Eventos da Universidade do Minho.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Considerando a conveniência de simplificar os procedimentos de decisão relativ
 
 De harmonia com o disposto no n.º 4 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º dos Estatutos da Universidade do Minho, e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho de Gestão, deliberou, em reunião de seis de novembro de 2026, por unanimidade:
 
-1 - Delegar na Administradora da Universidade do Minho, Doutora Cátia Cristina Afonso Cerqueira, a competência para decidir sobre a atribuição de isenções e reduções do preço de utilização temporária dos espaços da Universidade do Minho, nos termos do artigo 15.º do Regulamento de Cedência de Utilização Temporária de Espaços para Atividades e Eventos da Universidade do Minho, observados os pressupostos e limites nele estabelecidos, ficando dispensada a submissão da respetiva proposta ao Conselho de Gestão, nos termos do n.º 4 do mesmo artigo;
+1 - Delegar na Administradora da Universidade do Minho, Doutora [nome], a competência para decidir sobre a atribuição de isenções e reduções do preço de utilização temporária dos espaços da Universidade do Minho, nos termos do artigo 15.º do Regulamento de Cedência de Utilização Temporária de Espaços para Atividades e Eventos da Universidade do Minho, observados os pressupostos e limites nele estabelecidos, ficando dispensada a submissão da respetiva proposta ao Conselho de Gestão, nos termos do n.º 4 do mesmo artigo;
 
 2 - A presente deliberação produz efeitos a partir da data da sua publicação no Diário da República, considerando-se ratificados os atos entretanto praticados no âmbito dos poderes ora delegados.
 

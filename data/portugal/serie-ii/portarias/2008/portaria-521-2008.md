@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, de acordo com o número 9 da [Portaria n.º 1129/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1129-2000-599694), de 29 de Novembro, e do artigo 69.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar os seguintes militares, nomeados para a frequência do curso de Formação Complementar de Oficiais:
 
-913889, 2SAR L QP Luís Miguel Nunes Glória Manuel.
+[número], 2SAR L QP [nome].
 
-905789, 2SAR C QP João Miguel Louro Marques.
+[número], 2SAR C QP [nome].
 
 no posto de subtenente, a contar de 22 de Fevereiro de 2008, data a partir da qual lhes são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação, em conformidade com o estipulado na alínea c) do n.º 1 e do n.º 2 do artigo 68.º do EMFAR.
 

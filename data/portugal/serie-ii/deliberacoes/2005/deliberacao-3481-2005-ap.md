@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Deliberação n.º 3481/2005 - AP. - Por deliberação de 25 de Agosto de 2005 d
 
 Enfermeiro especialista:
 
-Arnaldo Dias Gaspar.
+[nome].
 
 Enfermeiros graduados:
 
-Maria Helena Marques Pombo.
+[nome].
 
-Maria João Amaral Vidasinha.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -4,7 +4,7 @@ id: pt:dre:3547218:por
 title: Declaração de Rectificação n.º 862/2010
 short_title: null
 summary: Considera sem efeito o despacho n.º 6235/2010, de 30 de Março, que procedeu à repetição da publicação acerca da docente
-  Catarina Sottomayor Vieira Gonzaga Ribeiro Vaz de Carvalho
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 862/2010
 
-Considera-se sem efeito a publicação do despacho n.º 6235/2010, de 30 de Março, no Diário da República, 2.ª série, n.º 68, de 8 de Abril de 2010, que procedeu à repetição da publicação da classificação profissional da docente Catarina Sottomayor Vieira Gonzaga Ribeiro Vaz de Carvalho. Para efeitos de homologação da classificação profissional da docente, ao abrigo do despacho n.º 7718/2007 (2.ª série), de 15 de Março, publicado no Diário da República, 2.ª série, n.º 81, de 21 de Abril de 2007, deverá ser considerado o despacho n.º 6229/2010, de 30 de Março, publicado no Diário da República, 2.ª série, n.º 68, de 8 de Abril de 2010.
+Considera-se sem efeito a publicação do despacho n.º 6235/2010, de 30 de Março, no Diário da República, 2.ª série, n.º 68, de 8 de Abril de 2010, que procedeu à repetição da publicação da classificação profissional da docente [nome]. Para efeitos de homologação da classificação profissional da docente, ao abrigo do despacho n.º 7718/2007 (2.ª série), de 15 de Março, publicado no Diário da República, 2.ª série, n.º 81, de 21 de Abril de 2007, deverá ser considerado o despacho n.º 6229/2010, de 30 de Março, publicado no Diário da República, 2.ª série, n.º 68, de 8 de Abril de 2010.
 
 16 de Abril de 2010. - O Director-Geral, Mário Agostinho Alves Pereira.
 

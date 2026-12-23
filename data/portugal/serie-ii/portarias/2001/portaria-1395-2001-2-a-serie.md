@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ validation:
 
 # Portaria n.º 1395/2001 (2.ª série)
 
-Portaria n.º 1395/2001 (2.ª série). - Considerando que a licenciada Maria Clara Mendes Vaz Pinto cessou em 13 de Junho de 1999 o exercício de funções dirigentes no cargo de directora do Museu de Francisco Tavares Proença Júnior, cargo equiparado ao de chefe de divisão;
+Portaria n.º 1395/2001 (2.ª série). - Considerando que a licenciada [nome] cessou em 13 de Junho de 1999 o exercício de funções dirigentes no cargo de directora do Museu de [nome], cargo equiparado ao de chefe de divisão;
 
 Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 
 Manda o Governo, pelos Ministros da Cultura e da Reforma do Estado e da Administração Pública, o seguinte:
 
-1.º É criado no quadro de pessoal do Museu de Francisco Tavares Proença Júnior, constante do mapa anexo à [Portaria n.º 824/93](https://diariodarepublica.pt/dr/detalhe/portaria/824-1993-626993), de 8 de Setembro, um lugar de assessor principal da carreira de conservador, a extinguir quando vagar.
+1.º É criado no quadro de pessoal do Museu de [nome], constante do mapa anexo à [Portaria n.º 824/93](https://diariodarepublica.pt/dr/detalhe/portaria/824-1993-626993), de 8 de Setembro, um lugar de assessor principal da carreira de conservador, a extinguir quando vagar.
 
 2.º A criação do lugar referido no número anterior produz efeitos a partir de 13 de Junho de 1999.
 

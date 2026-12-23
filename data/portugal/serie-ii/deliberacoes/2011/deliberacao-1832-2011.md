@@ -4,7 +4,7 @@ id: pt:dre:1898339:por
 title: Deliberação n.º 1832/2011
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com o assistente operacional (motorista
-  de pesados) Hermínio Lopes Pereira para o mapa de pessoal da ARSC, I. P. - Centro Diagnóstico Pneumológico de Coimbra
+  de pesados) [nome] para o mapa de pessoal da ARSC, I. P. - Centro Diagnóstico Pneumológico de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Directivo da ARSC, IP de 17 de Maio de 2011:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Assistente Operacional (Motorista de Pesados), celebrado contrato de trabalho em funções públicas por tempo indeterminado com Hermínio Lopes Pereira, na categoria/carreira de Assistente Operacional (Motorista de Pesados), do mapa de pessoal da ARSC,IP - Centro de Diagnóstico Pneumológico de Coimbra, com a remuneração mensal de 889,10(euro) correspondente '8.ª/9.ª posição remuneratória única da carreira/categoria de assistente operacional, com efeitos a 1 de Junho de 2011.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Assistente Operacional (Motorista de Pesados), celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria/carreira de Assistente Operacional (Motorista de Pesados), do mapa de pessoal da ARSC,IP - Centro de Diagnóstico Pneumológico de Coimbra, com a remuneração mensal de 889,10(euro) correspondente '8.ª/9.ª posição remuneratória única da carreira/categoria de assistente operacional, com efeitos a 1 de Junho de 2011.
 
 30 de Maio de 2011. - O Presidente do Conselho de Directivo, Dr. João Pedro Pimentel.
 

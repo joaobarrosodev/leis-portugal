@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 469/2004. - Por deliberação do conselho de administração do Centro Regional de Oncologia de Lisboa do Instituto Português de Oncologia Francisco Gentil de 4 de Março de 2004:
 
-Dr. José António de Vilhena Ayres, director de serviços de urologia, do quadro deste Centro - autorizada a licença sem vencimento pelo período de 90 dias.
+Dr. [nome], director de serviços de urologia, do quadro deste Centro - autorizada a licença sem vencimento pelo período de 90 dias.
 
 15 de Março de 2004. - A Administradora Executiva, Teresa Delgado.

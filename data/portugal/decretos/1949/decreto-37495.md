@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37495-1949-260450
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37495-1949-260450
+  content_url: https://files.diariodarepublica.pt/1s/1949/07/16400/05310531.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:15:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aac74b5f22a839cd1f8fdcc6e46d9d7f1a86f0165fd64f32d5ccb3b332997a1e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:15:26Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37495
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/07/16400/05310531.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/07/16400/05310531.pdf)
+
+Não sendo por vezes possivel aos concessionários de locais para lançamento de armações de sardinha, em épocas de crise, manterem as suas armações completamente armadas durante os cento'e vinte dias previstos no Regulamento Geral da Pesca da Sardinha nas Costas de Portugal, aprovado por Decreto de 14 de Maio de 1903;
+
+O preço dos aaúncios (pagamento adiantado) DO asaces “85 é de 2850 a linha, acrescido do respectivo im-OO cce. 485 posto do selo. Os anúncios a que se referem os DO teca as 438 $$ 1.º 6 2.º do artigo 8.º do decreto n.º LO:112, de 24-rx-1924, tôm 40 por cento do abatimento, Tendo em atenção o proposto pela Comissão Central de Pescarias;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu'promulgo o seguinte:
+
+Artigo único. Ao artigo 52.º do Regulamento Geral da Pesca da Sardinha nas Costas de Portugal, aprovado por Decreto de 14 de Maio de 1903, são aditados os seguintes parágrafos :
+
+§ 1.º O Ministro da Marinha poderá, a requerimento do concessionário e ouvida a Comissão Central de Pescarias, dispensar do lançamento qualquer armação ou autorizar o seu levantamento antes de decorridos os cento e vinte dias a que se refere o corpo deste artigo.
+
+S 2.º As autorizações a que se refere o parágrafo anterior só podem ser concedidas em circunstâncias excepcionais e não mais de três vezes durante o prazo da concessão do local.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 27 de Julho de 1949. — Anróxio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Américo Deus Rodrigues Thomaz.

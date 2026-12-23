@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Deliberação n.º 2175/2002 - AP
 
-Deliberação n.º 2175/2002 - AP. - Renovação de contrato a termo certo. - Em cumprimento do disposto na alínea b) do n.º 1 do artigo 34.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para os devidos efeitos se torna público que, por deliberação da Junta de Freguesia de Alter do Chão, de 18 de Outubro de 2002, ao abrigo do artigo 20.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, aplicado à administração local pelo [Decreto-Lei n.º 409/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869), de 17 de Outubro, foi deliberado renovar o contrato a termo certo para a categoria de técnico profissional na área administrativa com José Alexandre Antunes Gadelha, por mais um ano, com efeitos a partir de 2 de Dezembro do corrente ano.
+Deliberação n.º 2175/2002 - AP. - Renovação de contrato a termo certo. - Em cumprimento do disposto na alínea b) do n.º 1 do artigo 34.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para os devidos efeitos se torna público que, por deliberação da Junta de Freguesia de Alter do Chão, de 18 de Outubro de 2002, ao abrigo do artigo 20.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, aplicado à administração local pelo [Decreto-Lei n.º 409/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869), de 17 de Outubro, foi deliberado renovar o contrato a termo certo para a categoria de técnico profissional na área administrativa com [nome], por mais um ano, com efeitos a partir de 2 de Dezembro do corrente ano.
 
 21 de Outubro de 2002. - O Presidente da Junta, Jerónimo Gonçalves Sadio.

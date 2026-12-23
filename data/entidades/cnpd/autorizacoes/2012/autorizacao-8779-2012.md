@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49004
 title: Autorização da CNPD n.º 8779/2012
 short_title: null
-summary: José Santos Cruz — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Santos Cruz'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -78,7 +78,7 @@ Processo nO 10362/; j/, 1
 I~
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-AUTORIZAÇÃO N° 8;;';f i /2012 1. José Santos Cruz veio notificar o tratamento de videovigilância a realizar nas suas instalações (Rua da Olaria, n047, 2430-520 Trutas - Marinha Grande)
+AUTORIZAÇÃO N° 8;;';f i /2012 1. [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações ([morada] - Marinha Grande)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 5 câmaras nos portões de acesso ao estabelecimento, zonas de pesagem dos materiais e zona de estacionamento.
 Através da deliberação na 61/2004, de 19 de Abril(1), a CNPO estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ c) da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.0 do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7o n. o 2 e 28 n. o 1a/. a) da Lei 61/98)- devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José Santos Cruz.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal-os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.0 da Lei 67/98.

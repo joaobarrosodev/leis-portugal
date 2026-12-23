@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:90544
 title: Autorização da CNPD n.º 4493/2016
 short_title: null
-summary: Rodrigo Graça Santos — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rodrigo Graça Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 11971/2015 | " /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 4493/2016 1 - O Pedido
-Rodrigo Graça Santos, NIF n.º 207261547, notificou à Comissão Nacional de Protecção de
+[nome], NIF n.º [número], notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clinicos. Do pedido resulta também a finalidade de prescrição eletrónica.
 O requerente presta serviços de Medicina.
 Como dados pessoais registados indicam-se: dados clínicos necessários a tratamento psiquiátrico e prescrição eletrónica.
@@ -137,7 +137,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.º da LPDP, a Comissão
 Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Rodrigo Graça Santos
+Responsável: [nome]
 Finalidade: Gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Categorias de dados pessoais tratados: dados clínicos e dados enunciados no artigo 9.°, n° 1 da Portaria.
 Forma de exercício do direito de acesso e retificação: presencialmente junto do responsável

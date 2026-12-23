@@ -4,8 +4,7 @@ id: pt:dre:266991:por
 title: Decreto n.º 22185
 short_title: null
 summary: Autoriza a Direcção Geral de Assistência a alienar os prédios deixados ao Asilo dos Velhos e Velhas de Lisboa (Asilo
-  dos Velhos de Campolide, em Marvila) por D. Joana Charters Crêspo (Baronesa de Vale da Mata), sitos na freguesia de A dos
-  Francos, concelho das Caldas da Rainha
+  dos Velhos de Campolide, em Marvila) por [nome], sitos na freguesia de A dos Francos, concelho das Caldas da Rainha
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

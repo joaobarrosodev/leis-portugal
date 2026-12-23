@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 167/2000 (2.ª série)
 
-Portaria n.º 167/2000 (2.ª série). - Considerando que, em 2 de Fevereiro de 1998, o licenciado Manuel dos Santos Ramos Veiga, inspector principal do quadro de Inspecção-Geral da Educação, cessou o exercício de funções dirigentes do cargo de director delegado dos Serviços Municipalizados do Montijo;
+Portaria n.º 167/2000 (2.ª série). - Considerando que, em 2 de Fevereiro de 1998, o licenciado [nome], inspector principal do quadro de Inspecção-Geral da Educação, cessou o exercício de funções dirigentes do cargo de director delegado dos Serviços Municipalizados do Montijo;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 22 de Junho:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1709/2000 - AP. - Por deliberação de 23 de Março de 2000, do conselho de administração:
 
-Ana Bela dos Anjos Afonso, Ana Belen Blanco Valcarce, Cesário Manuel Pimenta Pires, Francisco José Licenzo Fernandez, Isabel Maria Meca Garcia, Laura Montes Carazias, Maria Isabel Fatuarte Albarran, Maria de Las Nievas Escudero, Maria Olga Gosendo Vidal, Marta Migueléz Liébana, Mónica Manuel da Silva, Pedro Miguel Varanda Queiroz, Rafael German Bermudez Garcia, enfermeiros do quadro de pessoal deste Centro - autorizados a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 27 de Março de 2000, pelo período um ano.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros do quadro de pessoal deste Centro - autorizados a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 27 de Março de 2000, pelo período um ano.
 
 7 de Junho de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

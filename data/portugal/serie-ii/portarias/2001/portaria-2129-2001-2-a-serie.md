@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,23 +114,23 @@ Quadro de oficiais MED:
 
 Capitão:
 
-TEN MED Q 127827-E, Maria Inês Monteiro Godinho de Matos - BA1.
+TEN MED Q [número], [nome] - BA1.
 
-TEN MED Q 127832-A, João Eduardo Castro Campos Brito Subtil - DS.
+TEN MED Q [número], [nome] - DS.
 
-TEN MED Q 127825-J, Maria de Jesus Cordeiro Rodrigues Lopes Salazar - DS.
+TEN MED Q [número], [nome] - DS.
 
-TEN MED Q 127826-G, Carla Sofia dos Santos Rodrigues Antonione Sereno - DS.
+TEN MED Q [número], [nome] - DS.
 
-TEN MED Q 127822-D, Susana Neves Alves Castela da Costa - DS.
+TEN MED Q [número], [nome] - DS.
 
-TEN MED Q 127823-B, Maria de Fátima Domingos Laureano - DS.
+TEN MED Q [número], [nome] - DS.
 
-TEN MED Q 127824-L, Ana Cristina de Matos Afonso - DS.
+TEN MED Q [número], [nome] - DS.
 
-TEN MED Q 127828-C, Patrícia Antónia Di Martino Serafim - DS.
+TEN MED Q [número], [nome] - DS.
 
-TEN MED Q 127830-E, Rogério Paulo Tagarra Fanha - DS.
+TEN MED Q [número], [nome] - DS.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2001.
 

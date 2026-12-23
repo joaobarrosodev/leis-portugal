@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 77/2001 - AP. - Por deliberação de 9 de Agosto de 2000 do c
 
 Autorizada a concessão de licença sem vencimento de longa duração às enfermeiras com nomeação definitiva em lugar do quadro:
 
-Maria Paula de Oliveira Leite, enfermeira graduada - a partir de 1 de Dezembro de 2000.
+[nome], enfermeira graduada - a partir de 1 de Dezembro de 2000.
 
-Gabriela Sofia Castro Santos, enfermeira graduada - a partir de 1 de Abril de 2001.
+[nome], enfermeira graduada - a partir de 1 de Abril de 2001.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

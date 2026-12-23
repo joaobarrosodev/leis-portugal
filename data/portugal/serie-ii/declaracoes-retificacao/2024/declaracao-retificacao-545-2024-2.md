@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 545/2024/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 87, de 6 de maio de 2024, o [Despacho (extrato) n.º 4930/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4930-2024-863734194), retifica-se que onde se lê "Rosa Maria Mira Antunes" deve ler-se "Rosa Maria Mira Nunes".
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 87, de 6 de maio de 2024, o [Despacho (extrato) n.º 4930/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4930-2024-863734194), retifica-se que onde se lê "[nome]" deve ler-se "[nome]".
 
 27 de junho de 2024. - A Presidente do Instituto Politécnico de Beja, Maria de Fátima Nunes de Carvalho.
 

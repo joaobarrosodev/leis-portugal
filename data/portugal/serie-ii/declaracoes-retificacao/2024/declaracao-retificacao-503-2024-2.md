@@ -4,7 +4,7 @@ id: pt:dre:872107060:por
 title: Declaração de Retificação n.º 503/2024/2
 short_title: null
 summary: Retifica o anexo ao Despacho n.º 6786/2024, que nomeia para o cargo de vogal da mesa da Santa Casa da Misericórdia
-  de Lisboa o licenciado Luís Alexandre Gorjão Henriques de Carvalho e Rego.
+  de Lisboa o licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T14:53:14Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -103,13 +107,7 @@ Nos termos das disposições do disposto no n.º 1 do artigo 11.º do Regulament
 
 "Nota curricular
 
-Nascido a 11 de maio de 1967, Luís Alexandre Gorjão Henriques de Carvalho e Rego é licenciado em Gestão de Empresas, casado, pai de dois filhos.
-
-Mais de 20 anos de experiência no sector social e associativo, tendo elaborado diversos estudos de viabilidade em diversas valências e participado em órgãos sociais de IPSS incluindo ao nível de direção.
-
-Mais de 30 anos de experiência na banca (Banco BPI), nas áreas de (i) consultoria financeira (incluindo entidades do sector público local, regional e estatal) e (ii) estruturação de financiamentos em regime de project finance.
-
-Desde 2023, como assessor externo numa empresa de consultoria na área da sustentabilidade."
+[…]
 
 5 de julho de 2024. - A Ministra do Trabalho, Solidariedade e Segurança Social, Maria do Rosário Valente Rebelo Pinto Palma Ramalho.
 

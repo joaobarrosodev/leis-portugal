@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/263-1914-485195
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/263-1914-485195
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/22700/13911391.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:52:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a9bda91b538746199e22084d20a36bce7e5747bf99c803f374e7c11cf592bc1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:52:01Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 263
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/22700/13911391.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/22700/13911391.pdf)
+
+Tendo a Câmara Municipal de Braga pedido que sejam reconhecidas como negociáveis c cotadas oficialmente nas Bolsas as obrigações dos empréstimos autorizados por decretos de 17 de Outubro de 1905 e 7 de Setembro de 1907 o lei n.º 33, de 11 de Julho de 1913, c que constam respectivamente do:
+
+2:900 obrigações do valor nominal de 1003 cada uma, do juro de 5 por cento ao ano, pago aos semestres cm Janeiro c Julho, amortizáveis em trinta anos por sortcios semestrais desde o ano de 1906;
+
+2:200 obrigações do valor nominal de 1003 cada uma, sendo a 1.2, 2.3, 8.2 c 4.º série, obrigações n.º 1 a 1:800, do juro de 5!/ por cento, € à 5.º séric, obrigações n.º 1:801 a 2:200, do juro anual de 6 por cento, pago aos semestres em Janciro e Julho, amortizáveis em sessenta anos por sortcios semestrais, à principiar no ano de 1915; e o
+
+13:000 obrigações do valor nominal de 509 cada uma, do juro anual de 6 por cento, pago aos semestres em Janeiro e Julho de cada ano, amortizáveis em sessenta anos, a começar cinco anos depois da emissão;
+
+Considerando que os referidos empréstimos foram devidamente autorizados: .
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Fomento, reconhecer comu negociáveis essas obrigações, para os cfeitos do artigo 23.º do regulamento do serviço de operações das Bôlsas de fundos públicos o particulares, aprovado por decreto de 10 de Outubro de 901. . da nos Paços do Govêrno da República, e publicada em 4 de Dezembro de 1914.==0 Ministro do Fomento, João Maria de Almeida Lima.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Edital n.º 505/2002 (2.ª série). - Tendo em conta o estipulado no artigo 5.º do regulamento do conselho científico, torna-se Público que a partir de 15 de Janeiro de 2002 a constituição da comissão coordenadora do conselho científico da ENIDH é a seguinte:
 
-Presidente do conselho científico - Abel da Silva Simões.
+Presidente do conselho científico - [nome].
 
-Presidente do conselho do Departamento de Pilotagem - Abel Viriato Conde de Amorim.
+Presidente do conselho do Departamento de Pilotagem - [nome].
 
-Presidente do conselho do Departamento de Máquinas Marítimas - Luís Filipe Baptista.
+Presidente do conselho do Departamento de Máquinas Marítimas - [nome].
 
-Presidente do conselho do Departamento de Radiotecnia - Álvaro Joaquim Marcelino Martins.
+Presidente do conselho do Departamento de Radiotecnia - [nome].
 
 14 de Janeiro de 2002. - O Director, João Reverendo da Silva.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,16 +91,16 @@ validation:
 
 Portaria n.º 220/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 16 de Dezembro de 2004, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF TM Explor. Transm. RC (16044797) Aleixo Vilela Oliveira Dores.
+[nome]. Transm. RC ([número]) [nome].
 
-ALF SP Secretariado RC (04386099) Anabela Esteves de Brito.
+[nome] ([número]) [nome].
 
-ALF I Atirador RC (08214897) Bruno Alexandre da Silva Marques.
+ALF I Atirador RC ([número]) [nome].
 
-ALF I Atirador RC (04030097) Hélio Leandro Fernandes da Costa.
+ALF I Atirador RC ([número]) [nome].
 
-ALF I Atirador RC (17206398) Óscar Manuel Neto Lourenço.
+ALF I Atirador RC ([número]) [nome].
 
-ALF AM Intendência RC (08701497) Sónia Maria da Rocha Martins.
+[nome] ([número]) [nome].
 
-31 de Janeiro de 2005. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Rui Garcia Simões, TCOR INF.
+31 de Janeiro de 2005. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], TCOR INF.

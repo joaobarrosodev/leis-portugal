@@ -4,7 +4,7 @@ id: pt:dre:224658671:por
 title: Despacho (extracto) n.º 217/2024
 short_title: null
 summary: Exoneração do cargo de Auxiliar de Secretária do Gabinete do Grupo Parlamentar do Partido Social Democrata (PSD),
-  de Carla Sofia Dias da Rosa.
+  de [nome].
 jurisdiction: regional
 territory: acores
 document_type: portaria
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 Extrato de Despacho n.º 217/2024 de 14 de agosto de 2024
 
-Nos termos do previsto no número 8 do artigo 33.º do Decreto Legislativo Regional n.º 36/2021/A, de 30 de novembro, alterado e republicado pelo Decreto Legislativo Regional n.º 15/2022/A, de 2 de junho, diploma que aprova a orgânica dos serviços da Assembleia Legislativa da Região Autónoma dos Açores, por despacho do Presidente do Grupo Parlamentar do Partido Social Democrata, de 12 de agosto de 2024, Carla Sofia Dias da Rosa é exonerada, do cargo de Auxiliar de Secretária do gabinete daquele Grupo Parlamentar, com efeitos a 12 de agosto de 2024. 
+Nos termos do previsto no número 8 do artigo 33.º do Decreto Legislativo Regional n.º 36/2021/A, de 30 de novembro, alterado e republicado pelo Decreto Legislativo Regional n.º 15/2022/A, de 2 de junho, diploma que aprova a orgânica dos serviços da Assembleia Legislativa da Região Autónoma dos Açores, por despacho do Presidente do Grupo Parlamentar do Partido Social Democrata, de 12 de agosto de 2024, [nome] é exonerada, do cargo de Auxiliar de Secretária do gabinete daquele Grupo Parlamentar, com efeitos a 12 de agosto de 2024. 
 
 12 de agosto de 2024. - A Secretária-Geral, Sandra Isabel Goulart Pereira da Costa.

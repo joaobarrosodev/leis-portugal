@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ A Zona do Núcleo Histórico no Município de Tomar foi declarada área crítica
 
 A declaração de área crítica de recuperação e reconversão urbanística implica como efeitos directos e indirectos a declaração de utilidade pública da expropriação urgente.
 
-O prédio urbano sito na Rua do Marquês de Pombal e Rua de Santa Iria com os números de polícia 41, 43, 45, 47, 49, 51, 53, 53-B e 53-C da Rua Marquês de Pombal e 1, 3 e 5 da Rua de Santa Iria, freguesia de Santa Maria dos Olivais, em Tomar, está inscrito na respectiva matriz predial sob o artigo 1510 e descrito na Conservatória do Registo Predial de Tomar sob o n.º 02153/230695, a favor de Augusto da Silva Fernandes, casado com Lígia Maria Correia Cartier de Carvalho Fernandes, Maria Elisabete S. Fernandes Mateus, casada com Octávio da Conceição Mateus e encontra-se no perímetro da referida área crítica de recuperação e reconversão urbanísticas.
+O prédio urbano sito na Rua do Marquês de Pombal e Rua de Santa Iria com os números de polícia 41, 43, 45, 47, 49, 51, 53, 53-B e 53-C da Rua Marquês de Pombal e 1, 3 e 5 da Rua de Santa Iria, freguesia de Santa Maria dos Olivais, em Tomar, está inscrito na respectiva matriz predial sob o artigo 1510 e descrito na Conservatória do Registo Predial de Tomar sob o n.º [número], a favor de [nome], casado com [nome], [nome], casada com [nome] e encontra-se no perímetro da referida área crítica de recuperação e reconversão urbanísticas.
 
 O referido prédio urbano encontra-se em muito mau estado de conservação com sinais bastante evidentes de deterioração da estrutura, revestimentos de tectos, paredes e pavimentos, derrocada do interior do prédio no sector confinante com a Rua de Santa Iria e ainda deformação na parede exterior que põem em causa a estabilidade do edifício com a consequente falta de segurança dos utentes da via pública com a qual confronta.
 
@@ -114,9 +116,9 @@ As obras de recuperação do edifício para recomposição do espaço público m
 
 Assim, proponho que o executivo municipal delibere:
 
-Expropriar com carácter de urgência, nos termos do disposto no artigo 42.º, n.º 1, alínea a), do [Decreto-Lei n.º 794/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/794-1976-409292), de 5 de Novembro, e por força do [Decreto n.º 38/99](https://diariodarepublica.pt/dr/detalhe/decreto/38-1999-671973), de 7 de Outubro, aos proprietários Augusto da Silva Fernandes, casado com Lígia Maria Correia Cartier de Carvalho Fernandes e Maria Elisabete S. Fernandes Mateus, casada com Octávio da Conceição Mateus, o prédio, sito na Rua do Marquês de Pombal e Rua de Santa Iria com os números de polícia 41, 43, 45, 47, 49, 51, 53, 53-B e 53-C da Rua Marquês de Pombal e 1, 3, e 5 da Rua de Santa Iria, freguesia de Santa Maria dos Olivais, representado na planta anexa (escala 1/1000).
+Expropriar com carácter de urgência, nos termos do disposto no artigo 42.º, n.º 1, alínea a), do [Decreto-Lei n.º 794/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/794-1976-409292), de 5 de Novembro, e por força do [Decreto n.º 38/99](https://diariodarepublica.pt/dr/detalhe/decreto/38-1999-671973), de 7 de Outubro, aos proprietários [nome], casado com [nome], casada com [nome], o prédio, sito na Rua do Marquês de Pombal e Rua de Santa Iria com os números de polícia 41, 43, 45, 47, 49, 51, 53, 53-B e 53-C da Rua Marquês de Pombal e 1, 3, e 5 da Rua de Santa Iria, freguesia de Santa Maria dos Olivais, representado na planta anexa (escala 1/1000).
 
-A Câmara tomando conhecimento, homologando a proposta, deliberou expropriar com carácter de urgência, nos termos do disposto no artigo 42.º, n.º 1, alínea a), do [Decreto-Lei n.º 794/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/794-1976-409292), de 5 de Novembro, e por força do [Decreto n.º 38/99](https://diariodarepublica.pt/dr/detalhe/decreto/38-1999-671973), de 7 de Outubro, aos proprietários Augusto da Silva Fernandes, casado com Lígia Maria Correia Cartier de Carvalho Fernandes e Maria Elisabete S. Fernandes Mateus, casada com Octávio da Conceição Mateus, o prédio, sito na Rua do Marquês de Pombal e Rua de Santa Iria com os n.os de polícia 41, 43, 45, 47, 49, 51, 53, 53-B e 53-C da Rua do Marquês de Pombal e 1, 3, e 5 da Rua de Santa Iria, freguesia de Santa Maria dos Olivais, representado na planta anexa (escala 1/1000)
+A Câmara tomando conhecimento, homologando a proposta, deliberou expropriar com carácter de urgência, nos termos do disposto no artigo 42.º, n.º 1, alínea a), do [Decreto-Lei n.º 794/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/794-1976-409292), de 5 de Novembro, e por força do [Decreto n.º 38/99](https://diariodarepublica.pt/dr/detalhe/decreto/38-1999-671973), de 7 de Outubro, aos proprietários [nome], casado com [nome], casada com [nome], o prédio, sito na Rua do Marquês de Pombal e Rua de Santa Iria com os n.os de polícia 41, 43, 45, 47, 49, 51, 53, 53-B e 53-C da Rua do Marquês de Pombal e 1, 3, e 5 da Rua de Santa Iria, freguesia de Santa Maria dos Olivais, representado na planta anexa (escala 1/1000)
 
 Esta deliberação foi aprovada por unanimidade e tomada em minuta.
 

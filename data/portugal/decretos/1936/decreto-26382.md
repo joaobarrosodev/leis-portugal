@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26382-1936-686671
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26382-1936-686671
+  content_url: https://files.diariodarepublica.pt/1s/1936/02/04900/02650265.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:29:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70e3efcbe149a307995b35ad600978893de37790aad1e8bfe87104c9900cf4f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:29:46Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26382
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/02/04900/02650265.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/02/04900/02650265.pdf)
+
+Sendo necessário tomar algumas providências complementares do decreto n.º 26:148, de 14 de Dezembro de 1935, que não podem enquadrar-se no regulamento previsto no artigo 112.º do mesmo decreto;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º O Ministro da Marinha pode delegar no superintendento dos serviços da armada e no director : geral da marinha a competência para resolver, em seu nome, os assuntos respeitantes às respectivas direcções e que sejam especificados na portaria em que se fizer a delegação.
+
+Art. 2.º Para efeito do disposto no artigo 2.º do decreto n.º 19:164, de 24 de Dezembro de 1930, as entidades comandante geral da armada e inspector da marinha consideram-se substituídas pelo superintendente dos serviços da armada.
+
+Publique-se e eumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Fevereiro de 1936. — António Oscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Manuel. Ortins de Bettencourt.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Assunto da ordem do dia objecto de deliberação
 
 Ponto n.º 4 da ordem do dia - alteração ao Plano Director Municipal em regime simplificado - Bairro dos Avieiros de Vila Franca de Xira.
 
-Aberto o período de discussão, intervieram - Sr. Presidente da Câmara; Aurélio Marques.
+Aberto o período de discussão, intervieram - Sr. Presidente da Câmara; [nome].
 
 Após a discussão deste ponto, o Sr. Presidente da Assembleia Municipal colocou o assunto em apreço à votação, tendo-se registado o seguinte resultado:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:666077:por
 title: Decreto do Presidente da República n.º 137-C/2010
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Ivan Gheorge Calcai
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Ivan Gheorge Calcai, de 57 anos de idade, no processo n.º 716/99.2GEOER, do 1.º Juízo Criminal do Tribunal Judicial de Oeiras, é revogada, por indulto, por razões de ressocialização.
+A pena acessória de expulsão do País aplicada a [nome], de 57 anos de idade, no processo n.º [número], do 1.º Juízo Criminal do Tribunal Judicial de Oeiras, é revogada, por indulto, por razões de ressocialização.
 
 Assinado em 22 de Dezembro de 2010.
 

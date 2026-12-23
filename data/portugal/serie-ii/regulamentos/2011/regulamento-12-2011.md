@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -404,7 +406,7 @@ b) O alinhamento do conjunto de edificações.
 
 2 - Nos termos do disposto na alínea i) do n.º 1 e n.º 3 do artigo 6.º-A do Regime Jurídico da Urbanização e da Edificação, consideram-se obras de escassa relevância urbanística as seguintes:
 
-a) As obras situadas fora do perímetro urbano da área de intervenção do P. U. de Baião e demais zonas abrangidas por planos de urbanização, de pormenor e ou loteamentos que consistam em construções ligeiras de um só piso, respeitantes a explorações agrícolas ou pecuárias, entendendo-se por construções ligeiras as edificações sumárias e autónomas, tais como barracões (casas de arrumos), telheiros, alpendres, arrecadações, capoeiras, abrigos para animais domésticos, de estimação, de caça ou de guarda, com área igual ou inferior a 30 metros, com pé direito de 2,5 metros e altura máxima de 3 metros;
+a) As obras situadas fora do perímetro urbano da área de intervenção do [nome] e demais zonas abrangidas por planos de urbanização, de pormenor e ou loteamentos que consistam em construções ligeiras de um só piso, respeitantes a explorações agrícolas ou pecuárias, entendendo-se por construções ligeiras as edificações sumárias e autónomas, tais como barracões (casas de arrumos), telheiros, alpendres, arrecadações, capoeiras, abrigos para animais domésticos, de estimação, de caça ou de guarda, com área igual ou inferior a 30 metros, com pé direito de 2,5 metros e altura máxima de 3 metros;
 
 b) As churrasqueiras com uma área coberta até 15 m2, na condição de cumprimento do disposto no artigo 113.º do RGEU;
 

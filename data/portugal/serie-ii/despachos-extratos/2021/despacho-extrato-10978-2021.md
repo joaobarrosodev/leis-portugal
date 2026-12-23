@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -100,4 +102,4 @@ Nos termos do disposto no n.º 2 do artigo 61.º da Lei n.º 5/2011, de 2 de mar
 
 Grande-Oficial da Ordem do Mérito da República da Lituânia
 
-Embaixador Nuno Filipe Alves Salvador e Brito.
+[nome].

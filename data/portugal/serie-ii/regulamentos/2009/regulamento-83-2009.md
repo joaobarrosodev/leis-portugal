@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1395828:por
 title: Regulamento n.º 83/2009
 short_title: null
-summary: Alteração ao Projecto de Regulamento de Realojamento da Azenha do Mar
+summary: Alteração ao Projecto de Regulamento de Realojamento da [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ validation:
 
 # Regulamento n.º 83/2009
 
-No uso das competências que se encontram previstas na alínea a) do n.º 6 do artigo 64.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18.09, com a redacção introduzida pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504) de 11.01, torna-se público, que em reunião ordinária de 06 de Novembro de 2008, foi aprovada uma Alteração, ao Projecto de Regulamento de Realojamento da Azenha do Mar, o qual nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo foi publicado no Diário da República, 2.ª Série, n.º 42 datado de 28.02.07.
+No uso das competências que se encontram previstas na alínea a) do n.º 6 do artigo 64.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18.09, com a redacção introduzida pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504) de 11.01, torna-se público, que em reunião ordinária de 06 de Novembro de 2008, foi aprovada uma Alteração, ao Projecto de Regulamento de Realojamento da [nome], o qual nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo foi publicado no Diário da República, 2.ª Série, n.º 42 datado de 28.02.07.
 
 5 de Janeiro de 2009. - O Presidente da Câmara, António Manuel Camilo Coelho.
 
-Alteração ao Projecto de Regulamento de Realojamento da Azenha do Mar
+Alteração ao Projecto de Regulamento de Realojamento da [nome]
 
 ###### Artigo 5.º — Rendas
 

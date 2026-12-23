@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:913465316:por
 title: Regulamento n.º 442/2025
 short_title: null
-summary: Aprova o Regulamento para Atribuição de Bolsas a Estudantes no Âmbito do Projeto EFEU ― Emission Free European Universities.
+summary: Aprova o Regulamento para Atribuição de Bolsas a Estudantes no Âmbito do Projeto EFEU ― [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Regulamento n.º 442/2025
 
-Regulamento para atribuição de bolsas a estudantes no âmbito do projeto EFEU - Emission Free European Universities
+Regulamento para atribuição de bolsas a estudantes no âmbito do projeto EFEU - [nome]
 
 Preâmbulo
 
@@ -120,7 +122,7 @@ Procedeu-se à dispensa da divulgação e discussão do presente Regulamento, no
 
 O regulamento foi apreciado pelo Conselho de Gestão.
 
-Considerando o enquadramento supra exposto, tendo ainda em conta as alíneas a), b), c), e), f) e i) do n.º 1 do artigo 8.º do RJIES com correspondência nas alíneas a), b), c), e), f) e i) do n.º 1 do artigo 2.º dos Estatutos do Instituto Politécnico de Leiria, ao abrigo da alínea a) do n.º 2 do artigo 110.º e da alínea o) do n.º 1 do artigo 92.º, ambas do RJIES, em conjugação com a previsão da alínea n) do n.º 1 do artigo 32.º dos Estatutos do Instituto Politécnico de Leiria, aprovo o Regulamento para atribuição de bolsas a estudantes no âmbito do projeto EFEU - Emission Free European Universities, o qual se publica em anexo.
+Considerando o enquadramento supra exposto, tendo ainda em conta as alíneas a), b), c), e), f) e i) do n.º 1 do artigo 8.º do RJIES com correspondência nas alíneas a), b), c), e), f) e i) do n.º 1 do artigo 2.º dos Estatutos do Instituto Politécnico de Leiria, ao abrigo da alínea a) do n.º 2 do artigo 110.º e da alínea o) do n.º 1 do artigo 92.º, ambas do RJIES, em conjugação com a previsão da alínea n) do n.º 1 do artigo 32.º dos Estatutos do Instituto Politécnico de Leiria, aprovo o Regulamento para atribuição de bolsas a estudantes no âmbito do projeto EFEU - [nome], o qual se publica em anexo.
 
 Em regime de suplência do Presidente do Instituto Politécnico de Leiria e ao abrigo do Despacho n.º 11819/2022, publicado no Diário da República, 2.ª série, n.º 194 de 07.10.2022.
 
@@ -134,7 +136,7 @@ DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente regulamento estabelece as normas para atribuição pelo Instituto Politécnico de Leiria (IPLeiria) de bolsas destinadas a apoiar a participação de estudantes matriculados e inscritos em ciclos de estudos de licenciatura em engenharia e afins da Escola Superior de Tecnologia e Gestão, do IPLeiria, na Summer School 2025 a decorrer em Estugarda na Alemanha, no âmbito do projeto Emission Free European Universities (EFEU).
+1 - O presente regulamento estabelece as normas para atribuição pelo Instituto Politécnico de Leiria (IPLeiria) de bolsas destinadas a apoiar a participação de estudantes matriculados e inscritos em ciclos de estudos de licenciatura em engenharia e afins da Escola Superior de Tecnologia e Gestão, do IPLeiria, na Summer School 2025 a decorrer em Estugarda na Alemanha, no âmbito do projeto [nome] (EFEU).
 
 2 - As bolsas são financiadas através do programa Erasmus+, sendo atribuídas de acordo com os termos definidos pelo organismo financiador e as regras previstas no presente regulamento.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -242,6 +244,6 @@ b) Caso, por qualquer motivo, a assembleia geral referida na alínea anterior n�
 
 É revogada a norma n.º 17/98-R, de 11 de Dezembro.
 
-16 de Dezembro de 1999. - Pelo Conselho Directivo: Rui Leão Martinho - J. Santos Batista.
+16 de Dezembro de 1999. - Pelo Conselho Directivo: [nome] - [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2000/01/023000001/0000200058.pdf)

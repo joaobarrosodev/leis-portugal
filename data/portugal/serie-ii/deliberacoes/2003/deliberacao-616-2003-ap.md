@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Deliberação n.º 616/2003 - AP. - Por deliberação de 10 de Março de 2003 do
 
 Serviços de âmbito sub-regional:
 
-Hugo Manuel Serra Cravo - autorizada a celebração e ratificação de contrato de trabalho a termo certo, na categoria de motorista de ligeiros, pelo período de três meses, nos termos do n.º 3 do artigo 18.º-A, do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com início em 7 de Abril de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a celebração e ratificação de contrato de trabalho a termo certo, na categoria de motorista de ligeiros, pelo período de três meses, nos termos do n.º 3 do artigo 18.º-A, do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com início em 7 de Abril de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 10 de Abril de 2003. - O Coordenador, Fernando Lopes de Almeida.

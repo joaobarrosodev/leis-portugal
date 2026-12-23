@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:30980893:por
 title: Despacho Normativo n.º 103/83
 short_title: null
-summary: "Atribui aos Drs. Jacinto Gomes de Oliveira e Augusto Rua Elavai, em regime de coabitação, uma habitação T3, sita\
-  \ na Rua Padre Rocha Ferreira nº2 em Angra do Heroismo.\0"
+summary: Atribui aos Drs. [nome], em regime de coabitação, uma habitação T3, [morada].
 jurisdiction: regional
 territory: acores
 document_type: despacho-normativo
@@ -30,6 +29,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

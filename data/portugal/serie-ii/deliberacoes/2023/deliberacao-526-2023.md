@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,53 +101,11 @@ O modelo organizativo adotado para as Administrações Regionais de Saúde, apro
 
 Tendo-se verificado a vacatura do cargo de direção intermédia de 1.º grau do Departamento de Gestão e Administração Geral, e a fim de garantir o respetivo normal funcionamento, torna-se necessário proceder à nomeação em comissão de serviço em regime de substituição, prevista no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, de titular de cargo de direção intermédia de 1.º grau do Departamento de Gestão e Administração Geral, sem prejuízo da abertura de procedimento concursal com vista ao provimento daquele cargo, para, à luz do princípio da continuidade do serviço público, assegurar a prossecução das atribuições desta Instituição.
 
-Assim, o Conselho Diretivo nomeia, em regime de substituição, a Senhora Dra. Paula Cristina Marques da Silva, no cargo de Diretora do Departamento de Gestão e Administração Geral, com efeitos a 1 de março de 2023. A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da Nota Curricular publicada em anexo.
+Assim, o Conselho Diretivo nomeia, em regime de substituição, a Senhora Dra. [nome], no cargo de Diretora do Departamento de Gestão e Administração Geral, com efeitos a 1 de março de 2023. A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da Nota Curricular publicada em anexo.
 
 Nota curricular
 
-Nome: Paula Cristina Marques da Silva
-
-Habilitações académicas e Formação Complementar mais relevante:
-
-1999 - Licenciatura em Administração Regional e Autárquica, com 15 valores.
-
-Experiência profissional mais relevante:
-
-2001/2005 - Técnica superior de 2.ª classe de gestão financeira e patrimonial no Instituto de Reinserção Social;
-
-2005/2009 - Técnica superior de 1.ª classe na Administração Regional de Saúde do Norte, I. P.;
-
-2009/2010 - Exerceu funções de Coordenação da equipe de projeto aprovisionamento e gestão do património - EPAP na Administração Regional de Saúde do Norte, I. P.;
-
-2011/2013 - Designada responsável equipa contratação pública da equipe de projeto aprovisionamento e gestão do património - EPCP na Administração Regional de Saúde do Norte, I. P.;
-
-2013/2015 - Designada responsável pelas Compras da Unidade de Aprovisionamento do Departamento de Gestão e Administração Geral na Administração Regional de Saúde do Norte, I. P.;
-
-2015/2016 - Designada Coordenadora da Unidade de Aprovisionamento do Departamento de Gestão e Administração Geral na Administração Regional de Saúde do Norte, I. P.;
-
-2016/2019 - Designada Chefe de Divisão da Contratação Pública e Aprovisionamento da Câmara Municipal de Gaia;
-
-Fev.2020/Fev.2023 - Coordenadora da Unidade de Aprovisionamento - compras e logística.
-
-Atividades relevantes:
-
-Integra a Equipa Implementação do projeto Lean - Reorganização da logística e compras;
-
-Implementação da norma qualidade ISO 9001-2015 na Divisão Compras Públicas e Aprovisionamento da Câmara Municipal de Gaia;
-
-Auditora interna na Câmara Municipal de Gaia;
-
-Implementação do Projeto de Reorganização da Divisão de Contratação Pública e Aprovisionamento do Município de Gaia;
-
-Implementação do Projeto Kaizen no Património na ARS Norte;
-
-Implementação e acompanhamento do projeto de definição da estratégia para a área das Compras/Strategic Sourcing da ARS Norte;
-
-Implementação e acompanhamento do projeto de reorganização da cadeia logística de suporte aos cuidados de saúde primários na região norte, ARS Norte.
-
-Participou como membro da Comissão de Acompanhamento das Compras na Saúde (CACS), representando a ARSN, de acordo com o [Despacho n.º 2839/2015](https://diariodarepublica.pt/dr/detalhe/despacho/2839-2015-66797009) do Secretário de Estado da Saúde.
-
-Powered by
+[…]
 
 2023-05-03. - A Vice-Presidente do Conselho Diretivo, Maria Clara Vieira de Castro Cabanas.
 

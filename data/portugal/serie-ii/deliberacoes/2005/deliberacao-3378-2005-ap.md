@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3378/2005 - AP. - Por deliberação do conselho de administração de 14 de Setembro de 2005:
 
-Maria Alexandra Correia Ribeiro - nomeada precedendo concurso interno de acesso limitado fisioterapeuta principal da carreira de pessoal técnico de diagnóstico e terapêutica, do quadro de pessoal deste Hospital, escalão 2, índice 165, com efeitos à data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada precedendo concurso interno de acesso limitado fisioterapeuta principal da carreira de pessoal técnico de diagnóstico e terapêutica, do quadro de pessoal deste Hospital, escalão 2, índice 165, com efeitos à data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Setembro de 2005. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Nos termos do disposto no n.º 2 do artigo 33.º da Lei Geral de Trabalho em fun
 
 2 - Descrição sumária das funções: O posto de trabalho a ocupar caracteriza-se pelo exercício de funções na carreira e na categoria de assistente técnico, tal como descrito no anexo referido no n.º 2 do artigo 88.º da LTFP, na sede da Junta de Freguesia, com as seguintes especificidades: atendimento ao público em todas as áreas inerentes ao desenvolvimento das competências da Junta de Freguesia, designadamente, taxas, licenças, recursos humanos, apoio ação social e escolar; prestar todas as informações aos munícipes; efetuar a receção das reclamações; encaminhar todos os requerimentos aos serviços respetivos; efetuar todo o tratamento administrativo dos procedimentos; exercer as demais funções que se enquadrem no seu âmbito ou lhe sejam superiormente determinadas. Exercício de tarefas no âmbito do protocolo "Espaço Cidadão".
 
-3 - Entidade que realiza o procedimento: Junta de Freguesia da União das Freguesias de Valbom (São Pedro), Passô e Valbom (São Martinho); morada: Rua de São Bento, Valbom (São Pedro), 4730 - 560 Vila Verde; contacto:966008878.
+3 - Entidade que realiza o procedimento: Junta de Freguesia da União das Freguesias de Valbom (São Pedro), Passô e Valbom (São Martinho); morada: Rua de São Bento, Valbom (São Pedro), 4730 - 560 Vila Verde; contacto:[número].
 
 4 - Posicionamento remuneratório - 1.ª posição remuneratória da categoria de assistente técnico do nível 7 da tabela remuneratória única.
 
@@ -132,6 +134,6 @@ Não podem ser admitidos candidatos cumulativamente integrados na carreira, titu
 
 7 - A publicação integral do presente procedimento concursal será efetuado na Bolsa de Emprego Público acessível em https://www.bep.gov.pt e afixado nos serviços da Junta de Freguesia da União das Freguesias de Valbom (São Pedro), Passô e Valbom (São Martinho).
 
-8 de junho de 2022. - O Presidente da Junta de Freguesia da União das Freguesias de Valbom (São Pedro), Passô e Valbom (São Martinho), António de Freitas Fonseca.
+8 de junho de 2022. - O Presidente da Junta de Freguesia da União das Freguesias de Valbom (São Pedro), Passô e Valbom (São Martinho), [nome].
 
 315417698

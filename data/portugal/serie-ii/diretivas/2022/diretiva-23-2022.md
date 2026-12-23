@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -307,9 +309,9 @@ i) ENTSO-E - «European Network of Transmission System Operators for Electricity
 
 j) ERSE - Entidade Reguladora dos Serviços Energéticos;
 
-k) FCR (ou RCF) - «Frequency Containment Reserves» ou «Reservas de Contenção da Frequência» as reservas de potência ativa disponíveis para conter a frequência da rede após a ocorrência de um desvio;
+k) FCR (ou RCF) - «[nome]» ou «Reservas de Contenção da Frequência» as reservas de potência ativa disponíveis para conter a frequência da rede após a ocorrência de um desvio;
 
-l) FRR (ou RRF) - «Frequency Restoration Reserves» ou «Reservas de Restabelecimento de Frequência», as reservas de potência ativa disponíveis para restabelecer a frequência nominal na rede e para repor no valor programado o equilíbrio elétrico de uma zona síncrona constituída por mais do que uma zona de controlo potência-frequência;
+l) FRR (ou RRF) - «[nome]» ou «Reservas de Restabelecimento de Frequência», as reservas de potência ativa disponíveis para restabelecer a frequência nominal na rede e para repor no valor programado o equilíbrio elétrico de uma zona síncrona constituída por mais do que uma zona de controlo potência-frequência;
 
 m) FSKAR - Financial Settlement of K(Delta)f, ACE and Ramping period;
 
@@ -1111,7 +1113,7 @@ No prazo de 15 (quinze) dias úteis após a realização do pedido de inscriçã
 
 2.1 - Áreas de rede:
 
-Consideram-se Áreas de Rede, as zonas de rede abrangidas pelas seguintes instalações MAT da RNT:
+Consideram-se Áreas de Rede, as zonas de rede abrangidas pelas seguintes instalações [nome]:
 
 TABELA 2.1
 
@@ -3153,7 +3155,7 @@ Este Procedimento estabelece as regras relativas ao funcionamento da Banda de Re
 
 A correta exploração do SEN, tanto do ponto de vista económico, como de garantia do abastecimento e segurança da operação no curto e médio prazo, exige que exista uma quantidade mínima de reserva terciária por forma a fazer face a incertezas associadas à geração e ao consumo, com o objetivo de manter dentro dos limites do razoável, o desvio da interligação com Espanha em relação ao programado.
 
-Caso nos estudos de cobertura, realizados de acordo com os pressupostos do RMSA, evidenciarem a existência no sistema elétrico nacional de índices de cobertura (ICP) inferiores à unidade e as análises de reserva operacional revelarem um LOLE (Loss of Load Expectation) maior do que 5, há a necessidade de complementar a reserva operacional do sistema elétrico nacional com banda de reserva de regulação, provida ao sistema por consumidores habilitados para esse efeito, por forma a salvaguardar a segurança de abastecimento do SEN.
+Caso nos estudos de cobertura, realizados de acordo com os pressupostos do RMSA, evidenciarem a existência no sistema elétrico nacional de índices de cobertura (ICP) inferiores à unidade e as análises de reserva operacional revelarem um LOLE (Loss of [nome]) maior do que 5, há a necessidade de complementar a reserva operacional do sistema elétrico nacional com banda de reserva de regulação, provida ao sistema por consumidores habilitados para esse efeito, por forma a salvaguardar a segurança de abastecimento do SEN.
 
 Estabelece-se, como princípio, que o serviço adjudicado aos consumidores para a prestação deste serviço, seja submetido (de acordo pelas regras indicadas posteriormente neste capítulo) pelos mesmos sob a forma de ofertas de reserva de regulação, de forma a que as mesmas sejam colocadas na curva de reserva de regulação, passando desta forma a ter um tratamento análogo aos outros prestadores do serviço de Reserva de Regulação no que diz respeito à mobilização da reserva de regulação para equilíbrio do SEN, obrigações e penalizações.
 
@@ -4551,7 +4553,7 @@ A programação de geração adicional, em função do momento, detém as seguin
 
 Parcela EPGAP[DVPDBF], resultante da soma algébrica das valorizações afetas às alterações à programação verificadas no PDBF, para estabelecer a geração térmica adicional no sistema português para resolução de restrições técnicas externas, a imputar ao sistema elétrico espanhol;
 
-Parcela EPGAP[AVPDVD], encargo devido à Programação de Geração térmica adicional em Portugal, após a publicação do PDVD, a assumir pelo sistema espanhol, resultante da soma algébrica entre valorizações devidas à mobilização de reserva de potência ativa para o estabelecimento de geração térmica adicional e à respetiva compensação, até ao momento de prestação do intercâmbio de apoio.
+Parcela [nome]], encargo devido à Programação de Geração térmica adicional em Portugal, após a publicação do PDVD, a assumir pelo sistema espanhol, resultante da soma algébrica entre valorizações devidas à mobilização de reserva de potência ativa para o estabelecimento de geração térmica adicional e à respetiva compensação, até ao momento de prestação do intercâmbio de apoio.
 
 As energias afetas à valorização do intercâmbio de apoio que não contribuam para a regulação da área de controlo portuguesa não entram na determinação do preço do desvio conforme o definido no ponto 6.2 do presente Procedimento.
 
@@ -4565,7 +4567,7 @@ A programação de geração adicional, em função do momento, detém as seguin
 
 Parcela EPGAE[DVPDBF], resultante da soma algébrica das valorizações afetas às alterações à programação verificadas no PDBF no sistema espanhol, para estabelecer a geração térmica adicional, a imputar ao sistema elétrico português, ficando refletida no encargo de regulação para o sistema a imputar ao consumo (ERC), definido no ponto 9 do presente Procedimento;
 
-Parcela EPGAE[AVPDBF], resultante do estabelecimento de Programação de Geração Adicional no sistema espanhol, valorizado de acordo com o estabelecido em acordo internacional, a imputar ao sistema português, ficando refletida no encargo de regulação para o sistema a imputar ao consumo (ERC), definido no ponto 9 do presente Procedimento.
+Parcela [nome]], resultante do estabelecimento de Programação de Geração Adicional no sistema espanhol, valorizado de acordo com o estabelecido em acordo internacional, a imputar ao sistema português, ficando refletida no encargo de regulação para o sistema a imputar ao consumo (ERC), definido no ponto 9 do presente Procedimento.
 
 2.2.5 - Demonstração da neutralidade financeira:
 
@@ -4577,7 +4579,7 @@ Deste modo, a equação de neutralidade financeira assume a seguinte composiçã
 
 Os acertos de valores liquidados relativos aos desfasamentos temporais entre pagamentos e recebimentos no âmbito de acordos nacionais e internacionais, são imputados às rendas de congestionamento do sistema elétrico português. Caso o valor do saldo disponível das rendas de congestionamento não permita acomodar o acerto necessário, o mesmo pode ser repercutido nos encargos de neutralidade no momento de liquidação seguinte.
 
-Os acertos podem resultar do desfasamento temporal entre a liquidação nacional e a liquidação internacional dos projetos FSKAR, TERRE, IGCC, SAP, MARI e PICASSO.
+Os acertos podem resultar do desfasamento temporal entre a liquidação nacional e a liquidação internacional dos projetos FSKAR, TERRE, IGCC, SAP, [nome].
 
 2.3 - Rubricas da liquidação:
 
@@ -5413,11 +5415,11 @@ j) Total a pagar ou receber.
 
 3 - Obrigações dos agentes de mercado devedores:
 
-O agente de mercado devedor obriga-se ao pagamento dos montantes devidos pelas transações realizadas, constantes das notas de liquidação, incluindo o IVA, quando aplicável, até à data de pagamento definida pela GGS e constante dos documentos de faturação, o mais tardar 7 (sete) dias ocorridos após a emissão dos documentos de faturação, independentemente da data de receção. A data de pagamento avança para o dia útil seguinte, sempre que coincidir com um feriado TARGET2 (Trans-European Automated Real-time Gross Settlement Express Transfer System). O não pagamento na data definida pela GGS e constante dos documentos de faturação, implica que o GIG atue de acordo com o estabelecido no regime de gestão de riscos e garantias aprovado pela ERSE.
+O agente de mercado devedor obriga-se ao pagamento dos montantes devidos pelas transações realizadas, constantes das notas de liquidação, incluindo o IVA, quando aplicável, até à data de pagamento definida pela GGS e constante dos documentos de faturação, o mais tardar 7 (sete) dias ocorridos após a emissão dos documentos de faturação, independentemente da data de receção. A data de pagamento avança para o dia útil seguinte, sempre que coincidir com um feriado TARGET2 ([nome] System). O não pagamento na data definida pela GGS e constante dos documentos de faturação, implica que o GIG atue de acordo com o estabelecido no regime de gestão de riscos e garantias aprovado pela ERSE.
 
 4 - Direitos dos agentes de mercado credores:
 
-O agente de mercado credor tem direito ao recebimento dos montantes devidos pelas transações realizadas, constantes das notas de liquidação semanal, incluindo o IVA, quando aplicável, na data de recebimento definida pela GGS, que deve garantir um intervalo mínimo de 4 (quatro) dias úteis em relação à data de pagamento indicada no ponto anterior, sempre que nessa data a GGS tenha recebido todos os pagamentos dos Agentes de Mercado devedores. Caso contrário e enquanto a garantia prestada pelo Agente de Mercado e a garantia solidária não tiver sido transferida para a GGS, os montantes totais a receber são reajustados de acordo com o estabelecido no ponto 6.1 do presente Procedimento. A data de recebimento avança para o dia útil seguinte sempre que coincidir com um feriado TARGET2 (Trans-European Automated Real-time Gross Settlement Express Transfer System).
+O agente de mercado credor tem direito ao recebimento dos montantes devidos pelas transações realizadas, constantes das notas de liquidação semanal, incluindo o IVA, quando aplicável, na data de recebimento definida pela GGS, que deve garantir um intervalo mínimo de 4 (quatro) dias úteis em relação à data de pagamento indicada no ponto anterior, sempre que nessa data a GGS tenha recebido todos os pagamentos dos Agentes de Mercado devedores. Caso contrário e enquanto a garantia prestada pelo Agente de Mercado e a garantia solidária não tiver sido transferida para a GGS, os montantes totais a receber são reajustados de acordo com o estabelecido no ponto 6.1 do presente Procedimento. A data de recebimento avança para o dia útil seguinte sempre que coincidir com um feriado TARGET2 ([nome] System).
 
 Encontro de Contas para recebimentos e pagamentos
 

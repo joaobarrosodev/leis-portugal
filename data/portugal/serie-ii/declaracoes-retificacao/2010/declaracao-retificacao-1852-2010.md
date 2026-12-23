@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,13 @@ validation:
 
 Declaração de rectificação n.º 1852/2010
 
-Considerando a vacatura do lugar de chefe de divisão de Serviços de Planeamento e Apoio do Gabinete de Estratégia e Estudos, criada pelo despacho n.º 19 511/2007, de 25 de Junho, publicado no Diário da República, 2.ª série, n.º 166, de 29 de Agosto de 2007, através do despacho n.º 13 685/2010, publicado no Diário da República, 2.ª série, de 26 de Agosto, foi nomeada, em regime de substituição, a licenciada Ana Maria Carvalho Simões Soares da Costa;
+Considerando a vacatura do lugar de chefe de divisão de Serviços de Planeamento e Apoio do Gabinete de Estratégia e Estudos, criada pelo despacho n.º 19 511/2007, de 25 de Junho, publicado no Diário da República, 2.ª série, n.º 166, de 29 de Agosto de 2007, através do despacho n.º 13 685/2010, publicado no Diário da República, 2.ª série, de 26 de Agosto, foi nomeada, em regime de substituição, a licenciada [nome];
 
 Tendo-se verificado que na nota curricular publicada em anexo ao despacho acima referido se encontram algumas incorrecções, procedo à rectificação do mesmo, substituindo a nota curricular pela seguinte:
 
 «Nota curricular
 
-Ana Maria Carvalho Simões Soares da Costa, natural de São Sebastião da Pedreira, em Lisboa, nascida a 22 de Janeiro de 1975, é licenciada em Direito pela Universidade Católica Portuguesa (1998), e pós-graduada em Ciências Jurídicas pela Universidade Católica Portuguesa (2001), em Estudos Avançados em Gestão Pública pelo Instituto Nacional de Administração (2005) e mestre em Administração Pública pelo Instituto Superior de Ciências do Trabalho e da Empresa (2010).
-
-Ingressou na Administração Pública em 2001 na Direcção-Geral da Administração Extrajudicial do Ministério da Justiça, tendo transitado em 2005 para o Instituto Geográfico Português do Ministério do Ambiente e do Ordenamento do Território.
-
-Ao longo da sua carreira profissional, desenvolveu funções de apoio jurídico, designadamente elaboração de pareceres jurídicos sobre as matérias atinentes aos organismos onde exerceu funções, incluindo procedimentos de recrutamento, selecção e promoção de pessoal, contratação pública, tendo também prestado colaboração jurídica na elaboração de projectos de actos legislativos.
-
-Desenvolveu ainda actividades de planeamento e de gestão da documentação e informação, tendo colaborado na elaboração de planos e relatórios de actividade e quadros de responsabilização.
-
-Destaca-se da sua formação o Curso de Alta Direcção na Administração Pública (CADAP).»
+[…]
 
 31 de Agosto de 2010. - O Director, João Reis Leão.
 

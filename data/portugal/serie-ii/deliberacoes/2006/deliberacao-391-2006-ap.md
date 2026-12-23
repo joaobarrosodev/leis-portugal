@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 391/2006 - AP. - Por deliberação do conselho de administra�
 
 Área de fisioterapia:
 
-Arlete Carla Mendonça F. Oliveira, Critina Rute Silva Maçanita Frois, Francisca Brígida Silva Nascimento, Joana Viriato Rosa Roberto, Maria Fátima Gaudêncio Tavares, Maria Isabel Gouveia Coelho, Maria Leonor Ferreira Manuel Adrião, Maria Manuela Terras Marques, Maria Teresa Guerra Henriques, Maria Teresa Vieira Simões Silva, Paula Margarida Pacheco Duarte, Pedro Fernando Figueiredo Nobre e Sónia Cristina Bernardino Paulo;
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome];
 
 Área de análises clínicas e saúde pública:
 
-Antero Rogério C. Martins, João Carlos Morgado Ferreira, Maria Irene Afonsa Rosa, Maria Isabel Fino Ramalho e Sandra Cristina Mendes Santos;
+[nome], [nome], [nome], [nome];
 
 Área de terapia da fala:
 
-Cristina Clara Soares Luz Gomes;
+[nome];
 
 17 de Março de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 357/2001 (2.ª série)
 
-Declaração n.º 357/2001 (2.ª série). - Declara-se que, em eleição realizada no dia 21 de Novembro de 2001 para membros, efectivo e suplente, do Conselho Superior dos Tribunais Administrativos e Fiscais, a que se refere o n.º 1, alínea c), e o n.º 3 do artigo 99.º do ETAF, foram eleitos como efetivo o juiz conselheiro Dr. Lúcio Alberto de Assunção Barbosa e, como suplente, o juiz conselheiro Dr. António José Pimpão.
+Declaração n.º 357/2001 (2.ª série). - Declara-se que, em eleição realizada no dia 21 de Novembro de 2001 para membros, efectivo e suplente, do Conselho Superior dos Tribunais Administrativos e Fiscais, a que se refere o n.º 1, alínea c), e o n.º 3 do artigo 99.º do ETAF, foram eleitos como efetivo o juiz conselheiro Dr. [nome] e, como suplente, o juiz conselheiro Dr. [nome].
 
 21 de Novembro de 2001. - O Presidente, Manuel Fernando dos Santos Serra.

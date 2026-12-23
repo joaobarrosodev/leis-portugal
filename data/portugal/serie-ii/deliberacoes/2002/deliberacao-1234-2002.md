@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1234/2002. - Por deliberação de 10 de Julho de 2002 do conselho directivo:
 
-Anabela Graça Rodrigues Brandão e Hugo Miguel Botelho Jorge Encarnação, assistente administrativa principal e assistente administrativo, respectivamente, do quadro de pessoal deste Centro - autorizada a reclassificação na categoria de técnico superior de 2.ª classe, da carreira técnica superior, do mesmo quadro de pessoal, com efeitos a partir de 30 de Abril de 2002, nos termos do disposto nos artigos 6.º e 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, conjugado com a alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa principal e assistente administrativo, respectivamente, do quadro de pessoal deste Centro - autorizada a reclassificação na categoria de técnico superior de 2.ª classe, da carreira técnica superior, do mesmo quadro de pessoal, com efeitos a partir de 30 de Abril de 2002, nos termos do disposto nos artigos 6.º e 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, conjugado com a alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 11 de Julho de 2002. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

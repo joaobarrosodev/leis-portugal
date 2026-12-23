@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ validation:
 
 Por deliberação de 11.11.2008 do conselho de administração deste Hospital:
 
-Rosa Maria da Costa Pais Monteiro Folgado - nomeada definitivamente, com efeito à data de 02 de Setembro de 2005, por aplicação do n.º 2 do artigo 29.º do [Decreto-Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2004-240387) de 15 Janeiro, em lugar de acesso na categoria de Assessora Principal, da carreira Técnica Superior do regime geral, do quadro de pessoal do Hospital de Garcia de Orta E.P.E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro."
+[nome] - nomeada definitivamente, com efeito à data de 02 de Setembro de 2005, por aplicação do n.º 2 do artigo 29.º do [Decreto-Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2004-240387) de 15 Janeiro, em lugar de acesso na categoria de Assessora Principal, da carreira Técnica Superior do regime geral, do quadro de pessoal do Hospital de Garcia de Orta E.P.E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro."
 
 19 de Novembro de 2008. - O Presidente do Conselho de Administração, Álvaro Eiras Carvalho.

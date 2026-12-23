@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolveu:
 
-1 - Nomear, sob proposta do Ministra do Planeamento, a licenciada Maria Francisca Cabral Cordovil coordenadora do Fundo de Coesão, com o estatuto de encarregada de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com a remuneração correspondente à de subdirector-geral, incluindo despesas de representação, a ser suportada pelo orçamento da Direcção-Geral do Desenvolvimento Regional.
+1 - Nomear, sob proposta do Ministra do Planeamento, a licenciada [nome] coordenadora do Fundo de Coesão, com o estatuto de encarregada de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com a remuneração correspondente à de subdirector-geral, incluindo despesas de representação, a ser suportada pelo orçamento da Direcção-Geral do Desenvolvimento Regional.
 
 2 - Criar a estrutura de apoio técnico à gestão do Fundo de Coesão na Direcção-Geral do Desenvolvimento Regional, cuja natureza é a de estrutura de projecto, nos termos do artigo 10.º do [Decreto-Lei n.º 41/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1984-367855), de 3 de Fevereiro.
 
@@ -151,7 +153,7 @@ Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho d
 
 5 - Os membros da estrutura de apoio técnico que sejam contratados a termo, nos termos da lei geral do trabalho, vencem uma remuneração base mensal fixada por referência às escalas salariais das carreiras e categorias correspondentes às funções que vão desempenhar, definindo-se contratualmente os escalões e índices em que se integrarão.
 
-6 - A chefe de projecto é a licenciada Maria Olívia de Brito Andrade Mendes de Oliveira, sendo equiparada para efeitos remuneratórios, incluindo abono de despesas de representação, a director de serviços.
+6 - A chefe de projecto é a licenciada [nome], sendo equiparada para efeitos remuneratórios, incluindo abono de despesas de representação, a director de serviços.
 
 7 - Compete à estrutura de apoio técnico, nomeadamente:
 

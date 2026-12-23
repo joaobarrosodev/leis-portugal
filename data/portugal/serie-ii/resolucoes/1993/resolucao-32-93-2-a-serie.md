@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1985521:por
-  label: "Renovada a Comissão de Serviço de Francisco Maria d'Orey de Oliveira pela, RES.73/98(2ªSÉRIE).1998.05.14.PCM DR.IIS\
-    \ [124] de 29/Mai/1998\0\0"
+  label: "Renovada a Comissão de Serviço de [nome] pela, RES.73/98(2ªSÉRIE).1998.05.14.PCM DR.IIS [124] de 29/Mai/1998\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/73-1998-1985521
   date: '1998-05-14'
 article_structure:

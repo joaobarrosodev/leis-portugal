@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4827-1918-177253
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4827-1918-177253
+  content_url: https://files.diariodarepublica.pt/1s/1918/09/20800/17151715.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:24:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1abf94b0bbefa3af74f8bf6e29d719c81fcc311338699a254a46feb1a9f3bed6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:24:08Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4827
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/20800/17151715.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/20800/17151715.pdf)
+
+Tendo sido exposto pelo comando geral da guarda nacional republicana, com base nas informações dos respectivos comandantes dos batalhões, que as circunstâncias excepcionais dos mercados, no respeitante aos preços de géneros, não permitem que, por uma só vez, se possa fixar o subsídio extraordinário para o rancho das praças da mesma guarda, abonado pelas «Despesas excepcionais résultantes da guerra» ;
+
+Considerando que, para serem respeitadas as tabelas de rancho em vigor, a limitação daquele subsídio sem a faculdade de oscilação, consoante as variações dos preços dos géneros, coloca, por vezes, em sérios embaraços as diversas comissões administrativas dos ranchos das companhias da referida guarda;
+
+Considerando que é de recomendar a adopção, para a guarda nacional republicana, de um regime análogo ao que, a tal respeito, vigora para o exército, e que há toda a conveniência em reunir em um único diploma tudo quanto sôbre o assunto se acha legislado:
+
+Hei por bem, sob proposta do Secretário de Estado do Interior, decretar o seguinte:
+
+Artigo 1.º Fica o Secretário de Estado do Interior autorizado a fixar, por despacho e sob proposta do comandante geral da guarda nacional republicana, sempre que se torne necessário, e emquanto subsistirem as actuais circunstâncias anormais resultantes da guerra, o subsídio extraordinário que fôr julgado suficiente para que a alimentação das praças da referida guarda possa continuar . a ser fornecida de harmonia com as tabelas de rancho "em vigor.
+
+§ único. Este subsídio deixará de ser abonado às praças sómente quando se achem presas para conselho de guerra, cumprindo sentença, com licença registada e co baixa ao hospital.
+
+Art. 2.º O subsídio à que se refere o artigo anterior seri pago pela verba das «Despesas excepcionais resultantes da guerra», sob a rubrica «Subsídio extraordinário para alimentação das praças da guarda nacional republicana».
+
+Art. 3.º Este decreto vigora desde 1 do corrente e revoga os decretos n.º 6:209-F, de 4 de Setembro de 1916, n.º 3:273, de 31 de Julho de 1917, e n.º 3:908, de 9 de Março de 1918, esclarecido pela portaria n.º 1:250, de 12 do mesmo mês e ano, artigo 3.º do decreto n.º 4:484, de 24 de Junho do corrente ano, e toda a demais legislação em contrário.
+
+O Secretário de Estado do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 20 de Setembro de 1918. —isrpóxio Pars—Jodo Ta. magnini de Sousa Barbosa.
+
+GECÇOSS * DODGE CDA

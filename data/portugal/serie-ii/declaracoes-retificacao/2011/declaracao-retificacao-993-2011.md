@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3337667:por
 title: Declaração de Rectificação n.º 993/2011
 short_title: null
-summary: Contrato de trabalho em funções públicas por tempo indeterminado do mestre António Afonso Roque
+summary: Contrato de trabalho em funções públicas por tempo indeterminado do mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 993/2011
 
-Por ter saído com inexactidão o despacho n.º 7873/2011 no Diário da República, 2.ª série, n.º 105, de 31 de Maio de 2011, a p. 23507, relativo ao contrato de trabalho em funções públicas por tempo indeterminado do mestre António Afonso Roque, rectifica-se que onde se lê «Lopes» deve ler-se «Roque».
+Por ter saído com inexactidão o despacho n.º 7873/2011 no Diário da República, 2.ª série, n.º 105, de 31 de Maio de 2011, a p. [número], relativo ao contrato de trabalho em funções públicas por tempo indeterminado do mestre [nome], rectifica-se que onde se lê «Lopes» deve ler-se «[nome]».
 
 6 de Junho de 2011. - O Presidente, José Carlos Lourenço Quadrado.
 

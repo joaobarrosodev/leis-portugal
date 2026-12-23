@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -306,7 +308,7 @@ No ato de entrada para o alojamento, cada residente entregará um «Termo de Res
 
 ###### Artigo 11.º — Espaços Afetos à Residência
 
-1 - A residência é constituída por um edifício com 3 pisos, de tipologia T6, sito na Rua Conselheiro de Albuquerque, n.º 24, com o Código Postal 6000-161, na cidade de Castelo Branco, que é propriedade do Município de Castelo Branco.
+1 - A residência é constituída por um edifício com 3 pisos, de tipologia T6, sito na Rua [morada], com o Código Postal [morada], na cidade de Castelo Branco, que é propriedade do Município de Castelo Branco.
 
 2 - Cada quarto tem uma lotação máxima de 8 estudantes.
 
@@ -354,7 +356,7 @@ e) Pedido expresso realizado pelo estudante.
 
 8 - Os residentes menores de idade, desde que autorizados pelo encarregado de educação no ato da candidatura (Anexo V), poderão ausentar-se da Residência fora dos tempos letivos e/ou após o jantar, sempre em harmonia com o estabelecido no horário da Residência.
 
-9 - Os residentes menores de idade não autorizados pelo encarregado de educação a sair da Residência, que invoquem a necessidade imperiosa e urgente de se ausentarem a partir das 19h00, aguardarão pela confirmação obtida junto do respetivo encarregado de educação pelo colaborador da Residência ao serviço, o qual, havendo anuência, procederá ao preenchimento do formulário de «Saída Urgente» (Anexo VI) assinado por ele e pelo residente.
+9 - Os residentes menores de idade não autorizados pelo encarregado de educação a sair da Residência, que invoquem a necessidade imperiosa e urgente de se ausentarem a partir das 19h00, aguardarão pela confirmação obtida junto do respetivo encarregado de educação pelo colaborador da Residência ao serviço, o qual, havendo anuência, procederá ao preenchimento do formulário de «[nome]» (Anexo VI) assinado por ele e pelo residente.
 
 10 - Se os argumentos usados pelo residente se revelarem falsos ou se constate haver conluio com terceiros nas informações prestadas, o residente não será autorizado a sair e proceder-se-á ao registo de todos os factos.
 

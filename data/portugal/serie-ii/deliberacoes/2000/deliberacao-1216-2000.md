@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ validation:
 
 Deliberação n.º 1216/2000. - Por despacho de 8 de Setembro de 2000 do Secretário de Estado da Segurança Social:
 
-Licenciada Maria de Lurdes Bento Leal de Almeida - nomeada, em comissão de serviço, na categoria de chefe da Divisão da Acção Social do Serviço Sub-Regional de Coimbra, nos termos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, precedendo concurso. (Isento de visto do Tribunal de Contas.)
+Licenciada [nome] - nomeada, em comissão de serviço, na categoria de chefe da Divisão da Acção Social do Serviço Sub-Regional de Coimbra, nos termos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, precedendo concurso. (Isento de visto do Tribunal de Contas.)
 
 28 de Setembro de 2000. - O Director, José António de Sousa Alves.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ Assim, onde se lê:
 
 «No uso das competências que me são conferidas pela alínea a) do n.º 2 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, Regime Jurídico das Autarquias Locais, na sua atual redação, conjugado com o disposto no artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, na sua versão atualizada, em razão da vacatura do lugar e por reunir os requisitos legais, designo em regime de substituição:
 
-A técnica superior, Arq.ª Lara Andrea Taveira da Mota Mendes, para o cargo de direção intermédia de 2.º grau, da Divisão de Urbanismo e Obras Públicas;»
+A técnica superior, Arq.ª [nome], para o cargo de direção intermédia de 2.º grau, da Divisão de Urbanismo e Obras Públicas;»
 
 deve ler-se:
 
 «No uso das competências que me são conferidas pela alínea a) do n.º 2 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, Regime Jurídico das Autarquias Locais, na sua atual redação, conjugado com o disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, na sua versão atualizada, em razão da vacatura do lugar e por reunir os requisitos legais, designo em regime de substituição:
 
-A técnica superior Arq.ª Lara Andrea Taveira da Mota Mendes, para o cargo de direção intermédia de 2.º grau, da Divisão de Urbanismo e Obras Públicas.
+A técnica superior Arq.ª [nome], para o cargo de direção intermédia de 2.º grau, da Divisão de Urbanismo e Obras Públicas.
 
-Nestes termos, e em observância do estatuído no artigo 38.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, delego as seguintes competências na Arq.ª Lara Andrea Taveira da Mota:
+Nestes termos, e em observância do estatuído no artigo 38.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, delego as seguintes competências na Arq.ª [nome]:
 
 Alíneas d), e), g), h), i), j), m) e n) do n.º 3 do artigo 38.º do diploma legal supracitado.»
 

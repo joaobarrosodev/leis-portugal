@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 871/2004 - AP. - Por deliberação do conselho de administração de 24 de Março de 2004:
 
-Anabela Abreu de Araújo Cunha, enfermeira do nível 1 do quadro de pessoal deste Hospital - autorizada a licença sem vencimento, nos termos do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, por um período de três meses, com início a 15 de Abril de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do nível 1 do quadro de pessoal deste Hospital - autorizada a licença sem vencimento, nos termos do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, por um período de três meses, com início a 15 de Abril de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Março de 2004. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

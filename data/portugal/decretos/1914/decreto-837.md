@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/837-1914-490725
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/837-1914-490725
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/16000/08020802.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bbe2fdac6f7dc55a64c19f4cbadcd9821c9be155cfdbb4147de9409cd42c3ff2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:52Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 837
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16000/08020802.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16000/08020802.pdf)
+
+Tornando-se necessário reforçar no capítulo 3.º do orcamento da despesa 'do Ministério do Fomento, relativo ao -ang; económico de 1913-1914, a dotação para rendas de propriedades, c havendo disponibilidades na. verba. consignada-no mesmo capítulo para salários, materiais e outras despesas; hei por bem, sob proposta do: Ministro do Fomento, cóm fundamento no n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, e ouvido o Conselho, de Ministros, decretar que seja transterida do attigo 40.º para o artigo 39.º .do aludido: orçamento a quantia de 1455, devendo no respectivo desenvolvimento, sob a epígrafe «Serviços agrícolas»; adicionar-se à verba de 728, inscrita para a renda da casa da Direcção dos
+
+Serviços Agricolas do Norte, 1005, e à dotação de.270g que, por decreto dê 17 de Jaúeiro último, foi mandada inscrever para renda da casa do Arimazêm Geral Agricola do Pôrto, 453, verbas estas que serão deduzidas da atribuída ao material. e outras despesas das Direcções dos Serviços Agrícolas.
+
+Êste decreto deve ser registado na “Direcção Geral da Contabilidade Pública, antes dé publicado no Diário do Govêrno, como preceitua o referido n.º 5.º do artigo 25.º da citada lei. '
+
+O Presidente do Ministério'e Ministro do Interior e os Ministros das dêémais Repartições assim o tenham entendido e façâm executar. Dado nos Paços de Govêrno da República, em 25 de Julho, e publicado em 5 de Setembro. de 1914,== Manuel de Árriaga == Bernardino -Machado = Eduardo Augusto -de Sousa Monteiro == Antônio dos Santos Lucas António Júlio -da Costa. Pereira de Eça == Augusto Eduardo Neuparth= A. Freire de Andrade = João Maria de Almeida Lima = Alfredo Augusto Lisboa de Lima José-de Matos Sobral Cid.
+
+(Registado na Direcção: Geral da Contabilidade Pública, em 4 de Setembro de 1914).
+
+PRA A ISIS PA O DE LPP PI a ra,

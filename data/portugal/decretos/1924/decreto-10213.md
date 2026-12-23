@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10213-1924-558612
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10213-1924-558612
+  content_url: https://files.diariodarepublica.pt/1s/1924/10/23900/15311533.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:52:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 250a90fcb6e7f5c26cfb6f479e5ab268cc2ea69170943ed6678fc51226aea728
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:52:55Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10213
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/23900/15311533.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/23900/15311533.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no artigo 11.º do decreto n.º 5:519, de 8 de Maio de 1919, mantido em pleno vigor pelo artigo 4.º da lei n.º 1:663, de 30 de Agosto de 1924:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+É transferida da verba de 713.027$75, inscrita no capítulo 1.º, artigo 8.º-A, do orçamento aprovado para O ano económico de 1923-1924, sob a rubrica «Despesas preparatórias a realizar pela Direcção Geral da Fazenda Públicã para efectivação do êmpréstimo interno consolidado de 61/3 por cento, autorizado pela lei n.º 1:424, de 15 de Maio de 1923», a quantia de 200.000$, a inscrever na proposta orçamental do actual ano económico de 1924-1925, no capítulo 1.º, em novo artigo n.º 8.º-A, sob a rubrica de «Despesas preparatórias a realizar pela Direcção Geral de Fazenda Pública para efectivação do empréstimo interno consolidado de 6 4/» por cento, autorizado pela lei n.º 1:424, de 5 do Maio de 1923».
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 24 de Outubro de 1924. MAnuEL TEIXEIRA GOMES — Alfredo Rodrigues Gaspar — João Catanho de Meneses — Daniel José Rodrigues — Ernesto Maria Vieira da Rocha— Fernando: Augusto Pereira da Silva— Vitorino Henriques Godinho — Henrique Sátiro Loves Pires Monteiro— Álvaro António de Bulhão Pato — António de Abranches Ferrão — Rodolfo Xavier da Silva—. António Alberto Tôrres Garcia.

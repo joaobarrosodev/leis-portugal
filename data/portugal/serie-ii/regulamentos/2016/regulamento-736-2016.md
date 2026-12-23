@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -237,7 +239,7 @@ c) Uma fotografia;
 
 d) Certidão de habilitações do ensino superior ou declaração de matrícula;
 
-e) Ficha ENES ou declaração comprovativa da forma de ingresso no Ensino Superior, com indicação dos exames de acesso realizados e respetivas classificações;
+e) [nome] ou declaração comprovativa da forma de ingresso no Ensino Superior, com indicação dos exames de acesso realizados e respetivas classificações;
 
 f) Comprovativo de satisfação dos pré-requisitos, quando aplicável.
 

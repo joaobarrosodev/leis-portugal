@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 4186/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 29 de Novembro de 2005 e precedendo concurso interno de acesso limitado, foram promovidas a técnicas especialistas de análises clínicas e saúde pública da carreira de técnica de diagnóstico e terâpeutica, com efeitos a 1 de Dezembro de 2005, ficando exonerados do lugar que ocupam à data da nova aceitação, as seguintes técnicas principais:
 
-Alice Batista Correia Lopes da Silva Rocha.
+[nome].
 
-Maria Helena Dias Resende Pereira.
+[nome].
 
-Vânia Regina Godinho Sampaio.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

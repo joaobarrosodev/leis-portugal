@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27848-1937-428379
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27848-1937-428379
+  content_url: https://files.diariodarepublica.pt/1s/1937/07/16000/06710672.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:27:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 904d06613e14862827e2af5f178559a3a631e5f91015b351723445f50d54c7ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:27:16Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27848
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/16000/06710672.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/07/16000/06710672.pdf)
+
+Tendo em vista o progressivo desenvolvimento dos serviços de correios e telégrafos nas colónias do oriente — Índia, Macau e Timor — e às dificuldades de ordem prática em cometer à sua inspecção ao inspector do 2.º círeulo, com sede em Lourenço Marques;
+
+Considerando que a abertura da estação radiotelegraáfica de Mormugão ao serviço internacional traz ao Estado da India uma função importante sob o ponto de vista de telecomunicações, que há toda a conveniência em valorizar; ' ,;
+
+Atendenda ao facto de no Estado da India não existir um serviço de fiscalização das indústrias eléctricas chefiado por um engenheiro electrotécnico, tal como foi previsto para Angola e Moçambique pelo § único do artigo 132.º e artiso 148.º da organização -dos correios o telégrafos coloniais, aprovada pelo decreto n.º 15:490, de 18 de Maio de 1928;
+
+Atendendo a que se deseja aumentar à eficiência dos serviços, de acôórdo com as possibilidades financeiras das colónias e dentro do critério da maior economia compatível com uma boa administração;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 4.º do 8 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, e nos termos do § 2.º da mesma disposição, o: Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º Para os efcitos da inspecção dos correios e telégrafos determinada pelo artigo 184.º da organização aprovada pelo decreto n.º 15:490, de 18 de Maio de 1928, o Estado da Índia e às colónias de Macau e Timor passam a constituir um círeulo (3.º círculo), com sede na cidade de Nova Goa.
+
+§ único. O cargo de inspector será: provido, por livre escolha do Ministro das Colónias, num engenheiro com” mais de cinco anos de serviço no ultramar, de preferência com à ospecialidade de electrotecnia, ou quo tenha servido nos correios e telésrafos das colónias. “CATE 2.º Os vencimentos do inspector dos correios e 672.
+
+telégrafos do 3.º círculo, quando em exercício das suas funções no Estado da India, são fixados da seguinte forma: vencimento de categoria 5:942-—13-00, vencimento de exercício 3:014-04-06, total 8:957--01-06,' e serão inscritos nos futuros orçamentos do Estado da India. : ” - Art. 3.º Para pagamento, no corrente ano económico, dos vencimentos a que se refere o artigo antecedente é antorizado o govêrno geral do Estado da Índia a abrir, nos termos legais, um erédito especial relativo aos meses de Junho a Dezembro de 1937.
+
+§ único. Para contrapartida do crédito a que êste artigo se refere serão utilizadas as disponibilidades dos artigos 216.º, 226.º e 254.º do orçamento do Estado da Índia para o actual ano económico, pôsto em vigor por diploma legislativo n.º 909, de 30 de Dezembro de 1936.
+
+Art. 4,º Ao inspector dos correios e telégrafos do 3.º circulo poderão ser atribuídas, em portarias especiais emanadas do Ministério das Colónias, quaisquer outras comissões de serviço compatíveis com a sua categoria. : .
+
+Publique-se e cumpra-se como nêle se contém.
+
+Pura ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 12 de Julho de 1937.— AxtónIO ÓSCAR DE FRrRAGOSO CARMONA — António de Oliveira Salazar — Francisco José Vieira Muchado.

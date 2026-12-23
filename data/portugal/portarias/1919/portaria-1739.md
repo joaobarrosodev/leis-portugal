@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1739-1919-204640
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1739-1919-204640
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/07600/06300631.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:23:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0078edf59a52a5a5d78dd108ddcb6f497b0778d7f9520d1e47aea02024c6d588
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:23:53Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1739
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/07600/06300631.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/07600/06300631.pdf)
+
+Tendo-se suscitado dúvidas acêrea da entidade que, em faco da organização do Ministério das Colónias, apro-12 DE ABRIL DE 1919:
+
+vada pelo decreto 4:271, de 8 de Maio de 1918, deve substituir o chofo da 2.º Repartição da extinta Direcção Geral das Colónias, nas funções de vogal da Junta Central de Trabalho e Emigração, que lhe eram atribuídas * pelo artigo 179.º, 8 2.º, do decreto n.º 951, de 14 de Outubro de 1914;
+
+Considerando que o aludido chefe foi designado para fazer parte daquela Junta, como vogal, por estarem de: pendentes da sua Repartição os assuntos respeitantos à mão de obra indígena; :
+
+Considerando que os negócios relativos ao trabalho indígena, à política e raças indígenas e à codificação dos usos e costumes dos indígenas correm hoje pela 2.º Repartição da Direcção Geral de Administração Civil do referido Ministério, conforme a organização aprovada pelo aludido decreto n.º 4:271:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colônias, que as funções de vogal da Junta Central de Trabalho e Emigração, inerentos ao cargo de chefe da 2.º Repartição da extinta Direcção Geral das Colônias, sejam exercidas, em vista da organização do Ministério das Colónias, aprovada por decreto n.º 4:271, de 8 de Maio de 1918, pelo chefe da 2.º Repartição da Direcção Cteral de Administração Civil.
+
+Paços do Govêrno da República, 8 de Abril de 1919. — O Ministro das Colónias, João Lopes Soares, -

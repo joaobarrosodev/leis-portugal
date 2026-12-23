@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 1252/2000 (2.ª série)
 
-Portaria n.º 1252/2000 (2.ª série). - Considerando que o licenciado Manuel Artur Correia Leitão, técnico superior de 1.ª classe do quadro de pessoal da ex-Delegação Regional da Indústria e Energia do Algarve do Ministério da Economia, cessou em 9 de Março de 1999 as funções dirigentes que vinha exercendo como chefe da Divisão da Qualidade Industrial daquela Delegação Regional e que o mesmo reúne os requisitos necessários para o provimento na categoria de assessor;
+Portaria n.º 1252/2000 (2.ª série). - Considerando que o licenciado [nome], técnico superior de 1.ª classe do quadro de pessoal da ex-Delegação Regional da Indústria e Energia do Algarve do Ministério da Economia, cessou em 9 de Março de 1999 as funções dirigentes que vinha exercendo como chefe da Divisão da Qualidade Industrial daquela Delegação Regional e que o mesmo reúne os requisitos necessários para o provimento na categoria de assessor;
 
 Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

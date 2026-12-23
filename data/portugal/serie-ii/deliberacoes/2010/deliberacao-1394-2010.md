@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,27 @@ validation:
 
 1 - Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e no n.º 2 do artigo 48.º dos Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 61/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-2008-975668), publicado no Diário da República, 2.ª série, de 5 de Dezembro de 2008, e ainda ao abrigo do estabelecido no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro, o Conselho de Gestão, em reunião de 17 de Maio de 2010, deliberou delegar nos seguintes titulares:
 
-Doutor Paulo Jorge Sousa Cruz - Presidente da Escola de Arquitectura;
+Doutor [nome] - Presidente da Escola de Arquitectura;
 
-Doutora Maria Cecília Lemos Pinto Estrela Leão - Presidente da Escola de Ciências da Saúde;
+Doutora [nome] - Presidente da Escola de Ciências da Saúde;
 
-Doutora Estelita Graça Lopes Rodrigues Vaz - Presidente da Escola de Ciências;
+[nome] - Presidente da Escola de Ciências;
 
-Doutor Heinrich Ewald Hörster - Presidente da Escola de Direito;
+Doutor [nome] - Presidente da Escola de Direito;
 
-Doutor José António Oliveira Rocha - Presidente da Escola de Economia e Gestão;
+Doutor [nome] - Presidente da Escola de Economia e Gestão;
 
-Doutor Paulo António Alves Pereira - Presidente da Escola de Engenharia;
+Doutor [nome] - Presidente da Escola de Engenharia;
 
-Doutora Maria Isabel Gomes Sousa Lage - Presidente da Escola Superior de Enfermagem;
+Doutora [nome] - Presidente da Escola Superior de Enfermagem;
 
-Doutor Óscar Filipe Coelho Neves Gonçalves - Presidente da Escola de Psicologia;
+Doutor [nome] - Presidente da Escola de Psicologia;
 
-Doutor Miguel Sopas Melo Bandeira - Presidente do Instituto de Ciências Sociais;
+Doutor [nome] - Presidente do Instituto de Ciências Sociais;
 
-Doutora Maria Eduarda Bicudo Azeredo Keating - Presidente do Instituto de Letras e Ciências Humanas;
+Doutora [nome] - Presidente do Instituto de Letras e Ciências Humanas;
 
-Doutor Leandro Silva Almeida - Presidente do Instituto de Educação;
+Doutor [nome] - Presidente do Instituto de Educação;
 
 no âmbito da competência administrativa e competência de gestão das unidades orgânicas de ensino e investigação, a competência para a prática dos actos a seguir indicados:
 

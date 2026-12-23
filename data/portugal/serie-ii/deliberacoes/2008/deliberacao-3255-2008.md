@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1021786:por
 title: Deliberação n.º 3255/2008
 short_title: null
-summary: Delegação de competências na licenciada Maria Isabel Minas Ferreira
+summary: Delegação de competências na licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 3255/2008
 
-O Conselho Directivo do Instituto Nacional de Emergência Médica, I. P. (INEM, I. P.), ao abrigo do disposto no n.º 3 do artigo 5.º da Lei Orgânica do INEM, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543) de 29 de Maio, delibera delegar, sem faculdade de subdelegação, na Chefe de Divisão, Licenciada Maria Isabel Minas Ferreira, os seguintes poderes:
+O Conselho Directivo do Instituto Nacional de Emergência Médica, I. P. (INEM, I. P.), ao abrigo do disposto no n.º 3 do artigo 5.º da Lei Orgânica do INEM, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543) de 29 de Maio, delibera delegar, sem faculdade de subdelegação, na Chefe de Divisão, Licenciada [nome], os seguintes poderes:
 
 1 - Autorizar despesas com aquisição de bens e serviços até ao valor de (euro) 25.000 (vinte e cinco mil euros) e praticar todos os actos que, no âmbito do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178) de 29 de Janeiro, devam ser praticados pela entidade competente para a autorização das despesas;
 
@@ -104,4 +106,4 @@ O Conselho Directivo do Instituto Nacional de Emergência Médica, I. P. (INEM, 
 
 4 - Autorizar a passagem de certidões.
 
-24 de Setembro de 2008. - O Conselho Directivo: Abílio Gomes (presidente) - José Pedro Lopes (vogal) - Sá de Almeida (vogal).
+24 de Setembro de 2008. - O Conselho Directivo: [nome] (presidente) - [nome] (vogal) - Sá de Almeida (vogal).

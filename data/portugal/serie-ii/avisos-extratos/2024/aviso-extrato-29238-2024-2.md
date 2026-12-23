@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ São excluídos/as da admissão ao concurso os/as candidatos/as que formalizem i
 
 As candidaturas podem ser:
 
-Remetidas através de correio registado, com aviso de receção, com a indicação exterior «Concurso para recrutamento de dois/duas investigadores/as auxiliares na área científica de Ciências Sociais, Humanidades e Artes», para o endereço da FCT, I. P., Av. D. Carlos I, 126, 1249-074 Lisboa, relevando como data de entrega a data do respetivo registo.
+Remetidas através de correio registado, com aviso de receção, com a indicação exterior «Concurso para recrutamento de dois/duas investigadores/as auxiliares na área científica de Ciências Sociais, Humanidades e Artes», para o endereço da FCT, I. P., Av. [morada], [morada] Lisboa, relevando como data de entrega a data do respetivo registo.
 
 Entregues pessoalmente no Setor de Arquivo e Expediente Geral da FCT, no mesmo endereço, no período compreendido entre as 10:00 e as 12:30 e entre as 14:00 e as 17:00.
 
@@ -173,17 +175,17 @@ As condições de trabalho e as regalias sociais são as genericamente vigentes 
 
 12 - Membros do júri:
 
-Presidente: Maria Madalena dos Santos Alves, Presidente da FCT, I. P.;
+Presidente: [nome], Presidente da FCT, I. P.;
 
 Vogais:
 
-Francisco João Duarte Cordeiro Correia dos Santos, Vice-Presidente da FCT, I. P.;
+[nome], Vice-Presidente da FCT, I. P.;
 
-Maria Paula Pires dos Santos Diogo, Vogal da FCT, I. P.;
+[nome], Vogal da FCT, I. P.;
 
-Helena Machado, Professora Catedrática da Universidade do Minho, Instituto de Ciências Sociais;
+[nome], Professora Catedrática da Universidade do Minho, Instituto de Ciências Sociais;
 
-Fátima Nunes, Professora Catedrática da Universidade de Évora, Departamento de História.
+[nome], Professora Catedrática da Universidade de Évora, Departamento de História.
 
 13 - Método(s) e critérios de seleção
 

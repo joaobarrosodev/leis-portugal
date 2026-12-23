@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2600389:por
 title: Deliberação n.º 1006/2013
 short_title: null
-summary: Redução horária do enfermeiro José Augusto Pereira Gomes
+summary: Redução horária do enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por deliberação de 25 de fevereiro de 2013 do Conselho de Administração do Centro Hospitalar Póvoa de Varzim/Vila do Conde, E. P. E.:
 
-José Augusto Pereira Gomes, Enfermeiro em regime de contrato de trabalho em funções públicas por tempo indeterminado, foi concedida a redução de horário de trabalho para 24 horas semanais, com efeitos a 1 de março de 2013, nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852) de 8 de novembro, o qual ainda se mantém em vigor nos termos do artigo 28.º do [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), de 22 de setembro.
+[nome], Enfermeiro em regime de contrato de trabalho em funções públicas por tempo indeterminado, foi concedida a redução de horário de trabalho para 24 horas semanais, com efeitos a 1 de março de 2013, nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852) de 8 de novembro, o qual ainda se mantém em vigor nos termos do artigo 28.º do [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), de 22 de setembro.
 
 19 de abril de 2013. - O Presidente do Conselho de Administração, António Henrique Machado Capelas.
 

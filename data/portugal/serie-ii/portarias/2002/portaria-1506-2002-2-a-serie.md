@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 1506/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado passe à situação de reserva:
 
-MAJ SGE (01269377) Carlos Manuel Rodrigues Vaz, nos termos da alínea b) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 1 de Março de 2002. Fica com a remuneração mensal de Euro 2022,06. Conta 31 anos, 3 meses e 1 dia de serviço, nos termos do artigo 45.º do EMFAR.
+MAJ SGE ([número]) [nome], nos termos da alínea b) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 1 de Março de 2002. Fica com a remuneração mensal de Euro 2022,06. Conta 31 anos, 3 meses e 1 dia de serviço, nos termos do artigo 45.º do EMFAR.
 
 14 de Agosto de 2002. - Pelo Chefe do Estado-Maior do Exército, por delegação, o Ajudante-General, Jorge Manuel Silvério, tenente-general.

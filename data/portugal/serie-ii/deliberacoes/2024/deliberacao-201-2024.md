@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de competências do Conselho Científico no seu Presidente
 
-1 - Ao abrigo do disposto no n.º 4 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Científico da Faculdade de Farmácia da Universidade do Porto, na sua reunião de 17 de janeiro de 2024, deliberou delegar no seu Presidente, Professor Doutor Félix Dias Carvalho, a competência de pronúncia sobre processos de recrutamento a termo resolutivo de investigadores para a Unidade de Ciências Biomoleculares Aplicadas (UCIBIO).
+1 - Ao abrigo do disposto no n.º 4 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Científico da Faculdade de Farmácia da Universidade do Porto, na sua reunião de 17 de janeiro de 2024, deliberou delegar no seu Presidente, Professor Doutor [nome], a competência de pronúncia sobre processos de recrutamento a termo resolutivo de investigadores para a Unidade de Ciências Biomoleculares Aplicadas (UCIBIO).
 
 2 - Consideram-se ratificados os atos que, no âmbito da presente delegação, tenham, entretanto, sido praticados pelo delegado, desde o dia 17 de janeiro de 2024.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8535-1936-322553
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8535-1936-322553
+  content_url: https://files.diariodarepublica.pt/1s/1936/10/24300/13011301.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:55:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aeed3e40b23a73fe72d1bfe967897a8a78f546fb14cb43db1324f2e3d6b2d31d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:55:27Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8535
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/24300/13011301.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/24300/13011301.pdf)
+
+Manda o Govêrno da República Portnguesa, pelo Ministro das Colônias, nos termos do artigo 91.º da Carta Orgânica do Império Colonial Português, que seja publicado em todas as colónias o decreto n.º 21:160, de 95 de Abril de 1932, devendo observar se na sua aplicação as normas seguintes: :
+
+a) Onde se diz: «... Ministério da Instrução Pública ...», devo entendor-se: «... Govgrno da Colónia ...»;
+
+b) Onde se diz: «... Comissão Central do Conselho Suporior de Instrução Pública» o «Conselho Superior de Instrução Pública», deve entender-se: «Conselho de Instrução Pública da Colónia»;
+
+c) Serão consideradas como eliminadas as expressões referentes a estabelecimentos oficiais de ensino não existentes na culónia. |
+
+“Para ser publicada nos «Boletins Oficiais» de todas as colónias. ' Ministério das Colónias, 16 de Outubro de 1936.---O Ministro das Colônias, Francisco José Vieira Machado.

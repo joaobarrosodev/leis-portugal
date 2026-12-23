@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 No seguimento da terceira alteração ao [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, introduzida pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, a FCO/ Fundação Convento da Orada Fundação para Salvaguarda e Reabilitação do Património Arquitectónico, Entidade Instituidora da ESG/ Escola Superior Gallaecia, vem publicar o Regulamento de creditação de formação académica, outra formação e de experiência profissional da Escola Superior Gallaecia (ESG).
 
-16 de abril de 2016. - O Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, Mariana Rita Alberto Rosado Correia.
+16 de abril de 2016. - O Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, [nome].
 
 Regulamento de creditação de formação académica, outra formação e de experiência profissional
 

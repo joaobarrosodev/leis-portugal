@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 854/2001 - AP. - Por deliberação de 27 de Março de 2001 do
 
 Com efeitos a 1 de Abril de 2001:
 
-Ana Bela Marques Ramos Cardoso.
+[nome].
 
-Luísa Maria Fernands Conchinha.
+[nome].
 
-Sandra Cristina Valadas Rosa de São Bento.
+[nome].
 
-Sérgio José Libério Sebastião.
+[nome].
 
 30 de Março de 2001. - A Chefe de Secção de Administração de Pessoal, Maria Carolina Mestre.

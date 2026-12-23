@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2031/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 11 de Setembro de 2002:
 
-Cristina Isabel da Silva Teixeira Gavinho, técnica de fisioterapia de 2.ª classe do quadro do Hospital de São Pedro Gonçalves Telmo - Peniche - nomeada técnica de fisioterapia de 2.ª classe do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de fisioterapia de 2.ª classe do quadro do Hospital de São Pedro [nome] - Peniche - nomeada técnica de fisioterapia de 2.ª classe do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Outubro de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -316,23 +318,23 @@ Pelo Empregador Público:
 
 Junta de Freguesia de São Brás de Alportel, representada por:
 
-David José Ventura Gonçalves, na qualidade de Presidente da Junta de Freguesia de São Brás de Alportel.
+[nome], na qualidade de Presidente da Junta de Freguesia de São Brás de Alportel.
 
-Hélio Bruno Adanjo de Sousa Dias, na qualidade de secretário da Junta de Freguesia de São Brás de Alportel.
+[nome], na qualidade de secretário da Junta de Freguesia de São Brás de Alportel.
 
-Nelson Renato Jerónimo Assunção, na qualidade de tesoureiro da Junta de Freguesia de São Brás de Alportel.
+[nome], na qualidade de tesoureiro da Junta de Freguesia de São Brás de Alportel.
 
-Márcio Manuel do Carmo Sancho Revés, na qualidade de vogal da Junta de Freguesia de São Brás de Alportel.
+[nome], na qualidade de vogal da Junta de Freguesia de São Brás de Alportel.
 
-Cláudia Maria do Nascimento Contreiras, na qualidade de vogal da Junta de Freguesia de São Brás de Alportel.
+[nome], na qualidade de vogal da Junta de Freguesia de São Brás de Alportel.
 
 Pela Associação Sindical:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por:
 
-Hélio José Vieira da Encarnação, na qualidade de membro da direção nacional e mandatário.
+[nome], na qualidade de membro da direção nacional e mandatário.
 
-Rosária Maria Dias Pereira Leão, na qualidade de membro da direção nacional e mandatária.
+[nome], na qualidade de membro da direção nacional e mandatária.
 
 Depositado em 30 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 160/2015, a fls. 55 do livro n.º 1.
 

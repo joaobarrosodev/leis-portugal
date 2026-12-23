@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1283/2004
 
-Deliberação n.º 1283/2004. - Por deliberação de 31 de Maio de 2004 do representante do accionista único desta Unidade Local de Saúde de Matosinhos, S. A., ao abrigo do despacho conjunto da Ministra de Estado e das Finanças e do Ministro da Saúde, o presidente do conselho de administração, Dr. Nuno Luís da Silva Morujão, foi autorizado a exercer em acumulação a actividade privada de anestesiologia. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1283/2004. - Por deliberação de 31 de Maio de 2004 do representante do accionista único desta Unidade Local de Saúde de Matosinhos, S. A., ao abrigo do despacho conjunto da Ministra de Estado e das Finanças e do Ministro da Saúde, o presidente do conselho de administração, Dr. [nome], foi autorizado a exercer em acumulação a actividade privada de anestesiologia. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 21 de Setembro de 2004. - A Directora do Departamento de Gestão de Recursos Humanos e Gestão Documental, Maria de Lurdes Andrade.

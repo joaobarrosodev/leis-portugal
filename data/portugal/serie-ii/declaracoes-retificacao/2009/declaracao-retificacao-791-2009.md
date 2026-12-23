@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:992610:por
 title: Declaração de Rectificação n.º 791/2009
 short_title: null
-summary: Rectificação da publicação da classificação profissional da docente Marina de Fátima Garcia Pereira publicada com
-  inexactidão no Diário da República, 2.ª série, n.º 244, de 21 de Dezembro de 2006
+summary: Rectificação da publicação da classificação profissional da docente [nome] publicada com inexactidão no Diário da
+  República, 2.ª série, n.º 244, de 21 de Dezembro de 2006
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 791/2009
 
-Por ter sido publicada incorrectamente no Diário da República n.º 244, 2.ª Série, de 21 de Dezembro de 2006, dados referentes à docente Marina de Fátima Garcia Pereira que dispensou da profissionalização em serviço nos termos do Despacho n.º 6365/2005, de 7 de Março.
+Por ter sido publicada incorrectamente no Diário da República n.º 244, 2.ª Série, de 21 de Dezembro de 2006, dados referentes à docente [nome] que dispensou da profissionalização em serviço nos termos do Despacho n.º 6365/2005, de 7 de Março.
 
 Rectifica-se onde se lê:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836371921:por
 title: Despacho n.º 187/2024
 short_title: null
-summary: Promoção por escolha ao posto de Cabo-Mor do 237291, Cabo TFD Pedro António Cardoso de Sousa
+summary: Promoção por escolha ao posto de Cabo-Mor do [número], Cabo TFD [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Ao abrigo do ponto 16), da alínea a), do n.º 1, do Despacho n.º 10389/2023, de 27 de setembro, do Diretor de Pessoal, publicado no Diário da República, 2.ª série n.º 197, de 11 de outubro de 2023, manda o Chefe da Repartição de Situações e Efetivos, ao abrigo da alínea d) do n.º 1 do artigo 72.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo Decreto-Lei n.º 90/2015, de 29 de maio, na sua redação atual, obtida a concordância da Ministra da Defesa Nacional e autorização da Secretária de Estado da Administração Pública e do Ministro das Finanças relativa às promoções constantes no Plano de Promoções nas Forças Armadas para 2023, promover por escolha ao posto de cabo-mor, em conformidade com o previsto na alínea a) do artigo 250.º do mesmo Estatuto, o seguinte cabo da classe de Taifa, subclasse Despenseiros:
 
-237291 Pedro António Cardoso de Sousa (no quadro)
+[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 27 de dezembro de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do 738289 Cabo-mor TFD Carlos Alberto Cerqueira Araújo de Lima. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 262689 Cabo-mor TFD Artur Manuel Lopes Dias.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 27 de dezembro de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do [número] Cabo-mor TFD [nome]. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Cabo-mor TFD [nome].
 
 A promoção obedece ao efetivo autorizado constante no Decreto-Lei n.º 6/2022, de 7 de janeiro, sendo realizada de acordo com o Plano de Promoções nas Forças Armadas para 2023 e destina-se a prover necessidades imprescindíveis identificadas na estrutura orgânica ou exercer funções estatutárias de acordo com artigo 249.º do EMFAR, atribuíveis ao posto e classe da presente vacatura.
 
 A promoção produz efeitos remuneratórios à data de assinatura do presente despacho, nos termos do n.º 3 do artigo 72.º do EMFAR, ficando o militar colocado na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do Decreto-Lei n.º 296/2009, de 14 de outubro, na sua redação atual.
 
-27 de dezembro de 2023. - O Chefe da Repartição de Situações e Efetivos, Pedro Daniel Vinhas Silva, Capitão-de-Mar-e-Guerra.
+27 de dezembro de 2023. - O Chefe da Repartição de Situações e Efetivos, [nome], Capitão-de-Mar-e-Guerra.
 
 317202612

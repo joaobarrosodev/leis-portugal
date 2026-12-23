@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1762613:por
 title: Declaração de Rectificação n.º 520/2011
 short_title: null
-summary: Rectificação da celebração do contrato de trabalho por tempo indeterminado, após negociação salarial, com Carolina
-  Rosa Gonçalves da Silva, com a categoria de técnico superior
+summary: Rectificação da celebração do contrato de trabalho por tempo indeterminado, após negociação salarial, com [nome],
+  com a categoria de técnico superior
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 520/2011
 
 Torna-se público que o aviso n.º 5072/2011, publicado no Diário da República, 2.ª série, n.º 35, de 18 de Fevereiro de 2011, foi publicado com lapso pelo que vimos pelo presente proceder à sua rectificação.
 
-Para os efeitos do disposto no artigo 37.º da Lei n.º 12-A/, de 27 de Fevereiro, se torna público que foi celebrado contrato de trabalho por Tempo indeterminado, após negociação salarial, com Carolina Rosa Gonçalves da Silva, com a categoria de técnico superior (área de economia) com o vencimento ilíquido de (euro) 1201,48.
+Para os efeitos do disposto no artigo 37.º da Lei n.º 12-A/, de 27 de Fevereiro, se torna público que foi celebrado contrato de trabalho por Tempo indeterminado, após negociação salarial, com [nome], com a categoria de técnico superior (área de economia) com o vencimento ilíquido de (euro) 1201,48.
 
 18 de Fevereiro de 2011. - O Presidente da Câmara, Celso Manuel Gomes Ferreira.
 

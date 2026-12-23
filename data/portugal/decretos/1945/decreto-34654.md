@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34654-1945-529021
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34654-1945-529021
+  content_url: https://files.diariodarepublica.pt/1s/1945/06/12500/04950495.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:12:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ecd1eae2f94f0b196d94cfc68031594b85d534fac5dc1d21ffa822af8828a595
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:12:00Z'
+  checked_at: '2026-12-23T14:48:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34654
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/12500/04950495.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/12500/04950495.pdf)
+
+Atendendo a que não tem sido possível, por falta de concorrentes, dar provimento às vagas existentes no quadro do pessoal auxiliar da Inspecção de Sanidade Marítima do pôrto de Lisboa, o que obriga a desdobramento da escala de serviço normal; .
+
+Atendendo ao disposto no $& 5.º do artigo 6.º do decreto n.º 13:872, de 1 de Julho de 1927, e no artigo 42.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do-artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o pagamento de remunerações por trabalhos extraordinários resultantes do serviço prestado, além da escala, pelo pessoal auxiliar da Inspecção de Sanidade Marítima do pôrto de Lisboa.
+
+Art. 2.º A 3.º Repartição da Direcção Geral da Contabilidade Pública promoverá a inscrição no orçamento ' dos meios necessários à execução do disposto no artigo anterior.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govârno da República, 7 de Junho de 1945. — AxTÓNIO ÓSCAR DE FRAGoso CARMONA — Ántónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — João Pinto da Costa Leite.

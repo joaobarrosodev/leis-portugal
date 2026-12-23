@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 241/2005 (2.ª série)
 
-Declaração n.º 241/2005 (2.ª série). - Declara-se que em 3 de Novembro de 2005 foi, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a nomeação de Ana Cristina Trigo Caramelo como auxiliar de segurança, do quadro de pessoal do Tribunal da Relação de Coimbra.
+Declaração n.º 241/2005 (2.ª série). - Declara-se que em 3 de Novembro de 2005 foi, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a nomeação de [nome] como auxiliar de segurança, do quadro de pessoal do Tribunal da Relação de Coimbra.
 
 3 de Novembro de 2005. - O Presidente, Carlos Manuel Gaspar Leitão.

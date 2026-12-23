@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1932/2002 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 25 de Julho de 2002:
 
-Dr. António José Bordalo Matias, chefe de serviço de ORL - autorizado a praticar o regime de exclusividade (quarenta e duas horas semanais), com efeitos a 1 de Novembro de 2002.
+Dr. [nome], chefe de serviço de ORL - autorizado a praticar o regime de exclusividade (quarenta e duas horas semanais), com efeitos a 1 de Novembro de 2002.
 
 27 de Agosto de 2002. - A Directora, Isabel Garção.

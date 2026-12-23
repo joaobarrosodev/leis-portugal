@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1202800803:por
 title: Deliberação n.º 1400/2026
 short_title: null
-summary: Promoção à categoria de assistente graduada sénior de pediatria da Dr.ª Maria Helena Leite Ramalho.
+summary: Promoção à categoria de assistente graduada sénior de pediatria da Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1400/2026
 
-Na sequência do procedimento concursal conducente ao preenchimento de um posto de trabalho na categoria de Assistente Graduado Sénior de Pediatria, da área hospitalar da carreira médica, aberto pelo [Aviso n.º 4348/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/4348-2026-1062753163), publicado no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2026, e por deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 26 de novembro de 2026, é promovido à categoria de Assistente Graduado Sénior de Pediatria, mediante celebração de adenda ao contrato individual de trabalho sem termo, nos termos do Código do Trabalho, sendo posicionado na 2.ª posição remuneratória, nível remuneratório 100 da Tabela Remuneratória Única (TRU), com produção de efeitos à data da publicação da presente deliberação no Diário da República, da Dr.ª Maria Helena Leite Ramalho.
+Na sequência do procedimento concursal conducente ao preenchimento de um posto de trabalho na categoria de Assistente Graduado Sénior de Pediatria, da área hospitalar da carreira médica, aberto pelo [Aviso n.º 4348/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/4348-2026-1062753163), publicado no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2026, e por deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 26 de novembro de 2026, é promovido à categoria de Assistente Graduado Sénior de Pediatria, mediante celebração de adenda ao contrato individual de trabalho sem termo, nos termos do Código do Trabalho, sendo posicionado na 2.ª posição remuneratória, nível remuneratório 100 da Tabela Remuneratória Única (TRU), com produção de efeitos à data da publicação da presente deliberação no Diário da República, da Dr.ª [nome].
 
 30 de novembro de 2026. - O Presidente do Conselho de Administração, Dr. José Manuel de Araújo Cardoso.
 

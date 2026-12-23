@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Considerando o disposto nos artigos 35.º a 41.º do Código do Procedimento Adm
 
 O conselho directivo do IHRU, I. P., em reunião de 23 de Abril de 2010, deliberou:
 
-1 - Delegar no presidente do conselho directivo do IHRU, I. P., engenheiro Nuno Maia Serpa Vasconcelos, com possibilidade de subdelegação, as competências relativas ao Gabinete de Estratégia, Planeamento e Assessoria, mediante a atribuição do correspondente pelouro e nos termos dos n.os 2 a 5 da deliberação n.º 1168/2009, publicada no Diário da República, 2.ª série, n.º 77, de 21 de Abril de 2009.
+1 - Delegar no presidente do conselho directivo do IHRU, I. P., engenheiro [nome], com possibilidade de subdelegação, as competências relativas ao Gabinete de Estratégia, Planeamento e Assessoria, mediante a atribuição do correspondente pelouro e nos termos dos n.os 2 a 5 da deliberação n.º 1168/2009, publicada no Diário da República, 2.ª série, n.º 77, de 21 de Abril de 2009.
 
 2 - A presente deliberação produz efeitos desde 28 de Maio de 2009.
 

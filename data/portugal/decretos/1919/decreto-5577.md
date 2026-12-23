@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5577-1919-271400
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5577-1919-271400
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09803/08610862.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:34:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: caa4fa51053973395e79a68537325153c25baea02727368ffcbf989aea07d6a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:34:22Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5577
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09803/08610862.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09803/08610862.pdf)
+
+Considerando a exigtidade dos vencimentos do pessoal dos quadros dos estabelecimentos prisionais, de proteção a menores e das Colónias Correccionais e Penais;
+
+Considerando que qualquer melhoria de vencimentos representa importantes encargos para o Estado e por isso 6sse beneficio tem de ser pautado pelas circunstâncias do Tesouro; .
+
+Considerando que, por virtude de várias disposições promulgadas posteriormente a 1 de Janeiro de 1918, foram aumentados os vencimentos dos magistrados e a alguns empregados dós referidos estabelecimentos;
+
+Considerando que parte do pessoal dos estabelecimentos de que se trata tem alimentação fornecida pelo Estado, circunstância que em virtude do elevado preço das subsistências representa para o Tesouro um importante aumento de encargos, significando 8sse facto para os beneficiados já um estimável auxílio;
+
+Em nome da Nagão, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Os vencimentos do pessoal dos quadros das Cadeias Nacionais de Lisboa e Coimbra, Cadeias Civis de Lisbua e Pórto, Escolas de Reforma de Lisboa e Porto, Federação Nacional dos Amigos e Defensores das Crianças, Refúgios das Tutorias e Colónias Correcionais e Penais, serão aumentados com 20 por cento, em relação aos empregados dos mesmos quadros que não têm alimentação fornecida pelo Estado, e com 15 por cento os dos que por. lei têm &sse benefício.
+
+Art. 2.º Os magistrados e funcionários que posteriormente a 1 de Janeiro de 1918 tiveram aumento de vencimentos não são abrangidos nas disposições do artigo anterior a não ser que o aumento agora estabelecido represente importância superior ao anteriormente concedido, sendo-lhes nessa hipótese abonada a diferença para a integração da melhoria aqui fixada.
+
+Art. 3.º O Govêrno fica autorizado & abrir os créditos especiais necessários para fazer face aos encargos resultantes da execução do presente decreto, sem observância do disposto no artigo 4.º da lei de 29 de Abril de 1913,
+
+Art. 4.º As disposições dêste decreto entram ém execução em 1 de Julho próximo futuro.
+
+Art. 5.º Fica revogada a legislação em contrário. O Presidento do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Gruvêrno da República, em 10 de Maio de 1919, — João po Canro E Castro SiLva ANTUNES -— Domingos Leite Pereira— António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista — Vitor José de Deus de Macedo Pinto— Xavier da Silva Júnior — Júlio do Patrocinio Martins — João Lopes Sodnes — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães.

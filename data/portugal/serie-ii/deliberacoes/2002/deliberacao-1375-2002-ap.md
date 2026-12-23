@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1375/2002 - AP. - Por deliberação do conselho de administração deste Hospital de 1 de Abril de 2002:
 
-Dr. Delfim Pereira Neto Rodrigues, com a categoria de administrador hospitalar de 1.ª classe do quadro de pessoal deste Hospital - autorizada a prorrogação da licença sem vencimento, por um ano, com efeitos a 1 de Maio de 2002.
+Dr. [nome], com a categoria de administrador hospitalar de 1.ª classe do quadro de pessoal deste Hospital - autorizada a prorrogação da licença sem vencimento, por um ano, com efeitos a 1 de Maio de 2002.
 
 14 de Maio de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

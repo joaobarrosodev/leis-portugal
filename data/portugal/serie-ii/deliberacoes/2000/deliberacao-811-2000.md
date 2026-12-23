@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 811/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 2 de Janeiro de 2000:
 
-Ana Isabel Silva Rodrigues, Carla Alexandra Capela Batista, Carla Anjos Sofio Batista e Sandra Manuela Ramalho Fragoso, técnicas superiores de 2.ª classe de serviço social, a exercer funções, em regime de contrato a termo certo no Centro Regional de Segurança Social do Alentejo, no âmbito do rendimento mínimo garantido - prorrogados os contratos por um ano, com efeitos a partir de 2 de Fevereiro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], técnicas superiores de 2.ª classe de serviço social, a exercer funções, em regime de contrato a termo certo no Centro Regional de Segurança Social do Alentejo, no âmbito do rendimento mínimo garantido - prorrogados os contratos por um ano, com efeitos a partir de 2 de Fevereiro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Junho de 2000. - O Vogal do Conselho Directivo, Carlos Silva Barbas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -1052,11 +1054,11 @@ Pelas associações sindicais:
 
 Pela Federação Nacional dos Médicos:
 
-Mário Jorge dos Santos Neves, presidente da Comissão Executiva.
+[nome], presidente da Comissão Executiva.
 
 Pelo Sindicato Independente dos Médicos:
 
-Fernando Carlos Cabral Lopes Arroz, secretário-geral.
+[nome], secretário-geral.
 
 Depositado em 6 de Outubro de 2009, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela Lei n.º 59/2008, de 11 de Setembro, sob o n.º 2/2009, a fls. 1, do Livro n.º 1.
 

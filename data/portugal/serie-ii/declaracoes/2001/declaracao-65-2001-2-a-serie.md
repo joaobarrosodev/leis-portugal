@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 65/2001 (2.ª série)
 
-Declaração n.º 65/2001 (2.ª série). - Para os devidos efeitos se declara que a Dr.ª Maria Luísa Beirão dos Santos Patrício, candidata ao concurso de provimento para assistente de fisiatria, aberto por aviso publicado no Diário da República, 2.ª série, n.º 303, de 31 de Dezembro de 1999, recusou ser provida no referido lugar, pelo que é retirada da lista de classificação final.
+Declaração n.º 65/2001 (2.ª série). - Para os devidos efeitos se declara que a Dr.ª [nome], candidata ao concurso de provimento para assistente de fisiatria, aberto por aviso publicado no Diário da República, 2.ª série, n.º 303, de 31 de Dezembro de 1999, recusou ser provida no referido lugar, pelo que é retirada da lista de classificação final.
 
 Mais se delara que o concurso referenciado ficou deserto.
 

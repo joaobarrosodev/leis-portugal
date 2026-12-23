@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 213/2026
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., de 22 de julho de 2025, e após conclusão do procedimento concursal comum para ocupação do seguinte posto de trabalho na categoria de farmacêutico assessor sénior da carreira farmacêutica, posição 2, nível 47, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, com a Dr.ª Paula Cristina de Jesus Gouveia Pestana, com efeitos a 28 de novembro de 2025.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., de 22 de julho de 2025, e após conclusão do procedimento concursal comum para ocupação do seguinte posto de trabalho na categoria de farmacêutico assessor sénior da carreira farmacêutica, posição 2, nível 47, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, com a Dr.ª [nome], com efeitos a 28 de novembro de 2025.
 
 23 de fevereiro de 2026. - O Presidente do Conselho de Administração, Prof. Doutor João Pedro Marques Gomes.
 

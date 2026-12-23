@@ -4,7 +4,7 @@ id: pt:dre:1194559:por
 title: Declaração de Rectificação n.º 984/2011
 short_title: null
 summary: Rectificação do júri das provas de doutoramento em Ciências da Informação, especialidade de Sistemas e Tecnologias
-  da Informação, requeridas pelo mestre Pedro Nuno Moreira da Silva
+  da Informação, requeridas pelo mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,23 +87,23 @@ validation:
 
 Declaração de rectificação n.º 984/2011
 
-Por ter sido substituído um elemento do júri das provas de doutoramento em Ciências da Informação, especialidade de Sistemas e Tecnologias da Informação, requeridas pelo mestre Pedro Nuno Moreira da Silva, procede-se à rectificação do aviso n.º 10937/2011, publicado no Diário da República, 2.ª série, n.º 95, de 17 de Maio de 2011:
+Por ter sido substituído um elemento do júri das provas de doutoramento em Ciências da Informação, especialidade de Sistemas e Tecnologias da Informação, requeridas pelo mestre [nome], procede-se à rectificação do aviso n.º 10937/2011, publicado no Diário da República, 2.ª série, n.º 95, de 17 de Maio de 2011:
 
 «Por despacho de 3 de Maio de 2011 do reitor da Universidade Fernando Pessoa, rectificado em 27 de Maio de 2011:
 
-Designados, nos termos do n.º 1 do artigo 9.º do regulamento n.º 306/2008, publicado no Diário da República, 2.ª série, n.º 110, de 9 de Junho de 2008, os membros do júri das provas de doutoramento em Ciências da Informação, especialidade de Sistemas e Tecnologias da Informação, requeridas pelo mestre Pedro Nuno Moreira da Silva:
+Designados, nos termos do n.º 1 do artigo 9.º do regulamento n.º 306/2008, publicado no Diário da República, 2.ª série, n.º 110, de 9 de Junho de 2008, os membros do júri das provas de doutoramento em Ciências da Informação, especialidade de Sistemas e Tecnologias da Informação, requeridas pelo mestre [nome]:
 
 Presidente - Doutor Salvato Vila Verde Pires Trigo, reitor da Universidade Fernando Pessoa.
 
 Vogais:
 
-Doutor Luís Borges Gouveia, professor associado com agregação da Universidade Fernando Pessoa.
+Doutor [nome], professor associado com agregação da Universidade Fernando Pessoa.
 
-Doutor Feliz Ribeiro Gouveia, professor associado da Universidade Fernando Pessoa.
+Doutor [nome], professor associado da Universidade Fernando Pessoa.
 
-Doutor Ramiro Gonçalves, professor auxiliar com agregação da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor auxiliar com agregação da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor Rui Raposo, professor auxiliar da Universidade de Aveiro.»
+Doutor [nome], professor auxiliar da Universidade de Aveiro.»
 
 27 de Maio de 2011. - O Reitor, Salvato Vila Verde Pires Trigo.
 

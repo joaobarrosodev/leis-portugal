@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1832/2010
 
-Por ter havido inexactidão no despacho (extracto) n.º 12070/2010, publicado no Diário da República, 2.ª série, n.º 144, de 27 de Julho de 2010, a p. 40133, rectifica-se que onde se lê «Maria Celeste Sales Moimenta de Carvalho» deve ler-se «Maria Celeste Sales Moimenta de Carvalho Martins».
+Por ter havido inexactidão no despacho (extracto) n.º 12070/2010, publicado no Diário da República, 2.ª série, n.º 144, de 27 de Julho de 2010, a p. [número], rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 31 de Agosto de 2010. - A Subdirectora-Geral, Julieta Nunes.
 

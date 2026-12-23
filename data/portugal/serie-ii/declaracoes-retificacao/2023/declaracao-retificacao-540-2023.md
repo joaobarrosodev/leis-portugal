@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado, com inexatidão, no Diário da República, 2.ª série, n.º 72, de 12 de abril de 2023, o [Despacho (extrato) n.º 4443/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4443-2023-211668494), retifica-se o mesmo, relativo à consolidação definitiva da mobilidade na carreira/categoria de assistente técnico do seguinte trabalhador, pelo que onde se lê:
 
-«[...] Pedro Miguel Silva Garrido,»
+«[...] [nome],»
 
 deve ler-se:
 
-«[...] Pedro Manuel Silva Garrido [...]»
+«[...] [nome] [...]»
 
 27 de junho de 2023. - A Coordenadora do Setor de Administração de Recursos Humanos, Helena Cristina Almeida Andrade Delca.
 

@@ -4,7 +4,7 @@ id: pt:dre:1119832655:por
 title: Deliberação n.º 570/2026
 short_title: null
 summary: Renovação da comissão de serviço no cargo de consultores principais dos sistemas e tecnologias de informação dos
-  especialistas de sistemas e tecnologias de informação Luís Filipe Reis Jorge e Pedro Miguel Bessa Mendes de Brito Serra.
+  especialistas de sistemas e tecnologias de informação [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 570/2026
 
-Em cumprimento do disposto no artigo 4.º da Lei do Trabalho em Funções Públicas, abreviadamente designada por LTFP, aprovada e publicada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e artigos 13.º e 14.º do [Decreto-Lei n.º 88/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2023-222583134), de 10 de outubro, torna-se público que o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P. por Deliberação IMT-CD/2026/468, de 31 de março de 2026, determinou renovar a comissão de serviço no cargo de consultores principais dos sistemas e tecnologias de informação os especialistas de sistemas e tecnologias de informação Luís Filipe Reis Jorge e Pedro Miguel Bessa Mendes de Brito Serra, pelo período de dois anos, com efeitos a 1 de Abril de 2026.
+Em cumprimento do disposto no artigo 4.º da Lei do Trabalho em Funções Públicas, abreviadamente designada por LTFP, aprovada e publicada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e artigos 13.º e 14.º do [Decreto-Lei n.º 88/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2023-222583134), de 10 de outubro, torna-se público que o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P. por Deliberação IMT-CD/2026/468, de 31 de março de 2026, determinou renovar a comissão de serviço no cargo de consultores principais dos sistemas e tecnologias de informação os especialistas de sistemas e tecnologias de informação [nome], pelo período de dois anos, com efeitos a 1 de Abril de 2026.
 
 7 de maio de 2026. - O Conselho Diretivo: João Jesus Caetano, presidente - Pedro Miguel Silva, vogal.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:116695499:por
 title: Regulamento n.º 669/2018
 short_title: null
-summary: Projeto de alteração ao Regulamento «Constância Maior Valor», Ação 4 - Bolsas de Estudo ao Ensino Superior
+summary: Projeto de alteração ao Regulamento «[nome]», Ação 4 - Bolsas de Estudo ao Ensino Superior
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Sérgio Miguel Santos Pereira de Oliveira, Presidente da Câmara Municipal de Constância:
 
-Torna público, que a Câmara Municipal de Constância, em sua reunião ordinária realizada no dia 16 de agosto de 2018, aprovou, por maioria, a Proposta de Alteração ao Regulamento "Constância Maior Valor", Ação 4 - Bolsas de Estudo ao Ensino Superior, pelo que, para efeitos do que determinam os artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o mesmo se encontra em consulta pública, por um período de 30 (trinta) dias, contados a partir da data da publicação no Diário da República.
+Torna público, que a Câmara Municipal de Constância, em sua reunião ordinária realizada no dia 16 de agosto de 2018, aprovou, por maioria, a Proposta de Alteração ao Regulamento "[nome]", Ação 4 - Bolsas de Estudo ao Ensino Superior, pelo que, para efeitos do que determinam os artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o mesmo se encontra em consulta pública, por um período de 30 (trinta) dias, contados a partir da data da publicação no Diário da República.
 
 A Proposta de Alteração em causa está disponível para consulta no Serviço de Atendimento Municipal, sito na Estrada Nacional 3, n.º 13, em Constância, todos os dias úteis, das 09h00 às 12h30 e das 14h00 às 16h30 e no sítio da Internet do Município em www.cm-constancia.pt, devendo os interessados, dirigir, por escrito, as suas sugestões à Câmara Municipal, para a morada supra indicada ou através de correio eletrónico para o endereço geral@cm-constancia.pt, durante o referido período de consulta pública.
 
@@ -106,7 +108,7 @@ Para constar se publica o presente edital e outros de igual teor, que vão ser a
 
 28 de setembro de 2018. - O Presidente da Câmara Municipal, Sérgio Miguel Santos Pereira de Oliveira.
 
-Projeto de alteração ao Regulamento "Constância Maior Valor", Ação 4 - Bolsas de Estudo ao Ensino Superior
+Projeto de alteração ao Regulamento "[nome]", Ação 4 - Bolsas de Estudo ao Ensino Superior
 
 1 - Objeto:
 
@@ -344,7 +346,7 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação nos
 
 22 - Revogação:
 
-É revogada a versão da Ação 4. "Valoriza-te, Valoriza-nos" do Regulamento Constância Maior Valor, aprovada pela Assembleia Municipal na sua sessão de 19.12.2016.
+É revogada a versão da Ação 4. "Valoriza-te, Valoriza-nos" do Regulamento [nome], aprovada pela Assembleia Municipal na sua sessão de 19.12.2016.
 
 28 de setembro de 2018. - O Presidente da Câmara Municipal, Sérgio Miguel Santos Pereira de Oliveira.
 

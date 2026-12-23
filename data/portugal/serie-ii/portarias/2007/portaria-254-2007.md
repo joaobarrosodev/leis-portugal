@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2043767:por
 title: Portaria n.º 254/2007
 short_title: null
-summary: Promoção ao posto de COR do TCOR TINF 018512-E, José Manuel da Silva Moreira Rato
+summary: Promoção ao posto de COR do TCOR TINF [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TINF:
 
 Coronel:
 
-TCOR TINF SUPRA 018512-E, José Manuel da Silva Moreira Rato, DINFA.
+TCOR TINF SUPRA [número], [nome], DINFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TINF 018023-J, Eduardo Manuel Saraiva Monteiro, verificada em 7 de Fevereiro de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TINF [número], [nome], verificada em 7 de Fevereiro de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 7 de Fevereiro de 2007.
 

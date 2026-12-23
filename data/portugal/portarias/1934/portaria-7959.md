@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7959-1934-436194
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7959-1934-436194
+  content_url: https://files.diariodarepublica.pt/1s/1934/12/30500/21672167.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:29:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a58a69481900a20a98881a4f15984c2f1c48d4b1759bcafa2ff3810eb9c241fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:29:45Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7959
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/30500/21672167.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/30500/21672167.pdf)
+
+Pelo diploma legislativo n.º 676, de 24 de Novembro de 1934, do govêrno geral da colónia de Angola, foi determinada a extinção, a partir do dia 1 de Janeiro de 1935, do Depósito de Carros do Estado, que a portaria ministerial n.º 20, de 3 de Setembro de 1932, promulgada na colónia ao abrigo do disposto no artigo 1.º e suas alíneas é 8 2.º do decreto n.º 21:060, de 6 de Abril de 1932, expressamente havia mantido.
+
+Como da extinção do referido Depósito resultaria deminuição efectiva do competente rendimento do Estado previsto no orçamento de receita da colónia, visto que, simultâneamente, não se procurou compensar tal deminuição com a criação de outra receita ou redução efectiva de despesas, o mencionado diploma legislativo constitue infracção do disposto no n.º 6.º do artigo 46.º da Carta Orgânica do Império Colonial Português.
+
+À esta razão de ordem legal outras acrescem que só por si conduziriam à reprovação da providência tomada pelo govêrno da colónia, tais como: os prejuízos que adviriam da dispersão do material, principalmente pela falta de pessoal privativo, competente e habilitado em cada serviço que, com economia, cuidasse da conservação e reparação das viaturas automóveis: maior dispêndio para o Estado na conservação de todos os carros; e o possível.cometimento de abusos que em regra resultam de os serviços disporem de automóveis para seu uso exclusivo.
+
+Por estes fundamentos e emquanto se não estudar a solução definitiva a dar ao problema agora pôsto, solução que abertamente contraria a que o governador geral de Angola defendia em 1932, ao conseguir fazer vingar a donirina que levou à publicação da portaria ministerial n.º 20:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 13.º e seus parágrafos da Carta Orgânica do Império Colonial Português, rejeitar o diploma legislativo n.º 676 da colónia de Ángola, publicado no Boletim Oficial n.º 47, de 24 de Novembro de 1934, por infringir o disposto no n.º 6.º do artigo 46.º da referida Carta Orgânica.
+
+Para ser publicada no «Boletim Oficial» da colónia de Angola.
+
+Ministério das Colónias, 29 de Dezembro de 1934. — O Ministro das Colónias, Armindo Rodrigues Monteiro.

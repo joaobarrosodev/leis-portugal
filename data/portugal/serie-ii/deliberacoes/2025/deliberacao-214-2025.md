@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,9 +131,9 @@ No Presidente do Conselho de Administração, Engenheiro Vítor Rui Gomes Fialho
 
 1.9 - É autorizada a subdelegação das competências ora delegadas nos responsáveis pelos serviços referidos no n.º 1;
 
-1.10 - Nas ausências e impedimentos será substituído pelo Dr. António Henriques Martins Guerreiro.
+1.10 - Nas ausências e impedimentos será substituído pelo Dr. [nome].
 
-No Vogal Executivo, Prof. António Henriques Martins Guerreiro:
+No Vogal Executivo, Prof. [nome]:
 
 2 - A responsabilidade, sem prejuízo das competências próprias que lhe estão atribuídas pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, dos Serviços de Aprovisionamento e Logística, Serviços Farmacêuticos, Serviço de Gestão Financeira, Serviço de Gestão Hoteleira, Serviço de Planeamento e Controlo de Gestão, Serviço de Esterilização Centralizada e Tratamento de Resíduos, comissão de gestão do património incluindo a competência para:
 
@@ -171,9 +173,9 @@ No Vogal Executivo, Prof. António Henriques Martins Guerreiro:
 
 2.18 - É autorizada a subdelegação das competências ora delegadas nos responsáveis pelos serviços referidos no n.º 2;
 
-2.19 - Nas ausências e impedimentos será substituído pela Dr.ª Maria do Céu da Cruz Canhão.
+2.19 - Nas ausências e impedimentos será substituído pela Dr.ª [nome].
 
-Na Vogal Executiva, Dr.ª Maria do Céu da Cruz Canhão:
+Na Vogal Executiva, Dr.ª [nome]:
 
 3 - A responsabilidade, sem prejuízo das competências próprias que lhe estão atribuídas pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto pelo Serviço de Gestão Arquivo e Transporte, Serviço de Consulta Externa, Serviço de Gestão da Produção, Serviço de Gestão de Recursos Humanos, Serviço de Medicina no trabalho, Serviço de Segurança, Serviço de Investigação Formação e Ensino, e conselho coordenador da avaliação do desempenho das carreiras do regime geral, incluindo a competência para:
 
@@ -233,9 +235,9 @@ Na Vogal Executiva, Dr.ª Maria do Céu da Cruz Canhão:
 
 3.28 - É autorizada a subdelegação das competências ora delegadas nos responsáveis pelos serviços e unidades referidos no n.º 3;
 
-Nas ausências e impedimentos será substituído pelo Dr. António Henriques Martins Guerreiro.
+Nas ausências e impedimentos será substituído pelo Dr. [nome].
 
-Na Diretora Clínica dos cuidados de saúde hospitalares, Dr.ª Maria Luísa Pacifico Rebocho:
+Na Diretora Clínica dos cuidados de saúde hospitalares, Dr.ª [nome]:
 
 4 - A responsabilidade, sem prejuízo das competências próprias que lhe estão atribuídas pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de Agosto, pelos serviços clínicos, incluindo serviço de bloco operatório, unidade de cirurgia do ambulatório, unidade de consulta externa, unidade de hospital de dia polivalente, unidade de gestão do doente crónico complexo, serviço integrado de cuidados paliativos, comissão de ética, comissão de humanização, comissão de integração de cuidados de saúde, comissão de farmácia e terapêutica, comissão de qualidade e segurança do doente, unidade local do programa de prevenção e controlo de infeção e resistência antimicrobianos, comissão de coordenação oncológica, comissão transfusional, comissão técnica de certificação de interrupção da gravidez, núcleo hospitalar de apoio a crianças e jovens em risco, equipa de emergência medica intra-hospitalar, comissão local de informatização clínica, comissão de emergência e catástrofe, comissão de prevenção e tratamento de feridas, comissão para a promoção de aleitamento materno, promotor interno de telemedicina, equipa de gestão de altas, núcleo da triagem de Manchester, viatura médica de emergência e reanimação, conselho técnico dos técnicos superiores de diagnóstico e terapêutica, conselho coordenador da avaliação do pessoal médico, gabinete de codificação médica, serviço de nutrição, serviço de psicologia, serviço de internato médico dos CSH e estrutura de apoio à direção clínica.
 
@@ -281,7 +283,7 @@ As responsabilidades relativas ao pessoal médico e técnicos superiores de diag
 
 4.20 - É autorizada a subdelegação das competências ora delegadas nos diretores de serviço e adjuntos da direção clínica.
 
-No Diretor Clínico dos Cuidados de Saúde Primários, Dr. Nuno Jacinto Frederico Montalvão Cardoso:
+No Diretor Clínico dos Cuidados de Saúde Primários, Dr. [nome]:
 
 5 - A responsabilidade, sem prejuízo das competências próprias que lhe estão atribuídas pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de Agosto, pelos serviços clínicos, incluindo, equipa de intervenção precoce, unidade de gestão do doente crónico complexo, serviço integrado de cuidados paliativos, comissão de ética, comissão de integração de cuidados de saúde, comissão de qualidade e segurança do doente, unidade local do programa de prevenção e controlo de infeção e resistência antimicrobianos, comissão de coordenação oncológica, comissão para a promoção de aleitamento materno, promotor interno de telemedicina, equipa de prevenção de violência em adultos, grupo operativo institucional da violência contra os profissionais de saúde no local de trabalho, conselho técnico dos técnicos superiores de diagnóstico e terapêutica, conselho coordenador da avaliação do pessoal médico, serviço de nutrição, serviço de psicologia, serviço de internato médico dos CSP e estrutura de apoio à direção clínica.
 
@@ -325,7 +327,7 @@ As responsabilidades relativas ao pessoal médico, técnicos superiores de diagn
 
 5.19 - É autorizada a subdelegação das competências ora delegadas nos diretores de serviço/coordenadores e adjuntos da direção clínica.
 
-No Enfermeiro Diretor, Enf. José Manuel Lúcio Chora:
+No Enfermeiro Diretor, Enf. [nome]:
 
 6 - A responsabilidade, sem prejuízo das competências próprias que lhe estão atribuídas pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto pelos serviços de enfermagem, serviços gerais, comissão de abate de espólios, conselho coordenador da avaliação do desempenho de enfermagem, grupo de auditoria de enfermagem e estrutura de apoio à direção de enfermagem.
 
@@ -359,7 +361,7 @@ As responsabilidades nas áreas do pessoal de enfermagem e do pessoal dos servi�
 
 6.14 - É autorizada a subdelegação das competências ora delegadas ao pessoal de chefia de enfermagem e dos serviços gerais e adjuntos do enfermeiro diretor.
 
-7 - São delegadas na Administradora Hospitalar, Dr.ª Ana Maria Silvestre Duarte, as responsabilidades das áreas de administração de todos os serviços/unidades/centros de referência/centros de responsabilidade do departamento cirurgia e anestesiologia, bloco operatório e cirurgia do ambulatório, serviços farmacêuticos, serviço de esterilização centralizada, competindo em especial:
+7 - São delegadas na Administradora Hospitalar, Dr.ª [nome], as responsabilidades das áreas de administração de todos os serviços/unidades/centros de referência/centros de responsabilidade do departamento cirurgia e anestesiologia, bloco operatório e cirurgia do ambulatório, serviços farmacêuticos, serviço de esterilização centralizada, competindo em especial:
 
 7.1 - Preparar a proposta de contratualização interna em articulação com o serviço de gestão da produção;
 
@@ -369,7 +371,7 @@ As responsabilidades nas áreas do pessoal de enfermagem e do pessoal dos servi�
 
 7.4 - Exercer outras competências que lhe venham a ser delegadas pelos órgãos de gestão.
 
-8 - São delegadas no Administrador Hospitalar, Dr. Hugo Miguel Lobato Quintino, as responsabilidades das áreas de administração de todos os serviços/unidades/centros de referência/centros de responsabilidade do departamento médico, e do hospital dia polivalente e o Serviço de Gestão da Produção. No âmbito dos departamentos/centros de responsabilidade compete em especial:
+8 - São delegadas no Administrador Hospitalar, Dr. [nome], as responsabilidades das áreas de administração de todos os serviços/unidades/centros de referência/centros de responsabilidade do departamento médico, e do hospital dia polivalente e o Serviço de Gestão da Produção. No âmbito dos departamentos/centros de responsabilidade compete em especial:
 
 8.1 - Preparar a proposta de contratualização interna no âmbito do Serviço de Gestão de Produção em articulação com o Serviço de Planeamento e controlo de gestão;
 
@@ -379,7 +381,7 @@ As responsabilidades nas áreas do pessoal de enfermagem e do pessoal dos servi�
 
 8.4 - Exercer outras competências que lhe venham a ser delegadas pelos órgãos de gestão.
 
-9 - São delegadas no Administrador Hospitalar, Dr. Pedro Miguel da Silva Pacheco, as responsabilidades das áreas de administração dos serviços/unidades/centros de referência/centros de responsabilidade do departamento da mulher e criança, serviço de nutrição e dietética, serviços hoteleiros, lavagem e tratamento de roupas, higiene e limpeza, serviços de vigilância e segurança, no âmbito dos departamentos/centros de responsabilidade compete em especial:
+9 - São delegadas no Administrador Hospitalar, Dr. [nome], as responsabilidades das áreas de administração dos serviços/unidades/centros de referência/centros de responsabilidade do departamento da mulher e criança, serviço de nutrição e dietética, serviços hoteleiros, lavagem e tratamento de roupas, higiene e limpeza, serviços de vigilância e segurança, no âmbito dos departamentos/centros de responsabilidade compete em especial:
 
 9.1 - Preparar a proposta de contratualização interna em articulação com o serviço de gestão da produção;
 
@@ -389,7 +391,7 @@ As responsabilidades nas áreas do pessoal de enfermagem e do pessoal dos servi�
 
 9.4 - Exercer outras competências que lhe venham a ser delegadas pelos órgãos de gestão.
 
-10 - São delegadas na Administradora Hospitalar, Dr.ª Maria Margarida Sanches Caroço, as seguintes responsabilidades e competências:
+10 - São delegadas na Administradora Hospitalar, Dr.ª [nome], as seguintes responsabilidades e competências:
 
 10.1 - A responsabilidade da área de administração dos serviços/unidades/centros de referência/centros de responsabilidade do departamento dos MCDT’S e do departamento de psiquiatria e saúde mental;
 
@@ -403,7 +405,7 @@ As responsabilidades nas áreas do pessoal de enfermagem e do pessoal dos servi�
 
 10.6 - Assinar os termos de responsabilidade relativos a deslocações de utentes a outras unidades de saúde para efeitos da realização de atos ou exames que a Unidade Local de Saúde do Alentejo Central, E. P. E., não possa prestar ou não o possa fazer atempadamente.
 
-11 - São delegadas na Administradora Hospitalar, Dr.ª Paula Cristina Castilho Correia, as seguintes responsabilidades e competências:
+11 - São delegadas na Administradora Hospitalar, Dr.ª [nome], as seguintes responsabilidades e competências:
 
 11.1 - A responsabilidade da área de administração dos serviços/unidades/centros de referência/centros de responsabilidade do departamento urgência e medicina intensiva, e ainda, o gabinete da qualidade.
 
@@ -415,7 +417,7 @@ As responsabilidades nas áreas do pessoal de enfermagem e do pessoal dos servi�
 
 11.5 - Exercer outras competências que lhe venham a ser delegadas pelos órgãos de gestão.
 
-12 - São delegadas no Administrador Hospitalar, Dr. João Pedro Carrageta Assunção, as seguintes responsabilidades e competências:
+12 - São delegadas no Administrador Hospitalar, Dr. [nome], as seguintes responsabilidades e competências:
 
 12.1 - A responsabilidade da área de administração dos serviços/unidades/centros de referência/centros de responsabilidade do departamento de Intervenção Cérebro-Cardiovascular; A responsabilidade da área de administração e coordenação do Gabinete de Planeamento e Controlo de Gestão e da Unidade Local de Gestão do Acesso (ULGA).
 
@@ -497,7 +499,7 @@ O Presidente do Conselho de Administração, Eng. Vítor Rui Gomes Fialho, subde
 
 2.1.6 - Propor e informar sobre a realização de horas extraordinárias.
 
-O Vogal Executivo do Conselho de Administração, Prof. António Henriques Martins Guerreiro, subdelega as seguintes responsabilidades e competências:
+O Vogal Executivo do Conselho de Administração, Prof. [nome], subdelega as seguintes responsabilidades e competências:
 
 1 - No Diretor do Serviço de Gestão Financeira:
 
@@ -549,7 +551,7 @@ O Vogal Executivo do Conselho de Administração, Prof. António Henriques Marti
 
 2.1.11 - Proceder à prática dos atos consequentes ao ato de autorização de escolha e início do procedimento.
 
-A Vogal Executiva do Conselho de Administração, Dr.ª Maria do Céu da Cruz Canhão, subdelega as seguintes responsabilidades e competências:
+A Vogal Executiva do Conselho de Administração, Dr.ª [nome], subdelega as seguintes responsabilidades e competências:
 
 1 - No Diretor do Serviço de Gestão do Arquivo e Transportes
 
@@ -621,19 +623,19 @@ A Vogal Executiva do Conselho de Administração, Dr.ª Maria do Céu da Cruz Ca
 
 2.1.18 - Gerir o processo de avaliação do desempenho dos profissionais das carreiras do regime geral.
 
-A Diretora Clínica dos Cuidados de Saúde Hospitalares, Dr.ª Maria Luísa Pacifico Rebocho, subdelega as seguintes responsabilidades e competências:
+A Diretora Clínica dos Cuidados de Saúde Hospitalares, Dr.ª [nome], subdelega as seguintes responsabilidades e competências:
 
 1 - Nos Diretores/Coordenadores de Departamento/Serviço/Unidade dos Serviços Clínicos dos CSH
 
 1.1 - O controlo da assiduidade dos médicos e técnicos superiores de diagnóstico e terapêutica.
 
-O Diretor Clínico dos Cuidados de Saúde Primários, Dr. Nuno Jacinto Frederico Montalvão Cardoso, subdelega as seguintes responsabilidades e competências:
+O Diretor Clínico dos Cuidados de Saúde Primários, Dr. [nome], subdelega as seguintes responsabilidades e competências:
 
 1 - Nos Diretores/Coordenadores de Departamento/Serviço/Unidade dos Serviços Clínicos dos CSP
 
 1.1 - O controlo da assiduidade dos médicos, técnicos superiores de diagnóstico e terapêutica e assistentes técnicos.
 
-O Enfermeiro Diretor, Enf. José Manuel Lúcio Chora, subdelega as seguintes responsabilidades e competências:
+O Enfermeiro Diretor, Enf. [nome], subdelega as seguintes responsabilidades e competências:
 
 1 - Nos Adjuntos dos Cuidados de Saúde Hospitalares e Cuidados de Saúde Primários
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Regimento do Conselho Científico da Faculdade de Ciências Médicas da Universi
 
 Consagrada a autonomia das universidades, com a [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, a Universidade Nova de Lisboa elaborou e aprovou os seus Estatutos, os quais entraram em vigor pelo [Despacho Normativo n.º 61/89](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-1989-619697), de 6 de Julho.
 
-Em conformidade com o artigo 40.º do referido diploma, o reitor J. A. Esperança Pina homologou os Estatutos da Faculdade de Ciências Médicas pelo despacho reitoral n.º 2/90, de 22 de Março. O Regulamento do Conselho Científico foi elaborado de acordo com as competências do conselho científico [artigo 32.º, n.º 1, alínea a)].
+Em conformidade com o artigo 40.º do referido diploma, o reitor [nome] homologou os Estatutos da Faculdade de Ciências Médicas pelo despacho reitoral n.º 2/90, de 22 de Março. O Regulamento do Conselho Científico foi elaborado de acordo com as competências do conselho científico [artigo 32.º, n.º 1, alínea a)].
 
-O Secretário de Estado da Educação, P. M. Gonçalves Loudie, ao abrigo do disposto na alínea a) do n.º 2 do artigo 3.º da Lei da Autonomia das Universidades ([Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro), homologou a primeira alteração aos Estatutos da Universidade Nova de Lisboa pelo Despacho Normativo, do Ministério da Educação, n.º 35/2001, de 31 de Julho.
+O Secretário de Estado da Educação, [nome], ao abrigo do disposto na alínea a) do n.º 2 do artigo 3.º da Lei da Autonomia das Universidades ([Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro), homologou a primeira alteração aos Estatutos da Universidade Nova de Lisboa pelo Despacho Normativo, do Ministério da Educação, n.º 35/2001, de 31 de Julho.
 
-Sob proposta da Faculdade de Ciências Médicas da Universidade Nova de Lisboa e colhido o parecer favorável da secção permanente do senado, nos termos do n.º 2 do artigo 34.º dos Estatutos da Universidade Nova de Lisboa, o reitor Leopoldo J. M. Guimarães, através do aviso n.º 5820/2004 (2.ª série), de 26 de Abril, homologou as alterações aos Estatutos da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+Sob proposta da Faculdade de Ciências Médicas da Universidade Nova de Lisboa e colhido o parecer favorável da secção permanente do senado, nos termos do n.º 2 do artigo 34.º dos Estatutos da Universidade Nova de Lisboa, o reitor [nome], através do aviso n.º 5820/2004 (2.ª série), de 26 de Abril, homologou as alterações aos Estatutos da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
 O actual Estatuto da Faculdade de Ciências Médicas da Universidade Nova de Lisboa, na sua alínea a) do n.º 1 do artigo 24.º, permite a elaboração e aprovação do Regimento do Conselho Científico, que substituirá o actual Regulamento do Conselho Científico.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1703/2001 - AP. - Por deliberação do conselho de administração de 22 de Agosto de 2001:
 
-Marco Paulo Soares Coelho, Maria Eugénia Moura Rodrigues e Zelinda Maria Vaia Narciso Castanheira - nomeados, após concurso interno de acesso limitado, técnicos de 1.ª classe de radiologia, do quadro deste Hospital, a partir da data da aceitação no novo lugar. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome] - nomeados, após concurso interno de acesso limitado, técnicos de 1.ª classe de radiologia, do quadro deste Hospital, a partir da data da aceitação no novo lugar. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 27 de Agosto de 2001. - O Director, Alfredo Lacerda Cabral.

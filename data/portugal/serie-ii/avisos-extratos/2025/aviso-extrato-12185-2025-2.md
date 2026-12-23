@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,6 +113,6 @@ Abertura de procedimento concursal para ingresso na categoria de Assistente Hosp
 
 4 - Os requisitos, a composição do júri, critérios e parâmetros de avaliação e outras informações de interesse para a apresentação das candidaturas e para o desenvolvimento do procedimento concursal, constam de ata afixada no expositor do Serviço de Recursos Humanos da ULSCB, de publicação para consulta na BEP, na página da intranet e na página da ULSCB, E. P. E., acessível em http://www.ulscb.min-saude.pt, a partir do dia seguinte à data da publicação do presente extrato no Diário da República.
 
-7 de maio de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. José António Basílio.
+7 de maio de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. [nome].
 
 319022707

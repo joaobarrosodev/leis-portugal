@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Declaração de rectificação n.º 1732/2009
 
-Procede-se à rectificação do aviso n.º 12110/2009 de 09 de Julho, para que nele conste o nome do docente João Manuel Domingues Palhares.
+Procede-se à rectificação do aviso n.º 12110/2009 de 09 de Julho, para que nele conste o nome do docente [nome].
 
 Assim, onde se lê: "..., foi conferida posse ao docente, com a categoria de Professor Titular, ..."
 
 Deve ler-se:
 
-"..., foi conferida posse ao docente João Manuel Domingues Palhares, com a categoria de Professor Titular,..."
+"..., foi conferida posse ao docente [nome], com a categoria de Professor Titular,..."
 
 13 de Julho de 2009. - A Presidente do Conselho Geral Transitório, Aida Maria da Cunha Verde Afonso.
 

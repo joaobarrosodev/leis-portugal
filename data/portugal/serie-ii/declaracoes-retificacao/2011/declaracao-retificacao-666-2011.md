@@ -4,7 +4,7 @@ id: pt:dre:1827290:por
 title: Declaração de Rectificação n.º 666/2011
 short_title: null
 summary: Rectifica o despacho n.º 28 543/2008, publicado no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2008,
-  da classificação profissional da docente Adelina Manuela Brites Gouveia Martins
+  da classificação profissional da docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 666/2011
 
-Por ter sido publicado com inexactidão o despacho n.º 28 543/2008, no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2008, no que respeita à classificação profissional atribuída à docente Adelina Manuela Brites Gouveia Martins, rectifica-se que onde se lê «Grupo de recrutamento 530» deve ler-se «Grupo de recrutamento 600».
+Por ter sido publicado com inexactidão o despacho n.º 28 543/2008, no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2008, no que respeita à classificação profissional atribuída à docente [nome], rectifica-se que onde se lê «Grupo de recrutamento 530» deve ler-se «Grupo de recrutamento 600».
 
 30 de Março de 2011. - O Director-Geral, Mário Agostinho Alves Pereira.
 

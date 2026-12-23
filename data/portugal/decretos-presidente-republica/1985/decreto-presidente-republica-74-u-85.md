@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:226264:por
 title: Decreto do Presidente da República n.º 74-U/85
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Mariana Baldé, ou Mariana Baldé Pereira
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome], ou [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Mariana Baldé, ou a Mariana Baldé Pereira, de 26 anos de idade, no processo n.º 3629 da 2.ª Secção do 2.º Juízo do Tribunal Judicial de Vila Nova de Gaia, é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], ou a [nome], de 26 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal Judicial de Vila Nova de Gaia, é revogada por indulto.
 
 Assinado em 21 de Dezembro de 1985.
 

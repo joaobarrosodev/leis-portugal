@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ Insolvência de pessoa singular (apresentação)
 
 Processo n.º 1241/11.0TJLSB
 
-Insolvente: Carlos Manuel de Jesus Garcês.
+Insolvente: [nome].
 
 Credores: Barclays Bank PLC e outros.
 
-No 3.º Juízo Cível de Lisboa, 3.ª Secção de Lisboa, no dia 26 de Setembro de 2011, por despacho foi ordenada a rectificação do anúncio n.º 12438/2011, publicado no Diário da República, 2.ª série, n.º 167, de 31 de Agosto de 2011, no que respeita aos números de identificação civil e fiscal do insolvente Carlos Manuel de Jesus Garcês, o qual é portador do bilhete de identidade n.º 2175741 e contribuinte fiscal n.º 116723246.
+No 3.º Juízo Cível de Lisboa, 3.ª Secção de Lisboa, no dia 26 de Setembro de 2011, por despacho foi ordenada a rectificação do anúncio n.º 12438/2011, publicado no Diário da República, 2.ª série, n.º 167, de 31 de Agosto de 2011, no que respeita aos números de identificação civil e fiscal do insolvente [nome], o qual é portador do bilhete de identidade n.º [número] e contribuinte fiscal n.º [número].
 
-10 de Outubro de 2011. - A Juíza de Direito, Paula Ferreira Martins. - O Oficial de Justiça, Frederico Duarte Louro.
+10 de Outubro de 2011. - A Juíza de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 305215228

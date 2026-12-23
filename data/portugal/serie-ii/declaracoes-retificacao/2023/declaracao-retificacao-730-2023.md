@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Torna-se público que, tendo-se verificado que o [Aviso (extrato) n.º 17495/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/17495-2023-221459232), publicado no Diário da República, 2.ª série, n.º 176, de 11 de setembro de 2023, relativo ao recrutamento por mobilidade na categoria ou mobilidade intercarreiras ou intercategorias de um especialista de informática, grau 1, nível 2, para o exercício de funções no Serviço de Informática e Redes de Comunicação, apresenta um lapso na indicação do nome do presidente deste Instituto, procede-se assim à seguinte retificação:
 
-Onde se lê «O Presidente do ISEL, Prof. Doutor Jorge Manuel Peixoto do Nascimento.» deve ler-se «O Presidente do ISEL, Prof. Doutor José Manuel Peixoto do Nascimento.»
+Onde se lê «O Presidente do ISEL, Prof. [nome].» deve ler-se «O Presidente do ISEL, Prof. [nome].»
 
 12 de setembro de 2023. - O Presidente do ISEL, Prof. Doutor José Manuel Peixoto do Nascimento.
 

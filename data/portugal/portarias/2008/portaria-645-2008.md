@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:454493:por
 title: Portaria n.º 645/2008
 short_title: null
-summary: Concessiona, pelo período de 10 anos, a Ismael Mendonça Vieira a zona de caça turística da Herdade do Rio Seco dos
-  Marmelos, englobando um prédio rústico sito na freguesia de Odivelas, município de Ferreira do Alentejo (processo n.º 4842-DGRF)
+summary: Concessiona, pelo período de 10 anos, a [nome] a zona de caça turística da Herdade do Rio Seco dos Marmelos, englobando
+  um prédio rústico sito na freguesia de Odivelas, município de Ferreira do Alentejo (processo n.º 4842-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Ferreira do Alentejo:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 10 anos, renovável automaticamente por um único e igual período, a Ismael Mendonça Vieira, com o número de identificação fiscal 162879563 e sede na Avenida das Forças Armadas, 51-B, 6.º, esquerdo, 1600-077 Lisboa, a zona de caça turística da Herdade do Rio Seco dos Marmelos (processo n.º 4842-DGRF), englobando um prédio rústico sito na freguesia de Odivelas, município de Ferreira do Alentejo, com a área de 318 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 10 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade do Rio Seco dos Marmelos (processo n.º 4842-DGRF), englobando um prédio rústico sito na freguesia de Odivelas, município de Ferreira do Alentejo, com a área de 318 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Portaria n.º 290/2002 (2.ª série). - Por portaria de 22 de Janeiro de 2002 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o seguinte militar:
 
-TCOR INF (RES) (42170659) Rui Manuel Tavares Teixeira.
+TCOR INF (RES) ([número]) [nome].
 
 Com a aplicação da citada lei compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -113,7 +115,7 @@ Tenente-coronel, com a antiguidade de 22 de Agosto de 1983;
 
 Coronel, com a antiguidade de 15 de Março de 1989.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de infantaria (50181511) Álvaro Bastos Miranda e à direita do coronel de infantaria (50993511) Eduardo Alberto de Veloso e Matos.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de infantaria ([número]) [nome] e à direita do coronel de infantaria ([número]) [nome].
 
 Transitou para a situação de reserva desde 6 de Junho de 1994 e foi desligado da efectividade do serviço desde 1 de Agosto de 1997. Regressou à efectividade do serviço desde 1 de Janeiro de 1998, desligando-se do mesmo desde 1 de Janeiro de 2000.
 

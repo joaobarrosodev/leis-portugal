@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ Assim:
 
 Manda o Governo, pela Secretária de Estado do Orçamento e pelo Secretário de Estado da Saúde, ao abrigo dos poderes delegados pelo [Despacho n.º 7473/2022](https://diariodarepublica.pt/dr/detalhe/despacho/7473-2022-184687795), publicado no Diário da República, 2.ª série, n.º 114, de 14 de junho de 2022, retificado pela [Declaração de Retificação n.º 594/2022](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/594-2022-185762185), publicada no Diário da República, 2.ª série, n.º 130, de 7 de julho de 2022, alterado e aditado pelo [Despacho n.º 2869/2023](https://diariodarepublica.pt/dr/detalhe/despacho/2869-2023-208087602), publicado no Diário da República, 2.ª série, n.º 44, de 2 de março de 2023, e pelo [Despacho n.º 12167/2022](https://diariodarepublica.pt/dr/detalhe/despacho/12167-2022-202294062), publicado no Diário da República, 2.ª série, n.º 201, de 18 de outubro de 2022, bem como do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, alterado e republicado pelo [Decreto-Lei n.º 99/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), de 2 de junho, o seguinte:
 
-1 - Fica o Centro Hospitalar do Oeste, E. P. E. autorizado a assumir um encargo plurianual até ao montante de 258 661,63 (euro) (duzentos e cinquenta e oito mil, seiscentos e sessenta e um euros e sessenta e três cêntimos), a que acresce IVA à taxa legal em vigor, referente à Aquisição de Medicamentos Anti-infeciosos Exceto Antivíricos e Antifúngicos.
+1 - Fica o Centro Hospitalar do Oeste, E. P. E. autorizado a assumir um encargo plurianual até ao montante de 258 661,63 (euro) (duzentos e cinquenta e oito mil, seiscentos e sessenta e um euros e sessenta e três cêntimos), a que acresce IVA à taxa legal em vigor, referente à Aquisição de Medicamentos [nome].
 
 2 - Os encargos resultantes do contrato não excederão, em cada ano económico, as seguintes importâncias:
 

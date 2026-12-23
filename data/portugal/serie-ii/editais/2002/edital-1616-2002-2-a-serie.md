@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Edital n.º 1616/2002 (2.ª série)
 
-Edital n.º 1616/2002 (2.ª série). - Fica notificada Sónia Bianchi da Camara (cédula profissional n.º 7591 P), advogada na comarca do Porto, que, por despacho de 4 de Dezembro de 2002 do bastonário da Ordem dos Advogados, e ao abrigo do disposto no artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, alterado e republicado pela [Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841), de 20 de Julho, e no artigo 10.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, publicado no Diário da República, 2.ª série, n.º 139, de 19 de Junho de 2002, fica suspensa do exercício da advocacia, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 1616/2002 (2.ª série). - Fica notificada [nome] (cédula profissional n.º [número]), advogada na comarca do Porto, que, por despacho de 4 de Dezembro de 2002 do bastonário da Ordem dos Advogados, e ao abrigo do disposto no artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, alterado e republicado pela [Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841), de 20 de Julho, e no artigo 10.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, publicado no Diário da República, 2.ª série, n.º 139, de 19 de Junho de 2002, fica suspensa do exercício da advocacia, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 4 de Dezembro de 2002. - O Bastonário, José Miguel Júdice.

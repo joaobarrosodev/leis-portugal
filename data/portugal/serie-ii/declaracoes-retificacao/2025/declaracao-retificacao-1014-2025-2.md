@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 1014/2025/2
 
-Marilyn Zacarias Figueiredo, com competências delegadas pelo Despacho n.º dc01/2021, de 19/10/2021, torna público que no [Aviso (extrato) n.º 26220/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/26220-2025-940848223), publicado no Diário da República, 2.ª série, n.º 202, de 20 de outubro de 2025, abertura de procedimento concursal comum n.º 13/2025 para preenchimento de um posto de trabalho na categoria de assistente operacional da carreira de assistente operacional, publicitado na bolsa de emprego público com o código de oferta OE202510/0672, de 20/10/2025, se procede à seguinte retificação:
+[nome], com competências delegadas pelo Despacho n.º dc01/2021, de 19/10/2021, torna público que no [Aviso (extrato) n.º 26220/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/26220-2025-940848223), publicado no Diário da República, 2.ª série, n.º 202, de 20 de outubro de 2025, abertura de procedimento concursal comum n.º 13/2025 para preenchimento de um posto de trabalho na categoria de assistente operacional da carreira de assistente operacional, publicitado na bolsa de emprego público com o código de oferta OE202510/0672, de 20/10/2025, se procede à seguinte retificação:
 
 Onde se lê, no n.º 3:
 

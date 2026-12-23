@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ Assim, ponderado o referido normativo, a especificidade dos serviços a prestar 
 
 Para constar e devidos efeitos se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos deste município de Gondomar.
 
-E eu, Manuela Ferreira Bessa, chefe da Repartição da Divisão dos Serviços Administrativos, o subscrevo.
+E eu, [nome], chefe da Repartição da Divisão dos Serviços Administrativos, o subscrevo.
 
 21 de Setembro de 2004. - O Presidente da Câmara, Valentim dos Santos de Loureiro.

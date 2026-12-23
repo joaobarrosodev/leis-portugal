@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 112/2010
 
-Por ter saído com inexactidão o despacho n.º 25012/2009, publicado no Diário da República, 2.ª série, n.º 222, de 16 de Novembro de 2009, rectifica-se que onde se lê «licenciada Maria Isabel Veiga Simão Fernandes, para o cargo de Chefe de Divisão de Avaliações e Inspecções» deve ler-se «licenciada Maria Isabel Veiga Simão Fernandes, para o cargo de chefe de divisão de Avaliações e Inspecções Patrimoniais».
+Por ter saído com inexactidão o despacho n.º 25012/2009, publicado no Diário da República, 2.ª série, n.º 222, de 16 de Novembro de 2009, rectifica-se que onde se lê «licenciada [nome], para o cargo de Chefe de Divisão de Avaliações e Inspecções» deve ler-se «licenciada [nome], para o cargo de chefe de divisão de Avaliações e Inspecções Patrimoniais».
 
 9 de Dezembro de 2009. - A Directora de Serviços de Gestão de Recursos, Rosa Raposeiro.
 

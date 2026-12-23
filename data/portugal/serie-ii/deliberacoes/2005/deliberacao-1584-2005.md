@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ validation:
 
 Deliberação n.º 1584/2005. - Por deliberação de 18 de Outubro de 2005 do conselho de administração deste Centro, foi autorizada a acumulação de funções privadas, nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, aos seguintes médicos do quadro deste Centro:
 
-Carlos Manuel Amaral da Cruz, assistente graduado de cirurgia.
+[nome], assistente graduado de cirurgia.
 
-Daniel Pereira da Silva, director e chefe de serviço de ginecologia.
+[nome], director e chefe de serviço de ginecologia.
 
-Elizabeth Ordens Castelo Branco, assistente de ginecologia.
+[nome] Castelo Branco, assistente de ginecologia.
 
-José Manuel de Castro da Silva Couto, chefe de serviço de ginecologia.
+[nome], chefe de serviço de ginecologia.
 
-Mário José Morgado dos Reis, assistente graduado de urologia.
+[nome], assistente graduado de urologia.
 
 10 de Novembro de 2005. - O Administrador Hospitalar, Carlos Gante.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 553/2022
 
-Torna-se público que, por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P., proferida em sessão de 25 de março de 2022, Dino Almeida Simão, técnico superior, designado, em regime de substituição, no cargo de Chefe do Gabinete de Administração da Delegação do Centro do INMLCF, I. P., com efeitos a 1 de abril de 2022, nos termos do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, e da alínea b) do n.º 3 da [Deliberação n.º 1217/2014](https://diariodarepublica.pt/dr/detalhe/deliberacao/1217-2014-25680624), publicada no Diário da República, 2.ª série, n.º 109, de 6 de junho, na observância dos requisitos legais exigidos para o provimento do cargo, por se considerar ser possuidor do perfil pretendido para o exercício do cargo, conforme decorre do respetivo currículo académica e profissional.
+Torna-se público que, por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P., proferida em sessão de 25 de março de 2022, [nome], técnico superior, designado, em regime de substituição, no cargo de Chefe do Gabinete de Administração da Delegação do Centro do INMLCF, I. P., com efeitos a 1 de abril de 2022, nos termos do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, e da alínea b) do n.º 3 da [Deliberação n.º 1217/2014](https://diariodarepublica.pt/dr/detalhe/deliberacao/1217-2014-25680624), publicada no Diário da República, 2.ª série, n.º 109, de 6 de junho, na observância dos requisitos legais exigidos para o provimento do cargo, por se considerar ser possuidor do perfil pretendido para o exercício do cargo, conforme decorre do respetivo currículo académica e profissional.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 
@@ -99,58 +101,6 @@ Torna-se público que, por deliberação do Conselho Diretivo do Instituto Nacio
 
 Nota Curricular
 
-Nome: Dino Almeida Simão.
-
-Formação Académica:
-
-Licenciatura em Solicitadoria e Administração (ISCAC 2010);
-
-Frequência do 3.º ano da Licenciatura em Contabilidade e Auditoria (ISCAC 2006).
-
-Experiência Profissional relevante:
-
-Desde maio de 2017 até ao presente - Técnico Superior na Divisão de Recursos Humanos do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P. (INMLCF);
-
-De maio 2016 a abril de 2017 - Técnico Superior no Gabinete de Assessoria Jurídica do INMLCF;
-
-De março de 2013 a abril de 2016 - Técnico Superior no Gabinete Jurídico do Instituto Nacional de Emergência Médica, I. P. (INEM);
-
-De fevereiro de 2011 a fevereiro de 2013 - Coordenador de meios de emergência (Ambulâncias SVB e SIV), na Delegação Regional do Centro do INEM;
-
-Entre setembro de 2010 e janeiro de 2011 - Técnico de Emergência Pré-Hospitalar (TEPH) e responsável de Base de Ambulância SBV de Coimbra;
-
-Entre 2008 e 2013 - Formador (nas áreas de Emergência/Pré-Hospitalar) no Centro de Formação da Delegação Regional do Centro do INEM;
-
-Entre 2008 e 2013 - Formador Externo (nas áreas de Socorrismo/Pré-Hospitalar) da Escola Nacional de Bombeiros;
-
-De junho de 2005 a janeiro de 2013 - Técnico de Ambulância de Emergência (TAE).
-
-Formação Profissional relevante:
-
-Várias formações sobre SIADAP (ministradas pelo INA e IGAP);
-
-Várias formações sobre o Código do Procedimento Administrativo (CPA) para Juristas (ministradas pelo INA e Knowit);
-
-Regime Disciplinar dos Trabalhadores em Funções Públicas (ministrado pelo INA);
-
-Tramitação do Procedimento Concursal na Administração Pública (ministrado pelo IGAP);
-
-Várias cursos/formações sobre o Regulamento Geral de Proteção de Dados (ministrado pelo IGAP);
-
-Curso de Elaboração de Leis e Regulamentos (ministrado pelo INA);
-
-Várias formações sobre Auditoria (ministradas pelo Serga e XC- Consultores);
-
-Excel - Folhas de Cálculo - Nível Intermédio (ministrado pelo INA);
-
-Certificação em competências digitais ECLD - European Computer Driving Licence (certificado pela ECDL Foundation - Portugal);
-
-Certificado de Competências Pedagógicas (Certificado pelo IEFP);
-
-Atualmente, frequência de cursos/formações em:
-
-Liderança e motivação de equipas;
-
-Gestão Integrada de Recursos Humanos.
+[…]
 
 315253867

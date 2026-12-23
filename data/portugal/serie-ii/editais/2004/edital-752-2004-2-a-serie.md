@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,27 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Valdemar Pedrosa Carnide, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutora Elvira Isabel Moreira dos Santos, professora catedrática da Faculdade de Ciências da Universidade do Porto.
+Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade do Porto.
 
-Doutor Manuel José Teixeira Carrondo, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutora Isabel Maria Spenser Vieira Martins, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor José Alexandre de Gusmão Rueff Tavares, professor catedrático da Faculdade de Ciências Médicas, da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências Médicas, da Universidade Nova de Lisboa.
 
-Doutor Manuel José Magalhães Gomes Mota, professor catedrático da Universidade do Minho.
+Doutor [nome], professor catedrático da Universidade do Minho.
 
-Doutor Cândido Pereira Pinto Ricardo, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Maria Wanda Sarujine Viegas, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Maria Manuela Coelho Cabral Ferreira Chaves, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Joana Maria Canelhas Palminha Duclos, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Pedro Jorge Cravo Aguiar Pinto, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

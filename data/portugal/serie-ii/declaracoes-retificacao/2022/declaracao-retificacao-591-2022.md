@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 O [Aviso n.º 5954/2022](https://diariodarepublica.pt/dr/detalhe/aviso/5954-2022-180863406), de 22 de março, publicado no Diário da República 2.ª série, n.º 57, da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, saiu com a seguinte inexatidão, que mediante declaração da entidade emitente, assim se retifica:
 
-Onde se lê «Cláudia Sofia Andrade Bértolo» deve ler-se «Cláudia Sofia Andrade Bártolo».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 22 de março de 2022. - O Vice-Presidente da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, Joaquim Sardinha.
 

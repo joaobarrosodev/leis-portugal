@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Por ter saído com inexatidão, retifica-se o [Despacho n.º 918/2023](https://d
 
 Onde se lê:
 
-«4 - Nos termos do disposto no artigo 164.º do CPA, a delegação e subdelegação conferidas pelo presente Despacho produzem efeitos desde a data da tomada de posse do Professor Emídio Jorge Buchinho de Oliveira como Presidente da ESTC, em 4 de janeiro de 2023, considerando-se ratificados todos os atos que, cabendo no âmbito do presente despacho, tenham sido praticados, por si ou pelos Dirigentes em que hajam sido subdelegadas as competências agora delegadas e subdelegadas, até à publicação do presente despacho no Diário da República.»
+«4 - Nos termos do disposto no artigo 164.º do CPA, a delegação e subdelegação conferidas pelo presente Despacho produzem efeitos desde a data da tomada de posse do Professor [nome] como Presidente da ESTC, em 4 de janeiro de 2023, considerando-se ratificados todos os atos que, cabendo no âmbito do presente despacho, tenham sido praticados, por si ou pelos Dirigentes em que hajam sido subdelegadas as competências agora delegadas e subdelegadas, até à publicação do presente despacho no Diário da República.»
 
 deve ler-se:
 

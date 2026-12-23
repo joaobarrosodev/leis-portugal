@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9295-1923-371245
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9295-1923-371245
+  content_url: https://files.diariodarepublica.pt/1s/1923/12/26400/14321433.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:38:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b552bbf6592278b8e61a30761c52022949924a0295e5ade4ffaaa52b7e0b3bed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:38:36Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9295
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/26400/14321433.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/26400/14321433.pdf)
+
+Tendo várias unidades do exército representado que a utilização das viaturas militares nos transportes de fornecimentos são uma das causas mais frequentemente determinantes dos deficits no fundo de diversas despesas: hei por bem, sob proposta do Ministro da Guerra, decretar o seguinte:
+
+Artigo 1.º As viaturas regimentais, quer de mobilização quer de material de aquartelamento, não poderão ser empregadas nos transportes de pão, géneros para rancho, forragens, artigos de fardamento, de material de guerra, do aquartelamento e de medicamentos ou quaisquer outros a fornecer pelos estabelecimentos do Ministério da Guerra, devendo estes estabelecimentos pôr por sua conta nos quartéis a totalidade dos seus fornecimentos. .
+
+Art. 2.º Os estabelecimentos que julgarem conveniente a existência de contratos locais para o fornecimento dos seus transportes poderão celebrá-los por delegação nos conselhos administrativos das unidades, liquidando por intermédio dêles as contas com os arrematantes.
+
+§ 1.º Quando, muito extraordinâriamente, por motivos imprevistos, seja necessário empregar alguma viatura regimental, o estabelecimento em cujo serviço é utilizada pagará ao conselho administrativo da unidade uma indemnização calculada pelo custo normal de qualquer transporte da mesma natureza; e se houver discordência entre o conselho administrativo da unidade .e o conselho gerente do estabelecimento na fixação do quantitativo a pagar, será ó caso submetido a decisão do Ministro da Guerra, por intermédio da Direcção Geral dos Serviços Administrativos do Exército.
+
+§ 2.º Esta importância dará entrada no fundo para diversas despesas.
+
+Art. 7.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra o faça executar. Paços do Govêrno da República, 12 de Dezembro de 1923. — MANUEL Terxerra Gomes — António Óscar Fragoso Carmona.

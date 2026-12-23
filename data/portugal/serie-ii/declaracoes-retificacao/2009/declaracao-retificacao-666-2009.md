@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 666/2009
 
-Para os devidos efeitos se torna público que, através dos meus despachos datados de 20/10/2008 30/12/2008, referente à abertura do concurso abaixo indicado e no uso das competências que me são delegadas pelo Despacho n.º 679/2007 P, datado de 2 de Abril, proceda-se às seguintes correcções: no aviso referente ao Concurso Interno de Acesso Geral para dois lugares de Operário Qualificado Principal - Pedreiro, publicado no Diário da República, 2.ª série n.º 10, datado de 15/01/2009, onde se lê: "José Manuel Ramos dos Santos", deve-se ler "José Manuel Ramos de Campos" e no aviso referente à nomeação em comissão de serviço extraordinária, publicado no Diário da República, 2.ª série n.º 10, datado de 15/01/2009, onde se lê: "escalão 1, índice 155, a que corresponde o vencimento ilíquido de 517,10(euro)", deve-se ler "escalão 3, índice 160, a que corresponde o vencimento ilíquido de 533,78(euro)"
+Para os devidos efeitos se torna público que, através dos meus despachos datados de 20/10/2008 30/12/2008, referente à abertura do concurso abaixo indicado e no uso das competências que me são delegadas pelo Despacho n.º 679/2007 P, datado de 2 de Abril, proceda-se às seguintes correcções: no aviso referente ao Concurso Interno de Acesso Geral para dois lugares de Operário Qualificado Principal - Pedreiro, publicado no Diário da República, 2.ª série n.º 10, datado de 15/01/2009, onde se lê: "[nome]", deve-se ler "[nome]" e no aviso referente à nomeação em comissão de serviço extraordinária, publicado no Diário da República, 2.ª série n.º 10, datado de 15/01/2009, onde se lê: "escalão 1, índice 155, a que corresponde o vencimento ilíquido de 517,10(euro)", deve-se ler "escalão 3, índice 160, a que corresponde o vencimento ilíquido de 533,78(euro)"
 
 3 de Fevereiro de 2009. - O Vereador, em regime de permanência, Carlos Alberto Silva Oliveira.
 

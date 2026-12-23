@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,12 +102,12 @@ A falta de motoristas e a racionalização dos meios disponíveis visando exclus
 
 Assim, nos termos, do n.º 3 do artigo 2.º do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de Novembro, e [Despacho Conjunto n.º 64/2005](https://diariodarepublica.pt/dr/detalhe/despacho-conjunto/64-2005-1911834) (2.ª série, n.º 13, de 19 de Janeiro de 2005), determina-se o seguinte:
 
-1 - É conferida a permissão genérica de condução de viaturas oficiais afectas ao Hospital de Magalhães Lemos, EPE aos Assistentes Operacionais Filipe José Gomes da Mota e José Rafael Mendes.
+1 - É conferida a permissão genérica de condução de viaturas oficiais afectas ao Hospital de Magalhães Lemos, EPE aos Assistentes Operacionais [nome].
 
 2 - Ao pessoal do Serviço de Psicogeriatria, seja conferida permissão de condução de viaturas oficiais, exclusivamente nas deslocações do Serviço de Apoio Domiciliário.
 
 3 - A permissão conferida pelos números anteriores rege-se pelo disposto no [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de Novembro, e demais legislação aplicável e caduca, para cada um dos autorizados, com o termo das funções em que se encontram investidos à data da autorização.
 
-Data: 23 de Novembro de 2009. - Nome: Margarida Madalena Martins França, Cargo: Vogal Executiva.
+Data: 23 de Novembro de 2009. - Nome: [nome]: Vogal Executiva.
 
 202619073

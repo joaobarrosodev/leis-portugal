@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 889/2024/2
 
-No Diário da República, 2.ª série, n.º 182, de 19 de setembro de 2024, foi publicado com inexatidão o [Aviso n.º 20732/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/20732-2024-888216528), relativo à consolidação da mobilidade interna intercarreiras, e a consequente nomeação como inspetora da carreira especial de inspeção da ASAE, da trabalhadora Ana Luísa da Silva Dias.
+No Diário da República, 2.ª série, n.º 182, de 19 de setembro de 2024, foi publicado com inexatidão o [Aviso n.º 20732/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/20732-2024-888216528), relativo à consolidação da mobilidade interna intercarreiras, e a consequente nomeação como inspetora da carreira especial de inspeção da ASAE, da trabalhadora [nome].
 
 Assim, onde se lê:
 

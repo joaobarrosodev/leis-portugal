@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ Edital n.º 346-A/2002 (2.ª série) - AP. - António Paulino da Silva Paiva, pr
 
 Assim, nos termos do n.º 2 do referido diploma legal, os interessados poderão dirigir por escrito as suas sugestões à Câmara Municipal, dentro do prazo de 30 dias a contar da publicação no Diário da República do mencionado projecto de Regulamento. O documento encontra-se exposto, para consulta, na Divisão de Gestão Urbanística, sita na Avenida do Marquês de Tomar, Edifício Escavação, e na sede de todas as juntas de freguesia, durante o horário normal de expediente.
 
-E eu, José Carlos Branco Rodrigues, chefe da Divisão de Gestão Urbanística, o subscrevi.
+E eu, [nome], chefe da Divisão de Gestão Urbanística, o subscrevi.
 
 22 de Julho de 2002. - O Presidente da Câmara, António Paulino da Silva Paiva.
 

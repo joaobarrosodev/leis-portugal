@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Resolução n.º 37/2006 (2.ª série)
 
-Resolução n.º 37/2006 (2.ª série). - Considerando que o Dr. Fernando da Costa Lima, vogal do conselho de administração da Agência Portuguesa para o Investimento, E. P. E., nomeado pela resolução n.º 75/2005, de 24 de Novembro, do Conselho de Ministros, pediu a sua exoneração do cargo;
+Resolução n.º 37/2006 (2.ª série). - Considerando que o Dr. [nome], vogal do conselho de administração da Agência Portuguesa para o Investimento, E. P. E., nomeado pela resolução n.º 75/2005, de 24 de Novembro, do Conselho de Ministros, pediu a sua exoneração do cargo;
 
 Considerando que a alínea d) do n.º 1 do artigo 18.º dos Estatutos da Agência Portuguesa para o Investimento, aprovados pelo [Decreto-Lei n.º 225/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2002-425883), de 30 de Outubro, estabelece que os membros do conselho de administração cessam o exercício das suas funções por exoneração decidida por resolução do Conselho de Ministros, nos termos do estatuto dos gestores públicos:
 
 Nos termos da alínea d) do n.º 1 do artigo 18.º dos Estatutos da Agência Portuguesa para o Investimento, E. P. E., aprovados pelo [Decreto-Lei n.º 225/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2002-425883), de 30 de Outubro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado Fernando da Costa Lima do cargo de vogal do conselho de administração da Agência Portuguesa para o Investimento, E. P. E., para o qual foi nomeado pela resolução n.º 75/2005, de 24 de Novembro, do Conselho de Ministros.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de vogal do conselho de administração da Agência Portuguesa para o Investimento, E. P. E., para o qual foi nomeado pela resolução n.º 75/2005, de 24 de Novembro, do Conselho de Ministros.
 
 2 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
 

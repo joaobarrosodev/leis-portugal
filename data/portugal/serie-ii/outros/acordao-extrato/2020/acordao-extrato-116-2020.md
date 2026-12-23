@@ -30,7 +30,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Conceder provimento ao recurso, devendo a decisão recorrida ser reformada em co
 
 Sem custas.
 
-12 de fevereiro de 2020. - Pedro Machete - Fernando Vaz Ventura - Mariana Canotilho (com declaração) - Manuel da Costa Andrade.
+12 de fevereiro de 2020. - [nome] - [nome] - [nome] (com declaração) - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

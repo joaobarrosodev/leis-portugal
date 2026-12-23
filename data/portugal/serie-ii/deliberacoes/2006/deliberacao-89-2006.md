@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 89/2006. - Por deliberação do conselho de administração deste Centro Hospitalar de 30 de Dezembro de 2005:
 
-Ana Paula de Castro Barbeita - nomeada na categoria de assessor da carreira de técnico superior de saúde, ramo farmacêutico, precedido de concurso, ficando exonerada da anterior categoria na data de aceitação da presente nomeação.
+[nome] - nomeada na categoria de assessor da carreira de técnico superior de saúde, ramo farmacêutico, precedido de concurso, ficando exonerada da anterior categoria na data de aceitação da presente nomeação.
 
 5 de Janeiro de 2006. - O Director da Gestão de Recursos Humanos, Amadeu Martins M. Antas.

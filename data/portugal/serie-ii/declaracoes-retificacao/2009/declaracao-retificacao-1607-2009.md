@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1450424:por
 title: Declaração de Rectificação n.º 1607/2009
 short_title: null
-summary: Declaração de rectificação do Doutor Pedro Manuel Baptista Palhares
+summary: Declaração de rectificação do Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1607/2009
 
-Por ter sido publicado com inexactidão no DR, 2.ª série, n.º 57, a pág. 10 989, de 23.03.2009, a equiparação a bolseiro do Doutor Pedro Manuel Baptista Palhares, professor auxiliar, rectifica-se que onde se lê «no período de 22 a 26.02.2009» deve ler-se «no período de 22 a 26.04.2009».
+Por ter sido publicado com inexactidão no DR, 2.ª série, n.º 57, a pág. 10 989, de 23.03.2009, a equiparação a bolseiro do Doutor [nome], professor auxiliar, rectifica-se que onde se lê «no período de 22 a 26.02.2009» deve ler-se «no período de 22 a 26.04.2009».
 
 26 de Junho de 2009. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

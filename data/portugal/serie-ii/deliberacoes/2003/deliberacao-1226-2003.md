@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1226/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 2 de Julho de 2003:
 
-Maria Cristina Rodrigues Leandro Amaral Castanheira, técnica principal de cardiopneumografia do quadro do Hospital de Santa Marta, S. A. - promovida a técnica especialista de cardiopneumografia do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica principal de cardiopneumografia do quadro do Hospital de Santa Marta, S. A. - promovida a técnica especialista de cardiopneumografia do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Julho de 2003. - Pelo Conselho de Administração, o Administrador, A. Santos Silva.

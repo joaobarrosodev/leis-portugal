@@ -163,7 +163,7 @@ validation:
 
 de 12 de Janeiro
 
-Pela [Portaria n.º 904/90](https://diariodarepublica.pt/dr/detalhe/portaria/904-1990-555020), de 26 de Setembro, foi concedida a Francisco Manuel Cidade Alves uma zona de caça turística com a área de 758 ha situada no município de Montemor-o-Novo.
+Pela [Portaria n.º 904/90](https://diariodarepublica.pt/dr/detalhe/portaria/904-1990-555020), de 26 de Setembro, foi concedida a [nome] uma zona de caça turística com a área de 758 ha situada no município de Montemor-o-Novo.
 
 O concessionário requereu agora a desanexação de um prédio com uma área de 51,2550 ha.
 
@@ -175,9 +175,9 @@ Manda o Governo, pelo Ministro da Agricultura, o segunte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade da Gamela» e «Herdade da Barrada», sitos na freguesia de Nossa Senhora da Vila, município de Montermor-o-Novo, com uma área de 706,7450 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 31 de Maio de 2005, a Francisco Manuel Cidade Alves, como entidade equiparada a pessoa colectiva com o n.º 804426260 e sede na Rua dos Três Senhores, 6, Évora, a zona de caça turística das Herdades da Gamela e Barrada (processo n.º 374 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, até 31 de Maio de 2005, a [nome], como entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística das Herdades da Gamela e Barrada (processo n.º 374 da Direcção-Geral das Florestas).
 
-3.º Francisco Manuel Cidade Alves, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 1452/2004. - Considerando que, de acordo com o n.º 1 do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, o recrutamento dos titulares dos cargos de direcção intermédia, a que se reportam os n.os 1, 2 e 4 do artigo 2.º da mesma lei, deve ser efectuado de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo adequadas ao cargo a exercer;
 
-Considerando que foram cumpridos os procedimentos de selecção determinados nos n.os 1 e 2 do artigo 21.º e nos termos do disposto no n.º 5 do mesmo artigo da citada lei, nomeio para o cargo de directora do Serviço de Logística Geral, em comissão de serviço, pelo período de três anos, a licenciada Helena Garcia Gaspar Farinhote Fernandes, com efeitos a partir de 18 de Novembro de 2004.
+Considerando que foram cumpridos os procedimentos de selecção determinados nos n.os 1 e 2 do artigo 21.º e nos termos do disposto no n.º 5 do mesmo artigo da citada lei, nomeio para o cargo de directora do Serviço de Logística Geral, em comissão de serviço, pelo período de três anos, a licenciada [nome], com efeitos a partir de 18 de Novembro de 2004.
 
 A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectivos do serviço e é dotada da necessária competência para o exercício do cargo, conforme é amplamente confirmado pelo curriculum vitae anexo.
 
@@ -96,64 +98,4 @@ A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 Curriculum vitae
 
-I - Dados pessoais - Helena Garcia Gaspar Farinhote Fernandes, nascida a 2 de Maio de 1970, casada.
-
-II - Habilitações literárias:
-
-Licenciatura em Economia pela Faculdade de Economia da Universidade Nova de Lisboa;
-
-Pós-graduação em Administração Hospitalar, tendo-lhe sido atribuído o Prémio de Melhor Trabalho de Investigação no ano de 2000.
-
-III - Formação profissional:
-
-Participação em diversos cursos, seminários e congressos e acções de formação sobre os seguintes temas:
-
-Gestão hoteleira;
-
-Projectos de investimento;
-
-Qualidade;
-
-Gestão e organização;
-
-Gestão de stocks;
-
-Formação pedagógica de formadores;
-
-Regime Jurídico dos Contratos;
-
-Regime Jurídico da Realização de Despesas Públicas;
-
-Informática;
-
-Fiscalidade.
-
-IV - Experiência profissional:
-
-1) Antiguidade na função pública - ingressou na função pública em 1996 como técnica superior de 2.ª classe, no quadro da Direcção-Geral do Comércio;
-
-2) Categoria actual - técnica superior principal do quadro de pessoal do INFARMED desde 25 de Outubro de 2004;
-
-3) Cargos desempenhados:
-
-Responsável pela gestão operacional do Serviço Hoteleiro do Hospital de Santa Maria entre Fevereiro de 2003 e Junho de 2004;
-
-Responsável pelo Serviço de Logística Geral desde 1 de Julho de 2004 até à data.
-
-V - No exercício das funções destacam-se, entre outras, as seguintes actividades relevantes:
-
-Gestão dos aspectos relacionados com a logística do Hospital de Santa Maria, designadamente no respeitante à alimentação e roupa dos utentes, higiene, acessos e manutenção das zonas verdes;
-
-Administração hospitalar nas áreas de prestação de cuidados no Hospital de S. Bernardo de Setúbal e no Hospital de Santa Maria;
-
-Participação em júris de concursos de pessoal como presidente ou vogal efectiva;
-
-Participação em júris e comissões no âmbito da adjudicação de bens e serviços;
-
-Coordenação, acompanhamento e gestão de empreitadas;
-
-Gestão dos financiamentos e subsídios para a execução de obras e compra de equipamentos;
-
-Elaboração e coordenação de candidaturas a programas comunitários;
-
-Formadora nas áreas de financiamento hospitalar, gestão financeira e contabilidade.
+[…]

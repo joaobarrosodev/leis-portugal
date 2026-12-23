@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ validation:
 
 # Edital n.º 785/2004 (2.ª série) - AP
 
-Edital n.º 785/2004 (2.ª série) - AP. - Pedro Luís Filipe, director do Departamento de Administração Geral e Finanças, no uso dos poderes que me foram delegados pela presidente da Câmara Municipal de Almada, através do seu despacho n.º 165/2002, de 26 de Março, do referido ano:
+Edital n.º 785/2004 (2.ª série) - AP. - [nome], director do Departamento de Administração Geral e Finanças, no uso dos poderes que me foram delegados pela presidente da Câmara Municipal de Almada, através do seu despacho n.º 165/2002, de 26 de Março, do referido ano:
 
 Torno público que a Câmara Municipal de Almada, na sua reunião de 16 de Junho de 2004, e a Assembleia Municipal, na sessão de 1 de Julho de 2004, aprovaram o Regulamento e tabela de taxas, tarifas e preços para vigorar em 2005.
 
@@ -504,7 +506,7 @@ Fornecimento de:
 
 1) Regulamento do PDM e planta de ordenamento ... 33,32
 
-2) Extracto da planta da RAN e REN ... 33,32
+2) Extracto da planta da [nome] ... 33,32
 
 3) Cópia da planta de síntese de alvará de loteamento ... 8,67
 
@@ -932,7 +934,7 @@ b) Por quilómetro percorrido ... 0,36
 
 13 - Motoniveladora - por hora ou fracção ... 79,07
 
-14 - Bob Cate - por hora ou fracção ... 24,17
+14 - [nome] - por hora ou fracção ... 24,17
 
 ###### Artigo 59.º — Venda de materiais de construção
 
@@ -950,7 +952,7 @@ b) Por quilómetro percorrido ... 0,36
 
 ###### Artigo 62.º — Utilização de espaços em instalações e equipamentos municipais
 
-1 - Auditório Fernando Lopes Graça:
+1 - Auditório [nome]:
 
 a) Bilhetes de ingresso:
 
@@ -962,7 +964,7 @@ b) Utilização do auditório - por hora ou fracção ... 140,35
 
 c) Utilização das cabinas de tradução do auditório - por hora ou fracção ... 56,14
 
-2 - Sala Polivalente do Fórum Municipal "Romeu Correia" - por hora ou fracção ... 53,33
+2 - Sala Polivalente do Fórum Municipal "[nome]" - por hora ou fracção ... 53,33
 
 3 - Auditório do Complexo Municipal dos Desportos "Cidade de Almada" - por hora ou fracção ... 53,33
 
@@ -1772,7 +1774,7 @@ n) UNOP 14 - Aroeira ... 47,00
 
 3 - Por metro quadrado de área de ocupação de edificações industriais, o valor da taxa é obtido pela aplicação do índice 0,50 ao valor base definido no ponto 1.
 
-4 - Em operações urbanísticas desenvolvidas no âmbito do Pólo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setúbal (Madan Parque) - isento.
+4 - Em operações urbanísticas desenvolvidas no âmbito do Pólo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setúbal ([nome]) - isento.
 
 5 - Nas operações urbanísticas em áreas em que as infra-estruturas não estejam asseguradas pelo loteador ou em lotes constituídos ao abrigo do artigo 6.º, n.os 4 e 5, do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, na redacção dada pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, para além do ponto 1, acresce a aplicação do índice 0,85 do referido ponto 1 em função da área edificável no lote.
 
@@ -1968,7 +1970,7 @@ d) Monumento à Paz ... 40,00
 
 4 - Fachadas em gesso:
 
-a) Réplica da Fonte da Pipa ... 5,00
+a) [nome] ... 5,00
 
 b) Réplica do Convento dos Capuchos ... 5,00
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ Em cumprimento do disposto do artigo 4.º da [Lei n.º 35/2014](https://diarioda
 
 | Nome | CarreiraCategoria | PosiçãoRemuneratória | NívelRemuneratório | Data de iníciodo contrato | Data Despacho |
 | --- | --- | --- | --- | --- | --- |
-| Duarte Ricardo Caneira Xavier | Assistente Técnico | 1.ª | 5 | 01/08/2022 | 24/02/2023 |
-| António José Araújo Coelho Pais | Técnico Superior | 2.ª | 16 | 01/08/2022 | 03/07/2023 |
-| Joaquim Pedro Constantino Ferreira Xavier | Assistente Operacional | 1.ª | 5 | 03/04/2023 | 22/08/2023 |
-| Carmen de Lurdes Batata Olivença | Assistente Técnica | 1.ª | 7 | 01/04/2023 | 28/11/2023 |
-| Luís Filipe Antunes Pereira | Assistente Técnico | 1.ª | 7 | 01/03/2023 | 29/11/2023 |
-| Rúben Micael de Jesus Romeira | Assistente Operacional | 1.ª | 5 | 01/08/2023 | 29/11/2023 |
-| Sílvia Maria Rosado Nogueira | Técnica Superior | 2.33.ª | 16 | 01/01/2024 | 13/08/2024 |
+| [nome] | Assistente Técnico | 1.ª | 5 | 01/08/2022 | 24/02/2023 |
+| [nome] | Técnico Superior | 2.ª | 16 | 01/08/2022 | 03/07/2023 |
+| [nome] | Assistente Operacional | 1.ª | 5 | 03/04/2023 | 22/08/2023 |
+| [nome] | Assistente Técnica | 1.ª | 7 | 01/04/2023 | 28/11/2023 |
+| [nome] | Assistente Técnico | 1.ª | 7 | 01/03/2023 | 29/11/2023 |
+| [nome] | Assistente Operacional | 1.ª | 5 | 01/08/2023 | 29/11/2023 |
+| [nome] | Técnica Superior | 2.33.ª | 16 | 01/01/2024 | 13/08/2024 |
 
-3 de setembro de 2024. - O Chefe da DPC, COR ENG Miguel Pires Rodrigues.
+3 de setembro de 2024. - O Chefe da DPC, COR ENG [nome].
 
 318086883

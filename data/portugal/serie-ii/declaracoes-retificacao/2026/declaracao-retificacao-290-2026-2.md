@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Onde se lê:
 
 Candidatos classificados:
 
-1.º Dr. Rui Alberto Capucho Ferreira - 13,10 valores
+1.º Dr. [nome] - 13,10 valores
 
-2.ª Dra. Maria Rosa Rodrigues Crespo - 10,65 valores»
+2.ª Dra. [nome] - 10,65 valores»
 
 deve ler-se:
 
@@ -108,9 +110,9 @@ deve ler-se:
 
 Candidatos classificados:
 
-1.º Dr. Rui Alberto Capucho Ferreira - 15,20 valores.
+1.º Dr. [nome] - 15,20 valores.
 
-2.ª Dr.ª Maria Rosa Rodrigues Crespo - 10,01 valores.»
+2.ª Dr.ª [nome] - 10,01 valores.»
 
 7 de abril de 2026. - O Diretor do Departamento de Recursos Humanos, Pedro Gomes da Costa.
 

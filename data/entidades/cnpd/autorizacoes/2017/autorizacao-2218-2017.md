@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:102080
 title: Autorização da CNPD n.º 2218/2017
 short_title: null
-summary: Maria Isabel Bica Carvalho Costa — Estudo de caso qualitativo.
+summary: '[nome] — Estudo de caso qualitativo.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Isabel Bica Carvalho Costa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 22/8 12017
 I. Pedido
-Maria Isabel Bica Carvalho Costa notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo de caso qualitativo subordinado ao tema "Ser mãe adolescente: (in)definição dos papéis parentais e implicações na dinâmica familiar.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo de caso qualitativo subordinado ao tema "Ser mãe adolescente: (in)definição dos papéis parentais e implicações na dinâmica familiar.
 O estudo tem como objetivo compreender o impacto dos cuidados de enfermagem numa família com filhos na qual se tenha verificado uma gravidez adolescente.
 A família será "recrutada" através da Unidade de Cuidados de saúde Personalizados na região
 Dão-Lafões (USCP Tomás Ribeiro).
@@ -113,7 +113,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Isabel Bica Carvalho Costa;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado ‚¿Ser mãe adolescente: (in)definição dos papéis parentais e implicações na dinâmica familiar";
 Categoria de Dados pessoais tratados: Caracterização sociodemográfica, profissional e familiar: nome (fictício), sexo (F/M), idade, parentesco, número de filhos, habilitações literárias, profissão atual e/ou última, número de pessoas em coabitação, tipo de família e classe social. Dados relativos à saúde: hábitos de higiene, alimentares e de consumo de substâncias (álcool, tabaco e/ou outras drogas), vigilância da saúde familiar e reprodutiva, adaptação à gravidez, parâmetros antropométricos, dados relativos à vigilância da gravidez (número de filhos vivos, número de gravidezes anteriores, tipo de parto, apoio emocional familiar e médico e/ou de enfermagem durante a gravidez, complicações no parto, visita domiciliária de enfermagem, vinculação materna pós-natal e papel parental e satisfação com suporte social;
 Entidades a quem podem ser comunicados: Não há.

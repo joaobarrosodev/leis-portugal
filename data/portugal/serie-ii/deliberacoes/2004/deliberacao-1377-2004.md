@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,64 +90,12 @@ validation:
 
 Deliberação n.º 1377/2004. - 1 - Por aviso publicado na bolsa de emprego público e no Jornal de Notícias, de 18 de Junho de 2004, foi divulgado o procedimento de selecção com vista ao provimento do cargo de director de serviços de Saúde da Sub-Região de Saúde de Vila Real.
 
-2 - Analisada a candidatura apresentada, verificou-se que o candidato João Luís Moreira Mocho reúne, cumulativamente, os requisitos legais e uma elevada preparação técnica, experiência comprovada e notoriedade no desempenho efectivo das funções inerentes ao cargo, entendendo-se, como tal, que é o candidato adequado à prossecução das atribuições e objectivos do serviço, conforme curriculum vitae em anexo.
+2 - Analisada a candidatura apresentada, verificou-se que o candidato [nome] reúne, cumulativamente, os requisitos legais e uma elevada preparação técnica, experiência comprovada e notoriedade no desempenho efectivo das funções inerentes ao cargo, entendendo-se, como tal, que é o candidato adequado à prossecução das atribuições e objectivos do serviço, conforme curriculum vitae em anexo.
 
-3 - Assim, nos termos dos artigos 20.º e 21.º, n.os 3 e 4, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, foi, por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 29 de Setembro de 2004, nomeado, em comissão de serviço, no cargo de director de serviços de Saúde, por urgente conveniência de serviço, o licenciado em Medicina João Luís Moreira Mocho, pelo período de três anos, renovável por iguais períodos de tempo.
+3 - Assim, nos termos dos artigos 20.º e 21.º, n.os 3 e 4, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, foi, por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 29 de Setembro de 2004, nomeado, em comissão de serviço, no cargo de director de serviços de Saúde, por urgente conveniência de serviço, o licenciado em Medicina [nome], pelo período de três anos, renovável por iguais períodos de tempo.
 
 9 de Novembro de 2004. - O Coordenador, Álvaro Redondo Moreira de Sousa.
 
 ## ANEXO — Curriculum vitae
 
-Nome - João Luís Moreira Mocho.
-
-Data de nascimento - 18 de Maio de 1955.
-
-Nacionalidade - portuguesa.
-
-Categoria profissional - assistente graduado de clínica geral do quadro de pessoal da Sub-Região de Saúde de Vila Real.
-
-Formação académica - licenciado em Medicina pela Faculdade de Medicina da Universidade do Porto em 1978, com a classificação final de 14 valores.
-
-Mestrado em Promoção/Educação para a Saúde, com a classificação de Muito bom, por unanimidade, na Universidade de Trás-os-Montes e Alto Douro (1998).
-
-Carreira profissional:
-
-Ingressou na carreira médica de clínica geral em 1 de Setembro de 1982;
-
-Obteve o grau de consultor de clínica geral em Julho de 1993;
-
-Assistente graduado de clínica geral desde 6 de Julho de 1995.
-
-Cargos e funções:
-
-Director de serviços de Saúde da Sub-Região de Saúde de Vila Real desde 22 de Setembro de 2003, em regime de substituição;
-
-Director do Centro de Saúde de Vila Real n.º 2 desde 8 de Fevereiro de 1993, tendo sido exonerado a seu pedido em 4 de Maio de 1998;
-
-Gestor do convénio celebrado entre a Administração Regional de Saúde do Norte e a Universidade de Trás-os-Montes e Alto Douro (UTAD) no Centro de Estudos das Ciências da Saúde e Bioestatística da UTAD;
-
-Coordenador distrital de Vila Real dos Serviços de Tuberculose e Doenças Respiratórias, desde 14 de Junho de 1990 e até Novembro de 1994;
-
-Perito de informática médica junto da DG XIII/AIM (advanced informatics in medicine) da Comissão das Comunidades Europeias, por despacho do Secretário de Estado Adjunto do Ministro da Saúde de 19 de Maio de 1992.
-
-Trabalhos, publicações e comunicações:
-
-Colaborador no 20.º vol. da colecção "Studies in technology and informatics" intitulado Telematics in Primary Care in Europe, publicado pela I. O. S. Press, de cuja edição foram responsáveis o Prof. J. de Maeseneer, State University Hospital, Gent e L. Beolchi, European Comission, DG XIII, Brussels;
-
-"Algumas considerações sobre o tratamento da insuficiência respiratória nas broncopneumopatias crónicas" - 1.º prémio do 23.º curso de Pneumologia para pós-graduados da Faculdade de Medicina da Universidade de Lisboa e publicado no livro temático do curso.
-
-Formação profissional:
-
-No âmbito da formação para directores de centro de saúde da Administração Regional de Saúde do Norte:
-
-Metodologias de gestão participativa (1995);
-
-Liderança situacional, delegação de competências (1995);
-
-A formação como estratégia de gestão (1995);
-
-Gestão de conflitos e técnicas de negociação (1995);
-
-Código do Procedimento Administrativo (1996);
-
-Avaliação do desempenho (1996).
+[…]

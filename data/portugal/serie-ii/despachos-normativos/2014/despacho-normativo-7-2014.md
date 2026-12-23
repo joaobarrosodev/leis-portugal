@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:55022426:por
 title: Despacho Normativo n.º 7/2014
 short_title: null
-summary: Determina a atribuição à Viveiros Plansel, Plantas Selecionadas, Lda., o direito de plantação para uma área de 1,5ha,
-  destinada à produção de vinho
+summary: Determina a atribuição à [nome], Plantas Selecionadas, Lda., o direito de plantação para uma área de 1,5ha, destinada
+  à produção de vinho
 jurisdiction: portugal
 territory: null
 document_type: despacho-normativo
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Considerando que estão criadas condições para a distribuição de direitos de
 
 Assim, nos termos do disposto no n.º 1 do art.º 3.º da Portaria n.º 741/2009, de 10 de julho de 2009, e no uso das competências delegadas pelo [Despacho n.º 3209/2014](https://diariodarepublica.pt/dr/detalhe/despacho/3209-2014-1764055), de 26 de fevereiro, determino o seguinte:
 
-1 - É atribuído à Viveiros Plansel, Plantas Selecionadas, Lda., um direito de plantação para uma área de 1,5 ha, destinada à produção de vinho, assegurando a preservação de germoplasma de castas regionais ou de reduzida procura e produção de material base.
+1 - É atribuído à [nome], Plantas Selecionadas, Lda., um direito de plantação para uma área de 1,5 ha, destinada à produção de vinho, assegurando a preservação de germoplasma de castas regionais ou de reduzida procura e produção de material base.
 
 2 - Pelo direito de plantação referido no número anterior é cobrada uma taxa no montante de 350 (euro)/ha, fixada nos termos previstos no artigo 85.º-K do Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de outubro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 103/2000 (2.ª série)
 
-Declaração n.º 103/2000 (2.ª série). - Ao abrigo do artigo 11.º-A, aditado ao [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, pela [Lei n.º 25/98](https://diariodarepublica.pt/dr/detalhe/lei/25-1998-459420), de 26 de Maio, foi celebrado em 30 de Abril de 1999 contrato individual de trabalho com Maria João Mendes Lima para, de acordo com as suas habilitações técnicas e profissionais, proceder à recepção e encaminhamento das chamadas telefónicas recepcionadas na Secretaria-Geral do Ministério da Ciência e da Tecnologia.
+Declaração n.º 103/2000 (2.ª série). - Ao abrigo do artigo 11.º-A, aditado ao [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, pela [Lei n.º 25/98](https://diariodarepublica.pt/dr/detalhe/lei/25-1998-459420), de 26 de Maio, foi celebrado em 30 de Abril de 1999 contrato individual de trabalho com [nome] para, de acordo com as suas habilitações técnicas e profissionais, proceder à recepção e encaminhamento das chamadas telefónicas recepcionadas na Secretaria-Geral do Ministério da Ciência e da Tecnologia.
 
 A contratada auferirá a quantia mensal ilíquida de 64 600$00, correspondente a dois terços do índice 170 do sistema retributivo da função pública, actualizável nos termos fixados para a Administração Pública.
 

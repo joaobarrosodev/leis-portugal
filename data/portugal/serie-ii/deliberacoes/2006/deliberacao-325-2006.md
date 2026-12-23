@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 325/2006
 
-Deliberação n.º 325/2006. - Delegação de competências nos directores das escolas. - I - Nos termos e para os efeitos das disposições conjugadas dos artigos 9.º dos Estatutos do Instituto de Formação Turística, aprovados em anexo ao [Decreto-Lei n.º 277/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2001-626254), de 19 de Outubro, e 36.º, 37.º e 137.º, todos do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, delibera o conselho de administração, em reunião realizada na presente data, delegar nos directores das Escolas de Hotelaria e Turismo de Coimbra, Dr.ª Madalena Carrito, de Lisboa, Dr.ª Clara Freitas, do Estoril, Dr.ª Elisabete Mendes, do Algarve, Dr. Manuel Faustino, e do Porto, Dr. Paulo Vaz, as seguintes competências:
+Deliberação n.º 325/2006. - Delegação de competências nos directores das escolas. - I - Nos termos e para os efeitos das disposições conjugadas dos artigos 9.º dos Estatutos do Instituto de Formação Turística, aprovados em anexo ao [Decreto-Lei n.º 277/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2001-626254), de 19 de Outubro, e 36.º, 37.º e 137.º, todos do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, delibera o conselho de administração, em reunião realizada na presente data, delegar nos directores das Escolas de Hotelaria e Turismo de Coimbra, Dr.ª [nome], de Lisboa, Dr.ª [nome], do Estoril, Dr.ª [nome], do Algarve, Dr. [nome], e do Porto, Dr. [nome], as seguintes competências:
 
 1) Propor a contratação do pessoal, de acordo com a legislação aplicável e com as instruções emanadas do conselho de administração;
 

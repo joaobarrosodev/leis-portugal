@@ -287,7 +287,7 @@ MP, Diap de Pombal
 
 A., arguido nos autos acima referenciados, vem requerer a abertura
 
-de instrução contra acusação de MP e de B. , residente em Av. …, Guia, 3..Pombal.
+de instrução contra acusação de MP e de B. , residente em [morada].
 
 Fundamentos:
 
@@ -523,9 +523,9 @@ b) D.. residente em em …., … Meirinhas.
 
 c) E., Rua …, .., Relvas, … .., Caldas da Rainha.
 
-d) F.. residente em Rua …. n°.., … Bajouca. Leiria.
+d) F.. residente em [morada]. Leiria.
 
-e) G., residente em Rua …, n° .., … Bajouca. Leiria.
+e) G., residente em [morada]. Leiria.
 
 V- Das razões de facto de discordância relativamente à acusação:
 
@@ -549,9 +549,9 @@ a) As declarações do arguido;
 
 f) E., Rua …,.., … Catarina, Caldas da Rainha.
 
-g) F., residente em Rua .., n° ..8, … Balouça, Leiria.
+g) F., residente em [morada]
 
-h) G., residente em Rua …, n° .., … Baiouca, Leiria.
+h) G., residente em [morada]
 
 i) H., Rua …, .., … Milagres Leiria.
 

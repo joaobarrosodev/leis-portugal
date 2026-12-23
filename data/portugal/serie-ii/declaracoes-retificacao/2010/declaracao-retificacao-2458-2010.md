@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2458/2010
 
 Declara-se que o edital n.º 1046/2010, publicado no Diário da República, 2.ª série, n.º 207, de 25 de Outubro de 2010, saiu com a seguinte inexactidão, que assim se rectifica:
 
-Na tabela identificativa das parcelas onde se lê «número da matriz da freguesia de Dume» deve ler-se «número da matriz da freguesia de S. José S. Lázaro».
+Na tabela identificativa das parcelas onde se lê «número da matriz da freguesia de Dume» deve ler-se «número da matriz da freguesia de S. José [nome]».
 
 18 de Novembro de 2010. - O Presidente da Câmara, Francisco Soares Mesquita Machado.
 

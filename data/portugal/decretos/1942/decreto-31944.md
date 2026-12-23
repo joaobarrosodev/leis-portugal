@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31944-1942-166438
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31944-1942-166438
+  content_url: https://files.diariodarepublica.pt/1s/1942/03/07300/02860286.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:09:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4aa154eeb0c619e7c33a0cf800c449394803f24bb43eb2583049347535c2ad12
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:09:22Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31944
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/03/07300/02860286.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/03/07300/02860286.pdf)
+
+Estando ainda em curso os trabalhos da missão militar às colónias especialmente nomeada para estudar os problemas que mais fundamentalmente interessam à defesa dos territórios de além-mar, mas sendo urgente tomar medidas que garantam uma defesa dos mesmos territórios;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo n.º 7.º do § 1.º do artigo 10.º e nos termos do § 2.º do mesmo artigo e do § 4.º do artigo 91.º da Carta Orgânica do Império Colonial Português, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º São criadas na tolónia de Moçambique doze batarias de artilharia de costa.
+
+§ único. As batarias criadas por êste artigo serão organizadas à medida que se fôr adquirindo o material necessário.
+
+Art. 2.º O actual esquadrão de dragões a cavalo da colónia de Moçambique é transformado num grupo de esquadrões, que se designará grupo de esquadrões de Moçambique.
+
+Art. 3.º Os efectivos das unidades criadas por êste decreto serão fixados por despacho do Ministro das Colónias à medida que se forem organizando.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Moçambique.
+
+Paços do Govêrno da República, 30 de Março de 1942. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado.
+
+GOODODOLDOCOCOGDDOGDSCOSOOSSSGODSDDO OO

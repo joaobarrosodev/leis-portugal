@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:274655:por
 title: Decreto n.º 5787-6 H
 short_title: null
-summary: Decreto n.º 5787-6 H, contando, para efeitos de aposentação, todo o tempo de serviço prestado ao Estado por Francisco
-  Manuel Ribeiro, actual contínuo do Ministério das Colónias
+summary: Decreto n.º 5787-6 H, contando, para efeitos de aposentação, todo o tempo de serviço prestado ao Estado por [nome],
+  actual contínuo do Ministério das Colónias
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

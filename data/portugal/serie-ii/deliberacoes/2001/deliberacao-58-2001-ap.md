@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 58/2001 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte de 9 de Novembro de 2000:
 
-Maria da Conceição Almeida Ribeiro Moreira, assistente graduada da carreira médica de clínica geral - autorizado o alargamento do horário para quarenta de duas horas semanais em regime de dedicação exclusiva, com efeitos a partir de 1 de Dezembro de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Campanhã.
+[nome], assistente graduada da carreira médica de clínica geral - autorizado o alargamento do horário para quarenta de duas horas semanais em regime de dedicação exclusiva, com efeitos a partir de 1 de Dezembro de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Campanhã.
 
 29 de Novembro de 2000. - Pelo Coordenador da Sub-Região, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

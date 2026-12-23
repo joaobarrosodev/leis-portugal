@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459064:por
 title: Portaria n.º 433/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 3.ª classe, a Isabel Cristina da Cruz Flores Correia Marcelo
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 3.ª classe, a [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 433/2022
 
-Louvo Isabel Cristina da Cruz Flores Correia Marcelo pela lealdade, dedicação e disponibilidade com que exerceu as funções de minha secretária pessoal e demais atividades de apoio ao meu Gabinete, incluindo, nos últimos meses, as funções de secretária pessoal do Chefe do Gabinete.
+[nome] pela lealdade, dedicação e disponibilidade com que exerceu as funções de minha secretária pessoal e demais atividades de apoio ao meu Gabinete, incluindo, nos últimos meses, as funções de secretária pessoal do Chefe do Gabinete.
 
 No desempenho das suas funções demonstrou elevado empenho, sentido de responsabilidade e espírito de colaboração, determinantes para a realização, com êxito, das tarefas que lhe foram incumbidas. Merece particular destaque a forma como assegurou a articulação com os serviços de apoio técnico e informático durante o período de pandemia onde o teletrabalho se generalizou, contribuindo diretamente para assegurar permanente resposta às solicitações dos elementos do meu Gabinete.
 
 Para além das importantes qualidades profissionais evidenciadas, muito apraz registar ainda as suas qualidades pessoais, em particular a forma afável e extremamente educada como se relacionou com todos os elementos do Gabinete, merecendo invariavelmente a estima, consideração e respeito de todos.
 
-Pelas qualidades demonstradas, considero ser de inteira justiça dar público testemunho do meu apreço pela forma muito meritória como Isabel Cristina da Cruz Flores Correia Marcelo soube sempre interpretar e executar as tarefas que lhe foram cometidas, de cuja ação resultou um importante apoio para a atividade do Gabinete, devendo os serviços por si prestados serem reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas qualidades demonstradas, considero ser de inteira justiça dar público testemunho do meu apreço pela forma muito meritória como [nome] soube sempre interpretar e executar as tarefas que lhe foram cometidas, de cuja ação resultou um importante apoio para a atividade do Gabinete, devendo os serviços por si prestados serem reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 3.ª classe, a Isabel Cristina da Cruz Flores Correia Marcelo.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 3.ª classe, a [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26183-1936-528997
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26183-1936-528997
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/00700/00400041.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:11:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e255f412679d9de4433927033a85cab236b8e9ef41da0c0c8b01cbb8b8ff7a17
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:11:55Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26183
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/00700/00400041.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/00700/00400041.pdf)
+
+Convindo melhorar e uniformizar as condições de trânsito nas passagens de nivel;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Compete à Junta Autónoma de Estradas estabelecer e conservar os pavimentos nas passagens de ' nivel, de modo a dar continuidade à faixa de trânsito das estradas nacionais.
+
+Art. 2.º A Junta Autónoma de Estradas, sempre que seja possivel, manterá na passagem de nivel o perfil transversal da respectiva estrada entre arestas exteriores das bermas.
+
+Art. 3.º Qualquer obra a executar na faixa ocupada pela via férrea será feita de acôrdo com a Direcção Geral de Caminhos de Ferro, competindo a esta promover que as emprêsas ferroviárias efectuem as modificações Julgadas indispensáveis em cancelas, correntes, sinalização e quaisquer outros acessórios da via férrea, de forma a observar-se o princípio estabelecido no artigo anterior.
+
+Art. 4.º As despesas resultantes da observância do disposto no artigo 3.º, quando pelos respectivos contratos não pertençam à emprêsa ferroviária, deverão ser pagas pelo Fundo especial dos caminhos de ferro; todas as restantes, incluindo modificação em aquedutos ou valas, ficarão a cargo da Junta Autónoma de Estradas.
+
+Art. 5.º No caso de, para a exploração da linha férrea, se tornar urgente que uma companhia concessionária proceda ao levantamento do pavimento da estrada sem aviso prévio, deverá a mesma comunicar imediatamente tal facto à Junta Autónoma de Estradas e providenciar para que o trânsito da estrada se possa manter, embora com soluções de carácter provisório.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 9 de Janeiro de 1986. — AxtóxiO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Duarte Pacheco.

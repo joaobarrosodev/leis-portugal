@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 572/2011
 
-José Manuel Cabral Dias Bolieiro, vice-presidente da Câmara Municipal de Ponta Delgada, torna público que, por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 47, de 8 de Março de 2011, a p. 11154, o edital n.º 240/2011, referente à desafectação do domínio público e afectação ao domínio privado do município, se procede à sua rectificação. Assim, onde se lê «4.4041,81 m2» deve ler-se «4041,81 m2».
+[nome], vice-presidente da Câmara Municipal de Ponta Delgada, torna público que, por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 47, de 8 de Março de 2011, a p. 11154, o edital n.º 240/2011, referente à desafectação do domínio público e afectação ao domínio privado do município, se procede à sua rectificação. Assim, onde se lê «4.4041,81 m2» deve ler-se «4041,81 m2».
 
 Para constar se publica a presente declaração de rectificação e outras de igual teor, que vão ser afixadas nos locais do costume e publicadas na 2.ª série do Diário da República.
 

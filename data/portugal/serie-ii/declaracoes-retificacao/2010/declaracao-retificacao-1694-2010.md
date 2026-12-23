@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 1694/2010
 
 Por ter havido lapso na publicação no Diário da República, 2.ª série, n.º 157, de 13 de Agosto, do aviso n.º 13080/2010, rectifica-se que onde se lê:
 
-«Maria Angelina Costa Encarnação Almeida - Assistente Técnico - entre 7.º e 8.º - entre 12 e 13 - Aposentação - 01-04-2009»
+«[nome] - Assistente Técnico - entre 7.º e 8.º - entre 12 e 13 - Aposentação - 01-04-2009»
 
 deve ler-se:
 
-«Maria Angelina Costa Encarnação Almeida - assistente técnico - entre 7.º e 8.º - entre 12 e 13 - aposentação - 1 de Abril de 2010»
+«[nome] - assistente técnico - entre 7.º e 8.º - entre 12 e 13 - aposentação - 1 de Abril de 2010»
 
 13 de Agosto de 2010. - A Presidente, Helena Maria Guimarães Sousa Alves.
 

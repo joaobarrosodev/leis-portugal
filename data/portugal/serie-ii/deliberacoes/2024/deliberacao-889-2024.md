@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 889/2024
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., de 14 de junho de 2024, e após conclusão do procedimento concursal comum para ocupação dos seguintes postos de trabalho na categoria de enfermeiro gestor, com efeitos a 13 de março de 2024, foi autorizada a celebração de contrato individual de trabalho sem termo com Evane dos Santos Agostinho, e, a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Ricardo Manuel Fonseca Santos.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., de 14 de junho de 2024, e após conclusão do procedimento concursal comum para ocupação dos seguintes postos de trabalho na categoria de enfermeiro gestor, com efeitos a 13 de março de 2024, foi autorizada a celebração de contrato individual de trabalho sem termo com [nome], e, a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome].
 
 21 de junho de 2024. - O Presidente do Conselho de Administração, Dr. João José Casteleiro Alves.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2115/2002 - AP. - Por deliberação do conselho de administração de 29 de Maio de 2002:
 
-Maria de Fátima Soares da Costa Carvalho, assistente de cirurgia pediátrica, em regime de dedicação exclusiva de trinta e cinco horas semanais - autorizada a praticar o regime de quarenta e duas horas semanais, em dedicação exclusiva, a partir de 7 de Julho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de cirurgia pediátrica, em regime de dedicação exclusiva de trinta e cinco horas semanais - autorizada a praticar o regime de quarenta e duas horas semanais, em dedicação exclusiva, a partir de 7 de Julho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Outubro de 2002. - A Administradora-Delegada, Maria Regina Vieira.

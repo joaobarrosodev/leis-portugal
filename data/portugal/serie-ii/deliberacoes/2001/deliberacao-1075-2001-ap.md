@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1075/2001 - AP. - Por deliberação do conselho de administração e mediante prévia autorização do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 4 de Dezembro de 2000:
 
-Carla Isabel Vaz Tavares Figueiredo Capelo, técnica superior de saúde do ramo de farmácia - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de seis meses, eventualmente renovável por iguais períodos até ao limite de dois anos, e com o vencimento correspondente ao índice 120 do escalão 1 do anexo ao [Decreto-Lei n.º 501/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), de 19 de Novembro, a partir de 19 de Fevereiro de 2001.
+[nome], técnica superior de saúde do ramo de farmácia - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de seis meses, eventualmente renovável por iguais períodos até ao limite de dois anos, e com o vencimento correspondente ao índice 120 do escalão 1 do anexo ao [Decreto-Lei n.º 501/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), de 19 de Novembro, a partir de 19 de Fevereiro de 2001.
 
 16 de Maio de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

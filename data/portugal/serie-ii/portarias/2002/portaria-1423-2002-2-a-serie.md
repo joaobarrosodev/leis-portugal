@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 1423/2002 (2.ª série)
 
-Portaria n.º 1423/2002 (2.ª série). - Por portaria de 9 de Agosto de 2002 do general Chefe do Estado-Maior do Exército, foi promovido aos postos a seguir indicados, nos termos do [Decreto-Lei n.º 134/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-1997-352275), de 31 de Maio, o CAP ART GRAD COR (DFA) 51300011, Victor Manuel Manso Pires:
+Portaria n.º 1423/2002 (2.ª série). - Por portaria de 9 de Agosto de 2002 do general Chefe do Estado-Maior do Exército, foi promovido aos postos a seguir indicados, nos termos do [Decreto-Lei n.º 134/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-1997-352275), de 31 de Maio, o CAP ART GRAD COR (DFA) [número], [nome]:
 
 Major, com antiguidade de 1 de Janeiro de 1974;
 
@@ -99,7 +101,7 @@ Tenente-coronel, com antiguidade de 20 de Setembro de 1982;
 
 Coronel, com antiguidade de 13 de Julho de 1988.
 
-Fica posicionado na escala de antiguidade do quadro especial de artilharia à esquerda do COR ART 51372711, José Augusto Moura Soares, e à direita do COR ART 51341311, João Manuel de Melo Mariz Fernandes.
+Fica posicionado na escala de antiguidade do quadro especial de artilharia à esquerda do COR ART [número], [nome], e à direita do COR ART [número], [nome].
 
 Tem direito aos vencimentos do posto de coronel desde 1 de Junho de 1997, nos termos do n.º 2 do [Decreto-Lei n.º 134/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-1997-352275), de 31 de Maio, ficando integrado no escalão 3 da estrutura remuneratória, ao abrigo do n.º 2 do artigo 13.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto, desde a mesma data.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Cláusula 1.ª
 
 Âmbito de aplicação
 
-1 - O presente acordo coletivo de empregador público, adiante designado por ACEP, obriga por um lado, a União de Freguesias Alcórrego e Maranhão, adiante designado por Empregador Público (EP) e por outro, a totalidade dos trabalhadores do EP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEP.
+1 - O presente acordo coletivo de empregador público, adiante designado por ACEP, obriga por um lado, a União de Freguesias [nome], adiante designado por Empregador Público (EP) e por outro, a totalidade dos trabalhadores do EP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEP.
 
 2 - O presente ACEP é celebrado ao abrigo do disposto no artigo 14.º n.º 2 da Lei Geral do Trabalho em Funções Públicas, doravante designada LTFP, aplica-se no âmbito territorial abrangido pelo EP, constituindo um todo orgânico e vinculando, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
@@ -353,9 +355,9 @@ Pela associação sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José António Oliveira Cardoso, na qualidade de Membro da Direcção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direcção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Joaquim Augusto Carvalho de Sousa, na qualidade de Membro da Direcção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direcção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 16 de agosto de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 58/2017, a fls. 52 do Livro n.º 2.
 

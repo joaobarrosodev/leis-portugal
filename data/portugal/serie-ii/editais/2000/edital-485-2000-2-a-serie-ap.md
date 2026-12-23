@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 485/2000 (2.ª série) - AP. - José Manuel da Costa Carreira Marques, presidente da Câmara Municipal de Beja:
 
-Faz público, nos termos do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, se encontra aberto entre os dias 23 de Novembro de 2000 e 24 de Fevereiro de 2001, o período de discussão pública da alteração ao Plano de Pormenor da Rua do Alferes Malheiro/D. Manuel I - Beja, que está exposto no edifício do Departamento Técnico - secretaria.
+Faz público, nos termos do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, se encontra aberto entre os dias 23 de Novembro de 2000 e 24 de Fevereiro de 2001, o período de discussão pública da alteração ao Plano de Pormenor da Rua do Alferes Malheiro/[nome] I - Beja, que está exposto no edifício do Departamento Técnico - secretaria.
 
 As reclamações, observações ou sugestões deverão ser apresentadas por escrito.
 

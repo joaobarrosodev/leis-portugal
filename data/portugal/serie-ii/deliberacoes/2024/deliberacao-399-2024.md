@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ A Unidade de Investimento na Agricultura e Pescas, integra a Divisão de Apoio �
 
 As atribuições e competências prosseguidas por esta Unidade, resultaram do processo de integração da Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo, na CCDR Lisboa e Vale do Tejo, I. P. e da efetiva assunção das atribuições e competências daquela Direção Regional por este Instituto no dia 1 de março de 2024, pelo que importa dotar a mencionada unidade com o necessário e adequado dirigente intermédio de 1.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de António Correia Monteiro Alves, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Diretor da Unidade de Investimento na Agricultura e Pescas, deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Diretor da Unidade de Investimento na Agricultura e Pescas, deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Diretor, cargo de direção intermédia de 1.º grau, da Unidade de Investimento na Agricultura e Pescas, depois de ponderado o curriculum e desempenho do Licenciado em Economia e Pós-graduado em Análise Financeira, António Correia Monteiro Alves, o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Diretor, cargo de direção intermédia de 1.º grau, da Unidade de Investimento na Agricultura e Pescas, depois de ponderado o curriculum e desempenho do Licenciado em Economia e Pós-graduado em Análise Financeira, [nome], o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, produzindo efeitos a 1 de março de 2024.
 
@@ -119,36 +121,6 @@ A nota curricular consta em anexo.
 
 Nota curricular
 
-Nome: António Correia Monteiro Alves
-
-Nacionalidade: Portuguesa
-
-Data de nascimento: 20 de janeiro de 1967.
-
-Habilitações Académicas:
-
-Pós-Graduação em Análise Financeira no ISEG da Universidade Técnica de Lisboa, em 1995.
-
-Licenciatura em Economia pela Faculdade de Economia da Universidade de Coimbra, em 1993;
-
-Experiência Profissional:
-
-Desde março de 2023 - Técnico Superior do IFAP, no Departamento de Apoio de Mercado na Unidade de Produtos Financeiros desempenhando funções nas áreas das Linhas de Crédito Agrícola e dos Seguros.
-
-De julho de 2020 a fevereiro de 2023 - Gestor Adjunto do PDR2020, com responsabilidade das áreas operacionais do investimento (Agricultura, Agroindústria, Florestas, Regadio, Leader e Inovação/Conhecimento).
-
-De julho de 2018 a junho de 2020 - Técnico Superior do IFAP, na Direção de Apoio ao Investimento na Unidade de Acompanhamento de Programas desempenhando funções no acompanhamento dos Programas PRORURAL+, PRODERAM, MAR2020 e PDR2020.
-
-De junho de 2016 a junho de 2018 - Secretário Técnico da Área de Investimento nas medidas da Agricultura, Agroindústria, Florestas e Regadios, do PDR2020.
-
-De agosto de 2009 a maio de 2016 - Coordenador da Área de Investimento nas medidas da Agricultura, Agroindústria, Florestas, Regadios, Eletrificação e Caminhos Agrícolas do PRODER e, desde 2014 até junho de 2016, do PDR2020.
-
-De janeiro de 2008 a julho de 2009 - Assessor no Secretariado Técnico da Autoridade de Gestão do Programa de Desenvolvimento Rural (PRODER) com funções nas medidas de Agroindústria.
-
-De abril de 1995 a dezembro de 2007 - Técnico do IFADAP na Direção de Investimento - Serviço de Agroindústria;
-
-De 1994 a 1995 - Colaboração com empresas de consultoria no setor dos têxteis e confeções, na elaboração de projetos de investimento a fundos comunitários.
-
-Em 1993 - Colaborador no Centro de Estudos de Economia Internacional e Europeia (CEDIN) do Instituto Superior de Economia e Gestão, na recolha de dados e preparação de estudos.
+[…]
 
 317480921

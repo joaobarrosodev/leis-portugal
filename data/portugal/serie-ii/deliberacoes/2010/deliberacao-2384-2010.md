@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2343231:por
 title: Deliberação n.º 2384/2010
 short_title: null
-summary: Autorizada a acumulação de funções públicas à enfermeira especialista Ana Maria Neves Martins Luís
+summary: Autorizada a acumulação de funções públicas à enfermeira especialista [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 2 de Dezembro de 2010.
 
-Ana Maria Neves Martins Luís, Enfermeira Especialista do mapa de pessoal do Hospital José Joaquim Fernandes de Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja.
+[nome], Enfermeira Especialista do mapa de pessoal do Hospital José Joaquim Fernandes de Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

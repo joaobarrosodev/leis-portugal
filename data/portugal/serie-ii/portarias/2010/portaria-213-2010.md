@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2104194:por
 title: Portaria n.º 213/2010
 short_title: null
-summary: Graduação em tenente-coronel do major SAR NIM 13930072, João Filipe
+summary: Graduação em tenente-coronel do major SAR NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Por portaria de 19 de Outubro de 2009 de S. Ex.ª major-general director de Administração DE Recursos Humanos, no uso da subdelegação de competências do Exmo. TGEN ajudante-general do Exército por delegação de S. Ex.ª o general Chefe Do Estado-Maior Do Exército conferida pelo [Despacho n.º 4316/2007](https://diariodarepublica.pt/dr/detalhe/despacho/4316-2007-2526910) de 31 de Janeiro e publicado no Diário da República, 2.ª série, n.º 49, de 9 de Março de 2007, foi graduado no posto de tenente-coronel, nos termos da alínea d) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444) de 06 de Março, o:
 
-MAJ SAR 13930072 - João Esteves Filipe.
+MAJ SAR [número] - [nome].
 
 Conta a graduação no posto de tenente-coronel desde 28 de Agosto de 2009, data a partir da qual lhe são devidos os respectivos vencimentos.
 

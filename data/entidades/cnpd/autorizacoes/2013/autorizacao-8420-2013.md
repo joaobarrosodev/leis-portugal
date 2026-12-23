@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58983
 title: Autorização da CNPD n.º 8420/2013
 short_title: null
-summary: PEDRO MIGUEL MULIANO PRAGOSA — Videovigilância - Instalações - Espalo Plena Natureza - Pedreiras
+summary: '[nome] — Videovigilância - Instalações - Espalo Plena Natureza - Pedreiras'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PEDRO MIGUEL MULIANO PRAGOSA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 84202013
 O Pedido
-Pedro Miguel Muliano Pragosa veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Espaço Plena Natureza, sito na Rua
-Cabeço Tenhoso, nas Pedreiras.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Espaço Plena Natureza, sito na [morada].
 Pretende-se colocar 2 câmaras que abrangem o acesso às boxes dos cavalos e o picadeiro.
 Há visualização de imagens em tempo real.
 Não há transmissão de imagens para o exterior do local de instalação do sistema.
@@ -118,7 +117,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Proc. 5289/13 | 3
 COMISSÃO NACIONAL
-DE PROTECÇAO DE DADOS 1. Responsável pelo tratamento - Pedro Miguel Muliano Pragosa.
+DE PROTECÇAO DE DADOS 1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Comunicação de dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

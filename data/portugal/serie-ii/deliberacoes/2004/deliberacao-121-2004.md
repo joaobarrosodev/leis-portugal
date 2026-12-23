@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,42 +92,42 @@ Deliberação n.º 121/2004. - Por deliberação do plenário da Academia Nacion
 
 Directores da Biblioteca:
 
-Investigador António Valdemar.
+Investigador [nome].
 
-Doutor Fernando Guedes.
+Doutor [nome].
 
 Conservador do património artístico:
 
-Prof. Pintor Luís Filipe de Abreu.
+Prof. [nome].
 
 Director do Centro de Informação e Arquivo:
 
-Dr. Fernando Castelo Branco.
+Dr. [nome].
 
 Director do registo bibliográfico:
 
-Investigador João Loureiro de Figueiredo.
+Investigador [nome].
 
 Comissão directiva dos trabalhadores do Inventário Artístico de Portugal:
 
-Prof. Arquitecto Augusto Pereira Brandão.
+Prof. [nome].
 
-Investigador António Valdemar.
+Investigador [nome].
 
-Prof. Pintor João Conceição Ferreira.
+Prof. [nome].
 
 Delegados da comissão administrativa dos prémios:
 
-Investigador António Valdemar.
+Investigador [nome].
 
-Investigador João Loureiro de Figueiredo.
+Investigador [nome].
 
 Comissão directiva do boletim/revista e outras publicações:
 
-Director - Prof. Arquitecto Augusto Pereira Brandão.
+Director - Prof. [nome].
 
-Sec. redacção - Investigador António Valdemar.
+Sec. redacção - Investigador [nome].
 
-Vogal - Doutor Fernando Guedes.
+Vogal - Doutor [nome].
 
 14 de Janeiro de 2004. - O Presidente, Augusto Pereira Brandão.

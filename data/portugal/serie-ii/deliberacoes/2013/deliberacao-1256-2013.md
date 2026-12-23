@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -333,7 +335,7 @@ Para a prossecução das atribuições cometidas à Câmara Municipal, os servi�
 
 2.3.1 - Setor de Obras por Administração Direta
 
-2.3.1.1 - Serviço de Obras de Construção Civil, Carpintaria e Serralharia
+2.3.1.1 - Serviço de Obras de Construção Civil, [nome]
 
 2.3.1.2 - Serviço de Obras de Infraestruturas, Redes de saneamento, Eletricidade e Equipamentos Mecânicos
 
@@ -1043,7 +1045,7 @@ A Unidade Orgânica Obras Municipais - UOOM compreende as seguintes subunidades 
 
 3.1 - Setor de Obras por Administração Direta:
 
-3.1.1 - Serviço de Obras de Construção Civil, Carpintaria e Serralharia
+3.1.1 - Serviço de Obras de Construção Civil, [nome]
 
 3.1.2 - Serviço de Obras de Infraestruturas, Redes de saneamento, Eletricidade e Equipamentos Mecânicos
 
@@ -1291,7 +1293,7 @@ l) Exercer as demais funções que lhe forem cometidas por lei, despacho ou orde
 
 ###### Artigo 41.º — Setor de Obras por Administração Direta
 
-Compete ao Serviço de Obras de Construção Civil, Carpintaria e Serralharia, designadamente:
+Compete ao Serviço de Obras de Construção Civil, [nome], designadamente:
 
 a) Promover a gestão e executar as obras por administração direta, exercendo o permanente controlo físico - financeiro;
 

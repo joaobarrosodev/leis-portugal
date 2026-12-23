@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 325/2005
 
-Deliberação n.º 325/2005. - A firma TECNIMEDE - Sociedade Técnico-Medicinal, S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos Unizitro, granulado para suspensão oral, 250 mg, concedida em 30 de Março de 2000, consubstanciada na autorização com os registos n.os 4725396 e 3132792, Azitromicina Medicamed, granulado para suspensão oral, 250 mg, concedida em 10 de Fevereiro de 2001, consubstanciada na autorização com o registo n.º 3441391, requereu ao INFARMED a revogação dos mesmos.
+Deliberação n.º 325/2005. - A firma TECNIMEDE - Sociedade Técnico-Medicinal, S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos Unizitro, granulado para suspensão oral, 250 mg, concedida em 30 de Março de 2000, consubstanciada na autorização com os registos n.os [número] e [número], [nome], granulado para suspensão oral, 250 mg, concedida em 10 de Fevereiro de 2001, consubstanciada na autorização com o registo n.º 3441391, requereu ao INFARMED a revogação dos mesmos.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

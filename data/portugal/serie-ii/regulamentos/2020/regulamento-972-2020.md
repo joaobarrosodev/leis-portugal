@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -408,7 +410,7 @@ a) Jardim de Infância;
 
 b) 1.º Ciclo do Ensino Básico;
 
-c) Componente de Apoio à Família (CAF) e AAAF geridas pela Cáritas Diocesanas de Coimbra, nos períodos de interrupção letiva e férias escolares.
+c) Componente de Apoio à Família (CAF) e AAAF geridas pela [nome], nos períodos de interrupção letiva e férias escolares.
 
 4 - Refeitório Escolar - Centro Escolar de São Martinho da Cortiça:
 
@@ -432,7 +434,7 @@ a) Jardim de Infância;
 
 b) 1.º Ciclo do Ensino Básico;
 
-c) Componente de Apoio à Família (CAF) e AAAF geridas pela Cáritas Diocesana de Coimbra, nos períodos de interrupção letivas e férias escolares.
+c) Componente de Apoio à Família (CAF) e AAAF geridas pela [nome], nos períodos de interrupção letivas e férias escolares.
 
 ## ANEXO II — [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/11/215000000/0015900167.pdf)
 

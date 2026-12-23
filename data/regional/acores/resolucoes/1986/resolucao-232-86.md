@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:30981991:por
 title: Resolução n.º 232/86
 short_title: null
-summary: "Adjudica ao arquitecto Jorge Manuel Farelo Pinto a elaboração do projecto da \"Escola Secundária da Praia da Vitória\"\
-  .\0"
+summary: Adjudica ao arquitecto [nome] a elaboração do projecto da "Escola Secundária da Praia da Vitória".
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: not_in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2367/2010
 
-Por ter saído com inexactidão o despacho n.º 13208/2010, publicado no Diário da República, 2.ª série, n.º 158, de 16 de Agosto de 2010, rectifica-se que onde se lê «O vice-presidente professor Armando António Pereira Teles Fortes poderá delegar esta competência nos termos do n.º 2 do artigo 19.º dos Estatutos do ISEL.» deve ler-se «O vice-presidente professor Armando António Pereira Teles Fortes poderá subdelegar, total ou parcialmente, a competência ora delegada.».
+Por ter saído com inexactidão o despacho n.º 13208/2010, publicado no Diário da República, 2.ª série, n.º 158, de 16 de Agosto de 2010, rectifica-se que onde se lê «O vice-presidente professor [nome] poderá delegar esta competência nos termos do n.º 2 do artigo 19.º dos Estatutos do ISEL.» deve ler-se «O vice-presidente professor [nome] poderá subdelegar, total ou parcialmente, a competência ora delegada.».
 
 11 de Novembro de 2010. - O Presidente, José Carlos Lourenço Quadrado.
 

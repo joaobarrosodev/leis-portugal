@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ validation:
 
 1 - Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e no n.º 2 do artigo 48.º dos Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 61/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-2008-975668), publicado no Diário da República, 2.ª série, de 5 de Dezembro de 2008, e ainda ao abrigo do estabelecido no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro, o Conselho de Gestão, em reunião de 27 de Outubro de 2009, deliberou delegar nos seguintes titulares:
 
-Doutor Paulo Jorge Sousa Cruz - Departamento Autónomo de Arquitectura;
+Doutor [nome] - Departamento Autónomo de Arquitectura;
 
-Doutora Maria Cecília Lemos Pinto Estrela Leão - Escola de Ciências da Saúde;
+Doutora [nome] - Escola de Ciências da Saúde;
 
-Doutora Maria Manuela Sansonetty Gonçalves Corte-Real - Escola de Ciências;
+Doutora [nome] - Escola de Ciências;
 
-Doutor Mário João Ferreira Monte - Escola de Direito;
+Doutor [nome] - Escola de Direito;
 
-Doutora Maria Helena Almeida Silva Guimarães - Escola de Economia e Gestão;
+Doutora [nome] - Escola de Economia e Gestão;
 
-Doutor José Álvaro Brandão Soares Carvalho - Escola de Engenharia;
+Doutor [nome] - Escola de Engenharia;
 
-Mestre Maria Filomena Pereira Gomes - Escola Superior de Enfermagem;
+Mestre [nome] - Escola Superior de Enfermagem;
 
-Doutor Moisés Adão Lemos Martins - Instituto de Ciências Sociais;
+Doutor [nome] - Instituto de Ciências Sociais;
 
-Doutora Maria Eduarda Bicudo Azeredo Keating - Instituto de Letras e Ciências Humanas;
+Doutora [nome] - Instituto de Letras e Ciências Humanas;
 
 No âmbito da competência administrativa e competência de gestão das unidades orgânicas de ensino e investigação, a competência para a prática dos actos a seguir indicados:
 
@@ -132,9 +134,9 @@ g) Autorizar a realização de despesas referentes às deslocações e ajudas de
 
 2 - Considerando que está em curso o processo de constituição dos órgãos de governo do Instituto de Educação e da Escola de Psicologia e tendo em conta a necessidade de assegurar o normal funcionamento do Instituto de Educação e Psicologia e do Instituto de Estudos da Criança, até à tomada de posse dos novos Presidentes, em resultado das eleições decorrentes do novo enquadramento estatutário daquele Instituto e Escola, delega-se nos:
 
-Doutor Paulo Maria Bastos da Silva Dias - Instituto de Educação e Psicologia;
+Doutor [nome] - Instituto de Educação e Psicologia;
 
-Doutora Maria Luísa Garcia Alonso - Instituto de Estudos da Criança;
+Doutora [nome] - Instituto de Estudos da Criança;
 
 as competências enunciadas nas várias alíneas do número anterior.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Edital n.º 51/2002 (2.ª série) - AP. - Regulamento Municipal para Efeito de C
 
 Torna público que, em sessão de 30 de Novembro de 2001 da Assembleia Municipal de Terras de Bouro, foi aprovado o Regulamento Municipal para Efeito de Cedências ao Município previstas no n.º 4 do artigo 44.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, alterado pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, e demais legislação complementar, conforme edital que se publica.
 
-E eu, Jacinta Fátima Cerqueira Coelho, chefe de secção, o subscrevi.
+E eu, [nome], chefe de secção, o subscrevi.
 
 18 de Dezembro de 2001. - O Presidente da Câmara, José António de Araújo.
 

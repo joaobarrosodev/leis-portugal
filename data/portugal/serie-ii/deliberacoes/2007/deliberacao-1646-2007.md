@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,32 +86,32 @@ validation:
 
 Por deliberação do conselho de administração do Hospital de Santa Marta de 28 de Junho de 2007, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros-chefes do quadro deste Hospital abaixo indicados, pelo período de 90 dias, com início em 1 de Julho de 2007:
 
-Anabela David Caetano Madaleno.
+[nome].
 
-Armandina do Carmo Antunes.
+[nome].
 
-Edite Jesus Pedro Nobre Diniz.
+[nome].
 
-Isidro Francisco Lutas Faustino.
+[nome].
 
-Lucinda Maria Valério Pacheco.
+[nome].
 
-Maria Clara Oliveira Vital.
+[nome].
 
-Maria da Graça Silva Quaresma.
+[nome].
 
-Maria Isabel Coelho Jorge.
+[nome].
 
-Marília Fátima Santos Feteira.
+[nome].
 
-Mário Alberto Matos Duque.
+[nome].
 
-Mercedes Bilbao de Carvalho.
+[nome].
 
-Mónica Alexandra Miranda Pereira.
+[nome].
 
-Paula Maria Pereira Santos.
+[nome].
 
-Susana Maria Vieira Ramos.
+[nome].
 
 1 de Agosto de 2007. - O Vogal Executivo, Daniel Ferro.

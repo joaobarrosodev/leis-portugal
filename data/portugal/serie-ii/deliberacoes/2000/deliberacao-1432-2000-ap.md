@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1432/2000 - AP. - Por despacho do conselho de administração do Hospital Doutor José Maria Grande de 26 de Julho de 2000:
 
-Autorizada a concessão de licença sem vencimento de longa duração, à assistente graduada de cardiologia Isabel Maria Santos Ribeiro Vieira Duque, com efeitos a 1 de Setembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+Autorizada a concessão de licença sem vencimento de longa duração, à assistente graduada de cardiologia [nome], com efeitos a 1 de Setembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Julho de 2000. - O Director, João do Carmo Dias.

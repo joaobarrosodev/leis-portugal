@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 1843/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exérc
 
 Passagem à situação de reserva:
 
-1SAR QAMAN (72832571) Ilídio Pires Vilabril, nos termos da alínea c) do artigo 153.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 1 de Outubro de 2002. Fica com a remuneração mensal de Euro 1 320,59. Conta 37 anos, 7 meses e 15 dias de serviço, nos termos do artigo 45.º do EMFAR.
+1SAR QAMAN ([número]) [nome], nos termos da alínea c) do artigo 153.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 1 de Outubro de 2002. Fica com a remuneração mensal de Euro 1 320,59. Conta 37 anos, 7 meses e 15 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 30 de Outubro de 2002. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director de Administração e Mobilização do Pessoal, José Manuel Freire Nogueira, major-general.

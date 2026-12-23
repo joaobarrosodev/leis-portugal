@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -255,7 +257,7 @@ a) 20 % na utilização livre de ginásios municipais, piscinas cobertas e campo
 
 b) 10 % nos serviços a prestar pelas casas da juventude;
 
-c) 10 % nas visitas ao Museu Barco Varino "Liberdade" organizadas pela Câmara Municipal, para adultos;
+c) 10 % nas visitas ao Museu [nome] "Liberdade" organizadas pela Câmara Municipal, para adultos;
 
 d) 10 % nas ações de formação a realizar pelas casas da juventude;
 
@@ -343,9 +345,9 @@ a) Os serviços a realizar no concelho por viaturas municipais de transporte col
 
 b) Tendo a conta a especificidade do transporte de material associado à atividade teatral, o município de Vila Franca de Xira assegurará gratuitamente, dentro do concelho e no contexto da disponibilidade de parque automóvel próprio, o transporte de material inerente a atuações dos grupos de teatro de amadores do concelho, consideradas ao abrigo do Programa de Atividades Culturais Descentralizadas.
 
-12 - Barco Varino "Liberdade"
+12 - [nome] "Liberdade"
 
-a) Estão isentas de pagamento as crianças até aos 4 anos, inclusive, nas visitas ao núcleo museu Barco Varino "Liberdade". O número de crianças conta para efeitos de lotação do barco.
+a) Estão isentas de pagamento as crianças até aos 4 anos, inclusive, nas visitas ao núcleo museu [nome] "Liberdade". O número de crianças conta para efeitos de lotação do barco.
 
 13 - Cortes ou condicionamentos de trânsito
 
@@ -912,7 +914,7 @@ Este Regulamento e a Tabela de Taxas e Preços que o integra entram em vigor, ap
 | iii) 12 m2 a 15 m2... | 3.32 (euro) |
 | iv) Mais 15 m2... | 3.86 (euro) |
 | s) Abastecimento e descarga de autocaravana... | 4.42 (euro) |
-| 1.2 - Alojamentos complementares - bungalows (Tejo, Avieiro, Barco Varino, Colete Encarnado, Campino, Lezíria), obrigatório o mínimo de 2 noites.<br>Todas as reservas têm direito a um lugar de parqueamento para 1 viatura, inclui roupa de cama e de casa de banho.<br>Estadias superiores a 7 dias - 15 % desconto. |  |
+| 1.2 - Alojamentos complementares - bungalows (Tejo, Avieiro, Barco [nome], Colete Encarnado, Campino, Lezíria), obrigatório o mínimo de 2 noites.<br>Todas as reservas têm direito a um lugar de parqueamento para 1 viatura, inclui roupa de cama e de casa de banho.<br>Estadias superiores a 7 dias - 15 % desconto. |  |
 | 1.2.1 - Alojamento por dia (entrada após as 15h e saída até às 12h), em regime de self catering: |  |
 | a) 2 pessoas... | 43.97 (euro) |
 | b) 4 pessoas... | 66.45 (euro) |
@@ -956,7 +958,7 @@ Este Regulamento e a Tabela de Taxas e Preços que o integra entram em vigor, ap
 | iii) 12 m2 a 15 m2... | 4.44 (euro) |
 | iv) Mais 15 m2... | 5.52 (euro) |
 | s) Abastecimento e descarga de autocaravana... | 4.42 (euro) |
-| 2.2 - Alojamentos complementares - bungalows (Tejo, Avieiro, Barco Varino, Colete Encarnado, Campino, Lezíria), obrigatório o mínimo de 2 noites.<br>Todas as reservas têm direito a um lugar de parqueamento para 1 viatura, inclui roupa de cama e de casa de banho.<br>Estadias superiores a 7 dias - 15 % desconto. |  |
+| 2.2 - Alojamentos complementares - bungalows (Tejo, Avieiro, Barco [nome], Colete Encarnado, Campino, Lezíria), obrigatório o mínimo de 2 noites.<br>Todas as reservas têm direito a um lugar de parqueamento para 1 viatura, inclui roupa de cama e de casa de banho.<br>Estadias superiores a 7 dias - 15 % desconto. |  |
 | 2.2.1 - Alojamento por dia (entrada após as 15h e saída até às 12h), em regime de self catering: |  |
 | a) 2 pessoas... | 65.47 (euro) |
 | b) 4 pessoas... | 88.92 (euro) |

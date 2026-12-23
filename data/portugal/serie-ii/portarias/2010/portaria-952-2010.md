@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1132670:por
 title: Portaria n.º 952/2010
 short_title: null
-summary: Promoção a tenente dos Aferes ESPE
+summary: Promoção a tenente dos [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ Por portaria de 07 de Outubro de 2010 do major-general director de Administraç�
 
 Técnicos de Pessoal e Secretariado
 
-Alferes 11252195 Marco Alexandre Nascimento Ordonho
+Alferes [número] [nome]
 
-Alferes 20949192 José Manuel Gonçalves Guia
+Alferes [número] [nome]
 
-Alferes 22419893 João Paulo Silva Garcia
+Alferes [número] [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2010, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439) de 14 de Outubro.
 

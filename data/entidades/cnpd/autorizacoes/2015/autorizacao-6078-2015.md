@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:79007
 title: Autorização da CNPD n.º 6078/2015
 short_title: null
-summary: Alfredo Manuel Rocha Ferreira de Azevedo — Protecção de Pessoas e Bens - Videovigilância.
+summary: '[nome] — Protecção de Pessoas e Bens - Videovigilância.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Alfredo Manuel Rocha Ferreira de Azevedo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Autorização n.° 6078 12015
 Pedido
-Alfredo Manuel Rocha Ferreira de Azevedo notificou à CNPD um tratamento de dados resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar em terreno agrícola (prédio urbano), de que é proprietário, sito na Rua Central de Esmoriz, Âncede, Baião.
+[nome] notificou à CNPD um tratamento de dados resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar em terreno agrícola (prédio urbano), de que é proprietário, sito na [morada].
 O sistema de videovigilância é composto por 5 câmaras, cuja captação de imagens abrange o terreno agricola e zona privada.
 Há visualização de imagens em tempo real, pelo proprietário, não havendo transmissão de imagens para o exterior.
 No âmbito da prestação de esclarecimentos adicionais solicitados pela CNPD, foi declarado que as câmaras não captam trabalhadores agrícolas, propriedade de terceiros ou a via pública. Foi ainda declarado que pela propriedade. não passam caminhos comuns.
@@ -113,10 +113,10 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo n.913227/2014/ 3 K
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável: Alfredo Manuel Rocha Ferreira de Azevedo
+Responsável: [nome]
 Finalidade: Proteção de pessoas e bens
 Categoria de dados pessoais tratados: imagens captadas pelo sistema de videovigilância
-Forma do exercício do direito de acesso: por solicitação presencial ao responsável no seguinte endereço: Rua Central de Esmoriz, 4560-015 Âncede, Baião
+Forma do exercício do direito de acesso: por solicitação presencial ao responsável no seguinte endereço: [morada], Baião
 Comunicação das imagens: apenas no âmbito de processo judicial
 Interconexões: não há
 Transferências internacionais: não há

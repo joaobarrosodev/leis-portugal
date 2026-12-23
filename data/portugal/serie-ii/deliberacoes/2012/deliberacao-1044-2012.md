@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:759726:por
 title: Deliberação n.º 1044/2012
 short_title: null
-summary: Delegação de competências na colaboradora Márcia Carmo Viana
+summary: Delegação de competências na colaboradora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1044/2012
 
-Ao abrigo do disposto nos n.º 2 do artigo 8.º e n.º 2 do artigo 11.º, ambos dos Estatutos da Parque Escolar, E. P. E., aprovados pelo [Decreto-Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2007-517859), de 21 de fevereiro, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, deliberou o Conselho de Administração da Parque Escolar, E. P. E., em 6 de junho de 2012, aprovar, na sequência da ausência prolongada da colaboradora Ana Rita Lobo, que exerce a função de diretora da área de Contabilidade da Direção Geral Administrativa e Financeira, a delegação, na colaboradora Márcia Carmo Viana, das competências delegadas na referida diretora, previstas no ponto 7 da deliberação do Conselho de Administração, publicada sob o n.º 836/2012, na 2.ª série do Diário da República, de 25 de junho, durante o período de ausência daquela Diretora.
+Ao abrigo do disposto nos n.º 2 do artigo 8.º e n.º 2 do artigo 11.º, ambos dos Estatutos da Parque Escolar, E. P. E., aprovados pelo [Decreto-Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2007-517859), de 21 de fevereiro, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, deliberou o Conselho de Administração da Parque Escolar, E. P. E., em 6 de junho de 2012, aprovar, na sequência da ausência prolongada da colaboradora [nome], que exerce a função de diretora da área de Contabilidade da Direção Geral Administrativa e Financeira, a delegação, na colaboradora [nome], das competências delegadas na referida diretora, previstas no ponto 7 da deliberação do Conselho de Administração, publicada sob o n.º 836/2012, na 2.ª série do Diário da República, de 25 de junho, durante o período de ausência daquela Diretora.
 
 A presente deliberação produz efeitos desde 6 de junho de 2012, tendo sido revogada por deliberação do Conselho de Administração de 10 de julho de 2012.
 

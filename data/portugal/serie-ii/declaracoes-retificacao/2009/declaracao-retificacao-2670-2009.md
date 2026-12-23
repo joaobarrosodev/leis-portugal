@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Por ter saído com inexactidão, no Diário da República, 2.ª série, n.º 181, de 23 de Setembro de 2009, a p. 38 787, o despacho (extracto) n.º 21 401/2009, o mesmo assim se rectifica:
 
-«Ao abrigo do disposto nos n.os 5 e 6 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de Abril, conjugados com a alínea d) do artigo 15.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro, com a redacção dada pelo artigo 12.º do [Decreto-Lei n.º 81/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), de 2 de Abril, designo, em comissão de serviço, delegado de saúde-adjunto o Dr. José Aníbal Herdade Barreiros, assistente graduado da carreira médica de saúde pública, sob proposta do conselho directivo da Administração Regional de Saúde Centro, I. P., ouvido o director executivo do Agrupamento de Centros de Saúde/ACES Baixo Mondego II.»
+«Ao abrigo do disposto nos n.os 5 e 6 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de Abril, conjugados com a alínea d) do artigo 15.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro, com a redacção dada pelo artigo 12.º do [Decreto-Lei n.º 81/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), de 2 de Abril, designo, em comissão de serviço, delegado de saúde-adjunto o Dr. [nome], assistente graduado da carreira médica de saúde pública, sob proposta do conselho directivo da Administração Regional de Saúde Centro, I. P., ouvido o director executivo do Agrupamento de Centros de Saúde/ACES Baixo Mondego II.»
 
 1 de Outubro de 2009. - O Director-Geral, Francisco George.
 

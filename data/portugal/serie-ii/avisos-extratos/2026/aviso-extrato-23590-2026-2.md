@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Extinção do vínculo de emprego público
 
-Nos termos e para os efeitos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, de acordo com o disposto na alínea d) do n.º 1 do artigo 289.º e no n.º 1 do artigo 304.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi extinto o vínculo de emprego público do docente Raúl João Silveira da Bernarda, integrado na carreira de docente e pertencente ao quadro de agrupamento, por denúncia do contrato de trabalho em funções públicas por tempo indeterminado, por iniciativa do próprio, com efeitos a 19 de outubro de 2026.
+Nos termos e para os efeitos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, de acordo com o disposto na alínea d) do n.º 1 do artigo 289.º e no n.º 1 do artigo 304.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi extinto o vínculo de emprego público do docente [nome], integrado na carreira de docente e pertencente ao quadro de agrupamento, por denúncia do contrato de trabalho em funções públicas por tempo indeterminado, por iniciativa do próprio, com efeitos a 19 de outubro de 2026.
 
 17 de setembro de 2026. - A Diretora, Prudência Maria Martins Valente.
 

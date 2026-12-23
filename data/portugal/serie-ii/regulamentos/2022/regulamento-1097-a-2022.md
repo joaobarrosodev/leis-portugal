@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ e) Apresentar rendimento coletável anual do agregado familiar não superior a 1
 
 1 - Os procedimentos de candidatura à atribuição de bolsas de estudo iniciam-se, preferencialmente, mediante submissão de formulário em formato eletrónico.
 
-2 - Em caso de dúvida, devem ser contactados os serviços responsáveis pela área da Educação do Município de Viseu, através do e-mail bolsaseducacao@cmviseu.pt.
+2 - Em caso de dúvida, devem ser contactados os serviços responsáveis pela área da Educação do Município de Viseu, através do e-mail [número].
 
 3 - O formulário deverá ser obrigatoriamente acompanhado dos seguintes elementos:
 

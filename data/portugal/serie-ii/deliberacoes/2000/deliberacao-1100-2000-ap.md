@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1100/2000 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 18 de Abril de 2000:
 
-Alcino da Silva Oliveira, enfermeiro - autorizado o regresso da situação de licença sem vencimento de longa duração.
+[nome], enfermeiro - autorizado o regresso da situação de licença sem vencimento de longa duração.
 
 25 de Maio de 2000. - O Presidente do Conselho de Administração, António J. Sousa e Silva.

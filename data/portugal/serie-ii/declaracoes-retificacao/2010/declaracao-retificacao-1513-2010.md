@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1513/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 127, de 2 de Julho de 2010, a p. 36149, o despacho (extracto) n.º 10966/2010, rectifica-se que onde se lê «Grupo 110 - Maria Eugénia Santos Rodrigues Leite» deve ler-se «Grupo 100 - Maria Eugénia Santos Rodrigues Leite».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 127, de 2 de Julho de 2010, a p. [número], o despacho (extracto) n.º 10966/2010, rectifica-se que onde se lê «Grupo 110 - [nome]» deve ler-se «Grupo 100 - [nome]».
 
 20 de Julho de 2010. - Pela Directora, Ana Paula Gomes de Lemos e Sousa Marques Santos.
 

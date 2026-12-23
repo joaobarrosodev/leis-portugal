@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1571730:por
 title: Deliberação n.º 982/2012
 short_title: null
-summary: Autorização da consolidação definitiva da mobilidade interna na categoria de assistente operacional de José Batista
-  Nogueira no mapa de pessoal do Instituto Politécnico do Cávado e do Ave
+summary: Autorização da consolidação definitiva da mobilidade interna na categoria de assistente operacional de [nome] no
+  mapa de pessoal do Instituto Politécnico do Cávado e do Ave
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 982/2012
 
-Por deliberação do Conselho de Gestão de 02 de julho de 2012, foi autorizada a consolidação da mobilidade interna na categoria, com efeitos a 16 de maio de 2012, segundo o disposto no artigo 64.º da lei n.º 12-A/2008, de 27 de fevereiro, alterado pelo artigo 35.º da lei n.º 64-B/2011, de 30 de dezembro, do trabalhador José Batista Nogueira, proveniente do Quadro Único do Ministério da Educação, afeto à Área Educativa de Viana do Castelo.
+Por deliberação do Conselho de Gestão de 02 de julho de 2012, foi autorizada a consolidação da mobilidade interna na categoria, com efeitos a 16 de maio de 2012, segundo o disposto no artigo 64.º da lei n.º 12-A/2008, de 27 de fevereiro, alterado pelo artigo 35.º da lei n.º 64-B/2011, de 30 de dezembro, do trabalhador [nome], proveniente do Quadro Único do Ministério da Educação, afeto à Área Educativa de Viana do Castelo.
 
 Nestes termos, o referido trabalhador transita para o mapa de pessoal do Instituto Politécnico do Cávado e do Ave, com a remuneração mensal de (euro) 532,08, posicionado na 2.ª posição remuneratória, no 2.º nível remuneratório, da carreira de assistente operacional, da categoria de assistente operacional.
 

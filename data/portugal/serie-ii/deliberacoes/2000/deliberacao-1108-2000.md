@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1108/2000. - Por deliberação de 28 de Julho de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro:
 
-Ana Maria Justa Forte da Rocha Lourenço e Maria Helena Matos Pinto Monteiro Afonso, assistentes administrativas especialistas no Serviço Sub-Regional da Guarda do quadro de pessoal do Centro Regional de Segurança Social do Centro - nomeadas chefes de secção no mesmo serviço e quadro, precedendo concurso, e exoneradas da categoria anterior à data da assinatura dos respectivos termos de aceitação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistentes administrativas especialistas no Serviço Sub-Regional da Guarda do quadro de pessoal do Centro Regional de Segurança Social do Centro - nomeadas chefes de secção no mesmo serviço e quadro, precedendo concurso, e exoneradas da categoria anterior à data da assinatura dos respectivos termos de aceitação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Agosto de 2000. - O Director, António Carlos Camejo Martins.

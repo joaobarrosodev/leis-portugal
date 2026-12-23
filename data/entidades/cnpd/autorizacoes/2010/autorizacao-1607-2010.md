@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22736
 title: Autorização da CNPD n.º 1607/2010
 short_title: null
-summary: JOÃO CARLOS DA SILVA LOPES BARROSO — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO CARLOS DA SILVA LOPES BARROSO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 2278/08
-AUTORIZAÇÃO N° 1607 12010 1. João Carlos da Silva Lopes Barroso veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Rua Garrett n°18 - Lagos)
+AUTORIZAÇÃO N° 1607 12010 1. [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Rua Garrett n°18 - Lagos)
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 8 câmaras na área comercial, balcão, zona de expositores de produtos e arrumos.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (*).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.º n.º 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - João Carlos da Silva Lopes Barroso.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -(2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
@@ -129,8 +129,8 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Ana Roque, Carlos Lobo, Helena Delgado António (Relatora), Vasco Almeida,
-Luis Barroso, Luís Paiva de Andrade 59d0
+Ana Roque, [nome] Lobo, Helena Delgado António (Relatora), Vasco Almeida,
+Luis [nome], Luís Paiva de Andrade 59d0
 Luís Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

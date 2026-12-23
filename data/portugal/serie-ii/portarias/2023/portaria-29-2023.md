@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206092936:por
 title: Portaria n.º 29/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, ao técnico informático adjunto Sérgio Carlos Cardoso Ferreira
+summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, ao técnico informático adjunto [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 29/2023
 
-Louvo, por proposta do diretor-geral da Polícia Judiciária Militar, o técnico informático adjunto Sérgio Carlos Cardoso Ferreira, pelo empenho, disponibilidade, dedicação e capacidade técnica que tem demonstrado no assegurar do bom desempenho dos sistemas informáticos de elevada criticidade, no exercício das suas funções na área informática da Polícia Judiciária Militar, ao longo dos últimos 7 anos.
+Louvo, por proposta do diretor-geral da Polícia Judiciária Militar, o técnico informático adjunto [nome], pelo empenho, disponibilidade, dedicação e capacidade técnica que tem demonstrado no assegurar do bom desempenho dos sistemas informáticos de elevada criticidade, no exercício das suas funções na área informática da Polícia Judiciária Militar, ao longo dos últimos 7 anos.
 
 Neste período sempre se pautou por uma postura extremamente cordial e colaborativa, demonstrando ser possuidor de sólidos conhecimentos profissionais e de um forte interesse na sua constante valorização pessoal, em prol das tarefas que lhe foram cometidas.
 
@@ -94,9 +96,9 @@ Não obstante o grande afluxo de trabalho com que diariamente se depara, sempre 
 
 Dotado de grande dinamismo e entusiasmo, conferiu a si próprio elevados padrões de desempenho, desenvolvendo, de uma forma proativa, um trabalho de grande mérito e qualidade. Do seu esforço e iniciativa resultou um proveitoso contributo para a melhoria dos sistemas informáticos da Polícia Judiciária Militar, tendo, simultaneamente, prestado importante colaboração na área do apoio informático ao utilizador, bem como na área de gestão e comunicações de redes, de onde se destaca a colaboração nas reestruturações dos Data Center (DC) de Lisboa e Porto da Polícia Judiciária Militar.
 
-Pelas razões expostas, bem como pelo elevado espírito de missão, de serviço e de bem servir, aliados a um bom relacionamento pessoal, inegável educação, lealdade e honestidade, é inteiramente merecedor que os serviços prestados pelo técnico de informática adjunto Sérgio Ferreira, sejam reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão da Polícia Judiciária Militar e consequentemente para a missão do Ministério da Defesa Nacional.
+Pelas razões expostas, bem como pelo elevado espírito de missão, de serviço e de bem servir, aliados a um bom relacionamento pessoal, inegável educação, lealdade e honestidade, é inteiramente merecedor que os serviços prestados pelo técnico de informática adjunto [nome], sejam reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão da Polícia Judiciária Militar e consequentemente para a missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), na sua redação atual, concedo a Medalha da Defesa Nacional de 4.ª classe ao técnico informático adjunto Sérgio Carlos Cardoso Ferreira.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), na sua redação atual, concedo a Medalha da Defesa Nacional de 4.ª classe ao técnico informático adjunto [nome].
 
 5 de janeiro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

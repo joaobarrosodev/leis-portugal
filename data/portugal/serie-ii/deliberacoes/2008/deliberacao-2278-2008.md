@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2646286:por
 title: Deliberação n.º 2278/2008
 short_title: null
-summary: Nomeação de Sónia Soraia Dias Azenha, na categoria de assistente de psiquiatria da carreira médica hospitalar
+summary: Nomeação de [nome], na categoria de assistente de psiquiatria da carreira médica hospitalar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 22 de Julho de 2008:
 
-Sónia Soraia Dias Azenha, assistente eventual de psiquiatria do Hospital de Nossa Senhora da Conceição de Valongo - nomeada definitivamente, precedendo concurso, na categoria de assistente de psiquiatria, escalão 1, índice 120, da carreira médica hospitalar do quadro de pessoal deste Hospital, no regime de trabalho de tempo completo, ficando exonerada do lugar que ocupa, com efeitos à data da posse no novo lugar.
+[nome], assistente eventual de psiquiatria do Hospital de Nossa Senhora da Conceição de Valongo - nomeada definitivamente, precedendo concurso, na categoria de assistente de psiquiatria, escalão 1, índice 120, da carreira médica hospitalar do quadro de pessoal deste Hospital, no regime de trabalho de tempo completo, ficando exonerada do lugar que ocupa, com efeitos à data da posse no novo lugar.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

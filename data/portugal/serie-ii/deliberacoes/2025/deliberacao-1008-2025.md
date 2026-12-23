@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,13 +147,13 @@ O Conselho Diretivo da AIMA, I. P., na sua reunião de 22 de maio de 2025, ao ab
 
 Atentas as alterações orgânicas efetuadas, deliberou, de igual modo, o Conselho Diretivo:
 
-1 - Cessar nas suas funções como Diretora da Direção de Serviços de Contencioso e Apoio Jurídico Geral (SCAJ), a licenciada Rute Susana Guerreiro Gomes de Carvalho;
+1 - Cessar nas suas funções como Diretora da Direção de Serviços de Contencioso e Apoio Jurídico Geral (SCAJ), a licenciada [nome];
 
-2 - Cessar nas suas funções como Coordenadora da Unidade de Apoio Jurídico Geral (UAJ), a licenciada Rosa Maria Vargas Guerreiro Oliveira;
+2 - Cessar nas suas funções como Coordenadora da Unidade de Apoio Jurídico Geral (UAJ), a licenciada [nome];
 
-3 - Designar como Diretora da Direção de Serviços de Contencioso e Apoio Jurídico Geral (SCAJ), cargo direção intermédia de 2.º grau, a licenciada Rosa Maria Vargas Guerreiro Oliveira;
+3 - Designar como Diretora da Direção de Serviços de Contencioso e Apoio Jurídico Geral (SCAJ), cargo direção intermédia de 2.º grau, a licenciada [nome];
 
-4 - Designar como Coordenadora da Unidade de Afastamento, de Expulsão, de Readmissão e de Retorno (UARR), cargo de direção intermédia de 3.º grau, a licenciada Rute Susana Guerreiro Gomes de Carvalho.
+4 - Designar como Coordenadora da Unidade de Afastamento, de Expulsão, de Readmissão e de Retorno (UARR), cargo de direção intermédia de 3.º grau, a licenciada [nome].
 
 5 - As ora nomeadas possuem os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados nas sínteses curriculares em anexo à presente deliberação, da qual fazem parte integrante.
 
@@ -159,9 +161,9 @@ Atentas as alterações orgânicas efetuadas, deliberou, de igual modo, o Consel
 
 25 de julho de 2025. - O Presidente do Conselho Diretivo da AIMA, IP, Pedro Portugal Gaspar.
 
-## ANEXO — Rosa Maria Vargas Guerreiro de Oliveira
+## ANEXO — [nome]
 
-Nascida a 18 de junho de 1970, natural de Almada, com nacionalidade Portuguesa.
+Nascida a [data], natural de Almada, com nacionalidade Portuguesa.
 
 Habilitações literárias:
 
@@ -185,7 +187,7 @@ Ações de formação:
 
 Participação em várias ações de formação entre 2005, com especial incidência para: “Lei de Estrangeiros”, “Procedimentos sobre a Nova Lei da Nacionalidade”, “Direito da união Europeia (enquadramento e noções gerais)”, “Regime Jurídico das Contraordenações”, Código do Procedimento Administrativo”, “Brexit - Acordo de Saída”, “Código de Processo dos Tribunais Administrativos”.
 
-Rute Susana Guerreiro Gomes de Carvalho
+[nome]
 
 17 de julho de 1976, Alvalade, Lisboa.
 
@@ -211,9 +213,9 @@ Gestora do Gabinete de Apoio Jurídico ao Imigrante (GAJI), do Centro Nacional d
 
 Mediadora Sociocultural no Gabinete de Apoio Jurídico ao Imigrantes (GAJI), do Centro Nacional de Apoio ao Imigrante (CNAI), de Lisboa, do Alto Comissariado para a Imigração e as Minorias Étnicas (ACIME) - Protocolo entre o ACIME e a JRS Portugal - Serviço Jesuíta aos Refugiados (abril de 2006 a abril de 2007);
 
-Advogada na Sociedade de Advogados Tavares de Carvalho, Alvim, Xavier da Cunha & Associados, C. C. Amoreiras, Lisboa (março 2003 a abril de 2006) - advogada com inscrição suspensa, a seu pedido;
+Advogada na Sociedade de Advogados [nome], Alvim, [nome] & Associados, C. C. Amoreiras, Lisboa (março 2003 a abril de 2006) - advogada com inscrição suspensa, a seu pedido;
 
-Advogada-estagiária na Sociedade de Advogados Silva e Sousa & Associados, Sociedade de Advogados, C. C. Amoreiras, Lisboa (abril de 2001 a março de 2003).
+Advogada-estagiária na Sociedade de Advogados [nome] & Associados, Sociedade de Advogados, C. C. Amoreiras, Lisboa (abril de 2001 a março de 2003).
 
 Participação em Projetos/Grupos de Trabalho:
 

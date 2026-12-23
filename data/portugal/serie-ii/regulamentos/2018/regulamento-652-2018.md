@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Regulamento n.º 652/2018
 
-Nos termos e ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, conjugado com os artigos 7.º, n.os 1 e 2, alínea f) e 9.º, n.º 1, alínea f) do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, Pedro Miguel de Sousa Barrocas Martinho Cegonho, Presidente da Junta de Freguesia de Campo de Ourique, torna público, ao abrigo da competência que lhe confere a alínea h), do n.º 1, do artigo 16.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que a Assembleia de Freguesia de Campo de Ourique, em sessão ordinária de 26 de setembro de 2018, deliberou aprovar, após consulta pública, o Regulamento de Apoio à Família da Junta de Freguesia de Campo de Ourique, o qual entra em vigor no dia seguinte à publicação do presente aviso no Diário da República.
+Nos termos e ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, conjugado com os artigos 7.º, n.os 1 e 2, alínea f) e 9.º, n.º 1, alínea f) do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, [nome], Presidente da Junta de Freguesia de Campo de Ourique, torna público, ao abrigo da competência que lhe confere a alínea h), do n.º 1, do artigo 16.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que a Assembleia de Freguesia de Campo de Ourique, em sessão ordinária de 26 de setembro de 2018, deliberou aprovar, após consulta pública, o Regulamento de Apoio à Família da Junta de Freguesia de Campo de Ourique, o qual entra em vigor no dia seguinte à publicação do presente aviso no Diário da República.
 
 27 de setembro de 2018. - O Presidente da Junta de Freguesia de Campo de Ourique, Pedro Miguel de Sousa Barrocas Martinho Cegonho.
 
@@ -121,7 +123,7 @@ O papel determinante que a Junta de Freguesia de Campo de Ourique, o Agrupamento
 
 Que a Junta de Freguesia está na primeira linha de identificação das necessidades manifestadas pelas famílias e, como tal, torna-se essencial dar uma resposta social adequada, proporcionando a todos os alunos atividades lúdico-pedagógicas e assegurando o seu acompanhamento antes ou depois dos períodos letivos, independentemente da capacidade económica do agregado familiar a que pertencem;
 
-Atendendo às obrigações protocolares entre esta Junta, o Município de Lisboa, o Agrupamento de Escolas Manuel da Maia e o Agrupamento de Escolas Padre Bartolomeu de Gusmão, ou seja, nas Escolas de Santo Condestável, Ressano Garcia, Rainha Santa Isabel e Vale de Alcântara constituem-se como obrigações legais e contratuais desta Junta, o desenvolvimento do referido programa.
+Atendendo às obrigações protocolares entre esta Junta, o Município de Lisboa, o Agrupamento de Escolas [nome] e o Agrupamento de Escolas [nome], ou seja, nas Escolas de Santo Condestável, [nome], Rainha Santa Isabel e Vale de Alcântara constituem-se como obrigações legais e contratuais desta Junta, o desenvolvimento do referido programa.
 
 Com efeito, atendendo à necessidade de regular o seu normal funcionamento em atinência aos princípios e objetivos que lhe estão na base, considera esta Junta necessária a elaboração do um Regulamento do Programa.
 

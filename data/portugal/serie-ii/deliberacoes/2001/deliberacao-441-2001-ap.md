@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 441/2001 - AP. - Por deliberação do conselho de administração de 25 de Janeiro de 2001:
 
-Gilberto Manuel Nascimento Santos Carvalho - nomeado definitivamente, por ter sido aprovado no estágio de ingresso na carreira de informática, programador-adjunto de 2.ª classe do quadro deste Hospital, considerando-se rescindido o contrato administrativo de provimento a partir da data da aceitação do novo lugar. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado definitivamente, por ter sido aprovado no estágio de ingresso na carreira de informática, programador-adjunto de 2.ª classe do quadro deste Hospital, considerando-se rescindido o contrato administrativo de provimento a partir da data da aceitação do novo lugar. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 29 de Janeiro de 2001. - O Director, Alfredo Lacerda Cabral.

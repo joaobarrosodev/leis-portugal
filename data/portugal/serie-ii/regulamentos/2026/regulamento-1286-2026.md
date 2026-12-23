@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Paulo Luís Marques Nunes, Presidente da Junta de Freguesia da União das Fregue
 
 Mais torna público que o projeto do regulamento em apreço poderá ser consultado nas instalações da sede da Freguesia, sitas em Rua Padre Feliciano Oliveira, n.º 15, 1.º Dtº, 2435-284 Freixianda, durante o período normal de funcionamento, assim como na página da Internet, em www.freixiandafarrioformigais.pt.
 
-Os interessados podem apresentar eventuais sugestões, as quais deverão ser formuladas por escrito de forma fundamentada e dirigidas ao Senhor Presidente da Junta de Freguesia, para Rua Padre Feliciano Oliveira, n.º 15, 1.º Dtº, 2435-284 Freixianda ou para o endereço de correio eletrónico uf.freixianda.farrio.formigais@gmail.com.
+Os interessados podem apresentar eventuais sugestões, as quais deverão ser formuladas por escrito de forma fundamentada e dirigidas ao Senhor Presidente da Junta de Freguesia, para Rua [morada] Dtº, [morada] Freixianda ou para o endereço de correio eletrónico [número].
 
 Para constar e devidos efeitos, se publica este e outros de igual teor, que vão ser afixados nos lugares de estilo da Freguesia.
 

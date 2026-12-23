@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1317479:por
 title: Deliberação n.º 1774/2011
 short_title: null
-summary: Nomeia Maria Amália de Almeida Firmino Purificação Morgado directora-adjunta de Segurança Social do Centro Distrital
-  de Santarém
+summary: Nomeia [nome] directora-adjunta de Segurança Social do Centro Distrital de Santarém
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,16 +84,12 @@ validation:
 
 # Deliberação n.º 1774/2011
 
-Por Deliberação do Conselho Directivo, n.º 003/11, de 4 de Janeiro, homologada pelo Secretário de Estado da Segurança Social em 19 de Janeiro, foi nomeada Directora Adjunta de Segurança Social do Centro Distrital de Santarém, serviço do Instituto da Segurança Social, I. P., Maria Amália de Almeida Firmino Purificação Morgado, com efeitos a 16 de Janeiro de 2011.
+Por Deliberação do Conselho Directivo, n.º 003/11, de 4 de Janeiro, homologada pelo Secretário de Estado da Segurança Social em 19 de Janeiro, foi nomeada Directora Adjunta de Segurança Social do Centro Distrital de Santarém, serviço do Instituto da Segurança Social, I. P., [nome], com efeitos a 16 de Janeiro de 2011.
 
-15.Junho.2011. - O Presidente, pelo Conselho Directivo, Edmundo Martinho.
+15.Junho.2011. - O Presidente, pelo Conselho Directivo, [nome].
 
 ## ANEXO — Nota curricular
 
-Maria Amália de Almeida Firmino Purificação Morgado, licenciada em Ciências Sociais e Políticas, pela Universidade Técnica de Lisboa é Assessora Principal da carreira Técnica Superior, com vínculo efectivo ao Instituto da Segurança Social, I. P.
-
-Desempenhou funções como: Directora Adjunta de Segurança Social do Centro Distrital de Santarém (desde 1/2008); Directora de Unidade de Previdência e Apoio à Família, (de 01/2004 a 12/2007); Directora de Unidade de Protecção Social de Cidadania (09/2001 a 12/2003); Chefe de Divisão da Acção Social (01/2000-09/2001); Coordenadora Sub-regional do RMG no distrito de Santarém (1997/1999); Assessora junto da Administração do Hospital Distrital de Santarém; Chefe de Divisão da Acção Social (04/1987-10/1993); técnica superior de Estatística, Organização, Planeamento e Documentação; Chefe de Secção da Ex-Caixa de Previdência e Abono de Família do Distrito de Santarém (desde a sua admissão em 07/1972);
-
-Integrou também: A Comissão Provisória de Gestão do Centro de Bem-Estar Social de Alcanena de Dezembro de 2003 a Março de 2005 (nomeação judicial); a Comissão Distrital da Protecção Civil de Santarém; o Conselho Geral do Hospital Distrital de Santarém.
+[…]
 
 204811921

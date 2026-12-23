@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Assim:
 
 Ao abrigo do disposto nos n.os 2 e 3 do artigo 1.º do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, com as alterações decorrentes do artigo 2.º do [Decreto-Lei n.º 227/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1985-183014), de 4 de Julho, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar a Direcção-Geral do Património a adquirir para o património do Estado Português o prédio urbano sito na Rua do Marquês de Pombal, 46-52, na freguesia e concelho de Peso da Régua, inscrito na respectiva matriz sob o artigo n.º 105 e descrito na Conservatória do Registo Predial de Peso da Régua na ficha n.º 00645/010894, da referida freguesia, para instalações do Museu da Região do Douro.
+1 - Autorizar a Direcção-Geral do Património a adquirir para o património do Estado Português o prédio urbano sito na Rua do Marquês de Pombal, 46-52, na freguesia e concelho de Peso da Régua, inscrito na respectiva matriz sob o artigo n.º 105 e descrito na Conservatória do Registo Predial de Peso da Régua na ficha n.º [número], da referida freguesia, para instalações do Museu da Região do Douro.
 
 2 - Que a aquisição será efectuada com dispensa de oferta pública de acordo com o disposto no n.º 3 da [Resolução do Conselho de Ministros n.º 20/83](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/20-1983-308559), de 31 de Janeiro, e pela importância total de Euro 1 705 888,81, despesa a suportar por verbas do PIDDAC, a satisfazer nos anos de 2004 e 2005, de acordo com o seguinte plano:
 

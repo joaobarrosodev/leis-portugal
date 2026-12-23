@@ -4,9 +4,9 @@ id: pt:dre:2213955:por
 title: Portaria n.º 740-DX/2012
 short_title: null
 summary: Amplia a área de classificação, altera a designação e altera a categoria de classificação de imóvel de interesse
-  público para conjunto de interesse público da Igreja e antigo Convento de São Francisco e Fábrica Robinson, em Portalegre,
-  classificada como imóvel de interesse público (IIP) pelo Decreto n.º 47 508, publicado no Diário do Governo, I Série, n.º
-  20, de 24 de janeiro de 1967, e fixa a zona especial de proteção deste conjunto
+  público para conjunto de interesse público da Igreja e antigo Convento de São Francisco e [nome], em Portalegre, classificada
+  como imóvel de interesse público (IIP) pelo Decreto n.º 47 508, publicado no Diário do Governo, I Série, n.º 20, de 24 de
+  janeiro de 1967, e fixa a zona especial de proteção deste conjunto
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,21 +116,21 @@ validation:
 
 A "Igreja de São Francisco", em Portalegre, encontra-se classificada como imóvel de interesse público (IIP), conforme [Decreto n.º 47508](https://diariodarepublica.pt/dr/detalhe/decreto/47508-1967-500897), publicado no Diário do Governo, I Série, n.º 20, de 24 de janeiro de 1967.
 
-O Convento de São Francisco foi fundado no último quartel do século XIII, e sofreu profundas campanhas de obras posteriores. Das obras góticas restam apenas os dois absidíolos da cabeceira, algumas abóbadas de cruzaria de ogivas assentes em capitéis de decoração vegetalista e as elegantes janelas da nave. No século XVI, o corpo da igreja e o cruzeiro foram reformulados, e o absidíolo Sul foi adaptado como capela de Gaspar Fragoso, albergando um monumental túmulo e retábulo manuelino. As mais importantes obras datam, porém, de meados de Seiscentos, incidindo sobre a quase totalidade do conjunto, incluindo o portal principal, a capela-mor e o claustro, testemunhando o impacto que o Barroco tardio teve neste espaço.
+O Convento de São Francisco foi fundado no último quartel do século XIII, e sofreu profundas campanhas de obras posteriores. Das obras góticas restam apenas os dois absidíolos da cabeceira, algumas abóbadas de cruzaria de ogivas assentes em capitéis de decoração vegetalista e as elegantes janelas da nave. No século XVI, o corpo da igreja e o cruzeiro foram reformulados, e o absidíolo Sul foi adaptado como capela de [nome], albergando um monumental túmulo e retábulo manuelino. As mais importantes obras datam, porém, de meados de Seiscentos, incidindo sobre a quase totalidade do conjunto, incluindo o portal principal, a capela-mor e o claustro, testemunhando o impacto que o Barroco tardio teve neste espaço.
 
-Após a extinção das Ordens Religiosas, que determinou a rápida degradação do convento, parcialmente adaptado como quartel, e o abandono da igreja, parte da cerca conventual adquiriu novos usos. A oficina de cortiça aí instalada pelo inglês Thomas Reynolds foi alugada em 1848, e mais tarde vendida em hasta pública, ao comerciante Georges Williams Robinson. Esta seria a base da Fábrica de Cortiça Robinson, instalação industrial gerida por sucessivas administrações familiares e finalmente transferida para mãos portuguesas em 1941. Numa primeira fase, foram reutilizadas as áreas correspondentes à antiga livraria conventual e ao refeitório, sobre o qual se ergueram os dois primeiros edifícios fabris. O edifício destinado ao fabrico de rolhas é já de construção contemporânea.
+Após a extinção das Ordens Religiosas, que determinou a rápida degradação do convento, parcialmente adaptado como quartel, e o abandono da igreja, parte da cerca conventual adquiriu novos usos. A oficina de cortiça aí instalada pelo inglês [nome] foi alugada em 1848, e mais tarde vendida em hasta pública, ao comerciante [nome]. Esta seria a base da Fábrica de [nome], instalação industrial gerida por sucessivas administrações familiares e finalmente transferida para mãos portuguesas em 1941. Numa primeira fase, foram reutilizadas as áreas correspondentes à antiga livraria conventual e ao refeitório, sobre o qual se ergueram os dois primeiros edifícios fabris. O edifício destinado ao fabrico de rolhas é já de construção contemporânea.
 
 À importância patrimonial das estruturas do complexo fabril, tanto as originárias do antigo convento como as levantadas de raiz, soma-se o valor do equipamento industrial atualmente in situ, e que inclui uma linha de doze autoclaves para cozimento dos aglomerados negros de cortiça, associada aos respectivos sistemas de energia e de vapor instalados ainda na primeira metade do século XX. Entre as estruturas mais recentes, nem todas de uso exclusivamente fabril, devem ser mencionadas as habitações de trabalhadores e proprietários, para além de uma creche erguida junto à fábrica.
 
 Assim, pela presente portaria, procede-se às seguintes alterações:
 
-i) - à ampliação da área classificada, de forma a incluir o antigo Convento de São Francisco, os edifícios onde veio posteriormente a funcionar a Fábrica Robinson, e todas as estruturas fabris, incluindo maquinaria pesada e altos-fornos, por se tratar de um conjunto patrimonial com evidente coerência e unidade, excedendo o valor memorial e artístico da igreja (e convento) e estendendo-se ao uso fabril das instalações, que passam assim a constituir um testemunho religioso, cultural, económico, social e urbanístico da maior importância para a cidade de Portalegre até à segunda metade do século XX;
+i) - à ampliação da área classificada, de forma a incluir o antigo Convento de São Francisco, os edifícios onde veio posteriormente a funcionar a [nome], e todas as estruturas fabris, incluindo maquinaria pesada e altos-fornos, por se tratar de um conjunto patrimonial com evidente coerência e unidade, excedendo o valor memorial e artístico da igreja (e convento) e estendendo-se ao uso fabril das instalações, que passam assim a constituir um testemunho religioso, cultural, económico, social e urbanístico da maior importância para a cidade de Portalegre até à segunda metade do século XX;
 
 ii) - à redenominação do conjunto classificado;
 
 iii) - da categoria de classificação, de imóvel de interesse público (IIP) para conjunto de interesse público (CIP), de acordo com a legislação em vigor.
 
-A ampliação da área classificada do Conjunto constituído pela Igreja e antigo Convento de São Francisco e Fábrica Robinson reflete os critérios constantes do artigo 17.º da lei n.º 107/2001, de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística e à sua extensão e ao que nela se reflete do ponto de vista da memória colectiva.
+A ampliação da área classificada do Conjunto constituído pela Igreja e antigo Convento de São Francisco e [nome] reflete os critérios constantes do artigo 17.º da lei n.º 107/2001, de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística e à sua extensão e ao que nela se reflete do ponto de vista da memória colectiva.
 
 Nos termos do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, e tendo em vista a proteção e salvaguarda do conjunto, são fixadas algumas restrições.
 
@@ -144,9 +146,9 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-1 - E ampliada a área da "Igreja de São Francisco", em Portalegre, classificada como imóvel de interesse público (IIP) pelo [Decreto n.º 47508](https://diariodarepublica.pt/dr/detalhe/decreto/47508-1967-500897), publicado no Diário do Governo, I Série, n.º 20, de 24 de janeiro de 1967, passando a abranger o antigo Convento de São Francisco, os edifícios onde veio posteriormente a funcionar a Fábrica Robinson, e todas as estruturas fabris, incluindo maquinaria pesada e altos-fornos, conforme planta de delimitação constante do anexo ao presente decreto e que deste faz parte integrante.
+1 - E ampliada a área da "Igreja de São Francisco", em Portalegre, classificada como imóvel de interesse público (IIP) pelo [Decreto n.º 47508](https://diariodarepublica.pt/dr/detalhe/decreto/47508-1967-500897), publicado no Diário do Governo, I Série, n.º 20, de 24 de janeiro de 1967, passando a abranger o antigo Convento de São Francisco, os edifícios onde veio posteriormente a funcionar a [nome], e todas as estruturas fabris, incluindo maquinaria pesada e altos-fornos, conforme planta de delimitação constante do anexo ao presente decreto e que deste faz parte integrante.
 
-2 - O conjunto referido no número anterior passa a ser designado por Conjunto constituído pela Igreja e antigo Convento de São Francisco e Fábrica Robinson, na Praça da República, no Largo dos Aviadores, na Avenida Vitorino Nemésio, na Estrada Nacional 246 e na Rua Olinda Sardinha, Portalegre, freguesia da Sé, concelho e distrito de Portalegre.
+2 - O conjunto referido no número anterior passa a ser designado por Conjunto constituído pela Igreja e antigo Convento de São Francisco e [nome], na Praça da República, no Largo dos Aviadores, na Avenida Vitorino Nemésio, na Estrada Nacional 246 e na Rua Olinda Sardinha, Portalegre, freguesia da Sé, concelho e distrito de Portalegre.
 
 3 - É alterada a categoria de classificação, de imóvel de interesse público (IIP) para conjunto de interesse público (CIP).
 

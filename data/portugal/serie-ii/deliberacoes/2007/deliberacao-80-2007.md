@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1402541:por
 title: Deliberação n.º 80/2007
 short_title: null
-summary: Renovação do contrato a termo certo com o profissional Pedro Jorge Magalhães, como motorista, pelo período de três
-  meses
+summary: Renovação do contrato a termo certo com o profissional [nome], como motorista, pelo período de três meses
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 80/2007
 
-Por deliberação de 6 de Dezembro de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi a Pedro Jorge Magalhães autorizada a renovação do contrato de trabalho a termo certo como motorista, pelo período de três meses, com trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos a 4 de Dezembro de 2006.
+Por deliberação de 6 de Dezembro de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi a [nome] autorizada a renovação do contrato de trabalho a termo certo como motorista, pelo período de três meses, com trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos a 4 de Dezembro de 2006.
 
 21 de Dezembro de 2006. - A Vogal do Conselho de Administração, Maria Suzete dos Santos Gonçalves.
 

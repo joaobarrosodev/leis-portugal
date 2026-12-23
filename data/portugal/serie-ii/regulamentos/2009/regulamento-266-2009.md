@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -747,11 +749,11 @@ O presente código entra em vigor 15 dias após a sua publicação no Diário da
 
 Aprovado pela Câmara Municipal em reunião ordinária de 14 de Abril de 2009.
 
-A Câmara Municipal, José Carlos Pinto dos Santos - Joaquim António da Rocha Moutinho de Carvalho - Carlos André Teles Paulo de Carvalho - Arlindo Augusto Genésio Gouveia - Elisa da Conceição Araújo Gomes Maia.
+A Câmara Municipal, José Carlos Pinto dos Santos - [nome] - [nome] - [nome] - [nome].
 
 Aprovado pela Assembleia Municipal em reunião ordinária de 30 de Abril de 2009.
 
-A Mesa da Assembleia, António Augusto Resende - Maria de Lurdes Ferraz Figueira Araújo - Gustavo Adolfo Monteiro Almeida.
+A Mesa da Assembleia, [nome] - [nome] - [nome].
 
 29 de Maio de 2009. - O Presidente da Câmara, José Carlos Pinto dos Santos.
 

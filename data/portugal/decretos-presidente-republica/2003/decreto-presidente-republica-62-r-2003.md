@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:638349:por
 title: Decreto do Presidente da República n.º 62-R/2003
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Sérgio Alexandre Soares Joaquim de Morais
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Sérgio Alexandre Soares Joaquim de Morais, de 28 anos de idade, no processo n.º 1782/01.8GBABF, do 2.º Juízo do Tribunal Judicial da Comarca de Albufeira, é reduzida, por indulto, em 6 meses de prisão, pelo esforço desenvolvido na reinserção social por via do estudo.
+A pena residual de prisão aplicada a [nome], de 28 anos de idade, no processo n.º [número], do 2.º Juízo do Tribunal Judicial da Comarca de Albufeira, é reduzida, por indulto, em 6 meses de prisão, pelo esforço desenvolvido na reinserção social por via do estudo.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

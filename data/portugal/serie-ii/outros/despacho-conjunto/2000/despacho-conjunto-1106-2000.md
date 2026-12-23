@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Despacho conjunto n.º 1106/2000. - Considerando o disposto no artigo 1.º do [Decreto-Lei n.º 392/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/392-1999-670992), de 1 de Outubro;
 
-Considerando que Maria Luísa Trindade Nunes Vaz Portugal Basílio, técnica superior principal do quadro de pessoal da Direcção-Geral do Ambiente, exerceu ininterruptamente funções de chefia na Administração Pública de Macau, no período compreendido entre 1 de Fevereiro de 1990 e 31 de Julho de 1999;
+Considerando que [nome], técnica superior principal do quadro de pessoal da Direcção-Geral do Ambiente, exerceu ininterruptamente funções de chefia na Administração Pública de Macau, no período compreendido entre 1 de Fevereiro de 1990 e 31 de Julho de 1999;
 
 Considerando que, nos termos do n.º 1 do artigo 2.º e dos n.os 1, 2 e 3 do artigo 3.º do citado diploma legal, reúne os requisitos exigidos para o provimento na categoria de assessor e requereu a criação do respectivo lugar;
 

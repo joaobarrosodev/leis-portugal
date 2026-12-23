@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Tendo-se verificado, a existência de lapso na publicação do [Aviso n.º 844/2
 
 Onde se lê:
 
-"(...) Cristina Maria Martins de França Pereira (...)"
+"(...) [nome] (...)"
 
 Deverá ler-se:
 
-"(...) Cristina Maria Martins de França Ferreira (...)"
+"(...) [nome] (...)"
 
 15 de Janeiro de 2009. - A Chefe da Divisão de Gestão dos Recursos Humanos, em regime de substituição e com subdelegação de competências, Ana Maria Canas.
 

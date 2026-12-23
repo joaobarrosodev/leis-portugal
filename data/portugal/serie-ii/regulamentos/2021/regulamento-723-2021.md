@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -356,11 +358,11 @@ A estrutura do ML-A compõe-se de uma sede e de vários núcleos museológicos q
 
 4.º O ML-A dispõe de oficina de conservação na sua sede.
 
-5.º Os núcleos museológicos de tutela camarária que constituem a estrutura do ML-A são o convento de Santo António, o núcleo museológico da Casa do Romeiro, a Casa da Cultura Carlos César, o núcleo museológico do Cabouco, e a Mercearia Central - Casa tradicional.
+5.º Os núcleos museológicos de tutela camarária que constituem a estrutura do ML-A são o convento de Santo António, o núcleo museológico da Casa do Romeiro, a Casa da Cultura [nome], o núcleo museológico do Cabouco, e a Mercearia Central - Casa tradicional.
 
 6.º Todos os núcleos possuem reservas cujo acesso é condicionado ao visitante comum. Esse acesso pode ser facultado a investigadores e especialistas, mediante pedido fundamentado à instituição;
 
-7.º Também integram a estrutura da instituição, como entidades parceiras, a Coleção Visitável da Matriz de Lagoa, e os núcleos museológicos da Ribeira Chã, ambos sob alçada das respetivas paróquias, o Centro Cultural da Caloura, e a Tenda do Ferreiro Ferrador, de competência privada e o Observatório Vulcanológico e Geotérmico dos Açores, coordenado pela respetiva associação;
+7.º Também integram a estrutura da instituição, como entidades parceiras, a Coleção Visitável da Matriz de Lagoa, e os núcleos museológicos da Ribeira Chã, ambos sob alçada das respetivas paróquias, o Centro Cultural da Caloura, e a Tenda do [nome], de competência privada e o Observatório Vulcanológico e Geotérmico dos Açores, coordenado pela respetiva associação;
 
 8.º As entidades parceiras obrigam-se a cumprir os requisitos das boas práticas museológicas, podendo beneficiar da orientação especializada, e da divulgação das suas atividades, disponibilizada pelo ML-A;
 
@@ -418,7 +420,7 @@ O Museu de Lagoa - Açores apoia a realização de exposições temporárias pro
 
 2.º A proposta será apreciada pela Câmara Municipal da Lagoa, através do Pelouro da Cultura e respetivo serviço de Educação e Cultura.
 
-3.º São disponibilizados dois espaços para esse fim: a sala de exposições temporárias no 1.º piso da Casa da Cultura Carlos César (Santa Cruz) e uma sala no Centro Comunitário João Bosco Mota Amaral (Água de Pau).
+3.º São disponibilizados dois espaços para esse fim: a sala de exposições temporárias no 1.º piso da Casa da Cultura [nome] (Santa Cruz) e uma sala no Centro Comunitário [nome] (Água de Pau).
 
 4.º Caso a proposta seja aprovada, a exposição será realizada conforme a disponibilidade do espaço e por um período máximo de dois meses.
 

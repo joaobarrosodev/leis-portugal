@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,139 +94,139 @@ Na sequência do despacho do conselho directivo da ARSLVT, I. P., de 11 de Maio 
 
 Candidatos admitidos:
 
-Ana Lúcia Esteve Torgal Cunha Freire.
+[nome].
 
-Ana Luísa Dourado Pacheco.
+[nome].
 
-Ana Paula da Costa António.
+[nome].
 
-Ana Sofia Matos Rodrigues de Oliveira.
+[nome].
 
-Carla Eugénia de Vasconcelos Ferreira da Costa.
+[nome].
 
-Carla Manuela Pavão Fragoso Dores da Conceição Rebelo.
+[nome].
 
-Carla Maria Andrade da Costa.
+[nome].
 
-Carlos Manuel Barroso Mateus.
+[nome].
 
-Carminda Vicente Pereira.
+[nome].
 
-Célia Maria Pires Mendes.
+[nome].
 
-Cidália Madalena Gomes Antunes.
+[nome].
 
-Clarisse dos Santos Melo.
+[nome].
 
-Cláudia Sofia Pereira Defesa.
+[nome].
 
-Diná Carla Cró Pereira de Oliveira.
+[nome].
 
-Esmeraldina da Conceição da Silva Rodrigues.
+[nome].
 
-Isabel Cristina Rocha Lemos Mota.
+[nome].
 
-Isabel Maria Alves Salgado Damas Mora.
+[nome].
 
-Isabel Maria Fernandes Mendes do Couto Guimas.
+[nome].
 
-Liliana Cristina da Silva Rodrigues.
+[nome].
 
-Luís Fernando Teixeira Penelas.
+[nome].
 
-Maria das Graças Cosmo Soares.
+[nome].
 
-Maria Isabel Portugal Nozes Pires.
+[nome].
 
-Maria Isabel Zúquete Pinto Elyseu Coimbra.
+[nome].
 
-Maria do Rosário Costa de Sousa Araújo Ribeiro da Costa.
+[nome].
 
-Maria João Baião Periquito e Gama.
+[nome].
 
-Maria Lucília Gonçalves Rodrigues Afonso.
+[nome].
 
-Maria Manuela Gouveia Rebelo.
+[nome].
 
-Milena Isabel Lopes Piedade.
+[nome].
 
-Paula Alexandra da Silva Rodrigues Baptista.
+[nome].
 
-Paula Luísa Ribeiro Ferreira Paulo.
+[nome].
 
-Porfírio Gomes Guedes.
+[nome].
 
-Raquel Cardoso da Costa Ralão.
+[nome].
 
-Sandra de Jesus Dinis dos Santos Cabral.
+[nome].
 
-Sandra Elisabete Capela Moreira Nunes.
+[nome].
 
-Sandra Maria Tavares Matela.
+[nome].
 
-Vera Ferreira Tomas Belo Santos.
+[nome].
 
 Candidatos excluídos:
 
-Ana Catarina Babau Cardoso Lourenço (a).
+[nome] (a).
 
-Ana Cristina Lopes Fernandes (a).
+[nome] (a).
 
-Ana Cristina Moreira de Barros Freire (a).
+[nome] (a).
 
-Ana Luzia Pisco Bexiga Calisto (a).
+[nome] (a).
 
-Ana Raquel Rainho Laranjeiro (a).
+[nome] (a).
 
-Ana Sofia Rato Santos Loureiro (a).
+[nome] (a).
 
-Ana Teresa da Cruz Valente (a).
+[nome] (a).
 
-Andreia Filipa Veloso Lampreia (a).
+[nome] (a).
 
-Andreia Marisa Teixeira de Morais Sampaio (a).
+[nome] (a).
 
-Cláudia Elisabete dos Santos Viana (a).
+[nome] (a).
 
-Cristina Maria Fernandes dos Santos (a).
+[nome] (a).
 
-Dina Mafalda Rebola Catambas (a).
+[nome] (a).
 
-Helena Maria Botelho Dias (a).
+[nome] (a).
 
-Inês Sofia Judas Caldeira Barrocas (a).
+[nome] (a).
 
-Lillian Neysa Lourenço Nave (a).
+[nome] (a).
 
-Maria Goreti Vieira Dias (a).
+[nome] (a).
 
-Nádia Santos Marta (a).
+[nome] (a).
 
-Raquel Patrícia Alves do Couto Bessa (a).
+[nome] (a).
 
-Rita Joana Ribeiro e Sousa de Fragoso (a).
+[nome] (a).
 
-Sara Maria Pires Afonso Órfão (a).
+[nome] (a).
 
-Sónia Paula Centeio da Silva (a).
+[nome] (a).
 
-Susana Cristina Rocha Roma (a).
+[nome] (a).
 
-Susana Isabel Barros Pereira (a).
+[nome] (a).
 
-Susana Maria Gaspar Lopes (a).
+[nome] (a).
 
-Tânia Alexandra Fernandes Moreira (a).
+[nome] (a).
 
-Tânia Isabel Figueiredo de Almeida (a).
+[nome] (a).
 
-Tânia Sofia Caldas Costa (a).
+[nome] (a).
 
-Tiago Daniel Silva Pereira da Costa (a).
+[nome] (a).
 
-Vanessa Filipa Lopes Ivo (a).
+[nome] (a).
 
-Vânia Raquel Duarte Alves de Sousa (a).
+[nome] (a).
 
 Motivos de exclusão - (a) candidato excluído por não se verificar o requisito do n.º 7.2, alínea e), do aviso n.º 15263/2010 (CTFP).
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:871917095:por
 title: Deliberação n.º 894/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Carlos Manuel Goulão Machado no cargo de chefe de divisão de Inovação e Sistemas
-  de Informação, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe de divisão de Inovação e Sistemas de Informação,
+  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Carlos Manuel Goulão Machado, no cargo de Chefe de Divisão de Inovação e Sistemas de Informação.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Inovação e Sistemas de Informação.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -129,54 +131,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Carlos Manuel Goulão Machado;
-
-Data de Nascimento: 14-04-1963.
-
-2 - Habilitações literárias:
-
-Mestre em Sistemas e Tecnologias de Informação, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra, 1996, com a classificação de Muito Bom;
-
-Licenciado em Geografia, pela Faculdade de Letras da Universidade de Coimbra, 1990, com a classificação de 14 valores;
-
-Habilitado com o Curso de Anatomia Patológica, Citológica e Tanatológica pela ESTSC, 1986, com a classificação de 16 valores;
-
-Habilitado com o Curso de Alta Direção em Administração Pública (CADAP), pelo INA, em 2005, com a classificação de 16 valores.
-
-3 - Experiência profissional:
-
-De julho de 2009 até 12 de 2023 Chefe da Divisão de Tecnologias, Comunicação e Imagem da Comissão de Coordenação e Desenvolvimento Regional do Centro;
-
-De 2005 até julho de 2009 esteve afeto ao Departamento de Recolha de Informação do INE onde desenvolveu atividade na área de Métodos e Sistemas de Recolha de Dados;
-
-Em 2009/2010 foi formador em Gestão Estratégica e de Projetos nos cursos CEFADAL e GEPAL do Centro de Estudos e Formação Autárquica (CEFA);
-
-Entre 1991 e 2004 foi Coordenador do Núcleo de Sistemas de Informação e Informática na Direção Regional do Centro do INE. Entre 2000 e 2003 acumulou com as funções de Coordenador do Núcleo de Promoção da Direção Regional do Centro do INE;
-
-Em 1991 ingressou no Instituto Nacional de Estatística como Técnico Superior de Informática;
-
-Entre 1990 e 1991 foi Professor Estagiário do Grupo 11.º na Escola Secundária Infanta D. Maria em Coimbra;
-
-Entre 1988 e 1990 foi Técnico de Diagnóstico e Terapêutica no Instituto de Medicina Legal de Coimbra;
-
-Entre 1986 e 1988 foi Técnico de Diagnóstico e Terapêutica no Centro Hospitalar de Coimbra;
-
-Participou em diversos grupos de trabalho na área dos Sistemas e Tecnologias da Informação, em diversos países europeus e no Eurostat, em representação do INE;
-
-Por nomeação do Secretário de Estado Adjunto e do Desenvolvimento Regional [Despacho n.º 5677/2020](https://diariodarepublica.pt/dr/detalhe/despacho/5677-2020-134212090) do DR, 2.ª série de 21 de maio de 2020, faz parte do Grupo de trabalho para o desenvolvimento de uma plataforma nacional para disponibilização dos incentivos, apoios e ofertas de infraestruturas;
-
-Integrou o Grupo Técnico responsável pela definição do sistema de informação de suporte à gestão dos fundos comunitários 2014-2020 - Portugal 2020 | Balcão 2020;
-
-É Encarregado de Proteção de Dados da CCDRC desde 2018;
-
-Por indicação da DGT, integrou a Comissão Científica das Jornadas Ibéricas de Infraestruturas de Dados Espaciais JIIDE 2023 e JIIDE 2022;
-
-Desde 2017, tem representado a CCDRC no Conselho de Orientação do Sistema Nacional de Informação Geográfica - COSNIG e do Conselho Coordenador de Cartografia;
-
-Foi membro do Instituto de Estudos Regionais e Urbanos da Universidade de Coimbra, entre 1992 e 2013, onde participou em diversos projetos de investigação;
-
-Entre 1992 e 2005 foi consultor na área dos sistemas e tecnologias da informação, de diversas empresas industriais da área da cerâmica e do vestuário.
+[…]
 
 317753454

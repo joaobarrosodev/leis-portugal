@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -352,7 +354,7 @@ Sem prejuízo de outras competências que lhe sejam delegadas ou subdelegadas, s
 
 2 - No âmbito do Sistema de Gestão Integrada de Fogos Rurais e no exercício das respetivas atribuições das Comissões regionais e sub-regionais:
 
-2.1 - Prestar suporte técnico e administrativo à Comissão Sub-Regional de Gestão Integrada de Fogos Rurais da AML e representar tecnicamente a AML na Comissão Regional de Gestão Integrada de Fogos Rurais de Lisboa e Vale do Tejo;
+2.1 - Prestar suporte técnico e administrativo à Comissão Sub-Regional de Gestão Integrada de Fogos Rurais [nome] e representar tecnicamente a AML na Comissão Regional de Gestão Integrada de Fogos Rurais de Lisboa e Vale do Tejo;
 
 2.2 - Monitorizar e acompanhar a implementação dos projetos e ações previstos nos instrumentos de planeamento de nível regional, sub-regional e municipal;
 
@@ -1654,7 +1656,7 @@ Sem prejuízo de outras competências que lhe sejam delegadas ou subdelegadas, s
 
 2 - No âmbito do Sistema de Gestão Integrada de Fogos Rurais e no exercício das respetivas atribuições das Comissões regionais e sub-regionais:
 
-2.1 - Prestar suporte técnico e administrativo à Comissão Sub-Regional de Gestão Integrada de Fogos Rurais da AML e representa tecnicamente a AML na Comissão Regional de Gestão Integrada de Fogos Rurais de Lisboa e Vale do Tejo;
+2.1 - Prestar suporte técnico e administrativo à Comissão Sub-Regional de Gestão Integrada de Fogos Rurais [nome] e representa tecnicamente a AML na Comissão Regional de Gestão Integrada de Fogos Rurais de Lisboa e Vale do Tejo;
 
 2.2 - Monitorizar e acompanhar a implementação dos projetos e ações previstos nos instrumentos de planeamento de nível regional, sub-regional e municipal;
 

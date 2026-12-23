@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1483271:por
 title: Portaria n.º 604/2010
 short_title: null
-summary: Abate do NRP Augusto Castilho
+summary: Abate do NRP [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 604/2010
 
-O NRP Augusto Castilho é uma corveta da classe João Coutinho, construída nos estaleiros Bazan em Espanha e aumentada ao efectivo dos navios da Armada em 14 de Novembro de 1970.
+O NRP [nome] é uma corveta da classe [nome], construída nos estaleiros Bazan em Espanha e aumentada ao efectivo dos navios da Armada em 14 de Novembro de 1970.
 
 Em 21 de Março de 2003 o navio passou ao estado de desarmamento, tendo em vista o seu subsequente abate.
 
@@ -98,7 +100,7 @@ Estão agora criadas as condições para se concretizar o seu abate e posterior 
 
 Assim:
 
-Ao abrigo do disposto no artigo 21.º do [Decreto Regulamentar n.º 40/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1994-654524), de 1 de Setembro, manda o Governo, pelo Ministro da Defesa Nacional, abater ao efectivo dos navios de guerra o NRP Augusto Castilho, a partir de 30 de Julho de 2010.
+Ao abrigo do disposto no artigo 21.º do [Decreto Regulamentar n.º 40/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1994-654524), de 1 de Setembro, manda o Governo, pelo Ministro da Defesa Nacional, abater ao efectivo dos navios de guerra o NRP [nome], a partir de 30 de Julho de 2010.
 
 22 de Julho de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

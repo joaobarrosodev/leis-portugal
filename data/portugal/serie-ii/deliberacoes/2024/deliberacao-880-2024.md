@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -361,7 +363,7 @@ Parte estática | Avaliação do conhecimento dos procedimentos e regras operaci
 | Critérios de avaliação | Verifica<br>(1) | Não verifica<br>(0) | Observações |
 | --- | --- | --- | --- |
 | 1 - Verificou a documentação (modelos) na Unidade Motora |  |  |  |
-| 2 - Verificou a selagem dos dispositivos Convel e Homem Morto |  |  |  |
+| 2 - Verificou a selagem dos dispositivos [nome] |  |  |  |
 | 3 - Indicou que níveis deve verificar, por exemplo: Água, óleo, combustível e areeiros |  |  |  |
 | 4 - Verificou a presença dos sinais portáteis e utensílios regulamentares na U.M. |  |  |  |
 | 5 - Introduziu corretamente no Painel de Bordo os dados do Convel |  |  |  |

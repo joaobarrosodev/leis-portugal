@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Declaração de rectificação n.º 1614/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 187, de 18 de Setembro de 2011, o aviso (extracto) n.º 19201/2011, rectifica-se que onde se lê «Maria Alice Leitão Toscano Pires Vicente [...] com a avaliação final de 17,87 valores» deve ler-se «Maria Alice Leitão Toscano Pires Vicente [...] com a avaliação final de 14,53 valores».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 187, de 18 de Setembro de 2011, o aviso (extracto) n.º 19201/2011, rectifica-se que onde se lê «[nome] [...] com a avaliação final de 17,87 valores» deve ler-se «[nome] [...] com a avaliação final de 14,53 valores».
 
-29 de Setembro de 2011. - O Presidente, A. J. Rodrigues Gonçalves.
+29 de Setembro de 2011. - O Presidente, [nome].
 
 205275306

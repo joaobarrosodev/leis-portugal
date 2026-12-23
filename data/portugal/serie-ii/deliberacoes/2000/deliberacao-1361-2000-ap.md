@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1361/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 5 de Julho de 2000:
 
-Luís Barreto das Dores, carpinteiro principal do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovido a encarregado do pessoal operário, do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a partir de 5 de Julho de 2000 por ter sido declarada a urgente conveniência de serviço, considerando-se exonerado do anterior lugar, a partir da mesma data.
+[nome], carpinteiro principal do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovido a encarregado do pessoal operário, do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a partir de 5 de Julho de 2000 por ter sido declarada a urgente conveniência de serviço, considerando-se exonerado do anterior lugar, a partir da mesma data.
 
-Fernando Martinho Marques da Cruz, nomeado electricista do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a partir de 6 de Julho de 2000, por ter sido declarada a urgente conveniência de serviço.
+[nome], nomeado electricista do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a partir de 6 de Julho de 2000, por ter sido declarada a urgente conveniência de serviço.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1423/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 19 de Julho de 2000:
 
-Júlia da Conceição Santos Pinho, Zulmira Rodrigues Rosa Guerreiro, Diamantino Louro Afonso Dias, Helena Maria de Matos Pires e Joaquim Luís Soares Cabanas, técnicos de análises clínicas e de saúde pública de 1.ª classe do quadro do Hospital de Santa Marta - promovidos a técnicos principais de análises clínicas e de saúde pública do quadro do mesmo Hospital, considerando-se exonerados do anterior lugar, a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], técnicos de análises clínicas e de saúde pública de 1.ª classe do quadro do Hospital de Santa Marta - promovidos a técnicos principais de análises clínicas e de saúde pública do quadro do mesmo Hospital, considerando-se exonerados do anterior lugar, a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Julho de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

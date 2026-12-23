@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:215527457:por
 title: Despacho (extrato) n.º 7324/2023
 short_title: null
-summary: Concessão da Medalha de Assiduidade de Segurança Pública Uma Estrela a vários militares da Guarda Nacional Republicana
+summary: Concessão da Medalha de Assiduidade de Segurança Pública [nome] a vários militares da Guarda Nacional Republicana
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 7324/2023
 
-Por despacho de Sua Ex.ª O Ministro da Administração Interna, de 22 de maio de 2023, foi concedida a Medalha de Assiduidade de Segurança Pública (Uma Estrela), a que se refere o artigo 22.º do [Decreto-Lei n.º 177/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1982-392849), de 12 de maio, aos seguintes militares desta Guarda:
+Por despacho de Sua Ex.ª O Ministro da Administração Interna, de 22 de maio de 2023, foi concedida a Medalha de Assiduidade de Segurança Pública ([nome]), a que se refere o artigo 22.º do [Decreto-Lei n.º 177/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1982-392849), de 12 de maio, aos seguintes militares desta Guarda:
 
 Comando Territorial de Évora
 

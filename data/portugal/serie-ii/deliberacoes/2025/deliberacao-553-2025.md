@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:915098833:por
 title: Deliberação n.º 553/2025
 short_title: null
-summary: Não renovação da comissão de serviço da licenciada Anabela de Almeida Costa como diretora do Departamento de Gestão
-  Financeira.
+summary: Não renovação da comissão de serviço da licenciada [nome] como diretora do Departamento de Gestão Financeira.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 553/2025
 
-O Conselho Diretivo do IGFSS, I. P., em reunião extraordinária de 18 de março de 2025, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, delibera não renovar a comissão de serviço da licenciada Anabela de Almeida Costa, em cargo de direção intermédia de 1.º grau, como diretora do Departamento de Gestão Financeira, do Instituto de Gestão Financeira da Segurança Social, IP, que exerce em comissão de serviço desde 01 de maio de 2022, nos termos e para os efeitos do disposto da alínea a) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
+O Conselho Diretivo do IGFSS, I. P., em reunião extraordinária de 18 de março de 2025, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, delibera não renovar a comissão de serviço da licenciada [nome], em cargo de direção intermédia de 1.º grau, como diretora do Departamento de Gestão Financeira, do Instituto de Gestão Financeira da Segurança Social, IP, que exerce em comissão de serviço desde 01 de maio de 2022, nos termos e para os efeitos do disposto da alínea a) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
 A não renovação da comissão de serviço produz efeitos a 30 de abril de 2025.
 

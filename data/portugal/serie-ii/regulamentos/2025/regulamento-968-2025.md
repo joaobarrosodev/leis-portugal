@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1039,7 +1041,7 @@ Aprovado em CP em 26/06/2025
 
 Aprovado em CTC em 27/07/2025
 
-Homologado pela Presidente da ESSATLA, Professora Doutora Helena Maria Guerreiro José, em 30/06/2025
+Homologado pela Presidente da ESSATLA, Professora [nome], em 30/06/2025
 
 23 de julho de 2025 - O Administrador-Delegado do Conselho de Administração da EIA, SA, Dr. José Maria Lozano Martin.
 

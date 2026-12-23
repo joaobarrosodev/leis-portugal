@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -360,11 +362,11 @@ João Cunha e Silva, Vice-Presidente do Governo Regional da Madeira, responsáve
 
 José Manuel Ventura Garcês, Secretário Regional do Plano e Finanças, responsável pela área das Finanças.
 
-Gilberto Dias Rodrigues, Presidente da Junta de Freguesia de Santo António da Serra/Machico.
+[nome], Presidente da Junta de Freguesia de Santo António da Serra/Machico.
 
 Pela Associação Sindical:
 
-António João Mendonça Monteiro e Maritza Moreira Abreu Pereira, na qualidade de Membros da Direção Nacional e Mandatários, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membros da Direção Nacional e Mandatários, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 22 de outubro de 2014, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 132/2014, a fls. 27 do livro n.º 1.
 

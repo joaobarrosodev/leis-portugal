@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 407/2001 - AP
 
-Deliberação n.º 407/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 4 de Outubro de 2000, foi homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduado à assistente hospitalar de neurologia pediátrica do quadro do Hospital de D. Estefânia Ana Maria Martins Moreira Lopes, com efeitos remuneratórios à data do provimento no quadro do Hospital de D. Estefânia, 1 de Junho de 2000.
+Deliberação n.º 407/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 4 de Outubro de 2000, foi homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduado à assistente hospitalar de neurologia pediátrica do quadro do Hospital de D. Estefânia [nome], com efeitos remuneratórios à data do provimento no quadro do Hospital de D. Estefânia, 1 de Junho de 2000.
 
 26 de Janeiro de 2001. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

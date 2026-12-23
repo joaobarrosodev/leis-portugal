@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:7659
 title: Autorização da CNPD n.º 156/2005
 short_title: null
-summary: ANTÓNIO JOSÉ DA SILVA PIMENTA MARINHO - MÉDICO CENTRO DE SAÚDE DE BRAGA — Estudo, avaliação das patologias prevalecentes
-  dos doentes, centro de saúde
+summary: '[nome] - MÉDICO CENTRO DE SAÚDE DE BRAGA — Estudo, avaliação das patologias prevalecentes dos doentes, centro de
+  saúde'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO JOSÉ DA SILVA PIMENTA MARINHO - MÉDICO CENTRO DE SAÚDE DE BRAGA'
+- 'Entidade: [nome] - MÉDICO CENTRO DE SAÚDE DE BRAGA'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 1.887/2004
 AUTORIZAÇÃO N° 156/2005
-I - 1. António José da Silva Pimenta Marinho, médico do CS de
+[nome], médico do CS de
 Braga, veio notificar o tratamento que pretende implementar na sua base de dados de molde a permitir-lhe fazer o estudo e avaliação das patologias prevalecentes dos doentes.
 Esclareceu, para o efeito, que é orientador de formação, nomeado pela
 Administração Regional de Saúde do Norte, e por tal facto, tem a seu cargo a formação de médicos especialistas em Medicina Geral e Familiar, e em que um dos objectivos da formação é o de igerir a prática clínica codificando os cuidados prestados".

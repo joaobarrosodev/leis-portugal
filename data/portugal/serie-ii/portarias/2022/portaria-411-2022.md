@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181424665:por
 title: Portaria n.º 411/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à mestre Vera Cristina de Sousa Carvalho
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 411/2022
 
-Louvo, por proposta do Secretário de Estado Adjunto e da Defesa Nacional, a mestre Vera Cristina de Sousa Carvalho, pela forma muito competente, dedicada e eficiente como desempenhou as funções de adjunta jurídica do seu Gabinete.
+Louvo, por proposta do Secretário de Estado Adjunto e da Defesa Nacional, a mestre [nome], pela forma muito competente, dedicada e eficiente como desempenhou as funções de adjunta jurídica do seu Gabinete.
 
 Possuidora de sólidos conhecimentos técnico-jurídicos e de uma experiência jurídica de mais de 20 anos na área da Defesa Nacional, demonstrou, em todas as circunstâncias, um enorme rigor técnico e notáveis capacidades de trabalho e de organização, tornando-se um elemento fundamental para o acompanhamento e concretização de processos relevantes do Gabinete do Secretário de Estado Adjunto e da Defesa Nacional.
 
@@ -94,9 +96,9 @@ Destaca-se, em particular, o apoio jurídico-administrativo na preparação das 
 
 Ao seu elevado profissionalismo, vincado sentido de serviço público e permanente disponibilidade aliam-se as suas notórias qualidades humanas, de que destaco a perseverança, a solidariedade, a lealdade e o espírito de equipa, que em muito contribuíram para a coesão e eficácia do Gabinete.
 
-Pelas razões enunciadas, os serviços da mestre Vera Carvalho devem ser considerados de muito elevado mérito, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, sendo merecedora do meu público reconhecimento.
+Pelas razões enunciadas, os serviços da mestre [nome] devem ser considerados de muito elevado mérito, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, sendo merecedora do meu público reconhecimento.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à mestre Vera Cristina de Sousa Carvalho.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à mestre [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

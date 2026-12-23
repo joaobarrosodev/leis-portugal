@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2796/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 16 de Junho de 2005:
 
-Maria das Neves Fernandes Marques, enfermeira-chefe do quadro de pessoal do Hospital de D. Estefânia - retirado o regime de horário acrescido, com efeitos a 30 de Junho de 2005.
+[nome], enfermeira-chefe do quadro de pessoal do Hospital de D. Estefânia - retirado o regime de horário acrescido, com efeitos a 30 de Junho de 2005.
 
 4 de Julho de 2005. - Pelo Conselho de Administração, o Vogal Executivo, Sentieiro de Almeida.

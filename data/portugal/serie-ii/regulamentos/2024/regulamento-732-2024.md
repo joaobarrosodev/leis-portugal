@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -628,6 +630,6 @@ O presente regulamento deve ser objeto de divulgação e publicação na página
 
 O presente regulamento foi aprovado pelo Conselho Consultivo em 27 de fevereiro de 2024, e entra em vigor no dia seguinte à sua publicação no Diário da República.
 
-27 de fevereiro de 2024. - A Juíza Presidente dos Tribunais Administrativos e Fiscais da Zona Norte, Bárbara Tavares Teles.
+27 de fevereiro de 2024. - A Juíza Presidente dos Tribunais Administrativos e Fiscais da Zona Norte, [nome].
 
 317759943

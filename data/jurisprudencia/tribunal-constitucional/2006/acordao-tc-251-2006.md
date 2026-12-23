@@ -93,7 +93,7 @@ Por decisão de 7 de Junho de 2005, o Tribunal da Relação de Lisboa julgou pro
 
 «Face à simplicidade da questão a resolver, tendo em conta o disposto nos art.ºs 25.º, n.ºs 1 e 2, do DL n.º 322/82, de 12 de Agosto, e no art.º 705.º do CPC, proferir-se-á de imediato decisão sumária sobre a mesma.
 
-I – O Digno Magistrado do MP intentou a presente acção com processo especial de oposição à aquisição da nacionalidade portuguesa contra A., residente na Av. …, Portimão.
+I – O Digno Magistrado do MP intentou a presente acção com processo especial de oposição à aquisição da nacionalidade portuguesa contra A., residente na [morada].
 
 Alegou, em resumo, que o requerido, cidadão sérvio, tendo casado em 22‑5-2000 com a cidadã portuguesa B., veio em 7-4-2004, na Conservatória de Registo Civil de Portimão, a declarar que pretendia adquirir a nacionalidade portuguesa, com base nesse casamento, não tendo, porém, feito prova de factos que demonstrem a sua ligação efectiva à comunidade nacional.
 
@@ -107,7 +107,7 @@ A – O requerido nasceu em Balance, Vitina, então República Federal da Jugosl
 
 B – Em 22-5-2000, em Madrid, Espanha, o requerido contraiu casamento com a cidadã portuguesa B., natural de Lagos (fls. 72).
 
-C – O requerido reside na Av. …, Portimão.
+C – O requerido reside na [morada].
 
 D – Em 7-4-2004, na Conservatória do Registo Civil de Portimão, o requerido declarou que pretende adquirir a nacionalidade portuguesa, com base naquele casamento (fls. 84), tendo na sequência sido instruído, na Conservatória dos Registos Centrais, o processo n.º 13712/04 (fls. 14).
 
@@ -181,7 +181,7 @@ Na decisão sumária que foi proferida, ao abrigo dos art.ºs 25.º, n.ºs 1 e 2
 
 B – Em 22-5-2000, em Madrid, Espanha, o requerido contraiu casamento com a cidadã portuguesa B., natural de Lagos (fls. 72).
 
-C – O requerido reside na Av. …, Portimão.
+C – O requerido reside na [morada].
 
 D – Em 7-4-2004, na Conservatória do Registo Civil de Portimão, o requerido declarou que pretende adquirir a nacionalidade portuguesa, com base naquele casamento (fls. 84), tendo na sequência sido instruído, na Conservatória dos Registos Centrais, o processo n.º 13712/04 (fls. 14).
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,37 +91,37 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 «6 - Composição do júri:
 
-Presidente - Violantina da Felicidade Valente Martins Hilário (presidente da CAP).
+Presidente - [nome] (presidente da CAP).
 
 Vogais efectivos:
 
-Aida Maria Correia Reis Oliveira Cardoso (vice-presidente da CAP).
+[nome] (vice-presidente da CAP).
 
-Ana Isabel Rosa Gago Flórido (assistente técnica da Escola Secundária José Belchior Viegas).
+[nome] (assistente técnica da Escola Secundária José Belchior Viegas).
 
 Vogais suplentes:
 
-Nídia São José Correia Amaro (assessora da CAP).
+[nome] (assessora da CAP).
 
-Célia Maria Bento Narciso (assistente técnica da Escola Secundária José Belchior Viegas).»
+[nome] (assistente técnica da Escola Secundária José Belchior Viegas).»
 
 deve ler-se:
 
 «6 - Composição do júri:
 
-Presidente - Aida Maria Correia Reis Oliveira Cardoso (vogal da CAP).
+Presidente - [nome] (vogal da CAP).
 
 Vogais efectivos:
 
-Nídia São José Correia Amaro (vogal da CAP).
+[nome] (vogal da CAP).
 
-Almerinda Freire Mesquita Alves (chefe dos Serviços de Administração Escolar).
+[nome] (chefe dos Serviços de Administração Escolar).
 
 Vogais suplentes:
 
-Ana Isabel Rosa Gago Flórido (assistente técnica da Escola Secundária José Belchior Viegas).
+[nome] (assistente técnica da Escola Secundária José Belchior Viegas).
 
-Célia Maria Bento Narciso (assistente técnica da Escola Secundária José Belchior Viegas).»
+[nome] (assistente técnica da Escola Secundária José Belchior Viegas).»
 
 12 de Outubro de 2010. - A Presidente da CAP, Violantina da Felicidade Valente Martins Hilário.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:13800
 title: Autorização da CNPD n.º 133/2009
 short_title: null
-summary: ANTÓNIO MANUEL DIOGO DE PAIVA — ENSAIO CLINICO - PROTOCOLO MRZ9279/TI/3004
+summary: '[nome] — ENSAIO CLINICO - PROTOCOLO MRZ9279/TI/3004'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO MANUEL DIOGO DE PAIVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 12 de 12 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -87,8 +87,7 @@ MRZ92579/TI/3004).
 Trata-se de um ensaio «aberto de longo prazo..» que tem como objectivo «.avaliar a segurança e a tolerabilidade a longo prazo de doses (...) de neramexano mesilato no tratamento de zumbidos subjectivos».
 As categorias de dados recolhidos são as seguintes: n.' específico do estudo e iniciais do doente, data de nascimento, sexo, sinais vitais, historial médico, teste de gravidez, E.C.G, teste de gravidez e nome do investigador.
 Este estudo terá lugar nos Hospitais da Universidade de
-Coimbra sob a orientação do Sr. Prof. Dr. António Manuel
-Diogo de Paiva.
+Coimbra sob a orientação do Sr. Prof. Dr. [nome].
 O doente será identificado apenas pelas suas iniciais e por um número específico do estudo. O registo na base de dados do promotor será identificado com as suas iniciais e código
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
@@ -123,7 +122,7 @@ Prazo de Conservação: O código de doente, porque permite tornar os dados iden
 Dos termos e condições fixados na Deliberação n.º333/2007 e na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 09 de forcino do 2005
 Ana Roque (Relatora), Carlos Campos Lobo, Luís Barroso,
-Helena Delgado António, Vasco Almeida es
+Helena Delgado [nome], Vasco Almeida es
 LuísLingnau da Silveira (Presidente)
 tau Delação de voto de vogal Edecedo Coceos, 200 0=
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Torna-se público que, ao abrigo da [Deliberação n.º 1434/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1434-2025-945197546) do Conselho de Gestão do Instituto Politécnico de Viseu, publicada no Diário da República n.º 218/2025, 2.ª série, de 11 de novembro de 2025, e do disposto nos artigos 44.º a 51.º do Código do Procedimento Administrativo, o Conselho Administrativo da Escola Superior de Tecnologia e Gestão de Viseu, reunido a vinte de novembro de dois mil e vinte e cinco, deliberou:
 
-1) Subdelegar no Presidente da Escola e do Conselho Administrativo Professor Doutor António Ventura Gouveia, as seguintes competências:
+1) Subdelegar no Presidente da Escola e do Conselho Administrativo Professor Doutor [nome], as seguintes competências:
 
 a) Autorizar as despesas previstas na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 08 de junho, até ao montante de 90.000,00 € (noventa mil euros);
 
@@ -100,7 +102,7 @@ b) Autorizar o pagamento de despesas referentes a abonos de ajudas de custo ante
 
 c) Autorizar, ainda, os pagamentos relativos a outros abonos variáveis e eventuais que tenham sido previamente autorizados;
 
-2) Subdelegar na Vice-Presidente Professora Doutora Suzanne Fonseca Amaro e na Diretora de Serviços Dr.ª Olga Maria de Loureiro Rebelo membros do Conselho Administrativo, as seguintes competências:
+2) Subdelegar na Vice-Presidente Professora [nome] e na Diretora de Serviços Dr.ª [nome] membros do Conselho Administrativo, as seguintes competências:
 
 a) Autorizar o pagamento de despesas previstas na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 08 de junho, até ao montante de 90.000,00 € (noventa mil euros), que tenham sido previamente autorizados;
 

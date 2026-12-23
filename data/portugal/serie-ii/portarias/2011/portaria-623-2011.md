@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,15 +116,15 @@ A obra destaca-se pela qualidade construtiva e pelo engenho e escala das soluç�
 
 A construção, levada a cabo por grandes empreiteiros, teve de vencer dificuldades de monta causadas pelo forte encaixe do vale naquela zona. A estratégia de derivação provisória constituiu na época um exemplo de concepção seguido noutras obras hidráulicas em condições semelhantes.
 
-Para a realização do empreendimento foi constituída uma equipa multidisciplinar que trabalhou em estreita colaboração e integrou personalidades relevantes para a história da engenharia e arquitectura em Portugal: os engenheiros Paulo Marques, Carvalho Xerez, Henrique Granger Pinto, Laginha Serafim, António Silveira, Pedro Nunes, Fausto Gonçalves Henriques, José Oliveira Nunes, Brás de Oliveira, Caulino de Matos, Walter Rosa, Costa Santos, Raul Presa, Agostinho Álvares Ribeiro, Ferreira Lemos, Cristiano VanZeller, Daniel Pinto da Silva, Afonso Sousa Soares, Moutinho Cardoso, Eugénio Pimentel, Quintanilha de Menezes, Vasques e Vasques, Mariares de Vasconcelos e Catela Rola, os arquitectos João Archer de Carvalho, Rogério Ramos e Manuel Nunes de Almeida e os consultores de geotecnia Walter Weyerman e Cotelo Neiva.
+Para a realização do empreendimento foi constituída uma equipa multidisciplinar que trabalhou em estreita colaboração e integrou personalidades relevantes para a história da engenharia e arquitectura em Portugal: os engenheiros [nome], [nome], [nome], [nome], [nome], Pedro Nunes, [nome], [nome], [nome], Caulino de Matos, [nome], Costa Santos, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], Quintanilha de Menezes, Vasques e Vasques, [nome], os arquitectos [nome], [nome] e os consultores de geotecnia [nome].
 
 É possível reconhecer em Picote uma expressão da alta capacidade e qualidade da engenharia portuguesa e um caso exemplar da utilização de soluções tecnológicas de vanguarda na resposta aos constrangimentos do meio e na prossecução de um programa ambicioso. Neste contexto, esta classificação enquadra-se também nos esforços de identificação e protecção do património industrial português.
 
 Valor arquitectónico, artístico e paisagístico - o projecto previu a instalação de 5000 pessoas, tendo sido necessário construir de raiz todas as infra-estruturas. Fruto de um plano pensado globalmente, foi criada uma pequena cidade ideal moderna a partir de um majestático «espaço virgem», que concretiza o espírito vanguardista do empreendimento.
 
-É notável a qualidade do planeamento e o rigor colocado na execução, resultado directo da participação dos arquitectos João Archer de Carvalho, Rogério Ramos e Manuel Nunes de Almeida nos trabalhos e do seu perfeito entendimento com a restante equipa. Esta combinação permitiu disseminar a qualidade artística por todos os edifícios, espaços exteriores e equipamentos industriais, garantindo ao conjunto uma invulgar unidade formal e coerência estética.
+É notável a qualidade do planeamento e o rigor colocado na execução, resultado directo da participação dos arquitectos [nome], [nome] nos trabalhos e do seu perfeito entendimento com a restante equipa. Esta combinação permitiu disseminar a qualidade artística por todos os edifícios, espaços exteriores e equipamentos industriais, garantindo ao conjunto uma invulgar unidade formal e coerência estética.
 
-Destaca-se a qualidade arquitectónica das casas dos engenheiros, pousada, escola, centro comercial, edifício de comando, edifício de descarga e capela, onde ao trabalho dos arquitectos se aliou a arte do escultor Barata Feyo e do arquitecto Pádua Ramos, para criar uma obra maior da arquitectura religiosa portuguesa.
+Destaca-se a qualidade arquitectónica das casas dos engenheiros, pousada, escola, centro comercial, edifício de comando, edifício de descarga e capela, onde ao trabalho dos arquitectos se aliou a arte do escultor [nome] e do arquitecto [nome], para criar uma obra maior da arquitectura religiosa portuguesa.
 
 O tratamento dos espaços exteriores é objecto de especial atenção. Estudam-se as espécies arbóreas e a preexistência é observada e valorizada através de um cuidadoso estudo dos percursos automóveis e pedonais. Impressiona o contraste entre a imponência da paisagem e o cuidado posto no tratamento da morfologia, que procurou a adaptação em vez da imposição, mas sem concessões miméticas e sem abdicar da liberdade criativa.
 

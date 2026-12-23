@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 Assim, onde se lê:
 
-«Ana Maria Carrasco Bolinhas Carrascos»
+«[nome]»
 
 deve ler-se:
 
-«Ana Maria Carrasco Bolinhas Camacho»
+«[nome]»
 
 3 de Setembro de 2009. - A Directora, Idalina Maria Beltrão Valente Passos.
 

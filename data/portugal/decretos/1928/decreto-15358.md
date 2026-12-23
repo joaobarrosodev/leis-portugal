@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15358-1928-645910
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15358-1928-645910
+  content_url: https://files.diariodarepublica.pt/1s/1928/04/08500/09160917.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:38:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6b536d5dc9ccb33142d4231d3795a94fddb9f0a3ab004457b407aeae22d0499e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:38:11Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15358
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/08500/09160917.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/08500/09160917.pdf)
+
+Considerando que desde há muito a Câmara Municipal de Viana do Castelo vem solicitando a cedência de uma parte do prédio denominado Quinta da Caneela de Areosa, sito em Viana do Castelo, pertencente ao Estado e na posse da guarda macional: republicana;
+
+Considerando que a parte solicitada. é dispensável à corporação detentora do prédio ;
+
+Considerando que desta cedência podem resultar benefícios para o montepio e assistência aos filhos dos cabos e soldados da guarda. nacional republicana ;
+
+Usando. da faculdade que me-confere o n.º 2.º do ar-. tigo 2.º do decreto n.º 12:740, de 26 de Novembro de
+
+1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei per ham degretar, para valer como lei, o seguinte:
+
+Artigo 1.º É cedida, a título precário, à Câmara Municipal de Viana do' Castelo uma porção de terreno que. faz parte do prédio do Estado, na posse da guarda nacional republicana, denominado Quinta da Cancela de Arcosa, sito na freguesia de Monserrate da cidade de Viana do Castelo, delimitada: pelas letras 4 B CD E FG HTe Juaplantaanexa ao processo arquivado . na respectiva repartição.
+
+Art. 2.º A porção de terreno cedida só pode ser utilizada para campos de: desporto: e construções congéneres | " que tenham: por fim: o desenvolvimento fisico da populalt DE ABRIL DE 1928 ção portuguesa, revertendo para a posse da guarda macional republicana, com todas as bomfeitorias executadas e sem qualquer indemnização, quando fôr aplicada para fins diferentes dos supracitados cu quando não se cumprir qualquer das obrigações estatuídas neste decreto.
+
+Art. 3.º A câmara fica obrigada a construir no prazo de cento e vinte dias, contados da data da publicação” dêste decreto, uma vedação de arame, apoiada em esteios, com o afastamento máximo de quatro metros e a solidez necessária, no limite definido pela linha ponteada G H da planta supra referida. Esta vedação será construida de forma que não permita a passagem de pedes e levará uma cancela de ferro com chave, que ficará na posse da gnarda.
+
+Art. 4.º Fica excluída da cedência a água de abastecimento do prédio e a respectiva mstalação de distribuição, não podendo a câmara proibir ou embaraçar o acesso à parte cedida, para efeitos de utilização, reparação, limpeza, ete., da instalação aludida.
+
+Art. 5.º A conservação dos muros e vedações que limitam a porção do terreno cedida fica a cargo da camara.
+
+Art. 6.º A câmara organizará uma festa desportiva anual cujo produto líquido reverterá em partes iguais para o mentepio e assistência aos filhos dos cabos e soldados da guarda nacional republicana, devendo o respectivo produto ser enviado ao conselho administrativo do .comando geral da guarda nacional republicana,
+
+Art. 7.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto. com fôrça de lei pertencer o cumpram e façam .camprir o guardar tam inteiramente como nêlo se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, pablicar e correr. Dado nos Paços do Govêrno da República, em 14 de Abril de 1928. — AxtTóNiIO OSCAR DE Fragoso Carmona — José Vicente de Freitas — João José Sinel de Cordes — Abilto Augusto Validês de Passos e Sousa — Agnelo Portela — Antônio Maria de Bettencourt Rotlrgues — Alfredo Augusto de Oliveira Machado e Costa — Arterr Ivens Fervaz — José Aifredo Mendes de Magalhães — Felisberto Alves Pedrosa. º

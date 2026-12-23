@@ -4,7 +4,7 @@ id: pt:dre:2087993:por
 title: Portaria n.º 356/2010
 short_title: null
 summary: Promove ao posto de capitão-tenente da classe do serviço especial o primeiro-tenente da classe do serviço especial
-  Manuel César Tibério Magarreiro
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 356/2010
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente, o primeiro-tenente da Classe do Serviço Especial 405683, 1TEN Manuel César Tibério Magarreiro (no quadro), que satisfaz as condições gerais de promoção previstas no artigo 56.º e as condições especiais a que se referem as alíneas do n.º 1 do artigo 227.º do EMFAR, com excepção da prevista na alínea d), a contar de 02 de Outubro de 2009, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do mencionado estatuto.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente, o primeiro-tenente da Classe do Serviço Especial [número], 1TEN [nome] (no quadro), que satisfaz as condições gerais de promoção previstas no artigo 56.º e as condições especiais a que se referem as alíneas do n.º 1 do artigo 227.º do EMFAR, com excepção da prevista na alínea d), a contar de 02 de Outubro de 2009, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do mencionado estatuto.
 
 Ministério da Defesa Nacional - Marinha, 11-05-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

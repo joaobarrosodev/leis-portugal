@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -641,7 +643,7 @@ Este Regulamento entra em vigor decorridos 15 dias após a sua publicação no D
 
 2 - Bairro da Prageira
 
-3 - Vila Maria/Fernão Magalhães
+3 - Vila Maria/[nome]
 
 4 - Largo do Visconde
 

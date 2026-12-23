@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,15 +116,15 @@ Proponho que a Câmara Municipal delibere:
 
 4 - Para a condução do procedimento, nos termos do artigo 67.º do CCP, aprovado pelo DL 18/2008, de 29 de Janeiro, a designação do seguinte Júri:
 
-Eng.º José Leonel das Neves Teixeira Ramos (Presidente)
+Eng.º [nome] (Presidente)
 
-Eng.º Mário Joaquim Ferreira da Silva (1.º Vogal efectivo)
+Eng.º [nome] (1.º Vogal efectivo)
 
-Arquitecto José Eurico Mendes Dias (2.º Vogal efectivo)
+[nome] (2.º Vogal efectivo)
 
-Eng.º Paulo Fernando Lopes Lima (Vogal suplente)
+Eng.º [nome] (Vogal suplente)
 
-Arquitecto António José Espinheira Rio (Vogal suplente)
+[nome] (Vogal suplente)
 
 Nas suas faltas ou impedimentos o Presidente. do Júri é substituído pelo 1.º vogal efectivo.
 
@@ -132,9 +134,9 @@ A delegação no Júri da competência, nos termos do n.º 2 do artigo 69.º do 
 
 FDO - Construções, SA
 
-Construções Gabriel A.S. Couto, SA
+[nome], SA
 
-Alexandre Barbosa Borges, SA
+[nome], SA
 
 6 - Aprovar as peças do procedimento em anexo (Projecto de Execução, Programa de Procedimento, Caderno de Encargos e Convite)."
 

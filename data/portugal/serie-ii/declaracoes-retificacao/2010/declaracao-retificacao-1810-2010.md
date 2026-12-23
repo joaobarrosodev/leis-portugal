@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ deve ler-se:
 
 Esta rectificação implica novo prazo de candidaturas pelo período de 10 dias úteis a contar da publicação deste aviso no Diário da República. Os candidatos que já formalizaram a candidatura não necessitam de voltar a fazê-lo, excepto se entenderem anexar novos documentos.
 
-24 de Agosto de 2010. - Em substituição da Directora de Departamento de Gestão de Recursos Humanos, a Chefe da Divisão Municipal de Remunerações e Gestão de Processos, Sónia Cerqueira.
+24 de Agosto de 2010. - Em substituição da Directora de Departamento de Gestão de Recursos Humanos, a Chefe da Divisão Municipal de Remunerações e Gestão de Processos, [nome].
 
 303627912

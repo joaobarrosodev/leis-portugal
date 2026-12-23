@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procediment
 
 1.2 - Dar posse ao pessoal, designadamente o pessoal dirigente, e autorizar os funcionários e agentes a tomarem posse em local diferente daqueles em que foram colocados, prorrogar o respectivo prazo e solicitar que aquela seja conferida pela autoridade administrativa ou por agente diplomático ou consular;
 
-1.3 - Decidir sobre queixas e reclamações apresentadas pelos utentes ou seus familiares, sem prejuízo das competências delegadas no Vogal Executivo, Dr. António Pina;
+1.3 - Decidir sobre queixas e reclamações apresentadas pelos utentes ou seus familiares, sem prejuízo das competências delegadas no Vogal Executivo, Dr. [nome];
 
 1.4 - Autorizar despesas ou actos que, necessários ao exercício das suas funções, não excedam o valor ou a responsabilidade de (euro) 100 000, desde que com cabimento orçamental;
 
@@ -192,7 +194,7 @@ Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procediment
 
 1.35 - Autorizar a inscrição e participação dos trabalhadores, funcionários e agentes em estágios, congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, realizadas no País ou no estrangeiro, em regime de comissão gratuita de serviço, após cumprimento das disposições legais e regulamentares.
 
-2 - No Vogal Executivo, Francisco Manuel Dionísio Serra:
+2 - No Vogal Executivo, [nome]:
 
 2.1 - A responsabilidade pelas áreas do planeamento e controlo de gestão, sistemas e tecnologias de informação, serviços financeiros e departamento de formação;
 
@@ -224,7 +226,7 @@ Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procediment
 
 2.15 - Autorizar a realização de estágios profissionais, com recurso a financiamento do IEFP, e os correspondentes encargos para o Hospital;
 
-2.16 - Executar os actos da competência do Vogal Executivo, Dr. António Pina, nas suas ausências ou impedimentos;
+2.16 - Executar os actos da competência do Vogal Executivo, Dr. [nome], nas suas ausências ou impedimentos;
 
 2.17 - Autorizar a inscrição e participação de funcionários e agentes em estágios, congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, realizadas no País ou no estrangeiro, em regime de comissão gratuita de serviço, após cumprimento das disposições legais e regulamentares;
 
@@ -242,7 +244,7 @@ Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procediment
 
 2.24 - Autorizar a prestação e o pagamento de trabalho prestado em dias de descanso semanal, de descanso complementar e em feriados, incluindo ao pessoal dirigente e de chefia das áreas que lhe estão afectas, nos termos do artigo 33.º n.º 5 do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto.
 
-3 - No Vogal Executivo, António Miguel Ventura Pina:
+3 - No Vogal Executivo, [nome]:
 
 3.1 - A responsabilidade pelos serviços gerais / área hoteleira, segurança e tratamento de resíduos, expediente e arquivo geral e recepção / encaminhamento do utente, com supervisão do gabinete do utente;
 
@@ -264,7 +266,7 @@ Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procediment
 
 3.10 - Autorizar a prestação de trabalho prestado em dias de descanso semanal, de descanso complementar e em feriados, incluindo ao pessoal dirigente e de chefia das áreas que lhe estão afectas, nos termos do artigo 33.º n.º 5 do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto.
 
-4 - Na directora clínica, Maria Helena Marques Pereira Branco Gomes, sem prejuízo das competências próprias que lhe estão atribuídas no artigo n.º 12 do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal médico, técnico superior de saúde, técnico superior de serviço social, técnico de diagnóstico e terapêutica, afectos às áreas assistenciais, assim como as relativas a autorização de despesas decorrentes da prestação de cuidados no exterior:
+4 - Na directora clínica, [nome], sem prejuízo das competências próprias que lhe estão atribuídas no artigo n.º 12 do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal médico, técnico superior de saúde, técnico superior de serviço social, técnico de diagnóstico e terapêutica, afectos às áreas assistenciais, assim como as relativas a autorização de despesas decorrentes da prestação de cuidados no exterior:
 
 4.1 - Dar parecer para a admissão e mobilidade externa do pessoal médico, técnico superior de saúde, técnico superior de serviço social e técnico de diagnóstico e terapêutica;
 
@@ -302,7 +304,7 @@ Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procediment
 
 4.18 - Autorizar, ao pessoal das áreas que lhe estão afectas, a prestação de trabalho extraordinário e de trabalho prestado em dias de descanso semanal, de descanso complementar e em feriados, desde que não exceda um terço do vencimento e tendo em conta os limites definidos pelo Conselho de Administração.
 
-5 - Na Enfermeira Directora Maria Filomena do Rosário Rafael Martins, sem prejuízo das competências próprias que lhe estão atribuídas no artigo n.º 13 do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal de enfermagem e do pessoal auxiliar que exerça funções em serviços assistenciais:
+5 - Na Enfermeira [nome], sem prejuízo das competências próprias que lhe estão atribuídas no artigo n.º 13 do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal de enfermagem e do pessoal auxiliar que exerça funções em serviços assistenciais:
 
 5.1 - Dar parecer para a admissão e mobilidade externa de pessoal;
 
@@ -340,7 +342,7 @@ Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procediment
 
 8.1 - No que diz respeito à área de assessoria jurídica e contencioso administrativo, reportará à Presidente do Conselho de Administração, Ana Paula Pereira Gonçalves;
 
-8.2 - No que diz respeito ao contencioso extra judicial e judicial reportará ao Vogal Executivo, Francisco Manuel Dionísio Serra.
+8.2 - No que diz respeito ao contencioso extra judicial e judicial reportará ao Vogal Executivo, [nome].
 
 9 - A presente delegação produz efeitos a partir de 1 de Abril de 2008, ficando por este meio ratificados todos os actos que, no âmbito dos poderes agora delegados, tenham sido praticados pelos referidos elementos do Conselho de Administração.
 

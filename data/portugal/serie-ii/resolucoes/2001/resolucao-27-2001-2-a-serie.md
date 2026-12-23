@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 Resolução n.º 27/2001 (2.ª série). - Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Ao abrigo do disposto no artigo 39, n.º 3, alínea c), da Constituição e do artigo 10.º, n.º 1, alínea c), da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, designar, para a Alta Autoridade para a Comunicação Social, o Dr. Joel Teixeira Frederico da Silveira, em virtude de renúncia do Dr. Rui Nélson Gonçalves de Assis Ferreira.
+Ao abrigo do disposto no artigo 39, n.º 3, alínea c), da Constituição e do artigo 10.º, n.º 1, alínea c), da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, designar, para a Alta Autoridade para a Comunicação Social, o Dr. [nome], em virtude de renúncia do Dr. [nome].
 
 1 de Fevereiro de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:672862:por
 title: Decreto do Presidente da República n.º 89/88
 short_title: null
-summary: Reduz, por indulto, em dez meses e quinze dias de prisão a pena residual de prisão aplicada a Serafim dos Anjos Gonçalves
-  Neves no processo n.º 4/85 do Tribunal Judicial da Comarca de Vieira do Minho
+summary: Reduz, por indulto, em dez meses e quinze dias de prisão a pena residual de prisão aplicada a [nome] no processo
+  n.º [número] do Tribunal Judicial da Comarca de Vieira do Minho
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Serafim dos Anjos Gonçalves Neves, de 69 anos de idade, no processo n.º 4/85 do Tribunal Judicial da Comarca de Vieira do Minho é reduzida, por indulto, em dez meses e quinze dias.
+A pena residual de prisão aplicada a [nome], de 69 anos de idade, no processo n.º [número] do Tribunal Judicial da Comarca de Vieira do Minho é reduzida, por indulto, em dez meses e quinze dias.
 
 Assinado em 22 de Dezembro de 1988.
 

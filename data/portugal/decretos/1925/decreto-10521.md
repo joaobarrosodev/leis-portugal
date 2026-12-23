@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10521-1925-436867
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10521-1925-436867
+  content_url: https://files.diariodarepublica.pt/1s/1925/02/03000/01470148.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:39:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04253f3bdfe75d315f39819928e23e04a230ab797720eb94572407bafa88de6b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:39:02Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10521
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03000/01470148.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03000/01470148.pdf)
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa: hei por bem decretar a aprovação do regulamento do Pôsto Antropométrico da Policia Cívica do Pôrto que a seguir vai assinado pelo Presidente do Ministório e Ministro do Interior.
+
+O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 9 de Fevereiro de 1925. — MANUEL Teixeira Gomes — José Domingues dos Santos.
+
+Regulamento do Pôsto Antropométrico da Polícia Cívica do Pórto Artigo 1.º É extensivo ao: Posto Antropométrico da Polícia Cívica do Pôrto o disposto no regulamento do Pôsto Antropométrico da polícia de Lisboa, aprovado por decreto n.º 9:562, de 2 de Abril de 1924, com excepção do artigo 2.º do mesmo regulamento, que se refere ao quadro do pessoal.
+
+Art. 2.º O pessoal do Posto Antropométrico da Polícia Oívica do Porto compõe-se, segundo o determinado no artigo 29.º do decreto n.º 8:435, de 21 de Ontubro de 1922, de: um director, um chefe de secretaria é arquivo, um amanuense, dois fotógrafos, um mensurador e um arquivista classificador.
+
+.. Art. 3.º O director do Pôsto Antropométrico da Polícia Cívica do Porto poderá requisitar ao comissário geral da polícia de segurança os auxiliares indispensáveis para o bom funcionamento do Pôsto, até seis praças,
+
+Art. 4.º Ficam revogadas as disposições regulamentares em contrário.
+
+Paços do Govêrno da República. 9 de Feverelro de 1924 — O Presidente do Ministério e Ministro do Interior, José Domingues dos Santos.

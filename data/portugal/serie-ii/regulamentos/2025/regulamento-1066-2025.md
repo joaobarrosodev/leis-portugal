@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Município de Palmela - Projeto do Regulamento do Parque Municipal de Estacionam
 
 Álvaro Manuel Balseiro Amaro, Presidente da Câmara Municipal de Palmela, torna público que, conforme deliberação tomada em reunião ordinária da Câmara Municipal de 3 de setembro de 2025, e nos termos e em cumprimento do disposto no artigo 56.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, conjugado com o artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, é submetido a consulta pública, durante o prazo de 30 dias úteis a contar da data da publicação do texto integral no Diário da República, 2.ª série, o Projeto do Regulamento do Parque Municipal de Estacionamento de Veículos Pesados de Vale do Alecrim, cujo texto se encontra ainda disponível no sítio eletrónico oficial do município www.cm-palmela.pt.
 
-Qualquer interessado poderá apresentar, durante o período de consulta pública, por escrito, sugestões sobre quaisquer questões que possam ser consideradas relevantes no âmbito do presente projeto, conforme disposto no n.º 2 do citado artigo 101.º, dirigidas ao Sr. Vereador Pedro Taleço, endereçadas ou entregues pessoalmente no Largo do Município, 2954-001 Palmela ou onde se efetue atendimento ao público (Balcões do Atendimento Municipal) ou ainda, para o correio eletrónico: geral@cm-palmela.pt.
+Qualquer interessado poderá apresentar, durante o período de consulta pública, por escrito, sugestões sobre quaisquer questões que possam ser consideradas relevantes no âmbito do presente projeto, conforme disposto no n.º 2 do citado artigo 101.º, dirigidas ao Sr. [nome], endereçadas ou entregues pessoalmente no Largo do Município, 2954-001 Palmela ou onde se efetue atendimento ao público (Balcões do Atendimento Municipal) ou ainda, para o correio eletrónico: geral@cm-palmela.pt.
 
 5 de setembro de 2025. - O Presidente da Câmara, Álvaro Manuel Balseiro Amaro.
 

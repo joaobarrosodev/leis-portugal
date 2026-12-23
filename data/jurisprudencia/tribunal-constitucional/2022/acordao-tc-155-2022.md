@@ -159,7 +159,7 @@ Termos em que se requer a V. Exas. se dignem julgar inconstitucionais as normas 
 
 Proferido o mencionado acórdão, nos termos do preceituado no artigo 666.º, n.º l, do CPC, aplicável por remissão do artigo 4.º do CPP, mostra-se esgotado o poder jurisdicional do juiz quanto à matéria da causa.
 
-De tal acórdão foi, pelo ora recorrente e pelo arguido João Rendeiro, interposto recurso para o Supremo Tribunal de Justiça tendo do acórdão ali proferido sido interposto recurso para o Tribunal Constitucional, que concluiu pela inadmissibilidade do mesmo.
+De tal acórdão foi, pelo ora recorrente e pelo arguido [nome], interposto recurso para o Supremo Tribunal de Justiça tendo do acórdão ali proferido sido interposto recurso para o Tribunal Constitucional, que concluiu pela inadmissibilidade do mesmo.
 
 O acórdão proferido pelo Supremo Tribunal de Justiça mostra-se transitado em julgado.
 
@@ -177,7 +177,7 @@ Antes de mais, importa recordar a tramitação processual que culminou na prola�
 
 § 1. A tramitação processual
 
-2. Por acórdão datado de 15.10.2018, proferido pelo Tribunal de 1.a Instância, foi o arguido Paulo Guichard condenado pela prática em coautoria material, concurso real e na forma consumada de seis crimes de falsidade informática (p. e p., à data dos factos, pelo art. 4.º, n.ºs 1 e 2, da Lei n.º 109/91, e, atualmente, pelo art. 3.º, n.ºs 1 e 3, da Lei n.º 109/2009), assim como pela prática em coautoria material, concurso real e na forma consumada de um crime de falsificação de documento autêntico (p. e p. até à entrada em vigor da Lei n.º 59/2007, de 4 de setembro, pelo art. 256.º/3, por referência ao n.º 1, al. b) e c) desse preceito legal, e ao art. 255.º, a), do CP e, atualmente, pelo art. 256.º/3 por referência ao n.º 1, ais. d) e e) desse preceito legal e ao art. 255.º, a), do CP),
+2. Por acórdão datado de 15.10.2018, proferido pelo Tribunal de 1.a Instância, foi o arguido [nome] condenado pela prática em coautoria material, concurso real e na forma consumada de seis crimes de falsidade informática (p. e p., à data dos factos, pelo art. 4.º, n.ºs 1 e 2, da Lei n.º 109/91, e, atualmente, pelo art. 3.º, n.ºs 1 e 3, da Lei n.º 109/2009), assim como pela prática em coautoria material, concurso real e na forma consumada de um crime de falsificação de documento autêntico (p. e p. até à entrada em vigor da Lei n.º 59/2007, de 4 de setembro, pelo art. 256.º/3, por referência ao n.º 1, al. b) e c) desse preceito legal, e ao art. 255.º, a), do CP e, atualmente, pelo art. 256.º/3 por referência ao n.º 1, ais. d) e e) desse preceito legal e ao art. 255.º, a), do CP),
 
 3. determinando, em cúmulo jurídico de penas, uma pena de prisão de 4 anos e 3 meses, substituída por pena de suspensão de execução da pena de prisão com a duração de 4 anos e 3 meses, mediante a condição de efetuar o pagamento da quantia de € 25.000,00 ao Centro de Apoio Social dos Anjos.
 
@@ -203,7 +203,7 @@ Antes de mais, importa recordar a tramitação processual que culminou na prola�
 
 14. Tal recurso foi admitido pela Exma. Senhora Desembargadora Relatora do TRL; pelo que não só da perspetiva do aqui reclamante, como também do próprio Tribunal a quo do acórdão por este proferido caberia ainda recurso (ordinário) para o STJ.
 
-15. O certo é que entendeu o Supremo Tribunal de Justiça, por decisão datada de 20.01.2021, rejeitar o recurso interposto pelo arguido Paulo Guichard, pronunciando-se no sentido de que "dito de outra forma: não basta constatar a inexistência, no Código de Processo Penal, de uma norma de teor idêntico ao contido no artº 629, nº 2, al. a) do CPC para, de imediato, se concluir pela existência de uma lacuna, a preencher por recurso à norma contida no artº 4º do CPP", pelo que "não é aplicável em recurso de matéria penal a norma contida no art. 629.º, n.º 2, al. a) do Cod. Proc. Civil, porquanto não existe, a esse propósito, qualquer lacuna no regime de recursos previsto no Cod. Proc. Penal, a exigir a intervenção subsidiária daquela norma''' (pág. 93 a 98 do acórdão).
+15. O certo é que entendeu o Supremo Tribunal de Justiça, por decisão datada de 20.01.2021, rejeitar o recurso interposto pelo arguido [nome], pronunciando-se no sentido de que "dito de outra forma: não basta constatar a inexistência, no Código de Processo Penal, de uma norma de teor idêntico ao contido no artº 629, nº 2, al. a) do CPC para, de imediato, se concluir pela existência de uma lacuna, a preencher por recurso à norma contida no artº 4º do CPP", pelo que "não é aplicável em recurso de matéria penal a norma contida no art. 629.º, n.º 2, al. a) do Cod. Proc. Civil, porquanto não existe, a esse propósito, qualquer lacuna no regime de recursos previsto no Cod. Proc. Penal, a exigir a intervenção subsidiária daquela norma''' (pág. 93 a 98 do acórdão).
 
 16. Concluiu assim aquele Colendo Tribunal ser de afastar a possibilidade de recurso, em processo penal, para o STJ, de decisão da Relação quando o respetivo fundamento for a ofensa ou violação do caso julgado, por aplicação subsidiária das regras do processo civil (art. 629.º/2/a) do CPC). Tudo o que redundou na, consequente, rejeição do recurso apresentado pelo aqui reclamante.
 

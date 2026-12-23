@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1940/2001 - AP. - Por deliberação do conselho de administração de 3 de Outubro de 2001:
 
-Maria Luísa da Fonseca Simão, auxiliar de acção médica principal - autorizado o regresso ao serviço após licença sem vencimento de longa duração. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica principal - autorizado o regresso ao serviço após licença sem vencimento de longa duração. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Outubro de 2001. - O Director, Alfredo Lacerda Cabral.

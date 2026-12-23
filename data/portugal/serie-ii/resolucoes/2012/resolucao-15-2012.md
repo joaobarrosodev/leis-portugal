@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Assim:
 
 Nos termos do artigo 28.º dos Estatutos da Entidade Reguladora dos Serviços Energéticos, aprovados pelo [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de abril, alterado pelo [Decreto-Lei n.º 200/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2002-647507), de 25 de setembro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Reconduzir no cargo de presidente do conselho de administração da Entidade Reguladora dos Serviços Energéticos, sob proposta do Ministro da Economia e do Emprego, o Prof. Doutor Vítor Manuel da Silva Santos, cuja nota curricular é publicada em anexo à presente resolução e da qual faz parte integrante.
+1 - Reconduzir no cargo de presidente do conselho de administração da Entidade Reguladora dos Serviços Energéticos, sob proposta do Ministro da Economia e do Emprego, o Prof. [nome], cuja nota curricular é publicada em anexo à presente resolução e da qual faz parte integrante.
 
 2 - Determinar que a presente resolução produz efeitos a partir de 24 de janeiro de 2012.
 
@@ -115,48 +117,4 @@ Nos termos do artigo 28.º dos Estatutos da Entidade Reguladora dos Serviços En
 
 ## ANEXO — Nota curricular
 
-1 - Dados pessoais:
-
-Nome: Vítor Manuel da Silva Santos;
-
-Data de nascimento: 7 de junho de 1955;
-
-Naturalidade: Luanda.
-
-2 - Formação académica:
-
-Agregação em Economia pela Universidade Técnica de Lisboa (julho de 1992).
-
-Doutoramento em Economia pela Universidade Técnica de Lisboa (outubro de 1989).
-
-3 - Atividade Profissional:
-
-Presidente do Conselho de Administração da ERSE - Entidade Reguladora dos Serviços Energéticos (janeiro de 2007 ...)
-
-Vogal do Conselho de Administração da ERSE - Entidade Reguladora dos Serviços Energéticos (maio de 2006 - janeiro de 2007)
-
-Secretário de Estado Adjunto do Ministro da Economia do XIV Governo Constitucional (outubro 2000 - julho 2001)
-
-Secretário de Estado da Indústria e Energia do XIV Governo Constitucional (outubro de 1999 - outubro 2000)
-
-Vice-Presidente do IAPMEI (maio de 1999 - outubro de 1999)
-
-Presidente da Comissão Euro-Empresas do Ministério da Economia (março de 1998 - maio de 1999)
-
-Diretor-geral do Gabinete de Estudos e Prospetiva Económica (GEPE) do Ministério da Economia (junho de 1996 - março de 1998).
-
-Membro do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável (2001 - 2003)
-
-Consultor em diferentes matérias, com destaque para a avaliação de programas comunitários (Indústria, Energia e Ambiente), economia do ambiente e dos recursos naturais, economia da regulação, organização industrial, economia do desporto e economia da energia.
-
-4 - Carreira Docente Universitária:
-
-Professor Catedrático de Economia do Instituto Superior de Economia e Gestão - Universidade Técnica de Lisboa.
-
-Professor Visitante na Universidade de Stanford em 1993-1994.
-
-5 - Publicações:
-
-Tem publicado livros e artigos, nomeadamente em temáticas relacionadas com a microeconomia aplicada, como sejam a economia da empresa e dos mercados, a organização industrial, a economia do desporto, a economia da energia, a economia da regulação e a economia do ambiente e dos recursos naturais.
-
-6192012
+[…]

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,31 +93,31 @@ validation:
 
 # Despacho (extrato) n.º 9180/2023
 
-Por despacho de 22 e 28 de junho, 4, 5, e 14 de julho e 01 de agosto de 2023, do Presidente do Conselho Diretivo e Vice-Presidente do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., Dr. Carlos Nunes e Dr.ª Maria Clara Castro e nos termos do previsto nos artigos 48.º a 50.º da LTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, conjugados com a cláusula 20.ª do Acordo Coletivo de Trabalho n.º 2/2009, de 13 de outubro e artigo 24.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), a 4 de agosto, na atual redação, torna-se público que os Médicos abaixo identificados, concluíram com sucesso o período experimental, na sequência da celebração do contrato de trabalho em funções públicas por tempo indeterminado, com este instituto público, para o desempenho de funções na categoria de assistente da carreira especial médica, designadamente:
+Por despacho de 22 e 28 de junho, 4, 5, e 14 de julho e 01 de agosto de 2023, do Presidente do Conselho Diretivo e Vice-Presidente do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., Dr. [nome].ª Maria Clara Castro e nos termos do previsto nos artigos 48.º a 50.º da LTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, conjugados com a cláusula 20.ª do Acordo Coletivo de Trabalho n.º 2/2009, de 13 de outubro e artigo 24.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), a 4 de agosto, na atual redação, torna-se público que os Médicos abaixo identificados, concluíram com sucesso o período experimental, na sequência da celebração do contrato de trabalho em funções públicas por tempo indeterminado, com este instituto público, para o desempenho de funções na categoria de assistente da carreira especial médica, designadamente:
 
 | Nome do profissional | Avaliação final período experimental |
 | --- | --- |
 |  |  |
-| Pedro Nuno Rego Miranda... | 19,45 |
-| Patrícia Pinto Carvalho... | 19,50 |
-| Joana Margarida Tendais Almeida... | 14,56 |
-| Maria João Machado Loureiro... | 18,80 |
-| Alberto José Alves Lourenço... | 14,84 |
-| José Miguel Costa Ferreira Marques... | 17,60 |
-| Nuno Hipólito dos Santos... | 18,00 |
-| Carla Daniela Mota Longras... | 20,00 |
-| Sara Virgínia Laureano Alves... | 18,00 |
-| Sophie Amandine Carvalho Sousa... | 20,00 |
-| Tiago Gomes Silva Leite... | 18,00 |
-| Pedro Filipe Ribeiro Tavares... | 19,04 |
-| José António Lopes Moreira... | 18,70 |
-| Diana Manuela Araújo Viana... | 17,02 |
-| Nídia Teixeira Ramos... | 16,96 |
-| Sofia Oliveira do Vale... | 18,23 |
-| Ana Sofia Ribeiro Esperança... | 19,17 |
-| Maria Ângela Gomes Cerqueira... | 18,50 |
-| Maria do Carmo Coelho Gonçalves... | 18,00 |
-| Sílvia Andreia Martins Silva... | 19,38 |
+| [nome]... | 19,45 |
+| [nome]... | 19,50 |
+| [nome]... | 14,56 |
+| [nome]... | 18,80 |
+| [nome]... | 14,84 |
+| [nome]... | 17,60 |
+| [nome]... | 18,00 |
+| [nome]... | 20,00 |
+| [nome]... | 18,00 |
+| [nome]... | 20,00 |
+| [nome]... | 18,00 |
+| [nome]... | 19,04 |
+| [nome]... | 18,70 |
+| [nome]... | 17,02 |
+| [nome]... | 16,96 |
+| [nome]... | 18,23 |
+| [nome]... | 19,17 |
+| [nome]... | 18,50 |
+| [nome]... | 18,00 |
+| [nome]... | 19,38 |
 
 18/08/2023. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

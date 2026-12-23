@@ -4,7 +4,7 @@ id: pt:dre:2611737:por
 title: Declaração de Rectificação n.º 1155/2009
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 29 491/2008, referente à renovação do contrato do equiparado a professor-adjunto
-  Diogo Batista Machado do Carmo
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1155/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 29491/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/29491-2008-2793106), publicado no Diário da República, 2.ª Série n.º 222, de 14 de Novembro de 2008, pág. 46830, referente à renovação do contrato do Equiparado a Professor Adjunto da ESDRM, deste Instituto, Diogo Batista Machado do Carmo, rectifica-se que onde se lê «com efeitos reportados a 01-09-2008 e até 31-07-2010» deve ler-se «com efeitos reportados a 01-09-2008 e até 31-08-2010».
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 29491/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/29491-2008-2793106), publicado no Diário da República, 2.ª Série n.º 222, de 14 de Novembro de 2008, pág. [número], referente à renovação do contrato do Equiparado a Professor Adjunto da ESDRM, deste Instituto, [nome], rectifica-se que onde se lê «com efeitos reportados a 01-09-2008 e até 31-07-2010» deve ler-se «com efeitos reportados a 01-09-2008 e até 31-08-2010».
 
 21 de Abril de 2009. - O Administrador, Pedro Maria Nogueira Carvalho.
 

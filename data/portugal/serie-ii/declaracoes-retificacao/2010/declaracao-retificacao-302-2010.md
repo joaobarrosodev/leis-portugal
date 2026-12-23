@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,250 +98,250 @@ Referência 1/ADR - um posto de trabalho, na área generalista, com licenciatura
 
 Refª 1/ADR e 2/ADR
 
-Presidente: António José Chuva Bichão - Chefe de Unidade
+Presidente: [nome] - Chefe de Unidade
 
-1.º Vogal Efectivo: Carla Cristina Fernandes Ribeiro Silva Boto Branco - Técnica Grau 3
+1.º Vogal Efectivo: [nome] - Técnica Grau 3
 
-2.º Vogal Efectivo: Maria do Céu de Oliveira Vidais Canteiro - Técnica Superior
+2.º Vogal Efectivo: [nome] - Técnica Superior
 
-1.º Vogal Suplente: Isabel Maria de Paiva Morão Ribeiro de Aguiar - Técnica Grau 2
+1.º Vogal Suplente: [nome] - Técnica Grau 2
 
-2.º Vogal Suplente: Maria do Rosário Silva Ribeiro Conde Belo - Técnica Grau 4
+2.º Vogal Suplente: [nome] - Técnica Grau 4
 
 Refª 3/ADR
 
-Presidente: Carlos Manuel Costa Teixeira de Sousa - Técnico Grau 3
+Presidente: [nome] - Técnico Grau 3
 
-1.º Vogal Efectivo: Mário José Neves Lança - Chefe de Serviço
+1.º Vogal Efectivo: [nome] - Chefe de Serviço
 
-2.º Vogal Efectivo: Laura Maria Pinto Gonçalves - Técnica Superior
+2.º Vogal Efectivo: [nome] - Técnica Superior
 
-1.º Vogal Suplente: Vasco Moreira Janeiro da Rocha - Técnico Superior
+1.º Vogal Suplente: [nome] - Técnico Superior
 
-2.º Vogal Suplente: Maria do Céu de Oliveira Vidais Canteiro - Técnica Superior
+2.º Vogal Suplente: [nome] - Técnica Superior
 
 Refª 1/ADA
 
-Presidente: Maria de Jesus Couto Mouraz Miranda Pereira Costa - Chefe de Unidade
+Presidente: [nome] - Chefe de Unidade
 
-1.º Vogal Efectivo: Isabel de Brito Cansado Simões - Técnica Superior
+1.º Vogal Efectivo: [nome] - Técnica Superior
 
-2.º Vogal Efectivo: Marcos Manuel Caldeira Barata - Técnico Superior
+2.º Vogal Efectivo: [nome] - Técnico Superior
 
-1.º Vogal Suplente: Luís Manuel Carneiro Fernandes de Castro - Técnico Superior
+1.º Vogal Suplente: [nome] - Técnico Superior
 
-2.º Vogal Suplente: Nélia Jesus Santos Garcia - Técnica Superior
+2.º Vogal Suplente: [nome] - Técnica Superior
 
 Refª 2/ADA
 
-Presidente: Luis Manuel Carneiro Fernandes de Castro - Técnico Superior
+Presidente: [nome] - Técnico Superior
 
-1.º Vogal Efectivo: Nélia Jesus Santos Garcia - Técnico Superior
+1.º Vogal Efectivo: [nome] - Técnico Superior
 
-2.º Vogal Efectivo: Susana Cristina Barreira Pinto - Técnico Superior
+2.º Vogal Efectivo: [nome] - Técnico Superior
 
-1.º Vogal Suplente: Marcos Manuel Caldeira Barata - Técnico Superior
+1.º Vogal Suplente: [nome] - Técnico Superior
 
-2.º Vogal Suplente: Maria de Jesus Couto Mouraz Miranda Pereira Costa - Chefe de Unidade
+2.º Vogal Suplente: [nome] - Chefe de Unidade
 
 Refª 3/ADA
 
-Presidente: Conceição Fátima de Mendonça Carvalho Joana - Técnica Superior
+Presidente: [nome] - Técnica Superior
 
-1.º Vogal Efectivo: Maria de Jesus Couto Mouraz Miranda Pereira Costa - Chefe de Unidade
+1.º Vogal Efectivo: [nome] - Chefe de Unidade
 
-2.º Vogal Efectivo: Susana Cristina Barreira Pinto - Técnica Superior
+2.º Vogal Efectivo: [nome] - Técnica Superior
 
-1.º Vogal Suplente: Luís Manuel Carneiro Fernandes de Castro - Técnico Superior
+1.º Vogal Suplente: [nome] - Técnico Superior
 
-2.º Vogal Suplente: Maria de Lurdes Santos Duarte - Técnica Superior
+2.º Vogal Suplente: [nome] - Técnica Superior
 
 Refª 1/VHF
 
-Presidente: Maria Celeste Sousa Pereira - Chefe de Unidade
+Presidente: [nome] - Chefe de Unidade
 
-1.º Vogal Efectivo: Isabel de Brito Cansado Simões - Técnica Superior
+1.º Vogal Efectivo: [nome] - Técnica Superior
 
-2.º Vogal Efectivo: Rita Isabel Mimoso Ruiz Barros Horta - Técnica Superior
+2.º Vogal Efectivo: [nome] - Técnica Superior
 
-1.º Vogal Suplente: Alexandre Rogério Calado Baptista - Técnico Superior
+1.º Vogal Suplente: [nome] - Técnico Superior
 
-2.º Vogal Suplente: Luis Miguel Corbal Hernandez de Azevedo - Técnico Superior
+2.º Vogal Suplente: [nome] - Técnico Superior
 
 Refª 1/MIM
 
-Presidente: Marlene Rocha Diniz - Chefe de Unidade
+Presidente: [nome] - Chefe de Unidade
 
-1.º Vogal Efectivo: Maria João Rodrigues Lopes Rico - Técnica Superior
+1.º Vogal Efectivo: [nome] - Técnica Superior
 
-2.º Vogal Efectivo: Ana Cristina de Sousa Evangelista - Técnica Superior
+2.º Vogal Efectivo: [nome] - Técnica Superior
 
-1.º Vogal Suplente: Sofia Mónica Dias Narciso Rodrigues - Técnica Superior
+1.º Vogal Suplente: [nome] - Técnica Superior
 
-2.º Vogal Suplente: Hugo Alberto Cordeiro Lobo - Técnico Superior
+2.º Vogal Suplente: [nome] - Técnico Superior
 
 Refª 2/MIM
 
-Presidente: Marlene Rocha Diniz - Chefe de Unidade
+Presidente: [nome] - Chefe de Unidade
 
-1.º Vogal Efectivo: Ana Cristina de Sousa Evangelista - Técnica Superior
+1.º Vogal Efectivo: [nome] - Técnica Superior
 
-2.º Vogal Efectivo: Isabel Rute Fernandes Pereira - Técnica Superior
+2.º Vogal Efectivo: [nome] - Técnica Superior
 
-1.º Vogal Suplente: Ilda Isabel Borralho Augusto Domingos - Técnica Superior
+1.º Vogal Suplente: [nome] - Técnica Superior
 
-2.º Vogal Suplente: Paulo Renato Correia de Almeida Marques - Técnico Superior
+2.º Vogal Suplente: [nome] - Técnico Superior
 
 Refª 3/MIM
 
-Presidente: Marlene Rocha Diniz - Chefe de Unidade
+Presidente: [nome] - Chefe de Unidade
 
-1.º Vogal Efectivo: João Carlos de Almeida Faria - Técnico Superior
+1.º Vogal Efectivo: [nome] - Técnico Superior
 
-2.º Vogal Efectivo: Ana Cristina de Sousa Evangelista - Técnica Superior
+2.º Vogal Efectivo: [nome] - Técnica Superior
 
-1.º Vogal Suplente: Jorge Paulo Diogo Veríssimo Pereira - Técnico Superior
+1.º Vogal Suplente: [nome] - Técnico Superior
 
-2.º Vogal Suplente: Luísa Fátima Borges Félix Costa - Técnica Grau 2
+2.º Vogal Suplente: [nome] - Técnica Grau 2
 
 Refª 1/ADS
 
-Presidente: Rui Paulo Viana da Silva Neves - Técnico Superior
+Presidente: [nome] - Técnico Superior
 
-1.º Vogal Efectivo: Paulo Jorge Ferreira Lafuente Oliveira - Chefe de Unidade
+1.º Vogal Efectivo: [nome] - Chefe de Unidade
 
-2.º Vogal Efectivo: Maria de Fátima Lisboa Leitão - Coordenadora
+2.º Vogal Efectivo: [nome] - Coordenadora
 
-1.º Vogal Suplente: Maria Isabel Sacadura Monteiro - Técnica Superior
+1.º Vogal Suplente: [nome] - Técnica Superior
 
-2.º Vogal Suplente: Manuel António Borralho Augusto - Técnico Superior
+2.º Vogal Suplente: [nome] - Técnico Superior
 
 O presidente do júri será substituído nas suas faltas ou impedimentos pelo primeiro vogal efectivo.» deve ler-se «26 - O júri é constituído pelos seguintes elementos:
 
 Referência 1/ADR e 2/ADR:
 
-Presidente - Ana Luísa Gomes Figueiredo Rodrigues, chefe de unidade.
+Presidente - [nome], chefe de unidade.
 
-1.º vogal efectivo - Maria Jesus Couto Mouraz Miranda Pereira Costa, técnica superior.
+1.º vogal efectivo - [nome], técnica superior.
 
-2.º vogal efectivo - Maria do Céu de Oliveira Vidais Canteiro, técnica superior.
+2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Isabel Maria de Paiva Morão Ribeiro de Aguiar, técnica grau 2.
+1.º vogal suplente - [nome], técnica grau 2.
 
-2.º vogal suplente - João Carlos de Almeida Ramos, técnico superior.
+2.º vogal suplente - [nome], técnico superior.
 
 Referência 3/ADR:
 
-Presidente - André Manuel Delfim Padrão da Silva Ferrão, chefe de unidade.
+Presidente - [nome], chefe de unidade.
 
-1.º vogal efectivo - Mário José Neves Lança, chefe de serviço.
+1.º vogal efectivo - [nome], chefe de serviço.
 
-2.º vogal efectivo - Laura Maria Pinto Gonçalves, técnica superior.
+2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Vasco Moreira Janeiro da Rocha, técnico superior.
+1.º vogal suplente - [nome], técnico superior.
 
-2.º vogal suplente - Maria do Céu de Oliveira Vidais Canteiro, técnica superior.
+2.º vogal suplente - [nome], técnica superior.
 
 Referência 1/ADA:
 
-Presidente - António Manuel Radich Rego, chefe de unidade.
+Presidente - [nome], chefe de unidade.
 
-1.º vogal efectivo - Elisabete Rosa Valente Paulino Mendes, técnica superior.
+1.º vogal efectivo - [nome], técnica superior.
 
-2.º vogal efectivo - Marcos Manuel Caldeira Barata, técnico superior.
+2.º vogal efectivo - [nome], técnico superior.
 
-1.º vogal suplente - Luís Manuel Carneiro Fernandes de Castro, técnico superior.
+1.º vogal suplente - [nome], técnico superior.
 
-2.º vogal suplente - Nélia Jesus Santos Garcia, técnica superior.
+2.º vogal suplente - [nome], técnica superior.
 
 Referência 2/ADA:
 
-Presidente - Luís Manuel Carneiro Fernandes de Castro, técnico superior.
+Presidente - [nome], técnico superior.
 
-1.º vogal efectivo - Nélia Jesus Santos Garcia, técnico superior.
+1.º vogal efectivo - [nome], técnico superior.
 
-2.º Vogal efectivo - Susana Cristina Barreira Pinto, técnico superior.
+2.º Vogal efectivo - [nome], técnico superior.
 
-1.º vogal suplente - Marcos Manuel Caldeira Barata, técnico superior.
+1.º vogal suplente - [nome], técnico superior.
 
-2.º vogal suplente - António Manuel Radich Rego.
+2.º vogal suplente - [nome].
 
 Referência 3/ADA:
 
-Presidente - Conceição Fátima de Mendonça Carvalho Joana, técnica superior.
+Presidente - [nome], técnica superior.
 
-1.º vogal efectivo - Maria de Jesus Couto Mouraz Miranda Pereira Costa, técnica superior.
+1.º vogal efectivo - [nome], técnica superior.
 
-2.º vogal efectivo - Susana Cristina Barreira Pinto, técnica superior.
+2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Luís Manuel Carneiro Fernandes de Castro, técnico superior.
+1.º vogal suplente - [nome], técnico superior.
 
-2.º vogal suplente - Maria de Lurdes Santos Duarte, técnica superior.
+2.º vogal suplente - [nome], técnica superior.
 
 Referência 1/VHF:
 
-Presidente - Maria Celeste Sousa Pereira, técnica superior.
+Presidente - [nome], técnica superior.
 
-1.º vogal efectivo - Isabel de Brito Cansado Simões, técnica superior.
+1.º vogal efectivo - [nome], técnica superior.
 
-2.º vogal efectivo - Rita Isabel Mimoso Ruiz Barros Horta, técnica superior.
+2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Alexandre Rogério Calado Baptista, técnico superior.
+1.º vogal suplente - [nome], técnico superior.
 
-2.º vogal suplente - Luis Miguel Corbal Hernandez de Azevedo, técnico superior.
+2.º vogal suplente - [nome], técnico superior.
 
 Referência 1/MIM:
 
-Presidente - Helena Maria Maló Ferreira, técnica superior.
+Presidente - [nome], técnica superior.
 
-1.º vogal efectivo - Maria João Rodrigues Lopes Rico, técnica superior.
+1.º vogal efectivo - [nome], técnica superior.
 
-2.º vogal efectivo - Ana Cristina de Sousa Evangelista, chefe de unidade.
+2.º vogal efectivo - [nome], chefe de unidade.
 
-1.º vogal suplente - Sofia Mónica Dias Narciso Rodrigues, técnica superior.
+1.º vogal suplente - [nome], técnica superior.
 
-2.º vogal suplente - Cristina Maria Daniel Grumete, técnica superior.
+2.º vogal suplente - [nome], técnica superior.
 
 Referência 2/MIN:
 
-Presidente - Marlene Rocha Diniz, directora.
+Presidente - [nome], directora.
 
-1.º vogal efectivo - Helena Maria Maló Ferreira, técnica superior.
+1.º vogal efectivo - [nome], técnica superior.
 
-2.º vogal efectivo - Isabel Rute Fernandes Pereira, técnica superior.
+2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Ilda Isabel Borralho Augusto Domingos, técnica superior.
+1.º vogal suplente - [nome], técnica superior.
 
-2.º vogal suplente - Paulo Renato Correia de Almeida Marques, técnico superior.
+2.º vogal suplente - [nome], técnico superior.
 
 Referência 3/MIM:
 
-Presidente - João Carlos de Almeida Faria, chefe de unidade.
+Presidente - [nome], chefe de unidade.
 
-1.º vogal efectivo - Maria Emanuel de Vasconcelos Franco Núncio Cecílio, técnica superior.
+1.º vogal efectivo - [nome], técnica superior.
 
-2.º vogal efectivo - Ana Sofia Candeias Cachatra, técnica superior.
+2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Jorge Paulo Diogo Veríssimo Pereira, técnico superior.
+1.º vogal suplente - [nome], técnico superior.
 
-2.º vogal suplente - Luísa Fátima Borges Félix Costa, técnica grau 2.
+2.º vogal suplente - [nome], técnica grau 2.
 
 Referência 1/ADS:
 
-Presidente - Maria de Fátima Lisboa Leitão, chefe de unidade.
+Presidente - [nome], chefe de unidade.
 
-1.º vogal efectivo - Pedro Manuel Ferreira Coutinho, técnico superior.
+1.º vogal efectivo - [nome], técnico superior.
 
-2.º vogal efectivo - Mariana Magalhães Felgas da Gama Lourenço, técnica superior.
+2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Maria Isabel Sacadura Monteiro, técnica superior.
+1.º vogal suplente - [nome], técnica superior.
 
-2.º vogal suplente - Manuel António Borralho Augusto, técnico superior.
+2.º vogal suplente - [nome], técnico superior.
 
 O presidente do júri será substituído nas suas faltas ou impedimentos pelo 1.º vogal efectivo.».
 
 Rectifica-se ainda a numeração, assim, onde se lê «26» deve ler-se «27», onde se lê «27» deve ler-se «28», onde se lê «28» deve ler-se «29», onde se lê «29» deve ler-se «30», onde se lê «30» deve ler-se «31», onde se lê «31» deve ler-se «32» e onde se lê «32» deve ler-se «33».
 
-8 de Fevereiro de 2010. - Os Vogais do Conselho Directivo: José Egídio Barbeito - Francisco Brito Onofre.
+8 de Fevereiro de 2010. - Os Vogais do Conselho Directivo: [nome] - [nome].
 
 202895438

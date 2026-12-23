@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 118/2022
 
-Declara-se que fica sem efeito a inclusão de Maria Emília Delgado Tiago, professora do Agrupamento Escolas Arganil, publicada no Diário da República, n.º 172, 2.ª série, de 6 de setembro de 2022 ([Aviso n.º 17376/2022](https://diariodarepublica.pt/dr/detalhe/aviso/17376-2022-200690507)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrupamento Escolas Arganil, publicada no Diário da República, n.º 172, 2.ª série, de 6 de setembro de 2022 ([Aviso n.º 17376/2022](https://diariodarepublica.pt/dr/detalhe/aviso/17376-2022-200690507)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 28 de setembro de 2022. - O Diretor Central, Vasco Sérgio Costa.
 

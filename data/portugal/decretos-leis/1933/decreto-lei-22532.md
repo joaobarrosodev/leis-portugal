@@ -4,7 +4,7 @@ id: pt:dre:320913:por
 title: Decreto-Lei n.º 22532
 short_title: null
 summary: Mantém todos os actos praticados em virtude da promulgação da lei n.º 1609, que promoveu ao pôsto imediato o sargento
-  ajudante graduado, mecânico, da aeronáutica Manuel António Gouveia, e do decreto que graduou o mesmo alferes no pôsto de
+  ajudante graduado, mecânico, da aeronáutica [nome], e do decreto que graduou o mesmo alferes no pôsto de
   tenente da aeronáutica, e inscreve no orçamento do actual ano económico a verba para pagamento dos respectivos vencimentos
 jurisdiction: portugal
 territory: null
@@ -98,7 +98,7 @@ validation:
 
 > Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/10700/08060807.pdf)
 
-Considerando que a lei n.º 1:609, de 27 de Junho de 1924, promoveu ao pôsto imediato, por distinção, a contar de 7 de Abril do mesmo ano, o sargento ajudante graduado, mecânico, Manuel António Gouveia;
+Considerando que a lei n.º 1:609, de 27 de Junho de 1924, promoveu ao pôsto imediato, por distinção, a contar de 7 de Abril do mesmo ano, o sargento ajudante graduado, mecânico, [nome];
 
 Considerando que o referido alferes, que pertencia ao Grupo de Esquadrilhas de Aviação República, foi graduado no pôsto de tenente pelo decreto com fôrça de lei de 7 de Janeiro de 1928, contando a antiguidade desde 11 de Setembro de 1926;
 
@@ -112,7 +112,7 @@ E com fundamento no decreto com fôrça de lei n.º 22:391, de 3 de Abril de 193
 
 Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
 
-Artigo 1.º São mantidos todos os actos praticados em virtude da promulgação da lei n.º 1:609, de 27 de Junho de 1924, que promoveu ao pôsto imediato o sargento ajudante graduado, mecânico, de aeronáutica Manuel António Gouveia, e do decreto com fôrça de lei de 7 de Janeiro de 1928, publicado na Ordem do Exército n.º 1, 2.ª série, de 28 dêste mês, que graduou o mesmo alferes no pôsto de tenente da arma de aeronáutica.
+Artigo 1.º São mantidos todos os actos praticados em virtude da promulgação da lei n.º 1:609, de 27 de Junho de 1924, que promoveu ao pôsto imediato o sargento ajudante graduado, mecânico, de aeronáutica [nome], e do decreto com fôrça de lei de 7 de Janeiro de 1928, publicado na Ordem do Exército n.º 1, 2.ª série, de 28 dêste mês, que graduou o mesmo alferes no pôsto de tenente da arma de aeronáutica.
 
 Art. 2.º No orçamento do Ministério da Guerra para o ano económico de 1932-1933 é inscrita a importância de 14.083$80, pela seguinte forma:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 33/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 25 de Novembro de 1999:
 
-Hermínio Fernandes Silva, assistente de radiologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado assistente graduado de radiologia, nos termos da alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), com exoneração das actuais funções a partir da data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
+[nome], assistente de radiologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado assistente graduado de radiologia, nos termos da alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), com exoneração das actuais funções a partir da data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
 
 29 de Outubro de 1999. - O Chefe de Repartição de Pessoal, António Martins da Silva.

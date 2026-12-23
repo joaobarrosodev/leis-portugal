@@ -5,7 +5,7 @@ title: Decreto n.º 33560
 short_title: null
 summary: Autoriza a Direcção Geral da Fazenda Pública a expropriar, por utilidade pública urgente, com destino ao Ministério
   da Educação Nacional e para nêles continuar a funcionar o Instituto Industrial de Lisboa, vários prédios pertencentes a
-  D. Antónia Maria Madureira Borges de Carvalho Bastos
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

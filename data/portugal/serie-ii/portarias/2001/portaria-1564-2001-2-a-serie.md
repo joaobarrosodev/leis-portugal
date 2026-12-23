@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ validation:
 
 # Portaria n.º 1564/2001 (2.ª série)
 
-Portaria n.º 1564/2001 (2.ª série). - Pela [Portaria n.º 579/75](https://diariodarepublica.pt/dr/detalhe/portaria/579-1975-312185), de 24 de Setembro, foi expropriado a António Alberto Herédia Bandeira o prédio rústico denominado "Herdade do Vale do Rico Homem", com a área de 877,9250 ha, situado na freguesia de São Manços, concelho de Évora, e inscrito sob o artigo matricial 1 da secção HH1. A área remanescente à reserva, entretanto atribuída, foi dividida em lotes e entregue para exploração pelo Estado, nos termos do [Decreto-Lei n.º 158/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-1991-598767), de 26 de Abril, a diversos rendeiros.
+Portaria n.º 1564/2001 (2.ª série). - Pela [Portaria n.º 579/75](https://diariodarepublica.pt/dr/detalhe/portaria/579-1975-312185), de 24 de Setembro, foi expropriado a [nome] o prédio rústico denominado "Herdade do Vale do [nome]", com a área de 877,9250 ha, situado na freguesia de São Manços, concelho de Évora, e inscrito sob o artigo matricial 1 da secção HH1. A área remanescente à reserva, entretanto atribuída, foi dividida em lotes e entregue para exploração pelo Estado, nos termos do [Decreto-Lei n.º 158/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-1991-598767), de 26 de Abril, a diversos rendeiros.
 
-O anterior titular requereu a reversão de 294,1395 ha, ao abrigo do artigo 44.º, n.º 2, da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, em relação aos seguintes lotes: courela n.º 11 (parte), com a área de 31,1215 ha, explorada por Jacinto Alexandre Brites Branco; courela n.º 13, com a área de 82,1490 ha, explorada por Florimundo do Livramento Fialho; courela n.º 17, com a área de 37 ha, explorada por Joaquim António Martins Neto; courela n.º 19, com a área de 48,8750 ha, explorada por Jerónimo Vicente Claro; courela n.º 21, com a área de 38,60 ha, explorada por Francisco Coelho da Rosa; courela n.º 14, com a área de 15,33 ha, explorada por Florêncio Joaquim Quintas Matias, e courela n.º 6 (parte), com a área de 41,0640 ha, explorada por Joaquina Rosa Faria Júlio Vidigal.
+O anterior titular requereu a reversão de 294,1395 ha, ao abrigo do artigo 44.º, n.º 2, da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, em relação aos seguintes lotes: courela n.º 11 (parte), com a área de 31,1215 ha, explorada por [nome]; courela n.º 13, com a área de 82,1490 ha, explorada por [nome]; courela n.º 17, com a área de 37 ha, explorada por [nome]; courela n.º 19, com a área de 48,8750 ha, explorada por [nome]; courela n.º 21, com a área de 38,60 ha, explorada por [nome]; courela n.º 14, com a área de 15,33 ha, explorada por [nome], e courela n.º 6 (parte), com a área de 41,0640 ha, explorada por [nome].
 
 Os referidos agricultores vieram declarar no processo administrativo que, para efeitos da pretendida reversão, celebraram acordo com a entidade requerente, considerando salvaguardados os seus direitos, e não pretendem exercer o direito que lhes confere o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, pelo que se conclui estarem preenchidos os requisitos previstos no citado n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro.
 

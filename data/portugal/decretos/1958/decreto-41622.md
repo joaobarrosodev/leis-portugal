@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41622-1958-353518
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41622-1958-353518
+  content_url: https://files.diariodarepublica.pt/1s/1958/05/10200/03310331.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:07:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e704a767d843a8e10f2b8c230a12020f89f23023710063bc85c09aebbe35fd59
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:07:03Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41622
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/10200/03310331.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/10200/03310331.pdf)
+
+Atendendo à conveniência do estabelecimento de um quadro privativo de pessoal docente do ensino primário na província de Timor e ao que o Governo da proviíncia representou;
+
+Ouvido o Conselho Ultramarino;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É criado o quadro privativo do magistério primário de Timor, que será composto de cinco professores ou professoras diplomados.
+
+Art. 2.º São extintos os lugares de professores do ensino primário contratados ou nomeados em comissão, nos termos do artigo 10.º do Decreto n.º 35 751, de 18 de Julho de 1946, e artigo 3.º do Decreto n.º 36 141, de 5 de Fevereiro de 1947.
+
+§ único. Os actuais titulares transitarão, sem quaisquer formalidades, para o quadro criado pelo artigo anterior, desde que satisfaçam às condições estabelecidas pelo artigo 34.º do Estatuto do Funcionalismo UIltramarino.
+
+Art. 3.º Para os serviços das escolas de ensino primário oficial da província pode o governador assalariar cinco serventes.
+
+Art. 4.º É mantido o quadro do magistério primário eventual de Timor, nos termos em que o criou o artigo 4.º e seus parágrafos do Decreto n.º 40 869, de 20 de Novembro de 1956.
+
+'Art. 5.º Fica o governador da província de Timor autorizado a abrir, observadas as disposições legais aplicáveis, os créditos especiáis necessários para satisfação dos encargos resultantes do presente decreto, servindo de contrapartida as verbas descritas no artigo 114.º, n.º 1), da tabela de despesa do orçamento em vigor e, bem assim, outras disponibilidades ou recursos orçamentais.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 14 de Maio de 1958. — Francisco HreiNo CraveIRO LoPES — António de Oliveira Salazar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim Oficial de Timor. — R. Ventura.

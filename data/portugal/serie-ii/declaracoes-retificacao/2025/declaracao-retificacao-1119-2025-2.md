@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Onde se lê:
 
 «Presidente:
 
-Doutor João Miguel Quaresma Mendes Dionísio, Professor Catedrático e Diretor da Área de Literaturas, Artes e Culturas da Faculdade de Letras da Universidade de Lisboa.»
+Doutor [nome], Professor Catedrático e Diretor da Área de Literaturas, Artes e Culturas da Faculdade de Letras da Universidade de Lisboa.»
 
 deve ler-se:
 
-«Presidente: Doutor Rui Manuel Pina Coelho, professor auxiliar com agregação da Faculdade de Letras da Universidade de Lisboa.»
+«Presidente: Doutor [nome], professor auxiliar com agregação da Faculdade de Letras da Universidade de Lisboa.»
 
 Onde se lê:
 

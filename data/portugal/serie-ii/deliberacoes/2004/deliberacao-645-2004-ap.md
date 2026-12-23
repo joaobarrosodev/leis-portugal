@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 645/2004 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 12 de Fevereiro de 2004:
 
-João Ferreira Pinho Valente - nomeado chefe de equipa de urgência hospitalar A, com efeitos a 12 de Fevereiro de 2004.
+[nome] - nomeado chefe de equipa de urgência hospitalar A, com efeitos a 12 de Fevereiro de 2004.
 
-Diamantino Pimenta da Rocha - cessação das funções de chefe de equipa de urgência hospitalar A, com efeitos a 12 de Fevereiro de 2004.
+[nome] - cessação das funções de chefe de equipa de urgência hospitalar A, com efeitos a 12 de Fevereiro de 2004.
 
-Maria de Fátima Moia Praça Matos - nomeada chefe de equipa de urgência Hospitalar D, com efeitos a 12 de Fevereiro de 2004.
+[nome] - nomeada chefe de equipa de urgência Hospitalar D, com efeitos a 12 de Fevereiro de 2004.
 
-José Duarte Samagaio Rigaud de Abreu e Sousa - cessação das funções de chefe de equipa de urgência hospitalar D, com efeitos a 12 de Fevereiro de 2004.
+[nome] - cessação das funções de chefe de equipa de urgência hospitalar D, com efeitos a 12 de Fevereiro de 2004.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

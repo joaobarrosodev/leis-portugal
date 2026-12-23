@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,7 +190,7 @@ i) Não estar em processo de insolvência.
 
 ###### Artigo 7.º — Inscrição na Base de Dados (BDAA)
 
-1 - O pedido de inscrição na BDAA é formalizado por via eletrónica para presidente@ufmb.pt ou presencialmente nos serviços de Secretaria na sede e delegação da União das Freguesias, que disponibilizam uma ficha de inscrição, conforme modelo de inscrição constante do anexo I ao presente Regulamento, a qual deve ser acompanhada dos seguintes documentos:
+1 - O pedido de inscrição na BDAA é formalizado por via eletrónica para [número] ou presencialmente nos serviços de Secretaria na sede e delegação da União das Freguesias, que disponibilizam uma ficha de inscrição, conforme modelo de inscrição constante do anexo I ao presente Regulamento, a qual deve ser acompanhada dos seguintes documentos:
 
 a) Fotocópia do cartão de identificação fiscal;
 
@@ -222,7 +224,7 @@ g) Comprovativo de IBAN.
 
 ###### Artigo 8.º — Apresentação e Prazo de Entrega dos Pedidos
 
-1 - Os pedidos de apoio são formalizados por via eletrónica para presidente@ufmb.pt ou presencialmente nos serviços de Secretaria na sede e delegação da União das Freguesias, conforme modelo de pedido de apoio constante do anexo II ao presente Regulamento, até 15 de novembro do ano anterior ao da execução do respetivo projeto ou atividade, sem prejuízo do disposto no n.º 4 do presente artigo.
+1 - Os pedidos de apoio são formalizados por via eletrónica para [número] ou presencialmente nos serviços de Secretaria na sede e delegação da União das Freguesias, conforme modelo de pedido de apoio constante do anexo II ao presente Regulamento, até 15 de novembro do ano anterior ao da execução do respetivo projeto ou atividade, sem prejuízo do disposto no n.º 4 do presente artigo.
 
 2 - Os pedidos de apoio referidos no número anterior podem ser formalizados no momento da inscrição na BDAA, sem prejuízo do cumprimento dos requisitos previstos no artigo 6.º do presente Regulamento.
 
@@ -530,7 +532,7 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 Entre:
 
-A União das Freguesias de Marrazes e Barosa, NIPC 510837794, com sede na Rua Joaquim Soares Cêa Simões, N.º 9, 2415-508 Marrazes - Leiria, neste ato representada por ..., adiante designado como Primeiro Outorgante;
+A União das Freguesias de Marrazes e Barosa, NIPC [número], com sede na [morada] por ..., adiante designado como Primeiro Outorgante;
 
 e
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ e) Curriculum Vitae;
 
 f) Comprovativo da qualidade de estudante em dificuldades económicas (p. ex. comprovativo da sua qualidade de aluno bolseiro dos SAS no ano letivo anterior, comprovativo da situação de desemprego do familiar com quem coabite e que seja responsável pelo agregado familiar; declaração de Segurança Social com mais informação sobre os apoios sociais que o candidato e o seu agregado auferem, entre outros), caso seja aplicável.
 
-2 - As candidaturas poderão ser realizadas por e-mail (spessoal@iscsp.utl.pt) ou entregues em mão na Secção de Expediente e Arquivo.
+2 - As candidaturas poderão ser realizadas por e-mail ([número]) ou entregues em mão na Secção de Expediente e Arquivo.
 
 ###### Artigo 12.º — Seleção de candidatos
 

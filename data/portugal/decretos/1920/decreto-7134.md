@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7134-1920-395137
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7134-1920-395137
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/23400/16031604.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:54:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd5308d45f44e2e2836fde7b6beb1d35a6158ce8fb9d52be588eeea4231a65d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:54:00Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7134
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23400/16031604.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23400/16031604.pdf)
+
+Determinando o decreto n.º 7:070, de 28 de Outubro findo, que à Manutenção Militar incumbe o estabelecimento e gerência de armazêns reguladores de preços dos géneros e artigos de primeira necessidade nos locais que mais convenham ao serviço público; «
+
+Considerando que o artigo 7.º do citado decreto manda pôr à disposição da mesma Manutenção Militar, para o aludido serviço, a quantia de 10:000.000$, a sair pela verba de 30:000.000$, destinada a acudir à crise económica, à que se refere a lei n.º 1:023, de 28 de Agosto último ;
+
+Usando das autorizações concedidas ao Govêrno pelas leis n.º 1:009 e 1:028, de 7 e 20 de Agósto de 1920:
+
+O Govêrno da República Portuguesa decreta, é eu promulgo, o seguinte:
+
+É autorizada, no Ministério das Finanças, a abertura de um crédito pela quantia de 1:000.000$ a favor do Ministério da Agricultura, a sair da verba de 30:000.000$ a que so refere 0 artigo 1.º da citada loi n.º 1:023, quantia que reforçará O capítulo 16.º, artigo 39.º, «Úriso Económica», na proposta 'orçamental do segundo dos reforidos Ministérios para o actual ano económico de 1920-1921, é que será posta à disposição da Manutonão Militar conforme o artigo 7.º do referido decreto n.º 7:070, de 28 de Outubro último.
+
+fiste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 do 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de conformidis osições da alínoa a) do n.º 2.º do are o decrero n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro da Agricultura e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 18 de Novembro de 1920. — AnTÓNIO JOSÉ DE ALXEIDA— António Joaquim Grunjo — Felisberto Alves Pedrosa — Artur Alberto Camacho Lopes Cardoso — Inocêncio Camacho Rodrigues — Ilelder Armando dos Santos Ribeiro — Ricardo Pais Gomes — João Carlos de Melo Barreto — Francisco Gonçalves Velhinho Correia — Manuel Ferreira da Rocha— Júlio Dantas — Júlio Ernesto de Lima Duque.

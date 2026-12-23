@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 462/2011
 
-Para os devidos efeitos, rectifica-se o despacho (extracto) n.º 3076/2011, publicado no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2011, pelo que onde se lê «Maria Vanda Pinto de Sousa» deve ler-se «Maria Vanda Fonseca Pinto de Sousa» e onde se lê «por despacho de S. Ex.ª o Secretário-Geral, de 22 de Setembro de 2010» deve ler-se «por despacho do Ministro de Estado e dos Negócios Estrangeiros, de 22 de Setembro de 2010».
+Para os devidos efeitos, rectifica-se o despacho (extracto) n.º 3076/2011, publicado no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2011, pelo que onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «por despacho de S. Ex.ª o Secretário-Geral, de 22 de Setembro de 2010» deve ler-se «por despacho do Ministro de Estado e dos Negócios Estrangeiros, de 22 de Setembro de 2010».
 
 16 de Fevereiro de 2011. - O Director-Adjunto do Departamento Geral de Administração, António Quinteiro Nobre.
 

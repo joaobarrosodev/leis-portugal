@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:103994
 title: Autorização da CNPD n.º 4119/2017
 short_title: null
-summary: carlos manuel dos santos quintas neves — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: carlos manuel dos santos quintas neves'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -75,7 +75,7 @@ validation:
 # Autorização da CNPD n.º 4119/2017
 
 Processo n.º 6076/ 2017
-AUTORIZAÇÃO N.º 4119/ 2017 carlos manuel dos santos quintas neves, com a atividade de “restauração e bebidas”, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Porta 93 Bar e endereço Rua do Hospital Velho, nº16/18 4905-490 Vila de Punhe
+AUTORIZAÇÃO N.º 4119/ 2017 [nome], com a atividade de “restauração e bebidas”, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Porta 93 Bar e endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/
 Há visualização das imagens em tempo real.
@@ -96,7 +96,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 Lei n.º103/2015, de 24 de agosto - LPD) e à atividade desenvolvida.
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no artigo 7º, n.º 2, da LPD. O artigo 31.º da Lei n.º 34/2013, de 16 de maio, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável carlos manuel dos santos quintas neves
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

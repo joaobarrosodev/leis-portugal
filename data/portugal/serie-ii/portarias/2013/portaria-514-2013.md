@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 514/2013
 
-Manda o Chefe do Estado-Maior do Exército que o TCor Inf NIM 17873488 Paulo Armindo Macedo de Sousa Rosa, transite para a:
+Manda o Chefe do Estado-Maior do Exército que o TCor Inf NIM [número] [nome], transite para a:
 
 Situação de reserva
 

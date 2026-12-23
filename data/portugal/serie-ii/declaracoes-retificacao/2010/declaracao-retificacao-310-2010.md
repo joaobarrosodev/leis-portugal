@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Insolvência de pessoa colectiva (apresentação)
 
 Insolvente: Castro & Castanheira, S. A., com o número de identificação de pessoa colectiva 500059217, com sede na Praça de 8 de Maio, 27, Figueira da Foz.
 
-A juíza de direito Dr.ª Maria Goreti Cunha, do 2.º Juízo do Tribunal Judicial da Figueira da Foz faz saber que por ter sido publicado com inexactidão o anúncio n.º 9236/2009, publicado no Diário da República, 2:ª série, n.º 232, de 30 de Novembro de 2009, onde consta «Castro & Castanheira, Lda.» deverá passar a constar «Castro & Castanheira, S. A.».
+A juíza de direito Dr.ª [nome], do 2.º Juízo do Tribunal Judicial da Figueira da Foz faz saber que por ter sido publicado com inexactidão o anúncio n.º 9236/2009, publicado no Diário da República, 2:ª série, n.º 232, de 30 de Novembro de 2009, onde consta «Castro & Castanheira, Lda.» deverá passar a constar «Castro & Castanheira, S. A.».
 
-28 de Janeiro de 2010. - A Juíza de Direito, Maria Goreti Cunha. - A Escrivã-Adjunta, Alda Maria Abrantes.
+28 de Janeiro de 2010. - A Juíza de Direito, [nome]. - A Escrivã-Adjunta, [nome].
 
 302881619

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ O Conselho de Administração da Resíduos do Nordeste, EIM, S. A., deliberou, p
 
 Para os efeitos do disposto nos artigos 8.º, n.º 1, alínea j) e 10.º, n.º 3, dos Estatutos, comunique-se ao Ex.mo Presidente da Mesa da Assembleia Geral a presente deliberação.
 
-2 - Nas suas faltas e impedimentos, o Presidente do Conselho de Administração será substituído pelo membro do Conselho de Administração Isabel Cristina Fernandes Rodrigues Ferreira.
+2 - Nas suas faltas e impedimentos, o Presidente do Conselho de Administração será substituído pelo membro do Conselho de Administração [nome].
 
 3 - A empresa obriga-se perante terceiros pela assinatura do Presidente do Conselho de Administração, nomeadamente para efeitos de contratação pública, representação em juízo, reportes legais ao Tribunal de Contas e demais obrigações legais, podendo esses poderes ser delegados pelo Conselho de Administração cumprindo-se os necessários trâmites legais e as obrigações de publicidade.
 

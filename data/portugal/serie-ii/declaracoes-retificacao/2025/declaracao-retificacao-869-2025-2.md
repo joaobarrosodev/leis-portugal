@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Nos termos do disposto no n.º 2 do artigo 11.º do Regulamento de Publicação 
 
 b) Prof.ª Doutora Maria José Fernandes, presidente do Conselho Coordenador dos Institutos Superiores Politécnicos (CCISP);
 
-c) Prof. Doutor António Almeida Dias, presidente da Associação Portuguesa do Ensino Superior Privado (APESP);
+c) Prof. [nome], presidente da Associação Portuguesa do Ensino Superior Privado (APESP);
 
 d) Prof. Doutor Domingos Fernandes, Presidente do Conselho Nacional de Educação (CNE);
 
@@ -118,7 +120,7 @@ deve ler-se:
 
 b) Prof.ª Doutora Maria José Fernandes, presidente do Conselho Coordenador dos Institutos Superiores Politécnicos (CCISP);
 
-c) Prof. Doutor António Almeida Dias, presidente da Associação Portuguesa do Ensino Superior Privado (APESP);
+c) Prof. [nome], presidente da Associação Portuguesa do Ensino Superior Privado (APESP);
 
 d) Um representante da Agência de Avaliação e Acreditação do Ensino Superior (A3ES);
 

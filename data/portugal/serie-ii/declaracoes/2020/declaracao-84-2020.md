@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Nos termos dos artigos 47.º e 159.º do Código de Procedimento Administrativo 
 
 Delegação de competências do Conselho dos Julgados de Paz, no seu Presidente:
 
-1 - Nos termos das disposições conjugadas dos n.os 3 e 4 do artigo 44.º do Código de Procedimento Administrativo, da alínea c) do n.º 1 do artigo 8.º do Regulamento Geral do Conselho dos Julgados de Paz, aprovado pela Deliberação n.º 32/2013 e publicado no Diário da República, 2.ª série, de 3 de outubro de 2013, e das alíneas a), b), c) e i) do n.º 3 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, alterada pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho, o Conselho dos Julgados de Paz delibera delegar no seu Presidente, Juiz Conselheiro Vítor Manuel Gonçalves Gomes, os seguintes poderes:
+1 - Nos termos das disposições conjugadas dos n.os 3 e 4 do artigo 44.º do Código de Procedimento Administrativo, da alínea c) do n.º 1 do artigo 8.º do Regulamento Geral do Conselho dos Julgados de Paz, aprovado pela Deliberação n.º 32/2013 e publicado no Diário da República, 2.ª série, de 3 de outubro de 2013, e das alíneas a), b), c) e i) do n.º 3 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, alterada pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho, o Conselho dos Julgados de Paz delibera delegar no seu Presidente, Juiz Conselheiro [nome], os seguintes poderes:
 
 a) Instaurar inquéritos e determinar averiguações.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 971/2003. - Por deliberação de 21 de Maio de 2003 do conselho directivo:
 
-Maria da Conceição Guerreiro Bandeira, técnica do grau 1 da carreira de técnico de informática do quadro de pessoal deste Centro - reclassificada na categoria de assistente administrativo especialista, da carreira de assistente administrativo, do mesmo quadro de pessoal, nos termos do n.º 2 do artigo 6.º e das alíneas a), b) e c) do n.º 1 do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica do grau 1 da carreira de técnico de informática do quadro de pessoal deste Centro - reclassificada na categoria de assistente administrativo especialista, da carreira de assistente administrativo, do mesmo quadro de pessoal, nos termos do n.º 2 do artigo 6.º e das alíneas a), b) e c) do n.º 1 do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Junho de 2003. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

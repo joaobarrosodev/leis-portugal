@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,53 +94,53 @@ Por motivo de aposentação:
 
 Desligados em 2024/01/01:
 
-Com a categoria de Assistente Operacional: Óscar Manuel Silva, posição remuneratória 4.
+Com a categoria de Assistente Operacional: [nome], posição remuneratória 4.
 
 Desligados em 2024/03/01:
 
-Com a categoria de Técnico Superior: Maria João Casquilho Cruz Maximiano, posição remuneratória entre a 5 e a 6.
+Com a categoria de Técnico Superior: [nome], posição remuneratória entre a 5 e a 6.
 
-Com a categoria de Coordenador Técnico: Hernâni Gil Carvalho, posição remuneratória 2.
+Com a categoria de Coordenador Técnico: [nome], posição remuneratória 2.
 
-Com a categoria de Assistente Operacional: Adolfo José Bernardino da Cruz Picão, posição remuneratória 1; António Jacinto Oliveira Pombo, posição remuneratória 1; Joaquim Miguel da Silva Mateus, posição remuneratória 1.
+Com a categoria de Assistente Operacional: [nome], posição remuneratória 1; [nome], posição remuneratória 1; [nome], posição remuneratória 1.
 
-Com a categoria de Fiscal de Serviços de Água e Saneamento: José António Matias de Oliveira, Escalão 3.
+Com a categoria de Fiscal de Serviços de Água e Saneamento: [nome], Escalão 3.
 
 Desligados em 2024/04/01:
 
-Com a categoria de Assistente Operacional: Emília Fátima Correia Urbano Carvalho, posição remuneratória 1; Fernando José Ferreira Gonçalves, posição remuneratória 1;
+Com a categoria de Assistente Operacional: [nome], posição remuneratória 1; [nome], posição remuneratória 1;
 
 Desligados em 2024/05/01:
 
-Com a categoria de Assistente Operacional: Carlos Adriano Calado Moacho, posição remuneratória 1; José Manuel Simões Lopes, posição remuneratória 2.
+Com a categoria de Assistente Operacional: [nome], posição remuneratória 1; [nome], posição remuneratória 2.
 
 Desligados em 2024/06/01:
 
-Com a categoria de Assistente Operacional: Amadeu Júlio de Melo da Silva, posição remuneratória 1; Constantino Manuel Nascimento, posição remuneratória 8; Fernando Manuel Costa Rodrigues, posição remuneratória 1; Henrique Jorge Pina Albuquerque, posição remuneratória 8.
+Com a categoria de Assistente Operacional: [nome], posição remuneratória 1; [nome], posição remuneratória 8; [nome], posição remuneratória 1; [nome], posição remuneratória 8.
 
 Por motivo de mudança para outro órgão ou serviço por consolidação de mobilidade na categoria:
 
-Em 2024/02/29, com a categoria de Assistente Operacional, Paulo Jorge Vicente Lustosa, por acordo entre o trabalhador, os SIMAR e a Câmara Municipal de Castro Daire, com a posição remuneratória 5.
+Em 2024/02/29, com a categoria de Assistente Operacional, [nome], por acordo entre o trabalhador, os SIMAR e a Câmara Municipal de Castro Daire, com a posição remuneratória 5.
 
-Em 2024/03/12, com a categoria de Assistente Técnico, Eugénia Maria Pedroso Motrena, por acordo entre a trabalhadora, os SIMAR e a Câmara Municipal de Palmela, com a posição remuneratória 9.
+Em 2024/03/12, com a categoria de Assistente Técnico, [nome], por acordo entre a trabalhadora, os SIMAR e a Câmara Municipal de Palmela, com a posição remuneratória 9.
 
-Em 2024/05/31, com a categoria de Técnico Superior (engenharia civil), Carla Maria Ismael Pinto e Costa, por acordo entre a trabalhadora, os SIMAR e a Força Aérea, com a posição remuneratória 1.
+Em 2024/05/31, com a categoria de Técnico Superior (engenharia civil), [nome], por acordo entre a trabalhadora, os SIMAR e a Força Aérea, com a posição remuneratória 1.
 
-Em 2024/05/31, com a categoria de Assistente Operacional, Pedro Alexandre Jacinto da Rosa, por acordo entre o trabalhador, os SIMAR e a Força Aérea, com a posição remuneratória 1.
+Em 2024/05/31, com a categoria de Assistente Operacional, [nome], por acordo entre o trabalhador, os SIMAR e a Força Aérea, com a posição remuneratória 1.
 
-Em 2024/06/04, com a categoria de Assistente Técnico, Iolanda Márcia Roque Araújo, por acordo entre a trabalhadora, os SIMAR e a Autoridade Tributária e Aduaneira, com a posição remuneratória 4.
+Em 2024/06/04, com a categoria de Assistente Técnico, [nome], por acordo entre a trabalhadora, os SIMAR e a Autoridade Tributária e Aduaneira, com a posição remuneratória 4.
 
 Por motivo de rescisão do contrato a pedido do trabalhador:
 
-Em 2024/01/26: Tiago Rafael Mateus Abrantes Pinto, Assistente Operacional, posição remuneratória 1.
+Em 2024/01/26: [nome], Assistente Operacional, posição remuneratória 1.
 
 Por motivo de pena de despedimento:
 
-Em 2024/05/07, com a categoria de Assistente Operacional, Mário Rui Pinto Pereira da Silva, posição remuneratória 1.
+Em 2024/05/07, com a categoria de Assistente Operacional, [nome], posição remuneratória 1.
 
 Por motivo de falecimento:
 
-Em 2024/03/30: Jorge Manuel Barros Silva, Assistente Operacional, posição remuneratória 3.
+Em 2024/03/30: [nome], Assistente Operacional, posição remuneratória 3.
 
 4 de julho de 2024. - A Chefe de Divisão de Recursos Humanos, Ana Teresa Dinis.
 

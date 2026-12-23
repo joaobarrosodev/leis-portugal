@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Portaria n.º 1531/2003 (2.ª série). - Manda o Governo da República Portugues
 
 do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugados com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro:
 
-1 - Exonerar o primeiro-sargento MMA (066392-B) Carlos Alberto Fernandes do cargo "GO IAX 028 flight engineer" no NAEW & CF E3A Component em Geilenkirchen, Alemanha.
+1 - Exonerar o primeiro-sargento MMA ([número]) [nome] do cargo "GO IAX 028 flight engineer" no NAEW & CF E3A Component em Geilenkirchen, Alemanha.
 
 2 - A presente portaria produz efeitos a partir de 31 de Julho de 2003.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 245/2005 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Lisboa (Zona Central) de 14 de Outubro de 2004:
 
-Rosina dos Anjos Tavares Moreira de Andrade, assistente hospitalar de anestesiologia - autorizada a promoção por avaliação curricular à categoria de assistente graduada, conforme o disposto na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, com efeitos a 1 de Abril de 2004. (Não carece de declaração prévia de conformidade do Tribunal de Contas.)
+[nome], assistente hospitalar de anestesiologia - autorizada a promoção por avaliação curricular à categoria de assistente graduada, conforme o disposto na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, com efeitos a 1 de Abril de 2004. (Não carece de declaração prévia de conformidade do Tribunal de Contas.)
 
 19 de Novembro de 2004. - Pelo Conselho de Administração, o Vogal Executivo, Francisco Oliveira.

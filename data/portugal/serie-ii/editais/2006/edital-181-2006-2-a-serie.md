@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 181/2006 (2.ª série)
 
-Edital n.º 181/2006 (2.ª série). - 1 - Nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 22 de Fevereiro de 2006 de Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, sob proposta do conselho directivo da Escola Superior de Saúde do Instituto Politécnico de Bragança, após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias úteis a partir da data da publicação do presente aviso, concurso de provas públicas de acesso para provimento de um lugar de professor-coordenador da carreira do pessoal docente do ensino superior politécnico do quadro de pessoal da Escola Superior de Saúde do Instituto Politécnico de Bragança, aprovado pela [Portaria n.º 986/99](https://diariodarepublica.pt/dr/detalhe/portaria/986-1999-694184), de 3 de Novembro, para a área científica de Biologia Humana, com especialização em Saúde Pública.
+Edital n.º 181/2006 (2.ª série). - 1 - Nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 22 de Fevereiro de 2006 de [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, sob proposta do conselho directivo da Escola Superior de Saúde do Instituto Politécnico de Bragança, após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias úteis a partir da data da publicação do presente aviso, concurso de provas públicas de acesso para provimento de um lugar de professor-coordenador da carreira do pessoal docente do ensino superior politécnico do quadro de pessoal da Escola Superior de Saúde do Instituto Politécnico de Bragança, aprovado pela [Portaria n.º 986/99](https://diariodarepublica.pt/dr/detalhe/portaria/986-1999-694184), de 3 de Novembro, para a área científica de Biologia Humana, com especialização em Saúde Pública.
 
 2 - A abertura do presente concurso precedeu declaração de cabimento orçamental expressamente assumida pelo presidente do Instituto Politécnico de Bragança.
 
@@ -192,20 +194,20 @@ j) Quatro exemplares da dissertação a que se refere a alínea b) do n.º 1 do 
 
 16 - Composição do júri:
 
-Presidente - Prof. Doutor Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança.
+Presidente - Prof. [nome], professor catedrático e presidente do Instituto Politécnico de Bragança.
 
 Vogais efectivos:
 
-Professora-coordenadora Maria Zita Rodrigues Alves, da Escola Superior de Saúde do Instituto Politécnico de Bragança.
+Professora-coordenadora [nome], da Escola Superior de Saúde do Instituto Politécnico de Bragança.
 
-Professor-coordenador Carlos Manuel Pereira, da Escola Superior de Saúde do Instituto Politécnico de Viseu.
+Professor-coordenador [nome], da Escola Superior de Saúde do Instituto Politécnico de Viseu.
 
-Professora-coordenadora Águeda da Assunção Gonçalves, da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, Coimbra.
+Professora-coordenadora [nome], da Escola Superior de Enfermagem do Dr. [nome], Coimbra.
 
 Vogais suplentes:
 
-Professora-coordenadora Maria Teresa Calvário Antunes Martins, da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, Coimbra.
+Professora-coordenadora [nome], da Escola Superior de Enfermagem do Dr. [nome], Coimbra.
 
-Professora-coordenadora Letícia Miranda Fernandes Estevinho, da Escola Superior Agrária do Instituto Politécnico de Bragança.
+Professora-coordenadora [nome], da Escola Superior Agrária do Instituto Politécnico de Bragança.
 
 3 de Março de 2006. - O Presidente, Dionísio Afonso Gonçalves.

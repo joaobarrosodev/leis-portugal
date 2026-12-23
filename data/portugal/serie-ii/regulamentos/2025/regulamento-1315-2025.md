@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Nos termos da alínea e) do n.º 2 do Artigo 23.º do Regime Jurídico das Autar
 
 Na prossecução dessas atribuições, é competência da Câmara Municipal apoiar atividades de natureza social, cultural, educativa, desportiva, recreativa ou outra de interesse para o Município, incluindo aquelas que contribuam para a promoção da saúde e prevenção das doenças, nos termos da alínea u) do n.º 1 do artigo 33.º, sendo competência da Assembleia Municipal, sob proposta da Câmara, aprovar as posturas e os regulamentos com eficácia externa do Município, nos termos das disposições conjugadas da alínea g) do n.º 1, do artigo 25.º e da alínea k) do n.º 1 do artigo 33.º, todos do RJAL.
 
-A «Universidade Sénior de Figueira de Castelo Rodrigo», iniciada no ano de 2013 com a designação «Academia Figueira Sénior», é um projeto social que pretende ser uma resposta socioeducativa, que visa criar e dinamizar regularmente atividades sociais, culturais, educacionais e de convívio, que contribuam para a melhoria da qualidade de vida de todas as pessoas que se encontrem na reforma ou pré-reforma, proporcionando-lhes maior qualidade de vida e um envelhecimento ativo saudável.
+A «Universidade Sénior de Figueira de Castelo Rodrigo», iniciada no ano de 2013 com a designação «Academia [nome]», é um projeto social que pretende ser uma resposta socioeducativa, que visa criar e dinamizar regularmente atividades sociais, culturais, educacionais e de convívio, que contribuam para a melhoria da qualidade de vida de todas as pessoas que se encontrem na reforma ou pré-reforma, proporcionando-lhes maior qualidade de vida e um envelhecimento ativo saudável.
 
 O Município de Figueira de Castelo Rodrigo, consciente e atento à realidade social e demográfica do concelho, reconhecendo a mais-valia deste projeto, e do seu contributo para a dinamização social e cultural da população sénior, de modo a promover um envelhecimento ativo, e atendendo à fase de maturidade atingida, pretende agora estabelecer, de forma consolidada, as respetivas regras de funcionamento, e os direitos e deveres quer do Município, enquanto promotor do projeto, quer dos utentes, quer dos voluntários que se associem ao projeto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 29/2016
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 14 de março de 2016, foi aplicada ao Guarda NM 1930527, Bruno Fernando Horta Gomes, a medida estatutária de dispensa de serviço, nos termos do artigo 83.º, do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de outubro. [Esta Declaração é feita nos termos da alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho].
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 14 de março de 2016, foi aplicada ao Guarda NM [número], [nome], a medida estatutária de dispensa de serviço, nos termos do artigo 83.º, do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de outubro. [Esta Declaração é feita nos termos da alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho].
 
 15 de abril de 2016. - O Diretor de Justiça e Disciplina, José Carlos Alves Gorgulho Santos, coronel.
 

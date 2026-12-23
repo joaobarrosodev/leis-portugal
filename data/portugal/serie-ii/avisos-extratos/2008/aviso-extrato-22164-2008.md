@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,9 +128,9 @@ b) Seis anos de experiência profissional em carreira para cujo provimento seja 
 
 6 - Composição do júri:
 
-Presidente - Dra. Maria de Lurdes Pereira Moreira Correia de Castro, Directora de Serviços do Gabinete de Apoio e Coordenação da Direcção-Geral do Tesouro e Finanças.
+Presidente - Dra. [nome], Directora de Serviços do Gabinete de Apoio e Coordenação da Direcção-Geral do Tesouro e Finanças.
 
-Vogais: Dra. Maria Cristina Aguiar da Cunha Matos Laranjeira, Inspectora de Finanças Directora da Inspecção-Geral de Finanças e Mestre João Paulo Tomé Calado, Director de Serviços Financeiros e Administrativos do Instituto Superior de Economia e Gestão.
+Vogais: Dra. [nome], Inspectora de Finanças Directora da Inspecção-Geral de Finanças e Mestre [nome], Director de Serviços Financeiros e Administrativos do Instituto Superior de Economia e Gestão.
 
 7 - Métodos de selecção - são utilizados de forma hierarquizada os seguintes métodos de selecção, sem carácter eliminatório:
 

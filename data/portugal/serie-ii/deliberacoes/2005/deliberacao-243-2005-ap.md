@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 243/2005 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 27 de Julho de 2004, ratificada pelo conselho de administração da Administração Regional de Saúde do Centro em 10 de Dezembro de 2004:
 
-Ana Margarida Amaral Teixeira Nuno, enfermeira, nível 1 - renovado o contrato de trabalho a termo certo, com efeitos de 5 de Agosto a 4 de Novembro de 2004, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira, nível 1 - renovado o contrato de trabalho a termo certo, com efeitos de 5 de Agosto a 4 de Novembro de 2004, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Dezembro de 2004. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

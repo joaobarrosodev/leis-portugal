@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2006262:por
 title: Deliberação n.º 2234/2011
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Jacinta Gonçalves Mendes na categoria
-  de 2.ª classe de fisioterapia para o ACES Pinhal Interior Norte II
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de 2.ª classe
+  de fisioterapia para o ACES Pinhal Interior Norte II
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Directivo da ARSC, I. P., de 13 de Outubro de 2011:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Técnico de 2.ª classe de Fisioterapia da carreira Técnica de Diagnóstico e Terapêutica, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Jacinta Gonçalves Mendes, na categoria de técnica de 2.ª classe de Fisioterapia, da carreira Técnica de Diagnóstico e Terapêutica, do mapa de pessoal do ACES Pinhal Interior Norte II, da ARSC, I. P., com a remuneração mensal de 1 020,06(euro), correspondente ao 1.º escalão - índice 114.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de Técnico de 2.ª classe de Fisioterapia da carreira Técnica de Diagnóstico e Terapêutica, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de técnica de 2.ª classe de Fisioterapia, da carreira Técnica de Diagnóstico e Terapêutica, do mapa de pessoal do ACES Pinhal Interior Norte II, da ARSC, I. P., com a remuneração mensal de 1 020,06(euro), correspondente ao 1.º escalão - índice 114.
 
 22 de Novembro de 2011. - O Presidente do Conselho Directivo, Dr. José Manuel Azenha Tereso.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Nos termos do n.º 3 do artigo 105.º da LGTFP, o período normal de trabalho po
 
 Aproveita-se, ainda, o presente Acordo para regular aspetos específicos em matéria de segurança e saúde no trabalho.
 
-Neste sentido, é estabelecido o presente Acordo Coletivo de Empregador Público, entre o Município da Chamusca representado pelo senhor Presidente da Câmara Municipal, Paulo Jorge Mira Lucas Cegonho Queimado, e o Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP, representado pelos senhores Mário Henriques dos Santos, e Joaquim Grácio Morgado na qualidade de mandatários e membros do Secretariado Nacional do SINTAP:
+Neste sentido, é estabelecido o presente Acordo Coletivo de Empregador Público, entre o Município da Chamusca representado pelo senhor Presidente da Câmara Municipal, Paulo Jorge Mira Lucas Cegonho Queimado, e o Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP, representado pelos senhores [nome], e [nome] na qualidade de mandatários e membros do Secretariado Nacional do SINTAP:
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -525,9 +527,9 @@ Paulo Jorge Mira Lucas Cegonho Queimado, Presidente da Câmara Municipal da Cham
 
 Pela Associação Sindical:
 
-Mário Henriques dos Santos, na qualidade de Mandatário e membro do Secretariado Nacional.
+[nome], na qualidade de Mandatário e membro do Secretariado Nacional.
 
-Joaquim Grácio Morgado, na qualidade de Mandatário e membro do Secretariado Nacional.
+[nome], na qualidade de Mandatário e membro do Secretariado Nacional.
 
 Depositado em 26 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 139/2015, a fls. 53 do Livro n.º 1.
 

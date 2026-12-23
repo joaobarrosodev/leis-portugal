@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Declaração n.º 16/2019
 
-Em execução da Deliberação 4/2019, de 22.01.2019, deste Conselho e conforme concordância da DGPJ, o Conselho dos Julgados de Paz nomeia Juiz de Paz "auxiliar" por 3 meses, do Julgado de Paz do Seixal, a Sra. Dra. Helena Alexandra Alão Soares, da Bolsa de Concursados, nos termos dos artigos 25 n.º 2 e 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220) ([Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07) e artigo 3 n.º 1 da Portaria 253/2014, de 02.12. Posse, no dia 4 de fevereiro p. f., às 15H30, neste Conselho.
+Em execução da Deliberação 4/2019, de 22.01.2019, deste Conselho e conforme concordância da DGPJ, o Conselho dos Julgados de Paz nomeia Juiz de Paz "auxiliar" por 3 meses, do Julgado de Paz do Seixal, a Sra. Dra. [nome], da Bolsa de Concursados, nos termos dos artigos 25 n.º 2 e 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220) ([Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07) e artigo 3 n.º 1 da Portaria 253/2014, de 02.12. Posse, no dia 4 de fevereiro p. f., às 15H30, neste Conselho.
 
-4 de fevereiro de 2019. - O Presidente do Conselho dos Julgados de Paz, J. O. Cardona Ferreira, Juiz Conselheiro.
+4 de fevereiro de 2019. - O Presidente do Conselho dos Julgados de Paz, [nome], Juiz Conselheiro.
 
 312039138

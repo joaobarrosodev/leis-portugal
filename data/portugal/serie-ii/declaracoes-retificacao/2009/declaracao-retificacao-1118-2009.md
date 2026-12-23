@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1118/2009
 
-Para os devidos efeitos se rectifica o Despacho n.º 21 046/2008, inserido no Diário da República 2.ª Série, n.º 155 de 12 de Agosto de 2008, a página 35 796, coluna 1.ª, pelo que onde se lê «Luiz Inez Fernandes - Director de Serviços dos Assuntos Jurídicos da Direcção-Geral dos Assuntos Europeus [...] com efeitos a 1 de Abril de 2008» deve ler-se «Luiz Inez Fernandes - Director de Serviços dos Assuntos Jurídicos da Direcção-Geral dos Assuntos Europeus [...] com efeitos a 22 de Junho de 2008».
+Para os devidos efeitos se rectifica o Despacho n.º 21 046/2008, inserido no Diário da República 2.ª Série, n.º 155 de 12 de Agosto de 2008, a página 35 796, coluna 1.ª, pelo que onde se lê «[nome] - Director de Serviços dos Assuntos Jurídicos da Direcção-Geral dos Assuntos Europeus [...] com efeitos a 1 de Abril de 2008» deve ler-se «[nome] - Director de Serviços dos Assuntos Jurídicos da Direcção-Geral dos Assuntos Europeus [...] com efeitos a 22 de Junho de 2008».
 
 7 de Abril de 2009. - O Director, Francisco Guerra Tavares.
 

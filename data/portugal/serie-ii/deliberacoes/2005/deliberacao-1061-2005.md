@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1061/2005. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 20 de Julho de 2005:
 
-José Filomeno dos Santos Proença, António José dos Santos Areia, Maria da Graça Pratas Batista Couto Gomes, Cláudia Maria Nogueira Matos, Vera Lúcia Martins de Oliveira Coelho, Maria Amélia Duarte Nogueira, Maria Teresa da Silva e Adosinda Assunção Soares da Cunha, assistentes administrativos do quadro do Hospital de Santa Marta, S. A. - promovidos a assistentes administrativos principais do quadro do mesmo Hospital, considerando-se exonerados da anterior categoria a partir da data de aceitação da nomeação.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos do quadro do Hospital de Santa Marta, S. A. - promovidos a assistentes administrativos principais do quadro do mesmo Hospital, considerando-se exonerados da anterior categoria a partir da data de aceitação da nomeação.
 
 21 de Julho de 2005. - Pelo Conselho de Administração, o Administrador, A. Santos Silva.

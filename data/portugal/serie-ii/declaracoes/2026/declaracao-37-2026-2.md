@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -217,7 +219,7 @@ Artigo 78.º
 
 [...]
 
-1 - As zonas de perigosidade de incêndios rurais delimitadas em Planta de Ordenamento - Carta de riscos, correspondem às classes alta e muito alta perigosidade de incêndios rurais definidas conforme [Aviso (extrato) n.º 6345/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/6345-2022-181163644), de 28 de março, e publicação do Programa Sub-Regional de Ação de Gestão Integrada de Fogos Rurais da AML, através do [Aviso n.º 17830/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/17830-2024-884584101), de 19 de agosto, elaborado nos termos do SGIFR.
+1 - As zonas de perigosidade de incêndios rurais delimitadas em Planta de Ordenamento - Carta de riscos, correspondem às classes alta e muito alta perigosidade de incêndios rurais definidas conforme [Aviso (extrato) n.º 6345/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/6345-2022-181163644), de 28 de março, e publicação do Programa Sub-Regional de Ação de Gestão Integrada de Fogos Rurais [nome], através do [Aviso n.º 17830/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/17830-2024-884584101), de 19 de agosto, elaborado nos termos do SGIFR.
 
 2 - (Revogado.)
 

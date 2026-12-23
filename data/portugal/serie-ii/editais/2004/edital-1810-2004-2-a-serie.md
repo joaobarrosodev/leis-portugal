@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,17 +166,17 @@ Presidente - Maria Amélia Meireles Lima da Costa Peres Correia, presidente do c
 
 Vogais efectivos:
 
-Nélia de Fátima Pinheiro Vaz, professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
 
-Ana Maria Correia Albuquerque Queirós, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Francisco Alberto Mourato Vidinha, professor-coordenador da Escola Superior de Enfermagem de Portalegre.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Portalegre.
 
 Vogais suplentes:
 
-Maria José Garoupa Albergaria Bicudo, professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
 
-Maria Manuela Dias Silva Raposo, professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
 
 A 1.ª vogal efectiva substituirá a presidente nas suas faltas e impedimentos.
 

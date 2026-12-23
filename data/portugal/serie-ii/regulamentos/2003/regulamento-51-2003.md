@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Norma regulamentar
 
 2 - A informação referida no número anterior deve ser prestada através do preenchimento do ficheiro Activos_ES_####MMAAAA, disponibilizado pelo Instituto de Seguros de Portugal, cujo desenho se encontra em anexo.
 
-3 - Após o seu correcto preenchimento, as empresas de seguros devem remeter ao Instituto de Seguros de Portugal o ficheiro atrás referido, através de e-mail para o endereço estatistica@isp.pt, substituindo #### pelo código da empresa de seguros, MM pelo mês e AAAA pelo ano a que respeita o reporte.
+3 - Após o seu correcto preenchimento, as empresas de seguros devem remeter ao Instituto de Seguros de Portugal o ficheiro atrás referido, através de e-mail para o endereço [número], substituindo #### pelo código da empresa de seguros, MM pelo mês e AAAA pelo ano a que respeita o reporte.
 
 4 - Em conformidade com o disposto no n.º 2 do artigo 105.º-A do [Decreto-Lei n.º 94-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-b-1998-474478), de 17 de Abril, na redacção do Decreto-Lei n.º 8-C/2002, de 11 de Janeiro, a informação a prestar relativa à representação/caucionamento das provisões técnicas em 31 de Dezembro deve ser certificada por um revisor/auditor, devendo o respectivo relatório ser remetido ao Instituto de Seguros de Portugal o mais tardar até ao dia 30 de Abril do ano seguinte.
 
@@ -170,7 +172,7 @@ Actividade: preencher, quando aplicável, com o ISO 3166 do país (com o código
 
 Representação
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Carteira 1: activos a representar as provisões técnicas do ramo vida excluindo a provisão de seguros e operações do ramo "Vida" em que o risco de investimento é suportado pelo tomador do seguro e a provisão matemática dos seguros enquadrados no regime dos fundos de poupança. Considerar a provisão para prémios não adquiridos antes da dedução dos custos de aquisição diferidos.
 
@@ -186,19 +188,19 @@ Carteira 6: activos a representar as provisões técnicas dos ramos "Não vida",
 
 Grupo económico
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Código grupo económico: o código de grupo económico deverá ser numérico, sequencial. O código 1 deverá ser o do grupo económico da entidade reportante.
 
 Carteira
 
-As rubricas de outros activos deverão ser reportadas numa única linha, por carteira, com excepção daquelas que devem ser reportadas por entidade. Assim, por exemplo, os adiantamentos sobre apólices deverão ser reportados com o código 012000000000, sendo o valor total reportado numa única linha, enquanto que os depósitos a prazo depositados na entidade 1234567 deverão ser reportados pelo seu valor total numa linha com o código base 002123456700.
+As rubricas de outros activos deverão ser reportadas numa única linha, por carteira, com excepção daquelas que devem ser reportadas por entidade. Assim, por exemplo, os adiantamentos sobre apólices deverão ser reportados com o código [número], sendo o valor total reportado numa única linha, enquanto que os depósitos a prazo depositados na entidade 1234567 deverão ser reportados pelo seu valor total numa linha com o código base [número].
 
 No preenchimento dos códigos base deve ainda ser tido em consideração que neste ficheiro devem ser reportados os derivados utilizados para cobertura de risco de activos reportados neste ficheiro. Assim, cada contrato de derivado deve ser reportado na linha imediatamente a seguir ao activo base cujo risco esteja a cobrir, com o mesmo código base daquele activo e com o CIC correspondente ao tipo de derivado. Caso o contrato de derivado esteja a cobrir o risco de mais de um activo, o procedimento referido deve ser efectuado na linha seguinte ao activo de maior valor coberto por esse contrato.
 
 Na informação relativa a 31 de Dezembro, esta listagem deverá incluir os activos da carteira de investimentos não afectos, devendo a rubrica C/R/NA/CC/RC ser preenchida com NA.
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Fundo autónomo n.º: indicar o número do fundo autónomo nas carteiras 2 (seguros e operações enquadrados no regime dos fundos de poupança), 3 (seguros e operações em que o risco de investimento é suportado pelo tomador de seguro que não se qualifiquem como não normalizados) e 4 (seguros e operações em que o risco de investimento é suportado pelo tomador de seguro não normalizados). Esta coluna não deverá ser preenchida nos restantes casos.
 
@@ -252,7 +254,7 @@ VAA: preencher com VAA quando o título de rendimento fixo estiver valorizado ao
 
 Mapa carteiras 1, 5 e 6
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Admitidos à negociação numa bolsa da UE ou da OCDE: acções, obrigações convertíveis ou que confiram direito à subscrição de acções, ou ainda quaisquer outros instrumentos que confiram o direito à sua subscrição ou que permitam uma exposição aos mercados accionistas, designadamente warrants e participações em instituições de investimento colectivo cuja política de investimento seja constituída maioritariamente por acções, admitidos à negociação numa bolsa de valores ou em outro mercado regulamentado de Estado membro da União Europeia ou em mercado análogo de país da OCDE.
 
@@ -264,7 +266,7 @@ Valores imobiliários: aplicações em terrenos e edifícios, créditos decorren
 
 Mapa limites carteiras 1, 5 e 6
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Acções e outros instrumentos que permitam uma exposição aos mercados accionistas: um máximo de 55% pode ser representado por acções, por obrigações convertíveis ou que confiram direito à subscrição de acções, ou ainda por quaisquer outros instrumentos que confiram o direito à sua subscrição ou que permitam uma exposição aos mercados accionistas, designadamente warrants e participações em instituições de investimento colectivo cuja política de investimento seja constituída maioritariamente por acções.
 
@@ -276,7 +278,7 @@ Terrenos e edifícios, créditos decorrentes de empréstimos hipotecários, acç
 
 Mapa carteira 2
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Acções e outros instrumentos que permitam uma exposição aos mercados accionistas: um máximo de 45% pode ser representado por acções, por obrigações convertíveis ou que confiram direito à subscrição de acções, ou ainda por quaisquer outros instrumentos que confiram o direito à sua subscrição, ou que permitam uma exposição aos mercados accionistas, designadamente warrants e participações em instituições de investimento colectivo cuja política de investimento seja constituída maioritariamente por acções.
 
@@ -292,7 +294,7 @@ Créditos decorrentes de empréstimos hipotecários: um máximo de 20% pode ser 
 
 Mapa carteira 3
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Não admitidos à negociação numa bolsa da UE ou da OCDE: acções, obrigações convertíveis ou que confiram direito à subscrição de acções, ou ainda quaisquer outros instrumentos que confiram o direito à sua subscrição ou que permitam uma exposição aos mercados accionistas (excluindo as participações em fundos de investimento colectivo), partes de capital em sociedades por quotas e instrumentos de dívida, que não se encontrem admitidos à negociação numa bolsa de valores ou em outro mercado regulamentado de Estado membro da União Europeia ou em mercado análogo de país da OCDE.
 
@@ -304,7 +306,7 @@ Participações em instituições de investimento colectivo não harmonizados - 
 
 Mapa auxiliar 1
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Outros créditos sobre resseguradores: as provisões técnicas podem ser representadas, no que respeita a outros créditos sobre resseguradores, por 85% da diferença entre os saldos devedores e os saldos credores das contas correntes com os resseguradores, incluindo quaiquer dívidas destes.
 
@@ -322,7 +324,7 @@ Imobilizações corpóreas, com exclusão de terrenos e edifícios: as imobiliza
 
 Mapa auxiliar 2
 
-ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: Manuel Simões - Departamento de Contabilidade).
+ID: nome do responsável pelo reporte da informação e a função que desempenha (por exemplo: [nome] - Departamento de Contabilidade).
 
 Princípios de congruência: os activos representativos das provisões técnicas devem obedecer aos princípios gerais de congruência estabelecidos no artigo 8.º da norma n.º 13/2003-R.
 

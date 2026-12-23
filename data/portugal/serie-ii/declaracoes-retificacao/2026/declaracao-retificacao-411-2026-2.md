@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 79, de 23 de abril de 2026, o [Aviso n.º 9242/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/9242-2026-1088527173), mediante declaração da entidade emitente, procede à retificação do mesmo, nos termos e na forma prevista no artigo 11.º, n.º 2, do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro.
 
-Assim, relativamente ao sumário, onde se lê «categoria de Técnico Superior» deve ler-se «Casa Pia de Lisboa, I. P.», sendo que, relativamente ao texto, onde se lê «na carreira e categoria de Técnico Superior, no Centro de Educação e Desenvolvimento de Santa Clara» deve ler-se «no Centro de Educação e Desenvolvimento António Aurélio da Costa Ferreira».
+Assim, relativamente ao sumário, onde se lê «categoria de Técnico Superior» deve ler-se «Casa Pia de Lisboa, I. P.», sendo que, relativamente ao texto, onde se lê «na carreira e categoria de Técnico Superior, no Centro de Educação e Desenvolvimento de Santa Clara» deve ler-se «no Centro de Educação e Desenvolvimento [nome]».
 
 8 de maio de 2026. - A Diretora da Unidade de Recursos Humanos, Maria João Martins Ferreira.
 

@@ -4,7 +4,7 @@ id: pt:dre:2432238:por
 title: Deliberação n.º 1289/2010
 short_title: null
 summary: Autorizada a equiparação a bolseiro para frequentar o curso de pós-licenciatura em Enfermagem em Saúde Infantil e
-  Pediátrica na Escola de Saúde ao enfermeiro graduado Rui Jorge Cardoso Ramos
+  Pediátrica na Escola de Saúde ao enfermeiro graduado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1289/2010
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 16 de Junho de 2010, foi autorizado o pedido de equiparação a bolseiro, ao Enfermeiro Graduado, Rui Jorge Cardoso Ramos ao abrigo do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095) de 3 de Agosto, com efeitos a partir de 1 de Julho de 2010 até 11 de Fevereiro de 2011.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 16 de Junho de 2010, foi autorizado o pedido de equiparação a bolseiro, ao Enfermeiro Graduado, [nome] ao abrigo do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095) de 3 de Agosto, com efeitos a partir de 1 de Julho de 2010 até 11 de Fevereiro de 2011.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

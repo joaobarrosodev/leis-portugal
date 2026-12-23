@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho n.º 559/2009
 
-1 - Isabel Maria Correia P. Santos Saraiva, coordenadora do Departamento Curricular de Matemática e Ciências Experimentais, do Agrupamento de Escolas de Carcavelos delego, nos termos do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, e conforme estabelece o n.º 2 do artigo 12.º do [Decreto Regulamentar n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2008-386830), de 10 de Janeiro e o n.º 2 do [Despacho n.º 7465/2008](https://diariodarepublica.pt/dr/detalhe/despacho/7465-2008-2202612), de 13 de Março, no professor titular Filipe José Passos Henriques, as minhas competências de avaliadora dos seguintes professores: a) José Santinho Duarte dos Santos b) Rogério Fernando A. Nascimento c) Maria Filomena António Rodrigues d) António Jorge Nunes Marques
+1 - [nome], coordenadora do Departamento Curricular de Matemática e Ciências Experimentais, do Agrupamento de Escolas de Carcavelos delego, nos termos do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, e conforme estabelece o n.º 2 do artigo 12.º do [Decreto Regulamentar n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2008-386830), de 10 de Janeiro e o n.º 2 do [Despacho n.º 7465/2008](https://diariodarepublica.pt/dr/detalhe/despacho/7465-2008-2202612), de 13 de Março, no professor titular [nome], as minhas competências de avaliadora dos seguintes professores: a) [nome] b) [nome] c) [nome] d) [nome]
 
 1 - As competências delegadas nos termos do número anterior vigoram no(s) ano(s) escolar(es) de 2008/2009.
 

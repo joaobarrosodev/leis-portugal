@@ -37,7 +37,9 @@ entry_into_force:
     artigo 2.º do presente diploma
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,7 +246,7 @@ a) Declaração subscrita pelo contabilista certificado da empresa, comprovativa
 
 b) Identificação e descrição, no formulário de candidatura, do(s) serviço(s) da dívida para o qual se pretende obter o apoio ao abrigo da presente linha;
 
-c) Autorização de consulta eletrónica da situação tributária e contributiva tendo em conta os seguintes dados do Turismo de Portugal, I. P., necessários para a autorização: número de identificação fiscal 508666236 e número de identificação da segurança social 20003562314;
+c) Autorização de consulta eletrónica da situação tributária e contributiva tendo em conta os seguintes dados do Turismo de Portugal, I. P., necessários para a autorização: número de identificação fiscal 508666236 e número de identificação da segurança social [número];
 
 d) Código de acesso à certidão permanente de registo comercial;
 

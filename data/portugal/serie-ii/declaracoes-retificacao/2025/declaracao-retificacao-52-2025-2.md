@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Para os devidos efeitos, observado o disposto nos n.os2, 3 e 4 do artigo 11.º d
 
 Onde se lê:
 
-«a candidata Marta Raquel Silva Reis, com início a 20 de dezembro de 2025»
+«a candidata [nome], com início a 20 de dezembro de 2025»
 
 deve ler-se:
 
-«a candidata Marta Raquel Silva Reis, com início a 20 de dezembro de 2024»
+«a candidata [nome], com início a 20 de dezembro de 2024»
 
 8 de janeiro de 2025. - O Presidente da Câmara Municipal, Joaquim Jorge Ferreira, eng.
 

@@ -4,7 +4,7 @@ id: pt:dre:69935127:por
 title: Regulamento n.º 506/2015
 short_title: null
 summary: Regulamento aplicável aos cursos técnicos superiores profissionais em funcionamento no Instituto Politécnico de Saúde
-  do Norte - Escola Superior de Saúde do Vale do Ave e Escola Superior de Saúde do Vale do Sousa
+  do Norte - Escola Superior de Saúde do Vale do [nome] Superior de Saúde do Vale do Sousa
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ validation:
 
 # Regulamento n.º 506/2015
 
-Em cumprimento dos n.º 1 do artigo 10.º, n.º 2 do artigo 11.º e n.º 3 do artigo 24.º do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937) de 18 de março, a CESPU - Coo-perativa de Ensino Superior, Politécnico e Universitário, CRL, na qualidade de entidade instituidora do Instituto Politécnico de Saúde do Norte - Escola Superior de Saúde do Vale do Ave e Escola Superior de Saúde do Vale do Sousa, torna público o regulamento aplicável aos cursos técnicos superiores profissionais.
+Em cumprimento dos n.º 1 do artigo 10.º, n.º 2 do artigo 11.º e n.º 3 do artigo 24.º do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937) de 18 de março, a CESPU - Coo-perativa de Ensino Superior, Politécnico e Universitário, CRL, na qualidade de entidade instituidora do Instituto Politécnico de Saúde do Norte - Escola Superior de Saúde do Vale do [nome] Superior de Saúde do Vale do Sousa, torna público o regulamento aplicável aos cursos técnicos superiores profissionais.
 
 21 de julho de 2015. - O Presidente da Direção da CESPU, C. R. L., Professor Doutor António Manuel de Almeida Dias.
 

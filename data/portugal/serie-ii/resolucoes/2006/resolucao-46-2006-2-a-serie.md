@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,13 +108,13 @@ O Senado Universitário da Universidade do Minho, em sessão plenária de 30 de 
 
 Criação do curso
 
-É criado na Universidade do Minho o curso de mestrado em Poéticas Interartísticas, ministrando, em consequência, o respectivo curso.
+É criado na Universidade do Minho o curso de mestrado em [nome], ministrando, em consequência, o respectivo curso.
 
 2.º
 
 Organização do curso
 
-O curso de mestrado em Poéticas Interartísticas, adiante simplesmente designado por curso, organiza-se pelo sistema de unidades de crédito (ECTS).
+O curso de mestrado em [nome], adiante simplesmente designado por curso, organiza-se pelo sistema de unidades de crédito (ECTS).
 
 3.º
 

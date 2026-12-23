@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Ao abrigo das alíneas aa) e ab) do n.º 1 e, ainda, do n.º 2 do artigo 83.º d
 
 O Conselho Científico da FCT deliberou, por unanimidade, aprovar a proposta de Deliberação relativa à delegação de competências do Conselho Científico da FCT na sua Presidente, tal como se segue:
 
-Ao abrigo das disposições conjugadas do n.º 3 do artigo 105.º dos Estatutos da Universidade dos Açores, homologados pelo [Despacho Normativo n.º 8/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2022-184233750), de 22 de abril, publicados no Diário da República, 2.ª série, n.º 106, de 1 de junho, e dos artigos 44.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Científico da FCT delega na sua Presidente, Doutora Helena Cristina de Sousa Pereira Menezes e Vasconcelos, a competência para a prática dos atos a seguir enumerados:
+Ao abrigo das disposições conjugadas do n.º 3 do artigo 105.º dos Estatutos da Universidade dos Açores, homologados pelo [Despacho Normativo n.º 8/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2022-184233750), de 22 de abril, publicados no Diário da República, 2.ª série, n.º 106, de 1 de junho, e dos artigos 44.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Científico da FCT delega na sua Presidente, Doutora [nome], a competência para a prática dos atos a seguir enumerados:
 
 1 - Decidir da aprovação sobre os pedidos de creditação de formação e experiência profissional, sob proposta da Comissão para a Creditação da Formação e da Experiência Profissional, tal como previsto na alínea g) do n.º 1 do artigo 105.º dos Estatutos da Universidade dos Açores e no artigo 8.º do Regulamento de Creditação de Formação e de Experiência Profissional da Universidade dos Açores;
 

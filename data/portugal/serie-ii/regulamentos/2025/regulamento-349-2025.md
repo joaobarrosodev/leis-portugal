@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -740,7 +742,7 @@ ___
 | Nome completo |  |
 | Estado civil |  |
 | Nome completo do cônjuge/ do unido/a |  |
-| Regime de bens (se casado) |  |
+| [nome] |  |
 
 | III - Dados relativos a atividades profissionais, cargos públicos, privados e sociais, e outras funções e atividades exercidas nos últimos três anos e/ou a exercer em acumulação ou exercidos até três anos após a cessação de funções |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |

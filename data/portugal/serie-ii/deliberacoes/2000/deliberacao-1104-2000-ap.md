@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1104/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 24 de Maio de 2000:
 
-Luís Manuel Varandas, assistente eventual de pediatria médica, do quadro do Hospital de D. Estefânia - autorizada a licença parental de três meses, ao abrigo do disposto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com efeitos a 1 de Junho de 2000.
+[nome], assistente eventual de pediatria médica, do quadro do Hospital de D. Estefânia - autorizada a licença parental de três meses, ao abrigo do disposto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com efeitos a 1 de Junho de 2000.
 
 7 de Junho de 2000. - A Administradora-Delegada, Teresa Sustelo.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 740-EM/2012
 
-O Santuário de Nossa Senhora do Bom Despacho foi fundado pelo ermitão João da Cruz em 1644, ano em que se iniciaram as obras da primeira Capela. A imagem da Senhora do Bom Despacho foi desde logo colocada entre dois grandes penedos graníticos, sobre os quais veio a ser instalado o retábulo-mor da igreja. Concluído em 1728, o templo é composto por nave única, apresentando fachada simples com duas torres sineiras. Do património integrado destaca-se o retábulo-mor de estilo nacional, muito original. O Santuário é ainda constituído pelas Capelas dos Passos, a sacristia e espaço anexo e um outro edifício, originalmente destinado ao recolhimento de rapazes abandonados.
+O Santuário de Nossa Senhora do Bom Despacho foi fundado pelo ermitão [nome] em 1644, ano em que se iniciaram as obras da primeira Capela. A imagem da Senhora do Bom Despacho foi desde logo colocada entre dois grandes penedos graníticos, sobre os quais veio a ser instalado o retábulo-mor da igreja. Concluído em 1728, o templo é composto por nave única, apresentando fachada simples com duas torres sineiras. Do património integrado destaca-se o retábulo-mor de estilo nacional, muito original. O Santuário é ainda constituído pelas Capelas dos Passos, a sacristia e espaço anexo e um outro edifício, originalmente destinado ao recolhimento de rapazes abandonados.
 
 A via principal de acesso ao Santuário é constituída por uma alameda com cruzeiro e oliveiras. É neste recinto que acontece, no primeiro domingo de Junho, uma festa com missa campal, procissão e feira. A implantação privilegiada faz do santuário um miradouro.
 

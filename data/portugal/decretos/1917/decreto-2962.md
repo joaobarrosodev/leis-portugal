@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2962-1917-263509
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2962-1917-263509
+  content_url: https://files.diariodarepublica.pt/1s/1917/02/01800/00810081.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e0b25ad4cb030c3c433db49d3191a2538f860404d35e5c4d48d180d6f86d5d32
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:39Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2962
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/01800/00810081.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/01800/00810081.pdf)
+
+Tendo a Câmara Municipal do concelho de Loures, no distrito de Lisboa, resolvido dispensar a antiga residência paroquial, que, por decreto de 30 de Novembro do 1912 (Diário do Govêrno n.º 285, de 5 de Dezembro do mesmo ano), lhe fôra concedida, a título de arrendamento, para servir de quartel da guarda republicana: hei por bem, sob proposta do. Ministro da Justiça e dos Cultos, dar por findos os efeitos do citado decreto, sem prejuízo da obrigação, por parte da referida Câmara Municipal, do pagamento de quaisquer importâncias em divida, na certeza de que o prédio de que se trata volta à situação em que sc encontrava ao tempo da aludida cedência, agora revogada. .
+
+Paços do Govêrno da República, 1 de Fevereiro de 1917. — BerxaeDINO MacHAaDO — Luis de Mesquita Car-

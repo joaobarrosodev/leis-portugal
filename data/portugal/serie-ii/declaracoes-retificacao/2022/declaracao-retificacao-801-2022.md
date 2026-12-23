@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,45 +94,45 @@ No ponto viii - Júri do concurso - do Edital, onde se lê:
 
 «VIII - Júri do concurso:
 
-Presidente: José Pedro Leitão Ferreira, Professor Catedrático da Universidade de Coimbra.
+Presidente: [nome], Professor Catedrático da Universidade de Coimbra.
 
 Vogais:
 
-Duarte Fernando da Rosa Belo Patronilho de Araújo, Professor Associado com Agregação da Faculdade de Motricidade Humana da Universidade de Lisboa
+[nome], Professor Associado com Agregação da Faculdade de Motricidade Humana da Universidade de Lisboa
 
-Daniel Almeida Marinho, Professor Associado com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior
+[nome], Professor Associado com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior
 
-Ricardo Jorge Pinto Fernandes, Professor Associado com Agregação da Faculdade de Desporto da Universidade do Porto
+[nome], Professor Associado com Agregação da Faculdade de Desporto da Universidade do Porto
 
-Analiza Mónica Lopes de Almeida Silva, Professora Associada com Agregação da Faculdade de Motricidade Humana da Universidade de Lisboa
+[nome], Professora Associada com Agregação da Faculdade de Motricidade Humana da Universidade de Lisboa
 
-António José Barata Figueiredo, Professor Catedrático da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra
+[nome], Professor Catedrático da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra
 
-Manuel João Cerdeira Coelho e Silva, Professor Catedrático da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
+[nome], Professor Catedrático da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal António José Barata Figueiredo, Professor Catedrático e Vice-Reitor da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor [nome], Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal [nome], Professor Catedrático e Vice-Reitor da Universidade de Coimbra.»
 
 deve ler-se:
 
 «VIII - Júri do concurso:
 
-Presidente: José Pedro Leitão Ferreira, Professor Associado da Universidade de Coimbra.
+Presidente: [nome], Professor Associado da Universidade de Coimbra.
 
 Vogais:
 
-Duarte Fernando da Rosa Belo Patronilho de Araújo, Professor Associado com Agregação da Faculdade de Motricidade Humana da Universidade de Lisboa.
+[nome], Professor Associado com Agregação da Faculdade de Motricidade Humana da Universidade de Lisboa.
 
-Daniel Almeida Marinho, Professor Associado com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior.
+[nome], Professor Associado com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior.
 
-Ricardo Jorge Pinto Fernandes, Professor Associado com Agregação da Faculdade de Desporto da Universidade do Porto.
+[nome], Professor Associado com Agregação da Faculdade de Desporto da Universidade do Porto.
 
-Analiza Mónica Lopes de Almeida Silva, Professora Associada com Agregação da Faculdade de Motricidade Humana da Universidade de Lisboa.
+[nome], Professora Associada com Agregação da Faculdade de Motricidade Humana da Universidade de Lisboa.
 
-Manuel João Cerdeira Coelho e Silva, Professor Catedrático da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
+[nome], Professor Catedrático da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
 
-António José Barata Figueiredo, Professor Associado da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
+[nome], Professor Associado da Faculdade de Ciências do Desporto e Educação Física da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Manuel João Cerdeira Coelho e Silva, Professor Catedrático da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor [nome], Professor Catedrático da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal [nome], Professor Catedrático da Universidade de Coimbra.»
 
 16 de setembro de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

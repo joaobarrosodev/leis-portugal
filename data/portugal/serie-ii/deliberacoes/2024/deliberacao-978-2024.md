@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:873447661:por
 title: Deliberação n.º 978/2024
 short_title: null
-summary: Designação em regime de substituição no cargo de diretora do Departamento de Apoio à Coordenação da licenciada Ana
-  Sara de Melo dos Santos Baptista.
+summary: Designação em regime de substituição no cargo de diretora do Departamento de Apoio à Coordenação da licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +88,13 @@ validation:
 
 # Deliberação n.º 978/2024
 
-Faz-se publicamente saber que o Conselho Diretivo, da Casa Pia de Lisboa, I. P., em reunião realizada, no dia 12/06/2024, ao abrigo do disposto, conjugadamente, nos artigos 20.º, n.º 1, 27.º e 31.º, todos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art. 2.º, n.º 1 dos Estatutos, aprovados pela Portaria n.º 24/2013, de 24 de janeiro, deliberou designar a licenciada Ana Sara de Melo dos Santos Baptista, no cargo de Diretora do Departamento de Apoio À Coordenação, cargo de direção intermédia de 1.º grau; podendo a mesma optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, com efeitos a 14/06/2024.
+Faz-se publicamente saber que o Conselho Diretivo, da Casa Pia de Lisboa, I. P., em reunião realizada, no dia 12/06/2024, ao abrigo do disposto, conjugadamente, nos artigos 20.º, n.º 1, 27.º e 31.º, todos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art. 2.º, n.º 1 dos Estatutos, aprovados pela Portaria n.º 24/2013, de 24 de janeiro, deliberou designar a licenciada [nome], no cargo de Diretora do Departamento de Apoio À Coordenação, cargo de direção intermédia de 1.º grau; podendo a mesma optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, com efeitos a 14/06/2024.
 
 Nota biográfica
 
-1 - Dados pessoais: Ana Sara de Melo dos Santos Baptista
+1 - Dados pessoais: [nome]
 
-Data de nascimento: 05/07/1974.
+Data de nascimento: [data].
 
 Naturalidade: Lisboa.
 

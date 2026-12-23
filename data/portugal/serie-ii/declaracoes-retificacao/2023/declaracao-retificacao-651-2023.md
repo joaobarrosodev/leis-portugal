@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Por ter sido publicado com inexatidão no [Aviso (extrato) n.º 13103/2023](http
 
 Lista de ordenação final:
 
-1.º Dr.ª Patrícia Quadros Branco - 19,218 valores;»
+1.º Dr.ª [nome] - 19,218 valores;»
 
 deve ler-se:
 
@@ -105,9 +107,9 @@ deve ler-se:
 
 Lista de ordenação final:
 
-Dr.ª Patrícia Quadros Branco - 19,218 valores;
+Dr.ª [nome] - 19,218 valores;
 
-Dr.ª Margarida Ana Ferrero Soveral Pires Gonçalves - 17,668 valores.»
+Dr.ª [nome] - 17,668 valores.»
 
 7 de julho de 2023. - O Vogal Executivo do Conselho de Administração, Dr. Pedro Alexandre.
 

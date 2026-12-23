@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter saído com inexatidão o [Aviso n.º 23687/2024/2](https://diariodarepub
 
 | Candidato | Valores |
 | --- | --- |
-| Patrícia Maria Perdigão Alexandre Ribeiro | 19,40 |
+| [nome] | 19,40 |
 
 deve ler-se:
 
 | Candidato | Valores |
 | --- | --- |
-| Ana Filipa Marques Saraiva | 19,40 |
+| [nome] | 19,40 |
 
 7 de janeiro de 2025. - A Diretora da Área de Gestão de Recursos Humanos, Maria Adelaide Oliveira Canas.
 

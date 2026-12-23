@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,11 +112,11 @@ António Manuel da Cruz Serra, Reitor, que preside;
 
 João Manuel Pardal Barreiros, Vice-Reitor;
 
-Ana Maria Nunes Maduro Barata Marques, Administradora;
+[nome], Administradora;
 
-João Fernando Pires Mendes Jacinto, Diretor Executivo dos Serviços Partilhados;
+[nome], Diretor Executivo dos Serviços Partilhados;
 
-Margarida Isabel dos Santos Liberato, Diretora do Departamento Financeiro.
+[nome], Diretora do Departamento Financeiro.
 
 1.3 - Determinar que todas as ordens de pagamento que se enquadrem no âmbito da presente delegação devem, obrigatoriamente, ser assinadas em conjunto, por dois membros do Conselho de Gestão;
 
@@ -134,9 +136,9 @@ António Manuel da Cruz Serra, Reitor, que preside;
 
 João Manuel Pardal Barreiros, Vice-Reitor;
 
-Ana Maria Nunes Maduro Barata Marques, Administradora;
+[nome], Administradora;
 
-João Fernando Pires Mendes Jacinto, Diretor Executivo dos Serviços Partilhados.
+[nome], Diretor Executivo dos Serviços Partilhados.
 
 3 - Consideram-se ratificados todos os atos praticados abrangidos pela presente deliberação, desde 2 de janeiro de 2014.
 

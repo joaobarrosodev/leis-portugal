@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1535-1915-286765
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1535-1915-286765
+  content_url: https://files.diariodarepublica.pt/1s/1915/04/08300/04020402.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:47:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d1abc9c101fd2cb45f96b731f33df54a060802e54163ddbb81f511e83fd4a1d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:47:51Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1535
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/04/08300/04020402.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/04/08300/04020402.pdf)
+
+, Verificando-se a insuficiência da verba consignada no capítulo 3.º, artigo 13.º do orçamento da despesa do Ministério do Interior, do corrente ano económico, para ocorrer ao pagamento da cota parte das pensões arbitra: das aos oficiais do exército na situação de reserva ou reformados, nos termos do artigo 470.º do decreto de 25 de Maio de 1911 e lei de 28 de Dezembro de 1912, e apurando-se a existência de sobras no artigo 7.º do mesmo capitulo :
+
+Hei por bem, tendo ouvido o Conselho de Ministros, sob proposta do Ministro do Interior, e nos termos do n.º 5.º do artigo 25.º da lei de 9, de Setembro de 1908, deeretar que do mencionado artigo 7.º seja transferido para o supradito artigo 13.º a quantia de 2.500$.
+
+O presente decreto será publicado no Diário do Govêrno, imediatamente depois dé. registado ra -Direeção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar.. Dado nos Paços .do Govêrno da República, e publicado em 27 de Abril de 1915. —Manuel de Arriaga — Joaquim Pereira Pimenta de Castro— Pedro Gomes Teixeira -— Guilherme Alvés Moreira-—José Jerónimo Rodrigues Monteiro — José Joaquim Xavier: de Brito — Teófilo José da Trindade — José Nunes da Ponte— José Maria Teixeira. Guimarães — Morel Goulart de Medeiros.

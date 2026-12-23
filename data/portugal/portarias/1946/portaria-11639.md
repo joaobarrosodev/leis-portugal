@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11639-1946-148233
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11639-1946-148233
+  content_url: https://files.diariodarepublica.pt/1s/1946/12/29200/13061306.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:40:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b9db0a58f78f111655e502ba7146a1389733cf0314e552d46d5307f0e16d8833
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:40:37Z'
+  checked_at: '2026-12-23T14:49:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11639
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/12/29200/13061306.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/12/29200/13061306.pdf)
+
+A portaria de 20 de Junho do corrente ano, publicada em 21 seguinte no Diário do Governo n.º 142, que estabeleco as normas regulamentares a que devem obedecer os concursos de apuramento para os lugares de estagiários de 3.º classe do quadro do pessoal técnico (grupo do pessoal de investigação da Estação Agronómica Nacional), determina que os referidos concursos sejam documentais e de provas práticas entre os respectivos tirocinantes.
+
+Sucede, no entanto, que à data da publicação do decreto-lei n.º 35:422, que reorganizou os quadros do pessoal da Direcção Geral dos Serviços Agrícolas e fixou as normas de admissão de funcionários, existiam tirocinantes admitidos na Estação Agronómica Nacional por concurso, nos termos do decreto-lei n.º 27:207, que estabelecia também deverem ser os lugares de estagiários de 3.º classe providos por escolha entre os tirocinantes que tivessem dado melhores provas de aptidão e aproveitamento. '
+
+Sucede ainda que a maioria dos referidos tirocinantes, porque não havia vagas no respectivo quadro para poderem transitar à categoria de estagiários, se mantiveram ao serviço em funções superiores àquelas que lhes deveriam ser exigidas como tirocinantes.
+
+Parece, portanto, justo esclarecer para aqueles tirocinantes um regime transitório, diferente do fixado na mencionada portaria, pelo que, nestes termos :
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, ao abrigo do artigo 32.º do decreto-Jei n.º 35:422, de 29 de Dezembro de 1945, o seguinte:
+
+1.º Que os primeiros concursos de apuramento a realizar para o preenchimento das vagas de estagiários de 3.º classe, contratados, da Direcção Geral dos Serviços Agricolas sejam simplesmente documentais e abertos entre os tirocinantes em serviço na Estação Agronômica Nacional e admitidos nos termos do artigo 59.º do decreto-lei n.º 27:207, de 16 de Novembro de 1936;
+
+2.º Que os prazos para a entrega de documentos, organização do processo e decisão dos júris sejam os estabelecidos no artigo 59.º da portaria publicada no Diário do Governo n.º 142, 2.º série, de 21 de Junho de 1946, que estabelece as normas regulamentares sobre admissões e promoções de funcionários dos quadros da Direcção Geral dos Serviços Agrícolas.
+
+Ministério da Economia, 23 de Dezembro de 1946. — O Ministro da Economia, Clotário Luiz Supico Ribeiro Pinto.

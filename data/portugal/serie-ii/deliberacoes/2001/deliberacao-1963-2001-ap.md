@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1963/2001 - AP. - Por deliberação do conselho de administração de 16 de Outubro de 2001:
 
-Maria Adelaide Martins Silveira e Alice Maria Gaspar Ramos, a primeira técnica de 1.ª classe e a segunda técnica de 2.ª classe, ambas de análises clínicas e de saúde pública do quadro deste Hospital - autorizadas a exercer funções no regime de horário acrescido, a partir de 1 de Novembro de 2001, inclusive. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome], a primeira técnica de 1.ª classe e a segunda técnica de 2.ª classe, ambas de análises clínicas e de saúde pública do quadro deste Hospital - autorizadas a exercer funções no regime de horário acrescido, a partir de 1 de Novembro de 2001, inclusive. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 18 de Outubro de 2001. - A Administradora-Delegada, Rosa Maria M. S. do Paço Salgueira.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Delegação de competências
 
 Considerando:
 
-a) Que o diretor da Escola Superior de Educação e Ciências Sociais (ESECS), Prof. Doutor Rui Manuel Neto e Matos, tomou posse no dia 16. de maio de 2013, na sequência da conclusão do respetivo processo eleitoral;
+a) Que o diretor da Escola Superior de Educação e Ciências Sociais (ESECS), Prof. [nome], tomou posse no dia 16. de maio de 2013, na sequência da conclusão do respetivo processo eleitoral;
 
 b) A consequente caducidade da delegação de competências concedida pelo n.º 6 da deliberação n.º 2293/2011, publicada no Diário da República, 2.ª série, n.º 240, de 16 de dezembro de 2011, no que se refere ao diretor da ESECS, operada nos termos da alínea b) do artigo 40.º do Código do Procedimento Administrativo (CPA), por força da referida mudança do titular do órgão;
 
@@ -143,7 +145,7 @@ i) As normas constantes dos artigos 35.º a 41.º do Código do Procedimento Adm
 
 O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 17 de maio de 2013, delibera:
 
-1 - Delegar no diretor da ESECS, Prof. Doutor Rui Manuel Neto e Matos, as competências para:
+1 - Delegar no diretor da ESECS, Prof. [nome], as competências para:
 
 1.1 - No âmbito da gestão financeira:
 

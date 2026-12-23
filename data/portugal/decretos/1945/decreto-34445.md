@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34445-1945-614118
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34445-1945-614118
+  content_url: https://files.diariodarepublica.pt/1s/1945/03/05600/01630163.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:12:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2d080415d31713dc2e5ebc9148eb071ee66fcee5d53569b95e993228ef67a8a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:12:07Z'
+  checked_at: '2026-12-23T14:48:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34445
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/03/05600/01630163.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/03/05600/01630163.pdf)
+
+Reconhecida a necessidade de se: dar satisfação, na colónia de Angola, à afluência da população escolar do ensino primário e de prover à substituição eventual dos professores do respectivo quadro efectivo, como representou o govêrno geral da mesma colónia;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu § 2.º, . por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+— Artigo 1.º É criado na colónia do Angola o quadro docente eventual do ensino primário, constituído por dez lugares de professor ou professora, contratados, com o vencimento mensal de 1:500 angolares. ,
+
+Art. 2.º O govêrno da colónia estabelecerá, segundo a sua competência, as disposições convenientes para regular a admissão, entrada em serviço e colocação dos professores do quadro estabelecido pelo presente decreto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+"Pagos do Govêrno da República, 16 de Março de 1945. — AntTÓNIO OsCAR DE Fragoso CARMONA — António de Oliveira Salazar — Marcelo. José das Neves Alves Caetano.

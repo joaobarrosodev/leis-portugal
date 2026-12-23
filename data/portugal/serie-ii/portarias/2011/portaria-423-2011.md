@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3154197:por
 title: Portaria n.º 423/2011
 short_title: null
-summary: Passagem à situação de reforma do MGEN MED RES-QPfe 020868-L, Gabriel Arcanjo Branco de Olim
+summary: Passagem à situação de reforma do MGEN MED RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado passe à situação de reforma, nos termos da alínea c) do n.º 1 do Artigo 159.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25JUN, com as alterações introduzidas pelo Decreto-Lei n.º 197-A/03, de 30AGO e pelo Decreto-Lei n.º 166/05, de 23SET, tendo em consideração as disposições transitórias previstas no Artigo 3.º do último diploma, e em conjugação com o n.º 10 do Artigo 19.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31DEZ:
 
-Quadro de Oficiais MED:
+Quadro de [nome]:
 
-MGEN MED RES-QPfe 020868-L, Gabriel Arcanjo Branco de Olim - MOB.
+MGEN MED RES-QPfe [número], [nome] - MOB.
 
 Conta esta situação desde 01MAR2011.
 

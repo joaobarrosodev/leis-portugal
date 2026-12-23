@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 530/2000 (2.ª série)
 
-Portaria n.º 530/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas dos artigos 237.º e 233.º, n.º 2, ambos do CJM, nomear o COR INF NIM 05754164, José Adelino Mota e Castro Carneiro, juiz do 2.º TMT do Porto.
+Portaria n.º 530/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas dos artigos 237.º e 233.º, n.º 2, ambos do CJM, nomear o COR INF NIM [número], [nome], juiz do 2.º TMT do Porto.
 
 Inicia o biénio em 9 de Março de 2000 e termina em 8 de Março de 2002.
 

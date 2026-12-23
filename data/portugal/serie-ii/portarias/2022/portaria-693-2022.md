@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201512019:por
 title: Portaria n.º 693/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, 2.ª classe, ao Major João Carlos Fonseca Tomás
+summary: Louvor e concessão da Medalha da Defesa Nacional, 2.ª classe, ao Major [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 693/2022
 
-Louvo, por proposta do diretor-geral da Polícia Judiciária Militar, o Major de Infantaria NIM 13987997, João Carlos Fonseca Tomás, pela forma extraordinariamente empenhada e altamente prestigiante como vem desempenhando, ao longo dos últimos três anos, as funções de investigador chefe de equipa, na Unidade de Investigação Criminal, da Polícia Judiciária Militar.
+Louvo, por proposta do diretor-geral da Polícia Judiciária Militar, o Major de Infantaria NIM [número], [nome], pela forma extraordinariamente empenhada e altamente prestigiante como vem desempenhando, ao longo dos últimos três anos, as funções de investigador chefe de equipa, na Unidade de Investigação Criminal, da Polícia Judiciária Militar.
 
 Possuidor de notáveis qualidades pessoais e profissionais, de que se destaca a afirmação constante de elevados dotes de carácter, apurado sentido ético, excecionais qualidades e virtudes militares e elevado sentido de responsabilidade, conotando-se como uma mais-valia inestimável e um valiosíssimo colaborador da PJM. Destaca-se, igualmente, no âmbito da sua distinta competência profissional, a forma muito empreendedora como planeou e dirigiu todas as diligências de investigação em que teve parte ativa, independentemente do grau de complexidade e risco que as mesmas envolveram. Os meritórios resultados alcançados apenas foram possíveis graças ao seu esmerado compromisso, muitas vezes em detrimento da sua vida pessoal, em prol da prossecução dos objetivos traçados superiormente, demonstrando todo o seu espírito de sacrifício e de obediência.
 
 Merece também uma especial menção a forma exemplar e empenhada como ministrou uma série de palestras às diversas unidades, estabelecimento e órgãos dos diversos ramos das Forças Armadas, as quais foram realizadas de um modo muito dedicado, partilhando todo o seu conhecimento, de forma proativa, e contribuindo com a sua ação preponderante para a mobilização e alargamento do saber do universo dos seus destinatários, sobre a missão e competências deste Corpo Superior de Polícia. O seu inexcedível profissionalismo ficou igualmente patenteado através do primoroso trabalho por si realizado no âmbito da elaboração do relatório anual de criminalidade, cujo produto final se constitui num importante instrumento de aferição, conferindo expressiva visibilidade à atividade da Polícia Judiciária Militar. É de enfatizar, ainda, o muito meritório desempenho no processo de atualização e aprimoramento dos modelos de expediente a utilizar na investigação criminal, sendo de enaltecer o enorme incremento qualitativo resultante.
 
-Oficial detentor de uma sólida cultura militar, de elevado sentido de missão, lealdade e abnegação, é de toda a justiça reconhecer o Major Fonseca Tomás como merecedor deste público louvor, afirmando-se que com o seu desempenho contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Polícia Judiciária Militar e do Ministério da Defesa Nacional.
+Oficial detentor de uma sólida cultura militar, de elevado sentido de missão, lealdade e abnegação, é de toda a justiça reconhecer o Major [nome] como merecedor deste público louvor, afirmando-se que com o seu desempenho contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Polícia Judiciária Militar e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 2.ª classe, ao Major de Infantaria NIM 13987997, João Carlos Fonseca Tomás.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 2.ª classe, ao Major de Infantaria NIM [número], [nome].
 
 19 de setembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

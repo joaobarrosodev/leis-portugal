@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 58/2004
 
-Deliberação n.º 58/2004. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 5 de Janeiro de 2004, foi ratificado o despacho do presidente deste Conselho de 29 de Dezembro de 2003 que considerou provido, a título definitivo, o Dr. Jorge Manuel Lopes de Sousa no lugar de juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
+Deliberação n.º 58/2004. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 5 de Janeiro de 2004, foi ratificado o despacho do presidente deste Conselho de 29 de Dezembro de 2003 que considerou provido, a título definitivo, o Dr. [nome] no lugar de juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
 
 7 de Janeiro de 2004. - O Presidente, Manuel Fernando dos Santos Serra.

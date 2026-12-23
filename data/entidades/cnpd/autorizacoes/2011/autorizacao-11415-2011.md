@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38218
 title: Autorização da CNPD n.º 11415/2011
 short_title: null
-summary: RAUL NETO FERNANDES — Prescrição Eletrónica
+summary: '[nome] — Prescrição Eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RAUL NETO FERNANDES'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original

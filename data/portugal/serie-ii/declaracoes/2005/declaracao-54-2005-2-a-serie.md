@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Declaração n.º 54/2005 (2.ª série). - Declara-se que nos termos do artigo 17.º do despacho n.º 20 786/2004, de 28 de Setembro (Estatutos da Escola Superior de Tecnologia da Saúde de Lisboa), foi eleito o respectivo conselho directivo, cujos resultados foram homologados em 14 de Dezembro de 2004:
 
-Presidente - Licenciado Manuel de Almeida Correia, professor-coordenador.
+Presidente - Licenciado [nome], professor-coordenador.
 
-Vice-presidente - Licenciado João Carlos Gomes Lobato, professor-coordenador.
+Vice-presidente - Licenciado [nome], professor-coordenador.
 
-Vice-presidente - Licenciado Paulo Jorge Leitão Pessoa Guerreiro, professor-coordenador.
+Vice-presidente - Licenciado [nome], professor-coordenador.
 
-Representante dos discentes - Rodrigo Enes Ferreira.
+Representante dos discentes - [nome].
 
 (Não carece de fiscalização prévia.)
 

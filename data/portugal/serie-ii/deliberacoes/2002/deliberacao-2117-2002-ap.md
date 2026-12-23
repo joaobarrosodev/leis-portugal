@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 2117/2002 - AP. - Por deliberação de 21 de Março de 2002 do conselho de administração do Hospital do Conde do Bracial, ratificada por deliberação de 20 de Setembro de 2002 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, por subdelegação:
 
-Alberto Miguel Santos Silva, José Rocha Fernandes Salazar e Ricardo Jorge Conceição Victor, auxiliares de apoio e vigilância - autorizada a celebração de contratos de trabalho a termo certo por três meses, com início em 23 de Abril de 2002.
+[nome], [nome], auxiliares de apoio e vigilância - autorizada a celebração de contratos de trabalho a termo certo por três meses, com início em 23 de Abril de 2002.
 
-Filomena Nunes Cândido, auxiliar de apoio e vigilância - autorizada a celebração de contrato de trabalho a termo certo por três meses, com início em 16 de Maio de 2002.
+[nome], auxiliar de apoio e vigilância - autorizada a celebração de contrato de trabalho a termo certo por três meses, com início em 16 de Maio de 2002.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ Assim, ao abrigo do disposto no n.º 6 do artigo 2.º da Portaria n.º 15/2023, 
 
 2 - A aprovação das peças do procedimento, constituídas pelo programa do procedimento e respetivos anexos, e pelo caderno de encargos, que podem ser consultadas, a partir da data da publicação do presente despacho, no sítio da Internet da Direção-Geral de Energia e Geologia (DGEG), bem como na Plataforma do Procedimento, disponível em https://www.omip.pt/pt/LGR2024.
 
-3 - A entidade adjudicante é a Transgás, S. A., enquanto CURg, com sede na Rua Tomás da Fonseca - Torre C, Lisboa 1600-209 Lisboa, com o telefone n.º (+351) 217 240 953 e correio eletrónico transgas.sa@galp.com.
+3 - A entidade adjudicante é a Transgás, S. A., enquanto CURg, com sede na Rua Tomás da Fonseca - Torre C, Lisboa 1600-209 Lisboa, com o telefone n.º (+351) [número] e correio eletrónico [número].
 
-4 - A direção do procedimento compete à DGEG, com sede na Avenida 5 de Outubro, 208, 1069-203 Lisboa, com o telefone n.º (+351) 217 922 700 e correio eletrónico leilao.gasesrenovaveis@dgeg.gov.pt, em coordenação com o CURg.
+4 - A direção do procedimento compete à DGEG, com sede na Avenida 5 de Outubro, 208, 1069-203 Lisboa, com o telefone n.º (+351) [número] e correio eletrónico leilao.gasesrenovaveis@dgeg.gov.pt, em coordenação com o CURg.
 
 5 - Podem apresentar-se ao procedimento todas as entidades que preencham os requisitos definidos no programa do procedimento.
 

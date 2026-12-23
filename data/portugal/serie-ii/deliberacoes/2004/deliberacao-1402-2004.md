@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1402/2004. - Delegação de competências. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração do Hospital de Nossa Senhora da Ajuda - Espinho deliberou, em sua reunião de 12 de Novembro de 2003, o seguinte:
 
-1 - Delegar no presidente do conselho de administração, Dr. Samuel da Silva Relvas, as seguintes competências:
+1 - Delegar no presidente do conselho de administração, Dr. [nome], as seguintes competências:
 
 1.1 - Elaborar os planos de acção anuais e plurianuais e respectivos orçamentos, a submeter à aprovação do Ministro da Saúde;
 
@@ -122,7 +124,7 @@ Deliberação n.º 1402/2004. - Delegação de competências. - Ao abrigo do dis
 
 2 - Sem prejuízo do disposto no n.º 1 e em normas especiais, são igualmente delegadas no presidente do conselho de administração as competências legalmente atribuídas aos directores-gerais da administração central do Estado.
 
-3 - Delegar na vogal executiva do conselho de administração, Dr.ª Rosa Maria Vieira da Cunha Pinto de Castro, as seguintes competências:
+3 - Delegar na vogal executiva do conselho de administração, Dr.ª [nome], as seguintes competências:
 
 3.1 - Garantir a execução das políticas referentes aos recursos humanos, designadamente as relativas à sua admissão, nomeação, dispensa, avaliação, regimes de trabalho e horários, incluindo a autorização de realização de trabalho extraordinário e em dias de descanso semanal e feriados, faltas, formação, segurança e incentivos;
 

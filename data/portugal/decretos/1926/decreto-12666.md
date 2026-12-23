@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12666-1926-160678
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12666-1926-160678
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/25600/18821882.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:56:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 87c0d0e6c8ef3a1aa56d4dddb29ee330cfa2149eff573d88b54a32eda44a80f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:56:34Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12666
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25600/18821882.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25600/18821882.pdf)
+
+' Devendo os Diários de Máquinas dos navios mercantes portugueses, cujo modêlo foi alterado pelo decreto - n.º 9:047, de 5 de Julho. de 1928, ser visados pelos cônsules portugueses, sempre quo 6sses navios toquem em portos estrangeiros, o Govêrno da República Portuguesa, usando da autorização concedida pelo artigo 11.º da tabela de emolumentos consulares de 12 de Dezembro de 1921, mantida em vigor pelo decreto n.º 7:985, de 23 de Janeiro de 1922, há por bem decretar o seguinte:
+
+-. Artigo 1.º O Diário de Máquinas será adicionado aos demais livros e papéis de bordo que os capitães dos navios mercantes são obrigados a aprosentar nos consulados portuizueses, nos termos do artigo 365.º do regulamento consular.
+
+Art. 2.º No n.º 72.º da tabela de emolumentos consulares, que estabelece a taxa a cobrar pelo despacho dos navios, ficará incluído o visto nos Diários de Máquinas. como compreendido no mesmo despacho.
+
+Art. 8.º Fica revogado o n.º 73.º da tabela de emolumentos consulares por haver o decreto n.º 10:225, de 20 de Outubro de 1924, dispensado os vistos consula- res nos Diários Náuticos dos praticantes de pilôto e nos Diários de Máquinas dos praticantes de máquinas. .
+
+O Ministro dos Negócios Estrangeiros assim o tenha entendido e faça executar. Paços do Govêrno da República, em 3 de Novembro de 1926. — António Óscar de Fragoso Carmona — José Ribeiro Castanho — Manuel Kodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodri-' gues — Abilio Augusto Vuldês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa. - MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

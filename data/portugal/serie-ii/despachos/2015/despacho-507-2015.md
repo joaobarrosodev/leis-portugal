@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,15 +120,15 @@ a) Por meu [Despacho n.º 9794/2013](https://diariodarepublica.pt/dr/detalhe/des
 
 b) Por meu [Despacho n.º 1317-A/2014](https://diariodarepublica.pt/dr/detalhe/despacho/1317-a-2014-936200), de 24 de janeiro, publicado no Diário da República, 2.ª série, n.º 18, de 27 de janeiro de 2014, foi constituída a equipa de projeto para a preparação do processo de estudo e lançamento do projeto do Hospital de Lisboa Oriental (Equipa de Projeto do HLO);
 
-c) Por via do [Despacho n.º 209/2014](https://diariodarepublica.pt/dr/detalhe/despacho/209-2014-2262022), Sua Exa. o Senhor Secretário de Estado da Saúde indicou, em representação do Ministério da Saúde, o Dr. Luís Matos, Vogal do Conselho Diretivo da Administração Central do Sistema de Saúde, como membro efetivo da Equipa de Projeto do CMFRS, em substituição do Dr. Alexandre Lourenço, na sequência da respetiva cessação de funções como Vogal do Conselho Diretivo da Administração Central do Sistema de Saúde;
+c) Por via do [Despacho n.º 209/2014](https://diariodarepublica.pt/dr/detalhe/despacho/209-2014-2262022), Sua Exa. o Senhor Secretário de Estado da Saúde indicou, em representação do Ministério da Saúde, o Dr. [nome], Vogal do Conselho Diretivo da Administração Central do Sistema de Saúde, como membro efetivo da Equipa de Projeto do CMFRS, em substituição do Dr. [nome], na sequência da respetiva cessação de funções como Vogal do Conselho Diretivo da Administração Central do Sistema de Saúde;
 
-d) Igualmente, por via do referido [Despacho n.º 209/2014](https://diariodarepublica.pt/dr/detalhe/despacho/209-2014-2262022), Sua Exa. o Senhor Secretário de Estado da Saúde indicou, em representação do Ministério da Saúde, o Dr. Nuno Ramos, Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve, como membro suplente da Equipa de Projeto do CMFRS, em substituição do Dr. Miguel Madeira, atendendo à respetiva cessação de funções como Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve;
+d) Igualmente, por via do referido [Despacho n.º 209/2014](https://diariodarepublica.pt/dr/detalhe/despacho/209-2014-2262022), Sua Exa. o Senhor Secretário de Estado da Saúde indicou, em representação do Ministério da Saúde, o Dr. [nome], Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve, como membro suplente da Equipa de Projeto do CMFRS, em substituição do Dr. [nome], atendendo à respetiva cessação de funções como Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve;
 
-e) Por via do [Despacho n.º 210/2014](https://diariodarepublica.pt/dr/detalhe/despacho/210-2014-2262023), Sua Exa. o Senhor Secretário de Estado da Saúde indicou, em representação do Ministério da Saúde, o Dr. Rui Santos Ivo, Presidente do Conselho Diretivo da Administração Central do Sistema de Saúde, como membro efetivo da Equipa de Projeto do HLO, em substituição do Prof. Doutor João Carvalho das Neves, na sequência da respetiva cessação de funções como Presidente do Conselho Diretivo da Administração Central do Sistema de Saúde;
+e) Por via do [Despacho n.º 210/2014](https://diariodarepublica.pt/dr/detalhe/despacho/210-2014-2262023), Sua Exa. o Senhor Secretário de Estado da Saúde indicou, em representação do Ministério da Saúde, o Dr. Rui Santos Ivo, Presidente do Conselho Diretivo da Administração Central do Sistema de Saúde, como membro efetivo da Equipa de Projeto do HLO, em substituição do Prof. [nome], na sequência da respetiva cessação de funções como Presidente do Conselho Diretivo da Administração Central do Sistema de Saúde;
 
-f) Igualmente, por via do referido [Despacho n.º 210/2014](https://diariodarepublica.pt/dr/detalhe/despacho/210-2014-2262023), Sua Exa. o Senhor Secretário de Estado da Saúde indicou, em representação do Ministério da Saúde, a Dra. Fátima Candoso, responsável pelo Núcleo de Estudos e Planeamento da Administração Regional de Saúde de Lisboa e Vale do Tejo, como membro suplente da Equipa de Projeto do HLO, em substituição do Dr. Pedro Alexandre, atendendo à respetiva cessação de funções como Vogal do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo;
+f) Igualmente, por via do referido [Despacho n.º 210/2014](https://diariodarepublica.pt/dr/detalhe/despacho/210-2014-2262023), Sua Exa. o Senhor Secretário de Estado da Saúde indicou, em representação do Ministério da Saúde, a Dra. [nome], responsável pelo Núcleo de Estudos e Planeamento da Administração Regional de Saúde de Lisboa e Vale do Tejo, como membro suplente da Equipa de Projeto do HLO, em substituição do Dr. [nome], atendendo à respetiva cessação de funções como Vogal do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo;
 
-g) Adicionalmente, de acordo com os pedidos de exoneração como membros das referidas equipas de projeto, apresentados pelo Dr. Carlos Alberto Correia de Oliveira Vaz de Almeida e pelo Eng.º João Pedro Malveiro Pereira Tomaz Roque, torna-se também necessário proceder à sua substituição nas respetivas equipas de projeto;
+g) Adicionalmente, de acordo com os pedidos de exoneração como membros das referidas equipas de projeto, apresentados pelo Dr. [nome] e pelo Eng.º [nome], torna-se também necessário proceder à sua substituição nas respetivas equipas de projeto;
 
 h) Pelo Despacho n.º 2069/14-SEF, datado de 10 de outubro de 2014, Sua Exa. o Secretário de Estado das Finanças determinou à Unidade Técnica de Acompanhamento de Projetos, nos termos das disposições conjugadas do artigo 10.º e da alínea e) do n.º 2 do artigo 39.º, ambos do [Decreto-Lei n.º 111/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863), de 23 de maio, a modificação da composição da Equipa de Projeto do CMFRS;
 
@@ -136,59 +138,59 @@ Assim, nos termos e para os efeitos do disposto no artigo 10.º e na alínea e) 
 
 1) A composição da referida Equipa de Projeto do CMFRS passará a ser a seguinte:
 
-i) Presidente: Dr. Vítor Manuel Batista de Almeida;
+i) Presidente: Dr. [nome];
 
 ii) Restantes membros efetivos:
 
-Dra. Joana Cristina Veiga Carvalho Barbosa;
+Dra. [nome];
 
-Dr. Diogo Macedo Graça;
+Dr. [nome];
 
-Dra. Sofia Viana Fernandes;
+Dra. [nome];
 
-Dr. Luís Matos;
+Dr. [nome];
 
-Dr. Pedro Nobre da Veiga Neto Miranda; e
+Dr. [nome]; e
 
-Dr. Joaquim Grave Ramalho;
+Dr. [nome];
 
 iii) Membros suplentes:
 
-Dra. Maria Ana Soares Zagallo;
+Dra. [nome];
 
-Eng.º Luís Leitão Serzedelo de Almeida;
+Eng.º [nome];
 
-Dr. Nuno Ramos; e
+Dr. [nome]; e
 
-Dr. Ricardo Jorge Almeida Perdigão Saleiro Mestre.
+Dr. [nome].
 
 2) A composição da referida Equipa de Projeto do HLO passará a ser a seguinte:
 
-i) Presidente: Dr. Vítor Manuel Batista de Almeida;
+i) Presidente: Dr. [nome];
 
 ii) Restantes membros efetivos:
 
-Dra. Joana Cristina Veiga Carvalho Barbosa;
+Dra. [nome];
 
-Dra. Maria Ana Soares Zagallo;
+Dra. [nome];
 
-Dr. Diogo Macedo Graça;
+Dr. [nome];
 
 Dr. Rui Santos Ivo;
 
-Dr. Luís Cunha Ribeiro; e
+Dr. [nome]; e
 
-Dra. Teresa Sustelo;
+Dra. [nome];
 
 iii) Membros suplentes:
 
-Dra. Sofia Viana Fernandes;
+Dra. [nome];
 
-Eng.º Luís Leitão Serzedelo de Almeida;
+Eng.º [nome];
 
-Dra. Gabriela Maia; e
+Dra. [nome]; e
 
-Dra. Fátima Candoso.
+Dra. [nome].
 
 3) A participação nas presentes equipas de projeto não confere direito a qualquer remuneração adicional.
 

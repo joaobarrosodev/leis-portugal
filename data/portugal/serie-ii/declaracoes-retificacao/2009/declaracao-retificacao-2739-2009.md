@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,37 +90,37 @@ Rectifica-se que no aviso n.º 18 056/2009, de 14 de Outubro de 2009, onde se l�
 
 «10 - Composição e Identificação do Júri:
 
-Presidente: Professor Abel Viriato Conde de Amorim, Presidente da ENIDH.
+Presidente: Professor [nome], Presidente da ENIDH.
 
 Vogais efectivos:
 
-Professor Carlos Alberto de Sousa Coutinho, Vice-Presidente da ENIDH, que substituirá o Presidente de Júri nas suas faltas e impedimentos.
+Professor [nome], Vice-Presidente da ENIDH, que substituirá o Presidente de Júri nas suas faltas e impedimentos.
 
-Mestre Luís Manuel Lameiro Santos, Administrador da ENIDH.
+Mestre [nome], Administrador da ENIDH.
 
 Vogais suplentes:
 
-Professor Victor Manuel Semedo Gonçalves, Vice-Presidente da ENIDH.
+Professor [nome], Vice-Presidente da ENIDH.
 
-Professor Eduardo da Silva Martins, vogal do Conselho de Gestão da ENIDH.»
+Professor [nome], vogal do Conselho de Gestão da ENIDH.»
 
 deve ler-se:
 
 10 - Composição e Identificação do Júri:
 
-Presidente: Professor Carlos Alberto de Sousa Coutinho, Vice-Presidente da ENIDH.
+Presidente: Professor [nome], Vice-Presidente da ENIDH.
 
 Vogais efectivos:
 
-Professor Eduardo da Silva Martins, vogal do Conselho de Gestão da ENIDH, que substituirá o Presidente de Júri nas suas faltas e impedimentos.
+Professor [nome], vogal do Conselho de Gestão da ENIDH, que substituirá o Presidente de Júri nas suas faltas e impedimentos.
 
-Mestre Luís Manuel Lameiro Santos, Administrador da ENIDH.
+Mestre [nome], Administrador da ENIDH.
 
 Vogais suplentes:
 
-Professor Victor Manuel Semedo Gonçalves, Vice-Presidente da ENIDH.
+Professor [nome], Vice-Presidente da ENIDH.
 
-Dr.ª Maria Purfica Cruz Rebelo, técnica superior, da carreira técnica superior da ENIDH.»
+Dr.ª [nome], técnica superior, da carreira técnica superior da ENIDH.»
 
 22 de Outubro de 2009. - O Presidente, Abel Viriato Conde de Amorim.
 

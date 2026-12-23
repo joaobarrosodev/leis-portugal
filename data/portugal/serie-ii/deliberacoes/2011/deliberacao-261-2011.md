@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Alteração do posicionamento remuneratório
 
 Por opção gestionária (excepção)
 
-Torna-se público nos termos do n.º 4 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, que o Executivo da Junta de Freguesia de São João de Brito, reunido no dia 09 de Dezembro de 2010, deliberou nos termos do n.º 1 do artigo 48.º do diploma supracitado, como medida gestionária (excepção) e tendo por base as avaliações do desempenho do ano de 2009, a alteração do posicionamento remuneratório nas suas categorias para outras posições da seguinte forma: Anabela Garcia Oliveira, Assistente Técnico, para a 10.ª Posição, e Carla Maria Lopes Queiroz Branco, Assistente Técnico, para a 4.ª Posição.
+Torna-se público nos termos do n.º 4 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, que o Executivo da Junta de Freguesia de São João de Brito, reunido no dia 09 de Dezembro de 2010, deliberou nos termos do n.º 1 do artigo 48.º do diploma supracitado, como medida gestionária (excepção) e tendo por base as avaliações do desempenho do ano de 2009, a alteração do posicionamento remuneratório nas suas categorias para outras posições da seguinte forma: [nome], Assistente Técnico, para a 10.ª Posição, e [nome], Assistente Técnico, para a 4.ª Posição.
 
 Considerando que:
 
@@ -108,15 +110,15 @@ Esta deliberação produz efeitos a 1 de Janeiro de 2010.
 
 Parecer do CCA, nos termos do n.º 1 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro
 
-De acordo com o n.º 1 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, este CCA apreciou a intenção manifestada pela Junta de Freguesia de proceder à alteração do posicionamento remuneratório por opção gestionária (excepção) das seguintes funcionárias: Anabela Garcia Oliveira, Assistente Técnico, para a 10.ª Posição, e Carla Maria Lopes Queiroz Branco, Assistente Técnico, para a 4.ª Posição.
+De acordo com o n.º 1 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, este CCA apreciou a intenção manifestada pela Junta de Freguesia de proceder à alteração do posicionamento remuneratório por opção gestionária (excepção) das seguintes funcionárias: [nome], Assistente Técnico, para a 10.ª Posição, e [nome], Assistente Técnico, para a 4.ª Posição.
 
 Considerando que:
 
 a) A classificação obtida pelas funcionárias na sua última avaliação do desempenho, referente ao ano de 2009, foi a menção máxima (Excelente) e a menção imediatamente inferior à máxima (Muito Bom);
 
-b) A funcionária Anabela Garcia Oliveira demonstrou possuir excelentes qualidades profissionais no que se refere às competências e capacidades exigidas para o desempenho das suas funções. Executou todas as tarefas que lhe foram confiadas de forma exemplar, profissional e dedicada. O seu desempenho, que foi muito para além da superação dos objectivos definidos, foi primordial para que todo o processo de atendimento e solicitações dos fregueses se processasse de forma rigorosa e dentro dos prazos definidos, e para que fossem cumpridas as responsabilidades administrativas e contabilísticas da Junta de Freguesia.
+b) A funcionária [nome] demonstrou possuir excelentes qualidades profissionais no que se refere às competências e capacidades exigidas para o desempenho das suas funções. Executou todas as tarefas que lhe foram confiadas de forma exemplar, profissional e dedicada. O seu desempenho, que foi muito para além da superação dos objectivos definidos, foi primordial para que todo o processo de atendimento e solicitações dos fregueses se processasse de forma rigorosa e dentro dos prazos definidos, e para que fossem cumpridas as responsabilidades administrativas e contabilísticas da Junta de Freguesia.
 
-c) A funcionária Carla Maria Lopes Queiroz Branco evidenciou uma grande dedicação e interesse, sendo muito responsável e executando todas as tarefas que lhe foram confiadas de forma exemplar. Empenhou-se para superar os seus objectivos, o que conseguiu, nunca descurando as restantes funções. Revelou ter muito bom espírito de equipa, colaborando com os seus colegas e evitando entrar em conflitos.
+c) A funcionária [nome] evidenciou uma grande dedicação e interesse, sendo muito responsável e executando todas as tarefas que lhe foram confiadas de forma exemplar. Empenhou-se para superar os seus objectivos, o que conseguiu, nunca descurando as restantes funções. Revelou ter muito bom espírito de equipa, colaborando com os seus colegas e evitando entrar em conflitos.
 
 É justo que as funcionárias sejam merecedoras de uma alteração dos seus posicionamentos remuneratórios, pelo que este CCA concede parecer favorável à pretensão da Junta de Freguesia.
 

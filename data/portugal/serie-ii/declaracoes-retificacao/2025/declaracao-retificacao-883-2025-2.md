@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,14 +105,14 @@ Na lista de transição, onde se lê:
 | Nome | Vínculo de Emprego Público | Situação a 1/1/2025 | Transição a partir de 1/4/2025 | OBS. |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Carreira/Categoria | Posição/Nível Remuneratório | Carreira/Categoria | Posição/Nível Remuneratório |  |  |  |
-| Marta Maria Amaro da Costa Luz Carneiro | CTFP por tempo indeterminado | Técnico Superior | 1.ª/16 | TSECTAPP | 1.ª/19 | c) |
+| [nome] | CTFP por tempo indeterminado | Técnico Superior | 1.ª/16 | TSECTAPP | 1.ª/19 | c) |
 
 deve ler-se:
 
 | Nome | Vínculo de Emprego Público | Situação a 1/1/2025 | Transição a partir de 1/4/2025 | OBS. |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Carreira/Categoria | Posição/Nível Remuneratório | Carreira/Categoria | Posição/Nível Remuneratório |  |  |  |
-| Marta Maria Amaro da Costa Luz Carneiro | CTFP por tempo indeterminado | Técnico Superior | 3.ª/26 | TSECTAPP | 3.ª/27 | c) |
+| [nome] | CTFP por tempo indeterminado | Técnico Superior | 3.ª/26 | TSECTAPP | 3.ª/27 | c) |
 
 19 de setembro de 2025. - A Secretária-Geral Adjunta, Mafalda Lopes dos Santos.
 

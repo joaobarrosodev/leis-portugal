@@ -4,7 +4,7 @@ id: pt:dre:668354:por
 title: Decreto do Presidente da República n.º 54-AE/2002
 short_title: null
 summary: Reduz, por indulto, em seis meses de prisão, pelo esforço desenvolvido na sua reinserção social por via do estudo
-  e da recuperação da toxicodependência, a pena residual de prisão aplicada a Nuno Alexandre Rosa Alves
+  e da recuperação da toxicodependência, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Nuno Alexandre Rosa Alves, de 32 anos de idade, no processo n.º 37/00.0SCLSB da 3.ª Secção da 6.ª Vara Criminal de Lisboa é reduzida, por indulto, em seis meses de prisão, pelo esforço desenvolvido na sua reinserção social por via do estudo e da recuperação da toxicodependência.
+A pena residual de prisão aplicada a [nome], de 32 anos de idade, no processo n.º [número] da 3.ª Secção da 6.ª Vara Criminal de Lisboa é reduzida, por indulto, em seis meses de prisão, pelo esforço desenvolvido na sua reinserção social por via do estudo e da recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

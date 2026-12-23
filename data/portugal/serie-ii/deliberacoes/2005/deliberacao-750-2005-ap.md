@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 750/2005 - AP. - Por deliberação de 9 de Fevereiro de 2005 do conselho de administração deste Hospital:
 
-Salomé da Costa Araújo - nomeada provisoriamente, em sequência de concurso interno de ingresso, assistente de radiologia da carreira médica hospitalar para lugar do quadro de pessoal deste Hospital. (Isento de fiscalizçaão prévia do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, em sequência de concurso interno de ingresso, assistente de radiologia da carreira médica hospitalar para lugar do quadro de pessoal deste Hospital. (Isento de fiscalizçaão prévia do Tribunal de Contas.)
 
 14 de Fevereiro de 2005. - A Vogal Executiva, Ana Lúcia Castro.

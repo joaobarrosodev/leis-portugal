@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1459/2011
 
-Por ter saído com inexactidão o aviso n.º 18589/2011 no Diário da República, 2.ª série, n.º 181, de 20 de Setembro de 2011, rectifica-se que onde se lê «João Alberto Coelho de Sousa» deve ler-se «João Alberto Coelho Sousa» e onde se lê «[a] presente lista foi homologada pelo Inspector-Geral em 08 de Setembro de 2010» deve ler-se «[a] presente lista foi homologada pelo inspector-geral em 8 de Setembro de 2011».
+Por ter saído com inexactidão o aviso n.º 18589/2011 no Diário da República, 2.ª série, n.º 181, de 20 de Setembro de 2011, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «[a] presente lista foi homologada pelo Inspector-Geral em 08 de Setembro de 2010» deve ler-se «[a] presente lista foi homologada pelo inspector-geral em 8 de Setembro de 2011».
 
 20 de Setembro de 2011. - A Directora de Serviços, Ana Maria Veríssimo.
 

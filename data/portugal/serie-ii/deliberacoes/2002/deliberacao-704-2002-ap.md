@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 704/2002 - AP. - Por deliberação de 13 de Dezembro de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Ester Pelicano Sousa Costa, chefe de secção - nomeada chefe de repartição dos serviços financeiros em regime de substituição pelo período de seis meses, com efeitos reportados a 13 de Dezembro de 2001.
+[nome], chefe de secção - nomeada chefe de repartição dos serviços financeiros em regime de substituição pelo período de seis meses, com efeitos reportados a 13 de Dezembro de 2001.
 
-António Oliva Pimentel Quentel, assistente administrativo especialista - nomeado chefe de secção em regime de substituição, enquanto durar o impedimento da titular do cargo, com efeitos reportados a 13 de Dezembro de 2001.
+[nome], assistente administrativo especialista - nomeado chefe de secção em regime de substituição, enquanto durar o impedimento da titular do cargo, com efeitos reportados a 13 de Dezembro de 2001.
 
 4 de Fevereiro de 2002. - O Administrador-Delegado, Jorge Varanda.

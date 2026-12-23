@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2610/2009
 
-De acordo com o disposto no [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril e decorrente de eleição pelo Conselho Geral Transitório em 15 de Junho de 2009 e homologação pela DRELVT em 26/06/2009, tomou posse como Directora do Agrupamento de Escolas Nun'Álvares, Isabel Maria Capela de Almeida Ferreira, no dia 15 de Junho de 2009.
+De acordo com o disposto no [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril e decorrente de eleição pelo Conselho Geral Transitório em 15 de Junho de 2009 e homologação pela DRELVT em 26/06/2009, tomou posse como Directora do Agrupamento de Escolas Nun'Álvares, [nome], no dia 15 de Junho de 2009.
 
 9 de Setembro de 2009. - O Presidente do Conselho Geral Transitório, João António Carrilho Pereira Nogueira.
 

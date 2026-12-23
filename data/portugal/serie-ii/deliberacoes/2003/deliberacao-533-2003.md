@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 533/2003. - Por deliberação do conselho de administração deste Centro de 17 de Fevereiro de 2003:
 
-Ana Maria Costa Castelo Branco - autorizada, a seu pedido, a exoneração das funções de auxiliar de acção médica do quadro de pessoal deste Centro, a partir de 12 de Março de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada, a seu pedido, a exoneração das funções de auxiliar de acção médica do quadro de pessoal deste Centro, a partir de 12 de Março de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Março de 2003. - O Administrador Hospitalar, Carlos Luís Neves Gante Ribeiro.

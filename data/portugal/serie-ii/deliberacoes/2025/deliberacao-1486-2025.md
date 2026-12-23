@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Considerando a norma habilitante prevista no artigo 18.º, n.º 1, dos Estatutos
 
 E atento o disposto nos artigos 44.º a 50.º do Código de Procedimento Administrativo (“CPA”), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, aplicável ex vi da alínea a) do n.º 2 do artigo 2.º dos Estatutos da ASF, o Conselho de Administração delibera o seguinte:
 
-1 - Delegar no Dr. Eduardo Alberto Farinha Pereira, Diretor do Departamento de Supervisão Comportamental (“DSC”) da ASF, as competências previstas no artigo 39.º, n.º 3, do CCP, bem como todas as demais competências conferidas, quer pelo CCP, quer pelas peças do procedimento, ao órgão competente para a decisão de contratar, incluindo as que sejam exercidas em conferências procedimentais de agrupamentos de entidades adjudicantes.
+1 - Delegar no Dr. [nome], Diretor do Departamento de Supervisão Comportamental (“DSC”) da ASF, as competências previstas no artigo 39.º, n.º 3, do CCP, bem como todas as demais competências conferidas, quer pelo CCP, quer pelas peças do procedimento, ao órgão competente para a decisão de contratar, incluindo as que sejam exercidas em conferências procedimentais de agrupamentos de entidades adjudicantes.
 
 2 - As competências delegadas referidas no número anterior não incluem a competência para autorização da despesa e só podem ser exercidas em procedimentos de contratação pública promovidos no âmbito do Plano Nacional de Formação Financeira.
 

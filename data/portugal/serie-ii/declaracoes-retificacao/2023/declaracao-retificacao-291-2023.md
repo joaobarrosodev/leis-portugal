@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,49 +95,49 @@ Onde se lê:
 
 «VII - Júri do concurso:
 
-Presidente - Doutora Cláudia Margarida Gonçalves Cavadas, Professora Associada com Agregação da Faculdade de Farmácia da Universidade de Coimbra.
+Presidente - Doutora [nome], Professora Associada com Agregação da Faculdade de Farmácia da Universidade de Coimbra.
 
 Vogais efetivos:
 
-Doutor Manuel António da Silva Santos, Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra;
 
-Doutor Folkert Kuipers, Professor Catedrático da Faculdade de Ciências da Saúde da Universidade de Groeningen;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Saúde da Universidade de Groeningen;
 
-Doutor Thomas von Zglinicki, Professor Catedrático da Faculdade de Ciências da Saúde da Universidade de Newcastle.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Saúde da Universidade de Newcastle.
 
 Vogais suplentes:
 
-Doutora Maria Teresa da Teixeira Cruz Rosete, Professora Associada da Faculdade de Farmácia da Universidade de Coimbra;
+Doutora [nome], Professora Associada da Faculdade de Farmácia da Universidade de Coimbra;
 
-Doutor Carlos Jorge Alves Miranda Bandeira Duarte, Professor Catedrático do Departamento de Ciências da Vida da Faculdade de Ciência e Tecnologia Universidade de Coimbra;
+Doutor [nome], Professor Catedrático do Departamento de Ciências da Vida da Faculdade de Ciência e Tecnologia Universidade de Coimbra;
 
-Doutora Teresa Maria Fonseca Oliveira Gonçalves, Professora Associada com Agregação da Faculdade de Medicina da Universidade de Coimbra.»
+Doutora [nome], Professora Associada com Agregação da Faculdade de Medicina da Universidade de Coimbra.»
 
 deve ler-se:
 
 «VII - Júri do concurso:
 
-Presidente - Doutor João Ramalho de Sousa Santos, vice-reitor da Universidade de Coimbra.
+Presidente - Doutor [nome], vice-reitor da Universidade de Coimbra.
 
 Vogais efetivos:
 
-Doutor Manuel António da Silva Santos, professor catedrático da Faculdade de Medicina da Universidade de Coimbra;
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Coimbra;
 
-Doutor Folkert Kuipers, professor catedrático da Faculdade de Ciências da Saúde da Universidade de Groeningen;
+Doutor [nome], professor catedrático da Faculdade de Ciências da Saúde da Universidade de Groeningen;
 
-Doutor Thomas von Zglinicki, professor catedrático da Faculdade de Ciências da Saúde da Universidade de Newcastle;
+Doutor [nome], professor catedrático da Faculdade de Ciências da Saúde da Universidade de Newcastle;
 
-Doutora Anabela Mota Pinto, professora catedrática da Faculdade de Medicina, Universidade de Coimbra;
+Doutora [nome], professora catedrática da Faculdade de Medicina, Universidade de Coimbra;
 
-Doutora Maria Goreti Ferreira Sales, professora catedrática do Departamento de Engenharia Química da Faculdade de Ciência e Tecnologia Universidade de Coimbra.
+Doutora [nome], professora catedrática do Departamento de Engenharia Química da Faculdade de Ciência e Tecnologia Universidade de Coimbra.
 
 Vogais suplentes:
 
-Doutora Maria Teresa da Teixeira Cruz Rosete, professora associada da Faculdade de Farmácia da Universidade de Coimbra;
+Doutora [nome], professora associada da Faculdade de Farmácia da Universidade de Coimbra;
 
-Doutor Carlos Jorge Alves Miranda Bandeira Duarte, professor catedrático do Departamento de Ciências da Vida da Faculdade de Ciência e Tecnologia Universidade de Coimbra;
+Doutor [nome], professor catedrático do Departamento de Ciências da Vida da Faculdade de Ciência e Tecnologia Universidade de Coimbra;
 
-Doutora Teresa Maria Fonseca Oliveira Gonçalves, professora associada com agregação da Faculdade de Medicina da Universidade de Coimbra.»
+Doutora [nome], professora associada com agregação da Faculdade de Medicina da Universidade de Coimbra.»
 
 29 de março de 2023. - A Chefe de Divisão de Recrutamento e Gestão de Contratos do Serviço de Gestão de Recursos Humanos, Lília Sofia Lopes Marques.
 

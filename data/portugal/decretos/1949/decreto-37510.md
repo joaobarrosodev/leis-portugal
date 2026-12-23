@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37510-1949-264901
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37510-1949-264901
+  content_url: https://files.diariodarepublica.pt/1s/1949/08/17500/05630563.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:20:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c1a3ad5c169edd37f437ead49a3a0f60f5afb39d900e0cdaf22c1f336b92baa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:20:13Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37510
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/08/17500/05630563.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/08/17500/05630563.pdf)
+
+Considerando a vantagem de criar um mercado interno para ouro e prata de produção da colónia de Moçambique e que isso só é possível pela fiscalização e garantia oficial do toque daqueles metais ;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu 8 2.º, por motivo de urgência ;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte :
+
+Artigo 1.º É criada na colónia de Moçambique a garantia oficial do toque de barras de ouro e de prata de produção da colónia, bem como a fiscalização do comércio das mesmas barras.
+
+Art. 2.º O trabalho a que se refere o artigo 1.º constitui encargo da Repartição Técnica de Indústria e Geologia, que sobre todas as faces de cada barra fará apor, como marca de garantia, o escudo da colónia e numa das faces, pelo menos, a indicação do toque, em milésimos, e do peso total da barra, em gramas.
+
+Art. 8.º O governador-geral de Moçambique promulgará as disposições regulamentares necessárias para a execução deste decreto, cingindo-se, na parte aplicável, às disposições do Regulamento das Contrastarias, aprovado pelo Decreto n.º 20:740, de 11 de Janeiro de 1032.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colómia de Moçambique.
+
+Paços do Governo da República, 9 de Agosto de 1949. — AntÓNIO Óscar DE FRrAGoso CARMONA — António de Oliveira Salazar — Teófilo Duarte.

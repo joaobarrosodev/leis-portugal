@@ -104,7 +104,7 @@ Nota justificativa
 
 O Regulamento para Atribuição de Bolsas de Estudos aos Alunos do Ensino Superior entrou em vigor em 21 de junho de 2018 e estabelece as normas aplicáveis à atribuição de bolsas de estudos a alunos do ensino superior cujo agregado familiar tenha residência no concelho de Arruda dos Vinhos, que ingressem ou frequentem estabelecimentos de ensino superior em território nacional, em Cursos Técnicos Superiores Profissionais, Licenciaturas e Mestrado Integrado.
 
-Considerando o protocolo estabelecido entre Município de Arruda dos Vinhos, o Sr. António Parente com residência na Quinta de S. Sebastião, em Arruda dos Vinhos, a Tales, Estabelecimento de Ensino Particular, S. A. e a Conferência Vicentina N.ª Sr.ª da Salvação de Arruda dos Vinhos, que reforça o orçamento disponível para efeitos de atribuição de bolsas de estudo, aos alunos do ensino superior, e decorrido um ano de experiência e operacionalização na aplicação do presente regulamento torna-se necessário e conveniente proceder à alteração do regulamento em apreço, com o intuito de tornar esta medida de apoio social mais inclusiva, justa e solidária.
+Considerando o protocolo estabelecido entre Município de Arruda dos Vinhos, o Sr. [nome] com residência na [morada] e a Conferência Vicentina N.ª Sr.ª da Salvação de Arruda dos Vinhos, que reforça o orçamento disponível para efeitos de atribuição de bolsas de estudo, aos alunos do ensino superior, e decorrido um ano de experiência e operacionalização na aplicação do presente regulamento torna-se necessário e conveniente proceder à alteração do regulamento em apreço, com o intuito de tornar esta medida de apoio social mais inclusiva, justa e solidária.
 
 O Município de Arruda dos Vinhos pretende com esta alteração reforçar o processo de qualificação dos alunos, bem como otimizar a redistribuição das bolsas de estudo tornando-o um processo equitativo.
 
@@ -242,7 +242,7 @@ As candidaturas às bolsas de estudo são apreciadas por uma Comissão de Análi
 
 a) Presidente da Câmara Municipal ou Vereador com competências delegadas;
 
-b) Sr. António Parente, ou um representante por si designado;
+b) Sr. [nome], ou um representante por si designado;
 
 c) Representante de Tales, Estabelecimento de Ensino Particular, S. A.;
 

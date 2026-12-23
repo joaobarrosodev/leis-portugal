@@ -87,7 +87,7 @@ Acordam, em plenário, no Tribunal Constitucional:
 
 1. Por requerimento que deu entrada neste Tribunal a 18 de Outubro de 2005, o cidadão José Marques Lameiras veio interpor recurso [embora, certamente por lapso, o requerente o qualifique como reclamação] para o Tribunal Constitucional, nos seguintes termos:
 
-“José Marques Lameiras, filho de Manuel Marques Lameiras e de Albertina Antunes, portador do B.I. 5967096 de 15/10/2002 Arquivo de Lisboa, primeiro subscritor da lista apresentada para sufrágio do plenário de Cidadãos Eleitores da Freguesia de Gontim, Concelho de Fafe, vem apresentar reclamação pela forma como decorreu o plenário tendo sido violado vários preceitos legais na realização dos mesmos:
+“José Marques Lameiras, filho de Manuel Marques Lameiras e de Albertina Antunes, portador do B.I. [número] de [número] Arquivo de Lisboa, primeiro subscritor da lista apresentada para sufrágio do plenário de Cidadãos Eleitores da Freguesia de Gontim, Concelho de Fafe, vem apresentar reclamação pela forma como decorreu o plenário tendo sido violado vários preceitos legais na realização dos mesmos:
 
 1. Formada a mesa do plenário sem problemas ficou acordado de consenso e reconhecendo a existência na freguesia de dois eleitores a necessitarem de votarem acompanhados.
 

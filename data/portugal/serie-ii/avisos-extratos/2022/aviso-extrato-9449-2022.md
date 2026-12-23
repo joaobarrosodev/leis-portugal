@@ -4,7 +4,7 @@ id: pt:dre:183242246:por
 title: Aviso (extrato) n.º 9449/2022
 short_title: null
 summary: Procedimento concursal a termo certo - assistentes técnicos (animadores socioeconómicos) - Agrupamentos de Escolas
-  de Montijo e Poeta Joaquim Serra
+  de [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Procedimento concursal comum para constituição de relação jurídica de emprego público por tempo determinado - termo resolutivo certo
 
-Nos termos do disposto na alínea a) do n.º 1 do artigo 11.º da [Portaria n.º 125-A/2019](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), de 30 de abril, alterada e republicada pela Portaria 12-A/2021, de 11 de janeiro, torna-se público que, por deliberação da Câmara Municipal, tomada em reunião de 09 de março de 2022, encontra-se aberto, por um período de 10 dias úteis a contar da data da publicação integral do aviso na bolsa de emprego público (BEP), o procedimento concursal comum para constituição de relação jurídica de emprego público por tempo determinado - termo resolutivo certo, previsto no Mapa de Pessoal para o ano 2022, para preenchimento de 1 (um) posto de trabalho na carreira/categoria de Assistente Técnico (Animador Socioeducativo) para desempenhar funções na Divisão de Educação - Agrupamento de Escolas de Montijo e Agrupamento de Escolas Poeta Joaquim Serra.
+Nos termos do disposto na alínea a) do n.º 1 do artigo 11.º da [Portaria n.º 125-A/2019](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), de 30 de abril, alterada e republicada pela Portaria 12-A/2021, de 11 de janeiro, torna-se público que, por deliberação da Câmara Municipal, tomada em reunião de 09 de março de 2022, encontra-se aberto, por um período de 10 dias úteis a contar da data da publicação integral do aviso na bolsa de emprego público (BEP), o procedimento concursal comum para constituição de relação jurídica de emprego público por tempo determinado - termo resolutivo certo, previsto no Mapa de Pessoal para o ano 2022, para preenchimento de 1 (um) posto de trabalho na carreira/categoria de Assistente Técnico (Animador Socioeducativo) para desempenhar funções na Divisão de Educação - Agrupamento de Escolas de Montijo e Agrupamento de Escolas [nome].
 
 18 de março de 2022. - O Presidente da Câmara, Nuno Ribeiro Canta.
 

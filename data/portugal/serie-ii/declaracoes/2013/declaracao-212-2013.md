@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2178393:por
 title: Declaração n.º 212/2013
 short_title: null
-summary: Renúncia do juiz militar coronel de artilharia Rui Manuel Ferreira Venâncio Baleizão
+summary: Renúncia do juiz militar coronel de artilharia [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Declaração n.º 212/2013
 
-O Exmo. Coronel de Artilharia Rui Manuel Ferreira Venâncio Baleizão renunciou ao cargo de Juiz Militar nas Varas Criminais do Porto, para o qual foi nomeado por deliberação do plenário do Conselho Superior da Magistratura de 18 de janeiro de 2011.
+O Exmo. Coronel de [nome] renunciou ao cargo de Juiz Militar nas Varas Criminais do Porto, para o qual foi nomeado por deliberação do plenário do Conselho Superior da Magistratura de 18 de janeiro de 2011.
 
-26 de setembro de 2013. - O Juiz-Secretário, Joel Timóteo Ramos Pereira.
+26 de setembro de 2013. - O Juiz-Secretário, [nome].
 
 207292166

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24665-1934-446171
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24665-1934-446171
+  content_url: https://files.diariodarepublica.pt/1s/1934/11/27300/20082008.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:49:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 292491171d1965fd04aed4b83687297e91dcb952403d53651fbba8d86673d394
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:49:51Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24665
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27300/20082008.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27300/20082008.pdf)
+
+Estabelece o decreto de 31 de Agosto de 1912 que não são permitidas acumulações de serviços militares com os de carácter civil, mas quando, por imperiosa necessidade ou caso de força maior, tal acumulação hou- ver de ter lugar, não poderá ela durar mais de três meses.
+
+Sucede porém que desde a publicação do referido decreto têm surgido, principalmente nas colónias pequenas, enormes dificuldades na sua execução, já pela carência de funcionários com a precisa competência e idoneidade para substituir nas suas faltas ou impedimentos os proprietários dos cargos, já porque as condições económicas das colónias não permitem a despesa que se faria com o aumento de pessoal indispensável para êsse
+
+Considerando haver necessidade urgente de regularizar êsto assunto;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida no § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, o Ministro das Colónias decreta, e eu promulgo, o seguinte:
+
+Artigo único. O artigo 2.º do decreto de 31 de Agosto de 1912 passa a ter a “seguinte redacção:
+
+Artigo 2.º Não são permitidas as acumulações de serviços militares com os de carácter civil, mas . quando, por imperiosa necessidade ou caso de fôrça maior, tal acumulação houver de ter lugar, não poderá ela durar mais de quatro meses, salvo caso de renovação por período igual, autorizada pelo Mi: nistro das Colónias, percebendo o oficial do exército da metrópole ou dos extintos quadros coloniais, durante aquele prazo de tempo, além dos seus vencimentos militares, apenas a gratificação de exerciício orçamentada para o Ingar de carácter civil que, com o seu, cumulativamente exercer.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 20 de Novembro de 1934. — AnTÓNIO Oscar DE FRAGoso CARMONA — António de Oliveira Salazar — Armindo Rodrigues Monteiro.

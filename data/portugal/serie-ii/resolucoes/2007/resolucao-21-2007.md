@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ Ao abrigo do disposto no n.º 2 do artigo 7.º dos Estatutos do Organismo de Pro
 
 1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Cultura, os membros do conselho de administração do Organismo de Produção Artística, E. P. E., nos seguintes termos:
 
-Presidente - Prof. Doutor Pedro Miguel dos Santos Moreira.
+Presidente - Prof. [nome].
 
 Vogais:
 
-Dr. Carlos Manuel dos Santos Vargas.
+Dr. [nome].
 
-Dr. Henrique Daniel Dias Pinto Ferreira.
+Dr. [nome].
 
 2 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

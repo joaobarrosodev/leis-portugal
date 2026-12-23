@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 15/2001 (2.ª série) - AP
 
-Declaração n.º 15/2001 (2.ª série) - AP. - Em cumprimento do disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal de Abrantes, na sessão ordinária de 20 de Abril de 2001, com base em resolução da Câmara Municipal de 16 de Abril de 2001, e tendo em vista a concretização do Plano de Pormenor da Zona Norte do Parque Industrial de Abrantes, publicado na 2.ª série do Diário da República, de 11 de Agosto de 1999, deliberou, nos termos dos n.os 2 e 3 do artigo 14.º do referido Código, declarar a utilidade pública de expropriação da parcela de terreno - a desanexar da descrição predial n.º 01728/130100 e a destacar do anterior artigo urbano 2765 da freguesia de Alferrarede, concelho de Abrantes - com carácter de urgência, nos termos do artigo 15.º do Código das Expropriações, necessária e destinada à instalação do sistema de drenagem e do acesso ao mesmo, por forma a servir tal zona do Parque Industrial e posterior instalação de empresas, desde que compatíveis com o acesso e referido sistema, identificada no mapa e planta anexa, com os elementos constantes da descrição predial e da inscrição matricial e dos direitos e ónus que sobre ela incidem e o nome do respectivo titular.
+Declaração n.º 15/2001 (2.ª série) - AP. - Em cumprimento do disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal de Abrantes, na sessão ordinária de 20 de Abril de 2001, com base em resolução da Câmara Municipal de 16 de Abril de 2001, e tendo em vista a concretização do Plano de Pormenor da Zona Norte do Parque Industrial de Abrantes, publicado na 2.ª série do Diário da República, de 11 de Agosto de 1999, deliberou, nos termos dos n.os 2 e 3 do artigo 14.º do referido Código, declarar a utilidade pública de expropriação da parcela de terreno - a desanexar da descrição predial n.º [número] e a destacar do anterior artigo urbano [número] da freguesia de Alferrarede, concelho de Abrantes - com carácter de urgência, nos termos do artigo 15.º do Código das Expropriações, necessária e destinada à instalação do sistema de drenagem e do acesso ao mesmo, por forma a servir tal zona do Parque Industrial e posterior instalação de empresas, desde que compatíveis com o acesso e referido sistema, identificada no mapa e planta anexa, com os elementos constantes da descrição predial e da inscrição matricial e dos direitos e ónus que sobre ela incidem e o nome do respectivo titular.
 
 Nos termos do n.º 2 do artigo 15.º do Código das Expropriações, a atribuição do carácter de urgência baseia-se nos seguintes fundamentos:
 

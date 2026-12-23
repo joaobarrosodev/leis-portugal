@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ validation:
 
 # Deliberação n.º 90/2002
 
-Deliberação n.º 90/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, relativamente ao pedido de transferência formulado pela proprietária e directora técnica da Farmácia Vieira Rosa, sita na Rua do Prior do Crato, 72, Prazeres, Lisboa, requerida em 21 de Novembro de 2000, ao abrigo do n.º 4.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, para a Rua de Marco Cabaço, 20-A, freguesia da Charneca da Caparica, concelho de Almada, distrito de Setúbal.
+Deliberação n.º 90/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, relativamente ao pedido de transferência formulado pela proprietária e directora técnica da Farmácia [nome], sita na Rua [morada], Prazeres, Lisboa, requerida em 21 de Novembro de 2000, ao abrigo do n.º 4.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, para a Rua [morada], freguesia da Charneca da Caparica, concelho de Almada, distrito de Setúbal.
 
 Considerando que:
 
-Em 19 de Janeiro de 2001 a Sub-Região de Saúde (SRS) de Setúbal emitiu parecer sobre a transferência da Farmácia Vieira Rosa, em que se refere que tinha sido pedida a instalação de duas novas farmácias na freguesia para os lugares de Vale Fetal/Quinta da Bela Vista, que consiste numa localização diferente da pretendida pela requerente;
+Em 19 de Janeiro de 2001 a Sub-Região de Saúde (SRS) de Setúbal emitiu parecer sobre a transferência da Farmácia [nome], em que se refere que tinha sido pedida a instalação de duas novas farmácias na freguesia para os lugares de Vale Fetal/Quinta da Bela Vista, que consiste numa localização diferente da pretendida pela requerente;
 
 Em 22 de Janeiro de 2001 a Câmara Municipal de Almada comunicou ao INFARMED que as duas farmácias que são necessárias para a freguesia da Charneca da Caparica foram pedidas para Vale Fetal (Bairro da Bela Vista) e zona sul da freguesia (Marisol/Aroeira), pelo que dão parecer positivo à transferência de uma farmácia desde "que venha servir uma das localidades supracitadas", que igualmente constituem localizações diferentes da pretendida;
 
@@ -118,6 +120,6 @@ No caso vertente, a localização pretendida não satisfaz o interesse público 
 
 Segundo as disposições conjugadas do artigo 50.º, n.os 1 e 2, do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Fevereiro de 1968, com o n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, e com os n.os 16.º e 1.º, n.os 4 e 5, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, de entre os aspectos a ser ponderados avulta o da cobertura farmacêutica e o da comodidade das populações:
 
-deliberou indeferir o pedido de transferência formulado pela proprietária e directora técnica da Farmácia Vieira Rosa para a Rua de Marco Cabaço, 20-A, freguesia da Charneca da Caparica, concelho de Almada, distrito de Setúbal, nos termos das disposições conjugadas do artigo 50.º, n.os 1 e 2, do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, e com os n.os 16.º e 1.º, n.os 4 e 5, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+deliberou indeferir o pedido de transferência formulado pela proprietária e directora técnica da Farmácia [nome] para a Rua [morada], freguesia da Charneca da Caparica, concelho de Almada, distrito de Setúbal, nos termos das disposições conjugadas do artigo 50.º, n.os 1 e 2, do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, e com os n.os 16.º e 1.º, n.os 4 e 5, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 15 de Janeiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

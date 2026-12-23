@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo do IAPMEI - Agência para a Competitividade e Inovação, I. P., adiante designado por IAPMEI, I. P., deliberou o seguinte:
 
-1 - Delegar no Vogal do Conselho Diretivo, Paulo Mauritti, com a faculdade de subdelegar, as competências próprias ou delegadas no IAPMEI, no âmbito dos programas StartUP Voucher, StartUP Visa e Tech Visa.
+1 - Delegar no Vogal do Conselho Diretivo, [nome], com a faculdade de subdelegar, as competências próprias ou delegadas no IAPMEI, no âmbito dos programas StartUP Voucher, StartUP Visa e Tech Visa.
 
-2 - Delegar, ainda, no Vogal do Conselho Diretivo, Paulo Mauritti as competências atribuídas ao IAPMEI no âmbito do regime de incentivo fiscal à investigação científica e inovação.
+2 - Delegar, ainda, no Vogal do Conselho Diretivo, [nome] as competências atribuídas ao IAPMEI no âmbito do regime de incentivo fiscal à investigação científica e inovação.
 
 3 - A presente deliberação produz efeitos a 1 de maio de 2026, ficando ratificados todos os atos praticados no âmbito das competências ora delegadas.
 

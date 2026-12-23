@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2134866:por
 title: Portaria n.º 251/2009
 short_title: null
-summary: Passagem à situação de reserva do TCOR PIL 049973-A, Rui Antunes Pires
+summary: Passagem à situação de reserva do TCOR PIL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais PIL:
 
-TCOR PIL Q 049973-A Rui Antunes Pires - BA6
+TCOR PIL Q [número] [nome] - BA6
 
 Conta esta situação desde 15 de Agosto de 2008.
 
-18 de Agosto de 2008. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, em exercício de funções, Alberto Luciano Martins, COR/PILAV.
+18 de Agosto de 2008. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, em exercício de funções, [nome], COR/PILAV.

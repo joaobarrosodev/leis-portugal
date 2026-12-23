@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 579/2005. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 9 de Março de 2005, no uso das competências delegadas:
 
-Maria João Vaz Milheiro Tinoco, assistente de imuno-hemoterapia da carreira médica hospitalar do quadro de pessoal deste Centro - autorizada a passagem à categoria de assistente graduada, com efeitos a partir de 21 de Maio de 2004, nos termos do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 8 de Março. (Isenta de declaração de conformidade do Tribunal de Contas.)
+[nome], assistente de imuno-hemoterapia da carreira médica hospitalar do quadro de pessoal deste Centro - autorizada a passagem à categoria de assistente graduada, com efeitos a partir de 21 de Maio de 2004, nos termos do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 8 de Março. (Isenta de declaração de conformidade do Tribunal de Contas.)
 
 1 de Abril de 2005. - A Administradora, Marta Araújo.

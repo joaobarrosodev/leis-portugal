@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ D) Encontra-se vago o cargo de Director do Gabinete Jurídico;
 
 E) A nomeação de cargos de direcção intermédia, em concreto, o de direcção do Gabinete Jurídico, revela-se fundamental ao normal funcionamento da AMA, tendo em conta que dela depende, entre outros, o exercício das competências previstas no artigo 8.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, com as alterações introduzidas pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro;
 
-Ao abrigo do disposto nos artigos 21.º, n.º 1 alínea g) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, com as alterações introduzidas pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e 6.º do Decreto-Lei n.º 116/07, de 27 de Abril, o Conselho Directivo delibera nomear, em regime de substituição, a Dra. Ana Gattini, como Directora do Gabinete Jurídico, com a qualificação de dirigente intermédio de 1.º grau, sem prejuízo do procedimento concursal a desencadear no prazo e termos previstos na lei.
+Ao abrigo do disposto nos artigos 21.º, n.º 1 alínea g) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, com as alterações introduzidas pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e 6.º do Decreto-Lei n.º 116/07, de 27 de Abril, o Conselho Directivo delibera nomear, em regime de substituição, a Dra. [nome], como Directora do Gabinete Jurídico, com a qualificação de dirigente intermédio de 1.º grau, sem prejuízo do procedimento concursal a desencadear no prazo e termos previstos na lei.
 
 A presente deliberação produz efeitos no dia seguinte à respectiva emissão.
 
@@ -122,26 +124,6 @@ Lisboa, 15 de Fevereiro de 2010. - O Conselho Directivo da AMA, I. P.: Elísio B
 
 Nota curricular
 
-Identificação: Ana Isabel Pires Pego Gonçalves Lima Gattini
-
-1 - Habilitações Académicas:
-
-Pós-Graduação em Estudos Europeus, Dominante Jurídica, em Setembro 1997, pela Universidade Católica Portuguesa, de Lisboa;
-
-Licenciatura em Direito, em Outubro 1994, pela Universidade Internacional, de Lisboa.
-
-2 - Experiência Profissional:
-
-Técnica Superior na Agência para a Modernização Administrativa, I. P., na estrutura de Apoio Técnico ao Sistema de Apoio à Modernização Administrativa (2008-2010);
-
-Técnica Superior no Programa Operacional Sociedade do Conhecimento (2002-2008);
-
-Técnica Superior na Estrutura de Apoio à Gestão dos Investimentos para a Reforma do Estado - Administração Pública (2000-2002);
-
-Técnica superior na Divisão de Apoio Jurídico do Instituto Financeiro para o Desenvolvimento Regional, I. P., então Direcção-Geral de Desenvolvimento Regional (1998-2000);
-
-Estagio profissional como técnica superior na área jurídica da Intervenção Operacional da Saúde (1998);
-
-Estágio de Advocacia (1995-1996).
+[…]
 
 203751429

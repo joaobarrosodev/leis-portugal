@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,12 +154,12 @@ g) Trabalhos de investigação técnicos ou didácticos realizados - os elemento
 
 14 - O júri será constituído pelos seguintes elementos:
 
-Presidente - Prof.ª Doutora Isabel Maria Sabino Correia, da Faculdade de Belas-Artes da Universidade de Lisboa.
+Presidente - Prof.ª [nome], da Faculdade de Belas-Artes da Universidade de Lisboa.
 
 Vogais:
 
-Prof.ª Doutora Cristina da Sousa Azevedo Tavares, da Faculdade de Belas-Artes da Universidade de Lisboa.
+Prof.ª [nome], da Faculdade de Belas-Artes da Universidade de Lisboa.
 
-Mestra Maria da Graça Sarreira Pena Carvalho, professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Lisboa.
+[nome], professora-adjunta da Escola Superior de Educação do Instituto Politécnico de Lisboa.
 
 10 de Fevereiro de 2004. - O Presidente, Nuno Manuel Grilo de Oliveira.

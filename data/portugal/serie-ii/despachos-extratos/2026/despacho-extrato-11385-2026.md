@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,23 +87,23 @@ validation:
 
 Torna-se público que por meu despacho de 14.01. 2026, foi autorizada a abertura do concurso documental para recrutamento de um Professor Coordenador Principal para a área de Química e Engenharia Biológica do Instituto Superior de Engenharia Lisboa, correspondente a um posto de trabalho previsto no mapa de pessoal da Universidade Politécnica de Lisboa/ Instituto Superior de Engenharia de Lisboa do ano 2026, sendo designadas as seguintes individualidades para integrarem o júri:
 
-Presidente: Doutora Maria Ana Carvalho Viana Baptista, Professora Coordenadora Principal do Instituto Superior de Engenharia de Lisboa da Universidade Politécnica de Lisboa, por delegação de competências do Sr. Reitor da Universidade de Lisboa.
+Presidente: Doutora [nome], Professora Coordenadora Principal do Instituto Superior de Engenharia de Lisboa da Universidade Politécnica de Lisboa, por delegação de competências do Sr. Reitor da Universidade de Lisboa.
 
 Vogais efetivos:
 
-Doutora Maria Teresa Nogueira Leal da Silva Duarte, Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor Rui Miguel Brito, Professor Coordenador Principal da Escola Superior de Saúde de Lisboa da Universidade Politécnica de Lisboa;
+Doutor [nome], Professor Coordenador Principal da Escola Superior de Saúde de Lisboa da Universidade Politécnica de Lisboa;
 
-Doutor Manuel Eduardo Minas da Piedade, Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutora Maria Raquel Murias dos Santos Aires Barros, Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa.
+Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa.
 
 Vogais suplentes:
 
-Doutora Maria Miguéns Pereira, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor João Ramalho-Santos, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 9 de setembro de 2026. - O Reitor da Universidade Politécnica de Lisboa, Prof. Doutor António José da Cruz Belo.
 

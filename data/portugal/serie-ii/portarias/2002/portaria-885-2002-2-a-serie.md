@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,31 +108,31 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-Alfredo José de Sousa Gomes;
+[nome];
 
-José Luís Rodrigues Vieira;
+[nome];
 
 Representantes dos agricultores:
 
-António Lourenço Jesus dos Santos;
+[nome];
 
-Joaquim Cerejo de Matos Soares;
+[nome];
 
 Autarca da freguesia:
 
-António dos Reis Rebelo;
+[nome];
 
 Representante a Direcção Regional da Agricultura da Beira Litoral:
 
-Manuel Maria Dias Gonçalves;
+[nome];
 
 Representante das associações de defesa do ambiente:
 
-António Eduardo Roldão dos Santos Marques;
+[nome];
 
 Representante do Instituto da Conservação da Natureza:
 
-Gabriel Bento Simões.
+[nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

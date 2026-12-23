@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Sessão ordinária realizada nas instalações do Clube Vilafranquense, em vila 
 
 Assunto da ordem do dia, objecto de deliberação - ponto n.º 4 da ordem do dia: Plano Director Municipal - alteração em regime simplificado do Regulamento.
 
-Aberto o período de discussão, intervieram o vereador Ramiro Matos, Vítor Silva, a presidente da Câmara Municipal e José Fidalgo.
+Aberto o período de discussão, intervieram o vereador [nome], Vítor Silva, a presidente da Câmara Municipal e [nome].
 
 Após a discussão deste ponto, o presidente da Assembleia Municipal colocou o assunto em apreço à votação, tendo-se registado o seguinte:
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:208441071:por
 title: Deliberação n.º 273/2023
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Cristina Maria Silva Ferreira no cargo de delegada distrital
-  de Viana do Castelo
+summary: Designação, em regime de substituição, da licenciada [nome] no cargo de delegada distrital de Viana do Castelo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +98,9 @@ validation:
 
 Considerando que o n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada em anexo à [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, estabelece que os cargos dirigentes podem ser exercidos em regime de substituição em caso de ausência ou impedimento do respetivo titular quando se preveja que estes condicionalismos persistam por mais de 60 dias ou em caso de vacatura do lugar;
 
-Considerando que o lugar de Delegado Distrital de Viana do Castelo da Direção Regional da Mobilidade e Transportes do Norte do Instituto da Mobilidade e dos Transportes, I. P. se encontra vago por cessação da anterior titular - licenciada Margarida Cancela de Amorim Henriques Pereira - e que se torna urgente garantir o normal funcionamento desta unidade orgânica de nível II.
+Considerando que o lugar de Delegado Distrital de Viana do Castelo da Direção Regional da Mobilidade e Transportes do Norte do Instituto da Mobilidade e dos Transportes, I. P. se encontra vago por cessação da anterior titular - licenciada [nome] - e que se torna urgente garantir o normal funcionamento desta unidade orgânica de nível II.
 
-O Conselho Diretivo do IMT, I. P., em reunião ordinária, realizada no dia 15 de fevereiro de 2023, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, verificando-se todos os requisitos legais exigidos, procede à designação, em regime de substituição, da licenciada Cristina Maria Silva Ferreira, técnica superior do mapa de pessoal do IMT, I. P., no cargo de Delegada Distrital de Viana do Castelo da Direção Regional da Mobilidade e Transportes do Norte, do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 1 de março de 2023.
+O Conselho Diretivo do IMT, I. P., em reunião ordinária, realizada no dia 15 de fevereiro de 2023, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, verificando-se todos os requisitos legais exigidos, procede à designação, em regime de substituição, da licenciada [nome], técnica superior do mapa de pessoal do IMT, I. P., no cargo de Delegada Distrital de Viana do Castelo da Direção Regional da Mobilidade e Transportes do Norte, do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 1 de março de 2023.
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo resumo curricular, anexo à presente deliberação, podendo exercer a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
@@ -107,44 +108,6 @@ A designada possui o perfil, experiência e conhecimentos adequados à prossecu�
 
 Nota curricular
 
-I - Dados pessoais:
-
-Nome: Cristina Maria da Silva Ferreira.
-
-Data de nascimento: 5 de janeiro de 1972.
-
-II - Formação académica e Profissional:
-
-Licenciatura em Administração Pública, com a classificação de 14 valores, classe B da escala de classificação ECTS, o que confere o grau de licenciado, obtido na Universidade do Minho, em 2018;
-
-Ação de Formação Interna (INA) - Curso - Lei Geral do trabalho em Funções Públicas - 2016;
-
-Ação de Formação interna sobre o tema: Atendimento e Imagem Organizacional - 2016;
-
-Curso de Formação Profissional Tacógrafos - 2014;
-
-Ação de Formação Interna (IMT, I. P.) sobre o tema: PLC (Portal de Licenciamento e Certificação) - 2013;
-
-Formação em Imagem e Comunicação com o Cliente - 2011;
-
-Formação em Comunicação Interpessoal - Comunicação Assertiva - 2010;
-
-Ação de Formação Interna (IMT, I. P.) sobre o tema: Legislação em Vigor (PLC) - 2010;
-
-Curso de Contabilidade: Organização Empresarial - Documentação Comercial -
-
-Contabilidade Geral - Contabilidade Informatizada - Contabilidade Fiscalidade - 2000;
-
-Curso de Aplicações de Informática II - 1997.
-
-III - Experiência Profissional:
-
-Desde 2018 - Técnica Superior - Delegação Distrital do IMT, I. P. de Braga;
-
-De 2009 a 2018 - Assistente Técnica - Delegação Distrital do IMT, I. P. de Braga; De 1999 a 2007 - Administrativa e Comercial (Elaboração de projetos informáticos no programa "Planit" e programa de gestão de contabilidade);
-
-1994 - Assistente Administrativa (área de Contabilidade);
-
-1992 - Programa Voluntários para a Intervenção Associativa (VIA) - Universidade do Minho.
+[…]
 
 316227779

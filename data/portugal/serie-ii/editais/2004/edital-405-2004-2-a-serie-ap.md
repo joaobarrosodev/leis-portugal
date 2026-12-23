@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,11 +84,11 @@ validation:
 
 # Edital n.º 405/2004 (2.ª série) - AP
 
-Edital n.º 405/2004 (2.ª série) - AP. - Resolução de contrato de arrendamento relativo à moradia sita no Bairro da Solidariedade, 26, em Benavente. - António José Ganhão, presidente da Câmara Municipal de Benavente:
+Edital n.º 405/2004 (2.ª série) - AP. - Resolução de contrato de arrendamento relativo à moradia sita no Bairro [morada], em Benavente. - António José Ganhão, presidente da Câmara Municipal de Benavente:
 
-Faz saber que, em virtude de incumprimento, nos termos do disposto na alínea i) do n.º 1 do artigo 64.º do RAU - Regime do Arrendamento Urbano, do contrato de arrendamento que incide sobre a moradia sita no Bairro da Solidariedade, 26, em Benavente (contrato que incidia sobre a moradia sita no Bairro Pré-Fabricado de Benavente, 37, antes do processo de realojamento), celebrado entre o município de Benavente e José da Silva Gomes Correia, pretende, de harmonia com o disposto no n.º 3 do artigo 63.º do RAU, proceder à sua resolução.
+Faz saber que, em virtude de incumprimento, nos termos do disposto na alínea i) do n.º 1 do artigo 64.º do RAU - Regime do Arrendamento Urbano, do contrato de arrendamento que incide sobre a moradia sita no Bairro [morada], em Benavente (contrato que incidia sobre a moradia sita no Bairro [morada], antes do processo de realojamento), celebrado entre o município de Benavente e [nome], pretende, de harmonia com o disposto no n.º 3 do artigo 63.º do RAU, proceder à sua resolução.
 
-Assim, fica por este meio notificado o arrendatário José da Silva Gomes Correia, ausente em parte incerta para, querendo, pronunciar-se sobre a presente intenção, por escrito, em 15 dias úteis a contar da data da publicação do presente edital.
+Assim, fica por este meio notificado o arrendatário [nome], ausente em parte incerta para, querendo, pronunciar-se sobre a presente intenção, por escrito, em 15 dias úteis a contar da data da publicação do presente edital.
 
 Para constar se publica o presente edital no Diário da República, num jornal mais lido na área do concelho e se afixa nos locais de estilo.
 

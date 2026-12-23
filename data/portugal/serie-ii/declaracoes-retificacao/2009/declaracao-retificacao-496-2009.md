@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,14 +99,14 @@ validation:
 
 # Declaração de rectificação n.º 496/2009
 
-Por ter sido publicado com inexactidão o [Despacho n.º 31169-B/2008](https://diariodarepublica.pt/dr/detalhe/despacho/31169-b-2008-3304095), de 28 de Novembro, publicado no Diário da República, 2.ª série, n.º 234, de 3 de Dezembro de 2008, a p. 49044 (2), respeitante à nomeação do licenciado João Joaquim Torres Mendes Ramos para o cargo de subdirector - geral da Direcção-Geral da Administração e do Emprego Público, rectifica-se:
+Por ter sido publicado com inexactidão o [Despacho n.º 31169-B/2008](https://diariodarepublica.pt/dr/detalhe/despacho/31169-b-2008-3304095), de 28 de Novembro, publicado no Diário da República, 2.ª série, n.º 234, de 3 de Dezembro de 2008, a p. [número] (2), respeitante à nomeação do licenciado [nome] para o cargo de subdirector - geral da Direcção-Geral da Administração e do Emprego Público, rectifica-se:
 
 Onde se lê:
 
-"1 (...) nomeio em regime de comissão de serviço, por um período de 3 anos, o licenciado João Joaquim Torres Mendes Ramos para o cargo de subdirector-geral da Administração e do Emprego Público (DGAEP), nos termos a que se referem o n.º 3, do artigo 18, do [Decreto-Lei n.º 205/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2006-545650), de 27 de Outubro, que aprova a Lei Orgânica do Ministério das Finanças e da Administração Pública, e o n.º 3, do artigo 3.º, do [Decreto Regulamentar n.º 22/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/22-2007-520431), de 29 de Março, que aprova a orgânica da DGAEP."
+"1 (...) nomeio em regime de comissão de serviço, por um período de 3 anos, o licenciado [nome] para o cargo de subdirector-geral da Administração e do Emprego Público (DGAEP), nos termos a que se referem o n.º 3, do artigo 18, do [Decreto-Lei n.º 205/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2006-545650), de 27 de Outubro, que aprova a Lei Orgânica do Ministério das Finanças e da Administração Pública, e o n.º 3, do artigo 3.º, do [Decreto Regulamentar n.º 22/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/22-2007-520431), de 29 de Março, que aprova a orgânica da DGAEP."
 
 Deve ler-se:
 
-"1 (...) nomeio em regime de comissão de serviço, por um período de 3 anos, o licenciado João Joaquim Torres Mendes Ramos para o cargo de subdirector-geral da Direcção-Geral da Administração e do Emprego Público (DGAEP), nos termos a que se referem o n.º 3, do artigo 18, do [Decreto-Lei n.º 205/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2006-545650), de 27 de Outubro, que aprova a Lei Orgânica do Ministério das Finanças e da Administração Pública, e o n.º 3, do artigo 3.º, do [Decreto Regulamentar n.º 22/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/22-2007-520431), de 29 de Março, que aprova a orgânica da DGAEP, autorizando-o a optar pelo vencimento correspondente à sua função de origem."
+"1 (...) nomeio em regime de comissão de serviço, por um período de 3 anos, o licenciado [nome] para o cargo de subdirector-geral da Direcção-Geral da Administração e do Emprego Público (DGAEP), nos termos a que se referem o n.º 3, do artigo 18, do [Decreto-Lei n.º 205/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2006-545650), de 27 de Outubro, que aprova a Lei Orgânica do Ministério das Finanças e da Administração Pública, e o n.º 3, do artigo 3.º, do [Decreto Regulamentar n.º 22/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/22-2007-520431), de 29 de Março, que aprova a orgânica da DGAEP, autorizando-o a optar pelo vencimento correspondente à sua função de origem."
 
 6 de Fevereiro de 2009. - O Secretário-Geral, José António de Mendonça Canteiro.

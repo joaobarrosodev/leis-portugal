@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26085-1935-538210
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/26085-1935-538210
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/27100/17321733.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:24:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6be3d3536ce14409baf1f947e46afc0553c46961a378c5a6a0400e7bab391450
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:24:09Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 26085
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/27100/17321733.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/27100/17321733.pdf)
+
+Atendendo à crise que atravessa a indústria da pesca em Peniche e ainda à dificuldade do pagamento por uma só vez do grande número de multas impostas aos proprietários das traineiras da vila de Peniche;
+
+Atendendo a que os proprietários das referidas traineiras, tendo reconhecido a falta cometida com o uso de processos ilegais de pescá, impetraram do Govêrno a permissão do pagamento em prestações das multas a que foram condenados em consegiência dessas faltas, comprometendo-se a não interromper a exploração da indústria da pesca;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Aos proprietários das traineiras já condenados pela Capitania do pôrto de Peniche ao pagamento da multa de 2.500$, pelo crime previsto no artigo 3.º da lei n.º 1:572, de 29 de Março de 1924, será permitido efectuar êsse pagamento em doze prestações mensais desde que requeiram e lhe seja deferido, ao abrigo das disposições do decreto n.º 25:597, de 10 de Julho de 1935, a substituição, nos termos do artigo 2.º do referido decreto n.º 25:597, por multa da pena que sôbre as respectivas traineiras incidiu, de interdição de pescar pelo período de um anc, ficando o respectivo pagamento sujeito ao regime estabelecido na 1.º parte dôste artigo.
+
+Art. 2:º O 8 1.º do artigo 4.º da lei n.º 1:572, de 29 de Março de 1924, passa a ter a seguinte redacção:
+
+Na primeira reincidência a multa para os proprietários das embarcações e aparelho será de 10.000%Ã, e a todas as outras penalidades acima indicadas acrescerá a de serem cassadas as cartas de capitão, mestre ou arrais e as cédulas de inscrição marítima do capitão, mestre ou arrais e de todos os outros tripulantes ou indivíduos fazendo parte da companha, pelo espaço de um ano.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Novembro de 1935. — AnTÓNIO OscAR DE FRAGOSO CARMONA — ÁArntónio de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílto Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimardis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2505131:por
 title: Deliberação n.º 1492/2013
 short_title: null
-summary: Delegação de competências no administrador da Universidade do Minho, Doutor Pedro Jorge Sobral Camões
+summary: Delegação de competências no administrador da Universidade do Minho, Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1492/2013
 
-1 - Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e no n.º 2 do artigo 48.º dos Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 61/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-2008-975668), publicado no Diário da República, 2.ª série, de 5 de dezembro de 2008, e ainda ao abrigo do estabelecido no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, republicado pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de outubro e com as alterações introduzidas pelo [Decreto-Lei n.º 131/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2010-307201), de 14 de dezembro, o Conselho de Gestão, em reunião de 11 de março de 2013, deliberou delegar no Administrador, Doutor Pedro Jorge Sobral Camões, a competência para proferir decisões e praticar outros atos relativos a:
+1 - Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e no n.º 2 do artigo 48.º dos Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 61/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-2008-975668), publicado no Diário da República, 2.ª série, de 5 de dezembro de 2008, e ainda ao abrigo do estabelecido no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, republicado pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de outubro e com as alterações introduzidas pelo [Decreto-Lei n.º 131/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2010-307201), de 14 de dezembro, o Conselho de Gestão, em reunião de 11 de março de 2013, deliberou delegar no Administrador, Doutor [nome], a competência para proferir decisões e praticar outros atos relativos a:
 
 a) Autorização da constituição e reconstituição de fundos de maneio;
 

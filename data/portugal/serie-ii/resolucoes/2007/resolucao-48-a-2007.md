@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 8.º dos Estatutos da Agência Nacional de Compras Públicas, E. P. E., aprovados pelo [Decreto-Lei n.º 37/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2007-517987), de 19 de Fevereiro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar do cargo de Presidente do conselho de administração da Agência Nacional de Compras Públicas, E. P. E. (ANCP), o mestre Francisco Velez Roxo, bem como dos cargos de vogais o Doutor Manuel Paulo de Oliveira Ricou e o licenciado Armando Bernardo Sousa Guedes, a seu pedido.
+1 - Exonerar do cargo de Presidente do conselho de administração da Agência Nacional de Compras Públicas, E. P. E. (ANCP), o mestre [nome], bem como dos cargos de vogais o Doutor [nome] e o licenciado [nome], a seu pedido.
 
-2 - Nomear, sob proposta do Ministro de Estado e das Finanças, o licenciado Pedro António Pereira Rodrigues Felício, a licenciada Joana Lopes de Carvalho e o licenciado João Paulo Martins de Almeida, para os cargos, respectivamente, de presidente e de vogais do conselho de administração da ANCP.
+2 - Nomear, sob proposta do Ministro de Estado e das Finanças, o licenciado [nome], a licenciada [nome] e o licenciado [nome], para os cargos, respectivamente, de presidente e de vogais do conselho de administração da ANCP.
 
 3 - Estabelecer que a presente resolução produz efeitos desde a data da sua aprovação.
 

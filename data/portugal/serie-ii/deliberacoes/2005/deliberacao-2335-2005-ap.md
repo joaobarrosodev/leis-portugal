@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 2335/2005 - AP. - Por deliberação de 28 de Abril de 2005 do
 
 Serviços de âmbito sub-regional:
 
-Bárbara Rita Valle Carvalho Maia Sousa - início em 22 de Fevereiro de 2005.
+[nome] - início em 22 de Fevereiro de 2005.
 
-Luís Fernando Nunes Silva Soares - início em 18 de Fevereiro de 2005.
+[nome] - início em 18 de Fevereiro de 2005.
 
 Centro de Saúde da Carvalhosa e Foz do Douro-Unidade da Foz do Douro:
 
-Marta Sofia Vieira da Costa - início em 16 de Fevereiro de 2005.
+[nome] - início em 16 de Fevereiro de 2005.
 
 Centro de Saúde de Gondomar e Foz do Sousa-Unidade da Foz do Sousa:
 
-Marta Luísa Oliveira Castro - início em 11 de Janeiro de 2005.
+[nome] - início em 11 de Janeiro de 2005.
 
 Centro de Saúde da Trofa:
 
-Ercília Isabel Silva Leite Lima - início em 25 de Fevereiro de 2005.
+[nome] - início em 25 de Fevereiro de 2005.
 
-Paula Cristina Neves Cardoso Almeida - início em 25 de Fevereiro de 2005.
+[nome] - início em 25 de Fevereiro de 2005.
 
 25 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

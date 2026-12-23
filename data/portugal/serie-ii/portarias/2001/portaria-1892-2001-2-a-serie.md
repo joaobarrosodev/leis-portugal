@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 1892/2001 (2.ª série)
 
-Portaria n.º 1892/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada, nos termos do artigo 275.º, n.º 2, do Código de Justiça Militar, reconduzir o vice-almirante José Alexandre Duarte Reis no cargo de vogal militar do Supremo Tribunal Militar, para o qual foi nomeado por portaria de 3 de Novembro de 1999, publicada no Diário da República, 2.ª série, n.º 270, de 19 de Novembro de 1999. A presente portaria produz efeitos a partir de 13 de Novembro de 2001. (Não carece de visto do Tribunal de Contas.)
+Portaria n.º 1892/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada, nos termos do artigo 275.º, n.º 2, do Código de Justiça Militar, reconduzir o vice-almirante [nome] no cargo de vogal militar do Supremo Tribunal Militar, para o qual foi nomeado por portaria de 3 de Novembro de 1999, publicada no Diário da República, 2.ª série, n.º 270, de 19 de Novembro de 1999. A presente portaria produz efeitos a partir de 13 de Novembro de 2001. (Não carece de visto do Tribunal de Contas.)
 
 30 de Outubro de 2001. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

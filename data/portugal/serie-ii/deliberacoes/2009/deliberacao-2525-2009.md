@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1327316:por
 title: Deliberação n.º 2525/2009
 short_title: null
-summary: Passagem ao regime de prestação de trabalho designado por semana de quatro dias, de Pedro Herculano de Almeida Fernandes
+summary: Passagem ao regime de prestação de trabalho designado por semana de quatro dias, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do conselho de administração de 21 de Julho de 2009:
 
-Pedro Herculano de Almeida Fernandes, assistente graduado de medicina física e de reabilitação da carreira médica hospitalar deste Hospital - autorizada a passagem ao regime de prestação de trabalho designado por semana de quatro dias, com efeitos a partir de 1 de Agosto de 2009. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], assistente graduado de medicina física e de reabilitação da carreira médica hospitalar deste Hospital - autorizada a passagem ao regime de prestação de trabalho designado por semana de quatro dias, com efeitos a partir de 1 de Agosto de 2009. (Isento de fiscalização prévia do Tribunal de Contas).
 
 26 de Agosto de 2009. - O Presidente do Conselho de Administração, Lino Mesquita Machado.
 

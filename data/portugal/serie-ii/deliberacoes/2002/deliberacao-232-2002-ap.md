@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 232/2002 - AP. - Por deliberação de 6 de Novembro de 2001 d
 
 Autorizada a atribuição do regime de horário acrescido, quarenta e duas horas semanais, pelo período de um ano, aos enfermeiros abaixo mencionados da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Póvoa de Varzim:
 
-Francisco dos Santos Afonso Figueira, enfermeiro graduado - início em 24 de Dezembro de 2001.
+[nome], enfermeiro graduado - início em 24 de Dezembro de 2001.
 
-Isabel Rodrigues Silva Barros, enfermeira especialista - início em 4 de Dezembro de 2001.
+[nome], enfermeira especialista - início em 4 de Dezembro de 2001.
 
-Margarida Maria Carvalho Figueira Pais, enfermeira especialista - início em 5 de Dezembro de 2001.
+[nome], enfermeira especialista - início em 5 de Dezembro de 2001.
 
-Maria Celeste dos Santos Moreira Dourado, enfermeira - início em 4 de Dezembro de 2001.
+[nome], enfermeira - início em 4 de Dezembro de 2001.
 
-Maria do Rosário Reis Vieira Rodrigues Barros, enfermeira especialista - início em 4 de Dezembro de 2001.
+[nome], enfermeira especialista - início em 4 de Dezembro de 2001.
 
-Maria Eulália Coelho Martins, enfermeira graduada - início em 5 de Dezembro de 2001.
+[nome], enfermeira graduada - início em 5 de Dezembro de 2001.
 
 21 de Dezembro de 2001. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

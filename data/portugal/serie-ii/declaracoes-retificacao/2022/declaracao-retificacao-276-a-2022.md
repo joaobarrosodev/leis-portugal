@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 276-A/2022
 
-Por ter sido publicado com inexatidão, informa-se que o [Aviso n.º 6549/2022](https://diariodarepublica.pt/dr/detalhe/aviso/6549-2022-181364056), de 30 de março, relativo ao procedimento concursal conducente ao recrutamento de diretor do Serviço de Logística do CHU Porto, E. P. E., é objeto de retificação, nos seguintes termos:
+Por ter sido publicado com inexatidão, informa-se que o [Aviso n.º 6549/2022](https://diariodarepublica.pt/dr/detalhe/aviso/6549-2022-181364056), de 30 de março, relativo ao procedimento concursal conducente ao recrutamento de diretor do Serviço de Logística do [nome], E. P. E., é objeto de retificação, nos seguintes termos:
 
 Onde se lê:
 

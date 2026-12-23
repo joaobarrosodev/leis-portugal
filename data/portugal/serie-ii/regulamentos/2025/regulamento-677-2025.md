@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -748,7 +750,7 @@ d) Comprovativo de registo no Registo Nacional dos Agentes de Animação Turíst
 
 3 - A licença será emitida por períodos de tempo de um ano e conferirá ao seu titular: “o direito de exercer as atividades nas condições estabelecidas por lei ou regulamento, para os fins, nos prazos e com os limites estabelecidos no respetivo título” (n.º 1 do artigo 67.º da Lei da Água), ou seja, permite a utilização privativa, partilhada, de uma determinada infraestrutura, situada no domínio público hídrico, durante um determinado período de tempo e nas condições a estabelecidas na licença a emitir para o efeito.
 
-4 - Como contrapartida, os operadores marítimo-turísticos titulares duma licença, estão sujeitos ao pagamento das taxas previstas no presente Regulamento, nomeadamente, sujeitos ao pagamento da TUP e da Taxa Anual de Tráfego de Passageiros. De acordo com o referido artigo, será aplicado um acréscimo de 10 % sobre a TUP de cada embarcação, por cada cais autorizado para além do primeiro.
+4 - Como contrapartida, os operadores marítimo-turísticos titulares duma licença, estão sujeitos ao pagamento das taxas previstas no presente Regulamento, nomeadamente, sujeitos ao pagamento da [nome] Anual de Tráfego de Passageiros. De acordo com o referido artigo, será aplicado um acréscimo de 10 % sobre a TUP de cada embarcação, por cada cais autorizado para além do primeiro.
 
 5 - A regra acima definida aplica-se apenas aos cais transferidos para gestão do Município de Faro.
 

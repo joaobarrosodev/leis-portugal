@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,42 +102,42 @@ Tenente:
 
 a) TPAA:
 
-ALF TPAA 132067-L, Sandra Cristina da Silva, ISFA.
+ALF TPAA [número], [nome], ISFA.
 
-ALF TPAA 132068-J, Ana Margarida Conceição Pipa, DFFA.
+ALF TPAA [número], [nome], DFFA.
 
-ALF TPAA 131826-J, Tânia Alexandra Marques dos Santos, BA 6.
+ALF TPAA [número], [nome], BA 6.
 
-ALF TPAA 132066-B, Marta Cristina Valente Ribeiro Coimbra, AFA.
+ALF TPAA [número], [nome], AFA.
 
-ALF TPAA 131894-C, Marlene Federico Abreu Fernandes, DA.
+ALF TPAA [número], [nome], DA.
 
 b) TABST:
 
-ALF TABST 132085-J, Andreia Issa de Castro Rocha, ISFA.
+ALF TABST [número], [nome], ISFA.
 
-ALF TABST 132083-B, Marta Alexandra Lourenço Ferreira, BA 1.
+ALF TABST [número], [nome], BA 1.
 
-ALF TABST 132084-L, Maria Elisabete Morais Gomes, GCEMFA.
+ALF TABST [número], [nome], GCEMFA.
 
-ALF TABST 132086-G, Ana Maria Alberto da Costa Coelho Valpaços, BA 6.
+ALF TABST [número], [nome], BA 6.
 
-ALF TABST 132087-E, Ana Sofia de Dias Neves Pascoal, AT 1.
+ALF TABST [número], [nome], AT 1.
 
 c) PA-OFI:
 
-ALF PA-OFI 132090-E, Luís Miguel Nunes Simões, COFA.
+ALF PA-OFI [número], [nome], COFA.
 
-ALF PA-OFI 132089-A, Orlando Jorge de Almeida Figueiredo Correia, COFA.
+ALF PA-OFI [número], [nome], COFA.
 
-ALF PA-OFI 132091-C, Ricardo Manuel Simões Mendes, BA 5.
+ALF PA-OFI [número], [nome], BA 5.
 
-ALF PA-OFI 132082-D, Tiago Jorge Rodrigues Bento, BA 1.
+ALF PA-OFI [número], [nome], BA 1.
 
-ALF PA-OFI 132088-C, Susana Cristina Bernardo Rosa Pereira, CTA.
+ALF PA-OFI [número], [nome], CTA.
 
 Contam a antiguidade e os efeitos administrativos desde 19 de Junho de 2007.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-17 de Julho de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Américo Vilarinho Fernandes Alves, MGEN/PILAV.
+17 de Julho de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1929719:por
 title: Resolução n.º 14/2009
 short_title: null
-summary: Renova o mandato do licenciado José António Silveira Godinho para o cargo de administrador do Banco de Portugal
+summary: Renova o mandato do licenciado [nome] para o cargo de administrador do Banco de Portugal
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ Nos termos do n.º 1 do artigo 27.º da Lei Orgânica do Banco de Portugal, apro
 
 Ao abrigo do disposto nos n.os 1 e 2 do artigo 33.º da Lei Orgânica do Banco de Portugal, o conselho de administração é composto pelo governador, que preside, por um ou dois vice-governadores e por três a cinco administradores, que exercem os respectivos cargos por um prazo de cinco anos, renovável uma vez por igual período.
 
-Por resolução do Conselho de Ministros n.º 54/2004, de 20 de Maio, o licenciado José António Silveira Godinho foi nomeado, nos termos da lei, para o cargo de administrador do Banco de Portugal, tendo agora o respectivo exercício de funções cessado por termo do mandato, de acordo com o n.º 6 do artigo 33.º da Lei Orgânica do Banco de Portugal.
+Por resolução do Conselho de Ministros n.º 54/2004, de 20 de Maio, o licenciado [nome] foi nomeado, nos termos da lei, para o cargo de administrador do Banco de Portugal, tendo agora o respectivo exercício de funções cessado por termo do mandato, de acordo com o n.º 6 do artigo 33.º da Lei Orgânica do Banco de Portugal.
 
 Assim:
 
 Nos termos do n.º 1 do artigo 27.º da Lei Orgânica do Banco de Portugal, aprovada pela [Lei n.º 5/98](https://diariodarepublica.pt/dr/detalhe/lei/5-1998-225375), de 31 de Janeiro, alterada pelos Decretos-Leis n.os [118/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2001-164212), de 17 de Abril, [50/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2004-553879), de 10 de Março, e [39/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2007-517844), de 20 de Fevereiro, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar, sob proposta do Ministro de Estado e das Finanças, o mandato do licenciado José António Silveira Godinho para o cargo de administrador do Banco de Portugal.
+1 - Renovar, sob proposta do Ministro de Estado e das Finanças, o mandato do licenciado [nome] para o cargo de administrador do Banco de Portugal.
 
 2 - Determinar que a presente resolução produz efeitos a 21 de Maio de 2009.
 

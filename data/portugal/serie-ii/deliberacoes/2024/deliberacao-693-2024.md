@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865551370:por
 title: Deliberação n.º 693/2024
 short_title: null
-summary: Nomeação do licenciado Jonas David Marinho Batista, em regime de substituição, como diretor de serviços de Comunicação,
-  Marketing e Assessoria de Imprensa.
+summary: Nomeação do licenciado [nome], em regime de substituição, como diretor de serviços de Comunicação, Marketing e Assessoria
+  de Imprensa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, I. P. (AIMA, I. P.), na sua sessão de 15 de janeiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º, do anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Dar por finda a comissão de serviço do licenciado Jonas David Marinho Batista, no cargo de Coordenador da Unidade de Design e Comunicação (UDC), com efeitos a 31 de janeiro de 2024.
+1 - Dar por finda a comissão de serviço do licenciado [nome], no cargo de Coordenador da Unidade de Design e Comunicação (UDC), com efeitos a 31 de janeiro de 2024.
 
-2 - Proceder à nomeação do licenciado Jonas David Marinho Batista, em regime de substituição, como Diretor de Serviços de Comunicação, Marketing e Assessoria de Imprensa (COM).
+2 - Proceder à nomeação do licenciado [nome], em regime de substituição, como Diretor de Serviços de Comunicação, Marketing e Assessoria de Imprensa (COM).
 
 3 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído ao Diretor de Serviços de Comunicação, Marketing e Assessoria de Imprensa (COM), o cargo de dirigente intermédio de 2.º grau.
 
@@ -113,26 +115,6 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 Nota curricular
 
-Dados Pessoais:
-
-Jonas David Marinho Batista, nascido a 15 de novembro de 1981, natural de Mogadouro, Bragança.
-
-Habilitações Académicas:
-
-Mestrando em Novos Media e Práticas Web, pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
-
-Pós-Graduação em Novos Media e Práticas Web, pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa (2021);
-
-Licenciatura em Jornalismo, pela Faculdade de Letras da Universidade de Coimbra (2005).
-
-Experiência Profissional relevante:
-
-Desde 1 de julho de 2020 - Técnico Superior (com funções de coordenação) Responsável do Gabinete de Eventos, Comunicação e Informação, do Alto Comissariado para as Migrações, I. P.;
-
-De 1 de dezembro de 2015 a 30 de junho de 2020 - Técnico Superior a exercer funções no Gabinete de Eventos, Comunicação e Informação, do Alto Comissariado para as Migrações, I. P.;
-
-Representante do Alto Comissariado para as Migrações, I. P., no Network of Communication Officers on Migration (NETCOM) da OCDE, desde 2020, e no Working Group on Communication, Strategies and Practices da Rede Europeia de Equality Bodies (Equinet), desde 2017;
-
-Entre 2005 e 2014 - Produtor de conteúdos, incluindo: a produção de um texto exploratório sobre media e imigração para o Centro de Investigação Media e Jornalismo, em 2014; a coprodução do texto "Lusa - An Overview", integrado na obra News Agencies in the Turbulent Era of the Internet, em 2009; a coordenação editorial e produção do texto integral do livro "Agências de Notícias de Portugal | Portuguese News Agencies", em 2007; e a produção de conteúdos para a exposição "Diário de Notícias - 140 anos de história a mostrar as notícias como elas são", em 2005.
+[…]
 
 317610407

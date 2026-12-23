@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,151 +88,151 @@ Deliberação n.º 1656/2000 - AP. - Por deliberação do conselho de administra
 
 Nomeados definitivamente, precedidos de concurso, no lugar de enfermeiro do nível 1, do quadro de pessoal deste Centro:
 
-Adélia Maria Alves Lopes Pereira Sousa Mota.
+[nome].
 
-Alexandra Celeste Carvalho Maranhão.
+[nome].
 
-Ana Maria Ferreira da Silva.
+[nome].
 
-Ana Maria Trigo Macedo.
+[nome].
 
-Anabela Henriques Súcio.
+[nome].
 
-Andreia Bernardo Quadros Teixeira.
+[nome].
 
-Antónia Isabel Carvalho Valente.
+[nome].
 
-António Augusto da Fonseca Ramos.
+[nome].
 
-Arlete Susana Roque da Costa.
+[nome].
 
-Brigite Marie de Macedo.
+[nome].
 
-Carla Alexandra Azevedo Sousa Dias.
+[nome].
 
-Carla Alexandra Pinto Pereira Gomes.
+[nome].
 
-Carla Alexandra Silva Rodrigues.
+[nome].
 
-Carla Isabel Oliveira Dias.
+[nome].
 
-Carmelinda de Fátima Gonçalves Martiniano Ferro.
+[nome].
 
-Cristiana Maria Leal Fernandes.
+[nome].
 
-Cristiana Salomé Filipe de Matos.
+[nome].
 
-Daniela Maria Pestana Ricardo.
+[nome].
 
-Eduarda Maria Moreira da Silva.
+[nome].
 
-Emília Maria Alves da Rocha.
+[nome].
 
-Eugénia Maria da Silva Fonseca.
+[nome].
 
-Fernanda Maria Mendes de Jesus Cunha.
+[nome].
 
-Florbela Maria Pinheiro de Sousa.
+[nome].
 
-Georgina Curralo Gonçalo Rodrigues.
+[nome].
 
-Ivone Cristina Gomes Pereira Pinto.
+[nome].
 
-Ivone Silva Marques.
+[nome].
 
-Joaquim Pedro de Carvalho Machado.
+[nome].
 
-Jorge Luís Machado Vale Lima.
+[nome].
 
-José Acácio Magalhães Lopes.
+[nome].
 
-Laurinda Isabel Carvalho de Sá.
+[nome].
 
-Luís Filipe Barros Brás da Rocha.
+[nome].
 
-Luísa da Graça Ferreira Carneiro.
+[nome].
 
-Manuel Agostinho Teixeira Luís.
+[nome].
 
-Manuel António dos Reis Morais.
+[nome].
 
-Manuel António Pinto Azevedo.
+[nome].
 
-Maria Arminda Quarido Alves Veludo Rocha.
+[nome].
 
-Maria da Luz Martins Ferreira da Silva.
+[nome].
 
-Maria de Lurdes Fernandes Castro.
+[nome].
 
-Maria do Carmo Gomes Pinto.
+[nome].
 
-Maria Julieta Marques Cardoso Ventura Conceição.
+[nome].
 
-Maria Manuela Camilo Silva Santos.
+[nome].
 
-Maria Margarida Pinho Silva.
+[nome].
 
-Maria Telma Ramos Ferreira Lopes.
+[nome].
 
-Marisa Raquel de Carvalho Oliveira Soares.
+[nome].
 
-Marta Luísa Nunes da Silva Rodrigues Barbosa.
+[nome].
 
-Mónica Alexandra de Castro Pereira.
+[nome].
 
-Mónica Isabel Valente dos Santos Rocha.
+[nome].
 
-Mónica Miguel dos Santos Almeida.
+[nome].
 
-Noémia Cristina Varandas Martins.
+[nome].
 
-Nuno Filipe Leite de Azevedo e Silva.
+[nome].
 
-Olga Maria Mendes Nunes.
+[nome].
 
-Patrícia Andreia Andrade Pedrosa Moreira.
+[nome].
 
-Paula Cristina Cabeleira Brites.
+[nome].
 
-Paula Cristina Moreira Machado.
+[nome].
 
-Rosa Ludovina Amorim Ferreira.
+[nome].
 
-Rosa Sandra Barbeitos Reis.
+[nome].
 
-Rui Manuel Meireles Cerqueira.
+[nome].
 
-Rui Manuel Pinto Costa.
+[nome].
 
-Rui Miguel Martins de Carvalho.
+[nome].
 
-Sandra Cláudia Tavares da Silva Santos.
+[nome].
 
-Sandra Maria Freitas Fonseca.
+[nome].
 
-Sílvia Cristina Pereira Barroso.
+[nome].
 
-Sílvia Lopes Nogueira.
+[nome].
 
-Sofia Alexandra Baptista Afonso.
+[nome].
 
-Sofia Isabel Nunes Moreira.
+[nome].
 
-Sónia Aurélia Alves das Neves.
+[nome].
 
-Sónia Cristina de Melo Calisto Abreu.
+[nome].
 
-Susana Azevedo Oliveira.
+[nome].
 
-Susana Maria Filipe Quintela Alves.
+[nome].
 
-Teresa Maria Fernandes Domingues.
+[nome].
 
-Teresa Maria Ramos Lopes.
+[nome].
 
-Tiago Manuel Brandão Pinto de Sousa.
+[nome].
 
-Virgínia Margarida da Silveira Nunes.
+[nome].
 
 (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
 

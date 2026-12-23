@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -593,7 +595,7 @@ d) Possuam, na proximidade, parques ou zonas de estacionamento adequados à sua 
 
 9 - Nos casos em que o dia designado para a feira coincida com os dias: 25 de abril; 01 de maio; 10 de junho; 05 de outubro e 01 de dezembro, não há alteração à realização da feira.
 
-10 - Nos dias 01 de janeiro; Segunda Feira de Páscoa; 15 de agosto; 01 de novembro; 08 de dezembro e 25 de dezembro, quando coincida com dia de realização da feira, a mesma realizar-se-á no sábado anterior.
+10 - Nos dias 01 de janeiro; Segunda Feira [nome]; 15 de agosto; 01 de novembro; 08 de dezembro e 25 de dezembro, quando coincida com dia de realização da feira, a mesma realizar-se-á no sábado anterior.
 
 11 - A Câmara Municipal pode suspender a realização de qualquer feira em casos devidamente fundamentados, facto que será publicitado pelos meios mais adequados com uma semana de antecedência.
 

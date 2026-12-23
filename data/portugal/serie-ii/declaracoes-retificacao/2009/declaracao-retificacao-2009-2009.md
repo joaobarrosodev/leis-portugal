@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3050586:por
 title: Declaração de Rectificação n.º 2009/2009
 short_title: null
-summary: Rectificação do despacho que autoriza o contrato de trabalho de Lia Paula Nogueira Sousa Fernandes
+summary: Rectificação do despacho que autoriza o contrato de trabalho de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2009/2009
 
-Para os devidos efeitos se rectifica que no Despacho (extracto) n.º 18 623/2009, publicado no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009, na página 31 603, e relativo à Doutora Lia Paula Nogueira Sousa Fernandes onde se lê «autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado» deve ler-se «autorizada a celebração de contrato de trabalho por tempo indeterminado».
+Para os devidos efeitos se rectifica que no Despacho (extracto) n.º 18 623/2009, publicado no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009, na página [número], e relativo à Doutora [nome] onde se lê «autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado» deve ler-se «autorizada a celebração de contrato de trabalho por tempo indeterminado».
 
 14 de Agosto de 2009. - O Reitor, José Carlos Diogo Marques dos Santos.
 

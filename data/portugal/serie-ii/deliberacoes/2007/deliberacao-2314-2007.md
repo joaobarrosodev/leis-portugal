@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1653729:por
 title: Deliberação n.º 2314/2007
 short_title: null
-summary: Nomeação de António Luís Morais Ferreira Isidoro como adjunto da direcção clínica, área do serviço de urgência
+summary: Nomeação de [nome] como adjunto da direcção clínica, área do serviço de urgência
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 2314/2007
 
-Por deliberação do conselho de administração de 23 de Fevereiro de 2007, foi António Luís Morais Ferreira Isidoro, assistente graduado de medicina interna, nomeado em comissão de serviço adjunto da direcção clínica na área do serviço de urgência, com efeitos à data da deliberação - 23 de Fevereiro de 2007 (cargo remunerado). (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+Por deliberação do conselho de administração de 23 de Fevereiro de 2007, foi [nome], assistente graduado de medicina interna, nomeado em comissão de serviço adjunto da direcção clínica na área do serviço de urgência, com efeitos à data da deliberação - 23 de Fevereiro de 2007 (cargo remunerado). (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 30 de Outubro de 2007. - A Chefe de Secção, Maria Margarida Nogueira Marques.

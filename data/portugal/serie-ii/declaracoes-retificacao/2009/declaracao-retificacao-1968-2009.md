@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1968/2009
 
 Por ter saído com inexactidão o despacho (extracto) n.º 18148/2009 publicado no Diário da República", 2.ª série, n.º 150 de 5 de Agosto de 2009, nas páginas 31339 e 31340, rectifica-se que:
 
-Onde se lê "Doutor António Apolinário Bugalho de Almeida, Professor Associado Convidado a 30 % com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratado em Regime de Trabalho em Funções Públicas por tempo indeterminado com período experimental de 2 anos, como Professor Catedrático com Agregação da mesma Faculdade, conforme o artigo 37.º do ECDU" deve ler-se "Doutor António Apolinário Bugalho de Almeida, Professor Associado Convidado a 30 % com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratado em Regime de Contrato de Trabalho em Funções Públicas por tempo indeterminado com período experimental de 2 anos, como Professor Catedrático da mesma Faculdade, conforme o artigo 19, n.º 2, do ECDU...".
+Onde se lê "Doutor [nome], Professor Associado Convidado a 30 % com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratado em Regime de Trabalho em Funções Públicas por tempo indeterminado com período experimental de 2 anos, como Professor Catedrático com Agregação da mesma Faculdade, conforme o artigo 37.º do ECDU" deve ler-se "Doutor [nome], Professor Associado Convidado a 30 % com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratado em Regime de Contrato de Trabalho em Funções Públicas por tempo indeterminado com período experimental de 2 anos, como Professor Catedrático da mesma Faculdade, conforme o artigo 19, n.º 2, do ECDU...".
 
-Onde se lê "Doutor José Manuel Braz Nogueira, Professor Associado com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratado em Regime de Trabalho em Funções Públicas por tempo indeterminado, com período experimental de 2 anos, como Professor Catedrático com Agregação da mesma Faculdade, conforme o artigo 37.º do ECDU" deve ler-se "Doutor José Manuel Braz Nogueira, Professor Associado com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratado em Regime de Contrato de Trabalho em Funções Públicas por tempo indeterminado, como Professor Catedrático da mesma Faculdade, conforme o artigo 23.º do ECDU...".
+Onde se lê "Doutor [nome], Professor Associado com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratado em Regime de Trabalho em Funções Públicas por tempo indeterminado, com período experimental de 2 anos, como Professor Catedrático com Agregação da mesma Faculdade, conforme o artigo 37.º do ECDU" deve ler-se "Doutor [nome], Professor Associado com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratado em Regime de Contrato de Trabalho em Funções Públicas por tempo indeterminado, como Professor Catedrático da mesma Faculdade, conforme o artigo 23.º do ECDU...".
 
-Onde se lê "Doutora Maria Isabel Segurado Pavão Martins Catarino Petiz, Professora Auxiliar com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratada em Regime de Trabalho em Funções Públicas por tempo indeterminado, com período experimental de 5 anos, como Professora Associada com Agregação da mesma Faculdade, conforme o artigo 37.º do ECDU" deve ler-se "Doutora Maria Isabel Segurado Pavão Martins Catarino Petiz, Professora Auxiliar com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratada em Regime de Contrato de Trabalho em Funções Públicas por tempo indeterminado, como Professora Associada com Agregação da mesma Faculdade, conforme o artigo 23.º do ECDU...).
+Onde se lê "Doutora [nome], Professora Auxiliar com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratada em Regime de Trabalho em Funções Públicas por tempo indeterminado, com período experimental de 5 anos, como Professora Associada com Agregação da mesma Faculdade, conforme o artigo 37.º do ECDU" deve ler-se "Doutora [nome], Professora Auxiliar com Agregação da Faculdade de Medicina da Universidade de Lisboa - contratada em Regime de Contrato de Trabalho em Funções Públicas por tempo indeterminado, como Professora Associada com Agregação da mesma Faculdade, conforme o artigo 23.º do ECDU...).
 
 Nos restantes extractos onde se lê "conforme o artigo 37.º do ECDU" deve ler-se "conforme o artigo 19.º, n.º 3 do ECDU".
 

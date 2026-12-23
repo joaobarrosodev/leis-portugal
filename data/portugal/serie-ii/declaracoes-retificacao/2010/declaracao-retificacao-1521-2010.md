@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1521/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 1075/2010 no Diário da República, 2.ª série, n.º 11, de 18 de Janeiro de 2010, relativo à renovação/alteração das equipas de trabalho da justiça e inspecção tributária da Direcção de Finanças de Lisboa, rectifica-se que onde se lê «Equipa n.º 1 - DPCF - 8 - Maria da Assunção Jorge Caldeira - IT 2 - 01.04.2009 - 31.12.2009» deve ler-se «Equipa n.º 1 - DJC - 8 - Maria da Assunção Jorge Caldeira - IT 2 - 01.04.2009 - 31.12.2009».
+Por ter saído com inexactidão o aviso (extracto) n.º 1075/2010 no Diário da República, 2.ª série, n.º 11, de 18 de Janeiro de 2010, relativo à renovação/alteração das equipas de trabalho da justiça e inspecção tributária da Direcção de Finanças de Lisboa, rectifica-se que onde se lê «Equipa n.º 1 - DPCF - 8 - [nome] - IT 2 - 01.04.2009 - 31.12.2009» deve ler-se «Equipa n.º 1 - DJC - 8 - [nome] - IT 2 - 01.04.2009 - 31.12.2009».
 
 21 de Julho de 2010. - A Chefe de Divisão, Ângela Santos.
 

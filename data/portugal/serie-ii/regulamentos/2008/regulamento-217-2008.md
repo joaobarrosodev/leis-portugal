@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -306,7 +308,7 @@ Todas as situações não contempladas neste regulamento, deverão ser solicitad
 
 (12) Rodoviária do Tejo.
 
-(13) Com excepção da Escola E.B. 2/3 Alexandre Herculano, Profissional Vale do Tejo e Liceu Sá da Bandeira que estarão na Tesouraria da Câmara Municipal de Santarém.
+(13) Com excepção da Escola E.B. 2/3 [nome], Profissional Vale do Tejo e Liceu Sá da Bandeira que estarão na Tesouraria da Câmara Municipal de Santarém.
 
 ## ANEXO I — Boletim de inscrição
 

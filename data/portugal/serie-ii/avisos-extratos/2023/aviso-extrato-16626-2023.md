@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Celebração de um Contrato de Trabalho em Funções Públicas por Tempo Indeter
 
 Em cumprimento do disposto na alínea b), do n.º 1 e do n.º 2, do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, faz-se público que, na sequência do procedimento concursal comum para a constituição de relação jurídica de emprego público por tempo indeterminado, tendo em vista o preenchimento de um posto de trabalho na carreira/categoria de Assistente Operacional, aberto através do aviso (extrato) n.º 4471/2023 Diário da República, 2.ª série, de 01-03-2023, a União das Freguesias de Arcos de Valdevez (São Paio) e Giela celebrou
 
-Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, com Hugo Nunes Gonçalves, na 1.ª posição, nível 5 da Tabela Remuneratória Única, com efeitos a 01 de agosto de 2023.
+Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, com [nome], na 1.ª posição, nível 5 da Tabela Remuneratória Única, com efeitos a 01 de agosto de 2023.
 
 1 de agosto de 2023. - O Presidente da União das Freguesias de Arcos de Valdevez (São Paio) e Giela, Francisco da Conceição Mendes.
 

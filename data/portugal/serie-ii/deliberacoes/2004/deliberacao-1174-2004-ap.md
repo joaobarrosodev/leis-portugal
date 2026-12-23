@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1174/2004 - AP. - Por deliberação de 20 de Maio de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no âmbito da competência subdelegada:
 
-Patrícia Isabel Domingos Sá - autorizada a renovação do contrato de trabalho a termo certo, por três meses, para o desempenho de funções inerentes à categoria de técnico de 2.ª classe da carreira técnica de diagnóstico e terapêutica, área de saúde oral, no Centro de Saúde de Santiago do Cacém, com a remuneração mensal de Euro 922,13, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a partir de 1 de Junho de 2004. (Não carece de fiscalização prévia.)
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, por três meses, para o desempenho de funções inerentes à categoria de técnico de 2.ª classe da carreira técnica de diagnóstico e terapêutica, área de saúde oral, no Centro de Saúde de Santiago do Cacém, com a remuneração mensal de Euro 922,13, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a partir de 1 de Junho de 2004. (Não carece de fiscalização prévia.)
 
 1 de Junho de 2004. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro Silva.

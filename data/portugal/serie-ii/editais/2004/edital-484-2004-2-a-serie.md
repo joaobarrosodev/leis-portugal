@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,33 +98,33 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Fernando Francisco Machado Veloso Gomes, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor Fernando José Pires Santana, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor José Manuel Pereira Vieira, professor catedrático da Universidade do Minho.
+Doutor [nome], professor catedrático da Universidade do Minho.
 
-Doutor Ricardo Paulo Serralheiro, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Engenheiro Carlos Alberto Matias Ramos, investigador-coordenador do Laboratório Nacional de Engenharia Civil.
+Engenheiro [nome], investigador-coordenador do Laboratório Nacional de Engenharia Civil.
 
-Engenheiro Jaime Melo Baptista, investigador-coordenador do Laboratório Nacional de Engenharia Civil.
+Engenheiro [nome], investigador-coordenador do Laboratório Nacional de Engenharia Civil.
 
-Engenheiro João Manuel Fernandes Rocha, investigador-coordenador do Laboratório Nacional de Engenharia Civil.
+Engenheiro [nome], investigador-coordenador do Laboratório Nacional de Engenharia Civil.
 
-Doutor Jorge Manuel Martins Soares David, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Luís António de Castro Valadares Tavares, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor António Franco de Oliveira Falcão, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Júlio Maggiolly Novais, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor António Patrício de Sousa Betâmio de Almeida, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José Manuel Baptista Viegas, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Francisco Carlos da Graça Nunes Correia, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

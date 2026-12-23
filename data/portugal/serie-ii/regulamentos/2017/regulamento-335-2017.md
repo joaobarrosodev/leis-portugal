@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,7 +206,7 @@ Os aspetos relacionados com os processos de estágios previstos no Regulamento d
 
 ###### Artigo 10.º — Aspetos logísticos relativos ao funcionamento do Conselho da Profissão
 
-1 - O Conselho da Profissão encontra-se sedeado na sede nacional da Ordem, devendo todo o expediente ser remetido para esse local ou para o endereço eletrónico CProfissao@oet.pt.
+1 - O Conselho da Profissão encontra-se sedeado na sede nacional da Ordem, devendo todo o expediente ser remetido para esse local ou para o endereço eletrónico [número].
 
 2 - As reuniões do Conselho de Profissão ocorrem preferencialmente nas instalações da sede nacional da Ordem, em qualquer secção regional ou noutro local sempre que necessário e previamente autorizado pelo presidente do Conselho da Profissão.
 

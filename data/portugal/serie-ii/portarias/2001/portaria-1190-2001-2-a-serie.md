@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 1190/2001 (2.ª série)
 
-Portaria n.º 1190/2001 (2.ª série). - Por portaria de 30 de Outubro de 1986 do Secretário de Estado do Orçamento, publicada no Diário da República, 2.ª série, n.º 269, de 21 de Novembro de 1986, foi autorizada a cessão, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, à Junta de Freguesia de Vila Fernando, Elvas, a título definitivo, de uma parcela de terreno com a área de 14 770 m2, descrita na Conservatória do Registo Predial sob o n.º 15 daquela freguesia, e inscrita em nome do Estado sob o n.º 6/100985 do livro G-1, para construção de um campo de jogos, piscina e redondel, tendo o auto sido outorgado em 29 de Dezembro de 1986.
+Portaria n.º 1190/2001 (2.ª série). - Por portaria de 30 de Outubro de 1986 do Secretário de Estado do Orçamento, publicada no Diário da República, 2.ª série, n.º 269, de 21 de Novembro de 1986, foi autorizada a cessão, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, à Junta de Freguesia de Vila Fernando, Elvas, a título definitivo, de uma parcela de terreno com a área de 14 770 m2, descrita na Conservatória do Registo Predial sob o n.º [número] daquela freguesia, e inscrita em nome do Estado sob o n.º 6/100985 do livro G-1, para construção de um campo de jogos, piscina e redondel, tendo o auto sido outorgado em 29 de Dezembro de 1986.
 
 Tendo em conta que a Junta de Freguesia não necessita da totalidade da parcela cedida, o município de Elvas veio solicitar a sua aquisição para promover uma operação de loteamento para posterior venda dos lotes, a preços acessíveis, a todos quantos neles pretendam construir a sua habitação própria e permanente.
 

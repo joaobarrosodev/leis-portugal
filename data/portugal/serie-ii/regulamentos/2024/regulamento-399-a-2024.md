@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -410,7 +412,7 @@ g) Maquetagem, provas editoriais, anteprojetos, programas, sinopses dos projetos
 
 3 - Os documentos que instruem a candidatura deverão ser remetidos para o seguinte e-mail:
 
-nortepontual@ccdr-n.pt.
+[número].
 
 4 - O não cumprimento do disposto no presente artigo determina a exclusão da candidatura.
 
@@ -494,7 +496,7 @@ b) Aquisições de fardamentos ou trajes utilizados única e exclusivamente na p
 
 ###### Artigo 25.º — Instrução de candidaturas
 
-1 - As candidaturas ao “Instrumentos Pontuais” devem ser remetidas via correio eletrónico, utilizando o endereço nortepontual@ccdr-n.pt.
+1 - As candidaturas ao “Instrumentos Pontuais” devem ser remetidas via correio eletrónico, utilizando o endereço [número].
 
 2 - As candidaturas ao “Instrumentos Pontuais” devem ser instruídas com os seguintes documentos:
 
@@ -588,7 +590,7 @@ O “Protocolos Pontuais”, linha de apoio a ações com potencial estratégico
 
 ###### Artigo 33.º — Instrução de candidaturas
 
-1 - As candidaturas ao “Protocolos Pontuais” devem ser remetidas via correio eletrónico, utilizando o endereço nortepontual@ccdr-n.pt.
+1 - As candidaturas ao “Protocolos Pontuais” devem ser remetidas via correio eletrónico, utilizando o endereço [número].
 
 2 - A formalização do pedido de apoio deve ser acompanhada da seguinte documentação, em formato digital:
 

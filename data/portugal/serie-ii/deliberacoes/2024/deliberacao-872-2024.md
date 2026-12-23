@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:871217108:por
 title: Deliberação n.º 872/2024
 short_title: null
-summary: Nomeia, em regime de substituição, Catarina Isabel Malaquias Rodrigues Sanches Fernandes no cargo de chefe da Divisão
-  de Apoio ao Conselho Diretivo.
+summary: Nomeia, em regime de substituição, [nome] no cargo de chefe da Divisão de Apoio ao Conselho Diretivo.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +114,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Catarina Isabel Malaquias Rodrigues Sanches Fernandes, no cargo de Chefe de Divisão de Apoio ao Conselho Diretivo.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Apoio ao Conselho Diretivo.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,32 +126,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Catarina Isabel Malaquias Rodrigues Sanches Fernandes;
-
-Data de nascimento: 31 de julho de 1974.
-
-2 - Habilitações literárias:
-
-Pós-graduação em Regulação Pública, CEDIPRE, Faculdade de Direito da Universidade de Coimbra (2004);
-
-Licenciatura em Economia, Faculdade de Economia da Universidade de Coimbra (1998).
-
-3 - Experiência profissional:
-
-Assessoria Técnica no Gabinete da Presidência da Comissão de Coordenação e Desenvolvimento Regional do Centro - CCDRC (de maio de 2014 até à presente data);
-
-Assessoria Técnica no Gabinete de apoio à Comissão Diretiva do Programa Operacional Regional do Centro - Mais Centro e Centro 2020 (de abril de 2019 até à presente data);
-
-Técnica superior da Estrutura de Unidade Competitividade Territorial e Valorização Ambiental do Programa Operacional Regional do Centro - Mais Centro (de janeiro a abril de 2009);
-
-Técnica superior da Estrutura de Apoio Técnico na Direção Regional do Centro do Ministério da Economia, no âmbito da Intervenção Desconcentrada da Economia incluída no Programa Operacional da Região Centro - QCA III (de julho 2001 a dezembro de 2008);
-
-Professora da disciplina de Economia da Escola Profissional Profitecla (de setembro de 2000 a julho de 2001);
-
-Técnica superior no Gabinete de Apoio ao Investidor do Programa Operacional da Economia, na Direção Regional do Centro do Ministério da Economia (de abril de 2000 a junho de 2001);
-
-Técnica superior na Associação Jovens Associados para o Desenvolvimento Regional do Centro (de dezembro de 2009 a abril de 2000).
+[…]
 
 317765312

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:211130984:por
 title: Deliberação n.º 352/2023
 short_title: null
-summary: Redução de horário (37 horas) à assistente graduada sénior hospitalar, na especialidade de patologia clínica, Maria
-  Paula Barreto Murta Barbeiro Gonçalves
+summary: Redução de horário (37 horas) à assistente graduada sénior hospitalar, na especialidade de patologia clínica, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 352/2023
 
-Por deliberação de 24 de fevereiro de 2023 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizada à Assistente Graduada Sénior Hospitalar de Patologia Clínica, Maria Paula Barreto Murta Barbeiro Gonçalves, do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano E. P. E., em regime de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado a redução de uma hora do seu horário semanal, com efeitos a 20/03/2023 (passando para 37 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430) de 31/12. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 24 de fevereiro de 2023 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizada à Assistente Graduada Sénior Hospitalar de Patologia Clínica, [nome], do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano E. P. E., em regime de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado a redução de uma hora do seu horário semanal, com efeitos a 20/03/2023 (passando para 37 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430) de 31/12. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2023-03-14. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

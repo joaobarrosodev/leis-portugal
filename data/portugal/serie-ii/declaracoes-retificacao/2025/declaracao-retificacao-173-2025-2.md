@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 10368/2024, no Diário da
 
 Onde se lê:
 
-«Ricardo Daniel Cardoso Pereira, em regime de tempo parcial 60 % no período de 17/02/2024 a 05/07/2024;»
+«[nome], em regime de tempo parcial 60 % no período de 17/02/2024 a 05/07/2024;»
 
 deve ler-se:
 
-«Ricardo Daniel Cardoso Pereira, em regime de tempo parcial 60 % no período de 24/02/2024 a 05/07/2024;»
+«[nome], em regime de tempo parcial 60 % no período de 24/02/2024 a 05/07/2024;»
 
 10 de janeiro de 2025. - O Presidente, João Miguel Raimundo Peres Moutão.
 

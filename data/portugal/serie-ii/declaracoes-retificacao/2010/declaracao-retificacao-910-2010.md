@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 910/2010
 
-Por ter saído com inexactidão o aviso n.º 3180/2009, publicado no Diário da República, 2.ª série, n.º 26, de 6 de Fevereiro de 2009, rectifica-se que, a p. 5432, onde se lê «Cacilda Maria Sousa Oliveira Caniço, assistente administrativa especialista,» deve ler-se «Cacilda Maria Sousa Oliveira Caniço, técnica de informática do grau 1, nível 1,».
+Por ter saído com inexactidão o aviso n.º 3180/2009, publicado no Diário da República, 2.ª série, n.º 26, de 6 de Fevereiro de 2009, rectifica-se que, a p. 5432, onde se lê «[nome], assistente administrativa especialista,» deve ler-se «[nome], técnica de informática do grau 1, nível 1,».
 
 30 de Abril de 2010. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

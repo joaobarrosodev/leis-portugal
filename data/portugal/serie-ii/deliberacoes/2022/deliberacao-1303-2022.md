@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,75 +95,75 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E. (CHTS), de 2 de novembro 2022, do procedimento concursal de recrutamento conducente ao preenchimento de 13 postos de trabalho na categoria de enfermeiros especialistas em Enfermagem de Reabilitação, da carreira especial de enfermagem e de enfermagem do mapa de pessoal do CHTS, aberto por [Aviso n.º 12753/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12753-2022-185229308), publicado no Diário da República, 2.ª série, n.º 122 de 27 de junho de 2022 e [Declaração de Retificação n.º 623-A/2022](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/623-a-2022-185971769), publicada no Diário da República, 2.ª série, n.º 133 de 12 de julho de 2022:
 
-1.º Tiago Emanuel Soares Araújo - 19,8 valores;
+1.º [nome] - 19,8 valores;
 
-2.º Luís Miguel Azevedo Rebelo - 19,4 valores;
+2.º [nome] - 19,4 valores;
 
-3.º Nuno Fernando Batista de Pinho - 19,4 valores;
+3.º [nome] - 19,4 valores;
 
-4.º Brígida Amélia Rocha Pereira Cavadas - 18,45 valores;
+4.º [nome] - 18,45 valores;
 
-5.º Ana Raquel Varejão Files - 17,5 valores;
+5.º [nome] - 17,5 valores;
 
-6.º Rosa Maria Nunes Leão - 17,3 valores;
+6.º [nome] - 17,3 valores;
 
-7.º Sandra Maria Teixeira Pereira - 17,3 valores;
+7.º [nome] - 17,3 valores;
 
-8.º Marlene Patrícia Ribeiro - 16,8 valores;
+8.º [nome] - 16,8 valores;
 
-9.º Rui Pedro Ribeiro Sousa - 16,5 valores;
+9.º [nome] - 16,5 valores;
 
-10.º Joana Filipa de Sousa Antunes - 15,3 valores;
+10.º [nome] - 15,3 valores;
 
-11.º Joana Maria Moreira Ribeiro - 15,2 valores;
+11.º [nome] - 15,2 valores;
 
-12.º Vera Lúcia Mota Leonardo - 15,2 valores;
+12.º [nome] - 15,2 valores;
 
-13.º Raul João Ferras Pinto - 15,1 valores;
+13.º [nome] - 15,1 valores;
 
-14.º Ana Margarida Mota Fernandes - 14,9 valores;
+14.º [nome] - 14,9 valores;
 
-15.º Fábio Daniel Barros Oliveira - 14,8 valores;
+15.º [nome] - 14,8 valores;
 
-16.º Patrícia Isabel Santos Lopes - 14,55
+16.º [nome] - 14,55
 
-17.º Amélia dos Anjos Brás Rocha - 14,2 valores;
+17.º [nome] - 14,2 valores;
 
-18.º Sandra Cristina Pinto Pinheiro - 14,1 valores;
+18.º [nome] - 14,1 valores;
 
-19.º Ana Salomé Moreira Pinto Soares - 13,4 valores;
+19.º [nome] - 13,4 valores;
 
-20.º Raquel Filipa Lopes Monteiro - 13,3 valores;
+20.º [nome] - 13,3 valores;
 
-21.º Cristiano Filipe Lemos Enes - 13,25 valores;
+21.º [nome] - 13,25 valores;
 
-22.º Mónica Guilhermina Gonçalves Teixeira - 13,2 valores;
+22.º [nome] - 13,2 valores;
 
-23.º Marco António Santos Alves - 12,9 valores;
+23.º [nome] - 12,9 valores;
 
-24.º Carla Susana Silva Ribeiro - 12,7 valores;
+24.º [nome] - 12,7 valores;
 
-25.º Marcia Isabel Barros Constante - 12,7 valores;
+25.º [nome] - 12,7 valores;
 
-26.º Susana Manuela Rosendo Ribeiro - 12,25 valores;
+26.º [nome] - 12,25 valores;
 
-27.º Bruna Alexandra Sousa Coelho - 11,95 valores;
+27.º [nome] - 11,95 valores;
 
-28.º Diana Natália Ribeiro Ferreira - 11,8 valores;
+28.º [nome] - 11,8 valores;
 
-29.º Luciano José Moreira Ferreira - 11,75 valores;
+29.º [nome] - 11,75 valores;
 
-30.º Sandra Manuela Moreira Couto - 11,7 valores;
+30.º [nome] - 11,7 valores;
 
-31.º Sandra Isabel de Sousa Ferreira - 11,6 valores;
+31.º [nome] - 11,6 valores;
 
-32.º Andreia Cristina Pereira Lemos - 11,35 valores;
+32.º [nome] - 11,35 valores;
 
-33.º Celina Glória Leal Gomes - 11,25 valores;
+33.º [nome] - 11,25 valores;
 
-34.º Cândida Sofia Ferreira Carvalho - 10,7 valores;
+34.º [nome] - 10,7 valores;
 
-35.º Helena Marlene Oliveira Nunes - 9,5 valores.
+35.º [nome] - 9,5 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas.)
 

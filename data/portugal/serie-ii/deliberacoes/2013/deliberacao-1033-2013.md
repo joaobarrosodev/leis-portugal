@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 1 - Na Presidente do Conselho de Administração, Dr.ª Teresa Maria da Silva Sustelo, a coordenação genérica de todas as áreas.
 
-2 - No Diretor Clínico, Dr. Eduardo José Gomes da Silva, as competências de Coordenação das Áreas Clínicas, do Centro de Investigação, do Centro de Ensino e do Gabinete de Coordenação e Colheita de Órgãos, bem como as competências relativas à promoção da gestão clínica, designadamente, em matéria de boas práticas, protocolos clínicos e da melhoria contínua e de coordenação dos órgãos de apoio técnico, tais como, Comissão Médica, Direção do Internato Médico, Comissão de Farmácia e Terapêutica, Comissão de Coordenação Oncológica, Comissão de Ética para a Saúde, Conselho Técnico dos Técnicos de Diagnóstico e Terapêutica, Comissão de Controlo da Infeção Hospitalar, Comissão de Catástrofe e Emergência, Comissão Técnica de Certificação da Interrupção da Gravidez, incluindo, relativamente ao pessoal médico, a competência para:
+2 - No Diretor Clínico, Dr. [nome], as competências de Coordenação das Áreas Clínicas, do Centro de Investigação, do Centro de Ensino e do Gabinete de Coordenação e Colheita de Órgãos, bem como as competências relativas à promoção da gestão clínica, designadamente, em matéria de boas práticas, protocolos clínicos e da melhoria contínua e de coordenação dos órgãos de apoio técnico, tais como, Comissão Médica, Direção do Internato Médico, Comissão de Farmácia e Terapêutica, Comissão de Coordenação Oncológica, Comissão de Ética para a Saúde, Conselho Técnico dos Técnicos de Diagnóstico e Terapêutica, Comissão de Controlo da Infeção Hospitalar, Comissão de Catástrofe e Emergência, Comissão Técnica de Certificação da Interrupção da Gravidez, incluindo, relativamente ao pessoal médico, a competência para:
 
 2.1 - Autorizar a mobilidade entre as várias áreas;
 
@@ -120,7 +122,7 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 2.9 - Autorizar, quer o gozo, quer a acumulação de férias e aprovar os respetivos planos anuais dos trabalhadores afetos às áreas e serviços sob a sua gestão.
 
-3 - Na Vogal Executiva, Dr.ª Ana Isabel Higino Figueiredo Gonçalves, as competências de gestão corrente nas áreas de Gestão de Compras, Logística e Distribuição, da Gestão Hoteleira, da Gestão de Instalações e Equipamentos, da Farmácia, incluindo a competência para:
+3 - Na Vogal Executiva, Dr.ª [nome], as competências de gestão corrente nas áreas de Gestão de Compras, Logística e Distribuição, da Gestão Hoteleira, da Gestão de Instalações e Equipamentos, da Farmácia, incluindo a competência para:
 
 3.1 - Autorizar a abertura de procedimentos, a sua adjudicação e o pagamento de despesas até ao montante de (euro) 300 000 (trezentos mil euros) nas empreitadas de obras públicas e na locação e aquisição de bens e serviços;
 
@@ -146,9 +148,9 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 3.12 - Assinar a correspondência ou expediente necessário e autorizar publicações na imprensa diária e no Diário da República;
 
-3.13 - Substituir a Vogal Executiva, Dr.ª Laura Maria Figueiredo de Sousa Dâmaso da Silveira, nas suas ausências e impedimentos.
+3.13 - Substituir a Vogal Executiva, Dr.ª [nome], nas suas ausências e impedimentos.
 
-4 - Na Vogal Executiva, Dr.ª Laura Silveira, as competências da gestão corrente nas Áreas de Gestão Financeira e Contabilidade, de Gestão de Doentes, de Gestão de Sistemas e Tecnologias de Informação, do Planeamento, Análise e Controlo de Gestão, da Comissão de Melhoria da Qualidade e Segurança do Doente, do Gabinete de Codificação e do Serviço de Auditoria Interna, incluindo a competência para:
+4 - Na Vogal Executiva, Dr.ª [nome], as competências da gestão corrente nas Áreas de Gestão Financeira e Contabilidade, de Gestão de Doentes, de Gestão de Sistemas e Tecnologias de Informação, do Planeamento, Análise e Controlo de Gestão, da Comissão de Melhoria da Qualidade e Segurança do Doente, do Gabinete de Codificação e do Serviço de Auditoria Interna, incluindo a competência para:
 
 4.1 - Autorizar a constituição de fundos permanentes das dotações do orçamento, com exceção das rubricas referentes a pessoal, até ao limite de um duodécimo;
 
@@ -182,9 +184,9 @@ I - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativ
 
 4.13.3 - Praticar os atos consequentes ao ato de autorização da escolha e do início do procedimento cujo valor não exceda o agora subdelegado;
 
-4.14 - Substituir a Vogal Executiva, Dr.ª Ana Isabel Higino Figueiredo Gonçalves nas suas ausências e impedimentos.
+4.14 - Substituir a Vogal Executiva, Dr.ª [nome] nas suas ausências e impedimentos.
 
-5 - Na Enfermeira Diretora Ana Maria da Mota Soares, as competências da gestão corrente no âmbito da enfermagem nas Áreas Clínicas, bem como as competências relativas à promoção de boas práticas, protocolos e melhoria contínua dos cuidados de enfermagem, e de coordenação e ligação aos órgãos de apoio técnico, tais como a Comissão Técnica de Enfermagem, a Comissão de Controlo da Infeção Hospitalar, incluindo, relativamente ao pessoal de enfermagem e aos assistentes operacionais incluídos nas áreas clínicas, a competência para:
+5 - Na Enfermeira [nome], as competências da gestão corrente no âmbito da enfermagem nas Áreas Clínicas, bem como as competências relativas à promoção de boas práticas, protocolos e melhoria contínua dos cuidados de enfermagem, e de coordenação e ligação aos órgãos de apoio técnico, tais como a Comissão Técnica de Enfermagem, a Comissão de Controlo da Infeção Hospitalar, incluindo, relativamente ao pessoal de enfermagem e aos assistentes operacionais incluídos nas áreas clínicas, a competência para:
 
 5.1 - Autorizar a mobilidade entre as várias áreas;
 

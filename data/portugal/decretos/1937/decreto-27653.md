@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27653-1937-419430
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27653-1937-419430
+  content_url: https://files.diariodarepublica.pt/1s/1937/04/08800/03670367.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:20:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: db71912b49ec55d7a6b5590789ba89aac907dc02096269451828cf780511eee6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:20:07Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27653
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/08800/03670367.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/08800/03670367.pdf)
+
+Usando da faculdade conferida pela 1.º parte do n.º 5.º do artigo 81.º da Constituição e ouvido o Conselho de Estado: .
+
+Hei por bem convocar extraordinariamente a Assemblea Nacional para o dia 1 de Maio do corrente ano, a fim de deliberar sôbre os seguintes assuntos:
+
+Remodelação do material e instalações dos correios, telégrafos e telefones (proposta de lei n.º 178);
+
+Recrutamento e serviço militar (proposta de lei n.º 162);
+
+Organização geral do exército (proposta de lei de 13 de Março de 1987). ,
+
+Alteração de prazos para a entrada em vigor da lei n.º 1:947, de 12 de Fevereiro, sôbre a importação e destilação de petróleos brutos e seus derivados (projecto de lei n.º 181).
+
+Publique-se e cumpra-se como nêle se contém, Paços do Govêrno da República, 16 de Abril de 1987. — António Óscar DE Fracoso CarMoNA — Ántópio de Oliveira Salazar.
+
+CISDGSGESSSDSS DOCS GS SO SOS SOS SO SS

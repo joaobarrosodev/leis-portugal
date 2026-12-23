@@ -4,7 +4,7 @@ id: pt:dre:186521754:por
 title: Declaração de Retificação n.º 642/2022
 short_title: null
 summary: Republicação do anexo ao Despacho n.º 8367/2022, publicado no Diário da República, 2.ª série, n.º 131, de 8 de julho
-  de 2022, que designa Diana Braga Neves do Nascimento para exercer funções de técnica especialista do Gabinete
+  de 2022, que designa [nome] para exercer funções de técnica especialista do Gabinete
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Declaração de Retificação n.º 642/2022
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 131, de 8 de julho de 2022, o anexo do [Despacho n.º 8367/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8367-2022-185836193), que designa para exercer as funções de técnica especialista do Gabinete Diana Braga Neves do Nascimento, procede-se à republicação integral deste anexo, que contém a respetiva nota curricular.
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 131, de 8 de julho de 2022, o anexo do [Despacho n.º 8367/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8367-2022-185836193), que designa para exercer as funções de técnica especialista do Gabinete [nome], procede-se à republicação integral deste anexo, que contém a respetiva nota curricular.
 
 14 de julho de 2022. - O Secretário de Estado da Conservação da Natureza e Florestas, João Paulo Marçal Lopes Catarino.
 
@@ -102,9 +104,9 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Dados biográficos:
 
-Nome: Diana Braga Neves do Nascimento.
+Nome: [nome].
 
-Data de nascimento: 26 de junho de 1986.
+Data de nascimento: [data].
 
 Habilitações académicas e formação mais relevante:
 

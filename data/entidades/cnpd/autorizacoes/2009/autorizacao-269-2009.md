@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14007
 title: Autorização da CNPD n.º 269/2009
 short_title: null
-summary: MARIA CELESTE RUELA AMADOR TAVARES DA FONSECA — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA CELESTE RUELA AMADOR TAVARES DA FONSECA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 4427/08
 AUTORIZAÇÃO N.° 269 /2009
-Maria Celeste Ruela Amador Tavares da Fonseca veio notificar o tratamento de videovigilância em funcionamento na sua propriedade.
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade.
 A responsável pelo tratamento declarou que as câmaras «recolhem imagem da porta de entrada e o mínimo indispensável do caminho público».
 Através da deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.º n°. 1 al. c) da Lei 67/98, de 26 de
@@ -102,8 +102,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 No entanto, não se autoriza a recolha de imagens na via pública, já que, tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade dos transeuntes. Assim sendo, a câmara deve ser recolocada de forma a não captar a via pública.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Maria Celeste Ruela Amador Tavares da
-Fonseca 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

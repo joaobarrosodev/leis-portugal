@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2419108:por
 title: Portaria n.º 890/2007
 short_title: null
-summary: Passagem à situação de reserva do TCOR PILAV 038732-A, Carlos Acácio Gonçalves Augusto
+summary: Passagem à situação de reserva do TCOR PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,8 +100,8 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de oficiais PILAV:
 
-TCOR PILAV Q 038732-A, Carlos Acácio Gonçalves Augusto, COFA.
+TCOR PILAV Q [número], [nome], COFA.
 
 Conta esta situação desde 1 de Setembro de 2007.
 
-3 de Setembro de 2007. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Américo Vilarinho Fernandes Alves, MGEN/PILAV.
+3 de Setembro de 2007. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

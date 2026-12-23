@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Edital n.º 83/2001 (2.ª série)
 
-Edital n.º 83/2001 (2.ª série). - Por despacho do presidente da Escola de Engenharia da Universidade do Minho de 12 de Janeiro de 2001, proferido por delegação de competência conferida pelo despacho RT-51/98, de 20 de Julho, publicado no Diário da República, 2.ª série, n.º 188, de 17 de Agosto de 1998, são designados, nos termos do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, para fazerem parte do júri para apreciação do pedido de reconhecimento de habilitações ao grau de mestre, requerido pelo licenciado Joaquim Francisco Monteiro Pinheiro Pinto Contreiras, os seguintes professores:
+Edital n.º 83/2001 (2.ª série). - Por despacho do presidente da Escola de Engenharia da Universidade do Minho de 12 de Janeiro de 2001, proferido por delegação de competência conferida pelo despacho RT-51/98, de 20 de Julho, publicado no Diário da República, 2.ª série, n.º 188, de 17 de Agosto de 1998, são designados, nos termos do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, para fazerem parte do júri para apreciação do pedido de reconhecimento de habilitações ao grau de mestre, requerido pelo licenciado [nome], os seguintes professores:
 
-Presidente - Doutor Pedro Nuno Ferreira Pinto Oliveira, professor associado do Departamento de Produção e Sistemas da Escola de Engenharia da Universidade do Minho.
+Presidente - Doutor [nome], professor associado do Departamento de Produção e Sistemas da Escola de Engenharia da Universidade do Minho.
 
 Vogais:
 
-Doutora Maria Teresa Sá Dias Vasconcelos, professora catedrática do Departamento de Química da Faculdade de Ciências da Universidade do Porto.
+Doutora [nome], professora catedrática do Departamento de Química da Faculdade de Ciências da Universidade do Porto.
 
-Doutor Alberto Sérgio Sá Rodrigues Miguel, professor auxiliar do Departamento de Produção e Sistemas da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor auxiliar do Departamento de Produção e Sistemas da Escola de Engenharia da Universidade do Minho.
 
 12 de Janeiro de 2001. - O Presidente, A. Guimarães Rodrigues.

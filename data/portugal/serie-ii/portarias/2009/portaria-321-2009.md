@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por portaria de 30 de Setembro de 2008 de S.Exa. o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente do Serviço de material e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 04147601, Pedro da Silva Monteiro - 14,57
+Tenente aluno [número], [nome] - 14,57
 
-Tenente aluno 10212501, Júlio Alexandre Couto Carilho - 13,38
+Tenente aluno [número], [nome] - 13,38
 
-Tenente aluno 07670299, Isabel Maria Abreu Madeira de Faria - 12,95
+Tenente aluno [número], [nome] - 12,95
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2006.
 

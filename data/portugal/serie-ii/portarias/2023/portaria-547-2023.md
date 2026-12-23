@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222882922:por
 title: Portaria n.º 547/2023
 short_title: null
-summary: Louva e concede a Medalha de Serviços Distintos, grau prata, ao Sargento-Chefe António José Couchinho Pina
+summary: Louva e concede a Medalha de Serviços Distintos, grau prata, ao Sargento-Chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria n.º 547/2023
 
-Louvo o 02452987, Sargento-Chefe de Cavalaria, António José Couchinho Pina, pela forma extremamente competente, zelosa, empenhada e profissional com que, nos últimos três anos, desempenhou as funções que lhe foram confiadas na Direção de Serviços de Comunicação e Relações Públicas, como coordenador da Fortaleza de São Julião da Barra.
+Louvo o [número], Sargento-Chefe de Cavalaria, [nome], pela forma extremamente competente, zelosa, empenhada e profissional com que, nos últimos três anos, desempenhou as funções que lhe foram confiadas na Direção de Serviços de Comunicação e Relações Públicas, como coordenador da Fortaleza de São Julião da Barra.
 
 Desde cedo se evidenciou pela sua capacidade de tomada de decisões e de antecipar desafios emergentes, apresentando constantemente propostas de solução e respetivas alternativas em resposta aos frequentes e elevado número de eventos, reuniões e receções que têm lugar na Fortaleza.
 
 Merecem especial relevo as suas capacidades nas relações humanas e institucionais, tendo-se assumido como elemento moderador e facilitador da elevada diversidade de serviços e pessoas que integram o funcionamento diário da Fortaleza. Persistente na sua preocupação com o bem-estar, com a melhoria das condições de trabalho e com a estabilidade dos seus colaboradores, estabeleceu relações de amizade e auxiliou aqueles que necessitaram do seu apoio, independentemente da sua categoria ou posição. Foi evidente o sentido de tutela e cuidado com que sempre lidou com os colaboradores civis e com os militares da guarda.
 
-O Sargento-Chefe António Pina possui uma invulgar dedicação pelo serviço, flexibilidade e capacidade de adaptação, espelhados na forma cuidada como assegurou as mudanças exigidas, que ocorreram com a devida serenidade, não sendo necessário recorrer a esforços adicionais da equipa que consigo serviu, nem ocorrido variações no nível exemplar de serviço prestado.
+O Sargento-Chefe [nome] possui uma invulgar dedicação pelo serviço, flexibilidade e capacidade de adaptação, espelhados na forma cuidada como assegurou as mudanças exigidas, que ocorreram com a devida serenidade, não sendo necessário recorrer a esforços adicionais da equipa que consigo serviu, nem ocorrido variações no nível exemplar de serviço prestado.
 
 Militar plenamente conhecedor da realidade da missão atribuída, proativo e energético, ultrapassou as dificuldades com que se deparou e respondeu de forma exemplar às diversas solicitações que lhe foram colocadas, quer pelo Ministério, quer por empresas ou organismos que requereram a cedência de espaços na Fortaleza de São Julião da Barra. Para tal, trabalhou em inúmeros eventos, relevando o seu inquestionável sentido de missão e de disponibilidade para o serviço.
 
 Revelando grande interesse pela Fortaleza de que era coordenador, garantiu um rigoroso cuidado pelo material afeto à mesma, incluindo a constante manutenção e conservação das instalações e dos espaços verdes, a catalogação e o acondicionamento de todo o espólio existente, contribuindo com o seu apurado rigor e diligência para a preservação desse valioso património nacional.
 
-Face ao anteriormente exposto, é de inteira justiça reconhecer publicamente as excecionais qualidades pessoais e virtudes militares do Sargento-Chefe António Pina, que o creditam como um militar de assinalável postura institucional, que sempre pautou a sua atuação pela afirmação constante de bem fazer, com elevados dotes de caráter, entre os quais se relevam o dever de tutela, a adaptabilidade, o espírito de sacrifício e a abnegação, devendo, por isso, os serviços por si prestados ser considerados extraordinários, relevantes e distintos que resultaram em honra e lustre para o Ministério da Defesa Nacional.
+Face ao anteriormente exposto, é de inteira justiça reconhecer publicamente as excecionais qualidades pessoais e virtudes militares do Sargento-Chefe [nome], que o creditam como um militar de assinalável postura institucional, que sempre pautou a sua atuação pela afirmação constante de bem fazer, com elevados dotes de caráter, entre os quais se relevam o dever de tutela, a adaptabilidade, o espírito de sacrifício e a abnegação, devendo, por isso, os serviços por si prestados ser considerados extraordinários, relevantes e distintos que resultaram em honra e lustre para o Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua atual redação, concedo a Medalha de Serviços Distintos, grau prata, ao 02452987, Sargento-Chefe de Cavalaria, António José Couchinho Pina.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua atual redação, concedo a Medalha de Serviços Distintos, grau prata, ao [número], Sargento-Chefe de Cavalaria, [nome].
 
 4 de outubro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

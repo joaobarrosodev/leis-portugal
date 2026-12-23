@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Por ter sido publicado com inexatidão o Despacho n.º 7139/2024, no Diário da 
 
 Onde se lê:
 
-"Isabel Maria Pedrosa Cordeiro Duarte Bastos, em regime de tempo parcial 30 % no período de 18/09/2023 a 16/02/2024;
+"[nome], em regime de tempo parcial 30 % no período de 18/09/2023 a 16/02/2024;
 
-Márcio João Carapinha Rosado Martins, em regime de tempo parcial 25 % no período de 18/09/2023 a 16/02/2024;
+[nome], em regime de tempo parcial 25 % no período de 18/09/2023 a 16/02/2024;
 
-Maria do Céu Lucas Estibeira, em regime de tempo parcial 25 % no período de 18/09/2023 a 16/02/2024;"
+[nome], em regime de tempo parcial 25 % no período de 18/09/2023 a 16/02/2024;"
 
 deve ler-se:
 
-"Isabel Maria Pedrosa Cordeiro Duarte Bastos, em regime de tempo parcial 30 % no período de 18/09/2023 a 16/02/2024;
+"[nome], em regime de tempo parcial 30 % no período de 18/09/2023 a 16/02/2024;
 
-Maria do Céu Lucas Estibeira, em regime de tempo parcial 25 % no período de 18/09/2023 a 16/02/2024;"
+[nome], em regime de tempo parcial 25 % no período de 18/09/2023 a 16/02/2024;"
 
 20 de agosto de 2024. - O Presidente, João Miguel Raimundo Peres Moutão.
 

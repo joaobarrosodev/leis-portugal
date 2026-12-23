@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 870/2001
 
-Deliberação n.º 870/2001. - Em sequência da deliberação n.º 9 do conselho directivo, que cria uma equipa de projecto para as lojas de solidariedade e segurança social, nos termos do artigo 43.º, n.º 2, do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Desembro, o conselho directivo do Instituto da Solidariedade e Segurança Social delibera designar responsável pelo fundo fixo das lojas de solidariedade e segurança social, a Dr.ª Patrícia Maria Nunes Rego, com efeitos a partir de 22 de Março de 2001.
+Deliberação n.º 870/2001. - Em sequência da deliberação n.º 9 do conselho directivo, que cria uma equipa de projecto para as lojas de solidariedade e segurança social, nos termos do artigo 43.º, n.º 2, do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Desembro, o conselho directivo do Instituto da Solidariedade e Segurança Social delibera designar responsável pelo fundo fixo das lojas de solidariedade e segurança social, a Dr.ª [nome], com efeitos a partir de 22 de Março de 2001.
 
 22 de Março de 2001. - O Conselho Directivo: (Assinaturas ilegíveis.)

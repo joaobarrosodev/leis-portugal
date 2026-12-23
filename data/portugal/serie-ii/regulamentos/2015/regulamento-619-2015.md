@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2498,7 +2500,7 @@ d) Fornecimento e colocação de painéis adicionais, por m2 ou fração - 12,44
 
 ###### Artigo 127.º-A — Visitas guiadas
 
-Por visitante em visita guiada ao Mosteiro de S. Dinis e S. Bernardo (Mosteiro de Odivelas), é devido o seguinte valor por hora - 1,50
+Por visitante em visita guiada ao Mosteiro de S. Dinis e [nome] (Mosteiro de Odivelas), é devido o seguinte valor por hora - 1,50
 
 ### CAPÍTULO III — Laboratório de acústica - Serviços técnicos
 
@@ -2548,7 +2550,7 @@ c) Odivelas: Um Mosteiro Cisterciense (Coleção Patrimónios) - 7,06
 
 d) Diálogo de Gerações (Coleção Patrimónios) - 7,06
 
-e) António Lino (1914-1996): Catálogo de exposição - 9,41
+e) [nome] (1914-1996): Catálogo de exposição - 9,41
 
 ### CAPÍTULO V — Consultório Veterinário Municipal e Médico-Veterinário Municipal
 
@@ -2776,7 +2778,7 @@ c) Sapatos Aquafitness - 9,90
 
 d) Fralda aquática - 8,90
 
-e) Calções Menino:
+e) [nome]:
 
 e.1) Bikini - 7,90
 

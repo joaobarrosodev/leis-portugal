@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,9 +152,9 @@ Pode candidatar-se a Utilizador das Hortas Urbanas qualquer Freguês, maior de i
 
 ###### Artigo 6.º — Atribuição das Hortas Urbanas
 
-1 - Aplicados os critérios de seleção, será aprovada a atribuição da Horta Urbana, pela Junta de Freguesia, mediante proposta do Presidente da Junta.
+1 - Aplicados os critérios de seleção, será aprovada a atribuição da [nome], pela Junta de Freguesia, mediante proposta do Presidente da Junta.
 
-2 - A atribuição, da Horta Urbana renova -se, por períodos anuais, termo do prazo de um ano sobre a data em que adquiriu a condição de Utilizador ou se renovou a atribuição da Horta Urbana
+2 - A atribuição, da [nome] renova -se, por períodos anuais, termo do prazo de um ano sobre a data em que adquiriu a condição de Utilizador ou se renovou a atribuição da [nome]
 
 ###### Artigo 7.º — Taxas
 
@@ -162,7 +164,7 @@ A taxa mensal devida pela ocupação das hortas urbanas é a prevista na Tabela 
 
 Os Utilizadores têm direito:
 
-a) A dispor de uma Horta Urbana de terreno cultivável, com aproximadamente 150 m², para a prática de agricultura;
+a) A dispor de uma [nome] de terreno cultivável, com aproximadamente 150 m², para a prática de agricultura;
 
 b) Ao uso comum de recursos, espaços e materiais, para a prática da atividade agrícola (sistemas de água);
 
@@ -256,7 +258,7 @@ CONTATO TELEFÓNICO: ___
 
 EMAIL:___
 
-JÁ É DETENTOR DE TALHÃO? SIM___ NÃO___
+JÁ É DETENTOR DE TALHÃO? [nome]___
 
 Declaro ter tomado conhecimento do Regulamento das Hortas Urbanas da União das Freguesias de Santa Vitória e Mombeja, assim como ser verdade toda a informação aqui prestada, disponibilizando-me a fazer prova documental, caso solicitada pelos serviços da Junta de Freguesia da União das Freguesias de Santa Vitória e Mombeja
 

@@ -4,7 +4,7 @@ id: pt:dre:2575136:por
 title: Deliberação n.º 1826/2007
 short_title: null
 summary: Transferência de quadro dos Serviços Sociais do Ministério do Trabalho e da Solidariedade Social para o Instituto
-  de Gestão Financeira da Segurança Social, I. P., do assistente administrativo principal Paulo Artur B. Sérvolo
+  de Gestão Financeira da Segurança Social, I. P., do assistente administrativo principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 1826/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 2 de Agosto de 2006, e do conselho directivo dos Serviços Sociais do Ministério do Trabalho e da Solidariedade Social, de 27 de Dezembro de 2006, é transferido para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Paulo Artur da Costa Brandão Sérvolo, assistente administrativo principal, do quadro de pessoal dos Serviços Sociais do Ministério do Trabalho e da Solidariedade Social, com efeitos a 1 de Setembro de 2007, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 2 de Agosto de 2006, e do conselho directivo dos Serviços Sociais do Ministério do Trabalho e da Solidariedade Social, de 27 de Dezembro de 2006, é transferido para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., [nome], assistente administrativo principal, do quadro de pessoal dos Serviços Sociais do Ministério do Trabalho e da Solidariedade Social, com efeitos a 1 de Setembro de 2007, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Agosto de 2007. - A Directora do Gabinete de Recursos Humanos, Isabel Grilo.

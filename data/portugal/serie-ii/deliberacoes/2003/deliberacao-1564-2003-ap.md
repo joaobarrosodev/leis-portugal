@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1564/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo e da Administração Regional de Saúde do Centro de 10 de Setembro e 9 de Outubro de 2003, respectivamente:
 
-Alcide de Paiva Pereira de Sousa Pinto, assistente administrativa principal do quadro da Sub-Região de Saúde de Lisboa, Centro de Saúde de São João - autorizada a transferência para idêntica categoria do quadro de pessoal da Sub-Região de Saúde de Viseu, Centro de Saúde de São Pedro do Sul.
+[nome], assistente administrativa principal do quadro da Sub-Região de Saúde de Lisboa, Centro de Saúde de São João - autorizada a transferência para idêntica categoria do quadro de pessoal da Sub-Região de Saúde de Viseu, Centro de Saúde de São Pedro do Sul.
 
 24 de Outubro de 2003. - O Coordenador, José Manuel Henriques Mota de Faria.

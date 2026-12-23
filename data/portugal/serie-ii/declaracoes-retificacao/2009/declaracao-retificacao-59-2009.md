@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 59/2009
 
-Por ter havido inexactidão no Despacho (extracto) n.º 24972/2008, publicado no Diário da República, 2.ª Série, n.º 194, de 07 de Outubro de 2008, a página 41377, onde se lê "... Maria Paula Gomes de Abreu Quadros ..." deve ler-se "... Maria Paula Quadros Gomes de Abreu ...".
+Por ter havido inexactidão no Despacho (extracto) n.º 24972/2008, publicado no Diário da República, 2.ª Série, n.º 194, de 07 de Outubro de 2008, a página [número], onde se lê "... [nome] ..." deve ler-se "... [nome] ...".
 
 28 de Novembro de 2008. - A Subdirectora-Geral, Julieta Nunes.

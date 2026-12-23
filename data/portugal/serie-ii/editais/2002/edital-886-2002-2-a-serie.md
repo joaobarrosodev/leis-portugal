@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,29 +98,29 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Diogo José Fernandes Homem de Lucena, professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
 
-Doutor António do Pranto Nogueira Leite, professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
 
-Doutor João Alberto Sousa Andrade, professor catedrático da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade de Coimbra.
 
-Doutor Nélson José dos Santos António, professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa;
+Doutor [nome], professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa;
 
-Doutor José Manuel Amado da Silva, professor catedrático da Universidade Autónoma de Lisboa.
+Doutor [nome], professor catedrático da Universidade Autónoma de Lisboa.
 
-Doutor João da Silva Ferreira, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Ricardo Manuel Simões Bayão Horta, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Luís António de Castro Valadares Tavares, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José Pedro da Silva Sucena Paiva, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José Manuel Nunes Salvador Tribolet, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Luís António Tadeu dos Santos Almeida, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Manuel Frederico Tojal de Valsassina Heitor, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

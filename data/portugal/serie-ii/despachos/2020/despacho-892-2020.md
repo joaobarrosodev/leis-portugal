@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ Nos termos do disposto no n.º 14 do artigo 3.º do [Decreto-Lei n.º 169-B/2019
 
 Assim, nos termos das disposições conjugadas do n.º 14 do artigo 3.º, do n.º 3 do artigo 9.º, do n.º 1 do artigo 11.º e do artigo 26.º do [Decreto-Lei n.º 169-B/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-b-2019-126869983), de 3 de dezembro, atento o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e nos artigos 109.º e 110.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, com a última redação dada pelo [Decreto-Lei n.º 170/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2019-126870686), de 4 de dezembro, delego:
 
-1 - No Secretário de Estado Adjunto, do Trabalho e da Formação Profissional, Miguel Filipe Pardal Cabrita, com a faculdade de subdelegação, no âmbito das orientações e aspetos estratégicos por mim definidos:
+1 - No Secretário de Estado Adjunto, do Trabalho e da Formação Profissional, [nome], com a faculdade de subdelegação, no âmbito das orientações e aspetos estratégicos por mim definidos:
 
 1.1 - As competências que por lei me são atribuídas, sem prejuízo de articulação com o meu gabinete, relativas aos seguintes serviços, organismos e estruturas, incluindo comissões, programas ou grupos de trabalho criados ou a criar no seu âmbito:
 
@@ -235,7 +237,7 @@ f) Centro de Relações Laborais;
 
 g) Fundação Inatel;
 
-h) Cooperativa António Sérgio para a Economia Social - Cooperativa de Interesse Público, de Responsabilidade Limitada.
+h) Cooperativa [nome] para a Economia Social - Cooperativa de Interesse Público, de Responsabilidade Limitada.
 
 6 - Delego, ainda, nos referidos Secretários de Estado, com a faculdade de subdelegação:
 

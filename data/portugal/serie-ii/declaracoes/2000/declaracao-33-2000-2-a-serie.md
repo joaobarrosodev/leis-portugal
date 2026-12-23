@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Declaração n.º 33/2000 (2.ª série). - Por ter sido publicado com inexactid�
 
 "Consultas de oftalmologia:
 
-Maria Noel Barradas Correia Freire Baptista - acordo denunciado com efeitos a partir de 31 de Agosto de 1999 - Rua do Estádio, lote A, 16, loja C, Quinta da Bela Vista, Albufeira."
+[nome] - acordo denunciado com efeitos a partir de 31 de Agosto de 1999 - Rua do Estádio, lote A, 16, loja C, Quinta da Bela Vista, Albufeira."
 
 deve ler-se:
 
 "Consultas de generalista:
 
-Maria Noel Barradas Correia Freire Baptista - acordo denunciado com efeitos a partir de 31 de Agosto de 1999 - Rua do Estádio, lote A, 16,loja C, Quinta da Bela Vista, Albufeira." e na p. 19 487, onde se lê:
+[nome] - acordo denunciado com efeitos a partir de 31 de Agosto de 1999 - Rua do Estádio, lote A, 16,loja C, Quinta da Bela Vista, Albufeira." e na p. 19 487, onde se lê:
 
 "Radiologia:
 
-Consultório de Radiodiagnóstico de Odivelas, Lda. - o acordo é extensivo ao exame de osteodensitometria - Rua de Amadeu Sousa Cardoso, 76-B, 1.º, direito, Odivelas.
+Consultório de Radiodiagnóstico de Odivelas, Lda. - o acordo é extensivo ao exame de osteodensitometria - Rua [morada], Odivelas.
 
-JG Imagiologia, Lda. - acordo denunciado com efeitos a partir de 1 de Julho de 1999 - Rua dos Moinhos, 76-B, 1.º, direito, Tomar."
+JG Imagiologia, Lda. - acordo denunciado com efeitos a partir de 1 de Julho de 1999 - Rua [morada], Tomar."
 
 deve ler-se:
 
 "Radiologia:
 
-Consultório de Radiodiagnóstico de Odivelas, Lda. - o acordo é extensivo ao exame de osteodensitometria - Rua de Amadeu Sousa Cardoso, 3, cave, Odivelas.
+Consultório de Radiodiagnóstico de Odivelas, Lda. - o acordo é extensivo ao exame de osteodensitometria - Rua [morada], Odivelas.
 
-I. G. Imagiologia Diagnóstico, Lda. - acordo denunciado com efeitos a partir de 1 de Julho de 1999 - Rua dos Moinhos, 76-B, 1.º, direito, Tomar."
+I. G. Imagiologia Diagnóstico, Lda. - acordo denunciado com efeitos a partir de 1 de Julho de 1999 - Rua [morada], Tomar."
 
 7 de Janeiro de 2000. - O Director-Geral, Adalberto Casais Ribeiro.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:874082031:por
 title: Deliberação n.º 997/2024
 short_title: null
-summary: Delega o Conselho Administrativo do Tribunal Constitucional no Presidente, Conselheiro José João Abrantes, com faculdade
-  de subdelegação no Secretário-Geral, Dr. Victor Mendes, as competências para autorizar o pagamento de várias despesas.
+summary: Delega o Conselho Administrativo do Tribunal Constitucional no Presidente, Conselheiro [nome], com faculdade de subdelegação
+  no Secretário-Geral, Dr. [nome], as competências para autorizar o pagamento de várias despesas.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 997/2024
 
-Torna-se público que, nos termos conjugados da alínea b) do n.º 2 do artigo 47.º-D da Lei n.º 28/82, de 15 de novembro, na sua redação atual, e dos artigos 44.º, n.os 1 e 4, e 46.º, n.º 1, do Código do Procedimento Administrativo, o Conselho Administrativo do Tribunal Constitucional, reunido em 4 de junho de 2024, deliberou delegar no Presidente, Conselheiro José João Abrantes, com faculdade de subdelegação no Secretário-Geral, Dr. Victor Mendes, as competências para autorizar o pagamento de despesas até ao limite de € 150.000,00 (cento e cinquenta mil euros), bem como as competências para autorizar o pagamento das despesas mensais com vencimentos. Mais deliberou ratificar os atos entretanto praticados em matéria de autorização de pagamento de despesas, incluindo despesas com vencimentos, pelo Presidente e pelo Secretário-Geral.
+Torna-se público que, nos termos conjugados da alínea b) do n.º 2 do artigo 47.º-D da Lei n.º 28/82, de 15 de novembro, na sua redação atual, e dos artigos 44.º, n.os 1 e 4, e 46.º, n.º 1, do Código do Procedimento Administrativo, o Conselho Administrativo do Tribunal Constitucional, reunido em 4 de junho de 2024, deliberou delegar no Presidente, Conselheiro José João Abrantes, com faculdade de subdelegação no Secretário-Geral, Dr. [nome], as competências para autorizar o pagamento de despesas até ao limite de € 150.000,00 (cento e cinquenta mil euros), bem como as competências para autorizar o pagamento das despesas mensais com vencimentos. Mais deliberou ratificar os atos entretanto praticados em matéria de autorização de pagamento de despesas, incluindo despesas com vencimentos, pelo Presidente e pelo Secretário-Geral.
 
 3 de julho de 2024. - O Presidente do Tribunal Constitucional, José João Abrantes.
 

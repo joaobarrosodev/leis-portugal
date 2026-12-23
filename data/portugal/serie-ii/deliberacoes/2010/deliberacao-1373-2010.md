@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Nos termos do Regulamento interno aprovado pela deliberação n.º 3/CD/2010, de 28 de Junho, o Conselho Directivo, por Deliberação n.º 4/CD/2010, designou, por um ano, com efeitos a 1 de Julho de 2010, a nomeação das seguintes chefias das equipas multidisciplinares:
 
-a) Maria Helena Rato, com estatuto remuneratório equiparado a directora de serviços para a Unidade de Investigação e Consultoria;
+a) [nome], com estatuto remuneratório equiparado a directora de serviços para a Unidade de Investigação e Consultoria;
 
-b) Lúcia Maria Esaguy de Almeida Simões, com estatuto remuneratório equiparado a directora de serviços para a Unidade de Formação Inicial;
+b) [nome], com estatuto remuneratório equiparado a directora de serviços para a Unidade de Formação Inicial;
 
-c) José França Martins, com estatuto remuneratório equiparado a chefe de divisão para a Unidade de Cooperação para o Desenvolvimento;
+c) [nome], com estatuto remuneratório equiparado a chefe de divisão para a Unidade de Cooperação para o Desenvolvimento;
 
-d) Maria Teresa Salis Gomes, com estatuto remuneratório equiparado a director de serviços para a Unidade de Inovação Pedagógica;
+d) [nome], com estatuto remuneratório equiparado a director de serviços para a Unidade de Inovação Pedagógica;
 
-e) Maria Cristina Osório Steiger Garção, com estatuto remuneratório equiparado a chefe de divisão para a Unidade de Formação de Dirigentes;
+e) [nome], com estatuto remuneratório equiparado a chefe de divisão para a Unidade de Formação de Dirigentes;
 
-f) Maria Teresa Campelo Bairrão Oleiro com estatuto remuneratório equiparado a director de serviços para a Unidade de Formação em Gestão e Administração Pública;
+f) [nome] com estatuto remuneratório equiparado a director de serviços para a Unidade de Formação em Gestão e Administração Pública;
 
-g) Marina da Conceição Vieira Pereira, com estatuto remuneratório equiparado a director de serviços para a Unidade de Formação em Sistemas e Tecnologias;
+g) [nome], com estatuto remuneratório equiparado a director de serviços para a Unidade de Formação em Sistemas e Tecnologias;
 
 Através da Deliberação n.º 4/CD/2010, o Conselho Directivo, prorrogou as nomeações constantes da Deliberação n.º 2397/2009 publicada no Diário da República 2.º série n.º 158, de 17 de Agosto de 2009, para o período entre 1 de Abril de 2010 e 30 de Junho de 2010
 
-Data: 26 de Julho de 2010. - Nome: Francisco Ventura Ramos, Cargo: Presidente do Conselho Directivo.
+Data: 26 de Julho de 2010. - Nome: [nome]: Presidente do Conselho Directivo.
 
 203545568

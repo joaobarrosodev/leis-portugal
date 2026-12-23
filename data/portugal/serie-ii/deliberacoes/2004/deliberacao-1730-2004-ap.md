@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1730/2004 - AP. - Por despacho de 5 de Julho de 2004 do Secretário de Estado Adjunto do Ministro da Saúde:
 
-Maria Esmeralda Covas Amador, assistente eventual de clínica geral - autorizada a recolocação em regime de contrato administrativo de provimento, ao abrigo do n.º 6 do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, na Sub-Região de Saúde de Setúbal, Centro de Saúde de Amora, com efeitos a partir de 1 de Agosto de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente eventual de clínica geral - autorizada a recolocação em regime de contrato administrativo de provimento, ao abrigo do n.º 6 do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, na Sub-Região de Saúde de Setúbal, Centro de Saúde de Amora, com efeitos a partir de 1 de Agosto de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Agosto de 2004. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro da Silva.

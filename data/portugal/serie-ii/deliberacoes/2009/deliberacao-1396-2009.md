@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:812456:por
 title: Deliberação n.º 1396/2009
 short_title: null
-summary: Acumulação de funções privadas da Dra. Marta Maria de Carvalho da Costa
+summary: Acumulação de funções privadas da Dra. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1396/2009
 
-Por deliberação do Conselho de administração do Centro Hospitalar do Barlavento Algarvio, de 19 de Março de 2009, Marta Maria de Carvalho Da Costa Amado, Interna do Internato Médico de Pediatria, foi autorizada a exercer funções no Instituto Piaget de Silves, em regime de acumulação de funções, com horário de trabalho de 2 a 4 horas semanais, ao abrigo do [Decreto-Lei n.º 203/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2004-480703) de 18/08 (Internatos Médicos), com as devidas alterações dadas pelo [Decreto-Lei n.º 45/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2009-602072) de 13/02.
+Por deliberação do Conselho de administração do Centro Hospitalar do Barlavento Algarvio, de 19 de Março de 2009, [nome], Interna do Internato Médico de Pediatria, foi autorizada a exercer funções no Instituto Piaget de Silves, em regime de acumulação de funções, com horário de trabalho de 2 a 4 horas semanais, ao abrigo do [Decreto-Lei n.º 203/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2004-480703) de 18/08 (Internatos Médicos), com as devidas alterações dadas pelo [Decreto-Lei n.º 45/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2009-602072) de 13/02.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

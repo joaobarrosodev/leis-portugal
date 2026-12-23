@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:943799448:por
 title: Despacho (extrato) n.º 12881/2025
 short_title: null
-summary: Nomeação na categoria de agente principal do agente M/154477 Pedro Miguel Santos Costa.
+summary: Nomeação na categoria de agente principal do agente M/[número] [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 12881/2025
 
-Por despacho de 20-10-2025, de Sua Exa o Diretor Nacional e por terem cessado os motivos que levaram à suspensão da promoção, é nomeado, na sequência do Concurso n.º 01/2024, na categoria de Agente Principal, o Agente M/154477 Pedro Miguel Santos Costa, do Comando Metropolitano de Lisboa, ocupando o seu lugar n.º 293, na lista de classificação final, com antiguidade reportada a 21-05-2024 e efeitos remuneratórios a 22-06-2024.
+Por despacho de 20-10-2025, de Sua Exa o Diretor Nacional e por terem cessado os motivos que levaram à suspensão da promoção, é nomeado, na sequência do Concurso n.º 01/2024, na categoria de Agente Principal, o Agente M/[número] [nome], do Comando Metropolitano de Lisboa, ocupando o seu lugar n.º 293, na lista de classificação final, com antiguidade reportada a 21-05-2024 e efeitos remuneratórios a 22-06-2024.
 
 23-10-2025. - O Diretor do DRH, Luís Filipe Jorge de Almeida Guerra, superintendente.
 

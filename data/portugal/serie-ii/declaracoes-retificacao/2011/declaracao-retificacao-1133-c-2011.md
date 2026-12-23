@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ São elegíveis candidaturas de âmbito regional que visem prosseguir os objecti
 
 3 - As candidaturas já apresentadas no âmbito do aviso n.º 1170/2011 valem para todos os efeitos, devendo, no entanto, os proponentes de candidaturas já apresentadas, no prazo referido no número anterior, confirmar se a candidatura se mantém para o âmbito regional correspondente à área de actuação da CCDR Centro, de acordo com o n.º 2.
 
-4 - A confirmação referida no número anterior deve ser feita para o e-mail tgrmaisinfo@apambiente.pt.
+4 - A confirmação referida no número anterior deve ser feita para o e-mail [número].
 
 5 - É suspenso o prazo de análise de candidaturas estipulado no n.º 11 do aviso n.º 1170/2011 e fixado novo prazo 30 dias úteis contados do último dia para apresentação de candidaturas.
 

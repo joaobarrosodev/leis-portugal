@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 435/2002 - AP. - Por despachos do conselho de administração do Hospital de Santa Marta de 6 de Junho de 2001 e do conselho de administração do Hospital de Nossa Senhora do Rosário - Barreiro de 19 de Julho de 2001:
 
-Dr.ª Maria Susana Barbosa Martins, assistente eventual de cardiologia do Hospital de Nossa Senhora do Rosário - Barreiro - autorizada a acumular idênticas funções, na base das doze horas semanais, no Hospital de Santa Marta, com efeitos a partir de 1 de Outubro de 2001. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assistente eventual de cardiologia do Hospital de Nossa Senhora do Rosário - Barreiro - autorizada a acumular idênticas funções, na base das doze horas semanais, no Hospital de Santa Marta, com efeitos a partir de 1 de Outubro de 2001. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 18 de Janeiro de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

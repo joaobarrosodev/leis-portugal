@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,9 +111,9 @@ Da estrutura flexível do Instituto, aprovada em Anexo à [Deliberação n.º 10
 
 A Divisão de Políticas de Educação, Projetos e Inovação, tem, entre outras, competências na coordenação territorial e na monitorização da execução das políticas públicas de educação e formação, na cooperação e na coordenação territorial entre os serviços da administração central, os municípios, as comunidades intermunicipais, na conceção e implementação de programas de capacitação, de transferência de conhecimento e de valorização económica e social do conhecimento, potenciando sinergias dos recursos existentes e contribuindo para o reforço da massa critica regional, pelo que se reveste da maior importância dotar esta, com o necessário e adequado dirigente intermédio de 2.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa à Mestre em Filosofia da Educação e Pós-graduada em Educação Especial (domínio emocional) e em Estudos Avançados em Políticas de Administração e Gestão Escolar, Maria José Duarte Rodrigues Coelho Antunes, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Políticas de Educação, Projetos e Inovação, da Unidade de Educação deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa à Mestre em Filosofia da Educação e Pós-graduada em Educação Especial (domínio emocional) e em Estudos Avançados em Políticas de Administração e Gestão Escolar, [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Políticas de Educação, Projetos e Inovação, da Unidade de Educação deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Políticas de Educação, Projetos e Inovação, da Unidade de Educação, depois de ponderado o curriculum e desempenho da Mestre em Filosofia da Educação e Pós-graduada em Educação Especial (domínio emocional) pelo Instituto Superior de Educação e do Trabalho, e em Estudos Avançados em Políticas de Administração e Gestão Escolar pelo ISCTE- Instituto Universitário de Lisboa, Maria José Duarte Rodrigues Coelho Antunes, o Conselho Diretivo, em reunião de 17 de novembro de 2026, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Políticas de Educação, Projetos e Inovação, da Unidade de Educação, depois de ponderado o curriculum e desempenho da Mestre em Filosofia da Educação e Pós-graduada em Educação Especial (domínio emocional) pelo Instituto Superior de Educação e do Trabalho, e em Estudos Avançados em Políticas de Administração e Gestão Escolar pelo ISCTE- Instituto Universitário de Lisboa, [nome], o Conselho Diretivo, em reunião de 17 de novembro de 2026, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
 
 A presente nomeação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 

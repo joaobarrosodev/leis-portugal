@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Contrato de prestação de serviços com o IEP - Instituto Electrónico Portugu�
 
 Inspecção periódica a elevadores
 
-A 22 de Julho de 2004, nos Paços do Município de Carrazeda de Ansiães, e na Secção Administrativa de Fomento Municipal, compareceram comigo, Manuel João Ferreiro, técnico superior de 2.ª classe, na qualidade de oficial público da Câmara Municipal de Carrazeda de Ansiães, Eugénio Rodrigo Cardoso de Castro, na qualidade de presidente da Câmara Municipal de Carrazeda de Ansiães, com poderes para intervir neste contrato, conforme artigo 68.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), 18 de Setembro, e figurando neste acto como primeiro outorgante, e como segundo outorgante Armando Manuel da Silva Lima, filho de Armando Gonçalves Lima e de Rosa Cândida da Silva, de nacionalidade portuguesa, no estado civil de casado, natural da freguesia e concelho da Póvoa do Varzim, residente na Rua de Fernando Lopes Graça, 53, rés-do-chão, direito, Porto, portador do bilhete de identidade n.º 1913103, emitido em 5 de Julho de 2000, que outorga neste contrato na qualidade de representante legal do IEP - Instituto Electrónico Português, com poderes conferidos para o acto, conforme procuração lavrada no 2.º Cartório Notarial de Santa Maria da Feira, é celebrado contrato de prestação de serviços, o qual será regido pelas disposições legais aplicáveis, designadamente o disposto no [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro, pelas cláusulas contratuais seguintes, que ambas as partes se obrigam a cumprir e respeitar:
+A 22 de Julho de 2004, nos Paços do Município de Carrazeda de Ansiães, e na Secção Administrativa de Fomento Municipal, compareceram comigo, [nome], técnico superior de 2.ª classe, na qualidade de oficial público da Câmara Municipal de Carrazeda de Ansiães, Eugénio Rodrigo Cardoso de Castro, na qualidade de presidente da Câmara Municipal de Carrazeda de Ansiães, com poderes para intervir neste contrato, conforme artigo 68.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), 18 de Setembro, e figurando neste acto como primeiro outorgante, e como segundo outorgante [nome], filho de [nome], de nacionalidade portuguesa, no estado civil de casado, natural da freguesia e concelho da Póvoa do Varzim, residente na [morada], portador do bilhete de identidade n.º [número], emitido em [número], que outorga neste contrato na qualidade de representante legal do IEP - Instituto Electrónico Português, com poderes conferidos para o acto, conforme procuração lavrada no 2.º Cartório Notarial de Santa Maria da Feira, é celebrado contrato de prestação de serviços, o qual será regido pelas disposições legais aplicáveis, designadamente o disposto no [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro, pelas cláusulas contratuais seguintes, que ambas as partes se obrigam a cumprir e respeitar:
 
 Cláusula 1.ª
 
@@ -212,4 +214,4 @@ Vigência, revisão, denúncia e rescisão do contrato
 
 Cláusula 12.ª
 
-O presente contrato foi lido em voz alta, na presença simultânea de todos os intervenientes, e explicado o seu conteúdo e efeitos, na forma legal, e vai ser assinado pelos outorgantes pela ordem que foram mencionados e também por mim, Manuel João Ferreira, na qualidade já referida.
+O presente contrato foi lido em voz alta, na presença simultânea de todos os intervenientes, e explicado o seu conteúdo e efeitos, na forma legal, e vai ser assinado pelos outorgantes pela ordem que foram mencionados e também por mim, [nome], na qualidade já referida.

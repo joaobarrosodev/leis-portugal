@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,63 +88,63 @@ Deliberação n.º 1064/2004. - Por deliberação do conselho de administração
 
 1 de Agosto de 2004:
 
-Enfermeira-chefe Maria Amélia Dias Ferreira.
+Enfermeira-chefe [nome].
 
 Enfermeiros especialistas:
 
-Margarida Maria Pereira Silva Cardoso.
+[nome].
 
-Maria Alice Correia Santos Cardoso Martins.
+[nome].
 
-Renato António Gomes Pinto.
+[nome].
 
 Enfermeiros graduados:
 
-Anabela Silva Guedes Coelho.
+[nome].
 
-Cecília Conceição Afonso Arieira.
+[nome].
 
-Etelberta Conceição Dores Nascimento Costa.
+[nome].
 
-Fausto Manuel Gouveia Ferreira.
+[nome].
 
-José António Sá Pinto Barros.
+[nome].
 
-Maria Eduarda Alves Pereira.
+[nome].
 
-Maria Emília Leite Araújo.
+[nome].
 
-Maria Judite Rodrigues Vidal.
+[nome].
 
-Maria Lúcia Machado Monteiro.
+[nome].
 
-Maria Manuela Martins Canavarro.
+[nome].
 
-Rogério Luís Sampaio.
+[nome].
 
-Sandra Adélia Santos Ferreira.
+[nome].
 
-Sandra Cristina Carvalho Lopes Castro Ferreira.
+[nome].
 
-Valdemar Gonçalves Mendes.
+[nome].
 
 2 de Agosto de 2004:
 
 Enfermeira graduada:
 
-Maria Helena Silva Figueiredo Gomes Marques Freitas.
+[nome].
 
-Rosalina Rodrigues Fernandes Silva.
+[nome].
 
 4 de Agosto de 2004:
 
-Enfermeira-chefe Maria Conceição Marques Ferreira.
+Enfermeira-chefe [nome].
 
 Enfermeiras graduadas:
 
-Isabel Maria Sousa Alves Pereira.
+[nome].
 
-Maria Helena Campo Branco.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

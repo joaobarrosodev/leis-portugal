@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 854/2004 - AP. - Por deliberação do conselho de administração de 22 de Março de 2004:
 
-Cláudia Cristina Pereira Agostinho Sousa Costa - nomeada assistente de gastrenterologia, em regime de trabalho de dedicação exclusiva, com efeitos a 1 de Abril de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada assistente de gastrenterologia, em regime de trabalho de dedicação exclusiva, com efeitos a 1 de Abril de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Abril de 2004. - O Vogal Executivo do Conselho de Administração, Luís António Castanheira Nunes.

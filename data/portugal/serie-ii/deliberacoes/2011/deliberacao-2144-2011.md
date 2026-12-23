@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,10 +102,10 @@ validation:
 
 Considerando o disposto no artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, que aprova o Regime Jurídico das Instituições de Ensino Superior, e no artigo 37.º dos Estatutos da Universidade Técnica de Lisboa, homologados pelo [Despacho Normativo n.º 57/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/57-2008-1489835), de 28 de Outubro, publicados no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2008, o Conselho de Gestão, delibera, nos termos e para os efeitos previstos nos artigos 35.º a 41.º do Código do Procedimento Administrativo:
 
-1 - Delegar, com faculdade de subdelegação no Administrador dos Serviços de Administração e Acção Social da Universidade Técnica de Lisboa, Dr. Manuel Inácio da Silva Pinheiro, a competência para autorizar despesas até aos montantes previstos no artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, para o cargo de Director-Geral, em vigor por força da alínea f) do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, que aprovou o Código dos Contratos Públicos;
+1 - Delegar, com faculdade de subdelegação no Administrador dos Serviços de Administração e Acção Social da Universidade Técnica de Lisboa, Dr. [nome], a competência para autorizar despesas até aos montantes previstos no artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, para o cargo de Director-Geral, em vigor por força da alínea f) do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, que aprovou o Código dos Contratos Públicos;
 
 2 - Considerarem-se ratificados todos os actos entretanto praticados pelo Administrador dos Serviços de Administração e Acção Social abrangidos pela presente deliberação, desde 28 de Setembro de 2011.
 
-25 de Outubro de 2011. - O Conselho de Gestão: Helena Pereira, Reitora - Manuel Pinheiro, Administrador - Maria José Cunha, Coordenadora do Departamento de Planeamento e Documentação - Hermínio Ribeiro, Coordenador do Departamento de Gestão de Recursos Financeiros.
+25 de Outubro de 2011. - O Conselho de Gestão: Helena Pereira, Reitora - [nome], Administrador - [nome], Coordenadora do Departamento de Planeamento e Documentação - [nome], Coordenador do Departamento de Gestão de Recursos Financeiros.
 
 205321881

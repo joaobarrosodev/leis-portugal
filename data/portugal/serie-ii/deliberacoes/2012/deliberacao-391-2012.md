@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,52 +96,12 @@ Considerando que no mapa de pessoal da AMTL se encontra vago o lugar de Diretor 
 
 Considerando a deliberação do Conselho Executivo de 7 de junho de 2011;
 
-Foi nomeado em regime de substituição e por urgente conveniência de serviço, ao abrigo do disposto conjugadamente nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o técnico superior da carreira técnica superior do mapa de pessoal da REFER, que reúne os requisitos legais e é detentor de aptidão técnica para o exercício de funções de direção, coordenação e controlo, o mestre José Carlos Queiroz Pinheiro Henriques, no cargo de Diretor de Planeamento, Coordenação e Inovação com efeitos a 20 de junho de 2011.
+Foi nomeado em regime de substituição e por urgente conveniência de serviço, ao abrigo do disposto conjugadamente nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o técnico superior da carreira técnica superior do mapa de pessoal da REFER, que reúne os requisitos legais e é detentor de aptidão técnica para o exercício de funções de direção, coordenação e controlo, o mestre [nome], no cargo de Diretor de Planeamento, Coordenação e Inovação com efeitos a 20 de junho de 2011.
 
 7 de março de 2012. - Pelo Conselho Executivo, o Presidente, Germano Farias Martins.
 
 Nota Curricular
 
-I - Elementos de identificação:
-
-Nome: José Carlos Queiroz Pinheiro Henriques.
-
-Data de Nascimento: 15 de setembro de 1948
-
-II - Formação académica: Curso superior de Finanças do Instituto Superior de Ciências Económicas e Financeiras da Universidade Técnica de Lisboa; Mestre em Transportes pelo Instituto Superior Técnico (IST) da Universidade Técnica de Lisboa.
-
-III - Experiência Profissional:
-
-Desde junho de 2011 - Diretor de serviços de Planeamento, Coordenação e Inovação da AMTL - Autoridade Metropolitana de Transportes de Lisboa;
-
-2010-2011 - Assessor no Gabinete do Secretário de Estado dos Transportes;
-
-2007-2010 - Diretor do Gabinete de Planeamento Estratégico e Relações Internacionais do MOPTC;
-
-2006-2007 - Presidente do grupo técnico para o estudo do sistema de mobilidade do Algarve, nomeado por despacho da Secretária de Estado dos Transportes;
-
-2005-2007 - Técnico superior da REFER - Rede Ferroviária Nacional, E. P., prestando serviço na Direção de Planeamento Estratégico;
-
-1997-2005 - Vogal do Conselho de Administração da FERBRITAS - Empreendimentos Industriais e Comerciais, S. A;
-
-1988-1997 - Administrador da PERFORM - Projetos e Estudos de Organização e Desenvolvimento, S. A.;
-
-1997-1997 - Diretor técnico da PERFEX - Projetos e Estudos de Transportes e Desenvolvimento, A. C. E.;
-
-1996-1997 - Vogal da Comissão de Acompanhamento do Metro do Porto, nomeada pelo Governo através do Ministério do Equipamento;
-
-1996-1997 - Vogal da comissão organizadora da CP - Empresa de Transportes Ferroviários, E. P., nomeação pelo Despacho n.º 120/96, do Ministro do Equipamento, do Planeamento e da Administração do Território;
-
-1976-1991 - Técnico superior da Rodoviária Nacional, E. P.;
-
-1975-1976 - Elemento da comissão administrativa da empresa de transportes rodoviários João Belo;
-
-1975-1975 - Técnico de 1.ª classe na Direção de Serviços de Planeamento e Estudos da Direção-Geral da Marinha de Comércio;
-
-1972-1975 - Técnico de 2.ª classe na Divisão de Estudos Económicos da Direção-Geral dos Transportes Terrestres;
-
-1970-1971 - Técnico auxiliar no Gabinete de Estudos e Planeamento dos Transportes Terrestres;
-
-1970-1970 - Técnico auxiliar no Fundo de Desenvolvimento da Mão-de-Obra.
+[…]
 
 205840224

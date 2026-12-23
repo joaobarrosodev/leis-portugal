@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,21 +112,21 @@ Data da decisão ... Beneficiário ... Montante
 
 3-7-2000 ... CONFAP - Confederação Nacional das Associações Pais ... 7 022 000$00
 
-10-7-200 ... 0CUPAV - Centro Universitário Padre António Vieira ... 3 526 000$00
+10-7-200 ... 0CUPAV - Centro Universitário [nome] ... 3 526 000$00
 
-27-7-2000 ... Associação Amigos da Fundação Internacional Yehudi Menuhin ... 6 700 000$00
+27-7-2000 ... Associação Amigos da Fundação Internacional [nome] ... 6 700 000$00
 
 28-7-2000 ... Associação Belgais: Escola Dramática da Música e das Outras Artes ... 20 000 000$00
 
-28-7-2000 ... Fundação Mário Soares ... 45 000 000$00
+28-7-2000 ... Fundação [nome] ... 45 000 000$00
 
 8-8-2000 ... Fundação da Escola Portuguesa de Macau ... 85 500 000$00
 
 29-9-2000 ... CONFAP - Confederação Nacional das Associações Pais ... 7 022 000$00
 
-29-9-2000 ... CUPAV - Centro Universitário Padre António Vieira ... 3 526 000$00
+29-9-2000 ... CUPAV - Centro Universitário [nome] ... 3 526 000$00
 
-31-9-2000 ... Viana da Motta International Músic Fundation Inc. ... 20 300 807$00
+31-9-2000 ... Viana da Motta International [nome]. ... 20 300 807$00
 
 20-10-2000 ... Associação Belgais - Escola Dramática da Música e das Outras Artes ... 15 000 000$00
 
@@ -132,13 +134,13 @@ Data da decisão ... Beneficiário ... Montante
 
 4-12-2000 ... CONFAP - Confederação Nacional das Associações Pais ... 7 022 000$00
 
-4-12-2000 ... CUPAV - Centro Universitário Padre António Vieira ... 3 526 000$00
+4-12-2000 ... CUPAV - Centro Universitário [nome] ... 3 526 000$00
 
-12-12-2000 ... Fundação Mário Soares ... 15 000 000$00
+12-12-2000 ... Fundação [nome] ... 15 000 000$00
 
-18-12-2000 ... Viana da Motta International Músic Fundation Inc. ... 14 882 581$00
+18-12-2000 ... Viana da Motta International [nome]. ... 14 882 581$00
 
-18-12-2000 ... Associação Amigos da Fundação Internacional Yehudi Menuhin ... 5 000 000$00
+18-12-2000 ... Associação Amigos da Fundação Internacional [nome] ... 5 000 000$00
 
 29-12-2000 ... Reitoria da Universidade de Lisboa ... 2 800 000$00
 
@@ -234,11 +236,11 @@ Escola Portuguesa de Luanda ......... 74 650 002$00
 
 Escola Portuguesa de São Tomé ........ 3 840 000$00
 
-Escola Portuguesa de Cabora Bassa .... 6 775 998$00
+Escola Portuguesa de [nome] .... 6 775 998$00
 
 Escola Portuguesa de Roma ............ 4 435 002$00
 
-Instituto Diocesano João Paulo II ... 17 350 000$00
+Instituto Diocesano [nome] II ... 17 350 000$00
 
 Observação. - A entidade decisora foi o director do Departamento, nos termos do n.º 6 do mapa II anexo ao [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro.
 
@@ -322,7 +324,7 @@ Contratos de patrocínio
 
 Beneficiário ... Montante
 
-Academia Música Oliveira Azeméi ... 21 836 445$00
+Academia Música [nome] ... 21 836 445$00
 
 Academia Música Paços de Brandão ... 20 298 868$00
 
@@ -338,27 +340,27 @@ Esc. Música Castelo de Paiva ... 19 153 765$00
 
 Escola de Música de Fornos ... 13 122 945$00
 
-Academia Música V. Moreira de Sá ... 7 267 053$00
+Academia Música [nome] ... 7 267 053$00
 
 Academia de Música de Barcelos ... 24 552 823$00
 
-Academia José Atalaya ... 4 922 814$00
+Academia [nome] ... 4 922 814$00
 
 Academia Música As. Cult. Mus. Lousada ... 12 606 25$00
 
 Academia Musical Vilar do Paraíso ... 32 034 779$00
 
-Academia Mús. Félix da Marinha ... 3 248 949$00
+Academia Mús. [nome] ... 3 248 949$00
 
 Academia de Música de Paredes ... 11 286 291$00
 
-Academia de Música de S. Pio X ... 31 735 970$00
+Academia de Música de [nome] X ... 31 735 970$00
 
 Centro Cult. Mus. Caldas Saúde ... 53 224 610$00
 
 Conservatório Regional de Gaia ... 33 315 182$00
 
-Curso de Música Silva Monteiro ... 29 358 460$00
+Curso de Música [nome] ... 29 358 460$00
 
 Escola de Mus. Leça da Palmeira ... 6 117 288$00
 
@@ -374,7 +376,7 @@ Escola de Música do Porto ... 3 027 568$00
 
 Instituto das Artes e da Imagem ... 16 013 955$00
 
-Academia de Música Fernandes Fão ... 7 534 476$00
+Academia de Música [nome] ... 7 534 476$00
 
 Academia de Mús. Viana do Castelo ... 30 912 575$00
 
@@ -386,7 +388,7 @@ Contratos de cooperação - Colégios
 
 Beneficiário ... Montante
 
-Ext. Ana Sullivan ... 41 689 792$00
+Ext. [nome] ... 41 689 792$00
 
 Escola Red. Pedag. das Antas ... 20 702 324$00
 
@@ -438,17 +440,17 @@ Beneficiário ... Montante
 
 Academia de Música e Dança do Fundão ......................... 19 162 443$00
 
-Centro de Cultura Pedro Álvares Cabral ....................... 13 443 089$00
+Centro de Cultura [nome] ....................... 13 443 089$00
 
 Centro Estudos Educativos de Ançã ........................... 175 744 247$00
 
 Colégio Cidade Roda ......................................... 126 889 123$00
 
-Colégio Conciliar Maria Imaculada ........................... 122 348 524$00
+Colégio Conciliar [nome] ........................... 122 348 524$00
 
-Colégio D. José I ........................................... 135 162 760$00
+Colégio [nome] I ........................................... 135 162 760$00
 
-Colégio da Imaculada Conceição, Cernache .................... 239 103 854$00
+Colégio da [nome], Cernache .................... 239 103 854$00
 
 Colégio da Rainha Santa Isabel .............................. 122 941 208$00
 
@@ -466,13 +468,13 @@ Colégio de S. Martinho ...................................... 132 168 539$00
 
 Colégio de S. Teotónio ...................................... 117 981 169$00
 
-Colégio Dinis de Melo ....................................... 186 203 073$00
+Colégio [nome] ....................................... 186 203 073$00
 
-Colégio Dr. Luís Pereira da Costa ........................... 289 369 323$00
+Colégio Dr. Luís [nome] ........................... 289 369 323$00
 
-Colégio Imaculada Conceição, Viseu ........................... 49 366 184$00
+Colégio [nome], Viseu ........................... 49 366 184$00
 
-Colégio João de Barros ...................................... 211 584 052$00
+Colégio [nome] ...................................... 211 584 052$00
 
 Colégio Nossa Senhora da Apresentação ....................... 533 324 399$00
 
@@ -480,15 +482,15 @@ Colégio Nossa Senhora da Assunção ........................... 180 458 536$00
 
 Colégio Nossa Senhora de Fátima, Leiria ...................... 84 933 174$00
 
-Colégio Salesiano S. João Bosco .............................. 71 202 365$00
+Colégio [nome] .............................. 71 202 365$00
 
 Colégio Senhor dos Milagres ................................. 113 064 203$00
 
-Conservatório de Música David de Sousa ....................... 28 027 305$00
+[nome] ....................... 28 027 305$00
 
-Conservatório de Música de Águeda ............................ 10 939 870$00
+[nome] ............................ 10 939 870$00
 
-Conservatório de Música de Seia Collegium Musicum ............. 6 297 250$00
+[nome] ............. 6 297 250$00
 
 Conservatório Regional de Castelo Branco ..................... 34 987 974$00
 
@@ -496,7 +498,7 @@ Conservatório Regional de Coimbra ............................ 13 267 521$00
 
 Conservatório Regional de Música da Covilhã .................. 11 262 673$00
 
-Conservatório Regional de Música Dr. José Azeredo Perdigão ... 13 733 053$00
+Conservatório Regional de Música Dr. [nome] ... 13 733 053$00
 
 Cooperativa de Ensino de Coimbra, C. R. L. ................... 56 234 649$00
 
@@ -514,15 +516,15 @@ Escola Jean Piaget ........................................... 95 577 371$00
 
 Escola Pedro Teixeira ....................................... 129 164 315$00
 
-Escola Regional Dr. José Dinis da Fonseca, Arrifana .......... 60 182 229$00
+Escola Regional Dr. [nome], Arrifana .......... 60 182 229$00
 
-Escola Regional Dr. José Dinis da Fonseca, Cerdeira .......... 59 986 416$00
+Escola Regional Dr. [nome], Cerdeira .......... 59 986 416$00
 
 Estabelecimento de Ensino Santa Joana ........................ 47 842 016$00
 
-Externato Capitão Santiago de Carvalho ...................... 109 526 009$00
+[nome] ...................... 109 526 009$00
 
-Externato Liceal Albergaria dos Doze ......................... 68 921 436$00
+[nome] ......................... 68 921 436$00
 
 Externato Nossa Senhora de Fátima, Manteigas ................. 52 634 679$00
 
@@ -566,15 +568,15 @@ Beneficiário ... Montante (em contos)
 
 Centro de Estudos de Fátima ... 5 885
 
-Colégio de S. Miguel ... 14 567
+Colégio de S. Miguel ... [número]
 
-Colégio Sagrado Coração de Maria ... 5 000
+Colégio [nome] ... 5 000
 
-Externato da Benedita ... 12 090
+Externato da Benedita ... [número]
 
-Externato D. Fuas Roupinho ... 4 372
+[nome] ... 4 372
 
-Externato Irene Lisboa ... 2 841
+[nome] ... 2 841
 
 Externato de Penafirme ... 8 907
 
@@ -594,9 +596,9 @@ Creche e Jardim-de-Infância Palmo e Meio ........ 2 800 000$00
 
 Jardim-de-Infância O Rei na Barriga ............. 2 800 000$00
 
-Jardim-de-Infância Rosa Branca .................. 2 800 000$00
+Jardim-de-Infância [nome] .................. 2 800 000$00
 
-Instituto Jacob Rodrigues Pereira (S. Marçal) ... 2 800 000$00
+Instituto Jacob [nome] ([nome]) ... 2 800 000$00
 
 Colégio Nuno Álvares Pereira .................... 2 800 000$00
 
@@ -604,7 +606,7 @@ Centro de Bem Estar Social de Marinhais ......... 2 800 000$00
 
 CREJUVENIL - O Eléctrico ........................ 2 800 000$00
 
-Academia de Música e Belas-Artes Luísa Tody ..... 2 800 000$00
+Academia de Música e [nome] ..... 2 800 000$00
 
 Centro Orientação e Ocupação de Tempos Livres ... 2 800 000$00
 
@@ -620,7 +622,7 @@ Direcção Regional de Educação do Alentejo
 
 Beneficiário ... Montante
 
-Externato S. Filipe ......................... 8 948 490$00
+[nome] ......................... 8 948 490$00
 
 Academia Música Elvas ....................... 7 283 088$00
 
@@ -630,19 +632,19 @@ Academia de Música Eborense ................. 8 552 844$00
 
 Conservatório Regional Portalegre .......... 17 115 624$00
 
-Colégio Nossa Senhora Graça ............... 229 233 717$00
+Colégio Nossa Senhora [nome] ............... 229 233 717$00
 
 Cooperativa de Ensino de Alvito ............ 72 733 671$00
 
 Externato Rainha Santa ..................... 50 545 298$00
 
-Externato António Sérgio ................... 88 840 433$00
+[nome] ................... 88 840 433$00
 
-Externato Nossa Senhora Purificação ........ 39 428 440$00
+Externato Nossa Senhora [nome] ........ 39 428 440$00
 
 Jardim de Infância O Avião .................. 2 800 000$00
 
-Jardim Infância Nossa Senhora Conceição ..... 3 800 000$00
+Jardim Infância Nossa Senhora [nome] ..... 3 800 000$00
 
 Colégio Nossa Senhora Salvas ................ 2 800 000$00
 

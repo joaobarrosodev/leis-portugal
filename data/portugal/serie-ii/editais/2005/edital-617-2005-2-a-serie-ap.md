@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 617/2005 (2.ª série) - AP
 
-Edital n.º 617/2005 (2.ª série) - AP. - Para os devidos efeitos se torna público que a Junta de Freguesia de Caldelas, em sua reunião ordinária realizada em 6 de Abril de 2005, deliberou por unanimidade, nos termos do disposto na alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, atribuir menção de mérito excepcional, nos termos da alínea b) do n.º 4 do artigo 30.º do decreto-lei atrás mencionado, para promoção na respectiva carreira independentemente de concurso à funcionária Maria Arminda Oliveira Freitas Gomes, assistente administrativa especialista, posicionada no escalão 3, índice 295, promovida a chefe de secção, escalão 1, índice 337.
+Edital n.º 617/2005 (2.ª série) - AP. - Para os devidos efeitos se torna público que a Junta de Freguesia de Caldelas, em sua reunião ordinária realizada em 6 de Abril de 2005, deliberou por unanimidade, nos termos do disposto na alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, atribuir menção de mérito excepcional, nos termos da alínea b) do n.º 4 do artigo 30.º do decreto-lei atrás mencionado, para promoção na respectiva carreira independentemente de concurso à funcionária [nome], assistente administrativa especialista, posicionada no escalão 3, índice 295, promovida a chefe de secção, escalão 1, índice 337.
 
 Esta deliberação foi tomada de acordo com os termos do n.º 5 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, e ratificada por oito votos a favor e uma abstenção pela Assembleia de Freguesia, na sua sessão ordinária realizada em 25 de Maio de 2005.
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13445-1951-324116
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13445-1951-324116
+  content_url: https://files.diariodarepublica.pt/1s/1951/02/03400/01550156.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:57:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: abbd8445db1c106f2cafd21de27cf7a8b7b8e3a31c2dcec9a6453aefe13c8c8e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,94 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:57:23Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13445
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/02/03400/01550156.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/02/03400/01550156.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, fixar para a canhoneira Zaire, na situação de armamento normal, a seguinte lotação :
+
+Oficiais
+
+Primeiro-tenente (a). . ...
+
+Segundo-tenente (D). . . ... cc...
+
+Segundo-tenente engenheiro maquinista, maquinista naval ou auxiliar (condutor) o Sargentos e praças do Corpo de Marinheiros da Armada
+
+1.* brigada
+
+Primeiro-sargento artilheiro
+
+Segundo-sargento artilheiro
+
+Primeiros-marinheiros artilheiros | ha SISIV a Segundos-marinheiros artilheiros
+
+Primeiros-grumetes artilheiros
+
+2.º brigada
+
+Primeiro-sargento condutor de máquinas
+
+Segundos-sargentos condutores de máqui-
+
+Nas. cc
+
+Cabo fogueiro e GOOD tá Primeiros-marinheiros fogueiros.
+
+Segundos-marinheiros fogueiros. . .
+
+Primeiros-grumetes fogueiros .
+
+Cabo torpedeiro electricista .
+
+Segundo-marinheiro torpedeiro electricista 1
+
+Primeiro-grumete torpedeiro electricista 1
+
+Primeiro-marinheiro radiotelegrafista . Log
+
+3º brigada
+
+Segundo-sargento de manobra . 1
+
+Cabo de manobra. . e. 1
+
+Primeiros-marinheiros de manobra 2
+
+Segundo-marinheiro de manobra 1
+
+Primeiros-grumetes de manobra. 2
+
+Primeiro-sargento enfermeiro. 1
+
+Primeiro-despenseiro . 1
+
+Primeiro-cozinheiro . 1
+
+Segundo-cozinheiro . 1
+
+Primeiro-criado. 1 Segundo-criado . 1 Segundos-grumetes . 8 91 Pessoal para serviço de detecção anti-submarina
+
+Primeiro-detector. . ......... 1
+
+Total. ....... 56 (a) Pode ser instrutor da Escola de Mecânicos.
+
+(b) Deve ser instrutor da Escola de Mecânicos.
+
+Observação — Um destes oficiais deve ter o curso de detecção anti-submarina.
+
+Ministério da Marinha, 22 de Fevereiro de 1951.— O- Ministro da Marinha, Américo Deus Rodrigues Thomaz.

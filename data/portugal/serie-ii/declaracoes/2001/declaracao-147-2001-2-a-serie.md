@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 147/2001 (2.ª série)
 
-Declaração n.º 147/2001 (2.ª série). - Para os devidos efeitos se declara que o lugar criado pela portaria n.º 657/2001, de 4 de Abril, publicada no Diário da República, 2.ª série, n.º 80, da mesma data, se destina ao técnico superior de 1.ª classe Filipe José de Matos Carvalho, escalão 1, índice 460. (Isento de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 147/2001 (2.ª série). - Para os devidos efeitos se declara que o lugar criado pela portaria n.º 657/2001, de 4 de Abril, publicada no Diário da República, 2.ª série, n.º 80, da mesma data, se destina ao técnico superior de 1.ª classe [nome], escalão 1, índice 460. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Abril de 2001. - O Director Regional, Francisco Pegado.

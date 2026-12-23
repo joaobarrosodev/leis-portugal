@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Deliberação n.º 1925/2001
 
-Deliberação n.º 1925/2001. - A firma Alfredo Cavalheiro, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Sais Hepáticos, pó oral, consubstanciada na autorização com o registo n.º 2022598.
+Deliberação n.º 1925/2001. - A firma [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], pó oral, consubstanciada na autorização com o registo n.º 2022598.
 
-A titular da AIM vem declarar, no âmbito da implementação do disposto no [Decreto-Lei n.º 161/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2000-314417), de 27 de Junho, que deixou de ter interesse no medicamento Sais Hepáticos, pó oral, na apresentação de frasco de 160 g.
+A titular da AIM vem declarar, no âmbito da implementação do disposto no [Decreto-Lei n.º 161/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2000-314417), de 27 de Junho, que deixou de ter interesse no medicamento [nome], pó oral, na apresentação de frasco de 160 g.
 
-Assim, face ao declarado pela firma Alfredo Cavalheiro, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Sais Hepáticos, pó oral, consubstanciada no registo n.º 2022598, e anular o respectivo registo no INFARMED.
+Assim, face ao declarado pela firma [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], pó oral, consubstanciada no registo n.º 2022598, e anular o respectivo registo no INFARMED.
 
 8 de Outubro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

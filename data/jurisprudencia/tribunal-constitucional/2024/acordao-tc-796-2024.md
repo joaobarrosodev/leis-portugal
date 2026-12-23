@@ -249,7 +249,7 @@ Ora, compulsadas as conclusões do aludido recurso, constata-se que, nesse momen
 
 13.ª Quanto a este foco de incêndio, à prova credita-se o relatório policial de 26/07/2022, junto aos autos em 29/07/2022 sob as referências citius 12634767 e 12634766, que sobre o foco de incêndio expressa: " De realçar que nunca esteve em causa a segurança dos cidadãos nem houve perigo para qualquer propriedade e bem móvel ou imóvel"
 
-14.ª Quanto segundo foco de incêndio, releva o depoimento da testemunha, Paulo Miguel Correão Trindade, prestado em 14.09.2023, com início pelas 15 horas e 55 minutos e termo ás 16 horas e 22 minutos (elementos constantes da ata), que entre os minutos 3’00 a 5’21”, esclarece ter apagado com um sopro e que a propagação de incêndio era praticamente nula.
+14.ª Quanto segundo foco de incêndio, releva o depoimento da testemunha, [nome], prestado em 14.09.2023, com início pelas 15 horas e 55 minutos e termo ás 16 horas e 22 minutos (elementos constantes da ata), que entre os minutos 3’00 a 5’21”, esclarece ter apagado com um sopro e que a propagação de incêndio era praticamente nula.
 
 15.ª Por relação com o ponto 1.33 dos factos provados, inexiste qualquer prova quanto aos hipotéticos perigados valores envolvidos, daí a total ausência de motivação no acórdão sob escrutínio.
 

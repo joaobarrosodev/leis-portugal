@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ a) Na Rua de São Brás, sentido sul/norte: junto do entroncamento com a Rua das
 
 b) Na Rua dos Moinhos, sentido poente/nascente: junto do entroncamento com a Rua de São Brás, colocar um sinal B1 - cedência de passagem;
 
-c) Na Rua de São Brás, sentido norte/sul: junto do cruzamento com a Estrada Municipal 561, colocar um sinal B2 - STOP;
+c) Na Rua de São Brás, sentido norte/sul: junto do cruzamento com a Estrada [morada], colocar um sinal B2 - STOP;
 
-d) Na Rua de Santo António, sentido sul/norte: junto do cruzamento com a Estrada Municipal 561 colocar um sinal B2 - STOP;
+d) Na Rua de Santo António, sentido sul/norte: junto do cruzamento com a Estrada [morada] colocar um sinal B2 - STOP;
 
 e) Na Rua de Santa Maria, sentido norte/sul: cerca de 150 metros antes da escola primária, colocar um sinal C13 - proibição de exceder a velocidade máxima de 40 quilómetros por hora;
 
@@ -122,7 +124,7 @@ f) Na Rua de Santa Maria, sentido sul/norte: cerca de 150 metros antes da Escola
 
 g) Na Rua da Arieira, sentido sul/norte: junto do entroncamento com a Rua de Santa Maria, colocar um sinal B1 - cedência de passagem;
 
-h) No entroncamento da Rua da Arieira com a Rua de Santa Maria, colocar a seguinte sinalética, com indicação para o nascente: "Benedita" "Marta de Porto Mouro".
+h) No entroncamento da Rua da Arieira com a Rua de Santa Maria, colocar a seguinte sinalética, com indicação para o nascente: "Benedita" "[nome]".
 
 4 - Para o lugar da Quinta do Bravo:
 
@@ -230,13 +232,13 @@ f) Na Rua das Ladeiras, sentido nascente/poente: junto do entroncamento com a Ru
 
 g) Na Rua da Esperança, sentido norte/sul: junto do entroncamento com a Rua Principal, colocar um sinal B2 - STOP;
 
-h) Na Rua Principal, sentido nascente/poente: cerca de 150 metros antes da Taberna do Manelvina, colocar um sinal A16a - passagem de peões;
+h) Na Rua Principal, sentido nascente/poente: cerca de 150 metros antes da [nome], colocar um sinal A16a - passagem de peões;
 
-i) Na Rua Principal, sentido nascente/poente: em frente da Taberna do Manelvina, colocar um sinal H7 - passagem para peões;
+i) Na Rua Principal, sentido nascente/poente: em frente da [nome], colocar um sinal H7 - passagem para peões;
 
-j) Na Rua Principal, sentido poente/nascente: cerca de 150 metros antes da Taberna do Manelvina, colocar um sinal A16a - passagem de peões;
+j) Na Rua Principal, sentido poente/nascente: cerca de 150 metros antes da [nome], colocar um sinal A16a - passagem de peões;
 
-l) Na Rua principal, sentido poente/nascente: em frente da Taberna do Manelvina, colocar um sinal H7 - passagem para peões;
+l) Na Rua principal, sentido poente/nascente: em frente da [nome], colocar um sinal H7 - passagem para peões;
 
 m) Na Rua da Miga, sentido norte/sul: junto do entroncamento com a Rua Principal, colocar um sinal B1 - cedência de passagem;
 

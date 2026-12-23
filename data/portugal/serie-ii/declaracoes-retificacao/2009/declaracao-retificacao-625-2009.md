@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Declaração de rectificação n.º 625/2009
 
 Por ter saído com inexactidão, no Diário da República n.º 87, 2.ª série de 6 de Maio de 2008, página 20212 o despacho n.º 12758/2008, onde se lê;
 
-"Gracinda Rosa Godinho Calisto - 1.º Ciclo - QZP 07 "
+"[nome] - 1.º Ciclo - QZP 07 "
 
 Deve ler-se
 
-"Gracinda Rosa Canhão Calisto - 1.º Ciclo "
+"[nome] - 1.º Ciclo "
 
 20 de Fevereiro de 2009. - O Presidente do Conselho Executivo, Rui Paulo Ramalho Amendoeira.

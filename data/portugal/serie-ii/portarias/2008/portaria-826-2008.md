@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1081329:por
 title: Portaria n.º 826/2008
 short_title: null
-summary: Promoção a tenente do alferes RC NIM 03265699, Fernando Manuel Pacheco Pereira
+summary: Promoção a tenente do alferes RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Manda o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 30 de Agosto de 2008, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o Alferes a seguir mencionado:
 
-ALF RC NIM 03265699 - Fernando Manuel Pacheco Pereira - DORH/CR Porto.
+ALF RC NIM [número] - [nome] - DORH/CR Porto.
 
-24 de Setembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+24 de Setembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

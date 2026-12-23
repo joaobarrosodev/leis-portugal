@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,19 +136,19 @@ i) Menção expressa da disponibilidade para o exercício de funções em dedica
 
 7 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutor Pedro Telhado Pereira, professor catedrático do Departamento de Gestão e Economia da Universidade da Madeira.
+Presidente - Doutor [nome], professor catedrático do Departamento de Gestão e Economia da Universidade da Madeira.
 
 Vogais efectivos:
 
-1.º vogal - Doutora Maria Benedita Prado de Almada Cardoso, professora associada do Departamento de Gestão e Economia da Universidade da Madeira.
+1.º vogal - Doutora [nome], professora associada do Departamento de Gestão e Economia da Universidade da Madeira.
 
-2.º vogal - Doutor Günther Herbert Lang, professor auxiliar do Departamento de Gestão e Economia da Universidade da Madeira.
+2.º vogal - Doutor [nome], professor auxiliar do Departamento de Gestão e Economia da Universidade da Madeira.
 
 Vogais suplentes:
 
-1.º vogal - Doutor Duarte Nuno Jardim Nunes, professor auxiliar do Departamento de Matemática e Engenharias da Universidade da Madeira.
+1.º vogal - Doutor [nome], professor auxiliar do Departamento de Matemática e Engenharias da Universidade da Madeira.
 
-2.º vogal - Doutor José Manuel Cunha Leal Molarinho Carmo, professor catedrático do Departamento de Matemática e Engenharias da Universidade da Madeira.
+2.º vogal - Doutor [nome], professor catedrático do Departamento de Matemática e Engenharias da Universidade da Madeira.
 
 8 - O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

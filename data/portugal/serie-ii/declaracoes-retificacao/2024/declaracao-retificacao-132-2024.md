@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 132/2024
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 3062/2024](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3062-2024-840601176), referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado e em regime de tenure como professor catedrático, no Diário da República, 2.ª série, n.º 27, de 7 de fevereiro de 2024, a p. 319, retifica-se que onde se lê «Doutor Carlos Carlos Lodeiro Y Espiño» deve ler-se «Doutor Carlos Lodeiro Y Espiño».
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 3062/2024](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3062-2024-840601176), referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado e em regime de tenure como professor catedrático, no Diário da República, 2.ª série, n.º 27, de 7 de fevereiro de 2024, a p. 319, retifica-se que onde se lê «Doutor [nome]» deve ler-se «Doutor [nome]».
 
 8 de fevereiro de 2024. - O Diretor da Faculdade, Prof. Doutor José Júlio Alves Alferes.
 

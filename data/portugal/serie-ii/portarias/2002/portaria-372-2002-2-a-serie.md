@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 372/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que ao oficial em seguida mencionado sejam corrigidas as antiguidades nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, considerando a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro:
 
-COR PILAV REF 000275-F, Carlos Alberto de Sousa Castro Wanzeller.
+COR PILAV REF [número], [nome].
 
 Com a aplicação do referido diploma legal, compete-lhe a correcção de antiguidade conforme se indica:
 
@@ -116,7 +118,7 @@ Tenente-coronel, com a antiguidade de 5 de Janeiro de 1979;
 
 Coronel, com a antiguidade de 1 de Agosto de 1986.
 
-Fica intercalado na escala de antiguidade da sua especialidade à esquerda do COR/PILAV 000235-G, José Inácio da Costa Martins, e à direita do COR/PILAV 000283-G, Pedro Jorge Veloso Amaro Oliveira.
+Fica intercalado na escala de antiguidade da sua especialidade à esquerda do COR/PILAV [número], [nome], e à direita do COR/PILAV [número], [nome].
 
 É integrado no escalão 3 da estrutura remuneratória do respectivo posto, nos termos do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro, e do [Decreto-Lei n.º 98/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1992-515599), de 28 de Maio.
 

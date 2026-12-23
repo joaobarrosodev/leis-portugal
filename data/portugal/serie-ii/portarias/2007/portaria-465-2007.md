@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3002181:por
 title: Portaria n.º 465/2007
 short_title: null
-summary: Nomeação do tenente-coronel PILAV (059475-L) Mário Alberto Vilhena da Salvação Barreto para o cargo "AO3 PE 039 -
-  POL/PLS" no Estado-Maior da União Europeia (EMUE), em Bruxelas, Reino da Bélgica
+summary: Nomeação do tenente-coronel PILAV ([número]) [nome] para o cargo "AO3 PE 039 - POL/PLS" no Estado-Maior da União
+  Europeia (EMUE), em Bruxelas, Reino da Bélgica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 465/2007
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do tenente-general-adjunto do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, nomear o tenente-coronel PILAV (059475-L) Mário Alberto Vilhena da Salvação Barreto para o cargo "AO3 PE 039 - POL/PLS" no Estado-Maior da União Europeia (EMUE), em Bruxelas, Reino da Bélgica, em substituição do tenente-coronel PILAV (049840-J) Alberto Luciano Martins, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do tenente-general-adjunto do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, nomear o tenente-coronel PILAV ([número]) [nome] para o cargo "AO3 PE 039 - POL/PLS" no Estado-Maior da União Europeia (EMUE), em Bruxelas, Reino da Bélgica, em substituição do tenente-coronel PILAV ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste o decurso normal da mesma.
 

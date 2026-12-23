@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,13 +284,13 @@ Telões - 1;
 
 Vila Caiz - 2;
 
-Vila Chão do Marão - 1;
+Vila [nome] - 1;
 
 Vila Garcia - 1.
 
 b) Estacionamento condicionado - os táxis podem estacionar em qualquer dos locais reservados para o efeito até ao limite dos lugares fixados.
 
-Estacionamento condicionado - nas freguesias da área urbana de Amarante: São Gonçalo, Cepelos, Madalena e Telões (Ramos), e também nas freguesias de Real, Ataíde, Mancelos e Travanca, nos locais marcados no anexo II, e de acordo com a lotação nele prevista.
+Estacionamento condicionado - nas freguesias da área urbana de Amarante: São Gonçalo, Cepelos, [nome] (Ramos), e também nas freguesias de Real, Ataíde, Mancelos e Travanca, nos locais marcados no anexo II, e de acordo com a lotação nele prevista.
 
 2 - Pode a Câmara Municipal, no uso das suas competências próprias em matéria de ordenação do trânsito, alterar, dentro da área para que os contingentes são fixados, os locais onde os veículos podem estacionar quer no regime de estacionamento condicionado, quer no regime de estacionamento fixo, após consulta às organizações profissionais do sector.
 
@@ -346,7 +348,7 @@ r) Travanca - 1 veículo;
 
 s) Vila Caiz - 2 veículos;
 
-t) Vila Chão do Marão - 1 veículo;
+t) Vila [nome] - 1 veículo;
 
 u) Vila Garcia - 1 veículo.
 
@@ -682,7 +684,7 @@ O presente Regulamento entra em vigor 15 dias após a sua publicação no Diári
 
 Freguesias ... Contingente
 
-Amarante - Área Urbana Madalena e Telões ... 35
+Amarante - Área Urbana [nome] ... 35
 
 Vila Meã - Ataíde, Mancelos, Oliveira, Travanca e Real ... 7
 
@@ -714,7 +716,7 @@ Telões ... 1
 
 Vila Caiz ... 2
 
-Vila Chão do Marão ... 1
+Vila [nome] ... 1
 
 Vila Garcia ... 1
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Deliberação n.º 871/2001. - Considerando a presente fase de mudança de organ
 
 Assim, o conselho directivo do Instituto da Solidariedade e Segurança Social delibera:
 
-1 - Nomear, nos termos do regulamento de pessoal a que se referem os n.os 1 e 4 do artigo 38.º dos Estatutos do ISSS, com efeitos reportados a 1 de Abril de 2001, adjunto do administrador-delegado regional de Solidariedade e Segurança Social do Centro o licenciado Luís Filipe Carvalho Pereira, que possui formação, curriculum vitae e idoneidade para o lugar.
+1 - Nomear, nos termos do regulamento de pessoal a que se referem os n.os 1 e 4 do artigo 38.º dos Estatutos do ISSS, com efeitos reportados a 1 de Abril de 2001, adjunto do administrador-delegado regional de Solidariedade e Segurança Social do Centro o licenciado [nome], que possui formação, curriculum vitae e idoneidade para o lugar.
 
 2 - O adjunto do administrador-delegado regional é equiparado, para efeitos remuneratórios, a subdirector-geral.
 

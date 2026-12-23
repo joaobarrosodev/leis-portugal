@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 A Igreja de São Miguel encontra-se classificada como imóvel de interesse público, conforme o [Decreto n.º 28/82](https://diariodarepublica.pt/dr/detalhe/decreto/28-1982-600294), publicado no Diário da República, 1.ª série, n.º 47, de 26 de fevereiro de 1982.
 
-A Igreja de São Miguel é um pequeno templo fundado extramuros no século xii, nos primórdios da nacionalidade, e posteriormente abrangido pelo perímetro das Muralhas Fernandinas de Lisboa. A sua feição atual, maneirista e barroca, resulta de uma reconstrução total, iniciada em 1673 e prolongada até 1720, dirigida pelo arquiteto João Nunes Tinoco. Apesar dos danos sofridos em 1755, o edifício conserva, quase na íntegra, a sua estrutura seiscentista, no interior da qual merecem destaque o teto de madeira da nave, as 16 telas atribuídas a artistas como Bento Coelho da Silveira e o conjunto de talha dourada joanina de grande qualidade, particularmente notável na capela-mor.
+A Igreja de São Miguel é um pequeno templo fundado extramuros no século xii, nos primórdios da nacionalidade, e posteriormente abrangido pelo perímetro das Muralhas Fernandinas de Lisboa. A sua feição atual, maneirista e barroca, resulta de uma reconstrução total, iniciada em 1673 e prolongada até 1720, dirigida pelo arquiteto [nome]. Apesar dos danos sofridos em 1755, o edifício conserva, quase na íntegra, a sua estrutura seiscentista, no interior da qual merecem destaque o teto de madeira da nave, as 16 telas atribuídas a artistas como [nome] e o conjunto de talha dourada joanina de grande qualidade, particularmente notável na capela-mor.
 
 O enquadramento do imóvel, em pleno centro histórico de Lisboa, constitui uma zona de traçados de génese orgânica, abrangendo distintas épocas construtivas, adaptados à topografia e estabelecidos em quarteirões irregulares, definindo um conjunto urbano de notável valor patrimonial.
 
@@ -128,13 +130,13 @@ a) Áreas de sensibilidade arqueológica (ASA):
 
 São criadas duas ASA, conforme planta constante do anexo referido, em que:
 
-i) Na zona A (correspondente à Muralha Fernandina):
+i) Na zona A (correspondente à [nome]):
 
-As obras a realizar devem ser precedidas de uma intervenção arqueológica prévia e devem promover a preservação, manutenção e valorização do monumento (traçado da Muralha Fernandina);
+As obras a realizar devem ser precedidas de uma intervenção arqueológica prévia e devem promover a preservação, manutenção e valorização do monumento (traçado da [nome]);
 
 ii) Na zona B (correspondente à restante área):
 
-As intervenções urbanas a realizar devem ser precedidas de uma escavação arqueológica prévia, de forma a aferir a sua viabilidade. De acordo com o artigo 12.º do Plano de Urbanização do Núcleo Histórico de Alfama e da Colina do Castelo, apenas são admitidas caves para estacionamento e áreas técnicas caso não sejam identificados vestígios arqueológicos de reconhecido interesse;
+As intervenções urbanas a realizar devem ser precedidas de uma escavação arqueológica prévia, de forma a aferir a sua viabilidade. De acordo com o artigo 12.º do Plano de Urbanização do Núcleo Histórico de [nome], apenas são admitidas caves para estacionamento e áreas técnicas caso não sejam identificados vestígios arqueológicos de reconhecido interesse;
 
 b) Bens imóveis ou grupos de bens imóveis que:
 

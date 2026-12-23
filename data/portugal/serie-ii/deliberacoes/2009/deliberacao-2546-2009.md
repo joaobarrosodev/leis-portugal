@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Segundo - aprovar a abertura de procedimento, por ajuste directo, para execuçã
 
 Terceiro - aprovar as peças que constituem o procedimento: programa e projecto de execução, mapa de medições e orçamento, projecto de arquitectura, projecto de especialidades, plano de segurança e saúde, plano de prevenção de gestão de resíduos da construção, placa de sinalização da empreitada, convite, lista de entidades a convidar e caderno de encargos;
 
-Quarto - nomear, nos termos do disposto no n.º 1, do artigo 67.º, do referido diploma legal, como membros efectivos do júri o Vereador Luís Miguel Marques Grossinho Coutinho Albuquerque (que presidirá), o Eng. Desidério José de Campos Fernandes e o Dr. Bruno Martinho Freire Ribeiro e como membros suplentes o Dr. Vítor Manuel de Sousa Dias e o Dr. João Pedro Madeira de Almeida Monteiro.
+Quarto - nomear, nos termos do disposto no n.º 1, do artigo 67.º, do referido diploma legal, como membros efectivos do júri o Vereador [nome] (que presidirá), o Eng. [nome] e o Dr. [nome] e como membros suplentes o Dr. [nome] e o Dr. [nome].
 
 21 de Agosto de 2009. - O Presidente da Câmara, Vítor Manuel de Jesus Frazão.
 

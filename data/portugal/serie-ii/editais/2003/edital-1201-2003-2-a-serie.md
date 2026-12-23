@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,27 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor José Joaquim Dinis Reis, professor catedrático da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade de Coimbra.
 
-Doutora Carminda Maria Mariano Cavaco, professora catedrática da Faculdade de Letras da Universidade de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Letras da Universidade de Lisboa.
 
-Doutor José Francisco Gandra Portela, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor João de Freitas Ferreira de Almeida, professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa.
 
-Doutor Carlos Alberto Falcão Marques, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutor António Manuel Alhinho Covas, professor catedrático da Faculdade de Economia da Universidade do Algarve.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade do Algarve.
 
-Doutor João Martins Ferreira do Amaral, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Francisco Xavier Miranda de Avillez, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Fernando Silva Oliveira Baptista, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Manuel Fernando Belo Moreira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Manuel Villaverde Cabral, investigador-coordenador do Instituto de Ciências Sociais da Universidade de Lisboa.
+Doutor [nome], investigador-coordenador do Instituto de Ciências Sociais da Universidade de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

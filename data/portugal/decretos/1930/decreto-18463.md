@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18463-1930-225428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18463-1930-225428
+  content_url: https://files.diariodarepublica.pt/1s/1930/06/13600/10941095.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:38:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d71747aefacde915e505fe07dd9df8ce4f4cd3f6ec3af5a352f6844253a29194
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:38:54Z'
+  checked_at: '2026-12-23T14:48:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18463
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/06/13600/10941095.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/06/13600/10941095.pdf)
+
+Tornundo-se necessário providenciar para que arjam pagos os vencimento- a dois analistas e um preparador 14 DE JUNHO DE 1930 , da Escola Suporior de Medicina Veterinária, do Ministório da Instrução Pública, que por decreto com fôrça de lei n.º 18:386, de 17 de Abril do corrente ano, foram criados naquela Escola e abatidos no quadro auxiliar do Ministério da Agricultura; .
+
+Cousiderando que na dotação orçamental da Escola Superior do Medicina Vetorinária destinada aos vencimentos do pessoal dos quadros aprovados por lei existem disponibilidades quo comportam o pagamento, no corrente ano económico, dos vencimentos aos funcioná rios providos nos três lugares criados, tornando se por isso desnecessária qualquer translerência de verba;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:338$, de 9 de Abril de 1928, sob, proposta dos Ministro das Finanças e da Instrução Pública: :
+
+Hei por bem decretar 0 seguinte:
+
+- Artigo 1.º Os vencimentos a dois analistas e a um preparador criados na Escola Superior de Medicina Veterinária e abatidos ao quadro auxiliar do Ministério da Agricultura por décreto n.º 18:386, de 17 de. Abril de 1930, serão custeados Do correute ano económico pelas disponibilidades do capítulo 4.º, artigo 725.º «Remune-. rações certas ao pessoal em exercício, n.º 1) — Pessoal dos quadros aprovados por lei, do orçamento do Ministério da Instrução Pública para o mesmo ano económico». ' . “Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como néle se contém.
+
+Os Ministros das Finanças e da Instrução Pública o façam imprimir, publicar e correr. Paços do Guvêrno da República, 14 de Junho de 1930. ANTONIO ÓSCAR DE FRAGOSO (ARMONA António de Oliveira Salazar — Gustavo Cordeiro Ramos. vo
+
+KINISTÉRIO DA AGRICULTURA

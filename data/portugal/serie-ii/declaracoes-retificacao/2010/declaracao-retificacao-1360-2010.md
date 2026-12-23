@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1360/2010
 
 Procedimento concursal comum para constituição de relação jurídica de emprego público por tempo indeterminado de um técnico superior - Engenharia do ambiente e ordenamento do território
 
-Por ter saído com inexactidão o aviso n.º 10 813/2010, publicado na 2.ª série do Diário da República, n.º 105, de 31 de Maio de 2010, rectifica-se que onde se lê «Maria José Afonso Amaro, técnica superior (Engenharia Civil)» deve ler-se «Maria José Afonso Amaro, chefe de divisão de Obras Municipais (engenharia civil)».
+Por ter saído com inexactidão o aviso n.º 10 813/2010, publicado na 2.ª série do Diário da República, n.º 105, de 31 de Maio de 2010, rectifica-se que onde se lê «[nome], técnica superior (Engenharia Civil)» deve ler-se «[nome], chefe de divisão de Obras Municipais (engenharia civil)».
 
 1 de Julho de 2010. - A Presidente da Câmara, Berta Ferreira Milheiro Nunes.
 

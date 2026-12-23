@@ -98,7 +98,7 @@ I – RELATÓRIO
 
 Da inconstitucionalidade do n.s 3 do artigo 3.º-A, do Decreto-Lei n.º 42/2001, de 09/02, na redação dada pelo art.º 415.2 da Lei n.º 2/2020, de 31/03, e do artigo 5.º, n.º 1 do Decreto-Lei n.º 42/2001, de 09/02, quando interpretados no sentido de a deliberação do conselho diretivo de Instituto da Segurança Social, IP prevista no primeiro dos preceitos definir a competência territorial de um Tribunal Administrativo e Fiscal, designadamente do TAF de Mirandela.
 
-O processo de execução fiscal foi instaurado na Secção de Processo Executivo do Porto II, do IGFSS, IP, contra o aqui Oponente, residente R DA LIBERDADE N 106 4610-732 SENDIM (FELGUEIRAS).
+O processo de execução fiscal foi instaurado na Secção de Processo Executivo do Porto II, do IGFSS, IP, contra o aqui Oponente, residente [morada]).
 
 Em questão semelhante à dos autos em que o TAF de Mirandela suscitou a questão da inconstitucionalidade das normas supra citadas, o Tribunal Constitucional, no acórdão n.º 755/2022, de 9/11/2022, e no Processo n.º 264/22, (https://www.tribunalconstitucional.pt /tc/acordaos/20220755.html) decidiu «Julgar inconstitucional o disposto nos artigos 3.º-A, nº 1 e 5º, n.º 1, ambos do Decreto-Lei n.º 42/2001, de 9 de fevereiro, quando interpretados no sentido de a deliberação do conselho diretivo de Instituto da Segurança Social, IP prevista no primeiro dos preceitos definir a competência territorial de um Tribunal Administrativo e Fiscal, por violação dos artigos 112.º, n.º 5 e 20.º. n.º 4, ambos da Constituição da República Portuguesa».
 

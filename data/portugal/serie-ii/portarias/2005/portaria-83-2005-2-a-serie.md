@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 Portaria n.º 83/2005 (2.ª série). - Nos termos do disposto no artigo 158.º, n.º 2, do Código Civil e no artigo 17.º do [Decreto-Lei n.º 215/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775), de 29 de Maio:
 
-Manda o Governo, pelo Ministro da Administração Interna, reconhecer a Fundação D. Anna de Sommer Champalimaud e Dr. Carlos Montez Champalimaud.
+Manda o Governo, pelo Ministro da Administração Interna, reconhecer a Fundação [nome] e Dr. [nome].
 
 17 de Dezembro de 2004. - O Ministro da Administração Interna, Daniel Viegas Sanches.

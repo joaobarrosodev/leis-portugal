@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 2088/2001 - AP
 
-Deliberação n.º 2088/2001 - AP. - Por deliberação de 31 de Outubro de 2001 do conselho de administração da ARS de Lisboa e Vale do Tejo, foi autorizada a transferência da enfermeira graduada Carla Mafalda da Silva Pinto Menino do quadro de pessoal do Hospital de São Bernardo, para o quadro de pessoal do Hospital de Garcia de Orta, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Isenta de visto do Tribunal de Contas.)
+Deliberação n.º 2088/2001 - AP. - Por deliberação de 31 de Outubro de 2001 do conselho de administração da ARS de Lisboa e Vale do Tejo, foi autorizada a transferência da enfermeira graduada [nome] do quadro de pessoal do Hospital de São Bernardo, para o quadro de pessoal do Hospital de Garcia de Orta, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Isenta de visto do Tribunal de Contas.)
 
 14 de Novembro de 2001. - O Chefe de Secção de Administração de Pessoal, Maria Carmo Martins.

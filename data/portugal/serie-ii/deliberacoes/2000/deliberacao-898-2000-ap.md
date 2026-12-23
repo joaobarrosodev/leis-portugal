@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 898/2000 - AP. - Por ratificação do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 24 de Março de 2000:
 
-Autorizada a renovação do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início em 27 de Dezembro de 1999, com Rui Pedro Trindade Pina, para exercer as funções correspondentes à categoria de enfermeiro, nível 1, da carreira de enfermagem.
+Autorizada a renovação do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início em 27 de Dezembro de 1999, com [nome], para exercer as funções correspondentes à categoria de enfermeiro, nível 1, da carreira de enfermagem.
 
 10 de Maio de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 933/2011
 
-Para os devidos efeitos se rectifica que no edital n.º 66/2011, publicado no Diário da República, 2.ª série, n.º 16, de 24 de Janeiro de 2011, relativo à abertura de concurso documental para um professor catedrático da área disciplinar de Ciências Biológicas da Faculdade de Farmácia da Universidade do Porto, a p. 4824, no que diz respeito à constituição do júri, onde se lê «Prof. Doutor Rui Alpperberg Gaio Lima - Professor Catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto» deve ler-se «Prof. Doutor Rui Appelberg Gaio Lima, professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto».
+Para os devidos efeitos se rectifica que no edital n.º 66/2011, publicado no Diário da República, 2.ª série, n.º 16, de 24 de Janeiro de 2011, relativo à abertura de concurso documental para um professor catedrático da área disciplinar de Ciências Biológicas da Faculdade de Farmácia da Universidade do Porto, a p. 4824, no que diz respeito à constituição do júri, onde se lê «Prof. [nome] - Professor Catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto» deve ler-se «Prof. [nome], professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto».
 
 25 de Maio de 2011. - O Reitor, José C. D. Marques dos Santos.
 

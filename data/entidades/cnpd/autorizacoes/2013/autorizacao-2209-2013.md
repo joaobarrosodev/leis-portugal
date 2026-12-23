@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52679
 title: Autorização da CNPD n.º 2209/2013
 short_title: null
-summary: ISABEL MARIA AFONSO SILVESTRE — Videovigilância - Instalações - Vale da Amoreira Lote 12 - Faro
+summary: '[nome] — Videovigilância - Instalações - Vale da Amoreira Lote 12 - Faro'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL MARIA AFONSO SILVESTRE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,8 @@ Processos n° 7291/08 1 K
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º ZZ09 12013 1 - O pedido
-Isabel Maria Afonso Silvestre veio notificar um tratamento de dados de videovigilância.
-(Vale Amoreira, Lote 12, 8005-334 Faro)
+[nome] veio notificar um tratamento de dados de videovigilância.
+(Vale Amoreira, [morada])
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras na porta de entrada (incluindo zona de mesas), balcão de atendimento e zona de caixa.
 Na sequência desse pedido, a Comissão Nacional de Proteção de Dados (CNPD)
@@ -118,7 +118,7 @@ DE PROTECÇAO DE DADOS excessiva para os direitos dos titulares, face à finalid
 Contudo a entidade requerente veio, em resposta ao projeto de autorização, esclarecer que não há mesa de snooker nem captação de imagens no exterior do estabelecimento. Assim sendo apenas se autoriza a captação de imagens na porta de entrada, zona de caixa e balcão de atendimento.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.º 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1.Responsável pelo tratamento - Isabel Maria Afonso Silvestre.
+1.Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

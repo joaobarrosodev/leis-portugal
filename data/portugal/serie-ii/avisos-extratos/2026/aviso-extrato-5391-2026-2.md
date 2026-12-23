@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nomeação em regime de substituição de cargo de direção intermédia de 3.º grau ― Unidade de Recursos Humanos, Finanças e Contratação
 
-Para os devidos efeitos, torna-se público que ao abrigo do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20/06, na sua redação atual, e, por despacho de 24 de fevereiro de 2026, do Exmo. Sr. Vereador dos Recursos Humanos da Câmara Municipal de Sernancelhe, Dr. Paulo Jorge Pereira Pinto, foi nomeada em regime de substituição, com efeitos a 01 de março de 2026, a técnica superior Maria Mafalda da Costa e Viseu Lopes Lírio, para o cargo de dirigente intermédio de 3.º grau - Unidade de Recursos Humanos, Finanças e Contratação.
+Para os devidos efeitos, torna-se público que ao abrigo do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20/06, na sua redação atual, e, por despacho de 24 de fevereiro de 2026, do Exmo. Sr. Vereador dos Recursos Humanos da Câmara Municipal de Sernancelhe, Dr. Paulo Jorge Pereira Pinto, foi nomeada em regime de substituição, com efeitos a 01 de março de 2026, a técnica superior [nome], para o cargo de dirigente intermédio de 3.º grau - Unidade de Recursos Humanos, Finanças e Contratação.
 
 3 de março de 2026. - O Vereador dos Recursos Humanos, Paulo Jorge Pereira Pinto.
 

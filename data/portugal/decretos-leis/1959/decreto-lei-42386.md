@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42386-1959-432839
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42386-1959-432839
+  content_url: https://files.diariodarepublica.pt/1s/1959/07/15900/08160816.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 85e58c1f4cee7f487304843b6a8d76c0bba0f3f2b1e7e9f2ccbc34b2a6f6ea1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:27Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42386
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/15900/08160816.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/15900/08160816.pdf)
+
+Convindo alargar os casos de aplicação do Decreto-Lei n.º 31 177, de 17 de Março de 1941,.a estudos de fomento industrial que não respeitem exactamente à reorganização de. determinada indústria, torna-se necessário alterar algumas disposições daquele decreto-lei.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1º parte do .º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O “corpo do artigo 1º do Decreto-Lei ' º3l 77, de 17 de Março de 1941, passa a ter a se-| auinte redacção:
+
+G Artigo 1.º Fica autorizado | o Ministro da Eco-. . nomia a mandar proceder, no País ou no estran-' geiro, a inquéritos, estudos técnicos ou económicos e a ensaios de matérias-primas que forem julgados necessários à reorganização e desenvolvimento .industriais ou à resolução de problemas com interesse para a economiá nacional. :
+
+Art. 2º O § 3.º do artigo 1.º do Decreto-Lei n.º 31 177 passa a ter a seguinte redacção:
+
+§ 3.º As remunerações e outros abonos aos técnicos encarrégados dos trabalhos referidos neste artigo, que para o efeito podem constituir comissões de carácter .transitório, serão liquidados nas condições a estabelecer por despacho do Ministro da Economia, com o acordo do Ministro das . Finanças.
+
+Publique-se e CcuTÁpra-se como nele se contém.
+
+Paços do Governo da República, 14 de Julho de 1959. — AmériCo Deus RoprIGUES THOMAZ— António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio . Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa— A fonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — * Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes, e Oliveira — Francisco de Paula Leite Pinto — José do Nascimento: Ferreira Dias Júnior — Carlos Gomes 'da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins dê. Carvalho.

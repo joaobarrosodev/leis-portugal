@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 14/2005. - Por deliberação de 27 de Outubro de 2004 do conselho de administração da Unidade Local de Saúde de Matosinhos, S. A.:
 
-Helder Caramez Constantino Pereira, assistente graduado de oftalmologia - nomeado director de serviço de oftalmologia, com efeitos a 1 de Novembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de oftalmologia - nomeado director de serviço de oftalmologia, com efeitos a 1 de Novembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Dezembro de 2004. - O Presidente do Conselho de Administração, Nuno Morujão.

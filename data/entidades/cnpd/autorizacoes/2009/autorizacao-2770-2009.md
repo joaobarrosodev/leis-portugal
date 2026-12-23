@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:17291
 title: Autorização da CNPD n.º 2770/2009
 short_title: null
-summary: MARIA PAULA VIEIRA MATUTINO FALCÃO ESTRADA — Caracterização de alunos considerados relevantes para a amostra necessária
-  à elaboração de tese de mestrado em educação especial.
+summary: '[nome] — Caracterização de alunos considerados relevantes para a amostra necessária à elaboração de tese de mestrado
+  em educação especial.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA PAULA VIEIRA MATUTINO FALCÃO ESTRADA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 1432/2008
 AUTORIZAÇÃO N.° 2770/2009
-Maria Paula Vieira Matutino Falcão Estrada, Professora titular de Educação Especial, no âmbito do Mestrado em Educação Especial da Faculdade de Motricidade Humana, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo que tem como objecto "Análise comparativa de dois modelos de apoio à escolarização de alunos surdos no ensino básico".
+[nome], Professora titular de Educação Especial, no âmbito do Mestrado em Educação Especial da Faculdade de Motricidade Humana, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo que tem como objecto "Análise comparativa de dois modelos de apoio à escolarização de alunos surdos no ensino básico".
 As categorias de dados a tratar são as seguintes: Nome, Data do nascimento, Ano de escolaridade e Dados de saúde referentes à surdez.
 Os dados serão recolhidos pela investigadora que deverá atribuir um código identificador ao titular e é ela a única que pode fazer a associação dos dados com a identificação do titular.
 A CNPD já se pronunciou na sua Deliberação n.º 227 /2007 sobre o enquadramento legal, os fundamentos de legitimidade, os princípios orientadores para o correcto cumprimento da Lei de Protecção de Dados, bem como as condições gerais aplicáveis ao tratamento de dados pessoais para esta finalidade.
@@ -94,7 +94,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS idade terá que obter igualmente o consentimento dos titulares da autoridade parental (cf. artigo 7.° - 2 da Lei 67/98 de 26 de Outubro).
 A responsável pelo tratamento garante estarem reunidas as condições de segurança da informação.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Maria Paula Vieira Matutino Falcão Estrada
+Responsável pelo tratamento: [nome]
 Finalidade: Análise comparativa de dois modelos de apoio à escolarização de alunos surdos no ensino básico.
 Categoria de Dados pessoais tratados: Nome, Data do nascimento, Ano de escolaridade e Dados de saúde referentes à surdez.
 Entidades a quem podem ser comunicados: Não há.

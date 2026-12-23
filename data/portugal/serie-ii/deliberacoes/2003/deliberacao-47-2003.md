@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 47/2003
 
-Deliberação n.º 47/2003. - A sociedade Ferring Pharmaceuticals - Portugal é titular da autorização de introdução no mercado (AIM) do medicamento Ulcecur, ranitidina, 150 mg e 300 mg, emblagem de 60 comprimidos, com os números de AIM 9649814 e 9649822, respectivamente.
+Deliberação n.º 47/2003. - A sociedade [nome] - Portugal é titular da autorização de introdução no mercado (AIM) do medicamento Ulcecur, ranitidina, 150 mg e 300 mg, emblagem de 60 comprimidos, com os números de AIM 9649814 e 9649822, respectivamente.
 
 Considerando que foi detectada uma não conformidade nas especificações de dissolução dos produtos acabados dos medicamentos Ulcecur 150 mg e 300 mg, embalagem de 60 comprimidos, com os seguintes lotes:
 
@@ -112,8 +114,8 @@ Considerando que os medicamentos apresentam um defeito de qualidade que se tradu
 
 Considerando que estamos perante um alerta de classe II e que, segundo indicações do titular da AIM, o medicamento foi apenas distribuído no território nacional:
 
-Em face do exposto, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 1, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos das disposições conjugadas dos artigos 15.º, n.º 1, alínea a), 11.º, n.º 1, alínea d), e 15.º, n.º 6, todos do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado, no prazo de 10 dias, dos lotes n.os 10 935, validade até Junho de 2004, 11 229, validade até Setembro de 2004, e 11 336, validade até Outubro de 2004, do medicamento Ulcecur 150 mg e do lote n.º 10 936, validade até Junho de 2004, do medicamento Ulcecur 300 mg, cujo titular de AIM é a sociedade Ferring Pharmaceuticals - Portugal.
+Em face do exposto, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 1, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos das disposições conjugadas dos artigos 15.º, n.º 1, alínea a), 11.º, n.º 1, alínea d), e 15.º, n.º 6, todos do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado, no prazo de 10 dias, dos lotes n.os 10 935, validade até Junho de 2004, 11 229, validade até Setembro de 2004, e 11 336, validade até Outubro de 2004, do medicamento Ulcecur 150 mg e do lote n.º 10 936, validade até Junho de 2004, do medicamento Ulcecur 300 mg, cujo titular de AIM é a sociedade [nome] - Portugal.
 
-A presente deliberação deve ser notificada à sociedade Ferring Pharmaceuticals - Portugal e deve ser objecto de publicação na 2.ª série do Diário da República.
+A presente deliberação deve ser notificada à sociedade [nome] - Portugal e deve ser objecto de publicação na 2.ª série do Diário da República.
 
 20 de Dezembro de 2002. - O Conselho de Administração: Rui Santos Ivo, presidente - A. Marques da Costa, vice-presidente - António Faria Vaz, vice-presidente - Alexandra Bordalo, vogal - Manuel Neves Dias, vogal.

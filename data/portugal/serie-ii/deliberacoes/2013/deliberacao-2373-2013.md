@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1275598:por
 title: Deliberação n.º 2373/2013
 short_title: null
-summary: Conclusão com sucesso dos períodos experimentais dos trabalhadores António José André Inácio e Luís Miguel da Silva
-  Moço
+summary: Conclusão com sucesso dos períodos experimentais dos trabalhadores [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +96,9 @@ Período experimental
 
 Por deliberação do Conselho Diretivo do INAC, I. P., de 13.05.2013, torna-se público que, nos termos do n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, conjugado com os n.º 2 do artigo 73.º, n.º 1 do artigo 75.º e alínea c) do artigo 76.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, em conjugação com a cláusula 6.ª do Acordo Coletivo de Trabalho n.º 1/2009, de 24 de setembro, e do Regulamento de Extensão n.º 1-A/2010, de 1 de março, os trabalhadores abaixo identificados concluíram com sucesso o período experimental, na sequência da celebração com este Instituto, de contrato de trabalho em funções públicas por tempo indeterminado:
 
-António José André Inácio - 14 valores.
+[nome] - 14 valores.
 
-Luís Miguel da Silva Moço - 17 valores.
+[nome] - 17 valores.
 
 16 de maio de 2013. - O Presidente do Conselho Diretivo, Luís Trindade Santos.
 

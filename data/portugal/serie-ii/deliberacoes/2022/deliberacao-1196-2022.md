@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-13T13:58:39Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -100,111 +104,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota curricular
 
-Andreia Elvira de Matos Rodrigues.
-
-Formação académica:
-
-Mestrado Integrado em Medicina, pela Faculdade de Medicina de Lisboa, em 2011.
-
-Curso de Especialização em Saúde Pública, pelo Instituto de Saúde Pública da Universidade do Porto, em 2016.
-
-Experiência Profissional:
-
-Médica Interna do Ano Comum, no Centro Hospitalar do Tâmega e Sousa, em 2012.
-
-Médica Interna de Formação Específica em Anatomia Patológica, em 2013 e 2014.
-
-Médica Interna de Formação Específica em Saúde Pública, na Unidade de Saúde Pública do Agrupamento de Centros de Saúde do Cávado II - Gerês/Cabreira, de 2015 a 2019.
-
-Médica de Saúde Pública, com o grau de especialista, na Unidade de Saúde Pública do Agrupamento de Centros de Saúde do Cávado II - Gerês/Cabreira, de outubro de 2019 a janeiro de 2020.
-
-Médica de Saúde Pública, com o grau de especialista e categoria de assistente, na Unidade de Saúde Pública, do Agrupamento de Centros de Saúde Pinhal Interior Sul, na Unidade Local de Saúde de Castelo Branco, de fevereiro a agosto de 2020.
-
-Médica de Saúde Pública, com o grau de especialista e categoria de assistente, no Agrupamento de Centros de Saúde do Douro II - Douro Sul, desde 2 de novembro de 2020.
-
-Autoridade de Saúde do Agrupamento de Centros de Saúde do Douro II - Douro Sul, desde 1 de fevereiro de 2021.
-
-Membro da equipa da Comissão da Qualidade e Segurança (CQS) do Agrupamento de Centros de Saúde do Douro II - Douro Sul, desde 28 de fevereiro de 2022.
-
-Nota curricular
-
-Edite da Rocha Carvalho Pinto, nascida em 4 de setembro de 1975, em Montbrison - França.
-
-Enfermeira Especialista em Saúde Comunitária.
-
-Cédula profissional n.º 7999, da Ordem dos Enfermeiros.
-
-Formação Académica:
-
-2021 - PADIS 38.º - Programa de Alta Direção de Instituições de Saúde;
-
-2021 - Qualificação de Auditores Internos da Qualidade ISSO 9001:2015;
-
-2018 - A estratégia nacional para a qualidade na saúde nas unidades - Acreditação;
-
-2015 - Doutoranda do Programa Doutoral em Segurança e Saúde Ocupacionais - Faculdade de Engenharia da Universidade do Porto;
-
-2011/2014 - Curso de Mestrado em Enfermagem Comunitária - Escola Superior de Saúde -
-
-IPV, Viseu;
-
-2011/2012 - Curso Especialização do Mestrado em Gestão dos Serviços de Saúde - Universidade de Trás-os-Montes e Alto Douro, Vila Real.
-
-Experiência Profissional:
-
-2022/ ... - Presidente da Comissão da Qualidade e Segurança;
-
-2022/... - Membro do Grupo Operativo Institucional - Programa Prevenção da Violência no setor da Saúde;
-
-2021 - Declaração de Louvor da Ordem dos Enfermeiros;
-
-2020/... - Coordenadora do Processo de Vacinação Covid19 e dos CVCs do ACES Douro Sul;
-
-2020/... - Orientadora da APLAR - 1.º Premio Healthcare Excellence 2020* Especial Covid-19;
-
-2020/... - Interlocutora Local no Projeto do Cuidador Informal;
-
-2018/... - Vogal do Conselho Clínico e de Saúde do ACES Douro Sul;
-
-2018/... - Presidente da Direção de Enfermagem ACES Douro Sul;
-
-2018/... - Presidente do Conselho Coordenador de Avaliação ACES Douro Sul;
-
-2018/... - Gestão e Administração de Recursos Humanos de Enfermagem ACES Douro Sul;
-
-2018/... - Gestora LOGIBERICA - Gestão e Administração de Material Clínico e não clínico ACES Douro Sul;
-
-2018/... - Interlocutora do Serviço de Esterilização do ACES Douro Sul;
-
-2018/... - Membro do PPCIRA ACES Douro Sul;
-
-2018/... - Gestora local do Projeto 3F - POLARIS;
-
-2018/... - Interlocutora do grupo de trabalho "POLARIS - CHTMAD";
-
-2018/... - Membro da Comissão Coordenadora da Diabetes ACES Douro Sul;
-
-2018/... - Membro da Comissão Coordenadora de Saúde Infantil e Juvenil ACES Douro Sul;
-
-2018/... - Membro da Comissão Coordenadora da Saúde Materna ACES Douro Sul;
-
-2018/... - Membro Comissão Organizadora da Semana Mundial do Aleitamento Materno do ACES Douro Sul.
-
-Nota curricular
-
-Catarina Isabel Almeida Domingos, nascida em 12 de agosto de 1997, natural do Porto.
-
-Categoria Profissional: Técnico Superior de Diagnóstico e Terapêutica
-
-Formação académica:
-
-Licenciatura em Saúde Ambiental, pela Escola Superior de Saúde do Instituto Politécnico do Porto, em 2019.
-
-Atualmente, a frequentar o Mestrado em Higiene e Segurança das Organizações, na Escola Superior de Saúde do Instituto Politécnico do Porto.
-
-Experiência profissional:
-
-Técnica de Saúde Ambiental, no Agrupamento de Centros de Saúde Douro Sul, desde 1 de abril de 2021.
+[…]
 
 24 de outubro de 2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

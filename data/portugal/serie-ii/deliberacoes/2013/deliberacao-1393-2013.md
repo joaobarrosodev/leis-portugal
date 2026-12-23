@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,17 +150,17 @@ validation:
 
 I - No uso da faculdade conferida pela alínea t) do artigo 20.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, e em conformidade com o disposto nos n.os 1 e 2 do artigo 35.º e dos artigos 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar nos diretores executivos dos Agrupamentos de Centros de Saúde (ACES) do SNS da área da Administração Regional de Saúde do Centro, a saber:
 
-ACES do Baixo Vouga - Dr. Manuel Duarte de Rezende Pereira Sebe;
+ACES do Baixo Vouga - Dr. [nome];
 
-ACES da Cova da Beira - Dr. João Henrique Pereira Bento;
+ACES da Cova da Beira - Dr. [nome];
 
-ACES do Baixo Mondego - Dr. António Manuel Pinto Brochado Moreira de Morais;
+ACES do Baixo Mondego - Dr. [nome];
 
-ACES do Pinhal Interior Norte - Dr. Avelino de Jesus Silva Pedroso;
+ACES do Pinhal Interior Norte - Dr. [nome];
 
-ACES do Pinhal Litoral - Dr.ª Maria Isabel Domingues Poças Santos;
+ACES do Pinhal Litoral - Dr.ª [nome];
 
-ACES do Dão Lafões - Dr. José Armando Marques Neves,
+ACES do Dão Lafões - Dr. [nome],
 
 competências para a prática dos seguintes atos no âmbito dos respetivos ACES:
 

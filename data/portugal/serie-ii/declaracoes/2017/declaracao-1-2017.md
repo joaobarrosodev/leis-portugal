@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ António Luís Beites Soares, Presidente da Câmara Municipal de Penamacor, torn
 
 A Correção Material assim aprovada incide em acertos de cartografia, determinados pela definição dos limites físicos de áreas pertencentes à tipologia de "Solo Urbano", denominada "Espaços de Uso Especial", os quais extravasam as áreas que se pretendiam afetas aos mesmos nos termos dos equipamentos previstos ou já existentes no local; conforme o disposto na alínea a) do n.º 1 do artigo 122.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, afetando a seguinte peça desenhada:
 
-Desenho n.º 01.2 - Planta de Ordenamento - Classificação e Qualificação do Solo; correção dentro do perímetro urbano de Penamacor, abrangendo os limites físicos de duas áreas pertencentes à tipologia "Espaços de Uso Especial", localizadas nos limites oriental e ocidental da vila de Penamacor, em espaços respetivamente afetos a equipamento de apoio social, (propriedade do "Instituto Social Cristão Pina Ferraz") e equipamento de lazer e desporto na proximidade da "mata municipal", (propriedade da Câmara Municipal de Penamacor).
+Desenho n.º 01.2 - Planta de Ordenamento - Classificação e Qualificação do Solo; correção dentro do perímetro urbano de Penamacor, abrangendo os limites físicos de duas áreas pertencentes à tipologia "Espaços de Uso Especial", localizadas nos limites oriental e ocidental da vila de Penamacor, em espaços respetivamente afetos a equipamento de apoio social, (propriedade do "Instituto Social [nome]") e equipamento de lazer e desporto na proximidade da "mata municipal", (propriedade da Câmara Municipal de Penamacor).
 
 A Correção Material incide ainda no Regulamento do Plano Diretor Municipal, justificando-se neste caso por manifesta omissão no conteúdo do "Quadro 6"; a qual gera incongruência entre este e a "Planta de Ordenamento - Classificação e Qualificação do Solo" do Plano; situação configurada no disposto da alínea b) do n.º 1 do artigo 122.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio. De facto a correção ao "Quadro 6" que dispõe sobre os usos permitidos para a categoria de "Solo Rústico", designada como "Áreas de Edificação Dispersa"; resulta diretamente da constatação de que ao não conter o uso de "Equipamentos de Utilização Coletiva", contradiz os usos afetos a esta categoria, nomeadamente na "Planta de Ordenamento", (Desenho n.º 01.2) a qual afeta já a um "Equipamento de Utilização Coletiva" em "Áreas de Edificação Dispersa"; localizado em "Quinta da Sr.ª do Incenso" - "Unidade de Cuidados Continuados e Estrutura Residencial de Pessoas Idosas"; por essa mesma razão assinalado na categoria de solo "Áreas de Edificação Dispersa".
 

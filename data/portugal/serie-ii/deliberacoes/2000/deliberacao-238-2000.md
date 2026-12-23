@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,31 +116,31 @@ Movimentar contas bancárias em nome da unidade especializada, quer a débito qu
 
 As referidas competências são conferidas aos seguintes directores/coordenadores:
 
-Dr.ª Maria Isabel Santos de Prado e Castro - CAT de Aveiro.
+Dr.ª [nome] - [nome].
 
-Dr. João Maria Fatela David - CAT de Castelo Branco.
+Dr. [nome] - CAT de Castelo Branco.
 
-Dr.ª Teresa Maria Filipe Nunes Vicente Amaral Dias - CAT de Coimbra.
+Dr.ª [nome] - [nome].
 
-Dr. Vítor Manuel Sainhas de Oliveira - CAT da Covilhã.
+Dr. [nome] - [nome].
 
-Dr. António Manuel Freire Cardoso Ferreira - CAT da Guarda.
+Dr. [nome] - [nome].
 
-Dr.ª Paula Marisa Cerveira Alves Carriço - CAT da Figueira da Foz.
+Dr.ª [nome] - CAT da Figueira da Foz.
 
-Dr. Marino Jorge Rodrigues Tralhão - CAT de Leiria.
+Dr. [nome] - [nome].
 
-Dr. Luís Manuel Silva Pereira Fonseca - CAT de Peniche.
+Dr. [nome] - [nome].
 
-Dr. Fernando Henriques Pereira - CAT de Pombal.
+Dr. [nome] - [nome].
 
-Dr. António Júlio Simões da Silva Santos - CAT de Viseu.
+Dr. [nome] - [nome].
 
-Dr.ª Ernestina Neto da Cruz - CIAC.
+Dr.ª [nome] - CIAC.
 
-Dr.ª Maria Alice Rêgo da Silveira e Castro - Comunidade Terapêutica Arco-Íris.
+Dr.ª [nome] - Comunidade Terapêutica Arco-Íris.
 
-Dr. João Nunes Lopes Curto - Unidade de Desabituação.
+Dr. [nome] - Unidade de Desabituação.
 
 Esta decisão produz efeitos a partir da presente data, ficando ratificados todos os actos que, no âmbito dos poderes conferidos, tenham sido praticados.
 

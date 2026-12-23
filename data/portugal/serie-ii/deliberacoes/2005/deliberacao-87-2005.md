@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,71 +90,71 @@ Deliberação n.º 87/2005. - Por deliberação do conselho de administração d
 
 Enfermeira supervisora:
 
-Isabel Maria Oliveira Silva.
+[nome].
 
 Enfermeira-chefe:
 
-Laurentina Silva Ferreira.
+[nome].
 
 Enfermeiras especialistas:
 
-Ana Paula Marques.
+[nome].
 
-Cláudia Regina Rocha Ventura.
+[nome].
 
-Fernanda Maria Jesus Mourão.
+[nome].
 
-Isabel Margarida Matos Andrês.
+[nome].
 
-Maria Nazaré Amado Lima Bessa.
+[nome].
 
 Enfermeiros graduados:
 
-Cândida Maria Caldas Silva.
+[nome].
 
-Carla Maria Neves Costa Rodrigues.
+[nome].
 
-Carla Marina Marrecas Tavares Beirão.
+[nome].
 
-Cristina Maria Fonseca Ferreira Cancela Rodrigues.
+[nome].
 
-Dorinda Helena Teixeira Godinho de Magalhães.
+[nome].
 
-Isabel Maria Mesquita Pinto Moura.
+[nome].
 
-Manuel José Duarte Silva Lopes.
+[nome].
 
-Manuela Fernanda Pereira Silva Mendes.
+[nome].
 
-Manuela Luísa Sá Paiva Silva.
+[nome].
 
-Susana Maria Rebelo Sousa Ferreira.
+[nome].
 
 3 de Janeiro de 2005:
 
 Enfermeira-chefe:
 
-Luísa Maria Pires Cunha.
+[nome].
 
 Enfermeiros graduados:
 
-Ana Paula Oliveira Freire Escada Fonseca.
+[nome].
 
-José Henrique Jesus Ferreira Coimbra.
+[nome].
 
-Lúcia Fátima Costa Ribas Teixeira.
+[nome].
 
-Luís António Ferreira.
+[nome].
 
-Maria Clotilde Pires Mata Martins.
+[nome].
 
-Maria Emília Soares Pereira Leite Pinto Silva.
+[nome].
 
-Maria Helena Silva Festas Maia.
+[nome].
 
-Noémia de Fátima Anjos Soares.
+[nome].
 
-Olga Natividade Silva Galhardo.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:992119309:por
 title: Deliberação n.º 1566/2025
 short_title: null
-summary: Delegação de competências do conselho geral no Dr. Carlos Peixoto e na Dr.ª Rita Brazete.
+summary: Delegação de competências do conselho geral no Dr. [nome] e na Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1566/2025
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 16 de dezembro de 2025, deliberou, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação que lhe foi conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar, a competência conferida ao Conselho Geral, pela alínea f), do n.º 1, do artigo 46.º do EOA, para proceder à inscrição dos Advogados e Advogados Estagiários, bem como, para decidir sobre os pedidos de suspensão de inscrição requeridos por Advogados nos termos do n.º 3, do artigo 46.º do Regulamento de Inscrição de Advogados e Advogados Estagiários - Regulamento n.º 913-C/2025, de 28 de dezembro, no Senhor Vice-Presidente do Conselho Geral, Dr. Carlos Peixoto e na Senhora Vogal do Conselho Geral, Dra. Rita Brazete, para as inscrições no âmbito do Conselho Regional de Coimbra.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 16 de dezembro de 2025, deliberou, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação que lhe foi conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar, a competência conferida ao Conselho Geral, pela alínea f), do n.º 1, do artigo 46.º do EOA, para proceder à inscrição dos Advogados e Advogados Estagiários, bem como, para decidir sobre os pedidos de suspensão de inscrição requeridos por Advogados nos termos do n.º 3, do artigo 46.º do Regulamento de Inscrição de Advogados e Advogados Estagiários - Regulamento n.º 913-C/2025, de 28 de dezembro, no Senhor Vice-Presidente do Conselho Geral, Dr. Carlos Peixoto e na Senhora Vogal do Conselho Geral, Dra. [nome], para as inscrições no âmbito do Conselho Regional de Coimbra.
 
 Mais deliberou, revogar o n.º 3), da [Deliberação n.º 761/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/761-2025-921436613), publicada no Diário da República, 2.ª série, n.º 114, de 16 de junho de 2025.
 

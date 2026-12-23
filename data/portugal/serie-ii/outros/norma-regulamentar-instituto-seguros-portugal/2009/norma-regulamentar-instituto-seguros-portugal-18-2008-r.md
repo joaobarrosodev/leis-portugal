@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -267,7 +269,7 @@ A sociedade gestora de fundos de pensões que se encontre em risco de ficar numa
 
 1 - O processo de disponibilização e envio dos elementos financeiros e estatísticos previstos no artigo 3.º é efectuado através da utilização do Portal ISPnet residente em www.isp.pt.
 
-2 - Os relatórios para efeitos de supervisão estabelecidos no artigo 4.º, bem como os elementos definidos nos artigos 5.º e 6.º e os elementos de reporte pontual previstos no Capítulo III devem ser remetidos para o email supervisao@isp.pt.
+2 - Os relatórios para efeitos de supervisão estabelecidos no artigo 4.º, bem como os elementos definidos nos artigos 5.º e 6.º e os elementos de reporte pontual previstos no Capítulo III devem ser remetidos para o email [número].
 
 ###### Artigo 14.º — Prazos de envio
 

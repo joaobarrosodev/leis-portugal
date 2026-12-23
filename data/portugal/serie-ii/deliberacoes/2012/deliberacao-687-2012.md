@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1471629:por
 title: Deliberação n.º 687/2012
 short_title: null
-summary: Autorizada a acumulação de funções públicas à técnica principal de higiene oral Maria de Jesus Capela e Capela
+summary: Autorizada a acumulação de funções públicas à técnica principal de higiene oral [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 687/2012
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 21 de dezembro de 2011, foi autorizada a acumulação de funções públicas a Maria de Jesus Capela e Capela, Técnica Principal de Higiene Oral, na Universidade Sénior de Aljustrel. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 21 de dezembro de 2011, foi autorizada a acumulação de funções públicas a [nome], Técnica Principal de Higiene Oral, na Universidade Sénior de Aljustrel. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 11 de maio de 2012. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

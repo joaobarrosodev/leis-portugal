@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18838
 title: Autorização da CNPD n.º 3939/2009
 short_title: null
-summary: MARIA ROSA INVERNO VIEGAS CARROMEU — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ROSA INVERNO VIEGAS CARROMEU'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 2239-08
 AUTORIZAÇÃON° 3939 12009
-Maria Rosa Inverno Viegas Carromeu que se dedica ao comércio a retalho de produtos para animais de estimação, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Gil Fernandes, n.º2 - Bairro da Boa
+[nome] que se dedica ao comércio a retalho de produtos para animais de estimação, veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Esperança - Alto Estanqueiro, no Montijo ("ROLIZOO").
 A empresa declara que não existe comissão de trabalhadores.
 O sistema é constituído por 10 câmaras que captam imagens do interior do estabelecimento e do parque de estacionamento privativo.
@@ -103,7 +103,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (*).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Rosa Inverno Viegas Carromeu.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

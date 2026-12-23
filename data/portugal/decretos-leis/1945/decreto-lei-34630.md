@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34630-1945-529191
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34630-1945-529191
+  content_url: https://files.diariodarepublica.pt/1s/1945/05/11500/04400441.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:20:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9df0dca3a2c8dd651ee4db09929165ebe221025c2d1d0866336509d017ab2da4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -93,18 +96,108 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:20:33Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34630
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/05/11500/04400441.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/05/11500/04400441.pdf)
+
+Sendo necessário habilitar mais alguns oficiais com o curso de engenheiro hidrógrafo;
+
+Aconselhando a experiência, colhida de 1930 para cá, a modificar as condições da admissão ao curso, bem como a alterar a sua constituição, de forma a melhorar a preparação dos futuros engenheiros hidrógrafos ;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Quando fôr julgado conveniente será aberto concurso documental na Repartição do Pessoal da Superintendência dos Serviços da Armada para a frequência do curso de engenheiros hidrógrafos, a que poderão concorrer os primeiros tenentes da classe de marinha e os segundos tenentes da mesma classe que satisfaçam às condições especiais de promoção relativas a tirocínios de embarque. |
+
+§ único. O limite máximo da idade dos candidatos será fixado, para cada concurso, por despacho do Ministro da Marinha, mas êsse limite não poderá exceder o de 35 anos, feitos no ano do concurso.
+
+Art. 2.º Os candidatos serão classificados segundo a média das classificações por êles obtidas na Escola Naval, nas cadeiras do 1.º grupo (cálculo e mecânica), do 2.º grupo (navegação), na de elementos de geodesia, topografia e hidrografia e do 9.º grupo (electricidade e. T. S. F.), ou nas cadeiras correspondentes do regime escolar que antecedeu o actual, média que deverá ser aproximada a centésimos de valor. |
+
+8 único. Em igualdade de classificação serão consideradas condições de preferência a apresentação de trabalhos relativos a assuntos de hidrografia de reconhecido mérito e o tempo de serviço em missões hidrográficas, com boas informações.
+
+Art. 3.º A classificação a que se refere o artigo anterior será efectuada por uma comissão constituída pelo chefe da Repartição do Pessoal da Superintendência dos ' Serviços da Armada, pelo director dos serviços de hidrografia, navegação e meteorologia náutica e por um engenheiro hidrógrafo indicado pela Direcção Geral da Marinha, sendo a nomeação, pela ordem da classificação, ordenada pelo Ministro da Marinha, sob proposta do superintendente dos serviços da armada.
+
+Art. 4.º O curso de engenheiro hidrógrafo compreende as cadeiras e os tirocínios práticos seguintes :
+
+Cadeiras :
+
+Na Faculdade de Ciências ou no Instituto Superior
+
+Técnico:
+
+Cáleulo infinitesimal ou cáleulo diferencial, integral e das variações ;
+
+Mecânica racional ;
+
+Geologia.
+
+Na Faculdade de Ciências:
+
+Astronomia ;
+
+Geodesia ;
+
+Geografia física e física do globo :.
+
+Curso de aperfeiçoamento de astronomia.
+
+No Instituto Superior Técnico:
+
+Materiais e processos gerais de construção;
+
+Resistência de materiais e estabilidade (1.º parte);
+
+Resistência de materiais e estabilidade (2.º parte);
+
+Hidráulica geral — máquinas hidráulicas ;
+
+Trabalhos marítimos e fluviais. ,
+
+No Ministério da Marinha:
+
+Aperfeiçoamentos de hidrografia;
+
+Aperfeiçoamentos de radioelectricidade.
+
+Tirocínios práticos :
+
+No Observatório Astronómico de Lisboa 3 meses No Observatório Geofísico de Coimbra. 1 mês No Instituto Geográfico e Cadastral 2 meses Na Direcção Geral dos Serviços Hidráaulicos ll. 2 meses Na Direcção Geral da Marinha 4 meses S 1.º As cadeiras de aperfeiçoamentos de hidrografia e de aperfeiçoamentos de radioelectricidade terão a duração, respectivamente, de um ano e de um semestre e os seus programas, elaborados pelos respectivos professores, depois de aprovados por despacho do Ministro da Marinha, serão publicados em portaria.
+
+S§ 2.º O tirocínio prático na Direcção Geral da Marinha constará de estágios na Direcção de Hidrografia, Navegação e Meteorologia Náutica, na Direcção de Faróis, na Estação de Biologia Marítima e nos navios hidrográficos e de um levantamento hidrográfico dirigido pelo professor da cadeira de aperfeiçoamentos de hidrografia, sendo a duração de cada estágio e o período destinado ao levantamento hidrográfico fixados por despacho do Ministro da Marinha, soh proposta do director geral da marinha.
+
+S§ 3.º De cada tirocínio prático deverá ser apresentado relatório, que poderá ser colectivo se os oficiais tirocinantes tiverem trabalhado em comum.
+
+Art. 5.º O professor da cadeira de aperfeiçoamentos de hidrografia será, em regra, o professor da cadeira de elementos de geodesia, topografia e hidrografia da Escola Naval, mas, quando não fôr aconselhável a acumulação, será nomeado um engenheiro hidrógrafo, ouvida a Direcção de Hidrografia, Navegação e Meteorologia Náutica.
+
+Art. 6.º O professor da cadeira de aperfeiçoamentos de radioelectricidade será nomeado entre os oficiais com —o curso de aperfeiçoamento em radioelectricidade e comunicações, onvida a Direcção do Serviço de Electricidade e Comunicações.
+
+Art. 7.º Os professores das cadeiras de aperfeiçoamentos de hidrografia e de aperfeiçoamentos de radioelectricidade terão os vencimentos correspondentes aos professores da Escola Naval e a sua nomeação será feita com a antecedência que fôr julgada indispensável à elaboração dos programas dessas cadeiras.
+
+Art. 8.º Os júris dos exames das cadeiras de aperfeiçoamentos de hidrografia e de aperfeiçoamentos de radioelectricidade serão presididos, respectivamente, pelo director geral da marinha e pelo superintendente dos serviços da armada, tendo o primeiro como vogais o profossor da cadeira e um engenheiro hidrógrafo proposto pela Direcção de Hidrografia, Navegação e Meteorologia Náutica%e o segundo o professor da cadeira e um oficial proposto pela Direcção do Serviço de Electricidade e Comunicações.
+
+Art. 9.º À duração do curso é fixada em quatro anos, mas poderá ser autorizada a sua prorrogação por mais um ano desde que ela se justifique por doença grave ou prolongada do oficial ou por outra causa de fôrça maior.
+
+Art. 10.º Aos oficiais que concluírem o curso com aproveitamento, o que será verificado por um júri com a mesma constituição que o do exame da cadeira de aperfeiçoamentos de hidrografia, será passada, pela Direcção de Hidrografia, Navegação e Meteorologia Náutica, a carta de engenheiro hidrógrafo, onde constará a respectiva classificação, que resultará do arredondamento ao número inteiro mais próximo da média das classificações obtidas nas cadeiras teóricas e em cada um dos tirocínios práticos, sendo estes classificados pelo referido júri.
+
+Art. 11.º Durante a frequência do curso os oficiais receberão o sôldo e o vencimento de exercício do seu pôsto. Durante o estágio nos navios hidrográficos e na execução do levantamento hidrográfico vencerão como os oficiais da mesma patente em idênticos serviços; se voarem em serviço para execução de trabalhos de fotogrametria, vencerão como os oficiais de igual patente não especializados em aviação.
+
+Art. 12.º As propinas na Faculdade de Ciências e no Instituto Superior Técnico constituirão encargo do Ministério da Marinha.
+
+& Art. 13.º Éste decreto revoga e substitue os decretos n.º 19:017, de 5 de Novembro de 1930, e n.º 24:096, de 29 de Junho de 1934, e altera o $& único do artigo 59.º do decreto n.º 28:211, de 23 de Novembro de 1937.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Maio de 1945. — AnTÓóNIO ÓscaR DE FRrAGOSO CARMONA — Amtónio de Oliveira Salazar — Júlio Carlos' Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa "Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

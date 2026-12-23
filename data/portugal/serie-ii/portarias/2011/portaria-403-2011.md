@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Quadro de Oficiais PA
 
 ALF GRAD TEN, os:
 
-TEN RHL 133148 F Rodolfo Francisco dos Santos AFA
+TEN RHL [número] F [nome]
 
-TEN PA 132421 H Eduardo Filipe Areia da Silva Brás BA 6
+TEN PA [número] H [nome] 6
 
-TEN TPAA 133548 A Carla Sofia dos Santos Melo AFA
+TEN TPAA [número] A [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2009.
 
 Preenchem vagas em aberto no respectivo Quadro.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/PA 130944-H Andreia de Sousa Marques.
+São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/PA [número] [nome].
 
 Mantêm o escalão remuneratório em que se encontram.
 

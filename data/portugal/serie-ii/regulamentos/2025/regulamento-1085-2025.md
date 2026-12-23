@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -338,7 +340,7 @@ em que:
 
 VTCai Montante financeiro que EG SIGRE «a» tem direito a receber de (se positivo) ou o dever de pagar a (se negativo) outras EG SIGRE, relativamente à UAC “i” no ano, expresso em euros;
 
-Tai Quantitativo real de material retomado pela EG SIGRE «a» na UAC “i” no ano, expresso em toneladas;
+[nome] real de material retomado pela EG SIGRE «a» na UAC “i” no ano, expresso em toneladas;
 
 Tdai Quantitativo teórico de material a retomar pela EG SIGRE “a” na UAC “i” no ano, que resulta do produto das retomas reais totais nessa UAC pela quota de mercado atualizada da EG SIGRE, expresso em toneladas;
 

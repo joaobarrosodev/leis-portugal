@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1310696:por
 title: Deliberação n.º 1880/2007
 short_title: null
-summary: Passagem ao regime de horário parcial de vinte e duas horas semanais da assistente graduada Adelaide Augusta Mendes
-  Vitorino
+summary: Passagem ao regime de horário parcial de vinte e duas horas semanais da assistente graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +92,6 @@ validation:
 
 # Deliberação n.º 1880/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Agosto de 2007, proferido por competência própria, foi autorizada à assistente graduada de ginecologia/obstetrícia Adelaide Augusta Mendes Vitorino a passagem ao regime de tempo parcial de vinte e duas horas semanais, com início a 1 de Outubro de 2007 e pelo período de dois anos, para assistência a filho menor, nos termos do n.º 1 do artigo 45.º da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, conjugado com o n.º 1 do artigo 80.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 29 de Julho.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Agosto de 2007, proferido por competência própria, foi autorizada à assistente graduada de ginecologia/obstetrícia [nome] a passagem ao regime de tempo parcial de vinte e duas horas semanais, com início a 1 de Outubro de 2007 e pelo período de dois anos, para assistência a filho menor, nos termos do n.º 1 do artigo 45.º da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, conjugado com o n.º 1 do artigo 80.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 29 de Julho.
 
 7 de Setembro de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

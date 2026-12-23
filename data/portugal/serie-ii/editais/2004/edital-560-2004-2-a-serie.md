@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,20 +170,20 @@ d) Resultado de entrevista, se julgada necessária.
 
 12 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Pedro Augusto Lynce de Faria, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Presidente - [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 Vogais efectivos:
 
-José Augusto Ambrósio da Costa Ferreira, director do Serviço Nacional Coudélico, do Ministério da Agricultura, Desenvolvimento Rural e Pescas.
+[nome], director do Serviço Nacional Coudélico, do Ministério da Agricultura, Desenvolvimento Rural e Pescas.
 
-Manuel d'Orey Cancela d'Abreu, professor associado da Universidade de Évora.
+[nome], professor associado da Universidade de Évora.
 
-Francisco Luís Mondragão Rodrigues, presidente do conselho directivo da Escola Superior Agrária de Elvas, do Instituto Politécnico de Portalegre.
+[nome], presidente do conselho directivo da Escola Superior Agrária de Elvas, do Instituto Politécnico de Portalegre.
 
 Vogais suplentes:
 
-José Manuel Rato Nunes, professor-adjunto da Escola Superior Agrária de Elvas, do Instituto Politécnico de Portalegre.
+[nome], professor-adjunto da Escola Superior Agrária de Elvas, do Instituto Politécnico de Portalegre.
 
-Noémia do Céu Machado Farinha, professora-adjunta da Escola Superior Agrária de Elvas, do Instituto Politécnico de Portalegre.
+[nome], professora-adjunta da Escola Superior Agrária de Elvas, do Instituto Politécnico de Portalegre.
 
 15 de Abril de 2004. - O Presidente, Nuno Manuel Grilo de Oliveira.

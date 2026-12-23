@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 3052/2009
 
 Rectifica o aviso n.º 19 792/2009
 
-Para os devidos efeitos, rectifica-se o aviso publicado na 2.ª série do Diário da República, n.º 213, de 3 de Novembro de 2009. Assim, onde se lê «Maria Idalina Gonçalves Lencastre Meneses» deve ler-se «Maria Idalina Gonçalves Alves Lencastre Meneses».
+Para os devidos efeitos, rectifica-se o aviso publicado na 2.ª série do Diário da República, n.º 213, de 3 de Novembro de 2009. Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 26 de Novembro de 2009. - O Director do Departamento Municipal de Recursos Humanos, por subdelegação de competências, José Pinto Ferreira.
 

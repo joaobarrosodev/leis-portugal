@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 Deliberação n.º 1571/2001. - Por deliberação do Conselho Superior do Ministério Público de 20 de Junho de 2001:
 
-Licenciado Mário António Mendes Serrano, juiz de direito, em comissão de serviço como docente no Centro de Estudos Judiciários - nomeado, em comissão de serviço, vogal do conselho consultivo da Procuradoria-Geral da República, após ter sido obtida autorização para a referida comissão de serviço, por urgente conveniência de serviço, com efeitos a partir de 7 de Setembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.) (Aceitação da nomeação: cinco dias.)
+Licenciado [nome], juiz de direito, em comissão de serviço como docente no Centro de Estudos Judiciários - nomeado, em comissão de serviço, vogal do conselho consultivo da Procuradoria-Geral da República, após ter sido obtida autorização para a referida comissão de serviço, por urgente conveniência de serviço, com efeitos a partir de 7 de Setembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.) (Aceitação da nomeação: cinco dias.)
 
 24 de Setembro de 2001. - O Secretário, Jorge Albino Alves Costa.

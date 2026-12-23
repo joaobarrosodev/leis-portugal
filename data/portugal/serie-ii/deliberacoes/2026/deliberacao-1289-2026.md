@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1196087051:por
 title: Deliberação n.º 1289/2026
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Ana Filipa dos Santos Cação Luz no cargo de diretora do Departamento
-  de Planeamento e Gestão de Recursos Humanos na Saúde.
+summary: Designação, em regime de substituição, da licenciada [nome] no cargo de diretora do Departamento de Planeamento e
+  Gestão de Recursos Humanos na Saúde.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ A designação em regime de substituição dos cargos de direção intermédia d
 
 Assim, o Conselho Diretivo da ACSS, I. P., na sua reunião de 24 de setembro de 2026, deliberou:
 
-1 - Designar, em regime de substituição, a licenciada, Ana Filipa dos Santos Cação Luz no cargo de Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Designar, em regime de substituição, a licenciada, [nome] no cargo de Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente designação produz efeitos a 10 de novembro de 2026.
 
@@ -109,42 +111,6 @@ Assim, o Conselho Diretivo da ACSS, I. P., na sua reunião de 24 de setembro de 
 
 ## ANEXO — Nota curricular
 
-Dados pessoais:
-
-Nome: Ana Filipa dos Santos Cação Luz.
-
-Data de nascimento: 1 de junho de 1972.
-
-Nacionalidade: portuguesa.
-
-Habilitações académicas e profissionais:
-
-Executive Master em Gestão dos Serviços de Saúde, pelo ISCTE Executive Education.
-
-Pós-licenciatura de Especialização em Enfermagem de Saúde Infantil e Pediatria, pela Escola Superior de Saúde da Cruz Vermelha Portuguesa, em 2009.
-
-Licenciatura em Direito, pela Faculdade de Direito da Universidade Lusíada, em 2008.
-
-Licenciatura em Enfermagem, pela Escola Superior de Enfermagem Calouste Gulbenkian de Lisboa, em 2006.
-
-Bacharelato em Enfermagem, pela Escola Superior de Enfermagem do Instituto Português de Oncologia de Lisboa Francisco Gentil, em 1995.
-
-Percurso profissional:
-
-Desde final de outubro de 2023 exerce funções de Coordenadora da Unidade de Formação e Desenvolvimento de Recursos Humanos da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), assegurando a coordenação estratégica, técnica e operacional das áreas da formação especializada e contínua dos profissionais de saúde, com particular destaque para o internato médico, a residência farmacêutica, a formação especializada em física médica e os estágios dos técnicos superiores de saúde. Exerce ainda funções de representação institucional e de apoio técnico à decisão.
-
-Entre abril e outubro de 2023 exerceu funções de técnica superior na Divisão de Saúde Sexual, Reprodutiva, Infantil e Juvenil da Direção-Geral da Saúde, colaborando na análise de propostas legislativas na área da saúde.
-
-Entre março de 2015 e abril de 2023 exerceu funções de técnica superior jurista na Administração Central do Sistema de Saúde, I. P., onde desenvolveu atividade jurídica especializada na área dos recursos humanos da saúde, com participação no processo de avaliação dos Administradores Hospitalares, na implementação da Residência Farmacêutica, elaboração de pareceres jurídicos, orientações técnicas e instrumentos normativos, bem como acompanhamento de processos de negociação coletiva.
-
-Entre 2008 e 2015 exerceu funções de Enfermeira Coordenadora do Serviço de Cardiologia Pediátrica do Hospital de Santa Cruz, atualmente integrado na Unidade Local de Saúde de Lisboa Ocidental.
-
-Entre 1995 e 2008 exerceu funções de enfermeira nos serviços de Cirurgia Cardiotorácica e de Cardiologia Pediátrica do Hospital de Santa Cruz.
-
-Outras funções relevantes:
-
-Presidente do Conselho de Física Médica e dos Conselhos Coordenadores dos Estágios de Psicologia e de Nutrição da ACSS, I. P.
-
-Participa regularmente em júris de procedimentos concursais nacionais no âmbito do internato médico, residência farmacêutica e formação especializada em física médica.
+[…]
 
 320063193

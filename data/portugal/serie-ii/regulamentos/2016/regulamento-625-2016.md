@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Regulamento n.º 625/2016
 
-Conforme disposto na alínea b) do n.º 2 do artigo 162.º do [Decreto-Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2007-518415), de 10 de setembro, a Escola Superior de Saúde Egas Moniz (ESSEM), torna público o Regulamento dos Concursos Especiais de Acesso e ingresso no Ensino Superior. Ouvidos os órgãos académicos e após aprovação pelo Diretor da ESSEM, a Egas Moniz - Cooperativa de Ensino Superior, C. R. L., sua entidade instituidora, manda publicar o referido Regulamento.
+Conforme disposto na alínea b) do n.º 2 do artigo 162.º do [Decreto-Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2007-518415), de 10 de setembro, a Escola Superior de Saúde [nome] (ESSEM), torna público o Regulamento dos Concursos Especiais de Acesso e ingresso no Ensino Superior. Ouvidos os órgãos académicos e após aprovação pelo Diretor da ESSEM, a Egas Moniz - Cooperativa de Ensino Superior, C. R. L., sua entidade instituidora, manda publicar o referido Regulamento.
 
 23 de junho de 2016. - O Presidente da Direção, José António Mesquita Martins dos Santos.
 
@@ -105,7 +107,7 @@ Regulamento dos Concursos Especiais de Acesso e Ingresso no Ensino Superior
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente Regulamento disciplina os regimes de acesso e ingresso ao ensino superior na Escola Superior de Saúde Egas Moniz (ESSEM), através dos concursos especiais.
+1 - O presente Regulamento disciplina os regimes de acesso e ingresso ao ensino superior na Escola Superior de Saúde [nome] (ESSEM), através dos concursos especiais.
 
 2 - Este Regulamento contempla um Edital, a publicar anualmente no sítio da internet, que estipulará, entre outras informações, o número de vagas disponíveis e prazos de candidatura.
 

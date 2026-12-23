@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 2168/2009
 
-Por deliberação do Conselho de Administração, de 22/05/2009, e precedendo concurso interno de acesso limitado para preenchimento de 1 lugar de técnico principal - farmácia, da carreira dos técnicos de diagnostico e terapêutica, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, ao abrigo da alínea a) do n.º 1 do artigo 18.º da [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, com a técnica de 2.ª classe, Ana Paula da Silva Pinto.
+Por deliberação do Conselho de Administração, de 22/05/2009, e precedendo concurso interno de acesso limitado para preenchimento de 1 lugar de técnico principal - farmácia, da carreira dos técnicos de diagnostico e terapêutica, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, ao abrigo da alínea a) do n.º 1 do artigo 18.º da [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, com a técnica de 2.ª classe, [nome].
 
 17 de Julho de 2009. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.
 

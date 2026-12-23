@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Aviso (extrato) n.º 6329/2023
 
-1 - Nos termos do disposto nos artigos 30.º e 33.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho (LTFP), conjugado com o artigo 11.º da portaria n.º 233/2022, de 9 de setembro, torna-se público que por despacho de 16/02/2023 da Reitora da Universidade de Évora, se encontra aberto, pelo prazo de dez dias úteis contados a partir da data de publicação do presente aviso, procedimento concursal na modalidade de relação jurídica de emprego incerto até à duração do projeto LIFE Águeda, Ref.ª TS-LIFE23, e de outros projetos a decorrer no MARE, tendo em vista o preenchimento de um posto de trabalho, na categoria de técnico superior, previsto e não ocupado no mapa de pessoal da Universidade de Évora.
+1 - Nos termos do disposto nos artigos 30.º e 33.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho (LTFP), conjugado com o artigo 11.º da portaria n.º 233/2022, de 9 de setembro, torna-se público que por despacho de 16/02/2023 da Reitora da Universidade de Évora, se encontra aberto, pelo prazo de dez dias úteis contados a partir da data de publicação do presente aviso, procedimento concursal na modalidade de relação jurídica de emprego incerto até à duração do projeto LIFE [nome], Ref.ª TS-LIFE23, e de outros projetos a decorrer no MARE, tendo em vista o preenchimento de um posto de trabalho, na categoria de técnico superior, previsto e não ocupado no mapa de pessoal da Universidade de Évora.
 
 2 - Local de trabalho - MARE, Centro de Ciências do Mar e do Ambiente, Universidade de Évora, apartado 94, 7002-554 Évora.
 
-3 - Caraterização do posto de trabalho: O posto de trabalho carateriza-se pelo exercício de funções na categoria de técnico superior, tal como descrito no anexo a que se refere o n.º 2 do artigo 88.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 20 de junho, nomeadamente: Apoio à gestão, realização de relatórios periódicos de progresso, preparação de artigos científicos e no desenvolvimento de iniciativas de divulgação científica do projeto de investigação LIFE Águeda e apoio ao tratamento dos dados obtidos no projeto, nomeadamente dados recolhidos através de biotelemetria em peixes migradores e referentes a imagens acústicas obtidos no âmbito da monitorização de passagem para peixes.
+3 - Caraterização do posto de trabalho: O posto de trabalho carateriza-se pelo exercício de funções na categoria de técnico superior, tal como descrito no anexo a que se refere o n.º 2 do artigo 88.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 20 de junho, nomeadamente: Apoio à gestão, realização de relatórios periódicos de progresso, preparação de artigos científicos e no desenvolvimento de iniciativas de divulgação científica do projeto de investigação LIFE [nome] e apoio ao tratamento dos dados obtidos no projeto, nomeadamente dados recolhidos através de biotelemetria em peixes migradores e referentes a imagens acústicas obtidos no âmbito da monitorização de passagem para peixes.
 
 Principais Tarefas:
 

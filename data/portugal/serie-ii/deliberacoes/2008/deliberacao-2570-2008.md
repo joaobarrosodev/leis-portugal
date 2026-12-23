@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,60 +92,10 @@ validation:
 
 # Deliberação n.º 2570/2008
 
-Na sequência da publicitação da oferta de emprego público para selecção de um titular de cargo de direcção intermédia de 2.º grau, para Chefe de Departamento de Recursos Financeiros e Logística do Instituto Nacional da Propriedade Industrial, e verificados os requisitos legais para o provimento daquele lugar, nos termos do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e face ao currículo que se publica, foi nomeado pelo Digníssimo Conselho Directivo, em regime de comissão de serviço por três anos, para o exercício do cargo de Chefe de Departamento de Recursos Financeiros e Logística, com efeitos a partir de 25/07/2008, o licenciado Henrique Alberto Martins Figueiredo, Técnico Superior do Quadro do Pessoal do INPI.
+Na sequência da publicitação da oferta de emprego público para selecção de um titular de cargo de direcção intermédia de 2.º grau, para Chefe de Departamento de Recursos Financeiros e Logística do Instituto Nacional da Propriedade Industrial, e verificados os requisitos legais para o provimento daquele lugar, nos termos do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e face ao currículo que se publica, foi nomeado pelo Digníssimo Conselho Directivo, em regime de comissão de serviço por três anos, para o exercício do cargo de Chefe de Departamento de Recursos Financeiros e Logística, com efeitos a partir de 25/07/2008, o licenciado [nome], Técnico Superior do Quadro do Pessoal do INPI.
 
 18 de Agosto de 2008. - O Director de Organização e Gestão, Elpídio Santos.
 
 Nota curricular
 
-Nome: Henrique Alberto Martins Figueiredo
-
-Data de Nascimento: 10 de Abril de 1969
-
-Estado Civil: casado
-
-Formação académica e profissional:
-
-Académica:
-
-Mestrado em Gestão e Estratégia Industrial - ISEG - Instituto Superior de Economia e Gestão da UTL - Universidade Técnica de Lisboa - 1993-96.
-
-Frequência do Mestrado em Economia e Política da Energia e do Ambiente
-
-ISEG - Instituto Superior de Economia e Gestão da UTL - Universidade Técnica de Lisboa - 1992-93.
-
-Licenciatura em Economia - área de Política Económica e Planeamento - ISEG - Instituto Superior de Economia e Gestão da UTL - Universidade Técnica de Lisboa - 1987-92.
-
-Actividade Profissional:
-
-Desde Junho 2007 - Chefe do Departamento de Recursos Financeiros e Logística (DRFL), do INPI - Instituto Nacional da Propriedade Industrial - em regime de substituição em acumulação com a Gestão do Sistema de Qualidade (GSQ), continuando neste âmbito a ser responsável pela manutenção da conformidade, com a Norma NP EN ISO 9001:2000, bem como pelos processos de Auditoria Interna, Planeamento e Acompanhamento da Actividade, bem como Coordenador da Comissão de Gestão e Aperfeiçoamento de Processos (CGAP) e pela gestão de vários projectos de melhoria;
-
-Julho de2005 a Junho de 2007: Chefe do Gabinete de Gestão da Qualidade (GGQ) do INPI - Instituto Nacional da Propriedade Industrial, com competências no domínio da criação e implementação do Sistema de Gestão da Qualidade (SGQ), e da respectiva certificação pela Norma NP EN ISO 9001:2000, assumindo por inerência a Coordenação da Comissão de Gestão e Aperfeiçoamento de Processos (CGAP);
-
-Maio de 2001 a Junho 2005: Coordenador e posteriormente Chefe do Departamento de Promoção da Inovação (DPI) do INPI - Instituto Nacional da Propriedade Industrial;
-
-2001 a Setembro 2003: Assistente Convidado do ISEG - Instituto Superior de Economia e Gestão da UTL - Universidade Técnica de Lisboa;
-
-Desde Novembro de 1999 - Técnico Superior do quadro de pessoal do INPI, iniciando funções na Direcção de Estudos e Políticas de Inovação do INPI;
-
-1994 a Outubro 1999: Técnico Superior integrado na Estrutura de Gestão do Programa Operacional do Ambiente, do II Quadro Comunitário de Apoio, a funcionar no âmbito e dependência do Gabinete do Ministro do Ambiente;
-
-1992 a 1994: Colaborador do GEP - Gabinete de Estudos e Planeamento do MIE - Ministério da Indústria e Energia, no âmbito do PROTEDE -Programa Operacional de Transporte e Distribuição de Energia.
-
-Formação profissional
-
-Entre muitas formações destaca-se as seguintes:
-
-"Total Quality Management & Common Assessment Framework" (Significado, Lda, Lisboa, 26 de Junho de 2006 a 17 de Outubro de 2007).
-
-"Repensar os processos para aumentar a performance da empresa" (CEGOC TEA, Lda., Lisboa, 13 a 15 de Novembro de 2006).
-
-"SIADAP para Avaliadores" (Paradoxo Humano, Lda, Lisboa, 13 a 15 de Fevereiro de 2006).
-
-"Guia prático para um Sistema de Gestão da Qualidade - ISO 9001:2000" (CEGOC TEA, Lda., Lisboa, 24 a 27 de Outubro de 2005).
-
-"Auditorias de Qualidade" (OGIMATECH, S. A., Lisboa, 03 de Junho a 09 de Agosto de 2005).
-
-"Seminário de Alta Direcção" (INA - Instituto Nacional de Administração, Oeiras, 12 a 16 de Abril de 2004).
-
-"Formação Pedagógica de Formadores", -(Instituto de Promoção Ambiental, Lisboa, 24 de Fevereiro a 16 de Abril de 1997).
+[…]

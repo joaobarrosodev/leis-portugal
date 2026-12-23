@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Assim, nos termos e para efeitos do disposto na alínea k) do n.º 4 do artigo 1
 
 Deliberação de 22 de julho de 2024
 
-Jorge Frois Colaço, Chefe Da Unidade Planeamento e Gestão Financeira, no uso da competência subdelegada pelo Despacho n.º 34/2024, de 17 de abril.
+[nome], Chefe Da Unidade Planeamento e Gestão Financeira, no uso da competência subdelegada pelo Despacho n.º 34/2024, de 17 de abril.
 
 Alteração por adaptação ao Plano Diretor Municipal de Rio Maior decorrente da entrada em vigor do Programa Especial do Parque Natural das Serra de Aire e Candeeiros (PEPNSAC) e do Plano de Gestão de Riscos de Inundações (PGRI) 2.º ciclo.
 
@@ -123,7 +125,7 @@ Na reunião ordinária da Câmara Municipal de Rio Maior, realizada a vinte e do
 
 3 - Após as diligências referidas no ponto anterior, remeter a declaração para publicação e depósito.
 
-14 de agosto de 2024. - O Chefe da Unidade Planeamento e Gestão Financeira, Jorge Frois Colaço, Mestre.
+14 de agosto de 2024. - O Chefe da Unidade Planeamento e Gestão Financeira, [nome], Mestre.
 
 Alteração por adaptação ao Regulamento do Plano Diretor Municipal
 
@@ -387,7 +389,7 @@ b) Plano de falha - Vale Barco;
 
 c) [...];
 
-d) Marinhas do Sal da Fonte da Bica;
+d) Marinhas do Sal da Fonte [nome];
 
 e) Núcleo de Candeeiros Sul;
 

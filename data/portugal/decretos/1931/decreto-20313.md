@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:501792:por
 title: Decreto n.º 20313
 short_title: null
-summary: Anula o decreto que promoveu João de Araújo de Azevedo Marinho Gomes de Abreu, então sub-director de Fazenda de Moçambique,
-  a director da Fazenda do distrito de Tete, bem como o decreto que depois o transferiu para o lugar de director de Fazenda
-  adjunto do Estado da Índia, validando porém os actos que praticou no exercício dêsses cargos
+summary: Anula o decreto que promoveu [nome], então sub-director de Fazenda de Moçambique, a director da Fazenda do distrito
+  de Tete, bem como o decreto que depois o transferiu para o lugar de director de Fazenda adjunto do Estado da Índia, validando
+  porém os actos que praticou no exercício dêsses cargos
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

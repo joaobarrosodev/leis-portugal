@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 77/2025/2
 
-Nos termos do artigo 173.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, na sua redação atual, Cristina Maria da Costa da Silva, Diretora do Agrupamento de Escolas Gil Vicente (Guimarães), determina a alteração do [Aviso n.º 27260/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/27260-2024-898996420), DR 2.ª série, n.º 236, de 05-12-2024, que procede à delegação de competências na adjunta Sandra Maria Pereira Galante, o qual passa a ter a seguinte redação:
+Nos termos do artigo 173.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, na sua redação atual, [nome], Diretora do Agrupamento de Escolas [nome] (Guimarães), determina a alteração do [Aviso n.º 27260/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/27260-2024-898996420), DR 2.ª série, n.º 236, de 05-12-2024, que procede à delegação de competências na adjunta [nome], o qual passa a ter a seguinte redação:
 
 1) [...]
 

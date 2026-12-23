@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,51 +131,51 @@ d) Para os candidatos não vinculados ao mapa de pessoal da ULS Trás-os-Montes 
 
 Ref.ª A - Serviço de Aprovisionamento:
 
-Presidente: Telma Maria da Costa Coelho Correia, Vogal Executiva do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente: [nome], Vogal Executiva do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogais Efetivos: Sara Alexandra Clemente Caetano Costa Mota, Vogal Executiva e Júlio Manuel Pires de Azevedo, Enfermeiro Diretor, da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogais Efetivos: [nome], Vogal Executiva e [nome], Enfermeiro Diretor, da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogal Suplente: António Gabriel Gonçalves Martins, Vogal Executivo da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogal Suplente: [nome], Vogal Executivo da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
 Ref.ª B - Serviço de Esterilização:
 
-Presidente: António Gabriel Gonçalves Martins, Vogal Executivo do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente: [nome], Vogal Executivo do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogais Efetivos: Sara Alexandra Clemente Caetano da Costa Mota e Telma Maria Costa Coelho Correia, Vogais Executivas da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogais Efetivos: [nome], Vogais Executivas da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogal Suplente: Francisco José Esteves, Diretor Clínico da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogal Suplente: [nome], Diretor Clínico da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
 Ref.ª C - Serviço de Gestão de Doentes:
 
-Presidente: Telma Maria da Costa Coelho Correia, Vogal Executiva do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente: [nome], Vogal Executiva do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogais Efetivos: Sara Alexandra Clemente Caetano Costa Mota, Vogal Executiva e Júlio Manuel Pires de Azevedo, Enfermeiro Diretor, da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogais Efetivos: [nome], Vogal Executiva e [nome], Enfermeiro Diretor, da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogal Suplente: António Gabriel Gonçalves Martins, Vogal Executivo da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogal Suplente: [nome], Vogal Executivo da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
 Ref.ª D - Serviço de Gestão de Recursos Humanos:
 
-Presidente: Telma Maria da Costa Coelho Correia, Vogal Executiva do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente: [nome], Vogal Executiva do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogais Efetivos: Sara Alexandra Clemente Caetano Costa Mota, Vogal Executiva e Júlio Manuel Pires de Azevedo, Enfermeiro Diretor, da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogais Efetivos: [nome], Vogal Executiva e [nome], Enfermeiro Diretor, da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogal Suplente: António Gabriel Gonçalves Martins, Vogal Executivo da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogal Suplente: [nome], Vogal Executivo da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
 Ref.ª E - Serviço de Instalações e Equipamentos:
 
-Presidente: Telma Maria da Costa Coelho Correia, Vogal Executiva do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente: [nome], Vogal Executiva do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogais Efetivos: Sara Alexandra Clemente Caetano Costa Mota, Vogal Executiva e Júlio Manuel Pires de Azevedo, Enfermeiro Diretor, da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogais Efetivos: [nome], Vogal Executiva e [nome], Enfermeiro Diretor, da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogal Suplente: António Gabriel Gonçalves Martins, Vogal Executivo da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogal Suplente: [nome], Vogal Executivo da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
 Ref.ª F - Serviço de Operações Hoteleiras:
 
-Presidente: Júlio Manuel Pires de Azevedo, Enfermeiro Diretor, da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente: [nome], Enfermeiro Diretor, da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-Vogais Efetivos: Sara Alexandra Clemente Caetano Costa Mota e Telma Maria da Costa Coelho Correia, Vogais Executivas do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E.
+Vogais Efetivos: [nome], Vogais Executivas do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E.
 
-Vogal Suplente: António Gabriel Gonçalves Martins, Vogal Executivo da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Vogal Suplente: [nome], Vogal Executivo da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
 7 - Análise e discussão: A comissão ad-hoc analisará e apreciará os documentos, podendo ainda promover a sua discussão pública com cada um dos profissionais interessados.
 

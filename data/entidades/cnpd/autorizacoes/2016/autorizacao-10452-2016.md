@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:96558
 title: Autorização da CNPD n.º 10452/2016
 short_title: null
-summary: Rita Antunes Ribeiro — Investigação no âmbito de doutoramento em psicologia
+summary: '[nome] — Investigação no âmbito de doutoramento em psicologia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rita Antunes Ribeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 10452 12016
 I. Pedido
-Rita Ribeiro Antunes, no âmbito de Doutoramento em Psicologia da Faculdade de
+[nome], no âmbito de Doutoramento em Psicologia da Faculdade de
 Psicologia, Ciências da Educação e do Desporto Blanquerna da Universidade Ramon
 Llull em Barcelona, notificou à Comissão Nacional de Protecção de Dados (CNPD), um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Estilos Parentais, Vinculação e tolerância à Frustração: Transmissão
 Intergeracional Avós-Pais-Netos".
@@ -123,7 +123,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPDP, e ainda da condição referida, consignando-se o seguinte:
-Responsável pelo tratamento: Rita Ribeiro Antunes;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Estilos Parentais, Vinculação e tolerância à Frustração:
 Transmissão Intergeracional Avós-Pais-Netos";
 Categoria de Dados pessoais tratados: código de participação; grau de parentesco, idade, estado civil dos pais, situação profissional dos pais, situação familiar (se o adulto vive com a criança). Escalas de avaliação ENBU-M (estilos parentais-avalia os avós); EMBU- P (estilos parentais-avalia os pais); EVA (vinculação); Teste de

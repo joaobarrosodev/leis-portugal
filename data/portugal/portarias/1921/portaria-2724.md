@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2724-1921-360147
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2724-1921-360147
+  content_url: https://files.diariodarepublica.pt/1s/1921/04/08900/06660666.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:32:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 55dced34775f3a4ee433895be4b887dc9bc729e9662a224b4e26f43e6e1136d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:32:24Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2724
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/08900/06660666.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/08900/06660666.pdf)
+
+"Estando pendente do Congresso da República Portuguesa uma proposta de lei mandando passar a construção dos edifícios de faróis e aquisição e dos aparelhos, dos distritos de Funchal, Ponta Delgada e Angra do Heroismo, para a Repartição dos Faróis do Ministório da Marinha, com o que as respectivas Juntas Gerais concordaram, e sendo da maior conveniência para 0 serviço público que a referida Repartição possa desde já dar comêço à construção de vários edifícios para os faróis dôsses distritos e reparação dos existentes: manda o Govérno da República Portuguesa que, até resolução do Congresso sôbre esta proposta de lei, a 8le presente, nos distritos de Funchal, Ponta Delgada e Angra do Heroismo, a construção e reparação dos edifícios e aquisição de aparelhos fique a cargo da Repartição dos Faróis do Ministério da Marinha.
+
+Paços do Govêrno da República, 29 de Abril de 1921. — O Ministro do Interior, Bernardino Luis Machado Guimarães. — O Ministro da Marinha, Fernando Brederode.
+
+PDAÃS pras DS A PILDLDASDLS SLI PIA OA

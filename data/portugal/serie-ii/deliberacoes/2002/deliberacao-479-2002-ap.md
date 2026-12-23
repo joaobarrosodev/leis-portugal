@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 479/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 17 de Janeiro de 2002, foi autorizada a recondução no cargo de director de serviço aos seguintes médicos:
 
-Dr. Ernesto Rente Rufino, director do serviço de cardiologia, com efeitos reportados a 23 de Dezembro de 2001.
+Dr. [nome], director do serviço de cardiologia, com efeitos reportados a 23 de Dezembro de 2001.
 
-Dr. António Luís Gonçalves Costa Martins, director de serviço de oftalmologia, com efeitos reportados a 22 de Dezembro de 2001.
+Dr. [nome], director de serviço de oftalmologia, com efeitos reportados a 22 de Dezembro de 2001.
 
-Dr. António Augusto Mega Andrade, director de serviço de cirurgia I, com efeitos reportados a 23 de Dezembro de 2001.
+Dr. [nome], director de serviço de cirurgia I, com efeitos reportados a 23 de Dezembro de 2001.
 
-Dr.ª Maria Clara Sampaio Pinto Lisboa, directora do serviço de cirurgia II, com efeitos reportados a 20 de Novembro de 2001.
+Dr.ª [nome], directora do serviço de cirurgia II, com efeitos reportados a 20 de Novembro de 2001.
 
-Dr. Pedro Pereira Henriques, director de serviço de medicina I, com efeitos reportados a 8 de Outubro de 2001.
+Dr. [nome], director de serviço de medicina I, com efeitos reportados a 8 de Outubro de 2001.
 
-Dr. Orlando Pais Gaspar, director de serviço de medicina II, com efeitos reportados a 4 de Fevereiro de 2001.
+Dr. [nome], director de serviço de medicina II, com efeitos reportados a 4 de Fevereiro de 2001.
 
-Dr. Telmo Ferreira Ribeiro, director de serviço de urologia, com efeitos reportados a 30 de Dezembro de 2001.
+Dr. [nome], director de serviço de urologia, com efeitos reportados a 30 de Dezembro de 2001.
 
 21 de Janeiro de 2002. - O Chefe da Repartição de Pessoal, António Martins da Silva.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1693/2011
 
-Por ter saído com inexactidão o sumário do despacho n.º 14605/2011, publicado no Diário da República, 2.ª série, n.º 207, de 27 de Outubro de 2011, rectifica-se que onde se lê «Nomeação de Magda Margarida Valente da Silva Simões dos Penedos e Abrantes para o cargo de chefe de divisão em regime de substituição» deve ler-se «Cessa, a seu pedido, a nomeação de Magda Margarida Valente da Silva Simões dos Penedos e Abrantes, para o cargo de chefe divisão em regime de substituição».
+Por ter saído com inexactidão o sumário do despacho n.º 14605/2011, publicado no Diário da República, 2.ª série, n.º 207, de 27 de Outubro de 2011, rectifica-se que onde se lê «Nomeação de [nome] para o cargo de chefe de divisão em regime de substituição» deve ler-se «Cessa, a seu pedido, a nomeação de [nome], para o cargo de chefe divisão em regime de substituição».
 
 27 de Outubro de 2011. - O Director-Geral, Mário Lobo.
 

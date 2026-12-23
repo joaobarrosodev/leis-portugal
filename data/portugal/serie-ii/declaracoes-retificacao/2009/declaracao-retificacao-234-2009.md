@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ No Diário da República, 2.ª série, n.º 247, de 23 de Dezembro de 2008, à p
 
 Assim, onde se lê:
 
-«... Especialista de Informática Grau 1 Nível 2: José Manuel Alves Chanoca e Vasco Manuel Rosário Raminhos, posicionados no índice 480, escalão 1;...».
+«... Especialista de Informática Grau 1 Nível 2: [nome], posicionados no índice 480, escalão 1;...».
 
 deve ler-se:
 
-«... Especialista de Informática Grau 1 Nível 2: José Manuel Alves Chanoca, posicionado no indicie 560, escalão 3 e Vasco Manuel Rosário Raminhos, posicionado no índice 520, escalão 2;...».
+«... Especialista de Informática Grau 1 Nível 2: [nome], posicionado no indicie 560, escalão 3 e [nome], posicionado no índice 520, escalão 2;...».
 
 14 de Janeiro de 2009. - A Vereadora do Pelouro dos Recursos Humanos, Património e Acção Social, Corália de Almeida Ribeiro.
 

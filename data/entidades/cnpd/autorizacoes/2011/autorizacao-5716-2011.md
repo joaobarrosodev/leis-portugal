@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32372
 title: Autorização da CNPD n.º 5716/2011
 short_title: null
-summary: JOÃO PAULO DA SILVA COSTA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO PAULO DA SILVA COSTA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,9 +76,8 @@ validation:
 
 Processo n.º 7782/ 2011
 AUTORIZAÇÃO N.º 5716/ 2011
-JOÃO PAULO DA SILVA COSTA, proprietário de estabelecimento de restauração ou de bebidas com salas ou espaço destinados a dança com lotação entre 101 a 1000 lugares1
-, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens. O estabelecimento, com a designação VIA 14 e lotação de 196 lugares, localiza-se no seguinte endereço RUA MANUEL SIMÕES NOGUEIRA, Nº197, LOJA 1
-CALENDÁRIO 4760-314 VILA NOVA DE FAMALICÃO
+[nome], proprietário de estabelecimento de restauração ou de bebidas com salas ou espaço destinados a dança com lotação entre 101 a 1000 lugares1
+, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens. O estabelecimento, com a designação VIA 14 e lotação de 196 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 3 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de pagamento/
 Há visualização das imagens em tempo real.
@@ -94,13 +93,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 desenvolvida.
 O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O n.º3 do artigo 4.º e artigo 13.º do Decreto-Lei n.º 35/2004, de 21 de Fevereiro, e a al. b) do artigo 1º do Decreto-Lei n.º 101/2008, de 16 de Junho, constituem o fundamento que legitima a instalação deste sistema.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável JOÃO PAULO DA SILVA COSTA
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens e som captados pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto:RUA MANUEL SIMÕES NOGUEIRA,
-Nº197, LOJA 1
-CALENDÁRIO 4760-314 VILA NOVA DE FAMALICÃO
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das gravações
 As gravações só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infracção penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as gravações efectuadas.

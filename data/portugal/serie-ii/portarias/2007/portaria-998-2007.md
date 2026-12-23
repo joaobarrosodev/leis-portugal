@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3016842:por
 title: Portaria n.º 998/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TOCC 037549-H, José Manuel dos Santos Vieira
+summary: Promoção ao posto de MAJ do CAP TOCC [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,12 +102,12 @@ Quadro de oficiais TOCC:
 
 MAJOR:
 
-CAP TOCC Q 037549-H, José Manuel dos Santos Vieira - SROTAN.
+CAP TOCC Q [número], [nome] - SROTAN.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TOCC 032674-H, José Maria Cristeta Agoga, verificada em 27 de Agosto de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TOCC [número], [nome], verificada em 27 de Agosto de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 27 de Agosto de 2007.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-6 de Setembro de 2007. - O Chefe do Estado-Maior, em exercício de funções, Carlos Manuel Freitas de Castro Leal, TGEN/PILAV.
+6 de Setembro de 2007. - O Chefe do Estado-Maior, em exercício de funções, [nome], TGEN/PILAV.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -320,11 +322,11 @@ b) Circulação em sentido único, em uma ou mais vias de trânsito.
 
 a) Sentido S. Vicente/Montalegre: rua da Corujeira;
 
-b) Sentido Donões/Montalegre: rua do Sr. da Piedade, desde a rotunda do Senhor a Piedade (casal de Barrosões) em direção ao centro da vila; a proibição neste troço estende-se para os veículos que circulam na Avenida Povo de Timor e Avenida Marginal do Cávado.
+b) Sentido Donões/Montalegre: rua do Sr. da Piedade, desde a rotunda do Senhor a [nome] (casal de Barrosões) em direção ao centro da vila; a proibição neste troço estende-se para os veículos que circulam na Avenida Povo de Timor e Avenida Marginal do Cávado.
 
 c) Sentido Gralhós/Montalegre: rua da Mijareta;
 
-d) Rua do Tremoalho, rua Casal de Marcos, rua do Cerrado, rua Frei Joaquim da Boa Morte, rua do Salgado, Avenida Nuno Álvares Pereira, rua S. Rosendo, Travessa do Cávado, rua da Ponte da Pedra, rua das Colmeias, rua da Portela, rua do Brasil, rua Bento da Cruz, rua de Macau, rua dos E.U.A., Travessa da Lama do Moinho, rua Artur Maria Afonso, rua Vasco da Gama, rua de Moçambique, rua do Castro, rua de Gôa, rua D, rua A, rua Camilo Castelo Branco, rua C, rua H, rua Pintos de Donões, rua D. Pedro de Pitões, rua de Angola, Travessa Ferreira de Castro, Travessa de Angola e Travessa Pinto de Donões.
+d) Rua do Tremoalho, rua Casal de Marcos, rua do Cerrado, rua [nome], rua do Salgado, Avenida Nuno Álvares Pereira, rua [nome], Travessa do Cávado, rua da Ponte da Pedra, rua das Colmeias, rua da Portela, rua do Brasil, rua [nome], rua de Macau, rua dos E.U.A., Travessa da Lama do Moinho, rua [nome], rua Vasco da Gama, rua de Moçambique, rua do Castro, rua de Gôa, rua D, rua A, rua Camilo Castelo Branco, rua C, rua H, rua [nome] de Donões, rua [nome], rua de Angola, Travessa Ferreira de Castro, [nome].
 
 e) Excetua-se o trânsito local, os transportes públicos e o acesso ao Campo da Feira, em dias de feira.
 
@@ -650,7 +652,7 @@ b) Sentido Donões/Montalegre: rua do Sr. da Piedade, desde a rotunda do senhor 
 
 c) Sentido Gralhós/Montalegre: rua da Mijareta;
 
-d) Rua do Tremoalho, rua Casal de Marcos, rua do Cerrado, rua Frei Joaquim da Boa Morte, rua da Azenha, rua do Salgado, Avenida Nuno Álvares Pereira, rua S. Rosendo, Travessa do Cávado, rua da Ponte da Pedra, rua das Colmeias, rua da Portela, rua do Brasil, rua Bento da Cruz, rua de Macau, rua dos E.U.A., Travessa da Lama do Moinho, rua Artur Maria Afonso, rua Vasco da Gama, rua de Moçambique, rua do Castro, rua de Gôa, rua D, rua A, rua Camilo Castelo Branco, rua C, rua H, rua Pintos de Donões, rua D. Pedro de Pitões, rua de Angola, Travessa Ferreira de Castro, Travessa de Angola e Travessa Pinto de Donões.
+d) Rua do Tremoalho, rua Casal de Marcos, rua do Cerrado, rua [nome], rua da Azenha, rua do Salgado, Avenida Nuno Álvares Pereira, rua [nome], Travessa do Cávado, rua da Ponte da Pedra, rua das Colmeias, rua da Portela, rua do Brasil, rua [nome], rua de Macau, rua dos E.U.A., Travessa da Lama do Moinho, rua [nome], rua Vasco da Gama, rua de Moçambique, rua do Castro, rua de Gôa, rua D, rua A, rua Camilo Castelo Branco, rua C, rua H, rua [nome] de Donões, rua [nome], rua de Angola, Travessa Ferreira de Castro, [nome].
 
 2) Excetua-se o trânsito local, os transportes públicos e o acesso ao Campo da Feira, em dias de feira.
 
@@ -680,7 +682,7 @@ III - Rua António Sérgio
 
 1) Circulação: É permitida a todos os veículos, nos dois sentidos, exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
 
-2) Paragem Obrigatória: É obrigatória a paragem dos veículos nos cruzamentos com a rua General Humberto Delgado, com a rua Miguel Torga e com a rua da Corujeira.
+2) Paragem Obrigatória: É obrigatória a paragem dos veículos nos cruzamentos com a rua General Humberto Delgado, com a rua [nome] e com a rua da Corujeira.
 
 3) Estacionamento: É permitido apenas a veículos ligeiros no lado direito do sentido da circulação entre a rua da Corujeira e a rua General Humberto Delgado.
 
@@ -738,7 +740,7 @@ X - Rua Dr. António Joaquim de Morais Caldas
 
 XI - Rua do Polo Norte
 
-1) Circulação: É permitida a todos os veículos, apenas no sentido da continuidade da rua Dr. António Joaquim de Morais Caldas até à rua Dr. Victor Branco, exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
+1) Circulação: É permitida a todos os veículos, apenas no sentido da continuidade da rua Dr. [nome] até à rua Dr. [nome], exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
 
 2) Estacionamento: É proibido o estacionamento de veículos pesados.
 
@@ -778,7 +780,7 @@ Nos meses de verão o trânsito poderá ser encerrado das 20:00 horas às 6 da m
 
 3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua do Reigoso e com a Avenida D. Nuno Álvares Pereira.
 
-4) Travessia: Há travessias para peões nos seguintes locais: no início, meio e término da rua, respetivamente junto ao Parque de Estacionamento Luís de Camões, na intersecção com a travessa Dr. Victor Branco e junto ao entroncamento com a rua do Reigoso, e ainda na entrada do Mercado Municipal.
+4) Travessia: Há travessias para peões nos seguintes locais: no início, meio e término da rua, respetivamente junto ao Parque de Estacionamento Luís de Camões, na intersecção com a travessa Dr. [nome] e junto ao entroncamento com a rua do Reigoso, e ainda na entrada do Mercado Municipal.
 
 5) Proibido: É proibido virar para a rua do Polo Norte.
 
@@ -818,7 +820,7 @@ XIX - Rua dos Ferradores
 
 2) Estacionamento: Não é permitido o estacionamento a qualquer tipo de veículo.
 
-3) Prioridade: Tem prioridade o trânsito que circula nesta rua em relação ao da rua Padre Manuel Batista, da Travessa do Açougue, da rua da Misericórdia, da rua 25 de Novembro e da rua 5 de Outubro e 25 de Abril.
+3) Prioridade: Tem prioridade o trânsito que circula nesta rua em relação ao da rua [nome], da Travessa do Açougue, da rua da Misericórdia, da rua 25 de Novembro e da rua 5 de Outubro e 25 de Abril.
 
 XX - Rua 25 de Abril
 
@@ -856,7 +858,7 @@ XXIV - Rua da Costa
 
 2) Estacionamento: É proibido no sentido ascendente, desde a rua da Estrada Nova até ao cruzamento com a rua dos Ferradores e do Senhor da piedade. É ainda proibida a paragem no sentido descendente, nos 25 m depois do desse cruzamento.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua dos Ferradores, do Senhor da Piedade e com a rua Frei Joaquim da Boa Morte.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua dos Ferradores, do Senhor da Piedade e com a rua [nome].
 
 XXV - Rua do Senhor da Piedade
 
@@ -872,9 +874,9 @@ XXVI - Rua General Humberto Delgado
 
 2) Estacionamento: É permitido apenas do lado direito da circulação poente-nascente, entre a rotunda do Município e a curva junto ao antigo Posto da Guarda Fiscal, é proibido o estacionamento de veículos pesados.
 
-3) Travessia: Há travessias para peões no final da rua no cruzamento do Largo do Município, na segunda curva no sentido poente nascente (junto antigo edifício da Guarda Fiscal), no cruzamento com a rua Padre José Alves e no cruzamento com a rua João Rodrigues Cabrilho.
+3) Travessia: Há travessias para peões no final da rua no cruzamento do Largo do Município, na segunda curva no sentido poente nascente (junto antigo edifício da Guarda Fiscal), no cruzamento com a rua [nome] e no cruzamento com a rua [nome].
 
-4) Prioridade: Tem prioridade o trânsito que circula nesta rua em relação ao da rua Padre José Alves, da rua João Rodrigues Cabrilho, da rua Miguel Torga e da rua António Sérgio.
+4) Prioridade: Tem prioridade o trânsito que circula nesta rua em relação ao da rua [nome], da rua [nome], da rua [nome] e da rua [nome].
 
 XXVII - Rua Padre José Alves
 
@@ -892,21 +894,21 @@ XXVIII - Avenida D. Nuno Álvares Pereira
 
 2) Estacionamento: É permitido apenas nos locais de estacionamentos marcados. São reservados três (3) lugares de estacionamento para a Câmara Municipal ou Vereação em frente à garagem Municipal, é proibido o estacionamento de veículos pesados.
 
-3) Travessia: Há travessia para peões e crianças no início da rua na Praça do Município, da antiga Escola Preparatória para o Mercado Municipal, junto ao cruzamento com a rua Padre José Alves (acesso campo da feira), na entrada do Multiusos, nas Finanças, antes e depois da rotunda da «Pipela» e no fim da rua antes do cruzamento com a marginal do Cávado.
+3) Travessia: Há travessia para peões e crianças no início da rua na Praça do Município, da antiga Escola Preparatória para o Mercado Municipal, junto ao cruzamento com a rua [nome] (acesso campo da feira), na entrada do Multiusos, nas Finanças, antes e depois da rotunda da «Pipela» e no fim da rua antes do cruzamento com a marginal do Cávado.
 
-4) Prioridade: Tem prioridade o trânsito que circula nesta rua em relação ao da rua Padre José Alves, rua Dr. Victor Branco, da Praça de França e acesso ao Multiusos.
+4) Prioridade: Tem prioridade o trânsito que circula nesta rua em relação ao da rua [nome], rua Dr. [nome], da Praça de França e acesso ao Multiusos.
 
 5) Paragens, cargas e descargas: Poderá ser criada uma baia, em frente aos CTT, com paragem proibida, exceto para cargas e descargas, pelo tempo máximo de 5 minutos.
 
 XXIX - Rua da Portela
 
-1) Circulação: É permitido o trânsito no sentido da Pipela para Norte. É permitido nos dois sentidos desde a Rotunda dos Bois até 30 metros após o cruzamento com a rua Padre José Joaquim D. Júnior, exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
+1) Circulação: É permitido o trânsito no sentido da Pipela para Norte. É permitido nos dois sentidos desde a Rotunda dos Bois até 30 metros após o cruzamento com a rua [nome], exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
 
 2) Estacionamento: É permitido nos locais próprios, no sentido descendente.
 
-3) ) Travessia: Há travessia para peões no início da rua da Portela, outra imediatamente após o cruzamento com as ruas do Outeiro e Forja e outra no fim da rua, após o cruzamento com a rua Padre José Duarte Júnior
+3) ) Travessia: Há travessia para peões no início da rua da Portela, outra imediatamente após o cruzamento com as ruas do Outeiro e Forja e outra no fim da rua, após o cruzamento com a rua [nome]
 
-4) Prioridade: Tem prioridade o trânsito que circula nesta rua em relação ao da rua Padre José Joaquim D. Júnior da rua da Ponte da Pedra, da rua do Outeiro, da rua da Tulha, rua do Cruzeiro e rua da Trindade.
+4) Prioridade: Tem prioridade o trânsito que circula nesta rua em relação ao da rua [nome] da rua da Ponte da Pedra, da rua do Outeiro, da rua da Tulha, rua do Cruzeiro e rua da Trindade.
 
 XXX - Rotunda da "Pipela"
 
@@ -936,7 +938,7 @@ XXXIII - Rua da Forja
 
 1) Circulação: É permitido o trânsito no sentido descendente, exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
 
-2) Paragem Obrigatória: É obrigatória a paragem dos veículos nos cruzamentos com a rua Bento da Cruz.
+2) Paragem Obrigatória: É obrigatória a paragem dos veículos nos cruzamentos com a rua [nome].
 
 XXXIV - Rua do Outeiro
 
@@ -976,9 +978,9 @@ XXXIX - Rua Bento da Cruz
 
 1) Circulação: É permitido o trânsito nos dois sentidos, exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
 
-2) Estacionamento: É proibido do lado direito no sentido da rua João Rodrigues Cabrilho para a Avenida da Noruega.
+2) Estacionamento: É proibido do lado direito no sentido da rua [nome] para a Avenida da Noruega.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a Avenida da Noruega e com a rua João Rodrigues Cabrilho.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a Avenida da Noruega e com a rua [nome].
 
 XL - Rua Frei Bartolomeu dos Mártires
 
@@ -986,7 +988,7 @@ XL - Rua Frei Bartolomeu dos Mártires
 
 2) Estacionamento: É proibido a veículos pesados em ambos os sentidos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos nos cruzamentos da rua da Mijareta e da rua Bento da Cruz.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos nos cruzamentos da rua da Mijareta e da rua [nome].
 
 XLI - Rua General Norton de Matos
 
@@ -994,29 +996,29 @@ XLI - Rua General Norton de Matos
 
 2) Estacionamento: É proibido a todos os tipos de veículos em ambos os sentidos.
 
-3) Paragem Obrigatória: É obrigatória a paragem de veículos nos cruzamentos da rua Bento da Cruz.
+3) Paragem Obrigatória: É obrigatória a paragem de veículos nos cruzamentos da rua [nome].
 
 XLII - Rua da Lama do Moinho
 
 1) Circulação: É permitida a circulação nos dois sentidos.
 
-2) Estacionamento: É proibido do lado direito no sentido da rotunda Lama do Moínho para a rotunda da Fronteira. Há lugar de paragem autocarros, de um lado e do outro lado da rua, na zona do hospital.
+2) Estacionamento: É proibido do lado direito no sentido da rotunda [nome] para a rotunda da Fronteira. Há lugar de paragem autocarros, de um lado e do outro lado da rua, na zona do hospital.
 
-3) Travessia: Há travessia de peões e crianças em frente à antiga Escola primária do Bairro, em frente ao Centro Saúde, junto ao Centro Comercial e no final da rua Lama do Moinho junto à rotunda dos "Bois".
+3) Travessia: Há travessia de peões e crianças em frente à antiga Escola primária do Bairro, em frente ao Centro Saúde, junto ao Centro Comercial e no final da rua [nome] junto à rotunda dos "Bois".
 
-4) Prioridade: Tem prioridade o trânsito que circula nesta rua em relação ao da Avenida da Noruega, da rua dos EUA, da Travessa da Lama do Moinho, da rua do Hospital, da rua Artur Maria Afonso, da rua Vasco da Gama e da rua de Moçambique.
+4) Prioridade: Tem prioridade o trânsito que circula nesta rua em relação ao da Avenida da Noruega, da rua dos EUA, da Travessa da Lama do Moinho, da rua do Hospital, da rua [nome], da rua Vasco da Gama e da rua de Moçambique.
 
 XLIII - Travessa da Lama do Moinho
 
 1) Circulação: É estrada sem saída.
 
-2) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua da Lama do Moinho.
+2) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua da [nome].
 
 XLIV - Rua Artur Maria Afonso
 
 1) Circulação: É permitida a circulação nos dois sentidos, exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
 
-2) Paragem Obrigatória: É obrigatória a paragem dos veículos nos cruzamentos com a rua da Lama do Moinho.
+2) Paragem Obrigatória: É obrigatória a paragem dos veículos nos cruzamentos com a rua da [nome].
 
 XLV - Rua da Fronteira
 
@@ -1024,9 +1026,9 @@ XLV - Rua da Fronteira
 
 2) Estacionamento: É proibido o estacionamento do lado direito no sentido da fronteira.
 
-3) Travessia: Há travessia de peões e crianças junto à rotunda, antes do cruzamento com a rua Bento Gonçalves (no sentido ascendente) e na saída para a fronteira têm travessia de peões sobrelevadda.
+3) Travessia: Há travessia de peões e crianças junto à rotunda, antes do cruzamento com a rua [nome] (no sentido ascendente) e na saída para a fronteira têm travessia de peões sobrelevadda.
 
-4) Prioridade: Esta via tem prioridade em relação ao trânsito das ruas Maltide Bem Saúde e rua Bento Gonçalves.
+4) Prioridade: Esta via tem prioridade em relação ao trânsito das ruas Maltide Bem Saúde e rua [nome].
 
 XLVI - Rua Padre Domingos Barroso
 
@@ -1034,7 +1036,7 @@ XLVI - Rua Padre Domingos Barroso
 
 2) Estacionamento: É proibido o estacionamento em toda a rua.
 
-3) Prioridade: Tem prioridade o trânsito desta rua com a rua Ferreira de Castro, com as ruas do loteamento industrial e com as ruas do Bairro Albino Fidalgo e do Bairro da Junta.
+3) Prioridade: Tem prioridade o trânsito desta rua com a rua [nome], com as ruas do loteamento industrial e com as ruas do Bairro [nome] da Junta.
 
 XLVII - Travessa Egas Moniz
 
@@ -1048,51 +1050,51 @@ XLVIII - Rua Frei Gonçalo Coelho
 
 1) Circulação: É permitida nos dois sentidos.
 
-2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação da rua Ferreira de Castro ao cruzamento com a rua Camilo Castelo Branco e de ambos os lados para veículos pesados.
+2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação da rua [nome] ao cruzamento com a rua Camilo Castelo Branco e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Ferreira de Castro e com a rotunda na Zona Industrial.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome] e com a rotunda na Zona Industrial.
 
 XLIX - Rua D. Pedro de Pitões
 
 1) Circulação: É permitida nos dois sentidos.
 
-2) Estacionamento: É proibido a veículos ligeiros do lado direito do sentido da circulação do cruzamento com a Travessa Pintos de Donões com a rua Frei Gonçalo Coelho e de ambos os lados para veículos pesados.
+2) Estacionamento: É proibido a veículos ligeiros do lado direito do sentido da circulação do cruzamento com a Travessa Pintos de Donões com a rua [nome] e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Frei Gonçalo Coelho.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 L - Rua Pintos de Donões
 
 1) Circulação: É permitida nos dois sentidos.
 
-2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação entre a Travessa Pintos de Donões e a rua Frei Gonçalo Coelho, exceto no parque de estacionamento existente nesse lado, e de ambos os lados para veículos pesados.
+2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação entre a Travessa Pintos de Donões e a rua [nome], exceto no parque de estacionamento existente nesse lado, e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Frei Gonçalo Coelho.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
-4) Beco sem saída: É estrada sem saída no sentido do cruzamento da rua Frei Gonçalves Coelho para poente, após o cruzamento com a Travessa Pintos de Donões.
+4) Beco sem saída: É estrada sem saída no sentido do cruzamento da rua [nome] para poente, após o cruzamento com a Travessa Pintos de Donões.
 
 LI - Travessa Pintos de Donões
 
 1) Circulação: É permitida nos dois sentidos.
 
-2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação entre o cruzamento da rua D. Pedro de Pitões e a rua Ferreira de Castro e de ambos os lados para veículos pesados.
+2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação entre o cruzamento da rua [nome] e a rua [nome] e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Ferreira de Castro.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LII - Rua Camilo Castelo Branco
 
 1) Circulação: É permitida nos dois sentidos.
 
-2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação entre o cruzamento da rua Bento Gonçalves e a rua Frei Gonçalo Coelho e de ambos os lados para veículos pesados.
+2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação entre o cruzamento da rua [nome] e a rua [nome] e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Bento Gonçalves e com a rua Frei Gonçalo Coelho.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome] e com a rua [nome].
 
 LIII - Travessa Camilo Castelo Branco
 
 1) Circulação: É permitida nos dois sentidos.
 
-2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação entre o cruzamento da rua Camilo Castelo Branco e a rua Pintos de Donões e de ambos os lados para veículos pesados.
+2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação entre o cruzamento da rua Camilo Castelo Branco e a rua [nome] de Donões e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Padre Domingos Barroso.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LIV - Rua Ferreira de Castro
 
@@ -1100,7 +1102,7 @@ LIV - Rua Ferreira de Castro
 
 2) Estacionamento: É permitido em ambos os lados a veículos ligeiros e pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Padre Domingos Barroso e com a rua Bento Gonçalves.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome] e com a rua [nome].
 
 LV - Rua Matilde Bem Saúde
 
@@ -1114,9 +1116,9 @@ LVI - Rua Bento Gonçalves
 
 1) Circulação: É permitida a todos os veículos em ambos os sentidos.
 
-2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação da rua da Fronteira para a rua Padre Domingos Barroso, e de ambos os lados para veículos pesados.
+2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação da rua da Fronteira para a rua [nome], e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Padre Domingos Barroso, com a rua da Fronteira e com a rua Ferreira de Castro no sentido da circulação da rua Padre Domingos Barroso para a rua Ferreira de Castro.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome], com a rua da Fronteira e com a rua [nome] no sentido da circulação da rua [nome] para a rua [nome].
 
 LVII - Rua A
 
@@ -1124,7 +1126,7 @@ LVII - Rua A
 
 2) Estacionamento: É proibido a todo o tipo de veículos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Padre Domingos Barroso.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LVIII - Rua B
 
@@ -1138,7 +1140,7 @@ LIX - Rua C
 
 1) Circulação: É permitida nos dois sentidos, exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
 
-2) Estacionamento: É permitido apenas nos locais marcados para o efeito e em frente ao edifício Albino Fidalgo I.
+2) Estacionamento: É permitido apenas nos locais marcados para o efeito e em frente ao edifício [nome]
 
 3)Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua D.
 
@@ -1148,7 +1150,7 @@ LX - Rua D
 
 2) Estacionamento: É proibido a veículos do lado esquerdo do sentido da circulação ascendente.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Padre Domingos Barroso.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LXI - Rua E
 
@@ -1194,17 +1196,17 @@ LXVI - Rua de Gôa
 
 1) Circulação: É permitida em ambos os sentidos, exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
 
-2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação da rua Padre Domingos Barroso para a rua da Guiné e de ambos os lados para veículos pesados.
+2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação da rua [nome] para a rua da Guiné e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Padre Domingos Barroso.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LXVII - Rua de Moçambique
 
 1) Circulação: É permitida a todos os veículos em ambos os sentidos, exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
 
-2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação da rua da Lama do Moinho para a rua D e de ambos os lados para veículos pesados.
+2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação da rua da [nome] para a rua D e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua da Lama do Moinho.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua da [nome].
 
 LXVIII - Rua Vasco da Gama
 
@@ -1220,7 +1222,7 @@ LXIX - Loteamento Industrial rua I
 
 2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido descendente da circulação e de ambos os lados para veículos pesados. É permitido estacionamento a todos os veículos no largo ao fundo da rua.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Padre Domingos Barroso.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LXX - Loteamento Industrial rua II
 
@@ -1228,7 +1230,7 @@ LXX - Loteamento Industrial rua II
 
 2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação descendente e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Padre José Domingos.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LXXI - Loteamento Industrial rua III
 
@@ -1236,7 +1238,7 @@ LXXI - Loteamento Industrial rua III
 
 2) Estacionamento: É permitido em ambos os lados para todo o tipo de veículos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Padre Domingos Barroso.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LXXII - Loteamento Industrial rua IV
 
@@ -1244,7 +1246,7 @@ LXXII - Loteamento Industrial rua IV
 
 2) Estacionamento: É permitido em ambos os lados para todo o tipo de veículos.
 
-3) Paragem Obrigatória É obrigatória a paragem dos veículos no cruzamento com a rua Padre Domingos Barroso.
+3) Paragem Obrigatória É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LXXIII - Loteamento Industrial rua V
 
@@ -1272,7 +1274,7 @@ LXXVI - Travessa Artur Maria Afonso
 
 2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Artur Maria Afonso.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LXXVII - Rua D. Diogo Peres
 
@@ -1280,9 +1282,9 @@ LXXVII - Rua D. Diogo Peres
 
 2) Estacionamento: É proibido em ambos os lados para veículos ligeiros e pesados, é permitido o estacionamento de ligeiros nos locais de estacionamento marcados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Bento da Cruz.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
-4) Travessia: Há travessias para peões junto ao cruzamento com a rua Bento da Cruz.
+4) Travessia: Há travessias para peões junto ao cruzamento com a rua [nome].
 
 LXXVIII - Travessa D. Diogo Peres
 
@@ -1290,7 +1292,7 @@ LXXVIII - Travessa D. Diogo Peres
 
 2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação norte-sul e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua D. Diogo Peres.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LXXIX - Travessa Frei Bartolomeu dos Mártires
 
@@ -1298,7 +1300,7 @@ LXXIX - Travessa Frei Bartolomeu dos Mártires
 
 2) Estacionamento: É proibido a todos os veículos em ambos os sentidos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Frei Bartolomeu dos Mártires.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LXXX - Rua Eça de Queirós
 
@@ -1336,7 +1338,7 @@ LXXXIV - Travessa General Norton de Matos
 
 2) Estacionamento: É proibido a todos os veículos em ambos os sentidos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Bento da Cruz e com a rua General Norton de Matos.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome] e com a rua General [nome].
 
 LXXXV - Travessa Miguel Torga
 
@@ -1344,7 +1346,7 @@ LXXXV - Travessa Miguel Torga
 
 2) Estacionamento: É proibido a veículos pesados em ambos os sentidos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Miguel Torga.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 LXXXVI - Travessa da Varja
 
@@ -1418,7 +1420,7 @@ XCIV - Travessa do Cávado
 
 2) Estacionamento: É proibido de ambos os lados para todos os veículos.
 
-3) Cedência de Passagem: É rua sem prioridade na intersecção coma rua de S. Rosendo.
+3) Cedência de Passagem: É rua sem prioridade na intersecção coma rua de [nome].
 
 XCV - Rua do Cruzeiro
 
@@ -1468,7 +1470,7 @@ C - Travessa Bento da Cruz
 
 2) Estacionamento: É proibido de ambos os lados para todos os veículos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Bento da Cruz.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 CI - Rua da Azenha
 
@@ -1506,7 +1508,7 @@ CV - Rua do Castro
 
 2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido nascente-poente da circulação e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Lama do Moinho.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 CVI - Rua dos E.U.A.
 
@@ -1514,7 +1516,7 @@ CVI - Rua dos E.U.A.
 
 2) Estacionamento: É permitido a veículos ligeiros nos locais de estacionamento e no lado sul do edifício do lado direito no sentido ascendente e proibido de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Lama do Moinho.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 CVII - Travessa dos E.U.A.
 
@@ -1536,7 +1538,7 @@ CIX - Rua de Cabo Verde
 
 2) Estacionamento: É apenas permitido do lado direito após o cruzamento com a rua Egas Moniz no sentido Nascente-Poente.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Ferreira de Castro.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 4) Beco sem saída: É estrada sem saída a partir do cruzamento com a rua de Egas Moniz para poente.
 
@@ -1546,7 +1548,7 @@ CX - Rua Egas Moniz
 
 2) Estacionamento: É proibido a veículos ligeiros do lado direito no sentido descendente da circulação e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Ferreira de Castro.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 CXI - Rua da Botica
 
@@ -1630,7 +1632,7 @@ CXXI - Rua do Cerrado
 
 3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua do Avelar.
 
-4) Travessia: Há travessias para peões nos seguintes locais: antes e após cruzamento com a rua António José Almeida, após cruzamento com a rua Gago Coutinho no sentido descendente, após cruzamento com a rua Fernando Pessoa no sentido descendente, antes do cruzamento com a rua Sacadura Cabral no sentido descendente.
+4) Travessia: Há travessias para peões nos seguintes locais: antes e após cruzamento com a rua [nome], após cruzamento com a rua Gago Coutinho no sentido descendente, após cruzamento com a rua Fernando Pessoa no sentido descendente, antes do cruzamento com a rua Sacadura Cabral no sentido descendente.
 
 CXXII - Rua Fernando Pessoa
 
@@ -1638,9 +1640,9 @@ CXXII - Rua Fernando Pessoa
 
 2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua do Cerrado e com a rua Prof. Manuel Barros.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua do Cerrado e com a rua Prof. [nome].
 
-4) Travessia: Há travessias para peões nos seguintes locais: junto ao cruzamento com a rua do Cerrado e junto à rua Prof. Manuel Barros.
+4) Travessia: Há travessias para peões nos seguintes locais: junto ao cruzamento com a rua do Cerrado e junto à rua Prof. [nome].
 
 CXXIII - Rua Prof. Manuel Barros
 
@@ -1656,9 +1658,9 @@ CXXIV - Rua Sacadura Cabral
 
 2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua do Cerrado e com a rua Prof. Manuel Barros.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua do Cerrado e com a rua Prof. [nome].
 
-4) Travessia: Há travessias para peões nos seguintes locais: junto ao cruzamento com a rua do Cerrado e junto à rua Prof. Manuel Barros.
+4) Travessia: Há travessias para peões nos seguintes locais: junto ao cruzamento com a rua do Cerrado e junto à rua Prof. [nome].
 
 CXXV - Rua Diogo Cão
 
@@ -1666,9 +1668,9 @@ CXXV - Rua Diogo Cão
 
 2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua do Cerrado e com a rua Prof. Manuel Barros.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua do Cerrado e com a rua Prof. [nome].
 
-4) Travessia: Há travessias para peões nos seguintes locais: junto ao cruzamento com a rua do Cerrado e junto à rua Prof. Manuel Barros.
+4) Travessia: Há travessias para peões nos seguintes locais: junto ao cruzamento com a rua do Cerrado e junto à rua Prof. [nome].
 
 CXXVI - Rua Gago Coutinho
 
@@ -1692,9 +1694,9 @@ CXXVIII - Rua de Angola
 
 1) Circulação: É permitida a todos os veículos em ambos os sentidos, exceto aos veículos a que se alude no Artigo 15.º do presente Regulamento.
 
-2) Estacionamento: É permitido apenas a veículos ligeiros do lado direito entre o cruzamento com a travessa Ferreira de Castro à rua Bento Gonçalves.
+2) Estacionamento: É permitido apenas a veículos ligeiros do lado direito entre o cruzamento com a travessa [nome] à rua [nome].
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Bento Gonçalves.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 CXXIX - Travessa Ferreira de Castro
 
@@ -1702,7 +1704,7 @@ CXXIX - Travessa Ferreira de Castro
 
 2) Estacionamento: É proibido a todo o tipo de veículos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Bento Gonçalves e com a rua Ferreira de Castro.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome] e com a rua [nome].
 
 CXXX - Travessa de Angola
 
@@ -1716,7 +1718,7 @@ CXXXI - Beco Bento da Cruz
 
 2) Estacionamento: É proibido a todo o tipo de veículos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Bento da Cruz.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 CXXXII - Beco do Avelar
 
@@ -1774,7 +1776,7 @@ CXXXIX - Rua de Santa Catarina
 
 2) Estacionamento: É proibido de ambos os lados para todos os veículos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Miguel Torga.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 CXL - Travessa da Trindade
 
@@ -1806,9 +1808,9 @@ CXLIII - Rua das Mós
 
 2) Estacionamento: É proibido a todo o tipo de veículos.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Bento da Cruz.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
-4) Travessia: Há travessias para peões junto ao cruzamento com a rua Bento da Cruz.
+4) Travessia: Há travessias para peões junto ao cruzamento com a rua [nome].
 
 CXLIV - Rua do Tremoalho
 
@@ -1824,9 +1826,9 @@ CXLV - Rua José Saramago
 
 2) Estacionamento: É proibido a veículos ligeiros do lado esquerdo do sentido da circulação e de ambos os lados para veículos pesados.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Bento da Cruz.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
-4) Travessia: Há travessias para peões junto à entrada da escola Bento da Cruz.
+4) Travessia: Há travessias para peões junto à entrada da escola [nome].
 
 CXLVI - Avenida Sr. da Piedade
 
@@ -1846,7 +1848,7 @@ CXLVIII - Travessa do Artur Maria Afonso
 
 1) Circulação: É estrada sem saída.
 
-2) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua Artur Maria Afonso.
+2) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a rua [nome].
 
 CXLIX - Rua Travessa de Macau
 
@@ -1860,9 +1862,9 @@ CL - Praceta do Emigrante
 
 1) Circulação: É permitida a todos os veículos em ambos os sentidos, é rua sem saída.
 
-2) Estacionamento: É permitido do lado direito da circulação do cruzamento com a avenida D. Afonso III para o final da rua.
+2) Estacionamento: É permitido do lado direito da circulação do cruzamento com a avenida [nome] para o final da rua.
 
-3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a avenida D. Afonso III.
+3) Paragem Obrigatória: É obrigatória a paragem dos veículos no cruzamento com a avenida [nome].
 
 4) Travessia: Há travessias para peões junto ao cruzamento com a Avenida D. Afonso III.
 
@@ -1872,15 +1874,15 @@ CL - Praceta do Emigrante
 
 a) Rotunda no Largo do Município.
 
-b) Cruzamento da rua Dr. Victor Branco com a Avenida D. Nuno Álvares Pereira.
+b) Cruzamento da rua Dr. [nome] com a Avenida D. Nuno Álvares Pereira.
 
-c) Cruzamento da rua Padre José Alves com a rua General Humberto Delgado.
+c) Cruzamento da rua [nome] com a rua General Humberto Delgado.
 
-d) Rotunda do cruzamento da Avenida da Noruega com os cruzamentos da rua da Portela e da Lama do Moinho.
+d) Rotunda do cruzamento da Avenida da Noruega com os cruzamentos da rua da [nome].
 
-e) Rotunda da Fronteira rua da Lama do Moinho com a rua Padre Domingos Barroso e rua Camilo Castelo Branco.
+e) Rotunda da Fronteira rua da [nome] com a rua [nome] e rua Camilo Castelo Branco.
 
-f) Rotunda da entrada na vila na rua Padre Domingos Barroso.
+f) Rotunda da entrada na vila na rua [nome].
 
 ###### Artigo 4.º — Parques de estacionamento
 

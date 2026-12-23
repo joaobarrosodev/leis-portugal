@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 O ISLA - Instituto Superior de Leiria, Sociedade Unipessoal, Lda., entidade instituidora do Instituto Superior de Gestão e Administração de Leiria (ISLA-Leiria), procede, nos termos do n.º 1 do artigo 10.º, do n.º 2 do artigo 11.º e do n.º 3 do artigo 24.º do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, à publicação do Regulamento dos Cursos Técnicos Superiores Profissionais.
 
-6 de julho de 2016. - A Gerência, Manuel de Almeida Damásio.
+6 de julho de 2016. - A Gerência, [nome].
 
 Instituto Superior de Gestão e Administração de Leiria (ISLA-Leiria)
 

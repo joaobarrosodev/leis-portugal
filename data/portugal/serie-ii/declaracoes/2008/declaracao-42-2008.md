@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Suspensão parcial do Plano Director Municipal do Seixal numa parcela de terreno
 
 Considerando que:
 
-1. A AMARSUL - Valorização e Tratamento de Resíduos Sólidos, S. A., requereu a esta Câmara Municipal, ao abrigo do disposto no artigo 100.º/1.º e 2.º, alínea b) do Dec.-Lei n.º 380/99, de 22 de Setembro, com a redacção do Dec.-Lei n.º 310/2003, de 10 de Dezembro, a suspensão parcial do PDM Seixal, ratificado por [Resolução do Conselho de Ministros n.º 65/93](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-1993-690795), de 14 de Outubro, e publicada na 1.ª série-B do Diário da República n.º 264, de 11 de Novembro de 1993, no que diz respeito à parcela de terreno (representada na planta em anexo), com cerca de 5 hectares, que faz parte do prédio rústico denominado Pinhal do Conde da Cunha, sito na Freguesia da Amora, Concelho do Seixal, descrito sob o número 01496/140789 na Conservatória do Registo Predial da Amora e inscrito na respectiva matriz predial rústica como parte do artigo 4 da Secção O3;
+1. A AMARSUL - Valorização e Tratamento de Resíduos Sólidos, S. A., requereu a esta Câmara Municipal, ao abrigo do disposto no artigo 100.º/1.º e 2.º, alínea b) do Dec.-Lei n.º 380/99, de 22 de Setembro, com a redacção do Dec.-Lei n.º 310/2003, de 10 de Dezembro, a suspensão parcial do PDM Seixal, ratificado por [Resolução do Conselho de Ministros n.º 65/93](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-1993-690795), de 14 de Outubro, e publicada na 1.ª série-B do Diário da República n.º 264, de 11 de Novembro de 1993, no que diz respeito à parcela de terreno (representada na planta em anexo), com cerca de 5 hectares, que faz parte do prédio rústico denominado [nome], sito na Freguesia da Amora, Concelho do Seixal, descrito sob o número 01496/140789 na Conservatória do Registo Predial da Amora e inscrito na respectiva matriz predial rústica como parte do artigo 4 da Secção O3;
 
 2. Para esse efeito sustentou, em síntese, que está a implementar o projecto da Unidade de Valorização Orgânica do Seixal, no âmbito do Programa Ambiente do Fundo de Coesão II - "Valorização de Resíduos Orgânicos Biodegradáveis no Sistema Multimunicipal da Margem Sul do Tejo" - Amarsul S. A. - Projecto CCI 2004/PT/16/C/PE/012, a que corresponde uma comparticipação de 59 % de um total de 40 milhões de euros (cf. Req. n.º 39/0005, de 22.03.2006);
 
@@ -137,7 +139,7 @@ Considerando que:
 
 A Assembleia Municipal do Seixal deliberou, nos termos do artigo 100.º, n.º 2, alínea b) do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com a redacção do [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, o seguinte:
 
-1 - Aprovar a suspensão parcial do PDM do Seixal, na parte relativa à parcela de 5 hectares de terreno, representada na planta em anexo, que faz parte do prédio rústico denominado Pinhal do Conde da Cunha, sito na Freguesia da Amora, Concelho do Seixal, descrito sob o número 01496/140789 da Conservatória do Registo Predial da Amora e inscrito na respectiva matriz predial rústica como parte do artigo 4, da Secção O3, que confronta com a norte com Francame, a nascente com herdeiros de Joaquim Vinhas Cabrita, a sul com Amarsul e a poente com Francame.
+1 - Aprovar a suspensão parcial do PDM do Seixal, na parte relativa à parcela de 5 hectares de terreno, representada na planta em anexo, que faz parte do prédio rústico denominado [nome], sito na Freguesia da Amora, Concelho do Seixal, descrito sob o número 01496/140789 da Conservatória do Registo Predial da Amora e inscrito na respectiva matriz predial rústica como parte do artigo 4, da Secção O3, que confronta com a norte com Francame, a nascente com herdeiros de [nome], a sul com Amarsul e a poente com Francame.
 
 2 - Aprovar o estabelecimento das seguintes medidas preventivas:
 
@@ -145,7 +147,7 @@ Medidas Preventivas
 
 ###### Artigo 1.º — Âmbito Territorial
 
-São estabelecidas medidas preventivas para a parcela de terreno, com cerca de 5 hectares, que faz parte do prédio rústico denominado Pinhal do Conde da Cunha, sito na Freguesia da Amora, Concelho do Seixal, descrito sob o número 01496/140789 da Conservatória do Registo Predial da Amora e inscrito na respectiva matriz predial rústica como parte do artigo 4, da Secção O3, definida e delimitada na planta à escala de 1/10 000, em anexo.
+São estabelecidas medidas preventivas para a parcela de terreno, com cerca de 5 hectares, que faz parte do prédio rústico denominado [nome], sito na Freguesia da Amora, Concelho do Seixal, descrito sob o número 01496/140789 da Conservatória do Registo Predial da Amora e inscrito na respectiva matriz predial rústica como parte do artigo 4, da Secção O3, definida e delimitada na planta à escala de 1/10 000, em anexo.
 
 ###### Artigo 2.º — Âmbito Temporal
 

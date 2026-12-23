@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ onde se lê:
 
 "[...]
 
-foram contratados em regime de Contrato Administrativo de Provimento, com efeitos à data de 1 de Agosto de 2008, por meu despacho de 30 de Julho de 2008, como Técnicos Superiores da área de Comunicação Social (Estagiários), Rui Manuel Francisco Soares classificado em 1.º lugar com 17,93 valores e Marta Sofia Narciso Silvestre classificada em 2.º lugar com 15,88 valores, para frequência de estágio probatório, na sequência de Concurso Externo de Ingresso.
+foram contratados em regime de Contrato Administrativo de Provimento, com efeitos à data de 1 de Agosto de 2008, por meu despacho de 30 de Julho de 2008, como Técnicos Superiores da área de Comunicação Social (Estagiários), [nome] classificado em 1.º lugar com 17,93 valores e [nome] classificada em 2.º lugar com 15,88 valores, para frequência de estágio probatório, na sequência de Concurso Externo de Ingresso.
 
-Mais se torna público que o Júri do Estágio é o mesmo do concurso, sendo a Orientadora do referido estágio, a Presidente do Júri do concurso, a Directora Municipal de Comunicação e Sistemas de Informação, Dra. Maria da Conceição Ramirez de Salema Cordeiro"
+Mais se torna público que o Júri do Estágio é o mesmo do concurso, sendo a Orientadora do referido estágio, a Presidente do Júri do concurso, a Directora Municipal de Comunicação e Sistemas de Informação, Dra. [nome]"
 
 deverá ler-se:
 
 "(...)
 
-foram contratados em regime de Contrato de Trabalho por Tempo Indeterminado, com efeitos à data de 1 de Agosto de 2008, ao abrigo do disposto no artigo 7.º da [Lei n.º 23/2004](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), de 22 de Junho, por remissão da alínea b) do n.º 2 e n.º 6 do artigo. 117.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro (LVCR) e por meu despacho de 31 de Outubro de 2008, como Técnicos Superiores da área de Comunicação Social, Rui Manuel Francisco Soares classificado em 1.º lugar com 17,93 valores e Marta Sofia Narciso Silvestre classificada em 2.º lugar com 15,88 valores, na sequência de Concurso Externo de Ingresso."
+foram contratados em regime de Contrato de Trabalho por Tempo Indeterminado, com efeitos à data de 1 de Agosto de 2008, ao abrigo do disposto no artigo 7.º da [Lei n.º 23/2004](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), de 22 de Junho, por remissão da alínea b) do n.º 2 e n.º 6 do artigo. 117.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro (LVCR) e por meu despacho de 31 de Outubro de 2008, como Técnicos Superiores da área de Comunicação Social, [nome] classificado em 1.º lugar com 17,93 valores e [nome] classificada em 2.º lugar com 15,88 valores, na sequência de Concurso Externo de Ingresso."
 
 19 de Fevereiro de 2009. - O Presidente da Câmara, António d'Orey Capucho.
 

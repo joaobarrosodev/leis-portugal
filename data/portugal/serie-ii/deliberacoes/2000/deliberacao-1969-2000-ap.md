@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,54 +90,54 @@ validation:
 
 Deliberação n.º 1969/2000 - AP. - Por despacho do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 30 de Agosto de 2000, é autorizada a prorrogação dos contratos de trabalho a termo certo prevista no n.º 1 do artigo 2.º do [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, com os seguintes profissionais:
 
-Fernando Carvalho Oliveira - operário qualificado carpinteiro.
+[nome] - operário qualificado carpinteiro.
 
-Ana Maria Teixeira - enfermeira de nível 1.
+[nome] - enfermeira de nível 1.
 
-Luísa Fátima Del Amo Sousa Antunes - enfermeira de nível 1.
+[nome] - enfermeira de nível 1.
 
-César Manuel Dias Teixeira - operário qualificado jardineiro.
+[nome] - operário qualificado jardineiro.
 
-Ana Cristina Monteiro Pinto - assistente administrativa.
+[nome] - assistente administrativa.
 
-Ana Maria Ribeiro Alves Carvalho - assistente administrativo.
+[nome] - assistente administrativo.
 
-Cristina Conceição Marinho Gonçalves - assistente administrativa.
+[nome] - assistente administrativa.
 
-José Filipe Jesus Carvalho - assistente administrativo.
+[nome] - assistente administrativo.
 
-Maria Natália Ribeiro Teixeira Sampaio - assistente administrativa.
+[nome] - assistente administrativa.
 
-Paulo Jorge Soares Ferreira - assistente administrativo.
+[nome] - assistente administrativo.
 
-Susana Maria Marinho Varejão - assistente administrativa.
+[nome] - assistente administrativa.
 
-Mónica Isabel Teixeira Flores - auxiliar de apoio e vigilância.
+[nome] - auxiliar de apoio e vigilância.
 
-Olga Catarina Pinto Sousa - auxiliar de apoio e vigilância.
+[nome] - auxiliar de apoio e vigilância.
 
-Orlanda Susana Ferreira C. Pinto Reis - auxiliar de apoio e vigilância.
+[nome] - auxiliar de apoio e vigilância.
 
-Sérgio Fernando Ribeiro Pinto - auxiliar de apoio e vigilância.
+[nome] - auxiliar de apoio e vigilância.
 
-Maria Adelaide Ribeiro Pinheiro Sousa - auxiliar de apoio e vigilância.
+[nome] - auxiliar de apoio e vigilância.
 
-Sónia Alexandra Ramos Dias Teixeira - técnica superior de 2.ª classe de farmácia.
+[nome] - técnica superior de 2.ª classe de farmácia.
 
-Branca Maria Cardoso Santos Cruz - técnica superior de 2.ª classe de farmácia.
+Branca [nome] - técnica superior de 2.ª classe de farmácia.
 
-Maria de Lurdes Basto Pinto - auxiliar de apoio e vigilância.
+[nome] - auxiliar de apoio e vigilância.
 
-Maria Cândida Fonseca Medeiros - assistente administrativa.
+[nome] - assistente administrativa.
 
-Margarida Carvalhais Guadalupe - auxiliar de apoio e vigilância.
+[nome] - auxiliar de apoio e vigilância.
 
-Carolina Lurdes Gomes Afonso - assistente administrativa.
+[nome] - assistente administrativa.
 
-Ricardo Emanuel Santos Matias Pinto - assistente administrativo.
+[nome] - assistente administrativo.
 
-Ana Maria Cardoso Pinheiro - assistente administrativa.
+[nome] - assistente administrativa.
 
-Maria Adelaide Moreira Pinto Vasconcelos - assistente administrativa.
+[nome] - assistente administrativa.
 
 13 de Outubro de 2000. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

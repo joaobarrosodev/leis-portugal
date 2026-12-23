@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 47/2003 (2.ª série)
 
-Portaria n.º 47/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército exonerar, por haver conveniência para o serviço e nos termos das disposições conjugadas dos artigos 258.º, 233.º, n.º 2 e 259.º, todos do Código de Justiça Militar, do cargo de defensor oficioso do Tribunal Militar Territorial de Elvas, o TCOR QTS NIM 02697766, Manuel Raul da Silva Pequito, com efeitos desde 2 de Janeiro de 2003, data desde quando desempenhará, como titular, o cargo de promotor de justiça do mesmo Tribunal.
+Portaria n.º 47/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército exonerar, por haver conveniência para o serviço e nos termos das disposições conjugadas dos artigos 258.º, 233.º, n.º 2 e 259.º, todos do Código de Justiça Militar, do cargo de defensor oficioso do Tribunal Militar Territorial de Elvas, o TCOR QTS NIM [número], [nome], com efeitos desde 2 de Janeiro de 2003, data desde quando desempenhará, como titular, o cargo de promotor de justiça do mesmo Tribunal.
 
 27 de Dezembro de 2002. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

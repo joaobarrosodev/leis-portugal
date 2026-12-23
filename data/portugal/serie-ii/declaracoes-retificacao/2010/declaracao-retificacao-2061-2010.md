@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,13 +115,13 @@ Bibliografia:
 
 Enquadramento Específico:
 
-Carlos Alberto Henriques, Segredos da TV, Edições TVGuia, 1994;
+[nome], Segredos da TV, Edições TVGuia, 1994;
 
-Ken Dancyger, Técnicas de edição para cinema e vídeo, CAMPUS, 2007;
+[nome], Técnicas de edição para cinema e vídeo, CAMPUS, 2007;
 
-Cathrine Kellison, FocalPress, Producing for TV and Video, 2006;
+[nome], FocalPress, Producing for TV and Video, 2006;
 
-Greg Staten e Steve Bayes, The Avid Handbook, FocalPress, 2008.»
+[nome], The [nome], FocalPress, 2008.»
 
 deve ler-se:
 
@@ -151,7 +153,7 @@ A psicologia das cores, editora GG, Heller, Eva;
 
 Manual prático de produção gráfica, Pincipia, Barbosa, Conceição;
 
-Global Graphics: Symbols, Rockport, Miller, Anistatia; Brown, Jared M. e Cullen, Cheryl Dangel;
+Global Graphics: Symbols, Rockport, Miller, Anistatia; Brown, [nome], [nome];
 
 Guia de Artes Gráficas: Design e Layout, GG, Dabner, David.»
 

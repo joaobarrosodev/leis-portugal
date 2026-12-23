@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1811/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 25 de Agosto de 2000, proferida por competência própria e tendo sido declarada a urgente conveniência de serviço:
 
-Carina Maria Alves de Araújo e Rute Alexandra Cardoso Martins - celebrado contrato de trabalho a termo certo para o exercício de funções equiparadas a enfermeira, nos termos da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 21 de Fevereiro, com as posteriores alterações, pelo período de seis meses, renováveis até ao limite de dois anos, com efeitos a partir de 1 de Setembro de 2000. [Processo isento de fiscalização prévia do Tribunal de Contas, nos termos da alínea g) do n.º 3 do artigo 114.º da Lei n.º 97/98, de 26 de Agosto.]
+[nome] - celebrado contrato de trabalho a termo certo para o exercício de funções equiparadas a enfermeira, nos termos da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 21 de Fevereiro, com as posteriores alterações, pelo período de seis meses, renováveis até ao limite de dois anos, com efeitos a partir de 1 de Setembro de 2000. [Processo isento de fiscalização prévia do Tribunal de Contas, nos termos da alínea g) do n.º 3 do artigo 114.º da Lei n.º 97/98, de 26 de Agosto.]
 
 28 de Setembro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

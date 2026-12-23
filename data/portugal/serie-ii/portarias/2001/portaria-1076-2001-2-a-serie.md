@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Câmara Municipal do Fundão de uma parcela de terreno com 7600 m2, sita junto à barragem da Capinha, da freguesia da Capinha, no Fundão, a qual está descrita na Conservatória do Registo Predial do Fundão na ficha n.º 00283/141092 e registada a favor do Estado pela inscrição G-1.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Câmara Municipal do Fundão de uma parcela de terreno com 7600 m2, sita junto à barragem da Capinha, da freguesia da Capinha, no Fundão, a qual está descrita na Conservatória do Registo Predial do Fundão na ficha n.º [número] e registada a favor do Estado pela inscrição G-1.
 
 2.º Reconhecer o interesse público da cessão, uma vez que o mesmo se destina à instalação de uma estação de tratamento de águas.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ Por ter sido publicado com inexactidão o aviso n.º 1971/2010 no Diário da Rep
 
 «Lista Unitária de Classificação Final
 
-Pedro Manuel Silva Pinto de Oliveira - 14,9»
+[nome] - 14,9»
 
 deve ler-se:
 
 «Lista unitária de classificação final
 
-Pedro Manuel Silva Pinto de Oliveira - 14,9.
+[nome] - 14,9.
 
 Candidatos excluídos:
 
-Valter Emanuel Pereira Lopes Cardoso (*).
+[nome] (*).
 
 (*) Obteve uma classificação inferior a 9,5 valores no 1.º método de selecção - prova de conhecimentos.»
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:73554
 title: Autorização da CNPD n.º 981/2015
 short_title: null
-summary: TEREZA VILARINHO - ARTIGOS DE PESCA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] - ARTIGOS DE PESCA — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TEREZA VILARINHO - ARTIGOS DE PESCA'
+- 'Entidade: [nome] - ARTIGOS DE PESCA'
 language: por
 version:
   kind: original
@@ -76,9 +76,7 @@ validation:
 
 Processo n.º 1509/ 2015
 AUTORIZAÇÃO N.º 981/ 2015
-TEREZA VILARINHO - ARTIGOS DE PESCA, proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação TEREZA
-VILARINHO - ARTIGOS DE PESCA e endereço RUA SÃO FRANCISCO XAVIER, 306 3830-617
-GAFANHA DA NAZARÉ
+[nome] - ARTIGOS DE PESCA, proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação [nome] - ARTIGOS DE PESCA e endereço [morada]
 O sistema é composto por 8 câmaras, colocadas nos seguintes locais:
 Área de venda/ Zonas das caixas registadoras/ Armazéns/ Zonas internas de circulação/
 Há visualização das imagens em tempo real.
@@ -95,14 +93,13 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 atividade desenvolvida.
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da LPD. O artigo 31.º da Lei n.º 34/2013, de 16 de maio, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável TEREZA VILARINHO - ARTIGOS DE PESCA
+Responsável [nome] - ARTIGOS DE PESCA
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
 Por solicitação Presencial/ O ACESSO AS IMAGENS É
 RESTRITO E É APENAS EFECTUADO PELO
-RESPONSAVEL PELO TRATAMENTO DO SISTEMA ao responsável no seguinte endereço/contacto:RUA SÃO
-FRANCISCO XAVIER, 306 3830-617 GAFANHA DA NAZARÉ
+RESPONSAVEL PELO TRATAMENTO DO SISTEMA ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

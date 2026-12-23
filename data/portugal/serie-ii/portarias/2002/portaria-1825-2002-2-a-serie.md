@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 1825/2002 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Joaquim Lodovina do Rosário, técnico superior de 1.ª classe da carreira técnica superior do quadro I de pessoal do Ministério dos Negócios Estrangeiros, reúne os requisitos para acesso à categoria de assessor, ao abrigo da alínea a) do n.º 2 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
+Considerando que o licenciado [nome], técnico superior de 1.ª classe da carreira técnica superior do quadro I de pessoal do Ministério dos Negócios Estrangeiros, reúne os requisitos para acesso à categoria de assessor, ao abrigo da alínea a) do n.º 2 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e dos Negócios Estrangeiros e das Comunidades Portuguesas, que seja criado no quadro I de pessoal do Ministério dos Negócios Estrangeiros, aprovado pela [Portaria n.º 411/87](https://diariodarepublica.pt/dr/detalhe/portaria/411-1987-421442), de 15 de Maio, um lugar de assessor, a extinguir quando vagar, com efeitos a partir de 17 de Setembro de 2000.
 

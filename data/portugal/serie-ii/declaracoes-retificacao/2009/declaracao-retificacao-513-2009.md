@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ O Dr. Carlos Manuel Soares Miguel, Presidente da Câmara Municipal de Torres Ved
 
 Para constar e devidos efeitos, se publica o presente Edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Dr.ª Alexandra Sofia Carlos Mota Luís, Chefe de Divisão Administrativa o subscrevi.
+E eu, Dr.ª [nome], Chefe de Divisão Administrativa o subscrevi.
 
 27 de Janeiro de 2009. - O Presidente da Câmara, Carlos Manuel Soares Miguel.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,19 +154,19 @@ Escola Superior de Educação da Universidade do Algarve, Estrada da Penha, Camp
 
 10 - Constituição do júri:
 
-Presidente - Doutor José Alberto Mendonça Gonçalves, professor-coordenador do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve.
+Presidente - Doutor [nome], professor-coordenador do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve.
 
 Vogais efectivos:
 
-Doutora Maria Helena Xavier Correia Ralha Simões, professora-coordenadora do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve.
+Doutora [nome], professora-coordenadora do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve.
 
-Mestre Maria Leonor Alexandre Borges dos Santos Terremoto, professora-adjunta do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve.
+Mestre [nome], professora-adjunta do quadro de pessoal docente do ensino superior politécnico da Universidade do Algarve.
 
 Vogais suplentes:
 
-Mestre Maria Teresa Salazar Muge, equiparada a assistente do 2.º triénio da Escola Superior de Educação da Universidade do Algarve.
+Mestre [nome], equiparada a assistente do 2.º triénio da Escola Superior de Educação da Universidade do Algarve.
 
-Mestre Maria Amália Fazenda Severino, equiparada a assistente do 2.º triénio da Escola Superior de Educação da Universidade do Algarve.
+Mestre [nome], equiparada a assistente do 2.º triénio da Escola Superior de Educação da Universidade do Algarve.
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pela 1.ª vogal efectiva.
 

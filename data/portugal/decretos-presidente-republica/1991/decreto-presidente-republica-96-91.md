@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:195233:por
 title: Decreto do Presidente da República n.º 96/91
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a António Manuel Batista Dias
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a António Manuel Baptista Dias, de 33 anos de idade, no processo n.º 5259/88, da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 33 anos de idade, no processo n.º [número], da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa.
 
 Assinado em 21 de Dezembro de 1991.
 

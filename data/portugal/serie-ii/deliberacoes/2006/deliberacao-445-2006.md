@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 445/2006. - Por deliberação de 7 de Março de 2006 do conselho de administração deste Instituto:
 
-Maria João Fonseca e Gomes Rascão, assistente graduada de imagiologia, da carreira médica hospitalar, escalão 4, índice 175, do quadro deste Instituto, de nomeação definitiva - promovida a chefe de serviço de imagiologia, da carreira médica hospitalar, escalão 2, índice 185, do quadro deste Instituto, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada de imagiologia, da carreira médica hospitalar, escalão 4, índice 175, do quadro deste Instituto, de nomeação definitiva - promovida a chefe de serviço de imagiologia, da carreira médica hospitalar, escalão 2, índice 185, do quadro deste Instituto, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Março de 2006. - O Administrador Hospitalar, Carlos Gante.

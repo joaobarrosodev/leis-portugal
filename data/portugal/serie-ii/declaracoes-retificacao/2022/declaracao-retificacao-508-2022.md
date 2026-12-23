@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Aviso (extrato) n.º 4536/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/4536-2022-179929690), publicado no Diário da República, 2.ª série, n.º 44, de 3 de março de 2022, retifica-se o seguinte:
 
-Onde se lê «a consolidação da mobilidade interna na carreira e categoria de Assistente Técnico (setor de atividade de apoio administrativo) de Francisco Artur Farinha Agostinho» deve ler-se «a consolidação da mobilidade interna na carreira e categoria de assistente técnico (setor de atividade de desenhador de especialidade de construção civil) de Francisco Artur Farinha Agostinho».
+Onde se lê «a consolidação da mobilidade interna na carreira e categoria de Assistente Técnico (setor de atividade de apoio administrativo) de [nome]» deve ler-se «a consolidação da mobilidade interna na carreira e categoria de assistente técnico (setor de atividade de desenhador de especialidade de construção civil) de [nome]».
 
 18 de maio de 2022. - O Presidente da Câmara Municipal, Hermínio José da Cruz Augusto Rodrigues.
 

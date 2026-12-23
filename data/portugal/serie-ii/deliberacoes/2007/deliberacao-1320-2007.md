@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1928506:por
 title: Deliberação n.º 1320/2007
 short_title: null
-summary: Nomeação, após aprovação em concurso, de Graça Cristina Simões Rigueiro como técnica superior de 1.ª classe - área
-  de planeamento
+summary: Nomeação, após aprovação em concurso, de [nome] como técnica superior de 1.ª classe - área de planeamento
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 1320/2007
 
-Por deliberação de 29 de Maio de 2007 do conselho de administração deste Instituto, foi Graça Cristina Simões Rigueiro, técnica superior de 2.ª classe - área de planeamento, escalão1, índice 400, da carreira técnica superior de regime geral, do quadro deste Instituto, de nomeação definitiva, promovida a técnica superior de 1.ª classe - área de planeamento, da carreira técnica superior de regime geral, escalão 1, índice 460, do quadro deste Instituto, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 29 de Maio de 2007 do conselho de administração deste Instituto, foi [nome], técnica superior de 2.ª classe - área de planeamento, escalão1, índice 400, da carreira técnica superior de regime geral, do quadro deste Instituto, de nomeação definitiva, promovida a técnica superior de 1.ª classe - área de planeamento, da carreira técnica superior de regime geral, escalão 1, índice 460, do quadro deste Instituto, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Junho de 2007. - O Administrador Hospitalar, José Miguel Perpétuo.

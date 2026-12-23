@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 138/2022
 
-Declara-se que fica sem efeito a inclusão de Maria Fátima Ruivo Pereira Soares Ferreira, encarregada operacional do Município de Moita, publicada no Diário da República, n.º 214, 2.ª série, de 7 de novembro de 2022 ([Aviso n.º 21055/2022](https://diariodarepublica.pt/dr/detalhe/aviso/21055-2022-203043653)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], encarregada operacional do Município de Moita, publicada no Diário da República, n.º 214, 2.ª série, de 7 de novembro de 2022 ([Aviso n.º 21055/2022](https://diariodarepublica.pt/dr/detalhe/aviso/21055-2022-203043653)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2022-11-30. - O Diretor Central, Vasco Sérgio Costa.
 

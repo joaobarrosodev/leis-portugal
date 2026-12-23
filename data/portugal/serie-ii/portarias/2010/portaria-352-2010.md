@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,17 +87,17 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, os subtenentes da classe de Técnicos Navais em Regime de Contrato:
 
-9100706 Frederico João Gonçalves dos Santos Branco Martins
+[número] [nome]
 
-9100206 Ricardo Jorge Rosa Costa
+[número] [nome]
 
-9100306 David Fernando de Oliveira Spínola
+[número] [nome]
 
-9100106 Hugo Daniel Carolino Alves
+[número] [nome]
 
 que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 10 de Fevereiro de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes militares, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9102104 segundo-tenente da classe de Técnicos Navais em Regime de Contrato Margareth Djamila Nunes Ribeiro Lima.
+Estes militares, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] segundo-tenente da classe de Técnicos Navais em Regime de Contrato [nome].
 
 Ministério da Defesa Nacional - Marinha, 07-05-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

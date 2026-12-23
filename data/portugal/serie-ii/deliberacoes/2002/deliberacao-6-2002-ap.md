@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 6/2002 - AP. - Por deliberações de 4 de Outubro de 2001 do conselho de administração da Administração Regional de Saúde do Norte e de 19 de Setembro de 2001 do conselho de administração da Região de Saúde de Lisboa e Vale do Tejo, por delegação:
 
-Elisabete Tavares das Neves Antunes Ribeiro, assistente administrativa - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Braga, Centro de Saúde de Amares, com a categoria de assistente administrativa, com efeitos reportados a 4 de Outubro de 2001. (Isentas de fiscalização prévia. Não são devidos emolumentos.)
+[nome], assistente administrativa - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Braga, Centro de Saúde de Amares, com a categoria de assistente administrativa, com efeitos reportados a 4 de Outubro de 2001. (Isentas de fiscalização prévia. Não são devidos emolumentos.)
 
 13 de Novembro de 2001. - O Coordenador, José Manuel de Barros Guerra.

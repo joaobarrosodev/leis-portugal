@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,7 +258,7 @@ Publicidade
 
 4) 1 página ... 200,00
 
-2 - Placard publicitário no Centro de Desenvolvimento D. José da Cruz Policarpo:
+2 - Placard publicitário no Centro de Desenvolvimento [nome]:
 
 1) Placard normalizado ... 100,00
 
@@ -270,7 +272,7 @@ Observações:
 
 ###### Artigo 5.º
 
-Aproveitamento de bens destinados a utilização do público Centro de Desenvolvimento D. José Policarpo
+Aproveitamento de bens destinados a utilização do público Centro de Desenvolvimento [nome]
 
 ... Valor (em euros)
 

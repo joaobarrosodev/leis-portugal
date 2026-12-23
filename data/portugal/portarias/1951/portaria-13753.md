@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13753-1951-592724
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13753-1951-592724
+  content_url: https://files.diariodarepublica.pt/1s/1951/11/25000/10471047.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:09:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 17aef8f4b49684756491affd76452f9b5db1548969f2a6f233fa06267ab1c643
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:09:00Z'
+  checked_at: '2026-12-23T14:49:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13753
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/25000/10471047.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/25000/10471047.pdf)
+
+Considerando as circunstâncias provenientes das variações dos preços das: lis nos mercados externos, ao abrigo do disposto no artigo 11.º da Lei n.º 2:045, de 23 de Dezembro de 1950: manda o Governo da República Portuguesa, pelos Ministros das Finanças e da Economia, o seguinte :
+
+1.º À taxa a incidir sobre a exportação de lãs churras manifestadas na campanha de 1950 fica reduzida a 10: por cento do valor de exportação. t
+
+2.º A exportação de lãs churras das campanhas posteriores continua sujeita ao pagamento de uma taxa até 20 por cento do valor de exportação.
+
+3.º Estas taxas revertem em partes iguais para a Junta Nacional dos Produtos Pecuários e para o Fundo de Abastecimento.
+
+Ministórios das Finanças e da Economia, 30 de Novembro de 1951.— O Ministro das Finanças, Artur Águedo de Oliveira. — O Ministro da Economia, Ulisses Cruz de Aguiar Cortês.

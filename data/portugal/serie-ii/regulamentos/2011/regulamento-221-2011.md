@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -344,7 +346,7 @@ Este regulamento entra em vigor no dia seguinte à sua publicação no Diário d
 
 ## ANEXO I — Texto descritivo da delimitação da paisagem protegida local do Rio Antuã
 
-(coordenadas dos pontos que definem o limite da PPLRA encontram-se no Sistema de Coordenadas Hayford Gauss - Datum 73)
+(coordenadas dos pontos que definem o limite da PPLRA encontram-se no Sistema de Coordenadas [nome] - Datum 73)
 
 A Paisagem Protegida Local do Rio Antuã (PPLRA) ocupa uma área de 206 hectares, na área central do Concelho de Oliveira de Azeméis, compreendendo as freguesias de Oliveira de Azeméis, Macinhata da Seixa, Travanca e Ul.
 
@@ -354,7 +356,7 @@ A área do PPLRA é composta por duas áreas distintas, sempre com forte ligaç�
 
 A Área 1, com 204 hectares, desenvolve-se ao longo do vale do Rio Antuã, desde o lugar da Escravelheira, na freguesia de Oliveira de Azeméis, até ao lugar de "Entre os Rios", no limite administrativo das Freguesias de Ul e Loureiro.
 
-A Área 2, com 2 hectares, encontra-se associada ao terreno pertencente ao Município de Oliveira de Azeméis, onde funcionou a Estação de Tratamento de Águas de Oliveira de Azeméis, no lugar do Paço Velho.
+A Área 2, com 2 hectares, encontra-se associada ao terreno pertencente ao Município de Oliveira de Azeméis, onde funcionou a Estação de Tratamento de [nome], no lugar do Paço Velho.
 
 Delimitação da Área 1
 
@@ -366,13 +368,13 @@ O limite da Área 2 começa na Rua Dom José de Castro e Lemos, no ponto 1 segui
 
 Lista de coordenadas da delimitação da área 1
 
-(coordenadas dos pontos que definem o limite da PPLRA encontram-se no Sistema de Coordenadas Hayford Gauss - Datum 73)
+(coordenadas dos pontos que definem o limite da PPLRA encontram-se no Sistema de Coordenadas [nome] - Datum 73)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/066000000/1561315617.pdf)
 
 Lista de coordenadas da delimitação da área 2
 
-(coordenadas dos pontos que definem o limite da PPLRA encontram-se no Sistema de Coordenadas Hayford Gauss - Datum 73)
+(coordenadas dos pontos que definem o limite da PPLRA encontram-se no Sistema de Coordenadas [nome] - Datum 73)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/066000000/1561315617.pdf)
 

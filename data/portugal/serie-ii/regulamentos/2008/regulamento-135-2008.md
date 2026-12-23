@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,7 +190,7 @@ B8.2. Jardim Passeio do Mestre de Avis
 
 B8.3. Praça Serpa Pinto e Rua Portas de Évora
 
-B8.4. Passeio Dr. Manuel Lopes Varela
+B8.4. Passeio Dr. [nome]
 
 B8.5. Largo José Valentim Varela
 
@@ -274,7 +276,7 @@ Para efeitos do presente regulamento, são adoptadas as seguintes definições:
 
 a) Reserva Ecológica Nacional
 
-b) Imóveis Classificados (Castelo, Convento de São Bento de Avis, Pelourinho e imóvel da Rua António José de Almeida, n.º 47 e 49)
+b) Imóveis Classificados (Castelo, Convento de São Bento de Avis, Pelourinho e imóvel da Rua [morada] e 49)
 
 c) Domínio Hídrico;
 
@@ -378,7 +380,7 @@ c) Largo José Valentim Varela;
 
 d) Jardim Passeio do Mestre de Avis;
 
-e) Passeio Manuel Lopes Varela;
+e) Passeio [nome];
 
 f) Praça Serpa Pinto.
 
@@ -1010,7 +1012,7 @@ Sem prejuízo do disposto para esta área, os proprietários das construções e
 
 ###### Artigo 72.º — Âmbito e Objectivos
 
-Esta secção engloba dois percursos distintos a implementar para a fruição pública de áreas com valor patrimonial e ambiental. A Norte situa-se o percurso da antiga Estrada Nacional 244 de Avis para outras localidades, desactivada com a construção da barragem do Maranhão. A Nascente encontra-se a Casa de Fresco e a Fonte Juiz de Fora.
+Esta secção engloba dois percursos distintos a implementar para a fruição pública de áreas com valor patrimonial e ambiental. A Norte situa-se o percurso da antiga Estrada [morada] de Avis para outras localidades, desactivada com a construção da barragem do Maranhão. A Nascente encontra-se a Casa de Fresco e a Fonte Juiz de Fora.
 
 ###### Artigo 73.º — Orientações para a Intervenção
 
@@ -1140,13 +1142,13 @@ O Plano entra em vigor no dia imediato ao da sua publicação no Diário da Rep�
 
 1.º de Maio, rua de - R1M
 
-António José de Almeida, rua - RAJA
+[nome], rua - RAJA
 
 Arrabaldes, rua dos - RA
 
 Calados, rua dos - RC
 
-Cândido dos Reis, largo - LCR
+[nome], largo - LCR
 
 Cantina, rua da - Rca
 
@@ -1158,39 +1160,39 @@ Cisternas, pátio das - PC
 
 Cisternas, rua das - Rci
 
-Conselheiro José Alpoim, rua - RCJA
+Conselheiro [nome], rua - RCJA
 
 Convento, rua Cerca do - RCC
 
-Dr. Manuel de Arriaga, rua - RDrMA
+Dr. [nome], rua - RDrMA
 
-Dr. Manuel Lopes Varela, passeio - PDrMLV
+Dr. [nome], passeio - PDrMLV
 
-Dr. Sérgio de Castro, largo - LDrSC
+Dr. [nome], largo - LDrSC
 
 Forno, travessa do - TF
 
-Frei Filipe, rua - RFF
+[nome], rua - RFF
 
-Joaquim de Figueiredo, rua - RJF
+[nome], rua - RJF
 
-Joaquim de Figueiredo, travessa - TJF
+[nome], travessa - TJF
 
-José Diogo Paes, rua - RJDP
+[nome], rua - RJDP
 
 Juiz de Fora, rua - RJFo
 
 Laranjeiras, Ferragial das - FL
 
-Machado dos Santos, rua - RMS
+[nome], rua - RMS
 
 Meio, rua do - RM
 
 Mercadores, rua dos - RMe
 
-Mestre de Avis Dom João I, passeio do - PMADJ
+Mestre de [nome] I, passeio do - PMADJ
 
-Miguel Bombarda, largo - LMB
+[nome], largo - LMB
 
 Misericórdia, rua da - RMi
 

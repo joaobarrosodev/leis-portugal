@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1508/2000 - AP. - Por deliberação do conselho de administração do Hospital de Nossa Senhora da Assunção - Seia de 21 de Julho:
 
-Maria Isabel Oliveira Cardoso, auxiliar de acção médica do quadro de pessoal do Hospital de Nossa Senhora da Assunção - Seia - autorizada a licença sem vencimento por um ano, ao abrigo do disposto nos artigos 76.º e 77.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 1 de Agosto de 2000. (Isenta de fiscalização prévia do Tribunal de Contas, ao abrigo do disposto no n.º 1 do artigo 46.º, conjugado com o n.º 1 do artigo 114.º, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome], auxiliar de acção médica do quadro de pessoal do Hospital de Nossa Senhora da Assunção - Seia - autorizada a licença sem vencimento por um ano, ao abrigo do disposto nos artigos 76.º e 77.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 1 de Agosto de 2000. (Isenta de fiscalização prévia do Tribunal de Contas, ao abrigo do disposto no n.º 1 do artigo 46.º, conjugado com o n.º 1 do artigo 114.º, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 3 de Agosto de 2000. - O Administrador-Delegado, Luís Manuel Chaves Soveral Botelho.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1111420:por
 title: Deliberação n.º 877/2011
 short_title: null
-summary: Mobilidade interna intercarreiras - Avelina Feixa, Diana Rodrigues e Sónia Costa
+summary: Mobilidade interna intercarreiras - [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto da Droga e da Toxicodependência, IP de 29/12/2010:
 
-Avelina Amélia Pereira da Silva Feixa, Diana Pacheco Rodrigues e Sónia Cláudia Barros Costa, em regime de contrato de trabalho em funções públicas por tempo indeterminado, com a categoria de Assistente Técnico do Mapa de Pessoal deste Instituto, autorizada a prorrogação das mobilidades internas intercarreiras, nos termos da alínea c) do n.º 1 do artigo 63.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, na redacção dada pelo artigo 18.º da [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, para o desempenho de funções de Técnico Superior, 2.ª posição remuneratória, nível remuneratório 15, a que corresponde a remuneração mensal de 1.201,48 (euro) (euros) até 31 de Outubro de 2011.
+[nome], [nome], em regime de contrato de trabalho em funções públicas por tempo indeterminado, com a categoria de Assistente Técnico do Mapa de Pessoal deste Instituto, autorizada a prorrogação das mobilidades internas intercarreiras, nos termos da alínea c) do n.º 1 do artigo 63.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, na redacção dada pelo artigo 18.º da [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, para o desempenho de funções de Técnico Superior, 2.ª posição remuneratória, nível remuneratório 15, a que corresponde a remuneração mensal de 1.201,48 (euro) (euros) até 31 de Outubro de 2011.
 
-21/03/2011. - O Delegado da Delegação Regional do Norte do IDT, I. P., Dr. Adelino Vale Ferreira.
+21/03/2011. - O Delegado da Delegação Regional do Norte do IDT, I. P., Dr. [nome].
 
 204500735

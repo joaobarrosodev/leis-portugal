@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1130671:por
 title: Deliberação n.º 3163/2008
 short_title: null
-summary: Licença sem vencimento de longa duração do enfermeiro graduado Alfredo José Rodrigues Ferreira
+summary: Licença sem vencimento de longa duração do enfermeiro graduado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 3163/2008
 
-Por deliberação do Conselho de Administração do Hospital do Arcebispo João Crisóstomo - Cantanhede de 29 de Maio de 2008, foi autorizada a licença sem vencimento de longa duração nos termos do n.º 1 do artigo 73-A de 17 de Agosto de 2006, ao Enfermeiro Graduado, Alfredo José Rodrigues Ferreira, a partir de 1 de Julho de 2008. (Não carece de fiscalização prévia.)
+Por deliberação do Conselho de Administração do Hospital do Arcebispo [nome] - Cantanhede de 29 de Maio de 2008, foi autorizada a licença sem vencimento de longa duração nos termos do n.º 1 do artigo 73-A de 17 de Agosto de 2006, ao Enfermeiro Graduado, [nome], a partir de 1 de Julho de 2008. (Não carece de fiscalização prévia.)
 
 21 de Outubro de 2008. - O Presidente do Conselho de Administração, Jorge Manuel Pereira Martins.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,18 +114,18 @@ d) Três exemplares do curriculum vitae detalhado, dactilografado, em papel de f
 
 7 - O júri terá a seguinte composição:
 
-Presidente - Doutora Maria de Fátima Fernandes das Neves, professora-coordenadora da Escola Superior de Educação de Coimbra.
+Presidente - Doutora [nome], professora-coordenadora da Escola Superior de Educação de Coimbra.
 
 Vogais efectivos:
 
-Doutor Joaquim da Costa Leite, professor associado da Universidade de Aveiro.
+Doutor [nome], professor associado da Universidade de Aveiro.
 
-Doutor Carlos Manuel Martins Costa, professor auxiliar da Universidade de Aveiro.
+Doutor [nome], professor auxiliar da Universidade de Aveiro.
 
 Vogais suplentes:
 
-Doutora Maria Judite Carvalho Ribeiro Seabra Neves, professora-adjunta da Escola Superior de Educação de Coimbra.
+Doutora [nome], professora-adjunta da Escola Superior de Educação de Coimbra.
 
-Mestre José Pedro Cerdeira Coelho e Silva, professor-adjunto da Escola Superior de Educação de Coimbra.
+Mestre [nome], professor-adjunto da Escola Superior de Educação de Coimbra.
 
 19 de Abril de 2002. - O Presidente, José Manuel Torres Farinha.

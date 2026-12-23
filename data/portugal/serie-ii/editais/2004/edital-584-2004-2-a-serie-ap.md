@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,12 +124,12 @@ Postura de Trânsito e Estacionamento de Veículos
 
 É proibido o trânsito de veículos:
 
-5 - Nas Urbanizações da Barrada e Solcarregado, a veículos de mercadorias com peso superior a 3500 kg, excepto para cargas descargas.
+5 - Nas Urbanizações da [nome], a veículos de mercadorias com peso superior a 3500 kg, excepto para cargas descargas.
 
 Os interessados poderão apresentar sugestões, por escrito, a esta Câmara Municipal, que as apreciará, não sendo consideradas as que forem entregues fora do prazo acima estabelecido.
 
 Para constar, se publica este e outros de igual teor, que vão ser afixados nos lugares do costume.
 
-E eu, Maria Paula Coelho Soares, chefe da Divisão de Gestão Financeira, o subscrevo.
+E eu, [nome], chefe da Divisão de Gestão Financeira, o subscrevo.
 
 23 de Julho de 2004. - O Presidente da Câmara, Álvaro Joaquim Gomes Pedro.

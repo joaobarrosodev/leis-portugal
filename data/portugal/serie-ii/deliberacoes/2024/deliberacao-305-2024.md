@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:854546345:por
 title: Deliberação n.º 305/2024
 short_title: null
-summary: Designa, em regime de substituição, Ana Sofia Alves Coutinho no cargo de diretora do Departamento de Gestão de Instalações
-  e Equipamentos da Direção Executiva do Serviço Nacional de Saúde, I. P.
+summary: Designa, em regime de substituição, [nome] no cargo de diretora do Departamento de Gestão de Instalações e Equipamentos
+  da Direção Executiva do Serviço Nacional de Saúde, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Com a vacatura do cargo de Diretor do Departamento de Gestão de Instalações e
 
 Assim, o Conselho de Gestão da DE-SNS, na sua reunião de 18 de janeiro de 2024, deliberou:
 
-1 - Designar, em regime de substituição, a licenciada Ana Sofia Alves Coutinho, no cargo de Diretora do Departamento de Gestão de Instalações e Equipamentos da Direção Executiva do Serviço Nacional de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Designar, em regime de substituição, a licenciada [nome], no cargo de Diretora do Departamento de Gestão de Instalações e Equipamentos da Direção Executiva do Serviço Nacional de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente designação produz efeitos a partir de 1 de março de 2024.
 
@@ -115,54 +117,6 @@ Assim, o Conselho de Gestão da DE-SNS, na sua reunião de 18 de janeiro de 2024
 
 ## ANEXO — Nota curricular
 
-I - Dados pessoais:
-
-Nome: Ana Sofia Alves Coutinho;
-
-Data de nascimento: 16 maio de 1973.
-
-II - Habilitações literárias:
-
-Arquiteta, Mestre em Reabilitação da Arquitetura e Núcleos Históricos Urbanos
-
-III - Situação profissional:
-
-Coordenadora da Unidade de Instalações e Equipamentos da Administração Central do Sistema de Saúde, IP
-
-IV - Experiência profissional relevante:
-
-Entrada para o Ministério da Saúde em 2001, como técnica superior da Divisão de Arquitetura da Direção Geral de Instalações e Equipamentos da Saúde.
-
-Coordenadora da Unidade de Instalações e Equipamentos da Administração Central do Sistema de Saúde, I. P., desde 2012.
-
-Diretora Coordenadora da Unidade de Normalização de Instalações e Equipamentos e de Licenciamento da Administração Central do Sistema de Saúde, I. P., entre janeiro 2011 e maio 2012.
-
-Coordenadora da Unidade Funcional de Gestão de Projetos e de Instalações da Administração Central do Sistema de Saúde, I. P., entre julho 2007 e janeiro 2011.
-
-Chefe de Divisão de Arquitetura da Direção Geral de Instalações e Equipamentos da Saúde, entre janeiro 2007 e julho 2007.
-
-Dedicada à Arquitetura Hospitalar há 25 anos no Ministério da Saúde, tem desempenhado várias funções e dedicado a várias áreas, das quais se destacam:
-
-Análise, avaliação e aprovação da execução de projetos de instalações e equipamentos da responsabilidade de entidades tuteladas pelo Ministério da Saúde;
-
-Coordenação da elaboração de publicações técnicas sobre requisitos para instalações e equipamentos de unidades de saúde;
-
-Membro de Comissões de Avaliação de Propostas, Equipas de projeto e Júri de concursos de Parcerias Público-Privadas em Saúde;
-
-Coordenação, no âmbito do Ministério da Saúde, da definição da estratégia de implementação de medidas na área da sustentabilidade e eficiência energética.
-
-Membro de vários grupos de trabalho para a elaboração de programas funcionais de unidades hospitalares do SNS;
-
-Colaboração na reforma da Saúde Militar, entre 2010 e 2016;
-
-Membro do Grupo Técnico da Comissão Nacional para o Desenvolvimento da Cirurgia de
-
-Ambulatório (2007);
-
-Preletora em conferências e seminários, no âmbito da Arquitetura Hospitalar e da Sustentabilidade.
-
-Membro do Conselho Científico do Conselho Português para a Saúde e Ambiente.
-
-Vogal do Conselho de Administração da Fundação Infantil Ronald McDonald.
+[…]
 
 317370275

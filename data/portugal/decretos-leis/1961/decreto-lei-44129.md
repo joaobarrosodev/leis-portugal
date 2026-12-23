@@ -3434,7 +3434,7 @@ A citação é feita na pessoa do curador. Mas se a causa da impossibilidade for
 
 3. Em qualquer dos casos previstos nos números anteriores, é dado, independentemente de despacho, conhecimento imediato da certidão ao autor, para que requeira o que tiver por conveniente.
 
-4. Se no caso previsto no n.º 1 vier a apurar-se que o citando reside no lugar primitivamente indicado, ficam incursas nas sanções cominadas no n.º 3 do artigo anterior as pessoas que tiverem dado as informações falsas.
+4. Se no caso previsto no n.º 1 vier a apurar-se que o citando reside no [morada] que tiverem dado as informações falsas.
 
 ###### Artigo 239.º — (Ausência do citando em parte incerta)
 

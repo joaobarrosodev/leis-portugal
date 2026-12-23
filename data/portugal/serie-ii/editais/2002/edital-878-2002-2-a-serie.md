@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,13 +152,13 @@ d) Entrevista profissional de selecção.
 
 11 - O júri é constituído por:
 
-Presidente - Carlos Augusto Amado dos Santos, professor associado.
+Presidente - [nome], professor associado.
 
 Vogais:
 
-Maria Margarida Teixeira Barradas Calado, professora associada.
+[nome], professora associada.
 
-Cristina de Sousa Azevedo Tavares, professora auxiliar.
+[nome], professora auxiliar.
 
 12 - O presidente do júri será substituído nas suas ausências e impedimentos pelo 1.º vogal efectivo.
 

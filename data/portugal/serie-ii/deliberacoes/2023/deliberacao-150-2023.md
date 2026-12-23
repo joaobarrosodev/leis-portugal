@@ -33,7 +33,9 @@ legal_status_basis:
     detail: 6 - A presente Deliberação revoga [Deliberação n.º 150/2023] do Conselho Diretivo do Alto Comissariado para as
       Migrações, I. P. de 23 de janeiro de 2023, publicada na 2.ª série do Diário da República, n.º 32 de 14 de fevereiro
       de 2023.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,9 +208,9 @@ v) Qualificar como acidentes em serviço os sofridos pelos trabalhadores afetos 
 
 w) Autorizar as deslocações em serviço, em território nacional, ao estrangeiro e no estrangeiro, dos trabalhadores afetos às Unidades Orgânicas, Núcleos e Equipas de Projeto que superintende, qualquer que seja o meio de transporte, bem como os correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, nos termos da legislação em vigor.
 
-2 - Nos casos de ausência, falta ou impedimento, a Presidente do Conselho Diretivo é substituída, no exercício das competências ora delegadas, previstas no número anterior, pelo Vogal do Conselho Diretivo, José Manuel Tavares dos Reis.
+2 - Nos casos de ausência, falta ou impedimento, a Presidente do Conselho Diretivo é substituída, no exercício das competências ora delegadas, previstas no número anterior, pelo Vogal do Conselho Diretivo, [nome].
 
-3 - Delegar no Vogal, José Manuel Tavares dos Reis, os poderes necessários para a prática dos seguintes atos:
+3 - Delegar no Vogal, [nome], os poderes necessários para a prática dos seguintes atos:
 
 a) Despachar e decidir os assuntos relativos ao Departamento de Apoio à Integração e Valorização da Diversidade (DAIVD) Unidade Orgânica de primeiro nível;
 

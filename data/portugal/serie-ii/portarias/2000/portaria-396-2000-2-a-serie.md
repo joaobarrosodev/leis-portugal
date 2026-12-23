@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Portaria n.º 396/2000 (2.ª série). - Por portaria de 23 de Fevereiro de 2000 do GEN CEME:
 
-TCOR ADMIL 07079167, Arnaldo Diogo Saldanha do Vale - promovido ao posto de coronel, nos termos do n.º 1 do artigo 184.º e da alínea a) do artigo 217.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea e) do artigo 218.º e no artigo 243.º do referido Estatuto. Este oficial conta a antiguidade do novo posto desde 1 de Janeiro de 2000, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto, ficando na situação de supranumerário, no respectivo QE, nos termos do n.º 1 do artigo 175.º do EMFAR, ocupando temporariamente uma vaga do QE de superior de apoio e ficando posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ADMIL 60113668, Artur Augusto de Meneses Moutinho.
+TCOR ADMIL [número], [nome] - promovido ao posto de coronel, nos termos do n.º 1 do artigo 184.º e da alínea a) do artigo 217.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea e) do artigo 218.º e no artigo 243.º do referido Estatuto. Este oficial conta a antiguidade do novo posto desde 1 de Janeiro de 2000, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto, ficando na situação de supranumerário, no respectivo QE, nos termos do n.º 1 do artigo 175.º do EMFAR, ocupando temporariamente uma vaga do QE de superior de apoio e ficando posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ADMIL [número], [nome].
 
-24 de Fevereiro de 2000. - O Chefe da Repartição, em substituição, Rui José Panarra Abrantes, TCOR CAV QEO.
+24 de Fevereiro de 2000. - O Chefe da Repartição, em substituição, [nome], TCOR CAV QEO.

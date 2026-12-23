@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ validation:
 
 # Deliberação n.º 564/2023
 
-Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E., de 04 de maio de 2023, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 2 (dois) postos de trabalho na categoria de farmacêutico assessor das carreiras farmacêutica e especial farmacêutica, no âmbito do mapa de pessoal do Hospital - Garcia de Orta, E. P. E., a que se reporta o [Aviso (extrato) n.º 12760/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12760-2022-185229315), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
+Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E., de 04 de maio de 2023, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 2 (dois) postos de trabalho na categoria de farmacêutico assessor das carreiras farmacêutica e especial farmacêutica, no âmbito do mapa de pessoal do Hospital - [nome], E. P. E., a que se reporta o [Aviso (extrato) n.º 12760/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12760-2022-185229315), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
 
-1 - Ana Paula Lopes Santos - 17,99 valores;
+1 - [nome] - 17,99 valores;
 
-2 - Maria João Claré Fanica - 16,67 valores;
+2 - [nome] - 16,67 valores;
 
-3 - Ana Cristina Paiva Pena Figueiredo Cavalheiro - 14,47 valores;
+3 - [nome] - 14,47 valores;
 
 A presente homologação será disponibilizada na página eletrónica do Hospital Garcia de Orta, E. P. E.
 

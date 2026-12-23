@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 1773/2002 (2.ª série). - Pela portaria n.º 721/75 (2.ª série), de 4 de Dezembro, foi expropriado à Sociedade Agrícola Vale d'Ouro, S. A., o prédio denominado "Vale d'Águia", inscrito sob o artigo matricial 1, secção F, da freguesia de Figueira de Cavaleiros, concelho de Ferreira do Alentejo, com a área de 414,60 ha.
 
-Organizado e instruído o processo administrativo, na sequência do pedido de reversão do lote n.º 33 com a área de 1,40 ha que se encontra livre em virtude da morte da rendeira, Júlia Guerreiro da Silva, confirmou-se haver enquadramento legal do pedido nos termos do parecer da Auditoria Jurídica n.º 007/97, de 13 de Janeiro, homologado por despacho ministerial de 15 de Janeiro de 1997.
+Organizado e instruído o processo administrativo, na sequência do pedido de reversão do lote n.º 33 com a área de 1,40 ha que se encontra livre em virtude da morte da rendeira, [nome], confirmou-se haver enquadramento legal do pedido nos termos do parecer da Auditoria Jurídica n.º 007/97, de 13 de Janeiro, homologado por despacho ministerial de 15 de Janeiro de 1997.
 
 Nestes termos, manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, e ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, e do despacho ministerial de 15 de Janeiro de 1997, exarado sobre a informação da Auditoria Jurídica n.º 007/97, de 13 de Janeiro, reverter a área expropriada de 1,40 ha, a que corresponde o lote n.º 33, determinando para efeito, a derrogação da portaria n.º 721/75 (2.ª série), de 4 de Dezembro, na parte em que expropria a área em apreço.
 

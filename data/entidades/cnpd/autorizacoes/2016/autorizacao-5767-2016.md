@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:91859
 title: Autorização da CNPD n.º 5767/2016
 short_title: null
-summary: 'Sónia Alexandra de Lemos Novais — Estudo intitulado "Viver com uma doença neurodegenerativa hereditária: estudo
-  etnográfico na comunidade de origem da doença de Andrade"…'
+summary: '[nome] — Estudo intitulado "Viver com uma doença neurodegenerativa hereditária: estudo etnográfico na comunidade
+  de origem da doença de Andrade"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sónia Alexandra de Lemos Novais'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 5767 12016
 Pedido
-Sónia Alexandra de Lemos Novais, no âmbito de Tese de Doutoramento em
+[nome], no âmbito de Tese de Doutoramento em
 Enfermagem pela Universidade do Católica do Porto, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Viver com uma doença neurodegenerativa hereditária:
 estudo etnográfico na comunidade de origem da doença de Andrade".
@@ -130,7 +130,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 d
 LPDP), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Sónia Alexandra de Lemos Novais;
+Responsável pelo tratamento: [nome];
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 www.cnpd.pt 21 393 00 39

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1174092986:por
 title: Deliberação n.º 1110/2026
 short_title: null
-summary: Designação de encarregado de proteção de dados ― Dr.ª Ana Vitória Terra Maciel Ferreira.
+summary: Designação de encarregado de proteção de dados ― Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ validation:
 
 # Deliberação n.º 1110/2026
 
-Designação de Encarregado de Proteção de Dados - Dr.ª Ana Vitória Terra Maciel Ferreira
+Designação de Encarregado de Proteção de Dados - Dr.ª [nome]
 
 O Regulamento (UE) 2016/679, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (Regulamento Geral sobre a Proteção de Dados - RGPD), aplicável desde o passado dia 25 de maio, determina, no seu artigo 37.º, n.º 1, alínea a), que a entidade responsável pelo tratamento de dados pessoais designe um encarregado da proteção de dados sempre que o tratamento seja efetuado por uma autoridade ou organismo público.
 
 O Instituto do Turismo de Portugal, I. P. é um organismo público e assume a qualidade de responsável pelo tratamento de dados pessoais, na aceção do ponto 7) do artigo 4.º do RGPD.
 
-Em conformidade com o disposto na alínea a) do n.º 1 e dos n.os5 e 6 do artigo 37.º do RGPD e com o n.º 1 do artigo 12.º da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de Agosto, veio o Conselho Diretivo do Instituto, através da Deliberação n.º INT/2018/14056, de 10 de dezembro de 2018, publicada no Diário da República n.º 37/2019, 2.ª série, de 21 de fevereiro de 2019, designar como Encarregado da Proteção de Dados o licenciado em Direito, Nuno Moreira de Almeida Queiroz de Barros, que desempenhava, à data, a função de Diretor-Coordenador da Direção Jurídica.
+Em conformidade com o disposto na alínea a) do n.º 1 e dos n.os5 e 6 do artigo 37.º do RGPD e com o n.º 1 do artigo 12.º da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de Agosto, veio o Conselho Diretivo do Instituto, através da Deliberação n.º INT/2018/14056, de 10 de dezembro de 2018, publicada no Diário da República n.º 37/2019, 2.ª série, de 21 de fevereiro de 2019, designar como Encarregado da Proteção de Dados o licenciado em Direito, [nome], que desempenhava, à data, a função de Diretor-Coordenador da Direção Jurídica.
 
-Face à aposentação do referido titular, procedeu o Conselho Diretivo, em 15/05/2026, através da Deliberação n.º 12/2026, à nomeação de um novo Encarregado de Proteção de Dados para o Instituto, o licenciado em Direito, Nélson Lourenço, Técnico Superior afeto à data ao Departamento de Assessoria Jurídica da Direção Jurídica, o qual veio a cessar funções no Instituto em 31/05/2026.
+Face à aposentação do referido titular, procedeu o Conselho Diretivo, em 15/05/2026, através da Deliberação n.º 12/2026, à nomeação de um novo Encarregado de Proteção de Dados para o Instituto, o licenciado em Direito, [nome], Técnico Superior afeto à data ao Departamento de Assessoria Jurídica da Direção Jurídica, o qual veio a cessar funções no Instituto em 31/05/2026.
 
-Assim, após auscultação interna dos recursos existentes para poder assumir as referidas funções, delibera o Conselho Diretivo do Turismo de Portugal, I. P. designar como Encarregado de Proteção de Dados a licenciada em Direito, Ana Vitória Terra Maciel Ferreira, Técnica Superior afeta ao Departamento de Assessoria Jurídica da Direção Jurídica deste Instituto, por esta reconhecidamente deter as qualidades profissionais e as aptidões necessárias ao desempenho das funções de Encarregado da Proteção de Dados, que consistirão, designadamente no seguinte:
+Assim, após auscultação interna dos recursos existentes para poder assumir as referidas funções, delibera o Conselho Diretivo do Turismo de Portugal, I. P. designar como Encarregado de Proteção de Dados a licenciada em Direito, [nome], Técnica Superior afeta ao Departamento de Assessoria Jurídica da Direção Jurídica deste Instituto, por esta reconhecidamente deter as qualidades profissionais e as aptidões necessárias ao desempenho das funções de Encarregado da Proteção de Dados, que consistirão, designadamente no seguinte:
 
 A) Informar e aconselhar o Conselho Diretivo do Instituto, bem como os trabalhadores que tratem os dados, a respeito das suas obrigações nos termos do RGPD e de outras disposições de proteção de dados da União ou dos Estados-Membros;
 

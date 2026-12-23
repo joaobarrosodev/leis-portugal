@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Em termos de biodiversidade, a Gruta de Vale Telheiro é a única gruta em Portu
 
 Destacam-se duas espécies que só ocorrem nesta gruta a nível mundial - os milpés Boreviulisoma barrocalense e Acipes machadoi, e várias outras endémicas das grutas do Algarve, nomeadamente: o pseudoescorpião gigante das grutas do Algarve Titanobochica magna e outros dois pseudoescorpiões: Occidenchthonius algharbicus e Occidenchthonius goncalvesi; o bicho-de-conta Trogleluma machadoi; o dipluro Litocampa mendesi; o escaravelho Speonemadus algarvensis; a aranha-nómada-das-estalactites Harpactea stalitoides; e o peixinho-de-prata-gigante Squamatinia algharbica (apud Reboleira & Eusébio, 2023, p. 21), estes dois últimos com o estatuto de Em Perigo (EN) de extinção, no Livro Vermelho dos Invertebrados de Portugal Continental (Boieiro et al., 2023).
 
-No que respeita aos habitats que ocorrem nesta área, destacam-se, pela sua importância, os matos termomediterrânicos (Habitat 5335) e as grutas não exploradas pelo turismo (Habitat 8310), onde se inclui a Gruta de Vale Telheiro. Das 107 espécies (53 espécies de fauna e 54 espécies de flora) potencialmente presentes à superfície nesta área, 26 encontram-se ameaçadas e 43 protegidas, segundo os mais recentes livros e listas vermelhas de fauna (invertebrados, aves e mamíferos) e flora.
+No que respeita aos habitats que ocorrem nesta área, destacam-se, pela sua importância, os matos termomediterrânicos (Habitat 5335) e as grutas não exploradas pelo turismo (Habitat 8310), onde se inclui a Gruta de Vale [morada] espécies (53 espécies de fauna e 54 espécies de flora) potencialmente presentes à superfície nesta área, 26 encontram-se ameaçadas e 43 protegidas, segundo os mais recentes livros e listas vermelhas de fauna (invertebrados, aves e mamíferos) e flora.
 
 Espera-se, assim, que a criação deste Monumento Natural possibilite a proteção deste habitat cavernícola de importância mundial e das espécies endémicas que nele evoluíram, bem como das zonas imediatamente circundantes, através da adoção de medidas de gestão que visem garantir a integridade das suas características, a longo prazo. Pretende-se também criar oportunidades para o conhecimento técnico e científico deste habitat único e para a promoção e divulgação dos valores naturais e culturais presentes na área, valorizando, desta forma, o capital natural e social da região.
 
@@ -150,23 +152,23 @@ O presente Regulamento de Gestão é elaborado em cumprimento do estipulado no n
 
 Referência bibliográficas:
 
-Boieiro, M., Ceia, H., Caramujo, M.J., Cardoso, P., Garcia Pereira, P., Pires, D., Reis, J. & Rego C. (Eds.) (2023). Livro Vermelho dos Invertebrados de Portugal Continental. FCiências.ID e ICNF I. P., Lisboa. ISBN 978-989-53724-4-7
+Boieiro, M., Ceia, H., Caramujo, M.J., Cardoso, P., [nome], P., Pires, D., Reis, J. & [nome] (Eds.) (2023). Livro Vermelho dos Invertebrados de Portugal Continental. FCiências.ID e ICNF I. P., Lisboa. ISBN 978-989-53724-4-7
 
-Culver, D.C. & Sket, B. (2000). Hotspots of Subterranean Biodiversity in Caves and Wells. Journal of Cave and Karst Studies, 62(1): 11-17. https://www.caves.org/wp-content/uploads/Publications/JCKS/v62/v62n1-Culver.pdf
+Culver, D.C. & Sket, B. (2000). [nome] of Subterranean Biodiversity in Caves and Wells. Journal of Cave and Karst Studies, 62(1): 11-17. https://www.caves.org/wp-content/uploads/Publications/JCKS/v62/v62n1-Culver.pdf
 
-Culver, D.C., Deharveng, L., Pipan, T. & Bedos, A. (2021). An Overview of Subterranean Biodiversity Hotspots. Diversity, 13: 487. https://doi.org/10.3390/d13100487
+Culver, D.C., Deharveng, L., Pipan, T. & Bedos, A. (2021). An Overview of [nome]. Diversity, 13: 487. https://doi.org/10.3390/d13100487
 
-Enghoff H. & Reboleira A.S.P.S. (2013). Subterranean species of Acipes Attems, 1937 (Diplopoda, Julida, Blaniulidae). Zootaxa, 3652(4): 485-491. https://doi.org/10.11646/zootaxa.3652.4.6
+Enghoff H. & Reboleira A.S.P.S. (2013). Subterranean species of [nome], 1937 (Diplopoda, Julida, Blaniulidae). Zootaxa, 3652(4): 485-491. https://doi.org/10.11646/zootaxa.3652.4.6
 
 Medina, M.J., Antić, D., Borges, P.A., Borko, S., Fišer, C., Lauritzen, S.E., Martín, J.L., Oromí, P., Pavlek, M., Premate, E., Puliafico, K.P., Sendra, A. & Reboleira, A.S. (2023). Temperature variation in caves and its significance for subterranean ecosystems. Scientific Reports, 13: 20735. https://doi.org/10.1038/s41598-023-48014-7
 
 Pennisi, E. (2016). Portugal joins world’s hot spots for cave biodiversity. Science. https://doi.org/10.1126/science.aaf5806
 
-Reboleira A.S.P.S. & Eusébio R. (2021). Cave-adapted beetles from continental Portugal. Biodiversity Data Journal, 9: e67426. https://doi.org/10.3897/BDJ.9.e67426
+Reboleira A.S.P.S. & [nome] (2021). Cave-adapted beetles from continental Portugal. Biodiversity Data Journal, 9: e67426. https://doi.org/10.3897/BDJ.9.e67426
 
-Reboleira A.S.P.S. & Eusébio R. (2023). Cave-adapted millipedes from Portugal: species conservation profiles. Biodiversity Data Journal, 11: e110382. https://doi.org/10.3897/BDJ.11.e110382;
+Reboleira A.S.P.S. & [nome] (2023). Cave-adapted millipedes from Portugal: species conservation profiles. Biodiversity Data Journal, 11: e110382. https://doi.org/10.3897/BDJ.11.e110382;
 
-Reboleira A.S.P.S., Eusébio R. & Taiti S. (2022). Species conservation profiles of cave-adapted terrestrial isopods from Portugal. Biodiversity Data Journal, 10: e78796. https://doi.org/10.3897/BDJ.10.e78796
+Reboleira A.S.P.S., [nome] & Taiti S. (2022). Species conservation profiles of cave-adapted terrestrial isopods from Portugal. Biodiversity Data Journal, 10: e78796. https://doi.org/10.3897/BDJ.10.e78796
 
 Reboleira A.S.P.S. (2012). Biodiversity and conservation of subterranean fauna of Portuguese karst. Tese de Doutoramento Europeu em Biologia. Universidade de Aveiro. 333 pp. Acedido a 26 de julho de 2024, em: http://hdl.handle.net/10773/10865
 
@@ -306,7 +308,7 @@ l) Um/a representante das instituições representativas dos interesses culturai
 
 m) Um/a representante da comunidade de moradores e/ou proprietários na área do Monumento Natural ou na sua imediação;
 
-n) Um/a representante da Guarda Nacional Republicana a definir pelo Comandante do Destacamento de Loulé;
+n) Um/a representante da Guarda Nacional Republicana a definir pelo Comandante do Destacamento [nome];
 
 o) Outras entidades coletivas ou personalidades de relevante interesse para os objetivos prosseguidos pelo Monumento Natural que a Comissão Diretiva entenda convidar a participar no Conselho Consultivo.
 

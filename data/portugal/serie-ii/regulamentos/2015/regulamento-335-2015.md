@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 335/2015
 
-Regulamento Orgânico e de Funcionamento da Central de Compras da CIM do Ave
+Regulamento Orgânico e de Funcionamento da Central de Compras da [nome]
 
 Comunidade Intermunicipal do Ave
 
@@ -176,7 +178,7 @@ l) Apoiar as áreas de aprovisionamento das entidades adjudicantes abrangidas qu
 
 2 - A referida remuneração terá um valor líquido correspondente a uma percentagem do total da faturação, sem IVA, emitida pelos cocontratantes às entidades adquirentes, durante determinado período.
 
-3 - A percentagem a aplicar e a periodicidade da remuneração serão definidas pelo Conselho Intermunicipal da CIM do Ave, relativamente a cada um dos acordos quadro a celebrar.
+3 - A percentagem a aplicar e a periodicidade da remuneração serão definidas pelo Conselho Intermunicipal da [nome], relativamente a cada um dos acordos quadro a celebrar.
 
 4 - A CIM do Ave deverá emitir a fatura correspondente ao período da remuneração, devendo o pagamento em causa ser efetuado pelos cocontratantes até ao 60.º dia a contar da data de emissão da mesma.
 
@@ -342,7 +344,7 @@ f) Garantir a homogeneidade dos processos e procedimentos.
 
 1 - A Comissão Técnica tem uma composição variável, em função de necessidades específicas, e é integrada por técnicos habilitados designados pelas entidades adjudicantes abrangidas pela CC-CIMDOAVE, para cada área de contratação em concreto.
 
-2 - O Conselho Intermunicipal da CIM do Ave pode designar os membros das Comissões Técnicas.
+2 - O Conselho Intermunicipal da [nome] pode designar os membros das Comissões Técnicas.
 
 ###### Artigo 19.º — Competências da Comissão Técnica
 
@@ -364,11 +366,11 @@ f) Prestar aconselhamento periódico em função das necessidades.
 
 1 - A gestão das plataformas eletrónicas sob a qual assentam os leilões eletrónicos, a catalogação eletrónica, agregação eletrónica, contratação eletrónica, e outras ferramentas utilizadas pela CC-CIMDOAVE podem ser cometidas a um fornecedor externo de serviços, atenta a complexidade técnica exigida.
 
-2 - A gestão da atividade da CC-CIMDOAVE pode ainda, por deliberação do Conselho Intermunicipal da CIM do Ave, ser atribuída a um fornecedor externo de serviços, devendo, no entanto, esta deliberação assentar em critérios de eficiência e economia financeira.
+2 - A gestão da atividade da CC-CIMDOAVE pode ainda, por deliberação do Conselho Intermunicipal da [nome], ser atribuída a um fornecedor externo de serviços, devendo, no entanto, esta deliberação assentar em critérios de eficiência e economia financeira.
 
 ###### Artigo 21.º — Casos omissos e dúvidas
 
-Os casos omissos e as dúvidas serão resolvidos por deliberação fundamentada do Conselho Intermunicipal da CIM do Ave.
+Os casos omissos e as dúvidas serão resolvidos por deliberação fundamentada do Conselho Intermunicipal da [nome].
 
 ###### Artigo 22.º — Entrada em vigor
 

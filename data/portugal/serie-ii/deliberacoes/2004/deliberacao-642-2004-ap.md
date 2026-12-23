@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Deliberação n.º 642/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 25 de Fevereiro de 2004, foi autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, de 1 de Março a 31 de Agosto de 2004 aos seguintes enfermeiros:
 
-Ana Paula Faria Brás Banon Lopes.
+[nome].
 
-Cármen Cristina da Silva Pedro G. Noivo.
+[nome].
 
-Delmira Celina Teixeira Batista.
+[nome].
 
-Isabel Bernardes Simões.
+[nome].
 
-Maria Fátima Rodrigues Silva.
+[nome].
 
-Maria Graça Rito Almeida Mazarelo.
+[nome].
 
-Maria Lídia Ferreira Rocha Corado.
+[nome].
 
-Marta Cristina Carreira Paulo.
+[nome].
 
 1 de Março de 2004. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

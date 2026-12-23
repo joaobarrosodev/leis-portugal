@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3973/2005 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda de 8 de Novembro de 2005:
 
-Dr. Manuel Alfredo Dias Costa - nomeado no cargo de director do serviço de anestesiologa, com efeitos a partir de 1 de Outubro de 2005.
+Dr. [nome] - nomeado no cargo de director do serviço de anestesiologa, com efeitos a partir de 1 de Outubro de 2005.
 
 10 de Novembro de 2005. - A Vogal Executiva do Conselho de Administração, Maria Manuela dos Santos Bandarra Veiga.

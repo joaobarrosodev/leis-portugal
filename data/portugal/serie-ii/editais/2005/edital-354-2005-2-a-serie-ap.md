@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Edital n.º 354/2005 (2.ª série) - AP. - José Manuel Pereira Pinto, presidente da Câmara Municipal de Cinfães:
 
-Torna público que a Assembleia Municipal, em sessão ordinária de 29 de Abril de 2005, deliberou, sob proposta da Câmara, aprovar o Regulamento de Utilização e Dinamização do Quiosque no Jardim Serpa Pinto.
+Torna público que a Assembleia Municipal, em sessão ordinária de 29 de Abril de 2005, deliberou, sob proposta da Câmara, aprovar o Regulamento de Utilização e Dinamização do Quiosque no Jardim [nome].
 
 De acordo com o disposto no artigo 118.º do Código do Procedimento Administrativo, o referido Regulamento encontra-se em fase de apreciação pública.
 
 As observações tidas por convenientes deverão ser formuladas, por escrito, e dirigidas ao presidente da Câmara Municipal de Cinfães, as quais deverão ser entregues na Divisão Administrativa e Financeira, dentro do prazo de 30 dias, contados da data de publicação do Regulamento no Diário da República, 2.ª série.
 
-O Regulamento de Utilização e Dinamização do Quiosque no Jardim Serpa Pinto entrará em vigor no dia útil imediatamente a seguir ao término do referido prazo de 30 dias, se nenhuma sugestão for apresentada.
+O Regulamento de Utilização e Dinamização do Quiosque no Jardim [nome] entrará em vigor no dia útil imediatamente a seguir ao término do referido prazo de 30 dias, se nenhuma sugestão for apresentada.
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares do estilo.
 
 4 de Maio de 2005. - O Presidente da Câmara, José Manuel Pereira Pinto.
 
-Regulamento de Utilização e Dinamização do Quiosque no Jardim Serpa Pinto
+Regulamento de Utilização e Dinamização do Quiosque no Jardim [nome]
 
-O espaço denominado "Quiosque do Jardim Serpa Pinto" deverá ser explorado, sob o regime de concessão, por uma das colectividades do concelho, pessoas singulares ou colectivas, as quais deverão ter como extensão do respectivo objecto, a animação do Jardim Serpa Pinto durante o período de funcionamento.
+O espaço denominado "Quiosque do Jardim [nome]" deverá ser explorado, sob o regime de concessão, por uma das colectividades do concelho, pessoas singulares ou colectivas, as quais deverão ter como extensão do respectivo objecto, a animação do Jardim [nome] durante o período de funcionamento.
 
 Para o efeito podem ainda ser consultadas algumas das potenciais associações, para que estas apresentem um plano de gestão, animação e utilização do respectivo espaço.
 
@@ -106,7 +108,7 @@ A Câmara Municipal de Cinfães procederá à aquisição do denominado equipame
 
 ###### Artigo 1.º
 
-A presente norma destina-se a definir e ordenar o funcionamento do Quiosque do Jardim Serpa Pinto, para bar-esplanada, em termos de aproveitamento económico-produtivo, regular e periódico, para a Câmara Municipal, sua proprietária.
+A presente norma destina-se a definir e ordenar o funcionamento do Quiosque do Jardim [nome], para bar-esplanada, em termos de aproveitamento económico-produtivo, regular e periódico, para a Câmara Municipal, sua proprietária.
 
 ###### Artigo 2.º
 
@@ -138,7 +140,7 @@ A presente norma destina-se a definir e ordenar o funcionamento do Quiosque do J
 
 ###### Artigo 5.º
 
-1 - A exploração do quiosque do Jardim Serpa Pinto será por um período de 5 a 10 anos, a contar da data do respectivo contrato de concessão, podendo este prazo ser prorrogado por períodos sucessivos de dois anos.
+1 - A exploração do quiosque do Jardim [nome] será por um período de 5 a 10 anos, a contar da data do respectivo contrato de concessão, podendo este prazo ser prorrogado por períodos sucessivos de dois anos.
 
 2 - A Câmara reserva o direito de não celebrar o contrato de concessão, sempre que a isso o interesse público aconselhe.
 

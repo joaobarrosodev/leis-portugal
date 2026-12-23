@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35107-1945-465635
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35107-1945-465635
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/24600/08980898.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:13:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2956a4545ccb6ce488794841a6662c095c0f6068762f5706a343a8598200ed11
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:13:29Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35107
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/24600/08980898.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/24600/08980898.pdf)
+
+Considerando que a hierarquia administrativa colonial constitue uma carreira, cujos graus estão enumerados no artigo 12.º da Reforma Administrativa Ultramarina e nos artigos 5.º e 6.º do decreto-lei n.º 31:559, de 8 de Outubro de 1941;
+
+Considerando que a movimentação dos quadros desta vasta hierarquia, como de outros serviços, exige que o poder da autoridade nomeante seja exercido com rapidez e desprendido de fórmulas que são incómpatíveis com as distâncias e com a situação de funcionários que servem muitas vezes isolados 'em remotas regiões do ultramar ;
+
+Considerando que, se é obrigatória a concorrência à promoção, a que nenhum: funcionário pode renunciar (decreto-lei n.º 81:559, de 8 de Ontubro de 1941, artigo 8.º, o Reforma Administrativa Ultramarina, artigo 140.º, com a redacção do decreto n.º 84:171), por idêntica ou mais forte razão êsse princípio deve subsistir no caso de a posse de certos requisitos legais determinar a escolha do funcionário para exercer um grau superior da sua hierarquia;
+
+Considerando que no conceito dos tratadistas de direito administrativo chama-se promoção a nomeação do um funcionário para lugar de categoria superior do quadro a que já. pertence;
+
+Tendo em vista o disposto no artigo 10.º da Carta Orgânica do Império e nos termos do seu § 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias deereta e eu promulgo o seguinte:
+
+Artigo 1.º Sempre que a nomeação não fôr temporária ou em comissão e recair em funcionário que já estiver exercendo, com carácter provisório ou definitivo, outro cargo inferior da mesma hierarquia, será aquela considerada como promoção para todos os efeitos legais, designadamente.os de não ser renunciável e de não depender de qualquer declaração do interessado.
+
+Art. 2.º O disposto no artigo anterior é aplicável tanto aos funcionários administrativos como aos de qualquer outra hierarquia em cuja lei orgânica estiver prevista a escolha. dos funcionários para os cargos de acesso.
+
+" Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias. -
+
+Paços do Govêrno da República, 6 de Novembro de 1945.— AxTÓNIO Oscar DE Fragoso CarMoXA — Antonio de Oliveira Salazar — Américo Deus Rodrigues Tomaz,

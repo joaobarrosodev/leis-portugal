@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3300-1917-496564
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3300-1917-496564
+  content_url: https://files.diariodarepublica.pt/1s/1917/08/13500/06670668.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:39:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ea4ef7293fe11799563867a8196679d8001585aabbff1a8de7979f9edf274e28
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:39:16Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3300
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/13500/06670668.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/13500/06670668.pdf)
+
+Tendo sido pelos decretos n.ºs.470, de 6 do Maio de 1914, e 3:119, de 10 de Maio de 1917, determinada a maneira de fazer a contagem de tempo de serviço para vários efeitos aos oficiais e praças assistindo à construção de submersiveis ou neles fazendo serviço e achando-se 0 pessoal que assistiu à construção do submersível Espa-darte em idênticas circunstâncias ;
+
+Usando da autorização concedida, pela lei n.º 491, de 12 de Março de 1916: hei por bem, sob proposta do Mihistro da Marinha, e ouvido o Conselho de Ministros, decretar 0 seguinte:
+
+Artigo 1.º E aplicado ao pessoal que assistiu à construção do submersível Espadarte, ou que nele fez serviço, o determinado no decreto n.º 3:119, do 10 de Maio de 1917. .
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Governo da República, em 16 de Agosto de 1917. — BeRNARDINO MA-CHADO — Afonso Costa — Artur IR. de Almeida Ribeiro — Alexandre Braga — José Mendes Ribeiro Norton de Matos-—José António Arantes Pedroso -- Augusto Luis Vieira Soares — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena — José Maria Vilhena Barbosa de Magalhies — Eduardo Alberto Lima Basto. :

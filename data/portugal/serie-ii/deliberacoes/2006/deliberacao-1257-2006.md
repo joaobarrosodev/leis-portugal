@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1257/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 20 de Julho de 2006, foi Teresa de Jesus Alves, enfermeira-chefe, nomeada, precedendo concurso, enfermeira-chefe, da carreira de enfermagem, escalão 7, índice 300, do Hospital de D. Estefânia.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 20 de Julho de 2006, foi [nome], enfermeira-chefe, nomeada, precedendo concurso, enfermeira-chefe, da carreira de enfermagem, escalão 7, índice 300, do Hospital de D. Estefânia.
 
 9 de Agosto de 2006. - A Vogal Executiva, Ana Cristina Andrade.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,7 +230,7 @@ Os Anexos I a II são parte integrante do presente Regulamento de Projeto de Exp
 
 ## ANEXO II — Protocolo de projeto de experiência empresarial
 
-Entre o Instituto Politécnico do Cávado e do Ave, abreviadamente designado por IPCA, com sede em Barcelos, representado pelo seu Presidente, Exmo. Sr. Professor Doutor João Baptista da Costa Carvalho e ... (designação da organização de acolhimento), com sede em ... representada(o) ... (nome do representante), de agora em diante designada por organização de acolhimento.
+Entre o Instituto Politécnico do Cávado e do Ave, abreviadamente designado por IPCA, com sede em Barcelos, representado pelo seu Presidente, Exmo. Sr. Professor Doutor [nome] e ... (designação da organização de acolhimento), com sede em ... representada(o) ... (nome do representante), de agora em diante designada por organização de acolhimento.
 
 É celebrado o presente protocolo que visa o estabelecimento formal de condições para o desenvolvimento de relações de cooperação, no âmbito da realização de um projeto empresarial do(s) aluno (s)..., n.º ...do curso de ...da Escola Superior de Tecnologia do Instituto Politécnico do Cávado e do Ave, na organização de acolhimento, que se rege pelas seguintes cláusulas:
 

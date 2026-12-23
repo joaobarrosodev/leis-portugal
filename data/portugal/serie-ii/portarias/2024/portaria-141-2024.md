@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:838307466:por
 title: Portaria n.º 141/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, de 4.ª classe, ao Sargento-Chefe Jorge Manuel Lima da Silva Rocha
+summary: Louva e concede a Medalha da Defesa Nacional, de 4.ª classe, ao Sargento-Chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 141/2024
 
-Louvo, por proposta do presidente da Comissão Portuguesa de História Militar (CPHM), o 16032989, Sargento-Chefe Jorge Manuel Lima da Silva Rocha, pela forma extraordinariamente competente, dedicada e leal como vem exercendo, ao longo dos últimos dois anos, as diferentes funções que lhe têm sido atribuídas na CPHM.
+Louvo, por proposta do presidente da Comissão Portuguesa de História Militar (CPHM), o [número], Sargento-Chefe [nome], pela forma extraordinariamente competente, dedicada e leal como vem exercendo, ao longo dos últimos dois anos, as diferentes funções que lhe têm sido atribuídas na CPHM.
 
-O Sargento-Chefe Silva Rocha destacou-se pela afirmação constante de elevados dotes de caráter, lealdade, abnegação, espírito de sacrifício, obediência e competência profissional, continuando a desenvolver um conjunto diversificado de atividades ligadas à divulgação e investigação da história militar que têm prestigiado a CPHM.
+O Sargento-Chefe [nome] destacou-se pela afirmação constante de elevados dotes de caráter, lealdade, abnegação, espírito de sacrifício, obediência e competência profissional, continuando a desenvolver um conjunto diversificado de atividades ligadas à divulgação e investigação da história militar que têm prestigiado a CPHM.
 
-Entre as diferentes atividades destacam-se: a edição, conceção, composição gráfica e paginação e revisão da obra (coautor e cocoordenador) A Guerra Civil em Portugal (1828-1834) - Uma História Militar Concisa; o apoio à edição das atas dos colóquios da CPHM, aos boletins da CPHM e aos diferentes números da Revista Portuguesa de História Militar, nos quais também publicou artigos de reconhecido valor científico; o apoio em termos de composição gráfica e informática ao Concurso História Militar e Juventude, ao Prémio Defesa Nacional, ao Prémio Investigação Guerra de África (1961-1975) e ao Programa General Themudo Barata e a todos os eventos transmitidos via Zoom, caso das conferências da CPHM, das Conversas Prémio Defesa Nacional e do Ciclo de Visões da Guerra e das Independências (1961-1975).
+Entre as diferentes atividades destacam-se: a edição, conceção, composição gráfica e paginação e revisão da obra (coautor e cocoordenador) A Guerra Civil em Portugal (1828-1834) - Uma História Militar Concisa; o apoio à edição das atas dos colóquios da CPHM, aos boletins da CPHM e aos diferentes números da Revista Portuguesa de História Militar, nos quais também publicou artigos de reconhecido valor científico; o apoio em termos de composição gráfica e informática ao Concurso História Militar e Juventude, ao Prémio Defesa Nacional, ao Prémio Investigação Guerra de África (1961-1975) e ao Programa General [nome] e a todos os eventos transmitidos via Zoom, caso das conferências da CPHM, das Conversas Prémio Defesa Nacional e do Ciclo de [nome] (1961-1975).
 
-Pelo excecional conjunto de qualidades e virtudes militares, pessoais e profissionais, é de elementar justiça reconhecer o Sargento-Chefe Jorge Silva Rocha, considerando os serviços por si prestados, designadamente no âmbito técnico-profissional, em que revelou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo excecional conjunto de qualidades e virtudes militares, pessoais e profissionais, é de elementar justiça reconhecer o Sargento-Chefe [nome], considerando os serviços por si prestados, designadamente no âmbito técnico-profissional, em que revelou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º, na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao 16032989, Sargento-Chefe Jorge Manuel Lima da Silva Rocha.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º, na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao [número], Sargento-Chefe [nome].
 
 8 de janeiro de 2024. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

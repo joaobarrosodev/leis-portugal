@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Aviso (extrato) n.º 14828/2024/2
 
-Em cumprimento do disposto na alínea b), do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, conjugado com o artigo 46.º, do anexo da referida Lei, torna-se público que por meu despacho de 19/06/2024, foi homologada a avaliação final da conclusão com sucesso do período experimental, referente ao procedimento concursal para 2 postos de trabalho na carreira e categoria de Assistente Operacional, área/atividade de jardineiros, aberto através de oferta publicada na Bolsa de Emprego Público com o código da oferta OE202308/0831 e aviso publicado no Diário da República, 2.ª série, n.º 169, de 31/08/2023, do trabalhador Fábio Jesus Rodrigues.
+Em cumprimento do disposto na alínea b), do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, conjugado com o artigo 46.º, do anexo da referida Lei, torna-se público que por meu despacho de 19/06/2024, foi homologada a avaliação final da conclusão com sucesso do período experimental, referente ao procedimento concursal para 2 postos de trabalho na carreira e categoria de Assistente Operacional, área/atividade de jardineiros, aberto através de oferta publicada na Bolsa de Emprego Público com o código da oferta OE202308/0831 e aviso publicado no Diário da República, 2.ª série, n.º 169, de 31/08/2023, do trabalhador [nome].
 
 24 de junho de 2024. - O Presidente da Câmara Municipal, Joaquim Jorge Ferreira, eng.º
 

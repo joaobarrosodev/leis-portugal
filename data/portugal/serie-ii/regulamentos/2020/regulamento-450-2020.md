@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ validation:
 
 Regulamento do Cemitério e Casa Mortuária
 
-Mário Jorge soares Parruca, Presidente da Freguesia de Vila Nova da Rainha, torna público que a Assembleia de Freguesia de Vila Nova da Rainha, no uso das competências que lhe são atribuídas pela alínea g) do n.º 1 do artigo 25.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou em sua sessão ordinária realizada no dia 12 de abril de 2019, na sequência de proposta aprovada em reunião ordinária da Freguesia de Vila Nova da Rainha, de 14 de janeiro de 2019, o Regulamento do Cemitério e Casa Mortuária da Freguesia de Vila Nova da Rainha.
+[nome] soares Parruca, Presidente da Freguesia de Vila Nova da Rainha, torna público que a Assembleia de Freguesia de Vila Nova da Rainha, no uso das competências que lhe são atribuídas pela alínea g) do n.º 1 do artigo 25.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou em sua sessão ordinária realizada no dia 12 de abril de 2019, na sequência de proposta aprovada em reunião ordinária da Freguesia de Vila Nova da Rainha, de 14 de janeiro de 2019, o Regulamento do Cemitério e Casa Mortuária da Freguesia de Vila Nova da Rainha.
 
 Para constar e devidos efeitos, se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos do costume, estando também disponível para consulta no Portal da Freguesia: www.freguesia-vnrainha.pt.
 

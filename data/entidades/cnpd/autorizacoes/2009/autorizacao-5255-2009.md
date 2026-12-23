@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:20283
 title: Autorização da CNPD n.º 5255/2009
 short_title: null
-summary: JOSÉ FILIPE DA SILVA FIGUEIRA MARTINS — TESE DE DOUTOURAMENTO - A atitude de estudantes do ensino secundário relativamente
-  à disciplina de educação física…
+summary: '[nome] — TESE DE DOUTOURAMENTO - A atitude de estudantes do ensino secundário relativamente à disciplina de educação
+  física…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ FILIPE DA SILVA FIGUEIRA MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 8418/2009
 AUTORIZAÇÃO N.° 520 12009
-João Filipe da Silva Figueira Martins, no âmbito do seu projecto de doutoramento, notificou à
+[nome], no âmbito do seu projecto de doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um projecto de Tese intitulado "A atitude de estudantes do Ensino Secundário relativamente à disciplina de
 Educação Física. Influência de variáveis biográficas, psicológicas, cognitivas, sociais e educacionais."
 Neste estudo será utilizado um questionário, e posteriormente, em função das respostas ao questionário será seleccionada uma amostra de 8 alunos de cada uma das escolas, que serão entrevistados. As entrevistas serão registadas através de gravação áudio e transcritas posteriormente.
@@ -93,7 +93,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados. P
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, nos termos da alínea d) do n.º1 do artigo 28° da Lei 67/98, com as condições e limites fixados aqui referidos, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: João Filipe da Silva Figueira Martins
+Responsável pelo tratamento: [nome]
 Finalidade: projecto de Tese intitulado "A atitude de estudantes do Ensino Secundário relativamente à disciplina de Educação Física. Influência de variáveis biográficas, psicológicas, cognitivas, sociais e educacionais."
 Categoria de Dados pessoais tratados: nome, ano de escolaridade, sexo, peso, altura, data de nascimento, nota a Educação Física, prática de actividades desportivas, o que pensa da escola, o que pensa do estado de saúde, desporto de competição, hábitos alimentares, importância do desporto, profissão dos pais.
 Entidades a quem podem ser comunicados: Não há.

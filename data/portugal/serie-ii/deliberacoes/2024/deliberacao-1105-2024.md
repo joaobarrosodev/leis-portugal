@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1105/2024
 
-Nos termos do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo do Instituto de Informática, I. P., deliberou deferir o pedido de cessação da designação em regime de substituição da licenciada Patrícia Raquel Louro Gonçalves Pinto de Jesus, no cargo de direção intermédia de 2.º grau, de Secretária do Conselho Diretivo, com efeitos a 25 de agosto de 2024.
+Nos termos do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo do Instituto de Informática, I. P., deliberou deferir o pedido de cessação da designação em regime de substituição da licenciada [nome], no cargo de direção intermédia de 2.º grau, de Secretária do Conselho Diretivo, com efeitos a 25 de agosto de 2024.
 
 30 de julho de 2024. - O Presidente do Conselho Diretivo do Instituto de Informática, I. P., Sérgio Bruno Alambre de Carvalho.
 

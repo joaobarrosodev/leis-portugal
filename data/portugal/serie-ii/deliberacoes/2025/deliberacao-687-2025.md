@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:918999098:por
 title: Deliberação n.º 687/2025
 short_title: null
-summary: Designação da mestre Maria Joana Ferreira Colaço Sabino para o cargo de direção intermédia de 2.º grau ― chefe de
-  divisão de Valorização da Paisagem e Cadastro, da CCDR do Alentejo, I. P., em regime de comissão de serviço.
+summary: Designação da mestre [nome] para o cargo de direção intermédia de 2.º grau ― chefe de divisão de Valorização da Paisagem
+  e Cadastro, da CCDR do Alentejo, I. P., em regime de comissão de serviço.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 De acordo com as disposições contidas nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, foi tornado público, através do [Aviso n.º 876/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/876-2025-902932697), no Diário da República, 2.ª série, n.º 7, de 10 de janeiro, da oferta de emprego OE202501/0356, na Bolsa de Emprego Público, e de aviso no jornal Público, de 14/01/2025, o procedimento concursal destinado à seleção e provimento, em regime de comissão de serviço, do cargo de direção intermédia de 2.º grau - Chefe de Divisão de Valorização da Paisagem e Cadastro, unidade orgânica flexível a que se refere o ponto 3.3 da [Deliberação n.º 155/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/155-2024-839655132), publicada no Diário da República, 2.ª série, n.º 21, de 30 de janeiro.
 
-Concluído o referido procedimento concursal, e atenta a proposta fundamentada de designação, elaborada pelo respetivo Júri, o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., considerando integralmente cumpridos os requisitos legalmente exigidos, deliberou, em reunião ordinária de 16/04/2025, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e ao abrigo do disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, nas suas atuais redações, designar a mestre Maria Joana Ferreira Colaço Sabino, para exercer, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Valorização da Paisagem e Cadastro, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., com efeitos a 1 de maio de 2025.
+Concluído o referido procedimento concursal, e atenta a proposta fundamentada de designação, elaborada pelo respetivo Júri, o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., considerando integralmente cumpridos os requisitos legalmente exigidos, deliberou, em reunião ordinária de 16/04/2025, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e ao abrigo do disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, nas suas atuais redações, designar a mestre [nome], para exercer, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Valorização da Paisagem e Cadastro, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., com efeitos a 1 de maio de 2025.
 
 A designada possui perfil, experiência e conhecimentos adequados à prossecução das competências e objetivos da unidade orgânica, conforme resulta da respetiva nota curricular, anexa à presente deliberação, e é dotada de competência técnica e aptidão para o exercício de funções de direção, coordenação e controlo.
 
@@ -111,44 +113,6 @@ Pode ser exercida a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/20
 
 Nota Curricular
 
-Dados pessoais
-
-Nome: Maria Joana Ferreira Colaço Sabino
-
-Data de nascimento: 2 de março de 1974
-
-Habilitações académicas
-
-Licenciatura em Engenharia Agronómica pelo Instituto Superior de Agronomia (1998)
-
-Mestrado em Ordenamento do Território e SIG pela Universidade Nova de Lisboa (2023).
-
-Formação profissional (relevante)
-
-Curso de Formação Complementar em Cadastro Predial (TCP-2024)
-
-Programa de Formação em Gestão Pública (FORGEP - 2014)
-
-Curso de Estudos Avançados em Gestão Pública (CEAGP-2006/2007);
-
-Curso de Gestão Organizacional em Empresas (2001).
-
-Atividade profissional
-
-CCDR do Alentejo, I. P. (desde 2024) - Chefe de Divisão de Valorização da Paisagem e Cadastro;
-
-Direção-Geral do Território (2020-2023) - Chefe da Delegação Regional do Alentejo;
-
-Agência Portuguesa do Ambiente (2017-2020) - Técnica Superior na Divisão do Alentejo Litoral e Baixo Alentejo (ARH Alentejo);
-
-Agência Portuguesa do Ambiente (2013-2017) - Chefe da Divisão de Gestão da Informação de Resíduos e da Divisão de Resíduos Sectoriais;
-
-Direção-Geral das Atividades Económicas (2011-2013) - Técnica Superior na Direção de Serviços do Desenvolvimento Sustentável e na Direção de Serviços da Indústria;
-
-Agência Portuguesa do Ambiente (2007-2011) - Técnica Superior no Departamento de Operações de Gestão de Resíduos;
-
-Espaços Verdes-Projetos e Construção L.da (2003-2007) - Técnica Responsável de obra e jardinagem;
-
-Viveiros Monterosa, L.da (1999-2003) - Técnica Responsável de Produção.
+[…]
 
 319075885

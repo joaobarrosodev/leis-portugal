@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1384/2002 - AP. - Por despacho da administradora-delegada do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 3 de Abril de 2002:
 
-Luís Octávio de Sá, em regime de tempo parcial de vinte e quatro horas semanais, nos termos do n.º 3 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, desde 1 de Janeiro de 2001 - autorizada a renovação do mesmo, pelo período de um ano, com efeitos a 1 de Janeiro de 2002.
+[nome], em regime de tempo parcial de vinte e quatro horas semanais, nos termos do n.º 3 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, desde 1 de Janeiro de 2001 - autorizada a renovação do mesmo, pelo período de um ano, com efeitos a 1 de Janeiro de 2002.
 
-16 de Maio de 2002. - O Administrador Hospitalar, J. M. Aguiar Coelho.
+16 de Maio de 2002. - O Administrador Hospitalar, [nome].

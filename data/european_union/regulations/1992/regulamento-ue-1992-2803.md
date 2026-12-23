@@ -1,0 +1,247 @@
+---
+schema_version: '1.0'
+id: eu:celex:31992R2803:por
+title: Regulamento (CEE) nº 2803/92 da Comissão, de 25 de Setembro de 1992
+short_title: null
+summary: Regulamento (CEE) nº 2803/92 da Comissão, de 25 de Setembro de 1992, relativo à abertura de um concurso permanente
+  para o fornecimento à Albânia de arroz branqueado de grãos médios
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1992/2803
+official_date: null
+publication_date: '1992-09-26'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 282 de 26.9.1992
+  number: '282'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/fc69d318-c164-459b-aeb5-76c2ba2358b2.0009.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31992R2803
+  eli: http://data.europa.eu/eli/reg/1992/2803/oj
+  oj: oj:JOL_1992_282_R_0036_030
+  dre: null
+  dre_path: null
+  internal: eu:celex:31992R2803:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31992R2803
+  metadata_url: http://publications.europa.eu/resource/cellar/fc69d318-c164-459b-aeb5-76c2ba2358b2.0009
+  content_url: http://publications.europa.eu/resource/cellar/fc69d318-c164-459b-aeb5-76c2ba2358b2.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:50Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-15T02:13:20.652+02:00'
+integrity:
+  source_sha256: d0d2a9cc5859eb31ce2fdb576e03a0f1b2af526ae22cc84b6b1e30d9d6a34041
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:50Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships: []
+article_structure:
+  article_count: 10
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:50Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) nº 2803/92 da Comissão, de 25 de Setembro de 1992
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/fc69d318-c164-459b-aeb5-76c2ba2358b2.0009.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 2803/92 DA COMISSÃO de 25 de Setembro de 1992 relativo à abertura de um concurso permanente para o fornecimento à Albânia de arroz branqueado de grãos médios
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 1567/92 do Conselho, de 15 de Junho de 1992, relativo a uma segunda acção de emergência para o fornecimento de géneros alimentícios destinados às populações de Albânia (■),
+
+Tendo em conta o Regulamento (CEE) n.º 2727/75 do Conselho, de 29 de Outubro de 1975, que estabelece a organização comum de mercado no sector dos cereais (2), com a última redacção que lhe foi dada pelo Regulamento
+
+(CEE) n.º 1 738/92 (3), e, nomeadamente, o n.º 6 do seu artigo 7?,
+
+Considerando que o Regulamento (CEE) n.º 1418/76 do Conselho, de 21 de Junho de 1976, que estabelece a organização comum de mercado no sector do arroz (4), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 674/92 0, e, nomeadamente, o seu artigo 5?,
+
+Considerando que o Regulamento (CEE) n.º 1616/92 da Comissão, de 24 de Junho de 1992, que define as regras aplicáveis para o fornecimento gratuito de géneros alimentícios destinados à população da Albânia previsto
+
+pelo Regulamento (CEE) n.º 1 567/92 do Conselho (é), alterado pelo Regulamento (CEE) n.º 2098/92 f), prevê que a atribuição do fornecimento dos cereais no âmbito do Regulamento (CEE) n.º 1 567/92 se efectue por concurso ;
+
+que os concursos para o fornecimento gratuito de Albania de 500 toneladas de arroz branqueado de grãos médios em conformidade com o anexo I e segundo o disposto no presente regulamento.
+
+###### Artigo 2.º
+
+As propostas incidem sobre a quantidade, expressa em toneladas métricas, de arroz paddy necessário para cobrir as despesas de fornecimento, transporte e outros custos incluídos, até ao estádio de entrega previsto, da totalidade do lote indicado no anúncio de concurso previsto no n.º 2 do artigo 14? do Regulamento (CEE) n.º 1616/92.
+
+A quantidade de arroz paddy adjudicada em contrapartida do fornecimento será colocada à disposição, à escolha do adjudicatário, em existências de intervenção designadas para o efeito no anúncio de concurso acima referido.
+
+No que respeita ao prazo de retirada, não são aplicáveis as disposições previstas no artigo 17? do Reguíamento (CEE) n.º 75/91 da Comissão (8).
+
+###### Artigo 3.º
+
+1 . O prazo de apresentação das propostas para o primeiro concurso parcial é fixado em 1 de Outubro de 1992, às 11 horas (hora de Bruxelas).
+
+2. O prazo da apresentação das propostas para o concurso parcial seguinte cessa todas as quintas-feiras, às 11 horas (hora de Bruxelas).
+
+produtos transformados incidem sobre as quantidades de | 3. | O prazo de apresentação das propostas para o último
+
+produtos de base a retirar, em contrapartida, das existências de intervenção para o pagamento desses fornecimentos, bem como das despesas de transformação, de transporte e outras despesas afins ;
+
+Considerando que é oportuno abrir um concurso permanente para o fornecimento de uma fracção de 500 toneladas de arroz branqueado de grãos médios ;
+
+Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de gestão das cereais,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+###### Artigo 1.º
+
+O organismo de intervenção italiano procede, nas condições fixadas no Regulamento (CEE) n.º 1616/92, à abertura de um concurso permanente para o fornecimento à (') JO n.º L 166 de 20. 6. 1992, p. 1 .
+
+O JO n.º L 281 de 1 . 11 . 1975, p. 1 .
+
+(3) JO n.º L 180 de 1 . 7. 1992, p. 1 .
+
+O JO n.º L 166 de 25. 6. 1976, p. 1 .
+
+O JO n.º L 73 de 19. 3. 1992, p. 7.
+
+0 JO n.º L 170 de 25. 6. 1992, p. 18.
+
+O JO n.º L 210 de 25. 7. 1992, p. 15.
+
+concurso parcial termina em 15 de Outubro de 1992, às 11 horas (hora de Bruxelas).
+
+4. Em derrogação do disposto no artigo 14? do Regulamento (CEE) n.º 1616/92, o organismo de intervenção em causa publicará um anúncio de concurso pelo menos três dias antes da data fixada para o primeiro concurso parcial.
+
+###### Artigo 4.º
+
+As propostas devem ser apresentadas ao organismo de intervenção italiano.
+
+O organismo de intervenção italiano transmitirá as propostas à Comissão, em conformidade com o esquema indicado no anexo II.
+
+###### Artigo 5.º
+
+O formulário do certificado de tomada a cargo, referido no n.º 3 do artigo 9? do Regulamento (CEE) n.º 1616/92, é indicado no anexo III.
+
+O certificado será emitido após o descarregamento da mercadoria.
+
+(g) JO n.º L 9 de 12. 1 . 1991 , p. 15.
+
+###### Artigo 6.º
+
+O adjudicatário compromete-se a apresentar às autoridades albanesas os documentos exigidos no âmbito do fornecimento, os quais são indicados no anúncio de concurso estabelecido pelo organismo de intervenção italiano.
+
+###### Artigo 7.º
+
+Para efeitos da contabilização das despesas pelo Fundo Europeu de Orientação e de Garantia Agrícola (FEOGA), o valor contabilístico do produto em causa é fixado do modo seguinte :
+
+— Arroz : 1 1 8,00 ecus por tonelada.
+
+###### Artigo 8.º
+
+A Itália adoptará todas as medidas adequadas para garantir que não seja aplicada qualquer restituição ou montante compensatório monetário no âmbito do fornecimento, nomeadamente através de uma menção especial no certificado de exportação.
+
+###### Artigo 9.º
+
+1 . A Itália adoptará todas as disposições complementares necessárias para a execução do presente regulamento.
+
+2. A Itália comunicará à Comissão todas as informações relativas à realização do fornecimento, nomeadamente a sua atribuição, os prazos de encaminhamento e a data efectiva da tomada a cargo pelo beneficiário.
+
+###### Artigo 10.º
+
+O presente regulamento entra em vigor na data da sua publicação no Jornal Oficial das Comunidades Europeias.
+
+O presente regulamento e obrigatorio em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 25 de Setembro de 1992.
+
+Pela Comissão Ray MAC SHARRY Membro da Comissão
+
+ANEXO I
+
+1 . Local de destino : Albânia
+
+2. Produto a mobilizar : arroz branqueado de grãos médios
+
+3. Características e qualidade da mercadoria (') : JO n? C 114 de 29. 4. 1991 [ponto IIA.li)]
+
+4. Quantidade total : 500 toneladas (em sacos — lingados)
+
+5. Número de lotes : 1 lote de 500 toneladas
+
+6. Acondicionamento (2) : JO n? C 114 de 29. 4. 1991 [ponto IIJ\.2.C)]
+
+7. Marcação :
+
+— bandeira europeia : JO n? C 114 de 29. 4. 1991 (anexo I)
+
+— inscrições em língua albanesa : « ARROZ / COMUNIDADE EUROPEIA »
+
+8 . Mobilização do produto : mercado interno italiano
+
+9. Meio de transporte : via marítima por navio aparelhado (mediante descarga eventual em barcaças)
+
+10. Estádio de entrega : CIF ex-ship porte de desembarque 1 1 . Porto de desembarque : 500 toneladas em Durres
+
+12. Data limite para o fornecimento : Durres : 20 de Outubro de 1992 No caso de não aceitação de uma proposta em 1 de Outubro de 1992, todas as datas atrás indicadas são adiadas de sete dias O mesmo adiamento será aplicável no caso de não aceitação em 8 de Outubro de 1992
+
+13. A entrega pode efectuar-se mais rapidamente por iniciativa do adjudicatário e sob a sua responsabilidade, se as condições de descarga e levantamento portuário em Durres o permitirem (') O adjudicatario entregara ao beneficiário um certificado emitido por uma instancia oficial que ateste, em relação ao produto a entregar, a observância das normas sobre radioactividade em vigor no Estado-membro em causa.
+
+O certificado de radioactividade deve indicar o teor de césio 134 e 137 e de iodo 131 .
+
+(2) Com vista a uma eventual reensacagem, o adjudicatário deverá fornecer 2 % de sacos vazios, da mesma qualidade que os que contenham a mercadoria, com a inscrição seguida de um « R » maiúsculo. (Alterado pelo JO n? C 135 de 26. 5. 1992, p. 20.).
+
+ANEXO II Concurso permanente para o fornecimento a Albânia de 500 toneladas de arroz branqueado de grãos médios [Regulamento (CEE) n.º 2803/92] Quantidade de arroz branqueado de Numeração dos grãos médios a fornecer proponentes (em toneladas) 1 500 2 3 4 etc.
+
+ANEXO III Fornecimento por navio Quantidade de arroz paddy pedida em contrapartida (em toneladas)
+
+CERTIFICADO DE TOMADA A CARGO Eu, abaixo assinado, (apelido, nome próprio, firma) agindo por conta do Governo albanês, certifico que foram tomadas a cargo as mercadorias a seguir indicadas :
+
+— nome do navio :
+
+— local e data de tomada a cargo :
+
+— produto :
+
+— tonelagem, peso tomado a cargo :
+
+Observações ou reservas :

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 233/2006 - AP. - Por deliberação do conselho de administração de 12 de Dezembro de 2005:
 
-Dr. Francisco António Taveira Ferreira, chefe de serviço de cirurgia geral do quadro de pessoal deste Hospital - nomeado director do serviço de cirurgia a partir de 12 de Dezembro de 2005.
+Dr. [nome], chefe de serviço de cirurgia geral do quadro de pessoal deste Hospital - nomeado director do serviço de cirurgia a partir de 12 de Dezembro de 2005.
 
 30 de Dezembro de 2005. - O Presidente do Conselho de Administração, Amílcar Salomão Pires Salgado.

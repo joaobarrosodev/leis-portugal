@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,19 +99,19 @@ validation:
 
 Nomeação e delegação de competências nos membros da direção
 
-Aos quinze dias do mês de julho do ano dois mil e vinte, no uso das competências inerentes ao cargo de diretor do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral e ao abrigo do n.º 7 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, alterado pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho e nos termos do disposto nos artigos 44.º e 47 do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, nomeio para o quadriénio 2020-2024 os seguintes docentes:
+Aos quinze dias do mês de julho do ano dois mil e vinte, no uso das competências inerentes ao cargo de diretor do Agrupamento de Escolas [nome] e ao abrigo do n.º 7 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, alterado pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho e nos termos do disposto nos artigos 44.º e 47 do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, nomeio para o quadriénio 2020-2024 os seguintes docentes:
 
-Maria do Céu dos Santos Ferreira - Subdiretora;
+[nome] - Subdiretora;
 
-Elsa Maria Domingos Ladeira Gouveia - Adjunta;
+[nome] - Adjunta;
 
-Anabela Martins Baixinho Lourenço - Adjunta;
+[nome] - Adjunta;
 
-Rita da Cruz Parreiral - Adjunta.
+[nome] - Adjunta.
 
 Delego sem possibilidade de subdelegação, na subdiretora e adjuntas competências para praticar os seguintes atos:
 
-Na subdiretora, professora Maria do Céu dos Santos Ferreira:
+Na subdiretora, professora [nome]:
 
 Representar o agrupamento em sessão, reunião ou evento, sempre que mandatada pelo Diretor;
 
@@ -151,7 +153,7 @@ Representante da Direção na EMAEI/educação inclusiva,
 
 Por imperativos urgentes e inadiáveis de serviço as competências delegadas poderão ser coadjuvadas por outro elemento da direção.
 
-Na adjunta, professora Elsa Maria Domingos Ladeira Gouveia;
+Na adjunta, professora [nome];
 
 Representar o agrupamento em sessão, reunião ou evento, sempre que mandatada pelo Diretor;
 
@@ -181,7 +183,7 @@ Instalação/Manutenção dos programas de apoio à gestão escolar;
 
 Por imperativos urgentes e inadiáveis de serviço as competências delegadas poderão ser coadjuvadas por outro elemento da direção.
 
-Na adjunta, professora Rita da Cruz Parreiral;
+Na adjunta, professora [nome];
 
 Representar o agrupamento em sessão, reunião ou evento, sempre que mandatada pelo Diretor;
 
@@ -205,7 +207,7 @@ Coordenação das Equipas de Imagem e Comunicação.
 
 Por imperativos urgentes e inadiáveis de serviço as competências delegadas poderão ser coadjuvadas por outro elemento da direção.
 
-Na adjunta, professora Anabela Martins Baixinho Lourenço;
+Na adjunta, professora [nome];
 
 Representar o agrupamento em sessão, reunião ou evento, sempre que mandatada pelo Diretor;
 

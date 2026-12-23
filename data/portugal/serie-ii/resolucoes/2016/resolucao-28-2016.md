@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,21 +160,21 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 1 - Nomear, sob proposta dos Ministros das Finanças e da Saúde:
 
-a) Carlos Alberto Couto da Silva, para o cargo de presidente do conselho de administração;
+a) [nome], para o cargo de presidente do conselho de administração;
 
-b) Maria Teresa Afonso Lacerda Cabral, para o cargo de vogal executivo com funções de diretora clínica;
+b) [nome], para o cargo de vogal executivo com funções de diretora clínica;
 
-c) António Alberto Coelho Marçoa, para o cargo de vogal executivo;
+c) [nome], para o cargo de vogal executivo;
 
-d) André da Fonseca e Silva, para o cargo de vogal executivo;
+d) [nome], para o cargo de vogal executivo;
 
-e) José Ribeiro da Costa Nunes, para o cargo de vogal executivo com funções de enfermeiro diretor;
+e) [nome], para o cargo de vogal executivo com funções de enfermeiro diretor;
 
 do Centro Hospitalar do Tâmega e Sousa, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciadas nas respetivas notas curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
-2 - Autorizar os nomeados Carlos Alberto Couto da Silva, António Alberto Coelho Marçoa e José Ribeiro da Costa Nunes a exercer a atividade de docência em estabelecimentos de ensino superior público ou de interesse público.
+2 - Autorizar os nomeados [nome], [nome] a exercer a atividade de docência em estabelecimentos de ensino superior público ou de interesse público.
 
-3 - Autorizar a nomeada Maria Teresa Afonso Lacerda Cabral a optar pelo vencimento do lugar de origem.
+3 - Autorizar a nomeada [nome] a optar pelo vencimento do lugar de origem.
 
 4 - Determinar que a presente resolução produz efeitos a partir da data da sua publicação.
 
@@ -180,102 +182,6 @@ do Centro Hospitalar do Tâmega e Sousa, E. P. E., cuja idoneidade, experiência
 
 ## ANEXO — Notas curriculares
 
-Carlos Alberto Couto da Silva
-
-Data de nascimento: 25 de abril de 1964;
-
-Naturalidade: Grijó - V. N. Gaia e Residente: Alvarelhos-Trofa
-
-Formação Académica e Profissional:
-
-Bacharelato em Contabilidade e Administração pelo ISCAP, Licenciatura em Economia pela Faculdade de Economia do Porto, Ciclo Europeu de Management Superior pelo Institut Français de Géstion, Mastering the New Challenges of Health Care pela Universidade de Lausanne e Harvard Medical International, Mastering Health Care Finance pela Universidade de Lausanne e Harvard Medical International, onde foi também coorganizador.
-
-Experiência Profissional:
-
-Auditor da empresa Ernst & Whinney; Responsável pela Auditoria Interna da Companhia de Seguros Garantia; Auditor Interno da equipa internacional do Grupo de bebidas canadiano SEAGRAM (integrava em Portugal as marcas Sandeman, Raposeira, Macieira, etc.); Diretor Financeiro da empresa SGO Electrodomésticos; Diretor Administrativo e Financeiro da CHAMPCORK (Grupo Amorim); Vogal do Conselho de Administração da RARO (Grupo Amorim); Consultor da Administração e formador de várias empresas (ex: Têxtil Nortenha); Administrador Delegado do Hospital Conde de S. Bento (Santo Tirso); Administrador Delegado do Hospital da Trofa; Responsável pelo Serviço de Planeamento e Apoio à Gestão do Hospital Padre Américo - Vale do Sousa; Diretor de Zona dos CTT - Correios de Portugal; Vogal do Conselho de Administração do Hospital Geral de Santo António; Vogal do Conselho de Administração do Centro Hospitalar do Porto; Diretor Geral da empresa ELNOR; Diretor Administrativo e Financeiro da empresa SADOTEL (operações do Grupo Altice na República Dominicana); Diretor Administrativo e Financeiro da TNORD (operações do Grupo Altice em Portugal).
-
-Outros:
-
-Presidência e direção de diversas coletividades, e membro da Direção das Ligas de Amigos dos Hospitais de Santo Tirso e Santo António, entre outras.
-
-Maria Teresa Afonso Lacerda Cabral
-
-Nascida em 1950.03.06, residente na Maia, de nacionalidade Portuguesa, licenciou-se em Medicina pela Faculdade de Medicina da Universidade de Lisboa em 1978.
-
-Especialista em Psiquiatria desde 1987 pelo Hospital de São João, Porto.
-
-Desenvolveu a sua atividade clínica preferencialmente em hospitais públicos e fez provimento de lugar de Chefe de Serviço de Psiquiatria em 1999 no Hospital de Amarante.
-
-Efetuou múltiplas formações pós-graduadas em áreas clínicas e de organização de serviços. Participou em júris de concursos da carreira médica hospitalar e na organização de Formação e Investigação na área de competências das funções exercidas. Coordenou a Psiquiatria Forense de Departamentos de Psiquiatria e Saúde Mental (1996-2016).
-
-No decurso da sua experiência profissional exerceu de modo sustentado múltiplas funções de direção de Serviços e de Unidades Funcionais tendo adquirido competências em gestão e uma visão estratégica atenta às necessidades de planeamento. Adquiriu ainda capacidade de resiliência e tolerância à frustração. Tem facilidade e gosto pelo trabalho com grupos humanos, relações interpessoais, motivação de equipas e gestão de conflitos. Em paralelo com a atividade clínica hospitalar, de 1996 a 2016, ocupou os seguintes cargos:
-
-Diretor do Departamento de Psiquiatria e Saúde Mental (DPSM), Centro Hospitalar Tâmega e Sousa (CHTS) 2009-2016;
-
-Diretor do Serviço de Psiquiatria do CHTS 2007-2009;
-
-Diretor Clínico do Hospital de Amarante 2005-2007;
-
-Diretor do DPSM, Hospital de Amarante 2003-2007;
-
-Diretor Clínico do Hospital de Amarante 2001-2003;
-
-Diretor do DPSM do Hospital de Amarante 1996-2001.
-
-António Alberto Coelho Marçoa
-
-Nascido em 13/06/1956, licenciado em Economia, pela Faculdade de Economia do Porto (1979/1980).
-
-Curso Avançado em Gestão Hospitalar, Porto Business School (2013); Mastering Health Care Finance, Institute of Health Economics and Management e Harvard Medical International (2008); Programa de Alta Direção de Instituições de Saúde, AESE - Escola de Direção de Negócios (2006); Programa Avançado em Gestão Empresarial Hospitalar, ISCTE/INDEG (2003); Análise de Risco, Sociedade de Avaliação de Empresas e Risco (SaeR), Prof. Dr. Hernâni Lopes; Análise de Projetos e Avaliação de Empresas, Instituto de Formação Bancária; Avaliação de Bens Imobilizados, Ordem dos Engenheiros; Planeamento Experimental e Análise de Dados, Purdue University (EUA/UTAD).
-
-Presidente do Conselho de Administração da Unidade Local de Saúde do Nordeste, E. P. E., (que agregou os Hospitais de Bragança, Macedo de Cavaleiros e Mirandela com os 15 Centros de Saúde do Distrito de Bragança) desde 20 de janeiro de 2012 até à data; Vogal do Conselho de Administração do Centro Hospitalar do Nordeste, E. P. E., (que agregou os Hospitais de Bragança, Macedo de Cavaleiros e Mirandela) desde 29 de dezembro de 2005 até 24 de janeiro de 2012; Vogal do Conselho de Administração do Hospital Distrital Bragança S. A. (de 21 de junho de 2005 até 28 de dezembro de 2005); Vogal do Conselho de Administração do Centro Hospitalar de Vila Real/Peso da Régua, S. A., de 16 de dezembro de 2002 até 27 de dezembro de 2005; Diretor Regional de Trás-os-Montes e Alto Douro do Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas, I. P. (IFADAP), de 1 de abril de 2002 até 15 de dezembro de 2002; Economista, Técnico de Avaliação e Controlo de Projetos Agroindustriais de Trás-os-Montes e Alto Douro do Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas, I. P. (IFADAP) de 1 de julho de 1984 a 31 de março de 2002. Autor das aplicações para análise de investimentos de projetos agroindustriais, e Controlo de Pagamentos às empresas em Folha de Cálculo e linguagem de programação Visual Basic, adotada pelo IFADAP. Formador da Associação Industrial Portuguesa (Núcleo de Vila Real) em Gestão da Produção e Gestão de Stocks de 1988 a 1989. Técnico de Contas inscrito na DGCI e na Associação de Técnicos Oficiais de Contas (ATOC).
-
-André da Fonseca e Silva
-
-Habilitações académicas:
-
-Pós-graduado em economia financeira pela Universidade do Porto.
-
-Licenciado em Gestão pela Universidade do Porto.
-
-Experiência profissional:
-
-De 2001 a 2016 responsável pela criação, organização e direção do Departamento de Auditoria Interna, primeiro departamento do género a obter certificado de Qualidade pela APCER a nível nacional e primeira unidade orgânica da C. M. Porto a obter certificação da qualidade, no âmbito de competências de sistematização e verificação do sistema de controlo interno da autarquia, por intervenção na elaboração dos instrumentos que o constituem e pela observação da sua aplicação por recurso a auditorias, assim como acompanhamento de auditorias externas e coordenação na elaboração de contraditórios.
-
-Em 2011 é nomeado administrador da Porto Lazer, E. E. M., com responsabilidade na área financeira e de recursos humanos, em acumulação com o cargo de Diretor de Departamento de Auditoria Interna da Câmara Municipal do Porto.
-
-De 2001 a 2002 é nomeado Chefe de Divisão Municipal de Compras da Câmara Municipal do Porto é responsável pela sua organização e operacionalização tendente à centralização da função compras.
-
-De 1996 a 2001: Inspetor de Finanças do Quadro da Inspeção-Geral de Finanças com a responsabilidade por auditorias financeiras, temáticas e de desempenho a entidades públicas e privadas, sindicâncias, por determinação ministerial, a serviços públicos, levantamentos de sistemas de informação e de controlo interno a setores da administração pública e respetiva apreciação crítica, exames à escrita de empresas públicas e privadas, elaboração de pareceres, no âmbito da prestação de assessoria técnica ao governo, sobre projetos de alterações procedimentais e legislativas na administração financeira do Estado e acompanhamento de missões comunitárias de controlo;
-
-De 1994 a 1996: Quadro superior do Banco Nacional Ultramarino (Grupo Caixa Geral de Depósitos) na área de empresas.
-
-Informação Complementar:
-
-Curso de Revisor Oficial de Contas pela Ordem dos Revisores Oficiais de Contas.
-
-José Ribeiro da Costa Nunes
-
-Data de nascimento: 16 de abril de 1965.
-
-Naturalidade: Travanca - Amarante, e residente em Paranhos - Porto.
-
-Formação Profissional:
-
-Obteve a Licenciatura em Enfermagem; curso de estudos superiores Especializados em Enfermagem Médico-Cirúrgica; Pós-Graduação em Gestão e Administração Hospitalar e Pós-Graduação em Bioética; Programa de Alta Direção de Instituições de Saúde; Curso de formação de formadores, com certificado de aptidão profissional; Título de especialista atribuído pela Universidade Fernando Pessoa.
-
-Experiência Profissional:
-
-Atualmente exerce funções de Enfermeiro - Chefe nas Especialidades Cirúrgicas, é adjunto do Enfermeiro - Diretor e integra a equipa de gestão intermédia do Departamento Cirúrgico, a Comissão Executiva de Enfermagem, o Conselho Coordenador de Avaliação SIADAP e a Comissão Paritária de Enfermagem no CHTS; integra o Grupo da Reforma Hospitalar do MS e é docente, em prestação de serviços, em várias instituições de ensino superior.
-
-Já exerceu as funções de Enfermeiro Diretor no Centro Hospitalar do Alto Ave; Enfermeiro Diretor no Hospital de Nossa Sr.ª da Conceição de Valongo; Vogal do conselho de administração da Administração Regional de Saúde do Norte e de membro executivo da Comissão de Controlo da Infeção do Hospital Padre Américo, Vale do Sousa; e do Grupo Nacional da Comissão de Controlo da Infeção na DGS.
-
-Outras Atividades:
-
-Participou na equipa que elaborou o plano de contingência; integrou o Conselho geral do Hospital Padre Américo, Vale do Sousa e do Hospital São Gonçalo; a Comissão de Acompanhamento da Construção do novo Hospital Padre Américo, Vale do Sousa; o primeiro Conselho Consultivo da Escola Superior Cidade do Porto.
-
-Integrou várias comissões de escolha, científicas e júris de concursos de enfermagem.
-
-Foi Presidente da A. E. da Escola Sup. de Enf. Cidade do Porto, Tesoureiro e Presidente na Junta de Freguesia de Mancelos, e 1.º Secretário da Assembleia Municipal de Amarante.
+[…]
 
 209825814

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:608681:por
 title: Portaria n.º 532/2009
 short_title: null
-summary: Concessiona, pelo período de seis anos, a António Manuel Pinho Silva a zona de caça turística da Herdade da Broca
-  e outras, englobando vários prédios rústicos sitos na freguesia de Cabrela, município de Montemor-o-Novo (processo n.º 5227-AFN)
+summary: Concessiona, pelo período de seis anos, a [nome] a zona de caça turística da Herdade da Broca e outras, englobando
+  vários prédios rústicos sitos na freguesia de Cabrela, município de Montemor-o-Novo (processo n.º 5227-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -106,7 +106,7 @@ Com fundamento no disposto na alínea a) do artigo 40.º do [Decreto-Lei n.º 20
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a António Manuel Pinho Silva, com o NIF 218983913 e sede na Rua da Quinta da Pedra, Lagoa do Furadouro, 2490-385 Ourém, a zona de caça turística da Herdade da Broca e outras (processo n.º 5227-AFN), englobando vários prédios rústicos, sitos na freguesia de Cabrela, município de Montemor-o-Novo, com a área de 405 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a [nome], com o NIF [número] e sede na [morada], a zona de caça turística da Herdade da Broca e outras (processo n.º 5227-AFN), englobando vários prédios rústicos, sitos na freguesia de Cabrela, município de Montemor-o-Novo, com a área de 405 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

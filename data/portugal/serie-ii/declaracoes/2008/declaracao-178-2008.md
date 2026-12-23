@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,51 +112,45 @@ Edifício denominado de Cine-Teatro Gardunha, sito na Avenida da Liberdade (ante
 
 Artigo Matricial - 1200
 
-Inscrição da Conservatória do Registo Predial - n.º 6026 da freguesia do Fundão, a favor de António Solipa Pereira.
+Inscrição da Conservatória do Registo Predial - n.º 6026 da freguesia do Fundão, a favor de [nome] - Imóvel em vias de classificação na freguesia e concelho do Fundão
 
-PDM Fundão - Imóvel em vias de classificação na freguesia e concelho do Fundão
+Proprietários: [nome], ambos falecidos:
 
-Proprietários: Herdeiros de António Solipa Pereira e Maria da Encarnação Solipa, ambos falecidos:
+[nome], contribuinte fiscal n.º [número] e residente na [morada];
 
-Conceição Solipa Pereira Cota, contribuinte fiscal n.º 118 466 429 e residente na Rua Maria Luísa Braamcamp, n.º 20, 2685-000 Sacavém;
+[nome], contribuinte fiscal n.º [número], e esposa, [nome], residentes na [morada];
 
-Aníbal Solipa Pereira, contribuinte fiscal n.º 248 228 404, e esposa, Diosa Del Socorro Dirgan de Solipa, residentes na Avenida Eugénio de Andrade, Lote 36, 4 B, 6230-291 Fundão;
+[nome] (viúva), contribuinte fiscal n.º [número] e residente na [morada] e filhos:
 
-Maria Delfina Solipa (viúva), contribuinte fiscal n.º 206 524 170 e residente na Praça do Município, n.º 41, 1.º, 6230-338 Fundão e filhos:
+[nome] - Residente em [morada] - QUEBEC H7K 3M / [nome] - Residente em [morada], [nome] - Residente em [número], [nome], QUEBEC - HIE - 328 Canadá.
 
-Rodoldo Solipa Pereira Nunes - Residente em 563, Rue Montevideo, Laval - QUEBEC H7K 3M / Canadá.
+[nome], contribuinte fiscal n.º [número] (falecida)
 
-Mário Solipa Pereira Nunes - Residente em 26, Kirkhill Place Woodbridge, ONTÀRIO L4L-7E4, Canadá.
+[nome], residente na [morada]
 
-Maria Helena Solipa Pereira Nunes - Residente em 12660, Nicolas Doucet Montreal, QUEBEC - HIE - 328 Canadá.
+[nome], residente na [morada]
 
-Filhos de Maria Belmira Solipa de Gonzalez, contribuinte fiscal n.º 219 009 945 (falecida)
+[nome], contribuinte fiscal n.º [número] e residente na [morada]viúva), e filhos:
 
-Maria Vicenta Gonzalez Solipa, residente na Avenida Este Dos Edifício Torre, Canaima, Apartamento 14-A, Calendária, Caracas/Venezuela
+[nome], NIF [número], residente em [morada].
 
-José António Gonzalez Solipa, residente na Avenida Este Dos Edifício Torre, Canaima, Apartamento 14-A, Calendária, Caracas/Venezuela
+[nome], residente em [morada].
 
-Alcinda Solipa Pereira, contribuinte fiscal n.º 129 171 042 e residente na Quinta da Ordem, Largo do Cabecinho, 6230-000 Fundão (viúva), e filhos:
+[nome], NIF [número], residente em [morada].
 
-Nuno Pereira de Campos, NIF 180 734 091, residente em Largo do Cabecinho, S/N, Quinta da Ordem, 6230-468 Fundão.
+[nome], residente em [morada].
 
-Carlos Pereira de Campos, residente em Largo do Cabecinho, S/N, Quinta da Ordem, 6230-468 Fundão.
+[nome], NIF [número], Residente em [morada].
 
-José António Pereira de Campos, NIF 161 543 278, residente em Quinta da Ordem, Caixa Posta 408, 6230-468 Fundão.
+[nome], contribuinte fiscal n.º [número], e marido, [nome], contribuinte fiscal n.º [número], ambos residentes na [morada];
 
-Lília Pereira de Campos, residente em Largo do Cabecinho, S/N, Quinta da Ordem, 6230-468 Fundão.
-
-Anabela Pereira de Campos, NIF 120 851 741, Residente em Largo do Cabecinho, S/N, Quinta da Ordem, 6230-468 Fundão.
-
-Maria Umbelina Solipa, contribuinte fiscal n.º 161 985 920, e marido, José Pais Martins, contribuinte fiscal n.º 161 985 912, ambos residentes na Praça do Município, n.º 42, 1.º, 6230-338 Fundão;
-
-Arrendatário - Faustino Nunes Pires e Sampaio, Lda., pessoa colectiva n.º 500 643 202, com sede na Avenida da Liberdade, n.º s 115 - 117, 6230-398 Fundão.
+Arrendatário - [nome], Lda., pessoa colectiva n.º 500 643 202, com sede na Avenida da Liberdade, n.º s 115 - 117, 6230-398 Fundão.
 
 Outros interessados:
 
 A. Campos - Sociedade de Representação e Industria, Lda., pessoa colectiva n.º 502 553 596, com sede na Quinta da Ordem, Caixa Postal n.º 408, 6230-000 Fundão;
 
-Hotelaria e Turismo, Carlos Couto, Lda, pessoa colectiva n.º 501061479, com sede Rua Vasco da Gama, 6230-375 Fundão.
+Hotelaria e Turismo, [nome], Lda, pessoa colectiva n.º 501061479, com sede Rua Vasco da Gama, 6230-375 Fundão.
 
 A expropriação destina-se à "Requalificação do Imóvel denominado Cine-Teatro Gardunha".
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3595484:por
 title: Despacho (extracto) n.º 14272/2009
 short_title: null
-summary: Equiparação a bolseiro da Doutora Nadja Mueller de Ossio
+summary: Equiparação a bolseiro da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de 04 de Junho de 2009, do Director da Faculdade de Letras, proferido por delegação de competências do Reitor da Universidade do Porto:
 
-Licenciada Nadja Mueller de Ossio, Leitora, desta Faculdade, concedida equiparação a bolseiro, fora do País, no período de 09 de Junho a 09 de Julho de 2009.
+Licenciada [nome], Leitora, desta Faculdade, concedida equiparação a bolseiro, fora do País, no período de 09 de Junho a 09 de Julho de 2009.
 
 15 de Junho de 2009. - O Director, Jorge Fernandes Alves.
 

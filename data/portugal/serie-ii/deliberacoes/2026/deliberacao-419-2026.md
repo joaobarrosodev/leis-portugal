@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ Nos termos do disposto no n.º 2 do supracitado artigo 27.º EPD, a designação
 
 Considerando:
 
-A cessação de funções da Diretora da Direção de Gestão do Património Arrendado, designada em regime de substituição, a licenciada Marta Isabel Pacheco dos Santos, com efeitos a 24 de janeiro de 2025;
+A cessação de funções da Diretora da Direção de Gestão do Património Arrendado, designada em regime de substituição, a licenciada [nome], com efeitos a 24 de janeiro de 2025;
 
 A necessidade de assegurar a regularidade de funcionamento da Direção de Gestão do Património Arrendado do Instituto, até à concretização dos procedimentos necessários ao recrutamento para o respetivo cargo de dirigente intermédio de 1.º grau do IHRU, I. P.;
 
-Que a Licenciada Wilma Maria Versteeg, técnica superior do quadro de pessoal deste Instituto, possui:
+Que a Licenciada [nome], técnica superior do quadro de pessoal deste Instituto, possui:
 
 Licenciatura em Gestão e Administração Pública, pelo ISCSP - Instituto Superior de Ciências Sociais e Politicas da Universidade de Lisboa;
 
@@ -119,7 +121,7 @@ Reconhecida competência técnica e aptidão para o exercício de funções de c
 
 O Conselho Diretivo, na sua reunião de 17 de fevereiro de 2025, deliberou:
 
-1 - Designar, em regime de substituição, para o cargo de direção intermédia de 1.º Grau de Diretora da Direção de Gestão do Património Arrendado, a Licenciada Wilma Maria Versteeg, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
+1 - Designar, em regime de substituição, para o cargo de direção intermédia de 1.º Grau de Diretora da Direção de Gestão do Património Arrendado, a Licenciada [nome], ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
 2 - Determinar que a designação produz efeitos a 1 de fevereiro de 2025.
 
@@ -127,52 +129,6 @@ O Conselho Diretivo, na sua reunião de 17 de fevereiro de 2025, deliberou:
 
 Nota curricular
 
-Nome: Wilma Maria Versteeg
-
-Data de Nascimento: 25 de outubro de 1967
-
-Estado Civil: Divorciada
-
-Habilitações Literárias:
-
-2023 - Pós-Graduação em Instrumentos de Políticas de Habitação, UL - FAUL
-
-2019/2021 - Parte letiva do Mestrado em Estudos Urbanos, na fase de elaboração de tese, ISCTE-IUL
-
-2019/2020 - Pós-Graduação em Estudos Urbanos, ISCTE-IUL
-
-2014 - Frequência do Curso de Especialização em Gestão do Património Imobiliário promovido pelo INA/DGTF
-
-1987/1991- Licenciatura em Gestão e Administração Pública, ISCSP
-
-Atividade Profissional:
-
-2024 | 2025 - técnica especialista no Gabinete da Secretária de Estado da Habitação
-
-2024 - IHRU, I. P., dirigente intermédia de 2.º grau no Departamento de Programas de Apoio à Habitação
-
-2020 | 2023 - IHRU, I. P., técnica superior com funções no Departamento de Programas de Apoio à Habitação
-
-2015 |2020 - IHRU, I. P., técnica superior, com funções na Direção de Gestão do Património com funções na área de Gestão de Condomínios
-
-2014 | 2015 - IHRU, I. P., técnica superior, com funções na Direção de Gestão do Património - Direção de Reabilitação Urbana Sul
-
-2007 | 2014 - INH, I. P., Assessor de Direção (Setor A do DCTS - Acordos de Colaboração Prohabita e candidaturas)
-
-1998 | 2007 - INH, I. P., técnica superior, com funções no Departamento de Controle de Crédito Sul;
-
-1996 | 1998 - INH, I. P., técnica superior, com funções na área dos Recursos Humanos;
-
-1993 | 1996 - INH, I. P., Chefe de Departamento de Recursos Humanos, em regime de interinidade
-
-1992 | 1993 - INH, I. P., Chefe de Setor de Recursos Humanos, em regime de interinidade
-
-1991 | 1992 - INH, I. P., Técnica superior, com funções na Direção Financeira (Departamento de Processamento e Controle de Crédito)
-
-1988 | 1989 - INH, I. P., administrativa, com funções na Direção Financeira (Departamento de Processamento e Controle de Crédito)
-
-1988 | 1991 - INH, I. P., administrativa, com funções na área de Relações Públicas (Gabinete de Relações Públicas e Documentação) Publicações
-
-Fevereiro/2021 - Versteeg, W.M. - “O Tribunal de Contas e a contratação eletrónica“, in António Ribeiro Gameiro (Org.) - “O Controlo Financeiro Externo do Estado”, Almedina, Lisboa, 2021;
+[…]
 
 319980776

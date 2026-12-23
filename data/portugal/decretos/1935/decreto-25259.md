@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25259-1935-377350
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25259-1935-377350
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/08800/05220522.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:44:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ae3514fb7b8d4dbb64bab69169d695bc0a911fd36b9cfb3d6d157383d6b71952
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:44:15Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25259
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/08800/05220522.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/08800/05220522.pdf)
+
+Visto o disposto no artigo 2.º do decreto-lei n.º 24:920, de 10 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte :
+
+Artigo único. A isenção de direitos de importação consignada no decreto-lei n.º 22:966, de 14 de Agosto de 1933, 6 extensiva, com observância do disposto no mesmo diploma e no decreto n.º 23:866, de 17 de Maio de 1934, às emprêsas legalmente constituídas que em Portogal exerçam, nesta data, a indústria produtora de filmes cinematográficos. :
+
+§ único. O prazo da isenção termina, para as emprôsas aludidas no corpo dêste artigo, no dia em que findarem as concessões feitas à Companhia Portuguesa de Filmes Sonoros Tobis-Klangfilm, actualmente denominada Tobis Portaguesa, no citado decreto n.º 22:966.
+
+Poblique-se e cumpra-se como néle se contém.
+
+Paços dv Govêrno da República, 17 de Abril de 1935. — Axrtóxio Óscar DE FRAGgoso CARMONA — António de Oliveira Salazar.
+
+Eos cen SEDEC DDD a DO TT >

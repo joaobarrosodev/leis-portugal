@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1794401:por
 title: Deliberação n.º 18/2013
 short_title: null
-summary: Consolidação, de forma definitiva da mobilidade interna na categoria, do assistente graduado José Batista Martins
+summary: Consolidação, de forma definitiva da mobilidade interna na categoria, do assistente graduado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 18/2013
 
-Por deliberação do Conselho Diretivo, da ARS Alentejo, I. P., proferida em 09/07/2012, foi autorizada a consolidação de forma definitiva, da mobilidade interna na categoria, do assistente graduado, da carreira especial médica de saúde pública, José Batista Martins, ao abrigo do disposto noº1, do artigo 64.º, da Lei n.º 12- A/ 2008, de 27 de fevereiro, do mapa de pessoal do ACES de Lisboa Central/ARS de Lisboa e Vale do Tejo, I. P., para o mapa de pessoal da ARS Alentejo, I.P/Departamento de Saúde Pública e Planeamento/Unidade de Saúde Pública de Portalegre, com efeitos ao dia 01/12/2012.
+Por deliberação do Conselho Diretivo, da ARS Alentejo, I. P., proferida em 09/07/2012, foi autorizada a consolidação de forma definitiva, da mobilidade interna na categoria, do assistente graduado, da carreira especial médica de saúde pública, [nome], ao abrigo do disposto noº1, do artigo 64.º, da Lei n.º 12- A/ 2008, de 27 de fevereiro, do mapa de pessoal do ACES de Lisboa Central/ARS de Lisboa e Vale do Tejo, I. P., para o mapa de pessoal da ARS Alentejo, I.P/Departamento de Saúde Pública e Planeamento/Unidade de Saúde Pública de Portalegre, com efeitos ao dia 01/12/2012.
 
 20-12-2012. - A Vogal do Conselho Diretivo, Paula Alexandra Ângelo Ribeiro Marques.
 

@@ -37,7 +37,9 @@ legal_status_basis:
     provenance: 'DRE repealed_by: pt:dre:212905187:por'
     detail: Revogada, a partir de 1 de fevereiro de 2023, com extinção da unidade orgânica criada, pelo(a) Deliberação n.º
       496/2023 - Diário da República n.º 91/2023, Série II de 2023-05-11
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Assim, ao abrigo e no cumprimento do disposto no artigo 21.º da [Lei n.º 3/200
 
 2 - É criado o Núcleo de Projetos e Qualidade (abreviadamente NPeQ), integrado no Departamento de Organização e Gestão dos Estabelecimentos de Ensino Básico e Secundário (abreviadamente DOGEEBS), competindo-lhe assegurar o acompanhamento dos projetos que lhe forem atribuídos por deliberação do Conselho Diretivo do IGeFE, e sendo dirigido por um coordenador, cargo de direção intermédia de 2.º grau.
 
-3 - É designada, por urgente conveniência de serviço, Rita Maria Lopes de Sousa e Sereno para o exercício do cargo de coordenadora NPeQ, em regime de substituição.
+3 - É designada, por urgente conveniência de serviço, [nome] para o exercício do cargo de coordenadora NPeQ, em regime de substituição.
 
 4 - A ora designada possui currículo académico e profissional que evidencia o perfil adequado e demonstrativo de aptidão e da experiência profissional necessárias para o desempenho do cargo em que é investida, e cuja nota curricular se anexa ao presente despacho.
 
@@ -138,30 +140,6 @@ Assim, ao abrigo e no cumprimento do disposto no artigo 21.º da [Lei n.º 3/200
 
 Nota curricular
 
-Rita Maria Lopes de Sousa e Sereno
-
-I - Habilitações Académicas:
-
-Licenciatura em Gestão de Recursos Humanos pela Escola Superior de Ciências Empresariais, do Instituto Politécnico de Setúbal; Pós-graduação em Gestores da Formação para a Administração Local e Pós-Graduação em Segurança e Higiene no Trabalho, ambas pela Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
-
-II - Formação Profissional:
-
-Certificado de Aptidão Profissional, pelo Instituto de Emprego e Formação Profissional; FORGEP - Programa de Formação em Gestão Pública, promovido pelo INA - Instituto Nacional de Administração. Auditora interna da qualidade, pela APCER. Participação em vários seminários, webinars e conferências em matérias relacionadas com a administração pública.
-
-III - Percurso e Experiência Profissional:
-
-Técnica Superior no Departamento de Sistemas e Tecnologias de Informação do Instituto de Gestão Financeira da Educação, I. P. (desde 2020);
-
-Consultora e formadora na Escola Profissional de Setúbal para a certificação do sistema certificado e acompanhamento do processo de auditoria de certificação, no âmbito da NP EN ISO 9001 - Gestão da Qualidade;
-
-Chefe de Divisão do Gabinete de Planeamento, Avaliação e Qualidade da Universidade Aberta (2014-2020);
-
-Chefe de equipa da área operativa de auditoria e desenvolvimento do Gabinete de Desenvolvimento Estratégico e Relações Internacionais da Universidade Aberta, cargo equiparado a direção intermédia de 2.º grau (2010-2014);
-
-Chefe de equipa da área operativa de recursos humanos dos Serviços Operacionais e Financeiros da Universidade Aberta, cargo equiparado a direção intermédia de 2.º grau, em regime de acumulação de funções (de 2010 a 2011);
-
-Formadora de diversas ações nomeadamente no âmbito do Sistema de Gestão da Qualidade e Norma Internacional 9001;
-
-Técnica Superior de Gestão de Recursos Humanos da Junta de Freguesia de S. Sebastião - Setúbal (2002-2010), tendo exercido funções de Coordenadora do Setor Administrativo e Coordenadora do Setor de Equipamentos e Requalificação do Espaço Público (2010).
+[…]
 
 315382632

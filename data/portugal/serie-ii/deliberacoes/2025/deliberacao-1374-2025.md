@@ -4,8 +4,7 @@ id: pt:dre:942959423:por
 title: Deliberação n.º 1374/2025
 short_title: null
 summary: Nomeação em regime de comissão de serviço para o cargo de diretor do serviço de ambulatório médico da Unidade Local
-  de Saúde de Barcelos/Esposende, E. P. E., da médica especialista de otorrinolaringologia Dr.ª Cláudia Filipa Beco Pinto
-  Reis.
+  de Saúde de Barcelos/Esposende, E. P. E., da médica especialista de otorrinolaringologia Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Deliberação n.º 1374/2025
 
-Após homologação por deliberação do Conselho de Administração da Unidade local de Saúde de Barcelos/Esposende, E. P. E., datada de 09/10/2025, sob proposta da comissão de análise designada para o efeito, torna-se público que foi concluído o processo de recrutamento para o cargo de diretor do serviço de ambulatório médico, aberto pelo [Aviso n.º 20833/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/20833-2025-932716819), publicado no Diário da República, 2.ª série, n.º 159, de 20 de agosto, tendo sido nomeada a Dr.ª Cláudia Filipa Beco Pinto Reis, diretora do serviço de Ambulatório Médico, em regime de comissão de serviço, com efeitos a 1 de novembro de 2025.
+Após homologação por deliberação do Conselho de Administração da Unidade local de Saúde de Barcelos/Esposende, E. P. E., datada de 09/10/2025, sob proposta da comissão de análise designada para o efeito, torna-se público que foi concluído o processo de recrutamento para o cargo de diretor do serviço de ambulatório médico, aberto pelo [Aviso n.º 20833/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/20833-2025-932716819), publicado no Diário da República, 2.ª série, n.º 159, de 20 de agosto, tendo sido nomeada a Dr.ª [nome], diretora do serviço de Ambulatório Médico, em regime de comissão de serviço, com efeitos a 1 de novembro de 2025.
 
 23 de outubro de 2025. - O Presidente do Conselho de Administração, Tiago Jorge Carvalho Gonçalves.
 

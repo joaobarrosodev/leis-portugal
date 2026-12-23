@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 2140/2000 - AP
 
-Deliberação n.º 2140/2000 - AP. - Por deliberação do conselho de administração de 24 de Outubro de 2000 do Hospital Garcia de Orta, foi a assistente administrativa especialista Maria Carmo Santos Resgate Gomes Sousa Martins, do quadro de pessoal deste Hospital, nomeada, em regime de substituição, chefe de secção, com efeitos a partir de 24 de Outubro de 2000, ao abrigo das disposições dos n.os 1 e 2 do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, conjugado com o disposto no artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, aplicável por força do n.º 2 do artigo 23.º do diploma acima citado. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 2140/2000 - AP. - Por deliberação do conselho de administração de 24 de Outubro de 2000 do Hospital Garcia de Orta, foi a assistente administrativa especialista [nome], do quadro de pessoal deste Hospital, nomeada, em regime de substituição, chefe de secção, com efeitos a partir de 24 de Outubro de 2000, ao abrigo das disposições dos n.os 1 e 2 do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, conjugado com o disposto no artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, aplicável por força do n.º 2 do artigo 23.º do diploma acima citado. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Novembro de 2000. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

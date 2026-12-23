@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3228886:por
 title: Declaração n.º 350/2008
 short_title: null
-summary: Punição aplicada ao militar da GNR sargento-ajudante n.º 1801092, José Carlos Nunes, da Brigada Territorial n.º 5
+summary: Punição aplicada ao militar da GNR sargento-ajudante n.º [número], [nome], da Brigada Territorial n.º 5
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por despacho de SS. Ex.ª o Secretário de Estado da Administração Interna, de 23 de Setembro de 2008.
 
-Foi punido com a pena disciplinar de Separação de Serviço, por violação do n.º 2, alínea a) do artigo 9.º, do n.º 2, alínea a) do artigo 11.º, dos n.º s 1 e 2, alíneas b) e i) do artigo 12.º, dos n.º s 1 e 2, alíneas a) e j) do artigo 13.º, dos n.º s 1 e 2, alíneas a) e m), do artigo 14.º, e n.º s 1 e 2, alínea a) do artigo 17.º, todos do RDGNR, o Sargento-Ajudante n.º 1801092 - José Carlos Nunes, da Brigada Territorial n.º 5, da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
+Foi punido com a pena disciplinar de Separação de Serviço, por violação do n.º 2, alínea a) do artigo 9.º, do n.º 2, alínea a) do artigo 11.º, dos n.º s 1 e 2, alíneas b) e i) do artigo 12.º, dos n.º s 1 e 2, alíneas a) e j) do artigo 13.º, dos n.º s 1 e 2, alíneas a) e m), do artigo 14.º, e n.º s 1 e 2, alínea a) do artigo 17.º, todos do RDGNR, o Sargento-Ajudante n.º [número] - [nome], da Brigada Territorial n.º 5, da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
 
 7 de Outubro de 2008. - O Chefe do Estado-Maior, em substituição, Fernando dos Santos Afonso, COR INF.

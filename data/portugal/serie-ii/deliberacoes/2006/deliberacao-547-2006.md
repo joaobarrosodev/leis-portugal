@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Celebrar contratos de seguro;
 
 Autorizar a venda de produtos próprios, fixando os respectivos preços.
 
-2 - O conselho de gestão delibera delegar no vice-presidente, licenciado Luís Filipe Paulo Brandão, as seguintes competências:
+2 - O conselho de gestão delibera delegar no vice-presidente, licenciado [nome], as seguintes competências:
 
 Autorizar despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços, até ao limite de Euro 49 000, e o respectivo pagamento;
 
 Autorizar a concessão de apoios financeiros a destinatários da acção do Instituto e suas famílias e a outras entidades que cooperam na prossecução das suas atribuições, até ao limite de Euro 5000.
 
-3 - O conselho de gestão delibera delegar nos directores regionais do Norte, Centro, Lisboa e Vale do Tejo e Sul, respectivamente licenciados Telmo Manuel Medeiros Pinto, Maria João Serra Caetano Laborinho Lúcio, Margarida Lamy Aguilar Pimenta e João Filipe Castelo Branco Cunha, as seguintes competências:
+3 - O conselho de gestão delibera delegar nos directores regionais do Norte, Centro, Lisboa e Vale do Tejo e Sul, respectivamente licenciados [nome], [nome], [nome], as seguintes competências:
 
 Autorizar despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços, até ao limite de Euro 24 900;
 
@@ -122,7 +124,7 @@ Autorizar as despesas com a actualização de contratos de arrendamento quando t
 
 4 - As competências anteriores são não são subdelegáveis.
 
-5 - O conselho de gestão delibera, ainda, subdelegar na presidente do Instituto de Reinserção Social, licenciada Leonor do Rosário Mesquita Furtado, e, nas suas ausências e impedimentos, no seu substituto legal, no vice-presidente, licenciado Luís Filipe Paulo Brandão, nos termos do disposto no n.º 3 do despacho n.º 2360/2006 (2.ª série), do Secretário de Estado Adjunto e da Justiça, publicado no Diário da República, 2.ª série, n.º 21, de 30 de Janeiro de 2006, as seguintes competências:
+5 - O conselho de gestão delibera, ainda, subdelegar na presidente do Instituto de Reinserção Social, licenciada Leonor do Rosário Mesquita Furtado, e, nas suas ausências e impedimentos, no seu substituto legal, no vice-presidente, licenciado [nome], nos termos do disposto no n.º 3 do despacho n.º 2360/2006 (2.ª série), do Secretário de Estado Adjunto e da Justiça, publicado no Diário da República, 2.ª série, n.º 21, de 30 de Janeiro de 2006, as seguintes competências:
 
 Autorizar despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços, até ao limite de Euro 500 000;
 
@@ -132,6 +134,6 @@ Conceder adiantamentos a empreiteiros de obras públicas, nos termos do disposto
 
 6 - A presente deliberação produz efeitos a partir de 1 de Fevereiro de 2006, ficando ratificados todos ao actos praticados pelos delegados vice-presidente e director regional do Sul e subdelegada, desde 6 de Janeiro próximo passado.
 
-Ficam ainda ratificados os actos praticados pelo licenciado José Joaquim Antunes Fernandes, na qualidade de director regional do Centro, de 6 a 31 de Janeiro de 2006, bem como os praticados, no mesmo período, pelos directores de departamento de Coordenação e Apoio Técnico, licenciados Fernando Mariz Dias Ferreira e Isabel Leontina Figueiredo Antunes Carvalho, enquanto substitutos dos directores regionais, nos termos do n.º 3 do artigo 26.º do [Decreto-Lei n.º 204-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-a-2001-278882), de 26 de Julho.
+Ficam ainda ratificados os actos praticados pelo licenciado [nome], na qualidade de director regional do Centro, de 6 a 31 de Janeiro de 2006, bem como os praticados, no mesmo período, pelos directores de departamento de Coordenação e Apoio Técnico, licenciados [nome], enquanto substitutos dos directores regionais, nos termos do n.º 3 do artigo 26.º do [Decreto-Lei n.º 204-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-a-2001-278882), de 26 de Julho.
 
-1 de Março de 2006. - O Conselho de Gestão: Leonor do Rosário Mesquita Furtado, presidente - Luís Filipe Paulo Brandão, vice-presidente - Manuel Branco Mendes, vice-presidente - José Ricardo Nunes, vice-presidente - Afonso Nunes Pereira Assis, director do DGFP.
+1 de Março de 2006. - O Conselho de Gestão: Leonor do Rosário Mesquita Furtado, presidente - Luís Filipe Paulo Brandão, vice-presidente - Manuel Branco Mendes, vice-presidente - José Ricardo Nunes, vice-presidente - [nome], director do DGFP.

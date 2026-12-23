@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -434,7 +436,7 @@ Maria da Piedade Lima Lalanda Gonçalves Mano, Secretária Regional da Solidarie
 
 Pela Associação Sindical:
 
-Orivaldo Manuel Bettencourt Costa Chaves, na qualidade de mandatário do SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+[nome], na qualidade de mandatário do SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 6 de junho de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 84/2014, a fls. 19 do Livro n.º 1.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:992606:por
 title: Deliberação n.º 726/2009
 short_title: null
-summary: Licença sem remuneração - Dr.ª Rosa Manuela Quelhas da Cruz Martins Ferreira
+summary: Licença sem remuneração - Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração, de 27 de Fevereiro de 2009:
 
-Rosa Manuela Quelhas da Cruz Martins Ferreira, interna complementar, do quadro de pessoal deste Hospital - autorizada a passagem à situação de licença sem remuneração pelo período 29 dias, com efeitos a 03 de Março de 2009. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], interna complementar, do quadro de pessoal deste Hospital - autorizada a passagem à situação de licença sem remuneração pelo período 29 dias, com efeitos a 03 de Março de 2009. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Março de 2009. - A Vogal Executiva, Margarida Madalena Martins França.

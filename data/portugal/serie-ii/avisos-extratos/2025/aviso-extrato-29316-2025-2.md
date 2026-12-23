@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,13 +103,13 @@ validation:
 
 Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que, no uso dos poderes que a lei me confere e no exercício das competências que me foram delegadas pelo Conselho de Administração, em reunião de 7 de novembro de 2025, bem como pelos artigos 44.º a 50.º e do artigo 159.º, todos do Código do Procedimento Administrativo, aprovado em Anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delego, por Despacho n.º 14/2025, sem prejuízo das competências próprias dos dirigentes, constantes do artigo 15.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, na redação vigente, das competências definidas no Regulamento Orgânico e Funcional dos Serviços Municipalizados da Nazaré:
 
-No Chefe da Unidade Administrativa e Financeira: Claúdio Jaime Bastos Varela;
+No Chefe da Unidade Administrativa e Financeira: [nome];
 
-No Chefe da Unidade das Águas: Tiago Carreira Pimpão;
+No Chefe da Unidade das Águas: [nome];
 
-No Chefe da Unidade de Resíduos e Sólidos Urbanos: Ana Filipa Teixeira da Silva;
+No Chefe da Unidade de Resíduos e Sólidos Urbanos: [nome];
 
-No Chefe da Unidade dos Transportes: Ana Maria Bernardino da Fonseca dos Santos.
+No Chefe da Unidade dos Transportes: [nome].
 
 O exercício das seguintes competências, relativamente aos trabalhadores inseridos nas respetivas unidades orgânicas:
 
@@ -135,13 +137,13 @@ Nomeação de Substitutos Legais:
 
 Mais se determina que, na falta ou impedimento dos supra identificados Chefes de Unidade, as competências previstas no presente despacho e as inerentes às respetivas Chefias de Unidade, serão exercidas pelos seguintes trabalhadores:
 
-Na Unidade Administrativa e Financeira: a Técnica Superior, Mafalda Sofia Conde Silva Figueiredo;
+Na Unidade Administrativa e Financeira: a Técnica Superior, [nome];
 
-Na Unidade de Águas: a Chefe de Unidade, Ana Filipa Teixeira da Silva;
+Na Unidade de Águas: a Chefe de Unidade, [nome];
 
-Na Unidade de Transportes: o Técnico Superior, Tiago Carreira Pimpão;
+Na Unidade de Transportes: o Técnico Superior, [nome];
 
-Na Unidade de Transportes: o Técnico Superior, Tiago Carreira Pimpão;
+Na Unidade de Transportes: o Técnico Superior, [nome];
 
 Disposições Finais:
 

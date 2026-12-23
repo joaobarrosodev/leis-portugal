@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Centro Hospitalar de Setúbal, E. P. E.
 
 Centro Hospitalar do Algarve, E. P. E.
 
-Unidades de Saúde Privadas da José de Mello Saúde - CUF
+Unidades de Saúde Privadas da [nome] - CUF
 
 Hospital da Cruz Vermelha Portuguesa
 
@@ -129,7 +131,7 @@ Hospital da Ordem Terceira Chiado
 
 Instituto Português de Oncologia de Lisboa, Francisco Gentil, E. P. E.
 
-Fundação António Silva Leal - IPSS
+Fundação [nome] - IPSS
 
 Hospital das Forças Armadas
 

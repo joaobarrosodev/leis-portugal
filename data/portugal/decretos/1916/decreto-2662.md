@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2662-1916-258764
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2662-1916-258764
+  content_url: https://files.diariodarepublica.pt/1s/1916/10/20100/09290929.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:13:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15a8bc7fed9ea47eb815eaf231d191af71f10e8b07b778b98788c3e4cd76e695
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:13:30Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2662
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/20100/09290929.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/20100/09290929.pdf)
+
+Atendendo ao que me representaram os Ministros do Interior, da Justiça, das Finanças e da Guerra, e considerando que pelo artigo 2.º do decreto-lei de 81 de Dezembro de 1910: «o Estado poderá, sem prejuízo de quaisquer direitos que venham a ser reconhecidos a terceiros, o como legítimo possuidor de boa té dos bens (que eram ocupados pelos jesuítas ou por quaisquer congregações), dar-lhes desde já a aplicação de utilidade pública que entender conveniente e que melhor se conformar com a natureza dos mesmos bens», e tendo em vista as crescentes necessidades de hespitalização, detorminadas pela participação do exército português na guerra europeia e colonial:
+
+Hei por bem decretar 0 seguinte:
+
+Artigo 1.º O edificio chamado Colégio de Campolide, compreendendo todas as suas dependêneias, é concedido, a título precário, à Comissão de Hospitalização da Cru. zada das Mulheres Portuguesas, para nele fundar emanter um serviço autónomo de assistência médiea e eirárgica a benefício dos mobilizados por motivo da guerra e suas famílias.
+
+§ único. Anexo a Este serviço será organizado um curso de enfermagem sob o patrocínio da comissão de enfermagem da mesma Cruzada,
+
+Art. 2.º Os regulamentos gerais do novo Instituto Clinico e do eurso de enfermagem serão submetidos à aprovação do Govêrno pelo Ministério da Guerra.
+
+Art. 3.º Ficam revogadas as disposições em contrário.
+
+Os Ministros do Interior, da Justiça, das Finanças é da Guerra assim o tenham entendido e façam executar. Paços do Govêrno ja República, 3 de Outubro de 1916, — BerNaRDINO MACHADO — Brás Mousinho de Albuquerque — Luis de Mesquita Curralho — Afonso Costa — José Mendes Ribeiro Norton de Matos.

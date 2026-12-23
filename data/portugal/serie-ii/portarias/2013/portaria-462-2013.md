@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:880811:por
 title: Portaria n.º 462/2013
 short_title: null
-summary: Promoção ao posto imediato do CAP TMMT José Figueiredo
+summary: Promoção ao posto imediato do CAP TMMT [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais TMMT
 
 Major:
 
-CAP TMMT Q 045071-F, José Valentim Rosa Figueiredo - BA6
+CAP TMMT Q [número], [nome] - BA6
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TMMT 073857-D João Paulo Marques da Cunha e Silva, ocorrida em 2 de janeiro de 2013.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TMMT [número] [nome], ocorrida em 2 de janeiro de 2013.
 
 Conta a antiguidade desde 2 de janeiro de 2013.
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação da presente po
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207069302

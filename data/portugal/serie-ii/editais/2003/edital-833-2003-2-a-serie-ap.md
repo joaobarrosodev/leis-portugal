@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Torna público a Tabela de Taxas e Licenças aprovadas pela Junta de Freguesia e
 
 Para constar, se lavrou o presente edital, que vai ser afixado nos lugares públicos do costume.
 
-E eu, António Manuel da Silva Costa, secretário desta Junta o subscrevi.
+E eu, [nome], secretário desta Junta o subscrevi.
 
 23 de Setembro de 2003. - O Presidente da Junta, João Manuel Alves Gralha.
 

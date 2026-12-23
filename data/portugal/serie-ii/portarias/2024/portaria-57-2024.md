@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836630781:por
 title: Portaria n.º 57/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª Ana Sofia Ramos dos Santos
+summary: Louva e concede a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 57/2024
 
-Louvo a Dr.ª Ana Sofia Ramos dos Santos pelas elevadas qualidades profissionais e pessoais demonstradas no desempenho das funções de adjunta do meu Gabinete. A Dr.ª Ana Sofia Santos revelou sempre uma enorme proatividade e um apurado sentido de serviço público no modo como desempenhou as desafiantes funções que lhe foram incumbidas, sendo o seu dinamismo, dedicação, zelo, aptidão e competência especialmente dignos de relevo.
+Louvo a Dr.ª [nome] pelas elevadas qualidades profissionais e pessoais demonstradas no desempenho das funções de adjunta do meu Gabinete. A Dr.ª [nome] revelou sempre uma enorme proatividade e um apurado sentido de serviço público no modo como desempenhou as desafiantes funções que lhe foram incumbidas, sendo o seu dinamismo, dedicação, zelo, aptidão e competência especialmente dignos de relevo.
 
 Ao longo do seu percurso enquanto adjunta no meu Gabinete, demonstrou possuir um superior espírito de missão no exemplar cumprimento das suas tarefas, o que ficou bem retratado na ligação à Assembleia da República em todas as matérias relacionadas com a defesa nacional, incluindo o acompanhamento e preparação dos contributos para audições na Comissão de Defesa Nacional, Plenário e Debates quinzenais, bem como os desenvolvimentos políticos na Assembleia da República, Governo, Regiões Autónomas e autarquias. Possuidora de elevados dotes de caráter, pragmatismo e uma extraordinária capacidade de análise, revelou proficiência em áreas tão complexas e sensíveis como é o caso da Política para os Antigos Combatentes, em cujo âmbito soube desenvolver uma profícua ligação com as entidades relevantes e apoiar diversas iniciativas importantes neste âmbito.
 
@@ -94,11 +96,11 @@ A sua compreensão transversal das múltiplas áreas da defesa nacional e das Fo
 
 O seu elevado profissionalismo, cuidado e atenção ao detalhe foram decisivos no reforço do Plano de Ação para Apoio aos Deficientes Militares e no processo que levou à criação do Sistema de Atribuição de Produtos de Apoio a Deficientes Militares.
 
-Em todas estas incumbências, a Dr.ª Ana Sofia Santos demonstrou uma extraordinária capacidade de trabalho, elevado sentido de dever e competência profissional, assegurando um relacionamento institucional profícuo, em particular com as várias entidades envolvidas, o que muito contribuiu para que fossem alcançados os objetivos propostos.
+Em todas estas incumbências, a Dr.ª [nome] demonstrou uma extraordinária capacidade de trabalho, elevado sentido de dever e competência profissional, assegurando um relacionamento institucional profícuo, em particular com as várias entidades envolvidas, o que muito contribuiu para que fossem alcançados os objetivos propostos.
 
-Pelas razões enunciadas, é da mais elementar justiça louvar a Dr.ª Ana Sofia Santos, manifestando o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções, que contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões enunciadas, é da mais elementar justiça louvar a Dr.ª [nome], manifestando o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções, que contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª Ana Sofia Ramos dos Santos.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª [nome].
 
 22 de dezembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

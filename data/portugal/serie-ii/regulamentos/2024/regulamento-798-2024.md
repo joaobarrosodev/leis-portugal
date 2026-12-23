@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -508,7 +510,7 @@ com - Custos operacionais e de manutenção dos espaços.
 
 3 - O período noturno é compreendido entre as 20:00 horas e as 24:00 horas.
 
-4 - A cedência da Escolinha do Cruzeiro e da Sala de Calvilhe é feita entre as 9:00 horas e as 23:00 horas, do mesmo dia.
+4 - A cedência da [nome] é feita entre as 9:00 horas e as 23:00 horas, do mesmo dia.
 
 5 - Na Escolinha do Cruzeiro não pode ser colocado, por entidades externas, ou pela pessoa que arrenda o espaço, insufláveis ou outros equipamentos de diversão.
 

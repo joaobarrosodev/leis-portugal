@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,9 +132,9 @@ Assembleia Municipal de Tomar
 
 Deliberação
 
-"Entrando no Ponto Dois da Ordem de Trabalhos - Discussão e votação da Deliberação de Câmara tomada em reunião de 15.04.2011, sobre o "Plano de Pormenor dos Pegões - Empreendimento Turístico e Campo de Golfe", ao abrigo do n.º 8, do Artigo 77.º, e do n.º 1, do Artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na actual redacção, o Senhor Presidente da Assembleia Municipal em exercício abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: Maria Graciete da Purificação Reis Henriques Honrado, do Partido Social Democrata; Anabela Gaspar de Freitas, do Partido Socialista; João Manuel Pimenta Henriques Simões, dos Independentes por Tomar; Deputado Municipal não inscrito António Antunes da Cruz; António Augusto Brito Costa, do Partido Social Democrata; Paulo Jorge da Encarnação Silva Bacelar de Macedo, da Coligação Democrática Unitária; Paulo Alexandre Martins Mendes, do Bloco de Esquerda; António Herculano Gonçalves, do CDS/Partido Popular; Presidente da Câmara Municipal de Tomar; João Manuel Pimenta Henriques Simões, dos Independentes por Tomar (2.ª intervenção); José Pedro Gomes Correia de Vasconcelos, dos Independentes por Tomar; Anabela Gaspar de Freitas, do Partido Socialista (2.ª intervenção); José Pedro Gomes Correia de Vasconcelos, dos Independentes por Tomar, (2.ª intervenção); Presidente da Câmara Municipal de Tomar (2.ª intervenção); Deputado Municipal não inscrito António Antunes da Cruz (2.ª intervenção); João Manuel Pimenta Henriques Simões, dos Independentes por Tomar (3.ª intervenção) e Presidente da Câmara Municipal de Tomar (3.ª intervenção).
+"Entrando no Ponto Dois da Ordem de Trabalhos - Discussão e votação da Deliberação de Câmara tomada em reunião de 15.04.2011, sobre o "Plano de Pormenor dos Pegões - Empreendimento Turístico e Campo de Golfe", ao abrigo do n.º 8, do Artigo 77.º, e do n.º 1, do Artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na actual redacção, o Senhor Presidente da Assembleia Municipal em exercício abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: [nome], do Partido Social Democrata; [nome], do Partido Socialista; [nome], dos Independentes por Tomar; Deputado Municipal não inscrito [nome]; [nome], do Partido Social Democrata; [nome], da Coligação Democrática Unitária; [nome], do Bloco de Esquerda; [nome], do CDS/Partido Popular; Presidente da Câmara Municipal de Tomar; [nome], dos Independentes por Tomar (2.ª intervenção); [nome], dos Independentes por Tomar; [nome], do Partido Socialista (2.ª intervenção); [nome], dos Independentes por Tomar, (2.ª intervenção); Presidente da Câmara Municipal de Tomar (2.ª intervenção); Deputado Municipal não inscrito [nome] (2.ª intervenção); [nome], dos Independentes por Tomar (3.ª intervenção) e Presidente da Câmara Municipal de Tomar (3.ª intervenção).
 
-O Senhor Deputado Municipal António Augusto Brito Costa, do Partido Social Democrata, apresentou uma Proposta para que conste na deliberação, do seguinte teor: "De acordo com o n.º 3 do artigo 25.º do RJIGT: A planta de implantação e o regulamento do Plano de Pormenor dos Pegões, alteram e revogam a planta de ordenamento e o regulamento do Plano Director Municipal de Tomar, nos termos seguintes:
+O Senhor Deputado Municipal [nome], do Partido Social Democrata, apresentou uma Proposta para que conste na deliberação, do seguinte teor: "De acordo com o n.º 3 do artigo 25.º do RJIGT: A planta de implantação e o regulamento do Plano de Pormenor dos Pegões, alteram e revogam a planta de ordenamento e o regulamento do Plano Director Municipal de Tomar, nos termos seguintes:
 
 a) A área de intervenção é qualificada como «espaço de ocupação turística», ficando sujeita às disposições do Plano;
 
@@ -140,13 +142,13 @@ b) O Plano, na sua área de intervenção, revoga a qualificação do solo const
 
 Não havendo mais inscrições, o Senhor Presidente da Assembleia Municipal em exercício passou à votação a deliberação de Câmara, incluindo a Proposta apresentada, tendo sido aprovada com trinta e um votos a favor do Partido Social Democrata, Partido Socialista, Independentes por Tomar e CDS/Partido Popular, um voto contra do Senhor Deputado Municipal não inscrito e três abstenções da Coligação Democrática Unitária e Bloco de Esquerda.
 
-O Senhor Deputado Municipal não inscrito António Antunes da Cruz, apresentou uma Declaração de Voto do seguinte teor: "Declaração de Voto - António Antunes da Cruz, na qualidade de membro não inscrito da Assembleia Municipal de Tomar, na 2.ª Sessão Ordinária realizada no dia 29 de Abril de 2011, decidiu no ponto 2 da Ordem de Trabalhos - Plano de Pormenor dos Pegões - Empreendimento Turístico e Campo de Golfe - tendo em conta que:
+O Senhor Deputado Municipal não inscrito [nome], apresentou uma Declaração de Voto do seguinte teor: "Declaração de Voto - [nome], na qualidade de membro não inscrito da Assembleia Municipal de Tomar, na 2.ª Sessão Ordinária realizada no dia 29 de Abril de 2011, decidiu no ponto 2 da Ordem de Trabalhos - Plano de Pormenor dos Pegões - Empreendimento Turístico e Campo de Golfe - tendo em conta que:
 
 O processo presente a discussão e votação desta Assembleia Municipal, se encontra insuficientemente instruído no que concerne aos previsíveis investimentos do erário municipal, tendente a viabilizar o projecto de iniciativa privada e especificamente por não aludir em momento algum a contrapartidas a favor do Município nem estar espelhada minimamente a planificação quanto a infraestruturas básicas (abastecimento de água pública e domiciliária, saneamento básico, recolha de lixos domésticos e industriais, telecomunicações, iluminação pública e doméstica, acessos, transportes, entre outros);
 
 Lamentar que encontrando-se a discussão e votação o aludido Plano de Pormenor, o Município através dos seus legítimos representantes, ainda não tenham submetido à apreciação, discussão e votação a definição de relevante interesse Concelhio este Empreendimento.
 
-Pelo que declara para a acta os fundamentos e a sua decisão de votar contra. - Tomar, 29 de Abril de 2011. António Antunes da Cruz".
+Pelo que declara para a acta os fundamentos e a sua decisão de votar contra. - Tomar, 29 de Abril de 2011. [nome]".
 
 Esta Deliberação foi tomada em minuta.
 

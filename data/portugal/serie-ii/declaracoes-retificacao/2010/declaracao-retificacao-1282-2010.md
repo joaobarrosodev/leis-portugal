@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1451340:por
 title: Declaração de Rectificação n.º 1282/2010
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 9966/2010 relativo à escrivã auxiliar Margarida Isabel Barbosa Louro Sequeira
+summary: Rectifica o despacho (extracto) n.º 9966/2010 relativo à escrivã auxiliar [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1282/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 113, de 14 de Junho de 2010, o despacho (extracto) n.º 9966/2010, a p. 32318, rectifica-se que onde se lê «Margarida Isabel Barbosa Louro, Escrivã Auxiliar» deve ler-se «Margarida Isabel Barbosa Louro Sequeira, escrivã auxiliar»
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 113, de 14 de Junho de 2010, o despacho (extracto) n.º 9966/2010, a p. [número], rectifica-se que onde se lê «[nome], Escrivã Auxiliar» deve ler-se «[nome], escrivã auxiliar»
 
 14 de Junho de 2010. - A Directora de Serviços, Helena Almeida.
 

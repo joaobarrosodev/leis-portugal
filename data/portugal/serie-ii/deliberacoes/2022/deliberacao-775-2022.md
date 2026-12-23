@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ f) Prestar apoio técnico, bem como disponibilizar informação respeitante à a
 
 g) Estabelecer orientações a nível nacional para o mercado voluntário de carbono e acompanhar o seu desenvolvimento.
 
-5 - Proceder à designação, em regime de substituição, como dirigente intermédia de 2.º grau da mestre Joana Helena Gírio Veloso, técnica superior do mapa de pessoal da APA, IP, no cargo de Chefe da Divisão de Mitigação e Mercados de Carbono (DMMC), do Departamento de Alterações Climáticas (DCLIMA), considerando que a designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
+5 - Proceder à designação, em regime de substituição, como dirigente intermédia de 2.º grau da mestre [nome], técnica superior do mapa de pessoal da APA, IP, no cargo de Chefe da Divisão de Mitigação e Mercados de Carbono (DMMC), do Departamento de Alterações Climáticas (DCLIMA), considerando que a designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
 
 6 - Determinar a afetação à Divisão de Mitigação e Mercados de Carbono (DMMC) dos trabalhadores identificados na Tabela anexa à presente e que da mesma faz parte integrante.
 
@@ -188,40 +190,6 @@ g) Estabelecer orientações a nível nacional para o mercado voluntário de car
 
 Nota curricular
 
-Dados pessoais
-
-Nome: Joana Helena Gírio Veloso
-
-Data de nascimento: 20 de abril de 1981
-
-Nacionalidade: Portuguesa
-
-Habilitações académicas
-
-Mestrado em Engenharia do Ambiente, pelo Instituto Superior Técnico (IST) - Universidade Técnica de Lisboa, concluído em 2007;
-
-Licenciatura em Ciências de Engenharia - Engenharia do Ambiente, pelo Instituto Superior Técnico (IST) - Universidade Técnica de Lisboa, concluída em 2007
-
-Formação profissional relevante
-
-Formação de Preparação da Presidência Portuguesa na UE, pelo Centro de Formação do MNE/Instituto Diplomático, 2020
-
-Estágio ERASMUS for national civil servants, na DG CLIMA e noutras instituições da União Europeia em Bruxelas e Luxemburgo, junho de 2014
-
-Curso de Estudos Avançados em Gestão Pública (CEAGP), pela Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas, concluído em 2013
-
-Atividade profissional
-
-Desde fevereiro de 2020: coordenadora das áreas de mitigação e mercados de carbono do Departamento de Alterações Climáticas da APA liderando e orientando as equipas de mitigação e do comércio europeu de licenças de emissão em estreita colaboração com o Diretor do Departamento de Alterações Climáticas; acompanhamento e coordenação da posição nacional no âmbito do pacote FIT for 55 %; acompanhamento e elaboração dos avisos PRR referentes à medida C11 descarbonização da indústria; coordenação do grupo de peritos da União Europeia relativo a Mecanismos de Mercado (IG MEX) durante a Presidência Portuguesa do Conselho da União Europeia (1.º semestre 2021).
-
-2017-2020: técnica do Departamento de Alterações Climáticas, na área da mitigação às alterações climáticas, responsável pelo acompanhamento da implementação de políticas nacionais e comunitárias de mitigação, com destaque para a elaboração do Roteiro para a Neutralidade Carbónica (RNC2050) e do Plano Nacional Energia Clima (PNEC2030); responsável pela elaboração dos reportes à Comissão Europeia e à UNFCCC no âmbito das Políticas e Medidas e Projeções de emissões de gases com efeito de estufa; representante nacional no Comité das Alterações Climáticas (CCC) e respetivo Working Groups 2 da Comissão Europeia e representante Clima no Comité da União da Energia e Ação Climática; acompanhamento dos Regulamentos relativos às emissões CO2 dos veículos ligeiros e veículos pesados, Diretiva Qualidade dos Combustíveis.
-
-2007-2017: técnica do Departamento de Alterações Climáticas, na área do regime do Comércio Europeu de Licenças de Emissão (CELE), colaborando na sua implementação em Portugal e na negociação Comunitária deste dossiê; representante nacional no Comité das Alterações Climáticas (CCC) e respetivo Working Group 3 da Comissão Europeia e diversos Grupos de Trabalho Técnicos Comunitários, designadamente, Benchmark e Monitorização e Comunicação de Emissões; acompanhamento da aplicação do regime CELE aos setores da Pasta e Papel, Cimentos e Cal, bem como algumas instalações do setor Cerâmico, Químico e Energia, através da emissão e atualização de Títulos de Emissão de Gases com Efeito de Estufa (TEGEE), análise de Relatórios de Emissões Anuais (REA), análise de dados de atividade e atribuição de Licenças de Emissão; preparação de legislação, nomeadamente, revisão do [Decreto-Lei n.º 93/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2010-333859), de 27 de julho (Diploma CELE Aviação) e do [Decreto-Lei n.º 38/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892), de 15 de março (Diploma CELE); formadora nos encontros de verificadores CELE bem como em workshops direcionados para os operadores.
-
-2006-2007: bolseira de Investigação Científica - Projeto IST/INR (Institutos Nacional dos Resíduos) - processamento de informação sobre resíduos e resposta a dúvidas de operadores; acompanhamento da criação do Sistema Integrado de Registo Eletrónico de Resíduos (SIRER).
-
-Tabela de afetação de trabalhadores a que se refere o Ponto 6 da presente Deliberação
-
-[(ver documento original)](https://files.diariodarepublica.pt/2s/2022/07/130000000/0022500228.pdf)
+[…]](https://files.diariodarepublica.pt/2s/2022/07/130000000/0022500228.pdf)
 
 315451596

@@ -4,7 +4,7 @@ id: pt:dre:513375:por
 title: Decreto n.º 7508
 short_title: null
 summary: Decreto n.º 7508, comutando a pena de demissão de secretário da administração do concelho de Guimarães, imposta a
-  Manuel de Freitas Aguiar, na de aposentação do mesmo lugar com 50 por cento do seu vencimento
+  [nome], na de aposentação do mesmo lugar com 50 por cento do seu vencimento
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

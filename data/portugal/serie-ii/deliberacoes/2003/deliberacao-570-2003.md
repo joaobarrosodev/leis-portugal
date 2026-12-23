@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 570/2003. - Por deliberação do conselho de administração 
 
 Autorizadas as designações dos seguintes adjuntos da enfermeira-directora, com efeitos a 1 de Fevereiro de 2003:
 
-Ana Maria Ponte Fravica, enfermeira-supervisora.
+[nome], enfermeira-supervisora.
 
-Anabela Abreu Azevedo, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
 31 de Março de 2003. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

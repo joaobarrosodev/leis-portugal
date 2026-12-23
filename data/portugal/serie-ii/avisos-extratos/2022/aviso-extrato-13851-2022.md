@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 13851/2022
 
-Nos termos do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, publicita-se que, reunidas as condições previstas no artigo 99.º-A da Lei Geral de Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, na sua versão atual, foi autorizada a consolidação da mobilidade interna na modalidade intercategorias na categoria de encarregado geral operacional de Gabriel José dos Santos Torcato, ficando posicionado na 2.ª posição remuneratória, nível remuneratório 14, com efeitos a 1 de julho de 2022.
+Nos termos do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, publicita-se que, reunidas as condições previstas no artigo 99.º-A da Lei Geral de Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, na sua versão atual, foi autorizada a consolidação da mobilidade interna na modalidade intercategorias na categoria de encarregado geral operacional de [nome], ficando posicionado na 2.ª posição remuneratória, nível remuneratório 14, com efeitos a 1 de julho de 2022.
 
 4 de julho de 2022. - A Vereadora, Maria João Regalo.
 

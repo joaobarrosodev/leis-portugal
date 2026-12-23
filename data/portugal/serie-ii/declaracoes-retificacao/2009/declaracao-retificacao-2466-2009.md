@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 Mediante declaração da entidade emitente e em virtude de ter sido publicado com inexactidão o despacho (extracto) n.º 4979/2009, no Diário da República, 2.ª série, n.º 29, de 11 de Fevereiro de 2009, a seguir se rectifica que onde se lê:
 
-«Isabel Dias Fernandes, auxiliar administrativo do quadro da Administração Regional de Saúde do Centro, I. P., na situação de mobilidade especial, autorizada a passar a licença extraordinária, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro, pelo período de cinco anos, com início em 8 de Agosto de 2008»
+«[nome], auxiliar administrativo do quadro da Administração Regional de Saúde do Centro, I. P., na situação de mobilidade especial, autorizada a passar a licença extraordinária, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro, pelo período de cinco anos, com início em 8 de Agosto de 2008»
 
 deve ler-se:
 
-«Isabel Dias Fernandes, auxiliar administrativa do quadro da Administração Regional de Saúde do Centro, I. P., na situação de mobilidade especial, autorizada a passar a licença extraordinária, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro, pelo período de cinco anos, com início em 13 de Agosto de 2008»
+«[nome], auxiliar administrativa do quadro da Administração Regional de Saúde do Centro, I. P., na situação de mobilidade especial, autorizada a passar a licença extraordinária, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro, pelo período de cinco anos, com início em 13 de Agosto de 2008»
 
 21 de Setembro de 2009. - O Secretário-Geral, João Nabais.
 

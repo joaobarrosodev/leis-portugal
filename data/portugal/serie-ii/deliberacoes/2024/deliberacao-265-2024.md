@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:853859893:por
 title: Deliberação n.º 265/2024
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Elisabete Maria Rodrigues Mateus no cargo de direção intermédia de
-  1.º grau - diretora do Gabinete de Planeamento e Estratégia
+summary: Renovação da comissão de serviço da licenciada [nome] no cargo de direção intermédia de 1.º grau - diretora do Gabinete
+  de Planeamento e Estratégia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ validation:
 
 # Deliberação n.º 265/2024
 
-A licenciada Elisabete Maria Rodrigues Mateus, foi designada em comissão de serviço, pelo período de 3 anos, no cargo de Diretora do Gabinete de Planeamento e Estratégia, pela Deliberação n.º 62/2028, de 22 de fevereiro, conforme extrato n.º 533/2018, publicado na 2.ª série do Diário da República n.º 81, de 26 de abril, renovada pela Deliberação n.º 251/2020, de 10 de dezembro, conforme extrato n.º 89/2021, publicado na 2.ª série do Diário da República n.º 16, Parte C, de 25 de janeiro.
+A licenciada [nome], foi designada em comissão de serviço, pelo período de 3 anos, no cargo de Diretora do Gabinete de Planeamento e Estratégia, pela Deliberação n.º 62/2028, de 22 de fevereiro, conforme extrato n.º 533/2018, publicado na 2.ª série do Diário da República n.º 81, de 26 de abril, renovada pela Deliberação n.º 251/2020, de 10 de dezembro, conforme extrato n.º 89/2021, publicado na 2.ª série do Diário da República n.º 16, Parte C, de 25 de janeiro.
 
 Nos termos do Estatuto do Pessoal Dirigente, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, bem como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo deliberou, em 14 de dezembro de 2023, renovar a comissão de serviço da licenciada Elisabete Maria Rodrigues Mateus, no cargo de Diretora do Gabinete de Planeamento e Estratégia, pelo período de 3 anos, com efeitos a 22 de fevereiro de 2024.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo deliberou, em 14 de dezembro de 2023, renovar a comissão de serviço da licenciada [nome], no cargo de Diretora do Gabinete de Planeamento e Estratégia, pelo período de 3 anos, com efeitos a 22 de fevereiro de 2024.
 
 9 de fevereiro de 2024. - Pelo Conselho Diretivo, a Presidente, Ana Vasques.
 

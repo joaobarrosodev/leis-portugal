@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ b) Negar provimento ao recurso interposto.
 
 Sem custas.
 
-A Relatora, que participou na sessão por meios telemáticos, atesta os votos de conformidade dos Senhores Conselheiros António José da Ascensão Ramos, José Eduardo Figueiredo Dias, Dora Lucas Neto, e do Senhor Conselheiro Vice-Presidente, Gonçalo de Almeida Ribeiro. Mariana Canotilho
+A Relatora, que participou na sessão por meios telemáticos, atesta os votos de conformidade dos Senhores Conselheiros [nome], [nome], [nome], e do Senhor Conselheiro Vice-Presidente, [nome]. [nome]
 
-Lisboa, 14 de fevereiro de 2024.- Mariana Canotilho.
+Lisboa, 14 de fevereiro de 2024.- [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13451-1927-457864
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13451-1927-457864
+  content_url: https://files.diariodarepublica.pt/1s/1927/04/07400/05460546.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:59:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 755de53663d720b6740c010f99d8fb6510a989be70f06b92df5d6d1dab354d61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:59:13Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13451
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/07400/05460546.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/07400/05460546.pdf)
+
+Tendo bem visto, considerado e examinado o tratado de limites da fronteira luso-espanhola compreendida entre a confluência do rio Cuncos com o Guadiana e a foz dêste rio, para regular as relações limítrofes entre os dois Estados, que foi assinado em Lishoa, em 29 de Junho de 1926, pelos respectivos Plonipotenciários, munidos dos competentes plenos poderes ;
+
+E havendo encontrado tudo que no mesmo tratado se contém em harmonia com o que prêviamento se havia negociado:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte :
+
+Artigo 1.º E aprovado para poder ser ratificado o tratado de limites, entre Portugal e Espanha, da fronteira. supracitada, assinado pelos respectivos Plenipotenciários, munidos des necessários plenos poderes, em 29 de Junho de 1926.
+
+Art, 2.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições o façam imprimir, pablicar e correr. Dado nos Paços do Govêrno da República. em 7 de Abril de 1927. — António ÓscaR DE Fracoso (CARMONA — Adriano da Costa Macedo —. Manuel Rodmgues Júmor— João José Swmel de Cordes — Abiho Augusto Valdês de Passos e Sousa — Jarme Afreixo— António Mara de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

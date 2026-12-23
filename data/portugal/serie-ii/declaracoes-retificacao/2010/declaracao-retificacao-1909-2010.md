@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1909/2010
 
-Para os devidos efeitos se faz público que, no aviso desta Câmara Municipal n.º 14383/2010, publicado no Diário da República, 2.ª série, n.º 139, de 20 de Julho de 2010, a p. 39018, onde consta «Rosa Esmeralda Marques Guerreiro para o cargo de Chefe de Divisão de Gestão e Planeamento Urbanístico» deve constar «Rosa Esmeralda Marques Guerreiro Nunes para o cargo de chefe de Divisão de Planeamento e Gestão Urbanística».
+Para os devidos efeitos se faz público que, no aviso desta Câmara Municipal n.º 14383/2010, publicado no Diário da República, 2.ª série, n.º 139, de 20 de Julho de 2010, a p. [número], onde consta «[nome] para o cargo de Chefe de Divisão de Gestão e Planeamento Urbanístico» deve constar «[nome] para o cargo de chefe de Divisão de Planeamento e Gestão Urbanística».
 
 3 de Setembro de 2010. - O Presidente da Câmara, Jorge Botelho.
 

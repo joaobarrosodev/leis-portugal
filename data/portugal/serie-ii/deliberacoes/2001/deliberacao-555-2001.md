@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ validation:
 
 # Deliberação n.º 555/2001
 
-Deliberação n.º 555/2001. - Atribuição de alvarás para o exercício de radiodifusão sonora no concelho de Sabrosa. - No exercício da competência que lhe foi conferida pela alínea a) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e no âmbito do concurso público para a atribuição de alvarás para o exercício da actividade de radiodifusão, aberto pelo despacho conjunto do Secretário de Estado da Comunicação Social e da Secretária de Estado da Habitação e das Comunicações n.º 363/98, publicado no Diário da República, 2.ª série, de 29 de Maio de 1998, a Alta Autoridade para a Comunicação Social, reunida em 12 de Julho de 2000, após a realização da consulta prévia prevista no artigo 100.º do Código do Procedimento Administrativo, que se processou através dos ofícios n.os 2087/AACS/2000, 2088/AACS/2000 e 2089/AACS/2000, de 23 de Maio, que não obtiveram resposta, deliberou atribuir às três candidaturas à frequência 94,5 PAR 27,0, do concelho de Sabrosa, a classificação fixada no quadro a seguir apresentado, nos termos e com os fundamentos constantes da deliberação da mesma Alta Autoridade para a Comunicação Social de 10 de Maio de 2000, e conceder o correspondente alvará à candidata classificada em primeiro lugar, NRT - Rádio e Televisão Lda. (Proc. 12):
+Deliberação n.º 555/2001. - Atribuição de alvarás para o exercício de radiodifusão sonora no concelho de Sabrosa. - No exercício da competência que lhe foi conferida pela alínea a) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e no âmbito do concurso público para a atribuição de alvarás para o exercício da actividade de radiodifusão, aberto pelo despacho conjunto do Secretário de Estado da Comunicação Social e da Secretária de Estado da Habitação e das Comunicações n.º 363/98, publicado no Diário da República, 2.ª série, de 29 de Maio de 1998, a Alta Autoridade para a Comunicação Social, reunida em 12 de Julho de 2000, após a realização da consulta prévia prevista no artigo 100.º do Código do Procedimento Administrativo, que se processou através dos ofícios n.os 2087/AACS/2000, 2088/AACS/2000 e 2089/AACS/2000, de 23 de Maio, que não obtiveram resposta, deliberou atribuir às três candidaturas à frequência 94,5 PAR 27,0, do concelho de Sabrosa, a classificação fixada no quadro a seguir apresentado, nos termos e com os fundamentos constantes da deliberação da mesma Alta Autoridade para a Comunicação Social de 10 de Maio de 2000, e conceder o correspondente alvará à candidata classificada em primeiro lugar, NRT - Rádio e [nome]. (Proc. 12):
 
 Sabrosa 94,5 27,0
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/04/086000000/0651906520.pdf)
 
-Esta deliberação foi aprovada por maioria, com votos a favor de José Maria Gonçalves Pereira, Sebastião Lima Rego, Amândio de Oliveira, Fátima Resende, Maria de Lurdes Monteiro e Carlos Veiga Pereira (com declaração de voto) e abstenção de José Garibaldi (com declaração de voto).
+Esta deliberação foi aprovada por maioria, com votos a favor de [nome], [nome], [nome], [nome], [nome] (com declaração de voto) e abstenção de [nome] (com declaração de voto).
 
 12 de Julho de 2000. - O Presidente, José Maria Gonçalves Pereira.

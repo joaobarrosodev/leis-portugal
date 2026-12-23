@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assim:
 
 Nos termos do n.º 2 do artigo 1.º do [Decreto-Lei n.º 144/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2009-494564), de 17 de junho, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, como mediador do crédito, a licenciada Maria Clara Domingues Machado.
+1 - Nomear, como mediador do crédito, a licenciada [nome].
 
 2 - Determinar que a presente resolução produz efeitos a partir de 1 de fevereiro de 2012.
 
@@ -116,14 +118,4 @@ Nos termos do n.º 2 do artigo 1.º do [Decreto-Lei n.º 144/2009](https://diari
 
 Síntese curricular
 
-Maria Clara Domingues Machado
-
-Data de nascimento: 24 de abril de 1954
-
-Licenciatura em Finanças pelo Instituto Superior de Economia de Lisboa (1976), atual ISEG.
-
-Desde 1 de abril de 2002: Diretora-adjunta do ex-Departamento de Supervisão Bancária, atual Departamento de Supervisão Prudencial do Banco de Portugal.
-
-1 de fevereiro de 1979: admissão no Banco de Portugal, tendo exercido funções técnicas e de coordenação no âmbito da atividade de supervisão bancária.
-
-1192012
+[…]

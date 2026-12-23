@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 3415/2005 - AP. - Por despacho de 8 de Agosto de 2005 da voga
 
 Serviços de âmbito sub-regional:
 
-Bárbara Rita Vale Carvalho Maia Sousa - início em 31 de Maio de 2005.
+[nome] - início em 31 de Maio de 2005.
 
-Carla Maria Silva Barbosa - início em 15 de Junho de 2005.
+[nome] - início em 15 de Junho de 2005.
 
-Luís Fernando Nunes Silva Soares - início em 31 de Maio de 2005.
+[nome] - início em 31 de Maio de 2005.
 
-Maria Manuel Franco Neves Sá Cardoso - início em 15 de Junho de 2005.
+[nome] - início em 15 de Junho de 2005.
 
 Centro Diagnóstico Pneumológico:
 
-Ana Paula Ribeiro Servo - início em 13 de Junho de 2005.
+[nome] - início em 13 de Junho de 2005.
 
 8 de Agosto de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

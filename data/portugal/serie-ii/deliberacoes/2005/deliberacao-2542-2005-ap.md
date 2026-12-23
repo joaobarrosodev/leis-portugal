@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,21 +102,21 @@ Período inicial:
 
 Pessoal médico:
 
-Alzira Glória Sarmento - 23 de Fevereiro de 2005.
+[nome] - 23 de Fevereiro de 2005.
 
 Técnico de diagnóstico e terapêutica:
 
-Joana Patrícia Martins dos Santos - 3 de Março de 2005.
+[nome] - 3 de Março de 2005.
 
 Enfermagem:
 
-Maria Isabel Costa de Sousa - 21 de Março de 2005.
+[nome] - 21 de Março de 2005.
 
 Renovação:
 
 Técnico de diagnóstico e terapêutica:
 
-Daniel Andrade Gonçalves - 3 de Março de 2005.
+[nome] - 3 de Março de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

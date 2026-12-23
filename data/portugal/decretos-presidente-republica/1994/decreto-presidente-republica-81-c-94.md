@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:478788:por
 title: Decreto do Presidente da República n.º 81-C/94
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Jocelino João Gomes no processo n.º 5093/92
-  da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Vila Franca de Xira
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 2.ª Secção
+  do 2.º Juízo do Tribunal Judicial da Comarca de Vila Franca de Xira
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Jocelino João Gomes, de 26 anos de idade, no processo n.º 5093/92 da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Vila Franca de Xira é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 26 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Vila Franca de Xira é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1994.
 

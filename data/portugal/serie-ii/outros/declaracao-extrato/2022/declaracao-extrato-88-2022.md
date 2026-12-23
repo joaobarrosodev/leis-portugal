@@ -5,7 +5,7 @@ title: Declaração (extrato) n.º 88/2022
 short_title: null
 summary: Aprova, a pedido da AdIN - Águas do Interior - Norte, E. I. M., S. A., a concretização do bem a sujeitar a servidão
   administrativa, de aqueduto público, com caráter de urgência, necessária à implantação de infraestruturas de saneamento,
-  no âmbito do Sistema de Moura Morta
+  no âmbito do Sistema de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-extrato
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Torna-se público que o Secretário de Estado da Administração Local e Ordenamento do Território, por despacho de 12 de maio de 2022, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de novembro, e nos termos e para os efeitos previstos nos artigos 1.º, 2.º, 3.º, 7.º e 10.º-A, todos do mesmo decreto-lei, a pedido da AdIN - Águas do Interior - Norte, E. I. M., S. A., com os fundamentos de facto e de direito expostos na Informação Técnica n.º I-000367-2022, de 28 de abril de 2022, da Direção-Geral das Autarquias Locais, e tendo em consideração os documentos que integram o processo n.º 13.010.22/DAJ, daquela Direção-Geral, onde podem ser consultados, determinou que:
 
-1 - O bem imóvel a onerar, com caráter de urgência, pela constituição de servidão administrativa de aqueduto público, com caráter de urgência, necessária à implantação de infraestruturas de saneamento, no âmbito do projeto "Fecho de Sistemas de Águas Residuais em vários lugares do Município de Peso de Régua - Sistema de Moura Morta", consta do seguinte mapa:
+1 - O bem imóvel a onerar, com caráter de urgência, pela constituição de servidão administrativa de aqueduto público, com caráter de urgência, necessária à implantação de infraestruturas de saneamento, no âmbito do projeto "Fecho de Sistemas de Águas Residuais em vários lugares do Município de Peso de Régua - Sistema de [nome]", consta do seguinte mapa:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/05/102000000/0018100182.pdf)
 

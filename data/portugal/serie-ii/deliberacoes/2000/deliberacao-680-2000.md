@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:885207603:por#art-23'
     detail: 3 - É revogada a [Deliberação n.º 680/2000], de 9 de junho, a Instrução de Segurança n.º 3955, de 16 de abril
       de 2018 e a Instrução de Segurança n.º 536, de 28 de dezembro de 2023.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -439,7 +441,7 @@ Ser autenticado pela companhia aérea.
 
 Esta deliberação foi aprovada na reunião n.º 7/99, de 16 de Dezembro, da Comissão Nacional FAL/SEC, revogando a resolução n.º 1/96, desta mesma Comissão.
 
-O Presidente da Comissão Nacional FAL/SEC, José Costa Neves.
+O Presidente da Comissão Nacional FAL/SEC, [nome].
 
 Nos termos do disposto no artigo 1.º do [Decreto-Lei n.º 322/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/322-1998-239805), de 28 de Outubro, homologo a deliberação n.º 2/99, de 16 de Dezembro, da Comissão Nacional FAL/SEC.
 

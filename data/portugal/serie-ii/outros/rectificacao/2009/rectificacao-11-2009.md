@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Rectificação n.º 11/2009
 
-Para os devidos efeitos se faz público que no aviso desta Câmara Municipal n.º 29989/2008, publicado no Diário da República, 2.ª série, n.º 244, de 18 de Dezembro, a paginas 50641, onde consta «Contrato de Trabalho com Nuno Gabriel da Costa Ferreira, como Técnico Superior Estagiário (Licenciatura em Geografia), da carreira Técnica Superior, pertencente ao Grupo de Pessoal Técnico Superior» deve constar «Contrato de Trabalho por Tempo Indeterminado com Nuno Gabriel da Costa Ferreira, como Técnico Superior de 2.ª Classe (Licenciatura em Geografia), da carreira Técnica Superior, pertencente ao Grupo de Pessoal Técnico Superior»
+Para os devidos efeitos se faz público que no aviso desta Câmara Municipal n.º 29989/2008, publicado no Diário da República, 2.ª série, n.º 244, de 18 de Dezembro, a paginas [número], onde consta «Contrato de Trabalho com [nome], como Técnico Superior Estagiário (Licenciatura em Geografia), da carreira Técnica Superior, pertencente ao Grupo de Pessoal Técnico Superior» deve constar «Contrato de Trabalho por Tempo Indeterminado com [nome], como Técnico Superior de 2.ª Classe (Licenciatura em Geografia), da carreira Técnica Superior, pertencente ao Grupo de Pessoal Técnico Superior»
 
 O candidato tem o prazo de 20 dias para a celebração do contrato, após a publicação da presente rectificação no Diário da República
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 75/2004 (2.ª série)
 
-Edital n.º 75/2004 (2.ª série). - Lúcia Maria Simões Fernandes Costa, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que:
+Edital n.º 75/2004 (2.ª série). - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que:
 
 1 - Autorizado por seu despacho de 9 de Janeiro de 2004, no uso de competência própria, nos termos da alínea i) do artigo 23.º do [Decreto-Lei n.º 24/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1994-495503), de 27 de Janeiro, se encontra aberto, pelo prazo de 30 dias úteis, contados a partir da data da publicação do presente edital no Diário da República, concurso de provas públicas para recrutamento de um professor-coordenador da carreira de pessoal docente do ensino superior politécnico do mapa de pessoal da Escola Superior de Tecnologia da Saúde de Coimbra, na área científica da Fisioterapia, em conformidade com o artigo 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, o artigo 6.º, o n.º 3 do artigo 7.º, os n.os 1 e 3 do artigo 16.º e os artigos 19.º, 20.º, 23.º, 24.º, 26.º, 27.º, 28.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e o artigo 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho.
 
@@ -182,17 +184,17 @@ k) Lista completa da documentação apresentada.
 
 17 - Após deliberação do conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Lúcia Maria Simões Fernandes Costa, directora da Escola Superior de Tecnologia da Saúde de Coimbra.
+Presidente - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 Vogais efectivos:
 
 Jan Cabri, professor auxiliar da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Augusto Gil Pascoal, professor auxiliar da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+[nome], professor auxiliar da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Madalena Gomes Silva, professora-coordenadora da Escola Superior de Saúde de Setúbal.
+[nome], professora-coordenadora da Escola Superior de Saúde de Setúbal.
 
-Vogal suplente - Maria Isabel Monsanto Pombas de Sousa Coutinho, professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
+Vogal suplente - [nome], professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

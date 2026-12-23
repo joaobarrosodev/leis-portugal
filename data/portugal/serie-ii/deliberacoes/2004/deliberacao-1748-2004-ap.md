@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,32 +88,32 @@ Deliberação n.º 1748/2004 - AP. - Por deliberações de 26 de Maio e de 23 de
 
 Centro de Saúde de Campanhã:
 
-Sérgio Manuel Vinagre Pereira Silva - início em 1 de Março de 2004 (US de São Roque da Lameira).
+[nome] - início em 1 de Março de 2004 (US de São Roque da Lameira).
 
 Centro de Saúde de Barão do Corvo:
 
-Rita Cássia Braga Marques - início em 2 de Março de 2004 (US de Barão do Corvo).
+[nome] - início em 2 de Março de 2004 ([nome]).
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro:
 
-Daniela Maria Gonçalves Araújo Pinto - início em 3 de Março de 2004 (US de Oliveira do Douro).
+[nome] - início em 3 de Março de 2004 (US de Oliveira do Douro).
 
-Maria de Fátima Gomes Amorim - início em 2 de Março de 2004 (US de Soares dos Reis).
+[nome] - início em 2 de Março de 2004 (US de Soares dos Reis).
 
 Centro de Saúde de Valongo e Ermesinde:
 
-Hermitério Moreno Santos Neto - início em 3 de Março de 2004 (US de Campo).
+[nome] - início em 3 de Março de 2004 (US de Campo).
 
 Centro de Saúde de Carvalhos:
 
-Maria Margarida Oliveira Gomes Guerner - início em 4 de Março de 2004 (US de Sandim).
+[nome] - início em 4 de Março de 2004 (US de Sandim).
 
 Centro de Saúde da Póvoa do Varzim:
 
-António Luís Lemos Castelo - início em 8 de Março de 2004 (US de Rates).
+[nome] - início em 8 de Março de 2004 (US de Rates).
 
 Centro de Saúde de Paredes e Rebordosa:
 
-Maria Helena Gonçalves Melo - início em 22 de Março de 2004 (US de Rebordosa.)
+[nome] - início em 22 de Março de 2004 (US de Rebordosa.)
 
 4 de Agosto de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

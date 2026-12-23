@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Quadro de oficiais NAV:
 
 ALF GRAD TEN:
 
-TEN NAV 107504 H, Pedro Miguel Vicente Ferreira - BA 6.
+TEN NAV [número] H, [nome] - BA 6.
 
 Conta a antiguidade desde 1 de Outubro de 2002 e os efeitos administrativos desde 29 de Junho de 2002.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ validation:
 
 José Eduardo Lopes Ferreira, Presidente da Câmara Municipal de Moimenta da Beira, no uso da competência que lhe é conferida pela alínea v), do n.º 1, do artigo 68.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na redação dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, e em cumprimento do disposto no artigo 91.º, do citado diploma, torna público, para os devidos e legais efeitos, que o seguinte Regulamento de Liquidação e Cobrança de Taxas Municipais, a Fundamentação Económica e Financeira das Taxas do Município de Moimenta da Beira e respetiva Tabela, que se transcrevem em anexo, foram aprovados em sessão ordinária da Assembleia Municipal, realizada em 27 de junho do corrente ano, sob proposta da Câmara Municipal, aprovada em reunião ordinária, realizada em 10 de maio do corrente ano.
 
-O projeto de Regulamento foi submetido a apreciação pública, pelo período de 30 dias, conforme Aviso publicado no Diário da República, 2.ª série, n.º 100, de 24 de maio de 2013, bem como no Jornal Beirão, n.º 107, de 07 de junho de 2013, página 18, e Edital n.º 22/DA/2013, de 24 de maio de 2013, afixado nos lugares de estilo, Juntas de Freguesia, e publicitação no site da Câmara Municipal de Moimenta da Beira, em www.cm-moimenta.pt.
+O projeto de Regulamento foi submetido a apreciação pública, pelo período de 30 dias, conforme Aviso publicado no Diário da República, 2.ª série, n.º 100, de 24 de maio de 2013, bem como no [nome], n.º 107, de 07 de junho de 2013, página 18, e Edital n.º 22/DA/2013, de 24 de maio de 2013, afixado nos lugares de estilo, Juntas de Freguesia, e publicitação no site da Câmara Municipal de Moimenta da Beira, em www.cm-moimenta.pt.
 
 1 de julho de 2013. - O Presidente da Câmara Municipal, José Eduardo Lopes Ferreira.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2745-1916-257799
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2745-1916-257799
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/22500/10101010.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 51c2c268fffa4017ecb44cb323a18957ed9123e6a3c3b8a27c7e5f7138f80208
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:00Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2745
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10101010.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10101010.pdf)
+
+Atendendo ao que representou o governador da ecolónia da Guiné sôbre a necessidade de melhorar os veneimentos do intérprete-carcereiro e do oficial de diligôncias-«porteiro do tribunal da respectiva comarea, considerados exíguos em relação aos serviços que dêles se exige;
+
+Ouvido o conselho de Ministros e usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constitnição Política da República Portuguesa :
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º São elevados os vencimentos do intérprete-carcereiro e do oficial de diligências-porteiro do tribunal da comarca da Guiné a 2405 anuais, sendo 1804 de categoria e 604 de exercício a cada um dêles.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 7 de Novembro de 1916. — BerNaRDINO MACHADO — Ántónio José de Almeida.

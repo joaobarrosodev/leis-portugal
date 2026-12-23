@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ O [Decreto-Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei
 
 Nos termos dos n.os 2 e 3 do artigo 7.º dos Estatutos da Parque Escolar, E. P. E., os membros do conselho de administração são nomeados por resolução do Conselho de Ministros, sob proposta dos membros do Governo responsáveis pelas áreas das finanças e da educação, com um mandato de três anos, renovável por idênticos períodos.
 
-Na sequência da renúncia apresentada, em 24 de Janeiro de 2011, pelo engenheiro Gerardo José Saraiva de Menezes ao cargo de vogal do referido conselho de administração, a qual produziu os seus efeitos, nos termos do disposto no n.º 2 do artigo 404.º do Código das Sociedades Comerciais (CSC), em 28 de Fevereiro de 2011, pretende-se proceder à respectiva substituição nomeando-se, para completar o mandato em curso (triénio de 2010-2012), a licenciada em Organização e Gestão de Empresas Carla Marina Teixeira Ramos Ferreira.
+Na sequência da renúncia apresentada, em 24 de Janeiro de 2011, pelo engenheiro [nome] ao cargo de vogal do referido conselho de administração, a qual produziu os seus efeitos, nos termos do disposto no n.º 2 do artigo 404.º do Código das Sociedades Comerciais (CSC), em 28 de Fevereiro de 2011, pretende-se proceder à respectiva substituição nomeando-se, para completar o mandato em curso (triénio de 2010-2012), a licenciada em Organização e Gestão de Empresas [nome].
 
 Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Educação e Ciência, em substituição do engenheiro Gerardo José Saraiva de Menezes, para o cargo de vogal do conselho de administração da Parque Escolar, E. P. E., a licenciada em Organização e Gestão de Empresas Carla Marina Teixeira Ramos Ferreira, para completar o mandato em curso, correspondente ao triénio de 2010-2012, cuja síntese curricular se publica em anexo à presente resolução, da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Educação e Ciência, em substituição do engenheiro [nome], para o cargo de vogal do conselho de administração da Parque Escolar, E. P. E., a licenciada em Organização e Gestão de Empresas [nome], para completar o mandato em curso, correspondente ao triénio de 2010-2012, cuja síntese curricular se publica em anexo à presente resolução, da qual faz parte integrante.
 
 2 - A presente resolução produz efeitos a partir de 5 de Dezembro de 2011.
 
@@ -113,22 +115,4 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 ## ANEXO — Síntese curricular
 
-Dados pessoais:
-
-Nome - Carla Marina Teixeira Ramos Ferreira.
-
-Data de nascimento - 2 de Março de 1973.
-
-Formação académica - licenciatura em Organização e Gestão de Empresas (área vocacional de Finanças) pelo Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE), concluída em 1996.
-
-Actividade profissional:
-
-Auditora financeira na Ernst & Young (desde 1996), com a categoria de Senior Manager. Ao longo deste percurso incluíram-se no seu portfolio clientes públicos e privados, industriais e prestadores de serviços de diferentes ramos de actividade, nomeadamente de água e saneamento, energia e serviços de apoio, transportes aéreos, construção e imobiliário, equipamento pesado, farmacêutica, alimentar, automóvel, turismo e tecnologia. Para além da auditoria financeira, desenvolveu igualmente trabalhos de auditoria/controlo interno;
-
-Desde 2006 acumula com a auditoria financeira a função de Program Manager do departamento de Quality and Risk Management da Ernst & Young Portugal. Nesta função tem a responsabilidade na implementação de processos e respectivos instrumentos de suporte, bem como a monitorização da sua eficácia;
-
-É também formadora nas áreas de metodologias de auditoria, controlo interno e contabilidade (desde 1999).
-
-Certificações profissionais - revisor oficial de contas (inscrito desde Abril de 2007 na Ordem dos Revisores Oficiais de Contas sob o n.º 1294).
-
-19852011
+[…]

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,39 +106,39 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército promover ao posto de tenente, nos termos dos artigos 56.º, 60.º e 305.º, n.º 1, alínea a), do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazerem as condições gerais e especiais de promoção, os alferes em regime de contrato a seguir mencionados:
 
-ALF 04380597, Ana Rita Gomes da Cruz Rodrigues Cabral
+ALF [número], [nome]
 
-ALF 06448699, André Saraiva Pereira
+ALF [número], [nome]
 
-ALF 17636697, Bruno João Arede Reis Andrade
+ALF [número], [nome]
 
-ALF 01763201, Carla Patrícia Guimarães de Sousa
+ALF [número], [nome]
 
-ALF 12609197, Carlos Manuel Diamanja Aguiar Ramos de Pina
+ALF [número], [nome]
 
-ALF 06453701, Cristiana de Jesus Feliciano Sousa
+ALF [número], [nome]
 
-ALF 15965599, Hugo Miguel Torres Sequeira
+ALF [número], [nome]
 
-ALF 06966798, João Miguel Guerreiro de Morais
+ALF [número], [nome]
 
-ALF 00396597, João Nuno Ferreira dos Santos Mangana
+ALF [número], [nome]
 
-ALF 17494097, Licínia Isaura Silva Freitas
+ALF [número], [nome]
 
-ALF 16730097, Maria Isabel Pires Jesus Pereira
+ALF [número], [nome]
 
-ALF 11456996, Nuno Eduardo Cruz Miguel
+ALF [número], [nome]
 
-ALF 05770997, Paula Maria Pereira Tinoco
+ALF [número], [nome]
 
-ALF 13185596, Pedro Francisco Rodrigues Nunes de Azevedo
+ALF [número], [nome]
 
-ALF 06910199, Ricardo Jorge Lourenço Agostinho
+ALF [número], [nome]
 
-ALF 02122300, Rita Salgado Mendes Ferreira
+ALF [número], [nome]
 
-ALF 11141800, Rui Correia Neves Cordeiro de Azevedo
+ALF [número], [nome]
 
 Os referidos oficiais contam a antiguidade do novo posto desde 19 de março de 2012, ficando integrados na primeira posição da estrutura remuneratória do posto de Tenente, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

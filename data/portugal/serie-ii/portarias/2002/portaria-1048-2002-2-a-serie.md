@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Portaria n.º 1048/2002 (2.ª série)
 
-Portaria n.º 1048/2002 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado Herdade dos Machados, inscrito na matriz cadastral sob o artigo 1 da secção 1 a 1-8, da freguesia de Santo Agostinho, do concelho de Moura, com a área de 6101,0825 ha, em nome de Ermelinda Neves Bernardino Santos Jorge.
+Portaria n.º 1048/2002 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado Herdade dos Machados, inscrito na matriz cadastral sob o artigo [número] da secção [número] a [número], da freguesia de Santo Agostinho, do concelho de Moura, com a área de 6101,0825 ha, em nome de [nome].
 
 Organizado e instruído o processo administrativo, na sequência do pedido de reversão dos lotes n.os 116, 118, 118-A, 77-O, 2-F, 89-O, 105-F, 36-A, 118-O, 35-A, 55-F, 59-F e 94-O do referido prédio rústico Herdade dos Machados, foi ordenada pela portaria n.º 1044/97 (2.ª série), publicada no Diário da República, 2.ª série, n.º 287, de 13 de Dezembro de 1997, a reversão da área de 348,3497 ha, a que correspondem os lotes supra-identificados.
 

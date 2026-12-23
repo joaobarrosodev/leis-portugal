@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,7 +260,7 @@ b) Assessorar o Presidente na condução dos trabalhos da CEUMa.
 
 6 - No caso dos projetos/protocolos de investigação, desenvolvimento tecnológico e inovação, os pedidos devem ser acompanhados de declaração do(s) responsável(eis) da(s) Unidade(s) onde se vai desenvolver o projeto relativa ao enquadramento, apoio e viabilidade do projeto.
 
-7 - Toda a documentação deve ser enviada em formato digital, para o endereço exclusivo da Comissão: etica@mail.uma.pt.
+7 - Toda a documentação deve ser enviada em formato digital, para o endereço exclusivo da Comissão: [número].
 
 8 - A CEUMa pode solicitar aos proponentes elementos ou esclarecimentos que entenda ser necessários à apreciação.
 

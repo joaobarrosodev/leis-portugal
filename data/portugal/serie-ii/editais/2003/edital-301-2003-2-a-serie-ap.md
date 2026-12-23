@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Edital n.º 301/2003 (2.ª série) - AP. - Dr. Álvaro Clemente Pinto Simões, presidente da Câmara Municipal de Alvaiázere:
 
-Faz saber que, por meu despacho de hoje, foi celebrado contrato a termo certo, por seis meses, com início nesta data, com a Dr.ª Célia Margarida Simões Miguel, como técnico superior de 2.ª classe, para prestar serviços na Divisão Administrativa e Financeira desta Câmara Municipal.
+Faz saber que, por meu despacho de hoje, foi celebrado contrato a termo certo, por seis meses, com início nesta data, com a Dr.ª [nome], como técnico superior de 2.ª classe, para prestar serviços na Divisão Administrativa e Financeira desta Câmara Municipal.
 
 Para constar e devidos efeitos se publica este edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 

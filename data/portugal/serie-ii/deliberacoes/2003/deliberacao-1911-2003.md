@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1911/2003. - Por deliberações da direcção do Laboratório Nacional de Engenharia Civil de 11 de Dezembro de 2003:
 
-Ana Paula do Carmo Mendonça da Costa e Carla Maria de Oliveira Moreira Peneda, assistentes administrativas do quadro de pessoal do Instituto de Gestão e Alienação do Património Habitacional do Estado e do Estádio Universitário de Lisboa, respectivamente - nomeadas definitivamente, precedendo concurso, assistentes administrativas principais do quadro de pessoal deste organismo no escalão 1, índice 218, da carreira de assistente administrativo da área funcional de gestão de recursos humanos, gestão financeira e patrimonial, com efeitos a partir da data da aceitação, considerando-se exoneradas dos actuais lugares a partir da mesma data.
+[nome], assistentes administrativas do quadro de pessoal do Instituto de Gestão e Alienação do Património Habitacional do Estado e do Estádio Universitário de Lisboa, respectivamente - nomeadas definitivamente, precedendo concurso, assistentes administrativas principais do quadro de pessoal deste organismo no escalão 1, índice 218, da carreira de assistente administrativo da área funcional de gestão de recursos humanos, gestão financeira e patrimonial, com efeitos a partir da data da aceitação, considerando-se exoneradas dos actuais lugares a partir da mesma data.
 
-José Augusto Moreira da Cunha, especialista de informática, grau 2, nível 2, do quadro de pessoal deste Laboratório - nomeado definitivamente, precedendo concurso, especialista de informática do grau 3, nível 1, do mesmo quadro, escalão 3, índice 800, acrescido de 60 pontos, pelo exercício de funções de coordenação, o que corresponde ao índice 860 da carreira de especialista de informática da área de infra-estruturas tecnológicas, com efeitos a partir da data da aceitação, considerando-se exonerado do actual lugar a partir da mesma data.
+[nome], especialista de informática, grau 2, nível 2, do quadro de pessoal deste Laboratório - nomeado definitivamente, precedendo concurso, especialista de informática do grau 3, nível 1, do mesmo quadro, escalão 3, índice 800, acrescido de 60 pontos, pelo exercício de funções de coordenação, o que corresponde ao índice 860 da carreira de especialista de informática da área de infra-estruturas tecnológicas, com efeitos a partir da data da aceitação, considerando-se exonerado do actual lugar a partir da mesma data.
 
 (Isentas de fiscalização prévia do Tribunal de Contas.)
 

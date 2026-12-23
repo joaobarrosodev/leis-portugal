@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,17 +103,17 @@ validation:
 
 Regulamento da Licenciatura em Educação Básica
 
-Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do artigo n.º 140.º n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, ouvido o Conselho Técnico-Científico, em 04.10.2018, que deu parecer favorável e aprovado o presente Regulamento pelo Diretor da Escola em 09.10.2018, vem a Associação de Jardins-Escolas João de Deus, Entidade Instituidora da Escola Superior de Educação João de Deus, promover a publicação na 2.ª série do Diário da República, do Regulamento da Licenciatura em Educação Básica.
+Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do artigo n.º 140.º n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, ouvido o Conselho Técnico-Científico, em 04.10.2018, que deu parecer favorável e aprovado o presente Regulamento pelo Diretor da Escola em 09.10.2018, vem a Associação de Jardins-Escolas [nome], Entidade Instituidora da Escola Superior de Educação [nome], promover a publicação na 2.ª série do Diário da República, do Regulamento da Licenciatura em Educação Básica.
 
 2 de janeiro de 2019. - O Presidente da Direção, António de Deus Ramos Ponces de Carvalho.
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento visa estabelecer as normas aplicáveis ao curso de Licenciatura em Educação Básica da Escola Superior de Educação João de Deus (ESEJD).
+O presente regulamento visa estabelecer as normas aplicáveis ao curso de Licenciatura em Educação Básica da Escola Superior de Educação [nome] (ESEJD).
 
 ###### Artigo 2.º — Objetivos gerais
 
-Os objetivos dos cursos de Licenciatura (1.º Ciclo de Estudos), da Escola Superior de Educação João de Deus, são oferecer uma formação superior que permita concretizar os princípios do Processo de Bolonha, correspondendo a duas finalidades fundamentais:
+Os objetivos dos cursos de Licenciatura (1.º Ciclo de Estudos), da Escola Superior de Educação [nome], são oferecer uma formação superior que permita concretizar os princípios do Processo de Bolonha, correspondendo a duas finalidades fundamentais:
 
 a) Desenvolvimento das aprendizagens exigidas pelo desempenho docente e pelo desenvolvimento profissional ao longo da carreira;
 
@@ -147,7 +149,7 @@ l) Desenvolver competências que permitam uma aprendizagem ao longo da vida, de 
 
 ###### Artigo 4.º — Acesso e ingresso no curso
 
-O acesso e ingresso no curso de Licenciatura em Educação Básica obedecem à legislação nacional e aos normativos em vigor na Escola Superior de Educação João de Deus.
+O acesso e ingresso no curso de Licenciatura em Educação Básica obedecem à legislação nacional e aos normativos em vigor na Escola Superior de Educação [nome].
 
 ###### Artigo 5.º — Candidaturas
 
@@ -183,7 +185,7 @@ Os alunos podem optar por se matricular a todas as unidades curriculares do seme
 
 ###### Artigo 10.º — Regime de Frequência
 
-1 - A frequência do curso regula-se pelos normativos em vigor na Escola Superior de Educação João de Deus.
+1 - A frequência do curso regula-se pelos normativos em vigor na Escola Superior de Educação [nome].
 
 2 - Para cada unidade curricular é admitido um regime de faltas calculado na base do dobro do número de horas semanais da unidade curricular.
 
@@ -269,7 +271,7 @@ O presente regulamento entra em vigor a partir do ano letivo 2018/2019 após a s
 
 ## ANEXO I
 
-1 - Instituição de ensino - Escola Superior de Educação João de Deus.
+1 - Instituição de ensino - Escola Superior de Educação [nome].
 
 2 - Grau - Licenciado.
 

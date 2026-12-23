@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:39725
 title: Autorização da CNPD n.º 12463/2011
 short_title: null
-summary: Hernâni Pombas Caniço — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Hernâni Pombas Caniço'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 14422/2011
 AUTORIZAÇÃO N.° 246} 12011
 I. Do Pedido
-Hernâni Pombas Caniço, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterizar tipos de famílias, em função da estrutura, relação conjugal e relação parental, bem como criar um novo método de avaliação em Saúde da Pessoa (APGAR SAUDÁVEL).
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterizar tipos de famílias, em função da estrutura, relação conjugal e relação parental, bem como criar um novo método de avaliação em Saúde da Pessoa (APGAR SAUDÁVEL).
 O estudo e composto por uma entrevista e por um questionário de auto-resposta.
 Serão incluídos no estudo as famílias inscritas da lista de utentes do médico de família e investigador no estudo, assim como utentes do Centro de Atendimento de Jovens, como amostra representativa desse estrato etário.
 O investigador no estudo solicitará consentimento informado, cuja declaração será arquivada no processo clínico do doente.
@@ -107,7 +107,7 @@ Da Conclusão
 Assim, nos termos conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30º da Lei de Protecção de Dados, com as condições e limites fixados na referida
 Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Hernâni Pombas Caniço
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para caracterizar tipos de famílias, em função da estrutura, relação conjugal e relação parental, bem como criar um novo método de avaliação em Saúde da Pessoa (APGAR SAUDÁVEL).
 Categoria de Dados pessoais tratados: código do doente, perfil sócio-demográfico (data de nascimento, sexo, estado civil, profissão, habilitações literárias), composição do agregado familiar, realização pessoal, relações familiares, trabalho, amigos, sociedade, estilo de vida e morbilidades.
 Entidades a quem podem ser comunicados: Não há.

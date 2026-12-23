@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 2036/2004 - AP. - Por deliberação do conselho de administração de 22 de Setembro de 2004, foi autorizado o regime de horário acrescido com efeitos a partir de 1 de Outubro de 2004 às seguintes técnicas de diagnóstico e terapêutica, ramo de farmácia:
 
-Daniela Cristina Rodrigues Almeida Morais.
+[nome].
 
-Isabel Cristina Dinis dos Santos Cabral.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

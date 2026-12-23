@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicada com inexatidão a [Portaria n.º 53/2024](https://diariod
 
 Onde se lê:
 
-«[...] concedo a Medalha da Defesa Nacional, de 3.ª classe, ao 09389, Sargento-Mor Eletrotécnico - ETA Pedro Manuel Janeiro Pratas.»
+«[...] concedo a Medalha da Defesa Nacional, de 3.ª classe, ao [número], Sargento-Mor Eletrotécnico - ETA [nome].»
 
 deve ler-se:
 
-«[...] concedo a Medalha da Defesa Nacional, de 3.ª classe, ao 109389, Sargento-Mor Eletrotécnico - ETA Pedro Manuel Janeiro Pratas.»
+«[...] concedo a Medalha da Defesa Nacional, de 3.ª classe, ao [número], Sargento-Mor Eletrotécnico - ETA [nome].»
 
 18 de janeiro de 2024. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

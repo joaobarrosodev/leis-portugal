@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Sala dos Passos Perdidos;
 
 Escadaria;
 
-Salas de apoio (S. das Becas e S. das Votações);
+Salas de apoio ([nome]);
 
 Sala dos Conselhos;
 
@@ -320,7 +322,7 @@ Os Átrios e Claustros existentes no Edifício Sede, nos Edifícios Escolares e 
 
 ###### Artigo 8.º
 
-Todos os pedidos de aluguer de espaços devem ser enviados para o Gabinete de Assessoria, Comunicação Institucional e Marketing (GACIM) (comunica@nms.unl.pt), dirigidos ao Diretor da NMS|FCM, com pelo menos 15 (quinze) dias seguidos de antecedência, com a indicação dos dias e horas pretendidos e um breve resumo do evento a realizar.
+Todos os pedidos de aluguer de espaços devem ser enviados para o Gabinete de Assessoria, Comunicação Institucional e Marketing (GACIM) ([número]), dirigidos ao Diretor da NMS|FCM, com pelo menos 15 (quinze) dias seguidos de antecedência, com a indicação dos dias e horas pretendidos e um breve resumo do evento a realizar.
 
 ###### Artigo 9.º
 
@@ -408,7 +410,7 @@ Todas as despesas com reparações que seja necessário efetuar, na sequência d
 
 3 - As exposições/mostras que não tenham um evento associado a realizar na NMS|FCM, estão sujeitas a um orçamento de aluguer do espaço ocupado;
 
-4 - Qualquer pedido de realização de exposições/mostras não associadas a um evento, deverá ser solicitado ao GACIM (comunica@nms.unl.pt), com uma antecedência mínima de 15 dias seguidos, dirigido ao Diretor da NMS|FCM. Este pedido deverá ser acompanhado de uma descrição da exposição, incluindo o tipo de materiais a utilizar, a forma como os materiais serão expostos, o período de tempo previsto para abertura ao público, dias e horas de montagem e desmontagem e outros pormenores considerados relevantes;
+4 - Qualquer pedido de realização de exposições/mostras não associadas a um evento, deverá ser solicitado ao GACIM ([número]), com uma antecedência mínima de 15 dias seguidos, dirigido ao Diretor da NMS|FCM. Este pedido deverá ser acompanhado de uma descrição da exposição, incluindo o tipo de materiais a utilizar, a forma como os materiais serão expostos, o período de tempo previsto para abertura ao público, dias e horas de montagem e desmontagem e outros pormenores considerados relevantes;
 
 5 - A montagem e desmontagem da exposição/mostra, é da inteira responsabilidade da entidade requisitante ou organizadora da exposição/mostra e será acompanhada pela DRFP/SPM (Gestão de Salas);
 

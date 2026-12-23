@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1519660:por
 title: Deliberação n.º 1784/2010
 short_title: null
-summary: Licença sem vencimento do Dr. Rui Candeias
+summary: Licença sem vencimento do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 25/03/2010:
 
-Rui Alexandre Cavaco Gamito Candeias, Assistente Hospitalar, em regime contrato de trabalho funções públicas, deste hospital autorizada a licença sem vencimento de longa duração prevista nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, para efeitos de celebração de contrato individual de trabalho com o Hospital de Faro, E. P. E., ao abrigo do artigo 17.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro, a partir de 01 de Junho de 2010.
+[nome], Assistente Hospitalar, em regime contrato de trabalho funções públicas, deste hospital autorizada a licença sem vencimento de longa duração prevista nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, para efeitos de celebração de contrato individual de trabalho com o Hospital de Faro, E. P. E., ao abrigo do artigo 17.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro, a partir de 01 de Junho de 2010.
 
-24/09/2010. - A Técnica Superior, Jacinta Charneca.
+24/09/2010. - A Técnica Superior, [nome].
 
 203737157

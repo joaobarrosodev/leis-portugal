@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 387/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/387-2025-902227021) no Diário da República, 2.ª série, n.º 4, de 7 de janeiro de 2025, retifica-se que, onde se lê:
 
-«Manuel Francisco Rodrigues [...]»
+«[nome] [...]»
 
 deve ler-se:
 
-«Manuel Francisco Pinto Rodrigues [...]»
+«[nome] [...]»
 
 25 de março de 2025. - O Presidente, Prof. Doutor Orlando Isidoro Afonso Rodrigues.
 

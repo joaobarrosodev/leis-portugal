@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:49595
 title: Autorização da CNPD n.º 9467/2012
 short_title: null
-summary: 'Andreia Sofia de Sousa Botelho Trindade Veiga — estudo observacional para avaliar a " esclorose múltipla e comportamento
-  reprodutivo: relaidade das mulheres portuguesas"(estudo Emina)…'
+summary: '[nome] — estudo observacional para avaliar a " esclorose múltipla e comportamento reprodutivo: relaidade das mulheres
+  portuguesas"(estudo Emina)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Andreia Sofia de Sousa Botelho Trindade Veiga'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.º 9467 12012
 I. Do Pedido
-Andreia Sofia de Sousa Botelho Trindade Veiga notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a
 Esclerose Múltipla e comportamento reprodutivo: realidade das mulheres portuguesasi (Estudo EMINA).
 O estudo pretende analisar o número de gravidezes ocorridas em mulheres com a patologia e relacionar esse número com o diagnóstico da doença, o tipo de doença, número de surtos e medicação realizada.
 A entidade encarregue do processamento da informação é a Forpoint Instituto de
@@ -119,7 +119,7 @@ Proc. N.9: 11381/2012 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Termos do tratamento:
-Responsável pelo tratamento: Andreia Sofia de Sousa Botelho Trindade Veiga
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional "Esclerose Múltipla e comportamento reprodutivo:
 realidade das mulheres portuguesas" (Estudo EMINA).
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (idade, sexo, estado civil, escolaridade e situação profissional), história clínica, medicação atual, história da Esclerose Múltipla, história reprodutiva, dados da gravidez, decisão de ter ou não ter filhos e a sua motivação.

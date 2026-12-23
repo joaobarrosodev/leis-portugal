@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:222882912:por
 title: Portaria n.º 545/2023
 short_title: null
-summary: Nomeação do Tenente-Coronel Carlos André Rodrigues da Silva Carneiro para o cargo «121.200.014 - Oficial de Ligação
-  junto da ONU (MPPONU)», na Missão Militar junto da NATO e EU (MILREP), em Nova Iorque, Estados Unidos da América
+summary: Nomeação do Tenente-Coronel [nome] para o cargo «121.200.014 - Oficial de Ligação junto da ONU (MPPONU)», na Missão
+  Militar junto da NATO e EU (MILREP), em Nova Iorque, Estados Unidos da América
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto na alínea a) do n.º 1 do artigo 1.º e nos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, na sua redação atual, na [Portaria n.º 606/2009](https://diariodarepublica.pt/dr/detalhe/portaria/606-2009-3534175), de 22 de junho, e na [Portaria n.º 496/2013](https://diariodarepublica.pt/dr/detalhe/portaria/496-2013-2433704), de 24 de julho, o seguinte:
 
-1 - Nomear o 106833-E TCOR ENGEL Carlos André Rodrigues da Silva Carneiro para o cargo «121.200.014 - Oficial de Ligação junto da ONU (MPPONU)», na Missão Militar junto da NATO e EU (MILREP), em Nova Iorque, Estados Unidos da América, em substituição do 00349293 COR CAV Rui Miguel de Sousa Ribeiro Rebordão de Brito, que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] TCOR ENGEL [nome] para o cargo «121.200.014 - Oficial de Ligação junto da ONU (MPPONU)», na Missão Militar junto da NATO e EU (MILREP), em Nova Iorque, Estados Unidos da América, em substituição do [número] COR CAV [nome], que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo da eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 467/2003. - Por deliberação do conselho de administração deste Hospital de 30 de Abril de 2002:
 
-Maria José Novais Reis, pertencente ao quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto - autorizada a renovação do contrato de exercício de funções em regime de acumulação pelo período de um ano, eventualmente renovável, com início em 1 de Maio de 2002 e horário semanal de dezoito horas, ao abrigo das normas conjugadas dos artigos 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com observância do disposto no artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, e ainda das circulares normativas n.os 16/94 e 04/02 do DMRS, para exercer funções de enfermeira especialista, área de saúde materna/obstétrica. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], pertencente ao quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto - autorizada a renovação do contrato de exercício de funções em regime de acumulação pelo período de um ano, eventualmente renovável, com início em 1 de Maio de 2002 e horário semanal de dezoito horas, ao abrigo das normas conjugadas dos artigos 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com observância do disposto no artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, e ainda das circulares normativas n.os 16/94 e 04/02 do DMRS, para exercer funções de enfermeira especialista, área de saúde materna/obstétrica. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 25 de Fevereiro de 2003. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

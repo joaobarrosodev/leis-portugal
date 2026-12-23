@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873179977:por
 title: Deliberação n.º 956/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Maria da Conceição Fernandes Teixeira no cargo de chefe da Divisão Sub-Regional
-  de Aveiro, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão Sub-Regional de Aveiro, da Comissão de
+  Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Maria da Conceição Fernandes Teixeira, no cargo de Chefe da Divisão Sub-regional de Aveiro.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão Sub-regional de Aveiro.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,46 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Maria da Conceição Fernandes Teixeira, natural de São Pedro, Funchal;
-
-Data de nascimento: 23 de dezembro de 1965.
-
-2 - Habilitações literárias:
-
-Licenciatura em Engenharia do Ambiente pela Universidade de Aveiro, 1992.
-
-3 - Experiência profissional:
-
-Docente das disciplinas de Quimicotecnia e Técnicas Laboratoriais de Química na Escola Secundária Júlio Dinis (Ovar, 1993 a 1994);
-
-Técnica Superior da Direção Regional do Ambiente e do Ordenamento do Território do Centro (Coimbra, 1992 a 2000);
-
-Técnica Superior da Direção Regional do Ambiente e do Ordenamento do Território do Centro (Divisão Sub-Regional de Aveiro, 2000 a 2003);
-
-Técnica Superior da Comissão de Coordenação e Desenvolvimento Regional do Centro (Divisão Sub-Regional de Aveiro, 2003 a 2005);
-
-Estágio da carreira de Inspeção superior de Inspetor do Trabalho da Inspeção Geral do Trabalho (2005 a 2006);
-
-Inspetora do Trabalho da Autoridade para as Condições do Trabalho (Centro Local de entre Douro e Vouga, 2005 a 2008)
-
-Inspetora Principal do Trabalho da Autoridade para as Condições do Trabalho (Centro Local do Baixo Vouga, 2008 a 2023);
-
-Chefe de Divisão da Divisão Sub-Regional de Aveiro da Comissão de Coordenação e Desenvolvimento Regional do Centro, IP (2023 a 2024);
-
-Exerceu, desde 1992 a 2005, funções no âmbito do licenciamento industrial, indústria transformadora, pedreiras, operações de gestão de resíduos, redes de gás natural, das pescas e apreciação de reclamações ambientais;
-
-Integração da Comissão de Avaliação de vários Estudos de Impacte Ambiental, sendo responsável pelo descritor água e ar em unidades do sector químico e da pasta do papel;
-
-Elemento do grupo de trabalho (GT) em 1994 a 1997, a que se refere o artigo 24.º, do REAI (regime transitório), representando a Direção Regional do Ambiente e Recursos Naturais do Centro (DRARNC), do GT constituído pela DRARNC, a Comissão de Coordenação da Região Centro (CCRC) e a Direção Regional da Indústria e da Energia do Centro (DRIEC);
-
-Fez parte entre 1997 e 1999, das comissões de acompanhamento dos contratos de adaptação ambiental dos sectores da indústria têxtil, cerâmica e do calçado e desde 1999, do contrato de melhoria contínua do desempenho ambiental para o sector Vidro de Embalagem;
-
-Representou em 1999, o Ministério do Ambiente e do Ordenamento do Território, no grupo de trabalho da Comunidade Europeia, no âmbito da diretiva IPPC (Integrated Prevention and Pollution Control) designado para a elaboração do documento de referência das melhores tecnologias disponíveis para a Gestão de Águas Residuais e Gestão de Emissões Gasosas da indústria química;
-
-Foi formador nos cursos promovidos pelo Instituto de promoção Ambiental de "Formação de Gestores de adaptação Ambiental" e de "Formação de Auditores Ambientais", em 1998 e 1999;
-
-Foi docente da disciplina de Qualidade do Ar na Universidade do Tempo Livre no curso de "Ecologia - Ciências da Vida e do Ambiente", em Coimbra em 1998 a 2000.
+[…]
 
 317753316

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -268,7 +270,7 @@ b) Âmbito Intermunicipal, isto é, títulos de transporte válidos entre parage
 
 c) Âmbito Inter-regional, isto é, títulos de transporte válidos entre paragens/estações/apeadeiros com início ou termo, localizados no território de um Município da CIMBAL e termo ou início, respetivamente, no território de outras Comunidades Intermunicipais: apenas serviços de transporte público rodoviário de passageiros.
 
-3 - Sobre os passes mensais com Descontos PART previstos no presente Regulamento podem incidir bonificações e descontos tarifários adicionais e cumulativos, determinadas pelo Estado ou pelos municípios, nos termos legais, designadamente os passes 4_18@escola.tp, os passes sub23@escola.tp ou outros em vigor, os quais são também abrangidos pelo presente Regulamento, sendo as respetivas compensações financeiras calculadas e pagas nos termos previstos no ato que os determinar.
+3 - Sobre os passes mensais com Descontos PART previstos no presente Regulamento podem incidir bonificações e descontos tarifários adicionais e cumulativos, determinadas pelo Estado ou pelos municípios, nos termos legais, designadamente os passes 4_[número], os passes [número] ou outros em vigor, os quais são também abrangidos pelo presente Regulamento, sendo as respetivas compensações financeiras calculadas e pagas nos termos previstos no ato que os determinar.
 
 4 - Exclui-se do âmbito do presente Regulamento os serviços de transporte público de passageiros cuja Autoridade de Transportes sejam os Municípios.
 
@@ -338,7 +340,7 @@ f) O cumprimento da legislação relativa à proteção de dados pessoais.
 
 5 - Em caso de omissão, incorreção da informação transmitida após notificação da CIM do Baixo Alentejo ao Operador, este dispõe de 10 (dez) dias de calendário para proceder às correções ou aditamentos necessários ou fundamentar as divergências verificadas.
 
-6 - A obtenção de comparticipações relativas às bonificações e descontos tarifários adicionais e cumulativos, determinadas pelo Estado ou pelos municípios, nos termos legais, designadamente os passes 4_18@escola.tp, os passes sub23@escola.tp ou outros em vigor, realizam-se diretamente pelos Operadores, junto das entidades responsáveis pelo pagamento de compensações respeitantes a tais bonificações e descontos tarifários adicionais.
+6 - A obtenção de comparticipações relativas às bonificações e descontos tarifários adicionais e cumulativos, determinadas pelo Estado ou pelos municípios, nos termos legais, designadamente os passes 4_[número], os passes [número] ou outros em vigor, realizam-se diretamente pelos Operadores, junto das entidades responsáveis pelo pagamento de compensações respeitantes a tais bonificações e descontos tarifários adicionais.
 
 ###### Artigo 7.º — Pagamentos
 
@@ -430,7 +432,7 @@ Escalão 03+: 40 (euro);
 
 c) Para cada passageiro, a elegibilidade para a prática dos descontos previstos para o Município de Beja está sujeita a prova de residência, a emitir pelo respetivo Município;
 
-d) Os Passes de Linha Bonificados (sub23@escola.tp e 4_18@escola.tp) têm como preço de referência as tarifas de venda ao público com Desconto PART dos Passes de Linha gerais resultantes das alíneas anteriores, aplicando-se-lhes posteriormente e cumulativamente as regras de descontos e comparticipações definidas na lei e pelo Instituto da Mobilidade e dos Transportes para estes tipos de passes bonificados.
+d) Os Passes de Linha Bonificados ([número] e 4_[número]) têm como preço de referência as tarifas de venda ao público com Desconto PART dos Passes de Linha gerais resultantes das alíneas anteriores, aplicando-se-lhes posteriormente e cumulativamente as regras de descontos e comparticipações definidas na lei e pelo Instituto da Mobilidade e dos Transportes para estes tipos de passes bonificados.
 
 II - A partir de 1 de março de 2022:
 
@@ -440,7 +442,7 @@ II - A partir de 1 de março de 2022:
 
 2) Nos passes mensais cujo preço original de venda ao público (sem Desconto PART) seja inferior ao resultante da tabela anterior, mantém-se o preço original de venda ao público, sem aplicação de Desconto PART;
 
-3) Os Passes Bonificados (sub23@escola.tp, 4_18@escola.tp ou outros) têm como preço de referência as tarifas de venda ao público dos passes mensais com desconto PART indicados no n.º 1, aplicando-se-lhes posteriormente e cumulativamente as regras de descontos e comparticipações definidas na lei e pelo Instituto da Mobilidade e dos Transportes para estes tipos de passes bonificados.
+3) Os Passes Bonificados ([número], 4_[número] ou outros) têm como preço de referência as tarifas de venda ao público dos passes mensais com desconto PART indicados no n.º 1, aplicando-se-lhes posteriormente e cumulativamente as regras de descontos e comparticipações definidas na lei e pelo Instituto da Mobilidade e dos Transportes para estes tipos de passes bonificados.
 
 ## ANEXO 2 — Cálculo de comparticipação mensal por obrigações de serviço público
 

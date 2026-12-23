@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 967/2025/2
 
-Por ter saído com inexatidão o [Aviso n.º 23785/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/23785-2025-936698864), publicado no Diário da República, 2.ª série, n.º 186, de 26 de setembro de 2025, retifica-se que onde se lê «Pedro Rafael Morreira Pragosa» deve ler-se «Pedro Rafael Moreira Pragosa».
+Por ter saído com inexatidão o [Aviso n.º 23785/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/23785-2025-936698864), publicado no Diário da República, 2.ª série, n.º 186, de 26 de setembro de 2025, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 14 de outubro de 2025. - O Presidente do Conselho Diretivo, André Trindade.
 

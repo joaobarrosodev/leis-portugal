@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,14 +196,14 @@ f) Nota biográfica.
 
 12 - Constituição do júri:
 
-Presidente - João Carvalho Duarte, professor-coordenador da Escola Superior de Enfermagem de Viseu.
+Presidente - [nome], professor-coordenador da Escola Superior de Enfermagem de Viseu.
 
 Vogais efectivos:
 
-Daniel Marques da Silva e Maria da Conceição Almeida Martins, ambos com a categoria de professor-adjunto da Escola Superior de Enfermagem de Viseu.
+[nome], ambos com a categoria de professor-adjunto da Escola Superior de Enfermagem de Viseu.
 
 Vogais suplentes:
 
-Carlos Manuel Figueiredo Pereira e Rosa Maria Lopes Martins, ambos com a categoria de professor-adjunto da Escola Superior de Enfermagem de Viseu.
+[nome], ambos com a categoria de professor-adjunto da Escola Superior de Enfermagem de Viseu.
 
 16 de Março de 2000. - O Director, José Barroco Correia.

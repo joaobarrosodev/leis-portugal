@@ -4,7 +4,7 @@ id: pt:dre:760021:por
 title: Deliberação n.º 1520/2013
 short_title: null
 summary: O Conselho Diretivo delibera delegar na Diretora do Departamento de Instalações e Equipamentos (DIE), cargo de direção
-  intermédio de 1º grau, licenciada Maria Manuela das Neves Nunes a competência para a prática de diversos atos
+  intermédio de 1º grau, licenciada [nome] a competência para a prática de diversos atos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ validation:
 
 # Deliberação n.º 1520/2013
 
-Em aditamento à [Deliberação n.º 246/2012](https://diariodarepublica.pt/dr/detalhe/deliberacao/246-2012-1765852), de 13 de fevereiro de 2012, do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., publicada no Diário da República n.º 250, 2.ª série, de 27 de dezembro, e nos termos dos n.º 1 e 2 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo e no âmbito das competências referidas na alínea a) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 22/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2012-543922), de 30 de janeiro, do n.º 4 do artigo 5.º do mesmo diploma legal, bem como o uso das competências conferidas pelo n.º 3 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de fevereiro, alterada e republicada em anexo do [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro e alterada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 de junho e pela [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, e artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, alínea f) do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro e artigos 109.º e 110.º do Código dos Contratos Públicos, o Conselho Diretivo delibera delegar na Senhora Diretora do Departamento de Instalações e Equipamentos (DIE), cargo de direção intermédio de 1.º grau, licenciada Maria Manuela das Neves Nunes a competência para a prática dos seguintes atos:
+Em aditamento à [Deliberação n.º 246/2012](https://diariodarepublica.pt/dr/detalhe/deliberacao/246-2012-1765852), de 13 de fevereiro de 2012, do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., publicada no Diário da República n.º 250, 2.ª série, de 27 de dezembro, e nos termos dos n.º 1 e 2 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo e no âmbito das competências referidas na alínea a) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 22/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2012-543922), de 30 de janeiro, do n.º 4 do artigo 5.º do mesmo diploma legal, bem como o uso das competências conferidas pelo n.º 3 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de fevereiro, alterada e republicada em anexo do [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro e alterada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 de junho e pela [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, e artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, alínea f) do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro e artigos 109.º e 110.º do Código dos Contratos Públicos, o Conselho Diretivo delibera delegar na Senhora Diretora do Departamento de Instalações e Equipamentos (DIE), cargo de direção intermédio de 1.º grau, licenciada [nome] a competência para a prática dos seguintes atos:
 
 1 - Exarar os vistos nos autos de Consignação, receção provisória e definitiva no âmbito dos processos de empreitadas de obras públicas.
 

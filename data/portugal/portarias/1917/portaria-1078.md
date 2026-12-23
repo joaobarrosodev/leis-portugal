@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1078-1917-431011
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1078-1917-431011
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/14801/07530753.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:23:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4d21211734aa65660489374a393ca47c94d68b7b36d10fb859c12950a1820e5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:23:24Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1078
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/14801/07530753.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/14801/07530753.pdf)
+
+Em harmonia com o decreto n.º 3:327, desta data, determino o seguinte:
+
+1.º Que todo o pessoal dos correios, telégrafos e tele fones sê conserve nas estações, postos ou serviços que lhe estavam distribuídos antes da mobilização, duranté as horas regulamentares o executando com o maior cuidado as funções que lhe competem.
+
+2.º Que, estando sujeitos às leis o regulamentos militares:
+
+a) Serão considerados como desertores e presos como tais, nos termos do Código de Justiça Militar, os funcionários, empregados e outro pessoal dos correios, telégratos e telefones que estejam ausentes dos seus lugares
+
+IMPHENSÁ NACIONAL DE LISBOA por mais do quarenta o oito horas, a contar das doze horas de hoje.
+
+b) Serio castigados com ponas disciplinares, nos termos do regulamento disciplinar do exército, os mesmos funcionários, empregados e demais pessoal, que estejam ausentes dos seus lugares é serviços por menos de quarenta o oito horas.
+
+c) Serão considerados como crimes de destruição do objoctos militares e “punidos nos termos do citado Código Militar toda e qualquer inutilização de material telégrafo-postal ou de artigos necessários à execução dos serviços dos correios e telégrafos.
+
+d) Será considerada como crime de insubordinação, e punida nos termos do Código de Justiça Militar, a recusa, por parto do pessoal dos correios e telégrafos, a executar as funções quo lhe competem ou outras da sua especialidade que lhe sejam doterminadas pelos sgus superiores militares e civis.
+
+e) Será punido nos termos do mesmo Código Militar o funcionário ou empregado dos correios, telógrafos e tolefones que incito os seus camaradas à prática de qualquer crime ou actos ilícitos, que evite ou tente evitar que 08 sous camaradas exerçam as suas funções ou cumpram as ordens recebidas-ou que os aconselhe a declararem-se em greve, revestindo tais actos excepcional gravidade desde que sejam praticados por dois ou mais daqueles funcionários ou empregados coligados ou revoltados.
+
+Paços do Governo da República, 1 de Seteinbro de 1917.— O Ministro da Guerra, José Mendes Ribeiro Nor-= ton de Matos.
+
+Cad EEE CCT EO EEE ET

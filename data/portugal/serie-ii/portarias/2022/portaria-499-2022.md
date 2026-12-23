@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182870112:por
 title: Portaria n.º 499/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, à assistente técnica Maria João Ribeiro Anjos Augusto
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, à assistente técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 499/2022
 
-Louvo a assistente técnica Maria João Ribeiro Anjos Augusto pela forma exemplar, muito competente e dedicada como desempenhou funções de apoio técnico-administrativo no meu Gabinete.
+Louvo a assistente técnica [nome] pela forma exemplar, muito competente e dedicada como desempenhou funções de apoio técnico-administrativo no meu Gabinete.
 
 No desempenho das suas funções de tratamento de texto, revelou sempre grande vontade de aprender, brio profissional, constante disponibilidade, desembaraço, educação e simpatia.
 
 Teve especial destaque no apoio ao atendimento telefónico dos gabinetes, nomeadamente aos antigos combatentes, e na forma como soube responder com profissionalismo e delicadeza a essa importante solicitação.
 
-Atentas as notáveis qualidades pessoais e profissionais reveladas nas funções que lhe foram atribuídas, que considero de elevada competência e desempenho, é de inteira e elementar justiça dar público conhecimento do meu muito apreço pela forma excecionalmente meritória como a assistente técnica Maria João Ribeiro Anjos Augusto soube sempre interpretar e executar as tarefas que lhe foram cometidas, devendo os serviços por si prestados serem reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atentas as notáveis qualidades pessoais e profissionais reveladas nas funções que lhe foram atribuídas, que considero de elevada competência e desempenho, é de inteira e elementar justiça dar público conhecimento do meu muito apreço pela forma excecionalmente meritória como a assistente técnica [nome] soube sempre interpretar e executar as tarefas que lhe foram cometidas, devendo os serviços por si prestados serem reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, à assistente técnica Maria João Ribeiro Anjos Augusto.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, à assistente técnica [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

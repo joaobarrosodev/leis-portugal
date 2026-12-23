@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:996320835:por
 title: Portaria n.º 34/2026/2
 short_title: null
-summary: Louva e concede a Medalha de Serviços Distintos, de Grau Prata, ao 070822-E, Coronel José Manuel António Gorgulho.
+summary: Louva e concede a Medalha de Serviços Distintos, de Grau Prata, ao [número], Coronel [nome].
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 34/2026/2
 
-Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o 070822-E, Coronel José Manuel António Gorgulho, pelas extraordinárias qualidades e virtudes pessoais demonstradas no desempenho das funções de assessor na Direção de Serviços de Planeamento Estratégico de Defesa (DPED) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos 17 meses.
+Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o [número], Coronel [nome], pelas extraordinárias qualidades e virtudes pessoais demonstradas no desempenho das funções de assessor na Direção de Serviços de Planeamento Estratégico de Defesa (DPED) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos 17 meses.
 
-O Coronel José Gorgulho revelou extraordinária dedicação e elevada competência profissional no acompanhamento e análise de matérias diversificadas, incluindo as relacionadas com as indústrias de defesa e com a Base Tecnológica e Industrial de Defesa (BTID), tanto no quadro da Aliança Atlântica como da União Europeia, bem como os projetos da Cooperação Estruturada Permanente (PESCO), no âmbito da Agência Europeia de Defesa (EDA), Inteligência Artificial e Espaço. O Coronel José Gorgulho participou ainda de forma muito relevante na elaboração de pareceres que visaram apoiar o processo de decisão política na participação de Portugal no NATO Innovation Fund.
+O Coronel [nome] revelou extraordinária dedicação e elevada competência profissional no acompanhamento e análise de matérias diversificadas, incluindo as relacionadas com as indústrias de defesa e com a Base Tecnológica e Industrial de Defesa (BTID), tanto no quadro da Aliança Atlântica como da União Europeia, bem como os projetos da Cooperação Estruturada Permanente (PESCO), no âmbito da Agência Europeia de Defesa (EDA), Inteligência Artificial e Espaço. O Coronel [nome] participou ainda de forma muito relevante na elaboração de pareceres que visaram apoiar o processo de decisão política na participação de Portugal no NATO Innovation Fund.
 
 Dos diversos vetores em que incidiu a sua muito valorosa ação, destacou-se, em particular, pela forma assertiva como, através de dinâmicas internas e externas, desenvolvidas em franca colaboração com as demais entidades setoriais, coordenou e impulsionou atividades nas várias linhas de esforço de apoio nacional à Ucrânia, no âmbito de várias coligações, com especial relevo para a Air Force Capability Coalition (AFCC).
 
 Militar com elevado espírito de missão e dedicação, extrema disciplina e elevada lealdade, evidenciou um notável sentido do dever e uma permanente orientação para a excelência no cumprimento das missões que lhe foram superiormente atribuídas. O seu desempenho, de inexcedível mérito, revelou um profundo compromisso com o bem servir, tendo sido amplamente reconhecido pelas entidades com quem se relacionou e pelos seus superiores hierárquicos.
 
-Pela atividade desenvolvida, extraordinário desempenho e pela afirmação constante das suas excecionais qualidades militares, é o Coronel José Gorgulho merecedor de público reconhecimento pela ação que desenvolveu de forma honrosa e brilhante, devendo os serviços por si prestados, dos quais resultou honra e lustre para a Defesa Nacional e para Portugal, serem considerados extraordinários, relevantes e distintos.
+Pela atividade desenvolvida, extraordinário desempenho e pela afirmação constante das suas excecionais qualidades militares, é o Coronel [nome] merecedor de público reconhecimento pela ação que desenvolveu de forma honrosa e brilhante, devendo os serviços por si prestados, dos quais resultou honra e lustre para a Defesa Nacional e para Portugal, serem considerados extraordinários, relevantes e distintos.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º, atento o disposto nos artigos 13.º e 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Serviços Distintos, de Grau Prata, ao 070822-E, Coronel José Manuel António Gorgulho.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º, atento o disposto nos artigos 13.º e 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Serviços Distintos, de Grau Prata, ao [número], Coronel [nome].
 
 18 de dezembro de 2025. - O Ministro da Defesa Nacional, Nuno Melo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 1131/2005. - Por deliberação de 7 de Julho de 2005 do conse
 
 Centro de Saúde de Guimarães:
 
-Carla Cristina Morais Pereira.
+[nome].
 
-Teresa Conceição Mota Coelho.
+[nome].
 
 (Não carecem de fiscalização prévia. Não são devidos emolumentos.)
 

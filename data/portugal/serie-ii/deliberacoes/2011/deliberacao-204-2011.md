@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2448818:por
 title: Deliberação n.º 204/2011
 short_title: null
-summary: Anulação de licença sem remuneração do Dr. Armindo Figueiredo
+summary: Anulação de licença sem remuneração do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 06/01/2011:
 
-Armindo José da Silva Figueiredo, Assistente Graduado em RCTFP, deste Hospital - autorizada a anulação da licença sem remuneração, ao abrigo do artigo 234 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09.
+[nome], Assistente Graduado em RCTFP, deste Hospital - autorizada a anulação da licença sem remuneração, ao abrigo do artigo 234 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09.
 
-11/01/2011. - A Técnica Superior dos Recursos Humanos, Jacinta Charneca.
+11/01/2011. - A Técnica Superior dos Recursos Humanos, [nome].
 
 204211905

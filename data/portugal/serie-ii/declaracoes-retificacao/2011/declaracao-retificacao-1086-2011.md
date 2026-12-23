@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ Câmara Municipal de Arganil, com sede na Praça Simões Dias, pessoa colectiva 
 
 E:
 
-Estafeira - Compra e Venda de Propriedades, S. A., com sede na Rua de Rodrigo da Fonseca, 24, 6.º Piso, em Lisboa, pessoa colectiva n.º 507431367, matriculada na Conservatória do Registo Comercial de Lisboa sob n.º 13 638, com o capital social de (euro) 50 000, representada neste acto por Pedro Jacobetty Vieira, na qualidade de procurador, como segundo outorgante.
+Estafeira - Compra e Venda de Propriedades, S. A., com sede na Rua de Rodrigo da Fonseca, 24, 6.º Piso, em Lisboa, pessoa colectiva n.º 507431367, matriculada na Conservatória do Registo Comercial de Lisboa sob n.º 13 638, com o capital social de (euro) [número], representada neste acto por [nome], na qualidade de procurador, como segundo outorgante.
 
 É mutuamente aceite e reciprocamente celebrado o presente contrato para planeamento, ao abrigo do disposto no n.º 1 do artigo 6.º-A do RJIGT, na redacção dada pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, o qual se rege pelas cláusulas seguintes:
 
@@ -245,23 +247,23 @@ Praça Simões Dias
 
 3304-954 Arganil
 
-Telefone: 235 200 150
+Telefone: [número]
 
-Fax: 235 200 158
+Fax: [número]
 
 Segundo outorgante:
 
 Estafeira - Compra e Venda de Propriedades, S. A.
 
-Administrador: Dr. Henrique dos Santos Pereira
+Administrador: Dr. [nome]
 
 Amoreiras, Torre 3, 5.º piso, 511,
 
 1070-274 Lisboa
 
-Telefone: 212 454 262
+Telefone: [número]
 
-Fax: 212 454 284
+Fax: [número]
 
 Cláusula XII
 

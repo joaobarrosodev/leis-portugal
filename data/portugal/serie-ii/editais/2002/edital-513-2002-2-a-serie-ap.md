@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,15 +174,15 @@ O CLECTN está sediado em instalações da Câmara Municipal de Torres Novas, a 
 
 1.8 - Representante da Escola Secundária de Maria Lamas.
 
-1.9 - Representante da Escola Secundária de Artur Gonçalves.
+1.9 - Representante da Escola Secundária de Artur [nome].
 
 1.10 - Representante da Associação Torrejana de Ensino Profissional.
 
-1.11 - Representante do Agrupamento Gil Paes.
+1.11 - Representante do Agrupamento [nome].
 
 1.12 - Representante do Agrupamento Humberto Delgado.
 
-1.13 - Representante do Colégio Diocesano de Andrade Corvo.
+1.13 - Representante do Colégio [nome].
 
 1.14 - Representante dos jardins-de-infância e do 1.º Ciclo do Ensino Básico do Ensino Particular.
 
@@ -190,21 +192,21 @@ O CLECTN está sediado em instalações da Câmara Municipal de Torres Novas, a 
 
 1.17 - Representante do Centro de Recuperação Infantil de Torres Novas.
 
-1.18 - Representante da Associação de Pais e Encarregados de Educação do Agrupamento Gil Paes.
+1.18 - Representante da Associação de Pais e Encarregados de Educação do Agrupamento [nome].
 
 1.19 - Representante da Associação de Pais e Encarregados de Educação do Agrupamento Humberto Delgado.
 
-1.20 - Representante da Associação de Pais e Encarregados de Educação da Escola ES/3 Maria Lamas.
+1.20 - Representante da Associação de Pais e Encarregados de Educação da Escola ES/3 [nome].
 
-1.21 - Representante da Associação de Pais e Encarregados de Educação da Escola ES/3 Artur Gonçalves.
+1.21 - Representante da Associação de Pais e Encarregados de Educação da Escola ES/3 [nome].
 
-1.22 - Representante da Associação de Pais e Encarregados de Educação do Colégio Diocesano de Andrade Corvo.
+1.22 - Representante da Associação de Pais e Encarregados de Educação do Colégio [nome].
 
 1.23 - Representante da Associações de Pais e Encarregados da Escola Profissional de Torres Novas.
 
-1.24 - Representante da Associação de Estudantes da Escola ES/3 Maria Lamas.
+1.24 - Representante da Associação de Estudantes da Escola ES/3 [nome].
 
-1.25 - Representante da Associação de Estudantes da Escola ES/3 Artur Gonçalves.
+1.25 - Representante da Associação de Estudantes da Escola ES/3 [nome].
 
 1.26 - Um representante da Associação de Estudantes de cada estabelecimento de ensino superior.
 
@@ -238,17 +240,17 @@ O CLECTN está sediado em instalações da Câmara Municipal de Torres Novas, a 
 
 2.4 - Representante de cada estabelecimento de ensino superior
 
-2.5 - Representante da Escola ES/3 de Maria Lamas.
+2.5 - Representante da Escola ES/3 de [nome].
 
-2.6 - Representante da Escola ES/3 de Artur Gonçalves.
+2.6 - Representante da Escola ES/3 de [nome].
 
 2.7 - Representante da Associação Torrejana de Ensino Profissional.
 
-2.8 - Representante do Agrupamento Gil Paes.
+2.8 - Representante do Agrupamento [nome].
 
 2.9 - Representante do Agrupamento Humberto Delgado.
 
-2.10 - Representante do Colégio Diocesano de Andrade Corvo.
+2.10 - Representante do Colégio [nome].
 
 2.11 - Representante dos jardins-de-infância e escolas do 1.º Ciclo do Ensino Básico particulares.
 

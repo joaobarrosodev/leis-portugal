@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 A Cadeia Penitenciária de Lisboa começou a ser construída em 1873, destinando-se a aplicar o Sistema Penitenciário introduzido em Portugal pela Reforma Penal e de Prisões de 1867, que substituía a moldura penal remanescente do Antigo Regime e determinava a criação de três cadeias gerais penitenciárias no país. A cadeia de Lisboa, destinada a condenados do sexo masculino, ficava situada nos arredores da cidade, no atual topo do Parque Eduardo VIII, junto da Quinta da Torre, onde estava instalado o Colégio Jesuíta de Campolide e atualmente se encontra a Faculdade de Economia da Universidade Nova de Lisboa.
 
-O grande complexo desenhado pelos engenheiros Pereira de Carvalho, Le Cocq e Ferraz traduz as novas exigências higiénicas e funcionais para o alojamento e vigilância de populações reclusas, seguindo o sistema panóptico radial, com planta em estrela, inaugurado pelo arquiteto inglês John Haviland na Eastern Penitentiary of Pennsylvania (Filadélfia) em 1829. O edifício central, completado por construções posteriores, é constituído por seis alas de quatro pisos, voltadas para um corredor central único que permite a vigilância de todas as celas, de forma a permitir a aplicação do regime celular contínuo, que implica a rigorosa separação dos condenados em todas as suas atividades. Tal disposição representa o desenvolvimento do princípio da "Inspection House", que teve influência determinante nos programas arquitetónicos das estruturas prisionais, hospitalares, educativas, psiquiátricas e mesmo comerciais ao longo de todo o século XIX.
+O grande complexo desenhado pelos engenheiros [nome], [nome] traduz as novas exigências higiénicas e funcionais para o alojamento e vigilância de populações reclusas, seguindo o sistema panóptico radial, com planta em estrela, inaugurado pelo arquiteto inglês [nome] na [nome] of Pennsylvania (Filadélfia) em 1829. O edifício central, completado por construções posteriores, é constituído por seis alas de quatro pisos, voltadas para um corredor central único que permite a vigilância de todas as celas, de forma a permitir a aplicação do regime celular contínuo, que implica a rigorosa separação dos condenados em todas as suas atividades. Tal disposição representa o desenvolvimento do princípio da "Inspection House", que teve influência determinante nos programas arquitetónicos das estruturas prisionais, hospitalares, educativas, psiquiátricas e mesmo comerciais ao longo de todo o século XIX.
 
 Exteriormente, o conjunto oitocentista exibe uma gramática decorativa de inspiração eclética, na linha das correntes revivalistas europeias oitocentistas, integrando ameias, vãos ogivais e uma sucessão de torreões neo-medievais que, estando simbolicamente adequada à função, se revela curiosamente desfasada em relação à modernidade das conceções que serviram o projeto.
 

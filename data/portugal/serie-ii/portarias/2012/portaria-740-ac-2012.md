@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2213963:por
 title: Portaria n.º 740-AC/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Paço de Fráguas, na Avenida do Paço, Fráguas, freguesia de Mosteiro
-  de Fráguas, concelho de Tondela, distrito de Viseu, e fixa a zona especial de proteção do mesmo monumento
+summary: Classifica como monumento de interesse público o [nome], na Avenida do Paço, Fráguas, freguesia de Mosteiro de Fráguas,
+  concelho de Tondela, distrito de Viseu, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 # Portaria n.º 740-AC/2012
 
-O Paço de Fráguas foi edificado cerca de 1644, sobre as ruínas de um paço quatrocentista, estando ligado à família Bandeira desde a sua primitiva fundação. O espaço é composto pela casa principal, a capela privativa, reconstruída em 1772, e o edifício que alberga a adega e o lagar.
+O [nome] foi edificado cerca de 1644, sobre as ruínas de um paço quatrocentista, estando ligado à família Bandeira desde a sua primitiva fundação. O espaço é composto pela casa principal, a capela privativa, reconstruída em 1772, e o edifício que alberga a adega e o lagar.
 
 Composto por duas alas que formam um L, o paço apresenta um modelo chão depurado de elementos decorativos, dividindo-se em piso térreo e andar nobre. As fachadas são ritmadas pela disposição regular das portas e das janelas. No interior, destacam-se os salões com tetos em gamela e conversadeiras. A capela, dedicada a Nossa Senhora dos Prazeres, apresenta uma fachada de gosto barroco, albergando no interior um retábulo de talha dourada e policroma.
 
-A classificação do Paço de Fráguas reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem.
+A classificação do [nome] reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem.
 
 A zona especial de proteção (ZEP) tem em consideração o ambiente rural em que o paço se insere e a sua integração na paisagem urbano-rural envolvente. A sua fixação visa salvaguardar a integridade física circundante e a relação visual do imóvel com o espaço rural envolvente.
 
@@ -116,7 +118,7 @@ Sob proposta dos serviços competentes, ao abrigo do disposto nos artigos 15.º,
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Paço de Fráguas, na Avenida do Paço, Fráguas, freguesia de Mosteiro de Fráguas, concelho de Tondela, distrito de Viseu, conforme planta de delimitação constante do Anexo à presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o [nome], na Avenida do Paço, Fráguas, freguesia de Mosteiro de Fráguas, concelho de Tondela, distrito de Viseu, conforme planta de delimitação constante do Anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

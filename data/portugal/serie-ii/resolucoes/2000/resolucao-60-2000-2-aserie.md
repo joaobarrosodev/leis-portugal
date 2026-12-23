@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,9 +165,9 @@ e) Definir estratégias visando a promoção de campanhas públicas com o object
 
 15 - O pessoal contratado a termo certo vence uma remuneração base mensal fixada por referência às escalas salariais das carreiras e categorias correspondentes às funções que vão desempenhar, definindo-se contratualmente os escalões em que se integrarão.
 
-16 - É designado presidente da Comissão Nacional do Euro o Engenheiro José Manuel da Costa Monteiro Consiglieri Pedroso.
+16 - É designado presidente da Comissão Nacional do Euro o Engenheiro [nome].
 
-17 - É designado coordenador executivo da mesma Comissão o licenciado Francisco António Dias Lopes.
+17 - É designado coordenador executivo da mesma Comissão o licenciado [nome].
 
 18 - São revogadas as Resoluções do Conselho de Ministros n.os [191/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/191-1997-677069), de 3 de Outubro, [39/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/39-1998-197117), de 5 de Março, e [42/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/42-1998-196953), de 5 de Março, bem como os despachos do Ministro das Finanças n.os 527/96-XIII, publicado no Diário da República, 2.ª série, de 26 de Dezembro de 1996, e 9444/97, publicado no Diário da República, 2.ª série, de 20 de Outubro de 1997.
 

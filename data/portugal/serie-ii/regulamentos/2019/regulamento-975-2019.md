@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ validation:
 
 Projeto do Regulamento e Tabela de Taxas e Preços
 
-António da Silva Ferreira, Presidente da Junta de Freguesia Pereira, torna público para efeitos do disposto nas alíneas d) e f) do n.º 1 do artigo 9.º conjugadas com a alínea h) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, conjugado com o disposto no artigo 101.º do Código de Procedimento Administrativo, aprovado pelo anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que de acordo com a deliberação da Junta de Freguesia de 17 de setembro de 2019 foi deliberado submeter à consulta pública, pelo prazo de 30 dias, a contar do dia seguinte ao da publicação do presente aviso, o projeto do Regulamento e Tabela de Taxas e Preços, o qual poderá ser consultado de seguida no presente aviso, nas instalações da Freguesia (Rua do Gimnodesportivo n.º 263 - Pereira - 3140-344 Pereira Montemor-o-Velho) e no respetivo sítio institucional na internet (http://www.freguesiadepereira.pt/). Os interessados podem apresentar eventuais sugestões, as quais deverão ser formuladas por escrito e dirigidas ao Senhor Presidente da Junta de Freguesia.
+António da Silva Ferreira, Presidente da Junta de Freguesia Pereira, torna público para efeitos do disposto nas alíneas d) e f) do n.º 1 do artigo 9.º conjugadas com a alínea h) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, conjugado com o disposto no artigo 101.º do Código de Procedimento Administrativo, aprovado pelo anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que de acordo com a deliberação da Junta de Freguesia de 17 de setembro de 2019 foi deliberado submeter à consulta pública, pelo prazo de 30 dias, a contar do dia seguinte ao da publicação do presente aviso, o projeto do Regulamento e Tabela de Taxas e Preços, o qual poderá ser consultado de seguida no presente aviso, nas instalações da Freguesia (Rua do Gimnodesportivo n.º 263 - Pereira - 3140-344 [nome]) e no respetivo sítio institucional na internet (http://www.freguesiadepereira.pt/). Os interessados podem apresentar eventuais sugestões, as quais deverão ser formuladas por escrito e dirigidas ao Senhor Presidente da Junta de Freguesia.
 
 27 de novembro de 2019. - O Presidente da Freguesia, António da Silva Ferreira.
 

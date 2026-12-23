@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,15 +87,15 @@ validation:
 
 O Conselho Administrativo da Escola Superior de Educação do Instituto Politécnico de Coimbra, em reunião de quinze de fevereiro de dois mil e vinte e quatro, deliberou delegar nos Presidentes das Comissões Científicas dos Departamentos a competência para, no ano económico de dois mil e vinte e quatro, autorizar o início de procedimento no âmbito da verba atribuída ao respetivo Departamento:
 
-a) Ana Rita Assunção Teixeira - Departamento de Artes e Tecnologias;
+a) [nome] - Departamento de Artes e Tecnologias;
 
-b) Alexandra Maria Fernandes Leandro - Departamento de Comunicação;
+b) [nome] - Departamento de Comunicação;
 
-c) Sílvia Maria Rodrigues da Cruz Parreiral - Departamento Educação, Desporto e Intervenção Social;
+c) [nome] - Departamento Educação, Desporto e Intervenção Social;
 
-d) Fernando Manuel Lourenço Martins - Departamento Formação de Educadores e Professores;
+d) [nome] - Departamento Formação de Educadores e Professores;
 
-e) Susana Maria Peixoto Godinho Lima - Departamento Turismo e Gastronomia.
+e) [nome] - Departamento Turismo e Gastronomia.
 
 O Conselho Administrativo deliberou ainda revogar a deliberação n.º 93/2023, publicada no Diário da República, 2.ª série, n.º 14, de 19 de janeiro de 2023.
 

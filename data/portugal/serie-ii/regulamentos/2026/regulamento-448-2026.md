@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -394,7 +396,7 @@ Prestação de serviços diversos e concessão de documentos
 | --- | --- |
 | 16 - No ato de entrada do pedidoCorresponde 50 % do Custo Administrativo apurado para a operação, conforme Tabela 12 do Anexo II. | 1,30 |
 | 17 - RegistoCorresponde a 63 % da taxa N de profilaxia médica. | 3,15 |
-| 18 - Licenciamento:Categoria A - Animais de companhiaCategoria B - Cão com fins económicosCategoria C - Animais para fins militaresCategoria D - Animais para investigação científicaCategoria E - Cão de caçaCategoria F - Cão GuiaCategoria G - Cão potencialmente perigosoCategoria H - Cão perigosoCategoria I - Gato | 3,153,15IsentoIsento3,15Isento10,5015,003,15 |
+| 18 - Licenciamento:Categoria A - Animais de companhiaCategoria B - Cão com fins económicosCategoria C - Animais para fins militaresCategoria D - Animais para investigação científicaCategoria E - Cão de caçaCategoria F - [nome] G - Cão potencialmente perigosoCategoria H - Cão perigosoCategoria I - Gato | 3,153,15IsentoIsento3,15Isento10,5015,003,15 |
 
 i) Cães-guia e de guarda de estabelecimentos do Estado, corpos administrativos, organismos de beneficência e de utilidade pública;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ A Unidade de Investimento na Agricultura e Pescas, integra a Divisão de Incenti
 
 As atribuições e competências prosseguidas por esta Unidade, resultaram do processo de integração da Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo, na CCDR Lisboa e Vale do Tejo, I. P. e da efetiva assunção das atribuições e competências daquela Direção Regional por este Instituto no dia 1 de março de 2024, pelo que importa dotar a mencionada divisão com o necessário e adequado dirigente intermédio de 2.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Fernando Alberto Lopes Gomes, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Incentivos à Agricultura e Pescas, da Unidade de Investimento na Agricultura e Pescas, deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Incentivos à Agricultura e Pescas, da Unidade de Investimento na Agricultura e Pescas, deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Incentivos à Agricultura e Pescas, da Unidade de Investimento na Agricultura e Pescas, depois de ponderado o curriculum e desempenho do Licenciado em Gestão de Empresas, Fernando Alberto Lopes Gomes, o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Incentivos à Agricultura e Pescas, da Unidade de Investimento na Agricultura e Pescas, depois de ponderado o curriculum e desempenho do Licenciado em Gestão de Empresas, [nome], o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, produzindo efeitos a 1 de março de 2024.
 
@@ -119,40 +121,6 @@ A nota curricular consta em anexo.
 
 Nota curricular
 
-1 - Dados Pessoais
-
-Fernando Alberto Lopes Gomes, nascido a 12 de fevereiro de 1974, natural de Pernes - Santarém.
-
-2 - Formação Académica
-
-Licenciado em Gestão de Empresas pelo Instituto Politécnico de Santarém.
-
-3 - Experiência Profissional
-
-Desde setembro de 2022 até fevereiro de 2024, Diretor do Departamento de Estruturas Vitivinícolas e Organização, do Instituto da Vinha e do Vinho, I. P.
-
-Desde março de 2015 até agosto de 2022, Chefe de Divisão de Investimento na Agricultura da Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo;
-
-De novembro de 2010 a fevereiro 2015, Técnico Superior na Direção de Serviços de Investimento da DRAPLVT, exercendo as funções de técnico analista de candidaturas no âmbito do PRODER, VITIS, análises de pedidos de pagamento, reconhecimento de Organizações de Produtores, análise de programas operacionais e coordenador no âmbito da gestão e análise de pedidos de pagamento no âmbito PRODER, PROMAR, VITIS e PRRN, controlo documental e garantias bancárias, controlo de qualidade aos pedidos de pagamento e acompanhamento de auditorias externas;
-
-De maio de 2010 a outubro de 2010, Técnico Superior na Divisão de Projetos Específicos, Auditoria e Assessoria da DRAPLVT, exercendo as funções de analista e coordenador no âmbito da gestão e análise de pedidos de pagamento no âmbito do PRODER;
-
-De 2008 a abril de 2010 Técnico Administrativo, no Núcleo de Auditoria Interna, Projetos Específicos e Assessoria, da DRAPLVT, exercendo as funções de analista e coordenador no âmbito da gestão e análise de pedidos de pagamento no âmbito do PRODER. Coordenação de equipa multidisciplinar no processo de arranque da vinha, exercendo também a função de analista de candidaturas ao arranque da vinha;
-
-De junho de 1996 a dezembro de 2007, Técnico Administrativo no IFADAP, exercendo as atividades de monitorização do Programa VITIS a nível regional, análise e controlo de projetos VITIS, Auditoria e controlo contabilístico aos projetos Medida 3 AGRO, análise e carregamento de propostas de crédito de campanha.
-
-4 - Outras atividades e formação complementar
-
-Presidente do Conselho Fiscal da CCAM Pernes e Alcanhões (2018);
-
-Membro do conselho fiscal da CCAM Pernes (2001-2017);
-
-Formador na área de informática e gestão (2008- 2012);
-
-Formador interno, e participante em diversas sessões como orador.
-
-Diversa Formação Profissional, das quais se destaca:
-
-FORGEP - Programa de Formação em Gestão Pública (INA); RC VITIS - Recolha de Candidaturas (IFAP); Motivação E Gestão de Equipas de Trabalho (GPP); A política regional da União Europeia - Comissão Europeia (Bruxelas); A política agrícola comum - Comissão Europeia (Bruxelas); A União europeia e a política de migração - Comissão Europeia (Bruxelas); Estatuto de Agricultura Familiar (DGADR); RGPD - para implementadores na administração publica (INA); A Contabilidade e a Fiscalidade na Atividade Agrícola (OTOC); Gestão por Objetivos e Competências (GPP); Biotecnologia e Agricultura (CIB); O Papel do Comité das Regiões no Processo Legislativo - Comité Regiões (Bruxelas); A Política de Desenvolvimento Rural 2014-2020 - Comissão Europeia (Bruxelas); Modernização e Capacitação das empresas (AGPRODER); Contratação Pública (ISLA); CAP - FORMADOR - Formação Inicial de Formadores; Sistema Integrado de Avaliação e desempenho na Administração Publica (INA); A Dinâmica do Sucesso das Organizações - Dr. Idalberto Chivenato (Brasil).
+[…]
 
 317481504

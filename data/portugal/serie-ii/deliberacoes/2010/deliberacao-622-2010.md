@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1113833:por
 title: Deliberação n.º 622/2010
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Maria Eduarda Galego Espernega
-  e Carina Isabel Martins Rodrigues na categoria de enfermeira especialista, área de saúde materna e obstetrícia
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de enfermeira
+  especialista, área de saúde materna e obstetrícia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 622/2010
 
-Por deliberação de 23 de Março de 2010 do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E.,e procedendo concurso interno de acesso limitado, foi autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com Maria Eduarda Galego Espernega e Carina Isabel Martins Rodrigues, na categoria de Enfermeira Especialista, Área de Saúde Materna e Obstetrícia, da Carreira de Enfermagem, dos Mapas de Pessoal dos Centros de Saúde de Vidigueira e Almodôvar, respectivamente, com efeitos à data da publicação.
+Por deliberação de 23 de Março de 2010 do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E.,e procedendo concurso interno de acesso limitado, foi autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com [nome], na categoria de Enfermeira Especialista, Área de Saúde Materna e Obstetrícia, da Carreira de Enfermagem, dos Mapas de Pessoal dos Centros de Saúde de Vidigueira e Almodôvar, respectivamente, com efeitos à data da publicação.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

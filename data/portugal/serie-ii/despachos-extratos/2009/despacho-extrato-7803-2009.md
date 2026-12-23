@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1206940:por
 title: Despacho (extracto) n.º 7803/2009
 short_title: null
-summary: Nomeação de Carlos Miguel Lopes de Carvalho Martins Gomes, técnico superior do mapa de pessoal civil do Instituto
-  Hidrográfico
+summary: Nomeação de [nome], técnico superior do mapa de pessoal civil do Instituto Hidrográfico
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 7803/2009
 
-Na sequência de homologação da lista de classificação final em 28 de Novembro de 2009 e por despacho do Vice-almirante Director-geral do Instituto Hidrográfico, de 10.03.2009, após conclusão do estágio, Carlos Miguel Lopes de Carvalho Martins Gomes inicia funções com contrato de trabalho em funções públicas por tempo indeterminado, como técnico superior do Mapa do Pessoal Civil do Instituto Hidrográfico, cuja posição remuneratória se situa entre a 1.ª e 2.ª e o nível remuneratório entre o 11 e 15, a que corresponde o vencimento mensal de 1167,15(euro). (Isento da fiscalização prévia do TC).
+Na sequência de homologação da lista de classificação final em 28 de Novembro de 2009 e por despacho do Vice-almirante Director-geral do Instituto Hidrográfico, de 10.03.2009, após conclusão do estágio, [nome] inicia funções com contrato de trabalho em funções públicas por tempo indeterminado, como técnico superior do Mapa do Pessoal Civil do Instituto Hidrográfico, cuja posição remuneratória se situa entre a 1.ª e 2.ª e o nível remuneratório entre o 11 e 15, a que corresponde o vencimento mensal de 1167,15(euro). (Isento da fiscalização prévia do TC).
 
 11 de Março de 2009. - O Chefe do Serviço de Pessoal, José Manuel Fialho Lourenço, capitão-tenente SEH.

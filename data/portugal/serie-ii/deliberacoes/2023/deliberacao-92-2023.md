@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,45 +111,45 @@ Assim, de harmonia com o disposto no n.º 3 do artigo 95.º da [Lei n.º 62/2007
 
 1 - O Conselho de Gestão desta Universidade, em reunião de 31 de outubro de 2022, deliberou por unanimidade, delegar, sem prejuízo dos poderes de avocação e revogação e sem possibilidade de subdelegação, nos Diretores das unidades orgânicas de ensino e investigação da Universidade e seguidamente indicados:
 
-Professora Doutora Ana Isabel Couto Neto da Silva Miranda, Diretora do Departamento de Ambiente e Ordenamento;
+Professora [nome], Diretora do Departamento de Ambiente e Ordenamento;
 
-Professor Doutor Fernando José Mendes Gonçalves, Diretor do Departamento de Biologia;
+Professor Doutor [nome], Diretor do Departamento de Biologia;
 
-Professora Doutora Odete Abreu Beirão da Cruz e Silva, Diretora do Departamento de Ciências Médicas;
+Professora [nome], Diretora do Departamento de Ciências Médicas;
 
-Professor Doutor Carlos José de Oliveira e Silva Rodrigues, Diretor do Departamento de Ciências Sociais, Políticas e do Território;
+Professor Doutor [nome], Diretor do Departamento de Ciências Sociais, Políticas e do Território;
 
-Professora Doutora Ana Isabel Barreto Furtado Franco de Albuquerque Veloso, Diretora do Departamento de Comunicação e Arte;
+Professora [nome], Diretora do Departamento de Comunicação e Arte;
 
-Professora Doutora Anabela Botelho Veloso, Diretora do Departamento de Economia, Gestão, Engenharia Industrial e Turismo;
+Professora [nome], Diretora do Departamento de Economia, Gestão, Engenharia Industrial e Turismo;
 
-Professor Doutor Carlos Fernandes da Silva, Diretor do Departamento de Educação e Psicologia;
+Professor Doutor [nome], Diretor do Departamento de Educação e Psicologia;
 
-Professor Doutor Nuno Miguel Gonçalves Borges de Carvalho, Diretor do Departamento de Eletrónica, Telecomunicações e Informática;
+Professor Doutor [nome], Diretor do Departamento de Eletrónica, Telecomunicações e Informática;
 
-Professor Doutor Rui Ramos Ferreira e Silva, Diretor do Departamento de Engenharia de Materiais e Cerâmica;
+Professor Doutor [nome], Diretor do Departamento de Engenharia de Materiais e Cerâmica;
 
-Professor Doutor José Claudino de Pinho Cardoso, Diretor do Departamento de Engenharia Civil;
+Professor Doutor [nome], Diretor do Departamento de Engenharia Civil;
 
-Professor Doutor Robertt Angelo Fontes Valente, Diretor do Departamento de Engenharia Mecânica;
+Professor Doutor [nome], Diretor do Departamento de Engenharia Mecânica;
 
-Professor Doutor João Miguel Sequeira Silva Dias, Diretor do Departamento de Física;
+Professor Doutor [nome], Diretor do Departamento de Física;
 
-Professor Doutor Eduardo Anselmo Ferreira da Silva, Diretor do Departamento de Geociências;
+Professor Doutor [nome], Diretor do Departamento de Geociências;
 
-Professor Doutor João Manuel Nunes Torrão, Diretor do Departamento de Línguas e Culturas;
+Professor Doutor [nome], Diretor do Departamento de Línguas e Culturas;
 
-Professor Doutor Manuel António Gonçalves Martins, Diretor do Departamento de Matemática;
+Professor Doutor [nome], Diretor do Departamento de Matemática;
 
-Professor Doutor Armando Jorge Domingues Silvestre, Diretor do Departamento de Química;
+Professor Doutor [nome], Diretor do Departamento de Química;
 
-Professor Doutor José Martinho Marques de Oliveira, Diretor da Escola Superior de Design, Gestão e Tecnologia de Produção Aveiro - Norte;
+Professor Doutor [nome], Diretor da Escola Superior de Design, Gestão e Tecnologia de Produção Aveiro - Norte;
 
-Professor Doutor Rui Jorge Dias Costa, Diretor da Escola Superior de Saúde de Aveiro;
+Professor Doutor [nome], Diretor da Escola Superior de Saúde de Aveiro;
 
-Professor Doutor Marco André da Silva Costa, Diretor da Escola Superior de Tecnologia e Gestão de Águeda;
+Professor Doutor [nome], Diretor da Escola Superior de Tecnologia e Gestão de Águeda;
 
-Professora Doutora Elisabete Fátima Simões Vieira, Diretora do Instituto Superior de Contabilidade e Administração de Aveiro,
+Professora [nome], Diretora do Instituto Superior de Contabilidade e Administração de Aveiro,
 
 a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam asseguradas a cabimentação e o compromisso orçamentais:
 
@@ -159,9 +161,9 @@ c) Autorizar a prática dos atos preparatórios e de execução relativos às ma
 
 2 - O Conselho de Gestão desta Universidade delega, sem prejuízo dos poderes de avocação e revogação e sem possibilidade de subdelegação, nos Coordenadores dos Laboratórios Associados Instituto de Materiais de Aveiro (CICECO) e o Centro de Estudos do Ambiente e do Mar (CESAM) e seguidamente indicados:
 
-Professor Doutor João Manuel da Costa e Araújo Pereira Coutinho, CICECO;
+Professor Doutor [nome], CICECO;
 
-Professor Doutor Amadeu Mortágua Velho da Maia Soares, CESAM,
+Professor Doutor [nome], CESAM,
 
 a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam asseguradas a cabimentação e o compromisso orçamentais:
 

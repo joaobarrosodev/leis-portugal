@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182033233:por
 title: Portaria n.º 445/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao agente Leonel Resende Lacerda dos Santos
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao agente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 445/2022
 
-Louvo o agente n.º 154964 Leonel Resende Lacerda dos Santos, do Corpo de Segurança Pessoal da Unidade Especial de Polícia da PSP, pela extraordinária competência profissional, abnegação e lealdade com que exerceu funções na equipa de segurança pessoal.
+Louvo o agente n.º [número] [nome], do Corpo de Segurança Pessoal da Unidade Especial de Polícia da PSP, pela extraordinária competência profissional, abnegação e lealdade com que exerceu funções na equipa de segurança pessoal.
 
 Com uma enorme disponibilidade para o serviço, pautou a sua conduta pela discrição e cordialidade, desempenhando a sua função com elevado sentido de responsabilidade, perícia, segurança e zelo.
 
-O agente Leonel Lacerda pautou a sua conduta pela dedicação e espírito de sacrifício, transmitindo tranquilidade nos momentos necessários. Releva-se a forma exemplar como contribuiu para o cumprimento das missões atribuídas, garantindo a minha segurança em diversas ocasiões.
+O agente [nome] pautou a sua conduta pela dedicação e espírito de sacrifício, transmitindo tranquilidade nos momentos necessários. Releva-se a forma exemplar como contribuiu para o cumprimento das missões atribuídas, garantindo a minha segurança em diversas ocasiões.
 
-Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços que o agente Leonel Lacerda prestou, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços que o agente [nome] prestou, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao agente n.º 154964 Leonel Resende Lacerda dos Santos.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao agente n.º [número] [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

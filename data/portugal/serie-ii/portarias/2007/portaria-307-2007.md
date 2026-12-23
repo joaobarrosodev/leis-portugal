@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:994874:por
 title: Portaria n.º 307/2007
 short_title: null
-summary: Graduação ao posto de capitão-tenente da classe de capelães do 7100199, capelão titular graduado em primeiro-tenente
-  António Rodrigues Borges da Silva (no quadro)
+summary: Graduação ao posto de capitão-tenente da classe de capelães do [número], capelão titular graduado em primeiro-tenente
+  [nome] (no quadro)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 # Portaria n.º 307/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente o 7100199, capelão titular graduado em primeiro-tenente António Rodrigues Borges da Silva (no quadro), nos termos da alínea c) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, a contar de 23 de Setembro de 2006, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente o [número], capelão titular graduado em primeiro-tenente [nome] (no quadro), nos termos da alínea c) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, a contar de 23 de Setembro de 2006, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 
 13 de Fevereiro de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

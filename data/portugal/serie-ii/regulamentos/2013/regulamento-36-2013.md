@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Para efeitos do presente regulamento, adotam-se as definições e abreviaturas c
 
 a) «ACN» (Aircraft classification number), número de classificação de Aeronave;
 
-b) «A-PAPI» (Abbreviated Precision Approach Path Indicator), sistema PAPI abreviado;
+b) «A-PAPI» ([nome]), sistema PAPI abreviado;
 
 c) «AT-VASIS» (Abbreviated T-VASIS), sistema T-VASIS abreviado;
 
@@ -154,7 +156,7 @@ f) «MA», o Manual de aeródromo;
 
 g) «Manual VFR», publicação emitida pelo prestador de serviços de informação aeronáutica em nome do Estado Português, que contém informação aeronáutica de caráter duradouro, destinada à navegação aérea segundo as regras de voo visual;
 
-h) «PAPI» (Precision Approach Path Indicator), indicador de precisão da ladeira de aproximação;
+h) «PAPI» ([nome]), indicador de precisão da ladeira de aproximação;
 
 i) «PEA», o Plano de Emergência do Aeródromo;
 

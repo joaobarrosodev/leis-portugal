@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -326,13 +328,13 @@ O presente regulamento foi aprovado por unanimidade na reunião da Junta de Freg
 
 O Presidente da Junta de Freguesia
 
-(Marco Paulo Teixeira Gonçalves)
+([nome])
 
 ___
 
 A Secretária da Junta de FreguesiaA Tesoureira da Junta de Freguesia
 
-(Rosa Marina de Castro da Silva) (Paula Freitas Menezes)
+([nome]) ([nome])
 
 ___ ___
 
@@ -340,11 +342,11 @@ Os Vogais
 
 ___ ___
 
-(Miguel Raposo de Sousa Jorge Silva)(Rute Nádia Moniz Caires)
+([nome])([nome])
 
 ___ ___
 
-(Alfredo Filipe Spínola Fernandes Correia)(Lívio Rómulo Soares Coelho)
+([nome])([nome])
 
 Aprovado em sessão extraordinária da Assembleia de Freguesia, realizada no dia 26 de abril de 2024, em conformidade com o preceituado na alínea f) do n.º 1 do artigo 9.º do Anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 

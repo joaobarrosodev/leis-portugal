@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,107 +110,107 @@ Tenente:
 
 RHL-OFI,
 
-ALF, RHL-OFI, 135899, F, Ana Raquel Morais Pinto Brochado - AFA
+ALF, RHL-OFI, [número], F, [nome] - AFA
 
-ALF, RHL-OFI, 136051, F, Hugo Miguel da Piedade Guerreiro - DINST
+ALF, RHL-OFI, [número], F, [nome] - DINST
 
-ALF, RHL-OFI, 135901, A, Nuno dos Santos Monteiro - DINST
+ALF, RHL-OFI, [número], A, [nome] - DINST
 
-ALF, RHL-OFI, 136050, H, Sónia Cristina Bilro Fernandes Silva - AFA
+ALF, RHL-OFI, [número], H, [nome] - AFA
 
-ALF, RHL-OFI, 135895, C, Carla Sofia Araújo Vilaca - AM1
+ALF, RHL-OFI, [número], C, [nome] - AM1
 
-ALF, RHL-OFI, 135898, H, Mónica Angelina Lopes Ruano - SAS
+ALF, RHL-OFI, [número], H, [nome] - SAS
 
 TINF,
 
-ALF, TINF, 136040, L, Francisco José da Silva Cardoso - AM1
+ALF, TINF, [número], L, [nome] - AM1
 
-ALF, TINF, 136037, L, Rui Manuel de Almeida Figueiredo - HFAR
+ALF, TINF, [número], L, [nome] - HFAR
 
-ALF, TINF, 135945, C, Rafael Matos Fernandes - DCSI
+ALF, TINF, [número], C, [nome] - DCSI
 
-ALF, TINF, 136048, F, Miguel Fernandes Nicolau Campos - CA
+ALF, TINF, [número], F, [nome] - CA
 
-ALF, TINF, 135936, D, Jorge Filipe Hipólito Marujo Morais da Cruz - DCSI
+ALF, TINF, [número], D, [nome] - DCSI
 
-ALF, TINF, 136036, B, André Pimentel Laranjeira do Carmo Azevedo - BA6
+ALF, TINF, [número], B, [nome] - BA6
 
-ALF, TINF, 136041, J, Ricardo José Soares da Cruz Ramalho Pereira - CFMTFA
+ALF, TINF, [número], J, [nome] - CFMTFA
 
-ALF, TINF, 135938, L, Bruno José de Carvalho Cavaleiro - AFA
+ALF, TINF, [número], L, [nome] - AFA
 
-ALF, TINF, 136044, C, Liliana Filipa Pereira Alves - HFAR
+ALF, TINF, [número], C, [nome] - HFAR
 
-ALF, TINF, 136042, G, Carla Sofia Leão Mira - CT
+ALF, TINF, [número], G, [nome] - CT
 
-ALF, TINF, 135937, B, Carlos Alexandre Goncalves de Castro - DCSI
+ALF, TINF, [número], B, [nome] - DCSI
 
 TOMET,
 
-ALF, TOMET, 135903, H, Luís Miguel Capelo Dias - CA
+ALF, TOMET, [número], H, [nome] - CA
 
-ALF, TOMET, 135902, K, Arlindo Miguel Viriato de Brito - BA4
+ALF, TOMET, [número], K, [nome] - BA4
 
 TOCART,
 
-ALF, TOCART, 135932, A, César David Pinto Matias Mesquita - CA
+ALF, TOCART, [número], A, [nome] - CA
 
-ALF, TOCART, 135925, J, Fábio Nuno Dias Camacho - CA
+ALF, TOCART, [número], J, [nome] - CA
 
-ALF, TOCART, 135922, D, Bruno Filipe Leal de Sousa - AM1
+ALF, TOCART, [número], D, [nome] - AM1
 
-ALF, TOCART, 135928, C, Ricardo Jorge Alves Ribeiro - BA1
+ALF, TOCART, [número], C, [nome] - BA1
 
-ALF, TOCART, 135924, L, João Vasco Rodrigues Vilela Machado - AM1
+ALF, TOCART, [número], L, [nome] - AM1
 
 TODCI,
 
-ALF, TODCI, 135927, E, António Marcos de Sousa Esteves - CA
+ALF, TODCI, [número], E, [nome] - CA
 
-ALF, TODCI, 135921, F, João José dos Santos Pais Saramago - CA
+ALF, TODCI, [número], F, [nome] - CA
 
 TPAA,
 
-ALF, TPAA, 135914, C, Marta Martins da Silva Berhan da Costa - CFMTFA
+ALF, TPAA, [número], C, [nome] - CFMTFA
 
-ALF, TPAA, 135251, C, Maria Alexandra Gouveia Goncalves - BA6
+ALF, TPAA, [número], C, [nome] - BA6
 
-ALF, TPAA, 136046, K, Inês Isabel Pereira Soares - AFA
+ALF, TPAA, [número], K, [nome] - AFA
 
-ALF, TPAA, 135918, F, Carlos David Marques Pedreiro - AFA
+ALF, TPAA, [número], F, [nome] - AFA
 
-ALF, TPAA, 136045, A, Inês Da Cruz Lourenço Roque - DGPRM
+ALF, TPAA, [número], A, [nome] - DGPRM
 
-ALF, TPAA, 135907, L, Paulo Alexandre Alves de Sá - CASO
+ALF, TPAA, [número], L, [nome] - CASO
 
-ALF, TPAA, 135917, H, Viviana Filipa Monteiro Rebelo Soares - CFMTFA
+ALF, TPAA, [número], H, [nome] - CFMTFA
 
-ALF, TPAA, 135943, G, João Paulo Pereira Bastos Antunes - BALUM
+ALF, TPAA, [número], G, [nome] - BALUM
 
-ALF, TPAA, 135908, J, Valter Franco da Silva - DFFA
+ALF, TPAA, [número], J, [nome] - DFFA
 
-ALF, TPAA, 135919, D, Ana Rita Barroso Ponces - BA1
+ALF, TPAA, [número], D, [nome] - BA1
 
-ALF, TPAA, 135906, B, Maria Luísa Santos Arteiro Ribeiro - BA5
+ALF, TPAA, [número], B, [nome] - BA5
 
-ALF, TPAA, 135942, J, Cláudia Patrícia Correia Amoedo - DP
+ALF, TPAA, [número], J, [nome] - DP
 
-ALF, TPAA, 135912, G, Ivo André Trindade Fonseca - CFMTFA
+ALF, TPAA, [número], G, [nome] - CFMTFA
 
-ALF, TPAA, 135913, E, Sandrina Cardoso Ferreira - SAF
+ALF, TPAA, [número], E, [nome] - SAF
 
-ALF, TPAA, 135910, L, Tito Gonçalo Henriques Pedroso - DAT
+ALF, TPAA, [número], L, [nome] - DAT
 
 PA-OFI,
 
-ALF, PA-OFI, 135941, L, Roberto Manuel Henriqueto Goucha - AT1
+ALF, PA-OFI, [número], L, [nome] - AT1
 
-ALF, PA-OFI, 135940, B, Helder Filipe Nunes Matildes - BA1
+ALF, PA-OFI, [número], B, [nome] - BA1
 
-ALF, PA-OFI, 136049, D, Nelson Filipe de Jesus - CFMTFA
+ALF, PA-OFI, [número], D, [nome] - CFMTFA
 
-ALF, PA-OFI, 136047, H, Ricardo Jorge Heleno dos Santos - BA4
+ALF, PA-OFI, [número], H, [nome] - BA4
 
 Contam a antiguidade desde 15 de agosto de 2013.
 
@@ -216,6 +218,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-29 de agosto de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+29 de agosto de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 207218237

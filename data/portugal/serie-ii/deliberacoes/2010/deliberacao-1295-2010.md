@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1295/2010
 
-1 - Ao abrigo do disposto no artigo 11.º, do Regimento do Conselho de Gestão do ISCTE - Instituto Universitário de Lisboa, adiante designado por ISCTE-IUL, e tendo por base a necessidade de garantir a permanência da gestão, o Conselho de Gestão, em reunião de 7 de Julho de 2010, deliberou cometer à Licenciada Teresa de Jesus Iria Salvador Laureano, Administradora do ISCTE-IUL, a competência para proferir decisões e praticar outros actos relativos aos Serviços, Unidades Funcionais e Núcleos que de si dependam, nomeadamente:
+1 - Ao abrigo do disposto no artigo 11.º, do Regimento do Conselho de Gestão do ISCTE - Instituto Universitário de Lisboa, adiante designado por ISCTE-IUL, e tendo por base a necessidade de garantir a permanência da gestão, o Conselho de Gestão, em reunião de 7 de Julho de 2010, deliberou cometer à Licenciada [nome], Administradora do ISCTE-IUL, a competência para proferir decisões e praticar outros actos relativos aos Serviços, Unidades Funcionais e Núcleos que de si dependam, nomeadamente:
 
 1 - Actos de gestão geral:
 

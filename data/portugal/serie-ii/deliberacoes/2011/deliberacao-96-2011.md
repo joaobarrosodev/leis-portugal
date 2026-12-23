@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 # Deliberação n.º 96/2011
 
-O Conselho de Gestão da Faculdade de Belas Artes da Universidade de Lisboa, constituído pelo director da Faculdade Professor Auxiliar Luís Jorge Rodrigues Gonçalves, Secretária Coordenadora Licenciada Ana Paula Costa Carreira e pelo membro nomeado pelo director em 28 de Outubro de 2010, e pelo subdirector, Professor Doutor João Paulo Queiroz, reunido em 13 de Dezembro de 2010, deliberou nos termos do artigo 50.º dos seus Estatutos:
+O Conselho de Gestão da Faculdade de Belas Artes da Universidade de Lisboa, constituído pelo director da Faculdade Professor Auxiliar [nome], Secretária Coordenadora Licenciada [nome] e pelo membro nomeado pelo director em 28 de Outubro de 2010, e pelo subdirector, Professor Doutor [nome], reunido em 13 de Dezembro de 2010, deliberou nos termos do artigo 50.º dos seus Estatutos:
 
 1 - Delegar a competência para autorização de pagamentos, num dos membros do Conselho de Gestão, após prévia autorização da despesa pelo Director da Faculdade;
 
-2 - Autorizar a emissão de meios de pagamento com a assinatura de dois membros do Conselho de Gestão, sendo que, em obediência ao princípio da desconcentração administrativa, que permite aos órgãos dirigentes da Administração libertar-se de tarefas da gestão corrente a fim de poderem mais eficazmente prosseguir as atribuições que estão a seu cargo, tendo em conta o volume de pagamentos a efectuar, que qualquer pagamento carece de duas assinaturas para ser válido e que posteriormente todos os processos de pagamento são homologados em reunião de Conselho de Gestão, delegar em Bernardina do Amparo Gomes da Costa Vilarinho, Assistente Técnica da Faculdade de Belas Artes, a ocupar o posto de trabalho de tesoureira, a competência para substituir um dos membros do Conselho de Gestão na emissão dos meios de pagamento, após formalização dos procedimentos atrás mencionados;
+2 - Autorizar a emissão de meios de pagamento com a assinatura de dois membros do Conselho de Gestão, sendo que, em obediência ao princípio da desconcentração administrativa, que permite aos órgãos dirigentes da Administração libertar-se de tarefas da gestão corrente a fim de poderem mais eficazmente prosseguir as atribuições que estão a seu cargo, tendo em conta o volume de pagamentos a efectuar, que qualquer pagamento carece de duas assinaturas para ser válido e que posteriormente todos os processos de pagamento são homologados em reunião de Conselho de Gestão, delegar em [nome], Assistente Técnica da Faculdade de Belas Artes, a ocupar o posto de trabalho de tesoureira, a competência para substituir um dos membros do Conselho de Gestão na emissão dos meios de pagamento, após formalização dos procedimentos atrás mencionados;
 
-3 - Constituir o Fundo de Maneio para 2011, em nome de Bernardina do Amparo Gomes da Costa Vilarinho para efectuar pagamentos a dinheiro de despesas de reduzido montante da Faculdade de Belas Artes;
+3 - Constituir o Fundo de Maneio para 2011, em nome de [nome] para efectuar pagamentos a dinheiro de despesas de reduzido montante da Faculdade de Belas Artes;
 
 4 - Esta deliberação revoga a deliberação n.º 790/210, de 28 de Abril, publicado no Diário da República, 2.ª série, n.º 82.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,17 +91,17 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 2013, ingressar no Quadro Permanente do Serviço de administração militar no posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante aluno, 13895301, Nelson Leandro da Silva Guimarães - 14,98
+Aspirante aluno, [número], [nome] - 14,98
 
-Aspirante aluno, 06197010, Andreia de Fátima de Sousa Ribeiro - 14,60
+Aspirante aluno, [número], [nome] - 14,60
 
-Aspirante aluno, 09633606, Nuno Miguel da Silva Pragana - 14,58
+Aspirante aluno, [número], [nome] - 14,58
 
-Aspirante aluno, 08969410, Inês Filipa Andrade Costa - 14,24
+Aspirante aluno, [número], [nome] - 14,24
 
-Aspirante aluno, 19905210, João Filipe Rodrigues Pinheiro - 14,15
+Aspirante aluno, [número], [nome] - 14,15
 
-Aspirante aluno, 14564510, Duarte Miguel Bugalho Nogueiro - 13,32
+Aspirante aluno, [número], [nome] - 13,32
 
 Os referidos militares contam a antiguidade no posto de Alferes, desde 01 de outubro de 2013, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados na primeira posição da estrutura remuneratória do posto de Alferes, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

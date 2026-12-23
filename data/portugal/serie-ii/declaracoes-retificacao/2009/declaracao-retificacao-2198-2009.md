@@ -4,7 +4,7 @@ id: pt:dre:3203665:por
 title: Declaração de Rectificação n.º 2198/2009
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 13426/2009, publicado no Diário da República, 2.ª série, n.º 110, de 8 de
-  Junho de 2009, a p 22995, relativo à mestre Cristina Maria Neves Pereira Campos
+  Junho de 2009, a p [número], relativo à mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ validation:
 
 # Declaração de rectificação n.º 2198/2009
 
-Por ter sido publicado com inexactidão no Diário da República 2.ª série n.º 110 de 8 de Junho de 2009, página 22995, o [Despacho (extracto) n.º 13426/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13426-2009-2943256) (2.ª série) relativo à Mestre Cristina Maria Neves Pereira Campos, rectifica-se que onde se lê:
+Por ter sido publicado com inexactidão no Diário da República 2.ª série n.º 110 de 8 de Junho de 2009, página 22995, o [Despacho (extracto) n.º 13426/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13426-2009-2943256) (2.ª série) relativo à Mestre [nome], rectifica-se que onde se lê:
 
-"Mestre Cristina Maria Neves Pereira Campos- autorizado a prorrogação do contrato como assistente além do quadro desta Facudade"
+"Mestre [nome]- autorizado a prorrogação do contrato como assistente além do quadro desta Facudade"
 
 Deve ler-se:
 
-"Mestre Cristina Maria Neves Pereira Campos, por despacho do Presidente do Conselho Directivo, da Faculdade de Motricidade Humana, de 25/10/2007, proferido por delegação de competências, do Reitor da UTL, publicado no D. R. 2.ª série n.º 101, de 25/05/2007, foi autorizado o contrato administrativo de provimento, por um ano renovável por triénios, como Assistente Convidada a 40 %, além quadro da Faculdade de Motricidade Humana, com efeitos a partir de 25 de Outubro de 2007"
+"Mestre [nome], por despacho do Presidente do Conselho Directivo, da Faculdade de Motricidade Humana, de 25/10/2007, proferido por delegação de competências, do Reitor da UTL, publicado no D. R. 2.ª série n.º 101, de 25/05/2007, foi autorizado o contrato administrativo de provimento, por um ano renovável por triénios, como Assistente Convidada a 40 %, além quadro da Faculdade de Motricidade Humana, com efeitos a partir de 25 de Outubro de 2007"
 
 26 de Junho de 2009. - O Secretário, João Mendes Jacinto.
 

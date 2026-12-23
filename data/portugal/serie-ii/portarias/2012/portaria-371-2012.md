@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Portaria n.º 371/2012
 
-A PROMICHOTEL - Atividades Hoteleiras, Lda., pretende desenvolver um projeto de investimento que tem por objeto a reconversão da Pensão S. Paulo, em Fátima, no Hotel Marianos da Imaculada Conceição.
+A PROMICHOTEL - Atividades Hoteleiras, Lda., pretende desenvolver um projeto de investimento que tem por objeto a reconversão da Pensão S. Paulo, em Fátima, no Hotel [nome].
 
 O projeto em apreço é financiado pelo Turismo de Portugal, I. P., no contexto da linha Crédito ao Investimento no Turismo - Protocolo Bancário, criado no âmbito do artigo 3.º do Regime Geral dos Financiamentos do Turismo de Portugal, I. P., aprovado pelo despacho normativo n.º 31/2009, de 27 de agosto, alterado pelo despacho normativo n.º 16/2010, de 18 de junho, ambos do Secretário de Estado do Turismo.
 

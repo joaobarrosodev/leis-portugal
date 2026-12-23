@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,7 +240,7 @@ II
 
 1 - O artigo 20.º, n.º 1, da Constituição da República assegura a todos o acesso ao direito e aos tribunais para defesa dos seus direitos e interesses legalmente protegidos, não podendo a justiça ser denegada por insuficiência de meios económicos.
 
-Como anotam Jorge Miranda e Rui Medeiros, referenciando jurisprudência do Tribunal Constitucional, «a Constituição não consagra, no artigo 20.º, um direito de acesso ao direito e aos tribunais gratuito ou tendencialmente gratuito, sendo admissível o estabelecimento da exigência de uma contrapartida pela prestação dos serviços de administração da Justiça» (5).
+Como anotam [nome], referenciando jurisprudência do Tribunal Constitucional, «a Constituição não consagra, no artigo 20.º, um direito de acesso ao direito e aos tribunais gratuito ou tendencialmente gratuito, sendo admissível o estabelecimento da exigência de uma contrapartida pela prestação dos serviços de administração da Justiça» (5).
 
 Consagrada a regra da onerosidade do exercício do direito de acesso à justiça e aos tribunais, estabeleceram-se para situações de debilidade económica mecanismos de apoio judiciário, de modo a evitar que seja prejudicado o efetivo direito de ação ou de defesa.
 
@@ -252,7 +254,7 @@ O princípio da justiça retribuída foi inequivocamente assumido pelo legislado
 
 Em sentido técnico-jurídico, esse conceito «significa as despesas ou encargos judiciais com os processos de natureza cível, criminal, administrativa ou tributária, isto é, o dispêndio necessário à obtenção em juízo da declaração de um direito ou da verificação de determinada situação fáctica» (12).
 
-Em sede fiscal, a doutrina vem considerando que as taxas constituem, como os impostos, obrigações legais, podendo o respetivo pressuposto de facto revestir, para Alberto Xavier, três modalidades típicas bem definidas: a atividade administrativa de prestação de um serviço, a utilização do domínio público e a remoção de um limite jurídico imposto à livre atividade dos particulares» (13). O mesmo Autor distingue, conforme e natureza da atividade desenvolvida pela entidade pública, entre as taxas judiciais e as taxas administrativas, reconduzindo-se as primeiras ao conceito tradicional de custas, abarcando três realidades distintas: o imposto de justiça, o imposto de selo e os encargos (14).
+Em sede fiscal, a doutrina vem considerando que as taxas constituem, como os impostos, obrigações legais, podendo o respetivo pressuposto de facto revestir, para [nome], três modalidades típicas bem definidas: a atividade administrativa de prestação de um serviço, a utilização do domínio público e a remoção de um limite jurídico imposto à livre atividade dos particulares» (13). O mesmo Autor distingue, conforme e natureza da atividade desenvolvida pela entidade pública, entre as taxas judiciais e as taxas administrativas, reconduzindo-se as primeiras ao conceito tradicional de custas, abarcando três realidades distintas: o imposto de justiça, o imposto de selo e os encargos (14).
 
 Apesar da sua designação, o imposto de justiça sempre se configurou como uma verdadeira taxa, enquanto contraprestação devida pelo exercício de uma atividade pública. Exatamente porque o imposto de justiça constituía uma taxa que remunerava os serviços de justiça, o legislador entendeu alterar a sua designação para taxa de justiça (15) (16).
 
@@ -668,11 +670,11 @@ Em face do exposto, formulam-se as seguintes conclusões:
 
 (14) Ob. cit., p. 49.
 
-(15) Cf. Nuno de Sá Gomes, Manual de Direito Fiscal, volume I, 1996, Editora Rei dos Livros, p. 74, nota 137. A alteração ocorreu com o [Decreto-Lei n.º 387-D/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-d-1987-670074), de 29 de dezembro, com a substituição da designação «imposto de justiça», constante do n.º 2 do artigo 1.º do Código das Custas Judiciais de 1962, pela de «taxa de justiça».
+(15) Cf. [nome], Manual de Direito Fiscal, volume I, 1996, Editora Rei dos Livros, p. 74, nota 137. A alteração ocorreu com o [Decreto-Lei n.º 387-D/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-d-1987-670074), de 29 de dezembro, com a substituição da designação «imposto de justiça», constante do n.º 2 do artigo 1.º do Código das Custas Judiciais de 1962, pela de «taxa de justiça».
 
 (16) Acompanhou-se o parecer deste Conselho n.º 79/2004, de 27 de abril de 2006, publicado no Diário da República, 2.ª série, n.º 93, de 15 de maio de 2007.
 
-(17) Para maiores desenvolvimentos sobre estes princípios, v. José Alberto dos Reis, Código de Processo Civil Anotado, Volume II, 3.ª edição - reimpressão, Coimbra Editora, Coimbra, 1981, pp. 188 e segs., José Lebre de Freitas, A. Montalvão Machado e Rui Pinto, Código de Processo Civil Anotado, Volume 2.º, Coimbra Editora, 2001, pp. 176-180, e Salvador da Costa, Código das Custas Judiciais, Anotado e Comentado, cit., pp. 30-31, e Regulamento das Custas Processuais, Anotado e Comentado, 2.ª edição, Almedina, 2009, pp. 46-47.
+(17) Para maiores desenvolvimentos sobre estes princípios, v. [nome], Código de Processo Civil Anotado, Volume II, 3.ª edição - reimpressão, Coimbra Editora, Coimbra, 1981, pp. 188 e segs., [nome], [nome], Código de Processo Civil Anotado, Volume 2.º, Coimbra Editora, 2001, pp. 176-180, e Salvador da Costa, Código das Custas Judiciais, Anotado e Comentado, cit., pp. 30-31, e Regulamento das Custas Processuais, Anotado e Comentado, 2.ª edição, Almedina, 2009, pp. 46-47.
 
 (18) Regulamento das Custas Processuais, Anotado e Comentado, cit., p. 55.
 
@@ -730,7 +732,7 @@ Cumpre ainda referir que a Lei Orgânica do Ministério da Justiça, aprovada pe
 
 Este parecer foi votado na sessão do conselho consultivo da Procuradoria-Geral da República de 19 de abril de 2012.
 
-Fernando José Matos Pinto Monteiro - Manuel Pereira Augusto de Matos (relator) - Fernando Bento - Maria Manuela Flores Ferreira - Paulo Joaquim da Mota Osório Dá Mesquita - Alexandra Ludomila Ribeiro Fernandes Leitão - Maria Isabel Fernandes da Costa.
+[nome] - [nome] (relator) - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Este parecer foi homologado por despacho de S. Ex.ª o Secretário de Estado da Administração Interna de 17 de maio de 2012.
 

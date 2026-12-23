@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,108 +92,108 @@ A elevada dedicação, o dinamismo e o profissionalismo dos dirigentes revelaram
 
 Nestes termos, e em nome de todos, reconhecemos publicamente a colaboração prestada pelos seguintes dirigentes e responsáveis de serviços:
 
-Dr.ª Lina Silva Santos.
+Dr.ª [nome].
 
-Dr.ª Isabel Abreu.
+Dr.ª [nome].
 
-Dr. Heitor Costa.
+Dr. [nome].
 
-Dr.ª Dina Lopes.
+Dr.ª [nome].
 
-Dr. Óscar Carvalho.
+Dr. [nome].
 
-Dr. Paulo Reis.
+Dr. [nome].
 
-Prof.ª Doutora Maria do Céu Costa.
+Prof.ª [nome].
 
-Prof. Doutor Batel Marques.
+Prof. [nome].
 
-Dr.ª Isaura Vieira.
+Dr.ª [nome].
 
-Prof. Doutor Higuinaldo Neves.
+Prof. [nome].
 
-Dr.ª Ana Maria Gomes.
+Dr.ª [nome].
 
-Dr. Valdemar Cristóvão.
+Dr. [nome].
 
-Dr.ª Raquel Basto.
+Dr.ª [nome].
 
-Dr. Jacinto Bernardo.
+Dr. [nome].
 
-Dr. Paulo Antunes.
+Dr. [nome].
 
-Dr.ª Maria de Jesus Rosa.
+Dr.ª [nome].
 
-Dr.ª Ana Aires.
+Dr.ª [nome].
 
-Dr.ª Fernanda Ralha.
+Dr.ª [nome].
 
-Engenheira Amélia Júdice.
+Engenheira [nome].
 
-Dr.ª Maria Madalena Maria.
+Dr.ª [nome].
 
-Dr.ª Cláudia Bicho.
+Dr.ª [nome].
 
-Dr.ª Judite Neves.
+Dr.ª [nome].
 
-Dr.ª Leonor Meisel.
+Dr.ª [nome].
 
-Dr.ª Regina Carmona.
+Dr.ª [nome].
 
-Dr. Miguel Antunes.
+Dr. [nome].
 
-Dr.ª Marília Noronha.
+Dr.ª [nome].
 
-Dr.ª Ana Maria Corrêa Nunes.
+Dr.ª [nome].
 
-Dr.ª Helena Beaumont.
+Dr.ª [nome].
 
-Dr. Luiz Santiago.
+Dr. [nome].
 
-Dr. Manuel Schiappa.
+Dr. [nome].
 
-Dr.ª Maria João Portela.
+Dr.ª [nome].
 
-Dr. Ricardo Davidson.
+Dr. [nome].
 
-Dr. Ângelo Silva.
+Dr. [nome].
 
-Dr. Luís Meirinho Soares.
+Dr. [nome].
 
-Doutora Margarida Menezes Ferreira.
+Doutora [nome].
 
-Dr. Eduardo Mesquita da Cruz.
+Dr. [nome].
 
-Dr.ª Eugénia Lopes.
+Dr.ª [nome].
 
-Dr.ª Sara Macedo.
+Dr.ª [nome].
 
-Dr.ª Mónica Galo.
+Dr.ª [nome].
 
-Dr.ª Inocência Pinto.
+Dr.ª [nome].
 
-Dr.ª Ana Bento.
+Dr.ª [nome].
 
-Dr.ª Helena Duarte.
+Dr.ª [nome].
 
-Dr.ª Isabel Pereira.
+Dr.ª [nome].
 
-Dr.ª Fátima Canedo.
+Dr.ª [nome].
 
-Engenheiro Elias Tavares.
+Engenheiro [nome].
 
-Engenheiro Pedro Oliveira.
+Engenheiro [nome].
 
-Dr.ª Cláudia Ferreira.
+Dr.ª [nome].
 
-Dr. Pedro Santos.
+Dr. [nome].
 
-Dr.ª Ana Moreira.
+Dr.ª [nome].
 
-António Sousa.
+[nome].
 
-Idalina Silva.
+[nome].
 
-Teresa Moleiro.
+[nome].
 
 19 de Julho de 2005. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - Manuel das Neves Dias, vogal - Alexandra Bordalo, vogal.

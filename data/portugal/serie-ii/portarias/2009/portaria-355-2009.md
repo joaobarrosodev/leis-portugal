@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2040772:por
 title: Portaria n.º 355/2009
 short_title: null
-summary: Promoção ao posto de COR do TCOR TMAEQ 018020-D Alberto Lameiras Salgueiro
+summary: Promoção ao posto de COR do TCOR TMAEQ [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de Oficiais TMAEQ
 
 Coronel:
 
-TCOR TMAEQ ADCN 018020-D Alberto Lameiras Salgueiro - CASP.
+TCOR TMAEQ ADCN [número] [nome] - CASP.
 
-Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupa a vaga de COR em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TMAEQ 032126-F Vitor Manuel Rebelo Caria, verificada em 06NOV08.
+Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupa a vaga de COR em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TMAEQ [número] [nome], verificada em 06NOV08.
 
 Conta a antiguidade e os efeitos administrativos desde 06NOV08.
 

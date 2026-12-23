@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:940847892:por
 title: Deliberação n.º 1328/2025
 short_title: null
-summary: Nomeia, em regime de substituição, Paulo Miguel de Carvalho Sucena, para o cargo de chefe de divisão do Núcleo Sub-Regional
-  de Coimbra.
+summary: Nomeia, em regime de substituição, [nome], para o cargo de chefe de divisão do Núcleo Sub-Regional de Coimbra.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 1328/2025
 
-Por deliberação de 25 de setembro de 2025, do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., e face à necessidade de assegurar a continuidade das atribuições cometidas ao serviço, foi designado, em regime de substituição e nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Técnico Superior Paulo Miguel de Carvalho Sucena, para o cargo de Chefe de Divisão do Núcleo Sub-Regional de Coimbra, em virtude da aposentação do anterior titular, com efeitos a 1 de outubro de 2025. O nomeado reúne os requisitos legais exigidos, bem como a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme se comprova na nota curricular que se anexa.
+Por deliberação de 25 de setembro de 2025, do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., e face à necessidade de assegurar a continuidade das atribuições cometidas ao serviço, foi designado, em regime de substituição e nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Técnico Superior [nome], para o cargo de Chefe de Divisão do Núcleo Sub-Regional de Coimbra, em virtude da aposentação do anterior titular, com efeitos a 1 de outubro de 2025. O nomeado reúne os requisitos legais exigidos, bem como a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme se comprova na nota curricular que se anexa.
 
 Por delegação de competências, ao abrigo da [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), de 9 de abril, publicada no Diário da República, n.º 70, 2.ª série.
 
@@ -99,50 +100,6 @@ Por delegação de competências, ao abrigo da [Deliberação n.º 445/2024](htt
 
 ## ANEXO — Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Paulo Miguel de Carvalho Sucena;
-
-Data de nascimento: 5 de agosto de 1963;
-
-Naturalidade: Águeda;
-
-Membro Efetivo da Ordem dos Engenheiros - Cédula Profissional n.º 27131.
-
-2 - Habilitações literárias:
-
-Curso de Engenheiro Agrónomo - Especialidade de Economia Agrária e Sociologia Rural, 1990, pelo Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
-
-3 - Experiência profissional:
-
-Em 1992 e 1993 na Direção Geral de Hidráulica e Engenharia Agrícola e em 1994 no Instituto de Estruturas Agrárias e Desenvolvimento Rural, apoio à coordenação dos trabalhos do “Projeto de Emparcelamento Rural do Vale do Lis”;
-
-De 1994 a 1997, no Instituto de Estruturas Agrárias e Desenvolvimento Rural, e em 1997 no Instituto de Hidráulica Engenharia Rural e Ambiente, Coordenação do “Perímetro de Emparcelamento Rural da Freguesia de Alvorninha”, e presidência da Comissão de Trabalho no perímetro de emparcelamento rural das “Courelas do Campo de Coruche”;
-
-Em 1998, no Instituto de Hidráulica Engenharia Rural e Ambiente, elaboração do estudo “Delimitação da área a regar no âmbito do aproveitamento hidroagrícola da bacia do rio Xévora”;
-
-De 1999, a 2003 no Instituto de Hidráulica Engenharia Rural e Ambiente, de 2003, a 2007, no Instituto de Desenvolvimento Rural e Hidráulica, de 2007 e 2008, na Direção-Geral de Agricultura e Desenvolvimento Rural, Técnico Superior da Divisão de Estruturação Agrária;
-
-Em 2008 e 2009, membro da Comissão Técnica de Acompanhamento dos Projetos de emparcelamento rural de “Águeda, Borralha, Recardães e Espinhel” e de “Lamas do Vouga e Macinhata do Vouga”;
-
-De 2009 a 2024, na Direção Regional de Agricultura e Pescas do Centro, Técnico Superior do Núcleo de Pombal da Delegação de Leiria;
-
-De março a novembro de 2024, Inspetor Fitossanitário na Direção-Geral de Alimentação e Veterinária;
-
-Desde dezembro de 2024 até à data, na Comissão de Coordenação e Desenvolvimento Regional do Centro, Técnico Superior do Núcleo Sub-Regional de Coimbra.
-
-4 - Formação profissional:
-
-Curso de “Planeamento Físico de Infraestruturas” D.G.H.E.A., Portimão, 1992;
-
-Curso Internacional de Rega e Drenagem - Módulo “Caminhos Rurais”, no âmbito do programa de cooperação técnica luso-espanhola D.G.H.E.A./I.R.Y.D.A. - Lisboa e Fundão 1993;
-
-Curso Internacional de Rega e Drenagem - Módulo “Avaliação de Terras para Rega e Visita de Estudo”, no âmbito do programa de cooperação técnica luso-espanhola I.R.Y.D.A. - Madrid 1994;
-
-Curso “Emparcelamento Rural Integrado”, CNFT Canha 1999;
-
-Curso de Inspeção Fitossanitária e Curso de Inspeção no âmbito da Produção, Controlo e Certificação de Materiais Vitícolas, DGAV 2017;
-
-De 2009 a 2024 formações IFAP: iB - Recolha e Atualização, iSIP - Atualização do Parcelário; Comunicação de Transferências de Direitos, PU - Regras de Elegibilidade e Recolha online de Candidaturas.
+[…]
 
 319660859

@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:989598494:por#n-5'
     detail: a [Deliberação n.º 657/2023], de 27 de junho, a [Deliberação n.º 504/2024], de 17 de abril, a [Deliberação n.º
       835/2024], de 27 de junho e a [Deliberação n.º 965/2025], de 25 de julho.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 21 de maio de 2024: Delegação de competências do Conselho de Gestão no Diretor da Faculdade de Economia da Universidade de Coimbra
 
-Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, nos n.os1 e 2 do artigo 9.º e no artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro e alterados e republicados pelo [Despacho Normativo n.º 11/2024](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2024-860479516), o Conselho de Gestão delega, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, as competências seguidamente enunciadas, no Diretor da Faculdade de Economia, Professor Doutor José Manuel Oliveira Mendes, com possibilidade de subdelegação, exceto se estiver expressamente referida a impossibilidade de subdelegação, nos termos da lei vigente e das normas e regulamentos internos da Universidade, no que ao âmbito da respetiva Unidade Orgânica diga respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
+Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, nos n.os1 e 2 do artigo 9.º e no artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro e alterados e republicados pelo [Despacho Normativo n.º 11/2024](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2024-860479516), o Conselho de Gestão delega, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, as competências seguidamente enunciadas, no Diretor da Faculdade de Economia, Professor Doutor [nome], com possibilidade de subdelegação, exceto se estiver expressamente referida a impossibilidade de subdelegação, nos termos da lei vigente e das normas e regulamentos internos da Universidade, no que ao âmbito da respetiva Unidade Orgânica diga respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
 
 1 - No âmbito da gestão patrimonial:
 

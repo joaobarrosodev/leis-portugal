@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Considerando que o Edital n.º 750/2025, publicado no Diário da República, 2.�
 
 Assim, no número IV do Edital n.º 750/2025, na composição do júri, onde se lê:
 
-«Doutora Ana Arruda, Investigadora Principal com Agregação da Faculdade de Letras da Universidade de Lisboa;»
+«Doutora [nome], Investigadora Principal com Agregação da Faculdade de Letras da Universidade de Lisboa;»
 
 deve ler-se:
 
-«Doutora Ana Margarida Arruda, Investigadora Coordenadora da Faculdade de Letras da Universidade de Lisboa;»
+«Doutora [nome], Investigadora Coordenadora da Faculdade de Letras da Universidade de Lisboa;»
 
 25 de junho de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

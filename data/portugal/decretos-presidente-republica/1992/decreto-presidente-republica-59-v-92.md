@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:159170:por
 title: Decreto do Presidente da República n.º 59-V/92
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Augusto Rocha de Sousa no processo n.º 19/86
-  da 3.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca da Guarda
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 3.ª Secção
+  do 2.º Juízo do Tribunal Judicial da Comarca da Guarda
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Augusto Rocha de Sousa, de 25 anos de idade, no processo n.º 19/86 da 3.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca da Guarda é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 25 anos de idade, no processo n.º [número] da 3.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca da Guarda é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1992.
 

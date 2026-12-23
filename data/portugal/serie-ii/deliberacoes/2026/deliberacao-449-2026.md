@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,41 +94,41 @@ Homologação da lista unitária de ordenação final relativa ao procedimento c
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 03 de fevereiro de 2026, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 4 (quatro) postos de trabalho na categoria de enfermeiro especialista da carreira de enfermagem e especial de enfermagem em enfermagem de reabilitação, no âmbito do mapa de pessoal da Unidade Local de Saúde Almada Seixal, E. P. E., a que se reporta o [Aviso (extrato) n.º 15903/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15903-2025-922704130), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
 
-1 - Ana Raquel Escaleira Almeida Correia Viegas - 14,50 valores
+1 - [nome] - 14,50 valores
 
-2 - Vanessa Beatriz Oliveira Santos - 13,70 valores
+2 - [nome] - 13,70 valores
 
-3 - João Manuel Silva Viegas - 12,75 valores
+3 - [nome] - 12,75 valores
 
-4 - Marisa Daniela Portugês Nunes - 12,45 valores
+4 - [nome] - 12,45 valores
 
-5 - Sandra Cristina Valadas Rosa de São Bento - 12,10 valores
+5 - [nome] - 12,10 valores
 
-6 - Nelson Alves Costa Pardal - 11,75 valores
+6 - [nome] - 11,75 valores
 
-7 - Ana Rita Cunha Cordeiro - 11,20 valores
+7 - [nome] - 11,20 valores
 
-8 - Vanda Sofia Ferreira Valentim - 11,15 valores
+8 - [nome] - 11,15 valores
 
-9 - Paulo Manuel da Costa Galego - 11,05 valores
+9 - [nome] - 11,05 valores
 
-10 - Mónica Filipa dos Santos Veterano Messias Pinto - 10,95 valores
+10 - [nome] - 10,95 valores
 
-11 - Paula Alexandra Marques Fernandes - 10,85 valores
+11 - [nome] - 10,85 valores
 
-12 - Pedro Miguel Melo Faustino - 10,80 valores
+12 - [nome] - 10,80 valores
 
-13 - Célia Maria Piteira Vicente - 10,40 valores
+13 - [nome] - 10,40 valores
 
-14 - Joana Rita de Assis Teodoro - 10,30 valores
+14 - [nome] - 10,30 valores
 
-15 - Maria Inês Horta Costa - 10,20 valores
+15 - [nome] - 10,20 valores
 
-16 - Cristina Isabel Raposo Domingues - 10,15 valores
+16 - [nome] - 10,15 valores
 
-17 - Patricia Isabel Lopes do Nascimento Rodrigues - 9,90 valores
+17 - [nome] - 9,90 valores
 
-18 - Cláudia Sofia de Matos Santos - 9,65 valores
+18 - [nome] - 9,65 valores
 
 A presente homologação será disponibilizada na página eletrónica da Unidade Local de Saúde Almada Seixal, E. P. E.
 

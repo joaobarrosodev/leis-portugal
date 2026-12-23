@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:220341541:por
 title: Regulamento n.º 960/2023
 short_title: null
-summary: Aprova o Regulamento de Atribuição de Bolsa Universitária Alberto da Cunha Ferreira
+summary: Aprova o Regulamento de Atribuição de Bolsa Universitária [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Preâmbulo
 
-O executivo da Junta de Freguesia de Arganil deliberou, na sua reunião de 27 de novembro de 2020, a atribuição de uma bolsa de apoio ao ensino superior, proposta que teve o apoio de todos os elementos da Assembleia. A bolsa é intitulada Bolsa Universitária Alberto da Cunha Ferreira e destina-se a premiar os estudantes do 12.º ano da Escola Secundária de Arganil que mostrem vontade e capacidade para prosseguir com os estudos, a nível superior, e que não tenham os meios financeiros para o fazer.
+O executivo da Junta de Freguesia de Arganil deliberou, na sua reunião de 27 de novembro de 2020, a atribuição de uma bolsa de apoio ao ensino superior, proposta que teve o apoio de todos os elementos da Assembleia. A bolsa é intitulada Bolsa Universitária [nome] e destina-se a premiar os estudantes do 12.º ano da Escola Secundária de Arganil que mostrem vontade e capacidade para prosseguir com os estudos, a nível superior, e que não tenham os meios financeiros para o fazer.
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento estabelece as normas de atribuição de uma bolsa de estudo por parte da Junta de Freguesia de Arganil, intitulada Bolsa Universitária Alberto da Cunha Ferreira.
+O presente Regulamento estabelece as normas de atribuição de uma bolsa de estudo por parte da Junta de Freguesia de Arganil, intitulada Bolsa Universitária [nome].
 
 ###### Artigo 2.º — Objetivos
 
@@ -98,7 +100,7 @@ A bolsa prevista no presente regulamento visa apoiar a prossecução dos estudos
 
 ###### Artigo 3.º — Natureza e periodicidade das bolsas
 
-1 - A Bolsa Universitária Alberto da Cunha Ferreira é uma prestação pecuniária equivalente a 1500 (mil e quinhentos) euros.
+1 - A Bolsa Universitária [nome] é uma prestação pecuniária equivalente a 1500 (mil e quinhentos) euros.
 
 2 - A bolsa será paga em três prestações de 500 (quinhentos) euros, reportando-se o seu pagamento ao primeiro mês de aulas de cada ano letivo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2983/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 21630/2009, publicado no Diário da República, 2.ª série, n.º 232, de 30 de Novembro de 2009, a p. 48817, rectifica-se que onde se lê «Verónica Mónica Teixeira» deve ler-se «Vera Mónica Teixeira».
+Por ter saído com inexactidão o aviso (extracto) n.º 21630/2009, publicado no Diário da República, 2.ª série, n.º 232, de 30 de Novembro de 2009, a p. [número], rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 2 de Dezembro de 2009. - A Directora, Lurdes da Conceição Miranda de Figueiredo Pereira.
 

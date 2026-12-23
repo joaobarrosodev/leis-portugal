@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 3025/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 235, de 4 de Dezembro de 2009, a p. 49185, o aviso (extracto) n.º 21851/2009 (2.ª série), rectifica-se que onde se lê «Maria Isabel Jesus Pires» deve ler-se «Maria Isabel Jesus Ferreira».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 235, de 4 de Dezembro de 2009, a p. [número], o aviso (extracto) n.º 21851/2009 (2.ª série), rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 9 de Dezembro de 2009. - O Director de Serviços, Laudelino Pinheiro.
 

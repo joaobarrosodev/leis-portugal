@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Deliberação n.º 63/2002 - AP. - Por deliberação de 11 de Outubro de 2001 do
 
 Ratificada a renovação de contratos de trabalho a termo certo, por três meses, com início em 8 de Setembro de 2001, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções correspondentes à categoria de enfermeira, nível 1, com as seguintes profissionais:
 
-Ana Isabel Balão Duarte.
+[nome].
 
-Vanda Sofia Lomba Aguiar Campos.
+[nome].
 
-Maria Elisabete Monteiro Silva.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 

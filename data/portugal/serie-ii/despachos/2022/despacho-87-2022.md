@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,17 +110,17 @@ validation:
 
 Ao abrigo do ponto xxxvii), da alínea c), do n.º 2, do [Despacho n.º 9587/2021](https://diariodarepublica.pt/dr/detalhe/despacho/9587-2021-172275178), de 20 de setembro, do Superintendente do Pessoal, publicado no Diário da República, 2.ª série n.º 192, de 1 de outubro de 2021, manda o Diretor de Pessoal, nos termos da alínea d) do n.º 1 do artigo 72.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 90/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942), de 29 de maio, e alterado pela [Lei n.º 10/2018](https://diariodarepublica.pt/dr/detalhe/lei/10-2018-114796181), de 2 de março, obtida autorização do Ministro da Defesa Nacional, em despacho de 29 de abril de 2021, e do Ministro de Estado e das Finanças, em despacho de 17 de dezembro de 2021, relativa às promoções constantes no Memorando n.º 003/CCEM/2021, de 7 de abril, do Conselho de Chefes de Estado-Maior, promover por escolha ao posto de Sargento-Ajudante, em conformidade com o previsto na alínea c) do artigo 229.º do mesmo Estatuto, os Seguintes Primeiros-Sargentos da classe de Maquinistas Navais:
 
-9320301 Nuno Duarte Ferreira da Silva Correia Garvão (no quadro)
+[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar 31 de março de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 402787 Sargento-Ajudante MQ Custódio Francisco Garcia Costa. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 203599 Sargento-Ajudante MQ Hélio Teles Godinho dos Santos Amaral.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar 31 de março de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Sargento-Ajudante MQ [nome]. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante MQ [nome].
 
-9330501 Pedro António Ribeiro da Cunha (no quadro)
+[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 6 de outubro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 6200191 Sargento-Ajudante MQ Jorge Alberto Rosado Silva. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9320301 Sargento-Ajudante MQ Nuno Duarte Ferreira da Silva Correia Garvão.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 6 de outubro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Sargento-Ajudante MQ [nome]. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante MQ [nome].
 
-424491 Paulo José Barbosa Pinto (no quadro)
+[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 13 de outubro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 339090 Sargento-Ajudante MQ João Carlos José. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9330501 Sargento-Ajudante MQ Pedro António Ribeiro da Cunha.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 13 de outubro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Sargento-Ajudante MQ [nome]. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante MQ [nome].
 
 As promoções obedecem ao efetivo autorizado constante no [Decreto-Lei n.º 104/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2020-151865082), de 22 de dezembro, sendo realizadas de acordo com a fundamentação constante do n.º 1 do Anexo A, do Memorando n.º 003/CCEM/2021, de 7 de abril, do Conselho de Chefes de Estado-Maior e destinam-se a prover necessidades imprescindíveis identificadas na estrutura orgânica ou exercer funções estatutárias de acordo com a alínea c) do n.º 4 do artigo 236.º do EMFAR, atribuíveis ao posto e classe das presentes vacaturas.
 

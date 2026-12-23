@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -250,7 +252,7 @@ validation:
 
 # Regulamento n.º 746/2025
 
-Isaltino Afonso Morais, licenciado em Direito, presidente da Câmara Municipal de Oeiras:
+[nome], licenciado em Direito, presidente da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 13, realizada em 27 de maio de 2025, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 16 de abril de 2025, a alteração ao Regulamento de Permissões Administrativas, Taxas e Outras Receitas do Município de Oeiras e que seguidamente se transcreve:
 
@@ -5446,7 +5448,7 @@ d) A azul para elementos a legalizar.
 
 As escalas indicadas nos desenhos não dispensam a cotagem, quer nos desenhos com as cores convencionais, quer nos desenhos com a proposta final.
 
-Os ficheiros em formato DWG devem ser elaborados sobre a “Planta Base Cartográfica”, devendo conter a área total de intervenção objeto do pedido, bem como os limites dos usos. No caso de processos de loteamento deverão conter as camadas a preencher pelo requerente, mencionadas nas alíneas do n.º 14. Os limites devem ser do tipo área (polígonos fechados), sem utilização de tramas ou preenchimentos. Os dados tipo texto devem utilizar o tipo de letra True Type Font.
+Os ficheiros em formato DWG devem ser elaborados sobre a “Planta Base Cartográfica”, devendo conter a área total de intervenção objeto do pedido, bem como os limites dos usos. No caso de processos de loteamento deverão conter as camadas a preencher pelo requerente, mencionadas nas alíneas do n.º 14. Os limites devem ser do tipo área (polígonos fechados), sem utilização de tramas ou preenchimentos. Os dados tipo texto devem utilizar o tipo de letra [nome].
 
 As folhas contidas num ficheiro DWFx devem ser criadas no formato e escala igual ao de impressão, devendo ser exportado com a devida georreferenciação no sistema de coordenadas PT-TM06/ETRS89, garantindo ainda que:
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Do anexo ao regulamento n.º 20/2003 consta uma lista de ocorrências cuja notif
 
 No âmbito das ocorrências relacionadas com a gestão do tráfego aéreo, foram estabelecidas pelo EUROCONTROL, com o objectivo de harmonização dos níveis de segurança a nível europeu, requisitos regulamentares de segurança (ESARR), que Portugal, enquanto Estado signatário da Convenção Internacional que criou o EUROCONTROL, está obrigado a cumprir.
 
-O EUROCONTROL Safety Regulatory Requirement 2 (ESARR 2) estabelece a obrigatoriedade da implementação de um sistema que assegure, para além da notificação das ocorrências relacionadas com a gestão do tráfego aéreo, a sua correcta avaliação ao nível da segurança aérea, com o objectivo da prevenção de futuros acidentes e incidentes.
+O [nome] 2 (ESARR 2) estabelece a obrigatoriedade da implementação de um sistema que assegure, para além da notificação das ocorrências relacionadas com a gestão do tráfego aéreo, a sua correcta avaliação ao nível da segurança aérea, com o objectivo da prevenção de futuros acidentes e incidentes.
 
 O presente regulamento visa, assim, complementar o regime estabelecido no regulamento n.º 20/2003, de 13 de Maio, no âmbito das ocorrências relativas à gestão do tráfego aéreo, incorporando os requisitos adicionais estabelecidos no ESARR 2.
 

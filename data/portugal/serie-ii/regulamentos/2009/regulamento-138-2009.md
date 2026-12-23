@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ c) Município - Município da Figueira da Foz, promotor do designado parque indu
 
 d) Câmara Municipal - Câmara Municipal da Figueira da Foz
 
-e) Entidade Gestora - Figueira Paraindústria - Gestão de Parques, S.A, responsável pelo cumprimento das disposições legais e regulamentares aplicáveis, apreciação das candidaturas para instalação de unidades económicas no designado Parque Industrial, bem como pela promoção e manutenção do parque e funcionamento dos respectivos serviços e instalações.
+e) Entidade Gestora - [nome] - Gestão de Parques, S.A, responsável pelo cumprimento das disposições legais e regulamentares aplicáveis, apreciação das candidaturas para instalação de unidades económicas no designado Parque Industrial, bem como pela promoção e manutenção do parque e funcionamento dos respectivos serviços e instalações.
 
 f) Candidato - Pessoa singular ou colectiva interessada em instalar unidade económica, nas condições definidas no presente Regulamento.
 

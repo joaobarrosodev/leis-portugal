@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 # Regulamento n.º 269/2023
 
-Maria Cristina Andrade Pedra Costa, por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de abril de 2022 e publicitado pelo [Edital n.º 216/2022](https://diariodarepublica.pt/dr/detalhe/edital/216-2022-179671348), da mesma data, Vice-Presidente, torna público que a Câmara Municipal, em reunião ordinária de 2 de fevereiro de 2023 e a Assembleia Municipal em sessão ordinária de 24 de fevereiro do corrente ano, aprovaram o Regulamento de Bolsas de Investigação do Município do Funchal, cujo teor se publica em anexo.
+[nome], por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de abril de 2022 e publicitado pelo [Edital n.º 216/2022](https://diariodarepublica.pt/dr/detalhe/edital/216-2022-179671348), da mesma data, Vice-Presidente, torna público que a Câmara Municipal, em reunião ordinária de 2 de fevereiro de 2023 e a Assembleia Municipal em sessão ordinária de 24 de fevereiro do corrente ano, aprovaram o Regulamento de Bolsas de Investigação do Município do Funchal, cujo teor se publica em anexo.
 
 24 de fevereiro de 2023. - A Vice-Presidente, Maria Cristina Andrade Pedra Costa.
 

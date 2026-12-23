@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 768/2001 - AP. - Por deliberação de 23 de Fevereiro de 2001
 
 Autorizada a renovação do horário acrescido (quarenta e duas horas semanais) por seis meses, a partir de 23 de Fevereiro de 2001, às enfermeiras do serviço do bloco operatório da sala de partos:
 
-Ana Maria Silva Cerqueira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Fátima Linhares Sendim Passos, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Teresa Maria Salvado Correia Gomes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Isabel Cristina Santos Jesus Pinheiro, enfermeira graduada.
+[nome], enfermeira graduada.
 
 15 de Março de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

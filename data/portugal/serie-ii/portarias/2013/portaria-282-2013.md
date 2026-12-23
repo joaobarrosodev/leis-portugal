@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ validation:
 
 A Capela de Nossa Senhora de Porto Salvo fica situada numa antiga área rural, hoje integrada no núcleo urbano, em implantação destacada que proporciona ampla visão da barra do Tejo. A sua presença neste local, servindo de guia para os navegantes, atraiu desde sempre os donativos dos pescadores e marinheiros de Lisboa, que muito engrandeceram o seu interior. Data do século XVI a construção da primeira capela, demolida em 1670 e reconstruída a partir do mesmo ano. Entre 1734 e o final do século XVIII decorreram importantes campanhas de decoração do templo, que recebeu revestimentos azulejares, telas e talha barroca.
 
-A capela atual, rodeada por adro murado, é antecedida por alpendre destinado a albergar os romeiros. Na fachada sobressai o revestimento de azulejos barrocos setecentistas de grande qualidade, conjugando composições ornamentais, assinadas por Policarpo de Oliveira Bernardes, e painéis figurativos, representando milagres alusivos ao orago. Ainda no exterior merece destaque o cruzeiro de pedra, datado de 1759, proveniente do Sítio dos Moinhos, na estrada Porto Salvo - Oeiras, que foi transportado para o interior da capela em 1918, e mais tarde colocado no adro.
+A capela atual, rodeada por adro murado, é antecedida por alpendre destinado a albergar os romeiros. Na fachada sobressai o revestimento de azulejos barrocos setecentistas de grande qualidade, conjugando composições ornamentais, assinadas por [nome], e painéis figurativos, representando milagres alusivos ao orago. Ainda no exterior merece destaque o cruzeiro de pedra, datado de 1759, proveniente do Sítio dos Moinhos, na estrada Porto Salvo - Oeiras, que foi transportado para o interior da capela em 1918, e mais tarde colocado no adro.
 
-No interior existem igualmente belos silhares de azulejos azuis e brancos, onde se incluem algumas figurações raras, encimados por telas com molduras em talha dourada e policromada datadas da campanha de 1740 e atribuíveis ao pintor António da Silva. Na capela-mor, os azulejos estão datados de 1734 e pertencem à parceria Bartolomeu Antunes - Nicolau de Freitas. O interessante retábulo-mor seiscentista, com estrutura maneirista e algumas soluções decorativas proto-barrocas, é em talha dourada e policromada.
+No interior existem igualmente belos silhares de azulejos azuis e brancos, onde se incluem algumas figurações raras, encimados por telas com molduras em talha dourada e policromada datadas da campanha de 1740 e atribuíveis ao pintor [nome]. Na capela-mor, os azulejos estão datados de 1734 e pertencem à parceria [nome] - [nome]. O interessante retábulo-mor seiscentista, com estrutura maneirista e algumas soluções decorativas proto-barrocas, é em talha dourada e policromada.
 
 A classificação da Capela de Nossa Senhora de Porto Salvo, incluindo o adro e cruzeiro, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica, urbanística e paisagística.
 

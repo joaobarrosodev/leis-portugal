@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:936377469:por
 title: Deliberação n.º 1206/2025
 short_title: null
-summary: Delegação de competências pelo diretor Carlos Manuel Guerreiro Gomes Luís aos adjuntos, no âmbito dos exames nacionais
-  e provas de equivalência à frequência.
+summary: Delegação de competências pelo diretor [nome] aos adjuntos, no âmbito dos exames nacionais e provas de equivalência
+  à frequência.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1206/2025
 
-Na qualidade de Diretor do Agrupamento de Escolas João de Deus, Carlos Manuel Guerreiro Gomes Luís, no uso das competências que me são conferidas, nos termos definidos no disposto no artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com a redação introduzida pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, delego na adjunta do ensino secundário, professora Ana Margarida Guerreiro Casimiro, no adjunto do 2.º e 3.º ciclos, Professor Hugo Miguel Gago Barradas e na adjunta da pré/1.ºciclo, professora Maria Otília Santos Matias Fernandes, as competências inerentes aos Exames Nacionais, Provas de Equivalência à Frequência, do ano letivo 2025/2026 e anos seguintes, em conformidade com as linhas orientadoras do Júri Nacional de exames e legislação.
+Na qualidade de Diretor do Agrupamento de Escolas [nome], [nome], no uso das competências que me são conferidas, nos termos definidos no disposto no artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com a redação introduzida pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, delego na adjunta do ensino secundário, professora [nome], no adjunto do 2.º e 3.º ciclos, Professor [nome] e na adjunta da pré/1.ºciclo, professora [nome], as competências inerentes aos Exames Nacionais, Provas de Equivalência à Frequência, do ano letivo 2025/2026 e anos seguintes, em conformidade com as linhas orientadoras do Júri Nacional de exames e legislação.
 
 23 de julho de 2025. - O Diretor, Carlos Manuel Guerreiro Gomes Luís.
 

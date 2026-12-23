@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ A intervenção visa responder aos anseios da comunidade local, suprindo, as nec
 
 Constrope - Construções, S. A.
 
-Aquino Construções, S. A.
+[nome], S. A.
 
 Lena Construções Atlântico, S. A.
 
@@ -126,17 +128,17 @@ Lena Construções Atlântico, S. A.
 
 Efectivos
 
-Paulo Jorge da Cunha Catarino Silva, Técnico Superior, que presidirá;
+[nome], Técnico Superior, que presidirá;
 
-Baptista António Marchante Catita, Técnico Superior;
+[nome], Técnico Superior;
 
-Elsa da Conceição Pisaflores Cantador, Técnica Superior;
+[nome], Técnica Superior;
 
 Suplentes
 
-Maria Helena Coelho Faria, Técnica Superior, que substituirá o presidente nas suas faltas e impedimentos;
+[nome], Técnica Superior, que substituirá o presidente nas suas faltas e impedimentos;
 
-Fernando Jorge Madruga Maranga, Técnico Superior;"
+[nome], Técnico Superior;"
 
 Após análise do assunto a Câmara deliberou, por unanimidade, aprovar a proposta apresentada.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11654-1926-206234
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11654-1926-206234
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/09900/04900490.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:03:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 809a60310b145e564835535bf4c340a73737fbea37a00a16de6607b2fc9bfc88
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:03:02Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11654
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/09900/04900490.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/09900/04900490.pdf)
+
+Sendo conveniente adoptar precauções contra a possível falta de carvão mineral, em virtude da colisão dos mineiros de Inglaterra, de onde provinha principalmente o combustível desta natureza que gastamos;
+
+E tornando-se, por isso, necessário restringir o consumo de carvão tanto nos serviços públicos como nos particulares e no municiamento do navios estrangeiros que tocam nos portos portugueses :
+
+Hei por bem, sob proposta dos Ministros das Finanças, da Marinha e do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 1.º Os Caminhos de Ferro do Estado e os administrados por emprêsas particulares deverão suprimir os combóios que menos falta façam às relações económicas ou moderar as velocidades dos combóios que entenderem para reduzir o consumo de carvão. .
+
+Art. 2.º Os navios das marinhas mercantes estrangeiras que entram nos portos nacionais só poderão receber o carvão que lhes seja necessário para atingir o primeiro pórto da sua escala, o que será verificado por delegados do Ministério da Marinha.
+
+Art. 3.º Nos estabelecimentos do Estado far-se hão todas as possíveis economias no consumo do carvão.
+
+Art. 4.º Os depósitos de carvão poderão ser requisitados para o serviço do Estado.
+
+r Art. 5.º Estas providências poderão começar a executar-se desde a publicação do presento decreto e cessarão logo que, por se ter modificado o estado de cousas que as determinaram, seja publicado novo decreto restabelecendo a situação anterior.
+
+Os Ministros das Finanças, da Marinha e do Comércio e Comunicações assim o tenham entendido e façam executar. Paços do Govêrno da República, 8 de Maio de 1926.— BERNARDINO MACHADO — Armando Marques Guedes — Fernando Augusto Pereira da Silva — Manuel Gaspar de Lemos.
+
+InpreNsa NaczoNAL DE LISBOA

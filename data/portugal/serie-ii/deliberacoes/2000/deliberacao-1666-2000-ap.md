@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Deliberação n.º 1666/2000 - AP. - Transição de pessoal inserido nos grupos profissionais. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 10 de Agosto de 2000, publica-se a lista dos funcionários do quadro de pessoal deste Hospital, inseridos nos grupos profissionais identificados, que transitam para as novas categorias por força da aplicação do disposto no [Decreto-Lei n.º 518/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/518-1999-632400), de 10 de Dezembro:
 
-Luís Filipe Ferreira Afonso, electricista principal, da carreira de electricista - integrado na categoria de operário principal da carreira de montador-electricista.
+[nome], electricista principal, da carreira de electricista - integrado na categoria de operário principal da carreira de montador-electricista.
 
-Rogério Paulo de Almeida Lopes da Silva e Rui Fernando Rodrigues Simões, electricistas, da carreira de electricista - integrados na categoria de operário da carreira de electricista e de manutenção de equipamentos (área de saúde).
+[nome], electricistas, da carreira de electricista - integrados na categoria de operário da carreira de electricista e de manutenção de equipamentos (área de saúde).
 
-Alexandre Sousa Fernandes, operador de offset principal, da carreira de operador de offset - integrado na categoria de operário principal de impressor de artes gráficas.
+[nome], operador de offset principal, da carreira de operador de offset - integrado na categoria de operário principal de impressor de artes gráficas.
 
-José Alberto Cruz Costa, operador de offset, da carreira de operador de offset - integrado na categoria de operário da carreira de impressor de artes gráficas.
+[nome], operador de offset, da carreira de operador de offset - integrado na categoria de operário da carreira de impressor de artes gráficas.
 
 11 de Setembro de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

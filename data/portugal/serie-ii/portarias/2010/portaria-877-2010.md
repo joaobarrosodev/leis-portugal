@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2403898:por
 title: Portaria n.º 877/2010
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ MED 125860-F, Maria Margarida de Abreu Coutinho Monteiro
+summary: Promoção ao posto de TCOR do MAJ MED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,18 +94,18 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida mencionado seja promovido ao posto que lhe vai indicado, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25 Jun., com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 Ago., por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea d) do n.º 1 do artigo 217.º e no n.º 5 do artigo 254.º do mesmo Estatuto:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 Tenente-coronel:
 
-MAJ MED Q 125860-F, Maria Margarida de Abreu Coutinho Monteiro - CFMTFA
+MAJ MED Q [número], [nome] - CFMTFA
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR MED 074469-H Simão Pedro Esteves Roque da Silveira, verificada em 01 Jan. 2010.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR MED [número] [nome], verificada em 01 Jan. 2010.
 
 Conta a antiguidade e os efeitos administrativos desde 01 Out. 2010.
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 Out.
 
-Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 203970972

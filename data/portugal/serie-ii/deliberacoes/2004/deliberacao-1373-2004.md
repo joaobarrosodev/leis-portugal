@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1373/2004. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despacho n.º 22 013/2004 (2.ª série), de 13 de Outubro, do Secretário de Estado da Agricultura e Alimentação, publicado no Diário da República, 2.ª série, n.º 253, de 27 de Outubro de 2004, nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no n.º 6 do artigo 7.º do [Decreto-Lei n.º 106/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1997-381752), de 2 de Maio, o conselho administrativo, na sua reunião de 12 de Novembro de 2004, deliberou o seguinte:
 
-1 - Subdelegar no presidente do conselho administrativo, Dr. Carlos Manuel de Agrela Pinheiro, as seguintes competências:
+1 - Subdelegar no presidente do conselho administrativo, Dr. [nome], as seguintes competências:
 
 1.1 - Autorizar despesas com locação e aquisição de bens e serviços, a que se refere a alínea c) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, conjugada com o n.º 3 do artigo 28.º do mesmo diploma, até ao limite de Euro 249 398,95;
 
@@ -106,7 +108,7 @@ Deliberação n.º 1373/2004. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despa
 
 1.6 - Autorizar o processamento de despesas resultantes de acidentes em serviço, até ao limite de Euro 4987,98.
 
-2 - Manter no presidente do conselho administrativo, Dr. Carlos Manuel de Agrela Pinheiro, a delegação de competências constante do n.º 2 da deliberação n.º 524/2004, de 27 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 100, de 28 de Abril de 2004.
+2 - Manter no presidente do conselho administrativo, Dr. [nome], a delegação de competências constante do n.º 2 da deliberação n.º 524/2004, de 27 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 100, de 28 de Abril de 2004.
 
 3 - As anteriores subdelegação e delegação de competências têm lugar sem prejuízo das competências próprias que, como director-geral de Veterinária e presidente do conselho administrativo, lhe estejam atribuídas e das que lhe foram ou vierem a ser subdelegadas pelo Secretário de Estado.
 
@@ -114,4 +116,4 @@ Deliberação n.º 1373/2004. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despa
 
 5 - A presente deliberação ratifica todos os actos praticados pelo presidente do conselho administrativo, no âmbito das competências subdelegadas, desde 21 de Julho de 2004.
 
-12 de Novembro de 2004. - O Conselho Administrativo: Fernando Manuel d'Almeida Bernardo - Aida Sebastião Palminha.
+12 de Novembro de 2004. - O Conselho Administrativo: [nome] - [nome].

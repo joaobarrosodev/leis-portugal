@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2282824:por
 title: Regulamento n.º 499/2009
 short_title: null
-summary: Regulamento Municipal «Vieira Nascer»
+summary: Regulamento Municipal «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ validation:
 
 # Regulamento n.º 499/2009
 
-Dr. Jorge Augusto Mangas Abreu Dantas, Presidente da Câmara Municipal de Vieira do Minho, nos termos do artigo 118.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850) de 31 de Janeiro, faz público que, na sequência de deliberação da Câmara Municipal de Vieira do Minho datada de 02 de Dezembro de 2009, está aberto a inquérito público, pelo período de 30 dias, a partir da publicação no Diário da República, 2.ª série, o Projecto de Regulamento Municipal "Vieira Nascer".
+Dr. Jorge Augusto Mangas Abreu Dantas, Presidente da Câmara Municipal de Vieira do Minho, nos termos do artigo 118.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850) de 31 de Janeiro, faz público que, na sequência de deliberação da Câmara Municipal de Vieira do Minho datada de 02 de Dezembro de 2009, está aberto a inquérito público, pelo período de 30 dias, a partir da publicação no Diário da República, 2.ª série, o Projecto de Regulamento Municipal "[nome]".
 
 2009/12/03 - O Presidente de Câmara, Dr. Jorge Augusto Abreu Dantas
 
-"Vieira Nascer" - Programa Municipal de Incentivo à Natalidade
+"[nome]" - Programa Municipal de Incentivo à Natalidade
 
 Nota Justificativa
 
-Considerando que o Município de Vieira do Minho tem registado uma variação populacional negativa nos últimos anos, variação essa que se fez sentir unicamente nos grupos etários mais jovens, considerando também que esta evolução demográfica caracterizada pelo envelhecimento demográfico e decréscimo populacional terá implicações negativas ao nível do desenvolvimento social do Concelho, a Câmara Municipal de Vieira do Minho pretende incluir no seu Plano de Actividades e Orçamento de 2010, a ser aprovado pela Assembleia Municipal, o programa "Vieira Nascer" - Programa de Incentivo à Natalidade, no sentido de inverter a evolução demográfica registada até ao momento.
+Considerando que o Município de Vieira do Minho tem registado uma variação populacional negativa nos últimos anos, variação essa que se fez sentir unicamente nos grupos etários mais jovens, considerando também que esta evolução demográfica caracterizada pelo envelhecimento demográfico e decréscimo populacional terá implicações negativas ao nível do desenvolvimento social do Concelho, a Câmara Municipal de Vieira do Minho pretende incluir no seu Plano de Actividades e Orçamento de 2010, a ser aprovado pela Assembleia Municipal, o programa "[nome]" - Programa de Incentivo à Natalidade, no sentido de inverter a evolução demográfica registada até ao momento.
 
 Assim, ao abrigo da alínea b) do n.º 4 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) alterada pela 5-A, de 18 de Setembro, a Câmara Municipal de Vieira do Minho propõe a aprovação do seguinte regulamento.
 
@@ -132,7 +134,7 @@ d) Cópia da certidão de nascimento ou documento comprovativo de registo.
 
 ###### Artigo 5.º — Prazo de candidatura
 
-A candidatura ao "Vieira Nascer" deverá ocorrer até 6 meses após a data de nascimento. Excepcionalmente, no ano de entrada em vigor do programa, serão aceites candidaturas de nascimentos ocorridos desde o dia 1 de Janeiro de 2010.
+A candidatura ao "[nome]" deverá ocorrer até 6 meses após a data de nascimento. Excepcionalmente, no ano de entrada em vigor do programa, serão aceites candidaturas de nascimentos ocorridos desde o dia 1 de Janeiro de 2010.
 
 ###### Artigo 6.º — Análise da candidatura
 
@@ -154,6 +156,6 @@ O presente regulamento pode ser alvo de revisões e alterações sempre que se c
 
 ###### Artigo 10.º — Entrada em vigor
 
-O regulamento do programa "Vieira Nascer" entra em vigor após a sua publicação no Diário da República.
+O regulamento do programa "[nome]" entra em vigor após a sua publicação no Diário da República.
 
 202672752

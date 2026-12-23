@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Resolução n.º 22/2006 (2.ª série). - I - Ao abrigo do disposto nos n.os 2 e
 
 1.9 - Informática;
 
-2 - Na vice-presidente do conselho directivo, professora-adjunta Marília Oliveira Inácio Henriques:
+2 - Na vice-presidente do conselho directivo, professora-adjunta [nome]:
 
 2.1 - Secção/serviços académicos (assuntos académicos);
 
@@ -126,7 +128,7 @@ Resolução n.º 22/2006 (2.ª série). - I - Ao abrigo do disposto nos n.os 2 e
 
 2.6 - Divulgação e marketing dos cursos da ESAS;
 
-3 - No representante do pessoal não docente, técnico profissional especialista principal Manuel Luís Rodrigues Catrola André:
+3 - No representante do pessoal não docente, técnico profissional especialista principal [nome]:
 
 3.1 - Núcleo técnico:
 
@@ -144,7 +146,7 @@ Gabinete de desenho;
 
 Parque de máquinas.
 
-II - Ao abrigo do disposto no artigo 41.º do Código do Procedimento Administrativo, determina-se que, em caso de ausência ou impedimento temporário, a substituição do presidente do conselho directivo e o despacho de todos os assuntos não objecto da presente delegação e que, pela sua natureza ou carácter de urgência o exija, serão assegurados pela vice-presidente, professora-adjunta Marília Oliveira Inácio Henriques, a quem são conferidos, para o efeito, os poderes necessários.
+II - Ao abrigo do disposto no artigo 41.º do Código do Procedimento Administrativo, determina-se que, em caso de ausência ou impedimento temporário, a substituição do presidente do conselho directivo e o despacho de todos os assuntos não objecto da presente delegação e que, pela sua natureza ou carácter de urgência o exija, serão assegurados pela vice-presidente, professora-adjunta [nome], a quem são conferidos, para o efeito, os poderes necessários.
 
 III - O presente despacho produz efeitos com a sua publicação no Diário da República, considerando-se ratificados todos os actos praticados pela presidente, pela vice-presidente e pelo vogal do conselho directivo, nas matérias delegadas, desde 2 de Janeiro do corrente ano até à data da publicação.
 

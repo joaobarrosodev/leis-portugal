@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 370/2008
 
-Por deliberação do Conselho de administração do Instituto de Oftalmologia Dr. Gama Pinto de 16 de Janeiro de 2008:
+Por deliberação do Conselho de administração do Instituto de Oftalmologia Dr. [nome] de 16 de Janeiro de 2008:
 
-Maria do Céu Valente Madeira de Azevedo, chefe de repartição em regime de substituição - nomeada, precedendo concurso interno geral de ingresso, chefe de repartição da área de pessoal e admissão de doentes, escalão 1, índice 460, do quadro de pessoal deste Instituto.
+[nome], chefe de repartição em regime de substituição - nomeada, precedendo concurso interno geral de ingresso, chefe de repartição da área de pessoal e admissão de doentes, escalão 1, índice 460, do quadro de pessoal deste Instituto.
 
 24 de Janeiro de 2008. - O Administrador-Delegado, J. Pereira Né.

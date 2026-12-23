@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -465,10 +467,10 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação leg
 | 9.2 | Sala de Reuniões/Biblioteca (sem equipamento) |  |
 | 9.2.1 | Primeira hora | 20,00 |
 | 9.2.2 | Horas seguintes | 15,00 |
-| 9.3 | Auditório Gabriel Gonçalves (com equipamento) |  |
+| 9.3 | Auditório [nome] (com equipamento) |  |
 | 9.3.1 | Primeira hora | 40,00 |
 | 9.3.2 | Horas seguintes | 25,00 |
-| 9.4 | Auditório Gabriel Gonçalves (sem equipamento) |  |
+| 9.4 | Auditório [nome] (sem equipamento) |  |
 | 9.4.1 | Primeira hora | 25,00 |
 | 9.4.2 | Horas seguintes | 20,00 |
 | 9.5 | Sala no Edifício do Largo Capitão Gaspar de Castro |  |

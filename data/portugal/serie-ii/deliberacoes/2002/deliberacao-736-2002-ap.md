@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 736/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 20 de Fevereiro de 2002:
 
-Rosa Maria Teixeira Prata, assistente administrativa principal do quadro de pessoal do Hospital de Conde de Ferreira - autorizada a passagem à situação de licença sem vencimento de longa duração, com efeitos a 23 de Fevereiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa principal do quadro de pessoal do Hospital de Conde de Ferreira - autorizada a passagem à situação de licença sem vencimento de longa duração, com efeitos a 23 de Fevereiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Fevereiro de 2002. - O Director, António Leuschner.

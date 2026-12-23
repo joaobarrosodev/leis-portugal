@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1046/2001 - AP. - Por deliberação de 20 de Abril de 2001 do conselho de administração deste organismo:
 
-José Augusto Henriques Fleming Oliveira, chefe de serviço de cirurgia geral - nomeado director do Departamento de Cirurgia.
+[nome], chefe de serviço de cirurgia geral - nomeado director do Departamento de Cirurgia.
 
-José Manuel Teixeira Gomes, chefe de serviço de cirurgia geral - cessa, a seu pedido, a comissão de serviço como director do Departamento de Cirurgia.
+[nome], chefe de serviço de cirurgia geral - cessa, a seu pedido, a comissão de serviço como director do Departamento de Cirurgia.
 
 30 de Abril de 2001. - O Vogal Executivo, Pedro Esteves.

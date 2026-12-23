@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 11005/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11005-2024-865594743), publicado no Diário da República, 2.ª série, n.º 99, de 22 de maio de 2024, retifica-se o mesmo nos seguintes termos:
 
-Onde se lê "Fernanda Maria Gonçalves Rodrigues" deve ler-se "Fernanda Maria Ramos Gonçalves".
+Onde se lê "[nome]" deve ler-se "[nome]".
 
 11 de junho de 2024. - A Subinspetora-Geral da ACT, Cristina Maria Gonçalves Rodrigues.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 179/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 28 de Dezembro de 1999:
 
-João Luís Pinheiro Torres Macedo - nomeado, precedendo concurso, assessor da carreira técnica superior de saúde, área de laboratório. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, assessor da carreira técnica superior de saúde, área de laboratório. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 28 de Dezembro de 1999. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

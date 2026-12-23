@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 16274/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/16274-2024-874302206), no Diário da República, 2.ª série, n.º 150, de 5 de agosto de 2024, deve proceder-se à sua retificação e, assim, onde se lê:
 
-"Filipa Luís Pratas Mirante Dores Carrilho, como Assistente Convidado, em regime de tempo parcial (59 %), com efeitos 01/09/2024 e término a 31/08/2025, auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico."
+"[nome], como Assistente Convidado, em regime de tempo parcial (59 %), com efeitos 01/09/2024 e término a 31/08/2025, auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico."
 
 deve ler-se:
 
-"Filipa Luís Pratas Mirante Dores Carrilho, como assistente convidado, em regime de tempo parcial (55 %), com efeitos 01/09/2024 e término a 31/08/2025, auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico."
+"[nome], como assistente convidado, em regime de tempo parcial (55 %), com efeitos 01/09/2024 e término a 31/08/2025, auferindo o vencimento previsto na tabela do pessoal docente do ensino superior politécnico."
 
 10 de setembro de 2024. - O Administrador, José Manuel Gomes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Por ter sido publicado com inexatidão, procede-se à sua retificação.
 
 Assim, onde se lê:
 
-«Célia Conceição Cruz Segurilho
+«[nome]
 
 Habilitações Literárias: Curso Superior de Gestão Artística e Cultural - Instituto Politécnico de Viana do Castelo; Curso de Design de Moda - Escola de Moda GUDI e Curso de Artes Visuais - Escola de Artes Decorativas Soares dos Reis.
 
@@ -106,7 +108,7 @@ Experiência anterior em Design de Moda e Organização de Eventos»
 
 deve ler-se:
 
-«Célia Conceição Cruz Segurilho.
+«[nome].
 
 Habilitações literárias:
 

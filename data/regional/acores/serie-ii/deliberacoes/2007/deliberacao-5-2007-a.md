@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1801769:por
 title: Deliberação n.º 5/2007/A
 short_title: null
-summary: Nomeação da Dr.ª Luísa Maria Quental Mota Vieira como investigadora principal
+summary: Nomeação da Dr.ª [nome] como investigadora principal
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 5/2007/A
 
-Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de 10 de Janeiro de 2007, foi a Dr.ª Luísa Maria Quental Mota Vieira nomeada investigadora principal, escalão 1, índice 220.
+Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de 10 de Janeiro de 2007, foi a Dr.ª [nome] nomeada investigadora principal, escalão 1, índice 220.
 
 19 de Janeiro de 2007. - O Administrador-Delegado, António Vasco Vieira Neto de Viveiros.

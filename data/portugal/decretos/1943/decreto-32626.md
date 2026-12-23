@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32626-1943-598725
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32626-1943-598725
+  content_url: https://files.diariodarepublica.pt/1s/1943/01/01100/00300030.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:54:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eb3bb8fdafbbadee4cc38cab58ce00637bc5575cd8771419a8d990dc88aed98c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:54:05Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32626
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/01/01100/00300030.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/01/01100/00300030.pdf)
+
+Nos termos do decreto n.º 31:347, de 13 de Janeiro de 1942, e para permitir um melhor aproveitamento do azeite produzido foi admitida até ao fim de 1942 a tolerância de 1 grau na acidez do azeite em relação à estabelecida no decreto n.º 17:774, de 18 de Dezembre de 1929. A esta razão acresce, ainda, a de a colheita do ano corrente ser constituída em grande parte por azeite de acidez elevada. Há, pois, necessidade de manter até ao fim do corrente ano a mesma tolerância.
+
+Nestes termos:
+
+Usando da faculdude conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o séguinte:
+
+Artigo: único. Até ao fim do ano de 1943 é admitida a tolerância de 1 grau na acidez do azoite alimentar em relação à estabelecida no deereto n.º 17:774, de 18 de Dezembro de 1929.
+
+Publique-se e cumpra-so como nêle so contém.
+
+Paços do Govêrno da República, 15 de Janeiro de “1948.— ANTÓNIO SCAR DE FRAGOSO CARMONA — Antónto de Oliveira Salazar — Rofael da Silva Neves Duque.

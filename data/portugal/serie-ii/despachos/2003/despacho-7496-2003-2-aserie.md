@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ A referida resolução produz efeitos à data da sua aprovação.
 
 No entanto, por razões de altos compromissos com as instituições públicas onde exercem funções, o presidente e os vogais do conselho directivo do IRAR nomeados não iniciaram funções nessa data.
 
-Assim, para todos os legais efeitos, o exercício pleno das funções do presidente engenheiro Jaime Fernando de Melo Baptista e dos vogais Prof. Doutor engenheiro Rui Jorge Fernandes Ferreira dos Santos e engenheira Dulce dos Prazeres Fidalgo Álvaro Pássaro iniciar-se-á no próximo dia 18 do corrente mês.
+Assim, para todos os legais efeitos, o exercício pleno das funções do presidente engenheiro [nome] e dos vogais Prof. Doutor engenheiro [nome] e engenheira [nome] iniciar-se-á no próximo dia 18 do corrente mês.
 
 13 de Março de 2003. - O Ministro das Cidades, Ordenamento do Território e Ambiente, Isaltino Afonso de Morais.

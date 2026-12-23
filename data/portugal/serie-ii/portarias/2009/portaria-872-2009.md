@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:983172:por
 title: Portaria n.º 872/2009
 short_title: null
-summary: Louvor concedido ao TCOR Armando Carlos Marcos Correia de Barros
+summary: Louvor concedido ao TCOR [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 872/2009
 
-Atento o louvor concedido pelo director-geral de Política de Defesa Nacional ao tenente-coronel ENGEL, NIP 082186-B, Armando Carlos Marcos Correia de Barros, em 24 de Setembro de 2008;
+Atento o louvor concedido pelo director-geral de Política de Defesa Nacional ao tenente-coronel ENGEL, NIP [número], [nome], em 24 de Setembro de 2008;
 
-Considerando que os serviços prestados pelo tenente-coronel ENGEL Armando Correia de Barros satisfazem os requisitos expressos nos artigos 25.º e na alínea b) do n.º 1 do artigo 27.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
+Considerando que os serviços prestados pelo tenente-coronel ENGEL [nome] satisfazem os requisitos expressos nos artigos 25.º e na alínea b) do n.º 1 do artigo 27.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
 
-Concedo, sob proposta do director-geral de Política de Defesa Nacional, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do mesmo diploma, a medalha da defesa nacional de 2.ª classe ao tenente-coronel ENGEL, NIP 082186-B, Armando Carlos Marcos Correia de Barros.
+Concedo, sob proposta do director-geral de Política de Defesa Nacional, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do mesmo diploma, a medalha da defesa nacional de 2.ª classe ao tenente-coronel ENGEL, NIP [número], [nome].
 
 2 de Abril de 2009. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.
 

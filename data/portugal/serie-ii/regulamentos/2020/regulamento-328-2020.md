@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Assim, e nos termos do disposto artigos 2.º e 241º da Constituição da Repúb
 
 ###### Artigo 1.º — Denominação e enquadramento
 
-O presente regulamento serve para enquadrar um conjunto de normas orientadoras do processo de funcionamento do Orçamento Participativo Jovem da Nazaré, doravante designado por OPJ.
+O presente regulamento serve para enquadrar um conjunto de normas orientadoras do processo de funcionamento do Orçamento Participativo Jovem [nome], doravante designado por OPJ.
 
 ###### Artigo 2.º — Âmbito e objeto
 

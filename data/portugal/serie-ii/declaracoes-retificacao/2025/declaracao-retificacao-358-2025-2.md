@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Declaração de retificação do Despacho n.º 3884/2025, publicado no Diário da República, 2.ª série, n.º 61, de 27 de março de 2025
 
-É necessário retificar a publicação do despacho da mobilidade interna na categoria de assistente operacional (cabouqueiro) para a carreira de assistente operacional (motorista de transporte coletivos) de Vítor Manuel Queijo Pereira, por ter saído com inexatidão.
+É necessário retificar a publicação do despacho da mobilidade interna na categoria de assistente operacional (cabouqueiro) para a carreira de assistente operacional (motorista de transporte coletivos) de [nome], por ter saído com inexatidão.
 
 Onde se lê:
 
-«Que o Assistente Operacional Vítor Manuel Queijo Pereira, titular de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado do Mapa de Pessoal deste Município, afeto ao Serviço de Manutenção de Vias, Espaços Verdes e Sinalética, passe a exercer Funções de Assistente Operacional (Motorista de Transportes Coletivos), mediante Regime de Mobilidade, parque e oficinas, transite para a Categoria de Encarregado Operacional, mediante o Regime de Modalidade aqui previsto e exercendo as funções acima descritas.»
+«Que o Assistente Operacional [nome], titular de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado do Mapa de Pessoal deste Município, afeto ao Serviço de Manutenção de Vias, Espaços Verdes e Sinalética, passe a exercer Funções de Assistente Operacional (Motorista de Transportes Coletivos), mediante Regime de Mobilidade, parque e oficinas, transite para a Categoria de Encarregado Operacional, mediante o Regime de Modalidade aqui previsto e exercendo as funções acima descritas.»
 
 deve ler-se:
 
-«Que o Assistente Operacional Vítor Manuel Queijo Pereira, titular de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado do Mapa de Pessoal deste Município, afeto ao Serviço de Manutenção de Vias, Espaços Verdes e Sinalética, passe a exercer Funções de Assistente Operacional (Motorista de Transportes Coletivos), mediante o Regime de Modalidade aqui previsto e exercendo as funções acima descritas.»
+«Que o Assistente Operacional [nome], titular de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado do Mapa de Pessoal deste Município, afeto ao Serviço de Manutenção de Vias, Espaços Verdes e Sinalética, passe a exercer Funções de Assistente Operacional (Motorista de Transportes Coletivos), mediante o Regime de Modalidade aqui previsto e exercendo as funções acima descritas.»
 
 28 de março de 2025. - O Presidente da Câmara Municipal de Torre de Moncorvo, José Carlos de Sá Meneses.
 

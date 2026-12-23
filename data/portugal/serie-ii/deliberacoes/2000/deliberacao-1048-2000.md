@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Deliberação n.º 1048/2000. - Por deliberação do conselho de administração
 
 Assistente administrativa:
 
-Maria João de Jesus Nico dos Santos Albano, GP-3; GD-1; BR-19;
+[nome], GP-3; GD-1; BR-19;
 
-Carmencita da Conceição Coelho, GP-3; GD-1; BR-19;
+[nome], GP-3; GD-1; BR-19;
 
 Adjunto de exploração:
 
-Jorge Humberto Cativo Veríssimo, GP-3; GD-1; BR-19;
+[nome], GP-3; GD-1; BR-19;
 
-José Augusto Sabino de Oliveira, GP-3; GD-1; BR-19.
+[nome], GP-3; GD-1; BR-19.
 
 (Não carece de visto do Tribunal de Contas.)
 

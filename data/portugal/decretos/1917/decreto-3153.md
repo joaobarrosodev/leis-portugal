@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3153-1917-268811
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3153-1917-268811
+  content_url: https://files.diariodarepublica.pt/1s/1917/05/08100/03600360.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fcfcbbed566480b7e9ed3d95ada3fb87e282918a4346607acb19915ab77c4c5d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:43Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3153
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/08100/03600360.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/08100/03600360.pdf)
+
+Convindo restabelecer o serviço de encomendas postais permutadas entre o continente da República e as ilhas adjacentes e entre estas;
+
+* Considerando, porêm, a dificuldade de transportes e a extraordinária elevação dos fretes marítimos ;
+
+Usando da faculdade conferida pelo artigo 44.º do decreto-lei de 24 de Maio de 1911: .
+
+Hei por bem, sob proposta do Ministro do Trabalho e Previdência Social, decretar o seguinte:
+
+Artigo 1.º Emquanto subsistirem as dificuldades de transporte e a elevação dos fretes maritimos, os portes .e taxas, incluindo o registo, a que ficam. sujeitas as encomendas postais permutadas entre o continente da República e as ilhas adjacentes, e entre estas, são:
+
+Até 3 quilogramas, 420;
+
+De mais de 3 até 6 quilogramas, 425.
+
+Alêm dêstes portes, a sobretaxa, por encomenda, de 830 até 3 quilogramas e de 72 de a 6 quilogramas.
+
+Art. 2.º As encomendas a que o artigo antecedente se refere não podem exceder o volume máximo de 25 decimetros cúbicos.
+
+O Ministro do Trabalho e Previdência Social assim o tenha entendido e faça executar. Paços do Govêrmo da República, 23 de Maio de 1917. — BERNARDINO MAcHaDO — Eduardo Alberto Lima Basto.
+
+PAD DPL DPI LILI DIO PASSES LAG A AD

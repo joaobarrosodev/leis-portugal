@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 404/2023
 
-Na sequência do Procedimento concursal comum conducente ao preenchimento de 2 (dois) postos de trabalho para a categoria de farmacêutico assessor, da área de exercício profissional de farmácia hospitalar, das carreiras farmacêutica e especial farmacêutica, aberto pelo Aviso (extrato) n.º 20834/2022, publicado no Diário da República, 2.ª série, n.º 210, de 31 de outubro de 2022 e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E., de 21 de março de 2023, são nomeadas, as farmacêuticas assistentes, Dr.ª Célia Sofia Silva Bidarra Vaz e Dr.ª Maria da Conceição Silva Quinaz Palos, na categoria de farmacêutico assessor, da área de exercício profissional de farmácia hospitalar, com efeitos a 24 de fevereiro de 2023.
+Na sequência do Procedimento concursal comum conducente ao preenchimento de 2 (dois) postos de trabalho para a categoria de farmacêutico assessor, da área de exercício profissional de farmácia hospitalar, das carreiras farmacêutica e especial farmacêutica, aberto pelo Aviso (extrato) n.º 20834/2022, publicado no Diário da República, 2.ª série, n.º 210, de 31 de outubro de 2022 e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E., de 21 de março de 2023, são nomeadas, as farmacêuticas assistentes, Dr.ª [nome].ª [nome], na categoria de farmacêutico assessor, da área de exercício profissional de farmácia hospitalar, com efeitos a 24 de fevereiro de 2023.
 
 27 de março de 2023. - A Diretora do Serviço de Recursos Humanos, Dr.ª Isabel Lobão.
 

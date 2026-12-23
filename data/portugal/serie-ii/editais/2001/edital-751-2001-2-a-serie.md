@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,16 +84,16 @@ validation:
 
 # Edital n.º 751/2001 (2.ª série)
 
-Edital n.º 751/2001 (2.ª série). - Elda Maria da Costa e Melo Guimarães, presidente do conselho directivo do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro, faz saber que, por despacho de 27 de Setembro de 2001 do vice-reitor desta Universidade, foi homologado o júri do concurso de provas públicas para provimento de uma vaga de professor-adjunto da área científica de disciplinas de opção - Inglês e Inglês Aplicado à Contabilidade e Gestão, aberto pelo edital n.º 52/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 18, de 22 de Janeiro de 2000, e que é constituído por:
+Edital n.º 751/2001 (2.ª série). - [nome], presidente do conselho directivo do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro, faz saber que, por despacho de 27 de Setembro de 2001 do vice-reitor desta Universidade, foi homologado o júri do concurso de provas públicas para provimento de uma vaga de professor-adjunto da área científica de disciplinas de opção - Inglês e Inglês Aplicado à Contabilidade e Gestão, aberto pelo edital n.º 52/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 18, de 22 de Janeiro de 2000, e que é constituído por:
 
 Presidente - Reitora da Universidade de Aveiro.
 
 Vogais:
 
-Prof.ª Doutora Maria Teresa Marques Salgado Lameiras, professora-adjunta do ISCA, Coimbra.
+Prof.ª [nome], professora-adjunta do ISCA, Coimbra.
 
-Prof.ª Doutora Dalila Maria Cerqueira Pereira da Silva, professora-coordenadora do ISCA, Porto.
+Prof.ª [nome], professora-coordenadora do ISCA, Porto.
 
-Prof.ª Doutora Maria José Sá Correia, professora-coordenadora do IP de Viseu.
+Prof.ª [nome], professora-coordenadora do IP de Viseu.
 
 10 de Outubro de 2001. - A Presidente do Conselho Directivo, Elda Guimarães.

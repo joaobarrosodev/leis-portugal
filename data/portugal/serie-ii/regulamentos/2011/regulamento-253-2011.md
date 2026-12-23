@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2137,7 +2139,7 @@ A - Murete em alvenaria (igual ou maior que) 150 mm)
 
 Nota. - Será igualmente adequada uma solução em betão armado
 
-B - Cinta de betão (igual ou maior que) 150 mm x 150 mm), armada com 4(diâmetro)10 e estribos (diâmetro)6@0.15
+B - Cinta de betão (igual ou maior que) 150 mm x 150 mm), armada com 4(diâmetro)10 e estribos (diâmetro)[número]
 
 C - Reboco
 
@@ -2157,7 +2159,7 @@ J - Mastique à base de poliuretano da classe F-25HM (Norma
 
 ISSO 11600)
 
-K - Pilaretes em betão, armado com 4(diâmetro)10 e estribos (diâmetro)6@0.15, sendo fixados à laje através de empalme
+K - Pilaretes em betão, armado com 4(diâmetro)10 e estribos (diâmetro)[número], sendo fixados à laje através de empalme
 
 L - Chapa em alumínio (igual ou maior que) 2 mm)
 

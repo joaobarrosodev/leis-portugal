@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ e onde se lê:
 
 «9 - Composição e identificação do Júri
 
-1.º Vogal suplente: Ana Maria Coelho Simões, Técnica de Higiene Oral, Agrupamento de Centros de Saúde da Lezíria II - Lezíria;»
+1.º Vogal suplente: [nome], Técnica de Higiene Oral, Agrupamento de Centros de Saúde da Lezíria II - Lezíria;»
 
 deve-se ler:
 
 «9 - Composição e identificação do júri:
 
-1.º vogal suplente - Ana Maria Coelho Simões, assistente graduada de saúde pública, Agrupamento de Centros de Saúde da Lezíria II - Lezíria.»
+1.º vogal suplente - [nome], assistente graduada de saúde pública, Agrupamento de Centros de Saúde da Lezíria II - Lezíria.»
 
 2 de Setembro de 2010. - O Vice-Presidente do Conselho Directivo, Luís Anastácio Ferreira Afonso.
 

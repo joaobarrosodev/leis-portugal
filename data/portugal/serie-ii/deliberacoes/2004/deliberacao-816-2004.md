@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Deliberação n.º 816/2004
 
-Deliberação n.º 816/2004. - Por deliberação do conselho directivo de 7 de Maio de 2004, foi o licenciado Francisco Gomes Branco nomeado coordenador do Gabinete Médico-Legal de Aveiro, com início de funções a 10 de Maio de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 816/2004. - Por deliberação do conselho directivo de 7 de Maio de 2004, foi o licenciado [nome] nomeado coordenador do Gabinete Médico-Legal de Aveiro, com início de funções a 10 de Maio de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Maio de 2004. - O Vice-Presidente, Bernardes Tralhão.

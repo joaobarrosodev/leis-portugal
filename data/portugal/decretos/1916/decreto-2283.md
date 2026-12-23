@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2283-1916-609594
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2283-1916-609594
+  content_url: https://files.diariodarepublica.pt/1s/1916/03/05100/02620262.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:06:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e81c42a99cdbf4eea9cf773f3f2e1ca7a5f79ea2498153664fe6a1e0085f91f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:06:56Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2283
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/05100/02620262.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/05100/02620262.pdf)
+
+Atendendo às considerações expostas pelo Conselho de Faculdade Técnica da Universidade do Porto, e confirmadas pelo reitor da mesma Universidade, relativas à vantagem de ser suprimida a disposição consignada no § único do artigo 9.º do decreto n.º 2:103 de 25 de Novembro de 1915. (Plano de Organização da Faculdade Técnica);
+
+Considerando que a mencionada disposição, so continuasse a ser mantida, exigiria, durante muitos anos, a vigência dum regime provisório, com grave prejuizo pedagógico e importante aumento de despesa;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguosa :
+
+“2 CAMPHENSANAC
+
+Hei por bem, sob propotsa do Ministro de Instrução Pública, decretar que seja suprimida a disposição do S único do artigo 9.º do Plano de Organização da Faculdado Técnica da Universidade do Pórto, aprovado pelo decreto n.º 2:103 de 25 de Novembro de 1915, não podendo a sobreposição de dois regimes, o moderno, da actual Faculdade Técnica da Universidade do Porto, e o antigo da Escola de Engenharia anexa à Faculdade de Seiências da mesma Universidade, exceder o periodo de - três amos.
+
+Paços do CGovêrno da República, 16 de Março de 1916. — Bernardino Machado — Frederico Antônio “Ferreira de Simas.
+
+PUNTO 7.* OD

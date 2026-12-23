@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1392,7 +1394,7 @@ Rios-Frios
 
 3025-607 Vil de Matos
 
-Telefone: 239 910 050
+Telefone: [número]
 
 Coordenadas GPS: 40.28257, - 8.47442
 
@@ -1400,7 +1402,7 @@ Ecocentro do CITVRSU - Aveiro
 
 Rua do Carrajão - Eirol 3800-703 Eirol
 
-Telefone: 234 940 700
+Telefone: [número]
 
 Coordenadas GPS: 40.598338, - 8.560115
 
@@ -1410,27 +1412,27 @@ Rua Principal
 
 3240-475 Chão de Couce Ansião
 
-Telefone: 236 621 724
+Telefone: [número]
 
-Coordenadas GPS: 39.914127, - 8.396313
+Coordenadas GPS: 39.914127, - 8.[número]
 
-Ecocentro da Estação de Transferência de Góis
+Ecocentro da Estação de Transferência [nome]
 
 Rua Campelo, Góis
 
 3330-412 Vila Nova do Ceira
 
-Telefone: 235 208 624
+Telefone: [número]
 
 Coordenadas GPS: 40.201293, - 8.183791
 
 Ecocentro da Estação de Transferência da Figueira da Foz
 
-Estrada Nacional, 111 S/N Santana
+Estrada [morada] S/N Santana
 
-3090-902 Santana - Figueira da Foz
+[morada] Santana - Figueira da Foz
 
-Telefone: 239 680 885
+Telefone: [número]
 
 Coordenadas GPS: 40.171557, - 8.711059
 
@@ -1440,7 +1442,7 @@ Rua Principal
 
 3860-680 Estarreja
 
-Telefone: 234 848 381
+Telefone: [número]
 
 Coordenadas GPS: 40.776814, - 8.586736
 
@@ -1450,7 +1452,7 @@ Rua Pereiro - Oliveira de Azeméis
 
 3720-593 Oliveira de Azeméis
 
-Telefone: 256 418 021
+Telefone: [número]
 
 Coordenadas GPS: 40.859328, - 8.427187
 
@@ -1498,7 +1500,7 @@ Rios-Frios
 
 3025-607 Vil de Matos
 
-Telefone: 239 910 050
+Telefone: [número]
 
 Coordenadas GPS: 40.28257, - 8.47442
 
@@ -1506,17 +1508,17 @@ Ecocentro do CITVRSU - Aveiro
 
 Rua do Carrajão - Eirol 3800-703 Eirol
 
-Telefone: 234 940 700
+Telefone: [número]
 
-Coordenadas GPS: 40.598338, - 8.560115
+Coordenadas GPS: 40.598338, - 8.[número]
 
-Ecocentro da Estação de Transferência de Góis
+Ecocentro da Estação de Transferência [nome]
 
 Rua Campelo, Góis
 
 3330-412 Vila Nova do Ceira
 
-Telefone: 235 208 624
+Telefone: [número]
 
 Coordenadas GPS: 40.201293, - 8.183791
 
@@ -1526,7 +1528,7 @@ Rua Principal
 
 3240-475 Chão de Couce Ansião
 
-Telefone: 236 621 724
+Telefone: [número]
 
 Coordenadas GPS: 39.914127, - 8.396313
 
@@ -1536,7 +1538,7 @@ Rua Principal
 
 3860-680 Estarreja
 
-Telefone:234 848 381
+Telefone:[número]
 
 Coordenadas GPS: 40.776814, - 8.586736
 
@@ -1546,17 +1548,17 @@ Rua Pereiro - Oliveira de Azeméis
 
 3720-593 Oliveira de Azeméis
 
-Telefone: 256 418 021
+Telefone: [número]
 
 Coordenadas GPS: 40.859328, - 8.427187
 
 Ecocentro da Estação de Transferência da Figueira da Foz
 
-Estrada Nacional, 111 S/N Santana
+Estrada [morada] S/N Santana
 
-3090-902 Santana - Figueira da Foz
+[morada] Santana - Figueira da Foz
 
-Telefone: 239 680 885
+Telefone: [número]
 
 Coordenadas GPS: 40.171557, - 8.711059
 
@@ -1636,7 +1638,7 @@ O Registo de Entradas de Materiais no Ecocentro contém:
 
 6 - Observações significativas.
 
-O Registo de Saída de Materiais do Ecocentro contém:
+O Registo de [nome] contém:
 
 1 - Data da saída;
 
@@ -1710,7 +1712,7 @@ Existe ainda um serviço de atendimento PÚBLICO, GRATUITO e NACIONAL, a Linha d
 
 Contactos linha da reciclagem
 
-Telefone: 800 911 400 (Chamada Gratuita)
+Telefone: [número] (Chamada Gratuita)
 
 E-mail: atendimento@linhadareciclagem.pt
 
@@ -1766,7 +1768,7 @@ R13 - Acumulação de resíduos destinados a uma das operações enumeradas de R
 
 D15 - Armazenagem enquanto se aguarda execução de uma das operações enumeradas de D1 a D14 (com exclusão da armazenagem temporária, antes da recolha, no local onde esta é efetuada).
 
-Estação de Transferência e Ecocentro de Góis
+Estação de Transferência e Ecocentro [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/07/145000000/0051900568.pdf)
 

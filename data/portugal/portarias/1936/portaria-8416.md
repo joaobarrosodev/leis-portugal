@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8416-1936-691408
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8416-1936-691408
+  content_url: https://files.diariodarepublica.pt/1s/1936/04/08700/04220423.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7f01a5284ad26e8b5e79a6e459de26a8e5e851f39f58e0fec87a34469c3a9039
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:27Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8416
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/04/08700/04220423.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/04/08700/04220423.pdf)
+
+Manda o Gorêrno da República Portuguesa, pelo Ministro 'das Colónias, que a verba de 250.000$, fixada por portaria de 28 de Março de 1935, nos termos do deereto com fórça de lei n.º 16:415, de 24 de Janeiro de 1929, para ocorrer às despesas das colónias portuguesas, no corrente ano econômico de 1935-1996, com as Convenções e Acordos Internacionais acérca dos serviços postais e de telecomunicações passe a ter a seguinte distribuição :
+
+Cota parte nas despesas das Secretarias Internacionais (Postais e de Telecomunicações) e aquisição das publicações editadas pelas mesmas. .. 110.000$00 Impressão das Convenções e Acordos e Listas das
+
+Estações Postais, Telegráficas e Radiotelegráficas, e de tedas as demais publicações referentes aos serviços telêgrafo-postais 42.500$00 Passagens e ajudas de custo aos delegados representantes das Administrações Coloniais nos Congressos 6 Conferências Internacionais, . . +. +. 97.600$00
+
+Total. «sc ce. 250.000$00 Para ser publicada nos «Boletins Oficiais» de todas as colónias.
+
+Ministério das Colónias, 15 de Abril de 1936. — O Ministro das Colônias, Francisco José Vieira Machado.

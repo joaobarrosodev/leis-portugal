@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ c) Utilizador Ocasional: aluno que, pontual e excecionalmente, necessita de freq
 
 4 - Alterações e anulação de inscrição, devidamente justificadas, serão válidas a partir do dia 1 do mês seguinte, se submetidas até 5 dias úteis antes do final do mês.
 
-5 - As alterações, novas inscrições ou anulação de inscrição devem ser remetidas, preferencialmente, via Agrupamento de Escolas, ou por correio eletrónico, para aseducacao@cmviseu.pt.
+5 - As alterações, novas inscrições ou anulação de inscrição devem ser remetidas, preferencialmente, via Agrupamento de Escolas, ou por correio eletrónico, para [número].
 
 6 - A frequência das AAAF e da CAF é assegurada aos alunos provenientes de famílias que efetivamente necessitem desta oferta, por motivos de ordem laboral ou outros devidamente fundamentados, mediante apresentação de declaração da entidade patronal (onde conste o horário de trabalho incompatível com o funcionamento normal da escola, de pelo menos um dos pais), ou na impossibilidade de apresentação desta, em modelo de declaração sob compromisso de honra, disponibilizado pela Câmara Municipal de Viseu.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2512/2010
 
 Por ter saído com inexactidão a publicação inserta do Diário da República, 2.ª série, n.º 227, de 23 de Novembro de 2010, no aviso n.º 24 267/2010, procede-se à rectificação nos seguintes termos:
 
-No n.º 7.1, onde se lê «Licenciatura em Secretariado e Administração» deve ler-se «licenciatura em Secretariado e Assessoria de Direcção» e, no n.º 17, l. 6, onde se lê «Engenheira Cristina» deve ler-se «Engenheira Cristina Maria dos Santos Gil Passos, técnica superior».
+No n.º 7.1, onde se lê «Licenciatura em Secretariado e Administração» deve ler-se «licenciatura em Secretariado e Assessoria de Direcção» e, no n.º 17, l. 6, onde se lê «Engenheira [nome]» deve ler-se «Engenheira [nome], técnica superior».
 
 25 de Novembro de 2010. - O Reitor, João António de Sampaio Rodrigues Queiroz.
 

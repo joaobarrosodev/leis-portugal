@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Portaria n.º 1786/2001 (2.ª série). - Por portaria de 1 de Outubro de 2001 do GEN CEME, ingressaram nos QP do quadro técnico de exploração de transmissões e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL GRAD (18802487) João Pedro de Oliveira Vicente, DGMT - 15,47.
+ASP OF AL GRAD ([número]) [nome], DGMT - 15,47.
 
-ASP OF AL GRAD (11406289) Paulo Jorge Rodrigues Calado, RT - 14,56.
+ASP OF AL GRAD ([número]) [nome], RT - 14,56.
 
-ASP OF AL GRAD (13693884) Mário Jorge Alves da Silva, CTP/CMSM - 14,47.
+ASP OF AL GRAD ([número]) [nome], CTP/CMSM - 14,47.
 
-ASP OF AL GRAD (17582884) Faustino Carlos Paiva Pereirinha, RT - 14,45.
+ASP OF AL GRAD ([número]) [nome], RT - 14,45.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2001, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

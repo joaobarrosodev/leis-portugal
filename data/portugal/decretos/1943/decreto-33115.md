@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33115-1943-255464
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33115-1943-255464
+  content_url: https://files.diariodarepublica.pt/1s/1943/10/21600/06590660.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:08:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2f391d9ff27225271aae42d4a9ad822de14e70ee1be1cdfad1dd83c778702072
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:08:04Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33115
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/10/21600/06590660.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/10/21600/06590660.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto n.º 24:914, de 10 de Janeiro de 1935, depois de ouvido o Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do das Obras Públicas e Comunicações, um crédito especial da quantia de 600.000$, que reforçará a dotação “do artigo 143.º do capítulo 8.º do orçamento do segundo dos referidos Ministérios em vigor para o actual ano económico, sendo reduzida de igual importância a verba do artigo 144.º do citado capítulo.
+
+tt rt et aa O e e et er St e e ee
+
+Art. 2.º No orçamento privativo da Administração: Geral do Pôrto de Lisboa também actualmente em vigor são reforçadas com as quantias de 500.000$ e 100.000$, respectivamente, às verbas da alínea «) do n.º 2) do artigo 6.º e da alínea a) do n.º 1) do artigo 7.º, sendo por contrapartida reduzida de 600.000$ a dotação do n.º 5) do artigo 15.º
+
+Este crédito foi registado na Diretção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o & único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém
+
+Paços do Govêrno da República, 6 de Outubro de 1943. — António Óscar DE' Fragoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra -— João Pinto da Custa Leite — Manuel Ortins de Bettencourt — Duarte Pa- Checo — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

@@ -3,10 +3,9 @@ schema_version: '1.0'
 id: pt:dre:994000305:por
 title: Deliberação n.º 17/2026
 short_title: null
-summary: Designação de Marta Ferreira Mendes de Sousa Rocha e Sónia Pestana Serrão França Vieira, respetivamente, como coordenadoras
-  da Unidade de Monitorização, Avaliação e Comunicação Estratégica (UMACE) e da Unidade de Assuntos Jurídicos, Controlo e
-  Contencioso (UAJCC) que integram o secretariado técnico da Autoridade de Gestão do Programa Temático Demografia, Qualificações
-  e Inclusão para o período de programação de 2021-2027.
+summary: Designação de [nome], respetivamente, como coordenadoras da Unidade de Monitorização, Avaliação e Comunicação Estratégica
+  (UMACE) e da Unidade de Assuntos Jurídicos, Controlo e Contencioso (UAJCC) que integram o secretariado técnico da Autoridade
+  de Gestão do Programa Temático Demografia, Qualificações e Inclusão para o período de programação de 2021-2027.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -29,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +105,9 @@ Nos termos do disposto no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](h
 
 Em virtude da necessidade de reforçar o secretariado técnico do PESSOAS 2030, a Comissão Diretiva do PESSOAS 2030, em reunião realizada a 29 de dezembro de 2025, ao abrigo da competência prevista no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, e da alínea d) do n.º 17 da RCM n.º 14/2023, de 10 de fevereiro, ambos na sua atual redação, delibera o seguinte:
 
-1 - Designar a mestre Marta Ferreira Mendes de Sousa Rocha, coordenadora da Unidade de Monitorização, Avaliação e Comunicação Estratégica, em comissão de serviço.
+1 - Designar a mestre [nome], coordenadora da Unidade de Monitorização, Avaliação e Comunicação Estratégica, em comissão de serviço.
 
-2 - Designar a mestre Sónia Pestana Serrão França Vieira, coordenadora da Unidade de Assuntos Jurídicos, Controlo e Contencioso, em comissão de serviço.
+2 - Designar a mestre [nome], coordenadora da Unidade de Assuntos Jurídicos, Controlo e Contencioso, em comissão de serviço.
 
 3 - As designações a que se referem os números anteriores fundamentam-se na experiência profissional, aptidão e competência técnica das designadas para o exercício de funções no respetivo cargo, conforme comprovam as notas curriculares publicadas em anexo à presente deliberação.
 
@@ -116,98 +117,10 @@ Em virtude da necessidade de reforçar o secretariado técnico do PESSOAS 2030, 
 
 Visto e aprovado em 29 de dezembro de 2025.
 
-29 de dezembro de 2025. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, Ana Coelho.
+29 de dezembro de 2025. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, [nome].
 
 ## ANEXO — Notas curriculares
 
-Marta Ferreira Mendes de Sousa Rocha
-
-1 - Dados Pessoais:
-
-Nome: Marta Ferreira Mendes de Sousa Rocha
-
-Data de Nascimento: 13 de julho de 1973
-
-2 - Habilitações Académicas:
-
-2012 - Diploma de estudos avançados em e-Planning pelo Consórcio Universidade de Lisboa, Universidade Nova de Lisboa e Universidade de Aveiro;
-
-2003 - Mestrado em Planeamento Regional pela University of North Carolina at Chapel Hill, EUA;
-
-1997 - Licenciatura em Engenharia Geográfica pela Faculdade de Ciências, Universidade de Lisboa.
-
-3 - Experiência Profissional:
-
-Desde junho 2025 até à presente data, Técnica Superior na Unidade de Gestão de Projetos de Inclusão e Serviços do Programa Temático Demografia, Qualificações e Inclusão (PESSOAS 2030), desempenhando funções de monitorização de candidaturas e reembolsos das tipologias de operação afetas à Unidade de Gestão e respetivo acompanhamento;
-
-Janeiro 2025 a junho 2025 - Assessora de Imprensa Parlamentar, XVI legislatura da Assembleia da República Portuguesa;
-
-Fevereiro 2023 a dezembro 2024 - Assessora Parlamentar, XV e XVI legislaturas da Assembleia da República Portuguesa;
-
-Abril 2022 a janeiro 2023 - Técnica Superior no Programa Operacional Capital Humano (PO CH), desempenhando funções na área de Estratégia e Comunicação, através da elaboração dos indicadores de acompanhamento estratégico do programa, monitorização da evolução dos seus principais indicadores de contexto da ação, designadamente em matéria de educação e formação e também do mercado de trabalho.
-
-Julho 2021 a março 2022 - Técnica Especialista no Gabinete do Secretário de Estado Adjunto, do Trabalho e da Formação Profissional, XXII Governo Constitucional;
-
-Maio 2017 a junho 2021 - Técnica Superior no PO CH, desempenhando funções na área de Estratégia e Comunicação, através da monitorização dos indicadores e acompanhamento da avaliação do programa, acompanhamento dos Organismos Intermédios, e desempenho de funções na área de Gestão e Acompanhamento de Projetos, através da análise de candidaturas, monitorização e análise dos pedidos de reembolso, produção de orientações, divulgação e informação aos beneficiários.
-
-Junho 2016 a abril 2017 - Assistente de Investigação no Centro de Ecologia Aplicada Professor Baeta Neves, Instituto Superior de Agronomia, Universidade de Lisboa;
-
-Maio 2015 a maio 2016 - Técnica no projeto MedWildFireLab na Universidad Complutense de Madrid, Espanha;
-
-Julho 2012 a janeiro 2017 - Formadora de Sistemas de Informação Geográfica na GIFF - Gestão Integrada Fogos Florestais e Fórum Florestal;
-
-Dezembro 2011 a abril 2015 - Assistente de Investigação no Centro de Ecologia Aplicada Professor Baeta Neves, Instituto Superior de Agronomia, Universidade de Lisboa;
-
-Abril 2008 a dezembro 2010 - Associate na VTM - Consultores de Engenharia;
-
-Setembro 2007 a março 2008 - Especialista em Planeamento e Sistemas de Informação Geográfica no Gabinete de Estatística e Planeamento da Educação, Ministério da Educação;
-
-Dezembro 2005 a junho 2007 - Especialista em Dados de Informação no Wisconsin Department of Natural Resources, Madison, Wisconsin, EUA;
-
-Setembro 2005 a dezembro 2005 - Investigadora Estagiária no Department of Forest Ecology and Management, University of Wisconsin-Madison, EUA;
-
-Abril 2004 a julho 2005 - Especialista em Dados Geográficos Coordenadora no Center for Community Capitalism, Kenan Institute of Private Enterprise, University of North Carolina at Chapel Hill, EUA;
-
-Setembro 2003 a abril 2004 - Estagiária em Planeamento de Transportes no Department of Transportation, City of Durham, North Carolina, EUA;
-
-Agosto 2001 a abril 2004 - Investigadora no Department of City and Regional Planning, University of North Carolina at Chapel Hill, EUA;
-
-Abril 1998 a agosto 2000 - Coordenadora de Secção do Projeto Census 2001 no Instituto Geográfico do Exército e Instituto Nacional de Estatística.
-
-Sónia Pestana Serrão França Vieira
-
-1 - Dados Pessoais:
-
-Nome: Sónia Pestana Serrão França Vieira
-
-Data de Nascimento: 08 de agosto de 1974
-
-2 - Habilitações Académicas:
-
-2019 a 2021 - Mestrado em Administração Público-Privada pela Faculdade de Direito da Universidade de Coimbra;
-
-2003 a 2004 - Pós-Graduação Executiva em Project Management and Training pelo ISLA - Instituto Superior de Línguas e Administração;
-
-1999 a 2000 - Pós-Graduação em Marketing Management pelo IPAM - Instituto Português de Administração de marketing;
-
-1993 a 1997 - Licenciatura em Serviço Social pelo Instituto Superior Bissaya-Barreto de Coimbra.
-
-3 - Experiência Profissional:
-
-Desde 1 de abril de 2025 até à presente data - Técnica Superior no PESSOAS 2030, na Unidade de Assuntos Jurídicos, Controlo e Contencioso, com funções na área do controlo, realização de verificações in loco de projetos financiados, nas suas componentes pedagógica, financeira e contabilística;
-
-1 de abril de 2021 a 31 de março de 2025 - Coordenadora do Organismo Intermédio do Instituto do Emprego e da Formação Profissional, I. P., (IEFP, I. P.) com competências delegadas pelo Programa Operacional Inclusão Social e Emprego (POISE) para a gestão da Medida/Tipologia de Operação - 3.01 - Qualificação de pessoas com deficiência e ou incapacidade;
-
-1 de abril de 2015 a 31 de março de 2021 - Técnica Superior no Organismo Intermédio do IEFP, I. P., com competências delegadas pelo POISE para a gestão da Medida/Tipologia de Operação - 3.01 - Qualificação de pessoas com deficiência e ou incapacidade, com funções de análise e acompanhamento de projetos financiados na área da formação profissional de pessoas com deficiência e ou incapacidade;
-
-01 de junho de 2008 a 31 de março de 2015 - Técnica Superior na Unidade de Análise de Projetos e na Unidade de Controlo do Núcleo Regional do Centro do Programa Operacional Potencial Humano (POPH/QREN), com funções de análise de projetos/candidaturas apresentadas a financiamento, acompanhamento e verificações no local a projetos financiados na área do emprego, formação, inclusão e desenvolvimento social;
-
-01 de abril de 2004 a 31 de maio de 2008 - Técnica Superior na Unidade de Análise de Projetos do Núcleo Regional do Centro do Programa Operacional do Emprego e Desenvolvimento Social (POEFDS/QCA III), com funções de análise de projetos/candidaturas apresentadas a financiamento e acompanhamento a projetos financiados na área do emprego, formação, inclusão e desenvolvimento social;
-
-01 de outubro de 2001 a 31 de março de 2004 - Técnica Superior na Unidade de Controlo de 1.º Nível do Núcleo Regional do Centro do POEFDS/QCA III, com funções de controlo in loco de projetos financiados, nas componentes factual, material, pedagógica, financeira e contabilística;
-
-01 de março de 1998 a 30 de setembro de 2001 - Técnica Superior na ARCIL - Instituição Particular de Solidariedade Social (IPSS) exercendo funções no Projeto Comunitário do Programa HORIZON - Eixo Emprego e como Técnica de Serviço Social no setor da Formação Profissional para pessoas com deficiência e incapacidade;
-
-01 de outubro de 1997 a 27 de fevereiro de 1998 - Técnica de apoio em regime de voluntariado na APAV - Associação de Apoio à Vítima delegação de Coimbra, exercendo funções de avaliação, orientação e encaminhamento dos diversos casos apoiados pela associação e dinamização de ações de divulgação sobre o tema “Violência e Solidariedade” em várias escolas da Região Centro.
+[…]
 
 319937336

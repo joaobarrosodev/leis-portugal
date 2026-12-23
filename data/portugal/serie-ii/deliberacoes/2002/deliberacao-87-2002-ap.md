@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 87/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte, datada de 4 de Outubro de 2001, foi autorizada a atribuição do regime de horário acrescido, quarenta e duas horas semanais, pelo período de um ano, às enfermeiras a seguir identificadas da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Batalha:
 
-Ana Paula Gomes Almeida - início em 8 de Novembro de 2001.
+[nome] - início em 8 de Novembro de 2001.
 
-Maria José Alves Correia São Simão - início em 12 de Novembro de 2001.
+[nome] - início em 12 de Novembro de 2001.
 
-Maria Laura Conceição Constante Rocha - início em 8 de Novembro de 2001.
+[nome] - início em 8 de Novembro de 2001.
 
 28 de Novembro de 2001. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

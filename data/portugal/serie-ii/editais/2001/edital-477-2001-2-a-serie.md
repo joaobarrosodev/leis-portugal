@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,19 +176,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 13 - A constituição do júri será a seguinte:
 
-Presidente - Mestra Maria Conceição Baixinho Figueiredo Dias, professora adjunta da ESTIG.
+Presidente - [nome], professora adjunta da ESTIG.
 
 Vogais efectivos:
 
-Engenheira Maria de Lurdes de Santos Cruz, assistente do 1.º triénio da ESTIG.
+Engenheira [nome], assistente do 1.º triénio da ESTIG.
 
-Engenheira Eduarda Cristina Pires Luso, assistente do 1.º triénio da ESTIG.
+Engenheira [nome], assistente do 1.º triénio da ESTIG.
 
 Vogais suplentes:
 
-Engenheiro José Carlos Iglésias Ferreira, assistente do 1.º triénio da ESTIG.
+Engenheiro [nome], assistente do 1.º triénio da ESTIG.
 
-Engenheiro Pedro Miguel Rodrigues Oliveira, assistente do 1.º triénio da ESTIG.
+Engenheiro [nome], assistente do 1.º triénio da ESTIG.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

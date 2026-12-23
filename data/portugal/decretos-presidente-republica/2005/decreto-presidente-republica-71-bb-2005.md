@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597537:por
 title: Decreto do Presidente da República n.º 71-BB/2005
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Carlos Filipe da Silva Roque Duarte
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Carlos Filipe da Silva Roque Duarte, de 24 anos de idade, no processo n.º 304/01.5TACBR, da 2.ª Secção da Vara de Competência Mista de Coimbra, é reduzida, por indulto, em 6 meses de prisão, atendendo ao esforço desenvolvido na ressocialização.
+A pena residual de prisão aplicada a [nome], de 24 anos de idade, no processo n.º [número], da 2.ª Secção da Vara de Competência Mista de Coimbra, é reduzida, por indulto, em 6 meses de prisão, atendendo ao esforço desenvolvido na ressocialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

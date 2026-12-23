@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -323,15 +325,15 @@ Pelo Empregador Público:
 
 João Carlos da Silva Simões, na qualidade de Presidente da União de Freguesias de Alcoutim e Pereiro.
 
-Rosa Maria Gomes Palma, na qualidade de Tesoureiro da União de Freguesias de Alcoutim e Pereiro.
+[nome], na qualidade de Tesoureiro da União de Freguesias de Alcoutim e Pereiro.
 
-Luís Cavaco dos Santos, na qualidade de Secretário da União de Freguesias de Alcoutim e Pereiro.
+[nome], na qualidade de Secretário da União de Freguesias de Alcoutim e Pereiro.
 
 Pela Associação Sindical:
 
-Hélio José Vieira da Encarnação, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
-José António Domingos Pedro Gonçalves Gabriel, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 18 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 297/2015, a fls. 74 do Livro n.º 1.
 

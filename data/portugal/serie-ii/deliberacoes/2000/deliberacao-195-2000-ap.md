@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 195/2000 - AP. - Por deliberação de 2 de Dezembro de 1999 do conselho de administração deste Centro:
 
-António Alfonso Rodrigues Tavares, António João Mendes Moreira, Maria do Carmo Pereirinha Vaz e Maria da Conceição Cruz Santos, enfermeiros graduados, nível 1, do quadro deste Centro, de nomeação definitiva - promovidos a enfermeiros especialistas, área de especialidade em enfermagem na comunidade, nível II, do quadro deste Centro, mediante prévia aprovação em concurso. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], enfermeiros graduados, nível 1, do quadro deste Centro, de nomeação definitiva - promovidos a enfermeiros especialistas, área de especialidade em enfermagem na comunidade, nível II, do quadro deste Centro, mediante prévia aprovação em concurso. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 7 de Dezembro de 1999. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

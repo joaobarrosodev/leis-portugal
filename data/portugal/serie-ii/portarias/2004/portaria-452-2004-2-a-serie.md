@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 452/2004 (2.ª série)
 
-Portaria n.º 452/2004 (2.ª série). - Considerando que o licenciado José João Brito Nunes, director de serviços de Produção, da extinta Direcção-Geral dos Serviços de Informática do Ministério da Justiça, reunia, em 11 de Dezembro de 2002, os requisitos necessários para aceder à categoria de assessor principal da carreira técnica superior;
+Portaria n.º 452/2004 (2.ª série). - Considerando que o licenciado [nome], director de serviços de Produção, da extinta Direcção-Geral dos Serviços de Informática do Ministério da Justiça, reunia, em 11 de Dezembro de 2002, os requisitos necessários para aceder à categoria de assessor principal da carreira técnica superior;
 
 Considerando que, por força do artigo 4.º do [Decreto-Lei n.º 103/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2001-345151), de 29 de Março, transitou para o lugar no quadro de pessoal do Instituto das Tecnologias de Informação na Justiça anexo à [Portaria n.º 214/2002](https://diariodarepublica.pt/dr/detalhe/portaria/214-2002-265481), de 12 de Março;
 

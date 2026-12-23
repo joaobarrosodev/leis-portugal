@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,90 +127,16 @@ A [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), 
 
 Assim, ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, republicada em anexo ao [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, alterada pelo [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 de junho, pela [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de 9 de julho e pela [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro e no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada em anexo à [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, o Conselho Diretivo, em reunião de 21 de dezembro de 2012, deliberou, por unanimidade, nomear, em regime de substituição, por urgente conveniência de serviço, os dirigentes seguintes, os quais reúnem os requisitos legais e são detentor(es) de aptidão técnica para o exercício de funções de direção e de coordenação:
 
-a) A licenciada Paula Mira, técnica superior afeta ao mapa de pessoal da Secretaria-Geral do Ministério da Educação, no cargo de chefe da Divisão de Controlo de Gestão, com efeitos a 01/01/2013;
+a) A licenciada [nome], técnica superior afeta ao mapa de pessoal da Secretaria-Geral do Ministério da Educação, no cargo de chefe da Divisão de Controlo de Gestão, com efeitos a 01/01/2013;
 
-b) A licenciada Andreia Alexandra Mendonça Magalhães, afeta ao mapa de pessoal da Câmara Municipal do Porto, no cargo de Chefe da Divisão de Apoio Administrativo e Financeiro - Centro, com efeitos a partir do dia 15/01/2013;
+b) A licenciada [nome], afeta ao mapa de pessoal da Câmara Municipal do Porto, no cargo de Chefe da Divisão de Apoio Administrativo e Financeiro - Centro, com efeitos a partir do dia 15/01/2013;
 
-c) A licenciada Sónia Cabral, técnica superior afeta ao mapa de pessoal da Agência Portuguesa do Ambiente, no cargo de chefe da Divisão de Apoio Administrativo e Financeiro - Algarve, com efeitos a 15/01/2013.
+c) A licenciada [nome], técnica superior afeta ao mapa de pessoal da Agência Portuguesa do Ambiente, no cargo de chefe da Divisão de Apoio Administrativo e Financeiro - Algarve, com efeitos a 15/01/2013.
 
 21/12/2012. - O Vogal do Conselho Diretivo, João Rosa.
 
 ## ANEXO — Notas Curriculares
 
-Departamento Administrativo e Financeiro/Divisão de Controlo de Gestão
-
-Nota curricular - Paula Cristina Duarte de Mira Alves de Matos
-
-Data de nascimento: 4 de janeiro de 1967.
-
-Habilitações académicas:
-
-Licenciatura em Economia pela Universidade de Évora, em 1993;
-
-Curso de Pós-Graduação em Administração Pública e Desenvolvimento Regional na Perspetiva das Comunidades Europeias pela Universidade de Évora, em 1996.
-
-Atividade profissional:
-
-2013 à presente data - Chefe de Divisão de Controlo e Gestão no Instituto da Conservação da Natureza e das Florestas, IP;
-
-2009 a 2012 - Coordenadora do Núcleo de Apoio à Gestão Operacional e da Equipa de Projeto de Monitorização (em acumulação de funções) no Instituto Financeiro para o Desenvolvimento Regional, IP
-
-2004 a 2009 - Chefe de Projeto, na Estrutura de Apoio Técnico do Programa Operacional Ciência e Inovação (POCI2010);
-
-2000 a 2003 - Coordenadora da Estrutura Segregada para o Controlo do Programa Operacional da Educação (PRODEP III);
-
-1998 a 1999 - técnica superior no Gabinete de Gestão do PRODEP II;
-
-1993 a 1998 - técnica superior na Direção Regional de Educação do Alentejo.
-
-Experiência profissional mais relevante - no âmbito das funções e cargos dirigentes exercidos na Administração Pública desenvolveu atividades no domínio das áreas de gestão operacional, monitorização e auditoria e controlo de fundos comunitários.
-
-Departamento de Conservação da Natureza e Florestas do Centro/Divisão de Apoio Administrativo e Financeiro
-
-Nota curricular - Andreia Alexandra Mendonça Magalhães
-
-Data de nascimento: 13 de setembro de 1975
-
-Habilitações académicas:
-
-Licenciatura em Direito, pela Faculdade de Direito da Universidade Portucalense, em 2000
-
-Pós-Graduação em contratos em especial, Faculdade de Direito da Universidade Portucalense, Porto, 2001
-
-Curso de formação sobre "O Novo Código de Contratos Públicos", Município do Porto ministrado pelo Prof. João Amaral e Dr.ª Paula Faustino
-
-Atividade profissional:
-
-De janeiro 2010 a dezembro de 2012 - desempenho das funções de técnica superior Jurista no Departamento Municipal Jurídico e de Contencioso do Município do Porto (Divisão Municipal de Contencioso e Apoio à Contratação), em especial nas áreas da contratação pública, auditoria e planeamento, administrativo e financeiro
-
-De outubro 2007 a 2010 - desempenho das funções de técnica superior Jurista na Divisão Municipal de Compras do Município do Porto, assegurando a implementação do novo Código da Contratação Pública
-
-De 2000 a setembro de 2007 - desempenho de funções de assessoria na Direção Municipal de Ambiente e Serviços Urbanos, do Município do Porto, nomeadamente nas áreas da despesa e contratação pública, empreitadas e prestação de serviços
-
-Experiência profissional mais relevante - no âmbito das funções e cargos dirigentes exercidos na Administração Pública desenvolveu atividades no domínio das áreas de auditoria e planeamento, assessoria jurídica, contratação pública, administrativa e financeira.
-
-Departamento de Conservação da Natureza e Florestas do Algarve/ Divisão de Apoio Administrativo e Financeiro
-
-Nota curricular - Sónia Angelina Noronha Cabral
-
-Data de nascimento: 8 de abril de 1973
-
-Habilitações académicas:
-
-Licenciatura em Marketing pela Universidade do Algarve, em 1996;
-
-Atividade profissional:
-
-De outubro 2008 a janeiro 2013 - Chefe da Divisão de Recursos Humanos da Administração da Região Hidrográfica do Algarve
-
-De outubro 2003 a setembro 2008 - Chefe da Divisão de Recursos Humanos da Comissão de Coordenação e Desenvolvimento Regional do Algarve
-
-De abril 2001 a setembro 2003 - Chefe da Divisão Administrativa e de Recursos Humanos da Direção Regional do Ambiente e do Ordenamento do Território do Algarve
-
-De setembro 1996 a março 2001 - Técnica superior da Direção Regional do Ambiente do Algarve
-
-De março 1995 a setembro 1996 - Técnica da Direção Regional do Ambiente e Recursos Naturais do Algarve
-
-Experiência profissional mais relevante-no âmbito das funções e cargos dirigentes exercidos na Administração Pública desenvolveu atividades no domínio das áreas de recursos humanos, contratação pública, modernização administrativa, formação profissional, recrutamento e seleção de pessoal, expediente e arquivo, atendimento ao público, SIADAP e processamento de remunerações e abonos, ajudas de custo e ADSE.
+[…]
 
 206961038

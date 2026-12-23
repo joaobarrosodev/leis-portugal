@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear para presidente do conselho de administração do INTF o licenciado Maurício Besel Levy.
+1 - Nomear para presidente do conselho de administração do INTF o licenciado [nome].
 
-2 - Nomear para vogal do conselho de administração do INTF o licenciado António Vasco Guimarães da Silva.
+2 - Nomear para vogal do conselho de administração do INTF o licenciado [nome].
 
-3 - Para efeitos dos números anteriores, os licenciados Maurício Besel Levy e António Vasco Guimarães da Silva são requisitados em comissão de serviço, nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, respectivamente aos CTT - Correios de Portugal, S. A., e aos Caminhos de Ferro Portugueses, E. P.
+3 - Para efeitos dos números anteriores, os licenciados [nome] são requisitados em comissão de serviço, nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, respectivamente aos CTT - Correios de Portugal, S. A., e aos Caminhos de Ferro Portugueses, E. P.
 
 4 - A presente resolução produz efeitos a partir da data da sua aprovação.
 

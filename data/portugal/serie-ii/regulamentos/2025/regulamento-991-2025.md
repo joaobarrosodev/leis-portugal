@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -278,7 +280,7 @@ jj) “Responsável” - o proprietário, arrendatário, usufrutuário ou entida
 
 2 - O perigo de incêndio rural é determinado e divulgado pelo Instituto Português do Mar e da Atmosfera (IPMA, I. P.) e pelo Instituto da Conservação da Natureza e das Florestas (ICNF, I. P.).
 
-3 - A informação relativa ao nível de perigo de incêndio rural pode ser consultada, diariamente, no Portal do IPMA (www.ipma.pt) ou pelo telefone 218 447 000.
+3 - A informação relativa ao nível de perigo de incêndio rural pode ser consultada, diariamente, no Portal do IPMA (www.ipma.pt) ou pelo telefone [número].
 
 4 - Nos períodos em que a classe de perigo de incêndio rural seja “muito elevado” ou “máximo”, aplicam-se as restrições ou condicionamentos previstos nos termos do capítulo II.
 

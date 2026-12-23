@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1711/2000 (2.ª série)
 
-Portaria n.º 1711/2000 (2.ª série). - Por portaria de 24 de Outubro de 2000 e ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, é promovido, por escolha, ao posto de major, em conformidade com o previsto na alínea d) do artigo 198.º do mesmo Estatuto o capitão do serviço de administração militar (850031), Alvarino Manuel de Jesus Ferreira de Castro (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 203.º do mencionado Estatuto, contando a antiguidade e vencimento do novo posto desde 22 de Junho de 1998, de acordo com a alínea b) do n.º 1 do artigo 125.º do EMGNR, em consequência da vacatura aberta com o regresso ao Exército do coronel do SAM (900455), Alcides José Dias, ficando colocado na lista de antiguidade do seu posto e quadro à esquerda do major do SAM (850029), Manuel Joaquim Pinheiro.
+Portaria n.º 1711/2000 (2.ª série). - Por portaria de 24 de Outubro de 2000 e ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, é promovido, por escolha, ao posto de major, em conformidade com o previsto na alínea d) do artigo 198.º do mesmo Estatuto o capitão do serviço de administração militar ([número]), [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 203.º do mencionado Estatuto, contando a antiguidade e vencimento do novo posto desde 22 de Junho de 1998, de acordo com a alínea b) do n.º 1 do artigo 125.º do EMGNR, em consequência da vacatura aberta com o regresso ao Exército do coronel do SAM ([número]), [nome], ficando colocado na lista de antiguidade do seu posto e quadro à esquerda do major do SAM ([número]), [nome].
 
 26 de Outubro de 2000. - O Chefe do Estado-Maior, Carlos Manuel Mourato Nunes, major-general.

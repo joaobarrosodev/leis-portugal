@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ A alteração ao Regulamento visa também alargar os beneficiários do apoio que
 
 Neste desiderato, a Câmara Municipal, conforme disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, nas alíneas hh) do n.º 1 do artigo 33.º, na alínea g) do n.º 1 do artigo 25.º e na alínea k) do n.º 1 do artigo 33.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, elaborou o presente projeto de alteração ao Regulamento para a Concessão de Apoios aos Estudantes do Ensino Superior do Município de Terras de Bouro, o qual foi sujeito a consulta pública, através da sua publicação no Diário da República, por prazo não inferior a 30 dias, conforme previsto nos artigos 100.º e 101.º do Código do Procedimento Administrativo, anexo à [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro, na sua atual redação, para recolha de sugestões dos demais interessados.
 
-No âmbito desta consulta foi solicitada a introdução de alterações pela Sr.ª Vereadora da Câmara, no sentido de clarificar alguns conceitos previstos no artigo 4.º, assim como dos apoios a atribuir previstos no artigo 5.º do Regulamento, alterações essas que foram aceites por todos e por isso, introduzidas na versão final do Regulamento.
+No âmbito desta consulta foi solicitada a introdução de alterações pela Sr.ª [nome], no sentido de clarificar alguns conceitos previstos no artigo 4.º, assim como dos apoios a atribuir previstos no artigo 5.º do Regulamento, alterações essas que foram aceites por todos e por isso, introduzidas na versão final do Regulamento.
 
 Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da CRP e do estabelecido na alínea k) do n.º 1 do artigo 33.º conjugado com a alínea g) do n.º 1 do artigo 25.º
 

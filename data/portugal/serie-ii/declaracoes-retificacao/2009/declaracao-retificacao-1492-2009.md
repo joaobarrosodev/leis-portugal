@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3335250:por
 title: Declaração de Rectificação n.º 1492/2009
 short_title: null
-summary: Declaração de rectificação de Ana Luísa do Nascimento Coelho Canas Mendes
+summary: Declaração de rectificação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1492/2009
 
-Por ter sido publicado com inexactidão o [Despacho n.º 12286/2009](https://diariodarepublica.pt/dr/detalhe/despacho/12286-2009-2090080), no Diário da República, 2.ª série, n.º 99, de 22 de Maio de 2009, rectifica-se que onde se lê «Maria Luísa do Nascimento Coelho Canas Mendes» deve ler-se «Ana Luísa do Nascimento Coelho Canas Mendes».
+Por ter sido publicado com inexactidão o [Despacho n.º 12286/2009](https://diariodarepublica.pt/dr/detalhe/despacho/12286-2009-2090080), no Diário da República, 2.ª série, n.º 99, de 22 de Maio de 2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 4 de Junho de 2009. - O Director-Geral, Mário Lobo.
 

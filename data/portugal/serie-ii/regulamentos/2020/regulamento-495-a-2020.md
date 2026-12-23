@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -665,7 +667,7 @@ Data
 
 Entre:
 
-Primeiro (entidade financiadora/entidade de acolhimento): Instituto Superior de Engenharia do Porto (ISEP), sito na Rua Dr. António Bernardino de Almeida, 431, CP. 4200-072 Porto, com o número de pessoa coletiva 501540709, representado neste ato pela Professora Doutora Maria João Viamonte, na qualidade de Presidente do ISEP, com poderes para o efeito, adiante designado por "Primeiro Outorgante", e
+Primeiro (entidade financiadora/entidade de acolhimento): Instituto Superior de Engenharia do Porto (ISEP), sito na Rua Dr. António Bernardino de Almeida, 431, CP. 4200-072 Porto, com o número de pessoa coletiva [número], representado neste ato pela Professora [nome], na qualidade de Presidente do ISEP, com poderes para o efeito, adiante designado por "Primeiro Outorgante", e
 
 Segundo (beneficiário/bolseiro): (nome do segundo outorgante), Bilhete de Identidade/Cartão do Cidadão n.º (n.º do BI/CC), residente na (indicar morada), CP (indicar código postal) (localidade), adiante designado por "Segundo Outorgante",
 
@@ -749,7 +751,7 @@ Cláusula oitava
 
 Disposições finais
 
-1 - Em tudo o não expressamente indicado no presente contrato são aplicadas as regras constantes do EBI e RBI-ISEP.
+1 - Em tudo o não expressamente indicado no presente contrato são aplicadas as regras constantes do [nome].
 
 2 - Qualquer alteração ao presente contrato, no decurso da sua execução ou aquando da sua renovação, é objeto de acordo prévio, sem prejuízo de disposição legal em contrário.
 
@@ -771,7 +773,7 @@ O Segundo Outorgante
 
 Entre:
 
-Primeiro (entidade de acolhimento): Instituto Superior de Engenharia do Porto (ISEP), sito na Rua Dr. António Bernardino de Almeida, 431, CP. 4200-072 Porto, com o número de pessoa coletiva 501540709, representado neste ato pela Professora Doutora Maria João Viamonte, na qualidade de Presidente do ISEP, com poderes para o efeito, adiante designado por "Primeiro Outorgante", e
+Primeiro (entidade de acolhimento): Instituto Superior de Engenharia do Porto (ISEP), sito na Rua Dr. António Bernardino de Almeida, 431, CP. 4200-072 Porto, com o número de pessoa coletiva [número], representado neste ato pela Professora [nome], na qualidade de Presidente do ISEP, com poderes para o efeito, adiante designado por "Primeiro Outorgante", e
 
 Segundo (beneficiário/bolseiro): (nome do segundo outorgante), Bilhete de Identidade/Cartão do Cidadão n.º (n.º do BI/CC), residente na (indicar morada), CP (indicar código postal) (localidade), adiante designado por "Segundo Outorgante",
 

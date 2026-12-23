@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2621-1921-361720
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2621-1921-361720
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03400/01250125.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:35:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5b71b8f641f2ba432c5b53dfa52c5ac2ad76ddf0578b2d1140a4690e658b94d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:35:01Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2621
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03400/01250125.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03400/01250125.pdf)
+
+Tendo-se suscitado dúvidas sôbre a inabilidade para advogar dos notários ajudantes que para isso não sejam autorizados pelo Govêrno, e sôbre a intervenção dos solicitadores nas acções de despejo e outras: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que, de acôrdo com o Conselho Superior da Magistratura Judicial, de 22 de Maio de 1920, se tenha por inegável a competência dos juízes para fiscalizar a habilitação legal de quem perante êles exerça o mandato judicial, embora dos despachos dos juízes em tal matéria caibam recursos para as instâncias superiores; e que, nas acções de despejo e causas sumárias, as funções de advocacia só poderão ser exercidas por solititadores nos juízos ou comarcas onde falte advogado ou solicitador com habilitação legal para advogar.
+
+Paços do Govêrno da República, 17 de Fevereiro de 1921.—-0 Ministro da Justiça e dos Cultos, Artur Alderto Camacho Lopes Cardoso.

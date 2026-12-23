@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183074178:por
 title: Portaria n.º 507/2022
 short_title: null
-summary: Nomeação do Capitão-de-Mar-e-Guerra José Pedro Ramos de Oliveira
+summary: Nomeação do Capitão-de-Mar-e-Guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, na sua redação atual, atendendo ainda ao disposto na [Portaria n.º 780/2015](https://diariodarepublica.pt/dr/detalhe/portaria/780-2015-70510001), de 28 de setembro, o seguinte:
 
-1 - Nomear o 24785 CMG M José Pedro Ramos de Oliveira para o cargo «121.180.001 - Adido de Defesa» junto da Embaixada de Portugal em Londres, Reino Unido.
+1 - Nomear o [número] CMG M [nome] para o cargo «121.180.001 - Adido de Defesa» junto da Embaixada de Portugal em Londres, Reino Unido.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

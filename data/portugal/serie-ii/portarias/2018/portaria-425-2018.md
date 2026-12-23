@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:116114682:por
 title: Portaria n.º 425/2018
 short_title: null
-summary: Desclassifica a Estação Paleolítica do Casal do Monte, em Santo António dos Cavaleiros, União das Freguesias de Santo
-  António dos Cavaleiros e Frielas, concelho de Loures, distrito de Lisboa
+summary: Desclassifica a Estação [nome], em Santo António dos Cavaleiros, União das Freguesias de Santo António dos Cavaleiros
+  e Frielas, concelho de Loures, distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 425/2018
 
-A Estação Paleolítica do Casal do Monte, em Santo António dos Cavaleiros, foi classificada como imóvel de interesse público pelo [Decreto n.º 516/71](https://diariodarepublica.pt/dr/detalhe/decreto/516-1971-631673), publicado no Diário do Governo, 1.ª série, n.º 274, de 22 de novembro.
+A Estação [nome], em Santo António dos Cavaleiros, foi classificada como imóvel de interesse público pelo [Decreto n.º 516/71](https://diariodarepublica.pt/dr/detalhe/decreto/516-1971-631673), publicado no Diário do Governo, 1.ª série, n.º 274, de 22 de novembro.
 
 Entretanto, a Câmara Municipal de Loures informou que a área mais significativa da estação, onde existiriam eventuais contextos arqueológicos conservados em estratigrafia, tinha sido, há décadas, destruída aquando da construção da urbanização da Cidade Nova de Santo António dos Cavaleiros.
 
@@ -111,7 +113,7 @@ Manda o Governo, pelo Ministro da Cultura, o seguinte:
 
 ###### Artigo único — Desclassificação
 
-É desclassificada a Estação Paleolítica do Casal do Monte, em Santo António dos Cavaleiros, União das Freguesias de Santo António dos Cavaleiros e Frielas, concelho de Loures, distrito de Lisboa, que havia sido classificada como imóvel de interesse público pelo [Decreto n.º 516/71](https://diariodarepublica.pt/dr/detalhe/decreto/516-1971-631673), publicado no Diário do Governo, 1.ª série, n.º 274, de 22 de novembro.
+É desclassificada a Estação [nome], em Santo António dos Cavaleiros, União das Freguesias de Santo António dos Cavaleiros e Frielas, concelho de Loures, distrito de Lisboa, que havia sido classificada como imóvel de interesse público pelo [Decreto n.º 516/71](https://diariodarepublica.pt/dr/detalhe/decreto/516-1971-631673), publicado no Diário do Governo, 1.ª série, n.º 274, de 22 de novembro.
 
 8 de agosto de 2018. - O Ministro da Cultura, Luís Filipe Carrilho de Castro Mendes.
 

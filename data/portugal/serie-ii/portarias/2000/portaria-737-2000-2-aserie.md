@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ De harmonia com o disposto no artigo 22.º do [Decreto-Lei n.º 197/99](https://
 
 Manda o Governo, pelos Ministros da Defesa Nacional e das Finanças, o seguinte:
 
-1 - É autorizado o Serviço Administrativo do Comando Logístico e Administrativo da Força Aérea a celebrar contratos para a execução das seguintes obras: construção de paióis no AM1 - Ovar, até ao montante de 150 000 contos; construção da nova secção de carga no AT1 - Figo Maduro - Lisboa, até ao montante de 80 000 contos; redes de águas e esgotos - conclusão na BA1 - Sintra, até ao montante de 100 000 contos; construção do novo hangar para aviocar (seis aviões) na BA1 - Sintra, até ao montante de 400 000 contos; arranjos exteriores da zona da lavandaria e canis da BA1 - Sintra, até ao montante de 80 000 contos; edifícios da Esquadrilha de Transportes e das Oficinas Gerais na BA1 - Sintra, até ao montante de 200 000 contos; construção de um novo edifício para alojamento de oficiais na BA4 - Lajes, até ao montante de 220 000 contos; construção do edifício da Esquadra 501 na BA6 - Montijo, até ao montante de 80 000 contos; beneficiação do hangar dos Pumas na BA6 - Montijo, até ao montante de 60 000 contos; grande reparação da camarata A na BA6 - Montijo, até ao montante de 80 000 contos; grande reparação da camarata B na BA6 - Montijo, até ao montante de 80 000 contos; beneficiação do hangar do C-130 na BA6 - Montijo, até ao montante de 200 000 contos; rede de esgotos - substituição no CFMTFA - Ota, até ao montante de 60 000 contos; beneficiação do alojamento de praças (QC-06) no CFMTFA - Ota, até ao montante de 60 000 contos; ampliação do parque de estacionamento no COFA - Monsanto - Lisboa, até ao montante de 70 000 contos; edifícios diversos - substituição de pavimentos interiores no EMFA - Alfragide, até ao montante de 100 000 contos; construção do edifício das consultas externas (acabamentos) no HFA - Lumiar, até ao montante de 250 000 contos; ligação entre edifícios no HFA - Lumiar, até ao montante de 100 000 contos; construção do edifício das consultas externas (acabamentos) no HFA - Lumiar, até ao montante de 250 000 contos; ligação entre edifícios no HFA - Lumiar, até ao montante de 50 000 contos; adaptação da camarata C1 a consultas externas no HFA - Lumiar, até ao montante de 50 000 contos; remodelação da zona do internamento do HFA - Lumiar/Lisboa, até ao montante de 50 000 contos, e construção da biblioteca no IAEFA - Sintra, até ao montante de 110 000 contos.
+1 - É autorizado o Serviço Administrativo do Comando Logístico e Administrativo da Força Aérea a celebrar contratos para a execução das seguintes obras: construção de paióis no AM1 - Ovar, até ao montante de 150 000 contos; construção da nova secção de carga no AT1 - [nome] - Lisboa, até ao montante de 80 000 contos; redes de águas e esgotos - conclusão na BA1 - Sintra, até ao montante de 100 000 contos; construção do novo hangar para aviocar (seis aviões) na BA1 - Sintra, até ao montante de 400 000 contos; arranjos exteriores da zona da lavandaria e canis da BA1 - Sintra, até ao montante de 80 000 contos; edifícios da Esquadrilha de Transportes e das Oficinas Gerais na BA1 - Sintra, até ao montante de 200 000 contos; construção de um novo edifício para alojamento de oficiais na BA4 - Lajes, até ao montante de 220 000 contos; construção do edifício da Esquadra 501 na BA6 - Montijo, até ao montante de 80 000 contos; beneficiação do hangar dos Pumas na BA6 - Montijo, até ao montante de 60 000 contos; grande reparação da camarata A na BA6 - Montijo, até ao montante de 80 000 contos; grande reparação da camarata B na BA6 - Montijo, até ao montante de 80 000 contos; beneficiação do hangar do C-130 na BA6 - Montijo, até ao montante de 200 000 contos; rede de esgotos - substituição no CFMTFA - Ota, até ao montante de 60 000 contos; beneficiação do alojamento de praças (QC-06) no CFMTFA - Ota, até ao montante de 60 000 contos; ampliação do parque de estacionamento no COFA - Monsanto - Lisboa, até ao montante de 70 000 contos; edifícios diversos - substituição de pavimentos interiores no EMFA - Alfragide, até ao montante de 100 000 contos; construção do edifício das consultas externas (acabamentos) no HFA - Lumiar, até ao montante de 250 000 contos; ligação entre edifícios no HFA - Lumiar, até ao montante de 100 000 contos; construção do edifício das consultas externas (acabamentos) no HFA - Lumiar, até ao montante de 250 000 contos; ligação entre edifícios no HFA - Lumiar, até ao montante de 50 000 contos; adaptação da camarata C1 a consultas externas no HFA - Lumiar, até ao montante de 50 000 contos; remodelação da zona do internamento do HFA - Lumiar/Lisboa, até ao montante de 50 000 contos, e construção da biblioteca no IAEFA - Sintra, até ao montante de 110 000 contos.
 
 2 - Os encargos orçamentais resultantes da assinatura dos contratos a que se refere o artigo anterior não poderão, em cada ano, exceder as seguintes importâncias, em contos:
 
@@ -113,7 +115,7 @@ Construção de paióis:
 
 2001 ... 100 000
 
-AT1 - Figo Maduro - Lisboa
+AT1 - [nome] - Lisboa
 
 Construção da nova secção de carga:
 

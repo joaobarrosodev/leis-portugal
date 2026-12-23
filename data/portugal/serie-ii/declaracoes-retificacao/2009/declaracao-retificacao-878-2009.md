@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,10 +91,10 @@ validation:
 
 Por ter saído com inexactidão a publicação inserta no Diário da República n.º 52, 2.ª série, de 16-03-2009, a pág. 10014, col. 1.ª, [Edital n.º 267/2009](https://diariodarepublica.pt/dr/detalhe/edital/267-2009-2205879), rectifica-se que onde se lê:
 
-"X - [...] Artur Pimental Alves, Professor Catedrático do Departamento de Engenharia Electrotécnica e Computadores da Faculdade de Engenharia da Universidade do Porto; [...]"
+"X - [...] [nome], Professor Catedrático do Departamento de Engenharia Electrotécnica e Computadores da Faculdade de Engenharia da Universidade do Porto; [...]"
 
 Deve ler-se:
 
-"X - [...] Artur Pimenta Alves, Professor Catedrático do Departamento de Engenharia Electrotécnica e Computadores da Faculdade de Engenharia da Universidade do Porto; [...]"
+"X - [...] [nome], Professor Catedrático do Departamento de Engenharia Electrotécnica e Computadores da Faculdade de Engenharia da Universidade do Porto; [...]"
 
 16 de Março de 2009. - A Administradora, Maria de Fátima Moreira Duarte.

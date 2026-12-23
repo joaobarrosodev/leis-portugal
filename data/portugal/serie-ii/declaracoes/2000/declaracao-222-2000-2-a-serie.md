@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 222/2000 (2.ª série)
 
-Declaração n.º 222/2000 (2.ª série). - Declara-se, para os devidos efeitos, que o actual secretário do Tribunal Constitucional, António Joaquim Baginha Miranda, transitou, nesta data, para o lugar de secretário-geral do mesmo Tribunal, nos termos do disposto no n.º 2 do artigo 36.º do [Decreto-Lei n.º 545/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/545-1999-633292), de 14 de Dezembro.
+Declaração n.º 222/2000 (2.ª série). - Declara-se, para os devidos efeitos, que o actual secretário do Tribunal Constitucional, [nome], transitou, nesta data, para o lugar de secretário-geral do mesmo Tribunal, nos termos do disposto no n.º 2 do artigo 36.º do [Decreto-Lei n.º 545/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/545-1999-633292), de 14 de Dezembro.
 
 19 de Dezembro de 1999. - O Presidente do Tribunal Constitucional, José Manuel M. Cardoso da Costa.

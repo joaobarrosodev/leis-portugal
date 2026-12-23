@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 21/2001 (2.ª série). - Prémios académicos 2001. - Nos termos do Regulamento Geral dos Prémios da Academia das Ciências de Lisboa, aprovado pela [Portaria n.º 20925](https://diariodarepublica.pt/dr/detalhe/portaria/20925-1964-535588), de 23 de Novembro de 1964, e atendendo ao disposto no [Decreto-Lei n.º 126/72](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-1972-397112), de 22 de Abril, são abertos concursos para a atribuição dos seguintes prémios:
 
-Prémios Júlio de Melo Fogaça
+Prémios [nome]
 
 São destinados a galardoar trabalhos de investigação sobre a História de Portugal, publicados nos dois anos anteriores à abertura do concurso, ou que se encontrem inéditos:
 
@@ -100,7 +102,7 @@ São destinados a galardoar trabalhos de investigação sobre a História de Por
 
 2) Prémio no valor de 1 000 000$00, reservado a candidatos que não tenham ainda completado trinta anos de idade à data do fecho do período de apresentação das candidaturas.
 
-Prémios Professor António Almeida Costa
+Prémios Professor [nome]
 
 São destinados a galardoar trabalhos monográficos de álgebra, publicados nos três anos anteriores à abertura do concurso, ou que se apresentem inéditos:
 

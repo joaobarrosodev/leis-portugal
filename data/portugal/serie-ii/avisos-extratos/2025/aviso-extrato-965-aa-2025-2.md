@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -229,99 +231,99 @@ A lista unitária de ordenação final, incluindo os candidatos excluídos, é c
 
 Referência A1 - Cirurgia Geral
 
-Presidente - Dr. Carlos Alberto Sousa Nascimento, Assistente Graduado Sénior de Cirurgia Geral da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+Presidente - Dr. [nome], Assistente Graduado Sénior de Cirurgia Geral da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Efetivo - Dr. Jorge Miguel Paulo Rebanda, Assistente Graduado de Cirurgia Geral da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Efetivo - Dr. [nome], Assistente Graduado de Cirurgia Geral da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Efetivo - Dr.ª Cristina Maria Maia Santos, Assistente Graduado de Cirurgia Geral da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+2.º Vogal Efetivo - Dr.ª [nome], Assistente Graduado de Cirurgia Geral da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Suplente - Dr. João David Vale Pimenta Castro, Assistente de Cirurgia Geral da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Suplente - Dr. [nome], Assistente de Cirurgia Geral da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Suplente - Dr. Fernando José Cacais Rua Azevedo, Assistente de Cirurgia Geral da Unidade Local de Saúde de Lisboa Ocidental, EPE.
+2.º Vogal Suplente - Dr. [nome], Assistente de Cirurgia Geral da Unidade Local de Saúde de Lisboa Ocidental, EPE.
 
 Referência A2 - Imuno-hemoterapia
 
-Presidente - Dr.ª Carla Severina Oliveira Cordeiro Silva Caldeira, Assistente Graduada de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+Presidente - Dr.ª [nome], Assistente Graduada de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Efetivo - Dr. Joaquim José Silvestre Varandas, Assistente de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Efetivo - Dr. [nome], Assistente de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Efetivo - Dr.ª Yuliya Vasylenko - Assistente de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+2.º Vogal Efetivo - Dr.ª [nome] - Assistente de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Suplente - Dr.ª Maria Lopes Lima Alves, Assistente Graduada de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE.
+1.º Vogal Suplente - Dr.ª [nome], Assistente Graduada de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE.
 
-2.º Vogal Suplente - Ana Isabel Martins Machado, Assistente de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+2.º Vogal Suplente - [nome], Assistente de Imuno-hemoterapia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
 Referência A3 - Medicina Física e de Reabilitação
 
-Presidente - Dr.ª Cristina Maria Pereira Campos Ângelo, Assistente Graduada Sénior de Medicina Física e Reabilitação da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+Presidente - Dr.ª [nome], Assistente Graduada Sénior de Medicina Física e Reabilitação da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Efetivo - Dr. Jorge Pinto Pereira Barbosa, Assistente Graduado de Medicina Física e Reabilitação da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Efetivo - Dr. [nome], Assistente Graduado de Medicina Física e Reabilitação da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Efetivo - Dr. Nuno Miguel Carapito Tomás, Assistente de Medicina Física e Reabilitação da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+2.º Vogal Efetivo - Dr. [nome], Assistente de Medicina Física e Reabilitação da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Suplente - Dr.ª Suzana Marina Lopes Gouveia, Assistente Graduada de Medicina Física e Reabilitação da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Suplente - Dr.ª [nome], Assistente Graduada de Medicina Física e Reabilitação da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Suplente - Dr. António Miguel Sousa Dias Rovisco Andrade, Assistente de Medicina Física e Reabilitação da Unidade Local de Saúde de Lisboa Ocidental, EPE.
+2.º Vogal Suplente - Dr. [nome], Assistente de Medicina Física e Reabilitação da Unidade Local de Saúde de Lisboa Ocidental, EPE.
 
 Referência A4 - Medicina Interna
 
-Presidente - Professora Doutora Maria Cândida Faustino Gamito Fonseca, Assistente Graduada Sénior de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+Presidente - Professora [nome], Assistente Graduada Sénior de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Efetivo - Dr.ª Isabel Maria Lourenço Azevedo Madruga, Assistente Graduada Sénior de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Efetivo - Dr.ª [nome], Assistente Graduada Sénior de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Efetivo - Dr. António José Vieira Carvalho, Assistente Graduado de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+2.º Vogal Efetivo - Dr. [nome], Assistente Graduado de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Suplente - Dr.ª Inês Conceição Fornelas Araujo, Assistente Graduado de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Suplente - Dr.ª [nome], Assistente Graduado de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Suplente - Dr. Francisco Gonçalves Silva, Assistente Graduado Sénior de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE.
+2.º Vogal Suplente - Dr. [nome], Assistente Graduado Sénior de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE.
 
 Referência A5 - Nefrologia
 
-Presidente - Dr. Artur Jorge Pereira Mendes, Assistente Graduado de Nefrologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+Presidente - Dr. [nome], Assistente Graduado de Nefrologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Efetivo - Dr.ª Célia Maria Oliveira Nascimento, Assistente Graduada de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Efetivo - Dr.ª [nome], Assistente Graduada de Medicina Interna da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Efetivo - Dr.ª Rita Machado Oliveira Silva Carvalho Lorena Birne, Assistente Graduada de Nefrologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+2.º Vogal Efetivo - Dr.ª [nome], Assistente Graduada de Nefrologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Suplente - Professora Doutora Patricia Quadros Branco, Assistente Graduada Sénior de Nefrologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Suplente - Professora [nome], Assistente Graduada Sénior de Nefrologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Suplente - Dr.ª Margarida Ana Ferro Soveral Pires Gonçalves, Assistente Graduada de Nefrologia da Unidade Local de Saúde de Lisboa Ocidental, EPE.
+2.º Vogal Suplente - Dr.ª [nome], Assistente Graduada de Nefrologia da Unidade Local de Saúde de Lisboa Ocidental, EPE.
 
 Referência A6 - Pediatria
 
-Presidente - Dr.ª Maria Madalena Ravasco Mendes Lopo Tuna, Assistente Graduada Sénior de Pediatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+Presidente - Dr.ª [nome], Assistente Graduada Sénior de Pediatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Efetivo - Dr.ª Maria João Almeida Leiria Carvalho, Assistente Graduada Sénior de Pediatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Efetivo - Dr.ª [nome], Assistente Graduada Sénior de Pediatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Efetivo - Dra. Paula Maria Lopes Vieira, Assistente Graduada de Pediatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+2.º Vogal Efetivo - Dra. [nome], Assistente Graduada de Pediatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Suplente - Dr.ª Anabela Gomes Cardoso Graça Salazar, Assistente Graduada de Pediatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Suplente - Dr.ª [nome], Assistente Graduada de Pediatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Suplente - Dr.ª Mónica Luisa Goncalves Marçal Carvalho, Assistente Graduada de Pediatria da Unidade Local de Saúde de Lisboa Ocidental, EPE.
+2.º Vogal Suplente - Dr.ª [nome], Assistente Graduada de Pediatria da Unidade Local de Saúde de Lisboa Ocidental, EPE.
 
 Referência A7 - Pneumologia
 
-Presidente - Dr. José Manuel Fernandes Correia, Assistente Graduado Sénior de Pneumologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+Presidente - Dr. [nome], Assistente Graduado Sénior de Pneumologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Efetivo - Dr.ª Lucília Cristina Almeida Martins Matos, Assistente Graduada de Pneumologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Efetivo - Dr.ª [nome], Assistente Graduada de Pneumologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Efetivo - Dr.ª Margarida Isabel Fernandes Simões Raposo, Assistente Graduada de Pneumologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+2.º Vogal Efetivo - Dr.ª [nome], Assistente Graduada de Pneumologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Suplente - Dr.ª Sandra Afonso André, Assistente Graduada de Pneumologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Suplente - Dr.ª [nome], Assistente Graduada de Pneumologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Suplente - Dr.ª Cristina Maria Ferreira Cristóvão, Assistente Graduada de Pneumologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+2.º Vogal Suplente - Dr.ª [nome], Assistente Graduada de Pneumologia da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
 Referência A8 - Psiquiatria
 
-Presidente - Dr. Luís Manuel Batista Sardinha, Assistente Graduado Sénior de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+Presidente - Dr. [nome], Assistente Graduado Sénior de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Efetivo - Professor Doutor António Miguel Cotrim Talina, Assistente Graduado de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Efetivo - Professor Doutor [nome], Assistente Graduado de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Efetivo - Professor Doutor Joaquim Filipe Candeias Sousa Gago, Assistente Graduado Sénior de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+2.º Vogal Efetivo - Professor Doutor [nome], Assistente Graduado Sénior de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-1.º Vogal Suplente - Dr. António Fernando Cruz Augusto Neves, Assistente Graduado de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
+1.º Vogal Suplente - Dr. [nome], Assistente Graduado de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE;
 
-2.º Vogal Suplente - Dr.ª Ana Carolina Rocha Almeida, Assistente de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE.
+2.º Vogal Suplente - Dr.ª [nome], Assistente de Psiquiatria da Unidade Local de Saúde de Lisboa Ocidental, EPE.
 
 21 - O primeiro vogal efetivo substitui o presidente nas suas faltas e impedimentos.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4708-1918-170161
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4708-1918-170161
+  content_url: https://files.diariodarepublica.pt/1s/1918/08/17000/15171517.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 336d7f83c6b016a94a52c17d69360ae3fd94fa2db47cecb07dee1d36e4774b35
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:04Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4708
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/08/17000/15171517.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/08/17000/15171517.pdf)
+
+Atendendo às actuais circunstâncias impeditivas do recrutamento de guardas para a polícia civil do Pôrto, das quais tem resultado a falta de candidatos aos concursos abertos para preenchimento de grande número de vagas abertas na mesnia polícia, nos termos do artigo 7.º da lei de 27 de Julho de 1912: hei por bem, sob proposta do Secretário de Estado dv Interior, decretar o seguinte:
+
+Artigo 1.º Emquanto durar o estado do guerra, o Preenchimento de vagas.de guardas no corpo de polícia civil do Porto poderá ser feito, sem dependência de coneurso, por praças do exército da guarnição da cidade do Porto com três anos de serviço e bom comportamento e Por convite feito às mesmas praças.
+
+Art. 2.º Fica revogada a legislação em contrário. Os Secretários de Estado do Interior e da Guerra o façam publicar. Paços do Governo da República, 29 de Julho de 1918. — Srmóxio Pais — João Tamagnini de Sousa Barbosa — Amilcar de Castro Abreu e Mota.

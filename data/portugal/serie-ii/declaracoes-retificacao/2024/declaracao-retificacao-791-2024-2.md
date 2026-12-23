@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Assim, onde se lê:
 
 deve ler-se:
 
-"Abertura do procedimento de classificação do Antigo Laboratorio Chimico da Universidade de Coimbra, atual Núcleo Museológico do Museu da Ciência da Universidade de Coimbra."
+"Abertura do procedimento de classificação do Antigo [nome] da Universidade de Coimbra, atual Núcleo Museológico do Museu da Ciência da Universidade de Coimbra."
 
 Onde se lê:
 
@@ -108,7 +110,7 @@ Onde se lê:
 
 deve ler-se:
 
-"1 - Nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, faço público que, por meu despacho de 30 de julho de 2024, foi determinada a abertura do procedimento de classificação do Antigo Laboratorio Chimico da Universidade de Coimbra, atual Núcleo Museológico do Museu da Ciência da Universidade de Coimbra, no Largo Marquês de Pombal, Coimbra, União das Freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), concelho e distrito de Coimbra."
+"1 - Nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, faço público que, por meu despacho de 30 de julho de 2024, foi determinada a abertura do procedimento de classificação do Antigo [nome] da Universidade de Coimbra, atual Núcleo Museológico do Museu da Ciência da Universidade de Coimbra, no Largo Marquês de Pombal, Coimbra, União das Freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), concelho e distrito de Coimbra."
 
 Onde se lê:
 

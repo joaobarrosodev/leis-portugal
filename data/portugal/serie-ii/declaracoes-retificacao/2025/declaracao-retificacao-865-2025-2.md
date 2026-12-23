@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Assim, onde se lê:
 
 «Por despacho de Sua Excelência a Ministra da Administração Interna, de 03/09/2025, é concedida a Medalha de Mérito de Segurança Pública de 1.ª Classe, nos termos dos artigos 13.º, 16.º, 17.º e 18.º do [Decreto-Lei n.º 177/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1982-392849), de 12 de maio aos seguintes elementos, da Guarda Nacional Republicana:
 
-Fernando Rui Dias da Silva, Intendente M/146196 da PSP
+[nome], Intendente M/[número] da PSP
 
-Luís Manuel André Elias, Superintendente-Chefe M/100128 da PSP.»
+[nome], Superintendente-Chefe M/[número] da PSP.»
 
 deve ler-se:
 
 «Por despacho de Sua Excelência a Ministra da Administração Interna, de 03/09/2025, é concedida a Medalha de Mérito de Segurança Pública de 1.ª classe, nos termos dos artigos 13.º, 16.º, 17.º e 18.º do [Decreto-Lei n.º 177/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1982-392849), de 12 de maio, aos seguintes elementos, da Polícia de Segurança Pública:
 
-Fernando Rui Dias da Silva, Intendente M/146196 da PSP.
+[nome], Intendente M/[número] da PSP.
 
-Luís Manuel André Elias, Superintendente-Chefe M/100128 da PSP.»
+[nome], Superintendente-Chefe M/[número] da PSP.»
 
 15 de setembro de 2025. - O Secretário-Geral, Ricardo Alberto Gasiba Carrilho.
 

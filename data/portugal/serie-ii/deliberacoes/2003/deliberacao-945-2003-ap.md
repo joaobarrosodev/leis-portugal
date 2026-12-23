@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 945/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 26 de Março de 2003:
 
-Isabel Maria Mesquita Gomes da Costa, Maria de Fátima Ferreira Lopes Faria e Maria Manuela Cunha Carvalho Santos, enfermeiras especialistas - autorizado o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Abril a 30 de Setembro de 2003.
+[nome], [nome], enfermeiras especialistas - autorizado o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Abril a 30 de Setembro de 2003.
 
 16 de Julho de 2003. - O Director, Pedro dos Reis Pedroso de Lima.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1180/2001 - AP. - Por deliberação do conselho de administração de 17 de Maio de 2001:
 
-Fernanda Fátima Pienda Callado Fernandes - nomeada, com a categoria de assessor superior da carreira de técnico superior de saúde, ramo de laboratório, do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso. O regime de trabalho é o de tempo completo com trinta e cinco horas semanais, a que corresponde o escalão 1, índice 195. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome] - nomeada, com a categoria de assessor superior da carreira de técnico superior de saúde, ramo de laboratório, do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso. O regime de trabalho é o de tempo completo com trinta e cinco horas semanais, a que corresponde o escalão 1, índice 195. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 28 de Maio de 2001. - Pelo Administrador Hospitalar, o Director do Serviço de Gestão de Recursos Humanos, Fernando Augusto Paulo Neto.

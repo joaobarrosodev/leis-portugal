@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,65 +96,65 @@ Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida menci
 
 Quadro de Oficiais PILAV
 
-TEN PILAV 131925 G Paulo Ricardo Toipa da Silva BA1
+TEN PILAV [número] G [nome] BA1
 
-TEN PILAV 132123 E Romeu José de Azevedo Rocha BA6
+TEN PILAV [número] E [nome] BA6
 
-TEN PILAV 131941 J Rodrigo José Fonseca Serra e Silva BA5
+TEN PILAV [número] J [nome] BA5
 
-TEN PILAV 132142 A Augusto Miguel Agreiro Figueiredo BA5
+TEN PILAV [número] A [nome] BA5
 
-TEN PILAV 131907 J Pedro Miguel Ribeiro dos Reis AFA
+TEN PILAV [número] J [nome]
 
-TEN PILAV 132126 K João Manuel Marinho Teixeira de Matos BA5
+TEN PILAV [número] K [nome] BA5
 
-TEN PILAV 128153 E Hélder Bruno de Sousa Ferreira BA6
+TEN PILAV [número] E [nome] BA6
 
-TEN PILAV 132148 L Pedro Gonçalo Roque Diniz BA1
+TEN PILAV [número] L [nome] BA1
 
-TEN PILAV 132140 E José Edgar Queirós da Rocha BA11
+TEN PILAV [número] E [nome] BA11
 
-TEN PILAV 132149 J Carlos Eduardo Guerreiro Fialho BA6
+TEN PILAV [número] J [nome] BA6
 
-TEN PILAV 132128 F José Emídio Nóbrega Fernandes BA11
+TEN PILAV [número] F [nome] BA11
 
-TEN PILAV 132159 F Daniel Filipe Ferreira da Silva BA11
+TEN PILAV [número] F [nome] BA11
 
-TEN PILAV 132143 K Miguel José Lopes Paulino Cortes Gaspar BA11
+TEN PILAV [número] K [nome] BA11
 
-TEN PILAV 131534 L João Henrique Ferreira Maia BA6
+TEN PILAV [número] L [nome] BA6
 
-TEN PILAV 132130 H David Jorge Madeira Fernandes BA11
+TEN PILAV [número] H [nome] BA11
 
-TEN PILAV 132279 G Tiago Bento Pereira BA11
+TEN PILAV [número] G [nome] BA11
 
-TEN PILAV 132118 J António Rodolfo Gonçalves Gouveia BA11
+TEN PILAV [número] J [nome] BA11
 
-TEN PILAV 131598 G Armando Ricardo da Costa Ângelo BA11
+TEN PILAV [número] G [nome] BA11
 
-TEN PILAV 131972 J João Filipe Dias Gaiao Ribeiro Valente BA11
+TEN PILAV [número] J [nome] BA11
 
-TEN PILAV 131445 K Luís Miguel Marques Bernardino BA11
+TEN PILAV [número] K [nome] BA11
 
-TEN PILAV 132114 F Gonçalo Pacheco da Cunha Dias de Carvalho BA11
+TEN PILAV [número] F [nome] BA11
 
-TEN PILAV 129838 A Noel José Alves Ferreira BA6
+TEN PILAV [número] A [nome] BA6
 
-TEN PILAV 131464 F Pedro Miguel Rosa Andrade BA6
+TEN PILAV [número] F [nome] BA6
 
-TEN PILAV 131898 F Karl Christoffer Luís Matos Axelsson BA6
+TEN PILAV [número] F [nome] BA6
 
-TEN PILAV 132117 L Miguel Ângelo Paulo Pousa BA6
+TEN PILAV [número] L [nome] BA6
 
-TEN PILAV 131903 F Bruno dos Santos Silveira BA6
+TEN PILAV [número] F [nome] BA6
 
-TEN PILAV 131946 K Rafael Cabido Sá e Melo BA11
+TEN PILAV [número] K [nome] BA11
 
-TEN PILAV 131863 C Jorge Filipe Andrés dos Reis Lesiário BA6
+TEN PILAV [número] C [nome] BA6
 
-TEN PILAV 131787 D Luís Carlos de Jesus Batista Henriques BA6
+TEN PILAV [número] D [nome] BA6
 
-TEN PILAV 131415 H Telmo Filipe Lourenço Martins BA11
+TEN PILAV [número] H [nome] BA11
 
 Ministério da Defesa Nacional, 08 de Março de 2010. - O Chefe do Estado-Maior, Luís Evangelista Esteves de Araújo, general.
 

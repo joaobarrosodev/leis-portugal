@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1123089:por
 title: Deliberação n.º 227/2008
 short_title: null
-summary: Rescisão do contrato administrativo provimento da Dr.ª. Maria del Rocio Arrieta
+summary: Rescisão do contrato administrativo provimento da Dr.ª. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 227/2008
 
-Por deliberação do Conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 12 de Dezembro de 2007, autorizado a rescisão do Contrato Administrativo de Provimento com a Assistente Eventual de Pediatria, Dr.ª. Maria del Rocio Bermejo Arrieta com efeitos a 12 de Janeiro de 2008.
+Por deliberação do Conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 12 de Dezembro de 2007, autorizado a rescisão do Contrato Administrativo de Provimento com a Assistente Eventual de Pediatria, Dr.ª. [nome] com efeitos a 12 de Janeiro de 2008.
 
 11 de Janeiro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

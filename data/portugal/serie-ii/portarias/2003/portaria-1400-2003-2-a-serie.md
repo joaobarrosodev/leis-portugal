@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1400/2003 (2.ª série)
 
-Portaria n.º 1400/2003 (2.ª série). - Considerando o louvor concedido em 16 de Julho de 2003, manda o Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e da alínea c) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 3.ª classe o capitão inf. António José Fernandes de Oliveira.
+Portaria n.º 1400/2003 (2.ª série). - Considerando o louvor concedido em 16 de Julho de 2003, manda o Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e da alínea c) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 3.ª classe o capitão inf. [nome].
 
 16 de Julho de 2003. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

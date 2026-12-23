@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,9 +284,9 @@ Cláusula 12.ª
 
 (Proteção de Dados)
 
-1 - Os dados fornecidos pelos/as requerentes destinam-se, exclusivamente, à instrução da candidatura ao apoio previsto no FES Estrela, sendo os serviços técnicos da Junta responsáveis pelo seu tratamento.
+1 - Os dados fornecidos pelos/as requerentes destinam-se, exclusivamente, à instrução da candidatura ao apoio previsto no [nome], sendo os serviços técnicos da Junta responsáveis pelo seu tratamento.
 
-2 - Os agregados familiares que requeiram apoio no âmbito do FES Estrela autorizam, expressamente, a que se proceda ao cruzamento de dados fornecidos, com os constantes nas bases de outros organismos públicos.
+2 - Os agregados familiares que requeiram apoio no âmbito do [nome] autorizam, expressamente, a que se proceda ao cruzamento de dados fornecidos, com os constantes nas bases de outros organismos públicos.
 
 3 - São garantidos a confidencialidade e o sigilo no tratamento dos dados, em conformidade com a legislação em vigor.
 

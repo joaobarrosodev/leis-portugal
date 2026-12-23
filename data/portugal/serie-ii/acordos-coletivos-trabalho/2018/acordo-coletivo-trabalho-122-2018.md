@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,13 +133,13 @@ Em face do exposto, é estabelecido o presente Acordo Coletivo de Empregador Pú
 
 Pelo Empregador Público
 
-Rogério Valente Breia, Presidente da junta de Freguesia da União das Freguesias da Póvoa de Santo Adrião e Olival de Basto.
+[nome], Presidente da junta de Freguesia da União das Freguesias da Póvoa de Santo Adrião e Olival de Basto.
 
 Pela Associação Sindical
 
-João Carlos Quintino Samina Coelho, na qualidade de Vice-Tesoureiro, Membro da Direção Nacional e Mandatário, por efeito do disposto do Artigo 48.º dos Estatutos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de Janeiro de 2014.
+[nome], na qualidade de Vice-Tesoureiro, Membro da Direção Nacional e Mandatário, por efeito do disposto do Artigo 48.º dos Estatutos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de Janeiro de 2014.
 
-Ludgero Paulo Nascimento Pinlão, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Doravante designadas partes, quanto referidas conjuntamente.
 
@@ -1047,15 +1049,15 @@ União de Freguesias da Póvoa de Santo Adrião e Olival de Basto, 11 de Maio de
 
 Pelo empregador público,
 
-Rogério Valente Breia, na qualidade de Presidente da Junta de Freguesia da União de Freguesias da Póvoa de Santo Adrião e Olival de Basto
+[nome], na qualidade de Presidente da Junta de Freguesia da União de Freguesias da Póvoa de Santo Adrião e Olival de Basto
 
 Pela associação sindical,
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins
 
-João Carlos Quintino Samina Coelho, na qualidade de Vice-Tesoureiro, Membro da Direção Nacional e Mandatário, por efeito do disposto do Artigo 48.º dos Estatutos do STAL- Sindicato Nacional dos Trabalhadores da Administração Local e Regional, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de Janeiro de 2014.
+[nome], na qualidade de Vice-Tesoureiro, Membro da Direção Nacional e Mandatário, por efeito do disposto do Artigo 48.º dos Estatutos do STAL- Sindicato Nacional dos Trabalhadores da Administração Local e Regional, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de Janeiro de 2014.
 
-Ludgero Paulo Nascimento Pinlão, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 30 de maio de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 94/2018, a fls. 86 do Livro n.º 2.
 

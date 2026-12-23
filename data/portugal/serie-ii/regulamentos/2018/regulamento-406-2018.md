@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Domingo: ...h00 - ...h00
 
 ###### Artigo 4.º — Inscrição
 
-1 - A inscrição no certame implica o preenchimento e assinatura da ficha de inscrição e do pagamento de uma taxa (Anexo I) devendo os interessados em participar efetuar a entrega da respetiva ficha de inscrição, por correio, e-mail ou pessoalmente na sede da União das Freguesias de Faro (Sé e São Pedro), localizada na Rua Reitor Teixeira Guedes, n.º 2 | 8004-026 Faro| Telefone: 289889760 | E-mail: geral@uf-faro.pt até ao dia ... de ...;
+1 - A inscrição no certame implica o preenchimento e assinatura da ficha de inscrição e do pagamento de uma taxa (Anexo I) devendo os interessados em participar efetuar a entrega da respetiva ficha de inscrição, por correio, e-mail ou pessoalmente na sede da União das Freguesias de Faro (Sé e São Pedro), localizada na Rua Reitor Teixeira Guedes, n.º 2 | 8004-026 Faro| Telefone: [número] | E-mail: geral@uf-faro.pt até ao dia ... de ...;
 
 2 - A Organização cede ao expositor uma tenda eletrificada e com iluminação com as dimensões aproximadas de 2,5x2,5, ao artesão um espaço 2x1 com acesso a eletricidade e às tasquinhas uma área de aproximadamente 6x8 dentro do pavilhão das tasquinhas, com acesso a eletricidade, água e esgotos;
 

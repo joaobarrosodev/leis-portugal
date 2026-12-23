@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10956-1945-527862
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10956-1945-527862
+  content_url: https://files.diariodarepublica.pt/1s/1945/05/10500/04060406.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:11:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d37c2814b961821317c723ef1429cca245a58dcc1b695321b0d4fd8e6ac90d67
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:11:34Z'
+  checked_at: '2026-12-23T14:48:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10956
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/05/10500/04060406.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/05/10500/04060406.pdf)
+
+Manda o Govârno da República Portuguesa, pelo Ministro da Educação Nacional, que os artigos 19.º e 52.º do regulamento interno da Academia Portuguesa da História, aprovado pela portaria n.º 10:932, de 16 de Abril de 1945, passem a ter a seguinte redacção:
+
+Artigo 19.º Ao secretário geral incumbe dirigir superiormente a secretaria, redigir e ler as actas das sessões do conselho académico, da assemblea geral e das reiiniões mencionadas no artigo 6.º é seus parágrafos e no artigo 15.º, expedir avisos e convites para as sessões, marcar a ordem das mesmas, tanto ordinárias como extraordinárias, assinar todo o expediente e redigir o relatório dos trabalhos anuais, a que se refere o artigo 36.º
+
+Artigo 52.º O chefe da secretaria terá a seu cargo o expediente interno da mesma, os serviços relativos às publicações académicas referidas no artigo 47.º, assim como os da biblioteca, e a organização e * guarda do arquivo da Academia.
+
+Ministério da Educação Nacional, 15 de Maio de 1945. — O Ministro da Educação Nacional, José Cueiro da Mata.

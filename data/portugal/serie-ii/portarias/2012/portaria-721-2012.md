@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 721/2012
 
-O Quartel da Atalaia foi mandado construir em 1795, no reinado de D. Maria I, para alojar o Regimento de Infantaria de Tavira, sendo um dos mais antigos do país.
+O Quartel da Atalaia foi mandado construir em 1795, no reinado de [nome] I, para alojar o Regimento de Infantaria de Tavira, sendo um dos mais antigos do país.
 
 O edifício desenvolve-se num quarteirão situado no centro da cidade, sendo composto por diversos corpos em torno de um largo pátio central. A volumetria e a tipologia das fachadas, com telhados de duas águas de gosto pombalino e torreões esguios a rematar a frontaria marcada pela porta de armas, faz deste quartel um interessante exemplar arquitetónico e um elemento marcante no contexto urbano, trazendo a Tavira o mesmo conceito de racionalização e funcionalidade aplicado ao plano da reconstrução de Vila Real de Santo António.
 

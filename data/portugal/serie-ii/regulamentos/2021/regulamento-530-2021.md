@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -641,7 +643,7 @@ O incumprimento de quaisquer obrigações estabelecidas para o cumprimento da at
 
 1 - Para os requerimentos previstos no presente regulamento, a Câmara Municipal disponibiliza, na sua página eletrónica, bem como no Serviço de Atendimento ao Munícipe, formulários cuja utilização é obrigatória.
 
-2 - Os formulários podem ser entregues presencialmente no SAM, remetido por correio eletrónico para sam@cm-viana-castelo.pt, ou por correio, para o Município de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, para posterior análise e emissão do respetivo título de utilização dos recursos hídricos e cobrança de taxa.
+2 - Os formulários podem ser entregues presencialmente no SAM, remetido por correio eletrónico para [número], ou por correio, para o Município de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, para posterior análise e emissão do respetivo título de utilização dos recursos hídricos e cobrança de taxa.
 
 3 - Para a instrução correta do pedido devem ser entregues todos os documentos aplicáveis, constantes do respetivo formulário, sob pena de rejeição liminar do pedido.
 

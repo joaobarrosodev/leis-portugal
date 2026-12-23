@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,18 +164,18 @@ Presidente - Mestre Luís Manuel Vicente Ferreira Simões, professor-coordenador
 
 Vogais efectivos:
 
-Prof. Doutor Luís Joaquim Alcácer, professor catedrático no Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Prof. [nome], professor catedrático no Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Prof.ª Doutora Maria Filomena Gomes Ferreira Crujo Camões, professora associada com agregação da Faculdade de Ciências da Universidade de Lisboa.
+Prof.ª [nome], professora associada com agregação da Faculdade de Ciências da Universidade de Lisboa.
 
-Prof.ª Doutora Maria Eugénia Santos Fronteira e Silva, professora-coordenadora no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof.ª [nome], professora-coordenadora no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
-Prof. Doutor Rúben Anacoreta Elvas Leitão, professor-coordenador no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
 Vogais suplentes:
 
-Prof.ª Doutora Maria Helena Carvalho Vaz Pinto Almeida Vasques, professora-coordenadora no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof.ª [nome], professora-coordenadora no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
-Prof. Doutor José Augusto Paixão Coelho, professor-coordenador no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
 22 de Maio de 2002. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

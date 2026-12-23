@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:530868:por
 title: Decreto n.º 19965
 short_title: null
-summary: Determina que a importância de 904$30 de indemnização em dívida ao sinistrado da Grande Guerra, José da Silva Martins,
-  seja satisfeita pela verba inscrita no capítulo 25.º, artigo 370.º, n.º 1), do orçamento do Ministério para o actual ano
-  económico, sob a rubrica «Despesas de anos económicos findos»
+summary: Determina que a importância de 904$30 de indemnização em dívida ao sinistrado da Grande Guerra, [nome], seja satisfeita
+  pela verba inscrita no capítulo 25.º, artigo 370.º, n.º 1), do orçamento do Ministério para o actual ano económico, sob
+  a rubrica «Despesas de anos económicos findos»
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

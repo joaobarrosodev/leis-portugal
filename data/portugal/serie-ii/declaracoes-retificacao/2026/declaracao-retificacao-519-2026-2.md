@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Para os devidos efeitos, declara-se que o [Aviso (extrato) n.º 12648/2026/2](ht
 
 Onde se lê:
 
-«David Manuel Sousa Pinheiro, mobilidade intercarreiras de Assistente Técnico, para exercer funções de Técnico Superior na União de Freguesias de Cidade de Santarém,»
+«[nome], mobilidade intercarreiras de Assistente Técnico, para exercer funções de Técnico Superior na União de Freguesias de Cidade de Santarém,»
 
 deve ler-se:
 
-«David Manuel Sousa Pinheiro, mobilidade intercarreiras, da carreira de Assistente Operacional, categoria de Encarregado Operacional, para exercer funções de Técnico Superior na União de Freguesias da Cidade de Santarém,»
+«[nome], mobilidade intercarreiras, da carreira de Assistente Operacional, categoria de Encarregado Operacional, para exercer funções de Técnico Superior na União de Freguesias da Cidade de Santarém,»
 
 26 de maio de 2026. - O Presidente da União de Freguesias da Cidade de Santarém, Alfredo Condeço Amante.
 

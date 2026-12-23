@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:851201:por
 title: Portaria (extracto) n.º 1006/2010
 short_title: null
-summary: Concessão de medalha da defesa nacional de 1.ª classe ao coronel António Maria Bruno da Silva Carmo
+summary: Concessão de medalha da defesa nacional de 1.ª classe ao coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria (extracto) n.º 1006/2010
 
-Louvo o coronel ENGAED, NIP 035204-H, António Maria Bruno da Silva Carmo pela forma extraordinariamente competente e dedicada como desempenhou, nos últimos anos, as suas funções na Direcção-Geral de Infra-Estruturas (DGIE) e na Direcção-Geral de Armamento e Infra-Estruturas de Defesa (DGAIED).
+Louvo o coronel ENGAED, NIP [número], [nome] pela forma extraordinariamente competente e dedicada como desempenhou, nos últimos anos, as suas funções na Direcção-Geral de Infra-Estruturas (DGIE) e na Direcção-Geral de Armamento e Infra-Estruturas de Defesa (DGAIED).
 
 Desempenhando inicialmente as funções de técnico superior na Direcção de Serviços de Infra-Estruturas e Comunicações (DSIEC), foi responsável pela coordenação de diversos projectos de implementação e reformulação de infra-estruturas NATO em Portugal, evidenciando elevada capacidade técnica e notável capacidade de trabalho.
 
-No desempenho das funções de chefe de divisão de Infra-Estruturas (DIE), da DSIEC, desde 2007, o coronel Carmo revelou, também, liderança e um enorme espírito de serviço, continuando a assegurar, para além das suas responsabilidades enquanto dirigente, a condução de tarefas de natureza técnica, contribuindo de forma muito significativa para o bom desempenho da sua Divisão e da Direcção de Serviços.
+No desempenho das funções de chefe de divisão de Infra-Estruturas (DIE), da DSIEC, desde 2007, o coronel [nome] revelou, também, liderança e um enorme espírito de serviço, continuando a assegurar, para além das suas responsabilidades enquanto dirigente, a condução de tarefas de natureza técnica, contribuindo de forma muito significativa para o bom desempenho da sua Divisão e da Direcção de Serviços.
 
-Cumulativamente com as suas funções, é de salientar o papel relevante desempenhado pelo coronel António Carmo na elaboração do caderno de encargos do concurso para a concessão da exploração hoteleira do Quartel da Graça, em Lisboa, projecto de grande complexidade e sensibilidade que envolveu elementos deste Gabinete e consultores especializados. Foi expresso por todos os envolvidos nesta delicada tarefa que a sua experiência e competência técnica e o seu elevado espírito de missão foram determinantes para a qualidade do resultado final obtido.
+Cumulativamente com as suas funções, é de salientar o papel relevante desempenhado pelo coronel [nome] na elaboração do caderno de encargos do concurso para a concessão da exploração hoteleira do Quartel da Graça, em Lisboa, projecto de grande complexidade e sensibilidade que envolveu elementos deste Gabinete e consultores especializados. Foi expresso por todos os envolvidos nesta delicada tarefa que a sua experiência e competência técnica e o seu elevado espírito de missão foram determinantes para a qualidade do resultado final obtido.
 
 Nomeado por despacho do Ministro da Defesa Nacional como representante nacional no NATO Petroleum Committee (NPC) da NATO, também nestas funções de representação internacional demonstrou boa capacidade de análise dos assuntos em discussão, propondo e assumindo as posições nacionais sobre os mesmos.
 
-Na nova estrutura da DGAIED, o coronel António Carmo assumiu a chefia da Divisão de Infra-Estruturas, da Direcção de Serviços de Infra-Estruturas e Património (DSIEP). Numa fase em que era importante conciliar o funcionamento normal dos serviços com a implementação da nova estrutura, o seu profundo conhecimento da sua unidade orgânica, a sua capacidade de direcção e a sua enorme dedicação ao serviço foram essenciais para o desempenho global desta Direcção de Serviços.
+Na nova estrutura da DGAIED, o coronel [nome] assumiu a chefia da Divisão de Infra-Estruturas, da Direcção de Serviços de Infra-Estruturas e Património (DSIEP). Numa fase em que era importante conciliar o funcionamento normal dos serviços com a implementação da nova estrutura, o seu profundo conhecimento da sua unidade orgânica, a sua capacidade de direcção e a sua enorme dedicação ao serviço foram essenciais para o desempenho global desta Direcção de Serviços.
 
-Oficial muito ponderado, revelou, ainda, uma sólida formação humana e militar, elevados dotes de carácter, lealdade e espírito de obediência, demonstrando capacidade para assumir cargos de maior responsabilidade. Pela sua notável conduta, elevada competência técnica e extraordinário desempenho das suas funções, o coronel António Carmo contribuiu de forma significativa para a eficiência, prestígio e cumprimento da missão das direcções-gerais onde prestou serviço e, consequentemente, do Ministério da Defesa Nacional, sendo de inteira justiça dar público realce aos serviços por si prestados.
+Oficial muito ponderado, revelou, ainda, uma sólida formação humana e militar, elevados dotes de carácter, lealdade e espírito de obediência, demonstrando capacidade para assumir cargos de maior responsabilidade. Pela sua notável conduta, elevada competência técnica e extraordinário desempenho das suas funções, o coronel [nome] contribuiu de forma significativa para a eficiência, prestígio e cumprimento da missão das direcções-gerais onde prestou serviço e, consequentemente, do Ministério da Defesa Nacional, sendo de inteira justiça dar público realce aos serviços por si prestados.
 
-Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 1.ª classe, ao coronel António Maria Bruno da Silva Carmo.
+Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 1.ª classe, ao coronel [nome].
 
 16 de Novembro de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

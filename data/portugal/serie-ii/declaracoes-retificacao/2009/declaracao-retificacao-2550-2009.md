@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 2550/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 188, de 28 de Setembro de 2009, a p. 39 525, o despacho (extracto) n.º 21 697/2009, relativo à delegação no presidente do conselho cientifico da Universidade Aberta, Prof. Doutor João Luís Serrão da Cunha Cardoso, da presidência do júri das provas de agregação requeridas pelo Doutor Fernando Manuel Pestana da Costa, rectifica-se que onde se lê «no artigo 12.º do Regulamento de Doutoramentos da Universidade Aberta, aprovado pelo despacho 50/SEES/93, de 20 de Dezembro, publicado no Diário da República, 2.ª série, n.º 38, de 15 de Fevereiro de 1994» deve ler-se «no artigo 10.º, n.º 1, alínea a), do [Decreto-Lei n.º 239/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2007-639289), 19 de Junho».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 188, de 28 de Setembro de 2009, a p. 39 525, o despacho (extracto) n.º 21 697/2009, relativo à delegação no presidente do conselho cientifico da Universidade Aberta, Prof. [nome], da presidência do júri das provas de agregação requeridas pelo Doutor [nome], rectifica-se que onde se lê «no artigo 12.º do Regulamento de Doutoramentos da Universidade Aberta, aprovado pelo despacho 50/SEES/93, de 20 de Dezembro, publicado no Diário da República, 2.ª série, n.º 38, de 15 de Fevereiro de 1994» deve ler-se «no artigo 10.º, n.º 1, alínea a), do [Decreto-Lei n.º 239/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2007-639289), 19 de Junho».
 
 28 de Setembro de 2009. - O Reitor, Carlos António Alves dos Reis.
 

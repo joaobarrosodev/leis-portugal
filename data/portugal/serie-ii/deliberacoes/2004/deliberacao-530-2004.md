@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 530/2004
 
-Deliberação n.º 530/2004. - Ao abrigo do disposto no artigo 6.º, n.º 4, do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, conjugado com os artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelos despachos ministeriais n.os 21 428/2002, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002, e 24 005/2002, publicado no Diário da República, 2.ª série, n.º 260, de 11 de Novembro de 2002, o conselho de administração do Hospital Distrital de Faro delega e subdelega no director clínico Dr. João Maria Larguito Claro, com a faculdade de subdelegar, a prática dos seguintes actos:
+Deliberação n.º 530/2004. - Ao abrigo do disposto no artigo 6.º, n.º 4, do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, conjugado com os artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelos despachos ministeriais n.os 21 428/2002, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002, e 24 005/2002, publicado no Diário da República, 2.ª série, n.º 260, de 11 de Novembro de 2002, o conselho de administração do Hospital Distrital de Faro delega e subdelega no director clínico Dr. [nome], com a faculdade de subdelegar, a prática dos seguintes actos:
 
 1 - Por delegação:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,20 +152,20 @@ l) Lista completa da documentação apresentada.
 
 7 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Licenciada Maria da Graça Pinheiro das Neves Veloso Paes de Faria, professora-coordenadora do quadro transitório do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa, por subdelegação do presidente do conselho directivo do ISEL, nos termos conjugados dos artigos 22.º e 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 35.º do CPA.
+Presidente - Licenciada [nome], professora-coordenadora do quadro transitório do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa, por subdelegação do presidente do conselho directivo do ISEL, nos termos conjugados dos artigos 22.º e 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 35.º do CPA.
 
 Vogais efectivos:
 
-Doutor Adolfo Steiger Garção, professor catedrático da Universidade de Nova de Lisboa.
+Doutor [nome], professor catedrático da Universidade de Nova de Lisboa.
 
-Doutor Luís Manuel Camarinha de Matos, professor associado com agregação da Universidade Nova de Lisboa.
+Doutor [nome], professor associado com agregação da Universidade Nova de Lisboa.
 
-Doutor Carlos Fernando da Silva Ramos, professor-coordenador com agregação do Instituto Superior de Engenharia do Porto.
+Doutor [nome], professor-coordenador com agregação do Instituto Superior de Engenharia do Porto.
 
-Doutora Maria Manuela de Almeida Carvalho Vieira, professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
+Doutora [nome], professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
 
-Doutor Hélder Jorge Pinheiro Pita, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - Doutor Manuel Martins Barata, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
 12 de Junho de 2001. - Pelo Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

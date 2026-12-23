@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 967/2000 - AP. - Por deliberação do conselho de administração de 13 de Abril de 2000:
 
-Carla Susana Santos Monteiro Fonseca, técnica de cardiopneumografia de 2.ª classe - nomeada técnica de cardiopneumografia de 1.ª classe, por urgente conveniência de serviço, com efeitos a 17 de Abril de 2000, precedendo concurso, ficando exonerada da categoria anterior a partir da data de aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
+[nome], técnica de cardiopneumografia de 2.ª classe - nomeada técnica de cardiopneumografia de 1.ª classe, por urgente conveniência de serviço, com efeitos a 17 de Abril de 2000, precedendo concurso, ficando exonerada da categoria anterior a partir da data de aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
 
 Por deliberação do conselho de administração de 16 de Maio de 2000:
 
-João Alberto Rodrigues de Paiva Lucas, técnico de ortóptica de 2.ª classe - nomeado técnico de ortóptica de 1.ª classe, por urgente conveniência de serviço, com efeitos a 15 de Maio de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar.
+[nome], técnico de ortóptica de 2.ª classe - nomeado técnico de ortóptica de 1.ª classe, por urgente conveniência de serviço, com efeitos a 15 de Maio de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar.
 
 22 de Maio de 2000. - O Administrador-Delegado, José Albino e Silva.

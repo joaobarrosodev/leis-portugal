@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ validation:
 
 # Deliberação n.º 1027/2005
 
-Deliberação n.º 1027/2005. - Considerando que a sociedade Laboratórios Vitória, S. A., com sede social na Rua de Elias Garcia, Venda Nova, 2700-327 Amadora, é detentora da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A033/99, de 3 de Maio, para instalações sitas na Rua de Elias Garcia, 28, Venda Nova, 2700-327 Amadora;
+Deliberação n.º 1027/2005. - Considerando que a sociedade [nome], S. A., com sede social na Rua de Elias Garcia, Venda Nova, 2700-327 Amadora, é detentora da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A033/99, de 3 de Maio, para instalações sitas na Rua de Elias Garcia, 28, Venda Nova, 2700-327 Amadora;
 
-Considerando que a sociedade Laboratórios Vitória, S. A., procedeu à alteração da direcção técnica, tendo a sociedade sido notificada para proceder ao envio do original da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A033/99, de 3 de Maio, com vista a proceder-se à sua substituição e consequente emissão de nova autorização para o exercício da actividade de distribuição por grosso de medicamentos, devidamente actualizada;
+Considerando que a sociedade [nome], S. A., procedeu à alteração da direcção técnica, tendo a sociedade sido notificada para proceder ao envio do original da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A033/99, de 3 de Maio, com vista a proceder-se à sua substituição e consequente emissão de nova autorização para o exercício da actividade de distribuição por grosso de medicamentos, devidamente actualizada;
 
-Considerando que, em 7 de Junho de 2005, a sociedade Laboratórios Vitória, S. A., informa não ser possível proceder ao envio do mencionado original da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A033/99, de 3 de Maio, pelo facto de o mesmo se ter extraviado:
+Considerando que, em 7 de Junho de 2005, a sociedade [nome], S. A., informa não ser possível proceder ao envio do mencionado original da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A033/99, de 3 de Maio, pelo facto de o mesmo se ter extraviado:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A033/99, de 3 de Maio, concedida à sociedade Laboratórios Vitória, S. A., para as instalações sitas na Rua de Elias Garcia, 28, freguesia da Amadora, concelho de Amadora, distrito de Lisboa.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A033/99, de 3 de Maio, concedida à sociedade [nome], S. A., para as instalações sitas na Rua de Elias Garcia, 28, freguesia da Amadora, concelho de Amadora, distrito de Lisboa.
 
-Mais delibera emitir nova autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, à sociedade Laboratórios Vitória, S. A., com o registo A031/2005, de 8 de Julho, com sede social na Rua de Elias Garcia, 28, Venda Nova, Amadora, e com instalações de distribuição sitas na Rua de Elias Garcia, 28, Venda Nova, freguesia da Amadora, concelho da Amadora, distrito de Lisboa.
+Mais delibera emitir nova autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, à sociedade [nome], S. A., com o registo A031/2005, de 8 de Julho, com sede social na Rua de Elias Garcia, 28, Venda Nova, Amadora, e com instalações de distribuição sitas na Rua de Elias Garcia, 28, Venda Nova, freguesia da Amadora, concelho da Amadora, distrito de Lisboa.
 
 12 de Julho de 2005. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - Manuel M. Neves Dias, vogal - Alexandra Bordalo, vogal.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 49/2019
 
-Declara-se que fica sem efeito a inclusão de Maria José Félix Borges Guedes Guerreiro Mascarenhas, assistente técnica do Laboratório Nacional Engenharia Civil, I. P., publicada no Diário da República, n.º 109, 2.ª série, de 6 de junho de 2019 (aviso n.º 9786/2019) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assistente técnica do Laboratório Nacional Engenharia Civil, I. P., publicada no Diário da República, n.º 109, 2.ª série, de 6 de junho de 2019 (aviso n.º 9786/2019) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2019-07-30. - O Diretor Central, Vasco Sérgio Costa.
 

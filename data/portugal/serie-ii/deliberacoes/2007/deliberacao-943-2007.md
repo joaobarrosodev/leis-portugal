@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,21 +84,21 @@ validation:
 
 # Deliberação n.º 943/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 28 de Março de 2007, foi autorizada a acumulação de funções privadas aos seguintes funcionários do quadro de pessoal do Hospital José Joaquim Fernandes, Beja:
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 28 de Março de 2007, foi autorizada a acumulação de funções privadas aos seguintes funcionários do quadro de pessoal do Hospital José [nome], Beja:
 
-Fausto José Martins Graça Barata, assistente hospitalar de ginecologia/obstetrícia, em medicina privada.
+[nome], assistente hospitalar de ginecologia/obstetrícia, em medicina privada.
 
-Carlos José Gomes, administrador hospitalar, em profissão liberal, na área da formação profissional.
+[nome], administrador hospitalar, em profissão liberal, na área da formação profissional.
 
-Maria Felicidade Sezinando Lázaro, enfermeira graduada na SOAMBISUL, medicina no trabalho.
+[nome], enfermeira graduada na SOAMBISUL, medicina no trabalho.
 
-Maria Manuel Cabeça Carapuça Maltez, enfermeira graduada no Lar de 3.ª Idade da Santa Casa da Misericórdia de Cuba.
+[nome], enfermeira graduada no Lar de 3.ª Idade da Santa Casa da Misericórdia de Cuba.
 
-Manuel António Valente Morgado, enfermeiro graduado no Centro Médico Nacional, S. A.
+[nome], enfermeiro graduado no Centro Médico Nacional, S. A.
 
-Fátima Conceição Ratinho Caeiro, enfermeira graduada no Centro Médico Nacional, S. A.
+[nome], enfermeira graduada no Centro Médico Nacional, S. A.
 
-Tânia Sofia Marques Rosa Monteiro Soares, técnica de 1.ª classe de fisioterapia no Lar Nobre Freire, Beja, e no Centro Paroquial e Social do Salvador, Beja.
+[nome], técnica de 1.ª classe de fisioterapia no Lar [nome], Beja, e no Centro Paroquial e Social do Salvador, Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

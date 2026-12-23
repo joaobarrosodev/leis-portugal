@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Torna-se público que a Assembleia Municipal de Gondomar, por deliberação tomada na sua reunião de 6 de Agosto de 2009, declarou a utilidade pública da expropriação, da seguinte parcela de terreno, também identificada na planta anexa:
 
-Parcela de terreno com a área de 1.512,66 m2, sita no Lugar da Gandra, freguesia de S. Pedro da Cova, a destacar do prédio descrito na Conservatória do Registo Predial de Gondomar sob o n.º 2258 e inscrito na matriz predial rústica sob o artigo 778.º da freguesia de S. Pedro da Cova, propriedade de António de Oliveira Moura, solteiro, que se destina à construção do Centro Escolar do Carvalhal e Mó, na freguesia de S. Pedro da Cova.
+Parcela de terreno com a área de 1.512,66 m2, sita no Lugar da Gandra, freguesia de S. Pedro da Cova, a destacar do prédio descrito na Conservatória do Registo Predial de Gondomar sob o n.º [número] e inscrito na matriz predial rústica sob o artigo [número].º da freguesia de S. Pedro da Cova, propriedade de [nome], solteiro, que se destina à construção do Centro Escolar do Carvalhal e Mó, na freguesia de S. Pedro da Cova.
 
 Aquela deliberação foi emitida nos termos do que dispõe em geral o Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885) de 18 de Setembro, alterado e republicado pela [Lei n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988) de 4 de Setembro, e em especial os seus artigos 10.º e seguintes, no exercício da competência conferida nos n.º 2 e 3 do artigo 14.º do referido Código, e tem os fundamentos de facto e de direito constantes da proposta aprovada pela Câmara Municipal de Gondomar em suas reuniões de 17 de Julho de 2008, 5 de Dezembro de 2008, 26 de Março de 2009 e 30 de Julho de 2009, e pela Assembleia Municipal de Gondomar em reunião de 6 de Agosto de 2009.
 

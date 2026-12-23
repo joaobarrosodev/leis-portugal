@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 68/2000. - Por deliberação de 14 de Janeiro de 2000 do conselho directivo:
 
-Ana Maria Tavares do Canto Rodrigues Pereira, Maria João da Silva Morgado, Cristina Roque Dias Antunes Crespo, Sandra Lima Barros Rodrigues, Anabela do Carmo Sobral Pinto Henriques e Ana Maria Del Pilar López de Oliveira Duarte, ficando posicionadas no escalão 1, índice 215, e João Dionísio dos Reis Bento, ficando posicionado no escalão 5, índice 260, assistentes administrativos do quadro de pessoal deste Instituto, Mariana Martins Fernandes, assistente administrativa do quadro de pessoal do Hospital de Santa Maria, ficando posicionada no escalão 1, índice 215, Maria do Rosário Mendes de Abreu Oliveira, assistente administrativa principal do quadro de pessoal da Câmara Municipal de Lisboa, ficando posicionada no escalão 2, índice 225, e Maria João Faria Pequito Pereira, assistente administrativa principal do quadro de pessoal do Instituto Português do Livro e da Biblioteca ficando posicionada no escalão 1, índice 215 - nomeados na categoria de assistente administrativo principal, precedendo concurso de provimento, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, considerando-se exonerados dos lugares anteriores a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], ficando posicionadas no escalão 1, índice 215, e [nome], ficando posicionado no escalão 5, índice 260, assistentes administrativos do quadro de pessoal deste Instituto, [nome], assistente administrativa do quadro de pessoal do Hospital de Santa Maria, ficando posicionada no escalão 1, índice 215, [nome], assistente administrativa principal do quadro de pessoal da Câmara Municipal de Lisboa, ficando posicionada no escalão 2, índice 225, e [nome], assistente administrativa principal do quadro de pessoal do Instituto Português do Livro e da Biblioteca ficando posicionada no escalão 1, índice 215 - nomeados na categoria de assistente administrativo principal, precedendo concurso de provimento, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, considerando-se exonerados dos lugares anteriores a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Janeiro de 2000. - A Directora dos Serviços Administrativos, Palmira F. P. Gonçalves.

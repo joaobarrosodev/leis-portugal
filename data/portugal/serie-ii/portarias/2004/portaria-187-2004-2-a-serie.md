@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -133,29 +135,29 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-José Batista Gonçalves Poça.
+[nome].
 
-Leonel dos Anjos Vaz.
+[nome].
 
 Representantes dos agricultores:
 
-Luís Filipe Pires Fernandes.
+[nome].
 
-Vítor Manuel Martins.
+[nome].
 
-Autarca de freguesia - Adriano Augusto Correia Rodrigues.
-
-> Alterado pelo/a [Portaria n.º 1058/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1058-2009-3227983), publicado em 2009-10-23.
-
-Representante da Autoridade Florestal Nacional - Armando José Pereira.
+Autarca de freguesia - [nome].
 
 > Alterado pelo/a [Portaria n.º 1058/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1058-2009-3227983), publicado em 2009-10-23.
 
-Representante das associações de defesa do ambiente - Manuel Carlos Dias Morais.
+Representante da Autoridade Florestal Nacional - [nome].
 
 > Alterado pelo/a [Portaria n.º 1058/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1058-2009-3227983), publicado em 2009-10-23.
 
-Representante do Instituto da Conservação da Natureza e da Biodiversidade - José Luís Nunes Rosa.
+Representante das associações de defesa do ambiente - [nome].
+
+> Alterado pelo/a [Portaria n.º 1058/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1058-2009-3227983), publicado em 2009-10-23.
+
+Representante do Instituto da Conservação da Natureza e da Biodiversidade - [nome].
 
 > Alterado pelo/a [Portaria n.º 1058/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1058-2009-3227983), publicado em 2009-10-23.
 

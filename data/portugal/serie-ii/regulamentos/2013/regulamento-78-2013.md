@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1648,7 +1650,7 @@ b) O equipamento a utilizar na iluminação pública é o constante do artigo 29
 
 i) Zonas Rurais (Redes Aéreas e Subterrâneas)
 
-Iluminância e Uniformidades Globais Recomendadas
+[nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2013/03/048000000/0881908841.pdf)
 
@@ -1674,7 +1676,7 @@ De jardim - Metálica octogonal - 4 m
 
 ii) Zonas Urbanas e Sedes de Freguesia (Redes Aéreas e Subterrâneas)
 
-Iluminância e Uniformidades Globais Recomendadas
+[nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2013/03/048000000/0881908841.pdf)
 
@@ -1682,7 +1684,7 @@ Luminárias
 
 De arruamentos - "IVA - V/P" Indalux/"SINTRA 1 - V/P" Schereder/ Schereder/"KAUS" AEC/Vertical/"Z 2 - V/P" Schereder
 
-De jardim - "IJX - DPL" Indalux/"DIREZIA" AEC/Vertical/ "FULGORA" Schereder/"VICTORIAN LINFORD" Schereder
+De jardim - "IJX - DPL" Indalux/"DIREZIA" AEC/Vertical/ "FULGORA" Schereder/"[nome]" Schereder
 
 Lâmpadas
 
@@ -1698,7 +1700,7 @@ De jardim - Metálica Tronco-conica - 4m/Metálica "CHATSWORTH A" - 4 m
 
 iii) Núcleos Antigos Delimitados
 
-Iluminância e Uniformidades Globais Recomendadas
+[nome]
 
 Centro - 20 lux
 
@@ -1718,7 +1720,7 @@ Apoios: De arruamentos e jardim - Metálica "ALBA" - 3,5 m /Consolas - Metálica
 
 iv) Vias Longitudinais
 
-Iluminância e Uniformidades Globais Recomendadas
+[nome]
 
 Arruamento - 25 lux
 
@@ -1738,7 +1740,7 @@ De rotunda - Metálica tronco-conica braço curvo 1,25 m - 10 m
 
 v) Vias Circulares
 
-Iluminância e Uniformidades Globais Recomendadas
+[nome]
 
 Arruamento - 25 lux
 
@@ -1842,7 +1844,7 @@ A utilização da contentorização subterrânea deve prever um contentor para R
 
 ###### Artigo 5.º — Manutenção do arvoredo e arbustos plantados em caso de penúria de água
 
-1 - Caso ocorram situações de penúria de água nos meses de Primavera e Verão, devem efetuar-se regas localizadas em caldeira, com cerca de 10 dias de intervalo, e em função das condições climatéricas.
+1 - Caso ocorram situações de penúria de água nos meses de [nome], devem efetuar-se regas localizadas em caldeira, com cerca de 10 dias de intervalo, e em função das condições climatéricas.
 
 2 - A dotação de água deve ser, aproximadamente, de 50 litros por árvore, devendo as caldeiras, abertas no começo da primavera, manter-se cobertas com casca de pinheiro de forma a conservar a humidade.
 
@@ -1948,7 +1950,7 @@ Anualmente, no início da primavera deve ser efetuada uma adubação com adubo n
 
 1 - As zonas de prado constituídas maioritariamente por trevo devem ser anualmente sujeitas a 1 ou 2 cortes.
 
-2 - As zonas de prado com maior diversidade florística e revestimento natural devem ser sujeitas a 4 ou 5 cortes anuais, concentrados no período da Primavera e Verão.
+2 - As zonas de prado com maior diversidade florística e revestimento natural devem ser sujeitas a 4 ou 5 cortes anuais, concentrados no período da [nome].
 
 3 - Com uma periodicidade anual mínima de 3 vezes, deve ser efetuado o corte do rebordo das zonas de prado, com pá francesa ou máquina apropriada, para evitar a invasão deste pelos caminhos e canteiros adjacentes, mantendo o seu aspeto limpo e cuidado.
 
@@ -2086,7 +2088,7 @@ a) adubo composto NPK, doseando no mínimo 12-12-17, além de 2 % de Mg e 6 % de
 
 b) Adubo composto de libertação lenta doseando pelo menos 20-10-5 para além de outros micronutrientes, tipo Agriform, para adubação de árvores.
 
-c) Adubo composto de libertação lenta tipo Scotts Sierrablen, para adubações de manutenção de relvado;
+c) Adubo composto de libertação lenta tipo [nome], para adubações de manutenção de relvado;
 
 d) Corretivo orgânico, doseando cerca de 50 % de matéria orgânica bem estabilizada, tipo Campoverde;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 1897/2003. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 26 de Novembro de 2003, no uso das competências delegadas, foram promovidas, precedidas de concurso, no lugar de operário principal da carreira do grupo de pessoal operário qualificado do quadro de pessoal deste Centro, ficando exoneradas do lugar anterior à data de aceitação no novo lugar:
 
-Maria Dolores do Carmo Gouveia.
+[nome].
 
-Hermengarda Mendes da Silva.
+[nome].
 
-Maria Rosa Araújo Teixeira Pereira.
+[nome].
 
-Maria Eugénia Freire Martins Pinheiro.
+[nome].
 
-Maria Amélia Vieira Nogueira Rodrigues.
+[nome].
 
-Artemisa Fernanda Pereira da Silva.
+[nome].
 
-Maria Orlandina Nunes Vilaça.
+[nome].
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

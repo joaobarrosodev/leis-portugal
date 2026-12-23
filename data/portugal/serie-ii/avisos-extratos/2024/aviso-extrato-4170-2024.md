@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Aviso (extrato) n.º 4170/2024
 
-Nuno Miguel Marques Nunes de Almeida, Presidente da Junta de Freguesia de Pampilhosa da Serra:
+[nome], Presidente da Junta de Freguesia de Pampilhosa da Serra:
 
 1 - Nos termos do disposto no artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, na redação atual e do artigo 33.º da LTFP, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por deliberação da Junta de Freguesia de 08 de janeiro de 2024, se encontra aberto pelo prazo de 10 dias úteis, a contar do dia seguinte da publicação na bolsa de emprego público (BEP), procedimento concursal comum, com vista ao estabelecimento de relação jurídica de emprego público, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, para ocupação de um posto de trabalho, para a carreira/categoria de Assistente Operacional - Cantoneiro de Limpeza, aprovado no Mapa de Pessoal para o ano de 2024.
 

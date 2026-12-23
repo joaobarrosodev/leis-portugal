@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Braga na sua reunião realizada no dia 14/05/2009, deliberou, no âmbito do Plano de Relançamento da Economia Europeia consagrado através do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, considerar o Centro Escolar de S. Frutuoso, em Montélios - Real, como uma acção integrada no eixo prioritário da "Modernização do Parque Escolar" e estabelecer a prioridade deste investimento, nos termos do n.º 5 do artigo 1.º do referido diploma, com vista a seguir-se o procedimento por Ajuste Directo, consignado no seu artigo 5.º
 
-Nos termos definidos no artigo 6.º de tal diploma legal deliberou-se em reunião ordinária realizada em 05/03/2009 proceder ao convite das seguintes entidades: Arlindo Correia & Filhos, S. A.; Britalar, S. A.; Cantinhos, S. A.; Casais - Construção e Engenharia, S. A.; Domingos Carvalho, S. A.; Eusébios, S. A.; F.D.O. - Construções, S. A.; Fernando M. Fernandes, Lda.; J. Gomes - Sociedade de Construções do Cávado, S. A.; Mota - Engil, S. A.; Sá Machado & Filhos, S. A.; Soares da Costa, S. A.
+Nos termos definidos no artigo 6.º de tal diploma legal deliberou-se em reunião ordinária realizada em 05/03/2009 proceder ao convite das seguintes entidades: [nome] & Filhos, S. A.; Britalar, S. A.; Cantinhos, S. A.; Casais - Construção e Engenharia, S. A.; [nome], S. A.; Eusébios, S. A.; F.D.O. - Construções, S. A.; [nome], Lda.; [nome] - Sociedade de Construções do Cávado, S. A.; Mota - Engil, S. A.; [nome] & Filhos, S. A.; [nome], S. A.
 
 15 de Julho de 2009. - O Presidente da Câmara, Francisco Soares Mesquita Machado.
 

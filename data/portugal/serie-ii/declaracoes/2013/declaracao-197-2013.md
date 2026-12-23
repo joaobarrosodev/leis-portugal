@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -307,10 +309,10 @@ Deliberação n.º 34/2013
 
 Nomeação do Secretário-Geral
 
-O Conselho dos Julgados de Paz delibera nomear o Sr. Dr. João Carlos Lopes Martins, Secretário-Geral do Conselho dos Julgados de Paz, nos termos do artigo 9.º do respetivo Regulamento Geral.
+O Conselho dos Julgados de Paz delibera nomear o Sr. Dr. [nome], Secretário-Geral do Conselho dos Julgados de Paz, nos termos do artigo 9.º do respetivo Regulamento Geral.
 
 Para ser publicado na 2.ª série do Diário da República.
 
-20 de setembro de 2013. - O Presidente, J.O. Cardona Ferreira, juiz conselheiro.
+20 de setembro de 2013. - O Presidente, J.[nome], juiz conselheiro.
 
 207269981

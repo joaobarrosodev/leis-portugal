@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:839799381:por
 title: Despacho (extrato) n.º 1190/2024
 short_title: null
-summary: Subdelegação da presidência do júri referente ao reconhecimento de grau académico estrangeiro requerido por Débora
-  Cristina Basílio Crispim da Silva
+summary: Subdelegação da presidência do júri referente ao reconhecimento de grau académico estrangeiro requerido por [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 1190/2024
 
-Nos termos do ponto n.º 9.2 do [Despacho n.º 2059/2022](https://diariodarepublica.pt/dr/detalhe/despacho/2059-2022-179188132), de 16 de fevereiro, subdelego a Presidência do Júri designado pelo Presidente da Faculdade de Medicina Veterinária, em 28/07/2023, referente ao reconhecimento específico do grau académico estrangeiro ao grau de mestre, na área de formação em Ciências Veterinárias, requerido por Débora Cristina Basílio Crispim da Silva, no Doutor Luís Manuel Morgado Tavares, Professor Catedrático e membro do Conselho Científico da Faculdade de Medicina Veterinária da Universidade de Lisboa.
+Nos termos do ponto n.º 9.2 do [Despacho n.º 2059/2022](https://diariodarepublica.pt/dr/detalhe/despacho/2059-2022-179188132), de 16 de fevereiro, subdelego a Presidência do Júri designado pelo Presidente da Faculdade de Medicina Veterinária, em 28/07/2023, referente ao reconhecimento específico do grau académico estrangeiro ao grau de mestre, na área de formação em Ciências Veterinárias, requerido por [nome], no Doutor [nome], Professor Catedrático e membro do Conselho Científico da Faculdade de Medicina Veterinária da Universidade de Lisboa.
 
 O presente despacho produz efeitos desde a data da sua assinatura, considerando-se ratificados todos os atos praticados ao seu abrigo desde essa data.
 

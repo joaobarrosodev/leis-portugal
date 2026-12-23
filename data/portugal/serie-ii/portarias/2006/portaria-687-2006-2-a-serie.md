@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TABST:
 
 ALF GRAD TEN:
 
-TEN TABST 111890-A, Gualter Miguel dos Santos Cardoso, DGMFA.
+TEN TABST [número], [nome], DGMFA.
 
-TEN TPAA 128137-C, Samuel José Colaço Costa, DA.
+TEN TPAA [número], [nome], DA.
 
 ALF:
 
-1SAR ABST 107546-C, Dora Madalena da Rocha Moura, BA 1.
+1SAR ABST [número], [nome], BA 1.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2005.
 

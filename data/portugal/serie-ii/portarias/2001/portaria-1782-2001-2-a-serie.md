@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,25 +91,25 @@ validation:
 
 Portaria n.º 1782/2001 (2.ª série). - Por portaria de 1 de Outubro de 2001 do GEN CEME, ingressaram nos QP da arma de cavalaria e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP AL (19438195) Mário Rocha Silva, RC 4 - 14,51.
+ASP AL ([número]) [nome], RC 4 - 14,51.
 
-ASP AL (19066496) Duarte Jorge Heitor Caldeira, EPC - 14,49.
+ASP AL ([número]) [nome], EPC - 14,49.
 
-ASP AL (02647195) Duarte Miguel de Carvalho Cigre, RL 2 - 14,37.
+ASP AL ([número]) [nome], RL 2 - 14,37.
 
-ASP AL (27431793) Venâncio José Couto Leitão, EPC - 14,35.
+ASP AL ([número]) [nome], EPC - 14,35.
 
-ASP AL (03918794) Pedro Nuno Antunes Ferreira, EPC, 14,32.
+ASP AL ([número]) [nome], EPC, 14,32.
 
-ASP AL (15191496) José Manuel dos Santos Guilherme, RC 4 - 14,07.
+ASP AL ([número]) [nome], RC 4 - 14,07.
 
-ASP AL (16466194) Fernando Jorge Ferreira Lopes, RC 3 - 13,76.
+ASP AL ([número]) [nome], RC 3 - 13,76.
 
-ASP AL (04290295) Luís Pedro Ferreira Leite dos Santos Aleixo, RC 6 - 13,65.
+ASP AL ([número]) [nome], RC 6 - 13,65.
 
-ASP AL (09235394) Pedro Miguel Tavares Cabral, RC 6 - 13,65.
+ASP AL ([número]) [nome], RC 6 - 13,65.
 
-ASP AL (02588495) Hugo Duarte Benevides Pamplona de Sousa, RC 4 - 13,21.
+ASP AL ([número]) [nome], RC 4 - 13,21.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2001, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

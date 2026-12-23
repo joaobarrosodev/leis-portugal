@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,7 +226,7 @@ ii) Extracto da Planta de Síntese do PDM de Reguengos de Monsaraz, à escala 1:
 
 iii) Extracto da Planta de Condicionantes do PDM de Reguengos de Monsaraz, à escala 1:50 000;
 
-iv) Extracto da Planta do Esquema de Modelo Territorial do PROZEA, à escala 1:50 000;
+iv) [nome], à escala 1:50 000;
 
 v) Extracto da Planta de Síntese do POAAP, à escala 1:50 000;
 
@@ -696,7 +698,7 @@ iii) Campo de Férias;
 
 iv) Centro Desportivo;
 
-v) Áreas de Utilização Recreativa e de Lazer, nas Herdades de Postoro e Roncão;
+v) Áreas de Utilização Recreativa e de Lazer, nas [nome];
 
 vi) Áreas de Serviços, nas Herdades de Areias, Postoro e Roncão.
 
@@ -994,7 +996,7 @@ c) Campo de Férias;
 
 d) Centro Desportivo;
 
-e) Áreas de Utilização Recreativa e de Lazer, nas Herdades de Postoro e Roncão;
+e) Áreas de Utilização Recreativa e de Lazer, nas [nome];
 
 f) Áreas de Serviços, nas Herdades de Areias, Postoro e Roncão.
 

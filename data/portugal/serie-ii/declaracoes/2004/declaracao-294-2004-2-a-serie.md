@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Centro Desportivo de Fátima, com sede em Fátima, por despacho de 7 de Outubro 
 
 Associação Nacional de Direito ao Crédito, com sede em Lisboa, por despacho de 27 de Outubro de 2004;
 
-Instituto de Cultura Vasco Vill'Alva, com sede em Évora, por despacho de 3 de Novembro de 2004;
+Instituto de Cultura [nome], com sede em Évora, por despacho de 3 de Novembro de 2004;
 
 ANTRAM - Associação Nacional dos Transportadores Públicos Rodoviários de Mercadorias, com sede em Lisboa, por despacho de 3 de Novembro de 2004;
 
@@ -113,6 +115,6 @@ Internacional Club Almancil, com sede em Almancil, Loulé, por despacho de 3 de 
 
 Sociedade Filarmónica Ansianense de Santa Cecília, com sede em Ansião, por despacho de 3 de Novembro de 2004;
 
-Associação Cultural, Recreativa e de Melhoramentos de Silveirinha Grande e Claras, com sede em Silveirinha Grande, Pombal, por despacho de 3 de Novembro de 2004.
+Associação Cultural, Recreativa e de Melhoramentos [nome] Grande e Claras, com sede em Silveirinha Grande, Pombal, por despacho de 3 de Novembro de 2004.
 
 8 de Novembro de 2004. - O Secretário-Geral, José M. Sousa Rego.

@@ -133,7 +133,7 @@ validation:
 
 de 13 de Janeiro
 
-Pela [Portaria n.º 540/94](https://diariodarepublica.pt/dr/detalhe/portaria/540-1994-290655), de 8 de Julho, foi concessionada a António José Bogarim Lage uma zona de caça turística com uma área de 2535,2255 ha, situada no município de Castro Verde.
+Pela [Portaria n.º 540/94](https://diariodarepublica.pt/dr/detalhe/portaria/540-1994-290655), de 8 de Julho, foi concessionada a [nome] uma zona de caça turística com uma área de 2535,2255 ha, situada no município de Castro Verde.
 
 A concessionária requereu agora a anexação de algumas propriedades, com uma área de 275,9250 ha.
 
@@ -147,11 +147,11 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades do Medeiro, Tacanho, Reguengo de Baixo, Vale Gonçalo, Chaminé da Perdigoa» e outros, sitos na freguesia e município de Castro Verde, com uma área de 2811,1505 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 8 de Julho de 2004, a António José Bogarim Lage, entidade equiparada a pessoa colectiva com o n.º 135951127 e sede na Herdade do Monte Freire, Castro Verde, a zona de caça turística do Campo Branco (processo n.º 1541 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, até 8 de Julho de 2004, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística do Campo Branco (processo n.º 1541 da Direcção-Geral das Florestas).
 
-3.º António José Bogarim Lage, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º António José Bogarim Lage fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a apresentar na Direcção-Geral do Turismo, no prazo de 2 meses, o projecto das infra-estruturas turísticas, cuja execução deverá estar concluída no prazo de 12 meses.
+4.º [nome] fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a apresentar na Direcção-Geral do Turismo, no prazo de 2 meses, o projecto das infra-estruturas turísticas, cuja execução deverá estar concluída no prazo de 12 meses.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

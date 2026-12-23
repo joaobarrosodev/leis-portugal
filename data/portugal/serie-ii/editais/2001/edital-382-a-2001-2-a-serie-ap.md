@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 382-A/2001 (2.ª série) - AP
 
-Edital n.º 382-A/2001 (2.ª série) - AP. - Declaração de utilidade pública urgente de expropriação de imóveis particulares e direitos a eles inerentes, abrangidos pela execução do Programa Especial de Realojamento, inseridos na Unidade de Intervenção Urbana 6 - Bairros do Marquês de Abrantes e Alfinetes, em Chelas, 2.ª fase. - Faz-se saber, nos termos do artigo 17.º, n.os 1 e 2, da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro (Código das Expropriações), que a Assembleia Municipal de Lisboa, pela resolução n.º 56/AM/2001, de 24 de Julho, declarou a utilidade pública e atribui carácter urgente à expropriação de 26 parcelas e de todos os direitos a elas inerentes sitas na Rua da Quinta do Marquês de Abrantes e Rua Particular B, à Rua da Quinta do Marquês de Abrantes, Zona J de Chelas, na freguesia de Marvila, necessárias à execução da Unidade de Intervenção Urbana 6 - Bairros do Marquês de Abrantes e Alfinetes, identificadas nas plantas parcelares 01/078/02 do Departamento de Gestão Imobiliária da Câmara Municipal de Lisboa, no seguimento da deliberação da Câmara n.º 56/CM/01.
+Edital n.º 382-A/2001 (2.ª série) - AP. - Declaração de utilidade pública urgente de expropriação de imóveis particulares e direitos a eles inerentes, abrangidos pela execução do Programa Especial de Realojamento, inseridos na Unidade de Intervenção Urbana 6 - Bairros do [nome], em Chelas, 2.ª fase. - Faz-se saber, nos termos do artigo 17.º, n.os 1 e 2, da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro (Código das Expropriações), que a Assembleia Municipal de Lisboa, pela resolução n.º 56/AM/2001, de 24 de Julho, declarou a utilidade pública e atribui carácter urgente à expropriação de 26 parcelas e de todos os direitos a elas inerentes sitas na Rua da Quinta do Marquês de Abrantes e Rua Particular B, à Rua da Quinta do Marquês de Abrantes, Zona J de Chelas, na freguesia de Marvila, necessárias à execução da Unidade de Intervenção Urbana 6 - Bairros do [nome], identificadas nas plantas parcelares 01/078/02 do Departamento de Gestão Imobiliária da Câmara Municipal de Lisboa, no seguimento da deliberação da Câmara n.º 56/CM/01.
 
 A expropriação destina-se à construção de fogos no âmbito do Programa Especial de Realojamento (PER), e construção de demais equipamento social. Tal se justifica pela precariedade e ilegalidade das edificações, sendo, portanto, da maior relevância o realojamento de todos os interessados em habitação condigna e segura, afectando a área à requalificação urbana da zona oriental de Lisboa, como resulta dos instrumentos de gestão territorial vigentes.
 
@@ -96,7 +98,7 @@ Torna-se público que esclarecimentos complementares e possível consulta de doc
 
 Mapa de expropriações
 
-Obra: Unidade de Intervenção Urbanística 6 - Bairros do Marquês de Abrantes e Alfinetes, 2.ª fase.
+Obra: Unidade de Intervenção Urbanística 6 - Bairros do [nome], 2.ª fase.
 
 Localização das parcelas: Rua da Quinta do Marquês de Abrantes, Chelas, freguesia de Marvila.
 

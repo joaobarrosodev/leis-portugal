@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1415/2010
 
-Para os devidos efeitos se declara que o aviso n.º 13 476/2010, de 6 de Julho, publicado no Diário da República, 2.ª série, n.º 129, de 6 de Julho de 2010, a p. 36 593, saiu com as seguintes incorrecções, que se rectificam. Assim, no n.º 2, onde se lê «2-Identificação do local de trabalho onde as funções serão exercidas: Arquivo Distrital de Castelo Branco, Praça de Camões, 6000-116 Lisboa» deve ler-se «2 - Identificação do local de trabalho onde as funções serão exercidas: Arquivo Distrital de Castelo Branco, Praça de Camões, 6000-116 Castelo Branco.» e, no n.º 4.2, in fine, onde se lê «DigiArq» deve ler-se «Digitarq».
+Para os devidos efeitos se declara que o aviso n.º 13 476/2010, de 6 de Julho, publicado no Diário da República, 2.ª série, n.º 129, de 6 de Julho de 2010, a p. 36 593, saiu com as seguintes incorrecções, que se rectificam. Assim, no n.º 2, onde se lê «2-Identificação do local de trabalho onde as funções serão exercidas: Arquivo Distrital de Castelo Branco, Praça [morada]-116 Lisboa» deve ler-se «2 - Identificação do local de trabalho onde as funções serão exercidas: Arquivo Distrital de Castelo Branco, Praça [morada]-116 Castelo Branco.» e, no n.º 4.2, in fine, onde se lê «DigiArq» deve ler-se «Digitarq».
 
 8 de Julho de 2010. - O Subdirector-Geral, Abel Martins.
 

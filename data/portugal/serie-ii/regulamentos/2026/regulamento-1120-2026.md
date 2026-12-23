@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1483,7 +1485,7 @@ São revogados quaisquer regulamentos, despachos e deliberações em vigor, cuja
 
 3 - No momento da recolha de dados junto dos titulares dos dados ou se a recola não ocorrer junto dos titulares da primeira notificação ou ato processual realizado com os titulares após a recolha dos dados, devem ser prestados, por escrito e de modo comprovado, as seguintes informações aos titulares dos dados sobre o tratamento dos dados pessoais e sobre os seus direitos:
 
-a) O responsável pelo tratamento é o Município de Campo Maior que poderá contactar através do telefone 268680300 ou do e-mail geral@cm-campo-maior.pt;
+a) O responsável pelo tratamento é o Município de Campo Maior que poderá contactar através do telefone [número] ou do e-mail geral@cm-campo-maior.pt;
 
 b) O Município designou Encarregado de Proteção de Dados o qual poderá ser contacto através do e-mail dpo@cm-campo-maior.pt;
 
@@ -1509,7 +1511,7 @@ a) Presencialmente, na Tesouraria: através de Numerário, Cheque, Multibanco;
 
 b) Vale Postal (*);
 
-c) Transferência Bancária, para o IBAN - PT50 0035 2029 00010673930 96 BIC SWIFT CGDIPTPL | NIB - 0035 2029 00010673930 96, devendo enviar o comprovativo de pagamento para o endereço de e-mail da Câmara Municipal (geral@cm-campo-maior.pt), indicando o requerente e o n.º de registo do pedido.
+c) Transferência Bancária, para o IBAN - [número] 96 BIC SWIFT CGDIPTPL | NIB - 0035 2029 00010673930 96, devendo enviar o comprovativo de pagamento para o endereço de e-mail da Câmara Municipal (geral@cm-campo-maior.pt), indicando o requerente e o n.º de registo do pedido.
 
 (*) Em caso de pagamento por Vale Postal, deve identificar o fim a que o mesmo se destina.
 

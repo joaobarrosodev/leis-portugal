@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1005,7 +1007,7 @@ x) Liquidar taxas devidas pela ocupação de pavilhões gimnodesportivos municip
 
 y) Proceder à conferência de bilhetes de cinema do Auditório Municipal, emitir as respectivas guias de receita e escriturar no livro;
 
-z) Liquidar as taxas devidas pela cedência do Auditório Municipal, do Centro Cultural de Rio Tinto Amália Rodrigues, do Centro de Actividades Económicas e outros equipamentos culturais municipais;
+z) Liquidar as taxas devidas pela cedência do Auditório Municipal, do Centro Cultural de Rio Tinto [nome], do Centro de Actividades Económicas e outros equipamentos culturais municipais;
 
 aa) Conferir contas apresentadas pela utilização das piscinas municipais e emitir as respectivas guias de receita;
 
@@ -2183,6 +2185,6 @@ Anexo II a que se refere o artigo 47.º do Regulamento
 
 Para constar e devidos efeitos se publica o presente edital que vai ser afixado em local próprio, no edifício dos Paços do Município.
 
-E eu, Manuela Ferreira Bessa, chefe de Repartição da Divisão dos Serviços Administrativos, o subscrevo.
+E eu, [nome], chefe de Repartição da Divisão dos Serviços Administrativos, o subscrevo.
 
 21 de Julho de 2005. - O Presidente da Câmara, Valentim Loureiro.

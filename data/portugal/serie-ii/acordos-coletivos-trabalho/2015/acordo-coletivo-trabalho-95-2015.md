@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,9 +111,9 @@ Nuno Moita da Costa, Presidente da Câmara de Condeixa-a-Nova
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos Associação Sindical - SINTAP:
 
-José Joaquim Abraão, Secretário Geral do SINTAP, e
+[nome], Secretário Geral do SINTAP, e
 
-José Ribeiro Jacinto dos Santos, Membro do Secretariado Nacional do SINTAP
+[nome], Membro do Secretariado Nacional do SINTAP
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -613,9 +615,9 @@ Nuno Moita da Costa, Presidente da Câmara de Condeixa-a-Nova
 
 Pela Associação Sindical:
 
-José Joaquim Abraão, Secretário-Geral do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP)
+[nome], Secretário-Geral do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP)
 
-José Ribeiro Jacinto dos Santos, Membro do Secretariado Nacional do SINTAP
+[nome], Membro do Secretariado Nacional do SINTAP
 
 Depositado em 9 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 94/2015, a fls. 47 do Livro n.º 1.
 

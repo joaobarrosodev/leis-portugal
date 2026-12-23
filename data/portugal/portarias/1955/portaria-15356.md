@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15356-1955-540449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15356-1955-540449
+  content_url: https://files.diariodarepublica.pt/1s/1955/04/09100/03430344.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7bf780043ac60e59b3292d64ef9de4c03dd08e47aa6b8120dab8f5077967ae77
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:37Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15356
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/09100/03430344.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/09100/03430344.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1) Em Cabo Verde
+
+Nos termos do artigo 13.º do Decreto n.º 35 770, de 29 de Julho de 1946:
+
+a) Abrir um crédito especial de 150.000$, destinado à aquisição de viaturas com motor, usando para contrapartida as disponibilidades existentes na verba do capítulo 1.º, artigo 5.º, alinea a) «Dívida da província — Para pagamento dos encargos previstos no Decreto-Lei n.º 39 194, de 6 de Maio de 1958 — Juros», da tabela de despesa ordinária do orçamento geral em vigor.
+
+2) Em Angola
+
+Nos termos do § 1.º do artigo 9.º do Decreto n.º 35 770, de 29 de Julho de 1946:
+
+a) Reforçar com 30.000$ a verba do capítulo 10.º, artigo 1080.º, n.º 15), alínea a) «Encargos gerais — Diversas despesas — Despesas com valores selados — A pagar na metrópole», da tabela de despesa ordinária do orçamento geral em vigor, usando para contrapartida as disponibilidades existentes na verba do capítulo 10.º, artigo 1080.º, n.º 5) «Encargos gerais — Diversas despesas — Para instalação e funcionamento do curso de aperfeiçoamento dos funcionários administrativos», da mesma tabela de despesa.
+
+3) Em Moçambique
+
+Nos termos do artigo 8.º do Decreto n.º 35 770, de 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos :
+
+a) Abrir um crédito especial de 155.000$, destinado a reforçar a verba do capitulo 4.º, artigo 168.º «Instrução pública — Ensino liceal — Instituto Liceal D. Goncalo da Silveira — Remunerações acidentais — Subsídio para remunerações ao pessoal docente», da tabela de despesa ordinária do orçamento geral em vigor.
+
+b) Abrir um crédito especial de 753.200$, destinado a reforçar a verba do capítulo 7.º, artigo 1055.º, n.º 3) «Serviços de fomento — Serviços de veterinária e indústria animal — Diversos encargos — Encargos administrativos — Para trabalhos de profilaxia da tuberculose, da febre aftosa, da raiva, da brucelose e tratamento das tripanossomíases», da tabela de despesa ordinária do orçamento geral em vigor.
+
+4) Em Timor
+
+Nos termos do artigo 8.º do Decreto n.º 35 770, de 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos:
+
+a) Abrir um crédito especial de 1438.7508, destinado a reforçar a verba do capítulo 4.º, artigo 42.º, n.º 1), alinea a) «Administração geral e fiscalização — Inspecção de Administração Ultramarina, Financeira, das Alfândegas, de Fomento, de Saúde, do Ensino e de Serviços Judiciais — Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos dos inspectores e respectivos secretários», da tabela de despesa ordinária do orçamento geral em vigor.
+
+Ministério do Ultramar, 27 de Abril de 1955. — Pelo Ministro do Ultramar, Raul Jorge Rodrigues Ventura, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de Cabo
+
+Verde, Angola, Moçambique e Timor. — R. Ventura.

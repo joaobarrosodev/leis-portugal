@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 811/2004
 
-Deliberação n.º 811/2004. - Em reunião de 18 de Maio de 2004 do conselho de administração do Instituto Português de Oncologia Francisco Gentil, S. A., Centro Regional de Oncologia de Lisboa, foi deliberado autorizar o pedido de licença sem vencimento de longa duração ao chefe de serviço de oncologia médica, Prof. Doutor José Eduardo Tavares de Castro, a partir de 2 de Maio de 2004.
+Deliberação n.º 811/2004. - Em reunião de 18 de Maio de 2004 do conselho de administração do Instituto Português de Oncologia Francisco Gentil, S. A., Centro Regional de Oncologia de Lisboa, foi deliberado autorizar o pedido de licença sem vencimento de longa duração ao chefe de serviço de oncologia médica, Prof. Doutor [nome], a partir de 2 de Maio de 2004.
 
 20 de Maio de 2004. - O Administrador Executivo, Eduardo Melo.

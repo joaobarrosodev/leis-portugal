@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 523/2023
 
-Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, faz-se público que o [Aviso n.º 12337/2023](https://diariodarepublica.pt/dr/detalhe/aviso/12337-2023-214927182), publicado no Diário da República, 2.ª série, n.º 124, parte H, de 28 de junho de 2023, contém um erro material na expressão de vontade, que importa retificar. Assim, naquele aviso, onde se lê «1 - O trabalhador Manuel António Almeida Pinto» deve-se ler «1 - O trabalhador Manuel António Pinto Almeida».
+Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, faz-se público que o [Aviso n.º 12337/2023](https://diariodarepublica.pt/dr/detalhe/aviso/12337-2023-214927182), publicado no Diário da República, 2.ª série, n.º 124, parte H, de 28 de junho de 2023, contém um erro material na expressão de vontade, que importa retificar. Assim, naquele aviso, onde se lê «1 - O trabalhador [nome]» deve-se ler «1 - O trabalhador [nome]».
 
 28 de junho de 2023. - O Presidente da Câmara Municipal, Dr. M. Garcez Trindade.
 

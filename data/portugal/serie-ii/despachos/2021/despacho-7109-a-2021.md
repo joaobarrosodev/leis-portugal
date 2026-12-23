@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,7 +164,7 @@ b) «Alvares», com a área de 1232,7 ha, promovida pela Associação Florestal 
 
 [http://ssaigt.dgterritorio.pt/i/AIGP_p10_b_Alvares.jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p10_b_Alvares.jpg)
 
-c) «Amêndoa», com a área de 2073,5 ha, promovida pela Associação Florestal de Mação (AFLOMAÇÃO) e tendo por entidade gestora EG da ZIF de Aldeia de Eiras;
+c) «Amêndoa», com a área de 2073,5 ha, promovida pela Associação Florestal de Mação (AFLOMAÇÃO) e tendo por entidade gestora [nome];
 
 [http://ssaigt.dgterritorio.pt/i/AIGP_p65_c_Amendoa.jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p65_c_Amendoa.jpg)
 
@@ -174,9 +176,9 @@ e) «Envendos», com a área de 2020,5 ha, promovida pela Associação Florestal
 
 [http://ssaigt.dgterritorio.pt/i/AIGP_p68_e_Envedos.jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p68_e_Envedos.jpg)
 
-f) «Moura Alva», com a área de 1096,3 ha, promovida pela Associação Florestal da Beira Serra (CAULE) e tendo por entidade gestora a EG da ZIF Moura Alva;
+f) «[nome]», com a área de 1096,3 ha, promovida pela Associação Florestal da Beira Serra (CAULE) e tendo por entidade gestora a [nome];
 
-[http://ssaigt.dgterritorio.pt/i/AIGP_p28_f_Moura_Alva.jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p28_f_Moura_Alva.jpg)
+[http://ssaigt.dgterritorio.pt/i/AIGP_p28_f_[nome].jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p28_f_Moura_Alva.jpg)
 
 g) «Ortiga», com a área de 1939,5 ha, promovida pela Associação Florestal de Mação (AFLOMAÇÃO) e tendo por entidade gestora EG da ZIF de Ortiga;
 
@@ -196,7 +198,7 @@ j) «ZIF da Baixa da Lombada», com a área de 1540,6 ha, promovida pela Associa
 
 k) «ZIF Freixo de Espada à Cinta», com a área de 2195,0 ha, promovida pela Associação de Produtores Agrícolas Tradicionais e Ambientais (APATA) e tendo por entidade gestora a EG da ZIF de Freixo de Espada à Cinta;
 
-[http://ssaigt.dgterritorio.pt/i/AIGP_p20_k_ZIF_Freixo_Espada_Cinta.jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p20_k_ZIF_Freixo_Espada_Cinta.jpg)
+[http://ssaigt.dgterritorio.pt/i/AIGP_p20_k_[nome].jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p20_k_ZIF_Freixo_Espada_Cinta.jpg)
 
 l) «ZIF Jales», com a área de 4612,9 ha, promovida pela Associação Florestal e Ambiental de Vila Pouca de Aguiar (AguiarFloresta) e tendo por entidade gestora EG da ZIF de Jales;
 
@@ -286,9 +288,9 @@ gg) «Nova Serra», com a área de 2249,6 ha, promovida pela Câmara Municipal d
 
 [http://ssaigt.dgterritorio.pt/i/AIGP_p93_gg_Nova_Serra.jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p93_gg_Nova_Serra.jpg)
 
-hh) «Palheiras à Penha», com a área de 564,2 ha, promovida pela Câmara Municipal de Oliveira do Hospital, devendo a entidade gestora a constituir assumir a natureza prevista no n.º 1 do artigo 15.º do [Decreto-Lei n.º 28-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2020-136678483), de 26 de junho;
+hh) «Palheiras à [nome]», com a área de 564,2 ha, promovida pela Câmara Municipal de Oliveira do Hospital, devendo a entidade gestora a constituir assumir a natureza prevista no n.º 1 do artigo 15.º do [Decreto-Lei n.º 28-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2020-136678483), de 26 de junho;
 
-[http://ssaigt.dgterritorio.pt/i/AIGP_p48_hh_Palheiras_Penha.jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p48_hh_Palheiras_Penha.jpg)
+[http://ssaigt.dgterritorio.pt/i/AIGP_p48_hh_[nome].jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p48_hh_Palheiras_Penha.jpg)
 
 ii) «Penafalcão», com a área de 1704,0 ha, promovida pela Câmara Municipal de Proença-a-Nova, devendo a entidade gestora a constituir assumir a natureza prevista no n.º 1 do artigo 15.º do [Decreto-Lei n.º 28-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2020-136678483), de 26 de junho;
 
@@ -318,9 +320,9 @@ oo) «Serra da Lousã», com a área de 897,2 ha, promovida pela Câmara Municip
 
 [http://ssaigt.dgterritorio.pt/i/AIGP_p58_oo_Serra_Lousa.jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p58_oo_Serra_Lousa.jpg)
 
-pp) «Terras do Lince - Malcata», com a área de 4824,3 ha, promovida pela Câmara Municipal do Sabugal, devendo a entidade gestora a constituir assumir a natureza prevista no n.º 1 do artigo 15.º do [Decreto-Lei n.º 28-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2020-136678483), de 26 de junho;
+pp) «Terras do Lince - [nome]», com a área de 4824,3 ha, promovida pela Câmara Municipal do Sabugal, devendo a entidade gestora a constituir assumir a natureza prevista no n.º 1 do artigo 15.º do [Decreto-Lei n.º 28-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2020-136678483), de 26 de junho;
 
-[http://ssaigt.dgterritorio.pt/i/AIGP_p36_pp_Terras_Lince_Malcata.jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p36_pp_Terras_Lince_Malcata.jpg)
+[http://ssaigt.dgterritorio.pt/i/AIGP_p36_pp_Terras_[nome].jpg](http://ssaigt.dgterritorio.pt/i/AIGP_p36_pp_Terras_Lince_Malcata.jpg)
 
 qq) «Travessa», com a área de 4005,4 ha, promovida pela Câmara Municipal de Pampilhosa da Serra, devendo a entidade gestora a constituir assumir a natureza prevista no n.º 1 do artigo 15.º do [Decreto-Lei n.º 28-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2020-136678483), de 26 de junho;
 

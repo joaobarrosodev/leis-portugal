@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ Deliberação n.º 1896/2002 - AP. - Por deliberação do conselho de administra
 
 Nomeados assistentes administrativos, após concurso externo geral de ingresso, com efeitos à data da assinatura do termo de posse:
 
-Luís José Soares Lapa, escalão 1, índice 192.
+[nome], escalão 1, índice 192.
 
-Maria Manuela Magalhães Andrade Miranda, escalão 1, índice 192.
+[nome], escalão 1, índice 192.
 
-Olinda Carla Moreira Correia, escalão 1, índice 192.
+[nome], escalão 1, índice 192.
 
-Sónia da Conceição Martins Ferreira Damas, escalão 1, índice 192.
+[nome], escalão 1, índice 192.
 
 Por deliberação do conselho de administração de 17 de Julho de 2002:
 
 Nomeados auxiliares de apoio e vigilância, após concurso externo geral de ingresso, com efeitos à data da assinatura do termo de posse:
 
-Sónia Margarida de Sousa Moreira, escalão 1, índice 137.
+[nome], escalão 1, índice 137.
 
-Victor João Gomes da Silva, escalão 1, índice 137.
+[nome], escalão 1, índice 137.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

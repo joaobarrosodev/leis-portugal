@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 1066/2004 (2.ª série)
 
-Portaria n.º 1066/2004 (2.ª série). - Pela Portaria n.º 2157/2001 (2.ª série), publicada no Diário da República, 2.ª série, n.º 292, de 19 de Dezembro de 2001, foi autorizada a cessão ao município de Mourão, a título definitivo, e nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, do imóvel denominado "Posto Fronteiriço de São Leonardo", composto pelo prédio rústico e urbano inscrito na matriz predial rústica sob o artigo 012.0001.0000 e na matriz urbana sob o artigo 991 da freguesia de Mourão, descrito na Conservatória do Registo Predial sob o n.º 01582/960508, e registado a favor do Estado Português pela inscrição G-1, para implementação de um empreendimento turístico que potencie o desenvolvimento do concelho e da região.
+Portaria n.º 1066/2004 (2.ª série). - Pela Portaria n.º 2157/2001 (2.ª série), publicada no Diário da República, 2.ª série, n.º 292, de 19 de Dezembro de 2001, foi autorizada a cessão ao município de Mourão, a título definitivo, e nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, do imóvel denominado "Posto Fronteiriço de São Leonardo", composto pelo prédio rústico e urbano inscrito na matriz predial rústica sob o artigo [número].0001.0000 e na matriz urbana sob o artigo 991 da freguesia de Mourão, descrito na Conservatória do Registo Predial sob o n.º [número], e registado a favor do Estado Português pela inscrição G-1, para implementação de um empreendimento turístico que potencie o desenvolvimento do concelho e da região.
 
 Pelo n.º 4.º da referida portaria foi concedido àquele município o prazo de dois anos para conferir ao prédio o fim de utilidade pública que justifica a cessão, prazo que o município solicitou que fosse prorrogado.
 

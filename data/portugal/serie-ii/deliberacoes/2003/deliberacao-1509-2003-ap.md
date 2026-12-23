@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Deliberação n.º 1509/2003 - AP. - Por deliberação do conselho de administração de 12 de Junho de 2002, ratificada pelo conselho de administração da Administração Regional de Saúde do Norte em 14 de Maio de 2003, foram autorizadas as renovações dos contratos de trabalho a termo certo, pelo prazo de três meses, renovável por um único e igual período, nos termos do n.º 3 do artigo 18.º-A dos Estatutos do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com os seguintes auxiliares de acção médica:
 
-Celeste Lino Ferreira Silva Rocha - com efeitos a 5 de Junho de 2003.
+[nome] - com efeitos a 5 de Junho de 2003.
 
-Liliana Patrícia Sequeira Dinis Matos - com efeitos a 11 de Junho de 2002.
+[nome] - com efeitos a 11 de Junho de 2002.
 
-Maria Isabel Cardoso Silva Santos - com efeitos a 11 de Junho de 2002.
+[nome] - com efeitos a 11 de Junho de 2002.
 
-Maria Margarida Almeida Araújo - com efeitos a 11 de Junho de 2002.
+[nome] - com efeitos a 11 de Junho de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

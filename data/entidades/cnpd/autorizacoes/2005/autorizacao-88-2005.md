@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7724
 title: Autorização da CNPD n.º 88/2005
 short_title: null
-summary: JOSÉ ALBERT VALENTE GOUVEIA — Videovigilância, Hotelaria
+summary: '[nome] — Videovigilância, Hotelaria'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ ALBERT VALENTE GOUVEIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 10600/2142/03
-AUTORIZAÇÃO N.E8/2005 1. José Albert Valente Gouveia, empresário em nome individual da "Estalagem Pica-
+AUTORIZAÇÃO N.E8/2005 1. [nome], empresário em nome individual da "Estalagem Pica-
 Pau" sito no Estoril veio notificar os tratamentos de videovigilância.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.

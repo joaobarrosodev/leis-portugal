@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ validation:
 
 # Despacho n.º 913/2023
 
-Considerando que o Prof. Doutor Rodrigo Seromenho Miragaia Rodrigues cessará funções de Presidente do Conselho Científico do Instituto Superior Técnico desta Universidade a 31 de dezembro de 2022;
+Considerando que o Prof. [nome] cessará funções de Presidente do Conselho Científico do Instituto Superior Técnico desta Universidade a 31 de dezembro de 2022;
 
 Considerando o disposto no n.º 1 do artigo 28.º dos Estatutos da Universidade de Lisboa, homologados pelo [Despacho Normativo n.º 14/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/14-2019-122278100), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 90, de 10 de maio, alterado pelo [Despacho Normativo n.º 8/2020](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2020-139459994), publicado no Diário da República, 2.ª série, n.º 150, de 4 de agosto, conjugado com os artigos 44.º a 50.º do Código do Procedimento Administrativo, publicado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual;
 
-Delego no Doutor Rogério Anacleto Cordeiro Colaço, Professor Catedrático e Presidente do Instituto Superior Técnico, com faculdade de subdelegação num Professor Catedrático ou num Investigador-Coordenador, por si designado, as competências para presidir aos Júris dos concursos da carreira de investigação daquela escola, incluindo todos os que se encontram a decorrer e cuja presidência tinha sido delegada no Professor Doutor Rodrigo Seromenho Miragaia Rodrigues, enquanto Presidente do Conselho Científico do Instituto Superior Técnico.
+Delego no Doutor [nome], Professor Catedrático e Presidente do Instituto Superior Técnico, com faculdade de subdelegação num Professor Catedrático ou num Investigador-Coordenador, por si designado, as competências para presidir aos Júris dos concursos da carreira de investigação daquela escola, incluindo todos os que se encontram a decorrer e cuja presidência tinha sido delegada no Professor Doutor [nome], enquanto Presidente do Conselho Científico do Instituto Superior Técnico.
 
 O presente despacho produz efeitos a partir do dia 1 de janeiro de 2023.
 

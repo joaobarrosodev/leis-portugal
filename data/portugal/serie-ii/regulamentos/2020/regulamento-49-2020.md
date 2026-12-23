@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1414,7 +1416,7 @@ Em tudo o que não se encontre especialmente previsto neste regulamento, é apli
 
 1 - Os litígios de consumo entre as entidades gestoras e os utilizadores finais no âmbito do presente serviço estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Triave - Centro de Arbitragem de Conflitos de Consumo do Vale do Ave, Tâmega e Sousa, sito na Rua Capitão Alfredo Guimarães, 1, 4800-019 Guimarães, telefone: 253 422 410.
+2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Triave - Centro de Arbitragem de Conflitos de Consumo do Vale do Ave, Tâmega e Sousa, sito na Rua Capitão Alfredo Guimarães, 1, 4800-019 Guimarães, telefone: [número].
 
 3 - Os utilizadores podem, ainda, recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios.
 
@@ -1780,9 +1782,9 @@ Praça do Município, n.º 522
 
 4815 - 013 Vizela
 
-Tel: 253 489 630
+Tel: [número]
 
-Fax: 253 489 64
+Fax: [número]
 
 e-mail: geral@cm-vizela.pt9
 

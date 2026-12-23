@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ c) Hall de Exposições;
 
 d) Sala Infanto-Juvenil;
 
-e) Sala Dr. Daniel de Matos - Sala Livro antigo;
+e) Sala Dr. [nome] - Sala Livro antigo;
 
 f) Sala de Formação;
 
@@ -556,7 +558,7 @@ Espaço dotado de fundos bibliográficos em livre acesso e equipamento destinado
 
 Serve ainda como espaço onde se efetuam algumas exposições temporárias, ou outras atividades para o qual o espaço seja considerado adequado.
 
-4 - Sala Dr. Daniel de Matos
+4 - Sala Dr. [nome]
 
 Espaço reservado ao fundo local e ao livro antigo. Situa-se em área reservado e de acesso condicionado. Algumas obras podem, no entanto, ser consultadas mediante solicitação prévia e com as devidas condições de manuseamento e preservação do material.
 
@@ -628,7 +630,7 @@ O acesso aos Serviços Internos - Gabinetes de trabalho, Sala de Reunião, Sala 
 
 6 - Não podem ser retiradas obras ou qualquer outro documento de uma sala para outra sem autorização do funcionário
 
-7 - Na sala Dr. Daniel de Matos encontram-se obras cujo acesso é reservado, o qual pode ser obtido através preenchimento de requisição individual para aceder a estes fundos bibliográficos.
+7 - Na sala Dr. [nome] encontram-se obras cujo acesso é reservado, o qual pode ser obtido através preenchimento de requisição individual para aceder a estes fundos bibliográficos.
 
 8 - Pode haver obras que só possam ser consultadas no local, não sendo permitido o empréstimo domiciliário.
 

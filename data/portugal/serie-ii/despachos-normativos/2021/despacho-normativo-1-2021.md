@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -409,7 +411,7 @@ c) Sempre que uma empresa tiver recebido um auxílio de emergência e ainda não
 
 a) Declaração de remunerações entregue na segurança social relativa aos trabalhadores existentes na empresa em 29 de fevereiro de 2020, tratando-se de microempresas, ou relativa aos trabalhadores existentes na empresa em 30 de novembro de 2020, no caso de pequenas empresas;
 
-b) Autorização de consulta eletrónica da situação tributária e contributiva tendo em conta os seguintes dados do Turismo de Portugal, I. P., necessários para a autorização: Número de Identificação Fiscal 508666236 e Número de Identificação da Segurança Social 20003562314;
+b) Autorização de consulta eletrónica da situação tributária e contributiva tendo em conta os seguintes dados do Turismo de Portugal, I. P., necessários para a autorização: Número de Identificação Fiscal 508666236 e Número de Identificação da Segurança Social [número];
 
 c) Código de acesso à certidão permanente de registo comercial;
 

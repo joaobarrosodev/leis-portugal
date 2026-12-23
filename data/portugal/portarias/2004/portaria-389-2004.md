@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:223831:por
 title: Portaria n.º 389/2004
 short_title: null
-summary: Concessiona, pelo período de 10 anos, a Jacinto Manuel de Brito a zona de caça turística da Alpechina Rica (processo
-  n.º 3599-DGF), englobando vários prédios rústicos sitos na freguesia e município de Ourique
+summary: Concessiona, pelo período de 10 anos, a [nome] a zona de caça turística da Alpechina Rica (processo n.º 3599-DGF),
+  englobando vários prédios rústicos sitos na freguesia e município de Ourique
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -120,7 +120,7 @@ Ouvido o Conselho Cinegético Municipal de Ourique:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 10 anos, renovável automaticamente por um único e igual período, a Jacinto Manuel de Brito, com o número de identificação fiscal 122426916 e sede na Avenida de 25 de Abril, 21, 7670 Ourique, a zona de caça turística da Alpechina Rica (processo n.º 3599-DGF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Ourique, com a área de 2370 ha.
+1.º Pela presente portaria é concessionada, pelo período de 10 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Alpechina Rica (processo n.º 3599-DGF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Ourique, com a área de 2370 ha.
 
 2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, apresentado em 28 de Agosto de 2003, à conclusão da obra no prazo de 12 meses a contar da data de notificação da aprovação do projecto e à verificação da conformidade da obra com o projecto aprovado.
 

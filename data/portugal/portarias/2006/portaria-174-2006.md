@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:676183:por
 title: Portaria n.º 174/2006
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Rodrigo Nuno de Mendia de Castro a zona de caça turística da Herdade do Lameirão,
-  englobando vários prédios rústicos sitos na freguesia de Cano, município de Sousel (processo n.º 1292-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade do Lameirão, englobando vários
+  prédios rústicos sitos na freguesia de Cano, município de Sousel (processo n.º 1292-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -121,7 +121,7 @@ Ouvido o Conselho Cinegético Municipal de Sousel:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renováveis automaticamente por um período igual, a Rodrigo Nuno de Mendia de Castro, com o número de identificação fiscal 130827681, a zona de caça turística da Herdade do Lameirão (processo n.º 1292-DGRF), com sede no Monte do Lameirão, 7470 Cano, englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Cano, município de Sousel, com a área de 378 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renováveis automaticamente por um período igual, a [nome], com o número de identificação fiscal [número], a zona de caça turística da Herdade do Lameirão (processo n.º 1292-DGRF), com sede no Monte do Lameirão, 7470 Cano, englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Cano, município de Sousel, com a área de 378 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

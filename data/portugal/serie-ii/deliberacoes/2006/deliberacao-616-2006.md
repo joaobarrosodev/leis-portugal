@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ validation:
 
 # Deliberação n.º 616/2006
 
-Deliberação n.º 616/2006. - Em assembleia geral de accionistas da sociedade Parques de Sintra, Monte da Lua, S. A., do dia 23 de Janeiro de 2006, foi apresentado pelo Professor António Ressano Garcia Lamas um pedido de acumulação de funções, que foi considerado e aceite pela assembleia, por unanimidade. Tratava-se de, ao abrigo do n.º 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 6 de Agosto, autorizar que se mantivesse actividades remuneradas em áreas de objectivos distintos dos da sociedade, nomeadamente rodoviária e agrícola.
+Deliberação n.º 616/2006. - Em assembleia geral de accionistas da sociedade Parques de Sintra, Monte da Lua, S. A., do dia 23 de Janeiro de 2006, foi apresentado pelo Professor [nome] um pedido de acumulação de funções, que foi considerado e aceite pela assembleia, por unanimidade. Tratava-se de, ao abrigo do n.º 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 6 de Agosto, autorizar que se mantivesse actividades remuneradas em áreas de objectivos distintos dos da sociedade, nomeadamente rodoviária e agrícola.
 
 Junto envio em anexo o extracto da acta n.º 14 da assembleia geral.
 
 11 de Abril de 2006. - O Administrador, M. Carrasqueira Baptista.
 
-Na apreciação do 4.º ponto da ordem de trabalhos, a assembleia autorizou ao Professor António Ressano Garcia Lamas o exercício cumulativo de funções docentes no Instituto Superior Técnico, de vogal não executivo do conselho de administração da Brisa, S. A., bem como de gestor não remunerado das sociedades familiares Monte da Comenda de Baleizão, Sociedade Agrícola, Lda., Serpa Guadiana, Agricultura e Turismo em Espaço Rural, Lda., e Asseisseira do Mar, Sociedade Civil Agrícola, S. A.
+Na apreciação do 4.º ponto da ordem de trabalhos, a assembleia autorizou ao Professor [nome] o exercício cumulativo de funções docentes no Instituto Superior Técnico, de vogal não executivo do conselho de administração da Brisa, S. A., bem como de gestor não remunerado das sociedades familiares Monte da Comenda de Baleizão, Sociedade Agrícola, Lda., Serpa Guadiana, Agricultura e Turismo em Espaço Rural, Lda., e Asseisseira do Mar, Sociedade Civil Agrícola, S. A.
 
 A Sr.ª Presidente da mesa da assembleia geral, depois de recordar aos Srs. Accionistas que vai ser convocada uma nova assembleia geral para aprovação das contas de 2004 e outros aspectos da sociedade, declarou encerrada esta assembleia, da qual foi elaborada a presente acta, que vai ser assinada pela mesa da assembleia geral e pelos representantes dos accionistas presentes.

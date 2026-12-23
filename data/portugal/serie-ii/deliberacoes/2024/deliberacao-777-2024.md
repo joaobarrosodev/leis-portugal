@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409443:por
 title: Deliberação n.º 777/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Sophie Vaz Patrício no cargo de chefe de divisão de Promoção, Inovação e
-  Competitividade Regional, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe de divisão de Promoção, Inovação e Competitividade
+  Regional, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P., é a entidade competente para a designaçã
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Sophie Vaz Patrício, no cargo de Chefe de Divisão de Promoção, Inovação e Competitividade Regional.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Promoção, Inovação e Competitividade Regional.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,26 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Sophie Vaz Patrício;
-
-Data de nascimento: 09/07/1993.
-
-2 - Habilitações literárias:
-
-Mestrado em Gestão - Faculdade de Economia da Universidade de Coimbra (2014 - 2016);
-
-Licenciatura em Administração Público-Privada - Faculdade de Direito da Universidade de Coimbra (2011 - 2014).
-
-3 - Experiência profissional:
-
-Chefe da Divisão de Cooperação e Promoção, na Direção de Serviços de Desenvolvimento Regional da CCDRC, em regime de substituição (15/09/2023 Presente);
-
-Técnica Superior na Direção de Serviços de Desenvolvimento Regional da CCDRC (01/05/2019 - 14/09/2023);
-
-Prestação de serviços na Direção de Serviços de Desenvolvimento Regional da CCDRC (07/06/2016 - 30/04/2019);
-
-Estágio curricular na Direção de Serviços de Desenvolvimento Regional da CCDRC (1/02/2016 - 6/06/2016).
+[…]
 
 317752603

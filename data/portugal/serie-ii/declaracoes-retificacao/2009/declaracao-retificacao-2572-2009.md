@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Delegação de competências
 
 Através do despacho n.º 21 446/2009, publicado no Diário da República, 2.ª serie, n.º 185, de 23 de Setembro de 2009, foi publicada a delegação de competências do reitor da Universidade de Lisboa nos directores e presidentes dos conselhos directivos das diversas unidades orgânicas no que se refere à gestão académica de alunos e outros actos pedagógico-científicos, o qual conta uma inexactidão.
 
-Deste modo, no n.º i, onde se lê: «Doutor Jorge Manuel Vala Salvador» deve ler-se «Doutor José Manuel Rolo Ferreira Correia (interinamente)».
+Deste modo, no n.º i, onde se lê: «Doutor [nome]» deve ler-se «Doutor [nome] (interinamente)».
 
 24 de Setembro de 2009. - O Reitor, António Sampaio da Nóvoa.
 

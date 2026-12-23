@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -746,7 +748,7 @@ uma peça de lâminas (4 baquetas)
 
 Ex.: Andamento de uma suite Bach (2 baquetas)
 
-Estudos de Burrit, Restless, Rich O'Meara (4 baquetas)
+Estudos de Burrit, Restless, [nome] (4 baquetas)
 
 ou peças de igual dificuldade
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 261/2023
 
-Por ter saído com inexatidão, retifica-se o [Aviso n.º 5067/2023](https://diariodarepublica.pt/dr/detalhe/aviso/5067-2023-208379154), de 9 de março. Assim, onde se lê «cessou, a seu pedido, a comissão de serviço, como Chefe de Gabinete, Cláudia Sofia da Conceição Rocha, com efeitos a 31 de dezembro de 2023» deve ler-se «cessou, a seu pedido, a comissão de serviço, como chefe de gabinete, Cláudia Sofia da Conceição Rocha, com efeitos a 31 de dezembro de 2022».
+Por ter saído com inexatidão, retifica-se o [Aviso n.º 5067/2023](https://diariodarepublica.pt/dr/detalhe/aviso/5067-2023-208379154), de 9 de março. Assim, onde se lê «cessou, a seu pedido, a comissão de serviço, como Chefe de Gabinete, [nome], com efeitos a 31 de dezembro de 2023» deve ler-se «cessou, a seu pedido, a comissão de serviço, como chefe de gabinete, [nome], com efeitos a 31 de dezembro de 2022».
 
 Publique-se no Diário da República.
 

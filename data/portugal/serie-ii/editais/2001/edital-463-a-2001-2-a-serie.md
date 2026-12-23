@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,27 +92,27 @@ validation:
 
 # Edital n.º 463-A/2001 (2.ª série)
 
-Edital n.º 463-A/2001 (2.ª série). - Por despacho de 26 de Junho de 2001 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor Fernando Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental aberto pelo aviso n.º 1016/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 16, de 19 de Janeiro de 2001, para provimento de um lugar de professor associado do Departamento de Engenharia Civil e Arquitectura, na área científica de Arquitectura, do Instituto Superior Técnico, nos seguintes termos:
+Edital n.º 463-A/2001 (2.ª série). - Por despacho de 26 de Junho de 2001 do vice-reitor da Universidade Técnica de Lisboa Prof. [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental aberto pelo aviso n.º 1016/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 16, de 19 de Janeiro de 2001, para provimento de um lugar de professor associado do Departamento de Engenharia Civil e Arquitectura, na área científica de Arquitectura, do Instituto Superior Técnico, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Nuno Rodrigo Martins Portas, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor José Manuel Ressano Garcia Lamas, professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
-Doutor Jorge Carreira Gonçalves Calado, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor António Ressano Garcia Lamas, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor António José Luís dos Reis, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor António Patrício de Sousa Betâmio de Almeida, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor João Afonso Ramalho Sopas Pereira Bento, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Arquitecto António Manuel da Silva Rocha Reis Cabrita, investigador-coordenador do Laboratório Nacional de Engenharia Civil.
+[nome], investigador-coordenador do Laboratório Nacional de Engenharia Civil.
 
 (Não carece de visto do Tribunal de Contas.)
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:862409983:por
 title: Deliberação n.º 511/2024
 short_title: null
-summary: Nomeação da licenciada Flávia Tourinho da Silva, em regime de substituição, como coordenadora da Unidade de Intervenção
-  Social.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Intervenção Social.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, IP (AIMA, IP), na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação, da Licenciada Flávia Tourinho da Silva, em regime de substituição, como Coordenadora da Unidade de Intervenção Social (UIS) na dependência hierárquica da Direção do Serviço de Promoção do Emprego Digno, do Departamento de Integração de Migrantes.
+1 - Proceder à nomeação, da Licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Intervenção Social (UIS) na dependência hierárquica da Direção do Serviço de Promoção do Emprego Digno, do Departamento de Integração de Migrantes.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Unidade de Intervenção Social (UIS), da AIMA, IP, o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,80 +112,6 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 Nota curricular
 
-1 - Identificação:
-
-Nome: Flávia Tourinho da Silva
-
-Data de nascimento: 16 de agosto de 1979
-
-Naturalidade: Pedro Leopoldo - Brasil
-
-2 - Formação académica:
-
-Pós-graduação: Sociologia: Território, Cidades e Ambiente
-
-Universidade Nova de Lisboa - FCSH, Lisboa, setembro 2007 - setembro 2008
-
-Licenciatura: Serviço Social
-
-Universidade de Brasília -UnB, Brasília - DF, janeiro 1998 - janeiro 2002
-
-3 - Experiência profissional:
-
-Setembro 2020-outubro 2023
-
-Alto Comissariado para as Migrações, I. P. - Coordenadora, Lisboa
-
-Coordenação do Gabinete de Assuntos Sociais e Inclusão - GASI dos Centros Nacionais de Apoio à Integração de Migrantes do Norte, Lisboa, Beja, Odemira e Algarve.
-
-Janeiro 2018-agosto 2020
-
-Alto Comissariado para as Migrações, I. P. - Técnica Superior/Assistente Social no Núcleo de Apoio à Integração de Refugiados - Lisboa- PT
-
-Março 2008-dezembro 2017
-
-Instituto da Habitação e da Reabilitação Urbana - IHRU - Técnica superior/Assistente Social no Departamento de Gestão do Património, Lisboa, Portugal
-
-Maio 2006-setembro 2007
-
-Ciranda Consultoria em Projetos Sociais LTDA/Brasília- Brasil - Sócia-fundadora, Coordenadora de projetos, Brasília - Brasil
-
-Setembro 2004 - setembro 2007
-
-Prefeitura Municipal de Formosa - Coordenadora de projetos - Assistente Social, Formosa, Goiás
-
-Janeiro 2005-setembro 2006
-
-AMIGS - Associação Mimesis de Interpretação e Gestão Social - Assistente Social - Coordenadora de Projetos, Brasília, Brasil
-
-Janeiro 2004-maio 2005
-
-GF Assessoria, Consultoria, Representações e Serviços e LTDA - Sócia, Coordenadora de projetos, Brasília, Brasil
-
-Maio 2003-setembro 2004
-
-Universidade de Brasília - UnB - Assistente social - Coordenadora de Pesquisa, Brasília, DF
-
-Abril 2000-maio 2003
-
-Secretaria de Desenvolvimento Urbano e Habitação, SEDUH - Estagiária de Serviço Social, Brasília, Brasil
-
-Agosto 2000-julho 2001
-
-CAJE - Centro Juvenil Especializado - Estagiária de Serviço Social, Brasília, DF
-
-Abril 1999-abril 2000
-
-Instituto de Desenvolvimento Urbano e Habitacional - IDHAB - Estagiária, Brasília, Brasil
-
-Formações recentes:
-
-Gestão de equipas|2022
-
-Formação em Power BI | 2023
-
-Formação em Primeiros Socorros Psicológicos | 2023
-
-Formação: “Associativismo, Liderança, Trabalho de Equipa, Gestão de Projetos, Direitos Humanos, Género e Violência de Género” | 2023
+[…]
 
 317557101

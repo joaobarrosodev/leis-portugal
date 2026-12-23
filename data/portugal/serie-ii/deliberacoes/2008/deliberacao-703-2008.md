@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:993593:por
 title: Deliberação n.º 703/2008
 short_title: null
-summary: Contrato de trabalho a termo resolutivo certo com Francisco Alberto Dias Rosa Costa, assistente administrativo
+summary: Contrato de trabalho a termo resolutivo certo com [nome], assistente administrativo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Por deliberação de 16 de Janeiro de 2008 do Conselho Directivo da Administração Regional de Saúde do Alentejo, I. P., e despacho de 21 de Dezembro de 2007 do Sr. Coordenador Sub-Regional da Sub-Região de Saúde de Beja:
 
-Francisco Alberto Dias Rosa Costa - ratificada a celebração de contrato de trabalho a termo resolutivo certo, pelo período de um ano, ao abrigo do artigo 18º-A de Estatuto do SNS, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006) de 15 de Janeiro, com a alteração introduzida pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954) de 11 de Março, na redacção que lhe foi dada pelo [Decreto-Lei n.º 276-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685), de 31 de Julho, para o exercício de funções inerentes à categoria de Assistente Administrativo, nos Serviços de Âmbito Sub-Regional, da Sub-Região de Saúde de Beja, a partir de 26-12-2007.
+[nome] - ratificada a celebração de contrato de trabalho a termo resolutivo certo, pelo período de um ano, ao abrigo do artigo 18º-A de Estatuto do SNS, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006) de 15 de Janeiro, com a alteração introduzida pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954) de 11 de Março, na redacção que lhe foi dada pelo [Decreto-Lei n.º 276-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685), de 31 de Julho, para o exercício de funções inerentes à categoria de Assistente Administrativo, nos Serviços de Âmbito Sub-Regional, da Sub-Região de Saúde de Beja, a partir de 26-12-2007.
 
 (Isento de fiscalização prévia do T. C.)
 

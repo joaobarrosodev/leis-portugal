@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ Centro de Saúde de Pampilhosa da Serra:
 
 Autorizada a concessão do regime de horário acrescido, pelo período de seis meses, com início em 1 de Outubro de 2002, para a profissional a seguir designada:
 
-Cristina Isabel Murta Miguéns.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, pelo período de seis meses, com início em 2 de Outubro de 2002, para os profissionais a seguir designados:
 
-António Jorge Henriques Seco.
+[nome].
 
-José Dias Fernandes.
+[nome].
 
-João Carlos Ferreira Gouveia.
+[nome].
 
-Miguel Ângelo Olivença dos Santos.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38181-1951-323967
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38181-1951-323967
+  content_url: https://files.diariodarepublica.pt/1s/1951/02/03600/01620162.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:28:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2a33801df68c9571742668fe63e8b6842fb0efbe37a5bd61a5ee8277041da6c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:28:54Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38181
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/02/03600/01620162.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/02/03600/01620162.pdf)
+
+Tornando-se necessário obriar à insuficiência de moed metálica na colónia de Timor ;
+
+Ouvido o Governo da mesma colónia ;
+
+Tendo em vista o disposto no artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu § 2.º, por motivo de urgência ;
+
+Usando da faculdade conferida pelo artigo 28.º dor Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte :
+
+Artigo único. É autorizada a cunhagem de moeda divisionária no montante de 600:000 patacas, sendo 1.000:000 de moedas de prata de 50 avos, com o valor de 500:000 patacas, e 1.000:000 de moedas de alpaca de 10 avos, no valor de 100:000 patacas.
+
+§ 1.º As características destas moedas são as indicadas no artigo 2.º e seus parágrafos do Decreto n.º 87:091, de 9 de Outubro de 1948.
+
+§ 2.º E aplicável à presente emissão o estatuído nos artigos 3.º e 4.º do mencionado Decreto n.º 37:091.
+
+Publique-se e campra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Timor.
+
+Paços do Governo da República, 24 de Fevereiro de 1951. — Axróxio Óscar DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar —- Manuel Maria Sarmento Rodrigues.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1254,7 +1256,7 @@ Largura de Banda: Até 1000MHz (ligações classe D) - interna; até 2Mbps exter
 
 3.1 - Sistemas Operativos:
 
-Servidores em SCO Unixware System V, Microsoft Windows 2000 Server; postos de trabalho em Microsoft Windows 98SE, 2000 Professional e XP.
+Servidores em [nome] System V, Microsoft Windows 2000 Server; postos de trabalho em Microsoft Windows 98SE, 2000 Professional e XP.
 
 3.2 - Software de Suporte:
 
@@ -1262,7 +1264,7 @@ Sistemas de Gestão de Bases de Dados Relacionais em Informix e SQL Server.
 
 3.3 - Aplicações:
 
-Sistema Integrado de Gestão Municipal e Autárquica composta por módulos integráveis desenvolvidos em SAGA e utilizando interface gráfico Windows ou modo terminal emulado; módulos de controlo de pessoal, obras particulares em Informix SDK e Power Build, utilizando interface gráfico Windows; diversos pacotes de aplicativos de produtividade (Office, design, gestão de bibliotecas, etc.).
+Sistema Integrado de Gestão Municipal e Autárquica composta por módulos integráveis desenvolvidos em SAGA e utilizando interface gráfico Windows ou modo terminal emulado; módulos de controlo de pessoal, obras particulares em [nome], utilizando interface gráfico Windows; diversos pacotes de aplicativos de produtividade (Office, design, gestão de bibliotecas, etc.).
 
 5.2 - Atribuição de Acessos
 

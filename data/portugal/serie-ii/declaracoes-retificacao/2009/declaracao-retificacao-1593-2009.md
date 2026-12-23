@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexactidão o [Despacho n.º 13826/2009](https://dia
 
 onde se lê:
 
-«Subdirectora, Maria Teresa Mata Nazaré Godinho Gonçalves e Professor Titular José Manuel Mateus Costa Rodrigues»
+«Subdirectora, [nome] Titular [nome]»
 
 deve ler-se:
 
-«Subdirectora, Maria Teresa da Cruz da Mata Nazaré Godinho Gonçalves e Professor Titular José Manuel da Costa Mateus Data: Rodrigues».
+«Subdirectora, [nome] Titular [nome]: [nome]».
 
 24 de Junho de 2009. - A Directora, Maria José Monteiro Pires Soares.
 

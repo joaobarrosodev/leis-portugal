@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ A Lei Geral do Trabalho em Funções Públicas (doravante abreviadamente denomin
 
 7 de agosto prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho.
 
-Atendendo às especificidades dos serviços que a Freguesia da Falagueira-Venda Nova presta aos seus fregueses e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre a Junta de Freguesia da Falagueira-Venda Nova, representada pela Sr.ª Presidente da Junta, Ana Carla de Carvalho Venâncio, e o Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos, neste ato representado por Mário Henriques Santos, que outorga na qualidade de mandatário e membro do Secretariado Nacional e Pedro Manuel Dias Salvado, que outorga na qualidade de mandatário e dirigente sindical, conforme credenciais em anexo.
+Atendendo às especificidades dos serviços que a Freguesia da Falagueira-Venda Nova presta aos seus fregueses e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre a Junta de Freguesia da Falagueira-Venda Nova, representada pela Sr.ª Presidente da Junta, Ana Carla de Carvalho Venâncio, e o Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos, neste ato representado por [nome], que outorga na qualidade de mandatário e membro do Secretariado Nacional e [nome], que outorga na qualidade de mandatário e dirigente sindical, conforme credenciais em anexo.
 
 ### Capítulo I — Área, Âmbito e Vigência
 
@@ -543,13 +545,13 @@ Amadora, 12 de janeiro de 2016
 
 Pelo Empregador Público:
 
-A Presidente da Junta de Freguesia da Falagueira-Venda Nova, Ana Venâncio
+A Presidente da Junta de Freguesia da Falagueira-Venda Nova, [nome]
 
 Pela Associação Sindical:
 
-Mário Henriques Santos, na qualidade de mandatário e membro do Secretariado Nacional
+[nome], na qualidade de mandatário e membro do Secretariado Nacional
 
-Pedro Manuel Dias Salvado, na qualidade de mandatário e dirigente sindical
+[nome], na qualidade de mandatário e dirigente sindical
 
 Depositado em 17 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 113/2016, a fls. 19 do livro n.º 2.
 

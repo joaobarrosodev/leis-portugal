@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:119188364:por
 title: Declaração n.º 7/2019
 short_title: null
-summary: Eleição da Dr.ª Mariana Sofia Simões de Oliveira Paixão para vogal da Entidade das Contas e Financiamentos Políticos
+summary: Eleição da Dr.ª [nome] para vogal da Entidade das Contas e Financiamentos Políticos
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 7/2019
 
-Nos termos do artigo 6.º da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de janeiro, declara-se que, em sessão plenária realizada em 16 de janeiro de 2019, foi eleita pelo Plenário do Tribunal Constitucional a vogal da Entidade das Contas e Financiamentos Políticos, Dr.ª Mariana Sofia Simões de Oliveira Paixão.
+Nos termos do artigo 6.º da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de janeiro, declara-se que, em sessão plenária realizada em 16 de janeiro de 2019, foi eleita pelo Plenário do Tribunal Constitucional a vogal da Entidade das Contas e Financiamentos Políticos, Dr.ª [nome].
 
 29 de janeiro de 2019. - O Presidente, Manuel da Costa Andrade.
 

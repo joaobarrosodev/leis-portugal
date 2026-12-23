@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5244-1919-205421
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5244-1919-205421
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/05200/04110412.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:00:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 766c254743533513af5f8e211d45a076c0b64691f8313a131771b86b9683c0f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:00:04Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5244
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05200/04110412.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05200/04110412.pdf)
+
+Ao abrigo do diferentes diplomas, como sejam o de-creto com fôrça de lei do 17 de Abril de 1911, que criou a guarda cívica do Lourenço Marques, o decreto de 17 de Agosto de 1912, que regulamentou a secção da guarda fiscal da S. Tomé, o decreto n.º 58, de 24 de Julho de 1913, gne criou a guarda republicana do Lourenço Marques, q o decreto de 26 do Novembro do 1914, que orgaforam as praças da guarda fiscal servir nestas unidades com a condição expressa nos mesmos diplomas de voltarem à guarda fiscal da metrópole logo que deixem aqueles serviços, e ainda, segundo 0 que se acha estatuído nalguns daqueles diplomas, do regresso se efectuar nas condições em que da guarda fiscal tenham saido ou nas que legalmento tiverem adquirido nas colónias.
+
+Considerando quo se faz o provimento dos postos vagos na guarda fiscal da metrópole por meio de concurso de provas escritas e orais, e que no geral não são todos os classificados promovidos por falta de vaga, visto a classificação ser válida apenas até 31 de Dezembro do ano à que os concursos respeitarem ;
+
+Considerando, assim, não ser justo e muito menos equitativo que as praças da guarda fiscal que são promovidas nas colónias sem satisfazer aquelas condições venham prejudicar, com o pôsto que houverem adquirido, às que na metrópole se acham legalmente habilitadas ;
+
+Considerando, ainda, não ser nada vantajoso para o serviço que se acha cometido à guarda fiscal da meitró-, pole, antes polo contrário é prejudicial, que as praças de serviço nas colónias voltem à mesma guarda, porque. no geral vêem depauperadas pela influência do clima, e sem O vigor físico tam necessário para a boa execução dos serviços à mesma cometidos, contando-se, alêm disso, para cfeito de reforma na mesma guarda o tempo de servigo colonial com as suas percentagens : '
+
+Em nome da Nação, o Govêrno da República decrota, e cu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A nenhuma praça da guarda fiscal será permitido, depois da publicação deste decreto, ter passagem ao serviço colonial.
+
+Art. 2.º As praças da guarda fiscal quo, à data da publicação dêste decreto servirem nas colónias sex-lhes há aplicável a legislação pela qual foram prestar aquele serviço e no caso de haverem obtido algum pôsto no serviço colonial regressarão à guarda fiscal da metrópole com o pôsto efectivo com que dela houverem saído, e comsa graduação do que hajam adquirido nas colónias.
+
+Art. 3.º As praças graduadas de harmonia com o artigo antorior, para obterem o pôsto cfectivo o respectivos vencimentos, irio ao concurso que anualmente se roaliza na guarda fiscal, e so obtiverem classificação e pola sua altura não forem promovidas até 31 do Dezembro do ano a que os exames respeitarem serão promovidas naquela data sem prejuízo de outro classificado no mesmo concurso, ficando supranumerárias.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Dotremina-se portanto que todas as autoridades, a quem o conhecimento do presento decreto com fórca de lei pertencer, o cumpram o façam cumprir e guardar tam inteiramente como nelo se contêm.
+
+Os Ministros do todas as Repartições o façam publicar. Paços do Govêrno da República, 8 de Março de 1919.— Juão po Canto E CASTO SILVA ANTUNES —José . Relvas — Francisco Manuel Couceiro da Costa — António de Paiva Gomes — Antônio Maria de Freitas Soares — Tito Augusto de Morais—Júlio do Patrocinio Martins — José Carlos da Maia — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes. LDLDLDLDDESAD DOC

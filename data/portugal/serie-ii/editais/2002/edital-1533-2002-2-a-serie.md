@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 1533/2002 (2.ª série)
 
-Edital n.º 1533/2002 (2.ª série). - Para os devidos e legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 9 de Outubro de 2002, é dada sem efeito a suspensão da Dr.ª Conceição Cláudio, publicada no Diário da República, 2.ª série, n.º 247, de 25 de Outubro de 2002, edital n.º 1175/2002, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 1533/2002 (2.ª série). - Para os devidos e legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 9 de Outubro de 2002, é dada sem efeito a suspensão da Dr.ª [nome], publicada no Diário da República, 2.ª série, n.º 247, de 25 de Outubro de 2002, edital n.º 1175/2002, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 11 de Novembro de 2002. - O Bastonário, José Miguel Júdice.

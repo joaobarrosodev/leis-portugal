@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12111-1947-636223
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12111-1947-636223
+  content_url: https://files.diariodarepublica.pt/1s/1947/11/26300/11231123.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:44:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5aa898bd877069b8b8e1c9f8a7b6a4f75e3f11e91b85fbfb25b9bfb6fbfbc8b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:44:59Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12111
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/11/26300/11231123.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/11/26300/11231123.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do § 2.º do artigo 91.º da Carta Orgânica do Império Colonial Português, que sejam aplicados ao Estado da Índia e às colónias de Cabo Verde, Angola, Moçambique, Macau e Timor es programas para o ensino do curso geral dos liceus, publicados no suplemento ao Diário do Governo n.º 231, 1.º série, de 4 de Outubro de 1947, à fim de serem executados nos liceus em que vigora o novo plano de estudos e enquanto se não adoptam os que hão-de corresponder definitivamente ao referido plano.
+
+Para ser publicada no «Boletim Oficial» do Estado dt Índia e das colónias de Cabo Verde, “Angola, Moçambique, Macau e Timor.
+
+Ministério das Colônias, 12 de Novembro de 1947. — O Ministro das Colônias, Teófilo Duarte.

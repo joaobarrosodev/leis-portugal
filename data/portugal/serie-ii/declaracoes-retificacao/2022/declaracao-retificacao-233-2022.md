@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Por ter saído inexata a publicação no Diário da República, 2.ª série, n.º 34, de 17 de fevereiro de 2022, do [Aviso n.º 3277/2022](https://diariodarepublica.pt/dr/detalhe/aviso/3277-2022-179264237), relativamente ao índice, retifica-se que onde se lê:
 
-«Francisco Manuel Abelho Bolas, na categoria de especialista de informática grau 2 nível 1, com a remuneração mensal base ilíquida de 2.084,45(euro) (Dois mil e oitenta e quatro euros e quarenta e cinco cêntimos), situada entre o nível remuneratório 31 e 32 da Tabela Remuneratória Única, correspondente ao 1.º escalão, índice 470 do mapa II anexo ao [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de março.»
+«[nome], na categoria de especialista de informática grau 2 nível 1, com a remuneração mensal base ilíquida de 2.084,45(euro) (Dois mil e oitenta e quatro euros e quarenta e cinco cêntimos), situada entre o nível remuneratório 31 e 32 da Tabela Remuneratória Única, correspondente ao 1.º escalão, índice 470 do mapa II anexo ao [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de março.»
 
 deve ler-se:
 
-«Francisco Manuel Abelho Bolas, na categoria de especialista de informática grau 2, nível 1, com a remuneração mensal base ilíquida de 2 084,45 (euro) (dois mil e oitenta e quatro euros e quarenta e cinco cêntimos), situada entre o nível remuneratório 31 e 32 da tabela remuneratória única, correspondente ao 1.º escalão, índice 600, do mapa ii anexo ao [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de março.»
+«[nome], na categoria de especialista de informática grau 2, nível 1, com a remuneração mensal base ilíquida de 2 084,45 (euro) (dois mil e oitenta e quatro euros e quarenta e cinco cêntimos), situada entre o nível remuneratório 31 e 32 da tabela remuneratória única, correspondente ao 1.º escalão, índice 600, do mapa ii anexo ao [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de março.»
 
 17/02/2022. - O Diretor-Geral, João Castel-Branco Goulão.
 

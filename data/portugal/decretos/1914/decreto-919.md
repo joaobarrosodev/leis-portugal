@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/919-1914-490894
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/919-1914-490894
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/17900/09070908.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:35:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d01aebaa4c9bd3313de9cf37a70c82f1f658be48988edeced906c1deefd827a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:35:11Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 919
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/17900/09070908.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/17900/09070908.pdf)
+
+Não se tendo podido efectuar a eleição da Câmara Municipal do concelho de Penacova e do competente procurador à Junta Geral do distrito de Coimbra, ná assemblea de -S. Pedro de Alva, mandada repetir, por decreto de 5 de Junho último, no dia 28 de Setembro, em virtude de ao acto não terem comparecido eleitores: hei por bem, sob proposta do Ministro: do Interior, e.no uso da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar nova época para a realização do dito-acto eleitoral na aludida assemblea de S. Pedro de Alva, para o que é fixado o dia 25 do corrente mês -de Outubro.
+
+O Presidente do Ministério ê Ministro do Interior asim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e publicado em 2 de Outubro de 1914.==Manuel de Arraga== Bernardino Machado.

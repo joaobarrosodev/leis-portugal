@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 411/2011
 
-No aviso (extracto) n.º 1816/2011, publicado no Diário da República, 2.ª série, n.º 12, de 18 de Janeiro, onde, por lapso, se lê «1.º Carlos Manuel Antunes Pimenta - 17,65 Valores» deve ler-se «Carlos Manuel Rodrigues Pimenta - 17,65 valores».
+No aviso (extracto) n.º 1816/2011, publicado no Diário da República, 2.ª série, n.º 12, de 18 de Janeiro, onde, por lapso, se lê «1.º [nome] - 17,65 Valores» deve ler-se «[nome] - 17,65 valores».
 
 20 de Janeiro de 2011. - O Presidente da Câmara, José Lopes Gonçalves Barbosa.
 

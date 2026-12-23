@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1123319556:por
 title: Regulamento n.º 552/2026
 short_title: null
-summary: Estabelece as regras para atribuição do «Prémio Mestre José Rodrigues» ― Vertente Académica/Investigação.
+summary: Estabelece as regras para atribuição do «Prémio Mestre [nome]» ― Vertente Académica/Investigação.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,21 +97,21 @@ validation:
 
 # Regulamento n.º 552/2026
 
-Regulamento “Prémio Mestre José Rodrigues” - Vertente Académica/Investigação
+Regulamento “Prémio Mestre [nome]” - Vertente Académica/Investigação
 
-Eduardo Manuel Dobrões Tavares, Presidente da Câmara Municipal de Alfândega da Fé, torna público, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que a Assembleia Municipal, em sessão ordinária de 25 de abril de 2026, sob proposta da Câmara Municipal, aprovada em reunião realizada no dia 13 de abril de 2026, deliberou aprovar o Regulamento “Prémio Mestre José Rodrigues” - Vertente Académica/Investigação, nos termos e para os efeitos do disposto no artigo 139.º do Código do Procedimento Administrativo, o qual entra em vigor no dia seguinte ao da sua publicação no Diário da República, sem prejuízo de tal publicação ser igualmente feita na Internet no sitio institucional do Município.
+Eduardo Manuel Dobrões Tavares, Presidente da Câmara Municipal de Alfândega da Fé, torna público, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que a Assembleia Municipal, em sessão ordinária de 25 de abril de 2026, sob proposta da Câmara Municipal, aprovada em reunião realizada no dia 13 de abril de 2026, deliberou aprovar o Regulamento “Prémio Mestre [nome]” - Vertente Académica/Investigação, nos termos e para os efeitos do disposto no artigo 139.º do Código do Procedimento Administrativo, o qual entra em vigor no dia seguinte ao da sua publicação no Diário da República, sem prejuízo de tal publicação ser igualmente feita na Internet no sitio institucional do Município.
 
 30 de abril de 2026. - O Presidente da Câmara Municipal de Alfândega da Fé, Eduardo Manuel Dobrões Tavares.
 
 Preâmbulo
 
-A vinte e três de abril de dois mil e vinte e cinco foi celebrado um Acordo de Cooperação entre o Município de Alfândega da Fé e a Universidade Aberta (UAb) para a criação do Polo de Cultura e Ciência de Alfândega da Fé. Este acordo teve como objetivo estabelecer um quadro de colaboração para a criação do Polo de Cultura e Ciência em Alfândega da Fé, visando a promoção da educação, da cultura e da investigação, fomentando, assim, o acesso ao conhecimento e promovendo a investigação e o desenvolvimento local e regional. Este Polo de Cultura e Ciência tem como cátedra o Mestre José Rodrigues. Neste sentido foi elaborado um Plano de Ação Bienal para o Polo de Cultura e Ciência, em articulação com a Universidade Aberta e com o Município de Alfândega da Fé, no qual surge a ação “Prémio Mestre José Rodrigues - Vertente Académica, com o objetivo de Incentivar a produção de conhecimento científico e académico sobre o território de Alfândega da Fé e/ou vida e obra do Mestre José Rodrigues.
+A vinte e três de abril de dois mil e vinte e cinco foi celebrado um Acordo de Cooperação entre o Município de Alfândega da Fé e a Universidade Aberta (UAb) para a criação do Polo de Cultura e Ciência de Alfândega da Fé. Este acordo teve como objetivo estabelecer um quadro de colaboração para a criação do Polo de Cultura e Ciência em Alfândega da Fé, visando a promoção da educação, da cultura e da investigação, fomentando, assim, o acesso ao conhecimento e promovendo a investigação e o desenvolvimento local e regional. Este Polo de Cultura e Ciência tem como cátedra o Mestre [nome]. Neste sentido foi elaborado um Plano de Ação Bienal para o Polo de Cultura e Ciência, em articulação com a Universidade Aberta e com o Município de Alfândega da Fé, no qual surge a ação “Prémio Mestre [nome] - Vertente Académica, com o objetivo de Incentivar a produção de conhecimento científico e académico sobre o território de Alfândega da Fé e/ou vida e obra do Mestre [nome].
 
-No uso do poder regulamentar conferido às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa; artigos 135.º a 142.º do Código do Procedimento Administrativo, artigos 25.º n.º 1, alínea g) e n.º 2, alínea k) do artigo 33.º, ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, procedeu-se à elaboração do Projeto de Regulamento “Prémio Mestre José Rodrigues - Vertente Académica/Investigação”, que a Assembleia Municipal, em sessão realizada a 25/04/2026, aprovou, nos termos da alínea g), do n.º 1 do art. 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+No uso do poder regulamentar conferido às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa; artigos 135.º a 142.º do Código do Procedimento Administrativo, artigos 25.º n.º 1, alínea g) e n.º 2, alínea k) do artigo 33.º, ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, procedeu-se à elaboração do Projeto de Regulamento “Prémio Mestre [nome] - Vertente Académica/Investigação”, que a Assembleia Municipal, em sessão realizada a 25/04/2026, aprovou, nos termos da alínea g), do n.º 1 do art. 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 ###### Artigo 1.º — Âmbito
 
-O Prémio a que se refere o presente Regulamento tem a designação de “Prémio Mestre José Rodrigues - Vertente Académica/Investigação”, adiante designado apenas por “Prémio”, sendo promovido pelo Município de Alfândega da Fé.
+O Prémio a que se refere o presente Regulamento tem a designação de “Prémio Mestre [nome] - Vertente Académica/Investigação”, adiante designado apenas por “Prémio”, sendo promovido pelo Município de Alfândega da Fé.
 
 ###### Artigo 2.º — Objeto e Objetivos
 
@@ -149,7 +151,7 @@ c) Antigos estudantes, desde que o trabalho tenha sido desenvolvido no âmbito a
 
 Os trabalhos a apresentar devem obedecer, cumulativamente, às seguintes condições:
 
-a) Incidir sobre temáticas relacionadas direta ou indiretamente com o concelho de Alfândega da Fé, ou com a vida, obra e legado do Mestre José Rodrigues;
+a) Incidir sobre temáticas relacionadas direta ou indiretamente com o concelho de Alfândega da Fé, ou com a vida, obra e legado do Mestre [nome];
 
 b) Serem inéditos ou resultarem de trabalhos académicos desenvolvidos nos dois anos anteriores ao término do concurso;
 
@@ -229,7 +231,7 @@ e) O Júri reúne sempre que necessário, presencialmente, na Sala de Pesquisa, 
 
 Os trabalhos serão avaliados de acordo com os seguintes critérios:
 
-a) Relevância científica e relação com o território e/ou vida e obra do Mestre José Rodrigues - 40 %;
+a) Relevância científica e relação com o território e/ou vida e obra do Mestre [nome] - 40 %;
 
 b) Qualidade metodológica e rigor académico - 30 %;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 992/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 26 de Abril de 2001:
 
-Isabel Maria Folhas Ferreira Rodrigues e Vera Cristina Ribeiro Folhinha Martins, técnicas profissionais de 1.ª classe - nomeadas, precedendo concurso público, técnicas profissionais principais da carreira de secretária de serviços de saúde do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], técnicas profissionais de 1.ª classe - nomeadas, precedendo concurso público, técnicas profissionais principais da carreira de secretária de serviços de saúde do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
-Pedro Leopoldo da Rocha Barros Coelho, técnico de 1.ª classe de cardiopneumologia da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado, precedendo concurso público, técnico principal de cardiopneumologia, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], técnico de 1.ª classe de cardiopneumologia da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado, precedendo concurso público, técnico principal de cardiopneumologia, com exoneração das actuais funções à data de aceitação do novo lugar.
 
 (Isenta de visto do Tribunal de Contas.)
 

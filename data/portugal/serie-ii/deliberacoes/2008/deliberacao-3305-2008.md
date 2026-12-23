@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 3305/2008
 
-Por deliberação do Conselho de Administração de 16 de Janeiro de 2007 (divulgada pela Circular Informativa n.º 11 de 18 de Janeiro de 2007) foi nomeada a composição do Gabinete de Auditoria e Codificação Clínica que é coordenado pela Dra. Helena Maria Quental Fernandes do Vale;
+Por deliberação do Conselho de Administração de 16 de Janeiro de 2007 (divulgada pela Circular Informativa n.º 11 de 18 de Janeiro de 2007) foi nomeada a composição do Gabinete de Auditoria e Codificação Clínica que é coordenado pela Dra. [nome];
 
 O Gabinete de Auditoria e Codificação Clínica é um órgão de apoio técnico, previsto no artigo 26.º do Regulamento Interno, ao qual compete desenvolver as tarefas também aí previstas e que se assumem de particular relevo quer em termos de qualificação da produção do hospital, com elevado impacto ao nível de financiamento associado ao mesmo, quer atendendo ao trabalho a desenvolver no âmbito do processo de acreditação da Joint Commission International (JCI), nomeadamente no que respeita aos procedimentos de revisão do processo clínico tendo sido nomeado, também pelo Conselho de Administração, em 16 de Janeiro de 2007, o Grupo Coordenador de Revisão dos Processos Clínicos, divulgado pela Circular Informativa n.º 12, de 18 de Janeiro de 2007;
 
@@ -93,7 +95,7 @@ Assim e considerando a necessidade de, crescentemente, garantir as condições p
 
 2 - O equipamento informático que suporta a base de dados dos Grupo GDH's será deslocado para o gabinete referido no número anterior com efeitos imediatos, sendo acrescentado, se para isso houver necessidade, o mobiliário administrativo e outros apoios logísticos;
 
-3 - O apoio administrativo até ao arranque do processo de revisão dos processos clínicos será, a tempo parcial, concretamente, todos os dias, no período da manhã e será prestado pela assistente administrativa Paula Cristina da Silva Santos e Campos, que cumprirá o período da tarde no Serviço de Gestão de Doentes, cabendo às duas responsáveis (respectivamente, Dra. Helena Maria Quental Fernandes do Vale e Eng.ª Maria Alexandra Liz Cardoso Tomás Borges) coordenar o respectivo desempenho da funcionária em causa.
+3 - O apoio administrativo até ao arranque do processo de revisão dos processos clínicos será, a tempo parcial, concretamente, todos os dias, no período da manhã e será prestado pela assistente administrativa [nome], que cumprirá o período da tarde no Serviço de Gestão de Doentes, cabendo às duas responsáveis (respectivamente, Dra. [nome].ª [nome]) coordenar o respectivo desempenho da funcionária em causa.
 
 4 - O disposto no número anterior não prejudica o apoio, pontual, do secretariado das comissões técnicas.
 
@@ -119,6 +121,6 @@ i) Do mesmo modo, as alterações que venham a ocorrer no sistema de informaçã
 
 j) A validação ou correcção das facturas ao SNS ou outras entidades, relacionadas com a classificação em GDH - independentemente da origem do erro - serão analisadas pelo Gabinete de Auditoria e Codificação Clínica e comunicadas ao Serviço de Gestão de Doentes a quem compete a exportação de elementos para facturação.
 
-6 - Atenta a necessidade de coordenar os referidos serviços afins e a gestão corrente dos mesmos, a coordenação do Gabinete de Auditoria e Codificação Clínica passa para a responsabilidade do Administrador Executivo, Dr. Licínio Oliveira de Carvalho, alterando-se, em conformidade, a deliberação do Conselho de Administração de 9 de Janeiro de 2007, divulgada pela Circular Informativa n.º 16 de 25 de Janeiro de 2007.
+6 - Atenta a necessidade de coordenar os referidos serviços afins e a gestão corrente dos mesmos, a coordenação do Gabinete de Auditoria e Codificação Clínica passa para a responsabilidade do Administrador Executivo, Dr. [nome], alterando-se, em conformidade, a deliberação do Conselho de Administração de 9 de Janeiro de 2007, divulgada pela Circular Informativa n.º 16 de 25 de Janeiro de 2007.
 
 4 de Dezembro de 2008. - O Administrador, Licínio Oliveira de Carvalho.

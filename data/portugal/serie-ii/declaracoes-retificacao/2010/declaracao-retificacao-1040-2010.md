@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ Onde, por lapso, se lê «[Decreto-Lei n.º 432/91](https://diariodarepublica.pt
 
 Celebrada em 19 de Março de 2010 em duas vias, ficando cada um dos outorgantes com uma delas em seu poder.
 
-20 de Maio de 2010. - Pelo Primeiro Outorgante, o Vice-Presidente da Câmara Municipal de Ponte de Sor, Hugo Luís Pereira Hilário. - Pelo Segundo Outorgante, o Presidente da Direcção do Eléctrico Futebol Clube, Américo Pereira.
+20 de Maio de 2010. - Pelo Primeiro Outorgante, o Vice-Presidente da Câmara Municipal de Ponte de Sor, [nome]. - Pelo Segundo Outorgante, o Presidente da Direcção do Eléctrico Futebol Clube, [nome].
 
 203286757

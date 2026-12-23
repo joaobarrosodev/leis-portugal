@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Portaria n.º 855/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-MAJ QTS (01959768) António Manuel Ilhéu Nobre - passagem à situação de reserva nos termos da alínea a) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 12 de Outubro de 2005. Fica com a remuneração mensal de Euro 2477,30. Conta 45 anos, 1 mês e 24 dias de serviço, nos termos do artigo 45.º do EMFAR.
+MAJ QTS ([número]) [nome] - passagem à situação de reserva nos termos da alínea a) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 12 de Outubro de 2005. Fica com a remuneração mensal de Euro 2477,30. Conta 45 anos, 1 mês e 24 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 20 de Março de 2006. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director, Joaquim Formeiro Monteiro, major-general.

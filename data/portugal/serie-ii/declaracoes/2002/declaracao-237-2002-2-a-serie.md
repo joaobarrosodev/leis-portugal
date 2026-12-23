@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Declaração n.º 237/2002 (2.ª série)
 
-Declaração n.º 237/2002 (2.ª série). - Declara-se que fica sem efeito a inclusão de António José Pereira Calixto, major n.º 51217011, do Estado-Maior do Exército, no Diário da República, 2.ª série, n.º 273, de 26 de Novembro de 1990, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 237/2002 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], major n.º [número], do Estado-Maior do Exército, no Diário da República, 2.ª série, n.º 273, de 26 de Novembro de 1990, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de António Alves Marques Júnior, major n.º 2319567, do Estado-Maior do Exército, no Diário da República, 2.ª série, n.º 278, de 27 de Novembro de 1993, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], major n.º [número], do Estado-Maior do Exército, no Diário da República, 2.ª série, n.º 278, de 27 de Novembro de 1993, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 18 de Julho de 2002. - O Presidente do Conselho de Administração, Alexandre Manuel de Pinho Sobral Torres.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6830-1920-346768
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6830-1920-346768
+  content_url: https://files.diariodarepublica.pt/1s/1920/08/15800/09790980.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:52:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 923a7c814c6351aa190a07a93805dd1eea0fc61ec51d0facf44f13af29bf50a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:52:30Z'
+  checked_at: '2026-12-23T14:46:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6830
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/15800/09790980.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/15800/09790980.pdf)
+
+Havendo inconvenientes para a navegação e serviço dos portos artificiais que dentro dêles se empreguem rêdes ou outros aparelhos. de pesca. que embaracem ou possam prejudicar a navegação e serviço;
+
+Tendo ouvido as estações competentes e usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919: |
+
+Hei por bem, sob proposta dos Ministros das Finanças, da Marinha e do Comércio, decretar o seguinte:
+
+Artigo 1.º Nos portos artificiais e nas docas é proibida a pesca por meio de rêdes ou de quaisquer aparelhos que dalgum modo possam prejudicar a navegação e os fundeadouros, as obras de arte ou as necessidades o interêsses das indústrias exploradoras. '
+
+Art. 2.º As capitanias dos portos comunicarão em edi-A a = ras o
+
+- NS a tris a lista dos aparelhos permitidos nos respectivos portos artificiais e docas, bom como o modo por que devemser manobrados, e todas as demais indicações que a êste spei julguem convenientes. "o e e fnico. Os Cditais acima referidos deverão ser precedidos das propostas respectivas, que subirão pelas estavãos competentes até à sanção ministerial.
+
+Art. 3.º As transgressões serão punidas com multa de 53 a 1005, conforme a importância dos aparelhos emprer;ados e capturas feitas, e apreensão de toda a pescaria encontrada a bordo e nas rêdos, dando o. produto dela, vendida em hasta pública, entrada na Caixa de, Protecção nu Pescadores Inválidos. J9m caso de reincidência ou de resistência, será a pena agravada com prisão disciplinar, que se poderá estender a todos os tripulantes; e, quando Ftouver manifesta desobediência. ou agravantes de importância, os delinghentos responderão perante o Tribunal. Marítimo Comerciul, que lhes aplicará a pena de transgressão e do delito, ficando para êsto cfeito em depósito o produto da venda da pescaria apreendida. o
+
+Art. 4.º São conservadas todas as disposições já existentes nos regulamentos especiais dos portos artificiais e docas. |
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Paços do -Govêrno da República, 17 de Agosto de 1920.— ANTÔNIO JOSÉ DE ALMEIDA — Inocêncio Camacho * Rodrigues — Ricardo Pais Gomes — Francisco Gonçalves Velhinho Correia.

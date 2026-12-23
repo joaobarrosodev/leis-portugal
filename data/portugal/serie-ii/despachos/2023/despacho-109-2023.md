@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205691024:por
 title: Despacho n.º 109/2023
 short_title: null
-summary: Promoção ao posto de Furriel do Segundo-Furriel 05035218, Leonardo Henrique Martins Correia
+summary: Promoção ao posto de Furriel do Segundo-Furriel [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

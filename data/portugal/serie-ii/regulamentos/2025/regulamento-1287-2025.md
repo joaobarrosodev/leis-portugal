@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,19 +159,19 @@ O Regulamento de Utilização e Funcionamento das Instalações Desportivas Muni
 
 4 - Para efeitos de aplicação do presente regulamento são consideradas instalações desportivas do Município do Seixal, os seguintes equipamentos:
 
-a) Complexo Municipal de Atletismo Carla Sacramento;
+a) Complexo Municipal de Atletismo [nome];
 
 b) Estádio Municipal do Bravo;
 
 c) Parque Desportivo Municipal da Verdizela;
 
-d) Pavilhão Desportivo Escolar Alfredo dos Reis Silveira;
+d) Pavilhão Desportivo Escolar [nome];
 
-e) Pavilhão Desportivo Escolar António Augusto Louro;
+e) Pavilhão Desportivo Escolar [nome];
 
-f) Pavilhão Desportivo Escolar Manuel Cargaleiro;
+f) Pavilhão Desportivo Escolar [nome];
 
-g) Pavilhão Desportivo Escolar Pedro Eanes Lobato;
+g) Pavilhão Desportivo Escolar [nome];
 
 h) Pavilhão Municipal do Alto do Moinho;
 

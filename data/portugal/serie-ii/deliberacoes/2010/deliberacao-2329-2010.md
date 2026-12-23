@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -852,11 +854,11 @@ O presente Regulamento poderá ser revisto pelo Conselho Executivo do ACES, quan
 
 O presente Regulamento entra em vigor no primeiro dia útil do mês seguinte ao da sua publicação.
 
-A Directora Executiva - Dr.ª Maria Margarida Vale.
+A Directora Executiva - Dr.ª [nome].
 
-A Presidente do Conselho Clínico - Dr.ª Adelaide Laranjeira.
+A Presidente do Conselho Clínico - Dr.ª [nome].
 
-A Presidente do Conselho da Comunidade - Dr.ª Sandra Pereira.
+A Presidente do Conselho da Comunidade - Dr.ª [nome].
 
 ## ANEXO I — [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/12/241000000/6070860715.pdf)
 

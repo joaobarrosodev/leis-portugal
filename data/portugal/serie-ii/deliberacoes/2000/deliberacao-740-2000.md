@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,4 +90,4 @@ A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comerci
 
 Assim, a pedido da sociedade Home Products de Portugal, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Centrum, comprimidos revestidos, em embalagens de 20 comprimidos, consubstanciada na autorização com o registo n.º 8573634, e anular o respectivo registo no INFARMED.
 
-19 de Maio de 2000. - O Conselho de Administração: Presidente, Miguel Andrade. - Vice-Presidentes: Rogério Gaspar - Vasco Maria. - Vogais: C. Laranjeira Henriques - Rosário Sobral.
+19 de Maio de 2000. - O Conselho de Administração: Presidente, [nome]. - Vice-Presidentes: [nome] - [nome]. - Vogais: [nome] - [nome].

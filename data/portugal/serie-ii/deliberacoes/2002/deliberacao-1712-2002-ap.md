@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1712/2002 - AP. - Por deliberação do conselho de administração de 10 de Julho de 2002:
 
-Licenciada Dora Raquel da Costa Pinho - nomeada definitivamente técnica de 2.ª classe para o quadro dos serviços centrais da Administração Regional de Saúde do Norte, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, com efeitos a partir do dia 1 de Outubro de 2001.
+Licenciada [nome] - nomeada definitivamente técnica de 2.ª classe para o quadro dos serviços centrais da Administração Regional de Saúde do Norte, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, com efeitos a partir do dia 1 de Outubro de 2001.
 
 10 de Julho de 2002. - Pelo Conselho de Administração, o Vogal, Serafim Rebelo.

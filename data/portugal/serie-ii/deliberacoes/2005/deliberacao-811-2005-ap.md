@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 811/2005 - AP. - Por deliberação de 27 de Janeiro de 2005 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Pedro Miguel dos Santos Mendes, enfermeiro graduado do quadro de pessoal do Hospital de Santo André, S. A. - Leiria, em comissão de de serviço extraordinária no Hospital do Litoral Alentejano - autorizado a acumular o exercício de funções privadas. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro graduado do quadro de pessoal do Hospital de Santo André, S. A. - Leiria, em comissão de de serviço extraordinária no Hospital do Litoral Alentejano - autorizado a acumular o exercício de funções privadas. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Fevereiro de 2005. - O Presidente da Comissão Instaladora, Luís Duarte.

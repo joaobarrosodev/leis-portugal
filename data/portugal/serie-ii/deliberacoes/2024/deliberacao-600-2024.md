@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,29 +98,29 @@ O Conselho Diretivo delibera renovar a comissão de serviço dos licenciados aba
 
 | Cargo de direção intermédia de 1.º grau | Dirigente | Data de produção<br>de efeitos |
 | --- | --- | --- |
-| Diretora de Centro do Centro de Emprego e Formação Profissional de Santarém | Conceição Isabel Eugénio da Silva Duarte | 08-02-2024 |
-| Diretora de Serviços da Direção de Serviços de Emprego e Formação Profissional da Delegação Regional de Lisboa e Vale do Tejo | Maria Alice Coelho da Cunha Brandão | 05-02-2024 |
-| Diretora de Centro do Centro de Emprego e Formação Profissional da Amadora | Ana Luísa Bebiano Ferreira e Silva | 05-02-2024 |
-| Diretor de Centro do Centro de Emprego e Formação Profissional do Médio Tejo | Samuel dos Santos Pereira | 08-02-2024 |
-| Diretora de Centro do Centro de Emprego de Loures - Odivelas | Susana Marta Gadelha Nunes Marques | 05-02-2024 |
-| Diretor de Centro do Centro de Emprego de Almada | Vitor Manuel dos Santos Castanheira | 05-02-2024 |
-| Diretor de Centro do Centro de Emprego e Formação Profissional de Setúbal | José Paulo Borda d’Água Meneses Luis | 05-02-2024 |
-| Diretor de Centro do Centro de Emprego e Formação Profissional de Seixal | Carla Alexandra dos Santos Filipe | 05-02-2024 |
-| Diretor de Centro do Centro de Emprego e Formação Profissional de Lisboa | José Manuel Bento Vitorino | 05-03-2024 |
-| Diretor de Centro do Centro de Emprego e Formação Profissional de Sintra | Hugo Martins Marques Aleixo | 05-03-2024 |
-| Diretor de Centro do Centro de Emprego de Torres Vedras | Carlos Fernando Araújo Pinto | 15-04-2024 |
-| Diretora de Centro do Centro de Emprego de Cascais | Maria Manuela da Graça Tinoco de FariaCecília dos Santos | 01-04-2024 |
-| Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Médio Tejo | Lucília Sanjuan Antunes Fernandes | 02-04-2024 |
-| Diretor de Centro do Centro de Formação e Reabilitação Profissional de Alcoitão | José Manuel Fraga Viegas dos Santos | 01-04-2024 |
-| Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Médio Tejo | Maria da Luz Amante Ferreira | 09-04-2024 |
-| Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Seixal | Ana Raquel dos Anjos Luís Galhardo | 09-04-2024 |
-| Diretor de Centro do Centro de Emprego do Sul Tejo | Maria do Carmo Guia Manuel Oliveira | 05-02-2024 |
+| Diretora de Centro do Centro de Emprego e Formação Profissional de Santarém | [nome] | 08-02-2024 |
+| Diretora de Serviços da Direção de Serviços de Emprego e Formação Profissional da Delegação Regional de Lisboa e Vale do Tejo | [nome] | 05-02-2024 |
+| Diretora de Centro do Centro de Emprego e Formação Profissional da Amadora | [nome] | 05-02-2024 |
+| Diretor de Centro do Centro de Emprego e Formação Profissional do Médio Tejo | [nome] | 08-02-2024 |
+| Diretora de Centro do Centro de Emprego de Loures - Odivelas | [nome] | 05-02-2024 |
+| Diretor de Centro do Centro de Emprego de Almada | [nome] | 05-02-2024 |
+| Diretor de Centro do Centro de Emprego e Formação Profissional de Setúbal | [nome] | 05-02-2024 |
+| Diretor de Centro do Centro de Emprego e Formação Profissional de Seixal | [nome] | 05-02-2024 |
+| Diretor de Centro do Centro de Emprego e Formação Profissional de Lisboa | [nome] | 05-03-2024 |
+| Diretor de Centro do Centro de Emprego e Formação Profissional de Sintra | [nome] | 05-03-2024 |
+| Diretor de Centro do Centro de Emprego de Torres Vedras | [nome] | 15-04-2024 |
+| Diretora de Centro do Centro de Emprego de Cascais | [nome] | 01-04-2024 |
+| Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Médio Tejo | [nome] | 02-04-2024 |
+| Diretor de Centro do Centro de Formação e Reabilitação Profissional de Alcoitão | [nome] | 01-04-2024 |
+| Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Médio Tejo | [nome] | 09-04-2024 |
+| Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Seixal | [nome] | 09-04-2024 |
+| Diretor de Centro do Centro de Emprego do Sul Tejo | [nome] | 05-02-2024 |
 
 | Cargo de direção intermédia de 2.º grau | Dirigente | Data de produção<br>de efeitos |
 | --- | --- | --- |
-| Coordenadora de Núcleo do Núcleo de Apoio Técnico e Relações Externas da Direção de Serviços de Planeamento, Gestão e Controlo, dos Serviços de Coordenação da Delegação Regional de Lisboa e Vale do Tejo | Cláudia Mota de Oliveira Gardete Correia | 12-03-2024 |
-| Coordenador de Núcleo do Núcleo de Gestão da Qualificação do Centro de Emprego e Formação Profissional de Amadora | Fernando Paulo Ribeiro Barata | 26-03-2024 |
-| Coordenadora de Núcleo do Núcleo de Gestão de Projetos Comunitários dos Serviços de Coordenação da Delegação Regional de Lisboa e Vale do Tejo | Diana Maria Correia de Almeida Silva | 05-03-2024 |
+| Coordenadora de Núcleo do Núcleo de Apoio Técnico e Relações Externas da Direção de Serviços de Planeamento, Gestão e Controlo, dos Serviços de Coordenação da Delegação Regional de Lisboa e Vale do Tejo | [nome] | 12-03-2024 |
+| Coordenador de Núcleo do Núcleo de Gestão da Qualificação do Centro de Emprego e Formação Profissional de Amadora | [nome] | 26-03-2024 |
+| Coordenadora de Núcleo do Núcleo de Gestão de Projetos Comunitários dos Serviços de Coordenação da Delegação Regional de Lisboa e Vale do Tejo | [nome] | 05-03-2024 |
 
 2024-04-09. - A Diretora de Serviços de Pessoal, Marina Alexandra de Almeida Rana.
 

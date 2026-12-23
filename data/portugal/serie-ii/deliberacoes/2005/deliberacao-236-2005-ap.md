@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,62 +92,62 @@ Deliberação n.º 236/2005 - AP. - Por deliberação do conselho de administra�
 
 Coordenadores da unidade de apoio à comunidade e de enfermagem:
 
-Licenciada Carla Maria Morais Ferraz - Centro de Saúde de Aldoar.
+Licenciada [nome] - Centro de Saúde de Aldoar.
 
-Licenciada Maria de Fátima Sá Pereira - Centro de Saúde de Arcozelo e Boa Nova.
+Licenciada [nome] - Centro de Saúde de Arcozelo e Boa Nova.
 
-Licenciada Ângela Maria Monteiro Dias Araújo Oliveira - Centro de Saúde de Campanhã.
+Licenciada [nome] - Centro de Saúde de Campanhã.
 
-Licenciada Celeste Maria Garcia Magalhães Meireles Pinto - Centro de Saúde dos Carvalhos.
+Licenciada [nome] - Centro de Saúde dos Carvalhos.
 
-Licenciada Carolina Maria Cardoso Carvalhosa Oliveira - Centro de Saúde de Carvalhosa e Foz do Douro.
+Licenciada [nome] - Centro de Saúde de Carvalhosa e Foz do Douro.
 
-Licenciado Jorge Manuel Gomes Portela - Centro de Saúde de Castelo da Maia.
+Licenciado [nome] - Centro de Saúde de Castelo da Maia.
 
-Licenciada Isabel Maria Bulha Almeida Rocha - Centro de Saúde de Felgueiras.
+Licenciada [nome] - Centro de Saúde de Felgueiras.
 
-Licenciada Maria Manuela Neves Morais Silva Mendes - Centro de Saúde de Gondomar e Foz do Sousa.
+Licenciada [nome] - Centro de Saúde de Gondomar e Foz do Sousa.
 
-Licenciada Fernanda Maria Madureira Baião - Centro de Saúde do Marco de Canaveses.
+Licenciada [nome] - Centro de Saúde do Marco de Canaveses.
 
-Licenciada Cassilda Maria Antunes Gomes - Centro de Saúde de Negrelos.
+Licenciada [nome] - Centro de Saúde de Negrelos.
 
-Licenciada Maria Lúcia Fernandes Cardeal Coelho - Centro de Saúde de Paços de Ferreira.
+Licenciada [nome] - Centro de Saúde de Paços de Ferreira.
 
-Licenciada Isabel Maria Rijo Correia Pinto - Centro de Saúde de Paranhos.
+Licenciada [nome] - Centro de Saúde de Paranhos.
 
-Licenciada Fernanda da Silva Oliveira - Centro de Saúde de Penafiel e Termas de São Vicente.
+Licenciada [nome] - Centro de Saúde de Penafiel e Termas de São Vicente.
 
-Licenciada Maribel Santos Fernandes - Centro de Saúde de Rio Tinto e São Pedro da Cova.
+Licenciada [nome] - Centro de Saúde de Rio Tinto e São Pedro da Cova.
 
-Licenciada Maria Celeste Costa Pinto - Centro de Saúde de Santo Tirso.
+Licenciada [nome] - Centro de Saúde de Santo Tirso.
 
-Licenciada Luz do Céu Silva Magalhães Rodrigues - Centro de Saúde de Soares dos Reis e Oliveira do Douro.
+Licenciada [nome] - Centro de Saúde de Soares dos Reis e Oliveira do Douro.
 
-Licenciada Maria do Céu Costa da Silva - Centro de Saúde da Trofa.
+Licenciada [nome] - Centro de Saúde da Trofa.
 
-Licenciada Maria Norberta Teixeira Morais Sousa - Centro de Saúde de Valongo e Ermesinde.
+Licenciada [nome] - Centro de Saúde de Valongo e Ermesinde.
 
-Licenciado Germano Rodrigues Couto - Centro de Saúde de Vila do Conde e Modivas.
+Licenciado [nome] - Centro de Saúde de Vila do Conde e Modivas.
 
 Coordenadores da unidade de gestão administrativa:
 
-Licenciada Maria José Dias Cerqueira - Centro de Saúde de Amarante.
+Licenciada [nome] - Centro de Saúde de Amarante.
 
-Licenciado José Miguel Pereira Gomes - Centro de Saúde de Campanhã.
+Licenciado [nome] - Centro de Saúde de Campanhã.
 
-Licenciada Lurdes Conceição dos Santos Sousa Pinto - Centro de Saúde de Castelo da Maia.
+Licenciada [nome] - Centro de Saúde de Castelo da Maia.
 
-Licenciada Andreia Susana de Melo Rodrigues Pacheco Fernandes - Centro de Saúde de Gondomar e Foz do Sousa.
+Licenciada [nome] - Centro de Saúde de Gondomar e Foz do Sousa.
 
-Licenciada Maria Manuela Alves Barbosa - Centro de Saúde de Paredes e Rebordosa.
+Licenciada [nome] - Centro de Saúde de Paredes e Rebordosa.
 
-Licenciado João Pereira Gomes - Centro de Saúde da Póvoa de Varzim.
+Licenciado [nome] - Centro de Saúde da Póvoa de Varzim.
 
 Coordenadores da unidade de cuidados médicos:
 
-Licenciada Maria de Fátima Gonçalves Correia - Centro de Saúde de Arcozelo e Boa Nova.
+Licenciada [nome] - Centro de Saúde de Arcozelo e Boa Nova.
 
-Licenciada Maria da Luz Rodrigues Loureiro Amorim - Centro de Saúde de Rio Tinto e São Pedro da Cova.
+Licenciada [nome] - Centro de Saúde de Rio Tinto e São Pedro da Cova.
 
 4 de Janeiro de 2005. - A Coordenadora, Maria Georgina Cruz.

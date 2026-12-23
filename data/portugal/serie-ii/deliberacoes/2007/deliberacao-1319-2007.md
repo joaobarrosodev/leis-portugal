@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1928505:por
 title: Deliberação n.º 1319/2007
 short_title: null
-summary: Autoriza a acumulação de funções privadas da assistente eventual de anestesiologia Graça Sofia Borges Fontes Negrão
-  Beirão
+summary: Autoriza a acumulação de funções privadas da assistente eventual de anestesiologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +92,6 @@ validation:
 
 # Deliberação n.º 1319/2007
 
-Por deliberação de 18 de Maio de 2007 do conselho de administração deste Instituto, foi a Graça Sofia Borges Fontes Negrão Beirão, assistente eventual de anestesiologia, da carreira médica hospitalar, em regime de contrato administrativo de provimento neste Instituto, autorizada a acumulação de funções privadas com o Hospital da Misericórdia da Mealhada, nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 18 de Maio de 2007 do conselho de administração deste Instituto, foi a [nome], assistente eventual de anestesiologia, da carreira médica hospitalar, em regime de contrato administrativo de provimento neste Instituto, autorizada a acumulação de funções privadas com o Hospital da Misericórdia da Mealhada, nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Junho de 2007. - O Administrador Hospitalar, José Miguel Perpétuo.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Aos 22 dias do mês de Maio de 1998, pelas 22 horas, no auditório do Órfeão d
 
 9.º Constituição da Assembleia Distrital para o quadriénio de 1998-2001; eleição do representante das juntas de freguesia do concelho de Ovar.
 
-Colocados à discussão em simultâneo os pontos 6.º, 7.º e 8.º da ordem de trabalhos, o Sr. Presidente da Assembleia Municipal, Dr. Manuel Laranjeira Vaz, solicitou ao relator da Comissão Especializada de Habitação e Urbanismo, o Sr. Deputado José Figueiredo Lino (PS), que lesse o relatório desta Comissão relativo aos pontos em questão, posto que este o efectuou.
+Colocados à discussão em simultâneo os pontos 6.º, 7.º e 8.º da ordem de trabalhos, o Sr. Presidente da Assembleia Municipal, Dr. Manuel Laranjeira Vaz, solicitou ao relator da Comissão Especializada de Habitação e Urbanismo, o Sr. [nome] (PS), que lesse o relatório desta Comissão relativo aos pontos em questão, posto que este o efectuou.
 
 Estes relatórios encontram-se anexos à presente acta (anexos V, VI e VII).
 

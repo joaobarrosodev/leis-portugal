@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais TODCI:
 
 Major:
 
-CAP TODCI Q 042142-B, José Manuel Lopes Marques - COFA.
+CAP TODCI Q [número], [nome] - COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TODCI 035836-D, António Manuel Seabra Lourenço, verificada em 14 de Abril de 2003.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TODCI [número], [nome], verificada em 14 de Abril de 2003.
 
 Conta a antiguidade e os efeitos administrativos desde 14 de Abril de 2003.
 

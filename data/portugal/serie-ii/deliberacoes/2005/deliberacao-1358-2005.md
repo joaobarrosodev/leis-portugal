@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1358/2005
 
-Deliberação n.º 1358/2005. - Nos termos do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do n.º 1 do artigo 11.º da Lei Orgânica do IGIF, aprovada pelo [Decreto-Lei n.º 325-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-a-2003-321520), de 29 de Dezembro, o conselho de administração deste Instituto delibera delegar no presidente do conselho de administração, Dr. Manuel Ferreira Teixeira, as seguintes competências:
+Deliberação n.º 1358/2005. - Nos termos do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do n.º 1 do artigo 11.º da Lei Orgânica do IGIF, aprovada pelo [Decreto-Lei n.º 325-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-a-2003-321520), de 29 de Dezembro, o conselho de administração deste Instituto delibera delegar no presidente do conselho de administração, Dr. [nome], as seguintes competências:
 
 1.1 - Autorizar despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços a que se refere a alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao limite de Euro 99 759,58;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +105,11 @@ Luís Filipe Ramos Macedo da Silva, presidente da Câmara Municipal de São Roqu
 
 Assim, onde se lê:
 
-«Referência G (3 Motoristas de Pesados) - António Lourenço Azevedo, João Filipe Rodrigues Severiano Câmara e Luís Pedro Vieira Machado - Categoria/Carreira de Assistentes Operacionais para exercerem funções no Sector de Ambiente e Salubridade da Divisão de Obras, Urbanismo, Serviços Urbanos e Ambiente - 4.ª Posição Remuneratória/4.º Nível Remuneratório da TRU - Montante Pecuniário de (euro) 665,00, contratos com efeitos a partir de 1 de outubro de 2021.»
+«Referência G (3 Motoristas de Pesados) - [nome], [nome] - Categoria/Carreira de Assistentes Operacionais para exercerem funções no Sector de Ambiente e Salubridade da Divisão de Obras, Urbanismo, Serviços Urbanos e Ambiente - 4.ª Posição Remuneratória/4.º Nível Remuneratório da TRU - Montante Pecuniário de (euro) 665,00, contratos com efeitos a partir de 1 de outubro de 2021.»
 
 deve ler-se:
 
-«Referência G (três motoristas de pesados) - Antonino Lourenço Azevedo, João Filipe Rodrigues Severiano Câmara e Luís Pedro Vieira Machado - categoria/carreira de assistentes operacionais, para exercerem funções no Setor de Ambiente e Salubridade da Divisão de Obras, Urbanismo, Serviços Urbanos e Ambiente - 4.ª posição remuneratória/4.º nível remuneratório da TRU - montante pecuniário de (euro) 665, contratos com efeitos a partir de 1 de outubro de 2021.»
+«Referência G (três motoristas de pesados) - [nome], [nome] - categoria/carreira de assistentes operacionais, para exercerem funções no Setor de Ambiente e Salubridade da Divisão de Obras, Urbanismo, Serviços Urbanos e Ambiente - 4.ª posição remuneratória/4.º nível remuneratório da TRU - montante pecuniário de (euro) 665, contratos com efeitos a partir de 1 de outubro de 2021.»
 
 20 de abril de 2022. - O Presidente da Câmara Municipal, Luís Filipe Ramos Macedo da Silva.
 

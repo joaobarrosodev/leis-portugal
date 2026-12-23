@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:869608313:por
 title: Deliberação n.º 807/2024
 short_title: null
-summary: Reconhecimento pessoal e institucional ao assistente técnico Alfredo Humberto Roldão Gavião de Carvalho.
+summary: Reconhecimento pessoal e institucional ao assistente técnico [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Deliberação n.º 807/2024
 
-No momento em que cessa funções no Instituto da Mobilidade e dos Transportes, I. P., por aposentação, o Conselho Diretivo do IMT, I. P. vem manifestar publicamente o seu reconhecimento pessoal e institucional ao assistente técnico Alfredo Humberto Roldão Gavião de Carvalho pela forma marcante e significativa com que, ao longo da sua carreira de mais de 49 anos ao serviço da Administração Pública, desempenhou as suas funções.
+No momento em que cessa funções no Instituto da Mobilidade e dos Transportes, I. P., por aposentação, o Conselho Diretivo do IMT, I. P. vem manifestar publicamente o seu reconhecimento pessoal e institucional ao assistente técnico [nome] pela forma marcante e significativa com que, ao longo da sua carreira de mais de 49 anos ao serviço da Administração Pública, desempenhou as suas funções.
 
-O assistente técnico Alfredo Humberto Roldão Gavião de Carvalho iniciou funções na então Direção-Geral de Viação em 02-01-1975, tendo, desde então, demonstrado diariamente a sua dedicação à causa pública, respondendo com prontidão e empenho e, muitas vezes, com sacrifício pessoal às muitas e exigentes solicitações que lhe foram presentes.
+O assistente técnico [nome] iniciou funções na então Direção-Geral de Viação em 02-01-1975, tendo, desde então, demonstrado diariamente a sua dedicação à causa pública, respondendo com prontidão e empenho e, muitas vezes, com sacrifício pessoal às muitas e exigentes solicitações que lhe foram presentes.
 
 Revelou uma capacidade de trabalho ímpar, assim como um elevado sentido do dever, de missão pública e de responsabilidade, demonstrando sempre uma notável competência e um extraordinário desempenho e rigor.
 

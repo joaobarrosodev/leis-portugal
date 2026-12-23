@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865809887:por
 title: Deliberação n.º 700/2024
 short_title: null
-summary: Designação, em regime de substituição, do licenciado Carlos Manuel Sebadelhe Sadio para o cargo de direção intermédia
-  de 2.º grau de coordenador do Gabinete de Gestão de Compras e Contratação Pública.
+summary: Designação, em regime de substituição, do licenciado [nome] para o cargo de direção intermédia de 2.º grau de coordenador
+  do Gabinete de Gestão de Compras e Contratação Pública.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,48 +109,14 @@ Importa, por isso, proceder à designação das(os) Coordenadoras(es) dos Gabine
 
 Assim:
 
-Considerando que, o Licenciado Carlos Manuel Sebadelhe Sadio, Técnico Superior do mapa de pessoal da Entidade de Serviços Partilhados da Administração Pública, I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Gestão de Compras e Contratação Pública da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
+Considerando que, o Licenciado [nome], Técnico Superior do mapa de pessoal da Entidade de Serviços Partilhados da Administração Pública, I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Gestão de Compras e Contratação Pública da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
 
-O Conselho Diretivo designou, em regime de substituição, o Licenciado Carlos Manuel Sebadelhe Sadio, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenador do Gabinete de Gestão de Compras e Contratação Pública da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, o Licenciado [nome], nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenador do Gabinete de Gestão de Compras e Contratação Pública da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Dados Pessoais:
-
-Nome - Carlos Manuel Sebadelhe Sadio.
-
-Data de nascimento - 28 de junho de 1971.
-
-Habilitações académicas: Licenciado em Engenharia Mecânica pelo Instituto Superior Técnico.
-
-Carreira profissional na Administração Pública:
-
-Desde 20 de abril de 2010 - Coordenador do Serviço de Aprovisionamento e Património do Instituto Nacional de Emergência Médica, I. P.;
-
-De 1 de julho de 2007 a 19 de abril de 2010 - Assessor na Agência Nacional de Compras Públicas, E. P. E.;
-
-De 21 de setembro de 2004 a 30 de junho de 2007 - Chefe de Divisão na Direção de Serviços de Gestão de Veículos do Estado da Direção-Geral do Património;
-
-De janeiro de 2004 a setembro de 2004 - Técnico Superior de 1.ª classe na Direção de Serviços de Gestão de Veículos do Estado da Direção-Geral do Património;
-
-De setembro de 2000 a janeiro de 2004 - Técnico Superior de 2.ª classe na Direção de Serviços de Gestão de Veículos do Estado e na Direção de Serviços do Aprovisionamento Público da Direção-Geral do Património;
-
-De outubro de 1997 a agosto de 2000 - Técnico Superior contratado na Direção-Geral do Património.
-
-De abril de 1996 a abril de 1997 - Engenheiro/Fiscal de obra na empresa Lusowatt, L.da, desempenhado funções de fiscalização de obra em empreendimentos hidrelétricos.
-
-Formação relevante em diversas áreas:
-
-Código dos Contratos Públicos;
-
-Acordos Quadro e Centrais de Compras;
-
-Gestão de Stocks e Aprovisionamento;
-
-Curso de Formação em Gestão Pública (FORGEP);
-
-Seminário de Alta Direção e Formação Pedagógica de Formadores.
+[…]
 
 317684531

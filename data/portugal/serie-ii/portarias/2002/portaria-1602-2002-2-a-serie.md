@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,10 +105,10 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, a
 
 Representante de freguesia:
 
-Luís Manuel Dias Cardoso.
+[nome].
 
 Representante das associações de defesa do ambiente:
 
-Jorge Alberto Martins Gouveia.
+[nome].
 
 22 de Outubro de 2002. - Pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, Fernando António de Miranda Guedes Bianchi de Aguiar, Secretário de Estado do Desenvolvimento Rural.

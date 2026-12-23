@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,117 +94,117 @@ validation:
 
 Deliberação n.º 1524/2005 - AP. - Por deliberação de sessão de 1 de Junho de 2004 do conselho de administração do Centro Hospitalar de Lisboa (Zona Central), devidamente ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 15 de Dezembro de 2004, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes a auxiliar de acção médica, com efeitos às datas abaixo indicadas:
 
-Adelaide Maria Marques Alves Silva Albuquerque - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Alcinda Jesus Almeida Bontempo - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Alexandra Elisabete Asensio Kebe Almeida - 16 de Julho de 2004.
+[nome] - 16 de Julho de 2004.
 
-Amélia Céu Relvas Ferreira - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Ana Cristina Santos Antunes Pereira - 1 de Junho de 2004.
+[nome] - 1 de Junho de 2004.
 
-Antero César Raposo Deguncho - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Bárbara Pires Rodrigues - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Carla Manuela Roa Sá Bello - 15 de Julho de 2004.
+[nome] - 15 de Julho de 2004.
 
-Carla Sofia Santos Vaz - 22 de Julho de 2004.
+[nome] - 22 de Julho de 2004.
 
-Celene Abrantes Coelho - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Crisálida Santos Henriques Malveiro - 12 de Julho de 2004.
+[nome] - 12 de Julho de 2004.
 
-Deolinda Maria Mendes Moreira Cruz - 12 de Julho de 2004.
+[nome] - 12 de Julho de 2004.
 
-Dora Cristina Rodrigues Dias - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Elizabeth Almeida Chamane Cardoso - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Fátima Milene Santos Costa Duarte - 22 de Julho de 2004.
+[nome] - 22 de Julho de 2004.
 
-Fátima Sofia Ribeiro Martins - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Filomena Maria Maio G. Subtil - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Gonçalo Pedro Rosa Fonseca - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Inácia Eufresina Coelho Ferro - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Isilda Maria Gomes Camões Primo - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-João Miguel Pereira Silva - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Júlia Coelho Ikongo Machado - 12 de Julho de 2004.
+[nome] - 12 de Julho de 2004.
 
-La Salette Maria Castro Sacramento - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Laurinda Silva Pereira - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Luís António Vaz Santos - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Luís Miguel Santos Lima - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria Auxília Gomes Santos - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria Fernanda Lucas Leitão - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria Graça Teixeira Cardoso - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Maria Inês Lopes Espírito Santo - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria Isabel Conceição Ferreira Tavares - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria Isilda Carvalho Mendes Francisco - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Maria Jesus Dias Fonseca - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria João Carvalho Pereira Sá Cerqueira - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Maria Jesus Nunes Palmeira Rocha - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria José Jesus Nunes Cartaxo - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Maria José Duarte Ferreira - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Maria Leonor Santos Jordão - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria Luísa Messias Figueiredo Silva - 12 de Julho de 2004.
+[nome] - 12 de Julho de 2004.
 
-Maria Lurdes Ladeira Pinheiro Santos - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria Manuela Matos Morgado - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria Margarida Mourinho Bicho - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria Otília Rodrigues Mendes Ribeiro - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Maria Rosário Conceição Anjos - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Marinela Arsénio Luzia Ramos - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Paula Cristina Claro Rodrigues - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Paula Cristina Lopes Henriques Barão - 22 de Julho de 2004.
+[nome] - 22 de Julho de 2004.
 
-Patrícia Alexandra Vieira Nascimento - 5 de Julho de 2004.
+[nome] - [data].
 
-Patrocínia Mendes Maurício Sousa - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Pedro Miguel Rijo Amândio - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Rosa Maria Campos Santos - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Sérgio Manuel Jesus Taniça - 22 de Julho de 2004.
+[nome] - 22 de Julho de 2004.
 
-Vanessa Alexandra Pinho Nogueira - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Vasco Miguel Machado Leça - 30 de Julho de 2004.
+[nome] - 30 de Julho de 2004.
 
-Vera Lúcia Santos Baião - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Zulmira Rodrigues Melo - 12 de Julho de 2004.
+[nome] - 12 de Julho de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

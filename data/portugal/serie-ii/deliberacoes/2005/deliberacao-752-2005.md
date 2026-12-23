@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 752/2005. - Por deliberações do conselho superior dos Tribunais Administrativos e Fiscais de 4 de Abril e de 2 de Maio de 2005:
 
-Dr. Rogério Paulo da Costa Martins, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul - considerado na situação de disponibilidade a partir de 15 de Maio de 2005 por, nessa data, cessar a comissão de serviço na Região Administrativa Especial de Macau.
+Dr. [nome], juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul - considerado na situação de disponibilidade a partir de 15 de Maio de 2005 por, nessa data, cessar a comissão de serviço na Região Administrativa Especial de Macau.
 
-Dr. Rogério Paulo da Costa Martins, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul, na situação de disponibilidade a partir de 15 de Maio de 2005 - colocado para além do quadro no mesmo Tribunal e Secção, devendo reiniciar funções até 15 de Julho de 2005.
+Dr. [nome], juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul, na situação de disponibilidade a partir de 15 de Maio de 2005 - colocado para além do quadro no mesmo Tribunal e Secção, devendo reiniciar funções até 15 de Julho de 2005.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

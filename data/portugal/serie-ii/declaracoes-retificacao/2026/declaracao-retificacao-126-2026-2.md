@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Onde se lê:
 
 [...]
 
-3 - Nos Subdiretores-Gerais, Luís Filipe Marques da Costa Otero, Rui Miguel Candeias Canha e Carla Susana Gomes Amaral Ramos Bernardino, relativamente às atribuições das unidades orgânicas cujas competências lhe são delegadas, no presente despacho as competências para:
+3 - Nos Subdiretores-Gerais, Luís Filipe Marques da Costa Otero, [nome], relativamente às atribuições das unidades orgânicas cujas competências lhe são delegadas, no presente despacho as competências para:
 
 [...]»
 
@@ -143,7 +145,7 @@ deve ler-se:
 
 [...]
 
-4 - Nos Subdiretores-Gerais, Luís Filipe Marques da Costa Otero, Rui Miguel Candeias Canha e Carla Susana Gomes Amaral Ramos Bernardino, relativamente às atribuições das unidades orgânicas cujas competências lhe são delegadas, no presente despacho as competências para:
+4 - Nos Subdiretores-Gerais, Luís Filipe Marques da Costa Otero, [nome], relativamente às atribuições das unidades orgânicas cujas competências lhe são delegadas, no presente despacho as competências para:
 
 [...]»
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 754/2004 (2.ª série)
 
-Portaria n.º 754/2004 (2.ª série). - Louvo o coronel de cavalaria, NIM 13005971, Luís Miguel Correia David e Silva, pela dedicação e competência demonstradas no desempenho das suas funções no Departamento de Planeamento Estratégico de Defesa, da Direcção-Geral de Política de Defesa Nacional, de Novembro de 1999 a Setembro de 2003.
+Portaria n.º 754/2004 (2.ª série). - Louvo o coronel de cavalaria, NIM [número], [nome], pela dedicação e competência demonstradas no desempenho das suas funções no Departamento de Planeamento Estratégico de Defesa, da Direcção-Geral de Política de Defesa Nacional, de Novembro de 1999 a Setembro de 2003.
 
 Entre as suas diversas tarefas, salienta-se a forma como desempenhou as relacionadas com os complexos processos da NATO, nomeadamente os do planeamento de defesa, da iniciativa sobre capacidades de defesa e dos compromissos decorrentes da Conferência de Praga.
 
@@ -96,8 +98,8 @@ No interesse geral refere-se a sua atitude muito empenhada e positiva como, entr
 
 Militar entusiasta, responsável, bem preparado e evidenciando espírito de missão, esteve sempre disponível, mesmo para além das horas normais de serviço, para satisfazer as mais variadas solicitações, o que fez dele um elemento essencial do seu Departamento.
 
-Dotado de excelentes qualidades humanas, evidenciou em todos os seus actos lealdade, espírito de obediência e aptidão para bem servir nas diferentes circunstâncias. Íntegro, correcto, disciplinado e de esmerada educação o coronel David e Silva desempenhou, durante este período, na Direcção-Geral de Política de Defesa Nacional, serviços relevantes e de muito mérito.
+Dotado de excelentes qualidades humanas, evidenciou em todos os seus actos lealdade, espírito de obediência e aptidão para bem servir nas diferentes circunstâncias. Íntegro, correcto, disciplinado e de esmerada educação o coronel [nome] desempenhou, durante este período, na Direcção-Geral de Política de Defesa Nacional, serviços relevantes e de muito mérito.
 
-Assim, manda o Ministro de Estado e da Defesa Nacional, nos termos do artigo 20.º, do n.º 2 do artigo 23.º, da alínea a) do artigo 22.º e do n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de mérito militar de 1.ª classe o coronel de cavalaria, NIM 13005971, Luís Miguel Correia David e Silva.
+Assim, manda o Ministro de Estado e da Defesa Nacional, nos termos do artigo 20.º, do n.º 2 do artigo 23.º, da alínea a) do artigo 22.º e do n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de mérito militar de 1.ª classe o coronel de cavalaria, NIM [número], [nome].
 
 22 de Janeiro de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

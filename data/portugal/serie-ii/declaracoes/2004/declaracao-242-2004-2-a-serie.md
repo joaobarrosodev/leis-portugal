@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Ponto 9 - Plano de Pormenor da Avenida Draveil;
 
 Votação - aprovada por maioria, com um voto contra.
 
-O Sr. Deputado Alcides Alves (IPE) leu declaração de voto:
+O Sr. [nome] (IPE) leu declaração de voto:
 
 "Voto contra ao Plano de Pormenor da Avenida Draveil não porque não esteja de acordo com esta alteração mas por uma questão de coerência porque sempre votei contra este Plano."
 

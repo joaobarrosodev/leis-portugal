@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -171,11 +173,11 @@ Sábados: das 10 às 17 horas.
 
 2.1 - Poderá ainda realizar-se a pré-inscrição pelos seguintes meios:
 
-Telefone: 229436680
+Telefone: [número]
 
-Fax: 229417870
+Fax: [número]
 
-Email:ginastica@teleweb.pt
+Email:[número]
 
 3 - Não é permitida a frequência das aulas sem a regularização da respectiva inscrição.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,35 +101,13 @@ validation:
 
 # Deliberação n.º 165/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, Vítor Manuel Morado Silva, no cargo de Chefe de Divisão da Divisão de Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional da Delegação Regional do Centro, cargo de direcção intermédia de 2.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, [nome], no cargo de Chefe de Divisão da Divisão de Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional da Delegação Regional do Centro, cargo de direcção intermédia de 2.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, o licenciado ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota Curricular
 
-Vítor Manuel Morado Silva, nascido a 3 de Julho de 1961.
-
-Licenciado em Engenharia Mecânica, pelo Instituto Superior de Engenharia de Coimbra.
-
-No período compreendido entre 1984 e 1988, professor de matemática nas Escolas do Ministério da Educação de Pampilhosa da Serra, Tábua e Alandroal.
-
-No período compreendido entre 1986 a 1987, interrompeu a actividade docente para frequentar o estágio do Programa Jovens Técnicos para a Industria, promovido pelo Ministério da Industria e Energia, com o patrocínio do LNETI, AIP, IAPMEI e IEFP, o qual decorreu nas empresas, CIMPOR (Figueira da Foz) e Fábrica de Cerâmica ARGUS (Taveiro - Coimbra);
-
-No período compreendido entre 1988 e 1990, exerceu o cargo de Chefe dos Serviços de Manutenção na empresa de Cerâmica TIJOLARTE (Anadia).
-
-De 1990 até à actualidade, é Técnico Superior do IEFP tendo exercido os seguintes cargos:
-
-No período compreendido entre 1993 e 1999, Chefe de Serviços da Unidade de Formação, no Centro de Formação Profissional de Águeda;
-
-No período compreendido entre 1999 e 2003, Director do centro de Formação Profissional de Águeda;
-
-No período compreendido entre 2003 e 2009, Chefe da Divisão de Formação Profissional;
-
-No período compreendido entre 29 de Dezembro de 2009 e 26 de Fevereiro de 2010, exerceu em regime de substituição, o cargo de Chefe de Divisão da Divisão da Formação Profissional, dos Serviços de Coordenação da Delegação Regional do Centro.
-
-No período compreendido entre 27 de Fevereiro de 2010 e até à presente data, exerceu em regime de substituição, o cargo de Chefe de Divisão da Divisão da Formação Profissional, dos Serviços de Coordenação da Delegação Regional do Centro.
-
-No período compreendido entre 1993 e 1998 foi formador de diversas acções de formação contínua dirigidas a trabalhadores de empresas nas áreas de TIC (Tecnologias de Informação e Comunicação), CAD (Desenho Assistido por Computador) e CNC (Controlo Numérico Computorizado).
+[…]
 
 7 de Janeiro de 2011. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

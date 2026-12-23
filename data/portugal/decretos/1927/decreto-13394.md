@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13394-1927-457403
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13394-1927-457403
+  content_url: https://files.diariodarepublica.pt/1s/1927/04/06800/04930494.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:58:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5399855bf79ebb0c559acc705fc445d30589db273e61ed9527ddb660f83a36cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:58:15Z'
+  checked_at: '2026-12-23T14:47:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13394
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/06800/04930494.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/06800/04930494.pdf)
+
+O ensind colonial representa, para um País com vastos domínios ultramarinos, um dos mais importantes ra- . -mos da instrução pública, não devendo ficar limitado aos estabelecimentos que dêle especialmente se ocupam. necessário criar, desde a escola primária, o interêsse pelo património colonial.
+
+Considerando que no Conselho Superior de Instrução Pública, organismo consultivo orientador da educação portuguesa, não existe ainda representação do onsino coonial;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º E aumentado de um o número dos vogais eleitos do Conselho Superior de Instrução Pública, criado pelo decreto com fórça de lei n.º 11:981, de 28 de Julho de 1926.
+
+Art. 2.º Êsse lugar será preenchido por um professor efectivo da Escola Colonial, eleito pelo respectivo conselho escolar. - .
+
+Art. 3.º À eleição será válida por três anos, podendo fazer-sé a reeleição uma ou mais vezes.
+
+— Art. 4.º À eleição deverá realizar-se no dia 1 de Julho de cada triênio, entrando o eleito em exercício em Outubro.
+
+Art. 5.º O vogal eleito pela Escola Colonial fará parte da Comissão Permanente do Conselho Superior de Instrução Pública, a que se refere o artigo 12.º do decreto com fôrça de lei n.º 11:981, e bem assim das secções de ensino primário, secundário e superior, a que se refere o artigo 13.º do mesmo decreto.
+
+Art. 6.º O vogal eleito pela Escola Colonial terá as mesmas regalias e direitos dos restantes vogais do Conselho e receberá uma remuneração mensal idêntica à dos outros membros da Comissão Permanente eleitos pelas Faculdades.
+
+Art. 7.º Disposições transitórias :
+
+A primeira eleição do vogal representante da Escola Colonial far-se há nos dez dias imediatos à publicação dêste decreto com fôrça de lei, entrando o eleito imediatamente em exercício.
+
+Art. 8.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem,
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

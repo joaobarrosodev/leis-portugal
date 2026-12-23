@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ d) Núcleo de Planeamento e Apoio ao Conselho Diretivo;
 
 e) Núcleo de Planeamento e Gestão de Infraestruturas.
 
-2 - Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho:
+2 - Vogal do Conselho Diretivo, [nome]:
 
 a) Departamento de Meteorologia e Geofísica, aqui se incluindo todos os procedimentos administrativos operados pelo Departamento de Operações, Infraestruturas e Desenvolvimento Tecnológico e pela Divisão Financeira, até à sua conclusão;
 
@@ -123,7 +125,7 @@ b) Divisão de Recursos Humanos;
 
 c) Divisão de Sistemas de Informação e Comunicações, aqui se incluindo todos os procedimentos administrativos operados pelo Departamento de Operações, Infraestruturas e Desenvolvimento Tecnológico e pela Divisão Financeira, até à sua conclusão;
 
-3 - Vogal do Conselho Diretivo, Maria Ana Figueira Martins:
+3 - Vogal do Conselho Diretivo, [nome]:
 
 a) Departamento de Operações, Infraestruturas e Desenvolvimento Tecnológico, no que respeita às suas competências próprias, aqui se incluindo todos procedimentos administrativos operados pela Divisão Financeira;
 
@@ -149,11 +151,11 @@ b) Vogal do Conselho Diretivo: 100.000,00 EUR
 
 8 - No que não estiver previsto por lei em matéria de faltas, ausências ou impedimentos dos membros do Conselho Diretivo observar-se-á o seguinte:
 
-a) O Presidente do Conselho Diretivo, José Ângelo Guerreiro da Silva, será substituído nas suas faltas, ausências e impedimentos pelo Vogal Telmo Jorge Alves de Carvalho e, na ausência deste, pela Vogal Maria Ana Figueira Martins.
+a) O Presidente do Conselho Diretivo, José Ângelo Guerreiro da Silva, será substituído nas suas faltas, ausências e impedimentos pelo Vogal [nome] e, na ausência deste, pela Vogal [nome].
 
-b) O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho, será substituído nas suas faltas, ausências e impedimentos pela Vogal Maria Ana Figueira Martins e, na ausência desta, pelo Presidente José Ângelo Guerreiro da Silva.
+b) O Vogal do Conselho Diretivo, [nome], será substituído nas suas faltas, ausências e impedimentos pela Vogal [nome] e, na ausência desta, pelo Presidente José Ângelo Guerreiro da Silva.
 
-c) A Vogal do Conselho Diretivo, Maria Ana Figueira Martins, será substituída nas suas faltas, ausências e impedimentos pelo Vogal Telmo Jorge Alves de Carvalho e, na ausência deste, pelo Presidente José Ângelo Guerreiro da Silva.
+c) A Vogal do Conselho Diretivo, [nome], será substituída nas suas faltas, ausências e impedimentos pelo Vogal [nome] e, na ausência deste, pelo Presidente José Ângelo Guerreiro da Silva.
 
 9 - É revogado o [Despacho n.º 2572/2021](https://diariodarepublica.pt/dr/detalhe/despacho/2572-2021-158990937), de 8 de março, publicada no Diário da República n.º 46, 2.ª série, de 8 de março de 2021.
 

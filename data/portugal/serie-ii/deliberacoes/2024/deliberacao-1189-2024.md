@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,11 +84,11 @@ validation:
 
 # Deliberação n.º 1189/2024
 
-Considerando a alteração da composição dos membros do Conselho Diretivo do Instituto da Segurança Social, I. P., decorrente da designação do licenciado Armindo Telmo Antunes Ferreira, no cargo de Vogal, nos termos do Despacho n.º 9202/2024, do Secretário de Estado da Segurança Social, publicado no Diário da República, 2.ª série, n.º 156, de 13 de agosto, retroagindo a respetiva produção de efeitos a 1 de agosto de 2024, importa proceder à redistribuição das áreas de atuação sob a responsabilidade de cada um dos membros do Conselho Diretivo.
+Considerando a alteração da composição dos membros do Conselho Diretivo do Instituto da Segurança Social, I. P., decorrente da designação do licenciado [nome], no cargo de Vogal, nos termos do Despacho n.º 9202/2024, do Secretário de Estado da Segurança Social, publicado no Diário da República, 2.ª série, n.º 156, de 13 de agosto, retroagindo a respetiva produção de efeitos a 1 de agosto de 2024, importa proceder à redistribuição das áreas de atuação sob a responsabilidade de cada um dos membros do Conselho Diretivo.
 
 Assim, e nos termos da organização interna tal como definida no artigo 1.º dos Estatutos do Instituto da Segurança Social, I. P., aprovados pela Portaria n.º 135/20212, de 8 de maio, o Conselho Diretivo, em reunião ordinária de 21 de agosto de 2024, deliberou proceder à distribuição da gestão das áreas de atuação do ISS, I. P., nos seguintes termos:
 
-1 - Ao Presidente, Octávio Félix de Oliveira, para além das competências que lhe advêm da lei, é atribuída a gestão das áreas de atuação decorrentes do conteúdo funcional dos seguintes serviços e áreas de responsabilidade:
+1 - Ao Presidente, [nome], para além das competências que lhe advêm da lei, é atribuída a gestão das áreas de atuação decorrentes do conteúdo funcional dos seguintes serviços e áreas de responsabilidade:
 
 a) Departamento de Gestão e Controlo Financeiro;
 
@@ -102,7 +104,7 @@ f) Coordenação da C17 do Programa de Recuperação e Resiliência;
 
 g) Coordenação dos Centros Distritais.
 
-2 - À Vice-Presidente Catarina Marcelino Rosa da Silva é atribuída a gestão das áreas de atuação decorrentes do conteúdo funcional dos seguintes serviços:
+2 - À Vice-Presidente [nome] é atribuída a gestão das áreas de atuação decorrentes do conteúdo funcional dos seguintes serviços:
 
 a) Centro Nacional de Pensões;
 
@@ -116,7 +118,7 @@ e) Unidade de Coordenação Internacional;
 
 f) Coordenação do Conselho Médico.
 
-3 - À Vogal Sofia Margarida Baptista Cruz de Carvalho e Campos Miranda é atribuída a gestão das áreas de atuação decorrentes do conteúdo funcional dos seguintes serviços:
+3 - À Vogal [nome] é atribuída a gestão das áreas de atuação decorrentes do conteúdo funcional dos seguintes serviços:
 
 a) Departamento de Administração e Património;
 
@@ -128,7 +130,7 @@ d) Gestão das matérias relacionadas com a regulamentação nacional e comunit�
 
 e) Coordenação do Programa Simplex e das matérias relativas à modernização dos espaços e das ferramentas de trabalho.
 
-4 - Ao Vogal Armindo Telmo Antunes Ferreira é atribuída a gestão das áreas de atuação decorrentes do conteúdo funcional dos seguintes serviços:
+4 - [nome] é atribuída a gestão das áreas de atuação decorrentes do conteúdo funcional dos seguintes serviços:
 
 a) Departamento de Desenvolvimento Social;
 

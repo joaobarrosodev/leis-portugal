@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 2150/2005 - AP. - Por deliberação de 29 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Carla Sofia Reis Amado, enfermeira de nível 1 do Centro de Saúde de Pombal - autorizado o contrato de trabalho a termo certo, pelo período de três meses, com início em 1 de Abril de 2005, eventualmente renovável por um único e igual período.
+[nome], enfermeira de nível 1 do Centro de Saúde de Pombal - autorizado o contrato de trabalho a termo certo, pelo período de três meses, com início em 1 de Abril de 2005, eventualmente renovável por um único e igual período.
 
-Sandrina dos Santos Francisco, enfermeira de nível 1 do Centro de Saúde de Batalha - autorizado o contrato de trabalho a termo certo, pelo período de três meses, com início em 1 de Abril de 2005, eventualmente renovável por um único e igual período.
+[nome], enfermeira de nível 1 do Centro de Saúde de Batalha - autorizado o contrato de trabalho a termo certo, pelo período de três meses, com início em 1 de Abril de 2005, eventualmente renovável por um único e igual período.
 
-Olga Maria Nunes Santos, enfermeira de nível 1 do Centro de Saúde de Leiria Dr. Arnaldo Sampaio - autorizado o contrato de trabalho a termo certo, pelo período de três meses, com início em 1 de Abril de 2005, eventualmente renovável por um único e igual período.
+[nome], enfermeira de nível 1 do Centro de Saúde de Leiria Dr. [nome] - autorizado o contrato de trabalho a termo certo, pelo período de três meses, com início em 1 de Abril de 2005, eventualmente renovável por um único e igual período.
 
-Carina Fonte Carriço Martinho, enfermeira de nível 1 do Centro de Saúde de Marinha Grande - autorizado o contrato de trabalho a termo certo, pelo período de três meses, com início em 1 de Abril de 2005, eventualmente renovável por um único e igual período.
+[nome], enfermeira de nível 1 do Centro de Saúde de Marinha Grande - autorizado o contrato de trabalho a termo certo, pelo período de três meses, com início em 1 de Abril de 2005, eventualmente renovável por um único e igual período.
 
 29 de Abril de 2005. - O Coordenador, Luís Armando Silva Morato.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1182/2005. - Delegação de competências. - Tendo em consideração que:
 
-1 - O projecto "Old Ghettos. New Centralities" financiado pelos Fundos EFTA - Instrumento Financeiro do Espaço Económico Europeu encontra-se a ser desenvolvido pelo CDSS de Vila Real;
+1 - O projecto "[nome]. New Centralities" financiado pelos Fundos EFTA - Instrumento Financeiro do Espaço Económico Europeu encontra-se a ser desenvolvido pelo CDSS de Vila Real;
 
 2 - O objectivo deste projecto consiste na reabilitação, a nível sócio-económico e habitacional, do bairro social de Alagoas/Peso da Régua e o CDSS de Vila Real, contribuirá, ao nível do acompanhamento técnico, no desenvolvimento das acções locais, nomeadamente as de âmbito psicossocial e habitacional e da participação e colaboração na dinamização e articulação de parcerias;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:143722:por
 title: Decreto do Presidente da República n.º 5/85
 short_title: null
-summary: Extingue, por indulto, a pena acessória de expulsão do País aplicada a Isabel Madalena dos Santos
+summary: Extingue, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 10 de Janeiro
 
 Ouvido o Governo, o Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-É extinta, por indulto, a pena acessória de expulsão do País aplicada a Isabel Madalena dos Santos pelo Acórdão de 23 de Fevereiro de 1981 do Tribunal Colectivo da Comarca de Cascais, proferido no processo n.º 3420-Q da 1.ª Secção do 1.º Juízo.
+É extinta, por indulto, a pena acessória de expulsão do País aplicada a [nome] pelo Acórdão de 23 de Fevereiro de 1981 do Tribunal Colectivo da Comarca de Cascais, proferido no processo n.º [número] da 1.ª Secção do 1.º Juízo.
 
 Assinado em 22 de Dezembro de 1984.
 

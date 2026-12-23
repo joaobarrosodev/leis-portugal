@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ Ao abrigo do disposto nos artigos 44.º a 50.º e 164.º, CPA, e dos artigos 4.�
 
 A - Em matéria de entrada, permanência e saída de estrangeiros de território nacional:
 
-a) Anular vistos quando o titular seja objeto de uma indicação para efeitos de regresso ou indicação para efeitos de recusa de entrada e de permanência no Sistema de Informação Schengen (SIS), no Sistema Integrado de Informação da UCFE (SII UCFE) ou preste declarações falsas no respetivo pedido de concessão, nos termos do artigo 10.º, n.º 4, da [Lei n.º 23/2007](https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814), de 4 de julho, na redação atual;
+a) Anular vistos quando o titular seja objeto de uma indicação para efeitos de regresso ou indicação para efeitos de recusa de entrada e de permanência no Sistema de Informação Schengen (SIS), no Sistema Integrado de Informação da UCFE ([nome]) ou preste declarações falsas no respetivo pedido de concessão, nos termos do artigo 10.º, n.º 4, da [Lei n.º 23/2007](https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814), de 4 de julho, na redação atual;
 
 b) Emitir salvo-condutos, nos termos do artigo 26.º da [Lei n.º 23/2007](https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814), de 4 de julho, na redação atual;
 
@@ -133,7 +135,7 @@ c) Visar os documentos de viagem emitidos em território nacional pelas missões
 
 d) Autenticar listas de estudantes residentes no país para saída de território nacional em viagem escolar, nos termos do artigo 30.º da Lei n.º 23/207, de 4 de julho, na redação atual;
 
-e) Proceder à indicação de um cidadão estrangeiro no SII UCFE ou no SIS para efeitos de regresso e de recusa de entrada e de permanência, nos termos do artigo 33.º-B n.º 1 da Lei n.º 23/207, de 4 de julho, na redação atual;
+e) Proceder à indicação de um cidadão estrangeiro no [nome] ou no SIS para efeitos de regresso e de recusa de entrada e de permanência, nos termos do artigo 33.º-B n.º 1 da Lei n.º 23/207, de 4 de julho, na redação atual;
 
 f) Prorrogar a permanência, nos termos do disposto nos artigos 57.º-A, 71.º, 71.º-A, 72.º e 217.º da [Lei n.º 23/2007](https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814), de 4 de julho, na sua redação atual;
 

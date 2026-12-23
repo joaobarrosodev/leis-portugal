@@ -108,7 +108,7 @@ Por outro lado nos termos do artº 300°, n° 4 do C.P.P. o debate só pode ser 
 
 Assim, pelas razões enunciadas neste despacho e nas que constam no despacho de fls. 2506 vº e segs. que aqui dou por integralmente reproduzidas, entendo como desnecessárias as diligências requeridas, uma vez que não interessam às finalidades da instrução, indefiro-as.
 
-Exactamente pelas mesmas razões e pelas referidas no despacho acima aludido, indefiro a prova suplementar requerida pela Dra. Luísa Moreira.”
+Exactamente pelas mesmas razões e pelas referidas no despacho acima aludido, indefiro a prova suplementar requerida pela Dra. [nome].”
 
 2. De tal despacho foi interposto recurso para o Tribunal da Relação do Porto, pelo arguido C. e outros (fls. 6).
 

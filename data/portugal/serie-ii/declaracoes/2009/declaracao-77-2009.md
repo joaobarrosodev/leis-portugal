@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1745693:por
 title: Declaração n.º 77/2009
 short_title: null
-summary: Licença sem vencimento do professor do grupo 530 Rui Manuel Simões da Silva do Nascimento
+summary: Licença sem vencimento do professor do grupo 530 [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Declaração n.º 77/2009
 
-Jorge Manuel Monteiro Barreiros, Presidente do Conselho Executivo do Agrupamento de Escolas Professor Armando de Lucena, no uso das competências que lhe são conferidas, concede deferimento ao pedido de licença sem vencimento, por três meses (Março, Abril e Maio/2009) solicitado pelo professor do Grupo 530, Rui Manuel Simões da Silva do Nascimento
+Jorge Manuel Monteiro Barreiros, Presidente do Conselho Executivo do Agrupamento de Escolas Professor [nome], no uso das competências que lhe são conferidas, concede deferimento ao pedido de licença sem vencimento, por três meses (Março, Abril e Maio/2009) solicitado pelo professor do Grupo 530, [nome]
 
 2 de Março de 2009. - O Presidente do Conselho Executivo, Jorge Manuel Monteiro Barreiros.

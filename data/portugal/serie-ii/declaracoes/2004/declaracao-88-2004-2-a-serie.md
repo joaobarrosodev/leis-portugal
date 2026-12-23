@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Declaração n.º 88/2004 (2.ª série). - Declara-se que, nos termos dos artigos 23.º e 24.º do despacho n.º 12/93-IPL, de 5 de Abril (Estatutos do Instituto Superior de Engenharia de Lisboa), foi eleito o respectivo conselho directivo, cujos resultados foram homologados em 20 de Junho de 2003:
 
-Presidente - Doutora Maria Ana de Carvalho Baptista, professora-coordenadora.
+Presidente - Doutora [nome], professora-coordenadora.
 
-Vice-presidente - Licenciado Carlos António da Silva Mendes, professor-adjunto.
+Vice-presidente - Licenciado [nome], professor-adjunto.
 
-Vice-presidente - Doutor Manuel José de Matos, professor-coordenador.
+Vice-presidente - Doutor [nome], professor-coordenador.
 
-Representante do pessoal não docente - Elsa Maria Gaspar Pereira, tesoureira.
+Representante do pessoal não docente - [nome], tesoureira.
 
-Representante dos discentes - Carlos Manuel Faia Fernandes.
+Representante dos discentes - [nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

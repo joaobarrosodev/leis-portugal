@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 # Declaração n.º 245/2005 (2.ª série)
 
-Declaração n.º 245/2005 (2.ª série). - Para os devidos efeitos se declara que José Duarte de Almeida Ribeiro e Castro renunciou ao cargo de representante no Conselho de Opinião da Rádio e Televisão de Portugal, S. G. P. S., S. A., para o qual tinha sido eleito.
+Declaração n.º 245/2005 (2.ª série). - Para os devidos efeitos se declara que [nome] renunciou ao cargo de representante no Conselho de Opinião da Rádio e Televisão de Portugal, S. G. P. S., S. A., para o qual tinha sido eleito.
 
 18 de Novembro de 2005. - A Secretária-Geral, Adelina Sá Carvalho.

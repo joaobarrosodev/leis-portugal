@@ -42,7 +42,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:1192911865:por#art-24'
     detail: O presente Regulamento revoga o [Regulamento n.º 725/2018], publicado no Diário da República, 2.ª série, n.º 207,
       de 26 de outubro de 2018.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -297,7 +299,7 @@ b) Em formulário próprio, disponibilizado na sede da Junta de Freguesia.
 
 ###### Artigo 12.º — Esclarecimentos
 
-1 - Para qualquer informação ou esclarecimento referente ao Orçamento Participativo deverão ser usados os contactos dos serviços da Junta de Freguesia: e-mail: secretaria@jf-arcozelo.pt ou através do telefone 227536600.
+1 - Para qualquer informação ou esclarecimento referente ao Orçamento Participativo deverão ser usados os contactos dos serviços da Junta de Freguesia: e-mail: secretaria@jf-arcozelo.pt ou através do telefone [número].
 
 2 - Os casos omissos serão resolvidos pelo Executivo da Junta de Freguesia, em reunião de Executivo.
 

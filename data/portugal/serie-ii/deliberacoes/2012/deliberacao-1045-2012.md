@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:759727:por
 title: Deliberação n.º 1045/2012
 short_title: null
-summary: Nomeação da colaboradora Paula Alexandra Correia Ferrão Amaro para o exercício das funções de diretora da área de
-  Controlo de Gestão
+summary: Nomeação da colaboradora [nome] para o exercício das funções de diretora da área de Controlo de Gestão
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 1045/2012
 
-Ao abrigo do disposto nos n.º 2 do artigo 8.º e n.º 2 do artigo 11.º, ambos dos Estatutos da Parque Escolar, E. P. E., aprovados pelo [Decreto-Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2007-517859), de 21 de fevereiro, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, deliberou o Conselho de Administração da Parque Escolar, E. P. E., em 6 de junho de 2012, nomear a colaboradora Paula Alexandra Correia Ferrão Amaro para exercer as funções de Diretora da Área de Controlo de Gestão, atribuindo-lhe as competências para o exercício desta função, previstas na deliberação do Conselho de Administração, publicada sob o n.º 836/2012, na 2.ª série do Diário da República, de 25 de junho.
+Ao abrigo do disposto nos n.º 2 do artigo 8.º e n.º 2 do artigo 11.º, ambos dos Estatutos da Parque Escolar, E. P. E., aprovados pelo [Decreto-Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2007-517859), de 21 de fevereiro, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, deliberou o Conselho de Administração da Parque Escolar, E. P. E., em 6 de junho de 2012, nomear a colaboradora [nome] para exercer as funções de Diretora da Área de Controlo de Gestão, atribuindo-lhe as competências para o exercício desta função, previstas na deliberação do Conselho de Administração, publicada sob o n.º 836/2012, na 2.ª série do Diário da República, de 25 de junho.
 
 A presente deliberação produz efeitos desde 6 de junho de 2012, tendo sido revogada por deliberação do Conselho de Administração de 10 de julho de 2012.
 

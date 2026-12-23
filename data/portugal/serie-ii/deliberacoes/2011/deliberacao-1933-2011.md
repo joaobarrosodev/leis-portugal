@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,73 +86,73 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 20 de Setembro de 2011, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria da Graça Coelho Correia da Silva, Assistente Graduada de Clínica Geral, acumulação de funções privadas no Centro Paroquial e Social do Salvador de Beja, no Lar de Brinches e no Lar de S. Bento.
+[nome], Assistente Graduada de Clínica Geral, acumulação de funções privadas no Centro Paroquial e Social do Salvador de Beja, no Lar de Brinches e no Lar de S. Bento.
 
-Henrique Maria Constant Abecassis Burnay, Assistente Graduado de Clínica Geral, acumulação de funções privadas no Instituto da Segurança Social, I. P. e Regimento de Infantaria n.º 3 de Beja.
+[nome], Assistente Graduado de Clínica Geral, acumulação de funções privadas no Instituto da Segurança Social, I. P. e Regimento de Infantaria n.º 3 de Beja.
 
-Luís Carlos Paixão Coentro, Assistente de Clínica Geral, acumulação de funções públicas na Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+[nome], Assistente de Clínica Geral, acumulação de funções públicas na Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-José Belarmino Costa Sousa, Assistente Graduado de Clínica Geral, acumulação de funções privadas na Clínica Médica Dentária José Belarmino, Lda.
+[nome], Assistente Graduado de Clínica Geral, acumulação de funções privadas na Clínica Médica [nome], Lda.
 
-Maria da Conceição Menezes Pereira Ezequiel, Assistente Graduada de Clínica Geral, acumulação de funções privadas no Instituto da Segurança Social de Beja, I. P. e na Polícia de Segurança Pública de Beja.
+[nome], Assistente Graduada de Clínica Geral, acumulação de funções privadas no Instituto da Segurança Social de Beja, I. P. e na Polícia de Segurança Pública de Beja.
 
-José Alexandre Vargas Rosário Ezequiel, Assistente Graduado de Clínica Geral, acumulação de funções privadas no Instituto da Segurança Social de Beja, I. P.
+[nome], Assistente Graduado de Clínica Geral, acumulação de funções privadas no Instituto da Segurança Social de Beja, I. P.
 
-José Jaime Gaspar Caetano, Chefe de Serviço de Clínica Geral, acumulação de funções privadas no Instituto de Segurança Social, I. P. e funções públicas na Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+[nome], Chefe de Serviço de Clínica Geral, acumulação de funções privadas no Instituto de Segurança Social, I. P. e funções públicas na Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-Gaspar Lopes Vasques Gomes Cano, Assistente Graduado de Clínica Geral, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Assistente Graduado de Clínica Geral, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-Maria Filomena Pereira Sanina, Assistente Graduada de Clínica Geral, acumulação de funções privadas na Somincor, S. A.
+[nome], Assistente Graduada de Clínica Geral, acumulação de funções privadas na Somincor, S. A.
 
-Benilde Rosa Fontes Heitor, Chefe de Serviço de Clínica Geral, acumulação de funções privadas no Instituto de Segurança Social, I. P. e no Lar da Santa Casa da Misericórdia de Vila Alva.
+[nome], Chefe de Serviço de Clínica Geral, acumulação de funções privadas no Instituto de Segurança Social, I. P. e no Lar da Santa Casa da Misericórdia de Vila Alva.
 
-Emília de Jesus Antunes Ferreira Duro, Assistente Graduada de Cirurgia Geral, acumulação de funções públicas na Escola Superior de Saúde de Beja do Instituto Politécnico de Beja.
+[nome], Assistente Graduada de Cirurgia Geral, acumulação de funções públicas na Escola Superior de Saúde de Beja do Instituto Politécnico de Beja.
 
-Jorge Manuel de Colos Pinto Pereira, Assistente Técnico, acumulação de funções privadas como mediador na Companhia de Seguros Império Bonança.
+[nome], Assistente Técnico, acumulação de funções privadas como mediador na Companhia de Seguros Império Bonança.
 
-Maria Raquel Martins Mateus, Assistente Técnica, acumulação de funções privadas na Clínica de Diagnósticos de Ferreira do Alentejo, Dr. Fernando Teixeira, S. A.
+[nome], Assistente Técnica, acumulação de funções privadas na Clínica de Diagnósticos de Ferreira do Alentejo, Dr. [nome], S. A.
 
-Ludovina Maria Pereira Martins, Assistente Operacional, acumulação de funções privadas em profissão liberal.
+[nome], Assistente Operacional, acumulação de funções privadas em profissão liberal.
 
-Maria Dalila Dias Rodrigues, Enfermeira, acumulação de funções privadas na Hidroalqueva, A. C. E.
+[nome], Enfermeira, acumulação de funções privadas na Hidroalqueva, A. C. E.
 
-Dalila Maria Barriga Cortes, Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-Vanda Machado Ascenção Catita, Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-Lúcia Domingos Marim Santos, Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-Teresa Afonso dos Santos, Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-Fátima Conceição Ratinho Caeiro, Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-Ana Isabel Véstia Carrasco, Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-José João Pacheco Lobo, Enfermeiro, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeiro, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-Fátima Maria Pereira Conceição Cano, Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-Sandra Cristina Pereira Lindeza Matos, Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-Paula Cristina Sacramento Bentes, Enfermeira, acumulação de funções privadas na Somincor, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Somincor, S. A.
 
-Joaquim José Garcia Góis, Enfermeiro, acumulação de funções privadas na Somincor, S. A.
+[nome], Enfermeiro, acumulação de funções privadas na Somincor, S. A.
 
-Maria de Fátima Vilaverde dos Santos Rocha, Enfermeira, acumulação de funções públicas na Escola Superior de Saúde de Beja do Instituto Politécnico de Beja.
+[nome], Enfermeira, acumulação de funções públicas na Escola Superior de Saúde de Beja do Instituto Politécnico de Beja.
 
-Francisco Luís Antunes dos Reis, Enfermeiro, acumulação de funções privadas na Mansão de S. José.
+[nome], Enfermeiro, acumulação de funções privadas na [nome].
 
-Luís Manuel Silva Santiago, Enfermeiro, acumulação de funções privadas no Centro Social e Paroquial Nossa Senhora da Luz.
+[nome], Enfermeiro, acumulação de funções privadas no Centro Social e Paroquial Nossa Senhora da Luz.
 
-Mariana José Borrelfo Galado, Enfermeira, acumulação de funções privadas como formadora.
+[nome], Enfermeira, acumulação de funções privadas como formadora.
 
-Manuel Diogo Contente André, Enfermeiro, acumulação de funções privadas na Casa de Repouso Quinta do Charro.
+[nome], Enfermeiro, acumulação de funções privadas na Casa de Repouso Quinta do Charro.
 
-Maria Jesus Fialho Caeiro, Enfermeira, acumulação de funções privadas no Hospital Particular do Algarve.
+[nome], Enfermeira, acumulação de funções privadas no Hospital Particular do Algarve.
 
-Luzia de Fátima Almeida Fialho, Enfermeira, acumulação de funções privadas na Santa Casa da Misericórdia de Ourique e na Casa de Povo de Panóias - Centro de Dia.
+[nome], Enfermeira, acumulação de funções privadas na Santa Casa da Misericórdia de Ourique e na Casa de Povo de Panóias - Centro de Dia.
 
-Paula Cristina de Sousa Palma Leão, Enfermeira, acumulação de funções privadas no Centro Paroquial e Social do Salvador de Beja.
+[nome], Enfermeira, acumulação de funções privadas no Centro Paroquial e Social do Salvador de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

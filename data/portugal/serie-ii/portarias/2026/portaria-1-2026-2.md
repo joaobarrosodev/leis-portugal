@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:993315635:por
 title: Portaria n.º 1/2026/2
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, ao assistente operacional Francisco António Gonçalves Soares.
+summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, ao assistente operacional [nome].
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1/2026/2
 
-Louvo, por proposta do Presidente do Conselho Diretivo do Instituto de Ação Social das Forças Armadas (IASFA), o Assistente Operacional Francisco António Gonçalves Soares, pela forma altamente meritória como desempenhou as suas funções, ao longo dos últimos 25 anos de serviço prestado no Centro de Apoio Social do Porto (CAS Porto), do IASFA, tendo evidenciado permanente dedicação, elevado profissionalismo e sentido de missão.
+Louvo, por proposta do Presidente do Conselho Diretivo do Instituto de Ação Social das Forças Armadas (IASFA), o Assistente Operacional [nome], pela forma altamente meritória como desempenhou as suas funções, ao longo dos últimos 25 anos de serviço prestado no Centro de Apoio Social do Porto (CAS Porto), do IASFA, tendo evidenciado permanente dedicação, elevado profissionalismo e sentido de missão.
 
 No exercício das suas funções, focadas essencialmente na manutenção e conservação dos equipamentos e infraestruturas, demonstrou competências técnicas sólidas e multifacetadas, assegurando com elevada proficiência a manutenção e funcionamento regular dos equipamentos da cozinha, do sistema de aquecimento, do sistema de ar condicionado, das instalações elétricas e reparação de canalizações, entre outras, áreas essenciais ao regular funcionamento do CAS Porto. A sua atuação caracterizou-se pela autonomia, rigor e eficácia, garantindo o bom estado operacional das infraestruturas sob sua responsabilidade.
 
@@ -98,9 +100,9 @@ O seu espírito de iniciativa, aliado ao pragmatismo e à preocupação constant
 
 Assumiu sempre uma postura de prontidão, assegurando apoio mesmo fora do horário laboral e aos fins de semana, perante situações imprevistas, contribuindo de forma decisiva para a continuidade operacional, para a segurança dos utentes e para a regularidade das atividades desenvolvidas na Estrutura Residencial para Pessoas Idosas, na Messe Residencial e na Residência Universitária do CAS Porto.
 
-Face ao percurso profissional exemplar, ao contributo prestado à missão do IASFA e às distintas qualidades pessoais e profissionais amplamente demonstradas, o Assistente Operacional Francisco António Gonçalves Soares é inteiramente merecedor deste público louvor, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Instituto de Ação Social das Forças Armadas e, em consequência, do Ministério da Defesa Nacional.
+Face ao percurso profissional exemplar, ao contributo prestado à missão do IASFA e às distintas qualidades pessoais e profissionais amplamente demonstradas, o Assistente Operacional [nome] é inteiramente merecedor deste público louvor, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Instituto de Ação Social das Forças Armadas e, em consequência, do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea d) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, alterado pelo [Decreto-Lei n.º 77/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), de 07 de novembro, concedo a Medalha da Defesa Nacional, 4.ª Classe, ao Assistente Operacional, Francisco António Gonçalves Soares.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea d) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, alterado pelo [Decreto-Lei n.º 77/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), de 07 de novembro, concedo a Medalha da Defesa Nacional, 4.ª Classe, ao Assistente Operacional, [nome].
 
 18 de dezembro de 2025. - O Ministro da Defesa Nacional, Nuno Melo.
 

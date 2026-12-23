@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de Oficiais TPAA
 
 Tenente-coronel:
 
-MAJ TPAA ADCN 043605-E José António Marques da Costa Ferreira NCSA
+MAJ TPAA ADCN [número] [nome]
 
-MAJ TPAA Q 045217-D Luís Manuel Duarte Pereira CTSFA
+MAJ TPAA Q [número] [nome]
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reforma do TCOR TPAA 043315-C Ivo Antunes Dias, verificada em 29 Nov 2010.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reforma do TCOR TPAA [número] [nome], verificada em 29 Nov 2010.
 
 Contam a antiguidade e os efeitos administrativos desde 29 Nov 2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 Out.
 
-Alfragide, 9 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Alfragide, 9 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204109951

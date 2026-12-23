@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração, de 28 de Novembro de 2008:
 
-Florentina Gomes Almeida Oliveira, cozinheira, do quadro de pessoal deste Hospital - autorizada a passagem à situação de licença sem vencimento pelo prazo de 90 dias, com efeitos a 03 de Dezembro de 2008.
+[nome], cozinheira, do quadro de pessoal deste Hospital - autorizada a passagem à situação de licença sem vencimento pelo prazo de 90 dias, com efeitos a 03 de Dezembro de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

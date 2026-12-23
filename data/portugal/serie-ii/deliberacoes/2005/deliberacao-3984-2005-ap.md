@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 3984/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 28 de Outubro de 2005:
 
-Considerando que o licenciado José Manuel Henriques Mota de Faria, assistente graduado da carreira médica de saúde pública do quadro de pessoal dos Serviços Centrais desta Sub-Região, cessou o exercício de funções dirigentes no cargo de coordenador sub-regional em 29 de Junho de 2005;
+Considerando que o licenciado [nome], assistente graduado da carreira médica de saúde pública do quadro de pessoal dos Serviços Centrais desta Sub-Região, cessou o exercício de funções dirigentes no cargo de coordenador sub-regional em 29 de Junho de 2005;
 
 Considerando que foi observado o disposto no n.º 1 do artigo 30.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro:
 

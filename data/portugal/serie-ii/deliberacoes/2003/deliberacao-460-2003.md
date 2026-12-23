@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 460/2003. - Por deliberação do conselho de administração deste Centro de 25 de Fevereiro de 2003:
 
-Carla Maria Belo Mourato - nomeada definitivamente, por conveniência de serviço, com efeitos a partir de 1 de Março de 2003, assistente de anestesiologia, da carreira médica hospitalar, do quadro deste Centro, em regime de tempo completo, trinta e cinco horas semanais, mediante prévia aprovação em concurso.
+[nome] - nomeada definitivamente, por conveniência de serviço, com efeitos a partir de 1 de Março de 2003, assistente de anestesiologia, da carreira médica hospitalar, do quadro deste Centro, em regime de tempo completo, trinta e cinco horas semanais, mediante prévia aprovação em concurso.
 
 Por deliberação do conselho de administração deste Centro de 27 de Fevereiro de 2003:
 
-Cristina Miranda Suárez - nomeada definitivamente, por conveniência de serviço, com efeitos a partir de 1 de Março de 2003, assistente de radioterapia, da carreira médica hospitalar, do quadro deste Centro, em regime de dedicação exclusiva de quarenta e duas horas semanais, mediante prévia aprovação em concurso.
+[nome] - nomeada definitivamente, por conveniência de serviço, com efeitos a partir de 1 de Março de 2003, assistente de radioterapia, da carreira médica hospitalar, do quadro deste Centro, em regime de dedicação exclusiva de quarenta e duas horas semanais, mediante prévia aprovação em concurso.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

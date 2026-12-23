@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44242
 title: Autorização da CNPD n.º 4065/2012
 short_title: null
-summary: Maria Amélia Vasco de Almeida Marcos — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Amélia Vasco de Almeida Marcos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n.° 3024/2012
 AUTORIZAÇÃO N.° 4065
 /2012
 I. Do Pedido
-Maria Amélia Vasco de Almeida Marcos notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar se o citrato de fentanilo transmucoso oral (ACTIQ®) controla a dor associada à colangiopancreatografia transcutânea (CPT), quimioembolização (QH) e radiofrequência hepática (RF) e qual o grau de satisfação dos doentes.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar se o citrato de fentanilo transmucoso oral (ACTIQ®) controla a dor associada à colangiopancreatografia transcutânea (CPT), quimioembolização (QH) e radiofrequência hepática (RF) e qual o grau de satisfação dos doentes.
 No estudo, que terá a duração estimada de doze meses, serão incluídos todos os doentes maiores de idade, sujeitos a colangiopancreatografia transcutânea (CPT), quimioembolização (QH) e radiofrequência hepática (RF) no Hospital Santa Maria.
 A participação no estudo implica a recolha de dados antes do procedimento intra-operatório, avaliando-se os parâmetros vitais, o estado de saúde do doente e o grau da dor.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será conservada no processo clínico do doente.
@@ -106,7 +106,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Maria Amélia Vasco de Almeida Marcos
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar se o citrato de fentanilo transmucoso oral (ACTIQ®) controla a dor associada à colangiopancreatografia transcutânea (CPT), quimioembolização (QH) e radiofrequência hepática (RF) e qual o grau de satisfação dos doentes.
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade, sexo, peso e altura), parâmetros vitais, avaliação do estado de consciência, avaliação da dor, procedimento realizado, efeitos adversos, satisfação do doente com ACTIQ®, necessidade de analgesia de resgate e avaliação do radiologista em relação à terapêutica.
 Entidades a quem podem ser comunicados: Não há.
@@ -124,7 +124,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Dos termos e condições fixados na Deliberação n.° 2271 2007 e na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 07 de Maio de 2012
-Ana Roque, Luís Paiva de Andrade, Vasco Almeida (Relator), Helena Delgado António, Carlos
+Ana Roque, Luís Paiva de Andrade, [nome] (Relator), Helena Delgado António, Carlos
 Campos Lobo, Luís Barroso
 Gres Sema
 Luís Lingnau da Silveira (Presidente)

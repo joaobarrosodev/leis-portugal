@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 177/2001 (2.ª série)
 
-Edital n.º 177/2001 (2.ª série). - Doutor José Alberto Nunes Ferreira Gomes, professor catedrático da Faculdade de Ciências da Universidade do Porto, vice-reitor da mesma Universidade faz saber que, pelo prazo de 30 dias úteis a contar da publicação do presente edital no Diário da República, se abre concurso documental para o provimento de uma vaga de professor catedrático do Departamento de Engenharia Civil - área do Departamento de Engenharia Civil desta Universidade.
+Edital n.º 177/2001 (2.ª série). - Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade do Porto, vice-reitor da mesma Universidade faz saber que, pelo prazo de 30 dias úteis a contar da publicação do presente edital no Diário da República, se abre concurso documental para o provimento de uma vaga de professor catedrático do Departamento de Engenharia Civil - área do Departamento de Engenharia Civil desta Universidade.
 
 Em conformidade com o estipulado nos artigos 37.º, 38.º, 40.º, 42.º e 43.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, observar-se-ão as seguintes disposições:
 
@@ -142,6 +144,6 @@ IV - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administra
 
 E, para constar, se lavrou o presente edital, que vai ser afixado nos lugares de estilo.
 
-E eu, Arnaldo António Gomes de Azevedo, Director de Serviços de Pessoal e Expediente da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
+E eu, [nome], Director de Serviços de Pessoal e Expediente da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
 
 1 de Março de 2001. - O Vice-reitor, José Ferreira Gomes.

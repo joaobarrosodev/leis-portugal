@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ I - Delegar na Presidente do Conselho de Administração, Catarina Maria Alves A
 
 16 - Autorizar a passagem de certidões e a emissão de cópia de documentos;
 
-17 - Poderes como Responsável Máximo da ULSLA, EPE, para acesso e registo de informação na plataforma de serviços online do Tribunal de Contas (eContas);
+17 - Poderes como Responsável [nome], EPE, para acesso e registo de informação na plataforma de serviços online do Tribunal de Contas (eContas);
 
 18 - Poderes para, em nome e representação da ULSLA, EPE, outorgar individualmente, todo e qualquer contrato, protocolo ou documento necessário à formalização e execução das deliberações de despesa, independentemente do seu valor, relativas a obras de simples conservação, reparação e beneficiação das instalações e equipamentos, bem como com locação e aquisição direta de bens, equipamentos ou prestação de serviços ou qualquer outra despesa, incluindo publicação no Diário da República e no Portal BaseGov;
 
@@ -166,7 +168,7 @@ o) Secretariado do Conselho de Administração.
 
 20 - No âmbito das áreas que lhe estão atribuídas, são delegadas competências para acompanhar e avaliar sistematicamente a atividade desenvolvida, responsabilizando os diferentes setores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos de qualidade dos serviços;
 
-II - Delegar no Vogal Executivo, Pedro Filipe Figueira Machado Ruas competências para:
+II - Delegar no Vogal Executivo, [nome] competências para:
 
 1 - Coordenar a gestão económica e financeira da ULSLA, EPE;
 
@@ -204,7 +206,7 @@ Aprovação de minuta do contrato;
 
 Outorga do contrato.
 
-13 - Poderes como Responsável Máximo da ULSLA, EPE, para acesso e registo de informação na plataforma de serviços online do Tribunal de Contas (eContas), nas ausências e impedimentos da Presidente do Conselho de Administração;
+13 - Poderes como Responsável [nome], EPE, para acesso e registo de informação na plataforma de serviços online do Tribunal de Contas (eContas), nas ausências e impedimentos da Presidente do Conselho de Administração;
 
 14 - Poderes para, em nome e representação da ULSLA, EPE, outorgar individualmente, todo e qualquer contrato, protocolo ou documento necessário à formalização e execução das deliberações de despesa, independentemente do seu valor, relativas a obras de simples conservação, reparação e beneficiação das instalações e equipamentos, bem como com locação e aquisição direta de bens, equipamentos ou prestação de serviços ou qualquer outra despesa, incluindo publicação no Diário da República e no Portal BaseGov;
 
@@ -228,7 +230,7 @@ h) Serviço de Nutrição (tutela conjunta com a Direção Clínica e com a Enfe
 
 16 - No âmbito das áreas que lhe estão atribuídas, são delegadas competências para acompanhar e avaliar sistematicamente a atividade desenvolvida, responsabilizando os diferentes setores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos de qualidade dos serviços;
 
-III - Delegar no Diretor Clínico para os cuidados de saúde hospitalares, José António Santana de Sousa e Costa competências para:
+III - Delegar no Diretor Clínico para os cuidados de saúde hospitalares, [nome] competências para:
 
 1 - Dirigir a atividade assistencial hospitalar da ULSLA, EPE, que compreende a coordenação da assistência prestada aos doentes e a qualidade, correção e prontidão dos cuidados de saúde prestados;
 
@@ -286,7 +288,7 @@ t) Conselho Coordenador da Avaliação do Desempenho da carreira médica, (tutel
 
 8 - No âmbito das áreas que lhe estão atribuídas, são delegadas competências para acompanhar e avaliar sistematicamente a atividade desenvolvida, responsabilizando os diferentes setores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos de qualidade dos serviços.
 
-IV - Delegar na Diretora Clínica para os Cuidados de Saúde Primários Zaida Cristina da Conceição Leal Alves, competências para:
+IV - Delegar na Diretora Clínica para os Cuidados de Saúde Primários [nome], competências para:
 
 1 - Supervisionar e coordenar a gestão das unidades integradas na área dos Cuidados de Saúde Primários;
 
@@ -338,7 +340,7 @@ r) Comissão de Feridas (tutela conjunta com o Diretor Clínico para os Cuidados
 
 7 - No âmbito das áreas que lhe estão atribuídas, são delegadas competências para acompanhar e avaliar sistematicamente a atividade desenvolvida, responsabilizando os diferentes setores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos de qualidade dos serviços.
 
-V - Delegar na Enfermeira Diretora, Ana Paula Parreira Palmeirinha Pinto competências para:
+V - Delegar na Enfermeira Diretora, [nome] competências para:
 
 1 - Coordenar tecnicamente a atividade de Enfermagem e Assistentes Operacionais a operarem na área assistencial da ULSLA, EPE, velando pela sua qualidade;
 
@@ -426,7 +428,7 @@ VII - O Conselho de Administração determina ainda:
 
 1 - As presentes delegações de competências não excluem a competência do Conselho de Administração para tomar resoluções sobre os mesmos assuntos.
 
-2 - Delegar competência para a autorização de despesa acima do montante de 150.000,00(euro) (cento e cinquenta mil euros) e até ao montante de 250.000,00(euro) (duzentos e cinquenta mil euros - inclusive), conjuntamente, na Presidente, Catarina Maria Alves Arizmendi Filipe, e no vogal executivo Pedro Filipe Figueira Machado Ruas.
+2 - Delegar competência para a autorização de despesa acima do montante de 150.000,00(euro) (cento e cinquenta mil euros) e até ao montante de 250.000,00(euro) (duzentos e cinquenta mil euros - inclusive), conjuntamente, na Presidente, Catarina Maria Alves Arizmendi Filipe, e no vogal executivo [nome].
 
 3 - A Presidente do Conselho de Administração será substituída, nas suas ausências e impedimentos, pelo Vogal por si designado, em conformidade com o disposto no n.º 3, do artigo 72.º, do DL n.º 52/2022, de 04 de agosto.
 

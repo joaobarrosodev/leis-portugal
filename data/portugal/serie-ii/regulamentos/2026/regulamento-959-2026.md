@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -705,8 +707,8 @@ Já com a regra do arredondamento
 | Cães de caça - Categoria E | 6,00 € |
 | Registo | 1,00 € |
 | Material Heráldico e Publicações |  |
-| Livro: A-Dos-Negros, de João Evangelista | 7,00 € |
-| Livro: A-dos-Negros, de João Quintino | 12,00 € |
+| Livro: A-Dos-Negros, de [nome] | 7,00 € |
+| Livro: A-dos-Negros, de [nome] | 12,00 € |
 | Galhardetes | 2,00 € |
 | Emblemas | 2,00 € |
 | Chapéus | 3,00 € |

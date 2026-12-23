@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16471-1957-251843
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16471-1957-251843
+  content_url: https://files.diariodarepublica.pt/1s/1957/11/26300/11351135.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:02:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 61186b58ec1d513f119b2090836145cafa949a9aaec090548a2b20acfe927fd2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:02:22Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16471
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/26300/11351135.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/26300/11351135.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional, que, nos termos do & 4.º do artigo 48.º do Decreto-Lei n.º 40 949, de 28 de Dezembro de 1956, os conselhos administrativos das unidades e estabelecimentos militares -da Força Aérea a seguir indicados sejam autorizados a sacar, em conta do capítulo 3.º do orçamento ordinário do Ministério das Finanças em vigor, as importâncias que lhes vão designadas: Artigo 102.º, n.º 3), alínea a):
+
+Base aérean.º 1... .... 114380
+
+Base aérea n.º 2. ....... 19.809$90
+
+Base aérea n.º 3. +. cc... 64.905$50
+
+Aeródromo-base n.º 2 257800 85.087$20 Artigo 102.º, n.º 3), alinea 5):
+
+Base atrea n.º 1... .... 41.702$20
+
+Base aérea n.º 2. .. 0... 26.828$90
+
+Base aérea n.º 3. . +... 149.410$20
+
+Base aérea n.º 6... .... p 101390 218.043$20 Artigo 102.º, n.º 3), alinea c):'
+
+Base aérea n.º Àl.cccccrcrcccas 285.698$50 Artigo 107.9, n.º 1):
+
+Depósito Geral de Material da Força Aérea. . 1.060$50 Subsecretariado de Estado da Aeronáutica, 20 de Novembro de 1957. — Pelo Ministro da Defesa Nacional, Kaulza Oliveira de Arriaga, Subsecretário de Estado da, Aeronáutica.

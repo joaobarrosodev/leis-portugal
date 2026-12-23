@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:132636099:por
 title: Decreto do Presidente da República n.º 20-J/2020
 short_title: null
-summary: É indultado do remanescente das penas de prisão, aplicadas a Félix Paiva da Fonseca de Oliveira no âmbito dos processos
-  n.os 49/11.8PAENT.1 e 156/07.1GBBNV, por razões humanitárias
+summary: É indultado do remanescente das penas de prisão, aplicadas a [nome] no âmbito dos processos n.os [número], por razões
+  humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -96,7 +96,7 @@ de 27 de abril
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição e do artigo 3.º da [Lei n.º 9/2020](https://diariodarepublica.pt/dr/detalhe/lei/9-2020-131338919), de 10 de abril, o seguinte:
 
-É indultado do remanescente das penas de prisão, aplicadas a Félix Paiva da Fonseca de Oliveira no âmbito dos processos n.os 49/11.8PAENT.1 e 156/07.1GBBNV, por razões humanitárias.
+É indultado do remanescente das penas de prisão, aplicadas a [nome] no âmbito dos processos n.os [número], por razões humanitárias.
 
 Assinado em 27 de abril de 2020.
 

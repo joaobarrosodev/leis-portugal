@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1816/2000 - AP. - Por deliberação de 6 de Setembro de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Horácio Manuel Santos Brás Morgado da Silva, assistente graduado do quadro deste Centro - concedida licença sem vencimento de longa duração a partir de 1 de Outubro de 2000.
+[nome], assistente graduado do quadro deste Centro - concedida licença sem vencimento de longa duração a partir de 1 de Outubro de 2000.
 
 26 de Setembro de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

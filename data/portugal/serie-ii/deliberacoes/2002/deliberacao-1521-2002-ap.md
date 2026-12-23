@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1521/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 13 de Junho de 2002:
 
-Teresa Maria Ferreira Almeida e Isabel Maria Gil Pereira, assistentes hospitalares de pneumologia do Hospital de São Pedro - Vila Real e do Centro Hospitalar de Cova da Beira, respectivamente - nomeadas, precedendo concurso público, assistentes de pneumologia da carreira médica hospitalar do quadro de pessoal do Hospital de São Teotónio - Viseu, com início de funções a 1 de Julho de 2002. (Isenta de visto do Tribunal de Contas.)
+[nome], assistentes hospitalares de pneumologia do Hospital de São Pedro - Vila Real e do Centro Hospitalar de Cova da Beira, respectivamente - nomeadas, precedendo concurso público, assistentes de pneumologia da carreira médica hospitalar do quadro de pessoal do Hospital de São Teotónio - Viseu, com início de funções a 1 de Julho de 2002. (Isenta de visto do Tribunal de Contas.)
 
 14 de Junho de 2002. - O Chefe da Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 864/2008
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente as subtenentes da classe de Técnicos Superiores Navais em Regime de Contrato 9101204, Ana Catarina de Brito Palma Mendonça, e 9102804, Liliana Sofia Calhau Teixeira, que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 09 de Julho de 2008, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do referido Estatuto.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente as subtenentes da classe de Técnicos Superiores Navais em Regime de Contrato [número], [nome], e [número], [nome], que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 09 de Julho de 2008, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do referido Estatuto.
 
-Estas militares, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe respectivamente, à esquerda da 9101004 segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato Filipa Cassiano Marques Pereira e à direita da 9103004 segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato Ivone Cristina Coelho Carapeta.
+Estas militares, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe respectivamente, à esquerda da [número] segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome] e à direita da [número] segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 21 de Outubro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

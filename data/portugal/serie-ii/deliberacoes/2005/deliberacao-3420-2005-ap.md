@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 3420/2005 - AP
 
-Deliberação n.º 3420/2005 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 16 de Setembro de 2005, foi anulado o despacho de nomeação de 9 de Junho de 2005 referente a Núria Alexandra Moreira Mendes Garcia classificada em 6.º lugar e Eva João de Jesus Santos classificada em 17.º lugar no concurso de enfermeiro, nível 1, do quadro de pessoal deste Centro Hospitalar, aberto por aviso publicado no Diário da República, 2.ª série, n.º 298, de 22 de Dezembro de 2004, em virtude de terem recusado o provimento a que tinham direito, devendo ser abatidas à lista de classificação do referido concurso.
+Deliberação n.º 3420/2005 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 16 de Setembro de 2005, foi anulado o despacho de nomeação de 9 de Junho de 2005 referente a [nome] classificada em 6.º lugar e [nome] classificada em 17.º lugar no concurso de enfermeiro, nível 1, do quadro de pessoal deste Centro Hospitalar, aberto por aviso publicado no Diário da República, 2.ª série, n.º 298, de 22 de Dezembro de 2004, em virtude de terem recusado o provimento a que tinham direito, devendo ser abatidas à lista de classificação do referido concurso.
 
 20 de Setembro de 2005. - O Presidente do Conselho de Administração, Vasco Rui Rodrigues de Noronha Trancoso.

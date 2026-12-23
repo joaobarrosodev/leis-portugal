@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Edital n.º 459/2002 (2.ª série) - AP
 
-Edital n.º 459/2002 (2.ª série) - AP. - António Manuel Leitão Borges, licenciado em Engenharia Civil e presidente da Câmara Municipal de Resende:
+Edital n.º 459/2002 (2.ª série) - AP. - [nome], licenciado em Engenharia Civil e presidente da Câmara Municipal de Resende:
 
 Faz público, em cumprimento do disposto no artigo 118.º do Código do Procedimento Administrativo, que a Câmara Municipal de Resende, na sua reunião de 6 de Agosto de 2002, aprovou o projecto de Regulamento Municipal de Utilização de Viaturas Municipais de Passageiros ao Serviço da Educação, Cultura, Desporto e Recreio, que irá manter-se em apreciação pública, pelo prazo de 30 dias úteis, contados da data da publicação do presente edital no Diário da República.
 

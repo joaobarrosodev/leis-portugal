@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Quadro de oficiais PILAV:
 
 Coronel:
 
-TCOR PILAV ADCN (019772-G) Vítor Fernando Anacleto Valério Fragoso - DELNATO.
+TCOR PILAV ADCN ([número]) [nome] - DELNATO.
 
-TCOR PILAV ADCN (031929-F) Jaime António Lourenço Proença - NAEWCFC.
+TCOR PILAV ADCN ([número]) [nome] - NAEWCFC.
 
-Nos termos do artigo 192.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, continuam na situação de adido em comissão normal, pelo que não ocupam a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MGEN PILAV (000239-K) João Carlos da Silva Calhau, verificada em 1 de Julho de 2000.
+Nos termos do artigo 192.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, continuam na situação de adido em comissão normal, pelo que não ocupam a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MGEN PILAV ([número]) [nome], verificada em 1 de Julho de 2000.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Julho de 2000.
 

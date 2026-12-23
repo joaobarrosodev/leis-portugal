@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -179,7 +181,7 @@ j) Declaração da Segurança Social como é carenciado.
 
 2 - O utente poderá beneficiar do apoio em qualquer uma das farmácias aderentes
 
-3 - Á data da elaboração do Projeto as farmácias aderentes são a Farmácia Perdigão e a Farmácia Caldense, permitindo a todo o momento a aderência a outras farmácias
+3 - Á data da elaboração do Projeto as farmácias aderentes são a [nome] e a Farmácia Caldense, permitindo a todo o momento a aderência a outras farmácias
 
 4 - A listagem a fornecer às farmácias será acompanhada de uma folha de registos para cada utente.
 

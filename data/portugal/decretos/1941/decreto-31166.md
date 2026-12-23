@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31166-1941-416587
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31166-1941-416587
+  content_url: https://files.diariodarepublica.pt/1s/1941/03/05600/02550255.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:15:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a816683f512846f5f768f4cda79e9915fcc0f8bf0aca99567879f73c5944d1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -88,18 +91,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:15:10Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31166
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/05600/02550255.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/05600/02550255.pdf)
+
+Aconselhando a prática a conveniência de se completar o disposto no artigo 73.º e seu § único do regulamento da conservação, arborização, polícia e cadastro das estradas, aprovado por decreto de 19 de Setembro de 1900, por forma que, mantendo-se o que se encontra determinado, possam, contudo, ser considerados casos especiais, em que a aplicação rígida das referidas disposições a certos edifícios seria de molde a prejudicar o seu valor arquitectónico ; .
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Ao artigo 73.º e seu § único, que passa a ser designado por § 1.º, do regulamento da conservação, arborização, polícia e cadastro das estradas, aprovado por decreto de 19 de Setembro de 1900, é acrescido o seguinte:
+
+§ 2.º O disposto no corpo dêste artigo e no seu § 1.º poderá deixar de observar-se, já quando se trato de edifícios cujo valor arquitectónico possa ser prejudicado pela aplicação dessas disposições, já quando se trate de edifícios, embora modestos, que façam parto de um conjunto harmônico e de interêsse que convenha respeitar, desde que os proprietários dos prédios em tais condições fiquem obrigados a executar as obras necessárias que lhes forem indicadas pela fiscalização para que, pela queda das águas, não sejam prejudicadas as estradas nem os seus usuários.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 10 de Março de 1941. — Antóxio Oscar DE FRAGoso CARMONA — António de Oliveira Salazar — Duarte Pacheco.

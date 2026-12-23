@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,63 +111,63 @@ Assim:
 
 Tendo em conta o perfil pretendido para os lugares de directores de serviços dos serviços de coordenação das delegações regionais a prover, o conselho directivo delibera, nos termos dos artigos 20.º, 21.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, nomear, em regime de substituição:
 
-No cargo de directora de serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Norte a licenciada Carla Maria Pinto Fernandes, técnica superior de emprego do quadro de pessoal deste Instituto;
+No cargo de directora de serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Norte a licenciada [nome], técnica superior de emprego do quadro de pessoal deste Instituto;
 
-No cargo de director de serviços de Gestão dos serviços de coordenação da Delegação Regional do Norte o licenciado Damião Elói Garrido de Castro, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de director de serviços de Gestão dos serviços de coordenação da Delegação Regional do Norte o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de director de serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Centro o licenciado António Alberto Magalhães da Costa, conselheiro de orientação profissional consultor do quadro de pessoal deste Instituto;
+No cargo de director de serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Centro o licenciado [nome], conselheiro de orientação profissional consultor do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços de Gestão dos serviços de coordenação da Delegação Regional do Centro a licenciada Zita Maria Oliveira da Silva Ambrósio, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços de Gestão dos serviços de coordenação da Delegação Regional do Centro a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional de Lisboa e Vale do Tejo a licenciada Isabel Maria Martins Henriques, conselheira de orientação profissional consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional de Lisboa e Vale do Tejo a licenciada [nome], conselheira de orientação profissional consultora do quadro de pessoal deste Instituto;
 
-No cargo de director de serviços de Gestão dos serviços de coordenação da Delegação Regional de Lisboa e Vale do Tejo o licenciado José Maria Fernandes Correia, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de director de serviços de Gestão dos serviços de coordenação da Delegação Regional de Lisboa e Vale do Tejo o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de director de serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Alentejo o licenciado José Francisco Varandas Costa, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de director de serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Alentejo o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de directora de serviços de Gestão dos serviços de coordenação da Delegação Regional do Alentejo a licenciada Felicidade de Jesus Vital Agostinho, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de directora de serviços de Gestão dos serviços de coordenação da Delegação Regional do Alentejo a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de director de serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Algarve o licenciado Adérito do Nascimento Silva, técnico superior de 2.ª classe ao serviço deste Instituto em regime de requisição;
+No cargo de director de serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Algarve o licenciado [nome], técnico superior de 2.ª classe ao serviço deste Instituto em regime de requisição;
 
-No cargo de director de serviços de Gestão dos serviços de coordenação da Delegação Regional do Algarve o licenciado Pedro Viçoso Ferreira, ao serviço deste Instituto em regime de requisição.
+No cargo de director de serviços de Gestão dos serviços de coordenação da Delegação Regional do Algarve o licenciado [nome], ao serviço deste Instituto em regime de requisição.
 
 Tendo em conta o perfil pretendido para os lugares de chefes de divisão dos serviços de coordenação das delegações regionais a prover, o conselho directivo delibera, nos termos dos artigos 20.º, 21.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, nomear, em regime de substituição:
 
-No cargo de chefe de divisão de Emprego da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Norte a licenciada Ana Maria Ferreira Gomes dos Santos, técnica superior de emprego do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão de Emprego da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Norte a licenciada [nome], técnica superior de emprego do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão da Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Norte a licenciada Maria Margarida Ferreira de Almeida Dias, técnica superior do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão da Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Norte a licenciada [nome], técnica superior do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão Financeira da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Norte a licenciada Susana Maria Carvalho Pinto de Menezes Nogueira, técnica superior do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão Financeira da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Norte a licenciada [nome], técnica superior do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão de Apoio Técnico e Administrativo da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Norte a licenciada Margarida Maria Lopes Matos Vieira Tinoco, técnica superior de emprego do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão de Apoio Técnico e Administrativo da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Norte a licenciada [nome], técnica superior de emprego do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão de Emprego da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Centro o licenciado José Domingos Sanches Ambrósio, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão de Emprego da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Centro o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão da Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Centro o bacharel Victor Manuel Morado Silva, técnico superior de formação consultor do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão da Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Centro o bacharel [nome], técnico superior de formação consultor do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão Financeira da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Centro a licenciada Maria Luís Paliotes Veiga Figueiredo, técnica superior do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão Financeira da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Centro a licenciada [nome], técnica superior do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão de Apoio Técnico e Administrativo da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Centro o licenciado José Afonso Queiró Abrantes de Lima, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão de Apoio Técnico e Administrativo da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Centro o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão de Emprego da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional de Lisboa e Vale do Tejo a licenciada Elsa Maria Teixeira Lopes Mano, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão de Emprego da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional de Lisboa e Vale do Tejo a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão da Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional de Lisboa e Vale do Tejo o licenciado António Saraiva Leitão, técnico superior do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão da Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional de Lisboa e Vale do Tejo o licenciado [nome], técnico superior do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão de Apoio Técnico e Administrativo da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional de Lisboa e Vale do Tejo a licenciada Ana Luísa Bebiano Ferreira, técnica superior assessora do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão de Apoio Técnico e Administrativo da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional de Lisboa e Vale do Tejo a licenciada [nome], técnica superior assessora do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão de Emprego da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Alentejo a licenciada Maria Alice Barbosa Cunha Caetano, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão de Emprego da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Alentejo a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão da Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Alentejo o licenciado Paulo André de Jesus Rosado, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão da Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Alentejo o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão Financeira da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Alentejo o licenciado Francisco Maria Figueiras Freixa, técnico superior consultor do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão Financeira da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Alentejo o licenciado [nome], técnico superior consultor do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão de Apoio Técnico e Administrativo da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Alentejo a licenciada Margarida Maria Manuela Coelho Casmarrinha Branquinho, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão de Apoio Técnico e Administrativo da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Alentejo a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão de Emprego da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Algarve a licenciada Marília dos Santos Mendonça, técnica superior consultora do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão de Emprego da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Algarve a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão da Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Algarve a licenciada Maria Manuela Lourenço Vairinhos Marinho, conselheira de orientação profissional consultora do quadro de pessoal deste Instituto;
+No cargo de chefe de divisão da Formação Profissional da Direcção de Serviços de Emprego e Formação Profissional dos serviços de coordenação da Delegação Regional do Algarve a licenciada [nome], conselheira de orientação profissional consultora do quadro de pessoal deste Instituto;
 
-No cargo de chefe de divisão Financeira da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Algarve a licenciada Celeste Maria Batista Inácio, técnica superior consultora do quadro de pessoal deste Instituto.
+No cargo de chefe de divisão Financeira da Direcção de Serviços de Gestão dos serviços de coordenação da Delegação Regional do Algarve a licenciada [nome], técnica superior consultora do quadro de pessoal deste Instituto.
 
 A presente deliberação produz efeitos nesta data.
 

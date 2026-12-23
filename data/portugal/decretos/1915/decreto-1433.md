@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1433-1915-286138
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1433-1915-286138
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/05900/02710271.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0244270712223d2c24354d80b812d2dc4e4d92e3fdf6e155044c9cb473c306fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:52Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1433
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/05900/02710271.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/05900/02710271.pdf)
+
+Tendo sido ordenadas diversas sindicâncias nos servi-«os dependentes do Ministério do Fomento, e não existindo no respectivo orçamento vorba destinada à satisfação dêsses encargos: hei por bem, sob proposta do Ministro do Fomento, com fundamento na lei n.º 275, de 8 de Agosto de 1914, e tendo ouvido o Conselho de Ministros, decretar que a favor do mesmo Ministério seja aberto no, das Finanças um crédito extraordinário da quantia de 4.000$, o qual será inscrito na despesa extraordinária do orçamento do primeiro dos mencionados Ministérios, para o corrente ano económico de 1914-1915, constituíndo o capítulo 17.º, sob a rubrica «Encargos de sindicâncias», e o artigo 85.º, com a designação «Para pagamento dc encargos resultantes de sindicâncias».
+
+O Presidente do Ministério e Ministro da Guerra c os Ministros das demais Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, em 20 e publicado em 25 de Março de 1915. — Mauuel de Arriaga — Joaquim Pereira Pimenta de Castro— Pedro Gomes Teiveira —Cruilherme Alves Moreira — José Jerónimo Rodrigues Monteiro -— José Joaquim Navier de Brito— Ieófilo José da Trindade — José Names da Ponte— José Maria Teixeira Cuimarães — Manuel Goulnrt de Medeiros.
+
+— essace— —

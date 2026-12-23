@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,33 +92,33 @@ Por meu despacho de 23 de abril de 2026 autorizei o pedido do diretor da Faculda
 
 Considerando o disposto no artigo 40.º da [Lei n.º 55/2025](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), de 28 de abril, que aprovou o Estatuto da Carreira de Investigação Científica e o regime comum das carreiras próprias de investigação científica em regime de direito privado, procede-se à retificação do despacho de nomeação do júri do referido concurso, pelo que onde se lê:
 
-«Docteur Katarzyna Wac, Professeure Ordinaire, Quality of Life Technologies lab, Faculté d’économie et de management, Université de Genève;
+«[nome], Professeure Ordinaire, Quality of Life Technologies lab, Faculté d’économie et de management, Université de Genève;
 
-Doutora Maria Isabel Silva Ferreira Lopes, Professora Catedrática do Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática do Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor José Luís Campos de Oliveira Santos, Professor Catedrático do Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático do Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto;
 
-Doutora Maria Helena Figueiredo Godinho, Professora Catedrática do Departamento de Ciência dos Materiais da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology da Universidade Nova de Lisboa;
+Doutora [nome], Professora Catedrática do Departamento de Ciência dos Materiais da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology da Universidade Nova de Lisboa;
 
-Doutor José Manuel Nunes Vicente Rebordão, Investigador Coordenador Jubilado do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], Investigador Coordenador Jubilado do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor António Joaquim Rosa Amorim Barbosa, Professor Catedrático do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Nuno Manuel Garcia dos Santos, Professor Catedrático do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa.»
+Doutor [nome], Professor Catedrático do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa.»
 
 deve ler-se:
 
-«Docteur Katarzyna Wac, Professeure Ordinaire, Quality of Life Technologies lab, Faculté d’économie et de management, Université de Genève;
+«[nome], Professeure Ordinaire, Quality of Life Technologies lab, Faculté d’économie et de management, Université de Genève;
 
-Doutora Maria Isabel Silva Ferreira Lopes, Professora Catedrática do Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática do Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor José Luís Campos de Oliveira Santos, Professor Catedrático do Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático do Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto;
 
-Doutora Maria Helena Figueiredo Godinho, Professora Catedrática do Departamento de Ciência dos Materiais da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology da Universidade NOVA de Lisboa;
+Doutora [nome], Professora Catedrática do Departamento de Ciência dos Materiais da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology da Universidade NOVA de Lisboa;
 
-Doutor António Joaquim Rosa Amorim Barbosa, Professor Catedrático do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Nuno Manuel Garcia dos Santos, Professor Catedrático do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa.»
+Doutor [nome], Professor Catedrático do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa.»
 
 25 de maio de 2026. - O Reitor, Luís Manuel dos Anjos Ferreira.
 

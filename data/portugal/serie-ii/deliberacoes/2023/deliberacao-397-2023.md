@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 397/2023
 
-Ao abrigo do n.º 1 e dos n.os 5 e 6 do artigo 37.º do RGPD, e do n.º 5 do artigo 12.º da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, o Conselho de Administração do Centro Hospitalar Universitário de Santo António designa, como Encarregada da Proteção de Dados do Centro Hospitalar Universitário de Santo António, a licenciada Elisabete da Silva Castela, administradora hospitalar, por deter as qualidades profissionais e as aptidões necessárias ao desempenho das inerentes funções, com efeito a 01 de março de 2023.
+Ao abrigo do n.º 1 e dos n.os 5 e 6 do artigo 37.º do RGPD, e do n.º 5 do artigo 12.º da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, o Conselho de Administração do Centro Hospitalar Universitário de Santo António designa, como Encarregada da Proteção de Dados do Centro Hospitalar Universitário de Santo António, a licenciada [nome], administradora hospitalar, por deter as qualidades profissionais e as aptidões necessárias ao desempenho das inerentes funções, com efeito a 01 de março de 2023.
 
 23 de março de 2023. - A Diretora do Serviço de Gestão de Recursos Humanos, Ilda Maria Correia de Magalhães.
 

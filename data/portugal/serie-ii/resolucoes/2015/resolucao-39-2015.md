@@ -5,7 +5,7 @@ title: Resolução n.º 39/2015
 short_title: null
 summary: Aprovação dos Planos Municipais de Emergência de Proteção Civil de Arcos de Valdevez, Figueira da Foz, Gondomar,
   Nisa, Ponte da Barca, Anadia, Espinho, Ponte de Lima, Redondo e Vidigueira e 1.ª Revisão dos Planos Municipais de Emergência
-  de Proteção Civil de Leiria, Seixal, Águeda e Odivelas
+  de Proteção Civil de Leiria, Seixal, [nome]
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ b) A 1.ª Revisão dos Planos Municipais de Emergência de Proteção Civil de L
 
 a) Os Planos Municipais de Emergência de Proteção Civil de Anadia, Espinho, Ponte de Lima, Redondo e Vidigueira, devendo os mesmos ser objeto de uma revisão intercalar até três anos da sua vigência;
 
-b) A 1.ª revisão dos Planos Municipais de Emergência de Proteção Civil de Águeda e Odivelas, devendo os mesmos ser objeto de uma revisão intercalar até três anos da sua vigência.
+b) A 1.ª revisão dos Planos Municipais de Emergência de Proteção Civil de [nome], devendo os mesmos ser objeto de uma revisão intercalar até três anos da sua vigência.
 
 16 de julho de 2015. - Pelo Presidente da Comissão Nacional de Proteção Civil, João Pinho de Almeida.
 

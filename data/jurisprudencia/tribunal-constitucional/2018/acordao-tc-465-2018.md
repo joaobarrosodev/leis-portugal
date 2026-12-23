@@ -153,7 +153,7 @@ Nos presentes autos, o digno magistrado do Ministério Público veio, em 13 de n
 
 24º
 
-A menor foi, com efeito, registada na Conservatória do Registo Civil de Loures, constando, do respetivo assento de nascimento, que a menor é filha de Ana Sofia Pinheiro Lopes Alves, mas encontrando-se omissa a paternidade (cfr. supra nº 2 das presentes contra-alegações e fls. 8 -9 dos autos).
+A menor foi, com efeito, registada na Conservatória do Registo Civil de Loures, constando, do respetivo assento de nascimento, que a menor é filha de [nome], mas encontrando-se omissa a paternidade (cfr. supra nº 2 das presentes contra-alegações e fls. 8 -9 dos autos).
 
 25º
 

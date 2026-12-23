@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 1049/2022
 
-Miguel Ângelo Silva Pereira, Presidente da Junta da União das Freguesias de Milhazes, Vilar de Figos e Faria, torna público que, a Assembleia da União das Freguesias, em sua sessão ordinária de 27 de junho corrente, aprovou a o Regulamento de Apoio às Famílias e Incentivo à Natalidade da União das Freguesias Milhazes, Vilar de Figos e Faria, nos termos da proposta da Junta da União das Freguesias de 7 de fevereiro último, o qual abaixo se transcreve, com as respetivas alterações.
+Miguel Ângelo Silva Pereira, Presidente da Junta da União das Freguesias de Milhazes, Vilar de Figos e Faria, torna público que, a Assembleia da União das Freguesias, em sua sessão ordinária de 27 de junho corrente, aprovou a o Regulamento de Apoio às Famílias e Incentivo à Natalidade da União das [nome], [nome], nos termos da proposta da Junta da União das Freguesias de 7 de fevereiro último, o qual abaixo se transcreve, com as respetivas alterações.
 
 19 de outubro de 2022. - O Presidente da Junta da União das Freguesias de Milhazes, Vilar de Figos e Faria, Miguel Ângelo Silva Pereira.
 
@@ -158,7 +160,7 @@ d) Caso o requerente ou requerentes não tenham idade para o recenseamento, deve
 
 ###### Artigo 7.º — Processo de Candidatura
 
-1 - A candidatura deve ser formalizada através de impresso próprio, fornecido gratuitamente aos interessados pela Junta da União das Freguesias de Milhazes, Vilar de Figos e Faria, sita no Largo Dom João Garcia de Guilhade, 57, 4755-333 Milhazes, entregue na secretaria presencialmente desta mesma Autarquia Local.
+1 - A candidatura deve ser formalizada através de impresso próprio, fornecido gratuitamente aos interessados pela Junta da União das Freguesias de Milhazes, Vilar de Figos e Faria, sita no Largo Dom João Garcia de Guilhade, 57, 4755-333 [nome], entregue na secretaria presencialmente desta mesma Autarquia Local.
 
 2 - A candidatura deverá ser acompanhada com os seguintes documentos:
 

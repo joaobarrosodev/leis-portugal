@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -307,7 +309,7 @@ g) Declaração emitida pelas Finanças e Segurança Social em como o estudante 
 
 1 - A competência de atribuição dos apoios é de Comissão para tanto designada pelo Reitor da UMa.
 
-2 - A comissão é composta por três membros, dois dos quais designados pelo Reitor e um pela sociedade comercial "Blandy, SGPS Lda.".
+2 - A comissão é composta por três membros, dois dos quais designados pelo Reitor e um pela sociedade comercial "Blandy, [nome].".
 
 ###### Artigo 8.º — Indeferimento das candidaturas
 
@@ -353,7 +355,7 @@ Todos os casos omissos são decididos por despacho do Reitor da UMa, ouvidos os 
 
 ###### Artigo 15.º — Vigência
 
-O presente regulamento é aplicável desde o ano letivo de 2014/2015 até ao ano letivo 2016/2017, sendo aplicável a anos letivos seguintes, na medida em que seja anualmente renovado o protocolo entre a UMa, SASUMa e a Blandy, SGPS Lda.
+O presente regulamento é aplicável desde o ano letivo de 2014/2015 até ao ano letivo 2016/2017, sendo aplicável a anos letivos seguintes, na medida em que seja anualmente renovado o protocolo entre a UMa, SASUMa e a Blandy, [nome].
 
 ###### Artigo 16.º — Entrada em vigor
 

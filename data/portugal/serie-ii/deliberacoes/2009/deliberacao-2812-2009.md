@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,27 +103,27 @@ Maria II, nos termos do artigo 1.º, n.º 1, alínea a) E n.º 7, do [Decreto-Le
 
 Alpeso - Construções, S. A.
 
-Aquino Construções, S. A.
+[nome], S. A.
 
 Lena Construções Atlântico
 
 Tecnorém - Engenharia e Construção, S. A.
 
-VPG - Vidal Pereira & Gomes;
+VPG - [nome] & Gomes;
 
 3 - Designar, nos termos do n.º 1, do Artigo 67.º, do Código dos Contratos
 
 Públicos, para Júri do Procedimento os seguintes elementos:
 
-Presidente - Engª. Margarida Maria da Costa Alves Veríssimo;
+Presidente - Engª. [nome];
 
-Vogais efectivos -Engº. César Luís Soares de Oliveira;
+Vogais efectivos -Engº. [nome];
 
-Isabel Cristina Pereira Martins da Silva;
+[nome];
 
-Vogais suplentes - Isabel Cristina Parracho Gonçalves Veiga;
+Vogais suplentes - [nome];
 
-Maria Adelaide Antunes Bengalinha.
+[nome].
 
 "Aprovado em minuta e por unanimidade, nos termos do n.º 3, do Artigo 92.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na actual redacção ".
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 183/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 23 de Dezembro de 1999:
 
-Jorge Miguel Pires, enfermeiro, nível 1, do quadro de pessoal do Subgrupo Hospital dos Capuchos e Desterro - nomeado, precedendo concurso público, enfermeiro, nível 1, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], enfermeiro, nível 1, do quadro de pessoal do Subgrupo Hospital dos Capuchos e Desterro - nomeado, precedendo concurso público, enfermeiro, nível 1, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
-Paula Cristina Carvalho Lucas dos Santos - nomeada, precedendo concurso público técnico de 2.ª classe, de terapia ocupacional, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu.
+[nome] - nomeada, precedendo concurso público técnico de 2.ª classe, de terapia ocupacional, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

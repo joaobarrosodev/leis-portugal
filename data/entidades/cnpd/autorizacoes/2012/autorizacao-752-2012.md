@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40910
 title: Autorização da CNPD n.º 752/2012
 short_title: null
-summary: Maria do Céu Teixeira Salvador — estudo sobre a ansiedade social em adolescentes
+summary: '[nome] — estudo sobre a ansiedade social em adolescentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria do Céu Teixeira Salvador'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 16993/2011
 AUTORIZAÇÃO N.° 752 12012
 Do Pedido
-Maria do Céu Teixeira Salvador notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo sobre a ansiedade social em adolescentes.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo sobre a ansiedade social em adolescentes.
 Serão incluídos no estudo os alunos de turmas do 9°, 10°, 11° e 12° anos, cujos representantes legais tenham consentido na sua participação.
 O estudo consiste no preenchimento de questionários sobre ansiedade social pelos alunos. Os participantes, que apresentem valores elevados nos questionários de despiste de dificuldades de ansiedade, serão ainda avaliados numa entrevista estruturada.
 Os consentimentos informados e autorizações dos encarregados de educação serão recolhidos pelos investigadores e/ou pelo director de turma ou psicólogo do Serviço de Psicologia e
@@ -124,7 +124,7 @@ Independentemente das medidas de segurança adoptadas pelo responsável pelo tra
 II.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n° 2 do artigo 7°, da alínea a) do nº1 do art. 28.º e do n.º 1 do art. 30.º ° da Lei de Protecção de Dados, autoriza-se o tratamento, nos seguintes termos e com as seguintes condições:
-Responsável pelo tratamento: Maria do Céu Teixeira Salvador
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo sobre a ansiedade social em adolescentes.
 Categoria de Dados pessoais tratados: código de participante, data de nascimento, sexo, ano de escolaridade, n.° de reprovações, localidade de residência, profissão do pai e da mãe, doenças físicas, tem acompanhamento psicológico, respostas aos questionários SAS-A, reacções aos testes, EAESSA, escala de incapacitação de sheehan na ansiedade social,
 MASC, CDI, CAMM, SA-AAQ, questionário de focus de atenção e escala de atenção auto-focada.

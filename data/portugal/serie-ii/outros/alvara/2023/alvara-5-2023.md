@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,7 +268,7 @@ Conforme o quadro de pessoal empresa.
 
 17 - Estrutura Técnica Responsável:
 
-O cargo de responsável técnico geral é exercido por João Paulo Fernandes Ribeiro e os cargos de responsável técnico substituto são exercidos por Amélia Regina Fernandes Ribeiro, Acácio Manuel Ventura Nascimento e Rute Isabel Marques Antunes, pessoas com comprovada experiência na área.
+O cargo de responsável técnico geral é exercido por [nome] e os cargos de responsável técnico substituto são exercidos por [nome], [nome], pessoas com comprovada experiência na área.
 
 18 - Planta de localização:
 

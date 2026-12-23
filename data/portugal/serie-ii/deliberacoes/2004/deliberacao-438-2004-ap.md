@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,51 +96,51 @@ Deliberação n.º 438/2004 - AP. - Por deliberação de sessão de 12 de Março
 
 Auxiliar de acção médica:
 
-Ana Elisabete Teles Pinto - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Ana Isabel Bento Iglécias - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Ana Maria Rodrigues Prazeres - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Ana Paula Rodrigues Lopes - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Angela Maria Carrilo Pão Alvo Lopes - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Fernando Prazeres Sequeira de Melo - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Helena Dias Tavares Rocha - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Helena Maria Fernandes Direito Saraiva e Afonso - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Hugo Alexandre Pinto Reis - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Hugo Rodrigues Mendonça - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Isabel Maria da Silva Alves Cardoso - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Julieta Casinda Carreiro - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Marco Paulo Neves Lopes - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Margarida Amélia Pecegueiro - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Maria Esmeralda Ferreira Correia Silva - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Maria Helena Ruas Coelho Guerreiro Fernandes - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Maria Luísa Pereira Gonçalves Ramada - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Maria de Lurdes Carreira Nunes Teixeira - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Maria Raquel Loureiro Lopes - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Mónica Joana Fernandes Ferreira Jorge de Almeida - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Sandra Maria Henriques Florindo - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Susana Carolina Carvalho Pires - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
-Vanda Maria Cabrita Nunes - 27 de Março de 2003.
+[nome] - 27 de Março de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

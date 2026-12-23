@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 188/2002 - AP. - Por deliberação de 5 de Dezembro de 2001 do conselho de administração:
 
-Homologada a acta de passagem à carreira de assistente graduada de ginecologia/obstetrícia, do quadro de pessoal deste Hospital, da Dr.ª Júlia Adelaide Pitrez Ferreira Lopes, ao abrigo da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, tendo o júri decidido por unanimidade a sua aprovação.
+Homologada a acta de passagem à carreira de assistente graduada de ginecologia/obstetrícia, do quadro de pessoal deste Hospital, da Dr.ª [nome], ao abrigo da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, tendo o júri decidido por unanimidade a sua aprovação.
 
 11 de Dezembro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

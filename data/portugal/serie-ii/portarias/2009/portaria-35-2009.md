@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Medicina
 
-Alferes 2011001, João Manuel Mendes António Palas.
+Alferes [número], [nome].
 
-Alferes 2011002, Luciana Andreia Fernandes Leite.
+Alferes [número], [nome].
 
 Estes oficiais contam a antiguidade relativa ao posto de tenente desde 1 de Outubro de 2007, data em que reuniram as condições de promoção previstas na alínea a) do n.º 1 do artigo 125.º, sendo-lhes devidos os vencimentos do novo posto desde a mesma data, nos termos do n.º 2 do artigo 133.º do referido Estatuto dos Militares da Guarda Nacional Republicana.
 

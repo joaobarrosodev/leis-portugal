@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 888/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 22 de Março de 2001:
 
-Maria Antónia Teles Quinteiro Lopes Paulo - nomeada técnica de 2.ª classe, ortopedista, 1.º escalão, por urgente conveniência de serviço, com efeitos a 22 de Março de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada técnica de 2.ª classe, ortopedista, 1.º escalão, por urgente conveniência de serviço, com efeitos a 22 de Março de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Abril de 2001. - O Chefe de Repartição, Domingos Moreira Lopes.

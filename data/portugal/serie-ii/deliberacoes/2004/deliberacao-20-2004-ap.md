@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 20/2004 - AP. - Por deliberação do conselho de administraç
 
 Centro de Saúde de Arcozelo:
 
-Maria Manuela Ferreira Guimarães - início em 2 de Setembro de 2003.
+[nome] - início em 2 de Setembro de 2003.
 
 Centro de Saúde de Vila do Conde:
 
-Maria José Silva Augusto - início em 27 de Agosto de 2003.
+[nome] - início em 27 de Agosto de 2003.
 
 5 de Dezembro de 2003. - A Coordenadora, Maria Georgina Cruz.

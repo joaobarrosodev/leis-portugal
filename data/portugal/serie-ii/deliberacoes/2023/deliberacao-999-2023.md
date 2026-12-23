@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 999/2023
 
-Em conformidade com a legislação vigente e com o Regulamento para a Gestão de Fundos de Maneio do ISCTE - Instituto Universitário de Lisboa, o Conselho de Gestão deliberou delegar no Presidente da Comissão Instaladora da Escola de Tecnologias Aplicadas, ISCTE - Sintra, Professor Doutor Ricardo Nuno Ferreira Paes Mamede, a competência para a gestão do fundo de maneio do ISCTE - Sintra, competindo-lhe assegurar a constituição e reconstituição do fundo de acordo com as respetivas necessidades, assegurar a guarda de valores e zelar pelas existências em cofre, manter rigorosamente atualizada a escrita da tesouraria e ainda a competência para autorizar pagamentos a dinheiro de despesas de reduzido montante em conta de fundo de maneio até ao limite anual de 500,00(euro) (quinhentos euros).
+Em conformidade com a legislação vigente e com o Regulamento para a Gestão de Fundos de Maneio do ISCTE - Instituto Universitário de Lisboa, o Conselho de Gestão deliberou delegar no Presidente da Comissão Instaladora da Escola de Tecnologias Aplicadas, ISCTE - Sintra, Professor Doutor [nome], a competência para a gestão do fundo de maneio do ISCTE - Sintra, competindo-lhe assegurar a constituição e reconstituição do fundo de acordo com as respetivas necessidades, assegurar a guarda de valores e zelar pelas existências em cofre, manter rigorosamente atualizada a escrita da tesouraria e ainda a competência para autorizar pagamentos a dinheiro de despesas de reduzido montante em conta de fundo de maneio até ao limite anual de 500,00(euro) (quinhentos euros).
 
 12 de setembro de 2023. - A Presidente do Conselho de Gestão, Maria Lurdes Rodrigues.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,21 +94,21 @@ Quadro de Oficiais TPAA:
 
 Alferes, a:
 
-ALF TABST 135717 E, Iolanda de Fátima Dias Rodrigues, CFMTFA
+ALF TABST [número] E, [nome], CFMTFA
 
 Alferes graduado em Tenente, os:
 
-TEN TPAA 134405 G, Bruno Daniel Pacheco Pinto, CFMTFA
+TEN TPAA [número] G, [nome], CFMTFA
 
-TEN TPAA 133139 G, Vera Lúcia Caldeira Monteiro, CRFA
+TEN TPAA [número] G, [nome], CRFA
 
-TEN TPAA 133142 G, Cristina Maria Sá Novais, BALUM
+TEN TPAA [número] G, [nome], BALUM
 
 Contam a antiguidade e os efeitos administrativos desde 01 de outubro de 2010.
 
 Preenchem vagas em aberto no respetivo Quadro.
 
-A primeira militar é colocada na respetiva lista de antiguidade imediatamente à esquerda da ALF/TPAA 133058-G Otília Margarida Rodrigues Manso e os restantes imediatamente à esquerda da TENG/ TPAA 132673-C Eunice Marques da Rocha Barreto, pela ordem indicada.
+A primeira militar é colocada na respetiva lista de antiguidade imediatamente à esquerda da ALF/TPAA [número] [nome] e os restantes imediatamente à esquerda da TENG/ TPAA [número] [nome], pela ordem indicada.
 
 Mantêm a posição remuneratória em que se encontram.
 

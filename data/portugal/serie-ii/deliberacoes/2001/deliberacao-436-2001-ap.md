@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 436/2001 - AP. - Por deliberação do conselho de administração de 25 de Janeiro de 2001:
 
-Maria de Lourdes Rodrigues Lemos Santos, técnica principal de diagnóstico e terapêutica, área de terapia ocupacional - nomeada definitivamente, precedendo concurso, técnica especialista de terapia ocupacional do quadro de pessoal deste Hospital, ficando exonerada do anterior lugar à data de aceitação da nomeação. Esta nomeação produz efeitos a 1 de Fevereiro de 2001.
+[nome], técnica principal de diagnóstico e terapêutica, área de terapia ocupacional - nomeada definitivamente, precedendo concurso, técnica especialista de terapia ocupacional do quadro de pessoal deste Hospital, ficando exonerada do anterior lugar à data de aceitação da nomeação. Esta nomeação produz efeitos a 1 de Fevereiro de 2001.
 
-Fernando José Oliveira - nomeado definitivamente, precedendo concurso, serralheiro civil do quadro de pessoal deste Hospital, ficando exonerado do anterior lugar à data de aceitação da nomeação.
+[nome] - nomeado definitivamente, precedendo concurso, serralheiro civil do quadro de pessoal deste Hospital, ficando exonerado do anterior lugar à data de aceitação da nomeação.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 262/2003 - AP. - Por deliberação do conselho de administração de 6 de Novembro de 2002, ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 4 de Dezembro de 2002:
 
-Ricardo Manuel Pereira Loução - renovado o contrato de trabalho a termo certo como fisioterapeuta, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir de 9 de Outubro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - renovado o contrato de trabalho a termo certo como fisioterapeuta, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir de 9 de Outubro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Dezembro de 2002. - O Director, Alfredo Lacerda Cabral.

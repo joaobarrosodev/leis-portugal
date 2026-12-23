@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -261,7 +263,7 @@ b) Todos os passageiros que realizem viagens com origem/destino na Área Metropo
 
 2 - Exclui-se do âmbito do presente regulamento:
 
-(i) Os passes sobre os quais incidam descontos tarifários determinados pelo Estado (designadamente os passes 4_18@escola.tp, os passes sub23@escola.tp) ou outros em vigor;
+(i) Os passes sobre os quais incidam descontos tarifários determinados pelo Estado (designadamente os passes 4_[número], os passes [número]) ou outros em vigor;
 
 (ii) Os passes de estudante no âmbito do transporte escolar da responsabilidade dos respetivos municípios;
 

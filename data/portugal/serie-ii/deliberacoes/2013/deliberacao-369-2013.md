@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Considerando a mudança de titular do cargo de diretor da Escola Superior de Educação e Comunicação da Universidade do Algarve, e nos termos do disposto nos n.os 1 e n.º 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e em harmonia com o artigo 35.º dos Estatutos da Universidade do Algarve, constantes do despacho normativo n.º 65/2008, do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 246, de 22 de dezembro de 2008, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, dos artigos 38.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, e dos artigos 35.º a 41.º do Código de Procedimento Administrativo, o Conselho de Gestão da Universidade do Algarve, em reunião realizada em 30 de janeiro, deliberou:
 
-Delegar no diretor da Escola Superior de Educação e Comunicação da Universidade do Algarve, Professor Doutor António Manuel da Conceição Guerreiro, a competência e poderes necessários para autorizar despesas, com a locação e aquisição de bens e serviços, até ao montante de (euro) 99 759,58.
+Delegar no diretor da Escola Superior de Educação e Comunicação da Universidade do Algarve, Professor Doutor [nome], a competência e poderes necessários para autorizar despesas, com a locação e aquisição de bens e serviços, até ao montante de (euro) 99 759,58.
 
 As competências ora delegadas podem ser subdelegadas nos termos, e ao abrigo do disposto nos artigos 36.º e seguintes do Código de Procedimento Administrativo.
 

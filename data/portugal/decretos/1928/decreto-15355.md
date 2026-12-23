@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15355-1928-645907
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15355-1928-645907
+  content_url: https://files.diariodarepublica.pt/1s/1928/04/08500/09150916.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:38:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a89f2e41c00d2bf4a7eecde36851b67190f2b20bf13fa9f20bb6ca0df18e771
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:38:06Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15355
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/08500/09150916.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/08500/09150916.pdf)
+
+As touradas foram entre nós proibidas por decreto de 19 de Setembro de 1836, por serem então consideradas como um divertimento bárbaro e impróprio das nações civilizadas, que servia unicamente para habituar os homens ao crime e à ferocidade;
+
+Revogado o decreto de 1836 pela lei de 30 de Junho de 1837, algumas vezes, a despeito da vigilância das autoridades competentes, se têm realizado touradas de morte; -
+
+Considerando que a portaria n.º 2:700, de 6 de Abril de 1921, proibiu terminantemente as touradas de morte;
+
+Considerando que é necessário estabelecer sanções pesadas para pôr côbro aos abusos que têm sido cometidos;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições: .
+
+Hei por bem] decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Em todo o território da República Portuguesa ficam absolutamente proibidas as touradas com touros de morte, quer quando realizadas nas praças a êsse fim especialmente destinadas, quer em qualquer outro recinto para êsse fim improvisado.
+
+§ único. À violação do preceito dêste artigo implica as seguintes penas:
+
+1.º O proprietário dos touros ou novilhos perdê-los há em favor da assistência pública;
+
+2.º Os empresários da praça onde se realizar a corrida serão punidos com multa de 50.000$ pela primeira vez, agravada segundo as regras gerais de direito, sendo encerrada a praça à 3.º reincidência;
+
+3.º O matador será punido com prisão correccional ató três anos, agravada cem multa nanca inferior a 10.000$, e não mais poderá trabalhar em praças portuguesas;
+
+4.º Quando a corrida'tiver Ingar em qualquer recinto que não tenha proprietário com idokeidade para pagar - à multa cominada no n.º 2.º será, solidariamente responsável por ela o dono dos touros ou novilhos.
+
+Art. 2.º Às penas cominadas nos números do § único do artigo anterior serão aplicadas em processo correccional,
+
+Art, 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento é execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 11 de Abril de 1928. — António Oscar DE Fragoso Carmona — José Vicente de Freitas — Jodo -José Simel de Cordes— Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa— Artur Ivens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

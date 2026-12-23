@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 593/2011
 
-Pela portaria n.º 1172/2007, publicada no Diário da República, 2.ª série, n.º 246, de 21 de Dezembro de 2007, foi autorizada a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, conjugado com o disposto no n.º 1 do artigo 124.º do [Decreto-Lei n.º 280/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402), ao município do Alandroal, do prédio rústico denominado «Castelo» correspondente à área interior da Fortaleza de Juromenha, descrito na Conservatória do Registo Predial de Alandroal sob o n.º 229/19980317, da freguesia de Juromenha (Nossa Senhora do Loreto) e inscrito na respectiva matriz predial sob o artigo 88 secção 003, da mesma freguesia, com vista à sua reconstrução e reconversão em unidade hoteleira.
+Pela portaria n.º 1172/2007, publicada no Diário da República, 2.ª série, n.º 246, de 21 de Dezembro de 2007, foi autorizada a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, conjugado com o disposto no n.º 1 do artigo 124.º do [Decreto-Lei n.º 280/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402), ao município do Alandroal, do prédio rústico denominado «Castelo» correspondente à área interior da Fortaleza de Juromenha, descrito na Conservatória do Registo Predial de Alandroal sob o n.º [número], da freguesia de Juromenha (Nossa Senhora do Loreto) e inscrito na respectiva matriz predial sob o artigo 88 secção 003, da mesma freguesia, com vista à sua reconstrução e reconversão em unidade hoteleira.
 
 Posteriormente, pela portaria n.º 382/2008, publicada no Diário da República, 2.ª série, n.º 68, de 7 de Abril de 2008, foi alterado o prazo estabelecido no § 6.º da citada portaria, em virtude de o mesmo não contemplar o proposto e aceite pelo município de Alandroal.
 

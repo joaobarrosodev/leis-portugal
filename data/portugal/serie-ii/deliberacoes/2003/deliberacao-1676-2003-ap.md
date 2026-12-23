@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1676/2003 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 5 de Novembro de 2003:
 
-Noémia Guerreiro Duarte Vitorino, técnica de fisioterapia de 1.ª classe - nomeada definitivamente, precedendo concurso, técnica de fisioterapia principal do quadro deste Hospital, ficando exonerada do lugar que ocupa à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de fisioterapia de 1.ª classe - nomeada definitivamente, precedendo concurso, técnica de fisioterapia principal do quadro deste Hospital, ficando exonerada do lugar que ocupa à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 13 de Novembro de 2003. - A Administradora-Delegada, Anabela Chau.

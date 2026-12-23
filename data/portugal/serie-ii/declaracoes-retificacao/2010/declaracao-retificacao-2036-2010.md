@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,15 +106,15 @@ A remuneração é a correspondente ao escalão e índice, da categoria de asses
 
 Onde se lê:
 
-«1.º Vogal Suplente: Maria Fátima Moura G. Cimadeira, Assessora Superior Saúde, Serviços Farmacêuticos, ARSLVT, I. P.
+«1.º Vogal Suplente: [nome], Assessora Superior Saúde, Serviços Farmacêuticos, ARSLVT, I. P.
 
-2.º Vogal Suplente: Mónica Isabel Silva Bernardo, Assistente Principal Saúde, Serviços Farmacêuticos, ARSLVT, I. P.»
+2.º Vogal Suplente: [nome], Assistente Principal Saúde, Serviços Farmacêuticos, ARSLVT, I. P.»
 
 deve ler-se:
 
-«1.º Vogal suplente: Maria Fátima Moura G. Cimadeira, assessora de saúde, serviços farmacêuticos, ARSLVT, I. P.
+«1.º Vogal suplente: [nome], assessora de saúde, serviços farmacêuticos, ARSLVT, I. P.
 
-2.º Vogal suplente: Maria Alice Fernandes dos Santos, assessora superior de saúde, serviços farmacêuticos, ARSLVT, I. P.»
+2.º Vogal suplente: [nome], assessora superior de saúde, serviços farmacêuticos, ARSLVT, I. P.»
 
 Face ao que antecede, o prazo de abertura do procedimento concursal a que respeita a presente declaração rectificativa começa a contar no dia seguinte à sua publicação.
 

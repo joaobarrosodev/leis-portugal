@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 272/2008
 
-Junto das instalações da empresa Mitsubishi Fuso Truck Europe - Sociedade Europeia de Automóveis, S. A., com sede no Tramagal, funciona o posto fiscal do Tramagal, criado pela [Portaria n.º 20436](https://diariodarepublica.pt/dr/detalhe/portaria/20436-1964-470187), de 16 de Março de 1964, objectivamente destinado ao controlo dos movimentos de entrada e saída de mercadorias, em suspensão de Imposto sobre o Valor Acrescentado, no entreposto fiscal não aduaneiro.
+Junto das instalações da empresa [nome] - Sociedade Europeia de Automóveis, S. A., com sede no Tramagal, funciona o posto fiscal do Tramagal, criado pela [Portaria n.º 20436](https://diariodarepublica.pt/dr/detalhe/portaria/20436-1964-470187), de 16 de Março de 1964, objectivamente destinado ao controlo dos movimentos de entrada e saída de mercadorias, em suspensão de Imposto sobre o Valor Acrescentado, no entreposto fiscal não aduaneiro.
 
 Com as recentes alterações ao Código do IVA, em vigor a partir de 1 de Julho de 2007, a empresa optou por prescindir do entreposto fiscal não aduaneiro e do entreposto franco, agora extintos.
 
@@ -105,7 +107,7 @@ Deste modo, resultam alteradas as condições e os pressupostos que justificaram
 
 Assim, ouvida a Guarda Nacional Republicana, manda o Governo, pelos Ministros das Finanças e da Administração Pública e da Administração Interna, ao abrigo do disposto no n.º 3º e § único do artigo 4.º da Reforma Aduaneira, aprovada pelo [Decreto-Lei n.º 46311](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46311-1965-234506), de 27 de Abril de 1965, conjugado com o artigo 46.º da [Lei n.º 63/2007](https://diariodarepublica.pt/dr/detalhe/lei/63-2007-629449), de 06 de Novembro, o seguinte:
 
-1.º É extinto o Posto Fiscal do Tramagal, a funcionar junto das instalações da empresa Mitsubishi Fuso Truck Europe - Sociedade Europeia de Automóveis, S. A.
+1.º É extinto o Posto Fiscal do Tramagal, a funcionar junto das instalações da empresa [nome] - Sociedade Europeia de Automóveis, S. A.
 
 2.º É rectificado, em conformidade com o número anterior, o mapa II anexo à Reforma Aduaneira, aprovada pelo [Decreto-Lei n.º 46311](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46311-1965-234506), de 27 de Abril de 1965.
 

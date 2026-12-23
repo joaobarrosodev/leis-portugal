@@ -4,7 +4,7 @@ id: pt:dre:829821:por
 title: Declaração de Rectificação n.º 1285/2011
 short_title: null
 summary: Rectifica o aviso n.º 15 825/2011, publicado no Diário da República, 2.ª série, n.º 154, de 11 de Agosto de 2011
-  - Escola Secundária com 3.º Ciclo do Ensino Básico Dr. Joaquim Gomes Ferreira Alves
+  - Escola Secundária com 3.º Ciclo do Ensino Básico Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 349/2010
 
-Após publicação no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010, a pp. 613 e 614, do aviso n.º 396/2010, rectifica-se que onde se lê «Jorge Manuel Pinheiro Dias Freixo, Major de Infantaria» deve ler-se «Paulo Jorge Contumélias Tavares, major TPAA».
+Após publicação no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010, a pp. 613 e 614, do aviso n.º 396/2010, rectifica-se que onde se lê «[nome], Major de Infantaria» deve ler-se «[nome], major TPAA».
 
 4 de Fevereiro de 2010. - O Director, Álvaro Sabino Guerreiro, VALM.
 

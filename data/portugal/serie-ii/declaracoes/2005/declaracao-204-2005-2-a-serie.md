@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ Declaração n.º 204/2005 (2.ª série). - Nos termos do disposto no n.º 1 do 
 
 Associação de Estudantes da Escola Superior de Saúde ... 555
 
-Carlos Miguel Coelho Jacinto ... 50
+[nome] ... 50
 
-Rui Pedro Pereira Ramos ... 890
+[nome] ... 890
 
-Ricardo Jorge C. Lemos ... 320
+[nome] ... 320
 
-Pedro André de Sousa Afonso ... 180
+[nome] ... 180
 
 6 de Setembro de 2005. - O Administrador, António José Martins Afonso.

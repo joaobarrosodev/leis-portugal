@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:25697253:por
 title: Declaração n.º 98/2014
 short_title: null
-summary: Reconhece a CPA- Atividades Educativas, S. A. , titular do Colégio Pedro Arrupe, estabelecimento de ensino particular,
+summary: Reconhece a CPA- Atividades Educativas, S. A. , titular do Colégio [nome], estabelecimento de ensino particular,
   com atividades regulares consideradas de interesse educacional, pelo que os donativos recebidos no ano de 2013, podem beneficiar
   do regime fiscal
 jurisdiction: portugal
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Declaração n.º 98/2014
 
-Nos termos do n.º 10 do artigo 62.º do Estatuto dos Benefícios Fiscais (E.B.F.), aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de julho, na sua redação atual, reconhece-se que a CPA -Atividades Educativas, S.A., titular do Colégio Pedro Arrupe, com o número de identificação coletiva 509138705, é um estabelecimento de ensino particular que se enquadra na alínea g)do n.º 6 daquele artigo do EBF e que prossegue atividades regulares consideradas de interesse educacional, pelo que e conforme previamente requerido pela referida entidade, os donativos recebidos no ano de 2013, podem beneficiar do regime fiscal previsto no Cap. X do E.B.F., desde que os respetivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer divida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à Segurança Social, ou, tendo-a, sendo exigível, a mesma tenha sido objeto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
+Nos termos do n.º 10 do artigo 62.º do Estatuto dos Benefícios Fiscais (E.B.F.), aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de julho, na sua redação atual, reconhece-se que a CPA -Atividades Educativas, S.A., titular do Colégio [nome], com o número de identificação coletiva [número], é um estabelecimento de ensino particular que se enquadra na alínea g)do n.º 6 daquele artigo do EBF e que prossegue atividades regulares consideradas de interesse educacional, pelo que e conforme previamente requerido pela referida entidade, os donativos recebidos no ano de 2013, podem beneficiar do regime fiscal previsto no Cap. X do E.B.F., desde que os respetivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer divida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à Segurança Social, ou, tendo-a, sendo exigível, a mesma tenha sido objeto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
 
 23 de maio de 2014. - O Ministro da Educação e Ciência, Nuno Paulo de Sousa Arrobas Crato.
 

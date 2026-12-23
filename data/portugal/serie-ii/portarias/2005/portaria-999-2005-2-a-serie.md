@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 999/2005 (2.ª série)
 
-Portaria n.º 999/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao 31001187, agente da PM de 1.ª classe Luís Filipe do Santos Nunes, 21000602, agente da PM de 3.ª classe Hugo Manuel Lapas Cocheno, e 31000702, agente de 3.ª classe Carlos Alberto Raimundo da Silva Santos, que constam da relação adjunta a esta portaria e da qual faz parte integrante.
+Portaria n.º 999/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao [número], agente da PM de 1.ª classe [nome], [número], agente da PM de 3.ª classe [nome], e [número], agente de 3.ª classe [nome], que constam da relação adjunta a esta portaria e da qual faz parte integrante.
 
 16 de Setembro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 

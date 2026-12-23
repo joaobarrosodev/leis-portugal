@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2440378:por
 title: Deliberação n.º 8/2007/A
 short_title: null
-summary: Lista de classificação final do candidato Dr. André Pereira da Silva Forjaz de Sampaio
+summary: Lista de classificação final do candidato Dr. [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de 7 de Fevereiro de 2007, torna-se pública a lista de classificação final do candidato admitido ao concurso institucional interno geral de ingresso para uma vaga de assistente hospitalar de ginecologia/obstetrícia do quadro de pessoal do Hospital do Divino Espírito Santo, cujo aviso foi publicado no Diário da República, 2.ª série, n.º 229, de 28 de Novembro de 2006:
 
-Dr. André Pereira da Silva Forjaz de Sampaio - 17,66 valores.
+Dr. [nome] - 17,66 valores.
 
 Da homologação cabe recurso nos termos da secção VII da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785).
 

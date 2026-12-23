@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,36 +90,36 @@ Autorizados a praticar o regime de horário acrescido, os seguintes enfermeiros:
 
 Com efeitos a 1 de Fevereiro de 2000:
 
-Rosa Maria Carvalho Frasés Castro.
+[nome].
 
 Com efeitos a 1 de Março de 2000:
 
-Cândida Otelinda Guedes Silva Azevedo.
+[nome].
 
-Eduarda Maria France dos Santos.
+[nome].
 
-Manuela Maria Ferreira Rios.
+[nome].
 
-Paula Cristina Barbedo do Carmo.
+[nome].
 
 Com efeitos a 1 de Junho de 2000:
 
-Cláudia Cristina Vieira da Silva.
+[nome].
 
-Élio Fernando Familiar Castro Brito.
+[nome].
 
-Joaquim Barreto Sobral.
+[nome].
 
-Laura Graça Pimentel P. T. Santos.
+[nome].
 
-Maria Mendes Gameiro Araújo.
+[nome].
 
-Maria Celeste Sobral Simões Oliveira.
+[nome].
 
-Rosa Maria Rodrigues Junqueiro.
+[nome].
 
-Sara Dora Lapa Sousa Reis Moreira.
+[nome].
 
-Susana Maria Leite Silva Costa Valverde.
+[nome].
 
 23 de Maio de 2000. - O Presidente do Conselho de Administração, António J. Sousa e Silva.

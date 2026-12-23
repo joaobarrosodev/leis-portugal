@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ validation:
 
 Portaria n.º 1693/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104)(ver nota 1), de 29 de Agosto (LOBOFA), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais, o seguinte:
 
-As lotações normal e completa do NRP Almeida Carvalho, estabelecidas pela portaria do almirante Chefe do Estado-Maior da Armada de 27 de Julho de 1988(ver nota 2), com a alteração introduzida pelo despacho do almirante Chefe do Estado-Maior da Armada n.º 12/93(ver nota 3), de 9 de Fevereiro, é alterada, pelo que onde se lê "Marinha:
+As lotações normal e completa do NRP [nome], estabelecidas pela portaria do almirante Chefe do Estado-Maior da Armada de 27 de Julho de 1988(ver nota 2), com a alteração introduzida pelo despacho do almirante Chefe do Estado-Maior da Armada n.º 12/93(ver nota 3), de 9 de Fevereiro, é alterada, pelo que onde se lê "Marinha:
 
 Oficiais subalternos (c) - 2"
 
 "(c) Um oficial especializado em electrotecnia (T) e o outro da Reserva Naval da classe de Marinha."
 
-"(e) Um ETI, um ETC." deve ler-se "Marinha:
+"(e) [nome], um ETC." deve ler-se "Marinha:
 
 Oficiais subalternos - 2"
 
 "(c) Em branco"
 
-"(e) Um ETI ou TN-ELT (pode ser subsargento), um ETC.".
+"(e) [nome] ou TN-ELT (pode ser subsargento), um ETC.".
 
 21 de Setembro de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.
 

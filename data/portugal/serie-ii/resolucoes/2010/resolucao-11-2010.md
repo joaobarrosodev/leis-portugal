@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,8 +78,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1474518:por
-  label: "Substituído o Prof. Doutor António Nuno Fernandes Gonçalves Henriques, nomeado pelo presente diploma, pela RES.29/2010.08.11.2010.PCM,\
-    \ DR.IIS [216] de 08.11.2010\0\0"
+  label: "Substituído o Prof. [nome], nomeado pelo presente diploma, pela RES.29/2010.08.11.2010.PCM, DR.IIS [216] de 08.11.2010\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/29-2010-1474518
   date: '2010-11-08'
 - type: cites
@@ -112,11 +114,11 @@ Embaixador José Joaquim Esteves dos Santos de Freitas Ferraz, director-geral do
 
 Prof.ª Doutora Maria Inês Ferreira Drumond de Sousa, directora-geral do Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais do Ministério das Finanças e da Administração Pública.
 
-Prof.ª Doutora Sara Cristina Falcão Gonçalves Casaca Ferreira, presidente da Comissão para a Cidadania e a Igualdade de Género.
+Prof.ª [nome], presidente da Comissão para a Cidadania e a Igualdade de Género.
 
 Prof. Doutor João Rodrigo Reis Carvalho Leão, director-geral do Gabinete de Estratégia e Estudos do Ministério da Economia, da Inovação e do Desenvolvimento.
 
-Mestre José Carlos Queiroz Pinheiro Henriques, director do Gabinete de Planeamento Estratégico e Relações Internacionais do Ministério das Obras Públicas, Transportes e Comunicações.
+Mestre [nome], director do Gabinete de Planeamento Estratégico e Relações Internacionais do Ministério das Obras Públicas, Transportes e Comunicações.
 
 Dr.ª Maria Manuela dos Santos Proença, directora-geral do Departamento de Prospectiva e Planeamento e Relações Internacionais do Ministério do Ambiente e do Ordenamento do Território.
 
@@ -128,23 +130,23 @@ Dr. Edmundo Luís Mendes Gomes, director-geral do Gabinete de Gestão Financeira
 
 Dr.ª Carolina Maria Gomes Ferra, directora-geral da Administração e do Emprego Público.
 
-Dr.ª Nelza Maria Alves Vargas Florêncio, secretária-geral do Ministério da Administração Interna.
+Dr.ª [nome], secretária-geral do Ministério da Administração Interna.
 
-Mestre Paulo Eurico Alves Variz, subdirector-geral da Direcção-Geral das Actividades Económicas.
+Mestre [nome], subdirector-geral da Direcção-Geral das Actividades Económicas.
 
-Mestre Luís Bruno Dimas Fernandes, director-adjunto do Gabinete de Planeamento e Políticas do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas.
+Mestre [nome], director-adjunto do Gabinete de Planeamento e Políticas do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas.
 
 Prof. Doutor António Nuno Fernandes Gonçalves Henriques, director-geral da Agência Portuguesa do Ambiente.
 
 Dr. Fernando Ribeiro Lopes, director-geral do Emprego e Relações de Trabalho.
 
-Dr.ª Rita Sofia de Brito Gião, adjunta do Gabinete da Ministra da Saúde.
+Dr.ª [nome], adjunta do Gabinete da Ministra da Saúde.
 
-Prof. Doutor Luís Pereira de Quintanilha e Mendonça Dias Torres Magalhães, presidente da UMIC - Agência para a Sociedade do Conhecimento, I. P.
+Prof. [nome], presidente da UMIC - Agência para a Sociedade do Conhecimento, I. P.
 
 3 - Designar como representante efectivo do sector empresarial do Estado no Conselho Económico e Social o Dr. Carlos Manuel Durães da Conceição, director-geral do Tesouro.
 
-4 - Designar como suplente do representante indicado no número anterior o Dr. João Manuel de Castro Plácido Pires, presidente do conselho de administração da PARPÚBLICA - Participações Públicas, SGPS, S. A.
+4 - Designar como suplente do representante indicado no número anterior o Dr. [nome], presidente do conselho de administração da PARPÚBLICA - Participações Públicas, SGPS, S. A.
 
 15 de Abril de 2010. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 

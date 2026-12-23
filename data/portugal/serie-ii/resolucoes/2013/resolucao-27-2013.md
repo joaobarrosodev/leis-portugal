@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,17 +136,17 @@ Nos termos dos artigos 5.º e 6.º dos Estatutos da Comissão de Recrutamento e 
 
 Ministério das Finanças
 
-Suplente do vogal não permanente - Maria Joana Andrade Ramos, Diretora-Geral da Direção-Geral da Administração e do Emprego Público, na sequência da cessação de funções de Carolina Maria Gomes Ferra;
+Suplente do vogal não permanente - Maria Joana Andrade Ramos, Diretora-Geral da Direção-Geral da Administração e do Emprego Público, na sequência da cessação de funções de [nome];
 
 Ministério da Economia:
 
-Vogal não permanente - Maria Ermelinda Paulo Rodrigues da Silva Carrachás, Secretária-Geral do Ministério da Economia, na sequência da cessação de funções de Octávio Félix de Oliveira;
+Vogal não permanente - [nome], Secretária-Geral do Ministério da Economia, na sequência da cessação de funções de [nome];
 
 Ministério do Ambiente, Ordenamento do Território e Energia:
 
-Vogal não permanente - Nuno Sanchez Lacasta, Presidente da Agência Portuguesa do Ambiente, I.P.;
+Vogal não permanente - [nome], Presidente da Agência Portuguesa do Ambiente, I.P.;
 
-Suplente do vogal não permanente - Nuno Miguel Banza, Subinspetor-Geral da Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território;
+Suplente do vogal não permanente - [nome], Subinspetor-Geral da Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território;
 
 2 - Determinar que se mantêm em funções os restantes vogais não permanentes da CReSAP e os respetivos suplentes, referidos na [Resolução n.º 27/2012](https://diariodarepublica.pt/dr/detalhe/resolucao/27-2012-915813), de 21 de junho, publicada no Diário da República, 2.ª série, n.º 144, de 26 de julho, e no [Despacho (extrato) n.º 14885/2012](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14885-2012-2846693), de 9 de novembro, publicado no Diário da República, 2.ª série, n.º 225, de 21 de novembro.
 
@@ -158,33 +160,33 @@ Presidência do Conselho de Ministros:
 
 Ministério das Finanças:
 
-- Maria Asensio Menchero, Investigadora Principal da Direção-Geral da Administração e do Emprego Público;
+- [nome], Investigadora Principal da Direção-Geral da Administração e do Emprego Público;
 
 Ministério dos Negócios Estrangeiros:
 
-- Carla Clementina Ventura Alves Freire, Técnica Superior da Inspeção-Geral Diplomática e Consular;
+- [nome], Técnica Superior da Inspeção-Geral Diplomática e Consular;
 
 Ministério da Defesa Nacional
 
-- Ana Isabel Fernandes, Diretora de Recursos Humanos da Secretaria-Geral do Ministério da Defesa Nacional;
+- [nome], Diretora de Recursos Humanos da Secretaria-Geral do Ministério da Defesa Nacional;
 
 Ministério da Administração Interna
 
-- Rui Alberto Pereira Maeiro, Diretor de Serviços da Direção de Serviços de Gestão de Recursos Organizacionais da Secretaria-Geral do Ministério da Administração Interna;
+- [nome], Diretor de Serviços da Direção de Serviços de Gestão de Recursos Organizacionais da Secretaria-Geral do Ministério da Administração Interna;
 
 Ministério da Economia
 
-- João Santiago Leão Ponce Dentinho, Vogal do Conselho Diretivo do Instituto da Construção e do Imobiliário, I.P.;
+- [nome], Vogal do Conselho Diretivo do Instituto da Construção e do Imobiliário, I.P.;
 
 Ministério do Ambiente, Ordenamento do Território e Energia
 
-- João Manuel Santos Vieira, Diretor de Serviços do Instituto da Habitação e da Reabilitação Urbana, I.P.;
+- [nome], Diretor de Serviços do Instituto da Habitação e da Reabilitação Urbana, I.P.;
 
-- José Carlos Silva Pereira, Diretor de Serviços da Direção-Geral de Energia e Geologia;
+- [nome], Diretor de Serviços da Direção-Geral de Energia e Geologia;
 
-- Luísa Conceição Rodrigues Esmeriz, Diretora de Serviços da Direção-Geral do Território;
+- [nome], Diretora de Serviços da Direção-Geral do Território;
 
-- Alexandre Bernardo Macedo Lopes Simões, Vice-Presidente da Agência Portuguesa do Ambiente, I.P.;
+- [nome], Vice-Presidente da Agência Portuguesa do Ambiente, I.P.;
 
 Ministério da Agricultura e do Mar:
 
@@ -210,75 +212,75 @@ Presidência do Conselho de Ministros:
 
 - Alda Maria das Neves Carneiro Caetano Carvalho, Presidente do Conselho Diretivo do Instituto Nacional de Estatística, I.P.;
 
-- Maria Margarida Ortigão de Almeida Sampaio Ramos, Subdiretora-Geral da Direção-Geral do Livro e das Bibliotecas;
+- [nome], Subdiretora-Geral da Direção-Geral do Livro e das Bibliotecas;
 
 Ministério das Finanças:
 
-- António José Mata Simões, Diretor de Serviços da Direção-Geral da Administração e do Emprego Público;
+- [nome], Diretor de Serviços da Direção-Geral da Administração e do Emprego Público;
 
-- Cristina Maria Augusto Ribeiro, Subinspetora-Geral da Inspeção-Geral de Finanças;
+- [nome], Subinspetora-Geral da Inspeção-Geral de Finanças;
 
-- Maria da Conceição Barradas Batista, Técnica Superior da Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas;
+- [nome], Técnica Superior da Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas;
 
 Ministério dos Negócios Estrangeiros:
 
-- Luísa de Jesus Curvelo Pacheco, Técnica Superior da Direção-Geral dos Assuntos Europeus;
+- [nome], Técnica Superior da Direção-Geral dos Assuntos Europeus;
 
-- Maria José Mesquita Lopes Carujo, Técnica Superior da Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas;
+- [nome], Técnica Superior da Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas;
 
 Ministério da Defesa Nacional:
 
-- Cristina Maria da Cunha Santos, Técnica Superior da Direção-Geral de Pessoal e Recrutamento Militar;
+- [nome], Técnica Superior da Direção-Geral de Pessoal e Recrutamento Militar;
 
-- Luís de Ascenção Correia Galego, Técnico Superior da Direção-Geral de Pessoal e Recrutamento Militar;
+- [nome], Técnico Superior da Direção-Geral de Pessoal e Recrutamento Militar;
 
 Ministério da Administração Interna:
 
-- António José Santos Carvalho, Chefe do Departamento de Gestão e Administração de Recursos Humanos do Serviço de Estrangeiros e Fronteiras;
+- [nome], Chefe do Departamento de Gestão e Administração de Recursos Humanos do Serviço de Estrangeiros e Fronteiras;
 
-- Manuel João Alves, Diretor de Departamento de Recursos Humanos da Polícia de Segurança Pública;
+- [nome], Diretor de Departamento de Recursos Humanos da Polícia de Segurança Pública;
 
-- Maria Elizabete Afoito Ramos Leal Lopes, Técnica Superior Principal da Secretaria-Geral do Ministério da Administração Interna;
+- [nome], Técnica Superior Principal da Secretaria-Geral do Ministério da Administração Interna;
 
 Ministério da Justiça:
 
-- Ana Silva Horta, Chefe da Divisão de Recursos Humanos da Direção-Geral da Política de Justiça;
+- [nome], Chefe da Divisão de Recursos Humanos da Direção-Geral da Política de Justiça;
 
-- Emília da Glória Silva dos Santos, Coordenadora do Setor de Apoio Jurídico aos Recursos Humanos do Instituto dos Registos e do Notariado, I.P.;
+- [nome], Coordenadora do Setor de Apoio Jurídico aos Recursos Humanos do Instituto dos Registos e do Notariado, I.P.;
 
-- Luís Cecílio Vidal Gonçalves, Técnico Superior da Secretaria-Geral do Ministério da Justiça;
+- [nome], Técnico Superior da Secretaria-Geral do Ministério da Justiça;
 
-- Maria do Rosário Lagarto Pereira, Diretora de Serviços de Recursos Humanos da Secretaria-Geral do Ministério da Justiça;
+- [nome], Diretora de Serviços de Recursos Humanos da Secretaria-Geral do Ministério da Justiça;
 
 Ministério da Economia:
 
-- João Rodrigo Reis Carvalho Leão, Diretor do Gabinete de Estudos e Estratégia;
+- [nome], Diretor do Gabinete de Estudos e Estratégia;
 
 Ministério da Agricultura e do Mar:
 
 - Maria Teresa Moniz de Almada Pereira Rafael Bessa, Diretora-Geral da Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos;
 
-- Osvaldo Manuel dos Santos Ferreira, Diretor de Serviços do Gabinete de Planeamento e Políticas;
+- [nome], Diretor de Serviços do Gabinete de Planeamento e Políticas;
 
 Ministério da Saúde:
 
-- José Martins Coelho, Subinspetor-Geral da Inspeção-Geral das Atividades em Saúde;
+- [nome], Subinspetor-Geral da Inspeção-Geral das Atividades em Saúde;
 
-- Paula Cristina Dias Pedro de Moura Nogueira, Técnica Superior da Secretaria-Geral do Ministério da Saúde;
+- [nome], Técnica Superior da Secretaria-Geral do Ministério da Saúde;
 
-- Pedro Emanuel Ventura Alexandre, Vogal do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.;
+- [nome], Vogal do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P.;
 
 Ministério da Educação e Ciência:
 
-- Célia Maria de Viveiros e Sá e Santos, Subdiretora-Geral da Direção-Geral de Planeamento e Gestão Financeira;
+- [nome], Subdiretora-Geral da Direção-Geral de Planeamento e Gestão Financeira;
 
-- Cláudia Fernandes Carvalho, Diretora dos Serviços de Emprego e das Relações de Trabalho da Secretaria-Geral do Ministério da Educação e Ciência;
+- [nome], Diretora dos Serviços de Emprego e das Relações de Trabalho da Secretaria-Geral do Ministério da Educação e Ciência;
 
 Ministério da Solidariedade, Emprego e Segurança Social:
 
-- Alice Maria Teixeira de Oliveira, Diretora do Departamento de Recursos Humanos do Instituto de Segurança Social, I.P.;
+- [nome], Diretora do Departamento de Recursos Humanos do Instituto de Segurança Social, I.P.;
 
-- Pedro Jorge de Almeida Ferreira, Chefe de Divisão dos Serviços de Gestão de Recursos Humanos do Gabinete de Estratégia e Planeamento.
+- [nome], Chefe de Divisão dos Serviços de Gestão de Recursos Humanos do Gabinete de Estratégia e Planeamento.
 
 5 - Estabelecer que os currículos dos designados nos termos dos números anteriores são publicados e ficam disponíveis na página eletrónica da CReSAP (www.cresap.pt).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 904/2002 - AP. - Por deliberação do conselho de administração de 28 de Janeiro de 2002:
 
-Dr.ª Maria José da Conceição Urceira Lopes, assistente de gastroenterologia do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de dedicação exclusiva (trinta e cinco horas semanais) - autorizada a passagem ao horário de quarenta e duas horas semanais, mantendo o mesmo regime, com efeitos a 1 de Abril de 2002.
+Dr.ª [nome], assistente de gastroenterologia do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de dedicação exclusiva (trinta e cinco horas semanais) - autorizada a passagem ao horário de quarenta e duas horas semanais, mantendo o mesmo regime, com efeitos a 1 de Abril de 2002.
 
 14 de Março de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

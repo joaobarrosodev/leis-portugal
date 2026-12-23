@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:802229:por
 title: Deliberação n.º 101/2011
 short_title: null
-summary: Nomeação do engenheiro Nelson Rodrigues de Oliveira para exercer o cargo de chefe de departamento de Infra-Estruturas
-  da Direcção de Serviços de Infra-Estruturas e Ambiente do IPTM, I. P., em comissão de serviço
+summary: Nomeação do engenheiro [nome] para exercer o cargo de chefe de departamento de Infra-Estruturas da Direcção de Serviços
+  de Infra-Estruturas e Ambiente do IPTM, I. P., em comissão de serviço
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,47 +93,11 @@ validation:
 
 # Deliberação n.º 101/2011
 
-Nos termos do n.º 8 do artigo 21.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e com as alteração introduzidas pelas Leis n.º 64-A/2008, de 31 de Dezembro, e 3-A/2010, de 28 de Abril, o Conselho Directivo nomeia o Eng. Nelson Rodrigues de Oliveira para exercer o cargo de Chefe de Departamento de Infra-estruturas da Direcção de Serviços de Infra-estruturas e Ambiente do IPTM, I. P., em comissão de serviço, com efeitos a 16-12-2010 e pelo período de três anos, após procedimento concursal, em concordância com a proposta apresentada pelo júri do respectivo procedimento, por reunir os requisitos legais necessários e se considerar ser possuidor do perfil pretendido para o exercício do cargo posto a concurso, conforme decorre do respectivo currículo académico e profissional.
+Nos termos do n.º 8 do artigo 21.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e com as alteração introduzidas pelas Leis n.º 64-A/2008, de 31 de Dezembro, e 3-A/2010, de 28 de Abril, o Conselho Directivo nomeia o Eng. [nome] para exercer o cargo de Chefe de Departamento de Infra-estruturas da Direcção de Serviços de Infra-estruturas e Ambiente do IPTM, I. P., em comissão de serviço, com efeitos a 16-12-2010 e pelo período de três anos, após procedimento concursal, em concordância com a proposta apresentada pelo júri do respectivo procedimento, por reunir os requisitos legais necessários e se considerar ser possuidor do perfil pretendido para o exercício do cargo posto a concurso, conforme decorre do respectivo currículo académico e profissional.
 
 Nota curricular
 
-1 - Elementos de identificação:
-
-Nome: Nelson Rodrigues de Oliveira.
-
-Filiação: Octávio Henriques de Oliveira e Ortelina Avelar Rodrigues de Oliveira.
-
-Data de nascimento: 29 de Janeiro de 1973.
-
-Naturalidade: Caldas da Rainha.
-
-2 - Formação académica:
-
-Licenciatura em engenharia civil, ramo de estruturas, pelo Instituto Superior Técnico.
-
-Pós-graduação em Engenharia Ferroviária pela Faculdade de Engenharia da Universidade Católica Portuguesa.
-
-3 - Habilitações profissionais:
-
-Membro n.º 43943 da Ordem dos Engenheiros, colégio de engenharia civil.
-
-Licença de projectista de redes de gás n.º 9055 da Direcção-Geral de Geologia e Energia.
-
-4 - Percurso profissional:
-
-a) No Instituto Portuário e dos Transportes Marítimos, IP e instituições suas antecessoras:
-
-Desde Maio de 2010, Chefe do Departamento de Infra-Estruturas da Direcção de Serviços de Infra-Estruturas e Ambiente, em regime de substituição;
-
-De 2005 a Maio de 2010, Coordenador de Infra-Estruturas para o acompanhamento interno da "Concepção-construção do Sistema de Controlo de Tráfego Marítimo (VTS)";
-
-De 2003 a 2005, Coordenador de Processos de Concurso de todas as contratações de prestações de serviço e empreitadas realizadas pela Direcção de Projectos e Gestão de Obras Portuárias do IPTM;
-
-Admissão em 2001 como técnico superior do Departamento de Projecto do Instituto Marítimo-Portuário, entidade que veio a dar lugar ao Instituto Portuário e dos Transportes Marítimos (IPTM).
-
-b) Por conta de outrem:
-
-De 1996 a 2001 - Na empresa SONAVE - Projecto e Fiscalização de Obras, Lda., sucessivamente desenhador e projectista de estruturas e redes técnicas de edifícios e urbanizações.
+[…]
 
 16 de Dezembro de 2010. - O Presidente do Conselho Directivo, Miguel Sequeira.
 

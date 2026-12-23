@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ Artigo 5.º
 
 Procedimentos
 
-1 - Os operadores de transporte devem remeter o pedido de ajustamento das condições de exploração do serviço público de transporte de passageiros conforme modelo constante do anexo ao presente regulamento, e enviar comprovativo do pagamento da taxa (quando aplicável), para a AML, via correio eletrónico, para o endereço amlcorreio@aml.pt.
+1 - Os operadores de transporte devem remeter o pedido de ajustamento das condições de exploração do serviço público de transporte de passageiros conforme modelo constante do anexo ao presente regulamento, e enviar comprovativo do pagamento da taxa (quando aplicável), para a AML, via correio eletrónico, para o endereço [número].
 
 2 - Simultaneamente, os operadores de transporte devem registar os ajustamentos pretendidos no Sistema de Informação Geográfica de Gestão de Carreiras (SIGGESC, módulo SICCO), notificando a AML para o endereço eletrónico referido no número anterior, após a sua conclusão.
 

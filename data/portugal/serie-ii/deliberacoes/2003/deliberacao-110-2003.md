@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 110/2003. - Por deliberações do Conselho Superior dos Tribunais Administrativos e Fiscais de 2 de Dezembro de 2002:
 
-Dr. Francisco António Vasconcelos Pimenta do Vale, procurador-geral-adjunto - nomeado, em comissão permanente de serviço, juiz conselheiro da Secção de Contencioso Tributário do Supremo Tribunal Administrativo.
+Dr. [nome], procurador-geral-adjunto - nomeado, em comissão permanente de serviço, juiz conselheiro da Secção de Contencioso Tributário do Supremo Tribunal Administrativo.
 
-Dr. Edmundo António Vasco Moscoso, juiz desembargador, a exercer funções no Tribunal Central Administrativo - nomeado, em comissão permanente de serviço, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
+Dr. [nome], juiz desembargador, a exercer funções no Tribunal Central Administrativo - nomeado, em comissão permanente de serviço, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo.
 
 Prazo para a posse: cinco dias.
 

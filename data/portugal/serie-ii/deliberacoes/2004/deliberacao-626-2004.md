@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -427,7 +429,7 @@ Estratigrafia e Geoistória ... 3 ... 1 ... Ob. ... 3 ... 3 ... 6 ... Geol.
 
 Hidrogeologia ... 3 ... 1 ... Ob. ... 3 ... 3 ... 6 ... Geol.
 
-Prospecção e Captação de Águas Subterrâneas ... 3 ... 2 ... Ob. ... 2 ... 2 ... 4 ... Geol.
+[nome] ... 3 ... 2 ... Ob. ... 2 ... 2 ... 4 ... Geol.
 
 Prospecção Geotécnica ... 3 ... 2 ... Ob. ... 2 ... 2 ... 4 ... Geol.
 

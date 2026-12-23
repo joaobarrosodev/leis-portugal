@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1252/2002. - Por deliberação de 10 de Julho de 2002 do conselho directivo:
 
-Maria da Conceição Guerreiro Bandeira, técnica do grau 1 da carreira de técnico de informática do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais - nomeada, em comissão de serviço extraordinária, pelo período de seis meses, a fim de exercer funções correspondentes à carreira de assistente administrativo, tendo em vista a sua reclassificação na categoria de assistente administrativo especialista, nos termos previstos no n.º 2 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica do grau 1 da carreira de técnico de informática do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais - nomeada, em comissão de serviço extraordinária, pelo período de seis meses, a fim de exercer funções correspondentes à carreira de assistente administrativo, tendo em vista a sua reclassificação na categoria de assistente administrativo especialista, nos termos previstos no n.º 2 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Julho de 2002. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

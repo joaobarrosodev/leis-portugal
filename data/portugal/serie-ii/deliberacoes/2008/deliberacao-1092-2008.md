@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1159466:por
 title: Deliberação n.º 1092/2008
 short_title: null
-summary: Renovação da requisição da especialista de informática Carmen Maria Silva Correia
+summary: Renovação da requisição da especialista de informática [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Administração Regional de Saúde do Norte, de 13 de Março de 2008:
 
-Carmen Maria Silva Correia, especialista de Informática do quadro de pessoal da Unidade Local de Saúde de Matosinhos, E.P.E. - autorizada a prorrogação da requisição por 1 ano, com efeitos a 01 de Fevereiro de 2008.
+[nome], especialista de Informática do quadro de pessoal da Unidade Local de Saúde de Matosinhos, E.P.E. - autorizada a prorrogação da requisição por 1 ano, com efeitos a 01 de Fevereiro de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

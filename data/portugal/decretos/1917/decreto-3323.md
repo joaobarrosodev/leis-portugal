@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3323-1917-498357
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3323-1917-498357
+  content_url: https://files.diariodarepublica.pt/1s/1917/08/14700/07470748.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:40:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b5b9fe7369a09a728e37b416c377c355aea7025035917ee6c45c8a56abbec08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:40:48Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3323
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/14700/07470748.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/14700/07470748.pdf)
+
+Tendo o Govêrno da República Francesa nomeado últimamente um oficial de marinha para desempenhar as funções de adido naval, junto da respectiva Legação em Lisboa, cargo que até aqui pertencia cumulativamente ao seu adido naval junto da Legação em Madrid;
+
+Representando uma tal nomeação, vantajosa para as duas Nações que na presente conflagração mais estreitaram as suas amistosas relações políticas e económicas, uma gentileza de ordem diplomática que é de todo o ponto conveniente retribuir;
+
+Considerando que dia a dia tem o Govêrno Português de recorrer aos mercados de Inglaterra e França para adquirir material para os navios da marinha de guerra e defesa maritima e que é indispensável que um delegado acompanhe as respectivas operações de fabrico e entrega, e que cuidadosamente trate da parte financeira das respectivas aquisições ; .
+
+Sendo certo que em Londres existo um adido naval e. com grande proveito para o serviço acima indicado, já funciona tambêm há longo tempo a secção portuguesa da «Comission Internacionale de Ravitaillement» o que em França, onde já vários oficiais de marinha têm sido mandados, nunca foi estabelecida a permanência dalgum dêles, o que tem dado lugar à repetição das excessivas despesas de viagem e outras;
+
+'onsiderando mais que há toda a vantagem em conservar, junto da Legação de Portugal em Paris, um oficial da marinha para os serviços já designados e com permanência que o torne conhecido das autoridades do Govêrno Francês e com atribuições que o habilitem a colhêr informações sôbre material naval o a actual guerra marítima;
+
+Considerando ainda na conveniência, na obrigação, por assim dizer, de retribuir ao (tovêrno Francês a nomeação de um adido naval junto da sua Legação em Lisboa; E
+
+Considerando finalmente na necessidade do proceder, após o tratado de paz, aos estudos de reorganização da marinha portuguesa, para o que indispensável se torna angariar elementos nas principais nações marítimas, ontre as quais figura a França, como em um dos primeiros lugares; -
+
+Usando das faculdades conferidas ao Poder Executivo pela lei n.º 491, de 12 de Março de 1916, sob proposta dos Ministros da Marinha e dos Negócios Estrangeiros, e tendo ouvido o Conselho de Ministros: hei por bem decretar o seguinte:
+
+Artigo 1.º E criado o lugar de adido naval junto da Legação de Portugal em Paris, que será exercido em comissão por um oficial da marinha militar de graduação não inferior a primeiro tenente.
+
+Art. 2.º A nomeação do. oficial para exercer o cargo de adido naval será feita por decreto do Ministório dos Negócios Estrangeiros, sob proposta do. Ministério da Marinha. .
+
+Art. 3.º O adido naval junto da Legação em Paris perceberá, alêm do competente soldo e gratificação de exercicio e do auxílio extraordinário de 2825, a que se refere o decreto n.º 3:214, de 28 de Junho de 1917, que lhe serão pagos em ouro pelo Ministério da Marinha, a quantia de 94 diários, tambêm em ouro, para ajuda de custo, abonados em partos iguais pelo Ministério da Marinha, pela verba «Ajudas de custo a diversos oficiais que vão em comissão de serviço ao estrangeiro», do artigo T.º, capítulo 3.º, e pelo Ministério dos Negócios Estrangeiros.
+
+Art. 4.º Ficam revogadas as disposições em contrário.
+
+Os Ministros da Marinha e dos Negócios Estrangeiros assim o tenham entendido e façam executar. Paços do Govêrno da República, 31 de Agosto de 1917. — BER-. NARDINO MACHADO — José António Arantes Pedroso — Augusto Luis Vieira Soares.
+
+Rectificação
+
+Doclara-se que a lei fixando o quadro dos oficiais do secretariado naval, publicada no Diário do Govêrno n.º 143, de 25 do corrente; tem o n.º 788-A e não 788.
+
+— age
+
+Majoria General da Armada

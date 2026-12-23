@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 22/2001 (2.ª série)
 
-Declaração n.º 22/2001 (2.ª série). - Torna-se público que, por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 13 de Dezembro de 2000, proferida por competência própria, foi abatida à lista de classificação final do concurso interno geral de provimento para chefe de serviço da carreira médica de saúde pública, aviso n.º 18 489/99, publicado no Diário da República, 2.ª série, n.º 294, de 20 de Dezembro de 1999, a clínica classificada em 2.º lugar, Dr.ª Filomena Maria Micaela de Oliveira Araújo.
+Declaração n.º 22/2001 (2.ª série). - Torna-se público que, por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 13 de Dezembro de 2000, proferida por competência própria, foi abatida à lista de classificação final do concurso interno geral de provimento para chefe de serviço da carreira médica de saúde pública, aviso n.º 18 489/99, publicado no Diário da República, 2.ª série, n.º 294, de 20 de Dezembro de 1999, a clínica classificada em 2.º lugar, Dr.ª [nome].
 
 13 de Dezembro de 2000. - Pela Presidente do Conselho de Administração, a Vogal, Maria Alcina Fernandes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -834,15 +836,15 @@ O presente Regulamento entra em vigor no ano letivo 2023/24, inclusive.
 
 a) Residência da Penha, situada no Campus Universitário da Penha da Universidade do Algarve, em Faro, dispõe de 106 camas em quartos duplos e individuais. Dispõe ainda de um quarto adaptado para Estudantes com Necessidades Educativas Especiais (ENEE);
 
-b) Residência Albacor, situada na Rua Brites de Almeida, n.º 25, dispõe de 67 camas em quartos duplos e individuais;
+b) Residência Albacor, situada na Rua [morada], dispõe de 67 camas em quartos duplos e individuais;
 
-c) Residência de Berlim, situada na Rua de Berlim, n.º 79, dispõe de 43 camas em quartos individuais;
+c) Residência de Berlim, situada na Rua [morada], dispõe de 43 camas em quartos individuais;
 
-d) Residência Ferragial - Lote 16, situada na Rua D. Teresa Ramalho Ortigão n.º 79, dispõe de 78 camas em apartamentos, com 6 quartos duplos e 1 individual por apartamento. Dispõe ainda de um estúdio adaptado para Estudantes com Necessidades Educativas Especiais (ENEE);
+d) Residência Ferragial - Lote 16, situada na Rua [morada], dispõe de 78 camas em apartamentos, com 6 quartos duplos e 1 individual por apartamento. Dispõe ainda de um estúdio adaptado para Estudantes com Necessidades Educativas Especiais (ENEE);
 
-e) Residência Ferragial Lote 17, situada na Rua D. Teresa Ramalho Ortigão n.º 81, dispõe de 78 camas em apartamentos, com 6 quartos duplos e 1 individual por apartamento. Dispõe ainda de um estúdio adaptado para Estudantes com Necessidades Educativas Especiais (ENEE);
+e) Residência Ferragial Lote 17, situada na Rua [morada], dispõe de 78 camas em apartamentos, com 6 quartos duplos e 1 individual por apartamento. Dispõe ainda de um estúdio adaptado para Estudantes com Necessidades Educativas Especiais (ENEE);
 
-f) Residência Edifício Oásis, situada na Estrada Nacional 125, 7.º-A; 9.º-A; 11.º-A e 13.º-A, dispõe de 28 camas em apartamentos, com 2 quartos duplos e 1 triplo, por apartamento;
+f) Residência Edifício Oásis, situada na Estrada [morada]-A; 9.º-A; 11.º-A e 13.º-A, dispõe de 28 camas em apartamentos, com 2 quartos duplos e 1 triplo, por apartamento;
 
 g) Residência. Lote E, situada na Rua das Hortênsias dispõe de 78 camas em apartamentos, com 6 quartos duplos e 1 individual por apartamento. Dispõe ainda de um estúdio adaptado para Estudantes com Necessidades Educativas Especiais (ENEE);
 

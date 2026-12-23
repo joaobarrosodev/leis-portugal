@@ -4,7 +4,7 @@ id: pt:dre:106404732:por
 title: Regulamento n.º 79/2017
 short_title: null
 summary: Publicação do Regulamento dos Regimes de Reingresso de Mudanças de Par Instituição/Curso da Escola Superior de Saúde
-  Ribeiro Sanches
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,9 +119,9 @@ validation:
 
 # Regulamento n.º 79/2017
 
-A Escola Superior Ribeiro Sanches, S. A., entidade instituidora da Escola Superior de Saúde Ribeiro Sanches, reconhecida pelo [Despacho n.º 15248/2010](https://diariodarepublica.pt/dr/detalhe/despacho/15248-2010-1532995), de 18 de agosto, procede à publicação, nos termos do n.º 3 do artigo 25.º do Regulamento aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, alterada pela Portaria n.º 305/2016, de 6 de dezembro, do Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso da Escola Superior de Saúde Ribeiro Sanches.
+A Escola Superior Ribeiro [nome], S. A., entidade instituidora da Escola Superior de Saúde [nome], reconhecida pelo [Despacho n.º 15248/2010](https://diariodarepublica.pt/dr/detalhe/despacho/15248-2010-1532995), de 18 de agosto, procede à publicação, nos termos do n.º 3 do artigo 25.º do Regulamento aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, alterada pela Portaria n.º 305/2016, de 6 de dezembro, do Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso da Escola Superior de Saúde [nome].
 
-O presente Regulamento foi aprovado pelos órgãos da Escola Superior de Saúde Ribeiro Sanches estatutariamente competentes.
+O presente Regulamento foi aprovado pelos órgãos da Escola Superior de Saúde [nome] estatutariamente competentes.
 
 26 de janeiro de 2017. - O Presidente do Conselho de Administração, Manuel de Almeida Damásio.
 
@@ -127,7 +129,7 @@ Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento disciplina os regimes de reingresso e de mudança de par instituição/curso na Escola Superior de Saúde Ribeiro Sanches.
+O presente regulamento disciplina os regimes de reingresso e de mudança de par instituição/curso na Escola Superior de Saúde [nome].
 
 ###### Artigo 2.º — Âmbito
 
@@ -139,7 +141,7 @@ Os regimes de reingresso e de mudança de par instituição/curso pressupõem ma
 
 ###### Artigo 4.º — Reingresso
 
-Reingresso é o ato pelo qual um estudante, após interrupção dos estudos na Escola Superior de Saúde Ribeiro Sanches, se matricula na mesma instituição e se inscreve no mesmo curso ou em curso que lhe tenha sucedido.
+Reingresso é o ato pelo qual um estudante, após interrupção dos estudos na Escola Superior de Saúde [nome], se matricula na mesma instituição e se inscreve no mesmo curso ou em curso que lhe tenha sucedido.
 
 ###### Artigo 5.º — Requerimento de reingresso
 
@@ -165,7 +167,7 @@ Mudança de par instituição/curso é o ato pelo qual um estudante se matricula
 
 a) Tenha realizado, em qualquer ano letivo, os exames nacionais do ensino secundário correspondentes às provas de ingresso fixadas para esse par, para esse ano, no âmbito do regime geral de acesso;
 
-b) Tenha, nesses exames, a classificação mínima exigida pela Escola Superior de Saúde Ribeiro Sanches, nesse ano, no âmbito do regime geral de acesso.
+b) Tenha, nesses exames, a classificação mínima exigida pela Escola Superior de Saúde [nome], nesse ano, no âmbito do regime geral de acesso.
 
 2 - O regime de mudança de par instituição/ curso aplica-se igualmente ao estudante que tenha estado matriculado e inscrito em instituição de ensino superior estrangeira em curso definido como superior pela legislação do país em causa, e não o tenham concluído.
 
@@ -191,9 +193,9 @@ Para o estudante internacional e para efeito de requerer mudança de par/institu
 
 ###### Artigo 14.º — Cursos cuja acreditação seja revogada
 
-1 - No caso da Escola Superior de Saúde Ribeiro Sanches ser autorizada a abrir vagas especificamente destinadas à mudança de par instituição/curso de estudantes que tenham frequentado par instituição/curso, cuja acreditação tenha sido revogada, as condições habilitacionais fixadas pela alíneas a) e b) do n.º 1 do artigo 8.º, bem como as estabelecidas pelos artigos 9.º a 13.º deste regulamento, podem, por decisão do órgão legal e estatutariamente competente, ser substituídas por uma avaliação do currículo já realizado pelo estudante no curso encerrado.
+1 - No caso da Escola Superior de Saúde [nome] ser autorizada a abrir vagas especificamente destinadas à mudança de par instituição/curso de estudantes que tenham frequentado par instituição/curso, cuja acreditação tenha sido revogada, as condições habilitacionais fixadas pela alíneas a) e b) do n.º 1 do artigo 8.º, bem como as estabelecidas pelos artigos 9.º a 13.º deste regulamento, podem, por decisão do órgão legal e estatutariamente competente, ser substituídas por uma avaliação do currículo já realizado pelo estudante no curso encerrado.
 
-2 - A avaliação referida no número anterior deve demonstrar que o estudante dispõe de formação adequada ao prosseguimento de estudos na Escola Superior de Saúde Ribeiro Sanches.
+2 - A avaliação referida no número anterior deve demonstrar que o estudante dispõe de formação adequada ao prosseguimento de estudos na Escola Superior de Saúde [nome].
 
 ###### Artigo 15.º — Pré-requisitos
 
@@ -201,7 +203,7 @@ A mudança para par instituição/curso para os quais sejam exigidos, nos termos
 
 ###### Artigo 16.º — Forma e local da submissão do requerimento
 
-O estudante que pretenda requerer o reingresso ou mudança de curso deve preencher o boletim de candidatura, preferencialmente, na modalidade eletrónica disponível no sítio da Escola Superior de Saúde Ribeiro Sanches.
+O estudante que pretenda requerer o reingresso ou mudança de curso deve preencher o boletim de candidatura, preferencialmente, na modalidade eletrónica disponível no sítio da Escola Superior de Saúde [nome].
 
 ###### Artigo 17.º — Critérios de seriação para mudança de par instituição/curso
 
@@ -243,7 +245,7 @@ c) Uma fotografia;
 
 d) Certidão de habilitações do ensino superior ou declaração de matrícula;
 
-e) Ficha ENES ou declaração comprovativa da forma de ingresso no Ensino Superior, com indicação dos exames de acesso realizados e respetivas classificações;
+e) [nome] ou declaração comprovativa da forma de ingresso no Ensino Superior, com indicação dos exames de acesso realizados e respetivas classificações;
 
 f) Comprovativo de satisfação dos pré-requisitos, quando aplicável.
 
@@ -275,7 +277,7 @@ e) Diploma ou certificado emitido por uma autoridade competente que ateste a apr
 
 f) Diploma do ensino secundário português ou habilitação legalmente equivalente, quando aplicável;
 
-g) Certidão comprovativa, com classificações obtidas respeitante, às provas de verificação do conhecimento da língua ou línguas em que o ensino vai ser ministrado e às provas de qualificação académica específica, quando não se tenham realizado na Escola Superior de Saúde Ribeiro Sanches, ou prova documental substitutiva;
+g) Certidão comprovativa, com classificações obtidas respeitante, às provas de verificação do conhecimento da língua ou línguas em que o ensino vai ser ministrado e às provas de qualificação académica específica, quando não se tenham realizado na Escola Superior de Saúde [nome], ou prova documental substitutiva;
 
 h) Comprovativo de satisfação dos pré-requisitos, quando aplicável.
 
@@ -319,7 +321,7 @@ A creditação das formações e as correspondentes classificações atribuídas
 
 ###### Artigo 26.º — Dúvidas e casos omissos
 
-As dúvidas e os casos omissos resultantes da aplicação do presente regulamento são resolvidos por despacho conjunto do Administrador e do Diretor da Escola Superior de Saúde Ribeiro Sanches.
+As dúvidas e os casos omissos resultantes da aplicação do presente regulamento são resolvidos por despacho conjunto do Administrador e do Diretor da Escola Superior de Saúde [nome].
 
 ###### Artigo 27.º — Revogação
 

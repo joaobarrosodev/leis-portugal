@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1476350:por
 title: Regulamento n.º 460/2012
 short_title: null
-summary: Projeto de Regulamento de Utilização e Funcionamento do Pavilhão Desportivo Dr. Francisco Gomes da Costa
+summary: Projeto de Regulamento de Utilização e Funcionamento do Pavilhão Desportivo Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,17 +97,17 @@ validation:
 
 # Regulamento n.º 460/2012
 
-Nos termos do artigo 118.º da Lei n.º 442/91, de 15 de novembro, alterada pela [Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/lei/6-1996-621342), de 31 de janeiro publica-se o Projeto de Regulamento de Utilização e Funcionamento do Pavilhão Desportivo Dr. Francisco Gomes da Costa., aprovado pela Câmara Municipal na sua reunião ordinária de 24 de outubro de 2012, com vista à sua apreciação pública, pelo prazo de 30 (trinta) dias, contados da data da sua publicação.
+Nos termos do artigo 118.º da Lei n.º 442/91, de 15 de novembro, alterada pela [Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/lei/6-1996-621342), de 31 de janeiro publica-se o Projeto de Regulamento de Utilização e Funcionamento do Pavilhão Desportivo Dr. [nome]., aprovado pela Câmara Municipal na sua reunião ordinária de 24 de outubro de 2012, com vista à sua apreciação pública, pelo prazo de 30 (trinta) dias, contados da data da sua publicação.
 
-Projeto de Regulamento de Utilização e Funcionamento do Pavilhão Desportivo Dr. Francisco Gomes da Costa
+Projeto de Regulamento de Utilização e Funcionamento do Pavilhão Desportivo Dr. [nome]
 
-Pela importância que o Pavilhão Desportivo Dr. Francisco Gomes da Costa assume como estrutura vocacionada para proporcionar o acesso à salutar prática do desporto e pelo contributo que exerce para o desenvolvimento desportivo no concelho de Vila Pouca de Aguiar, de uma forma racional e harmoniosa, tornando-se imperiosa a definição de regras de utilização e funcionamento do equipamento.
+Pela importância que o Pavilhão Desportivo Dr. [nome] assume como estrutura vocacionada para proporcionar o acesso à salutar prática do desporto e pelo contributo que exerce para o desenvolvimento desportivo no concelho de Vila Pouca de Aguiar, de uma forma racional e harmoniosa, tornando-se imperiosa a definição de regras de utilização e funcionamento do equipamento.
 
 ### Capítulo I — Disposições Gerais
 
 ###### Artigo 1.º — Objetivo
 
-O presente Regulamento estabelece as normas de funcionamento, cedência e utilização do Pavilhão Desportivo Dr. Francisco Gomes da Costa, doravante designado por Pavilhão Desportivo.
+O presente Regulamento estabelece as normas de funcionamento, cedência e utilização do Pavilhão Desportivo Dr. [nome], doravante designado por Pavilhão Desportivo.
 
 ###### Artigo 2.º — Gestão e Administração
 

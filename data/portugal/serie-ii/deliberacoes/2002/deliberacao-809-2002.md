@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Entrada em vigor
 
 A presente deliberação entra em vigor na data da sua publicação.
 
-8 de Abril 2002. - O Vice-Reitor, R Bruno de Sousa.
+8 de Abril 2002. - O Vice-Reitor, R [nome].
 
 ## ANEXO — Regulamento da licenciatura em Engenharia de Redes de Comunicação e de Informação
 

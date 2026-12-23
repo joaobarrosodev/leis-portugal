@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -435,19 +437,19 @@ ___
 
 Aprovado em 15/07/2026 - Junta de Freguesia de Grândola e Santa Margarida da Serra:
 
-Presidente: Isaura Cristina da Silva Correia.
+Presidente: [nome].
 
-Secretária: Judite Henriqueta Pinto Gonçalves.
+Secretária: [nome].
 
-Tesoureiro: Nelso Paulo Carvalho Ventura.
+Tesoureiro: [nome].
 
 Aprovado em 30/09/2026 - Assembleia de Freguesia de Grândola e Santa Margarida da Serra:
 
-Presidente: Ana Catarina Leonor Gonçalves.
+Presidente: [nome].
 
-1.º secretário: Luís Miguel dos Reis Chainho.
+1.º secretário: [nome].
 
-2.º secretário: Susete Madalena Sousa Barahona Lança.
+2.º secretário: [nome].
 
 15 de outubro de 2026. - A Presidente da Junta de Freguesia, Isaura Cristina da Silva Correia.
 

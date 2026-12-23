@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ Assim, considerando que:
 
 A) O Instituto de Informática, I. P. (II, I. P.), tem por missão definir e propor as políticas e estratégias de tecnologias de informação e comunicação, garantindo o planeamento, conceção, execução e avaliação das iniciativas de informatização e atualização tecnológica do Ministério do Trabalho, Solidariedade e Segurança Social (MTSSS), tendo, nos termos da alínea c) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 196/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2012-175335), de 23 de agosto, a atribuição de assegurar a construção, gestão e operação de sistemas aplicacionais e de infraestruturas tecnológicas nas áreas de tecnologias de informação e comunicação dos serviços e organismos do MTSSS, numa lógica de serviços comuns partilhados;
 
-B) No âmbito das suas atribuições, o II, I. P., pretende proceder à aquisição de serviços de administração storage e backups, os quais compreendem, designadamente: criação e manuseamento das políticas de backups; realização de backups e restores; apoio à instalação de agentes de backups; realização de testes de recuperação de dados e serviços; documentar as soluções implementadas e registo de alterações; instalar, configurar e manter todo o hardware da infraestrutura de backup, incluindo os componentes virtuais e físicos, designadamente, livrarias de tapes, backup appliances e media servers; assegurar a administração e configuração da rede SAN e FCIP; assegurar a criação e gestão de SAN zoning (peer zoning); criar e gerir políticas de snapshooting; clonning de storage; diagnóstico; assegurar a documentação da SAN; assegurar a melhor eficiência da utilização dos recursos em estreita colaboração com o processo de gestão de capacidade;
+B) No âmbito das suas atribuições, o II, I. P., pretende proceder à aquisição de serviços de administração storage e backups, os quais compreendem, designadamente: criação e manuseamento das políticas de backups; realização de backups e restores; apoio à instalação de agentes de backups; realização de testes de recuperação de dados e serviços; documentar as soluções implementadas e registo de alterações; instalar, configurar e manter todo o hardware da infraestrutura de backup, incluindo os componentes virtuais e físicos, designadamente, livrarias de tapes, backup appliances e media servers; assegurar a administração e configuração da rede [nome]; assegurar a criação e gestão de SAN zoning (peer zoning); criar e gerir políticas de snapshooting; clonning de storage; diagnóstico; assegurar a documentação da SAN; assegurar a melhor eficiência da utilização dos recursos em estreita colaboração com o processo de gestão de capacidade;
 
 C) Para cumprir os objetivos precedentemente referidos, importa proceder à aquisição dos serviços mencionados, nos termos da alínea a) do artigo 20.º do Código dos Contratos Públicos, com vigência de 36 (trinta e seis) meses, com fixação de preço base global no montante máximo de 714 738,00 EUR (setecentos e catorze mil, setecentos e trinta e oito euros), acrescido de IVA à taxa legal em vigor;
 

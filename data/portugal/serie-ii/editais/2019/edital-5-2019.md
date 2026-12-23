@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 Abertura de procedimento concursal de seleção internacional para a contratação de doutorado(a) para Projeto de investigação Lisboa-01-0145-FEDER028008, ao abrigo do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, alterado pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), de 19 de julho.
 
-Maria de Lurdes Reis Rodrigues, Reitora do ISCTE-IUL, torna público que por seu despacho de 28 de novembro de 2018, se encontra aberto pelo prazo de 15 dias úteis contados do dia útil imediato ao da publicação do presente edital, concurso de seleção internacional para um (1) lugar de doutorado/a, de nível inicial, para o exercício de atividades de investigação na área científica de Psicologia, no Centro de Investigação e Intervenção Social do ISCTE-IUL, no âmbito do Projeto n.º 028008, com a designação «Reduzir a ingestão de açúcar: Determinantes individuais e contextuais da perceção e consumo de açúcar», tendo como Investigadora Responsável Marília Ester Prada Fernandes, cujo financiamento foi aprovado pela Comissão Diretiva do Programa Operacional Regional de Lisboa em 2018-03-13, na sua componente FEDER, pela Fundação para a Ciência e Tecnologia, I. P. e homologada pela Tutela, na sua componente nacional.
+Maria de Lurdes Reis Rodrigues, Reitora do ISCTE-IUL, torna público que por seu despacho de 28 de novembro de 2018, se encontra aberto pelo prazo de 15 dias úteis contados do dia útil imediato ao da publicação do presente edital, concurso de seleção internacional para um (1) lugar de doutorado/a, de nível inicial, para o exercício de atividades de investigação na área científica de Psicologia, no Centro de Investigação e Intervenção Social do ISCTE-IUL, no âmbito do Projeto n.º 028008, com a designação «Reduzir a ingestão de açúcar: Determinantes individuais e contextuais da perceção e consumo de açúcar», tendo como Investigadora Responsável [nome], cujo financiamento foi aprovado pela Comissão Diretiva do Programa Operacional Regional de Lisboa em 2018-03-13, na sua componente FEDER, pela Fundação para a Ciência e Tecnologia, I. P. e homologada pela Tutela, na sua componente nacional.
 
 A abertura do presente procedimento concursal decorre da decisão de financiamento pela FCT do projeto intitulado «Reducing sugar intake: Individual and contextual determinants of sugar perception and consumption [SUGAR]» (Lisboa-01-0145-FEDER028008), apresentado pelo CIS-IUL, o qual prevê a contratação de um/a doutorado/a para o desempenho de funções de investigação científica.
 
@@ -261,7 +263,7 @@ XI - Audiência de interessados/as
 
 XII - Constituição do júri
 
-Em conformidade com o artigo 13.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), o júri é constituído pela Doutora Marília Ester Prada Fernandes, Investigadora do ISCTE-IUL e Coordenadora do Projeto SUGAR, que preside e pelos Doutores Margarida Vaz Garrido e Diniz Marques Francisco Lopes, Professores Auxiliares do ISCTE-IUL e David Filipe Lourenço Rodrigues, Investigador do ISCTE-IUL. É vogal suplente o Doutor João Daniel de Sousa Graça, Investigador de Pós-Doutoramento do Instituto de Ciências Sociais da Universidade de Lisboa.
+Em conformidade com o artigo 13.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), o júri é constituído pela Doutora [nome], Investigadora do ISCTE-IUL e Coordenadora do Projeto SUGAR, que preside e pelos Doutores [nome], Professores Auxiliares do [nome], Investigador do ISCTE-IUL. É vogal suplente o Doutor [nome], Investigador de Pós-Doutoramento do Instituto de Ciências Sociais da Universidade de Lisboa.
 
 XIII - Política de não discriminação e de igualdade de acesso
 

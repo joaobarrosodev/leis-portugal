@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2594534:por
 title: Portaria n.º 644/2012
 short_title: null
-summary: Altera a área da delimitação, designação e categoria do «Paço do Lumiar (conjunto)», em Lisboa, freguesia do Lumiar,
-  concelho e distrito de Lisboa
+summary: Altera a área da delimitação, designação e categoria do «[nome] (conjunto)», em Lisboa, freguesia do Lumiar, concelho
+  e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,21 +112,21 @@ validation:
 
 # Portaria n.º 644/2012
 
-O [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro, procedeu à classificação como imóvel de interesse público do então designado «Paço do Lumiar (conjunto)».
+O [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro, procedeu à classificação como imóvel de interesse público do então designado «[nome] (conjunto)».
 
 Nos termos da planta constante do anexo iv daquele diploma, o bem atualmente classificado inclui diversas áreas de construção urbanística mais recente, que surgiram em função do reconhecimento de direitos adquiridos anteriormente ao ato de classificação. Deste facto resultaram situações de incoerência urbanística que obrigam a uma revisão dos limites da área de delimitação.
 
-O Paço do Lumiar é hoje composto pelo que resta de um importante conjunto de quintas de lavoura e recreio, casas nobres e um pequeno núcleo habitacional, convivendo com a extensa propriedade da Coroa de origem trecentista que deu o nome à localidade. Deste agregado destacam-se palácios, quintas e jardins com grande interesse patrimonial, para além de diversos eixos urbanos, largos e conjuntos de edifícios com caráter unitário e características genuínas. O conjunto permanece relativamente bem definido na atualidade, por se encontrar rodeado pelos terrenos das referidas quintas.
+O [nome] é hoje composto pelo que resta de um importante conjunto de quintas de lavoura e recreio, casas nobres e um pequeno núcleo habitacional, convivendo com a extensa propriedade da Coroa de origem trecentista que deu o nome à localidade. Deste agregado destacam-se palácios, quintas e jardins com grande interesse patrimonial, para além de diversos eixos urbanos, largos e conjuntos de edifícios com caráter unitário e características genuínas. O conjunto permanece relativamente bem definido na atualidade, por se encontrar rodeado pelos terrenos das referidas quintas.
 
 Pela presente portaria, procede-se às seguintes alterações à classificação estabelecida no [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro:
 
 i) Da área de delimitação da classificação original, de forma a eliminar áreas de expansão urbanística recente junto dos limites norte e sul da anterior zona geral de proteção. Foi igualmente retirada do conjunto a área do campo de golfe dos Alcoutins, bem como os edifícios dos anos 60 do início da Calçada de Carriche;
 
-ii) Da designação da classificação para «Paço do Lumiar», por ser suficientemente representativa do núcleo classificado, histórica e urbanisticamente coerente;
+ii) Da designação da classificação para «[nome]», por ser suficientemente representativa do núcleo classificado, histórica e urbanisticamente coerente;
 
 iii) Da categoria de classificação, de imóvel de interesse público (IIP) para conjunto de interesse público (CIP), de acordo com a legislação atualmente em vigor.
 
-A alteração da classificação do Paço do Lumiar reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, designadamente o caráter matricial do bem, o seu interesse como testemunho notável de vivências ou factos históricos, o seu valor estético, técnico e material intrínseco, a sua conceção arquitetónica e urbanística, a sua extensão e o que nele se reflete do ponto de vista da memória coletiva, e as circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou da sua integridade.
+A alteração da classificação do [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, designadamente o caráter matricial do bem, o seu interesse como testemunho notável de vivências ou factos históricos, o seu valor estético, técnico e material intrínseco, a sua conceção arquitetónica e urbanística, a sua extensão e o que nele se reflete do ponto de vista da memória coletiva, e as circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou da sua integridade.
 
 A zona especial de proteção é fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -136,9 +138,9 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo único — Classificação
 
-1 - É alterada a área da delimitação do «Paço do Lumiar (conjunto)», em Lisboa, freguesia do Lumiar, concelho e distrito de Lisboa, classificado como imóvel de interesse público pelo [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+1 - É alterada a área da delimitação do «[nome] (conjunto)», em Lisboa, freguesia do Lumiar, concelho e distrito de Lisboa, classificado como imóvel de interesse público pelo [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
-2 - É alterada a designação do bem a que se refere o número anterior para «Paço do Lumiar», em Lisboa, freguesia do Lumiar, concelho e distrito de Lisboa.
+2 - É alterada a designação do bem a que se refere o número anterior para «[nome]», em Lisboa, freguesia do Lumiar, concelho e distrito de Lisboa.
 
 3 - É alterada a categoria de classificação, de imóvel de interesse público (IIP) para conjunto de interesse público (CIP).
 

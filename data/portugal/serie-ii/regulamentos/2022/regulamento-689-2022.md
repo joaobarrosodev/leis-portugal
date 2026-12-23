@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ O processo de candidatura aos lugares que se encontrem disponíveis no mercado e
 
 ###### Artigo 8.º — Apresentação das candidaturas
 
-1 - As candidaturas e documentação instrutória devem ser enviadas em papel ou por via digital à Junta de Freguesia de Porto Moniz com o assunto "Candidaturas - Mercadinho" (para o endereço de correio eletrónico fregmoniz@gmail.com).
+1 - As candidaturas e documentação instrutória devem ser enviadas em papel ou por via digital à Junta de Freguesia de Porto Moniz com o assunto "Candidaturas - Mercadinho" (para o endereço de correio eletrónico [número]).
 
 2 - Os candidatos devem apresentar o formulário de inscrição devidamente preenchido, bem como o portefólio com fotografias ilustrativas dos produtos a expor/vender, acompanhados pela respetiva declaração de aceitação dos termos e condições do presente regulamento.
 

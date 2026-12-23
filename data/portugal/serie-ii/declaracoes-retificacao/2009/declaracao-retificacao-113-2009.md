@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 113/2009
 
-Para os devidos efeitos se torna público no aviso n.º 30479/2008, publicado no Diário da República n.º 249, 2.ª Série, em 26 de Dezembro de 2008, onde se lê "Carlos Nelson Botelho Chaves, Técnico Profissional Principal (Topógrafo)" deve ler-se "Carlos Nelson Botelho Chaves, Técnico Profissional Especialista Principal (Topógrafo)".
+Para os devidos efeitos se torna público no aviso n.º 30479/2008, publicado no Diário da República n.º 249, 2.ª Série, em 26 de Dezembro de 2008, onde se lê "[nome], Técnico Profissional Principal (Topógrafo)" deve ler-se "[nome], Técnico Profissional Especialista Principal (Topógrafo)".
 
 29 de Dezembro de 2008. - O Presidente da Câmara, António José Ferreira Sousa Correia Santos.
 

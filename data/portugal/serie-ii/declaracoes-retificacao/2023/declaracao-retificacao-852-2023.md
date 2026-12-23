@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 19121/2023](https://diariodarepublica.pt/dr/detalhe/aviso/19121-2023-222421528), no Diário da República, 2.ª série, n.º 193, de 4 de outubro de 2023, retifica-se que onde se lê:
 
-«Rui Manuel Caravaca Martins Godinho, assistente operacional, da carreira de assistente operacional, posicionado [...]»
+«[nome], assistente operacional, da carreira de assistente operacional, posicionado [...]»
 
 deve ler-se:
 
-«Rui Manuel Caravaca Martins Godinho, assistente técnico, da carreira de assistente técnico, posicionado [...]»
+«[nome], assistente técnico, da carreira de assistente técnico, posicionado [...]»
 
 20 de outubro de 2023. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

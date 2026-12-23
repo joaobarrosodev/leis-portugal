@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +108,9 @@ Mapa de concretização dos bens a expropriar e a ocupar temporariamente
 | Parcela (n.º) | Artigo matricial Rústica | Artigo matricial Urbano | Descrição Predial | Área (m2) | Interessados |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Expropriar | Ocupação temporária | Proprietários | Outros |  |  |  |  |
-| 7 | 23, Secção E | 185 e 7333 da União de Freguesias de Santa Iria de Azoia, São João da Talha e Bobadela | Ficha n.º 989 da Freguesia de São João da Talha | 1722 |  | Maria do Rosário Nunes de Sousa Ferreira cc José Manuel Jesus Ferreira;Herdeiros por óbito de:Glória Rosa Resende;António da Conceição Coelho;José Manuel Resende Coelho;Maria Gertrudes do Espírito Santo Coelho;e outros herdeiros desconhecidos |  |
-| 10 |  | 2721 da União de Freguesias de Santa Iria de Azoia, São João da Talha e Bobadela | Ficha 305 da Freguesia da Bobadela | 112 | 110 | Cristina Alexandra Fernandes Monteiro Caxias cc com Carlos Manuel Martins Caxias | Banco BPI, SA. |
-| 19 | 2, Secção E |  | Plantas Parcelares, nos termos do art. 10.º, n.º 2 do Código das Expropriações, na sua atual redação | 1176 |  | Herdeiros de Constantino Furtado Dias;Maria Teresa Furtado Dias;Teresa de Jesus Furtado Dias;António Furtado Dias. |  |
+| 7 | 23, Secção E | 185 e 7333 da União de Freguesias de Santa Iria de Azoia, São João da Talha e Bobadela | Ficha n.º 989 da Freguesia de São João da Talha | 1722 |  | [nome] cc [nome];Herdeiros por óbito de:[nome];[nome];[nome];[nome];e outros herdeiros desconhecidos |  |
+| 10 |  | 2721 da União de Freguesias de Santa Iria de Azoia, São João da Talha e Bobadela | Ficha 305 da Freguesia da Bobadela | 112 | 110 | [nome] cc com [nome] | Banco BPI, SA. |
+| 19 | 2, Secção E |  | Plantas Parcelares, nos termos do art. 10.º, n.º 2 do Código das Expropriações, na sua atual redação | 1176 |  | Herdeiros de [nome];[nome];[nome];[nome]. |  |
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1194943263/1194943340.png) |
 | --- |

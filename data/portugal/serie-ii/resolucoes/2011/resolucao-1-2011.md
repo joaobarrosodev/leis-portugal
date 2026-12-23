@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2147962:por
 title: Resolução n.º 1/2011
 short_title: null
-summary: Renova o mandato do presidente do conselho directivo da Fundação Ricardo do Espírito Santo Silva
+summary: Renova o mandato do presidente do conselho directivo da Fundação [nome]
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ validation:
 
 # Resolução n.º 1/2011
 
-Nos termos do artigo 14.º dos Estatutos da Fundação Ricardo do Espírito Santo Silva, aprovados pelo [Decreto-Lei n.º 39190](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39190-1953-528393), de 27 de Abril de 1953, esta instituição é dirigida por um conselho directivo, sendo o presidente nomeado pelo Governo.
+Nos termos do artigo 14.º dos Estatutos da Fundação [nome], aprovados pelo [Decreto-Lei n.º 39190](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39190-1953-528393), de 27 de Abril de 1953, esta instituição é dirigida por um conselho directivo, sendo o presidente nomeado pelo Governo.
 
-Através da resolução n.º 61/2005 (2.ª série), de 8 de Setembro, publicada no Diário da República, 2.ª série, n.º 186, de 27 de Setembro de 2005, foi nomeado o licenciado Luís Fernando Ferreira Calado para o cargo de presidente do conselho directivo da Fundação Ricardo do Espírito Santo Silva.
+Através da resolução n.º 61/2005 (2.ª série), de 8 de Setembro, publicada no Diário da República, 2.ª série, n.º 186, de 27 de Setembro de 2005, foi nomeado o licenciado [nome] para o cargo de presidente do conselho directivo da Fundação [nome].
 
 Tendo já ocorrido o termo do respectivo mandato, importa, agora, e de acordo com os resultados evidenciados no exercício do referido cargo, proceder à sua renovação.
 
 Assim:
 
-Nos termos dos artigos 11.º e 14.º dos Estatutos da Fundação Ricardo do Espírito Santo Silva, aprovados pelo [Decreto-Lei n.º 39190](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39190-1953-528393), de 27 de Abril de 1953, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
+Nos termos dos artigos 11.º e 14.º dos Estatutos da Fundação [nome], aprovados pelo [Decreto-Lei n.º 39190](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39190-1953-528393), de 27 de Abril de 1953, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar o mandato do licenciado Luís Fernando Ferreira Calado no cargo de presidente do conselho directivo da Fundação Ricardo do Espírito Santo Silva, por cinco anos, com efeitos a partir do dia 28 de Setembro de 2010.
+1 - Renovar o mandato do licenciado [nome] no cargo de presidente do conselho directivo da Fundação [nome], por cinco anos, com efeitos a partir do dia 28 de Setembro de 2010.
 
 2 - Determinar que as funções correspondentes ao cargo são exercidas em regime de cedência de interesse público.
 

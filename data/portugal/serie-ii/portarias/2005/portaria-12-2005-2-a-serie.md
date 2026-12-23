@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 12/2005 (2.ª série)
 
-Portaria n.º 12/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto os guardas-marinhas da classe de administração naval 21497, GMAR AN Jorge Carlos Lopes Ribeiro, 21298, GMAR AN Tito Dominguez Dias Paulino, 20897, GMAR AN Emanuel Teles dos Santos, 22698, GMAR AN Andreia Augusta da Silva Corvo, 9318996, GMAR AN Luís Miguel Dias Lourenço e 24397, GMAR AN Bruno Miguel Moreira de Carvalho (no quadro), que satisfazem as condições gerais e especiais de promoção a que se referem, respectivamente, os artigo 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
+Portaria n.º 12/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto os guardas-marinhas da classe de administração naval [número], GMAR AN [nome], [número], GMAR AN [nome], [número], GMAR AN [nome], [número], GMAR AN [nome], [número], GMAR AN [nome] e [número], GMAR AN [nome] (no quadro), que satisfazem as condições gerais e especiais de promoção a que se referem, respectivamente, os artigo 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 21896, segundo-tenente da classe de administração naval Ricardo Miguel Abreu Ribeiro de Melo.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de administração naval [nome].
 
 22 de Dezembro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25907-1935-536230
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25907-1935-536230
+  content_url: https://files.diariodarepublica.pt/1s/1935/10/23200/14451446.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:27:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f314f7aea33463d3ba83f9fe8951d96646d0b3dcc195251f656056904b864ba2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:27:52Z'
+  checked_at: '2026-12-23T14:48:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25907
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/10/23200/14451446.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/10/23200/14451446.pdf)
+
+Com fundamento nas disposições do artigo 2." da decreto-lei n.º 24:914, de 10 de Janciro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo; '
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Financas, a favor do Ministério do Interior, um crédito especial da quantia de 1:038.56008, destinado a reforçar, com as seguintes quantias, as verbas inscritas no orçamento do Ministério do Interior para os primeiros doze meses do ano económico de 1934-1935 sob as rubricas adiante designadas:
+
+Artigo 116.º — Remunerações certas ao pessoal fora do serviço :
+
+1) Pensões a reformados da guar.ta nacional republicana Cercas 630 000400 Artigo 117.º— Outras despesas com o pessoal:
+
+1) Ajudas de custo .. ++ 155000800 4) Gratificações especiais às praças. o 3 500300 Artigo 122.º — Despesas de higiene, saúde e confôrto:
+
+1) Serviços clínicos e de hospitalização . 100.070$00 2) Luz, aquecimento, água, lavagem, limpeza e outras despesas. . Cr 25.000$00 Artigo 123.º — Despesas de comunicações:
+
+3) Transportes . . cce. «75.000$00
+
+1:038.500$00 Art. 2.º São anuladas as seguintes quantias nas dotações para os primeiros doze meses do ano econômico de 1934-1935 dos artigos do mesmo orçamento adiante mencionados :
+
+Artigo 115.9, n.º 1). +. cce cc cce + + 408000806 Artigo 1179, 0 OB) oc cle ce cr 45 500800 Artigo 120.º, n.º 2), alínea a) Forragens a 881 solipedes >< 365 dias>X7820. ... cc... 560.000$00 Artigo 121.º, 0.03). + ecc cce 25 010800"
+
+1:038.500$00
+
+Êste crédito foi registado na Direcção Geral da Contabilidade Pública o a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitna o & único do artigo 36.º do decreto n.º 18:381, de 24 do Maio de 1930.
+
+Publique-se c cumpra-se como nêlo"se contém.
+
+Paços do Govêrno da República, 7 de Outubro de 1935. — Axtóxio Oscar DE FRaçoso CARMONA — António de Oliveira Salazar — Ilenrique Linhares de Lima — Manuel Rodrigues Júnior — Abilio Augusto Valdez de Pussos e Sousa — Anibal de Mesquita Guimardis — Ar. mindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque,
+
+LOL SD DDD DOC DICK DO ea

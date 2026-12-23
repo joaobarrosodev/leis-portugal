@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,10 +98,10 @@ validation:
 
 De acordo com o n.º 1 do artigo 4.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de janeiro, com as alterações introduzidas pela [Portaria n.º 145-A/2011](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), de 6 de abril, determino:
 
-O período experimental previsto no artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) para a Assistente Operacional Cármen Susana Martins Silva, tem início no próximo dia 31 de maio de 2012 e prolongar-se-á até ao dia 31 de agosto de 2012.
+O período experimental previsto no artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) para a Assistente Operacional [nome], tem início no próximo dia 31 de maio de 2012 e prolongar-se-á até ao dia 31 de agosto de 2012.
 
-O júri responsável pelo acompanhamento e avaliação final do desempenho da funcionária no período experimental é constituído pela Professora QA, Célia Mateus, adjunta do diretor, que presidirá, o Professor QA António Lima, Coordenador da EB1 da Ponte, Santiago de Riba-Ul onde a funcionária exerce funções, como 1.º vogal, e a Coordenadora Operacional, Margarida Almeida, como 2.ª vogal;
+O júri responsável pelo acompanhamento e avaliação final do desempenho da funcionária no período experimental é constituído pela Professora QA, [nome], adjunta do diretor, que presidirá, o Professor QA [nome], Coordenador da EB1 da Ponte, Santiago de Riba-Ul onde a funcionária exerce funções, como 1.º vogal, e a Coordenadora Operacional, [nome], como 2.ª vogal;
 
-30 de maio 2012. - O Diretor, Mário Rui Simões Lopes.
+30 de maio 2012. - O Diretor, [nome].
 
 206147977

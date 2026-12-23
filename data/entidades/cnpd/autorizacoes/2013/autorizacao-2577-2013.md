@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52866
 title: Autorização da CNPD n.º 2577/2013
 short_title: null
-summary: ILDEBERTA MARIA SILVA DUTRA — Videovigilância - Instalações - Rua Secretário Teles Bettencourt - Açores
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ILDEBERTA MARIA SILVA DUTRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,8 @@ Processos n° 7157/08 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 2577 12013
-Idelberta Maria Silva Dutra veio notificar um tratamento de dados de videovigilância.
-(Rua Secretário Teles Bettencourt, n°8, 9950- 305, Madalena Pico - Açores)
+[nome] veio notificar um tratamento de dados de videovigilância.
+([morada] - Açores)
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 1 câmara no bar (zona de mesas), entrada e caixa.
 Através da deliberação n.º 61/2004, de 19 de abril(1), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +102,7 @@ DE PROTECÇAO DE DADOS
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a recolha de imagens no bar (zona de mesas), já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.º 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1.Responsável pelo tratamento - Idelberta Maria Silva Dutra.
+1.Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

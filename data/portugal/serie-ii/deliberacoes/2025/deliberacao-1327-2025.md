@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:940847891:por
 title: Deliberação n.º 1327/2025
 short_title: null
-summary: Nomeia Ana Margarida Perrolas de Oliveira e Silva para o cargo de diretora da Unidade de Cultura.
+summary: Nomeia [nome] para o cargo de diretora da Unidade de Cultura.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1327/2025
 
-De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 13698/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/13698-2025-919710287), publicado na 2.ª série do Diário da República, n.º 103, de 29 de maio de 2025, e na Bolsa de Emprego Público (BEP) com o código OE202505/1095, com vista ao preenchimento do cargo de direção intermédia de 1.º grau, para a Unidade de Cultura, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata Dra. Ana Margarida Perrolas de Oliveira e Silva, por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Unidade de Cultura, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n.os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretora de Cultura, a Dra. Ana Margarida Perrolas de Oliveira e Silva, com efeitos a 22 de setembro de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
+De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 13698/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/13698-2025-919710287), publicado na 2.ª série do Diário da República, n.º 103, de 29 de maio de 2025, e na Bolsa de Emprego Público (BEP) com o código OE202505/1095, com vista ao preenchimento do cargo de direção intermédia de 1.º grau, para a Unidade de Cultura, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata Dra. [nome], por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Unidade de Cultura, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n.os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretora de Cultura, a Dra. [nome], com efeitos a 22 de setembro de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
 
 Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), de 9 de abril, publicada no Diário da República n.º 70, 2.ª série.
 
@@ -102,34 +104,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 ## ANEXO — Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Ana Margarida Perrolas de Oliveira e Silva;
-
-Data de nascimento: 11 de março de 1973.
-
-2 - Habilitações literárias:
-
-Licenciatura em Relações Internacionais - Ramo Cultural e Político (1996); Mestrado em Sociologia (2001);
-
-Pós-Graduação em Património Cultural Imaterial (2020); Pós-Graduação em Turismo Costeiro (2024);
-
-Pós-Graduação em Assessoria Política e Comunicação Estratégica (2025).
-
-3 - Experiência Profissional:
-
-Entre setembro de 2024 e setembro de 2025, assumiu a função de Chefe da Divisão do Centro de Artes e Espetáculos no Município da Figueira da Foz, tendo sido da sua responsabilidade a gestão e programação cultural nas suas diferentes áreas artísticas: teatro, dança, ópera, música, cinema, exposições, entendendo-o como um elemento crucial para a criação, educação e fidelização de públicos. Simultaneamente, programou e coordenou espetáculos, exposições, mostras documentais e residências artísticas em diferentes espaços do território da Figueira da Foz e edifícios municipais (Mosteiro de Santa Maria de Seiça, Paço de Maiorca e Casa do Paço);
-
-Entre outubro de 2019 e maio de 2024 é diretora do Departamento de Cultura e Turismo do Município da Figueira da Foz, assumindo a gestão de recursos humanos, programação cultural e a gestão científica das instituições a seu cargo, a saber, Biblioteca Municipal, Serviço de Apoio às Bibliotecas Escolares e das Juntas de Freguesia do Concelho, Arquivos Municipais, Museu Municipal e seus Núcleos, Centro de Artes e Espetáculos e Auditório Madalena Biscaia Perdigão. No campo de ação do Turismo e Desenvolvimento Económico, produziu e fomentou eventos âncora e efetuou a Programação e Promoção de Produtos Turísticos Integrados do Município da Figueira da Foz, com destaque para o turismo cultural, lugares património mundial e roteiro de marcos históricos. Teve ainda a seu cargo o serviço de coletividades do Município. Desenvolveu diversas competências como coordenadora de equipas de trabalho e gestora de projetos no domínio da Cultura e Turismo;
-
-Entre abril de 2011 e setembro de 2019, foi Chefe da Divisão de Cultura da Câmara Municipal da Figueira da Foz, acumulando entre 2015 e 2019 a Divisão de Turismo e Desenvolvimento Económico. Foi da sua responsabilidade a coordenação e a elaboração das Cartas do Património e Arqueológica no âmbito da revisão do Plano Diretor Municipal da Figueira da Foz (entre 2012 e 2017) bem como a Programação Cultural em Rede do Município da Figueira da Foz, no âmbito da Comunidade Intermunicipal da Região de Coimbra;
-
-De janeiro de 2006 a abril de 2011, assumiu a função de Chefe de Divisão do Centro Cultural e de Congressos de Aveiro, na Câmara Municipal de Aveiro.
-
-Entre 2004 e 2005 foi coordenadora e responsável pela Promoção, Relações-Públicas e Publicidade da Comissão Organizadora do Euro 2004, em Aveiro e desempenhou as funções de Diretora de Marketing e Projetos, na Empresa Municipal Aveiro Expo;
-
-A 19 de novembro de 2001 ingressa na Câmara Municipal de Aveiro, como Técnica Superior Estagiária, ingressando no quadro como técnica superior em 2003;
-
-Entre 1996 e 2001, efetuou funções de técnica superior na Divisão de Planeamento Estratégico do Município de Coimbra, em regime de avença, integrando a equipa da revisão do Plano Diretor Municipal.
+[…]
 
 319660842

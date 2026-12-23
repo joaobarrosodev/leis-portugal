@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,7 +165,7 @@ Foram apenas apresentadas sugestões pelos Srs. Presidentes de Junta de Freguesi
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento define o regime regulamentar aplicável aos Cemitérios Municipais de Eirinha, Carvoeira e Carvalhal de Mançores.
+O presente Regulamento define o regime regulamentar aplicável aos Cemitérios Municipais [nome], [nome].
 
 ###### Artigo 2.º — Definições
 

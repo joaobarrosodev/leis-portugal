@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 362/2000 (2.ª série)
 
-Portaria n.º 362/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior do Exército exonerar a contar de 17 de Novembro de 1999, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 10196383, TCOR João Manuel Ladeira Vitorino Assis Barbas, do cargo "SJ-603 - CIS help desk officer" (ex C-9221 - analyst programmer), no Quartel-General Regional Sul do Atlântico.
+Portaria n.º 362/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior do Exército exonerar a contar de 17 de Novembro de 1999, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número], TCOR [nome], do cargo "SJ-603 - CIS help desk officer" (ex C-9221 - analyst programmer), no Quartel-General Regional Sul do Atlântico.
 
 29 de Fevereiro de 2000. - O Chefe do Estado-Maior-General das Forças Armadas, Gabriel Augusto do Espírito Santo, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

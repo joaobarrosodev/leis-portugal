@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,29 +86,29 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º e de acordo com o artigo 129.º e o número 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressarem na categoria de oficial na classe de Marinha os seguintes militares:
 
-21401 GMAR GRAD Pedro Tôrres dos Santos Vacas de Carvalho
+[número] [nome]
 
-23202 GMAR GRAD Duarte Franco Rainha do Amaral Pessoa
+[número] [nome]
 
-24101 GMAR GRAD Pedro Fernando Sousa Vieira
+[número] [nome]
 
-25001 GMAR GRAD Pedro Miguel de Sousa Henriques Vitorino
+[número] [nome]
 
-23101 GMAR GRAD Alexandre Manuel Oliveira de Sousa Robalo
+[número] [nome]
 
-25101 GMAR GRAD Flávio André Pereira Eusébio
+[número] [nome]
 
-24401 GMAR GRAD Paulo Ricardo Oliveira Macedo da Silva
+[número] [nome]
 
-24801 GMAR GRAD Paulo Miguel Faria
+[número] [nome]
 
-22502 GMAR GRAD Luís Filipe Moreira Alfarroba
+[número] [nome]
 
-24602 GMAR GRAD Pedro Nuno Nero Luís
+[número] [nome]
 
-9602001 2TEN RC Ivo Miguel Romaneiro Pinto
+[número]EN RC [nome]
 
-23302 GMAR GRAD Dora Cristina Teles Godinho
+[número] [nome]
 
 no posto de guarda-marinha, a contar de 01 de Outubro de 2007, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos, do novo posto, para efeitos do número 2 do artigo 68.º do EMFAR, ficando colocados no 1º escalão do novo posto, tendo direito no caso aplicável ao diferencial remuneratório previsto nos números 2 e 4 do artigo 12.º do Decreto-Lei número 328/99, de 18 de Agosto.
 

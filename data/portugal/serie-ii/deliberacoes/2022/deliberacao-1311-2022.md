@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,23 +91,23 @@ validation:
 
 Para conhecimento dos interessados torna -se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E. (CHTS), de 22 de novembro 2022, do procedimento concursal comum conducente para ocupação de um posto de trabalho, na categoria de Enfermeiro Gestor, da carreira Especial de Enfermagem e de Enfermagem, no Centro Hospitalar Tâmega e Sousa, E. P. E., aberto por [Aviso n.º 12754/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12754-2022-185229309), publicado no D.R. II. série n.º 122, pág. 254, de 27 de junho, com referência A2 - Serviço de Medicina, Cardiologia, Especialidades Médicas e Especialidades Cirúrgicas:
 
-1.º Cátia Tatiana Pinto Moreira - 18,20 valores;
+1.º [nome] - 18,20 valores;
 
-2.º António Rogério Gomes Pacheco - 17,36 valores;
+2.º [nome] - 17,36 valores;
 
-3.º Lídia Filomena Soares Vieira Rodrigues - 16,86 valores;
+3.º [nome] - 16,86 valores;
 
-4.º Teresa Maria Rodrigues Afonso - 14,90 valores;
+4.º [nome] - 14,90 valores;
 
-5.º Maria Madalena Santos Meira - 14,80 valores;
+5.º [nome] - 14,80 valores;
 
-6.º Germana Manuela da Silva Pinheiro - 13,62 valores;
+6.º [nome] - 13,62 valores;
 
-7.º Andrea Natália Teixeira Dias - 13,24 valores;
+7.º [nome] - 13,24 valores;
 
-8.º Carla Marisa da Silva Magalhães - 12,22 valores;
+8.º [nome] - 12,22 valores;
 
-9.º Elsa Natalina Mendes Barbosa - 11,10 valores.
+9.º [nome] - 11,10 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1624064:por
 title: Portaria n.º 3/2008
 short_title: null
-summary: Promoção no posto de capitão do tenente NIM 11049591, Fernando Manuel de Matos Marques
+summary: Promoção no posto de capitão do tenente NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por Portaria de 08 de Novembro de 2007 de S. Ex.ª o General Chefe do Estado-Maior do Exército, foi promovido ao posto de capitão, nos termos do n.º 1 do artigo 183º e da alínea d) do artigo 216º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56º e alínea b) do 217º do referido Estatuto, o seguinte militar:
 
-Tenente TEDT 11049591 - Fernando Manuel de Matos Marques
+Tenente TEDT [número] - [nome]
 
 Este oficial conta a antiguidade do novo posto, desde 1 de Outubro de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do Decreto-Lei 328/99, de 18 de Agosto.
 

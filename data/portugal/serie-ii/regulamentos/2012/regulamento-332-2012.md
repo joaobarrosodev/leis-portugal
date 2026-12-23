@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Nestes termos foi elaborado o presente Regulamento aprovado na reunião de Câma
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece a atribuição de talhões de terreno nas «Hortas do Convento», sitas em parte do prédio denominado Convento de S. Francisco de Mértola, inscrito na matriz com o artigo 8.º, Secção PP1 da freguesia de Mértola, e descrito na conservatória do Registo Predial de Mértola com o n.º 2264 - 2000/05/18 (melhor identificado em planta anexa), propriedade de Gerharda Zwanniken.
+O presente regulamento estabelece a atribuição de talhões de terreno nas «Hortas do Convento», sitas em parte do prédio denominado Convento de S. Francisco de Mértola, inscrito na matriz com o artigo [número].º, Secção PP1 da freguesia de Mértola, e descrito na conservatória do Registo Predial de Mértola com o n.º [número] - 2000/05/18 (melhor identificado em planta anexa), propriedade de [nome].
 
 ###### Artigo 2.º — Objetivos das Hortas do Convento
 
@@ -291,17 +293,17 @@ Entre:
 
 Município de Mértola, pessoa coletiva n.º 503279765, com sede na Praça Luís de Camões, em Mértola, representado neste ato pelo Dr. Jorge Paulo Colaço Rosa, na qualidade de presidente da Câmara Municipal, e doravante designado por Município;
 
-Gerharda Zwanikken Luschen, cidadã holandesa, número de identificação fiscal 166107638, residente no Convento de S. Francisco, em Mértola, neste ato na qualidade de proprietária do prédio denominado Convento de S. Francisco, e doravante designada de proprietária;
+[nome], cidadã holandesa, número de identificação fiscal [número], residente no Convento de S. Francisco, em Mértola, neste ato na qualidade de proprietária do prédio denominado Convento de S. Francisco, e doravante designada de proprietária;
 
-Entre Dois Rios - Convento de S. Francisco de Mértola, Associação Cultural, pessoa coletiva n.º 506248437, com sede no convento de S. Francisco de Mértola, neste ato representada pela Presidente da Direção, Gerharda Zwanikken Luschen e pela Tesoureira, Isabel Campos, e doravante designada por Associação;
+Entre Dois Rios - Convento de S. Francisco de Mértola, Associação Cultural, pessoa coletiva n.º 506248437, com sede no convento de S. Francisco de Mértola, neste ato representada pela Presidente da Direção, [nome] e pela Tesoureira, [nome], e doravante designada por Associação;
 
-ALSUD, Cooperativa de Ensino e Formação Profissional do Alengarve, CIPRL, pessoa coletiva n.º 507624645, com sede na Achada de S. Sebastião, em Mértola, neste ato representado pelo presidente da direção, João Miguel Palma Serrão Martins, e pelo secretário da direção Hugo Miguel Gago Barradas, e doravante designada por ALSUD; e
+ALSUD, Cooperativa de Ensino e Formação Profissional do Alengarve, CIPRL, pessoa coletiva n.º 507624645, com sede na Achada de S. Sebastião, em Mértola, neste ato representado pelo presidente da direção, [nome], e pelo secretário da direção [nome], e doravante designada por ALSUD; e
 
 ..., NIF ..., residente em ..., na qualidade de utilizador(a), é celebrado o presente acordo de utilização, que se rege pelas cláusulas seguintes:
 
 1.ª cláusula
 
-O presente acordo visa a utilização do talhão n.º ..., com a área de 80 m2, sito no prédio denominado Convento de S. Francisco inscrito na matriz com o artigo 8 secção PP1 da freguesia de Mértola, e descrito na conservatória do Registo Predial de Mértola com o n.º 2264 - 2000/05/18, melhor identificado em planta anexa, atribuído no âmbito do concurso Hortas do Convento promovido pelas entidades supra identificadas.
+O presente acordo visa a utilização do talhão n.º ..., com a área de 80 m2, sito no prédio denominado Convento de S. Francisco inscrito na matriz com o artigo [número] secção PP[número] da freguesia de Mértola, e descrito na conservatória do Registo Predial de Mértola com o n.º [número] - 2000/05/18, melhor identificado em planta anexa, atribuído no âmbito do concurso Hortas do Convento promovido pelas entidades supra identificadas.
 
 2.ª cláusula
 

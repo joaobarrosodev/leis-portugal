@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -263,7 +265,7 @@ Introdução à História e Geografia do Mundo Eslavo.
 
 Introdução às Ciências Sociais ou Introdução ao Estudo da Cultura.
 
-Introdução às Literaturas Eslavas.
+Introdução às Literaturas [nome].
 
 Opções - grupo 1 - Línguas:
 
@@ -293,7 +295,7 @@ Direito e Sistemas Jurídicos na Europa.
 
 Sistema Jurídico da União Europeia.
 
-Relações Internacionais Eslavas e Europeias (Sécs. XIX-XXI).
+Relações Internacionais [nome] e Europeias (Sécs. XIX-XXI).
 
 História Económica do Mundo Eslavo (Sécs.XIX-XXI).
 
@@ -301,7 +303,7 @@ História Económica da Europa (Sécs.XIX-XX).
 
 História da Filosofia no Mundo Eslavo.
 
-Cristianismo Oriental e Religiões Eslavas.
+[nome].
 
 História dos países eslavos do Norte.
 
@@ -323,9 +325,9 @@ Opções - grupo 3 - Ciências Sociais e Humanas (Culturas e Literaturas):
 
 História da Arte do Mundo Eslavo.
 
-Tópicos das Literaturas Eslavas.
+Tópicos das Literaturas [nome].
 
-Literaturas Eslavas Comparadas.
+[nome].
 
 Tópicos da Cultura Europeia.
 
@@ -337,7 +339,7 @@ Clássicos das Literaturas Europeias.
 
 Cultura Clássica no Mundo Eslavo.
 
-Clássicos das Literaturas Eslavas.
+Clássicos das Literaturas [nome].
 
 Clássicos da Arte Eslava.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,18 +103,18 @@ Assim:
 
 Nos termos do artigo 8.º do [Decreto-Lei n.º 473/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/473-1999-682985), de 8 de Novembro, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolveu:
 
-1 - Exonerar, a seu pedido, o licenciado Luís Lopes Laranjo do cargo de vice-presidente do conselho directivo da Comissão do Mercado de Valores Mobiliários, para o qual foi nomeado pela resolução, do Conselho de Ministros, n.º 29/2005, de 24 de Maio, e que exerceu, nos últimos 10 anos, de forma muito dedicada e competente, as funções de vogal e de vice-presidente do conselho directivo da Comissão do Mercado de Valores Mobiliários.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de vice-presidente do conselho directivo da Comissão do Mercado de Valores Mobiliários, para o qual foi nomeado pela resolução, do Conselho de Ministros, n.º 29/2005, de 24 de Maio, e que exerceu, nos últimos 10 anos, de forma muito dedicada e competente, as funções de vogal e de vice-presidente do conselho directivo da Comissão do Mercado de Valores Mobiliários.
 
 2 - Nomear, sob proposta do Ministro de Estado e das Finanças:
 
-a) O licenciado Carlos Manuel Tavares da Silva para o cargo de presidente do conselho directivo da Comissão do Mercado de Valores Mobiliários;
+a) O licenciado [nome] para o cargo de presidente do conselho directivo da Comissão do Mercado de Valores Mobiliários;
 
-b) O mestre Amadeu José Ferreira para o cargo de vice-presidente do conselho directivo da Comissão do Mercado de Valores Mobiliários;
+b) O mestre [nome] para o cargo de vice-presidente do conselho directivo da Comissão do Mercado de Valores Mobiliários;
 
-c) A licenciada Maria dos Anjos de Melo Machado Nunes Capote para o cargo de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários;
+c) A licenciada [nome] para o cargo de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários;
 
-d) O mestre Rui Manuel Correia Pedras para o cargo de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários.
+d) O mestre [nome] para o cargo de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários.
 
-3 - Confirmar o licenciado Rui Alberto Saraiva Ambrósio Tribolet nas funções de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários nomeado pela resolução n.º 29/2005, de 24 de Maio.
+3 - Confirmar o licenciado [nome] nas funções de vogal do conselho directivo da Comissão do Mercado de Valores Mobiliários nomeado pela resolução n.º 29/2005, de 24 de Maio.
 
 15 de Setembro de 2005. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.

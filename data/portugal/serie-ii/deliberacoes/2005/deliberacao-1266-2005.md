@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1266/2005. - Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, prevê, no seu artigo 2.º, n.º 4, conjugado com os artigos 20.º e 21.º, que o recrutamento dos titulares dos cargos de direcção intermédia é efectuado por escolha de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo adequadas ao exercício das respectivas funções;
 
-Considerando que a Dr.ª Maria João Silva Araújo Gagliardini Graça corresponde ao perfil pretendido para prosseguir as atribuições e os objectivos e que a mesma detém as características especificamente adequadas ao exercício do cargo de director-adjunto da Unidade de Captação de Procura Externa:
+Considerando que a Dr.ª [nome] corresponde ao perfil pretendido para prosseguir as atribuições e os objectivos e que a mesma detém as características especificamente adequadas ao exercício do cargo de director-adjunto da Unidade de Captação de Procura Externa:
 
 Determina-se, ao abrigo das disposições conjugadas dos artigos 20.º e 21.º, n.º 3, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, o seguinte:
 
-1 - É nomeada directora-adjunta da Unidade de Captação de Procura Externa a Dr.ª Maria João Silva Araújo Gagliardini Graça.
+1 - É nomeada directora-adjunta da Unidade de Captação de Procura Externa a Dr.ª [nome].
 
 2 - O presente despacho produz efeitos à data do despacho de nomeação.
 
@@ -102,9 +104,9 @@ Determina-se, ao abrigo das disposições conjugadas dos artigos 20.º e 21.º, 
 
 ## ANEXO — Nota biográfica
 
-Maria João Silva Araújo Gagliardini Graça, nascida em 22 de Novembro de 1956, em Lisboa, solteira, residente em Lisboa, obteve o grau de magister artium em História Moderna, História Medieval e Filologia Românica (Espanhol) da Universidade de Colónia, República Federal da Alemanha, tendo apresentado a tese com o título "A França antárctica. Tentativas de colonização francesa na América do Sul no século XVI".
+[nome], nascida em [data], em Lisboa, solteira, residente em Lisboa, obteve o grau de magister artium em História Moderna, História Medieval e Filologia Românica (Espanhol) da Universidade de Colónia, República Federal da Alemanha, tendo apresentado a tese com o título "A França antárctica. Tentativas de colonização francesa na América do Sul no século XVI".
 
-Ao estudo na Alemanha, nas Universidades de Colónia e de Bona, precedera a frequência da Escola Alemã de Lisboa, concluída com a Allgemeine Hochschulreife (Abitur) e respectiva equivalência ao curso complementar dos liceus.
+Ao estudo na Alemanha, nas Universidades de Colónia e de Bona, precedera a frequência da Escola Alemã de Lisboa, concluída com a [nome] (Abitur) e respectiva equivalência ao curso complementar dos liceus.
 
 Ainda universitária, dedicou-se a trabalhos de tradução para as mais diversas entidades, de entre as quais reputados museus alemães e o Ministério da Educação Português. Trabalhou como copy do Gabinete de Imprensa da Embaixada do México em Bona, como assistente técnica de biblioteca do seminário de românicas da Universidade de Bona e como assistente científica da cátedra de História Moderna da Universidade de Trier, no âmbito dos trabalhos de investigação sobre "As relações científicas franco-alemãs durante o século XVIII".
 
@@ -120,4 +122,4 @@ De regresso ao ICEP, integrou a direcção de Comércio e Internacionalização 
 
 No âmbito desta função, foi nomeada private sector liaison officer (PSLO) do Banco Mundial, do Banco Inter-Americano de Desenvolvimento e do Banco Africano de Desenvolvimento.
 
-Consta também das suas outras actividades a tradução do alemão da obra Leben bis Männer, de Thomas Brussig, editada em Novembro de 2002 em Portugal pela Âmbar com o título Até Serem Homens.
+Consta também das suas outras actividades a tradução do alemão da obra Leben bis Männer, de [nome], editada em Novembro de 2002 em Portugal pela Âmbar com o título Até Serem Homens.

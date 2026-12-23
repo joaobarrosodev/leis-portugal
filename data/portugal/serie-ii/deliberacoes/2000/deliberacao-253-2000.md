@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 253/2000. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 14 de Fevereiro de 2000:
 
-Licenciado António Ferreira Marques, juiz de direito, a exercer funções como juiz auxiliar no Tribunal Administrativo de Círculo de Coimbra - nomeado, em comissão permanente de serviço, juiz do Tribunal Administrativo de Círculo de Coimbra, reportando-se os efeitos desta nomeação à data em que cessou a anterior comissão permanente de serviço como juiz do mesmo Tribunal. (Prazo para a posse - cinco dias.) (Isenta de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], juiz de direito, a exercer funções como juiz auxiliar no Tribunal Administrativo de Círculo de Coimbra - nomeado, em comissão permanente de serviço, juiz do Tribunal Administrativo de Círculo de Coimbra, reportando-se os efeitos desta nomeação à data em que cessou a anterior comissão permanente de serviço como juiz do mesmo Tribunal. (Prazo para a posse - cinco dias.) (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 9 de Março de 2000. - O Presidente, Manuel Fernando dos Santos Serra.

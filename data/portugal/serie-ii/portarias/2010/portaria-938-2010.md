@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ validation:
 
 Por portaria de 07 de Outubro de 2010 de S. Ex.ª o general Chefe do Estado-Maior do Exército ingressaram no Quadro Permanente da Arma de artilharia e foram promovidos ao posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante, 16586004, Fábio Manuel de Jesus Felizardo, 13,75
+Aspirante, [número], [nome], 13,75
 
-Aspirante, 09921402, João Miguel Pinto Ferreira, 13,37
+Aspirante, [número], [nome], 13,37
 
-Aspirante, 19767303, Bruno Miguel Gonçalves Martinho, 12,88
+Aspirante, [número], [nome], 12,88
 
-Aspirante, 06749602, Diogo Manuel Rosa da Silva, 12,85
+Aspirante, [número], [nome], 12,85
 
-Aspirante, 13190203, Luís Miguel de Melo Batista Nunes, 12,81
+Aspirante, [número], [nome], 12,81
 
-Aspirante, 05847704, Henrique Cândido Martins Fonseca, 11,79
+Aspirante, [número], [nome], 11,79
 
-Aspirante, 05372402, Bruno Cristiano Guedes Ferreira, 11,56
+Aspirante, [número], [nome], 11,56
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2010, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

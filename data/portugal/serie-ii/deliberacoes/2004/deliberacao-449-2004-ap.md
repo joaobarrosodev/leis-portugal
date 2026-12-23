@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 449/2004 - AP. - Por deliberação do conselho de administração de 5 de Janeiro de 2004:
 
-Dr.ª Maria Angélica Pacheco Reis, assistente graduada de anestesiologia, escalão 2, índice 160, do quadro do Hospital de São Pedro Gonçalves Telmo - Peniche - nomeada, precedendo concurso, assistente graduada de anestesiologia, escalão 12, índice 160, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, com efeitos desde 5 de Janeiro de 2004, tendo sido obtida confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
+Dr.ª [nome], assistente graduada de anestesiologia, escalão 2, índice 160, do quadro do Hospital de São Pedro [nome] - Peniche - nomeada, precedendo concurso, assistente graduada de anestesiologia, escalão 12, índice 160, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, com efeitos desde 5 de Janeiro de 2004, tendo sido obtida confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
 
 30 de Janeiro de 2004. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

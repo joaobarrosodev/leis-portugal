@@ -113,7 +113,7 @@ Nas alegações subscritas pelo Ex.mo Senhor Procurador-Geral Adjunto neste Trib
 
 2.º Termos em que, negando-se provimento ao recurso, deve confirmar-se a sentença recorrida (a fls. 63).
 
-O recorrido Pinto Queirós limitou-se a manifestar a sua concordância integral com as alegações da entidade recorrente.
+O recorrido [nome] limitou-se a manifestar a sua concordância integral com as alegações da entidade recorrente.
 
 4 — Foram corridos os vistos legais. Cumpre decidir.
 

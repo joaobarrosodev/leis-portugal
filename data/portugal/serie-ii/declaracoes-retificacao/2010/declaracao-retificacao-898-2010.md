@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Declaração de rectificação n.º 898/2010
 
-Por ter sido publicado com inexactidão o despacho n.º 7233/2010, de 12 de Abril, publicado no Diário da República, 2.ª série, n.º 80, de 26 de Abril de 2010, que nomeia o licenciado João Arlindo Andrade Sena para exercer as funções de assessor do Gabinete do Secretário de Estado dos Transportes, a seguir se rectifica:
+Por ter sido publicado com inexactidão o despacho n.º 7233/2010, de 12 de Abril, publicado no Diário da República, 2.ª série, n.º 80, de 26 de Abril de 2010, que nomeia o licenciado [nome] para exercer as funções de assessor do Gabinete do Secretário de Estado dos Transportes, a seguir se rectifica:
 
 No n.º 1, onde se lê «conselheiro económico na Embaixada de Portugal em Alujá, Nigéria» deve ler-se «conselheiro económico na Embaixada de Portugal em Abuja, Nigéria».
 

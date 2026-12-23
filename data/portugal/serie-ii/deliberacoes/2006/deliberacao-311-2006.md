@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 311/2006. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 23 de Fevereiro de 2006:
 
-Maria Celeste Gonçalves dos Santos Baptista, assistente administrativa especialista do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeada, na sequência de concurso de provimento, na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 5, índice 337, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa especialista do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeada, na sequência de concurso de provimento, na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 5, índice 337, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Ana Filipe Lopes Alves Fernandes, assistente administrativa principal do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeada, na sequência de concurso de provimento, na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeada, na sequência de concurso de provimento, na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Carlos Maria Ribeiro Ferreira Pinto Leite, assistente administrativo principal do quadro de pessoal do Instituto de Conservação da Natureza - nomeado, na sequência de concurso de provimento na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerado pelo escalão 1, índice 269, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativo principal do quadro de pessoal do Instituto de Conservação da Natureza - nomeado, na sequência de concurso de provimento na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerado pelo escalão 1, índice 269, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
 
-Maria José dos Santos Pereira Nobre Raimundo, assistente administrativa principal do quadro de pessoal do Hospital de Santa Marta, E. P. E. - nomeada, na sequência de concurso de provimento na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal do quadro de pessoal do Hospital de Santa Marta, E. P. E. - nomeada, na sequência de concurso de provimento na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

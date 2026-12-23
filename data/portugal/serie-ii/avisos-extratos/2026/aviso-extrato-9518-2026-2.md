@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Em cumprimento do disposto do artigo 4.º da [Lei n.º 35/2014](https://diarioda
 
 | Nome | CarreiraCategoria | Posição remuneratória | Nível remuneratório | Data de início do contrato | Data despacho |
 | --- | --- | --- | --- | --- | --- |
-| Joel Silva Gonçalves | AssOp | 1.ª | 5 | 03/11/2025 | 24/02/2026 |
-| Maria Manuela Rodrigues e Sousa Ferreira | AssTec | 1.ª | 7 | 01/09/2025 | 06/03/2026 |
-| Manuel José Correia da Silva | TSTI | 2.ª | 14 | 01/08/2025 | 18/03/2026 |
-| Ana Isabel do Rego Ferreira Moreira | TecSup | 1.ª | 16 | 01/09/2025 | 20/03/2026 |
-| Rita Mabília Sampaio Mendes | TecSup | 1.ª | 16 | 01/09/2025 | 20/03/2026 |
-| Paulo Roberto Soares das Neves | AssTec | 2.ª | 8 | 01/06/2025 | 23/03/2026 |
-| Sandra Cristina Pereira Martins Valério | AssTec | 1.ª | 7 | 01/06/2025 | 23/03/2026 |
-| Jacinta Alves Fernandes | AssTec | 1.ª | 7 | 01/06/2025 | 25/03/2026 |
-| Diogo Filipe Querido Franco | TSTI | 2.ª | 14 | 01/08/2025 | 31/03/2026 |
+| [nome] | AssOp | 1.ª | 5 | 03/11/2025 | 24/02/2026 |
+| [nome] | AssTec | 1.ª | 7 | 01/09/2025 | 06/03/2026 |
+| [nome] | TSTI | 2.ª | 14 | 01/08/2025 | 18/03/2026 |
+| [nome] | TecSup | 1.ª | 16 | 01/09/2025 | 20/03/2026 |
+| [nome] | TecSup | 1.ª | 16 | 01/09/2025 | 20/03/2026 |
+| [nome] | AssTec | 2.ª | 8 | 01/06/2025 | 23/03/2026 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 23/03/2026 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 25/03/2026 |
+| [nome] | TSTI | 2.ª | 14 | 01/08/2025 | 31/03/2026 |
 
 07/04/2026. - O Chefe da Divisão de Pessoal Civil, Cor Eng Miguel Pires Rodrigues.
 

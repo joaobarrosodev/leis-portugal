@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 189/2001
 
-Deliberação n.º 189/2001. - A firma Solvay Farma, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Betaserc, solução oral 8 mg/ml, concedia em 30 de Janeiro de 1997, consubstanciada na autorização com o registo n.º 8354977.
+Deliberação n.º 189/2001. - A firma [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Betaserc, solução oral 8 mg/ml, concedia em 30 de Janeiro de 1997, consubstanciada na autorização com o registo n.º 8354977.
 
 A titular das AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento Betaserc, solução oral 8 mg/ml, na apresentação em frasco de 50 ml.
 
-Assim, a pedido da sociedade Solvay Farma, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Betaserc, solução oral 8 mg/ml, consubstanciada no registo n.º 8354977, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Betaserc, solução oral 8 mg/ml, consubstanciada no registo n.º 8354977, e anular os respectivos registos no INFARMED.
 
 15 de Dezembro de 2000. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -412,7 +414,7 @@ e) Em situação de violência doméstica comprovativo de processo judicial em c
 
 ###### Artigo 17.º — Formalização da candidatura via postal
 
-1 - A formalização da candidatura via postal é feita por carta registada com A/r dirigida ao Município de Vouzela, Serviços de Ação Social, Alameda D. Duarte de Almeida, 3670-250 Vouzela, devendo conter, o formulário de candidatura impresso, preenchido e devidamente assinado conforme documento de identificação civil, bem como com os respetivos documentos instrutórios constantes dos artigos 16.º e 26.º, se aplicável, do presente Regulamento.
+1 - A formalização da candidatura via postal é feita por carta registada com A/r dirigida ao Município de Vouzela, Serviços de Ação Social, Alameda [nome], 3670-250 Vouzela, devendo conter, o formulário de candidatura impresso, preenchido e devidamente assinado conforme documento de identificação civil, bem como com os respetivos documentos instrutórios constantes dos artigos 16.º e 26.º, se aplicável, do presente Regulamento.
 
 2 - À formalização da candidatura via postal aplica-se o disposto no n.º 6 do artigo 16.º do presente Regulamento.
 

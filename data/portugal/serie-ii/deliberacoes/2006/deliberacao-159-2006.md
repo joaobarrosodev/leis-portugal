@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ Os alunos que não pagarem a propina dentro dos prazos estabelecidos terão de p
 
 A passagem de certidões e de cartas de curso só será feita após o pagamento integral das propinas.
 
-###### Artigo 9.º — Aluno ERASMUS
+###### Artigo 9.º — [nome]
 
 Os alunos de mobilidade ERASMUS estão abrangidos por acordos específicos e são considerados alunos visitantes com os direitos e isenções previstos no Programa ERASMUS.
 

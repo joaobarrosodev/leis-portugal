@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º
 
 Onde se lê:
 
-«Ao abrigo do n.º 1 do artigo 44.º do Código do Procedimento Administrativo e do n.º 3 do artigo 16.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, considerando a necessidade de garantir maior eficiência e celeridade procedimental na gestão do Programa Regional do Centro (Centro 2030), delego no Vogal Executivo, Jorge Manuel Bastos Brandão, a competência para, nos termos da alínea c) do n.º 1 do artigo 16.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, aprovar os pedidos de pagamento e emitir as correspondentes ordens de pagamento do FEDER e FSE.»
+«Ao abrigo do n.º 1 do artigo 44.º do Código do Procedimento Administrativo e do n.º 3 do artigo 16.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, considerando a necessidade de garantir maior eficiência e celeridade procedimental na gestão do Programa Regional do Centro (Centro 2030), delego no Vogal Executivo, [nome], a competência para, nos termos da alínea c) do n.º 1 do artigo 16.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, aprovar os pedidos de pagamento e emitir as correspondentes ordens de pagamento do FEDER e FSE.»
 
 deve ler-se:
 
-«Ao abrigo do n.º 1 do artigo 44.º do Código do Procedimento Administrativo e do n.º 3 do artigo 16.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, considerando a necessidade de garantir maior eficiência e celeridade procedimental na gestão do Programa Regional do Centro (Centro 2030), delego no vogal executivo, Jorge Manuel Bastos Brandão, a competência para, nos termos da alínea c) do n.º 1 do artigo 16.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, aprovar os pedidos de pagamento e emitir as correspondentes ordens de pagamento do FEDER, FSE + e Fundo para uma Transição Justa (FTJ).»
+«Ao abrigo do n.º 1 do artigo 44.º do Código do Procedimento Administrativo e do n.º 3 do artigo 16.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, considerando a necessidade de garantir maior eficiência e celeridade procedimental na gestão do Programa Regional do Centro (Centro 2030), delego no vogal executivo, [nome], a competência para, nos termos da alínea c) do n.º 1 do artigo 16.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, aprovar os pedidos de pagamento e emitir as correspondentes ordens de pagamento do FEDER, FSE + e Fundo para uma Transição Justa (FTJ).»
 
 A presente declaração produz efeitos a partir da data de assinatura do despacho ora retificado, considerando-se ratificados os atos entretanto praticados que se incluam no seu âmbito.
 

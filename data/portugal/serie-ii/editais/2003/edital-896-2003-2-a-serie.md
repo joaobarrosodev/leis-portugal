@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,15 +174,15 @@ Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, presidente do Institut
 
 Vogais efectivos:
 
-Prof. Doutor Carlos Augusto Gomes de Moura Branco, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Prof. [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Prof. Doutor José António Martins Ferreira, professor catedrático da Faculdade de Ciências e Tecnologias da Universidade de Coimbra.
+Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologias da Universidade de Coimbra.
 
-Prof. Doutor Mário Augusto Pires Vaz, professor associado da Faculdade de Engenharia, da Universidade do Porto.
+Prof. [nome], professor associado da Faculdade de Engenharia, da Universidade do Porto.
 
-Vogal suplente - Prof. Doutor Nuno Ferreira Rilo, professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Vogal suplente - Prof. [nome], professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-10 - O presidente será substituído nos seus impedimentos pelo vogal Prof. Doutor Carlos Augusto Gomes de Moura Branco, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+10 - O presidente será substituído nos seus impedimentos pelo vogal Prof. [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 11 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

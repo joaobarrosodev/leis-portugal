@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 794/2001 - AP. - Por deliberação do conselho de administração de 21 de Fevereiro de 2001:
 
-De harmonia com o disposto na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março - autorizada a promoção à categoria de assistente graduada de medicina física e reabilitação, por avaliação curricular da Dr.ª Helena Domingas Gomes da Silva, com efeitos a 21 de Fevereiro de 2001.
+De harmonia com o disposto na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março - autorizada a promoção à categoria de assistente graduada de medicina física e reabilitação, por avaliação curricular da Dr.ª [nome], com efeitos a 21 de Fevereiro de 2001.
 
 22 de Março de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

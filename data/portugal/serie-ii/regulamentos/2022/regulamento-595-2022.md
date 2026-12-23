@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:185504334:por
 title: Regulamento n.º 595/2022
 short_title: null
-summary: Regulamento do Programa «Diverte-te Comigo», promovido pela Junta de Freguesia de Algueirão-Mem Martins
+summary: Regulamento do Programa «[nome]», promovido pela Junta de Freguesia de Algueirão-Mem Martins
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -234,7 +236,7 @@ b) O desenvolvimento de atividades em contexto de praia, exige que a praia selec
 
 5 - A desistência ou falta não confere o direito a qualquer reembolso, exceto em caso de doença devidamente comprovada por atestado médico.
 
-6 - Com a inscrição no PLV o representante legal da criança consente que a Junta de Freguesia de Algueirão-Mem Martins recolha e trate os dados pessoais facultados para efeitos de frequência do programa, podendo os dados ser corrigidos e/ou o consentimento ser revogado, a todo o momento, mediante comunicação por escrito para o endereço comunicacao@jfamm.pt.
+6 - Com a inscrição no PLV o representante legal da criança consente que a Junta de Freguesia de Algueirão-Mem Martins recolha e trate os dados pessoais facultados para efeitos de frequência do programa, podendo os dados ser corrigidos e/ou o consentimento ser revogado, a todo o momento, mediante comunicação por escrito para o endereço [número].
 
 ###### Artigo 12.º — Transporte
 

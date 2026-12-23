@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2310242:por
 title: Deliberação n.º 490/2009
 short_title: null
-summary: Transferência da enfermeira graduada Fernanda Maria Raminhos da Silva, para o quadro da ARS de Lisboa e Vale do Tejo,
-  I. P., Sub-Região de Saúde de Setúbal, Centro de Saúde da Amora
+summary: Transferência da enfermeira graduada [nome], para o quadro da ARS de Lisboa e Vale do Tejo, I. P., Sub-Região de
+  Saúde de Setúbal, Centro de Saúde da Amora
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Deliberação n.º 490/2009
 
-Por deliberação de 31-12-2008, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P, foi autorizada a transferência da Enfermeira Graduada Fernanda Maria Raminhos da Silva, do quadro de pessoal do Hospital Garcia de Orta, EPE, para o quadro da ARS de Lisboa e Vale do Tejo, IP, Sub-Região de Saúde de Setúbal, Centro de Saúde da Amora, ao abrigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575) de 7 de Dezembro.
+Por deliberação de 31-12-2008, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P, foi autorizada a transferência da Enfermeira [nome], do quadro de pessoal do Hospital Garcia de Orta, EPE, para o quadro da ARS de Lisboa e Vale do Tejo, IP, Sub-Região de Saúde de Setúbal, Centro de Saúde da Amora, ao abrigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575) de 7 de Dezembro.
 
 30 de Janeiro de 2009. - A Chefe de Divisão de Gestão de Recursos Humanos, Arlete da Fonseca Mendes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1750/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 26 de Maio de 2004, foram ratificadas as renovações dos contratos de trabalho a termo certo, celebrados pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Negrelos, com os assistentes administrativos abaixo designados:
 
-Bruno André Silva Almeida - início em 1 de Dezembro de 2003.
+[nome] - início em 1 de Dezembro de 2003.
 
-Deolinda Jesus Costa Pedrosa Silva - início em 11 de Dezembro de 2003.
+[nome] - início em 11 de Dezembro de 2003.
 
-Marina Anjos Cunha Lima - início em 1 de Dezembro de 2003.
+[nome] - início em 1 de Dezembro de 2003.
 
 5 de Agosto de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

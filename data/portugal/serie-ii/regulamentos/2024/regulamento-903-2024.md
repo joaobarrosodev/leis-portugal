@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -274,7 +276,7 @@ b) Notificar a associação ocupante para proceder à reparação dos danos, cuj
 
 ###### Artigo 12.º — Descrição
 
-1 - O Edifício sito na Rua Guerra Junqueiro, da Cidade de Fafe, denominado “Edifício das Associações”, encontra-se inscrito na matriz sob o artigo 7167.º e descrito na Conservatória do Registo Predial sob o n.º 2072.
+1 - O Edifício sito na Rua Guerra Junqueiro, da Cidade de Fafe, denominado “Edifício das Associações”, encontra-se inscrito na matriz sob o artigo [número].º e descrito na Conservatória do Registo Predial sob o n.º [número].
 
 2 - O imóvel foi constituído em propriedade horizontal, sendo composto por catorze frações autónomas, identificadas com as letras de A a O, cuja localização e respetivas áreas se encontram devidamente assinaladas na planta anexa ao presente regulamento e do qual fica a fazer parte integrante.
 

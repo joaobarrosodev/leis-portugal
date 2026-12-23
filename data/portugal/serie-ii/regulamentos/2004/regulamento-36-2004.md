@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -741,7 +743,7 @@ Condição especial 06
 
 Azeitona para conserva
 
-1 - Para efeitos do presente contrato a área mínima segurável é de 0,5 ha, não sendo possível o seguro de árvores isoladas, bem como o de olivais com uma densidade inferior a 40 árvores/hectare, considerando-se azeitona para conserva as seguintes variedades, decorridos que sejam cinco anos sobre a plantação: Blanqueta de Badajoz, Carrasquenha, Carrasquenha de Almendrolejo, Conserva de Elvas, Cordovil, Gordal, Azeiteira e Redondil, Negrinha, Bical e Maçanilha Algarvia.
+1 - Para efeitos do presente contrato a área mínima segurável é de 0,5 ha, não sendo possível o seguro de árvores isoladas, bem como o de olivais com uma densidade inferior a 40 árvores/hectare, considerando-se azeitona para conserva as seguintes variedades, decorridos que sejam cinco anos sobre a plantação: Blanqueta de Badajoz, Carrasquenha, Carrasquenha de Almendrolejo, Conserva de Elvas, Cordovil, Gordal, Azeiteira e Redondil, Negrinha, [nome].
 
 2 - Este seguro inicia a produção dos seus efeitos nos termos contratuais em vigor, nunca em data anterior a 1 de Março, e caduca a 15 de Novembro.
 

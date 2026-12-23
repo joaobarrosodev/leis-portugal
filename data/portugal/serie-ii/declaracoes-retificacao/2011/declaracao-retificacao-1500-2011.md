@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,23 +90,23 @@ Por ter sido publicado com inexactidão o aviso n.º 16128/2011 no Diário da Re
 
 «Composição do Júri:
 
-Presidente: José Carlos Perestelo Ferros; Adjunto do Director
+Presidente: [nome]; Adjunto do Director
 
-Vogais efectivos: João Loureiro Beleza, Adjunto do Director
+Vogais efectivos: [nome], Adjunto do Director
 
-Vogais suplentes: Maria João de Sousa Faria Adjunta do Director»
+Vogais suplentes: [nome]»
 
 deve ler-se:
 
 «Composição do júri:
 
-Presidente - José Carlos Perestelo Ferros, adjunto do director.
+Presidente - [nome], adjunto do director.
 
 Vogais:
 
-1.º João Loureiro Beleza, adjunto do director.
+1.º [nome], adjunto do director.
 
-2.º Maria João de Sousa Faria, adjunta do director.»
+2.º [nome], adjunta do director.»
 
 12 de Setembro de 2011. - O Director, António Domingos da Silva Pereira.
 

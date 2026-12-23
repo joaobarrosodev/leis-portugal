@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41615-1958-302896
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41615-1958-302896
+  content_url: https://files.diariodarepublica.pt/1s/1958/05/09900/03210322.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:10:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f488c591b55c461ca4e75dac3fbc4cda777a7c52111fa37bb2b2221b3518959c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:10:38Z'
+  checked_at: '2026-12-23T14:49:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41615
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/09900/03210322.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/09900/03210322.pdf)
+
+Considerando-se as instalações dos faróis da Berlenga e do Farilhão com interesse para a defesa nacional, e tendo em vista o disposto na Lei n.º 2078, de 11 de Julho de 1955, torna-se necessário definir as áreas sujeitas ao regime da servidão militar;
+
+Pelo que:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Nos termos do artigo 1.º da Lei n.º 2078, de 11 de Julho de 1955, estão sujeitas a servidão militar as áreas compreendidas nos círculos com raio de 3 km e com centro nos focos dos faróis da Berlenga e do Farilhão.
+
+Art. 2.º Nas áreas mencionadas no artigo anterior, e nos termos do artigo 13.º da Lei n.º 2078, é proibida à execução dos trabalhos e actividades seguintes:
+
+a) Construções de qualquer natureza, mesmo que sejam enterradas, subterrâneas ou aquáticas;
+
+b) Alterações de qualquer forma, por meio de escavações ou aterros, do relevo e da configuração do solo;
+
+c) Depósitos permanentes ou temporários de materiais explosivos ou perigosos;
+
+d) Trabalhos de levantamento fotográfico, topográfico ou hidrográfico;
+
+e) Movimento ou permanência de peões nas áreas terrestres e movimento ou permanência de embarcações na área marítima, nas condições e durante os períodos considerados necessários aos superiores interesses da defesa nacional;
+
+f) Outros trabalhos ou actividades que possam prejudicar a defesa nacional.
+
+Art. 3.º Compete ao Ministério da Marinha, pela Direcção-Geral da Marinha, ouvido o Estado-Maior da Armada, a concessão de licenças, a que se refere o artigo 13.º da Lei n.º 2078.
+
+§ único. Das decisões tomadas ao abrigo deste artigo poderão os interessados recorrer para o Ministro da Defesa Nacional.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 10 de Maio de 1958. — Francisco Higino (Craveiro Lopes — Antó-: nio de Oliveira Salazar — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Eduardo de Arantes e Oliveira.

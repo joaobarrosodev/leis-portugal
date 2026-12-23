@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:105866
 title: Autorização da CNPD n.º 5967/2017
 short_title: null
-summary: Ricardo J. A. Brito — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ricardo J. A. Brito'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 8982/ 2017
 AUTORIZAÇÃO N.º 5967/ 2017
-Ricardo J. A. Brito, com a atividade de “restauração e bebidas”, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Lado B - Be Jazz Café e endereço Rua Salvador Correia de Sá, Nº6 2830-000 Barreiro
+[nome], com a atividade de “restauração e bebidas”, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Lado B - Be Jazz Café e endereço [morada]
 O sistema é composto por 6 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Armazém/ Zonas de exposição de produtos/ Zonas da caixa/
 Há visualização das imagens em tempo real.
@@ -97,11 +97,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 Lei n.º103/2015, de 24 de agosto - LPD) e à atividade desenvolvida.
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no artigo 7º, n.º 2, da LPD. O artigo 31.º da Lei n.º 34/2013, de 16 de maio, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Ricardo J. A. Brito
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Rua Salvador Correia de Sá, Nº6 2830-000 Barreiro
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

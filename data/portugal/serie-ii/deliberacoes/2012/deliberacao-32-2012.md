@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -191,7 +193,7 @@ b) Departamento de Saúde Pública;
 
 c) Departamento de Contratualização na área dos Cuidados Primários.
 
-Ao Vogal do Conselho Diretivo, Pedro Emanuel Ventura Alexandre, fica atribuída a responsabilidade de coordenação e gestão dos seguintes departamentos, unidades e áreas funcionais:
+Ao Vogal do Conselho Diretivo, [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes departamentos, unidades e áreas funcionais:
 
 a) Departamento de Instalações e Equipamentos;
 
@@ -201,7 +203,7 @@ c) Área do Pessoal;
 
 d) Gabinete Jurídico e do Cidadão.
 
-Ao Vice-Presidente do Conselho Diretivo, Luís Augusto Coelho Pisco e ao Vogal do Conselho Diretivo, Pedro Emanuel Ventura Alexandre, cabe a responsabilidade conjunta de coordenação e gestão partilhada da área dos Cuidados Continuados.
+Ao Vice-Presidente do Conselho Diretivo, Luís Augusto Coelho Pisco e ao Vogal do Conselho Diretivo, [nome], cabe a responsabilidade conjunta de coordenação e gestão partilhada da área dos Cuidados Continuados.
 
 De acordo com as áreas de gestão identificadas, o Conselho Diretivo delibera delegar no Presidente do Conselho Diretivo, Luís Manuel de Paiva Gomes Cunha Ribeiro, as seguintes competências:
 
@@ -259,7 +261,7 @@ Emitir declarações e certidões relacionadas com a situação jurídica dos tr
 
 Aprovar a lista dos estabelecimentos da rede pública de saúde que realizem o exame de rastreio previsto no n.º 1 do artigo 11.º da [Lei n.º 18/2007](https://diariodarepublica.pt/dr/detalhe/lei/18-2007-520799).
 
-De acordo com as áreas de gestão identificadas, o Conselho Diretivo delibera delegar no Vogal do Conselho Diretivo, Pedro Emanuel Ventura Alexandre, as seguintes competências no âmbito da gestão dos recursos humanos:
+De acordo com as áreas de gestão identificadas, o Conselho Diretivo delibera delegar no Vogal do Conselho Diretivo, [nome], as seguintes competências no âmbito da gestão dos recursos humanos:
 
 Executar o plano de gestão previsional de pessoal, bem como o correspondente plano de formação e afetar o pessoal às diversas unidades orgânicas em função dos objetivos e prioridades fixado no plano de atividades;
 

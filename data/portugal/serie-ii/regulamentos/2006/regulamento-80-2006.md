@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Regulamento n.º 80/2006
 
-Regulamento n.º 80/2006. - Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do curso de licenciatura em Enfermagem da Escola Superior de Enfermagem de D. Ana Guedes para os maiores de 23 anos. - Nos termos do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, o conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes (ESEnfDAG) aprova o seguinte regulamento das provas destinadas a avaliar a capacidade para a frequência do curso de licenciatura em Enfermagem (CLE) dos maiores de 23 anos, adiante designadas por provas, previstas no n.º 5 do artigo 12.º da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro (Lei de Bases do Sistema Educativo), alterada pelas Leis n.os [115/97](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), de 19 de Setembro, e [49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de Agosto:
+Regulamento n.º 80/2006. - Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do curso de licenciatura em Enfermagem da Escola Superior de Enfermagem de [nome] para os maiores de 23 anos. - Nos termos do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, o conselho directivo da Escola Superior de Enfermagem de [nome] (ESEnfDAG) aprova o seguinte regulamento das provas destinadas a avaliar a capacidade para a frequência do curso de licenciatura em Enfermagem (CLE) dos maiores de 23 anos, adiante designadas por provas, previstas no n.º 5 do artigo 12.º da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro (Lei de Bases do Sistema Educativo), alterada pelas Leis n.os [115/97](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), de 19 de Setembro, e [49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de Agosto:
 
 1.º
 

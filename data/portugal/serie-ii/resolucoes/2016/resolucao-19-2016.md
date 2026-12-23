@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ Nos termos do artigo 6.º dos Estatutos do Teatro Nacional D. Maria II, E. P. E.
 
 1 - Nomear, sob proposta do Ministro das Finanças e do Ministro da Cultura, Cláudia Sofia de Oliveira Belchior e Rui André Catarino Fernandes Rodrigues Gonçalves, respetivamente, para os cargos de presidente e vogal do conselho de administração do Teatro Nacional D. Maria II, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas notas curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
-2 - Estabelecer que a presidente Cláudia Sofia de Oliveira Belchior exerce as competências previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, alterado pela [Lei n.º 75-A/2014](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), de 30 de setembro.
+2 - Estabelecer que a presidente [nome] exerce as competências previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, alterado pela [Lei n.º 75-A/2014](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), de 30 de setembro.
 
 3 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua aprovação.
 
@@ -147,22 +149,6 @@ Nos termos do artigo 6.º dos Estatutos do Teatro Nacional D. Maria II, E. P. E.
 
 ## ANEXO — Notas curriculares
 
-Cláudia Belchior
-
-Licenciada em História (1989), pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, com mestrado em History/Field Techniques and Analytical Archaeology (1992), pela University College London, e Pós Graduação em Gestão Cultural nas Cidades (2001), pela INDEG/Business School, ISCTE.
-
-Em termos profissionais é, desde janeiro de 2015, vogal do conselho de administração do Teatro Nacional D. Maria II, E. P. E.
-
-Exerceu as funções de diretora e coordenadora da Direção das Artes do Espetáculo da Fundação Centro Cultural de Belém (2010-2014), onde também foi adjunta para o planeamento e orçamento (2008-2010). No período de 2006 a 2008 exerceu o cargo de diretora de produção do Fórum Cultural "O Estado do Mundo", no âmbito do cinquentenário da Fundação Calouste Gulbenkian. Foi diretora de cena do Centro de Espetáculos da Fundação Centro Cultural de Belém entre 1996 e 2006. Exerceu ainda funções de técnica superior nas Câmaras Municipais de Sintra e de Cascais (1993-1996).
-
-Na área do ensino, foi docente da disciplina de Produção de Espetáculos no Instituto de Novas Profissões (Licenciatura em Turismo e Eventos) e deu ainda aulas nas disciplinas de Direção de Cena e Direção Técnica na Restart, Instituto de Criatividade e Novas Tecnologias.
-
-Rui Catarino
-
-Licenciado em Economia pelo ISEG (2000), Pós-Graduado em Gestão Cultural nas Cidades pelo ISCTE (2004) e foi Fellow do DeVos Institute of Arts Management at the Kennedy Center, em Washington D.C. (2008-2009).
-
-Gestor cultural com 15 anos de experiência em organizações culturais como o São Luiz Teatro Municipal (2005-2010), o OPART - Organismo de Produção Artística, E. P. E. (2010-2011), a Fundação de Serralves (2011) e Guimarães 2012 Capital Europeia da Cultura (2011-2012). Integrou, como assessor, o Gabinete do Secretário de Estado da Cultura do XIX Governo Constitucional (2013-2015) e o Gabinete da Vereadora da Cultura da Câmara Municipal de Lisboa (2004-2005).
-
-É, desde 2005, quadro da EGEAC - Empresa de Gestão de Equipamentos e Animação Cultural, E. M., exercendo funções de assessor do Conselho de Administração desde Outubro de 2015. É, ainda, desde 2007, Assistente Convidado da Escola Superior de Teatro e Cinema, onde leciona Gestão Cultural.
+[…]
 
 209692659

@@ -4,7 +4,7 @@ id: pt:dre:159220078:por
 title: Regulamento n.º 219/2021
 short_title: null
 summary: Projeto de Regulamento de Acesso Automóvel Condicionado à Praça da República, ao Largo Dr. Gaspar Moreira, às ruas
-  Dr. Elísio de Castro, Dr. Roberto Alves e das Fogaceiras do Centro Histórico de Santa Maria da Feira
+  Dr. [nome], Dr. [nome] do Centro Histórico de Santa Maria da Feira
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ validation:
 
 # Regulamento n.º 219/2021
 
-Projeto de Regulamento de Acesso Automóvel Condicionado à Praça da República, ao Largo Dr. Gaspar Moreira, às ruas Dr. Elísio de Castro, Dr. Roberto Alves e das Fogaceiras do Centro Histórico de Santa Maria da Feira
+Projeto de Regulamento de Acesso Automóvel Condicionado à Praça da República, ao Largo Dr. Gaspar Moreira, às ruas Dr. [nome], Dr. [nome] do Centro Histórico de Santa Maria da Feira
 
 Consulta pública
 
-Emídio Ferreira dos Santos Sousa, Presidente da Câmara Municipal de Santa Maria da Feira, torna público que, nos termos do artigo 101.º do Código de Procedimento Administrativo, a Câmara Municipal, em reunião ordinária de 22 de fevereiro de 2021, deliberou dar início ao período de Consulta Pública do Projeto de Regulamento de Acesso Automóvel Condicionado à Praça da República, ao Largo Dr. Gaspar Moreira, às ruas Dr. Elísio de Castro, Dr. Roberto Alves e das Fogaceiras do Centro Histórico de Santa Maria da Feira, pelo período de 30 dias, a contar da data de publicação do presente aviso na 2.ª série do Diário da República. Durante esse período, os interessados poderão formular, por escrito, sugestões dirigidas ao Presidente da Câmara Municipal através do correio eletrónico santamariadafeira@cm-feira.pt, por via postal para o endereço Praça da República, 135, 4520-234 Santa Maria da Feira ou por entrega pessoal nos serviços municipais de atendimento, com identificação expressa do assunto, nome e morada.
+Emídio Ferreira dos Santos Sousa, Presidente da Câmara Municipal de Santa Maria da Feira, torna público que, nos termos do artigo 101.º do Código de Procedimento Administrativo, a Câmara Municipal, em reunião ordinária de 22 de fevereiro de 2021, deliberou dar início ao período de Consulta Pública do Projeto de Regulamento de Acesso Automóvel Condicionado à Praça da República, ao Largo Dr. Gaspar Moreira, às ruas Dr. [nome], Dr. [nome] do Centro Histórico de Santa Maria da Feira, pelo período de 30 dias, a contar da data de publicação do presente aviso na 2.ª série do Diário da República. Durante esse período, os interessados poderão formular, por escrito, sugestões dirigidas ao Presidente da Câmara Municipal através do correio eletrónico santamariadafeira@cm-feira.pt, por via postal para o endereço Praça da República, 135, 4520-234 Santa Maria da Feira ou por entrega pessoal nos serviços municipais de atendimento, com identificação expressa do assunto, nome e morada.
 
 Mais se informa que o texto se encontra disponível para consulta, nos termos do artigo 83.º do CPA, nos serviços de atendimento ao público no Edifício dos Paços do Concelho, de 2.ª a 6.ª feira, das 9h00 às 17h00, no átrio dos Paços do Concelho e no sítio do Município de Santa Maria da Feira na internet www.cm-feira.pt.
 
@@ -119,7 +121,7 @@ Nota justificativa
 
 A Câmara Municipal, em reunião ordinária datada de 05/03/2012, aprovou os novos Limites do Centro Histórico de Santa Maria da Feira, sendo que o regime de trânsito da zona pedonal do mesmo encontra-se regulado no plano de sinalização aprovado em postura de trânsito pela Assembleia Municipal, em sessão datada de 26/06/2020, sob proposta da Câmara Municipal deliberada em reunião, datada de 15/06/2020.
 
-Ora, a requalificação da Praça da República e o funcionamento de dois estabelecimentos de alojamento local (Hostel) no Centro Histórico, bem com o facto de se tratar de uma zona pedonal e habitacional, implicam a necessidade de condicionar os acessos, nas ruas Dr. Elísio de Castro, Dr. Roberto Alves e das Fogaceiras, conferindo privilégio aos peões e a possibilidade de ampliação das esplanadas dos estabelecimentos de restauração e bebidas aí existentes, tendo em vista a melhoria das condições de segurança, salvaguarda das populações e respetiva qualidade de vida e preservação do ambiente.
+Ora, a requalificação da Praça da República e o funcionamento de dois estabelecimentos de alojamento local (Hostel) no Centro Histórico, bem com o facto de se tratar de uma zona pedonal e habitacional, implicam a necessidade de condicionar os acessos, nas ruas Dr. [nome], Dr. [nome], conferindo privilégio aos peões e a possibilidade de ampliação das esplanadas dos estabelecimentos de restauração e bebidas aí existentes, tendo em vista a melhoria das condições de segurança, salvaguarda das populações e respetiva qualidade de vida e preservação do ambiente.
 
 Nesse sentido, é criada, no centro histórica, uma zona de acesso automóvel condicionada, denominada ZAAC.
 
@@ -127,17 +129,17 @@ Atualmente, na zona em causa, prevalece o trânsito proibido, à exceção das c
 
 No que respeita à ponderação de custos e benefícios, deve ser realizado um investimento inicial no equipamento que vai limitar o acesso à ZAAC, bem como na aquisição da respetiva sinalização. Contudo, este tem por finalidade a prossecução do interesse público, dado que vai de encontro dos interesses dos Munícipes (peões) e irá contribuir para a melhoria da qualidade de vida dos moradores daquela zona.
 
-É neste contexto que é elaborado o presente Regulamento de Acesso Automóvel Condicionado à Praça da República, ao Largo Dr. Gaspar Moreira, às ruas Dr. Elísio de Castro (no que respeita ao troço abrangido pela ZAAC, que é o tramo compreendido entre a Rua das Fogaceiras e a Rua Doutor António Ferreira Soares), Dr. Roberto Alves e das Fogaceiras do Centro Histórico de Santa Maria da Feira, em conformidade com as disposições conjugadas dos artigos 112.º e 241.º da Constituição da República Portuguesa, e ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º, na alínea k) do n.º 1 do artigo 33.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atualizada e dos artigos 8.º, 9.º e 10.º do Código da Estrada, aprovado pelo [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 03/05 na sua versão atual.
+É neste contexto que é elaborado o presente Regulamento de Acesso Automóvel Condicionado à Praça da República, ao Largo Dr. Gaspar Moreira, às ruas Dr. [nome] (no que respeita ao troço abrangido pela ZAAC, que é o tramo compreendido entre a Rua das Fogaceiras e a Rua Doutor António Ferreira Soares), Dr. [nome] do Centro Histórico de Santa Maria da Feira, em conformidade com as disposições conjugadas dos artigos 112.º e 241.º da Constituição da República Portuguesa, e ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º, na alínea k) do n.º 1 do artigo 33.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atualizada e dos artigos 8.º, 9.º e 10.º do Código da Estrada, aprovado pelo [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 03/05 na sua versão atual.
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Lei Habilitante
 
-O Regulamento de Acesso Automóvel Condicionado ao Centro Histórico da cidade de Santa Maria da Feira, constituído pela Praça da República, Largo Dr. Gaspar Moreira, ruas Dr. Elísio de Castro, (parte inserida na Zona de acesso automóvel condicionado - ZAAC) Dr. Roberto Alves e das Fogaceiras, é elaborado nos termos do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, do estabelecido nas alíneas c) e n) do n.º 2 do artigo 23.º, alínea g) do n.º 1 do artigo 25.º e alíneas k), ee) e qq) do n.º 1 do artigo 33.º, todos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, da alínea a) do n.º 2 e n.º 3 do artigo 4.º do [Decreto-Lei n.º 44/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743) e ainda do Código da Estrada, designadamente do artigo 10.º, aprovado pelo [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 3 de maio, na sua atual redação.
+O Regulamento de Acesso Automóvel Condicionado ao Centro Histórico da cidade de Santa Maria da Feira, constituído pela Praça da República, Largo Dr. Gaspar Moreira, ruas Dr. [nome], (parte inserida na Zona de acesso automóvel condicionado - ZAAC) Dr. [nome], é elaborado nos termos do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, do estabelecido nas alíneas c) e n) do n.º 2 do artigo 23.º, alínea g) do n.º 1 do artigo 25.º e alíneas k), ee) e qq) do n.º 1 do artigo 33.º, todos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, da alínea a) do n.º 2 e n.º 3 do artigo 4.º do [Decreto-Lei n.º 44/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743) e ainda do Código da Estrada, designadamente do artigo 10.º, aprovado pelo [Decreto-Lei n.º 114/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1994-250659), de 3 de maio, na sua atual redação.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-O presente Regulamento aplica-se à zona constituída pela Praça da República, Largo Dr. Gaspar Moreira, e as ruas Dr. Elísio de Castro (parte abrangida pela ZAAC), Dr. Roberto Alves e das Fogaceiras do Centro Histórico de Santa Maria da Feira e determina o acesso automóvel condicionado à mesma, para todos os efeitos legais, designadamente os previstos no Código da Estrada e legislação complementar.
+O presente Regulamento aplica-se à zona constituída pela Praça da República, Largo Dr. Gaspar Moreira, e as ruas Dr. [nome] (parte abrangida pela ZAAC), Dr. [nome] do Centro Histórico de Santa Maria da Feira e determina o acesso automóvel condicionado à mesma, para todos os efeitos legais, designadamente os previstos no Código da Estrada e legislação complementar.
 
 ###### Artigo 3.º — Definições
 
@@ -159,7 +161,7 @@ Transporte público de aluguer em veículo automóvel ligeiro de passageiros: tr
 
 ###### Artigo 4.º — Aplicação temporal
 
-O acesso à Praça da República, ao Largo Dr. Gaspar Moreira, às ruas Dr. Elísio de Castro (parte inserida na ZAAC), Dr. Roberto Alves e das Fogaceiras, localizadas no Centro Histórico de Santa Maria da Feira, zona de acesso automóvel condicionado, fica sujeito à aplicação do disposto no presente Regulamento, todos os dias do ano, 24 horas por dia, e à respetiva Postura de Trânsito.
+O acesso à Praça da República, ao Largo Dr. Gaspar Moreira, às ruas Dr. [nome] (parte inserida na ZAAC), Dr. [nome], localizadas no Centro Histórico de Santa Maria da Feira, zona de acesso automóvel condicionado, fica sujeito à aplicação do disposto no presente Regulamento, todos os dias do ano, 24 horas por dia, e à respetiva Postura de Trânsito.
 
 ### CAPÍTULO II — Condicionamento de trânsito
 

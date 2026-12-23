@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:860667397:por
 title: Deliberação n.º 495/2024
 short_title: null
-summary: Nomeação da licenciada Maria Manuela Lourenço de Oliveira, em regime de substituição, como coordenadora da Unidade
-  de Apoio à Gestão das Lojas AIMA Norte e Centro V.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Apoio à Gestão das Lojas
+  AIMA Norte e Centro V.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 2023, ao abrigo do disposto no n.º 2 do artigo 5º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com a alínea a) do nº 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Maria Manuela Lourenço de Oliveira, em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro V (UAGLANC V), na dependência hierárquica da Direção de Serviços de Gestão das Lojas AIMA Norte e Centro, do Departamento de Acesso Omnicanal da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro V (UAGLANC V), na dependência hierárquica da Direção de Serviços de Gestão das Lojas AIMA Norte e Centro, do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, à Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro V (UAGLANC V), o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,24 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota curricular
 
-Nome: Maria Manuela Lourenço de Oliveira.
-
-Data de Nascimento: 15-04-1969.
-
-Habilitação Académica - Curso Superior de Ciências Sociais, Conclusão 12/2016, Universidade Aberta
-
-Orientadora dos postos de atendimento da AIMA, I. P., na loja do cidadão de Coimbra e posto de atendimento Lusofonia sito Universidade de Coimbra (em regime de convite pelo Conselho Diretivo da AIMA, I. P.), desde 29/10/2023.
-
-Integrou o Núcleo de Instrução de Processos Complexos de Estrangeiros, na Direção Regional do Centro, desde 15-11-2021 a 28-11-2023.
-
-Nomeada pelo Diretor Regional do Centro como Coordenadora do Posto de Atendimento da loja do Cidadão, desde 16-05-2020 a 14-11-2021
-
-Integrou o departamento Regional de Emissão de documentos (DRED/DRC), no núcleo de Instrução de Processos Complexos de Estrangeiros, responsável pela emissão na plataforma de vistos partilhada com o Ministério dos Negócios Estrangeiros (MNE), desde 19-06-2019 até 15-05-2020.
-
-Integrou o Departamento Regional de Investigação e Fiscalização da Direção Regional do Centro (DRIF/DRC), no período de abril 2008 a 18-06-2019, com funções de supervisão de economato, gestão pessoal, em cooperação com chefe de Departamento, secretariado do departamento, organização de processos contraordenação (PCO), processos expulsão administrativos (PEA) e processo crime.
-
-Integrou o Serviço de Estrangeiros e Fronteiras em 01-07-2007 no Departamento Regional de Emissão de Documentos.
-
-Desempenhou funções no Ministério de Saúde - Sub-Região de Saúde do Centro de 1999 a 30-06-2007, exerceu funções de secretariado do diretor, Departamento Jurídico, Departamento Financeiro.
+[…]
 
 317537176

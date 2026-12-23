@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Assim, ao abrigo da habilitação conferida pelo n.º 6 do artigo 58.º da [Lei 
 
 ###### Artigo 2.º — Âmbito de Aplicação
 
-1 - O presente regulamento é aplicável ao funcionamento do Conselho Coordenador de Avaliação enquanto órgão interveniente no processo de avaliação do desempenho dos dirigentes e dos trabalhadores com vínculo de emprego público do mapa de pessoal do SIMAS de Oeiras e Amadora.
+1 - O presente regulamento é aplicável ao funcionamento do Conselho Coordenador de Avaliação enquanto órgão interveniente no processo de avaliação do desempenho dos dirigentes e dos trabalhadores com vínculo de emprego público do mapa de pessoal do [nome] e Amadora.
 
 2 - Ficam excluídos do âmbito do presente regulamento todos os trabalhadores que não sejam abrangidos pelos SIADAP, designadamente os prestadores de serviços, estagiários, contratados de emprego de inserção ou situações legalmente equiparáveis.
 
@@ -142,7 +144,7 @@ Assim, ao abrigo da habilitação conferida pelo n.º 6 do artigo 58.º da [Lei 
 
 1 - O CCA é composto pelos seguintes elementos:
 
-a) O Presidente do Conselho de Administração do SIMAS de Oeiras e Amadora, que preside, sem prejuízo da faculdade de delegação nos termos da lei;
+a) O Presidente do Conselho de Administração do [nome] e Amadora, que preside, sem prejuízo da faculdade de delegação nos termos da lei;
 
 b) O Dirigente responsável pela área de Recursos Humanos;
 
@@ -318,7 +320,7 @@ Sem prejuízo do disposto na Lei, sobre os casos em que é devida a publicação
 
 ###### Artigo 16.º — Aprovação e Entrada em Vigor
 
-O presente Regulamento é aprovado em reunião do Conselho Coordenador da Avaliação dos SIMAS Oeiras e Amadora e entra em vigor no dia seguinte à sua aprovação e publicitação no sítio institucional do Simas de Oeiras e Amadora.
+O presente Regulamento é aprovado em reunião do Conselho Coordenador da Avaliação dos [nome] e Amadora e entra em vigor no dia seguinte à sua aprovação e publicitação no sítio institucional do [nome] e Amadora.
 
 18 de março de 2025. - A Presidente do Conselho de Administração, Joana Baptista.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ O regulamento enquadra-se nos princípios gerais da atividade administrativa e n
 
 ###### Artigo 1.º — Objeto e Âmbito de Aplicação
 
-O presente regulamento aplica-se exclusivamente à viatura de 9 lugares, marca Fiat Talento, matrícula 68-XI-73, propriedade da União das Freguesias de Alvito (S. Pedro e S. Martinho) e Couto.
+O presente regulamento aplica-se exclusivamente à viatura de 9 lugares, marca Fiat Talento, matrícula [número], propriedade da União das Freguesias de Alvito (S. Pedro e S. Martinho) e Couto.
 
 ###### Artigo 2.º — Condutores Autorizados
 

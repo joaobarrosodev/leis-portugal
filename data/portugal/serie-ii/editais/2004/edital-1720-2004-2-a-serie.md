@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 1720/2004 (2.ª série)
 
-Edital n.º 1720/2004 (2.ª série). - Concurso de acesso ao 2.º ciclo do curso bietápico de licenciatura em Ortoprotesia, criado pela [Portaria n.º 841/2004](https://diariodarepublica.pt/dr/detalhe/portaria/841-2004-527582), de 16 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde para o ano lectivo de 2004-2005, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - O professor-coordenador Manuel de Almeida Correia, director em substituição da Escola Superior de Tecnologia da Saúde de Lisboa (ESTeSL), faz saber que se encontra aberto concurso relativo ao ano lectivo de 2004-2005 para acesso ao 2.º ciclo do curso bietápico de licenciatura em Ortoprotesia (criado pela [Portaria n.º 841/2004](https://diariodarepublica.pt/dr/detalhe/portaria/841-2004-527582), de 16 de Julho), nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro, que aprovou o Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde.
+Edital n.º 1720/2004 (2.ª série). - Concurso de acesso ao 2.º ciclo do curso bietápico de licenciatura em Ortoprotesia, criado pela [Portaria n.º 841/2004](https://diariodarepublica.pt/dr/detalhe/portaria/841-2004-527582), de 16 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde para o ano lectivo de 2004-2005, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - O professor-coordenador [nome], director em substituição da Escola Superior de Tecnologia da Saúde de Lisboa (ESTeSL), faz saber que se encontra aberto concurso relativo ao ano lectivo de 2004-2005 para acesso ao 2.º ciclo do curso bietápico de licenciatura em Ortoprotesia (criado pela [Portaria n.º 841/2004](https://diariodarepublica.pt/dr/detalhe/portaria/841-2004-527582), de 16 de Julho), nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro, que aprovou o Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde.
 
 As candidaturas e demais actos decorrem de acordo com as vagas aprovadas em relação aos diversos contingentes de candidatos e observando os critérios de selecção e seriação, bem como os respectivos prazos, conforme a seguir se explicita:
 
@@ -194,23 +196,23 @@ Do curriculum vitae deve constar:
 
 7 - Constituição do júri:
 
-Presidente - Professora-adjunta Luísa Carvalho da Veiga.
+Presidente - Professora-adjunta [nome].
 
 Vogais:
 
-Professora-adjunta Maria Madalena Ataíde Ferreira Cabeçadas.
+Professora-adjunta [nome].
 
-Professor-adjunto Florentino Manuel dos Santos Serranheira.
+Professor-adjunto [nome].
 
-Assistente do 2.º triénio Susana Patrícia da Costa Viegas.
+Assistente do 2.º triénio [nome].
 
-Assistente do 2.º triénio Fernando Nuno Campos Cunha-Bellém.
+Assistente do 2.º triénio [nome].
 
-Assistente do 2.º triénio Pedro Jorge Lapa Rebelo.
+Assistente do 2.º triénio [nome].
 
-Assistente do 1.º triénio Tiago Fernando Morais Monteiro.
+Assistente do 1.º triénio [nome].
 
-Técnica superior principal Dr.ª Ana Paula de Jesus Silva.
+Técnica superior principal Dr.ª [nome].
 
 8 - Horário de funcionamento - as aulas terão lugar em dias úteis a partir das 15 horas, nas instalações da Escola, na Avenida de D. João II, lote 4.69.01, 1990-096 Lisboa.
 

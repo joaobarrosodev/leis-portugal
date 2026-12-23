@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ O Castelo de Alcácer do Sal encontra-se classificado como monumento nacional, c
 
 A igreja matriz de Alcácer do Sal, também chamada Igreja de Santa Maria do Castelo, encontra-se classificada como imóvel de interesse público, conforme o [Decreto n.º 38 147](https://diariodarepublica.pt/dr/detalhe/decreto/38147-1951-435413), publicado no Diário do Governo, 1.ª série, n.º 4, de 5 de janeiro de 1951.
 
-O Castelo de Alcácer do Sal encontra-se implantado sobre o vale do Sado, num cerro com vestígios desde o Neolítico ao período pós-Reconquista, da qual resultou a progressiva ocupação cristã da imponente fortificação islâmica do século xii que D. Sancho I viria a doar à Ordem de Santiago. O castelo, ou Al-Qasr, de origem almóada, que daria nome à cidade, foi sucessivamente reformado, mas perdeu a sua importância militar ao longo do século xv, não restando atualmente senão uma parte do grande baluarte medieval. No último quartel do século xvi foi fundado, no edifício dos Paços da Ordem de Santiago, o Convento de Nossa Senhora de Aracaeli, de freiras clarissas, onde hoje se encontra instalada a Pousada D. Afonso II.
+O Castelo de Alcácer do Sal encontra-se implantado sobre o vale do Sado, num cerro com vestígios desde o Neolítico ao período pós-Reconquista, da qual resultou a progressiva ocupação cristã da imponente fortificação islâmica do século xii que [nome] I viria a doar à Ordem de Santiago. O castelo, ou Al-Qasr, de origem almóada, que daria nome à cidade, foi sucessivamente reformado, mas perdeu a sua importância militar ao longo do século xv, não restando atualmente senão uma parte do grande baluarte medieval. No último quartel do século xvi foi fundado, no edifício dos Paços da Ordem de Santiago, o Convento de Nossa Senhora de Aracaeli, de freiras clarissas, onde hoje se encontra instalada a [nome].
 
 Das estruturas medievais subsiste ainda a Igreja de Santa Maria do Castelo, fundada intramuros pela Ordem de Santiago no século xiii, sobre um templo romano, e que constitui um dos mais inocentes interessantes exemplares do tardo-românico conservados no sul de Portugal. O edifício, onde os vestígios românicos de transição se conjugam com elementos arquitetónicos das posteriores intervenções góticas, manuelinas e barrocas, alberga importantes obras dos séculos xvi a xvii, incluindo serralharias quinhentistas e talha dourada e azulejos seiscentistas.
 
@@ -213,7 +215,7 @@ Os alinhamentos e conjuntos arbóreos devem ser mantidos e preservados não send
 
 Na Zona 3:
 
-A Pousada de D. Afonso II, na sua globalidade, assim como o núcleo denominado «Casa da Confraria», pertencente à Santa Casa da Misericórdia de Alcácer do Sal, devem ser preservados.
+A [nome], na sua globalidade, assim como o núcleo denominado «Casa da Confraria», pertencente à Santa Casa da Misericórdia de Alcácer do Sal, devem ser preservados.
 
 iii) Em circunstâncias excecionais, podem ser demolidos:
 

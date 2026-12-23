@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46596
 title: Autorização da CNPD n.º 6412/2012
 short_title: null
-summary: Ana Isabel da Silva Quelhas — SAÚDE
+summary: '[nome] — SAÚDE'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Isabel da Silva Quelhas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON. 6412 12012
 I. Do Pedido
-Ana Isabel da Silva Quelhas notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o impacto da utilização de uma ferramenta eletrónica para registo clínico padronizado e auxílio à decisão médica no controlo clínico em doentes asmáticos.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o impacto da utilização de uma ferramenta eletrónica para registo clínico padronizado e auxílio à decisão médica no controlo clínico em doentes asmáticos.
 Serão incluídos no estudo aproximadamente 468 doentes com a patologia, maiores, inscritos nas Unidades de Saúde Familiar e Unidades de Cuidados de Saúde
 Personalizados participantes e aleatoriamente selecionados entre julho e setembro de 2012, que serão divididos em dois grupos: grupo de intervenção - cujos médicos terão acesso a uma ferramenta informática para registo padronizado de um conjunto de parâmetros clínicos - e grupo de controlo.
 A participação no estudo consiste na recolha de informações do processo clínico pelos investigadores, bem como na realização de um plano de tratamento personalizado, de acordo com uma ferramenta informática desenhada para o efeito e numa entrevista aos doentes.
@@ -106,7 +106,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ana Isabel da Silva Quelhas
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 2 21 393 00 39

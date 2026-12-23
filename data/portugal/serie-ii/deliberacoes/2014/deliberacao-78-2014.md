@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 78/2014
 
-1 - Ao abrigo do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, conjugado com o artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, artigo 5.º do [Decreto-Lei n.º 79/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2010-334887), de 27 de março, alínea f) do artigo 3.º da Portaria n.º 189/2012, de 15 de Junho, bem como do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, são delegadas na diretora do Departamento de Gestão deste Instituto, licenciada Ana Catarina Barbosa Costa Correia Botelho de Sousa, as competências que a seguir se descrevem, sem prejuízo das que lhe estão cometidas por lei:
+1 - Ao abrigo do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, conjugado com o artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, artigo 5.º do [Decreto-Lei n.º 79/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2010-334887), de 27 de março, alínea f) do artigo 3.º da Portaria n.º 189/2012, de 15 de Junho, bem como do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, são delegadas na diretora do Departamento de Gestão deste Instituto, licenciada [nome], as competências que a seguir se descrevem, sem prejuízo das que lhe estão cometidas por lei:
 
 a) Autorizar deslocações em serviço dos trabalhadores do ICA, IP, no território do continente e ao estrangeiro, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não;
 

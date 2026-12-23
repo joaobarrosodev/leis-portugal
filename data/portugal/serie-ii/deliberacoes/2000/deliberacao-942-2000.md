@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 942/2000
 
-Deliberação n.º 942/2000. - O conselho de administração do Hospital de Santa Maria, por deliberação de 14 de Junho de 2000, atribui, por subdelegação ao actual administrador-delegado, Dr. Luiz Manuel Caldeira Pinto, nos termos do artigo 5.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, do artigo 36.º do Código do Procedimento Administrativo e do despacho n.º 5562/2000 (2.ª série) da Ministra da Saúde, que confere a faculdade de subdelegação, as seguintes competências:
+Deliberação n.º 942/2000. - O conselho de administração do Hospital de Santa Maria, por deliberação de 14 de Junho de 2000, atribui, por subdelegação ao actual administrador-delegado, Dr. [nome], nos termos do artigo 5.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, do artigo 36.º do Código do Procedimento Administrativo e do despacho n.º 5562/2000 (2.ª série) da Ministra da Saúde, que confere a faculdade de subdelegação, as seguintes competências:
 
 1 - Conferir posse ao pessoal dirigente.
 
@@ -122,4 +124,4 @@ Deliberação n.º 942/2000. - O conselho de administração do Hospital de Sant
 
 É ainda conferido ao actual administrador-delegado a faculdade de, de acordo com o artigo 36.º, n.º 2, do Código do Procedimento Administrativo, subdelegar as competências que agora lhe são delegadas.
 
-7 de Julho de 2000. - O Conselho de Administração: F. Coelho Rosa, presidente - J. A. Correia da Cunha, director clínico - C. Cabreirinha Filipe, enfermeira-directora.
+7 de Julho de 2000. - O Conselho de Administração: F. Coelho Rosa, presidente - [nome], director clínico - [nome], enfermeira-directora.

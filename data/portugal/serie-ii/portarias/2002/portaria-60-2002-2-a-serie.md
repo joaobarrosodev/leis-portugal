@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,6 +105,6 @@ validation:
 
 # Portaria n.º 60/2002 (2.ª série)
 
-Portaria n.º 60/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 3.º, 8.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da portaria n.º 1001/99, de 10 de Novembro, com a redacção dada pela portaria n.º 1108/2000, de 27 de Novembro, nomear o tenente-coronel PILAV (013963-H) Carlos Manuel dos Santos Gaudêncio para o cargo de adido de Defesa junto da Embaixada de Portugal em Madrid, Reino da Espanha, acumulando com idênticas funções em Atenas, República Helénica, e Cairo, República Árabe do Egipto, em substituição do capitão-de-mar-e-guerra M (45764) João Manuel Pinto Basto Ribeiro Ferreira, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 24 de Fevereiro de 2002. É revogada a portaria n.º 1001/2001 (2.ª série), de 23 de Maio, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 130, de 5 de Junho de 2001. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 60/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 3.º, 8.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da portaria n.º 1001/99, de 10 de Novembro, com a redacção dada pela portaria n.º 1108/2000, de 27 de Novembro, nomear o tenente-coronel PILAV ([número]) [nome] para o cargo de adido de Defesa junto da Embaixada de Portugal em Madrid, Reino da Espanha, acumulando com idênticas funções em Atenas, República Helénica, e Cairo, República Árabe do Egipto, em substituição do capitão-de-mar-e-guerra M ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 24 de Fevereiro de 2002. É revogada a portaria n.º 1001/2001 (2.ª série), de 23 de Maio, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 130, de 5 de Junho de 2001. (Isenta de visto do Tribunal de Contas.)
 
 3 de Janeiro de 2002. - O Ministro dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Rui Eduardo Ferreira Rodrigues Pena.

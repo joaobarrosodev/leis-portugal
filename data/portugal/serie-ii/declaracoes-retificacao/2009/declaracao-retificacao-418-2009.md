@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 418/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 247, de 23 de Dezembro de 2008, o aviso n.º 30321/2008, relativo à transferência de funcionários dos GAT, rectifico que onde se lê «Rui Fernando Doutel, desenhador especialista» deve ler-se «Rui Fernando Doutel, desenhador especialista principal».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 247, de 23 de Dezembro de 2008, o aviso n.º 30321/2008, relativo à transferência de funcionários dos GAT, rectifico que onde se lê «[nome], desenhador especialista» deve ler-se «[nome], desenhador especialista principal».
 
 23 de Dezembro de 2008. - A Chefe da Divisão de Organização e Recursos Humanos, Paula Freitas.

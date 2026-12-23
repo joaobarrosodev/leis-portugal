@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3219468:por
 title: Regulamento n.º 615/2010
 short_title: null
-summary: Regulamento do Prémio Bastonário Osório de Castro, aprovado em sessão plenária do Conselho Geral de 2 de Julho de
-  2010
+summary: Regulamento do Prémio Bastonário [nome], aprovado em sessão plenária do Conselho Geral de 2 de Julho de 2010
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +93,11 @@ validation:
 
 O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 02 de Julho de 2010, delibera ao abrigo do disposto na alínea h), do n.º 1, do artigo 45.º, do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro, aprovar o seguinte Regulamento:
 
-Regulamento do Prémio Bastonário Osório de Castro
+Regulamento do Prémio Bastonário [nome]
 
 I
 
-O Conselho Geral da Ordem dos Advogados Portugueses deliberou criar o Prémio Bastonário Osório de Castro a ser atribuído neste ano de 2010 e que se destina a premiar obra escrita e inédita, escrita em português, da autoria de Advogado ou Advogado Estagiário, subordinada ao tema "Os Advogados e a República".
+O Conselho Geral da Ordem dos Advogados Portugueses deliberou criar o Prémio Bastonário [nome] a ser atribuído neste ano de 2010 e que se destina a premiar obra escrita e inédita, escrita em português, da autoria de Advogado ou Advogado Estagiário, subordinada ao tema "Os Advogados e a República".
 
 II
 
@@ -104,7 +105,7 @@ O prémio pretende assinalar o centenário da implantação da República em 191
 
 III
 
-O Conselho Geral da Ordem dos Advogados Portugueses, ao atribuir o nome do Bastonário Osório de Castro a este prémio literário, quis distinguir o Advogado e Bastonário e o Homem de Cultura, que soube aliar à elegância da palavra a sensibilidade do Poeta, honrando a Advocacia no exercício da sua actividade profissional.
+O Conselho Geral da Ordem dos Advogados Portugueses, ao atribuir o nome do Bastonário [nome] a este prémio literário, quis distinguir o Advogado e Bastonário e o Homem de Cultura, que soube aliar à elegância da palavra a sensibilidade do Poeta, honrando a Advocacia no exercício da sua actividade profissional.
 
 IV
 
@@ -130,7 +131,7 @@ A dimensão do trabalho será entre 200.000 caracteres e 300.000 caracteres (inc
 
 IX
 
-As candidaturas serão enviadas, sob pseudónimo, ao Conselho Geral da Ordem dos Advogados Portugueses - Prémio Bastonário Osório de Castro, através de correio registado com aviso de recepção.
+As candidaturas serão enviadas, sob pseudónimo, ao Conselho Geral da Ordem dos Advogados Portugueses - Prémio Bastonário [nome], através de correio registado com aviso de recepção.
 
 X
 
@@ -162,7 +163,7 @@ A entrega do Prémio ao autor galardoado ocorrerá em cerimónia pública.
 
 XVII
 
-As edições da obra premiada deverão referenciar, na contracapa, as eventuais entidades patrocinadoras do Prémio, bem como, na capa ou em cinta: Prémio Bastonário Osório de Castro da Ordem dos Advogados.
+As edições da obra premiada deverão referenciar, na contracapa, as eventuais entidades patrocinadoras do Prémio, bem como, na capa ou em cinta: Prémio Bastonário [nome] da Ordem dos Advogados.
 
 XVIII
 

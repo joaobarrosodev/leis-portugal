@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Portaria n.º 653/2000 (2.ª série). - Por portaria de 15 de Março de 2000 do GEN CEME, nos termos do artigo 69.º do EMFAR, conjugado com o n.º 23 da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, são graduados no posto de alferes os seguintes militares:
 
-ASPOF MED 18297990 - Sérgio Manuel Vieira dos Santos Seara Alves.
+[nome] [número] - [nome].
 
-ASPOF GRAD MED 33857292 - Célia Catarina da Silva Cerqueira Bessa.
+[nome] [número] - [nome].
 
-ASPOF GRAD MED 33846091 - Pedro Pinto Coelho Moreira Nascimento.
+[nome] [número] - [nome].
 
 Contam a graduação no posto de alferes desde 21 de Fevereiro de 2000, data desde quando têm direito aos vencimentos do novo posto.
 

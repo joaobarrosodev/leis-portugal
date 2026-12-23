@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:802195:por
 title: Portaria n.º 147/2011
 short_title: null
-summary: Promove o tenente-coronel PSI (033972-F) António Surrador ao posto de coronel
+summary: Promove o tenente-coronel PSI ([número]) [nome] ao posto de coronel
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Quadro de Oficiais PSI
 
 Coronel:
 
-TCOR PSI Q 033972-F António Alberto Rodrigues Surrador, CPSIFA
+TCOR PSI Q [número] [nome], CPSIFA
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PSI 033971-H Paulo Manuel Baptista da Mota Marques, verificada em 22DEZ2010.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PSI [número] [nome], verificada em 22DEZ2010.
 
 Conta a antiguidade e os efeitos administrativos desde 31DEZ2010
 

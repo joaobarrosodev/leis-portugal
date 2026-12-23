@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Edital n.º 799/2003 (2.ª série). - O conselho directivo da Faculdade de Economia da Universidade Nova de Lisboa faz saber que, nos termos do artigo 13.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, alterado por ratificação pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, está aberto concurso documental, até 15 de Julho de 2003, com vista ao recrutamento de assistentes estagiários nas áreas de Teoria Económica, Métodos Quantitativos, Gestão e Direito.
 
-Os candidatos devem dirigir-se aos Serviços de Recursos Humanos da referida Faculdade, sitos no Campus de Campolide, 1099-032 Lisboa (telefone: 213801600), onde lhes será fornecida ficha de candidatura.
+Os candidatos devem dirigir-se aos Serviços de Recursos Humanos da referida Faculdade, sitos no Campus de Campolide, 1099-032 Lisboa (telefone: [número]), onde lhes será fornecida ficha de candidatura.
 
 24 de Junho de 2003. - A Secretária, Maria de Fátima dos Santos Viegas.

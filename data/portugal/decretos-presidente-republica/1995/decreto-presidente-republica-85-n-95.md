@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:461015:por
 title: Decreto do Presidente da República n.º 85-N/95
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Vasco Óscar Baptista Soares, de 42 anos de idade, no
-  processo n.º 43/95.4.TBSXL do Tribunal Judicial do Seixal
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome], de 42 anos de idade, no processo n.º [número]
+  do Tribunal Judicial do Seixal
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Vasco Óscar Baptista Soares, de 42 anos de idade, no processo n.º 43/95.4.TBSXL do Tribunal Judicial do Seixal.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 42 anos de idade, no processo n.º [número] do Tribunal Judicial do Seixal.
 
 Assinado em 22 de Dezembro de 1995.
 

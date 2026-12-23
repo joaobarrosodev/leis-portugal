@@ -4,7 +4,7 @@ id: pt:dre:2600430:por
 title: Declaração de Rectificação n.º 846/2010
 short_title: null
 summary: Rectificação dos despachos n.os 7019/2010 e 7020/2010, publicados no Diário da República, 2.ª série, n.º 77, de 21
-  de Abril de 2010, a p. 20713, referentes a Rui Manuel Barreto Borges Setas e António Joaquim da Cruz
+  de Abril de 2010, a p. [número], referentes a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de rectificação n.º 846/2010
 
-Por terem saído com inexactidão os despachos n.os [7019/2010](https://diariodarepublica.pt/dr/detalhe/despacho/7019-2010-3032676) e [7020/2010](https://diariodarepublica.pt/dr/detalhe/despacho/7020-2010-3032677), publicados no Diário da República, 2.ª série, n.º 77, de 21 de Abril de 2010, a p. 20713, rectificam-se as publicações referentes a Rui Manuel Barreto Borges Setas e António Joaquim da Cruz, pelo que onde se lê:
+Por terem saído com inexactidão os despachos n.os [7019/2010](https://diariodarepublica.pt/dr/detalhe/despacho/7019-2010-3032676) e [7020/2010](https://diariodarepublica.pt/dr/detalhe/despacho/7020-2010-3032677), publicados no Diário da República, 2.ª série, n.º 77, de 21 de Abril de 2010, a p. [número], rectificam-se as publicações referentes a [nome], pelo que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/04/083000000/2257722577.pdf)
 

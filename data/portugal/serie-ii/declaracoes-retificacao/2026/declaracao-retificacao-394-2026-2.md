@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ Assim:
 
 No n.º 1, alínea o), onde se lê:
 
-«o) José Duarte Guimarães da Silva, a tempo parcial, no Centro de Respostas Integradas de Setúbal - Equipa de Tratamento de Almada, de 01 de janeiro a 31 de dezembro de 2025;»
+«o) [nome], a tempo parcial, no Centro de Respostas Integradas de Setúbal - Equipa de Tratamento de Almada, de 01 de janeiro a 31 de dezembro de 2025;»
 
 deve ler-se:
 
-«o) José Duarte Guimarães da Silva, a tempo parcial, no Centro de Respostas Integradas de Setúbal - Equipa de Tratamento de Almada, de 01 de janeiro a 31 de dezembro de 2026;»
+«o) [nome], a tempo parcial, no Centro de Respostas Integradas de Setúbal - Equipa de Tratamento de Almada, de 01 de janeiro a 31 de dezembro de 2026;»
 
 27 de abril de 2026. - A Presidente do Conselho Diretivo do ICAD, I. P., Joana Teixeira.
 

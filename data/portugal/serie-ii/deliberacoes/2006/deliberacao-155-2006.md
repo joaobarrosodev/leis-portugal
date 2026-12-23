@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 155/2006. - Por despacho do presidente do conselho de administração de 22 de Dezembro de 2005:
 
-Maria da Conceição Pereira Guerra Martins, enfermeira graduada do quadro de pessoal deste Hospital - autorizada a alteração de horário de trabalho de vinte e quatro horas para trinta e cinco horas semanais, com efeitos a partir de 2 de Janeiro de 2006, ao abrigo do artigo 45.º da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, regulamentada pelo artigo 79.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 29 de Julho. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal deste Hospital - autorizada a alteração de horário de trabalho de vinte e quatro horas para trinta e cinco horas semanais, com efeitos a partir de 2 de Janeiro de 2006, ao abrigo do artigo 45.º da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, regulamentada pelo artigo 79.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 29 de Julho. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Janeiro de 2006. - A Chefe de Secção do Serviço de Gestão de Recursos Humanos, Maria Margarida Nogueira Marques.

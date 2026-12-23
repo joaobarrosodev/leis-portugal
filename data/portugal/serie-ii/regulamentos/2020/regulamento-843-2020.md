@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:144611064:por
 title: Regulamento n.º 843/2020
 short_title: null
-summary: Alteração ao Regulamento da Biblioteca Municipal de Faro António Ramos Rosa
+summary: Alteração ao Regulamento da Biblioteca Municipal de Faro [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 843/2020
 
-Alteração ao Regulamento da Biblioteca Municipal de Faro António Ramos Rosa
+Alteração ao Regulamento da Biblioteca Municipal de Faro [nome]
 
 Rogério Bacalhau Coelho, Presidente da Câmara Municipal de Faro, torna público que a alteração ao regulamento referido em título, foi aprovado em reunião da Câmara Municipal de 16/03/2020 e em sessão extraordinária da Assembleia Municipal de 24/07/2020, tendo sido o respetivo projeto de alteração ao regulamento precedido de apreciação pública, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, mediante publicação no Diário da República, 2.ª série, n.º 73, de 14/04/2020.
 
@@ -114,21 +116,21 @@ E para constar e legais efeitos se lavrou o presente edital, o qual vai ser afix
 
 1 de setembro de 2020. - O Presidente da Câmara Municipal, Rogério Bacalhau Coelho.
 
-Alteração ao Regulamento da Biblioteca Municipal de Faro António Ramos Rosa
+Alteração ao Regulamento da Biblioteca Municipal de Faro [nome]
 
 Preâmbulo
 
-Construída junto ao Jardim da Alameda, a partir do edifício do antigo Matadouro de Faro, e inaugurada no Dia Mundial do Livro, em 23 de abril de 2001, a Biblioteca Municipal de Faro António Ramos Rosa, apresenta-se como uma das maiores bibliotecas do Algarve.
+Construída junto ao Jardim da Alameda, a partir do edifício do antigo Matadouro de Faro, e inaugurada no Dia Mundial do Livro, em 23 de abril de 2001, a Biblioteca Municipal de Faro [nome], apresenta-se como uma das maiores bibliotecas do Algarve.
 
-Dotada de um fundo documental superior a 70.000 títulos, abrangendo um vasto leque temático, em diferentes tipos de suporte, do qual se destaca o Fundo Antigo, com cerca de 3500 volumes impressos entre os séculos xvi e xviii, a Biblioteca Municipal de Faro António Ramos Rosa, integrada na Rede Nacional de Bibliotecas Públicas, proporciona um espaço público aberto ao diálogo, ao conhecimento, à cultura e à informação, garantindo o acesso, igualitário e gratuito, a um grande número de meios de informação e de entretenimento, aproveitando, para tal, as mais recentes tecnologias.
+Dotada de um fundo documental superior a 70.000 títulos, abrangendo um vasto leque temático, em diferentes tipos de suporte, do qual se destaca o Fundo Antigo, com cerca de 3500 volumes impressos entre os séculos xvi e xviii, a Biblioteca Municipal de Faro [nome], integrada na Rede Nacional de Bibliotecas Públicas, proporciona um espaço público aberto ao diálogo, ao conhecimento, à cultura e à informação, garantindo o acesso, igualitário e gratuito, a um grande número de meios de informação e de entretenimento, aproveitando, para tal, as mais recentes tecnologias.
 
 A Biblioteca conta atualmente com dois Polos, o Polo da Conceição, inaugurado a 26 de fevereiro de 2009 e localizado na União das Freguesias da Conceição e Estoi, e o Polo da Ilha da Culatra, inaugurado em 19 de julho de 2011 e localizado na Escola EB 1 da Ilha da Culatra.
 
 De forma descentralizada, os Polos da Biblioteca Municipal têm como principais objetivos dar resposta às necessidades de informação apresentadas pela comunidade, através da manutenção de um fundo adequado aos diferentes perfis de leitor; disponibilizar o empréstimo de documentos e incentivar a inscrição de novos leitores; promover o contacto com as novas tecnologias, através do acesso gratuito à Internet; contribuir para a criação e manutenção de hábitos de leitura, através de atividades de animação e promoção da leitura.
 
-Por constituir, no contexto atual da sociedade de informação e do conhecimento, um importante marco de interesse na vida social, cultural e educativa do Município, importa regular o funcionamento da Biblioteca Municipal de Faro António Ramos Rosa, tendo por base as diretrizes emanadas pelo manifesto da UNESCO sobre bibliotecas públicas.
+Por constituir, no contexto atual da sociedade de informação e do conhecimento, um importante marco de interesse na vida social, cultural e educativa do Município, importa regular o funcionamento da Biblioteca Municipal de Faro [nome], tendo por base as diretrizes emanadas pelo manifesto da UNESCO sobre bibliotecas públicas.
 
-Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, do previsto na alínea k), do n.º 1 do artigo 33.º do Regime Jurídico das Autarquias Locais estabelecido pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação em vigor, é alterado o Regulamento da Biblioteca Municipal de Faro António Ramos Rosa.
+Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, do previsto na alínea k), do n.º 1 do artigo 33.º do Regime Jurídico das Autarquias Locais estabelecido pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação em vigor, é alterado o Regulamento da Biblioteca Municipal de Faro [nome].
 
 O presente Projeto de Alteração do Regulamento foi aprovado em reunião da Câmara Municipal, de 16 de março de 2020 e, posteriormente, em sessão da Assembleia Municipal de Faro, de 24 de julho de 2020, precedido de Audiência dos interessados e de Consulta pública nos termos e para os efeitos dos artigos 100.º e 101.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, com a respetiva publicação no Diário da República, 2.ª série, n.º 73, de 14/04/2020.
 
@@ -140,7 +142,7 @@ Ao abrigo do disposto no artigo 241.º da Constituição da República Portugues
 
 ###### Artigo 2.º — Âmbito
 
-O presente Regulamento aplica-se à Biblioteca Municipal de Faro António Ramos Rosa, localizada na Rua Carlos Porfírio, na cidade de Faro, e, ao Polo da Conceição localizado na União das Freguesias da Conceição e Estoi e Polo da Ilha da Culatra, localiza-se na Escola EB 1 da Ilha da Culatra, doravante designados apenas por Biblioteca, bem como a todos os leitores ou utilizadores que dela usufruem.
+O presente Regulamento aplica-se à Biblioteca Municipal de Faro [nome], localizada na Rua Carlos Porfírio, na cidade de Faro, e, ao Polo da Conceição localizado na União das Freguesias da Conceição e Estoi e Polo da Ilha da Culatra, localiza-se na Escola EB 1 da Ilha da Culatra, doravante designados apenas por Biblioteca, bem como a todos os leitores ou utilizadores que dela usufruem.
 
 ###### Artigo 3.º — Definição e estrutura
 

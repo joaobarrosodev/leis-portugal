@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2301/2009
 
-Para os devidos efeitos, torna-se público, que se procede à rectificação do aviso n.º 15468/2009, publicado no Diário da República, 2.ª série, n.º 170 de 2 de Setembro de 2009, referente ao Procedimento concursal comum para constituição de relação jurídica de emprego público por tempo indeterminado, para a carreira de assistente técnico e categoria de coordenador técnico, onde se lê: "10. Composição do júri, [...] Vogais efectivos: 1.º Dra. Mafalda Sofia da Costa Fernandes; técnica superior de Recursos Humanos, que substituirá o Presidente nas suas faltas e impedimentos. 2.º Sr. João Rui Oliveira António, Encarregado Operacional.", deverá ler-se "10. Composição do júri, [...] Vogais efectivos: 1.º Eng. Francisco Manuel Cesário Marques, Director Delegado, que substituirá o Presidente nas suas faltas e impedimentos. 2.º Dra. Mafalda Sofia da Costa Fernandes, técnica superior de Recursos Humanos."
+Para os devidos efeitos, torna-se público, que se procede à rectificação do aviso n.º 15468/2009, publicado no Diário da República, 2.ª série, n.º 170 de 2 de Setembro de 2009, referente ao Procedimento concursal comum para constituição de relação jurídica de emprego público por tempo indeterminado, para a carreira de assistente técnico e categoria de coordenador técnico, onde se lê: "10. Composição do júri, [...] Vogais efectivos: 1.º Dra. [nome]; técnica superior de Recursos Humanos, que substituirá o Presidente nas suas faltas e impedimentos. 2.º Sr. [nome], Encarregado Operacional.", deverá ler-se "10. Composição do júri, [...] Vogais efectivos: 1.º Eng. [nome], Director Delegado, que substituirá o Presidente nas suas faltas e impedimentos. 2.º Dra. [nome], técnica superior de Recursos Humanos."
 
 2 de Setembro de 2009. - O Presidente do Conselho de Administração, Luís Duarte Vicente.
 

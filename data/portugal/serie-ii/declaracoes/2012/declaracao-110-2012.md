@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 110/2012
 
-Declara-se que fica sem efeito a inclusão de Maria Madalena Ferreira Silva, professora do Instituto Camões, no Diário da República, n.º 237, de 9 de dezembro de 2010 (aviso n.º 25586/2010, 2.ª série) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Instituto Camões, no Diário da República, n.º 237, de 9 de dezembro de 2010 (aviso n.º 25586/2010, 2.ª série) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 31 de maio de 2012. - O Presidente do Conselho Diretivo, Norberto Sequeira da Rosa.
 

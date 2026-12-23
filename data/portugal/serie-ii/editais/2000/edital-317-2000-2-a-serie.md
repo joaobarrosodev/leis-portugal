@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ validation:
 
 # Edital n.º 317/2000 (2.ª série)
 
-Edital n.º 317/2000 (2.ª série). - Por despacho de 26 de Abril de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor F. Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 5/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 3, de 5 de Janeiro de 2000, para provimento de um lugar de professor associado do grupo de disciplinas de Dança da Faculdade de Motricidade Humana, nos seguintes termos:
+Edital n.º 317/2000 (2.ª série). - Por despacho de 26 de Abril de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 5/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 3, de 5 de Janeiro de 2000, para provimento de um lugar de professor associado do grupo de disciplinas de Dança da Faculdade de Motricidade Humana, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor João Augusto Medina da Silva, professor catedrático da Faculdade de Letras da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Letras da Universidade de Lisboa.
 
-Doutora Salwa El-Shawan Castelo-Branco, professora catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
-Doutora Maria da Graça Ribeiro de Sousa Guedes, professora catedrática da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
+Doutora [nome], professora catedrática da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
 
-Doutora Ana Paula de Paiva Barata de Almeida Batalha, professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Manuel Carlos Costa Brito, professor associado da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Doutor [nome], professor associado da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
-Doutora Ana Maria Macara de Oliveira, professora associada da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora associada da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

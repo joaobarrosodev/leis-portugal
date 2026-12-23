@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -241,7 +243,7 @@ São revogados os regulamentos da CMVM n.os 16/99, de 14 de Outubro, 4/2000, de 
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-23 de Janeiro de 2002. - Os Vogais do Conselho Directivo: Rui Ambrósio Tribolet - Carlos Costa Pina.
+23 de Janeiro de 2002. - Os Vogais do Conselho Directivo: [nome] - [nome].
 
 ## ANEXO I — Reporte de erros ocorridos no cálculo e divulgação do valor da unidade de participação
 

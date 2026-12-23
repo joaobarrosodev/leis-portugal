@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -305,7 +307,7 @@ Aprovação
 
 O presente regulamento foi aprovado por unanimidade na reunião da Junta de Freguesia de São Martinho, realizada no pretérito dia 25 de março de 2026, em conformidade com o estabelecido na alínea h) do n.º 1 do artigo 16.º do Anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
-Funchal, 25 de março de 2026. - O Presidente da Junta de Freguesia, Marco Paulo Teixeira Gonçalves. - O Secretário da Junta de Freguesia, Miguel Duarte Andrade do Nascimento. - A Tesoureira da Junta de Freguesia, Maria Dorita Rodrigues Romão Gomes. - Os Vogais: João Paulo Sousa Gomes - Alfredo Filipe Spínola Fernandes Correia - Cristina Marta Gonçalves de Sousa Gonçalves - Roberto Paulo Soares Rodrigues.
+Funchal, 25 de março de 2026. - O Presidente da Junta de Freguesia, Marco Paulo Teixeira Gonçalves. - O Secretário da Junta de Freguesia, Miguel Duarte Andrade do Nascimento. - A Tesoureira da Junta de Freguesia, [nome]. - Os Vogais: [nome] - [nome] - [nome] - [nome].
 
 Aprovado em sessão extraordinária da Assembleia de Freguesia, realizada no dia 01 abril de 2026, em conformidade com o preceituado na alínea f) do n.º 1 do artigo 9.º do Anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 

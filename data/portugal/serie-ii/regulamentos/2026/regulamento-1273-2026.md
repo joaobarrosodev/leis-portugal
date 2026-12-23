@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ e) Premiar e divulgar textos inéditos da comunidade migrante do Município.
 
 ###### Artigo 2.º — Destinatários
 
-O concurso destina-se à comunidade migrante, residente no Funchal, que se encontra a frequentar o curso de Português, Língua Não Materna (nível B2).
+O concurso destina-se à comunidade migrante, residente no [morada], que se encontra a frequentar o curso de Português, Língua Não Materna (nível B2).
 
 ###### Artigo 3.º — Requisitos Técnicos dos Trabalhos
 
@@ -166,7 +168,7 @@ h) Não conter dados pessoais do concorrente (ex.: nome completo ou abreviado, m
 
 1 - Os trabalhos deverão ser acompanhados do Requerimento de Candidatura devidamente preenchido.
 
-2 - Os trabalhos deverão ser entregues em formato digital, pdf não editável, enviado por email para diaspora.migracoes@funchal.pt, com o assunto “Concurso Literário Municipal para as Migrações”.
+2 - Os trabalhos deverão ser entregues em formato digital, pdf não editável, enviado por email para [número], com o assunto “Concurso Literário Municipal para as Migrações”.
 
 3 - Os trabalhos não devem ser publicados por quaisquer meios, até à data de publicação do resultado do concurso.
 

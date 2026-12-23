@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1797/2001
 
-Deliberação n.º 1797/2001. - A firma Laboratório Zimaia, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Manitol Zimaia, solução injectável, 20%, concedida em 6 de Novembro de 1967, consubstanciada na autorização com os registos n.os 9163824 e 9163832.
+Deliberação n.º 1797/2001. - A firma Laboratório Zimaia, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], solução injectável, 20%, concedida em 6 de Novembro de 1967, consubstanciada na autorização com os registos n.os [número]24 e 9163832.
 
-A titular da AIM vem declarar, em sede de validação da base de dados de medicamentos do INFARMED, que deixou de ter interesse no medicamento Manitol Zimaia, solução injectável, 20%, nas apresentações de frasco para injectáveis de 250 ml e frasco para injectáveis de 500 ml.
+A titular da AIM vem declarar, em sede de validação da base de dados de medicamentos do INFARMED, que deixou de ter interesse no medicamento [nome], solução injectável, 20%, nas apresentações de frasco para injectáveis de 250 ml e frasco para injectáveis de 500 ml.
 
-Assim, face ao declarado pela firma Laboratório Zimaia, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Manitol Zimaia, solução injectável, 20%, consubstanciada nos registos n.os 9163824 e 9163832, e anular os respectivos registos no INFARMED.
+Assim, face ao declarado pela firma Laboratório Zimaia, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], solução injectável, 20%, consubstanciada nos registos n.os [número] e [número], e anular os respectivos registos no INFARMED.
 
 17 de Setembro de 2001. - Pelo Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

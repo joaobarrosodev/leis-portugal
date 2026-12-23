@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração de Retificação n.º 1030/2025/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 11604/2025, publicado no Diário da República, 2.ª série, de 2 de outubro de 2025, referente ao pedido de exoneração nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, a pedido da trabalhadora Mariana Especiosa do Rosário, docente do grupo 300-Português, QZP 16, cessa o contrato de trabalho em funções públicas por tempo indeterminado, por exoneração, nos termos dos artigos 289.º e 305.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.
+Por ter sido publicado com inexatidão o Despacho n.º 11604/2025, publicado no Diário da República, 2.ª série, de 2 de outubro de 2025, referente ao pedido de exoneração nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, a pedido da trabalhadora [nome], docente do grupo 300-Português, QZP 16, cessa o contrato de trabalho em funções públicas por tempo indeterminado, por exoneração, nos termos dos artigos 289.º e 305.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.
 
 Assim, onde se lê «[...] 1 de outubro de 2025.» deve ler-se «[...] de 1 de novembro de 2025.».
 

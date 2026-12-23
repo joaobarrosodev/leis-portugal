@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6303-1929-293889
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6303-1929-293889
+  content_url: https://files.diariodarepublica.pt/1s/1929/08/17700/18051805.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:33:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0fe954270c5aa575561de82350dc5a2bdf2de054af22a740153bea595befacd5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:33:37Z'
+  checked_at: '2026-12-23T14:49:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6303
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/17700/18051805.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/17700/18051805.pdf)
+
+Atendendo ao que me representou o governador civil do distrito administrativo de Faro no sentido de se tornar extensiva ao concelho de Aljezur a doutrina das portarias n.ºº 6:194, 6:220 e 6:280, respectivamente de 7 e 14 de Junho, -e 10 de Julho: do corrente ano, porquanto são idênticos os motivos que deram lugar à publicação de tais diplomas, que só abrangem as áreas dos distritos de Beja, livora e Portalegre, e sendo o intendente geral da segurança pública de parecer que as razões expostas pelo citado magistrado administrativo são de todo o ponto justas e consequentomente de atender: manda o Govêrno da República Portuguesa, pelo Presidente do Ministério e Ministro do Interior, tornar extensiva ao concelho de Aljezur, distrito de Faro, a doutrina das portarias atrás citadas, deixando de ser obrigatório na área do citado concelho de' Aljezur o uso de travões nos carros puxados a bois e destinados aos serviços agrícolas, a que se refero o artigo 14.º do Código da Estrada, por so reconhecer ser impraticável tal uso.
+
+O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços dó Govêrno da República, 2 de Agosto de 1929. — O Presidente do Ministério e Ministro do Interior, Artur Ivens Ferraz.

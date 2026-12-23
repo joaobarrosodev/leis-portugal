@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:117754001:por
 title: Acordo Coletivo de Trabalho n.º 46/2019
 short_title: null
-summary: Acordo Coletivo de Empregador Público entre os SIMAS de Oeiras e Amadora e o STMO
+summary: Acordo Coletivo de Empregador Público entre os [nome] e Amadora e o STMO
 jurisdiction: portugal
 territory: null
 document_type: acordo-coletivo-trabalho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ A Constituição da República Portuguesa consagra no artigo 56.º o direito de 
 
 A Lei Geral do Trabalho em Funções Públicas, doravante abreviadamente designada por LTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, prevê, nos artigos 13.º e 14.º, que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho, concedendo o artigo 364.ºlegitimidade aos SIMAS para conjuntamente com as associações sindicais celebrarem acordos coletivos de empregador público, também designados por ACEP.
 
-Atendendo às especificidades dos serviços que os SIMAS Oeiras e Amadora prestam aos seus munícipes e utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, permitindo uma maior conciliação da vida pessoal e familiar com a vida profissional, elevando os níveis de motivação no desempenho das suas funções.
+Atendendo às especificidades dos serviços que os [nome] e Amadora prestam aos seus munícipes e utentes, e ainda os meios de que deve dispor para prossecução dos objetivos, importa salvaguardar os direitos dos trabalhadores necessários à sua realização, permitindo uma maior conciliação da vida pessoal e familiar com a vida profissional, elevando os níveis de motivação no desempenho das suas funções.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -128,7 +130,7 @@ Cláusula 1.ª
 
 Âmbito de aplicação
 
-1 - O presente acordo coletivo de empregador público, adiante designado por ACEP, obriga por um lado, os SIMAS Oeiras e Amadora, adiante designado por Empregador Público (EP) e por outro, a totalidade dos trabalhadores do EP filiados no STMO -Sindicato dos Trabalhadores do Município de Oeiras, no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEP.
+1 - O presente acordo coletivo de empregador público, adiante designado por ACEP, obriga por um lado, os [nome] e Amadora, adiante designado por Empregador Público (EP) e por outro, a totalidade dos trabalhadores do EP filiados no STMO -Sindicato dos Trabalhadores do Município de Oeiras, no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEP.
 
 2 - O presente ACEP é celebrado ao abrigo do disposto no artigo 14.º n.º 2 da LTFP, aplica-se no âmbito territorial abrangido pelo EP, constituindo um todo orgânico e vinculando, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
@@ -814,15 +816,15 @@ Pelo Empregador Público:
 
 Pelos Serviços Intermunicipalizados de Oeiras e Amadora:
 
-Carla Maria Nunes Tavares, na qualidade de Presidente do Conselho de Administração dos SIMAS de Oeiras e Amadora.
+Carla Maria Nunes Tavares, na qualidade de Presidente do Conselho de Administração dos [nome] e Amadora.
 
 Pela Associação Sindical:
 
 Pelo STMO - Sindicato dos Trabalhadores do Município de Oeiras:
 
-Ricardo Miguel Patrício Alpande, na qualidade de Presidente da Direção e
+[nome], na qualidade de Presidente da Direção e
 
-Teresa Maria dos Santos Tomás Rosa Marques, na qualidade de Vice-Presidente
+[nome], na qualidade de Vice-Presidente
 
 Depositado em 4 de dezembro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 176/2018, a fls. 98 do Livro n.º 2.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:668363:por
 title: Decreto do Presidente da República n.º 54-E/2002
 short_title: null
-summary: Reduz, por indulto, em seis meses de prisão, a pena residual de prisão aplicada a Jorge Filipe Carvalho Franco, pelo
-  esforço desenvolvido na sua reinserção social por via da recuperação da toxicodependência
+summary: Reduz, por indulto, em seis meses de prisão, a pena residual de prisão aplicada a [nome], pelo esforço desenvolvido
+  na sua reinserção social por via da recuperação da toxicodependência
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Jorge Filipe Carvalho Franco, de 30 anos de idade, no processo n.º 1695/92.2SFLSB da 1.ª Secção da 5.ª Vara Criminal de Lisboa é reduzida, por indulto, em seis meses de prisão, pelo esforço desenvolvido na sua reinserção social por via da recuperação da toxicodependência.
+A pena residual de prisão aplicada a [nome], de 30 anos de idade, no processo n.º [número] da 1.ª Secção da 5.ª Vara Criminal de Lisboa é reduzida, por indulto, em seis meses de prisão, pelo esforço desenvolvido na sua reinserção social por via da recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

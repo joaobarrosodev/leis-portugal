@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ b) Declaração válida da situação regularizada perante a Segurança Social, 
 
 c) fotocópia da ata de tomada de posse com identificação dos corpos sociais eleitos e em efetividade de funções.
 
-4 - No caso das candidatas que tenham estatuto de cooperativa, o júri procederá oficiosamente à verificação da sua credenciação, de acordo com o Código Cooperativo, junto da CASES - Cooperativa António Sérgio para a Economia Social.
+4 - No caso das candidatas que tenham estatuto de cooperativa, o júri procederá oficiosamente à verificação da sua credenciação, de acordo com o Código Cooperativo, junto da CASES - Cooperativa [nome] para a Economia Social.
 
 5 - A ONGPD que se candidate com mais do que um projeto, pode enviar apenas um exemplar dos documentos referidos no n.º 3.
 

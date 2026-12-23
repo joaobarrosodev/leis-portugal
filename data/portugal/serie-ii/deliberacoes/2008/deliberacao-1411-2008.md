@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2390760:por
 title: Deliberação n.º 1411/2008
 short_title: null
-summary: Transferência da técnica superior de 2.ª classe Ana Maria Trindade da Silva Rente
+summary: Transferência da técnica superior de 2.ª classe [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação de 29 de Abril de 2008 do conselho directivo da Administração Regional de Saúde do Centro, I. P.:
 
-Ana Marisa Trindade da Silva Rente, técnica superior de 2.ª classe, área de serviço social, pertencente ao quadro da ARS do Algarve - autorizada a transferência, ao abrigo da alínea a) dos n.os 1, 2 e 3 do artigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, para o quadro de pessoal da Administração Regional Saúde do Centro, I. P., Centro de Saúde de Tábua. (Não carece de fiscalização prévia do TC.)
+[nome], técnica superior de 2.ª classe, área de serviço social, pertencente ao quadro da ARS do Algarve - autorizada a transferência, ao abrigo da alínea a) dos n.os 1, 2 e 3 do artigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, para o quadro de pessoal da Administração Regional Saúde do Centro, I. P., Centro de Saúde de Tábua. (Não carece de fiscalização prévia do TC.)
 
 9 de Maio de 2008. - O Presidente do Conselho Directivo, João Pedro Pimentel.

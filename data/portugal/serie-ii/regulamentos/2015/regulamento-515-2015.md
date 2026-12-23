@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -684,7 +686,7 @@ a) No perímetro abrangido pela Rua Visconde da Luz, Rua Ferreira Borges, Largo 
 
 b) Na Alameda Calouste Gulbenkian;
 
-c) Na Cruz de Celas.
+c) [nome].
 
 2 - A proibição constante na alínea a) do n.º 1 não abrange a venda ambulante de balões, castanhas, pipocas, algodão doce e atividades similares, bem como de artigos produzidos por artistas, nomeadamente pintores, artesãos, escultores e outros que exerçam atividades de caráter eminentemente cultural que queiram desenvolver a sua atividade na Praça do Comércio, vulgo Praça Velha, podendo ser restringido o exercício de todas estas atividades a um número fixo de vendedores ambulantes, por razões relacionadas com as limitações do espaço.
 
@@ -1180,7 +1182,7 @@ A) Locais de venda (todo o tipo de venda):
 
 i) Largo da Maracha, União das Freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu);
 
-ii) Rua Augusto Gonçalves, União das Freguesias de Santa Clara e Castelo Viegas
+ii) Rua Augusto Gonçalves, União das Freguesias de Santa Clara e [nome]
 
 B) Locais de venda (a que se refere o artigo 43.º - artesanato):
 

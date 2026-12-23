@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 879/2009
 
-Por ter sido publicado com inexactidão no Diário da República 2.ª Série n.º 180, 17-09-2008, páginas 39542 a 39543, edital n.º 925/2008, concurso de professor associado do Departamento de Eng.ª Informática da FCTUC, rectifica-se onde se lê «Presidente: O Reitor» deve ler-se «Presidente: Presidente do conselho científico da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, Professor Doutor João Gabriel Monteiro Carvalho e Silva, por despacho de subdelegação de competências, publicado no Diário da República, 2.ª Série, n.º 119, de 22 de Junho de 2007».
+Por ter sido publicado com inexactidão no Diário da República 2.ª Série n.º 180, 17-09-2008, páginas 39542 a 39543, edital n.º 925/2008, concurso de professor associado do Departamento de Eng.ª Informática da FCTUC, rectifica-se onde se lê «Presidente: O Reitor» deve ler-se «Presidente: Presidente do conselho científico da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, Professor Doutor [nome], por despacho de subdelegação de competências, publicado no Diário da República, 2.ª Série, n.º 119, de 22 de Junho de 2007».
 
 17 de Março de 2009. - O Reitor, Fernando Seabra Santos.

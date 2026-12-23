@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ Assim, ao abrigo do disposto no n.º 3 do artigo 36.º do [Decreto-Lei n.º 145/
 
 2 - O regulamento referido no número anterior entra em vigor em 21 de Março de 2010.
 
-Lisboa, 3 de Março de 2010. - O Conselho Directivo, Vasco Maria (Presidente) - Luísa Carvalho (Vice-Presidente) - António Neves (Vogal).
+Lisboa, 3 de Março de 2010. - O Conselho Directivo, Vasco Maria (Presidente) - [nome] (Vice-Presidente) - [nome] (Vogal).
 
 ## ANEXO — (a que se refere o n.º 1 da Deliberação n.º 515/2010)
 

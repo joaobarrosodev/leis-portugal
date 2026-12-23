@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 1007/2022
 
-Por ter saído com inexatidão, retifica-se o aviso publicado no suplemento do D.R. 2.ª série, n.º 217, de 2022-11-10, página n.º 283, relativo ao aviso n.º 21368/2022, onde se lê no sumário: «Renova a nomeação em comissão de serviço a Gilberto Manuel Salgado Baptista Gonçalves no cargo de coordenador municipal de Polícia Municipal,» deve ler-se «Renova a nomeação em comissão de serviço a Gilberto Manuel Salgado Baptista Gonçalves no cargo de coordenador municipal de Proteção Civil».
+Por ter saído com inexatidão, retifica-se o aviso publicado no suplemento do D.R. 2.ª série, n.º 217, de 2022-11-10, página n.º 283, relativo ao aviso n.º 21368/2022, onde se lê no sumário: «Renova a nomeação em comissão de serviço a [nome] no cargo de coordenador municipal de Polícia Municipal,» deve ler-se «Renova a nomeação em comissão de serviço a [nome] no cargo de coordenador municipal de Proteção Civil».
 
 (Isento de visto do Tribunal de Contas.)
 

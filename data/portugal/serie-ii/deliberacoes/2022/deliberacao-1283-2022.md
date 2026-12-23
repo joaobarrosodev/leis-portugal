@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:203838447:por
 title: Deliberação n.º 1283/2022
 short_title: null
-summary: Subdelega na enfermeira Solange Português, enfermeira da Qualidade e Segurança do Doente e da Comissão de Gestão
-  de Risco, as competências para a prática de atos
+summary: Subdelega na enfermeira [nome], enfermeira da Qualidade e Segurança do Doente e da Comissão de Gestão de Risco, as
+  competências para a prática de atos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 1283/2022
 
-De acordo com os termos conjugados dos artigos 44.º e 46.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, na sua redação atual e do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, por deliberação de 29 de setembro de 2022 do Conselho de Administração do Centro Hospitalar de Setúbal, EPE, o Presidente do Conselho de Administração Dr. Pedro Lopes, no uso das competências que lhe foram delegadas na [Deliberação n.º 981/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/981-2022-200994658) de 26 de julho de 2022, publicada no Diário da República, 2.ª série, n.º 177, a 13 de setembro de 2022, subdelega, sem prejuízo do poder de invocação a todo o tempo, na Enfermeira Solange Português, Enfermeira da Qualidade e Segurança do Doente e elemento pertencente à Comissão de Gestão de Risco, as competências para a prática dos seguintes atos, no âmbito da Comissão de Gestão de Risco do CHS, E. P. E.:
+De acordo com os termos conjugados dos artigos 44.º e 46.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, na sua redação atual e do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, por deliberação de 29 de setembro de 2022 do Conselho de Administração do Centro Hospitalar de Setúbal, EPE, o Presidente do Conselho de Administração Dr. Pedro Lopes, no uso das competências que lhe foram delegadas na [Deliberação n.º 981/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/981-2022-200994658) de 26 de julho de 2022, publicada no Diário da República, 2.ª série, n.º 177, a 13 de setembro de 2022, subdelega, sem prejuízo do poder de invocação a todo o tempo, na Enfermeira [nome], Enfermeira da Qualidade e Segurança do Doente e elemento pertencente à Comissão de Gestão de Risco, as competências para a prática dos seguintes atos, no âmbito da Comissão de Gestão de Risco do CHS, E. P. E.:
 
 a) Substituir o Presidente do Conselho de Administração nas situações de emergência interna dos Planos de Emergência Internos, sempre que solicitado;
 

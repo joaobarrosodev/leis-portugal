@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ I - Fossem delegadas competências no presidente, nas vice-presidentes e na voga
 
 1.6 - Laboratórios.
 
-2 - Na vice-presidente do conselho directivo professora-adjunta Natália Maria Seguro Gaspar:
+2 - Na vice-presidente do conselho directivo professora-adjunta [nome]:
 
 2.1 - Ensino;
 
@@ -120,7 +122,7 @@ I - Fossem delegadas competências no presidente, nas vice-presidentes e na voga
 
 2.5 - Informática.
 
-3 - Na vice-presidente do conselho directivo professora-adjunta Paula Lúcia da Mata Silvério Ruivo:
+3 - Na vice-presidente do conselho directivo professora-adjunta [nome]:
 
 3.1 - Cooperação institucional (nacional e internacional);
 
@@ -132,13 +134,13 @@ I - Fossem delegadas competências no presidente, nas vice-presidentes e na voga
 
 3.5 - Gabinete de projectos.
 
-4 - Na vogal representante dos funcionários não docentes, técnica de informática Ana Maria Tavares Pinheiro Grão Nogueira Freire:
+4 - Na vogal representante dos funcionários não docentes, técnica de informática [nome]:
 
 4.1 - Apoio à informática;
 
 4.2 - Apoio ao núcleo técnico.
 
-II - Ao abrigo do disposto no artigo 41.º do Código do Procedimento Administrativo, em caso de ausência, falta ou impedimento, a substituição do presidente do conselho directivo em todos os assuntos que são objecto da presente delegação, e que pela sua natureza ou carácter de urgência o exija, serão assegurados pela vice-presidente Natália Maria Seguro Gaspar.
+II - Ao abrigo do disposto no artigo 41.º do Código do Procedimento Administrativo, em caso de ausência, falta ou impedimento, a substituição do presidente do conselho directivo em todos os assuntos que são objecto da presente delegação, e que pela sua natureza ou carácter de urgência o exija, serão assegurados pela vice-presidente [nome].
 
 III - Esta delegação de competências entende-se feita sem prejuízos dos poderes de avocação do conselho directivo.
 

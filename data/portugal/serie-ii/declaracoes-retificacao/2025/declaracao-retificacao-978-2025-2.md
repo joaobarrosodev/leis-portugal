@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 | Nome | Carreira/Categoria | Posição/Nível remuneratório | Produção de efeitos |
 | --- | --- | --- | --- |
-| Rute Vanessa Novais Ferreira | Técnico Superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico Superior | 1.ª posição, nível 16 | 01/09/2025 |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Posição/Nível remuneratório | Produção de efeitos |
 | --- | --- | --- | --- |
-| Rute Vanessa Novais Ferreira | Técnico Superior | 3.ª posição, nível 26 | 01/09/2025 |
+| [nome] | Técnico Superior | 3.ª posição, nível 26 | 01/09/2025 |
 
 16 de outubro de 2025. - O Presidente do Conselho Diretivo, Nuno Canada.
 

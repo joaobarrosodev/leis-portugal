@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 1468/2000 - AP. - Por deliberação de 1 de Junho de 2000 do conselho de administração deste Centro Regional:
 
-Maria Leocádia Teixeira Vargas, enfermeira graduada do quadro de pessoal deste Centro - autorizado o início do regime de horário acrescido de quarenta e duas horas semanais, a partir de 20 de Março de 2000, pelo período de um ano.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizado o início do regime de horário acrescido de quarenta e duas horas semanais, a partir de 20 de Março de 2000, pelo período de um ano.
 
 Por deliberação de 30 de Março de 2000 do conselho de administração deste Centro Regional:
 
-Marta Miguélez Liébana, enfermeira do quadro de pessoal deste Centro - autorizado o início do regime de horário acrescido de quarenta e duas horas semanais, a partir de 5 de Abril de 2000, pelo período de um ano.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizado o início do regime de horário acrescido de quarenta e duas horas semanais, a partir de 5 de Abril de 2000, pelo período de um ano.
 
 Por deliberação de 8 de Junho de 2000 do conselho de administração deste Centro Regional:
 
-Maria do Rosário da Cunha Fernandes, enfermeira graduada do quadro de pessoal deste Centro - autorizado o início do regime de horário acrescido de quarenta e duas horas semanais, a partir de 12 de Junho de 2000, pelo período de um ano.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizado o início do regime de horário acrescido de quarenta e duas horas semanais, a partir de 12 de Junho de 2000, pelo período de um ano.
 
 Por deliberação de 29 de Junho de 2000, do conselho de administração deste Centro Regional:
 
-Sandra Maria Soeiro Sousa Serra, enfermeira graduada do quadro de pessoal deste Centro - autorizado o início do regime de horário acrescido de quarenta e duas horas semanais a partir de 3 de Julho de 2000, pelo período de um ano.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizado o início do regime de horário acrescido de quarenta e duas horas semanais a partir de 3 de Julho de 2000, pelo período de um ano.
 
 24 de Julho de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

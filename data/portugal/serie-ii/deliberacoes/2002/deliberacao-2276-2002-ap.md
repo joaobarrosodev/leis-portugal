@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2276/2002 - AP
 
-Deliberação n.º 2276/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 13 de Novembro de 2002, Maria Assunção de Oliveira Saraiva - nomeada, precedendo concurso, para a categoria de chefe de secção, ficando exonerada da categoria de que era detentora na data de aceitação.
+Deliberação n.º 2276/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 13 de Novembro de 2002, [nome] - nomeada, precedendo concurso, para a categoria de chefe de secção, ficando exonerada da categoria de que era detentora na data de aceitação.
 
 18 de Novembro de 2002. - O Director, Pedro dos Reis Pedroso Lima.

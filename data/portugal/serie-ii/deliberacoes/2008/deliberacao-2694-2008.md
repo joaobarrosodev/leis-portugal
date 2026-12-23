@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ vi) Coordenar a preparação do relatório anual de gestão.
 
 e) As competências enunciadas nas alíneas e pontos anteriores podem ser subdelegadas nos dirigentes ou responsáveis das respectivas áreas.
 
-1.2 - No vice-presidente do conselho directivo, Eng. João Manuel de Sousa Marques:
+1.2 - No vice-presidente do conselho directivo, Eng. [nome]:
 
 a) Em matéria de competências próprias:
 
@@ -198,7 +200,7 @@ vi) Coordenar a preparação do relatório anual de gestão.
 
 e) As competências enunciadas nas alíneas ou pontos anteriores podem ser subdelegadas nos dirigentes ou responsáveis das respectivas áreas.
 
-1.3 - Na vogal do conselho directivo, Eng.ª Maria do Rosário Delícias Ferreira Rocio:
+1.3 - Na vogal do conselho directivo, Eng.ª [nome]:
 
 a) Em matéria de competências próprias:
 

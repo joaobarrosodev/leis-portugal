@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 2001/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 24 de Outubro de 2000:
 
-Dora Maria Ferreira da Silva Soares, enfermeira - autorizada a transição para a categoria de enfermeira graduada, escalão 1, índice 115, nos termos do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com a nova redaçcão do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, e particularmente da circular normativa do Departamento de Recursos Humanos da Saúde n.º 7/99, de 19 de Agosto, ponto 3 (contagem integral do tempo efectivo de exercício de funções bem como situações de ininterrupção fixadas no ponto 3.1), com efeitos a 1 de Outubro de 1999. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - autorizada a transição para a categoria de enfermeira graduada, escalão 1, índice 115, nos termos do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com a nova redaçcão do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, e particularmente da circular normativa do Departamento de Recursos Humanos da Saúde n.º 7/99, de 19 de Agosto, ponto 3 (contagem integral do tempo efectivo de exercício de funções bem como situações de ininterrupção fixadas no ponto 3.1), com efeitos a 1 de Outubro de 1999. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 31 de Outubro de 2000. - O Administrador-Delegado, José Duarte da Costa.

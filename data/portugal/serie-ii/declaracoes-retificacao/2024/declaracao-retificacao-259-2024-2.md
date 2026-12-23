@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 259/2024/2
 
-Para os devidos efeitos, declara-se que, por ter sido detetada uma inexatidão no que se refere ao serviço de destino da profissional Carla Maria Pereira Magalhães Lopes, desta Administração Regional de Saúde, I. P., publicada através do [Despacho n.º 970/2024](https://diariodarepublica.pt/dr/detalhe/despacho/970-2024-838996435), no Diário da República, 2.ª série, n.º 18, de 25 de janeiro de 2024, procede-se à seguinte retificação:
+Para os devidos efeitos, declara-se que, por ter sido detetada uma inexatidão no que se refere ao serviço de destino da profissional [nome], desta Administração Regional de Saúde, I. P., publicada através do [Despacho n.º 970/2024](https://diariodarepublica.pt/dr/detalhe/despacho/970-2024-838996435), no Diário da República, 2.ª série, n.º 18, de 25 de janeiro de 2024, procede-se à seguinte retificação:
 
 Onde se lê:
 

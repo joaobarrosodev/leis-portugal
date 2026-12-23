@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 145/2011
 
 Por motivo de ter sido publicado com inexactidão o aviso n.º 1151/2011, inserto no Diário da República, 2.ª série, n.º 7, de 11 de Janeiro de 2011, rectifica-se que, relativamente à referência C - um posto de trabalho de assistente técnico, na carreira geral de assistente técnico, onde se lê:
 
-«Notificação para a realização da prova escrita de conhecimentos, que terá lugar no dia 25 de Janeiro de 2011, pelas 9 horas e 30 minutos, na Escola EB 2, 3 - Azeitão, sita na Rua de António Maria de Oliveira Parreira em Azeitão - Vila Nogueira de Azeitão.»
+«Notificação para a realização da prova escrita de conhecimentos, que terá lugar no dia 25 de Janeiro de 2011, pelas 9 horas e 30 minutos, na Escola EB 2, 3 - Azeitão, sita na Rua de António Maria de Oliveira Parreira em Azeitão - Vila [nome].»
 
 deve ler-se:
 
-«Notificação para a realização da prova escrita de conhecimentos, que terá lugar no dia 26 de Janeiro de 2011, pelas 14 horas e 30 minutos, na Escola EB 2, 3 - Azeitão, sita na Rua de António Maria de Oliveira Parreira em Azeitão - Vila Nogueira de Azeitão.»
+«Notificação para a realização da prova escrita de conhecimentos, que terá lugar no dia 26 de Janeiro de 2011, pelas 14 horas e 30 minutos, na Escola EB 2, 3 - Azeitão, sita na Rua de António Maria de Oliveira Parreira em Azeitão - Vila [nome].»
 
 11 de Janeiro de 2011. - A Presidente do Júri, Graça Maria da Silva Pereira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,80 +94,80 @@ Tenente:
 
 PIL-OFI:
 
-ALF PIL-OFI 134929-F, Marcelo Baleia Freire, BA6
+ALF PIL-OFI [número], [nome], BA6
 
-ALF PIL-OFI 134928-H, Rui Pedro Leite e Silva Torrinhas Amaro, BA6
+ALF PIL-OFI [número], [nome], BA6
 
-ALF PIL-OFI 134931-H, Nuno Miguel Silva E Sousa, BA6
+ALF PIL-OFI [número], [nome], BA6
 
-ALF PIL-OFI 134934-B, Luís Manuel de Melo Ramos, BA6
+ALF PIL-OFI [número], [nome], BA6
 
-ALF PIL-OFI 134925-C, João Filipe Bacalhau Roussado, BA11
+ALF PIL-OFI [número], [nome], BA11
 
-ALF PIL-OFI 134924-E, Luís Miguel Singeis Neto Rosindo, BA11
+ALF PIL-OFI [número], [nome], BA11
 
-ALF PIL-OFI 134932-F, Tiago Daniel de Almeida Tavares, BA6
+ALF PIL-OFI [número], [nome], BA6
 
-ALF PIL-OFI 134933-D, Diogo Marino Silva de Carvalho, BA11
+ALF PIL-OFI [número], [nome], BA11
 
-ALF PIL-OFI 134926-A, Bernardo Miguel dos Santos Campeão, BA
+ALF PIL-OFI [número], [nome], BA
 
-ALF PIL-OFI 134936-J, Sérgio André Assis Sardo, BA6
+ALF PIL-OFI [número], [nome], BA6
 
-ALF PIL-OFI 134935-L, Pedro Miguel Botelho Milheiro, BA6
+ALF PIL-OFI [número], [nome], BA6
 
 PSI:
 
-ALF PSI 134726-J, Cátia Raquel Francisco Seródio, CPSIFA
+ALF PSI [número], [nome], CPSIFA
 
-ALF PSI 134918-L, Elsa Maria Batalha Casal, CRFA
+ALF PSI [número], [nome], CRFA
 
 RHL-OFI:
 
-ALF RHL-OFI 134914-H, Ana Cristina Sá Oliveira, DS
+ALF RHL-OFI [número], [nome], DS
 
-ALF RHL-OFI 134921-L, Carlos Alberto Ferreira Figueira, BA1
+ALF RHL-OFI [número], [nome], BA1
 
-ALF RHL-OFI 134917-B, Bruno Alexandre da Silva Vieira, CRFA
+ALF RHL-OFI [número], [nome], CRFA
 
-ALF RHL-OFI 134916-D, João Augusto Rafael Vicente, CRFA
+ALF RHL-OFI [número], [nome], CRFA
 
-ALF RHL-OFI 134922-J, Nuno Miguel Valerio Pinto, BA5
+ALF RHL-OFI [número], [nome], BA5
 
-ALF RHL-OFI 134919-J, Yann Loic Macedo de Morais Araújo, MUSAR
+ALF RHL-OFI [número], [nome], MUSAR
 
-ALF RHL-OFI 134915-F, Andrea Senos Moutinho, CIFFA
+ALF RHL-OFI [número], [nome], CIFFA
 
 TMMA:
 
-ALF TMMA 134733-A, Bruno João Garcia Dias, DEP
+ALF TMMA [número], [nome], DEP
 
-ALF TMMA 134739-L, António Rui Hilário De Azevedo, BA1
+ALF TMMA [número], [nome], BA1
 
-ALF TMMA 134734-K, Carla Patrícia Resende Dias Costa Gírio, BA11
+ALF TMMA [número], [nome], BA11
 
-ALF TMMA 134742-L, Jorge Miguel Palma Ferreira, BA5
+ALF TMMA [número], [nome], BA5
 
-ALF TMMA 134893-A, João Pedro Ventura Ferreira, BA6
+ALF TMMA [número], [nome], BA6
 
 TMMEL:
 
-ALF TMMEL 134736-F, Filipe Ferreira Gomes, EMGFA
+ALF TMMEL [número], [nome], EMGFA
 
-ALF TMMEL 134743-J, Cláudio Alexandre Ferreira, AFA
+ALF TMMEL [número], [nome], AFA
 
 TMAEQ:
 
-ALF TMAEQ 134729-C, Rui Miguel Amaral Cardoso Farias, DMSA
+ALF TMAEQ [número], [nome], DMSA
 
-ALF TMAEQ 134909-A, Maria Helena Pacheco Marques Dias, CFMTFA
+ALF TMAEQ [número], [nome], CFMTFA
 
-ALF TMAEQ 134728-E, Ana Sofia Gouveia Correia, BA1
+ALF TMAEQ [número], [nome], BA1
 
 Contam a antiguidade e os efeitos administrativos desde 01DEZ2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-30 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+30 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204265617

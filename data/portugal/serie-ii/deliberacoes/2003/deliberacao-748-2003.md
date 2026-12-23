@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 748/2003. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 30 de Abril de 2003:
 
-Cristina Roque Dias Antunes Crespo, Mariana Martins Fernandes, Ana Maria del Pilar López de Oliveira Duarte e Sandra Lima Barros Rodrigues, assistentes administrativas principais, escalão 2, índice 228, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeadas, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo especialista, escalão 1, índice 264, considerando-se exoneradas dos anteriores lugares a partir da data de aceitação dos novos lugares.
+[nome], [nome], [nome], assistentes administrativas principais, escalão 2, índice 228, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeadas, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo especialista, escalão 1, índice 264, considerando-se exoneradas dos anteriores lugares a partir da data de aceitação dos novos lugares.
 
-João Dionísio Reis Bento, assistente administrativo principal, escalão 6, índice 284, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo especialista, escalão 4, índice 310, considerando-se exonerado do lugar anterior a partir da data de aceitação do novo lugar.
+[nome], assistente administrativo principal, escalão 6, índice 284, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo especialista, escalão 4, índice 310, considerando-se exonerado do lugar anterior a partir da data de aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

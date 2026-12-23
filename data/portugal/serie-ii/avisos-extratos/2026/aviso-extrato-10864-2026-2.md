@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 1 - Nos termos do disposto no artigo 33.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, na sua versão atual e de acordo com o previsto no artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que, por Deliberação do Conselho Diretivo do Instituto para os Comportamentos Aditivos e as Dependências, I. P. (ICAD, I. P.), datada de 5 de março de 2026, se encontra aberto procedimento concursal comum para o preenchimento de 1 (um) posto de trabalho na carreira e categoria de técnico superior, previsto e não ocupado no mapa de pessoal do ICAD, I. P., na modalidade de contrato de trabalho em funções públicas por tempo indeterminado.
 
-2 - Local de trabalho: ICAD, I. P./Comissão para a Dissuasão da Toxicodependência de Faro - Largo Pé da Cruz, n.º 26 | 8000 - 154 Faro
+2 - Local de trabalho: ICAD, I. P./Comissão para a Dissuasão da Toxicodependência de Faro - Largo [morada] | 8000 - 154 Faro
 
 3 - Caracterização do posto de trabalho: As funções a exercer são as inerentes à categoria, constantes no anexo à Lei Geral do Trabalho em Funções Públicas - [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na carreira de técnico superior de grau 3 de complexidade funcional que exige a titularidade de Licenciatura compatível com o desenvolvimento das funções/atividades atribuídas à equipa de apoio da CDT de Faro, designadamente:
 

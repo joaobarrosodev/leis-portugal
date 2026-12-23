@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 766/2001 - AP. - Por deliberação de 23 de Fevereiro de 2001 do conselho de administração:
 
-Marisa João Fernandes, enfermeira, nível 1, do serviço de anestesia - autorizada a concessão de horário acrescido (quarenta e duas horas semanais), por seis meses, a partir de 1 de Março de 2001.
+[nome], enfermeira, nível 1, do serviço de anestesia - autorizada a concessão de horário acrescido (quarenta e duas horas semanais), por seis meses, a partir de 1 de Março de 2001.
 
 15 de Março de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

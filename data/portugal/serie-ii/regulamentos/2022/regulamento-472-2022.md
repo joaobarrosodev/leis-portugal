@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183587305:por
 title: Regulamento n.º 472/2022
 short_title: null
-summary: Regulamento do Cemitério Paroquial de Parada de Gonta
+summary: Regulamento do Cemitério Paroquial de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 472/2022
 
-O regulamento do Cemitério Paroquial de Parada de Gonta atualmente em vigor encontra-se desatualizado; entretanto surgiram questões de ordem prática que vieram impor a necessidade de alterar e acrescentar alguns artigos do regulamento existente, de forma a serem estabelecidas condições de utilização do Cemitério de Parada de Gonta que visem dar uma resposta mais eficiente às reais necessidades existentes na freguesia.
+O regulamento do Cemitério Paroquial de [nome] atualmente em vigor encontra-se desatualizado; entretanto surgiram questões de ordem prática que vieram impor a necessidade de alterar e acrescentar alguns artigos do regulamento existente, de forma a serem estabelecidas condições de utilização do Cemitério de [nome] que visem dar uma resposta mais eficiente às reais necessidades existentes na freguesia.
 
 Regulamento do Cemitério Paroquial
 
@@ -350,7 +352,7 @@ a) Quando for feita comunicação prévia às autoridades competentes, no caso d
 
 b) Quando autorizadas pelas autoridades competentes, mediante livre-trânsito mortuário, no caso de trasladação de cadáveres que não reúnam os requisitos da alínea anterior e, bem assim, quando os restos mortais sejam conduzidos por via-férrea, aérea ou marítima;
 
-c) Quando autorizadas pelas autoridades competentes e pelo Presidente da Junta de Freguesia, no caso de trasladações de restos mortais já inumados no cemitério paroquial de Parada de Parada de Gonta, ou para qualquer outro cemitério;
+c) Quando autorizadas pelas autoridades competentes e pelo Presidente da Junta de Freguesia, no caso de trasladações de restos mortais já inumados no cemitério paroquial de [nome], ou para qualquer outro cemitério;
 
 d) Quando autorizadas pelo Presidente da Junta de Freguesia, no caso de trasladações de restos mortais já inumados, dentro do mesmo cemitério.
 
@@ -936,7 +938,7 @@ Sepulturas perpétuas - 900.00(euro)
 
 Jazigos - 3.000.00(euro)
 
-Início do procedimento regulamentar para a regulamentação do Cemitério Paroquial da Freguesia de Parada de Gonta com deliberação do executivo em 3 de maio de 2021. Consulta pública de 4 de maio a 21 de junho de 2021. Apreciação, discussão e votação do Regulamento do Cemitério de Parada de Gonta e deliberação por unanimidade em reunião de Assembleia de Freguesia de 28 de dezembro de 2021.
+Início do procedimento regulamentar para a regulamentação do Cemitério Paroquial da Freguesia de Parada de Gonta com deliberação do executivo em 3 de maio de 2021. Consulta pública de 4 de maio a 21 de junho de 2021. Apreciação, discussão e votação do Regulamento do Cemitério de [nome] e deliberação por unanimidade em reunião de Assembleia de Freguesia de 28 de dezembro de 2021.
 
 22 de fevereiro de 2022. - A Presidente da Junta, Sandra de Almeida Santos.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1448220:por
 title: Deliberação n.º 1287/2007
 short_title: null
-summary: Transferência da Dr.ª Fernanda Anabela Viegas
+summary: Transferência da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1287/2007
 
-Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 3 de Maio de 2007, foi autorizada a transferência, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, da Dr.ª Fernanda Anabela Vítor Gomes Viegas, assistente de medicina geral e familiar, da Sub-Região de Saúde de Faro, Centro de Saúde de Loulé, para a Sub-Região de Saúde de Setúbal, Centro de Saúde de Montijo. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 3 de Maio de 2007, foi autorizada a transferência, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, da Dr.ª [nome], assistente de medicina geral e familiar, da Sub-Região de Saúde de Faro, Centro de Saúde de Loulé, para a Sub-Região de Saúde de Setúbal, Centro de Saúde de Montijo. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Maio de 2007. - A Directora de Serviços de Administração Geral, Eduarda Paula Régio.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2208362:por
 title: Deliberação n.º 2264/2008
 short_title: null
-summary: Equiparação a bolseiro da enfermeira Maria Salomé Gonçalves
+summary: Equiparação a bolseiro da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 25.07.2008:
 
-Maria Salomé Rodrigues Gonçalves, Enfermeira Graduada do Quadro deste Hospital - autorizada a equiparação a bolseiro a tempo completo para os períodos de 02.10.2008 a 27.02.2009 e de 23/04/2009 a 26/06/2009, no âmbito do curso de Pós-Licenciatura de Especialização em Enfermagem Médico - Cirúrgica.
+[nome], Enfermeira Graduada do Quadro deste Hospital - autorizada a equiparação a bolseiro a tempo completo para os períodos de 02.10.2008 a 27.02.2009 e de 23/04/2009 a 26/06/2009, no âmbito do curso de Pós-Licenciatura de Especialização em Enfermagem Médico - Cirúrgica.
 
 5 de Agosto de 2008. - A Chefe de Repartição, Maria Noémia Rodrigues Sequeira Santos.

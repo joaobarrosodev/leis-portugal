@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -913,7 +915,7 @@ O presente Regulamento não prejudica a atribuição de outros apoios de interes
 
 3 - No momento da recolha de dados junto dos titulares dos dados, ou dos respetivos representantes legais, devem ser prestadas pelos serviços municipais, por escrito e de modo comprovado, as seguintes informações aos titulares dos dados sobre o tratamento dos dados pessoais e sobre os seus direitos:
 
-a) O responsável pelo tratamento é o Município de Almodôvar, que poderá ser contactado através do telefone: 286660600 ou do correio eletrónico: geral@cmalmodovar.pt
+a) O responsável pelo tratamento é o Município de Almodôvar, que poderá ser contactado através do telefone: [número] ou do correio eletrónico: geral@cmalmodovar.pt
 
 b) O Encarregado de Proteção de Dados poderá ser contactado através do e-mail do email: rgpd@cm-almodovar.pt;
 

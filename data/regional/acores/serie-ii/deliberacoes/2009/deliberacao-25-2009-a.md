@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2371713:por
 title: Deliberação n.º 25/2009/A
 short_title: null
-summary: Progressão à categoria de assistente graduado da carreira médica de clínica geral e familiar da assistente Dr.ª Teresa
-  Alexandra Costa Garcia Lima Ponte
+summary: Progressão à categoria de assistente graduado da carreira médica de clínica geral e familiar da assistente Dr.ª [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -94,7 +94,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade de Saúde de Ilha do Pico de 30 de Dezembro de 2008.
 
-Foi homologada a acta da avaliação curricular que concedeu a progressão à categoria de assistente graduado da carreira médica de clínica geral e familiar, do Quadro Regional de Ilha do Pico, afecto à Unidade de Saúde de Ilha do Pico, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, à Assistente Dra. Teresa Alexandra da Costa Garcia de Lima Ponte, para o escalão 1, índice 145, com efeitos reportados a 02 de Novembro de 2007, data em que perfez oito anos de antiguidade na categoria.
+Foi homologada a acta da avaliação curricular que concedeu a progressão à categoria de assistente graduado da carreira médica de clínica geral e familiar, do Quadro Regional de Ilha do Pico, afecto à Unidade de Saúde de Ilha do Pico, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, à Assistente Dra. [nome], para o escalão 1, índice 145, com efeitos reportados a 02 de Novembro de 2007, data em que perfez oito anos de antiguidade na categoria.
 
 Não é objecto de fiscalização prévia do Tribunal de Contas por força da Lei 98/97, de 26 de Agosto.
 

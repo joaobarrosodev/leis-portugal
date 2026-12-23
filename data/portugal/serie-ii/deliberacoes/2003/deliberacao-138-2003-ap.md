@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 138/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 5 de Dezembro de 2002:
 
-Herculano Jorge Abreu Loureiro Costa, assistente graduado de pediatria - nomeado, de acordo com o artigo 12.º do Regulamento Interno do Centro Hospitalar de Vila Nova de Gaia, aprovado pela [Portaria n.º 763/93](https://diariodarepublica.pt/dr/detalhe/portaria/763-1993-632072), de 27 de Agosto, adjunto do director clínico, com efeitos a partir de 5 de Dezembro de de 2002, sendo-lhe cometidas as funções de direcção do internato médico. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de pediatria - nomeado, de acordo com o artigo 12.º do Regulamento Interno do Centro Hospitalar de Vila Nova de Gaia, aprovado pela [Portaria n.º 763/93](https://diariodarepublica.pt/dr/detalhe/portaria/763-1993-632072), de 27 de Agosto, adjunto do director clínico, com efeitos a partir de 5 de Dezembro de de 2002, sendo-lhe cometidas as funções de direcção do internato médico. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 10 de Dezembro de 2002. - O Administrador-Delegado, Luís António Castanheira Nunes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 693/2006
 
-Deliberação n.º 693/2006. - Por deliberação do conselho de administração do Hospital Garcia de Orta, E P. E. - autorizado o pedido de licença sem vencimento ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, ao técnico de audiometria Francisco Manuel Lopes Simões do Paço com efeitos a 1 de Maio de 2006.
+Deliberação n.º 693/2006. - Por deliberação do conselho de administração do Hospital Garcia de Orta, E P. E. - autorizado o pedido de licença sem vencimento ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, ao técnico de audiometria [nome] com efeitos a 1 de Maio de 2006.
 
 11 de Maio de 2006. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

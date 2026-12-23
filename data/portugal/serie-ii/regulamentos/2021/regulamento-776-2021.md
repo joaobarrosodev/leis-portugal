@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -195,7 +197,7 @@ d) No caso de candidatos do regime de mudança de curso provenientes de estabele
 
 i) Certidão das disciplinas/unidades curriculares efetuadas, com indicação das respetivas classificações e correspondentes ECTS e, quando aplicável, respetivos conteúdos programáticos ou declaração de matrícula/inscrição no curso/instituição de proveniência;
 
-ii) Documento comprovativo da classificação final do ensino secundário e das classificações obtidas nos exames nacionais das provas de ingresso fixadas para o curso a que se candidata - Ficha ENES (para candidatos que ingressaram no ensino superior através do Regime Geral de Acesso ou através dos concursos especiais como titulares de um DET/CET);
+ii) Documento comprovativo da classificação final do ensino secundário e das classificações obtidas nos exames nacionais das provas de ingresso fixadas para o curso a que se candidata - [nome] (para candidatos que ingressaram no ensino superior através do Regime Geral de Acesso ou através dos concursos especiais como titulares de um DET/CET);
 
 iii) Documento comprovativo das classificações obtidas nos exames de ensino secundário não portugueses, homólogos aos exames nacionais do ensino secundário português, correspondentes às provas de ingresso portuguesas, e declaração emitida pelos serviços oficiais de educação do respetivo país que ateste que os exames das disciplinas de ensino secundário se referem a exames de âmbito nacional ou que, não o sendo, tenham tal reconhecimento (para candidatos que ingressaram no ensino superior através da aplicação do artigo 20.º-A do [Decreto-Lei n.º 296-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-a-1998-173481), de 25 de setembro);
 
@@ -213,7 +215,7 @@ ii) Documento oficial que comprove que o curso de proveniência é reconhecido c
 
 iii) Plano curricular do curso e cargas horárias, devidamente autenticadas pela instituição de origem;
 
-iv) Documento comprovativo de realização de exames de acesso ao ensino superior - Ficha ENES ou documento comprovativo da qualificação académica específica exigida no âmbito do concurso especial para estudantes internacionais e respetivo conteúdo programático;
+iv) Documento comprovativo de realização de exames de acesso ao ensino superior - [nome] ou documento comprovativo da qualificação académica específica exigida no âmbito do concurso especial para estudantes internacionais e respetivo conteúdo programático;
 
 v) No caso de estudantes internacionais candidatos a mudança de par instituição/curso, declaração de domínio da língua portuguesa ou declaração sob compromisso de honra (Anexo I) e diploma ou certificado emitido por uma autoridade competente que ateste a aprovação num programa de ensino secundário que confira ao seu titular o direito de se candidatar e poder ingressar no ensino superior no país em que foi obtido ou documento comprovativo da conclusão do ensino secundário português ou equivalente.
 

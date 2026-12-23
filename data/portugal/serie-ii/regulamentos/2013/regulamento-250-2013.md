@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ d) Sala do Voo;
 
 e) Lareira da Casa;
 
-f) Janelas do Passado e do Presente de Manteigas;
+f) Janelas do Passado e do Presente [nome];
 
 g) Fauna e a Flora do Vale Glaciar;
 
@@ -184,7 +186,7 @@ h) Mesa de Percursos Pedestres.
 
 3 - A história é contada aos visitantes sentados à volta da mesma em rolos de pinho transformados tradicionalmente em bancos como era tradição.
 
-###### Artigo 9.º — (Janelas do Passado e do Presente de Manteigas)
+###### Artigo 9.º — (Janelas do Passado e do Presente [nome])
 
 1 - Nesta zona, foram mantidos os vãos de janelas originais da casa, estes foram transformados em janelas mágicas, porque permitem ao visitante olhar para a Manteigas atual (Janela do Presente) e observar a Manteigas do início do século passado (Janela do Passado);
 
@@ -232,7 +234,7 @@ Organizados com o mínimo de 8 pessoas: 1,50(euro) por pessoa;
 
 Escolares (a partir dos 10 anos de idade): 1,00(euro) por aluno e 1,50(euro) por professor ou acompanhante;
 
-2 - Os residentes no Concelho de Manteigas e os detentores de Cartão Júnior Municipal beneficiam de um desconto de 50 % aos valores estabelecidos no n.º 1 deste artigo.
+2 - Os residentes no Concelho de Manteigas e os detentores de Cartão [nome] beneficiam de um desconto de 50 % aos valores estabelecidos no n.º 1 deste artigo.
 
 3 - Os possuidores de Cartão Municipal do Idoso e os Beneficiários de Apoio à Deficiência beneficiam de entrada gratuita.
 

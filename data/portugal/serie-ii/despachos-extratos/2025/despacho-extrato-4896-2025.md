@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 62/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Cleber Augusto Lorenzoni de Azevedo | 14/05/1982 |
-| Vinicius Ayres Araujo Reategne | 28/03/1997 |
-| Maria Ines Lobato Viana | 19/03/1959 |
-| Bruno Gonçalves de Mello | 19/09/1977 |
-| Marcos Lesqueves | 10/09/1964 |
-| Jhulha Neves dos Santos | 14/03/1998 |
-| Izaias Clemente de Oliveira | 23/07/1977 |
-| Vanusa Vieira dos Santos | 29/03/1978 |
-| Dagno Vieira de Oliveira | 18/04/1997 |
-| Eduardo Stock Medina | 12/01/1967 |
-| Ariana Cristina Cunha | 21/10/1985 |
-| Anderson Schindvain Marques | 15/01/1977 |
-| Vicente de Paula Silva Junior | 15/06/1983 |
-| Debora Cristina Aires Paz Marques | 10/08/1978 |
-| Jailes de Santana Moura | 08/12/1990 |
-| Carolina Silva Aguiar | 22/01/1991 |
-| Fabiano Borges e Matos | 14/05/1976 |
-| Eldeci Gama dos Santos | 17/02/1985 |
-| Gustavo de Castro Ferreira | 18/12/1989 |
-| Virginia Aparecida Alves Paiva | 04/02/1985 |
-| Gisele Barbosa de Jesus | 18/06/1982 |
-| Alan da Silva dos Santos | 31/05/1988 |
-| Izadora Maria Chiarini Ferreira | 02/03/2005 |
-| Nayara Ferreira Ribeiro | 30/11/1997 |
-| Euclides Dias Correa | 11/11/1966 |
-| Caciano Rodrigues dos Santos | 25/04/1972 |
-| Elton de Arruda Maciel | 12/07/1984 |
-| Caio Matheus Silva Nascimento | 21/07/1998 |
-| Edisan de Oliveira Silva | 21/09/1972 |
-| Jailton Jose Pereira | 01/10/1976 |
-| Joeuda Bezerra Dantas | 11/01/1969 |
-| Danielle Pinto Assis | 03/12/1985 |
-| Leonardo Felipe da Silva | 11/02/1982 |
-| Maria Eduarda Rodrigues de Freitas | 02/06/2005 |
-| Asafe Tonon Rocha | 27/04/1998 |
-| Priscyla Nayara Pereira de Moraes Costa | 11/12/1993 |
-| Willian Adriano Chaves | 25/11/1992 |
-| Janusa Iesa de Lucena Alves Vasconcelos | 05/03/1980 |
-| Eduardo Henrique de Vasconcelos | 23/12/1978 |
-| Eton Alecsandro Lemes | 09/11/1988 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 14 de abril de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

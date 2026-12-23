@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Declaração n.º 154/2003 (2.ª série). - Declara-se que, nos termos do artigo 18.º dos Estatutos da Escola Superior de Educação, foi eleito o conselho directivo da Escola Superior de Educação, cujos resultados eleitorais foram homologados em 10 de Março de 2003:
 
-Presidente - Maria de Lurdes Marques Serrazina, professora-coordenadora.
+Presidente - [nome], professora-coordenadora.
 
 Vice-presidente:
 
-Maria João Salgado Rebelo Neves Frade, professora-adjunta.
+[nome], professora-adjunta.
 
-Mário José Batista Maia, professor-adjunto.
+[nome], professor-adjunto.
 
 (Não carece de fiscalização prévia.)
 

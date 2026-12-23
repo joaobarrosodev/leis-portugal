@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 599/2001 (2.ª série)
 
-Portaria n.º 599/2001 (2.ª série). - Considerando que a licenciada Maria do Pilar de Jesus Barata Mourão Ferreira exerceu, em comissão de serviço, o cargo de chefe de divisão no extinto Secretariado Nacional de Reabilitação, para que foi nomeada em 23 de Março de 1993, mantendo-se em regime de gestão corrente;
+Portaria n.º 599/2001 (2.ª série). - Considerando que a licenciada [nome] exerceu, em comissão de serviço, o cargo de chefe de divisão no extinto Secretariado Nacional de Reabilitação, para que foi nomeada em 23 de Março de 1993, mantendo-se em regime de gestão corrente;
 
 Considerando que a funcionária reúne os requisitos necessários para o provimento na categoria de assessor principal da carreira técnica superior e requereu a criação do correspondente lugar;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,17 +116,17 @@ c) A intervenção visa responder às necessidades da comunidade escolar e às e
 
 4. Face à necessidade de aquisição do referido equipamento e tendo em conta o preço base, não incluindo o imposto sobre o valor acrescentado, de 205.999,99 (euro) (duzentos e cinco mil e novecentos e noventa nove euros e noventa nove cêntimos), a Câmara Municipal delibera dar inicio ao procedimento por ajuste directo, nos termos e de acordo com o previsto nos n.º 2 e 7 do artigo 1.º e no n.º 2 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro. A Câmara Municipal deliberou ainda:
 
-1. Designar o seguinte júri do procedimento de ajuste directo: Vereador Eng.º Victor Lemos - Presidente do júri; Dr. Manuel Isaías Alves - Vogal efectivo; Eng.º Fernando Meira - Vogal efectivo; Vogais suplentes: Dra. Hirondina Machado e Eng.ª Helena Moura.
+1. Designar o seguinte júri do procedimento de ajuste directo: Vereador Eng.º [nome] - Presidente do júri; Dr. [nome] - Vogal efectivo; Eng.º [nome] - Vogal efectivo; Vogais suplentes: Dra. [nome].ª [nome].
 
 2. Delegar no presente júri a competência para prestar esclarecimentos e rectificações das peças do procedimento, pronunciar-se sobre os erros e as omissões identificados pelos interessados, prorrogar o prazo fixado para a apresentação das propostas e classificar os documentos das proposta nos termos dos artigos 50.º, 61.º, 64.º e 66.º do Código dos Contratos Públicos, aprovado pelo Decreto [Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/lei/18-2008-249977), de 29 de Janeiro.
 
 3. Delegar, na Secção de Aprovisionamento a competência para as comunicações e notificações da responsabilidade do órgão competente para a decisão de contratar, em conformidade com o artigo 109.º do Código dos Contratos Públicos.
 
-4. Convidar as seguintes entidades a apresentar proposta neste procedimento de ajuste directo, em conformidade com o n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), conjugado com o n.º 1 do artigo 113.º do Código dos Contratos Públicos: J. Canão Lda., Areal Editores, S. A., CIL - Centro de informática, S. A.
+4. Convidar as seguintes entidades a apresentar proposta neste procedimento de ajuste directo, em conformidade com o n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), conjugado com o n.º 1 do artigo 113.º do Código dos Contratos Públicos: [nome]., Areal Editores, S. A., CIL - Centro de informática, S. A.
 
 5. Definir o critério de adjudicação: o do mais baixo preço.
 
-Esta deliberação foi tomada por unanimidade estando presente a Presidente da Câmara e os Vereadores Luís Nobre, Vítor Lemos, Ana Margarida Silva, Carvalho Martins, Mário Guimarães e Patrício Rocha.
+Esta deliberação foi tomada por unanimidade estando presente a Presidente da Câmara e os Vereadores [nome], Vítor Lemos, [nome], [nome], [nome].
 
 2 de Outubro de 2009. - O Presidente da Câmara, Defensor Oliveira Moura.
 

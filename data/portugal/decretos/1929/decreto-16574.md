@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16574-1929-358875
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16574-1929-358875
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/05300/06150615.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 828c579e7a37d09928352972a3433773729ba3828fe5ef50c6a61e33cf7a2ade
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:21Z'
+  checked_at: '2026-12-23T14:48:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16574
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05300/06150615.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05300/06150615.pdf)
+
+Considerando que se torna necessário inscrever devidamente no orçamento do Ministório das Finanças decretado para o corrente ano económico de 1928-1929 à importância necessária para ocorrer ao pagamento dos encargos do empréstimo de 9:951.000$, emitido nos termos do artigo 1.º do decreto n.º 16:368, de 15 de Janeiro do 1929;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 19:331, de 9 de Abril do 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte :
+
+- Artigo 1.º É descrita no capítulo 1.º «Encargos da Divida Pública», artigo 1.º «Juros», do orçamento do Ministério das Finanças decretado para o ano económico de 1928-1929, sob a sub-rubrica «Juros do empréstimo emitido nos termos do artigo 1.º do decreto n.º 16:368, de 15 de Janeiro de 1929», a quantia de 646.815$.
+
+Art. 2.º É descrito no mesmo capitulo, artigo 3.º, de idêntico orçamento, sob a sub-rubrica «Amortização do empréstimo emitido nos termos do artigo 1.º do decreto n.º 16:368, de 15 de Janeiro de 1929», a quantia de 80.000$.
+
+Art. 3.º É descrita no capítulo 15.º «Junta do Crédito Público», artigo 78.º «Material o diversas despesas», do referido orçamento, sob a sub-rabrica «Despesas com a omissão do empréstimo contraído nos termos do artigo 1.º do decreto n.º 16:368, de 15 de Janeiro de 1929», a quantia de 20.000$.
+
+Art. 4.º E anulada na verba de 500.000$, inscrita no capítulo 6.º, artigo 30.º, do mesmo orçamento, sob a rubrica «Indemnização das fábricas de aguardente extintas na Madeira», a quantia de 343.407$50.
+
+Art. 5.º E adicionada à verba de 2:000.000$, inscrita no capítulo 3.º, artigo 28,º, do orçamento das receitas decretado para o ano económico de 1928-1929, sob a rubrica «Indústrias em regime tributário especial», e sub-rubrica «Alcool é aguardentes da Madeira», a soma de 403.407$50, parto da renda fixa a que se refere o 8 único do artigo 38.º do decreto n.º 16:083, de 29 de Outubro de 1928, e destinada aos fins consignados no n.º 3.º do artigo 33.º do mesmo decreto.
+
+Art. 6.º Esto decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram c façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 6 de Março de 1929. — Axtóxio Óscar DE Fragoso CARMONA — José Vicente de Freitas — Mário de Figueiredo — Antônio de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimarâes — Manuel Carlos Quintão Meireles — José Bacelar Bebiano — Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo.
+
+GOSTOSO OCO

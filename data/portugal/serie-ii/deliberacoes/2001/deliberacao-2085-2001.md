@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,27 +92,27 @@ validation:
 
 # Deliberação n.º 2085/2001
 
-Deliberação n.º 2085/2001. - 1 - Na sequência de Acórdão do Supremo Tribunal de Justiça de 21 de Março de 2001, já transitado em julgado, o IEFP foi condenado a reintegrar o Dr. Aníbal Neto Bento sem perda de antiguidade e na categoria de director de serviços.
+Deliberação n.º 2085/2001. - 1 - Na sequência de Acórdão do Supremo Tribunal de Justiça de 21 de Março de 2001, já transitado em julgado, o IEFP foi condenado a reintegrar o Dr. [nome] sem perda de antiguidade e na categoria de director de serviços.
 
-2 - O Dr. Aníbal Bento foi admitido, no Instituto, em 24 de Março de 1986, por contrato individual de trabalho, como director de serviços administrativos e para prestar serviço na área administrativa e financeira.
+2 - O Dr. [nome] foi admitido, no Instituto, em 24 de Março de 1986, por contrato individual de trabalho, como director de serviços administrativos e para prestar serviço na área administrativa e financeira.
 
-3 - Esse cargo, neste momento, já não é o mesmo, não tem o mesmo conteúdo que aquele que tinha aquando da admissão do Dr. Aníbal Bento, sendo que, hoje, o Departamento de Gestão Administrativa e Financeira é constituído pela Direcção de Serviços Administrativos e pela Direcção de Serviços Financeiros.
+3 - Esse cargo, neste momento, já não é o mesmo, não tem o mesmo conteúdo que aquele que tinha aquando da admissão do Dr. [nome], sendo que, hoje, o Departamento de Gestão Administrativa e Financeira é constituído pela Direcção de Serviços Administrativos e pela Direcção de Serviços Financeiros.
 
 4 - Hoje, tanto o cargo de director de serviços administrativos como o de director de Serviços Financeiros estão preenchidos, sendo desempenhados por quem para eles foi normal, legal e regularmente nomeado pela comissão executiva.
 
-5 - Porém, cabe a esta mesma comissão executiva dar cumprimento à citada decisão judicial, com observância pelo complexo de direitos e obrigações do Dr. Aníbal Bento, sem ofensa dos direitos dos demais trabalhadores e tendo em conta os superiores interesses do IEFP.
+5 - Porém, cabe a esta mesma comissão executiva dar cumprimento à citada decisão judicial, com observância pelo complexo de direitos e obrigações do Dr. [nome], sem ofensa dos direitos dos demais trabalhadores e tendo em conta os superiores interesses do IEFP.
 
-6 - Concretizando, em relação ao Dr. Aníbal Bento impõe-se a absoluta consagração da sua antiguidade, da categoria de director de serviços e da actividade que lhe é inerente, assim como das funções e responsabilidades que lhe cabem, com respeito pela carreira respectiva.
+6 - Concretizando, em relação ao Dr. [nome] impõe-se a absoluta consagração da sua antiguidade, da categoria de director de serviços e da actividade que lhe é inerente, assim como das funções e responsabilidades que lhe cabem, com respeito pela carreira respectiva.
 
 7 - Quanto aos direitos dos demais trabalhadores, impõe-se o total respeito pelas nomeações que, legitimamente e de forma legal, oportunamente tiveram lugar.
 
-8 - Por seu turno, a defesa dos superiores interesses do IEFP traduz-se na manutenção das pessoas nomeadas para os cargos de directora de serviços administrativos e de directora de serviços financeiros, atenta a forma como os cargos vêm sendo desempenhados, e na reintegração do Dr. Aníbal Bento em lugar adequado da sua organização.
+8 - Por seu turno, a defesa dos superiores interesses do IEFP traduz-se na manutenção das pessoas nomeadas para os cargos de directora de serviços administrativos e de directora de serviços financeiros, atenta a forma como os cargos vêm sendo desempenhados, e na reintegração do Dr. [nome] em lugar adequado da sua organização.
 
 9 - Assim e estando a comissão executiva firmemente convicta de que uma consensual definição dos termos da reintegração traduziria a melhor forma de a levar cabo, várias foram as diligências que encetou entretanto nesse sentido, sendo que várias vezes esteve perspectivado esse acordo, senão mesmo iminente e que se goraram definitivamente em 14 de Setembro de 2001.
 
 10 - Ora, gorada que está essa possibilidade, a comissão executiva delibera o seguinte:
 
-Em execução de decisão judicial, o licenciado Aníbal Neto Bento é reintegrado como director de serviços no Departamento de Gestão Administrativa e Financeira, reportando-se ao director do Departamento de Gestão Administrativa e Financeira, sendo-lhe delegados, de harmonia com o disposto no artigo 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, os seguintes poderes, sem prejuízo do direito de avocação e sem a faculdade de subdelegação:
+Em execução de decisão judicial, o licenciado [nome] é reintegrado como director de serviços no Departamento de Gestão Administrativa e Financeira, reportando-se ao director do Departamento de Gestão Administrativa e Financeira, sendo-lhe delegados, de harmonia com o disposto no artigo 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, os seguintes poderes, sem prejuízo do direito de avocação e sem a faculdade de subdelegação:
 
 a) Gerir o parque automóvel;
 

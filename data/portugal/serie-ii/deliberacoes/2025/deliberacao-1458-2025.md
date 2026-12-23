@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,13 +119,13 @@ Considerando ainda, a criação da Divisão de Auditoria e Controlo Interno, que
 
 Importa dotar desde já a referida divisão com o dirigente intermédio de 2.º grau, que a chefiará, tudo no sentido de se operacionalizar a divisão, assegurando-se, assim, a prossecução das competências que se lhe encontram conferidas.
 
-O Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., enquanto órgão colegial tem sido apoiado, no desenvolvimento dos seus trabalhos em todo o processo de reestruturação e de integração de competências, pelo técnico superior António Correia de Magalhães, que desempenhou funções de jurista neste Instituto e nas entidades que o precederam, desde o ano de 1992.
+O Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., enquanto órgão colegial tem sido apoiado, no desenvolvimento dos seus trabalhos em todo o processo de reestruturação e de integração de competências, pelo técnico superior [nome], que desempenhou funções de jurista neste Instituto e nas entidades que o precederam, desde o ano de 1992.
 
 Exerceu já, também, funções de dirigente intermédio de 2.º grau, em outras divisões deste Instituto, bem como também nas entidades que o precederam.
 
 O seu percurso profissional é, pois, amplamente conhecido por este Conselho Diretivo, demonstrando reunir o perfil e as condições adequados para o exercício do cargo de chefe da Divisão da Auditoria e Controlo Interno, que funciona na direta dependência do Conselho Diretivo.
 
-Assim, e para o preenchimento e exercício do lugar de chefe de divisão, cargo de direção intermédia de 2.º grau, da Divisão da Auditoria e Controlo Interno, depois de lido e ponderado o curriculum do licenciado António Ernesto Trindade Correia de Magalhães, técnico superior deste instituto, o Conselho Diretivo, em reunião datada de 21 de outubro de 2025, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de chefe de divisão, cargo de direção intermédia de 2.º grau, da Divisão da Auditoria e Controlo Interno, depois de lido e ponderado o curriculum do licenciado [nome], técnico superior deste instituto, o Conselho Diretivo, em reunião datada de 21 de outubro de 2025, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
 
 Esta nomeação em regime de substituição é determinada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 

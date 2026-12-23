@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1557/2006
 
-Por deliberação do conselho de administração do Hospital Amato Lusitano - Castelo Branco de 13 de Outubro de 2006, foram nomeados provisoriamente, precedendo concurso e por urgente conveniência de serviço, enfermeiros de nível 1 Gisela Carla Dias Martins, Carla Sofia Ribeiro Sequeira, Sofia Alexandra São Pedro Corrente e Isabel Maria Cardoso Lopes, com efeitos a 17 de Outubro de 2006, e Ana Filipa Poupino Serrano, com efeitos a 1 de Novembro de 2006.
+Por deliberação do conselho de administração do Hospital Amato Lusitano - Castelo Branco de 13 de Outubro de 2006, foram nomeados provisoriamente, precedendo concurso e por urgente conveniência de serviço, enfermeiros de nível 1 [nome], [nome], [nome], com efeitos a 17 de Outubro de 2006, e [nome], com efeitos a 1 de Novembro de 2006.
 
 18 de Outubro de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Céu Madeira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 20-7-2001 ... Associação de Cult., Desp. e Melhoramentos da Freguesia de Açores ... 2 643
 
-3-7-2001 ... Centro Social e Paroquial do Sagrado Coração de Jesus de Campinho ... 4 233
+3-7-2001 ... Centro Social e Paroquial do [nome] ... 4 233
 
 17-7-2001 ... Associação Portuguesa de Surdos ... 2 500
 
@@ -116,13 +118,13 @@ Data ... Entidade promotora ... Montante (em contos)
 
 24-7-2001 ... Associação de Solidariedade Social de Abuxanas ... 15 000
 
-27-7-2001 ... Fundação Maria Inácia Vogado Perdigão da Silva ... 2 643
+27-7-2001 ... Fundação [nome] ... 2 643
 
 27-7-2001 ... CERCI Lisboa ... 13 000
 
 3-7-2001 ... Casa do Povo de Espariz ... 2 643
 
-3-7-2001 ... Fundação Sarah Beirão ... 4 233
+3-7-2001 ... Fundação [nome] ... 4 233
 
 30-7-2001 ... União das Instituições Privadas de Solidariedade Social ... 50 524
 
@@ -158,17 +160,17 @@ Data ... Entidade promotora ... Montante (em contos)
 
 3-8-2001 ... Santa Casa da Misericórdia de Galizes - Casa São João de Deus ... 3 000
 
-6-8-2001 ... Lar Júlio Alcântara Botelho ... 4 500
+6-8-2001 ... Lar [nome] ... 4 500
 
 6-8-2001 ... Associação de Cultura e Recreio 25 de Abril de Escusa ... 3 500
 
-6-8-2001 ... CERCI Póvoa ... 5 574
+6-8-2001 ... [nome] ... 5 574
 
 6-8-2001 ... CRIC - Crianças Inadaptadas de Coruche ... 5 000
 
 6-8-2001 ... APPACDM de Anadia ... 5 000
 
-6-8-2001 ... Creche e Jardim Infantil Albano Coelho de Lima ... 10 000
+6-8-2001 ... Creche e Jardim Infantil [nome] ... 10 000
 
 6-8-2001 ... Associação Recreativa e Cultural Valdamulense ... 10 000
 
@@ -178,7 +180,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 6-8-2001 ... Centro Social e Paroquial de Vinhó ... 2 643
 
-6-8-2001 ... Alma Alentejana - Associação para o Desenv. e Solidariedade Social ... 2 643
+6-8-2001 ... [nome] - Associação para o Desenv. e Solidariedade Social ... 2 643
 
 16-8-2001 ... Centro Social e Paroquial de Santo André de Esgueira ... 5 000
 
@@ -202,9 +204,9 @@ Data ... Entidade promotora ... Montante (em contos)
 
 16-8-2001 ... Centro Comunitário de Salir ... 15 000
 
-22-8-2001 ... Associação Social Cultural, Desportiva e Rec. Balsa Nova ... 12 500
+22-8-2001 ... Associação Social Cultural, Desportiva e Rec. [nome] ... 12 500
 
-6-9-2001 ... Caritas Diocesana de Setúbal ... 7 500
+6-9-2001 ... [nome] ... 7 500
 
 6-9-2001 ... Casa do Povo de Maxial ... 2 500
 
@@ -228,7 +230,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 28-9-2001 ... Centro Social e Paroquial da Serra ... 10 000
 
-28-9-2001 ... Associação Refúgio Aboim Ascensão ... 14 250
+28-9-2001 ... Associação Refúgio [nome] ... 14 250
 
 28-9-2001 ... Centro Social e Paroquial de Vila Chã do Monte ... 3 300
 
@@ -260,7 +262,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 16-10-2001 ... Associação de Apoio ao Deficiente de Gondomar ... 5 000
 
-16-10-2001 ... Centro de Jovens da Cruz da Picada ... 6 200
+16-10-2001 ... Centro de Jovens da [nome] ... 6 200
 
 16-10-2001 ... Associação Casapiana de Solidariedade ... 10 000
 
@@ -292,7 +294,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 31-10-2001 ... Santa Casa da Misericórdia de Vila Velha de Ródão ... 7 490
 
-31-10-2001 ... Fundação Francisco António Meireles ... 10 000
+31-10-2001 ... Fundação [nome] ... 10 000
 
 9-11-2001 ... SNRIPD (Jogos Paralímpicos Atenas - 2004) ... 15 000
 
@@ -330,7 +332,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 29-11-2001 ... Rede Europeia Anti-Pobreza ... 30 000
 
-29-11-2001 ... Caritas Diocesana de Setúbal ... 110 000
+29-11-2001 ... [nome] ... 110 000
 
 29-11-2001 ... Fundação O Século ... 15 000
 
@@ -362,17 +364,17 @@ Data ... Entidade beneficiária ... Montante (em contos)
 
 11-7-2001 ... Santa Casa da Misericórdia de Mértola ... 6 350
 
-20-7-2001 ... Abílio Portela da Cruz ... 6 000
+20-7-2001 ... [nome] ... 6 000
 
-20-7-2001 ... Lino Olímpio Pereira Borges ... 8 000
+20-7-2001 ... [nome] ... 8 000
 
-20-7-2001 ... José Maria Feital Pereira ... 5 000
+20-7-2001 ... [nome] ... 5 000
 
-20-7-2001 ... Maria Teresa Varanda Ramalhosa Guerreiro ... 4 500
+20-7-2001 ... [nome] ... 4 500
 
-20-7-2001 ... Jose Maria Martins Sá ... 3 500
+20-7-2001 ... [nome] ... 3 500
 
-20-7-2001 ... Ovídeo dos Anjos Lages ... 4 500
+20-7-2001 ... [nome] ... 4 500
 
 23-7-2001 ... Gabinete de Reconversão do Casal Ventoso ... 20 130
 
@@ -390,11 +392,11 @@ Data ... Entidade beneficiária ... Montante (em contos)
 
 10-8-2001 ... Centro Soc. Paroq. Aldeia Nova ... 13 000
 
-10-8-2001 ... Lar Rosa Santos ... 7 300
+10-8-2001 ... Lar [nome] ... 7 300
 
-10-8-2001 ... Assoc. de Refor., Pensionistas e Idosos de Fernão Ferro ... 3 800
+10-8-2001 ... Assoc. de Refor., Pensionistas e Idosos de [nome] ... 3 800
 
-10-8-2001 ... Assoc. Fernão Mendes Pinto - Montemor-o-Velho ... 20 000
+10-8-2001 ... Assoc. [nome] - Montemor-o-Velho ... 20 000
 
 10-8-2001 ... Santa Casa da Misericórdia de Freixo Espada à Cinta ... 30 000
 
@@ -404,7 +406,7 @@ Data ... Entidade beneficiária ... Montante (em contos)
 
 14-8-2001 ... Centro Soc. Paroq. Cavês ... 8 000
 
-14-8-2001 ... Casa Diocesana Pastoral Mem Soares ... 4 000
+14-8-2001 ... Casa Diocesana [nome] ... 4 000
 
 14-8-2001 ... Centro Convívio Apoio 3.ª Idade Tortozendo ... 12 000
 
@@ -438,7 +440,7 @@ Data ... Entidade beneficiária ... Montante (em contos)
 
 10-9-2001 ... Assoc. Reform. Pensionistas Idosos do Vale d'Deste ... 3 100
 
-14-9-2001 ... Obra Soc. do Sagrado Coração de Maria ... 20 000
+14-9-2001 ... Obra Soc. do [nome] ... 20 000
 
 10-9-2001 ... Centro Social E Paroquial de Chorense ... 2 500
 
@@ -454,13 +456,13 @@ Data ... Entidade beneficiária ... Montante (em contos)
 
 10-9-2001 ... Casa Nossa Senhora do Rosário ... 20 000
 
-20-9-2001 ... Assoc. Fam. Utentes Amig. Hosp. Magalhães Lemos ... 4 000
+20-9-2001 ... Assoc. Fam. Utentes Amig. Hosp. [nome] ... 4 000
 
 28-9-2001 ... União das Misericórdias Portuguesas - Delegação de Viseu ... 30 232
 
 12-10-2001 ... Assoc. Port. Pais Amig. Cidadão Def. Mental - Anadia ... 13 000
 
-12-10-2001 ... Lar Pinto de Carvalho de Oliveira de Azeméis ... 7 000
+12-10-2001 ... Lar [nome] ... 7 000
 
 12-10-2001 ... Centro Soc. Paroq. Izeda ... 12 000
 
@@ -490,7 +492,7 @@ Data ... Entidade beneficiária ... Montante (em contos)
 
 5-11-2001 ... Centro Soc. Paroq. Trevões ... 20 000
 
-5-11-2001 ... Fundação Obra Padre Luís ... 17 500
+5-11-2001 ... Fundação Obra [nome] ... 17 500
 
 5-11-2001 ... Centro Soc. Paroq. Taíde Póvoa de Lanhoso ... 22 000
 
@@ -518,7 +520,7 @@ Data ... Entidade beneficiária ... Montante (em contos)
 
 5-11-2001 ... Centro Bem-Estar Social Arronches ... 32 000
 
-5-11-2001 ... Assoc. Beneficência Popular Gouveia ... 30 000
+5-11-2001 ... Assoc. Beneficência [nome] ... 30 000
 
 5-11-2001 ... Assoc. Estudo Integração Psicossocia ... l4 000
 
@@ -548,7 +550,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 30-6-2001 ... Centro Social Paroquial São João de Reboreda ... 20 000
 
-30-6-2001 ... Casa de Repouso Bom Jesus dos Mareantes ... 21 967
+30-6-2001 ... Casa de Repouso Bom [nome] ... 21 967
 
 30-6-2001 ... Santa Casa da Misericórdia de Ponte da Barca ... 22 476
 
@@ -574,7 +576,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 30-6-2001 ... Centro Social e Paroquial de São Sebastião ... 22 471
 
-30-6-2001 ... Caritas Diocesana de Setúbal ... 27 325
+30-6-2001 ... [nome] ... 27 325
 
 30-6-2001 ... Cruz Vermelha Portuguesa do Distrito de Setúbal ... 60 000
 
@@ -586,7 +588,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 30-6-2001 ... Centro Social e Paroquial de Santo Condestável ... 48 500
 
-30-6-2001 ... Fundação F. António Meireles ... 29 028
+30-6-2001 ... Fundação [nome] ... 29 028
 
 30-6-2001 ... Santa Casa da Misericórdia do Vimioso ... 34 218
 
@@ -656,11 +658,11 @@ Data ... Entidade promotora ... Montante (em contos)
 
 30-6-2001 ... Santa Casa da Misericórdia de Moura ... 16 413
 
-30-6-2001 ... Lar Manuel Entradas ... 10 476
+30-6-2001 ... Lar [nome] ... 10 476
 
 30-6-2001 ... Associação Terras Dentro ... 10 662
 
-30-6-2001 ... Associação D. Ana Pacheco ... 3 021
+30-6-2001 ... Associação [nome] ... 3 021
 
 30-6-2001 ... Santa Casa da Misericórdia de Cuba ... 38 000
 
@@ -672,7 +674,7 @@ Data ... Entidade promotora ... Montante (em contos)
 
 30-6-2001 ... Novos Rumos ... 6 675
 
-30-6-2001 ... Moura Saluquia ... 8 000
+30-6-2001 ... [nome] ... 8 000
 
 30-6-2001 ... Associação Integrar ... 9 800
 

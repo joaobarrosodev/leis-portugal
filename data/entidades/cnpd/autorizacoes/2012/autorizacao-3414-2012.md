@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:43605
 title: Autorização da CNPD n.º 3414/2012
 short_title: null
-summary: Ana Cristina Cerveira Campar Almeida — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Cristina Cerveira Campar Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 2205/2012
 AUTORIZAÇÃO N.° 3414 12012
 Do Pedido
-Ana Cristina Cerveira Campar Almeida, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar "Níveis de hidroxicloroquina e atividade da doença no lúpus sistémico -implicações no equilíbrio entre células T reguladoras e células T helper 17 - a investigação de um equilíbrio mínimo para o controlo da doença e a melhoria da monitorização".
 Serão incluídos no estudo aproximadamente cem indivíduos diagnosticados com Lúpus
 Eritmatoso Sistémico, sob terapêutica com hidroxicloroquina e com uma dose baixa de prednisolona, seguidos na Unidade de Imunologia Clínica do Centro Hospitalar do
@@ -108,7 +108,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ana Cristina Cerveira Campar Almeida
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar "Níveis de hidroxicloroquina e atividade da doença no lúpus sistémico - implicações no equilíbrio entre células T reguladoras e células T helper 17 - a investigação de um equilíbrio mínimo para o controlo da doença e a melhoria da monitorização".
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade, sexo, peso e IMC) n.° e gravidade de flares prévios da doença, índice de atividade basal, índice de dano basal, avaliação oftalmológica basal e posteriormente anual, medicação, doenças auto-imunes concomitante, seguimento durante um ano, caracterização imunológica, resultados de análises clínicas e hábitos tabágicos.
 Entidades a quem podem ser comunicados: Não há.

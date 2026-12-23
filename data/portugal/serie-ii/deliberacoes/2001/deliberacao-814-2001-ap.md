@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 814/2001 - AP. - Por deliberação do conselho de administração de 21 de Feveriero de 2001 e parecer favorável do conselho de administração do Hospital de São José de 12 de Janeiro de 2001:
 
-Conceição Maria Côco Martins, assistente graduada de medicina interna - autorizada a requisição a partir de 1 de Março de 2001 do Hospital de São José para este Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada de medicina interna - autorizada a requisição a partir de 1 de Março de 2001 do Hospital de São José para este Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Março de 2001. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

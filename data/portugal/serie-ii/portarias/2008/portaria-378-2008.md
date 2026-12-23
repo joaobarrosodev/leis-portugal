@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ Quadro de Oficiais NAV:
 
 ALF GRAD TEN:
 
-TEN NAV 130564-G Ana Sofia Domingues Alves Mendes - BA11
+TEN NAV [número] [nome] - BA11
 
-TEN NAV 130567-A Lorindo Adélio Freitas dos Santos Garcia - BA11
+TEN NAV [número] [nome] - BA11
 
 Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2007.
 

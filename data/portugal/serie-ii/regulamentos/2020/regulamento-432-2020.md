@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -373,7 +375,7 @@ b) Escolas de Música - Ensino Não Oficial: Atividades de Promoção da Música
 
 c) Grupos Corais: Encontros de Coros; Pesquisa e Edição de Reportório Musical Local; Encomenda de Obras Musicais; Gravação e Edição de CD/DVD; Workshops, Masterclasses e outras formações não-formais; Aquisição de Equipamentos de Som e Luz, Instrumentos Musicais e Fardamento;
 
-d) Teatro Amador: Produções Teatrais; Ciclos de Teatro; Pesquisa e Edição de Reportório Dramatúrgico Local; Gravação e Edição de CD/DVD; Formações e Workshops; Aluguer de Transportes; Aquisição de Equipamentos de Som e Luz, Cenografia e Figurinos;
+d) Teatro Amador: Produções Teatrais; Ciclos de Teatro; Pesquisa e Edição de [nome]; Gravação e Edição de CD/DVD; Formações e Workshops; Aluguer de Transportes; Aquisição de Equipamentos de Som e Luz, Cenografia e Figurinos;
 
 e) Grupos de Artes Circenses/Teatro de Rua/Percussão: Atividades de Promoção das Artes Circenses, Teatro de Rua e Percussão; Gravação e Edição de CD/DVD; Workshops e outras formações não-formais; Aluguer de Transportes; Aquisição de Instrumentos Musicais e Equipamentos de Som e Luz, Cenografia, Material de Artes Circenses, Figurinos e Trajes;
 

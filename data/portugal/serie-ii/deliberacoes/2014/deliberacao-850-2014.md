@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,19 +107,19 @@ Por deliberação do Conselho de Administração do Centro Hospitalar de Vila No
 
 1.3 - Delegar os poderes necessários para a prática de todos os atos tendentes à formação de contratos de empreitadas, locação e aquisição de bens móveis e serviços, sujeitos ao Código dos Contratos Públicos, até ao limite de (euro) 125.000,00.
 
-2 - No Vogal, Mestre Luís Filipe Ferreira da Cruz Matos, no âmbito da Unidade de Organização, Planeamento e Gestão Financeira, a responsabilidade pela gestão do Serviço de Sistemas e Tecnologias de Informação; dos Serviços Financeiros e de Contabilidade; do Serviço de Planeamento e Informação para a Gestão; no âmbito dos Órgãos e Gabinetes de Apoio, a responsabilidade pela gestão do Gabinete da Humanização e Gabinete do Risco, Qualidade e Segurança.
+2 - No Vogal, Mestre [nome], no âmbito da Unidade de Organização, Planeamento e Gestão Financeira, a responsabilidade pela gestão do Serviço de Sistemas e Tecnologias de Informação; dos Serviços Financeiros e de Contabilidade; do Serviço de Planeamento e Informação para a Gestão; no âmbito dos Órgãos e Gabinetes de Apoio, a responsabilidade pela gestão do Gabinete da Humanização e Gabinete do Risco, Qualidade e Segurança.
 
 2.1 - Autorizar o pagamento da despesa do hospital até ao limite de (euro) 125.000,00.
 
 2.2 - Autorizar despesas inerentes à gestão dos Serviços da sua responsabilidade até ao limite de (euro) 20.000,00.
 
-3 - No Vogal, Dr. Luís Manuel Pereira de Almeida Costa, no âmbito da Unidade de Recursos Humanos, a responsabilidade pela gestão do Serviço de Recursos Humanos; do Serviço de Segurança e Higiene no Trabalho; da Biblioteca e a da Formação Profissional do Serviço de Formação, Ensino, Inovação e Desenvolvimento Científico; no âmbito dos Órgãos e Gabinetes de Apoio, a responsabilidade pela gestão do Gabinete de Gestão Assistencial; no âmbito da Unidade de Apoio Clínico, a responsabilidade pela gestão do Serviço de Gestão da Documentação Clínica; e a responsabilidade pela gestão da Central de MCDT's ao Exterior.
+3 - No Vogal, Dr. [nome], no âmbito da Unidade de Recursos Humanos, a responsabilidade pela gestão do Serviço de Recursos Humanos; do Serviço de Segurança e Higiene no Trabalho; da Biblioteca e a da Formação Profissional do Serviço de Formação, Ensino, Inovação e Desenvolvimento Científico; no âmbito dos Órgãos e Gabinetes de Apoio, a responsabilidade pela gestão do Gabinete de Gestão Assistencial; no âmbito da Unidade de Apoio Clínico, a responsabilidade pela gestão do Serviço de Gestão da Documentação Clínica; e a responsabilidade pela gestão da Central de MCDT's ao Exterior.
 
 3.1 - Autorizar a realização de meios complementares de diagnóstico e terapêutica a efetuar no exterior;
 
 3.2 - Autorizar despesas inerentes à gestão dos Serviços da sua responsabilidade até ao limite de (euro) 20.000,00.
 
-4 - Na Vogal, Dr.ª Ana da Natividade Preto Marcos, Diretora Clínica, para além do previsto no artigo 9.º dos Estatutos anexos ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, no âmbito dos Órgãos e Gabinetes de Apoio, a responsabilidade pela gestão do Gabinete de Planeamento e Controlo de Transplantação e Colheita de Órgãos e Unidade Hospitalar de Gestão de inscritos em Cirurgia (UHGIC); no âmbito da Unidade de Apoio Clínico, a responsabilidade pela gestão do Centro de Ambulatório, dos Serviços Farmacêuticos; da Equipa de Gestão de Altas; da Equipa Intra-hospitalar de Cuidados Paliativos; e da Unidade de Cuidados Continuados; no âmbito da Unidade Recursos Humanos, a responsabilidade pela gestão dos Ensaios Clínicos e do Internato Médico do Serviço de Formação, Ensino, Inovação e Desenvolvimento Científico; e ainda, os poderes necessários à prática dos seguintes atos:
+4 - Na Vogal, Dr.ª [nome], Diretora Clínica, para além do previsto no artigo 9.º dos Estatutos anexos ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, no âmbito dos Órgãos e Gabinetes de Apoio, a responsabilidade pela gestão do Gabinete de Planeamento e Controlo de Transplantação e Colheita de Órgãos e Unidade Hospitalar de Gestão de inscritos em Cirurgia (UHGIC); no âmbito da Unidade de Apoio Clínico, a responsabilidade pela gestão do Centro de Ambulatório, dos Serviços Farmacêuticos; da Equipa de Gestão de Altas; da Equipa Intra-hospitalar de Cuidados Paliativos; e da Unidade de Cuidados Continuados; no âmbito da Unidade Recursos Humanos, a responsabilidade pela gestão dos Ensaios Clínicos e do Internato Médico do Serviço de Formação, Ensino, Inovação e Desenvolvimento Científico; e ainda, os poderes necessários à prática dos seguintes atos:
 
 4.1 - Autorizar médicos pertencentes ao Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E. a integrar júris de concursos noutras instituições;
 
@@ -133,11 +135,11 @@ Por deliberação do Conselho de Administração do Centro Hospitalar de Vila No
 
 4.7 - Validar os termos de responsabilidade relativos à deslocação de doentes a outras unidades de saúde para efeitos de realização de exames ou outros tratamentos que o CHVNG/E, E. P. E. não tenha condições de prestar;
 
-5 - No Vogal, Enf. Belmiro Manuel Pereira da Rocha, Enfermeiro Diretor, para além do previsto no artigo 10.º dos Estatutos anexos ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, no âmbito da Unidade de Apoio Clínico, a responsabilidade pela gestão do Serviço de Nutrição e Dietética; do Serviço Social; do Serviço de Assistência Espiritual e Religiosa; do Serviço de Psicologia; do Serviço Central de Esterilização; no âmbito da Unidade de Operações e Logística, a responsabilidade pela gestão dos Serviços Gerais e Hoteleiros.
+5 - No Vogal, Enf. [nome], Enfermeiro Diretor, para além do previsto no artigo 10.º dos Estatutos anexos ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, no âmbito da Unidade de Apoio Clínico, a responsabilidade pela gestão do Serviço de Nutrição e Dietética; do Serviço Social; do Serviço de Assistência Espiritual e Religiosa; do Serviço de Psicologia; do Serviço Central de Esterilização; no âmbito da Unidade de Operações e Logística, a responsabilidade pela gestão dos Serviços Gerais e Hoteleiros.
 
 5.1 - Autorizar despesas inerentes à gestão dos Serviços da sua responsabilidade até ao limite de (euro) 20.000,00.
 
-Mais delibera o Conselho de Administração, delegar conjuntamente aos seus membros Dr.ª Ana da Natividade Preto Marcos, Diretora Clínica, e Enf. Belmiro Manuel Pereira da Rocha, Enfermeiro Diretor, a responsabilidade pela Governação Clínica das Unidades de Gestão Integradas (UGI's) cabendo-lhes a prática de todos os atos necessários ao acompanhamento da atividade daquelas Unidades, com exceção da aprovação do plano anual e plurianual de atividades, da aprovação do relatório de gestão e da verificação do cumprimento do Contrato-Programa da Instituição pelas UGI's.
+Mais delibera o Conselho de Administração, delegar conjuntamente aos seus membros Dr.ª [nome], Diretora Clínica, e Enf. [nome], Enfermeiro Diretor, a responsabilidade pela Governação Clínica das Unidades de Gestão Integradas (UGI's) cabendo-lhes a prática de todos os atos necessários ao acompanhamento da atividade daquelas Unidades, com exceção da aprovação do plano anual e plurianual de atividades, da aprovação do relatório de gestão e da verificação do cumprimento do Contrato-Programa da Instituição pelas UGI's.
 
 A presente Deliberação produz efeitos a partir do dia 20 de março de 2014, ficando por este meio ratificados todos os atos entretanto praticados no âmbito dos poderes agora delegados.
 

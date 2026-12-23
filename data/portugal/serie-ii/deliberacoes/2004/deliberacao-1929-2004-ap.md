@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1929/2004 - AP. - Por deliberação do conselho de administração de 18 de Agosto de 2004:
 
-Anabela Abreu de Araújo Cunha, enfermeira de nível 1 - autorizado o pedido de rescisão do contrato administrativo de provimento, a partir de 10 de Agosto de 2004.
+[nome], enfermeira de nível 1 - autorizado o pedido de rescisão do contrato administrativo de provimento, a partir de 10 de Agosto de 2004.
 
 6 de Setembro de 2004. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

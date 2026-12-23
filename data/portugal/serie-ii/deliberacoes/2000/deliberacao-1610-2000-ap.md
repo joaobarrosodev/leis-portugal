@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Deliberação n.º 1610/2000 - AP. - Por deliberação do conselho de administra
 
 Celebrados contratos de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do SNS, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, renovável por um único e igual período, com início em 3 de Abril de 2000, com as seguintes enfermeiras:
 
-Maria de Fátima Barros da Costa.
+[nome].
 
-Paula Maria Alves de Sousa.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2513016:por
 title: Deliberação n.º 2020/2009
 short_title: null
-summary: Cessação do regime de dedicação exclusiva da Dr.ª Samanta Magro Soares
+summary: Cessação do regime de dedicação exclusiva da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 01.07.2009:
 
-Samanta Magro Soares, Interna do Internato Médico de Ginecologia/Obstetrícia - autorizada a cessação do regime de dedicação exclusiva a 05.07.2009. (Isento de fiscalização prévia do TC.)
+[nome], Interna do Internato Médico de Ginecologia/Obstetrícia - autorizada a cessação do regime de dedicação exclusiva a 05.07.2009. (Isento de fiscalização prévia do TC.)
 
 2 de Julho de 2009. - A Coordenadora da Administração de Pessoal, Maria Noémia R. Sequeira Santos.
 

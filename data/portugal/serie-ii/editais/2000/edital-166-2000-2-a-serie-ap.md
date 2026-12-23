@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,6 +178,6 @@ O presente Regulamento entra em vigor 15 dias após a sua publicação, por edit
 
 Para constar e demais efeitos se publica estes e outros de igual teor, que vão ser afixados em todos os lugares de estilo.
 
-E eu, Maria Paula Coelho Soares, chefe da Divisão de Gestão Financeira, o subscrevo.
+E eu, [nome], chefe da Divisão de Gestão Financeira, o subscrevo.
 
 29 de Março de 2000. - O Presidente da Câmara, Álvaro Joaquim Gomes Pedro.

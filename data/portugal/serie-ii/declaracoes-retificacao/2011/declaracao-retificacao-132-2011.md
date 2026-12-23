@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 132/2011
 
 Tendo sido publicado com redacção incorrecta, rectifica-se o aviso n.º 27685/2010, publicado no Diário da República, 2.ª série, n.º 252, de 30 de Dezembro de 2010.
 
-Assim onde se lê «terá lugar no dia 29 de Janeiro de 2011, pelas 10.00 horas, na Escola E.B. 2,3 Ciclos, Dr. Francisco Cabrita, sita em Vale Pedras, Albufeira.» deve ler-se «terá lugar no dia 29 de Janeiro de 2011, pelas 10 horas, na Escola E. B. 2,3 Ciclos Dr. Francisco Cabrita, sita no sítio da Correeira, em Albufeira.».
+Assim onde se lê «terá lugar no dia 29 de Janeiro de 2011, pelas 10.00 horas, na Escola E.B. 2,3 Ciclos, Dr. [nome], sita em Vale Pedras, Albufeira.» deve ler-se «terá lugar no dia 29 de Janeiro de 2011, pelas 10 horas, na Escola E. B. 2,3 Ciclos Dr. [nome], sita no sítio da Correeira, em Albufeira.».
 
 6 de Janeiro de 2011. - Por delegação de competências do Presidente da Câmara, a Vereadora do Pelouro dos Recursos Humanos, Ana Pífaro.
 

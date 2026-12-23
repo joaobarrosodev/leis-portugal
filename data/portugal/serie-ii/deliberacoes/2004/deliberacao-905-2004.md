@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ Ecologia Humana ... Semestral ... 3 ... 4 ... CAE
 
 Educação Ambiental ... Semestral ... 3 ... 5 ... CAE
 
-Paleoecologia Humana e Paleopatologia ... Semestral ... 4 ... 6 ... CAE
+[nome] ... Semestral ... 4 ... 6 ... CAE
 
 Património Cultural e Meio Ambiente ... Semestral ... 3 ... 5 ... PC
 

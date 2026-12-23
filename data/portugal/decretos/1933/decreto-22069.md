@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22069-1933-479045
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22069-1933-479045
+  content_url: https://files.diariodarepublica.pt/1s/1933/01/00400/00190020.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:21:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b4dac385d8d4ccc6b4f7d426013165104ef05c01843c49c145ee4e7bf33ae9f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:21:36Z'
+  checked_at: '2026-12-23T14:48:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22069
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/01/00400/00190020.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/01/00400/00190020.pdf)
+
+Estabelecen o artigo 34:º do decreto n.º 20:260, de 31 de Agosto de 1931, que os militares do exército metropolitano ou- da armada, servindo nas colónias, em' comissão civil, eram obrigados a- estabelecer pensões mensais às suas famílias, para, serem pagas na metrópole, por intermédio da repartição competente do Ministério das Colónias. Não poderiam, por .essa disposição. legislativa, os quantitativos das pensões ser inferiores a 6008 nem superiores a metadn dos seus vencimentos certos, como os definia o artigo 101.º do decreto n.º 12:209.
+
+Em Abril de 1932 0 decreto n.º-21:050 regulamentou “esta disposição.
+
+Na verdade, em tempos de economia normal, nenhum embaraço levantava a aplicação das disposições indicadas por os governos coloniais transferirem com regularidade as quantias precisas para se efectuarem os pagamentos na metrópole.
+
+Mas, regulados apertadamente, por imposição das circunstâncias, os regimes de transferências, as disposições roferidas representam uma violação dos sistemas organizados, constituindo um privilégio que hoje se não pode sustentar em face das regras fundamentais em vigor nas colónias. Há por isso necessidade de o revogar.
+
+Nestes termos: -
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrga do disposto no artigo 1.º do decreto n.º 15:331, do 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo único. É revogado o artigo 34.º do decreto n.º 20:260, de 31 de Agosto de 1931.
+
+Determina-se portanto a todas as autoridades a quem » conhecimento e execução do presente decreto com fórça de lei pertencer o compram e façam cumprir e guardar tam inteiramente como nêle se contém. à
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da - 20
+
+República, em 5 de Janeiro de 1933. — AnrTÓNIO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimarais — César de Sousa Mendes do Amarol e Abranches — Duarte Pacheco — Armindo Rodriues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires. - .

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41652-1958-353712
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41652-1958-353712
+  content_url: https://files.diariodarepublica.pt/1s/1958/05/11300/03840384.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:07:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 376f94a46bcebc16d27a5820d5ca058418a71975d9802352f4ff2b668f01f540
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:07:18Z'
+  checked_at: '2026-12-23T14:49:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41652
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/11300/03840384.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/05/11300/03840384.pdf)
+
+Convindo fazer vigorar nas províncias ultramarinas as disposições que regem a organização dos serviços de bombeiros na metrópole ;
+
+Ouvido o Conselho Ultramarino, nos termos do n.º 1v da base x da Lei Orgânica do Ultramar;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os corpos administrativos das províncias ultramarinas organizarão e regulamentarão os seus serviços de incêndio de harmonia com as condições do meio e disponibilidades próprias, devendo inscrever nos seus orçamentos adequada subvenção às associações dos bombeiros voluntários já existentes ou que de futuro venham a formar-se.
+
+Art. 2.º E tornado extensivo às províncias ultramarinas o disposto no artigo 3.º do Decreto-Lei n.º 35 746, de 12 de Julho de 1946, e seus $$ 1.º, 2.º e 3.º, devendo o montante das taxas referidas nestes dois últimos parágrafos ser fixado pelos governadores, com audição prévia dos Conselhos de Governo ou das secções permanentes do. mesmo Conselho, conforme se trate de província de governo-geral ou de governo: simples.
+
+Art. 3.º As câmaras municipais procederão obrigatóriamente ao seguro do pessoal dos corpos de bombeiros municipais e voluntários contra acidentes ocorridos no respectivo serviço. o
+
+Art. 4.º À importação do material destinado às corporações dos bombeiros será isenta de direitos aduaneiros.
+
+Art. 5.º A adaptação das disposições constantes deste decreto às circunstâncias especiais que concorrem em cada uma das províncias ultramarinas far-se-á por meio de tegulamentos, a publicar pelos respectivos governadores.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 27 de Maio de 1958. — Francisco Higino (Craveiro Lopes — Antómo de Oliveira Salazar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas. — R. Ventura.

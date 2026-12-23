@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ validation:
 
 # Deliberação n.º 542/2005
 
-Deliberação n.º 542/2005. - Considerando que a sociedade Fresenius Kabi Pharma Portugal, Lda., com sede social na Avenida do Forte, 3, Edifício Suécia III, piso 2, 2795-504 Carnaxide, é detentora da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A033/98, de 3 de Dezembro, para instalações sitas na Zona Industrial da Abrunheira, São Pedro de Penaferrim, 2711-901 Sintra;
+Deliberação n.º 542/2005. - Considerando que a sociedade [nome], Lda., com sede social na Avenida do Forte, 3, Edifício Suécia III, piso 2, 2795-504 Carnaxide, é detentora da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A033/98, de 3 de Dezembro, para instalações sitas na Zona Industrial da Abrunheira, São Pedro de Penaferrim, 2711-901 Sintra;
 
-Considerando que a sociedade Fresenius Kabi Pharma Portugal, Lda., requereu a transferência de instalações para Sintra Business Park, edifício 4, Zona Industrial da Abrunheira, Sintra, tendo sido concedida autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano para a morada anteriormente referida;
+Considerando que a sociedade [nome], Lda., requereu a transferência de instalações para Sintra Business Park, edifício 4, Zona Industrial da Abrunheira, Sintra, tendo sido concedida autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano para a morada anteriormente referida;
 
-Considerando que, em 2 de Junho de 2004, a sociedade Fresenius Kabi Pharma Portugal, Lda., remeteu o original da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A033/98, de 3 de Dezembro, com fundamento na cessação da actividade na morada acima identificada:
+Considerando que, em 2 de Junho de 2004, a sociedade [nome], Lda., remeteu o original da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A033/98, de 3 de Dezembro, com fundamento na cessação da actividade na morada acima identificada:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A033/98, de 3 de Dezembro, concedida à sociedade Fresenius Kabi Pharma Portugal, Lda., para as instalações sitas na Zona Industrial da Abrunheira, São Pedro de Penaferrim, 2711-901 Sintra, freguesia de São Pedro de Penaferrim, concelho de Sintra, distrito de Lisboa.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A033/98, de 3 de Dezembro, concedida à sociedade [nome], Lda., para as instalações sitas na Zona Industrial da Abrunheira, São Pedro de Penaferrim, 2711-901 Sintra, freguesia de São Pedro de Penaferrim, concelho de Sintra, distrito de Lisboa.
 
 31 de Março de 2005. - O Conselho de Administração: Rui Santos Ivo, presidente - Manuel M. Neves Dias, vogal - Alexandra Bordalo, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,6 +140,6 @@ Deliberação n.º 508/2002. - Deliberação sobre a renovação do alvará para
 
 4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará, para o exercício de radiodifusão sonora, com a denominação Luna, de que é titular RIM - Rádio Impacto do Montijo Cooperativa Radiodifusão, C. R. L., do concelho do Montijo, que emite em FM, na frequência de 106,2 MHz.
 
-Esta deliberação foi aprovada por maioria, com os votos a favor de Fátima Resende (relatora), juiz conselheiro Armando Torres Paulo (presidente), José Garibaldi, Sebastião Lima Rego, Maria de Lurdes Monteiro, Jorge Pegado Liz, José Manuel Mendes e a abstenção de Carlos Veiga Pereira.
+Esta deliberação foi aprovada por maioria, com os votos a favor de [nome] (relatora), juiz conselheiro [nome] (presidente), [nome], [nome], [nome], [nome], [nome] e a abstenção de [nome].
 
 6 de Março de 2002. - O Presidente, Armando Torres Paulo.

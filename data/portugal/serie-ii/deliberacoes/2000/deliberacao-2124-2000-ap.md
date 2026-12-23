@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2124/2000 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 29 de Junho de 2000, ratificado por despacho do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 13 de Outubro de 2000:
 
-Celebrado contrato de trabalho a termo certo, por urgente conveniência de serviço, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por três meses, entre este Centro Hospitalar e a enfermeira Cármen Leonor Bernardes Veríssimo - de 24 de Julho a 23 de Outubro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Celebrado contrato de trabalho a termo certo, por urgente conveniência de serviço, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por três meses, entre este Centro Hospitalar e a enfermeira [nome] - de 24 de Julho a 23 de Outubro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Novembro de 2000. - O Presidente, Vasco Rui Rodrigues de Noronha Trancoso.

@@ -4,7 +4,7 @@ id: pt:dre:896165:por
 title: Deliberação n.º 2209/2011
 short_title: null
 summary: Nomeação em regime de substituição para o exercício do cargo de director de Departamento de Saúde Pública e Planeamento
-  da ARSC, I. P., do licenciado João Pedro Travassos de Carvalho Pimentel, chefe de serviço de saúde pública
+  da ARSC, I. P., do licenciado [nome], chefe de serviço de saúde pública
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o lugar de Director de Departamento de Saúde Pública e Planeamento da ARSCentro, I. P., se encontra vago e que se torna urgente proceder à nomeação de titular a fim de garantir o normal funcionamento desta unidade orgânica;
 
-O Conselho Directivo delibera nomear, em regime de substituição, para o exercício do cargo de direcção intermédia de 1.º grau de Director de Departamento de Saúde Pública e Planeamento, previsto nos Estatutos da ARSC, I. P., aprovados pela Portaria n.º 650/2007, de 30 de Maio e no Regulamento Interno da ARSC, I. P., aprovado pela deliberação n.º 754/2010, de 26 de Abril de 2010, o Licenciado João Pedro Travassos de Carvalho Pimentel, Chefe de Serviço da carreira médica de Saúde Pública, cujo currículo académico e profissional, que se anexa à presente deliberação, evidencia perfil adequado e demonstrativo da aptidão e da experiência profissional, formação e conhecimento organizacional necessários para o desempenho do cargo em que é nomeado.
+O Conselho Directivo delibera nomear, em regime de substituição, para o exercício do cargo de direcção intermédia de 1.º grau de Director de Departamento de Saúde Pública e Planeamento, previsto nos Estatutos da ARSC, I. P., aprovados pela Portaria n.º 650/2007, de 30 de Maio e no Regulamento Interno da ARSC, I. P., aprovado pela deliberação n.º 754/2010, de 26 de Abril de 2010, o Licenciado [nome], Chefe de Serviço da carreira médica de Saúde Pública, cujo currículo académico e profissional, que se anexa à presente deliberação, evidencia perfil adequado e demonstrativo da aptidão e da experiência profissional, formação e conhecimento organizacional necessários para o desempenho do cargo em que é nomeado.
 
 A presente deliberação produz efeitos a 20 de Outubro de 2011.
 
@@ -115,32 +117,6 @@ A presente deliberação produz efeitos a 20 de Outubro de 2011.
 
 Resumo curricular
 
-João Pedro Travassos de Carvalho Pimentel, nascido na freguesia e concelho de Arganil, em 21 de Junho de 1957. Casado, pai de duas filhas.
-
-Licenciado em Medicina pela Faculdade de Medicina da Universidade de Coimbra, tendo concluído o curso em 24 de Outubro de 1981. Inscrito na Ordem dos Médicos com o n.º 25506.
-
-Especialista em Saúde Pública desde 9 de Maio de 1989, pertencendo ao Colégio da Especialidade de Saúde Pública da Ordem dos Médicos desde 26 de Novembro de 1993.
-
-Autoridade Sanitária efectiva de Penalva do Castelo desde 20 de Junho de 1990 até 15 de Abril de 1993, altura em que é transferido para o Centro de Saúde de Carregal do Sal, onde tem exercido as mesmas funções, sendo nomeado Delegado de Saúde Concelhio em 01 de Agosto de 1994.
-
-Exerceu também as funções de Autoridade de Saúde Substituta do Distrito de Viseu, com nomeação em 13 de Julho de 1992.
-
-Foi coordenador concelhio das equipas de vacinação, saúde escolar, desabituação tabágica e prevenção e luta contra a tuberculose no Centro de Saúde de Carregal do Sal.
-
-Obteve o grau de Consultor da Carreira Médica de Saúde Pública em 22 de Julho de 1996, tendo sido nomeado chefe de serviço da carreira médica de saúde pública no Centro de Saúde da Lousã em 22 de Maio de 2005, na sequência de concurso de provimento.
-
-Participou em júris de concursos da Carreira Médica de Saúde Pública e foi orientador de um interno do Internato Complementar de Saúde Pública.
-
-Em 10 de Janeiro de 1994, foi nomeado Director do Centro de Saúde de Carregal do Sal, cargo que exerceu até 5 de Julho de 2005. Foi representante do Centro de Saúde de Carregal do Sal na estrutura concelhia do Rendimento Social de Inserção. Pertenceu igualmente à Comissão de Protecção e Acompanhamento de Jovens em Risco deste Concelho e ao Conselho Municipal de Educação.
-
-Por inerência de funções foi também membro da Direcção da Fundação José Nunes Martins, de Oliveira do Conde, tendo sido designado, pelo respectivo presidente, seu substituto legal.
-
-Em 6 de Junho de 2005, foi nomeado, por Despacho n.º 97/2005, do Ministro da Saúde, vogal do conselho de administração da Administração Regional de Saúde do Centro.
-
-Em 30 de Novembro de 2006, foi nomeado por [Despacho n.º 26201/2006](https://diariodarepublica.pt/dr/detalhe/despacho/26201-2006-1215093), do Primeiro-ministro e do Ministro da Saúde, Vice-Presidente do Conselho Directivo da Administração Regional de Saúde do Centro.
-
-Em 1 de Maio de 2007, foi nomeado por [Despacho n.º 16694/2007](https://diariodarepublica.pt/dr/detalhe/despacho/16694-2007-758705), do Primeiro-ministro e do Ministro da Saúde, Presidente do Conselho Directivo da Administração Regional de Saúde do Centro, I. P.
-
-Em 15 de Março de 2010, foi reconduzido por [Despacho n.º 9729/2010](https://diariodarepublica.pt/dr/detalhe/despacho/9729-2010-1172427), do Primeiro-Ministro e da Ministra da Saúde, Presidente do Conselho Directivo da Administração Regional de Saúde do Centro, I. P., cargo exercido até Outubro de 2011.
+[…]
 
 205374361

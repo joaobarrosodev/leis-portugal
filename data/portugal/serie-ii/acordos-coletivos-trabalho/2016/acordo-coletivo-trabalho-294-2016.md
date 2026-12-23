@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,13 +128,13 @@ Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregador
 
 Pela Entidade Empregadora Pública:
 
-Em suplência do Presidente da Junta de Freguesia de Alvalade, a vogal, Dra. Rosa Lourenço.
+Em suplência do Presidente da Junta de Freguesia de Alvalade, a vogal, Dra. [nome].
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Sr. Mário Henriques dos Santos, na qualidade de mandatário e Membro do Secretariado Nacional do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos- SINTAP.
+Sr. [nome], na qualidade de mandatário e Membro do Secretariado Nacional do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos- SINTAP.
 
-Sr. Tiago Miguel Borges Rocha, na qualidade de mandatário do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos- SINTAP.
+Sr. [nome], na qualidade de mandatário do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos- SINTAP.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -594,15 +596,15 @@ Pelo Empregador Público:
 
 Pela Freguesia de Alvalade:
 
-Rosa Maria Gomes Lourenço, vogal, em suplência do Presidente da Junta de Freguesia de Alvalade.
+[nome], vogal, em suplência do Presidente da Junta de Freguesia de Alvalade.
 
 Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP):
 
-Mário Henriques dos Santos, na qualidade de mandatário e Membro do Secretariado Nacional.
+[nome], na qualidade de mandatário e Membro do Secretariado Nacional.
 
-Tiago Miguel Borges Rocha, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Depositado em 14 de março de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 154/2016, a fls. 25, do Livro n.º 2.
 

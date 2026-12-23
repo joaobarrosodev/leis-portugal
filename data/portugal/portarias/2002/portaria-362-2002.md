@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:302954:por
 title: Portaria n.º 362/2002
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a António Pedro Lourinha Patronilho a zona de caça turística do Zambujal e
-  Mortais, englobando os prédios rústicos denominados «Herdades do Zambujal/Mortais, Aires, Telheiro e Tintureira», sitos
-  na freguesia de Vila Nova de Baronia, município de Alvito
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística do Zambujal e Mortais, englobando os prédios
+  rústicos denominados «Herdades do Zambujal/Mortais, Aires, Telheiro e Tintureira», sitos na freguesia de Vila Nova de Baronia,
+  município de Alvito
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -117,7 +117,7 @@ Ouvido o Conselho Cinegético Municipal do Alvito:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a António Pedro Lourinha Patronilho, entidade equiparada a pessoa colectiva com o n.º 807448672 e sede na Herdade do Zambujal, apartado 4, Vila Nova de Baronia, a zona de caça turística do Zambujal e Mortais (processo n.º 2808-DGF), englobando os prédios rústicos denominados «Herdades do Zambujal/Mortais, Aires, Telheiro e Tintureira», sitos na freguesia de Vila Nova de Baronia, município de Alvito, com uma área de 567,24 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística do Zambujal e Mortais (processo n.º 2808-DGF), englobando os prédios rústicos denominados «Herdades do Zambujal/Mortais, Aires, Telheiro e Tintureira», sitos na freguesia de Vila Nova de Baronia, município de Alvito, com uma área de 567,24 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A presente concessão mereceu por parte da Direcção-Geral do Turismo parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra no prazo de 12 meses a contar da data da notificação da aprovação do citado projecto e à verificação da conformidade da obra com o projecto aprovado.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1846,7 +1848,7 @@ LOCAL DA CONTRATUALIZAÇÃO DO SERVIÇO:
 
 Código Postal ___ Concelho ___
 
-Pelo presente contrato a Trofambiente EM - Sociedade Unipessoal Lda., obriga-se a prestar ao segundo outorgante os serviços de recolha, tratamento e deposição em aterro de resíduos urbanos, em conformidade com o disposto no Regulamento de Serviço de Gestão de Resíduos Urbanos, mediante o pagamento das tarifas de resíduos correspondentes, e referente ao processo acima indicado (ver condições gerais no ANEXO).
+Pelo presente contrato a Trofambiente EM - Sociedade [nome]., obriga-se a prestar ao segundo outorgante os serviços de recolha, tratamento e deposição em aterro de resíduos urbanos, em conformidade com o disposto no Regulamento de Serviço de Gestão de Resíduos Urbanos, mediante o pagamento das tarifas de resíduos correspondentes, e referente ao processo acima indicado (ver condições gerais no ANEXO).
 
 PERIODICIDADE DE RECOLHA: Trissemanal/diária (riscar o que não interessa)
 
@@ -1862,7 +1864,7 @@ TIPO DE UTILIZADOR/TARIFA/VALOR DIÁRIO:
 
 Observações ___
 
-Trofambiente EM - Sociedade Unipessoal Lda., ___ de ___ de ___
+Trofambiente EM - Sociedade [nome]., ___ de ___ de ___
 
 O Primeiro Outorgante
 
@@ -1896,7 +1898,7 @@ Condições contratuais da prestação de serviços de gestão de resíduos urba
 
 Entidade responsável pela gestão de resíduos urbanos
 
-A Trofambiente EM - Sociedade Unipessoal Lda. (adiante designada Trofambiente), é a entidade gestora para assegurar a prestação do serviço de gestão de resíduos urbanos no respetivo território, sendo ainda a Entidade Gestora responsável pela recolha de resíduos urbanos em toda a área do Município.
+A Trofambiente EM - Sociedade [nome]. (adiante designada Trofambiente), é a entidade gestora para assegurar a prestação do serviço de gestão de resíduos urbanos no respetivo território, sendo ainda a Entidade Gestora responsável pela recolha de resíduos urbanos em toda a área do Município.
 
 Objeto do contrato
 

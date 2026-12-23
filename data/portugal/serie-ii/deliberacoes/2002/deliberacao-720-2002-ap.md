@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 720/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 7 de Fevereiro de 2002:
 
-Maria José Esteves da Silva Alves, Maria da Graça Santos Saloio, Zélia Maria Pereira da Costa Pisoeiro, Teresa Maria da Costa Fernandes Manteigas e Maria João Sobral Silva, enfermeiras - autorizado o exercício de funções em regime de horário acrescido, de quarenta e duas horas semanais, a partir de 15 de Fevereiro de 2002, por três meses.
+[nome], [nome], [nome], [nome], enfermeiras - autorizado o exercício de funções em regime de horário acrescido, de quarenta e duas horas semanais, a partir de 15 de Fevereiro de 2002, por três meses.
 
 4 de Março de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

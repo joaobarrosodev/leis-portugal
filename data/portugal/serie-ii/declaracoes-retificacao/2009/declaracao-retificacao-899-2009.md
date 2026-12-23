@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2685268:por
 title: Declaração de Rectificação n.º 899/2009
 short_title: null
-summary: Considerar sem efeito o nome da mestra Susana Antas Fernandes Videira Branco, publicada no D.R. 2.ª série n.º 36
-  de 20 de Fevereiro de 2009, pág.7222
+summary: Considerar sem efeito o nome da mestra [nome], publicada no D.R. 2.ª série n.º 36 de 20 de Fevereiro de 2009, pág.7222
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 899/2009
 
-Por lapso foi incluído na listagem de dispensa de serviço docente para o ano escolar 2008/2009 e publicada no D.R. 2.ª série n.º 36 de 20 de Fevereiro de 2009, pág.7222, o nome da Mestra Susana Antas Fernandes Videira Branco, pelo que se solicita que seja considerada esta dispensa sem efeito.
+Por lapso foi incluído na listagem de dispensa de serviço docente para o ano escolar 2008/2009 e publicada no D.R. 2.ª série n.º 36 de 20 de Fevereiro de 2009, pág.7222, o nome da [nome], pelo que se solicita que seja considerada esta dispensa sem efeito.
 
 (Isento de fiscalização prévia do T.C.)
 

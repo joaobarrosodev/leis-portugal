@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -198,9 +200,9 @@ d) Carreira profissional - 10 %.
 
 2 - Os primeiros 30 candidatos são admitidos e os restantes ficam como suplentes para substituição de eventuais desistências.
 
-###### Artigo 8.º — Candidatos Erasmus
+###### Artigo 8.º — [nome]
 
-Os candidatos Erasmus são avaliados por um júri especialmente constituído para o efeito e aprovado pelo Conselho Científico da UAL.
+Os candidatos [nome] são avaliados por um júri especialmente constituído para o efeito e aprovado pelo Conselho Científico da UAL.
 
 ### Capítulo III — Desenvolvimento curricular
 

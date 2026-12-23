@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Os trabalhos a concurso serão expostos no Museu Nacional do Desporto em data a 
 
 De todos os materiais e trabalhos enviados poderá haver lugar a publicação, sendo pertença do Instituto do Desporto de Portugal, sem lugar a devolução.
 
-1.º prémio - viagem a Olímpia e Atenas.
+1.º prémio - viagem a [nome].
 
 IV - Júri. - O júri do Concurso Olimpismo Inovação terá a seguinte constituição:
 

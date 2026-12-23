@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1830428:por
 title: Portaria n.º 440/2013
 short_title: null
-summary: Promoção ao posto imediato do TCOR ENGAER Morgado
+summary: Promoção ao posto imediato do TCOR ENGAER [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais ENGAER
 
 Coronel:
 
-TCOR ENGAER Q 086020-E José Carlos da Silva Morgado - CFMTFA.
+TCOR ENGAER Q [número] [nome] - CFMTFA.
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAER 076441-J Paulo Manuel Veloso Gonçalves Guerra, ocorrida em 4 de fevereiro de 2013.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAER [número] [nome], ocorrida em 4 de fevereiro de 2013.
 
 Conta a antiguidade desde 4 de fevereiro de 2013.
 

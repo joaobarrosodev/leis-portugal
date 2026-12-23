@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Edital n.º 163/2003 (2.ª série) - AP. - Engenheiro José Agostinho Ribau Esteves, presidente da Câmara Municipal de Ílhavo:
 
-Torna público, nos termos da alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e para os efeitos do artigo 91.º do diploma legal atrás citado, que a Câmara Municipal de Ílhavo, na sua reunião de 11 de Dezembro findo, sancionada pela Assembleia Municipal, na sua terceira reunião realizada no dia 20 de Dezembro, do ano findo, da sessão ordinária do mês de Dezembro, aprovou por unanimidade, o Regulamento Interno do Cais dos Pescadores da Mota, Gafanha da Encarnação.
+Torna público, nos termos da alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e para os efeitos do artigo 91.º do diploma legal atrás citado, que a Câmara Municipal de Ílhavo, na sua reunião de 11 de Dezembro findo, sancionada pela Assembleia Municipal, na sua terceira reunião realizada no dia 20 de Dezembro, do ano findo, da sessão ordinária do mês de Dezembro, aprovou por unanimidade, o Regulamento Interno do Cais dos Pescadores [nome], Gafanha da Encarnação.
 
 Para constar se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares público do costume e publicados no Diário da República, 2.ª série, e num jornal local.
 
@@ -113,7 +115,7 @@ E eu, (Assinatura ilegível), chefe da Divisão de Administração Geral, em reg
 
 2 de Janeiro de 2003. - Pelo Presidente da Câmara, (Assinatura ilegível.)
 
-Regulamento Interno do Cais dos Pescadores da Mota - Gafanha da Encarnação
+Regulamento Interno do Cais dos Pescadores [nome] - Gafanha da Encarnação
 
 Preâmbulo
 
@@ -121,9 +123,9 @@ O presente Regulamento foi elaborado nos termos do disposto no artigo 240.º da 
 
 1.º
 
-1 - O presente Regulamento interno visa definir as normas de funcionamento do Cais dos Pescadores da Mota, na Gafanha da Encarnação (adiante designado abreviadamente apenas por Cais dos Pescadores), e deverá ser cumprido por todos os seus utilizadores e visitantes.
+1 - O presente Regulamento interno visa definir as normas de funcionamento do Cais dos Pescadores [nome], na Gafanha da Encarnação (adiante designado abreviadamente apenas por Cais dos Pescadores), e deverá ser cumprido por todos os seus utilizadores e visitantes.
 
-2 - Todas as instalações, equipamentos e meios que constituem o Cais dos Pescadores da Mota são propriedade da Câmara Municipal de Ílhavo (adiante também designada abreviadamente apenas por Câmara).
+2 - Todas as instalações, equipamentos e meios que constituem o Cais dos Pescadores [nome] são propriedade da Câmara Municipal de Ílhavo (adiante também designada abreviadamente apenas por Câmara).
 
 2.º
 
@@ -223,7 +225,7 @@ A Câmara Municipal fornece água e energia eléctrica (quando terminada a 2.ª 
 
 12.º
 
-Todos os utilizadores e visitantes do Cais dos Pescadores da Mota ficam obrigados às normas do presente Regulamento e ainda àquelas que posteriormente venham a ser fixadas pela Câmara Municipal de Ílhavo.
+Todos os utilizadores e visitantes do Cais dos Pescadores [nome] ficam obrigados às normas do presente Regulamento e ainda àquelas que posteriormente venham a ser fixadas pela Câmara Municipal de Ílhavo.
 
 13.º
 

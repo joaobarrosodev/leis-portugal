@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ a) Por altura do nascimento do bebé será feita a oferta do “kit novo leitor�
 
 b) Dos 2 aos 18 meses de idade a oferta dos livros será feita de acordo com o Programa Nacional de Vacinação, sendo oferecido um livro por cada toma da vacina, ou seja, um livro aos 2, 4, 6, 12 e 18 meses, respetivamente;
 
-c) Dos 2 aos 5 anos de idade a oferta dos livros será feita por altura do aniversário de cada criança, em parceria com a Biblioteca Lúcio Craveiro da Silva;
+c) Dos 2 aos 5 anos de idade a oferta dos livros será feita por altura do aniversário de cada criança, em parceria com a Biblioteca [nome];
 
 d) Dos 6 anos aos 17 anos de idade a oferta dos livros será feita a cada criança ou jovem por altura do seu aniversário, sendo os mesmos enviados diretamente para a sua morada.
 
@@ -213,7 +215,7 @@ d) Dos 6 anos aos 17 anos de idade a oferta dos livros será feita a cada crian�
 
 ###### Artigo 7.º — Parceiros
 
-São parceiros do Município neste projeto a Biblioteca Lúcio Craveiro da Silva, a Unidade Local de Saúde de Braga, os CTT, o Hospital Lusíadas de Braga, os Hospitais Trofa Saúde de Braga e a Universidade do Minho - Instituto de Educação.
+São parceiros do Município neste projeto a Biblioteca [nome], a Unidade Local de Saúde de Braga, os CTT, o Hospital Lusíadas de Braga, os Hospitais Trofa Saúde de Braga e a Universidade do Minho - Instituto de Educação.
 
 ###### Artigo 8.º — Falsas Declarações
 

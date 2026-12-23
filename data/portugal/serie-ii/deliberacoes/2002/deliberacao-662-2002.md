@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 662/2002
 
-Deliberação n.º 662/2002. - A empresa E. C. De Witt & Company Limited é titular da autorização de introdução no mercado (AIM) do medicamento Fleet Phospho-Sodad, solução oral, 542 mg/ml + 240 mg/ml, consubstanciada na autorização com o registo n.º 2643286, concedida em 7 de Maio de 1998.
+Deliberação n.º 662/2002. - A empresa E. C. De Witt & Company Limited é titular da autorização de introdução no mercado (AIM) do medicamento [nome], solução oral, 542 mg/ml + 240 mg/ml, consubstanciada na autorização com o registo n.º 2643286, concedida em 7 de Maio de 1998.
 
 As AIM dos medicamentos de uso humano têm uma validade de cinco anos, podendo ser renovadas por iguais períodos a pedido do seu titular pelo menos 90 dias antes do termo do autorização.
 

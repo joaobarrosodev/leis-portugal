@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 174/2003 (2.ª série)
 
-Declaração n.º 174/2003 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 05.08.13.00/01.03.PU, em 9 de Abril de 2003, o Plano de Urbanização do Núcleo de Desenvolvimento Turístico do Morgado da Lameira, na área de aptidão turística n.º 1 - Lameira, no município de Silves, ratificado pela [Resolução do Conselho de Ministros n.º 48/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/48-2003-233540), publicada no Diário da República, 1.ª série-B, n.º 75, de 29 de Março de 2003.
+Declaração n.º 174/2003 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 05.08.13.00/01.03.PU, em 9 de Abril de 2003, o Plano de Urbanização do Núcleo de Desenvolvimento Turístico do [nome], na área de aptidão turística n.º 1 - [nome], no município de Silves, ratificado pela [Resolução do Conselho de Ministros n.º 48/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/48-2003-233540), publicada no Diário da República, 1.ª série-B, n.º 75, de 29 de Março de 2003.
 
 15 de Abril de 2003. - O Director-Geral, João Biencard Cruz.

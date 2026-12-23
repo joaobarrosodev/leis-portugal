@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1506/2003 (2.ª série)
 
-Portaria n.º 1506/2003 (2.ª série). - Considerando que a licenciada Maria Helena Rito de Matos, técnica jurista principal da carreira técnica jurista do quadro de pessoal da Direcção-Geral dos Impostos, cessou, em 31 de Janeiro de 2003, o exercício de funções dirigentes no cargo de chefe da Divisão de Concepção e Administração da Direcção de Serviços do IRS e reúne os requisitos necessários para o acesso à categoria de técnico jurista assessor principal da referida carreira;
+Portaria n.º 1506/2003 (2.ª série). - Considerando que a licenciada [nome], técnica jurista principal da carreira técnica jurista do quadro de pessoal da Direcção-Geral dos Impostos, cessou, em 31 de Janeiro de 2003, o exercício de funções dirigentes no cargo de chefe da Divisão de Concepção e Administração da Direcção de Serviços do IRS e reúne os requisitos necessários para o acesso à categoria de técnico jurista assessor principal da referida carreira;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

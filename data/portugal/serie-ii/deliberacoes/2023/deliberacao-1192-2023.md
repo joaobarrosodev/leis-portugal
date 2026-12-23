@@ -33,7 +33,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:918950993:por#texto'
     detail: É revogada a [Deliberação n.º 1192/2023], de 30 de novembro de 2023, publicada no Diário da República, 2.ª série,
       n.º 232/2023, de 2023-11-30.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Delegação de Poderes
 
-Nos termos e ao abrigo do disposto nos artigos 44.º e segs. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na licenciada Ana Teresa Esteves, técnica superior da ERC, nomeada, interinamente, em regime de comissão de serviço como Coordenadora da Unidade da Transparência dos Media, com possibilidade de subdelegação, os poderes para a prática de todos os atos necessários à aplicação da [Lei n.º 78/2015](https://diariodarepublica.pt/dr/detalhe/lei/78-2015-69889523), de 29 de julho, que regula a promoção da transparência da titularidade, da gestão e dos meios de financiamento das entidades que prosseguem atividades de comunicação social, e do [Regulamento n.º 348/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/348-2016-74019732), de 1 de abril, que estabelece as regras sobre a transparência dos principais meios de financiamento e sobre o relatório anual de governo societário das entidades que prosseguem atividades de comunicação social, nomeadamente, os necessários à receção e verificação da conformidade das comunicações ali previstas, bem como às notificações nesse âmbito necessárias.
+Nos termos e ao abrigo do disposto nos artigos 44.º e segs. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na licenciada [nome], técnica superior da ERC, nomeada, interinamente, em regime de comissão de serviço como Coordenadora da Unidade da Transparência dos Media, com possibilidade de subdelegação, os poderes para a prática de todos os atos necessários à aplicação da [Lei n.º 78/2015](https://diariodarepublica.pt/dr/detalhe/lei/78-2015-69889523), de 29 de julho, que regula a promoção da transparência da titularidade, da gestão e dos meios de financiamento das entidades que prosseguem atividades de comunicação social, e do [Regulamento n.º 348/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/348-2016-74019732), de 1 de abril, que estabelece as regras sobre a transparência dos principais meios de financiamento e sobre o relatório anual de governo societário das entidades que prosseguem atividades de comunicação social, nomeadamente, os necessários à receção e verificação da conformidade das comunicações ali previstas, bem como às notificações nesse âmbito necessárias.
 
 A presente deliberação produz efeitos a partir desta data.
 

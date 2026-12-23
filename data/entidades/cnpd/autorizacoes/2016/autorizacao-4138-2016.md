@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:90206
 title: Autorização da CNPD n.º 4138/2016
 short_title: null
-summary: David Gabriel Fialho Penas — Estudos clínicos observacionais (não intervent) - "Abordagem da intimidade e sexualidade
-  em cuidados paliativos"…
+summary: '[nome] — Estudos clínicos observacionais (não intervent) - "Abordagem da intimidade e sexualidade em cuidados paliativos"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: David Gabriel Fialho Penas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º Y138 12016
 I. Pedido
-David Gabriel Fialho Penas notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo designado "Abordagem da Intimidade e Sexualidade em Cuidados Paliativos".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo designado "Abordagem da Intimidade e Sexualidade em Cuidados Paliativos".
 O estudo tem como objetivo compreender quais as preferências dos doentes em cuidados paliativos relativamente ao modo de abordagem da intimidade e sexualidade pelos profissionais de saúde.
 Os participantes serão os doentes seguidos em regime de ambulatório de Medicina
 Paliativa do Hospital Pedro Hispano, convidados a participar pelo seu próprio médico assistente que solicitará a assinatura de declaração de consentimento informado e os referenciara para o investigador responsavel.
@@ -120,7 +119,7 @@ O acesso aos dados identificados dos participantes deve ser feito no estrito cum
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea a) da LPDP), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e não é excessiva.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: David Gabriel Fialho Penas;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo designado "Abordagem da Intimidade e Sexualidade em Cuidados
 Paliativos";
 Rua de São Bento, 148-3° • 1200-821 LISBOA

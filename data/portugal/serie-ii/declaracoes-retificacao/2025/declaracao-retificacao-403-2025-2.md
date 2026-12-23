@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Alteração de ciclo de estudos
 
-Mestrado em Gestão da Floresta e dos Recursos Naturais no Mediterrâneo (Erasmus Mundus)
+Mestrado em Gestão da Floresta e dos Recursos Naturais no Mediterrâneo ([nome])
 
-Por ter sido publicado com inexatidão o Despacho n.º 1867/2025, no Diário da República, 2.ª série, n.º 28, de 10 de fevereiro de 2025, referente à alteração do mestrado em Gestão da Floresta e dos Recursos Naturais no Mediterrâneo (Erasmus Mundus) do Instituto Superior de Agronomia da Universidade de Lisboa e da Faculdade de Economia e Gestão da Universidade Católica Portuguesa, retifica-se o artigo 2.º:
+Por ter sido publicado com inexatidão o Despacho n.º 1867/2025, no Diário da República, 2.ª série, n.º 28, de 10 de fevereiro de 2025, referente à alteração do mestrado em Gestão da Floresta e dos Recursos Naturais no Mediterrâneo ([nome]) do Instituto Superior de Agronomia da Universidade de Lisboa e da Faculdade de Economia e Gestão da Universidade Católica Portuguesa, retifica-se o artigo 2.º:
 
 Onde se lê:
 

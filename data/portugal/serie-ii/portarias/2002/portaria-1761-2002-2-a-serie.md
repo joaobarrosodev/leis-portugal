@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1761/2002 (2.ª série)
 
-Portaria n.º 1761/2002 (2.ª série). - Louvo o coronel do Serviço de Administração Militar (NIM 36607062) Eurico Rodrigues Longo pela forma excepcionalmente competente, entusiasta, eficiente e eficaz como desde Outubro de 1997 tem desempenhado as funções de director do Centro de Apoio Social do Porto (CAS-PORTO), como unidade operacional, que é, do Instituto de Acção Social das Forças Armadas (IASFA).
+Portaria n.º 1761/2002 (2.ª série). - Louvo o coronel do Serviço de Administração Militar (NIM [número]) [nome] pela forma excepcionalmente competente, entusiasta, eficiente e eficaz como desde Outubro de 1997 tem desempenhado as funções de director do Centro de Apoio Social do Porto (CAS-PORTO), como unidade operacional, que é, do Instituto de Acção Social das Forças Armadas (IASFA).
 
 Assumiu as suas funções num período de transição e de estudos e projectos para instalar o IASFA no Porto. As mudanças de instalações, as adaptações e as constantes alterações de rumo e de decisões marcaram o exercício das suas funções, revelando serenidade, espírito prático, invulgar capacidade de análise de situações complexas, extraordinário discernimento, aliados a notáveis bom senso e ponderação, de onde resultaram decisões adequadas e oportunas, em situações por vezes delicadas e que muito contribuíram para a conclusão das novas instalações do CAS-PORTO, IASFA.
 
@@ -92,10 +94,10 @@ Dotado de grande espírito de iniciativa, notável capacidade de trabalho, inexc
 
 A estas notáveis qualidades, o coronel Longo alia os importantes atributos morais e dotes de carácter, integridade e coragem moral, os quais assumiu em diversas circunstâncias da sua vida militar, paralelamente com o cumprimento integral e totalmente empenhado das decisões que foram tomadas, tendo-se constituído como um importante e valioso colaborador do conselho de direcção do IASFA.
 
-Quando são inauguradas as instalações do CAS-PORTO o coronel Rodrigues Longo, com os seus trabalho e querer, coloca mais um marco na sua carreira militar e faz jus a que seja reconhecido publicamente o seu prestígio pessoal e profissional, o seu espírito de missão e de servir, a dignidade das suas atitudes sempre presentes no seu dia a dia como cidadão e como militar. Portanto, considerando-se da mais alta responsabilidade as funções que desempenhou, classificam-se como extraordinários, relevantes e distintos os serviços por si prestados e que dos mesmos resultaram honra e lustre para o IASFA, para o ramo a que pertence, o Exército, e para as Forças Armadas.
+Quando são inauguradas as instalações do CAS-PORTO o coronel [nome], com os seus trabalho e querer, coloca mais um marco na sua carreira militar e faz jus a que seja reconhecido publicamente o seu prestígio pessoal e profissional, o seu espírito de missão e de servir, a dignidade das suas atitudes sempre presentes no seu dia a dia como cidadão e como militar. Portanto, considerando-se da mais alta responsabilidade as funções que desempenhou, classificam-se como extraordinários, relevantes e distintos os serviços por si prestados e que dos mesmos resultaram honra e lustre para o IASFA, para o ramo a que pertence, o Exército, e para as Forças Armadas.
 
 Assim:
 
-Manda o Governo, pelo Ministro de Estado e da Defesa Nacional, condecorar com a medalha de prata de serviços distintos, por ter sido considerado ao abrigo do artigo 21.º e da alínea a) do artigo 25.º, com referência ao n.º 3 do artigo 67.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, de 20 de Dezembro de 1971, o coronel do Serviço de Administração Militar (NIM 36607062) Eurico Rodrigues Longo.
+Manda o Governo, pelo Ministro de Estado e da Defesa Nacional, condecorar com a medalha de prata de serviços distintos, por ter sido considerado ao abrigo do artigo 21.º e da alínea a) do artigo 25.º, com referência ao n.º 3 do artigo 67.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, de 20 de Dezembro de 1971, o coronel do Serviço de Administração Militar (NIM [número]) [nome].
 
 12 de Novembro de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

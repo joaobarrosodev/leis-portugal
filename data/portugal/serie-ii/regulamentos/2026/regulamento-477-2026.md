@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Preâmbulo
 
 A realidade económica e social da ilha exige o desenvolvimento de iniciativas públicas de apoio e promoção das micro e médias empresas locais, através de infraestruturas de acolhimento empresarial capazes de contribuir para o aumento da dinâmica empreendedora, com tradução prática no aumento de criação de empresas, em setores económicos diferenciados, promovendo assim o aumento do emprego.
 
-O investimento na criação da Incubadora de Empresas do Corvo tem como objetivo prioritário dotar o Município de uma infraestrutura capaz de desenvolver e revitalizar o ambiente económico e empreendedor local.
+O investimento na criação da Incubadora de Empresas [nome] tem como objetivo prioritário dotar o Município de uma infraestrutura capaz de desenvolver e revitalizar o ambiente económico e empreendedor local.
 
 A Incubadora consubstancia uma aposta estratégica na promoção do empreendedorismo local, através da disponibilização de uma oferta qualificada de serviços de incubação e aceleração empresarial, prevendo-se nesse sentido fomentar a criação de novos negócios, suportados numa rede capacitada.
 
@@ -154,7 +156,7 @@ O projeto da Incubadora do Corvo tem aplicação em todo o concelho do Corvo.
 
 ###### Artigo 4.º — Entidade Gestora e Coordenador
 
-1 - A Entidade Gestora da Incubadora do Corvo é a Câmara Municipal do Corvo, através dos serviços municipais a que estejam afetas as suas competências relativas ao desenvolvimento económico.
+1 - A Entidade Gestora da Incubadora [nome] é a Câmara Municipal do Corvo, através dos serviços municipais a que estejam afetas as suas competências relativas ao desenvolvimento económico.
 
 2 - A Incubadora do Corvo integra um coordenador, sendo este nomeado por despacho do Presidente da Câmara Municipal ou Vereador com competência delegada.
 
@@ -282,7 +284,7 @@ b) Cópia da Certidão de Registo Comercial.
 
 3 - Tratando-se de candidatura a espaço de ocupação temporária, estas deverão fazer-se acompanhar da seguinte documentação:
 
-a) Formulário de Inscrição a fornecer pela Entidade Gestora (Anexo I - Digital Nomad - Corvo Island)
+a) Formulário de Inscrição a fornecer pela Entidade Gestora (Anexo I - Digital Nomad - [nome])
 
 b) Cópia do Documento de Identificação Civil (Cartão de Cidadão ou Título de Residência);
 
@@ -332,7 +334,7 @@ b) Caso ainda se verifique empate entre candidaturas, o Júri envia a ordenaçã
 
 1 - Na apreciação das candidaturas, serão analisados pela Equipa de Gestão os seguintes critérios de seleção:
 
-a) Preenchimento do Formulário Digital Nomad - Corvo Island (Anexo I);
+a) Preenchimento do Formulário Digital Nomad - [nome] (Anexo I);
 
 b) Relevância Estratégica do negócio para o desenvolvimento do Concelho;
 
@@ -422,7 +424,7 @@ Os órgãos competentes, nos termos da Lei das Competências das Autarquias Loca
 
 O presente regulamento entra em vigor após a sua publicação no Diário da República.
 
-## ANEXO I — Digital Nomad - Corvo Island
+## ANEXO I — Digital Nomad - [nome]
 
 1 - Informações Pessoais (Personal Information)
 
@@ -447,7 +449,7 @@ O presente regulamento entra em vigor após a sua publicação no Diário da Rep
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1110001913/1110002132.png) |
 | --- |
 
-5 - Documentos Anexos (Required Attachments)
+5 - Documentos Anexos ([nome])
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1110001913/1110002133.png) |
 | --- |

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1053,6 +1055,6 @@ O presente Regulamento entra em vigor no dia seguinte à sua publicação nos te
 
 Identificação do diretor clínico:
 
-Dr. António Jorge Santos Silva, Médico Hidrologista, portador da cédula profissional n.º 25108.
+Dr. [nome], Médico Hidrologista, portador da cédula profissional n.º [número].
 
 319003623

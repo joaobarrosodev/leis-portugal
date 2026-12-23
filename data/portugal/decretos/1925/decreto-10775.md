@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10775-1925-219898
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10775-1925-219898
+  content_url: https://files.diariodarepublica.pt/1s/1925/05/10900/05480548.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:30:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 690da3d0894fa55d7d0b9f717b494db435356745bff5a48eab1ec58f1ad3aca5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:30:55Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10775
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/10900/05480548.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/10900/05480548.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos e nos termos do artigo 104.º da lei de 20 de Abril de 1911: hei por bem decretar que à Câmara Municipal do concelho de Almada, distrito de Lisboa, seja definitivamente cedido o edifício da antiga capela de Nossa Senhora Mãe de Deus e dos Homens, sito no lugar do Pragal, da freguesia de Santiago, do referido concelho, para ser adaptado à instalação de uma escola de ensino primário geral. A entidade cessionária obriga-se a pagar à Comissão Central de Execução da Lei da Separação, logo após a publicação dêste decreto, para os efeitos do citado artigo 104.º, a quantia de 5003, como indemnização. Se, porém, a cessionária der ao prédio destino di. ferente do indicado, não iniciar e concluir as obras de adaptação do edifício a casa de escola dentro de um é dois anos respectivamente, a contar desta data, ou não satisfizer a indemnização estipulada no prazo marcado, será o presente decreto declarado sem efeito, revertendo o prédio à posse do Estado, sem que a Câmara Municipal fique com direito a qualquer indemnização ou restituição. .
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 19 de Maio de 1925. — MANUEL TEIXEIRA GOMES — Adolfo Augusto de Oliveira Coutinho.

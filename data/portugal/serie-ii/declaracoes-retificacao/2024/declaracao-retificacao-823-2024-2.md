@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Relativamente ao Despacho n.º 8679/2024, publicado no Diário da República, 2.ª série, n.º 148, de 1 de agosto de 2024, procede-se à seguinte retificação:
 
-No sumário e no texto do despacho, onde se lê "Marta Isabel Lourenço Amado" deve ler-se "Marta Isabel Lourenço Pereira Amado".
+No sumário e no texto do despacho, onde se lê "[nome]" deve ler-se "[nome]".
 
 25 de setembro de 2024. - O Secretário-Geral do Tribunal Constitucional, Victor Mendes.
 

@@ -50,7 +50,7 @@ pdf = [
 # Protótipo de RAG (rag/): radical Snowball, reranker e embeddings locais, as IAs (Claude, OpenAI, Gemini) e o cofre da chave
 rag = [
   "fastembed>=0.9",
-  "anthropic>=0.70",
+  "anthropic>=2.24",
   "openai>=3.40",
   "google-genai>=1.0",
   "keyring>=25"

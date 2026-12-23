@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:127727333:por
-title: Edital n.º 8-M/2020
+title: Edital n.º 8-M/[número]
 short_title: null
 summary: Abertura de concurso documental interno para preenchimento, na modalidade de contrato de trabalho em funções públicas
   por tempo indeterminado, de um posto de trabalho na categoria de professor associado para a área científica disciplinar
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
   errors: []
 ---
 
-# Edital n.º 8-M/2020
+# Edital n.º 8-M/[número]
 
 Abertura de concurso documental interno para preenchimento, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, de um posto de trabalho na categoria de professor associado para a área científica disciplinar de Psicologia, subárea de Psicologia Social (FCSH/CINT/PASS/008/2019/DLLC).
 
@@ -228,15 +230,15 @@ Presidente: Reitor da Universidade dos Açores, Professor Doutor João Luís Roq
 
 Vogais:
 
-Doutor Félix Fernando Monteiro Neto, Professor Catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade do Porto;
 
-Doutor Jorge Manuel Vala Salvador, Professor Catedrático Aposentado do ISCTE-IUL e Investigador Emérito do Instituto de Ciências Sociais da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático Aposentado do ISCTE-IUL e Investigador Emérito do Instituto de Ciências Sociais da Universidade de Lisboa;
 
-Doutor Manuel Joaquim da Silva Loureiro, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior;
 
-Doutora Maria Luísa Soares Almeida Pedroso de Lima, Professora Catedrática da Escola de Ciências Sociais e Humanas do ISCTE-IUL;
+Doutora [nome], Professora Catedrática da Escola de Ciências Sociais e Humanas do ISCTE-IUL;
 
-Doutora Maria Teresa Pires de Medeiros, Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade dos Açores.
+Doutora [nome], Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade dos Açores.
 
 5.2 - As competências do júri, assim como o respetivo apoio de secretariado, funcionamento, tipo de reuniões e prazos para o proferimento de decisões respeitam o disposto nos artigos 9.º a 14.º do RRPD.
 

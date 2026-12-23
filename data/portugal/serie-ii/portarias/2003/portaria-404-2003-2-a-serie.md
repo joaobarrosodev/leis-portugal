@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Portaria n.º 404/2003 (2.ª série)
 
-Portaria n.º 404/2003 (2.ª série). - Considerando que a estagiária de investigação de nomeação definitiva, pertencente ao quadro de pessoal do ex-Instituto Nacional de Investigação Agrícola e Extensão Rural, afecta ao Centro Nacional de Protecção da Produção Agrícola, Maria da Conceição Lemos Viana Boavida, na situação de licença sem vencimento para prestar serviço em organismos internacionais, desde 19 de Março de 1986, foi autorizada a regressar à actividade por ter terminado a sua colaboração com o Institut International d'Agriculture Tropicale;
+Portaria n.º 404/2003 (2.ª série). - Considerando que a estagiária de investigação de nomeação definitiva, pertencente ao quadro de pessoal do ex-Instituto Nacional de Investigação Agrícola e Extensão Rural, afecta ao Centro Nacional de Protecção da Produção Agrícola, [nome], na situação de licença sem vencimento para prestar serviço em organismos internacionais, desde 19 de Março de 1986, foi autorizada a regressar à actividade por ter terminado a sua colaboração com o Institut International d'Agriculture Tropicale;
 
 Considerando que as actividades e competências do ex-Centro Nacional de Protecção da Produção Agrícola estão presentemente cometidas à Direcção-Geral de Protecção das Culturas;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +87,13 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 24-11-2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, as Alferes a seguir mencionadas:
 
-- ALF RC NIM 01474496 Rute Miriam Soares dos Santos - CPAE;
+- ALF RC NIM [número] [nome] - CPAE;
 
-- ALF RC NIM 06405894 Cláudia Alexandra Lopes Simões Paiva - CPAE;
+- ALF RC NIM [número] [nome] - CPAE;
 
-- ALF RC NIM 17904896 Ana Isabel da Conceição Azevedo Oliveira - UnAp/Cmd Pess;
+- ALF RC NIM [número] [nome] - UnAp/Cmd Pess;
 
-- ALF RC NIM 03372296 Diana Pinto Quintela - UnAp/Cmd Pess.
+- ALF RC NIM [número] [nome] - UnAp/Cmd Pess.
 
 Por subdelegação do Exmo. Major General DARH, após subdelegação do Exmo. Tenente General AGE, por delegação de S. Exa. o General CEME.
 

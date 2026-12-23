@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 184/2022
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 3673/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3673-2022-179502517), publicado no Diário da República, 2.ª série, n.º 37, de 22 de fevereiro de 2022, a p. 100, relativo à conclusão, com sucesso, do período experimental de vínculo na categoria e carreira de técnico superior, após procedimento de recrutamento centralizado de trabalhadores, aberto em 2019, para constituição de reservas de recrutamento para a carreira geral de técnico superior, retifica-se que onde se lê «Hugo Filipe Neto de Sousa» deve ler-se «Luís Filipe Neto de Sousa».
+Por ter saído com inexatidão o [Aviso (extrato) n.º 3673/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3673-2022-179502517), publicado no Diário da República, 2.ª série, n.º 37, de 22 de fevereiro de 2022, a p. 100, relativo à conclusão, com sucesso, do período experimental de vínculo na categoria e carreira de técnico superior, após procedimento de recrutamento centralizado de trabalhadores, aberto em 2019, para constituição de reservas de recrutamento para a carreira geral de técnico superior, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 22 de fevereiro de 2022. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

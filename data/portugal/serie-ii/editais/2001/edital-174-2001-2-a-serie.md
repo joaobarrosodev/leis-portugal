@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 174/2001 (2.ª série)
 
-Edital n.º 174/2001 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 1 de Março de 2001, é dada sem efeito a suspensão da Dr.ª Maria Alice Trindade Rocha, publicada no Diário da República, 2.ª série, n.º 47, de 24 de Fevereiro de 2001, edital n.º 130/2001, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 174/2001 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 1 de Março de 2001, é dada sem efeito a suspensão da Dr.ª [nome], publicada no Diário da República, 2.ª série, n.º 47, de 24 de Fevereiro de 2001, edital n.º 130/2001, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 5 de Março de 2001. - O Bastonário, António Pires de Lima.

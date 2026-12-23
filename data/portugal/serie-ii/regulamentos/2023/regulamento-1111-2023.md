@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,11 +192,11 @@ O Cartão Jovem Municipal é válido pelo período de um ano contado a partir do
 
 1 - O uso do Cartão Jovem Municipal concede as seguintes vantagens:
 
-a) Desconto de 25 % das taxas de utilização de equipamentos, designadamente, o Campo de Futebol Municipal, Campo de Ténis Municipal, o Campo de Padel Ténis, Piscina Municipal, Escola Fixa de Trânsito, Cowork da Invest Arruda bem como em eventos ou atividades socioculturais, recreativas e desportivas promovidas pela Câmara Municipal assim como das taxas pela ocupação do espaço da via pública durante os eventos por si promovidos.
+a) Desconto de 25 % das taxas de utilização de equipamentos, designadamente, o Campo de Futebol Municipal, Campo de Ténis Municipal, o Campo de Padel Ténis, Piscina Municipal, Escola Fixa de Trânsito, Cowork da [nome] bem como em eventos ou atividades socioculturais, recreativas e desportivas promovidas pela Câmara Municipal assim como das taxas pela ocupação do espaço da via pública durante os eventos por si promovidos.
 
 b) Descontos na aquisição de produtos comercializados ou em serviços prestados por empresas e instituições, que adiram ao Protocolo de colaboração a ser celebrado com o Município de Arruda dos Vinhos.
 
-c) Acesso a fotocópias extra no plafond da Biblioteca Irene Lisboa.
+c) Acesso a fotocópias extra no plafond da Biblioteca [nome].
 
 d) Descontos de 25 % na aquisição de pin's e materiais de promoção da imagem do Município de Arruda dos Vinhos e que sejam utilizados para a ornamentação de trajes estudantis ou para fins académicos.
 

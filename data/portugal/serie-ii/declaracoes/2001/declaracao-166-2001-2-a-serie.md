@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 166/2001 (2.ª série):
 
-Isménia Gonçalves da Costa Leite da Silva - declara-se que em 31 de Março de 2001 foi, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a sua nomeação como auxiliar de segurança, em comissão de serviço, do Tribunal da Comarca da Maia. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - declara-se que em 31 de Março de 2001 foi, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a sua nomeação como auxiliar de segurança, em comissão de serviço, do Tribunal da Comarca da Maia. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Maio de 2001. - A Directora de Serviços, Helena Almeida.

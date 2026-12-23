@@ -44,7 +44,7 @@ Com pesquisa por referência, BM25 e um reranker multilingue local, o artigo cer
    - **Códigos republicados**: um artigo de um diploma com `republished_by` "texto em vigor" troca-se pelo mesmo artigo no consolidado (o artigo 78.º-B do Código do IRS vem da Lei 82-E/2014, não do DL 442-A/88).
    - **Reranker** opcional (`modelos.py`): um cross-encoder multilingue (BAAI/bge-reranker-v2-m3, int8, local em CPU) reordena os 30 primeiros candidatos (os primeiros 1.200 caracteres de cada): primeiro os do diploma ou código citado, depois os do resto do acervo. Também há embeddings (paraphrase-multilingual-MiniLM-L12-v2) para reordenar; indexar o acervo inteiro com embeddings levaria ~5 h neste CPU e ficou de fora.
 3. **Resposta** (`resposta.py`).
-   - Com `ANTHROPIC_API_KEY` e o pacote `anthropic`, o LLM (`claude-opus-5-5`, ou `RAG_MODELO`) responde só a partir dos 8 primeiros artigos e cita-os; sem citação de um artigo dado, a resposta é "não sei". **Não foi testado** (não havia chave).
+   - Com `ANTHROPIC_API_KEY` e o pacote `anthropic`, o LLM (`claude-opus-5-6`, ou `RAG_MODELO`) responde só a partir dos 8 primeiros artigos e cita-os; sem citação de um artigo dado, a resposta é "não sei". **Não foi testado** (não havia chave).
    - Sem chave, a resposta é o primeiro artigo, com os avisos.
    - Os avisos vêm sempre da pesquisa: "Diploma revogado por X (data)", "Texto original; alterado por X, Y e mais N, sem versão consolidada no acervo", "Redação em vigor de A a B, não a atual", "Artigo revogado", "Vigência do diploma desconhecida" e "Texto em vigor do diploma republicado (…), no consolidado de …".
    - "Não sei" quando a pergunta cita um diploma que não está no acervo, quando pergunta por um ano futuro, quando não há artigos ou quando o reranker dá ao melhor artigo menos do que um limiar.
@@ -69,7 +69,7 @@ PYTHONPATH=src python -m rag.avaliar --nome bm25 --sem-llm
 PYTHONPATH=src python -m rag.avaliar --nome cruzado --reranker cruzado --sem-llm
 ```
 
-A IA que escreve a resposta e reescreve a pergunta escolhe-se em `rag/provedores.py`: Claude (por omissão, `claude-opus-5-5`, **o único medido**), OpenAI ou Gemini (`RAG_PROVEDOR`, `RAG_MODELO` e a chave de cada uma). As instruções, o formato JSON e o modo estrito são os mesmos para as três; com outra IA ou modelo, cada resposta diz que a qualidade não foi medida. A página (`./perguntar --web`, `rag/web.py`) e a aplicação para Mac e Windows (`app/`) usam o mesmo caminho.
+A IA que escreve a resposta e reescreve a pergunta escolhe-se em `rag/provedores.py`: Claude (**o único medido**; por omissão, `claude-opus-5-6` desde 23/12/2026, antes `claude-opus-5-5`), OpenAI ou Gemini (`RAG_PROVEDOR`, `RAG_MODELO` e a chave de cada uma). As instruções, o formato JSON e o modo estrito são os mesmos para as três; com outra IA ou modelo, cada resposta diz que a qualidade não foi medida. A página (`./perguntar --web`, `rag/web.py`) e a aplicação para Mac e Windows (`app/`) usam o mesmo caminho.
 
 Para fazer perguntas uma a uma (por exemplo, para alguém testar), na raiz do repositório:
 
@@ -934,6 +934,46 @@ Pergunta a pergunta:
 **Decisão: fica 8.** A regra combinada era mudar para 16 só se as reais não piorassem mais do que 1 em 100. Pioraram 2 (de 2 para 4 não certas), e a fiabilidade baixa de 98% para 96%. A diferença está dentro do que uma corrida só pode dar, mas o número que se mediu não passa a regra. Ganha-se nas compostas (+7 certas) e perde-se fiabilidade nas reais, com o dobro do custo por pergunta.
 
 
+## Respostas escritas com o Opus 5.6, contra o Opus 5.5 (23/12/2026)
+
+120 das 514 perguntas do `teste-reescrito` que chegam ao LLM (12 dos 52 lotes, ao acaso, semente 56). O 5.6 viu os mesmos 8 artigos e as mesmas instruções que o 5.5 em novembro, em sessões que só leram os seus lotes. As duas respostas a cada pergunta foram julgadas de novo, sem se saber de quem eram e por ordem baralhada, por três juízes (dois rigorosos e um cético). Certa só se os três a dão como correta e fundamentada. Resumo em `rag/resultados/opus56-120.json`.
+
+| Tipo | n | 5.5: certas / não certas / «não sei» | 5.6: certas / não certas / «não sei» |
+|---|--:|--:|--:|
+| Reais | 60 | 50 / 5 / 5 | 49 / 4 / 7 |
+| Compostas | 20 | 14 / 2 / 4 | 15 / 0 / 5 |
+| Premissa errada | 10 | 10 / 0 / 0 | 10 / 0 / 0 |
+| Texto alterado | 20 | 0 / 0 / 20 | 0 / 0 / 20 |
+| **Total com fonte** | **110** | **74 / 7 / 29** | **74 / 4 / 32** |
+| Sem resposta (respondidas) | 10 | 1 | 0 |
+
+- **O 5.6 não ficou pior:** as mesmas 74 certas, com 4 ganhos e 4 perdas, e 4 não certas em vez de 7. Quando responde, acerta em 74 de 78 (95 %, limite inferior 88 %); o 5.5, em 74 de 81 (91 %, limite inferior 83 %). Diferenças deste tamanho cabem no ruído de uma corrida.
+- **Diz mais vezes que falta uma norma:** em 5 das reais, contra nenhuma do 5.5, e o modo estrito transforma isso em «não sei». Duas dessas (real-002 e real-302) eram certas no 5.5.
+- **Ressalvas:** uma corrida só; os juízes são o próprio Opus 5.6 e viram as duas respostas lado a lado; ninguém da área do direito reviu; foi feito com sessões e não pela API, por isso o esforço pode não ser o da aplicação; os números não se comparam com os de novembro, que tiveram outros juízes. As perguntas de texto alterado não separam os modelos, porque com os artigos de novembro o modo estrito recusa todas.
+- **Decisão (João, 23/12):** o 5.6 passa a ser o modelo por omissão da aplicação. Os resultados publicados continuam a ser os do 5.5, com esse nome.
+- **Consumo:** cerca de 3,3 milhões de tokens em 18 sessões (6 a responder, 12 a julgar).
+
+## Respostas escritas com o Fable 5.2, contra o Opus 5.6 e o Opus 5.5 (23/12/2026)
+
+As mesmas 120 perguntas da comparação entre o 5.6 e o 5.5, com os mesmos 8 artigos e as mesmas instruções. O Fable 5.2 respondeu em 6 sessões que só leram os seus lotes. As respostas dos três modelos foram julgadas todas de novo, lado a lado, sem se saber de quem eram e por ordem baralhada, por três juízes (dois rigorosos e um cético, Opus 5.6). Certa só se os três a dão como correta e fundamentada. Resumo em `rag/resultados/fable52-120.json`.
+
+| Tipo | n | Opus 5.5: certas / não certas / «não sei» | Opus 5.6 | Fable 5.2 |
+|---|--:|--:|--:|--:|
+| Reais | 60 | 48 / 7 / 5 | 49 / 4 / 7 | 46 / 6 / 8 |
+| Compostas | 20 | 15 / 1 / 4 | 15 / 0 / 5 | 15 / 0 / 5 |
+| Premissa errada | 10 | 10 / 0 / 0 | 10 / 0 / 0 | 9 / 1 / 0 |
+| Texto alterado | 20 | 0 / 0 / 20 | 0 / 0 / 20 | 0 / 0 / 20 |
+| **Total com fonte** | **110** | **73 / 8 / 29** | **74 / 4 / 32** | **70 / 7 / 33** |
+| Sem resposta (respondidas) | 10 | 1 | 0 | 0 |
+
+- **O Fable 5.2 não foi melhor.** Contra o 5.6, não ganhou nenhuma pergunta e perdeu 4 (pre-029, real-011, real-249, real-257). Contra o 5.5, ganhou 4 e perdeu 7.
+- **Quando responde, acerta** em 70 de 77 (91 %, limite inferior 82 %); o 5.6, em 74 de 78 (95 %, 88 %); o 5.5, em 73 de 81 (90 %, 82 %). Diferenças deste tamanho cabem no ruído de uma corrida.
+- **Uma das 4 perdas é de pormenor:** em real-257 o conteúdo está certo, mas diz «Código Penal», nome que não aparece nos artigos vistos.
+- **Custo:** o Fable 5.2 custa o dobro por token (8 e 40 dólares por milhão, contra 4 e 20 do Opus 5.6).
+- **Os juízes variam pouco:** das 159 respostas do 5.5 e do 5.6 já julgadas na ronda anterior, 7 mudaram de resultado. Por isso o 5.5 tem aqui 73 certas e lá 74.
+- **Ressalvas:** uma corrida só; juízes do mesmo modelo que uma das partes (Opus 5.6), que viram as três respostas lado a lado; ninguém da área do direito reviu; foi feito com sessões e não pela API, por isso o esforço pode não ser o da aplicação; o texto do pedido às sessões foi reescrito, porque o da ronda anterior não ficou guardado; desta vez os juízes viram a data de referência, o que não acontecia na ronda anterior.
+- **Consumo:** cerca de 3,2 milhões de tokens em 18 sessões (6 a responder, 12 a julgar).
+
 ## Candidatos ao reranker e pesquisa semântica (19/11/2026)
 
 As 1.298 perguntas no índice de 17/11, com `--reranker cruzado --limiar 3`, sem LLM. Resumos em `rag/resultados/max15-1711.json`, `max30-1711.json`, `max50-1711.json`, `sem1711-com.json` e `sem1711-sem.json`.
@@ -1388,7 +1428,7 @@ Protótipo do uso sem instalar **sem servidor nosso** (`rag/navegador/estatico/`
 Nas compostas, o «em 1.º» não se aplica (são vários artigos); conta-se se todos estão nos 10 primeiros. Os agentes abriram em média 3,2 páginas por pergunta. Os 201 endereços dados vieram todos de páginas abertas na sessão.
 
 **Ressalvas, que pesam:**
-- **O assistente é o mais forte que há: Opus 5.5 com o esforço alto.** Não se mede com o Sonnet (decisão do João, 7/12): o número vale para o Opus 5.5 com o esforço alto, e em público diz-se assim. Com um assistente mais fraco, pode ser mais baixo.
+- **O assistente foi o Opus 5.5 com o esforço alto,** o Opus mais recente à data. Não se mede com o Sonnet (decisão do João, 7/12): o número vale para o Opus 5.5 com o esforço alto, e em público diz-se assim. Com um assistente mais fraco, pode ser mais baixo.
 - **O assistente sabe direito.** As perguntas foram escritas por sessões do Claude sobre o nosso acervo, e muitas citam o diploma. Um Opus sabe que diploma e que artigo procurar, e as páginas só lhe dão o texto. Com um assistente mais fraco, ou com perguntas reais sem o diploma, o número pode ser bem mais baixo. As perguntas reais não se usaram, porque não vão para lado nenhum.
 - **Os três lados não correram ao mesmo tempo:** a nossa pesquisa e a lexifina a 1/12, as páginas a 7/12, sobre o índice em uso.
 - n = 105 com fonte, uma corrida. A diferença de 88 para 87 não quer dizer nada: as páginas e a nossa pesquisa empatam nestas perguntas.

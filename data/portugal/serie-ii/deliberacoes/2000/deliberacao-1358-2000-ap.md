@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1358/2000 - AP. - Por deliberações do conselho de administração de 19 de Julho de 2000:
 
-Emília Maria da Costa Cunha de Melo Marques e Maria da Graça Fernandes de Sá Ramalho - nomeadas chefes de serviço de ginecologia/obstetrícia, em regime de trabalho de tempo completo, por urgente conveniência de serviço, com efeitos a 19 de Julho de 2000.
+[nome] - nomeadas chefes de serviço de ginecologia/obstetrícia, em regime de trabalho de tempo completo, por urgente conveniência de serviço, com efeitos a 19 de Julho de 2000.
 
-Angelina Maria Correia Tavares - nomeada chefe de serviço de ginecologia/obstetrícia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, por urgente conveniência de serviço, com efeitos a 19 de Julho de 2000.
+[nome] - nomeada chefe de serviço de ginecologia/obstetrícia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, por urgente conveniência de serviço, com efeitos a 19 de Julho de 2000.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

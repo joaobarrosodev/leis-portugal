@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ d) [Decreto-Lei n.º 204/2006](https://diariodarepublica.pt/dr/detalhe/decreto-l
 
 e) [Lei n.º 54/2008](https://diariodarepublica.pt/dr/detalhe/lei/54-2008-453985), de 4 de Setembro - cria o Conselho de Prevenção da Corrupção;
 
-f) Plano de Gestão de Riscos de Corrupção e Infracções Conexas do IPAD, I. P. (http://www.ipad.mne.gov.pt/images/stories/Ficheiros/planogescorrup.pdf);
+f) Plano de Gestão de Riscos de Corrupção e [nome], I. P. (http://www.ipad.mne.gov.pt/images/stories/Ficheiros/planogescorrup.pdf);
 
 g) Código de Ética do IPAD, I. P. (http://www.ipad.mne.gov.pt/images/stories/Etica/doc_004_01_anexo.pdf);
 
@@ -169,9 +171,9 @@ n) Reporting Directives for the Creditor Reporting System (CRS), DAC/OECD (http:
 
 o) Guidelines for Reporting in the CRS++ format, DAC/OECD (http://www.oecd.org/dataoecd/56/14/39186046.pdf);
 
-p) Implementation of the 2001 DAC Recommendation on Untying ODA to the LDCs-2009review, DAC/OECD (http://www.oecd.org/dataoecd/21/42/43596009.pdf);
+p) Implementation of the 2001 DAC Recommendation on [nome] to the LDCs-2009review, DAC/OECD (http://www.oecd.org/dataoecd/21/42/43596009.pdf);
 
-q) DAC Recommendation on Untying ODA to the Least Developed Countries (LDCs) and Heavily Indebted Poor Countries (HIPC), 2008, DAC/OECD (http://www.oecd.org/dataoecd/61/43/41707972.pdf);
+q) DAC Recommendation on [nome] to the [nome] (LDCs) and [nome] (HIPC), 2008, DAC/OECD (http://www.oecd.org/dataoecd/61/43/41707972.pdf);
 
 r) Reporting Directives for the CRS system - Addendum on Aid for Trade monitoring, 2008, DAC/OECD (http://www.oecd.org/dataoecd/17/37/39961177.pdf);
 
@@ -179,7 +181,7 @@ s) Reporting Directives for the CRS system - Addendum on Types of Aid, 2009, DAC
 
 t) Reporting Directives for the CRS system - Corrigendum on Programme-Based Approaches, 2008, DAC/OECD (http://www.oecd.org/dataoecd/10/46/44479916.pdf);
 
-u) Reporting Directives for the CRS system - Corrigendum relating to the DAC 2001 Recommendation on Untying Official Development Assistance to the Least Developed Countries, 2010, DAC/OECD (http://www.oecd.org/dataoecd/31/51/46190047.pdf);
+u) Reporting Directives for the CRS system - Corrigendum relating to the DAC 2001 Recommendation on [nome] to the [nome], 2010, DAC/OECD (http://www.oecd.org/dataoecd/31/51/46190047.pdf);
 
 v) Reporting Directives for the CRS system - Addendum on the climate change adaptation marker, 2010, DAC/OECD (http://www.oecd.org/dataoecd/1/45/45303527.pdf);
 
@@ -189,11 +191,11 @@ x) Reporting Directives for the CRS system - Corrigendum on the Channels of Deli
 
 y) Peer Review for Portugal, 2010, DAC/OECD (http://www.oecd.org/dataoecd/33/19/46552896.pdf);
 
-z) Paris Declaration on Aid Effectiveness e Accra Agenda for Action (http://www.oecd.org/dataoecd/30/63/43911948.pdf);
+z) Paris Declaration on [nome] for Action (http://www.oecd.org/dataoecd/30/63/43911948.pdf);
 
 aa) Tracking aid in support of climate change mitigation and adaptation in developing countries, 2010, DAC/OECD (http://www.oecd.org/dataoecd/33/60/45906157.pdf);
 
-bb) Integrating Climate Change Adaptation Into Development Cooperation - Policy Guidance, OECD (http://www.oecd.org/dataoecd/0/9/43652123.pdf).»
+bb) [nome] - Policy Guidance, OECD (http://www.oecd.org/dataoecd/0/9/43652123.pdf).»
 
 30 de Junho de 2011. - O Vice-Presidente, Artur Lami.
 

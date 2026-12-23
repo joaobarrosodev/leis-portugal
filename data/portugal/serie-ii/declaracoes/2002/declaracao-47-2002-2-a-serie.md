@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Acta n.º 05/2000
 
 Sessão ordinária
 
-Aos 29 dias do mês de Setembro do ano 2000, pelas 21 horas e 45 minutos, no Salão Nobre dos Paços do Concelho de Vila do Bispo, iniciou-se a sessão ordinária da Assembleia Municipal, com a seguinte composição da mesa: presidente, Henrique Nuno Duarte Pinheiro, segundo secretário, José António Correia Faxelha, e ainda com os seguintes membros da Assembleia: Joaquim Carlos Freire Baptista, Vítor Manuel de Oliveira Duarte, Luís Ramos Baptista dos Reis, Francisco Fernandes Leal, Feliciano Lopes Batista, Fernando José de Cintra Santana, Beatriz Maria Baptista, João Martins dos Reis, Gilberto Marques de Sousa Furtado, José Francisco Soares Rosado, Vidal da Conceição Marreiros, Luís Manuel Mateus Costa e Francisco Inácio Rosado Palrós, com a seguinte ordem de trabalhos:
+Aos 29 dias do mês de Setembro do ano 2000, pelas 21 horas e 45 minutos, no Salão Nobre dos Paços do Concelho de Vila do Bispo, iniciou-se a sessão ordinária da Assembleia Municipal, com a seguinte composição da mesa: presidente, [nome], segundo secretário, [nome], e ainda com os seguintes membros da Assembleia: [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], com a seguinte ordem de trabalhos:
 
 1) Período de antes da ordem do dia;
 
@@ -132,7 +134,7 @@ Informação do Exmo. Sr. Presidente da Câmara Municipal, datada de 20 de Setem
 
 Tendo sido dada a palavra ao Sr. Presidente da Câmara, este começou por fazer um breve resumo do conteúdo de cada um dos documentos em apreciação.
 
-Posteriormente foi dada a palavra ao Sr. Arquitecto Homero Cardoso em representação da DUPA, que esclareceu todas as questões e dúvidas colocadas pelos membros da Assembleia.
+Posteriormente foi dada a palavra ao Sr. [nome] em representação da DUPA, que esclareceu todas as questões e dúvidas colocadas pelos membros da Assembleia.
 
 Após este período foi o documento submetido a votação, tendo o mesmo sido aprovado por unanimidade.
 

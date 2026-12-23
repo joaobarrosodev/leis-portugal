@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30992316:por
 title: Resolução n.º 235/85
 short_title: null
-summary: "Adjudica ao construtor naval João Alberto das Neves, de Santo Amaro do Pico, a construção do casco e superestrutura\
-  \ de uma embarcação de pesca com 30 metros de comprimento.\0"
+summary: Adjudica ao construtor naval [nome], de Santo Amaro do Pico, a construção do casco e superestrutura de uma embarcação
+  de pesca com 30 metros de comprimento.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1501/2011
 
 Rectificação do procedimento concursal comum para a categoria de assistente operacional, aberto pelo aviso n.º 16 747/2011, publicado no Diário da República, 2.ª série, n.º 165, de 29 de Agosto de 2011.
 
-O Agrupamento de Escolas Fernão do Pó torna público que, em virtude de ter saído com inexactidão o aviso supra-identificado, rectifica-se que, no n.º 4, relativamente à remuneração ilíquida, onde se lê «3,00(euro)/hora» deve ler-se «(euro) 3,20/hora».
+O Agrupamento de Escolas [nome] torna público que, em virtude de ter saído com inexactidão o aviso supra-identificado, rectifica-se que, no n.º 4, relativamente à remuneração ilíquida, onde se lê «3,00(euro)/hora» deve ler-se «(euro) 3,20/hora».
 
 28 de Setembro de 2011. - O Director, Emanuel José dos Anjos Vilaça.
 

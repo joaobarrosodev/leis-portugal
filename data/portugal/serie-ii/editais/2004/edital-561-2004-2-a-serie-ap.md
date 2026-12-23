@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ l) A criação de espaços de jogo e recreio deverá cumprir na íntegra o dispo
 
 Os parques e jardins municipais têm o seguinte horário de funcionamento:
 
-1) Parque de lazer da Mata da Conceição de Tavira:
+1) Parque de lazer da [nome]:
 
 Horário de verão (de 21 de Junho a 21 de Setembro) - das 11 às 19 horas, encerrando à segunda-feira;
 
@@ -210,7 +212,7 @@ Horário único - de segunda-feira a sexta-feira, das 8 horas às 16 horas e 30 
 
 4) Todos os demais espaços verdes estão à disposição do público, sem restrição de horário;
 
-5) O parque de lazer da Mata da Conceição de Tavira pode abrir, excepcionalmente, quando requerido e autorizado, além do horário previsto;
+5) O parque de lazer da [nome] pode abrir, excepcionalmente, quando requerido e autorizado, além do horário previsto;
 
 6) A Câmara Municipal estabelecerá o horário de abertura e encerramento dos espaços de jogo e recreio quando se mostrar oportuno.
 

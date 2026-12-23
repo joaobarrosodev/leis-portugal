@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,17 +189,17 @@ d) Atrelados, exceto com devida autorização da ANA, SA;
 
 2 - As autorizações previstas nas alíneas c) e d) do número anterior deverão ser solicitadas com pelo menos 24 horas de antecedência nas caixas manuais ou através os seguintes contactos:
 
-a) Lisboa: Analisboa@empark.pt
+a) Lisboa: [número]
 
-b) Porto: Anaporto@empark.pt
+b) Porto: [número]
 
-c) Faro: Anafaro@empark.pt
+c) Faro: [número]
 
-d) Funchal: parques@ana.pt
+d) Funchal: [número]
 
-e) Porto Santo: parques@ana.pt
+e) Porto Santo: [número]
 
-f) Ponta Delgada: ajpparques@ana.pt
+f) Ponta Delgada: [número]
 
 3 - As condições de acesso parques de estacionamento e aos parques dedicados à largada e tomada de utentes encontram-se definidas nos anexos i a iv do presente Regulamento.
 
@@ -253,17 +255,17 @@ para a atividade de tomada e largada de pessoas, devidamente sinalizados, de aco
 
 3 - A subscrição de avença ou cartão credipark deve ser solicitada pelos utentes, por escrito, à ANA, SA, acompanhada do devido preenchimento do "Formulário de Avença para estacionamento no parque" - anexo v. Essa solicitação e envio de informação devem ser efetuados para os seguintes contactos (ou presencialmente nos locais de recolha dos cartões, indicados no ponto 5 deste artigo), e com a antecedência mínima de 72h:
 
-a) Lisboa: Analisboa@empark.pt
+a) Lisboa: [número]
 
-b) Porto: Anaporto@empark.pt
+b) Porto: [número]
 
-c) Faro: Anafaro@empark.pt
+c) Faro: [número]
 
-d) Funchal: parques@ana.pt
+d) Funchal: [número]
 
-e) Porto Santo: parques@ana.pt
+e) Porto Santo: [número]
 
-f) Ponta Delgada: ajpparques@ana.pt
+f) Ponta Delgada: [número]
 
 4 - Sem prejuízo do disposto no número anterior, o utente staff que pretenda subscrever avença deve entregar uma declaração da entidade patronal comprovativa do vínculo laboral emitida com validade de dois meses.
 
@@ -275,11 +277,11 @@ b) Porto: Parque P0;
 
 c) Faro: Entre o Parque P1 e P2.
 
-d) Funchal: parques@ana.pt
+d) Funchal: [número]
 
-e) Porto Santo: parques@ana.pt
+e) Porto Santo: [número]
 
-f) Ponta Delgada: ajpparques@ana.pt
+f) Ponta Delgada: [número]
 
 6 - Aos utentes que tenham subscrito avença, é igualmente exigido, pela emissão do respetivo cartão, o pagamento da taxa de prestação de serviços ao abrigo do disposto no artigo 37.º do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro.
 
@@ -315,7 +317,7 @@ f) O interesse público da exploração aeroportuária a isso o obrigue.
 
 4 - O encerramento dos parques de estacionamento e dos parques dedicados à largada e tomada de utentes, quando possível e previsível, deverá ser comunicado com a antecedência mínima de 48 (quarenta e oito) horas.
 
-5 - No caso do aeroporto João Paulo II, em Ponta Delgada, os balcões dos parques de estacionamento encerram pelas 24h00, ou com o último voo, sendo que entre as 00h00 e as 05h00, apenas estão disponíveis os meios de pagamento automático.
+5 - No caso do aeroporto [nome], em Ponta Delgada, os balcões dos parques de estacionamento encerram pelas 24h00, ou com o último voo, sendo que entre as 00h00 e as 05h00, apenas estão disponíveis os meios de pagamento automático.
 
 ###### Artigo 11.º — Paragem e estacionamento abusivos
 
@@ -357,7 +359,7 @@ b) Viaturas de emergência;
 
 c) Viaturas oficiais em serviço;
 
-d) Viaturas abrangidas pelo serviço Valet Xpress da ANA, SA;
+d) Viaturas abrangidas pelo serviço [nome], SA;
 
 e) Veículos ao serviço da ANA, SA.
 
@@ -365,17 +367,17 @@ e) Veículos ao serviço da ANA, SA.
 
 3 - O requerimento e o envio de informação constantes do número anterior devem ser efetuados para os seguintes contactos (ou presencialmente nos locais de recolha dos cartões, indicados abaixo):
 
-a) Lisboa: Analisboa@empark.pt
+a) Lisboa: [número]
 
-b) Porto: Anaporto@empark.pt
+b) Porto: [número]
 
-c) Faro: Anafaro@empark.pt
+c) Faro: [número]
 
-d) Funchal: parques@ana.pt
+d) Funchal: [número]
 
-e) Porto Santo: parques@ana.pt
+e) Porto Santo: [número]
 
-f) Ponta Delgada: ajpparques@ana.pt
+f) Ponta Delgada: [número]
 
 4 - A recolha do cartão com o regime especial de estacionamento deve ser efetuada nas caixas manuais dos parques de estacionamento da ANA em cada aeroporto, nomeadamente:
 
@@ -385,11 +387,11 @@ b) No Porto: Parque P0;
 
 c) Em Faro: Entre o Parque P1 e P2.
 
-d) Funchal: parques@ana.pt
+d) Funchal: [número]
 
-e) Porto Santo: parques@ana.pt
+e) Porto Santo: [número]
 
-f) Ponta Delgada: ajpparques@ana.pt
+f) Ponta Delgada: [número]
 
 5 - Após a emissão do cartão nos termos dos números anteriores, é efetuado o registo dos utentes e dos veículos numa base de dados própria da ANA, SA, que é atualizada conforme solicitação devidamente comunicada a esta por parte daqueles, com uma antecedência nunca inferior a 24h.
 
@@ -409,7 +411,7 @@ a) Viaturas de entidades oficiais em serviço e veículos de emergência;
 
 b) Viaturas com características específicas passíveis de diferenciação, nomeadamente veículos híbridos, de dimensão reduzida e elétricas;
 
-c) Viaturas abrangidas pelo serviço Valet Xpress da ANA, SA;
+c) Viaturas abrangidas pelo serviço [nome], SA;
 
 d) Shuttles de empresas de rent-a-car licenciadas pela ANA, SA;
 
@@ -483,9 +485,9 @@ c) Na quarta infração, pagamento de valor adicional de (euro) 5.000,00; e
 
 d) Na quinta e seguintes infrações, ao pagamento do valor adicional de (euro) 7.500,00.
 
-###### Artigo 16.º — Serviço Valet Xpress
+###### Artigo 16.º — Serviço [nome]
 
-1 - A utilização deste serviço pressupõe o conhecimento e aceitação pelo utente das condições gerais do serviço Valet Xpress, constantes do verso do formulário "Receção de viaturas Valet Xpress" e publicadas no sítio da internet, www.parking.ana.pt.
+1 - A utilização deste serviço pressupõe o conhecimento e aceitação pelo utente das condições gerais do serviço [nome], constantes do verso do formulário "Receção de viaturas [nome]" e publicadas no sítio da internet, www.parking.ana.pt.
 
 2 - Após a entrega do veículo pelo utente e do preenchimento do formulário correspondente ao serviço, é obrigatória a entrega do impresso duplicado completo do original, incluindo vinheta identificativa, ficando o impresso original e a restante cópia para a ANA, SA.
 
@@ -579,41 +581,41 @@ O presente Regulamento entra em vigor na data da publicação no Diário da Rep�
 
 * Parques fechados, isto é, com lista de espera para emissão de novas avenças, ou em construção.
 
-## ANEXO II — Localização dos Parques de Estacionamento da ANA - Aeroportos de Portugal S. A.
+## ANEXO II — Localização dos Parques de Estacionamento [nome] - Aeroportos de Portugal S. A.
 
 Aeroporto de Lisboa - Parque P
 
-Largada de Utentes/Users Drop-off (Em desenvolvimento)
+Largada de Utentes/[nome] (Em desenvolvimento)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/05/102000000/1361013617.pdf)
 
 Aeroporto de Lisboa - Parque P
 
-Tomada de Utentes/Users Pick up (Em desenvolvimento)
+Tomada de Utentes/[nome] up (Em desenvolvimento)
 
 Este Parque encontra-se em fase de Estudo
 
 Aeroporto do Porto - Parque P
 
-Largada de Utentes/Users Drop-off (Em desenvolvimento)
+Largada de Utentes/[nome] (Em desenvolvimento)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/05/102000000/1361013617.pdf)
 
 Aeroporto do Porto - Parque P
 
-Tomada de Utentes/Users Pick up (Em desenvolvimento)
+Tomada de Utentes/[nome] up (Em desenvolvimento)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/05/102000000/1361013617.pdf)
 
 Aeroporto de Faro - Parque P
 
-Largada de Utentes/Users Drop-off (Em desenvolvimento)
+Largada de Utentes/[nome] (Em desenvolvimento)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/05/102000000/1361013617.pdf)
 
 Aeroporto de Faro - Parque P
 
-Tomada de Utentes/Users Pick up (Em desenvolvimento)
+Tomada de Utentes/[nome] up (Em desenvolvimento)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/05/102000000/1361013617.pdf)
 
@@ -623,7 +625,7 @@ Tomada de Utentes/Users Pick up (Em desenvolvimento)
 
 Aeroporto de Lisboa - Parque P
 
-Tomada de Utentes/Users Pick up (Em desenvolvimento)
+Tomada de Utentes/[nome] up (Em desenvolvimento)
 
 Este Parque encontra-se em fase de Estudo
 

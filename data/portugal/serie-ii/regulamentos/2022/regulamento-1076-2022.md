@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -253,7 +255,7 @@ f) A residência do agregado familiar do candidato situar-se a mais de 300 km, d
 
 5 - No caso de estudante estrangeiro a caução corresponde à mensalidade do último mês de alojamento.
 
-###### Artigo 8.º — Saída da Residência
+###### Artigo 8.º — [nome]
 
 1 - O residente deve comunicar (através da plataforma) a sua saída com a antecedência mínima de dois dias.
 

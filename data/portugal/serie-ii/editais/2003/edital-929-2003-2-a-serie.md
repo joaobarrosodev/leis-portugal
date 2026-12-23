@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,12 +156,12 @@ f) Entrevista.
 
 10 - As candidaturas serão apreciadas pelo seguinte júri proposto:
 
-Presidente - Sílvia Lami Tavares Chicó, professora associada agregada.
+Presidente - [nome], professora associada agregada.
 
 Vogais:
 
-Maria João Pestana Noronha Gamito, professora associada agregada.
+[nome], professora associada agregada.
 
-José António Sanches Ramos, assistente.
+[nome], assistente.
 
 11 de Agosto de 2003. - Pelo Presidente do Conselho Directivo, João Duarte.

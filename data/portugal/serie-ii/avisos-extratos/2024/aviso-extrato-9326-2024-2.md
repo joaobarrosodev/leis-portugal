@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,18 +95,18 @@ Classificação final:
 
 | Candidato Admitido | Classificação(0-20 valores) |
 | --- | --- |
-| Daniel Bessa Pereira | 13,58 |
-| Mariami Gasviani | 13,44 |
-| Diana Sofia Domingos da Costa Guerreiro | 13,43 |
-| Maria Eduarda Gaspar Bento | 13,34 |
-| Ana Catarina Caeiro do Monte | 13,27 |
-| Laura Teixeira Pinto Chorão de Oliveira | 13,12 |
-| Vera Filipa Carapuça Clemente | 13,00 |
-| Alexandre Carvalho Pessoa | 12,97 |
-| Luís David Parreira Fonseca | 12,75 |
-| Alexandre José Esteves Serra | 11,66 |
-| Carolina Modesto Serra | 11,48 |
-| Ana Luísa Ladeira Figueiredo | 11,11 |
+| [nome] | 13,58 |
+| [nome] | 13,44 |
+| [nome] | 13,43 |
+| [nome] | 13,34 |
+| [nome] | 13,27 |
+| [nome] | 13,12 |
+| [nome] | 13,00 |
+| [nome] | 12,97 |
+| [nome] | 12,75 |
+| [nome] | 11,66 |
+| [nome] | 11,48 |
+| [nome] | 11,11 |
 
 15 de março de 2024. - A Diretora do Serviço de Gestão de Recursos Humanos, Elisabete Rebelo Mendes.
 

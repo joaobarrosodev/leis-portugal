@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Nos termos do n.º 5 da cláusula 26.ª do acordo coletivo de trabalho, publicado no Boletim do Trabalho e Emprego, n.º 48, de 29 de dezembro de 2011, celebrado entre o Centro Hospitalar de Coimbra, E. P. E., e outros e a Federação Nacional dos Médicos e outro - Tramitação do procedimento concursal de recrutamento para os postos de trabalho da carreira médica, torna-se pública a lista unitária de ordenação final relativa ao procedimento concursal simplificado para preenchimento de um posto de trabalho na categoria de assistente de Cirurgia Geral, da carreira médica, para o Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., a que se reporta o aviso n.º 516/2013, publicado no Diário da República, 2.ª série, n.º 6, de 09 de janeiro de 2013, foi homologada por Deliberação do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., datada de 21 de junho de 2013.
 
-1 - Maria Cristina Pérez de Cuéllar de Sousa Costa Karrer Rodrigues - 16,5 valores;
+1 - [nome] - 16,5 valores;
 
-2 - Hugo Vicente Gomes Domingos - 14 valores.
+2 - [nome] - 14 valores.
 
-Os candidatos Carlos Manuel Gouveia Marques Ferreira, Énio Marcos Candeias Afonso, Gilberto Martinho dos Santos Figueiredo, Juliana Sampaio Carneiro de Oliveira, Pedro Miguel Mesquita Vasconcelos, Susana Raquel dos Santos Onofre e Vera Lúcia Canas Vieira não compareceram na data da entrevista.
+Os candidatos [nome], [nome], [nome], [nome], [nome], [nome] não compareceram na data da entrevista.
 
 Da homologação da lista unitária de ordenação final pode ser interposto recurso administrativo, de acordo com o previsto na cláusula 29.ª do ACT.
 

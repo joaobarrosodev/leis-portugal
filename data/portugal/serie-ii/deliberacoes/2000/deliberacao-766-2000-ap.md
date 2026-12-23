@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 766/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 5 de Abril de 2000:
 
-Nomeadas, precedendo concurso, técnicas de 1.ª classe de fisioterapia da carreira técnica de diagnóstico e terapêutica do quadro do Hospital de D. Estefânia, Maria Alexandra Carapeto Pessoa e Costa da Fonseca Oliveira, escalão 4, índice 135, Maria de Fátima Maio Jerónimo Costa, escalão 5, índice 145, e Aldina Augusta de Lucena, escalão 1, índice 120. As presentes nomeações produzem efeitos à data da posse.
+Nomeadas, precedendo concurso, técnicas de 1.ª classe de fisioterapia da carreira técnica de diagnóstico e terapêutica do quadro do Hospital de D. Estefânia, [nome], escalão 4, índice 135, [nome], escalão 5, índice 145, e [nome], escalão 1, índice 120. As presentes nomeações produzem efeitos à data da posse.
 
 18 de Abril de 2000. - A Administradora-Delegada, Teresa Sustelo.

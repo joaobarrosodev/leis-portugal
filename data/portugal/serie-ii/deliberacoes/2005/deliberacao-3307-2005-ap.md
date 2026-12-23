@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3307/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 28 de Julho de 2005:
 
-Maria Inês Rodrigues Pesqueira Rebelo - autorizada a celebração de um contrato de trabalho a termo certo, como enfermeira, no Centro de Saúde de Castro Daire, pelo período de três meses, renovável por um único e igual período, a partir de 17 de Agosto de 2005.
+[nome] - autorizada a celebração de um contrato de trabalho a termo certo, como enfermeira, no Centro de Saúde de Castro Daire, pelo período de três meses, renovável por um único e igual período, a partir de 17 de Agosto de 2005.
 
 7 de Setembro de 2005. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

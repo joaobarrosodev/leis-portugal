@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -308,7 +310,7 @@ Findo o prazo de apresentação das propostas, estas serão abertas em sessão p
 
 ###### Artigo 17.º — Condições de pagamento
 
-1 - No prazo de dois dias úteis, após a deliberação da atribuição do lote, o adquirente deposita uma caução de 250 euros à ordem do Município das Lajes do Pico, sob o IBAN n.º PT50 0018 0008 0625 5136020 65, do banco Banco Santander Totta, S. A.
+1 - No prazo de dois dias úteis, após a deliberação da atribuição do lote, o adquirente deposita uma caução de 250 euros à ordem do Município das Lajes do Pico, sob o IBAN n.º [número] 65, do banco Banco Santander Totta, S. A.
 
 2 - No prazo de 30 dias, seguidos, após a data da prestação da caução, será efetuado o contrato-promessa de compra e venda e a entrega, pelo cocontratante particular, de 25 % do valor do lote, a título de sinal e princípio de pagamento.
 
@@ -430,7 +432,7 @@ e) Indicação da percentagem de unidades de participação detidas, relativamen
 
 a) Identificação do perito avaliador
 
-Rui Alberto Borges Pereira de Jesus, com licenciatura em engenharia civil, residente na Estrada Regional n.º 1 - 2.ª, n.º 11-C, concelho das Lajes do Pico portador do Cartão de Cidadão n.º 09475267, válido até em 05.08.2030, inscrito na Ordem dos Engenheiros Técnicos sob o n.º 1195, contribuinte n.º 213 87 33 46, chefe de divisão da Divisão de Infraestruturas, Urbanismo e Gestão Territorial da Câmara Municipal das Lajes do Pico e perito avaliador de imóveis dos fundos de investimento imobiliário registado na CMVM com o n.º AVFII/14/151 de 27 de agosto de 2014.
+[nome], com licenciatura em engenharia civil, residente na [morada] portador do Cartão de Cidadão n.º [número], válido até em [número], inscrito na Ordem dos Engenheiros Técnicos sob o n.º [número], contribuinte n.º [número], chefe de divisão da Divisão de Infraestruturas, Urbanismo e Gestão Territorial da Câmara Municipal das Lajes do Pico e perito avaliador de imóveis dos fundos de investimento imobiliário registado na CMVM com o n.º AVFII/14/151 de 27 de agosto de 2014.
 
 b) A identificação completa e rigorosa do imóvel objeto da avaliação
 
@@ -472,9 +474,9 @@ O imóvel encontra-se muito bem localizado, em pleno centro da Vila das Lajes do
 
 Quanto a infraestruturas públicas os arruamentos que ladeiam o terreno dispõem de rede pública de abastecimento de água, rede pública de iluminação pública e distribuição de energia elétrica, rede pública de telecomunicações e dados (fibra ótica). Na Ilha do Pico não existe rede de distribuição de gás nem existem as redes públicas de drenagem de águas residuais e pluviais.
 
-Relativamente a transportes públicos existe uma paragem de autocarro a menos de 100 m de distância do prédio que se analisa, que assegura a ligação a todas as sedes de concelho circundando a ilha pela Estrada Regional n.º 1 - 2.ª
+Relativamente a transportes públicos existe uma paragem de autocarro a menos de 100 m de distância do prédio que se analisa, que assegura a ligação a todas as sedes de concelho circundando a ilha pela Estrada [morada] - 2.ª
 
-O imóvel pertence à freguesia das Lajes do Pico, com 52,83 km2 de área, 1.802 habitantes (censos 2011) o que representa uma densidade populacional de 34,1 hab/km2. A Ilha do Pico é a segunda maior ilha do Arquipélago dos Açores, em área, com uma superfície de 447 km2, (mede aproximadamente 42 km de comprimento e 20 km de largura) e possui uma linha de costa com 151,84 km. Conta com uma população residente de 14.806 (censos 2011), administrativamente a ilha é constituída por três concelhos Lajes do Pico e Madalena (ambos com 6 freguesias) e São Roque (com 5 freguesias).
+O imóvel pertence à freguesia das Lajes do Pico, com 52,83 km2 de área, 1.802 habitantes (censos 2011) o que representa uma densidade populacional de 34,1 hab/km2. A Ilha do Pico é a segunda maior ilha do Arquipélago dos Açores, em área, com uma superfície de 447 km2, (mede aproximadamente 42 km de comprimento e 20 km de largura) e possui uma linha de costa com 151,84 km. Conta com uma população residente de 14.806 (censos 2011), administrativamente a ilha é constituída por três concelhos Lajes do Pico [nome] (ambos com 6 freguesias) e São Roque (com 5 freguesias).
 
 Como foi referido anteriormente, geograficamente o local é ótimo em termos de mobilidade devido à sua centralidade na ilha e proximidade com os principais eixos rodoviários.
 
@@ -533,7 +535,7 @@ Considerando como encargos os valores de CIMI a pagar pelo proprietário de 0,3 
 
 g) Justificação da utilização de taxas de atualização, remuneração, capitalização, depreciação e outros parâmetros predeterminados pelo avaliador;
 
-Para estudo das taxas a aplicar nos diversos métodos de cálculo consultou-se informação relativa às taxas de juro da CGD através do site www.cgd.pt, que à data da avaliação apresenta valores para Crédito à Construção de Habitação Própria com TAEG de 4,9 % calculadas com base numa TAN Variável 4,252 %, indexada à Euribor a 6 meses 2,202 %, (em abril de 2025) mais spread de 2,050 %, comissões e despesas iniciais no montante de 1.926,75€, prémio do seguro de vida mensal médio de 18,56€, prémio de seguro multirriscos anual de 97,03€.
+Para estudo das taxas a aplicar nos diversos métodos de cálculo consultou-se informação relativa às taxas de juro da CGD através do site www.cgd.pt, que à data da avaliação apresenta valores para Crédito à Construção de Habitação Própria com TAEG de 4,9 % calculadas com base numa [nome] 4,252 %, indexada à Euribor a 6 meses 2,202 %, (em abril de 2025) mais spread de 2,050 %, comissões e despesas iniciais no montante de 1.926,75€, prémio do seguro de vida mensal médio de 18,56€, prémio de seguro multirriscos anual de 97,03€.
 
 No site Euribor-rates.eu indicava que a taxa Euribor a 6 meses, no dia 23 de maio, de 2025 foi 2,101 %.
 
@@ -592,7 +594,7 @@ Não existem reservas sobre o valor atribuído ao imóvel.
 
 b) Declaração do perito avaliador em como efetuou a avaliação de acordo com as exigências do presente regulamento;
 
-Rui Alberto Borges Pereira de Jesus, com licenciatura em engenharia civil, residente na Estrada Regional n.º 1 - 2.ª, n.º 11-C, concelho das Lajes do Pico portador do Cartão de Cidadão n.º 09475267, válido até em 05.08.2030, inscrito na Ordem dos Engenheiros Técnicos sob o n.º 1195, contribuinte n.º 213 87 33 46, chefe de divisão da Divisão de Infraestruturas, Urbanismo e Gestão Territorial da Câmara Municipal das Lajes do Pico e perito avaliador de imóveis dos fundos de investimento imobiliário registado na CMVM com o n.º AVFII/14/151 de 27 de agosto de 2014, declara, que o Relatório de Avaliação de Prédio, de que é autor, relativo à avaliação de 6 Lotes do Loteamento Municipal Habitacional da Rua Família Xavier, localizados na Rua Família Xavier (Antiga Rua Direita), freguesia e concelho de Lajes do Pico, foi executado segundo os princípios da boa-fé, lealdade, correção e isenção e a Avaliação foi efetuada em conformidade com as exigências do [Regulamento da CMVM n.º 8/2002](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/8-2002-2593334) republicado pelo [Regulamento da CMVM n.º 7/2007](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/7-2007-2346611).
+[nome], com licenciatura em engenharia civil, residente na [morada] portador do Cartão de Cidadão n.º [número], válido até em [número], inscrito na Ordem dos Engenheiros Técnicos sob o n.º [número], contribuinte n.º [número], chefe de divisão da Divisão de Infraestruturas, Urbanismo e Gestão Territorial da Câmara Municipal das Lajes do Pico e perito avaliador de imóveis dos fundos de investimento imobiliário registado na CMVM com o n.º AVFII/14/151 de 27 de agosto de 2014, declara, que o Relatório de Avaliação de Prédio, de que é autor, relativo à avaliação de 6 Lotes do Loteamento Municipal Habitacional da Rua Família Xavier, localizados na Rua Família Xavier (Antiga Rua Direita), freguesia e concelho de Lajes do Pico, foi executado segundo os princípios da boa-fé, lealdade, correção e isenção e a Avaliação foi efetuada em conformidade com as exigências do [Regulamento da CMVM n.º 8/2002](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/8-2002-2593334) republicado pelo [Regulamento da CMVM n.º 7/2007](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/7-2007-2346611).
 
 c) Indicação da apólice de seguro obrigatório de responsabilidade civil, bem como da respetiva companhia de seguros e validade do seguro;
 

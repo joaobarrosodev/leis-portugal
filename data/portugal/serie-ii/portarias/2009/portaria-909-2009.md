@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,33 +96,33 @@ Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida menci
 
 Quadro de Oficiais PILAV
 
-ALF PILAV 132130 H, David Jorge Madeira Fernandes, BA11
+ALF PILAV [número] H, [nome], BA11
 
-ALF PILAV 132279 G, Tiago Bento Pereira, BA11
+ALF PILAV [número] G, [nome], BA11
 
-ALF PILAV 131972 J, João Filipe Dias Gaião Ribeiro Valente, BA11
+ALF PILAV [número] J, [nome], BA11
 
-ALF PILAV 131445 K, Luís Miguel Marques Bernardino, BA11
+ALF PILAV [número] K, [nome], BA11
 
-ALF PILAV 132114 F, Gonçalo Pacheco da Cunha Dias de Carvalho, BA11
+ALF PILAV [número] F, [nome], BA11
 
-ALF PILAV 129838 A, Noel José Alves Ferreira, BA11
+ALF PILAV [número] A, [nome], BA11
 
-ALF PILAV 131464 F, Pedro Miguel Rosa Andrade, BA6
+ALF PILAV [número] F, [nome], BA6
 
-ALF PILAV 131898 F, Karl Christoffer Luís Matos Axelsson, BA6
+ALF PILAV [número] F, [nome], BA6
 
-ALF PILAV 132117 L, Miguel Ângelo Paulo Pousa, BA6
+ALF PILAV [número] L, [nome], BA6
 
-ALF PILAV 131903 F, Bruno dos Santos Silveira, BA11
+ALF PILAV [número] F, [nome], BA11
 
-ALF PILAV 131946 K, Rafael Cabido Sá e Melo, BA11
+ALF PILAV [número] K, [nome], BA11
 
-ALF PILAV 131863 C, Jorge Filipe Andres dos Reis Lesiário, BA6
+ALF PILAV [número] C, [nome], BA6
 
-ALF PILAV 131787 D, Luís Carlos de Jesus Batista Henriques, BA1
+ALF PILAV [número] D, [nome], BA1
 
-ALF PILAV 131415 H, Telmo Filipe Lourenço Martins, BA11
+ALF PILAV [número] H, [nome], BA11
 
 22 de Abril de 2009. - O Chefe do Estado-Maior da Força Aérea, Luís Evangelista Esteves de Araújo, general.
 

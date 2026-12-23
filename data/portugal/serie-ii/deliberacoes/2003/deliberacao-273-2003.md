@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 273/2003. - Por proposta do director clínico e deliberação
 
 Nomeados adjuntos da direcção clínica:
 
-Dr. Manuel Fernando da Silva Freitas Tavares, chefe de serviço de pediatria.
+Dr. [nome], chefe de serviço de pediatria.
 
-Dr.ª Maria da Graça Ribeiro Oliveira Rodrigues Amorim, assistente de obstetrícia/ginecologia.
+Dr.ª [nome], assistente de obstetrícia/ginecologia.
 
-Dr. José Manuel Marques Jesus Pereira, assistente de ortopedia.
+Dr. [nome], assistente de ortopedia.
 
 3 de Fevereiro de 2003. - O Presidente do Conselho de Administração, Carlos Alberto Vaz.

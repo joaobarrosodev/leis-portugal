@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:204808084:por
 title: Deliberação n.º 1350/2022
 short_title: null
-summary: Nomeação, na carreira médica, na categoria de assistente graduado sénior da especialidade de ortopedia, do Dr. Fernando
-  Manuel Patrício Silva
+summary: Nomeação, na carreira médica, na categoria de assistente graduado sénior da especialidade de ortopedia, do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 1350/2022
 
-Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior da área hospitalar de Ortopedia, aberto pelo [Aviso n.º 7195/2022](https://diariodarepublica.pt/dr/detalhe/aviso/7195-2022-181847661), publicado no Diário da República, 2.ª série, n.º 70 de 8 de abril de 2022 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 16 de novembro de 2022, o Dr. Fernando Manuel Patrício Silva, assistente graduado de Ortopedia, é nomeado, assistente graduado sénior de Ortopedia, da carreira médica, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., com efeitos à data da publicação, ficando exonerado da categoria anterior.
+Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior da área hospitalar de Ortopedia, aberto pelo [Aviso n.º 7195/2022](https://diariodarepublica.pt/dr/detalhe/aviso/7195-2022-181847661), publicado no Diário da República, 2.ª série, n.º 70 de 8 de abril de 2022 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 16 de novembro de 2022, o Dr. [nome], assistente graduado de Ortopedia, é nomeado, assistente graduado sénior de Ortopedia, da carreira médica, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., com efeitos à data da publicação, ficando exonerado da categoria anterior.
 
 29 de novembro de 2022. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

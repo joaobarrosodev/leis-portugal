@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4000-1918-403713
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4000-1918-403713
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/06400/03100311.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:01:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 30edeac5b03dad6f8629a74d8a01ac7b4d902cb6d9cb66a4cb155be6714c0443
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:01:16Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4000
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/06400/03100311.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/06400/03100311.pdf)
+
+Tornando-se necessário facultar ao Govêrno os recursos indispensáveis para ocorrer ao pagamento do vencimento do Ministro da Agricultura, das remunerações dos respectivos secretários e das despesas de instalação e outras do Ministério da Agricultura, criado pelo decreto n.º 3:902, de 9 do presente mês:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Agricultura, um crédito especial da quantia de 7.610, destinada ao pagamento do vencimento do Ministro da Agricultura, das remunerações dos respectivos secretários e das despesas de instalação e outras do Ministério da Agricultura, criado pelo decreto n.º 3:902, de 9 do presente mês.
+
+Art. 2.º A importância de que trata o artigo anterior será inscrita no orçamento do Ministório da Agricultura, para o corrente ano económico, pela seguinte forma:
+
+CAPÍTULO 1
+
+Ministro, secretários e Secretaria Geral
+
+Artigo 1.º
+
+Vencimentos
+
+Ministro
+
+Vencimento do Ministro
+
+Gabinete do Ministro
+
+Remunerações dos secretários. . 1.310$00
+
+Secretaria Geral
+
+Artigo 2.º
+
+Impressos e publicações das imprensas do Estado
+
+Para pagamento de impressos e publicações requisitados às imprensas do Estado. . .....scv.. 300800
+
+Artigo 3.º
+
+Material e outras despesas
+
+Pura pagamento de despesas de instalação do Ministério, de artigos de expediente, publicações, telegramas oficiais, iluminação e água para todas as dependências internas do Ministério, manutenção do automóvel do Ministro e remuneração do respectivo chauffeur, e de outros encargos, ineluindo as horas de serviço extraordinário prestado pelo pessoal menor 6.000$00
+
+7.610$00 Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto quo todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir é guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 26 de Março de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Enteves — José Carlos da Maia — Manuel José Pinto Osório — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — António Maria de Azevedo Machado Santos.
+
+EDITED MINISTÉRIO DAS SUBSISTÊNCIAS E TRANSPORTES

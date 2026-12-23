@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por portaria de 07 de Outubro de 2010 de S. Exa o general Chefe do Estado-Maior do Exército ingressaram no Quadro Permanente do Serviço de material e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 07744503 Vítor João Antunes Beltrão 14,20
+Tenente aluno [número] [nome] 14,20
 
-Tenente aluno 04331703 José Manuel Grilo Taveira Pinto 13,93
+Tenente aluno [número] [nome] 13,93
 
-Tenente aluno 05451203 José Carlos Marques Dias 13,51
+Tenente aluno [número] [nome] 13,51
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2008.
 

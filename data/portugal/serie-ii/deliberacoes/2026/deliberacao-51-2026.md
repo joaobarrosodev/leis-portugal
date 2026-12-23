@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,23 +112,23 @@ De harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do arti
 
 1 - Delegar nos Presidentes das Unidades Orgânicas de Investigação e Ensino e Investigação (UO), a seguir indicados:
 
-Doutor Paulo Jorge Sousa Cruz, Presidente da Escola de Arquitetura, Arte e Design;
+Doutor [nome], Presidente da Escola de Arquitetura, Arte e Design;
 
-Doutor José Manuel González Meijome, Presidente da Escola de Ciências;
+Doutor [nome], Presidente da Escola de Ciências;
 
-Doutor Marco Filipe Carvalho Gonçalves, Presidente Interino da Escola de Direito;
+Doutor [nome], Presidente Interino da Escola de Direito;
 
-Doutor Luís Francisco Gomes Dias Aguiar Conraria, Presidente da Escola de Economia e Gestão;
+Doutor [nome], Presidente da Escola de Economia e Gestão;
 
-Doutor António Augusto Martins Oliveira Soares Vicente, Presidente da Escola de Engenharia;
+Doutor [nome], Presidente da Escola de Engenharia;
 
-Doutora Cristina Maria Moreira Flores, Presidente da Escola de Letras, Artes e Ciências Humanas;
+Doutora [nome], Presidente da Escola de Letras, Artes e Ciências Humanas;
 
-Doutor Jorge Manuel Nunes Correia Pinto, Presidente da Escola de Medicina;
+Doutor [nome], Presidente da Escola de Medicina;
 
-Doutor Pedro José Sales Luís Fonseca Rosário, Presidente da Escola de Psicologia;
+Doutor [nome], Presidente da Escola de Psicologia;
 
-Doutora Ana Paula Morais Carvalho Macedo, Presidente da Escola Superior de Enfermagem;
+Doutora [nome], Presidente da Escola Superior de Enfermagem;
 
 Doutora Ana Paula Pereira Marques, Presidente do Instituto de Ciências Sociais;
 

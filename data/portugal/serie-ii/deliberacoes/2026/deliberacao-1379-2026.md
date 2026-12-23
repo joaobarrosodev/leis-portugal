@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1379/2026
 
-No âmbito do processo de reestruturação do Instituto de Informática, I. P., e da publicação dos Estatutos através da [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), de 26 de maio, foram criadas as unidades nucleares, entre as quais se encontra o Departamento de Receita e Integração de Pagamentos, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente. Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado Paulo Sérgio Roma Nunes, para exercer, em regime de substituição, o cargo de Diretor do Departamento de Receita e Integração de Pagamentos.
+No âmbito do processo de reestruturação do Instituto de Informática, I. P., e da publicação dos Estatutos através da [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), de 26 de maio, foram criadas as unidades nucleares, entre as quais se encontra o Departamento de Receita e Integração de Pagamentos, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente. Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado [nome], para exercer, em regime de substituição, o cargo de Diretor do Departamento de Receita e Integração de Pagamentos.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -99,8 +101,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Paulo Sérgio Roma Nunes, Licenciado em Sociologia pela Universidade Autónoma de Lisboa, é Técnico Superior da Carreira Técnica Superior, do Quadro de Pessoal do ISS, IP, Possui Pós-Graduação em Agile Project Management (2022/23) - Nova School Of Science And Technology; Academia De Liderança Colaborativa, Promovido pelo Instituto Padre António Vieira, 2023/2024; Curso Avançado De Gestão Pública, ISQ-Business & Economics School (2016); Forgep - INA (2009); SAD - Ina (2004).
-
-De nov. 2003 a set. de 2012, como dirigente no Centro distrital de Évora: responsável pela gestão dos Serviços de Atendimento e Comunicação, e Área de Prestações. Desde 2012 desempenha funções de Diretor do Departamento de Prestações e Contribuições nos Serviços Centrais do ISS. Desde 2003, Júri de procedimentos concursais (de pessoal:dirigente/chefia;aquisição de bens e serviços); tem integrado várias Equipas, Projetos e Grupos de Trabalho com relevo para o ISS: Implementação do GERA e SIGA; Rejeição de Declarações de Remuneração com erro; Centros de Competências; integrou a estrutura do ISS, que concretizou o conjunto de medidas de apoio às famílias e às empresas no âmbito da pandemia COVID-19; integra as equipas de projeto financiados pelo PRR no âmbito da transição digital da segurança social, destacando-se: Simulador de Prestações Sociais, Simplificação do Ciclo Contributivo e a desmaterialização das Prestações Sociais, fazendo parte dos Grupos de Trabalho criados para alterações legislativas nestes âmbitos.
+[…]
 
 320065482

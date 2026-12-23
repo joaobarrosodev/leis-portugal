@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305412:por
 title: Decreto do Presidente da República n.º 65/87
 short_title: null
-summary: Reduz, por indulto, em um ano de prisão a pena residual de prisão aplicada a Guilherme Fernandes dos Santos no processo
-  n.º 1449/87 da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
+summary: Reduz, por indulto, em um ano de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número] da 1.ª
+  Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Guilherme Fernandes dos Santos, de 65 anos de idade, no processo n.º 1449/87 da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa é reduzida, por indulto, em um ano de prisão.
+A pena residual de prisão aplicada a [nome], de 65 anos de idade, no processo n.º [número] da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa é reduzida, por indulto, em um ano de prisão.
 
 Assinado em 22 de Dezembro de 1987.
 

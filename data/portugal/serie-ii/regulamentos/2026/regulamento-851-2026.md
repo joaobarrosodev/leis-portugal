@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1128,9 +1130,9 @@ i) Exercer as demais competências que resultem da lei ou que lhe sejam atribuí
 
 a) Coordenar a estratégia municipal de desenvolvimento económico, investimento, habitação e empregabilidade;
 
-b) Assegurar a gestão dos processos de instalação de novas empresas e o acompanhamento das empresas instaladas no Município, nos termos da iniciativa “Baião Atrai”;
+b) Assegurar a gestão dos processos de instalação de novas empresas e o acompanhamento das empresas instaladas no Município, nos termos da iniciativa “[nome]”;
 
-c) Assegurar as condições de funcionamento do espaço da Incubadora de Empresas de Baião e acompanhar o protocolo de colaboração com a Associação Empresarial de Baião para a sua dinamização operacional, em articulação com entidades do ecossistema de inovação e empreendedorismo regional;
+c) Assegurar as condições de funcionamento do espaço da Incubadora de Empresas [nome] e acompanhar o protocolo de colaboração com a Associação Empresarial de Baião para a sua dinamização operacional, em articulação com entidades do ecossistema de inovação e empreendedorismo regional;
 
 d) Coordenar a resposta municipal em matéria de habitação em articulação com as áreas social, urbanística e de obras;
 
@@ -1254,7 +1256,7 @@ b) Instruir processos de apoio social municipal e acompanhar a respetiva execuç
 
 c) Articular com IPSS, serviços públicos, freguesias e outras entidades para o encaminhamento e acompanhamento de casos sociais;
 
-d) Coordenar a implementação do programa “Baião Primeiros Passos” e de outros programas municipais de apoio às famílias e à natalidade, em articulação com a Subunidade de Emprego, Qualificação e Inserção Profissional;
+d) Coordenar a implementação do programa “[nome]” e de outros programas municipais de apoio às famílias e à natalidade, em articulação com a Subunidade de Emprego, Qualificação e Inserção Profissional;
 
 e) Gerir o Banco Local de Voluntariado, dinamizando o envolvimento da comunidade nas respostas sociais;
 
@@ -1354,7 +1356,7 @@ e) Exercer as demais competências que resultem da lei ou que lhe sejam atribuí
 
 a) Desenvolver iniciativas e programas municipais dirigidos à juventude e gerir os espaços e serviços municipais destinados aos jovens;
 
-b) Promover e executar anualmente o Orçamento Participativo Jovem de Baião como instrumento de participação e cidadania ativa dos jovens do concelho;
+b) Promover e executar anualmente o Orçamento Participativo Jovem [nome] como instrumento de participação e cidadania ativa dos jovens do concelho;
 
 c) Elaborar, executar e avaliar o Plano Municipal da Juventude, nos termos do da legislação aplicável;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 576/2005. - Por deliberação de 6 de Abril de 2005 do conselho directivo:
 
-José de Brito Pena Carvalho, assistente administrativo principal do quadro permanente da Direcção-Geral de Viação - nomeado, precedendo concurso, provisoriamente, em comissão de serviço, pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de técnico de 2.ª classe de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P., aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, nos termos conjugados do n.º 3 do artigo 4.º e do n.º 4 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com o artigo 14.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo principal do quadro permanente da Direcção-Geral de Viação - nomeado, precedendo concurso, provisoriamente, em comissão de serviço, pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de técnico de 2.ª classe de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P., aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, nos termos conjugados do n.º 3 do artigo 4.º e do n.º 4 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com o artigo 14.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Abril de 2005. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

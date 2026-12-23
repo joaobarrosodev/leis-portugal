@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -242,7 +244,7 @@ O presente regulamento entra em vigor no dia útil seguinte à data da sua publi
 
 Para constar, se publica o presente regulamento que vai ser afixado nos lugares públicos do estilo.
 
-E eu, Paula Cristina Pinheiro Vasconcelos Mateus, Chefe de Divisão Administrativa Geral da Câmara Municipal de Valença, o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa Geral da Câmara Municipal de Valença, o subscrevi.
 
 04 de dezembro de 2015. - O Presidente da Câmara, Jorge Salgueiro Mendes.
 

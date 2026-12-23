@@ -30,6 +30,9 @@ end_of_validity_date: null
 legal_status: not_in_force
 notes:
 - Há desconformidade entre o nome do diploma que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (49 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34076-1944-563179
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34076-1944-563179
+  content_url: https://files.diariodarepublica.pt/1s/1944/11/24100/10171065.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:03:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98ec62c1c6098f2402a6d2385a056801601efb8141091d807ab103264b33a5b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -119,18 +122,82 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:03:34Z'
+  checked_at: '2026-12-23T14:48:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34076
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/11/24100/10171065.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/11/24100/10171065.pdf)
+
+1. O Ministério das Colónias, que centraliza e dirige superiormente todos os serviços dos correios, telégrafos e telefones do Império Colonial Português, vem promovendo, ultimamente, a remodelação metódica de toda a utensilhagem dêsses serviços nas nossas colónias, montagem de linhas e estações radioeléctricas.
+
+Não basta, porém, uma aparelhagem adequada para poder tirar dos serviços todos os benefícios. Torna-se também necessário dotá-los com pessoal devidamente habilitado e legislação apropriada.
+
+Por isso se elaborou o presente decreto, estudado dnrante anos pelos serviços centrais com à colaboração dv técnicos experimentados.
+
+2. Durante muito tempo os serviços dos correios nas nossas colónias foram executados por providências tomadas pelos respectivos governos. -
+
+Com os serviços dos telégrafos, que mais tarde aparaceram, o mesmo acontecia.
+
+Todos os diplomas que organizaram e regulamentaram êsses serviços nos anos de 1885 e 1886 são, pode dizer-se, reproduções da legislação metropolitana de 1880.
+
+Em 8 de Outubro de 1900 foi regulada a impressão, emissão e venda de franquias postais para todas as colónias e por decreto de 19 do mesmo mês e ano foi regulamentado o serviço de permutação de fundos.
+
+Em 11 de Janeiro de 1901 foi apresentada no Parlamento uma proposta de lei no sentido de reformar e codificar toda a legislação dispersa dos correios e telégrafos coloniais.
+
+Esta proposta trouxe como consegiiência a publicação do regulamento dos correios ultramarinos em 1902, que se conservou em vigor até 29 de Novembro de 1916, data em que foi publicado o decreto n.º 2:862, que aprovou a organização dos serviços dos correios e telégrafos coloniais,
+
+Entretanto, com o aparecimento da radiotelegrafia, de tam úteis e práticos serviços, constatou-se, passados unos, que a referida organização já não satisfazia às necessidades dos serviços, dando ocasião à publicação do decreto n.º 15:490, de 18 de Maio de 1928, que aprovou a orgunização dos serviços dos correios e telégrafos coloniais, organização que se mantém em vigor até à data.
+
+3. De 1928 até hoje os serviços modificaram-se conpletamente em grandeza e complexidade.
+
+Actualmente todas as colónias possuem estações radiotelegráficas, salientando-se Angola e Moçambique com importantes e completas rêdes telegráficas com e sem fios.
+
+Este considerável desenvolvimento em qualquer dos múltiplos ramos obriga a uma legislação condigna, visto a actual ser demasiado antiquada e por vezes omissa, ocasionando que cada colónia promulgasse legislação privativa para o bom andamento dos seus serviços.
+
+4. Por todas estas inevitáveis circunstâncias verificou-se a necessidade da publicação de um diploma para todas as colónias, com uniformidade de normas e legislação actualizada com o progressivo estado actual dos serviços.
+
+Necessário se torna também dotá-los com todos os elementos essenciais ao bom desempenho das suas funções, colocando-os a par dos progressos realizados na técnica das telecomunicações, actualizando-os e regulamentando-os com a vigente legislação internacional e Jegislação orgânica ultramarina.
+
+>. Para que dos serviços dos correios, telégrafos e telefones do Império Colonial Português se possa tirar o melhor rendimento possível, quer no seu desenvolvimento quer nas suas receitas, dá-se a0s mesmos organização industrial e autonomia administrativa, como já sucede na metrópole, dando assim ocasião a que tanto o público como o Estado possam usufruir dêles o máximo de benefícios. E, de conformidade com a política de unidade imperial seguida pelo Govêrno, fixam-se também bases para uma mais estreita cooperação entre os servlgos dos correios, telégrafos e telefones coloniais e os da Administração Geral da metrópole, por intermédio dos Ministérios das Cplónias e das Obras Públicas e Comunicações.
+
+6. Na distribuição dos serviços dos correios, telégrafos e telefones por cada colónia seguiu-se o princípio já estabelecido para outros serviços coloniais, que atribue a Angola e Moçambique direcções de serviços e repartições centrais às restantes. As direcções dividem-se, internamente, em uma secretaria e quatro repartições e as repartições centrais em uma secretaria e quatro secções,
+
+7. No presente diploma começa-se por definir os serviços, estabelecendo os que constituem monopólio do Estado e os que podem ser livremente explorados e as condições em que os primeiros podem ser objecto de concessão. Em seguida fixam-se as normas a observar no estabelecimento e exploração dos serviços. os processos de tarifação e contabilidade, a responsabilidade do Eatado, as penalidades a aplicar aos infractores e, finalmente, os organismos administrativos, de exploração e técnicas, que devem intervir na sua execução. Depois estabelece-se o pessoal necessário para a execução das serviços, indicando as suas categorias, hierarquias « quadros, forma do seu recrutamento, provimento e normas de concurso. Definem-se os seus direitos, deveres e competência, colocando nos respectivos quadros o pessoa atingido pelas alterações resultantes dêste diploma, tendo em vista os interêsses dos serviços.
+
+8. Para efeitos de fiscalização mantém-se a divisão das colónias em três círculos, com sede nas capitais das colónias de maior extensão — Angola, Moçambique e Estado da Índia, abrangendo: o primeiro círculo as colónias de Cabo Verde, Guiné, S. Tomé e Príncipe e Angola; o segundo círculo a colónia de Moçambique, e o terceiro círculo o Estado da Índia e as colónias de Macau e Timor.
+
+Mantêm-se as funções dos inspectores, universalmente adoptadas em todos os serviços congéneres, em razão da sua utilidade.
+
+9. Em substituição das repartições distritais são criadas repartições regionais, bem como os respectivos cargos, para reajustar a orgânica dos serviços dos correios, telégrafos e telefones com a Reforma Administrativa Ultramarina.
+
+Para estudar as propostas que tenham de ser apreciadas e discutidas nos congressos e conferências internacionais, apresentar sugestões e dar pareceres técnicos sôbre questões a submeter aos comités consultivos internacionais e elaborar, rever e alterar todos os regulamentos postais, telegráficos, telefónicos e das radiocomunicações, funcionará no Ministério das Colónias uma comissão consultiva e revisora da legislação dos correios, telégrafos e telefones coloniais.
+
+Provêôem-se os lugares de adjuntos das direcções e de algumas repartições centrais para coadjuvarem o director e chefes de repartições centrais nos serviços que estes lhes designarem e para sua substituição, semprs que preciso.
+
+Para chefiar as estações radiotelegráficas e aeronáuticas que executam em várias fregiências os serviços fixo, móvel e aeronáutico ou radiofónico, criam-se os lugares de radiotelegrafistas de 1.º, 2.º e 3.º classes.
+
+Para melhor eficiência e maior garantia dos serviços de contabilidade dos correios, teléprafos e telefones, dotam-se as direcções de Angola e Moçambique com contabilistas e todas as colónias com escriturários de 1.º e 2.º classes,
+
+Criam-se os lugares de condutores de máquinas e ele:tricidade, actualmente indispensáveis, em virtude das exigências da actual aparelhagem dos serviços das telecomunicações, especialmente da radiotelegrafia, radiotelefonia e radiogoniometria.
+
+Em substituição dos aspirantes criam-se os lugares de operadores, por ser esta a designação que mais se adapta aos serviços dos correios, telégrafos e telefones.
+
+10. Extinguem-se os lugares de sub-directores, chofes de repartição, chefes de divisão, chefe da Repartição dos Telégrafos de Cabo Verde, assistentes técnicos, construtor chefe e construtores de linhas telegráficas e a classe de aspirantes em todas as colónias.
+
+H. Mantêm-se as escolas práticas para a preparação do pessoal dos correios, telégrafos e telefones, visto nas colónias nem sempre ser possível obter pessoal com as necessárias habilitações profissionais e os quadros não terem em regra margem bastante para a sua admissão a título de tirocínio, e também porque essas escolas facultam a todos os funcionários a aquisição de certos conhecimentos que de outra forma não poderiani obter.
+
+12. Houve o cuidado no presente decreto de se reduzirem ao mínimo as disposições regulamentares sôbre os serviços, porque para cada um deve ser publicado regulamento especial.
+
+Sem focar pontos de menor importância, julga o Govêrno ter dotado, com o presente diploma, os serviços dos correios, telégrafos e telefones do Império Colonial Português com os meios indispensáveis para o cumprimento da sua missão.

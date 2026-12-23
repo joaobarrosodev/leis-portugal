@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 559/2025/2
 
-Para os devidos efeitos se declara que o Despacho n.º 6053/2025, referente à subdelegação de competências da diretora do Departamento de Fiscalização nos licenciados Ramiro José Azinhaga Teles Grilo, Maria Georgina Madeira de Moura e Hugo João de Matos de Barros Leonardo e nos mestres António Luís Vieira da Silva Rodrigues de Castro e Ricardo José Ramos Antunes, diretores de unidade, respetivamente, das Unidades de Fiscalização do Centro, Alentejo, Algarve, Norte e Lisboa e Vale do Tejo, publicado no Diário da República, 2.ª série, n.º 103, de 29 de maio de 2025, saiu com as seguintes inexatidões, que assim se retificam:
+Para os devidos efeitos se declara que o Despacho n.º 6053/2025, referente à subdelegação de competências da diretora do Departamento de Fiscalização nos licenciados [nome], [nome] e nos mestres [nome], diretores de unidade, respetivamente, das Unidades de Fiscalização do Centro, Alentejo, Algarve, Norte e Lisboa e Vale do Tejo, publicado no Diário da República, 2.ª série, n.º 103, de 29 de maio de 2025, saiu com as seguintes inexatidões, que assim se retificam:
 
 Onde se lê:
 

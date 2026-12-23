@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1401/2006
 
-Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 16 de Junho de 2006 e do conselho directivo do Instituto Nacional de Emergência Médica de 3 de Agosto de 2006, foi transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Fátima Maria das Neves Rodrigues, técnica de 2.ª classe do quadro de pessoal do Instituto Nacional de Emergência Médica, remunerada pelo escalão 1, índice 295, com efeitos reportados a 1 de Outubro de 2006, considerando-se exonerada do anterior lugar a partir da data de aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 16 de Junho de 2006 e do conselho directivo do Instituto Nacional de Emergência Médica de 3 de Agosto de 2006, foi transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., [nome], técnica de 2.ª classe do quadro de pessoal do Instituto Nacional de Emergência Médica, remunerada pelo escalão 1, índice 295, com efeitos reportados a 1 de Outubro de 2006, considerando-se exonerada do anterior lugar a partir da data de aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Setembro de 2006. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

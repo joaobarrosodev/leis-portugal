@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,19 +210,19 @@ f) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 15 - A constituição do júri será a seguinte:
 
-Presidente - Dr. Luís Manuel Silvestre, especialista de informática de grau I, nível 2, deste Instituto.
+Presidente - Dr. [nome], especialista de informática de grau I, nível 2, deste Instituto.
 
 Vogais efectivos:
 
-Dr. Nuno Gonçalves Rodrigues, assistente de 2.º triénio da Escola Superior de Tecnologia e Gestão deste Instituto.
+Dr. [nome], assistente de 2.º triénio da Escola Superior de Tecnologia e Gestão deste Instituto.
 
-Engenheiro Luís Carlos Magalhães Pires, assistente de 2.º triénio da Escola Superior Agrária deste Instituto.
+Engenheiro [nome], assistente de 2.º triénio da Escola Superior Agrária deste Instituto.
 
 Vogais suplentes:
 
-Engenheiro Sérgio Alípio Deusdado, assistente de 2.º triénio da Escola Superior Agrária deste Instituto.
+Engenheiro [nome], assistente de 2.º triénio da Escola Superior Agrária deste Instituto.
 
-Dr. Pedro Miguel Lopes Bastos, assistente de 1.º triénio da Escola Superior Agrária deste Instituto.
+Dr. [nome], assistente de 1.º triénio da Escola Superior Agrária deste Instituto.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6928-1920-346127
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6928-1920-346127
+  content_url: https://files.diariodarepublica.pt/1s/1920/09/17900/11261126.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:50:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 575ad83a87bd49ceb0019bfe95f2b60784c69ce512189681c499dbee52938f49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:50:51Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6928
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/17900/11261126.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/17900/11261126.pdf)
+
+Tendo cessado o estado de guerra c convindo desde Já normalizar a entrega das mercadorias descarregadas dos navios inimigos apreendidos em águas portuguesas c pertencentes a antigos aliados ou neutros, regressandose assim À obsgrvância da legislação alfandegária na parte aplicável: hei por bem, ouvido o Conselho de Ministros uv de harmonia com o disposto no § único do artigo 2.º do decrcto n.º 4:560, de 8 de Julho de 1918, decretar o seguinte:
+
+Artigo 1.º A partir da data deste decroto é permitida a entrega, conforme a legislação aduaneira portuguesa, dus merendorias que estavam a bordo dos navios de nacionalidade inimiga apreendidos nos portos do Portugal, suas ilhas adjacentes cv colônias, e que no momento da aprevnsão do navio transportador fôssem propriedade legltima e incontestada de cidadãos ou onudades de nacionalidade neutra on aliada que as não tivessem alienado mediante venda consumada pelo recebimento do respectivo valor. R
+
+S§ único. Às reclamações de entrega, devidamente dotumentadas, serão presentes nas sedes das alfândegas.
+
+Art. 2.º No caso de extravio do título de propriedade proceder-se há conforme o artigo 478.º do regulamento de 31 de Janeiro de 1889.
+
+Art. 3.º Se as mercadorias já hquverem sido vendidas em hasta pública os proprietários receborão o produto liquido das mesmas, uma vez provado o seu direito nos termos dêste decreto.
+
+§ único. “Tratando-se de mercadorias já requisitadas os proprietários perceberão o seu valor conforme os respectivos processos. o
+
+Art. 4.º Os proprietários das mercadorias ou quem legalmente os represente podem apresentar nas alfindegas requerimento pedindo que se não realize o leilão que esteja anunciado, o qual terá efeito suspensivo quando vier autenticado pelo consulado competente. ,
+
+§ único. Se decorridos trinta dias sôbre a apresentação do requerimento, o interessado não apresentar documentos. que permitam o início fundado do processo de reconhecimento da propriedade cessa o efeito suspensivo de que trata êste artigo, sem prejuízo do direito consignado no artigo 3.º
+
+Art. 5.º As reclamações sôbre propriedade de mercadorias de neutros e aliados, ora pendentes dos procuradores da República, podem transitar para as alfândegas respectivas se aos interossados assim aprouver, mediante prévia autorização do Govêrno.
+
+Art. 6.º As alfândegas exigirão sempre aos reclamantes certificado, devidamente autenticado, em quo o cônsul respectivo assegure a nacionalidade das mercadorias nos termos do artigo 1.º
+
+Art. 7.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e os Ministros do todas as Repartições assim o tenhain entendido e façam executar. Paços do Govêrno da República, 11 de Setembro de 1920. — António JOSÉ DE ALMEIDA — António Joaquim Granjo — Felisberto Alves Pedrosa — Artur Alberto Camacho Lopes Cardoso — Inocêncio Camacho Rodrigues — Helder Armando dos Santos Ribeiro — Ricardo Pais Gomes — Jodo “Carlos de Melo Barreto — Francisco Gonçalves Velhinho Correia — Manuel Ferreira da Rocha — Artur Octávio do Rêgo Chagas — Júlio Ernesto de Lima Duque.
+
+DOCES OSSOS

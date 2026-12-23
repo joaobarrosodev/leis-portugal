@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Despacho n.º 1051/2006 (2.ª série)
 
-Despacho n.º 1051/2006 (2.ª série). - Ao abrigo do despacho n.º 24 294/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 263, de 14 de Novembro de 2002, o licenciado Inácio José Moraes Mendes Hilário foi nomeado para o cargo de presidente do conselho de administração do Serviço de Utilização Comum dos Hospitais, com efeitos a partir de 4 de Novembro de 2002.
+Despacho n.º 1051/2006 (2.ª série). - Ao abrigo do despacho n.º 24 294/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 263, de 14 de Novembro de 2002, o licenciado [nome] foi nomeado para o cargo de presidente do conselho de administração do Serviço de Utilização Comum dos Hospitais, com efeitos a partir de 4 de Novembro de 2002.
 
 Nos termos do disposto no n.º 1 do artigo 11.º dos Estatutos do Serviço de Utilização Comum dos Hospitais, constantes da escritura pública lavrada de fl. 5 a fl. 6 do livro n.º 164-A do 7.º Cartório Notarial de Lisboa, cuja cópia foi publicada no Diário da República, 3.ª série, n.º 242, de 18 de Outubro de 2003, e cuja última versão alterada foi publicada no Diário da República, 3.ª série, n.º 55, de 18 de Março de 2005, o mandato dos membros do conselho de administração tem a duração de três anos.
 
-Assim, atendendo a que decorreram os três anos de mandato, dou por findo o mandato do licenciado Inácio José Moraes Mendes Hilário enquanto presidente do conselho de administração do Serviço de Utilização Comum dos Hospitais, com efeitos a partir do dia 2 de Janeiro de 2006, inclusive.
+Assim, atendendo a que decorreram os três anos de mandato, dou por findo o mandato do licenciado [nome] enquanto presidente do conselho de administração do Serviço de Utilização Comum dos Hospitais, com efeitos a partir do dia 2 de Janeiro de 2006, inclusive.
 
 28 de Dezembro de 2005. - O Ministro da Saúde, António Fernando Correia de Campos.

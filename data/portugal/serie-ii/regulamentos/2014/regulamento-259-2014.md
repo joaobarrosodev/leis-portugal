@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Regulamento das Aldeias do Xisto
 
 Preâmbulo
 
-Com a elaboração do presente Regulamento Municipal pretende-se criar um conjunto de disposições legais de âmbito municipal que, partindo de bases definidas pelo Plano Diretor Municipal (PDM) e ou Regulamento Municipal de Urbanização e Edificação (RMUE), permitem definir uma estratégia precisa, clara e consensual de uma política de atuação/intervenção local, quanto à intervenção nos perímetros definidos nas Aldeias do Xisto de Sarzedas e Martim Branco.
+Com a elaboração do presente Regulamento Municipal pretende-se criar um conjunto de disposições legais de âmbito municipal que, partindo de bases definidas pelo Plano Diretor Municipal (PDM) e ou Regulamento Municipal de Urbanização e Edificação (RMUE), permitem definir uma estratégia precisa, clara e consensual de uma política de atuação/intervenção local, quanto à intervenção nos perímetros definidos nas [nome].
 
 Mais do que estabelecer regras, o presente Regulamento pretende definir, orientar e controlar a preservação e recuperação do património arquitetónico, urbanístico e paisagístico das Aldeias do Xisto pertencentes ao Concelho de Castelo Branco, nomeadamente nas freguesias de Sarzedas e Almaceda. Uma vez que se tratam de tecidos urbanos consolidados, este Regulamento pretende, de uma forma generalizada, preservar e disciplinar alterações ao tecido existente e propor alternativas de reabilitação com vista à melhoria da qualidade da imagem urbana, nas suas diversas componentes.
 
@@ -123,7 +125,7 @@ Com base nestes pressupostos são definidos os seguintes objetivos que servem de
 
 a) Salvaguardar as preexistências do tecido urbano consolidado, respeitando a estrutura viária, a malha urbana, e, sempre que possível, os edifícios na sua traça original;
 
-b) Valorizar a estrutura verde urbana, preservando igualmente as zonas verdes de caráter privado (jardins, hortas, quintais, etc.) e assegurar a ligação à paisagem envolvente, em especial à ribeira de Almaceda, que circunda a aldeia de Martim Branco na sua parte oeste e na qual foram feitas intervenções relevantes;
+b) Valorizar a estrutura verde urbana, preservando igualmente as zonas verdes de caráter privado (jardins, hortas, quintais, etc.) e assegurar a ligação à paisagem envolvente, em especial à ribeira de Almaceda, que circunda a aldeia de [nome] na sua parte oeste e na qual foram feitas intervenções relevantes;
 
 c) Definir os condicionalismos formais e funcionais a considerar em todos os projetos de caráter urbanístico e arquitetónico que se pretendam realizar na área de intervenção abrangida pelo presente Regulamento;
 
@@ -141,7 +143,7 @@ O presente Regulamento é elaborado nos termos do n.º 7 do art.º 112.º e art.
 
 ###### Artigo 2.º — Áreas de intervenção
 
-1 - A conservação, reconstrução e reabilitação dos perímetros de intervenção definidos para as Aldeias do Xisto de Sarzedas e Martim Branco, aplica-se às áreas delimitadas nas plantas em anexo (Anexo I).
+1 - A conservação, reconstrução e reabilitação dos perímetros de intervenção definidos para as [nome], aplica-se às áreas delimitadas nas plantas em anexo (Anexo I).
 
 2 - O conjunto ou os imóveis incluídos na área de intervenção poderão ser classificados de Interesse Municipal de acordo com os critérios da legislação em vigor.
 

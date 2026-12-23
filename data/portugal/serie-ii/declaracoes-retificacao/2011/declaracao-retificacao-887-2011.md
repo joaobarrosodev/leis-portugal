@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ Por ter saído com inexactidão a declaração de rectificação n.º 577/2010, 
 
 «Por meu despacho de 06 de Agosto de 2009:
 
-Mário Manuel Escaleira Cardoso - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a assistente do 2.º triénio, em tempo integral e exclusividade, de 01 de Novembro de 2009 a 31 de Outubro de 2011.»
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a assistente do 2.º triénio, em tempo integral e exclusividade, de 01 de Novembro de 2009 a 31 de Outubro de 2011.»
 
 deve ler-se:
 
 «Por meu despacho de 06 de Agosto de 2009:
 
-Mário Manuel Escaleira Cardoso - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a assistente do 1.º triénio, em tempo integral, de 1 de Novembro de 2009 a 31 de Outubro de 2011.»
+[nome] - autorizada a renovação da contratação em regime de comissão de serviço, como equiparado a assistente do 1.º triénio, em tempo integral, de 1 de Novembro de 2009 a 31 de Outubro de 2011.»
 
 5 de Maio de 2011. - O Vice-Presidente, João Carlos Barreiros dos Santos.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 200/2025/2
 
-Nos termos do disposto no n.º 2 do artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, por ter sido publicado com inexatidão o Despacho n.º 2090/2025, de 14 de fevereiro, no Diário da República, 2.ª série, n.º 32, de 14 de fevereiro de 2025, que designa, em regime de comissão de serviço, para o cargo de chefe de equipa da Unidade de Suporte Informática e Processos Digitais da «Recuperar Portugal» o licenciado Carlos Augusto Almeida de Oliveira, mediante declaração da entidade emitente, procede-se à retificação nos seguintes termos:
+Nos termos do disposto no n.º 2 do artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, por ter sido publicado com inexatidão o Despacho n.º 2090/2025, de 14 de fevereiro, no Diário da República, 2.ª série, n.º 32, de 14 de fevereiro de 2025, que designa, em regime de comissão de serviço, para o cargo de chefe de equipa da Unidade de Suporte Informática e Processos Digitais da «Recuperar Portugal» o licenciado [nome], mediante declaração da entidade emitente, procede-se à retificação nos seguintes termos:
 
 Onde se lê:
 

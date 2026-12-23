@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4116-1918-404292
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4116-1918-404292
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/08400/04360436.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:03:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 28512380d6a00995687788b7d634fff9ad8e64d43e1e13f25b8f6931d5fcbd61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:03:41Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4116
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08400/04360436.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08400/04360436.pdf)
+
+Atendendo ao que requereufo maquinista do quadro. do pessoal da Inspecção de Sanidade Marítima de Lisboa, acêrca da equiparação do seu vencimento ;
+
+O Govêrno da República Portuguesa decreta, e cu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O vencimento do maquinista do quadro do pessoal da Inspecção de Sanidade Marítima de Lisboa é equiparado para todos os efeitos ao do maquinista serralheiro do mesmo quadro, vencimentos que estão descritos no capítulo 5.º do artigo 32.º do Orçamento do Ministério do Interior.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros dé todas as Repartições o façam publicar. Paços do Govêrno da República, 13 de Abril de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — -José Carlos da Maia — Manuel José Pinto Osório — Judão Tumagninz de Sousa Barbosa — José Alfredo Menes de Magalhães — José Feliciano da Costa Júnior — Erduurio Fernandes de Oliveira — Antônio Mwria de Azevedo Machado Santos.
+
+ento 2 O
+
+S.* Repartição da Direcção Geral da Contabilidade Pública

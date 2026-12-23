@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1079638494:por
 title: Deliberação n.º 391/2026
 short_title: null
-summary: Nomeação para assistente graduada sénior da Dr.ª Maria de las Mercedes Alvarez Mariño.
+summary: Nomeação para assistente graduada sénior da Dr.ª [nome] de las [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 391/2026
 
-Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior de Psiquiatria, aberto pelo [Aviso n.º 21818/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/21818-2025-933766444), publicado no Diário da República, 2.ª série, n.º 168, de 02 de setembro e pela deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 12 de março de 2026, a Dr.ª Maria de las Mercedes Alvarez Mariño, Assistente Graduada de Psiquiatria, é nomeada Assistente Graduada Sénior de Psiquiatria, da carreira médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação no Diário da República.
+Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior de Psiquiatria, aberto pelo [Aviso n.º 21818/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/21818-2025-933766444), publicado no Diário da República, 2.ª série, n.º 168, de 02 de setembro e pela deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 12 de março de 2026, a Dr.ª [nome] de las [nome], Assistente Graduada de Psiquiatria, é nomeada Assistente Graduada Sénior de Psiquiatria, da carreira médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação no Diário da República.
 
 16 de março de 2026. - A Vogal Executiva do Conselho de Administração, Dr.ª Lúcia Silva Marinho.
 

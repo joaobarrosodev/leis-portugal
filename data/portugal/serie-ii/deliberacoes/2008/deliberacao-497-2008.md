@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1039032:por
 title: Deliberação n.º 497/2008
 short_title: null
-summary: Transferência do Prof. Doutor Jorge da Cunha Branco
+summary: Transferência do Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo de 24-01-2008, proferida por competência própria, e com a anuência das instituições envolvidas:
 
-Autorizada a transferência do Prof. Doutor Jorge da Cunha Branco, Chefe de Serviço de Ginecologia/Obstetrícia da carreira médica hospitalar do quadro de pessoal do Centro Hospitalar de Lisboa Ocidental, E.P.E., para idêntica categoria, escalão e índice do quadro de pessoal da Maternidade Dr. Alfredo da Costa, nos termos do artigo 4.º da lei 53/2006 de 07 de Dezembro, com produção de efeitos à data de publicação da presente mobilidade.
+Autorizada a transferência do Prof. [nome], Chefe de Serviço de Ginecologia/Obstetrícia da carreira médica hospitalar do quadro de pessoal do Centro Hospitalar de Lisboa Ocidental, E.P.E., para idêntica categoria, escalão e índice do quadro de pessoal da Maternidade Dr. Alfredo da Costa, nos termos do artigo 4.º da lei 53/2006 de 07 de Dezembro, com produção de efeitos à data de publicação da presente mobilidade.
 
 8 de Fevereiro de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

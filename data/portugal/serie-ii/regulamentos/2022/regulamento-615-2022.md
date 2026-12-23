@@ -33,7 +33,9 @@ legal_status_basis:
     detail: O presente Regulamento entra em vigor no dia seguinte à sua publicação no Diário da República e revoga o [Regulamento
       n.º 615/2022], das Residências de Estudantes dos Serviços de Ação Social do Instituto Politécnico de Lisboa, publicado
       no Diário da República, 2.ª série, n.º 131, de 8 de julho de 20
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -482,7 +484,7 @@ Após o prazo considerado oportuno, as revistas e os jornais serão arquivados e
 
 ###### Artigo 28.º — Plano de segurança interno da URMB
 
-O "Anexo IX - Responsabilidades dos Residentes em SCI", do Plano de Segurança interna da RESAS faz parte integrante do presente Regulamento.
+O "Anexo IX - Responsabilidades dos Residentes em [morada]", do Plano de Segurança interna da RESAS faz parte integrante do presente Regulamento.
 
 ###### Artigo 29.º — Disposições Finais
 

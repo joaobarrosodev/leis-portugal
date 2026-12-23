@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ f) O(s) requerente(s) deve(m) fornecer todos os documentos de identificação so
 
 ###### Artigo 6.º — Candidaturas
 
-1 - A candidatura a este incentivo é instruída presencialmente, através da deslocação do(s) interessado(s) à sede da Junta de Freguesia, sita em Gaspar Moreira, n.º 19, 2435-530 Rio de Couros, onde deverá entregar a seguinte documentação comprovativa da sua elegibilidade:
+1 - A candidatura a este incentivo é instruída presencialmente, através da deslocação do(s) interessado(s) à sede da Junta de Freguesia, sita em [nome], n.º 19, 2435-530 Rio de Couros, onde deverá entregar a seguinte documentação comprovativa da sua elegibilidade:
 
 a) Cópia da Certidão de Nascimento da criança ou documento comprovativo de registo;
 

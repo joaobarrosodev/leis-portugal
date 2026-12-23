@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:97476
 title: Autorização da CNPD n.º 11386/2016
 short_title: null
-summary: José Alberto Vaz Rodrigues — Portaria 221/2012
+summary: '[nome] — Portaria 221/2012'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Alberto Vaz Rodrigues'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n.º 16484/2016 1
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Autorização n.º 11386 /2016
-José Alberto Vaz Rodrigues veio notificar à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para a finalidade de gestão do registo fotográfico da matrícula dos veículos inspecionados e sua integração no registo informático de resultados dos ensaios realizados.
+[nome] veio notificar à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para a finalidade de gestão do registo fotográfico da matrícula dos veículos inspecionados e sua integração no registo informático de resultados dos ensaios realizados.
 1. Enquadramento legal
 Nos termos da Lei n.° 11/2011, de 26 de abril, alterada pelo Decreto-Lei n.° 26/2013, de 19 de fevereiro, que estabelece o regime de funcionamento dos centros de inspeção, o acesso e a permanência na atividade de inspeção técnica de veículos dependem da verificação, entre outros aspetos, da capacidade técnica destes centros, a qual é analisada também pelos recursos tecnológicos e equipamentos, a serem definidos em portaria (cf. n.º1.° e alínea b) do n.° 2 do artigo 4.° da citada lei).
 No n.º 1 do artigo 22.° da citada lei, vem previsto o tratamento de dados relativos aos veículos inspecionados, designadamente tipo de inspeção, matrícula, n.º de quadro, data, resultado e validade de cada inspeção efetuada, bem como os elementos que se mostrem relevantes para o esclarecimento das decisões tomadas. Estes dados deverão ser comunicados ao Instituto da Mobilidade e dos Transportes, I.P. (IMT), por via eletrónica, através da plataforma de informação do IMT.
@@ -130,7 +130,7 @@ Quanto ao prazo de conservação dos dados, atendendo à exigência legal de man
 Compete ao responsável pelo tratamento adotar as medidas técnicas e organizacionais adequadas para garantir a segurança dos dados pessoais, de acordo com o previsto no artigo 14.° da LPD, quer no seu processamento interno quer nos procedimentos de comunicação dos dados ao IMT.
 III. Conclusão
 Assim, com os limites fixados, autoriza-se o tratamento de dados, ao abrigo do artigo 7.°, n.º 2, artigo 28.°, n.° 1, alíneas a) e c), e do artigo 30.°, n.º 1, da LPD, nos seguintes termos:
-Responsável tratamento: José Alberto Vaz Rodrigues
+Responsável tratamento: [nome]
 Finalidade: gestão do registo fotográfico da matrícula dos veículos inspecionados e sua integração no registo informático de resultados dos ensaios realizados.
 Categorias de dados tratados: imagem da matrícula, com data e hora, e todos os dados que lhe estão associados relativos aos resultados da inspeção ao veículo.
 Interconexões: Sim, com o sistema de informação do próprio CITV, quanto aos veículos inspecionados.

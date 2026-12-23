@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18942
 title: Autorização da CNPD n.º 4119/2009
 short_title: null
-summary: ANTÓNIO PEDRO DUARTE - ANA MARIA GOMES BRANCO — estudo da qualiadde de ensino em educação fisica e a satisfação com
-  a formação contínua
+summary: '[nome] - [nome] — estudo da qualiadde de ensino em educação fisica e a satisfação com a formação contínua'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO PEDRO DUARTE - ANA MARIA GOMES BRANCO'
+- 'Entidade: [nome] - [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 6913/2009
 AUTORIZAÇÃO N.°
-/2009 1 - António Pedro Duarte e Ana Maria Gomes Branco notificaram à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo da qualidade de ensino em Educação
+/2009 1 - [nome] notificaram à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo da qualidade de ensino em Educação
 Física e a satisfação com a formação contínua.
 A recolha de informação para o estudo é feita mediante a aplicação de questionários que ocorrerá em dois momentos distintos: antes e depois do desenvolvimento de uma formação continua, e por registo e gravação de imagens durante a aula de Educação Física.
 Nos questionários, de que foram juntas minutas aos autos, não há identificação nominal do titular. Nem o nome do titular, nem qualquer outro elemento que permita a sua identificação, são em algum momento, relacionados com as respostas ao questionário. O questionário não tem nenhuma pergunta que permita a identificação do titular.
@@ -100,7 +99,7 @@ Nos termos do artigo 10° da Lei 67/98, de 26.10, a declaração de consentiment
 No caso em apreço a declaração proposta respeita os requisitos legalmente exigidos.
 A Comissão Nacional de Protecção de Dados considera, assim, existir legitimidade para o tratamento dos dados que a requerente se propõe realizar (artigos 3° alínea h) e 7° nº2 da Lei 67/98, de 26.10). Todavia, impõe-se, ainda, que, em função da idade, nos termos da lei, o menor preste a sua anuência à recolha de dados pessoais para participação no estudo.
 3 - Pelo exposto, a Comissão Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificado, consignando-se, nos termos dos artigos 28° e 29° da Lei 67/98, de 26.10, o seguinte:
-Responsável pelo tratamento: António Pedro Duarte e Ana Maria Gomes Branco
+Responsável pelo tratamento: [nome]
 Finalidade: estudo da qualidade de ensino em Educação Física e a satisfação com a formação contínua.
 Categoria de Dados pessoais tratados: imagens recolhidas nas aulas de Educação Fisica.
 Entidades a quem podem ser comunicados: Não há.
@@ -109,7 +108,7 @@ Interconexões de tratamentos: Não há.
 Transferências de dados para países terceiros: Não há.
 Prazo de conservação: o código do titular deve ser destruído um mês após o fim do estudo.
 Lisboa, 28 deSe Seceto de2005
-Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado António (Relatora), Carlos
+Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado [nome] (Relatora), Carlos
 Campos Lobo, Luís Barroso, ze
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

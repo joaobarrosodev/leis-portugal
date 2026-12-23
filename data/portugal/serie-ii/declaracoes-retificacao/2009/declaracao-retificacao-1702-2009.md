@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1702/2009
 
-Por ter sido publicada com inexactidão a 1ª Vogal Suplente, do elenco do júri do concurso para um (1) lugar de Técnico Especialista de 1ª classe de Análises Clínicas e Saúde Pública da Carreira Técnica de Diagnóstico e Terapêutica, constante no n.º 13 do aviso de abertura de concurso n.º 7969/2009, publicado no Diário da República, 2.ª série, n.º 71 de 13 de Abril, rectifica-se que onde se lê" Maria Clarisse Riso Baptista Domingues Vinagre, Técnica Especialista de 1ª classe de Análises Clínicas e Saúde Pública da carreira de Diagnóstico e Terapêutica, do Hospital D. Estefânia;" deve ler-se "Maria Clara Tiago da Câmara Mirante, Técnica Especialista de 1ª classe de Análises Clínicas e Saúde Pública da carreira de Diagnóstico e Terapêutica, do Centro Hospitalar de Lisboa Ocidental E.P.E. - Hospital de Santa Cruz;"
+Por ter sido publicada com inexactidão a 1ª Vogal Suplente, do elenco do júri do concurso para um (1) lugar de Técnico Especialista de 1ª classe de Análises Clínicas e Saúde Pública da Carreira Técnica de Diagnóstico e Terapêutica, constante no n.º 13 do aviso de abertura de concurso n.º 7969/2009, publicado no Diário da República, 2.ª série, n.º 71 de 13 de Abril, rectifica-se que onde se lê" [nome], Técnica Especialista de 1ª classe de Análises Clínicas e Saúde Pública da carreira de Diagnóstico e Terapêutica, do Hospital D. Estefânia;" deve ler-se "[nome], Técnica Especialista de 1ª classe de Análises Clínicas e Saúde Pública da carreira de Diagnóstico e Terapêutica, do Centro Hospitalar de Lisboa Ocidental E.P.E. - Hospital de Santa Cruz;"
 
 15 de Junho de 2009. - O Presidente do Conselho Directivo, Luís Manuel Morgado Tavares.
 

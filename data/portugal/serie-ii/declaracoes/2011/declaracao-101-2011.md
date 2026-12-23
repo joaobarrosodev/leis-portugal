@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 101/2011
 
-Torna-se público que o Secretário de Estado da Administração Local, por despacho de 5 de Abril de 2011, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de Novembro, e nos termos e para os efeitos previstos no artigos 1.º, 2.º e 3.º, todos do mesmo decreto-lei, sob proposta da Câmara Municipal de Elvas, aprovou o mapa de parcelas e a planta de identificação de parcelas constantes da IT n.º I-000354-2011, de 28 de Março de 2011, da Direcção-Geral das Autarquias Locais, cuja expropriação, com carácter urgente, é necessária à "Requalificação da Estrada Nacional n.º 4 - 1.ª fase (entre a rotunda do Lidl e as Sochinhas - 2.º troço)", com os fundamentos de facto e de direito aí expostos e tendo em consideração os documentos constantes do processo n.º 13.004.11/DMAJ, daquela Direcção-Geral, onde podem ser consultados.
+Torna-se público que o Secretário de Estado da Administração Local, por despacho de 5 de Abril de 2011, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de Novembro, e nos termos e para os efeitos previstos no artigos 1.º, 2.º e 3.º, todos do mesmo decreto-lei, sob proposta da Câmara Municipal de Elvas, aprovou o mapa de parcelas e a planta de identificação de parcelas constantes da IT n.º I-000354-2011, de 28 de Março de 2011, da Direcção-Geral das Autarquias Locais, cuja expropriação, com carácter urgente, é necessária à "Requalificação da Estrada [morada] - 1.ª fase (entre a rotunda do Lidl e as Sochinhas - 2.º troço)", com os fundamentos de facto e de direito aí expostos e tendo em consideração os documentos constantes do processo n.º 13.004.11/DMAJ, daquela Direcção-Geral, onde podem ser consultados.
 
 Mapa de parcelas
 

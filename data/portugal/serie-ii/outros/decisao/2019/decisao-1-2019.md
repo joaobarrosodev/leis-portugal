@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Para efeitos do disposto no n.º 6 do artigo 36.º da portaria n.º 83-A/2009, d
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2019/12/239000000/0031000310.pdf)
 
-14 de junho de 2019. - O Júri: Daniel António da Silva Guedes - Sérgio Manuel Barbosa Monteiro - Maria Helena Romão da Rocha.
+14 de junho de 2019. - O Júri: [nome] - [nome] - [nome].
 
 312794683

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3104-1922-569336
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3104-1922-569336
+  content_url: https://files.diariodarepublica.pt/1s/1922/03/04400/01890190.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5436ae5cf5dbc4b413252ff8ed5515c52eb0be06c9ea3386290d9c46cef969fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:44Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3104
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/04400/01890190.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/04400/01890190.pdf)
+
+Considerando que algumas companhias de seguros e sociedades mútuas, exploradoras do ramo do seguros contra desastres no trabalho, fazem (nos vários casos de incapacidado permanente ou morte dos seus segurados ou associados) acordos, que não têm sido enviados ao Instituto de Seguros Sociais Obrigatórios e de Previdência Geral; .
+
+Considerando que assim fica o dito Instituto inibido de exercer uma fiscalização conveniente e regular sôbre os cálculos das ponsões, em tais casos, é sôbre correspondentes reservas matemáticas de que se tenham tornado responsáveis as entidades seguradoras;
+
+Considerando que para tanto se faz mester que lhe sejam remetidos duplicados desses acordos realizados com os sinistrados ou com quem de direito; e
+
+- Tendo em vista o disposto no decreto com fórça de lei n.º 5:637, de 10 de Maio de 1919, que criou o seguro social obrigatório contra desastres no trabalho, o sob proposta do Conselho de Administração do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral:
+
+Manda o Govêrno da República Portaguesa, pelo Mipistro do Trabalho, que os duplicados de tais acordos, realizados entre as entidades seguradoras e os sinistrados, pessoas de família ou interessados, sejam enviados ao Instituto do Seguros Sociais Obrigatórios o de Previdência Geral pelo juiz do Tribunal de Desastres no Trabalho depois de os originais terem sido, imediatamente à sua celebração, homologados pelo competente juiz e quo dâsses duplicados conste que esta homologação está feita.
+
+Paços do Govêrno da República, 4 de Março de 1922. —O Ministro do Trabalho, Vaseo Borges. -

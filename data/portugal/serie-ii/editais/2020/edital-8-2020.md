@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Regime de Suplência - Ausências dos membros do Executivo
 
 Considerando a atual composição e distribuição de pelouros do executivo em funções da Câmara Municipal de Santana, determino o seguinte regime de suplência, por motivo de ausência ou impedimento de qualquer um dos seus membros:
 
-1 - O Presidente da Câmara é substituído pela Senhora Vice-Presidente Élia Maria Freitas Gouveia e, na ausência ou impedimento desta, pelo Senhor Vereador Gabriel Eduardo Rodrigues Faria;
+1 - O Presidente da Câmara é substituído pela Senhora [nome] e, na ausência ou impedimento desta, pelo Senhor [nome];
 
-2 - A Senhora Vice-Presidente Élia Maria Freitas Gouveia será substituída pelo Senhor Vereador Gabriel Eduardo Rodrigues Faria e, na ausência ou impedimento deste, pelo Presidente da Câmara;
+2 - A Senhora [nome] será substituída pelo Senhor [nome] e, na ausência ou impedimento deste, pelo Presidente da Câmara;
 
-3 - O Senhor Vereador Gabriel Eduardo Rodrigues Faria será substituído pelo Presidente da Câmara e, na ausência ou impedimento deste, pela Senhora Vice-Presidente Élia Maria Freitas Gouveia;
+3 - O Senhor [nome] será substituído pelo Presidente da Câmara e, na ausência ou impedimento deste, pela Senhora [nome];
 
 4 - O exercício de funções em suplência abrange plenos poderes para agir em meu nome, incluindo os poderes em mim delegados, assim como a movimentação de contas bancárias tituladas pela autarquia, de acordo com o disposto no ponto 2.9.10.1.2 do [Decreto-Lei n.º 54-A/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-1999-514178), de 22 de fevereiro.
 

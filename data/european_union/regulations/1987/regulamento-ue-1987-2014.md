@@ -1,0 +1,187 @@
+---
+schema_version: '1.0'
+id: eu:celex:31987R2014:por
+title: Regulamento (CEE) nº 2014/87 da Comissão, de 8 de Julho de 1987
+short_title: null
+summary: Regulamento (CEE) nº 2014/87 da Comissão, de 8 de Julho de 1987, que fixa as taxas das restituições aplicáveis a
+  certos produtos do sector do açúcar exportados sob a forma de mercadorias não abrangidas pelo Anexo II do Tratado
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1987/2014
+official_date: null
+publication_date: '1987-07-09'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 189 de 9.7.1987
+  number: '189'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/57dd5f9b-6fdc-4154-96c4-372f2786ad30.0009.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31987R2014
+  eli: http://data.europa.eu/eli/reg/1987/2014/oj
+  oj: oj:JOL_1987_189_R_0019_030
+  dre: null
+  dre_path: null
+  internal: eu:celex:31987R2014:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31987R2014
+  metadata_url: http://publications.europa.eu/resource/cellar/57dd5f9b-6fdc-4154-96c4-372f2786ad30.0009
+  content_url: http://publications.europa.eu/resource/cellar/57dd5f9b-6fdc-4154-96c4-372f2786ad30.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:14Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-05-13T16:57:47.633+02:00'
+integrity:
+  source_sha256: a13923028ff0337791c045e47630e6dc074814e3b7289f5101b27c9739c38ea3
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:14Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships: []
+article_structure:
+  article_count: 1
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:14Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) nº 2014/87 da Comissão, de 8 de Julho de 1987
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/57dd5f9b-6fdc-4154-96c4-372f2786ad30.0009.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 2014/87 DA COMISSÃO de 8 de Julho de 1987 que fixa as taxas das restituições aplicáveis a certos produtos do sector do açúcar exportados sob a forma de mercadorias não abrangidas pelo Anexo II do Tratado
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 1785/81 do Conselho, de 30 de Junho de 1981 , que estabelece a organização comum de mercado no sector do açúcar ('), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 229/87 (2), e, nomeadamente, o n.º 4, alínea a) e o n.º 7 do seu artigo 19?,
+
+Considerando que, nos termos dos n ?s 1 e 2 do artigo 19 ? do Regulamento (CEE) n.º 1785/81 , para os produtos referidos no n.º 1 , alíneas a), c), d), f) e g) do artigo 1 ? desse regulamento, pode ser concedida uma restituição à exportação quando esses produtos forem exportados sob a forma de mercadorias indicadas no Anexo I do referido regulamento ; que o Regulamento (CEE) n.º 3035/80 do Conselho, de 11 de Novembro de 1980 , que estabelece, para certos produtos agrícolas exportados sob a forma de mercadorias não abrangidas pelo Anexo II do Tratado, as regras gerais relativas à concessão das restituições à exportação e os critérios de fixação do seu montante (3), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 2223/86 (4), especificou de entre esses produtos aqueles para os quais é necessário fixar uma taxa de restituição aplicável por ocasião da sua exportação sob a forma de mercadorias indicadas no Anexo I do Regulamento (CEE) n.º 1785/81 ;
+
+Considerando que, nos termos do n.º 1 , primeiro parágrafo, do artigo 4? do Regulamento (CEE) n.º 3035/80, a taxa da restituição por 100 quilogramas da cada um dos produtos de base considerados deve ser fixada em relação a cada mês ; que, nos termos do n.º 2 do mesmo artigo, é necessário, para a determinação dessa taxa, ter em conta, nomeadamente :
+
+a) Por um lado, os custos médios de abastecimento em produtos de base das indústrias transformadoras no mercado da Comunidade e, por outro lado, os preços praticados no mercado mundial ;
+
+b) O nível das restituições aplicáveis à exportação dos produtos agrícolas transformados abrangidos pelo
+
+Anexo II do Tratado cujas condições de fabrico sejam comparáveis ;
+
+c) A necessidade de assegurar condições iguais de concorrência entre as indústrias que utilizem produtos comunitários e as que utilizem produtos de países terceiros sob o regime de tráfego de aperfeiçoamento activo ;
+
+(') JO n.º L 177 de 1 . 7. 1981 , p. 4.
+
+(2) JO n.º L 25 de 28 . 1 . 1987, p . 1 .
+
+(3) JO n.º L 323 de 29. 11 . 1980, p. 27.
+
+(4) JO n.º L 194 de 17. 7. 1986, p. 1 .
+
+Considerando que o n.º 3 do artigo 4? do Regulamento
+
+(CEE) n.º 3035/80 prevê que, para a fixação da taxa da restituição, se deve ter em conta, se for caso disso, as restituições a produção, as ajudas ou as outras medidas de efeito equivalente aplicáveis em todos os Estados-membros, em conformidade com as disposições do regulamento que estabelece a organização comum de mercado no sector em causa no que diz respeito aos produtos de base indicados no Anexo A do referido regulamento, ou aos produtos a eles equiparados ;
+
+Considerando que o Regulamento (CEE) n.º 1010/86 do Conselho, de 26 de Março de 1986, que estabelece as regras gerais aplicáveis à restituição à produção para certos produtos da indústria química (*), prevê a concessão de restituições à produção ao açúcar branco, açúcar em bruto, certos xaropes de sacarose da subposição 17.02 D ex II da pauta aduaneira comum com uma determinada pureza, bem como à isoglicose não transformada da subposição 17.02 D I, que sejam utilizados para o fabrico de produtos químicos determinados no anexo do mesmo regulamento ; que esse regime de restituições à produção foi estabelecido a fim de, nomeadamente, colocar progressivamente os transformadores comunitários em condições comparáveis às dos transformadores que utilizem açúcar ao preço do mercado mundial ; que, por conseguinte, na falta de provas que o produto de base não tenha beneficiado da restituição à produção, é necessário prever que o montante da restituição à exportação seja reduzido do montante da restituição à produção aplicada, no dia da aceitação da declaração de exportação, ao produto de base considerado ;
+
+Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de Gestão do Açúcar,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+Artigo IP 1.
+
+Sem prejuízo dos n?s 2 e 3, as taxas das restituições aplicáveis aos produtos de base que figuram no Anexo A do Regulamento (CEE) n.º 3035/80 e referidos nos n?# 1 e 2 do artigo 1 ? do Regulamento (CEE) n.º 1785/81 , exportados sob a forma de mercadorias abrangidas pelo Anexo I do Regulamento (CEE) n.º 1785/81 , são fixadas como se indica no anexo do presente regulamento.
+
+O JO n.º L 94 de 9. 4. 1986, p. 9.
+
+2. Para os produtos químicos indicados no anexo do Regulamento (CEE) n.º 1010/86, as taxas das restituições referidas no anexo do presente reuglamento serão aplicadas contra a apresentação, no momento da realização das formalidades alfandegárias de exportação e mediante o pedido de pagamento da restituição à exportação, da prova que, para os produtos de base que tenham servido ao fabrico desses produtos químicos a exportar, o benefício da concessão, prevista pelo regulamento pré-citado, não foi e não será pedido.
+
+A prova referida no primeiro parágrafo será fornecida pela apresentação, pelo exportador, de uma declaração do transformador do produto de base em causa, atestando que o benefício de uma restituição à produção prevista
+
+pelo Regulamento (CEE) n.º 1010/86 não foi e não será pedido.
+
+3 . Se não for fornecida a prova referida no n.º 2, a taxa da restituição à exportação :
+
+a) Válida no dia da exportação da mercadoria, quando não houver fixação antecipada dessa taxa, ou
+
+b) Fixada antecipadamente ;
+
+será reduzida do montante da restituição à produção aplicável, por força do Regulamento (CEE) n.º 1010/86, ao produto de base no dia da aceitação da declaração de exportação da mercadoria.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor em 9 de Julho de 1987 .
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros .
+
+Feito em Bruxelas, em 8 de Julho de 1987.
+
+Pela Comissão
+
+COCKFIELD Vice-Presidente
+
+ANEXO do regulamento da Comissão, de 8 de Julho de 1987, que fixa as taxas das restituições aplicáveis a certos produtos do sector do açúcar exportados sob a forma de mercadorias não abrangidas pelo Anexo II do Tratado
+
+Taxas das restituições | Açúcar branco : | 45,42
+
+em ECUs/100 kg :
+
+Açúcar em bruto :
+
+39,09 Xaropes de beterraba ou de cana, que contenham, em peso, no estado seco,
+
+| 85 % ou mais de sacarose (incluindo o | S (') |
+| --- | --- |
+| açúcar invertido expresso em sacarose) : | 45,42 x |
+
+Melaços :
+
+Isoglicose (2) :
+
+(') « S » representa :
+
+100 45,42 (3)
+
+— o teor de sacarose (incluindo a açúcar invertido expresso em sacarose) do xarope em questão, quando a pureza deste for igual ou superior a 98 % , —- o teor do açúcar extraível do xarope em questão, quando a pureza deste for igual ou superior a 85 % , mas inferior a 98 % , em 100 quilogramas de xarope.
+
+(*) Produtos obtidos por isomerização de glicose, que tenham um teor em peso, no estado seco, de, pelo menos, 41 % de fructose e cujo teor total, em peso, no estado seco, de polissacarídeos e de oligossacarídeos, incluindo o teor de dissacarídeos ou trissacarídeos, não exceda 8,5 % .
+
+(3) Montante da restituição por 100 quilogramas de matéria seca.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Deliberação n.º 981/2003. - Deliberação do conselho de administração do I
 
 2.º O regulamento constitui anexo à presente deliberação, dela fazendo parte integrante.
 
-12 de Junho de 2003. - O Conselho de Administração: Maurício Besel Levy - António Vasco Guimarães da Silva - Raul António de Sá Vilaça e Moura.
+12 de Junho de 2003. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 Regulamento sobre Construção, Entrada em Serviço e Exploração de Funiculares
 

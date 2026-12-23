@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,12 +140,12 @@ d) Cursos de pós-graduação na área do Direito Comunitário.
 
 10 - O júri do concurso terá a seguinte composição:
 
-Presidente - Prof. Doutor Diogo Leite de Campo, professor catedrático da Faculdade de Direito de Coimbra.
+Presidente - Prof. Doutor [nome], professor catedrático da Faculdade de Direito de Coimbra.
 
 Vogais:
 
-Mestre Carlos Manuel Gonçalves Costa, professor-adjunto de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professor-adjunto de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 
-Mestre Maria da Graça Luís da Conceição Joaquim, professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 
 17 de Março de 2002. - A Presidente do Conselho Directivo, Eunice Rute Gonçalves.

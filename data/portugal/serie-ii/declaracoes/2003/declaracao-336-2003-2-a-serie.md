@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Associação de Estudantes do Instituto Politécnico da Guarda - Euro 16 000;
 
 Associação de Estudantes da Escola Superior de Enfermagem da Guarda - Euro 2075;
 
-Associação Cultural Copituna d'Oppidana - Euro 1250;
+Associação Cultural [nome] - Euro 1250;
 
 Aquilo Teatro, C. R. L. - Euro 7500.
 

@@ -4,7 +4,7 @@ id: pt:dre:117471270:por
 title: Decreto do Presidente da República n.º 96-AG/2018
 short_title: null
 summary: É indultado, parcialmente, na medida de um ano da pena de prisão de dois anos e nove meses suspensa por igual período,
-  aplicada a António Baptista dos Santos no Proc.º n.º 129/14.8GEPNF
+  aplicada a [nome] no Proc.º n.º [número]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 20 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado, parcialmente, na medida de um ano da pena de prisão de dois anos e nove meses suspensa por igual período, aplicada a António Baptista dos Santos no Proc.º n.º 129/14.8GEPNF.
+É indultado, parcialmente, na medida de um ano da pena de prisão de dois anos e nove meses suspensa por igual período, aplicada a [nome] no Proc.º n.º [número].
 
 Assinado em 20 de dezembro de 2018.
 

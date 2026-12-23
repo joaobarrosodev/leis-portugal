@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,9 +113,9 @@ Considerando que todos os titulares de cargos dirigentes têm já elevadas respo
 
 Considerando que o disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, prevê a possibilidade de os cargos dirigentes serem exercidos em regime de substituição;
 
-O Sr. Dr. José Manuel Domingos Marques reúne todos os requisitos legais para o provimento do cargo conforme os previstos no artigo 12.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, por remissão para o artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, porquanto é trabalhador em funções públicas por tempo indeterminado, licenciado em Economia, é dotado de competência e aptidão para o exercício do cargo, com mais de 4 anos de experiência profissional em funções, cargos, carreiras ou categoria para cujo exercício ou provimento seja exigível uma licenciatura.
+O Sr. Dr. [nome] reúne todos os requisitos legais para o provimento do cargo conforme os previstos no artigo 12.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, por remissão para o artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, porquanto é trabalhador em funções públicas por tempo indeterminado, licenciado em Economia, é dotado de competência e aptidão para o exercício do cargo, com mais de 4 anos de experiência profissional em funções, cargos, carreiras ou categoria para cujo exercício ou provimento seja exigível uma licenciatura.
 
-Designo, em comissão de serviço, em regime de substituição nos termos do disposto na alínea b) do n.º 1 do artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, conjugado com o artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Sr. Dr. José Manuel Domingos Marques para o cargo de Chefe de Divisão Financeira - cargo de direção intermédia de 2.º grau.
+Designo, em comissão de serviço, em regime de substituição nos termos do disposto na alínea b) do n.º 1 do artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, conjugado com o artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Sr. Dr. [nome] para o cargo de Chefe de Divisão Financeira - cargo de direção intermédia de 2.º grau.
 
 A presente designação em comissão de serviço em regime de substituição produz efeitos até à conclusão do procedimento concursal de recrutamento a decorrer.
 

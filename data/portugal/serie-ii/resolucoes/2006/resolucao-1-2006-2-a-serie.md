@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,8 +75,8 @@ relationships:
 - type: amended_by
   target: pt:dre:1265216:por
   label: "Mantida em exercício de funções, até à conclusão do processo de extinção e fusão parcial do Instituto de Formação\
-    \ Turística (INFTUR) a Lic. Maria Cecília Espinha da Silveira, no cargo de vogal do conselho de administração daquele\
-    \ organismo, nomeada no presente diploma, pelo DESP.12021/2007.02.05.2007.SETU-MEI, DR.IIS [115] de 18.06.2007\0\0"
+    \ Turística (INFTUR) a Lic. [nome], no cargo de vogal do conselho de administração daquele organismo, nomeada no presente\
+    \ diploma, pelo DESP.12021/2007.02.05.2007.SETU-MEI, DR.IIS [115] de 18.06.2007\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/12021-2007-1265216
   date: '2007-05-02'
 - type: cites
@@ -113,7 +115,7 @@ Assim:
 
 Nos termos do artigo 8.º do Estatutos do Instituto de Formação Turística, aprovados pelo [Decreto-Lei n.º 277/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2001-626254), de 19 de Outubro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro da Economia e da Inovação, a licenciada Maria Cecília Espinha da Silveira vogal do conselho de administração do Instituto de Formação Turística, até ao termo do mandato do actual conselho de administração.
+1 - Nomear, sob proposta do Ministro da Economia e da Inovação, a licenciada [nome] vogal do conselho de administração do Instituto de Formação Turística, até ao termo do mandato do actual conselho de administração.
 
 2 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 
@@ -121,30 +123,4 @@ Nos termos do artigo 8.º do Estatutos do Instituto de Formação Turística, ap
 
 ## ANEXO — Síntese curricular
 
-Nome - Maria Cecília Espinha da Silveira.
-
-Naturalidade - Lisboa.
-
-Data de nascimento - 26 de Junho de 1961.
-
-Formação académica:
-
-Licenciatura em Economia, em 1984, pela Faculdade de Economia da Universidade Nova de Lisboa;
-
-Pós-graduação em Estudos Europeus - Dominante Económica, CEE, da Universidade Católica Portuguesa.
-
-Carreira profissional:
-
-Desde Setembro de 2004, directora de serviços do Núcleo de Administração do Departamento de Prospectiva e Planeamento, do Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional;
-
-De Janeiro a Setembro de 2004, chefe de divisão de Organização e Planeamento Interno da Direcção-Geral do Turismo;
-
-De Julho de 1995 a Janeiro de 2004, directora de serviços Administrativos e Financeiros da Direcção-Geral do Turismo;
-
-De Fevereiro de 1994 a Junho de 1995, directora de serviços de Instalações, Planeamento e Informática da Direcção-Geral dos Registos e Notariados, acumulando com a Direcção de Serviços Administrativa e Financeira;
-
-De Setembro de 1990 a Fevereiro de 1994, chefe de divisão de Estudos e Racionalização Administrativa do Gabinete Estudos e Planeamento do Ministério da Justiça;
-
-Em Julho de 1988, posse do lugar de técnico superior de 2.ª classe do Gabinete de Estudos e Planeamento do Ministério da Justiça;
-
-De Maio de 1985 a Julho de 1988, responsável pela coordenação da Repartição Administrativa e pelo desenvolvimento de projectos de simplificação administrativa, em contrato de avença, no Gabinete de Estudos e Planeamento do Ministério da Justiça.
+[…]

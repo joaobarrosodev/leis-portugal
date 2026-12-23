@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2232116:por
 title: Deliberação n.º 671/2012
 short_title: null
-summary: O conselho de administração do Centro Hospitalar de Lisboa Central, E. P. E., delega competências na Dr.ª Teresa
-  Ribeiro, administradora hospitalar
+summary: O conselho de administração do Centro Hospitalar de Lisboa Central, E. P. E., delega competências na Dr.ª [nome],
+  administradora hospitalar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 O Conselho de Administração do Centro Hospitalar de Lisboa Central, E. P. E., reunido em 2 de maio de 2012, ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativo e do n.º 3 do artigo 7.º dos Estatutos, constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, aplicáveis ao Centro Hospitalar de Lisboa Central, E. P. E., por força do n.º 2 do artigo 1.º do Decreto-Lei n.º 50-A/2007, de 28 de fevereiro, delibera delegar:
 
-1 - Na Senhora Dra. Teresa Ribeiro, Administradora Hospitalar dos Serviços de Gestão Hoteleira de S. José e Capuchos, os poderes necessários, para a autorização de requisições de transporte de doentes referentes a todas as unidades do CHLC, com efeitos a partir de 2 de maio de 2012, sem a faculdade de subdelegar.
+1 - Na Senhora Dra. [nome], Administradora Hospitalar dos Serviços de Gestão Hoteleira de S. José e Capuchos, os poderes necessários, para a autorização de requisições de transporte de doentes referentes a todas as unidades do CHLC, com efeitos a partir de 2 de maio de 2012, sem a faculdade de subdelegar.
 
 2 - A presente delegação de competências não prejudica o poder que o Conselho de Administração do Centro Hospitalar de Lisboa Central, E. P. E., tem para avocar ou revogar os atos praticados.
 
-Mais determina o Conselho de Administração que a Dra. Teresa Ribeiro, fica igualmente responsável pela Direção dos serviços de gestão hoteleira das unidades hospitalares Curry Cabral e Maternidade Alfredo da Costa, com efeitos a 2 de maio de 2012.
+Mais determina o Conselho de Administração que a Dra. [nome], fica igualmente responsável pela Direção dos serviços de gestão hoteleira das unidades hospitalares [nome], com efeitos a 2 de maio de 2012.
 
 9 de maio de 2012. - O Diretor da Área Estratégica de Recursos Humanos, António Pedro Romano Delgado.
 

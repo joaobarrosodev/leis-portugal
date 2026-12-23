@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 459/2004. - Por deliberação do conselho de administração deste Centro Hospitalar de 24 de Abril de 2003:
 
-Maria Filomena dos Santos Oliveira Martins Policarpo de Oliveira, assistente hospitalar de radiodiagnóstico - autorizada a licença sem vencimento de longa duração, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 24 de Abril de 2004.
+[nome], assistente hospitalar de radiodiagnóstico - autorizada a licença sem vencimento de longa duração, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 24 de Abril de 2004.
 
 16 de Março de 2004. - O Vogal do Conselho de Administração, José Torcato M. Marques.

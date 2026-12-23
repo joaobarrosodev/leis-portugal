@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 599/2004 (2.ª série)
 
-Edital n.º 599/2004 (2.ª série). - 1 - Manuel de Almeida Correia, professor-coordenador e director em substituição da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º, 24.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias úteis, concurso documental para admissão de um assistente para a área científica de Anatomia Patológica, Citológica e Tanatológica do Departamento das Ciências e Tecnologias Laboratoriais e Intervenção Comunitária, da Escola Superior de Tecnologia da Saúde de Lisboa.
+Edital n.º 599/2004 (2.ª série). - 1 - [nome], professor-coordenador e director em substituição da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º, 24.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias úteis, concurso documental para admissão de um assistente para a área científica de Anatomia Patológica, Citológica e Tanatológica do Departamento das Ciências e Tecnologias Laboratoriais e Intervenção Comunitária, da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 2 - As vagas colocadas a concurso enquadram-se no despacho n.º 337/2004 (2.ª série), de 3 de Dezembro de 2003, publicado no Diário da República, 2.ª série, n.º 6, de 8 de Janeiro de 2004, que atribui a esta Escola Superior a quota de docentes ETI padrão.
 
@@ -182,18 +184,18 @@ A documentação apresentada pelos candidatos respeitante a concursos que tenham
 
 18 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa em 21 de Abril de 2004, é a seguinte:
 
-Presidente - Mestre Elisa da Conceição Durão Machado Caria, professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
+Presidente - Mestre [nome], professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Vogais efectivos:
 
-Dr.ª Maria Fernanda Quintino da Cunha, professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
+Dr.ª [nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Mestre Renato Danton Sampaio Ribeiro Abreu, professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Vogais suplentes:
 
-Dr.ª Anabela Rodrigues da Graça, professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
+Dr.ª [nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Dr. Lino Jorge de Jesus Mendes, professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa.
+Dr. [nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 18 de Maio de 2004. - O Director, em substituição, Manuel de Almeida Correia.

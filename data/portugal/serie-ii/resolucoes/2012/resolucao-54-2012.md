@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Assim:
 
 Nos termos do n.º 4 do artigo 9.º do [Decreto-Lei n.º 136/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2012-178531), de 12 de julho, dos n.os 2 e 3 do artigo 13.º Decreto -Lei n.º 71/2007, de 27 de março, alterado e republicado em anexo ao Decreto -[Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 18 de janeiro, retificado pela Declaração de Retificação n.º 2/2012, de 25 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar, sob proposta do Ministro de Estado e das Finanças e do Ministro Adjunto e dos Assuntos Parlamentares, Alda Maria das Neves Carneiro de Caetano Carvalho, Carlos Manuel Matias Coimbra e Maria Helena Sousa Cordeiro, respetivamente para os cargos de presidente e vogais do Instituto Nacional de Estatística, I.P., cujas idoneidade, experiência e competência profissionais, são patentes nas sinopses curriculares que constam do anexo à presente resolução e da qual fazem parte integrante.
+1 - Designar, sob proposta do Ministro de Estado e das Finanças e do Ministro Adjunto e dos Assuntos Parlamentares, Alda Maria das Neves Carneiro de Caetano Carvalho, [nome], respetivamente para os cargos de presidente e vogais do Instituto Nacional de Estatística, I.P., cujas idoneidade, experiência e competência profissionais, são patentes nas sinopses curriculares que constam do anexo à presente resolução e da qual fazem parte integrante.
 
 2 - Estabelecer que a presente resolução produz efeitos a partir do dia 1 de janeiro de 2013.
 
@@ -126,9 +128,9 @@ Nos termos do n.º 4 do artigo 9.º do [Decreto-Lei n.º 136/2012](https://diari
 
 ## ANEXO — Notas curriculares (síntese)
 
-1. Nome: Alda Maria das Neves Carneiro de Caetano Carvalho
+1. Nome: [nome]
 
-Data de nascimento: 3 de Julho de 1948
+Data de nascimento: [data]
 
 2. Formação académica: Licenciatura em Economia, em 1972, pelo Instituto Superior de Ciências Económicas e Financeiras (ISCEF)
 
@@ -144,104 +146,6 @@ Presidente da Assembleia Geral da ADISEGI; Diretora-geral do Departamento Prospe
 
 Membro do Conselho Geral da Ordem dos Economistas.
 
-Nota curricular de Carlos Manuel Matias Coimbra
+Nota curricular de [nome]
 
-1-Dados Pessoais:
-
-Nome: Carlos Manuel Matias Coimbra
-
-Data de Nascimento: 7/5/1960
-
-Formação Académica: Licenciatura em Economia pelo ISEG em 1983. Provas de Aptidão Pedagógica e de Capacidade Científica no ISCTE prestadas em 1993.
-
-Atividade profissional atual: Diretor do Departamento de Contas Nacionais do INE.
-
-Funções anteriores:
-
-De 2004 a 2007, Departamento de Estatística do Banco de Portugal - Diretor Adjunto.
-
-De 2001 a 2004, Departamento de Estudos Económicos do Banco de Portugal - coordenador da área de economia portuguesa.
-
-Em 2000, Coordenador da Equipa de Missão do Ministério das Finanças da Presidência Portuguesa da União Europeia, e representação do país no Comité Económico e Financeiro. Distinguido com louvor pelo Ministro das Finanças (publicado no Diário da República).
-
-De 1998 a 2000, Assessor Económico do Primeiro-Ministro com responsabilidades de acompanhamento da conjuntura económica e de apoio técnico à negociação da Agenda 2000, tendo a este respeito merecido o louvor do Primeiro-Ministro (publicado no Diário da República).
-
-De 1995 a 1998, Departamento de Estudos Económicos do Banco de Portugal - coordenador do núcleo de análise de conjuntura.
-
-De 1991 a 1995, Gabinete de Estudos do INE - coordenador do núcleo de contas nacionais trimestrais.
-
-De 1985 a 1991, Economista do Gabinete de Estudos da Confederação Geral dos Trabalhadores Portugueses.
-
-De 1983 a 1985, Assessor técnico de associações sindicais para a negociação coletiva de Acordos de Empresa nos sectores das comunicações e do audiovisual.
-
-Outras atividades:
-
-Professor Auxiliar Convidado do Departamento de Economia do ISCTE.
-
-Nota curricular de Helena Cordeiro
-
-1-Dados Pessoais:
-
-Nome: Maria Helena Sousa Cordeiro
-
-Data de Nascimento: 30 de abril de 1950
-
-2-Formação Académica:
-
-Licenciatura em Economia, 1973 pelo Instituto Superior de Economia (ISCEF/ ISEG); Curso Mestrado (incompleto) na UNL
-
-Executive Development Program, Management and Strategic Planning, Harvard Business School, Cambridge, Massachussets, USA, 2000/2002
-
-3-Atividade profissional atual:
-
-Vogal do Conselho Diretivo do Instituto Nacional de Estatística, I.P. Nov./2005
-
-4-Funções anteriores
-
-Jan. 2004/Nov.2005: Assessor do Departamento de Prospetiva e Planeamento
-
-Set. 1993/Nov.2003:
-
-.Membro do Conselho de Administração do Grupo Banco Mundial
-
-.Principal negociador de Portugal nas reconstituições financeiras da (IDA)
-
-.Membro do CA do Fundo Multilateral para Investimento (MIF/BID)
-
-.Membro do Conselho e da Assembleia do Fundo Mundial para o Ambiente
-
-.Delegada à Conferência da ONU sobre o Financiamento do Desenvolvimento e outros (ECOSOC, UNDP; UNEP)
-
-Setembro 1985 a Setembro de 1993:
-
-.Funcionário do Banco Mundial
-
-Novembro 1979 a Julho de 1985:
-
-.Diretor de Serviços, Chefe de Divisão e TSP do DPP
-
-.Membro da equipa p/programas de estabilização e do Artigo IV do IMF
-
-.Membro das delegações de negociação de empréstimos do Banco Mundial
-
-.Membro dos exames anuais e reuniões ministeriais da OECD e da EFTA
-
-.Representante em vários Comités e Grupos de Trabalho da OECD
-
-Setembro 1978 a Outubro de 1979:
-
-.OECD, Departamento Económico e Estatístico
-
-Setembro de 1976 a Agosto de 1978:
-
-.Adjunto do Gabinete do Ministro das Finanças
-
-Novembro de 1971 a Agosto de 1976:
-
-.Técnico Superior da JNICT, CNA, CEP e DCP/DPP
-
-5-Outras atividades:
-
-Lecionou no ISEG, ICP e ICS
-
-26162012
+[…]

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Secretaria;
 
 2 Zonas de Parques de recreio;
 
-1 Campo de Jogos e 1 Horta Pedagógica.
+1 Campo de Jogos e 1 [nome].
 
 2.º Seja aprovado o Projecto de Execução, junto como Anexo I, Caderno de Encargos e Convite e demais peças integrantes do processo.
 
@@ -130,9 +132,9 @@ Secretaria;
 
 4.º O Júri do Concurso seja constituído pelos seguintes elementos:
 
-Eng.º Jorge Manuel Coelho Gorjão da Mata, Director de Departamento de Obras Municipais, como Presidente; Eng. Miguel Maria Braz Oliveira Alarcão Bastos Reis Mendes, Chefe de Divisão das Obras Municipais; Henrique Santos, Técnico Superior; Eng.º Fernando Joaquim Batalha Alves, Chefe de Divisão de Logística (suplente); Maria João Santos Maia Lopes, Técnica Superior (suplente);
+Eng.º [nome], Director de Departamento de Obras Municipais, como Presidente; Eng. [nome], Chefe de Divisão das Obras Municipais; [nome], Técnico Superior; Eng.º [nome], Chefe de Divisão de Logística (suplente); [nome], Técnica Superior (suplente);
 
-5.º Sejam designados como peritos: Arq. Armindo Pombo, Chefe de Divisão de Projectos Municipais; Dr. Aníbal Sardinha, Director de Departamento Administrativo Financeiro, e o Dr. António Escaleira, Assessor Jurídico;
+5.º Sejam designados como peritos: Arq. [nome], Chefe de Divisão de Projectos Municipais; Dr. [nome], Director de Departamento Administrativo Financeiro, e o Dr. [nome], Assessor Jurídico;
 
 6.º Que seja nomeado como órgão para prestar esclarecimentos o Departamento de Obras Municipais;
 
@@ -162,7 +164,7 @@ Secretaria;
 
 2 Zonas de Parques de recreio;
 
-1 Campo de Jogos e 1 Horta Pedagógica.
+1 Campo de Jogos e 1 [nome].
 
 O atrás exposto torna indispensável evitar qualquer atraso na execução da obra, sendo assim de considerá-la como eixo prioritário para a "Modernização do Parque Escolar", contemplado na alínea a) do artigo 1.º do Decreto-Lei 34/2009 de 6 de Fevereiro, classificação essa que permite a escolha do procedimento nos termos do n.º 5 da citada norma, que no caso se justifica ser o do Ajuste Directo, previsto no artigo 5.º do mesmo diploma.
 
@@ -170,29 +172,29 @@ O Ajuste Directo, que terá por base o Projecto de Execução, elaborado pela fi
 
 Nos termos previstos no artigo 6.º do mesmo diploma, que impõe o convite a pelo menos três entidades distintas para apresentação de propostas, sugiro que sejam convidadas 13 firmas as quais são:
 
-Sociedade de Construção José Coutinho, S. A.,
+Sociedade de Construção [nome], S. A.,
 
-J. Gomes Construções do Cavado;
+[nome];
 
 Soenvil Sociedade de Empreitadas Vilarinhos, Lda.;
 
 Costa e Carvalho, S. A.;
 
-Teodoro Gomes Alho, S. A.;
+[nome], S. A.;
 
-Construtora Udra, Lda.;
+[nome], Lda.;
 
 Elvisimbra; Lda.;
 
-Cobeng Construtora, Lda.;
+[nome], Lda.;
 
 Nogueira & Matias, Lda.;
 
 Tricivil - Obras Públicas e Construção Civil SA
 
-Os Novos Construtores de Cidalio Soares Ramos, Lda
+[nome], Lda
 
-Construções Gabriel A. S. Couto, SA
+Construções [nome], SA
 
 LUSECA - Soc. De Construções, SA
 
@@ -218,7 +220,7 @@ Secretaria;
 
 2 Zonas de Parques de recreio;
 
-1 Campo de Jogos e 1 Horta Pedagógica.
+1 Campo de Jogos e 1 [nome].
 
 2.º Seja aprovado o Projecto de Execução, junto como Anexo I, Caderno de Encargos e Convite e demais peças integrantes do processo.
 
@@ -226,9 +228,9 @@ Secretaria;
 
 4.º O Júri do Concurso seja constituído pelos seguintes elementos:
 
-- Eng.º Jorge Manuel Coelho Gorjão da Mata, Director de Departamento de Obras Municipais, como Presidente; Eng. Miguel Maria Braz Oliveira Alarcão Bastos Reis Mendes, Chefe de Divisão das Obras Municipais; Henrique Santos, Técnico Superior; Eng.º Fernando Joaquim Batalha Alves, Chefe de Divisão de Logística (suplente); Maria João Santos Maia Lopes, Técnica Superior (suplente);
+- Eng.º [nome], Director de Departamento de Obras Municipais, como Presidente; Eng. [nome], Chefe de Divisão das Obras Municipais; [nome], Técnico Superior; Eng.º [nome], Chefe de Divisão de Logística (suplente); [nome], Técnica Superior (suplente);
 
-5.º Sejam designados como peritos: Arq. Armindo Pombo, Chefe de Divisão de Projectos Municipais; Dr. Aníbal Sardinha, Director de Departamento Administrativo Financeiro, e o Dr. António Escaleira, Assessor Jurídico;
+5.º Sejam designados como peritos: Arq. [nome], Chefe de Divisão de Projectos Municipais; Dr. [nome], Director de Departamento Administrativo Financeiro, e o Dr. [nome], Assessor Jurídico;
 
 6.º Que seja nomeado como órgão para prestar esclarecimentos o Departamento de Obras Municipais;
 

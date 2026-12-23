@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Quadro de Oficiais TMMA
 
 ALF GRAD TEN, os:
 
-TEN TMMA 129421 A, Paulo Fernando Fonseca Costa - BA6
+TEN TMMA [número] A, [nome] - BA6
 
-TEN TMAEQ 132111 A, Miguel Bruno Ascenção Carneiro - BA1
+TEN TMAEQ [número] A, [nome] - BA1
 
 Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2009.
 
 Preenchem vagas em aberto no respectivo Quadro.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TMMA 129117-D Paulo Jorge Martins Figueiredo.
+São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TMMA [número] [nome].
 
 Mantêm o escalão remuneratório em que se encontram.
 

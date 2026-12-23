@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Portaria n.º 1269/2003 (2.ª série). - O [Decreto-Lei n.º 54-A/2000](https://
 
 Determina o n.º 3 daquele artigo que a coordenação, composição e funcionamento do Observatório do QCA III é objecto de portaria do Ministro responsável.
 
-Nestes termos, a portaria n.º 92/2001, publicada na 2.ª série do Diário da República, de 25 de Janeiro, que estabeleceu a composição e funcionamento interno do Observatório do QCA III, designou o Dr. Nuno Gonçalo Castelo Vitorino seu coordenador.
+Nestes termos, a portaria n.º 92/2001, publicada na 2.ª série do Diário da República, de 25 de Janeiro, que estabeleceu a composição e funcionamento interno do Observatório do QCA III, designou o Dr. [nome] seu coordenador.
 
 Sendo a mencionada portaria omissa quanto ao estatuto remuneratório do coordenador foi celebrado entre a Direcção-Geral do Desenvolvimento Regional e o coordenador do Observatório designado um contrato atípico com a finalidade de definir a remuneração deste.
 

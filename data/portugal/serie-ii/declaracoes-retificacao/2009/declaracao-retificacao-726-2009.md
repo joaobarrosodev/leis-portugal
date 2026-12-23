@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 726/2009
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 3180/2009, publicado no Diário da República, 2.ª Série, n.º 26, de 6 de Fevereiro de 2009, rectifica-se que, a pág. 5430, onde se lê «Maria Glória Antunes Fernandes, enfermeira,» deve ler-se «Maria Glória Antunes Fernandes, enfermeira graduada,».
+Por ter saído com inexactidão o aviso n.º 3180/2009, publicado no Diário da República, 2.ª Série, n.º 26, de 6 de Fevereiro de 2009, rectifica-se que, a pág. 5430, onde se lê «[nome], enfermeira,» deve ler-se «[nome], enfermeira graduada,».
 
 26 de Fevereiro de 2009. - O Presidente do Conselho Directivo, Francisco Bandeira.

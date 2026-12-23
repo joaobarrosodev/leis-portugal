@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ Delegação de competências nos membros do Conselho de Gestão para a autoriza�
 
 Ao abrigo das disposições conjugadas do artigo 95.º, n.º 3, da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, que aprova o Regime Jurídico das Instituições de Ensino Superior, do artigo 40.º, n.º 2, dos Estatutos do Instituto Politécnico do Cávado e do Ave atualmente em vigor, homologados pelo [Despacho Normativo n.º 1-A/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-a-2019-122574727) (2.ª série), de 14 de junho e alterados pelo [Despacho Normativo n.º 2/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-2022-178149623), (2.ª série) de 25 de janeiro, dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho de Gestão do Instituto Politécnico do Cávado e do Ave (IPCA) delibera, sem prejuízo das competências específicas legalmente fixadas:
 
-1 - Delegar, desde que, em todos os casos, esteja assegurado o cumprimento das normas legais sobre a autorização e realização da despesa, bem como prévia cabimentação orçamental, no Vice-Presidente, Mestre José Agostinho Veloso da Silva e na Administradora do IPCA, Dr.ª Helena Isabel Gomes Ferrete, a competência para a autorização de pagamentos, sendo necessário, para o efeito, duas assinaturas em conjunto, nos seguintes termos:
+1 - Delegar, desde que, em todos os casos, esteja assegurado o cumprimento das normas legais sobre a autorização e realização da despesa, bem como prévia cabimentação orçamental, no Vice-Presidente, Mestre [nome] e na Administradora do IPCA, Dr.ª [nome], a competência para a autorização de pagamentos, sendo necessário, para o efeito, duas assinaturas em conjunto, nos seguintes termos:
 
 As autorizações de pagamento deverão ser assinadas, em conjunto, sempre pelo Vice-Presidente e pela Administradora;
 
-No caso de ausência ou impedimento do Vice-Presidente ou da Administradora, assinará a autorização de pagamento, em substituição do elemento em falta, a Dr.ª Sofia Mariana Nunes de Sousa Dias Coelho.
+No caso de ausência ou impedimento do Vice-Presidente ou da Administradora, assinará a autorização de pagamento, em substituição do elemento em falta, a Dr.ª [nome].
 
 2 - A presente deliberação produz efeitos no dia seguinte ao da sua publicação no Diário da República, considerando-se ratificados todos os atos entretanto praticados no âmbito dos poderes supramencionados.
 

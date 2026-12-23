@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:860450439:por
 title: Deliberação n.º 461/2024
 short_title: null
-summary: Nomeação da licenciada Cecília Maria Sousa Lopes de Pina, em regime de substituição, como coordenadora da Unidade
-  de Apoio à Gestão das Lojas AIMA Sul e Ilhas III.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Apoio à Gestão das Lojas
+  AIMA Sul e Ilhas III.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Cecília Maria Sousa Lopes de Pina, em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas III (UAGLASI III), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas III (UAGLASI III), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, à Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas III (UAGLASI III), o cargo de dirigente intermédio de 3.º grau.
 
@@ -115,24 +117,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota curricular
 
-Cecília Maria Sousa Lopes de Pina, nascida a 15 de março de 1972 em Lisboa.
-
-Licenciada em Direito pela Faculdade de Direito da Universidade de Lisboa (1990-1995).
-
-Pós-graduada em Direito e Imigração pela Universidade Católica Portuguesa (Lisboa, 2004-2005).
-
-Realizei estágio na Ordem dos Advogados (1997) e exerci advocacia até 2001.
-
-Ingressei na Administração Pública na carreira técnica superior em 2001.
-
-Coordenadora do balcão de atendimento do SEF na Loja do Cidadão de Setúbal (2001-2009).
-
-Apoio jurídico à Direção Regional de Lisboa do SEF (a partir de 2010).
-
-Membro das equipas que procederam a auditorias internas ordinárias realizadas em diversas direções regionais do SEF (2010, 2014 e 2015).
-
-Formadora interna do SEF, na sequência da alteração ao Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro (2015).
-
-Oradora no Encontro sobre Mobilidade Académica, promovido pela CPLP, em representação do SEF (Lisboa, março de 2016).
+[…]
 
 317526557

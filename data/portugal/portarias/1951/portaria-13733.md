@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13733-1951-591158
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13733-1951-591158
+  content_url: https://files.diariodarepublica.pt/1s/1951/11/23100/09580958.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:06:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d28968cad610bc83f4b63eaef1e7b82767c1b4bfcbd84ae6d4db6574fcc5e745
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:06:13Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13733
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/23100/09580958.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/23100/09580958.pdf)
+
+Nos termos e para os efeitos do artigo 1.º do Decreto-Lei n.º 38:271, de 26 de Maio de 1951: manda o Governo da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+A poda dos sobreiros deve apenas ser considerada uma prática cultural que vise a beneficiação das árvores, e não a usufruição de rendimentos subsidiários da sua exploração, e obedecer às regras seguintes:
+
+a) Quando se trate de chaparros (sobreiros ainda não descortiçados) ou de árvores ainda em formação, os cortes limitar-se-ão aos indispensáveis para a selecção das pernadas e braços e para deixar livres de ramos os elementos de sobreiro destinados a futuros descortiçamentos ;
+
+b) Quando se trate de árvores adultas, os cortes só devem visar a manutenção ou restabelecimento do equibrio vegetativo, reduzindo-se aos necessários para o bom arejamento e iluminação da copa e estímulo da frutificação. À sua intensidade será inversamente proporcional ao vigor das árvores, não sendo admissível que, mesmo nos casos de maior decrepitude, as desranações excedam 50 por cento do volume da copa;
+
+e) Os cortes não devem incidir sobre os ramos de dimensões superiores àqueles em que estão inseridos e só podem ser executados tangencialmente a estes, mas nunca se deverão realizar (salvo se se tratar de ramos secos) quando as feridas resultantes, pela saa localizacão ou dimensões, se tornem de impossível ou dificil cicatrização total, comprometendo o futuro da árvore.
+
+Ministério da Economia, 7 de Novembro de 1951. — Pelo Ministro da Economia, Domingos Rosado Victoria Pires, Subsecretário de Estado da Agricultura.

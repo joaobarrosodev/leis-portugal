@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12101-1947-635671
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12101-1947-635671
+  content_url: https://files.diariodarepublica.pt/1s/1947/11/25600/11011102.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:44:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eab5c5057f54465041c717b18a1af6a5214253d26e82085ec85fb4710a8781d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:44:16Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12101
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/11/25600/11011102.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/11/25600/11011102.pdf)
+
+A conveniência de se guardar a unidade do plano de ensino em todas as parcelas da Nação Portuguesa aconselha a aplicação aos liceus do ultramar da reforma do ensino liceal recentemente decretada, na parte compatível com a orgânica da administração colonial, e adaptando-se alguns preceitos às condições especiais da vida ultramarina, ou deixando-se aos governos locais a faculdade de continuar a regular determinados pontos que só a visão mais próxima permite resolver com acerto é prontidão.
+
+Nestes termos :
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do § 2.º do artigo 91.º da Carta Orgânica do Império Colonial Português, que seja aplicado ao Estado da Índia e às colónias de Cabo Verde, Angola, Moçambique, Macau e Timor o decreto-“lei n.º 36:507, de 17 de Setembro de 1947, que promulga a reforma do ensino liceal, com excepção dos artigos 18.º, 19.º, 20.º, 22.º, 23.º, 24.º, 25.º, 26.9, 27.9, 28.º, 31.º e 33.º, devendo ser atendidas as seguintes regras :
+
+1.º Serão alterados os artigos adiante designados, conforme as seguintes redacções :
+
+Artigo 9.º A adopção dos compêndios escolares será determinada por despacho do Ministro das Colónias, tendo em vista a execução dos programas e as soluções adoptadas pelo Ministério da Educação Nacional em relação ao ensino na metrópole. O Ministro das Colónias poderá condicionar a adopção à obrigação de edições especiais, organizadas de harmonia com as exigências pedagógicas dos meios ultramarinos.
+
+Art. 10.º A fixação das datas em que deve comegar é terminar o ano escolar e o lectivo compete aos governos das colónias, segundo as conveniôncias locais, devendo porém assegurar-se que o número de dias úteis não seja inferior ao estabelecido para os liceus da metrópole e procurar aproximar-se quanto possível das datas estabelecidas para esta.
+
+Art. 11.º O ano lectivo divide-se em três periodos, que começam e terminam segundo for estabelecido para cada colónia pelo seu respectivo governo.
+
+Artigo 15.º O regime de exames será organizado por modo que seja obtida a mais perfeita objectividade e igualdade nos julgamentos. Dos júris poderão fazer parte professores do ensino particular, como vogais.
+
+Art. 16.º Haverá uma só época de exames, com provas escritas, práticas e orais. As provas escritas serão prestadas de forma que a identificação dos examinandos só se faça depois da respectiva decisão.
+
+Artigo 21.º O ensino liceal deverá ser inspeccionado, quer sob os aspectos pedagógico e administrativo, com earácter essencialmente orientador, quer sob o aspecto disciplinar.
+
+§ 2.º No Estado da Índia e na colónia de Angola os preceitos da reforma só terão execução a partir respectivamente do ano lectivo de 1948-1949 e de 1948.
+
+Para ser publicada no «Boletim Oficial» do Estado da Índia e das colónias de Cabo Verde, Angola, Moçambique, Macau e Timor.
+
+Ministério das Colónias, 4 de Novembro de 1947. — O Ministro das Colónias, Teófilo Duarte.

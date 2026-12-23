@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 230/2011
 
-Por ter saído com inexactidão o aviso (extracto) n.º 1447/2011, publicado no Diário da República, 2.ª série, n.º 10, de 14 de Janeiro de 2011, a p. 3012, rectifica-se que onde se lê «Pedro Miguel Vilhena Melo Macahdo» deve ler-se «Pedro Miguel Vilhena Melo Machado».
+Por ter saído com inexactidão o aviso (extracto) n.º 1447/2011, publicado no Diário da República, 2.ª série, n.º 10, de 14 de Janeiro de 2011, a p. 3012, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 14 de Janeiro de 2011. - A Directora da Unidade de Gestão Administrativa de Recursos Humanos do Departamento de Recursos Humanos, Lurdes Lourenço.
 

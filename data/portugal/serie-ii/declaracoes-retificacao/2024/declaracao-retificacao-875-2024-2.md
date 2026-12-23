@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Torna-se público que se procede à retificação do [Aviso (extrato) n.º 15576
 
 Assim, onde se lê:
 
-"Em 2024/05/31, com a categoria de Assistente Operacional, Pedro Alexandre Jacinto da Rosa, por acordo entre o trabalhador, os SIMAR e a Força Aérea, com a posição remuneratória 1."
+"Em 2024/05/31, com a categoria de Assistente Operacional, [nome], por acordo entre o trabalhador, os SIMAR e a Força Aérea, com a posição remuneratória 1."
 
 deve ler-se:
 
-"Em 2024/07/01, com a categoria de Assistente Operacional, Pedro Alexandre Jacinto da Rosa, por acordo entre o trabalhador, os SIMAR e a Força Aérea, com a posição remuneratória 1."
+"Em 2024/07/01, com a categoria de Assistente Operacional, [nome], por acordo entre o trabalhador, os SIMAR e a Força Aérea, com a posição remuneratória 1."
 
 15 de outubro de 2024. - A Chefe de Divisão de Recursos Humanos, Ana Teresa Dinis.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,13 @@ validation:
 
 # Deliberação n.º 832/2022
 
-Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. Domingos Jacinto Araújo Sousa do ACES Cávado I - Braga, por deliberação de 12 de maio de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designado, a título excecional, o profissional abaixo identificado como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, com efeitos a 1 de março de 2022, atendendo a que reúne as qualificações adequadas para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
+Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. [nome] do ACES Cávado I - Braga, por deliberação de 12 de maio de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designado, a título excecional, o profissional abaixo identificado como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, com efeitos a 1 de março de 2022, atendendo a que reúne as qualificações adequadas para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/07/144000000/0014100142.pdf)
 
 Nota curricular
 
-Rui Manuel Campos Macedo Gonçalves, nascido em Braga a 18 de junho de 1977. Licenciado, pela Faculdade de Medicina da Universidade de Coimbra em 2003. Inscrito na Ordem dos Médicos, com o n.º 43345 e também no Colégio da Especialidade de Medicina Geral e Familiar, desde a graduação como Assistente de Medicina Geral e Familiar em 2010. Adquiriu o grau de Consultor, em Medicina Geral e Familiar, desde junho de 2021.
-
-Integra equipa da USF MaxiSaúde (USFMS) no ACES Cávado I, em Braga, desde o seu início em fevereiro de 2011, onde, para além da atividade clínica, participou na elaboração e discussão dos planos e atividades que regem o exercício da USFMS.
-
-Nomeado Presidente do Conselho Clínico e de Saúde do ACES Cávado I - Braga, desde 18.10.2018. Exerce funções como Presidente do Conselho Coordenador de Avaliação desde dezembro de 2018. Exerce funções de Coordenador da área de formação, investigação e desenvolvimento profissional do ACES Cávado I - Braga, desde 2018, membro médico da Comissão da Qualidade e Segurança. Integra a Unidade Coordenadora da Saúde de Mulher e da Criança, desde novembro 2018. Integra a Unidade Coordenadora UCF da vertente da Saúde da Criança e do Adolescente. Integra a Unidade Coordenadora UCF da vertente da Saúde Materna e Neonatal. Coordenador da Unidade Coordenadora Funcional de Diabetes de Braga. Coordenador da Unidade de Colheitas COVID-19 do ACES Cávado I - Braga.
-
-Orientador de Formação do Internato Médico de Formação de Medicina Geral e Familiar desde 2013 até 2018, integrou júris de avaliação final de Internato de Medicina Geral e Familiar. Foi tutor de estudantes de Medicina da Escola de Medicina da Universidade do Minho, Braga, do Instituto de Ciências Biomédicas de Abel Salazar, da Faculdade de Medicina da Universidade de Lisboa e da Universidade de Coimbra. Colaborou como profissional médico nas Equipas de Cuidados Continuados Integrados da UCC Braga Colina e na UCC Braga Saudável; integrou Equipa Coordenadora Local de Braga da Rede Nacional de Cuidados Continuados Integrados Braga; médico integrante do Serviço de Atendimento Complementar - ACES Braga.
-
-Ao longo do percurso profissional, obteve outras competências através de formação contínua, quer do foro clínico, quer de aquisição de competências na tutoria e avaliação de alunos e médicos internos e nas áreas de liderança e de gestão de Equipas.
-
-Possui experiência dirigente diversa, nomeadamente, em funções de direção, produção, organização, contabilidade e conselho fiscal em diversas associações e organizações.
-
-Certificação de competências pedagógicas em curso.
-
-Frequenta o Curso Programa de Alta Direção de Instituições de Saúde.
+[…]
 
 13/07/2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -240,7 +242,7 @@ Detecção Remota ... Semestral ... 4 ... 6 ... Engenharia Rural.
 
 Economia e Gestão de Recursos Naturais ... Semestral ... 4 ... 6 ... Economia.
 
-Hidrogeologia de Rochas Cristalinas e Cristalofílicas ... Semestral ... 4 ... 6 ... Geociências.
+[nome] ... Semestral ... 4 ... 6 ... Geociências.
 
 Obras dos Sistemas Fluviais ... Semestral ... 4 ... 6 ... Engenharia Civil.
 

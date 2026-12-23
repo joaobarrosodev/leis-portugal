@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,18 +84,18 @@ validation:
 
 # Portaria n.º 1156/2002 (2.ª série)
 
-Portaria n.º 1156/2002 (2.ª série). - Louvo o licenciado Rogério Pereira Rodrigues pela forma notável, muito eficiente e competente como exerceu as suas funções de secretário-geral do Ministério da Defesa Nacional.
+Portaria n.º 1156/2002 (2.ª série). - Louvo o licenciado [nome] pela forma notável, muito eficiente e competente como exerceu as suas funções de secretário-geral do Ministério da Defesa Nacional.
 
-Possuidor de uma sólida formação moral e grande discrição, o Dr. Rogério Rodrigues alia a esses atributos uma elevada preparação técnica e profissional, excelente metodologia e capacidade de trabalho, tendo-se revelado um apoio indispensável da acção governativa.
+Possuidor de uma sólida formação moral e grande discrição, o Dr. [nome] alia a esses atributos uma elevada preparação técnica e profissional, excelente metodologia e capacidade de trabalho, tendo-se revelado um apoio indispensável da acção governativa.
 
 Pela importância e significado de que se reveste, saliento o contributo dado para a elaboração dos orçamentos no que tange ao Ministério da Defesa Nacional, bem como a inegável qualidade dos vários pareceres, despachos, informações e demais estudos e trabalhos produzidos em apoio do meu Gabinete e do Gabinete do Secretário de Estado da Defesa e Antigos Combatentes.
 
-Possuidor de reconhecido sentido do dever, capacidade de direcção e organização e excepcionais capacidades de trabalho, o Dr. Rogério Rodrigues dirigiu a Secretaria-Geral durante os últimos quatro anos, elevando sobremaneira os padrões de eficiência do serviço que dirige e possibilitando o cumprimento das importantes tarefas que lhe estão assinaladas pela lei.
+Possuidor de reconhecido sentido do dever, capacidade de direcção e organização e excepcionais capacidades de trabalho, o Dr. [nome] dirigiu a Secretaria-Geral durante os últimos quatro anos, elevando sobremaneira os padrões de eficiência do serviço que dirige e possibilitando o cumprimento das importantes tarefas que lhe estão assinaladas pela lei.
 
-É pois de inteira justiça reconhecer a elevada capacidade de direcção, rigor, firmeza e indesmentível lealdade que o Dr. Rogério Pereira Rodrigues aliou ao seu profissionalismo, a fim de coordenar e conduzir, com eficácia e eficiência, os serviços que dirigiu ao longo dos últimos anos.
+É pois de inteira justiça reconhecer a elevada capacidade de direcção, rigor, firmeza e indesmentível lealdade que o Dr. [nome] aliou ao seu profissionalismo, a fim de coordenar e conduzir, com eficácia e eficiência, os serviços que dirigiu ao longo dos últimos anos.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o licenciado Rogério Pereira Rodrigues.
+Manda o Ministro da Defesa Nacional, nos termos do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o licenciado [nome].
 
 17 de Julho de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

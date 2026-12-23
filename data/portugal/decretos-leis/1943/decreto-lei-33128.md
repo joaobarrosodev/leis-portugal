@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33128-1943-256262
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33128-1943-256262
+  content_url: https://files.diariodarepublica.pt/1s/1943/10/22100/06710672.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:11:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2de36bab3e137a7b2eaed77a02e56c9863313888ef6b230475522af8d713c209
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -102,18 +105,60 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:11:41Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33128
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/10/22100/06710672.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/10/22100/06710672.pdf)
+
+Pelo presente diploma se tomam algumas medidas de ordem tributária em relação nos aumentos de capital nominal de sociedades anónimas e por cotas,
+
+' De facto, o eapital de muitas das possas emprôsas encontra-se, na sua expressão nominal, muito longe dos seus valores reais. O fenómeno pode atribuir-se a vá-'rias causas, mas, delas, as principais serão, certamente, o não ter a avaliação do enpital acompanhado as variações do poder de compra da moeda nem a ostabilização realizada em 1931 e a acumulação de reservas, quer sob a forma de constituição 'de fundos alimentados por parte dos lucros acusados pelas contas de ganhos e perdas;- quer. sob. a de amortizações superiores à real desvalorização dos haveres sociais.
+
+É certamente vantajoso que o capital nominal das emprêsas tenha uma certa estabilidade e não convirá que varie ao sabor das alterações contingentes do seu património. Por outro lado, não podem as reservas constituídas, mesmo aquelas que representam capitalização de lucros não distribuídos pelos sócios, ser livremente acrescidas ao capital sem prejuízo dos direitos fiscais do Estado, que, quer na distribuição de lucros, quer na eventualidade de liquidação da emprêsa, teria direito à cobrança do imposto sôbre aplicação de capitais.
+
+Reconhece-se, porém, que, por virtude das cireunstâncias já apontadas, muitas emprêsas há cnjo capital nominal se encontra por tal forma afastado do valor real que deixon de ter qualquer relação com a efectiva importâocia da emprêsa. Além das repercussões que, apesar das providências legais tomadas, tal situação tem sob o ponto de vista da justa tributação das emprêsas em contribuição industrial, a grande margem que por via dela existe entre o valor nominal e o da cotação dos titulos de capital facilita as grandes oscilações do Bôlsa e a especulação, inconvenientes graves que convém limitar aos naturais limites da justa apreciação dos títulos.
+
+Problema semelhante se põe em relação Às novas emissões de capital de emprêsas cujos títulos se encontram cotados acima do par. .:
+
+Sem prejuízo, por isso, dos princípios fundamentais a que so faz referência, convém regular definitivamente o regime tributário dos aumentos de capital não feitos por colocação directa de títulos na Boôlsa e facilitar, por sua vez, sôbre a devida fiscalização e com medidas tributárias adequadas, o reajustamonto do capital das emprôsas existentes no seu valor real.
+
+Nestes termos: :
+
+Usando da facnldade conferida pela 2.º parto do n.º 2.º do artigo 109.º da Constituição, o Govêrno decrota e en promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Fica sujeita ao imposto sôbre aplicação de capitais, secção B, a encorporação dos fundos de reserva no capital das sociedades anónimas e bem assim no das sociedades por cotas e nas do comandita por acções. -
+
+Art. 2.º À taxa do imposto sôbre aplicação de capitais a que se refere o artigo anterior será reduzida a 25 por cento para as sociedades que até 31 de Dezem- bro: de 1944 procedam à encorporação no seu capital dos fundos de reserva constituídos atê 3) de Dozembro de 1942.
+
+Art. 3.º Os aumentos de capital previstos neste decreto serão autorizados pelo Ministro das Finanças a requerimento dos interessados.
+
+§ único. Os requerimentos a apresentar deverão ser acompanhados de documentos justificativos e-serão prosentes à apreciação do Ministro das Finanças pela Dirreção Geral das Contribuições e Impostos, que os infarmará, depois de ouvida a Inspecção Geral de Finanças, Inspecção de Seguros ou Inspecção do Comércio Bancário, segundo a natureza da actividade exercida pelas sociedades.
+
+Art. 4.º As emissões de títulos representativos de capital em que seja reservada preferência aos accionistas on cotistas existentes à sua data ficam sujeitas ao pagamento do imposto sôbre aplicação de capitais pela diferença que se verificar entre o preço da emissão e o da cotação média na Bôlsa nos últimos seis meses, ou, não tendo cotação, o do produto de vinte vrzes o dividendo ou o lucro do ano anterior. .
+
+§ único. No caso de a diferença ser igual ou inferior a 10 por cento do valor da emissão, ou se se provar que o preço da emissão corresponde ao valor real das neções ou cotas em face do activo e passivo sociais, o imposto pode ser dispensado pelo Ministro das Finanças, depois de eumpridas as formalidades determinadas no § único do artigo 3.º
+
+Art. 5.º Às isenções constantes do artigo 45.º do decreto n.º 8:719, de 17 de Murço de 1923, não aproveitam ao imposto sôbre aplicação de capitais a que se referem os artigos 1.º é 2.º, ficando sujeitos àquele im-. posto os sócios gerentes das sociedades por cotas.
+
+Art. 6.º As taxas do artigo 2.º da tabela geral do imposto do sêlo, aprovada pelo decreto n.º 21:916, de 23 de Novembro de 1932, a cobrar sôbre os títulos cujo valor soja modificado por virtude do disposto nos artigos 1.º o 2.º dôste decreto, incidem apenas sôbre a importância do aumento realizado.
+
+Art. 7.º Às dúvidas que surgirem na execução dôste decreto serão resolvidas por despacho do Ministro das Finanças. vs
+
+Art. 8.º ste decreto entra imediatamente em vigor. Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govôrno da República, 12 de Outubro de 1943. — AnTÓNIO Óscar DE FraGOSO CarRMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra— João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+OOIOISSOOSO0O0OOCOOOOOC0O OOOOoOOOSOOOCOOOCOOOONC0OOSOO!

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 1623/2002 - AP. - Por deliberação de 23 de Abril de 2002 do conselho de administração deste Centro:
 
-Maria Margarida Pacheco Rocha Ferreira, enfermeira graduada, nível I, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 2 de Maio de 2002.
+[nome], enfermeira graduada, nível I, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 2 de Maio de 2002.
 
-Ana Maria Pereira Santos Seiça, enfermeira especialista, nível II, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 2 de Maio de 2002.
+[nome], enfermeira especialista, nível II, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 2 de Maio de 2002.
 
 Por deliberação de 1 de Junho de 2002 do conselho de administração deste Centro:
 
-Ana Cristina Silva Ferreira, enfermeira graduada, nível II, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um mês, com efeitos a partir de 1 de Junho de 2002.
+[nome], enfermeira graduada, nível II, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um mês, com efeitos a partir de 1 de Junho de 2002.
 
-António João Mendes Moreira, enfermeiro especialista, nível II, do quadro de pessoal deste Centro - autorizado a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Junho de 2002.
+[nome], enfermeiro especialista, nível II, do quadro de pessoal deste Centro - autorizado a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Junho de 2002.
 
 16 de Junho de 2002. - O Administrador-Delegado, Carlos Manuel Gregório dos Santos.

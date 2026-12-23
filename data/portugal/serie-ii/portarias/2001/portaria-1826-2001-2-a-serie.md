@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,54 +88,54 @@ Portaria n.º 1826/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada
 
 Classe de marinha:
 
-20495 GMAR, Humberto Arbona Palmeiro Santos Rocha.
+[número] GMAR, [nome].
 
-20095 GMAR, António José de Oliveira Pereira.
+[número] GMAR, [nome].
 
-850790 GMAR, Paulo Sérgio Gomes Agostinho.
+[número] GMAR, [nome].
 
-23394 GMAR, Nélson Manuel dos Santos Martins.
+[número] GMAR, [nome].
 
-21795 GMAR, Pedro Nuno dos Santos Robalo.
+[número] GMAR, [nome].
 
-23095 GMAR, Ricardo Miguel Farto Pires Vicente.
+[número] GMAR, [nome].
 
-21694 GMAR, Pedro Miguel Cervaens Costa.
+[número] GMAR, [nome].
 
-23695 GMAR, João Pedro Nunes das Neves Simões.
+[número] GMAR, [nome].
 
 Classe de administração naval:
 
-20595 GMAR AN, David Gaspar Mota.
+[número] GMAR AN, [nome].
 
-21695 GMAR AN, Sónia dos Santos Monteiro Cavaco.
+[número] GMAR AN, [nome].
 
-22095 GMAR AN, Bruno Alexandre Vilhena Lúcio.
+[número] GMAR AN, [nome].
 
 Classe de fuzileiros:
 
-21295 GMAR FZ, Ricardo Alexandre Pereira da Silva.
+[número] GMAR FZ, [nome].
 
-23994 GMAR FZ, Bastian Gomes de Freitas.
+[número] GMAR FZ, [nome].
 
 Classe de engenheiros navais:
 
-21895 GMAR EN-MEC, Paulo Alexandre Morais Almas.
+[número] GMAR EN-MEC, [nome].
 
-20794 GMAR EN-MEC, Frederico Válter Resende de Oliveira Batista.
+[número] GMAR EN-MEC, [nome].
 
-22895 GMAR EN-AEL, Mário Rui Monteiro Marques.
+[número] [nome], [nome].
 
-22795 GMAR EN-AEL, Nuno Alexandre do Amaral Moreira.
+[número] [nome], [nome].
 
-20695 GMAR EN-AEL, Pedro Luís Araújo Costa.
+[número] [nome], [nome].
 
-22994 GMAR EN-MEC, Humberto Miguel Machado Bento Duarte Afonso.
+[número] GMAR EN-MEC, [nome].
 
 Satisfazem as condições gerais e especiais de promoção a que se referem respectivamente os artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2001, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
 Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe, pela seguinte ordem:
 
-Na classe de marinha, à esquerda do 21394 segundo-tenente, Eduardo Luís Pousadas Godinho, na classe de administração naval, à esquerda do 24193 segundo-tenente, David Manuel Fonseca Rodrigues, na classe de fuzileiros, à esquerda do 22294 segundo-tenente, João Carlos Cardoso da Silva Caldeira, e na classe de engenheiros navais, à esquerda do 21294 segundo-tenente, Pedro Filipe dos Santos Fonseca.
+Na classe de marinha, à esquerda do [número] segundo-tenente, [nome], na classe de administração naval, à esquerda do [número] segundo-tenente, [nome], na classe de fuzileiros, à esquerda do [número] segundo-tenente, [nome], e na classe de engenheiros navais, à esquerda do [número] segundo-tenente, [nome].
 
 23 de Outubro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

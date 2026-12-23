@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2526360:por
 title: Deliberação n.º 685/2008
 short_title: null
-summary: Plano de Pormenor do Lar Silva Martins no Município de Elvas
+summary: Plano de Pormenor do Lar [nome] no Município de Elvas
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ validation:
 
 # Deliberação n.º 685/2008
 
-Plano de Pormenor do Lar Silva Martins - Quinta Vale de Marmelos
+Plano de Pormenor do Lar [nome] - Quinta Vale de Marmelos
 
-Torna-se público que, por despacho do vice-presidente da Câmara Municipal de Elvas do dia 8 de Novembro de 2007, se publique o Plano de Pormenor do Lar Silva Martins no Município de Elvas, nos termos da alínea d) do n.º 4 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado e republicado pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro.
+Torna-se público que, por despacho do vice-presidente da Câmara Municipal de Elvas do dia 8 de Novembro de 2007, se publique o Plano de Pormenor do Lar [nome] no Município de Elvas, nos termos da alínea d) do n.º 4 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado e republicado pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro.
 
 11 de Novembro de 2007. - O Vice-Presidente da Câmara, Nuno Miguel Fernandes Mocinha.
 
-Regulamento do Plano de Pormenor do Lar Silva Martins
+Regulamento do Plano de Pormenor do Lar [nome]
 
 ### CAPÍTULO I — Disposições de natureza administrativa
 
 ###### Artigo 1.º — Objectivo e âmbito
 
-1 - O presente Regulamento estabelece as regras e orientações a que deverá obedecer a ocupação, uso e transformação do solo e as intervenções nas estruturas edificadas, tais como todas as obras de construção civil, designadamente novos edifícios, reconstrução, ampliação, alterações, reparação, restauro ou demolição de edificações e ainda a utilização de edifícios ou de fracções autónomas, bem como respectivas alterações de uso, no âmbito do Plano de Pormenor do lar Silva Martins na quinta de Vale de Marmelos, que adiante se designa por Plano.
+1 - O presente Regulamento estabelece as regras e orientações a que deverá obedecer a ocupação, uso e transformação do solo e as intervenções nas estruturas edificadas, tais como todas as obras de construção civil, designadamente novos edifícios, reconstrução, ampliação, alterações, reparação, restauro ou demolição de edificações e ainda a utilização de edifícios ou de fracções autónomas, bem como respectivas alterações de uso, no âmbito do Plano de Pormenor do lar [nome] na quinta de Vale de Marmelos, que adiante se designa por Plano.
 
 2 - As disposições contidas no presente Regulamento aplicam-se à totalidade do território abrangido pelo Plano, tal como este se encontra definido na Planta de Implantação.
 
@@ -250,7 +252,7 @@ Todos os projectos de arquitectura de novos edifícios ou de ampliações de edi
 
 ###### Artigo 10.º — Zona non aedificandi
 
-1 - Na Planta Actualizada de Condicionantes está assinalada a faixa de servidão à Estrada Nacional n.º 511.
+1 - Na Planta Actualizada de Condicionantes está assinalada a faixa de servidão à Estrada [morada].
 
 2 - Esta áreas estão sujeitas às disposições da legislação em vigor.
 
@@ -294,7 +296,7 @@ Revestimento vegetal deverá ser predominantemente constituído por árvores e p
 
 Os maciços arbóreos e arbustivos terão crescimento livre e deverão ser constituídos por espécies perenifólias e caducifólias;
 
-3 - As áreas verdes constituem áreas de REN e RAN, obedecendo por isso à legislação em vigor.
+3 - As áreas verdes constituem áreas de [nome], obedecendo por isso à legislação em vigor.
 
 ###### Artigo 15.º — Passeios e zonas de circulação de serviço, arruamentos e zonas de estacionamento
 

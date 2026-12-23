@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1141135:por
 title: Portaria n.º 301/2008
 short_title: null
-summary: Promoção ao posto de TCOR dos MAJ TINF 045165-H António Manuel Bento Carvalho e do MAJTINF 045149-F Orlando José
-  Constâncio Rebelo Colaço
+summary: Promoção ao posto de TCOR dos MAJ TINF [número] [nome] [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,16 +102,16 @@ Quadro de oficiais TINF
 
 Tenente-coronel:
 
-MAJ TINF ADCN 045165-H António Manuel Bento Carvalho - NCSA.
+MAJ TINF ADCN [número] [nome] - NCSA.
 
-MAJ TINF Q 045149-F Orlando José Constâncio Rebelo Colaço - EMFA.
+MAJ TINF Q [número] [nome] - EMFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF 032102-J Francisco António Alves Salgado, verificada em 17 de Janeiro de 2008.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF [número] [nome], verificada em 17 de Janeiro de 2008.
 
 Contam a antiguidade e os efeitos administrativos desde 17 de Janeiro de 2008.
 
-Ficam colocados na respectiva lista de antiguidades à esquerda do TCOR TINF 045150-K Jorge Manuel Rosa Manteigas.
+Ficam colocados na respectiva lista de antiguidades à esquerda do TCOR TINF [número] [nome].
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-17 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+17 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

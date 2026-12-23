@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1027689725:por
 title: Deliberação n.º 92/2026
 short_title: null
-summary: Nomeia o licenciado Rui Jorge Vitória Mendonça, em regime de substituição, como diretor da Direção de Arquitetura
-  de Sistemas e Usabilidade (DASU), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de
-  Sistemas de Informação (DSI), da AIMA, IP.
+summary: Nomeia o licenciado [nome], em regime de substituição, como diretor da Direção de Arquitetura de Sistemas e Usabilidade
+  (DASU), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Sistemas de Informação (DSI),
+  da AIMA, IP.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, o conselho diretivo da AIMA, IP, na sua sessão, de 9 de janeiro de 2026, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, delibera:
 
-1 - Proceder à nomeação do licenciado Rui Jorge Vitória Mendonça, em regime de substituição, como Diretor da Direção de Arquitetura de Sistemas e Usabilidade (DASU), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Sistemas de Informação (DSI), da AIMA, IP.
+1 - Proceder à nomeação do licenciado [nome], em regime de substituição, como Diretor da Direção de Arquitetura de Sistemas e Usabilidade (DASU), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Sistemas de Informação (DSI), da AIMA, IP.
 
 2 - O nomeado possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, da qual faz parte integrante.
 
@@ -110,10 +112,6 @@ Assim, o conselho diretivo da AIMA, IP, na sua sessão, de 9 de janeiro de 2026,
 
 Nota curricular
 
-Rui Jorge Vitória Mendonça é licenciado em Informática pelo Instituto Superior de Tecnologias Avançadas (ISTEC), onde concluiu igualmente o bacharelato na mesma área. Exerce funções na AIMA, I. P., como Especialista de Sistemas e Tecnologias de Informação, desempenhando atividades de coordenação, gestão operacional e supervisão técnica em sistemas críticos de apoio à decisão e à gestão administrativa.
-
-Coordenou diversos projetos estruturantes, nomeadamente o SEF For Ukraine, o SIGNAC - Sistema de Nacionalidade, o Stream 2.1, o Formulário de Contacto AIMA, a Gestão de Dados EES - Entry/Exit System e a Plataforma CPLP, assegurando a articulação interinstitucional, a análise e tratamento de dados, a integração de sistemas, a definição de procedimentos e o acompanhamento técnico-funcional das equipas envolvidas.
-
-Detém formação complementar abrangente nas áreas de cibersegurança, proteção de dados, análise e gestão de dados, Power BI, tecnologias digitais, segurança da informação classificada e competências digitais avançadas, ministrada por entidades públicas e especializadas, incluindo INA, CNCS, GNS, INCoDe.2030, SGMAI, IEFP e FCT.
+[…]
 
 319952141

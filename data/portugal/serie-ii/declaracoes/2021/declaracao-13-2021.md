@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 13/2021
 
-Considerando as necessidades de programação de atos inspetivos e face à literalidade da [Deliberação n.º 36/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/36-2020-128071408), de 10.12, o Conselho dos Julgados de Paz deliberou prorrogar a atual nomeação da Sr.ª inspetora Dr.ª Ascensão Arriaga até 31 de dezembro de 2021, devendo a situação voltar a ser considerada antes do termo deste período.
+Considerando as necessidades de programação de atos inspetivos e face à literalidade da [Deliberação n.º 36/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/36-2020-128071408), de 10.12, o Conselho dos Julgados de Paz deliberou prorrogar a atual nomeação da Sr.ª inspetora Dr.ª [nome] até 31 de dezembro de 2021, devendo a situação voltar a ser considerada antes do termo deste período.
 
 Comunique-se à Sr.ª inspetora e publique-se no Diário da República, 2.ª série.
 

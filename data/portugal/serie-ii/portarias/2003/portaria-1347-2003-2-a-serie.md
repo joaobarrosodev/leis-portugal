@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,38 +86,38 @@ validation:
 
 Portaria n.º 1347/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os seguintes subtenentes da classe do serviço técnico:
 
-400184, STEN STL Mário Wilfredo Mendes.
+[número], [nome].
 
-500283, STEN STP José Lucas Pereira Pestana Henriques.
+[número], [nome].
 
-503782, STEN STC José Guilherme Costa Marques dos Santos.
+[número], [nome].
 
-500284, STEN STH José Carlos Cardoso Jerónimo.
+[número], [nome].
 
-501185, STEN STP Paulo Jorge Baptista das Neves.
+[número], [nome].
 
-401381, STEN STC Carlos José da Silva Graça.
+[número], [nome].
 
-311979, STEN STC José Salvado dos Santos.
+[número], [nome].
 
-415685, STEN STU José Fernandes Vitorino.
+[número], [nome].
 
-503882, STEN STAEL António Alberto da Silva Vicente.
+[número], [nome].
 
-286777, STEN STMEC José António Claro Alves.
+[número], [nome].
 
-205177, STEN STH Adolfo Renato Alves Martins Lobo.
+[número], [nome].
 
-501283, STEN STH Joaquim Fernando Torga Dionísio.
+[número], [nome].
 
-182980, STEN STL Fernando José Fialho dos Santos Lucas.
+[número], [nome].
 
-211586, STEN STMEC José Joaquim Plácido Monteiro.
+[número], [nome].
 
-502185, STEN STAEL António Eduardo Antunes Gregório.
+[número], [nome].
 
 Satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2003, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 148887, Segundo-tenente classe do serviço técnico Francisco José dos Santos.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], Segundo-tenente classe do serviço técnico [nome].
 
 15 de Outubro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

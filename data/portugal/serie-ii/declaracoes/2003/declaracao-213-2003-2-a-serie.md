@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 213/2003 (2.ª série)
 
-Declaração n.º 213/2003 (2.ª série). - Para os devidos efeitos se declara que José Carlos Fernandes dos Santos, candidato classificado em 5.º lugar no concurso interno de ingresso para o preenchimento de nove lugares na categoria de auxiliar administrativo do grupo de pessoal auxiliar do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 139, de 19 de Junho de 2002, foi retirado da lista de classificação final por ter recusado a aceitação do lugar a que tinha direito de acordo com a sua ordenação.
+Declaração n.º 213/2003 (2.ª série). - Para os devidos efeitos se declara que [nome], candidato classificado em 5.º lugar no concurso interno de ingresso para o preenchimento de nove lugares na categoria de auxiliar administrativo do grupo de pessoal auxiliar do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 139, de 19 de Junho de 2002, foi retirado da lista de classificação final por ter recusado a aceitação do lugar a que tinha direito de acordo com a sua ordenação.
 
 6 de Junho de 2003. - Pelo Director, o Director de Serviços de Administração Geral, Abel Martins.

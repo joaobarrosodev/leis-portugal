@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1364365:por
 title: Portaria n.º 759/2009
 short_title: null
-summary: Promoção ao posto de MAJ do MAJG PILAV 106137-C Afonso Miguel dos Santos Gaiolas
+summary: Promoção ao posto de MAJ do MAJG PILAV [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ Quadro de Oficiais PILAV
 
 Major:
 
-MAJG PILAV Q106137-C Afonso Miguel dos Santos Gaiolas BA5
+MAJG PILAV Q106137-C [nome] BA5
 
 Preenche vaga em aberto no respectivo quadro especial.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT08.
 
-Fica colocado na respectiva lista de antiguidades à direita do MAJ PILAV 106169-A Sérgio Lino de Almeida Estrela.
+Fica colocado na respectiva lista de antiguidades à direita do MAJ PILAV [número] [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-7 de Julho de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Carlos Alberto de Carvalho Gromicho, MGEN/PILAV.
+7 de Julho de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.
 
 202140216

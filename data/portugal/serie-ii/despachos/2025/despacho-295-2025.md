@@ -4,7 +4,7 @@ id: pt:dre:902226982:por
 title: Despacho n.º 295/2025
 short_title: null
 summary: Delegação de competências no Comandante do Comando da Administração dos Recursos Internos, em substituição, Brigadeiro-General
-  Rui Jorge Ferreira Lima Letras, da Guarda Nacional Republicana.
+  [nome], da Guarda Nacional Republicana.
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -166,7 +168,7 @@ validation:
 
 # Despacho n.º 295/2025
 
-1 - Ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo e do n.º 4 do artigo 23.º da Lei Orgânica da Guarda Nacional Republicana, aprovada pela Lei n.º 63/2007, de 6 de novembro, delego no Comandante do Comando da Administração dos Recursos Internos, em substituição, da Guarda Nacional Republicana, Brigadeiro-general Rui Jorge Ferreira Lima Letras, a minha competência para:
+1 - Ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo e do n.º 4 do artigo 23.º da Lei Orgânica da Guarda Nacional Republicana, aprovada pela Lei n.º 63/2007, de 6 de novembro, delego no Comandante do Comando da Administração dos Recursos Internos, em substituição, da Guarda Nacional Republicana, Brigadeiro-general [nome], a minha competência para:
 
 a) Em matéria de administração dos recursos humanos:
 

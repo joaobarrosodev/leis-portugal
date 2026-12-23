@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -286,7 +288,7 @@ d) Matrícula: a definir.
 
 Data: 20 de Abril de 2009
 
-Nome: Professor Doutor António Manuel de Almeida Dias
+Nome: Professor Doutor [nome]
 
 Cargo: Director da Escola Superior de Saúde do Vale do Ave.
 

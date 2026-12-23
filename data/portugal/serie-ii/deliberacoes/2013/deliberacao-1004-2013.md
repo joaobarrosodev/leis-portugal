@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1004/2013
 
-1 - De acordo com o previsto no n.º 3 do artigo 25.º dos Estatutos do Instituto Politécnico de Coimbra e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão do Instituto Politécnico de Coimbra, em reunião de 12 de abril de 2013, delibera delegar na Comissão de Gestão dos Serviços da Presidência, composta pelo Presidente do IPC, Prof. Doutor Rui Jorge da Silva Antunes, pela Vice-Presidente do IPC, Mestre Maria João Pinto Cardoso, e pelo Administrador do IPC, Dr. Manuel Filipe Mateus dos Reis, a competência para gerir o orçamento atribuído aos Serviços da Presidência, com as mesmas competências que estão atribuídas aos conselhos administrativos das Escolas para a gestão dos seus orçamentos
+1 - De acordo com o previsto no n.º 3 do artigo 25.º dos Estatutos do Instituto Politécnico de Coimbra e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão do Instituto Politécnico de Coimbra, em reunião de 12 de abril de 2013, delibera delegar na Comissão de Gestão dos Serviços da Presidência, composta pelo Presidente do IPC, Prof. [nome], pela Vice-Presidente do IPC, Mestre [nome], e pelo Administrador do IPC, Dr. [nome], a competência para gerir o orçamento atribuído aos Serviços da Presidência, com as mesmas competências que estão atribuídas aos conselhos administrativos das Escolas para a gestão dos seus orçamentos
 
 2 - O Conselho de Gestão do IPC delibera ratificar todos os atos que se inscrevam no âmbito desta deliberação e que tenham sido praticados pela Comissão de Gestão dos Serviços da Presidência até à publicação da mesma no Diário da República.
 

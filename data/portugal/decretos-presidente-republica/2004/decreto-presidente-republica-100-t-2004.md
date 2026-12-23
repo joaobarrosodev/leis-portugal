@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:292721:por
 title: Decreto do Presidente da República n.º 100-T/2004
 short_title: null
-summary: Comuta o remanescente da pena de prisão aplicada a José António Nobre Marques Guimarães em pena de prestação de trabalho
-  a favor da comunidade
+summary: Comuta o remanescente da pena de prisão aplicada a [nome] em pena de prestação de trabalho a favor da comunidade
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-O remanescente da pena de prisão aplicada a José António Nobre Marques Guimarães, de 49 anos de idade, no processo n.º 12287/95.4TDLSB, da 2.ª Secção da 3.ª Vara Criminal de Lisboa, é comutado em pena de prestação de trabalho a favor da comunidade pelo período de 3 meses.
+O remanescente da pena de prisão aplicada a [nome], de 49 anos de idade, no processo n.º [número], da 2.ª Secção da 3.ª Vara Criminal de Lisboa, é comutado em pena de prestação de trabalho a favor da comunidade pelo período de 3 meses.
 
 Assinado em 22 de Dezembro de 2004.
 

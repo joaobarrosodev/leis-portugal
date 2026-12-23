@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Aos 14 dias do mês de Setembro de 2000, a Assembleia Municipal de Vila Nova de 
 
 2.º Foi o ponto 2.º da ordem de trabalhos, "Discussão e votação da aquisição de diversos prédios na Rua do General Torres (antiga tanoaria da Sandeman)", aprovado por unanimidade;
 
-3.º Foi o ponto 3.º da ordem de trabalhos, "Ratificação da atribuição de menção de mérito excepcional ao chefe de 2.ª classe João Vieira Moreira, da Companhia de Bombeiros Sapadores de Vila Nova de Gaia", ratificado por unanimidade;
+3.º Foi o ponto 3.º da ordem de trabalhos, "Ratificação da atribuição de menção de mérito excepcional ao chefe de 2.ª classe [nome], da Companhia de Bombeiros Sapadores de Vila Nova de Gaia", ratificado por unanimidade;
 
 4.º Foi o ponto 4.º da ordem de trabalhos, "Discussão e votação do Plano de Urbanização da Área do Parque da Cidade de Vila Nova de Gaia - Alteração de regime simplificado", aprovado por unanimidade.
 

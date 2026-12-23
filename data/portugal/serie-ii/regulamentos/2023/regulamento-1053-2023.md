@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -293,7 +295,7 @@ d) Aos empreendedores em processo de desenvolvimento de ideias de negócio inova
 
 2 - O processo de candidatura à incubação é formalizado mediante o preenchimento e entrega de formulário de candidatura (Anexo A) disponibilizado na página da internet do Município da Horta ou no Gabinete de Apoio ao Munícipe (GAM).
 
-3 - O formulário a que se refere o número anterior poderá ser remetido por email para StartupFaial@cmhorta.pt ou entregue no Gabinete de Apoio ao Munícipe.
+3 - O formulário a que se refere o número anterior poderá ser remetido por email para [número] ou entregue no Gabinete de Apoio ao Munícipe.
 
 4 - O formulário de candidatura deverá ser acompanhado da seguinte documentação:
 

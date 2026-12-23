@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2822630:por
 title: Declaração n.º 310/2008
 short_title: null
-summary: Punição aplicada ap cabo 2000744, Joel Reis Ramos, da Brigada n.º 5 - Coimbra
+summary: Punição aplicada ap cabo [número], [nome], da Brigada n.º 5 - Coimbra
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por despacho de SS. Ex.ª o Ministro da Administração Interna de 21 de Fevereiro de 2008.
 
-Foi punido com a pena disciplinar de repreensão escrita agravada, por violação dos deveres gerais e especiais, de obediência e de zelo, a que estava adstrito nos termos das disposições conjugadas dos artigos 1.º, n.º 1, 2, n.º s 1 e 2, 3.º, 4.º, n.º 1 e 2, 8.º, n.º s 1 e 2, alíneas a), e d), e 2.º, 9.º, n.º s1 e 2, alínea a), 12, n.º s1 e 2, alínea b), do RDGNR, com referência à determinação emanada do Comandante-Geral da GNR relativa à proibição da utilização de armas de fogo particulares pelos militares da Guarda, durante o cumprimento normal do serviço, contida no ponto n.º 2, alínea a) da circular n.º 07/2000-P, de 23 de Maio de 2000; 7.º, n.º s 1 e 2, e 10.º, n.º 1, ambos do [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho (Estatuto Militar da GNR), com as alterações posteriores; e 1.º, 2.º, n.º 1, 9.º, n.º 1, e 14.º, n.º s 1 e 2, do Código Deontológico do Serviço Policial (DR, 1.ª série-B, 28 de Fevereiro de 2002), o Cabo n.º 2000744 - Joel Reis Ramos, do Grupo Territorial de Coimbra da Brigada n.º 5 da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
+Foi punido com a pena disciplinar de repreensão escrita agravada, por violação dos deveres gerais e especiais, de obediência e de zelo, a que estava adstrito nos termos das disposições conjugadas dos artigos 1.º, n.º 1, 2, n.º s 1 e 2, 3.º, 4.º, n.º 1 e 2, 8.º, n.º s 1 e 2, alíneas a), e d), e 2.º, 9.º, n.º s1 e 2, alínea a), 12, n.º s1 e 2, alínea b), do RDGNR, com referência à determinação emanada do Comandante-Geral da GNR relativa à proibição da utilização de armas de fogo particulares pelos militares da Guarda, durante o cumprimento normal do serviço, contida no ponto n.º 2, alínea a) da circular n.º 07/2000-P, de 23 de Maio de 2000; 7.º, n.º s 1 e 2, e 10.º, n.º 1, ambos do [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho (Estatuto Militar da GNR), com as alterações posteriores; e 1.º, 2.º, n.º 1, 9.º, n.º 1, e 14.º, n.º s 1 e 2, do Código Deontológico do Serviço Policial (DR, 1.ª série-B, 28 de Fevereiro de 2002), o Cabo n.º [número] - [nome], do Grupo Territorial de Coimbra da Brigada n.º 5 da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 
 7 de Março de 2008. - O Chefe do Estado-Maior, José Gabriel Brás Marcos, major-general.

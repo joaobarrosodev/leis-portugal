@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,11 +136,11 @@ f) Quatro exemplares do curriculum vitae detalhado e actualizado, um exemplar da
 
 9 - O júri terá a seguinte constituição:
 
-Professor-coordenador Joaquim Belo Lopes Filipe, EST-IPS.
+Professor-coordenador [nome], EST-IPS.
 
-Professor-coordenador Eurico Ribeiro Lopes, EST-IPCB.
+Professor-coordenador [nome], EST-IPCB.
 
-Professor-adjunto Carlos Manuel Oliveira Alves, EST-IPCB.
+Professor-adjunto [nome], EST-IPCB.
 
 10 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

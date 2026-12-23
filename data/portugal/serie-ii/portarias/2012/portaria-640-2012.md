@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ validation:
 
 # Portaria n.º 640/2012
 
-A Estação Fluvial Sul e Sueste foi projetada para ligar à cidade de Lisboa e por via fluvial as linhas ferroviárias do sul do País, que terminavam no Barreiro. É igualmente um dos mais destacados traçados do arquiteto Cottinelli Telmo, e constitui uma obra de importância fundamental no panorama da arquitetura portuguesa contemporânea. Destaca-se sobretudo o seu caráter pioneiro, devendo-se a este edifício, uma das obras inaugurais do Estado Novo, o primeiro passo de abertura formal ao movimento moderno em equipamentos públicos.
+A Estação Fluvial Sul e Sueste foi projetada para ligar à cidade de Lisboa e por via fluvial as linhas ferroviárias do sul do País, que terminavam no Barreiro. É igualmente um dos mais destacados traçados do arquiteto [nome], e constitui uma obra de importância fundamental no panorama da arquitetura portuguesa contemporânea. Destaca-se sobretudo o seu caráter pioneiro, devendo-se a este edifício, uma das obras inaugurais do Estado Novo, o primeiro passo de abertura formal ao movimento moderno em equipamentos públicos.
 
-Ainda que na versão final do projeto, inaugurada em 1932, Cottinelli Telmo tenha assumido uma postura de compromisso com a herança revivalista e art déco e com os condicionalismos inerentes à tipologia e funcionalidade próprias de uma estação com grande movimento, este autor conseguiu manter a sua visão progressista do Terreiro do Paço. A Estação afirma-se sobretudo por contraste com o conjunto pombalino envolvente, recorrendo a uma linguagem geometrizante cujo rigor e depuração, combinados com um pragmático sentido de monumentalidade e com a exploração das potencialidades construtivas do betão armado, não apenas conferem modernidade ao edifício como permitem um reconhecimento imediato do seu caráter público.
+Ainda que na versão final do projeto, inaugurada em 1932, [nome] tenha assumido uma postura de compromisso com a herança revivalista e art déco e com os condicionalismos inerentes à tipologia e funcionalidade próprias de uma estação com grande movimento, este autor conseguiu manter a sua visão progressista do Terreiro do Paço. A Estação afirma-se sobretudo por contraste com o conjunto pombalino envolvente, recorrendo a uma linguagem geometrizante cujo rigor e depuração, combinados com um pragmático sentido de monumentalidade e com a exploração das potencialidades construtivas do betão armado, não apenas conferem modernidade ao edifício como permitem um reconhecimento imediato do seu caráter público.
 
 A classificação da Estação Fluvial Sul e Sueste reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o génio do respetivo criador, o valor estético, técnico e material intrínseco, a sua conceção arquitetónica e urbanística, a sua extensão e o que nela se reflete do ponto de vista da memória coletiva, e as circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
 

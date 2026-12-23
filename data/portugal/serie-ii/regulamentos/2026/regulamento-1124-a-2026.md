@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1011,7 +1013,7 @@ e) Provocar, participar ou de qualquer modo intervir em desacatos e conflitos ou
 
 ###### Artigo 43.º — Animais perigosos
 
-1 - É expressamente proibido o alojamento, permanente ou temporário, de animais perigosos e potencialmente perigosos, nomeadamente, cães das raças Staffordshire Bull Terrier, Dogue Argentino, Tosa INU, Staffordshire Terrier Americano, Cão de Fila Brasileiro, Rottweiler e Pit Bull Terrier e também os seus cruzamentos, quer sejam destas raças entre si ou com outras raças, nas habitações municipais, nos termos previstos no [Decreto-Lei n.º 315/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), de 29 de outubro, na sua redação atual, e demais legislação e regulamentação específica aplicável.
+1 - É expressamente proibido o alojamento, permanente ou temporário, de animais perigosos e potencialmente perigosos, nomeadamente, cães das raças Staffordshire Bull Terrier, Dogue Argentino, Tosa INU, Staffordshire Terrier Americano, [nome], Rottweiler e Pit Bull Terrier e também os seus cruzamentos, quer sejam destas raças entre si ou com outras raças, nas habitações municipais, nos termos previstos no [Decreto-Lei n.º 315/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), de 29 de outubro, na sua redação atual, e demais legislação e regulamentação específica aplicável.
 
 2 - O incumprimento do previsto no número anterior, de forma reiterada e abusiva, é motivo de justa causa de resolução do contrato, nos termos dos artigos 25.º e 26.º do presente regulamento.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1737712:por
 title: Declaração n.º 259/2008
 short_title: null
-summary: Punição aplicada a militar da GNR, soldado n.º 2010150 - Nuno Fernandes Amaro Gomes, da Brigada n.º 2
+summary: Punição aplicada a militar da GNR, soldado n.º [número] - [nome], da Brigada n.º 2
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por despacho de SS. Ex.ª o Ministro da Administração Interna de 26 de Junho de 2008.
 
-Foi punido com a pena de 30 (trinta) dias de suspensão, por violação dos artigos 11.º, n.º 1 e 2, alínea d), e artigo 12.º, n.º 1, com referência aos artigos 2.º e 4.º, do RDGNR, de determinações relacionadas com o recurso a armas de fogo em acção policial (cf. artigos 2.º e 3.º, do [Decreto-Lei n.º 457/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/457-1999-693806), de 5 de Novembro, e de normas constantes do Código Deontológico do Serviço Policial, aprovado pela Resolução do Conselho de Ministros n. 37/2002, de 28 de Fevereiro, designadamente as previstas nos artigos 3.º, 6.º, 7.º e 8.º, o soldado n.º 2010150 - Nuno Fernandes Amaro Gomes, do Grupo Territorial de Almada, da Brigada n.º 2 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
+Foi punido com a pena de 30 (trinta) dias de suspensão, por violação dos artigos 11.º, n.º 1 e 2, alínea d), e artigo 12.º, n.º 1, com referência aos artigos 2.º e 4.º, do RDGNR, de determinações relacionadas com o recurso a armas de fogo em acção policial (cf. artigos 2.º e 3.º, do [Decreto-Lei n.º 457/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/457-1999-693806), de 5 de Novembro, e de normas constantes do Código Deontológico do Serviço Policial, aprovado pela Resolução do Conselho de Ministros n. 37/2002, de 28 de Fevereiro, designadamente as previstas nos artigos 3.º, 6.º, 7.º e 8.º, o soldado n.º [número] - [nome], do Grupo Territorial de Almada, da Brigada n.º 2 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 
 10 de Julho de 2008. - O Chefe do Estado-Maior, José Gabriel Brás Marcos, major-general.

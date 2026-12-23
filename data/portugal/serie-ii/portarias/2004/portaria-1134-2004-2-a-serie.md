@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,24 +96,24 @@ Portaria n.º 1134/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 a) TOMET:
 
-ASPOFG TOMET (132667 J) Daniel Filipe Alves Branco Garrido Zeferino, BA 4.
+ASPOFG TOMET ([número] J) [nome], BA 4.
 
-ASPOFG TOMET (132668 G) Sara Marisa Pereira da Costa Miranda, BA 4.
+ASPOFG TOMET ([número] G) [nome], BA 4.
 
-ASPOFG TOMET (132690 C) Marta Neto Janeira, CFMTFA.
+ASPOFG TOMET ([número] C) [nome], CFMTFA.
 
-ASPOFG TOMET (132689 K) Carla Sofia dos Santos Brandão, BA 11.
+ASPOFG TOMET ([número] K) [nome], BA 11.
 
 b) TMMEL:
 
-ASPOFG TMMEL (132683 L) Nuno Manuel da Silva e Sá, DE.
+ASPOFG TMMEL ([número] L) [nome], DE.
 
-ASPOFG TMMEL (132684 J) Helena Isabel Madureira Pinheiro, CFMTFA.
+ASPOFG TMMEL ([número] J) [nome], CFMTFA.
 
-ASPOFG TMMEL (132666 L) Rodrigo Miguel Batalha Machado Sardinha Gonçalves, CME.
+ASPOFG TMMEL ([número] L) [nome], CME.
 
-ASPOFG TMMEL (132675 K) Emanuel da Palma Gonçalves Guerreiro, BA 11.
+ASPOFG TMMEL ([número] K) [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 21 de Fevereiro de 2004.
 
-11 de Outubro de 2004. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+11 de Outubro de 2004. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

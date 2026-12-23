@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 591/2003
 
-Deliberação n.º 591/2003. - Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, conjugados com o n.º 2 do artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, e com o disposto na parte final do n.º 1 do mesmo preceito, o conselho de direcção do Instituto Nacional de Emergência Médica delega no seu presidente, licenciado Luís Manuel da Paiva Cunha Ribeiro, e nos seu vogais, licenciados Carlos Manuel Antão Pais de Almeida e Pedro José Pinto Homem e Sousa, os seguintes poderes, a exercer no âmbito dos pelouros que se lhes encontram atribuídos, sem prejuízo do que se estabelece quanto aos serviços do Instituto nas regiões de saúde do Norte, Centro e Algarve:
+Deliberação n.º 591/2003. - Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, conjugados com o n.º 2 do artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, e com o disposto na parte final do n.º 1 do mesmo preceito, o conselho de direcção do Instituto Nacional de Emergência Médica delega no seu presidente, licenciado [nome], e nos seu vogais, licenciados [nome], os seguintes poderes, a exercer no âmbito dos pelouros que se lhes encontram atribuídos, sem prejuízo do que se estabelece quanto aos serviços do Instituto nas regiões de saúde do Norte, Centro e Algarve:
 
 1 - Delegações:
 
@@ -118,7 +120,7 @@ Deliberação n.º 591/2003. - Ao abrigo do disposto nos artigos 35.º e 36.º d
 
 1.2.6 - Providenciar para que mensalmente seja efectuado o balanço à tesouraria;
 
-1.3 - Ao abrigo do mencionado n.º 2 do artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, em conjugação com o n.º 1 do artigo 35.º do Código do Procedimento Administrativo, delega ainda no seu vogal licenciado Pedro José Pinto Homem e Sousa os seguintes poderes, a exercer no âmbito de todos os pelouros do Instituto:
+1.3 - Ao abrigo do mencionado n.º 2 do artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, em conjugação com o n.º 1 do artigo 35.º do Código do Procedimento Administrativo, delega ainda no seu vogal licenciado [nome] os seguintes poderes, a exercer no âmbito de todos os pelouros do Instituto:
 
 1.3.1 - Autorizar o abono de vencimento de exercício perdido por motivo de doença;
 

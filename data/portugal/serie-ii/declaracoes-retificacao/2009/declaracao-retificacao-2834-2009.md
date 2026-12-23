@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,49 +88,15 @@ Declaração de rectificação n.º 2834/2009
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 211, de 30 de Outubro de 2009, a p. 44 373, o despacho n.º 23 938/2009, rectifica-se que onde se lê:
 
-«Foi a licenciada Célia Maria Ferreira Tavares Cravo nomeada, em comissão de serviço, por conveniência urgente de serviço, por três anos, renováveis por iguais períodos, como administradora da Universidade de Coimbra, com efeitos a partir de 1 de Outubro de 2009.»
+«Foi a licenciada [nome] nomeada, em comissão de serviço, por conveniência urgente de serviço, por três anos, renováveis por iguais períodos, como administradora da Universidade de Coimbra, com efeitos a partir de 1 de Outubro de 2009.»
 
 deve ler-se
 
-«Nos termos da alínea t) do n.º 1 do artigo 49.º, em conjugação com o n.º 3 do artigo 27.º, todos dos Estatutos da Universidade de Coimbra, foi a licenciada Célia Maria Ferreira Tavares Cravo, nomeada, em comissão de serviço, por conveniência urgente de serviço, por três anos, renováveis por iguais períodos, como administradora da Universidade de Coimbra, com efeitos a partir de 1 de Outubro de 2009.
+«Nos termos da alínea t) do n.º 1 do artigo 49.º, em conjugação com o n.º 3 do artigo 27.º, todos dos Estatutos da Universidade de Coimbra, foi a licenciada [nome], nomeada, em comissão de serviço, por conveniência urgente de serviço, por três anos, renováveis por iguais períodos, como administradora da Universidade de Coimbra, com efeitos a partir de 1 de Outubro de 2009.
 
 Curriculum vitae
 
-Nome: Célia Maria Ferreira Tavares Cravo.
-
-Naturalidade: Alcobaça.
-
-Data de nascimento: 21 de Novembro de 1967.
-
-Estado civil: casada.
-
-Currículo Académico:
-
-Licenciatura em Ciências Farmacêuticas (ramo de Farmácia de Oficina e Hospitalar), em 1991, pela Faculdade de Farmácia da Universidade de Coimbra;
-
-Especialização em Administração Hospitalar, em 1999, pela Escola Nacional de Saúde Pública da Universidade Nova de Lisboa;
-
-Pós-graduação em Gestão e Economia da Saúde, em 1999, pela Faculdade de Economia da Universidade de Coimbra.
-
-Currículo profissional:
-
-Farmacêutica na área da farmácia comunitária (1991-1997);
-
-Administradora hospitalar de 4.º grau do quadro único dos administradores hospitalares;
-
-Administradora hospitalar, nos Hospitais da Universidade de Coimbra (HUC), entre 1999 e 2003, onde foi administradora de área (área iv-Celas), administradora do serviço de oftalmologia, membro do Gabinete do Utente, directora do Gabinete de Controlo e Gestão e directora do Serviço de Doentes;
-
-Directora de administração da Faculdade de Medicina da Universidade de Coimbra, de 2003 a 2009.
-
-Formação:
-
-Frequência de várias acções de formação, nomeadamente nas áreas da gestão pública, ferramentas de gestão como o balanced scorecard, contratação electrónica, auditoria e controlo interno, avaliação do desempenho, entre outras;
-
-Frequentou o Seminário de Alta Direcção (2004), ministrado pelo Instituto Nacional de Administração (INA);
-
-Concluiu o diploma de especialização em Common Assessment Framework (DECAF), edição de 2006-2007, conferido pelo INA;
-
-Terminou o curso de formação para dirigentes - FORGEP em 2008.»
+[…]
 
 10 de Novembro de 2009. - O Reitor, Fernando Jorge Seabra Santos.
 

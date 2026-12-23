@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 721/2023
 
-Para os devidos efeitos se torna público que o Aviso n.º 14761/2023, desta Câmara Municipal, publicado no Diário da República, 2.ª série, n.º 151, de 4 de agosto de 2023, referente à consolidação da mobilidade intercarreiras da técnica superior Virgínia da Graça Moreira Nunes, saiu com algumas inexatidões.
+Para os devidos efeitos se torna público que o Aviso n.º 14761/2023, desta Câmara Municipal, publicado no Diário da República, 2.ª série, n.º 151, de 4 de agosto de 2023, referente à consolidação da mobilidade intercarreiras da técnica superior [nome], saiu com algumas inexatidões.
 
 Assim, onde se lê «a partir de 01 de julho de 202.» deve ler-se «a partir de 01 de junho de 2023.».
 

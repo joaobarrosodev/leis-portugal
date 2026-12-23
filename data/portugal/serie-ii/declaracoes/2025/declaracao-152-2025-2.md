@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,19 +85,19 @@ validation:
 
 # Declaração n.º 152/2025/2
 
-Considerando os fundamentos de indisponibilidade manifestados pelo Doutor David Roas Deus, Professor Catedrático do Departamento de Filologia Espanhola da Universidade Autónoma de Barcelona, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri nomeado por meu despacho de 20 de junho de 2025, do concurso documental, de âmbito internacional, para recrutamento de um posto de trabalho de Professor Associado, na área disciplinar de Estudos Espanhóis e Hispano-Americanos do Departamento de Estudos Românicos da Escola de Letras, Artes e Ciências Humanas, relativo ao Edital n.º 1282/2025, publicado no Diário da República, 2.ª série, n.º 138, de 21 de julho de 2025, o qual passa a ter a seguinte composição
+Considerando os fundamentos de indisponibilidade manifestados pelo Doutor [nome], Professor Catedrático do Departamento de Filologia Espanhola da Universidade Autónoma de Barcelona, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri nomeado por meu despacho de 20 de junho de 2025, do concurso documental, de âmbito internacional, para recrutamento de um posto de trabalho de Professor Associado, na área disciplinar de Estudos Espanhóis e Hispano-Americanos do Departamento de Estudos Românicos da Escola de Letras, Artes e Ciências Humanas, relativo ao Edital n.º 1282/2025, publicado no Diário da República, 2.ª série, n.º 138, de 21 de julho de 2025, o qual passa a ter a seguinte composição
 
-Antonio Sáez Delgado, Professor Catedrático do Departamento de Linguística e Literaturas da Universidade de Évora.
+[nome], Professor Catedrático do Departamento de Linguística e Literaturas da Universidade de Évora.
 
-Maria Cristina Daniel Álvares, Professora Catedrática do Departamento de Estudos Românicos da Escola de Letras, Artes e Ciências Humanas da Universidade do Minho.
+[nome], Professora Catedrática do Departamento de Estudos Românicos da Escola de Letras, Artes e Ciências Humanas da Universidade do Minho.
 
-Maria Teresa Gómez Trueba, Professora Catedrática do Departamento de Literatura Espanhola e Teoria da Literatura e Literatura Comparada da Universidade de Valladolid.
+[nome], Professora Catedrática do Departamento de Literatura Espanhola e Teoria da Literatura e Literatura Comparada da Universidade de Valladolid.
 
-María Luisa Carrió Pastor, Professora Catedrática do Departamento de Linguística Aplicada da Universidade Politécnica de Valência.
+[nome], Professora Catedrática do Departamento de Linguística Aplicada da Universidade Politécnica de Valência.
 
-Carmen Morán Rodríguez, Professora Catedrática do Departamento de Literatura Espanhola, Teoria da Literatura e Literatura Comparada da Universidade de Valladolid.
+[nome], Professora Catedrática do Departamento de Literatura Espanhola, Teoria da Literatura e Literatura Comparada da Universidade de Valladolid.
 
-Raquel Gutiérrez Sebastián, Professora Catedrática do Departamento de Filologia da Universidade de Cantábria.
+[nome], Professora Catedrática do Departamento de Filologia da Universidade de Cantábria.
 
 29 de setembro de 2025. - O Reitor da Universidade do Minho, Rui Manuel Costa Vieira de Castro.
 

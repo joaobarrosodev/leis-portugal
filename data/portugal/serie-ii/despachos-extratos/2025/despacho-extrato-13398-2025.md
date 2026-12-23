@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 307/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Regina Celia da Conceição Soares | 11/03/1967 |
-| Marcos Estarlino Paixao Reis | 17/09/1992 |
-| Kevin Rodrigues Cataldo | 17/04/2004 |
-| Demetrio Habib Ajuz | 01/11/1974 |
-| Lidiane Carvalho Muniz Guimarães | 12/02/1986 |
-| Celso de Souza Amarante Junior | 04/05/1980 |
-| Adrine Alves Moreira Maganha | 26/01/1987 |
-| Gabriel Pompeu Benazzi Sales | 05/07/1999 |
-| Samir Almeida Cruz da Silva | 14/01/1985 |
-| Ana Cláudia de Jesus Pereira Silva | 25/02/1996 |
-| Carlos Rafael Vasconcelos | 14/06/1986 |
-| Ronaldo da Silva Marques | 08/08/1987 |
-| Caroline França Chaves | 09/09/1993 |
-| Bruno Delocco da Costa | 04/01/1984 |
-| Italo Correia Lima | 19/07/1990 |
-| Scintilla Azevedo Lima | 03/09/1982 |
-| Juliana Aparecida Evangelista da Silva | 22/10/1981 |
-| Thalyta de Oliveira Inocencio Martins | 22/02/1995 |
-| Antônio Glauber Paulino Ribeiro Filho | 17/07/1999 |
-| Sthefane Paula Menezes Silva Brito | 07/01/1993 |
-| Fernando Clemente de Brito | 13/08/1982 |
-| Luis Adriano Ramos da Silva | 08/05/1981 |
-| José Roberto Queiroz Filho | 29/09/1989 |
-| Lucas Santos Ramos Ferreira | 15/07/1998 |
-| Carlos Antonio dos Santos Ferreira | 17/06/1992 |
-| Bruna Roberta Maçaneiro Borges | 23/09/1992 |
-| Benigna Moreira Lima Pereira | 29/05/1991 |
-| Nicolly da Costa Magrini | 25/08/1988 |
-| Keitila Andressa do Prado de Souza | 21/01/1993 |
-| Edilaine Godoy Lopes Breda | 02/01/1981 |
-| Telma Lucia de Olivera | 29/09/1990 |
-| Cleber de Alcântara Chagas | 24/04/1970 |
-| Valquiria Cardoso Alves Chagas | 11/12/1968 |
-| Pedro Gil de Macedo Souza | 01/06/1989 |
-| Bruno Jonatas Braz do Nascimento | 15/01/1992 |
-| Giulia Rosa Tavares de Oliveira | 16/12/1995 |
-| Josiel Barbosa de Souza | 11/06/1975 |
-| Marcelo Alves dos Santos | 02/08/1984 |
-| Marcos Aurélio da Cunha Silva | 24/05/1965 |
-| Vanessa Dantas Mendes | 03/03/2000 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 4 de novembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

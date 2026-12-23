@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:860450441:por
 title: Deliberação n.º 463/2024
 short_title: null
-summary: Nomeação da licenciada Teresa Paula Moreira Vicente, em regime de substituição, como coordenadora da Unidade de Apoio
-  à Gestão das Lojas AIMA Sul e Ilhas IV.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Apoio à Gestão das Lojas
+  AIMA Sul e Ilhas IV.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a)do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Teresa Paula Moreira Vicente, em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas IV (UAGLASI IV), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P..
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas IV (UAGLASI IV), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P..
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, à Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas IV (UAGLASI IV), o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,32 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota curricular
 
-Teresa Paula Moreira Vicente;
-
-Nascida a 24 de março de 1977.
-
-1 - Habilitações literárias:
-
-Licenciatura em Gestão de Recursos Humanos pela Universidade Lusíada de Lisboa (07/10/2004)
-
-2 - Percurso profissional:
-
-Atualmente Técnica Superior da AIMA.
-
-Experiência profissional anterior:
-
-Técnica Superior do Serviço de Estrangeiros e Fronteiras, Delegação Regional de Portimão, desde 2018;
-
-Coordenadora do Setor Administrativo do SEF de Portimão, de 2008 até 2023;
-
-Assistente Técnica do SEF de Portimão de 2009 a 2018;
-
-Especialista-adjunta na Delegação Regional do SEF de Portimão, de 2006 a 2009;
-
-Especialista-adjunta no Gabinete de Recursos Humanos do SEF de junho de 2005 até outubro de 2006;
-
-Assistente Administrativa na Maternidade Dr. Alfredo da Costa, em Lisboa, de 1999 até 2005;
-
-Auxiliar de Ação Médica na Maternidade Dr. Alfredo da Costa, em Lisboa, de 1998 a 1999.
+[…]
 
 317526654

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44257
 title: Autorização da CNPD n.º 4096/2012
 short_title: null
-summary: Clínica Médica Dentária V.Nova da Telha - Drª Carla Sofia Silva Pinto — SAÚDE
+summary: Clínica Médica Dentária V.Nova da Telha - Drª [nome] — SAÚDE
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Clínica Médica Dentária V.Nova da Telha - Drª Carla Sofia Silva Pinto'
+- 'Entidade: Clínica Médica Dentária V.Nova da Telha - Drª [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 2424/2012
 AUTORIZAÇÃO N° 4096 12012
 I. Do Pedido
-A Clínica Médica Dentária V. Nova da Telha - Dra. Carla Sofia Silva, Lda. notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
+A Clínica Médica Dentária V. Nova da Telha - Dra. [nome], Lda. notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 Os dados pessoais objecto de recolha são os seguintes: Nome, data de nascimento, morada, contactos telefónicos, e-mail, profissão, NIF, n.º de beneficiário, anamnese, informações relevantes de saúde e dados de faturação.
 Os dados são recolhidos de forma directa e pessoalmente.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem.
@@ -104,8 +104,7 @@ Deverão ser adoptadas as medidas de segurança adequadas, atenta a natureza sen
 Em particular, o sistema deve garantir uma «separação lógica entre os dados referentes à saúde» e os restantes dados pessoais, nos termos do n.º 3 do artigo 15.° da LPD.
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n°4 do art. 7°, alínea a) do n.º 1 do art. 28° e n°1 do art. 30.° da Lei n.º 67/98, de 26 de Outubro, consignando-se o seguinte:
-Responsável pelo tratamento: Clínica Médica Dentária V. Nova da Telha - Dra. Carla Sofia
-Silva, Lda.
+Responsável pelo tratamento: [nome], Lda.
 Finalidade: Gestão de processos clínicos.
 Categoria de Dados pessoais tratados: Nome, data de nascimento, morada, contactos telefónicos, e-mail, profissão, NIF, n.º de beneficiário, anamnese, informações relevantes de saúde e dados de faturação.
 Entidades a quem podem ser comunicados: Não há.

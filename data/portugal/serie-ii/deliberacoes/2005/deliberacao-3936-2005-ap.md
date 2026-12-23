@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3936/2005 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim, Vila do Conde de 3 de Novembro de 2005:
 
-Anabela Andrade Teixeira, Maria da Conceição da Costa Abreu, Maria Conceição Mesquita Gomes, Maria Manuela Azevedo Neves, Maria Manuela Ferreira Gueiral e Natércia Maria Ramos dos Reis, enfermeiras graduadas - concedida equiparação a bolseiro no País, nos termos do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, em tempo parcial, para frequência do curso de pós-licenciatura de especialização em Enfermagem de Saúde Infantil e Pediatria.
+[nome], [nome], [nome], [nome], [nome], enfermeiras graduadas - concedida equiparação a bolseiro no País, nos termos do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, em tempo parcial, para frequência do curso de pós-licenciatura de especialização em Enfermagem de Saúde Infantil e Pediatria.
 
 18 de Novembro de 2005. - O Vogal Executivo do Conselho de Administração, António Paraíso de Almeida Machado.

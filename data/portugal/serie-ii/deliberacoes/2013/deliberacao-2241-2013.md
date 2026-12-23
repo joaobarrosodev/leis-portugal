@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:898470:por
 title: Deliberação n.º 2241/2013
 short_title: null
-summary: Autoriza a acumulação de funções públicas ao assistente graduado sénior Maurílio Domingos Agostinho Gaspar
+summary: Autoriza a acumulação de funções públicas ao assistente graduado sénior [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 2241/2013
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 31 de outubro de 2013, foi autorizada a acumulação de funções públicas ao assistente graduado sénior de pediatria Maurílio Domingos Agostinho Gaspar, na Escola Superior de Saúde do Instituto Politécnico de Beja.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 31 de outubro de 2013, foi autorizada a acumulação de funções públicas ao assistente graduado sénior de pediatria [nome], na Escola Superior de Saúde do Instituto Politécnico de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

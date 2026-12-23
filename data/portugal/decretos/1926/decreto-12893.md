@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:142751:por
 title: Decreto n.º 12893
 short_title: null
-summary: Aumenta a pensão de sangue concedida a D. Luísa da Câmara Pestana
+summary: Aumenta a pensão de sangue concedida a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,6 +27,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

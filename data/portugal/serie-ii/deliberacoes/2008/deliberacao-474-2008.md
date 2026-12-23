@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1921201:por
 title: Deliberação n.º 474/2008
 short_title: null
-summary: Permuta entre Jorge Teodósio Castelo Branco e Maria José Vale Gonçalves Dias Oliveira Lopes
+summary: Permuta entre [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 17 de Dezembro de 2007, do Conselho Directivo da Administração Regional de Saúde do Centro, IP:
 
-Autorizada a permuta do Assistente Graduado de Clínica Geral Jorge Teodósio Castelo Branco, colocado no Centro de Saúde de Condeixa-a-Nova, com a Assistente Graduada de Clínica Geral Maria José Vale Gonçalves Dias Oliveira Lopes, colocada no Centro de Saúde de Cantanhede, do quadro de pessoal da Administração Regional de Saúde do Centro, IP, com efeitos a 02JAN08.
+Autorizada a permuta do Assistente Graduado de Clínica Geral [nome], colocado no Centro de Saúde de Condeixa-a-Nova, com a Assistente Graduada de Clínica Geral [nome], colocada no Centro de Saúde de Cantanhede, do quadro de pessoal da Administração Regional de Saúde do Centro, IP, com efeitos a 02JAN08.
 
 (Não carece de fiscalização prévia do T.C)
 

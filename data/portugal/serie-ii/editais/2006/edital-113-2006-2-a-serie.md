@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,12 +146,12 @@ g) Certificado de habilitações académicas.
 
 12 - O júri terá a constituição que a seguir se refere, sendo o presidente substituído, nas suas faltas e ou impedimentos, pelo 1.º vogal:
 
-Presidente - Mestre Fernando Manuel Raposo, professor-adjunto da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.
+Presidente - Mestre [nome], professor-adjunto da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.
 
 Vogais:
 
-Mestre Arlindo Ferreira da Silva, professor-adjunto da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco.
 
-Doutora Olívia Maria Marques da Silva, professora-coordenadora da Escola Superior de Estudos Industriais e de Gestão do Instituto Politécnico do Porto.
+Doutora [nome], professora-coordenadora da Escola Superior de Estudos Industriais e de Gestão do Instituto Politécnico do Porto.
 
 11 de Janeiro de 2006. - A Presidente, Ana Maria Batista Oliveira Dias Malva Vaz.

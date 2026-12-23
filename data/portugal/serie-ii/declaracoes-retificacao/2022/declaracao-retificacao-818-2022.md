@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Nos termos do artigo 174.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e ao abrigo do disposto no artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 16 de dezembro, publicado no Diário da República, 2.ª série, n.º 243, de 21 de dezembro de 2016, declara-se que a [Declaração (extrato) n.º 88/2022](https://diariodarepublica.pt/dr/detalhe/declaracao-extrato/88-2022-184002216), publicada no Diário da República, 2.ª série, n.º 102, de 26 de maio de 2022, saiu com inexatidões, que agora se retificam, quanto à parcela MMP-01:
 
-Na inscrição matricial onde se lê «704» deve ler-se «515, da secção 1B», na descrição predial, onde se lê «não descrito» deve ler-se «781», e na identificação dos interessados onde se lê «Proprietários: Ricarda de Jesus Prior Guedes de Carvalho casada com José Maria Pinto de Carvalho» deve ler-se «Proprietários: Ricarda de Jesus Prior Guedes de Carvalho casada com José Maria Pinto de Carvalho e Manuel David Prior Ferreira Guedes casado com Maria Elisa Monteiro Mesquita Guedes».
+Na inscrição matricial onde se lê «704» deve ler-se «515, da secção 1B», na descrição predial, onde se lê «não descrito» deve ler-se «781», e na identificação dos interessados onde se lê «Proprietários: [nome] casada com [nome]» deve ler-se «Proprietários: [nome] casada com [nome] casado com [nome]».
 
 Em anexo publica-se o quadro integral da parcela.
 

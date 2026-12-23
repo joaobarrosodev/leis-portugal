@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222586578:por
 title: Deliberação n.º 1000/2023
 short_title: null
-summary: Redução de horário (38 h) - assistente graduado hospitalar da especialidade de medicina interna - Henrique José Barrelas
-  Rita
+summary: Redução de horário (38 h) - assistente graduado hospitalar da especialidade de medicina interna - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 1000/2023
 
-Por deliberação de 18 de setembro de 2023 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizado ao Assistente Graduado Hospitalar, da Especialidade de Medicina Interna, Henrique José Barrelas Rita, do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano E. P. E., em regime de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a redução de uma hora do seu horário semanal com efeitos a 25/09/2023 (passando para 38 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do Dec. Lei n.º 266-D/2012 de 31/12. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 18 de setembro de 2023 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizado ao Assistente Graduado Hospitalar, da Especialidade de Medicina Interna, [nome], do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano E. P. E., em regime de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a redução de uma hora do seu horário semanal com efeitos a 25/09/2023 (passando para 38 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do Dec. Lei n.º 266-D/2012 de 31/12. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2023-09-25. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

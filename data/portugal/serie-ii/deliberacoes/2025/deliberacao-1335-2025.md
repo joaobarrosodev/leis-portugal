@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:941373236:por
 title: Deliberação n.º 1335/2025
 short_title: null
-summary: Nomeia a licenciada Cristina Sofia da Silva Ganhão Rodrigues, em regime de substituição, como diretora de serviços
-  de Contraordenações (DSC), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Procedimentos
-  Administrativos e Qualidade (DPAQ), da AIMA, I. P.
+summary: Nomeia a licenciada [nome], em regime de substituição, como diretora de serviços de Contraordenações (DSC), cargo
+  de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Procedimentos Administrativos e Qualidade
+  (DPAQ), da AIMA, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, o conselho diretivo da AIMA, IP, na sua sessão, de 10 de outubro de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, delibera:
 
-Proceder à nomeação da licenciada Cristina Sofia da Silva Ganhão Rodrigues, em regime de substituição, como Diretora de Serviços de Contraordenações (DSC), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Procedimentos Administrativos e Qualidade (DPAQ), da AIMA, IP.
+Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços de Contraordenações (DSC), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Procedimentos Administrativos e Qualidade (DPAQ), da AIMA, IP.
 
 A nomeada possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, da qual faz parte integrante.
 
@@ -110,36 +112,6 @@ Mais deliberou o Conselho Diretivo que a nomeação da Diretora de Serviços de 
 
 Nota curricular
 
-Dados Pessoais:
-
-Nome: Cristina Sofia da Silva Ganhão Rodrigues.
-
-Data de nascimento: 05 de julho de 1971.
-
-Naturalidade: Lisboa.
-
-Habilitações académicas e formação complementar:
-
-Licenciatura em direito, na vertente de ciências jurídicas, pela Universidade Autónoma de Lisboa (1994);
-
-Estágio de advocacia, realizado no Conselho Distrital de Lisboa da Ordem dos Advogados, sob orientação do patrono Dr. José Roque (1994-1996).
-
-Síntese da atividade profissional:
-
-Entre 1996 e 1998 exerceu advocacia, com predominância nas áreas do direito penal, comercial, civil e do trabalho;
-
-Entre 1997 e 1998 exerceu funções como secretária de direção na LBF Portugal, L.da;
-
-Entre 1998 e 1999 exerceu funções no departamento de contabilidade da Tait Portugal, Transitários SA, onde desempenhou tarefas de natureza operativa de apoio à gestão de pagamentos;
-
-Entre 1999 e 2001 exerceu funções como coordenadora do serviço pré-contencioso do Sindicato de Portaria, Vigilância, Limpeza, Domésticas e Atividades Diversas;
-
-Em março de 2001 iniciou funções como técnica superior na Unidade de Assuntos Jurídicos e Contencioso do Centro Distrital de Lisboa do Instituto de Segurança Social, I. P., onde desempenhou funções na área do apoio judiciário e de consulta jurídica, como instrutora e decisora de pedidos de apoio judiciário, instrutora de processos de averiguações e na elaboração de pareceres;
-
-Em março de 2008 integrou o Gabinete de Assuntos Jurídicos e Contencioso dos serviços centrais do Instituto da Segurança Social, I. P., onde desempenhou funções de consulta jurídica, elaborando pareceres, deliberações e analisando recursos hierárquicos;
-
-Em novembro de 2012 iniciou funções na Divisão de Fiscalização e Processamento Contraordenacional da Autoridade Nacional de Segurança Rodoviária, procedendo à instrução e decisão de processos de contraordenação, à instrução de processos de cassação da carta de condução, obrigatoriedade de frequência de ação de formação de segurança rodoviária e realização da prova teórica do exame de condução, elaborando pareceres e respostas a pedidos de informação;
-
-Da formação profissional frequentada destacam-se os seguintes cursos: ReCAP - Orientação para os resultados; SIAPAD 3 - avaliados: as alterações decorrentes do DL n.º 122024; Cidadão Ciberseguro; Ética, Integridade e Mecanismos de Deteção de Incumprimento; Ética e Deontologia Profissional do Trabalhador em Funções Públicas; Inteligência Emocional na Gestão de Pessoas; Novo Código do Procedimento Administrativo; Elaboração de Pareceres e Informações Jurídicas; Direito das Contraordenações; O Novo Código Contributivo da Segurança Social.
+[…]
 
 319671412

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3532878:por
 title: Despacho Normativo (extracto) n.º 24/2007
 short_title: null
-summary: Celebrado contrato administrativo de provimento com o licenciado João Miguel Bastos Vareda - Faculdade de Economia
+summary: Celebrado contrato administrativo de provimento com o licenciado [nome] - Faculdade de Economia
 jurisdiction: portugal
 territory: null
 document_type: despacho-normativo-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Despacho normativo (extracto) n.º 24/2007
 
-Por despacho de 24 de Abril de 2007 do reitor da Universidade Nova de Lisboa, foi o licenciado João Miguel Bastos Vareda contratado, em regime de contrato administrativo de provimento, por conveniência urgente de serviço, como assistente convidado, em regime de tempo integral e dedicação exclusiva, a partir de 1 de Março de 2007, por um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por despacho de 24 de Abril de 2007 do reitor da Universidade Nova de Lisboa, foi o licenciado [nome] contratado, em regime de contrato administrativo de provimento, por conveniência urgente de serviço, como assistente convidado, em regime de tempo integral e dedicação exclusiva, a partir de 1 de Março de 2007, por um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Maio de 2007. - A Secretária, Carmelina de Campos Machado Fernandes.

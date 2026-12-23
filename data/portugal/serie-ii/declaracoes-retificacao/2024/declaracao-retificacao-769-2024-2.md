@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos, torna-se público que, por ter sido publicado com inexa
 
 Onde se lê:
 
-"Tânia Raquel Dias Silva, Contrato de Trabalho em Funções Públicas por tempo Indeterminado, Assistente Operacional"
+"[nome], Contrato de Trabalho em Funções Públicas por tempo Indeterminado, Assistente Operacional"
 
 deve ler-se:
 
-"Tânia Raquel Dias Silva, contrato de trabalho em funções públicas por tempo indeterminado, assistente técnico"
+"[nome], contrato de trabalho em funções públicas por tempo indeterminado, assistente técnico"
 
 14 de agosto de 2024. - A Vereadora do Pelouro de Administração, Finanças e Modernização Administrativa, Sónia Azevedo, Dr.ª
 

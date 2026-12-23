@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,30 +88,30 @@ Deliberação n.º 241/2002 - AP. - Por deliberação do conselho de administra�
 
 De 1 de Janeiro a 31 de Março de 2002:
 
-Dulce Marina Cruz Graça Pimenta - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Elisabete Fernandes Rodrigues - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-José Augusto Pereira Gomes - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-José Maria Santos Nogueira - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Amaro Fernando Costa Silva - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Maria Teresa Dias Portela - enfermeira.
+[nome] - enfermeira.
 
-Maria Helena da Silva Azevedo Pinheiro - enfermeira especialista.
+[nome] - enfermeira especialista.
 
 De 1 de Janeiro a 30 de Junho de 2002:
 
-Elisabete Maria Araújo de Azevedo Gomes Costa - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Isabel Maria Mesquita Gomes da Costa - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria de Fátima Ferreira Lopes Faria - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Manuela Cunha Carvalho Santos - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-António Manuel Ferreira Moura - técnico principal de radiologia.
+[nome] - técnico principal de radiologia.
 
 26 de Dezembro de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

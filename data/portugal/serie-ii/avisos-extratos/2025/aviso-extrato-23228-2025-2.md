@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,17 +95,17 @@ Em conformidade com o disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.
 
 | Nome | Carreira/categoria | Início de contrato |
 | --- | --- | --- |
-| Miguel Luís Gonçalves Dias | Assistente Técnico | 04/06/2025 |
-| Emília do Carmo de Matos Veríssimo | Assistente Operacional | 01/07/2025 |
-| Alexandre Miguel Moreira Alves | Assistente Operacional | 01/08/2025 |
-| Ana Catarina da Silva Antunes | Assistente Operacional | 01/08/2025 |
-| Marta Isabel Marques Pedro Garcia | Assistente Operacional | 06/08/2025 |
-| Paulo Alexandre da Silva Montes | Assistente Operacional | 14/08/2025 |
-| João Pedro Anjos Catarino | Técnico Superior | 14/08/2025 |
-| Joana Rute Silva Abrantes | Assistente Operacional | 01/09/2025 |
-| Sónia Cristina Monteiro Fernandes | Assistente Operacional | 01/09/2025 |
-| Nuno Eduardo Reis dos Santos | Assistente Operacional | 01/09/2025 |
-| Miguel Alexandre Henriques Soares | Assistente Operacional | 01/09/2025 |
+| [nome] | Assistente Técnico | 04/06/2025 |
+| [nome] | Assistente Operacional | 01/07/2025 |
+| [nome] | Assistente Operacional | 01/08/2025 |
+| [nome] | Assistente Operacional | 01/08/2025 |
+| [nome] | Assistente Operacional | 06/08/2025 |
+| [nome] | Assistente Operacional | 14/08/2025 |
+| [nome] | Técnico Superior | 14/08/2025 |
+| [nome] | Assistente Operacional | 01/09/2025 |
+| [nome] | Assistente Operacional | 01/09/2025 |
+| [nome] | Assistente Operacional | 01/09/2025 |
+| [nome] | Assistente Operacional | 01/09/2025 |
 
 Os trabalhadores estão sujeitos a um período experimental, nos termos previstos nos artigos 45.º a 51.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho.
 

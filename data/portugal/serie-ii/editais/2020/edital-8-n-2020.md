@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,19 +230,19 @@ h) Lista resumo com indicação das publicações científicas que hajam sido se
 
 5.1 - O júri tem a seguinte constituição:
 
-Presidente: Reitor da Universidade dos Açores, Professor Doutor João Luís Roque Baptista Gaspar
+Presidente: Reitor da Universidade dos Açores, Professor Doutor [nome]
 
 Vogais:
 
-Doutora Cristina Maria da Silva Robalo Cordeiro, Professora Catedrática da Faculdade de Letras da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática da Faculdade de Letras da Universidade de Coimbra;
 
-Doutora Helena Etelvina de Lemos Carvalhão Buescu, Professora Catedrática da Faculdade de Letras da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Letras da Universidade de Lisboa;
 
-Doutora Maria Cristina de Castro-Maia de Sousa Pimentel, Professora Catedrática da Faculdade de Letras da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Letras da Universidade de Lisboa;
 
-Doutora Maria de Fátima Marinho, Professora Catedrática da Faculdade de Letras da Universidade do Porto;
+Doutora [nome], Professora Catedrática da Faculdade de Letras da Universidade do Porto;
 
-Doutora Maria Marta Dias Teixeira da Costa Anacleto, Professora Catedrática da Faculdade de Letras da Universidade de Coimbra.
+Doutora [nome], Professora Catedrática da Faculdade de Letras da Universidade de Coimbra.
 
 5.2 - As competências do júri, assim como o respetivo apoio de secretariado, funcionamento, tipo de reuniões e prazos para o proferimento de decisões respeitam o disposto nos artigos 9.º a 14.º do RRPD.
 

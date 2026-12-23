@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 688/2005 - AP. - Por deliberação do conselho de administração de 27 de Janeiro de 2005:
 
-Dulce Maria Leonardo Venâncio Oliveira, Isabel Maria Angélica de Matos, Maria da Conceição Fojo Dinis Mansilha, Maria Deolinda Costa Carromeu Ferreira, Maria da Graça Barrocas Pinto Santos, Maria de Lurdes Silva Pereira, Maria da Silva Manuel Rosa, Marília Gomes Nascimento Demécio, Olindina Luísa Espada Pereira e Rosa Afonso Costa Ribeiro - nomeadas, após concurso interno de acesso limitado, auxiliares de acção médica principal do quadro deste Hospital, ficando exoneradas do lugar anterior a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeadas, após concurso interno de acesso limitado, auxiliares de acção médica principal do quadro deste Hospital, ficando exoneradas do lugar anterior a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Janeiro de 2005. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

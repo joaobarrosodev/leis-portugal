@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 78/2006. - Por deliberação do conselho de administração d
 
 Autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros do quadro deste Hospital abaixo indicados, pelo período de três meses, a partir das datas adiante mencionadas:
 
-Mercedes Bilbao de Carvalho - 1 de Janeiro de 2006.
+[nome] - 1 de Janeiro de 2006.
 
-Susana Maria Vieira Ramos - 2 de Janeiro de 2006.
+[nome] - 2 de Janeiro de 2006.
 
-Paula Maria Pereira Santos - 6 de Janeiro de 2006.
+[nome] - 6 de Janeiro de 2006.
 
-Maria Isabel Coelho Jorge - 8 de Janeiro de 2006.
+[nome] - 8 de Janeiro de 2006.
 
-Edite de Jesus Pedro Nobre Diniz - 8 de Janeiro de 2006.
+[nome] - 8 de Janeiro de 2006.
 
-Isidro Francisco Lutas Faustino - 8 de Janeiro de 2006.
+[nome] - 8 de Janeiro de 2006.
 
-Marília Fátima Santos Feteira - 12 de Janeiro de 2006.
+[nome] - 12 de Janeiro de 2006.
 
-Mónica Alexandra Miranda Pereira - 1 de Fevereiro de 2006.
+[nome] - 1 de Fevereiro de 2006.
 
-João Luís Brito Lobato - 1 de Fevereiro de 2006.
+[nome] - 1 de Fevereiro de 2006.
 
-Lucinda Maria Valério Pacheco - 1 de Fevereiro de 2006.
+[nome] - 1 de Fevereiro de 2006.
 
-Anabela David Caetano Madaleno - 13 de Fevereiro de 2006.
+[nome] - 13 de Fevereiro de 2006.
 
-Maria Clara Oliveira Vital - 21 de Fevereiro de 2006.
+[nome] - 21 de Fevereiro de 2006.
 
 29 de Dezembro de 2005. - A Presidente do Conselho de Administração, Tesesa Sustelo.

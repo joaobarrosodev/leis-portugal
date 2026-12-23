@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,12 +146,12 @@ de Viseu, Avenida de José Maria Vale de Andrade, Campus Politécnico, Repeses, 
 
 10 - Júri do concurso:
 
-Presidente - Prof. Doutor João Nogueira Pimentel, professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viseu.
+Presidente - Prof. [nome], professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viseu.
 
 Vogais efectivos:
 
-Prof. Doutor Francisco Emiliano Dias Mendes, professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viseu.
+Prof. [nome], professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viseu.
 
-Prof. Doutor Antonino Manuel de Almeida Pereira, professor-adjunto da Escola Superior de Educação do Instituto Politécnico de Viseu.
+Prof. [nome], professor-adjunto da Escola Superior de Educação do Instituto Politécnico de Viseu.
 
 19 de Fevereiro de 2003. - O Presidente, João Pedro de Barros.

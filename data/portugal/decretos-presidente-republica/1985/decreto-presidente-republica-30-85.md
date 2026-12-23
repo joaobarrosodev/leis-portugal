@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:326956:por
 title: Decreto do Presidente da República n.º 30/85
 short_title: null
-summary: Reduz, por indulto, a pena de prisão maior aplicada a Nelson da Silva Lopes
+summary: Reduz, por indulto, a pena de prisão maior aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -95,7 +95,7 @@ de 22 de Março
 
 O Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-A pena de 25 anos de prisão maior aplicada a Nelson da Silva Lopes, de 33 anos de idade, no processo n.º 107/74 do Tribunal Judicial de Castro Daire, é reduzida, por indulto, em 5 anos de prisão, exclusivamente pelo facto de o artigo 83.º do Código Penal actualmente em vigor obstar a que, nesse caso, fosse declarada a delinquência por tendência, declaração que impediu que lhe fosse aplicado o perdão cominado nas Leis n.os [3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068) e [17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 13 de Março e de 2 de Julho, respectivamente.
+A pena de 25 anos de prisão maior aplicada a [nome], de 33 anos de idade, no processo n.º [número] do Tribunal Judicial de Castro Daire, é reduzida, por indulto, em 5 anos de prisão, exclusivamente pelo facto de o artigo 83.º do Código Penal actualmente em vigor obstar a que, nesse caso, fosse declarada a delinquência por tendência, declaração que impediu que lhe fosse aplicado o perdão cominado nas Leis n.os [3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068) e [17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 13 de Março e de 2 de Julho, respectivamente.
 
 Assinado em 22 de Fevereiro de 1985.
 

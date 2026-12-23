@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 1006/2003 (2.ª série)
 
-Portaria n.º 1006/2003 (2.ª série). - Considerando que a licenciada Maria Adelaide Esteves Palos Campos Marques exerceu funções dirigentes no cargo de director de serviço no extinto Centro Nacional de Pensões de 4 de Novembro de 1994 a 1 de Junho de 2001 e reúne os requisitos legais que lhe conferem o direito ao provimento na categoria de assessor principal;
+Portaria n.º 1006/2003 (2.ª série). - Considerando que a licenciada [nome] exerceu funções dirigentes no cargo de director de serviço no extinto Centro Nacional de Pensões de 4 de Novembro de 1994 a 1 de Junho de 2001 e reúne os requisitos legais que lhe conferem o direito ao provimento na categoria de assessor principal;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

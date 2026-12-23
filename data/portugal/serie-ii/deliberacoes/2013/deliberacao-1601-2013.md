@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1601/2013
 
-Ao abrigo da alínea d) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, torna-se público que o Conselho Diretivo deliberou, em reunião de 06 de junho de 2013, por unanimidade, aceitar o pedido de demissão por razões pessoais apresentado pelo senhor Chefe de Divisão de Gestão Operacional e Fiscalização do Departamento de Conservação da Natureza e das Florestas do Centro, Eng.º Jorge Humberto André Cancela, com efeitos a 15 de junho de 2013.
+Ao abrigo da alínea d) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, torna-se público que o Conselho Diretivo deliberou, em reunião de 06 de junho de 2013, por unanimidade, aceitar o pedido de demissão por razões pessoais apresentado pelo senhor Chefe de Divisão de Gestão Operacional e Fiscalização do Departamento de Conservação da Natureza e das Florestas do Centro, Eng.º [nome], com efeitos a 15 de junho de 2013.
 
 07/06/2013. - O Diretor Administrativo e Financeiro, Rui Simões Almeida.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Regulamento n.º 96/2024
 
-António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, torna público, ao abrigo da sua competência constante na alínea t) do n.º 1 do artigo 35.º e para os efeitos do estabelecido no n.º 1 do artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, e nos termos do disposto no artigo 10.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, que a Assembleia Municipal de Almeida, na sua sessão realizada no dia 22 de dezembro de 2023, aprovou sob proposta da Câmara Municipal de Almeida, aprovada na sua reunião de 17 de outubro de 2023, a alteração ao Regulamento da Estrutura Orgânica dos Serviços do Município de Almeida, de acordo com o documento anexo. Almeida, 9 de janeiro de 2024, O Presidente da Câmara, António José Monteiro Machado.
+António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, torna público, ao abrigo da sua competência constante na alínea t) do n.º 1 do artigo 35.º e para os efeitos do estabelecido no n.º 1 do artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, e nos termos do disposto no artigo 10.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, que a Assembleia Municipal de Almeida, na sua sessão realizada no dia 22 de dezembro de 2023, aprovou sob proposta da Câmara Municipal de Almeida, aprovada na sua reunião de 17 de outubro de 2023, a alteração ao Regulamento da Estrutura Orgânica dos Serviços do Município de Almeida, de acordo com o documento anexo. [nome], 9 de janeiro de 2024, O Presidente da Câmara, António José Monteiro Machado.
 
 Regulamento Orgânico dos Serviços do Município de Almeida
 
@@ -446,7 +448,7 @@ q) Assegurar o funcionamento do Gabinete de Apoio ao Investidor da Diáspora e d
 
 r) Assegurar o acolhimento de start-ups e promover ações para a sua capacitação;
 
-s) Gerir as diversas infraestruturas de acolhimento empresarial, nomeadamente a Área de Acolhimento Empresarial de Vilar Formoso;
+s) Gerir as diversas infraestruturas de acolhimento empresarial, nomeadamente a Área de Acolhimento Empresarial de [nome];
 
 t) Criar e implementar a marca InvestAlmeida e gerir plataformas eletrónicas de promoção do empreendedorismo e inovação, em colaboração com o Gabinete de Comunicação e Relações Públicas;
 
@@ -944,7 +946,7 @@ g) Planear e promover a execução de ações locais de defesa da floresta contr
 
 h) Acompanhar as ações previstas, considerando a intervenção municipal, na legislação em matéria do sistema de defesa da floresta contra incêndios;
 
-i) De acordo com determinações superiores, assegurar o relacionamento do Município com a Associação Humanitária dos Bombeiros Voluntários de Almeida e com a Delegação da Cruz Vermelha Portuguesa de Vilar Formoso;
+i) De acordo com determinações superiores, assegurar o relacionamento do Município com a Associação Humanitária dos Bombeiros Voluntários [nome] e com a Delegação da Cruz Vermelha Portuguesa de [nome];
 
 j) Elaborar cartas de risco de incêndio;
 
@@ -1282,7 +1284,7 @@ m) Implementar e apoiar projetos que contribuam para a prevenção de comportame
 
 n) Participar na elaboração e execução de programas de prevenção da saúde juvenil;
 
-o) Gerir os Pavilhões Gimnodesportivos de Almeida e Vilar Formoso, bem como o Pavilhão Multiúsos de Vilar Formoso, as Piscinas Municipais de Almeida e Vilar Formoso, o Picadeiro e outros equipamentos desportivos;
+o) Gerir os Pavilhões [nome], bem como o Pavilhão Multiúsos de [nome], as Piscinas Municipais de [nome], o Picadeiro e outros equipamentos desportivos;
 
 p) Organizar e dinamizar a participação do Orçamento Participativo Jovem;
 
@@ -1316,7 +1318,7 @@ h) Assegurar a realização de atividades regulares no âmbito da dinamização 
 
 i) Promover a realização de atividades sazonais, tendo em conta as especificidades de cada uma das infraestruturas culturais;
 
-j) Coordenar a realização da Recriação Histórica do Cerco de Almeida, aquando das invasões Napoleónicas;
+j) Coordenar a realização da Recriação Histórica do [nome], aquando das invasões Napoleónicas;
 
 k) Programar eventos culturais que deem a conhecer o Século XIX, e /ou outros Séculos que se afigurem pertinentes, nas suas diversas;
 
@@ -1388,7 +1390,7 @@ f) Estruturar e constituir um serviço educativo, prestando apoio a grupos escol
 
 g) Efetuar a receção e acompanhamento dos visitantes;
 
-h) Implementação do plano estratégico das fortificações de Almeida e Ciudad Rodrigo;
+h) Implementação do plano estratégico das fortificações de [nome];
 
 i) Promover a normalização e desmaterialização do atendimento no Balcão Único, nas áreas das suas competências.
 
@@ -1400,9 +1402,9 @@ i) Promover a normalização e desmaterialização do atendimento no Balcão Ún
 
 2 - A Divisão é dirigida por um Chefe de Divisão, a quem incumbe, nomeadamente:
 
-a) Gerir os postos de turismo de Almeida, Vilar Formoso e Castelo Mendo;
+a) Gerir os postos de turismo de Almeida, [nome] e Castelo Mendo;
 
-b) Gerir o Vilar Formoso Fronteira da Paz - Memorial aos Refugiados e ao Cônsul Aristides Sousa Mendes;
+b) Gerir o [nome] - Memorial aos Refugiados e ao [nome];
 
 c) Garantir a aplicação do Sistema Integrado de Avaliação do Desempenho (SIADAP) dos serviços e dos trabalhadores que lhe estão afetos;
 
@@ -1452,7 +1454,7 @@ j) Quantificar e qualificar as segmentações de mercado, serviços e atividades
 
 k) Promover a normalização e desmaterialização do atendimento no Balcão Único, nas áreas das suas competências;
 
-l) Implementar o plano estratégico das fortificações de Almeida e Cidade Rodrigo no âmbito das atividades turísticas.
+l) Implementar o plano estratégico das fortificações de [nome] no âmbito das atividades turísticas.
 
 m) Garantir o bom funcionamento dos espaços turísticos Casa da Roda dos Expostos e Exposição permanente do Mundo Rural;
 

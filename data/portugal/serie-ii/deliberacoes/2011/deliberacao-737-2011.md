@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,64 +103,16 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo do artigo 27.º-A dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela Lei n.º 64-a/2008, de 31 de Dezembro, e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foram nomeados com efeitos a 23 de Novembro de 2010, no cargo de Chefe de Serviços de unidades orgânicas locais da Delegação Regional do Centro, cargo de direcção intermédia de 3,º grau, em regime de substituição, pelo período de 60 dias ou até à conclusão de procedimento concursal tendente à nomeação de novo titular, os seguintes trabalhadores:
 
-A licenciada, Paula Cristina Dias Urbano Antunes, no cargo de Chefe de Serviços do Centro de Emprego de Aveiro.
+A licenciada, [nome], no cargo de Chefe de Serviços do Centro de Emprego de Aveiro.
 
-O licenciado, Paulo Alexandre Patrão Cruz Zagalo, no cargo de Chefe de Serviços do Centro de Formação Profissional de Águeda.
+O licenciado, [nome], no cargo de Chefe de Serviços do Centro de Formação Profissional de Águeda.
 
-O licenciado, Hugo Miguel Mendes Fernandes, no cargo de Chefe de Serviços do Centro de Emprego e Formação Profissional da Guarda.
+O licenciado, [nome], no cargo de Chefe de Serviços do Centro de Emprego e Formação Profissional da Guarda.
 
 2011-03-16. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 
 Nota Curricular
 
-Paula Cristina Dias Urbano Antunes, nascida a 6 de Março de 1971.
-
-Licenciada em Psicologia pela Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
-
-Pós-Graduada em Reinserção Social pela Universidade Internacional da Figueira da Foz.
-
-No período compreendido entre Novembro de 1997 e Outubro de 2007, Conselheira de Orientação Profissional no Centro de Emprego de Aveiro.
-
-No período compreendido entre Novembro de 2007 e até à presente data, exerceu o cargo de Chefe de Serviços, responsável pela Unidade de Desenvolvimento do Emprego do Centro de Emprego de Aveiro.
-
-Nota Curricular
-
-Paulo Alexandre Patrão Cruz Zagalo, nascido em 09 de Junho de 1964.
-
-Licenciatura em Engenharia Mecânica, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
-
-Membro efectivo da Ordem dos Engenheiros, com a Cédula Profissional n.º 26396.
-
-No período compreendido entre 1990 e 1997 desempenhou as funções de responsável pelos departamentos de produção e de manutenção em empresas industriais.
-
-Em 1998 ingressou no IEFP, IP como Técnico Superior, no Centro de Formação Profissional de Águeda, tendo no âmbito dessa carreira sido promovido, por concurso, a Técnico Superior de Formação Assessor em 2002 e a Técnico Superior de Formação Consultor em 2008.
-
-Por deliberação da Comissão Executiva do IEFP, em Julho de 2004, foi nomeado presidente de júri do concurso de promoção para Técnico Superior de Formação Assessor.
-
-Orientador de Estágios Curriculares, em colaboração com entidades de Ensino Superior.
-
-Orientador de Estágios, no âmbito do Programa de Estágios da Administração Pública (PEPAP/PEPAC).
-
-Em Janeiro de 2003, é nomeado no cargo de Coordenador de Núcleo do Núcleo de Planeamento, Promoção e Organização, do Centro de Formação Profissional de Águeda.
-
-No período compreendido entre 9 de Setembro de 2003 e até à presente data, exerceu o cargo de Chefe de Serviços da Unidade de Formação, actualmente designada, Unidade de Gestão e Desenvolvimento da Qualificação, do Centro de Formação Profissional de Águeda.
-
-Nota Curricular
-
-Hugo Miguel Mendes Fernandes, nascido em 14 de Janeiro de 1974.
-
-Licenciado em Economia, pelo Instituto Superior de Economia e Gestão - Universidade Técnica de Lisboa.
-
-Pós-Graduação em Fiscalidade, pelo Instituto Superior de Gestão de Lisboa.
-
-Pós -Graduação em Administração Pública Digital, pela Universidade Politécnica de Madrid.
-
-Mestrando em Gestão - Especialidade em Administração Pública, pelo Instituto Politécnico da Guarda.
-
-Trabalhador da Caixa Geral de Depósitos entre Outubro de 1998 a Março de 1999. Ingressou no IEFP, IP em Abril de 1999 na categoria profissional de Técnico Superior, exercendo funções no Centro de Emprego de Pinhel e Centro de Emprego e Formação Profissional da Guarda.
-
-No período compreendido entre 9 de Setembro de 2003 e 12 de Novembro de 2007, exerceu o cargo de Chefe de Serviços da Unidade de Emprego no Centro de Emprego de Pinhel.
-
-No período compreendido entre 13 de Novembro de 2007 e até à presente data, exerceu o cargo de Chefe de Serviços da Unidade de Gestão, Desenvolvimento do Emprego e Qualificação no Centro de Emprego e Formação Profissional da Guarda.
+[…]
 
 204468271

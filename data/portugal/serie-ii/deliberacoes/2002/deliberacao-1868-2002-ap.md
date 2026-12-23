@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1868/2002 - AP. - Por deliberação de 16 de Janeiro de 2001 
 
 Ratificados os contratos de trabalho a termo certo, celebrados pelo período de três meses, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, com os assistentes administrativos abaixo designados:
 
-Centro de Saúde de Gondomar - RRE Sete Caminhos:
+Centro de Saúde de Gondomar - [nome]:
 
-Armando Bernardino Pontes Alves - com início em 12 de Novembro de 2001.
+[nome] - com início em 12 de Novembro de 2001.
 
-Carla Isabel Neves Martins - com início em 12 de Novembro de 2001.
+[nome] - com início em 12 de Novembro de 2001.
 
 26 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

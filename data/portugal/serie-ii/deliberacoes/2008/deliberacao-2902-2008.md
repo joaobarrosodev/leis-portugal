@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2602867:por
 title: Deliberação n.º 2902/2008
 short_title: null
-summary: Redução de horário da chefe de serviço de ginecologia/obstetrícia, Dr.ª Olga Maria Pimentel dos Santos Viseu de Sousa
+summary: Redução de horário da chefe de serviço de ginecologia/obstetrícia, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 17.10.2008:
 
-Olga Maria Pimentel dos Santos Viseu de Sousa, Chefe de Serviço de Ginecologia/Obstetrícia do Quadro deste Hospital - autorizada a redução de horário para as 40 horas semanais a partir de 26.09.2008, por reunir os requisitos estabelecidos por lei.
+[nome], Chefe de Serviço de Ginecologia/Obstetrícia do Quadro deste Hospital - autorizada a redução de horário para as 40 horas semanais a partir de 26.09.2008, por reunir os requisitos estabelecidos por lei.
 
 (Isento de fiscalização prévia do TC)
 
-22 de Outubro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, Jacinta Charneca.
+22 de Outubro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, [nome].

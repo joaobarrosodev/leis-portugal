@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1259/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 13 de Julho de 2006, foi Maria Dulce Catita Flores Ferreira Barreto, técnica superior de 2.ª classe, da carreira técnica superior, regime geral, nomeada, precedendo concurso, técnica superior de 1.ª classe, da carreira técnica superior, regime geral, escalão 1, índice 460, do Hospital de D. Estefânia.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 13 de Julho de 2006, foi [nome], técnica superior de 2.ª classe, da carreira técnica superior, regime geral, nomeada, precedendo concurso, técnica superior de 1.ª classe, da carreira técnica superior, regime geral, escalão 1, índice 460, do Hospital de D. Estefânia.
 
 9 de Agosto de 2006. - A Vogal Executiva, Ana Cristina Andrade.

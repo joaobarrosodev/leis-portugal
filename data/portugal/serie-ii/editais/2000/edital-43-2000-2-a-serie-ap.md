@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 43/2000 (2.ª série) - AP
 
-Edital n.º 43/2000 (2.ª série) - AP. - Regulamento de Apoio ao Desenvolvimento Desportivo do Município do Cartaxo. - José Manuel Vieira Conde Rodrigues, licenciado em Direito e presidente da Câmara Municipal do Cartaxo:
+Edital n.º 43/2000 (2.ª série) - AP. - Regulamento de Apoio ao Desenvolvimento Desportivo do Município do Cartaxo. - [nome], licenciado em Direito e presidente da Câmara Municipal do Cartaxo:
 
 Torna público que, nos termos do artigo 118.º do Código do Procedimento Administrativo, se encontra para inquérito público, pelo prazo de 30 dias, a contar da data da publicação do presente edital no Diário da República, 2.ª série, o Regulamento de Apoio ao Desenvolvimento Desportivo do Município do Cartaxo, aprovado em reunião de Câmara realizada em 6 de Dezembro de 1999:
 

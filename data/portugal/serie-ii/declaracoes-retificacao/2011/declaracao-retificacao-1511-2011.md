@@ -4,7 +4,7 @@ id: pt:dre:2580292:por
 title: Declaração de Rectificação n.º 1511/2011
 short_title: null
 summary: Rectifica o aviso (extracto) n.º 19199/2011, publicado com inexactidão no Diário da República, 2.ª série, n.º 187,
-  de 28 de Setembro de 2011, referente à escrivã auxiliar Rita Alexandra Vinhas Correia
+  de 28 de Setembro de 2011, referente à escrivã auxiliar [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1511/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 187, de 28 de Setembro de 2011, o aviso (extracto) n.º 19199/2011, rectifica-se que onde se lê «Rita Alexandra Vinhas Correia [...] escrivão auxiliar [...] cessa comissão de serviço» deve ler-se «Rita Alexandra Vinhas Correia [...] escrivão auxiliar [...] mantém comissão de serviço».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 187, de 28 de Setembro de 2011, o aviso (extracto) n.º 19199/2011, rectifica-se que onde se lê «[nome] [...] escrivão auxiliar [...] cessa comissão de serviço» deve ler-se «[nome] [...] escrivão auxiliar [...] mantém comissão de serviço».
 
 30 de Setembro de 2011. - A Directora de Serviços, Helena de Almeida.
 

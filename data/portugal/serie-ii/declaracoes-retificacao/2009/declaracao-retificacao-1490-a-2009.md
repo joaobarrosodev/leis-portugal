@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ deve ler-se:
 
 Onde se lê:
 
-«Doutor Amadeu Leão Santos Rodrigues, Professor Catedrático do Departamento de Engenharia Electrotécnica e de Computadores da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;»
+«Doutor [nome], Professor Catedrático do Departamento de Engenharia Electrotécnica e de Computadores da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;»
 
 deve ler-se:
 
-«Doutor Amadeu Leão Santos Rodrigues, Professor Catedrático do Departamento de Engenharia Electrotécnica da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;».
+«Doutor [nome], Professor Catedrático do Departamento de Engenharia Electrotécnica da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;».
 
 Onde se lê:
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,7 +284,7 @@ b) Para as instalações que já foram sujeitas a inspecção, a partir da últi
 
 ###### Artigo 11.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CMMG todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais, feridos graves ou prejuízos materiais importantes.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CMMG todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais, feridos graves ou prejuízos materiais importantes.
 
 2 - Sempre que dos acidentes resultem mortes, ferimentos graves ou prejuízos materiais importantes a EI procede à imediata imobilização e selagem das instalações, por solicitação da CMMG, enquanto realiza uma inspecção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -306,11 +308,11 @@ b) Para as instalações que já foram sujeitas a inspecção, a partir da últi
 
 2 - Os instaladores devem ainda entregar na CMMG, até 31 de Janeiro e 31 de Julho de cada ano, uma lista em suporte informático com a relação de todas as instalações que colocaram em serviço, nos seis meses anteriores.
 
-3 - As EMA devem entregar na CMMG, até 31 de Janeiro de cada ano, uma lista em suporte informático com a relação de todas as instalações de que sejam responsáveis.
+3 - [nome] devem entregar na CMMG, até 31 de Janeiro de cada ano, uma lista em suporte informático com a relação de todas as instalações de que sejam responsáveis.
 
 4 - Para uma correcta identificação das instalações, as listas mencionadas nos números anteriores, devem fazer referência aos respectivos processos e à localização dos edifícios ou estabelecimentos onde se encontram a funcionar.
 
-5 - As EMA devem comunicar por escrito à CMMG e à EI, sempre que assumam ou cessem a manutenção de uma instalação.
+5 - [nome] devem comunicar por escrito à CMMG e à EI, sempre que assumam ou cessem a manutenção de uma instalação.
 
 6 - Quando haja lugar ao licenciamento de uma operação urbanística que inclua instalações, a Secção de Obras Particulares deve dar conhecimento desse facto à Secção de Taxas e Licenças.
 

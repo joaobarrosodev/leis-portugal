@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,33 +88,33 @@ Deliberação n.º 456/2000 - AP. - Por deliberação do conselho de administra�
 
 Contratados, em regime de contrato administrativo de provimento, por urgente conveniência de serviço, como enfermeiros, nível 1, em 1 de Fevereiro de 2000:
 
-José Manuel Castañeira Ruiz.
+[nome].
 
-Maria Pilar Castro Portillo.
+[nome].
 
-Rocío Gonzalez Ramirez.
+[nome].
 
-Rubén Fernandez Robles.
+[nome].
 
-Juan Ramon Diaz Margallo.
+[nome].
 
-Maria Isabel Carreño Suarez.
+[nome].
 
-Mónica Toledo Martin.
+[nome].
 
-José António Gonzalez Gonzalez.
+[nome].
 
-Rafael Gamaza Martinez.
+[nome].
 
-Ana Belen Garcia Limonez.
+[nome].
 
-Maria Isabel Pinto Gómez.
+[nome].
 
-Clara Povedano Morales.
+[nome].
 
-David Rodriguez Hernandez.
+[nome].
 
-Carlos Javier Garcia Pulido.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

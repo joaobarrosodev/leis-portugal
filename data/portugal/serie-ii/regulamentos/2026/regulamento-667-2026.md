@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -261,6 +263,6 @@ As dúvidas e omissões decorrentes da aplicação do presente regulamento serã
 
 O presente Regulamento entra em vigor a 01 de junho de 2026, sendo publicado em edital, a afixar no edifício da sede da União de Freguesias de Montijo e Afonsoeiro, após aprovação pela Assembleia de Freguesia e publicação no Diário da República.
 
-18 de maio de 2026. - O Presidente da Junta de Freguesia, Vasco Luís Quaresma Simões Fernandes. - A Secretária da Junta de Freguesia, Paula Cristina Martinho Ribeiro. - A Tesoureira da Junta de Freguesia, Ana da Purificação Alves Amaro Castelo. - O Presidente da Assembleia de Freguesia, Fernando António Neves Cepinha Belo. - A 1.º Secretária da Assembleia de Freguesia, Iris Bona Pereira. - O 2.º Secretário da Assembleia de Freguesia, Tiago Miguel Rodrigues Oliveira.
+18 de maio de 2026. - O Presidente da Junta de Freguesia, Vasco Luís Quaresma Simões Fernandes. - A Secretária da Junta de Freguesia, Paula Cristina Martinho Ribeiro. - A Tesoureira da Junta de Freguesia, [nome]. - O Presidente da Assembleia de Freguesia, Fernando António Neves Cepinha Belo. - A 1.º Secretária da Assembleia de Freguesia, Iris Bona Pereira. - O 2.º Secretário da Assembleia de Freguesia, Tiago Miguel Rodrigues Oliveira.
 
 320003697

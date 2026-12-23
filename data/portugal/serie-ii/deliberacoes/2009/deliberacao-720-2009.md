@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1350746:por
 title: Deliberação n.º 720/2009
 short_title: null
-summary: Autorizada a acumulação de funções privadas à enfermeira especialista Marília Madeira da Cruz
+summary: Autorizada a acumulação de funções privadas à enfermeira especialista [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 10 de Fevereiro de 2009:
 
-Marília Madeira da Cruz, enfermeira especialista do mapa de pessoal residual do Centro de Saúde de Almodôvar, da ex-Sub-Região de Saúde de Beja, foi autorizada a acumulação de funções privadas no Laboratório de Análises Clínicas - Laclibe, em Almodôvar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista do mapa de pessoal residual do Centro de Saúde de Almodôvar, da ex-Sub-Região de Saúde de Beja, foi autorizada a acumulação de funções privadas no Laboratório de Análises Clínicas - Laclibe, em Almodôvar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Março de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.

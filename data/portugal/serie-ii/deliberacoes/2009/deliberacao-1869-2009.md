@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,15 +116,15 @@ Membros efectivos:
 
 José Alberto Moreira Araújo, Vice-Presidente da Câmara Municipal.
 
-Eng.ª Cármen Carvalho Pereira, Técnica Superior.
+Eng.ª [nome], Técnica Superior.
 
-Maria de Lurdes Araújo Ribeiro Moreira, Coordenadora técnica.
+[nome], Coordenadora técnica.
 
 Membros suplentes:
 
-Eng.º Luís António Martins Coutinho, Chefe de Divisão de Obras e Serviços Urbanos.
+Eng.º [nome], Chefe de Divisão de Obras e Serviços Urbanos.
 
-Eng.ª Ana Cristina Ramos Maia, Técnica Superior.
+Eng.ª [nome], Técnica Superior.
 
 5 - - Entidade competente: A presente aquisição de serviços necessária para a concretização de medida no eixo prioritário 'Modernização do Parque Escolar' é estabelecida por deliberação da Câmara Municipal onde conste ainda a adopção do procedimento (ajuste directo), nos termos do disposto nos n.os 5 e 7 do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro.»
 

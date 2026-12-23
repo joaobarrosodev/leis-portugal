@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ validation:
 
 # Edital n.º 101/2001 (2.ª série)
 
-Edital n.º 101/2001 (2.ª série). - Por despacho de 11 de Janeiro de 2001 do reitor da Universidade da Madeira, foi constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de doutoramento cujo tema é "Tópicos sobre a convergência fraca de sucessões de variáveis aleatórias" requerido pela mestre Sandra Maria Freitas Mendonça:
+Edital n.º 101/2001 (2.ª série). - Por despacho de 11 de Janeiro de 2001 do reitor da Universidade da Madeira, foi constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de doutoramento cujo tema é "Tópicos sobre a convergência fraca de sucessões de variáveis aleatórias" requerido pela mestre [nome]:
 
 Presidente - Prof. Doutor Rúben Antunes Capela, reitor da Universidade da Madeira.
 
 Vogais:
 
-Doutor Laurens de Hann, professor da Universidade Erasmus de Roterdão, professor honorário da Universidade de Paquim e Doutor Honoris Causa da Universidade de Lisboa (actualmente professor visitante do Departamento de Estatística e Investigação Operacional da Faculdade de Ciências da Universidade de Lisboa).
+Doutor [nome], professor da Universidade Erasmus de Roterdão, professor honorário da Universidade de Paquim e Doutor Honoris Causa da Universidade de Lisboa (actualmente professor visitante do Departamento de Estatística e Investigação Operacional da Faculdade de Ciências da Universidade de Lisboa).
 
-Doutor Dinis Duarte Ferreira Pestana, professor catedrático do Departamento de Estatística e Investigação Operacional da Faculdade de Ciências da Universidade de Lisboa (orientador).
+Doutor [nome], professor catedrático do Departamento de Estatística e Investigação Operacional da Faculdade de Ciências da Universidade de Lisboa (orientador).
 
-Doutor José Manuel Cunha Leal Molarinho Carmo, professor catedrático do Departamento de Matemática da Universidade da Madeira.
+Doutor [nome], professor catedrático do Departamento de Matemática da Universidade da Madeira.
 
-Doutora Rita Maria César e Sá Fernandes de Vasconcelos, professora associada do Departamento de Matemática da Universidade da Madeira.
+Doutora [nome], professora associada do Departamento de Matemática da Universidade da Madeira.
 
-Doutora Maria de Fátima Almeida Brilhante, professora auxiliar do Departamento de Matemática da Universidade dos Açores.
+Doutora [nome], professora auxiliar do Departamento de Matemática da Universidade dos Açores.
 
-29 de Janeiro de 2001. - A Responsável pelo Sector Académico, Maria Lurdes Cunha e Silva.
+29 de Janeiro de 2001. - A Responsável pelo Sector Académico, [nome].

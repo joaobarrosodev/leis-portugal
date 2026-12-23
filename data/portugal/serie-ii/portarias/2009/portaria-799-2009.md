@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3188694:por
 title: Portaria n.º 799/2009
 short_title: null
-summary: Concessão de medalha de defesa nacional ao TEN RC Lino Marques
+summary: Concessão de medalha de defesa nacional ao TEN RC [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 799/2009
 
-Atento o louvor concedido pelo director do Instituto de Estudos Superiores Militares ao tenente RC NIM 36874492, Lino Manuel Pereira Marques, em 4 de Maio de 2009;
+Atento o louvor concedido pelo director do Instituto de Estudos Superiores Militares ao tenente RC NIM [número], [nome], em 4 de Maio de 2009;
 
-Considerando que os serviços prestados pelo tenente RC Lino Manuel Pereira Marques cumprem a finalidade expressa no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
+Considerando que os serviços prestados pelo tenente RC [nome] cumprem a finalidade expressa no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
 
-Concedo, sob proposta do director do Instituto de Estudos Superiores Militares, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento ainda o disposto nos artigos 25.º, 26.º e na alínea c) do n.º 1 do artigo 27.º do mesmo diploma, a medalha da defesa nacional de 3.ª classe ao tenente RC NIM 36874492, Lino Manuel Pereira Marques.
+Concedo, sob proposta do director do Instituto de Estudos Superiores Militares, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento ainda o disposto nos artigos 25.º, 26.º e na alínea c) do n.º 1 do artigo 27.º do mesmo diploma, a medalha da defesa nacional de 3.ª classe ao tenente RC NIM [número], [nome].
 
 30 de Julho de 2009. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.
 

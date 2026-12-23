@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1462487:por
 title: Portaria n.º 902/2007
 short_title: null
-summary: Promoção a coronel do tenente coronel NIM 10995883, José António Teixeira Leite
+summary: Promoção a coronel do tenente coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,12 +89,12 @@ validation:
 
 # Portaria n.º 902/2007
 
-Por Portaria de 8 de Agosto de 2007 do Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea e) do n.º 1 do 217.º, e 242.º do referido Estatuto, o TCOR INF 10995883, José António Teixeira Leite.
+Por Portaria de 8 de Agosto de 2007 do Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea e) do n.º 1 do 217.º, e 242.º do referido Estatuto, o TCOR INF [número], [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 2 de Julho de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidades do seu quadro especial à esquerda do COR INF 10541582, João Alexandre Gomes Teixeira.
+Fica posicionado na lista geral de antiguidades do seu quadro especial à esquerda do COR INF [número], [nome].
 
-19 de Setembro de 2007. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF
+19 de Setembro de 2007. - O Chefe da Repartição, [nome], COR INF

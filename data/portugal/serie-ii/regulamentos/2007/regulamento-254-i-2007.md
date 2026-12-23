@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Por este motivo a legislação actualmente vigente e o regime económico e finan
 
 Assim, tendo em conta a realidade legislativa, económica e social, torna-se necessário reunir, num único diploma, os princípios fundamentais consagrados pelo [Decreto-Lei n.º 207/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1994-223064), de 6 de Agosto e Regulamento Geral dos Sistemas Públicos e Prediais de Distribuição de Água e de Drenagem de Águas residuais, aprovado pelo [Decreto Regulamentar n.º 23/95](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/23-1995-431873), de 23 de Agosto, bem como proceder à instituição de um novo tarifário adequado ao regime estabelecido nos n.os 3 e 4 artigo 16.º da [Lei n.º 2/2007](https://diariodarepublica.pt/dr/detalhe/lei/2-2007-522789), de 15 de Janeiro que aprova a Lei das Finanças Locais. Atenta também a necessidade de actualização das coimas ora em vigor, urge, desta forma, adaptar as mesmas ao novo regime jurídico contra-ordenacional.
 
-No caso de sistemas públicos é da competência e responsabilidade das Câmaras Municipais, a concepção e construção, a gestão e exploração dos sistemas de saneamento básico e, consequentemente, a autorização e fixação das condições de descarga de águas residuais industriais em redes de colectores municipais. O presente Regulamento representa ainda uma uniformização de critérios que estão na base da determinação dos preços a cobrar por este Município e que foram definidos no âmbito da Vale-e-mar Comunidade Urbana (Valimar Comurb). Dentro das suas atribuições pretende a Câmara Municipal de Ponte da Barca, através do presente Regulamento, harmonizar o desenvolvimento urbano e industrial com as exigências de protecção ambiental e de qualidade de vida.
+No caso de sistemas públicos é da competência e responsabilidade das Câmaras Municipais, a concepção e construção, a gestão e exploração dos sistemas de saneamento básico e, consequentemente, a autorização e fixação das condições de descarga de águas residuais industriais em redes de colectores municipais. O presente Regulamento representa ainda uma uniformização de critérios que estão na base da determinação dos preços a cobrar por este Município e que foram definidos no âmbito da Vale-e-mar Comunidade Urbana ([nome]). Dentro das suas atribuições pretende a Câmara Municipal de Ponte da Barca, através do presente Regulamento, harmonizar o desenvolvimento urbano e industrial com as exigências de protecção ambiental e de qualidade de vida.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -1224,7 +1226,7 @@ d) Outros encargos - com base nos custos inerentes à prestação de serviços e
 
 ## ANEXO IV — Terminologia técnica
 
-Águas residuais - águas cuja composição resulta de diversas actividades ou ocorrências ligados à vida do homem, as quais podem ter origem na sua utilização para fins higiénicos, recreativos, comerciais, industriais, agrícolas, agropecuários ou outros;
+[nome] residuais - águas cuja composição resulta de diversas actividades ou ocorrências ligados à vida do homem, as quais podem ter origem na sua utilização para fins higiénicos, recreativos, comerciais, industriais, agrícolas, agropecuários ou outros;
 
 Calibre - diâmetro interior de uma canalização circular, ou principais dimensões internas que definem quando a secção não for circular;
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -179,7 +181,7 @@ j) «Bem-estar animal» - estado de equilíbrio fisiológico e etológico de um 
 
 k) «Esterilização» - remoção cirúrgica dos órgãos com funções exclusivamente reprodutoras;
 
-l) «Programas CED (Captura, Esterilização, Devolução)» - programas de gestão da população de gatos errantes que consiste, sob parecer do médico veterinário de município, em autorizar a manutenção de colónias de gatos em locais especialmente designados para o efeito, por iniciativa da Câmara Municipal de Santa Cruz ou mediante proposta de organizações de proteção animal a quem esta câmara municipal atribua a gestão do programa.
+l) «[nome] (Captura, Esterilização, Devolução)» - programas de gestão da população de gatos errantes que consiste, sob parecer do médico veterinário de município, em autorizar a manutenção de colónias de gatos em locais especialmente designados para o efeito, por iniciativa da Câmara Municipal de Santa Cruz ou mediante proposta de organizações de proteção animal a quem esta câmara municipal atribua a gestão do programa.
 
 ###### Artigo 4.º — Localização
 

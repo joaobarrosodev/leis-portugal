@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido enviado e publicado com inexatidão o [Aviso n.º 3572/2022](https:
 
 Onde se lê:
 
-«[...] foi renovada a comissão de serviço da licenciada Maria da Conceição Faria Ferreira Gallis e Garcia [...]»
+«[...] foi renovada a comissão de serviço da licenciada [nome] [...]»
 
 deve ler-se:
 
-«[...] foi renovada a comissão de serviço da mestre Maria da Conceição Faria Ferreira Gallis e Garcia [...]»
+«[...] foi renovada a comissão de serviço da mestre [nome] [...]»
 
 15 de março de 2022. - A Diretora de Serviços de Administração Geral, Fernanda Bernardo.
 

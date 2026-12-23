@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,19 +102,19 @@ Quadro de Oficiais TS
 
 ALF, o:
 
-1SAR SS126109 G, Liliana Faustino Martins - HFA
+1SAR SS126109 G, [nome] - HFA
 
 ALF GRAD TEN, os:
 
-TENRHL-OFI129552H Ana Isabel Antunes Barata Martins Ferrão - CMA
+TENRHL-OFI129552H [nome] - CMA
 
-TENRHL-OFI131773D Lourdes Triana Santos de Andrade - CMA
+TENRHL-OFI131773D [nome] - CMA
 
 Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2009.
 
 Ficam na situação de supranumerários, nos termos do n.º 1 do artigo 174.º do EMFAR.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TS 109055-A Sílvia João Machado Sousa.
+São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TS [número] [nome].
 
 O primeiro militar é integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto e os restantes mantêm o escalão remuneratório em que se encontram.
 

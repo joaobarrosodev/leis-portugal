@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2467226:por
 title: Deliberação n.º 234/2009
 short_title: null
-summary: Prorrogação do contrato administrativo de provimento da assistente eventual de pediatria Sónia Luísa de Pimentel
-  Marques Dias Bento de Sousa
+summary: Prorrogação do contrato administrativo de provimento da assistente eventual de pediatria [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +90,6 @@ validation:
 
 Por deliberação do Conselho Directivo da Administração Central do Sistema de Saúde de 11 de Dezembro de 2008, proferida por competência delegada e na sequência do processo de colocação de médicos para reinicio de funções pelo período de mais três anos, conforme lugares constantes do mapa anexo à referida deliberação - 1.ª época de 2008:
 
-Prorrogado o contrato administrativo de provimento anteriormente celebrado entre Sónia Luísa de Pimentel Marques Dias Bento de Sousa e o Centro Hospitalar de Lisboa Central EPE, nos termos do disposto da al. b) do artigo 2.º e na al. b) do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335) de 24 de Abril, para o exercício de funções na Maternidade Dr. Alfredo da Costa, com a categoria de Assistente Eventual de Pediatria da carreira médica hospitalar, com produção de efeitos reportada a 15 de Dezembro de 2008.
+Prorrogado o contrato administrativo de provimento anteriormente celebrado entre [nome] e o Centro Hospitalar de Lisboa Central EPE, nos termos do disposto da al. b) do artigo 2.º e na al. b) do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335) de 24 de Abril, para o exercício de funções na Maternidade Dr. Alfredo da Costa, com a categoria de Assistente Eventual de Pediatria da carreira médica hospitalar, com produção de efeitos reportada a 15 de Dezembro de 2008.
 
 14 de Janeiro de 2009. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

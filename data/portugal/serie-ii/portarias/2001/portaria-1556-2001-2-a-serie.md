@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 1556/2001 (2.ª série)
 
-Portaria n.º 1556/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o capitão-de-fragata M (274370), Octávio dos Santos Costa Correia, para o cargo de representante português na Célula Permanente da EUROMARFOR, em Roma, República de Itália, em virtude de o comando da EUROMARFOR ter sido transferido para esta cidade, cessando nesta data as suas funções em Rota, Reino de Espanha.
+Portaria n.º 1556/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o capitão-de-fragata M ([número]), [nome], para o cargo de representante português na Célula Permanente da EUROMARFOR, em Roma, República de Itália, em virtude de o comando da EUROMARFOR ter sido transferido para esta cidade, cessando nesta data as suas funções em Rota, Reino de Espanha.
 
 A presente portaria produz efeitos a partir de 14 de Setembro de 2001 e termina a 31 de Agosto de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
 

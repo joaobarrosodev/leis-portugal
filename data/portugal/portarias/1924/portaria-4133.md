@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4133-1924-548592
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4133-1924-548592
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/15600/09760976.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:32:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 801129576dd0f8626843ae5d80f72052586b1d99710205855a36749d7ad86ed5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:32:19Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4133
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/15600/09760976.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/15600/09760976.pdf)
+
+Tomando-se em consideração o que o Ministério do Interior, pela sua Direcção Geral de Administração Política e Civil, exnôs a êste Ministério, relativamente aos cartões destinados às licenças para caçar;
+
+Considerando que o modêlo actual não oferece espagos para a colocação das estampilhas que hoje têm de ser apostas nessas licenças;
+
+Considerando, porém, que há necessidade de utilizar o grande stock de cartões ainda existente nos armazéns da Imprensa Nacional, evitando-se assim que o Estado sofra um sensível prejuízo com o seu desaproveitamento : -
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que se observe o seguinte:
+
+1.º Continuarão a ser aproveitados, até se extinguirem, os cartões do actual modêlo das licenças para caçar; mas as estampilhas que nestas deviam ser apostas, quer de imposto de sêlo, segundo o artigo 102.º da respectiva tabela, quer «administrativas» de 7550, nos termos do decreto n.º 9:774, de 6 de Junho último, serão transitôriamente coladas nos registos competentes, feitos nas secretarias das câmaras municipais, ou nas requisições que os interessados apresentarem para lhes serem passadas essas licenças, e que nas mesmas secretarias ficam arquivadas; )
+
+2.º Só pode ser empregado o modêôlo que é exclusivo da Imprensa Nacional, como determina a portaria n.º 18, de 11 de Julho de 1913, considerando-se irregulares e sem valor os modelos que algumas câmaras municipais arbitrâriamente têm adoptado;
+
+3.º Quando a Imprensa Nacional, de harmonia com as indicações que lhe forem dadas pelo Ministério do In-terior, criar e fornecer o novo modêlo, com os convenientes espaços para as estampilhas, serão estas coladas nas próprias licenças.
+
+Paços do Govêrno da República, 14 de Julho de 1924. — O Ministro das Finanças, Daniel José Rodrigues.

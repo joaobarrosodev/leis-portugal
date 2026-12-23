@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5460-1928-587777
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5460-1928-587777
+  content_url: https://files.diariodarepublica.pt/1s/1928/07/16000/14961496.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:59:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ab06b572be7805e8fb9e9b6b1ca33e822954920d574e0b62e088b64457a35e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:59:42Z'
+  checked_at: '2026-12-23T14:49:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5460
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/16000/14961496.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/16000/14961496.pdf)
+
+Com o acôrdo das restantes emprêsas ferroviárias propõo a Companhia dos Caminhos de Ferro Portugueses que o disposto na portaria n.º 5:301, de 30 de Março de 1928, relativo ao transporte do auto-charruas e tractores agrícolas em poquena velocidade, quando requisitado pola Estação de Ensaios de Maquinas, so torne oxtensivo a qualquer expedidor ;
+
+Atendendo ao beneíício que esta proposta representa para o público e para o desenvolvimento da lavoura mecânica, ouvido o Conselho Superior de Caminhos de Ferro:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que seja extensivo a qualquer expedidor o que sôbre transporte dos referidos maquinismos estabelece a citada portaria n.º 5:30, de 30 de Março de 1928. ,
+
+Paços do Govêrno da República, 11 de Julho do 1928. - O Ministro do Comércio oc Comunicações, José Dias de Araújo Correia.
+
+. Portaria n.º B:461
+
+Pretende a Companhia dos Caminhos de Ferro Portugueses, com o fim do proteger o atrair, tanto quanto possível, o transporto de barrotes de madeira de pinho nacional, madeira de eucalipto ou do pinho nacional em bruto sem casca (toros descascados para minas), e toros de eucalipto ou de pinho nacional por descascar. quando destinados a exportação, aplicar a estes produtos nas linhas do Estado, como o faz na sua antiga rêde, o multiplicador 6;
+
+Considerando que é de toda a conveniência aniformizar os multiplicadores nas diversas linhas, ouvido o Conselho Superior de Caminhos de Ferro:
+
+Manda o Govôrno da República Portuguesa, pelo Ministro do Comércio o Comunicações, aprovar o projecto de aviso ào público apresentado pela Companhia dos Caminhos de Ferro Portugueses, estabelecendo o multiplicador 6 para os transportes dos produtos acima designados.
+
+Pagos do Govêrno da República, 11 de Julho do 1928.— O Ministro do Comércio e Comunicações, José Dias de Araújo Correia.

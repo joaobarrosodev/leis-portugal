@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2085708:por
 title: Deliberação n.º 695/2012
 short_title: null
-summary: Nomeação, em regime de substituição, no cargo de coordenador do Núcleo de Recursos Financeiros, da licenciada Paula
-  Cristina Ferreira Relvas
+summary: Nomeação, em regime de substituição, no cargo de coordenador do Núcleo de Recursos Financeiros, da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +114,7 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerando a vacatura do lugar de Coordenador de Núcleo de Recursos Financeiros, unidade orgânica de nível III, o Conselho Diretivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de abril, e pela Portaria n.º 545/2007, de 30 de abril, delibera nomear a licenciada Paula Cristina Ferreira Relvas, para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 a 3 do artigo 27.º ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril e pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de janeiro de 2010.
+Considerando a vacatura do lugar de Coordenador de Núcleo de Recursos Financeiros, unidade orgânica de nível III, o Conselho Diretivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de abril, e pela Portaria n.º 545/2007, de 30 de abril, delibera nomear a licenciada [nome], para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 a 3 do artigo 27.º ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril e pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de janeiro de 2010.
 
 A presente deliberação produz efeitos a partir de 7 de maio de 2012.
 
@@ -121,44 +122,6 @@ A presente deliberação produz efeitos a partir de 7 de maio de 2012.
 
 Nota curricular
 
-1 - Dados pessoais:
-
-Nome: Paula Cristina Ferreira Relvas
-
-Nacionalidade: portuguesa.
-
-Data de nascimento: 23 de agosto de 1974
-
-2 - Habilitações académicas:
-
-Mestranda em Administração Pública no ISCTE-Instituto Universitário de Lisboa;
-
-Licenciatura em Gestão de Empresas, pelo Instituto Superior de Contabilidade e Administração de Coimbra (concluída em 1999);
-
-Bacharelato em Contabilidade e Administração, pelo Instituto Superior de Contabilidade e Administração de Coimbra (concluído em 1998);
-
-Pós-graduação em Direito e Prática da Contratação Pública pela Faculdade de Direito da Universidade Católica de Lisboa (frequentada em 2009);
-
-Pós-graduação Avançada em Direito Fiscal pela Faculdade de Direito da Universidade de Lisboa (frequentada em 2006);
-
-Pós-graduação em Direito Penal Económico e Europeu pela Faculdade de Direito da Universidade de Coimbra (frequentada em 2005);
-
-3 - Formação específica para cargos dirigentes:
-
-CADAP - Curso de Alta Direção em Administração Pública pelo ISCTE - IUL Instituto Universitário de Lisboa (concluído em 2010);
-
-4 - Experiência profissional:
-
-De novembro de 2009 até à presente data, exerceu funções de técnica superior na Direção de Serviços Administrativos da Autoridade de Segurança Alimentar e Económica (ASAE);
-
-De novembro de 2006 a outubro de 2009, exerceu funções em regime de requisição na Divisão de Recursos Financeiros e Patrimoniais da Secretária-geral do Ministério da Ciência, Tecnologia e Ensino Superior, estando-lhe cometidas as funções de responsável pela gestão orçamental dos gabinetes dos membros do Governo e da Secretária-geral;
-
-De outubro de 2004 a outubro de 2006, técnica superior da área de gestão, na Reitoria da Universidade de Lisboa;
-
-De junho de 2003 a setembro de 2004, exerceu funções na Equipa de Apoio às IPSS, Núcleo Financeiro, Unidade Administrativa e Financeira do quadro do Centro Distrital de Segurança Social de Coimbra;
-
-De janeiro de 2002 a junho de 2003 exerceu funções de Auditora na empresa Internacional de Auditoria, -RSM - Patrício Mimoso e Mendes Jorge. SROC;
-
-De 2000 a 2002, Realização de Auditorias contabilístico-fiscais de Projetos de Investimento no âmbito do QCA II (SIR, ICPME e IMIT), na empresa Gestão e Tecnologia para a Modernização Empresarial, SA.
+[…]
 
 206096858

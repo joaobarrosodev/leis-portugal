@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 304/2000 - AP. - Por deliberação do conselho de administração de 11 de Novembro de 1999:
 
-Eduarda Maria Oliveira France dos Santos - enfermeira, 1.º escalão - com efeitos a 2 de Dezembro de 1999.
+[nome] - enfermeira, 1.º escalão - com efeitos a 2 de Dezembro de 1999.
 
-Marlene Resende Pinto, enfermeira, 1.º escalão - com efeitos a 11 de Novembro de 1999.
+[nome], enfermeira, 1.º escalão - com efeitos a 11 de Novembro de 1999.
 
-Paulo Sérgio Morais Martins, enfermeiro, 1.º escalão - com efeitos a 15 de Novembro de 1999.
+[nome], enfermeiro, 1.º escalão - com efeitos a 15 de Novembro de 1999.
 
-Sofia Isabel Macário Dias Osório, enfermeira, 1.º escalão - com efeitos a 2 de Dezembro de 1999.
+[nome], enfermeira, 1.º escalão - com efeitos a 2 de Dezembro de 1999.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

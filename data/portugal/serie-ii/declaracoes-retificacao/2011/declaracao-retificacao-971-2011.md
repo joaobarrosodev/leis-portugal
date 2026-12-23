@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 971/2011
 
-Por ter saído com inexactidão o aviso n.º 8632/2011, publicado no Diário da República, 2.ª série, n.º 70, de 8 de Abril de 2011, a p. 16 235, a publicação referente a «Maria Margarida Viana Miranda» não deve ser considerada sob o título «Licenças Ilimitadas ou de Longa Duração» mas sim «Ministério da Agricultura, do Desenvolvimento Rural e das Pescas».
+Por ter saído com inexactidão o aviso n.º 8632/2011, publicado no Diário da República, 2.ª série, n.º 70, de 8 de Abril de 2011, a p. 16 235, a publicação referente a «[nome]» não deve ser considerada sob o título «Licenças Ilimitadas ou de Longa Duração» mas sim «Ministério da Agricultura, do Desenvolvimento Rural e das Pescas».
 
 31 de Maio de 2011. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Por ter saído com inexactidão no DR 2.ª série, n.º 67, de 06/04/2009, o des
 
 onde se lê:
 
-Maria Clara Lais Caetano Alves Fernandes Pais
+[nome]
 
 deve ler-se:
 
-Maria Clara Laia Caetano Alves Fernandes Pais
+[nome]
 
 30 de Abril de 2009. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

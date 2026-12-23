@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2678569:por
 title: Declaração de Rectificação n.º 1449/2011
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 11473/2011, de 7 de Setembro, referente ao Doutor António Armando Lima Sampaio
-  Duarte
+summary: Rectifica o despacho (extracto) n.º 11473/2011, de 7 de Setembro, referente ao Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1449/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011, a p. 36369, o despacho (extracto) n.º 11473/2011, rectifica-se que onde se lê «Doutor António Armando Lima Duarte Sampaio Duarte» deve ler-se «Doutor António Armando Lima Sampaio Duarte».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011, a p. [número], o despacho (extracto) n.º 11473/2011, rectifica-se que onde se lê «Doutor [nome]» deve ler-se «Doutor [nome]».
 
 16 de Setembro de 2011. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

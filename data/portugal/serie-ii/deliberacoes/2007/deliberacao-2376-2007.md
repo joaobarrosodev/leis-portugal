@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -292,9 +294,9 @@ Estabelece-se uma faixa non-aedificandi de 20 metros medida a partir da aresta s
 
 1 - Estão identificadas na Planta de Zonamento três áreas de protecção ao património mineiro e geológico, designadamente:
 
-a) Área 1 - Poço Miguel;
+a) Área 1 - [nome];
 
-b) Área 2 - Poço Valdemar;
+b) Área 2 - [nome];
 
 c) Área 3 - Estrada da Pirite.
 

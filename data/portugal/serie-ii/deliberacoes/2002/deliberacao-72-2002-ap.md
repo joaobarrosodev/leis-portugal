@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 72/2002 - AP. - Por deliberação de 20 de Novembro de 2001 d
 
 Autorizada a prorrogação do horário acrescido (quarenta e duas horas/semana), pelo período de um mês, com início em 1 de Dezembro de 2001, com os seguintes enfermeiros de bloco operatório central:
 
-Aníbal José Leite Silva Lopes.
+[nome].
 
-Dulce Carmo Machado Soares Pacheco Coelho.
+[nome].
 
-Isabel Maria Sá Duarte.
+[nome].
 
-Laura Isabel Remédios Couto Gonçalves.
+[nome].
 
-Maria Fernanda Guimarães Silva Rego André Ferreira.
+[nome].
 
-Susana Maria Campos Martins.
+[nome].
 
 22 de Novembro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

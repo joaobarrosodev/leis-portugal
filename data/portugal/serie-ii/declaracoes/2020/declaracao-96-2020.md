@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 96/2020
 
-Declara-se que fica sem efeito a inclusão de Joaquim Ascenção Pereira Leitão, sapador bombeiro do Município de Lisboa, publicada no Diário da República, n.º 151, 2.ª série, de 5 de agosto de 2020 ([Aviso n.º 11286/2020](https://diariodarepublica.pt/dr/detalhe/aviso/11286-2020-139563654)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], sapador bombeiro do Município de Lisboa, publicada no Diário da República, n.º 151, 2.ª série, de 5 de agosto de 2020 ([Aviso n.º 11286/2020](https://diariodarepublica.pt/dr/detalhe/aviso/11286-2020-139563654)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2020-11-05. - O Diretor Central, Vasco Sérgio Costa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 84/2002 - AP. - Por deliberação de 7 de Dezembro de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Fabienne Patrícia Santos Amaral - ratificada a renovação do contrato de trabalho a termo certo como assistente administrativa, celebrado pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a partir de 13 de Novembro de 2001.
+[nome] - ratificada a renovação do contrato de trabalho a termo certo como assistente administrativa, celebrado pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a partir de 13 de Novembro de 2001.
 
 13 de Dezembro de 2001. - Pelo Conselho de Administração, o Vogal, Domingos Gonçalves.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ b) Os equipamentos mencionados nas alíneas c) e d), a caução terá o valor de
 
 1 - O pedido é efetuado através do impresso próprio, conforme anexo I, e cumprindo os requisitos aí exigidos e os previstos no presente Regulamento.
 
-2 - Os pedidos são submetidos, preferencialmente, através do endereço jfsaopedroangra@gmail.com, podendo também ser entregues presencialmente na Junta de Freguesia.
+2 - Os pedidos são submetidos, preferencialmente, através do endereço [número], podendo também ser entregues presencialmente na Junta de Freguesia.
 
 3 - A Junta de Freguesia poderá solicitar outros esclarecimentos adicionais.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Regulamento n.º 943/2024
 
-Nos termos do disposto no artigo 46.º-C do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, que altera e republica o [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, a Escola Superior de Saúde Egas Moniz (ESSEM) estabelece, as normas referentes ao regime de estudos a tempo parcial nos cursos de 1.º e 2.º ciclo de estudos nela ministrados, procedendo assim à revogação do [Regulamento n.º 224/2019](https://diariodarepublica.pt/dr/detalhe/regulamento/224-2019-121000481) publicado no Diário da República, 2.ª série, n.º 52, de 14 de março.
+Nos termos do disposto no artigo 46.º-C do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, que altera e republica o [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, a Escola Superior de Saúde [nome] (ESSEM) estabelece, as normas referentes ao regime de estudos a tempo parcial nos cursos de 1.º e 2.º ciclo de estudos nela ministrados, procedendo assim à revogação do [Regulamento n.º 224/2019](https://diariodarepublica.pt/dr/detalhe/regulamento/224-2019-121000481) publicado no Diário da República, 2.ª série, n.º 52, de 14 de março.
 
 Após aprovação pelo Diretor da ESSEM, a Egas Moniz - Cooperativa de Ensino Superior C. R. L., sua entidade instituidora, manda publicar o respetivo Regulamento.
 
@@ -113,7 +115,7 @@ Regulamento do Estudante em Regime de Tempo Parcial
 
 Preâmbulo
 
-Nos termos do disposto no artigo 46.º-C do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, que altera e republica o [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, a Escola Superior de Saúde Egas Moniz (ESSEM) estabelece, no presente regulamento, as normas referentes ao regime de estudos a tempo parcial nos cursos de 1.º e 2.º ciclo de estudos nela ministrados.
+Nos termos do disposto no artigo 46.º-C do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, que altera e republica o [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, a Escola Superior de Saúde [nome] (ESSEM) estabelece, no presente regulamento, as normas referentes ao regime de estudos a tempo parcial nos cursos de 1.º e 2.º ciclo de estudos nela ministrados.
 
 ###### Artigo 1.º — Objeto e âmbito de aplicação
 

@@ -4,9 +4,9 @@ id: pt:dre:870085695:por
 title: Resolução n.º 68/2024
 short_title: null
 summary: Declara a utilidade pública urgente, para efeitos de expropriação e autorização da posse administrativa, do prédio
-  urbano, sito à Avenida Conselheiro Poças Falcão n.º 33, freguesia de Santa Cruz, concelho de Lagoa, com a área total de
-  705m2, com o artigo matricial 502 e descrito na Conservatória do Registo Predial de Lagoa sob o n.º 922/19930607, propriedade
-  de Maria de Deus Franco Costa, tendo em conta a falta de estacionamento junto à Escola Básica e Integrada de Lagoa.
+  urbano, [morada], freguesia de Santa Cruz, concelho de Lagoa, com a área total de 705m2, com o artigo matricial [número]
+  e descrito na Conservatória do Registo Predial de Lagoa sob o n.º [número], propriedade de [nome], tendo em conta a falta
+  de estacionamento junto à Escola Básica e Integrada de Lagoa.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Resolução do Conselho do Governo n.º 68/2024 de 26 de junho de 2024
 
-A Câmara Municipal de Lagoa, na sequência da sua deliberação de 12 de janeiro de 2023, complementada pela deliberação datada de 7 de março de 2024, e ao abrigo da alínea vv) do n.º 1 do artigo 33.º da Lei n.º 75/2013, de 12 de setembro, que aprova o regime jurídico das autarquias locais, das entidades intermunicipais e do associativismo autárquico, na sua redação atual, solicitou ao Governo Regional dos Açores, a declaração de utilidade pública urgente, para efeitos de expropriação, do prédio urbano, sito à Avenida Conselheiro Poças Falcão n.º 33, freguesia de Santa Cruz, concelho de Lagoa, com a área total de 705m2, inscrito na matriz predial rústica, sob o artigo 502 e descrito na Conservatória do Registo Predial de Lagoa sob o n.º 922/19930607, propriedade de Maria de Deus Franco Costa.
+A Câmara Municipal de Lagoa, na sequência da sua deliberação de 12 de janeiro de 2023, complementada pela deliberação datada de 7 de março de 2024, e ao abrigo da alínea vv) do n.º 1 do artigo 33.º da Lei n.º 75/2013, de 12 de setembro, que aprova o regime jurídico das autarquias locais, das entidades intermunicipais e do associativismo autárquico, na sua redação atual, solicitou ao Governo Regional dos Açores, a declaração de utilidade pública urgente, para efeitos de expropriação, do prédio urbano, [morada], freguesia de Santa Cruz, concelho de Lagoa, com a área total de 705m2, inscrito na matriz predial rústica, sob o artigo [número] e descrito na Conservatória do Registo Predial de Lagoa sob o n.º [número], propriedade de [nome].
 
 A utilidade pública da expropriação em causa fundamenta-se na necessidade de a Câmara Municipal de Lagoa proceder à implementação de um parque de estacionamento na Freguesia de Santa Cruz, que tem registado uma crescente procura de visitantes, e por consequência, de estacionamento, que se fica a dever, nomeadamente, ao aumento da procura turística e a atenuação da sazonalidade, à revitalização do centro histórico da freguesia e procura do comércio e restauração ali existentes. Nesta localização, em específico, existe, ainda, a manifesta carência de estacionamento que sirva o parque habitacional circundante e a Escola Básica e Integrada de Lagoa.
 
@@ -105,7 +106,7 @@ O processo de expropriação do prédio em causa, bem como o respetivo encargo f
 
 Assim, nos termos da alínea i) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 1 do artigo 90.º do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de setembro, na sua redação atual, o Conselho do Governo resolve:
 
-1 - Declarar a utilidade pública urgente, para efeitos de expropriação e autorização da posse administrativa, do prédio urbano, sito à Avenida Conselheiro Poças Falcão n.º 33, freguesia de Santa Cruz, concelho de Lagoa, com a área total de 705m2, com o artigo matricial 502 e descrito na Conservatória do Registo Predial de Lagoa sob o n.º 922/19930607, propriedade de Maria de Deus Franco Costa.
+1 - Declarar a utilidade pública urgente, para efeitos de expropriação e autorização da posse administrativa, do prédio urbano, [morada], freguesia de Santa Cruz, concelho de Lagoa, com a área total de 705m2, com o artigo matricial [número] e descrito na Conservatória do Registo Predial de Lagoa sob o n.º [número], propriedade de [nome].
 
 2 - Autorizar a posse administrativa do prédio identificado no número anterior por forma a que sejam cumpridos os prazos de execução da empreitada.
 

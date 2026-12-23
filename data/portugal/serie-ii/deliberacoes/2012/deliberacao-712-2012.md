@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ b) Comunicação;
 
 c) SIE;
 
-2 - Vogal João Pedro Gil Lourenço:
+2 - Vogal [nome]:
 
 a) Planeamento e Controlo de Gestão;
 
@@ -114,7 +116,7 @@ e) Serviço Social e Gabinete do Utente;
 
 f) Gestão de Recursos Humanos;
 
-3 - Vogal António José Horta Lérias
+3 - Vogal [nome]
 
 a) Gestão Financeira, Gestão Orçamental e Auditoria Interna;
 
@@ -124,7 +126,7 @@ c) Gestão Logística;
 
 d) Gestão Hoteleira;
 
-4 - Enfermeiro Diretor Nelson Paulino da Silva
+4 - Enfermeiro [nome]
 
 a) Direção de Enfermagem;
 
@@ -132,7 +134,7 @@ b) Gestão do Quadro de Enfermagem;
 
 c) Gestão do Quadro de Assistentes Operacionais;
 
-5 - Diretor Clínico Paulo Marques Vasco
+5 - Diretor Clínico [nome]
 
 a) Direção Clínica;
 
@@ -172,7 +174,7 @@ j) Autorizar a realização de despesas e abertura do respetivo procedimento com
 
 k) Assegurar a prática de todos os atos e a gestão de todas as matérias que se encontram atribuídas aos setores englobados nos pelouros acima distribuídos.
 
-2 - No Vogal João Pedro Gil Lourenço:
+2 - No Vogal [nome]:
 
 a) Superintender os serviços englobados nos pelouros que acima lhe são distribuídos;
 
@@ -202,7 +204,7 @@ m) Autorizar a realização de despesas e abertura do respetivo procedimento com
 
 n) Assegurar a prática de todos os atos e a gestão de todas as matérias que se encontram atribuídas aos setores englobados nos pelouros acima distribuídos.
 
-3 - No Vogal António José Horta Lérias:
+3 - No Vogal [nome]:
 
 a) Superintender os serviços englobados nos pelouros que acima lhe são distribuídos;
 
@@ -226,7 +228,7 @@ j) Superintender na gestão dos transportes, efetuados em viaturas propriedade d
 
 k) Assegurar a prática de todos atos e a gestão de todas as matérias que se encontram atribuídas aos setores englobados nos pelouros acima distribuídos;
 
-4 - No Enfermeiro Diretor Nelson Paulino da Silva:
+4 - No Enfermeiro [nome]:
 
 a) Superintender os serviços englobados nos pelouros que acima lhe são distribuídos;
 
@@ -238,7 +240,7 @@ d) Propor ao Conselho de Administração a nomeação ou exoneração dos dirige
 
 e) Autorizar a realização de estágios e visitas de estudo a realizar no âmbito de serviços e áreas dependentes do pessoal de enfermagem;
 
-5 - No Diretor Clínico Paulo Marques Vasco:
+5 - No Diretor Clínico [nome]:
 
 a) Superintender os serviços englobados nos pelouros que acima lhe são distribuídos;
 

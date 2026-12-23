@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 825/2003 (2.ª série)
 
-Portaria n.º 825/2003 (2.ª série). - Considerando que, em 13 de Setembro de 2002, o licenciado Hugo Santos Raposo, assessor da carreira técnica superior do quadro de pessoal do Instituto da Conservação da Natureza, cessou funções dirigentes como presidente da comissão directiva da Reserva Natural do Paul do Boquilobo e reúne os requisitos necessários para o acesso à categoria de assessor principal da carreira técnica superior;
+Portaria n.º 825/2003 (2.ª série). - Considerando que, em 13 de Setembro de 2002, o licenciado [nome], assessor da carreira técnica superior do quadro de pessoal do Instituto da Conservação da Natureza, cessou funções dirigentes como presidente da comissão directiva da Reserva Natural do Paul do Boquilobo e reúne os requisitos necessários para o acesso à categoria de assessor principal da carreira técnica superior;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

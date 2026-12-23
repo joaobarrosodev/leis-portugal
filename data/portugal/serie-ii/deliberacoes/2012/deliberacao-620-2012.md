@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 620/2012
 
-O Conselho Geral do Agrupamento de Escolas João Villaret, reunido no dia 16 de fevereiro de 2012, elegeu para Diretor do Agrupamento o professor do Quadro do Agrupamento José Manuel Corceiro de Oliveira, nos termos do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 2 de abril.
+O Conselho Geral do Agrupamento de Escolas [nome], reunido no dia 16 de fevereiro de 2012, elegeu para Diretor do Agrupamento o professor do Quadro do Agrupamento [nome], nos termos do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 2 de abril.
 
-O resultado da eleição foi homologado nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril, por despacho do Senhor Diretor Regional de Educação de Lisboa e Vale do Tejo, Dr. José Alberto Duarte, datado de 9 de março de 2012.
+O resultado da eleição foi homologado nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril, por despacho do Senhor Diretor Regional de Educação de Lisboa e Vale do Tejo, Dr. [nome], datado de 9 de março de 2012.
 
-O Diretor eleito José Manuel Corceiro de Oliveira, tomou posse perante o Conselho Geral, no dia 12 de abril de 2012, nos termos do n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril.
+O Diretor eleito [nome], tomou posse perante o Conselho Geral, no dia 12 de abril de 2012, nos termos do n.º 1 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril.
 
 23 de abril de 2012. - A Presidente do Conselho Geral, Carla Maria Mateus Pereira Domingos de Abreu.
 

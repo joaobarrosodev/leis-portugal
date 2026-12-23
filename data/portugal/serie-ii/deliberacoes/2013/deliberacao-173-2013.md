@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,21 +135,21 @@ Considerando que, nos termos do artigo 1.º, n.º 2, alínea a), subalínea i), 
 
 Considerando que, por deliberação do Conselho Diretivo da eSPap datada de 11 de setembro de 2012, foram designados diretores de cada uma das unidades orgânicas acima mencionadas os seguintes licenciados:
 
-Lígia Maria Mendes Pereira Serralha, Diretora do Gabinete de Planeamento e Desenvolvimento Organizacional;
+[nome], Diretora do Gabinete de Planeamento e Desenvolvimento Organizacional;
 
-Joana Martins Ferreira de Campos de Carvalho, Diretora da Direção de Gestão de Clientes e Serviços e Inovação;
+[nome], Diretora da Direção de Gestão de Clientes e Serviços e Inovação;
 
-Sandra Isabel Marujo Galinha Dias, Diretora da Direção de Serviços Partilhados de Finanças;
+[nome], Diretora da Direção de Serviços Partilhados de Finanças;
 
-Elisabete Barbosa Cardoso, Diretora da Direção de Serviços Partilhados de Recursos Humanos;
+[nome], Diretora da Direção de Serviços Partilhados de Recursos Humanos;
 
-Álvaro José Vaz Pinheiro de Almeida, Diretor da Direção de Compras Públicas;
+[nome], Diretor da Direção de Compras Públicas;
 
-Fernando José Macedo Pereira de Sousa, Diretor da Direção de Veículos do Estado e Logística;
+[nome], Diretor da Direção de Veículos do Estado e Logística;
 
-Joel Areias Campos da Silva, Diretor da Direção de Sistemas de Informação;
+[nome], Diretor da Direção de Sistemas de Informação;
 
-Carlos Jorge Rodrigues da Silva, Diretor da Direção de Infraestruturas de Tecnologias de Informação e Comunicação;
+[nome], Diretor da Direção de Infraestruturas de Tecnologias de Informação e Comunicação;
 
 O Conselho Diretivo da eSPap, I. P., ao abrigo do disposto nos artigos 35.º e 37.º do Código do Procedimento Administrativo e do disposto no artigo 5.º, n.º 3 do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, no âmbito das competências próprias previstas no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, e pelos Decretos-Leis n.os [200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, e [105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, pelo [Decreto-Lei n.º 40/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2011-278762), de 22 de março, pela [Resolução da Assembleia da República n.º 86/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/86-2011-276851), de 11 de abril, pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, e pela [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de 9 de julho, delibera:
 

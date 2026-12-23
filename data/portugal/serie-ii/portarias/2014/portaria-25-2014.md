@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Portaria n.º 25/2014
 
-O mais antigo núcleo documentado da atual Quinta de Nossa Senhora da Saúde, erguido em 1470 em terrenos que chegaram a ser propriedade do rei D. Duarte, era constituído pelo convento quatrocentista de Santa Catarina do Vale de Mourol, sede original da Ordem Terceira de São Francisco no território nacional. Desta estrutura restam ainda a igreja conventual e o claustro quinhentista, hoje rodeado por um corpo residencial apalaçado construído no início do século XX e parcialmente revestido por azulejos setecentistas, e parte da antiga cerca, com jardins e fontes.
+O mais antigo núcleo documentado da atual Quinta de Nossa Senhora da Saúde, erguido em 1470 em terrenos que chegaram a ser propriedade do rei [nome], era constituído pelo convento quatrocentista de Santa Catarina do Vale de Mourol, sede original da Ordem Terceira de São Francisco no território nacional. Desta estrutura restam ainda a igreja conventual e o claustro quinhentista, hoje rodeado por um corpo residencial apalaçado construído no início do século XX e parcialmente revestido por azulejos setecentistas, e parte da antiga cerca, com jardins e fontes.
 
 A igreja conventual, remodelada no século XVII, encontra-se revestida por silhar azulejar barroco, integrando ainda alguns elementos arquitetónicos pertencentes a outras edificações da cidade de Santarém e nela incorporados por um dos seus proprietários após a extinção das ordens religiosas e venda pública do imóvel. Entre estes elementos encontram-se o portal gótico do antigo Hospital de São Lázaro, as janelas maineladas manuelinas provenientes de um edifício situado na Rua de São Martinho, para além de escultura e pintura dos séculos XVI ao XVIII.
 

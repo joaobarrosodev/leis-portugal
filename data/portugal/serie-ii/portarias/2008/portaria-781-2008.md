@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2809247:por
 title: Portaria n.º 781/2008
 short_title: null
-summary: Promoção a coronel do tenente-coronel NIM 15792983, Francisco José Carneiro Bento Soares
+summary: Promoção a coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Por portaria de 29 de Maio de 2008 do Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea e) do n.º 1 do 217.º, e 242.º do referido Estatuto, o:
 
-TCOR TM 15792983, Francisco José Carneiro Bento Soares.
+TCOR TM [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 20 de Fevereiro de 2008, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidade do seu Quadro Especial à esquerda do COR TM 07519581, Rui Manuel Nunes Pinto.
+Fica posicionado na lista geral de antiguidade do seu Quadro Especial à esquerda do COR TM [número], [nome].
 
 20 de Junho de 2008. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

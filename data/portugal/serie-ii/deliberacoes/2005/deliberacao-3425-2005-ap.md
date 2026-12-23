@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,48 +88,48 @@ Deliberação n.º 3425/2005 - AP. - Por deliberação do conselho de administra
 
 Assistentes administrativos:
 
-Ana Cristina Morais do Nascimento - 11 de Janeiro de 2005.
+[nome] - 11 de Janeiro de 2005.
 
-Sónia Cristina Ramos da Silva Leal - 1 de Maio de 2005.
+[nome] - 1 de Maio de 2005.
 
-Hugo José Padrão dos Santos - 14 de Maio de 2005.
+[nome] - 14 de Maio de 2005.
 
-Maria Goreti Santos Serôdio Pereira - 1 de Maio de 2005.
+[nome] - 1 de Maio de 2005.
 
-Nuno Manuel Alves Bernardo - 17 de Maio de 2005.
+[nome] - 17 de Maio de 2005.
 
-Sofia Margarida Cavaco Cunha Maciel - 2 de Junho de 2005.
+[nome] - 2 de Junho de 2005.
 
 Auxiliares de acção médica:
 
-Florbela Marques Figueiredo Gonçalves - 14 de Janeiro de 2005.
+[nome] - 14 de Janeiro de 2005.
 
-Diogo Manuel Lopes Aleluia - 6 de Março de 2005.
+[nome] - 6 de Março de 2005.
 
 Enfermeiros:
 
-Inês Maria Calles Barranco - 16 de Fevereiro de 2005.
+[nome] - 16 de Fevereiro de 2005.
 
-Rebeca Aguilar Galindo Ruiz - 18 de Abril de 2005.
+[nome] - 18 de Abril de 2005.
 
-Sandra Raquel Oliveira Esteves - 21 de Maio de 2005.
+[nome] - 21 de Maio de 2005.
 
-Maria Isabel Marques Rodrigues - 23 de Maio de 2005.
+[nome] - 23 de Maio de 2005.
 
 Motorista de ligeiros:
 
-Pedro Miguel Raposo Jesus Rodrigues - 4 de Janeiro de 2005.
+[nome] - 4 de Janeiro de 2005.
 
-Mário João Sameiro Fernandes - 19 de Janeiro de 2005.
+[nome] - 19 de Janeiro de 2005.
 
-José Guilherme Araújo Basto - 25 de Janeiro de 2005.
+[nome] - 25 de Janeiro de 2005.
 
 Técnicos de diagnóstico e terapêutica:
 
-Dolores Maria Corôa Prudêncio - 18 de Janeiro de 2005.
+[nome] - 18 de Janeiro de 2005.
 
 Técnicos superiores:
 
-Teresa Dias Vidinha - 1 de Janeiro de 2005.
+[nome] - 1 de Janeiro de 2005.
 
 15 de Setembro de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

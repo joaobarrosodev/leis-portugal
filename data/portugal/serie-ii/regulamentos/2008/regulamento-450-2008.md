@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -831,7 +833,7 @@ d) Instaladas inteiramente em propriedade particular, mas abastecendo na via pú
 
 2 - Anúncios luminosos, iluminados, electrónicos e similares ocupando a via pública - por m2 e por ano - (e) 12,50
 
-3 - Anúncio padronizado pela CMG - "Cavalo Campino e pergaminho, ou outro, em chapa" - (e) Grátis
+3 - Anúncio padronizado pela CMG - "[nome] e pergaminho, ou outro, em chapa" - (e) Grátis
 
 ###### Artigo 21.º — Publicidade em veículos
 
@@ -937,7 +939,7 @@ c) Outros averbamentos - (e) 12,00
 
 #### Secção I — Cultura
 
-###### Artigo 27.º — Cine-Teatro Gil Vicente
+###### Artigo 27.º — [nome]
 
 1 - Aluguer de sala - por dia:
 
@@ -945,7 +947,7 @@ a) Com carácter lucrativo - (a) 575,00
 
 b) Sem carácter lucrativo - (a) 160,00
 
-###### Artigo 28.º — Casa Estúdio Carlos Relvas
+###### Artigo 28.º — Casa Estúdio [nome]
 
 1 - Entrada (normal) - (d) 3,50
 
@@ -1109,7 +1111,7 @@ aa) A3 (modo perfeito), a cores com ilustrações - (a) 4,50
 
 #### Secção II — Utilização de Imóveis do Domínio Privado Municipal
 
-###### Artigo 32.º — Casa Estúdio Carlos Relvas
+###### Artigo 32.º — Casa Estúdio [nome]
 
 1 - Filmagens
 
@@ -1967,7 +1969,7 @@ Utilização
 
 1.12 - Placa Vibradora - 10,00 (a)
 
-1,13 - Varredoura Mecânica Ravo - 25,00( a)
+1,13 - [nome] - 25,00( a)
 
 2 - Por dia ou fracção:
 
@@ -1993,7 +1995,7 @@ Utilização
 
 a) Bandeiras CMG ( por cada e por dia) [a] - 2,17
 
-b) Bandeiras Nacioanis (por cada e por dia) [a] - 2,17
+b) [nome] (por cada e por dia) [a] - 2,17
 
 c) Bandeiras de outros países [a] - 4,24
 

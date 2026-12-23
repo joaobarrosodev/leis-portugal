@@ -4,7 +4,7 @@ id: pt:dre:543051:por
 title: Decreto n.º 8114
 short_title: null
 summary: Fixa o dia 4 de Junho de 1922 para repetição da eleição de Senadores pelo distrito do Funchal, na assemblea primária
-  de Câmara de Lôbos, sòmente para os candidatos César Procópio de Freitas, Vasco Crispiniano da Silva e Manuel de Sousa Brasão
+  de Câmara de Lôbos, sòmente para os candidatos [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

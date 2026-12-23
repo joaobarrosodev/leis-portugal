@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:586590:por
 title: Portaria n.º 4
 short_title: null
-summary: Portaria n.º 4, louvando o cidadão Ricardo Simões dos Reis, por serviços relevantes prestados à instrução popular
+summary: Portaria n.º 4, louvando o cidadão [nome], por serviços relevantes prestados à instrução popular
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

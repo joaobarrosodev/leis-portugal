@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Declaração de Utilidade Pública
 
-Dando cumprimento ao disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988) de 04 de Setembro, faz-se público que a Assembleia Municipal de Vinhais, por deliberação tomada na sua sessão ordinária de 27 de Setembro de 2011, sob proposta da Câmara Municipal de Vinhais, aprovada em reunião ordinária de 12/09/2011, declarou a utilidade pública da expropriação com carácter de urgência de uma parcela de terreno com a área de 660 (seiscentos e sessenta) metros quadrados a desanexar do prédio rústico sito no lugar de "Senra" do Concelho e Freguesia de Vinhais, que confronta a Norte com Julio Albuquerque, a Sul com António Augusto Barreira, a Nascente com Albertina dos Santos e Poente com estrada, inscrito na respectiva matriz sob o artigo 3512, pela freguesia de Vinhais com a área de cinco mil e duzentos metros quadrados e descrito na Conservatória do Registo Predial de Vinhais com o n.º 196/19870119, com a área de dois mil seiscentos e sessenta metros quadrados. 2-A deliberação tem como fundamento a necessidade de se iniciarem de imediato as obras destinadas à continuação da abertura e ligação da Via Circular Interna de Vinhais-Troço II, com a E.N. 103 o que se afigura urgente e de primordial interesse para o Município de Vinhais e respectiva população. Faz-se saber que quaisquer esclarecimentos complementares poderão ser dirigidos à Divisão de Obras e Equipamento, sita no edifício dos Paços do Concelho, Rua das Freiras, 13, 5320-326 Vinhais.
+Dando cumprimento ao disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988) de 04 de Setembro, faz-se público que a Assembleia Municipal de Vinhais, por deliberação tomada na sua sessão ordinária de 27 de Setembro de 2011, sob proposta da Câmara Municipal de Vinhais, aprovada em reunião ordinária de 12/09/2011, declarou a utilidade pública da expropriação com carácter de urgência de uma parcela de terreno com a área de 660 (seiscentos e sessenta) metros quadrados a desanexar do prédio rústico sito no lugar de "Senra" do Concelho e Freguesia de Vinhais, que confronta a Norte com [nome], a Sul com [nome], a Nascente com [nome] com estrada, inscrito na respectiva matriz sob o artigo 3512, pela freguesia de Vinhais com a área de cinco mil e duzentos metros quadrados e descrito na Conservatória do Registo Predial [nome] com o n.º [número], com a área de dois mil seiscentos e sessenta metros quadrados. 2-A deliberação tem como fundamento a necessidade de se iniciarem de imediato as obras destinadas à continuação da abertura e ligação da Via Circular Interna de Vinhais-Troço II, com a E.N. 103 o que se afigura urgente e de primordial interesse para o Município de Vinhais e respectiva população. Faz-se saber que quaisquer esclarecimentos complementares poderão ser dirigidos à Divisão de Obras e Equipamento, sita no edifício dos Paços do Concelho, Rua das Freiras, 13, 5320-326 Vinhais.
 
 4 de Novembro de 2011. - O Presidente da Câmara Municipal de Vinhais, Américo Jaime Afonso Pereira, Dr.
 

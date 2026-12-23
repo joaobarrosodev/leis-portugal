@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-u-1919-274597
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-u-1919-274597
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09820/1346UU1346UU.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2c808275e9990fd1c7a0095299c53913d7074da59f7341abfe82219d7536eea2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:29Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-U
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09820/1346UU1346UU.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09820/1346UU1346UU.pdf)
+
+* Achando-se quási esgotadas as verbas destinadas no actual ano econômico a Despesas Excepcionais Resultamtós da Guerra dos diferentes Ministérios e reconhecendo-se ser necessário reforçá-las para fazer faco às despesas daquela natureza até final do mesmo ano eceonómico : RR º
+
+Em nome da Nação, o Govêrno da República Portaguesa decreta, e ea promulgo, para valer como lei, 0 seinto
+
+- Artigo1.º Éreforçada com a importância de 15:000.000$ a verba de 59:600.000$ inscrita no mapa n.º 4 anexo ao decreto n.º 4:661, de 11 de Julho de 1918, para Despesas Excepcionais Resultantes da Gmerra do Ministério da Guerra.
+
+Art. 2.º Fica revogada a legislação em contrário. . Determina-se portanto que todas as autoridades, a quem o conhecimento e. execnção do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+* Os Ministros de todas as Repartições o façam publicar. Paços do Govbrno da República, 10 de Maio de 1919. — João po Canto E Castro SILVA ANTUNES — "Domingos Leite Pereira— António Joaquim Granjo— Amilcar da Silva Ramada Curto — António Maria Bap-. tista — Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio Martins — Jodo Lopes Soares — Leonardo José Coimbra — Jorge de Vaseconcelos Nunes — Luis de Brito Guimarães.

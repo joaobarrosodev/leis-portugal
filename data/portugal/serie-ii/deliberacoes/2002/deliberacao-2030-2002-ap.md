@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,36 +86,36 @@ validation:
 
 Deliberação n.º 2030/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 7 de Agosto de 2002, foram autorizadas as prorrogações do regime de horários acrescido (quarenta e duas horas semanais), aos enfermeiros abaixo indicados, pelo período de seis meses, a partir das datas adiante indicadas:
 
-Maria da Graça Quaresma Pessoa - 1 de Setembro de 2002.
+[nome] - 1 de Setembro de 2002.
 
-Maria do Céu Onofre Pernas - 1 de Setembro de 2002.
+[nome] - 1 de Setembro de 2002.
 
-Maria da Graça Velosa Vieira - 11 de Setembro de 2002.
+[nome] - 11 de Setembro de 2002.
 
-Maria Isabel Miranda Pacheco - 11 de Setembro de 2002.
+[nome] - 11 de Setembro de 2002.
 
-Carla Maria Costa André - 22 de Setembro de 2002.
+[nome] - 22 de Setembro de 2002.
 
-Clotilde Conceição Pires Bento - 22 de Setembro de 2002.
+[nome] - 22 de Setembro de 2002.
 
-Raquel Inácio Fragata - 22 de Setembro de 2002.
+[nome] - 22 de Setembro de 2002.
 
-Paula Cristina Rodrigues Malveiro - 22 de Setembro de 2002.
+[nome] - 22 de Setembro de 2002.
 
-Maria de Fátima Silva Caldas - 22 de Setembro de 2002.
+[nome] - 22 de Setembro de 2002.
 
-Américo Jaime Almeida - 4 de Setembro de 2002.
+[nome] - 4 de Setembro de 2002.
 
-Ana Cristina Oliveira Pedrosa - 4 de Setembro de 2002.
+[nome] - 4 de Setembro de 2002.
 
-Carla Sofia Ventura Mestre - 4 de Setembro de 2002.
+[nome] - 4 de Setembro de 2002.
 
-Joaquim Luís Santos Lavado - 4 de Setembro de 2002.
+[nome] - 4 de Setembro de 2002.
 
-Irene Maria Santos Fonseca - 22 de Setembro de 2002.
+[nome] - 22 de Setembro de 2002.
 
-Raquel Margarida G. Alves - 22 de Setembro de 2002.
+[nome] - 22 de Setembro de 2002.
 
-Deolinda Isabel Gomes Rosado - 22 de Setembro de 2002.
+[nome] - 22 de Setembro de 2002.
 
 13 de Setembro de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 748/2005. - Por deliberação do conselho de administração de 11 de Maio de 2005:
 
-Dr.ª Maria do Sameiro Pinto César Faria - homologada a acta da comissão de avaliação curricular, com informação de aprovada à sua progressão à categoria de assistente gradudada de nefrologia, nos termos do disposto na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, aplicável à carreira médica hospitalar por força do artigo 30.º daquele mesmo diploma. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome] - homologada a acta da comissão de avaliação curricular, com informação de aprovada à sua progressão à categoria de assistente gradudada de nefrologia, nos termos do disposto na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, aplicável à carreira médica hospitalar por força do artigo 30.º daquele mesmo diploma. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Maio de 2005. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

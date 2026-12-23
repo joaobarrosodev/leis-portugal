@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 645/2026
 
-1 - Ao abrigo do disposto nos artigos 38.º e 44.º do Regulamento de Prestação de Serviço dos Docentes da Universidade de Coimbra, publicado no Diário da República, 2.ª série, n.º 97, de 19 de maio de 2017, bem como nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Técnico-Científico da Escola Superior de Enfermagem da Universidade de Coimbra (ESEUC), reunido em 6 de maio de 2026, deliberou delegar na sua Diretora, Professora Doutora Maria da Conceição Saraiva da Silva Costa Bento, com faculdade de subdelegação nos/as Subdiretores/as, as competências necessárias ao reconhecimento do mérito científico e/ou técnico de projetos promovidos pela Universidade de Coimbra, nomeadamente no âmbito de Prestações de Serviços Especializados, desenvolvidos por um/a ou mais docentes da ESEUC.
+1 - Ao abrigo do disposto nos artigos 38.º e 44.º do Regulamento de Prestação de Serviço dos Docentes da Universidade de Coimbra, publicado no Diário da República, 2.ª série, n.º 97, de 19 de maio de 2017, bem como nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Técnico-Científico da Escola Superior de Enfermagem da Universidade de Coimbra (ESEUC), reunido em 6 de maio de 2026, deliberou delegar na sua Diretora, Professora [nome], com faculdade de subdelegação nos/as Subdiretores/as, as competências necessárias ao reconhecimento do mérito científico e/ou técnico de projetos promovidos pela Universidade de Coimbra, nomeadamente no âmbito de Prestações de Serviços Especializados, desenvolvidos por um/a ou mais docentes da ESEUC.
 
 2 - Consideram-se ratificados todos os atos praticados pela ora delegada, no âmbito das competências agora delegadas, desde o dia 7 de maio de 2026.
 

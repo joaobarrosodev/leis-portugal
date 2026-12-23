@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 # Deliberação n.º 425/2023
 
-Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E. de 24 de março de 2023, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal comum, de acesso limitado, para preenchimento de 2 postos de trabalho na categoria de especialista de informática, grau 2, nível 1, da carreira de especialista de informática, no âmbito do mapa de pessoal do Hospital - Garcia de Orta, E. P. E., a que se reporta o [Aviso (extrato) n.º 4943/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/4943-2023-208323670), publicado na 2.ª série do Diário da República, n.º 48, de 8 de março.
+Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E. de 24 de março de 2023, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal comum, de acesso limitado, para preenchimento de 2 postos de trabalho na categoria de especialista de informática, grau 2, nível 1, da carreira de especialista de informática, no âmbito do mapa de pessoal do Hospital - [nome], E. P. E., a que se reporta o [Aviso (extrato) n.º 4943/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/4943-2023-208323670), publicado na 2.ª série do Diário da República, n.º 48, de 8 de março.
 
-1 - Rui Dinis Safoeiro Rodrigues Cordeiro - 19,50 valores;
+1 - [nome] - 19,50 valores;
 
-2 - Vítor Domingos Gordo Louro - 19,50 valores.
+2 - [nome] - 19,50 valores.
 
 A presente homologação será disponibilizada na página eletrónica do Hospital Garcia de Orta, E. P. E.
 

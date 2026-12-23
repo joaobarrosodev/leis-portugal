@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,18 +158,18 @@ Presidente - Doutora Maria Ana de Carvalho Viana Baptista, professora-coordenado
 
 Vogais efectivos:
 
-Doutor João Alexandre Medina Corte Real, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutor João Pedro Conde, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Jorge Manuel Rodrigues Crispim Romão, professor catedrático do Instituto Superior Técnico da Universidade Técnica.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica.
 
-Doutor José Luís Júlio Martins, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor João Paulo Ferreira da Silva, professor-coordenador do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
-Doutor António Jorge Duarte de Castro Silvestre, professor-coordenador do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
-Vogal suplente - Doutora Ana Maria Eiró, professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
+Vogal suplente - Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
 
 9 de Janeiro de 2006. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 482/2001. - Por deliberação de 31 de Janeiro de 2001 do conselho de administração da Unidade Local de Saúde de Matosinhos:
 
-Paula Maria Soares Maia, enfermeira especialista - concedida a equiparação a bolseiro no período de 2 de Abril de 2001 a 31 de Março de 2002.
+[nome], enfermeira especialista - concedida a equiparação a bolseiro no período de 2 de Abril de 2001 a 31 de Março de 2002.
 
 2 de Março de 2001. - O Vogal Executivo, Pedro Esteves.

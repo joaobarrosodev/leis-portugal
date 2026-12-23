@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1539/2005 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins - Guarda de 31 de Março de 2005:
 
-Dr. José António Peixoto de Carvalho, assistente de patologia clínica - nomeado no cargo de director do serviço de patologia clínica com efeitos a partir de 1 de Abril de 2005.
+Dr. [nome], assistente de patologia clínica - nomeado no cargo de director do serviço de patologia clínica com efeitos a partir de 1 de Abril de 2005.
 
 4 de Abril de 2005. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:14920
 title: Autorização da CNPD n.º 995/2009
 short_title: null
-summary: MARIA ANTÓNIA DE OLIVEIRA COSTA — Projecto de investigação para doutoramento "Risco e Resiliência no Processamento
-  Sensoriale no Desenvolvimento Sócio-Emocional"…
+summary: '[nome] — Projecto de investigação para doutoramento "Risco e Resiliência no Processamento Sensoriale no Desenvolvimento
+  Sócio-Emocional"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ANTÓNIA DE OLIVEIRA COSTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 6630/08
 AUTORIZAÇÃON° 9QU/2009 1. O Pedido
-Maria Antónia de Oliveira Costa, investigadora, notificou à CNPD de um tratamento de dados pessoais realizado no âmbito de um projecto de investigação integrado no doutoramento, que tem por finalidade estudar "o Risco e Resiliência no Processamento
+[nome], investigadora, notificou à CNPD de um tratamento de dados pessoais realizado no âmbito de um projecto de investigação integrado no doutoramento, que tem por finalidade estudar "o Risco e Resiliência no Processamento
 Sensorial e no Desenvolvimento Sócio-Emocional".
 O estudo pretende contribuir para a análise do modo como as variáveis de carácter biológico, emocional e ambiental actuam em sinergia no bebé, de molde a produzir resultados de resiliência ou risco nas crianças dos 6 aos 36 meses.
 2. Metodologia
@@ -112,7 +112,7 @@ DE PROTECÇAO DE DADOS finalidade visada.
 A Comissão Nacional de Protecção de Dados considera existir legitimidade para o tratamento dos dados desde que pelos titulares seja dado consentimento expresso, consentimento esse que deverá ter em conta o superior interesse da criança.
 IV. Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados autoriza o tratamento de dados pessoais supra apreciado, nos termos dos artigos 27.º nº1, 28 nº1 alínea a) e 30.° nº1 da Lei n.º 67/98, de 26 de Outubro, consignando-se o seguinte:
-1 - Responsável do tratamento: Maria Antónia de Oliveira Costa 2 - Categorias de dados pessoais tratados:
+1 - Responsável do tratamento: [nome] 2 - Categorias de dados pessoais tratados:
 Código de identificação, data de nascimento, sexo, grupo, respostas ao questionário de perfil sensorial, residência (rural/urbana), concelho, distrito, dados dos pais ( ano de nascimento, escolaridade, profissão e vínculo laboral), tipo de família, n.º de irmãos, posicionamento na fratria, antecedentes na gravidez, parto, idade das principais etapas de desenvolvimento, condições de saúde ( consultas periódicas, vacinas, período de amamentação, doenças, acidentes, hospitalizações, acompanhamentos, condições de habitação, rotinas actuais (contacto com outras crianças, cuidadores, sono, banho, alimentação, comportamento e choro) registos das observações e imagens da criança a interagir com a mãe.
 3 - Finalidade: projecto de investigação de avaliação do "Risco e Resiliência no
 Processamento Sensorial e no Desenvolvimento Sócio-Emocional".

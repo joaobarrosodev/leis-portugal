@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ Onde se lê:
 
 18 - Composição e identificação do júri:
 
-Presidente: Fausto José Conceição Alexandre Pinto - Assistente Graduado Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
+Presidente: [nome] - Assistente Graduado Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-1.º Vogal Efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos: Dulce Alves Brito - Assistente Graduada Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
+1.º Vogal Efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos: [nome] - Assistente Graduada Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-2.º Vogal Efetivo: João Manuel Frazão Rodrigues de Sousa - Assistente Graduado Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
+2.º Vogal Efetivo: [nome] - Assistente Graduado Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-1.º Vogal Suplente: Maria Manuela Gouveia Fiúza das Neves - Assistente Graduada - Unidade Local de Saúde de Santa Maria, E. P. E.;
+1.º Vogal Suplente: [nome] - Assistente Graduada - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-2.º Vogal Suplente: Pedro Pinto Cardoso - Assistente Graduado - Unidade Local de Saúde de Santa Maria, E. P. E.»
+2.º Vogal Suplente: [nome] - Assistente Graduado - Unidade Local de Saúde de Santa Maria, E. P. E.»
 
 deve ler-se:
 
@@ -111,15 +113,15 @@ deve ler-se:
 
 18 - Composição e identificação do júri:
 
-Presidente: João Miguel Ferreira Ribeiro, Assistente Hospitalar Graduado - Unidade Local de Saúde de Santa Maria, E. P. E.;
+Presidente: [nome], Assistente Hospitalar Graduado - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-1.º Vogal Efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos: Gustavo Nobre de Jesus, Assistente Hospitalar - Unidade Local de Saúde de Santa Maria, E. P. E.;
+1.º Vogal Efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos: [nome], Assistente Hospitalar - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-2.º Vogal Efetivo: Pedro Miguel Alves Mota, Assistente Hospitalar - Unidade Local de Saúde de Santa Maria, E. P. E.;
+2.º Vogal Efetivo: [nome], Assistente Hospitalar - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-1.º Vogal Suplente: Carlos Marques Candeias, Assistente Hospitalar Graduado - Unidade Local de Saúde de Santa Maria, E. P. E.;
+1.º Vogal Suplente: [nome], Assistente Hospitalar Graduado - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-2.º Vogal Suplente: Ana Bento Rodrigues, Assistente Hospitalar - Unidade Local de Saúde de Santa Maria, E. P. E.»
+2.º Vogal Suplente: [nome], Assistente Hospitalar - Unidade Local de Saúde de Santa Maria, E. P. E.»
 
 12 de janeiro de 2026. - A Diretora Interina do Serviço de Recursos Humanos, Sónia Cláudia Pinheiro da Silva Alho Matias.
 

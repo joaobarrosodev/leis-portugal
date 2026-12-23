@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1207/2000. - Por deliberação de 25 de Junho de 2000 do conselho directivo desta instituição e despacho de 7 de Setembro de 2000, do conselho de administração do Hospital Amato Lusitano:
 
-Emília Maria Lourenço Santos, assistente administrativa do quadro de pessoal do Hospital Amato Lusitano - autorizada a sua transferência, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para o quadro de pessoal do Centro Regional de Segurança Social do Algarve, na mesma categoria e carreira, considerando-se exonerada do lugar anterior à data da aceitação.
+[nome], assistente administrativa do quadro de pessoal do Hospital Amato Lusitano - autorizada a sua transferência, ao abrigo do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para o quadro de pessoal do Centro Regional de Segurança Social do Algarve, na mesma categoria e carreira, considerando-se exonerada do lugar anterior à data da aceitação.
 
 25 de Setembro de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:153739:por
 title: Decreto n.º 11723
 short_title: null
-summary: Anula o decreto de 18 de Outubro de 1911, que demitiu o Dr. António José Teixeira de Abreu do lugar de professor
-  catedrático da Faculdade de Direito da Universidade de Coimbra, reintegrando-o em um dos lugares de professor ordinário
-  do quadro da mesma Faculdade
+summary: Anula o decreto de 18 de Outubro de 1911, que demitiu o Dr. [nome] do lugar de professor catedrático da Faculdade
+  de Direito da Universidade de Coimbra, reintegrando-o em um dos lugares de professor ordinário do quadro da mesma Faculdade
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

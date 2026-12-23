@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Consulta Pública Projeto de Regulamento de Arrendamento Acessível
 
-Paulo César Laranjeira Luís, Presidente da Câmara Vila de Rei, no uso das competências conferidas pelas alíneas b) e t) do n.º 1 do artigo 35.º do Anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, em cumprimento e para efeitos do disposto no artigo 56.º da mesma Lei, nos termos do artigo 62.º, do [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto e no artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação, torna público que a Câmara Municipal de Vila de Rei, na sua reunião ordinária de 17/4/2026, deliberou submeter a consulta pública o Projeto de Regulamento de Arrendamento Acessível, desta Câmara Municipal, domiciliada na Praça Família Mattos Silva Neves, em Vila de Rei, durante o horário de expediente, e na página eletrónica oficial do Município, em www.cm-viladerei.pt. A consulta pública decorrerá pelo prazo de 30 (trinta) dias úteis, contados a partir da publicação de Aviso na 2.ª série do Diário da República, e as sugestões deverão ser formuladas por escrito, dirigidas ao Presidente Paulo César Luís, remetidas por correio para a morada Praça Família Mattos Silva Neves, 6110-174 Vila de Rei, ou, ainda, por correio eletrónico para o endereço juridico@cm-viladerei.pt, dentro do referido prazo.
+Paulo César Laranjeira Luís, Presidente da Câmara Vila de Rei, no uso das competências conferidas pelas alíneas b) e t) do n.º 1 do artigo 35.º do Anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, em cumprimento e para efeitos do disposto no artigo 56.º da mesma Lei, nos termos do artigo 62.º, do [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto e no artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação, torna público que a Câmara Municipal de Vila de Rei, na sua reunião ordinária de 17/4/2026, deliberou submeter a consulta pública o Projeto de Regulamento de Arrendamento Acessível, desta Câmara Municipal, domiciliada na Praça Família Mattos Silva Neves, em Vila de Rei, durante o horário de expediente, e na página eletrónica oficial do Município, em www.cm-viladerei.pt. A consulta pública decorrerá pelo prazo de 30 (trinta) dias úteis, contados a partir da publicação de Aviso na 2.ª série do Diário da República, e as sugestões deverão ser formuladas por escrito, dirigidas ao Presidente [nome], remetidas por correio para a morada Praça Família Mattos Silva Neves, 6110-174 Vila de Rei, ou, ainda, por correio eletrónico para o endereço juridico@cm-viladerei.pt, dentro do referido prazo.
 
 12 de maio de 2026. - O Presidente da Câmara, Paulo César Laranjeira Luís.
 

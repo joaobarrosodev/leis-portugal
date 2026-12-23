@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Regulamento do Concurso Internacional de Jazz da Universidade de Aveiro
 
 A Universidade de Aveiro (UA) tem como uma das suas atribuições a difusão do conhecimento e da cultura, bem como o desenvolvimento de um contexto sócio ambiental e físico propício à investigação, ensino e aprendizagem.
 
-Neste âmbito, a UA criou, em 2006, o Centro de Estudos de Jazz como resultado do acolhimento do acervo do divulgador de jazz José Duarte. Trata-se do único centro de estudos em Portugal dedicado ao jazz que tem gerado uma forte dinâmica, quer no quadro da investigação, quer no ensino do jazz a partir dos cursos de Mestrado e Doutoramento em Música ministrados no Departamento de Comunicação e Arte (DeCA) desta Universidade. Neste enquadramento, e no sentido de reforçar a importância que o jazz tem vindo a adquirir na UA e, também, na cidade de Aveiro, a Universidade irá promover a partir de 2021 um evento anual designado por Campus Jazz - Festival de Jazz da Universidade de Aveiro - ao qual estará associado um Concurso Internacional de Jazz.
+Neste âmbito, a UA criou, em 2006, o Centro de Estudos de Jazz como resultado do acolhimento do acervo do divulgador de jazz [nome]. Trata-se do único centro de estudos em Portugal dedicado ao jazz que tem gerado uma forte dinâmica, quer no quadro da investigação, quer no ensino do jazz a partir dos cursos de Mestrado e Doutoramento em Música ministrados no Departamento de Comunicação e Arte (DeCA) desta Universidade. Neste enquadramento, e no sentido de reforçar a importância que o jazz tem vindo a adquirir na UA e, também, na cidade de Aveiro, a Universidade irá promover a partir de 2021 um evento anual designado por Campus Jazz - Festival de Jazz da Universidade de Aveiro - ao qual estará associado um Concurso Internacional de Jazz.
 
 Após discussão pública, conforme estabelecido no n.º 3, do artigo 110.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, em harmonia com os normativos consagrados sobre esta matéria no Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, em especial nos artigos 100.º, n.º 3, alínea c), e 101.º, é, nos termos da alínea m), do n.º 3, do artigo 23.º dos Estatutos da Universidade de Aveiro, aprovado, em 5 de maio de 2021, pelo Reitor da Universidade de Aveiro o seguinte:
 

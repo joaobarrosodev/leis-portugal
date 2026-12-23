@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -259,15 +261,15 @@ OF = (EPsiS+ PC + 2EPS)/4
 
 14 - Composição do júri:
 
-Presidente do Júri - Carla de Lurdes Venâncio Guerreiro, Técnica Superior;
+Presidente do Júri - [nome], Técnica Superior;
 
-1.ª Vogal efetiva - Rossana Soraia Timóteo Caldeira, Técnica Superior, que substituirá a Presidente do Júri nas suas faltas e impedimentos;
+1.ª Vogal efetiva - [nome], Técnica Superior, que substituirá a Presidente do Júri nas suas faltas e impedimentos;
 
-2.º Vogal efetivo - Filipe Alexandre Elias Dores Carneiro, Agente Graduado Principal;
+2.º Vogal efetivo - [nome], Agente Graduado Principal;
 
-1.ª Vogal suplente - Sandra Lúcia Rodrigues Coelho Adão, Agente Graduado Principal
+1.ª Vogal suplente - [nome], Agente Graduado Principal
 
-2.º Vogal suplente - Pedro Miguel Henriques Francisco, Agente Graduado Principal.
+2.º Vogal suplente - [nome], Agente Graduado Principal.
 
 15 - Para efeitos de notificação dos candidatos será utilizado o correio eletrónico constante no formulário eletrónico da candidatura,
 

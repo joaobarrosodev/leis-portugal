@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1570/2002 - AP. - Por deliberação do conselho de administração de 13 de Junho de 2002:
 
-Albina de Jesus Dias Ribeiro de Carvalho, António José Mendes, António Luís Leal Cajão, Arlindo Ferreira Pinto, Berta Maria Sousa Militão Azevedo Neves, Cília Maria Silva Prata, Gracinda Maria Silva d'Oliveira Almeida, Irene Maria Loureiro Salvador Bruno, Isabel Cristina da Silva Marques, Luísa Lobo Freitas da Silva, Manuel Lopes Marinheiro, Maria Irene São Miguel Coelho Rangel, Maria Isabel Almeida Lopes Ferreira da Câmara, Maria Luísa de Jesus Lima Dias, Maria Manuela Lopes, Maria Odete Monteiro Miúdo, Maria Teresa Fernandes Mendes Ribeiro Santos, Samuel Eduardo Vitorino Carrão e Tito Artur Sousa de Moura Portugal, assistentes administrativos principais - nomeados assistentes administrativos especialistas, precedendo concurso, ficando exonerados da categoria anterior a partir da aceitação dos novos lugares, com efeitos a 12 de Março de 2002. (Não carecem de visto do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos principais - nomeados assistentes administrativos especialistas, precedendo concurso, ficando exonerados da categoria anterior a partir da aceitação dos novos lugares, com efeitos a 12 de Março de 2002. (Não carecem de visto do Tribunal de Contas.)
 
 28 de Junho de 2002. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

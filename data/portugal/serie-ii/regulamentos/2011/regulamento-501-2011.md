@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Regulamento
 
 3 - A Ordem dos Médicos Dentistas pode determinar a aplicação de sanções acessórias, de publicidade da sanção e de privação do direito de representação institucional em matérias sócio profissionais.
 
-4 - Sempre que houver necessidade de identificação da peça dentária utiliza-se o sistema preconizado pela Federação Dentária Internacional (FDI) denominada Two-Digit Notation, também conhecida por ISO-3950 notation.
+4 - Sempre que houver necessidade de identificação da peça dentária utiliza-se o sistema preconizado pela Federação Dentária Internacional (FDI) denominada [nome], também conhecida por ISO-3950 notation.
 
 ###### Artigo 5.º — Prazos
 

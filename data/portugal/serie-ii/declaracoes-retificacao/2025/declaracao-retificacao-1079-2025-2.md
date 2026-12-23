@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 12835/2025](ht
 
 Onde se lê:
 
-«Célia Mimosa Gomes Martins - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 366,99 €, correspondente ao escalão 1, índice 100, pelo período de 16/09/2025 a 31/08/2026.»
+«[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 366,99 €, correspondente ao escalão 1, índice 100, pelo período de 16/09/2025 a 31/08/2026.»
 
 deve ler-se:
 
-«Célia Mimosa Gomes Martins - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 366,99 €, correspondente ao escalão 1, índice 100, pelo período de 01/10/2025 a 31/08/2026.»
+«[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 366,99 €, correspondente ao escalão 1, índice 100, pelo período de 01/10/2025 a 31/08/2026.»
 
 20 de novembro de 2025. - A Administradora, Dr.ª Célia Costa.
 

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5381-1928-589127
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5381-1928-589127
+  content_url: https://files.diariodarepublica.pt/1s/1928/05/11100/11571159.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:03:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: acc9f25117fdccf360496fea1ab1a206a00c68b39060db071b7a781f4b6abfed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:03:07Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5381
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/11100/11571159.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/11100/11571159.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mi- nistro do Comércio e Comunicações, precedendo aprova- ção do Conselho de Ministros, que sejam lavrados pela Administração Geral dos Correios e Telégrafos com a Companhia Telefônica Nacional de Espanha contratos para o estabelecimento do serviço telefónico internacional o para o estabelecimento das seguintes ligações: Elvas-Badajoz, Tui-Valença, Aiamonte-Vila Real de Santo “António, em conformidade com as minutas juntas que tazem parte integrante desta portaria.
+
+Paços do Govêrno da República, 16 de Abril de 1928. — O Ministro do Comércio e Comunicações, José Bacelar Bebiano.
+
+Para o engenheiro administrador geral dos correios e telégrafos.

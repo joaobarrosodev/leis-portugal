@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,11 +172,11 @@ a) «COA», certificado de operador aéreo;
 
 b) «COTA», certificado de operador de trabalho aéreo;
 
-c) «CVR» (Cockpit Voice Recorder), gravador de conversações e comunicações da tripulação e sons de cabina de pilotagem;
+c) «CVR» ([nome]), gravador de conversações e comunicações da tripulação e sons de cabina de pilotagem;
 
 d) «FDAU» (Flight Data Acquisition Unit), gravador de sistemas e equipamentos de aeronaves;
 
-e) «FDR» (Flight Data Recorder), registador de parâmetros de voo;
+e) «FDR» (Flight Data [nome]), registador de parâmetros de voo;
 
 f) «GPIAA», o Gabinete de Prevenção e Investigação de Acidentes com Aeronaves;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -241,15 +243,15 @@ ii) O exame é composto por 120 questões, de resposta múltipla, que engloba as
 
 iii) Lista de potenciais livros de referência para a preparação do exame:
 
-Ivor, B., Griggs, R., Wing, E., & Fitz, J. (2015). Andreoli and Carpenter's Cecil Essentials of Medicine. Elsevier Health Sciences. ISBN: 978-1437718997;
+Ivor, B., Griggs, R., Wing, E., & Fitz, J. (2015). Andreoli and [nome] of Medicine. Elsevier Health Sciences. ISBN: 978-1437718997;
 
 Kasper, D., Fauci, A., Hauser, S., Longo, D., Jameson, J., & Loscalzo, J. (2015). Harrison's principles of internal medicine, 19e. ISBN: 13: 978-0071802154;
 
-Marcdante, K., & Kliegman, R. M. (2014). Nelson Essentials of Pediatrics E-Book. Elsevier Health Sciences. 7e. ISBN:978-1455759804;
+Marcdante, K., & Kliegman, R. M. (2014). [nome] of Pediatrics E-Book. Elsevier Health Sciences. 7e. ISBN:978-1455759804;
 
 Brunicardi, F., Andersen, D., Billiar, T., Dunn, D. L., Hunter, J. G., Matthews, J. B., & Pollock, R. E. (2014). Schwartz's Principles of Surgery, 10e. McGraw-Hill. ISBN: 978-0071796750;
 
-Beckmann, C., Herbert, W., Laube, D., Ling, F., & Smith, R. (2013). Obstetrics and Gynecology, 7e. Lippincott Williams & Wilkins. ISBN: 978-1451144314;
+Beckmann, C., Herbert, W., Laube, D., Ling, F., & Smith, R. (2013). Obstetrics and Gynecology, 7e. [nome] & Wilkins. ISBN: 978-1451144314;
 
 Harrison, P., Cowen, P., Burns, T., & Fazel, M. (2017). Shorter Oxford Textbook of Psychiatry, 7e. Oxford University Press. ISBN: 978-0198747437;
 

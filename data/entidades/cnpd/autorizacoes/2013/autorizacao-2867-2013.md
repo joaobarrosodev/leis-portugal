@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53230
 title: Autorização da CNPD n.º 2867/2013
 short_title: null
-summary: Cristina dos Santos Mesquita — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cristina dos Santos Mesquita'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.: 190/2013 / 1 p
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 2867 12013 1. Do Pedido
-Cristina dos Santos Mesquita, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional subordinado ao tema a "História de vitimação contada e recontada por indivíduos com perturbação mental: análise da relação entre saúde mental, experiências de vida autorrelatadas e consistência do relato".
 O estudo está dividido em duas fases, sendo objetivos da primeira a caraterização da sintomatologia psicopatológica geral e da gravidade da perturbação mental, a sua relação com as experiências de vitimação relatadas e o conhecimento de formas de vitimação mais frequentes por psicopatologias.
 Esta fase do estudo pretende incluir trezentos e cinco utentes da consulta externa e de internamento de vários serviços de psiquiatria do norte de Portugal.
@@ -116,7 +116,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Cristina dos Santos Mesquita
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional subordinado ao tema a "História de vitimação contada e recontada por indivíduos com perturbação mental: análise da relação entre saúde mental, experiências de vida autorrelatadas e consistência do relato".
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (sexo, mês e ano de nascimento, estado civil, n.º de filhos, composição do agregado familiar, profissão, nível de instrução, história profissional, fontes de rendimento, grau de conforto do alojamento, bairro onde habita, habilitações académicas dos progenitores, idade dos progenitores à data do nascimento do participante no estudo, hábitos tabágicos e de consumo de drogas dos progenitores, pais divorciados, viveu com padrasto/madrasta, viveu com pessoas deprimidas ou com doença mental/que tenham tentado suicidar-se/que estiveram presas), questionário de esquemas de Young, Escala de Resiliência para Adultos, Inventário de Sintomas
 Psicológicos, Questionário de vitimação ao longo da vida, perturbações de humor, perturbações de uso de substâncias, perturbações de ansiedade, outras perturbações,

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1152180:por
 title: Declaração de Rectificação n.º 973/2009
 short_title: null
-summary: Maria Conceição Lopes Casanova - rectificação do despacho (extracto) n.º 8753/2009, publicado no Diário da República,
-  2.ª série, n.º 61, de 27 de Março de 2009
+summary: '[nome] - rectificação do despacho (extracto) n.º 8753/2009, publicado no Diário da República, 2.ª série, n.º 61,
+  de 27 de Março de 2009'
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

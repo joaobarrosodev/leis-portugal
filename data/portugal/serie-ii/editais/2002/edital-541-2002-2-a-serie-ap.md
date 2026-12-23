@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -274,7 +276,7 @@ Estação dos caminhos de ferro;
 
 Avenida do Dr. Lourenço Peixinho;
 
-Mercado Manuel Firmino;
+Mercado [nome];
 
 Hospital;
 
@@ -290,13 +292,13 @@ Mercado de Santiago;
 
 Hotel Imperial;
 
-Hotel Afonso V;
+[nome] V;
 
 b) Conjunto A, constituído pelas freguesias de Oliveirinha e Eixo, nos seguintes locais:
 
 Estação das Quintãs;
 
-Capela de Costa do Valado;
+[nome];
 
 Rotunda de 2 de Maio;
 
@@ -338,7 +340,7 @@ Recinto de feiras e exposições;
 
 Feira Nova;
 
-Carrefour e Quinta do Carramona.
+[nome].
 
 f) Freguesia de Cacia, nos seguintes locais:
 

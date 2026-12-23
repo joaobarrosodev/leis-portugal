@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:839473667:por
 title: Deliberação n.º 150/2024
 short_title: null
-summary: Subdelegação de competências na diretora do Serviço de Recursos Humanos interina, Dr.ª Sónia Matias
+summary: Subdelegação de competências na diretora do Serviço de Recursos Humanos interina, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Subdelegação de Competências
 
-Faz-se público que, e no uso dos poderes que me foram delegados pelo Conselho de Administração do Centro Hospitalar Universitário de Lisboa Norte, E. P. E. (CHULN), através da [Deliberação n.º 416/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/416-2023-211912477), publicada no Diário da República 2.ª série n.º 76, de 18 de abril de 2023, nomeadamente o referenciado no ponto n.º 4.2.1.1. da referida Delegação de Competências, subdelego na Diretora do Serviço de Recursos Humanos Interina, licenciada Sónia Cláudia Pinheiro da Silva Alho Matias, a competência para a prática dos atos, nos termos dos artigos 44.º e seguintes do Novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e de harmonia com o disposto no artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprovou o Estatuto do Serviço Nacional de Saúde, na sua redação atual, seguintes:
+Faz-se público que, e no uso dos poderes que me foram delegados pelo Conselho de Administração do Centro Hospitalar Universitário de Lisboa Norte, E. P. E. (CHULN), através da [Deliberação n.º 416/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/416-2023-211912477), publicada no Diário da República 2.ª série n.º 76, de 18 de abril de 2023, nomeadamente o referenciado no ponto n.º 4.2.1.1. da referida Delegação de Competências, subdelego na Diretora do Serviço de Recursos Humanos Interina, licenciada [nome], a competência para a prática dos atos, nos termos dos artigos 44.º e seguintes do Novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e de harmonia com o disposto no artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprovou o Estatuto do Serviço Nacional de Saúde, na sua redação atual, seguintes:
 
 1 - No âmbito da Gestão de Recursos Humanos do CHULN:
 

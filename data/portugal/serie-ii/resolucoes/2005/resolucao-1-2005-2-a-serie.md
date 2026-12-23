@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:12:42Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -107,9 +110,9 @@ Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar Jaime da Conceição Cordas Estorninho do cargo de coordenador da Acção Integrada de Base Territorial Acção de Valorização do Norte Alentejo, do Programa Operacional Regional do Alentejo, para o qual havia sido nomeado pelo n.º 4 do artigo 4.º do anexo III à [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, e em execução do n.º 1 da mesma resolução.
+1 - Exonerar [nome] do cargo de coordenador da Acção Integrada de Base Territorial Acção de Valorização do Norte Alentejo, do Programa Operacional Regional do Alentejo, para o qual havia sido nomeado pelo n.º 4 do artigo 4.º do anexo III à [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, e em execução do n.º 1 da mesma resolução.
 
-2 - Nomear, sob proposta do Ministro das Cidades, Administração Local, Habitação e Desenvolvimento Regional, Joaquim Francisco da Silva Barbas, ao abrigo do n.º 7 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, e atento o disposto no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, coordenador da Acção Integrada de Base Territorial Acção de Valorização do Norte Alentejo, do Programa Operacional Regional do Alentejo, nas condições previstas no n.º 4 do artigo 4.º do anexo III à [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio.
+2 - Nomear, sob proposta do Ministro das Cidades, Administração Local, Habitação e Desenvolvimento Regional, [nome], ao abrigo do n.º 7 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, e atento o disposto no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, coordenador da Acção Integrada de Base Territorial Acção de Valorização do Norte Alentejo, do Programa Operacional Regional do Alentejo, nas condições previstas no n.º 4 do artigo 4.º do anexo III à [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio.
 
 3 - Estabelecer que o prazo para a execução da missão referida no número anterior corresponde ao período de vigência da Acção Integrada de Base Territorial Acção de Valorização do Norte Alentejo, do Programa Operacional Regional do Alentejo, nos termos previstos no n.º 14 da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, sem prejuízo de poder ser dado por findo, a qualquer momento, por despacho do Ministro das Cidades, Administração Local, Habitação e Desenvolvimento Regional, o exercício das referidas funções.
 
@@ -121,48 +124,4 @@ Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho d
 
 ## ANEXO — Curriculum vitae
 
-Nome: Joaquim Francisco da Silva Barbas.
-
-Bilhete de identidade n.º 2184117, emitido em Portalegre em 24 de Janeiro de 1996.
-
-Data de nascimento: 15 de Agosto de 1952.
-
-Filho de Francisco da Conceição Barbas e Dionísia da Silva Fernandes.
-
-Naturalidade: São Salvador de Aramenha, Marvão.
-
-Residência: Rua do Canto, 14, Carreiras, 7300-355 Portalegre.
-
-Habilitações e formação profissional:
-
-Curso complementar dos liceus;
-
-Curso de contabilidade geral e analítica;
-
-Curso de liderança e gestão de equipas.
-
-Actividade profissional e política:
-
-Em 18 de Dezembro de 1975 ingressa no quadro da Direcção-Geral das Contribuições e Impostos como aspirante de finanças;
-
-Em 30 de Outubro de 1981, após aprovação em concurso público, é nomeado técnico-verificador tributário da Direcção-Geral dos Impostos;
-
-Em 1993 é eleito presidente de junta de freguesia;
-
-Em 28 de Novembro de 1988, após aprovação em concurso público, é nomeado perito tributário de 2.ª classe;
-
-Em 2 de Janeiro de 1990 toma posse como vereador substituto do presidente na Câmara Municipal de Portalegre e é nomeado presidente do conselho de administração dos Serviços Municipalizados de Águas e Transportes da Câmara Municipal de Portalegre;
-
-É coordenador dos projectos europeus Hélios e Horizon, participando em vários seminários sobre acessibilidades em vários países da Comunidade Europeia;
-
-Em 1996 é eleito vogal da Associação de Municípios do Norte Alentejano;
-
-Em 2 de Janeiro de 1998 é nomeado chefe da Secretaria do Tribunal de 1.ª Instância das Contribuições e Impostos de Portalegre;
-
-Em 1997 é eleito vereador da Câmara Municipal de Marvão;
-
-Em 12 de Janeiro de 1999 toma posse como chefe do Serviço de Finanças de Castelo de Vide;
-
-Em 3 de Janeiro de 2003 toma posse como chefe do Serviço de Finanças de Marvão, cargo que exerce até hoje;
-
-Em 4 de Janeiro de 2004 é nomeado técnico de administração tributária, nível 2.
+[…]

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2429081:por
 title: Declaração de Rectificação n.º 1759/2009
 short_title: null
-summary: Rectificação da síntese curricular anexa ao despacho n.º 15 148/2009, referente ao licenciado José Luís Machado Seruya
+summary: Rectificação da síntese curricular anexa ao despacho n.º 15 148/2009, referente ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,54 +86,12 @@ validation:
 
 Declaração de rectificação n.º 1759/2009
 
-Por ter sido publicada com inexactidão, novamente se publica a síntese curricular anexa ao Despacho n.º 15148/2009, publicado no D. R., 2.ª série n.º 128, de 6 de Julho de 2009, referente ao Licenciado José Luís Machado Seruya.
+Por ter sido publicada com inexactidão, novamente se publica a síntese curricular anexa ao Despacho n.º 15148/2009, publicado no D. R., 2.ª série n.º 128, de 6 de Julho de 2009, referente ao Licenciado [nome].
 
 9 de Julho de 2009. - O Secretário-Geral, Arnaldo Pereira Coutinho.
 
 Síntese Curricular
 
-José Luís Machado Seruya
-
-Nascimento: 26 de Outubro de 1944, S. Sebastião da Pedreira, Lisboa.
-
-Habilitações literárias:
-
-1969 - Licenciatura em Teologia pelo Instituto Superior de Estudos Eclesiásticos de Lisboa com a média final de 15 valores.
-
-Habilitações Linguísticas
-
-Alemão - Mittelstufe Ia da Deutschkurse fur Auslander da Ludwig-Maximilian Universitat de Munique,
-
-Inglês - Inglês para estrangeiros da Cadogan Academy da London University,
-
-Francês - Alliance Francaise em Lisboa, curso de três anos.
-
-Habilitações profissionais:
-
-Desde Agosto de 2006 - Secretário do Conselho Gestor do Sistema de Certificação Electrónica do Estado (SCEE).
-
-De Fevereiro de 2003 a Maio de 2006. Director do CEGER - Centro de Gestão da Rede Informática do Governo.
-
-De 1997 a 2003 - Consultor de Informática da APAD (Agência Portuguesa para o Desenvolvimento) e do ICP (Instituto da Cooperação Portuguesa).
-
-De 1993 a 1997- Consultor de Informática do MNE (Ministério dos Negócios Estrangeiros).
-
-De 1994 a 2003 - Gerente da CSSP, empresa de Consultoria de Informática.
-
-De 1991 a Maio 1994 - Administrador delegado, em Lisboa, da CPC (Companhia Portuguesa de Computadores).
-
-1986 - 1990 - Director de Informática da Companhia de Seguros Inter-Atlântico (Grupo Espírito Santo).
-
-1984 - 1986 - Analista-Programador na UNICRE.
-
-1982 - 1984 - Programador-Analista no DPI (Desenvolvimento de Projectos Informáticos, Grupo COPIDATA).
-
-Outros:
-
-2005, Junho - Curso de Alta Direcção em Administração Pública - INA
-
-2004, Outubro - O Estado no séc. XXI: Redefinição das suas Funções - INA
-
-2004, Abril - Sistemas de Suporte à Decisão - INA - Instituto Nacional de Administração e Tribunal de Contas.
+[…]
 
 202065081

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -513,7 +515,7 @@ ___
 
 Público-alvo: Crianças Adultos Jovens Idosos Outros
 
-O projeto é partilhado com outra entidade? Sim Não
+O projeto é partilhado com outra entidade? [nome]
 
 Se sim, qual ou quais?:
 

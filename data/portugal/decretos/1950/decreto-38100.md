@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38100-1950-488999
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38100-1950-488999
+  content_url: https://files.diariodarepublica.pt/1s/1950/12/26200/13351335.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:33:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 993ee2d9338beb2cbc93344e5cec727ce20ba42f3f834ada91cd6a897fe17e3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:33:14Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38100
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/12/26200/13351335.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/12/26200/13351335.pdf)
+
+Atendendo ao que representou a Câmara Municipal da Maia no sentido de a freguesia de-Barreiros, sede do concelho, passar a ter o nome deste;
+
+Considerando que existem no País outras freguesias com a denominação de Barreiros, o que acarreta confusões prejudiciais ;
+
+Considerando que a sede do concelho já hoje é vulgarmente conhecida pelo nome de Maia, que agora se pretende atribuir-lhe ;
+
+Tendo em vista os pareceres concordantes do Governo Civil do distrito do Porto e da Junta de Província do Douro Litoral;
+
+Nos termos do artigó 12.º do Código Administrativo ; Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. À freguesia de Barreiros, da sede do concelho da Maia, passa a denominar-se Maia.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 21 de Dezembro de 1950. — Axtóxio Oscar DE Fragoso CarMoNA — Ántónio de Oliveira Salazar — Joaquim Trigo de Negreiros.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Deliberação n.º 40/2006. - Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, prevê, no seu artigo 2.º, n.º 4, conjugado com os artigos 20.º e 21.º, que o recrutamento dos titulares dos cargos de direcção intermédia é efectuado por escolha de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo adequadas ao exercício das respectivas funções;
 
-Considerando que a Dr.ª Maria Benvinda Aires Jesus Costa corresponde ao perfil pretendido para prosseguir as atribuições e os objectivos e que a mesma detém as características especificamente adequadas ao exercício do cargo de gestor na rede de Áreas Cliente Empresa do Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento, I. P. (IAPMEI), em concreto na Área Cliente Empresa de Leiria:
+Considerando que a Dr.ª [nome] corresponde ao perfil pretendido para prosseguir as atribuições e os objectivos e que a mesma detém as características especificamente adequadas ao exercício do cargo de gestor na rede de Áreas Cliente Empresa do Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento, I. P. (IAPMEI), em concreto na Área Cliente Empresa de Leiria:
 
 Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.º e 21.º, n.º 8, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção que lhe foi imprimida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto:
 
-1 - É nomeada chefia do nível 2 da Área Cliente Empresa de Leiria a Dr.ª Maria Benvinda Aires Jesus Costa.
+1 - É nomeada chefia do nível 2 da Área Cliente Empresa de Leiria a Dr.ª [nome].
 
 2 - O presente despacho produz efeitos reportados à data do despacho de nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
@@ -104,42 +106,4 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.�
 
 Sinopse curricular
 
-Dados pessoais - Maria Benvinda Aires Jesus Costa, nascida em 11 de Setembro de 1955, no concelho de Coimbra, casada, residente em Condeixa-a-Nova.
-
-Formação académica - licenciatura em Economia pela Universidade de Coimbra, 1986.
-
-Formação complementar:
-
-Curso de cooperação interempresarial;
-
-Formação em engenharia financeira;
-
-Participação em múltiplos seminários relacionados com a actividade do IAPMEI;
-
-Cursos de informática na óptica do utilizador;
-
-Línguas inglesa e espanhola, faladas e escritas.
-
-Actividade profissional:
-
-1977-1979 - professora de Matemática;
-
-1982-1999 - técnica superior de análise, acompanhamento e verificação de projectos de investimento no IAPMEI Centro;
-
-1999-2003:
-
-Coordenadora do Núcleo de Leiria do IAPMEI:
-
-Vogal do conselho de administração do CENTIMFE;
-
-Vogal do conselho de administração da VITROCRISTAL;
-
-2003-2005 - técnica de análise, acompanhamento e verificação de projectos no IAPMEI Centro.
-
-Outras actividades:
-
-Deputada da Assembleia da Área Metropolitana de Coimbra;
-
-Deputada da Assembleia Municipal de Condeixa-a-Nova;
-
-Intervenção em múltiplos seminários relacionados com a actividade do IAPMEI.
+[…]

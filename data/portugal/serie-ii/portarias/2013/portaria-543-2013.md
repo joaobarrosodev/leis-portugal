@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3386750:por
 title: Portaria n.º 543/2013
 short_title: null
-summary: Nomeação do Capitão PILAV, Nuno André Barros Monteiro da Silva, em substituição do Major PILAV, Alexandre Filipe
-  Marques da Rocha
+summary: Nomeação do Capitão PILAV, [nome], em substituição do Major PILAV, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +97,7 @@ validation:
 
 # Portaria n.º 543/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior da Força Aérea, nos termos das disposições conjugadas do artigo 2.º do [Decreto-Lei n.º 172/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2000-336153), de 8 de agosto, artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, e [Despacho n.º 27676/2007](https://diariodarepublica.pt/dr/detalhe/despacho/27676-2007-1882831), de 10 de dezembro, dos Ministros da Defesa Nacional e das Finanças, nomear o Capitão PILAV 112059-L, Nuno André Barros Monteiro da Silva, para o cargo de "oficial para intercâmbio, treino e formação junto da Força Aérea Belga", na Base Aérea de Kleine Brogel, em substituição do Major PILAV 106112-H, Alexandre Filipe Marques da Rocha, que fica exonerado do referido cargo.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior da Força Aérea, nos termos das disposições conjugadas do artigo 2.º do [Decreto-Lei n.º 172/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2000-336153), de 8 de agosto, artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, e [Despacho n.º 27676/2007](https://diariodarepublica.pt/dr/detalhe/despacho/27676-2007-1882831), de 10 de dezembro, dos Ministros da Defesa Nacional e das Finanças, nomear o Capitão PILAV [número], [nome], para o cargo de "oficial para intercâmbio, treino e formação junto da Força Aérea Belga", na Base Aérea de [nome], em substituição do Major PILAV [número], [nome], que fica exonerado do referido cargo.
 
 A presente portaria produz efeitos a partir de 28 de setembro de 2013. (Isenta de visto do Tribunal de Contas.)
 

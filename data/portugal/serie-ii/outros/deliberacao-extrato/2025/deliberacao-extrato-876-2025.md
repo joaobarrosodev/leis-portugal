@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:924356513:por
 title: Deliberação (extrato) n.º 876/2025
 short_title: null
-summary: Atualiza o regime de afetação ao Conselho Superior dos Tribunais Administrativos e Fiscais da juíza de direito Joana
-  Filipa Polónia Sousa Batista Gomes.
+summary: Atualiza o regime de afetação ao Conselho Superior dos Tribunais Administrativos e Fiscais da juíza de direito [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +86,9 @@ validation:
 
 Por deliberação de 30 de junho de 2025, do Conselho Superior dos Tribunais Administrativos e Fiscais que ratificou o Despacho n.º 33/CSTAF/2025, do Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, de 16 de junho de 2025:
 
-Joana Filipa Polónia Sousa Batista Gomes, Juíza de direito do Quadro Complementar de Juízes da Zona Norte, área administrativa tributária, colocada no Tribunal Administrativo e Fiscal do Porto, Juízo Administrativo Comum - atualizado o regime de afetação ao Conselho Superior dos Tribunais Administrativos e Fiscais nos termos seguintes:
+[nome], Juíza de direito do Quadro Complementar de Juízes da Zona Norte, área administrativa tributária, colocada no Tribunal Administrativo e Fiscal do Porto, Juízo Administrativo Comum - atualizado o regime de afetação ao Conselho Superior dos Tribunais Administrativos e Fiscais nos termos seguintes:
 
-1 - A Adjunta do Gabinete Técnico Jurídico do Conselho Superior dos Tribunais Administrativos e Fiscais, Juiz de Direito, Dra. Joana Polónia Gomes mantém a afetação a tempo completo até 31 de dezembro de 2025, tendo já concluído com sentença todos aqueles em que presidiu à produção de prova testemunhal, ficando, doravante, sem outros processos afetos;
+1 - A Adjunta do Gabinete Técnico Jurídico do Conselho Superior dos Tribunais Administrativos e Fiscais, Juiz de Direito, Dra. [nome] mantém a afetação a tempo completo até 31 de dezembro de 2025, tendo já concluído com sentença todos aqueles em que presidiu à produção de prova testemunhal, ficando, doravante, sem outros processos afetos;
 
 2 - A partir de 1 de janeiro de 2026, a sua afetação é feita a tempo parcial, de 70 % às funções do Conselho Superior dos Tribunais Administrativos e Fiscais, ficando com um acervo de 30 % no Tribunal onde obtiver colocação no respetivo movimento, sem distribuição de urgentes;
 

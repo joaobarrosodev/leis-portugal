@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1326/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 21 de Junho de 2001:
 
-Maria do Carmo Ferreira Pereira Órfão, assistente graduada de anestesiologia - concedida a renovação por mais um ano da sua licença sem vencimento que se encontra a gozar desde 19 de Junho de 2000, nos termos do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada de anestesiologia - concedida a renovação por mais um ano da sua licença sem vencimento que se encontra a gozar desde 19 de Junho de 2000, nos termos do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 25 de Junho de 2001. - O Director do SGRH, Fernando Neto.

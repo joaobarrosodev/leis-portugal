@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1012/2000 - AP. - Por despacho de 11 de Maio de 2000 do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência:
 
-Políbio Duarte Serra e Pereira, chefe de secção do quadro da Sub-Região de Saúde de Coimbra - autorizada a prorrogação da requisição, por mais um ano, com efeitos a 16 de Março de 2000, para exercer funções na Direcção Regional do Centro de Serviço de Serviço de Prevenção e Tratamento da Toxicodependência.
+[nome], chefe de secção do quadro da Sub-Região de Saúde de Coimbra - autorizada a prorrogação da requisição, por mais um ano, com efeitos a 16 de Março de 2000, para exercer funções na Direcção Regional do Centro de Serviço de Serviço de Prevenção e Tratamento da Toxicodependência.
 
 23 de Maio de 2000. - A Presidente, Maria da Luz Vaz Patto.

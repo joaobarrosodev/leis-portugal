@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,77 +88,77 @@ Deliberação n.º 3943/2005 - AP. - Por deliberação de 27 de Outubro de 2005 
 
 Enfermeiros-chefes:
 
-António Fernando Martins Antunes Batista.
+[nome].
 
-Eduardo António Rodrigues Santos.
+[nome].
 
-Carlos Manuel Rosa Almeida.
+[nome].
 
-Francisco José Ribeiro Henriques.
+[nome].
 
-João Carlos Lourenço Nunes.
+[nome].
 
-Madalena Rosário Martins Ribeiro Gonçalves Basílio.
+[nome].
 
-Maria Dulce Afonso Fernandes.
+[nome].
 
-Maria Manuela Bértolo Gomes.
+[nome].
 
-Rosária de Matos Louro.
+[nome].
 
-Vicência de Brito Campos.
+[nome].
 
 Enfermeiros especialistas:
 
-António Francisco Gama Martins Rato.
+[nome].
 
-João Ribeiro dos Santos.
+[nome].
 
-Maria Helena Vaz Carvalho Silva Cruz.
+[nome].
 
-Maria de Lourdes Reis.
+[nome].
 
 Autorizados a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2005 e até 31 de Março de 2006, os enfermeiros abaixo indicados:
 
 Enfermeiros-chefes:
 
-Fernando Duarte Martinho.
+[nome].
 
-Luísa Maria Riscado Guilherme Martins Rato.
+[nome].
 
-Maria Margarida Quelhas e Monteiro Lourenço.
+[nome].
 
 Autorizados a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Janeiro de 2006 e até 30 de Abril de 2006, os enfermeiros abaixo indicados:
 
 Enfermeiros supervisores:
 
-João Manuel dos Santos Leitão.
+[nome].
 
-Maria do Céu Morgado Correia.
+[nome].
 
 Autorizados a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2005 e até 31 de Abril de 2006, os enfermeiros abaixo indicados:
 
 Enfermeiros-chefes:
 
-António José de Ascenção Machado.
+[nome].
 
-Jorge Manuel Antunes Mendes.
+[nome].
 
 Enfermeiro especialista:
 
-Maria do Carmo Melo Matos.
+[nome].
 
 Autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2005 e até 30 de Junho de 2006, à enfermeira abaixo indicada:
 
 Enfermeira especialista:
 
-Maria Soledade Rodrigues Lourenço.
+[nome].
 
 Autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2005 e até 31 de Agosto de 2006, à enfermeira abaixo indicada:
 
 Enfermeira graduada:
 
-Raquel Tavares Madeira Pires.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

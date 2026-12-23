@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,162 +90,162 @@ Ratificadas as renovações dos contratos de trabalho a termo certo, pelo perío
 
 Centro de Saúde de Aldoar:
 
-Carla Luz Gonçalves Martins - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Pedro Sérgio Azevedo Ribeiro - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
 Centro de Saúde de Amarante:
 
-Cidália Marlene Teixeira Ferreira - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
 Centro de Saúde de Arcozêlo:
 
-Joana Maria Cândido Guimarães - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Paula Maria Ribeiro Moreira - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Sofia Raquel Silva Dias - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
 Centro de Saúde de Baião:
 
-Ligía Eduarda Pereira Monterroso - início em 3 de Outubro de 2001.
+[nome] - início em 3 de Outubro de 2001.
 
-Sónia Isabel Rodrigues Almeida Fernandes - início em 26 de Agosto de 2001.
+[nome] - início em 26 de Agosto de 2001.
 
 Centro de Saúde de Barão do Corvo:
 
-Carla Lígia Alves Oliveira - início em 26 de Agosto de 2001.
+[nome] - início em 26 de Agosto de 2001.
 
-Vanessa Filipa Ferreira Dias - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
 Centro de Saúde da Batalha:
 
-Clarisse Manuela Silva Ribeiro - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
 Centro de Saúde da Boa Nova:
 
-Maria Isabel Monteiro Castro Silva - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
 Centro de Saúde do Bonfim:
 
-Dilma Conceição Sobrinho Pereira - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Sandra Cristina Alves Oliveira Santos - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
 Centro de Saúde de Campanhã:
 
-Paula Cristina Tasca Clérigo - início em 2 de Janeiro de 2002.
+[nome] - início em 2 de Janeiro de 2002.
 
 Centro de Saúde dos Carvalhos:
 
-Anabela Cristina Moutinho Rocha Maia - início em 26 de Agosto de 2001.
+[nome] - início em 26 de Agosto de 2001.
 
-Marco Luís Valente Oliveira - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Paula Cristina Ferreira Vasconcelos - início em 1 de Setembro de 2001.
+[nome] - início em 1 de Setembro de 2001.
 
-Raquel Alexandra Azevedo Coelho - início em 1 de Setembro de 2001.
+[nome] - início em 1 de Setembro de 2001.
 
 Centro de Saúde de Carvalhosa:
 
-Cláudia Maria Magalhães Reis Miranda - início em 5 de Setembro de 2001.
+[nome] - início em 5 de Setembro de 2001.
 
-Elisabete Brito Bateira - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Maria Cristina Domingos Celeiro - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Maria Fátima Sousa Teixeira - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Sandrina Morais Neiva - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Sónia Patrícia Teixeira Silva Alves - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
 Centro de Diagnóstico Pneumológico:
 
-Maria Lurdes Andrade Couto - início em 5 de Stembro de 2001.
+[nome] - início em 5 de Stembro de 2001.
 
 Centro de Saúde de Ermesinde:
 
-Dina Márcia Borges Pereira - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Ivone Manuela Ferreira Santos - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Leonor Jesus Teixeira Santos - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Maria Isabel Vilaça Bastos - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
 Centro de Saúde da Foz do Douro:
 
-Célia Maria Vasconcelos Valente - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Luísa Maria Lemos Senhorinho França Santos - início em 23 de Agosto de 2001.
+[nome] - início em 23 de Agosto de 2001.
 
-Sofia Maria Barros Cruz - início em 5 de Setembro de 2001.
+[nome] - início em 5 de Setembro de 2001.
 
 Centro de Saúde de Foz do Sousa:
 
-André Tiago Silva Correia - início em 2 de Setembro de 2001.
+[nome] - início em 2 de Setembro de 2001.
 
 Centro de Saúde de Gondomar:
 
-Alexandra Joana Sousa Ferreira - início em 2 de Setembro de 2001.
+[nome] - início em 2 de Setembro de 2001.
 
 Centro de Saúde de Oliveira do Douro:
 
-Cristina Maria Henrique Pires Fernandes - início em 14 de Novembro de 2001.
+[nome] - início em 14 de Novembro de 2001.
 
 Centro de Saúde de Paços de Ferreira:
 
-Eliana Gomes Ribeiro - início em 3 de Outubro de 2001.
+[nome] - início em 3 de Outubro de 2001.
 
 Centro de Saúde de Paranhos:
 
-Alexandra Manuela Fonseca Queirós Macedo - início em 17 de Outubro de 2001.
+[nome] - início em 17 de Outubro de 2001.
 
-Marta Alexandra Medina Espinheira - início em 4 de Outubro de 2001.
+[nome] - início em 4 de Outubro de 2001.
 
-Susana Maria Santos Martins - início em 4 de Outubro de 2001.
+[nome] - início em 4 de Outubro de 2001.
 
 Centro de Saúde de Penafiel:
 
-Carla Mariana Moreira Campos - início em 19 de Outubro de 2001.
+[nome] - início em 19 de Outubro de 2001.
 
-Maria Graça Afonso Herdeiro - início em 9 de Outubro de 2001.
+[nome] - início em 9 de Outubro de 2001.
 
-Vera Isabel Alves Lisboa - início em 9 de Outubro de 2001.
+[nome] - início em 9 de Outubro de 2001.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Catarina Alexandra Lopes Mourão - início em 3 de Outubro de 2001.
+[nome] - início em 3 de Outubro de 2001.
 
-Sandra Zita Dias Botelho - início em 3 de Outubro de 2001.
+[nome] - início em 3 de Outubro de 2001.
 
 Centro de Saúde de Rebordosa:
 
-Daniela Maria Gomes Rodrigues - início em 9 de Outubro de 2001.
+[nome] - início em 9 de Outubro de 2001.
 
-Manuela Campelo Costa - início em 9 de Outubro de 2001.
+[nome] - início em 9 de Outubro de 2001.
 
 Centro de Saúde de Rio Tinto:
 
-Ana Raquel Magalhães Ribeiro Andrade Coelho - início em 3 de Outubro de 2001.
+[nome] - início em 3 de Outubro de 2001.
 
-Isabel Cristina Morais Carvalho Lopes - início em 3 de Outubro de 2001.
+[nome] - início em 3 de Outubro de 2001.
 
-José Maria Silva Soares - início em 3 de Outubro de 2001.
+[nome] - início em 3 de Outubro de 2001.
 
 Centro de Saúde de Valongo:
 
-Susana Alexandra Ribeiro Vasconcelos - início em 3 de Outubro de 2001.
+[nome] - início em 3 de Outubro de 2001.
 
 Centro de Saúde de Vila do Conde:
 
-Ana Cristina Maia Araújo - início em 3 de Outubro de 2001.
+[nome] - início em 3 de Outubro de 2001.
 
-António Paulo Costa Rodigues - início em 3 de Outubro de 2001.
+[nome] - início em 3 de Outubro de 2001.
 
-Helga Alexandra Barros Viana Martins - início em 22 de Julho de 2001.
+[nome] - início em 22 de Julho de 2001.
 
-Mónica Jantarada Cabreira - início em 2 de Janeiro de 2002.
+[nome] - início em 2 de Janeiro de 2002.
 
 9 de Fevereiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

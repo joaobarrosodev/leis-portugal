@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,29 +91,29 @@ Por ter sido publicado com inexactidão o aviso n.º 407/2010, no Diário da Rep
 
 «25 - O júri é constituído pelos seguintes elementos: Refª 2/IAN:
 
-Presidente: Pedro Filipe Fernandes - Chefe de Unidade
+Presidente: [nome] - Chefe de Unidade
 
-1.º Vogal Efectivo: Maria Cristina de Brito Cansado Simões Valença Rodrigues - Técnica superior
+1.º Vogal Efectivo: [nome] - Técnica superior
 
-2.º Vogal Efectivo: Cristina Maria Figueiras Costa Malta - Chefe de Serviço
+2.º Vogal Efectivo: [nome] - Chefe de Serviço
 
-1.º Vogal Suplente: Telma Cristina Castro Lopes - Técnica Grau 2
+1.º Vogal Suplente: [nome] - Técnica Grau 2
 
-2.º Vogal Suplente: Graça Maria Nobre Bruno - Técnica Grau 4»
+2.º Vogal Suplente: [nome] - Técnica Grau 4»
 
 deve ler-se:
 
 «25 - O júri é constituído pelos seguintes elementos: referência n.º 2/IAN:
 
-Presidente - Marlene Rocha Diniz, directora.
+Presidente - [nome], directora.
 
-1.º vogal efectivo - Helena Maria Maló Ferreira, técnica superior.
+1.º vogal efectivo - [nome], técnica superior.
 
-2.º vogal efectivo - Maria João Rodrigues Lopes Rico, técnica superior.
+2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Maria Emanuel Vasconcelos Franco Núncio Cecílio, técnica superior.
+1.º vogal suplente - [nome], técnica superior.
 
-2.º vogal suplente - Cristina Maria Daniel Grumete, técnica superior.»
+2.º vogal suplente - [nome], técnica superior.»
 
 Mantêm-se válidas as candidaturas entregues no âmbito do aviso n.º 407/2010, publicado no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010.
 

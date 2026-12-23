@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,23 +87,23 @@ validation:
 
 Torna-se público que por meu despacho de 05.06.2026, foi autorizada a abertura do concurso documental para recrutamento de um Professor Coordenador Principal para a área Departamental de Engenharia Informática do Instituto Superior de Engenharia Lisboa, correspondente a um posto de trabalho previsto no mapa de pessoal do Instituto Politécnico de Lisboa/Instituto Superior de Engenharia de Lisboa do ano 2026, sendo designadas as seguintes individualidades para integrarem o júri:
 
-Presidente: Doutor Jorge Domingos Carapinha Veríssimo, Professor Coordenador Principal, da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa.
+Presidente: Doutor [nome], Professor Coordenador Principal, da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa.
 
 Vogais efetivos:
 
-Doutor José Júlio Alves Alferes, Professor Catedrático, da Faculdade de Ciências e Tecnologia, da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático, da Faculdade de Ciências e Tecnologia, da Universidade Nova de Lisboa;
 
-Doutor Mário Alexandre Teles de Figueiredo, Professor Catedrático, do Instituto Superior Técnico, da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático, do Instituto Superior Técnico, da Universidade de Lisboa;
 
-Doutor Salvador Luís de Bethencourt Pinto de Abreu, Professor Catedrático, da Escola de Ciências e Tecnologia, da Universidade de Évora;
+Doutor [nome], Professor Catedrático, da Escola de Ciências e Tecnologia, da Universidade de Évora;
 
-Doutor Carlos Manuel da Silva Rabadão, Professor Coordenador Principal, da Escola Superior de Tecnologia e Gestão, do Instituto Politécnico de Leiria.
+Doutor [nome], Professor Coordenador Principal, da Escola Superior de Tecnologia e Gestão, do Instituto Politécnico de Leiria.
 
 Vogais suplentes:
 
-Doutor Nuno Manuel Robalo Correia, Professor Catedrático, da Faculdade de Ciências e Tecnologia, da Universidade Nova de Lisboa.
+Doutor [nome], Professor Catedrático, da Faculdade de Ciências e Tecnologia, da Universidade Nova de Lisboa.
 
-Doutor Armando José Formoso de Pinho, Professor Catedrático, do Departamento de Eletrónica, Telecomunicações e Informática, da Universidade de Aveiro.
+Doutor [nome], Professor Catedrático, do Departamento de Eletrónica, Telecomunicações e Informática, da Universidade de Aveiro.
 
 5 de junho de 2026. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor António José da Cruz Belo.
 

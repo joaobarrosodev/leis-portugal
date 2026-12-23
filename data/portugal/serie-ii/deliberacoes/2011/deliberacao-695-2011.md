@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,33 +89,33 @@ Deliberação do Conselho Superior do Ministério Público de 4 de Março de 201
 
 Nomeados procuradores-adjuntos, em regime de destacamento, como auxiliares, com efeitos a partir de 1 de Março de 2011, até à realização do próximo movimento de magistrados do Ministério Público, para as comarcas onde presentemente se encontram, os seguintes magistrados:
 
-Licenciado António Filipe de Azevedo Andrade Porto - Pombal
+Licenciado [nome] - Pombal
 
-Licenciada Sílvia dos Santos Serra - Vila do Conde
+Licenciada [nome] - Vila do Conde
 
-Licenciada Sandra Margarida Cruz Duarte Lobo - Baixo Vouga - Ílhavo
+Licenciada [nome] - Baixo Vouga - Ílhavo
 
-Licenciado Joaquim Manuel Borges Garcia - Portimão
+Licenciado [nome] - Portimão
 
-Licenciado Nuno Miguel Elvas Borges Soeiro - Covilhã
+Licenciado [nome] - Covilhã
 
-Licenciada Ana Rita Alves de Sousa Almeida Guerra - Silves
+Licenciada [nome] - Silves
 
-Licenciada Susana do Carmo Henriques Delgado - Barreiro
+Licenciada [nome] - Barreiro
 
-Licenciada Odete Maria da Luz Ramos - Baixo Vouga - Anadia
+Licenciada [nome] - Baixo Vouga - Anadia
 
-Licenciada Cláudia Vegar Alves Velho - Caminha
+Licenciada [nome] - Caminha
 
-Licenciada Odília Rubina Martins dos Santos - Viseu
+Licenciada [nome] - Viseu
 
-Licenciada Teresa Margarida Cabral Teles - Almada
+Licenciada [nome] - Almada
 
-Licenciada Cláudia Sofia Ramos Lourenço Borrego Marques - Caldas da Rainha
+Licenciada [nome] - Caldas da Rainha
 
-Licenciada Isaura Maria Louro Ferreira Sêco Barros de Sousa - Portimão
+Licenciada [nome] - Portimão
 
-Licenciada Sónia Cristina Carvalho da Fonseca - Santarém
+Licenciada [nome] - Santarém
 
 Os efeitos acima reportados estão condicionados à obtenção do respectivo cabimento da verba por parte da Direcção-Geral da Administração da Justiça.
 

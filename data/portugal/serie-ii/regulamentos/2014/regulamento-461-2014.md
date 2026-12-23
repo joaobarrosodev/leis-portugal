@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -430,7 +432,7 @@ a) Abaças
 
 b) União das freguesias de Adoufe e Vilarinho da Samardã
 
-c) Andrães
+c) [nome]
 
 d) Campeã
 
@@ -612,7 +614,7 @@ b) Recolha indiferenciada de proximidade, em todo o restante território municip
 
 c) Ecocentros para deposição de fluxos específicos de resíduos:
 
-i) Localizado no Aterro da empresa Multimunicipal da Resinorte, sito em Mosteiró Andrães.
+i) Localizado no Aterro da empresa Multimunicipal da Resinorte, sito em [nome].
 
 ###### Artigo 27.º — Transporte
 

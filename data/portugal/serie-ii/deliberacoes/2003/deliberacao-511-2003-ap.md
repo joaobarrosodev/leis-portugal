@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,22 +90,22 @@ Ratificadas as contratações de trabalho a termo certo, pelo período de três 
 
 Centro de Saúde de Boa Nova:
 
-Maria Salomé Peres Oliveira Alves Pimenta - início em 7 de Outubro de 2002.
+[nome] - início em 7 de Outubro de 2002.
 
 Centro de Saúde de Penafiel:
 
-Maria Celeste Marinho Carvalho Mesquita - início em 29 de Julho de 2002.
+[nome] - início em 29 de Julho de 2002.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Vanda Marina Melo Carvalho Pires Monteiro - início em 1 de Setembro de 2002.
+[nome] - início em 1 de Setembro de 2002.
 
 Centro de Saúde de Rebordosa:
 
-Isabel Maria Soares Oliveira Nogueira Hora - início em 1 de Setembro de 2002.
+[nome] - início em 1 de Setembro de 2002.
 
 Centro de Saúde de Santo Tirso:
 
-Marieta Fernanda Gomes Santos - início em 5 de Agosto de 2002.
+[nome] - início em 5 de Agosto de 2002.
 
 25 de Março de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

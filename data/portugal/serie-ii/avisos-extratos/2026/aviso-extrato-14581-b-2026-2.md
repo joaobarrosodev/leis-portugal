@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -201,63 +203,63 @@ serão facultadas aos candidatos sempre que solicitadas.
 
 Ref.ª A - Gastroenterologia
 
-Presidente do Júri: Dr.ª Laura Maria Teixeira Carvalho - Assistente Hospitalar Graduada de Gastroenterologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente do Júri: Dr.ª [nome] - Assistente Hospitalar Graduada de Gastroenterologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-1.ª Vogal Efetiva: Dr.ª Liliane da Conceição Meireles - Assistente Hospitalar de Gastroenterologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
+1.ª Vogal Efetiva: Dr.ª [nome] - Assistente Hospitalar de Gastroenterologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
 
-2.ª Vogal Efetiva: Dr. Jorge Teixeira Lage - Assistente Hospitalar Graduado em Gastroenterologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
+2.ª Vogal Efetiva: Dr. [nome] - Assistente Hospitalar Graduado em Gastroenterologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
 
-1.ª Vogal Suplente: Dr.ª Jéssica Raquel Lima Chaves - Assistente Hospitalar em Gastroenterologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+1.ª Vogal Suplente: Dr.ª [nome] - Assistente Hospitalar em Gastroenterologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
-2.ª Vogal Suplente: Dr.ª Joana Angélica de Matos Guerra Botelho Lisboa - Assistente Hospitalar Graduada de Ginecologia e Obstetrícia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+2.ª Vogal Suplente: Dr.ª [nome] - Assistente Hospitalar Graduada de Ginecologia e Obstetrícia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
 Ref.ª B - Hematologia Clínica
 
-Presidente do Júri: Dr. Manuel Justino Matos Cunha - Assistente Hospitalar Graduado Sénior de Hematologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente do Júri: Dr. [nome] - Assistente Hospitalar Graduado Sénior de Hematologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-1.ª Vogal Efetiva: Dr.ª Marisol de Fátima Lopes Guerra - Assistente Hospitalar de Hematologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
+1.ª Vogal Efetiva: Dr.ª [nome] - Assistente Hospitalar de Hematologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
 
-2.ª Vogal Efetiva: Dr. Francisco Manuel Silvano Florido e Cubal - Assistente Hospitalar de Hematologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
+2.ª Vogal Efetiva: Dr. [nome] - Assistente Hospitalar de Hematologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
 
-1.ª Vogal Suplente: Dr. Bruno Filipe fernandes Mesquita - Assistente Hospitalar de Hematologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro E. P. E.;
+1.ª Vogal Suplente: Dr. [nome] fernandes Mesquita - Assistente Hospitalar de Hematologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro E. P. E.;
 
-2.ª Vogal Suplente: Dr.ª Filipa Henriques Seixas - Assistente Hospitalar em Hematologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
+2.ª Vogal Suplente: Dr.ª [nome] - Assistente Hospitalar em Hematologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
 
 Ref.ª C - Imuno-Hemoterapia
 
-Presidente do Júri: Dr. José Joaquim Costa - Assistente Hospitalar Graduado Sénior de Imuno-Hemoterapia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente do Júri: Dr. [nome] - Assistente Hospitalar Graduado Sénior de Imuno-Hemoterapia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-1.ª Vogal Efetiva: Dr.ª Pratima Isvarlal - Assistente Hospitalar Graduada de Imuno-Hemoterapia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
+1.ª Vogal Efetiva: Dr.ª [nome] - Assistente Hospitalar Graduada de Imuno-Hemoterapia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
 
-2.ª Vogal Efetiva: Dr.ª Alla Volodymyrivna Iashchuk - Assistente Hospitalar de Imuno-Hemoterapia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
+2.ª Vogal Efetiva: Dr.ª [nome] - Assistente Hospitalar de Imuno-Hemoterapia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
 
-1.ª Vogal Suplente: Dr.ª Mónica Raquel Rodrigues Fructuoso - Assistente Hospitalar Graduada de Nefrologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+1.ª Vogal Suplente: Dr.ª [nome] - Assistente Hospitalar Graduada de Nefrologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
-2.ª Vogal Suplente: Dr. Ricardo Jorge Gonçalves Almendra - Assistente Hospitalar de Neurologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+2.ª Vogal Suplente: Dr. [nome] - Assistente Hospitalar de Neurologia da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
 Ref.ª D - Patologia Clínica
 
-Presidente do Júri: Dr. José António Peixoto Carvalho - Assistente Hospitalar Graduado Sénior de Patologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente do Júri: Dr. [nome] - Assistente Hospitalar Graduado Sénior de Patologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-1.ª Vogal Efetiva: Dr.ª Bruna Duarte Marques Malheiro - Assistente Hospitalar de Patologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
+1.ª Vogal Efetiva: Dr.ª [nome] - Assistente Hospitalar de Patologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
 
-2.ª Vogal Efetiva: Dr.ª Ana Sofia Santos Nascimento - Assistente Hospitalar de Patologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
+2.ª Vogal Efetiva: Dr.ª [nome] - Assistente Hospitalar de Patologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
 
-1.ª Vogal Suplente: Dr.ª Ana Isabel Andrade Bento Pinto - Assistente Hospitalar de Patologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+1.ª Vogal Suplente: Dr.ª [nome] - Assistente Hospitalar de Patologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
-2.ª Vogal Suplente: Dr.ª Olimpia Rosário Varela Alves - Assistente Hospitalar de Patologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+2.ª Vogal Suplente: Dr.ª [nome] - Assistente Hospitalar de Patologia Clínica da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
 Ref.ª E - Pediatria
 
-Presidente do Júri: Dr. Eurico Jorge Santos Cardoso Gaspar - Assistente Hospitalar Graduado Sénior de Pediatria da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
+Presidente do Júri: Dr. [nome] - Assistente Hospitalar Graduado Sénior de Pediatria da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.
 
-1.ª Vogal Efetiva: Dr.ª Isabel Maria Leite Dias Soares - Assistente Hospitalar Graduado Sénior de Pediatria da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
+1.ª Vogal Efetiva: Dr.ª [nome] - Assistente Hospitalar Graduado Sénior de Pediatria da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.; que substituirá o presidente do júri nas suas ausências e impedimentos;
 
-2.ª Vogal Efetiva: Dr. Raúl Miguel Matos Cunha - Assistente Hospitalar Graduado de Pediatria da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
+2.ª Vogal Efetiva: Dr. [nome] - Assistente Hospitalar Graduado de Pediatria da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P.E;
 
-1.ª Vogal Suplente: Dr. Manuel António Novais Oliveira - Assistente Hospitalar Graduado de Pediatria da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+1.ª Vogal Suplente: Dr. [nome] - Assistente Hospitalar Graduado de Pediatria da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
-2.ª Vogal Suplente: Dr.ª Cristina Maria Ferreira Cândido - Assistente Hospitalar Graduada de Pediatria da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+2.ª Vogal Suplente: Dr.ª [nome] - Assistente Hospitalar Graduada de Pediatria da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
 19 - Qualquer informação adicional poderá ser obtida junto do Serviço de Gestão de Recursos Humanos, através de contacto por correio eletrónico para o endereço eletrónico: sgrh@chtmad.min-saude.pt.
 

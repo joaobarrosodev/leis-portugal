@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2248455:por
 title: Portaria n.º 714/2013
 short_title: null
-summary: Graduação em coronel do tenente-coronel NIM 01270480, António Côrte-Real
+summary: Graduação em coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 714/2013
 
-Manda o general Chefe do Estado-Maior do Exército, por portaria de 24 de outubro de 2013, graduar no posto de coronel, nos termos do disposto nos artigos 69.º e 70.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, o tenente-coronel medicina 01270480, António Maria Ferreira Alcoforado Côrte-Real.
+Manda o general Chefe do Estado-Maior do Exército, por portaria de 24 de outubro de 2013, graduar no posto de coronel, nos termos do disposto nos artigos 69.º e 70.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, o tenente-coronel medicina [número], [nome].
 
 A graduação destina-se ao provimento do cargo de diretor do Hospital Militar Regional n.º 1, por não existir qualquer coronel de medicina, que possa ser nomeado para esse cargo.
 

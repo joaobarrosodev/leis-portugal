@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Procedimento concursal de seleção internacional para a contratação de um/a D
 
 Por meu despacho de trinta de junho de 2025, torno público que se encontra aberto, pelo prazo de 10 dias úteis a contar da data publicação do presente Aviso, um procedimento concursal de âmbito internacional para a contratação de um/a Doutorado/a Equiparada a Investigador/a Auxiliar para o exercício de atividades de investigação na área científica de Psicologia ou outra considerada adequada ao perfil do/a investigador/a a recrutar, a no âmbito do projeto CHI(e)LD | Preventing exclusion paths by strengthening the child protection system (Projeto n.º 15467, COMPETE2030-FEDER-009149), financiado pela Fundação para a Ciência e a Tecnologia, em articulação com o Programa Inovação e Transição Digital - COMPETE 2030, na Faculdade de Psicologia e de Ciências da Educação.
 
-Pelo mesmo despacho, nos termos do disposto na alínea v) do artigo 19.º dos Estatutos da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto, homologados pelo Despacho n.º 5169/2020, publicado na 2.ª série do D.R., n.º 86, de 04 de maio, e do n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei na Professora Doutora Célia Maria Dias Sales, a competência para presidir ao júri do presente procedimento concursal.
+Pelo mesmo despacho, nos termos do disposto na alínea v) do artigo 19.º dos Estatutos da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto, homologados pelo Despacho n.º 5169/2020, publicado na 2.ª série do D.R., n.º 86, de 04 de maio, e do n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei na Professora [nome], a competência para presidir ao júri do presente procedimento concursal.
 
 O Aviso integral deste procedimento encontra-se disponível na Bolsa de Emprego Público (BEP), sítio eletrónico do Euraxess em https://euraxess.ec.europa.eu e, no sítio da FPCEUP em https://sigarra.up.pt/fpceup/pt/noticias_geral.lista_noticias
 

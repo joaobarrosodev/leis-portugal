@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,19 +102,19 @@ Quadro de Oficiais PA
 
 ALF GRAD TEN, o:
 
-TEN RHL 131382 H Sílvia Cristina Vítor Rodrigues da Silva CFMTFA
+TEN RHL [número] H [nome]
 
-TEN PA 125848 G António Joaquim Cardoso Martins GAEMFA
+TEN PA [número] G [nome]
 
 ALF, o:
 
-CADJ SAS 127894 A Henrique Duarte Alves Fernandes AT1
+CADJ SAS [número] A [nome] AT1
 
 Contam a antiguidade desde 01OUT05 e os efeitos administrativos desde 28NOV05.
 
 Preenchem vagas em aberto no respectivo quadro.
 
-São colocados na respectiva lista de antiguidades pela ordem indicada, imediatamente à esquerda do TEN/PA 125845-B Marco Duarte Bonifácio Ferreira.
+São colocados na respectiva lista de antiguidades pela ordem indicada, imediatamente à esquerda do TEN/PA [número] [nome].
 
 Os dois primeiros militares mantêm o escalão remuneratório em que se encontram e o terceiro é integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 

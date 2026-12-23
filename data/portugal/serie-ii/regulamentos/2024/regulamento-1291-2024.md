@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -528,7 +530,7 @@ i) Todo o solo rústico, salvo o destinado a equipamentos e infraestruturas;
 
 ii) Áreas em solo urbano integradas nas categorias "áreas urbanas de baixa densidade", "verde urbano de proteção" e "usos específicos".
 
-b) Áreas que exigem a adoção de mecanismos perequativos: todas as categorias de solo urbano, salvo as referidas na alínea anterior, para as quais são definidas unidades operativas de planeamento e gestão (UOPG) que relevam para esse efeito, delimitadas na planta de Orientações Perequativas e Executórias:
+b) Áreas que exigem a adoção de mecanismos perequativos: todas as categorias de solo urbano, salvo as referidas na alínea anterior, para as quais são definidas unidades operativas de planeamento e gestão (UOPG) que relevam para esse efeito, delimitadas na planta de Orientações [nome]:
 
 i) UOPG A - Centro da Cidade (área interior à Circunvalação);
 
@@ -1000,6 +1002,6 @@ Encaradas na sua globalidade, não obstante alguma atualização, os valores pra
 
 (1) Taxa de Inflação (Taxa de Variação do Índice de Preços no Consumidor): total e por consumo individual por objetivo. Dados do INE - Índice de Preços no Consumidor (IPC). Fonte: PORTDATA, última atualização: 2023-01-11.
 
-(2) Ver Jorge Carvalho, 2003, “Ordenar a Cidade”, pág. 430 a 432.
+(2) Ver [nome], 2003, “Ordenar a Cidade”, pág. 430 a 432.
 
 318287066

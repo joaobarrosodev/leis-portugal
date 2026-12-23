@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ Deliberação n.º 636/2000. - Deliberação sobre a renovação do alvará para
 
 3.9 - Analisada a informação sobre a situação económico-financeira da empresa, verifica-se que os anos de 1997 e 1998 apresentam saldos positivos. O passivo acumulado nos exercícios anteriores, referente a dívidas ao Estado, está a ser regularizado por adesão ao chmado Plano Mateus, de acordo com documentação probatória que foi remetida a esta Alta Autoridade.
 
-3.10 - De acordo com a informação facultada pelo Tribunal do Trabalho de Vila Nova de Gaia, sobre o alvará da Rádio Clube de Gaia foi ordenado um arresto para garantia e pagamento de débito e custos nos autos em que é requerente Maria Cármen dos Santos Rocha, uma das sócias da referida Rádio.
+3.10 - De acordo com a informação facultada pelo Tribunal do Trabalho de Vila Nova de Gaia, sobre o alvará da Rádio Clube de Gaia foi ordenado um arresto para garantia e pagamento de débito e custos nos autos em que é requerente [nome], uma das sócias da referida Rádio.
 
 A declaração de arresto tem como único objecto o de proteger os interesses do credor, impedindo o arrestado de vender ou onerar o seu património e assim fazer com que o arrestante se encontre impossiblitado de satisfazer os seus créditos anteriores.
 
@@ -144,6 +146,6 @@ Nestes termos, o arresto não obsta à renovação do alvará e tornar-se-ia in�
 
 4 - Analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora com a denominação de Rádio Manchete, de que é titular Rádio Clube de Gaia - SLRS, Lda.
 
-Esta deliberação foi aprovada por unanimidade, com votos de José Maria Gonçalves Pereira, Sebastião Lima Rego, José Garibaldi, Fátima Resende, Maria de Lurdes Monteiro, Pegado Liz e Carlos Veiga Pereira.
+Esta deliberação foi aprovada por unanimidade, com votos de [nome], [nome], [nome], [nome], [nome], [nome].
 
 17 de Maio de 2000. - O Presidente, José Maria Gonçalves Pereira.

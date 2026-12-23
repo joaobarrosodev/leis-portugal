@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53499
 title: Autorização da CNPD n.º 3157/2013
 short_title: null
-summary: Augusto José do Carmo Ferreira — Estudo Observacional sobre a sazonalidade nos surtos de escleroso múltipla
+summary: '[nome] — Estudo Observacional sobre a sazonalidade nos surtos de escleroso múltipla'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Augusto José do Carmo Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ PrOC.N.3:219/2013/2 /
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON.° 31 5 712013 1. Do Pedido
-Augusto José do Caro Ferreira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a sazonalidade nos surtos de esclerose múltipla.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a sazonalidade nos surtos de esclerose múltipla.
 Serão incluídos no estudo trezentos indivíduos diagnosticados com esclerose múltipla surto-remissão, maiores de idade, com surtos entre 1 de janeiro de 2007 e 31 de dezembro de 2011, que recebam acompanhamento médico nos hospitais participantes.
 A participação no estudo consiste na consulta do processo clínico pelo médico do estudo e na sua comparação com dados meteorológicos (temperatura atmosférica, nível de humidade, índice UV e índice de ozono), facultados pelo Instituto Português de Meteorologia.
 O médico assistente solicitará consentimento informado, cuja declaração será conservada em local de acesso reservado nos Serviços de Neurologia do hospital onde cada doente é seguido.
@@ -105,7 +105,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Augusto José do Carmo Ferreira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a sazonalidade nos surtos de esclerose múltipla.
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (mês e ano de nascimento, sexo e distrito onde reside), mês e ano em que teve um agravamento da doença.
 Entidades a quem podem ser comunicados: Não há.

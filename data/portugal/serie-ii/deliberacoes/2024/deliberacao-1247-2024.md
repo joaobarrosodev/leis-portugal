@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ A necessidade de propiciar uma gestão mais célere e desburocratizada dos proce
 
 O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 4 de abril de 2024, delibera:
 
-1 - Delegar na Administradora do Instituto Politécnico de Leiria, Paula Marisa Lopes Gomes, com a faculdade de subdelegar, a competência para, no âmbito da gestão patrimonial, e em relação aos espaços e bens móveis do Instituto Politécnico de Leiria que não se encontrem afetos às escolas e unidades de investigação a estas associadas sem estatuto de unidade orgânica ou aos Serviços de Ação Social:
+1 - Delegar na Administradora do Instituto Politécnico de Leiria, [nome], com a faculdade de subdelegar, a competência para, no âmbito da gestão patrimonial, e em relação aos espaços e bens móveis do Instituto Politécnico de Leiria que não se encontrem afetos às escolas e unidades de investigação a estas associadas sem estatuto de unidade orgânica ou aos Serviços de Ação Social:
 
 a) Autorizar a cedência temporária de espaços a entidades terceiras para a realização de eventos ou outras iniciativas, mediante compensação financeira, nos termos da tabela aprovada;
 
@@ -140,7 +142,7 @@ h) Aceitar doações de bens móveis efetuadas ao Instituto Politécnico de Leir
 
 2 - Até ao 10.º dia do mês seguinte, será apresentada uma relação dos atos praticados ao abrigo da delegação de competência prevista no n.º 1, alíneas f).
 
-3 - Delegar no Diretor da Escola Superior de Educação e Ciências Sociais, Professor Pedro Gil Frade Morouço; no Diretor da Escola Superior de Tecnologia e Gestão, Professor Carlos Alexandre Bento Capela; no Diretor da Escola Superior de Artes e Design das Caldas da Rainha, Professor João Pedro Faustino dos Santos; no Diretor da Escola Superior de Turismo e Tecnologia do Mar, Professor Sérgio Miguel Franco Martins Leandro e no Diretor da Escola Superior de Saúde, Professor Rui Manuel da Fonseca Pinto, as competências para, na esfera das atividades da escola e unidades de investigação a esta associadas sem estatuto de unidade orgânica:
+3 - Delegar no Diretor da Escola Superior de Educação e Ciências Sociais, Professor [nome]; no Diretor da Escola Superior de Tecnologia e Gestão, Professor [nome]; no Diretor da Escola Superior de Artes e Design das Caldas da Rainha, Professor [nome]; no Diretor da Escola Superior de Turismo e Tecnologia do Mar, Professor [nome] e no Diretor da Escola Superior de Saúde, Professor [nome], as competências para, na esfera das atividades da escola e unidades de investigação a esta associadas sem estatuto de unidade orgânica:
 
 3.1 - No âmbito da gestão financeira:
 
@@ -182,7 +184,7 @@ i) Autorizar a saída de bens, equipamentos ou materiais, para utilização exte
 
 3.8 - Nas escolas com unidades de investigação associadas sem estatuto de unidade orgânica que possuam infraestruturas científicas autónomas, o limite máximo de horas definido no n.º 3.7. é de 360 horas, de forma a englobar igualmente as funções de gestão de infraestruturas científicas.
 
-4 - Considerando a previsão do n.º 2 do artigo 5.º e do n.º 1 do artigo 10.º do Regulamento do uso de veículos do Instituto Politécnico de Leiria, e a afetação de veículos, integrantes do Parque de Veículos do Estado, pelo Conselho de Gestão do Instituto Politécnico de Leiria, às escolas e Serviços de Ação Social, delegar no Diretor da Escola Superior de Tecnologia e Gestão, Professor Carlos Alexandre Bento Capela, a competência prevista no n.º 1 do artigo 10.º do Regulamento do uso de veículos do Instituto Politécnico de Leiria, no que se refere aos autocarros afetos à escola.
+4 - Considerando a previsão do n.º 2 do artigo 5.º e do n.º 1 do artigo 10.º do Regulamento do uso de veículos do Instituto Politécnico de Leiria, e a afetação de veículos, integrantes do Parque de Veículos do Estado, pelo Conselho de Gestão do Instituto Politécnico de Leiria, às escolas e Serviços de Ação Social, delegar no Diretor da Escola Superior de Tecnologia e Gestão, Professor [nome], a competência prevista no n.º 1 do artigo 10.º do Regulamento do uso de veículos do Instituto Politécnico de Leiria, no que se refere aos autocarros afetos à escola.
 
 5 - O exercício da competência prevista no número anterior fica dependente da aprovação, pelo Conselho de Gestão, das tabelas de valores a propor pelo Diretor da Escola Superior de Tecnologia e Gestão, ou, na ausência de tabela aprovada, de proposta específica de valor para a situação concreta.
 

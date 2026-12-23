@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 O Regulamento das Residências Universitárias dos Serviços de Ação Social da Universidade Nova de Lisboa (SASNOVA) foi aprovado em reunião de 27 de junho de 2016 pelo Conselho de Ação Social. A vigência, durante os últimos anos, do Regulamento das Residências, permitiu identificar alguns aspetos que necessitam de reajustamento, para uma resposta mais eficaz e mais justa, na concessão deste apoio aos estudantes.
 
-Ouvido o Conselho de Estudantes, o Reitor da UNL, Professor Doutor João Sàágua, revogou o Regulamento das Residências Universitárias dos Serviços de Ação Social da UNL, publicado no Diário da República, 2.ª série, n.º 237, de 13 de dezembro de 2016, [Despacho n.º 15051/2016](https://diariodarepublica.pt/dr/detalhe/despacho/15051-2016-105355588), e em Conselho de Ação Social, que preside, aprovou o presente regulamento, precedido de consulta pública, conforme artigo 101.º do CPA.
+Ouvido o Conselho de Estudantes, o Reitor da UNL, Professor Doutor [nome], revogou o Regulamento das Residências Universitárias dos Serviços de Ação Social da UNL, publicado no Diário da República, 2.ª série, n.º 237, de 13 de dezembro de 2016, [Despacho n.º 15051/2016](https://diariodarepublica.pt/dr/detalhe/despacho/15051-2016-105355588), e em Conselho de Ação Social, que preside, aprovou o presente regulamento, precedido de consulta pública, conforme artigo 101.º do CPA.
 
 30 de setembro de 2022. - A Administradora Executiva dos SASNOVA, Maria Paula Machado.
 
@@ -126,11 +128,11 @@ Residências
 
 1 - Os SASNOVA dispõem das seguintes residências:
 
-a) Residência Alfredo de Sousa, situada no Campus de Campolide, Lisboa, com 180 camas (em quartos individuais e duplos) e 4 apartamentos;
+a) Residência [nome], situada no Campus de Campolide, Lisboa, com 180 camas (em quartos individuais e duplos) e 4 apartamentos;
 
-b) Residência Fraústo da Silva, situada na Azinhaga do Castelo Picão, junto ao Campus da Caparica, com 210 camas (em quartos individuais e duplos) e 3 apartamentos;
+b) Residência [nome], situada na [nome], junto ao Campus da Caparica, com 210 camas (em quartos individuais e duplos) e 3 apartamentos;
 
-c) Residência do Lumiar, situada na Rua Rainha D. Luísa de Gusmão, n.º 3, no Lumiar, com 70 camas (em quartos individuais e duplos).
+c) Residência do Lumiar, situada na Rua [morada], no Lumiar, com 70 camas (em quartos individuais e duplos).
 
 2 - As Residências devem proporcionar aos estudantes residentes as condições de estudo e de bem-estar que favoreçam o sucesso escolar e a sua integração social.
 

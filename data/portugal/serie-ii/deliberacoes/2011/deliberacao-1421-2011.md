@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,19 +105,19 @@ Presidente: Reitor da Universidade Técnica de Lisboa
 
 Vogais:
 
-Luís Miguel Bernardo - Prof. Catedrático, Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto;
+[nome] - Prof. Catedrático, Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto;
 
-José Manuel Pereira Carmelo - Prof. Catedrático, Departamento de Física, Universidade do Minho;
+[nome] - Prof. Catedrático, Departamento de Física, Universidade do Minho;
 
-Margarida Telo da Gama- Prof. Catedrática, Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
+[nome]- Prof. Catedrática, Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
 
-Maria Margarida da Fonseca Beja Godinho - Prof. Catedrática, Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
+[nome] - Prof. Catedrática, Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
 
-Paulo Jorge Peixeiro de Freitas - Prof. Catedrático, Departamento de Física, Instituto Superior Técnico, Universidade Técnica de Lisboa;
+[nome] - Prof. Catedrático, Departamento de Física, Instituto Superior Técnico, Universidade Técnica de Lisboa;
 
-José Luís Rodrigues Júlio Martins - Prof. Catedrático, Departamento de Física, Instituto Superior Técnico, Universidade Técnica de Lisboa;
+[nome] - Prof. Catedrático, Departamento de Física, Instituto Superior Técnico, Universidade Técnica de Lisboa;
 
-Vítor João Rocha Vieira - Investigador Coordenador, Departamento de Física, Instituto Superior Técnico, Universidade Técnica de Lisboa.
+[nome] - Investigador Coordenador, Departamento de Física, Instituto Superior Técnico, Universidade Técnica de Lisboa.
 
 1 de Agosto de 2011. - O Presidente, Professor Doutor António Cruz Serra.
 

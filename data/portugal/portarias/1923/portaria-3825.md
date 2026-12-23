@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3825-1923-372010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3825-1923-372010
+  content_url: https://files.diariodarepublica.pt/1s/1923/11/25100/13791379.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:47:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 432bb7f770f3bbf514eb88442751dfeaf51f1c672418cedfcc8b1b883be0c349
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:47:08Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3825
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/25100/13791379.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/25100/13791379.pdf)
+
+Havendo muitos subscritores do empréstimo consolidado de 64/: por cento, 1923, ouro, que, não obstante as determinações da portaria n.º 3:735, de 24 de Agosto último, não efectuaram no prazo nela fixado o pagamento da 2.º prestação, considerada obrigatória pela portaria n.º 8:661, de 7 de Julho anterior;
+
+Considerando, por outro lado, que, segundo as condições do empréstimo, era permitido aos subscritores satisfazerem até 15 de Dezembro do corrente ano as prestações om dívida, com o direito aos cupões vencidos até essa data, exigindo-se-lhe apenas o pagamento do juro de 6!/s por cento ao ano, pela mora;
+
+Atendendo às razões formuladas pelos reclamantes : * Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, fixar um novo prazo, improrrogável, que findará em 15 de Dezembro próximo, dentro do qual será aceito pelas repartições competentes o pagamento da 2.º prestação e das restantes em dívida, ficando 2 Junta do Crédito Público antorizada a pagar os juros do terceiro e quarto trimestres a todos aqueles que tenham liberado ou venham à liberar, até a referida data, os títulos que subscreveram.
+
+Paços do Govêrno da República, 26 de Novembro de 1923. — O Ministro das Finanças, Francisco .Pinto da Cunha Leal.
+
+[o dO So a dr O A o O O O OO O
+
+MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1203/2023
 
-Na sequência do Procedimento de recrutamento - manifestação de interesse individual para nomeação de responsável da Unidade de Ensino, aberto pelo [Aviso n.º 13301/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13301-2023-215461175), publicado no Diário da República, 2.ª série, n.º 133, de 11 de julho e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 9 de novembro de 2023, é nomeado Responsável da Unidade de Ensino, o candidato selecionado, Dr. Pedro Miguel Marques Teixeira, em regime de contrato de trabalho em comissão de serviço, pelo período de 3 (três) anos, renovável por iguais períodos de tempo, com efeitos a 19 de outubro de 2023.
+Na sequência do Procedimento de recrutamento - manifestação de interesse individual para nomeação de responsável da Unidade de Ensino, aberto pelo [Aviso n.º 13301/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13301-2023-215461175), publicado no Diário da República, 2.ª série, n.º 133, de 11 de julho e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 9 de novembro de 2023, é nomeado Responsável da Unidade de Ensino, o candidato selecionado, Dr. [nome], em regime de contrato de trabalho em comissão de serviço, pelo período de 3 (três) anos, renovável por iguais períodos de tempo, com efeitos a 19 de outubro de 2023.
 
 13 de novembro de 2023. - A Diretora do Serviço de Recursos Humanos, Dr.ª Isabel Lobão.
 

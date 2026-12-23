@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1756/2003
 
-Deliberação n.º 1756/2003. - Delegação de competências. - 1 - Ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo delega, com poderes de subdelegação, na sua vogal, licenciada Ana Maria Fernandes Miró da Costa Rodrigues, a competência para, no âmbito do Departamento Administrativo, Financeiro e Patrimonial dos Serviços Regionais de Planeamento e Fiscalização de Lisboa e Vale do Tejo, coordenar as respectivas áreas de actuação, nessa medida superintendendo, despachando e decidindo todos os processos e assuntos relativos às atribuições versadas no artigo 49.º da [Portaria n.º 543-A/2001](https://diariodarepublica.pt/dr/detalhe/portaria/543-a-2001-458815), de 30 de Maio, dirigindo os respectivos serviços e emitindo as instruções que julgar por necessárias e convenientes para a boa prossecução dessas atribuições.
+Deliberação n.º 1756/2003. - Delegação de competências. - 1 - Ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo delega, com poderes de subdelegação, na sua vogal, licenciada [nome], a competência para, no âmbito do Departamento Administrativo, Financeiro e Patrimonial dos Serviços Regionais de Planeamento e Fiscalização de Lisboa e Vale do Tejo, coordenar as respectivas áreas de actuação, nessa medida superintendendo, despachando e decidindo todos os processos e assuntos relativos às atribuições versadas no artigo 49.º da [Portaria n.º 543-A/2001](https://diariodarepublica.pt/dr/detalhe/portaria/543-a-2001-458815), de 30 de Maio, dirigindo os respectivos serviços e emitindo as instruções que julgar por necessárias e convenientes para a boa prossecução dessas atribuições.
 
 2 - Nos termos do n.º 1 do artigo 137.º do Código do Procedimento Administrativo, ficam ratificados todos os actos praticados pela referida dirigente no âmbito material e geográfico da presente deliberação desde o dia 31 de Julho do ano transacto.
 

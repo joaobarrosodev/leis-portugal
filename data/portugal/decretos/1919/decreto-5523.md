@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5523-1919-203845
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5523-1919-203845
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09600/07570757.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:53:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 315b9ea21594937988a7b70a434bfcc6d9d26db81fb54ea4a3b0b2aa9ab99c5f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:53:46Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5523
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09600/07570757.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09600/07570757.pdf)
+
+Tendo a Junta Administrativa da Universidade do
+
+Pôrto pedido - autorização para o levantamento de um
+
+TO O END AE A DDS APPO TA PANDA AN Ma
+
+757 empréstimo na Caixa Geral de Depósitos, destinado à construção de edifício próprio, instalação do museu e laboratório de zoologia;
+
+«Atendendo a que a Universidade do Porto pode, sem prejuízo das despesas ordinárias do ensino, satisfazer 08 encargos correspondentes a êsse empréstimo;
+
+Considerando que há grande vantagem para o ensino em que no edifício a construir se instalem com a possivel brevidade os serviços a que é destinado;
+
+Tendo em vista o disposto no artigo 49.º do decreto n.º 4:554, do 6 de Julho de 1918;
+
+Usando da faculdade que me confere o n.º 8.º do artigo 47.º da Constituição Política da República Portaguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 2.º 1 antorizada a Universidade do Pórto à levantar da Caixa Geral de Depósitos um empréstimo até a quantia de 25.000$, para a construção de edifício próprio, instalação do museu, aulas é laboratório de zoologia da Facaldade de Sciências da mesma Universidade.
+
+Art. 2.º O juro do empréstimo não poderá ser superior a 54/ por cento e o capital será amortizado dentro do prazo máximo de vinte é cinco anos.
+
+Art. 3.º Os encargos do juro é amortização serão pagos pelo produto das propinas de inscrição de todas as Faculdades da mesma Universidade, que para êsse fim concorrerão com a percentagem proporcional aos seus respectivos rendimentos.
+
+Art. 4.º Para maior garantia do empréstimo será consignada da dotação do Estado à Universidade, estabelecida no Orçamento.do Estado, a quantia que fôr necessária para Os referidos encargos de juro e amortização.
+
+Art. 5.º Íiste empréstimo será aplicado exelusivamente à construção de edifício próprio, instalação do maseu, aulas e laboratório de zoologia da Faculdade de Sciências da Universidade do Porto.
+
+O Ministro da Instráção Pública assim o tenha entendido e faça executar. Paços do Govêrno da: República, 8 de Maio de 1919. — JoÃo no CANTO E Casrro SrLVA AxtuxEs — Domingos Leite Pereira-— Antônio Joaquim Granjo — Amilcar da Silva Ramada Curto — António Meria Baptista — Vitor José de Deus de Macedo Pinto — Xovier da Silva Júnior — Júlio do Patrocínio Martins — João Lopes Soures — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luís de Brito Guimardies.
+
+Por ter saído com inexactidões no decreto n.º 5:855, de 27 de Março de 1919, o regulamento da Faculdade de Medicina da Universidade de Lisboa, publicado no Diário do Govêrno n.º 67,1.º série, de 2 de Abril último, se faz a seguinte rectificação:
+
+No artigo 226.º, em vez de: «Idem do semestre de inverno, 15%», deve ler-se: «Idem do semestre de inverno, 10».
+
+Em vez de: «segundo semestre de inverno», deve ler-se: «segundo trimestre de inverno».
+
+Direcção Geral do Ensino Superior, 6 de Maio de 1919.— 0 Director Geral, J. M. de Queiroz Veloso.

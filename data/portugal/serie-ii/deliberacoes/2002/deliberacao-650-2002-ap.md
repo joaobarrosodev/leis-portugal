@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,130 +90,130 @@ Ratificadas as renovações dos contratos de trabalho a termo certo pelo períod
 
 Centro de Saúde de Baião:
 
-Elisa Cláudia Nogueira Leite - início em 7 de Novembro de 2001.
+[nome] - início em 7 de Novembro de 2001.
 
-Inês Gonçalves Esteves - início em 7 de Novembro de 2001.
+[nome] - início em 7 de Novembro de 2001.
 
-Sandra Maria Pereira Baptista - início em 7 de Novembro de 2001.
+[nome] - início em 7 de Novembro de 2001.
 
 Centro de Saúde da Batalha:
 
-Carla Alexandra Loureiro Gonçalo - início em 9 de Novembro de 2001.
+[nome] - início em 9 de Novembro de 2001.
 
-Cristina Fátima Magalhães Sousa - início em 14 de Novembro de 2001.
+[nome] - início em 14 de Novembro de 2001.
 
-Laureana Artur Fortuna - início em 9 de Novembro de 2001.
+[nome] - início em 9 de Novembro de 2001.
 
-Nuno Edgar Carones Esteves - início em 9 de Novembro de 2001.
+[nome] - início em 9 de Novembro de 2001.
 
 Centro de Saúde de Felgueiras:
 
-Natércia Inês Ferreira Castro - início em 7 de Novembro de 2001.
+[nome] - início em 7 de Novembro de 2001.
 
-Pedro Nuno Cruz Coelho Silva - início em 7 de Novembro de 2001.
+[nome] - início em 7 de Novembro de 2001.
 
-Sandra Maria Pinheiro Silva - início em 7 de Novembro de 2001.
+[nome] - início em 7 de Novembro de 2001.
 
 Centro de Saúde de Foz do Douro:
 
-Cristina Susana Alves Silva - início em 8 de Novembro de 2001.
+[nome] - início em 8 de Novembro de 2001.
 
-Paula Cristina Martins Meireles - início em 9 de Novembro de 2001.
+[nome] - início em 9 de Novembro de 2001.
 
-Zita Patrícia Bastos Silva - início em 8 de Novembro de 2001.
+[nome] - início em 8 de Novembro de 2001.
 
 Centro de Saúde de Lousada:
 
-Ana Marcela Coelho Ferreira Oliveira - início em 7 de Novembro de 2001.
+[nome] - início em 7 de Novembro de 2001.
 
-Joaquim Barros Brasileiro - início em 2 de Novembro de 2001.
+[nome] - início em 2 de Novembro de 2001.
 
-Sofia Maria Ferreira Sousa - início em 13 de Novembro de 2001.
+[nome] - início em 13 de Novembro de 2001.
 
-Susana Maria Nascimento Monteiro - início em 13 de Novembro de 2001.
+[nome] - início em 13 de Novembro de 2001.
 
 Centro de Saúde da Maia:
 
-Ana Patrícia Teles Carmo - início em 6 de Novembro de 2001.
+[nome] - início em 6 de Novembro de 2001.
 
-Lia Raquel Fernandes Domingues - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
-Marlene Cristina Pereira Marques - início em 9 de Novembro de 2001.
+[nome] - início em 9 de Novembro de 2001.
 
-Vera Mónica Azevedo Alagoa - início em 9 de Novembro de 2001.
+[nome] - início em 9 de Novembro de 2001.
 
 Centro de Saúde do Marco de Canaveses:
 
-Albino Elídio Ferreira Bastos - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
-Maria Teresa Ferreira Moreira - início em 8 de Novembro de 2001.
+[nome] - início em 8 de Novembro de 2001.
 
-Odile Silva Moreira - início em 9 de Novembro de 2001.
+[nome] - início em 9 de Novembro de 2001.
 
-Vera Mónica Sousa Teixeira - início em 9 de Novembro de 2001.
+[nome] - início em 9 de Novembro de 2001.
 
 Centro de Saúde de Paredes:
 
-Cármen Verónica Botelho Costa - início em 14 de Novembro de 2001.
+[nome] - início em 14 de Novembro de 2001.
 
 Centro de Saúde de Oliveira do Douro:
 
-Ana Luísa Oliveira Rodrigues Bezerra - início em 20 de Novembro de 2001.
+[nome] - início em 20 de Novembro de 2001.
 
 Centro de Saúde de Paços de Ferreira:
 
-Ana Margarida Fernandes Pires - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
 Centro de Saúde de Paranhos:
 
-Dulce Manuela Pires Nogueira - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
-Joana Maria Santos Oliveira - início em 6 de Novembro de 2001.
+[nome] - início em 6 de Novembro de 2001.
 
-Maria Fátima Barros Gonçalves - início em 6 de Novembro de 2001.
+[nome] - início em 6 de Novembro de 2001.
 
-Mariquinhas António Domingos - início em 8 de Novembro de 2001.
+[nome] - início em 8 de Novembro de 2001.
 
 Centro de Saúde de Penafiel:
 
-Ana Paula Carneiro Pinto - início em 6 de Novembro de 2001.
+[nome] - início em 6 de Novembro de 2001.
 
 Centro de Saúde de Póvoa de Varzim:
 
-Marco Manuel Lemos Ferreira - início em 7 de Novembro de 2001.
+[nome] - início em 7 de Novembro de 2001.
 
-Marta Maria Dias Costa - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
-Rita Susana Novais Torres - início em 7 de Novembro de 2001.
+[nome] - início em 7 de Novembro de 2001.
 
 Centro de Saúde de Rebordosa:
 
-Ondina Maria Ferreira Pinto - início em 6 de Novembro de 2001.
+[nome] - início em 6 de Novembro de 2001.
 
 Centro de Saúde de Rio Tinto:
 
-Isabel Filipa Fernandes Moreira - início em 20 de Novembro de 2001.
+[nome] - início em 20 de Novembro de 2001.
 
-Marta Teresa Gonçalves Sousa - início em 6 de Novembro de 2001.
+[nome] - início em 6 de Novembro de 2001.
 
-Patrícia Alexandra Santos Rocha - início em 6 de Novembro de 2001.
+[nome] - início em 6 de Novembro de 2001.
 
-Sílvia Maria Dinis Barbosa - início em 8 de Novembro de 2001.
+[nome] - início em 8 de Novembro de 2001.
 
 Centro de Saúde da Trofa:
 
-José Alberto Ribeiro Santos - início em 6 de Novembro de 2001.
+[nome] - início em 6 de Novembro de 2001.
 
-Sara Mónica Costa Vasconcelos - início em 6 de Novembro de 2001.
+[nome] - início em 6 de Novembro de 2001.
 
 Centro de Saúde de Valongo:
 
-Pedro Miguel Ferreira Vale - início em 14 de Novembro de 2001.
+[nome] - início em 14 de Novembro de 2001.
 
 Centro de Saúde de Vila do Conde:
 
-Catarina Isabel Faustino Figueiredo - início em 13 de Novembro de 2001.
+[nome] - início em 13 de Novembro de 2001.
 
-Joana Alexandra Fernandes dos Santos Lareira - início em 13 de Novembro de 2001.
+[nome] - início em 13 de Novembro de 2001.
 
 9 de Fevereiro de 2002. - Pelo Coordenador da Sub-Região, o Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

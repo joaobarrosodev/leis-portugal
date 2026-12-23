@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:146238458:por
 title: Regulamento n.º 918/2020
 short_title: null
-summary: Prémio Literário João Augusto d'Ornelas
+summary: Prémio Literário [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,29 +98,29 @@ validation:
 
 # Regulamento n.º 918/2020
 
-Regulamento - Prémio Literário João Augusto d'Ornelas
+Regulamento - Prémio Literário [nome]
 
-Leonel Calisto Correia da Silva, Vereador com o Pelouro do Ambiente e Cultura, da Câmara Municipal de Câmara de Lobos, torna público que, a Assembleia Municipal, em sessão ordinária realizada em 29 de setembro de 2020, ao abrigo do artigo 241.º, da Constituição da República Portuguesa, e no uso da competência conferida pela alínea g), do n.º 1, do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na atual redação, aprovou o Regulamento - Prémio Literário João Augusto d'Ornelas, cujo projeto e proposta, foram aprovados pela Câmara Municipal, em reuniões realizadas em 23 de julho e 17 de setembro de 2020, respetivamente.
+Leonel Calisto Correia da Silva, Vereador com o Pelouro do Ambiente e Cultura, da Câmara Municipal de Câmara de Lobos, torna público que, a Assembleia Municipal, em sessão ordinária realizada em 29 de setembro de 2020, ao abrigo do artigo 241.º, da Constituição da República Portuguesa, e no uso da competência conferida pela alínea g), do n.º 1, do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na atual redação, aprovou o Regulamento - Prémio Literário [nome], cujo projeto e proposta, foram aprovados pela Câmara Municipal, em reuniões realizadas em 23 de julho e 17 de setembro de 2020, respetivamente.
 
 Nos termos do artigo 139.º, do Código do Procedimento Administrativo, publica-se o referido regulamento, cujo teor é o seguinte:
 
-Prémio Literário João Augusto d'Ornelas
+Prémio Literário [nome]
 
 Preâmbulo
 
-João Augusto d'Ornelas, nasceu no Estreito de Câmara de Lobos, a 24 de agosto de 1833, tendo falecido no Funchal a 11 de julho de 1886. Frequentou aulas no liceu do Funchal. Quando estava em pleno vigor e em grande laboração intelectual foi atacado por uma paralisia que o forçou a passar a maior parte da vida numa cadeira. Tornou-se sócio fundador da Associação de Beneficência do Funchal e apoiava, através do seu jornal, várias instituições de beneficência, como o Asilo da Mendicidade e Órfãos, a cuja comissão administrativa pertenceu. Foi procurador à Junta Geral do Distrito; vogal da comissão administrativa do Asilo da Mendicidade, cargo que exerceu muito provavelmente desde 1868; foi um dos sócios fundadores do Grémio Literário e Recreativo dos Artistas Funchalenses, cuja presidência da Assembleia Geral viria a ocupar; sócio correspondente do Gabinete de Literatura de Pernambuco; e sócio fundador da Associação dos Jornalistas e Escritores Portugueses.
+[nome], nasceu no Estreito de Câmara de Lobos, a 24 de agosto de 1833, tendo falecido no Funchal a 11 de julho de 1886. Frequentou aulas no liceu do Funchal. Quando estava em pleno vigor e em grande laboração intelectual foi atacado por uma paralisia que o forçou a passar a maior parte da vida numa cadeira. Tornou-se sócio fundador da Associação de Beneficência do Funchal e apoiava, através do seu jornal, várias instituições de beneficência, como o Asilo da [nome], a cuja comissão administrativa pertenceu. Foi procurador à Junta Geral do Distrito; vogal da comissão administrativa do Asilo da Mendicidade, cargo que exerceu muito provavelmente desde 1868; foi um dos sócios fundadores do Grémio Literário e Recreativo dos Artistas Funchalenses, cuja presidência da Assembleia Geral viria a ocupar; sócio correspondente do Gabinete de Literatura de Pernambuco; e sócio fundador da Associação dos Jornalistas e Escritores Portugueses.
 
 Começou a sua atividade profissional como aprendiz de tipógrafo no jornal O Arquivista e n'A Ordem, e foi redator do jornal O Direito. Mais tarde, foi correspondente do Jornal do Comércio, de Lisboa, e do Comércio do Porto.
 
 Começou a publicar em jornais literários, tendo alcançado notoriedade com inúmeros folhetins divulgados na imprensa, com romances editados sob o signo do Romantismo. Além de ter escrito alguma poesia, destacou-se nas letras madeirenses com a publicação de vários romances e novelas, sendo "A Mão de Sangue" a sua obra mais conhecida, prefaciada por Camilo Castelo Branco.
 
-Assim, inspirado na ilustre figura de João Augusto d'Ornelas e como forma de o homenagear, a Câmara Municipal de Câmara de Lobos instituiu o Prémio Literário João Augusto d'Ornelas e com vista à sua regulação procedeu-se à elaboração das presentes normas, nos termos abaixo descritos.
+Assim, inspirado na ilustre figura de [nome] e como forma de o homenagear, a Câmara Municipal de Câmara de Lobos instituiu o Prémio Literário [nome] e com vista à sua regulação procedeu-se à elaboração das presentes normas, nos termos abaixo descritos.
 
 ###### Artigo 1.º — Objeto e finalidade
 
-1 - A Câmara Municipal de Câmara de Lobos, doravante designada por CMCL, institui o concurso denominado Prémio Literário "João Augusto d'Ornelas", que deverá ocorrer anualmente, prestando homenagem à memória do prestigiado escritor câmara-lobense do século XIX.
+1 - A Câmara Municipal de Câmara de Lobos, doravante designada por CMCL, institui o concurso denominado Prémio Literário "[nome]", que deverá ocorrer anualmente, prestando homenagem à memória do prestigiado escritor câmara-lobense do século XIX.
 
-2 - As presentes normas disciplinam a organização e funcionamento da 1.ª edição do Prémio Literário João Augusto d'Ornelas, doravante designado por Prémio.
+2 - As presentes normas disciplinam a organização e funcionamento da 1.ª edição do Prémio Literário [nome], doravante designado por Prémio.
 
 3 - O Prémio tem como objetivo fomentar o gosto pela leitura e pela escrita; defender e valorizar a língua portuguesa; promover e incentivar a criação literária.
 
@@ -142,7 +144,7 @@ Assim, inspirado na ilustre figura de João Augusto d'Ornelas e como forma de o 
 
 ###### Artigo 4.º — Formalização de candidaturas
 
-1 - Os trabalhos concorrentes, constituído por três exemplares, deverão ser entregues dentro de um envelope fechado, identificado no exterior por pseudónimo e o nome do concurso, Prémio Literário João Augusto d'Ornelas. No interior deste envelope deve ser colocado um segundo envelope selado, identificado por pseudónimo, contendo no interior a ficha de inscrição constante no anexo ao presente regulamento.
+1 - Os trabalhos concorrentes, constituído por três exemplares, deverão ser entregues dentro de um envelope fechado, identificado no exterior por pseudónimo e o nome do concurso, Prémio Literário [nome]. No interior deste envelope deve ser colocado um segundo envelope selado, identificado por pseudónimo, contendo no interior a ficha de inscrição constante no anexo ao presente regulamento.
 
 2 - Os trabalhos literários deverão ser entregues no seguinte endereço: Câmara Municipal de Câmara de Lobos, Praça da Autonomia; 9304-001 Câmara de Lobos.
 
@@ -206,7 +208,7 @@ Assim, inspirado na ilustre figura de João Augusto d'Ornelas e como forma de o 
 
 1 - A atribuição do Prémio, pressupõe a edição da obra, através de um contrato de edição estabelecido de acordo com o Código do Direito de Autor e dos Direitos Conexos.
 
-2 - A edição da obra galardoada deve referenciar, em local devidamente destacado, a menção do Prémio Literário João Augusto d'Ornelas, o respetivo ano e o logótipo da Câmara Municipal de Câmara de Lobos.
+2 - A edição da obra galardoada deve referenciar, em local devidamente destacado, a menção do Prémio Literário [nome], o respetivo ano e o logótipo da Câmara Municipal de Câmara de Lobos.
 
 ###### Artigo 10.º — Prémio
 
@@ -252,7 +254,7 @@ A candidatura ao Prémio, implica o conhecimento e a aceitação integral do pre
 
 As presentes normas entram em vigor no dia seguinte ao da sua publicação pelos meios tidos por convenientes e adequados pela CMCL.
 
-Prémio Literário João Augusto d'Ornelas
+Prémio Literário [nome]
 
 ## ANEXO — Ficha de Inscrição
 
@@ -268,7 +270,7 @@ Email
 
 Telemóvel
 
-[ ] "Declaro ao abrigo do Regulamento Geral sobre a Proteção de Dados, que dou o meu consentimento de forma livre, específica e informada, para a recolha e tratamento dos meus dados pessoais por parte da Câmara Municipal de Câmara de Lobos, abrangendo todas as atividades de tratamento realizadas com a finalidade de participar no Prémio Literário João Augusto d'Ornelas e que enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo e sem prejuízo da necessidade desses dados se manterem arquivados, sempre que se justifique, pelo período legal adequado às razões que o determinem."
+[ ] "Declaro ao abrigo do Regulamento Geral sobre a Proteção de Dados, que dou o meu consentimento de forma livre, específica e informada, para a recolha e tratamento dos meus dados pessoais por parte da Câmara Municipal de Câmara de Lobos, abrangendo todas as atividades de tratamento realizadas com a finalidade de participar no Prémio Literário [nome] e que enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo e sem prejuízo da necessidade desses dados se manterem arquivados, sempre que se justifique, pelo período legal adequado às razões que o determinem."
 
 Data assinatura
 

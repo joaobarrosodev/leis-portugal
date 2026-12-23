@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ QUADRO N.º 4
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/02/023000000/0539305395.pdf)
 
-Deferida a autorização de funcionamento pelo Ministro da Ciência, Tecnologia e Ensino Superior, José Mariano Gago, em 22 de Maio de 2009.
+Deferida a autorização de funcionamento pelo Ministro da Ciência, Tecnologia e Ensino Superior, [nome], em 22 de Maio de 2009.
 
 22 de Maio de 2009. - A Presidente/Entidade Instituidora, Maria Dulce de Noronha Abreu e Sousa.
 

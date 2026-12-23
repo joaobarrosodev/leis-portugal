@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 730/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 22 de Março de 2002:
 
-Laura Pires dos Santos, assistente administrativa, escalão 3, índice 215, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação de Aveiro - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativa principal, escalão 2, índice 225, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa, escalão 3, índice 215, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação de Aveiro - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativa principal, escalão 2, índice 225, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Maria Arménia de Oliveira Lopes, Celeste Maria Brás Fernandes Costa e Vítor Manuel de Matos Paulino, assistentes administrativos, escalão 6, índice 240, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação de Aveiro - nomeados, na sequência de concurso de provimento, para o quadro de pessoal, na categoria de assistente administrativo principal, escalão 5, índice 260, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar.
+[nome], [nome], assistentes administrativos, escalão 6, índice 240, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação de Aveiro - nomeados, na sequência de concurso de provimento, para o quadro de pessoal, na categoria de assistente administrativo principal, escalão 5, índice 260, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar.
 
-João Manuel Assunção Palma e Manuel Monteiro Rodrigues Paula, assistentes administrativos, escalão 4, índice 225, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação de Aveiro - nomeados, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativo principal, escalão 3, índice 235, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar.
+[nome], assistentes administrativos, escalão 4, índice 225, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação de Aveiro - nomeados, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativo principal, escalão 3, índice 235, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar.
 
-Maria Preciosa Domingues Alcatrão, assistente administrativa, escalão 2, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação de Aveiro - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativa principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa, escalão 2, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação de Aveiro - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativa principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Maria Teresa da Costa Pinto de Bastos Ferreira, assistente administrativa, escalão 2, índice 202, do quadro de pessoal do Ministério da Educação, Escola Secundária de Albergaria-a-Velha - nomeada, na sequência de concurso de provimento, no quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação de Aveiro, na categoria de assistente administrativa principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa, escalão 2, índice 202, do quadro de pessoal do Ministério da Educação, Escola Secundária de Albergaria-a-Velha - nomeada, na sequência de concurso de provimento, no quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, delegação de Aveiro, na categoria de assistente administrativa principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

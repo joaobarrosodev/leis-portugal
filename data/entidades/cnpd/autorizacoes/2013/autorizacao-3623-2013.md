@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53970
 title: Autorização da CNPD n.º 3623/2013
 short_title: null
-summary: DIAMANTINO FERNANDES FERREIRA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: DIAMANTINO FERNANDES FERREIRA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 4898/ 2013
 AUTORIZAÇÃO N.º 3623/ 2013
-DIAMANTINO FERNANDES FERREIRA, proprietária de posto de abastecimento de combustíveis
-POSTO ABASTECIMENTO DE DIAMANTINO F.FERREIRA, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar na instalação com o endereço RUA CENTRAL Nº4526 CHÃ 2420-202 COLMEIAS
+[nome], proprietária de posto de abastecimento de combustíveis
+POSTO ABASTECIMENTO DE [nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar na instalação com o endereço [morada]
 O sistema é composto por 12 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Área comercial da loja/ Parque de estacionamento/
 Armazéns/ Cofre/ Zonas internas de circulação/ Ilhas de abastecimento/
@@ -96,12 +96,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável DIAMANTINO FERNANDES FERREIRA
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto: RUA CENTRAL Nº4526 CHÃ 2420-202
-COLMEIAS
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

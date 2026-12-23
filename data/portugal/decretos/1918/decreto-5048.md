@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5048-1918-183193
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5048-1918-183193
+  content_url: https://files.diariodarepublica.pt/1s/1918/12/26900/21592159.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4126da75520ac4d074300e2466050fd38f0136fe452b4a7373cecf9f340fbc57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:29Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5048
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/26900/21592159.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/26900/21592159.pdf)
+
+Tornando-so necessária a quantia de 4.053$84 para integral pagamento do custo de quatro caíquos de pesca mandados coustruir no Algarve em substituição dos quo foram afundados em frente da barra de Lisboa (Cabo Raso), em 17 de Março de 191%, por um submarino inimigo, os quais eram propriedade de pescadores pobres, e não podendo os referidos cuíques ser entregues sem que o citado pagamento se realize;
+
+Usando das autorizações parlamentares concedidas ao Governo pelas leis n.º 373, de 2 de Setembro de 1915, e n.º 491, de 12 de Março de 1916:
+
+Em nome da Nação, o Govêrno da Ropública Portuguesa decreta, e eu promulgo, para valer como lei, o soguinte:
+
+Artigo 1.º Té aberto na Secretaria de Estado das Fi-Uanças a favor da Secretaria de Estado da Marinha um mento do custo de quatro caíques mandados construir no Algarve, para substituírem os que foram afundados por um submarino inimigo em frente da barra de Lisboa (Cabo Raso), em 17 de Março de 1917.
+
+Art. 2.º A reforida importância constituirá o capítulo 6.º da «Despesa extraordinária» do orçamento em vigor da Secretaria de Estado da Marinha, sob a rubrica «Diferença do custo de quatro caíques de pesca».
+
+Art. 3.º Fica revogada a logislação em contrário. Detormina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com, fôrça de lei pertencer, o cumpram e façam cumprir 6 guardar tam inteiramente como nelo se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 28 de Novembro de 1918. — Sipónio Pars— António Bernardino Ferreira — Jorge Couceiro da Costa — João Tamagnini de Sousa Barbosa — Álvaro César de Mendonça— João do Cunto e Castro Silva «Intunes — António Cuetano de Abreu Freire Egas Moniz — João Alberto Pereira de Azevedo Neves — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhães — Ilenrique Forbes de Bessa — Eduardo Fernandes de Oliveira — José João Pinto da Cruz Azeredo.

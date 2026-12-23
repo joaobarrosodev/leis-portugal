@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,10 +87,10 @@ validation:
 
 Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 10 de Julho de 2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial a seguir mencionados:
 
-ASP RC NIM 18968097, Mário João Pinheiro Marques Mendanha, RI10.
+ASP RC NIM [número], [nome], RI10.
 
-ASP RC NIM 01052298, Marco Filipe de Almeida Rodrigues, RA5.
+ASP RC NIM [número], [nome], RA5.
 
-ASP RC NIM 07592798, Marisa Isabel Jacinto Bento, BrigMec/GAC.
+ASP RC NIM [número], [nome], BrigMec/GAC.
 
-30 de Agosto de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+30 de Agosto de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

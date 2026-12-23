@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,18 +150,18 @@ g) Trabalhos de investigação realizados - os elementos fornecidos deverão per
 
 11 - O júri terá a seguinte composição:
 
-Presidente - Prof. Doutor José Casanova Tavares Travassos, professor-coordenador da Escola Superior de Educação integrada no Instituto Politécnico de Portalegre.
+Presidente - Prof. [nome], professor-coordenador da Escola Superior de Educação integrada no Instituto Politécnico de Portalegre.
 
 Vogais efectivos:
 
-Prof. Doutor Carlos Manuel Branco Nogueira Fragateiro, professor auxiliar da Universidade de Aveiro.
+Prof. [nome], professor auxiliar da Universidade de Aveiro.
 
-Prof.ª Doutora Elizabete Alexandra Pinheiro Monteiro, professora auxiliar da Universidade Técnica de Lisboa.
+Prof.ª [nome], professora auxiliar da Universidade Técnica de Lisboa.
 
-Prof.ª Doutora Maria Eugénia Miranda Afonso Vasques, professora-coordenadora do Instituto Politécnico de Lisboa.
+Prof.ª [nome], professora-coordenadora do Instituto Politécnico de Lisboa.
 
-Prof.ª Doutora Maria da Graça Parente Figueiredo da Mota, professora-coordenadora do Instituto Politécnico do Porto.
+Prof.ª [nome], professora-coordenadora do Instituto Politécnico do Porto.
 
-Prof.ª Doutora Vanda Campos Henriques Ribeiro da Silva, professora-coordenadora do Instituto Politécnico de Lisboa.
+Prof.ª [nome], professora-coordenadora do Instituto Politécnico de Lisboa.
 
 10 de Dezembro de 2003. - O Presidente, Nuno Manuel Grilo de Oliveira.

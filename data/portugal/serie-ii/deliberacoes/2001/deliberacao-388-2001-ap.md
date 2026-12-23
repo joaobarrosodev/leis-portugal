@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 388/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 18 de Janeiro de 2001:
 
-Maria Margarida de Pina Albuquerque, enfermeira graduada, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, enfermeira especialista, área de enfermagem de saúde infantil e pediátrica, do quadro deste Hospital, por urgente conveniência de serviço, com início de funções a 19 de Janeiro de 2001, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeira graduada, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, enfermeira especialista, área de enfermagem de saúde infantil e pediátrica, do quadro deste Hospital, por urgente conveniência de serviço, com início de funções a 19 de Janeiro de 2001, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
 
 22 de Janeiro de 2001. - O Chefe de Repartição, António Martins da Silva.

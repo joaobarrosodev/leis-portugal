@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1678/2006
 
-Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 16 de Novembro de 2006 foi o Dr. António Figueira Mendes nomeado definitivamente chefe de serviço de pediatria, a que corresponde o escalão 2, índice 185, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, no regime de exclusividade (quarenta e duas horas semanais).
+Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 16 de Novembro de 2006 foi o Dr. [nome] nomeado definitivamente chefe de serviço de pediatria, a que corresponde o escalão 2, índice 185, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, no regime de exclusividade (quarenta e duas horas semanais).
 
 17 de Novembro de 2006. - A Vogal Executiva do Conselho de Administração, Maria Manuela dos Santos Bandarra Veiga.

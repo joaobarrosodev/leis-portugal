@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Nos termos do n.º 2 do artigo 9.º do Regulamento da Publicação de Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 29 de Julho, e alterado pelo despacho normativo n.º 13/2009, de 1 de Abril, declara-se que o despacho n.º 3601/2011, publicado no Diário da República, 2.ª série, n.º 38, de 23 de Fevereiro de 2011, saiu com a seguinte inexactidão que, mediante declaração da entidade emitente, assim se rectifica:
 
-No n.º 1 onde se lê «É nomeada para exercer, em comissão de serviço, o cargo de vice-presidente da Autoridade Florestal Nacional, do Ministério Agricultura, do Desenvolvimento Rural e das Pescas, a licenciada Maria Cândida Pereira.» deve ler-se «É nomeada para exercer, em comissão de serviço, o cargo de vice-presidente da Autoridade Florestal Nacional, do Ministério Agricultura, do Desenvolvimento Rural e das Pescas, a licenciada Maria Cândida Pereira, e autorizo a opção pelo vencimento base da categoria de origem nos termos dos n.os 3 e 5 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, e [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril.»
+No n.º 1 onde se lê «É nomeada para exercer, em comissão de serviço, o cargo de vice-presidente da Autoridade Florestal Nacional, do Ministério Agricultura, do Desenvolvimento Rural e das Pescas, a licenciada [nome].» deve ler-se «É nomeada para exercer, em comissão de serviço, o cargo de vice-presidente da Autoridade Florestal Nacional, do Ministério Agricultura, do Desenvolvimento Rural e das Pescas, a licenciada [nome], e autorizo a opção pelo vencimento base da categoria de origem nos termos dos n.os 3 e 5 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, e [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril.»
 
 19 de Abril de 2011. - O Secretário de Estado das Florestas e Desenvolvimento Rural, Rui Pedro de Sousa Barreiro.
 

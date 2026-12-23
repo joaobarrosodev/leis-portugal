@@ -142,7 +142,7 @@ Presidência do Conselho de Ministros, 21 de maio de 2026. - O Primeiro-Ministro
 
 Nota curricular
 
-Mónica Angélica de Oliveira Costa Mimoso de Morais, nascida a 16 de agosto de 1971, casada, mãe de três filhos, natural de São João da Madeira, distrito de Aveiro, residente em Ponte de Lima desde 1995.
+Mónica Angélica de Oliveira Costa Mimoso de Morais, nascida a [data], casada, mãe de três filhos, natural de São João da Madeira, distrito de Aveiro, residente em Ponte de Lima desde 1995.
 
 Em 1993 concluiu o Curso de Bacharelato em Enfermagem, na Escola Superior de Enfermagem da Imaculada Conceição, Porto, exercendo a sua atividade na Casa de Saúde da Boavista 1995. Em dezembro desse ano iniciou funções no Centro de Saúde de Ponte de Lima, onde se mantém até hoje.
 

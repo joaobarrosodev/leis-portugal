@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 2354/2009
 
-O Conselho de Gestão da Faculdade de Ciências da Universidade de Lisboa reuniu no dia 20 de Julho de 2009, com as presenças do Director, Prof. Doutor José Manuel Pinto Paixão, que presidiu, e dos vogais, Doutor António Sá Fonseca, Subdirector, e Licenciada Ana Bela Rocha, Secretária-coordenadora.
+O Conselho de Gestão da Faculdade de Ciências da Universidade de Lisboa reuniu no dia 20 de Julho de 2009, com as presenças do Director, Prof. Doutor José Manuel Pinto Paixão, que presidiu, e dos vogais, Doutor [nome], Subdirector, e Licenciada [nome], Secretária-coordenadora.
 
 Ao abrigo do artigo n.º 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, de acordo com os artigos n.º 45.º e 47.º dos Estatutos da Faculdade de Ciências da Universidade de Lisboa publicados em anexo ao despacho n.º 4642/2009, do Reitor da Universidade de Lisboa, no Diário da República, 2.ª série, n.º 26, de 6 de Fevereiro de 2009, e ainda nos termos do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do Código de Contratos Públicos, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, o Conselho de Gestão da Faculdade de Ciências da Universidade de Lisboa deliberou o seguinte:
 
@@ -102,7 +104,7 @@ b) O ponto 2 passa a ser a seguinte redacção: "Deliberou ainda o Conselho de G
 
 2 - Delegar nos membros do Conselho de Gestão e na Directora dos Serviços Financeiros e Patrimoniais, a competência para autorizar pagamentos respeitantes a despesas já autorizadas, sendo consideradas válidas para o efeito as assinaturas que se apresentem tal como indicado no ponto 1., b).
 
-3 - Considerar ratificados todos os actos praticados desde 2 de Junho de 2009, pela supra delegada Mestre Olga Pacheco Silveira, no âmbito definido nos n.º 1, alínea b) e n.º 2.
+3 - Considerar ratificados todos os actos praticados desde 2 de Junho de 2009, pela supra delegada Mestre [nome], no âmbito definido nos n.º 1, alínea b) e n.º 2.
 
 20 de Julho de 2009. - O Presidente do Conselho de Gestão, José Manuel Pinto Paixão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,17 +178,17 @@ c) 50% das vagas - 11 - serão afectadas ao contingente geral.
 
 Efectivos:
 
-Manuel José Lopes, professor-coordenador (presidente).
+[nome], professor-coordenador (presidente).
 
-João Manuel Galhanas Mendes, professor-coordenador.
+[nome], professor-coordenador.
 
-João Barradas Ferreira Durão, professor-coordenador.
+[nome], professor-coordenador.
 
 Suplentes:
 
-Maria Dulce Domingues Cabral, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria Laurência Parreirinha Gemito, assistente do 2.º triénio.
+[nome], assistente do 2.º triénio.
 
 17 - As reclamações a apresentar devem ser dirigidas à presidente do conselho directivo da Escola Superior de Enfermagem de São João de Deus.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:982048:por
 title: Portaria n.º 810/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TPAA 060424-A, João José Barroso Henriques
+summary: Promoção ao posto de MAJ do CAP TPAA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TPAA:
 
 Major:
 
-CAP TPAA Q 060424-A, João José Barroso Henriques, AFA.
+CAP TPAA Q [número], [nome], AFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TPAA 037529-C, Jorge Manuel da Graça Vieira, verificada em 28 de Maio de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TPAA [número], [nome], verificada em 28 de Maio de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 28 de Maio de 2007.
 

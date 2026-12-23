@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:125752641:por
 title: Regulamento n.º 840/2019
 short_title: null
-summary: Regulamento de Cedência de Bagacina e Areia do Mato
+summary: Regulamento de Cedência de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 840/2019
 
-Regulamento Municipal para Cêdencia de Bagacina e Areia do Mato
+Regulamento Municipal para [nome]
 
 O presente regulamento visa definir as linhas orientadoras pelas quais passará a reger-se a cedência de bagacina e areia do mato no Concelho de Santa Cruz das Flores.
 

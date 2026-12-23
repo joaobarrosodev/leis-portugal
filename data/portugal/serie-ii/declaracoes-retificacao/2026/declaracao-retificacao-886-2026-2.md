@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos, torna-se público que, por ter sido publicado com inexa
 
 Assim, no ponto 12 do referido aviso, onde se lê:
 
-«1.º Vogal suplente: Ricardo José Sapage Madeira, Chefe de Divisão da Câmara Municipal de Santa Marta de Penaguião.»
+«1.º Vogal suplente: [nome], Chefe de Divisão da Câmara Municipal de Santa Marta de Penaguião.»
 
 deve ler-se:
 
-«1.º Vogal suplente: João Carlos Afonso Durão Branco, Diretor de Departamento da Câmara Municipal de Valpaços.»
+«1.º Vogal suplente: [nome], Diretor de Departamento da Câmara Municipal de Valpaços.»
 
 Mantêm-se inalteradas as restantes disposições do aviso.
 

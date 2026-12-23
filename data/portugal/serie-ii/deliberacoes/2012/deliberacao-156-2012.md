@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:922009:por
 title: Deliberação n.º 156/2012
 short_title: null
-summary: Delegação de competências - Dr.ª Gabriela Peixoto
+summary: Delegação de competências - Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de competências
 
-Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo e do estatuído nos artigos 7.º, n.º 3 dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 26 de agosto, o Conselho de Administração do Hospital de Faro, E. P. E., delega na Sr.ª Administradora Hospitalar do Serviço de Urgência do Hospital de Faro, E. P. E., Dr.ª Gabriela Peixoto, as competências para a prática dos seguintes atos:
+Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo e do estatuído nos artigos 7.º, n.º 3 dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 26 de agosto, o Conselho de Administração do Hospital de Faro, E. P. E., delega na Sr.ª Administradora Hospitalar do Serviço de Urgência do Hospital de Faro, E. P. E., Dr.ª [nome], as competências para a prática dos seguintes atos:
 
 1 - Proceder pontualmente à alteração da «Causa do Episódio de Urgência» inserido no Sistema Informático SONHO quando existirem elementos fidedignos que apontem para uma incorreta identificação prévia dessa causa no momento da admissão do utente;
 

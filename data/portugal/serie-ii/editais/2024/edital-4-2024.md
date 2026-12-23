@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -371,23 +373,23 @@ Em cada parâmetro (FA, RAI, PCI, TC, PBD, FD, PJ, APD, ODT e CFA) será feita a
 
 16 - Composição do júri: O júri nomeado é constituído pelos seguintes elementos:
 
-Presidente de Júri - Paulo Reis Branco Pardal, Professor Coordenador da Escola Superior Agrária de Santarém.
+Presidente de Júri - [nome], Professor Coordenador da Escola Superior Agrária de Santarém.
 
 Vogais Efetivos:
 
-Doutora Paula Lúcia da Mata Silvério Ruivo, Professora Coordenadora na Escola Superior Agrária do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de júri em caso de ausência e impedimentos;
+Doutora [nome], Professora Coordenadora na Escola Superior Agrária do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de júri em caso de ausência e impedimentos;
 
-Doutor António Manuel Moitinho Nogueira Rodrigues, Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Castelo Branco;
+Doutor [nome], Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Castelo Branco;
 
-Doutor José Pedro Pestana Fragoso de Almeida, Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Castelo Branco;
+Doutor [nome], Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Castelo Branco;
 
-Doutora Maria Margarida da Fonseca Ribeiro Pereira, Professora Coordenadora na Escola Superior Agrária do Instituto Politécnico de Beja.
+Doutora [nome], Professora Coordenadora na Escola Superior Agrária do Instituto Politécnico de Beja.
 
 Vogais Suplentes:
 
-Doutor Artur José Guerra Amaral, Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Santarém;
+Doutor [nome], Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Santarém;
 
-Doutor Manuel Joaquim Marques Patanita, Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Beja.
+Doutor [nome], Professor Coordenador na Escola Superior Agrária do Instituto Politécnico de Beja.
 
 14 de dezembro de 2023. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

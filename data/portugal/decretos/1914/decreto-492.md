@@ -4,7 +4,7 @@ id: pt:dre:664726:por
 title: Decreto n.º 492
 short_title: null
 summary: Decreto n.º 492, resolvendo, sôbre consulta do Supremo Tribunal Administrativo, o recurso n.º 14527, em que eram
-  recorrentes Afonso Armando de Seixas Vidal e Augusto César de Oliveira Tavares
+  recorrentes [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

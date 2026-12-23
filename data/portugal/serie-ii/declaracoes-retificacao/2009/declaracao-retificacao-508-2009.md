@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2135741:por
 title: Declaração de Rectificação n.º 508/2009
 short_title: null
-summary: Celebração de contratos, precedidos de concurso, com Carla Maria da Piedade de Almeida Brito e Célia Paula Guerra
-  Cardoso Carvalho, como técnicas de 1.ª classe, para o IPL
+summary: Celebração de contratos, precedidos de concurso, com [nome], como técnicas de 1.ª classe, para o IPL
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexactidão no D.R. 2.ª Série, n.º 16 de 23 de Janeiro de 2009, o Despacho n.º 3171/2009, de novo se publica:
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa, de 30.12.2008, foram autorizadas as celebrações dos contratos de trabalho em funções públicas por tempo indeterminado, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02., precedidas de concurso, com Carla Maria da Piedade de Almeida Brito e Célia Paula Guerra Cardoso Carvalho, como Técnicas de 1.ª Classe para o Instituto Politécnico de Lisboa, com efeitos a partir de 01.01.2009, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor.
+Por despacho do Presidente do Instituto Politécnico de Lisboa, de 30.12.2008, foram autorizadas as celebrações dos contratos de trabalho em funções públicas por tempo indeterminado, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02., precedidas de concurso, com [nome], como Técnicas de 1.ª Classe para o Instituto Politécnico de Lisboa, com efeitos a partir de 01.01.2009, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor.
 
 (Não carece de fiscalização prévia)
 

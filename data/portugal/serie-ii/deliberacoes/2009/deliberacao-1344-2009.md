@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1284411:por
 title: Deliberação n.º 1344/2009
 short_title: null
-summary: Designa o licenciado João Augusto Pereira Fonseca da Silva presidente do conselho clínico do Agrupamento de Centros
-  de Saúde Baixo Vouga II
+summary: Designa o licenciado [nome] presidente do conselho clínico do Agrupamento de Centros de Saúde Baixo Vouga II
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Nos termos do disposto no artigo25.º do Dec-[Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/lei/28-2008-456484) de 22 de Fevereiro, delibera-se o seguinte:
 
-1 - Designar para presidente do concelho clínico do ACES Baixo Vouga II o Licenciado João Augusto Pereira Fonseca da Silva, Chefe de Serviço de Medicina Geral e Familiar, com base na proposta do director executivo.
+1 - Designar para presidente do concelho clínico do ACES Baixo Vouga II o Licenciado [nome], Chefe de Serviço de Medicina Geral e Familiar, com base na proposta do director executivo.
 
 2 - O presente despacho produz efeitos à data da sua assinatura.
 
@@ -101,34 +102,6 @@ Nos termos do disposto no artigo25.º do Dec-[Lei n.º 28/2008](https://diarioda
 
 Nota curricular
 
-João Augusto Pereira Fonseca da Silva, nasceu a 23 de Março de 1955 na cidade do Porto.
-
-- Licenciado em Medicina e Cirurgia pela Faculdade de Medicina do Porto em 1979.
-
-- Internato Geral de Policlínica de 1 de Janeiro de 1980 a 31 de Janeiro de 1982.
-
-- Serviço Médico à Periferia no Concelho de Ponte da Barca de 1 de Fevereiro a 31 de Dezembro de 1982.
-
-- Internato Complementar de Clínica Geral no Hospital Distrital de Aveiro de Outubro de 1983 até Setembro de 1986.
-
-- Obtenção do grau de Generalista em Janeiro de 1987.
-
-- Exercício das funções de Médico de Família no Centro de Saúde de Ílhavo.
-
-- Categoria de Assistente de Clínica Geral em Junho de 1989.
-
-- Regime de dedicação exclusiva de 42h/semana, desde Outubro de 1990
-
-- Membro do Colégio de Especialidade de Medicina Geral e Familiar da Ordem dos Médicos, desde Janeiro de 1993.
-
-- Obtenção do Grau de Consultor da Carreira Medica de Medicina Geral e Familiar em Julho de 1995.
-
-- Categoria de Assistente Graduado desde Setembro de 1995.
-
-- Nomeação por despacho de 25-10-2000, Director de Serviços de Saúde da ARSC/Serviços Sub-Regionais de Saúde de Aveiro, após concurso público para esse efeito.
-
-- Renovação da comissão de serviço como Director de Serviços de Saúde.
-
-- Nomeado Director do Centro de Saúde de Ílhavo, cargo que ocupou desde 31 de Maio de 2004 até 1 de Abril de 2009.
+[…]
 
 201758254

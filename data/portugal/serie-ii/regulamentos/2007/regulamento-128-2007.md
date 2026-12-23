@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -223,47 +225,47 @@ Constituição de júris:
 
 Cursos ... Júris
 
-Animação Sociocultural ... Eunice Azevedo (presidente).
+Animação Sociocultural ... [nome] (presidente).
 
-... Eduarda Neves.
+... [nome].
 
-... Jorge Louraço.
+... [nome].
 
-Arquitectura ... Matilde Pessanha (presidente).
+Arquitectura ... [nome] (presidente).
 
-... Fernando Matos.
+... [nome].
 
-... Mário Dias Mesquita.
+... [nome].
 
-Artes Plásticas e Intermédia ... Adílio Oliveira (presidente).
+Artes Plásticas e Intermédia ... [nome] (presidente).
 
-... Raul Rabaça.
+... [nome].
 
-... Francisco Esteves.
+... [nome].
 
-Artes Visuais - Fotografia ... Ângela M. Ferreira (presidente).
+Artes Visuais - Fotografia ... [nome] (presidente).
 
-... Rui Lourosa.
+... [nome].
 
-... Rui Prata.
+... [nome].
 
 Cinema e Audiovisual ... M. F. Costa e Silva (presidente).
 
-... Isolino de Sousa.
+... [nome].
 
-... Francisco Jesus.
+... [nome].
 
-Design e Comunicação Multimédia ... António Martins Teixeira (presidente).
+Design e Comunicação Multimédia ... [nome] (presidente).
 
-... Sandra Antunes.
+... [nome].
 
-... Suzana Dias.
+... [nome].
 
-Teatro - Interpretação e Encenação. ... Roberto Merino (presidente).
+Teatro - Interpretação e Encenação. ... [nome] (presidente).
 
-... Fernando Peixoto.
+... [nome].
 
-... José Couto.
+... [nome].
 
 Vagas previstas nos cursos (5% sobre as vagas do regime geral):
 

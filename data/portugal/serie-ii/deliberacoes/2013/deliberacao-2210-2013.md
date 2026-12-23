@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ Nos termos do artigo 58.º do Regulamento Interno da Administração Regional do
 
 Considerando que o anterior coordenador da ERA cessou funções no final do passado mês de outubro, importa agora proceder à designação do responsável pela supervisão das atividades desenvolvidas naquela estrutura.
 
-Atentas a competência técnica, aptidão, experiência profissional e formação evidenciadas na sinopse curricular que se anexa à presente deliberação, o Conselho Diretivo delibera designar o licenciado João Miguel Catarino Ribeiro como coordenador da ERA.
+Atentas a competência técnica, aptidão, experiência profissional e formação evidenciadas na sinopse curricular que se anexa à presente deliberação, o Conselho Diretivo delibera designar o licenciado [nome] como coordenador da ERA.
 
 7 de novembro de 2013. - O Conselho Diretivo da Administração Regional de Saúde do Centro, I. P.: Dr. José Manuel Azenha Tereso, presidente - Dr. Fernando José Ramos Lopes de Almeida, vice-presidente - Dr. Luís Manuel Militão Mendes Cabral, vogal - Dr.ª Maria Augusta Mota Faria da Conceição, vogal.
 
 Identificação:
 
-Nome: João Miguel Catarino Ribeiro
+Nome: [nome]
 
-Data de nascimento: 9 de agosto de 1974
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

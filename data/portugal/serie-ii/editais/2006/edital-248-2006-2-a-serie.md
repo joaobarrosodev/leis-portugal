@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,13 +164,13 @@ e) Lista completa de documentos apresentados.
 
 11 - O júri do concurso tem a seguinte constituição:
 
-Presidente - Doutora Maria Helena Xavier Correia Ralha Simões, professora-coordenadora da Escola Superior de Educação da Universidade do Algarve.
+Presidente - Doutora [nome], professora-coordenadora da Escola Superior de Educação da Universidade do Algarve.
 
 Vogais efectivos:
 
-Doutora Anabela Panão, professora-adjunta da Escola Superior de Educação da Universidade de Coimbra.
+Doutora [nome], professora-adjunta da Escola Superior de Educação da Universidade de Coimbra.
 
-Mestre Maria Leonor Alexandre Borges dos Santos Terremoto, professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
+Mestre [nome], professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -399,7 +401,7 @@ Balcões da Junta de Freguesia de Fundão, Valverde, Donas, Aldeia de Joanes e A
 
 b) Não Presencial:
 
-Por Transferência Bancária para o IBAN: PT50004540204024301908548 (CCAMF)
+Por Transferência Bancária para o IBAN: [número] (CCAMF)
 
 ###### Artigo 14.º — Incumprimento de Pagamentos
 

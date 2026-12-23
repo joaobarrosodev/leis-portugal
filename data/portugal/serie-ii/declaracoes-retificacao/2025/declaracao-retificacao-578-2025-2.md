@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão o [Aviso n.º 10340/2025/2](https://diariodarepub
 
 Assim, onde se lê:
 
-«1 - Enquadramento: faz-se público que, por Deliberação n.º 1812/2025 do Conselho de Administração da Unidade Local de Saúde de Santo António, EPE, (doravante denominada ULSSA), se encontra aberto, pelo prazo de 10 (quinze) dias úteis, um processo de acolhimento de manifestações de interesse individual conducente ao recrutamento para o cargo de Diretor/a de Serviço de Genética Médica do Centro de Genética Médica Jacinto de Magalhães da Clínica de Genética e Patologia.»
+«1 - Enquadramento: faz-se público que, por Deliberação n.º 1812/2025 do Conselho de Administração da Unidade Local de Saúde de Santo António, EPE, (doravante denominada ULSSA), se encontra aberto, pelo prazo de 10 (quinze) dias úteis, um processo de acolhimento de manifestações de interesse individual conducente ao recrutamento para o cargo de Diretor/a de Serviço de Genética Médica do Centro de Genética Médica [nome].»
 
 deve ler-se:
 
-«1 - Enquadramento: faz-se público que, por Deliberação n.º 1812/2025 do Conselho de Administração da Unidade Local de Saúde de Santo António, EPE, (doravante denominada ULSSA), se encontra aberto, pelo prazo de 15 (quinze) dias úteis, um processo de acolhimento de manifestações de interesse individual conducente ao recrutamento para o cargo de Diretor/a de Serviço de Genética Médica do Centro de Genética Médica Jacinto de Magalhães da Clínica de Genética e Patologia.»
+«1 - Enquadramento: faz-se público que, por Deliberação n.º 1812/2025 do Conselho de Administração da Unidade Local de Saúde de Santo António, EPE, (doravante denominada ULSSA), se encontra aberto, pelo prazo de 15 (quinze) dias úteis, um processo de acolhimento de manifestações de interesse individual conducente ao recrutamento para o cargo de Diretor/a de Serviço de Genética Médica do Centro de Genética Médica [nome].»
 
 8 de maio de 2025. - A Diretora da Direção de Pessoas e Bem-Estar da Unidade Local de Saúde de Santo António, EPE, Ilda Maria Correia de Magalhães.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ Quadro de oficiais ENGEL:
 
 Major:
 
-CAP ENGEL Q 059471-H, José Augusto Nunes Vicente Passos Morgado - AFA.
+CAP ENGEL Q [número], [nome] - AFA.
 
 Preenche a vaga em aberto no respectivo quadro especial.
 
 Conta a antiguidade e os efeitos administrativos desde 16 de Agosto de 1999.
 
-Fica colocado na respectiva lista de antiguidade imediatamente à direita do MAJ ENGEL 082186-B, Armando Carlos Marcos Correia de Barros.
+Fica colocado na respectiva lista de antiguidade imediatamente à direita do MAJ ENGEL [número], [nome].
 
 À data, é integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 14.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro, aditado pelo n.º 1 do artigo 5.º do [Decreto-Lei n.º 98/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1992-515599), de 28 de Maio.
 

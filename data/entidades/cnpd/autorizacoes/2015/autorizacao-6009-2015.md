@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:78800
 title: Autorização da CNPD n.º 6009/2015
 short_title: null
-summary: Hélder António de Mendonça e Silva — Estudo sobre a preparação do diretor da escola.
+summary: '[nome] — Estudo sobre a preparação do diretor da escola.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Hélder António de Mendonça e Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON 6009 12015
 I. Pedido
-Hélder António Mendonça e Silva, no âmbito de Doutoramento em Ciências da
+[nome], no âmbito de Doutoramento em Ciências da
 Educação, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo sobre a preparação do diretor da escola.
 Trata-se de estudo inserido no projeto internacional "The International Study of
 Principal Preparation", que implica a resposta a um questionário enviado aos diretores de escola através do correio eletrónico institucional de cada escola ou agrupamento, para que através da aplicação "Google Forms" seja preenchido pelo próprio.
@@ -115,7 +115,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 II. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Hélder António de Mendonça e Silva;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo sobre a preparação do diretor da escola;
 Categoria de Dados pessoais tratados: género, qualificação mais elevada, idade aproximada, número aproximado de anos no exercício do cargo de diretor, número aproximado de anos enquanto docente, número aproximado de anos a exercer cargos de gestão intermédia nas escolas, número aproximado de anos de exercício de cargos de gestão de topo das escolas, número aproximado de alunos da escola ou agrupamento em que é diretor, propriedade da escola ou agrupamento em que é diretor, níveis de ensino da escola ou agrupamento em que e diretor, contexto local da escola ou agrupamento em que é diretor, nível socioeconómico da escola ou agrupamento em que é diretor, aspetos que foram problemáticos no início do exercício do cargo de diretor, aspetos em que se encontrava adequadamente preparado antes do exercício do cargo de diretor e tipo de experiência de aprendizagem na preparação para o cargo de diretor; endereço de correio eletrónico.
 Entidades a quem podem ser comunicados: Não há.

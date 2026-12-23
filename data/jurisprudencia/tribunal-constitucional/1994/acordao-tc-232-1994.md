@@ -123,11 +123,11 @@ II — 14 — Por douto acórdão proferido nestes autos pelo Tribunal Constituc
 
 16 — Veio, entretanto, o requerente notar que de fls. 1245 a fls. 1273 se encontrava junta aos autos uma certidão extraída do processo que teve o n.º 2538/85 do 1.º juízo do Tribunal de Instrução Criminal de Lisboa.
 
-17 — Sendo ela constituída pela acusação aí deduzida contra Lúcia Moreira da Silva e outros — que não o requerente.
+17 — Sendo ela constituída pela acusação aí deduzida contra [nome] e outros — que não o requerente.
 
 18 — E a fls. 1484 a fls. 1499 se encontrava outra certidão, extraída do processo n.º 3349 da 1.ª Secção do Tribunal da Relação de Lisboa.
 
-19 — Sendo esta certidão constituída pela mesma acusação contra Lúcia Moreira da Silva e outros, nas suas versões provisória e definitiva, e ainda por um acórdão decidindo, na parte que agora interessa, que o respectivo despacho de pronúncia deveria ser integrado pelos factos tal como vinham descritos naquela acusação — ou seja, com explícita referência ao requerente, que não tinha naquele processo qualquer intervenção.
+19 — Sendo esta certidão constituída pela mesma acusação contra [nome] e outros, nas suas versões provisória e definitiva, e ainda por um acórdão decidindo, na parte que agora interessa, que o respectivo despacho de pronúncia deveria ser integrado pelos factos tal como vinham descritos naquela acusação — ou seja, com explícita referência ao requerente, que não tinha naquele processo qualquer intervenção.
 
 20 — Como a junção aos autos dos documentos referidos se processou, ainda em fase de instrução, e ao abrigo do disposto no artigo 245.º do Código de Processo Penal de 1929; e
 
@@ -391,7 +391,7 @@ Assim, entende-se que não pode tomar-se conhecimento do recurso, nesta parte, p
 
 13 — A questão de inconstitucionalidade das normas do artigo 519.º do CPCivil e do artigo 241.º do CPP29.
 
-Esta questão foi suscitada pelo reclamante, pela primeira vez, no requerimento de aclaração (fls. 1993/1996) do segundo acórdão do STJ, de 7 de Outubro de 1992, e assentou na «dúvida se se valorou como indício contra o arguido (…) a circunstância de (no entender do acórdão) o arguido não ter provado, como lhe competia, que Lúcia Moreira fazia ‘falsas declarações’».
+Esta questão foi suscitada pelo reclamante, pela primeira vez, no requerimento de aclaração (fls. 1993/1996) do segundo acórdão do STJ, de 7 de Outubro de 1992, e assentou na «dúvida se se valorou como indício contra o arguido (…) a circunstância de (no entender do acórdão) o arguido não ter provado, como lhe competia, que [nome] fazia ‘falsas declarações’».
 
 Segundo o reclamante, as normas do artigo 519.º do CPCivil e do artigo 241.º do CPP29 violariam o artigo 32.º, n.os 1, 2 e 5, da Constituição, «enquanto se considerasse que tais declarações, até prova em contrário a fazer pelo arguido, fariam fé em juízo».
 
@@ -401,7 +401,7 @@ E não se está perante uma das hipóteses de excepção ou em que o reclamante 
 
 Efectivamente, o acórdão reclamado depois de elencar os elementos probatórios constantes dos autos e de os relacionar com o posicionamento pessoal do arguido face a tais elementos e a ausência de qualquer contraprova dos elementos carreados, a decisão considerou como firmados, em «sede indiciária» os factos imputados ao arguido.
 
-A invocação, pelo acórdão recorrido, das normas questionadas é feita para contrapor ao «edifício defensivo» do arguido, «nuclearmente escorado na falsidade das declarações prestadas nos autos pela Lúcia Moreira». E, nesta perspectiva, não é anómalo ou irrazoável a chamada à colação do princípio da cooperação das partes para a descoberta da verdade, subjacente àquelas normas.
+A invocação, pelo acórdão recorrido, das normas questionadas é feita para contrapor ao «edifício defensivo» do arguido, «nuclearmente escorado na falsidade das declarações prestadas nos autos pela [nome]». E, nesta perspectiva, não é anómalo ou irrazoável a chamada à colação do princípio da cooperação das partes para a descoberta da verdade, subjacente àquelas normas.
 
 Tem, por isso, de se concluir que o recurso de constitucionalidade suscitado no requerimento de aclaração do acórdão não foi suscitado «durante o processo», com o sentido que se vem atribuindo a tal expressão, pelo que dele se não pode tomar conhecimento.
 
@@ -501,7 +501,7 @@ E já vimos também que, tratando essa mesma questão de constitucionalidade de 
 
 Porém aquela norma já viria a ter aplicação no segundo acórdão do Supremo Tribunal de Justiça de 7 de Outubro de 1992.
 
-Neste acórdão, que confirmou a pronúncia do arguido, aquele Supremo Tribunal deixou claro que para chegar a tal conclusão não se socorreu «tão-somente das declarações da Lúcia Moreira, mas outrossim de todos os outros elementos constantes do processo…» Convocou desse modo, implicitamente, a norma do artigo 245.º do Código de Processo Penal, com base em que os recortes de jornais, que o arguido pretendeu se desentranhassem, haviam sido juntos ao processo.
+Neste acórdão, que confirmou a pronúncia do arguido, aquele Supremo Tribunal deixou claro que para chegar a tal conclusão não se socorreu «tão-somente das declarações da [nome], mas outrossim de todos os outros elementos constantes do processo…» Convocou desse modo, implicitamente, a norma do artigo 245.º do Código de Processo Penal, com base em que os recortes de jornais, que o arguido pretendeu se desentranhassem, haviam sido juntos ao processo.
 
 Não vale pois, no plano da análise da aptidão dessa norma para o controlo concreto de constitucionalidade, uma argumentação que repute a sua impugnação pela parte tão-só ao requerimento de aclaração deste segundo acórdão do Supremo Tribunal de Justiça. Essa impugnação teve aí, com efeito, lugar, mas já havia sido deduzida em tempo, noutro lugar do processo, antes de se haver esgotado o poder jurisdicional do tribunal recorrido.
 
@@ -539,7 +539,7 @@ O recurso interposto do acórdão de 18 de Novembro de 1992 [interposto em conju
 
 E, no entanto, poder-se-á afirmar que nas decisões de que se recorre foram aplicadas as normas do artigo 519.º do Código de Processo Civil [«dever de cooperação para a descoberta da verdade»] e do artigo 241.º do Código de Processo Penal de 1929 [«falso testemunho»]?
 
-O Supremo Tribunal de Justiça, no conjunto de fundamentos que sustentam a confirmação da pronúncia, incluiu as «declarações da Lúcia Moreira» e outros, e a «circunstância de o arguido não ter provado como lhe competia que a Lúcia fazia falsas declarações para o perseguir…». E depois, em dado passo: «O arguido construiu o seu edifício defensivo, nuclearmente escorado na falsidade das declarações prestadas nos autos pela Lúcia Moreira. Esqueceu-se, porém salvo o devido respeito, de três importantes realidades, a saber — a primeira consubstanciada no facto de, à face do nosso direito, tanto os declarantes como as demais pessoas chamadas ao Tribunal serem obrigadas a dizer só a verdade (confira com interesse artigos 519.º do Código de Processo Civil e 241.º do Código de Processo Penal de 1929) — a segunda mediatizada na circunstância de não haver car­reado ao processo — como lhe competia — quaisquer elementos com possibilidade bastante para demonstrar não só a inveracidade de tais declarações, mas também os motivos que a levavam tão gravemente a persegui-lo com as mesmas, de mais a mais tratando-se de uma pessoa com quem mantinha tanta amizade, convívio e intimidade. Ora, não se havendo feito essa prova, positivamente nos assiste a obrigação de as respeitar como verdadeiras até prova em contrário — a terceira realidade concretiza-se no facto de, para chegarmos à conclusão que deixamos consignada, não nos socorrermos tão somente das declarações da Lúcia Moreira, mas outrossim de todos os outros elementos constantes do processo (…)».
+O Supremo Tribunal de Justiça, no conjunto de fundamentos que sustentam a confirmação da pronúncia, incluiu as «declarações da [nome]» e outros, e a «circunstância de o arguido não ter provado como lhe competia que a Lúcia fazia falsas declarações para o perseguir…». E depois, em dado passo: «O arguido construiu o seu edifício defensivo, nuclearmente escorado na falsidade das declarações prestadas nos autos pela [nome]. Esqueceu-se, porém salvo o devido respeito, de três importantes realidades, a saber — a primeira consubstanciada no facto de, à face do nosso direito, tanto os declarantes como as demais pessoas chamadas ao Tribunal serem obrigadas a dizer só a verdade (confira com interesse artigos 519.º do Código de Processo Civil e 241.º do Código de Processo Penal de 1929) — a segunda mediatizada na circunstância de não haver car­reado ao processo — como lhe competia — quaisquer elementos com possibilidade bastante para demonstrar não só a inveracidade de tais declarações, mas também os motivos que a levavam tão gravemente a persegui-lo com as mesmas, de mais a mais tratando-se de uma pessoa com quem mantinha tanta amizade, convívio e intimidade. Ora, não se havendo feito essa prova, positivamente nos assiste a obrigação de as respeitar como verdadeiras até prova em contrário — a terceira realidade concretiza-se no facto de, para chegarmos à conclusão que deixamos consignada, não nos socorrermos tão somente das declarações da [nome], mas outrossim de todos os outros elementos constantes do processo (…)».
 
 Esta terceira consideração — que sublinha a concorrência de outros dados relevantes para o acórdão — não infirma, como é bom de ver, o lugar que no quadro dos seus fundamentos desempenha a convocação das normas dos artigos 519.º do Código de Processo Civil e 241.º do Código de Processo Penal de 1929.
 

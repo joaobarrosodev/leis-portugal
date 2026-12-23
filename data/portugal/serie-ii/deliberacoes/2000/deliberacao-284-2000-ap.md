@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 284/2000 - AP. - Por deliberação de 4 de Janeiro de 2000 do conselho de administração do Hospital de Garcia de Orta:
 
-Elisabete Fátima Rodrigues Vargas Galo Margarido, auxiliar de acção médica - autorizada a prorrogação da licença sem vencimento iniciada a 1 de Fevereiro de 1999, ao abrigo do artigo 76.º do [Decreto-Lei n.º 497/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1988-401756), de 30 de Dezembro, a partir de 1 de Fevereiro de 2000, pelo período de um ano.
+[nome], auxiliar de acção médica - autorizada a prorrogação da licença sem vencimento iniciada a 1 de Fevereiro de 1999, ao abrigo do artigo 76.º do [Decreto-Lei n.º 497/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1988-401756), de 30 de Dezembro, a partir de 1 de Fevereiro de 2000, pelo período de um ano.
 
 14 de Janeiro de 2000. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

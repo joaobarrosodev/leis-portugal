@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de Oficiais ENGAER:
 
 Capitão:
 
-TEN ENGAER Q 130792-E, Luís Pedro Serôdio Martins, DMSA.
+TEN ENGAER Q [número], [nome], DMSA.
 
-TEN ENGAER Q 130793-C, Luís Miguel da Silva Ruivo, DMSA.
+TEN ENGAER Q [número], [nome], DMSA.
 
-TEN ENGAER Q 123705-F, Daniel Neto Cabrita e Gil Saraiva, AFA.
+TEN ENGAER Q [número], [nome], AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 
@@ -120,6 +122,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206436199

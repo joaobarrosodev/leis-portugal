@@ -107,7 +107,7 @@ O recorrente suscitou a questão da constitucionalidade no requerimento que ofer
 
 C) Qual a norma ou interpretação normativa que se pretende ver apreciada pelo Tribunal Constitucional:
 
-O recorrente Miguel Esteves suscitou a violação dos princípios constitucionais ínsitos nos artigos 18ºnº2 e 32º da CRP.
+O recorrente [nome] suscitou a violação dos princípios constitucionais ínsitos nos artigos 18ºnº2 e 32º da CRP.
 
 Com efeito, na sua Motivação de recurso suscitou diversas questões as quais não lograram obter resposta fundamentada.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 1900/2001 - AP. - Por deliberação de 26 de Abril de 2001 do conselho de administração do Centro:
 
-Ana Maria Pereira Santos Seiça, enfermeira especialista, nível II, e Maria Margarida Pacheco Rocha Ferreira, enfermeira graduada, nível I, do quadro de pessoal deste Centro - autorizadas a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 2 de Maio de 2001.
+[nome], enfermeira especialista, nível II, e [nome], enfermeira graduada, nível I, do quadro de pessoal deste Centro - autorizadas a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 2 de Maio de 2001.
 
 Por deliberação de 26 de Junho de 2001, do conselho de administração do Centro:
 
-Maria Adélia Reis Gonçalves e Maria da Conceição Marques Mineiro, enfermeiras especialistas, nível II, do quadro de pessoal deste Centro - autorizadas a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Julho de 2001.
+[nome], enfermeiras especialistas, nível II, do quadro de pessoal deste Centro - autorizadas a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Julho de 2001.
 
 Por deliberação de 21 de Agosto de 2001 do conselho de administração do Centro:
 
-Maria Clara Patrício Machado, enfermeira especialista, nível II, e Sónia Cristina Pessoa Lopes Querido, enfermeira graduada, nível I, do quadro de pessoal deste Centro - autorizadas a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 1 de Setembro de 2001.
+[nome], enfermeira especialista, nível II, e [nome], enfermeira graduada, nível I, do quadro de pessoal deste Centro - autorizadas a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 1 de Setembro de 2001.
 
 Por deliberação de 18 de Setembro de 2001 do conselho de administração do Centro:
 
-Maria Isabel Martins Vidal Correia Santos, enfermeira graduada, nível I, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 19 de Setembro de 2001.
+[nome], enfermeira graduada, nível I, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 19 de Setembro de 2001.
 
 29 de Setembro de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

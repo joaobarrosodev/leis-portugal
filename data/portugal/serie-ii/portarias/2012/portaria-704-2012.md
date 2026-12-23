@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:896603:por
 title: Portaria n.º 704/2012
 short_title: null
-summary: Promoção a MAJ do CAP ADMAER 108314-H, Gilberto Marques
+summary: Promoção a MAJ do CAP ADMAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de Oficiais ADMAER
 
 Major:
 
-CAP ADMAER Q 108314-H Gilberto Lopes Marques - BA 5.
+CAP ADMAER Q [número] [nome] - BA 5.
 
-Ocupa a vaga em aberto criada pela passagem a adido em comissão normal do MAJ ADMAER 111672-L Carlos Miguel de Amorim Inácio, verificada em 7 de junho de 2010.
+Ocupa a vaga em aberto criada pela passagem a adido em comissão normal do MAJ ADMAER [número] [nome], verificada em 7 de junho de 2010.
 
 Conta a antiguidade desde 18 de novembro de 2012.
 
@@ -122,6 +124,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-19 de novembro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+19 de novembro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206539806

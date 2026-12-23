@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1804109:por
 title: Despacho (extracto) n.º 6380/2009
 short_title: null
-summary: Regresso ao serviço de João Carlos Carvalho Coelho
+summary: Regresso ao serviço de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Despacho (extracto) n.º 6380/2009
 
-Por meu despacho de 12 de Fevereiro de 2009, de acordo com o estabelecido no n.º 2 do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, João Carlos Carvalho Coelho, assistente operacional do quadro de vinculação de pessoal não docente do distrito de Braga, foi autorizado o regresso ao serviço da situação de licença sem vencimento de longa duração. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por meu despacho de 12 de Fevereiro de 2009, de acordo com o estabelecido no n.º 2 do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, [nome], assistente operacional do quadro de vinculação de pessoal não docente do distrito de Braga, foi autorizado o regresso ao serviço da situação de licença sem vencimento de longa duração. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 13 de Fevereiro de 2009. - A Subdirectora-Geral, Idalete Gonçalves.

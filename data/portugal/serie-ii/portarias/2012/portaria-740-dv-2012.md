@@ -29,7 +29,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,9 +129,9 @@ A Lisboa Pombalina é o símbolo da excecional resposta ao Terramoto de 1755, qu
 
 A atual classificação abrange 62 quarteirões de traçado pombalino praticamente íntegro, de malha ortogonal, que se desenvolvem em torno dos espaços de representação monumental da Praça do Comércio e da Praça do Rossio, constituindo um excecional conjunto patrimonial de grande coerência urbanística e aproveitando de forma exemplar a morfologia do terreno e as potencialidades cenográficas da fachada fluvial.
 
-No entanto, a delimitação desta classificação não inclui os outros núcleos de expansão da cidade assumidos no denominado Plano Pombalino de reconstrução da cidade de Lisboa, gizado sob direção de Manuel da Maia, engenheiro-mor do reino, e aprovado em 1758.
+No entanto, a delimitação desta classificação não inclui os outros núcleos de expansão da cidade assumidos no denominado Plano Pombalino de reconstrução da cidade de Lisboa, gizado sob direção de [nome], engenheiro-mor do reino, e aprovado em 1758.
 
-Considera-se agora que a ampliação da zona classificada se justifica pela coerência profunda do conjunto, que assume aqui valor de interesse nacional, constituindo mesmo um testemunho marcante no itinerário do urbanismo português no mundo. Assim se passam a considerar o Chiado ou zona alta do traçado setecentista, projetado para integrar o centro da cidade, deslocado da zona ribeirinha, bem como as zonas envolventes das Chagas e Santa Catarina, e a zona confinante com a Rua de São Mamede, que, embora não abrangidas pela proposta inicial do Plano Pombalino, foram profundamente reordenadas dentro dos princípios do urbanismo e da arquitetura pombalinos.
+Considera-se agora que a ampliação da zona classificada se justifica pela coerência profunda do conjunto, que assume aqui valor de interesse nacional, constituindo mesmo um testemunho marcante no itinerário do urbanismo português no mundo. Assim se passam a considerar o Chiado ou zona alta do traçado setecentista, projetado para integrar o centro da cidade, deslocado da zona ribeirinha, bem como as zonas envolventes das [nome], e a zona confinante com a Rua de São Mamede, que, embora não abrangidas pela proposta inicial do Plano Pombalino, foram profundamente reordenadas dentro dos princípios do urbanismo e da arquitetura pombalinos.
 
 Assim, pela presente portaria, procede-se às seguintes alterações:
 

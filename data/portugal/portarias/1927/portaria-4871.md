@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4871-1927-467247
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4871-1927-467247
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/09700/07360736.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:46:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e74575740adf8d845fec4e02d229337cafab8e45d2c0f5fd02143cbed0a3ad67
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:46:29Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4871
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09700/07360736.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09700/07360736.pdf)
+
+Em virtude da portaria n.º 4:854 foram cedidos ao cabido da Sé Metropolitana de Evora, constituído em corporagão encarregada do culto público católico, vários bens, entre ôlos a sala capitular, nos termos o para os efeitos dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926;
+
+Contra a cedência desta e de quaisquer outros dos bens compreendidos na portaria de 20 de Agosto de 1913, reclamou a inspecção das Bibliotecas Eruditas e Arquivos Nacionais, com fundamento de que por esta portaria e naquela data, haviam sido entregues a referida sala capitular e demais bens constantes da mesma à Biblioteca Pública de Evora;
+
+Considerando que sôbre tal reclamação foi ouvida a Comissão Jurisdicional dos Bens Cultuais, que a julgou procedente :
+
+Manda o Govôrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que fique declarada sem efeito a portaria n.º 4:854, publicada no Diário do Govêrno n.º 77, 1.º série, de 18 de Abril de 1927, tam sômente na parte que se refere à cedência da sala capitular é quaisquer outros bens dos compreendidos na portaria de 20 de Agosto de 1913, que assim é considerada em pleno vigor.
+
+Paços do Govêrno da República, 10 de Maio de - 1927. — O Ministro da Justiça e dos Cultos, Manuel Rodrigues Júnior.

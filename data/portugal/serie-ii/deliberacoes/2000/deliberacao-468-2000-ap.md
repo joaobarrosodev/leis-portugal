@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 468/2000 - AP
 
-Deliberação n.º 468/2000 - AP. - Por deliberações dos conselhos de administração do Hospital Ortopédico Sant'Iago do Outão de 22 de Novembro de 1999 e do Instituto Português do Sangue de 1 de Fevereiro de 2000:
+Deliberação n.º 468/2000 - AP. - Por deliberações dos conselhos de administração do Hospital Ortopédico Sant'[nome] de 22 de Novembro de 1999 e do Instituto Português do Sangue de 1 de Fevereiro de 2000:
 
-Cristina Maria Vairinho Alves Figueiredo - autorizada a requisição para este Hospital, pelo período de um ano, como assistente administrativa, com efeitos a partir de 1 de Fevereiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a requisição para este Hospital, pelo período de um ano, como assistente administrativa, com efeitos a partir de 1 de Fevereiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Fevereiro de 2000. - O Director, Alfredo Lacerda Cabral.

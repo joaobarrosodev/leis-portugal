@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 4170/2005 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 29 de Novembro de 2005 (não carece de fiscalização prévia do Tribunal de Contas):
 
-Miquelina Ferreira Vicente Quitério, enfermeira deste Centro Hospitalar - autorizado o exercício de acumulação de funções privadas, onze horas semanais, ao abrigo do disposto no artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e nos termos do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, no Montepio Rainha D. Leonor.
+[nome], enfermeira deste Centro Hospitalar - autorizado o exercício de acumulação de funções privadas, onze horas semanais, ao abrigo do disposto no artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e nos termos do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, no [nome].
 
 5 de Dezembro de 2005. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

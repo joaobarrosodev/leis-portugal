@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,9 +123,9 @@ Ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo,
 
 1 - Delegar no presidente do Conselho Diretivo, licenciado Sérgio Bruno Alambre de Carvalho e na vice-presidente do Conselho Diretivo, licenciada Carla Sofia da Costa Coelho, as necessárias competências para autorizar pagamentos, através do Sistema de Gestão Documental, de qualquer montante;
 
-2 - Delegar nos diretores de departamento, licenciado Carlos Alberto Amorim Amado, licenciada Helga Patrícia Fino da Silva Beirão Paulo, licenciada Joana Maria Sanches Lourenço Vallêra, licenciado Paulo Jorge da Silva Antunes, licenciado Pedro Manuel da Silva Mendonça Rodrigues, licenciado Sérgio Augusto Bernardes Duarte, licenciada Sofia Filipe do Carmo Pedroso e na coordenadora da área de qualidade e auditoria, licenciada Célia Maria Pereira de Vasconcelos, as necessárias competências para autorizar pagamentos, através do Sistema de Gestão Documental, no âmbito do respetivo departamento ou área, até ao limite de 500 000,00 EUR (quinhentos mil euros);
+2 - Delegar nos diretores de departamento, licenciado [nome], licenciada [nome], licenciada [nome], licenciado [nome], licenciado [nome], licenciado [nome], licenciada [nome] e na coordenadora da área de qualidade e auditoria, licenciada [nome], as necessárias competências para autorizar pagamentos, através do Sistema de Gestão Documental, no âmbito do respetivo departamento ou área, até ao limite de 500 000,00 EUR (quinhentos mil euros);
 
-3 - Delegar na diretora do departamento de organização e gestão de pessoas, licenciada Helga Patrícia Fino da Silva Beirão Paulo, a competência para a assinatura das Autorizações de Pagamento emitidas através do Sistema Financeiro, independentemente do valor, sobre as faturas autorizadas para pagamento através do Sistema de Gestão Documental, para suporte dos pagamentos efetuados através das contas bancárias tituladas pelo Instituto de informática, I. P.
+3 - Delegar na diretora do departamento de organização e gestão de pessoas, licenciada [nome], a competência para a assinatura das Autorizações de Pagamento emitidas através do Sistema Financeiro, independentemente do valor, sobre as faturas autorizadas para pagamento através do Sistema de Gestão Documental, para suporte dos pagamentos efetuados através das contas bancárias tituladas pelo Instituto de informática, I. P.
 
 A presente deliberação produz efeitos a 01 de julho de 2024, ficando ratificados todos os atos, entretanto praticados no âmbito dos poderes ora delegados, nos termos do preceituado no artigo 164.º do Código do Procedimento Administrativo.
 

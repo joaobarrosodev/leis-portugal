@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 278/2006. - Por despachos do director desta Faculdade de 13 de Fevereiro de 2006:
 
-Doutor António Carlos Freitas Ribeiro Saraiva, professor catedrático - concedida equiparação a bolseiro no País, no período de 5 a 8 de Março de 2006.
+Doutor [nome], professor catedrático - concedida equiparação a bolseiro no País, no período de 5 a 8 de Março de 2006.
 
 14 de Fevereiro de 2006. - O Secretário, Manuel Sobral Torres.

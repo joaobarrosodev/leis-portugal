@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ Membros efectivos:
 
 Vereador, Dr. Jorge Bugalho Serpa, que presidirá.
 
-Director de departamento de Planeamento, Modernização e Inovação, técnico superior Dr. Luís Carlos Carradinha Reis, que substituirá o presidente nas suas faltas e impedimentos.
+Director de departamento de Planeamento, Modernização e Inovação, técnico superior Dr. [nome], que substituirá o presidente nas suas faltas e impedimentos.
 
-Doutor Pedro Pinto Coelho de Castello Branco, docente do Instituto Superior das Novas Profissões.
+Doutor [nome], docente do Instituto Superior das Novas Profissões.
 
 Membros suplentes:
 
-Chefe de divisão Jurídica, técnica superior Dr.ª Maria da Conceição Pacheco Centeno Santa Clara Gomes.
+Chefe de divisão Jurídica, técnica superior Dr.ª [nome].
 
-Vice-presidente, Dr.ª Maria Joaquina Baptista Quintans de Matos.
+Vice-presidente, Dr.ª [nome].
 
 20 de Outubro de 2010. - O Presidente da Câmara, Júlio José Monteiro Barroso.
 

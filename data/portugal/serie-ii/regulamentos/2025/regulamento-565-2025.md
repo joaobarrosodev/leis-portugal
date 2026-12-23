@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1105,7 +1107,7 @@ Valores de referência para os sub-parâmetros dendrométricos relativos ao crit
 | Eucalyptus globulus | Eucalipto | 6.00 |
 | Fraxinus angustifólia | Freixo | 3.50 |
 | Magnólia grandiflora | Magnólia | 2.50 |
-| Olea Europaea | Oliveira | 2.50 |
+| [nome] | Oliveira | 2.50 |
 | Pinus pinaster | Pinheiro bravo | 2.50 |
 | Pinus pinea | Pinheiro manso | 3.50 |
 | Platanus spp | Plátano | 4.00 |

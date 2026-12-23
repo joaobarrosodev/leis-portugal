@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Deliberação n.º 709/2006
 
-Deliberação n.º 709/2006. - Delegação e subdelegação de competências. - Ao abrigo dos n.os 3 e 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o conselho de administração deliberou delegar e subdelegar na vogal executiva do conselho de administração Dr.ª Regina Helena Lopes Dias Bento a competência para a prática dos seguintes actos:
+Deliberação n.º 709/2006. - Delegação e subdelegação de competências. - Ao abrigo dos n.os 3 e 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o conselho de administração deliberou delegar e subdelegar na vogal executiva do conselho de administração Dr.ª [nome] a competência para a prática dos seguintes actos:
 
 1) Acompanhar e avaliar sistematicamente a actividade desenvolvida pelo Hospital, designadamente responsabilizando os diferentes sectores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos da qualidade dos serviços prestados;
 

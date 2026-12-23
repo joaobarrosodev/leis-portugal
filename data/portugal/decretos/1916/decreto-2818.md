@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2818-1916-258339
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2818-1916-258339
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/23900/10661067.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:13:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2a91ac03bce96c7a47e853a1aa4f2f6412fe92f4b40805c847bc554ef0eae407
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:13:05Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2818
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23900/10661067.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23900/10661067.pdf)
+
+Atendendo ao que requereu a «Beira Junction Railway (Port Beira to Fontesville) Limited», sociedade anónima legalmente cónstitúída em Inglaterra, com a sua sede em Londres, pedindo a necessária autorização para adquirir e conservar por mais de dez anos a posse do «stand» n.º 220 do pôrto da Beira, território de Manica e Sofala, para o que fixou o capital de 5:000 libras esterlinas ;
+
+Tendo em atenção o que da escritura da sociedade consta e o disposto no § único do artigo 2.º do decreto de 23 de Dezembro de 1899 e § 2.º do artigo 162.º do Código Comercial Português;
+
+Hei por bem, em conformidade com o parecer da Procuradoria Geral da República, de 24 de Outubro próximo passado, e tendo ouvido a Companhia de Moçambique, conceder à «Beira Junction Railway (Port Beira to Fontesville), Limited», autorização para adquirir e conservar por mais de dez anos a posse do referido «stand» n.º 220, para os fins do seu contrato social e nele espeeificados, nos termos do § 1.º do artigo 35.º do Código Civil Português e mais legislação em vigor, ficando, porêm, expresso que carecerá de prévia e especial autorização para a aquisição de quaisquer novos mobiliários que, para o fim do seu contrato especial, deseje adquirir e que esta concessão não envolve nenhuma responsabilidade, directa ou indirecta, do Govêrno, em actos próximos ou remotos que importem às relações entre a «Beira Junction Raiiway (Port Beira to Fontesville), Limited», o a Companhia de Moçambique, nos termos da portaria ministerial, de 10 de Abril de 1905.
+
+O Presidente do Ministério e Ministro das Colônias assim o tenha entendido e faça execntar. Paços do Govêrno “da República, 25 de Novembro de 1916. — BeRNARDINO MacHADO — António José de Almeida.

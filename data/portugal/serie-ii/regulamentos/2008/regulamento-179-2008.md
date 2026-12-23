@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Regulamento n.º 179/2008
 
-Célia de Fátima da Assunção Correia, Directora do Departamento de Suporte Técnico e Administrativo em regime de substituição:
+[nome], Directora do Departamento de Suporte Técnico e Administrativo em regime de substituição:
 
 Faz público, que a Assembleia Municipal de Lagos, na sua Sessão Ordinária de Fevereiro/2008, realizada a 25/02/2008, aprovou o Regulamento Municipal das Compensações devidas pela Perequação Compensatória e Fundo de Compensações do Plano de Urbanização da Meia Praia, o qual entrará em vigor 15 dias após publicação no Diário da República.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,8 +78,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2003990:por
-  label: "Exonerado o licenciado Alexandre António Alves Chaves, do cargo de governador civil de Vila Real, nomeado pela presente\
-    \ resolução, pela RES.24/2009.26.11.2009.PCM, DR.IIS [230] de 26.11.2009\0\0"
+  label: "Exonerado o licenciado [nome], do cargo de governador civil de Vila Real, nomeado pela presente resolução, pela\
+    \ RES.24/2009.26.11.2009.PCM, DR.IIS [230] de 26.11.2009\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/24-2009-2003990
   date: '2009-11-26'
 - type: cites
@@ -102,9 +104,9 @@ validation:
 
 Nos termos das alíneas d) e e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Sob proposta do Ministro da Administração Interna, nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 252/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-1992-584790), de 19 de Novembro, exonerar, a seu pedido, do cargo de governador civil de Vila Real o Dr. António Alves Martinho.
+1 - Sob proposta do Ministro da Administração Interna, nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 252/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-1992-584790), de 19 de Novembro, exonerar, a seu pedido, do cargo de governador civil de Vila Real o Dr. [nome].
 
-2 - Nos termos da mesma disposição, e sob proposta do Ministro da Administração Interna, nomear para o cargo de governador civil de Vila Real o Dr. Alexandre António Alves Chaves.
+2 - Nos termos da mesma disposição, e sob proposta do Ministro da Administração Interna, nomear para o cargo de governador civil de Vila Real o Dr. [nome].
 
 3 - Estabelecer que a presente resolução produz efeitos a partir de 26 de Janeiro de 2009.
 

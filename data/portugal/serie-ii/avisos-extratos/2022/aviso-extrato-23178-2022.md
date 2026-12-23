@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Aviso (extrato) n.º 23178/2022
 
-Nos termos do n.º 5 do artigo 81.º do Código de Processo nos Tribunais Administrativos, torna-se público que o anuncio da citação dos contrainteressados na ação administrativa especial que corre termos no Tribunal Administrativo e Fiscal do Porto, Processo 2097/22.3BEPRT, no qual é Autora Maria da Graça Miguel Martins Vieira e Réu o Instituto Português De Oncologia Do Porto Francisco Gentil, E. P. E., se encontra publicado no placard do Serviço de Gestão de Recursos Humanos do Instituto Português de Oncologia do Porto Francisco Gentil, EPE, sito na Rua Dr. António Bernardino de Almeida, 4200-072 no Porto, e na página eletrónica, em https://ipoporto.pt/en/emprego/procedimento-concursal-comum-para-a-ocupacao-de-15-postos-de-trabalho-na-categoria-de-enfermeiro-especialista/
+Nos termos do n.º 5 do artigo 81.º do Código de Processo nos Tribunais Administrativos, torna-se público que o anuncio da citação dos contrainteressados na ação administrativa especial que corre termos no Tribunal Administrativo e Fiscal do Porto, Processo 2097/22.3BEPRT, no qual é Autora [nome] o Instituto Português De Oncologia Do Porto Francisco Gentil, E. P. E., se encontra publicado no placard do Serviço de Gestão de Recursos Humanos do Instituto Português de Oncologia do Porto Francisco Gentil, EPE, sito na Rua Dr. António Bernardino de Almeida, 4200-072 no Porto, e na página eletrónica, em https://ipoporto.pt/en/emprego/procedimento-concursal-comum-para-a-ocupacao-de-15-postos-de-trabalho-na-categoria-de-enfermeiro-especialista/
 
 Informa-se que os interessados dispõem do prazo de 15 dias para se constituírem como contrainteressados no processo.
 

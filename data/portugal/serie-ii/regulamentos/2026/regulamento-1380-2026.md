@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -519,7 +521,7 @@ O presente regulamento entra em vigor no primeiro dia útil imediato ao da sua p
 | --- | --- |
 | NOME: |  |
 | DESCRIÇÃO DA IDEIA/ PRODUTO/ SERVIÇO: |  |
-| DATA CONSTITUIÇÃO DA EMPRESA:(SE APLICÁVEL) |  |
+| [nome] |  |
 | SETOR DE ATIVIDADE: |  |
 | MERCADO-ALVO: |  |
 | FATORES DIFERENCIADORES DA IDEIA/ PRODUTO/ SERVIÇO: |  |
@@ -693,7 +695,7 @@ Escala de avaliação:
 | Espaço Moinho Nascente | 82,21€/mês |
 | Espaço Moinho Poente | 71,06€/mês |
 | Espaço Moinho Gigante | 75,71€/mês |
-| Espaço Muleta do Tejo | 82,65€/mês |
+| Espaço [nome] | 82,65€/mês |
 | Espaço Moinho de Vento | 40,22€/mês |
 | Barreiro A | 76,80€/mês |
 | Espaço Polis | 46,12€/mês |

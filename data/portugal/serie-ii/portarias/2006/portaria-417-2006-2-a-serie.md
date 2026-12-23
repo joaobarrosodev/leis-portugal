@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 417/2006 (2.ª série)
 
-Portaria n.º 417/2006 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e pela [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, e [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de Junho, exonerar o sargento-mor MQ (9272) João António Varela do cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Brasília, República Federativa do Brasil, cargo para o qual foi nomeado pela portaria n.º 1028/2002 (2.ª série), de 25 de Junho, dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, publicada no Diário da República, 2.ª série, n.º 156, de 9 de Julho de 2002.
+Portaria n.º 417/2006 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e pela [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, e [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de Junho, exonerar o sargento-mor MQ (9272) [nome] do cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Brasília, República Federativa do Brasil, cargo para o qual foi nomeado pela portaria n.º 1028/2002 (2.ª série), de 25 de Junho, dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, publicada no Diário da República, 2.ª série, n.º 156, de 9 de Julho de 2002.
 
 A presente portaria produz efeitos desde 16 de Dezembro de 2005. (Isenta de visto do Tribunal de Contas.)
 

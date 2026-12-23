@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Edital n.º 623/2004 (2.ª série)
 
-Edital n.º 623/2004 (2.ª série). - O juiz auditor do 2.º Tribunal Militar Territorial de Lisboa faz saber que no processo-crime n.º 6/04 deste Tribunal, que o promotor de justiça move contra o réu Paulo Adélio Teixeira Gomes, filho de Adélio Ferreira Gomes e de Maria Albina Gomes Teixeira Ferreira, natural da freguesia de Nazaré, concelho de Luanda, Angola, com última residência conhecida na Rua de Dom Sancho I, Vila Nova de Famalicão, titular do bilhete de identidade n.º 10207366, emitido em 26 de Setembro de 1989, pela prática de um crime de deserção previsto e punido nos artigos 142.º, n.os 1, alínea b), e 2, e 149.º, n.º 1, alínea a), in fine, do Código de Justiça Militar, é o mesmo notificado para se apresentar neste Tribunal, no prazo de 30 dias contados a partir da data da afixação deste edital, sob pena de ser declarado contumaz nos termos do disposto no artigo 335.º do Código de Processo Penal.
+Edital n.º 623/2004 (2.ª série). - O juiz auditor do 2.º Tribunal Militar Territorial de Lisboa faz saber que no processo-crime n.º 6/04 deste Tribunal, que o promotor de justiça move contra o réu [nome], filho de [nome], natural da freguesia de Nazaré, concelho de Luanda, Angola, com última residência conhecida na [morada], titular do bilhete de identidade n.º [número], emitido em [número], pela prática de um crime de deserção previsto e punido nos artigos 142.º, n.os 1, alínea b), e 2, e 149.º, n.º 1, alínea a), in fine, do Código de Justiça Militar, é o mesmo notificado para se apresentar neste Tribunal, no prazo de 30 dias contados a partir da data da afixação deste edital, sob pena de ser declarado contumaz nos termos do disposto no artigo 335.º do Código de Processo Penal.
 
 Para se constar se passou o presente edital e outro de igual teor que vão ser legalmente afixados.
 
-3 de Junho de 2004. - O Juiz Auditor, Cândido Amílcar Madeira Bonifácio Gouveia.
+3 de Junho de 2004. - O Juiz Auditor, [nome].

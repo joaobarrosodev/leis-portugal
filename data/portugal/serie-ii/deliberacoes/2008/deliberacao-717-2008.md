@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2202593:por
 title: Deliberação n.º 717/2008
 short_title: null
-summary: Movimentação interna Paulo Alexandre Queiroz Rodrigues
+summary: Movimentação interna [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 14FEV08 do Conselho Directivo da Administração Regional de Saúde do Centro, I.P.:
 
-Paulo Alexandre Queiroz Rodrigues, Assistente Graduado de Clínica Geral, pertencente ao quadro de pessoal da Administração Regional de Saúde do Centro I.P, - Centro de Saúde de Miranda do Corvo, autorizada a sua movimentação interna para lugar do mesmo quadro, para o Centro de Saúde de Cantanhede, com efeitos a 18FEV08.
+[nome], Assistente Graduado de Clínica Geral, pertencente ao quadro de pessoal da Administração Regional de Saúde do Centro I.P, - Centro de Saúde de Miranda do Corvo, autorizada a sua movimentação interna para lugar do mesmo quadro, para o Centro de Saúde de Cantanhede, com efeitos a 18FEV08.
 
 (Não carece de fiscalização prévia do T.C)
 

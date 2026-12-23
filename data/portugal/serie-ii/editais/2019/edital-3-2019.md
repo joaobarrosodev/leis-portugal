@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -218,7 +220,7 @@ XI. Audiência de interessados
 
 XII. Constituição do júri
 
-Em conformidade com o artigo 13.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), o júri é constituído pelo Doutor Renato Miguel Emídio do Carmo, Professor Auxiliar do ISCTE-IUL e Investigador Responsável do projeto, que preside, pela Doutora Nazaré Saldanha Póvoas da Costa Cabral, Professora Associada da Faculdade de Direito da Universidade de Lisboa e pelo Doutor José Maria Castro Caldas, Investigador Auxiliar do Centro de Estudos Sociais da Universidade de Coimbra.
+Em conformidade com o artigo 13.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), o júri é constituído pelo Doutor [nome], Professor Auxiliar do ISCTE-IUL e Investigador Responsável do projeto, que preside, pela Doutora [nome], Professora Associada da Faculdade de Direito da Universidade de Lisboa e pelo Doutor [nome], Investigador Auxiliar do Centro de Estudos Sociais da Universidade de Coimbra.
 
 XIII - Política de não discriminação e de igualdade de acesso
 

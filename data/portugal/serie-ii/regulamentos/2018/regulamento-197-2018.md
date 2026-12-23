@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -290,15 +292,15 @@ As reuniões, sempre que necessárias, serão convocadas pelo Presidente da Câm
 
 2 - O edital deverá ser afixado nos locais habituais e enviado aos seguintes organismos:
 
-a) Conservatória do Registo Civil, Predial, Comercial e Cartório Notarial de Góis;
+a) Conservatória do Registo Civil, Predial, Comercial e [nome];
 
 b) Serviço de Finanças de Góis;
 
-c) CTT Correios de Portugal, Sociedade Aberta - Loja CTT de Góis;
+c) CTT Correios de Portugal, Sociedade Aberta - [nome];
 
 d) Tribunal Judicial da Comarca de Arganil;
 
-e) GNR - Posto Territorial de Góis;
+e) GNR - Posto Territorial [nome];
 
 f) Juntas de Freguesia do Concelho de Góis.
 

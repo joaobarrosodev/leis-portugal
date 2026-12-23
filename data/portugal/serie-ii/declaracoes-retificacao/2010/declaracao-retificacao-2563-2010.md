@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Por se ter verificado inexactidão no aviso (extracto) n.º 24393/2010, publicad
 
 Deverá ainda acrescentar-se o seguinte: «12 - Documentos exigidos - [...] documento comprovativo da inscrição como membro efectivo na respectiva Ordem (Ref.as A, C e D)».
 
-26 de Novembro de 2010. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento de Administração Geral, Maria Paula Cordeiro Ascensão.
+26 de Novembro de 2010. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento de Administração Geral, [nome].
 
 304006027

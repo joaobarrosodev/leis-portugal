@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Torna-se, porém, necessário desenvolver e clarificar as regras aplicáveis à 
 
 Este Regulamento, para além, dos normativos acima referidos, atende a um conjunto de diplomas com especial relevância para o tratamento das questões suscitadas pela utilização dos meios de comunicação electrónicas, designadamente a [Lei n.º 67/98](https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857), de 26 de Outubro (Lei da Protecção de Dados Pessoais); a [Resolução do Conselho de Ministros n.º 94/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/94-1999-428858), de 29 de Julho (Documento Orientador da Iniciativa Nacional para o Comércio Electrónico); e o [Decreto-Lei n.º 290-D/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-d-1999-445741), de 2 de Agosto (Regime jurídico aplicável aos documentos electrónicos e da assinatura digital). Igualmente deve ter-se presente, no que respeita à comercialização de fundos de investimento, o disposto no [Regulamento da CMVM n.º 24/99](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/24-2000-2268273).
 
-Assim, ao abrigo do disposto no artigo 351.º e na alínea b) do n.º 1 do artigo 353.º, ambos do Código dos Valores Mobiliários, o conselho directivo da Comissão do Mercado de Valores Mobiliários (CMVM), ouvidas a Associação Portuguesa de Bancos e a Associação Portuguesa de Sociedades Corretoras e Financeiras de Corretagem, aprovou o seguinte Regulamento:
+Assim, ao abrigo do disposto no artigo 351.º e na alínea b) do n.º 1 do artigo 353.º, ambos do Código dos Valores Mobiliários, o conselho directivo da Comissão do Mercado de Valores Mobiliários (CMVM), ouvidas a Associação Portuguesa de Bancos e a Associação Portuguesa de Sociedades [nome], aprovou o seguinte Regulamento:
 
 ###### Artigo 1.º — Âmbito
 

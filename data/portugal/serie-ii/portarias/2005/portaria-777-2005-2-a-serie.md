@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TMMEL:
 
 Major:
 
-CAP TMMEL Q 040403-K, João Artur Frazão Venâncio Santos, BALUM.
+CAP TMMEL Q [número], [nome], BALUM.
 
-CAP TMMEL Q 040402-A, Luís Manuel Mendes Martins, AFA.
+CAP TMMEL Q [número], [nome], AFA.
 
-CAP TMMEL Q 045146-A, João António Valadares Couto, BA6.
+CAP TMMEL Q [número], [nome], BA6.
 
 Preenchem as vagas em aberto no respectivo quadro especial, criadas pelo despacho n.º 19/05/A, de 29 de Abril, do CEMFA.
 

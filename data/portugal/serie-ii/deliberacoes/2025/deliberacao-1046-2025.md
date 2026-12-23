@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:928855680:por
 title: Deliberação n.º 1046/2025
 short_title: null
-summary: Nomeação do presidente do conselho de administração, Hugo Miguel Marreiros Henrique Pereira, para o mandato de 2021-2025.
+summary: Nomeação do presidente do conselho de administração, [nome], para o mandato de 2021-2025.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

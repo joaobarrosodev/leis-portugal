@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21593-1932-564023
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21593-1932-564023
+  content_url: https://files.diariodarepublica.pt/1s/1932/08/18800/17251726.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:04:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 68e6c0961ea20dcc99ff86fcb23e05b0c2f371099bbf833258bcaf64ca104865
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:04:35Z'
+  checked_at: '2026-12-23T14:48:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21593
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/08/18800/17251726.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/08/18800/17251726.pdf)
+
+Tornando-so necossário socorrer urgontemente os povos dos concelhos da Povoação e do Nordesto, distrito de Ponta Delgada, sinistrados pelo cataclismo ocorrido no dia 5 de Agosto corrente:
+
+Em nome da Nação, o Govêrno da República Portugucsa decreta, para valer como lci, o seguinte:
+
+Artigo 1.º É inscrita a quantia de 500.000$ no orçamento da despesa do Ministério do Interior para o actual ano económico de 1932-1933, onde constituirá o capíperto tr terre aa mm era mea tulo 9.º e artigo 243.º sob a rubrica: «Para socorrer os povos dos concelhos da Povoação e de Nordeste, distrito de Ponta Delgada, sinistrados pelo cataclismo sismico ocorrido em 5 de Agosto de 1932».
+
+Art. 2.º A importância referida no artigo anterior será administrada e distribuída por uma comissão, funcionando na sede do distrito, sob a presidência do respectivo governador civil, e constituída pelos seguintes vogais: director de finanças, presidente da Junta Geral, presidente da Câmara Municipal da sede do distrito, presidente da Associação Comercial e inspector de saúde, podendo delegar as suas atribuições nas entidades dos referidos concelhos que julgar conveniente.
+
+Art. 3.º fisto decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 12 de Agosto de 1932. — ANTÓNIO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Dantel Rodrigues de Sousa — Anibal de Mesquita Guimardis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

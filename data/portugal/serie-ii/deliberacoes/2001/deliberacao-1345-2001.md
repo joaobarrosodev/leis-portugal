@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1345/2001
 
-Deliberação n.º 1345/2001. - A empresa Glaxo Wellcome Farmacêutica, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Imigranq, solução para pulverização nasal, 10 mg/0,1 ml e 20 mg/0,1 ml, consubstanciada na autorização com os registos n.os 2539583, 2539682, 2711786, 2711885, 2711984, 2712081, 2539781, 2539880, 2712180, 2539989, 2712289 e 2712388, concedida em 7 de Junho de 1997.
+Deliberação n.º 1345/2001. - A empresa [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Imigranq, solução para pulverização nasal, 10 mg/0,1 ml e 20 mg/0,1 ml, consubstanciada na autorização com os registos n.os 2539583, 2539682, 2711786, 2711885, 2711984, 2712081, 2539781, 2539880, 2712180, 2539989, 2712289 e 2712388, concedida em 7 de Junho de 1997.
 
 As AIM dos medicamentos de uso humano têm uma validade de cinco anos, podendo ser renovadas por iguais períodos a pedido do seu titular, pelo menos 90 dias antes do termo da autorização.
 

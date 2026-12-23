@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 236/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 30 de Dezembro de 2002:
 
-Maria Alice Cabugueira, assistente hospitalar de ginecologia e obstetrícia do quadro do Hospital de D. Estefânia - ao abrigo do disposto no n.º 3 do artigo 31.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, que altera o artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, efectuou declaração de opção pelo regime de trabalho de dedicação exclusiva com o horário semanal de trabalho de quarenta e duas horas, com início em 1 de Janeiro de 2003.
+[nome], assistente hospitalar de ginecologia e obstetrícia do quadro do Hospital de D. Estefânia - ao abrigo do disposto no n.º 3 do artigo 31.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, que altera o artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, efectuou declaração de opção pelo regime de trabalho de dedicação exclusiva com o horário semanal de trabalho de quarenta e duas horas, com início em 1 de Janeiro de 2003.
 
 9 de Janeiro de 2003. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

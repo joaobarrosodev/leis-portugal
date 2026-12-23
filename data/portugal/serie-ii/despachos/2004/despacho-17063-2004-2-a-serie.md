@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,8 +105,8 @@ Considerando que, nos termos do n.º 5 da referida resolução, o grupo de traba
 
 Sob proposta do responsável do grupo de trabalho, designo para integrar a sua composição:
 
-O Prof. Erich Reinhardt;
+O Prof. [nome];
 
-O Prof. Doutor Jacinto Jorge Carvalhal.
+O Prof. [nome].
 
 21 de Julho de 2004. - A Ministra da Ciência, Inovação e Ensino Superior, Maria da Graça Martins da Silva Carvalho.

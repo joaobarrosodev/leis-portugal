@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1175/2001 - AP. - Por deliberação do conselho de administração de 3 de Abril de 2001:
 
-Dr.ª Maria Teresa Portela Queiroz Melo e Alvim Poole da Costa, técnica superior de 2.ª classe, escalão 1, índice 400, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - promovida, precedendo concurso, a técnica superior de 1.ª classe, escalão 1, índice 460, do quadro do Subgrupo Hospitalar dos Capuchos e Desterros, com efeitos desde 3 de Abril de 2001, ficando exonerada do anterior lugar desde a mesma data. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], técnica superior de 2.ª classe, escalão 1, índice 400, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - promovida, precedendo concurso, a técnica superior de 1.ª classe, escalão 1, índice 460, do quadro do Subgrupo Hospitalar dos Capuchos e Desterros, com efeitos desde 3 de Abril de 2001, ficando exonerada do anterior lugar desde a mesma data. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 31 de Maio de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

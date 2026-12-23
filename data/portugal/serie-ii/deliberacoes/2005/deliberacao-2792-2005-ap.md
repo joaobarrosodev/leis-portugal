@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 2792/2005 - AP. - Por despacho da vogal do conselho de admini
 
 Centro de Saúde dos Carvalhos:
 
-Cristina Maria Alves Teixeira - início em 21 de Março de 2005.
+[nome] - início em 21 de Março de 2005.
 
-Cristina Maria Novais Silva - início em 9 de Março de 2005.
+[nome] - início em 9 de Março de 2005.
 
-Dulce Marlene Silva Pereira - início em 9 de Março de 2005.
+[nome] - início em 9 de Março de 2005.
 
-Ivo Costa Gomes - início em 9 de Março de 2005.
+[nome] - início em 9 de Março de 2005.
 
-Luzia Conceição Oliveira Ferreira - início em 9 de Março de 2005.
+[nome] - início em 9 de Março de 2005.
 
-Pedro Manuel Pereira Quintas - início em 10 de Fevereiro de 2005.
+[nome] - início em 10 de Fevereiro de 2005.
 
-Rosinda Sofia Pereira Martins - início em 9 de Março de 2005.
+[nome] - início em 9 de Março de 2005.
 
-Rute Sofia Pereira Martins - início em 7 de Abril de 2005.
+[nome] - início em 7 de Abril de 2005.
 
-Sonia Cristina Bessa Teixeira - início em 14 de Abril de 2005.
+[nome] - início em 14 de Abril de 2005.
 
 4 de Julho de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

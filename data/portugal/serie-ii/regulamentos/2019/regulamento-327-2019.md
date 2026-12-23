@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Regulamento n.º 327/2019
 
-Ao abrigo do disposto no [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março e no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, republicado na sua redação atual no [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, a Escola Superior de Saúde Egas Moniz torna público a alteração ao seu [Regulamento n.º 502/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/502-2015-69927746) do Concurso de Acesso e Ingresso aos Cursos Técnicos Superiores Profissionais, de 3 de agosto publicado na 2.ª série, n.º 149, do Diário da República. Após aprovação pelos órgãos competentes deste estabelecimento de ensino a Egas Moniz - Cooperativa de Ensino Superior, C. R. L., sua entidade instituidora, manda publicar o referido Regulamento.
+Ao abrigo do disposto no [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março e no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, republicado na sua redação atual no [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, a Escola Superior de Saúde [nome] torna público a alteração ao seu [Regulamento n.º 502/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/502-2015-69927746) do Concurso de Acesso e Ingresso aos Cursos Técnicos Superiores Profissionais, de 3 de agosto publicado na 2.ª série, n.º 149, do Diário da República. Após aprovação pelos órgãos competentes deste estabelecimento de ensino a Egas Moniz - Cooperativa de Ensino Superior, C. R. L., sua entidade instituidora, manda publicar o referido Regulamento.
 
 26 de março de 2019. - O Presidente da Direção, José João Baltazar Mendes.
 
@@ -122,7 +124,7 @@ Regulamento do Concurso de Acesso e Ingresso aos Cursos Técnicos Superiores Pro
 
 ###### Artigo 1.º — Âmbito
 
-O presente Regulamento estabelece as condições de acesso e ingresso na Escola Superior de Saúde Egas Moniz (ESSEM) para os Cursos Técnicos Superiores Profissionais (CTeSP), bem como as normas para a realização das provas especialmente adequadas à avaliação da capacidade para a frequência dos referidos cursos, conforme estabelecido no [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937) de 18 de março e no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual. Este Regulamento contempla um edital, a publicar anualmente, que estipulará o número de vagas disponíveis de acordo com o limite de vagas definido no momento do registo do respetivo curso, prazos de candidatura, datas de realização das provas, reclamação, propinas, matrícula e inscrição.
+O presente Regulamento estabelece as condições de acesso e ingresso na Escola Superior de Saúde [nome] (ESSEM) para os Cursos Técnicos Superiores Profissionais (CTeSP), bem como as normas para a realização das provas especialmente adequadas à avaliação da capacidade para a frequência dos referidos cursos, conforme estabelecido no [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937) de 18 de março e no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual. Este Regulamento contempla um edital, a publicar anualmente, que estipulará o número de vagas disponíveis de acordo com o limite de vagas definido no momento do registo do respetivo curso, prazos de candidatura, datas de realização das provas, reclamação, propinas, matrícula e inscrição.
 
 ###### Artigo 2.º — Periodicidade
 

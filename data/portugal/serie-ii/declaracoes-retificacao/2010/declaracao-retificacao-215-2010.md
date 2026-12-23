@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,21 +93,21 @@ No ponto, onde se lê:
 
 Projecto de lista de classificação final
 
-Luís Filipe Dias de Azevedo da Silva - 16,8
+[nome] - 16,8
 
-Carla Judite Alves Aleixo Mendeiros - 12,0
+[nome] - 12,0
 
 deve ler-se:
 
 Projecto de lista de classificação final
 
-Luís Filipe Dias de Azevedo da Silva - 16,8.
+[nome] - 16,8.
 
-Carla Judite Alves Aleixo Mendeiros - 12.
+[nome] - 12.
 
 Candidatos excluídos:
 
-Marta Alexandra Inácio de Sousa Ferro (*).
+[nome] (*).
 
 Legenda:
 

@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 667/2002 (2.ª série)
 
-Edital n.º 667/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho Distrital de Lisboa no processo disciplinar n.º 133/D/97, foi aplicada ao Dr. Raimundo Abel Palhares Traça, que também usa Raimundo Palhares Traça, titular da cédula profissional n.º 4198 L, a pena de 12 anos de suspensão, por violação do disposto nos artigos 76.º, n.os 1 e 3, 78.º, alínea a), e 79.º, alíneas a) e f), do Estatuto da Ordem dos Advogados.
+Edital n.º 667/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho Distrital de Lisboa no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena de 12 anos de suspensão, por violação do disposto nos artigos 76.º, n.os 1 e 3, 78.º, alínea a), e 79.º, alíneas a) e f), do Estatuto da Ordem dos Advogados.
 
 A contagem da pena terá início a partir do dia seguinte àquele que tiver lugar o levantamento da suspensão da inscrição, situação em que presentemente se encontra.
 

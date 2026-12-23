@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ b) Autorizar, nos mesmos termos previstos na alínea anterior, a realização de
 
 a) Autorizar a realização de despesas relativas a acções de formação, financiadas pelo POEFDS, eixo III, ou programas comunitários de apoio, incluindo a comparticipação que o Instituto se encontre obrigado a assegurar por contrato, desde que observadas as normas legais em vigor relativas à realização de despesas públicas e até aos montantes previstos na alínea d) do n.º 1 anterior.
 
-4 - Delegar no administrador do Instituto Politécnico do Porto, Orlando de Freitas Barreiro Fernandes, as competências para:
+4 - Delegar no administrador do Instituto Politécnico do Porto, [nome], as competências para:
 
 a) Promover a elaboração do plano de actividades e dos planos financeiros anuais e plurianuais;
 

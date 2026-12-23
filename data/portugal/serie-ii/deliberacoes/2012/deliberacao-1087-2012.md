@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ Nomeados em Comissão de Serviço como Adjuntos da Direção Clínica, a partir 
 
 Direção Clínica dos Cuidados de Saúde Hospitalares:
 
-Maria de Fátima Santos Caratão, Chefe de Serviço de Cirurgia Geral;
+[nome], Chefe de Serviço de Cirurgia Geral;
 
-Pedro Nuno Pinheirinho Cruz Costa, Assistente de Medicina Interna;
+[nome], Assistente de Medicina Interna;
 
 Direção Clínica dos Cuidados de Saúde Primários:
 
-João José da Silva de Pina Manique, Chefe de Serviço de Clínica Geral;
+[nome], Chefe de Serviço de Clínica Geral;
 
-António Manuel Godinho de Oliveira Matos, Chefe de Serviço de Clínica Geral;
+[nome], Chefe de Serviço de Clínica Geral;
 
-Maria Margarida Carvalho de Brito Rosa, Assistente Graduada de Clínica Geral.
+[nome], Assistente Graduada de Clínica Geral.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

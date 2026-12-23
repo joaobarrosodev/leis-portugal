@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,19 +186,19 @@ Entrevista profissional de selecção (EPS).
 
 16 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Maria Vitória Pereira de Almeida, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais efectivos:
 
-Maria Neto da Cruz Leitão, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
-João José de Sousa Franco, professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais suplentes:
 
-Lígia Maria Ferreira Catarino Costa Silva, professora-coordenadora da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Dr. [nome].
 
-Ana Maria Correia Albuquerque Queiroz, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
 17 - A presidente do júri é substituída nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

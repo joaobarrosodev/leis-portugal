@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 253/2000 (2.ª série) - AP
 
-Edital n.º 253/2000 (2.ª série) - AP. - Dr. António Maria dos Santos Sousa, presidente da Câmara Municipal do concelho da Murtosa:
+Edital n.º 253/2000 (2.ª série) - AP. - Dr. [nome] dos Santos Sousa, presidente da Câmara Municipal do concelho da Murtosa:
 
 Torna público, na qualidade de presidente do Conselho Municipal de Segurança da Murtosa que, no uso da competência referida na alínea l) do n.º 1 do artigo 53.º da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, conjugada com os n.os 1 e 3 do artigo 6.º da [Lei n.º 33/98](https://diariodarepublica.pt/dr/detalhe/lei/33-1998-424491), de 18 de Julho, a Assembleia Municipal da Murtosa, na sua sessão ordinária de 19 de Fevereiro de 2000, aprovou definitivamente o Regulamento do Conselho Municipal de Segurança da Murtosa, que produz efeitos a partir dessa data.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2465520:por
 title: Declaração de Rectificação n.º 325/2011
 short_title: null
-summary: Correcção da categoria da Doutora Maria Gabriel Bulas Cruz
+summary: Correcção da categoria da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 325/2011
 
-Por ter saído com inexactidão o aviso n.º 3408/2011, publicado no Diário da República, 2.ª série, n.º 22, de 1 de Fevereiro de 2011, rectifica-se que onde se lê «Doutora Maria Gabriel Moreno Bulas Cruz, Professora Auxiliar» deve ler-se «Doutora Maria Gabriel Moreno Bulas Cruz, professora associada».
+Por ter saído com inexactidão o aviso n.º 3408/2011, publicado no Diário da República, 2.ª série, n.º 22, de 1 de Fevereiro de 2011, rectifica-se que onde se lê «Doutora [nome], Professora Auxiliar» deve ler-se «Doutora [nome], professora associada».
 
 1 de Fevereiro de 2011. - O Administrador, Rui Jorge Santos.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2309054:por
 title: Portaria n.º 260/2008
 short_title: null
-summary: Portaria de ingresso na especialidade TS do 1SAR SS 092693-A, Luís Miguel da Cunha Gonçalves
+summary: Portaria de ingresso na especialidade TS do 1SAR SS [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Quadro de Oficiais TS
 
 ALF, o:
 
-1SAR SS 092693 A Luís Miguel da Cunha Gonçalves Caso
+1SAR SS [número] A [nome]
 
 Conta a antiguidade desde 01 OUT 06 e os efeitos administrativos desde 02 OUT 06.
 

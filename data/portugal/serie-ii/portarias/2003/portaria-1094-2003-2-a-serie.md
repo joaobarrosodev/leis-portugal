@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1094/2003 (2.ª série)
 
-Portaria n.º 1094/2003 (2.ª série). - Considerando que Luísa Maria da Silva Henriques dos Santos encontra-se provida no lugar de assessor principal da carreira técnica superior do quadro de pessoal do ex-Instituto para a Cooperação Científica e Tecnológica Internacional, a extinguir quando vagar;
+Portaria n.º 1094/2003 (2.ª série). - Considerando que [nome] encontra-se provida no lugar de assessor principal da carreira técnica superior do quadro de pessoal do ex-Instituto para a Cooperação Científica e Tecnológica Internacional, a extinguir quando vagar;
 
 Considerando que a referida funcionária requereu a sua transferência para o quadro de pessoal da Fundação para a Ciência e a Tecnologia, tendo a mesma obtido despacho de concordância do presidente desta Fundação;
 

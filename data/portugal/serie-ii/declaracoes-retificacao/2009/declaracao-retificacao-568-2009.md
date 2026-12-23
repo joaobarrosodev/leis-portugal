@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 568/2009
 
-Para os devidos efeitos se rectifica o aviso desta Câmara Municipal, n.º 301282143, publicado no Diário da República, 2.ª série, n.º 24, de 04/02/2008, onde se lê: "Joaquim Francisco Pais da Silva, no lugar de engenheiro civil assessor principal.", deverá ler-se: "Joaquim Francisco Pais da Silva, no lugar de engenheiro civil assessor principal, escalão 1, a partir de 24/11/2008".
+Para os devidos efeitos se rectifica o aviso desta Câmara Municipal, n.º 301282143, publicado no Diário da República, 2.ª série, n.º 24, de 04/02/2008, onde se lê: "[nome], no lugar de engenheiro civil assessor principal.", deverá ler-se: "[nome], no lugar de engenheiro civil assessor principal, escalão 1, a partir de 24/11/2008".
 
 4 de Fevereiro de 2009. - A Vereadora do Pelouro de Recursos Humanos, Maria Guilhermina Pinhal Ruivo.
 

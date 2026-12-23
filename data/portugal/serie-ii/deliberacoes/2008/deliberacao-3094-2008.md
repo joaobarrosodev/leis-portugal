@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1528001:por
 title: Deliberação n.º 3094/2008
 short_title: null
-summary: Pedido de transferência de estabelecimento da Dr.ª Ana Isabel Miranda Afonso
+summary: Pedido de transferência de estabelecimento da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 3094/2008
 
-Por deliberação das Entidades Competentes, foi autorizada a transferência da Interna do Internato Médico, Ana Isabel Miranda Afonso, do Hospital Santa Maria Maior, E. P. E. - Barcelos, para este o Centro Hospitalar do Barlavento Algarvio, E. P. E., ao abrigo do artigo 58.º, da [Portaria n.º 183/2006](https://diariodarepublica.pt/dr/detalhe/portaria/183-2006-676200) de 22/02, com efeitos a 1 de Novembro de 2008. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação das Entidades Competentes, foi autorizada a transferência da Interna do Internato Médico, [nome], do Hospital Santa Maria Maior, E. P. E. - Barcelos, para este o Centro Hospitalar do Barlavento Algarvio, E. P. E., ao abrigo do artigo 58.º, da [Portaria n.º 183/2006](https://diariodarepublica.pt/dr/detalhe/portaria/183-2006-676200) de 22/02, com efeitos a 1 de Novembro de 2008. (Isento de fiscalização prévia do Tribunal de Contas)
 
 14 de Novembro de 2008. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.

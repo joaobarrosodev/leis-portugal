@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1731/2002 - AP. - Por deliberação do conselho de administração de 30 de Abril de 2002:
 
-Dr. José Luís Costa Guedes da Silva, assistente graduado de cirurgia geral do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - autorizada a passagem ao regime de deicação exclusiva, quarenta e duas horas semanais, com efeitos a 3 de Junho de 2002.
+Dr. [nome], assistente graduado de cirurgia geral do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - autorizada a passagem ao regime de deicação exclusiva, quarenta e duas horas semanais, com efeitos a 3 de Junho de 2002.
 
 25 de Julho de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

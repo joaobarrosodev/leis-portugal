@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ Declaração de rectificação n.º 1797/2010
 
 Para os devidos efeitos se declara que o aviso n.º 16714/2010, relativo à abertura de dois procedimentos concursais, publicado no Diário da República, 2.ª série, n.º 162, de 20 de Agosto de 2010, saiu com as seguintes inexactidões, que assim se rectificam:
 
-No n.º 22. 1 - Referência A, relativamente à constituição do júri, onde se lê «Presidente: Miguel Filipe dos Santos Ferreira» deve ler-se «Presidente - Miguel Filipe Ferreira dos Santos Rocha.»
+No n.º 22. 1 - Referência A, relativamente à constituição do júri, onde se lê «Presidente: [nome]» deve ler-se «Presidente - [nome].»
 
-No n.º 22. 2 - Referência B, relativamente à constituição do júri, onde se lê «Presidente: Miguel Filipe dos Santos Ferreira» deve ler-se «Presidente - Miguel Filipe Ferreira dos Santos Rocha.»
+No n.º 22. 2 - Referência B, relativamente à constituição do júri, onde se lê «Presidente: [nome]» deve ler-se «Presidente - [nome].»
 
 20 de Agosto de 2010. - O Presidente, José Maria Bento de Sousa.
 

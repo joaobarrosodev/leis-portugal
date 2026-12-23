@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2829-1916-261351
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2829-1916-261351
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/24100/10771077.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:15:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5ec0e07a1121997a367dfc4a578fc498a6c94806014c055e3723a538e68e909a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:15:57Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2829
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24100/10771077.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24100/10771077.pdf)
+
+-- Sob proposta do Ministro das Colónias, usando da faculdade conferida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa, o ouvido o Conselho de Ministros: hei por bem decretar o seguinte:
+
+Artigo 1.º 44 suprimido um lugar de segundo oficial e . criado um lugar de primeiro oficial nos correios da província de 8. Tomé e Principe, sendo colocado neste novo . lugar o segundo oficial mais antigo.
+
+Art. 2.º O director dos correios da referida província . terá os vencimentos do 8404 de categoria e 6602 de exercício, e o primeiro oficial terá os vencimentos de 6008 de categoria e 5003 de exercício.
+
+§ único. Ao director dos correios deixará de ser abonada a gratificação como chefe da estação de S. Tomé.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Novembro de 1916. — BERNARDINO MACHADO — António José de Almeida.

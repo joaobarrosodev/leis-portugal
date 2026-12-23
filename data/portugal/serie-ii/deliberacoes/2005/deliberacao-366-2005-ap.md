@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 366/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Maria Leonor Vieira Peixeiro, a. administrativa - início em 1 de Setembro de 2004.
+[nome], a. administrativa - início em 1 de Setembro de 2004.
 
 Centro de Saúde de Mirandela - Torre de D'Chama:
 
-Maria Helena Afonso Pires Mariano, a. administrativa - início em 21 de Junho de 2004.
+[nome], a. administrativa - início em 21 de Junho de 2004.
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Maria Beatriz Pires Fernandes, a. administrativa - início em 7 de Julho de 2004.
+[nome], a. administrativa - início em 7 de Julho de 2004.
 
-Rui dos Santos Fernandes Gonçalves, a. administrativo - ínicio em 7 de Julho de 2004.
+[nome], a. administrativo - ínicio em 7 de Julho de 2004.
 
-Cristina Maria Rodrigues Fernandes, a. administrativa - início em 1 de Junho de 2004.
+[nome], a. administrativa - início em 1 de Junho de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

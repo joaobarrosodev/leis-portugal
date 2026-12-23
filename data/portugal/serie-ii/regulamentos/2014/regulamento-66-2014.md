@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -479,7 +481,7 @@ O presente Regulamento entra em vigor no primeiro dia do mês seguinte ao da sua
 
 Veículos ligeiros
 
-Matrícula 51-HV-16
+Matrícula [número]
 
 N.º identificador via verde 05.413.887.818
 
@@ -501,11 +503,11 @@ Data da 1.ª matrícula 2009-06-30
 
 Afetação IPCA
 
-Local de recolha Av. Dr. Sidónio Pais, n.º 222 - 4750-333 Barcelos
+Local de recolha Av. [morada] - [morada] Barcelos
 
 Veículos ligeiros mistos
 
-Matrícula 06-74-SZ
+Matrícula [número]
 
 N.º identificador via verde 26.732.449.429
 

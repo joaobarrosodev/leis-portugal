@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,6 +172,6 @@ b) 90 % das receitas reverte para o CIICESI, quando desenvolvida no âmbito dest
 
 2 - O presente Regulamento poderá ser objeto a todo o momento de especificações que contribuam para a melhoria da eficácia prática dos procedimentos a ele inerentes, através de despacho do Presidente da ESTGF.
 
-3 de agosto de 2012. - O Presidente da ESTGF.IPP, Luís da Costa Lima.
+3 de agosto de 2012. - O Presidente da ESTGF.IPP, [nome].
 
 206348135

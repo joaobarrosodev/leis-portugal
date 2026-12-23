@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,7 +215,7 @@ l) Rua Duque de Cadaval;
 
 m) Rua 1.º de Maio;
 
-n) Travessa perpendicular entre a Rua de S. Sebastião e Cónego Almeida;
+n) Travessa perpendicular entre a Rua de S. Sebastião e [nome];
 
 o) Rua das Fontainhas;
 
@@ -299,7 +301,7 @@ c) Rua 1.º de Maio;
 
 d) Travessa da Forja;
 
-e) Rua das Fontainhas (troço entre a rua Dr. Higino de Sousa e a rua 1.º de Maio).
+e) Rua das Fontainhas (troço entre a rua Dr. [nome] e a rua 1.º de Maio).
 
 2 - É proibido o trânsito no sentido Sul/Norte nas seguintes ruas ou arruamentos:
 

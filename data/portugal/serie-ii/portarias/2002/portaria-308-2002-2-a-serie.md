@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 308/2002 (2.ª série)
 
-Portaria n.º 308/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante os cadetes graduados em aspirante da classe de fuzileiros em regime de contrato Leonel Alexandre Calixto (9602600), Paulo Jorge da Conceição Domingues (9602300), Rui Pedro Duarte de Almeida (9601500), Firmino Carlos Afonso Gago (9602200), Filipe Daniel de Almeida Figueiredo (102200), João António Alves de Góis (9601400) e Luís Miguel de Amaral Neto (9602500), que concluíram com aproveitamento a instrução militar complementar, a contar de 9 de Fevereiro de 2001, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
+Portaria n.º 308/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante os cadetes graduados em aspirante da classe de fuzileiros em regime de contrato [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]) e [nome] ([número]), que concluíram com aproveitamento a instrução militar complementar, a contar de 9 de Fevereiro de 2001, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
 Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe.
 

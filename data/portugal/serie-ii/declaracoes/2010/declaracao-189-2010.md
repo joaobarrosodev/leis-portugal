@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Torna-se público pelo presente e em cumprimento do disposto no n.º 1 do artigo
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/09/186000000/4817248173.pdf)
 
-A expropriação visa a construção da nova infra-estrutura escolar, designada por escola, EBI/JI, Estádio do Mar, sita na Rua Ribeiro dos Santos, Cruz de Pau, freguesia Sr.ª da Hora, Matosinhos. Aquela deliberação foi emitida ao abrigo do artigo 14.º n.º 2 e 3, do Código das expropriações, destinada à concretização de plano de urbanização, para o complexo desportivo do estádio do mar e sua envolvente Matosinhos-Senhora da Hora, plenamente eficaz, publicado no Diário da República, 2.ª série, n.º 214, de 4.11.2008, e tem por fundamentos de facto e de direito os expostos na informação técnica dos serviços n.º 14/2010 GJAOA/SJ de 22 de Março de 2010 e ainda os elementos que integram o processo n.º 07/08 SJ, dos Serviços Jurídicos.
+A expropriação visa a construção da nova infra-estrutura escolar, designada por escola, EBI/JI, Estádio do Mar, sita na Rua Ribeiro dos Santos, [nome], freguesia Sr.ª da Hora, Matosinhos. Aquela deliberação foi emitida ao abrigo do artigo 14.º n.º 2 e 3, do Código das expropriações, destinada à concretização de plano de urbanização, para o complexo desportivo do estádio do mar e sua envolvente Matosinhos-Senhora da Hora, plenamente eficaz, publicado no Diário da República, 2.ª série, n.º 214, de 4.11.2008, e tem por fundamentos de facto e de direito os expostos na informação técnica dos serviços n.º 14/2010 GJAOA/SJ de 22 de Março de 2010 e ainda os elementos que integram o processo n.º 07/08 SJ, dos Serviços Jurídicos.
 
 17/09/2010. - O Presidente da Câmara, Dr. Guilherme Manuel Lopes Pinto.
 

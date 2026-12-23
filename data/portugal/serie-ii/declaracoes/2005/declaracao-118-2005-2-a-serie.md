@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 118/2005 (2.ª série)
 
-Declaração n.º 118/2005 (2.ª série). - Nos termos do n.º 2 do artigo 70.º do Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local, aprovado pelo [Decreto-Lei n.º 24/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1984-660172), de 16 de Janeiro, declara-se que a pena de demissão aplicada ao maquinista de 2.ª classe do troço do mar do quadro do pessoal militarizado da Marinha Artur Henrique Cristão de Oliveira deu origem à vacatura do correspondente lugar no mesmo quadro, com efeitos a partir de 15 de Fevereiro de 2005.
+Declaração n.º 118/2005 (2.ª série). - Nos termos do n.º 2 do artigo 70.º do Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local, aprovado pelo [Decreto-Lei n.º 24/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1984-660172), de 16 de Janeiro, declara-se que a pena de demissão aplicada ao maquinista de 2.ª classe do troço do mar do quadro do pessoal militarizado da Marinha [nome] deu origem à vacatura do correspondente lugar no mesmo quadro, com efeitos a partir de 15 de Fevereiro de 2005.
 
 19 de Abril de 2005. - O Chefe da Repartição, Carlos Alberto Restani Graça Alves Moreira, capitão-de-mar-e-guerra.

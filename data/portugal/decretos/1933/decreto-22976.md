@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:319761:por
 title: Decreto n.º 22976
 short_title: null
-summary: Determina que ao engenheiro de 2.ª classe do corpo de engenharia de minas e serviços geológicos Luiz Azeredo de Sá
-  Fernandes seja contado, para os efeitos de promoção e aposentação, todo o tempo de serviço que prestou no Ministério das
-  Colónias na situação de serviço destacado
+summary: Determina que ao engenheiro de 2.ª classe do corpo de engenharia de minas e serviços geológicos [nome] seja contado,
+  para os efeitos de promoção e aposentação, todo o tempo de serviço que prestou no Ministério das Colónias na situação de
+  serviço destacado
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

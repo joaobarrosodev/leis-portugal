@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183827:por
 title: Decreto n.º 5066
 short_title: null
-summary: Decreto n.º 5066, concedendo uma pensão vitalícia de 1200$00 a D. Maria Luísa Bombarda, viúva do falecido professor
-  Dr. Miguel Bombarda
+summary: Decreto n.º 5066, concedendo uma pensão vitalícia de 1200$00 a [nome], viúva do falecido professor Dr. Miguel Bombarda
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

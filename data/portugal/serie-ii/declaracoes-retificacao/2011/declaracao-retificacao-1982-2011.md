@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1982/2011
 
-Pelo presente se procede à anulação da publicação do aviso n.º 23884/2011, de 14 de Dezembro, publicado no Diário da República, 2.ª serie, n.º 238, de 14 de Dezembro de 2011, de acordo com o disposto na alínea b) do n.º 1 do artigo 76.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, conjugado com o n.º 1 da cláusula 6.ª do acordo colectivo de trabalho n.º 1/2009, de 28 de Setembro, e do regulamento de extensão n.º 1-A/2010, de 2 de Março, referente ao período experimental com a trabalhadora Maria Sofia Santos Gonçalves Martins, para o mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Agrupamento de Centros de Saúde da Grande Lisboa IX - Algueirão-Rio de Mouro.
+Pelo presente se procede à anulação da publicação do aviso n.º 23884/2011, de 14 de Dezembro, publicado no Diário da República, 2.ª serie, n.º 238, de 14 de Dezembro de 2011, de acordo com o disposto na alínea b) do n.º 1 do artigo 76.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, conjugado com o n.º 1 da cláusula 6.ª do acordo colectivo de trabalho n.º 1/2009, de 28 de Setembro, e do regulamento de extensão n.º 1-A/2010, de 2 de Março, referente ao período experimental com a trabalhadora [nome], para o mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Agrupamento de Centros de Saúde da Grande Lisboa IX - Algueirão-Rio de Mouro.
 
 14 de Dezembro de 2011. - O Presidente do Conselho Directivo da ARSLVT, I. P., Luís Manuel de Paiva Gomes Cunha Ribeiro.
 

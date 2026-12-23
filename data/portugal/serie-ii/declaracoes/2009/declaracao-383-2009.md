@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2753174:por
 title: Declaração n.º 383/2009
 short_title: null
-summary: Pune com a pena disciplinar de reforma compulsiva o cabo n.º 1920161, António Manuel Canha Vergas, da Unidade de
-  Segurança e Honras de Estado
+summary: Pune com a pena disciplinar de reforma compulsiva o cabo n.º [número], [nome], da Unidade de Segurança e Honras de
+  Estado
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,10 +89,10 @@ validation:
 
 # Declaração n.º 383/2009
 
-Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 14 de Setembro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Correcção, previsto no n.º 1, e n.º 2 alínea j) do artigo 14.º, do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º 1920161 - António Manuel Canha Vergas, da Unidade de Segurança e Honras de Estado da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 14 de Setembro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Correcção, previsto no n.º 1, e n.º 2 alínea j) do artigo 14.º, do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º [número] - [nome], da Unidade de Segurança e Honras de Estado da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 
-28 de Setembro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, TEN COR INF.
+28 de Setembro de 2009. - O Director de Justiça e Disciplina, [nome], TEN COR INF.
 
 202478733

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1499628:por
 title: Declaração de Rectificação n.º 1704/2010
 short_title: null
-summary: Rectifica o despacho n.º 1896/2009, relativo ao índice e escalão de Maria Clara Andrade Cartaxeiro, técnica especialista
-  de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica
+summary: Rectifica o despacho n.º 1896/2009, relativo ao índice e escalão de [nome], técnica especialista de análises clínicas
+  e saúde pública, da carreira técnica de diagnóstico e terapêutica
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1704/2010
 
-Por ter sido publicado com inexactidão o despacho n.º 1896/2009, relativo ao contrato de trabalho em funções públicas, por tempo indeterminado, celebrado entre a Faculdade de Medicina Veterinária e Maria Clara Andrade Cartaxeiro, precedendo concurso e para o exercício de funções correspondentes à categoria de técnico especialista de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica, do mapa de pessoal desta Faculdade, publicado no Diário da República, 2.ª série, n.º 9 de 14 de Janeiro de 2009, rectifica-se que onde se lê «escalão 1, índice 175;» deve ler-se «escalão 2, índice 185, com efeitos a 14 de Janeiro de 2009;».
+Por ter sido publicado com inexactidão o despacho n.º 1896/2009, relativo ao contrato de trabalho em funções públicas, por tempo indeterminado, celebrado entre a Faculdade de Medicina Veterinária e [nome], precedendo concurso e para o exercício de funções correspondentes à categoria de técnico especialista de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica, do mapa de pessoal desta Faculdade, publicado no Diário da República, 2.ª série, n.º 9 de 14 de Janeiro de 2009, rectifica-se que onde se lê «escalão 1, índice 175;» deve ler-se «escalão 2, índice 185, com efeitos a 14 de Janeiro de 2009;».
 
 15 de Julho de 2010. - O Presidente, Luís Manuel Morgado Tavares.
 

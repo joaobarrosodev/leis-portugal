@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16743-1958-353366
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16743-1958-353366
+  content_url: https://files.diariodarepublica.pt/1s/1958/06/13300/05120512.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:23:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7f6b7402d944d327a4da4382ea70c250fceb51d91e9dda6e3b438cc7eed7fb39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:23:30Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16743
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/13300/05120512.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/13300/05120512.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar à Embaixada de Portugal em Washington, a partir de 1 de Junho de 1958, pela verba do n.º 4) do artigo 25.º, capítulo 3.º, do orçamento em vigor as importâncias mensais abaixo indicadas, a fim de ocorrer ao pagamento de salários ao pessoal assalariado em serviço naquela missão diplomática, ficando assim alterada, a partir daquela data, a Portaria n.º 16 565, de 29 de Janeiro de 1958, na parte respeitante à mencionada Embaixada:
+
+Dólares Empregado encarregado dos serviços de americanos imprensa. ...ccccccc.. 605,00 Secretário . ...ccccccc 357,00 Dactilógrafo . ..cccccl o. 815,00 Dactilógrafo + cc. - 286,00 Dactilógrafo +... cclclll lc. 286,00 Motorista ....cccccclc.. 275,00 Empregado ...cscsoos. 220,00 Porteiro . .. RE 182,00 Servente de limpeza . a 77,00 Servente de limpeza. +... cc. 77,00 Jardineiro . .. 50,00
+
+2:730,00 Ministério dos Negócios Estrangeiros, 23 de Junho de 1958. — O Ministro dos Negócios Estrangeiros, Paulo Arsénio Verissimo Cunha.
+
+(Não carece de visto ou anotação do Tribunal de Contas).

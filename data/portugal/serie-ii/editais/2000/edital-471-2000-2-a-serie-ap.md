@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 Edital n.º 471/2000 (2.ª série) - AP. - Alfredo de Oliveira Henriques, presidente da Câmara Municipal de Santa Maria da Feira:
 
-Faço saber, nos termos e para os devidos efeitos legais, nomeadamente para o cumprimento do disposto no artigo 118.º do Código do Procedimento Administrativo (CPA) aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, que por deliberações tomadas pela Câmara e pela Assembleia Municipal respectivamente na reunião ordinária de 4 de Setembro e sessão ordinária de 29 de Setembro do ano em curso, foi aprovado o Regulamento Geral do Cine-Teatro António Lamoso, anexo ao presente edital e que dele faz parte integrante.
+Faço saber, nos termos e para os devidos efeitos legais, nomeadamente para o cumprimento do disposto no artigo 118.º do Código do Procedimento Administrativo (CPA) aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, que por deliberações tomadas pela Câmara e pela Assembleia Municipal respectivamente na reunião ordinária de 4 de Setembro e sessão ordinária de 29 de Setembro do ano em curso, foi aprovado o Regulamento Geral do [nome], anexo ao presente edital e que dele faz parte integrante.
 
 23 de Outubro de 2000. - O Presidente da Câmara, Alfredo de Oliveira Henriques.
 
-Regulamento Geral do Cine-Teatro António Lamoso
+Regulamento Geral do [nome]
 
 Preâmbulo
 
-O presente Regulamento estabelece as normas gerais e o respectivo quadro flexível de aplicação no tocante às condições de utilização das instalações do Cine-Teatro António Lamoso, de Santa Maria da Feira.
+O presente Regulamento estabelece as normas gerais e o respectivo quadro flexível de aplicação no tocante às condições de utilização das instalações do [nome], de Santa Maria da Feira.
 
 Para melhor entendimento deste Regulamento são definidos os seguintes conceitos:
 
@@ -126,7 +128,7 @@ Pessoa singular que utilize as instalações na qualidade de espectador, formado
 
 ###### Artigo 2.º — Critérios de cedência das instalações
 
-1 - O Cine-Teatro António Lamoso destina-se, prioritariamente, a ser utilizado nos seguintes tipos de actividades:
+1 - O [nome] destina-se, prioritariamente, a ser utilizado nos seguintes tipos de actividades:
 
 a) Actividades culturais oficiais (artes de palco, cafés-concerto, acções de formação, seminários, exposições, etc.);
 
@@ -142,7 +144,7 @@ f) Actividades de pessoas em nome individual e ou particulares, do concelho de S
 
 g) Actividades de pessoas em nome individual e ou particulares, exteriores ao concelho de Santa Maria da Feira, preferencialmente de índole cultural.
 
-2 - Para além das actividades descritas nos números anteriores, podem as instalações do Cine-Teatro António Lamoso vir a ser utilizadas para outras acções de carácter associativo e ou particulares - preferencialmente de índole cultural - desde que a Câmara Municipal de Santa Maria da Feira reconheça a relevância desses eventos e existam as condições adequadas para o efeito (datas, condições técnicas, logísticas ou outras).
+2 - Para além das actividades descritas nos números anteriores, podem as instalações do [nome] vir a ser utilizadas para outras acções de carácter associativo e ou particulares - preferencialmente de índole cultural - desde que a Câmara Municipal de Santa Maria da Feira reconheça a relevância desses eventos e existam as condições adequadas para o efeito (datas, condições técnicas, logísticas ou outras).
 
 ###### Artigo 3.º — Modalidades de utilização
 
@@ -240,7 +242,7 @@ d) Utilização das instalações por entidades ou pessoas estranhas àquelas ou
 
 ###### Artigo 11.º — Horários de funcionamento
 
-1 - Os horários de funcionamento das instalações do Cine-Teatro António Lamoso serão definidos caso a caso em função da especificidade dos eventos culturais ou outros e com o consentimento prévio da direcção do cine-teatro ou do(s) responsável(eis) do respectivo pelouro tutelar da Câmara Municipal de Santa Maria da Feira.
+1 - Os horários de funcionamento das instalações do [nome] serão definidos caso a caso em função da especificidade dos eventos culturais ou outros e com o consentimento prévio da direcção do cine-teatro ou do(s) responsável(eis) do respectivo pelouro tutelar da Câmara Municipal de Santa Maria da Feira.
 
 2 - Sem prejuízo do n.º 3 do artigo 4.º a utilização das instalações do cine-teatro não poderá ultrapassar o período de tempo para o qual foi feita marcação.
 
@@ -256,11 +258,11 @@ d) Utilização das instalações por entidades ou pessoas estranhas àquelas ou
 
 5 - A Câmara Municipal de Santa Maria da Feira poderá isentar total ou parcialmente do pagamento de taxas as entidades cujas iniciativas sejam alvo de apoios municipais, constituindo essa isenção uma das formas de apoio possíveis.
 
-6 - De todas as importâncias cobradas pela utilização das instalações do Cine-Teatro António Lamoso previstas no presente Regulamento será emitido um recibo.
+6 - De todas as importâncias cobradas pela utilização das instalações do [nome] previstas no presente Regulamento será emitido um recibo.
 
 ###### Artigo 13.º — Cauções
 
-A direcção do Cine-Teatro António Lamoso e ou o(s) responsável (eis) pelo respectivo pelouro tutelar poderão prever e instituir o pagamento de cauções a pagar pelas entidades utilizadoras e utentes, nos eventos que envolvam maior risco para os equipamentos e ou edifício. Este valor deverá ser estudado e aplicado caso a caso.
+A direcção do [nome] e ou o(s) responsável (eis) pelo respectivo pelouro tutelar poderão prever e instituir o pagamento de cauções a pagar pelas entidades utilizadoras e utentes, nos eventos que envolvam maior risco para os equipamentos e ou edifício. Este valor deverá ser estudado e aplicado caso a caso.
 
 ###### Artigo 14.º — Empréstimos
 
@@ -278,7 +280,7 @@ A actualização dos espaços publicitários ou de acções de publicidade serã
 
 ###### Artigo 17.º — Disposições finais
 
-1 - Com a aprovação deste documento - em Assembleia Municipal - institui-se o Regulamento do Cine-Teatro António Lamoso automaticamente em vigor.
+1 - Com a aprovação deste documento - em Assembleia Municipal - institui-se o Regulamento do [nome] automaticamente em vigor.
 
 2 - Compete à Câmara Municipal zelar pela manutenção, conservação e segurança das respectivas instalações do cine-teatro, assegurando, designadamente, o pessoal indispensável para o efeito, bem como zelar pela observância das normas constantes do presente Regulamento.
 

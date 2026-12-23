@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 477/2000 - AP. - Por deliberação de 27 de Janeiro de 2000 d
 
 Concedido o regime de horário acrescido, a partir de 17 de Janeiro de 2000, pelo período de três meses, eventualmente renováveis, aos seguintes enfermeiros a exercerem funções no serviço de urgência:
 
-Alexandra Maria Calheiros de Sepúlveda Almeida Barreira Oliveira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-António Manuel Correia Varela de Almeida - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Valentim Coutinho Pereira - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
 17 de Fevereiro de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

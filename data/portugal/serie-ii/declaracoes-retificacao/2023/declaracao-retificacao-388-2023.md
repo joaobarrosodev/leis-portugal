@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 388/2023
 
-O [Despacho n.º 11167/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11167-2022-201089852), publicado no Diário da República, 2.ª série, n.º 179, de 15 de setembro de 2022, com o plano de estudos do ciclo de estudos conducente ao grau de licenciado em Fisioterapia da Escola Superior de Saúde Dr. Lopes Dias do Instituto Politécnico de Castelo Branco, saiu com inexatidões em certas unidades curriculares referidas no quadro n.º 2, que assim se retificam:
+O [Despacho n.º 11167/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11167-2022-201089852), publicado no Diário da República, 2.ª série, n.º 179, de 15 de setembro de 2022, com o plano de estudos do ciclo de estudos conducente ao grau de licenciado em Fisioterapia da Escola Superior de Saúde Dr. [nome] do Instituto Politécnico de Castelo Branco, saiu com inexatidões em certas unidades curriculares referidas no quadro n.º 2, que assim se retificam:
 
 Onde se lê:
 

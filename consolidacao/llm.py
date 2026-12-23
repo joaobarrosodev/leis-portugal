@@ -22,7 +22,7 @@ sem artigos, e em cada grupo os mais citados primeiro (a ordem fica em `llm/LEIA
 `llm/entrada-sessao-escala-001.jsonl`, `-002`, … Um diploma com vários alteradores leva as
 instruções por ordem de aplicação, cada uma com o diploma de que vem.
 
-Uso: `python consolidacao/llm.py [--estimar | --executar | --sessao | --importar FICHEIRO] [--modelo claude-opus-5-5] [--escala] [--lote 40]`.
+Uso: `python consolidacao/llm.py [--estimar | --executar | --sessao | --importar FICHEIRO] [--modelo claude-opus-5-6] [--escala] [--lote 40]`.
 """
 
 from __future__ import annotations
@@ -40,8 +40,10 @@ from texto import alterador as texto_do_alterador
 PASTA = RAIZ / "consolidacao"
 SAIDA = PASTA / "llm"
 
-# Preços por milhão de tokens (entrada, saída), da tabela da API em 2026-10.
-PRECOS = {"claude-opus-5-5": (4.00, 20.00), "claude-sonnet-5-5": (2.00, 10.00)}
+# Preços por milhão de tokens (entrada, saída), da tabela da API em 2026-12.
+PRECOS = {"claude-opus-5-6": (4.00, 20.00), "claude-sonnet-5-6": (2.00, 10.00)}
+# O modelo das sessões e dos pedidos novos. As respostas antigas (Opus 5.5) importam-se com `--modelo claude-opus-5-5`.
+MODELO = "claude-opus-5-6"
 CARACTERES_POR_TOKEN = 3.5  # português legislativo; a contagem exata faz-se com count_tokens
 PENSAMENTO_POR_PEDIDO = 2000  # tokens de saída de raciocínio, estimativa para effort "medium"
 
@@ -166,9 +168,15 @@ def executar(pendentes: list[dict], selecao: dict[str, dict], modelo: str) -> di
             resultado = {"erro": "recusa", "detalhe": str(resposta.stop_details)}
         elif resposta.stop_reason == "max_tokens":
             resultado = {"erro": "resposta cortada (max_tokens)"}
+        elif resposta.stop_reason == "schema_enforcement_failed":
+            # Desde o Opus 5.6: um 200 cujo texto não cumpre o esquema e que se deita fora.
+            resultado = {"erro": "resposta fora do esquema (schema_enforcement_failed)"}
         else:
-            texto = next((b.text for b in resposta.content if b.type == "text"), "")
-            resultado = json.loads(texto)
+            texto = next((b.text for b in reversed(resposta.content) if b.type == "text"), "")
+            try:
+                resultado = json.loads(texto)
+            except json.JSONDecodeError:
+                resultado = {"erro": f"resposta sem JSON válido ({resposta.stop_reason})"}
         resultado |= {"id": d["id"], "modelo": resposta.model, "pedido": resposta._request_id}
         resultado["problemas"] = verificar_resposta(resultado, d, selecao[d["id"]])
         nome = d["id"].replace(":", "_") + ".json"
@@ -297,7 +305,7 @@ def main() -> int:
     modo.add_argument("--executar", action="store_true")
     modo.add_argument("--sessao", action="store_true")
     modo.add_argument("--importar", type=Path)
-    parser.add_argument("--modelo", default="claude-opus-5-5")
+    parser.add_argument("--modelo", default=MODELO)
     parser.add_argument("--pendentes", type=Path, default=None)
     parser.add_argument("--escala", action="store_true", help="pendentes-escala.jsonl e selecao-escala.jsonl")
     parser.add_argument("--lote", type=int, default=40, help="escala, com --sessao: diplomas por ficheiro")

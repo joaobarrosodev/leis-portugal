@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:267788:por
 title: Decreto n.º 22152
 short_title: null
-summary: Concede a pensão vitalícia mensal de 2000$00 ao súbdito estrangeiro Dr. Hugo Mastbaum, que exerceu as funções de
-  químico contratado em vários organismos do Estado
+summary: Concede a pensão vitalícia mensal de 2000$00 ao súbdito estrangeiro Dr. [nome], que exerceu as funções de químico
+  contratado em vários organismos do Estado
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3136740:por
 title: Portaria n.º 648/2010
 short_title: null
-summary: Concessão de medalha ao SMOR João Eiras
+summary: Concessão de medalha ao SMOR [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 648/2010
 
-Atento o louvor concedido pelo presidente do conselho directivo do Instituto de Acção Social das Forças Armadas, I. P., em 13 de Janeiro de 2010, ao sargento-mor ENG 17302877, João Enes das Eiras considero que as funções por si exercidas e o valor dos serviços prestados durante a sua permanência na Secção de Obras do Centro de Apoio Social do Porto, do Instituto de Acção Social das Forças Armadas, I. P., satisfazem os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento o louvor concedido pelo presidente do conselho directivo do Instituto de Acção Social das Forças Armadas, I. P., em 13 de Janeiro de 2010, ao sargento-mor ENG [número], [nome] considero que as funções por si exercidas e o valor dos serviços prestados durante a sua permanência na Secção de Obras do Centro de Apoio Social do Porto, do Instituto de Acção Social das Forças Armadas, I. P., satisfazem os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 3.ª classe, ao sargento-mor João Enes das Eiras.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 3.ª classe, ao sargento-mor [nome].
 
 16 de Agosto de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

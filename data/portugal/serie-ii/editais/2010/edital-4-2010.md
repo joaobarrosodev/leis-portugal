@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1997392:por
 title: Edital n.º 4/2010
 short_title: null
-summary: Torna pública a suspensão por tempo indeterminado da inscrição na Ordem dos Advogados do Dr. Fernando Carvalhal,
-  titular da cédula profissional n.º 17970L
+summary: Torna pública a suspensão por tempo indeterminado da inscrição na Ordem dos Advogados do Dr. [nome], titular da cédula
+  profissional n.º [número]
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -87,7 +87,7 @@ validation:
 
 # Edital n.º 4/2010
 
-Pedro Raposo, Presidente do Conselho de Deontologia de Lisboa faz saber, nos termos do artigo 195.º do Estatuto da Ordem dos Advogados ([Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro) que, no âmbito dos autos de Processo Disciplinar n.º 785/2005-L/D, que correram termos por este Conselho e nos quais é arguido o Senhor Dr. Fernando Carvalhal, portador da Cédula Profissional n.º 17970L, foi determinada a suspensão por tempo indeterminado da inscrição do referido Senhor Advogado arguido, em razão do incumprimento das penas em que foi condenado e por aplicação das alíneas b) e c) do artigo 138.º do mesmo diploma legal. Tal medida de suspensão foi notificada ao Senhor Advogado arguido em 17.02.2009, pelo que, se considera que iniciou a produção dos seus efeitos em 03.03.2009.
+Pedro Raposo, Presidente do Conselho de Deontologia de Lisboa faz saber, nos termos do artigo 195.º do Estatuto da Ordem dos Advogados ([Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro) que, no âmbito dos autos de Processo Disciplinar n.º [número], que correram termos por este Conselho e nos quais é arguido o Senhor Dr. [nome], portador da Cédula Profissional n.º [número], foi determinada a suspensão por tempo indeterminado da inscrição do referido Senhor Advogado arguido, em razão do incumprimento das penas em que foi condenado e por aplicação das alíneas b) e c) do artigo 138.º do mesmo diploma legal. Tal medida de suspensão foi notificada ao Senhor Advogado arguido em 17.02.2009, pelo que, se considera que iniciou a produção dos seus efeitos em 03.03.2009.
 
 Data: 04 de Dezembro de 2009. - Nome: Pedro Raposo, Cargo: Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5746-1919-275017
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5746-1919-275017
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09812/11671168.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:40:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2ee949726de2299aba9717f3d7e225aa52d681783461d3595778b0c8b61bce4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:40:12Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5746
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09812/11671168.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09812/11671168.pdf)
+
+Atendendo ao que me requereu a Sociedade Anónima: Plantation Amparo, legalmente constituída na Bélgica, com sede em Bruxelas e com exploração agrícola na Tha de S. Tomé, tendo precedido consulta da Procuradoria Geral da República e ouvido o Conselho de Ministros, e usando da. faculdade concedida ao Govêrno pelo artigo 87.º da Constituição da República Portugaesa: hei por bor bem, sob proposta do Ministro das Colónias, nos termos do & único do artigo 2.º do decreto com força de lei de 23 de Dezembro de 1899, e para os efeitos do § 2.º do artigo 162.º do Código Comercial, conce- der autorização para que a referida sociedade conserve, por mais de dez: anos, os bens imobiliários que legalmente possui na Jlha de S. Tómé, para os fins do seu contrato social, ficando, porêm, expresso que careceri | de prévia e especial autorização para conservar quais-«quer outros bens imobiliários que, por ventura, venha a adquirir para os mesmos fins. Vo .
+
+Paços do Govêrno da Répública, 10 de Maio de 1919. — João po Canto E CastRO SILVA ANTUNES — João Lopes Soures,

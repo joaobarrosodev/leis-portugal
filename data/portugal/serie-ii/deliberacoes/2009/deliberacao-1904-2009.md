@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ O Plano de Segurança e Saúde em fase de projecto também está em condições 
 
 Face ao exposto, proponho que se aprovem os projectos de execução de Arquitectura e das Especialidades de Engenharia e o Plano de Segurança e Saúde em fase de projecto, do "Centro Escolar de Passos - Cerdal";
 
-À consideração superior, Valença, 9 de Fevereiro de 2009. - O Chefe de Divisão de Urbanismo e Ambiente (a) Victor Manuel Pires de Araújo". A Câmara Municipal, depois de apreciar este assunto e tomando em consideração a transcrita informação, deliberou, por unanimidade, aprovar os projectos de execução de Arquitectura e das Especialidades de Engenharia e o Plano de Segurança e Saúde em fase de projecto do "Centro Escolar de Passos - Cerdal".
+À consideração superior, Valença, 9 de Fevereiro de 2009. - O Chefe de Divisão de Urbanismo e Ambiente (a) [nome]". A Câmara Municipal, depois de apreciar este assunto e tomando em consideração a transcrita informação, deliberou, por unanimidade, aprovar os projectos de execução de Arquitectura e das Especialidades de Engenharia e o Plano de Segurança e Saúde em fase de projecto do "Centro Escolar de Passos - Cerdal".
 
 De seguida, foi presente a informação, constante do mesmo processo, que também seguidamente se transcreve:
 
@@ -166,9 +168,9 @@ Tratando-se de um ajuste directo, as entidades a convidar deverão merecer a con
 
 Nestas circunstâncias encontram-se os seguintes empreiteiros, que se sugerem serem as entidades convidadas:
 
-Carlos José Fernandes & C.ia, Lda.
+[nome] & C.ia, Lda.
 
-Arlindo Correia & Filhos, S. A.
+[nome] & Filhos, S. A.
 
 Festa & Festa, Construção Civil e Obras Públicas, S. A.
 
@@ -178,23 +180,23 @@ Face ao exposto, proponho o seguinte:
 
 Que no procedimento da empreitada do "Centro Escolar de Passos - Cerdal" seja adoptado o Ajuste Directo, ao abrigo do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, dada a prioridade na formação do contrato, que é incompatível com outro tipo de procedimento;
 
-Que se aprove o convite e o caderno de encargos da empreitada do "Centro Escolar de Passos - Cerdal" e se delibere convidar as seguintes entidades: "Carlos José Fernandes & C.ia, Lda.", "Arlindo Correia & Filhos, S. A.", Festa & Festa, Construção Civil e Obras Públicas, S. A.";
+Que se aprove o convite e o caderno de encargos da empreitada do "Centro Escolar de Passos - Cerdal" e se delibere convidar as seguintes entidades: "[nome] & C.ia, Lda.", "[nome] & Filhos, S. A.", Festa & Festa, Construção Civil e Obras Públicas, S. A.";
 
 Que se nomeie o Júri do Procedimento, que sugiro seja constituído pelos seguintes elementos:
 
 Presidente: Fernando Pereira Rodrigues, Vereador da Câmara Municipal.
 
-Vogais: Victor Manuel Pires de Araújo, Chefe da Divisão de Urbanismo e Ambiente e Nuno Vidal Pinheiro Felgueiras, Chefe da Divisão Administrativa;
+Vogais: [nome], Chefe da Divisão de Urbanismo e Ambiente e [nome], Chefe da Divisão Administrativa;
 
-Suplentes: Joaquim José Mendes Covas, Vereador da Câmara Municipal, que substituirá o Presidente nas suas faltas e impedimentos e Jorge Manuel Rio Tinto de Azevedo, Chefe da Divisão de Saneamento Básico.
+Suplentes: Joaquim José Mendes Covas, Vereador da Câmara Municipal, que substituirá o Presidente nas suas faltas e impedimentos e [nome], Chefe da Divisão de Saneamento Básico.
 
-À consideração superior, Valença, 9 de Fevereiro de 2009. - O Chefe de Divisão de Urbanismo e Ambiente (a) Victor Manuel Pires de Araújo". A Câmara Municipal, depois de apreciar este assunto, deliberou, por unanimidade: Primeiro - Que no procedimento da empreitada do "Centro Escolar de Passos - Cerdal" seja adoptado o Ajuste Directo, ao abrigo do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, dada a prioridade na formação do contrato, que é incompatível com outro tipo de procedimento; Segundo - Aprovar o convite e o caderno de encargos da empreitada do "Centro Escolar de Passos - Cerdal" e convidar as seguintes entidades: "Carlos José Fernandes & C.ia, Lda.", "Arlindo Correia & Filhos, S. A." e "Festa & Festa, Construção Civil e Obras Públicas, S. A."; Terceiro - Nomear o Júri do Procedimento conforme a seguir se discrimina:
+À consideração superior, Valença, 9 de Fevereiro de 2009. - O Chefe de Divisão de Urbanismo e Ambiente (a) [nome]". A Câmara Municipal, depois de apreciar este assunto, deliberou, por unanimidade: Primeiro - Que no procedimento da empreitada do "Centro Escolar de Passos - Cerdal" seja adoptado o Ajuste Directo, ao abrigo do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, dada a prioridade na formação do contrato, que é incompatível com outro tipo de procedimento; Segundo - Aprovar o convite e o caderno de encargos da empreitada do "Centro Escolar de Passos - Cerdal" e convidar as seguintes entidades: "[nome] & C.ia, Lda.", "[nome] & Filhos, S. A." e "Festa & Festa, Construção Civil e Obras Públicas, S. A."; Terceiro - Nomear o Júri do Procedimento conforme a seguir se discrimina:
 
 Presidente - Fernando Pereira Rodrigues, Vereador da Câmara Municipal;
 
-Vogais: Victor Manuel Pires de Araújo, Chefe da Divisão de Urbanismo e Ambiente e Nuno Vidal Pinheiro Felgueiras, Chefe da Divisão Administrativa;
+Vogais: [nome], Chefe da Divisão de Urbanismo e Ambiente e [nome], Chefe da Divisão Administrativa;
 
-Suplentes: Joaquim José Mendes Covas, Vereador da Câmara Municipal, que substituirá o Presidente do Júri nas suas faltas e impedimentos e Jorge Manuel Rio Tinto de Azevedo, Chefe da Divisão de Saneamento Básico.
+Suplentes: Joaquim José Mendes Covas, Vereador da Câmara Municipal, que substituirá o Presidente do Júri nas suas faltas e impedimentos e [nome], Chefe da Divisão de Saneamento Básico.
 
 25 de Junho de 2009. - O Presidente da Câmara, José Luís Serra Rodrigues.
 

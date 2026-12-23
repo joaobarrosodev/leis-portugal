@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7085-1931-213180
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7085-1931-213180
+  content_url: https://files.diariodarepublica.pt/1s/1931/04/09400/06760676.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:34:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2114377223cf116fec3aad783f6e05ad818ccb767f3ec38c39fd5db853482960
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:34:16Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7085
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/09400/06760676.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/09400/06760676.pdf)
+
+Atendendo ao que mo representou o conselho técnico da Sociedade Columbófila de Centro de Portugal, a quem, nos termos do artigo 2.º do decreto n.º 16:669, de 8 de Abril de 1929, foi eonferido o encargo de escolher em cada ano o modêlo de anilha oficial e título de propriedade para pombps correios nascidos no País: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, considerar oficiais as anilhas e os títulos de propriedade utilizados pelo desporto colambófilo português emitidos pela Sociedade Columbófila do Centro de Portuugal, para o ano de 1981, com as seguintes caracteris: ticas:
+
+Emissão para o ano de 1981
+
+Anilha de alumínio e magnésio fechada com rebôrdo. Dimensões: 8 milimetros de diâmetro por 8 milímetros de largura.
+
+Numeração: 63:501 a 128:500.
+
+Inscrição: Portugal, o milésimo do ano (31) e um pequeno relôvo de forma triangular à esquerda dêste milésimo.
+
+Cartão título de propriedade: Em cartolina, côr azul claro, zincogravada.
+
+Dimensõos: 69 x 52.
+
+Inscrições: Idênticas às das anos anteriores, cam data da 1931.
+
+Paços do Govêrno da República, 18 de Abril de 1931.— O Ministro do Interior, António Lopes Mateus. COSDSODSOIDICDOS ADOOS

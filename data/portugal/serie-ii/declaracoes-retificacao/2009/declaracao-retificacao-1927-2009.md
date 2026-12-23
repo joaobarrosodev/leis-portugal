@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por ter saído com inexactidão o [Aviso n.º 12920/2009](https://diariodarepublica.pt/dr/detalhe/aviso/12920-2009-2542442), Publicado no Diário da República, 2.ª série, n.º 140 de 22 de Julho de 2009, relativo à nomeação da Directora, novamente se procede à publicação:
 
-Na sequência do procedimento concursal prévio e da eleição a que se referem os artigos 22.º e 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, cujo resultado foi homologado por despacho da Senhora Directora Regional de Educação do Centro, datado de 22 de Maio de 2009, e ao abrigo do disposto no n.º 1 do artigo 24.º do mesmo diploma, no dia 17 de Junho de 2009, foi conferida posse a Maria João da Silva Rodrigues, Professora Titular do Grupo 210, para o exercício das funções de Directora do Agrupamento de Escolas de São Pedro de Alva, em regime de comissão de serviço, por um período de 4 anos, conforme previsto no n.º 1 do artigo 25.º do referido diploma legal.
+Na sequência do procedimento concursal prévio e da eleição a que se referem os artigos 22.º e 23.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, cujo resultado foi homologado por despacho da Senhora Directora Regional de Educação do Centro, datado de 22 de Maio de 2009, e ao abrigo do disposto no n.º 1 do artigo 24.º do mesmo diploma, no dia 17 de Junho de 2009, foi conferida posse a [nome], Professora Titular do Grupo 210, para o exercício das funções de Directora do Agrupamento de Escolas de São Pedro de Alva, em regime de comissão de serviço, por um período de 4 anos, conforme previsto no n.º 1 do artigo 25.º do referido diploma legal.
 
 5 de Agosto de 2009. - A Presidente do Conselho Geral Transitório, Marta Maria Martins Figueiredo Leitão.
 

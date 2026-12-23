@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Portaria n.º 976/2000 (2.ª série)
 
-Portaria n.º 976/2000 (2.ª série). - Por portaria de 19 de Junho de 2000, e ao abrigo da alínea b) do artigo 212.º do EMGNR, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, é promovido, por escolha, ao posto de major, em conformidade com o previsto na alínea d) do artigo 198.º do mesmo Estatuto o capitão do SAM (840057) Vítor Manuel Calado Gomes dos Reis Casal (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 203.º do mencionado Estatuto, contando a antiguidade e vencimentos do novo posto desde 1 de Janeiro de 1997, de acordo com a alínea b) do n.º 1 do artigo 125.º do EMGNR, em consequência da vacatura aberta nessa data resultante da publicação do despacho conjunto n.º 326/97, publicado no Diário da República, 2.ª série, n.º 226, de 30 de Setembro de 1997, conjugado com a [Portaria n.º 1299/93](https://diariodarepublica.pt/dr/detalhe/portaria/1299-1993-167818), de 27 de Dezembro.
+Portaria n.º 976/2000 (2.ª série). - Por portaria de 19 de Junho de 2000, e ao abrigo da alínea b) do artigo 212.º do EMGNR, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, é promovido, por escolha, ao posto de major, em conformidade com o previsto na alínea d) do artigo 198.º do mesmo Estatuto o capitão do SAM ([número]) [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 203.º do mencionado Estatuto, contando a antiguidade e vencimentos do novo posto desde 1 de Janeiro de 1997, de acordo com a alínea b) do n.º 1 do artigo 125.º do EMGNR, em consequência da vacatura aberta nessa data resultante da publicação do despacho conjunto n.º 326/97, publicado no Diário da República, 2.ª série, n.º 226, de 30 de Setembro de 1997, conjugado com a [Portaria n.º 1299/93](https://diariodarepublica.pt/dr/detalhe/portaria/1299-1993-167818), de 27 de Dezembro.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do major do SAM (840052) Luís Armando de Moura Melo.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do major do SAM ([número]) [nome].
 
 21 de Junho de 2000. - O Chefe do Estado-Maior, Carlos Manuel Mourato Nunes, major-general.

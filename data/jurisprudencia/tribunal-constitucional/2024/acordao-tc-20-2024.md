@@ -139,7 +139,7 @@ b) Apreciação da inconstitucionalidade da interpretação que o Tribunal da Re
 
 O artigo 356°, n°3, alínea b) do CPP prescreve que "É também permitida a reprodução ou leitura de declarações anteriormente prestadas perante autoridade judiciária: b) Quando houver, entre elas e as feitas em audiência, contradições ou discrepâncias."
 
-Neste sentido, o arguido requereu a reprodução das declarações para memória futura de Maria Cristina, as quais revelam falta de clareza e efabulação notáveis, e que constituem prova a valorar. Porém, foi o mesmo denegado pelo tribunal, em violação do disposto no artigo 32°, n°5 da CRP.
+Neste sentido, o arguido requereu a reprodução das declarações para memória futura de [nome], as quais revelam falta de clareza e efabulação notáveis, e que constituem prova a valorar. Porém, foi o mesmo denegado pelo tribunal, em violação do disposto no artigo 32°, n°5 da CRP.
 
 c) Apreciação da inconstitucionalidade da interpretação que o Tribunal da Relação faz da norma do artigo 283°, n° 3, alínea b) do CPP
 
@@ -475,7 +475,7 @@ No caso vertente, conforme se pode ler na respetiva motivação da decisão sobr
 
 O Tribunal a quo, não só não teve qualquer dúvida – muito menos fundada e séria – sobre a verificação dos factos que considerou provados, como resulta da clara e convincente fundamentação que consta do acórdão em recurso, como nada nos autos aponta para que tal dúvida se impusesse.
 
-As discrepâncias apontadas pelo recorrente não são de molde a suscitar tal dúvida e quanto à credibilidade das declarações e depoimento da assistente Cristina e das demais ofendidas, as perícias levadas a cabo nos autos não veem beliscada a sua validade, conforme tão claramente resulta dos extensos esclarecimentos prestados pela perita que as realizou, bem como do depoimento prestado pelo médico psiquiatra que acompanha a assistente Cristina há já vários anos.
+As discrepâncias apontadas pelo recorrente não são de molde a suscitar tal dúvida e quanto à credibilidade das declarações e depoimento da assistente [nome] e das demais ofendidas, as perícias levadas a cabo nos autos não veem beliscada a sua validade, conforme tão claramente resulta dos extensos esclarecimentos prestados pela perita que as realizou, bem como do depoimento prestado pelo médico psiquiatra que acompanha a assistente [nome] há já vários anos.
 
 […]
 
@@ -503,7 +503,7 @@ São elas: a proibição de exercer profissão, emprego, funções ou atividades
 
 Assim, face ao disposto no art. 2.º, n.º 4, e porque o regime do ora revogado (à data vigente) art. 179º obrigava à avaliação da concreta gravidade do facto e respetiva conexão com a função exercida pelo arguido, além de fixar um menor período de proibição, não sendo esta de aplicação obrigatória, compete avaliar se tais requisitos existem.
 
-A gravidade dos factos é de monta, como já se referiu, sobretudo considerando os laços parentais entre o arguido e duas das vítimas (que, fazendo parte do tipo de crime, já deve ser considerado autonomamente nesta matéria); e é exatamente o mesmo parentesco que impõe, para proteção da vítima menor (a filha Margarida), a fixação de um período de inibição do exercício das responsabilidades parentais do arguido para com esta. Entende-se que, perante a reiteração dos atos, é adequado fixar a essa inibição o período de 4 anos, atenta a idade atual de Margarida (que se abeira dos 14 anos).
+A gravidade dos factos é de monta, como já se referiu, sobretudo considerando os laços parentais entre o arguido e duas das vítimas (que, fazendo parte do tipo de crime, já deve ser considerado autonomamente nesta matéria); e é exatamente o mesmo parentesco que impõe, para proteção da vítima menor (a filha [nome]), a fixação de um período de inibição do exercício das responsabilidades parentais do arguido para com esta. Entende-se que, perante a reiteração dos atos, é adequado fixar a essa inibição o período de 4 anos, atenta a idade atual de [nome] (que se abeira dos 14 anos).
 
 Quanto à proibição de exercício de profissão, função ou atividade que impliquem ter menores sob sua responsabilidade, educação, tratamento ou vigilância, invocado pela acusação a propósito dos crimes praticados contra a assistente C.e contra a assistente B. (aquela menor e esta já maior, e portanto no seu caso ao abrigo do art. 69.º-B, n.º 1, já em vigor na altura dos factos), é certo que o arguido, apesar de professor, não praticou os crimes em contexto escolar. Porém, é bom não esquecer que o arguido lecionou, ao longo da vida, crianças do 1.º ciclo, com idades entre os 5 e os 10 anos, e era precisamente esta última a idade que tinha a assistente C. quando o arguido contra ela praticou os crimes de abuso sexual: não se pode permitir que o arguido continue a ter possibilidade de se acercar profissionalmente de menores com perfil semelhante ao desta vítima. Tal é o bastante para considerar verificados os requisitos quer do art. 179.º, b), quer do art. 69.º-B, n.º 1, e por isso aplicar ao arguido, como pena acessória e meio de prevenção da prática de crimes em contexto escolar, da proibição do arguido de exercer profissão, função ou atividade que impliquem ter menores sob sua responsabilidade, educação, tratamento ou vigilância, pelo período de 6 anos».
 

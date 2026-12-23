@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:114663
 title: Autorização da CNPD n.º 407/2018
 short_title: null
-summary: Paula Alexandra Almeida de Matos — Finalidade Gestão de Processos Clínicos
+summary: '[nome] — Finalidade Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paula Alexandra Almeida de Matos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,12 +80,12 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 407 12018
 I - Pedido
-Paula Alexandra Almeida de Matos notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processo clínicos.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processo clínicos.
 Os dados pessoais objeto de registo são os seguintes: nome, idade, contacto telefónico, morada, n.° do SNS, terapêutica, profissão e local de trabalho.
 Os dados são recolhidos de forma direta, presencialmente.
 Não existe comunicação de dados a terceiros.
 Não existem interconexões de tratamentos nem fluxos internacionais de dados para países terceiros.
-Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito, na morada Rua Dr. Amadeu Ferraz Carvalho, lote 2, n.º 189 A e B, 3460 - 521 Tondela.
+Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem, por escrito, na morada [morada].
 Não são indicadas medidas de segurança físicas ou lógicas.
 Pretende-se a conservação dos dados pelo prazo de 10 anos.
 II - Apreciação
@@ -123,7 +123,7 @@ c) Devem ser adotadas medidas de segurança que impeçam o acesso à informaçã
 artigo 7.° n.º 4 da LPDP).
 III - Decisão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.°, ambos da LPDP, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Paula Alexandra Almeida de Matos;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: nome, idade, contacto telefónico, morada, n.° do SNS, terapêutica, profissão (facultativo) e local de trabalho (facultativo) e dados de saúde.
 Comunicação de dados: não há;

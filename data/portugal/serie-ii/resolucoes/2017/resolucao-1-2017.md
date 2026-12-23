@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Assim:
 
 Nos termos da alínea a) do artigo 3.º e do n.º 1 do artigo 5.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de agosto, alterado pelo [Decreto-Lei n.º 136/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2004-281197), de 3 de junho, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar a comissão de serviço do Prof. Doutor Mário João de Oliveira Ruivo no cargo de presidente do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável, cuja nota curricular consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Renovar a comissão de serviço do Prof. [nome] no cargo de presidente do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável, cuja nota curricular consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Determinar que a presente resolução produz efeitos a partir de 6 de novembro de 2016.
 
@@ -117,20 +119,6 @@ Nos termos da alínea a) do artigo 3.º e do n.º 1 do artigo 5.º do [Decreto-L
 
 ## ANEXO — Nota Curricular
 
-Mário Ruivo
-
-Mário Ruivo (n. 1927) é reconhecido como um dos pais do novo regime do Oceano, e da integração deste nos objetivos de um desenvolvimento sustentável. Foi Professor Catedrático Convidado da Universidade do Porto/Instituto Abel Salazar. Para além de atividades de investigação e ensino, o seu percurso tem sido marcado por um papel de liderança na cooperação em assuntos do mar e ajustamento conexos das instituições europeias e internacionais e na sensibilização de governos e opinião pública ao imperativo de uma governação responsável do Oceano.
-
-Biólogo, Universidade de Lisboa, Doutor Honoris Causa Universidade dos Açores, desempenhou cargos de direção no sistema das Nações Unidas, nomeadamente na FAO (1961-74), tendo sido Secretário da COI/UNESCO e, ulteriormente, Vice-presidente daquela organização. Como Conselheiro Científico da EXPO'98 e Membro/Coordenador da Comissão Mundial Independente para os Oceanos, contribuiu para a promoção do envolvimento informado dos cidadãos na governação dos assuntos do Mar.
-
-Participou no processo respeitante ao estabelecimento, em Lisboa, da European Maritime Safety Agency (EMSA, 2002) e foi promotor e Presidente (2002-08) do European Centre for Information on Marine Science and Technology (EurOcean) que visa a comunicação entre organizações de investigação europeias e utentes a par do reforço da literacia e cultura do mar.
-
-Como membro do European Marine Board tem estado envolvido em iniciativas visando reforçar o crescimento azul, sustentável, preconizado pela UE.
-
-Ativista de causas cívicas, foi presidente do Fórum Permanente para os Assuntos do Mar.
-
-Presidente do Conselho Nacional do Ambiente e Desenvolvimento Sustentável desde a sua criação.
-
-Autor de publicações sobre Oceanografia, Governação e Cooperação em Assuntos do Oceano.
+[…]
 
 310156309

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1510555:por
 title: Declaração n.º 311/2011
 short_title: null
-summary: Reconhece que a CPA - Actividades Educativas, S. A. , titular do Colégio Pedro Arrupe, é um estabelecimento de ensino
-  particular que se enquadra na alínea g) do n.º 6 do artigo do Estatuto dos Benefícios Fiscais e que prossegue actividades
-  regulares consideradas de interesse educacional
+summary: Reconhece que a CPA - Actividades Educativas, S. A. , titular do Colégio [nome], é um estabelecimento de ensino particular
+  que se enquadra na alínea g) do n.º 6 do artigo do Estatuto dos Benefícios Fiscais e que prossegue actividades regulares
+  consideradas de interesse educacional
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Declaração n.º 311/2011
 
-Nos termos do n.º 10 do artigo 62.º do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de Julho, republicado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de Junho, reconhece-se que a CPA - Actividades Educativas, S. A., titular do Colégio Pedro Arrupe, com o número de identificação colectiva 509138705, é um estabelecimento de ensino particular que se enquadra na alínea g) do n.º 6 daquele artigo do Estatuto dos Benefícios Fiscais e que prossegue actividades regulares consideradas de interesse educacional, pelo que os donativos recebidos no presente ano de 2011, podem beneficiar do regime fiscal previsto no capítulo x do E. B. F., desde que os respectivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à Segurança Social, ou, tendo-a, sendo exigível, a mesma tenha sido objecto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
+Nos termos do n.º 10 do artigo 62.º do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de Julho, republicado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de Junho, reconhece-se que a CPA - Actividades Educativas, S. A., titular do Colégio [nome], com o número de identificação colectiva [número], é um estabelecimento de ensino particular que se enquadra na alínea g) do n.º 6 daquele artigo do Estatuto dos Benefícios Fiscais e que prossegue actividades regulares consideradas de interesse educacional, pelo que os donativos recebidos no presente ano de 2011, podem beneficiar do regime fiscal previsto no capítulo x do E. B. F., desde que os respectivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à Segurança Social, ou, tendo-a, sendo exigível, a mesma tenha sido objecto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
 
 9 de Novembro de 2011. - O Ministro da Educação e Ciência, Nuno Paulo de Sousa Arrobas Crato.
 

@@ -165,7 +165,7 @@ I. Relatório
 
 A., recorrente, vem requerer que seja proferido acórdão pela conferência, em face do despacho liminar de rejeição do recurso, nos termos e com os seguintes fundamentos:
 
-1 - O Exmo. Senhor Conselheiro Relator refere no despacho de rejeição liminar do recurso que a recorrente apresentou do acórdão do STJ de confirmação de outro da 2ª Instância de Évora, tirado no sentido de ser entregue o filho Flávio da reclamante para adopção, repete-se, refere o Exmo. Senhor Conselheiro Relator não ter sido alegada a norma inconstitucional que irá ser objecto da minuta e do pedido.
+1 - O Exmo. Senhor Conselheiro Relator refere no despacho de rejeição liminar do recurso que a recorrente apresentou do acórdão do STJ de confirmação de outro da 2ª Instância de Évora, tirado no sentido de ser entregue o filho [nome] da reclamante para adopção, repete-se, refere o Exmo. Senhor Conselheiro Relator não ter sido alegada a norma inconstitucional que irá ser objecto da minuta e do pedido.
 
 2 - Escreveu, pura e simplesmente “norma” e não nos disse nem diz o que é que quer que seja “norma”.
 
@@ -179,11 +179,11 @@ A., recorrente, vem requerer que seja proferido acórdão pela conferência, em 
 
 7 - E famílias paternas que querem promover o convívio fraterna presença da mãe, a recorrente, junto dos infantes.
 
-8 - Mas o Tribunal da Relação de Évora, com confirmação do STJ, persistem no despacho de primeira instância de Flávio para a adopção com corte e esquecimento radical da família de origem; do irmão, desde logo.
+8 - Mas o Tribunal da Relação de Évora, com confirmação do STJ, persistem no despacho de primeira instância de [nome] para a adopção com corte e esquecimento radical da família de origem; do irmão, desde logo.
 
 9 - Irmão que beneficiou de decisão diferente, para que a prova continuasse e se pudesse, por fim, estimar da melhor solução, se de entrega à família do pai ou a candidato adoptante.
 
-10 - Acontece que persistindo os Serviços na adopção das duas crianças e por fim obtido o momento inaugural da entrega confiante a terceiros no que diz respeito a Flávio, através do encadeado de sentenças de que foi interposto este recurso do acórdão do STJ, o certo é que o processo, no regresso parcial à primeira instância, só se orientou recentemente para a entrega de Leandro, o irmão mais velho, ao pai, porque foi o menor recebido pela Misericórdia de Lisboa, onde a Assistência Social passou, pelo contrário, a recomendar veementemente a imediata entrega da criança à família, elogiada no seu cuidado.
+10 - Acontece que persistindo os Serviços na adopção das duas crianças e por fim obtido o momento inaugural da entrega confiante a terceiros no que diz respeito a [nome], através do encadeado de sentenças de que foi interposto este recurso do acórdão do STJ, o certo é que o processo, no regresso parcial à primeira instância, só se orientou recentemente para a entrega de Leandro, o irmão mais velho, ao pai, porque foi o menor recebido pela Misericórdia de Lisboa, onde a Assistência Social passou, pelo contrário, a recomendar veementemente a imediata entrega da criança à família, elogiada no seu cuidado.
 
 11 - Há pois mistérios em todo este caso... e não se compadecem por certo com a circunstância de poder ser enfrentado formalisticamente o problema do seguimento do recurso de constitucionalidade presente.
 
@@ -241,7 +241,7 @@ II. Fundamentação
 
 “(...)
 
-1. A., melhor identificada nos autos, recorre para o Tribunal Constitucional, ao abrigo do disposto no artigo 70.º, n.º 1, alínea b), da Lei n.º 28/82, de 15 de Novembro, na sua actual redacção (LTC), do Acórdão do Supremo Tribunal de Justiça, de 21 de Outubro de 2010, que negou provimento à revista interposta do Acórdão do Tribunal da Relação de Évora, na parte em que este determinou a confiança do menor Flávio Ivan a instituição com vista a futura adopção.
+1. A., melhor identificada nos autos, recorre para o Tribunal Constitucional, ao abrigo do disposto no artigo 70.º, n.º 1, alínea b), da Lei n.º 28/82, de 15 de Novembro, na sua actual redacção (LTC), do Acórdão do Supremo Tribunal de Justiça, de 21 de Outubro de 2010, que negou provimento à revista interposta do Acórdão do Tribunal da Relação de Évora, na parte em que este determinou a confiança do menor [nome] a instituição com vista a futura adopção.
 
 2. Dado que o requerimento de interposição do recurso – de fls. 1307 –, não continha as indicações exigidas pelos n.ºs 1 e 2 do artigo 75.º-A, da LTC, foi proferido, já neste Tribunal, o despacho-convite a que se refere n.º 5 do citado preceito, tendo a recorrente respondido nos termos que se transcrevem:
 

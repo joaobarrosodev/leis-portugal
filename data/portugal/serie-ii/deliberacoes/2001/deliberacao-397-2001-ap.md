@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 397/2001 - AP. - Por deliberação de 16 de Janeiro de 2001 do conselho de administração deste Centro:
 
-Ema Maria Martins Amaro Barata, enfermeira graduada, nível I, do quadro deste Centro, de nomeação definitiva - promovida a enfermeira especialista, área de saúde mental e psiquiátrica, nível II, do quadro deste Centro, mediante prévia aprovação em concurso. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada, nível I, do quadro deste Centro, de nomeação definitiva - promovida a enfermeira especialista, área de saúde mental e psiquiátrica, nível II, do quadro deste Centro, mediante prévia aprovação em concurso. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 19 de Janeiro de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

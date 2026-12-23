@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,7 +186,7 @@ b) No período de 10 dias previstos para reclamação, relativamente aos resulta
 
 c) Na votação das propostas finalistas, de acordo com o definido no artigo 13.º do presente regulamento.
 
-6 - Os interessados podem contactar a equipa do Orçamento Participativo, em qualquer momento do processo, através do endereço de correio eletrónico - opm@cmav.pt
+6 - Os interessados podem contactar a equipa do Orçamento Participativo, em qualquer momento do processo, através do endereço de correio eletrónico - [número]
 
 ###### Artigo 6.º — Sessões de Participação
 

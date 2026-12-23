@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -748,7 +750,7 @@ Artigo 76.º
 
 Património cultural
 
-1 - Integra o património cultural classificado na área do Parque Natural da Ria Formosa, para além do constante da planta de condicionantes, o imóvel de interesse público, Arraial Ferreira Neto, nas Quatro Águas, freguesia de Santa Maria e Santiago, classificado pelo [Decreto n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/decreto/5-2002-278071), de 19 fevereiro.
+1 - Integra o património cultural classificado na área do Parque Natural da Ria Formosa, para além do constante da planta de condicionantes, o imóvel de interesse público, [nome], nas Quatro Águas, freguesia de Santa Maria e Santiago, classificado pelo [Decreto n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/decreto/5-2002-278071), de 19 fevereiro.
 
 2 - Os sítios de património arqueológico existentes na área do Parque Natural da Ria Formosa encontram-se identificados no Anexo ao presente Regulamento, que dele faz parte integrante.
 

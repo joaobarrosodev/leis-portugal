@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -193,7 +195,7 @@ d) Os Presidentes das Juntas de Freguesia;
 
 e) Um representante do Ministério Público da Comarca de Loulé;
 
-f) O Comandante do Destacamento Territorial de Loulé da Guarda Nacional Republicana;
+f) O Comandante do Destacamento Territorial de [nome];
 
 g) Um representante do Serviço de Estrangeiros e Fronteiras;
 
@@ -201,7 +203,7 @@ h) O Delegado Marítimo de Quarteira;
 
 i) O responsável do Serviço Municipal de Proteção Civil;
 
-j) O Comandante do Corpo de Bombeiros Municipais de Loulé;
+j) O Comandante do Corpo de Bombeiros Municipais [nome];
 
 k) Um representante dos Serviços Alfandegários;
 

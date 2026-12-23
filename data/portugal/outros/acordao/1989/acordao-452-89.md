@@ -207,9 +207,9 @@ Na verdade, certas componentes materiais dos grupos e caravanas de pessoas a que
 
 Que assim é, que esse é o seu domicílio, isso o que de imediato resulta do disposto no artigo 82.º do Código Civil:
 
-1 - A pessoa tem domicílio no lugar da sua residência habitual; se residir alternadamente em diversos lugares, tem-se por domiciliada em qualquer deles.
+1 - A pessoa tem domicílio no [morada]; se residir alternadamente em diversos lugares, tem-se por domiciliada em qualquer deles.
 
-2 - Na falta de residência habitual, considera-se domiciliada no lugar da sua residência ocasional ou, se esta não puder ser determinada, no lugar onde se encontra.
+2 - Na falta de residência habitual, considera-se domiciliada no [morada] se encontra.
 
 Comentando este preceito, escrevem Pires de Lima e Antunes Varela (Código Civil Anotado, vol. I, 4.ª ed., p. 111):
 

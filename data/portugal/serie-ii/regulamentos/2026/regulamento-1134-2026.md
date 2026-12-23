@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -185,7 +187,7 @@ Município de Oliveira do Hospital
 
 Largo Conselheiro Cabral Metello, 3400-062 Oliveira do Hospital
 
-Telefone: 238 605 250
+Telefone: [número]
 
 Endereço eletrónico: geral@cm-oliveiradohospital.pt
 

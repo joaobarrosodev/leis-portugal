@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,13 +155,13 @@ Apoios e modalidades a conceder
 
 1.6 - O deferimento da atribuição referida no ponto anterior é baseado na análise da situação social do agregado familiar, efetuada pelos serviços de Ação Social da Câmara Municipal;
 
-1.7 - A comparticipação do transporte aos alunos referidos nos pontos 1.2., 1.3. e 1.4., que sejam beneficiários do escalão 1 ou 2 da Ação Social Escolar, será conjugada com a atribuição do «passe 4_18@escola.tp».
+1.7 - A comparticipação do transporte aos alunos referidos nos pontos 1.2., 1.3. e 1.4., que sejam beneficiários do escalão 1 ou 2 da Ação Social Escolar, será conjugada com a atribuição do «passe 4_[número]».
 
 2 - 50 % do valor do Passe Escolar:
 
 2.1 - Aos alunos do Ensino Secundário a frequentar a escola mais próxima da sua residência ou outra do concelho.
 
-2.2 - A comparticipação do transporte aos alunos referidos no ponto anterior, que sejam beneficiários do escalão 1 ou 2 da Ação Social Escolar, será conjugada com a atribuição do «passe 4_18@escola.tp».
+2.2 - A comparticipação do transporte aos alunos referidos no ponto anterior, que sejam beneficiários do escalão 1 ou 2 da Ação Social Escolar, será conjugada com a atribuição do «passe 4_[número]».
 
 ###### Artigo 3.º — Utilização de Circuitos Especiais - Apoios e modalidades a conceder
 

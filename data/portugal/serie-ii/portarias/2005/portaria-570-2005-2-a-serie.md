@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 570/2005 (2.ª série)
 
-Portaria n.º 570/2005 (2.ª série). - Por portaria de 21 de Abril de 2005 do general Chefe do Estado-Maior do Exército, foi reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea e) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugados com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o militar TCOR INF (falecido) (51385611) José Guilherme Nogueira Roovers Ribeiro.
+Portaria n.º 570/2005 (2.ª série). - Por portaria de 21 de Abril de 2005 do general Chefe do Estado-Maior do Exército, foi reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea e) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugados com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o militar TCOR INF (falecido) ([número]) [nome].
 
 Com a aplicação da citada lei, compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -111,7 +113,7 @@ Tenente-coronel - com a antiguidade de 29 de Julho de 1963;
 
 Coronel - com a antiguidade de 18 de Julho de 1969.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do coronel de infantaria 51350211, Mário Serra Dias da Costa Campos, e à direita do coronel de infantaria 51379811, Armando Manuel Cardoso Aires de Abreu.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do coronel de infantaria [número], [nome], e à direita do coronel de infantaria [número], [nome].
 
 Considerando a antiguidade no posto de coronel (18 de Julho de 1969), a data desde quando transitou para a situação de reserva por limite de idade, em 21 de Novembro de 1974 ([Decreto-Lei n.º 622/74](https://diariodarepublica.pt/dr/detalhe/decreto-lei/622-1974-465451), de 16 de Novembro), e tendo falecido em 20 de Maio de 1982, tem direito à remuneração pelo seu posto com 4 + AC (diuturnidades). Os efeitos financeiros da presente correcção produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

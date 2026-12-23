@@ -4,8 +4,7 @@ id: pt:dre:3154206:por
 title: Declaração de Rectificação n.º 575/2011
 short_title: null
 summary: Rectificação do aviso n.º 5136/2011, publicado no Diário da República, 2.ª série, n.º 36, de 21 de Fevereiro de 2011,
-  relativo à celebração de contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora Paula Maria
-  Martins da Silva
+  relativo à celebração de contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

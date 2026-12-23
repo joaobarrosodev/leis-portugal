@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1724/2001 - AP. - Por deliberação de 2 de Agosto de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Jacinta Noémia Tolentino Garcia Silva e Miriam Elena Margarito Ortiz Cruz - nomeadas provisoriamente, em resultado de concurso, técnicas de análises clínicas e de saúde pública de 2.ª classe da carreira do pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, com efeitos reportados a 3 de Agosto de 2001.
+[nome] - nomeadas provisoriamente, em resultado de concurso, técnicas de análises clínicas e de saúde pública de 2.ª classe da carreira do pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, com efeitos reportados a 3 de Agosto de 2001.
 
 22 de Agosto de 2001. - O Administrador-Delegado, Jorge Varanda.

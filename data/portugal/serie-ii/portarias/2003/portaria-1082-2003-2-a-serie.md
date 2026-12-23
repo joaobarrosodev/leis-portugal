@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1082/2003 (2.ª série)
 
-Portaria n.º 1082/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, ao abrigo do disposto nos artigos 246.º, n.º 1, e 247.º, n.º 1, do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, após autorização do Conselho Superior da Magistratura, prorrogar a comissão de serviço, por um triénio, ao juiz de direito Ilídio Gonçalves de Vasconcelos, como juiz auditor do Tribunal Militar Territorial de Tomar, com efeitos a partir de 19 de Setembro de 2003.
+Portaria n.º 1082/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, ao abrigo do disposto nos artigos 246.º, n.º 1, e 247.º, n.º 1, do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, após autorização do Conselho Superior da Magistratura, prorrogar a comissão de serviço, por um triénio, ao juiz de direito [nome], como juiz auditor do Tribunal Militar Territorial de Tomar, com efeitos a partir de 19 de Setembro de 2003.
 
 22 de Julho de 2003. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

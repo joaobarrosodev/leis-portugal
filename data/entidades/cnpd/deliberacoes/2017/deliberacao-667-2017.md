@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:104977
 title: Deliberação da CNPD n.º 667/2017
 short_title: null
-summary: Catharine Stephanie Falch — Deliberação que retificação da Autorização nº 4681/2017 de 28.04.2017
+summary: '[nome] — Deliberação que retificação da Autorização nº 4681/2017 de 28.04.2017'
 jurisdiction: regulator
 territory: null
 document_type: deliberacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catharine Stephanie Falch'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 1 de 1 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

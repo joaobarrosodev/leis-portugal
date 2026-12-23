@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:200134024:por
 title: Deliberação n.º 935/2022
 short_title: null
-summary: Nomeação em regime de substituição da licenciada Ângela Marisa Costa Linhares no cargo de coordenadora da Unidade
-  de Compras e Logística
+summary: Nomeação em regime de substituição da licenciada [nome] no cargo de coordenadora da Unidade de Compras e Logística
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +102,7 @@ Com a vacatura do cargo de Coordenador da Unidade de Compras e Logística, torna
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., na reunião de 11 de agosto, deliberou:
 
-1 - Nomear em regime de substituição a licenciada Ângela Marisa Costa Linhares no cargo de Coordenadora da Unidade de Compras e Logística da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Nomear em regime de substituição a licenciada [nome] no cargo de Coordenadora da Unidade de Compras e Logística da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente nomeação produz efeitos a 5 de setembro de 2022.
 
@@ -109,28 +110,6 @@ Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P
 
 Nota Curricular
 
-I - Dados pessoais:
-
-Nome: Ângela Marisa Costa Linhares
-
-II - Habilitações académicas:
-
-Licenciada em Direito, menção de jurídico-políticas, pela Faculdade de Direito da Universidade de Lisboa.
-
-Frequência do Curso Pós-Graduado de Aperfeiçoamento em Direito do Ambiente, Ordenamento do Território e do Urbanismo, pelo Instituto de Ciências Jurídico Políticas da Faculdade de Direito da Universidade de Lisboa.
-
-III - Percurso profissional:
-
-Desde abril de 2022, técnica superior no Núcleo de Compras e Aprovisionamento da Área Financeira e Patrimonial da Faculdade de Farmácia da Universidade de Lisboa.
-
-De janeiro de 2019 a março de 2022, técnica superior (jurista) na Unidade de Administração Geral do Departamento de Gestão e Administração Geral da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P. (ARSLVT).
-
-Entre junho 2017 a dezembro de 2018, assistente técnica e posteriormente técnica superior na Direção do Internato Médico de Medicina Geral e Familiar do Aces Lisboa Norte.
-
-De 2014 a junho de 2017, responsável administrativa da Unidade de Cuidados de Saúde Primários do Lumiar do Aces Lisboa Norte.
-
-De março de 2010 a 2012, advogada estagiária, no âmbito do estágio da Ordem dos Advogados.
-
-De 2005 a 2014, assistente técnica da Equipa Coordenadora Local (ECL) e da Equipa de Cuidados Integrados (ECCI), do projeto piloto da Unidade de Cuidados de Saúde Primários do Aces Lisboa Norte, no âmbito da Rede Nacional de Cuidados Continuados Integrados.
+[…]
 
 315615848

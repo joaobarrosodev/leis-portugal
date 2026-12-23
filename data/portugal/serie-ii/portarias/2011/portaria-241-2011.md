@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3179382:por
 title: Portaria n.º 241/2011
 short_title: null
-summary: Nomeação do tenente-coronel de artilharia José Manuel Peres de Almeida
+summary: Nomeação do tenente-coronel de artilharia [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro:
 
-Exonerar o tenente-coronel de artilharia (02792185) António José Pardal dos Santos, do cargo OLS GXC 0020 - Military Assistant, no Headquarters Allied Force Command, em Madrid, Reino de Espanha;
+Exonerar o tenente-coronel de artilharia ([número]) [nome], do cargo OLS GXC 0020 - Military Assistant, no Headquarters Allied Force Command, em Madrid, Reino de Espanha;
 
-Nomear o tenente-coronel de artilharia (14735284) José Manuel Peres de Almeida, para o cargo OEB LXX 0070 - Section Head (Plans), no Headquarters Allied Force Command, em Madrid, Reino de Espanha.
+Nomear o tenente-coronel de artilharia ([número]) [nome], para o cargo OEB LXX 0070 - Section Head (Plans), no Headquarters Allied Force Command, em Madrid, Reino de Espanha.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma.
 

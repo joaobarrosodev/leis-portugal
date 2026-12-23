@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Para os devidos efeitos torna-se público que o conselho de administração dos Serviços Municipalizados de Água, Electricidade e Saneamento (SMAES) de Santo Tirso, em reunião de 28 de Junho de 2006, deliberou solicitar à Câmara Municipal a transferência para o quadro dos SMAES, conforme o disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, dos funcionários abaixo mencionados, tendo passado os referidos funcionários a integrar o quadro destes Serviços, com a devida concordância da Câmara Municipal, com efeitos desde 1 de Novembro de 2006:
 
-Isabel da Conceição da Costa Ferreira, assistente administrativa.
+[nome], assistente administrativa.
 
-Marta Maria de Sousa Fernandes, assistente administrativa.
+[nome], assistente administrativa.
 
-Paulo Jorge Oliveira Ferreira, assistente administrativo.
+[nome], assistente administrativo.
 
-Miquelina Rosa Ferreira da Silva, cantoneira de limpeza.
+[nome], cantoneira de limpeza.
 
 23 de Novembro de 2006. - A Administradora-Delegada, Ana Maria Moreira Ferreira.
 

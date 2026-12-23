@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 245/2011
 
-Por ter saído com inexactidão o despacho (extracto) n.º 420/2011, publicado no Diário da República, 2.ª série, n.º 5, de 7 de Janeiro de 2011, rectifica-se que onde se lê «Comandante do Comando Distrital de Polícia de Castelo Branco, o Subintendente M/100129 - José do Nascimento Salvado Lopes» deve ler-se «comandante do Comando Distrital de Polícia de Castelo Branco, o intendente M/100129, José do Nascimento Salvado Lopes».
+Por ter saído com inexactidão o despacho (extracto) n.º 420/2011, publicado no Diário da República, 2.ª série, n.º 5, de 7 de Janeiro de 2011, rectifica-se que onde se lê «Comandante do Comando Distrital de Polícia de Castelo Branco, o Subintendente M/[número] - [nome]» deve ler-se «comandante do Comando Distrital de Polícia de Castelo Branco, o intendente M/[número], [nome]».
 
 26 de Janeiro de 2011. - O Director do Departamento de Recursos Humanos, Miguel Mendes.
 

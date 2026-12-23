@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação n.º 755/2026
 
-Nos termos conjugados da deliberação de 25 de maio, do Conselho de Gestão dos SSASUAlg tomada ao abrigo do artigo 9.º do Regulamento Orgânico dos Serviços de Ação Social da Universidade do Algarve, publicado no Diário da República 2.ª série, n.º 193, de 06 de outubro de 2017, artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, artigos 36.º, 38.º, 109.º e 110.º do Código dos Contratos Públicos (CCP), aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, republicado pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de outubro, com as alterações constantes do [Decreto-Lei n.º 149/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), de 12 de julho e do [Decreto-Lei n.º 214-G/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), de 2 de outubro, e artigos 44.º a 50.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, é delegado no Administrador dos Serviços de Ação Social da Universidade do Algarve, licenciado Carlos André Guerreiro Melão Dionísio Botelheiro, com possibilidade de subdelegação, nos termos da lei vigente e das normas e regulamentos internos da Universidade, a competência para:
+Nos termos conjugados da deliberação de 25 de maio, do Conselho de Gestão dos SSASUAlg tomada ao abrigo do artigo 9.º do Regulamento Orgânico dos Serviços de Ação Social da Universidade do Algarve, publicado no Diário da República 2.ª série, n.º 193, de 06 de outubro de 2017, artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, artigos 36.º, 38.º, 109.º e 110.º do Código dos Contratos Públicos (CCP), aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, republicado pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de outubro, com as alterações constantes do [Decreto-Lei n.º 149/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), de 12 de julho e do [Decreto-Lei n.º 214-G/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), de 2 de outubro, e artigos 44.º a 50.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, é delegado no Administrador dos Serviços de Ação Social da Universidade do Algarve, licenciado [nome], com possibilidade de subdelegação, nos termos da lei vigente e das normas e regulamentos internos da Universidade, a competência para:
 
 1 - Autorizar despesas com locação e aquisição de bens e serviços e respetiva contratação até ao montante de 99.759,58 € nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos, e praticar todos os atos a ele inerentes.
 

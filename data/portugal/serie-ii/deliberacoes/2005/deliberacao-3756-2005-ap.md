@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 3756/2005 - AP
 
-Deliberação n.º 3756/2005 - AP. - Por deliberação do conselho de administração dos Hospitais da Universidade de Coimbra de 12 de Outubro de 2005, foi nomeada directora do Serviço de Genética Médica e Reprodução Humana a Prof.ª Doutora Ana Teresa Moreira Almeida Santos, com efeitos à mesma data, nos termos do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 3756/2005 - AP. - Por deliberação do conselho de administração dos Hospitais da Universidade de Coimbra de 12 de Outubro de 2005, foi nomeada directora do Serviço de Genética Médica e Reprodução Humana a Prof.ª [nome], com efeitos à mesma data, nos termos do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Outubro de 2005. - Pela Directora do Serviço de Pessoal, (Assinatura ilegível.)

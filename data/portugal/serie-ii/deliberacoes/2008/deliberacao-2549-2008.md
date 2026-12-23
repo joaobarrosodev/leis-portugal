@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1897185:por
 title: Deliberação n.º 2549/2008
 short_title: null
-summary: Autorizado o regime de trabalho designado por semana de quatro dias ao assistente graduado Dr. Manuel Conceição Sousa
+summary: Autorizado o regime de trabalho designado por semana de quatro dias ao assistente graduado Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E.P.E. de 04/09/08:
 
-Manuel Conceição Sousa, Assistente de Otorrinolaringologia - autorizado a praticar o regime de trabalho designado por semana de quatro dias, com efeitos 01/10/2008.
+[nome], Assistente de Otorrinolaringologia - autorizado a praticar o regime de trabalho designado por semana de quatro dias, com efeitos 01/10/2008.
 
 15 de Setembro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

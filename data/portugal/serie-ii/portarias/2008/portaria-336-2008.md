@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ Quadro de oficiais TINF
 
 Tenente-coronel:
 
-MAJ TINF ADCN 034032-E Carlos Alberto da Assunção Lopes IASFA
+MAJ TINF ADCN [número] [nome]
 
-MAJ TINF ADCN 033256-K António Manuel Pita Gundar DGPDN
+MAJ TINF ADCN [número] [nome]
 
-MAJ TINF Q 045150-K Jorge Manuel Rosa Manteigas DINFA
+MAJ TINF Q [número] [nome]
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF 032137-A José António Carronha Saraiva, verificada em 17 Jan 08.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF [número] [nome], verificada em 17 Jan 08.
 
 Contam a antiguidade e os efeitos administrativos desde 17 Jan 08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 Ago.
 
-17 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+17 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

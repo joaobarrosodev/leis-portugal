@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,140 +98,140 @@ Tenente:
 
 a) RHL-OFI
 
-ALF RHL-OFI 133508 B, Marcos Pacheco Rodrigues - AFA.
+ALF RHL-OFI [número] B, [nome] - AFA.
 
-ALF RHL-OFI 133569 D, Mónica Raquel Soares De Oliveira - CRM.
+ALF RHL-OFI [número] D, [nome] - CRM.
 
 b) PIL-OFI
 
-ALF PIL-OFI 133496 E, Rodrigo de Almeida Frazão Caro de Sousa - BA11.
+ALF PIL-OFI [número] E, [nome] - BA11.
 
-ALF PIL-OFI 133495 G, Marco André da Silva Vieira - BA11.
+ALF PIL-OFI [número] G, [nome] - BA11.
 
-ALF PIL-OFI 131943 E, César Manuel Gomes Cândido - BA11.
+ALF PIL-OFI [número] E, [nome] - BA11.
 
-ALF PIL-OFI 133497 C, Carlos Filipe Damaso de Assunção - BA11.
+ALF PIL-OFI [número] C, [nome] - BA11.
 
-ALF PIL-OFI 132944 J, Pedro Miguel Fernandes Rodrigues - BA11.
+ALF PIL-OFI [número] J, [nome] - BA11.
 
-ALF PIL-OFI 133485 K, Fernando Jorge Jasmins Mota - BA11.
+ALF PIL-OFI [número] K, [nome] - BA11.
 
-ALF PIL-OFI 133492 B, Gonçalo Nuno Ferreira Simões - BA6.
+ALF PIL-OFI [número] B, [nome] - BA6.
 
-ALF PIL-OFI 132133 B, Acácio Manuel Lopes Ferreira - BA4.
+ALF PIL-OFI [número] B, [nome] - BA4.
 
-ALF PIL-OFI 133483 C, Francisco Daniel Dias Caldeira - BA6.
+ALF PIL-OFI [número] C, [nome] - BA6.
 
-ALF PIL-OFI 133489 B, Eduardo Jorge Rodrigues Mendes - BA6.
+ALF PIL-OFI [número] B, [nome] - BA6.
 
-ALF PIL-OFI 133494 J, Júlio Fernando da Santa Moreira - BA6.
+ALF PIL-OFI [número] J, [nome] - BA6.
 
-ALF PIL-OFI 133487 F, Henrique Manuel Rocado Ferreira da Silva - BA6.
+ALF PIL-OFI [número] F, [nome] - BA6.
 
-ALF PIL-OFI 133491 D, João Pedro Gonçalves de Matos Ribeiro - BA11.
+ALF PIL-OFI [número] D, [nome] - BA11.
 
-ALF PIL-OFI 133486 H, Rogério Filipe Gonçalves Salvado - BA6.
+ALF PIL-OFI [número] H, [nome] - BA6.
 
-ALF PIL-OFI 131917 F, Ricardo Filipe Rodrigues Nunes - BA11.
+ALF PIL-OFI [número] F, [nome] - BA11.
 
 c) TINF
 
-ALF TINF 133389 F, Carlos Jorge Mazaroto Pombeiro - DINFA.
+ALF TINF [número] F, [nome] - DINFA.
 
 d) TOCC
 
-ALF TOCC 133506 F, Filipa Isabel Carneiro Ferreira Aires - COFA.
+ALF TOCC [número] F, [nome] - COFA.
 
-ALF TOCC 133507 D, Francisco Miguel Simões Valles - DGMFA.
+ALF TOCC [número] D, [nome] - DGMFA.
 
-ALF TOCC 133519 H, Marco Paulo da Vasa Morais Ferreira - BA6.
+ALF TOCC [número] H, [nome] - BA6.
 
-ALF TOCC 133526 L, Susana Cristina Lopes Cabaço - CTA.
+ALF TOCC [número] L, [nome] - CTA.
 
-ALF TOCC 133540 F, Luísa Oliveira Grazina Marques - AT1.
+ALF TOCC [número] F, [nome] - AT1.
 
 e) TOMET
 
-ALF TOMET 133493 L, Ana Elisabete Correia dos Santos - AFA.
+ALF TOMET [número] L, [nome] - AFA.
 
-ALF TOMET 133551 A, Telmo Filipe Fernandes de Frias - COFA.
+ALF TOMET [número] A, [nome] - COFA.
 
-ALF TOMET 133434 E, Maria Manuela Fernandes Mendonça - COFA.
+ALF TOMET [número] E, [nome] - COFA.
 
 f) TOCART
 
-ALF TOCART 133503 A, Carlos André de Neves Laranja - AM1.
+ALF TOCART [número] A, [nome] - AM1.
 
-ALF TOCART 133552 K, Rui Daniel Limpo Cruz - BA11.
+ALF TOCART [número] K, [nome] - BA11.
 
-ALF TOCART 133498 A, Carlos Iúri dos Passos Torre - COFA.
+ALF TOCART [número] A, [nome] - COFA.
 
-ALF TOCART 133502 C, Elisabete Ribeiro Laia de Oliveira - BA1.
+ALF TOCART [número] C, [nome] - BA1.
 
 g) TODCI
 
-ALF TODCI 133535 K, Vânia Lara Lucas Rodrigues - COFA.
+ALF TODCI [número] K, [nome] - COFA.
 
-ALF TODCI 133537 F, Bruno Ricardo Gonçalves Figueiredo - COFA.
+ALF TODCI [número] F, [nome] - COFA.
 
-ALF TODCI 133536 H, André Miguel Domingues Costa - COFA.
+ALF TODCI [número] H, [nome] - COFA.
 
-ALF TODCI 133534 A, Luís Filipe Simões Vaz - COFA.
+ALF TODCI [número] A, [nome] - COFA.
 
-ALF TODCI 133499 K, Rita Anatilde Barradas Figueiredo Pedrosa - COFA.
+ALF TODCI [número] K, [nome] - COFA.
 
-ALF TODCI 133532 E, António Pedro Boavida Sequeira Costa - COFA.
+ALF TODCI [número] E, [nome] - COFA.
 
 h) TABST
 
-ALF TABST 133520 A, Hélder Francisco de Almeida e Paiva - CFMTFA.
+ALF TABST [número] A, [nome] - CFMTFA.
 
-ALF TABST 133522 H, Ricardo Jorge Ramos Pina Pinto - DA.
+ALF TABST [número] H, [nome] - DA.
 
-ALF TABST 133521 K, Jorge Mendes Rodrigues Gomes - CLAFA.
+ALF TABST [número] K, [nome] - CLAFA.
 
-ALF TABST 133550 C, Pedro Tiago da Silva Alves - AM1.
+ALF TABST [número] C, [nome] - AM1.
 
-ALF TABST 133518 K, Lino Filipe Cochicho Vestia - GAEMFA.
+ALF TABST [número] K, [nome] - GAEMFA.
 
-ALF TABST 133524 D, Renato Daniel Ruivo Morais - DS.
+ALF TABST [número] D, [nome] - DS.
 
-ALF TABST 133523 F, Ricardo João da Conceição Lopes - AFA.
+ALF TABST [número] F, [nome] - AFA.
 
 i) TPAA
 
-ALF TPAA 133530 J, Goreti Manuela Mendes Lopes Fernandes - GEAFA.
+ALF TPAA [número] J, [nome] - GEAFA.
 
-ALF TPAA 133531 G, Beatriz Almeida Dias - CRM.
+ALF TPAA [número] G, [nome] - CRM.
 
-ALF TPAA 133515 E, João Paulo Henriques Veiga - DFFA.
+ALF TPAA [número] E, [nome] - DFFA.
 
-ALF TPAA 133527 J, Ana Eduarda Gonçalves Leite - GAEMFA.
+ALF TPAA [número] J, [nome] - GAEMFA.
 
-ALF TPAA 133548 A, Carla Sofia dos Santos Melo - AFA.
+ALF TPAA [número] A, [nome] - AFA.
 
-ALF TPAA 133549 K, Marisa Alexandra Duarte Rodrigues - DGMFA.
+ALF TPAA [número] K, [nome] - DGMFA.
 
 j) PA-OFI
 
-ALF PA-OFI 133509 L, Cláudio Filipe Carvalho Marques - GAEMFA.
+ALF PA-OFI [número] L, [nome] - GAEMFA.
 
-ALF PA-OFI 133510 D, Nuno Alexandre Lopes dos Santos - AM1.
+ALF PA-OFI [número] D, [nome] - AM1.
 
-ALF PA-OFI 133516 C, Luís Miguel Ribeiro Louro Pinto BA11.
+ALF PA-OFI [número] C, [nome] BA11.
 
-ALF PA-OFI 133514 G, Filipe José Pinto Ramalho - AM1.
+ALF PA-OFI [número] G, [nome] - AM1.
 
-ALF PA-OFI 133409 D, Tiago Filipe Seixas Espirito Santo - CFMTFA.
+ALF PA-OFI [número] D, [nome] - CFMTFA.
 
-ALF PA-OFI 133513 J, Nelson Eliseu do Nascimento Coelho - BA11.
+ALF PA-OFI [número] J, [nome] - BA11.
 
-ALF PA-OFI 133547 C, Miguel Ângelo Penado Leal - BA6.
+ALF PA-OFI [número] C, [nome] - BA6.
 
 Contam a antiguidade e os efeitos administrativos desde 30JUL09.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-27 de Agosto de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, João Manuel Sebastião Pereira Cristo, COR/PIL.
+27 de Agosto de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], COR/PIL.
 
 202270384

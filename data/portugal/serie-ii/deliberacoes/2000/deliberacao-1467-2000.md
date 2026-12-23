@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1467/2000. - Por deliberação de 8 de Novembro de 2000 do conselho directivo:
 
-Maria Elvira Marques Silva, técnica profissional especialista do quadro de pessoal deste Centro Nacional - nomeada, após concurso, definitivamente, na categoria de técnico profissional especialista principal, da carreira técnico-profissional, do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerada da categoria de origem. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica profissional especialista do quadro de pessoal deste Centro Nacional - nomeada, após concurso, definitivamente, na categoria de técnico profissional especialista principal, da carreira técnico-profissional, do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerada da categoria de origem. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 9 de Novembro de 2000. - O Presidente do Conselho Directivo, José Clemente Geraldes.

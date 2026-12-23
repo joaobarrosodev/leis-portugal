@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2804/2009
 
-Rectificação à deliberação n.º 2991/2009, publicada no Diário da República, 2.ª série, n.º 212, de 2 de Novembro de 2009, a p. 44536, referente a delegação de competências do conselho de gestão no seu presidente, Fernando Lopes Rodrigues Sebastião. Rectifica-se que onde se lê «Consideram-se rectificados todos os actos praticados pelo presidente no âmbito dos poderes delegados pelo Presidente do Conselho de Gestão» deve ler-se «Consideram-se rectificados todos os actos praticados pelo presidente no âmbito dos poderes delegados pelo Conselho de Gestão».
+Rectificação à deliberação n.º 2991/2009, publicada no Diário da República, 2.ª série, n.º 212, de 2 de Novembro de 2009, a p. [número], referente a delegação de competências do conselho de gestão no seu presidente, [nome]. Rectifica-se que onde se lê «Consideram-se rectificados todos os actos praticados pelo presidente no âmbito dos poderes delegados pelo Presidente do Conselho de Gestão» deve ler-se «Consideram-se rectificados todos os actos praticados pelo presidente no âmbito dos poderes delegados pelo Conselho de Gestão».
 
 6 de Novembro de 2009. - A Vice-Presidente do Conselho de Gestão, Maria Paula Martins Oliveira Carvalho.
 

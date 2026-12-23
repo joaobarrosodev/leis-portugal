@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,17 +101,17 @@ validation:
 
 # Declaração de Retificação n.º 926/2025/2
 
-Para os devidos efeitos, observando o disposto no artigo 11.º do [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 10556/2025, de 3 de setembro, do Vice-Chefe do Estado-Maior da Armada, no exercício das funções de Chefe do Estado-Maior da Armada, em suplência, publicado no Diário da República, 2.ª série, n.º 172, de 8 de setembro de 2025, que procedeu à delegação de poderes no diretor de Navios, Contra-Almirante João Manuel Alves Marques da Costa, saiu com uma inexatidão, que assim se retifica:
+Para os devidos efeitos, observando o disposto no artigo 11.º do [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 10556/2025, de 3 de setembro, do Vice-Chefe do Estado-Maior da Armada, no exercício das funções de Chefe do Estado-Maior da Armada, em suplência, publicado no Diário da República, 2.ª série, n.º 172, de 8 de setembro de 2025, que procedeu à delegação de poderes no diretor de Navios, Contra-Almirante [nome], saiu com uma inexatidão, que assim se retifica:
 
 Onde se lê:
 
-«1 - Ao abrigo do disposto no n.º 8 do artigo 8.º do [Decreto-Lei n.º 185/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2014-65983262), de 29 de dezembro, que aprova a orgânica da Marinha, na sua redação atual, delego no Diretor de Navios, Contra-almirante João Manuel Alves Marques da Costa, a competência que por lei me é atribuída para enviar ao Tribunal de Contas os documentos que devam ser submetidos à sua apreciação, em conformidade com o estabelecido no n.º 4 do artigo 81.º da Lei de Organização e Processo do Tribunal de Contas, aprovada pela [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, na sua redação atual, em conjugação com o disposto nas instruções que estabelecem a disciplina aplicável à organização, impulso e tramitação de processos de fiscalização prévia do Tribunal de Contas.
+«1 - Ao abrigo do disposto no n.º 8 do artigo 8.º do [Decreto-Lei n.º 185/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2014-65983262), de 29 de dezembro, que aprova a orgânica da Marinha, na sua redação atual, delego no Diretor de Navios, Contra-almirante [nome], a competência que por lei me é atribuída para enviar ao Tribunal de Contas os documentos que devam ser submetidos à sua apreciação, em conformidade com o estabelecido no n.º 4 do artigo 81.º da Lei de Organização e Processo do Tribunal de Contas, aprovada pela [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, na sua redação atual, em conjugação com o disposto nas instruções que estabelecem a disciplina aplicável à organização, impulso e tramitação de processos de fiscalização prévia do Tribunal de Contas.
 
 2 - [...]»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto no n.º 8 do artigo 8.º do [Decreto-Lei n.º 185/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2014-65983262), de 29 de dezembro, que aprova a orgânica da Marinha, na sua redação atual, delego no diretor de Navios, Contra-Almirante João Manuel Alves Marques da Costa, a competência que por lei me é atribuída para enviar ao Tribunal de Contas os documentos que devam ser submetidos à sua apreciação, em conformidade com o estabelecido no n.º 4 do artigo 81.º da Lei de Organização e Processo do Tribunal de Contas, aprovada pela [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, na sua redação atual, em conjugação com o previsto na [Lei n.º 30/2021](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), de 21 de maio, na sua redação atual (submissão de contratos) e, bem assim, com o disposto nas instruções que estabelecem a disciplina aplicável à organização, impulso e tramitação de processos de fiscalização prévia do Tribunal de Contas.
+«1 - Ao abrigo do disposto no n.º 8 do artigo 8.º do [Decreto-Lei n.º 185/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2014-65983262), de 29 de dezembro, que aprova a orgânica da Marinha, na sua redação atual, delego no diretor de Navios, Contra-Almirante [nome], a competência que por lei me é atribuída para enviar ao Tribunal de Contas os documentos que devam ser submetidos à sua apreciação, em conformidade com o estabelecido no n.º 4 do artigo 81.º da Lei de Organização e Processo do Tribunal de Contas, aprovada pela [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, na sua redação atual, em conjugação com o previsto na [Lei n.º 30/2021](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), de 21 de maio, na sua redação atual (submissão de contratos) e, bem assim, com o disposto nas instruções que estabelecem a disciplina aplicável à organização, impulso e tramitação de processos de fiscalização prévia do Tribunal de Contas.
 
 2 - [...]»
 

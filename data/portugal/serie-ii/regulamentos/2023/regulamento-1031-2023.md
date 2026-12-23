@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,9 +184,9 @@ a) Castro Daire: Calçada do Calvário, Castro Daire, coordenadas GPS: 40.898447
 
 b) Mangualde: Fração B - Bloco B, n.º2, Quinta do Alpoim, Mangualde, coordenadas GPS: 40.602381, - 7.759283;
 
-c) Vila Nova de Paiva: Avenida Padre Manuel Pinto Ramos, Estrada Nacional 323, Antiga Escola Primária (Lugar de Vila Garcia), 3650-010, Alhais, na União de Freguesias de Vila Nova de Paiva, Alhais e Fráguas, coordenadas GPS: 40.86153, - 7.70916
+c) Vila Nova de Paiva: Avenida Padre Manuel Pinto Ramos, Estrada [morada], Antiga Escola Primária (Lugar de Vila Garcia), [morada], Alhais, na União de Freguesias de Vila Nova de Paiva, Alhais e Fráguas, coordenadas GPS: 40.86153, - 7.70916
 
-d) São Pedro do Sul: Rua da Barroca, n.º 3, Edifício do Posto de Turismo - Termas de S. Pedro do Sul, União de Freguesias de S. Pedro do Sul, Várzea e Baiões, coordenadas GPS: 40.74286190511759, - 8.092673678075128.
+d) São Pedro do Sul: Rua [morada], Edifício do Posto de Turismo - Termas de S. Pedro do Sul, União de Freguesias de S. Pedro do Sul, Várzea e Baiões, coordenadas GPS: 40.74286190511759, - 8.092673678075128.
 
 2 - A gestão, promoção e divulgação dos Espaços de Coworking referidos no ponto anterior e demais, subsequentes, é assegurada pela CIM Viseu Dão Lafões, em articulação com os respetivos Municípios.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 184/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/184-2023-205694767), publicado no Diário da República, 2.ª série, n.º 3, de 4 de janeiro de 2023, procede-se à retificação, onde se lê:
 
-«Filomena de Almeida Paiva Silvano, Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;»
+«[nome], Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;»
 
 deve ler-se:
 
-«Maria Filomena de Almeida Paiva Silvano, Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;»
+«[nome], Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;»
 
 10 de fevereiro de 2023. - O Presidente do IPL, Prof. Doutor Elmano da Fonseca Margato.
 

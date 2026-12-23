@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -243,7 +245,7 @@ Os estabelecimentos localizados nos Mercados Municipais com comunicação para o
 
 1 - Os estabelecimentos localizados em lugares onde se realizam arraiais ou festas populares podem estar abertos nesses dias, independentemente das prescrições deste Regulamento, desde que previamente autorizados pelo Presidente ou Vereador com competência delegada, mediante requerimento.
 
-2 - Nos períodos festivos de Natal, Ano Novo, Páscoa e Festas Populares, poderão ser estabelecidos horários especiais de abertura e encerramento dos estabelecimentos, por despacho específico global para o efeito. A autorização de horário por estabelecimento efectuar-se-á mediante requerimento.
+2 - Nos períodos festivos de Natal, Ano Novo, [nome], poderão ser estabelecidos horários especiais de abertura e encerramento dos estabelecimentos, por despacho específico global para o efeito. A autorização de horário por estabelecimento efectuar-se-á mediante requerimento.
 
 ###### Artigo 10.º — Da permanência nos estabelecimentos no período de encerramento
 

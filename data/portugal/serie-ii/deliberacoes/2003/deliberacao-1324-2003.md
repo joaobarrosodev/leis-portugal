@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1324/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 13 de Agosto de 2003:
 
-Alexandra Maria de Mesquita Araújo, assistente eventual de radiologia do Instituto Português de Oncologia Francisco Gentil - nomeada assistente hospitalar de radiologia do quadro do Hospital de Santa Marta, S. A., em regime de tempo completo, trinta e cinco horas semanais. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente eventual de radiologia do Instituto Português de Oncologia Francisco Gentil - nomeada assistente hospitalar de radiologia do quadro do Hospital de Santa Marta, S. A., em regime de tempo completo, trinta e cinco horas semanais. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Agosto de 2003. - A Presidente do Conselho de Administração, Teresa Sustelo.

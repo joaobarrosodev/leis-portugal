@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,67 +90,67 @@ Autorizada a prorrogação do regime de horário acrescido, no período de 1 de 
 
 Centro de Saúde de Fernão de Magalhães:
 
-Delzira Borges Santos Marques.
+[nome].
 
-Henrique Mendes Silva Tinoco.
+[nome].
 
-João Lucas Lopes Catulo.
+[nome].
 
-Maria Anália Batista Fernandes Abrantes.
+[nome].
 
-Maria Helena Mendes Lucas Januário.
+[nome].
 
-Maria Raquel Fonseca Campos Rodrigues.
+[nome].
 
-Monika Luthe Moreira Gandarez.
+[nome].
 
-Rosa Maria de Jesus Gonçalves Rocha.
+[nome].
 
 Centro de Saúde da Lousã:
 
-Maria Célia Rodrigues Lamas Jacinto.
+[nome].
 
-Maria Deonilde Moreira Carvalho.
+[nome].
 
-Amélia Carvalho Lopes Frade.
+[nome].
 
-Clara Maria Conceição Simões Rodrigues.
+[nome].
 
-Fernanda Maria Duarte Ferreira Martins.
+[nome].
 
-João Alberto Carvalho Fernandes.
+[nome].
 
-Maria de Lurdes Encarnação Gonçalves.
+[nome].
 
-Maria de Fátima Castanheira de Jesus Moreira.
+[nome].
 
 Centro de Saúde de Miranda do Corvo:
 
-José Filomeno Albertino Taborda da Costa.
+[nome].
 
-Lúcia Simões Batista França Carvalho.
+[nome].
 
 Centro de Saúde de Oliveira do Hospital:
 
-Maria de Lurdes Santos Marques da Silva.
+[nome].
 
-Domingos de Sá Rodrigues.
+[nome].
 
-José Carlos Vitorino Ferreira.
+[nome].
 
-Lídia Maria Pinto da Costa Marques.
+[nome].
 
-Maria Alice Marques Correia.
+[nome].
 
-Maria Josina Nunes Ferrão dos Reis.
+[nome].
 
-José Carlos Martins Ferreira.
+[nome].
 
-Maria de Lurdes da Costa Onofre Guilherme.
+[nome].
 
 Centro de Saúde de Penela:
 
-Joaquim Noro Videira.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

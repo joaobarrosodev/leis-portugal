@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:129261022:por
 title: Regulamento n.º 133/2020
 short_title: null
-summary: Regulamento a aplicar ao concurso de ideias «Ideias Beato 360.º»
+summary: Regulamento a aplicar ao concurso de ideias «[nome] 360.º»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Regulamento n.º 133/2020
 
-Regulamento a aplicar no Concurso de Ideias "Ideias Beato 360º"
+Regulamento a aplicar no Concurso de Ideias "[nome] 360º"
 
 A Freguesia do Beato está em processo de transformação do território ao nível urbano, sociológico e económico que urge aproveitar para transformar o território num exemplo de qualidade de espaço público e atividades para os seus residentes.
 
-O Hub Criativo do Beato tem objetivos claros de atração de investimento, inovação, de posicionar Portugal na linha da frente da Indústria 4.0. Mas tem de servir também para que todos os stakeholders percebam que há uma comunidade bairrista na Freguesia, disponível a ser parte da mudança, mas também intransigente quanto ao respeito pela história e tradição do seu território.
+O [nome] tem objetivos claros de atração de investimento, inovação, de posicionar Portugal na linha da frente da Indústria 4.0. Mas tem de servir também para que todos os stakeholders percebam que há uma comunidade bairrista na Freguesia, disponível a ser parte da mudança, mas também intransigente quanto ao respeito pela história e tradição do seu território.
 
 Temos a noção clara que a Freguesia do Beato ainda não está totalmente consolidada ao nível urbano, com uma ocupação difusa sedimentada ao longo do tempo por várias camadas de investimento e contexto social.
 
@@ -144,9 +146,9 @@ Eixo das Cooperativas Ex-SAAL da Freguesia do Beato;
 
 Eixo da zona do Beato;
 
-Eixo do Plano de Pormenor do Casal do Pinto;
+Eixo do Plano de Pormenor do [nome];
 
-Eixo das Vilas Operárias (Vila Dias, por exemplo).
+Eixo das [nome] (Vila Dias, por exemplo).
 
 Estes eixos/elementos/temas urbanos refletem o reconhecimento da Junta de Freguesia da importância dos mesmos para a estruturação do território. Contudo, os mesmos surgem a título indicativo, existindo total liberdade para o desenvolvimento de outros eixos/elementos/temas urbanos que os participantes entendam pertinentes e ajustados.
 
@@ -158,9 +160,9 @@ Estes eixos/elementos/temas urbanos refletem o reconhecimento da Junta de Fregue
 
 3 - Áreas de reabilitação urbana constituídas e em constituição, através da Câmara Municipal de Lisboa;
 
-4 - Plano de Pormenor do Casal do Pinto e outros planos urbanos de interesse para o desenvolvimento de propostas;
+4 - Plano de Pormenor do [nome] e outros planos urbanos de interesse para o desenvolvimento de propostas;
 
-5 - Elementos públicos do desenvolvimento do Hub Criativo do Beato.
+5 - Elementos públicos do desenvolvimento do [nome].
 
 6 - De acordo com as necessidades de desenvolvimento do projeto, encontram-se disponíveis para consulta o conjunto de estudos, planos e projetos respeitantes a ideias e intervenções perspetivas (ou em curso) pelo Município.
 
@@ -208,7 +210,7 @@ a) Representante da Freguesia
 
 b) Representante técnico do Município
 
-c) Representante da Startup Lisboa, ligado ao Hub Criativo do Beato;
+c) Representante da Startup Lisboa, ligado ao [nome];
 
 d) Representante do ISCTE-IUL;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:886919640:por
 title: Deliberação n.º 1179/2024
 short_title: null
-summary: Renovação da comissão de serviço no cargo de diretor de serviços do licenciado Paulo Manuel Castanho Coelho Bispo.
+summary: Renovação da comissão de serviço no cargo de diretor de serviços do licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1179/2024
 
-O licenciado Paulo Manuel Castanho Coelho Bispo foi designado em comissão de serviço pelo período de três anos, renovável, no cargo de direção intermédia de 1.º grau, Diretor de Serviços de Sistemas de Informação, por deliberação do Conselho Diretivo de 08.08.2018, publicada como [Deliberação n.º 1168/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/1168-2018-116770812) no Diário da República n.º 205/2018, Série II, de 24.10.2018, com efeitos a partir de 1 de agosto de 2018.
+O licenciado [nome] foi designado em comissão de serviço pelo período de três anos, renovável, no cargo de direção intermédia de 1.º grau, Diretor de Serviços de Sistemas de Informação, por deliberação do Conselho Diretivo de 08.08.2018, publicada como [Deliberação n.º 1168/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/1168-2018-116770812) no Diário da República n.º 205/2018, Série II, de 24.10.2018, com efeitos a partir de 1 de agosto de 2018.
 
 Por deliberação do Conselho Diretivo de 29.06. 2021, publicada como [Deliberação n.º 869/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/869-2021-169832388) no Diário da República n.º 161/2021, Série II, de 19.08.2021, foi-lhe renovada a comissão de serviço por um período de três anos, com efeitos a partir do dia 1 de agosto de 2021.
 
@@ -102,7 +104,7 @@ Considerando que, nos termos do Estatuto do Pessoal Dirigente (EPD), aprovado pe
 
 Considerando que o dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo do IMT, I. P. por Deliberação IMTCD/2024/1051 de 31.07.2024, renova a comissão de serviço do licenciado Paulo Manuel Castanho Coelho Bispo, no cargo de direção intermédia de 1.º grau, por um período de três anos, com efeitos a partir do dia 1 de agosto de 2024.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo do IMT, I. P. por Deliberação IMTCD/2024/1051 de 31.07.2024, renova a comissão de serviço do licenciado [nome], no cargo de direção intermédia de 1.º grau, por um período de três anos, com efeitos a partir do dia 1 de agosto de 2024.
 
 27 de agosto de 2024. - O Presidente do Conselho Diretivo, João Jesus Caetano. - 7 de agosto de 2024. - A Vogal do Conselho Diretivo, Maria da Luz Rodrigues António. - 5 de agosto de 2024. - O Vogal do Conselho Diretivo, Pedro Miguel Guerreiro da Silva.
 

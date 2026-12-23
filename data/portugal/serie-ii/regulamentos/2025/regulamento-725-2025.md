@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -317,7 +319,7 @@ i) Assinar, no âmbito dos processos de contratação, a declaração de que tom
 
 ###### Artigo 12.º — Participação de situação de assédio no trabalho
 
-1 - Qualquer pessoa abrangida pelo presente Código vítima de assédio ou que tenha assistido diretamente a comportamentos passíveis de consubstanciar a prática de assédio, deve apresentar participação, através do formulário de denúncia de assédio (Anexo II ao presente código), em suporte papel e a entregar na Unidade de Recursos Humanos e Assuntos Jurídicos ou através do email específico para denúncias assediolaboral@cm-santana.com.
+1 - Qualquer pessoa abrangida pelo presente Código vítima de assédio ou que tenha assistido diretamente a comportamentos passíveis de consubstanciar a prática de assédio, deve apresentar participação, através do formulário de denúncia de assédio (Anexo II ao presente código), em suporte papel e a entregar na Unidade de Recursos Humanos e Assuntos Jurídicos ou através do email específico para denúncias [número].
 
 2 - Cada processo será tratado como confidencial e de acesso restrito, ficando todas as pessoas que tiverem recebido informações sobre a participação ou denúncia, designadamente os/as responsáveis por receber ou dar seguimento à informação neles contida, obrigadas a, sobre ela, guardar sigilo.
 

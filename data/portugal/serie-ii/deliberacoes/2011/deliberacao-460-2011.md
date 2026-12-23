@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nos termos e para os efeitos do disposto no artigo 13.º-B do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, com a redacção que lhe foi aditada pelo Decreto -Lei n.º 300/2007, de 23 de Agosto, informa-se que por deliberação da assembleia geral da Águas de Santo André, SA de 26 de Março de 2010, foram eleitos, para o mandato 2010/2012, os seguintes membros do conselho de administração:
 
-1 - Octávio Romeu dos Santos Almeida
+1 - [nome]
 
 Elementos curriculares Coordenador Técnico
 
@@ -102,7 +104,7 @@ Principais funções e cargos desempenhados
 
 Administrador Executivo da Águas de Santo André, SA, desde Março de 2010;
 
-Administrador Executivo da Águas do Norte Alentejano, SA, desde Julho de 2010;
+Administrador Executivo da [nome], SA, desde Julho de 2010;
 
 Assessor do Conselho de Administração da Águas de Portugal Internacional, desde Novembro de 2006;
 
@@ -118,7 +120,7 @@ Administrador/Director e Gerente de todas as Empresas do Grupo AdP no Brasil, de
 
 Coordenador Técnico da Intervenção da AdP, no abastecimento de água e saneamento em Timor Leste, desde Janeiro de 2000 a Abril de 2001;
 
-Coordenador Técnico de vários projectos Internacionais (Administração Geral de Obras Sanitárias da Província de Buenos Aires, Concurso Internacional de Concessão para abastecimento de água à cidade de Posadas, província de Misiones, Itália; participação e coordenação de equipas técnicas que procederam à avaliação das empresas e preparação dos estudos para a compra de participações), desde 1998 a 2000;
+Coordenador Técnico de vários projectos Internacionais (Administração Geral de Obras Sanitárias da [nome], Concurso Internacional de Concessão para abastecimento de água à cidade de Posadas, província de Misiones, Itália; participação e coordenação de equipas técnicas que procederam à avaliação das empresas e preparação dos estudos para a compra de participações), desde 1998 a 2000;
 
 Consultor Externo do Grupo Águas de Portugal, desde 1996 a 1998;
 

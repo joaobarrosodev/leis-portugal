@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1571/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 101 de 26 de Maio de 2009, despacho n.º 12478/2009 (2.ª série), na pág. 21010, onde se lê "Doutora Maria da Assunção da Cunha Folque de Mendonça", deve-se ler "Doutora Maria Raquel David Pereira Ventura Lucas."
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 101 de 26 de Maio de 2009, despacho n.º 12478/2009 (2.ª série), na pág. [número], onde se lê "Doutora [nome]", deve-se ler "Doutora [nome]."
 
 19 de Junho de 2009. - O Administrador, Rui Manuel Gonçalves Pingo.
 

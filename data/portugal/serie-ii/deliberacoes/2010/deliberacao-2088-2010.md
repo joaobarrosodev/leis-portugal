@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1953368:por
 title: Deliberação n.º 2088/2010
 short_title: null
-summary: Deliberação CDIR - nomeação de David Ferraz para chefe EMULT e alteração de remuneração de José França Martins
+summary: Deliberação CDIR - nomeação de [nome] para chefe EMULT e alteração de remuneração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Deliberação n.º 2088/2010
 
-Nos termos do Regulamento Interno das Equipas Multidisciplinares, aprovado pela deliberação n.º 3/CD/2010, de 28 de Junho, o Conselho Directivo, por Deliberação n.º 7/CD/2010, de 19 de Outubro, designou, com efeitos a 1 de Novembro de 2010, a nomeação do técnico superior David Alexandre Correia Ferraz, para chefe de equipa multidisciplinar da Unidade de Formação em Gestão e Administração, com estatuto remuneratório equiparado a chefe de divisão.
+Nos termos do Regulamento Interno das Equipas Multidisciplinares, aprovado pela deliberação n.º 3/CD/2010, de 28 de Junho, o Conselho Directivo, por Deliberação n.º 7/CD/2010, de 19 de Outubro, designou, com efeitos a 1 de Novembro de 2010, a nomeação do técnico superior [nome], para chefe de equipa multidisciplinar da Unidade de Formação em Gestão e Administração, com estatuto remuneratório equiparado a chefe de divisão.
 
-Através da Deliberação n.º 5/CD/2010, de 19 de Outubro, o Conselho Directivo deliberou alterar o artigo 3.º do Regulamento Interno atrás citado. Para os devidos efeitos, torna-se público que o chefe de equipa multidisciplinar da Unidade de Cooperação para o Desenvolvimento, licenciado José França Martins, com estatuto remuneratório equiparado a chefe de divisão, passa a auferir a remuneração equiparada a director de serviços, com efeitos a 1 de Novembro.
+Através da Deliberação n.º 5/CD/2010, de 19 de Outubro, o Conselho Directivo deliberou alterar o artigo 3.º do Regulamento Interno atrás citado. Para os devidos efeitos, torna-se público que o chefe de equipa multidisciplinar da Unidade de Cooperação para o Desenvolvimento, licenciado [nome], com estatuto remuneratório equiparado a chefe de divisão, passa a auferir a remuneração equiparada a director de serviços, com efeitos a 1 de Novembro.
 
 1 de Novembro de 2010. - O Presidente do Conselho Directivo, Francisco Ramos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 2853/2005 - AP. - Por deliberação do conselho de administração de 13 de Julho de 2005:
 
-Lina Maria de Castro Carneiro Felizardo Silva - nomeada definitivamente na categoria de técnico dietista especialista, da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 175, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada definitivamente na categoria de técnico dietista especialista, da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 175, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Julho de 2005. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,31 +91,31 @@ validation:
 
 Torna-se público que a Assembleia Municipal de Paredes, por deliberação tomada em sua sessão ordinária acontecida em 2008. Julho. 12, sob proposta da Câmara Municipal, deliberou declarar a Utilidade Publica e atribuir o carácter de urgência com a consequente autorização de posse administrativa imediata, à expropriação de várias parcelas de terreno delimitadas e identificadas na planta anexa, as quais se destinam à implementação da obra de construção da"Rua da Cabine" em Aboim, Rebordosa". As parcelas a expropriar, todas situadas na freguesia de Rebordosa, são propriedade de:
 
-Parcela 1 - Rosa Maria da Rocha Martins Fernandes, Ana Georgina da Rocha Martins Fernandes e Maria Manuela da Rocha Martins Fernandes, com a área a expropriar de Quatrocentos e sessenta metros e setenta centímetros quadrados;
+Parcela 1 - [nome], [nome], com a área a expropriar de Quatrocentos e sessenta metros e setenta centímetros quadrados;
 
-Parcela 2 - Maria Alzira Martins Moreira Barbosa, inscrita na Matriz Rústica sob o artigo 1503 e registada na Conservatória do Registo Predial de Paredes sob o número 2719 a favor da expropriada, com a área a expropriar de Setecentos e dezoito metros e quarenta centímetros quadrados;
+Parcela 2 - [nome], inscrita na Matriz Rústica sob o artigo [número] e registada na Conservatória do Registo Predial de Paredes sob o número [número] a favor da expropriada, com a área a expropriar de Setecentos e dezoito metros e quarenta centímetros quadrados;
 
-Parcela 3 - Maria Elisa da Silva Moreira e marido Fernando João Pinto Nogueira, inscrita na Matriz Rústica sob o artigo 1462 e registada na Conservatória do Registo Predial de Paredes sob o número 2690 a favor dos expropriados, com a área a expropriar de Duzentos e vinte e dois metros e cinquenta centímetros quadrados;
+Parcela 3 - [nome] e marido [nome], inscrita na Matriz Rústica sob o artigo [número] e registada na Conservatória do Registo Predial de Paredes sob o número [número] a favor dos expropriados, com a área a expropriar de Duzentos e vinte e dois metros e cinquenta centímetros quadrados;
 
-Parcela 4 - Ricardo Manuel Costa e Silva e Daniel António Costa e Silva, inscrita na Matriz Rústica sob o artigo 1467 e registada na Conservatória do Registo Predial de Paredes sob o número 2627 a favor dos expropriados, com a área a expropriar de Seiscentos e setenta e dois metros e quarenta centímetros quadrados;
+Parcela 4 - [nome], inscrita na Matriz Rústica sob o artigo [número] e registada na Conservatória do Registo Predial de Paredes sob o número [número] a favor dos expropriados, com a área a expropriar de Seiscentos e setenta e dois metros e quarenta centímetros quadrados;
 
-Parcela 5 - Joaquina Ribeiro Meireles, com a área a expropriar de Quatrocentos e trinta e seis metros e sessenta centímetros quadrados;
+Parcela 5 - [nome], com a área a expropriar de Quatrocentos e trinta e seis metros e sessenta centímetros quadrados;
 
-Parcela 6 - Júlio Martins Moreira, com a área a expropriar de Mil novecentos e sessenta e seis metros e cinquenta centímetros quadrados;
+Parcela 6 - [nome], com a área a expropriar de Mil novecentos e sessenta e seis metros e cinquenta centímetros quadrados;
 
-Parcela 7 - António Martins Nogueira dos Santos, com a área a expropriar de Novecentos e vinte oito metros e vinte centímetros quadrados;
+Parcela 7 - [nome], com a área a expropriar de Novecentos e vinte oito metros e vinte centímetros quadrados;
 
-Parcela 8 - António Martins Nogueira dos Santos, com a área a expropriar de Duzentos e vinte metros e trinta centímetros quadrados;
+Parcela 8 - [nome], com a área a expropriar de Duzentos e vinte metros e trinta centímetros quadrados;
 
-Parcela 9 - Isaura Maria Ferreira Silva, inscrita na Matriz Rústica sob o artigo 1289 e registada na Conservatória do Registo Predial de Paredes sob o número 13162, com a área a expropriar de Trezentos e cinquenta e seis metros e trinta centímetros quadrados;
+Parcela 9 - [nome], inscrita na Matriz Rústica sob o artigo [número] e registada na Conservatória do Registo Predial de Paredes sob o número [número], com a área a expropriar de Trezentos e cinquenta e seis metros e trinta centímetros quadrados;
 
-Parcela 10 - Silvas & Neves Investimentos Imobiliários Lda., inscrita na Matriz Rústica sob o artigo 1288 e registada na Conservatória do Registo Predial de Paredes sob o número 1864, com a área a expropriar de Trezentos e oitenta e seis metros e vinte centímetros quadrados;
+Parcela 10 - Silvas & [nome]., inscrita na Matriz Rústica sob o artigo [número] e registada na Conservatória do Registo Predial de Paredes sob o número [número], com a área a expropriar de Trezentos e oitenta e seis metros e vinte centímetros quadrados;
 
-Parcela 11 - António Maria Gomes de Sousa, inscrita na Matriz Rústica sob o artigo 1383 e registada na Conservatória do Registo Predial de Paredes sob o número 38758 a favor do expropriado, com a área a expropriar de Dez metros quadrados;
+Parcela 11 - [nome], inscrita na Matriz Rústica sob o artigo [número] e registada na Conservatória do Registo Predial de Paredes sob o número [número] a favor do expropriado, com a área a expropriar de Dez metros quadrados;
 
-Parcela 12 - Irene Moreira dos Santos e marido Jesus Quiroga Parvo, inscrita na Matriz Rústica sob o artigo 1287 e registada na Conservatória do Registo Predial de Paredes sob o número 15030, com a área a expropriar de Trezentos e dezasseis metros quadrados;
+Parcela 12 - [nome] e marido [nome], inscrita na Matriz Rústica sob o artigo [número] e registada na Conservatória do Registo Predial de Paredes sob o número [número], com a área a expropriar de Trezentos e dezasseis metros quadrados;
 
-Parcela 13 - Manuel Moreira Pimenta, com a área a expropriar de Mil duzentos e vinte e seis metros e trinta centímetros quadrados.
+Parcela 13 - [nome], com a área a expropriar de Mil duzentos e vinte e seis metros e trinta centímetros quadrados.
 
 Quanto às parcelas em que se não expressam as respectivas inscrições e registos, tal resulta do facto de não ter havido oportunidade de confirmar a respectiva existência (procedimento em curso), remetendo assim a sua localização para os referentes elementos do processo em especial para a planta de síntese anexa.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -298,7 +300,7 @@ O presente Regulamento entra em vigor quinze dias após a sua publicação do Di
 
 Para constar, se publica o presente regulamento e anexo.
 
-E eu, Carlos Alberto Puga Carvalhido, Chefia Intermédia de 3.º grau na Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
+E eu, [nome], Chefia Intermédia de 3.º grau na Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
 
 7 de outubro de 2022. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do disposto na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), e de acordo com o estipulado no n.º 1 do artigo 167.º, ingressar na categoria de oficial no posto de subtenente da classe do serviço técnico, a contar de 1 de outubro de 2012, de acordo com o artigo 213.º do mesmo estatuto, os seguintes militares:
 
-517399, 1SAR ETC Pedro Ivan Oliveira Brandão.
+[número], 1SAR ETC [nome].
 
-917489, 1SAR TF Norberto José Veiga Mendes.
+[número], 1SAR TF [nome].
 
-917189, 1SAR TF Hélder Luís Martins Henriques.
+[número], 1SAR TF [nome].
 
-9302200, 1SAR ETC Frederico Gonçalves dos Reis Neto.
+[número], 1SAR ETC [nome].
 
-9323397, 1SAR CM Sónia Isabel Fernandes Jorge.
+[número], 1SAR CM [nome].
 
-528297, 1SAR MQ José Manuel Fiúza dos Santos.
+[número], 1SAR MQ [nome].
 
-512098,1SAR MQ Luciano Carlos Rosa da Silveira Dutra.
+512098,1SAR MQ [nome].
 
 O ingresso produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos dos n.os 1 e 3 do artigo 20.º-A da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pela [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, ficando colocados na 1.ª posição remuneratória do novo posto, tendo direito, se aplicável, ao diferencial remuneratório previsto no n.º 2 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de agosto, conforme previsto no n.º 2 do artigo 34.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-Estes militares, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9100406, subtenente da classe do serviço técnico Rui Pedro Xavier Guerreiro.
+Estes militares, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe do serviço técnico [nome].
 
 25 de outubro de 2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

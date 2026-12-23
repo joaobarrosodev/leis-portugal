@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1939933:por
 title: Deliberação n.º 671/2007
 short_title: null
-summary: Autorização da renovação do contrato de trabalho a termo certo de José Luís Teixeira Mendes da Gama, pelo período
-  de três meses, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde
+summary: Autorização da renovação do contrato de trabalho a termo certo de [nome], pelo período de três meses, ao abrigo do
+  n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 671/2007
 
-Por deliberação do conselho directivo da Administração Regional de Saúde do Alentejo de 9 de Janeiro de 2007, foi autorizada a renovação do contrato de trabalho a termo certo de José Luís Teixeira Mendes da Gama pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de auxiliar administrativo na sede da Administração Regional de Saúde do Alentejo, a partir de 6 de Janeiro de 2007.
+Por deliberação do conselho directivo da Administração Regional de Saúde do Alentejo de 9 de Janeiro de 2007, foi autorizada a renovação do contrato de trabalho a termo certo de [nome] pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de auxiliar administrativo na sede da Administração Regional de Saúde do Alentejo, a partir de 6 de Janeiro de 2007.
 
 23 de Fevereiro de 2007. - O Vogal do Conselho Directivo, José Gomes Esteves.
 

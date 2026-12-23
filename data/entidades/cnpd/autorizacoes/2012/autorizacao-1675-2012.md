@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:41880
 title: Autorização da CNPD n.º 1675/2012
 short_title: null
-summary: 'Ana Filipa Gordino Beato — estudo observacional para avaliar a "Ansiedade, significações, estilo de estratégicas
-  parentais em pais de cianças com peturbações de ansiedade: o pai é importante?"…'
+summary: '[nome] — estudo observacional para avaliar a "Ansiedade, significações, estilo de estratégicas parentais em pais
+  de cianças com peturbações de ansiedade: o pai é importante?"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Filipa Gordino Beato'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 17603/2011
 AUTORIZAÇÃO N.° 1 675 12012
 I. Do Pedido
-Ana Filipa Gordino Beato, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a "Ansiedade, significações, estilos e estratégias parentais em pais de crianças com perturbações de ansiedade: o pai é importante?".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a "Ansiedade, significações, estilos e estratégias parentais em pais de crianças com perturbações de ansiedade: o pai é importante?".
 O estudo pretende: comparar os níveis de ansiedade e de superprotecção dos pais de crianças, com e sem perturbações de ansiedade, com recurso a questionários de auto-relato e entrevistas; caracterizar as interacções entre pais e crianças, com e sem perturbações de ansiedade, numa situação geradora de ansiedade que será gravada em registo áudio e vídeo;
 e avaliar a eficácia de um programa grupal com pais de crianças com perturbações de ansiedade.
 Na primeira fase do estudo, serão incluídas crianças com idades compreendidas entre os oito e os doze anos, de escolas do 1.° e 2.° Ciclos, e os respectivos progenitores. Os representantes legais das crianças que obtenham uma pontuação superior a 85 serão contactados para a realização de entrevistas individuais aos pais e aos educandos.
@@ -121,7 +121,7 @@ O fundamento de legitimidade será o consentimento expresso dos representantes l
 Da Conclusão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Ana Filipa Gordino Beato
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a "Ansiedade, significações, estilos e estratégias parentais em pais de crianças com perturbações de ansiedade: o pai é importante?"
 Categoria de Dados pessoais tratados:
 - dados das crianças: código de participante, dados sócio-demográficos (sexo, mês e ano de nascimento, ano de escolaridade, com quem vive e idade e n.° de irmãos), já foi a consultas de psicologia clínica/pedopsiquiatria, resultados dos questionários SCARED, ADIS e filmagens;

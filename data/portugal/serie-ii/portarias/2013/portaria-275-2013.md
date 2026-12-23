@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ A Igreja Matriz de Olhão foi erguida a partir de finais do século XVII, num am
 
 A igreja constitui uma das melhores obras de arquitetura religiosa algarvia ligada ao ciclo chão, apesar da falta de articulação de alguns elementos arquitetónicos. A fachada principal, reformulada na década de 80 do século XVIII, já sob o signo do Rococó, organiza-se segundo um alçado cenográfico de enorme impacto urbanístico, sugerindo um interior mais sumptuoso do que verdadeiramente existe.
 
-No interior destaca-se o magnífico retábulo-mor da autoria de Francisco Ataíde, que constitui o mais alto retábulo barroco algarvio e um dos melhores exemplos de talha nacional da região, bem como a talha rococó do arco triunfal e dos retábulos das paredes laterais da nave, estes devidos a Manuel Francisco Xavier, o mais prestigiado mestre entalhador algarvio, numa campanha cuja escala superior conseguiu relegar o retábulo principal para segundo plano.
+No interior destaca-se o magnífico retábulo-mor da autoria de [nome], que constitui o mais alto retábulo barroco algarvio e um dos melhores exemplos de talha nacional da região, bem como a talha rococó do arco triunfal e dos retábulos das paredes laterais da nave, estes devidos a [nome], o mais prestigiado mestre entalhador algarvio, numa campanha cuja escala superior conseguiu relegar o retábulo principal para segundo plano.
 
 Nas traseiras da igreja fica a Capela do Senhor Jesus, ou de Nosso Senhor dos Aflitos, construção cenográfica barroca com origem num primitivo ossário, cujo andar superior configura uma loggia. Este espaço devocional, dedicado a uma das invocações mais cultuadas em Olhão, e coroado por um grande painel de azulejos, reforça o estatuto do conjunto como o mais importante núcleo de religiosidade de toda a cidade.
 

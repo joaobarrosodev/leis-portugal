@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ Candidatura dos estabelecimentos de ensino
 
 1 - A admissão ao Programa de Vigilância em Contexto Escolar implica a candidatura por parte dos Agrupamentos de Escolas localizados na União das Freguesias de Massamá e Monte Abraão que integram os estabelecimentos de ensino do 1.º Ciclo.
 
-2 - A candidatura efetua-se mediante envio de email para o endereço gtic@ufmassamamabraao.pt com as seguintes informações:
+2 - A candidatura efetua-se mediante envio de email para o endereço [número] com as seguintes informações:
 
 a) Nome, morada, contactos telefónicos, email e nome do responsável do estabelecimento de ensino;
 

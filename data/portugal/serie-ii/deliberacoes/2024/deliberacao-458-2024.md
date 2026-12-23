@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:860450436:por
 title: Deliberação n.º 458/2024
 short_title: null
-summary: Nomeação da licenciada Ana Catarina Guimarães Furtado, em regime de substituição, como coordenadora da Unidade de
-  Logística.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Logística.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, IP (AIMA, IP), na sua sessão de 15 de janeiro 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da Licenciada Ana Catarina Guimarães Furtado, em regime de substituição, como Coordenadora da Unidade de Logística (ULOG), na dependência hierárquica da Direção de Serviços do Património, do Departamento de Administração Geral.
+1 - Proceder à nomeação da Licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Logística (ULOG), na dependência hierárquica da Direção de Serviços do Património, do Departamento de Administração Geral.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Unidade da Unidade de Logística (ULOG), o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,36 +112,6 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 Nota Curricular
 
-Dados Pessoais:
-
-Nome: Ana Catarina Guimarães Furtado.
-
-Data de Nascimento: 16 de agosto de 1983.
-
-Habilitações Académicas:
-
-Licenciada em Direito com término em julho de 2010;
-
-Pós-Graduada em Direito da Proteção de Dados pelo Centro de Investigação de Direito Privado da Faculdade de Direito da Universidade de Lisboa em abril de 2023.
-
-Certificada março de 2019 pela GPA Academy como Encarregada de Proteção de Dados, tendo exercido funções como EPD nos Simas de Oeiras e Amadora.
-
-Formação Profissional:
-
-Frequência de diversos cursos de formação, designadamente: Novo Código do Procedimento Administrativo - IGAP; Acão de Formação especializada em Contratação Pública - Aquisição de Equipamentos e Serviços-Companhia Própria; Do Recrutamento à Aposentação na Administração Pública - IGAP; O Acesso à Informação Administrativa e a Proteção de Dados Pessoais - IGAP.
-
-Experiência Profissional:
-
-Técnica Superior no Núcleo de Contratação do Serviço de Estrangeiros e Fronteiras, realizando a tramitação inerente aos procedimentos concursais, produção de peças restante documentação processual.
-
-Técnica Superior na Divisão de Recursos Humanos dos SIMAS - Oeiras e Amadora com as funções principais de elaboração de pareceres e informações jurídicas, bem como a elaboração de normas e regulamentos internos; elaboração e análise de minutas, contratos e protocolos; Acompanhamento de processos SIADAP; instrução de processos disciplinares.
-
-Assessora Jurídica no Departamento Financeiro e de Recursos Humanos do LEMO, E.I.M - Laboratório de Ensaios de Materiais de Obras, onde desempenhou funções nas áreas de Recursos Humanos e Logística, designadamente na elaboração de documentação técnica, regulamentos e outros instrumentos, no domínio das áreas de intervenção; Desenvolveu metodologias de gestão de aprovisionamento e de logística, assim como a elaboração de procedimentos de inventariação e aferição de bens; Criação de regulamentos internos; Planeamento estratégico de gestão de stock´s; Gestão de frota automóvel, incluindo a monitorização do uso das viaturas e verificação do cumprimento das regras de zelo em relação à conservação das mesmas; Gestão e monitorização do uso dos cartões de abastecimento de combustível e carteira de seguros das viaturas; Assegurar a realização de peritagens. Elaboração de pareceres técnico-jurídicos de apoio ao Conselho de Administração.
-
-Gestora de clientes na empresa Nufarm Portugal, empresa cuja principal atividade é a produção e comercialização de produtos fitofarmacêuticos, tendo desenvolvido funções no âmbito do controlo de contratos de créditos e contas de clientes e gestão logística.
-
-Consultora de Recursos Humanos na LD - Account-Contabilidade exercendo funções de análise e elaboração de contratos; Processamento salarial; Elaboração de ficheiros de gestão de destacamento de colaboradores e processos de pedidos de vistos e autorizações de residência.
-
-Assessora jurídica na Fundação "O Século" desenvolvendo funções no âmbito dos Recursos Humanos nomeadamente o desenvolvimento de políticas de Recursos Humanos; Processos de seleção e recrutamento e gestão de processos de acidentes de trabalho; Elaboração de pareceres técnico-jurídicos na área dos Recursos Humanos.
+[…]
 
 317526249

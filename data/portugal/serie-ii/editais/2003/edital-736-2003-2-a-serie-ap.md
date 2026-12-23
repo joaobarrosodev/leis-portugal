@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ validation:
 
 Edital n.º 736/2003 (2.ª série) - AP. - Jaime Manuel Gonçalves Ramos, presidente da Câmara Municipal do Entroncamento:
 
-Faz saber que, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, durante o período de 30 dias úteis contados da data da sua publicação no Diário da República, são submetidos a apreciação pública o projecto de alteração ao Regulamento e Tabela de Taxas e Licenças Municipais e o projecto de Regulamento de Publicidade e Ocupação do Espaço Público com Mobiliário Urbano, que foram presentes e aprovados em reunião ordinária desta Câmara Municipal, realizada em 11 de Agosto de 2003, podendo as sugestões ser apresentadas por escrito, durante aquele período, na Secção de Impostos, Licenças e Taxas, durante as horas normais de expediente (das 9 horas às 12 horas e 30 minutos e das 14 horas às 17 horas e 30 minutos), localizada no Largo de José Duarte Coelho, 2330-101 Entroncamento.
+Faz saber que, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, durante o período de 30 dias úteis contados da data da sua publicação no Diário da República, são submetidos a apreciação pública o projecto de alteração ao Regulamento e Tabela de Taxas e Licenças Municipais e o projecto de Regulamento de Publicidade e Ocupação do Espaço Público com Mobiliário Urbano, que foram presentes e aprovados em reunião ordinária desta Câmara Municipal, realizada em 11 de Agosto de 2003, podendo as sugestões ser apresentadas por escrito, durante aquele período, na Secção de Impostos, Licenças e Taxas, durante as horas normais de expediente (das 9 horas às 12 horas e 30 minutos e das 14 horas às 17 horas e 30 minutos), localizada no Largo [morada]-101 Entroncamento.
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 

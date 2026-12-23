@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ O presente regulamento disciplina cedência do Centro Comunitário da Carrasquei
 
 ###### Artigo 4.º — Registo dos Pedidos
 
-Os pedidos de utilização deverão ser dirigidos a Presidente da Junta de Freguesia mediante envio de carta para Rua 24 de junho n.º 13, 7580-628 Comporta ou E-mail: junta.comporta@mail.telepac.pt, os mesmos serão registrados no serviço de secretária da Junta de Freguesia por ordem cronológica de chegada, devendo esse registo conter, no mínimo, os seguintes elementos:
+Os pedidos de utilização deverão ser dirigidos a Presidente da Junta de Freguesia mediante envio de carta para Rua 24 de junho n.º 13, 7580-628 Comporta ou E-mail: [número], os mesmos serão registrados no serviço de secretária da Junta de Freguesia por ordem cronológica de chegada, devendo esse registo conter, no mínimo, os seguintes elementos:
 
 a) Nome e contacto da entidade requisitante;
 

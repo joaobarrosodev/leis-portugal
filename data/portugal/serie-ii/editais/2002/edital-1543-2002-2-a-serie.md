@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,19 +138,19 @@ g) Curriculum vitae que, em particular, discrimine as disciplinas da área do co
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - Salvador Luís de Bethencourt Pinto de Abreu, professor associado.
+Presidente - [nome], professor associado.
 
 Vogais efectivos:
 
-Fernando José Moura Pires, professor associado.
+[nome], professor associado.
 
-Paulo Miguel Torres Duarte Quaresma, professor auxiliar.
+[nome], professor auxiliar.
 
 Vogais suplentes:
 
-Irene Pimenta Rodrigues, professora auxiliar.
+[nome], professora auxiliar.
 
-Teresa Isabel Lopes Romão, professora auxiliar.
+[nome], professora auxiliar.
 
 9 - A lista dos candidatos admitidos e a lista de classificação final será afixada nos seguintes locais:
 
@@ -156,6 +158,6 @@ Colégio do Espírito Santo - expositor da Reitoria;
 
 Serviços Administrativos - expositor do Gabinete de Gestão de Recursos Humanos;
 
-Colégio Luís António Verney - expositor do Departamento de Informática.
+Colégio [nome] - expositor do Departamento de Informática.
 
 12 de Novembro de 2002. - O Reitor, Manuel Ferreira Patrício.

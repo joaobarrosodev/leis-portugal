@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 24585/2023](https://diariodarepublica.pt/dr/detalhe/aviso/24585-2023-378268113), publicado no Diário da República, 2.ª série, n.º 242, de 18 de dezembro de 2023, retifica-se o mesmo nos seguintes termos.
 
-Onde se lê «Filipe Manuel Alves Costa» deve ler-se «Filipe Manuel Varandas Costa».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 23 de janeiro de 2024. - O Vogal do Conselho Diretivo da ARS Centro, I. P., Mário Manuel Guedes Teixeira Ruivo.
 

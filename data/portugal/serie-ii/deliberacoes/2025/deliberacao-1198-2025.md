@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:935881608:por
 title: Deliberação n.º 1198/2025
 short_title: null
-summary: Eleição da Dr.ª Suzana Maria de Moura Alves da Silva Toscano para presidente do Conselho Geral.
+summary: Eleição da Dr.ª [nome] para presidente do Conselho Geral.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1198/2025
 
-Nos termos do disposto na alínea a) do n.º 1 do artigo 19.º dos Estatutos do Iscte-Instituto Universitário de Lisboa, homologados pelo [Despacho Normativo n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-2009-2639684), de 30 de abril, publicado no Diário da República, 2.ª série, n.º 89, de 8 de maio, alterado pelo [Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), de 22 de julho, publicado no Diário da República, 2.ª série, n.º 174, de 11 de setembro, e ainda do n.º 1 do artigo 5.º do Regimento do Conselho Geral, publicado no Diário da República, 2.ª série, n.º 59, de 24 de março de 2020, faz-se público que o Conselho Geral, em reunião realizada em 21 de julho, elegeu, por maioria absoluta de votos, como Presidente do Conselho Geral, a Dr.ª Suzana Maria de Moura Alves da Silva Toscano.
+Nos termos do disposto na alínea a) do n.º 1 do artigo 19.º dos Estatutos do Iscte-Instituto Universitário de Lisboa, homologados pelo [Despacho Normativo n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-2009-2639684), de 30 de abril, publicado no Diário da República, 2.ª série, n.º 89, de 8 de maio, alterado pelo [Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), de 22 de julho, publicado no Diário da República, 2.ª série, n.º 174, de 11 de setembro, e ainda do n.º 1 do artigo 5.º do Regimento do Conselho Geral, publicado no Diário da República, 2.ª série, n.º 59, de 24 de março de 2020, faz-se público que o Conselho Geral, em reunião realizada em 21 de julho, elegeu, por maioria absoluta de votos, como Presidente do Conselho Geral, a Dr.ª [nome].
 
 21 de julho de 2025. - A Presidente do Conselho Geral, Suzana Toscano.
 

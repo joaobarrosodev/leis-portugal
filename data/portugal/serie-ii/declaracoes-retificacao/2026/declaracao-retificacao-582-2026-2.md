@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Assim:
 
 Onde se lê:
 
-«Luzia Moreira Rocha Silva, Assistente Operacional, Posição 5 e Nível remuneratório 9 (1.130,72 €), a partir de 01 de fevereiro de 2026.»
+«[nome], Assistente Operacional, Posição 5 e Nível remuneratório 9 (1.130,72 €), a partir de 01 de fevereiro de 2026.»
 
 deve ler-se:
 
-«Luzia Moreira Rocha Silva, Assistente Operacional, Posição 5 e Nível remuneratório 9 (1.130,72 €), a partir de 01 de abril de 2026.»
+«[nome], Assistente Operacional, Posição 5 e Nível remuneratório 9 (1.130,72 €), a partir de 01 de abril de 2026.»
 
 11 de junho de 2026. - O Vereador de Gestão de Pessoas, Dr. Henrique Manuel Azevedo Martins.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ d) Todas as pessoas singulares que, a qualquer título, se relacionem com a Câm
 
 ###### Artigo 3.º — Responsável pelo Tratamento
 
-O responsável pelo tratamento é a Câmara Municipal de Proença-a-Nova, sita na Avenida do Colégio s/n, 6150-401 Proença-a-Nova, contactável através do site https://www.cm-proencanova.pt, via email: geral@cm-proencanova.pt telefone: +351 274 670 000, e ainda presencialmente.
+O responsável pelo tratamento é a Câmara Municipal de Proença-a-Nova, sita na Avenida do Colégio s/n, 6150-401 Proença-a-Nova, contactável através do site https://www.cm-proencanova.pt, via email: geral@cm-proencanova.pt telefone: +[número], e ainda presencialmente.
 
 ###### Artigo 4.º — Encarregado de Proteção de Dados
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1891/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 7 de Julho de 2004:
 
-Maria Adelina Brandão Correia Castro, técnica especialista de anatomia patológica, citológica e tanatológica e Carlos Manuel Galhano Oliveira, técnico principal de farmácia - autorizada a renovação do exercício de funções de coordenação, por mais dois anos, com efeitos a 22 de Dezembro de 2003, nos termos do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica especialista de anatomia patológica, citológica e tanatológica e [nome], técnico principal de farmácia - autorizada a renovação do exercício de funções de coordenação, por mais dois anos, com efeitos a 22 de Dezembro de 2003, nos termos do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Setembro de 2004. - O Chefe de Repartição, por competência delegada, Domingos Moreira Lopes.

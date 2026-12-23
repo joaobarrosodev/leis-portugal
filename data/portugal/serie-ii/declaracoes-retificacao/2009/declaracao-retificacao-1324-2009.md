@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1176723:por
 title: Declaração de Rectificação n.º 1324/2009
 short_title: null
-summary: Rectificação do despacho de 24 de Abril de 2009 que nomeia, em regime de substituição, o licenciado José Francisco
-  da Rocha Ramalho
+summary: Rectificação do despacho de 24 de Abril de 2009 que nomeia, em regime de substituição, o licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 87 de 06.05.09 o despacho (extracto) n.º 11218/2009, pág.17 832, republica-se o despacho de 24.04.09 da Directora-Geral:
 
-Licenciado José Francisco da Rocha Ramalho assessor principal do mapa de pessoal da Direcção-Geral da Administração da Justiça a exercer, em comissão de serviço, o cargo de chefe de divisão da Divisão de Processamento de Remunerações - dada por finda, a seu pedido, com efeitos a 24 de Abril de 2009, a comissão de serviço em que se encontra. Nomeado, em regime de substituição, chefe de divisão de Administração Geral, com efeitos a partir do dia 25 de Abril de 2009 e até ao provimento definitivo deste cargo, ao abrigo do art. 27 da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Licenciado [nome] assessor principal do mapa de pessoal da Direcção-Geral da Administração da Justiça a exercer, em comissão de serviço, o cargo de chefe de divisão da Divisão de Processamento de Remunerações - dada por finda, a seu pedido, com efeitos a 24 de Abril de 2009, a comissão de serviço em que se encontra. Nomeado, em regime de substituição, chefe de divisão de Administração Geral, com efeitos a partir do dia 25 de Abril de 2009 e até ao provimento definitivo deste cargo, ao abrigo do art. 27 da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
 14 de Maio de 2009. - O Subdirector-Geral, João Calado Cabrita.
 

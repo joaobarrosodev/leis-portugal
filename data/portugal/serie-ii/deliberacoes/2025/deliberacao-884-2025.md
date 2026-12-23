@@ -5,8 +5,8 @@ title: Deliberação n.º 884/2025
 short_title: null
 summary: Delegação da competência conferida ao Conselho Geral para decidir os recursos das decisões dos Conselhos Regionais
   previstas no artigo 59.º do Regulamento de Inscrição de Advogados e Advogados Estagiários ― Regulamento n.º 913-C/2015,
-  de 28 de dezembro, nos(nas) vice-presidentes do Conselho Geral, Dr. Filipe Pimenta e Dr.ª Paula Ponces Camanho, e nos(as)
-  vogais do Conselho Geral, Dr. Carlos de Faria, Dr. Carlos Mateus, Dr.ª Ana Rita Babo e Dr. Clélio Tostes de Menezes.
+  de 28 de dezembro, nos(nas) vice-presidentes do Conselho Geral, Dr. [nome].ª [nome], e nos(as) vogais do Conselho Geral,
+  Dr. [nome], Dr. [nome], Dr.ª [nome]. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Deliberação n.º 884/2025
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 23 de junho de 2025, deliberou, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro e, do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação que lhe foi conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar nos(nas) Senhores(as) Vice-Presidentes do Conselho Geral, Dr. Filipe Pimenta e Dra. Paula Ponces Camanho e nos(as) Senhores(as) Vogais do Conselho Geral, Dr. Carlos de Faria, Dr. Carlos Mateus, Dra. Ana Rita Babo e Dr. Clélio Tostes de Menezes, exceto, quanto ao último, os recursos das decisões do Conselho Regional dos Açores, a competência conferida ao Conselho Geral para decidir os recursos das decisões dos Conselhos Regionais previstas no artigo 59.º do Regulamento de Inscrição de Advogados e Advogados Estagiários - [Regulamento n.º 913-C/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/913-c-2015-72963318), publicado no Diário da República, 2.ª série, n.º 252, 1.º suplemento, de 28 de dezembro de 2015.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 23 de junho de 2025, deliberou, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro e, do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação que lhe foi conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar nos(nas) Senhores(as) Vice-Presidentes do Conselho Geral, Dr. [nome]. [nome] e nos(as) Senhores(as) Vogais do Conselho Geral, Dr. [nome], Dr. [nome], Dra. [nome]. [nome], exceto, quanto ao último, os recursos das decisões do Conselho Regional dos Açores, a competência conferida ao Conselho Geral para decidir os recursos das decisões dos Conselhos Regionais previstas no artigo 59.º do Regulamento de Inscrição de Advogados e Advogados Estagiários - [Regulamento n.º 913-C/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/913-c-2015-72963318), publicado no Diário da República, 2.ª série, n.º 252, 1.º suplemento, de 28 de dezembro de 2015.
 
 3 de julho de 2025. - O Presidente do Conselho Geral, João Massano.
 

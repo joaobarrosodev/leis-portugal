@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,14 +164,14 @@ Constitui requisito preferencial na apreciação curricular dos candidatos admit
 
 11 - O júri tem a seguinte composição:
 
-Presidente - Licenciado Manuel Eduardo da Costa e Almeida Vasques, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Presidente - Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-Doutora Maria da Graça Dias Alfaro Lopes, professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutora [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Doutora Carla Maria Duarte Silva e Costa, professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutora [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - Mestre Rui Nunes Fortes, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - Mestre [nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
 10 de Agosto de 2004. - A Presidente do Conselho Directivo, Maria Ana Carvalho Viana Baptista.

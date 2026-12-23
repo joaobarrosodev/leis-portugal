@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,9 +121,9 @@ a) Dr. João Carvalho: Direcção de Serviços de Segurança Marítima e Direcç
 
 b) Dra. Maria Elisa Saloio: Direcção de Serviços de Administração, bem como matérias atinentes a questões de Qualidade;
 
-c) Dr. Guilherme Mata da Silva: Direcção de Serviços de Regulação, Direcção de Serviços de Infra-estruturas e Ambiente e Direcção de Serviços de Assessoria Jurídica e Contencioso.
+c) Dr. [nome]: Direcção de Serviços de Regulação, Direcção de Serviços de Infra-estruturas e Ambiente e Direcção de Serviços de Assessoria Jurídica e Contencioso.
 
-3 - Delegar ainda na Sra. Vice-Presidente do Conselho Directivo, Dra. Maria Elisa Saloio e no vogal do Conselho Directivo, Dr. Guilherme Mata da Silva, a competência para a prática dos seguintes actos, de acordo com as respectivas áreas de responsabilidade:
+3 - Delegar ainda na Sra. Vice-Presidente do Conselho Directivo, Dra. Maria Elisa Saloio e no vogal do Conselho Directivo, Dr. [nome], a competência para a prática dos seguintes actos, de acordo com as respectivas áreas de responsabilidade:
 
 a) Autorizar despesas com locação e aquisição de bens e serviços até ao limite de (euro) 50.000, nos termos da alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho; e
 

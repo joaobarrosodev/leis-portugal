@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Regulamento do Conselho de Gestão do Instituto Superior de Agronomia
 
 ###### Artigo 1.º — Composição, mandatos e competência
 
-1 - Sem prejuízo das competências cometidas aos demais órgãos do Instituto Superior de Agronomia (ISA), o Conselho de Gestão do ISA integra, além do Presidente, que é o Presidente do ISA, três Vice-Presidentes, respetivamente para a área Administrativa e Financeira, Centro de Informática, Laboratório de Estudos (LET) e Laboratório de Patologia Vegetal "Veríssimo de Almeida" (LPVVA); para a área Académica, Pedagógica e Biblioteca; e para a área de Património, Gestão dos Espaços e Jardim Botânico da Ajuda
+1 - Sem prejuízo das competências cometidas aos demais órgãos do Instituto Superior de Agronomia (ISA), o Conselho de Gestão do ISA integra, além do Presidente, que é o Presidente do ISA, três Vice-Presidentes, respetivamente para a área Administrativa e Financeira, Centro de Informática, Laboratório de Estudos (LET) e Laboratório de Patologia Vegetal "[nome]" (LPVVA); para a área Académica, Pedagógica e Biblioteca; e para a área de Património, Gestão dos Espaços e Jardim Botânico da Ajuda
 
 2 - O Conselho de Gestão integra ainda o Vogal previsto na alínea b) do n.º 2 do artigo 12.º dos Estatutos do ISA.
 

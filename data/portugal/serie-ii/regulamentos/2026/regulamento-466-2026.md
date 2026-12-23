@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ No caso específico da colheita de amostras biológicas humanas por via venosa, 
 
 Neste contexto, a punção venosa é considerada, pela Organização Mundial da Saúde (OMS) e pela European Federation of Clinical Chemistry and Laboratory Medicine (EFLM), como um procedimento que requer regulamentação e orientações técnicas específicas, uma vez que envolve uma intervenção deliberada sobre o sistema vascular humano, com potencial impacto nos mecanismos de hemostase e na dinâmica da circulação sanguínea. Por se tratar de um ato invasivo com potencial risco de contaminação da via sanguínea, a sua execução requer um nível adequado de conhecimento técnico-científico e, em particular, formação prática específica em procedimentos que assegurem a segurança e a qualidade de todo o processo, quer no que respeita à correta realização da punção, à manutenção asséptica da via circulatória e da hemostase do utente, quer na proteção e segurança do profissional de saúde durante todo o procedimento.
 
-A realização deste procedimento encontra-se condicionada à atuação exclusiva de Biólogos devidamente formados e acreditados, assegurando o cumprimento rigoroso das normas de segurança e das boas práticas técnicas aplicáveis. Em particular, deverão ser observadas as recomendações da EFLM, nomeadamente as constantes no documento Order of Blood Draw: Opinion Paper by the European Federation for Clinical Chemistry and Laboratory Medicine (EFLM) Working Group for the Preanalytical Phase (WG-PRE) (Clin Chem Lab Med. 2017;55(1):27), bem como as orientações da Organização Mundial da Saúde (https://who.int/publications/i/item/9789241599221) relativas à colheita segura de sangue.
+A realização deste procedimento encontra-se condicionada à atuação exclusiva de Biólogos devidamente formados e acreditados, assegurando o cumprimento rigoroso das normas de segurança e das boas práticas técnicas aplicáveis. Em particular, deverão ser observadas as recomendações da EFLM, nomeadamente as constantes no documento Order of [nome]: Opinion Paper by the European Federation for Clinical Chemistry and Laboratory Medicine (EFLM) Working Group for the [nome] (WG-PRE) ([nome]. 2017;55(1):27), bem como as orientações da Organização Mundial da Saúde (https://who.int/publications/i/item/9789241599221) relativas à colheita segura de sangue.
 
 A formação em flebotomia constitui um elemento essencial da Competência em colheita de amostras biológicas humanas, permitindo a aplicação de técnicas que minimizem o desconforto do utente e reduzam o risco de complicações. Esta formação assegura, simultaneamente, o cumprimento rigoroso das normas de higiene, de proteção individual e de biossegurança, bem como a prevenção de acidentes ocupacionais e a preservação da integridade das amostras - fatores determinantes para a fiabilidade e validade dos resultados laboratoriais.
 

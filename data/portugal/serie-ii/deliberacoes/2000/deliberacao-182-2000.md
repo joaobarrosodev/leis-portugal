@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Considerando que, nos termos do disposto no n.º 2 do artigo 17.º do [Decreto-L
 
 Considerando a necessidade de garantir as adequadas condições de funcionamento dos órgãos e serviço do INAFOP, nomeadamente em termos de celeridade e eficácia das decisões administrativas:
 
-1 - O conselho de direcção, ao abrigo do disposto no n.º 2 do artigo 17.º do [Decreto-Lei n.º 290/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-1998-241414), de 17 de Setembro, e do artigo 35.º do Código do Procedimento Administrativo, delibera delegar no secretário-geral do INAFOP, licenciado João Sérgio Marques Rodrigues, a competência para a prática dos seguintes actos:
+1 - O conselho de direcção, ao abrigo do disposto no n.º 2 do artigo 17.º do [Decreto-Lei n.º 290/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-1998-241414), de 17 de Setembro, e do artigo 35.º do Código do Procedimento Administrativo, delibera delegar no secretário-geral do INAFOP, licenciado [nome], a competência para a prática dos seguintes actos:
 
 1.1 - No domínio da gestão corrente do secretariado-geral:
 

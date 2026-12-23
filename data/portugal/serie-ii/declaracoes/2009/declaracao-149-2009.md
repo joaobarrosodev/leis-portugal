@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 149/2009
 
-Declara-se que fica sem efeito a inclusão de José Luís Ribeiro Almeida Leite, alferes do Estado-Maior do Exército, no Diário da República, n.º 202, de 31 de Agosto de 2001 (aviso n.º 10 802/2001, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], alferes do Estado-Maior do Exército, no Diário da República, n.º 202, de 31 de Agosto de 2001 (aviso n.º 10 802/2001, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 28 de Abril de 2009. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

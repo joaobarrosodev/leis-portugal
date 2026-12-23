@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:958645944:por
 title: Deliberação n.º 1501/2025
 short_title: null
-summary: Lista unitária de ordenação final do procedimento concursal comum de acesso para ­ocupação de um posto de trabalho,
+summary: Lista unitária de ordenação final do procedimento concursal comum de acesso para ocupação de um posto de trabalho,
   na categoria de enfermeiro especialista em enfermagem de saúde mental e psiquiátrica.
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 6 de novembro de 2025, do Procedimento concursal comum de acesso para ocupação de um posto de trabalho, na categoria de enfermeiro especialista em enfermagem de saúde mental e psiquiátrica, aberto por [Aviso (extrato) n.º 19363/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/19363-2025-927366724), publicado no Diário da República, 2.ª série, n.º 147, de 1 de agosto de 2025:
 
-1.º Daniela Machado Bessa - 12,00 valores (a);
+1.º [nome] - 12,00 valores (a);
 
-2.º Raquel Patrícia Alves Couto Bessa - 12,00 valores (a);
+2.º [nome] - 12,00 valores (a);
 
-3.º Carla Cristina da Silva Pereira - 11,50 valores;
+3.º [nome] - 11,50 valores;
 
-4.º Ana Luísa da Silva Monteiro - 11,20 valores.
+4.º [nome] - 11,20 valores.
 
 (a) Aplicado critério de desempate.
 

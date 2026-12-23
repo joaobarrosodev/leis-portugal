@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 111/2004 (2.ª série)
 
-Declaração n.º 111/2004 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.11.15.00/01-OD-04.PD/S, em 22 de Abril de 2004, a suspensão do artigo 36.º e do último parágrafo do artigo 57.º do Regulamento do Plano Director Municipal da Amadora, na área delimitada na planta anexa à [Resolução do Conselho de Ministros n.º 12/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/12-2004-570500), publicada no Diário da República, 1.ª série-B, n.º 41, de 18 de Fevereiro de 2004.
+Declaração n.º 111/2004 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.11.15.00/[número].PD/S, em 22 de Abril de 2004, a suspensão do artigo 36.º e do último parágrafo do artigo 57.º do Regulamento do Plano Director Municipal da Amadora, na área delimitada na planta anexa à [Resolução do Conselho de Ministros n.º 12/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/12-2004-570500), publicada no Diário da República, 1.ª série-B, n.º 41, de 18 de Fevereiro de 2004.
 
 26 de Abril de 2004. - Pelo Director-Geral, a Subdirectora-Geral, Isabel Moraes Cardoso.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -486,7 +488,7 @@ Exmo. Senhor
 
 Presidente da Câmara Municipal de Lamego
 
-(Nome) ___, Filho de ___ e de ___ Nascido em __/___/___, natural da freguesia de ___, profissão ___ Residente em ___ Portador do Cartão de Cidadão n.º ___, valido até ___/___/___ contribuinte n.º ___, requer a V. Exa. que lhe seja concedido um cartão de morador ao abrigo do disposto no artigo 8.º do Regulamento das zonas de estacionamento de duração limitada em vigor no Município de Lamego.
+(Nome) ___, Filho de ___ e de ___ Nascido em __/___/___, natural da freguesia de ___, profissão ___ Residente em ___ [morada] n.º ___, valido até ___/___/___ contribuinte n.º ___, requer a V. Exa. que lhe seja concedido um cartão de morador ao abrigo do disposto no artigo 8.º do Regulamento das zonas de estacionamento de duração limitada em vigor no Município de Lamego.
 
 Junta fotocópia do Cartão de Cidadão e do título do registo de propriedade do veículo e do comprovativo do pagamento da respetiva taxa.
 
@@ -504,7 +506,7 @@ Exmo. Senhor
 
 Presidente da Câmara Municipal de Lamego
 
-(Nome) ___ Filho de ___ e de ___ Nascido em __/___/___, natural da freguesia de ___, profissão ___ Residente em ___ Portador do Cartão de Cidadão n.º ___, valido até ___/___/___ contribuinte n.º ___, requer a V. Exa. que lhe seja concedido a renovação do cartão de morador ao abrigo do disposto no artigo 8.º do regulamento das zonas de estacionamento de duração limitada em vigor no Município de Lamego.
+(Nome) ___ Filho de ___ e de ___ Nascido em __/___/___, natural da freguesia de ___, profissão ___ Residente em ___ [morada] n.º ___, valido até ___/___/___ contribuinte n.º ___, requer a V. Exa. que lhe seja concedido a renovação do cartão de morador ao abrigo do disposto no artigo 8.º do regulamento das zonas de estacionamento de duração limitada em vigor no Município de Lamego.
 
 Junta fotocópia do Cartão de Cidadão do título do registo de propriedade do veículo e do comprovativo do pagamento da respetiva taxa.
 

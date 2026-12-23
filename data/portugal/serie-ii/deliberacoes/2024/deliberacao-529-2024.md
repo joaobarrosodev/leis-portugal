@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:862537559:por
 title: Deliberação n.º 529/2024
 short_title: null
-summary: Nomeação da licenciada Ondina Flora de Jesus Vieira Duarte Gonçalves, em regime de substituição, como coordenadora
-  da Unidade de Apoio Logístico às Lojas AIMA.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Apoio Logístico às Lojas
+  AIMA.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Ondina Flora de Jesus Vieira Duarte Gonçalves, em regime de substituição, como Coordenadora da Unidade de Apoio Logístico às Lojas AIMA, na dependência hierárquica, do Departamento de Acesso Omnicanal da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Apoio Logístico às Lojas AIMA, na dependência hierárquica, do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, à Coordenadora da Unidade de Apoio Logístico às Lojas AIMA, o cargo de dirigente intermédio de 3.º grau.
 
@@ -119,34 +121,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota Curricular
 
-Ondina Flora de Jesus Vieira Duarte Gonçalves, nascida em 09 de abril de 1969, em Moçambique.
-
-Licenciada em Relações Internacionais pela Universidade Lusíada de Lisboa (1999).
-
-Currículo profissional:
-
-Atual exercício de funções, como Chefe de Núcleo, na Agência para Integração, Migrações e Asilo (AIMA, I. P.), na Loja AIMA Lisboa I, de outubro de 2023, até ao presente.
-
-Chefe do (NRA) Núcleo Regional de Administração, afeta à (DRLVTA) Direção Regional de Lisboa, Vale do Tejo e Alentejo, desde setembro de 2009, desenvolvendo, no âmbito da Direção Regional de Lisboa, Vale do Tejo e Alentejo, os procedimentos relativos ao pessoal, contabilidade, economato e património, nos termos do artigo 49.º do [Decreto-Lei n.º 252/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-2000-541806), de 16 de outubro.
-
-Outras atividades profissionais:
-
-2.º vogal efetivo no procedimento concursal comum para preenchimento de 116 (cento e dezasseis) postos de trabalho na categoria e carreira geral de assistente técnico (2021).
-
-1.º Vogal suplente no procedimento concursal comum para preenchimento de 6 (seis) postos de trabalho na categoria e carreira geral de assistente técnico (2021).
-
-Fez parte da Comissão designada por despacho de 30 de novembro de 2018, do Senhor Diretor Nacional do SEF, para efetuar a ponderação curricular dos trabalhadores integrados no SEF, no âmbito do PREVPAP (2019).
-
-2.º Vogal efetivo no procedimento concursal comum para preenchimento de 10 (dez) postos de trabalho na categoria e carreira geral de assistente técnico (2018).
-
-Membro do júri no procedimento concursal - concurso por mobilidade para o SEF, na categoria de assistente técnico (2016)
-
-Membro do júri no procedimento concursal - concurso por mobilidade para o SEF, na categoria de assistente técnico (2015)
-
-Louvores:
-
-[Louvor n.º 306/2015](https://diariodarepublica.pt/dr/detalhe/louvor/306-2015-67613451), de 29 de junho do Senhor Diretor Nacional do Serviço de Estrangeiros e Fronteiras (SEF).
-
-Louvor do Major General Fernando Governo Maia, Diretor da Polícia Judiciária Militar (PJM) - 2005.
+[…]
 
 317557848

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Verificado um lapso no texto publicado, remete-se a seguinte retificação:
 
 Onde se lê:
 
-«Nos termos e para os efeitos previstos no n.º 1 do artigo 11.º e 12.º do DL n.º 11/2012 de 20 de janeiro, aplicado por força do artigo 42.º e 43.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro e por despacho do Senhor Presidente da Câmara, João Manuel dos Santos Lopes Gonçalves de 27/10/2025, faz-se público que Vitória Daniela Pereira Gonçalves foi designada como secretária de Apoio à Presidência da Câmara Municipal do Porto, a partir de 27 de outubro de 2025.»
+«Nos termos e para os efeitos previstos no n.º 1 do artigo 11.º e 12.º do DL n.º 11/2012 de 20 de janeiro, aplicado por força do artigo 42.º e 43.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro e por despacho do Senhor Presidente da Câmara, João Manuel dos Santos Lopes Gonçalves de 27/10/2025, faz-se público que [nome] foi designada como secretária de Apoio à Presidência da Câmara Municipal do Porto, a partir de 27 de outubro de 2025.»
 
 deve ler-se:
 
-«Nos termos e para os efeitos previstos no n.º 1 do artigo 11.º e 12.º do DL n.º 11/2012 de 20 de janeiro, aplicado por força do artigo 42.º e 43.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro e por despacho do Senhor Presidente da Câmara, João Manuel dos Santos Lopes Gonçalves de 27/10/2025, faz-se público que Vitória Daniela Pereira Gonçalves foi designada como secretária de Apoio à Presidência da Câmara Municipal de Carrazeda de Ansiães, a partir de 27 de outubro de 2025.»
+«Nos termos e para os efeitos previstos no n.º 1 do artigo 11.º e 12.º do DL n.º 11/2012 de 20 de janeiro, aplicado por força do artigo 42.º e 43.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro e por despacho do Senhor Presidente da Câmara, João Manuel dos Santos Lopes Gonçalves de 27/10/2025, faz-se público que [nome] foi designada como secretária de Apoio à Presidência da Câmara Municipal de Carrazeda de Ansiães, a partir de 27 de outubro de 2025.»
 
 11 de novembro de 2025. - O Presidente da Câmara Municipal, João Manuel dos Santos Lopes Gonçalves.
 

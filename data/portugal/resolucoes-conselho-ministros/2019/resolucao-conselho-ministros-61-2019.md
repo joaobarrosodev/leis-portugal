@@ -136,7 +136,7 @@ Presidência do Conselho de Ministros, 21 de março de 2019. - Pelo Primeiro-Min
 
 ## ANEXO — Notas curriculares
 
-Pedro Nuno Miguel Baptista Lopes, nascido a 26 de setembro de 1970, natural da cidade da Guarda.
+Pedro Nuno Miguel Baptista Lopes, nascido a [data], natural da cidade da Guarda.
 
 Habilitações Académicas: [2015] Curso de Alta Direção em Gestão de Unidades de Saúde, Instituto de Formação e Consultoria, Instituto Superior de Ciências Sociais e Politicas, Universidade de Lisboa; [2002] Curso de Formação Profissional de Formação Pedagógica Inicial, SOPROFOR - Sociedade Promotora de Formação, Lda.; [1999] Especialização em Administração Hospitalar, Escola Nacional de Saúde Pública, Universidade Nova de Lisboa; [1997] Curso de Informática, CIDEC - Centro Interdisciplinar de Estudos Económicos; [1995] Licenciatura em Direito, Universidade Autónoma de Lisboa.
 
@@ -146,7 +146,7 @@ Experiência Profissional: [2016-atualidade] Presidente do Conselho de Administr
 
 Outros: Coautor de publicações na área da saúde; Arguente de trabalhos de campo elaborados por alunos do Curso de Especialização em Administração Hospitalar, Escola Nacional de Saúde Pública, Universidade Nova de Lisboa; Orientador local de trabalhos finais da licenciatura de Gestão em Saúde, Universidade Atlântica; Orientador local de trabalho final da licenciatura de Estatística e Gestão de Informação, Universidade Nova de Lisboa; Membro Fundador da Portuguese Association for Integrated Care (PAFIC).
 
-Ana Teresa Nobre Duque Monteiro Leite Marques Xavier, nascida a 1 de março de 1959.
+Ana Teresa Nobre Duque Monteiro Leite Marques Xavier, nascida a [data].
 
 Educação, Formação e Carreira:
 
@@ -176,7 +176,7 @@ Membro da Comissão de Coordenação Oncológica do CHBM desde 2016.
 
 Orientadora de formação de vários internos das Especialidades de Medicina interna e Oncologia Médica e participação como Presidente/Vogal de júri em concursos exames de saída das referidas especialidades e concursos de provimento em vagas das mesmas.
 
-João Pedro Mendes dos Santos, nascido a 21 de março de 1967, natural de Benavente.
+João Pedro Mendes dos Santos, nascido a [data], natural de Benavente.
 
 Educação e formação académica:
 
@@ -212,7 +212,7 @@ Controller na Terrazul, SGPS, S. A. - Grupo Ciment Français (1993-1995);
 
 Técnico de Auditoria na BL & C - Auditores e Consultores, Lda. (1991-1993).
 
-Sónia Maria Alves Bastos, nascida a 10 de novembro de 1972.
+Sónia Maria Alves Bastos, nascida a [data].
 
 Educação e formação académica:
 
@@ -226,7 +226,7 @@ Diretora do Departamento de Planeamento e Contratualização da Administração 
 
 Docente da Unidade Curricular "Administração em Saúde" dos cursos superiores de Dietética e Cardiopneumologia (2002-2007) e do módulo de "Gestão Aplicada" para o Curso de Pós-graduação em Gestão dos Serviços de Saúde (2004) na Escola Superior de Tecnologia de Saúde de Lisboa.
 
-António Manuel Silva Viegas, nascido a 2 de fevereiro de 1957.
+António Manuel Silva Viegas, nascido a [data].
 
 Educação, Formação e Carreira:
 

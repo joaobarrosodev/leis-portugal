@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Homologação da Eleição do Reitor da Universidade do Minho
 
-Em reunião realizada no dia 07 de novembro de 2025, e após a adequada apreciação dos documentos referentes ao processo eleitoral respetivo, remetidos pelo Conselho Geral da Universidade do Minho, o Conselho de Curadores deliberou por unanimidade, ao abrigo da alínea c) do artigo 9.º dos Estatutos da Fundação Universidade do Minho, publicados em anexo ao [Decreto-Lei n.º 4/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2016-73115727), de 13 de janeiro, homologar a eleição do Senhor Professor Doutor Pedro Miguel Ferreira Martins Arezes para Reitor da Universidade do Minho (mandato 2025/2029).
+Em reunião realizada no dia 07 de novembro de 2025, e após a adequada apreciação dos documentos referentes ao processo eleitoral respetivo, remetidos pelo Conselho Geral da Universidade do Minho, o Conselho de Curadores deliberou por unanimidade, ao abrigo da alínea c) do artigo 9.º dos Estatutos da Fundação Universidade do Minho, publicados em anexo ao [Decreto-Lei n.º 4/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2016-73115727), de 13 de janeiro, homologar a eleição do Senhor Professor Doutor [nome] para Reitor da Universidade do Minho (mandato 2025/2029).
 
-7 de novembro de 2025. - O Presidente do Conselho de Curadores, Prof. Doutor Guilherme d´Oliveira Martins.
+7 de novembro de 2025. - O Presidente do Conselho de Curadores, Prof. Doutor Guilherme d´[nome].
 
 319753069

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2653336:por
 title: Deliberação n.º 1539/2013
 short_title: null
-summary: Delegação e subdelegação de funções na mestre Maria Teresa Pereira Coelho, como diretora técnica do CED Nuno Álvares
-  Pereira
+summary: Delegação e subdelegação de funções na mestre [nome], como diretora técnica do [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +98,13 @@ validation:
 
 O [Decreto-Lei n.º 77/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2012-553937), de 26 de março, definiu a missão e as atribuições da Casa Pia de Lisboa, I. P. (CPL, I. P.), tendo a Portaria n.º 24/2013, de 24 de janeiro, procedido à definição da organização interna desta instituição, prevendo este diploma, no n.º 3 do seu artigo 2.º, que os diretores executivos podem ser coadjuvados por diretores técnicos, cargos de direção intermédia de 3.º grau, os quais exercem as funções que lhe sejam delegadas ou subdelegadas.
 
-Assim, e considerando a necessidade de garantir o bom funcionamento do Centro de Educação e Desenvolvimento de Nuno Álvares Pereira da CPL, I. P., assegurando uma gestão mais célere e desburocratizada dos serviços do CED, nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e da deliberação n.º 650/2013, publicada no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro de 2013, por despacho de 24 de abril de 2013, da diretora executiva Maria Isabel Arruda de Sá, foram delegadas e subdelegadas na mestre Maria Teresa Pereira Coelho, diretora técnica, cargo de direção intermédia de 3.º grau, as competências para a pratica dos seguintes atos:
+Assim, e considerando a necessidade de garantir o bom funcionamento do Centro de Educação e Desenvolvimento de Nuno Álvares Pereira da CPL, I. P., assegurando uma gestão mais célere e desburocratizada dos serviços do CED, nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e da deliberação n.º 650/2013, publicada no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro de 2013, por despacho de 24 de abril de 2013, da diretora executiva [nome], foram delegadas e subdelegadas na mestre [nome], diretora técnica, cargo de direção intermédia de 3.º grau, as competências para a pratica dos seguintes atos:
 
 1 - Em matéria de gestão socioeducativa:
 
 1.1 - Supervisionar o processo de admissão e desenvolvimento em respostas educativas e formativas;
 
-1.2 - Intervir nos processos de planeamento e controlo, no âmbito dos quais apresenta contributos para o projeto socioeducativo, plano de ação e relatório anual do CED Nuno Álvares Pereira assegurando a respetiva monitorização;
+1.2 - Intervir nos processos de planeamento e controlo, no âmbito dos quais apresenta contributos para o projeto socioeducativo, plano de ação e relatório anual do [nome] assegurando a respetiva monitorização;
 
 1.3 - Acompanhar a intervenção socioeducativa, monitorizando a atividade dos serviços no âmbito dos processos de educação e formação, assegurando relativamente às respetivas respostas educativas e formativas:
 
@@ -111,7 +112,7 @@ a) A articulação curricular entre a educação pré-escolar, ciclos níveis de
 
 b) O planeamento e a execução das medidas de apoio educativo, promotoras das aprendizagens e do acesso ao sucesso educativo;
 
-c) O cumprimento das orientações curriculares, planos de estudo, referenciais de formação e das metas de aprendizagem definidos a nível nacional e a sua articulação com o projeto socioeducativo do CED Nuno Álvares Pereira e o plano de atividades da CPL,I. P.;
+c) O cumprimento das orientações curriculares, planos de estudo, referenciais de formação e das metas de aprendizagem definidos a nível nacional e a sua articulação com o projeto socioeducativo do [nome] e o plano de atividades da CPL,I. P.;
 
 1.4 - Superintender na constituição de salas, turmas e ações na elaboração dos respetivos horários.
 
@@ -131,9 +132,9 @@ c) O cumprimento das orientações curriculares, planos de estudo, referenciais 
 
 4.1 - Proceder à conferência de cofre, com periodicidade mensal, elaborando informação ao diretor executivo;
 
-4.2 - Superintender à execução dos contratos de prestação de serviços, existentes no CED Nuno Álvares Pereira.
+4.2 - Superintender à execução dos contratos de prestação de serviços, existentes no [nome].
 
-5 - Nos termos do artigo 41, n.º 2, do Código do Procedimento Administrativo, fica designada a diretora técnica Maria Teresa Pereira Coelho, para substituir o diretora executiva Maria Isabel Arruda de Sá nas ausências, faltas ou impedimentos.
+5 - Nos termos do artigo 41, n.º 2, do Código do Procedimento Administrativo, fica designada a diretora técnica [nome], para substituir o diretora executiva [nome] nas ausências, faltas ou impedimentos.
 
 6 - As delegações de competências aqui estabelecidas realizam-se sem prejuízo do poder de superintendência e de avocação, e produzem efeitos a 1 de abril de 2013, considerando-se desde já ratificados todos os atos entretanto praticados pela diretora técnica que se incluam no âmbito desta delegação de competências.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1505/2000 - AP. - Por deliberação do conselho de administração de 29 de Junho de 2000:
 
-Maria Teresa Jesus Viegas Silva, com a categoria de auxiliar de alimentação - reclassificada para a categoria de cozinheira, de acordo com o previsto no artigo 9.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não está sujeita à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome], com a categoria de auxiliar de alimentação - reclassificada para a categoria de cozinheira, de acordo com o previsto no artigo 9.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não está sujeita à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 7 de Agosto de 2000. - O Administrador-Delegado, Vasconcellos Guimarães.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:80141
 title: Autorização da CNPD n.º 7321/2015
 short_title: null
-summary: Helder Nuno Brochado Coutinho Soares — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Helder Nuno Brochado Coutinho Soares'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 7321/2015
 I - O Pedido
-Helder Nuno Brochado Coutinho Soares notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 O requerente desenvolve a atividade de medicina dentária.
 Os dados pessoais objeto de registo são os seguintes: Nome, data de nascimento, estado civil, NIF, morada, n° de telefone, profissão, história clínica, histórico de consultas, odontograma, sistema de saúde.
@@ -118,7 +118,7 @@ DE PROTECÇAO DE DADOS
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.º da LPD, a Comissão
 Nacional de Protecção de Dados autoriza o tratamento notificado, consignando-se o seguinte:
-Responsável: Helder Nuno Brochado Coutinho Soares
+Responsável: [nome]
 Finalidade: gestão de processos clínicos
 Categorias de dados pessoais tratados: nome, data de nascimento, estado civil, NIF, morada, n° de telefone, profissão, história clínica, histórico de consultas, odontograma, sistema de saúde
 Comunicação de dados: não há

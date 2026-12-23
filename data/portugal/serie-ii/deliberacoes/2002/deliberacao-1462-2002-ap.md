@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1462/2002 - AP. - Por deliberação de 29 de Janeiro de 2002 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Isabel Ferreira Matos Handask - autorizada a celebração de um contrato de trabalho a termo certo para exercer funções como enfermeira, para o Centro de Saúde de Resende, pelo período de seis meses, com início em 15 de Abril de 2002.
+[nome] - autorizada a celebração de um contrato de trabalho a termo certo para exercer funções como enfermeira, para o Centro de Saúde de Resende, pelo período de seis meses, com início em 15 de Abril de 2002.
 
 4 de Junho de 2002. - Pelo Coordenador, o Director de Serviços, Gonçalo Barros.

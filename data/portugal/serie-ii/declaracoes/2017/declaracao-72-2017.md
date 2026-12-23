@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Torna-se público que a Assembleia Municipal de Elvas, por deliberação tomada em sua sessão ordinária realizada no dia 5 de setembro de 2017, sob proposta da Câmara Municipal de Elvas, aprovou, nos termos do disposto no n.º 3 do artigo 14.º e artigo 15.º do [Decreto-Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075), de 18 de setembro, na sua atual redação, por maioria dos membros em efetividade de funções, a declaração de utilidade pública, cuja expropriação, com carácter de urgente, do prédio urbano abaixo identificado, e necessário à implementação do Plano de Pormenor de Salvaguarda do Centro Histórico de Elvas dada a classificação de Elvas enquanto Património da Humanidade pela UNESCO - Requalificação da Faceira da Cisterna, com os fundamentos de facto e de direito aí expostos e tendo em consideração os documentos constantes do processo, o qual pode ser consultado na Câmara Municipal de Elvas:
 
-Prédio urbano, sito em Elvas na Rua de Três n.º 13 e 14, 7350-161 Elvas, inscrito na matriz predial urbana da Freguesia de Assunção, Ajuda, Salvador e Santo Ildefonso sob o artigo 304, descrito na Conservatória do Registo Predial de Elvas sob a ficha 2115 de Assunção, cujos proprietários são:
+Prédio urbano, sito em Elvas na Rua de Três n.º 13 e 14, 7350-161 Elvas, inscrito na matriz predial urbana da Freguesia de Assunção, Ajuda, Salvador e Santo Ildefonso sob o artigo 304, descrito na Conservatória do Registo Predial de Elvas sob a ficha [número] de Assunção, cujos proprietários são:
 
-1 - Maria de Santana Lopes Anselmo Calado Carrilho, viúva, residente na Rua de São Lourenço, n.º 3 A, 1.º esq., 7350-026 Elvas;
+1 - [nome], viúva, residente na [morada];
 
-2 - João Miguel Anselmo Carrilho, casado, residente na Rua Ilha do Porto Santo, n.º 8, 4.ºdto, 2670-443 Loures;
+2 - [nome], casado, residente na [morada];
 
-3 - Jorge Anselmo Carrilho, casado, residente na Rua de São Lourenço, n.º 3 A, 1.º esq., 7350-026 Elvas;
+3 - [nome], casado, residente na [morada];
 
-4 - Maria Helena Anselmo Carrilho, casada, residente na Rua de São Lourenço, n.º 3 A, 1.º esq., 7350-026 Elvas.
+4 - [nome], casada, residente na [morada].
 
 6 de setembro de 2017. - O Presidente da Assembleia, Paulo Alexandre Bencatel Canhão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 859/2005. - Por deliberação de 24 de Maio de 2005 do conselho de administração deste Centro:
 
-Delfim Manuel Loureiro Simões, técnico principal de farmácia, da carreira de técnico de diagnóstico e terapêutica do quadro deste Centro, de nomeação definitiva - promovido a técnico especialista de farmácia, da carreira de técnico de diagnóstico e terapêutica, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], técnico principal de farmácia, da carreira de técnico de diagnóstico e terapêutica do quadro deste Centro, de nomeação definitiva - promovido a técnico especialista de farmácia, da carreira de técnico de diagnóstico e terapêutica, do quadro deste Centro, mediante prévia aprovação em concurso.
 
 1 de Junho de 2005. - O Administrador Hospitalar, Carlos Gante.

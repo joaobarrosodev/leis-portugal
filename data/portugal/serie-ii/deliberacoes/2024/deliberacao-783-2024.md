@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409449:por
 title: Deliberação n.º 783/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Luís Carlos Roseiro Leitão no cargo de chefe da Divisão de Conservação da
-  Natureza e Biodiversidade, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Conservação da Natureza e Biodiversidade,
+  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P., é a entidade competente para a designaçã
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/02/2024, deliberou:
 
-1 - Nomear em regime de substituição Luís Carlos Roseiro Leitão, no cargo de Chefe da Divisão de Conservação da Natureza e Biodiversidade.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Conservação da Natureza e Biodiversidade.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,26 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Luís Carlos Roseiro Leitão;
-
-Nascido a 31 de dezembro de 1974, natural de Coimbra.
-
-2 - Habilitações literárias:
-
-Mestre em Geografia Física - Ambiente e Ordenamento do Território pela Universidade de Coimbra; Licenciado em Geografia e História pela Universidade de Coimbra e atualmente é Doutorando em Geografia Física na Universidade de Coimbra com investigação em curso na área do "Mapeamento e Avaliação dos Serviços dos Ecossistemas".
-
-3 - Experiência profissional:
-
-Desde 1 de fevereiro de 2024 - funcionário dos quadros da CCDRC, I. P.;
-
-De 1 de maio de 2022 a 31 de dezembro de 2023 - Chefe da Divisão de Cogestão de Áreas Protegidas do Centro, no Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.);
-
-De 1 de janeiro de 2011 a 30 de abril de 2022 - Técnico Superior no ICNF, I. P., tendo assumido a coordenação de tarefas relativas à gestão de habitats na Reserva Natural do Paul de Arzila; elaboração de pareceres técnicos na Rede Nacional de Áreas Classificadas, Regime Jurídico de Urbanização e Edificação (RJUE) e Sistema Nacional de Defesa da Floresta Contra Incêndios; participação em comissões de acompanhamento de Avaliação de Impacte Ambiental e de Planos Diretores Municipais; coordenação dos Censos Nacionais e Mundiais da Cegonha-branca (Ciconia ciconia) na região centro, em 2014; coordenação dos trabalhos do 3.º Atlas das Aves de Nidificantes na região centro, entre 2015 e 2019; coordenação ações nacionais de fiscalização de Base Territorial, CITTES e Urbanismo/Edificação, no na região centro, realizadas em novembro e dezembro de 2018. Representação do Departamento de Conservação da Natureza e Florestas do Centro entre 2015 e 2019 em vários grupos de trabalho de âmbito nacional. De 1 de fevereiro de 1995 a 31 de dezembro de 2010 - Assistente Técnico no ICNF, I. P.
-
-Formação complementar: frequentou vários cursos para valorização profissional, na área do ambiente, sistemas de informação geográfica e deteção remota. Realizou nove ações de formação interna no ICNF, I. P. em sistemas de informação geográfica, deteção remota e webmapping.
-
-Atividade académica: participação em várias jornadas, congressos e seminários, sendo autor e coautor de vários artigos/comunicações científicas, tendo como principal linha de investigação os sistemas de informação geográfica, deteção remota e modelação espacial dos serviços dos ecossistemas.
+[…]
 
 317752822

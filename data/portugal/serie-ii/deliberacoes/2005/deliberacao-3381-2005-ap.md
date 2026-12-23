@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3381/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 1 de Setembro de 2005:
 
-Dr.ª Ana Maria Lacerda Morgado Fernandes de Carvalho de Aboim Horta e Dr.ª Olga Maria Gomes da Costa Vasconcelos - autorizada a progressão a assistentes graduadas de infecciologia, por se encontrarem habilitadas com o grau de consultor, após o respectivo concurso de habilitação na área de infecciologia, com efeitos a 22 de Agosto de 2005, conforme publicação no Diário da República, 2.ª série, n.º 160, de 22 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome].ª [nome] - autorizada a progressão a assistentes graduadas de infecciologia, por se encontrarem habilitadas com o grau de consultor, após o respectivo concurso de habilitação na área de infecciologia, com efeitos a 22 de Agosto de 2005, conforme publicação no Diário da República, 2.ª série, n.º 160, de 22 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Setembro de 2005. - Pelo Conselho de Administração, o Vogal Executivo, Luís Matias.

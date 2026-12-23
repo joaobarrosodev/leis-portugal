@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 | Nome | Avaliação | Produção de efeitos |
 | --- | --- | --- |
-| José Luis Ervedoso Gouveia | 18,03 valores (dezoito valores e três décimas) | 27/08/2025 |
+| [nome] | 18,03 valores (dezoito valores e três décimas) | 27/08/2025 |
 
 deve ler-se:
 
 | Nome | Avaliação | Produção de efeitos |
 | --- | --- | --- |
-| José Luis Ervedoso Gouveia | 19,10 valores (dezanove valores e dez décimas) | 28/08/2025 |
+| [nome] | 19,10 valores (dezanove valores e dez décimas) | 28/08/2025 |
 
 23 de dezembro de 2025. - A Diretora do Departamento de Recursos Humanos, Paula Susana Aparício Gonçalves Matos Ferreira.
 

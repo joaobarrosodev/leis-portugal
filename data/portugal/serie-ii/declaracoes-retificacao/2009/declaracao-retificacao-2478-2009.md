@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2478/2009
 
-Por ter sido publicado com inexactidão o aviso n.º 15765/2008, no Diário da República, 2.ª série, n.º 98 de 21 de Maio de 2008, relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «Manuela Lopes do Santo» deve ler-se «Manuela Lopes do Souto».
+Por ter sido publicado com inexactidão o aviso n.º 15765/2008, no Diário da República, 2.ª série, n.º 98 de 21 de Maio de 2008, relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 30 de Setembro de 2009. - Pelo Director Nacional, a Inspectora, Maria Helena Bastos Martins.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Quadro de oficiais TPAA:
 
 Tenente-coronel:
 
-MAJ TPAA ADCN 043530-K, Carlos Duarte Bento Marques Mendes, MDN.
+MAJ TPAA ADCN [número], [nome], MDN.
 
-MAJ TPAA Q 020270-D, José Fernando Marreiros da Avó, DP.
+MAJ TPAA Q [número], [nome], DP.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TPAA 024532-B, António dos Santos Fonseca, verificada em 10 de Agosto de 2004.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TPAA [número], [nome], verificada em 10 de Agosto de 2004.
 
 Contam a antiguidade e os efeitos administrativos desde 10 de Agosto de 2004.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-10 de Agosto de 2004. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, Hélder Bernardo Rocha Martins, TGEN/PILAV.
+10 de Agosto de 2004. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, [nome], TGEN/PILAV.

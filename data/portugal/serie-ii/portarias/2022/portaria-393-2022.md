@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:857789155:por#n-4'
     detail: 4 - Determinar que a presente portaria revoga a [Portaria n.º 393/2022], publicada no Diário da República, 2.ª
       série, n.º 60, de 25 de março de 2022.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ validation:
 
 # Portaria n.º 393/2022
 
-A situação de crise no Médio Oriente e no Magrebe, desde a denominada «Primavera Árabe» de 2011, tem vindo a atravessar um período de instabilidade caraterizado por um padrão comum de atuação das organizações islâmicas extremistas.
+A situação de crise no Médio Oriente e no Magrebe, desde a denominada «[nome]» de 2011, tem vindo a atravessar um período de instabilidade caraterizado por um padrão comum de atuação das organizações islâmicas extremistas.
 
 Na cimeira de Varsóvia da Organização do Tratado Atlântico Norte (OTAN) em 2016, os Chefes de Estado e de Governo da Aliança lançaram a NATO Training and Capacity Building Mission in Iraq (NTCB-I) - atualmente designada por NATO Mission in Iraq (NMI).
 

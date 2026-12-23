@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 180/2000. - Por deliberação de 14 de Janeiro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, foi deliberado renovar os contratos de trabalho a termo certo em funções de técnico superior de serviço social, no âmbito do rendimento mínimo garantido, com:
 
-Ana Bela Bastos Bolsa.
+[nome].
 
-Teresa Alexandra F. Nunes.
+[nome].
 
 (Isenta de visto do Tribunal de Contas.)
 

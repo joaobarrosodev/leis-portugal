@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,9 +124,9 @@ Assoc. dos Bombeiros Voluntários de Pampilhosa da Serra ... 20 000 ... 16-2-200
 
 Rancho Folclórico de Dornelas do Zêzere ... 5 000 ... 16-2-2005
 
-Grupo Musical Fraternidade Pampilhosense ... 6 000 ... 16-2-2005
+Grupo Musical [nome] ... 6 000 ... 16-2-2005
 
-Grupo Desportivo Pampilhosense ... 6 000 ... 16-2-2005
+Grupo Desportivo [nome] ... 6 000 ... 16-2-2005
 
 Casa do Concelho de Pampilhosa da Serra ... 5 000 ... 16-2-2005
 
@@ -132,11 +134,11 @@ Pinus Verde ... 10 748 ... 16-2-2005
 
 Casa do Concelho de Pampilhosa da Serra ... 2 000 ... 2-3-2005
 
-José Augusto Alves Moreira ... 125 ... 2-3-2005
+[nome] ... 125 ... 2-3-2005
 
-Maria Paula da Silva Nunes Duarte Marques ... 75 ... 2-3-2005
+[nome] ... 75 ... 2-3-2005
 
-José da Silva Máximo ... 50 ... 2-3-2005
+[nome] ... 50 ... 2-3-2005
 
 Freguesia de Dornelas do Zêzere ... 125 000 ... 6-4-2005
 
@@ -172,7 +174,7 @@ Comunidade Intermunicipal do Pinhal ... 1 500 ... 1-6-2005
 
 Assoc. dos Bombeiros Voluntários de Pampilhosa da Serra ... 15 000 ... 15-6-2005
 
-Grupo Desportivo Pampilhosense ... 9 600 ... 6-7-2005
+Grupo Desportivo [nome] ... 9 600 ... 6-7-2005
 
 Santa Casa da Misericórdia ... 914,99 ... 6-7-2005
 
@@ -180,7 +182,7 @@ Casa do Concelho de Pampilhosa da Serra ... 1 000 ... 6-7-2005
 
 Entre-Serras - Assoc. Desenv. do Concelho de Pamp. Serra ... 500 ... 20-7-2005
 
-Caritas Diocesana de Coimbra ... 50 000 ... 20-7-2005
+[nome] ... 50 000 ... 20-7-2005
 
 Associação dos Bombeiros Voluntários de Pampilhosa da Serra ... 4 000 ... 3-8-2005
 
@@ -216,7 +218,7 @@ Freguesia de Fajão ... 1 255 ... 29-11-2005
 
 Agrupamento Vertical Escalada de Pampilhosa da Serra ... 650 ... 29-11-2005
 
-Filipe Guilherme Simões Brito ... 600 ... 29-11-2005
+[nome] ... 600 ... 29-11-2005
 
 Para constar se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares de estilo.
 

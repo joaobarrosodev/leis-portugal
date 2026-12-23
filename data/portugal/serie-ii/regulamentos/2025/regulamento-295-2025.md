@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Considerando, ainda, a necessidade de adequar o Regulamento de Avaliação de De
 
 Nos termos dos Estatutos da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa aprovados pelo Despacho n.º 131/2022, publicado no Diário da República, 2.ª série, de 8 de julho de 2022, designadamente no artigo 23.º, alínea k), foi aprovada, em reunião do Conselho Científico realizada em 28 de dezembro de 2024, a alteração ao Regulamento de Avaliação de Desempenho dos Docentes da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-25 de fevereiro de 2025. - Diretor da Faculdade, Prof. Doutor José Júlio Alferes.
+25 de fevereiro de 2025. - Diretor da Faculdade, Prof. [nome].
 
 Alteração ao Regulamento de Avaliação de Desempenho dos Docentes da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa
 

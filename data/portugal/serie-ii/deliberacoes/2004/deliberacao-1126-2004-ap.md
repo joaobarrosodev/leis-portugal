@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 1126/2004 - AP. - Por deliberação do conselho de administra
 
 Nomeadas, precedendo concurso, para o quadro deste Hospital, para o lugar de enfermeiro, sendo rescindido o contrato administrativo de provimento a partir da posse:
 
-Carla Sofia Carvalho Oliveira.
+[nome].
 
-Cláudia Fátima Azevedo Almeida.
+[nome].
 
-Daniela Maria Costa Balbeira.
+[nome].
 
-Liliana Marlene Reis Mendes.
+[nome].
 
-Márcia Martins Guimarães.
+[nome].
 
-Marta Nazaré Sousa Reibeiro.
+[nome].
 
-Paula Francisca Couto Rodrigues.
+[nome].
 
-Susana Cristina Martins Carneiro.
+[nome].
 
 19 de Maio de 2004. - O Administrador Executivo, Carlos Oliveira.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ https://cnaef.dgeec.mec.pt/.
 
 5 - Pela apresentação da candidatura é devido o pagamento de comparticipação no custo de procedimento, no valor de cento e dezassete euros e treze cêntimos (117,13 (euro)), que corresponde a 23 % do valor do IAS, conforme previsto no n.º 3 do artigo 27.º da Portaria n.º 248/2021, de 11 de novembro.
 
-6 - O pagamento referido no número anterior é feito por transferência bancária para o NIB 078101120000000685861, devendo o comprovativo (original ou fotocópia) de pagamento acompanhar a candidatura.
+6 - O pagamento referido no número anterior é feito por transferência bancária para o NIB [número], devendo o comprovativo (original ou fotocópia) de pagamento acompanhar a candidatura.
 
 7 - Conforme o disposto no n.º 3 do artigo 19.º da Portaria n.º 248/2021, de 11 de novembro, o presente aviso é publicado de forma integral na Bolsa de Emprego Público (BEP) e no sítio da internet da Polícia Judiciária em https://recrutamento.pj.pt/, disponível para consulta a partir da data da publicação na BEP.
 

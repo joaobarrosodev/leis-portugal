@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,13 +113,13 @@ José Maria da Cunha Costa, presidente da Câmara Municipal de Viana do Castelo,
 
 Mais se informa que o presente Projeto está disponível para consulta no Serviço de Atendimento ao Município (SAM) desta Câmara Municipal, sito no Passeio da Mordomas da Romaria, durante o horário de expediente, na página eletrónica da Câmara Municipal, www.cm-viana-castelo.pt.
 
-As sugestões deverão ser formuladas por escrito e dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no SAM da Câmara Municipal, ou enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, dentro do prazo supra referido.
+As sugestões deverão ser formuladas por escrito e dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no [nome], ou enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, dentro do prazo supra referido.
 
 Projeto de Regulamento para a Utilização e Funcionamento do Pavilhão Desportivo da Meadela
 
 Preâmbulo
 
-O aumento de atividade tem sido significativo, fruto do aparecimento de novas coletividades desportivas, bem como de inúmeros grupos informais, cada vez mais alertados para a necessidade da prática da atividade física, e que na área da Meadela, integrada na União de Freguesias de Santa Maria Maior, Monserrate e Meadela, que pela sua população, obriga a que se proceda a adaptações às atuais necessidades e exigências, procurando sempre que esta infraestrutura contribua para a melhoria da qualidade de vida da população, servindo mais cidadãos com a oferta de serviços desportivos, visando a rentabilização e o incremento da qualidade de utilização.
+O aumento de atividade tem sido significativo, fruto do aparecimento de novas coletividades desportivas, bem como de inúmeros grupos informais, cada vez mais alertados para a necessidade da prática da atividade física, e que na área da Meadela, integrada na União de Freguesias de Santa Maria Maior, [nome], que pela sua população, obriga a que se proceda a adaptações às atuais necessidades e exigências, procurando sempre que esta infraestrutura contribua para a melhoria da qualidade de vida da população, servindo mais cidadãos com a oferta de serviços desportivos, visando a rentabilização e o incremento da qualidade de utilização.
 
 Nota justificativa
 

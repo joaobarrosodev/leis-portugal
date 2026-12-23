@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 486/2000 (2.ª série)
 
-Edital n.º 486/2000 (2.ª série). - 1 - Armando José Pinheiro Marques Pires, vice-presidente do Instituto Politécnico de Setúbal, no uso de delegação de competências [despacho n.º 15 456/99, (2.ª série), publicado no Diário da República, 2.ª série, n.º 185, de 10 de Agosto de 1999], faz saber que, nos termos do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico ([Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho), se encontra aberto, pelo prazo de 30 dias úteis a partir data de publicação do presente edital no Diário da República, concurso de provas públicas para provimento de uma vaga de professor-coordenador para a Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal, na área científica de Gestão de Recursos Humanos.
+Edital n.º 486/2000 (2.ª série). - 1 - [nome], vice-presidente do Instituto Politécnico de Setúbal, no uso de delegação de competências [despacho n.º 15 456/99, (2.ª série), publicado no Diário da República, 2.ª série, n.º 185, de 10 de Agosto de 1999], faz saber que, nos termos do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico ([Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho), se encontra aberto, pelo prazo de 30 dias úteis a partir data de publicação do presente edital no Diário da República, concurso de provas públicas para provimento de uma vaga de professor-coordenador para a Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal, na área científica de Gestão de Recursos Humanos.
 
 2 - Ao referido concurso são admitidos candidatos que se encontrem nas condições referidas no artigo 19.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 

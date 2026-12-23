@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,15 +150,15 @@ O presente regulamento é elaborado ao abrigo do disposto no art.º n.º 241.º 
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento tem por objetivo definir, no âmbito das políticas sociais do município, um conjunto de direitos e regalias inerentes ao exercício de voluntariado no Corpo de Bombeiros Voluntários da Batalha e respetivas condições de atribuição.
+O presente regulamento tem por objetivo definir, no âmbito das políticas sociais do município, um conjunto de direitos e regalias inerentes ao exercício de voluntariado no Corpo de Bombeiros Voluntários [nome] e respetivas condições de atribuição.
 
 ###### Artigo 3.º — Definição
 
-Para efeitos do presente regulamento, consideram-se bombeiros voluntários os indivíduos que, integrados de forma voluntária no Corpo de Bombeiros Voluntários da Batalha, têm por atividade cumprir as missões afetas ao referido Corpo de Bombeiros, nomeadamente a proteção de pessoas e bens, nos termos dos regulamentos internos e demais legislação aplicável, estando inseridos em quadro de pessoal, homologados pela Autoridade Nacional de Proteção Civil.
+Para efeitos do presente regulamento, consideram-se bombeiros voluntários os indivíduos que, integrados de forma voluntária no Corpo de Bombeiros Voluntários [nome], têm por atividade cumprir as missões afetas ao referido Corpo de Bombeiros, nomeadamente a proteção de pessoas e bens, nos termos dos regulamentos internos e demais legislação aplicável, estando inseridos em quadro de pessoal, homologados pela Autoridade Nacional de Proteção Civil.
 
 ###### Artigo 4.º — Âmbito
 
-O presente regulamento aplica-se a todos os elementos pertencentes ao Corpo de Bombeiros da Batalha que preencham cumulativamente os seguintes requisitos:
+O presente regulamento aplica-se a todos os elementos pertencentes ao Corpo de Bombeiros [nome] que preencham cumulativamente os seguintes requisitos:
 
 a) Integrar o Quadro Ativo ou de Comando homologado pela Autoridade Nacional de Proteção Civil;
 
@@ -182,7 +184,7 @@ d) Cooperar com o Serviço Municipal de Proteção Civil, através do corpo de B
 
 Os bombeiros têm os seguintes direitos e benefícios sociais:
 
-a) O seguro de acidentes pessoais, gerido pela Câmara Municipal da Batalha, de acordo com a legislação em vigor, devendo a Associação Humanitária dos Bombeiros Voluntários da Batalha remeter, com a periodicidade trimestral, o quadro de pessoal atualizado e sujeito a validação pelo respetivo Comandante Operacional Distrital, nos termos do n.º 3, do artigo 7.º, da Portaria n.º 123/2014, de 19 junho;
+a) O seguro de acidentes pessoais, gerido pela Câmara Municipal da Batalha, de acordo com a legislação em vigor, devendo a Associação Humanitária dos Bombeiros Voluntários [nome] remeter, com a periodicidade trimestral, o quadro de pessoal atualizado e sujeito a validação pelo respetivo Comandante Operacional Distrital, nos termos do n.º 3, do artigo 7.º, da Portaria n.º 123/2014, de 19 junho;
 
 b) Prioridade na atribuição de habitação social promovida pela Câmara Municipal da Batalha quando em igualdade de condições sociais e de candidatura com outros candidatos;
 
@@ -190,7 +192,7 @@ c) Prioridade na atribuição de bolsas de estudo, nos termos do Regulamento Mun
 
 d) Apoio inicial para o encaminhamento jurídico em processos motivados por factos ocorridos em serviço;
 
-e) Acesso gratuito aos Complexos e Equipamentos Desportivos da Batalha, em regime livre, sem prejuízo do respeito pela lotação prevista;
+e) Acesso gratuito aos Complexos e Equipamentos Desportivos [nome], em regime livre, sem prejuízo do respeito pela lotação prevista;
 
 f) Acesso gratuito às iniciativas de caráter desportivo e cultural, promovidas pela Câmara Municipal da Batalha, até 10 % da lotação do espaço/evento;
 
@@ -256,9 +258,9 @@ b) Declaração do Comandante do Corpo de Bombeiros comprovativa de que o bombei
 
 3 - O Cartão de Identificação é pessoal e intransmissível, válido por 1 ano e deverá ser devolvido, no prazo máximo de dez dias úteis, ao Corpo de Bombeiros que o remeterá, de imediato, ao Município logo que o beneficiário deixe de reunir as condições que levaram à sua atribuição.
 
-4 - O modelo de Cartão de Identificação será fixado pelo(a) Presidente da Câmara Municipal da Batalha e conterá, obrigatoriamente, o logótipo do Município, a fotografia do beneficiário, o nome do titular, o quadro e categoria do bombeiro, a inscrição "Bombeiro Voluntário - Corpo de Bombeiros da Batalha", a data de emissão e respetivo número, a data de validade e a assinatura do(a) Presidente da Câmara.
+4 - O modelo de Cartão de Identificação será fixado pelo(a) Presidente da Câmara Municipal da Batalha e conterá, obrigatoriamente, o logótipo do Município, a fotografia do beneficiário, o nome do titular, o quadro e categoria do bombeiro, a inscrição "Bombeiro Voluntário - Corpo de Bombeiros [nome]", a data de emissão e respetivo número, a data de validade e a assinatura do(a) Presidente da Câmara.
 
-5 - Caso o beneficiário seja o cônjuge ou os dependentes de bombeiros, o Cartão de Identificação deverá conter, obrigatoriamente, o logótipo do Município, a fotografia do beneficiário, o nome do titular, a inscrição "Cônjuge/Dependente de (Nome do Bombeiro) - Corpo de Bombeiros da Batalha", a data de emissão e respetivo número, a data de validade e a assinatura do(a) Presidente da Câmara.
+5 - Caso o beneficiário seja o cônjuge ou os dependentes de bombeiros, o Cartão de Identificação deverá conter, obrigatoriamente, o logótipo do Município, a fotografia do beneficiário, o nome do titular, a inscrição "Cônjuge/Dependente de (Nome do Bombeiro) - Corpo de Bombeiros [nome]", a data de emissão e respetivo número, a data de validade e a assinatura do(a) Presidente da Câmara.
 
 6 - A renovação do Cartão de Identificação deverá ser requerida, no mínimo, com trinta dias de antecedência sob a data de término da respetiva validade.
 

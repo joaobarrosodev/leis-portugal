@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ f) A necessidade urgente de assegurar e operacionalizar o normal funcionamento d
 
 O Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P; no âmbito das competências próprias constantes do artigo 21.ºda Lei-Quadro dos Institutos Públicos, a saber a [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, conjugado com o disposto no n.º 2 do artigo 9.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua atual redação, deliberou em sua reunião extraordinária realizada em 4 de março de 2026, proceder à seguinte delegação de poderes, com faculdade de subdelegação e sem prejuízo do direito de avocação:
 
-1 - Delegar na Presidente, Maria Teresa Mourão de Almeida, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+1 - Delegar na Presidente, [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Unidade de Ordenamento do Território;
 
@@ -182,7 +184,7 @@ e) Núcleo de Documentação e Comunicação.
 
 1.5 - Solicitar pareceres ao fiscal único;
 
-1.6 - Representar a CCDR Lisboa e Vale do Tejo, I. P. em juízo e fora dele e nomear os representantes e constituir mandatários do instituto, sem prejuízo da matéria ora delegada no Vice-Presidente José Manuel Pereira Alho;
+1.6 - Representar a CCDR Lisboa e Vale do Tejo, I. P. em juízo e fora dele e nomear os representantes e constituir mandatários do instituto, sem prejuízo da matéria ora delegada no Vice-Presidente [nome];
 
 1.7 - Autorizar a aceitação de doações, heranças e legados;
 
@@ -206,7 +208,7 @@ e) Núcleo de Documentação e Comunicação.
 
 1.17 - Exercer as competências ora delegadas nos Vice-Presidentes, nas respetivas ausências e impedimentos;
 
-2 - Delegar no Vice-Presidente José Manuel Pereira Alho, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+2 - Delegar no Vice-Presidente [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Unidade de Planeamento e Desenvolvimento Regional no que tange à Divisão de Planeamento, Avaliação e Educação.
 
@@ -266,7 +268,7 @@ Proferir decisão final em todos os processos referentes à área do Planeamento
 
 2.5.1 - Condução do processo de apoios à recuperação de habitação própria e permanente previstos na Resolução do Conselho de Ministros N.º 17-A/2026 e na [Portaria n.º 63-A/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/63-a-2026-1043405200), de 9 de fevereiro.
 
-3 - Delegar no Vice-Presidente Jorge Bruno da Silva Barbosa Gaspar, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+3 - Delegar no Vice-Presidente [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Unidade de Serviços Jurídicos e de Apoio à Administração Local;
 
@@ -340,7 +342,7 @@ e) Núcleo Centro Qualifica;
 
 3.9 - Representar a CCDR Lisboa e Vale do Tejo, I. P. em juízo e fora dele no âmbito dos processos integrados na esfera de competências ora delegadas;
 
-4 - Delegar no Vice-Presidente Gonçalo Martins Conde da Costa, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes à seguinte unidade orgânica: Unidade de Ambiente, Conservação da Natureza e Biodiversidade.
+4 - Delegar no Vice-Presidente [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes à seguinte unidade orgânica: Unidade de Ambiente, Conservação da Natureza e Biodiversidade.
 
 4.1 - Na área do Ambiente:
 
@@ -388,7 +390,7 @@ e) Núcleo Centro Qualifica;
 
 4.9 - Representar a CCDR Lisboa e Vale do Tejo, I. P., na outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento ao Conselho Diretivo, quanto à sua celebração.
 
-5 - Delegar na Vice-Presidente Susana Maria Graça Pereira de Oliveira, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes à seguinte unidade orgânica: Unidade de Cultura
+5 - Delegar na Vice-Presidente [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes à seguinte unidade orgânica: Unidade de Cultura
 
 5.1 - Assinar a correspondência e outra documentação relativa às matérias delegadas.
 
@@ -412,7 +414,7 @@ e) Núcleo Centro Qualifica;
 
 5.11 - Representar a CCDR Lisboa e Vale do Tejo, I. P., na outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento ao Conselho Diretivo, quanto à sua celebração.
 
-6 - Delegar na Vice-Presidente Anabela Mendes Garcia Barata, as competências para implementação das atribuições do Instituto em matéria de Saúde, plasmadas nas alíneas l) a u) do n.º 1 do artigo 4.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio na sua atual redação.
+6 - Delegar na Vice-Presidente [nome], as competências para implementação das atribuições do Instituto em matéria de Saúde, plasmadas nas alíneas l) a u) do n.º 1 do artigo 4.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio na sua atual redação.
 
 6.1 - Assinar a correspondência e outra documentação relativa às matérias delegadas.
 
@@ -430,7 +432,7 @@ e) Núcleo Centro Qualifica;
 
 6.8 - Representar a CCDR Lisboa e Vale do Tejo, I. P., na outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento ao Conselho Diretivo, quanto à sua celebração.
 
-7 - Manter no Vice-Presidente José Bernardo Nunes, as competências constantes das anteriores deliberações de delegação de competências do Conselho Diretivo que lhe foram cometidas para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+7 - Manter no Vice-Presidente [nome], as competências constantes das anteriores deliberações de delegação de competências do Conselho Diretivo que lhe foram cometidas para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Unidade de Investimento na Agricultura e Pescas
 
@@ -438,11 +440,11 @@ b) Unidade Agroalimentar e Licenciamentos
 
 8 - Mais deliberou o Conselho Diretivo pelas seguintes designações:
 
-a) Designação do Vice-Presidente José Manuel Pereira Alho, como Secretário do Conselho Diretivo, a quem competirá a certificação dos atos e deliberações deste conselho;
+a) Designação do Vice-Presidente [nome], como Secretário do Conselho Diretivo, a quem competirá a certificação dos atos e deliberações deste conselho;
 
-b) Designação do Vice-Presidente José Manuel Pereira Alho, como legal substituto da Senhora Presidente do Conselho Diretivo, nas suas ausências e impedimentos;
+b) Designação do Vice-Presidente [nome], como legal substituto da Senhora Presidente do Conselho Diretivo, nas suas ausências e impedimentos;
 
-c) Designação do Chefe da Divisão de Auditoria e Controlo Interno, António Correia de Magalhães, para as funções de apoio aos trabalhos das reuniões ordinárias e extraordinárias deste Conselho Diretivo;
+c) Designação do Chefe da Divisão de Auditoria e Controlo Interno, [nome], para as funções de apoio aos trabalhos das reuniões ordinárias e extraordinárias deste Conselho Diretivo;
 
 9 - A presente deliberação produz efeitos a 2 de março de 2026, ficando ratificados, em conformidade com o disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo, todos os atos praticados pela Senhora Presidente do Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P., em conformidade com a lei e no âmbito das competências abrangidas por esta delegação.
 

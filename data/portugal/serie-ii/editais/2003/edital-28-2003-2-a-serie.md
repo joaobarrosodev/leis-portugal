@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,22 +158,22 @@ c) Mérito científico na elaboração de trabalhos de investigação na área e
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Professor Luís Manuel Vicente Ferreira Simões, professor-coordenador do quadro do ISEL.
+Presidente - Professor [nome], professor-coordenador do quadro do ISEL.
 
 Vogais efectivos:
 
-Professor Victor Manuel Fernandes Mendes, professor-coordenador do quadro do ISEL.
+Professor [nome], professor-coordenador do quadro do ISEL.
 
-Professor Constantino Vital Sopa Soares, professor-coordenador do quadro do ISEL.
+Professor [nome], professor-coordenador do quadro do ISEL.
 
-Professor José Carlos Lourenço Quadrado, professor-coordenador do quadro do ISEL.
+Professor [nome], professor-coordenador do quadro do ISEL.
 
-Professor Carlos Manuel Pereira Cabrita, professor associado da Universidade da Beira Interior.
+Professor [nome], professor associado da Universidade da Beira Interior.
 
-Professor Armando José Pinheiro Marques Pires, professor-coordenador da Escola Superior de Tecnologia de Setúbal.
+Professor [nome], professor-coordenador da Escola Superior de Tecnologia de Setúbal.
 
 Vogal suplente:
 
-Professor Victor Manuel Carvalho Fernão Pires, professor-coordenador da Escola Superior de Tecnologia de Setúbal.
+Professor [nome], professor-coordenador da Escola Superior de Tecnologia de Setúbal.
 
 13 de Dezembro de 2002. - Pelo Presidente do Conselho Directivo, (Assinatura ilegível.)

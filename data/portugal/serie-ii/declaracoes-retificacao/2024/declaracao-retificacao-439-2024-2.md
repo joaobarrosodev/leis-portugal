@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Aviso (extrato) n.º 4000/2024/2, no Diário da República, 2.ª série, n.º 72, de 11 de abril de 2024, retifica-se que onde se lê:
 
-"Doutor José de Jesus Fernandes Rodrigues, Professor Coordenador Principal da Escola Superior de Desporto do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de júri em caso de ausência e impedimentos"
+"Doutor [nome], Professor Coordenador Principal da Escola Superior de Desporto do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de júri em caso de ausência e impedimentos"
 
 deve ler-se:
 
-"Doutor José de Jesus Fernandes Rodrigues, Professor Coordenador Principal da Escola Superior de Desporto de Rio Maior do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de júri em caso de ausência e impedimentos"
+"Doutor [nome], Professor Coordenador Principal da Escola Superior de Desporto de Rio Maior do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de júri em caso de ausência e impedimentos"
 
 28 de maio de 2024. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Tendo-se verificado um erro na publicação no Diário da República, 2.ª Série, n.º 106, de 2 de Junho, do [Despacho n.º 13015/2009](https://diariodarepublica.pt/dr/detalhe/despacho/13015-2009-2513876), rectifica-se que, no anexo, a estrutura curricular e o plano de estudos, deverão ter a redacção constante do anexo à presente rectificação.
 
-18 de Agosto de 2009. - Presidente da Direcção, Luís Manuel Cardoso.
+18 de Agosto de 2009. - Presidente da Direcção, [nome].
 
 B - Estrutura Curricular e Plano de Estudos
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Portaria n.º 117/2002 (2.ª série). - Por portaria de 10 de Janeiro de 2002 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de major, e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugados com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o seguinte militar:
 
-CAP CAP CAV (REF) 06136965, João Cabezas Pereira.
+CAP CAP CAV (REF) [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a correcção da antiguidade, conforme se indica:
 
@@ -109,7 +111,7 @@ Capitão, com a antiguidade de 3 de Dezembro de 1970;
 
 Major, com a antiguidade de 30 de Junho de 1982.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do então major de cavalaria 07699163, António Pinto Duarte Pereira, e à direita do major de cavalaria 31090458, Fernando Gil Figueiredo Barros.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do então major de cavalaria [número], [nome], e à direita do major de cavalaria [número], [nome].
 
 Considerando a antiguidade no posto de major (30 de Junho de 1982), a data desde quanto foi desligado da efectividade do serviço, pela passagem à situação de reserva (19 de Maio de 1986), e a data desde quando transitou para a situação de reforma (31 de Dezembro de 1993), tem direito à remuneração pelo seu posto no 2.º escalão, índice 345, nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro. Os efeitos financeiros da presente correcção produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

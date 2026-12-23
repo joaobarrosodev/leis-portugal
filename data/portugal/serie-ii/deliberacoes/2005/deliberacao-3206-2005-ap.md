@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Deliberação n.º 3206/2005 - AP. - Por deliberação do conselho de administra
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Francisco Marques Vilela, auxiliar de apoio e vigilância - início a 1 de Junho de 2005.
+[nome], auxiliar de apoio e vigilância - início a 1 de Junho de 2005.
 
 Centro de Saúde de Bragança:
 
-Maria do Amparo Branco Silva, auxiliar de apoio e vigilância - início a 1 de Junho de 2005.
+[nome], auxiliar de apoio e vigilância - início a 1 de Junho de 2005.
 
-Maria de Fátima Pereira Santos Afonso, auxiliar de apoio e vigilância - início a 1 de Junho de 2005.
+[nome], auxiliar de apoio e vigilância - início a 1 de Junho de 2005.
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Maria Dolorosa Ribeiro Araújo, auxiliar de apoio e vigilância - início a 1 de Junho de 2005.
+[nome], auxiliar de apoio e vigilância - início a 1 de Junho de 2005.
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Cristina Paula Silva Martins, auxiliar de apoio e vigilância - início a 14 de Junho de 2005.
+[nome], auxiliar de apoio e vigilância - início a 14 de Junho de 2005.
 
-Maria Luísa Pinto Arrepia, auxiliar de apoio e vigilância - início a 14 de Junho de 2005.
+[nome], auxiliar de apoio e vigilância - início a 14 de Junho de 2005.
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Ana Maria Barroso, auxiliar de apoio e vigilância - início a 21 de Maio de 2005.
+[nome], auxiliar de apoio e vigilância - início a 21 de Maio de 2005.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

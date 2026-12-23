@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -373,7 +375,7 @@ QUADRO N.º 5
 |  | História e Civilização do Islão | HIHG | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
 |  | História Económica e Social do Mundo Contemporâneo | HIHG | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
 |  | História Económica e Social do Mundo Moderno | HIHG | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
-|  | Introdução ao Egípcio Hieroglífico | HIHG | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
+|  | Introdução ao [nome] | HIHG | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
 |  | Paleografia e Diplomática | HIHP | Semestral | 168 | 26 |  | 38 |  |  |  |  |  | 64 | 6 | a) |
 |  | Profetismos na Antiguidade | HIHG | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
 |  | História Religiosa do Ocidente Medieval (séculos V-XV) | HIHG | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |

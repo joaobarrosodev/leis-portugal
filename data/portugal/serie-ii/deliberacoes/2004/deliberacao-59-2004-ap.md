@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 59/2004 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 24 de Novembro de 2003:
 
-Raquel Varandas Pereira Gomes Dionmísio, técnica de 1.ª classe de análises clínicas e saúde pública - prorrogado o regime de horário acrescido de quarenta e duas horas semanais, pelo período de mais seis meses, com efeitos a partir de 1 de Dezembro de 2003.
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública - prorrogado o regime de horário acrescido de quarenta e duas horas semanais, pelo período de mais seis meses, com efeitos a partir de 1 de Dezembro de 2003.
 
 3 de Dezembro de 2003. - O Vogal do Conselho de Administração, Amândio Antunes.

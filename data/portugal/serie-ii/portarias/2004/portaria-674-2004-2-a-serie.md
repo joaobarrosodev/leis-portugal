@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,16 +96,16 @@ Portugal, como membro fundador da NATO, com uma importante posição estratégic
 
 Para atingir esse objectivo, foi necessário um trabalho aturado de persuasão no seio da NATO, bem como, a nível bilateral, junto de alguns dos aliados, onde naturalmente avultam os EUA.
 
-Portugal conseguiu, em condições negociais que exigiram experiência, inteligência e sentido do essencial, que a Aliança decidisse no sentido de que o novo Joint Headquarters Command ficasse sediado em Oeiras, que fosse mantido um comando de primeiro nível no território dos EUA, o Supreme Allied Command Transformation (SACT), e que simultaneamente se mantivesse em território nacional o Joint Analysis Lessons Learned Centre (JALLC). Portugal assegurou ainda uma ligação funcional do Combined Air Operations Centre (CAOC) nacional aos comandos aéreos da NATO, dentro da estrutura de forças.
+Portugal conseguiu, em condições negociais que exigiram experiência, inteligência e sentido do essencial, que a Aliança decidisse no sentido de que o novo Joint Headquarters Command ficasse sediado em Oeiras, que fosse mantido um comando de primeiro nível no território dos EUA, o Supreme Allied Command Transformation (SACT), e que simultaneamente se mantivesse em território nacional o Joint [nome] (JALLC). Portugal assegurou ainda uma ligação funcional do Combined Air Operations Centre (CAOC) nacional aos comandos aéreos da NATO, dentro da estrutura de forças.
 
 Ao conseguir atingir estes objectivos, em particular a manutenção no seu território de um comando de segundo nível, Portugal obteve um importante sucesso na sua política de segurança e defesa e da sua política externa.
 
-O tenente-general José Luís Pinto Ramalho, como director-geral de Política de Defesa Nacional, deu um importante contributo para o sucesso no alcançar deste objectivo nacional, pela forma como conduziu as acções de sensibilização através dos vários fora da NATO em que a sua Direcção-Geral está envolvida, bem como através de contactos bilaterais com parceiros aliados na NATO.
+O tenente-general [nome], como director-geral de Política de Defesa Nacional, deu um importante contributo para o sucesso no alcançar deste objectivo nacional, pela forma como conduziu as acções de sensibilização através dos vários fora da NATO em que a sua Direcção-Geral está envolvida, bem como através de contactos bilaterais com parceiros aliados na NATO.
 
 De destacar ainda o conselho competente e esclarecido com que ao longo das negociações apoiou o Ministro da Defesa Nacional, confirmando as elevadas qualidades pessoais e profissionais que lhe granjearam a admiração e respeito dos seus pares, quer no plano nacional, quer no plano internacional, designadamente no seio da NATO.
 
-Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o tenente-general José Luís Pinto Ramalho, pela forma exemplar como, enquanto director-geral de Política de Defesa Nacional, diligenciou, em toda a sua área de influência para que este importante objectivo nacional fosse alcançado, prestigiando desta forma a defesa nacional.
+Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o tenente-general [nome], pela forma exemplar como, enquanto director-geral de Política de Defesa Nacional, diligenciou, em toda a sua área de influência para que este importante objectivo nacional fosse alcançado, prestigiando desta forma a defesa nacional.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e da alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o tenente-general José Luís Pinto Ramalho.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e da alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o tenente-general [nome].
 
 28 de Maio de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

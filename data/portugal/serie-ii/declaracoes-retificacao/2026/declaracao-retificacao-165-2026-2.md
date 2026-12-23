@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Por ter saído com inexatidão, torna-se pública a retificação do aviso em ep
 
 Onde se lê:
 
-«[...] trabalhadora Susana Cristina Elias Silvério Duarte, na categoria e carreira de Técnica Superior, 1.ª posição, nível 16 [...]»
+«[...] trabalhadora [nome], na categoria e carreira de Técnica Superior, 1.ª posição, nível 16 [...]»
 
 deve ler-se:
 
-«[...] trabalhadora Susana Cristina Elias Silvério Duarte, na categoria e carreira de Técnica Superior, entre 3.ª e 4.ª posição e entre nível 26 e 30 [...]»
+«[...] trabalhadora [nome], na categoria e carreira de Técnica Superior, entre 3.ª e 4.ª posição e entre nível 26 e 30 [...]»
 
 23 de dezembro de 2025. - O Presidente da Câmara, Paulo Jorge Catalino de Almeida Ferraz.
 

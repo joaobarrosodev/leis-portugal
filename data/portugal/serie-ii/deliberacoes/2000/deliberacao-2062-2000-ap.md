@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 2062/2000 - AP. - Por deliberação de 29 de Setembro de 2000
 
 Autorizada a passagem ao regime de horário acrescido, com efeitos a partir de 31 de Outubro de 2000 e até 31 de Outubro de 2001, ao pessoal de enfermagem abaixo indicado:
 
-Luís Miguel Ribeiro Ferreira.
+[nome].
 
-Maria José Alves.
+[nome].
 
 7 de Novembro de 2000. - O Administrador-Delegado, Manuel Andrade.

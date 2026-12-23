@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9025-1923-317358
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9025-1923-317358
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/16700/08420842.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:17:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 02ac132eddb153e19e261b6e7ee6ebce954989cd1de1796ee3b4b05a75674bc9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:17:23Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9025
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/16700/08420842.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/16700/08420842.pdf)
+
+Com fundamento no n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, sob proposta do Ministro da Guerra e tendo ouvido o Conselho de Ministros: hei por bem decretar que, dentro do capítulo 1.º do orçamento do Ministério da Guerra para o ano económico de 1922-1928, se efectuem as transferências constantes do mapa junto ao presente decreto é que dele faz parte integrante, destinadas a reforçar o artigo 11.º do capitulo 1.º do referido orçamento. .
+
+sto decreto será registado na Direcção Geral da, , Contabilidade Pública e publicado em seguida no Diário do Govêrno. .
+
+. O Presidente do Ministério e Ministro do Interior 6 os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Governo da Repúhlica, 30 de Julho de 1923. — AntTóxIO Josk DE ÁL-MFEIDA— António Maria da Silva— Antônio Abranches Ferrão — Vitorino Máximo de Carvalho Guimardes — Domingos Leite Pereira — João Teixeira de Queiroz Vas Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Abdel Fontoura da Costa.
+
+Mapa das transferências a que se refere o decreto desta data e que dêle faz parte Integrante
+
+| Capítulos Saldos das autorizações Importâncias
+
+<< ——— eme temem
+
+2.º | 20.º | Recrutamento e revistas de inspecção. . | 20000400 1.º | 21.º | Oficiais em disponibilidade. ...... 25000800 1.º | 28.º | Ajudas de custo.e bagageiras . .... 200.000$00
+
+Soma +... cc... 245.000$00-
+
+Transferências efectuadas E 8 Importâncias Fundo de tratamento hospitalar . . . .| 1º) 11.0 20.000$00 Idem, idem, idem. .......... 1.º | 11.º 25.000$00 Idem, idem, idem . ..... cc... 1.º | 11.º | 200.000$00
+
+Soma .. cc... 245.000$00 Paços do Govêrno da República, 30 de Julho de 1923.— O Ministro interino da Guerra, Antônio Maria da Silva.

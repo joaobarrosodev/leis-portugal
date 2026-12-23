@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Edital n.º 566/2005 (2.ª série)
 
-Edital n.º 566/2005 (2.ª série). - Considerando o disposto no artigo 22.º, n.º 4, do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e nos artigos 35.º a 37.º do Código do Procedimento Administrativo, delego, com a faculdade de subdelegação, no presidente do conselho directivo do Instituto Superior de Engenharia, engenheiro Vítor Manuel Correia da Silva Santos, a presidência do júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto do Instituto Superior de Engenharia na área científica de Engenharia Electrotécnica, grupo de disciplinas de Sistemas de Energia, aberto pelo edital n.º 1818/2004, publicado no Diário da República, 2.ª série, n.º 248, de 21 de Outubro de 2004.
+Edital n.º 566/2005 (2.ª série). - Considerando o disposto no artigo 22.º, n.º 4, do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e nos artigos 35.º a 37.º do Código do Procedimento Administrativo, delego, com a faculdade de subdelegação, no presidente do conselho directivo do Instituto Superior de Engenharia, engenheiro [nome], a presidência do júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto do Instituto Superior de Engenharia na área científica de Engenharia Electrotécnica, grupo de disciplinas de Sistemas de Energia, aberto pelo edital n.º 1818/2004, publicado no Diário da República, 2.ª série, n.º 248, de 21 de Outubro de 2004.
 
 27 de Abril de 2005. - O Presidente, Luís J. S. Soares.

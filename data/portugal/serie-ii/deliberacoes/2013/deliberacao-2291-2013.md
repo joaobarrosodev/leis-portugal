@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1016553:por
 title: Deliberação n.º 2291/2013
 short_title: null
-summary: Horário de trabalho em regime de tempo parcial - 35 horas semanais - da assistente hospitalar Ana Cristina Mariano
-  Martins
+summary: Horário de trabalho em regime de tempo parcial - 35 horas semanais - da assistente hospitalar [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Centro Hospitalar de 20/11/2013:
 
-Ana Cristina Mariano Martins, Assistente Hospitalar em Regime de Contrato Funções Públicas deste Centro Hospitalar - autorizada a prestação de trabalho em regime de tempo parcial, 35 h semanais por um período de 2 anos, nos termos dos artigos 55 e 57 da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073) de 12/02.
+[nome], Assistente Hospitalar em Regime de Contrato Funções Públicas deste Centro Hospitalar - autorizada a prestação de trabalho em regime de tempo parcial, 35 h semanais por um período de 2 anos, nos termos dos artigos 55 e 57 da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073) de 12/02.
 
 26 de novembro de 2013. - A Diretora do Serviço Jurídico e de Gestão de Recursos Humanos, Lídia Regala.
 

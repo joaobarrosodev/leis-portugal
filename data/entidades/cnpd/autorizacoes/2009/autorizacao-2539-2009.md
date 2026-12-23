@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17034
 title: Autorização da CNPD n.º 2539/2009
 short_title: null
-summary: ALEXANDRE ANIBAL PIMENTA MORAIS SARMENTO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALEXANDRE ANIBAL PIMENTA MORAIS SARMENTO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 4421/07
 AUTORIZAÇÃO N°Z53g 12009
-I - o Pedido 1. Alexandre Aníbal Pimenta Morais Sarmento veio notificar o tratamento de videovigilância a realizar nas instalações. (Centro de Formação - Urbanização
+[nome] veio notificar o tratamento de videovigilância a realizar nas instalações. (Centro de Formação - Urbanização
 Chave, 19ª - 1° Dir. Frente - Aveiro)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 11 câmaras na zona de atendimento, salas de formação e porta de entrada.
@@ -131,7 +131,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III- Conclusões:
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.º n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Alexandre Aníbal Pimenta Morais Sarmento.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1664/2011
 
-Por ter saído com inexactidão o edital n.º 784/2011, publicado no Diário da República, 2.ª série, n.º 154, de 11 de Agosto de 2011, relativo à abertura do concurso de recrutamento de um professor catedrático para o Departamento de Estatística e Investigação Operacional da Faculdade de Ciências, da Universidade de Lisboa, rectifica-se que onde se lê «Doutor José Manuel Vasconcelos Valério de Carvalho, Professor Catedrático da Escola de Engenharia da Universidade de Lisboa.» deve ler-se «Doutor José Manuel Vasconcelos Valério de Carvalho, professor catedrático da Escola de Engenharia da Universidade do Minho.».
+Por ter saído com inexactidão o edital n.º 784/2011, publicado no Diário da República, 2.ª série, n.º 154, de 11 de Agosto de 2011, relativo à abertura do concurso de recrutamento de um professor catedrático para o Departamento de Estatística e Investigação Operacional da Faculdade de Ciências, da Universidade de Lisboa, rectifica-se que onde se lê «Doutor [nome], Professor Catedrático da Escola de Engenharia da Universidade de Lisboa.» deve ler-se «Doutor [nome], professor catedrático da Escola de Engenharia da Universidade do Minho.».
 
 24 de Outubro de 2011. - O Reitor, António Sampaio da Nóvoa.
 

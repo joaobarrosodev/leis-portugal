@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,19 +172,19 @@ CF=((AC)+(E))/2
 
 12 - O júri do concurso terá a seguinte composição:
 
-Presidente - Firmino Cataluna Filipe, professor-adjunto da Escola Superior de Enfermagem de Bissaya Barreto.
+Presidente - [nome], professor-adjunto da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais efectivos:
 
-Maria do Carmo Martins Fernandes, professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Maria da Conceição Saraiva da Silva Costa Bento, professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais suplentes:
 
-Rosalina Figueira S. Delgado, professora-adjunta da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Dr. [nome].
 
-Emília de Carvalho Coutinho, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
 13 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal se considerar necessário.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,37 +95,37 @@ Na alínea e) do n.º 1, onde se lê:
 
 «e) Com efeitos a 17 de setembro de 2025:
 
-Duarte de Agorreta de Alpuim Gagliardini Graça
+[nome]
 
-Pedro Miguel Teixeira de Sousa Marcelo Curto Joana Franco Nogueira Calçada Estrela
+[nome]
 
-Tiago Landeiro Leitão Santos Marques Duarte Maria Salgado da Cruz Bucho
+[nome]
 
-Graça Maria Araújo Fonseca
+[nome]
 
-João Daniel Correia Camilo
+[nome]
 
-Duarte Nuno Gonçalves Jorge Pinto da Rocha»
+[nome]»
 
 deve ler-se:
 
 «e) Com efeitos a 17 de setembro de 2025:
 
-Duarte de Agorreta de Alpuim Gagliardini Graça
+[nome]
 
-Pedro Miguel Teixeira de Sousa Marcelo Curto
+[nome]
 
-Joana Franco Nogueira Calçada Estrela
+[nome]
 
-Tiago Landeiro Leitão Santos Marques
+[nome]
 
-Duarte Maria Salgado da Cruz Bucho
+[nome]
 
-Graça Maria Araújo Fonseca
+[nome]
 
-João Daniel Correia Camilo
+[nome]
 
-Duarte Nuno Gonçalves Jorge Pinto da Rocha»
+[nome]»
 
 13 de outubro de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, SA, Bruno Pereira.
 

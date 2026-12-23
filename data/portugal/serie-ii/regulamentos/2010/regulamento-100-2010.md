@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ b) Às organizações responsáveis pela elaboração desses procedimentos, nos 
 
 Para efeitos do presente diploma entende-se por:
 
-a) «AIP (Aeronautical Information Publication)» a publicação de informação aeronáutica;
+a) «AIP ([nome])» a publicação de informação aeronáutica;
 
 b) «Circling» a fase visual de uma aproximação por instrumentos para conduzir a aeronave à posição de aterragem numa pista situada num local não adequado para aproximação directa;
 
@@ -166,7 +168,7 @@ h) «INAC, I. P.» o Instituto Nacional de Aviação Civil, I. P.;
 
 i) «OACI» a Organização da Aviação Civil Internacional;
 
-j) «OCA/H (Obstacle Clearance Altitude/Height)» a altitude/altura livre de obstáculos;
+j) «OCA/H ([nome]/Height)» a altitude/altura livre de obstáculos;
 
 l) «MDA/H (Minimum Descent Altitude/Height)» a altitude/altura mínima de descida;
 
@@ -502,7 +504,7 @@ As responsabilidades das organizações a que se referem as alíneas b) a d) do 
 
 A informação técnica aplicável à elaboração dos procedimentos de voo por instrumentos pode ser obtida na seguinte documentação:
 
-a) ICAO Annex 4 - Aeronautical Charts;
+a) ICAO Annex 4 - [nome];
 
 b) ICAO Annex 14 - Aerodrome Design and Operations - Volume I;
 
@@ -532,13 +534,13 @@ o) ICAO Doc 9674 - World Geodetic System - 1984 (WGS-84) Manual;
 
 p) ICAO Doc 9613 - Performance-based Navigation (PBN) Manual;
 
-q) ICAO Doc 9905 - Required Navigation Performance Authorization Required Procedure Design Manual;
+q) ICAO Doc 9905 - [nome];
 
-r) ICAO Doc 9906 - The Quality Assurance Manual for Flight Procedure, Volume 1 - Flight Procedure Design Quality Assurance System (advance edition);
+r) ICAO Doc 9906 - The Quality Assurance Manual for Flight [nome], Volume 1 - Flight Procedure Design Quality Assurance System (advance edition);
 
-s) ICAO Doc 9906 - The Quality Assurance Manual for Flight Procedure, Volume 2 - Flight Procedure Designer Training (advance edition);
+s) ICAO Doc 9906 - The Quality Assurance Manual for Flight [nome], Volume 2 - Flight Procedure Designer Training (advance edition);
 
-t) ICAO Doc 9906 - The Quality Assurance Manual for Flight Procedure, Volume 3 - Flight Procedure Design Software Validation (advance edition);
+t) ICAO Doc 9906 - The Quality Assurance Manual for Flight [nome], Volume 3 - Flight Procedure Design Software Validation (advance edition);
 
 u) ICAO EUR Doc 13 - European Guidance Material on Aerodrome Operations Under Limited Visibility Conditions;
 

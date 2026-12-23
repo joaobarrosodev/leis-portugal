@@ -40,7 +40,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -281,7 +283,7 @@ c) Peças desenhadas do projeto de arquitetura, com diferenciação das fraçõe
 
 1 - A implantação de qualquer operação urbanística será efetuada sobre levantamento topográfico georreferenciado, com a marcação da envolvente numa faixa de 40 metros além do limite da propriedade, incluindo edificações ou elementos notáveis existentes. Podem ficar dispensadas desta exigência as operações urbanísticas localizadas em zonas urbanas consolidadas, para as quais se ache bastante a cartografia municipal exigida.
 
-2 - A georreferenciação deverá ser feita com base no sistema de coordenadas DATUM 73 Hayford Gauss (fase transitória) e no PT-TM06 ETRS 89 sempre em formato vetorial, DWG/DXF versão 2000/2004, em suporte CD/DVD.
+2 - A georreferenciação deverá ser feita com base no sistema de coordenadas DATUM 73 [nome] (fase transitória) e no PT-TM06 ETRS 89 sempre em formato vetorial, DWG/DXF versão 2000/2004, em suporte CD/DVD.
 
 3 - O limite da parcela de terreno sobre a qual incide a operação urbanística, terá de ser representado sob a forma de polígono fechado e identificado como um(a) layer/camada, devidamente diferenciado.
 

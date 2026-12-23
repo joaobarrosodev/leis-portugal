@@ -4,9 +4,8 @@ id: pt:dre:3188683:por
 title: Declaração de Rectificação n.º 1912/2009
 short_title: null
 summary: Rectifica o despacho n.º 16754/2009, de 22 de Julho, que delega nos vogais da Comissão Nacional para as Comemorações
-  do Centenário da República, Dr. João José de Sousa Bonifácio Serra e Prof.ª Doutora Maria Fernanda Fernandes Garcia Rollo,
-  várias competências, sem faculdade de subdelegação, publicado no Diário da República, 2.ª série, n.º 140, de 22 Julho de
-  2009
+  do Centenário da República, Dr. [nome].ª Doutora [nome], várias competências, sem faculdade de subdelegação, publicado no
+  Diário da República, 2.ª série, n.º 140, de 22 Julho de 2009
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

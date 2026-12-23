@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Torna-se público que a Assembleia Municipal de Resende aprovou, na sua sessão 
 
 Mais torna público que o Regulamento em apreço poderá ser consultado no site da Câmara Municipal em www.cm-resende.pt.
 
-5 julho de 2016. - O Presidente da Câmara, Dr. M. Garcez Trindade.
+5 julho de 2016. - O Presidente da Câmara, Dr. [nome].
 
 Regulamento de utilização do Centro de Cerâmica por artesãos e artistas
 

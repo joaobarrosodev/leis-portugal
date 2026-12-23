@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -444,19 +446,19 @@ EPS = entrevista profissional de selecção.
 
 23 - Composição do júri:
 
-Presidente do júri - Arqt.º António Luís Mirra dos Santos Charro, chefe da Divisão de Planeamento e Urbanismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Arqt.º [nome], chefe da Divisão de Planeamento e Urbanismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Eng.ª Francisco Ferreira Souto, chefe da Divisão de Obras Municipais.
+Eng.ª [nome], chefe da Divisão de Obras Municipais.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de psicologia das organizações).
+Dr.ª [nome], técnica superior (área de psicologia das organizações).
 
-Arqt.ª Felicidade Perpetua Pinheiro Oliveira, técnica superior (área de arquitectura).
+Arqt.ª [nome], técnica superior (área de arquitectura).
 
 24 - Posicionamento remuneratório: nos termos do artigo 55.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e ainda conforme a [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de Dezembro, e o [Decreto Regulamentar n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2008-454506), de 31 de Julho, o posicionamento do trabalhador recrutado numa das posições remuneratórias da categoria é objecto de negociação com a entidade empregadora pública e terá lugar imediatamente após o termo do procedimento concursal.
 

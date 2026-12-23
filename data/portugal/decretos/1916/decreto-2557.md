@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2557-1916-270990
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2557-1916-270990
+  content_url: https://files.diariodarepublica.pt/1s/1916/08/15600/07700770.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:33:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3be03006c278e3d6448e8cdc5e0dedd779f2ad1f61b55fb286f53ca7b922211c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:33:45Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2557
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/15600/07700770.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/15600/07700770.pdf)
+
+Pelo regulamento aprovado par portaria provincial do Estado da Índia, n.º 245, de 18 de Junho de 1912, é permitido, nos leitos dos rios e canais do mesmo Estado, o cravamento de estacas destinadas ao serviço de pesca, mediante as condições expressas no mesmo diploma.
+
+Tal assunto erá anteriormente regulado pela portaria do comissário régio de 19 de Junho de 1896, e pelas de 20 de Dezembro de 1892 e 13 de Agosto de 1910, re- centemente modificadas pelo respectivo governador geral na citada portaria de 1912, com o voto do Conselho do Govêrno.
+
+Acontece, porêm, que essas concessões aproveitam em geral a uma classe pobre e carecida de protecção, como é a dos pescadores, sucedendo muitas vezes que, sendo quási impossível determinar o valor do espólio deixado por cada concessionário de estacadas, em vista das variadas condições de que depende o seu rendimento, aos herdeiros não é fácil obterem a competente habilitação.
+
+Por estas razões, propôs o governador geral, e julga o Govêrno de toda a justiça, que se tornem extensivas a semelhantes casos.as disposições do decreto n.º 115, de 8 de Setembro de 1913, pelo qual foram dispensados de habilitação judicial, mediante sumária formalidade, os herdeiros dos proprietários de embarcações de cabotagem de pequeno valor, de modo a favorecer uma classe destituida de meios, como aquela de que se trata, aliviando-a dos encargos à que actualmente está sujeita como uma forçada habilitação judicial.
+
+Como as circunstâncias expostas pelo governador geral do Estado da Índia inteiramente justificam esta medida, e usando da faculdade conferida ao Governo pelo artigo 87.º da Constituição Política da República Portuguesa, tendo ouvido o Conselho Colonial e o de Ministros, hei por bem decretar o seguinte:
+
+Artigo 1.º São aplicáveis aos herdeiros dos concessionários de estacadas nos rios e canais do Estado da Índia, qualquer que seja o seu valor, as disposições do decreto com fórça de lei n.º 115, de 3 de Setembro de 1913.
+
+Art. 2.º Fica revogada a legislação em contrário,
+
+O Ministro das Colónias assim o tenha entendido e faça executar, Paços do Govêrno da República, 5 de Agosto de 1916. — BerNaRDINO MAcHADO — Antônio José de Almeida.
+
+PRO.” - SURDOS

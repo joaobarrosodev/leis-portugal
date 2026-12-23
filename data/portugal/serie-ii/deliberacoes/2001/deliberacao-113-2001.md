@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 113/2001. - Por deliberação de 15 de Dezembro de 2000 do conselho directivo:
 
-António José Jesus Gonçalves, assistente administrativo do quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeado, precedendo concurso, definitivamente na categoria de assistente administrativo principal da carreira de assistente administrativo do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerado da categoria e do quadro de origem. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo do quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeado, precedendo concurso, definitivamente na categoria de assistente administrativo principal da carreira de assistente administrativo do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerado da categoria e do quadro de origem. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Dezembro de 2000. - O Presidente do Conselho Directivo, José Clemente Geraldes.

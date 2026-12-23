@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1061/2004 (2.ª série)
 
-Portaria n.º 1061/2004 (2.ª série). - Manda o Governo, pelos Ministros de Estado, da Defesa Nacional e dos Assuntos do Mar e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, exonerar o coronel de engenharia (00449374) Carlos Alberto da Costa Alves Pereira do cargo "AU RFR 002 - Staff Officer, Logistics" no Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, cargo para o qual foi nomeado pela portaria n.º 478/2000 (2.ª série), de 20 de Março, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 79, de 3 de Abril de 2000.
+Portaria n.º 1061/2004 (2.ª série). - Manda o Governo, pelos Ministros de Estado, da Defesa Nacional e dos Assuntos do Mar e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, exonerar o coronel de engenharia ([número]) [nome] do cargo "AU RFR 002 - Staff Officer, Logistics" no Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, cargo para o qual foi nomeado pela portaria n.º 478/2000 (2.ª série), de 20 de Março, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 79, de 3 de Abril de 2000.
 
 A presente portaria produz efeitos a partir de 1 de Agosto de 2004. (Isenta de visto do Tribunal de Contas.)
 

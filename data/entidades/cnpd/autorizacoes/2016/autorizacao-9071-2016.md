@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:95145
 title: Autorização da CNPD n.º 9071/2016
 short_title: null
-summary: Nuno Fernando Cortes Rodrigues — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Nuno Fernando Cortes Rodrigues'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 13611/ 2016
 AUTORIZAÇÃO N.º 9071/ 2016
-Nuno Fernando Cortes Rodrigues, proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação igual ou superior a 200 lugares, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação discoteca sudwest e lotação de 460 lugares, localiza-se no seguinte endereço estrada do canal 7645-241 Vila Nova de Milfontes
+[nome], proprietário de estabelecimento de restauração ou de bebidas que dispõe de espaço ou salas destinados a dança, ou onde habitualmente se dança, com lotação igual ou superior a 200 lugares, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação discoteca sudwest e lotação de 460 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 5 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de pagamento/ Áreas comuns/ Pistas de dança/
 Há visualização das imagens em tempo real.
@@ -95,11 +95,11 @@ Assim, a alínea a) do n.º 1 do artigo 4.º do Decreto-Lei n.º 135/2014, de 8 
 O tratamento em análise, com as limitações referidas, é adequado, pertinente e não excessivo face à finalidade declarada (cf. alínea b) do n.º1 do artigo 5.º da Lei 67/98, de 26 de outubro, alterada pela Lei n.º103/2015, de 24 de agosto - LPD) e à atividade desenvolvida.
 Deste modo, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto no n.º 2 do artigo 7.º, na alínea a) do n.º 1 do artigo 28.º e no n.º 1 do artigo 30.º da
 LPD nos seguintes termos:
-Responsável Nuno Fernando Cortes Rodrigues
+Responsável [nome]
 Finalidade Proteção de pessoas e bens.
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto: estrada do canal 7645-241 vila nova de milfontes
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das gravações
 As gravações só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as gravações efetuadas.

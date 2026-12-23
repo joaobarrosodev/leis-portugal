@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de Oficiais TPAA
 
 ALF GRAD TEN, o:
 
-TEN RHL-OFI 130477 B, Luísa Alexandra de Vasconcelos Agostinho Abreu, COFA
+TEN RHL-OFI [número] B, [nome], COFA
 
 ALF, o:
 
-1SAR SAS 083124 H, Orlando Manuel Duarte Pinheiro, AT1
+1SAR SAS [número] H, [nome], AT1
 
 Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2009.
 

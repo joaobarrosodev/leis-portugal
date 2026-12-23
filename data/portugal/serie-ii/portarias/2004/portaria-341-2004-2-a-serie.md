@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 # Portaria n.º 341/2004 (2.ª série)
 
-Portaria n.º 341/2004 (2.ª série). - Tendo sido celebrado, em 11 de Dezembro de 2003, o contrato de empreitada de concepção/construção das novas instalações da Polícia Judiciária, em Caxias, com a sociedade Teixeira Duarte - Engenharia e Construções, S. A., pelo valor de Euro 66 369 564,30, com o prazo de 30 meses, após realização de concurso limitado com negociação de concepção/construção das novas instalações para a Polícia Judiciária, em Caxias, ao abrigo do disposto no [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, e despacho de adjudicação da Ministra da Justiça de 31 de Outubro de 2003;
+Portaria n.º 341/2004 (2.ª série). - Tendo sido celebrado, em 11 de Dezembro de 2003, o contrato de empreitada de concepção/construção das novas instalações da Polícia Judiciária, em Caxias, com a sociedade [nome] - Engenharia e Construções, S. A., pelo valor de Euro 66 369 564,30, com o prazo de 30 meses, após realização de concurso limitado com negociação de concepção/construção das novas instalações para a Polícia Judiciária, em Caxias, ao abrigo do disposto no [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, e despacho de adjudicação da Ministra da Justiça de 31 de Outubro de 2003;
 
 Sendo o encargo correspondente suportado nos anos económicos de 2004 a 2007 por verbas do PIDDAC, no projecto "Construção das instalações da Directoria Nacional da PJ", conforme o mapa XV publicado em anexo à [Lei n.º 107-B/2003](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), de 31 de Dezembro:
 

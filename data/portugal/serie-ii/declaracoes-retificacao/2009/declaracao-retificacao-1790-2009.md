@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1790/2009
 
-Por ter sido publicado com inexactidão o [Aviso n.º 12189/2009](https://diariodarepublica.pt/dr/detalhe/aviso/12189-2009-2512387), de 10.07.2009, onde se lê: "Pela Directora, o Chefe de Área de Balística, António Barbosa", deve ler-se: "Pela Directora, o Chefe de Área, António Barbosa".
+Por ter sido publicado com inexactidão o [Aviso n.º 12189/2009](https://diariodarepublica.pt/dr/detalhe/aviso/12189-2009-2512387), de 10.07.2009, onde se lê: "Pela Directora, o Chefe de Área de Balística, [nome]", deve ler-se: "Pela Directora, o Chefe de Área, [nome]".
 
 10 de Julho de 2009. - Pela Directora de Unidade, o Chefe de Área, António Barbosa.
 

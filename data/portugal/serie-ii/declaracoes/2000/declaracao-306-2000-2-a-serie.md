@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -336,7 +338,7 @@ AP1 - plano de pormenor da zona envolvente do troço da circulação entre a Pra
 
 AP2 - plano de pormenor da zona envolvente da circunvalação da 1.ª circular sul (Jugueiros) e da zona do novo hospital;
 
-AP3 - plano de pormenor de zona definida pelas Ruas de José Branquinho e de César Anjo e circunvalação;
+AP3 - plano de pormenor de zona definida pelas Ruas de [nome] e circunvalação;
 
 AP4 - plano de pormenor da zona sul da Quinta do Cerrado;
 
@@ -358,7 +360,7 @@ AP12 - plano de pormenor da zona norte do Instituto Politécnico de Viseu;
 
 AP13 - alteração ao PGU de Viseu - área sul da Avenida do Capitão Homem Ribeiro;
 
-AP14 - Alteração pontual ao PGU de Viseu (loteamento da Quinta de Santa Eugénia, requerido por Luís Filipe Almeida e Nélson Almeida);
+AP14 - Alteração pontual ao PGU de Viseu (loteamento da Quinta de Santa Eugénia, requerido por [nome]);
 
 AP15 - alteração ao PGU de Viseu - aumento de um piso da cércea do edifício sito naquela cidade, no Largo de Luís de Camões;
 

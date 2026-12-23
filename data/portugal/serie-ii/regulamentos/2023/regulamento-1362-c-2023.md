@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -171,7 +173,7 @@ Contudo, a aplicação da metodologia, sucintamente, acima explanada era defens�
 
 Neste contexto, é agora definido no Anexo V, uma metodologia distinta da inicialmente adotada, que fixa novas regras relativas à titularidade das receitas tarifárias e às compensações financeiras devidas aos Operadores de serviço público de transporte regular de passageiros da área metropolitana de Lisboa, pelo cumprimento das OSP tarifárias inerentes ao sistema tarifário metropolitano, pela disponibilização dos passes Navegante a preços acessíveis.
 
-Na nova metodologia de compensação persiste um limite ao valor a compensar ao sistema - Valor Máximo de Compensação Anual - que passou a ser determinado tendo em conta os reais impactos verificados pelas OSP Tarifárias introduzidas com a aprovação do Regulamento.
+Na nova metodologia de compensação persiste um limite ao valor a compensar ao sistema - Valor [nome] - que passou a ser determinado tendo em conta os reais impactos verificados pelas OSP Tarifárias introduzidas com a aprovação do Regulamento.
 
 Na nova metodologia que agora se aprova, passa a existir um valor de compensação por passe Navegante vendido até que seja atingido o número máximo de passes a compensar anualmente.
 
@@ -375,11 +377,11 @@ iii) No operador Barraqueiro Transportes:
 
 A integração dos percursos exclusivamente no interior da área metropolitana de Lisboa das carreiras inter-regionais partilhadas com a CIM Oeste, fica sujeita ao entendimento com os operadores e respetiva CIM:
 
-204 Ericeira (Escola EB23) - Torres Vedras (Term. Expo Torres), entre Ericeira e Casais da Areia (cruz. EN247)
+204 Ericeira (Escola EB23) - Torres Vedras (Term. Expo Torres), entre [nome] (cruz. EN247)
 
-221 Mafra (P.Desportivo) - Torres Vedras (Term. Expo Torres), entre Mafra ou Encarnação e Casal do Rodo (cruz. Azenhas Tanoeiros)
+221 Mafra (P.Desportivo) - Torres Vedras (Term. Expo Torres), entre Mafra ou [nome] (cruz. Azenhas Tanoeiros)
 
-241 Cambelas - Freiria entre Casais Areia (R Principal ou R Principal x R Paz) a Cambaia (R Principal 55)
+241 Cambelas - Freiria entre [nome] (R Principal ou R Principal x R Paz) a Cambaia (R Principal 55)
 
 242 Freiria (Escola EB 23) - Gentias, entre Cambaia (cruz. R. Moinho) e Casal do Rodo (cruz. Azenhas Tanoeiros)
 
@@ -391,7 +393,7 @@ A integração dos percursos exclusivamente no interior da área metropolitana d
 
 5 Alenquer - Vila Franca de Xira (por Barrada e Z. ind.) entre Ponte Couraça e Vila Franca de Xira
 
-15 Alenquer - Vila Franca de Xira por Sant.Carnota, entre Quintas (Lgo José Guedes Júnior EM1236) e Vila Franca de Xira
+15 Alenquer - Vila Franca de Xira por Sant.Carnota, entre Quintas ([nome] EM1236) e Vila Franca de Xira
 
 21 Alenquer - Lisboa (CG) por Carregado, entre Ponte Couraça e Lisboa
 
@@ -413,21 +415,21 @@ A integração dos percursos exclusivamente no interior da área metropolitana d
 
 87 Lisboa e Sobral Monte Agraço (p/A8) entre Lisboa e Enxara Cavaleiros (nó A8 EN9-2)
 
-97 Arruda Vinhos e Lisboa (CG) p/Póvoa Santa Iria, entre Alverca (Urb. Malvarosa EN116) e Lisboa
+97 [nome] (CG) p/Póvoa Santa Iria, entre Alverca (Urb. Malvarosa EN116) e Lisboa
 
-701 Lisboa - Torres Vedras (via A8 V. Pinheiro), entre Lisboa e Quinta Muchareira (EN8)
+701 Lisboa - Torres Vedras (via A8 [nome]), entre Lisboa e Quinta Muchareira (EN8)
 
-702 Lisboa - Póvoa Penafirme, entre Lisboa, Livramento ou Venda do Pinheiro e Quinta da Muchareira (EN8)
+702 Lisboa - [nome], entre Lisboa, Livramento ou Venda do Pinheiro e Quinta da Muchareira (EN8)
 
 720 Lisboa - Torres Vedras (P/Runa) entre Sapataria (Casais Cruz. Molhados N374) ou Guia (cruz. Av.25 abril) e Venda Pinheiro
 
 727 Sendieira - Livramento, entre Livramento e Aboboreira
 
-750 entre Encarnação e Casais da Areia (cruz. Rua Principal)
+750 entre [nome] (cruz. Rua Principal)
 
-760 Bandalheira - Freiria (Esc.) (s/desvio Aboboreira Asseiceira), entre Livramento e Asseiceira e entre Caneira Velha e Quinta Muchareira
+760 Bandalheira - Freiria (Esc.) (s/desvio Aboboreira Asseiceira), entre Livramento e Asseiceira e entre [nome]
 
-761 entre Caneira Velha e Quinta Muchareira
+761 entre [nome]
 
 iv) Nos Contratos Carris Metropolitana, todos os serviços, exceto:
 
@@ -441,7 +443,7 @@ Nas seguintes linhas inter-regionais onde os passes metropolitanos só serão ac
 
 2908 de Cambelas a Casais da Areia (R Principal ou R Principal x R Paz)
 
-2914, de Soltaria (R S Nuno x R Arneiro) a S Pedro da Cadeira
+2914, de Soltaria (R S Nuno x R Arneiro) a S [nome]
 
 2921, de Vale da Serra a Arruda dos Vinhos
 
@@ -455,13 +457,13 @@ A totalidade das linhas:4001, 4002 e 4502
 
 O percurso no interior ou na fronteira do município e Alcochete das linhas:
 
-4501 entre Alcochete e Samouco (R Constituição ou R Dr. Manuel Cruz Jr 15)
+4501 entre Alcochete e Samouco (R Constituição ou R Dr. [nome] 15)
 
 4504 entre Passil e Fonte da Senhora
 
 4510 entre Alcochete Freeport e Av. Corvo Marinho (S.Francisco)
 
-4511 entre Alcochete Freeport e Samouco (R Constituição ou R Dr. Manuel Cruz Jr 15)
+4511 entre Alcochete Freeport e Samouco (R Constituição ou R Dr. [nome] 15)
 
 4512 entre Alcochete Freeport e São Francisco (Av. Corvo Marinho)
 
@@ -471,9 +473,9 @@ O percurso no interior ou na fronteira do município e Alcochete das linhas:
 
 4515 entre EN4 Viv. Maricato e EN4 Academia Sporting
 
-4600 entre Alcochete/Samouco (R Constituição ou R Dr. Manuel Cruz Jr 15)
+4600 entre Alcochete/Samouco (R Constituição ou R Dr. [nome] 15)
 
-4703 entre Alcochete (rot. Entroncamento ou p. combustível) e Samouco (R Constituição ou R Dr. Manuel Cruz Jr 15)
+4703 entre Alcochete (rot. Entroncamento ou p. combustível) e Samouco (R Constituição ou R Dr. [nome] 15)
 
 4704 entre EM 502 (R Círio Aldegalega e Alcochete (rot. Entronc.ou p. comb.).
 
@@ -503,7 +505,7 @@ O percurso no interior ou na fronteira do Município de Almada:
 
 3506 de Cacilhas a Miratejo (R Eça Queiroz 6 - Cooperativa)
 
-3507 de Cacilhas a Marisol (Av. Fonte da Telha 41A)
+3507 de Cacilhas a Marisol (Av. [morada])
 
 3508 de Cacilhas a Laranjeiro (Av. 23 julho TST)
 
@@ -513,43 +515,43 @@ O percurso no interior ou na fronteira do Município de Almada:
 
 3511 de Cacilhas a Corroios (R Cidade de Luanda) e de Vale Figueira (EN10 km 1700 ou Quinta Porfírios) a Pilotos (Escola básica)
 
-3512 de Cacilhas (terminal) a Miratejo (R Eça Queiroz 6 cooperativa) ou Laranjeiro (R Bento Jesus Caraça 55) e de Vale Milhaços (R Quinta Cima 78 rotundas) a Pinheirinho (R Cid.Miranda Douro 79)
+3512 de Cacilhas (terminal) a Miratejo (R Eça Queiroz 6 cooperativa) ou Laranjeiro (R [nome] 55) e de Vale Milhaços (R Quinta Cima 78 rotundas) a Pinheirinho (R Cid.Miranda Douro 79)
 
 3513 de Cacilhas a Corroios (R Cidade de Luanda 86)
 
 3514 de Cacilhas a Laranjeiro (Av. 23 julho)
 
-3515 de Pilotos (R Nuno Tristão escola) a Vale Figueira (EN10 Qta. Porfírios)
+3515 de Pilotos (R [nome] escola) a Vale Figueira (EN10 Qta. Porfírios)
 
-3516 de Charneca Caparica (Estr Bela Vista 179 x Quinta Nova) a Corroios (EN10 túnel - Quinta Chiado)
+3516 de [nome] ([nome] Bela Vista 179 x Quinta Nova) a Corroios (EN10 túnel - Quinta Chiado)
 
-3517 de Chegadinho (Bº Bento Gonçalves - R Almada Negreiro 4-Escola) a Corroios (R Cid. Luanda 86)
+3517 de Chegadinho (Bº [nome] - R Almada Negreiro 4-Escola) a Corroios (R Cid. Luanda 86)
 
-3518 de Vale Figueira (R António Araújo Escola Daniel Sampaio) a Vale Figueira (R Catarina Eufémia 5)
+3518 de Vale Figueira (R [nome]) a Vale Figueira (R [nome] 5)
 
 3519 de Costa Caparica (term. a Vale Figueira (EN10 Qta. Porfírios)
 
 3520 de Costa Caparica (term.) a Miratejo (R Eça Queiroz 6 - Cooperativa)
 
-3521 de Fonte da Telha a Verdizela (Av. Pinhal Aroeira 92)
+3521 de Fonte da Telha a Verdizela (Av. [morada])
 
-3522 de Fonte da Telha (praia) a Verdizela (Av. Pinhal Aroeira 92)
+3522 de Fonte da Telha (praia) a Verdizela (Av. [morada])
 
-3523 de Fonte da Telha (praia) a Verdizela (Av. Pinhal Aroeira 92)
+3523 de Fonte da Telha (praia) a Verdizela (Av. [morada])
 
-3524 de Fonte da Telha (praia) a Marisol (Av. Fonte Telha 41A)
+3524 de Fonte da Telha (praia) a Marisol (Av. [morada])
 
 3525 de Pragal (Hospital) a Corroios (R Cidade de Luanda 86)
 
-3526 de Laranjeiro (R D Duarte 14A Mesquita) a Miratejo (R Eça Queiroz 6 coop.) e de Quintinhas (R Quinta Cima x R 1.º Maio) a Pinheirinho (R Cid Miranda Douro 79)
+3526 de Laranjeiro (R D Duarte 14A Mesquita) a Miratejo (R Eça Queiroz 6 coop.) e de Quintinhas (R Quinta Cima x R 1.º Maio) a Pinheirinho (R [nome] 79)
 
 3527 de Monte Caparica (FCT rotunda) a Vale Figueira (EN10 Quinta Porfírios)
 
 3528 de Monte Caparica (FCT rotunda) a Vale Figueira (EN10 Quinta Porfírios)
 
-3535 de Cacilhas (Lgo. Alfredo Dinis Alex term.) a Laranjeiro (Av. 23 julho TST)
+3535 de Cacilhas (Lgo. [nome] term.) a Laranjeiro (Av. 23 julho TST)
 
-3536 de Cacilhas (Lgo. Alfredo Dinis Alex term.) a Laranjeiro (Av. 23 julho TST)
+3536 de Cacilhas (Lgo. [nome] term.) a Laranjeiro (Av. 23 julho TST)
 
 3601 de Monte da Caparica (x IC32 R Areeiro) a Cova da Piedade
 
@@ -557,9 +559,9 @@ O percurso no interior ou na fronteira do Município de Almada:
 
 3610 de Cacilhas a Laranjeiro (Av. 23 julho TST)
 
-3702 de Almada (R Rainha D Leonor Parque Urbano) a Pragal (Portagem)
+3702 de Almada (R Rainha D [nome] Urbano) a Pragal (Portagem)
 
-3703 de Almada (R Rainha D Leonor Parque Urbano) a Pragal (Portagem)
+3703 de Almada (R Rainha D [nome] Urbano) a Pragal (Portagem)
 
 3704 de Charneca da Caparica a Pragal (Portagem)
 
@@ -577,9 +579,9 @@ O percurso no interior ou na fronteira do Município de Almada:
 
 3715 de Corroios (R Cidade de Luanda 86) a Pragal (Portagem)
 
-3716 de Marisol (Av. Fonte da Telha 41 A) Pragal (Portagem)
+3716 de Marisol (Av. [morada] A) Pragal (Portagem)
 
-3717 de Laranjeiro (R Bento Jesus Caraça 55) ou Miratejo (R Eça Queiroz - Cooperativa) a Pragal (Portagem)
+3717 de Laranjeiro (R [nome] 55) ou Miratejo (R Eça Queiroz - Cooperativa) a Pragal (Portagem)
 
 d) Passe municipal de Amadora:
 
@@ -601,7 +603,7 @@ No percurso no interior ou na fronteira do município da Amadora das seguintes c
 
 764 entre a Buraca e Damaia de Cima, não podendo validar na Buraca no sentido para Lisboa
 
-767 entre Portas de Benfica e Reboleira (metro), não podendo validar nas Portas de Benfica no sentido para Lisboa
+767 entre Portas de [nome] (metro), não podendo validar nas Portas de Benfica no sentido para Lisboa
 
 799 entre Buraca e Alfragide Norte), não podendo validar na Buraca no sentido para Lisboa
 
@@ -611,27 +613,27 @@ Toda a extensão das linhas: 1001, 1002, 1003, 1005, 1006, 1007, 1008, 1009, 101
 
 No percurso no interior ou na fronteira do município da Amadora das seguintes linhas:
 
-1502 entre Amadora (Estação Sul) e Estr Alfragide 17 na ida e Av. Marconi (x) Est Casal Canas na volta
+1502 entre Amadora (Estação Sul) e Estr Alfragide 17 na ida e Av. Marconi (x) [nome] na volta
 
 1503 entre Est Zambujal (Pq Estacionamento) e Bº Zambujal
 
 1504 entre Est Zambujal (Pq Estacionamento) e Bº Zambujal
 
-1507 entre Reboleira (Metro) e Est Alfragide (Cimpor) ou R. Carlos Pinto Coelho 55
+1507 entre [nome] (Metro) e Est Alfragide (Cimpor) ou R. Carlos Pinto Coelho 55
 
 1508 entre Amadora Este (Metro) e EN 250 (x) Casal Cambra ou EN 250 (ac Ca Cambra (x) R Berlim)
 
-1509 entre Amadora (Hospital) e R Castelhana 55 (x) R J Augusto Costa
+1509 entre Amadora (Hospital) e R Castelhana 55 (x) R J [nome]
 
-1510 entre Damaia de Baixo e Pça Angola ou R Gonçalves Ramos
+1510 entre Damaia de Baixo e Pça Angola ou R [nome]
 
-1515 entre Amadora Este (Metro) e Estr Carenque (x Estr Militar) e entre Carenque (x) Bica Costa e Est. Princ Caneças (x Hosta Costa) ou Est Carenque x Bº Alto Moinhos
+1515 entre Amadora Este (Metro) e [nome] (x Estr Militar) e entre [nome] (x) [nome]. Princ Caneças (x [nome]) ou Est Carenque x Bº Alto Moinhos
 
-1517 entre Reboleira (metro) e Av. Dinamarca (Saída C Cambra) na ida e Estr Caneças (x) Horta Costa na volta
+1517 entre [nome] (metro) e Av. Dinamarca (Saída C Cambra) na ida e Estr Caneças (x) [nome] na volta
 
-1518 entre Reboleira (metro) e Pça D. João I ou Amadora (B Janeiro)
+1518 entre [nome] (metro) e [nome] I ou Amadora (B Janeiro)
 
-1519 entre Est Carenque (x) Est Militar e Carenque (x) Bica Costa na ida, e entre R. Eng J Sousa Sant Marq (Ponte Rib) e Carenque (x) Bica Costa, na volta
+1519 entre Est Carenque (x) Est Militar e Carenque (x) [nome] na ida, e entre R. Eng J [nome] (Ponte Rib) e Carenque (x) [nome], na volta
 
 1601 entre Amadora Este (Metro) e Amadora (Lido Bº Janeiro ou Pç D João I)
 
@@ -639,13 +641,13 @@ No percurso no interior ou na fronteira do município da Amadora das seguintes l
 
 1703 entre Amadora (Est Norte) e Alfornelos (estação Metro)
 
-1704 entre Amadora (Hospital) ou Reboleira (estação) e Estr Zambujal (Pq Estacion.) ou Estr Almarjão (rot.) ou Av. D José Policarpo (Alegro Alfragide)
+1704 entre Amadora (Hospital) ou [nome] (estação) e Estr Zambujal (Pq Estacion.) ou [nome] (rot.) ou Av. D [nome] (Alegro Alfragide)
 
-1706 entre Caliça e Casal Mira (Centro Comercial)
+1706 entre [nome] (Centro Comercial)
 
-1707 entre R Elias Garcia (Portas Benfica) e Casal Mira (Centro Comercial ou escola)
+1707 entre R [nome] ([nome]) e [nome] (Centro Comercial ou escola)
 
-1708 entre Amadora (Est Norte) e Caliça e entre Alfornelos Metro e Casal da Mira
+1708 entre Amadora (Est Norte) e Caliça e entre [nome]
 
 1709 de C. Cambra (Av. Dinamarca) ou Est Princ. Caneças e R Liberdade 6
 
@@ -653,33 +655,33 @@ No percurso no interior ou na fronteira do município da Amadora das seguintes l
 
 1711 de C. Cambra (Av. Dinamarca) ou Est Princ. Caneças e R Liberdade 6
 
-1712 entre Av. DJosé Policarpo (C. Comercial) ou EN 117 (c.comercial) e Amadora
+1712 entre Av. DJosé [nome] (C. Comercial) ou EN 117 (c.comercial) e Amadora
 
 1713 entre Est Zambujal (Pq Estac.) e Amadora Este (Metro) ou Damaia
 
-1714 entre Av. D José Policarpo (C.Comercial) ou EN 117 (C.comercial e Amadora (est. sul)
+1714 entre Av. D [nome] (C.Comercial) ou EN 117 (C.comercial e Amadora (est. sul)
 
-1715 entre Canil Municipal Amadora e EN117 (Centro Comercial) ou Av. D José Policarpo (Centro Comercial)
+1715 entre Canil Municipal Amadora e EN117 (Centro Comercial) ou Av. D [nome] (Centro Comercial)
 
-1716 entre Praça D João I (Lido) e EN 117 (Centro Comercial) ou Av. D José Policarpo (Centro Comercial)
+1716 entre Praça D João I (Lido) e EN 117 (Centro Comercial) ou Av. D [nome] (Centro Comercial)
 
-1717 entre R Elias Garcia (Portas de Benfica) e Praça D João I (Lido)
+1717 entre R [nome] (Portas de Benfica) e Praça D João I (Lido)
 
-1718 entre Est Carenque (x) Estr Militar ou x Bº Alto Moinhos e Est Almarjão (Rtd Estr MT Cabreira) ou Est Zambujal (Pq Estacionamento)
+1718 entre Est Carenque (x) Estr Militar ou x Bº Alto [nome] (Rtd [nome]) ou Est Zambujal (Pq Estacionamento)
 
-1719 entre Est Carenque (x) Estr Militar ou x Bº Alto Moinhos e Est Almarjão (Rtd Estr MT Cabreira) ou Est Zambujal (Pq Estacionamento)
+1719 entre Est Carenque (x) Estr Militar ou x Bº Alto [nome] (Rtd [nome]) ou Est Zambujal (Pq Estacionamento)
 
-1721 entre Av. Dinamarca (saída C Cambra) ou Estr Prin Caneças (x) Horta Costa e Av. Lucas Pires (x Estr Central ou x Pç Casal Carpinteiro)
+1721 entre Av. Dinamarca (saída C Cambra) ou [nome] (x) [nome]. [nome] (x Estr Central ou x [nome])
 
-2601 entre R Damião Gois a Reboleira
+2601 entre R [nome] a Reboleira
 
-2605 de Casal Pelão (cruz Queluz) a Est. Águas Livres EN250 (ac. Casal Cambra
+2605 de [nome] (cruz Queluz) a Est. Águas Livres EN250 (ac. Casal Cambra
 
 2610 de Centro Comercial a Santo Eloy (Av. Lima Freitas Rotunda)
 
 2611 de Centro Comercial a Santo Eloy (Av. Lima Freitas Rotunda)
 
-2702 de C Cambra (av Dinamarca x R Amesterdão) ou Est Sto Eloy x Horta Costa a Sto Eloy (P. Combustível)
+2702 de C Cambra (av Dinamarca x R Amesterdão) ou [nome] x [nome] a [nome] (P. Combustível)
 
 e) Passe municipal de Barreiro:
 
@@ -695,7 +697,7 @@ Toda a extensão das carreiras:
 
 4 Terminal Fluvial - Cidade Sol
 
-6 Lavradio Av. J.J. Fern - Estação Coina Via Palhais
+6 Lavradio Av. J.J. Fern - Estação [nome]
 
 7 Ponte Barra-A-Barra - Terminal Fluvial
 
@@ -745,21 +747,21 @@ O percurso no interior ou na fronteira do município do Barreiro das linhas:
 
 3625 de Barreiro (R Star Zagora Fórum Barreiro) a Coina (zona comercial)
 
-4600 entre Quinta Várzea ou Lavradio (Al. Ary Santos) Rotunda e Barreiro terminal
+4600 entre Quinta Várzea ou Lavradio (Al. [nome]) Rotunda e Barreiro terminal
 
-4601 entre Quinta Várzea ou Lavradio (Al. Ary Santos) Rotunda ou Barreiro (terminal)
+4601 entre Quinta Várzea ou Lavradio (Al. [nome]) Rotunda ou Barreiro (terminal)
 
 4602 entre Alto da Serra ou Fidalguinhos e Barreiro (terminal)
 
-4603 entre Lavradio (Al Ary Santos rotunda) e Barreiro (terminal)
+4603 entre Lavradio ([nome] rotunda) e Barreiro (terminal)
 
-4604 entre Lavradio (Al Ary Santos rotunda) e Barreiro (terminal)
+4604 entre Lavradio ([nome] rotunda) e Barreiro (terminal)
 
 4610 entre Penalva cruzamento e Barreiro (terminal)
 
 4611 entre Penalva - Esc. Primária e Bº Marinheiros (Estrada 3 concelhos) Vv. Guerreiro
 
-4620 entre Quinta Várzea ou Lavradio (Al Ary Santos) rotunda e Coina (Comp. Comercial) ou Coina (Z. Comercial)
+4620 entre Quinta Várzea ou Lavradio ([nome]) rotunda e Coina (Comp. Comercial) ou Coina (Z. Comercial)
 
 4621 Moita - Seixal (Terminal Fluvial) entre Cabeço Verde e Coina (Complexo Comercial)
 
@@ -783,53 +785,53 @@ No percurso no interior ou na fronteira do município de Cascais das seguintes l
 
 1602 entre Av. Francisco Lucas Pires 239 e Carcavelos (Praia)
 
-1604 entre Carcavelos (Estação) e Av. Francisco Lucas Pires 239, e entre R. Ilha de St.ª Maria 166 e Parede Terminal
+1604 entre Carcavelos (Estação) e Av. [morada], e entre R. Ilha de St.ª [nome] 166 e Parede Terminal
 
-1605 entre Av. Francisco Lucas Pires 239 e Carcavelos (Nova SBE)
+1605 entre Av. [morada] e Carcavelos (Nova SBE)
 
-1606 entre Av. Francisco Lucas Pires 239 e Carcavelos (Nova SBE)
+1606 entre Av. [morada] e Carcavelos (Nova SBE)
 
-1608 entre Av. Gonçalo Zarco 245 e Est Talaíde (Chafariz)
+1608 entre Av. [morada] e Est Talaíde (Chafariz)
 
 1609 entre Av. Gonçalo Zarco e Talaíde (Igreja)
 
-1610 entre Talaíde (Campo Futebol) e est Talaíde 2 (Chafariz)
+1610 entre [nome] (Campo Futebol) e est [nome] 2 (Chafariz)
 
 1611 entre Est Talaíde 2 (Chafariz) e Talaíde (Campo Futebol)
 
 1612 entre Nova SBE e Carcavelos (Estação)
 
-1613 entre EN 249 (x) R do Fojo e Av Francisco Lucas Pires 239
+1613 entre EN 249 (x) R do [nome] 239
 
-1614 entre Carcavelos (estação) e Av. Francisco Lucas Pires 239, e entre R Norton Matos/ R Gonçalves Zarco e EN249 (x) R do Fojo
+1614 entre Carcavelos (estação) e Av. [morada], e entre R [nome]/ R [nome] e EN249 (x) R do Fojo
 
-1615 entre Carcavelos (estação) e Av. Francisco Lucas Pires 239, e entre Rotunda Sassoeiros e EN249 (x) R do Fojo
+1615 entre Carcavelos (estação) e Av. [morada], e entre Rotunda Sassoeiros e EN249 (x) R do Fojo
 
-1616 Paço de Arcos (Estação Norte) - Taguspark (Igreja) entre Est Talaíde 2 (Chafariz) e Est Otávio Pato (C Empr Talaíde))
+1616 Paço de Arcos (Estação Norte) - Taguspark (Igreja) entre Est Talaíde 2 (Chafariz) e [nome] (C [nome]))
 
-1617 entre Est Octávio Pato (c empresarial) e Talaíde (Igreja)
+1617 entre [nome] (c empresarial) e Talaíde (Igreja)
 
 1622 entre EN249 391 (sociedade) e Carcavelos (Estação)
 
-1623 entre Cascais (Terminal) e Alcoitão (rotunda) ou Av. Alfredo César Torres - Casa S Lucas
+1623 entre Cascais (Terminal) e Alcoitão (rotunda) ou Av. Alfredo César Torres - Casa S [nome]
 
 1624 entre Cascais (Terminal) e Est. Cabo - Quinta dos Netos
 
 1625 entre Cascais (Terminal) e Av. Pedro Álvares Cabral Est Prisional
 
-1626 entre Alcoitão (Rotunda) e Av. Alfredo César Torres (rotunda ou casa s. Lucas)
+1626 entre Alcoitão (Rotunda) e Av. Alfredo César Torres (rotunda ou casa s. [nome])
 
 1627 entre Alcoitão (Rotunda) e Av. Pedro Álvares Cabral-Est Prisional
 
 1628 entre Estoril (Estação) e Av. Pedro Álvares Cabral - Est Prisional
 
-1629 entre Estoril (Estação) e Alcoitão (Rotunda) ou Av. Pedro Álvares Cabral - Casa S Lucas
+1629 entre Estoril (Estação) e Alcoitão (Rotunda) ou Av. Pedro Álvares Cabral - Casa S [nome]
 
-1630 entre Estoril (Estação) ou Bº Cruz Vermelha e Av. Alfredo César Torre (Casa S Lucas ou rotunda)
+1630 entre Estoril (Estação) ou Bº Cruz Vermelha e Av. Alfredo César Torre (Casa S [nome] ou rotunda)
 
 1631 entre Estoril (Estação) e Alcoitão (Rotunda)
 
-1638 entre Av. D José I Fte LT 171A e Parede (Terminal Rodoviário)
+1638 entre Av. [morada] e Parede (Terminal Rodoviário)
 
 g) Passe municipal de Lisboa:
 
@@ -847,15 +849,15 @@ No percurso entre as zonas de fronteira do município e Lisboa pode ser validado
 
 708 desde Estação de Sacavém no sentido Lisboa e até estação de Sacavém no sentido Sacavém
 
-711 desde a Est. Damaia no sentido para Lisboa e até Damaia-R. D. Francisco Almeida no sentido Alto Damaia
+711 desde a Est. Damaia no sentido para Lisboa e até Damaia-[nome] no sentido Alto Damaia
 
 714 desde Estrada da Portela no sentido para Lisboa e até R. Proletariado no sentido para a Outurela
 
-722 desde Portela - Lg. Bombeiros Voluntários no sentido para Lisboa e até R. Cons. Teles Vasconcelos no sentido para Portela
+722 desde [nome] - Lg. Bombeiros Voluntários no sentido para Lisboa e até R. Cons. [nome] no sentido para Portela
 
 725 desde a Rot. Encarnação no sentido para Lisboa e até Ralis no sentido Prior Velho
 
-728 desde Moscavide Centro - R. Franc. M. Beato no sentido para Lisboa e até R. Laureano Oliveira no sentido para Portela
+728 desde Moscavide Centro - R. Franc. [nome] no sentido para Lisboa e até R. Laureano Oliveira no sentido para Portela
 
 731 em todo o percurso da carreira
 
@@ -871,11 +873,11 @@ No percurso entre as zonas de fronteira do município e Lisboa pode ser validado
 
 764 desde Buraca no sentido para Lisboa e até Buraca no sentido para Damaia Cima
 
-767 desde Est. Damaia no sentido para Lisboa e até Damaia - R. D. Francisco Almeida no sentido Reboleira (Metro)
+767 desde Est. Damaia no sentido para Lisboa e até Damaia - R. D. Francisco Almeida no sentido [nome] (Metro)
 
 781 desde Rot. Encarnação no sentido para Lisboa e até Ralis no sentido para Prior Velho
 
-783 desde Rot. Encarnação ou Ralis consoante o percurso no sentido para Lisboa e até Ralis no sentido para Prior Velho ou até Quinta Morgado no sentido Portela
+783 desde Rot. Encarnação ou Ralis consoante o percurso no sentido para Lisboa e até Ralis no sentido para Prior Velho ou até Quinta Morgado no sentido [nome]
 
 799 desde Buraca no sentido para Lisboa e até Buraca no sentido para Alfragide
 
@@ -901,25 +903,25 @@ No operador Carris:
 
 O percurso no interior ou na fronteira do município de Loures das carreiras:
 
-207 entre Fonte da Pipa e Fetais, não podendo validar na Fonte da Pipa no sentido para Lisboa
+207 entre Fonte da [nome], não podendo validar na Fonte da Pipa no sentido para Lisboa
 
 210 entre Praça José Queirós e Prior Velho, não podendo validar na Praça José Queirós no sentido para Lisboa
 
 708 entre Estação de Sacavém e Urbanização do Real Forte, não podendo validar na Estação de Sacavém no sentido de Lisboa
 
-717 entre Fonte da Pipa e Fetais, não podendo validar na Fonte da Pipa no sentido para Lisboa
+717 entre Fonte da [nome], não podendo validar na Fonte da Pipa no sentido para Lisboa
 
 722 entre Rua Conselheiro Teles Vasconcelos e Portela, não podendo validar na Rua Conselheiro Teles Vasconcelos no sentido para Lisboa
 
-725 entre Ralis e Prior Velho, não podendo validar nos Ralis no sentido para Lisboa
+725 entre [nome], não podendo validar nos Ralis no sentido para Lisboa
 
 728 entre Praça José Queirós e Portela, não podendo validar na Praça José Queirós no sentido para Lisboa
 
 731 entre Praça José Queirós e Moscavide Centro, não podendo validar na Praça José Queirós no sentido para Lisboa
 
-781 entre Ralis e Prior Velho, não podendo validar nos Ralis no sentido para Lisboa
+781 entre [nome], não podendo validar nos Ralis no sentido para Lisboa
 
-783 entre Ralis e Prior Velho e no troço entre Portela e Ralis, não podendo validar nos Ralis no sentido para Lisboa
+783 entre [nome] e no troço entre [nome] e [nome], não podendo validar nos Ralis no sentido para Lisboa
 
 No operador Barraqueiro Transportes:
 
@@ -943,21 +945,21 @@ No percurso no interior ou na fronteira do município de Loures das seguintes li
 
 2505 de Loures (Z Comercial) a Freixeira (R Heróis Ultramar 251)
 
-2506 de Cabeço Montachique (R 16 maio) a Ponte Lousa
+2506 de Cabeço [nome] (R 16 maio) a Ponte Lousa
 
-2510 entre Póvoa Sto. Adrião (R Alm G Coutinho (X) Qta S José) a Sto. Antão Tojal/ Casaínhos/Bucelas
+2510 entre [nome]. Adrião (R Alm G Coutinho (X) Qta S [nome]) a Sto. Antão [nome]/ Casaínhos/Bucelas
 
-2511 de Loures (Z Comercial) a R Virgílio Ferreira x R Laura Ayres
+2511 de Loures (Z Comercial) a R [nome] x R [nome]
 
-2512 de Bucelas a R Casal Reis (Rotunda)/ Urb Jardim Amoreiras (av 25 abril)
+2512 de Bucelas a R [nome] (Rotunda)/ Urb Jardim Amoreiras (av 25 abril)
 
-2513 entre Montemor (R M Rosa Bastos 58) a Loures
+2513 entre Montemor (R M [nome] 58) a Loures
 
-2515 entre C Paradela R Vergílio Ferreira a R 4 outubro x R J P Lourenço
+2515 entre C Paradela R [nome] a R 4 outubro x R J P Lourenço
 
-2516 no interior Bº Paradela (C Paradela R Vergílio Ferreira a R 4 outubro x R J P Lourenço)
+2516 no interior Bº [nome] (C Paradela R [nome] a R 4 outubro x R J P Lourenço)
 
-2517 de Amoreira (Av. 25 abril) a R casal Reis (rotunda) e Hospital
+2517 de Amoreira (Av. 25 abril) a R casal [nome] (rotunda) e Hospital
 
 2518 de Zona comercial a Póvoa (R Alm Gago Coutinho)
 
@@ -965,21 +967,21 @@ No percurso no interior ou na fronteira do município de Loures das seguintes li
 
 2520 de Infantado (C comercial) a Póvoa (R Alm Gago Coutinho)
 
-2521 de Loures a Póvoa (R Alm G Coutinho (X) Qta S José)
+2521 de Loures a Póvoa (R Alm G Coutinho (X) Qta S [nome])
 
-2522 de Montemor R M Rosa Bastos 13 a M Rosa Bastos 58)
+2522 de Montemor R M [nome] 13 a M [nome] 58)
 
-2523 de Montemor (R M Rosa Bastos 58)
+2523 de Montemor (R M [nome] 58)
 
-2524 de J Amoreira (Av. 25 Abril) a Hospital/R Casal Reis
+2524 de J Amoreira (Av. 25 Abril) a Hospital/R [nome]
 
-2525 de Sto Antão Tojal a Póvoa (R Alm. Gago Coutinho)
+2525 de [nome] a Póvoa (R Alm. Gago Coutinho)
 
 2530 de Portela x a Bucelas
 
 2532 de Loures a Quintanilho
 
-2533 de Sto Antão Tojal a Pque Ind. Arneiro/Arneiro
+2533 de [nome] a Pque Ind. Arneiro/Arneiro
 
 2534 de Loures a Bº Junqueira/ Pque Ind Arneiro e Sta Iria Parque Urbano a Santa Iria
 
@@ -991,127 +993,127 @@ No percurso no interior ou na fronteira do município de Loures das seguintes li
 
 2538 de Sto Antão a Pq Ind Arneiro/ Bº Junqueira
 
-2540 de Portela Azóia a Av Afonso Albuquerque
+2540 de [nome] a Av Afonso Albuquerque
 
 2601 de Loures Z comercial a Póvoa (R C.Sacadura Cabral)
 
-2605 de Loures a Montemor (R M Rosa Bastos 58)
+2605 de Loures a Montemor (R M [nome] 58)
 
 2620 de A-dos-Cãos a Loures
 
 2621 de Loures de A-dos-Cãos a Pinheiro Loures
 
-2703 de Fonte Pipa (Est Militar x R Capítulo) por Bº Bogalheira e Bº S José
+2703 de [nome] (Est Militar x R Capítulo) por Bº Bogalheira e Bº S [nome]
 
-2705 todo o percurso exceto de Pça José Queirós a Oriente
+2705 todo o percurso exceto de [nome] a Oriente
 
 2706 de Bucelas a Infantado (C comercial)
 
-2708 todo o percurso excepto entre Pça José Queirós e Estação Oriente
+2708 todo o percurso excepto entre [nome]
 
 2710 de Catujal (Alto Moinho) a Charneca (C Saúde)
 
-2711 de Fonte Pipa a Praça José Queirós
+2711 de [nome] a Praça José Queirós
 
-2713 de Charneca (C Saúde) a Aeroporto (Rot Encarnação/ Portugália)
+2713 de Charneca (C Saúde) a Aeroporto ([nome]/ Portugália)
 
-2714 de Fonte Pipa a Sacavém
+2714 de [nome] a Sacavém
 
 2715 de Santo Antº Cavaleiros (piscinas) a Cidade Nova
 
 2716 de Santo Antº Cavaleiros (piscinas) a Cidade Nova
 
-2717 de Torres Bela Vista a R Vergílio Ferreira (escola)
+2717 de Torres Bela Vista a R [nome] (escola)
 
-2718 entre C Comercial e Av. Descobertas/R Vasco Gama
+2718 entre C Comercial e Av. Descobertas/R [nome]
 
 2719 entre Ponte Frielas e Loures
 
 2720 de Ponte Frielas a Urmeira
 
-2722 de Via Rara a Aeroporto (Figo Maduro)
+2722 de [nome] a Aeroporto ([nome])
 
 2723 de Infantado (C Comercial) a Zambujal
 
-2724 de Pça José Queirós a Loures Z. Comercial
+2724 de [nome] a Loures Z. Comercial
 
-2725 de Pça José Queirós a Loures
+2725 de [nome] a Loures
 
 2726 de Sacavém (estação) a Loures
 
 2727 de Sacavém (estação) a Loures
 
-2728 de Pça José Queirós a Bº Covina
+2728 de [nome] a Bº Covina
 
-2729 de Pça José Queirós a Portela de Azóia
+2729 de [nome] a Portela de Azóia
 
-2730 de Pça José Queirós a Santa Iria
+2730 de [nome] a Santa Iria
 
 2731 de Moscavide (Av. Peregrinação) por Sacavém
 
-2736 de Charneca (Centro Saúde) a Aeroporto (Rot Encarnação/ Portugália)
+2736 de Charneca (Centro Saúde) a Aeroporto ([nome]/ Portugália)
 
 2741 de Lousa a Freixeira
 
 2742 de Lousa a Freixeira
 
-2743 de Fanqueiro a Cabeço Montachique x Lousa
+2743 de Fanqueiro a Cabeço [nome] x Lousa
 
 2744 de Lousa e Freixeira
 
 2745 de Lousa a Freixeira
 
-2746 de Cabeço Montachique a Cabeço Montachique x Lousa
+2746 de Cabeço [nome] a Cabeço [nome] x Lousa
 
-2750 de Póvoa Sto. Adrião (Av Gago Coutinho 119 x Qta S José) a Cabeço Montachique e de Chamboeira a Bucelas
+2750 de [nome]. Adrião (Av Gago Coutinho 119 x Qta S [nome]) a [nome] a Bucelas
 
-2751 de Póvoa Sto. Adrião (Av Gago Coutinho 119 x Qta S José) a Freixeira (R Her Ultramar 315)
+2751 de [nome]. Adrião (Av Gago Coutinho 119 x Qta S [nome]) a Freixeira (R Her Ultramar 315)
 
-2752 de Póvoa Sto Adrião (Av Gago Coutinho 119 x Qta S José) a Freixeira (R H Ultramar 251)
+2752 de [nome] (Av Gago Coutinho 119 x Qta S [nome]) a Freixeira (R H Ultramar 251)
 
-2753 de Póvoa Sto. Adrião (Av. Gago Coutinho 119 x Qta S José) a Cabeço Montachique x Lousa
+2753 de [nome]. Adrião (Av. Gago Coutinho 119 x Qta S [nome]) a Cabeço [nome] x Lousa
 
-2754 de Póvoa Sto. Adrião (Av. Gago Coutinho 119 x Qta S José) a Cabeço Montachique x Lousa
+2754 de [nome]. Adrião (Av. Gago Coutinho 119 x Qta S [nome]) a Cabeço [nome] x Lousa
 
-2755 de Póvoa Sto. Adrião (Av Gago Coutinho 119 x Qta S José) a EN116 x Casais Forno
+2755 de [nome]. Adrião (Av Gago Coutinho 119 x Qta S [nome]) a EN116 x Casais Forno
 
-2756 de Póvoa Sto. Adrião (Av Gago Coutinho 119 x Qta S José) a Cabeço Montachique x Lousa
+2756 de [nome]. Adrião (Av Gago Coutinho 119 x Qta S [nome]) a Cabeço [nome] x Lousa
 
-2758 de Póvoa Sto. Adrião (R Alm Gago Coutinho 77) a Mafra Freixeira
+2758 de [nome]. Adrião (R Alm Gago Coutinho 77) a Mafra Freixeira
 
-2762 de Póvoa Sto. Adrião (Av. Gago Coutinho 119 x Qta S José) a Bucelas
+2762 de [nome]. Adrião (Av. Gago Coutinho 119 x Qta S [nome]) a Bucelas
 
-2764 de Póvoa Sto. Adrião (Av. Gago Coutinho 119 x Qta S José) a Bucelas
+2764 de [nome]. Adrião (Av. Gago Coutinho 119 x Qta S [nome]) a Bucelas
 
-2765 de Póvoa Sto. Adrião (Av Gago Coutinho 119 x Qta S José) a Cabeço Montachique
+2765 de [nome]. Adrião (Av Gago Coutinho 119 x Qta S [nome]) a Cabeço [nome]
 
-2768 dentro Casal Paradela
+2768 dentro [nome]
 
-2769 de Póvoa Sto. Adrião (Av Gago Coutinho 119 x Qta S José) a Cidade Nova
+2769 de [nome]. Adrião (Av Gago Coutinho 119 x Qta S [nome]) a Cidade Nova
 
-2772 de Póvoa Sto Adrião (Av Gago Coutinho 119 x Qta S José) a Torres Bela Vista
+2772 de [nome] (Av Gago Coutinho 119 x Qta S [nome]) a Torres Bela Vista
 
 2774 de Frielas a Ponte Frielas
 
-2776 de Póvoa Sto. Adrião (Av Gago Coutinho 119 x Qta S José) a Guerreiros
+2776 de [nome]. Adrião (Av Gago Coutinho 119 x Qta S [nome]) a Guerreiros
 
-2778 de Póvoa Sto Adrião (Av Gago Coutinho 119 x Qta S José) a Sto. Antão Tojal
+2778 de [nome] (Av Gago Coutinho 119 x Qta S [nome]) a Sto. Antão [nome]
 
-2779 de Póvoa Sto Adrião (Av. Gago Coutinho 119 x Qta S José) a S Antão Tojal
+2779 de [nome] (Av. Gago Coutinho 119 x Qta S [nome]) a S [nome]
 
-2780 de Póvoa Sto. Adrião (Av. Gago Coutinho 119 x Qta S José) a Z comercial Loures
+2780 de [nome]. Adrião (Av. Gago Coutinho 119 x Qta S [nome]) a Z comercial Loures
 
-2781 de Jardim Amoreira (Av. 25 abril) a Hospital B Ângelo/ Z comercial (Qta Casal Pipa)
+2781 de Jardim Amoreira (Av. 25 abril) a Hospital B Ângelo/ Z comercial ([nome])
 
-2785 de Póvoa Sto. Adrião (Av Gago Coutinho 119 x Qta S José) a A-dos-Cãos
+2785 de [nome]. Adrião (Av Gago Coutinho 119 x Qta S [nome]) a A-dos-Cãos
 
-2790 de EN10 (cruz Bº Funchal ou supermercado) a Aeroporto (Rot Encarnação/ Portugália/ Figo Maduro)
+2790 de EN10 (cruz Bº Funchal ou supermercado) a Aeroporto ([nome]/ Portugália/ [nome])
 
-2791 de EN10 (cruz Bº Funchal ou supermercado) a Aeroporto (Rot Encarnação/ Portugália)
+2791 de EN10 (cruz Bº Funchal ou supermercado) a Aeroporto ([nome]/ Portugália)
 
-2794 de Bº Ariola (R cap Henrique Galvão) a Praça José Queirós
+2794 de Bº Ariola (R cap [nome]) a Praça José Queirós
 
-2795 de Bº Ariola (R cap Henrique Galvão) a Rot Encarnação (Aeroporto/ Portugália)
+2795 de Bº Ariola (R cap [nome]) a [nome] (Aeroporto/ Portugália)
 
 2796 de Quintanilho a Infantado (C Comercial)
 
@@ -1125,7 +1127,7 @@ No operador Barraqueiro Transportes, a integração das parcelares ou de percurs
 
 204 Ericeira (Escola EB 2 3) - Torres Vedras (Term. Expo Torres), entre Ericeira (Escola EB 2 3) e Casais da Areia (cruz. EN247)
 
-221 Mafra (Parque Desportivo) - Torres Vedras (Term. Expo Torres), entre Mafra ou Encarnação e Casal do Rodo (cruzamento Azenhas dos Tanoeiros)
+221 Mafra (Parque Desportivo) - Torres Vedras (Term. Expo Torres), entre Mafra ou [nome] (cruzamento Azenhas dos Tanoeiros)
 
 241 Cambelas - Freiria (Escola E B 23), entre Casais da Areia (R Principal ou R Principal x R Paz) e Cambaia (cruz. R.do Moinho)
 
@@ -1133,7 +1135,7 @@ No operador Barraqueiro Transportes, a integração das parcelares ou de percurs
 
 2210 Mafra (Parque Desportivo) - Torres Vedras (Por Azenhas dos Tanoeiros) entre Mafra e Barreiralva ou CASAL DAS AZENHAS (cruz. Rua das Forcadas)
 
-701 Lisboa - Torres Vedras (via A8 Venda do Pinheiro), entre Venda do Valador e Quinta da Muchareira (EN8)
+701 Lisboa - Torres Vedras (via A8 Venda do Pinheiro), entre Venda do [nome] (EN8)
 
 702 Lisboa - Póvoa de Penafirme, entre Venda do Pinheiro e Quinta da Muchareira (EN8)
 
@@ -1141,11 +1143,11 @@ No operador Barraqueiro Transportes, a integração das parcelares ou de percurs
 
 727 Sendieira - Livramento, entre Livramento e Aboboreira
 
-750 entre Encarnação e Casais da Areia (cruz. Rua Principal)
+750 entre [nome] (cruz. Rua Principal)
 
 760 Bandalhoeira - Freiria (Escola) entre Bandalhoeira e Aboboreira (R. São Marcos)
 
-761 entre Caneira Velha e Quinta da Muchareira
+761 entre [nome] e Quinta da Muchareira
 
 No operador CP:
 
@@ -1163,43 +1165,43 @@ No percurso no interior ou na fronteira do município de Mafra das seguintes lin
 
 2502 de Chamboeira (R República 118) a Malveira
 
-2503 de Chamboeira (R República 118) a R Dr Catanho Meneses (x Cabeço Mont. Lousa)
+2503 de Chamboeira (R República 118) a R Dr [nome] (x Cabeço Mont. Lousa)
 
 2504 de C R Pinhal x R Monte Gordo a Bocal
 
-2506 de CASO a Cabeço Montachique x Lousa
+2506 de CASO a Cabeço [nome] x Lousa
 
-2510 de Chamboeira (R República 118) a R Dr Catanho Meneses (x Cabeço Mont. Lousa)
+2510 de Chamboeira (R República 118) a R Dr [nome] (x Cabeço Mont. Lousa)
 
 2625 de Mafra a Pobral (Av 10 agosto 168)
 
 2626 de Mafra a Cheleiros EN 9 (Canteiro)
 
-2743 de Cabeço Montachique x Lousa a Póvoa Galega
+2743 de Cabeço [nome] x Lousa a [nome]
 
-2744 de Venda Pinheiro a Póvoa Galega
+2744 de Venda Pinheiro a [nome]
 
-2745 de Venda Pinheiro a Póvoa Galega
+2745 de Venda Pinheiro a [nome]
 
-2746 de Cabeço Montachique x Lousa a Venda Pinheiro
+2746 de Cabeço [nome] x Lousa a Venda Pinheiro
 
-2750 de Cabeço Montachique (Igreja) a Chamboeira
+2750 de Cabeço [nome] (Igreja) a Chamboeira
 
 2751 de Ericeira a Venda Pinheiro (x Lisboa)
 
 2752 de Venda Pinheiro (Av 9 julho 47) a Malveira
 
-2753 de Cabeço Montachique x Lousa a Milharado
+2753 de Cabeço [nome] x Lousa a Milharado
 
-2754 de Cabeço Montachique x Lousa a Milharado
+2754 de Cabeço [nome] x Lousa a Milharado
 
-2755 de de EN116 x Casais Forno a Póvoa Galega
+2755 de de EN116 x Casais Forno a [nome]
 
-2756 de Cabeço Montachique x Lousa a Póvoa Galega
+2756 de Cabeço [nome] x Lousa a [nome]
 
 2758 de Venda do Pinheiro a Mafra
 
-2765 de Cabeço Montachique x Lousa a Póvoa Galega
+2765 de Cabeço [nome] x Lousa a [nome]
 
 2801 de Ericeira a Mafra (Quinta Pevides ou Carapinheira)
 
@@ -1215,7 +1217,7 @@ No percurso no interior ou na fronteira do município de Mafra das seguintes lin
 
 2807 de Zambujal a Venda do Pinheiro
 
-2905 de Casais Areia (R Principal x R Paz ou R Forcadas) a Ericeira
+2905 de [nome] (R Principal x R Paz ou R Forcadas) a Ericeira
 
 2906 de Casais da Areia (R Forcadas x R principal ou R Principal x R Paz) a Encarnação
 
@@ -1223,7 +1225,7 @@ No percurso no interior ou na fronteira do município de Mafra das seguintes lin
 
 2908 de Casais da Areia (R Forcadas x R principal ou R Principal x R Paz) a Ericeira
 
-2909 de Casais da Areia (R Forcadas x R principal ou R Principal x R Paz) a Ericeira, de Mafra a Casal Pulgas (R casal Camarate)
+2909 de Casais da Areia (R Forcadas x R principal ou R Principal x R Paz) a Ericeira, de Mafra a [nome] (R casal Camarate)
 
 2913 de Mafra a Casal Azenhas (x R das Forcadas)
 
@@ -1233,7 +1235,7 @@ j) Passe municipal da Moita:
 
 No operador CP:
 
-Percurso entre as estações da Baixa da Banheira e Penteado da linha do Sado
+Percurso entre as estações da Baixa da Banheira [nome] da linha do Sado
 
 No operador TCB:
 
@@ -1261,13 +1263,13 @@ O percurso no interior ou na fronteira do município da Moita das linhas:
 
 4531 entre Moita e Penteado cruz
 
-4600 entre Moita Broega (EN11) cruz. R António Aleixo e Baixa Banheira (EN 11 54) ou Quinta Várzea
+4600 entre Moita Broega (EN11) cruz. R [nome] (EN 11 54) ou Quinta Várzea
 
-4601 entre Moita Broega (EN11) cruz. R António Aleixo e Baixa Banheira (EN 11 54) ou Quinta Várzea
+4601 entre Moita Broega (EN11) cruz. R [nome] (EN 11 54) ou Quinta Várzea
 
 4602 entre Alhos Vedros e Baixa Banheira (R Villa Pellsir 28)
 
-4603 entre Chão Duro e Baixa Banheira (EN 11 54) ou Quinta Várzea
+4603 entre [nome] (EN 11 54) ou Quinta Várzea
 
 4604 entre Moita e Quinta Várzea (Escola Fragata do Tejo)
 
@@ -1319,7 +1321,7 @@ O percurso o interior ou na fronteira do município de Montijo nas seguintes lin
 
 4524 entre EN4 Monte Alegre e Pegões
 
-4525 de Faias (esc.) a Timóteo (R Foros Passarinhas) e Aldeia Nova da Aroeira (R Ant Horta x EM533) a Foros Trapo (EM 533 x R Vasco Santana)
+4525 de Faias (esc.) a Timóteo (R Foros Passarinhas) e Aldeia Nova da Aroeira (R Ant Horta x EM533) a Foros Trapo (EM 533 x R [nome])
 
 4600 entre Samouco (Bº Boa Esperança) e Broega (EN11 112)
 
@@ -1345,9 +1347,9 @@ No operador Carris:
 
 No percurso no interior ou na fronteira do município da Odivelas das seguintes carreiras:
 
-206 entre Olival Basto e Odivelas (Bº Dr. Lima Pimentel), não podendo validar na paragem de Sr. Roubado no sentido para Lisboa
+206 entre Olival Basto e Odivelas (Bº Dr. [nome]), não podendo validar na paragem de Sr. Roubado no sentido para Lisboa
 
-736 entre Olival Basto e Odivelas (Bº Dr. Lima Pimentel), não podendo validar na paragem de Sr. Roubado no sentido para Lisboa
+736 entre Olival Basto e Odivelas (Bº Dr. [nome]), não podendo validar na paragem de Sr. Roubado no sentido para Lisboa
 
 Nos contratos Carris Metropolitana:
 
@@ -1355,77 +1357,77 @@ Toda a e\xtensão das linhas: 2201, 2202, 2203, 2204, 2205, 2206, 2207,2208, 220
 
 No percurso no interior ou na fronteira do município de Odivelas das seguintes linhas:
 
-2511 de Bº CTT a Ramada (R Ferr Castro)
+2511 de Bº CTT a Ramada (R [nome])
 
 2512 de Sr Roubado a Jardim Amoreira (Av Aug Hilario)
 
-2513 de Caneças a Montemor (R M Rosa Bastos 58)
+2513 de Caneças a Montemor (R M [nome] 58)
 
-2515 de Odivelas (Metro) a Póvoa Sto Adrião x Casal Monte
+2515 de Odivelas (Metro) a [nome] x Casal Monte
 
-2516 de Sr Roubado a Póvoa Sto Adrião x Casal Monte
+2516 de Sr Roubado a [nome] x Casal Monte
 
 2517 de Odivelas (Metro) a Amoreira (Av 25 abril)
 
-2518 de Póvoa (R Alm G Coutinho (X) Qta S José) a SR Roubado
+2518 de Póvoa (R Alm G Coutinho (X) Qta S [nome]) a SR Roubado
 
-2520 de Póvoa (R Alm G Coutinho (X) Qta S José) a Sr. Roubado
+2520 de Póvoa (R Alm G Coutinho (X) Qta S [nome]) a Sr. Roubado
 
-2522 de Montemor (R M Rosa Bastos 58) a SR Roubado
+2522 de Montemor (R M [nome] 58) a SR Roubado
 
-2523 de Montemor (R M Rosa Bastos 58) a Odivelas Metro
+2523 de Montemor (R M [nome] 58) a Odivelas Metro
 
 2524 de Odivelas Metro a Amoreira (av. 25 abril)
 
-2525 de Póvoa (R Alm G Coutinho (X) Qta S José) a Sr. Roubado
+2525 de Póvoa (R Alm G Coutinho (X) Qta S [nome]) a Sr. Roubado
 
-2601 de Póvoa Sto. Adrião (Av. Gago Coutinho 119x Qta S José)/ R Luís Camões a Pontinha
+2601 de [nome]. Adrião (Av. Gago Coutinho 119x Qta S [nome])/ R [nome] a Pontinha
 
-2605 de Montemor (R M Rosa Bastos 58) a Caneças (R M Rosa Bastos 134
+2605 de Montemor (R M [nome] 58) a Caneças (R M [nome] 134
 
 2610 de Odivelas a Santo Eloy (Av. Lima Freitas Rotunda)
 
 2611 de Ramada a Santo Eloy (Av. Lima Freitas Rotunda)
 
-2632 de Odivelas a Casal Cambra (R P Álvares Cabral 43) ou C Silveira (R G Humb Delgado) ou R Sto Estevão (chafariz)
+2632 de Odivelas a Casal Cambra (R P [nome] 43) ou C Silveira (R G Humb Delgado) ou R [nome] (chafariz)
 
-2702 de Olival Basto/ Sr Roubado a Caneças (R C Braz Oliveira) ou C Cambra (av lisboa 116) e de Sto Eloy (P combustível) a Pontinha (metro)
+2702 de Olival Basto/ Sr Roubado a Caneças (R C [nome]) ou C Cambra (av lisboa 116) e de [nome] (P combustível) a Pontinha (metro)
 
-2750 de Montachique e Odivelas (Metro), de Olival Basto/ Sr. Roubado a Póvoa Sto Adrião (Av Gago Coutinho 119x Qta S José)
+2750 de Montachique e Odivelas (Metro), de Olival Basto/ Sr. Roubado a [nome] (Av Gago Coutinho 119x Qta S [nome])
 
-2751 de Olival Basto/ Sr. Roubado a Póvoa Sto. Adrião (Av. Gago Coutinho 119x Qta S José)
+2751 de Olival Basto/ Sr. Roubado a [nome]. Adrião (Av. Gago Coutinho 119x Qta S [nome])
 
-2752 de Olival Basto/ Sr. Roubado a Póvoa Sto. Adrião (Av. Gago Coutinho 119x Qta S José)
+2752 de Olival Basto/ Sr. Roubado a [nome]. Adrião (Av. Gago Coutinho 119x Qta S [nome])
 
-2753 de Olival Basto a Póvoa Sto Adrião (Av. Gago Coutinho 77)
+2753 de Olival Basto a [nome] (Av. Gago Coutinho 77)
 
-2754 de Olival Basto/ Sr Roubado a Póvoa Sto. Adrião (Av Gago Coutinho 77)
+2754 de Olival Basto/ Sr Roubado a [nome]. Adrião (Av Gago Coutinho 77)
 
-2755 de Olival Basto a Póvoa Sto. Adrião (Av. Gago Coutinho 77)
+2755 de Olival Basto a [nome]. Adrião (Av. Gago Coutinho 77)
 
-2756 de Olival Basto/ Sr. Roubado a Póvoa Sto. Adrião (Av. Gago Coutinho 77)
+2756 de Olival Basto/ Sr. Roubado a [nome]. Adrião (Av. Gago Coutinho 77)
 
-2758 de Olival Basto/ Sr Roubado a Póvoa Sto. Adrião (R Alm gago Coutinho 119)
+2758 de Olival Basto/ Sr Roubado a [nome]. Adrião (R Alm gago Coutinho 119)
 
-2762 de Olival Basto/ Sr. Roubado a Póvoa Sto. Adrião (Av. Gago Coutinho 119x Qta S José)
+2762 de Olival Basto/ Sr. Roubado a [nome]. Adrião (Av. Gago Coutinho 119x Qta S [nome])
 
-2764 de Olival Basto/ Sr. Roubado a Póvoa Sto. Adrião (Av. Gago Coutinho 119x Qta S José)
+2764 de Olival Basto/ Sr. Roubado a [nome]. Adrião (Av. Gago Coutinho 119x Qta S [nome])
 
-2765 de Olival Basto/ Sr. Roubado a Póvoa Sto. Adrião (Av. Gago Coutinho 77)
+2765 de Olival Basto/ Sr. Roubado a [nome]. Adrião (Av. Gago Coutinho 77)
 
 2774 de Sr. Roubado a Quinta Várzea
 
-2776 de Olival Basto/ Sr. Roubado a Póvoa Sto. Adrião (Av. Gago Coutinho 77)
+2776 de Olival Basto/ Sr. Roubado a [nome]. Adrião (Av. Gago Coutinho 77)
 
-2778 de Olival Basto/ Sr. Roubado a Póvoa Sto. Adrião (Av. Gago Coutinho 119x Qta S José)
+2778 de Olival Basto/ Sr. Roubado a [nome]. Adrião (Av. Gago Coutinho 119x Qta S [nome])
 
-2779 de Olival Basto/ Sr. Roubado a Póvoa Sto. Adrião (Av. Gago Coutinho 119x Qta S José)
+2779 de Olival Basto/ Sr. Roubado a [nome]. Adrião (Av. Gago Coutinho 119x Qta S [nome])
 
-2780 de Póvoa Sto Adrião (R Alm G Coutinho (X) Qta S José) a Pontinha (Metro)
+2780 de [nome] (R Alm G Coutinho (X) Qta S [nome]) a Pontinha (Metro)
 
 2781 de Pontinha (Metro) a Jardim Amoreira (Av. 25 abril/Av. Augusto Hilário (terminal))
 
-2785 de Olival Basto/ Sr Roubado a Póvoa Sto. Adrião (Av. Gago Coutinho 77)
+2785 de Olival Basto/ Sr Roubado a [nome]. Adrião (Av. Gago Coutinho 77)
 
 2810 de Arroja a Sr. Roubado/ Olival Basto
 
@@ -1447,13 +1449,13 @@ No percurso no interior ou na fronteira do município de Odivelas das seguintes 
 
 2820 de Colinas do Cruzeiro a Pontinha (Metro)
 
-2830 de Casal Bispo a Pontinha (Metro)
+2830 de [nome] a Pontinha (Metro)
 
-2831 de Casal Bispo a Pontinha (Metro)
+2831 de [nome] a Pontinha (Metro)
 
-2832 de Casal Bispo a Pontinha (Metro)
+2832 de [nome] a Pontinha (Metro)
 
-2833 de Casal Bispo a Pontinha (Metro)
+2833 de [nome] a Pontinha (Metro)
 
 m) Passe municipal de Oeiras:
 
@@ -1491,13 +1493,13 @@ No percurso no interior ou na fronteira do município de Odivelas das seguintes 
 
 1233 de São Marcos (Rotunda) a Av. Brasil (x) Cidade Brasília
 
-1502 entre Algés (Est.) e Estr Alfragide 17 ou Av. Marconi (x) Est Casal Canas
+1502 entre Algés (Est.) e Estr Alfragide 17 ou Av. Marconi (x) [nome]
 
-1503 de Algés (est.) e R Qta Paizinho 8 (Alfragide)
+1503 de Algés (est.) e R [nome] 8 (Alfragide)
 
-1504 de Algés (est.) e R Qta Paizinho 8 (Alfragide)
+1504 de Algés (est.) e R [nome] 8 (Alfragide)
 
-1507 entre Caxias (est.) e Est Alfragide 17ou Av. Marconi (x) Est Casal Canas
+1507 entre Caxias (est.) e Est Alfragide 17ou Av. Marconi (x) [nome]
 
 1520 entre Algés (Est.) e Taguspark (BCP)
 
@@ -1511,17 +1513,17 @@ No percurso no interior ou na fronteira do município de Odivelas das seguintes 
 
 1525 entre Caxias (Est.) e Massamá-Barcarena (est.)
 
-1526 entre Caxias (Estab. prisional) e Av. Inf. D. Henrique, 13
+1526 entre Caxias (Estab. prisional) e Av. [morada]
 
-1527 entre Cruz Quebrada (Est. e Est Consigl Pedroso (Esc Primária)
+1527 entre Cruz Quebrada (Est. e Est Consigl [nome] (Esc Primária)
 
-1528 entre Linda-a-Velha (Esc Secundária) e Est Consigl Pedroso (Esc Primária)
+1528 entre Linda-a-Velha (Esc Secundária) e [nome] (Esc Primária)
 
-1530 entre Oeiras (Est Norte) e Est Consigl Pedroso (Esc Primária)
+1530 entre Oeiras (Est Norte) e [nome] (Esc Primária)
 
 1601 entre Amadora Este (Metro) e Amadora (Lido Bº janeiro ou Pça D João I)
 
-1602) entre Carcavelos (Praia) e Av. Francisco Lucas Pires 23
+1602) entre Carcavelos (Praia) e Av. [morada]
 
 1604 entre Oeiras (Medrosa) e R das Escolas
 
@@ -1541,29 +1543,29 @@ No percurso no interior ou na fronteira do município de Odivelas das seguintes 
 
 1615 entre Oeiras (Medrosa) e Rot. Sassoeiros 19 ou Av. República P. Doce
 
-1617 de Paço Arcos a Est S Marcos (BES)
+1617 de [nome] a Est S Marcos (BES)
 
-1638 entre Oeiras (est. Norte) e Av. Gonçalo Zarco 245
+1638 entre Oeiras (est. Norte) e Av. [morada]
 
-1713 entre Algés (Est.) e Alfragide (R Quinta Paizinho 8)
+1713 entre Algés (Est.) e Alfragide (R Quinta [morada])
 
-1717 entre Est Consigl Pedroso (Esc Primária) e Tercena
+1717 entre [nome] (Esc Primária) e Tercena
 
-1722 entre Alfragide (Centro Comercial) e R Damião Gois (39/ 36A)
+1722 entre Alfragide (Centro Comercial) e R [nome] (39/ 36A)
 
 1723 entre Carnaxide (Av. Portugal ou Escola) e Av. Forte (P. Comb. ou Proteção Civil) ou Alfragide (Qta. Paizinho)
 
 1724 entre Linda-a-Velha e Av. 25 Abril -Central Park
 
-1725 entre Caxias (R Tílias (x) R Magnólias ou Cid Futebol) e Oeiras (Est Norte)
+1725 entre Caxias (R Tílias (x) R Magnólias ou [nome]) e Oeiras (Est Norte)
 
-1726 entre Queijas (PSP) e Alfragide (R Qta Paizinho 8)
+1726 entre Queijas (PSP) e Alfragide (R [nome] 8)
 
-1728 entre Queijas (PSP) e Alfragide (R Qta Paizinho 8)
+1728 entre Queijas (PSP) e Alfragide (R [nome] 8)
 
 1729 entre Queluz Baixo e Queijas (R João XXI)
 
-1730 de Alfragide (Quinta Paizinho 8) a Queluz Baixo
+1730 de Alfragide (Quinta [morada]) a Queluz Baixo
 
 1731 de Taguspark (BCP) a Algés(est.)
 
@@ -1595,13 +1597,13 @@ O percurso no interior ou na fronteira do município de Palmela das linhas:
 
 4515 entre N4 Monte Alegre e EN4 Casa Cantoneiros
 
-4516 entre EN5 Agro Albuquerque e Rio Frio
+4516 entre EN5 Agro [nome]
 
 4517 entre EN252 freg Alto Estanqueiro e EN252 Est Miraventos cruz.
 
 4520 entre Faias escola e N4 Monte Alegre
 
-4521 entre EN 4 Casa Timóteo (R Deolinda Maria) e Pinhal Novo
+4521 entre EN 4 Casa Timóteo (R [nome]) e Pinhal Novo
 
 4523 entre Pinhal Novo e EN252 freg Alto Estaqueiro
 
@@ -1611,7 +1613,7 @@ O percurso no interior ou na fronteira do município de Palmela das linhas:
 
 4532 entre Quatro Marcos cruz. e Quatro Marcos café Flor
 
-4540 entre Águas Moura e EN10 cruz. Gâmbia
+4540 entre [nome] e EN10 cruz. Gâmbia
 
 4541 entre Algeruz e Estrada Algeruz Padeiras cruz.
 
@@ -1625,17 +1627,17 @@ O percurso no interior ou na fronteira do município de Palmela das linhas:
 
 4546 entre EN10 cruz. R Gâmbia e EN 10 (Pontes) IMA
 
-4547 entre Cabanas e Setúbal (N252 cruz Estr. Miraventos)
+4547 entre Cabanas e Setúbal (N252 cruz [nome]. Miraventos)
 
 4548 entre Lagameças e EN10 Pontes IMA
 
-4549 entre Palmela e Setúbal (N252 cruz Estr. Miraventos)
+4549 entre Palmela e Setúbal (N252 cruz [nome]. Miraventos)
 
 4550 entre Palmela e S. Gonçalo (EN 379 2)
 
 4551 entre Palmela e Estr. Baixa Palmela (placa concelho)
 
-4562 entre Setúbal (N252 X Estr. Miraventos) e S. Gonçalo
+4562 entre Setúbal (N252 X [nome]. Miraventos) e S. Gonçalo
 
 4610 entre Bº Marinheiros (Est. 3 conc.) V. Guer. e Bº Alentejano (R 25 Abril 13)
 
@@ -1667,7 +1669,7 @@ O percurso dentro do município do Seixal das linhas:
 
 3102 entre Verdizela (Av. Pinhal da Aroeira 830 subestação) a Paio Pires
 
-3122 entre Aroeira (Av. Belverde (X) Av. Pinhal Aroeira) a Cruz de Pau
+3122 entre Aroeira (Av. Belverde (X) Av. Pinhal Aroeira) a [nome]
 
 3502 de Corroios (EN10 Casa Povo) a Paio Pires
 
@@ -1675,7 +1677,7 @@ O percurso dentro do município do Seixal das linhas:
 
 3506 entre Miratejo (R Eça Queiroz 6 cooperativa) a Corroios (est.)
 
-3507 de Marisol (Av. Fonte da Telha 41A) a Marisol terminal
+3507 de Marisol (Av. [morada]) a Marisol terminal
 
 3508 de Corroios (Av. 25 Abril banco) a Paio Pires e de Foros de Amora (est.) a Paio Pires
 
@@ -1683,9 +1685,9 @@ O percurso dentro do município do Seixal das linhas:
 
 3510 entre Corroios (R Cidade Luanda 86) a Corroios (EN10 Casa Povo)
 
-3511 entre Miratejo (R Eça Queiroz 6 cooperativa) a Vale Milhaços (R Quinta Cima 78 - rotundas)
+3511 entre Miratejo (R Eça Queiroz 6 cooperativa) a Vale Milhaços (R Quinta [morada] - rotundas)
 
-3512 de Miratejo (R Eça Queiroz cooperativa) ou Laranjeiro (R Bento Jesus Caraça 55) a Qta. da Princesa
+3512 de Miratejo (R Eça Queiroz cooperativa) ou Laranjeiro (R [nome] 55) a Qta. da Princesa
 
 3513 de Corroios (R Cidade Luanda 86) a Santa Marta Pinhal
 
@@ -1697,47 +1699,47 @@ O percurso dentro do município do Seixal das linhas:
 
 3517 de Corroios (R Cidade Luanda 86/ 48) a Corroios (est.)
 
-3518 de Pinhal Vidal (R Pinheiros 51) a Corroios (est.)
+3518 de [nome] (R Pinheiros 51) a Corroios (est.)
 
 3535 de Corroios (Av. 25 abril 28B CGD) a Fontaínhas (Av. F. Armadas x Av. 10 junho) e Fontaínhas (R Liberdade pq. camp.) a Qta. Conde (R Bela Vista)
 
-3536 de Corroios (Av. 25 abril 28B CGD) a Marco Grilo (EN378N x Av. 10 junho rot.)
+3536 de Corroios (Av. 25 abril 28B CGD) a [nome] (EN378N x Av. 10 junho rot.)
 
-3540 de Coina (est.) a Marco Grilo (Av. 10 junho rotunda NATO)
+3540 de Coina (est.) a [nome] (Av. 10 junho rotunda NATO)
 
-3541 de Coina (estação) a Fontaínhas (R Liberdade pq. camp) e de Fontaínhas (Av. F. Armadas x Av. 10 junho) a Fernão Ferro (R Gil Vicente)
+3541 de Coina (estação) a Fontaínhas (R Liberdade pq. camp) e de Fontaínhas (Av. F. Armadas x Av. 10 junho) a [nome] (R [nome])
 
-3542 de Coina (est.) a Marco Grilo (Av. 10 junho rotunda NATO)
+3542 de Coina (est.) a [nome] (Av. 10 junho rotunda NATO)
 
-3544 de Coina (est.) a Marco Grilo (Av. 10 junho rotunda NATO)
+3544 de Coina (est.) a [nome] (Av. 10 junho rotunda NATO)
 
-3545 de Corroios (est ferroviária) a Marco Grilo (EN378 x Av. 10 junho rot.)
+3545 de Corroios (est ferroviária) a [nome] (EN378 x Av. 10 junho rot.)
 
-3546 de Cruz Pau a Fontaínhas (Av. Forças Armadas x Av. 10 junho) e de Fontaínhas (R Liberdade pq. campismo) a Qta. Conde (R Bela Vista)
+3546 de [nome] a Fontaínhas (Av. Forças Armadas x Av. 10 junho) e de Fontaínhas (R Liberdade pq. campismo) a Qta. Conde (R Bela Vista)
 
 3547 de Fogueteiro (est.) a Fontaínhas (Av. Forças Armadas x Av. 10 junho) e de Fontaínhas (R Liberdade pq. camp.) a Qta. Conde (R Bela Vista)
 
-3548 de Marco do Grilo a Fontaínhas (Av. Forças Armadas x Av. 10 junho) e de Fontaínhas (R Liberdade pq. campismo) a Quinta Conde (R Bela Vista)
+3548 de [nome] a Fontaínhas (Av. Forças Armadas x Av. 10 junho) e de Fontaínhas (R Liberdade pq. campismo) a Quinta Conde (R Bela Vista)
 
-3549 de Qta. Conde (R Bela Vista) a Fontaínhas (R Liberdade pq. Camp.) e de Fontaínhas (Av. F.Armadas x Av.10 junho) a Marco Grilo (Av. 10 junho rot. NATO)
+3549 de Qta. Conde (R Bela Vista) a Fontaínhas (R Liberdade pq. Camp.) e de Fontaínhas (Av. F.Armadas x Av.10 junho) a [nome] (Av. 10 junho rot. NATO)
 
-3601 de EN10 (pq. ativid. económicas/ pl. localidade) a Flor Mata (EN378 - R 23 julho, 1993 Qta Palmeira)
+3601 de EN10 (pq. ativid. económicas/ pl. localidade) a [nome] (EN378 - R 23 julho, 1993 [nome])
 
 3605 de Corroios (Av. 25 Abril 26B Banco) a EN 10 (Coina rot. Z Ind. Zemoto)
 
-3610 de Corroios (Av. 25 Abril 26B Banco) a Flor Mata (EN378 dp viad. AE)
+3610 de Corroios (Av. 25 Abril 26B Banco) a [nome] (EN378 dp viad. AE)
 
 3615 de EN10 (Coina rot. Z. Industrial zemoto) a Seixal (term. fluvial)
 
 3715 de Sta. Marta Pinhal a Corroios (R Cidade Luanda 86)
 
-3716 de Marisol (R Amadeu S. Cardoso 31A) a Marisol (Av. Fonte Telha 41A)
+3716 de Marisol (R [nome] 31A) a Marisol (Av. [morada])
 
-3717 de Qta. Brasileiro (R Palmeiras 12) a Laranjeiro (R Bento Jesus Caraça 55) ou Miratejo (R Eça Queiroz - Cooperativa)
+3717 de Qta. Brasileiro (R Palmeiras 12) a Laranjeiro (R [nome] 55) ou Miratejo (R Eça Queiroz - Cooperativa)
 
-3720 de Casal Marco (EN10 km 118 P. Comb.) a Fontaínhas (Av. F. Armadas x Av. 10 junho) e de Fontaínhas (R Liberdade pq. camp.) a Qta. Conde (R Bela Vista)
+3720 de [nome] (EN10 km 118 P. Comb.) a Fontaínhas (Av. F. Armadas x Av. 10 junho) e de Fontaínhas (R Liberdade pq. camp.) a Qta. Conde (R Bela Vista)
 
-3721 de Flor da Mata (EN378 R 23 Julho - Qta Palm) a Marco Grilo (EN378 x Av. 10 junho rot.)
+3721 de Flor da Mata (EN378 R 23 Julho - [nome]) a [nome] (EN378 x Av. 10 junho rot.)
 
 4620 entre EN10 (pl. localidade) e Paio Pires (Soc. Filarmónica 5 outubro)
 
@@ -1753,31 +1755,31 @@ A Totalidade das linhas: 3201, 3202, 3203, 3204, 3205, 3206, 3207, 3208, 3209, 3
 
 O percurso dentro do município de Sesimbra das linhas:
 
-3535 de C.Sapo (Av.10 junho rest.) a Fontaínhas (R Liberdade pq. Camp.) e Pinhal General (R Franc. Antº Almeida 2374) a Qta. Conde (R Rio Tejo 544B)
+3535 de C.Sapo (Av.10 junho rest.) a Fontaínhas (R Liberdade pq. Camp.) e Pinhal General (R Franc. Antº [nome] 2374) a Qta. Conde (R Rio Tejo 544B)
 
-3536 de Marco Grilo (EN378N x Av. 10 junho rot.) a Sesimbra
+3536 de [nome] (EN378N x Av. 10 junho rot.) a Sesimbra
 
-3545 de Marco Grilo (EN378 x Av. 10 junho rot.) a Sesimbra
+3545 de [nome] (EN378 x Av. 10 junho rot.) a Sesimbra
 
-3546 de Casal do Sapo (Av. 10 junho rest.e) a Fontaínhas (R Liberdade pq. camp.) e de P. General (R Franc. Ant. Almeida 2374) a Qta. Conde (Av. Negreiros x EN10 ponte)
+3546 de Casal do Sapo (Av. 10 junho rest.e) a Fontaínhas (R Liberdade pq. camp.) e de P. General (R Franc. Ant. [nome] 2374) a Qta. Conde (Av. Negreiros x EN10 ponte)
 
-3547 de Casal Sapo (Av. 10 junho rest.) a Fontaínhas (R Liberdade pq. campismo) e de Pinhal General (R Franc. Ant. Almeida 2374) a Qta Conde (Av. Negreiros x EN10 ponte)
+3547 de Casal Sapo (Av. 10 junho rest.) a Fontaínhas (R Liberdade pq. campismo) e de Pinhal General (R Franc. Ant. [nome] 2374) a [nome] (Av. Negreiros x EN10 ponte)
 
-3548 de C. Sapo (Av. 10 junho rest.) a Fontaínhas (R Liberdade pq. camp.) e de Pinhal General (R Franc. Ant. Almeida 2374) a Qta. Conde (Av. Negreiros x EN10 ponte)
+3548 de C. Sapo (Av. 10 junho rest.) a Fontaínhas (R Liberdade pq. camp.) e de Pinhal General (R Franc. Ant. [nome] 2374) a Qta. Conde (Av. Negreiros x EN10 ponte)
 
-3549 de Qta. Conde (R Norton Matos Parque Vila) a Pinhal General (R Franc. Ant. Almeida 2374) e de Fontaínhas (R Liberdade pq. camp.) a Sesimbra
+3549 de Qta. Conde (R [nome] Parque Vila) a Pinhal General (R Franc. Ant. [nome] 2374) e de Fontaínhas (R Liberdade pq. camp.) a Sesimbra
 
-3620 de Qta. Conde (R Norton Matos Pq. Vila) a Qta. Conde (Av. Negreiros cruz. EN10 ponte) e de Qta. Rio (EN379) a Sampaio (escolas term.)
+3620 de Qta. Conde (R [nome]. Vila) a Qta. Conde (Av. Negreiros cruz. EN10 ponte) e de Qta. Rio (EN379) a Sampaio (escolas term.)
 
 3635, de Quinta do Rio (EN379) a Sesimbra (terminal)
 
 3640 de Azóia a Quinta do Rio (EN379)
 
-3641 de Quinta Conde (R Norton Matos Pq. Vila) a Qta. Conde (Av. Negreiros cruz. EN10 ponte) e de Qta. Rio (EN379) a Sampaio (escolas term.)
+3641 de Quinta Conde (R [nome]. Vila) a Qta. Conde (Av. Negreiros cruz. EN10 ponte) e de Qta. Rio (EN379) a Sampaio (escolas term.)
 
-3720 de Est. Marco Grilo (EN378 rot.) a Fontaínhas (R Liberdade parq. Camp.) e de P. General (R Franc. Ant. Almeida 2374) a Qta.Conde (R Norton Matos - Parque Vila)
+3720 de Est. Marco [nome] (EN378 rot.) a Fontaínhas (R Liberdade parq. Camp.) e de P. General (R Franc. Ant. [nome] 2374) a Qta.[nome] (R [nome] - Parque Vila)
 
-3721 de Marco do Grilo (EN378 x Av. 10 junho rot.) a Sesimbra
+3721 de [nome] (EN378 x Av. 10 junho rot.) a Sesimbra
 
 4632 de Estr. Charnequinha cruz EN5 a Qta. Conde EN10 Negreiros Ponte
 
@@ -1799,15 +1801,15 @@ O percurso no interior ou na fronteira do Município de Setúbal das linhas:
 
 3605 de Quinta Conde (EN10 Negreiros Ponte) a Setúbal (ITS)
 
-3625 de Qta. Conde (EN10 Negreiros ponte) a A. Piedade (Av. 25 abril x Est. Arcos)
+3625 de Qta. Conde (EN10 [nome] ponte) a A. Piedade (Av. 25 abril x Est. Arcos)
 
 3626 de Brejos Azeitão (EN10 km 22800) a Vendas de Azeitão
 
-3630 de V. Nogueira Azeitão a Quinta Conde (EN10 Negreiros Ponte)
+3630 de [nome] a Quinta Conde (EN10 Negreiros Ponte)
 
 3635 de EN10 (Negreiros Ponte) a Aldeia Piedade (Av. 25 Abril x Est Arcos)
 
-3640 de Aldeia Irmãos a V. Nogueira de Azeitão (Av. 25 abril mercado)
+3640 de Aldeia Irmãos a [nome] (Av. 25 abril mercado)
 
 3641 de Brejos Azeitão (EN19 km 23800) a A. Piedade (Av. 25 Abril cruz. Est. Arcos)
 
@@ -1815,7 +1817,7 @@ O percurso no interior ou na fronteira do Município de Setúbal das linhas:
 
 4517 entre EN252 Est Miraventos cruz. e Setúbal
 
-4540 entre EN10 Pontes ou EN10 Est. Águas Moura e Setúbal
+4540 entre EN10 Pontes ou EN10 Est. Águas [nome] e [nome]
 
 4541 entre Setúbal e Estr. Algeruz cruz. Casa gaiato
 
@@ -1823,31 +1825,31 @@ O percurso no interior ou na fronteira do Município de Setúbal das linhas:
 
 4543 entre Setúbal e Estr. Algeruz cruz. Casa Gaiato
 
-4544 entre EN 10 Estação Águas Moura e Setúbal
+4544 entre EN 10 Estação [nome]
 
-4547 entre Setúbal (N252 cruz Estr. Miraventos e Setúbal
+4547 entre Setúbal (N252 cruz [nome]. Miraventos e Setúbal
 
 4548 entre EN10 cruz. R Gâmbia e Setúbal
 
-4549 entre Setúbal (N252 cruz Estr Miraventos e Setúbal
+4549 entre Setúbal (N252 cruz [nome]
 
 4550 entre S. Gonçalo (EN 379 2) e V.N.Azeitão
 
-4551 entre Estr. Baixa Palmela (placa concelho) e Setúbal
+4551 entre [nome]. Baixa Palmela (placa concelho) e Setúbal
 
 4562 entre Setúbal e S. Gonçalo e V. Nog. Azeitão
 
 4632 de Quinta do Conde EN10 Negreiros Ponte a Casal Novo (EN379)
 
-4640 de Azeitão R Escola 3 e Vila Nogueira Azeitão (ESC C+S)
+4640 de Azeitão R Escola 3 e Vila [nome] (ESC C+S)
 
-4641entre Pinhal Negreiros (R Poeta Bocage 20) e Setúbal (ITS)
+4641entre [nome] (R Poeta Bocage 20) e Setúbal (ITS)
 
 4642 entre Aldeia Piedade (Av 25 Abril cruz. Estr Arcos) e Setúbal
 
-4730 entre Quinta Conde EN 10 Negreiros Ponte e Setúbal ITS
+4730 entre Quinta [morada] Negreiros Ponte e Setúbal ITS
 
-4901 entre EN 10 (est. CP Águas Moura) e Setúbal (ITS)
+4901 entre EN 10 (est. [nome]) e Setúbal (ITS)
 
 4906 entre EN 10 (Paragem Maia) e Setúbal (ITS)
 
@@ -1855,7 +1857,7 @@ r) Passe municipal de Sintra:
 
 No operador CP:
 
-Percurso entre as estações de Sintra e Queluz-Belas ou Mira-Sintra Meleças e Queluz-Belas na linha de Sintra oPercurso entre as estações de Mira Sintra-Meleças e Pedra Furada da linha do Oeste
+Percurso entre as estações de Sintra e Queluz-Belas ou Mira-Sintra Meleças e Queluz-Belas na linha de Sintra oPercurso entre as estações de [nome] da linha do Oeste
 
 Nos contratos Carris Metropolitana:
 
@@ -1863,7 +1865,7 @@ Toda a extensão das linhas: 1201, 1202 1204, 1205, 1206, 1208, 1209, 1210, 1211
 
 No percurso no interior ou na fronteira do município de Sintra das seguintes linhas:
 
-1508 entre Almargem Bispo (C.Saúde) e Est Carenque (x) Bº Alto Moinhos ou Est Carenque (x) Est Militar
+1508 entre [nome] (C.Saúde) e Est Carenque (x) Bº Alto Moinhos ou Est Carenque (x) Est Militar
 
 1509 entre Casal Cambra (C. Saúde) e Casal Cambra (Escola)
 
@@ -1879,7 +1881,7 @@ No percurso no interior ou na fronteira do município de Sintra das seguintes li
 
 1521 entre S Marcos (x) McDonalds e Cacém (Est.)
 
-1522 entre Est Consigl Pedros (Fte Esc Primária) e M.Abraão (Est.)
+1522 entre [nome] (Fte Esc Primária) e M.Abraão (Est.)
 
 1523 entre Cacém (Est.) e S.Marcos (Rot.) ou Av. Brasil (Esc Básica)
 
@@ -1897,71 +1899,71 @@ No percurso no interior ou na fronteira do município de Sintra das seguintes li
 
 1531 entre São Marcos (Rotunda) e Av. Brasil (Esc Primária)
 
-1601 entre Av. Pedro IV 8 e Monte Abraão (Est.)
+1601 entre Av. [morada] e Monte Abraão (Est.)
 
 1602 entre Monte Abraão (Est.) e Queluz (4 caminhos)
 
-1603 entre Estr Carenque (x) Estr Militar e R Major Rosa Bastos 139
+1603 entre [nome] (x) Estr Militar e R Major [nome] 139
 
 1612 entre Cacém (est.) e S Marcos (x) McDonald
 
 1613 entre Cacém (est.) e Av. Santa Isabel 1 (Cabra Figa)
 
-1616 entre Est Octávio Pato (centro empr.) ou Nova Urb Otávio Pato e Av. brasil (escola)
+1616 entre [nome] (centro empr.) ou Nova [nome]. brasil (escola)
 
-1617 entre Av. Brasil (Esc Primária) e Est Octávio Pato (c. empres.)
+1617 entre Av. Brasil (Esc Primária) e [nome] (c. empres.)
 
-1622 entre Av. Brasil (Esc Primária) e Est Octávio Pato (c. empres.)
+1622 entre Av. Brasil (Esc Primária) e [nome] (c. empres.)
 
-1623 entre Av. Alfr. César Torres (Rot.) ou Al Linhó (Beloura shopping) e Portela Sintra
+1623 entre Av. Alfr. [nome] (Rot.) ou Al Linhó (Beloura shopping) e Portela Sintra
 
 1624 entre Est Cabo Roca (x) Azóia) e Portela Sintra (Est Norte)
 
 1625 entre Av. Alfredo César Torres Rot. ou Av. Pedro Álvares Cabral (rot.) e Rio de Mouro (Est Sul)
 
-1626 entre Portela Sintra e Av. Alfr.César Torres (Rot. ou casa S. Lucas)
+1626 entre Portela Sintra e Av. Alfr.[nome] (Rot. ou casa [nome])
 
 1627 entre Av. Alfredo César Torres Rot. e Rio de Mouro (Est Sul)
 
 1628 entre Av. Alfredo César Torres Rot. e Rio de Mouro (Est Sul)
 
-1629 entre Alam. Linhó (Beloura) ou Av. Alfredo César Torres - casa S Lucas e Portela Sintra
+1629 entre Alam. Linhó (Beloura) ou Av. Alfredo César Torres - casa S [nome]
 
-1630 entre Av. Alfredo C. Torre (Rot. ou C. S Lucas) e Portela Sintra ou Linhó
+1630 entre Av. Alfredo C. Torre (Rot. ou C. S [nome]) e Portela Sintra ou Linhó
 
-1631 entre Av. P. Álvares Cabral - Fte Bowling e Rio de Mouro (Est Sul)
+1631 entre Av. P. Álvares Cabral - [nome] (Est Sul)
 
 1632 de Estr. Almorquim a Portela Sintra
 
 1633 de Pobral (cruz EN247 R Tomadas) a Portela Sintra
 
-1635 de R Camarões (R Progresso Pinhal) a Almargem Bispo
+1635 de R Camarões (R Progresso Pinhal) a [nome]
 
-1636 entre R. Maj Rosa Bastos 134 e D. Maria (Igreja)
+1636 entre R. Maj Rosa Bastos 134 e [nome] (Igreja)
 
 1637 entre C.Cambra e C. Cambra (Av. Lisboa 116/ 129) e entre Caneças (R. Maj Rosa Bastos 134) e Vale Lobo
 
-1709 de Av. Lisboa (129 /116) a Av. Dinamarca ou Av. Lisboa (x Av. D João)
+1709 de Av. Lisboa (129 /116) a Av. Dinamarca ou Av. Lisboa (x Av. D [nome])
 
-1710 de Av. Lisboa (129 ou 116) a Av. Dinamarca ou Av. Lisboa (x Av. D João)
+1710 de Av. Lisboa (129 ou 116) a Av. Dinamarca ou Av. Lisboa (x Av. D [nome])
 
-1711 de M. Rosa Bastos 134 a C. Cambra de Av. Dinamarca ou Av. Lisboa (x Av. D João I)
+1711 de [nome] 134 a C. Cambra de Av. Dinamarca ou Av. Lisboa (x Av. D João I)
 
-1715 de M. Rosa Bastos 134 a C.Cambra de Av. Dinamarca ou Av. Lisboa (x Av. D João I)
+1715 de [nome] 134 a C.Cambra de Av. Dinamarca ou Av. Lisboa (x Av. D João I)
 
 1716 entre Idanha (Urb Campinas) ou Queluz Belas estação
 
 1717 entre Av. D Pedro IV (Bombeiros ou 8) e Monte Abraão (Est.)
 
-1718 entre Grajal e Est Carenque (x) Est Militar
+1718 entre [nome] (x) Est Militar
 
-1719 entre C. Cambra e Av. Dinamarca ou Av. Lisboa (x D João)
+1719 entre C. Cambra e Av. Dinamarca ou Av. Lisboa (x D [nome])
 
-1720 entre C Cambra e R Lyon e ida a Carenque de Carenque x Bica Costa Estr Carenque (Bº Alto Moinhos pu x Estr Militar)
+1720 entre C Cambra e R Lyon e ida a Carenque de Carenque x [nome] (Bº Alto Moinhos pu x Estr Militar)
 
-1721 entre Av. Elias Garcia 40/25 e Massamá (Casal Olival)
+1721 entre Av. [morada]/25 e Massamá ([nome])
 
-1731 de Cacém (est.) a S Marcos (rot. Mc Donald)
+1731 de Cacém (est.) a S Marcos (rot. [nome])
 
 1733 de S Marcos a Av. Brasil (esc básica)
 
@@ -1969,11 +1971,11 @@ No percurso no interior ou na fronteira do município de Sintra das seguintes li
 
 2621 de Covas Ferro a A-da-Freira
 
-2625 de Pobral (EN247 67) a S João Lampas
+2625 de Pobral (EN247 67) a S [nome]
 
 2626 de Cheleiros EN 9 215 a Portela Sintra
 
-2632 de C. Cambra (C Saúde) a C Cambra (Av. S Tomé Príncipe 25) ou C Silveira (R G Humb Delgado 97)
+2632 de C. Cambra (C Saúde) a C Cambra (Av. [morada]) ou C Silveira (R G Humb Delgado 97)
 
 2702 em C. Cambra (de Av Lisboa 116/ 129 a Av. Dinamarca x R Amesterdão/ Av. Lisboa x D João I)
 
@@ -2003,21 +2005,21 @@ No percurso no interior ou na fronteira do município de Vila Franca de Xira das
 
 2532 de Alverca a Portela x
 
-2533 de Z Ind Granja a Alverca
+2533 de Z [nome] a Alverca
 
 2535 de Quintanilho a V Franca Xira
 
 2536 de Bº Bragadas (R Lenine) por Póvoa a Bº Bragadas
 
-2537 de Z Ind Granja a Póvoa
+2537 de Z [nome] a Póvoa
 
-2538 de Z Ind Granja a Póvoa
+2538 de Z [nome] a Póvoa
 
 2790 de EN10 (ruz Bº Funchal ou supermercado Sta. Iria) a Alverca
 
 2791 de EN10 (ruz Bº Funchal ou super. Sta. Iria) a Alverca Z Industrial
 
-2792 de Arcena a EN115-5 EN115-5 Granja Pq industrial
+2792 de Arcena a EN115-5 EN115-5 [nome] industrial
 
 2794 de Forte Casa a Bº Quintais (pq infantil)
 
@@ -2045,7 +2047,7 @@ A integração dos percursos exclusivamente o percurso no interior ou na frontei
 
 5 Alenquer - V.F. Xira (por Barrada e Z. ind.) entre Ponte Couraça e V. F.Xira
 
-15 Alenquer - V. F. Xira por Santana Carnota entre Quintas (Lg. José Guedes Júnior EM1236) e V. F. Xira
+15 Alenquer - V. F. Xira por Santana Carnota entre Quintas (Lg. [nome] EM1236) e V. F. Xira
 
 21 Alenquer - Lisboa (C.G.) por Carregado entre Pte. Couraça N1 e Povos Bº Gulbenkian
 
@@ -2061,9 +2063,9 @@ A integração dos percursos exclusivamente o percurso no interior ou na frontei
 
 57 Alverca (est.) - Sobral Monte Agraço (p/ Calhandriz), entre Alverca Est. e Bulhaco (por EN 10 ou cruz. Alverca EN10-6)
 
-59 Alhandra - Arruda Vinhos (P/Casal Álamo e S. Romão) entre Alhandra ou Bulhaco (cruz. Alverca N248-3) e Vale Serra (M528-1)
+59 Alhandra - [nome] (P/Casal Álamo e S. Romão) entre Alhandra ou Bulhaco (cruz. Alverca N248-3) e Vale Serra (M528-1)
 
-97 Arruda Vinhos e Lisboa (CG) por P. Santa Iria, entre Alverca (urb. Malvarosa EN116) e Póvoa Santa Iria
+97 [nome] (CG) por P. Santa Iria, entre Alverca (urb. Malvarosa EN116) e Póvoa Santa Iria
 
 ## ANEXO II — Termos e condições de utilização e comercialização
 
@@ -2275,7 +2277,7 @@ I - Metodologia de compensação
 
 5 - Para o apuramento dos valores referidos nos pontos anteriores, são estabelecidas as seguintes regras:
 
-5.1 - Valor Máximo de Compensação Anual (VMC) ao sistema, em que:
+5.1 - Valor [nome] Anual (VMC) ao sistema, em que:
 
 5.1.1 - Corresponde ao valor máximo anual, necessário para compensar adequadamente o sistema de transporte objeto do presente Regulamento pelo cumprimento das OSP tarifárias. Tendo como referência a receita total do sistema obtida no ano de 2019, incluindo o pagamento de compensações, atualizada com as Taxas de Atualização Tarifária ("TAT"), o valor máximo a compensar corresponde ao valor necessário para atingir essa referência, assumindo a receita de bilheteira expectável para um ano civil completo, estável, de Programa de Apoio à Redução Tarifária ("PART") e sem pandemia;
 
@@ -2283,7 +2285,7 @@ I - Metodologia de compensação
 
 5.1.3 - O VMC é atualizado anualmente, de acordo com a TAT calculada e divulgada em cada ano pela Autoridade da Mobilidade e dos Transportes ("AMT"), partindo do valor para o ano de referência - 2023.
 
-5.2 - Número Máximo de Passes a compensar anualmente (NumNavExc), em que:
+5.2 - Número [nome] a compensar anualmente (NumNavExc), em que:
 
 5.2.1 - Este número é fixo, estipulado no valor de 8.472.279 (oito milhões, quatrocentos e setenta e dois mil, duzentos e setenta e nove) passes, não sendo objeto de atualizações anuais;
 
@@ -2565,22 +2567,22 @@ Apuramento Final no 1.º ano de vigência da nova redação
 
 VI - Decisões de atualização tarifária dos passes navegante inferior à TAT
 
-22 - O Valor Máximo de Compensação para o ano de referência - 2023 - foi fixado de forma a internalizar as decisões de congelamento dos preços dos Passes Navegante de 2019 até 2023.
+22 - O Valor [nome] para o ano de referência - 2023 - foi fixado de forma a internalizar as decisões de congelamento dos preços dos Passes Navegante de 2019 até 2023.
 
 23 - De futuro, num cenário de atualização tarifária dos Passes Navegante inferior à TAT:
 
 23.1 - Quando tal decisão resulte de acordo das Autoridades de Transporte, cada uma dessas Autoridades assume o eventual défice gerado nas suas receitas e/ou nas receitas dos Operadores que tutela, independente de quem seja a Autoridade Tarifária;
 
-23.2 - Quando tal decisão seja financiada por uma das Autoridades de Transporte da AML, o valor desse financiamento é distribuído mensalmente pelos Operadores de acordo com a quota de repartição dinâmica e conforme expressões seguintes:
+23.2 - Quando tal decisão seja financiada por uma das Autoridades de Transporte [nome], o valor desse financiamento é distribuído mensalmente pelos Operadores de acordo com a quota de repartição dinâmica e conforme expressões seguintes:
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/0/0.png) |
 | --- |
 
 em que,
 
-Cong Nav - Financiamento mensal atribuído ao sistema pela decisão de congelamento do preço dos passes Navegante;
+[nome] - Financiamento mensal atribuído ao sistema pela decisão de congelamento do preço dos passes Navegante;
 
-Cong Nav(índice i) - Parcela de financiamento mensal atribuída ao Operador i, pela decisão de congelamento do preço dos passes Navegante;
+[nome](índice i) - Parcela de financiamento mensal atribuída ao Operador i, pela decisão de congelamento do preço dos passes Navegante;
 
 TAT(índice AMT) - Taxa de atualização tarifária divulgada pela AMT para vigorar nesse ano;
 

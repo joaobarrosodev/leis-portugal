@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53922
 title: Autorização da CNPD n.º 3576/2013
 short_title: null
-summary: MÓNICA RUTE BERNARDES DE ALMEIDA CARREIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MÓNICA RUTE BERNARDES DE ALMEIDA CARREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processos n° 8929/08 1
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 3S'76 /2013
-Mónica Rute Bernardes de Almeida Carreira veio notificar um tratamento de dados de videovigilância. (Av. D. José Alves Correia da Silva n°123, Loja 16, 2495-402 Fátima)
+[nome] veio notificar um tratamento de dados de videovigilância. ([morada])
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras no balcão e zona de serviço de clientes.
 Através da deliberação n.º 61/2004, de 19 de abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ DE PROTECÇÃO DE DADOS
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a recolha de imagens nas zonas de mesas, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais, pelo que a recolha de imagens de vista geral da pastelaria deve confinar-se ao balcão de atendimento e zona de caixa.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Mónica Rute Bernardes de Almeida Carreira.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.
@@ -123,7 +123,7 @@ DE PROTECÇAO DE DADOS as imagens de terceiros. Quando estiverem em causa imagen
 11. Não é autorizada a recolha de imagens nas zonas de mesas, pois essa captação de imagens mostra-se desnecessária e excessiva para os direitos dos titulares, face à finalidade prosseguida pelo presente tratamento, pelo que as câmaras que abrangem a recolha da vista geral do interior da pastelaria, devem confinar-se ao balcão de atendimento e zona de caixa.
 Notificada a entidade responsável para se pronunciar nos termos dos artigos 100.° e 101.° do CPA, e a mesma nada tendo dito o prazo estabelecido, determina-se converter o projeto de autorização de 26 de fevereiro de 2013 na presente autorização.
 Lisboa, 30 co~ide 2013
-Ana Roque, Carlos Lobo, Helena António, Vasco Almeida, Luís Paiva de Andrade (Relator), Luis Barroso
+Ana Roque, Carlos Lobo, Helena António, Vasco [nome], Luís Paiva de Andrade (Relator), Luis Barroso
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

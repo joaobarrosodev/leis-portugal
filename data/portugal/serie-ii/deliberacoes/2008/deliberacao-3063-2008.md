@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Porto, E.P.E. de 30-10-2008, no uso de competência delegada, autorizada a colocação na situação de mobilidade especial voluntária, de acordo com o estipulado no ponto 4 do artigo 11.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575) de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991) de 20 de Fevereiro, os funcionários a seguir mencionados:
 
-Adácio Silva Ambrósio.
+[nome].
 
 Vínculo - Nomeação definitiva.
 
@@ -102,7 +104,7 @@ Categoria - Auxiliar de Acção Médica Principal.
 
 Escalão 6, Índice 254.
 
-Manuel Alves Monteiro.
+[nome].
 
 Vínculo - Nomeação definitiva.
 
@@ -112,7 +114,7 @@ Categoria - Encarregado de Sector.
 
 Escalão 3, Índice 259.
 
-Otília Maria Santos Silva.
+[nome].
 
 Vínculo - Nomeação definitiva.
 

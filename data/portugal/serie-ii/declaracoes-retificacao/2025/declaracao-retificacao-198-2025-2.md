@@ -4,7 +4,7 @@ id: pt:dre:908254075:por
 title: Declaração de Retificação n.º 198/2025/2
 short_title: null
 summary: Declara sem efeito o Louvor n.º 1522/2024, de 25 de outubro, referente à atribuição de voto de agradecimento, reconhecimento
-  e louvor público à trabalhadora Sandra Maria Taranta Gregório.
+  e louvor público à trabalhadora [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 198/2025/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 5, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, S. A., em 30 de julho de 2024, e obtido parecer favorável da entidade emitente, declara-se sem efeito o [Louvor n.º 1522/2024](https://diariodarepublica.pt/dr/detalhe/louvor/1522-2024-893148787), publicado no Diário da República, 2.ª série, n.º 208, de 25 de outubro de 2024, referente à atribuição de voto de agradecimento, reconhecimento e louvor público à trabalhadora Sandra Maria Taranta Gregório, decorrente de ter sido publicado em duplicado o teor deste ato.
+Para os devidos efeitos, observado o disposto nos n.os2, 5, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, S. A., em 30 de julho de 2024, e obtido parecer favorável da entidade emitente, declara-se sem efeito o [Louvor n.º 1522/2024](https://diariodarepublica.pt/dr/detalhe/louvor/1522-2024-893148787), publicado no Diário da República, 2.ª série, n.º 208, de 25 de outubro de 2024, referente à atribuição de voto de agradecimento, reconhecimento e louvor público à trabalhadora [nome], decorrente de ter sido publicado em duplicado o teor deste ato.
 
 17 de fevereiro de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

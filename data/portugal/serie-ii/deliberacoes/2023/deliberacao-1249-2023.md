@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:261868748:por
 title: Deliberação n.º 1249/2023
 short_title: null
-summary: Redução de horário (41h/semana) - assistente graduado hospitalar - medicina intensiva - Maria Dulce Pinto Pascoalinho
+summary: Redução de horário (41h/semana) - assistente graduado hospitalar - medicina intensiva - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1249/2023
 
-Por deliberação de 9 de novembro de 2023 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizada, à Assistente Graduado Hospitalar, da Especialidade de Medicina Intensiva, Maria Dulce Pinto Pascoalinho, do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano E. P. E., em regime de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a redução de uma hora do seu horário semanal com efeitos a 20/11/2023 (passando para 41 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do Dec. Lei n.º 266-D/2012 de 31/12. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 9 de novembro de 2023 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizada, à Assistente Graduado Hospitalar, da Especialidade de Medicina Intensiva, [nome], do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano E. P. E., em regime de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a redução de uma hora do seu horário semanal com efeitos a 20/11/2023 (passando para 41 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do Dec. Lei n.º 266-D/2012 de 31/12. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de novembro de 2023. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:789381:por
 title: Portaria n.º 34/2009
 short_title: null
-summary: Promoção ao posto de alferes do aspirante de veterinária n.º 2011003, Hugo Manuel Espadilha Rosa, da GNR
+summary: Promoção ao posto de alferes do aspirante de veterinária n.º [número], [nome], da GNR
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Tornando-se necessário preencher um lugar do quadro de saúde/veterinária da G
 
 Veterinária:
 
-Aspirante 2011003, Hugo Manuel Espadilha Rosa.
+Aspirante [número], [nome].
 
 Este militar é inscrito na lista de antiguidade no seu posto e quadro, nos termos do n.º 2, contando a antiguidade desde 1 de Outubro de 2006, nos termos do n.º 3, ambos do artigo 195.º do Estatuto dos Militares da Guarda Nacional Republicana, data a partir da qual lhe é devido o vencimento do novo posto, por força do n.º 2 do artigo 133.º do mesmo Estatuto.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:857348378:por
 title: Deliberação n.º 386/2024
 short_title: null
-summary: Nomeação da licenciada Catarina Natércia de Sousa Duarte, em regime de substituição, como diretora de serviços de
-  Proteção de Dados, Auditoria e Prevenção da Corrupção.
+summary: Nomeação da licenciada [nome], em regime de substituição, como diretora de serviços de Proteção de Dados, Auditoria
+  e Prevenção da Corrupção.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Catarina Natércia de Sousa Duarte, em regime de substituição, como Diretora de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT), na dependência hierárquica do conselho diretivo da AIMA, I. P..
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT), na dependência hierárquica do conselho diretivo da AIMA, I. P..
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT), o cargo de dirigente intermédio de 2.º grau.
 
@@ -111,48 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Dados Biográficos:
-
-Nome: Catarina Natércia de Sousa Duarte
-
-Data de Nascimento: 8 de fevereiro de 1982
-
-Nacionalidade: portuguesa
-
-Habilitações académicas:
-
-2012: Pós-Graduação em Gestão de Organizações sem Fins Lucrativos pela University of Porto Business School;
-
-2006: Licenciatura em Direito, Faculdade de Direito da Universidade do Porto.
-
-Especializações e formações relevantes:
-
-2023: Controlo Interno e Gestão do Risco promovido pelo INA;
-
-2021: Auditorias ao Modelo de Implementação de RGPD nas Entidades Públicas, promovido pelo IGAP;
-
-2021: Curso de Especialização Data Protection Officer (DPO) promovido pela Academia Rumos;
-
-2021: MBA em Auditoria Interna promovido pela Coimbra Business School, ISCAC;
-
-2021: Curso Gestão da Qualidade e Auditorias Internas promovido pela Certform - Escola de Formação Pratica 2009: Curso de Formação Pedagógica Inicial de Formadores promovido pela Certform - Escola de Formação Prática.
-
-Experiência Profissional:
-
-2020-2023: técnica superior com funções de coordenação do Gabinete de Auditoria Interna e Proteção de Dados do Alto Comissariado para as Migrações, I. P.;
-
-2021-2023: encarregada de proteção de dados (EPD/DPO) do Alto Comissariado para as Migrações, I. P.;
-
-2022-2023: responsável pelo Cumprimento Normativo Alto Comissariado para as Migrações, I. P.;
-
-2018-2020: técnica superior, Jurista no Gabinete de Apoio Jurídico do Centro Nacional de Apoio à Integração de Migrantes, Norte do Alto Comissariado as Migrações, I. P.;
-
-2011-2018: mediadora sociocultural, Jurista no Alto Comissariado para as Migrações, I. P.
-
-2010-2011: jurista, Programa de Estágios Profissionais na Administração Pública Central, no Instituto de Segurança Social I. P., Centro Distrital do Porto;
-
-2007-2010: jurista, Comissão de Coordenação e Desenvolvimento Regional do Norte, Porto
-
-2010: Advogada, Agregação à Ordem dos Advogados Portugueses, com inscrição suspensa a pedido da própria desde 2011.
+[…]
 
 317476864

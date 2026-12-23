@@ -4,7 +4,7 @@ id: pt:dre:1160749677:por
 title: Deliberação n.º 949/2026
 short_title: null
 summary: Nomeação em regime de comissão de serviço para o cargo de técnica superior diretora da Unidade Local de Saúde de
-  Braga, E. P. E., da Dr.ª Maria Joana Bruno de Sousa Neto.
+  Braga, E. P. E., da Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 949/2026
 
-Em cumprimento da deliberação do Conselho de Administração da Unidade local de Saúde de Braga, E. P. E., datada de 13/08/2026, sob proposta da comissão de análise designada para o efeito, torna-se público que foi concluído Procedimento de acolhimento de manifestações de interesse ― área gestão organizacional - Técnico Superior Diretor(a), aberto pelo [Aviso (extrato) n.º 3369/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3369-2026-1049508933), publicado no Diário da República, 2.ª série, n.º 32, de 16 de fevereiro, tendo sido nomeado a Dr.ª Maria Joana Bruno de Sousa Neto, em regime de comissão de serviço, como Técnica Superior Diretora, com efeitos a 01 setembro de 2026.
+Em cumprimento da deliberação do Conselho de Administração da Unidade local de Saúde de Braga, E. P. E., datada de 13/08/2026, sob proposta da comissão de análise designada para o efeito, torna-se público que foi concluído Procedimento de acolhimento de manifestações de interesse ― área gestão organizacional - Técnico Superior Diretor(a), aberto pelo [Aviso (extrato) n.º 3369/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3369-2026-1049508933), publicado no Diário da República, 2.ª série, n.º 32, de 16 de fevereiro, tendo sido nomeado a Dr.ª [nome], em regime de comissão de serviço, como Técnica Superior Diretora, com efeitos a 01 setembro de 2026.
 
 13 de agosto de 2026. - O Presidente do Conselho de Administração, Américo dos Santos Afonso.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2417984:por
 title: Portaria n.º 946/2009
 short_title: null
-summary: Promoção ao posto de TEN do ALF NAV 130720-H, Nuno Pestana Jardim e do ALF NAV 129813-F, Tiago Corte-Real Rêgo Andrade
+summary: Promoção ao posto de TEN do ALF NAV [número], [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,14 +96,14 @@ Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencio
 
 Quadro de oficiais NAV
 
-Tenente, os: ALF NAV 130720 H Nuno Pestana Jardim BA1
+Tenente, os: ALF NAV [número] H [nome] BA1
 
-ALF NAV 129813 F Tiago Corte-Real Rêgo Andrade BA6
+ALF NAV [número] F [nome] BA6
 
 Contam a antiguidade e os efeitos administrativos desde 1 Out 2008.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do D. L. n.º 328/99, de 18 Ago.
 
-4 de Março de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, Victor Manuel Lourenço Morato, TGEN/PILAV.
+4 de Março de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, [nome], TGEN/PILAV.
 
 202389706

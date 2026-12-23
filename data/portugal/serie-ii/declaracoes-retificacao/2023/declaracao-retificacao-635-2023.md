@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +105,11 @@ deve ler-se:
 
 Onde se lê:
 
-«Doutor Akhilesh Rai, Investigador Doutorado de Nível Inicial, do Centro Neurociências e Biologia Celular e do Instituto de Investigação Interdisciplinar da Universidade de Coimbra»
+«Doutor [nome], Investigador Doutorado de Nível Inicial, do Centro Neurociências e Biologia Celular e do Instituto de Investigação Interdisciplinar da Universidade de Coimbra»
 
 deve ler-se:
 
-«Doutor Lino da Silva Ferreira, investigador-coordenador, da Faculdade de Medicina, da Universidade de Coimbra»
+«Doutor [nome], investigador-coordenador, da Faculdade de Medicina, da Universidade de Coimbra»
 
 7 de agosto de 2023. - A Chefe de Divisão de Recrutamento e Gestão de Contratos, Lília Sofia Lopes Marques.
 

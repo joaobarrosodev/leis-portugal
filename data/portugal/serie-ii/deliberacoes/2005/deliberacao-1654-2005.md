@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1654/2005
 
-Deliberação n.º 1654/2005. - O conselho administrativo da Faculdade de Medicina Dentária da Universidade de Lisboa, em reunião de 8 de Novembro de 2005, para melhor organização, facilidade de procedimentos, desburocratização e gestão mais eficiente, deliberou delegar no director da Faculdade, Prof. Doutor António Vasconcelos Tavares, no vice-director, Prof. Doutor Mário Filipe Bernardo, e no secretário, Dr. Dário Teixeira Vilela, a assinatura de contratos ou outros documentos relacionados com o aluguer de espaços a entidades externas.
+Deliberação n.º 1654/2005. - O conselho administrativo da Faculdade de Medicina Dentária da Universidade de Lisboa, em reunião de 8 de Novembro de 2005, para melhor organização, facilidade de procedimentos, desburocratização e gestão mais eficiente, deliberou delegar no director da Faculdade, Prof. [nome], no vice-director, Prof. [nome], e no secretário, Dr. [nome], a assinatura de contratos ou outros documentos relacionados com o aluguer de espaços a entidades externas.
 
 2 de Dezembro de 2005. - O Director, António Vasconcelos Tavares.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Regulamento n.º 255/2007
 
-O Dr. Carlos Alberto da Nazaré Almeida, vice-presidente da Câmara Municipal de Rio Maior, torna público, em conformidade com a deliberação tomada pela Câmara Municipal em sua reunião ordinária realizada em 11 de Julho do corrente ano e nos termos e para os efeitos do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, que se encontra em apreciação pública, pelo prazo de 30 dias contados da data da publicação do presente aviso no Diário da República, 2.ª série, o projecto de regulamento de exploração da estação central de camionagem de Rio Maior.
+O Dr. [nome], vice-presidente da Câmara Municipal de Rio Maior, torna público, em conformidade com a deliberação tomada pela Câmara Municipal em sua reunião ordinária realizada em 11 de Julho do corrente ano e nos termos e para os efeitos do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, que se encontra em apreciação pública, pelo prazo de 30 dias contados da data da publicação do presente aviso no Diário da República, 2.ª série, o projecto de regulamento de exploração da estação central de camionagem de Rio Maior.
 
 Durante esse período poderão os interessados formular por escrito as reclamações, observações ou sugestões que entendam por convenientes, as quais deverão ser dirigidas ao presidente da Câmara Municipal de Rio Maior.
 

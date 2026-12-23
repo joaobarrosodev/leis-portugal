@@ -4,7 +4,7 @@ id: pt:dre:1533915:por
 title: Portaria n.º 927/2009
 short_title: null
 summary: Concede a medalha de ouro de filantropia e dedicação, grau «Ouro», ao coronel da Polícia Militar do Estado do Paraná,
-  Brasil, Jorge Luiz Thais Martins
+  Brasil, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 927/2009
 
-Manda o Chefe do Estado Maior da Armada, em harmonia com a proposta do Director do Instituto de Socorros a Náufragos, que seja concedida a medalha de ouro de filantropia e dedicação, ao Coronel da Polícia Militar do Estado do Paraná, Brasil, Jorge Luiz Thais Martins, pela sua dedicação à causa da salvaguarda da vida humana no mar e pela forma empenhada como abraçou e impulsionou o desenvolvimento da cooperação entre a DGAM-ISN e a SOBRASA, muito contribuindo para uma maior eficácia e sucesso da actividade de salvamento marítimo, socorro a náufragos e assistência a banhistas em Portugal, prestando um relevante serviço ao Instituto de Socorros a Náufragos, à DGAM e à Marinha.
+Manda o Chefe do Estado Maior da Armada, em harmonia com a proposta do Director do Instituto de Socorros a Náufragos, que seja concedida a medalha de ouro de filantropia e dedicação, ao Coronel da Polícia Militar do Estado do Paraná, Brasil, [nome], pela sua dedicação à causa da salvaguarda da vida humana no mar e pela forma empenhada como abraçou e impulsionou o desenvolvimento da cooperação entre a DGAM-ISN e a SOBRASA, muito contribuindo para uma maior eficácia e sucesso da actividade de salvamento marítimo, socorro a náufragos e assistência a banhistas em Portugal, prestando um relevante serviço ao Instituto de Socorros a Náufragos, à DGAM e à Marinha.
 
 8 de Setembro de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

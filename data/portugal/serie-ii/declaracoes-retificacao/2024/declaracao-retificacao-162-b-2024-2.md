@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,7 +186,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Santa Joana | 7 158 | 1 | 4 |
 |  |  |  | Eixo e Eirol | 5 389 | 3 | 1 |
 |  |  |  | Requeixo, Nossa Senhora de Fátima e Nariz | 4 010 | 1 | 2 |
-|  |  |  | União das freguesias de Glória e Vera Cruz | 17 740 | 12 | 17 |
+|  |  |  | União das freguesias de Glória e [nome] | 17 740 | 12 | 17 |
 |  |  | CASTELO DE PAIVA | 14 003 | 5 | 2 |  |
 |  |  |  | Fornos | 1 093 | 0 | 0 |
 |  |  |  | Real | 1 062 | 1 | 1 |
@@ -212,7 +214,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Lourosa | 7 710 | 0 | 0 |
 |  |  |  | Milheirós de Poiares | 3 242 | 0 | 0 |
 |  |  |  | Mozelos | 6 602 | 0 | 5 |
-|  |  |  | Nogueira da Regedoura | 5 225 | 1 | 0 |
+|  |  |  | [nome] | 5 225 | 1 | 0 |
 |  |  |  | São Paio de Oleiros | 3 482 | 0 | 0 |
 |  |  |  | Paços de Brandão | 4 342 | 2 | 0 |
 |  |  |  | Rio Meão | 4 469 | 0 | 0 |
@@ -265,11 +267,11 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Esmoriz | 11 028 | 9 | 1 |
 |  |  |  | Maceda | 3 185 | 1 | 0 |
 |  |  |  | Válega | 6 181 | 0 | 0 |
-|  |  |  | União das freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã | 27 064 | 12 | 5 |
+|  |  |  | União das freguesias de Ovar, São João, Arada e São Vicente de [nome] | 27 064 | 12 | 5 |
 |  |  | SÃO JOÃO DA MADEIRA | 19 530 | 6 | 115 |  |
 |  |  |  | São João da Madeira | 19 530 | 6 | 115 |
 |  |  | SEVER DO VOUGA | 10 296 | 1 | 2 |  |
-|  |  |  | Couto de Esteves | 708 | 0 | 0 |
+|  |  |  | [nome] | 708 | 0 | 0 |
 |  |  |  | Pessegueiro do Vouga | 1 586 | 0 | 0 |
 |  |  |  | Rocas do Vouga | 1 452 | 0 | 0 |
 |  |  |  | Sever do Vouga | 2 332 | 1 | 2 |
@@ -305,7 +307,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | São Barnabé | 341 | 5 | 2 |
 |  |  |  | Aldeia dos Fernandes | 503 | 1 | 1 |
 |  |  |  | União das freguesias de Almodôvar e Graça dos Padrões | 3 390 | 7 | 20 |
-|  |  |  | União das freguesias de Santa Clara-a-Nova e Gomes Aires | 714 | 4 | 0 |
+|  |  |  | União das freguesias de Santa Clara-a-Nova e [nome] | 714 | 4 | 0 |
 |  |  | ALVITO | 1 848 | 7 | 2 |  |
 |  |  |  | Alvito | 937 | 6 | 2 |
 |  |  |  | Vila Nova da Baronia | 911 | 1 | 0 |
@@ -441,7 +443,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Galegos (Santa Maria) | 2 560 | 0 | 0 |
 |  |  |  | Galegos (São Martinho) | 1 706 | 0 | 0 |
 |  |  |  | Tamel (São Veríssimo) | 2 710 | 2 | 0 |
-|  |  |  | Silva | 804 | 0 | 0 |
+|  |  |  | [nome] | 804 | 0 | 0 |
 |  |  |  | Ucha | 1 298 | 0 | 0 |
 |  |  |  | Várzea | 1 628 | 0 | 0 |
 |  |  |  | Vila Seca | 976 | 0 | 0 |
@@ -520,7 +522,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Borba de Montanha | 1 136 | 0 | 0 |
 |  |  |  | Codeçoso | 371 | 0 | 0 |
 |  |  |  | Fervença | 1 094 | 0 | 0 |
-|  |  |  | Moreira do Castelo | 555 | 3 | 0 |
+|  |  |  | [nome] | 555 | 3 | 0 |
 |  |  |  | Rego | 1 109 | 5 | 1 |
 |  |  |  | Ribas | 828 | 0 | 0 |
 |  |  |  | Basto (São Clemente) | 1 368 | 0 | 0 |
@@ -922,7 +924,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Cabeça Boa | 380 | 0 | 0 |
 |  |  |  | Carviçais | 611 | 2 | 0 |
 |  |  |  | Castedo | 161 | 1 | 0 |
-|  |  |  | Horta da Vilariça | 285 | 0 | 0 |
+|  |  |  | [nome] | 285 | 0 | 0 |
 |  |  |  | Larinho | 399 | 2 | 0 |
 |  |  |  | Lousa | 402 | 0 | 0 |
 |  |  |  | Mós | 149 | 0 | 0 |
@@ -1045,7 +1047,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Fatela | 466 | 5 | 0 |
 |  |  |  | Lavacolhos | 211 | 0 | 0 |
 |  |  |  | Orca | 505 | 0 | 0 |
-|  |  |  | Pêro Viseu | 675 | 1 | 0 |
+|  |  |  | [nome] | 675 | 1 | 0 |
 |  |  |  | Silvares | 925 | 1 | 0 |
 |  |  |  | Soalheira | 810 | 0 | 0 |
 |  |  |  | Souto da Casa | 717 | 0 | 0 |
@@ -1089,7 +1091,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Penamacor | 1 096 | 6 | 12 |
 |  |  |  | Salvador | 277 | 0 | 0 |
 |  |  |  | Vale da Senhora da Póvoa | 188 | 0 | 0 |
-|  |  |  | União das freguesias de Aldeia do Bispo, Águas e Aldeia de João Pires | 817 | 2 | 5 |
+|  |  |  | União das freguesias de Aldeia do Bispo, [nome] | 817 | 2 | 5 |
 |  |  |  | União das freguesias de Pedrógão de São Pedro e Bemposta | 456 | 0 | 2 |
 |  |  | PROENÇA-A-NOVA | 6 616 | 9 | 4 |  |
 |  |  |  | Montes da Senhora | 569 | 7 | 1 |
@@ -1213,7 +1215,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Arazede | 4 642 | 1 | 1 |
 |  |  |  | Carapinheira | 2 430 | 2 | 0 |
 |  |  |  | Liceia | 949 | 0 | 0 |
-|  |  |  | Meãs do Campo | 1 472 | 1 | 2 |
+|  |  |  | [nome] | 1 472 | 1 | 2 |
 |  |  |  | Pereira | 2 875 | 2 | 0 |
 |  |  |  | Santo Varão | 1 613 | 2 | 0 |
 |  |  |  | Seixo de Gatões | 1 162 | 0 | 0 |
@@ -1310,7 +1312,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Arcos | 858 | 0 | 0 |
 |  |  |  | Glória | 383 | 1 | 0 |
 |  |  |  | Évora Monte (Santa Maria) | 416 | 3 | 2 |
-|  |  |  | São Domingos de Ana Loura | 245 | 2 | 0 |
+|  |  |  | São Domingos de [nome] | 245 | 2 | 0 |
 |  |  |  | Veiros | 754 | 0 | 0 |
 |  |  |  | União das freguesias de Estremoz (Santa Maria e Santo André) | 6 826 | 1 | 2 |
 |  |  |  | União das freguesias de São Bento do Cortiço e Santo Estêvão | 576 | 3 | 0 |
@@ -1512,7 +1514,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | União das freguesias de Algodres, Vale de Afonsinho e Vilar de Amargo | 382 | 0 | 0 |
 |  |  |  | União das freguesias de Almofala e Escarigo | 238 | 0 | 0 |
 |  |  |  | União das freguesias de Cinco Vilas e Reigada | 322 | 0 | 0 |
-|  |  |  | União das freguesias de Freixeda do Torrão, Quintã de Pêro Martins e Penha de Águia | 431 | 0 | 1 |
+|  |  |  | União das freguesias de Freixeda do Torrão, [nome] | 431 | 0 | 1 |
 |  |  |  | União das freguesias do Colmeal e Vilar Torpim | 224 | 0 | 0 |
 |  |  | FORNOS DE ALGODRES | 4 211 | 1 | 3 |  |
 |  |  |  | Algodres | 290 | 0 | 0 |
@@ -1557,9 +1559,9 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Codesseiro | 211 | 0 | 0 |
 |  |  |  | Faia | 166 | 0 | 0 |
 |  |  |  | Famalicão | 454 | 0 | 0 |
-|  |  |  | Fernão Joanes | 234 | 0 | 0 |
-|  |  |  | Gonçalo Bocas | 206 | 0 | 0 |
-|  |  |  | João Antão | 116 | 1 | 0 |
+|  |  |  | [nome] | 234 | 0 | 0 |
+|  |  |  | [nome] | 206 | 0 | 0 |
+|  |  |  | [nome] | 116 | 1 | 0 |
 |  |  |  | Maçainhas | 964 | 0 | 0 |
 |  |  |  | Marmeleiro | 369 | 0 | 0 |
 |  |  |  | Meios | 171 | 1 | 0 |
@@ -1584,7 +1586,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Jarmelo São Pedro | 261 | 0 | 0 |
 |  |  |  | União de freguesias de Avelãs de Ambom e Rocamondo | 154 | 0 | 0 |
 |  |  |  | União de freguesias de Corujeira e Trinta | 478 | 0 | 0 |
-|  |  |  | União de freguesias de Mizarela, Pêro Soares e Vila Soeiro | 223 | 3 | 0 |
+|  |  |  | União de freguesias de Mizarela, [nome] | 223 | 3 | 0 |
 |  |  |  | União de freguesias de Pousade e Albardo | 261 | 1 | 0 |
 |  |  |  | União de freguesias de Rochoso e Monte Margarida | 248 | 1 | 0 |
 |  |  |  | Adão | 292 | 0 | 0 |
@@ -1614,7 +1616,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Pala | 543 | 0 | 0 |
 |  |  |  | Pinhel | 3 189 | 0 | 0 |
 |  |  |  | Pínzio | 340 | 0 | 0 |
-|  |  |  | Souro Pires | 523 | 0 | 0 |
+|  |  |  | [nome] | 523 | 0 | 0 |
 |  |  |  | Vascoveiro | 189 | 0 | 0 |
 |  |  |  | Agregação das freguesias Sul de Pinhel | 378 | 0 | 0 |
 |  |  |  | Alverca da Beira/Bouça Cova | 460 | 0 | 0 |
@@ -1686,7 +1688,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Granja | 160 | 0 | 0 |
 |  |  |  | Guilheiro | 140 | 0 | 0 |
 |  |  |  | Moimentinha | 203 | 0 | 0 |
-|  |  |  | Moreira de Rei | 467 | 0 | 0 |
+|  |  |  | [nome] | 467 | 0 | 0 |
 |  |  |  | Palhais | 179 | 0 | 0 |
 |  |  |  | Póvoa do Concelho | 276 | 0 | 0 |
 |  |  |  | Reboleiro | 200 | 0 | 0 |
@@ -1731,7 +1733,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | União das freguesias de Pataias e Martingança | 6 057 | 0 | 0 |
 |  |  | ALVAIÁZERE | 5 736 | 2 | 11 |  |
 |  |  |  | Almoster | 525 | 0 | 1 |
-|  |  |  | Maçãs de Dona Maria | 1 406 | 0 | 7 |
+|  |  |  | Maçãs de Dona [nome] | 1 406 | 0 | 7 |
 |  |  |  | Pelmá | 680 | 0 | 0 |
 |  |  |  | Alvaiázere | 1 576 | 2 | 1 |
 |  |  |  | Pussos São Pedro | 1 549 | 0 | 2 |
@@ -1949,7 +1951,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Rio de Mouro | 41 379 | 21 | 159 |
 |  |  |  | Casal de Cambra | 10 484 | 7 | 33 |
 |  |  |  | União das freguesias de Agualva e Mira-Sintra | 35 224 | 13 | 74 |
-|  |  |  | União das freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar | 14 648 | 7 | 15 |
+|  |  |  | União das freguesias de Almargem do Bispo, [nome] | 14 648 | 7 | 15 |
 |  |  |  | União das freguesias do Cacém e São Marcos | 32 160 | 5 | 116 |
 |  |  |  | União das freguesias de Massamá e Monte Abraão | 42 073 | 58 | 197 |
 |  |  |  | União das freguesias de Queluz e Belas | 44 733 | 44 | 244 |
@@ -2099,7 +2101,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Vila Chã do Marão | 831 | 1 | 0 |
 |  |  |  | União das freguesias de Aboadela, Sanche e Várzea | 1 590 | 2 | 0 |
 |  |  |  | União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão | 10 735 | 2 | 1 |
-|  |  |  | União das freguesias de Bustelo, Carneiro e Carvalho de Rei | 800 | 0 | 0 |
+|  |  |  | União das freguesias de Bustelo, Carneiro e [nome] | 800 | 0 | 0 |
 |  |  |  | União das freguesias de Figueiró (Santiago e Santa Cristina) | 3 648 | 0 | 0 |
 |  |  |  | União das freguesias de Freixo de Cima e de Baixo | 3 229 | 0 | 0 |
 |  |  |  | União das freguesias de Olo e Canadelo | 506 | 2 | 0 |
@@ -2169,13 +2171,13 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Águas Santas | 23 216 | 4 | 5 |
 |  |  |  | Folgosa | 3 003 | 3 | 2 |
 |  |  |  | Milheirós | 3 926 | 0 | 0 |
-|  |  |  | Moreira | 11 289 | 7 | 2 |
+|  |  |  | [nome] | 11 289 | 7 | 2 |
 |  |  |  | São Pedro Fins | 1 623 | 0 | 1 |
 |  |  |  | Vila Nova da Telha | 5 306 | 7 | 0 |
 |  |  |  | Pedrouços | 10 088 | 2 | 5 |
 |  |  |  | Castêlo da Maia | 16 118 | 10 | 10 |
 |  |  |  | Cidade da Maia | 35 118 | 10 | 11 |
-|  |  |  | Nogueira e Silva Escura | 7 228 | 0 | 0 |
+|  |  |  | [nome] | 7 228 | 0 | 0 |
 |  |  | MARCO DE CANAVESES | 45 380 | 4 | 8 |  |
 |  |  |  | Banho e Carvalhosa | 1 093 | 0 | 0 |
 |  |  |  | Constance | 1 390 | 0 | 0 |
@@ -2272,7 +2274,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Estela | 2 329 | 0 | 0 |
 |  |  |  | Laundos | 1 875 | 0 | 0 |
 |  |  |  | Rates | 2 247 | 0 | 0 |
-|  |  |  | União das freguesias de Aver-o-Mar, Amorim e Terroso | 13 286 | 0 | 5 |
+|  |  |  | União das freguesias de Aver-o-Mar, [nome] | 13 286 | 0 | 5 |
 |  |  |  | União das freguesias de Aguçadoura e Navais | 5 254 | 0 | 0 |
 |  |  |  | União das freguesias da Póvoa de Varzim, Beiriz e Argivai | 33 274 | 12 | 24 |
 |  |  | SANTO TIRSO | 61 926 | 20 | 9 |  |
@@ -2556,7 +2558,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  | SEIXAL | 144 952 | 227 | 1 033 |  |
 |  |  |  | Amora | 42 183 | 77 | 662 |
 |  |  |  | Corroios | 43 407 | 26 | 159 |
-|  |  |  | Fernão Ferro | 19 591 | 23 | 39 |
+|  |  |  | [nome] | 19 591 | 23 | 39 |
 |  |  |  | União das freguesias do Seixal, Arrentela e Aldeia de Paio Pires | 39 771 | 101 | 173 |
 |  |  | SESIMBRA | 46 023 | 80 | 57 |  |
 |  |  |  | Sesimbra (Castelo) | 17 869 | 40 | 28 |
@@ -2647,7 +2649,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Lara | 277 | 0 | 0 |
 |  |  |  | Longos Vales | 1 002 | 0 | 0 |
 |  |  |  | Merufe | 1 017 | 0 | 0 |
-|  |  |  | Moreira | 645 | 0 | 0 |
+|  |  |  | [nome] | 645 | 0 | 0 |
 |  |  |  | Pias | 802 | 0 | 0 |
 |  |  |  | Pinheiros | 311 | 0 | 0 |
 |  |  |  | Podame | 258 | 0 | 0 |
@@ -2734,10 +2736,10 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Associação de freguesias do Vale do Neiva | 1 051 | 2 | 0 |
 |  |  |  | Bárrio e Cepões | 805 | 0 | 0 |
 |  |  |  | Cabaços e Fojo Lobal | 1 015 | 0 | 0 |
-|  |  |  | Cabração e Moreira do Lima | 938 | 0 | 0 |
+|  |  |  | [nome] | 938 | 0 | 0 |
 |  |  |  | Fornelos e Queijada | 1 676 | 5 | 0 |
 |  |  |  | Labrujó, Rendufe e Vilar do Monte | 343 | 0 | 0 |
-|  |  |  | Navió e Vitorino dos Piães | 1 617 | 1 | 0 |
+|  |  |  | [nome] | 1 617 | 1 | 0 |
 |  |  | VALENÇA | 12 743 | 47 | 136 |  |
 |  |  |  | Boivão | 246 | 0 | 0 |
 |  |  |  | Cerdal | 1 583 | 3 | 4 |
@@ -2812,7 +2814,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Dornelas | 490 | 0 | 0 |
 |  |  |  | Pinho | 578 | 0 | 0 |
 |  |  |  | Sapiãos | 681 | 0 | 0 |
-|  |  |  | Alturas do Barroso e Cerdedo | 716 | 0 | 0 |
+|  |  |  | Alturas do [nome] | 716 | 0 | 0 |
 |  |  |  | Ardãos e Bobadela | 844 | 0 | 0 |
 |  |  |  | Boticas e Granja | 1 744 | 0 | 0 |
 |  |  |  | Codessoso, Curros e Fiães do Tâmega | 430 | 0 | 0 |
@@ -2825,10 +2827,10 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Curalha | 510 | 0 | 0 |
 |  |  |  | Ervededo | 827 | 1 | 0 |
 |  |  |  | Faiões | 837 | 0 | 0 |
-|  |  |  | Lama de Arcos | 390 | 0 | 0 |
+|  |  |  | [nome] | 390 | 0 | 0 |
 |  |  |  | Mairos | 311 | 0 | 0 |
 |  |  |  | Moreiras | 270 | 0 | 0 |
-|  |  |  | Nogueira da Montanha | 660 | 0 | 0 |
+|  |  |  | [nome] | 660 | 0 | 0 |
 |  |  |  | Oura | 587 | 0 | 0 |
 |  |  |  | Outeiro Seco | 898 | 0 | 0 |
 |  |  |  | Paradela | 245 | 0 | 0 |
@@ -2853,7 +2855,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | União das freguesias das Eiras, São Julião de Montenegro e Cela | 915 | 0 | 0 |
 |  |  |  | União das freguesias de Calvão e Soutelinho da Raia | 690 | 1 | 0 |
 |  |  |  | União das freguesias de Loivos e Póvoa de Agrações | 766 | 1 | 0 |
-|  |  |  | União das freguesias de Santa Cruz/Trindade e Sanjurge | 3 700 | 5 | 2 |
+|  |  |  | União das freguesias de Santa Cruz/[nome] | 3 700 | 5 | 2 |
 |  |  |  | União das freguesias de Soutelo e Seara Velha | 633 | 0 | 0 |
 |  |  |  | União das freguesias de Travancas e Roriz | 582 | 0 | 0 |
 |  |  |  | Vidago (União das freguesias de Vidago, Arcossó, Selhariz e Vilarinho das Paranheiras) | 1 927 | 0 | 0 |
@@ -2959,7 +2961,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Serapicos | 282 | 0 | 0 |
 |  |  |  | Vales | 254 | 0 | 0 |
 |  |  |  | Vassal | 492 | 1 | 0 |
-|  |  |  | Veiga de Lila | 246 | 0 | 0 |
+|  |  |  | [nome] | 246 | 0 | 0 |
 |  |  |  | Vilarandelo | 1 034 | 0 | 1 |
 |  |  |  | Carrazedo de Montenegro e Curros | 1 993 | 0 | 0 |
 |  |  |  | Lebução, Fiães e Nozelos | 795 | 2 | 0 |
@@ -3078,7 +3080,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  | MANGUALDE | 17 747 | 10 | 6 |  |
 |  |  |  | Abrunhosa-a-Velha | 455 | 0 | 0 |
 |  |  |  | Alcafache | 772 | 1 | 0 |
-|  |  |  | Cunha Baixa | 861 | 0 | 0 |
+|  |  |  | [nome] | 861 | 0 | 0 |
 |  |  |  | Espinho | 925 | 0 | 0 |
 |  |  |  | Fornos de Maceira Dão | 1 302 | 0 | 0 |
 |  |  |  | Freixiosa | 272 | 0 | 0 |
@@ -3284,13 +3286,13 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Ranhados | 4 844 | 1 | 1 |
 |  |  |  | Ribafeita | 1 144 | 1 | 0 |
 |  |  |  | Rio de Loba | 8 453 | 2 | 0 |
-|  |  |  | Santos Evos | 1 457 | 0 | 0 |
+|  |  |  | [nome] | 1 457 | 0 | 0 |
 |  |  |  | São João de Lourosa | 4 259 | 0 | 1 |
 |  |  |  | São Pedro de France | 1 155 | 2 | 0 |
 |  |  |  | União das freguesias de Barreiros e Cepões | 1 628 | 1 | 0 |
 |  |  |  | União das freguesias de Boa Aldeia, Farminhão e Torredeita | 2 249 | 0 | 0 |
 |  |  |  | Coutos de Viseu | 1 445 | 0 | 0 |
-|  |  |  | Fail e Vila Chã de Sá | 2 473 | 0 | 0 |
+|  |  |  | [nome] | 2 473 | 0 | 0 |
 |  |  |  | Repeses e São Salvador | 5 414 | 0 | 3 |
 |  |  |  | São Cipriano e Vil de Souto | 1 745 | 0 | 0 |
 |  |  |  | Viseu | 22 484 | 9 | 7 |
@@ -3483,7 +3485,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Quatro Ribeiras | 368 | 2 | 1 |
 |  |  |  | São Brás | 1 001 | 0 | 0 |
 |  |  |  | Vila Nova | 1 575 | 0 | 0 |
-|  |  |  | Porto Martins | 1 142 | 0 | 0 |
+|  |  |  | Porto [nome] | 1 142 | 0 | 0 |
 |  | **ILHA GRACIOSA** | **3 868** | **2** | **1** |  |  |
 |  |  | SANTA CRUZ DA GRACIOSA | 3 868 | 2 | 1 |  |
 |  |  |  | Guadalupe | 959 | 2 | 1 |
@@ -3535,7 +3537,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Horta (Angústias) | 2 081 | 13 | 1 |
 |  |  |  | Horta (Conceição) | 1 034 | 0 | 0 |
 |  |  |  | Horta (Matriz) | 2 220 | 8 | 0 |
-|  |  |  | Pedro Miguel | 617 | 3 | 1 |
+|  |  |  | [nome] | 617 | 3 | 1 |
 |  |  |  | Praia do Almoxarife | 744 | 0 | 0 |
 |  |  |  | Praia do Norte | 218 | 0 | 0 |
 |  |  |  | Ribeirinha | 377 | 0 | 0 |
@@ -3652,7 +3654,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Beira | 1 219 | 0 | 0 |
 |  |  | NIGÉRIA | 87 | 0 | 0 |  |
 |  |  |  | Abuja | 87 | 0 | 0 |
-|  |  | SÃO TOMÉ E PRÍNCIPE | 642 | 0 | 0 |  |
+|  |  | SÃO [nome] | 642 | 0 | 0 |  |
 |  |  |  | São Tomé | 642 | 0 | 0 |
 |  |  | SENEGAL | 299 | 0 | 0 |  |
 |  |  |  | Dacar | 299 | 0 | 0 |
@@ -3676,9 +3678,9 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Addis Abeba | 97 | 0 | 0 |
 |  | **AMÉRICA** | **452 295** | **0** | **0** |  |  |
 |  |  | ARGENTINA | 7 287 | 0 | 0 |  |
-|  |  |  | Buenos Aires | 7 287 | 0 | 0 |
+|  |  |  | Buenos [nome] | 7 287 | 0 | 0 |
 |  |  | BRASIL | 262 493 | 0 | 0 |  |
-|  |  |  | Belém do Pará | 8 038 | 0 | 0 |
+|  |  |  | [nome] | 8 038 | 0 | 0 |
 |  |  |  | Belo Horizonte | 8 491 | 0 | 0 |
 |  |  |  | Brasília | 7 138 | 0 | 0 |
 |  |  |  | Curitiba | 9 022 | 0 | 0 |
@@ -3718,7 +3720,7 @@ Número de eleitores em 31 de dezembro de 2023
 |  |  |  | Santiago do Chile | 1 947 | 0 | 0 |
 |  |  | PANAMÁ | 1 743 | 0 | 0 |  |
 |  |  |  | Panamá | 1 743 | 0 | 0 |
-|  | **ÁSIA****E****OCEÂNIA** | **111 728** | **0** | **0** |  |  |
+|  | **[nome]** | **111 728** | **0** | **0** |  |  |
 |  |  | ARÁBIA SAUDITA | 481 | 0 | 0 |  |
 |  |  |  | Riyadh | 481 | 0 | 0 |
 |  |  | CHINA | 53 040 | 0 | 0 |  |

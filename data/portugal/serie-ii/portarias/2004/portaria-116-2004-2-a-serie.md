@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 116/2004 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria Rosa Vaz Cardoso Ribeiro André, assessora do quadro de pessoal do extinto Centro Regional de Segurança Social do Centro, exerceu, em gestão corrente, de 8 de Agosto de 1997 a 30 de Maio de 2001, o cargo de chefe de divisão e reúne os requisitos legais para provimento na categoria de assessor principal:
+Considerando que a licenciada [nome], assessora do quadro de pessoal do extinto Centro Regional de Segurança Social do Centro, exerceu, em gestão corrente, de 8 de Agosto de 1997 a 30 de Maio de 2001, o cargo de chefe de divisão e reúne os requisitos legais para provimento na categoria de assessor principal:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Segurança Social e do Trabalho, o seguinte:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 275/2000 - AP. - Por deliberação do conselho de administração de 16 de Novembro de 1999:
 
-Autorizada a nomeação do Dr. Paulo Filipe Santos Melo Margalho, assistente de fisiatria, como director do serviço de medicina física e reabilitação, em comissão de serviço, por três anos, com efeitos a 1 de Dezembro de 1999. (Não carece de visto do Tribunal de Contas.)
+Autorizada a nomeação do Dr. [nome], assistente de fisiatria, como director do serviço de medicina física e reabilitação, em comissão de serviço, por três anos, com efeitos a 1 de Dezembro de 1999. (Não carece de visto do Tribunal de Contas.)
 
 Por deliberação do conselho de administração de 27 de Outubro de 1999:
 
-Helena Maria Simões Vaz dos Santos, assistente de medicina interna, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Novembro de 1999.
+[nome], assistente de medicina interna, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Novembro de 1999.
 
-Maria Isabel Simões Bessa, assistente de medicina interna, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Novembro de 1999.
+[nome], assistente de medicina interna, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Novembro de 1999.
 
 Por deliberação do conselho de administração de 25 de Novembro de 1999:
 
-Maria Odete Aguiar de Miranda Ferreira da Cunha, assistente de medicina interna, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Dezembro de 1999.
+[nome], assistente de medicina interna, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Dezembro de 1999.
 
 17 de Janeiro de 2000. - O Administrador-Delegado, José Albino e Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1431/2025
 
-Considerando que em 15 de setembro de 2025, na sequência da tomada de posse do Prof. Doutor José dos Santos Costa, como Presidente do Instituto Politécnico de Viseu foi constituído novo Conselho de Gestão do Instituto Politécnico de Viseu, extinguindo-se nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo as competências anteriormente atribuídas por este órgão ao Conselho Administrativo da Escola Superior de Tecnologia e Gestão de Lamego;
+Considerando que em 15 de setembro de 2025, na sequência da tomada de posse do Prof. [nome], como Presidente do Instituto Politécnico de Viseu foi constituído novo Conselho de Gestão do Instituto Politécnico de Viseu, extinguindo-se nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo as competências anteriormente atribuídas por este órgão ao Conselho Administrativo da Escola Superior de Tecnologia e Gestão de Lamego;
 
 O Conselho de Gestão do Instituto Politécnico de Viseu, em reunião de 22 de outubro deliberou, ao abrigo do disposto nos números 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, n.º 4 e 5 do artigo 40.º dos Estatutos do Instituto Politécnico de Viseu, no artigo 38.º dos Estatutos da Escola Superior de Tecnologia e Gestão de Lamego, no artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259) de 8 de junho, no [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619) de 28 de julho e nos artigos 44 a 51.º do Código de Procedimento Administrativo, o seguinte:
 

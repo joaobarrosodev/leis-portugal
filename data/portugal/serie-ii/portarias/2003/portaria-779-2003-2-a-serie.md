@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 779/2003 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, conjugado com a alínea b) do n.º 3 do artigo 10.º do [Decreto-Lei n.º 557/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/557-1999-655311), de 17 de Dezembro;
 
-Considerando que o funcionário Acácio Manuel de Melo Pinto exerce desde 7 de Abril de 1994 funções dirigentes, desempenhando presentemente o cargo de director de serviços do Gabinete de Auditoria Interna da Direcção-Geral dos Impostos;
+Considerando que o funcionário [nome] exerce desde 7 de Abril de 1994 funções dirigentes, desempenhando presentemente o cargo de director de serviços do Gabinete de Auditoria Interna da Direcção-Geral dos Impostos;
 
 Considerando que este dirigente, inspector tributário principal do grupo de pessoal de administração tributária do quadro de pessoal da Direcção-Geral dos Impostos, reúne os requisitos gerais e especiais para acesso à categoria de inspector tributário assessor principal da respectiva carreira e requereu a criação do lugar necessário:
 

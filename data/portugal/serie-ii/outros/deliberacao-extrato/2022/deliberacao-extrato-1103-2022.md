@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ Para cumprimento do artigo 29.º/5 da Portaria n.º 154/2020 de 23 de junho, inf
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 
-7 de outubro de 2022. - O Responsável do Serviço de Recursos Humanos, Dr. José António Basílio.
+7 de outubro de 2022. - O Responsável do Serviço de Recursos Humanos, Dr. [nome].
 
 315763454

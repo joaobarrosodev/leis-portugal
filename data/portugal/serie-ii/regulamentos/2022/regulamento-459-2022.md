@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -241,7 +243,7 @@ b) O professor/colaborador não aufere de rendimento para a colaboração, poden
 
 a) Biblioteca Municipal de Gavião;
 
-b) Cine Teatro Francisco Ventura;
+b) [nome];
 
 c) Casa do Povo;
 

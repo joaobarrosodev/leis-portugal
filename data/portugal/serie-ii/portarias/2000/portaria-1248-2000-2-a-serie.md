@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Portaria n.º 1248/2000 (2.ª série)
 
-Portaria n.º 1248/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, promover por antiguidade ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 217.º do mesmo Estatuto e em consequência da aplicação do disposto no artigo 10.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, os capitães-tenentes da classe do serviço especial 95167, CTEN SEL Manuel Ferreira Valente Mira, e 1018963, CTEN SEE Augusto Simão dos Santos (ambos no quadro), satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 4 de Agosto de 2000, de harmonia com o disposto no n.º 3 do artigo 10.º do referido decreto-lei, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º , ambos do mesmo Estatuto.
+Portaria n.º 1248/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, promover por antiguidade ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 217.º do mesmo Estatuto e em consequência da aplicação do disposto no artigo 10.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, os capitães-tenentes da classe do serviço especial [número], CTEN SEL [nome], e [número], CTEN SEE [nome] (ambos no quadro), satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 4 de Agosto de 2000, de harmonia com o disposto no n.º 3 do artigo 10.º do referido decreto-lei, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º , ambos do mesmo Estatuto.
 
 Estes oficiais, após a sua promoção, ficam na situação de supranumerários até que acedam ao posto imediato, de acordo com o n.º 2 do artigo 10.º do referido decreto-lei ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 146866, capitão-de-fragata da classe do serviço especial Floriano José Gamito Candeias.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-fragata da classe do serviço especial [nome].
 
 10 de Agosto de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1668033:por
 title: Declaração de Rectificação n.º 1729/2011
 short_title: null
-summary: Rectifica o despacho n.º 13385/2011 - Ricardo Henriques Gaspar
+summary: Rectifica o despacho n.º 13385/2011 - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

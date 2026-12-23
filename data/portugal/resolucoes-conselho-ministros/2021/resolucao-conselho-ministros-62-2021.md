@@ -118,7 +118,7 @@ Nota curricular
 
 Nome: Ana Isabel Calado da Silva Pinto.
 
-Data de nascimento: 12 de abril de 1972.
+Data de nascimento: [data].
 
 Habilitações literárias: Licenciada em Gestão pelo Instituto Superior de Gestão, com mestrado em Gestão pelo mesmo Instituto, doutorada em Contabilidade pelo ISCTE, pós-graduada em Contratação Pública e Direito das Autarquias Locais pela Universidade Técnica, Faculdade de Direito de Lisboa.
 

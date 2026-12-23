@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10290
 title: Autorização da CNPD n.º 64/2000
 short_title: null
-summary: TIAGO MOTA LEITE MACHADO MARIZ — Associação, ficheiro de associados
+summary: '[nome] — Associação, ficheiro de associados'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TIAGO MOTA LEITE MACHADO MARIZ'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 9 de 9 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc-N: 94/00
 AUTORIZAÇAO N.°64/2000
 O pedido
-Tiago Mota Leite Machado Mariz veio, na qualidade de membro da respectiva comissão de instalação, pedir a legalização do ficheiro de associados da Associação para a Intervenção Precoce na Insuficiência Visual Infantil. Os dados que a Associação pretende tratar são o nome das crianças e jovens em idade escolar portadores de deficiência visual, o nome e endereço dos seus pais e encarregados de educação, o seu contacto telefónico, fax e e-mail, o endereço da escola, do infantário ou do colégio, o nome e o contacto do formador/acompanhante, do médico e do hospital, o grau de acuidade visual, a causa do problema, o resumo histórico médico, as próteses ou medicação, bem a respectiva quota mensal.
+[nome] veio, na qualidade de membro da respectiva comissão de instalação, pedir a legalização do ficheiro de associados da Associação para a Intervenção Precoce na Insuficiência Visual Infantil. Os dados que a Associação pretende tratar são o nome das crianças e jovens em idade escolar portadores de deficiência visual, o nome e endereço dos seus pais e encarregados de educação, o seu contacto telefónico, fax e e-mail, o endereço da escola, do infantário ou do colégio, o nome e o contacto do formador/acompanhante, do médico e do hospital, o grau de acuidade visual, a causa do problema, o resumo histórico médico, as próteses ou medicação, bem a respectiva quota mensal.
 Requereu ainda autorização para o acesso aos ficheiros do Ministério da
 Educação, em especial das Direcções Regionais de Educação, com o fim de obter os dados relativos ao nome dos pais e encarregados de educação das crianças e jovens em idade escolar portadores de deficiência visual, e seu endereço, dados que permitiriam constituir o ficheiro cujo tratamento se pretende ver legalizado.
 Cumprindo-se os trâmites previstos no art. 100.º CPA, deu-se ao requerente oportunidade para o exercício do direito de audiência. Este nada veio opor ao que agora se decide.

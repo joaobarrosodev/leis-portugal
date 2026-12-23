@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2074-1915-420201
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2074-1915-420201
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/24100/12871288.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:20:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a0c68898f85df4ad9b75e32d8f3c2dbe10d5af23810e3bd5508c92ae9f0c2004
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:20:22Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2074
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/24100/12871288.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/24100/12871288.pdf)
+
+Sendo de extrema gravidade a situação financeira dos Hospitais Civis de Lisboa, como se vê do orçamento proposto para o corrente ano económico em que se verifica um deficit de 480.685$12; .-
+
+Sendo já grande, o número de credores e quantiosas as importâncias em dívida que a administração daqueles hospitais se viu impossibilitada de lhes satisfazer ;
+
+Estando iminente, por parte dêsses credores, a cessação de fornecimentos, por alegarem falta de cumprimento das cláusulas dos contratos respectivos; |
+
+Convindo, emquanto o Congresso da República se não pronunciar sôbre o caso, prover de remédio pronto a uma situação tam difícil que, a prolongar-se, impediria novas admissões de doentes;
+
+Tendo ouvido o Conselho de Ministros; e,
+
+Usando da autorização concedida ao Govêrno pela lei n.º 373, de 2 de Setembro findo: ,
+
+Hei por bem decretar o seguinte:
+
+Artigo d.º E abérto no Ministério das: Finanças, a fa: vor do do Interior, um. crédito extraordinário da quantia de 100.000$, parte do deficit dos Hospitais Civis de Lisboa.no corrente ano económico cujo total é de 480.685$12;
+
+Art. 2.º A referida quantia de 100.000$ constituirá o capítulo 4.º da despesa extraordinária do orçamento vigente do citado Ministério do Interior, sob a rubrica: «Para satisfação de parte do deficit dos Hospitais Civis de Lisboa, no ano económico de 1915-1916.
+
+Art. 8.º Fica revogada toda a legislação em contrário. . O Prosidente do Ministério e Ministro da Marinha e os Ministros das' demais Repartições assim o tenham entendido e façam executar. Dado pos Paços do Govêrno da República, e publicado em 24 de Novembro de 1915. — Bernardino “Machado — José de Castro— João Catanho 1288 E a de Meneses — Vitorino Máximo de Carvalho Guimardies — José Mendes Ribeiro Nurton de Mutos — Manuel Monteiro— Alfredo Rodyigues, Gaspar — João Lopes da Silva Meitins Júnior: e DEC-— —

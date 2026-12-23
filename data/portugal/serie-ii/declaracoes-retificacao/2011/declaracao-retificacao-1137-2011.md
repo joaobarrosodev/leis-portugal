@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,29 +93,29 @@ Onde se lê:
 
 «Composição e identificação do Júri:
 
-Presidente: Armindo José Afonso Rodrigues, Director do Departamento de Educação, Social e Cultural
+Presidente: [nome], Director do Departamento de Educação, Social e Cultural
 
-Vogais efectivos: Alice de Fátima Monteiro Martins, Chefe da Divisão Sociocultural e Turismo que substitui o Presidente nas suas faltas e impedimentos e Ana Paula Dionísio dos Anjos, técnica superior de Serviço Social.
+Vogais efectivos: [nome], Chefe da Divisão Sociocultural e Turismo que substitui o Presidente nas suas faltas e impedimentos e [nome], técnica superior de Serviço Social.
 
-Vogais suplentes: Luísa Maria Parreira Barata, Chefe da Divisão Administrativa e Eng.º Civil, José Manuel da Silva Marques, Chefe de Divisão de Obras Municipais.»
+Vogais suplentes: [nome], Chefe da Divisão Administrativa e Eng.º Civil, [nome], Chefe de Divisão de Obras Municipais.»
 
 deve ler -se:
 
 «Composição e identificação do júri:
 
-Presidente - Armindo José Afonso Rodrigues, director do Departamento de Educação, Social e Cultural.
+Presidente - [nome], director do Departamento de Educação, Social e Cultural.
 
 Vogais efectivos:
 
-Alice de Fátima Monteiro Martins, chefe da Divisão Sociocultural e Turismo, que substitui o presidente nas suas faltas e impedimentos.
+[nome], chefe da Divisão Sociocultural e Turismo, que substitui o presidente nas suas faltas e impedimentos.
 
-Luísa Maria Parreira Barata, chefe da Divisão Administrativa.
+[nome], chefe da Divisão Administrativa.
 
 Vogais suplentes:
 
-Vítor Manuel do Rosário Padrão, director do Departamento de Obras e Urbanismo e engenheiro civil
+[nome], director do Departamento de Obras e Urbanismo e engenheiro civil
 
-José Manuel da Silva Marques, chefe da Divisão de Obras Municipais.»
+[nome], chefe da Divisão de Obras Municipais.»
 
 7 de Julho de 2011. - O Presidente da Câmara, António Jorge Nunes.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 1673/2000 (2.ª série)
 
-Portaria n.º 1673/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea em exercício de funções, nos termos do artigo 290.º do Código de Justiça Militar, reconduzir, por conveniência de serviço, o coronel TODCI Paulino de Jesus Belo no cargo de defensor oficioso junto do Supremo Tribunal Militar. O presente diploma produz efeitos em 25 de Outubro de 2000. (Não carece de visto do Tribunal de Contas.)
+Portaria n.º 1673/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea em exercício de funções, nos termos do artigo 290.º do Código de Justiça Militar, reconduzir, por conveniência de serviço, o coronel TODCI [nome] no cargo de defensor oficioso junto do Supremo Tribunal Militar. O presente diploma produz efeitos em 25 de Outubro de 2000. (Não carece de visto do Tribunal de Contas.)
 
 16 de Outubro de 2000. - O Chefe do Estado-Maior-General das Forças Armadas, Gabriel Augusto do Espírito Santo, general. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, (Assinatura ilegível.)

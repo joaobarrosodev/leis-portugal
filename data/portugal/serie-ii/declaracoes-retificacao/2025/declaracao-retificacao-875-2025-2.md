@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 1344/2025, de 13 de janeiro, publicado no Diário da República, 2.ª série, n.º 20, de 29 de janeiro de 2025, retifica-se que, onde se lê:
 
-«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º do Estatuto do Pessoal Dirigente, nomeio a licenciada Inês Cóias Correia, Coordenadora da Área de Projetos e Obras do Instituto Superior Técnico, em regime de substituição, com efeitos a partir de 9 de janeiro de 2025.»
+«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º do Estatuto do Pessoal Dirigente, nomeio a licenciada [nome], Coordenadora da Área de Projetos e Obras do Instituto Superior Técnico, em regime de substituição, com efeitos a partir de 9 de janeiro de 2025.»
 
 deve ler-se:
 
-«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º do Estatuto do Pessoal Dirigente, nomeio a licenciada Inês Cóias Correia, coordenadora da Área de Projetos e Obras do Instituto Superior Técnico, em regime de substituição, com efeitos a partir de 2 de janeiro de 2025.»
+«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º do Estatuto do Pessoal Dirigente, nomeio a licenciada [nome], coordenadora da Área de Projetos e Obras do Instituto Superior Técnico, em regime de substituição, com efeitos a partir de 2 de janeiro de 2025.»
 
 18 de setembro de 2025. - O Presidente do Instituto Superior Técnico, Rogério Anacleto Cordeiro Colaço.
 

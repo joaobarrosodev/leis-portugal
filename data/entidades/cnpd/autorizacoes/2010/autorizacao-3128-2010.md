@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24222
 title: Autorização da CNPD n.º 3128/2010
 short_title: null
-summary: EMÍLIA DE CARVALHO COUTINHO — estudo observacional no âmbito da tese de doutoramento
+summary: '[nome] — estudo observacional no âmbito da tese de doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: EMÍLIA DE CARVALHO COUTINHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 5050/2010
 AUTORIZAÇÃO N.º 3128 12010
-Emília de Carvalho Coutinho, no âmbito da sua tede de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para comparar as vivências de puérperas imigrantes e portuguesas sobre os cuidados de saúde na gravidez e trabalho de parto em Portugal.
+[nome], no âmbito da sua tede de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para comparar as vivências de puérperas imigrantes e portuguesas sobre os cuidados de saúde na gravidez e trabalho de parto em Portugal.
 Serão incluídas no estudo as mães que estejam internadas após o parto num dos centros participantes. O médico ou enfermeiro assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente ou conservada junto daqueles profissionais de saúde.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
 No "caderno de recolha de dados" não há identificação nominal dos titulares, sendo aposto um código de doente. A chave desta codificação só pode ser conhecida do profissional de saúde participante.
@@ -98,7 +98,7 @@ Dias úteis das 10 às 13 h 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, nos termos do nº2 do artigo 7° e da alínea a) do n° 1 do artigo 28° da LPD, com as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Emília de Carvalho Coutinho
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para comparar as vivências de puérperas imigrantes e portuguesas sobre os cuidados de saúde na gravidez e trabalho de parto em Portugal.
 Categoria de Dados pessoais tratados: dados demográficos (idade, estado civil, crença religiosa, habilitações literárias, formação profissional, profissão, situação profissional do companheiro, condições e tipologia da casa, rendimento mensal do agregado familiar - por escalões - possui viatura própria, há quantos anos imigrou para Portugal), vigilância da gravidez, hábitos tabágicos, dados de saúde, história familiar, variáveis obstétricas e escala de percepção de cuidados culturais.
 Entidades a quem podem ser comunicados: Não há.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1206654152:por
 title: Deliberação n.º 1451/2026
 short_title: null
-summary: Designa o licenciado Jorge Manuel Afonso de Paulo, em regime de substituição, como coordenador da Unidade de Arquivo
-  e Expediente, cargo de direção intermédia de 3.º grau.
+summary: Designa o licenciado [nome], em regime de substituição, como coordenador da Unidade de Arquivo e Expediente, cargo
+  de direção intermédia de 3.º grau.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim o conselho diretivo da AIMA, I. P., na sua sessão de 15 setembro de 2026, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e com o artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, deliberou:
 
-1 - Proceder à designação do licenciado, Jorge Manuel Afonso de Paulo, em regime de substituição, como Coordenador da Unidade de Arquivo e Expediente, cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços do Património, do Departamento de Administração Geral da AIMA, I. P.
+1 - Proceder à designação do licenciado, [nome], em regime de substituição, como Coordenador da Unidade de Arquivo e Expediente, cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços do Património, do Departamento de Administração Geral da AIMA, I. P.
 
 2 - O nomeado possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular anexa à presente deliberação.
 
@@ -113,12 +115,6 @@ Assim o conselho diretivo da AIMA, I. P., na sua sessão de 15 setembro de 2026,
 
 Nota curricular
 
-Jorge Manuel Afonso de Paulo, nascido em 19 de setembro de 1976, tem experiência na Administração Pública, com destaque para arquivo e gestão documental.
-
-Experiência profissional: Desde outubro de 2015, exerce funções de técnico superior na Autoridade Nacional de Segurança Rodoviária (ANSR), onde presta apoio à chefia na área do arquivo e dos circuitos documentais. Elaborou o Relatório de Avaliação de Documentação Acumulada (RADA), geriu contratos de custódia externa, classificação e desmaterialização documental e integrou júris de procedimentos concursais e aquisitivos. Entre 1999 e 2015, foi assistente técnico na Câmara Municipal de Oeiras, nas áreas financeira, de ação social escolar e de arquivo municipal.
-
-Formação académica: É licenciado em Ciência Política e tem pós-graduações em Administração Pública e em Ciências da Informação e Documentação, na variante de Arquivo. Concluiu a parte curricular do mestrado em Cidadania Ambiental e Participação Pública.
-
-Formação complementar: Inclui arquivo e gestão documental, segurança da informação classificada, contratação pública, direito administrativo, transformação digital, cibersegurança e gestão de equipas.
+[…]
 
 320071440

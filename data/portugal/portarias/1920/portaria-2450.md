@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2450-1920-345507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2450-1920-345507
+  content_url: https://files.diariodarepublica.pt/1s/1920/10/19900/12711272.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98ec3c83e1868ff002fc5adb2146120de0c3ebda5d973e15235ebbb15a8a4701
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:14Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2450
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/19900/12711272.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/19900/12711272.pdf)
+
+Atendendo a que é necessário sanar divergências resultantes de interpretações diferentes dadas à portaria de 18 de Março de 1913, na parte relativa ao documento necessário para se proceder ao averbamento das emancipações, feitas nos termos do artigo 770.º do Código do Processo Civil; | |
+
+Atendendo a que o artigo 117.º do Código do Registo Civil carece de ser esclarecido, de forma a se não cxigir aos interessados a apresentação de certidões extraidas do registo paroquial, quando o respectivo arquivo esteja já na posse do funcionário do registo civil:
+
+Manda o Govêrno da República Portuguesa que, pelo Ministro da Justiça e dos Cultos, se determine que, tratando-se de emancipação requerida pelo pai ou pela mãe do menor, nos termos do artigo 770.º do Código do Processo Civil, o escrivão do processo enviará ao funcionário do registo civil certidão narrativa de onde conste a concessão da emancipação, os nomes do requerente 8 do menor emancipado e o importe do emolumento Tespeitante ao averbamento e conjuntamente au certidão de DEP idade do emancipado, para ser transcrita, se o nascimento dêste não constar dos livros do registo civil. Se o nascimento do emancipado já constar ih extensó dos livros do registó paroquial à targo do funcionário do registo civil, o escrivão dpenás será obrigado a indicar ná certidid úcima referidá as fólhas 6 lrtos de registo paroquial já existente da repartição o fegisto civil ém que se acha lavrado 0 assento de baptistno.
+
+Paços do Governo da República, 6 de Outubro de 1920. — O Ministro da Justiea e dos Cultos, Artur Alberto Camácho Lopes Cardoso.
+
+DESC DLHICHSDEGSDHDLDDCOICAOADODÃ

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ O ACEP dispõe ainda um conjunto de normas que regulamenta a matéria da seguran
 
 Na elaboração do presente ACEP foi também tido em conta o Acordo Coletivo de Carreira Geral n.º 1/2009, publicado no Diário da República, 2.ª série, n.º 188, de 28 de setembro de 2009.
 
-Neste sentido, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e do n.º 6 do artigo 364.º e da alínea a) do n.º 2 do artigo 27.º, ambos da LTFP, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre o Município de Felgueiras, representado pelo Presidente da Câmara Municipal, Dr. Inácio Ribeiro, o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, representado por José Joaquim Abraão, Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário e Fernando Gonçalves Fraga, Vice-Secretário Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário; o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte - STFPSN, representado por Telmo Ricardo Fernandes Morais Teixeira, membro da Direção do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, na qualidade de mandatário e o Sindicato Nacional das Polícias Municipais - SNPM, representado por Pedro Rogério Rodrigues Maldonado, Tesoureiro do SNPM - Sindicato Nacional das Polícias Municipais, na qualidade de mandatário e Valter Miguel Pinto Santos, Secretário da Assembleia Geral do SNPM - Sindicato Nacional das Polícias Municipais, na qualidade de mandatário.
+Neste sentido, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e do n.º 6 do artigo 364.º e da alínea a) do n.º 2 do artigo 27.º, ambos da LTFP, é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre o Município de Felgueiras, representado pelo Presidente da Câmara Municipal, Dr. Inácio Ribeiro, o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, representado por [nome], Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário e [nome], Vice-Secretário Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário; o Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte - STFPSN, representado por [nome], membro da Direção do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, na qualidade de mandatário e o Sindicato Nacional das Polícias Municipais - SNPM, representado por [nome], Tesoureiro do SNPM - Sindicato Nacional das Polícias Municipais, na qualidade de mandatário e [nome], Secretário da Assembleia Geral do SNPM - Sindicato Nacional das Polícias Municipais, na qualidade de mandatário.
 
 Face ao disposto na alínea b) do n.º 3 e do n.º 6 do artigo 364.º da LTFP, o presente ACEP é ainda outorgado por S. Ex.ª o Secretário de Estado da Administração Pública, Dr. José Maria Teixeira Leite Martins.
 
@@ -608,19 +610,19 @@ Pelas Associações Sindicais:
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP:
 
-José Joaquim Abraão, Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
+[nome], Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
+[nome], Vice-Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
 
 Pelo Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte - STFPSN:
 
-Telmo Ricardo Fernandes Morais Teixeira, membro da Direção do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, na qualidade de mandatário.
+[nome], membro da Direção do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, na qualidade de mandatário.
 
 Pelo Sindicato Nacional das Policias Municipais - SNPM:
 
-Pedro Rogério Rodrigues Maldonado, Tesoureiro do SNPM - Sindicato Nacional das Policias Municipais, na qualidade de mandatário.
+[nome], Tesoureiro do SNPM - Sindicato Nacional das Policias Municipais, na qualidade de mandatário.
 
-Valter Miguel Pinto Santos, Secretário da Assembleia Geral do SNPM - Sindicato Nacional das Policias Municipais, na qualidade de mandatário.
+[nome], Secretário da Assembleia Geral do SNPM - Sindicato Nacional das Policias Municipais, na qualidade de mandatário.
 
 Depositado em 17/09/2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 68, a fl. 43 do livro n.º 1.
 

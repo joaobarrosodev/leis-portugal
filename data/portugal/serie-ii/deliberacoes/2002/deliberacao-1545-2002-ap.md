@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1545/2002 - AP. - Por deliberação do conselho de administração deste Centro de 12 de Junho de 2002:
 
-Odete Emília Oliveira da Cunha - autorizada, a seu pedido, a exoneração das funções de técnico-profissional de 2.ª classe, secretária de serviços de saúde, do quadro de pessoal deste Centro, a partir de 3 de Junho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada, a seu pedido, a exoneração das funções de técnico-profissional de 2.ª classe, secretária de serviços de saúde, do quadro de pessoal deste Centro, a partir de 3 de Junho de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Junho de 2002. - O Administrador-Delegado, Carlos Manuel Gregório dos Santos.

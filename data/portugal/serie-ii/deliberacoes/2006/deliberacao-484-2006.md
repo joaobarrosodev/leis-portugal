@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 484/2006
 
-Deliberação n.º 484/2006. - O conselho directivo do Instituto Nacional de Emergência Médica (INEM) delibera, ao abrigo do disposto no n.º 1 do artigo 13.º dos Estatutos do INEM, aprovados pelo [Decreto-Lei n.º 167/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2003-651282), de 29 de Julho, delegar, sem a faculdade de subdelegação, nos licenciados Alice da Conceição Zamora Luzio, Isabel Maria Vilela dos Santos, Miguel Rego Costa Soares de Oliveira e Maria Elisabete Castro Castanheira Silva Quaresma, no âmbito da função de coordenação dos serviços do Instituto, respectivamente, nas regiões de saúde do Centro, Lisboa e Vale do Tejo, Norte e Algarve os seguintes poderes:
+Deliberação n.º 484/2006. - O conselho directivo do Instituto Nacional de Emergência Médica (INEM) delibera, ao abrigo do disposto no n.º 1 do artigo 13.º dos Estatutos do INEM, aprovados pelo [Decreto-Lei n.º 167/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2003-651282), de 29 de Julho, delegar, sem a faculdade de subdelegação, nos licenciados [nome], [nome], [nome], no âmbito da função de coordenação dos serviços do Instituto, respectivamente, nas regiões de saúde do Centro, Lisboa e Vale do Tejo, Norte e Algarve os seguintes poderes:
 
 1 - Relativamente ao pessoal sujeito ao regime do contrato individual de trabalho da Administração Pública:
 

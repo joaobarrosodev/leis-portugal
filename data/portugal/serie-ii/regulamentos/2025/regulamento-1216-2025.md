@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Consulta pública ao Projeto de Regulamento de Incentivo à Natalidade
 
-João Carlos dos Santos Freire, Presidente da União das Freguesias de Vide e Cabeça torna público que, ao abrigo das disposições conjugadas previstas na alínea h) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação vigente, nos termos e para os efeitos previstos nos artigos 101.º do Código do Procedimento Administrativo, na reunião de junta de freguesia de 27 de outubro de 2025, foi deliberado dar início ao período de consulta pública do Projeto de Regulamento de Incentivo à Natalidade, a contar da data da publicação do presente aviso no Diário da República. O projeto de regulamento encontra-se disponível para consulta de seguida no presente Aviso, na página da Internet da União das Freguesias de Vide e Cabeça (www.uf-videecabeca.pt) e na sede da União das Freguesias sob a forma de edital. Durante o período de consulta pública, qualquer interessado poderá formular as reclamações, observações ou sugestões que entenda por convenientes, as quais devem ser apresentadas por escrito, dirigidas ao Sr. Presidente da União das Freguesias de Vide e Cabeça, podendo ser remetidas por correio convencional ou por correio eletrónico para o endereço jfreguesiadevide@sapo.pt ou entregues na sede da União das Freguesias, durante o período normal de expediente.
+João Carlos dos Santos Freire, Presidente da União das Freguesias de Vide e Cabeça torna público que, ao abrigo das disposições conjugadas previstas na alínea h) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação vigente, nos termos e para os efeitos previstos nos artigos 101.º do Código do Procedimento Administrativo, na reunião de junta de freguesia de 27 de outubro de 2025, foi deliberado dar início ao período de consulta pública do Projeto de Regulamento de Incentivo à Natalidade, a contar da data da publicação do presente aviso no Diário da República. O projeto de regulamento encontra-se disponível para consulta de seguida no presente Aviso, na página da Internet da União das Freguesias de Vide e Cabeça (www.uf-videecabeca.pt) e na sede da União das Freguesias sob a forma de edital. Durante o período de consulta pública, qualquer interessado poderá formular as reclamações, observações ou sugestões que entenda por convenientes, as quais devem ser apresentadas por escrito, dirigidas ao Sr. Presidente da União das Freguesias de Vide e Cabeça, podendo ser remetidas por correio convencional ou por correio eletrónico para o endereço [número] ou entregues na sede da União das Freguesias, durante o período normal de expediente.
 
 30 de outubro de 2025. - O Presidente da União das Freguesias de Vide e Cabeça, João Carlos dos Santos Freire.
 

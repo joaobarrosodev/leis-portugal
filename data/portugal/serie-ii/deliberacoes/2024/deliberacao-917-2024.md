@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:872631216:por
 title: Deliberação n.º 917/2024
 short_title: null
-summary: Cessação de funções dos licenciados Maria João Guerreiro da Costa Lopes Amoreira e Amíl­car Peralta Ribeiro, respetivamente
-  como secretária técnica da Unidade de Encerramento 2 e de coordenação da Unidade de Gestão de Sistemas de Informação e Inovação
-  da Autoridade de Gestão do PESSOAS 2030.
+summary: Cessação de funções dos licenciados [nome], respetivamente como secretária técnica da Unidade de Encerramento 2 e
+  de coordenação da Unidade de Gestão de Sistemas de Informação e Inovação da Autoridade de Gestão do PESSOAS 2030.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,12 +108,12 @@ Nos termos do disposto no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](h
 
 A Comissão Diretiva do PESSOAS 2030, em reunião realizada a 11-04-2024, ao abrigo da competência prevista no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, exonera, a seu pedido, nos termos do disposto no artigo 303.º conjugado com o n.º 1 do artigo 305.º, ambos da Lei Geral do Trabalho em Funções Públicas:
 
-a) A licenciada Maria João Guerreiro da Costa Lopes Amoreira das funções de secretária técnica da Unidade de Encerramento 2 (UE2) para as quais havia sido designada nos termos e para os efeitos do disposto no n.º 3 do Despacho n.º 6927A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, com efeitos a 1 de maio de 2024.
+a) A licenciada [nome] das funções de secretária técnica da Unidade de Encerramento 2 (UE2) para as quais havia sido designada nos termos e para os efeitos do disposto no n.º 3 do Despacho n.º 6927A/2023, de 22 de junho, publicado no Diário da República, 2.ª série, de 28 de junho, com efeitos a 1 de maio de 2024.
 
-b) O licenciado Amílcar Peralta Ribeiro, das funções de coordenação da Unidade de Gestão de Sistemas de Informação e Inovação para as quais havia sido designado pela [Deliberação n.º 758/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/758-2023-216596825), de 02 de agosto, publicada no Diário da República, 2.ª série, com efeitos a 1 de março de 2024.
+b) O licenciado [nome], das funções de coordenação da Unidade de Gestão de Sistemas de Informação e Inovação para as quais havia sido designado pela [Deliberação n.º 758/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/758-2023-216596825), de 02 de agosto, publicada no Diário da República, 2.ª série, com efeitos a 1 de março de 2024.
 
 Visto e aprovado em 11 de abril de 2024.
 
-16 de maio de 2024. - Pela Comissão Diretiva do PESSOAS 2030, a Presidente, Ana Coelho.
+16 de maio de 2024. - Pela Comissão Diretiva do PESSOAS 2030, a Presidente, [nome].
 
 317848792

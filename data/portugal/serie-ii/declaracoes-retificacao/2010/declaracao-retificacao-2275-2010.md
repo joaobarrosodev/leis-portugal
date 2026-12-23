@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,33 +90,33 @@ Por ter saído com inexactidão o aviso n.º 12 167/2010, no Diário da Repúbli
 
 «O júri do procedimento concursal terá a seguinte composição:
 
-Presidente: Profª Doutora Ana Maria Pereira Abrunhosa, Vogal Executiva da Comissão Directiva do PO Regional do Centro - Mais Centro;
+Presidente: Profª Doutora [nome], Vogal Executiva da Comissão Directiva do PO Regional do Centro - Mais Centro;
 
-1.º Vogal Efectivo: Dr.ª Isabel Damasceno Vieira Campos Costa, Vogal Executiva da Comissão Directiva do PO Regional do Centro - Mais Centro;
+1.º Vogal Efectivo: Dr.ª [nome], Vogal Executiva da Comissão Directiva do PO Regional do Centro - Mais Centro;
 
-2.º Vogal Efectivo: Dr. Luís Manuel Francisco Filipe, Secretário Técnico do PO Regional do Centro - Mais Centro;
+2.º Vogal Efectivo: Dr. [nome], Secretário Técnico do PO Regional do Centro - Mais Centro;
 
 Vogais suplentes:
 
-1.º Vogal Suplente: Dr. Carlos Alberto Costa Ferreira, Secretário Técnico do PO Regional do Centro - Mais Centro;
+1.º Vogal Suplente: Dr. [nome], Secretário Técnico do PO Regional do Centro - Mais Centro;
 
-2.º Vogal suplente: Dr. Manuel Augusto Soares Machado, Secretário Técnico do PO Regional do Centro - Mais Centro»
+2.º Vogal suplente: Dr. [nome], Secretário Técnico do PO Regional do Centro - Mais Centro»
 
 deve ler-se
 
 «O júri do procedimento concursal terá a seguinte composição:
 
-Presidente - Prof.ª Doutora Ana Maria Pereira Abrunhosa, vogal executiva da Comissão Directiva do PO Regional do Centro - Mais Centro.
+Presidente - Prof.ª [nome], vogal executiva da Comissão Directiva do PO Regional do Centro - Mais Centro.
 
-1.º vogal efectivo - Dr.ª Isabel Damasceno Vieira Campos Costa, vogal executiva da Comissão Directiva do PO Regional do Centro - Mais Centro.
+1.º vogal efectivo - Dr.ª [nome], vogal executiva da Comissão Directiva do PO Regional do Centro - Mais Centro.
 
-2.º vogal efectivo - Dr. Bernardo José Gouveia Campos, secretário técnico do PO Regional do Centro - Mais Centro.
+2.º vogal efectivo - Dr. [nome], secretário técnico do PO Regional do Centro - Mais Centro.
 
 Vogais suplentes:
 
-1.º Vogal suplente - Dr. Luís Manuel Francisco Filipe, secretário técnico do PO Regional do Centro - Mais Centro.
+1.º Vogal suplente - Dr. [nome], secretário técnico do PO Regional do Centro - Mais Centro.
 
-2.º Vogal suplente - Dr. Manuel Augusto Soares Machado, secretário técnico do PO Regional do Centro - Mais Centro.»
+2.º Vogal suplente - Dr. [nome], secretário técnico do PO Regional do Centro - Mais Centro.»
 
 3 de Novembro de 2010. - O Presidente, Alfredo Rodrigues Marques.
 

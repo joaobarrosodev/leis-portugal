@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Nos termos do disposto no artigo 101.º do Código do Procedimento Administrativ
 
 O Projeto do Regulamento encontra-se disponível para consulta no sítio eletrónico do Município, podendo os interessados apresentar as suas sugestões, endereçadas por escrito ao Senhor Presidente da Câmara Municipal, Praça do Município, 6000-458 Castelo Branco, ou remeter por correio eletrónico para o endereço camara@cm-castelobranco.pt, no período acima mencionado.
 
-22 de março de 2021. - O Presidente da Câmara Municipal, Cor. José Augusto Rodrigues Alves.
+22 de março de 2021. - O Presidente da Câmara Municipal, Cor. [nome].
 
 Projeto de Regulamento de Apoio ao Associativismo do Município de Castelo Branco
 

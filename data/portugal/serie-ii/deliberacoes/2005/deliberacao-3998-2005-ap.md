@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,66 +86,10 @@ validation:
 
 Deliberação n.º 3998/2005 - AP. - Por deliberação de 4 de Novembro de 2005 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Carlos de Carvalho Moreira - nomeado, em comissão de serviço, para o cargo de director de serviços de administração geral, dos serviços de âmbito sub-regional, com efeitos a 10 de Novembro de 2005.
+[nome] - nomeado, em comissão de serviço, para o cargo de director de serviços de administração geral, dos serviços de âmbito sub-regional, com efeitos a 10 de Novembro de 2005.
 
 Curriculum vitae
 
-Identificação - Carlos de Carvalho Moreira, casado, nascido em 13 de Dezembro de 1952.
-
-Formação Académica:
-
-Licenciatura em História pela Faculdade de Letras da Universidade do Porto;
-
-Pós-graduação em Desenvolvimento Económico e Social/Curso de Desenvolvimento da Empresa - pela Universidade Católica Portuguesa.
-
-Carreira profissional:
-
-Assessor principal do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Braga.
-
-Cargos dirigentes:
-
-Coordenador da Sub-Região de Saúde de Braga, entre 20 de Agosto de 2002 e 7 de Junho de 2005;
-
-Coordenador distrital da Luta contra a Sida de Braga, entre 20 de Agosto de 2002 e 7 de Junho de 2005;
-
-Vogal da comissão instaladora da Escola de Ciências da Saúde da Universidade do Minho, entre 20 de Agosto de 2002 e 7 de Junho de 2005;
-
-Chefe de divisão da ex-Administração Regional de Saúde de Braga, de 16 de Agosto de 1993 a 30 de Março de 1997;
-
-Chefe da Divisão de Organização da Administração Regional de Saúde do Norte, de 4 de Novembro de 1998 a 20 de Agosto de 2002.
-
-Cargos institucionais:
-
-Responsável Regional pelo desenvolvimento do "Sinus/Sonho/ Cartão de Utente";
-
-Coordenador da elaboração do Plano Director Regional da Administração Regional de Saúde do Norte;
-
-Nomeado pelo despacho conjunto dos Ministérios da Saúde e do Trabalho e da Solidariedade, de 6 de Julho de 1999, para o grupo de trabalho sobre troca de informação informática entre o sector da saúde e da segurança social no âmbito da atribuição e controlo do subsídio de doença;
-
-Interlocutor para a área da telemedicina no sector da Saúde na Comunidade de Trabalho Castilla-Léon/Norte de Protugal, no âmbito do programa comunitário INTERREG III-A;
-
-Responsável na região Norte pelo lançamento das bases de simplificação, desburocratização e de melhoria da acessibilidade dos utentes/doentes às consultas externas hospitalares, através da elaboração de protocolos interinstitucionais de ligação das aplicações informáticas "Sinus" e "Sonho";
-
-Membro do CAR - Centro de Acompanhamento Regional do Norte, de monitorização e avaliação do impacte do Bug 2000;
-
-Membro do grupo de trabalho para a normalização da codificação das instituições de saúde;
-
-Membro do grupo de trabalho para a gestão da facturação internacional dos cuidados de saúde prestados a estrangeiros;
-
-Membro do grupo de trabalho para a elaboração do work-flow de informatização dos gabinetes de utente.
-
-Outros:
-
-Autor de vários trabalhos de investigação e de artigos de opinião na área da gestão da saúde, publicados em diversos periódicos nacionais;
-
-Responsável pela criação e coordenação das revistas Contacto da ex-Administração Regional de Saúde de Braga e Entre Tanto da Administração Regional de Saúde do Norte;
-
-Autor de inúmeras comunicações apresentadas em seminários e congressos versando área da gestão da saúde;
-
-Formador no âmbito dos sistemas de informação e comunicação na área da saúde;
-
-Coordenador de estágios de ingresso de técnicos superiores no sector da saúde.
-
-(Não carece de fiscalização prévia. Não são devidos emolumentos.)
+[…]
 
 22 de Novembro de 2005. - O Coordenador, José Agostinho Dias de Castro e Freitas.

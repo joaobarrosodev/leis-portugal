@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:659691:por
 title: Decreto n.º 37735
 short_title: null
-summary: Rescinde e declara caduco o aforamento de terrenos da colónia da Guiné concedido a favor de Isaac Tomas Hawkins e
-  da Companhia Agrícola e Fabril da Guiné
+summary: Rescinde e declara caduco o aforamento de terrenos da colónia da Guiné concedido a favor de [nome] e da Companhia
+  Agrícola e Fabril da Guiné
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

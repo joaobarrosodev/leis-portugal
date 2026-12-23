@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1217/2004. - Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, prevê no seu artigo 2.º, n.º 4, conjugado com os artigos 20.º e 21.º, que o recrutamento dos titulares dos cargos de direcção intermédia é efectuado por escolha de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo, adequadas ao exercício das respectivas funções;
 
-Considerando que José António Marques Pereira corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que o mesmo detém as características especificamente adequadas ao exercício do cargo de director-adjunto da Unidade de Sistemas de Informação e Comunicação:
+Considerando que [nome] corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que o mesmo detém as características especificamente adequadas ao exercício do cargo de director-adjunto da Unidade de Sistemas de Informação e Comunicação:
 
 Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.º e 21.º, n.º 3, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro:
 
-1 - É nomeado director-adjunto da Unidade de Sistemas de Informação e Comunicação José António Marques Pereira.
+1 - É nomeado director-adjunto da Unidade de Sistemas de Informação e Comunicação [nome].
 
 2 - O presente despacho produz efeitos à data do despacho de nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
@@ -100,36 +102,4 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.�
 
 ## ANEXO — Nota curricular
 
-Dados pessoais - José António Marques Pereira, nascido em 27 de Junho de 1961, no concelho de Oliveira do Hospital, casado e residente em Sintra.
-
-Habilitações académicas - 12.º ano, área de ciências, e frequência do curso de licenciatura em Matemática na Universidade Clássica de Lisboa.
-
-Habilitações profissionais - especialização em tecnologias de informação no CI n2 da FAP.
-
-Outras habilitações - linguagens de programação, metodologias de análise, gestão de projectos, especialização em formação no sector da TIC.
-
-Actividade profissional:
-
-Programação e formador na Força Aérea Portuguesa (1981 a 1984);
-
-Analista de sistemas na Rodoviária Nacional (1984 a 1987);
-
-Analista de sistemas e chefe de projectos no Gabinete Técnico de Informática (1987 a 1991);
-
-Analista de sistemas e chefe de projectos na Memorisoft (1991 a 1992);
-
-Responsável de produto e chefe de projectos na C/G Portuguesa (1992 a 1993);
-
-Coordenador do sector de desenvolvimento aplicacional no ICEP Portugal (desde 1993).
-
-Tipificação de alguns projectos de destaque:
-
-Implementação de projectos relevantes na área da produção fabril, nomeadamente no sector da metalomecânica e produtos de higiene para a casa;
-
-Concepção e desenvolvimento de um sistema de gestão de cadastro de pessoal e cálculo de vencimentos;
-
-Concepção e desenvolvimento para a IBM de um sistema de gestão documental;
-
-Desenvolvimento de integradores de sistemas de informação para a Telecel;
-
-Concepção e implementação de portais de Internet e Intranet.
+[…]

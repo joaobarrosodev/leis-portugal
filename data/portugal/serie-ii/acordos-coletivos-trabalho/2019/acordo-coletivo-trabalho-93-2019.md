@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -481,35 +483,35 @@ Pelos empregadores públicos:
 
 Pelo Ministério das Finanças,
 
-O Ministro das Finanças, Mário José Gomes de Freitas Centeno
+O Ministro das Finanças, [nome]
 
 Pelo Ministério da Saúde,
 
-A Secretária de Estado da Saúde, Rosa Augusta Valente de Matos Zorrinho
+A Secretária de Estado da Saúde, [nome]
 
 Pelas associações sindicais:
 
 Pelo Sindicato Nacional dos Técnicos Superiores de Saúde das Áreas de Diagnóstico e Terapêutica - STSS
 
-Luís Alberto Pinho Dupont, mandatário
+[nome], mandatário
 
-Fernando José Sousa Zorro, mandatário
+[nome], mandatário
 
 Pelo Sindicato dos Técnicos Superiores de Diagnóstico e Terapêutica - SINDITE
 
-Dina Teresa Conceição Botelho Ferreira Carvalho, mandatária
+[nome], mandatária
 
-João Paulo Lopes Pedrosa Pereira, mandatário
+[nome], mandatário
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP
 
-José Joaquim Abraão, mandatário
+[nome], mandatário
 
-Ricardo Jorge Teixeira de Freitas, mandatário
+[nome], mandatário
 
 Pelo Sindicato dos Fisioterapeutas Portugueses - SFP
 
-João Paulo Tavares Pequito Valente, mandatário António Cândido Moutinho Coelho, mandatário
+[nome], mandatário [nome], mandatário
 
 Depositado em 20 de maio de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 47/2019, a fls. 9 do Livro n.º 3.
 

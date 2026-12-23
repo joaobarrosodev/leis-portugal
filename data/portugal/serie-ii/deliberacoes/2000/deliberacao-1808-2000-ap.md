@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1808/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 21 de Setembro de 2000, proferida por competência própria e tendo sido declarada a urgente conveniência de serviço:
 
-Maria da Conceição Santos Rodrigues, assistente administrativa especialista, escalão 4, índice 305 do NSR, com nomeação definitiva no quadro de pessoal desta Maternidade - nomeada chefe da secção, escalão 1, índice 330 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 22 de Setembro de 2000.
+[nome], assistente administrativa especialista, escalão 4, índice 305 do NSR, com nomeação definitiva no quadro de pessoal desta Maternidade - nomeada chefe da secção, escalão 1, índice 330 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 22 de Setembro de 2000.
 
-Catarina Domingues Cairrão Pereira Santos, assistente administrativa especialista, escalão 3, índice 285 do NSR, com nomeação definitiva no quadro de pessoal desta Maternidade - nomeada chefe de secção, escalão 1, índice 330 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 22 de Setembro de 2000.
+[nome], assistente administrativa especialista, escalão 3, índice 285 do NSR, com nomeação definitiva no quadro de pessoal desta Maternidade - nomeada chefe de secção, escalão 1, índice 330 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 22 de Setembro de 2000.
 
-Maria Gabriela Gomes Calças da Costa Santos, assistente administrativa principal, escalão 5, índice 269 do NSR, com nomeação definitivas no quadro de pessoal desta Maternidade - nomeada assistente administrativa especialista, escalão 3, índice 285 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 22 de Setembro de 2000.
+[nome], assistente administrativa principal, escalão 5, índice 269 do NSR, com nomeação definitivas no quadro de pessoal desta Maternidade - nomeada assistente administrativa especialista, escalão 3, índice 285 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 22 de Setembro de 2000.
 
-Inácia Assunção Lourenço Mota, assistente administrativa principal, escalão 6, índice 280 do NSR, com nomeação definitiva no quadro de pessoal desta Maternidade - nomeada assistente administrativa especialista, escalão 4, índice 305 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 22 de Setembro de 2000.
+[nome], assistente administrativa principal, escalão 6, índice 280 do NSR, com nomeação definitiva no quadro de pessoal desta Maternidade - nomeada assistente administrativa especialista, escalão 4, índice 305 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 22 de Setembro de 2000.
 
 25 de Setembro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

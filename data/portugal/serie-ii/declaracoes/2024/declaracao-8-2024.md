@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Mapa da parcela
 | Parcela | Interessados/Proprietário | Domicílio | Área | Número<br>descrição<br>CRP | Artigo<br>matricial<br>rústico | Freguesia |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
-| 01 | Rosa Dias de Assunção... | Rua das Taipas, n.º 101, 4785-714 Trofa. | 539,00 | 5533 | 2537 | U.F. Bougado (S. Martinho Santiago/extinta Freguesia de São Martinho). |
+| 01 | [nome]... | Rua [morada], [morada] Trofa. | 539,00 | 5533 | 2537 | U.F. Bougado ([nome]/extinta Freguesia de São Martinho). |
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/838496330/838496477.png) |
 | --- |

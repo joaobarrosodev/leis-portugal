@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,208 +107,20 @@ Considerando ainda que o Mapa II da [Resolução do Conselho de Ministros n.º 1
 
 Nestes termos e em conformidade com o disposto no artigo 14.º e no n.º 4 do artigo 13.º, ambos do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, na sua redação atual, na alínea d) do n.º 17 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, na sua redação atual, e na alínea a) do n.º 1 do artigo 9.º da Lei Geral do Trabalho em Funções Públicas (LTFP), na sua redação atual, após análise rigorosa de vários perfis de individualidades com determinadas competências, valências e conhecimento em áreas que registam uma enorme carência de recursos especializados, em cumprimento dos limites definidos nos n.os16 e 19 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, na sua redação atual, são designados em regime de comissão de serviço, como consultores do COMPETE 2030, por evidenciarem experiência profissional, competência técnica, aptidão e formação adequada aos perfis pretendidos, pelo período de 2 anos, renovável por iguais períodos, tendo como limite o quadro financeiro plurianual vigente à data destas designações, conforme notas curriculares que seguem em anexo:
 
-a) José Manuel Almeida Teixeira Palaio, para a área do controlo, em particular na sua dimensão jurídica, e assessoria à Comissão Diretiva no âmbito das tarefas acometidas à Unidade de Coordenação e Controlo, com o nível remuneratório 58 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024, com efeitos a 15 de outubro de 2024;
+a) [nome], para a área do controlo, em particular na sua dimensão jurídica, e assessoria à Comissão Diretiva no âmbito das tarefas acometidas à Unidade de Coordenação e Controlo, com o nível remuneratório 58 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024, com efeitos a 15 de outubro de 2024;
 
-b) Ana Filipa Oliveira Calado Ribeiro, na área de informática e sistemas de informação, com o nível remuneratório 50 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024, com efeitos a 7 de outubro de 2024;
+b) [nome], na área de informática e sistemas de informação, com o nível remuneratório 50 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada para 2024, com efeitos a 7 de outubro de 2024;
 
-c) Carlos Emanuel Lopes Belo, na área de informática e sistemas de informação, com o nível remuneratório 47 da Tabela Remuneratória Única (TRU), aprovada pela Portaria n.º 1553C/2008, de 31 de dezembro, na sua versão atualizada para 2024, com efeitos a 7 de outubro de 2024;
+c) [nome], na área de informática e sistemas de informação, com o nível remuneratório 47 da Tabela Remuneratória Única (TRU), aprovada pela Portaria n.º 1553C/2008, de 31 de dezembro, na sua versão atualizada para 2024, com efeitos a 7 de outubro de 2024;
 
-d) Jaquelina da Silva Simão, na área de informática e sistemas de informação, com o nível remuneratório 33 da Tabela Remuneratória Única (TRU), aprovada pela Portaria n.º 1553C/2008, de 31 de dezembro, na sua versão atualizada para 2024, com efeitos a 7 de outubro de 2024.
+d) [nome], na área de informática e sistemas de informação, com o nível remuneratório 33 da Tabela Remuneratória Única (TRU), aprovada pela Portaria n.º 1553C/2008, de 31 de dezembro, na sua versão atualizada para 2024, com efeitos a 7 de outubro de 2024.
 
-31 de outubro de 2024. - Pela Comissão Diretiva do COMPETE 2030, o Presidente, Nuno André Oliveira Mangas Pereira.
+31 de outubro de 2024. - Pela Comissão Diretiva do COMPETE 2030, o Presidente, [nome].
 
 Anexos
 
-Nota Curricular de José Manuel Almeida Teixeira Palaio
+Nota Curricular de [nome]
 
-I - Dados pessoais
-
-Nome: José Manuel Almeida Teixeira Palaio
-
-Data de nascimento: 05.05.1970
-
-II - Habilitações académicas e profissionais:
-
-FORGEP - Programa de Formação para Dirigentes em Gestão Pública, 2013.
-
-Pós-graduação em Ciências Jurídicas e Assessoria de Empresa, Universidade Católica Portuguesa, 2001.
-
-Pós-graduação em Estudos Europeus, Universidade de Coimbra, 1999.
-
-Estágio profissional na Ordem dos Advogados do Conselho Distrital de Coimbra, 1998.
-
-Licenciatura pré-Bolonha em Direito, Universidade de Coimbra, área de Ciências JurídicoForenses, 1997
-
-III - Atividade profissional:
-
-Diretor de Serviços de Assessoria Jurídica e Contencioso no GEPAC, desde abril de 2024.
-
-Adjunto do Gabinete da Ministra da Coesão Territorial, 2021-2024.
-
-Adjunto do Gabinete da Secretária de Estado para a Cidadania e a Igualdade, 2015-2021.
-
-Chefe de Divisão de Assuntos Jurídicos na CIG, 2011-2015.
-
-Assessor do Gabinete da Secretária de Estado Adjunta e da Reabilitação, 2006-2011.
-
-Técnico Superior na Unidade de Apoio Jurídico e de Contencioso do ISS, I. P., 2001-2006.
-
-Advogado, 1998-2006.
-
-IV - Entidades onde exerceu funções consultivas e de representação:
-
-Comissão de Proteção às Vítimas de Crimes, 2023-2024.
-
-Comissão Técnica da Estratégia Nacional para a Igualdade e a Não Discriminação, 2021-2024.
-
-Grupo de trabalho para os Orçamentos com Impacto de Género, 2018-2021.
-
-Rede Europeia de Pontos Focais Governamentais para questões LGBT, 2018-2021.
-
-Conselho Nacional para as Políticas de Solidariedade e Segurança Social, 2017-2021.
-
-Equipa de Análise Retrospetiva de Homicídio em Violência Doméstica, 2017-2020.
-
-Grupo de trabalho para as Necessidades Especiais na Ciência, Tecnologia e Ensino Superior, 2017-2019.
-
-Comissão Técnica Multidisciplinar para a melhoria da prevenção e combate à violência doméstica, 2019.
-
-Comissão Nacional para os Direitos Humanos, 2016-2019.
-
-Grupo de Acompanhamento da Ação da Saúde sobre Género, Violência e Ciclo de Vida, 20142015.
-
-Working Group Equality Law in Practice - EQUINET, 2013-2015 Conselho Coordenador da Avaliação da CIG, 2012-2015.
-
-Comissão para a Igualdade no Trabalho e no Emprego, 2011-2019.
-
-Entidade Coordenadora do IV Plano Nacional contra a Violência Doméstica, 2010-2011.
-
-Equipa de Projeto do Plano de Ação para a Igualdade do MTSS, 2009-2011.
-
-Secção Interministerial do Conselho Consultivo da CIG, 2008-2011.
-
-Equipa Interdepartamental para a Igualdade do MTSS, 2008-2011.
-
-Conselho Geral do INATEL, I. P., 2008-2009.
-
-Mandatário Judicial em representação do ISS, I. P., 2001-2006.
-
-V - Formação complementar:
-
-Especialista em Igualdade de Género. CIEG - ISCSP - Universidade de Lisboa, 2018.
-
-Curso de Formação Avançada em Práticas de Direitos Humanos, 2015.
-
-Legística: Preparação Técnica e Redação de Leis e Regulamentos, 2014.
-
-Técnico de Apoio à Vítima de Violência Doméstica e de Género. UMAR, 2013.
-
-Curso Plataforma Eletrónica de Contratação Pública, 2013.
-
-Curso de Formação Profissional - Formação Avançada - Código dos Contratos Públicos, 2012.
-
-Curso de Formação Profissional - Formação Prática - FC1 - Compras Públicas PRO, 2012.
-
-DASH - Masterclass Risk Training, 2012.
-
-Especialista em Mainstreaming do Género nas Políticas Públicas. DEGÉNERO, INA, I. P., 2011.
-
-Curso Meios de Resolução Alternativa de Litígios, 2011.
-
-Curso Novas Tendências em Gestão de Saúde, 2010.
-
-Curso Conceção e Gestão de Projetos, 2007.
-
-Curso de Formação Profissional de Técnicas de Inquirição, 2007.
-
-Curso Contencioso Administrativo, 2006.
-
-Curso de Formação Profissional Pedagógica Inicial de Formadores, Nível de Formação IV, 2004.
-
-Curso de Fiscalidade e Contabilidade, 1998.
-
-Nota Curricular de Ana Filipa Oliveira Calado Ribeiro
-
-I - Dados pessoais
-
-Nome: Ana Filipa Oliveira Calado Ribeiro
-
-Data de Nascimento: 11 de novembro de 1979
-
-II - Habilitações académicas e profissionais
-
-Licenciatura em Informática e Gestão de Empresas pelo Iscte - Instituto Universitário de Lisboa
-
-III - Atividade profissional
-
-Desde o ano de 2002 - Coordenadora em vários projetos de desenvolvimento de sistemas de informação e base de dados no âmbito dos sistemas de incentivo, com base em Linux, MYSQL e PHP, XML, WebServices, Unix, AIX, bem como responsável nos projetos de transferência de dados entre Programas Operacionais existentes nos vários períodos temporais, desenvolvidos pela empresa ”Binomial - Sistemas de Informação L.da”, com evidência para os seguintes períodos:
-
-Desde março de 2023 - Projeto de desenvolvimento do SGO 2030, com interface WEB, baseado em Linux, MYSQL e WebServices, no âmbito do Programa Temático Inovação e Transição Digital - COMPETE 2030.
-
-De 2016 a fevereiro de 2023 - No âmbito do Programa Operacional Competitividade e Internacionalização - COMPETE 2020 - responsável pela coordenação do desenvolvimento do SGO e da plataforma PAS para acesso dos promotores ao Balcão do Projeto, com interface WEB, baseado em Linux, MYSQL e PHP e WebServices. Participação na gestão e manutenção da plataforma de exploração e desenvolvimento baseada em UNIX, AIX, Linux e sistema de gestão de base de dados Informix.
-
-De 2007 a 2016 - No âmbito do Programa Operacional Fatores de Competitividade (POFC) - COMPETE integrado no QREN - Desenvolvimento do SiQREN e SGO. Participação no desenvolvimento da plataforma PAS para acesso dos Promotores ao Balcão do Projeto.
-
-De 2002 a 2007 - No âmbito do Programa Operacional da Economia - integrado no Programa de Incentivos à Modernização da Economia POE/PRIME - Desenvolvimento do SiPOE/SiPRIME., trabalhos de modelação de dados e implementação da base de dados e das camadas de acesso à base de dados Informix.
-
-Nota Curricular de Carlos Emanuel Lopes Belo
-
-I - Dados pessoais
-
-Nome: Carlos Emanuel Lopes Belo
-
-Data de Nascimento: 30-10-1986
-
-II - Habilitações académicas e profissionais
-
-Licenciatura em Engenharia Informática e Computadores pelo Instituto Superior de Engenharia de Lisboa - ISEL
-
-III - Atividade profissional
-
-Desde o ano de 2008 - Programador com especialização em diversas tecnologias nomeadamente linguagens de programação C, C++, C#, VB,VB#, JAVA, Javascript, PHP, Linguagens de estilo CSS, Linguagens de apresentação HTML, XML, JSON, Protocolos de comunicação SOAP e REST e Plataformas Windows, LINUX e Android, com intervenção em vários projetos desenvolvidos pela empresa ”Binomial - Sistemas de Informação L.da”, com evidência para os seguintes projetos:
-
-Desde março de 2023 - Projeto de desenvolvimento de formulários de candidatura a fundos comunitários vários, desenvolvimento do Sistema informático interno, desenvolvimentos no balcão dos beneficiários SGO, desenvolvimento da WebServices para comunicação para outros organismos (REST) no âmbito do Programa Temático Inovação e Transição Digital - COMPETE 2030.
-
-De 2016 a fevereiro de 2023 - No âmbito do Programa Operacional Competitividade e Internacionalização - COMPETE 2020 - intervenção no desenvolvimento de formulários de candidatura a fundos comunitários vários e formulários de pedido de pagamento, desenvolvimento do Sistema informático interno, desenvolvimentos no balcão dos beneficiários SGO, Plataforma de acesso simplificado (PAS), Balcão Banca, Balcão Instrumentos Financeiros, desenvolvimento de inquéritos. WebServices para comunicação com outros organismos (SOAP).
-
-Nos anos 2021 e 2022, no âmbito do Programa Recuperar Portugal, desenvolvimento de formulários de candidatura aos fundos, desenvolvimento do Sistema informático interno, desenvolvimentos no balcão do beneficiário.
-
-Nos 2014 a 2017 interveio no Programa Açores no desenvolvimento de formulários de candidatura aos fundos, desenvolvimento do Sistema informático interno, desenvolvimentos no balcão de beneficiários.
-
-Nos anos 2015 a 2018, no âmbito da FCT-Fundação para a Ciência e a Tecnologia, consultoria no âmbito do encerramento do QREN e consultoria no âmbito do PT2020.
-
-Nos anos de 2011 a 2017 - no âmbito de Projetos do Instituto da Vinha e do Vinho, I.P - IVV, desenvolveu formulários de candidatura e de pedido de pagamento, desenvolvimento do Sistema informático interno, desenvolvimentos no balcão de promotores.
-
-Nos anos de 2009 a 2018, no âmbito de Projetos do IAPMEI - Agência para a Competitividade e Inovação, I. P., interveio na certificação PME, Conta Corrente de Incentivos, GesLíder, Portugal Sou Eu, Mediador de recuperação de empresas, Startup Visa, SIGI, SIREVE - Sistema de Recuperação de Empresas por Via Extrajudicial.
-
-IV - Formação e Certificações
-
-Certificado ”Master de Programação” pelo UNICENTER emitido em 25/11/2003
-
-Certificado “OUTSYSTEMS Associate Web Developer - (Outsystems 11)” emitido em 29/10/2019.
-
-Nota Curricular de Jaquelina da Silva Simão
-
-I - Dados pessoais
-
-Nome: Jaquelina da Silva Simão
-
-Data de Nascimento: 9 de outubro de 1971
-
-II - Habilitações académicas e profissionais
-
-Licenciatura em Matemática Aplicada pela Faculdade de Ciências da Universidade de Lisboa
-
-III - Atividade profissional
-
-De 2001 a setembro de 2024 - Analista/Programadora no desenvolvimento de vários projetos de sistemas de informação e de ferramentas, em Excel/VBA, no âmbito de sistemas de gestão de fundos estruturais, incluindo ferramentas de análise de projetos, análise de pedidos e de pagamento e encerramento, desenvolvidos pela empresa ”Binomial - Sistemas de Informação L.da”, com evidência para os seguintes períodos:
-
-Desde março de 2023 - Analista/Programadora no âmbito de desenvolvimento de ferramentas de análise de projetos, análise de pedidos de pagamento para avisos das tipologias referentes ao Programa Temático Inovação e Transição Digital - COMPETE 2030;
-
-De 2016 a fevereiro de 2023 - No âmbito do Programa Operacional Competitividade e Internacionalização - COMPETE 2020 - Analista/Programadora desenvolvimento de ferramentas de análise de projetos, análise de pedidos de pagamento encerramento para diversas medidas baseadas em Office (Excel) e VBA.
-
-De 2007 a 2016 - No âmbito do Programa Operacional Fatores de Competitividade (POFC) - COMPETE integrado no QREN - Analista/Programadora - desenvolvimento de ferramentas para visualização das candidaturas, análise de projetos, análise de pedidos de pagamento encerramento para diversas medidas baseadas em Office (Excel) e VBA. Desenvolvimento de ferramentas e geração de documentos em formato HML para publicação eletrónica de peças documentais de notificação e outras peças processuais. Desenvolvimento para publicação de peças processuais em PDF usando Apache/FOP para formatação XSL.
-
-De março de 2001 a 2007 - No âmbito do Programa Operacional da Economia - integrado no Programa de Incentivos à Modernização da Economia POE/PRIME - Analista/Programadora - desenvolvimento de ferramentas para visualização das candidaturas, despacho de pareceres especializados, análise de projetos, análise de pedidos de pagamento encerramento para medidas. Participação nos projetos de desenvolvimento dos formulários de candidatura e outras aplicações JAVA, usando o IDE Eclipse, bem como nos projetos de desenvolvimento das funcionalidades disponibilizadas através de aplicações WEB, designadamente através do desenvolvimento de interfaces em PHP/JavaScript, suportados em Linux, Apache e sistema de gestão de base de dados MySQL. Participação nas tarefas de configuração dos instaladores usados para a disponibilização de aplicações de uso externo/promotores, designadamente InstallShied e NullSoft.
+[…]
 
 318308085

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ Assim, em cumprimento e execução do n.º 2 do artigo 8.º da Lei orgânica do 
 
 a) Dr. Carlos Manuel Sales Abade, Presidente do Conselho Diretivo, para exercer o cargo de Presidente do Conselho de Crédito;
 
-b) Dra. Catarina Manuela Paiva dos Santos Pimenta Sirgado Silva, Vogal do Conselho Diretivo;
+b) Dra. [nome], Vogal do Conselho Diretivo;
 
-c) Por inerência, Dr.ª Ana Sofia Ferreira Pires da Silva, Diretora Coordenadora da Direção Financeira e de Tecnologias.
+c) Por inerência, Dr.ª [nome], Diretora Coordenadora da Direção Financeira e de Tecnologias.
 
 2 - A presente deliberação produz efeitos imediatos.
 

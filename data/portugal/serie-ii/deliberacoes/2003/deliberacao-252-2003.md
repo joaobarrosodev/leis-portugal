@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 252/2003
 
-Deliberação n.º 252/2003. - Por deliberação de 20 de Novembro de 2002 do conselho directivo, foi decidido fazer cessar o acordo de nomeação em comissão de serviço celebrado com o licenciado Fernando Manuel Carvalho Castanheira no cargo de director da Delegação Distrital de Beja, nos termos do artigo 4.º do [Decreto-Lei n.º 404/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1991-289071), de 16 de Outubro, com efeitos reportados a 31 de Dezembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 252/2003. - Por deliberação de 20 de Novembro de 2002 do conselho directivo, foi decidido fazer cessar o acordo de nomeação em comissão de serviço celebrado com o licenciado [nome] no cargo de director da Delegação Distrital de Beja, nos termos do artigo 4.º do [Decreto-Lei n.º 404/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1991-289071), de 16 de Outubro, com efeitos reportados a 31 de Dezembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Fevereiro de 2003. - O Vogal do Conselho Directivo, Rui Corrêa de Mello.

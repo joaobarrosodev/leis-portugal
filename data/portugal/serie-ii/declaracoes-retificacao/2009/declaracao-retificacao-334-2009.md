@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 334/2009
 
 Por ter saído com inexactidão, no Diário da República n.º 232, 2.ª série de 2008-11-28, pag. 48500 o despacho (extracto) n.º 30859/2008, onde se lê:
 
-«Manuel Salvador Dias ... nomeada definitivamente na categoria de Técnico Superior de 2.ª classe, da carreira técnica ...»
+«[nome] ... nomeada definitivamente na categoria de Técnico Superior de 2.ª classe, da carreira técnica ...»
 
 deve ler-se:
 
-«Manuel Salvador Dias ... nomeado definitivamente na categoria de Técnico Superior de 2.ª classe da carreira técnica superior...»
+«[nome] ... nomeado definitivamente na categoria de Técnico Superior de 2.ª classe da carreira técnica superior...»
 
 (Não carece de fiscalização prévia do Tribunal de Contas)
 

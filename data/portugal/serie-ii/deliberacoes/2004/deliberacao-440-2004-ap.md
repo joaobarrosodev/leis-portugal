@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,41 +98,41 @@ Celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do 
 
 Auxiliares de acção médica:
 
-Ana Mafalda Cardoso Rocha - 14 de Abril de 2003.
+[nome] - 14 de Abril de 2003.
 
-Ana Rute Varela Sequeira - 6 de Maio de 2003.
+[nome] - 6 de Maio de 2003.
 
-Elisabete Cristina Ameixa Parreira - 29 de Abril de 2003.
+[nome] - 29 de Abril de 2003.
 
-Fernando Jorge Martins Pinto - 30 de Abril de 2003.
+[nome] - 30 de Abril de 2003.
 
-Maria Cidália de Jesus Costa - 14 de Abril de 2003.
+[nome] - 14 de Abril de 2003.
 
-Maria das Dores da Silva Pinto - 22 de Abril de 2003.
+[nome] - 22 de Abril de 2003.
 
-Maria de Lurdes Rodrigues de Almeida Pinto - 28 de Abril de 2003.
+[nome] - 28 de Abril de 2003.
 
-Maria José Barata - 23 de Abril de 2003.
+[nome] - 23 de Abril de 2003.
 
-Maria Manuela Monteiro Santiago Tualungo - 21 de Abril de 2003.
+[nome] - 21 de Abril de 2003.
 
-Maria Pedro Ferreira Nazaré Neto - 29 de Abril de 2003.
+[nome] - 29 de Abril de 2003.
 
-Nuno Alexandre Ferreira Bragança - 23 de Abril de 2003.
+[nome] - 23 de Abril de 2003.
 
-Telmo Fábio Rodrigues Costa - 23 de Abril de 2003.
+[nome] - 23 de Abril de 2003.
 
-Vera Isabel Coelho Martins - 28 de Abril de 2003.
+[nome] - 28 de Abril de 2003.
 
 Auxiliares de apoio e vigilância:
 
-Ana Carina Veiga Campaniço - 8 de Abril de 2003.
+[nome] - 8 de Abril de 2003.
 
-Cidália Maria Máximo Garcia Pinto - 7 de Abril de 2003.
+[nome] - 7 de Abril de 2003.
 
-Edgar Domingos Adão Leal - 7 de Abril de 2003.
+[nome] - 7 de Abril de 2003.
 
-Lucinda de Jesus Romão Miguel Marques - 7 de Abril de 2003.
+[nome] - 7 de Abril de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

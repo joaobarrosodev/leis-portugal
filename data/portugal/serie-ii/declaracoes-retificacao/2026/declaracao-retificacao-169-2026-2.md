@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,37 +98,37 @@ Onde se lê:
 
 «Júri n.º 25 Medicina Geral e Familiar - Região Norte
 
-Presidente: Dr.ª Maria da Luz Rodrigues Loureiro Amorim - Assistente Graduado Sénior - Coordenação do Internato Médico da Zona Norte;
+Presidente: Dr.ª [nome] - Assistente Graduado Sénior - Coordenação do Internato Médico da Zona Norte;
 
 Vogais efetivos:
 
-1.º Vogal - Dr.ª Ângela Maria Oliveira Teixeira - Assistente Graduado - Unidade Local de Saúde de Gaia e Espinho, E. P. E. (substitui o Presidente em caso de falta ou impedimento);
+1.º Vogal - Dr.ª [nome] - Assistente Graduado - Unidade Local de Saúde de Gaia e Espinho, E. P. E. (substitui o Presidente em caso de falta ou impedimento);
 
-2.º Vogal - Dr.ª Ana Maria Resende de Morais Mateus - Assistente Graduado - Unidade Local de Saúde de Matosinhos, E. P. E.
+2.º Vogal - Dr.ª [nome] - Assistente Graduado - Unidade Local de Saúde de Matosinhos, E. P. E.
 
 Vogais suplentes:
 
-1.º Vogal - Dr.ª Maria Raquel Peixoto Braga - Assistente Graduado Sénior - Unidade Local de Saúde de Matosinhos, E. P. E.;
+1.º Vogal - Dr.ª [nome] - Assistente Graduado Sénior - Unidade Local de Saúde de Matosinhos, E. P. E.;
 
-2.º Vogal - Dr.ª Ana Gracinda Fernandes Lima de Carvalho - Assistente Graduado - Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;»
+2.º Vogal - Dr.ª [nome] - Assistente Graduado - Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;»
 
 deve ler-se:
 
 «Júri n.º 25 Medicina Geral e Familiar - Região Norte
 
-Presidente: Dr.ª Maria da Luz Rodrigues Loureiro Amorim - assistente graduado sénior - coordenação do Internato Médico da Zona Norte;
+Presidente: Dr.ª [nome] - assistente graduado sénior - coordenação do Internato Médico da Zona Norte;
 
 Vogais efetivos:
 
-1.º Vogal - Dr.ª Ângela Maria Oliveira Teixeira - assistente graduado - Unidade Local de Saúde de Gaia e Espinho, E. P. E. (substitui o presidente em caso de falta ou impedimento);
+1.º Vogal - Dr.ª [nome] - assistente graduado - Unidade Local de Saúde de Gaia e Espinho, E. P. E. (substitui o presidente em caso de falta ou impedimento);
 
-2.º Vogal - Dr. Santiago Figueiroa Costa - assistente graduado - Unidade Local de Saúde do Alto Ave, E. P. E.
+2.º Vogal - Dr. [nome] - assistente graduado - Unidade Local de Saúde do Alto Ave, E. P. E.
 
 Vogais suplentes:
 
-1.º Vogal - Dr.ª Maria Raquel Peixoto Braga - assistente graduado sénior - Unidade Local de Saúde de Matosinhos, E. P. E.;
+1.º Vogal - Dr.ª [nome] - assistente graduado sénior - Unidade Local de Saúde de Matosinhos, E. P. E.;
 
-2.º Vogal - Dr.ª Ana Gracinda Fernandes Lima de Carvalho - assistente graduado - Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, E. P. E.»
+2.º Vogal - Dr.ª [nome] - assistente graduado - Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, E. P. E.»
 
 24 de fevereiro de 2026. - A Vogal do Conselho Diretivo, Paula Cabral Oliveira.
 

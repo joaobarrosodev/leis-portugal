@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ b) Escalão B - dos 12 aos 16 anos.
 
 3 - Só serão consideradas válidas as inscrições após a receção das obras concorrentes e de todos os documentos solicitados, não sendo suficiente para o efeito apenas o envio da ficha de inscrição.
 
-4 - As dúvidas poderão ser esclarecidas por telefone, através do n.º 214 369 055, ou por e-mail, através do endereço amadorabd@cm-amadora.pt.
+4 - As dúvidas poderão ser esclarecidas por telefone, através do n.º [número], ou por e-mail, através do endereço amadorabd@cm-amadora.pt.
 
 5 - Os trabalhos dos concorrentes, devem ser enviados ou entregues diretamente, até à data limite definida pelo Município da Amadora, que será devidamente publicada na página eletrónica da autarquia, com uma antecedência mínima de 30 dias, contados de forma seguida, da data prevista para o início das candidaturas, no seguinte endereço: Concurso de BD da Amadora, Amadora BD - Festival Internacional de Banda Desenhada, Município da Amadora/DIC - Recreios da Amadora, Av. Santos Mattos, n.º 2, 2700-748 Amadora/Portugal.
 

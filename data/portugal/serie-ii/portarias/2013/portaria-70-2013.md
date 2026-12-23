@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2648201:por
 title: Portaria n.º 70/2013
 short_title: null
-summary: Passagem à situação de reforma extraordinária do TCOR NIM 01200183, Mário José Anacleto dos Santos
+summary: Passagem à situação de reforma extraordinária do TCOR NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Portaria n.º 70/2013
 
-Manda o Chefe do Estado-Maior do Exército que o TCor NIM 01200183, Mário José Anacleto dos Santos transite para a situação de reforma extraordinária, nos termos da alínea a) do Art. 160 do EMFAR, devendo ser considerado nesta situação desde 26 de abril de 2011.
+Manda o Chefe do Estado-Maior do Exército que o TCor NIM [número], [nome] transite para a situação de reforma extraordinária, nos termos da alínea a) do Art. 160 do EMFAR, devendo ser considerado nesta situação desde 26 de abril de 2011.
 
-4 de dezembro de 2012. - Por delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, Cor. Inf.
+4 de dezembro de 2012. - Por delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], Cor. Inf.
 
 206724607

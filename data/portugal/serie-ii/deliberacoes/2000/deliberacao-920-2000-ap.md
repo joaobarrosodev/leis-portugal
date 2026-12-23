@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 920/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 27 de Março de 2000:
 
-Elda Maria de Sousa Almeida Oliveira Cardoso - nomeada, precedendo concurso público, assistente de ginecologia/obstetrícia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com início de funções a 1 de Abril de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso público, assistente de ginecologia/obstetrícia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com início de funções a 1 de Abril de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Maio de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

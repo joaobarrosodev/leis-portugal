@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -724,9 +726,9 @@ Pela Associação Sindical:
 
 Pelo STAL:
 
-João Carlos Quintino Samina Coelho, Dirigente Nacional do STAL na qualidade de Tesoureiro e Mandatário por efeito do disposto no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
+[nome], Dirigente Nacional do STAL na qualidade de Tesoureiro e Mandatário por efeito do disposto no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
 
-Ludgero Paulo Nascimento Pintão, Dirigente Nacional do STAL e Mandatário por efeito do disposto no artigo 48.º dos estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
+[nome], Dirigente Nacional do STAL e Mandatário por efeito do disposto no artigo 48.º dos estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
 
 Depositado em 4 de janeiro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 4/2019, a fls. 2 do Livro n.º 3.
 

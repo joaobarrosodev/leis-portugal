@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 80/2004 (2.ª série)
 
-Declaração n.º 80/2004 (2.ª série). - Para efeitos do disposto no n.º 2 do artigo 70.º do Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local, aprovado pelo [Decreto-Lei n.º 24/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1984-660172), de 16 de Janeiro, declara-se que da aplicação da pena disciplinar de aposentação compulsiva ao operário, pedreiro, do quadro do pessoal civil da Marinha Luís Manuel Santos Gomes resulta vacatura de lugar no mesmo quadro, com efeitos a partir de 10 de Março de 2004.
+Declaração n.º 80/2004 (2.ª série). - Para efeitos do disposto no n.º 2 do artigo 70.º do Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local, aprovado pelo [Decreto-Lei n.º 24/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1984-660172), de 16 de Janeiro, declara-se que da aplicação da pena disciplinar de aposentação compulsiva ao operário, pedreiro, do quadro do pessoal civil da Marinha [nome] resulta vacatura de lugar no mesmo quadro, com efeitos a partir de 10 de Março de 2004.
 
 22 de Março de 2004. - O Chefe da Repartição, Carlos Alberto Restani Graça Alves Moreira, capitão-de-mar-e-guerra.

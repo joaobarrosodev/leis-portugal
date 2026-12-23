@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Delegação de competências na Vice-Presidente da Faculdade de Ciências Sociai
 
 Nos termos do disposto no n.º 2 do artigo 100.º dos Estatutos da Universidade dos Açores, publicados em anexo ao [Despacho Normativo n.º 8/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2022-184233750), no Diário da República, 2.ª série, n.º 106, a 1 de junho, bem como no n.º 2 do artigo 13.º dos Estatutos da Faculdade de Ciências Sociais e Humanas (FCSH), publicados em anexo ao Despacho n.º 12564/2022, no Diário da República, 2.ª série, n.º 208, de 27 de outubro, e nos artigos 44.º n.os 1, 2 e 5 e 47.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro:
 
-1) Delego na Vice-Presidente da Faculdade de Ciências Sociais e Humanas, a Prof.ª Doutora Catarina Sofia Lourenço Rodrigues, as competências que me foram atribuídas pelo artigo 12.º n.º 1 alíneas b) e n) dos Estatutos da FCSH, a saber:
+1) Delego na Vice-Presidente da Faculdade de Ciências Sociais e Humanas, a Prof.ª [nome], as competências que me foram atribuídas pelo artigo 12.º n.º 1 alíneas b) e n) dos Estatutos da FCSH, a saber:
 
 a) Dirigir, orientar e coordenar as atividades da FCSH, de acordo com as orientações emanadas dos órgãos de governo da UAc, com o seguinte âmbito:
 
@@ -110,7 +112,7 @@ iii) Garantir a articulação da Presidência com os estudantes, representados a
 
 b) Gerir as instalações e os meios materiais afetos à FCSH e zelar pela sua conservação.
 
-2) Consideram-se ratificados todos os atos que, no âmbito dos poderes objeto da presente delegação, tenham sido praticados pela Prof.ª Doutora Catarina Sofia Lourenço Rodrigues desde a data da sua nomeação.
+2) Consideram-se ratificados todos os atos que, no âmbito dos poderes objeto da presente delegação, tenham sido praticados pela Prof.ª [nome] desde a data da sua nomeação.
 
 18 de junho de 2025. - A Reitora, Prof.ª Doutora Susana da Conceição Miranda Silva Mira Leal.
 

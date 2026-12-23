@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -249,7 +251,7 @@ Nos artigos 97.º a 101.º e 135.º e seguintes do Código do Procedimento Admin
 
 1 - São elegíveis para usufrutos dos «Apoios à redução tarifária na CIMAA ao abrigo do programa PART» os passageiros que adquiram títulos de transporte tipo passe mensal para os serviços de transporte público rodoviário de passageiros da competência da Autoridade de Transportes CIMAA, nos termos do disposto no número seguinte e artigo 5.º
 
-2 - Exclui-se do âmbito do presente regulamento: (i) os passes sobre os quais incidam descontos tarifários determinados pelo Estado (designadamente os passes 4_18@escola.tp, os passes sub23@escola.tp) ou outros em vigor; (ii) estudantes que frequentem o ensino de escolaridade obrigatória, exceto nos casos em que os estudantes, apesar de frequentarem o ensino obrigatório, optaram por fazê-lo num município diferente do qual residam, ainda que possuam oferta educativa semelhante no município de residência, e que, por esse motivo, não tenham acesso ao desconto do passe de estudante oferecido pelo seu município; (iii) os serviços de transporte público de passageiros cuja Autoridade de Transportes sejam os Municípios; (iv) todos os títulos de transporte que não se encontrem identificados no Quadro 1 do Artigo 5.º; (v) Passes para escalões quilométricos de distâncias superiores a 150 km.
+2 - Exclui-se do âmbito do presente regulamento: (i) os passes sobre os quais incidam descontos tarifários determinados pelo Estado (designadamente os passes 4_[número], os passes [número]) ou outros em vigor; (ii) estudantes que frequentem o ensino de escolaridade obrigatória, exceto nos casos em que os estudantes, apesar de frequentarem o ensino obrigatório, optaram por fazê-lo num município diferente do qual residam, ainda que possuam oferta educativa semelhante no município de residência, e que, por esse motivo, não tenham acesso ao desconto do passe de estudante oferecido pelo seu município; (iii) os serviços de transporte público de passageiros cuja Autoridade de Transportes sejam os Municípios; (iv) todos os títulos de transporte que não se encontrem identificados no Quadro 1 do Artigo 5.º; (v) Passes para escalões quilométricos de distâncias superiores a 150 km.
 
 ###### Artigo 5.º — Apoios à redução tarifária na CIMAA ao abrigo do programa PART
 
@@ -322,7 +324,7 @@ Apoio por não aumento do preço de venda ao público (PVP) dos títulos de Pass
 | Títulos de transporte | Apoio concedido |
 | --- | --- |
 |  |  |
-| Passes Mensais (Passe Social CIM, Passe Social CIM para pessoas com grau de Incapacidade igual ou superior a 60 % e Passe Antigos Combatentes CIM; Passes 4_18@escola.tp, Passes sub23@escola.tp e Passes dos Antigos Combatentes até ao escalão dos 32 km. | Diferença entre o PVP atualizado para 2023 de acordo com a TAT aprovada pela CIMAA e o PVP em 2022. |
+| Passes Mensais (Passe Social CIM, Passe Social CIM para pessoas com grau de Incapacidade igual ou superior a 60 % e Passe Antigos Combatentes CIM; Passes 4_[número], Passes [número] e Passes dos Antigos Combatentes até ao escalão dos 32 km. | Diferença entre o PVP atualizado para 2023 de acordo com a TAT aprovada pela CIMAA e o PVP em 2022. |
 
 4 - A CIMAA comparticipa a aquisição dos títulos de transporte no valor da diferença entre o preço de venda ao público (PVP) praticado em 2022 e o PVP que seria devido ao operador de acordo com a atualização tarifária determinada por esta Autoridade de Transportes para o ano 2023, cifrada em 6,11 %, no âmbito da atualização tarifária regular para o transporte público coletivo de passageiros para o ano de 2023.
 

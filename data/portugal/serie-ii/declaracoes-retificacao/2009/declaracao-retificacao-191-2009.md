@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Declaração de rectificação n.º 191/2009
 
 No suplemento à 2.ª série do Diário da República n.º 252, de 31-12-2008, nas páginas 51 350-(10) e 51 350-(11), foi publicado o aviso de reclassificação profissional de 1 funcionária, o qual passamos a rectificar:
 
-Onde se lê: "...Filomena Zita Martins Parreira 5-170."
+Onde se lê: "...[nome] 5-170."
 
-Deve ler-se: "...Filomena Zita Martins Parreira 5-170 e nos termos da alínea c) - desadaptação profissional, para assistente administrativo: de Auxiliar Administrativo, Maria Lisete Fernandes da Cruz 1-199; de Auxiliar de Serviços Gerais, Mário António Gomes Caeiro 1-199."
+Deve ler-se: "...[nome] 5-170 e nos termos da alínea c) - desadaptação profissional, para assistente administrativo: de Auxiliar Administrativo, [nome] 1-199; de Auxiliar de Serviços Gerais, [nome] 1-199."
 
-7 de Janeiro de 2009. - O Vereador dos Serviços Municipais de Recursos Humanos, Organização, Informática, Actividades Económicas e Serviços Urbanos, e Serviço de Saúde Ocupacional, Carlos Manuel Coelho Revés.
+7 de Janeiro de 2009. - O Vereador dos Serviços Municipais de Recursos Humanos, Organização, Informática, Actividades Económicas e Serviços Urbanos, e Serviço de Saúde Ocupacional, [nome].
 
 301230546

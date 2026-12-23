@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 36/2015
 
-Por despacho de Sua Excelência a Ministra da Administração Interna, de 15 de dezembro de 2014, o Guarda Principal de Infantaria n.º 1990594 Rodrigo José Pratas Mendes Abreu, do Comando Territorial de Santarém, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+Por despacho de Sua Excelência a Ministra da Administração Interna, de 15 de dezembro de 2014, o Guarda Principal de Infantaria n.º [número] [nome], do Comando Territorial de Santarém, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 26 de janeiro de 2015. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, Coronel.
 

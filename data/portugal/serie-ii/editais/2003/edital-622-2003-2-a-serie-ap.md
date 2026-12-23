@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -586,7 +588,7 @@ O presente Regulamento entra em vigor 15 dias após a sua publicação.
 
 Grândola (vila) Fixo ... 10 ... Rua de D. Afonso Henriques.
 
-Grândola B.º Isaías ... Fixo ... 1 ... Estrada Nacional n.º 120.
+Grândola B.º Isaías ... Fixo ... 1 ... Estrada [morada].
 
 Carvalhal ... Fixo ... 1 ... Avenida de 18 de Dezembro.
 

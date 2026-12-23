@@ -4,7 +4,7 @@ id: pt:dre:2403934:por
 title: Deliberação n.º 2199/2010
 short_title: null
 summary: Autoriza, por deliberação do conselho directivo da ARSLVT, I. P., delegar no director do Departamento de Gestão e
-  Administração Geral, Rui Manuel Duarte Vieira, diversos actos
+  Administração Geral, [nome], diversos actos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação n.º 2199/2010
 
-Nos termos dos n.os 1 e 2 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo e no âmbito das competências referidas na alínea a) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, do n.º 4 do artigo 5.º do mesmo diploma legal, bem como o uso das competências conferidas pelo n.º 3 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com a nova redacção do [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, alínea f) do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro e artigos 109.º e 110.º do Código dos Contratos Públicos, o Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., delibera delegar no Senhor Director do Departamento de Gestão e Administração Geral, licenciado Rui Manuel Duarte Vieira as competências para a prática dos seguintes actos:
+Nos termos dos n.os 1 e 2 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo e no âmbito das competências referidas na alínea a) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, do n.º 4 do artigo 5.º do mesmo diploma legal, bem como o uso das competências conferidas pelo n.º 3 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com a nova redacção do [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, alínea f) do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro e artigos 109.º e 110.º do Código dos Contratos Públicos, o Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., delibera delegar no Senhor Director do Departamento de Gestão e Administração Geral, licenciado [nome] as competências para a prática dos seguintes actos:
 
 1:
 

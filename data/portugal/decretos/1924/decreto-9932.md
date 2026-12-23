@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9932-1924-549211
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9932-1924-549211
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/16300/10091010.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:41:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b8e5b347e07e96c566a17cd9fea1107c52deb2b45be2b218ed26c3efcbe50d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:41:16Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9932
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/16300/10091010.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/16300/10091010.pdf)
+
+Tendo-se reconhecido que o fundo privativo criado pelo decreto n.º 8:589, de 23 de Janeiro de 1923, não deu na prática os resultados desejados; que as suas receitas raramente auxiliam o fundo para diversas despesas; que não é mais do que um novo fundo geralmente aplicado a despesas imprevistas muitas vezes indispensáveis;
+
+Considerando que, como retôrço ao. fando para diver- . sas despesas, não se justifica a sua existência, visto & verba 6.º do artigo 1.º do decreto de 21 te Junho de 1900 já considerar como receita do fundo para diversas despesas as quantias de proveniência logal de aplicação indeterminada, e tudo quanto tenha proveniência ilegal não pode ser considerado em diplomas oficiais desta natureza:
+
+Hei por bem, sob proposta do Ministro da Guerra, decretar o seguinte:
+
+Artigo 1.º São considerados de proveniência legal “para os efeitos da verba 6.2 do artigo 1.º do decreto de
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:996320873:por
 title: Deliberação n.º 26/2026
 short_title: null
-summary: Cessação de funções dirigentes da licenciada Maria Alexandra Esgalhado Henriques como diretora da Direção da Qualidade
-  e Comunicação, integrada no Departamento de Gestão e Administração.
+summary: Cessação de funções dirigentes da licenciada [nome] como diretora da Direção da Qualidade e Comunicação, integrada
+  no Departamento de Gestão e Administração.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 Considerando que,
 
-Por Deliberação do Conselho Diretivo n.º 43/2025, e até à conclusão do procedimento concursal para recrutamento e provimento do cargo referido infra, foi designada em regime de substituição, a licenciada Maria Alexandra Esgalhado Henriques, como Diretora da Direção da Qualidade e Comunicação, integrada no Departamento de Gestão e Administração, cargo de direção intermédia de 2.º grau;
+Por Deliberação do Conselho Diretivo n.º 43/2025, e até à conclusão do procedimento concursal para recrutamento e provimento do cargo referido infra, foi designada em regime de substituição, a licenciada [nome], como Diretora da Direção da Qualidade e Comunicação, integrada no Departamento de Gestão e Administração, cargo de direção intermédia de 2.º grau;
 
 Nos termos do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 22 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, na sua redação atual, “a substituição pode ainda cessar, a qualquer momento, por decisão da entidade competente ou a pedido do substituto, logo que deferido”.
 
-O Conselho Diretivo do IGFSS, em reunião ordinária de 18 de dezembro de 2025, ao abrigo da competência prevista na alínea g), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, delibera deferir o pedido de cessação de funções dirigentes da licenciada Maria Alexandra Esgalhado Henriques, do cargo Diretora da Direção da Qualidade e Comunicação, integrada no Departamento de Gestão e Administração, do Instituto de Gestão Financeira da Segurança Social, I. P., com efeitos a 17 de dezembro de 2025, em virtude de se ter verificado inadequação da mesma para o exercício do cargo para as quais havia sido nomeada.
+O Conselho Diretivo do IGFSS, em reunião ordinária de 18 de dezembro de 2025, ao abrigo da competência prevista na alínea g), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, delibera deferir o pedido de cessação de funções dirigentes da licenciada [nome], do cargo Diretora da Direção da Qualidade e Comunicação, integrada no Departamento de Gestão e Administração, do Instituto de Gestão Financeira da Segurança Social, I. P., com efeitos a 17 de dezembro de 2025, em virtude de se ter verificado inadequação da mesma para o exercício do cargo para as quais havia sido nomeada.
 
 23 de dezembro de 2025. - O Presidente do Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, I. P., Nuno Venes.
 

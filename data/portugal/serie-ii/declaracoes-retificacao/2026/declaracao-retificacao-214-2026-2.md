@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Por ter saído com inexatidão o [Aviso n.º 4479/2026/2](https://diariodarepubl
 
 «Por votação realizada no dia 25 de fevereiro de 2026, foi eleito o novo Conselho Académico da Academia Portuguesa da História, para o triénio 2026-2029, com a seguinte constituição:
 
-Presidente - Prof. Doutor Miguel Maria dos Santos Corrêa Monteiro.
+Presidente - Prof. [nome].
 
-Vice-Presidentes - Prof. Doutor João Luís Serrão da Cunha Cardoso e Prof.ª Doutora Maria de Fátima Marques Dias Antunes dos Reis.
+Vice-Presidentes - Prof. [nome].ª Doutora [nome].
 
-Secretário-Geral - Prof. Doutor Marco Daniel Carrola Duarte.
+Secretário-Geral - Prof. [nome].
 
-Vice-Secretária-Geral - Prof.ª Doutora Maria Margarida Ribeiro Garcez da Silva Ventura.
+Vice-Secretária-Geral - Prof.ª [nome].
 
-Vogais - Prof.ª Doutora Maria Alegria Fernandes Marques e Prof. Doutor Eduardo Vera-Cruz Pinto.»
+Vogais - Prof.ª [nome]. Doutor [nome].»
 
 3 de março de 2026. - O Presidente da Academia Portuguesa da História, Prof. Doutor Miguel Corrêa Monteiro.
 

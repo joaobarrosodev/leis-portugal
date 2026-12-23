@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11033
 title: Autorização da CNPD n.º 2957/2008
 short_title: null
-summary: Cândida Rosa de Almeida Clemente Ferrito — studo para identificar estratégias de introdução e implementação de normas
-  de orientação clinica ( N…
+summary: '[nome] — studo para identificar estratégias de introdução e implementação de normas de orientação clinica ( N…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cândida Rosa de Almeida Clemente Ferrito'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 8425/08
 AUTORIZAÇÃO N.º95712008
-Cândida Rosa de Almeida Clemente Ferrito, no âmbito de 2° Programa de
+[nome], no âmbito de 2° Programa de
 Doutoramento em Enfermagem, da Universidade Católica Portuguesa, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo para identificar estratégias de introdução e implementação de Normas de Orientação
 Clínica (NOCs), nos cuidados de enfermagem no ambulatório, em doentes com
 Diabetes Mellitus Tipo 2.
@@ -123,7 +122,7 @@ Dias úteis das 10 às 13h 2 duvidas@cnpd.pt
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Cândida Rosa de Almeida Clemente Ferrito
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para identificar estratégias de introdução e implementação de
 Normas de Orientação Clínica (NOCs), nos cuidados de enfermagem no ambulatório, em doentes com Diabetes Mellitus Tipo 2.
 Categoria de Dados pessoais tratados: Enfermeiros: código do enfermeiro, centro de saúde, frequência da observação dos pés, da medição da tensão arterial e da glicemia capilar. Doentes: código do doente, centro de saúde, idade, sexo, escolaridade, estado civil, tempo de diagnóstico da doença, complicações, factores de risco, hábitos de vida, avaliação de parâmetros, tensão arterial e glicémia capilar, peso, perímetro abdominal, IMC e observação dos pés.

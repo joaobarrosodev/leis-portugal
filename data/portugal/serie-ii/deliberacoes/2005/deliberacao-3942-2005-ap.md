@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3942/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 9 de Junho de 2005 e após concordância do Hospital Amato Lusitano e Direcção-Geral da Administração Pública:
 
-Carlos José Gomes Azevedo - autorizada a requisição do especialista de informática, grau 2, nível 1, da Direcção-Geral da Administração Pública, para o Hospital Amato Lusitano - Castelo Branco, com efeitos a partir de 9 de Maio de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a requisição do especialista de informática, grau 2, nível 1, da Direcção-Geral da Administração Pública, para o Hospital Amato Lusitano - Castelo Branco, com efeitos a partir de 9 de Maio de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Outubro de 2005. - A Vogal Executiva, Maria do Céu Madeira.

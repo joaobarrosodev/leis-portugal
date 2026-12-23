@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Nos termos do artigo 13.º dos Estatutos da ANAC, aprovados em anexo ao [Decreto
 
 A designação dos membros do conselho de administração da ANAC é precedida de audição da comissão competente da Assembleia da República, a pedido do Governo, que deve ser acompanhado de parecer da Comissão de Recrutamento e Seleção da Administração Pública relativo à adequação do perfil do indivíduo às funções a desempenhar, incluindo o cumprimento das regras de incompatibilidade e impedimentos aplicáveis.
 
-Pelo [Despacho n.º 16429/2011](https://diariodarepublica.pt/dr/detalhe/despacho/16429-2011-1573630), de 22 de novembro, publicado no Diário da República, 2.ª série, n.º 232, de 5 de dezembro, foi nomeado o conselho diretivo do INAC, I. P., para um mandato de três anos, tendo os mandatos do presidente Luís Miguel Pereira Trindade Santos e do vogal Paulo Jorge Marcelino Baptista de Andrade, que se mantiveram ao abrigo do disposto no n.º 1 do artigo 5.º da [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto, entretanto, cessado por decurso do tempo, pelo que importa agora promover à sua substituição.
+Pelo [Despacho n.º 16429/2011](https://diariodarepublica.pt/dr/detalhe/despacho/16429-2011-1573630), de 22 de novembro, publicado no Diário da República, 2.ª série, n.º 232, de 5 de dezembro, foi nomeado o conselho diretivo do INAC, I. P., para um mandato de três anos, tendo os mandatos do presidente [nome] e do vogal [nome], que se mantiveram ao abrigo do disposto no n.º 1 do artigo 5.º da [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto, entretanto, cessado por decurso do tempo, pelo que importa agora promover à sua substituição.
 
 Foi ouvida, nos termos do n.º 3 do artigo 13.º dos Estatutos da ANAC, aprovados em anexo ao [Decreto-Lei n.º 40/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2015-66761450), de 16 de março, e do n.º 3 do artigo 17.º da lei-quadro das entidades reguladoras, aprovada em anexo à [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto, a Comissão de Recrutamento e Seleção da Administração Pública, que se pronunciou favoravelmente sobre as nomeações constantes da presente resolução.
 
@@ -118,7 +120,7 @@ Nos termos do artigo 13.º dos Estatutos da Autoridade Nacional da Aviação Civ
 
 1 - Designar, sob proposta do Ministro da Economia, Luís Miguel Silva Ribeiro e Carlos Seruca Salgado, respetivamente, para os cargos de presidente e de vice-presidente do conselho de administração da Autoridade Nacional da Aviação Civil (ANAC), cuja idoneidade, competência técnica, aptidão, experiência profissional e formação para o adequado exercício das respetivas funções são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
-2 - Estabelecer que os mandatos de Luís Miguel Silva Ribeiro e de Carlos Seruca Salgado têm a duração, respetivamente, de seis anos e de cinco anos e seis meses, nos termos n.º 6 do artigo 17.º da lei-quadro das entidades reguladoras, aprovada em anexo à [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto.
+2 - Estabelecer que os mandatos de [nome] têm a duração, respetivamente, de seis anos e de cinco anos e seis meses, nos termos n.º 6 do artigo 17.º da lei-quadro das entidades reguladoras, aprovada em anexo à [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto.
 
 3 - Determinar que a presente resolução produz efeitos à data da sua aprovação.
 
@@ -126,68 +128,6 @@ Nos termos do artigo 13.º dos Estatutos da Autoridade Nacional da Aviação Civ
 
 ## ANEXO — Nota curricular
 
-Presidente licenciado Luís Miguel Silva Ribeiro
-
-1 - Dados Pessoais:
-
-Nome: Luís Miguel Silva Ribeiro
-
-Data de Nascimento: 27 de dezembro de 1971
-
-Naturalidade: Lisboa
-
-2 - Formação Académica:
-
-Licenciatura em Economia.
-
-3 - Experiência Profissional:
-
-Administrador Delegado da Portway - Handling de Portugal, S. A.;
-
-Vogal do Conselho de Administração da ANA - Aeroportos de Portugal, S. A.;
-
-Vogal do Conselho de Administração da Portway - Handling de Portugal, S. A.;
-
-Vogal do Conselho de Administração da ANAM - Aeroportos e Navegação Aérea da Madeira, S. A.;
-
-Vogal do Conselho de Administração do Metropolitano de Lisboa, E. P. E.;
-
-Subdiretor-Geral do Tesouro e Finanças;
-
-Adjunto do Gabinete do Secretário de Estado do Tesouro e Finanças.
-
-Nota curricular
-
-Vice-presidente licenciado Carlos Seruca Salgado
-
-1 - Dados Pessoais:
-
-Nome: Carlos Seruca Salgado
-
-Data de Nascimento: 15 de junho de 1953
-
-Naturalidade: Lisboa
-
-2 - Formação Académica:
-
-Licenciatura em Gestão de Empresas
-
-Pós-graduação - «International Lending»
-
-PADE (Programa de Alta Direção de Empresa)
-
-3 - Experiência Profissional:
-
-Chief Executive Officer da ADA - Administration of Airports, em representação da ANA, S. A.
-
-Diretor do Aeroporto de Macau
-
-Professor da cadeira de Transportes no IFT (Instituto de Formação Turística)
-
-Membro do órgão governativo "Conselho para a Promoção do Turismo de Macau" - MGTO
-
-Diretor do Aeroporto de Faro
-
-Diretor Administrativo e Financeiro da Lusotur, S. A.;
+[…]
 
 100000114

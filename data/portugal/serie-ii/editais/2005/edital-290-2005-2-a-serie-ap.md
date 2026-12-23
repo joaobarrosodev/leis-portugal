@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Edital n.º 290/2005 (2.ª série) - AP. - Jaime Manuel Gonçalves Ramos, presidente da Câmara Municipal do Entroncamento:
 
-Faço saber que esta Câmara Municipal, em sua reunião de 27 de Dezembro de 2004, sancionada pela Assembleia Municipal na sua sessão de 28 de Fevereiro do corrente ano, deliberou desafectar do domínio público para o domínio privado municipal a parcela de terreno com a área de 30 m2, sita no gaveto da Rua Nova do Altinho com a Rua do Madrugo, da freguesia e concelho do Entroncamento, que fica a confrontar: de norte com Victor Manuel Subtil Valente; de sul com a Rua do Madrugo; de nascente com herdeiros de José Pereira, e de poente com a Rua Nova do Altinho, inscrita na matriz predial urbana sob o artigo P 10169 (provisório), com o valor atribuído de 3 euros.
+Faço saber que esta Câmara Municipal, em sua reunião de 27 de Dezembro de 2004, sancionada pela Assembleia Municipal na sua sessão de 28 de Fevereiro do corrente ano, deliberou desafectar do domínio público para o domínio privado municipal a parcela de terreno com a área de 30 m2, sita no gaveto da Rua Nova do Altinho com a Rua do Madrugo, da freguesia e concelho do Entroncamento, que fica a confrontar: de norte com [nome]; de sul com a Rua do Madrugo; de nascente com herdeiros de [nome], e de poente com a Rua Nova do Altinho, inscrita na matriz predial urbana sob o artigo P [número] (provisório), com o valor atribuído de 3 euros.
 
 Para os efeitos citados e de acordo com a aludida deliberação camarária e da Assembleia Municipal, são convidados os interessados que tiverem quaisquer reclamações a opor à pretensão, para as apresentarem na secretaria da Câmara Municipal, por escrito, dentro do prazo de 20 dias, a contar da afixação dos éditos.
 

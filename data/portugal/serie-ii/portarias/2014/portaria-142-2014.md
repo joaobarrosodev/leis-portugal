@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1677381:por
 title: Portaria n.º 142/2014
 short_title: null
-summary: Passagem à situação de reserva do COR PILAV 070833-L, António Augusto Azevedo dos Santos
+summary: Passagem à situação de reserva do COR PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,10 +106,10 @@ validation:
 
 Quadro de Oficiais PILAV
 
-COR PILAV ADCN-e 070833-L, António Augusto Azevedo dos Santos - IESM.
+COR PILAV ADCN-e [número], [nome] - IESM.
 
 2 - Conta esta situação desde 31 de dezembro de 2013.
 
-2 de janeiro de 2014. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+2 de janeiro de 2014. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 207619228

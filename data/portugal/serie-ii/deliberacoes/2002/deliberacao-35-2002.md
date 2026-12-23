@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 35/2002. - 1 - Ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, do disposto no n.º 2 do artigo 9.º do [Decreto-Lei n.º 103/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2001-345151), de 29 de Março, e no n.º 2 do despacho n.º 25 446/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 287, de 13 de Dezembro de 2001, o conselho directivo deste Instituto delibera delegar e subdelegar nos seus membros a seguir designados as seguintes competências:
 
-1.1 - Na presidente do conselho directivo, engenheira Maria Júlia Fonseca Cardoso Meneses Murta Ladeira:
+1.1 - Na presidente do conselho directivo, engenheira [nome]:
 
 1.1.1 - Autorizar despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços a que se refere a alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao limite de 40 000 contos;
 
@@ -116,7 +118,7 @@ Deliberação n.º 35/2002. - 1 - Ao abrigo do disposto no n.º 2 do artigo 35.�
 
 1.1.9 - Conceder licenças sem vencimento por um ano e licenças de longa duração, bem como autorizar o respectivo regresso à actividade.
 
-1.2 - No vogal do conselho directivo, engenheiro Carlos Manuel Teles Ferreira Gonçalves:
+1.2 - No vogal do conselho directivo, engenheiro [nome]:
 
 1.2.1 - Autorizar despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao limite de 20 000 contos;
 

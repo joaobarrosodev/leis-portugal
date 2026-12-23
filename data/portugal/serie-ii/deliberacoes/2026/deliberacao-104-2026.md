@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,13 +147,13 @@ Alameda Calouste Gulbenkian n.º 7, 2770-023 Paço D´Arcos
 
 Rua General Humberto Delgado n.º 3, 2685-340 Prior Velho
 
-3 - Fundação Abel e João Lacerda
+3 - Fundação [nome]
 
-Rua Jean Lurçat 42, 3475-031 Caramulo
+Rua [morada], [morada] Caramulo
 
 4 - Museu do Automóvel de Vila Nova de Famalicão
 
-Complexo Comercial Lago Discount, Lugar de Xisto
+Complexo Comercial [nome], Lugar de Xisto
 
 Lote 48 B, 4760-727 Ribeirão, Vila Nova de Famalicão
 

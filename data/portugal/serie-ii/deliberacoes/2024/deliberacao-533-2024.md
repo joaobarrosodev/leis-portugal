@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:862537563:por
 title: Deliberação n.º 533/2024
 short_title: null
-summary: Nomeação do licenciado Rui Sérgio Lopes Fernandes em regime de substituição como coordenador da Equipa Multidisciplinar
-  de Serviços Transversais.
+summary: Nomeação do licenciado [nome] em regime de substituição como coordenador da Equipa Multidisciplinar de Serviços Transversais.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação do licenciado Rui Sérgio Lopes Fernandes, em regime de substituição, como Coordenador da Equipa Multidisciplinar de Serviços Transversais (EMST), da AIMA, I. P.
+1 - Proceder à nomeação do licenciado [nome], em regime de substituição, como Coordenador da Equipa Multidisciplinar de Serviços Transversais (EMST), da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, o Coordenador da Equipa Multidisciplinar de Serviços Transversais, é equiparado a diretor de serviços, cargo dirigente intermédio de 1.º grau.
 
@@ -107,32 +108,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota Curricular
 
-I - Dados Biográficos:
-
-Nome: Rui Sérgio Lopes Fernandes.
-
-Nacionalidade: Portuguesa.
-
-Data de Nascimento: 09/03/1978.
-
-II - Habilitações Académicas:
-
-Licenciado em Informática e Gestão de Empresas em ISCTE - Instituto Superior das Ciências do Trabalho e da Empresa (em 2006).
-
-III - Experiência Profissional:
-
-2012 - 2024: Especialista de Informática no Instituto de Gestão Financeira e Equipamentos da Justiça - 2010 - 2012: Especialista de Informática no ITIJ - Instituto das Tecnologias de Informação na Justiça.
-
-2006 - 2010: Técnico de Informático da Caixa Mágica a prestar consultadoria no Ministério da Justiça.
-
-2006 - 2008: Técnico de Informática ADETTI - Centro de Investigação em Sistemas e Tecnologias de Informação Avançadas.
-
-2005 - 2006: Estágio no ITIJ - Instituto das Tecnologias de Informação/Tecnologias de Informação Ministério da Justiça - ADETTI - Centro de Investigação em Sistemas e Tecnologias de Informação Avançadas.
-
-2004 - 2004: Designer Multimédia ISCTE - RAVE (Edição e montagem multimédia para promoção da Rede de Alta Velocidade em Portugal).
-
-IV - Formação Profissional (últimos 3 anos):
-
-2016 - 2017: Pós-Graduação em Sistemas de Informação no INESC - Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência - Classificação final 16 valores (58.5 ECTS).
+[…]
 
 317563225

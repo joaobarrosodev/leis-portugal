@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19053-1930-656643
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19053-1930-656643
+  content_url: https://files.diariodarepublica.pt/1s/1930/11/26900/23182318.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:58:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d85afffdfaa259d6e41b148b93c9021896d62ec2b8c5137c0103e1c073e7d242
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:58:32Z'
+  checked_at: '2026-12-23T14:48:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19053
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/11/26900/23182318.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/11/26900/23182318.pdf)
+
+Considerando que, por portaria de 10 de Outubro último, foi nomeada uma comissão para estudar o problema siderúrgico em Portugal, da qual fazem parte diversas entidades que, não sendo funcionários do Estado, têm a sua residência fora de Lisboa;
+
+Considérando que para o bom funcionamento dessa comissão se torna urgente providenciar para que a essas entidades, com residência fora de Lisboa, sejam abonadas ajudas de custo e despesas de transportes, de forma “que a sua comparência aos respectivos trabalhos não redunde para elas num sacrifício pecuniário, pois que as suas funções são gratuitas;
+
+Usando da faculdade que me confere o n.º 2.º do ar- . tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro do-Comércio e Comunicações:
+
+" Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Aos membros da comissão nomeada para estudar o problema siderárgico em Portugal, com residência oficial fora de Lisboa, sempre que tenham de deslocar-se para comparecer às sessões da referida comissão, serão abonadas as respectivas despesas de transportes c as ajudas de custo diárias a quo têm direito os engenheiros de 1.º classe dos quadros do Ministério do Comércio e Comunicações.
+
+§ único. O abono de que se trata será feito pelas correspondentes verbas da Direcção Geral das Indústrias, para o que os interessados remeterão mensalmente à referida Direcção Geral a correspondente nota justificativa.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteirâmente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 31 de Outubro de 1930. — Axtóxio Os-CAR DE Fragoso CarMoNA — Domingos Augusto Alves da Costa Oliveira — Antônio Lopes Mateus — Luis Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia — Fernando Augusto Branco — Jodo Antunes Guimardes — Eduardo Áugusto Marques — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+EESC AOC DEDO

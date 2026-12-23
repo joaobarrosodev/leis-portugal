@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:906727487:por
 title: Deliberação n.º 207/2025
 short_title: null
-summary: Subdelegação de competências na diretora de Departamento de Produção e Serviço ao Utente, Dr.ª Tânia Gonçalves Portugal
-  Henriques.
+summary: Subdelegação de competências na diretora de Departamento de Produção e Serviço ao Utente, Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 Subdelegação de competências na Diretora de Departamento de Produção e Serviço ao Utente
 
-Nos termos previstos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial, o Conselho de Administração da Unidade Local de Saúde do Estuário do Tejo, E. P. E., delega na Diretora do Departamento de Produção e Serviço ao Utente, a Senhora Dra. Tânia Gonçalves Portugal Henriques, as seguintes competências:
+Nos termos previstos nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial, o Conselho de Administração da Unidade Local de Saúde do Estuário do Tejo, E. P. E., delega na Diretora do Departamento de Produção e Serviço ao Utente, a Senhora Dra. [nome], as seguintes competências:
 
 1 - Avaliar as chefias dos Serviços que integram o referido Departamento, nos termos previstos na [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro, na sua redação em vigor;
 

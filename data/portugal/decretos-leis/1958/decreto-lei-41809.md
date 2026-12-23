@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41809-1958-351973
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41809-1958-351973
+  content_url: https://files.diariodarepublica.pt/1s/1958/08/17400/08150816.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:04:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 13363ac1be19e847257c869cf5e563b683cbed920bdec4e21a18ea526174b2ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:04:02Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41809
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/17400/08150816.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/17400/08150816.pdf)
+
+Tornando-se necessário providenciar no sentido do regular funcionamento dos serviços da Força Aérea;
+
+Usando da faculdade conferida pelo n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como jei, o seguinte:
+
+Artigo 1.º As relações do Serviço de Intendência e Contabilidade da Força Aérea com a Direcção-Geral da Contabilidade Pública e com o Tribunal de Contas têm lugar através da Direcção daquele Serviço.
+
+§ único. Exceptuam-se do estabelecido no corpo deste artigo as relações referentes:
+
+A justificação dos abonos de família;
+
+Ao registo de documentos e requisições de fundos; Ao visto em documentos.
+
+Estas relações têm lugar normal e directamente entre os conselhos administrativos e, respectivamente:
+
+A Repartição Central da Direcção-Geral da Contabilidade Pública;
+
+A 2.º Repartição da mesma Direcção-Geral;
+
+O Tribunal de Contas. i
+
+Art. 2.º A organização das contas referidas na última parte do artigo 45.º do Decreto-Lei n.º 40 949, de 28 de Dezembro de 1956, compete aos conselhos administrativos do Serviço de Intendência e Contabilidade da Força Aérea.
+
+As mesmas contas são remetidas à Direcção do referido Serviço, que as verifica e apresenta ao Tribunal de Contas.
+
+Art. 3.º O constante dos artigos 1.º e 2.º tem lugar sem prejuízo do estabelecido no artigo 25.º do Decreto n.º 35 413, de 29 de Dezembro de 1945, salvo para os procedimentos adoptados em face de consulta à Direc-' ção do Serviço de Intendência e Contabilidade da Força Aérea ou em consequência de determinações desta Direcção.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 9 de Agosto de 1958, — AvÉrICO Deus RopRIGUES THOMAZ — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela-— António Manuel Pinto Barbosa — Paulo Arsénio Viríssimo Cunha -— Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

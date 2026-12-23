@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2363340:por
 title: Portaria n.º 26/2012
 short_title: null
-summary: Nomeação do capitão-de-fragata M João Pedro Maurício Barbosa, em substituição do capitão-de-fragata M Armando Pereira
-  da Costa Valente Tinoco
+summary: Nomeação do capitão-de-fragata M [nome], em substituição do capitão-de-fragata M [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +93,7 @@ validation:
 
 # Portaria n.º 26/2012
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, e da portaria n.º 606/2009 (2.ª série), de 22 de junho, nomear o capitão-de-fragata M (23086) João Pedro Maurício Barbosa, para o cargo de adjunto da Armada no Estado-Maior da Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, em substituição do capitão-de-fragata M (21085) Armando Pereira da Costa Valente Tinoco, que fica exonerado do referido cargo pela presente portaria, na data em que o oficial agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, e da portaria n.º 606/2009 (2.ª série), de 22 de junho, nomear o capitão-de-fragata M ([número]) [nome], para o cargo de adjunto da Armada no Estado-Maior da Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, em substituição do capitão-de-fragata M ([número]) [nome], que fica exonerado do referido cargo pela presente portaria, na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

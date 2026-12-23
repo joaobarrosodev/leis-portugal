@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -155,7 +157,7 @@ Atento o constante da alínea c) do n.º 2 do artigo 27.º e do n.º 1 do artigo
 
 ###### Artigo 1.º — Natureza e sede
 
-1 - A Universidade de Coimbra, fundada por D. Dinis e confirmada por Bula do Papa Nicolau IV em 9 de agosto de 1290, é uma pessoa coletiva de direito público, com sede em Coimbra, no Paço das Escolas.
+1 - A Universidade de Coimbra, fundada por [nome] e confirmada por [nome] em 9 de agosto de 1290, é uma pessoa coletiva de direito público, com sede em Coimbra, no [nome].
 
 2 - A Universidade desenvolve a sua missão em vários polos na cidade de Coimbra e no Campus da Universidade de Coimbra na Figueira da Foz.
 
@@ -247,7 +249,7 @@ d) Proceder à recolha e divulgação de informação sobre o emprego e os percu
 
 1 - São símbolos da Universidade de Coimbra o selo, a bandeira e o hino, incluídos no anexo i.
 
-2 - O selo representa a Sapientia coroada, em pé, com um livro aberto na mão esquerda e um cetro terminado em esfera armilar na direita. No chão, encontram-se alguns livros e um crivo, do lado direito, e um mocho, do esquerdo. Este conjunto está enquadrado por um pórtico gótico e tem à volta, na metade inferior, a legenda Insignia Vniversitatis Conimbrigensis.
+2 - O selo representa a Sapientia coroada, em pé, com um livro aberto na mão esquerda e um cetro terminado em esfera armilar na direita. No chão, encontram-se alguns livros e um crivo, do lado direito, e um mocho, do esquerdo. Este conjunto está enquadrado por um pórtico gótico e tem à volta, na metade inferior, a legenda [nome].
 
 3 - As cores do selo são: verde para a Reitoria e suas dependências imediatas; azul-escuro para a Faculdade de Letras; vermelho para a de Direito; amarelo para a de Medicina; azul-claro e azul-claro e branco para a de Ciências e Tecnologia; roxo para a de Farmácia; vermelho e branco para a de Economia; cor de laranja para a de Psicologia e Ciências da Educação; castanho e pérola para a Faculdade de Ciências do Desporto e Educação Física; amarelo e branco para a Escola Superior de Enfermagem.
 
@@ -565,7 +567,7 @@ c) Centros:
 
 i) Centro de Documentação 25 de Abril;
 
-ii) Teatro Académico de Gil Vicente;
+ii) Teatro Académico de [nome];
 
 iii) Estádio Universitário.
 
@@ -995,7 +997,7 @@ O Senado reúne em sessão ordinária uma vez por mês, e extraordinariamente se
 
 1 - O Curador do Património é designado pelo Conselho Geral, sob proposta do Reitor, depois de ouvido o Senado, para um mandato de três anos, de entre pessoas de comprovada reputação, credibilidade e integridade pessoal junto da comunidade universitária.
 
-2 - Sem prejuízo das competências atribuídas a outros órgãos, o Curador do Património tem funções consultivas na definição de uma estratégia global para o Paço das Escolas e demais edifícios abertos ao público, bem como, em geral, em matéria de preservação e valorização do património científico, cultural, artístico, arquitetónico da Universidade, cabendo-lhe nomeadamente:
+2 - Sem prejuízo das competências atribuídas a outros órgãos, o Curador do Património tem funções consultivas na definição de uma estratégia global para o [nome] e demais edifícios abertos ao público, bem como, em geral, em matéria de preservação e valorização do património científico, cultural, artístico, arquitetónico da Universidade, cabendo-lhe nomeadamente:
 
 a) Ser auscultado no âmbito da atualização permanente do estudo e da informação de uma Carta de Risco;
 

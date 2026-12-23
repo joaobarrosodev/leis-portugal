@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2301139:por
 title: Deliberação n.º 768/2013
 short_title: null
-summary: Nomeação, em regime de substituição, do licenciado em Medicina Francisco António Silveira Chichorro Marcão para o
-  lugar de coordenador do Gabinete de Coordenação Nacional de Orientação de Doentes Urgentes
+summary: Nomeação, em regime de substituição, do licenciado em Medicina [nome] para o lugar de coordenador do Gabinete de
+  Coordenação Nacional de Orientação de Doentes Urgentes
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ Mediante Deliberação do Conselho Diretivo n.º 853/2012, de 12 de junho de 201
 
 Importa pois, proceder à nomeação do titular do referido cargo.
 
-Considerando que o Licenciado em Medicina, Francisco António Silveira Chichorro Marcão, do mapa de pessoal do Instituto de Nacional de Emergência Médica, I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Coordenação Nacional de Orientação de Doentes Urgentes, como resulta do curriculum vitae anexo à presente Deliberação,
+Considerando que o Licenciado em Medicina, [nome], do mapa de pessoal do Instituto de Nacional de Emergência Médica, I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Coordenação Nacional de Orientação de Doentes Urgentes, como resulta do curriculum vitae anexo à presente Deliberação,
 
-O Conselho Diretivo nomeia, o Licenciado em Medicina, Francisco António Silveira Chichorro Marcão, nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.º 51/2005, de 30 de agosto, 64-A/2008, de 31 de dezembro, 3-B/2010, de 28 de abril e 64/2011, de 22 de dezembro, para exercer o cargo de Coordenador do Gabinete de Coordenação Nacional de Orientação de Doentes Urgentes, do mapa de pessoal do Instituto Nacional de Emergência Médica, I. P.
+O Conselho Diretivo nomeia, o Licenciado em Medicina, [nome], nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.º 51/2005, de 30 de agosto, 64-A/2008, de 31 de dezembro, 3-B/2010, de 28 de abril e 64/2011, de 22 de dezembro, para exercer o cargo de Coordenador do Gabinete de Coordenação Nacional de Orientação de Doentes Urgentes, do mapa de pessoal do Instituto Nacional de Emergência Médica, I. P.
 
 A presente nomeação produz efeitos a 1 de março de 2013.
 
@@ -117,30 +119,6 @@ A presente nomeação produz efeitos a 1 de março de 2013.
 
 Nota Curricular
 
-1 - Dados Pessoais:
-
-Nome: Francisco António da Silveira Chichorro Marcão;
-
-Data de Nascimento: 23 de agosto de 1957.
-
-2 - Habilitações Literárias:
-
-Licenciado em Medicina pela Faculdade de Ciências Médicas da Universidade Nova de Lisboa com competência em Emergência Médica, conferida pela Ordem dos Médicos.
-
-3 - Experiência Profissional:
-
-De julho de 1987 até à presente data: Médico do Centro de Orientação de Doentes Urgentes (CODU) do Instituto Nacional de Emergência Médica, I. P.;
-
-De dezembro de 1989 até à presente data: Médico do Centro de Orientação de Doentes Urgentes - MAR (CODU-MAR) do Instituto Nacional de Emergência Médica, I. P.;
-
-De dezembro de 1988 até janeiro de 2001: Médico nas Viaturas Médicas de Emergência e Reanimação (VMER), do CODU Lisboa, São Francisco Xavier, Amadora/Sintra, Loures e Setúbal;
-
-De setembro de 1999 até dezembro de 2002: Coordenador do Centro de Orientação de Doentes Urgentes (CODU Lisboa) do Instituto Nacional de Emergência Médica, I. P.;
-
-De fevereiro de 2009 até ao presente: representante do Instituto Nacional de Emergência Médica, I. P. na ligação à Via Verde do Acidente Vascular Cerebral e à Via Verde Coronária;
-
-De junho de 2009 até dezembro de 2011: Vice-Presidente da Comissão de Planeamento de Emergência em Saúde (CPES);
-
-De junho de 2009 até dezembro de 2011: Chefe de posto de controlo da CPES.
+[…]
 
 206826521

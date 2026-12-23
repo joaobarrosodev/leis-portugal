@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 369/2001
 
-Deliberação n.º 369/2001. - A firma Novartis Farma - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Brinerdine, comprimido revestido 0,5 mg+5 mg+0,1 mg, concedida em 6 de Agosto de 1974, consubstanciada na autorização com os registos n.os 9410613 e 9410621.
+Deliberação n.º 369/2001. - A firma [nome] - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Brinerdine, comprimido revestido 0,5 mg+5 mg+0,1 mg, concedida em 6 de Agosto de 1974, consubstanciada na autorização com os registos n.os 9410613 e 9410621.
 
 A titular das AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento Brinerdine, comprimido revestido 0,5 mg+5 mg+0,1 mg, nas apresentações caixa de 20 unidades e caixa de 60 unidades.
 
-Assim, a pedido da sociedade Novartis Farma - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Brinerdine, comprimido revestido 0,5 mg+5 mg+0,1 mg, consubstanciada nos registos n.os 9410613 e 9410621, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome] - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Brinerdine, comprimido revestido 0,5 mg+5 mg+0,1 mg, consubstanciada nos registos n.os 9410613 e 9410621, e anular os respectivos registos no INFARMED.
 
 30 de Janeiro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

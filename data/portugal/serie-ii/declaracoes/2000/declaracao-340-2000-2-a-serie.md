@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 340/2000 (2.ª série)
 
-Declaração n.º 340/2000 (2.ª série). - Por ter saído incompleto o aviso n.º 10 614/2000, publicado no Diário da República, 2.ª série, n.º 150, de 1 de Julho de 2000, respeitante à constituição do júri das provas de agregação em História da Arte Ocidental, requeridas pelo Doutor José Alberto Simões Gomes Machado, se declara que os professores associados que integram o referido júri estão todos habilitados com o título de agregado.
+Declaração n.º 340/2000 (2.ª série). - Por ter saído incompleto o aviso n.º 10 614/2000, publicado no Diário da República, 2.ª série, n.º 150, de 1 de Julho de 2000, respeitante à constituição do júri das provas de agregação em História da Arte Ocidental, requeridas pelo Doutor [nome], se declara que os professores associados que integram o referido júri estão todos habilitados com o título de agregado.
 
 4 de Outubro de 2000. - O Director de Serviços, Florêncio Leite.

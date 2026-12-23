@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 5/2000 - AP. - Por deliberação do conselho de administração de 11 de Novembro de 1999:
 
-Lucília Maria Botelho Albuquerque Valente Silva - nomeada enfermeira-chefe, escalão 6, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999.
+[nome] - nomeada enfermeira-chefe, escalão 6, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999.
 
-Jorge Manuel Pereira Cadete - nomeado enfermeiro-chefe, escalão 6, por urgente conveniência de serviço, com efeitos a 8 de Novembro de 1999. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado enfermeiro-chefe, escalão 6, por urgente conveniência de serviço, com efeitos a 8 de Novembro de 1999. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 18 de Novembro de 1999. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

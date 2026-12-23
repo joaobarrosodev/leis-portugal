@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:374032:por
 title: Decreto do Presidente da República n.º 62-AQ/2001
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Domingos Furtado Moreira
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País, aplicada a Domingos Furtado Moreira, de 46 anos de idade, no processo n.º 15/97 do 2.º Juízo do Tribunal de Círculo do Funchal é revogada, por indulto.
+A pena acessória de expulsão do País, aplicada a [nome], de 46 anos de idade, no processo n.º [número] do 2.º Juízo do Tribunal de Círculo do Funchal é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

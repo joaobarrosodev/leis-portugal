@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2796810:por
 title: Portaria n.º 638/2010
 short_title: null
-summary: Passagem à situação de reserva do MGEN ENGAED 018577-K, Hélder Duarte de Barros e Brito
+summary: Passagem à situação de reserva do MGEN ENGAED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de oficiais ENGAED:
 
-MGEN ENGAED Q 018577-K, Hélder Duarte de Barros e Brito - DI.
+MGEN ENGAED Q [número], [nome] - DI.
 
 Conta esta situação desde 27 de Abril de 2010.
 

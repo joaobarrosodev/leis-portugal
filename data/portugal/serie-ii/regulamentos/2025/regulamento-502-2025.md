@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2274,7 +2276,7 @@ d) Comprovativos relativos à ficha curricular;
 
 e) Declaração de autorização de residência em Portugal (obrigatório para candidatos/as nascidos/as fora do espaço da União Europeia);
 
-f) Ficha dos Exames Nacionais do Ensino Secundário (Ficha ENES) - obrigatório para candidatos/as que realizaram exames nacionais em Portugal nos últimos três anos.
+f) Ficha dos Exames Nacionais do Ensino Secundário ([nome]) - obrigatório para candidatos/as que realizaram exames nacionais em Portugal nos últimos três anos.
 
 Artigo 97.º
 
@@ -2995,7 +2997,7 @@ Matrícula e inscrição
 
 2 - No ato de matrícula, o IPS pode solicitar aos/às candidatos/as os originais da documentação submetida no formulário online da DGES, quando existam dúvidas sobre a sua autenticidade.
 
-3 - Candidatos/as residentes nas Regiões Autónomas dos Açores e da Madeira podem realizar a matrícula e inscrição no prazo especial fixado por despacho do/a Diretor/a-Geral do Ensino Superior, desde que, até ao fim do prazo normal, entreguem, no Gabinete de Acesso ao Ensino Superior da Região Autónoma respetiva, uma declaração de intenção de matrícula e inscrição na vaga em que foram colocados/as.
+3 - Candidatos/as residentes nas [morada] e da Madeira podem realizar a matrícula e inscrição no prazo especial fixado por despacho do/a Diretor/a-Geral do Ensino Superior, desde que, até ao fim do prazo normal, entreguem, no Gabinete de Acesso ao Ensino Superior da Região Autónoma respetiva, uma declaração de intenção de matrícula e inscrição na vaga em que foram colocados/as.
 
 4 - Os responsáveis pelos Gabinetes de Acesso ao Ensino Superior das Regiões Autónomas respetivas remetem as declarações a que se refere o número anterior às instituições de ensino superior em causa no prazo fixado por despacho do/a Diretor/a-Geral do Ensino Superior.
 
@@ -4956,7 +4958,7 @@ c) Se o período de parto coincidir com a época de recurso e a estudante não s
 
 SUBSECÇÃO II
 
-ESTATUTO DE MÃE E PAI ESTUDANTE
+ESTATUTO DE [nome]
 
 Artigo 263.º
 

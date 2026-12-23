@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:871917100:por
 title: Deliberação n.º 899/2024
 short_title: null
-summary: Nomeia, em regime de substituição, Carla Maria Velado dos Santos no cargo de chefe de divisão de Ordenamento do Território.
+summary: Nomeia, em regime de substituição, [nome] no cargo de chefe de divisão de Ordenamento do Território.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Carla Maria Velado dos Santos, no cargo de Chefe de Divisão de Ordenamento do Território.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Ordenamento do Território.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -124,34 +126,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Carla Maria Velado dos Santos, natural de Ílhavo (S. Salvador); Data de nascimento: 04-09-1971.
-
-2 - Habilitações literárias:
-
-Licenciatura em Planeamento Regional e Urbano, pela Universidade de Aveiro, 1996;
-
-Pós-graduação em Planeamento do Território - Ordenamento da Cidade, pela Universidade de Aveiro, 2004;
-
-Pós-graduação em Direito do Ordenamento, do Urbanismo e do Ambiente, pela Faculdade de Direito da Universidade de Coimbra, 2011.
-
-3 - Experiência profissional:
-
-Desde junho de 2009 - Chefe da Divisão de Ordenamento do Território e Conservação da Natureza da Comissão de Coordenação e Desenvolvimento Regional do Centro;
-
-Janeiro 2009 a junho de 2009 - Responsável pelo Setor de Planeamento, da Divisão de Planeamento Territorial, Urbanístico e Projetos, Câmara municipal da Maia;
-
-Agosto de 2004 a janeiro de 2009 - Coordenação interna do Processo de Revisão do PDM da Maia, Câmara Municipal da Maia;
-
-Abril de 2002 a agosto de 2004 - Responsável pelo Gabinete de estudos e planeamento estratégico da Câmara Municipal da Maia;
-
-Novembro de 1997 a agosto de 2004 - técnica superior no Gabinete de estudos e planeamento estratégico da Câmara Municipal da Maia;
-
-Abril a novembro de 1997 - Coordenação da elaboração de planos na RB - Planeamento e Projetos, L.da
-
-4 - Outras atividades:
-
-Formadora na área do ordenamento do território; Participação em Júris de Concursos.
+[…]
 
 317765467

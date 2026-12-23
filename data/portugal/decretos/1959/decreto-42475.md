@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42475-1959-432008
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42475-1959-432008
+  content_url: https://files.diariodarepublica.pt/1s/1959/08/19600/10001000.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:30:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 76aed17e773184055a59149649b5ac349b0baae021678e932404e6cb319c1faa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:30:28Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42475
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/19600/10001000.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/19600/10001000.pdf)
+
+Segundo a legislação em vigor, os alunos reprovados três vezes no mesmo exame final são excluídos da Universidade que frequentam e por isso obrigados, se quiserem prosseguir os seus estudos, a transferir-se de . Universidade.
+
+Por outro lado, a lei proíbe expressamente as transferências para efeito de exames.
+
+Desta forma, o aluno que sofre a terceira reprovação na época de Junho-Julho fica impedido de se apresentar a exame em qualquer das Universidades na época de Outubro imediata.
+
+As autoridades académicas têm chamado a atenção para a conveniência de se evitar tal situação.
+
+Nestas condições:
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. Os alunos das Universidades reprovados pela terceira vez no mesmo exame final durante a época de Junho-Julho só serão excluídos da Universidade que frequentam se não obtiverem aprovação no referido exame na época de Outubro imediata.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 27 de Agosto de 1959. — Américo Dzus Ropricves THoMaz —- António de Oliveira Salazar — Francisco de Paula Leite Pinto.

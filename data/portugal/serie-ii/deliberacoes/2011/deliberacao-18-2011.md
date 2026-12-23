@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1622192:por
 title: Deliberação n.º 18/2011
 short_title: null
-summary: Autoriza a licença sem remuneração a Estêvão Augusto Rodrigues Lima
+summary: Autoriza a licença sem remuneração a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 18/2011
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., de 25-11-2010, no uso de competência delegada, foi autorizada a concessão de licença sem remuneração ao Assistente de Urologia Estêvão Augusto Rodrigues de Lima, do quadro de pessoal do Centro Hospitalar do Porto, E. P. E., com efeitos a 01 de Dezembro de 2010, para celebração de contrato individual de trabalho com a Escala Braga - Entidade Gestora do Estabelecimento, S. A., nos termos previstos nos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15/01 e de harmonia com o disposto no artigo 18.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29/12.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., de 25-11-2010, no uso de competência delegada, foi autorizada a concessão de licença sem remuneração ao Assistente de [nome], do quadro de pessoal do Centro Hospitalar do Porto, E. P. E., com efeitos a 01 de Dezembro de 2010, para celebração de contrato individual de trabalho com a Escala Braga - Entidade Gestora do Estabelecimento, S. A., nos termos previstos nos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15/01 e de harmonia com o disposto no artigo 18.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29/12.
 
 17 de Dezembro de 2010. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

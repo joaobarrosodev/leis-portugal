@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ i) Sessões de cinema no Centro Cultural de Tábua - redução de 20 % do preço
 
 ii) Espetáculos promovidos pelo Município no Centro Cultural de Tábua - redução de 10 % do preço;
 
-iii) Serviços da Biblioteca Municipal Publica João Brandão - redução de 20 % da taxa e/ou preço;
+iii) Serviços da Biblioteca Municipal Publica [nome] - redução de 20 % da taxa e/ou preço;
 
 iv) Bilhete geral para a FACIT - Feira Agrícola, Comercial e Industrial de Tábua - redução de 10 % do preço;
 

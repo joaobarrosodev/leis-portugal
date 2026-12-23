@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Considerando que, em Portugal (e na Madeira em particular), existe uma enorme pr
 
 Considerando que, em Portugal (e na Madeira em particular), não existe nenhum curso superior que forme na área da Astronomia Instrumental, Observacional e Experimental;
 
-Considerando que, a nível europeu, existe grande procura de técnicos de Instrumentação em Astronomia em organizações das quais Portugal é membro de pleno direito (European Space Agency e European Southern Observatory);
+Considerando que, a nível europeu, existe grande procura de técnicos de Instrumentação em Astronomia em organizações das quais Portugal é membro de pleno direito (European Space Agency e European [nome]);
 
 Considerando que a Universidade da Madeira dispõe, actualmente, do potencial humano para assegurar essencialmente todas as cadeiras (dadas em comum com outros cursos);
 

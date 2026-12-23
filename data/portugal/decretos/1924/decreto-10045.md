@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10045-1924-546803
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10045-1924-546803
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/19400/11581159.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:38:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8088a2a2fa19369b607dd07073402a52730f1e9fa1b53245c7828959f30385c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:38:00Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10045
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/19400/11581159.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/19400/11581159.pdf)
+
+Tendo a experiência demonstrado a necessidade de ser modificado o que. se acha estabelecido sôbre admissões nos estabelecimentos dependentes da Obra Tutelar dos Exércitos de Terra e Mar, criados pelo decroto com fórça de lei de 25 de Maio de 1911: hei por bem, sob “proposta do Ministro da Guerra, aprovar e mandar pôr em execução as seguintes alterações à disposição 8.º do decreto n.º 9:614, de 24 de Abril de 1924,
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Agosto de 1924. — ManNvEL TEIXEIRA Gomes — Ernesto Maria . Vieira da Rocha.
+
+hitorações às disposições sôbre a Obra Tutelar dos Exércitos de Terra o. Mar, na parte que diz respeito à protecção dos menores tutelados e à classificação e admissão dos candidatos nos seus estabelecimentos de ensino,
+
+8.
+
+“ooo a... a. aq... ...a. a... e — o —— e a tee eee o a) Para o Colégio Militar:
+
+1.º Certidão em que o candidato prove ter no dia 6 de Outubro, comêço do ano lectivo, 10 anos, ou que os completa até 31 de Dezembro, e não mais de 11 feitos depois do encerramento do ano lectivo, até o fim do ano civil, para a matrícula na 1.º classe, e não mais de 12 depois do encerramento do ano lectivo, até o fim do ano civil, para a matrícula na 2.º classe. -
+
+“o. voro...... a... ...na. a.
+
+b) Para o Instituto Profissional dos Pupilos do
+
+Exército:
+
+“o... o... a... qa. sa. 4a. a
+
+Para a 1.º Secção ....
+
+S6 podem ger admitidos nesta Secção os menores com mais de 9 anos em 6 de Outubro, ou que os completem até 31 de Dezembro, e com menos de 13 anos nesta data.
+
+Para a 2.º Secção +... ccccrccc. S6 podem ser admitidos a êste exame os menores que não tiverem menos de 15 anos no dia 6 de Outubro, ou que os completem até 31 de Dezembro, nem mais de 16 anos nesta data.
+
+c) Para o Instituto Feminino de Educação e
+
+Trabalho:
+
+poe a noso... .. o... a... a... oc.
+
+Para a 1.º Secção, mais de 7 anos no dia 6 de Outubro ou completá-los até 31 de Dezembro, e menos de 12 nesta data.
+
+4
+
+Para a 2.º Secção podefê ser admitidas as menores com menos de 16 anos no dia 8 de Outubro, ou que os. completem até 31 de Dezembro, e corar.
+
+Paços: do Govêrno da República, 28 de Agosto de 1924. — O Ministro da Guerra, Ernesto Maria Vieira da . - Recha.

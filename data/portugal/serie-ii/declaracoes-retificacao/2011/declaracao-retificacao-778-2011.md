@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 778/2011
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 6534/2011](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/6534-2011-870379), no Diário da República, 2.ª série, n.º 78, de 20 de Abril de 2011, relativo à designação do presidente do conselho científico da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa, rectifica-se que onde se lê «Doutor João António Catita Pereira, Professor Catedrático» deve ler-se «Doutor João António Catita Garcia Pereira, professor associado».
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 6534/2011](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/6534-2011-870379), no Diário da República, 2.ª série, n.º 78, de 20 de Abril de 2011, relativo à designação do presidente do conselho científico da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa, rectifica-se que onde se lê «Doutor [nome], Professor Catedrático» deve ler-se «Doutor [nome], professor associado».
 
 26 de Abril de 2011. - A Administradora, Fernanda Cabanelas Antão.
 

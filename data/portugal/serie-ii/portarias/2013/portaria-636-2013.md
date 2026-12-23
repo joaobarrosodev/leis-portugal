@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ Quadro de Oficiais TABST
 
 Tenente-coronel:
 
-MAJ TABST 062315-G, Paulo Jorge Moreira Silva - JALLC.
+MAJ TABST [número], [nome] - JALLC.
 
-MAJ TABST 057404-L, Hermínio António de Jesus dos Santos - EMGFA.
+MAJ TABST [número], [nome] - EMGFA.
 
-MAJ TABST 059744-K, Jorge Manuel dos Ramos Gonçalves - DGMFA.
+MAJ TABST [número], [nome] - DGMFA.
 
-Os dois primeiros oficiais mantêm-se na situação de adidos em comissão normal, ao abrigo do artigo 191.º do EMFAR, o último preenche a vaga em aberto no respetivo quadro especial pela promoção ao posto imediato do TCOR TABST 040455-B, Artur Agostinho Ferrão Figueiredo, verificada em 10 de agosto de 2013.
+Os dois primeiros oficiais mantêm-se na situação de adidos em comissão normal, ao abrigo do artigo 191.º do EMFAR, o último preenche a vaga em aberto no respetivo quadro especial pela promoção ao posto imediato do TCOR TABST [número], [nome], verificada em 10 de agosto de 2013.
 
 Contam a antiguidade desde 10 de agosto de 2013.
 
@@ -122,6 +124,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação da presente po
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-12 de setembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+12 de setembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207252516

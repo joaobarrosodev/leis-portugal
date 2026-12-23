@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182135290:por
 title: Portaria n.º 458/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional António Joaquim Fernandes
-  Gonçalves
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,13 +84,13 @@ validation:
 
 # Portaria n.º 458/2022
 
-Louvo o assistente operacional António Joaquim Fernandes Gonçalves, pela elevada competência e desempenho demonstrados no exercício das funções de motorista do meu Gabinete.
+Louvo o assistente operacional [nome], pela elevada competência e desempenho demonstrados no exercício das funções de motorista do meu Gabinete.
 
 Detentor de importantes qualidades pessoais e técnico-profissionais, pautou sempre a sua conduta pela discrição, simpatia e elevado trato, tendo desempenhado as suas funções com elevada responsabilidade, brio, segurança e zelo, cumprindo todas as tarefas e missões atribuídas, o que torna patente o seu profissionalismo e dedicação.
 
-Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços prestados pelo assistente operacional António Gonçalves que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, devendo os serviços por si prestados serem reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços prestados pelo assistente operacional [nome] que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, devendo os serviços por si prestados serem reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional António Joaquim Fernandes Gonçalves.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao assistente operacional [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

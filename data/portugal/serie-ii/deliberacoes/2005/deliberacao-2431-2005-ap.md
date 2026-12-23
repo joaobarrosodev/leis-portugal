@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 2431/2005 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 12 de Maio de 2005 e com a anuência do Hospital de D. Estefânia:
 
-Ester Leonor Jesus Marçalo Pombo, enfermeira graduada, escalão 3, índice 155, do NSR do quadro de pessoal do Hospital de D. Estefânia - autorizada a acumulação de funções de doze horas semanais na Maternidade do Dr. Alfredo da Costa, nos termos da alínea c) do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, em conjugação com o artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com produção de efeitos reportada a 24 de Maio de 2005 e pelo período de um ano.
+[nome], enfermeira graduada, escalão 3, índice 155, do NSR do quadro de pessoal do Hospital de D. Estefânia - autorizada a acumulação de funções de doze horas semanais na Maternidade do Dr. Alfredo da Costa, nos termos da alínea c) do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, em conjugação com o artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com produção de efeitos reportada a 24 de Maio de 2005 e pelo período de um ano.
 
 24 de Maio de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

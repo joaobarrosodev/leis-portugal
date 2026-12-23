@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -965,7 +967,7 @@ A implementação do presente Regulamento é sujeita a um processo de monitoriza
 
 11 - O tratamento de dados pessoais realizados ao abrigo do presente Regulamento é regulado pela legislação relativa à proteção de dados pessoais, designadamente o Regulamento identificado no número anterior.
 
-12 - Qualquer assunto relacionado com a privacidade de dados pessoais, deverá ser endereçado ao Encarregado de Proteção de Dados do Município, através do e-mail atendimento.municipal@cm-cascais.pt ou do telefone 800 203 186.
+12 - Qualquer assunto relacionado com a privacidade de dados pessoais, deverá ser endereçado ao Encarregado de Proteção de Dados do Município, através do e-mail atendimento.municipal@cm-cascais.pt ou do telefone [número].
 
 13 - Os interessados poderão, ainda, apresentar reclamação a uma autoridade de controlo, nomeadamente à Comissão Nacional de Proteção de Dados (CNPD) (https://www.cnpd.pt).
 

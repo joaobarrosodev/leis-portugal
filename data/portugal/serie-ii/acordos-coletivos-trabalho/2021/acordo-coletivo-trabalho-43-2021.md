@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,13 +105,13 @@ Nos termos e ao abrigo do disposto no n.º 2 do art. 14.º da Lei Geral do Traba
 
 Pelo Empregador Público:
 
-Carla Cristina Ferreira Madeira, Presidente da Junta de Freguesia da Misericórdia; e
+[nome], Presidente da Junta de Freguesia da Misericórdia; e
 
 Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas Concessionárias e Afins:
 
-Carlos Manuel Faia Fernandes, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-António Manuel Rodrigues Magalhães, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -551,15 +553,15 @@ Lisboa, ao 28 de maio de 2021.
 
 Pelo Empregador Público:
 
-Carla Cristina Ferreira Madeira, Presidente da Junta de Freguesia da Misericórdia.
+[nome], Presidente da Junta de Freguesia da Misericórdia.
 
 Pela Associação Sindical:
 
 Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas Concessionárias e Afins:
 
-Carlos Manuel Faia Fernandes, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-António Manuel Rodrigues Magalhães, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 23 de junho de 2021, nos termos do artigo 368.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 22/2021, a fls. 27 do Livro n.º 3.
 

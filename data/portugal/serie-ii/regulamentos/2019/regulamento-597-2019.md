@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ validation:
 
 # Regulamento n.º 597/2019
 
-Ana Lisa Rocha Moutinho, Vice-Presidente da Escola Superior de Negócios Atlântico, vem, no âmbito das suas competências, dar a conhecer o novo Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso, nos termos do n.º 3 do artigo 25.º do Regulamento aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, alterada pela Portaria n.º 305/2016, de 6 de dezembro.
+[nome], Vice-Presidente da Escola Superior de Negócios Atlântico, vem, no âmbito das suas competências, dar a conhecer o novo Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso, nos termos do n.º 3 do artigo 25.º do Regulamento aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, alterada pela Portaria n.º 305/2016, de 6 de dezembro.
 
 21 de novembro de 2018. - A Vice-Presidente da Escola Superior de Negócios Atlântico, Ana Lisa Rocha Moutinho.
 
@@ -207,7 +209,7 @@ a) Boletim de candidatura devidamente preenchido;
 
 b) Fotocópia simples do Bilhete de Identidade, Cartão de Cidadão ou Passaporte do estudante;
 
-c) Documento comprovativo da realização das provas de ingresso específicas (Ficha ENES do ano em que se candidatou ao Ensino Superior) ou, para os candidatos que tenham sido admitidos por regimes que não obrigaram à realização das provas de ingresso específicas e ou classificação no ensino secundário, documento comprovativo da sua forma de acesso e ingresso no par estabelecimento/curso anterior, com indicação da respetiva classificação final;
+c) Documento comprovativo da realização das provas de ingresso específicas ([nome] do ano em que se candidatou ao Ensino Superior) ou, para os candidatos que tenham sido admitidos por regimes que não obrigaram à realização das provas de ingresso específicas e ou classificação no ensino secundário, documento comprovativo da sua forma de acesso e ingresso no par estabelecimento/curso anterior, com indicação da respetiva classificação final;
 
 d) Certificado do último estabelecimento de ensino superior onde esteve matriculado, referindo o último curso do ensino superior em que esteve inscrito e todos os anos letivos de inscrição nessa par instituição/curso;
 

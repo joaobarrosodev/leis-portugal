@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -269,7 +271,7 @@ l) O recurso a terceiros para cultivo da parcela, com exceção dos membros do a
 
 m) Circular dentro do recinto das hortas comunitárias, fora do horário de funcionamento estipulado no artigo 10.º
 
-n) Não construir ou edificar qualquer estrutura, exceto estacarias e estruturas com lógica técnica, tendo estas de ser preferencialmente de materiais como canas de bambu (caso não seja possível, madeiras sem tintas ou vernizes). A instalação destas estruturas carece sempre de aprovação prévia pelo Coordenador da Horta Comunitária;
+n) Não construir ou edificar qualquer estrutura, exceto estacarias e estruturas com lógica técnica, tendo estas de ser preferencialmente de materiais como canas de bambu (caso não seja possível, madeiras sem tintas ou vernizes). A instalação destas estruturas carece sempre de aprovação prévia pelo Coordenador da [nome];
 
 o) Dentro do espaço, não jogar à bola, utilizar bicicletas ou praticar outras atividades que possam danificar o espaço.
 
@@ -287,7 +289,7 @@ c) Áreas de passagem: permitem a circulação na horta comunitária, devendo es
 
 2 - As Hortas Comunitárias da Freguesia de Santo André dispõem de 24 talhões. O Grupo de Hortelões partilha equipamentos comuns, tais como o compostor e o abrigo de ferramentas.
 
-3 - O Hortelão é responsável pela abertura e fecho do espaço total da Horta Comunitária, pelo que lhe será entregue uma chave para o efeito. No caso de perda da chave, a execução de uma cópia será da sua responsabilidade.
+3 - O Hortelão é responsável pela abertura e fecho do espaço total da [nome], pelo que lhe será entregue uma chave para o efeito. No caso de perda da chave, a execução de uma cópia será da sua responsabilidade.
 
 ###### Artigo 10.º — Horário de Funcionamento
 

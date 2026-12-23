@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Sendo necessária a correção na categoria profissional e instituição a que pertence um dos membros do júri publicado pelo [Aviso n.º 6387/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/6387-2025-910149507), no Diário da República, 2.ª série, n.º 48, de 10 de março de 2025, retifica-se que onde se lê:
 
-«Doutora Helena Cristina Ferreira Machado, Professora Catedrática do Instituto de Ciências Sociais da Universidade do Minho;»
+«Doutora [nome], Professora Catedrática do Instituto de Ciências Sociais da Universidade do Minho;»
 
 deve ler-se:
 
-«Doutora Helena Cristina Ferreira Machado, Investigadora Coordenadora Convidada no ISCTE - Instituto Universitário de Lisboa;»
+«Doutora [nome], Investigadora Coordenadora Convidada no ISCTE - Instituto Universitário de Lisboa;»
 
 18 de junho de 2025. - A Diretora dos Serviços Académicos, Maria Alexandra Belo Ramos Courinha Martins Lopes Fernandes.
 

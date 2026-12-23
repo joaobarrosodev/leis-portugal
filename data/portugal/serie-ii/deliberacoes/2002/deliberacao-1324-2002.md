@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1324/2002. - Por deliberação da direcção de 5 de Agosto de 2002:
 
-Dr.ª Sónia Maria Monteiro da Silva Antunes e Dr. António José Costa dos Santos, estagiários de investigação - contratados, em regime de contrato administrativo de provimento, como assistentes de investigação, escalão 1, índice 140, com efeitos a partir de 27 de Junho de 2002, data da aprovação das provas. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome]. [nome], estagiários de investigação - contratados, em regime de contrato administrativo de provimento, como assistentes de investigação, escalão 1, índice 140, com efeitos a partir de 27 de Junho de 2002, data da aprovação das provas. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 7 de Agosto de 2002. - Pela Direcção, o Vice-Presidente, João Duarte Cunha.

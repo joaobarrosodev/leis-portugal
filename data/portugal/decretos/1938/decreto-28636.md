@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28636-1938-367859
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28636-1938-367859
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/10200/07510751.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:33:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1c7e68f1877c80ad961a2872848cb6beaff878e45dbc170a2f76d49ef5ebea2e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:33:43Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28636
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/10200/07510751.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/10200/07510751.pdf)
+
+Estabelecendo o 8 5.º do artigo 6.º da reforma do ensino liceal (decreto n.º 27:084, de 14 de Outubro de 1686), em vigor nas colónias por fôrça da portaria n.º 8:602, de 22 de Janeiro de 1937, que nos liceus femininos e nas turmas femininas dos liceus de fregiência mixta haverá em cada um dos anos do 1.º ciclo uma sessão de lavores femininos;
+
+Existindo nos dois liceus de Angola, ambos de freqiiência mixta, turmas exclusivamente femininas, pelo que-se torna necessário providenciar em ordem a executar-se, na referida colónia, o estabelecido na reforma do ensino liceal; :
+
+Usando da faculdade conferida pelo artigo 10.º, 8 1.º, n.º 1.º, 2.º e 3.º, da Carta Orgânica do Império Colonial Português, e por motivo de urgência, nos termos do § 2.º do mesmo artigo, o Ministro das Colônias decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizado o govêrno geral de Angola, de harmonia com os artigos 6.º,85.º,0 23.º,8 7.º, do decreto n.º 27:084, de 14 de Outubro de 1936, a contratar, nos termos legais, duas pessoas idóneas para, uma em cada um dos dois liceus da colónia, desempenharem no corrente ano lectivo as funções de professoras de lavores femininos. As referidas professoras serão retribuídas com a gratificação correspondente a 50 angolares por cada sessão semanal.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colóma de Angola.
+
+Paços do (Grovêrno da República, 5 de Maio de 1938. AnTÓNIO ÚscAaR DE FRAgoso CARMONA — António de Oliveira Salazar — Francisco Jósé Vieira Machado.

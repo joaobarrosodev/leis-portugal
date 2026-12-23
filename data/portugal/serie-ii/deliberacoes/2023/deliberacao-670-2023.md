@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 670/2023
 
-Na sequência do procedimento concursal destinado ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro gestor para serviços ou unidades das áreas de saúde infantil e pediátrica, a preencher por enfermeiros detentores da especialidade de saúde infantil e pediátrica, da carreira de enfermagem e especial de enfermagem, no âmbito do mapa de pessoal do Hospital - Garcia de Orta, E. P. E., a que se reporta o [Aviso (extrato) n.º 16176/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16176-2022-187454946), publicado na 2.ª série do Diário da República, n.º 157, de 16 de agosto e por deliberação de 13-04-2023 do Conselho de Administração do Hospital Garcia de Orta, E. P. E., é nomeada a Enfermeira Especialista Maria Clara Granja Silva Sousa Rocha, na categoria de Enfermeira Gestora, com produção de efeitos a 10-03-2023.
+Na sequência do procedimento concursal destinado ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro gestor para serviços ou unidades das áreas de saúde infantil e pediátrica, a preencher por enfermeiros detentores da especialidade de saúde infantil e pediátrica, da carreira de enfermagem e especial de enfermagem, no âmbito do mapa de pessoal do Hospital - [nome], E. P. E., a que se reporta o [Aviso (extrato) n.º 16176/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16176-2022-187454946), publicado na 2.ª série do Diário da República, n.º 157, de 16 de agosto e por deliberação de 13-04-2023 do Conselho de Administração do Hospital Garcia de Orta, E. P. E., é nomeada a Enfermeira [nome], na categoria de Enfermeira Gestora, com produção de efeitos a 10-03-2023.
 
 31/05/2023. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3050151:por
 title: Portaria n.º 818/2009
 short_title: null
-summary: Nomeação do primeiro-marinheiro Moreno Henriques
+summary: Nomeação do primeiro-marinheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 818/2009
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, 8.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da portaria n.º 390/2002 (2.ª série), de 6 de Fevereiro, nomear o primeiro-marinheiro TFD (9305402) Ângelo Tiago Moreno Henrique no cargo «Auxiliar do sub-registo e órgãos de apoio geral» da Missão Militar OTAN e EU, em Bruxelas, Reino da Bélgica, em substituição do primeiro-marinheiro TFD (9331197) Paulo Alexandre Torrão Carvalhosa, que fica exonerado do referido cargo pela presente portaria na data em que a praça agora nomeada assuma funções.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, 8.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da portaria n.º 390/2002 (2.ª série), de 6 de Fevereiro, nomear o primeiro-marinheiro TFD ([número]) [nome] no cargo «Auxiliar do sub-registo e órgãos de apoio geral» da Missão Militar OTAN e EU, em Bruxelas, Reino da Bélgica, em substituição do primeiro-marinheiro TFD ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que a praça agora nomeada assuma funções.
 
 Nos termos do artigo 8.º, n.º 1, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma.
 

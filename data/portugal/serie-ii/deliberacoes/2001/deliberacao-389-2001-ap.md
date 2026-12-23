@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 389/2001 - AP. - Por deliberação do conselho de administração de 18 de Janeiro de 2001:
 
-Autorizada a transição, de acordo com o [Decreto-Lei n.º 518/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/518-1999-632400), de 10 de Dezembro, do operário José João Soares Correia, para a categoria de operário principal da carreira de operário altamente qualificado do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 13 de Julho de 2000, tendo em conta o disposto no artigo 10.º do mesmo diploma de lei.
+Autorizada a transição, de acordo com o [Decreto-Lei n.º 518/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/518-1999-632400), de 10 de Dezembro, do operário [nome], para a categoria de operário principal da carreira de operário altamente qualificado do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 13 de Julho de 2000, tendo em conta o disposto no artigo 10.º do mesmo diploma de lei.
 
 No quadro de pessoal aprovado pela [Portaria n.º 641/96](https://diariodarepublica.pt/dr/detalhe/portaria/641-1996-177382), de 8 de Novembro, não existe o lugar de marceneiro da carreira de operário principal, pelo que este será a aditar nos termos do artigo 8.º do antes citado [Decreto-Lei n.º 518/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/518-1999-632400), de 10 de Dezembro.
 

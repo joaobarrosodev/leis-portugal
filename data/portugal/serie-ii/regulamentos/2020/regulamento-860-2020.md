@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Custos:
 
 Não há custos a apontar.
 
-Este regulamento esteve em consulta pública por 30 dias e foi homologado por despacho da Presidente do ISEP, Prof.ª Doutora Maria João Viamonte, nos termos do previsto n.º 2 do artigo 25.º dos Estatutos do Instituto Superior de Engenharia do Porto.
+Este regulamento esteve em consulta pública por 30 dias e foi homologado por despacho da Presidente do ISEP, Prof.ª [nome], nos termos do previsto n.º 2 do artigo 25.º dos Estatutos do Instituto Superior de Engenharia do Porto.
 
 23 de setembro de 2020. - A Presidente do ISEP, Doutora Maria João Viamonte.
 

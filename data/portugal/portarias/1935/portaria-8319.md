@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8319-1935-539665
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8319-1935-539665
+  content_url: https://files.diariodarepublica.pt/1s/1935/12/29400/18991899.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 18b9e6fbc0f1c11e680edc7662cfc809e42b3fbb98a597049fe8657a11e64e08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:01Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8319
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/29400/18991899.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/29400/18991899.pdf)
+
+Tendo sido dissolvida, por portaria de 10 de Janeiro de 1935, a comissão administrativa das obras de adaptação do Palácio Ameal aos serviços de justiça de Coimbra, cujas contas eram verificadas pelo Conselho Superior Judiciário, nos termos do n.º 8.º da portaria n.º 5:176, de 21 de Janeiro de 1928, publicada no Diário do Govêrno, 1.º série, de 24 do mesmo mês e ano, e continuando as referidas obras sob a direcção do presidente da Relação de Coimbra, torna-se necessário determinar a entidade competente para a verificação da regularidade das contas, examinando se as despesas estão convenientemente documentadas e se os pagamentos so efectuaram em conformidade com o estatuído nos contratos ou com o que constar dos documentos justificativos das despesas, e assim:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça, que o Conselho Superior Judiciário continue a verificar a regularidade dessas contas, para 0 que o presidente da Relação de Coimbra lhe enviará até ao dia 8 de cada mês uma nota das despesas feitas e pagas no mês anterior, instruindo-a com os documentos justificativos. Findas as obras, o presidente da Relação de Coimbra apresentará um relatório dos trabalhos efectuados, a fim de um inspector judicial, designado pelo Conselho, verificar se foi convenientemente executado o projecto a que se refere o n.º 5.º da portaria citada, layrando-se o competente auto, que será assinado na secretaria do Conselho. '
+
+Ministério da Justiça, 18 de Dezembro de 1935. — O Ministro da Justiça, Manuel Rodrigues Júnior.

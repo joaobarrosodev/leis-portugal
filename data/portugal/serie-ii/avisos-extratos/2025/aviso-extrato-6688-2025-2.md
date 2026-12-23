@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Aviso (extrato) n.º 6688/2025/2
 
-Em cumprimento do disposto no n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que por homologação da Senhora Presidente em 21 de janeiro de 2025, foi concluído com sucesso o período experimental de Ana Margarida Lemos Soares de Carvalho, na carreira/categoria de Técnica Superior (Engenharia Ambiental), na sequência do procedimento concursal comum para constituição de vínculo de emprego público, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, aberto pelo [Aviso (extrato) n.º 16763/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16763-2023-221165820), publicado no Diário da República, 2.ª série, n.º 170, de 1 de setembro de 2023.
+Em cumprimento do disposto no n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que por homologação da Senhora Presidente em 21 de janeiro de 2025, foi concluído com sucesso o período experimental de [nome], na carreira/categoria de Técnica Superior (Engenharia Ambiental), na sequência do procedimento concursal comum para constituição de vínculo de emprego público, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, aberto pelo [Aviso (extrato) n.º 16763/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16763-2023-221165820), publicado no Diário da República, 2.ª série, n.º 170, de 1 de setembro de 2023.
 
 5 de março de 2025. - A Presidente da Câmara Municipal, Dr.ª Cristina Vieira.
 

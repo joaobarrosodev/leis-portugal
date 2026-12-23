@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3540-1923-340634
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3540-1923-340634
+  content_url: https://files.diariodarepublica.pt/1s/1923/04/08000/04310431.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:08:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 456efbd67754e985a4c7dbe3c81f04c440c6fe6cac8ad466407574df5ec93f5a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:08:53Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3540
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/04/08000/04310431.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/04/08000/04310431.pdf)
+
+Tendo-so suscitado dúvidas na interprotação dalgumas disposições do decreto n.º 8:669, de 26 de Fevereiro último, relativo a imposto de sêlo em apólices de seguros, e convindo que tais disposições sejam esclarecidas sem demora :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, declarar o seguinte:
+
+1.º As aplicações a que se refere a última parte do artigo 2.º do citado decreto n.º 8:669 estão sujeitas, além da taxa do imposto de selo correspondente ao prémio, à taxa de papel, nos termos do artigo 86 da tabela anexa ao decreto n.º 7:772, de 3 de Novembro de 1921;
+
+2.º Os prazos de sessenta e noventa dias, estabelecidos no § 1.º do artigo 3.º para o pagamento do imposto, são tnicamente aplicáveis aos contratos efectuados, nos precisos termos do mesmo artigo, entre as companhias soguradoras e as emprêsas transportadoras, devendo o imposto que corresponder aos seguros feitos directamente entre segurados e seguradores — seja ou não conhecido o prémio — ser liquidado e pago no prazo de vinte dias, como se diz no artigo 5.º;
+
+3.º O livro de que fala o § 2.º do mesmo artigo 3.º deve ser escriturado de conformidade com o preceituado no artigo 34.º do decreto de 21 de Outubro de 1907, podendo ser ampliado com quaisquer elementos elucidativos para a companhia ou com 08 que a fiscalização julgar convenientes ;
+
+4.º Continuará a ser observada a doutrina da última parte do artigo 13 da tabela do imposto do sêlo quanto às apólices de seguros contra acidentes de trabalho, detigo 5.º, exceptuando o caso de liquidação anual, em que o pagamento será feito dentro do prazo de oitenta as; :
+
+5.º No registo do ramo respectivo, e em relação a cada mês, serão consignadas quaisquer alterações a fazer em contratos realizados anteriormente a 1 de Março próximo findo, pelas quais seja devido sêlo, fazendo-se menção delas a tinta encarnada, no número inicial da apólice, e lançando-se na competente coluna do mesmo registo a taxa devida, que, juntamente com o imposto referente aos contratos realizados posteriormente àquela data, será paga pela forma e no prazo estabelecidos no artigo 5.º; .
+
+6.º Serão levadas em conta nas liquidações e nos pagamentos a fazer, conforme o dito artigo 5.º, as importâncias de imposto do sêlo que, por divergência de interpretação dalgumas companhias de seguros, tenham sido pagas por estampilhas, nos actos e mais papéis, posteriormente a 28 de Fevereiro último.
+
+Paços do Govêrno da República, 18 de Abril de 1923. — O Ministro das Finanças, Vitorino Máximo de Carvalho Guimarães.
+
+EL ADDOGSDEDLEDKDDCDL D DDLDTDSD DDTD TaO
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

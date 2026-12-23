@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,19 +87,19 @@ validation:
 
 Portaria n.º 1625/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP do quadro técnicos de enfermagem e diagnóstico e terapêutica e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-1SAR MED 05146986, Edgar Daniel Nunes - 15,06.
+1SAR MED [número], [nome] - 15,06.
 
-1SAR MED 02297187, Vítor Paulo Roca Marcos - 14,64.
+1SAR MED [número], [nome] - 14,64.
 
-SAJ MED 12719381, Nélson Antunes Rodrigues dos Santos - 14,56.
+SAJ MED [número], [nome] - 14,56.
 
-SAJ MED 01813885, Rui Mário Santos Castro Magalhães - 14,48.
+SAJ MED [número], [nome] - 14,48.
 
-SAJ MED 05684180, Aurélio Manuel Guedes Mendes - 14,22.
+SAJ MED [número], [nome] - 14,22.
 
-SAJ MED 13636780, José Júlio Sousa Fernandes - 14,00.
+SAJ MED [número], [nome] - 14,00.
 
-SAJ MED 09754480, Ilídio Inês Fernandes - 13,81.
+SAJ MED [número], [nome] - 13,81.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2000, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes.
 

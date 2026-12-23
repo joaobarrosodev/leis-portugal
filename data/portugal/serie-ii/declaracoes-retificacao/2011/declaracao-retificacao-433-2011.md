@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 433/2011
 
-Torna-se público que se procede à rectificação do aviso n.º 2268/2011, publicado no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011. Assim, onde se lê «o Conselho de Administração destes SMAS, em sua reunião de 6 de Janeiro de 2011, deliberou, com efeitos àquela data, nomear em comissão de serviço no cargo de Director Delegado, a técnica superior do mapa de pessoal da Câmara Municipal de Odivelas, Graça Maria Nobre Gualdino Dias Teixeira» deve ler-se «o conselho de administração destes SMAS, em sua reunião de 6 de Janeiro de 2011, deliberou, com efeitos à data da publicação no Diário da República, 2.ª série, n.º 5, de 7 de Janeiro de 2011, relativo à reorganização dos Serviços Municipalizados de Loures, nomear em comissão de serviço no cargo de director-delegado a técnica superior do mapa de pessoal da Câmara Municipal de Odivelas Graça Maria Nobre Gualdino Dias Teixeira».
+Torna-se público que se procede à rectificação do aviso n.º 2268/2011, publicado no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011. Assim, onde se lê «o Conselho de Administração destes SMAS, em sua reunião de 6 de Janeiro de 2011, deliberou, com efeitos àquela data, nomear em comissão de serviço no cargo de Director Delegado, a técnica superior do mapa de pessoal da Câmara Municipal de Odivelas, [nome]» deve ler-se «o conselho de administração destes SMAS, em sua reunião de 6 de Janeiro de 2011, deliberou, com efeitos à data da publicação no Diário da República, 2.ª série, n.º 5, de 7 de Janeiro de 2011, relativo à reorganização dos Serviços Municipalizados de Loures, nomear em comissão de serviço no cargo de director-delegado a técnica superior do mapa de pessoal da Câmara Municipal de Odivelas [nome]».
 
 3 de Fevereiro de 2011. - O Vogal do Conselho de Administração, João Manuel Passos Galhardas.
 

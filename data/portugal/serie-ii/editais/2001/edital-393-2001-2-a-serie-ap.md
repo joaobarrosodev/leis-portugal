@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,17 +176,17 @@ i) Um representante de escolas e jardins-de-infância do concelho da Madalena;
 
 j) Um representante do projecto de desenvolvimento educativo e de apoios educativos;
 
-k) Um representante da EBI - Escola Cardeal Costa Nunes;
+k) Um representante da EBI - Escola Cardeal Costa [nome];
 
-l) Um representante do 2.º ciclo do EB da EBI da Madalena;
+l) Um representante do 2.º ciclo do [nome];
 
-m) Um representante do 3.º ciclo do EB da EBI da Madalena;
+m) Um representante do 3.º ciclo do [nome];
 
-n) Um representante do ensino secundário da EBI da Madalena;
+n) Um representante do ensino secundário da [nome];
 
-o) Um representante da Associação de Estudantes da EBI da Escola Cardeal Costa Nunes;
+o) Um representante da Associação de Estudantes da [nome];
 
-p) Um representante da Associação de Pais dos Alunos da EBI da Escola Cardeal Costa Nunes;
+p) Um representante da Associação de Pais dos Alunos da [nome];
 
 q) Um representante da IPSS (Santa Casa da Misericórdia);
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5953-1919-367590
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5953-1919-367590
+  content_url: https://files.diariodarepublica.pt/1s/1919/07/13600/17901790.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:33:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aad6f6a17e84f291156efb445abb7555c93eba0767d49c82c9efafd4fc911592
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:33:15Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5953
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/13600/17901790.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/13600/17901790.pdf)
+
+Com fundamento no artigo 11.º do decreto-lein.º 5:519, de 8 de Maio último, que reorganizou os serviços da contabilidade pública, sob proposta do Ministro do Trabalho, e tendo ouvido o Conselho de Ministros :
+
+Hei por bem decretar, nos termos do § 1.º do referido artigo 11.º daquele diploma, que da orçamento da desposa do Ministério do Trabalho para 1918-1919 sejam transferidos para o orçamento da despesa do mencionado Miuistério, para o corrente ano econômico, os saldos abaixo designados, na totalidade de 2:478.621$34, pela seguinte forma:
+
+Classificação !
+
+nos anos oconômicos
+
+1918-1919 | 1919-1990 | Importâncias
+
+Designação da despesa - fos ! saldos Capitulos Capítulos
+
+Crise de trabalho
+
+Despesas de pessoal, material e outras relativas à crise de trabalho .. 0 qa a ss. 80.000$00
+
+Bairros sociais
+
+' Despesas de pessoal, material
+
+, ; e outras relativas à constru-
+
+| | ção de bairros sociais. .. 1:948.621$34
+
+Novo Manicómio de Lisboa
+
+| Despesas de pessoal, material e outras relativas à construção do Novo Manicômio de
+
+Lisboa. ..r.ccc...s. 450.000$00
+
+2:478.621$84 metragem
+
+O presente decreto será registado na Direcção Geral da Contabilidade Pública e, seguidamente, publicado no Diário do Govêrno, nos termos do & 2.º do artigo 11.º do aludido decreto n.º 5:519.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 11 de Julho de 1919. JoÃo DO CaxtTO E CASTRO SILVA ANTUNES — Alfredo Ernesto de Sá Cardoso — Artur Alberto Camacho Lopes Cardoso — Francisco da Cunha Rego Chaves — Ilelder Armando dos Santos Ribeiro — Silvério Ribeiro da Rocha e Cunha — Ernesto Júlio Navarro — Alfredo Rodrigues Gaspar — Joaquim José de Oliveira — José Domingues dos Santos — César Justino de Lima Alves.
+
+comer Em ma

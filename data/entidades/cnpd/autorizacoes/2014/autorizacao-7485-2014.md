@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67807
 title: Autorização da CNPD n.º 7485/2014
 short_title: null
-summary: Cátia Sofia Nunes Rodrigues — Estudo
+summary: '[nome] — Estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cátia Sofia Nunes Rodrigues'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 7485 1201A
 I. Pedido
-Cátia Sofia Nunes Rodrigues, no âmbito do seu doutoramento em Didática da
+[nome], no âmbito do seu doutoramento em Didática da
 Matemática notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre as práticas letivas de professores do 3.° ciclo do Ensino Básico na condução de discussões matemáticas no ensino da Álgebra.
 Através deste estudo pretende-se compreender o conhecimento que futuros professores detêm e mobilizam em prática lectiva na preparação, condução e reflexão de discussões matemáticas no ensino da Álgebra.
 Os casos a estudar serão três professores do 3.° ciclo do Ensino Básico (a leccionar nos 7.° e 8.° ano de escolaridade) de escolas pertencentes ao agrupamento de
@@ -116,7 +116,7 @@ DE PROTECÇÃO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.
 ° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Cátia Sofia Nunes Rodrigues;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo observacional no âmbito de tese de doutoramento em Didática da
 Matemática sobre as práticas letivas de professores do 3.° ciclo do Ensino Básico na condução de discussões matemáticas no ensino da Álgebra;
 Categoria de Dados pessoais tratados: voz e imagem.

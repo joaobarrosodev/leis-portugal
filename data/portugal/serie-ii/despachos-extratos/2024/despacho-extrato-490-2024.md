@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,23 +112,23 @@ Ao abrigo do ponto 38), da alínea c), do n.º 2, do [Despacho n.º 3309/2023](h
 
 Por diuturnidade, à categoria de guarda de 2.ª classe do grupo 2 - PEM do QPMM, nos termos do disposto no n.º 3 do artigo 10.º do [Decreto-Lei n.º 282/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1976-502192), de 20 de abril, os seguintes guardas de 3.ª classe do grupo 2 - PEM:
 
-32000318, Eduardo Guilherme Duarte da Cruz Palma
+[número], [nome]
 
-32000218, João Luís Pinheiro da Costa Pires
+[número], [nome]
 
-32000118, Miguel Leitão de Oliveira Ribeiro
+[número], [nome]
 
 que satisfazem as condições gerais e especiais de promoção previstas nas alíneas a), b), c), e d) do n.º 2.º e na alínea b) do n.º 4.º do grupo 2 - PEM da [Portaria n.º 334/84](https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258), de 4 de junho, a contar de 21 de novembro de 2023, data a partir da qual lhes conta a respetiva antiguidade.
 
-Estes militarizados, uma vez promovidos, deveram ser colocados na lista de antiguidade na categoria de guarda de 2.ª classe do grupo 2 - PEM do QPMM, à esquerda do 32000416 guarda de 2.ª classe Luís Carlos Bernardino Lima e colocados pela ordem indicada.
+Estes militarizados, uma vez promovidos, deveram ser colocados na lista de antiguidade na categoria de guarda de 2.ª classe do grupo 2 - PEM do QPMM, à esquerda do [número] guarda de 2.ª classe [nome] e colocados pela ordem indicada.
 
 Por antiguidade à categoria de eletricista de 1.ª classe do grupo 4 - TM do QPMM, nos termos do disposto no n.º 4 do artigo 12.º do [Decreto-Lei n.º 282/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1976-502192), de 20 de abril, com a nova redação dada pelo [Decreto-Lei n.º 376/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1985-176991), de 26 de setembro, o seguinte eletricista de 2.ª classe do grupo 4 - TM:
 
-34001809, Rui Florival Caneca Chibeles
+[número], [nome]
 
-que satisfaz as condições gerais e especiais de promoção previstas nas alíneas a), b), c), e d) do n.º 2.º e na alínea c) do n.º 4.º do grupo 4 - TM da [Portaria n.º 334/84](https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258), de 4 de junho, a contar de 1 de novembro de 2023, data a partir da qual lhe conta a respetiva antiguidade em consequência da vaga do 34002386 eletricista de 1.ª classe do TM Ulisses Manuel Mendes do Ângelo, por ter sido desligado nessa data.
+que satisfaz as condições gerais e especiais de promoção previstas nas alíneas a), b), c), e d) do n.º 2.º e na alínea c) do n.º 4.º do grupo 4 - TM da [Portaria n.º 334/84](https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258), de 4 de junho, a contar de 1 de novembro de 2023, data a partir da qual lhe conta a respetiva antiguidade em consequência da vaga do [número] eletricista de 1.ª classe do TM [nome], por ter sido desligado nessa data.
 
-Este militarizado, uma vez promovido, deverá ser colocado na lista de antiguidade na categoria de eletricista de 1.ª classe do TM do grupo 4 - TM do QPMM, à esquerda do 34000203 eletricista de 1.ª classe Hélder Pombeiro do Carmo.
+Este militarizado, uma vez promovido, deverá ser colocado na lista de antiguidade na categoria de eletricista de 1.ª classe do TM do grupo 4 - TM do QPMM, à esquerda do [número] eletricista de 1.ª classe [nome].
 
 As promoções obedecem ao efetivo autorizado constante na [Portaria n.º 258/82](https://diariodarepublica.pt/dr/detalhe/portaria/258-1982-599935), de 11 de março, na sua redação atual, é realizada de acordo com o Plano de Promoções nas Forças Armadas para 2023 e destina-se a prover necessidades imprescindíveis identificadas na estrutura orgânica da Marinha e da Autoridade Marítima Nacional, a exercer funções nos termos dos n.os 3, 4 e 6 do artigo n.º 2.º do [Decreto-Lei n.º 282/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1976-502192), de 20 de abril.
 

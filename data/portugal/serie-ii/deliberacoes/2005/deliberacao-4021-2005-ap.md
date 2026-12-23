@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 4021/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 9 de Novembro de 2005:
 
-Maria de Lurdes Miguens Rijo Branco Jorge, enfermeira especialista do quadro da Maternidade do Dr. Alfredo da Costa - autorizada a cessação do regime de acumulação de funções de doze horas semanais com o Hospital de D. Estefânia, com efeitos a partir de 17 de Outubro de 2005.
+[nome], enfermeira especialista do quadro da Maternidade do Dr. Alfredo da Costa - autorizada a cessação do regime de acumulação de funções de doze horas semanais com o Hospital de D. Estefânia, com efeitos a partir de 17 de Outubro de 2005.
 
 22 de Novembro de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

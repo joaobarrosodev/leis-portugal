@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1943/2000 - AP. - Por deliberação do conselho de administração de 20 de Outubro de 2000:
 
-Alexandra Maria da Silva Ferreira, Jorge Manuel Franco Marques, Sónia Isabel Xavier da Costa, Vera Cristina Mendes Carapinha, Ana Maria Alves de Sousa, José Avelino Carrapiço da Mata e Luísa Maria Dias Vilela, em regime de contrato administrativo de provimento - nomeados, precedendo concurso interno de ingresso, enfermeiros de nível 1, escalão 1, índice 107, do quadro de pessoal do Hospital Distrital de Lagos. (Não carece de fiscalização prévia do Tribunal de contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], em regime de contrato administrativo de provimento - nomeados, precedendo concurso interno de ingresso, enfermeiros de nível 1, escalão 1, índice 107, do quadro de pessoal do Hospital Distrital de Lagos. (Não carece de fiscalização prévia do Tribunal de contas.)
 
 23 de Outubro de 2000. - O Administrador-Delegado, Vítor Carvalho Mota.

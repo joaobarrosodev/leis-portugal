@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1388853:por
 title: Deliberação n.º 176/2011
 short_title: null
-summary: Licença sem remuneração de Márcia Domingos
+summary: Licença sem remuneração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 22/12/2010:
 
-Márcia Maria Pacheco Custódio Domingos, Técnica Diagnóstico e Terapêutica, em Regime de Contrato Funções Públicas deste Hospital - autorizado a licença sem remuneração por um período de 11 meses, ao abrigo do artigo 234 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de Fevereiro de 2011.
+[nome], Técnica Diagnóstico e Terapêutica, em Regime de Contrato Funções Públicas deste Hospital - autorizado a licença sem remuneração por um período de 11 meses, ao abrigo do artigo 234 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de Fevereiro de 2011.
 
-27/12/2010. - A Técnica Superior, Jacinta Charneca.
+27/12/2010. - A Técnica Superior, [nome].
 
 204187477

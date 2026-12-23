@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2778041:por
 title: Portaria n.º 981/2009
 short_title: null
-summary: Promoção a major do capitão NIM 01355088, Fernando Sousa
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,11 +85,11 @@ validation:
 
 # Portaria n.º 981/2009
 
-Por portaria de 09 de Junho de 2009 de S. Exa. o General Chefe do Estado-Maior do Exército foi promovido ao posto de MAJOR, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:CAP CAV 01355088 - Fernando Augusto Barros de Castro e SousaEste oficial conta a antiguidade do novo posto, desde 27 de Janeiro de 2009, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
+Por portaria de 09 de Junho de 2009 de S. Exa. o General Chefe do Estado-Maior do Exército foi promovido ao posto de MAJOR, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:CAP CAV [número] - [nome] oficial conta a antiguidade do novo posto, desde 27 de Janeiro de 2009, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 É promovido para o Quadro.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ CAV 23014392 - Luís António Andrade Seabra Peralta Pimenta.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ CAV [número] - [nome].
 
 13 de Julho de 2009. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, cor inf.
 

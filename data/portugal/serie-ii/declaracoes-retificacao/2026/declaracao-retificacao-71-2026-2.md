@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1028040933:por
 title: Declaração de Retificação n.º 71/2026/2
 short_title: null
-summary: Retificação do sumário do Aviso (extrato) n.º 27875/2025/2, de 7 de novembro, referente à contratação de Valentina
-  Alexandrovna Chkoniya como professora adjunta do Instituto Superior de Contabilidade e Administração de Coimbra.
+summary: Retificação do sumário do Aviso (extrato) n.º 27875/2025/2, de 7 de novembro, referente à contratação de [nome] como
+  professora adjunta do Instituto Superior de Contabilidade e Administração de Coimbra.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Declaração de Retificação n.º 71/2026/2
 
-Por se ter constatado que o [Aviso (extrato) n.º 27875/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/27875-2025-944873899), publicado no Diário da República, 2.ª série, n.º 216, de 7 de novembro de 2025, sobre a contratação de Valentina Alexandrovna Chkoniya como professora adjunta do Instituto Superior de Contabilidade e Administração de Coimbra, contém uma inexatidão no conteúdo do sumário, procede-se à sua retificação.
+Por se ter constatado que o [Aviso (extrato) n.º 27875/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/27875-2025-944873899), publicado no Diário da República, 2.ª série, n.º 216, de 7 de novembro de 2025, sobre a contratação de [nome] como professora adjunta do Instituto Superior de Contabilidade e Administração de Coimbra, contém uma inexatidão no conteúdo do sumário, procede-se à sua retificação.
 
-Assim, no sumário do [Aviso (extrato) n.º 27875/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/27875-2025-944873899), publicado no Diário da República, 2.ª série, n.º 216, de 7 de novembro de 2025, onde se lê «Contratação de Valentina Alexandrovna Chkoniya como professora adjunta da Escola Superior de Educação de Coimbra» deve ler-se «Contratação de Valentina Alexandrovna Chkoniya como professora adjunta do Instituto Superior de Contabilidade e Administração de Coimbra».
+Assim, no sumário do [Aviso (extrato) n.º 27875/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/27875-2025-944873899), publicado no Diário da República, 2.ª série, n.º 216, de 7 de novembro de 2025, onde se lê «Contratação de [nome] como professora adjunta da Escola Superior de Educação de Coimbra» deve ler-se «Contratação de [nome] como professora adjunta do Instituto Superior de Contabilidade e Administração de Coimbra».
 
 7 de novembro de 2025. - O Chefe de Divisão do Departamento de Gestão de Recursos Humanos, João Maria Leitão Montezuma de Carvalho.
 

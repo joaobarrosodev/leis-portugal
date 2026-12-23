@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Aurélio José Lourenço Silva, Assistente Graduado Hospitalar, exercendo funções no serviço de Urologia, acumulando funções na Unidade Local de Saúde de Santa Maria, E. P. E.
+[nome], Assistente Graduado Hospitalar, exercendo funções no serviço de Urologia, acumulando funções na Unidade Local de Saúde de Santa Maria, E. P. E.
 
-José António Figueira Vargas, Encarregado Operacional, exercendo funções no Serviço de Higiene e Limpeza, acumulando funções na Marisol Real Estate, mediação imobiliária.
+[nome], Encarregado Operacional, exercendo funções no Serviço de Higiene e Limpeza, acumulando funções na [nome], mediação imobiliária.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

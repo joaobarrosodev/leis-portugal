@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro da Economia, o engenheiro António José Teixeira Souta para desempenhar as funções de gestor da rede nacional de centros de formalidades de empresas, com o estatuto de encarregado de missão junto do Ministro da Economia, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, pelo período de três anos e com a remuneração e regalias que detém no respectivo serviço de origem - Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento (IAPMEI) -, as quais serão suportadas pelo correspondente orçamento.
+1 - Nomear, sob proposta do Ministro da Economia, o engenheiro [nome] para desempenhar as funções de gestor da rede nacional de centros de formalidades de empresas, com o estatuto de encarregado de missão junto do Ministro da Economia, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, pelo período de três anos e com a remuneração e regalias que detém no respectivo serviço de origem - Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento (IAPMEI) -, as quais serão suportadas pelo correspondente orçamento.
 
 2 - A presente resolução produz efeitos desde a data da sua aprovação.
 
@@ -123,28 +125,4 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 Nota curricular
 
-António José Teixeira Souta.
-
-Data de nascimento - 4 de Fevereiro de 1950.
-
-Habilitações literárias - Engenharia Electrotécnica, ramo de Telecomunicação e Electrónica (IST).
-
-Experiência profissional:
-
-Vogal do conselho de administração do IAPMEI (Dezembro de 1999 a Março de 2003);
-
-Gestor da rede nacional dos centros de formalidades das empresas (1998 a Março de 2003);
-
-Coordenador dos gabinetes do investidor do POE (2000 a 2001);
-
-Encarregado de missão dos Centros de Formalidades das Empresas de Lisboa e do Porto (Outubro de 1997 a Abril de 1998);
-
-Coordenador do Gabinete de Promoção e Relações Externas do IAPMEI e do Departamento de Marketing e Imagem do mesmo Instituto (1990 a 1997);
-
-Coordenador do projecto B-8 do Plano de Ajuda da CEE às PME Portuguesas (1980 a 1984);
-
-Presidente da comissão coordenadora do Projecto Experimental FIEQ - Formação e Integração Empresarial de Quadros (1979);
-
-Técnico superior do IAPMEI, tendo exercido funções nos sectores de formação, cooperação internacional entre empresas e planeamento (1978 a 1989);
-
-Professor de ensino secundário (1970 a 1978).
+[…]

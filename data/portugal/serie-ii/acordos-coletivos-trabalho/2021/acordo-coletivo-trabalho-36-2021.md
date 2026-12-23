@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -379,9 +381,9 @@ Bernardino José Torrão Soares, Presidente do Conselho de Administração.
 
 Pela Associação Sindical:
 
-Dr.ª Maria Helena Correia Silva Rodrigues, Presidente da Direção do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+Dr.ª [nome], Presidente da Direção do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
-Paulo Bernardo e Sousa, Dirigente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], Dirigente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
 Depositado - em cumprimento da sentença do Tribunal de Círculo de Lisboa, de 14 de dezembro de 2020, proferida no âmbito do Processo n.º 1801/14.8BELSB - em 8 de junho de 2021, nos termos do artigo 368.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 19/2021, a fls. 26 do Livro n.º 3.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 359/2005 (2.ª série)
 
-Portaria n.º 359/2005 (2.ª série). - O coronel de cavalaria, NIM 03033681, Tiago Maria Ramos Chaves de Almeida e Vasconcelos desempenhou as exigentes funções de meu assessor militar do Exército no Ministério da Defesa Nacional, cargo que cumpriu com elevadíssima dedicação e zelo.
+Portaria n.º 359/2005 (2.ª série). - O coronel de cavalaria, NIM [número], [nome] desempenhou as exigentes funções de meu assessor militar do Exército no Ministério da Defesa Nacional, cargo que cumpriu com elevadíssima dedicação e zelo.
 
 A elevada experiência profissional, a exemplar carreira militar e as características pessoais de humanidade e lealdade foram o garante da forma exemplar como me assessorou durante o período em que serviu no meu Gabinete.
 
@@ -92,10 +94,10 @@ No desempenho das suas funções, cumpre-me destacar a forma exemplar e profissi
 
 O seu avisado conselho e a forma como acompanhou a modernização do ramo, em especial a importante fase de finalização do serviço militar obrigatório e respectiva profissionalização, são exemplos da forma competente e dedicada como desempenhou as suas responsabilidades.
 
-Militar de sólida consciência militar e dotado de nobres princípios éticos e morais, características estas que, aliadas a uma dedicação constante, conotam o coronel Tiago Vasconcelos como um exemplo a seguir e uma pessoa de elevadíssimas qualidades profissionais e humanas, que o creditam como um oficial digno de ocupar postos de mais responsabilidade.
+Militar de sólida consciência militar e dotado de nobres princípios éticos e morais, características estas que, aliadas a uma dedicação constante, conotam o coronel [nome] como um exemplo a seguir e uma pessoa de elevadíssimas qualidades profissionais e humanas, que o creditam como um oficial digno de ocupar postos de mais responsabilidade.
 
-Por tudo isto, é da mais elementar justiça louvar o coronel de cavalaria Tiago Maria Ramos Chaves de Almeida e Vasconcelos, e assim dar público testemunho do meu apreço e gratidão pelos elevadíssimos serviços prestados como meu assessor militar do Exército, na forma inexcedível como preparou os assuntos da sua área de responsabilidade e pela conduta leal, competente e de extrema dedicação com que sempre pautou o seu empenho, resultando honra e lustre para o Exército, a defesa nacional, as Forças Armadas e para o País, pelo que classifico os serviços prestados como extraordinários, relevantes e distintíssimos.
+Por tudo isto, é da mais elementar justiça louvar o coronel de cavalaria [nome], e assim dar público testemunho do meu apreço e gratidão pelos elevadíssimos serviços prestados como meu assessor militar do Exército, na forma inexcedível como preparou os assuntos da sua área de responsabilidade e pela conduta leal, competente e de extrema dedicação com que sempre pautou o seu empenho, resultando honra e lustre para o Exército, a defesa nacional, as Forças Armadas e para o País, pelo que classifico os serviços prestados como extraordinários, relevantes e distintíssimos.
 
-Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 25.º, 31.º e 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de serviços distintos de prata o coronel de cavalaria Tiago Maria Ramos Chaves de Almeida e Vasconcelos.
+Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 25.º, 31.º e 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de serviços distintos de prata o coronel de cavalaria [nome].
 
 8 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

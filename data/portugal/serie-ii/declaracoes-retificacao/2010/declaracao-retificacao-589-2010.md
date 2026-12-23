@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -237,19 +239,19 @@ Avaliação psicológica ou entrevista de avaliação de competências - 60 %.
 
 14 - Composição do júri do concurso:
 
-Presidente - Maria Helena Arraiolos Quinta, secretária.
+Presidente - [nome], secretária.
 
 Vogais efectivos:
 
-1.º Maria Luísa Lobo Aguiar Pereira, coordenadora técnica.
+1.º [nome], coordenadora técnica.
 
-2.º Manuel Ferreira Araújo, vogal.
+2.º [nome], vogal.
 
 Vogais suplentes:
 
-1.º Cláudia Raquel de Oliveira Reis, vogal.
+1.º [nome], vogal.
 
-2.º Eunice Isabel Alves Teixeira, vogal.
+2.º [nome], vogal.
 
 2 de Fevereiro de 2010. - A Presidente, Maria Odete dos Santos Pires Gonçalves.
 

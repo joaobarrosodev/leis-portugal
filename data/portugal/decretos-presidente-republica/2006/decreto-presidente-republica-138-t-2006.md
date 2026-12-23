@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:275818:por
 title: Decreto do Presidente da República n.º 138-T/2006
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Joaquim Rodrigues
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Joaquim Rodrigues, de 54 anos de idade, no processo n.º 74/01.7GACNF, do 1.º Juízo do Tribunal Judicial de Cinfães, é reduzida, por indulto, em 1 ano e 6 meses de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 54 anos de idade, no processo n.º [número], do 1.º Juízo do Tribunal Judicial de Cinfães, é reduzida, por indulto, em 1 ano e 6 meses de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1259/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 21 de Junho de 2000:
 
-Lucinda Maria Dias Marques Pires e Stella Abdul Satar Cardoso, técnicas de farmácia do quadro do Hospital de Santa Marta - autorizada a prorrogação do regime de horário acrescido, 42 horas semanais, pelo período de seis meses, desde 23 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnicas de farmácia do quadro do Hospital de Santa Marta - autorizada a prorrogação do regime de horário acrescido, 42 horas semanais, pelo período de seis meses, desde 23 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Junho de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

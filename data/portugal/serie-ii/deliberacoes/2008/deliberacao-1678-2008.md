@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2499063:por
 title: Deliberação n.º 1678/2008
 short_title: null
-summary: Autorizada a rescisão do contrato administrativo de provimento do assistente eventual de medicina interna Pedro Nuno
-  Pinheirinho da Cruz Costa
+summary: Autorizada a rescisão do contrato administrativo de provimento do assistente eventual de medicina interna [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 30 de Maio de 2008:
 
-Foi autorizado o pedido de rescisão do contrato administrativo de provimento a Pedro Nuno Pinheirinho da Cruz Costa, assistente eventual de Medicina Interna no Hospital José Joaquim Fernandes, Beja, ao abrigo da alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 1 de Maio de 2008.
+Foi autorizado o pedido de rescisão do contrato administrativo de provimento a [nome], assistente eventual de Medicina Interna no Hospital José [nome], Beja, ao abrigo da alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 1 de Maio de 2008.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

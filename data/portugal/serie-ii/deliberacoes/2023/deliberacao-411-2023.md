@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Deliberação do Conselho de Gestão dos Serviços de Ação Social da Universidade de Coimbra tomada na reunião de 30 de março de 2023: Delegação de competências do Conselho de Gestão no Administrador dos Serviços de Ação Social da Universidade de Coimbra
 
-Nos termos do disposto na alínea c) do n.º 1 do artigo 25.º e no artigo 28.º dos Estatutos da Universidade de Coimbra, constantes do [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), de 1 de setembro, alterados e republicados pelo [Despacho Normativo n.º 8/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2019-121246168), publicado no Diário da República, 2.ª série, n.º 55, de 19 de março, no n.º 4 do artigo 5.º e no n.º 1 do artigo 6.º do Regulamento Geral dos Serviços de Ação Social da Universidade de Coimbra (SASUC), no artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho de Gestão dos Serviços de Ação Social da Universidade de Coimbra delibera delegar no Administrador dos SASUC, Licenciado Leonardo Santos Vicente, as competências para, nos termos da lei vigente e das normas e regulamentos internos da Universidade, no âmbito dos Serviços de Ação Social, com possibilidade de subdelegação nos dirigentes dos SASUC, exceto se estiver expressamente indicado o contrário:
+Nos termos do disposto na alínea c) do n.º 1 do artigo 25.º e no artigo 28.º dos Estatutos da Universidade de Coimbra, constantes do [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), de 1 de setembro, alterados e republicados pelo [Despacho Normativo n.º 8/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2019-121246168), publicado no Diário da República, 2.ª série, n.º 55, de 19 de março, no n.º 4 do artigo 5.º e no n.º 1 do artigo 6.º do Regulamento Geral dos Serviços de Ação Social da Universidade de Coimbra (SASUC), no artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho de Gestão dos Serviços de Ação Social da Universidade de Coimbra delibera delegar no Administrador dos SASUC, Licenciado [nome], as competências para, nos termos da lei vigente e das normas e regulamentos internos da Universidade, no âmbito dos Serviços de Ação Social, com possibilidade de subdelegação nos dirigentes dos SASUC, exceto se estiver expressamente indicado o contrário:
 
 1 - No âmbito da gestão patrimonial:
 

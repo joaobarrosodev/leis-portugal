@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 5 de Janeiro de 2011.
 
-João Maria Freire Lopes, Cabo de Inf. n.º 1890005, do Comando-Geral da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], Cabo de Inf. n.º 1890005, do Comando-Geral da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
-28 de Fevereiro de 2011. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, Cor. Inf.
+28 de Fevereiro de 2011. - O Director de Justiça e Disciplina, [nome], Cor. Inf.
 
 204422287

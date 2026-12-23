@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 518/2002 - AP. - Por deliberação de 29 de Outubro de 2001 do conselho de administração deste Centro:
 
-Rosa Maria Ferreira Monteiro Marques - nomeada, provisoriamente e por conveniência de serviço, com efeitos a partir de 12 de Novembro de 2001, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 134, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada, provisoriamente e por conveniência de serviço, com efeitos a partir de 12 de Novembro de 2001, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 134, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
 Por deliberação de 13 de Dezembro de 2001 do conselho de administração deste Centro:
 
-Aida Maria de Almeida Ribeiro - nomeada, provisoriamente e por conveniência de serviço, com efeitos a partir de 1 de Janeiro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 134, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada, provisoriamente e por conveniência de serviço, com efeitos a partir de 1 de Janeiro de 2002, auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 134, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
-Luísa da Silva Ricardo - nomeada provisoriamente auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 134, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente auxiliar de acção médica da carreira de pessoal dos serviços gerais, escalão 1, índice 134, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso.
 
 (Isentas de fiscalização prévia do Tribunal de Contas.)
 

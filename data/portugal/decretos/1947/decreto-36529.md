@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36529-1947-638508
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36529-1947-638508
+  content_url: https://files.diariodarepublica.pt/1s/1947/10/23200/09830983.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:33:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7174b729e6947131b513c5da72fc00a395b122863222da61533d875eefd37c74
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:33:35Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36529
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/10/23200/09830983.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/10/23200/09830983.pdf)
+
+Sendo. necessário celebrar contrato para a aquisição de material para amarrações das bóias de balizagem, mico de 1948;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e ou promulgo o seguinte:
+
+- Artigo único. É autorizado o Ministério da Marinha, por intermédio do conselho administrativo da Direcção de Faróis, a celebrar contrato com a firma Sociedade Continental de Representações, Limitada, para o fornecimento de material destinado a amarrações das bóias de balizagem, cujos encargos, na importância total do 276.061$, serão satisfeitos nos aros econômicos de 1947 o 1948 pela verba que o orçamento do Ministério da Marinha consignar a aquisição de navios de guerra o de outras embarcações, armamento e equipamento para navios e aviões, torpedos, aquisição e fabrico de minas, munições o material de defesa anti-submarina o radiotelegráfico, aquisição, instalação e transformação de radiofaróis, de faróis marítimos e aeromarítimos e de sinais sonoros, material de balizagem, incluindo as despesas com missões de estudo e fiscalização, transporte e direitos alfandegários, aquisição de terrenos, construções e indispensáveis instalações dos serviços, compreendendo a aquisição do respectivo material, sendo o encargo relativo a 1948 na importância de 202.116$10.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 6 de Outubro de 1947. — Axróxio Óscar DE FRAGoSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Américo Deus Rodrigues Thomaz.

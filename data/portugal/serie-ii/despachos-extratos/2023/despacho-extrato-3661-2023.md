@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:210536917:por
 title: Despacho (extrato) n.º 3661/2023
 short_title: null
-summary: Conclusão do período experimental e manutenção do contrato da Doutora Sandra Cabo Verde como investigadora auxiliar
-  do Instituto Superior Técnico
+summary: Conclusão do período experimental e manutenção do contrato da Doutora [nome] como investigadora auxiliar do Instituto
+  Superior Técnico
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,11 +85,11 @@ validation:
 
 # Despacho (extrato) n.º 3661/2023
 
-Por despacho do Presidente do Instituto Superior Técnico, no uso da competência delegada pelo Magnifico Reitor da Universidade de Lisboa (Despacho n.º 15133, de 20 de novembro de 2013, publicado no Diário da República, 2.ª série do n.º 225 de 20 de novembro de 2013), foi autorizado, após conclusão do período experimental, a manutenção do contrato da Doutora Sandra Isabel Silva Damas Cabo Verde, vinculado por contrato de trabalho em Funções Públicas por tempo indeterminado na categoria de Investigador Auxiliar, com efeitos a partir de 01 de novembro de 2022, auferindo o vencimento correspondente ao 1.º escalão e ao nível remuneratório entre o 53 e o 54 da tabela remuneratória única.
+Por despacho do Presidente do Instituto Superior Técnico, no uso da competência delegada pelo Magnifico Reitor da Universidade de Lisboa (Despacho n.º 15133, de 20 de novembro de 2013, publicado no Diário da República, 2.ª série do n.º 225 de 20 de novembro de 2013), foi autorizado, após conclusão do período experimental, a manutenção do contrato da Doutora [nome], vinculado por contrato de trabalho em Funções Públicas por tempo indeterminado na categoria de Investigador Auxiliar, com efeitos a partir de 01 de novembro de 2022, auferindo o vencimento correspondente ao 1.º escalão e ao nível remuneratório entre o 53 e o 54 da tabela remuneratória única.
 
-Relatório final relativo à avaliação do período experimental da Doutora Sandra Isabel Silva Damas Cabo Verde
+Relatório final relativo à avaliação do período experimental da Doutora [nome]
 
-De acordo com o parecer favorável dos Professores Catedráticos, Doutora Maria Isabel Garrido Prudêncio, Doutora Monique Lacroix e Doutor Andrzej G. Chmielewski, sobre o relatório de avaliação do período experimental, apresentado pela Doutora Sandra Isabel Silva Damas Cabo Verde, nos termos do artigo 39.º do ECIC, o Conselho Científico, em reunião, deliberou, por unanimidade, dos Professores Catedráticos e Associados presentes na referida reunião, manter por tempo indeterminado o contrato de trabalho em funções públicas da Investigadora Auxiliar Doutora Sandra Isabel Silva Damas Cabo Verde.
+De acordo com o parecer favorável dos Professores Catedráticos, Doutora [nome], Doutora [nome], sobre o relatório de avaliação do período experimental, apresentado pela Doutora [nome], nos termos do artigo 39.º do ECIC, o Conselho Científico, em reunião, deliberou, por unanimidade, dos Professores Catedráticos e Associados presentes na referida reunião, manter por tempo indeterminado o contrato de trabalho em funções públicas da Investigadora Auxiliar Doutora [nome].
 
 8 de março de 2023. - A Vice-Presidente para a Gestão Administrativa, Professora Helena Geirinhas Ramos.
 

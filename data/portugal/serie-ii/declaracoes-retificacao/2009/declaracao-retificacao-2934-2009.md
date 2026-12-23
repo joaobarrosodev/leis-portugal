@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1577583:por
 title: Declaração de Rectificação n.º 2934/2009
 short_title: null
-summary: Rectificação do despacho n.º 25 023/2009 - Subdelegação de competências na inspectora-adjunta Maria Graça Almeida
+summary: Rectificação do despacho n.º 25 023/2009 - Subdelegação de competências na inspectora-adjunta [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2934/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 222, de 16 de Novembro de 2009, o despacho n.º 25 023/2009, rectifica-se que onde se lê «II - Ratifico todos os actos que até à data da publicação do presente despacho tenham sido praticados pela assistente técnica Carla Mendes e que se enquadrem nos poderes ora conferidos» deve ler-se «II - Ratifico todos os actos que até à data da publicação do presente despacho tenham sido praticados pela inspectora adjunta Maria da Graça Almeida e que se enquadrem nos poderes ora conferidos».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 222, de 16 de Novembro de 2009, o despacho n.º 25 023/2009, rectifica-se que onde se lê «II - Ratifico todos os actos que até à data da publicação do presente despacho tenham sido praticados pela assistente técnica [nome] e que se enquadrem nos poderes ora conferidos» deve ler-se «II - Ratifico todos os actos que até à data da publicação do presente despacho tenham sido praticados pela inspectora adjunta [nome] e que se enquadrem nos poderes ora conferidos».
 
 Lisboa, 17 de Novembro de 2009. - O Chefe do Departamento de Gestão e Administração de Recursos Humanos, António José dos Santos Carvalho.
 

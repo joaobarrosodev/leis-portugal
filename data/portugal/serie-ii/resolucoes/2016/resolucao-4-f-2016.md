@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,11 +151,11 @@ Assim:
 
 Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, alterado e republicado pelo [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), de 26 de janeiro, e alterado pelo [Decreto-Lei n.º 183/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2015-70139963), de 31 de agosto, dos n.os 2 e 3 do artigo 13.º e da alínea c) do n.º 3 do artigo 20.º, do n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros das Finanças e da Saúde, João Porfírio Carvalho de Oliveira, Manuel Amaro Fernandes Ferreira, Fernando Alberto Alves, João Manuel Ferreira Gaspar (Diretor Clínico) e Júlio Manuel Pires Azevedo (Enfermeiro Diretor), respetivamente, para os cargos de presidente e vogais executivos do conselho de administração do Centro Hospitalar de Trás-os-Montes e Alto Douro, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas notas curriculares, que constam dos anexos à presente resolução e da qual fazem parte integrante.
+1 - Nomear, sob proposta dos Ministros das Finanças e da Saúde, [nome], [nome], [nome], [nome] (Diretor Clínico) e [nome] (Enfermeiro Diretor), respetivamente, para os cargos de presidente e vogais executivos do conselho de administração do Centro Hospitalar de Trás-os-Montes e Alto Douro, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas notas curriculares, que constam dos anexos à presente resolução e da qual fazem parte integrante.
 
-2 - Autorizar o nomeado João Manuel Ferreira Gaspar a optar pelo vencimento do lugar de origem.
+2 - Autorizar o nomeado [nome] a optar pelo vencimento do lugar de origem.
 
-3 - Autorizar os nomeados João Porfírio Carvalho de Oliveira, Manuel Amaro Fernandes Ferreira, João Manuel Ferreira Gaspar e Júlio Manuel Pires Azevedo a exercerem a atividade de docência em estabelecimentos de ensino superior público ou de interesse público.
+3 - Autorizar os nomeados [nome], [nome], [nome] a exercerem a atividade de docência em estabelecimentos de ensino superior público ou de interesse público.
 
 4 - Determinar que a presente resolução produz efeitos a partir da data da sua publicação.
 
@@ -161,87 +163,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-João Porfírio Carvalho de Oliveira
-
-Nascido em Perosinho - Vila Nova de Gaia, em 24 de junho de 1968.
-
-Formação:
-
-Leadership Strategies for Evolving Health Care Executives, Harvard School of Public Health, 2014.
-
-Pós-Graduação em Administração e Gestão da Saúde, Universidade Lusíada - Porto, 2013.
-
-Leadership in Healthcare Delivery, UN - Nova School of Business & Economics, 2013.
-
-PADIS - Programa de Alta Direção de Instituições de Saúde, AESE, 2007.
-
-Licenciatura em Matemáticas Aplicadas, Universidade Lusíada - Porto, 1993.
-
-Experiência Profissional:
-
-Vogal Executivo do Conselho de Administração do Centro Hospitalar de São João e Hospital de São João, 2009-2016.
-
-Diretor do Serviço de Aprovisionamento - Hospital de São João, 2006-2009.
-
-Diretor Logístico e Gestor de Informação da Uponor na Península Ibérica, 2002-2005.
-
-Gestor de Informação das três unidades na Península Ibérica. Uponor Ecoplás, SA, Uponor Termoplás, SA e Uponor Resiplast, SAU., 1997-2001.
-
-IT Manager - Minas e Metalurgia, SA., 1995-1997.
-
-Analista Programador e formador na Segafredo Zanetti, IllyCaffè e Centro de Formação Prof. Indústria do Calçado, 1992-1995.
-
-Manuel Amaro Fernandes Ferreira, nacionalidade portuguesa, nascido a 21 de março de 1969, com morada na rua das Pedreiras, n.º 13 - Figueiredo, 4705-740 Braga.
-
-Habilitações Académicas e Formação Profissional Complementar:
-
-Mestrado em Finanças e Fiscalidade na Faculdade de Economia do Porto (2008/2010), com realização de tese de mestrado subordinada ao tema - «Princípios Estruturantes de um Balanced Scorecard Estratégico para Sistemas Integrados de Saúde»; Pós-graduação em Finanças e Fiscalidade pela Escola de Gestão do Porto - UBPS (2007/2008); Licenciatura em Gestão de Empresas pela Universidade de Évora (1987/1992); Curso Leadership in Healthcare Delivery da Nova School of Business & Economics (2013); Programa de Alta Direção de Instituições de Saúde (PADIS) da AESE-Escola de Direção e Negócios (2012).
-
-Atividade Profissional:
-
-Vogal Executivo do Conselho de Administração do Centro Hospitalar de São João, E. P. E., (2014-fev/2016); Vogal Executivo do Conselho de Administração da Unidade Local de Saúde de Matosinhos, E. P. E., (2011-2013); Diretor de Centro de Empresas do Banco BPI (abr/2010-dez/2010); Vogal Executivo do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., (out/2008-mar/2010); Vogal Executivo do Conselho de Administração do Centro Hospitalar do Alto Minho, E. P. E., (jan./06-set/08); Vogal Executivo do Conselho de Administração do Centro Hospitalar do Alto Minho, SA (ago/05-dez/05); Gerente de Conta de Empresas do Banco BPI (97-ago/05); Gestor de Cliente Empresas do Banco de Fomento e Exterior (95-97); Assistente Comercial do Banco de Fomento e Exterior (93-95).
-
-Outra Experiência Profissional Relevante:
-
-Formador do módulo "Financial Management in Delivery" do curso de formação "Leadership in Healthcare Delivery" da Nova SBE (2014-2015); Docente do Módulo II-Gestão de Projetos de Investimento de Finanças I da Pós-Graduação de Finanças e Fiscalidade da EGP-UBPS - Porto (2008-2010); Coordenador da equipa de projeto que elaborou o Plano Estratégico para a constituição da Unidade Local de Saúde do Alto Minho, E. P. E., por integração de todos os Centros de Saúde do distrito de Viana do Castelo e do Centro Hospitalar do Alto Minho, E. P. E. (2008).
-
-Fernando Alberto Alves
-
-Nascido em Edral Vinhais, em 27 de novembro de 1956.
-
-Habilitações académicas:
-
-Licenciado em Economia pela FEP.
-
-Mestre em Gestão e Economia de Serviços de Saúde pela FEP.
-
-PADIS - Programa de Alta Direção de Instituições de Saúde da AESE - Escola de Direção e Negócios.
-
-Experiência profissional:
-
-Consultor financeiro em empresa metalomecânica - AGM, entre 2011 e 2012.
-
-Auditor interno no IPO Porto, entre 2010 e 2011.
-
-Vogal Executivo do Conselho de Administração do Centro Hospitalar do Nordeste, entre 2006 e 2009.
-
-Diretor Comercial de empresa do setor automóvel - Garagem Justino, entre 1996 e 2005.
-
-Administrador de empresa do setor automóvel - Rolmeta, entre 1993 e 1996.
-
-Diretor Administrativo e Financeiro com funções de gerência de empresa do setor automóvel - Moto Meca, entre 1988 e 1993.
-
-Técnico Superior de Economia e Gestão, no NRVIR - Núcleo Empresarial da Região de Vila Real, entre 1987 e 1988.
-
-Gestor da Cooperativa Agrícola de Montalegre, entre 1986 e 1987.
-
-Professor do Ensino Secundário, lecionando a disciplina de Matemática na Escola Secundária de Montalegre, entre 1981 e 1987.
-
-João Manuel Ferreira Gaspar n.º de cédula profissional - 26986 - Ordem dos Médicos
-
-Percurso Académico:
-
-6 de fevereiro 2013 - Grau de Consultor de Cirurgia Geral Hospitalar.
+[…]
 
 11 de novembro de 2008 - Pós-Graduação em Gestão e Administração Hospitalar.
 
@@ -287,9 +209,9 @@ Cargos Desempenhados:
 
 2003 a 2015 - Implementação da consulta do pé diabético - Hospital de São Pedro de Vila Real.
 
-Júlio Manuel Pires de Azevedo nasceu em 1966, em Vilarinho de Samardã, Vila Real.
+[nome] nasceu em 1966, em Vilarinho de Samardã, Vila Real.
 
-Habilitações académicas: Licenciado em Enfermagem, com o Curso de Estudos Superiores Especializados em Enfermagem de Saúde Mental e Psiquiátrica, em julho de 1999, pela Escola Superior de Enfermagem D. Ana Guedes, Porto.
+Habilitações académicas: Licenciado em Enfermagem, com o Curso de Estudos Superiores Especializados em Enfermagem de Saúde Mental e Psiquiátrica, em julho de 1999, pela Escola Superior de Enfermagem [nome], Porto.
 
 Pós-Graduação em Gestão e Direção de Serviços de Saúde - Curso de Especialização, em junho de 2014, pela Porto Business School, Porto.
 

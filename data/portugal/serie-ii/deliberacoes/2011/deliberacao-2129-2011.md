@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Suspensão da Actividade de Distribuição por Grosso de Dispositivos Médicos e
 
 O Conselho Directivo do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P., considerando que:
 
-a) A sociedade comercial "DERMONATURA - Produtos Cosméticos e Farmacêuticos, Unipessoal Lda.", NIPC 506736091, com sede social na Rua Eng.º Maia Bernardo 65-3 Tras., 4435-224 Rio Tinto, se dedica à actividade de distribuição por grosso de dispositivos médicos;
+a) A sociedade comercial "DERMONATURA - Produtos Cosméticos e Farmacêuticos, [nome].", NIPC [número], com sede social na [morada] por grosso de dispositivos médicos;
 
 b) Ao abrigo do disposto nos artigo 36.º e seguintes do [Decreto-Lei n.º 145/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558), de 17 de Junho, o exercício da actividade de distribuição por grosso de dispositivos médicos está sujeito a notificação à autoridade competente e à fiscalização por parte desta nos termos do referido diploma legal;
 

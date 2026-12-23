@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409441:por
 title: Deliberação n.º 775/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Alexandra Manuela Gouveia Gomes no cargo de chefe de Divisão de Planeamento,
-  Avaliação e Políticas Territoriais, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe de Divisão de Planeamento, Avaliação e Políticas
+  Territoriais, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P., é a entidade competente para a designaçã
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/ 2024, deliberou:
 
-1 - Nomear em regime de substituição Alexandra Manuela Gouveia Gomes, no cargo de Chefe de Divisão de Planeamento, Avaliação e Políticas Territoriais.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Planeamento, Avaliação e Políticas Territoriais.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,28 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Alexandra Manuela Gouveia Gomes;
-
-Data de nascimento: 14/09/1977.
-
-2 - Habilitações Literárias:
-
-2005 - Mestrado em Economia (área de especialização em Economia Aplicada) pela Faculdade de Economia da Universidade de Coimbra;
-
-2000 - Pós-Graduação em Economia (área de especialização em Economia Financeira) pela Faculdade de Economia da Universidade de Coimbra;
-
-1999 - Licenciatura em Economia pela Faculdade de Economia da Universidade de Coimbra.
-
-3 - Experiência Profissional (percurso mais relevante):
-
-2010-presente - Comissão de Coordenação e Desenvolvimento Regional do Centro, Técnica Superior na Divisão de Planeamento e Avaliação da Direção de Serviços de Desenvolvimento Regional;
-
-1999-2009 - Instituto Nacional de Estatística, Técnica Superior de Estatística no Gabinete de Estudos Regionais da Direção Regional do Centro (1999-2004) e no Serviço de Contas Regionais do Departamento de Contas Nacionais (2005-2009);
-
-2001-2010 - Secção Regional do Centro da Ordem dos Enfermeiros, Prestação de serviços de consultoria económico-financeira;
-
-2001-2010 - Centro Operário Católico da Conchada, Técnica Oficial de Contas da Instituição Particular de Solidariedade Social.
+[…]
 
 317752482

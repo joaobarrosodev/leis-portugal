@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9035-1938-365117
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9035-1938-365117
+  content_url: https://files.diariodarepublica.pt/1s/1938/07/15500/10661067.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dabc05ac636df0af2112a3e0bda74f41c9d2dd46d9f2addef3a8567e39659596
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,94 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:39Z'
+  checked_at: '2026-12-23T14:49:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9035
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/07/15500/10661067.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/07/15500/10661067.pdf)
+
+De lbamionia com o determinado no artigo 1.º do decreto n.º 28:824, de 7 de Julho «de 1938, manda o Govêmo da República Portuguesa, pelo Ministro da Marinha, que se observem as instruções para a admissão ao curso de condutor de máquinas anexas a esta portaria. :
+
+Ministério da Marinha, 7 de Julho de 1938. — O Ministro da Marinha, Manuel Ortins de Bettencourt.
+
+Instruções para a admissão ao curso de condutor de máquinas Artigo 1.º O curso de condutor de máquinas é, nos termos do artigo 1.º do decreto n.º 28:824, de 7 de Julho de 1938, frequentado por:
+
+a) Cabos fogueiros com menos de quarenta anos de idade que tenham satisfeito ao exame de admissão;
+
+b) Indivíduos admitidos por concurso nos termos desta portaria.
+
+Art. 2.º () exame de admissão referido na alínea «) do artigo anterior será feito de harmonia com o preceituado nos artigos 9.º e 10.º do decreto n.º 28:524, de 17 de Março de 1938.
+
+Art. 3.º O concurso a que se refere a alínea b) do artigo 1.º, organizado na Escola de Mecânicos, será anunciado por aviso publicado mo Jário do Covêrno e estará aberto durante os primeiros trinta dias que se seguirem a essa publicação.
+
+Art, 4.º As condições de admissão ao concurso são: 1.º Ser cidadão português, filho de pais portugueses e europeus;
+
+2º Ter mlade não imferior a dezassete nem superior a vinte anos, contados por anos completos, feitos no ano civil do concurso;
+
+3.º Ser solteiro;
+
+4.º Ter obtido aprovação num dos seguintes cursos das escolas industriais:
+
+Serralheiro mecânico;
+
+- "Torneiro mecânico;
+
+* Fresador; os
+
+Mecânico «de automóreis; oo
+
+Mecânico de matores; a
+
+Maquinistas; o ou em equivalentes do Instituto dos Pupilos dos Exércitos de Terra e Mar « da Casa Pia de Lisboa;
+
+5.º Ter prática de um «los ofícios de serralheiro me-“vânico, tomeiro mecânico ou caldeireiro de cobre;
+
+6.º Não estar inscrito nos registos criminal e policial; 7.º Possuir vocação para o serviço militar e, em alto erau, o sentimento de devoção à Pátria, dar garantia de cooperar na realização dos fins superiores do Estado e defender os princípios fundamentais da ordem politica e sorial estabelecidos na Constituição.
+
+8.º Obrigar-se a servir seis anos na armada após à promoção a cabo condutor;
+
+9.º Ter autorização do pai, mãi ou tutor;
+
+10.º Ter pelo menos 12,62 de altura e aptidão física para o serviço na armaila.
+
+§ único. Para os concorrentes que forem praças da armada a idade múxima referida na condição 2.º é de vinte e três anos. o
+
+Aat. 5.º Os candidatos requererão ao comandante da Escola de Mecânicos a sua admissão ao concurso, juntando a êsse requerimento os documentos pelos quais s: verifique que satisfazem às condições 1.º, 2.º, 3.º, 44, 6.ºe 9.º e as declarações a que se referem a lei n.º 1:90], de 25 de Maio de 1935, e o decreto-lei n.º 27:008, de 14 de Setembro de 1936, podendo ainda juntar quaisquer outros documentos relacionados com o concurso.
+
+A condição 5." será verificada nas provas práticas do concurso.
+
+Art. 6.º Os candidatos que a Escola de Mecânicos verificar terem satisfeito às primeiras nove condições do concurso serão presentes, para verificação da 10.º, a uma junta de inspecção constituída pelo 1.º ou 2.º comandante da Escola, como presidente, e pelo médico da Escola e outro nomeado ar hoc, como vogais.
+
+Art. 7.º Os candidatos julgados aptos pela junta de inspecção prestarão, perante júri nomeado pelo comando da Escola de Mecânicos, as seguintes provas:
+
+1) Prova oficinal: consistindo na execução de um trabalho oficinal de serralheiro, torneiro ou caldeireiro de cobre, conforme o ofício que o candidato tiver;
+
+2) Provas escritas de:
+
+a) Matemática, compreendendo a resolução de dois problemas, sendo um de álgebra ou de aritmética e outro de geometria;
+
+b) Física e química.
+
+§ único. Os conhecimentos da língua portuguesa serão apreciados através da prova referida na alínea 2) dêste artigo.
+
+Art. 8.º Na Escola de Mecânicos estarão patentes 05 programas das provas emquanto estiver aherto o concurso.
+
+Art. 9.º As provas serão classificadas por todos os membros do júri segundo a escala de valores de O a 20. A classificação média de cada candidato em cada prova deverá ser aproximada a décimos, sendo excluído do concurso o candidato que obtiver numa prova média inferior a 10 valores.
+
+Art. 10.º A classificação final dos candidatos, aproximada até décimos, será obtida tomando-se a média das classificações médias de cada prova, atribuindo-se o coeficiente 2 à prova oficinal e o coeficiente 1 às outras.
+
+Art. 11.º Feitas as classificações do concurso será elaborada uma lista dos candidatos aprovados, que serão “colocados pela ordem que resultar da média dessas classificações e das do curso referido na condição 4.º do artigo 4.º, lista que será presente ao Ministro, que designará os candidatos que devem ser admitidos ao curso de condutor de máquinas.
+
+Ministério da Marinha, 7 de Julho de 1938. — O Ministro da Marinha, Manuel Ortins de Bettencourt. EDDIE LD DOT CID

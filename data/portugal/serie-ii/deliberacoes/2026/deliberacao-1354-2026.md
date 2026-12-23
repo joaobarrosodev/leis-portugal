@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Emprego e Formação Profissional, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada Rosa Maria Vaz Rosa, para exercer, em regime de substituição, o cargo de Diretora da Unidade de Emprego e Formação Profissional.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada [nome], para exercer, em regime de substituição, o cargo de Diretora da Unidade de Emprego e Formação Profissional.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -117,58 +119,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Perfil Profissional:
-
-Licenciada em Informática de Gestão, com mais de 25 anos de experiência no Instituto do Emprego e Formação Profissional (IEFP), nos domínios dos sistemas de informação, gestão de projetos e governação aplicacional. Ao longo da sua carreira, tem assegurado a coordenação técnica e funcional de sistemas complexos, conduzindo iniciativas de modernização tecnológica e promovendo o alinhamento das soluções com os objetivos estratégicos da organização. Combina sólida experiência técnica com competências de liderança e articulação institucional.
-
-Experiência Profissional:
-
-Coordenadora do Núcleo de Gestão de Projetos e Sistemas de Informação | mai. 2016 - presente IEFP - Instituto do Emprego e Formação Profissional, I. P., Lisboa:
-
-Coordenação da evolução dos sistemas de informação e condução de iniciativas de modernização tecnológica.
-
-Gestão de equipas técnicas e articulação entre unidades orgânicas e entidades externas.
-
-Acompanhamento contratual de soluções de tecnologias de informação.
-
-Apoio técnico à definição e implementação de orientações estratégicas na área das tecnologias de informação.
-
-Técnica Superior | mar. 2014-abr. 2016 IEFP - Instituto do Emprego e Formação Profissional, I. P., Lisboa:
-
-Participação na gestão de projetos de sistemas de informação e acompanhamento técnico e funcional das soluções implementadas.
-
-Coordenação operacional de aplicações, assegurando a sua manutenção e evolução.
-
-Coordenadora do Núcleo de Gestão de Projetos e Sistemas de Informação | nov. 2012-fev. 2014 IEFP - Instituto do Emprego e Formação Profissional, I. P., Lisboa:
-
-Coordenação de atividades de desenvolvimento e manutenção de aplicações.
-
-Acompanhamento técnico e funcional do ciclo de vida das soluções aplicacionais.
-
-Coordenadora do Núcleo de Aplicações | set. 2005-out. 2012 IEFP - Instituto do Emprego e Formação Profissional, I. P., Lisboa:
-
-Responsável pela gestão do portefólio de aplicações, assegurando a sua manutenção, fiabilidade e evolução.
-
-Supervisão técnica do desenvolvimento e manutenção aplicacional.
-
-Técnica Superior | dez. 1998-out. 2005 IEFP - Instituto do Emprego e Formação Profissional, I. P., Lisboa:
-
-Implementação de infraestruturas tecnológicas e suporte a sistemas de informação.
-
-Administração e otimização de bases de dados Oracle e suporte a plataformas aplicacionais.
-
-Formação Académica e Desenvolvimento Profissional:
-
-Licenciatura em Informática de Gestão Universidade Moderna | 1997.
-
-FORGEP - Programa de Formação em Gestão Pública INA - Instituto Nacional de Administração | 2013-2014.
-
-Formação complementar nas áreas de liderança e gestão de equipas, IT Service Management (ITIL), metodologias ágeis, análise de dados (Power BI), cibersegurança e proteção de dados.
-
-Competências-Chave:
-
-Domínios Técnicos: Sistemas de Informação, Governação Aplicacional, Gestão de Projetos, Bases de Dados, Business Intelligence, Segurança da Informação. Liderança e Gestão: Coordenação de Equipas, Planeamento e Organização, Articulação Institucional, Gestão de Projetos e Acompanhamento Contratual.
-
-Línguas: Português (nativo), Inglês (B1).
+[…]
 
 320066415

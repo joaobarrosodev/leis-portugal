@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1047912:por
 title: Deliberação n.º 473/2014
 short_title: null
-summary: Autoriza a mobilidade interna consolidada da técnica de diagnóstico e terapêutica de radiologia Cristina Vilar Tavares
+summary: Autoriza a mobilidade interna consolidada da técnica de diagnóstico e terapêutica de radiologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 473/2014
 
-Por deliberação de 3 de fevereiro de 2014 do conselho diretivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a mobilidade interna consolidada da técnica de diagnóstico e terapêutica de radiologia Cristina Vilar Tavares, do mapa de pessoal do Agrupamento de Centros de Saúde do Cávado III - Barcelos/Esposende, para o mapa de pessoal do Agrupamento de Centros de Saúde Entre Douro Vouga I - Feira/Arouca, nos termos do disposto no artigo 64.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com nova redação da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, com efeitos ao dia seguinte da deliberação de autorização
+Por deliberação de 3 de fevereiro de 2014 do conselho diretivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a mobilidade interna consolidada da técnica de diagnóstico e terapêutica de radiologia [nome], do mapa de pessoal do Agrupamento de Centros de Saúde do Cávado III - Barcelos/Esposende, para o mapa de pessoal do Agrupamento de Centros de Saúde Entre Douro Vouga I - Feira/Arouca, nos termos do disposto no artigo 64.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com nova redação da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, com efeitos ao dia seguinte da deliberação de autorização
 
 17 de fevereiro de 2014. - O Vogal do Conselho Diretivo, Ponciano Manuel Castanheira de Oliveira.
 

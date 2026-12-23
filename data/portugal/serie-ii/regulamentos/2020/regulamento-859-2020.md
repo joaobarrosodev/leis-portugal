@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Custos:
 
 Não há custos a apontar.
 
-Este regulamento esteve em consulta pública por 30 dias e foi homologado por despacho da Presidente do ISEP, Prof.ª Doutora Maria João Viamonte, nos termos do previsto n.º 2 do artigo 25.º dos Estatutos do Instituto Superior de Engenharia do Porto.
+Este regulamento esteve em consulta pública por 30 dias e foi homologado por despacho da Presidente do ISEP, Prof.ª [nome], nos termos do previsto n.º 2 do artigo 25.º dos Estatutos do Instituto Superior de Engenharia do Porto.
 
 23 de setembro de 2020. - A Presidente do ISEP, Doutora Maria João Viamonte.
 
@@ -138,7 +140,7 @@ As estruturas, cargos e funções previstas no presente regulamento são válida
 
 2 - Os docentes do DEE agrupam-se nas Subáreas Científicas.
 
-3 - O procedimento de afetação dos docentes às Subáreas Científicas está definido em Regulamento próprio denominado "Subáreas Científicas do DEE".
+3 - O procedimento de afetação dos docentes às Subáreas Científicas está definido em Regulamento próprio denominado "Subáreas Científicas [nome]".
 
 ###### Artigo 4.º — Direitos, deveres e garantias
 
@@ -154,13 +156,13 @@ O DEE promove a igualdade de oportunidades entre os seus membros, estando os dir
 
 ###### Artigo 6.º — Subáreas científicas
 
-1 - As Subáreas Científicas do DEE correspondem a domínios do conhecimento abrangentes e consolidados, cujo conteúdo temático é reconhecível pela menção do respetivo nome.
+1 - [nome] correspondem a domínios do conhecimento abrangentes e consolidados, cujo conteúdo temático é reconhecível pela menção do respetivo nome.
 
-2 - O funcionamento das Subáreas Científicas do DEE encontra-se regulamentado em documento, intitulado "Subáreas Científicas do DEE", elaborado pelo Conselho de Departamento do DEE.
+2 - O funcionamento das Subáreas Científicas [nome] encontra-se regulamentado em documento, intitulado "Subáreas Científicas [nome]", elaborado pelo Conselho de Departamento do DEE.
 
-3 - Por cada Subárea Científica do DEE é eleito um Secretário, membro do Conselho do Departamento entre todos os docentes pertencentes à respetiva subárea por maioria simples.
+3 - Por cada Subárea Científica [nome] é eleito um Secretário, membro do Conselho do Departamento entre todos os docentes pertencentes à respetiva subárea por maioria simples.
 
-4 - Os Secretários das Subáreas Científicas do DEE têm as funções definidas no documento "Subáreas Científicas do DEE".
+4 - [nome] têm as funções definidas no documento "Subáreas Científicas [nome]".
 
 ###### Artigo 7.º — Direções de cursos
 
@@ -240,7 +242,7 @@ iv) Elaboração do plano de atividades do laboratório.
 
 ###### Artigo 10.º — Apoio técnico e administrativo
 
-1 - Ao DEE são atribuídos pelos órgãos de gestão do ISEP os recursos humanos e materiais para suportar as ações de ensino, investigação e relações externas.
+1 - [nome] são atribuídos pelos órgãos de gestão do ISEP os recursos humanos e materiais para suportar as ações de ensino, investigação e relações externas.
 
 2 - São Unidades de Apoio do DEE as unidades técnicas especializadas constituídas por recursos técnicos e humanos especializados sediados em laboratórios e oficinas.
 
@@ -314,9 +316,9 @@ d) Aprovar por maioria simples o seu regimento.
 
 ###### Artigo 14.º — Conselho Coordenador de Cursos
 
-1 - O Conselho Coordenador de Cursos do DEE (CCCDEE) tem as competências definidas nos Estatutos do ISEP.
+1 - O Conselho Coordenador de Cursos [nome] (CCCDEE) tem as competências definidas nos Estatutos do ISEP.
 
-2 - O Conselho Coordenador de Cursos do DEE é composto:
+2 - O Conselho Coordenador de Cursos [nome] é composto:
 
 a) Pelo Diretor do Departamento, que preside;
 

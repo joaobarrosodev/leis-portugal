@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3019316:por
 title: Declaração de Rectificação n.º 2789/2009
 short_title: null
-summary: Declaração de rectificação da Doutora Maria Beatriz Ferreira Leite Oliveira Pereira
+summary: Declaração de rectificação da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2789/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 57, de 23 de Março de 2009, a p. 10 990, a equiparação a bolseiro pelo período de 65 dias, com início em 4 de Março de 2009, da Doutora Maria Beatriz Ferreira Leite Oliveira Pereira, professora associada com agregação, rectifica-se que onde se lê «professora com agregação» deve ler-se «professora associada com agregação».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 57, de 23 de Março de 2009, a p. 10 990, a equiparação a bolseiro pelo período de 65 dias, com início em 4 de Março de 2009, da Doutora [nome], professora associada com agregação, rectifica-se que onde se lê «professora com agregação» deve ler-se «professora associada com agregação».
 
 11 de Setembro de 2009. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

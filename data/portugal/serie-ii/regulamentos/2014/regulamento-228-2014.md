@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Faz público, em cumprimento do disposto no artigo 56.º da [Lei n.º 75/2013](h
 
 Para constar e legais efeitos se torna público este Edital, que vai ser publicado no Diário da República e no site do Município de Ovar, www.cm-ovar.pt.
 
-E eu, Susana Cristina Teixeira Pinto, Diretora de Departamento Administrativo, Jurídico e Financeiro, o subscrevi.
+E eu, [nome], Diretora de Departamento Administrativo, Jurídico e Financeiro, o subscrevi.
 
 14 de maio de 2014. - O Presidente da Câmara Municipal de Ovar, Salvador Malheiro Ferreira da Silva.
 

@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 545/2004 (2.ª série)
 
-Edital n.º 545/2004 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão do conselho de deontologia do Porto de 6 de Dezembro de 2002 e confirmado por acórdão de 9 de Setembro de 2003 do conselho superior da Ordem dos Advogados Portugueses, foi aplicada ao Dr. António Alfredo Alencoão Brigído Graça Moura, que também usa e assina António Graça Moura, portador da cédula profissional n.º 4109-P, a pena de suspensão do exercício da advocacia pelo período de dois anos, cumulativamente com a sanção acessória de restituição da quantia de Euro 5000 à sócia da empresa sua constituinte, por violação do disposto nos artigos 76.º, n.º 3, 79.º, 83.º, alíneas d), g) e h), e 84.º, n.º 1, todos do Estatuto da Ordem dos Advogados.
+Edital n.º 545/2004 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão do conselho de deontologia do Porto de 6 de Dezembro de 2002 e confirmado por acórdão de 9 de Setembro de 2003 do conselho superior da Ordem dos Advogados Portugueses, foi aplicada ao Dr. [nome], que também usa e assina [nome], portador da cédula profissional n.º [número], a pena de suspensão do exercício da advocacia pelo período de dois anos, cumulativamente com a sanção acessória de restituição da quantia de Euro 5000 à sócia da empresa sua constituinte, por violação do disposto nos artigos 76.º, n.º 3, 79.º, 83.º, alíneas d), g) e h), e 84.º, n.º 1, todos do Estatuto da Ordem dos Advogados.
 
 O cumprimento da presente pena teve o seu início a 3 de Outubro de 2003, que foi o dia seguinte àquele em que o advogado arguido deve considerar-se notificado do aludido acórdão do conselho superior da Ordem dos Advogados.
 

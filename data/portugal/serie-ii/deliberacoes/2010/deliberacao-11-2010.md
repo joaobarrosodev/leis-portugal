@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 A Comissão de Acesso aos Documentos Administrativos (CADA) aprovou, na sua sessão de 2 de Dezembro de 2009, o Parecer n.º 362/2009, referente ao respectivo Regulamento Orgânico e ao seu mapa de pessoal, no qual reconheceu "o fundado interesse [...] em continuar a contar com o pessoal que aqui exerce funções, em mobilidade, durante o ano de 2010, se se verificar manifestação de vontade nesse sentido do mesmo".
 
-Os Senhores Drs. Sérgio Manuel Pratas e David Paulo Lira Caldeira, ambos assessores jurídicos da CADA, a Senhora Dr.ª Maria Amélia Dias Pinela Antunes, a Senhora D. Florinda Maria de Sam Bento Ribeiro e o Senhor José Zeferino Álvaro Almeida, todos escrivães-adjuntos, exercendo funções nesta Comissão, e o Senhor Joaquim Paulo Silvério Duarte Silva, agente principal da Polícia de Segurança Pública, desempenhando na CADA as funções de motorista, manifestaram o seu interesse na prorrogação, ao abrigo do artigo 1.º do [Decreto-Lei n.º 269/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2009-491222), de 30 de Setembro, da sua actual situação de mobilidade durante o ano de 2010.
+Os Senhores Drs. [nome], ambos assessores jurídicos da CADA, a Senhora Dr.ª [nome], a Senhora [nome] e o Senhor [nome], todos escrivães-adjuntos, exercendo funções nesta Comissão, e o Senhor [nome], agente principal da Polícia de Segurança Pública, desempenhando na CADA as funções de motorista, manifestaram o seu interesse na prorrogação, ao abrigo do artigo 1.º do [Decreto-Lei n.º 269/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2009-491222), de 30 de Setembro, da sua actual situação de mobilidade durante o ano de 2010.
 
 Face ao exposto, a CADA delibera que, durante o ano de 2010, os referidos trabalhadores continuem a exercer funções nesta Comissão, em regime de mobilidade.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ validation:
 
 # Portaria n.º 1288/2000 (2.ª série)
 
-Portaria n.º 1288/2000 (2.ª série). - Considerando que o Estado celebrou com a Rover Portugal - Veículos e Peças, Lda., os contratos públicos de aprovisionamento n.os 811882 (veículos ligeiros de passageiros todo o terreno, sem limite de cilindrada, até nove lugares e com peso bruto até 3500 kg) e 811904 (veículos ligeiros de mercadorias pick-up, sem limite de cilindrada, até nove lugares e com peso bruto até 3500 kg), ambos referentes à marca Land Rover e homologados pela [Portaria n.º 696/98](https://diariodarepublica.pt/dr/detalhe/portaria/696-1998-567696), de 25 de Julho;
+Portaria n.º 1288/2000 (2.ª série). - Considerando que o Estado celebrou com a Rover Portugal - Veículos e Peças, Lda., os contratos públicos de aprovisionamento n.os 811882 (veículos ligeiros de passageiros todo o terreno, sem limite de cilindrada, até nove lugares e com peso bruto até 3500 kg) e 811904 (veículos ligeiros de mercadorias pick-up, sem limite de cilindrada, até nove lugares e com peso bruto até 3500 kg), ambos referentes à marca Land [nome] e homologados pela [Portaria n.º 696/98](https://diariodarepublica.pt/dr/detalhe/portaria/696-1998-567696), de 25 de Julho;
 
-Considerando que a separação dos negócios Rover e Land Rover em Inglaterra teve como reflexos em Portugal que os produtos de cada uma das marcas passasse a ter diferentes distribuidores;
+Considerando que a separação dos negócios [nome] em Inglaterra teve como reflexos em Portugal que os produtos de cada uma das marcas passasse a ter diferentes distribuidores;
 
-Considerando que esta separação levou à constituição da sociedade por quotas Land Rover Portugal - Veículos e Peças, Lda., para distribuição dos produtos da marca Land Rover;
+Considerando que esta separação levou à constituição da sociedade por quotas Land Rover Portugal - Veículos e Peças, Lda., para distribuição dos produtos da marca Land [nome];
 
 Considerando que, nos termos do n.º 1 do artigo 68.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, a Rover Portugal - Veículos e Peças, Lda., solicitou à Direcção-Geral do Património autorização para ceder a sua posição contratual nos contratos supra-referidos a favor da Land Rover Portugal - Veículos e Peças, Lda., após terem sido cumpridos os formalismos previstos nas alíneas a) e b), ambas do n.º 2 do último preceito legal citado;
 

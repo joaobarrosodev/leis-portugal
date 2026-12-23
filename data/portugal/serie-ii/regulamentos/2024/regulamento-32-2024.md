@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836494819:por
 title: Regulamento n.º 32/2024
 short_title: null
-summary: Aprova o Regulamento Corso Carnavalesco da Freguesia de Reguengos de Monsaraz
+summary: Aprova o Regulamento [nome] da Freguesia de Reguengos de Monsaraz
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Regulamento n.º 32/2024
 
-"Corso Carnavalesco da Freguesia de Reguengos de Monsaraz"
+"[nome] da Freguesia de Reguengos de Monsaraz"
 
 Nota justificativa
 
@@ -121,7 +123,7 @@ A Freguesia de Reguengos de Monsaraz organizará anualmente, com o objetivo de p
 
 ###### Artigo 3.º — Participantes
 
-1 - O desfile "Corso Carnavalesco da Freguesia de Reguengos de Monsaraz" é dirigido a entidades legalmente constituídas, sem fins lucrativos, concretamente, às associações que tenham sede, ou desenvolvam a sua atividade na circunscrição territorial da freguesia.
+1 - O desfile "[nome] da Freguesia de Reguengos de Monsaraz" é dirigido a entidades legalmente constituídas, sem fins lucrativos, concretamente, às associações que tenham sede, ou desenvolvam a sua atividade na circunscrição territorial da freguesia.
 
 2 - Que tenham a sua situação fiscal e contributiva devidamente regularizada.
 

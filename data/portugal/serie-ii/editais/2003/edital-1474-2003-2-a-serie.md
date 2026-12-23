@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Edital n.º 1474/2003 (2.ª série)
 
-Edital n.º 1474/2003 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que relativamente ao júri do concurso de provas públicas para o provimento de duas vagas de professor-adjunto do Instituto Superior de Contabilidade e Administração na área de Auditoria - grupo de disciplinas de Auditoria, publicitado no edital n.º 1548/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 276, de 29 de Novembro de 2002, passa a ser constituído, na sequência da proposta do conselho científico do Instituto Superior de Contabilidade e Administração, por:
+Edital n.º 1474/2003 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que relativamente ao júri do concurso de provas públicas para o provimento de duas vagas de professor-adjunto do Instituto Superior de Contabilidade e Administração na área de Auditoria - grupo de disciplinas de Auditoria, publicitado no edital n.º 1548/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 276, de 29 de Novembro de 2002, passa a ser constituído, na sequência da proposta do conselho científico do Instituto Superior de Contabilidade e Administração, por:
 
-Presidente - Doutor Luís de Jesus Santos Soares, professor catedrático, presidente do Instituto Politécnico do Porto.
+Presidente - Doutor [nome], professor catedrático, presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-Carlos Alberto Baptista da Costa, professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Lisboa.
+[nome], professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Lisboa.
 
-Avelino Azevedo Antão, professor-adjunto do Instituto Superior de Contabilidade e Administração de Aveiro.
+[nome], professor-adjunto do Instituto Superior de Contabilidade e Administração de Aveiro.
 
-Helena Coelho Inácio, professora-adjunta do Instituto Superior de Contabilidade e Administração de Aveiro.
+[nome], professora-adjunta do Instituto Superior de Contabilidade e Administração de Aveiro.
 
 4 de Dezembro de 2003. - O Presidente, Luís J. S. Soares.

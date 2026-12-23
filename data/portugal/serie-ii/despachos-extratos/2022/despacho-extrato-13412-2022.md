@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:203592345:por
 title: Despacho (extrato) n.º 13412/2022
 short_title: null
-summary: 'Alteração das áreas de jurisdição: Bósnia Herzegovina, Afeganistão, Comores, Líbia, Bahamas, Nova Zelândia, Tokelau,
-  Niue, Ihas Cook, Ilhas Pitcairn e Tonga, Ilhas Turcas e Caicos e Costa do Marfim'
+summary: 'Alteração das áreas de jurisdição: [nome], Afeganistão, Comores, Líbia, Bahamas, Nova Zelândia, Tokelau, Niue, [nome],
+  Ilhas [nome], Ilhas [nome]'
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ O Regulamento Consular, aprovado pelo [Decreto-Lei n.º 51/2021](https://diariod
 
 Assim, nos termos do n.º 4 do artigo 3.º do Regulamento Consular, determina-se que:
 
-(i) O território da Bósnia Herzegovina, na área de jurisdição da Secção Consular da Embaixada de Portugal em Belgrado, seja integrado na área de jurisdição da Secção Consular da Embaixada de Portugal em Budapeste;
+(i) O território da [nome], na área de jurisdição da Secção Consular da Embaixada de Portugal em Belgrado, seja integrado na área de jurisdição da Secção Consular da Embaixada de Portugal em Budapeste;
 
 (ii) O território do Afeganistão, na área de jurisdição da Secção Consular da Embaixada de Portugal em Ancara, seja integrado na área de jurisdição da Secção Consular da Embaixada de Portugal em Islamabad;
 
@@ -161,9 +163,9 @@ Assim, nos termos do n.º 4 do artigo 3.º do Regulamento Consular, determina-se
 
 (vii) O Consulado Honorário de Portugal em Nassau, na área de jurisdição do Consulado Geral de Portugal em Nova Iorque, seja integrado na área de jurisdição da Secção Consular da Embaixada de Portugal em Washington;
 
-(viii) Os territórios da Nova Zelândia, Tokelau, Niue, Ihas Cook, Ilhas Pitcairn e Tonga, na área de jurisdição do Consulado Geral de Portugal em Sidney, sejam integrados na área de jurisdição da Secção Consular da Embaixada de Portugal em Camberra;
+(viii) Os territórios da Nova Zelândia, Tokelau, Niue, [nome], Ilhas [nome], na área de jurisdição do Consulado Geral de Portugal em Sidney, sejam integrados na área de jurisdição da Secção Consular da Embaixada de Portugal em Camberra;
 
-(ix) Os territórios das Ilhas Turcas e Caicos, na área de jurisdição da Secção Consular da Embaixada de Portugal na Cidade do México, sejam integrados na área de jurisdição do Consulado Geral de Portugal em Londres.
+(ix) Os territórios das Ilhas [nome], na área de jurisdição da Secção Consular da Embaixada de Portugal na Cidade do México, sejam integrados na área de jurisdição do Consulado Geral de Portugal em Londres.
 
 (x) O território da Costa do Marfim, na área de jurisdição da Secção Consular da Embaixada de Portugal em Dakar, seja integrado na área de jurisdição da Secção Consular da Embaixada de Portugal em Abidjan.
 
@@ -179,13 +181,13 @@ Consulado Geral de Portugal em Nova Iorque retira-se o território das Bahamas e
 
 Secção Consular da Embaixada de Portugal em Washington adita-se o território das Bahamas e em Postos dependentes: Consulado Honorário em Nassau - Ilhas Bahamas
 
-No ponto 21 - México, Secção Consular da Embaixada de Portugal na Cidade do México retira-se as Ilhas Turcas e Caicos.
+No ponto 21 - México, Secção Consular da Embaixada de Portugal na Cidade do México retira-se as Ilhas [nome].
 
-No ponto 48 - Hungria, Secção Consular da Embaixada de Portugal em Budapeste adita-se o território da Bósnia Herzegovina
+No ponto 48 - Hungria, Secção Consular da Embaixada de Portugal em Budapeste adita-se o território da [nome]
 
-No ponto 54 - Reino Unido, Consulado Geral de Portugal em Londres adita-se as Ilhas Turcas e Caicos
+No ponto 54 - Reino Unido, Consulado Geral de Portugal em Londres adita-se as Ilhas [nome]
 
-No ponto 58 - Sérvia, Secção Consular da Embaixada de Portugal em Belgrado retira-se o território da Bósnia Herzegovina.
+No ponto 58 - Sérvia, Secção Consular da Embaixada de Portugal em Belgrado retira-se o território da [nome].
 
 No ponto 61 - Turquia, Secção Consular da Embaixada de Portugal em Ancara retira-se o território do Afeganistão.
 
@@ -197,9 +199,9 @@ No ponto 74 - Tunísia, Secção Consular da Embaixada de Portugal em Tunes adit
 
 No ponto 75 - Austrália
 
-Consulado Geral de Portugal em Sidney retira-se o território da Nova Zelândia, Tonga, Tokelau, Niue, Ihas Cook e Ilhas Pitcairn e é eliminado o Consulado Honorário em Wellington.
+Consulado Geral de Portugal em Sidney retira-se o território da Nova Zelândia, Tonga, Tokelau, Niue, [nome] e é eliminado o Consulado Honorário em Wellington.
 
-Secção Consular da Embaixada de Portugal em Camberra adita-se o território da Nova Zelândia, Tonga, Tokelau, Niue, Ihas Cook e Ilhas Pitcairn e em Postos dependentes:
+Secção Consular da Embaixada de Portugal em Camberra adita-se o território da Nova Zelândia, Tonga, Tokelau, Niue, [nome] e em Postos dependentes:
 
 Consulado Honorário em Wellington - Distritos de Hawke's Bay, Nelson, Marlborough, Taranaki e Wellington.
 

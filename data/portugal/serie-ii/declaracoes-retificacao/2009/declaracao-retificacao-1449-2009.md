@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ Insolvente: RJA- Moldes, Lda.
 
 Por ter sido publicação com inexactidão o anúncio n.º 3656/2009, publicado no Diário da República, 2.ª série - n.º 89, de 8 de Maio de 2009, por despacho proferido em 28-05-2009, procede-se à correcção nos seguintes termos:
 
-Na morada da Insolvente: RJA - Moldes, NIF- 501983180, onde se lê: Rua dos Cravos, n.º 34, Comeira, 2430-072 Marinha Grande,
+Na morada da Insolvente: RJA - Moldes, NIF- 501983180, onde se lê: Rua [morada], Comeira, [morada] Marinha Grande,
 
 deve-se ler:
 
-Rua dos Cravos, n.º 36, Comeira, 2430-072 Marinha Grande.
+Rua [morada], Comeira, [morada] Marinha Grande.
 
-1 de Junho de 2009. - A Juíza de Direito, Carla Rafael. - O Oficial de Justiça, Cristina Isabel S. G. Pereira.
+1 de Junho de 2009. - A Juíza de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 301866405

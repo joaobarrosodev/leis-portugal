@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 628/2001 (2.ª série)
 
-Edital n.º 628/2001 (2.ª série). - O Doutor Licínio Chainho Pereira, professor catedrático da Escola de Ciências da Universidade do Minho e reitor da mesma Universidade, faz saber que, perante esta Reitoria, pelo prazo de 15 dias a contar do dia imediato ao da publicação do presente edital no Diário da República, está aberto concurso documental para recrutamento de um assistente estagiário (a que corresponde o vencimento do índice 100, escalão 1, a que se refere o anexo I ao [Decreto-Lei n.º 408/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1989-673395), de 18 de Novembro), para o Departamento de Gestão e Administração Pública da Escola de Economia e Gestão, nos termos do artigo 13.º do Estatuto da Carreira Docente Universitária, anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais legislação vigente.
+Edital n.º 628/2001 (2.ª série). - O Doutor [nome], professor catedrático da Escola de Ciências da Universidade do Minho e reitor da mesma Universidade, faz saber que, perante esta Reitoria, pelo prazo de 15 dias a contar do dia imediato ao da publicação do presente edital no Diário da República, está aberto concurso documental para recrutamento de um assistente estagiário (a que corresponde o vencimento do índice 100, escalão 1, a que se refere o anexo I ao [Decreto-Lei n.º 408/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1989-673395), de 18 de Novembro), para o Departamento de Gestão e Administração Pública da Escola de Economia e Gestão, nos termos do artigo 13.º do Estatuto da Carreira Docente Universitária, anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais legislação vigente.
 
 Ao referido concurso são admitidos candidatos com licenciatura em Gestão ou áreas afins para leccionar na área de Métodos Quantitativos que tenham obtido informação final mínima de Bom (14 valores).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 430/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 4286/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/4286-2009-3184721), inserido no Diário da República 2.ª Série, n.º 23, de 3 de Fevereiro de 2009, página 4987, relativo a Ilídio Tomás Lopes, Equiparado a Professor Adjunto da ESGTS, deste Instituto, rectifica-se:
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 4286/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/4286-2009-3184721), inserido no Diário da República 2.ª Série, n.º 23, de 3 de Fevereiro de 2009, página 4987, relativo a [nome], Equiparado a Professor Adjunto da ESGTS, deste Instituto, rectifica-se:
 
 Onde se lê:
 

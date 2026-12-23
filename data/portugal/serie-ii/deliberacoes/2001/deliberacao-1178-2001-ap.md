@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1178/2001 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Pombal, em sequência da proposta do director clínico, tomada em reunião de 1 de Maio de 2001:
 
-Isabel Páscoa Rocha, José Luís Fernandes Martins Luzio e Fernando José Marques de Matos, assistentes de medicina interna, e Ana Maria Joaquim Inácio, Lígia Maria Rato Fonseca e Cristina Maria Moutinho Carvalho, assistentes de cirurgia geral, todos pertencentes ao quadro de pessoal deste Hospital - nomeados chefes de equipa de urgência, com efeitos a 1 de Maio de 2001, com direito ao acréscimo salarial previsto no n.º 3 do artigo 45.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], assistentes de medicina interna, e [nome], [nome], assistentes de cirurgia geral, todos pertencentes ao quadro de pessoal deste Hospital - nomeados chefes de equipa de urgência, com efeitos a 1 de Maio de 2001, com direito ao acréscimo salarial previsto no n.º 3 do artigo 45.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Maio de 2001. - O Administrador-Delegado, José António Albino Gonçalves e Silva.

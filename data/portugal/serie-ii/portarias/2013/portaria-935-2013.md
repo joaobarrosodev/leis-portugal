@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1031616:por
 title: Portaria n.º 935/2013
 short_title: null
-summary: Fixa a zona especial de proteção do Antigo Convento dos Eremitas de São Paulo da Serra de Ossa ou de Jesus Cristo
-  (Paulistas), incluindo a cerca, na Calçada do Combro, Lisboa, freguesia da Misericórdia, concelho e distrito de Lisboa
+summary: Fixa a zona especial de proteção do Antigo Convento dos Eremitas de São Paulo da Serra de Ossa ou de [nome] (Paulistas),
+  incluindo a cerca, na Calçada do Combro, Lisboa, freguesia da Misericórdia, concelho e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 935/2013
 
-O Antigo Convento dos Eremitas de São Paulo da Serra de Ossa ou de Jesus Cristo (Paulistas), incluindo a cerca, encontra-se classificado como monumento nacional (MN), conforme [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), publicado no Diário da República, 1.ª série, n.º 101, de 25 de maio.
+O Antigo Convento dos Eremitas de São Paulo da Serra de Ossa ou de [nome] (Paulistas), incluindo a cerca, encontra-se classificado como monumento nacional (MN), conforme [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), publicado no Diário da República, 1.ª série, n.º 101, de 25 de maio.
 
 O Convento dos Paulistas foi fundado em 1647, embora as obras se tenham prolongado até aos primeiros anos do século XVIII. Trata-se de uma austera construção tardo-maneirista, da qual se conservam elementos arquitetónicos e decorativos de grande qualidade estética e artística.
 
@@ -122,7 +124,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 43.º d
 
 ###### Artigo único — Zona especial de proteção
 
-É fixada a zona especial de proteção (ZEP) do Antigo Convento dos Eremitas de São Paulo da Serra de Ossa ou de Jesus Cristo (Paulistas), incluindo a cerca, na Calçada do Combro, Lisboa, freguesia da Misericórdia, concelho e distrito de Lisboa, classificado como monumento nacional (MN) pelo [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), publicado no Diário da República, 1.ª série, n.º 101, de 25 de maio, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É fixada a zona especial de proteção (ZEP) do Antigo Convento dos Eremitas de São Paulo da Serra de Ossa ou de [nome] (Paulistas), incluindo a cerca, na Calçada do Combro, Lisboa, freguesia da Misericórdia, concelho e distrito de Lisboa, classificado como monumento nacional (MN) pelo [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), publicado no Diário da República, 1.ª série, n.º 101, de 25 de maio, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 13 de dezembro de 2013. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 524/2022
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 5412/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5412-2022-183000885), referente à celebração de contrato de trabalho em funções públicas, por tempo indeterminado e em regime de tenure, com o Doutor Paulo Jorge dos Santos Sousa, na categoria de professor associado com agregação, no Diário da República, 2.ª série, n.º 87, de 5 de maio de 2022, a p. 49, retifica-se que onde se lê «Área Disciplinar de Organizações de Saúde» deve ler-se «Área Disciplinar de Políticas e Administração de Saúde».
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 5412/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5412-2022-183000885), referente à celebração de contrato de trabalho em funções públicas, por tempo indeterminado e em regime de tenure, com o Doutor [nome], na categoria de professor associado com agregação, no Diário da República, 2.ª série, n.º 87, de 5 de maio de 2022, a p. 49, retifica-se que onde se lê «Área Disciplinar de Organizações de Saúde» deve ler-se «Área Disciplinar de Políticas e Administração de Saúde».
 
 17 de maio de 2022. - A Diretora, Prof.ª Doutora Sónia Dias.
 

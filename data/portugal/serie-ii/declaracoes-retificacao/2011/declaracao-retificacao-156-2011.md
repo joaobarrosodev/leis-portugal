@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 156/2011
 
 Por se ter verificado um lapso no teor do aviso (extracto) n.º 16103/2010, publicado no Diário da República, 2.ª série, n.º 156, de 12 de Agosto de 2010, a p. 43473, procede-se à respectiva rectificação nos seguintes termos:
 
-Assim, onde se lê «José Júlio Corado Gomes Maduro - Técnico de Informática do grau 2, nível 1 - Escalão 1 - índice 500» deve ler-se «José Júlio Corado Gomes Maduro - técnico de informática do grau 2, nível 1 - escalão 2 - índice 500».
+Assim, onde se lê «[nome] - Técnico de Informática do grau 2, nível 1 - Escalão 1 - índice 500» deve ler-se «[nome] - técnico de informática do grau 2, nível 1 - escalão 2 - índice 500».
 
 13 de Janeiro de 2011. - O Vogal do Conselho Directivo, Joaquim Rafael Costa Oliveira Moura.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ e) Ter cumprido as leis da vacinação obrigatória.
 
 Classificação final - na escala de 0 a 20 de valores.
 
-13 - O júri terá a seguinte composição: Presidente - Susana Almeida (Presidente da Junta de Freguesia); 1.º vogal - António Soares (Secretário da Junta de Freguesia); 2.º Vogal - Ana Rodrigues, 1.º vogal suplente: Maria de Jesus (Assistente Técnica da Junta de Freguesia).
+13 - O júri terá a seguinte composição: Presidente - [nome] (Presidente da Junta de Freguesia); 1.º vogal - [nome] (Secretário da Junta de Freguesia); 2.º Vogal - [nome], 1.º vogal suplente: [nome] (Assistente Técnica da Junta de Freguesia).
 
 14 - As actas do júri serão facultadas a requerimento dos interessados.
 

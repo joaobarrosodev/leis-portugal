@@ -4,8 +4,8 @@ id: pt:dre:1764602:por
 title: Deliberação n.º 550/2011
 short_title: null
 summary: Deliberação do conselho directivo do Instituto do Emprego e Formação Profissional, I. P. - nomeação, em regime de
-  comissão de serviço, no cargo de director de centro do Centro de Formação Profissional de Águeda da Delegação Regional do
-  Centro, cargo de direcção intermédia de 1.º grau
+  comissão de serviço, no cargo de director de centro do Centro de Formação Profissional de [nome] Regional do Centro, cargo
+  de direcção intermédia de 1.º grau
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,33 +98,13 @@ validation:
 
 # Deliberação n.º 550/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela Lei n.º 64-a/2008, de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, José António da Costa Marques Gomes, no cargo de Director de Centro do Centro de Formação Profissional de Águeda da Delegação Regional do Centro, cargo de direcção intermédia de 1.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela Lei n.º 64-a/2008, de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, [nome], no cargo de Director de Centro do Centro de Formação Profissional de [nome] Regional do Centro, cargo de direcção intermédia de 1.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, a licenciada ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota curricular
 
-José António da Costa Marques Gomes, nascido a 29 de Janeiro de 1958.
-
-Licenciatura em Psicologia, pela Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
-
-No período compreendido entre Janeiro de 1984 e Março de 1988, exerceu funções de Consultor de Recursos Humanos como Profissional Liberal.
-
-No período compreendido entre Março de 1984 e Agosto de 1985, exerceu funções de Oficial Psicólogo no Centro de Estudos Psicotécnicos do Exército.
-
-No período compreendido entre Novembro 1985 e Março de 1988, foi Responsável de Departamento de Recursos Humanos na Associação Industrial de Águeda.
-
-No período compreendido entre Setembro de 1986 e Agosto de 1988, foi Professor do Ensino Secundário na Escola Adolfo Portela em Águeda.
-
-No período compreendido entre Março de 1988 e Março de 1996, exerceu o cargo de Director de Centro do Centro de Emprego de Águeda.
-
-No período entre Março de 1996 e Setembro de 2002, exerceu funções de Técnico Superior do IEFP, IP, no Centro de Emprego de Águeda.
-
-No período compreendido entre Setembro de 2002 e 28 de Dezembro de 2009, exerceu o cargo de Director de Centro do Centro de Formação Profissional de Águeda.
-
-No período compreendido entre 29 de Dezembro de 2009 e 26 de Fevereiro de 2010, exerceu em regime de substituição, o cargo de Director de Centro do Centro de Formação Profissional de Águeda.
-
-No período compreendido entre 27 de Fevereiro de 2010 e até à presente data, exerceu em regime de substituição, o cargo de Director de Centro do Centro de Formação Profissional de Águeda.
+[…]
 
 18 de Fevereiro de 2011. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

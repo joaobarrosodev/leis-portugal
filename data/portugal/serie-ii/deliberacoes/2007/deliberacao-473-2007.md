@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1347480:por
 title: Deliberação n.º 473/2007
 short_title: null
-summary: Cessação de funções da licenciada Maria de La Salete Santos dos Anjos
+summary: Cessação de funções da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Cessação de funções
 
-Por deliberação de 19 de Junho de 2006 do presidente do conselho de administração da Administração Regional de Saúde do Norte, a licenciada Maria de La Salete Santos dos Anjos cessou funções, a seu pedido, como coordenadora da Unidade de Gestão Administrativa do Centro de Saúde de Braga, com efeitos a 3 de Julho de 2006. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Por deliberação de 19 de Junho de 2006 do presidente do conselho de administração da Administração Regional de Saúde do Norte, a licenciada [nome] cessou funções, a seu pedido, como coordenadora da Unidade de Gestão Administrativa do Centro de Saúde de Braga, com efeitos a 3 de Julho de 2006. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 9 de Fevereiro de 2007. - O Coordenador, José Agostinho Dias de Castro e Freitas.

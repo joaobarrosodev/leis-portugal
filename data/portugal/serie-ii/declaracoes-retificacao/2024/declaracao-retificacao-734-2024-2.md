@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter sido publicado com inexatidão, retifica-se o Despacho n.º 7825/2024, publicado no Diário da República, 2.ª série, n.º 136, de 16 de julho de 2024. Onde se lê:
 
-"Doutora Maria de Fátima Simões Monsanto, Professora Coordenadora da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Lisboa."
+"Doutora [nome], Professora Coordenadora da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Lisboa."
 
 deve ler-se:
 
-"Maria de Fátima Simões Monsanto, professora coordenadora da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Lisboa."
+"[nome], professora coordenadora da Escola Superior de Tecnologia da Saúde do Instituto Politécnico de Lisboa."
 
 29 de agosto de 2024. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor Elmano da Fonseca Margato.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Deliberação n.º 275/2004 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Porto de 27 de Novembro de 2003, foi autorizada a renovação da ratificação por mais três meses, nos termos do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com o n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com as profissionais abaixo mencionadas:
 
-Joana Patrícia Martins Santos, técnica de análises clínicas - com efeitos a 18 de Outubro de 2003.
+[nome], técnica de análises clínicas - com efeitos a 18 de Outubro de 2003.
 
-Maria Conceição Santos Campos e Sara Isabel Santos Amorim Figueiredo, assistentes administrativas - com efeitos a 14 de Outubro de 2003.
+[nome], assistentes administrativas - com efeitos a 14 de Outubro de 2003.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

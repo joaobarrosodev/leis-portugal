@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 532/2004
 
-Deliberação n.º 532/2004. - A empresa Novartis Consummer Health - Produtos Farmacêuticos e Nutrição, Lda., é titular das autorizações de introdução no mercado (AIM) dos medicamentos Orofarb, cápsula mole, 1 mg+1 mg, consubstanciada na autorização com os registos n.os 8785709 e 3408283, e solução para pulverização bucal, 2 mg/ml+1,5 mg/ml, consubstanciada na autorização com o registo n.º 8785816, concedidas em 3 de Julho de 1991.
+Deliberação n.º 532/2004. - A empresa [nome] - Produtos Farmacêuticos e Nutrição, Lda., é titular das autorizações de introdução no mercado (AIM) dos medicamentos Orofarb, cápsula mole, 1 mg+1 mg, consubstanciada na autorização com os registos n.os 8785709 e 3408283, e solução para pulverização bucal, 2 mg/ml+1,5 mg/ml, consubstanciada na autorização com o registo n.º 8785816, concedidas em 3 de Julho de 1991.
 
 No âmbito da avaliação do pedido de alteração tipo II dos medicamentos supracitados, o INFARMED concluiu que não existe evidência de eficácia nas indicações aprovadas, pelo que o medicamento apresenta uma relação benefício-risco desfavorável.
 

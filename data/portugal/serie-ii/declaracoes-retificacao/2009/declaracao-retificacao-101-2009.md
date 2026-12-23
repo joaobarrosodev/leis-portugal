@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2373241:por
 title: Declaração de Rectificação n.º 101/2009
 short_title: null
-summary: Rectificação da renovação do contrato de Rosa Celeste de Oliveira Rodrigues Gomes
+summary: Rectificação da renovação do contrato de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 101/2009
 
-Por ter saído com inexactidão a publicação no Diário da República, 2.ª série, n.º 178, de 14 de Setembro de 2007, o aviso (extracto) n.º 17 519/2007, da renovação do contrato de Rosa Celeste de Oliveira Rodrigues Gomes, rectifica-se que onde se lê "...válido por um ano..." deve ler-se "...válido por dois anos...".
+Por ter saído com inexactidão a publicação no Diário da República, 2.ª série, n.º 178, de 14 de Setembro de 2007, o aviso (extracto) n.º 17 519/2007, da renovação do contrato de [nome], rectifica-se que onde se lê "...válido por um ano..." deve ler-se "...válido por dois anos...".
 
 12 de Dezembro de 2008. - A Presidente do Conselho Directivo, Maria Filomena Mendes Gaspar.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2142498:por
 title: Portaria n.º 122/2010
 short_title: null
-summary: Concessão da medalha de serviços distintos, grau prata, ao coronel Jorge Manuel Berardo Candeias
+summary: Concessão da medalha de serviços distintos, grau prata, ao coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 122/2010
 
-Louvo o coronel TOCC 045186-L, Jorge Manuel Berardo Candeias, pelo elevado grau de profissionalismo, grande dedicação e relevantes conhecimentos evidenciados no desempenho do cargo de chefe do Gabinete de Planeamento e Programação (GPP) no Instituto de Estudos Superiores Militares (IESM), entre 29 de Setembro de 2008 e 6 de Novembro de 2009.
+Louvo o coronel TOCC [número], [nome], pelo elevado grau de profissionalismo, grande dedicação e relevantes conhecimentos evidenciados no desempenho do cargo de chefe do Gabinete de Planeamento e Programação (GPP) no Instituto de Estudos Superiores Militares (IESM), entre 29 de Setembro de 2008 e 6 de Novembro de 2009.
 
-Oficial dotado de uma sólida formação humana, militar e técnica, o coronel Berardo Candeias demonstrou, em todas as circunstâncias, uma invulgar competência, grande capacidade de trabalho e elevado bom senso e ponderação na execução das inúmeras e complexas tarefas inerentes ao desempenho do seu cargo.
+Oficial dotado de uma sólida formação humana, militar e técnica, o coronel [nome] demonstrou, em todas as circunstâncias, uma invulgar competência, grande capacidade de trabalho e elevado bom senso e ponderação na execução das inúmeras e complexas tarefas inerentes ao desempenho do seu cargo.
 
-Do vasto leque de actividades que o coronel Berardo Candeias teve sob sua responsabilidade directa, ressalta a preocupação em assegurar, de forma atempada e eficiente, a preparação e o processamento do enorme fluxo de correspondência, designadamente a respeitante ao MDN, EMGFA, ramos e GNR, além das inúmeras entidades externas nos assuntos relacionados com o desenvolvimento das actividades académicas. Entre estas, salientam-se, pela sua importância, o planeamento cuidadoso e atempado do ano lectivo, a eficiência das respostas administrativas às diferentes solicitações de conferencistas, coordenadores de área de ensino e directores de curso, a apresentação oportuna e detalhada de calendários de trabalho, a meticulosa e eficiente preparação de processos de curso, o elevado cuidado que colocou na preparação de directivas preparatórias de visitas, cerimónias e seminários, além da preparação de despachos de nomeações e comunicações de serviço.
+Do vasto leque de actividades que o coronel [nome] teve sob sua responsabilidade directa, ressalta a preocupação em assegurar, de forma atempada e eficiente, a preparação e o processamento do enorme fluxo de correspondência, designadamente a respeitante ao MDN, EMGFA, ramos e GNR, além das inúmeras entidades externas nos assuntos relacionados com o desenvolvimento das actividades académicas. Entre estas, salientam-se, pela sua importância, o planeamento cuidadoso e atempado do ano lectivo, a eficiência das respostas administrativas às diferentes solicitações de conferencistas, coordenadores de área de ensino e directores de curso, a apresentação oportuna e detalhada de calendários de trabalho, a meticulosa e eficiente preparação de processos de curso, o elevado cuidado que colocou na preparação de directivas preparatórias de visitas, cerimónias e seminários, além da preparação de despachos de nomeações e comunicações de serviço.
 
-Toda esta imensa actividade desenvolvida espelha o espírito esclarecido, responsável e colaborativo do coronel Candeias no seio do IESM, tornando-o um elemento fundamental para o processo de tomada de decisão da direcção, concorrendo, inquestionavelmente, para o cumprimento da missão deste Instituto.
+Toda esta imensa actividade desenvolvida espelha o espírito esclarecido, responsável e colaborativo do coronel [nome] no seio do IESM, tornando-o um elemento fundamental para o processo de tomada de decisão da direcção, concorrendo, inquestionavelmente, para o cumprimento da missão deste Instituto.
 
-Dotado de um temperamento muito cordial, o coronel Berardo Candeias soube ainda harmonizar de forma exemplar os diferentes pontos de vista, próprios de culturas organizacionais distintas, num período de intenso labor, relacionado com a afirmação do IESM como instituto universitário, em particular a adequação dos planos de estudos ao paradigma de Bolonha.
+Dotado de um temperamento muito cordial, o coronel [nome] soube ainda harmonizar de forma exemplar os diferentes pontos de vista, próprios de culturas organizacionais distintas, num período de intenso labor, relacionado com a afirmação do IESM como instituto universitário, em particular a adequação dos planos de estudos ao paradigma de Bolonha.
 
-Pela qualidade e relevância do seu desempenho e ainda por se ter constituído como uma sólida referência para os seus subordinados, pares e superiores hierárquicos, é o coronel Berardo Candeias merecedor de publicamente ser apontado como um oficial brilhante, que muito tem contribuído para o lustre, honra e prestígio do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional, pelo que os serviços por si prestados devem ser considerados como extraordinários, relevantes e distintos.
+Pela qualidade e relevância do seu desempenho e ainda por se ter constituído como uma sólida referência para os seus subordinados, pares e superiores hierárquicos, é o coronel [nome] merecedor de publicamente ser apontado como um oficial brilhante, que muito tem contribuído para o lustre, honra e prestígio do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional, pelo que os serviços por si prestados devem ser considerados como extraordinários, relevantes e distintos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao coronel Jorge Manuel Berardo Candeias.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea b) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao coronel [nome].
 
 26 de Janeiro de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

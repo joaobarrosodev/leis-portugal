@@ -4,7 +4,7 @@ id: pt:dre:215371719:por
 title: Portaria n.º 319/2023
 short_title: null
 summary: Autoriza a reprogramação dos encargos plurianuais e autoriza a abertura de procedimento contratual para os projetos
-  «Upgrade Parking Apron for AEW Mission» (3AF08001) e «Widen Taxiway for AEW at Beja Airbase» (3AF08008)
+  «[nome] for AEW Mission» (3AF08001) e «[nome] for AEW at Beja Airbase» (3AF08008)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ validation:
 
 Considerando que a Base Aérea n.º 11 (BA11), em Beja, foi requerida para a realização de operações militares no âmbito das missões da OTAN, nomeadamente para a operação de quatro aeronaves do tipo AEW (Airborne Early Warning);
 
-Considerando que a Direção-Geral de Recursos da Defesa Nacional (DGRDN) é a entidade responsável pela promoção em território nacional dos projetos aprovados pela Aliança e nessa qualidade desenvolveu o projeto de engenharia que dará corpo à empreitada de «Restabelecimento das condições de segurança e operacionalidade do Cais do Depósito POL NATO de Ponta Delgada-Fase 2», com execução de contrato plurianual;
+Considerando que a Direção-Geral de Recursos da Defesa Nacional (DGRDN) é a entidade responsável pela promoção em território nacional dos projetos aprovados pela Aliança e nessa qualidade desenvolveu o projeto de engenharia que dará corpo à empreitada de «Restabelecimento das condições de segurança e operacionalidade do Cais do Depósito [nome] 2», com execução de contrato plurianual;
 
-Considerando que a [Resolução do Conselho de Ministros (RCM) n.º 125/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/125-2021-170794625), publicada no Diário da República, 1.ª série, n.º 173, de 6 de setembro de 2021, autorizou a realização da despesa para a execução dos projetos «Upgrade Parking Apron for AEW Mission» (3AF08001), até ao montante máximo de 1 604 538,00 (euro), repartindo-se os encargos com os valores de 500 000,00 (euro), 930 000,00 (euro) e 174 538,00 (euro), pelos anos de 2021, 2022 e 2023, respetivamente, e «Widen Taxiway for AEW at Beja Airbase» (3AF08008), até ao montante máximo de 628 844,00 (euro), repartindo-se os encargos com os valores de 200 000,00 (euro), 400 000,00 (euro) e 28 844,00 (euro), pelos anos de 2021, 2022 e 2023, respetivamente;
+Considerando que a [Resolução do Conselho de Ministros (RCM) n.º 125/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/125-2021-170794625), publicada no Diário da República, 1.ª série, n.º 173, de 6 de setembro de 2021, autorizou a realização da despesa para a execução dos projetos «[nome] for AEW Mission» (3AF08001), até ao montante máximo de 1 604 538,00 (euro), repartindo-se os encargos com os valores de 500 000,00 (euro), 930 000,00 (euro) e 174 538,00 (euro), pelos anos de 2021, 2022 e 2023, respetivamente, e «[nome] for AEW at Beja Airbase» (3AF08008), até ao montante máximo de 628 844,00 (euro), repartindo-se os encargos com os valores de 200 000,00 (euro), 400 000,00 (euro) e 28 844,00 (euro), pelos anos de 2021, 2022 e 2023, respetivamente;
 
 Considerando que, para dar corpo a tal decisão, a DGRDN coordenou o desenvolvimento dos projetos das especialidades de engenharia para o alargamento do taxiway e construção de uma nova placa de estacionamento, tendo estes sido desenvolvidos pela Força Aérea;
 
@@ -137,15 +139,15 @@ truturas até ao montante previsto na alínea c) do n.º 1 do artigo 17.º do [D
 
 Assim, nos termos e ao abrigo dos n.os 9 e 10 do artigo 45.º do [Decreto-Lei n.º 10/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2023-207177836), de 8 de fevereiro e dos artigos 36.º e 38.º do Código dos Contratos Públicos, manda o Governo, pelo Secretário de Estado da Defesa Nacional, o seguinte:
 
-1 - Autorizar a reprogramação dos encargos plurianuais previamente autorizados pela [Resolução do Conselho de Ministros n.º 125/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/125-2021-170794625), de 6 de setembro, para a execução dos projetos da NATO aí identificados como «Upgrade Parking Apron for AEW Mission» (3AF08001) e «Widen Taxiway for AEW at Beja Airbase» (3AF08008), de acordo com a seguinte repartição anual:
+1 - Autorizar a reprogramação dos encargos plurianuais previamente autorizados pela [Resolução do Conselho de Ministros n.º 125/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/125-2021-170794625), de 6 de setembro, para a execução dos projetos da NATO aí identificados como «[nome] for AEW Mission» (3AF08001) e «[nome] for AEW at Beja Airbase» (3AF08008), de acordo com a seguinte repartição anual:
 
-a) «Upgrade Parking Apron for AEW Mission» (3AF08001), até ao montante máximo de 1 604 538,00 (euro):
+a) «[nome] for AEW Mission» (3AF08001), até ao montante máximo de 1 604 538,00 (euro):
 
 i) Em 2023, 558 000,00 (euro);
 
 ii) Em 2024, 1 046 538,00 (euro);
 
-b) «Widen Taxiway for AEW at Beja Airbase» (3AF08008), até ao montante máximo de 628 844,00 (euro):
+b) «[nome] for AEW at Beja Airbase» (3AF08008), até ao montante máximo de 628 844,00 (euro):
 
 i) Em 2023, 200 000,00 (euro);
 
@@ -153,7 +155,7 @@ ii) Em 2024, 428 844,00 (euro).
 
 2 - Os encargos orçamentais fixados para cada ano económico, nos termos do número anterior, são acrescidos dos saldos não executados nos anos anteriores.
 
-3 - Autorizar a abertura do procedimento por concurso público sem publicação de anúncio no Jornal Oficial da União Europeia, para a formação do contrato de empreitada de «Upgrade Parking Apron and Widen Taxiways for AEW Mission at Beja Airbase - NATO Projects 3AF08001-0 and 3AF08008-M» nos termos dos artigos 19.º, alínea b), e 130.º e seguintes do CCP, e a realização da respetiva despesa até ao valor máximo de 2 212 000,00 (euro) (dois milhões e duzentos e doze mil euros), com execução plurianual, conforme o n.º 1.
+3 - Autorizar a abertura do procedimento por concurso público sem publicação de anúncio no Jornal Oficial da União Europeia, para a formação do contrato de empreitada de «[nome] and [nome] for AEW Mission at Beja Airbase - NATO Projects 3AF08001-0 and 3AF08008-M» nos termos dos artigos 19.º, alínea b), e 130.º e seguintes do CCP, e a realização da respetiva despesa até ao valor máximo de 2 212 000,00 (euro) (dois milhões e duzentos e doze mil euros), com execução plurianual, conforme o n.º 1.
 
 4 - Nos termos do disposto no n.º 1 do artigo 109.º do CCP e nos artigos 44.º e 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, subdelego no diretor-geral de Recursos da Defesa Nacional, Vasco Manuel Dias Costa Hilário, a competência para:
 

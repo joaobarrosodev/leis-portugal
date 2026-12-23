@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1380/2000 - AP. - Por deliberação de 25 de Julho de 2000 do conselho de administração do Hospital Distrital de Lagos:
 
-Nuno Miguel Amado Pacheco, operador de sistemas de 2.ª classe - nomeado, definitivamente, operador de sistemas de 1.ª classe do quadro de pessoal deste Hospital, escalão 1, índice 125, ficando exonerado da categoria anterior à data da aceitação donovo lugar. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], operador de sistemas de 2.ª classe - nomeado, definitivamente, operador de sistemas de 1.ª classe do quadro de pessoal deste Hospital, escalão 1, índice 125, ficando exonerado da categoria anterior à data da aceitação donovo lugar. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 25 de Julho de 2000. - O Administrador-Delegado, Vítor Carvalho Mota.

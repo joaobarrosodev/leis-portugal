@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,15 +172,15 @@ Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, presidente do Institut
 
 Vogais:
 
-Prof. Doutor António Campos Pires Caiado, professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Prof. [nome], professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Prof. Doutor Fernando Manuel Pereira Oliveira Carvalho, professor auxiliar da Faculdade de Economia da Universidade de Coimbra.
+Prof. [nome], professor auxiliar da Faculdade de Economia da Universidade de Coimbra.
 
-Dr.ª Maria do Rosário Mendes Godinho Passos Baeta Neves, professora-coordenadora da Escola Superior de Gestão de Tomar.
+Dr.ª [nome], professora-coordenadora da Escola Superior de Gestão de Tomar.
 
-Mestra Anabela Maria Bello da Silveira Baptista de Figueiredo Marcos, professora-adjunta do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Coimbra.
+[nome], professora-adjunta do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Coimbra.
 
-10 - O presidente será substituído nos seus impedimentos pelo vogal Prof. Doutor António Campos Pires Caiado, professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+10 - O presidente será substituído nos seus impedimentos pelo vogal Prof. [nome], professor associado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 11 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

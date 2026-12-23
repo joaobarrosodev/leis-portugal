@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,46 +90,46 @@ validation:
 
 Deliberação n.º 1528/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 9 de Março de 2005, foi ratificada a renovação dos contratos de trabalho a termo certo, celebrados ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com os seguintes auxiliares de acção médica, com efeitos às datas indicadas:
 
-Francisco Manuel Dias Costa Sousa - 5 de Fevereiro de 2005.
+[nome] - 5 de Fevereiro de 2005.
 
-Ricardo Jorge Silva Soeiro - 5 de Fevereiro de 2005.
+[nome] - 5 de Fevereiro de 2005.
 
-Sandra Maria Silva Ribeiro Quaresma - 24 de Fevereiro de 2005.
+[nome] - 24 de Fevereiro de 2005.
 
-Rosa de Jesus Nunes Baeta - 12 de Janeiro de 2005.
+[nome] - 12 de Janeiro de 2005.
 
-Soraia Cristina Viegas Fernandes - 18 de Janeiro de 2005.
+[nome] - 18 de Janeiro de 2005.
 
-Madalena Pereira Marques - 18 de Janeiro de 2005.
+[nome] - 18 de Janeiro de 2005.
 
-Maria Páscoa Fatuda Mota - 1 de Dezembro de 2004.
+[nome] - 1 de Dezembro de 2004.
 
-Maria de Lurdes Dedeiras Lapa - 1 de Dezembro de 2004.
+[nome] - 1 de Dezembro de 2004.
 
-Vanda Estela Carvalho Monteiro Stark - 1 de Dezembro de 2004.
+[nome] - 1 de Dezembro de 2004.
 
-Luzia Darlene Sebastião Melo - 3 de Dezembro de 2004.
+[nome] - 3 de Dezembro de 2004.
 
-Sandra Palma Pires Gomes - 6 de Dezembro de 2004.
+[nome] - 6 de Dezembro de 2004.
 
-Ana Soraia Casinha Nóbrega - 8 de Dezembro de 2004.
+[nome] - 8 de Dezembro de 2004.
 
-Bruno Miguel Correia Lopes - 10 de Dezembro de 2004.
+[nome] - 10 de Dezembro de 2004.
 
-Miguel Augusto Valadas Martins - 13 de Dezembro de 2004.
+[nome] - 13 de Dezembro de 2004.
 
-Zélia Maria Dias Moreira Ferreira - 14 de Dezembro de 2004.
+[nome] - 14 de Dezembro de 2004.
 
-Mariana Teresa Teles Geadas - 27 de Dezembro de 2004.
+[nome] - 27 de Dezembro de 2004.
 
-Carla Susana Fernandes Dias - 27 de Dezembro de 2004.
+[nome] - 27 de Dezembro de 2004.
 
-Ana Rita Santos Cabecinha - 27 de Dezembro de 2004.
+[nome] - 27 de Dezembro de 2004.
 
-Paulo César Gonçalves Quartin - 9 de Novembro de 2004.
+[nome] - 9 de Novembro de 2004.
 
-Ana Patrícia Bernardo Cunha - 23 de Novembro de 2004.
+[nome] - 23 de Novembro de 2004.
 
-Sofia Margarida Cavaco da Cunha Maciel - 23 de Novembro de 2004.
+[nome] - 23 de Novembro de 2004.
 
 1 de Abril de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

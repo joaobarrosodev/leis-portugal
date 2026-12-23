@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1380-1915-285522
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1380-1915-285522
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/04300/02210221.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d91642494ea8fab43891a53a5a0cb2e88b290bb2d8ccb1cfab711a953c68d9eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:52Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1380
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04300/02210221.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04300/02210221.pdf)
+
+Tornando-se necessário darem entrada nos cofres dos consulados as somas que foi preciso levantar para despesas urgentes motivadas pela guerra, a fim de serem . devidamente escrituradas nas contas públicas e continuar a prover ao indispensável auxílio c à repatriação de portugueses desamparados no estrangeiro: hei por bem, em vista das disposições da lei n.º 275 de 8 de Agosto de 1914 e nos termos do artigo 35.º da lei de 9 de Setombro de 1908, sob proposta dos Ministros dos Negócios estrangeiros e das Colónias, e tendo ouvido o Conselho de Ministros, decretar que seja aberto no Ministério das Finanças, a favor dos Ministérios dos Negócios Estrangeiros e das Colónias, um crédito extraordinário de 40.000$ para o indicado fim, sendo 20.000$ a adicionar ao artigo 24.º do capítulo 5.º do orçamento da despesa ordinária do Ministério dos Negócios Estrangeiros para o ano de 1914-1915 e os restantes 20.000$ a inscrever no artigo 10.º do capítulo 5.º do orçamento da despesa extraordinária do Ministério das Colónias para o mesmo ano económico, sob rubrica «auxílios c repatriações a conceder a portugueses naturais das colónias».
+
+Os Ministros de todas as Repartições assim o tenham ontendido e façam executar. Dado nos Paços do Govêrno da República, e publicado cm 5 de Março de 1915. — Munuel de Arriaga — Joaquim Pereira Pimenta de Castro — Pedro Gomes Teixeira — Quilherme Alves Moreira — Herculano Jorge Galhardo — José Joaquim Xavier de Brito — José Jerónimo Rodrigues Monteiro — José Nunes da Ponte— Teófilo José da Trindade — Manuel |. Goulurt de Medeiros. o

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2178471:por
 title: Portaria n.º 545/2012
 short_title: null
-summary: Concede a medalha naval de Vasco da Gama ao comandante António Luciano Estácio dos Reis
+summary: Concede a medalha naval de Vasco da Gama ao comandante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 545/2012
 
-O comandante António Luciano Estácio dos Reis entrou para a Marinha em 1943, cumprindo uma brilhante carreira de 36 anos no serviço ativo, espelhada em variadíssimos louvores e condecorações. Passou à reserva em 1979, com o posto de capitão-de-mar-e-guerra, depois de ter cumprido uma derradeira comissão de serviço como adido naval junto da embaixada de Portugal em Paris. Esta sua passagem pela capital francesa, com os contactos diplomáticos inerentes ao cargo que desempenhava, despertou-o para a dificuldade persistente em afirmar a História de Portugal além-fronteiras, nomeadamente aquilo que dizia respeito à Expansão Portuguesa dos séculos xv e xvi e aos desenvolvimentos científicos e técnicos a ela ligados.
+O comandante [nome] entrou para a Marinha em 1943, cumprindo uma brilhante carreira de 36 anos no serviço ativo, espelhada em variadíssimos louvores e condecorações. Passou à reserva em 1979, com o posto de capitão-de-mar-e-guerra, depois de ter cumprido uma derradeira comissão de serviço como adido naval junto da embaixada de Portugal em Paris. Esta sua passagem pela capital francesa, com os contactos diplomáticos inerentes ao cargo que desempenhava, despertou-o para a dificuldade persistente em afirmar a História de Portugal além-fronteiras, nomeadamente aquilo que dizia respeito à Expansão Portuguesa dos séculos xv e xvi e aos desenvolvimentos científicos e técnicos a ela ligados.
 
 A passagem à reserva não significou, por isso, o fim da sua atividade na Marinha, dando-lhe agora uma componente cultural, que sempre fora uma paixão sua. Em 1980 foi colocado no Museu de Marinha e deu início a uma campanha para encontrar e reunir instrumentos náuticos antigos de origem portuguesa. Intrigava-o sobretudo que o astrolábio náutico - uma ferramenta indispensável das navegações quinhentistas - não tivesse deixado os vestígios próprios de uma tão vasta utilização. Pouco depois da sua iniciativa, começaram a aparecer astrolábios por toda a parte, alguns deles oferecidos e entregues ao Museu de Marinha ou a outras instituições museológicas e académicas. Hoje estão recenseadas várias dezenas de astrolábios.
 
@@ -90,9 +92,9 @@ Mas a ação de Estácio dos Reis não se restringiu à busca de astrolábios ou
 
 Em 1991 passou à situação de Reforma, por ter atingido o limite de idade, mas continuou, com afanosa dedicação, o seu trabalho de estudo e investigação histórica. Devemos à sua perseverante atenção e notável perspicácia a descoberta do único instrumento náutico dotado de um nónio construído segundo as regras definidas no século xvi pelo matemático português Pedro Nunes. Os seus trabalhos escritos e publicados contam-se por várias centenas, entre livros e artigos, muitos dos quais na Revista da Armada. E hoje, com 89 anos de idade, prossegue a sua atividade como investigador incansável, de que é exemplo a colaboração decorrente na Comissão Científica constituída pela Academia das Ciências de Lisboa e Fundação Calouste Gulbenkian, para a publicação das Obras Completas de Pedro Nunes.
 
-É pois imperativo e de toda a justiça enaltecer e dar público testemunho das qualidades evidenciadas pelo capitão de mar-e-guerra António Luciano Estácio dos Reis, por considerar que os serviços prestados à Marinha, e à cultura naval ao longo de quase setenta anos e, especialmente, pela atividade cultural, de estudo e de investigação histórica produzida e publicada, de que resulta elevado prestígio para a Marinha Portuguesa e para a secular atividade marítima nacional.
+É pois imperativo e de toda a justiça enaltecer e dar público testemunho das qualidades evidenciadas pelo capitão de mar-e-guerra [nome], por considerar que os serviços prestados à Marinha, e à cultura naval ao longo de quase setenta anos e, especialmente, pela atividade cultural, de estudo e de investigação histórica produzida e publicada, de que resulta elevado prestígio para a Marinha Portuguesa e para a secular atividade marítima nacional.
 
-Assim, manda o Chefe do Estado-Maior da Armada, nos termos do artigo 3.º do Decreto-Lei n.º 49 052, de 11 de junho de 1969, conceder a medalha naval de Vasco da Gama ao comandante António Luciano Estácio dos Reis.
+Assim, manda o Chefe do Estado-Maior da Armada, nos termos do artigo 3.º do Decreto-Lei n.º 49 052, de 11 de junho de 1969, conceder a medalha naval de Vasco da Gama ao comandante [nome].
 
 2 de agosto de 2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

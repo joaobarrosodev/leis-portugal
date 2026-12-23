@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,12 +106,12 @@ Alferes:
 
 Oficial TPAA RC:
 
-ASPOF TPAA 130558-B, Anabela Morais de Matos - BA 4.
+ASPOF TPAA [número], [nome] - BA 4.
 
 Conta a antiguidade e os efeitos administrativos desde 9 de Junho de 2002.
 
-Fica colocado na respectiva lista de antiguidade imediatamente à direira do ALF TPAA 130494-B, Patrícia Raquel Botelho de Sousa Brito.
+Fica colocado na respectiva lista de antiguidade imediatamente à direira do ALF TPAA [número], [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-20 de Setembro de 2002. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+20 de Setembro de 2002. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

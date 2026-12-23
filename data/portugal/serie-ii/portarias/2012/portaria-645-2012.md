@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2594535:por
 title: Portaria n.º 645/2012
 short_title: null
-summary: Classifica como sítio de interesse público os Fornos Romanos da Herdade do Pinheiro, em Pinheiro, freguesia de Santa
-  Maria do Castelo, concelho de Alcácer do Sal, distrito de Setúbal, e procede à fixação da respetiva zona especial de proteção
+summary: Classifica como sítio de interesse público os Fornos [nome], em Pinheiro, freguesia de Santa Maria do Castelo, concelho
+  de Alcácer do Sal, distrito de Setúbal, e procede à fixação da respetiva zona especial de proteção
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ validation:
 
 # Portaria n.º 645/2012
 
-Os Fornos Romanos da Herdade do Pinheiro correspondem a um complexo fabril de cinco fornos e compreendem a área de dispersão dos vestígios arqueológicos que com eles se relacionam. Este centro de fabrico funcionou entre os séculos i e v, produzindo ânforas, telha, tijolo e cerâmicas comuns.
+[nome] correspondem a um complexo fabril de cinco fornos e compreendem a área de dispersão dos vestígios arqueológicos que com eles se relacionam. Este centro de fabrico funcionou entre os séculos i e v, produzindo ânforas, telha, tijolo e cerâmicas comuns.
 
 Dois deles são contíguos, muito bem construídos com adobes e tijolos cerâmicos e apresentando uma fachada de pedra. A maior parte dos arcos ainda se conserva, bem como alguns vestígios da grelha, constituindo, até à data, os fornos romanos melhor preservados de Portugal.
 
 As escavações arqueológicas do sítio iniciaram-se nos anos 70 do século xx, quando foram identificados dois fornos, tendo posteriormente, entre 1991 e 1993, sido realizadas novas escavações que permitiram a identificação das restantes estruturas.
 
-A classificação dos Fornos Romanos da Herdade do Pinheiro reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o interesse do bem como testemunho notável de vivências, o valor técnico e material do bem, a importância do bem do ponto de vista da investigação histórica.
+A classificação dos Fornos [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o interesse do bem como testemunho notável de vivências, o valor técnico e material do bem, a importância do bem do ponto de vista da investigação histórica.
 
 A zona especial de proteção (ZEP) tem em consideração o espaço onde os fornos se inserem, rodeados de arrozais, zonas alagadiças e montados de sobreiro, e a sua fixação visa a salvaguarda dos fornos e da área de paisagem que o circunda, de modo a proporcionar uma leitura adequada dos mesmos.
 
@@ -117,7 +119,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-1 - São classificados como sítio de interesse público os Fornos Romanos da Herdade do Pinheiro, em Pinheiro, freguesia de Santa Maria do Castelo, concelho de Alcácer do Sal, distrito de Setúbal, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+1 - São classificados como sítio de interesse público os Fornos [nome], em Pinheiro, freguesia de Santa Maria do Castelo, concelho de Alcácer do Sal, distrito de Setúbal, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 2 - Nos termos da alínea c) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, apenas podem ser autorizados trabalhos ou intervenções que visem o estudo, conservação ou valorização do sítio referido no número anterior.
 

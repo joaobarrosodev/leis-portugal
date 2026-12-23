@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1250/2005
 
-Deliberação n.º 1250/2005. - Devidamente homologada por deliberação de 16 de Agosto de 2005 do conselho de administração da Unidade Local de Saúde de Matosinhos, S. A., publica-se, para os devidos efeitos, a classificação final do internato complementar de anestesia (época de Julho) da médica Elvira Pimenta Machado, com a classificação de 18,9 valores. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1250/2005. - Devidamente homologada por deliberação de 16 de Agosto de 2005 do conselho de administração da Unidade Local de Saúde de Matosinhos, S. A., publica-se, para os devidos efeitos, a classificação final do internato complementar de anestesia (época de Julho) da médica [nome], com a classificação de 18,9 valores. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Agosto de 2005. - O Presidente do Conselho de Administração, Nuno Morujão.

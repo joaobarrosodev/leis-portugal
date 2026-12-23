@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 264/2002 - AP. - Por deliberação de 20 de Dezembro de 2001 do conselho de administração do Hospital Doutor José Maria Grande:
 
-Jorge Miguel Mourato Ferreira, enfermeiro - autorizado o pedido de rescisão do contrato de trabalho a termo certo, ao abrigo do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 14 de Janeiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro - autorizado o pedido de rescisão do contrato de trabalho a termo certo, ao abrigo do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 14 de Janeiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Dezembro de 2001. - O Administrador-Delegado, José Hermano Bravo Cosinha.

@@ -39,6 +39,7 @@ from pathlib import Path
 from aplicar import Registo
 from cegas import _texto_alterador
 from consolidar import PILOTO, _markdown
+from llm import MODELO
 from llm import _alteradores as _alteradores_da_selecao
 from llm_completo import _alteradores, _aprovados
 import texto as texto_mod
@@ -254,14 +255,14 @@ def _validar(resposta: dict, n: int) -> list[str]:
     return problemas
 
 
-def importar(ficheiros: list[Path]) -> None:
+def importar(ficheiros: list[Path], modelo: str = MODELO) -> None:
     selecao = _carregar("selecao-escala.jsonl")
     CORRIDO.mkdir(parents=True, exist_ok=True)
     contagem: dict[str, int] = {}
     for f in ficheiros:
         for resposta in json.loads(f.read_text(encoding="utf-8")):
             i = resposta["id"]
-            resposta |= {"modelo": resposta.get("modelo") or "claude-opus-5-5", "pedido": "corrido"}
+            resposta |= {"modelo": resposta.get("modelo") or modelo, "pedido": "corrido"}
             resposta.setdefault("substituicoes", [])
             resposta.setdefault("insercoes", [])
             mudancas = resposta["substituicoes"] + resposta["insercoes"]
@@ -407,6 +408,7 @@ def main() -> int:
     p.add_argument("--por-ficheiro", type=int, default=3)
     i = sub.add_parser("importar")
     i.add_argument("ficheiros", type=Path, nargs="+")
+    i.add_argument("--modelo", default=MODELO, help="O modelo das respostas que não o trazem escrito (as antigas são do claude-opus-5-5).")
     sub.add_parser("juntar")
     args = parser.parse_args()
     if args.comando == "amostra":
@@ -416,7 +418,7 @@ def main() -> int:
     elif args.comando == "pedidos":
         pedidos(args.ids.read_text(encoding="utf-8").split(), args.por_ficheiro, args.pasta)
     elif args.comando == "importar":
-        importar(args.ficheiros)
+        importar(args.ficheiros, args.modelo)
     else:
         juntar()
     return 0

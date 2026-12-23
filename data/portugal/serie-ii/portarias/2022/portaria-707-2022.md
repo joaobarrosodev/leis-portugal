@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202013626:por
 title: Portaria n.º 707/2022
 short_title: null
-summary: Nomeação do Tenente-Coronel João Ricardo de Sousa Barbosa e Dias Costa para cargo no Joint Force Command Naples,
-  em Itália
+summary: Nomeação do Tenente-Coronel [nome] para cargo no Joint Force Command Naples, em Itália
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, o seguinte:
 
-1 - Nomear o 30646292 TCOR ART João Ricardo de Sousa Barbosa e Dias Costa para o cargo OJS OSE 0020 - Staff Officer (Land), no Joint Force Command Naples (JFCNP), em Nápoles, Itália, em substituição do 00387391 TCOR CAV Lourenço Manuel Simões Azevedo, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] TCOR ART [nome] para o cargo OJS OSE 0020 - Staff Officer (Land), no Joint Force Command Naples (JFCNP), em Nápoles, Itália, em substituição do [número] TCOR CAV [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

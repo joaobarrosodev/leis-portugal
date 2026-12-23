@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Desafectar do domínio público militar o prédio militar n.º 37/Setúbal, denominado "Bateria de Albarquel", situado na freguesia de Nossa Senhora da Anunciada, município de Setúbal, com a área de 26 142 m2, inscrito na matriz da referida freguesia sob o artigo 5 da secção H, e descrito na 1.ª Conservatória do Registo Predial de Setúbal sob o n.º 1221/930329, confrontando a norte com estrada para a praia de Albarquel, a sul com o rio Sado, a nascente com o parque de campismo de Setúbal e a poente com estrada para a praia de Albarquel e com o Forte de Albarquel.
+1 - Desafectar do domínio público militar o prédio militar n.º 37/Setúbal, denominado "Bateria de Albarquel", situado na freguesia de Nossa Senhora da Anunciada, município de Setúbal, com a área de 26 142 m2, inscrito na matriz da referida freguesia sob o artigo [número] da secção H, e descrito na 1.ª Conservatória do Registo Predial de Setúbal sob o n.º 1221/930329, confrontando a norte com estrada para a praia de Albarquel, a sul com o rio Sado, a nascente com o parque de campismo de Setúbal e a poente com estrada para a praia de Albarquel e com o Forte de Albarquel.
 
 2 - Esta desafectação do domínio público militar tem em vista a futura alienação do imóvel, considerado excedentário, mantendo-se afecto ao Ministério da Defesa Nacional, enquanto não for alienado.
 

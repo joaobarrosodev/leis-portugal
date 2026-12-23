@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:871917094:por
 title: Deliberação n.º 893/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Luís Miguel Espirito Santo Pestana Leão no cargo de diretor da Unidade de
-  Fiscalização da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de diretor da Unidade de Fiscalização da Comissão de Coordenação
+  e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Luís Miguel Espírito Santo Pestana Leão, no cargo de Diretor da Unidade de Fiscalização.
+1 - Nomear em regime de substituição [nome], no cargo de Diretor da Unidade de Fiscalização.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,34 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Luís Miguel Espírito Santo Pestana Leão, natural de S. Pedro, Funchal, 1967;
-
-2 - Habilitações literárias:
-
-Licenciado em Engenharia do Ambiente pela Universidade de Aveiro em 1992;
-
-Pós-graduação em gestão e políticas ambientais pela Universidade de Aveiro, Secção Autónoma - Ciências Sociais, Jurídicas e Políticas, em 2003;
-
-Curso do Programa de Formação em Gestão Pública (FORGEP), em 2006;
-
-3 - Experiência profissional:
-
-Técnico superior de 2.ª classe de 1993 a 1999 e de 1.ª classe desde 1999 da Direção Regional do Ambiente e do Ordenamento do Território - Centro;
-
-Chefe de Divisão da Divisão de Licenciamento, de 2001 a 2007, da Comissão de Coordenação e Desenvolvimento Regional do Centro;
-
-Diretor de Serviços de Fiscalização, de 2007 a 2023, da Comissão de Coordenação e Desenvolvimento Regional do Centro;
-
-Exerceu funções no âmbito do licenciamento industrial, pedreiras, operações de gestão de resíduos, redes de gás natural, apreciação de reclamações ambientais e fiscalização;
-
-Participação em vários grupos de trabalho nomeadamente, na Subcomissão Técnica de Normalização da Acústica CT28/SC4; nos contratos de adaptação ambiental de vários setores industriais; da Comunidade Europeia, no âmbito da Diretiva IPPC (setor das Fundições e Forjas); na Rede Nacional IMPEL (Rede Europeia para a Implementação e Aplicação da Legislação Ambiental Vigente); na Comissão de Acompanhamento sobre Poluição no Rio Tejo; da Zona terrestre de proteção a Barrinha de Mira; Reabilitação do passivo ambiental do Vale das Maias;
-
-Participação como orador e moderador em várias conferências no âmbito da Rede Nacional IMPEL;
-
-Vários trabalhos técnicos publicados no âmbito do ruído ambiente e parâmetros ambientais;
-
-Membro da Ordem dos Engenheiros.
+[…]
 
 317753398

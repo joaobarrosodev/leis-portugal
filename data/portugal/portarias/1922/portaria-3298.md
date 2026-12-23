@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3298-1922-165777
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3298-1922-165777
+  content_url: https://files.diariodarepublica.pt/1s/1922/08/16700/08540854.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:54:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04e9b31455d9a52f77862c5ebf4cb8aeeec1a9212dfe5e45702f5c7863e04d26
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:54:05Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3298
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/08/16700/08540854.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/08/16700/08540854.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que, nos termos do § único do artigo 53.º do regulamento para o aproveitamento das águas
+
+Are teto o ear
+
+WH5PRENSA NACIONAL DE LISE É minero-medicinais, aprovado por decreto de 5 de Julho de 1894, e em conformidade com o parecer do Conselho Superior de Minas e Serviços Greológicos (Secção de guas), seja aprovado o aumento de preçário para aplicações terapêuticas e higiénicas da nascente de águas mínero-medicinais Termas de S. Pedro do Sul, requevida pela Câmara Municipal de S. Pedro do Sul, que é concessionária conforme a tabela junta:
+
+Tabela de preços
+
+Banho de imersão sulfuroso :
+
+1.º classe, 1.º categoria . 480 1.º classe, 2.º categoria .-. 860 2.º classe, 1.º categoria . . . 850 2.º classe, 2.º categoria . . . ...... 240 3.º classe, 1.º categoria . . . ... cv. 835 8.º classe, 2.º categoria . . . +... 980 Duche de jacto: .
+
+1.º classe . . re BIO 2º classe 1... cc cc cv. 850 Circular... .cccclccc cc. BO Lombar. ...c.cccccccc o. BIO Lombar e dojacto . . 2... .... +. 1800 Submarino. . . cc... cc. 0... 1800 Bancho de imersão e duche de jacto:
+
+1.º classe . cc cc + 1820 2.ºclusse . ..ccccccccc o. 880 Irrigação vaginal. . . ...cclccccc. STO Banho de imersão e irrigação vaginal . .... 1520 Irrigação nasal. +. cc .ccccc.c cc... 820 Inalação: <
+
+1l.ºclasse . ...cccccc. cc. 20 2.ºclasse . ...ccccc. cc. 95 Pulverização (duche faríngeo). . .... o. 820 Agua minero-medicinal, cada 10 litros. . +. .. 310 Taxa de admissão (só na 1.º classe). . . .. . 1550
+
+Os sócios da Sociedade de Propaganda de Portugal têm o desconto de 10 por cento.
+
+Paços do Govêrno da República, 17 de Agosto de 1922. — 0 Ministro do Trabalho, Vasco Borges.

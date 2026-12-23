@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:873179983:por
 title: Deliberação n.º 962/2024
 short_title: null
-summary: Nomeia, em regime de substituição, Maria Alice Lopes de Figueiredo Paulo no cargo de chefe da Divisão Sub-Regional
-  de Viseu.
+summary: Nomeia, em regime de substituição, [nome] no cargo de chefe da Divisão Sub-Regional de Viseu.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +114,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Maria Alice Lopes de Figueiredo Paulo, no cargo de Chefe da Divisão Sub-Regional de Viseu.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão Sub-Regional de Viseu.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,42 +126,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Maria Alice Lopes de Figueiredo Paulo;
-
-Data de nascimento: 27 de dezembro de 1965.
-
-2 - Habilitações literárias:
-
-Mestrado em Administração e Gestão Pública (2.º Ciclo), pela Universidade de Aveiro - Departamento de Ciências Sociais, Políticas e do Território;
-
-Licenciatura em Engenharia Civil, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
-
-Pós-graduação em Direito do Ordenamento, do Urbanismo e do Ambiente, pelo CEDOUA, na Faculdade de Direito da Universidade de Coimbra.
-
-Outras Formações Relevantes:
-
-Curso de Alta Direção em Administração Pública (CADAP), pelo Instituto Nacional de Administração (INA);
-
-3 - Experiência profissional:
-
-Desde 1.04.2012 é Chefe da divisão sub-regional de Viseu da Comissão de Coordenação e Desenvolvimento Regional do Centro (CCDRC, I. P.);
-
-No triénio 2019-2022 foi delegada-adjunta da Delegação Distrital de Viseu da Ordem dos Engenheiros;
-
-De 6.12.2006 a 30.3.2012 foi Técnica Superior da Divisão sub-regional de Viseu - CCDRC;
-
-De 28.7.1992 a 5.12.2006 foi Técnica Superior do Gabinete de Apoio Técnico de VISEU (CCRC/GAT);
-
-Entre 25.9.1989 e 31.8.1991 exerceu funções docentes na Escola Secundária de Emídio Navarro, em Viseu.
-
-Outras aptidões e competências:
-
-Membro de júri, na qualidade de presidente para provimento de titular de cargo de direção intermédia de 2.º grau;
-
-Membro de júri na qualidade de vogal efetivo para acesso geral na carreira técnica superior;
-
-Orientadora de estágios no âmbito do PEPAC - Programa de Estágios Profissionais na Administração Central.
+[…]
 
 317765442

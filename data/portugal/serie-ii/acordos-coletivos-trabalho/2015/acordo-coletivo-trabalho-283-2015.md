@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -387,7 +389,7 @@ Pela Associação Sindical:
 
 Pelo Sindicato Nacional das Polícias Municipais, de acordo com o Boletim do Trabalho e Emprego (BTE), 1.ª série, n.º 15, 22/04/2006, pág.1336 a 1345, com a última alteração referenciada no BTE, 1.ª série, n.º 13, 08/04/2013, pág. 173 a pág. 174:
 
-Pedro Rogério Rodrigues Maldonado, na qualidade de mandatário Paulino José Teixeira de Freitas, na qualidade de mandatário
+[nome], na qualidade de mandatário [nome], na qualidade de mandatário
 
 Depositado em 24 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 329/2015, a fls. 78 do livro n.º 1.
 

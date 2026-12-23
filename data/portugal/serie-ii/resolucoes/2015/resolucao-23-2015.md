@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo, conjugado com o artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e com o disposto no artigo 29.º n.º 1 alínea a) dos Estatutos do Instituto Politécnico do Porto, homologados pelo Despacho normativo n.º 5/2009, de 26 de janeiro, publicado no Diário da República, 2.ª série, n.º 22, de 2 de fevereiro, o Conselho de Gestão, em reunião de 29 de dezembro de 2014, através da Resolução IPP/CGEST-07/2014, deliberou o seguinte no âmbito da gestão financeira:
 
-1 - Que relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que estes procedimentos exigem sempre duas assinaturas dos membros que integram o Conselho de Gestão à data da realização do ato, sendo uma obrigatoriamente da Presidente, Maria do Rosário Gamboa Lopes de Carvalho, ou do Administrador, Paulo Sérgio Ribeiro Nogueira Ferraz. Só em caso de impedimento ou ausência dos Conselheiros anteriormente mencionados poderão as duas assinaturas serem dos outros Conselheiros.
+1 - Que relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que estes procedimentos exigem sempre duas assinaturas dos membros que integram o Conselho de Gestão à data da realização do ato, sendo uma obrigatoriamente da Presidente, [nome], ou do Administrador, [nome]. Só em caso de impedimento ou ausência dos Conselheiros anteriormente mencionados poderão as duas assinaturas serem dos outros Conselheiros.
 
 2 - Sem prejuízo do disposto na alínea anterior, a abertura de contas bancárias carece de deliberação específica do Conselho de Gestão.
 
@@ -96,7 +98,7 @@ Nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo, 
 
 a) Pela Tesouraria dos Serviços da Presidência, no que se refere ao carregamento de dados no sistema;
 
-b) Pela Chefe de Divisão dos Serviços de Contabilidade e Tesouraria, Teresa Paula Ferreira Teixeira, ou, na sua ausência, pelo Técnico Superior Carlos Miguel Gomes Cardoso Duarte, na ausência deste, pelo Administrador do Instituto, Paulo Sérgio Ribeiro Nogueira Ferraz, no que se refere à validação dos pagamentos previamente inseridos no sistema pela Tesouraria.
+b) Pela Chefe de Divisão dos Serviços de Contabilidade e Tesouraria, [nome], ou, na sua ausência, pelo Técnico Superior [nome], na ausência deste, pelo Administrador do Instituto, [nome], no que se refere à validação dos pagamentos previamente inseridos no sistema pela Tesouraria.
 
 4 - Que os pagamentos por transferência bancária no sistema homebanking relativos à Escola Superior de Música e Artes do Espetáculo, são efetuados, após autorização da respetiva ordem de pagamento pelo órgão legal e competente da Escola, pelos Serviços da Presidência nos mesmos termos que os constantes na alínea anterior, considerando a escassez de recursos humanos na Escola e necessidade de segregação de funções.
 

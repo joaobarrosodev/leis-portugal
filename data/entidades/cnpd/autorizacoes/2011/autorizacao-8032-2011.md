@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:35091
 title: Autorização da CNPD n.º 8032/2011
 short_title: null
-summary: Flavio Beleza Laranjeira — Gestão de processo clínico e prescrição medicamentosa electrónica
+summary: '[nome] — Gestão de processo clínico e prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Flavio Beleza Laranjeira'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -78,7 +78,7 @@ validation:
 Proc. n.º 10662/2011
 AUTORIZAÇÃO Nº 8032/ 2011
 I. Pedido de autorização
-Flávio Beleza Laranjeira, médico, notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+[nome], médico, notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita electrónica;
 c) Gestão de consultas;

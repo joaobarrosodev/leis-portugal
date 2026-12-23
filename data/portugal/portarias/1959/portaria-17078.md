@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17078-1959-586432
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17078-1959-586432
+  content_url: https://files.diariodarepublica.pt/1s/1959/03/06400/02850286.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:57:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 460b45869f7a72ffc2802f539bb4045d9796fbe1298976eb1d6dce2f2e55217e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:57:34Z'
+  checked_at: '2026-12-23T14:49:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17078
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/06400/02850286.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/06400/02850286.pdf)
+
+De harmonia com o disposto no artigo 2.º do Decreto n.º 41 798, de 8 de Agosto de 1958:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Interior, aprovar e publicar as seguintes alterações ao plano de uniformes da Polícia de Segurança Pública:
+
+1) Dólmanes
+
+Os primeiros e segundos dólmanes dos guardas, segundos e primeiros-subchefes serão do modelo idêntico aos descritos para comissários-chefes, comissários, chefes de esquadra e subchefes-ajudantes (figs. 26,27 e 28), devendo as platinas ser do mesmo tecido.
+
+O dólman n.º 2 tem um vivo branco prateado ao longo de todo o perímetro das platinas para os chefes de esquadra, comissários e comissários-chefes.
+
+2) Camisas a) Camisa branca, do modelo constante das figs. 101 e 102, que só será usada com o uniforme n.º 1 ou quando superiormente for determinado com o uniforme n.º 2;
+
+b) Camisa de trabalho, de cor cinzenta, do tecido já aprovado, conforme os modelos das figs. 99 e 100, que será usada com o uniforme n.º 2 e restantes serviços.
+
+3) Capote
+
+Para todos os agentes policiais do modelo das figs. 68 e 70, com as alterações introduzidas pela presente portaria, conforme consta das figs. 68-A e 68-B, publicadas em anexo. .
+
+Em. cada lado, na altura da cinta e na direcção do quadril, uma presilha de 0,04 m de largura e 0,07 m de comprimento. Para comissários-chefes, comissários, chefes de esquadra e subchefes-ajudantes as presilhas serão substituídas por colchetes.
+
+A frente aperta com quatro botões grandes, levando mais dois botões sob a banda esquerda e um sob a gola direita, de modo que, quando a gola esteja fechada, se vejam seis Lotões no mesmo alinhamento (fig. 68-B).
+
+A gola, à retaguarda, tem na parte interior 0,08 m de altura e na parte exterior 0,07 m de largura, tendo à frente a largura sensivelmente igual à das bandas, como indica a fig. 68-A. o
+
+O cinto de pano só poderá ser usado pelos graduados e guardas quando superiormente for determinado; normalmente é usado o cinto de cabedal.
+
+4) Gabardina
+
+A gabardina constante da fig. 79, descrita para ser usada, farultativamente, pelos comissários-chefes, comissários, chefes de esquadra e subchefes-ajudantes, pode também ser usada em idênticas condições pelos subchefes.
+
+5) Cintos de fazenda
+
+A fivela a empregar nos cintos de fazenda será de metal cromado, sem ser revestida de tecido.
+
+6) Fato azul
+
+O tecido a empregar no fato azul (uniforme n.º 1) será igual para graduados e guardas.
+
+Ministério do Interior, 21 de Março de 1959. — O Ministro do Interior, Arnaldo Schulz.
+
+FIg. 68-A
+
+Fig. Sse-B
+
+Ministério do Interior, 21 de Março de 1959. — O Ministro do Interior, Arnaldo Schulz.

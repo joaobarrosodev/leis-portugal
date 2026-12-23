@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1673/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 2 de Agosto de 2001:
 
-Luísa Maria da Costa Monteiro, assistente administrativa especialista, da carreira de assistente administrativo, do quadro de pessoal da Escola Superior de Enfermagem Dr. Ângelo da Fonseca - nomeada definitivamente, precedendo concurso, na categoria de chefe de secção, área de coordenação e chefia, nos termos do n.º 8 do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para o quadro de pessoal da Direcção Regional do Centro, Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos à data de 16 de Agosto de 2001, ao abrigo da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, considerando-se exonerada do cargo anterior. (Isento de visto do Tribunal de Contas.)
+[nome], assistente administrativa especialista, da carreira de assistente administrativo, do quadro de pessoal da Escola Superior de Enfermagem Dr. [nome] - nomeada definitivamente, precedendo concurso, na categoria de chefe de secção, área de coordenação e chefia, nos termos do n.º 8 do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para o quadro de pessoal da Direcção Regional do Centro, Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos à data de 16 de Agosto de 2001, ao abrigo da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, considerando-se exonerada do cargo anterior. (Isento de visto do Tribunal de Contas.)
 
 21 de Agosto de 2001. - A Presidente, Maria da Luz Vaz Patto.

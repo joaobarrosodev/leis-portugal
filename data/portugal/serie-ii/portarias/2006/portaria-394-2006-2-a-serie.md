@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,18 +87,18 @@ validation:
 
 Portaria n.º 394/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 3 de Janeiro de 2006, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF I atirador RC 00841200, Bruno Miguel Rodrigues Pedrão.
+ALF I atirador RC [número], [nome].
 
-ALF SP programador RC 04315297, Hugo Miguel Fernandes Ribeiro.
+ALF SP programador RC [número], [nome].
 
-ALF AM intendência RC 19376900, Isabel Maria Lucas Guedes da Silva.
+ALF AM intendência RC [número], [nome].
 
-ALF C PE RC 18106300, João Carlos Batista Ouro.
+ALF C PE RC [número], [nome].
 
-ALF SM tecn. man. mat. auto. RC 06257899, José Aníbal Fernandes Martins.
+ALF SM tecn. man. mat. auto. RC [número], [nome].
 
-ALF SP programador RC 00298898, Paulo José Pires Lopes dos Santos Branco.
+ALF SP programador RC [número], [nome].
 
-ALF C PE RC 02129395, Pedro Alexandre Duarte Lázaro.
+ALF C PE RC [número], [nome].
 
-3 de Fevereiro de 2006. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+3 de Fevereiro de 2006. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

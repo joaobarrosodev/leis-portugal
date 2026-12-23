@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Por ter saído com inexactidão o aviso n.º 23474-D/2009, publicado no suplemen
 
 [...]
 
-1.º Vogal Suplente - Elsa Maria Compôs Guardado - Assistente de Saúde - área de Farmácia do Centro Hospitalar de Lisboa Central - Hospital Júlio de Matos.»
+1.º Vogal Suplente - [nome] - Assistente de Saúde - área de Farmácia do Centro Hospitalar de Lisboa Central - Hospital Júlio de Matos.»
 
 deve ler-se:
 
@@ -107,7 +109,7 @@ deve ler-se:
 
 [...]
 
-1.º vogal suplente - Elsa Maria Campos Guardado, assistente de saúde - área de farmácia do Centro Hospitalar de Lisboa Central - Hospital de São José.»
+1.º vogal suplente - [nome], assistente de saúde - área de farmácia do Centro Hospitalar de Lisboa Central - Hospital de São José.»
 
 7 de Janeiro de 2010. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.
 

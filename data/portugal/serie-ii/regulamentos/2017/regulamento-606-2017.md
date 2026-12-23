@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Consulta pública - Projeto de Regulamento de Utilização da Área de Atividade Logística Contígua ao Cais Acostável de Vila Nova de Gaia
 
-Informam-se todos os interessados que a versão do projeto de «Regulamento de Utilização da Área de Atividade Logística Contígua ao Cais Acostável de Vila Nova de Gaia» se encontra em fase de consulta pública, nos termos do disposto no artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, pelo que todos os comentários, sugestões e contributos em relação ao mesmo devem ser remetidos à APDL, até ao 30.º dia útil após publicação neste Diário da República, para o endereço de correio eletrónico correio@apdl.pt ou por correio normal, para a morada da APDL (Avenida da Liberdade, 4450-718 Leça da Palmeira), com a referência Regulamento de Utilização da Área de Atividade Logística Contígua ao Cais Acostável de Vila Nova de Gaia - Pronúncia.
+Informam-se todos os interessados que a versão do projeto de «Regulamento de Utilização da Área de Atividade Logística Contígua ao Cais Acostável de Vila Nova de Gaia» se encontra em fase de consulta pública, nos termos do disposto no artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, pelo que todos os comentários, sugestões e contributos em relação ao mesmo devem ser remetidos à APDL, até ao 30.º dia útil após publicação neste Diário da República, para o endereço de correio eletrónico correio@apdl.pt ou por correio normal, para a morada da APDL (Avenida [morada]-718 Leça da Palmeira), com a referência Regulamento de Utilização da Área de Atividade Logística Contígua ao Cais Acostável de Vila Nova de Gaia - Pronúncia.
 
 Enquadramento
 

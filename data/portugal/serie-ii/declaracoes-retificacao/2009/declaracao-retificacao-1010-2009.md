@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1010/2009
 
 Para os devidos efeitos se rectifica o despacho n.º 27275/2008, inserido no Diário da República, 2.ª série, n.º 208, de 27 de Outubro de 2008, a p. 43597, col. 2.ª, pelo que onde se lê:
 
-«1 - [...] Francisco Xavier Graça Moura de Meireles, seja nomeado chefe da Divisão do Alargamento e Espaço Europeu, integrado na Direcção de Serviços do Alargamento e Espaço Europeu da Direcção-Geral dos Assuntos Europeus, na vaga resultante da cessação de funções do conselheiro de embaixada João Pedro Lourenço Antunes.»
+«1 - [...] [nome], seja nomeado chefe da Divisão do Alargamento e Espaço Europeu, integrado na Direcção de Serviços do Alargamento e Espaço Europeu da Direcção-Geral dos Assuntos Europeus, na vaga resultante da cessação de funções do conselheiro de embaixada [nome].»
 
 deve ler-se:
 
-«1 - Francisco Xavier Graça Moura de Meireles seja nomeado chefe de Divisão do Alargamento e Espaço Europeu, integrado na Direcção de Serviços do Alargamento e Espaço Europeu, da Direcção-Geral dos Assuntos Europeus, na vaga resultante da cessação de funções do conselheiro de embaixada João Pedro Lourenço Antunes, com produção de efeitos a 7 de Setembro de 2008.»
+«1 - [nome] seja nomeado chefe de Divisão do Alargamento e Espaço Europeu, integrado na Direcção de Serviços do Alargamento e Espaço Europeu, da Direcção-Geral dos Assuntos Europeus, na vaga resultante da cessação de funções do conselheiro de embaixada [nome], com produção de efeitos a 7 de Setembro de 2008.»
 
 26 de Março de 2009. - O Ministro de Estado e dos Negócios Estrangeiros, Luís Filipe Marques Amado.
 

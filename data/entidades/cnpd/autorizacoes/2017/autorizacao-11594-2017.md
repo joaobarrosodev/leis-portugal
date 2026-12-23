@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:111524
 title: Autorização da CNPD n.º 11594/2017
 short_title: null
-summary: HELDER ALEXANDRE GONÇALVES CORDEIRO — Protecção de Pessoas e Bens
+summary: '[nome] — Protecção de Pessoas e Bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HELDER ALEXANDRE GONÇALVES CORDEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,14 +80,14 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 11594/2017 1 - Direito de Audição
 A Comissão Nacional de Protecção de Dados (CNPD) elaborou, em 27 de junho de 2017,
-Projeto de Autorização n.° 25/2017, tendo o requerente Helder Alexandre Gonçalves Cordeiro sido notificado para se pronunciar nos termos dos artigos 121.º e 122.° do Código do
+Projeto de Autorização n.° 25/2017, tendo o requerente [nome] sido notificado para se pronunciar nos termos dos artigos 121.º e 122.° do Código do
 Procedimento Administrativo aprovado pelo Decreto-Lei n° 4/2015, de 7 de janeiro.
 O requerente, no exercício do direito de audição, veio informar que as câmaras que captam imagens no interior do estabelecimento captam apenas as entradas, estando direcionadas para as portas e janelas de acesso e não para os trabalhadores. Rejeita assim que o sistema se destine a controlar o desempenho profissional dos trabalhadores.
 Em face do esclarecimento prestado pelo requerente, a Comissão Nacional de Protecção de
 Dados delibera alterar o Projeto de Autorização n.º 25/2017, o que faz nos termos seguintes:
 II - Autorização
 Pedido
-Hélder Alexandre Gonçalves Cordeiro - Manutenção e Reparação de Veículos Automóveis, notificou um tratamento de dados resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar na sua sede sita em Rua da Agra, 4580-458 Bitarães.
+[nome] - Manutenção e Reparação de Veículos Automóveis, notificou um tratamento de dados resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar na sua sede sita em [morada].
 O sistema de videovigilância é composto por 4 câmaras que abrangem «interior e exterior»
 do estabelecimento. As câmaras colocadas no interior estão direcionadas para as portas de entrada e para as janelas. A que está no exterior apenas foca o portão principal de acesso.
 Há gravação de imagens e visualização em tempo real.
@@ -112,7 +112,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 1 do artigo 7.° da LPD. Constitui fundamento de legitimidade para a instalação deste sistema a conjugação do n.° 2 do artigo 7.° da LPD e do artigo 31.° da Lei n.° 34/2013, de 16 de maio.
 Conclusão
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.°, n.º 2, 28.°, n.º 1, alínea a) e 30.°, n.° 1, da LPD, nos seguintes termos:
-Responsável: Hélder Alexandre Gonçalves Cordeiro
+Responsável: [nome]
 Finalidade: Proteção de pessoas e bens
 Categoria de dados pessoais tratados: imagens captadas pelo sistema de videovigilância
 Forma do exercício do direito de acesso: presencialmente na sede do responsável

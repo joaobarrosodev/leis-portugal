@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,20 +156,20 @@ c) Mérito científico e pedagógico dos candidatos, adequado à área científi
 
 10 - Após deliberação do conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Mestre José António Mendes Viegas Soares, professor-coordenador e presidente do conselho científico da Escola Superior de Comunicação Social.
+Presidente - Mestre [nome], professor-coordenador e presidente do conselho científico da Escola Superior de Comunicação Social.
 
 Vogais efectivos:
 
-Doutor Jesus Timóteo Alvarez, professor-coordenador da Universidade Complutense de Madrid.
+Doutor [nome], professor-coordenador da Universidade Complutense de Madrid.
 
-Doutor José Manuel Rebelo Guinote, professor associado com agregação do Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE).
+Doutor [nome], professor associado com agregação do Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE).
 
-Prof.ª Doutora Isabel Maria de Nascimento Simões Ferreira, professora-coordenadora da Escola Superior de Comunicação Social.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Comunicação Social.
 
 Vogais suplentes:
 
-Prof. Doutor Eduardo Manuel Carvalho Fernandes Geada, professor-coordenador da Escola Superior de Comunicação Social.
+Prof. [nome], professor-coordenador da Escola Superior de Comunicação Social.
 
-Professor José António Simões Vidal de Oliveira, professor-coordenador da Escola Superior de Comunicação Social.
+Professor [nome], professor-coordenador da Escola Superior de Comunicação Social.
 
 21 de Julho de 2005. - O Presidente do Conselho Directivo, António José da Cruz Belo.

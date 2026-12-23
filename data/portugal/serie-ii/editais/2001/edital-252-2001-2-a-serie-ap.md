@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Edital n.º 252/2001 (2.ª série) - AP
 
-Edital n.º 252/2001 (2.ª série) - AP. - Isaltino Afonso Morais, licenciado em Direito, presidente da Câmara Municipal de Oeiras:
+Edital n.º 252/2001 (2.ª série) - AP. - [nome], licenciado em Direito, presidente da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras, em sessão ordinária realizada em 13 de Março de 2001, aprovou, mediante proposta desta Câmara Municipal, tomada em reunião ordinária, realizada em 24 de Janeiro de 2001, o Regulamento dos Cemitérios do Concelho de Oeiras, que seguidamente se transcreve:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 504/2002 (2.ª série)
 
-Portaria n.º 504/2002 (2.ª série). - A Câmara Municipal de Paredes de Coura solicitou a cessão a título definitivo do prédio denominado "Terreiro da Porta", situado no lugar de Rossas, freguesia de Vascões, concelho de Paredes de Coura, para ser utilizado em actividades integradas no âmbito da Paisagem Protegida do Corno do Bico, dentro da qual se situa.
+Portaria n.º 504/2002 (2.ª série). - A Câmara Municipal de Paredes de Coura solicitou a cessão a título definitivo do prédio denominado "Terreiro da Porta", situado no lugar de Rossas, freguesia de Vascões, concelho de Paredes de Coura, para ser utilizado em actividades integradas no âmbito da Paisagem Protegida do [nome], dentro da qual se situa.
 
 Assim:
 
@@ -99,7 +101,7 @@ Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
 1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março a cessão a título definitivo ao município de Paredes de Coura do prédio inscrito sob o artigo matricial urbano 194 da freguesia de Vascões e registado, a favor do Estado, com a descrição n.º 00292/010611 e a inscrição G-1.
 
-2.º Reconhecer o interesse público da cessão, uma vez que se pretende utilizar o imóvel em actividades integradas no âmbito da Paisagem Protegida do Corno do Bico, ficando a cessão sujeita ao preceituado no artigo 2.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, devendo tal utilização ser conferida no prazo máximo de dois anos.
+2.º Reconhecer o interesse público da cessão, uma vez que se pretende utilizar o imóvel em actividades integradas no âmbito da Paisagem Protegida do [nome], ficando a cessão sujeita ao preceituado no artigo 2.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, devendo tal utilização ser conferida no prazo máximo de dois anos.
 
 3.º A presente cessão efectua-se mediante a compensação de Euro 31 080, a efectuar em três prestações mensais, sendo a primeira efectuada no acto de assinatura do auto e as restantes acrescidas de juros no valor de 5%, nos termos da portaria n.º 602/98 (2.ª série), de 16 de Junho.
 

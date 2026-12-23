@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 189/2024/2
 
-Por ter sido publicado com inexatidão o [Aviso n.º 4209/2024](https://diariodarepublica.pt/dr/detalhe/aviso/4209-2024-853404393), de 22 de fevereiro, inserto no Diário da República, 2.ª série, n.º 38, de 22 de fevereiro de 2024, a p. 215, retifica-se que onde se lê "[...] técnica superior de saúde Alexandra Gabriela Almeida Pinto Bento, [...]" deve ler-se "[...] técnica superior de saúde Alexandra Gabriela Almeida Bento Pinto, [...]".
+Por ter sido publicado com inexatidão o [Aviso n.º 4209/2024](https://diariodarepublica.pt/dr/detalhe/aviso/4209-2024-853404393), de 22 de fevereiro, inserto no Diário da República, 2.ª série, n.º 38, de 22 de fevereiro de 2024, a p. 215, retifica-se que onde se lê "[...] técnica superior de saúde [nome], [...]" deve ler-se "[...] técnica superior de saúde [nome], [...]".
 
 26 de fevereiro de 2024. - A Diretora de Gestão de Recursos Humanos, Paula Caires da Luz.
 

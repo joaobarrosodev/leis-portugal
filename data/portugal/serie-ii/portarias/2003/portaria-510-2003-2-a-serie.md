@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Portaria n.º 510/2003 (2.ª série). - Por portaria de 7 de Abril de 2003 do GEN CEME, foram graduados no posto de alferes, nos termos do artigo 69.º do EMFAR, conjugado com o n.º 23 da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os seguintes militares:
 
-ASPOF GRAD MED 06528895, Pedro André Correia de Almeida Pinto.
+[nome] [número], [nome].
 
-ASPOF GRAD MED 31754492, Carlos Manuel Carvalho Simões.
+[nome] [número], [nome].
 
 Contam a graduação no posto de alferes desde 1 de Abril de 2003, data a partir da qual têm direito aos vencimentos de alferes em RC.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,8 +100,8 @@ Em cumprimento do estipulado nos artigos 4.º e 156.º da [Lei n.º 35/2014](htt
 | Nome | Carreira/Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Remuneração |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
-| Alice Arminda Oliveira... | Assistente Operacional... | 4.ª | 8 | 908,77 (euro) |
-| Ana Maria Simões dos Santos... | Assistente Operacional... | 2.ª | 6 | 817,22 (euro) |
+| [nome] | Assistente Operacional... | 4.ª | 8 | 908,77 (euro) |
+| [nome] | Assistente Operacional... | 2.ª | 6 | 817,22 (euro) |
 
 19 de dezembro de 2023. - O Presidente do Conselho Diretivo, Fernando Celso Vicente de Campos Serafino, Tenente-General.
 

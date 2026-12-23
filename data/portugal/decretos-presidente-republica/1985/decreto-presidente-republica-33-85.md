@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:326950:por
 title: Decreto do Presidente da República n.º 33/85
 short_title: null
-summary: Extingue, por indulto, a pena residual de prisão maior aplicada a Jaime dos Santos Miranda
+summary: Extingue, por indulto, a pena residual de prisão maior aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Março
 
 O Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-É extinta, por indulto, a pena residual de 15 anos e 6 meses de prisão maior aplicada a Jaime dos Santos Miranda, de 34 anos de idade, no processo n.º 11/75 do 1.º Tribunal Militar Territorial de Angola.
+É extinta, por indulto, a pena residual de 15 anos e 6 meses de prisão maior aplicada a [nome], de 34 anos de idade, no processo n.º [número] do 1.º Tribunal Militar Territorial de Angola.
 
 Assinado em 22 de Fevereiro de 1985.
 

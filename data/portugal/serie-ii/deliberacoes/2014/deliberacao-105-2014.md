@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1128483:por
 title: Deliberação n.º 105/2014
 short_title: null
-summary: Nomeação, em regime de substituição, do médico António José Táboas Lages Amorim para o lugar de diretor da Delegação
-  Regional do Norte
+summary: Nomeação, em regime de substituição, do médico [nome] para o lugar de diretor da Delegação Regional do Norte
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,15 +108,15 @@ validation:
 
 # Deliberação n.º 105/2014
 
-Nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, e [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, conjugados com o disposto no [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro, que aprovou a Lei Orgânica do Instituto Nacional de Emergência Médica (INEM), I. P., e a Portaria n.º 158/2012, de 22 de maio, que aprovou os seus Estatutos, o Conselho Diretivo, nomeia, em regime de substituição, o médico, António José Táboas Lages Amorim para o lugar de diretor da Delegação Regional do Norte, do mapa de pessoal do Instituto Nacional de Emergência Médica (INEM), I. P., considerando que este é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo, como resulta da súmula curricular anexa à presente deliberação.
+Nos termos e ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de abril, e [64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, conjugados com o disposto no [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro, que aprovou a Lei Orgânica do Instituto Nacional de Emergência Médica (INEM), I. P., e a Portaria n.º 158/2012, de 22 de maio, que aprovou os seus Estatutos, o Conselho Diretivo, nomeia, em regime de substituição, o médico, [nome] para o lugar de diretor da Delegação Regional do Norte, do mapa de pessoal do Instituto Nacional de Emergência Médica (INEM), I. P., considerando que este é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo, como resulta da súmula curricular anexa à presente deliberação.
 
 A presente nomeação produz efeitos a 1 de janeiro de 2014.
 
 Súmula curricular
 
-Nome: António José Táboas Lages Amorim.
+Nome: [nome].
 
-Data de nascimento: 12 de janeiro de 1976.
+Data de nascimento: [data].
 
 Naturalidade: Arcos de Valdevez.
 
@@ -145,7 +146,7 @@ Professor convidado do Módulo Emergências Médicas da 2.ª, 3.ª, 8.ª, 9.ª, 
 
 Formação profissional:
 
-Frequentou vários cursos na área da emergência, catástrofe e cuidados intensivos, dos quais se destacam Advanced Trauma Life Support, Fundamental Critical Care Support Fundamentals of disaster management, Curso de Evidência na Emergência de A a D, Curso Sépsis e Infeção Grave, Focused Abdominal Sonography for Trauma, Suporte Avançado de Vida Pediátrico.
+Frequentou vários cursos na área da emergência, catástrofe e cuidados intensivos, dos quais se destacam Advanced Trauma Life Support, Fundamental Critical Care Support Fundamentals of disaster management, Curso de Evidência na Emergência de A a D, Curso Sépsis e Infeção Grave, [nome] for Trauma, Suporte Avançado de Vida Pediátrico.
 
 27 de dezembro de 2013. - O Conselho Diretivo: Regina Pimentel, presidente - Júlio Pedro, vogal.
 

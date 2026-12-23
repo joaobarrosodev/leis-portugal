@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1049506934:por
 title: Regulamento n.º 159/2026
 short_title: null
-summary: Aprovação do Regulamento de Utilização e Funcionamento do Mosteiro de S. Dinis e S. Bernardo de Odivelas.
+summary: Aprovação do Regulamento de Utilização e Funcionamento do Mosteiro de S. Dinis e [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Regulamento n.º 159/2026
 
-Regulamento de Utilização e Funcionamento do Mosteiro de S. Dinis e S. Bernardo de Odivelas
+Regulamento de Utilização e Funcionamento do Mosteiro de S. Dinis e [nome]
 
 Preâmbulo
 
@@ -121,7 +123,7 @@ A Câmara Municipal, consciente da importância histórica do Mosteiro e também
 
 Face às crescentes solicitações para a realização de atividades diversificadas, sobretudo nos espaços conventuais, torna-se necessário estabelecer normas de utilização e de boas práticas, promotoras da salvaguarda do edificado e de um ambiente seguro e, possibilitando, assim, uma fruição equitativa e normalizada, numa atitude de valorização e utilização responsável de espaços de relevante valor patrimonial e artístico.
 
-Assim, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, da alínea e) do n.º 2 do artigo 23.º, conjugado com a alínea g) do n.º 1 do artigo 25.º e da alínea k) do n.º 1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, a Câmara Municipal aprovou o projeto de Regulamento de Utilização e Funcionamento do Mosteiro de S. Dinis e S. Bernardo, o qual, após Consulta Pública, foi submetido a deliberação da Assembleia Municipal, que o aprovou na sua 3.ª sessão extraordinária de 22 de janeiro de 2026.
+Assim, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, da alínea e) do n.º 2 do artigo 23.º, conjugado com a alínea g) do n.º 1 do artigo 25.º e da alínea k) do n.º 1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, a Câmara Municipal aprovou o projeto de Regulamento de Utilização e Funcionamento do Mosteiro de S. Dinis e [nome], o qual, após Consulta Pública, foi submetido a deliberação da Assembleia Municipal, que o aprovou na sua 3.ª sessão extraordinária de 22 de janeiro de 2026.
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2598609:por
 title: Deliberação n.º 2990/2009
 short_title: null
-summary: Nomeação em comissão de serviço da Dr.ª Carla Maria de Fraga Benera como coordenadora do Gabinete de Estratégia,
-  Planeamento e Assessoria
+summary: Nomeação em comissão de serviço da Dr.ª [nome] como coordenadora do Gabinete de Estratégia, Planeamento e Assessoria
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +101,22 @@ validation:
 
 # Deliberação n.º 2990/2009
 
-Nos termos do artigo 2.º dos Estatutos do IHRU, publicados em Anexo à [Portaria n.º 662-M/2007](https://diariodarepublica.pt/dr/detalhe/portaria/662-m-2007-340436), de 31 de Maio, os Gabinetes (unidades orgânicas de 2.º nível) são dirigidos por Coordenadores.
+Nos termos do artigo 2.º dos Estatutos do IHRU, publicados em Anexo à [Portaria n.º 662-M/[número]](https://diariodarepublica.pt/dr/detalhe/portaria/662-m-2007-340436), de 31 de Maio, os Gabinetes (unidades orgânicas de 2.º nível) são dirigidos por Coordenadores.
 
 Considerando que os titulares dos cargos de direcção intermédia de 2.º grau são recrutados por procedimento concursal, nos termos do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção que lhe foi dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto e com a alteração introduzida pelo artigo 29.º da [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro.
 
-Considerando que, concluído o procedimento concursal, o júri elaborou, nos termos do disposto no n.º 5 do artigo 21.º, do mesmo diploma legal, a proposta de nomeação, tendo a sua escolha recaído na candidata Carla Maria de Fraga Benera;
+Considerando que, concluído o procedimento concursal, o júri elaborou, nos termos do disposto no n.º 5 do artigo 21.º, do mesmo diploma legal, a proposta de nomeação, tendo a sua escolha recaído na candidata [nome];
 
-Considerando o perfil, a competência técnica e a aptidão da técnica superior Carla Maria de Fraga Benera e que a mesma possui os requisitos legais exigidos no n.º 1 do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção que lhe foi dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, para provimento do cargo, conforme decorre da nota curricular anexa ao presente deliberação.
+Considerando o perfil, a competência técnica e a aptidão da técnica superior [nome] e que a mesma possui os requisitos legais exigidos no n.º 1 do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção que lhe foi dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, para provimento do cargo, conforme decorre da nota curricular anexa ao presente deliberação.
 
 Nos termos e ao abrigo do disposto nos n.os 8 e 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção que lhe foi dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e com a alteração introduzida pelo artigo 29.º da [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro:
 
-Foi nomeada, por deliberação do Conselho Directivo em 22 de Outubro de 2009, a técnica superior Carla Maria de Fraga Benera, para exercer em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direcção intermédia de 2.ª grau, Coordenadora do Gabinete de Estratégia, Planeamento e Assessoria (GEPA).
+Foi nomeada, por deliberação do Conselho Directivo em 22 de Outubro de 2009, a técnica superior [nome], para exercer em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direcção intermédia de 2.ª grau, Coordenadora do Gabinete de Estratégia, Planeamento e Assessoria (GEPA).
 
 22 de Outubro de 2009. - O Presidente do Conselho Directivo, Nuno Vasconcelos.
 
 ## ANEXO — Nota curricular
 
-Nome: Carla Maria da Fraga Benera.
-
-Data de Nascimento: 19 de Junho de 1971
-
-II - Habilitações académicas:
-
-Habilitação académica de base: Licenciatura em Direito, pela Universidade Autónoma de Lisboa, em 1998.
-
-Habilitações complementares: curso de Pós-Graduação em Legística e Ciência da Legislação, pelo Instituo de Ciências Jurídico-Políticas, da Faculdade de Direito da Universidade de Lisboa, 2006.
-
-III - Formação profissional:
-
-Participou em várias acções de formação profissional nas áreas do sector da habitação, contratação pública, fundos de investimento imobiliário, informática;
-
-Participou em diversos eventos, seminários e conferências.
-
-IV - Carreira e experiências profissionais:
-
-De 1987 a 1996, desempenho de funções como colaboradora do Instituto Nacional de Habitação, centrada na área financeira nos diversos sectores, nomeadamente, ao nível de execução de operações crédito, no âmbito dos diversos programas habitacionais e integrou o Núcleo de Acções Especiais de Recuperação de Crédito.
-
-De 1997 a 2007, desempenho de funções na Direcção Jurídica do Instituto Nacional da Habitação, ao nível da consultoria jurídica, designadamente, emissão de pareceres e informações, sobre os diversos programas existentes; elaboração de contratos, protocolos e acordos; instrução de processos com despesas públicas e aquisição de bens e serviços e com o regime geral das empreitadas de obras públicas; participação em júris e comissões de análise em sede de procedimentos de aquisição de bens e serviços e regime de empreitadas; representou o Instituto Nacional da Habitação, no estudo sobre "Aproximação às Políticas Habitacionais Pós 1974", promovido pelo ISCTE; participação em diversos grupos multidisciplinares com vista realização de estudos sobre as políticas de habitação e à elaboração de diplomas legais;
-
-Em Novembro de 2007, é nomeada assessora de direcção da Direcção Jurídica, exercendo funções inerentes à consultoria jurídica, contratação pública e produção legislativa.
-
-Desde Fevereiro de 2008, exerce funções de assessora do Conselho Directivo do Instituto de Habitação e da Reabilitação Urbana, I. P., apoiando este órgão na análise de matérias técnicas fundamentais para o cumprimento da Missão do Instituto; No âmbito da Presidência Francesa, participou nos trabalhos da reunião preparatória da reunião informal de Ministros da Habitação; assegura a interligação entre o Conselho Directivo e as diversas unidades orgânicas do Instituto, de forma a garantir e alcançar uma maior simplificação e racionalização de procedimentos; procede à análise dos processos e propostas a submeter a decisão do Conselho Directivo.
+[…]
 
 202509318

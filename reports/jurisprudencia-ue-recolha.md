@@ -102,7 +102,7 @@ Na 4.ª amostra, seis dos nove documentos citam outro processo pelo apelido de u
 
 `leis-portugal anonimizar-tjue --traducoes FICHEIRO...` limpa as traduções, depois de a recolha estar limpa, e grava-as em `<saida>/traducoes/`. Além das regras, tira da tradução os nomes que já tinham saído do original do mesmo processo. A 23/12/2026 limparam-se assim os 2.829 acórdãos do Tribunal de Justiça já traduzidos.
 
-Depois passa uma segunda regra, ao contrário da primeira: corta-se toda a palavra com maiúscula que não se prove ser pública (`services/nomes_publicos_ue.py`). Provam-na ser palavra comum, país, instituição, firma com forma jurídica, juiz ou advogado-geral a aparecer como tal, terra (`config/terras-ue.txt`, da GeoNames) ou nome revisto (`config/nomes-publicos-ue.txt`). Para fazer esta última lista leram-se, com uma frase de contexto, as cerca de 1.800 palavras que ficavam por provar; o que é ou pode ser uma pessoa ficou de fora.
+Depois passa uma segunda regra, ao contrário da primeira: corta-se toda a palavra com maiúscula que não se prove ser pública (`services/nomes_publicos_ue.py`). Provam-na ser palavra comum, país, instituição, firma com forma jurídica, juiz ou advogado-geral a aparecer como tal, terra (`config/terras-ue.txt`, da GeoNames) ou nome revisto (`config/nomes-publicos-ue.txt`). Para fazer esta última lista leram-se, com uma frase de contexto, as palavras que ficavam por provar; o que é ou pode ser uma pessoa ficou de fora.
 
 Leram-se quatro amostras ao acaso, sem documentos repetidos nem usados para afinar. Conta-se à parte o documento em que ficou a terra ou a morada de um particular.
 

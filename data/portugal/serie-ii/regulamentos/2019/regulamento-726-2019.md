@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ a) Mercado Municipal (que incluí a Central de Camionagem) sito na Avenida Dr. J
 
 b) Centro de Negócios Transfronteiriço do Soito (que incluí o edifício Ranking) sito na Avenida de São Cristóvão - Soito;
 
-c) Edifícios da Rua João Paulo II e Rua Dr.º João Lopes;
+c) Edifícios da Rua João Paulo II e Rua Dr.º [nome];
 
 d) Bar das Piscinas Municipais sito no interior do edifício das piscinas municipais;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 615/2005 (2.ª série)
 
-Edital n.º 615/2005 (2.ª série). - Por despacho do presidente do conselho científico de 10 de Maio de 2005 (proferido por delegação de competências), foram designados os seguintes professores para fazerem parte do júri do reconhecimento de habilitações a nível de mestrado requerido por Luísa del Rocio Cobeña Alegre:
+Edital n.º 615/2005 (2.ª série). - Por despacho do presidente do conselho científico de 10 de Maio de 2005 (proferido por delegação de competências), foram designados os seguintes professores para fazerem parte do júri do reconhecimento de habilitações a nível de mestrado requerido por [nome]:
 
-Presidente - Doutor Francisco Alberto Arruda Carreiro da Costa, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Presidente - Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor António Teixeira Marques, professor catedrático da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
 
-Doutor António Fernando Boleto Rosado, professor auxiliar da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor auxiliar da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
 11 de Maio de 2005. - O Secretário, João Fernando Pires Mendes Jacinto.

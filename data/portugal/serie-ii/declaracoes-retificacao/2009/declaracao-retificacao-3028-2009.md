@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ Presidente - Reitor da Universidade do Algarve.
 
 Vogais:
 
-Nídia Maria Dias Azinheira Rebelo Braz, professora-coordenadora da Escola Superior de Saúde da Universidade do Algarve.
+[nome], professora-coordenadora da Escola Superior de Saúde da Universidade do Algarve.
 
-Anabela Rodrigues da Graça, professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
+[nome], professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Agostinho Luís da Silva Cruz, professor-coordenador da Escola Superior de Tecnologia da Saúde do Porto.
+[nome], professor-coordenador da Escola Superior de Tecnologia da Saúde do Porto.
 
-Rui Santos Cruz, professor-coordenador da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professor-coordenador da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 11 de Dezembro de 2009. - A Directora de Serviços de Recursos Humanos, Mariana Farrusco.
 

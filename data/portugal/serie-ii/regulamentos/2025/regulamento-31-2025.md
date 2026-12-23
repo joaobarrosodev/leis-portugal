@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ a) Promoção e apresentação de programas culturais de caráter regular;
 
 b) Satisfação das necessidades educativas/formativas da comunidade;
 
-c) Sede da Associação Educativa e Recreativa de Góis (AERG).
+c) Sede da Associação Educativa e Recreativa [nome] (AERG).
 
 Para que se verifique uma correta e racional utilização do seu espaço é importante a existência de um conjunto de regras e princípios a que deve obedecer essa utilização e funcionamento.
 
@@ -646,7 +648,7 @@ b) Expulsão das instalações.
 
 4 - A definição do preço do bilhete referente a cada espetáculo/atividade depende de fatores diversos, como a intenção do Município de Góis em promover o acesso a esse espetáculo/atividade, como forma de promoção e dinamização sociocultural.
 
-5 - Os preços dos bilhetes para cada espetáculo/atividade serão definidos caso a caso e divulgados, publicamente, em locais próprios da CCG, conforme previsto no Regulamento Geral de Taxas e outras Receitas Municipais de Góis.
+5 - Os preços dos bilhetes para cada espetáculo/atividade serão definidos caso a caso e divulgados, publicamente, em locais próprios da CCG, conforme previsto no Regulamento Geral de Taxas e outras Receitas Municipais [nome].
 
 6 - Na definição dos preços para cada espetáculo/atividade, promovido pelo Município de Góis, esta terá em conta escalões com caráter de gratuitidade ou desconto a definir, decorrentes de campanhas, promoções ou protocolos com outras entidades.
 
@@ -718,7 +720,7 @@ j) Respeitar as normas definidas no presente Regulamento, bem como agir no senti
 
 ### CAPÍTULO IX — ACORDO DE COLABORAÇÃO
 
-###### Artigo 43.º — Associação Educativa e Recreativa de Góis (AERG)
+###### Artigo 43.º — Associação Educativa e Recreativa [nome] (AERG)
 
 A AERG como utilizadora permanente das instalações da Casa da Cultura de Góis, ao abrigo das normas de cedência previstas no Acordo de Colaboração firmado, entre o Município e a referida associação, em 30/07/2009, deverá, igualmente, cumprir com o previsto no presente Regulamento.
 

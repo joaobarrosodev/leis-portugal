@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -927,7 +929,7 @@ Na Faixa de Proteção Complementar (ZTP) são permitidas as seguintes ações e
 
 a) Instalações ligeiras (i. e., assente sobre fundação não permanente, executada em materiais ligeiros, prefabricados ou modulados, que permitam a sua fácil desmontagem e remoção, compreendendo estrutura, paredes e cobertura) de apoio aos setores da agricultura e florestas, da pesca, aquicultura, ambiente, energia, recursos geológicos, telecomunicações e empreendimentos turísticos (por exemplo, apoios a piscinas);
 
-b) Obras de conservação, reabilitação e de modernização das infraestruturas do Aproveitamento Hidroagrícola do Mira;
+b) Obras de conservação, reabilitação e de modernização das infraestruturas do Aproveitamento Hidroagrícola [nome];
 
 c) Obras de conservação de estufas e todo o tipo de abrigos para produção agrícola protegida até à cessação da atividade, após a qual deverão ser retirados todos os equipamentos e estruturas existentes;
 
@@ -937,7 +939,7 @@ i) Redes de drenagem e respetivos órgãos e obras de arte;
 
 ii) Redes de condução e aplicação de água para rega, incluindo instalações de bombagem, filtração, fertirrega, alimentação elétrica e pequenas construções de proteção aos órgãos e equipamentos instalados;
 
-e) O desenvolvimento das operações culturais de aproveitamento agrícola do solo e a atividade agrícola, incluindo a instalação de cortinas arbóreas de abrigo nas áreas abrangidas pelo Aproveitamento Hidroagrícola do Mira;
+e) O desenvolvimento das operações culturais de aproveitamento agrícola do solo e a atividade agrícola, incluindo a instalação de cortinas arbóreas de abrigo nas áreas abrangidas pelo Aproveitamento Hidroagrícola [nome];
 
 f) Ações de reabilitação dos ecossistemas costeiros.
 

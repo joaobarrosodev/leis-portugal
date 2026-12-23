@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 Para os devidos efeitos se declara que o [Despacho n.º 10897/2009](https://diariodarepublica.pt/dr/detalhe/despacho/10897-2009-2611404) publicado na página 17141 do Diário da República, 2.ª série, n.º 83, de 29 de Abril, saiu com uma incorrecção, que assim se rectifica:
 
-Onde se lê «Lígia Conceição Sebastião Gonçalves, Maria Antónia Policarpo Lopes, Mário José Bugalho Anselmo, Pedro Miguel Guerreiro Silva e Sónia Maria Pereira Andrade, Técnicos Superiores do quadro de pessoal da ex-Direcção-Geral de Viação, providos automaticamente na mesma carreira, em lugar vago do mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, nos termos do disposto no n.º 9 do artigo 12.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com a redacção dada pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro, com efeitos a 1 de Abril de 2009»
+Onde se lê «[nome], [nome], [nome], [nome], Técnicos Superiores do quadro de pessoal da ex-Direcção-Geral de Viação, providos automaticamente na mesma carreira, em lugar vago do mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, nos termos do disposto no n.º 9 do artigo 12.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com a redacção dada pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro, com efeitos a 1 de Abril de 2009»
 
-Deve ler-se: «Lígia Conceição Sebastião Gonçalves, Maria Antónia Policarpo Lopes, Pedro Miguel Guerreiro Silva e Sónia Maria Pereira Andrade, Técnicos Superiores do quadro de pessoal da ex-Direcção-Geral de Viação, providos automaticamente na mesma carreira, em lugar vago do mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, nos termos do disposto no n.º 9 do artigo 12.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com a redacção dada pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro, com efeitos a 1 de Abril de 2009»
+Deve ler-se: «[nome], [nome], [nome], Técnicos Superiores do quadro de pessoal da ex-Direcção-Geral de Viação, providos automaticamente na mesma carreira, em lugar vago do mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, nos termos do disposto no n.º 9 do artigo 12.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com a redacção dada pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro, com efeitos a 1 de Abril de 2009»
 
 19 de Maio de 2009. - O Presidente, Paulo Marques Augusto.
 

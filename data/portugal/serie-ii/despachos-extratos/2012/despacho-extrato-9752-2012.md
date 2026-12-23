@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por despachos dos Conselhos de Administração da Unidade Local de Saúde de Castelo Branco, E. P. E., e do Centro Hospitalar da Cova da Beira, datados respetivamente de 04.04.2012 e 11.05.2012, e após ter havido acordo entre as Instituições e o trabalhador:
 
-Susana Maria Felgueiras Bártolo, enfermeira, do Centro Hospitalar da Cova da Beira, em regime de contrato individual de trabalho sem termo - Autorizada a cedência ocasional, por um ano, renovável, nos termos dos artigos 288.º a 293.º da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de fevereiro, com efeitos a 04 de junho de 2012.
+[nome], enfermeira, do Centro Hospitalar da Cova da Beira, em regime de contrato individual de trabalho sem termo - Autorizada a cedência ocasional, por um ano, renovável, nos termos dos artigos 288.º a 293.º da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de fevereiro, com efeitos a 04 de junho de 2012.
 
 11 de julho de 2012. - O Presidente do Conselho de Administração, Dr. António Vieira Pires.
 

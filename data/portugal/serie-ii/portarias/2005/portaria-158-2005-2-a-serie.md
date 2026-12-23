@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,18 +91,18 @@ validation:
 
 Portaria n.º 158/2005 (2.ª série). - Manda o chefe do Estado Maior do Exército, por subsubdelegação do major general DAMP, após subdelegação do tenente general AGE, por delegação do general CEME, promover ao posto de alferes desde 24 de Novembro de 2004, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP SP Psic. Militar RC (06405894) Cáudia Alexandra Lopes Simões.
+ASP SP Psic. Militar RC ([número]) [nome].
 
-ASP SP Lic. História RC (01163698) Célia Pereira da Costa.
+ASP SP Lic. História RC ([número]) [nome].
 
-ASP SP Psic. Militar RC (03604496) Filipa Delgado dos Reis Valério.
+ASP SP Psic. Militar RC ([número]) [nome].
 
-ASP SP Psic. Militar RC (05689996) Hugo Filipe dos Santos Ramos.
+ASP SP Psic. Militar RC ([número]) [nome].
 
-ASP SP Lic. Direito RC (15746094) Maria Otília Gregório Rosa.
+ASP SP Lic. Direito RC ([número]) [nome].
 
-ASP SP Sociologia RC (01474496) Rute Miriam Soares dos Santos.
+ASP SP Sociologia RC ([número]) [nome].
 
-ASP SP Lic. Direito RC (08862795) Susana Alexandra Queroz Pinto Canizes.
+ASP SP Lic. Direito RC ([número]) [nome].
 
 20 de Dezembro de 2004. - O Chefe da Repartição, Rui Garcia Simões, TCOR INF.

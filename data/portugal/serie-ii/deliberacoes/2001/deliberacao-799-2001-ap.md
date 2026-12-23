@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 799/2001 - AP. - Por deliberação do conselho de administração de 18 de Janeiro de 2001:
 
-Sónia Marisa da Silva Barracho, Paula Cristina Marques da Silva e Emanuel José de Oliveira Alves - nomeados enfermeiros do quadro deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Março de 2001, precedendo concurso. (Não carece de visto do Tribunal de Contas.)
+[nome], [nome] - nomeados enfermeiros do quadro deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Março de 2001, precedendo concurso. (Não carece de visto do Tribunal de Contas.)
 
 23 de Março de 2001. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

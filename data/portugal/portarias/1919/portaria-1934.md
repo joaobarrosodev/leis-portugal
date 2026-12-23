@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1934-1919-366241
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1934-1919-366241
+  content_url: https://files.diariodarepublica.pt/1s/1919/08/15300/18531854.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4f1b4491fd7e053201f75cda7e15d5b124e57d8312a52cca28d7337243866b78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:02Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1934
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/15300/18531854.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/08/15300/18531854.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar a lotação da canhoneira Açor, em estado de meio armamento, que faz parte desta portaria e baixa assinada pelo contra-almirante Major General da Armada.
+
+Paços do Govêrno da República, 2 de Agosto de - 1919.— O Ministro da Marinha, Silvério Ribeiro da Rocha e Cunha.
+
+Lotação da canhoneira «Açor», a que se refere a portaria desta data
+
+Encarregado do comando, capitão-tenente ou primeiro tenente ....cccrcccseas Oficial da administração naval ... ....... 1
+
+, 4.º brigada
+
+Primeiro ou segundo artilheiro . +... ..... 1
+
+2.º brigada
+
+Sargento ajudante condutor de máquinas. . ... Primeiro fogueiro. . ....ccccccrs. Segundo fogueiro. +... ..ccccccccc. Chegador ......c.c.c..
+
+8.º brigada
+
+Primeiro sargento de manobra . . ....... Cabo marinheiro . .....cccc..
+
+Primeiros marinheiros, . .....ccc..
+
+Segundo marinheiro. . . ...cccrvccc. CGrumetes'. ....cccclccccc ca
+
+5.º brigada
+
+Primeiro sargento do serviço geral . ...... 1 Despenseiro ou criado. . . .......... 41 Segundo cozinheiro . . ....icccrvce. 1
+
+Secretaria do Comando, 2 de Agosto de 1919.—.0 * Chefe da Secretaria, Vieira da Rocha, capitão de fragata.

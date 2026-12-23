@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ A falta de comparência dos candidatos aos métodos de selecção equivale à de
 
 O Júri terá a seguinte composição:
 
-Presidente: Técnico Superior, José Manuel Santana Oliveira (Engenheiro); Vogais efectivos: Encarregado Operacional, Carlos Fernando Duarte Alexandre e Assistente Técnica, Anabela de Jesus Ribeiro Calhau; Vogais suplentes: Chefe de Divisão, Miguel Inácio Félix Cruz Falcão (Arq.) e Técnico Superior, Fernando Jorge Pena Farinha (Eng.).
+Presidente: Técnico Superior, [nome] (Engenheiro); Vogais efectivos: Encarregado Operacional, [nome] Técnica, [nome]; Vogais suplentes: Chefe de Divisão, [nome] (Arq.) e Técnico Superior, [nome] (Eng.).
 
 O primeiro vogal efectivo substitui o Presidente nas suas faltas e impedimentos.»
 
@@ -154,7 +156,7 @@ A falta de comparência dos candidatos aos métodos de selecção equivale à de
 
 17 - O júri terá a seguinte composição:
 
-Presidente: Técnico Superior, José Manuel Santana Oliveira (Eng.º); Vogais efectivos: Encarregado Operacional, Carlos Fernando Duarte Alexandre e Assistente Técnica, Anabela de Jesus Ribeiro Calhau; Vogais suplentes: Chefe de Divisão, Miguel Inácio Félix Cruz Falcão (Arq.) e Técnico Superior, Fernando Jorge Pena Farinha (Eng.).
+Presidente: Técnico Superior, [nome] (Eng.º); Vogais efectivos: Encarregado Operacional, [nome] Técnica, [nome]; Vogais suplentes: Chefe de Divisão, [nome] (Arq.) e Técnico Superior, [nome] (Eng.).
 
 O primeiro vogal efectivo substitui o Presidente nas suas faltas e impedimentos.»
 

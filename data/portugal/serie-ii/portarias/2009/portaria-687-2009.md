@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,32 +87,32 @@ validation:
 
 Manda S. Ex.a. o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 14Abr09, nos termos da alínea a) do n.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 13945399 Ramiro Simão Ferreira Serra Padrão - ETP;
+ASP RC NIM [número] [nome] - ETP;
 
-ASP RC NIM 09646901 Valter Daniel Pereira Cabecinha - ETP;
+ASP RC NIM [número] [nome] - ETP;
 
-ASP RC NIM 05308798 Rosa Maria Faria da Costa e Sá - UALE;
+ASP RC NIM [número] [nome] - UALE;
 
-ASP RC NIM 02966901 Gilda Inês Filipe Lopes - UALE;
+ASP RC NIM [número] [nome] - UALE;
 
-ASP RC NIM 19849301 Rui Pedro de Sousa Lourenço - CMEFD;
+ASP RC NIM [número] [nome] - CMEFD;
 
-ASP RC NIM 04166100 Sara Alexandra Castanheira Baptista - IMPE;
+ASP RC NIM [número] [nome] - IMPE;
 
-ASP RC NIM 03405399 Carla Sofia Pousão da Silva - RTransp;
+ASP RC NIM [número] [nome] - RTransp;
 
-ASP RC NIM 09236701 Elvis Noel de Castro - UnAp/Cmd Pess;
+ASP RC NIM [número] [nome] - UnAp/Cmd Pess;
 
-ASP RC NIM 19536198 Paulo Jorge Milho Perdigão - UnAp/ZMA;
+ASP RC NIM [número] [nome] - UnAp/ZMA;
 
-ASP RC NIM 14586198 Marco Paulo Amaral Paiva - RE 3;
+ASP RC NIM [número] [nome] - RE 3;
 
-ASP RC NIM 01990300 Sílvio Miguel Batista Horta - CTOE;
+ASP RC NIM [número] [nome] - CTOE;
 
-ASP RC NIM 04685801 Nelson De Frias Amaral - EPT;
+ASP RC NIM [número] [nome] - EPT;
 
-ASP RC NIM 03766399 Sofia Isabel De Matos Lampreia - UnAp/CID.
+ASP RC NIM [número] [nome] - UnAp/CID.
 
-5 de Maio de 2009. - Por delegação do General Chefe do Estado-Maior do Exército, por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+5 de Maio de 2009. - Por delegação do General Chefe do Estado-Maior do Exército, por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, o Chefe da Repartição, [nome], COR INF.
 
 202110246

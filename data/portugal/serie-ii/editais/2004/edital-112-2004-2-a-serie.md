@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,14 +138,14 @@ Presidente - Doutor José Manuel Torres Farinha, presidente do Instituto Polité
 
 Vogais efectivos:
 
-Doutor António José de Magalhães Silva Cardoso, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Doutora Maria da Graça Dias Alfaro Lopes, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Doutora [nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Doutor Luís Joaquim Leal Lemos, professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Joaquim dos Santos Rebelo, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Vogal suplente - Doutor Luís Ribeiro e Sousa, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Vogal suplente - Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
 2 de Fevereiro de 2004. - O Presidente, José Manuel Torres Farinha.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Assim, nos termos do n.º 2 do artigo 1.º dos Estatutos do IPQ, I. P. aprovados
 
 1 - É extinta a Unidade de Identidade e Inovação (UII).
 
-2 - É criada a Unidade de Planeamento, Comunicação e Qualidade, abreviadamente designada por (UPCQ), hierarquicamente subordinada à Vogal do Conselho Diretivo, Dr.ª Maria João de Vasconcelos Morais Coelho Graça, à qual compete:
+2 - É criada a Unidade de Planeamento, Comunicação e Qualidade, abreviadamente designada por (UPCQ), hierarquicamente subordinada à Vogal do Conselho Diretivo, Dr.ª [nome], à qual compete:
 
 a) Assessorar o Conselho Diretivo na identificação, planeamento e implementação de medidas, no âmbito das competências do IPQ, I. P. com o objetivo da promoção da Qualidade, assente, nomeadamente na inovação e sustentabilidade;
 

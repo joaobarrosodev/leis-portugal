@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1133,7 +1135,7 @@ A implementação do presente Regulamento é sujeita a um processo de monitoriza
 
 12 - Qualquer assunto relacionado com a privacidade de dados pessoais, deverá ser endereçado ao encarregado de proteção de dados do município, através do email
 
-atendimento.municipal@cm-cascais.pt ou do telefone 800203186.
+atendimento.municipal@cm-cascais.pt ou do telefone [número].
 
 13 - Os interessados poderão, ainda, apresentar reclamação a uma autoridade de controlo, nomeadamente à Comissão Nacional de Proteção de Dados (CNPD) (https://www.cnpd.pt).
 
@@ -1349,7 +1351,7 @@ Família numerosa: agregado monoparental ou nuclear com 3 ou mais dependentes.
 | ![A imagem não se encontra disponível.](https://dre.pt/application/file/854576496) |
 | --- |
 
-## ANEXO 6 — Valor Máximo Rendimento para efeitos de elegibilidade - Arrendamento Acessível
+## ANEXO 6 — Valor [nome] para efeitos de elegibilidade - Arrendamento Acessível
 
 | N.º de pessoas do agregado | Rendimento anual bruto máximo |
 | --- | --- |

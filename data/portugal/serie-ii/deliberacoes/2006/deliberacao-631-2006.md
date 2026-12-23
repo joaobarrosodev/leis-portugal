@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 631/2006. - Por deliberação do Conselho Superior do Ministério Público de 3 de Maio de 2006, foram renovadas por mais três anos, com efeitos a partir de 8 de Maio de 2006, as comissões de serviço que vêm exercendo os seguintes magistrados:
 
-Licenciado José Manuel de Carvalho Neves Leitão, procurador-geral-adjunto nos supremos tribunais.
+Licenciado [nome], procurador-geral-adjunto nos supremos tribunais.
 
-Licenciado Fernando da Silva Carneiro, procurador-geral-adjunto nos supremos tribunais.
+Licenciado [nome], procurador-geral-adjunto nos supremos tribunais.
 
-Licenciado António Henrique Lourenço Farinha, procurador-geral-adjunto nos supremos tribunais.
+Licenciado [nome], procurador-geral-adjunto nos supremos tribunais.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

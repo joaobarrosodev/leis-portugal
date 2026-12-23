@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,12 +148,12 @@ Os candidatos que sejam docentes do Instituto Politécnico de Viseu estão dispe
 
 10 - Júri do concurso:
 
-Presidente - Prof. Doutor Fernando Baltazar Moreira Duarte, professor-adjunto de nomeação definitiva do Departamento de Matemática da Escola Superior de Tecnologia de Viseu.
+Presidente - Prof. [nome], professor-adjunto de nomeação definitiva do Departamento de Matemática da Escola Superior de Tecnologia de Viseu.
 
 Vogais efectivos:
 
-Engenheiro José Luís Padrão Exposto, professor-adjunto de nomeação definitiva do Departamento de Informática e Comunicação da Escola Superior de Tecnologia e Gestão de Bragança.
+Engenheiro [nome], professor-adjunto de nomeação definitiva do Departamento de Informática e Comunicação da Escola Superior de Tecnologia e Gestão de Bragança.
 
-Dr.ª Carlota Maria de Carvalho Lemos Borges, professora-adjunta de nomeação definitiva do Departamento de Matemática, Informática e Economia da Escola Superior Agrária de Viseu.
+Dr.ª [nome], professora-adjunta de nomeação definitiva do Departamento de Matemática, Informática e Economia da Escola Superior Agrária de Viseu.
 
 18 de Outubro de 2004. - O Presidente, João Pedro de Barros.

@@ -4,8 +4,8 @@ id: pt:dre:1840435:por
 title: Deliberação n.º 1917/2009
 short_title: null
 summary: Deliberação da Câmara Municipal de Tavira, relativa à adopção do procedimento de ajuste directo para aquisição de
-  3 salas pré-fabricadas para a Escola EB 2.3 D. Paio Peres Correia, ao abrigo das disposições constantes do Decreto-Lei n.º
-  34/2009, de 6 de Fevereiro
+  3 salas pré-fabricadas para a Escola EB 2.3 [nome], ao abrigo das disposições constantes do Decreto-Lei n.º 34/2009, de
+  6 de Fevereiro
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Deliberação n.º 1917/2009
 
-José Custódio Macário Correia, Presidente da Câmara Municipal de Tavira, torna público que em reunião de 20 de Maio de 2009, ao abrigo do n.º 5 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro e na sequência da aprovação do plano para o relançamento da economia aprovado pelo Conselho de Ministros que aprovou por sua vez a Iniciativa para o Investimento e Emprego consubstanciado num investimento público, integrando num conjunto de medidas especialmente dirigidas a áreas prioritárias para o desenvolvimento do País, nomeadamente a Modernização do Parque Escolar, deliberou por unanimidade reconhecer a prioridade na Modernização do Parque Escolar através de aquisição de 3 salas de aulas, pré-fabricadas para a Escola EB 2.3 D. Paio Peres Correia, Tavira.
+José Custódio Macário Correia, Presidente da Câmara Municipal de Tavira, torna público que em reunião de 20 de Maio de 2009, ao abrigo do n.º 5 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro e na sequência da aprovação do plano para o relançamento da economia aprovado pelo Conselho de Ministros que aprovou por sua vez a Iniciativa para o Investimento e Emprego consubstanciado num investimento público, integrando num conjunto de medidas especialmente dirigidas a áreas prioritárias para o desenvolvimento do País, nomeadamente a Modernização do Parque Escolar, deliberou por unanimidade reconhecer a prioridade na Modernização do Parque Escolar através de aquisição de 3 salas de aulas, pré-fabricadas para a Escola EB 2.3 [nome], Tavira.
 
 Com base neste pressuposto, a Câmara deliberou ainda, por unanimidade, adoptar o Ajuste Directo, para a celebração do referido contrato, assim como aprovar o convite a cinco entidades de acordo com o n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, o caderno de encargos e a designação do Júri, tendo em conta as informações da Divisão de Projectos e Obras Municipais.
 

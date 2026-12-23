@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Declaração n.º 125/2003 (2.ª série). - O Primeiro-Ministro, por despacho de 28 de Fevereiro de 2003, ao abrigo do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, declarou de utilidade pública:
 
-A Associação de Recreio e Grupo Folclórico Cantas e Cramóis de Pias, com sede em Cinfães;
+A Associação de Recreio e Grupo [nome], com sede em Cinfães;
 
 O Clube de Ténis de Pombal, com sede em Pombal;
 

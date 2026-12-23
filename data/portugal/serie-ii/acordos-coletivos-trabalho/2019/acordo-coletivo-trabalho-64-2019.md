@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Acordo Coletivo de Empregador Público entre o Município de Alenquer e o STAL -
 
 Preâmbulo
 
-A Lei Geral do Trabalho em Funções Públicas, doravante designado por LTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, prevê a possibilidade de celebração de Acordo Coletivos de Trabalho e Entidade Empregadora Pública, doravante designado por ACEP, entre o Município e as Associações Sindicais Representativas dos trabalhadores. O município de Alenquer entende que estes instrumentos são essenciais para uma boa gestão das relações de trabalho, pelo que, considerando que os atuais Acordos Coletivos de Empregador Publico datam do inicio do ano de 2014 carecem já de uma atualização, de forma a responder às necessidades do município e dos seus trabalhadores. Desta forma considerando as necessidades específicas dos serviços prestados pela autarquia e aos meios disponíveis para a prossecução das suas atribuições e competência e os legítimos interesses das autarquias é celebrado, ao abrigo do disposto nas alíneas a) e b) do n.º 3 do artigo 364.º da LTFP entre o Município de Alenquer, representado pelo Presidente da Câmara Municipal, Pedro Miguel Ferreira Folgado, e STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado pelos seus mandatários com poderes para o ato Ludgero Paulo Nascimento Pintão, e Carlos Manuel Faia Fernandes ambos na qualidade de Membros da Direção Nacional e mandatários nos termos conjugados dos artigo 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+A Lei Geral do Trabalho em Funções Públicas, doravante designado por LTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, prevê a possibilidade de celebração de Acordo Coletivos de Trabalho e Entidade Empregadora Pública, doravante designado por ACEP, entre o Município e as Associações Sindicais Representativas dos trabalhadores. O município de Alenquer entende que estes instrumentos são essenciais para uma boa gestão das relações de trabalho, pelo que, considerando que os atuais Acordos Coletivos de Empregador Publico datam do inicio do ano de 2014 carecem já de uma atualização, de forma a responder às necessidades do município e dos seus trabalhadores. Desta forma considerando as necessidades específicas dos serviços prestados pela autarquia e aos meios disponíveis para a prossecução das suas atribuições e competência e os legítimos interesses das autarquias é celebrado, ao abrigo do disposto nas alíneas a) e b) do n.º 3 do artigo 364.º da LTFP entre o Município de Alenquer, representado pelo Presidente da Câmara Municipal, Pedro Miguel Ferreira Folgado, e STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado pelos seus mandatários com poderes para o ato [nome], e [nome] ambos na qualidade de Membros da Direção Nacional e mandatários nos termos conjugados dos artigo 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -641,9 +643,9 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Ludgero Paulo Nascimento Pintão, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL; e
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL; e
 
-Carlos Manuel Faia Fernandes, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 15 de janeiro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 12/2019, a fls. 3 do Livro n.º 3.
 

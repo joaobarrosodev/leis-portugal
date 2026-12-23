@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assim:
 
 Nos termos e ao abrigo do disposto no n.º 2 do artigo 12.º do [Decreto-Lei n.º 277/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2009-491175), de 2 de Outubro, e na alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta da Ministra do Ambiente e do Ordenamento do Território, a licenciada Maria Fernanda dos Santos Maçãs para o cargo de vogal do conselho directivo da Entidade Reguladora dos Serviços de Águas e Resíduos, I. P., e autorizar a opção pela remuneração correspondente à do lugar de origem.
+1 - Nomear, sob proposta da Ministra do Ambiente e do Ordenamento do Território, a licenciada [nome] para o cargo de vogal do conselho directivo da Entidade Reguladora dos Serviços de Águas e Resíduos, I. P., e autorizar a opção pela remuneração correspondente à do lugar de origem.
 
 2 - Determinar que a presente resolução produz efeitos a 1 de Março de 2010.
 

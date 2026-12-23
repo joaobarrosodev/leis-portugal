@@ -4,8 +4,7 @@ id: pt:dre:538976:por
 title: Decreto n.º 26143
 short_title: null
 summary: Autoriza a Junta de Freguesia de Castelões, concelho de Tondela, a aceitar e administrar a doação feita pelo proprietário
-  Eduardo de Azevedo Alves de Matos, para instituïção de um prémio anual destinado a oito alunos das duas escolas da referida
-  freguesia
+  [nome], para instituïção de um prémio anual destinado a oito alunos das duas escolas da referida freguesia
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

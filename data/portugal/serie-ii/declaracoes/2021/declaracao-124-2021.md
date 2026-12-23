@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -692,7 +694,7 @@ Incidem sobre o território do Município de Terras de Bouro os seguintes instru
 
 a) Programa Nacional da Política do Ordenamento do Território, aprovado pela [Lei n.º 99/2019](https://diariodarepublica.pt/dr/detalhe/lei/99-2019-124457181), de 5 de setembro;
 
-b) Planos de Gestão das Regiões Hidrográficas do Minho e Lima (RH1) e do Cávado, Ave e Leça (RH2), aprovados pela [Resolução do Conselho de Ministros n.º 52/2016](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/52-2016-75367887), de 20 de setembro, retificada pela [Declaração de Retificação n.º 22-B/2016](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/22-b-2016-75774110), de 18 de novembro (planos setoriais);
+b) Planos de Gestão das Regiões Hidrográficas do Minho e Lima (RH1) e do Cávado, [nome] (RH2), aprovados pela [Resolução do Conselho de Ministros n.º 52/2016](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/52-2016-75367887), de 20 de setembro, retificada pela [Declaração de Retificação n.º 22-B/2016](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/22-b-2016-75774110), de 18 de novembro (planos setoriais);
 
 c) Plano Regional de Ordenamento Florestal de Entre Douro e Minho (PROF-EDM), aprovado pela Portaria n.º 58/2019, de 11 de fevereiro, retificada ao abrigo da Declaração de Retificação n.º 14/2019, de 12 de abril (plano setorial);
 

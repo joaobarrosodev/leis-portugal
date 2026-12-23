@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -179,7 +181,7 @@ Apoio financeiro a atribuir de acordo com o presente regulamento:
 
 ###### Artigo 9.º — Processo de Candidatura
 
-A candidatura a este apoio, é feita presencialmente nas Secretarias da UFPC, sitas: Rua Almirante Reis, n.º 126, em Palhais e Praceta da Mina, n.º 3, em Coina, pelos requerentes referidos no artigo 6.º, com a apresentação dos seguintes documentos:
+A candidatura a este apoio, é feita presencialmente nas Secretarias da UFPC, sitas: Rua [morada], em [nome], em Coina, pelos requerentes referidos no artigo 6.º, com a apresentação dos seguintes documentos:
 
 1 - Ficha individual de apoio à natalidade fornecido pela UFPC, devidamente preenchido;
 

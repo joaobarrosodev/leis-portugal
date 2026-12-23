@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1411/2003 (2.ª série)
 
-Portaria n.º 1411/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao 31000987, agente de 1.ª classe da PM Luís Manuel Martins Lopes, constante da relação adjunta que faz parte integrante desta portaria.
+Portaria n.º 1411/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao [número], agente de 1.ª classe da PM [nome], constante da relação adjunta que faz parte integrante desta portaria.
 
 31 de Outubro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Medalha de cobre de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-31000987, agente de 1.ª classe da PM Luís Manuel Martins Lopes. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados nas várias acções de salvamento que realizou, quer isoladamente quer em conjunto, durante os últimos sete anos e de entre as quais se destaca a que foi prestada em 6 de Setembro de 2003, onde com estado de mar de força 8 e com risco da própria vida socorreu três náufragos ao largo da ponta da Pombeira, na Boca do Inferno, que tinham caído da arriba por golpes de mar, tendo assim resgatado com vida esses sinistrados, constituindo esta acção um importante serviço na salvação de náufragos.
+[número], agente de 1.ª classe da PM [nome]. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados nas várias acções de salvamento que realizou, quer isoladamente quer em conjunto, durante os últimos sete anos e de entre as quais se destaca a que foi prestada em 6 de Setembro de 2003, onde com estado de mar de força 8 e com risco da própria vida socorreu três náufragos ao largo da ponta da Pombeira, na Boca do Inferno, que tinham caído da arriba por golpes de mar, tendo assim resgatado com vida esses sinistrados, constituindo esta acção um importante serviço na salvação de náufragos.

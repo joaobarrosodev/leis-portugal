@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15108-1928-647134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15108-1928-647134
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/05200/04080409.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:42:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4a0f6f4b0c6f1323f9a61780e5d5472c30817d3ef7554c48d97c2453dfebd1f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:42:42Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15108
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05200/04080409.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05200/04080409.pdf)
+
+Atendendo a que a execução do disposto no artiga 3.º do degreto n.º 11:832, de 30 de Janho de 1926, perturbou os serviços nas tesourarias da Fazenda Pública e nas repartições de finanças;
+
+Considerando que a suspensão da eobrança dos conhecimentos em divida durante o prazo da entrega das relações e certidões de relaxe em nada afecta os devedores, visto que eles só ficam sujeitos ao pagamento do emolumento e custas provenientes de diligências a que derem causa até a data do pagamento da dívida exequenda;
+
+Considerando que o prazo fixado no artigo 1.º do deereto n.º 10:847, de 15 de Junho de 1925, deve ser graduado segundo o número de conhecimentos relaxados ;
+
+Usando da faculdade que me confere o n.º 2.º da ar=
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

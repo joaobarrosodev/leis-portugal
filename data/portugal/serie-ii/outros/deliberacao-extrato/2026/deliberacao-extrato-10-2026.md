@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:993794123:por
 title: Deliberação (extrato) n.º 10/2026
 short_title: null
-summary: Transição para a categoria de farmacêutico assessor da área de exercício profissional de farmácia hospitalar de Maria
-  Alexandra Madeira Valente Menezes.
+summary: Transição para a categoria de farmacêutico assessor da área de exercício profissional de farmácia hospitalar de [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação (extrato) n.º 10/2026
 
-Faz-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde de Barcelos/Esposende, E. P. E. de 26 de dezembro de 2025, precedendo concurso aberto pelo [Aviso n.º 20948/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/20948-2025-932849295), publicado no Diário da República, 2.ª série, n.º 160, de 21 de agosto, foi autorizada a transição para a categoria de farmacêutico assessor da área de exercício profissional de farmácia hospitalar da carreira farmacêutica, da farmacêutica assistente Maria Alexandra Madeira Valente Menezes, ficando posicionada no nível remuneratório 36, 1.ª posição, com efeitos à data da deliberação.
+Faz-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde de Barcelos/Esposende, E. P. E. de 26 de dezembro de 2025, precedendo concurso aberto pelo [Aviso n.º 20948/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/20948-2025-932849295), publicado no Diário da República, 2.ª série, n.º 160, de 21 de agosto, foi autorizada a transição para a categoria de farmacêutico assessor da área de exercício profissional de farmácia hospitalar da carreira farmacêutica, da farmacêutica assistente [nome], ficando posicionada no nível remuneratório 36, 1.ª posição, com efeitos à data da deliberação.
 
 26 de dezembro de 2025. - O Presidente do Conselho de Administração, Tiago Jorge Carvalho Gonçalves.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1817/2011
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 15800/2011 no Diário da República, 2.ª série, n.º 223, 21 de Novembro de 2011, rectifica-se que onde se lê «Tiago Manuel Coelho Ribeiro, Assistente Convidado, em regime de tempo parcial 40 % no 1.º semestre e regime tempo parcial 20 % no 2.º semestre, pelo período de 01 de Agosto de 2011 a 31 de Julho de 2012» deve ler-se «Tiago Manuel Coelho Ribeiro, assistente convidado, em regime de tempo parcial 20 % no 1.º semestre e regime tempo parcial 40 % no 2.º semestre, pelo período de 1 de Agosto de 2011 a 31 de Julho de 2012».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 15800/2011 no Diário da República, 2.ª série, n.º 223, 21 de Novembro de 2011, rectifica-se que onde se lê «[nome], Assistente Convidado, em regime de tempo parcial 40 % no 1.º semestre e regime tempo parcial 20 % no 2.º semestre, pelo período de 01 de Agosto de 2011 a 31 de Julho de 2012» deve ler-se «[nome], assistente convidado, em regime de tempo parcial 20 % no 1.º semestre e regime tempo parcial 40 % no 2.º semestre, pelo período de 1 de Agosto de 2011 a 31 de Julho de 2012».
 
 21 de Novembro de 2011. - O Presidente, Nuno André Oliveira Mangas Pereira.
 

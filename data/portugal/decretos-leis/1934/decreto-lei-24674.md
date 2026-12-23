@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24674-1934-446294
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24674-1934-446294
+  content_url: https://files.diariodarepublica.pt/1s/1934/11/27500/20142014.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:52:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 522d283b9c5fc8497dafed7ead554829b3689c9e1bde53f3a19c6f05306e13ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:52:50Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24674
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27500/20142014.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27500/20142014.pdf)
+
+Convindo regularizar a situação militar dos portugueses que se encontrum no estrangeiro em situação irregular perante as disposições legais que regulam a ausência do País de indivíduos em idade militar;
+
+Considerando que parte dêsses emigrantes, por desconhecimento das suas obrigações tmilitwres ou por impossibilidado do as comprirem, não solicitaram o seu adiamento anual de recenseamento, sondo conseqitentemente qualificados refractários e tendo assim revertido para o Estado a caução que haviam depositado;
+
+Mas:
+
+Atendendo às dificuldades” com que presentemente lutam êsses refractários para se caucionarem novamente;
+
+Considerando mais que já foi em parte sancionada, em termos legais, a sua falta, pela reversão para o Estado da sua exução;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e em promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Aos-portugueses residentes no estrangeiro à data do presente decreto que se tenham constituido refractários e euja caução haja revertido para o Estado será regularizada a sua situação militar desde que assim o requeiram ao Ministro da Guerra e liquidem a taxa militar, a eujo pagamento são obrigados.
+
+Art. 2.º Os indivíduos nas condições do artigo anterior são relovados da nota de refractário, incluídos no recenseamento militar do ano seguinte e dispensados do depósito de nova eaução os quo desejem continuar a residir no estrangeiro.
+
+Art. 3.º Pelo Ministério da Guerra serão publicadas as necessárias instruções para a execução dêste decretolei.
+
+Publique-se e cumpra-se como nôlo se contém.
+
+Paços do Govôrno da República, 22 do Novembro de 1934.— AxTONIO UsCABR DE FrAGOSO CARMONA — Ántónto de Oliveira Salazar — Ifenrique Linhares de Lima — Manuel Rodrigues Júnior— Abilio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimardis — José Caewo da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro -— Eusébio Tamagnint de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

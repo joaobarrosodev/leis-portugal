@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2266,7 +2268,7 @@ As comunicações entre o Município da Oliveira do Bairro e os beneficiários d
 
 3 - O acesso do Município de Oliveira do Bairro aos dados da vida privada do titular e dos respetivos membros que compõem o agregado tem como finalidade a atribuição dos apoios objeto do presente Regulamento, e à sua análise para adequação da oferta à procura e planeamento das políticas de habitação do Município de Oliveira do Bairro, não podendo ser tratados posteriormente de uma forma incompatível com as finalidades para os quais foram recolhidos.
 
-4 - Os dados pessoais são objeto de tratamento pelo Município de Oliveira do Bairro, com o número de pessoa coletiva 501 128 840 e sede na Praça do Município, 3770-851 Oliveira do Bairro e pode ser contactado pelos seguintes meios: Contacto telefónico: (+351) 234 732 100 | Email: cmolb@cm-olb.pt.
+4 - Os dados pessoais são objeto de tratamento pelo Município de Oliveira do Bairro, com o número de pessoa coletiva 501 128 840 e sede na Praça do Município, 3770-851 Oliveira do Bairro e pode ser contactado pelos seguintes meios: Contacto telefónico: (+351) [número] | Email: cmolb@cm-olb.pt.
 
 5 - O Município de Oliveira do Bairro no âmbito do presente Regulamento procederá ao tratamento das seguintes categorias de dados: dados de identificação civil e fiscal; dados económicos, profissionais e patrimoniais (Certidão Predial; Caderneta Predial/Matricial); poderão ser tratados dados pertencentes a categorias especiais (designadamente dados de saúde ou deficiência), com base no previsto na alínea b) do n.º 2 do artigo 9.º do RGPD, na medida que sejam necessários para aferir critérios de majoração ou condições socioeconómicas que fundamentem a atribuição de apoios à habitação, e nos termos previstos na legislação nacional aplicável à proteção social; dados de terceiros (elementos do agregado familiar); dados habitacionais e de contexto social; entre outros necessários à avaliação da elegibilidade.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Candidatura 2025-2026 - Pré-requisitos
 | 4260 Instituto Universitário Egas Moniz |  |  |
 | 4126 Escola Universitária Vasco da Gama |  |  |
 | 9791 Prótese Dentária |  |  |
-| 4106 Escola Superior de Saúde Egas Moniz |  |  |
+| 4106 Escola Superior de Saúde [nome] |  |  |
 | 9219 Psicologia |  |  |
 | 4260 Instituto Universitário Egas Moniz |  |  |
 | 9807 Tradução e Interpretação em Língua Gestual Portuguesa |  |  |
@@ -128,7 +130,7 @@ Candidatura 2025-2026 - Pré-requisitos
 | 4096 Enfermagem S. Francisco das Misericórdias |  |  |
 | 4098 Enfermagem de São José de Cluny |  |  |
 | 4590 Saúde Atlântica |  |  |
-| 7020 Saúde Dr. Lopes Dias do I. P. de Castelo Branco |  |  |
+| 7020 Saúde Dr. [nome] de Castelo Branco |  |  |
 | 4089 Saúde Norte da Cruz Vermelha Portuguesa |  |  |
 | 4105 Saúde do Alcoitão (a) |  |  |
 | 4091 Saúde da Cruz Vermelha Portuguesa - Lisboa (b) |  |  |

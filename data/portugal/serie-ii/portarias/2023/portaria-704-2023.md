@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ HEBL e HEBM
 |  | Total PRR... | 2 845 528,46 | 5 252 032,52 | 19 072 530,00 | 30 781 093,00 | 10 422 799,76 | 1 626 016,26 | 70 000 000,00 |
 | Dados financeiros (Financiamento OE). | Formação Pilotos ... | 1 463 414,63 | 1 463 414,63 | 975 609,76 | 0,00 | 0,00 | 0,00 | 3 902 439,02 |
 | Formação Mecânicos ... | 243 902,44 | 325 203,25 | 243 902,44 | 243 902,44 | 243 902,44 | 0,00 | 1 300 813,01 |  |
-|  | Manutenção HEBL e HEBM e outras despesas associadas. | 0,00 | 0,00 | 1 707 317,08 | 2 601 626,02 | 2 195 121,95 | 3 658 536,59 | 10 162 601,63 |
+|  | Manutenção [nome] e outras despesas associadas. | 0,00 | 0,00 | 1 707 317,08 | 2 601 626,02 | 2 195 121,95 | 3 658 536,59 | 10 162 601,63 |
 |  | Total - OE... | 1 707 317,07 | 1 788 617,89 | 2 962 829,27 | 2 845 528,46 | 2 439 024,39 | 3 658 536,59 | 15 365 853,66 |
 |  | Total geral ... | 4 552 845,53 | 7 040 650,41 | 22 530 679,11 | 29 075 637,57 | 16 510 984,13 | 5 691 056,92 | 85 365 853,66 |
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Atendendo à conveniência de se estabelecer uma disciplina unitária na actuaç
 
 Considerando a importância da existência de um Regulamento que defina e harmonize os procedimentos administrativos e técnicos inerentes à conservação, defesa, valorização e divulgação do património arquivístico custodiado pela autarquia e que simultaneamente possa vir a assegurar a sua articulação com a produção documental mais recente;
 
-E tendo em atenção que o presente regulamento se reporta ao funcionamento do arquivo municipal da Câmara Municipal de Guimarães, na qual se integram o chamado arquivo geral e o Arquivo Municipal Alfredo Pimenta, com funções de arquivo distrital, conforme o Decreto 19.952, de 27 de Junho de 1931, com a nova redacção de 30 de Julho do mesmo ano;
+E tendo em atenção que o presente regulamento se reporta ao funcionamento do arquivo municipal da Câmara Municipal de Guimarães, na qual se integram o chamado arquivo geral e o Arquivo Municipal [nome], com funções de arquivo distrital, conforme o Decreto 19.952, de 27 de Junho de 1931, com a nova redacção de 30 de Julho do mesmo ano;
 
 A Câmara Municipal, no uso das suas competências que lhe são conferidas pela alínea a) do n.º 7 do artigo 64º da lei n.º 169/99, de 18 de Setembro, com a redacção introduzida pela lei 5-A/2002, de 11 de Janeiro, e considerando o regime geral dos arquivos e do património arquivístico, o [Decreto-Lei n.º 16/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-1993-584777), de 23 de Janeiro, e as disposições da [Portaria n.º 412/2001](https://diariodarepublica.pt/dr/detalhe/portaria/412-2001-164198), de 17 de Abril, submete a discussão pública e posterior aprovação pela Assembleia Municipal o seguinte Regulamento:
 
@@ -118,7 +120,7 @@ A Câmara Municipal, no uso das suas competências que lhe são conferidas pela 
 
 1 - O presente Regulamento estabelece as normas gerais de funcionamento do arquivo municipal da Câmara Municipal de Guimarães, com atribuições nas áreas da gestão dos sistemas de arquivo da autarquia, bem como de outros acervos documentais de âmbito concelhio.
 
-2 - Exceptuam-se do âmbito deste Regulamento as funções atribuídas ao Arquivo Municipal Alfredo Pimenta, enquanto arquivo com funções de distrital para a área do concelho de Guimarães, que se encontram reguladas em conformidade com o regime jurídico vigente, aplicável aos restantes arquivos distritais.
+2 - Exceptuam-se do âmbito deste Regulamento as funções atribuídas ao Arquivo Municipal [nome], enquanto arquivo com funções de distrital para a área do concelho de Guimarães, que se encontram reguladas em conformidade com o regime jurídico vigente, aplicável aos restantes arquivos distritais.
 
 ###### Artigo 2º — Dependência hierárquica
 
@@ -128,7 +130,7 @@ O arquivo municipal integra-se na Divisão de Arquivos do Departamento de Biblio
 
 À Divisão de Arquivos incumbe:
 
-a) Garantir a gestão do Arquivo Municipal Alfredo Pimenta de acordo com as normas arquivísticas nacionais e internacionais devidamente enquadradas com as regras internas e competências da Câmara Municipal;
+a) Garantir a gestão do Arquivo Municipal [nome] de acordo com as normas arquivísticas nacionais e internacionais devidamente enquadradas com as regras internas e competências da Câmara Municipal;
 
 b) Assegurar a reprodução dos documentos com interesse cultural e arquivístico;
 
@@ -288,7 +290,7 @@ a) Publicação de fontes e estudos históricos, em edições próprias do arqui
 
 b) Realização e participação em actividades culturais diversas;
 
-c) Introdução de conteúdos no sítio do Arquivo Municipal Alfredo Pimenta.
+c) Introdução de conteúdos no sítio do Arquivo Municipal [nome].
 
 ### CAPÍTULO V — Empréstimo de documentação para exposições
 

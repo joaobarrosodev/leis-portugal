@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13842-1952-596708
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13842-1952-596708
+  content_url: https://files.diariodarepublica.pt/1s/1952/02/03300/03080308.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:13:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f0eeb368d49e4e86763171ca1dd132f105b5887ca7b08f8f645c544bcfc33fcb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:13:22Z'
+  checked_at: '2026-12-23T14:49:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13842
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/02/03300/03080308.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/02/03300/03080308.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do artigo 11.º do Decreto n.º 37:050, de 8 de Setembro de 1948, que sejam sobretaxados, para circularem na província de Cabe Verde, os seguintes selos de franquia postal da emissão aprovada pelo Decreto n.º 28:675, de 19 de Maio de 1938: .
+
+20:000 da taxa de 10 sobre 1875.
+
+20:000 da taxa de 820 sobre 1875.
+
+20:000 da taxa de 850 sobre 1875.
+
+60:000 da taxa de 1800 sobre 1575.
+
+20:000 da taxa de 1850 sobre 1875.
+
+Ministério do Ultramar, 13 de Fevereiro de 1952. O Ministro do Ultramar, Manuel Maria Sarmento Rodrigues. '
+
+Para ser publicada no Boletim Oficial de Cabo
+
+Verde. — MM. M. Sarmento Rodrigues.

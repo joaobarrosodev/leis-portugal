@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ d) Pessoa ou Entidade que, de forma injustificada, não tenha cumprido em ediç�
 
 1 - A data, o período de duração, o horário e o local de funcionamento da Feira de Queijos, Vinhos e Enchidos, serão decididos anualmente pelo executivo da União das Freguesias de Faro, sendo que realizar-se-á preferencialmente na segunda quinzena do mês de abril.
 
-2 - Sem prejuízo de outros locais que a Junta de Freguesia considere mais oportunos e adequados, o local preferencial onde este certame decorre é o Jardim Manuel Bivar, em Faro.
+2 - Sem prejuízo de outros locais que a Junta de Freguesia considere mais oportunos e adequados, o local preferencial onde este certame decorre é o Jardim [nome], em Faro.
 
 3 - No ano …, a Feira de Queijos, Vinhos e Enchidos de Faro realizar-se-á de ... a ..., de abril, no Jardim ..., em Faro, tendo o seguinte horário:
 
@@ -146,7 +148,7 @@ Domingo: 12h00-23h00.
 
 ###### Artigo 4.º — Inscrição
 
-1 - A inscrição no certame implica o preenchimento e assinatura da ficha de inscrição e do pagamento de uma taxa (Anexo I) devendo os interessados em participar efetuar a entrega da respetiva ficha de inscrição, por correio, e-mail ou pessoalmente na sede da União das Freguesias de Faro (Sé e São Pedro), localizada na Rua Reitor Teixeira Guedes, n.º 2 | 8004-026 Faro | Telefone: 289889760 | E-mail: geral@uf-faro.pt até ao dia ... de ... de ...
+1 - A inscrição no certame implica o preenchimento e assinatura da ficha de inscrição e do pagamento de uma taxa (Anexo I) devendo os interessados em participar efetuar a entrega da respetiva ficha de inscrição, por correio, e-mail ou pessoalmente na sede da União das Freguesias de Faro (Sé e São Pedro), localizada na Rua Reitor Teixeira Guedes, n.º 2 | 8004-026 Faro | Telefone: [número] | E-mail: geral@uf-faro.pt até ao dia ... de ... de ...
 
 2 - A Organização cede ao expositor uma tenda eletrificada e com iluminação com as dimensões aproximadas de 3,0 × 2,5, ao artesão um espaço 2 × 1 com acesso a eletricidade e às tasquinhas uma área de aproximadamente 6 × 8 dentro do pavilhão das tasquinhas, com acesso a eletricidade, água e esgotos;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 215/2000. - Por deliberação de 1 de Fevereiro de 2000 do conselho directivo:
 
-Rui Jorge Correia Vinagre e Pedro Manuel Marques Jeremias dos Santos - nomeados, precedendo concurso, provisoriamente, pelo período de um ano, findo o qual se converterá automaticamente em definitiva, e por urgente conveniência de serviço, na categoria de motorista de ligeiros, para o quadro de pessoal deste Centro Regional. (Não carece de fiscalização do Tribunal de Contas.)
+[nome] - nomeados, precedendo concurso, provisoriamente, pelo período de um ano, findo o qual se converterá automaticamente em definitiva, e por urgente conveniência de serviço, na categoria de motorista de ligeiros, para o quadro de pessoal deste Centro Regional. (Não carece de fiscalização do Tribunal de Contas.)
 
 8 de Fevereiro de 2000. - A Directora de Serviços de Gestão de Pessoal, Zélia Brito.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3384084:por
 title: Regulamento n.º 81/2012
 short_title: null
-summary: Regulamento do Mestrado em Gestão de Empresas Internacional - The Lisbon MBA International oferecido conjuntamente
-  pela Nova SBE da UNL e pela Católica Lisbon SBE, cuja gestão está afeta à Fundação Ulisses
+summary: Regulamento do Mestrado em Gestão de Empresas Internacional - The [nome] oferecido conjuntamente pela Nova SBE da
+  UNL e pela [nome], cuja gestão está afeta à [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 # Regulamento n.º 81/2012
 
-A Universidade Nova de Lisboa (UNL), através da Nova School of Business and Economics - Faculdade de Economia da UNL (Nova SBE), e a Universidade Católica Portuguesa (UCP), através da Católica Lisbon School of Business and Economics (Catolica Lisbon SBE), no primeiro caso ao abrigo dos artigos 2.º e 10.º dos Estatutos da UNL e do artigo 2.º dos estatutos da Nova SBE, e no segundo caso ao abrigo dos artigos 3.º e 24.º dos Estatutos da UCP e do Despacho NR/C/1013/2010, de 7 de outubro, e de acordo com do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a redação alterada pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, conferem o grau de mestre em Gestão de Empresas Internacional, no âmbito das suas competências.
+A Universidade Nova de Lisboa (UNL), através da Nova School of Business and Economics - Faculdade de Economia da UNL (Nova SBE), e a Universidade Católica Portuguesa (UCP), através da [nome] of Business and Economics ([nome]), no primeiro caso ao abrigo dos artigos 2.º e 10.º dos Estatutos da UNL e do artigo 2.º dos estatutos da Nova SBE, e no segundo caso ao abrigo dos artigos 3.º e 24.º dos Estatutos da UCP e do Despacho NR/C/1013/2010, de 7 de outubro, e de acordo com do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a redação alterada pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, conferem o grau de mestre em Gestão de Empresas Internacional, no âmbito das suas competências.
 
-O Mestrado em Gestão de Empresas Internacional (The Lisbon MBA International), cujo Regulamento se publica em Anexo, foi objeto de registo na Direção-Geral do Ensino Superior, com o número RA-CR 200/2010, em cumprimento das normas técnicas em vigor.
+O Mestrado em Gestão de Empresas Internacional (The [nome]), cujo Regulamento se publica em Anexo, foi objeto de registo na Direção-Geral do Ensino Superior, com o número RA-CR 200/2010, em cumprimento das normas técnicas em vigor.
 
 O Reitor da UNL, António Manuel Bensabat Rendas.
 
 O Reitor da UCP, Manuel António Garcia Braga da Cruz.
 
-21 de fevereiro 2012. - Os Diretores: José António Ferreira Machado (Nova SBE) - Maria de Fátima Henriques da Silva Barros Bertoldi (Catolica Lisbon SBE).
+21 de fevereiro 2012. - Os Diretores: [nome] (Nova SBE) - [nome] ([nome]).
 
 Regulamento do Mestrado em Gestão de Empresas Internacional "The LisbonMBA International"
 
@@ -107,11 +109,11 @@ Regulamento do Mestrado em Gestão de Empresas Internacional "The LisbonMBA Inte
 
 ###### Artigo 1.º — Criação
 
-A Universidade Católica Portuguesa, através da Católica Lisbon School of Business & Economics, e a Universidade Nova de Lisboa, através da Nova School of Business and Economics conferem em conjunto o grau de mestre em Gestão de Empresas Internacional (The Lisbon MBA International).
+A Universidade Católica Portuguesa, através da [nome] of Business & Economics, e a Universidade Nova de Lisboa, através da Nova School of Business and Economics conferem em conjunto o grau de mestre em Gestão de Empresas Internacional (The [nome]).
 
 ###### Artigo 2.º — Objetivos do Curso
 
-O ciclo de estudos The Lisbon MBA International visa possibilitar que licenciados já com experiência profissional adquiram as competências e os conhecimentos na área de Gestão (Management) que lhes permitam prosseguir uma carreira profissional internacional:
+O ciclo de estudos The [nome] visa possibilitar que licenciados já com experiência profissional adquiram as competências e os conhecimentos na área de Gestão (Management) que lhes permitam prosseguir uma carreira profissional internacional:
 
 1 - Aplicando os conhecimentos obtidos e integrando-os, de forma a resolver problemas em contextos alargados e multidisciplinares;
 
@@ -121,15 +123,15 @@ O ciclo de estudos The Lisbon MBA International visa possibilitar que licenciado
 
 4 - Garantindo competências que permitam uma autoaprendizagem ao longo da vida ao mesmo tempo que promovem o desenvolvimento de competências daqueles com quem trabalham;
 
-5 - Os objetivos do The Lisbon MBA International encontram-se em concordância com a missão da Católica Lisbon School of Business & Economics e da Nova School of Business and Economics, que consiste em oferecer educação superior e de qualidade reconhecidas internacionalmente num ambiente intelectualmente estimulante e culturalmente diverso.
+5 - Os objetivos do The [nome] encontram-se em concordância com a missão da [nome] of Business & Economics e da Nova School of Business and Economics, que consiste em oferecer educação superior e de qualidade reconhecidas internacionalmente num ambiente intelectualmente estimulante e culturalmente diverso.
 
 ###### Artigo 3.º — Área Científica
 
-O The Lisbon MBA International insere-se na área científica da Gestão.
+O The [nome] insere-se na área científica da Gestão.
 
 ###### Artigo 4.º — Duração do Curso
 
-O The Lisbon MBA International tem a duração mínima do equivalente a 9 bimestres, incluindo uma parte letiva e uma parte de projeto.
+O The [nome] tem a duração mínima do equivalente a 9 bimestres, incluindo uma parte letiva e uma parte de projeto.
 
 ###### Artigo 5.º — Regras sobre a admissão no Ciclo de Estudos
 
@@ -143,13 +145,13 @@ O The Lisbon MBA International tem a duração mínima do equivalente a 9 bimest
 
 ###### Artigo 6.º — Condições e início de funcionamento
 
-1 - O The Lisbon MBA International entrou em funcionamento no ano letivo 2009-2010.
+1 - O The [nome] entrou em funcionamento no ano letivo 2009-2010.
 
-2 - O The Lisbon MBA International decorre nas instalações da Católica Lisbon School of Business & Economics e da Nova School of Business and Economics enquanto a Fundação Ulisses, entidade gestora do programa, não possuir instalações próprias.
+2 - O The [nome] decorre nas instalações da [nome] of Business & Economics e da Nova School of Business and Economics enquanto a [nome], entidade gestora do programa, não possuir instalações próprias.
 
 ###### Artigo 7.º — Estrutura Curricular, Plano de Estudos e Créditos
 
-O The Lisbon MBA International organiza-se pelo Sistema Europeu de Unidades de Crédito (European Credit Transfer and Accumulation System-ECTS) e funciona em regime bimestral. O The Lisbon MBA International na sua parte letiva tem a duração mínima de 6 bimestres.
+O The [nome] organiza-se pelo Sistema Europeu de Unidades de Crédito (European Credit Transfer and Accumulation System-ECTS) e funciona em regime bimestral. O The [nome] na sua parte letiva tem a duração mínima de 6 bimestres.
 
 1 - O programa completo é composto por 93 créditos, um número de créditos que reflete o número de horas lecionadas e a carga de trabalho suplementar no exterior da sala de aula, sendo 60 ECTS correspondentes à parte letiva e 33 para a realização de um trabalho de projeto, dissertação ou relatório final do estágio profissional realizado.
 
@@ -179,7 +181,7 @@ O prazo máximo para conclusão do mestrado - parte letiva - é de 10 bimestres 
 
 ###### Artigo 11.º — Processo de nomeação do Orientador e regras a observar na orientação
 
-1 - A nomeação do (s) orientador (es) do trabalho de projeto, dissertação ou relatório final do estágio profissional realizado é responsabilidade dos Presidentes do Conselho Científico das duas Escolas, que a podem delegar no Conselho Coordenador do Programa, composto pelos dois Diretores Académicos (um por escola) e pelo Diretor Executivo da Fundação Ulisses, entidade gestora do Programa.
+1 - A nomeação do (s) orientador (es) do trabalho de projeto, dissertação ou relatório final do estágio profissional realizado é responsabilidade dos Presidentes do Conselho Científico das duas Escolas, que a podem delegar no Conselho Coordenador do Programa, composto pelos dois Diretores Académicos (um por escola) e pelo Diretor Executivo da [nome], entidade gestora do Programa.
 
 2 - A orientação pode ser assegurada em regime de coorientação quando tal seja autorizado pelo Conselho Coordenador do Programa, nomeadamente nos casos em que o projeto decorre do estágio efetuado.
 
@@ -201,7 +203,7 @@ O prazo máximo para conclusão do mestrado - parte letiva - é de 10 bimestres 
 
 1 - O trabalho de projeto, dissertação ou relatório final do estágio profissional será objeto de apreciação e discussão pública por um Júri.
 
-2 - O Júri é constituído por 3 a 5 professores especialistas no domínio em que se insere o trabalho de projeto, sendo que deve incluir pelo menos um professor da Nova School of Business and Economics ou da Católica Lisbon School of Business & Economics e incluir o orientador ou orientadores do trabalho de projeto.
+2 - O Júri é constituído por 3 a 5 professores especialistas no domínio em que se insere o trabalho de projeto, sendo que deve incluir pelo menos um professor da Nova School of Business and Economics ou da [nome] of Business & Economics e incluir o orientador ou orientadores do trabalho de projeto.
 
 3 - O Júri é nomeado, sob proposta do Conselho de Coordenação do Programa e ratificado pelo menos por um dos Conselhos Científicos das escolas.
 
@@ -219,7 +221,7 @@ O prazo máximo para conclusão do mestrado - parte letiva - é de 10 bimestres 
 
 1 - Pela conclusão da Parte letiva será atribuída uma classificação final, correspondente à média ponderada, em função dos créditos das classificações obtidas nas unidades curriculares.
 
-2 - A Classificação final do The Lisbon MBA é calculada como a média ponderada da classificação da parte letiva (arredondada às centésimas), com um peso de 65 %, e da classificação da parte não letiva, com um peso de 35 %.
+2 - A Classificação final do The [nome] é calculada como a média ponderada da classificação da parte letiva (arredondada às centésimas), com um peso de 65 %, e da classificação da parte não letiva, com um peso de 35 %.
 
 ###### Artigo 17.º — Elementos que constam obrigatoriamente dos diplomas e cartas de curso
 
@@ -245,7 +247,7 @@ O prazo de Emissão da Carta de Curso e suas Certidões e do Suplemento ao Diplo
 
 ###### Artigo 20.º — Numerus clausus
 
-O numerus clausus é estipulado anualmente e dependerá da decisão do Diretor da Católica Lisbon School of Business & Economics e do Diretor da Nova School of Business and Economics sobre proposta do Conselho de Coordenação da Fundação Ulisses, gestora do Programa.
+O numerus clausus é estipulado anualmente e dependerá da decisão do Diretor da [nome] of Business & Economics e do Diretor da Nova School of Business and Economics sobre proposta do Conselho de Coordenação da [nome], gestora do Programa.
 
 ###### Artigo 21.º — Calendário escolar
 
@@ -255,7 +257,7 @@ O numerus clausus é estipulado anualmente e dependerá da decisão do Diretor d
 
 ###### Artigo 22.º — Propinas
 
-1 - São devidas propinas pela matrícula e inscrição, cujo montante total será fixado pela Comissão Executiva da Fundação Ulisses.
+1 - São devidas propinas pela matrícula e inscrição, cujo montante total será fixado pela Comissão Executiva da [nome].
 
 2 - O Diretor Executivo determinará a parte das propinas a pagar em cada um dos momentos da matrícula e inscrição.
 
@@ -263,9 +265,9 @@ O numerus clausus é estipulado anualmente e dependerá da decisão do Diretor d
 
 ###### Artigo 23.º — Financiamento
 
-1 - O The Lisbon MBA é financiado através das respetivas propinas.
+1 - O The [nome] é financiado através das respetivas propinas.
 
-2 - Constituem ainda receitas do The Lisbon MBA os valores arrecadados provenientes de comparticipações ou donativos do Estado e de instituições públicas ou privadas destinados ao seu funcionamento.
+2 - Constituem ainda receitas do The [nome] os valores arrecadados provenientes de comparticipações ou donativos do Estado e de instituições públicas ou privadas destinados ao seu funcionamento.
 
 ###### Artigo 24.º — Casos omissos
 
@@ -277,7 +279,7 @@ O presente regulamento vigora a partir do ano letivo 2009/2010.
 
 ## ANEXO — (a que se refere o artigo 8.º)
 
-The Lisbon MBA
+The [nome]
 
 (registado na Direção-Geral do Ensino Superior com o número R/A-CR 200 /2010)
 
@@ -285,9 +287,9 @@ Estrutura curricular e plano de estudos apresentados nos termos das normas técn
 
 1 - Estabelecimento de ensino: Universidade Nova de Lisboa e Universidade Católica Portuguesa
 
-2 - Unidade orgânica (faculdade, escola, instituto, etc.): Nova School of Business and Economics e Católica Lisbon School of Business & Economics
+2 - Unidade orgânica (faculdade, escola, instituto, etc.): Nova School of Business and [nome] of Business & Economics
 
-3 - Curso: The Lisbon MBA
+3 - Curso: The [nome]
 
 4 - Grau ou diploma: Mestre
 
@@ -307,13 +309,13 @@ Estrutura curricular e plano de estudos apresentados nos termos das normas técn
 
 Universidade Nova de Lisboa/Universidade Católica Portuguesa
 
-Nova School of Business & Economics/Católica Lisbon - School of Business & Economics
+Nova School of Business & Economics/[nome] - School of Business & Economics
 
 Gestão de Empresas
 
 Mestrado
 
-The Lisbon MBA International
+The [nome]
 
 QUADRO 2
 

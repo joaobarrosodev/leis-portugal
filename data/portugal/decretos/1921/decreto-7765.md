@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7765-1921-574743
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7765-1921-574743
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/21800/12841284.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:13:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 187550c5e9497875411284ac3c7bdd813cdd7d61c717922ea27f3b99a623a277
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:13:46Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7765
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/21800/12841284.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/21800/12841284.pdf)
+
+Tendo o Ministério do Trabalbo solicitado ao da Guerra a nomeação de médicos militares para otorrerem às necessidades do serviço no mesmo Ministério;
+
+Atendendo a que o Ministério da Guerra não tem oficiais médicos em número suficiente para o serviço militar, precisando por isso de recorrer a numerosos médicos milicianos e contratados; .
+
+Atendendo à necessidade de velar pela regular 6 conveniento assistência médica dos povos, evitando perturbações inconvenientes ao serviço, e à ordem o saúde públicas:
+
+Ilei por bem, sob proposta do Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º Quando a Direeção Geral de Saúde do Ministério do Trabalho informe ser indispensável suprir a falta de médicos, ao serviço do mesmo Ministério, serão convocados para serviço extraordinário, pela Secretaria da Guerra, o número de oficiais médicos milicianos queforem requisitados.
+
+§ 1.º Essa convocação será feita de preferência entre os oficiais médicos milicianos que se oferecerem.
+
+8 2.º Quando não haja médicos oferecidos a convocação será teita por escala, com exclusão daqueles que estivorem prestando serviço militar.
+
+Art. 2.º Aos médicos milicianos convocados para êste serviço serão abonados todos os vencimentos ordinários e estraordinários, come se fôssem convocados para serviço prôpriamente militar na localidade da sua residência, ou fora dessa localidade.
+
+Art. 3.º Todas as despesas a fazer com transportes, vencimentos e quaisquer outros resultantes do desempenho dêsse serviço serão pagas pelo Ministério do Trabalho.
+
+Art. 4.º Este decroto ontra imediatamente em vigor, e revoga toda a legislação em contrário.
+
+O Ministro da Guerra o faça pablicar. Paços do Govêrno da República, 18 de Outubro de 1921. — AntTÔNIO Josi DE ALMEIDA — António Maria de Freitas Soares.

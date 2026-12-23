@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2220-1920-630205
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2220-1920-630205
+  content_url: https://files.diariodarepublica.pt/1s/1920/03/06200/05300530.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:38:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f307af17755765c03b9e1622bfe9b7735b67db03c43886c5d6847c86b02cb774
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:38:56Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2220
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/03/06200/05300530.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/03/06200/05300530.pdf)
+
+Tendo o Ministro do Trabalho concedido à Câmara Municipal do concelho de Águeda, pela portaria n.º 1:892$, de 2 de Junho de 1919, o subsídio de 5.000$ destinado a reparações na estrada que liga Mouriscas a Pedaçães, circunda esta povoação e vai entroncar na estrada nacional; e |
+
+Verificando-se que o caminho que parte de Pedaçães, circunda pelo sul êste lugar e vai ligar com a estrada da Mourisca no sítio de Mato-Crespo necessita de urgente reparação e alargamento: ,
+
+Manda o CGovêrno da República Portuguesa, pelo Ministro do Trabalho, conceder -autorização à referida Cãmara Municipal de Águeda para despender da mencionada verba de 5.000$ a quantia que possa fazer face às despesas de reparação e alargamento do aludido caminho que de Pedaçães vai a Mato-Orespo, estrada de Mourisca a Pedaçães, continuando a citada corporação administrativa obrigada ao cumprimento do disposto no n.º 3.º da já referida portaria n.º 1:825.
+
+Paços do Govêrno da República, 26 de Março de 1920. — O Ministro do Trabalho, Bartolomeu de Sousa Severino. EA ASA AAA LAVA TAVA A AVAVAVA TAVA ATATAVA AVAVAVA ASA A dec

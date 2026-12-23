@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -642,7 +644,7 @@ c) Redução acrescida de 5 % nas taxas camarárias, caso o empresário crie o s
 
 11 - A instalação de floreiras na área contígua à fachada do estabelecimento, a qual se define nos termos previstos em regulamento próprio, fica isenta do pagamento de taxas.
 
-12 - Estão ainda isentas do pagamento de taxas no Aeródromo Municipal Cosme Pedrógão:
+12 - Estão ainda isentas do pagamento de taxas no Aeródromo Municipal [nome]:
 
 a) Taxas de aterragem e descolagem as operações de aeronaves em serviço das entidades referidas no n.º 2, do artigo 24.º, do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro, bem como aquelas ao serviço das entidades referidas no n.º 4, do artigo 26.º, do mesmo diploma legal;
 
@@ -658,11 +660,11 @@ f) Taxa de Estacionamento em Placa em localização a definir para o efeito e me
 
 g) Taxa de Estacionamento em Placa em localização a definir para o efeito e mediante disponibilidade da mesma, sendo também aplicável uma redução de 50 %, relativamente a operações de aterragem e de descolagem às aeronaves que, não sendo propriedade daquelas associações referidas no número anterior, o piloto comandante seja sócio ativo das mesmas;
 
-h) Taxa no total de nove horas mensais para Realização de Testes Dinâmicos em Veículos, as empresas com sede e ocupação de espaço no Aeródromo Municipal Cosme Pedrógão - Santarém.
+h) Taxa no total de nove horas mensais para Realização de Testes Dinâmicos em Veículos, as empresas com sede e ocupação de espaço no Aeródromo Municipal [nome] - Santarém.
 
 13 - Aplica-se ainda uma redução de taxa de 50 % relativamente a operações de Aterragem e de Descolagem, com aeronaves que realizem voos locais, de experiência, de ensaio de material, de instrução, de treino ou de exame, conforme disposto no n.º 5, do artigo 26.º, do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro.
 
-14 - Ainda no que concerne ao Aeródromo Municipal Cosme Pedrógão - Santarém, aplicam-se as seguintes reduções às taxas de ocupação de terreno, previstas no n.º 4 do artigo 157.º da Tabela de Taxas:
+14 - Ainda no que concerne ao Aeródromo Municipal [nome] - Santarém, aplicam-se as seguintes reduções às taxas de ocupação de terreno, previstas no n.º 4 do artigo 157.º da Tabela de Taxas:
 
 a) Projetos de investimento com valor superior a 500.000 € e inferior a 1.000.000 €, que assegurem, cumulativamente, a criação e manutenção de, pelo menos, 10 postos de trabalho líquidos, durante 5 anos - redução de 40 %;
 
@@ -690,7 +692,7 @@ c) As operações de carga e descarga, nos termos do capítulo III do Regulament
 
 18 - Podem ainda ser isentos de taxas, incluindo pela ocupação do espaço público, a realização de filmagens, sessões fotográficas e similares quando reconhecidas como de relevante interesse público, através de deliberação fundamentada da Câmara Municipal.
 
-19 - Estão isentas do pagamento da taxa de Aterragem ou Descolagem e de Estacionamento no Aeródromo Municipal Cosme Pedrógão, as operações previstas nas alíneas a), b) e c) do n.º 4 do artigo 26.º do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro, até ao máximo de 48 horas após aterragem da aeronave desde que o aeródromo não seja a sua base.
+19 - Estão isentas do pagamento da taxa de Aterragem ou Descolagem e de Estacionamento no Aeródromo Municipal [nome], as operações previstas nas alíneas a), b) e c) do n.º 4 do artigo 26.º do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro, até ao máximo de 48 horas após aterragem da aeronave desde que o aeródromo não seja a sua base.
 
 20 - Aplica-se ainda uma redução de 50 % a aeronaves que realizem voos locais, de experiência, de ensaio de material, de instrução, de treino ou de exame, conforme disposto no n.º 5, do artigo 26.º, do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro.
 
@@ -1753,8 +1755,8 @@ O presente Regulamento e Tabela de Taxas entra em vigor 15 dias após a sua publ
 | g) Construção de muros de vedação, por metro linear | 106,30 € |  |
 | h) Construção de anexos (arrecadações, garagens, e outros de natureza idêntica ou similar), por metro quadrado de área bruta de construção | 218,29 € |  |
 | i) Execução de arranjos exteriores (pavimentos, jardins, e outros de natureza idêntica ou similar) por metro quadrado | 63,97 € |  |
-|  | CAPÍTULO XXIXAERÓDROMO MUNICIPAL COSME PEDRÓGÃO |  |
-| 157.º | Aeródromo Municipal Cosme Pedrógão |  |
+|  | CAPÍTULO XXIXAERÓDROMO MUNICIPAL [nome] |  |
+| 157.º | Aeródromo Municipal [nome] |  |
 | 1 - Taxas de aterragem ou descolagem: |  |  |
 | a) Por cada operação de aterragem do nascer ao pôr-do-sol, por tonelada | 2,00 € |  |
 | b) Por cada operação de descolagem do nascer ao pôr-do-sol, por tonelada | 2,00 € |  |
@@ -3067,8 +3069,8 @@ Consultas a entidades terceiras (custo por Consulta)
 |  | h) Construção de anexos (arrecadações, garagens, e outros de natureza idêntica ou similar), por metro quadrado de área bruta de construção | 218,29 € | 218,29 € |  |  |  | X | 218,29 € |  |  |  |  |  | 0,00 € | 0,00 € | 0,00 € | 0,00 € |  | 0,00 € |  | 0,00 € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  |
 |  | i) Execução de arranjos exteriores (pavimentos, jardins, e outros de natureza idêntica ou similar) por metro quadrado | 63,97 € | 63,97 € |  |  |  | X | 63,97 € |  |  |  |  |  | 0,00 € | 0,00 € | 0,00 € | 0,00 € |  | 0,00 € |  | 0,00 € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  |
 |  | CAPÍTULO XXIX |  | --- |  |  |  |  |  |  |  |  |  | - | --- | --- | --- | 0,00 € |  | --- |  | --- |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  |
-|  | Aeródromo Municipal Cosme Pedrógão |  | --- |  |  |  |  |  |  |  |  |  | - | --- | --- | --- | 0,00 € |  | --- |  | --- |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  |
-| 157.º | Aeródromo Municipal Cosme Pedrógão |  | --- |  |  |  |  |  |  |  |  |  | - | --- | --- | --- | 0,00 € |  | --- |  | --- |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  |
+|  | Aeródromo Municipal [nome] |  | --- |  |  |  |  |  |  |  |  |  | - | --- | --- | --- | 0,00 € |  | --- |  | --- |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  |
+| 157.º | Aeródromo Municipal [nome] |  | --- |  |  |  |  |  |  |  |  |  | - | --- | --- | --- | 0,00 € |  | --- |  | --- |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  |
 |  | 1 - Taxas de aterragem ou descolagem |  | --- |  |  |  |  |  |  |  |  |  | - | --- | --- | --- | 0,00 € |  | --- |  | --- |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  |
 |  | a) Por cada operação de aterragem do nascer ao pôr-do-sol, por tonelada | 2,00 € | 2,00 € |  |  |  | X | 2,00 € |  |  |  |  |  | 0,00 € | 0,00 € | 0,00 € | 0,00 € |  | 0,00 € |  | 0,00 € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  |
 |  | b) Por cada operação de descolagem do nascer ao pôr-do-sol, por tonelada | 2,00 € | 2,00 € |  |  |  | X | 2,00 € |  |  |  |  |  | 0,00 € | 0,00 € | 0,00 € | 0,00 € |  | 0,00 € |  | 0,00 € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  | - € |  |

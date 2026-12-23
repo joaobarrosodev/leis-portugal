@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ Luísa Maria Neves Salgueiro, Presidente da Câmara Municipal de Matosinhos, ao 
 
 Assim, nos termos e para os efeitos do disposto nos artigos 139.º e 140.º do Código do Procedimento Administrativo, publica-se em anexo a versão final do Regulamento de Exploração de Modalidades Afins dos Jogos de Fortuna ou Azar do Município de Matosinhos, que entrará em vigor no 16.º dia imediatamente seguinte ao dia da sua publicação no Diário da República, podendo ser consultado no site institucional do Município em www.cm-matosinhos.pt, assim como no Boletim Municipal.
 
-E eu, Patrícia Rodrigues, Chefe de Divisão de Assuntos Jurídicos, subscrevi o presente aviso.
+E eu, [nome], Chefe de Divisão de Assuntos Jurídicos, subscrevi o presente aviso.
 
 18 de setembro de 2025. - A Presidente da Câmara, Dr.ª Luísa Salgueiro.
 
@@ -583,7 +585,7 @@ c) Proceder à verificação da identidade dos premiados.
 
 ## ANEXO E — Declaração para maiores de idade
 
-Nome ..., portador(a) do número de documento de identificação n.º ..., residente na Rua ..., n.º ..., em ... declaro, para os devidos efeitos, que recebi da Entidade ... o prémio do concurso denominado ..., que me foi atribuído no sorteio realizado em .../.../... e que é constituído por (descrição do prémio identificado no regulamento).
+Nome ..., portador(a) do número de documento de identificação n.º ..., residente na [morada] declaro, para os devidos efeitos, que recebi da Entidade ... o prémio do concurso denominado ..., que me foi atribuído no sorteio realizado em .../.../... e que é constituído por (descrição do prémio identificado no regulamento).
 
 Esta declaração não substitui, nem dispensa, o recibo que seja exigido pela promotora do concurso.
 
@@ -601,7 +603,7 @@ Data .../.../...
 
 ## ANEXO F — Declaração para menores de idade
 
-Nome ..., portador(a) do número de documento de identificação n.º ..., residente na Rua ..., n.º ..., em ..., declaro, para os devidos efeitos, que recebi da Entidade ... para ser entregue ao meu filho menor de idade (nome), o prémio do concurso denominado ..., que lhe foi atribuído no sorteio realizado em .../.../... e que é constituído por (descrição do prémio identificado no regulamento).
+Nome ..., portador(a) do número de documento de identificação n.º ..., residente na [morada], declaro, para os devidos efeitos, que recebi da Entidade ... para ser entregue ao meu filho menor de idade (nome), o prémio do concurso denominado ..., que lhe foi atribuído no sorteio realizado em .../.../... e que é constituído por (descrição do prémio identificado no regulamento).
 
 Esta declaração não substitui, nem dispensa, o recibo que seja exigido pela promotora do concurso.
 

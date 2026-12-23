@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3054580:por
 title: Portaria n.º 191/2010
 short_title: null
-summary: Graduação em capitão do tenente SAR NIM 23437392, Guilherme Peixoto
+summary: Graduação em capitão do tenente SAR NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Por Portaria de 20 de Novembro de 2009 de S. Ex.ª o major-general director de Administração de Recursos Humanos, no uso da subdelegação de competências do Exmo. tenente-general ajudante-general do Exército por delegação de S. Ex.ª o general chefe do Estado-Maior do Exército conferida pelo [Despacho n.º 4316/2007](https://diariodarepublica.pt/dr/detalhe/despacho/4316-2007-2526910) de 31 de Janeiro e publicado no Diário da República, 2.º série, n.º 49, de 9 de Março de 2007, foi graduado no posto de capitão titular, nos termos da alínea b) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) de 26 de Fevereiro, na redacção conferida pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444) de 06 de Março, conjugado com o n.º 2 do artigo 15.º do [Decreto-Lei n.º 251/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2009-490421) de 23 de Setembro, o:
 
-TEN SAR 23437392 - Guilherme Guimarães Peixoto
+TEN SAR [número] - [nome]
 
 Conta a graduação no posto de capitão titular desde 10 de Outubro de 2009, data a partir da qual lhe são devidos os respectivos vencimentos.
 

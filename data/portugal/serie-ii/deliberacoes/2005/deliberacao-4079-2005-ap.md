@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,37 +92,37 @@ Deliberação n.º 4079/2005 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria ... Autorização ... Ratificação ... Efeitos
 
-Paula Maria Caldeira ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 12-7-2005
+[nome] ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 12-7-2005
 
-Regina Maria Pimentel Ventura ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 18-7-2005
+[nome] ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 18-7-2005
 
-Ana Paula Feliciano da Eira ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 20-7-2005
+[nome] ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 20-7-2005
 
-Teresa Isabel Nepomuceno Ferreira Silva ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 25-7-2005
+[nome] ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 25-7-2005
 
-Virgínia Maria de Oliveira Vicente ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 27-7-2005
+[nome] ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 27-7-2005
 
-Maria Germana Conceição Caria Quendera ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 29-7-2005
+[nome] ... Auxiliar de acção médica ... 6-7-2005 ... 7-10-2005 ... 29-7-2005
 
-João Manuel Engrossa dos Santos ... Auxiliar de acção médica ... 15-4-2005 ... 7-10-2005 ... 9-5-2005
+[nome] ... Auxiliar de acção médica ... 15-4-2005 ... 7-10-2005 ... 9-5-2005
 
-Anabela Cordeiro Xavier ... Auxiliar de acção médica ... 13-7-2005 ... 7-10-2005 ... 3-8-2005
+[nome] ... Auxiliar de acção médica ... 13-7-2005 ... 7-10-2005 ... 3-8-2005
 
-Alexandre Miguel Lança Amador ... Auxiliar de acção médica ... 17-8-2005 ... 7-10-2005 ... 30-8-2005
+[nome] ... Auxiliar de acção médica ... 17-8-2005 ... 7-10-2005 ... 30-8-2005
 
-Emília Contreiras Colaço Brito ... Auxiliar de acção médica ... 23-8-2005 ... 7-10-2005 ... 5-9-2005
+[nome] ... Auxiliar de acção médica ... 23-8-2005 ... 7-10-2005 ... 5-9-2005
 
-Eugénia Maria Santos da Luz Viegas CasalinhoAuxiliar de acção médica ... 23-8-2005 ... 7-10-2005 ... 5-9-2005
+[nome] de acção médica ... 23-8-2005 ... 7-10-2005 ... 5-9-2005
 
-Maria Donatília Cavaleiro Vinagreiro ... Auxiliar de acção médica ... 23-8-2005 ... 7-10-2005 ... 5-9-2005
+[nome] ... Auxiliar de acção médica ... 23-8-2005 ... 7-10-2005 ... 5-9-2005
 
-Maria Júlia Soares Flora ... Auxiliar de acção médica ... 31-8-2005 ... 13-10-2005 ... 19-9-2005
+[nome] ... Auxiliar de acção médica ... 31-8-2005 ... 13-10-2005 ... 19-9-2005
 
-Naciolindo Mendonça Silva ... Auxiliar de acção médica ... 31-8-2005 ... 13-10-2005 ... 19-9-2005
+[nome] ... Auxiliar de acção médica ... 31-8-2005 ... 13-10-2005 ... 19-9-2005
 
-Maria Adelaide Santos Monte ... Auxiliar de acção médica ... 31-8-2005 ... 13-10-2005 ... 19-9-2005
+[nome] ... Auxiliar de acção médica ... 31-8-2005 ... 13-10-2005 ... 19-9-2005
 
-Florêncio Mamede Baltazar Costa ... Auxiliar de acção médica ... 7-10-2005 ... 27-10-2005 ... 17-10-2005
+[nome] ... Auxiliar de acção médica ... 7-10-2005 ... 27-10-2005 ... 17-10-2005
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

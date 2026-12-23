@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 632/2000. - Por deliberação do conselho de administração de 11 de Maio de 2000, é alterada, por motivos ponderosos, a constituição do júri do concurso n.º 50/99 - concurso externo geral de ingresso para a categoria de auxiliar de alimentação, aberto pelo aviso n.º 707/2000, publicado no Diário da República, 2.ª série, n.º 11, de 14 de Janeiro de 2000, ficando assim constituído:
 
-Presidente - Dr. Vítor Manuel Ferreira Seabra, administrador-delegado.
+Presidente - Dr. [nome], administrador-delegado.
 
 Vogais efectivos:
 
-Maria Matilde Afonso Silva Cardoso, enfermeira-directora.
+[nome], enfermeira-directora.
 
-Maria Celeste Cristóvão, chefe de serviços gerais.
+[nome], chefe de serviços gerais.
 
 Vogais suplentes:
 
-Manuel Pedro Marques Saraiva, encarregado de sector.
+[nome], encarregado de sector.
 
-Maria Rua Rodrigues Neto, encarregada de sector.
+[nome], encarregada de sector.
 
 Todos os elementos do júri fazem parte do quadro de pessoal do Hospital de Sousa Martins, Guarda.
 

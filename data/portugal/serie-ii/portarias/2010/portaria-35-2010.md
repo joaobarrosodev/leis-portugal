@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:800723:por
 title: Portaria n.º 35/2010
 short_title: null
-summary: Promoção ao posto de COR do TCOR NAV 032463-K, Miguel Paulo Sousa Gonçalves, e do TCOR NAV 032467-B, Cristóvão dos
-  Santos Pinto Mendes
+summary: Promoção ao posto de COR do TCOR NAV [número], [nome], e do TCOR NAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +102,11 @@ Quadro de Oficiais NAV
 
 Coronel:
 
-TCOR NAVADCN 032463-K, Miguel Paulo de Sousa Gonçalves, DGPA
+TCOR NAVADCN [número], [nome], DGPA
 
-TCOR NAV Q 032467-B, Cristovão dos Santos Pinto Mendes, AM1
+TCOR NAV Q [número], [nome], AM1
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação adido em comissão normal do COR NAV 019759-K José Luís Romão Alves Mendes, verificada em 15DEZ09.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação adido em comissão normal do COR NAV [número] [nome], verificada em 15DEZ09.
 
 Contam a antiguidade e os efeitos administrativos desde 15DEZ09.
 

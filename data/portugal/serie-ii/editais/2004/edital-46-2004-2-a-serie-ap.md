@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,29 +110,29 @@ Caminho de servidão.
 
 Sul:
 
-Maria Margarida Guimarães Vieira de Araújo;
+[nome];
 
-José Oliveira Peixoto;
+[nome];
 
-Manuel Loureiro Duarte;
+[nome];
 
-Francisco Fernandes da Silva;
+[nome];
 
-António Fernandes da Silva.
+[nome].
 
 Nascente:
 
-Rosa Fernandes da Silva;
+[nome];
 
-José Gomes.
+[nome].
 
 Poente:
 
-Teresa Helena de Oliveira Ferrete;
+[nome];
 
-Francisco Martins;
+[nome];
 
-Francisco Sá Malheiro;
+[nome];
 
 Caminho de servidão
 

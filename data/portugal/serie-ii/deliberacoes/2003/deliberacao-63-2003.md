@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 63/2003. - Por deliberação do conselho de administração de 5 de Fevereiro de 2002:
 
-Susana Isabel Mendes das Neves dos Santos, enfermeira graduada do quadro do Hospital de Garcia de Orta - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 8 de Fevereiro de 2002.
+[nome], enfermeira graduada do quadro do Hospital de Garcia de Orta - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 8 de Fevereiro de 2002.
 
 17 de Dezembro de 2002. - A Directora de Gestão de Recursos Humanos, Maria Helena Filipe.

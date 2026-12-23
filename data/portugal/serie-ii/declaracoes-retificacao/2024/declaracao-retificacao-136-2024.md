@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 136/2024
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 1570/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1570-2024-840715788), de 31 de janeiro, inserto no Diário da República, 2.ª série, n.º 28, p. 164, retifica-se que onde se lê «[...] licenciada Raquel de Almeida Ferreira Duarte Bessa de Melo, para o cargo de Diretora do Centro de Saúde Pública Doutor Gonçalves Ferreira [...]» deve ler-se «[...] doutorada Raquel de Almeida Ferreira Duarte Bessa de Melo, para o cargo de diretora do Centro de Saúde Pública Doutor Gonçalves Ferreira [...]».
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 1570/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1570-2024-840715788), de 31 de janeiro, inserto no Diário da República, 2.ª série, n.º 28, p. 164, retifica-se que onde se lê «[...] licenciada [nome], para o cargo de Diretora do Centro de Saúde Pública Doutor [nome] [...]» deve ler-se «[...] doutorada [nome], para o cargo de diretora do Centro de Saúde Pública Doutor [nome] [...]».
 
 14 de fevereiro de 2024. - O Presidente do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., Fernando de Almeida.
 

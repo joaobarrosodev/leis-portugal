@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8080
 title: Autorização da CNPD n.º 1847/2008
 short_title: null
-summary: CARLOS ALBERTO GARRIDO MARTINS (ARMEIRO) — Videovigilância - Loja
+summary: '[nome] (ARMEIRO) — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS ALBERTO GARRIDO MARTINS (ARMEIRO)'
+- 'Entidade: [nome] (ARMEIRO)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,8 +82,8 @@ Processo n.° 2828/07 2.
 3.
 4.
 AUTORIZAÇÃO N.º1897/2008 1 - Pedido
-Carlos Alberto Garrido Martins veio notificar junto da Comissão Nacional de
-Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas no Bairro Operário, Rua do Alentejo, n.°3, na Moita.
+[nome] veio notificar junto da Comissão Nacional de
+Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas no [morada].
 Segundo informações fornecidas pelo requerente, o sistema é composto por duas câmaras fixas, que procedem à captação e gravação de imagem, as quais irão captar imagens da entrada e interior da oficina de armas de fogo.
 O requerente declara que não existe comissão de trabalhadores.
 II - Análise
@@ -113,7 +113,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.º 6 e 117.°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12., n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.° 2, e 28.°, n.° 1, alínea a), da Lei n.° 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Carlos Alberto Garrido Martins
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo' 11.° da Lei n.° 67/98.
@@ -131,7 +131,7 @@ H. A recolha de imagens deve confinar-se ao perímetro da propriedade e não pod
 I. As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras incidir sobre estes durante a actividade laboral (cf. artigo 20.º do Código do Trabalho).
 Lisboa, 15 Setembro 2008
 Ana Roque
-Carlos Campos Lobo
+[nome] Campos Lobo
 сШи
 Eduardo Campos (relator)
 Helena Delgado António

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:72816
 title: Autorização da CNPD n.º 202/2015
 short_title: null
-summary: Rodrigo José Martins de Sousa Peres — Esutudo observacional subordinado ao tema "Bullying e Estratégias de Coping
-  dos Jovens na Prática Desportiva Escolar.
+summary: '[nome] — Esutudo observacional subordinado ao tema "Bullying e Estratégias de Coping dos Jovens na Prática Desportiva
+  Escolar.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rodrigo José Martins de Sousa Peres'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 202 12015
 Pedido
-Rodrigo José Martins de Sousa Peres notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD), no âmbito da sua tese de doutoramento, um tratamento de dados pessoais com a finalidade de realizar um estudo observacional subordinado ao tema "Bullying e Estratégias de Coping dos Jovens na Prática Desportiva Escolar".
 O estudo consiste na aplicação de um questionário em sala de aula e na realização de entrevistas.
 Os participantes no estudo serão alunos de idade compreendida entre os 10-15 anos, voluntários e inscritos no Clube do Desporto Escolar de diferentes escolas. A amostra estimada para aplicação do questionário será de cerca de 500 alunos de 10 escolas do ensino básico (2° e 3° ciclos). As entrevistas aprofundadas, de tipo retrospetivo, relativas ao Estudo de Caso, envolverão 20/30 alunos.
@@ -116,7 +116,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS m.
 Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7°, do n.º 1 do artigo 27°, da alínea a) do n.º 1 do artigo 28° e do artigo 30°, todos da LPD, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Rodrigo José Martins de Sousa Peres
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre bullying e estratégias de coping dos jovens na prática desportiva escolar
 Categoria de dados pessoais tratados: Idade, género, ano de escolaridade, modalidade desportiva praticada no desporto escolar, sentimentos e vivências pessoais relativamente a situações de bullying em contexto de desporto escolar
 Entidades a quem podem ser comunicados: Não há.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2110018:por
 title: Portaria n.º 31/2009
 short_title: null
-summary: Extensão de encargos - Escola Básica dos 2.º e 3.º Ciclos João Villaret
+summary: Extensão de encargos - Escola Básica dos 2.º e 3.º Ciclos [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Portaria n.º 31/2009
 
-Considerando que o contrato de execução da empreitada de construção civil, instalações eléctricas, mecânicas e arranjos exteriores para substituição das instalações da Escola Básica dos 2.º e 3.º Ciclos João Villaret tem execução financeira plurianual, torna-se necessário a publicação no Diário da República de portaria conjunta de extensão de encargos dos Ministérios das Finanças e da Administração Pública e da Educação, nos termos dos n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
+Considerando que o contrato de execução da empreitada de construção civil, instalações eléctricas, mecânicas e arranjos exteriores para substituição das instalações da Escola Básica dos 2.º e 3.º Ciclos [nome] tem execução financeira plurianual, torna-se necessário a publicação no Diário da República de portaria conjunta de extensão de encargos dos Ministérios das Finanças e da Administração Pública e da Educação, nos termos dos n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-Considerando que a empreitada acima referida foi adjudicada à firma Sá Machado & Filhos, S. A., pelo montante de (euro) 5 219 748, com IVA incluído;
+Considerando que a empreitada acima referida foi adjudicada à firma [nome] & Filhos, S. A., pelo montante de (euro) 5 219 748, com IVA incluído;
 
 Considerando que o início desta empreitada ocorreu no passado dia 6 de Novembro de 2008, por razões de urgência, com vista à criação de condições para o normal e regular funcionamento da escola, prevendo-se, neste sentido, a sua conclusão no prazo de 12 meses, após aquela data:
 

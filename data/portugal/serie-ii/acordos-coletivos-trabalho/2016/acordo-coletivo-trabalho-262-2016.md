@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ A Lei Geral do Trabalho em Funções Públicas, aprovada em anexo pela [Lei n.º
 
 Considerando que o n.º 3 do artigo 105.º da Lei Geral do Trabalho em Funções Públicas prevê que o limite do período normal de trabalho pode ser reduzido por instrumento de regulamentação coletiva de trabalho.
 
-Considerando ainda as especificidades dos serviços que as autarquias locais prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos e aos interesses legítimos dos trabalhadores, o Município de Tabuaço empenhado na maior eficácia e eficiência dos serviços municipais, entende que a matéria da organização e duração do tempo de trabalho é merecedora de concreto ajustamento à realidade e especificidades desta Autarquia, justificando, por isso, a celebração de Acordo que introduza o necessário ajustamento dos períodos de duração, semanal e diária de trabalho, às concretas necessidades e exigências dos serviços, proporcionando, em simultâneo, melhores condições de trabalho e de conciliação entre a vida profissional e pessoal dos seus trabalhadores, elevando, desse modo, os níveis de motivação e produtividade, pelo que é estabelecido, neste contexto, e ao abrigo do disposto no artigo 364.º da Lei Geral do Trabalho em Funções Públicas, o presente Acordo Coletivo de Empregador Público entre o Município de Tabuaço, representado pelo Presidente da Câmara Municipal, Carlos André Teles Paulo de Carvalho, e o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado pelos dirigentes sindicais Júlia Maria Bogas Marques Coelho e Rui António Ventura Simões.
+Considerando ainda as especificidades dos serviços que as autarquias locais prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos e aos interesses legítimos dos trabalhadores, o Município de Tabuaço empenhado na maior eficácia e eficiência dos serviços municipais, entende que a matéria da organização e duração do tempo de trabalho é merecedora de concreto ajustamento à realidade e especificidades desta Autarquia, justificando, por isso, a celebração de Acordo que introduza o necessário ajustamento dos períodos de duração, semanal e diária de trabalho, às concretas necessidades e exigências dos serviços, proporcionando, em simultâneo, melhores condições de trabalho e de conciliação entre a vida profissional e pessoal dos seus trabalhadores, elevando, desse modo, os níveis de motivação e produtividade, pelo que é estabelecido, neste contexto, e ao abrigo do disposto no artigo 364.º da Lei Geral do Trabalho em Funções Públicas, o presente Acordo Coletivo de Empregador Público entre o Município de Tabuaço, representado pelo Presidente da Câmara Municipal, Carlos André Teles Paulo de Carvalho, e o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado pelos dirigentes sindicais [nome].
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -425,10 +427,10 @@ Carlos André Teles Paulo de Carvalho, na qualidade de Presidente da Câmara Mun
 
 Pela Associação Sindical:
 
-José Manuel Lopes Catalino e Rui António Ventura Simões, ambos na qualidade de membros da Direção Nacional mandatados nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], ambos na qualidade de membros da Direção Nacional mandatados nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
 Depositado em 26 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 134/2016, a fls. 22 do Livro n.º 2.
 
-26 de fevereiro de 2016. - A Subdiretora-Geral (No âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), Sílvia Gonçalves.
+26 de fevereiro de 2016. - A Subdiretora-Geral (No âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), [nome].
 
 209445924

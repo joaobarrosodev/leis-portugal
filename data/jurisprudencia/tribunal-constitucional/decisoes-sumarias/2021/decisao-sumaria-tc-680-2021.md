@@ -170,7 +170,7 @@ Sem embargo, os princípios acima elencados, na sua vertente dissuasora do agent
 
 Posto isto,
 
-Dos factos dados como provados – com os quais o recorrente não se conforma, como adiante melhor explanará –, ressumbra que a ofendida Viviana não praticou, mas sim sofreu o ato sexual de cópula por parte do recorrente.
+Dos factos dados como provados – com os quais o recorrente não se conforma, como adiante melhor explanará –, ressumbra que a ofendida [nome] não praticou, mas sim sofreu o ato sexual de cópula por parte do recorrente.
 
 Leia-se o ponto 12 dos factos provados: De seguida, o arguido despiu as calças e as cuecas que trazia vestidas, e deitou-se sobre a ofendida, que se encontrava deitada no banco da frente do passageiro e, introduziu o pénis ereto na vagina da ofendida, com força, ao mesmo tempo que a ofendida lhe pedia para parar.
 
@@ -188,9 +188,9 @@ C. O recorrente viu o seu recurso parcialmente proceder, quanto à medida concre
 
 ‘(…)
 
-Atendendo às explanações retro e analisados os factos provados, dúvidas não restam em como o arguido praticou o crime pelo qual se mostra acusado, porquanto, contra a vontade da ofendida, constrangendo-a, teve com a mesma relação de cópula. Isto é, contrariamente ao afirmado pelo mesmo, manteve relações sexuais com a Viviana, não consentidas, mas constrangidas e dolorosas.
+Atendendo às explanações retro e analisados os factos provados, dúvidas não restam em como o arguido praticou o crime pelo qual se mostra acusado, porquanto, contra a vontade da ofendida, constrangendo-a, teve com a mesma relação de cópula. Isto é, contrariamente ao afirmado pelo mesmo, manteve relações sexuais com a [nome], não consentidas, mas constrangidas e dolorosas.
 
-Pois que, como é, assertivamente, referido no acórdão recorrido, “tendo em consideração o supra explanado, e a matéria de facto provada, nomeadamente a constante nos n.os 7 a 13, não existem dúvidas que o arguido A. praticou um crime de violação, p. e p. pelo art. 164.º, n.º 1, do Código Penal, na redação atual, n.º 2, à data da prática dos factos, sendo autor dos factos típicos traduzidos na prática de cópula, introdução do pénis ereto na vagina, com a menor Viviana contra a vontade desta.
+Pois que, como é, assertivamente, referido no acórdão recorrido, “tendo em consideração o supra explanado, e a matéria de facto provada, nomeadamente a constante nos n.os 7 a 13, não existem dúvidas que o arguido A. praticou um crime de violação, p. e p. pelo art. 164.º, n.º 1, do Código Penal, na redação atual, n.º 2, à data da prática dos factos, sendo autor dos factos típicos traduzidos na prática de cópula, introdução do pénis ereto na vagina, com a menor [nome] contra a vontade desta.
 
 Os atos praticados contra a vítima surgem atentatórios do próprio sujeito, na medida em que as componentes humanas são incindíveis. Sempre a ofensa sexual atinge a própria dignidade das vítimas, invadindo não apenas o seu corpo, mas também, aí deixando marcas indeléveis, o seu íntimo.
 

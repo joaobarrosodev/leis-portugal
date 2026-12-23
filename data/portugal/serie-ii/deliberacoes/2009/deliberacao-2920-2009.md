@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -769,7 +771,7 @@ b) Os futuros espaços verdes, não assinalados na Planta de Zonamento - Qualifi
 
 c) Os vazios sobrantes decorrentes da construção de infra-estruturas viárias.
 
-2 - Sem prejuízo dos usos e ocupação actuais e da legislação geral aplicável, nomeadamente do regime da RAN e REN, estabelecem-se para estes espaços as seguintes disposições:
+2 - Sem prejuízo dos usos e ocupação actuais e da legislação geral aplicável, nomeadamente do regime da [nome], estabelecem-se para estes espaços as seguintes disposições:
 
 a) É interdito o loteamento urbano ou novas construções, excepto as inerentes à ampliação dos edifícios existentes e desde que a área bruta de construção não ultrapasse 50 % da preexistente;
 
@@ -875,7 +877,7 @@ d) Descargas de entulho, instalação de lixeiras, parques de sucata e depósito
 
 A rede viária da área de intervenção do Plano, constante na Planta de Zonamento - Rede Viária e Mobilidade, é hierarquizada de acordo com as suas funções actuais e futuras em:
 
-a) Distribuidoras principais - estabelecem as conexões com os diferentes sectores da área do Plano e integram a circular externa de Lamego (CEL), a Avenida de Afonso Henriques e a ligação ao nó Sul da A24, constituída pelas Ruas de Macário de Castro e de Cardoso Avelino, Ruas de Alexandre Herculano e do Desterro e antiga EN 226;
+a) Distribuidoras principais - estabelecem as conexões com os diferentes sectores da área do Plano e integram a circular externa de Lamego (CEL), a Avenida de Afonso Henriques e a ligação ao nó Sul da A24, constituída pelas Ruas de [nome], Ruas de [nome] e antiga EN 226;
 
 b) Distribuidoras secundárias - relacionam os principais nós da rede de distribuição principal com as vias de acesso local que percorrem a Cidade;
 
@@ -975,7 +977,7 @@ f) Zonas com risco de erosão.
 
 As áreas de valores naturais identificadas na área do Plano, em função do grau de protecção estabelecido dividem-se em:
 
-a) Rede Natura 2000 - o solo rural integrado no Sítio PTCON0025-Serra de Montemuro;
+a) Rede Natura 2000 - o solo rural integrado no Sítio [morada]-Serra de Montemuro;
 
 b) Áreas de protecção prioritária - integrando os habitats mais sensíveis, vale do rio Balsemão e cordões ribeirinhos dos principais afluentes.
 
@@ -1217,7 +1219,7 @@ d) SUOPG 1, 2 e 12: 0,35
 
 1 - É fixado, para cada um dos prédios abrangidos pelas áreas a que se refere o artigo 73.º, um direito abstracto de construir dado pelo produto do índice médio de utilização pela área do respectivo prédio, que se designa por edificabilidade média.
 
-2 - Nas áreas incluídas em RAN, REN ou, simultaneamente, em RAN e REN e para efeitos perequativos, face à sua vinculação situacional, a edificabilidade média é de, respectivamente, 40 %, 30 % e 20 % da calculada em acordo com o número anterior.
+2 - Nas áreas incluídas em RAN, REN ou, simultaneamente, em [nome] e para efeitos perequativos, face à sua vinculação situacional, a edificabilidade média é de, respectivamente, 40 %, 30 % e 20 % da calculada em acordo com o número anterior.
 
 3 - A edificabilidade de cada prédio é a estabelecida pelos instrumentos a elaborar no âmbito das áreas a que se refere o artigo 73.º, tendo como referência o estabelecido na Planta de Zonamento - Qualificação do Solo e nos conteúdos programáticos respectivos do capítulo seguinte.
 
@@ -1717,7 +1719,7 @@ Igreja de Sta. Maria de Almacave (Rua das Cortes - Almacave).
 
 Imóveis de Interesse Público:
 
-Cruzeiro do Bom Jesus dos Terramotos e Perseguidos (Largo da Sr.ª dos Perseguidos - Almacave);
+[nome] (Largo da Sr.ª dos Perseguidos - Almacave);
 
 Capela de Nsa. Sr.ª da Esperança (Rua do Cerdeiral - Almacave);
 
@@ -1725,7 +1727,7 @@ Santuário de Nsa. Sr.ª dos Remédios, incluindo a escadaria e respectivo parqu
 
 Chafariz dos Remédios (Parque dos Remédios - Sé);
 
-Cruzeiro Gótico (Museu de Lamego - Sé);
+[nome] (Museu de Lamego - Sé);
 
 Igreja de Stª Cruz (Largo de Sta. Cruz - Sé);
 
@@ -1733,7 +1735,7 @@ Casa das Brolhas (Rua Macário de Castro - Sé);
 
 Igreja do Desterro (Largo do Desterro - Sé);
 
-Cine-Teatro Ribeiro da Conceição (Av. Visconde Guedes Teixeira - Sé).
+[nome] (Av. Visconde Guedes Teixeira - Sé).
 
 Imóveis em Vias de Classificação:
 
@@ -1763,7 +1765,7 @@ Casa das Albergarias (Rua da Olaria - Sé);
 
 Casa dos Padilhas (Largo do Banco - Sé);
 
-Messe dos Oficiais (Av. Regimento de Infantaria n.º 9 - Sé);
+Messe dos Oficiais (Av. [morada] - Sé);
 
 Museu de Lamego (Largo de Camões - Sé);
 
@@ -1787,7 +1789,7 @@ Casa dos Pereira Coutinhos (Largo do Chafariz - Sé);
 
 Chafariz do Bairro da Ponte (Largo do Chafariz - Sé);
 
-Capela de S. Lázaro (Rua de S. Lázaro - Sé).
+[nome] (Rua de S. Lázaro - Sé).
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/10/204000000/4266342678.pdf)
 

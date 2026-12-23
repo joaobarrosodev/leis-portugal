@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,36 +131,12 @@ A [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), 
 
 Assim, ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, republicada em anexo ao [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, alterada pelo [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 de junho, pela [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de 9 de julho e pela [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro e no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada em anexo à [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, o Conselho Diretivo, em reunião de 11 de janeiro de 2013, deliberou, por unanimidade, nomear, em regime de substituição, por urgente conveniência de serviço, a dirigente seguinte, a qual reúne os requisitos legais e é detentora de aptidão técnica para o exercício de funções de direção e de coordenação:
 
-a) A licenciada Cidália Pereira, técnica superior afeta ao mapa de pessoal do Instituto Financeiro para o Desenvolvimento Regional, I. P., no cargo de chefe da Divisão de Recursos Humanos, com efeitos a 01/02/2013.
+a) A licenciada [nome], técnica superior afeta ao mapa de pessoal do Instituto Financeiro para o Desenvolvimento Regional, I. P., no cargo de chefe da Divisão de Recursos Humanos, com efeitos a 01/02/2013.
 
 11/01/2013. - O Diretor Administrativo e Financeiro, Rui Simões Almeida.
 
 ## ANEXO — Nota Curricular
 
-Departamento Financeiro e Administrativo/Divisão de Recursos Humanos
-
-Nota curricular - Cidália Maria de Jesus Marcelino Pereira
-
-Data de nascimento: 25 de abril de 1967
-
-Habilitações académicas: Licenciatura em Ciências Sociais (2006); frequência do MPA - Mestrado em Administração Pública (2012-2014).
-
-Atividade profissional:
-
-2007-2013: técnica superior no Instituto Financeiro para o Desenvolvimento Regional, I. P. - Exercício de funções na área dos recursos;
-
-2003-2006: Técnica-Profissional a Direção-Geral do Desenvolvimento Regional (DGDR) - Exercício de funções na área dos recursos humanos;
-
-2000-2003: Técnica-Profissional no Instituto da Comunicação Social, I. P. -Exercício de funções na área dos recursos humanos;
-
-1999-2000: Afetação à então Direção-Geral da Administração Pública (DGAP) - quadro transitório de pessoal -para efeitos do previsto no artigo 5.º do [Decreto-Lei n.º 89-F/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-f-1998-314459), de 13 de abril (efetivação do direito de ingresso na Administração Pública portuguesa);
-
-1996-1999: Exercício de funções, em regime de contrato, no Tribunal de Competência Genérica de Macau - apoio direto aos magistrados.
-
-1987-1996: Exercício de funções no setor privado.
-
-Experiência profissional mais relevante - no âmbito das funções e cargos exercidos na Administração Pública desenvolveu atividades no domínio da área de Recursos Humanos, nomeadamente na gestão corrente de todo o processo SIADAP e articulação das respetivas repercussões na carreira dos trabalhadores; responsável pela produção de diversos indicadores de gestão (Tableau de Bord, criação de diversas tabelas de reporte internas), gestão de processos de formação, acompanhamento de processos de recrutamento internos e externos; participação em júris de procedimentos concursais;; coordenação do reporte do SIOE; responsável pela coordenação do processamento de vencimentos e demais abonos; responsável pela elaboração do Balanço Social; responsável por vários reportes institucionais (DGAEP, CGA, ADSE).
-
-Possui, igualmente e par da sua formação académica, ampla formação específica na área da sua atividade, ai se destacando, entre outras, as seguintes ações: "Regime do Contrato de Trabalho em Funções Públicas"; "O Procedimento Concursal"; "Construção e Seleção de Indicadores para a Mediação do Desempenho"; "Gestão e Controlo de Assiduidade e Pontualidade na AP"; "Enquadramento Jurídico da mobilidade Especial"; "Desenvolvimento de Modelos Organizacionais e Perfis Profissionais"; "Técnicas de Entrevista".
+[…]
 
 207170463

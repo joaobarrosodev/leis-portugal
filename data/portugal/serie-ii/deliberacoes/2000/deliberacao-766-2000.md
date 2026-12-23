@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Deliberação n.º 766/2000. - Por deliberação do conselho de administração do Hospital de Curry Cabral de 30 de Maio de 2000:
 
-Maria Paula Saloio Baltazar Neves, técnica profissional de 2.ª classe do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de programador-adjunto de 2.ª classe, escalão 1, índice 275, com efeitos a 1 de Maio de 2000.
+[nome], técnica profissional de 2.ª classe do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de programador-adjunto de 2.ª classe, escalão 1, índice 275, com efeitos a 1 de Maio de 2000.
 
-Elisabete Guerra Lopes Guia, auxiliar de acção médica do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de assistente administrativo, escalão 1, índice 191, com efeitos a 1 de Maio de 2000.
+[nome], auxiliar de acção médica do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de assistente administrativo, escalão 1, índice 191, com efeitos a 1 de Maio de 2000.
 
-Maria Fernanda Silva Vila Nova, auxiliar de acção médica do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de assistente administrativo, escalão 1, índice 191, com efeitos a 1 de Maio de 2000.
+[nome], auxiliar de acção médica do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de assistente administrativo, escalão 1, índice 191, com efeitos a 1 de Maio de 2000.
 
-Sandra Isabel da Silva Mena, auxiliar de acção médica do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de assistente administrativo, escalão 1, índice 191, com efeitos a 1 de Maio de 2000.
+[nome], auxiliar de acção médica do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de assistente administrativo, escalão 1, índice 191, com efeitos a 1 de Maio de 2000.
 
 9 de Junho de 2000. - O Administrador da Área de Pessoal, M. Cassiano Póvoas.

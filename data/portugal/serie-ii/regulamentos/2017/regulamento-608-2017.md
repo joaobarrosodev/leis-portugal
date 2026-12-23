@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ O CESCC tem como competências: elaborar e aprovar o respetivo regimento; pronun
 
 Tem ainda como missão dar parecer sobre a regulamentação das atividades económicas, ao abrigo da legislação em vigor; apreciar regularmente a evolução da situação económica e social do Concelho; promover o diálogo e a concertação entre os parceiros sociais; propor à Câmara Municipal a realização de colóquios, seminários, ou conferências bem como a edição de materiais de informação ou formação, dirigidas a públicos-alvo que contendam com as esferas económica e social locais; e elaborar estudos, bem como apresentar propostas ou recomendações de caráter económico e social à Câmara Municipal ou a outras entidades públicas.
 
-O CESCC será composto pelo presidente da Câmara Municipal ou Vereador por ele designado, que preside ao Conselho; o Vereador do Pelouro da Ação Social; o Vereador do Pelouro do Ordenamento do Território; o Vereador do Pelouro da Juventude e Desporto; um representante da Assembleia Municipal de Caminha; um representante das Juntas de Freguesia, eleito entre os seus pares; um representante da CGTP; UGT; da Associação Empresarial de Viana do Castelo; da Cooperativa Agrícola de Viana Do Castelo e Caminha, Crl; da Associação Profissional de Pescas do Rio Minho e Mar; da Associação de Pescadores Profissionais e Desportivos de Vila Praia de Âncora; dois membros indicados pela Rede Social de Caminha; um representante do Agrupamento de Escolas Sidónio Pais; da ETAP - Escola Profissional; da Academia de Música Fernandes Fão; do Instituto de Emprego e Formação Profissional; do Centro Distrital de Segurança Social; da Administração Regional de Saúde e do Arciprestado de Caminha.
+O CESCC será composto pelo presidente da Câmara Municipal ou Vereador por ele designado, que preside ao Conselho; o Vereador do Pelouro da Ação Social; o Vereador do Pelouro do Ordenamento do Território; o Vereador do Pelouro da Juventude e Desporto; um representante da Assembleia Municipal de Caminha; um representante das Juntas de Freguesia, eleito entre os seus pares; um representante da CGTP; UGT; da Associação Empresarial de Viana do Castelo; da Cooperativa Agrícola de Viana Do Castelo e Caminha, Crl; da Associação Profissional de Pescas do Rio Minho e Mar; da Associação de Pescadores Profissionais e Desportivos de Vila Praia de Âncora; dois membros indicados pela Rede Social de Caminha; um representante do Agrupamento de Escolas [nome]; da ETAP - Escola Profissional; da Academia de Música [nome]; do Instituto de Emprego e Formação Profissional; do Centro Distrital de Segurança Social; da Administração Regional de Saúde e do Arciprestado de Caminha.
 
 Pretende-se assim que o CESCC seja um órgão de consulta, concertação e estudo no domínio das políticas económicas e sociais do município de Caminha.
 
@@ -143,11 +145,11 @@ l) Um representante da Associação de Pescadores Profissionais e Desportivos de
 
 m) Dois membros indicados pela Rede Social de Caminha;
 
-n) Um representante do Agrupamento de Escolas Sidónio Pais;
+n) Um representante do Agrupamento de Escolas [nome];
 
 o) Um representante da ETAP - Escola Profissional;
 
-p) Um representante da Academia de Música Fernandes Fão;
+p) Um representante da Academia de Música [nome];
 
 q) Um representante do Instituto de Emprego e Formação Profissional;
 

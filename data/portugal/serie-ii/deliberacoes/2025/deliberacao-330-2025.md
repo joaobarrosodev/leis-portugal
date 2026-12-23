@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Carla Virgínia Oliveira Andrade Espada, Enfermeira Especialista, exercendo funções na Unidade de Cuidados na Comunidade de Aljustrel, acumulando funções Unidade de Cuidados Continuados de Média Duração e Reabilitação da Fundação Joaquim António Franco e seus Pais.
+[nome], Enfermeira Especialista, exercendo funções na Unidade de Cuidados na Comunidade de Aljustrel, acumulando funções Unidade de Cuidados Continuados de Média Duração e Reabilitação da Fundação [nome] e seus Pais.
 
-Maria Conceição Gaspar Travanca Crispim, Enfermeira, exercendo funções na Custos Comuns/Gerais, acumulando funções como artesã.
+[nome], Enfermeira, exercendo funções na Custos Comuns/Gerais, acumulando funções como artesã.
 
-Maria Cidália Saturnino Rato, Enfermeira Especialista, exercendo funções na UCSP de Ferreira do Alentejo, acumulando funções na Davita.
+[nome], Enfermeira Especialista, exercendo funções na UCSP de Ferreira do Alentejo, acumulando funções na Davita.
 
-Sérgio Paulo Peceguina Franco Carmo Rita, Enfermeiro, exercendo funções na UCC de Ourique, acumulando funções na Cercicoa.
+[nome], Enfermeiro, exercendo funções na UCC de Ourique, acumulando funções na Cercicoa.
 
-Alexandra Isabel Feio Batista, Enfermeira Gestora, exercendo funções no serviço de Medicina I, acumulando funções no Instituto Politécnico de Beja.
+[nome], Enfermeira Gestora, exercendo funções no serviço de Medicina I, acumulando funções no Instituto Politécnico de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

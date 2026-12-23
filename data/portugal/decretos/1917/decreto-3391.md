@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3391-1917-495875
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3391-1917-495875
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/16800/09350936.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:37:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d83c635ba87d2ad0c2ba7d83085855a7d077931c4392231c5ade6d9491ca0dc6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:37:25Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3391
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16800/09350936.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16800/09350936.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos dos artigos 104.º e 172.º da lei de 20 de Abril de 1911: hei por bem decretar que à Junta de Paróquia da freguesia de Silva Escura, do concelho de Sever do Vouga, distrito de Aveiro, seja cedida, a título de arrondamento, a antiga residência paroquial daquela freguesia, para ali estabelecer uma escola de ensino primário e a residência da professora, reservando a mesma Junta de Paróquia uma das salas do rés-do-chão para celebrar as snas sessões e guardar O seu arquivo, mediante a renda anual de 84, que será .paga à Comissão Central de execução da citada lei, por intermédio da sua delegada no dito concelho de Sever do Vouga, ficando ainda a cargo da cessionária as despesas com a adaptação, conservação e seguro do prédio cedido, e quaisquer outras que forem necessárias para 0 fim a que aquele é - destinado.
+
+Paços do Govêrno da República, 28 de Setembro de 1917. —BerxaBDINO MAcHADO — Alexandre Braga.

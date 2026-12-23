@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ e) Unidade de Apoio ao Conselho Diretivo;
 
 f) Unidade de Gestão Administrativa, Financeira e de Recursos Humanos.
 
-2 - No Vice-Presidente, Beraldino José Vilarinho Pinto, as competências e os poderes necessários para a prática de todos os atos nos seguintes domínios:
+2 - No Vice-Presidente, [nome], as competências e os poderes necessários para a prática de todos os atos nos seguintes domínios:
 
 2.1 - No âmbito do Desenvolvimento Rural, Agricultura e Pescas, designadamente:
 
@@ -141,7 +143,7 @@ c) Das atribuições da Divisão de Gestão dos Programas de Cooperação Transf
 
 a) Coordenação e supervisão do Gabinete para o PRR, dos projetos nos quais a CCDR Norte, I. P. é beneficiário intermediário.
 
-3 - Na Vice-Presidente, Célia Maria Gomes Oliveira Ramos as competências e os poderes necessários para a prática de todos os atos nos seguintes domínios:
+3 - Na Vice-Presidente, [nome] as competências e os poderes necessários para a prática de todos os atos nos seguintes domínios:
 
 3.1 - No âmbito das seguintes Unidades Orgânicas:
 

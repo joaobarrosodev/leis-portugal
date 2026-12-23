@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222824218:por
 title: Deliberação n.º 1037/2023
 short_title: null
-summary: Nomeação, em comissão de serviço, da procuradora da República Sofia Ramos como diretora do Departamento de Investigação
+summary: Nomeação, em comissão de serviço, da procuradora da República [nome] como diretora do Departamento de Investigação
   e Ação Penal da Comarca da Madeira
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1037/2023
 
-Por deliberação do Conselho Superior do Ministério Público, de 27 de setembro de 2023, é nomeada, em regime de comissão de serviço, como Diretora do DIAP da comarca da Madeira a Procuradora da República, Lic. Sofia Cristina Salgado Ramos.
+Por deliberação do Conselho Superior do Ministério Público, de 27 de setembro de 2023, é nomeada, em regime de comissão de serviço, como Diretora do DIAP da comarca da Madeira a Procuradora da República, Lic. [nome].
 
 2 de outubro de 2023. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

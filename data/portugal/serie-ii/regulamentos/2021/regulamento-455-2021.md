@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ A habitação constitui-se como um dos principais pilares da condição social d
 
 Tendo em consideração o número de pedidos de apoio associados aos encargos mensais tidos com despesas de habitação, o Município de Arruda dos Vinhos considerou necessário intervir em matéria de políticas habitacionais, nomeadamente no apoio ao arrendamento local.
 
-A promoção de uma política de dignificação da habitação tem assumido uma prioridade forte na ação dos órgãos municipais nos últimos tempos que, para além das operações de beneficiação e requalificação dos Bairros Calouste Gulbenkian e João de Deus, tem assumido particular destaque nas alterações introduzidas nos regulamentos municipais de edificação e urbanização e na criação de Áreas de Reabilitação Urbana nas sedes de concelho e de freguesia, consagrando-se um conjunto de incentivos à requalificação urbana habitacional.
+A promoção de uma política de dignificação da habitação tem assumido uma prioridade forte na ação dos órgãos municipais nos últimos tempos que, para além das operações de beneficiação e requalificação dos Bairros [nome], tem assumido particular destaque nas alterações introduzidas nos regulamentos municipais de edificação e urbanização e na criação de Áreas de Reabilitação Urbana nas sedes de concelho e de freguesia, consagrando-se um conjunto de incentivos à requalificação urbana habitacional.
 
 O presente regulamento e programa de apoio local ao arrendamento é assim um instrumento complementar que visa equilibrar a oferta e a procura habitacional, no mercado, num momento particularmente difícil, em que os efeitos da possível degradação de rendimentos dos agregados familiares, em virtude do choque exógeno originado pela pandemia de COVID-19, poderão causar distúrbios no acesso e manutenção deste direito fundamental.
 

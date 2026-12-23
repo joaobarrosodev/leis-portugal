@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,6 @@ validation:
 
 Declaração n.º 20/2004 (2.ª série) - AP. - Torna-se público que a Assembleia Municipal da Figueira da Foz, em sessão realizada no dia 21 de Setembro do ano 2004, sob proposta da Câmara Municipal da Figueira da Foz, declarou a utilidade pública, atribuiu o carácter de urgência à expropriação e autorizou a posse administrativa das parcelas de terreno abaixo identificadas, nos termos e ao abrigo dos artigos 12.º, 13.º, 14.º e 15.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, destinadas à construção da via de ligação da RU (rodovia urbana) à Rua do Montalto, em Buarcos, Figueira da Foz:
 
-Parcela A - A destacar do prédio rústico, sito junto à Rua da Privada, inscrito na matriz predial rústica da freguesia de Buarcos sob o n.º 1777, com a área de 529,76 m2, e descrito na Conservatória do Registo Predial da Figueira da Foz sob o n.º 18 369, a fl. 46 do livro n.º B49, pertencente aos herdeiros de José Maricato.
-
-Parcela B - A destacar do prédio rústico, sito no Vale da Senhora da Encarnação, inscrito na matriz predial rústica da freguesia de Buarcos sob o artigo n.º 3099, com a área de 304 m2, e descrito na Conservatória do Registo Predial da Figueira da Foz, na ficha n.º 4130, pertencente a Orico de Jesus Ferreira Santos, residente na Rua do Dr. Traqueia, Buarcos.
+Parcela A - A destacar do prédio rústico, sito junto à Rua da Privada, inscrito na matriz predial rústica da freguesia de Buarcos sob o n.º [número], com a área de 529,76 m2, e descrito na Conservatória do Registo Predial da Figueira da Foz sob o n.º [número] 369, a fl. 46 do livro n.º B49, pertencente aos herdeiros de [nome] - A destacar do prédio rústico, sito no Vale da Senhora da Encarnação, inscrito na matriz predial rústica da freguesia de Buarcos sob o artigo n.º [número], com a área de 304 m2, e descrito na Conservatória do Registo Predial da Figueira da Foz, na ficha n.º [número], pertencente a [nome], residente na [morada].
 
 18 de Outubro de 2004. - O 1.º Secretário da Assembleia Municipal, António Manuel da Costa Reis.

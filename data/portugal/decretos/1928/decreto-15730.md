@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15730-1928-587635
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15730-1928-587635
+  content_url: https://files.diariodarepublica.pt/1s/1928/07/16100/15031503.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:29:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5fdc28fe00f04ecf7160ff85b219b6130acb151e77c624081f893f67cd110be7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:29:38Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15730
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/16100/15031503.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/16100/15031503.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro das Finanças:
+
+Hei por bem decretar:
+
+Artigo 1.º O n.º 2.º do artigo 21.º das instruções pre-: liminares das pautas, aprovadas pelo decreto n.º 8:741, de 27 de Março de 1923, é substituído pelo seguinte e seus parágrafos :
+
+2.º Os requerimentos ou pareceres, com as informações do director da alfândega, do chefe dos serviços do despacho, e acompanhados do parecer da, conferência de reverificadores, das cópias das fórmulas do despacho, amostras das mercadorias é ou-. tros quaisquer elementos necessários para a instrução do processo, serão remetidos, no prazo máximo de três dias, à 3.º Repartição da Direcção Geral das Alfândegas para serem presentes à Secção do Conselho do Serviço Técnico Aduaneiro, que resolverá em 1.º instância os respectivos processos.
+
+8 1.º Na falta de parecer do director da alfândega entender-se há que 8le se conforma com o parecer do chefe dos serviços de despacho.
+
+§ 2.º Na conferência de reverificadores não tomará parte o reverificador que tenha intervindo no despacho sôbre que haja contestação ou divergência. Art. 2.º Fica revogada a legislação em contrário.'
+
+O Ministro das Finanças assim o tenha entendido“e faça executar. Paços do Ctovêrno da República, 16 de Julho de 1928. — António Óscar DE FRAGoso CAR-MONA — António de Oliveira Salazar.

@@ -97,7 +97,7 @@ A – Relatório
 
 2.º - O recurso interposto é de proceder quanto ao erro notório na apreciação da prova, que resulta do texto da decisão recorrida, por si só.
 
-3.º - Com efeito, ao olvidar da existência de mais dois arguidos na audiência de julgamento, ou, pelo menos, ao não atender a essa circunstância na valoração das declarações do co-arguido Duarte Sérgio, ficou artificialmente afastada a dúvida que, na realidade permanece quanto à identidade do indivíduo que cometeu os factos dados como provados nas alíneas 1 a 21, 25, 27, 28, 30, 31, 33 a 36 a 38 da fundamentação do acórdão proferido em 1ª instância.
+3.º - Com efeito, ao olvidar da existência de mais dois arguidos na audiência de julgamento, ou, pelo menos, ao não atender a essa circunstância na valoração das declarações do co-arguido [nome], ficou artificialmente afastada a dúvida que, na realidade permanece quanto à identidade do indivíduo que cometeu os factos dados como provados nas alíneas 1 a 21, 25, 27, 28, 30, 31, 33 a 36 a 38 da fundamentação do acórdão proferido em 1ª instância.
 
 4.º - A condenação do recorrente apesar da dúvida de inegável existência, por se tratar de uma inevitabilidade face à inexistência de real e directa individualização da pessoa a quem se imputam os factos, quanto ao indivíduo (pelo menos de entre os três arguidos) que terá levado a cabo tais factos é grosseiramente violadora do princípio constitucionalmente protegido in dubio pro reo.
 
@@ -143,7 +143,7 @@ Pretende-se assim, que esse Tribunal Superior, aprecie a inconstitucionalidade e
 
 3- Pelo que o Tribunal recorrido, fez tábua rasa, das normas constantes nos artigos 70° e seguintes do Código Penal, bem como das disposições previstas nos artigos 1º e 3º do atrás citado diploma legal (Regime Especial para Jovens Delinquentes), arguindo-se pois aqui a ilegalidade de tal medida aplicada pelo Tribunal.
 
-4- Por fim, o Acórdão que condenou o aqui Recorrente é revelador de falta de imparcialidade, pois para a mesma factualidade, utiliza, medidas diferentes para o arguido Duarte Teixeira e para o aqui Recorrente, ou seja,
+4- Por fim, o Acórdão que condenou o aqui Recorrente é revelador de falta de imparcialidade, pois para a mesma factualidade, utiliza, medidas diferentes para o arguido [nome] e para o aqui Recorrente, ou seja,
 
 5- Violou assim, o Acórdão, o artigo 12° e artigo 13° da Constituição da República Portuguesa, ao negar (N° 1 do artigo 12° da CRP) que ao cidadão aqui Recorrente o usufruir dos direitos que estão consignados na Constituição, por não aplicação (N° 1 do artigo 13° da CRP) do principio da igualdade, o que desde já se requer tal apreciação de inconstitucionalidade”.
 

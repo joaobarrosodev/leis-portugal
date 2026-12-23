@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1243/2004. - Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, prevê no seu artigo 2.º, n.º 4, conjugado com os artigos 20.º e 21.º, que o recrutamento dos titulares dos cargos de direcção intermédia é efectuado por escolha de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo, adequadas ao exercício das respectivas funções;
 
-Considerando que o Dr. José Manuel Seabra Benzinho da Silva corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que o mesmo detém as características especificamente adequadas ao exercício do cargo de gestor na rede áreas cliente empresa do IAPMEI, em concreto na área de cliente empresas de Leiria:
+Considerando que o Dr. [nome] corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que o mesmo detém as características especificamente adequadas ao exercício do cargo de gestor na rede áreas cliente empresa do IAPMEI, em concreto na área de cliente empresas de Leiria:
 
 Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.º e 21.º, n.º 3, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro:
 
-1 - É nomeado chefia nível 2 da área cliente empresa de Leiria o Dr. José Manuel Seabra Benzinho da Silva.
+1 - É nomeado chefia nível 2 da área cliente empresa de Leiria o Dr. [nome].
 
 2 - O presente despacho produz efeitos à data do despacho de nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
@@ -100,7 +102,7 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.�
 
 Nota biográfica
 
-José Manuel Seabra Benzinho da Silva, nascido a 1 de Março de 1956 no concelho do Pombal, casado, residente em Leiria, é licenciado em Economia pela Faculdade de Economia da Universidade de Coimbra e mestre em Finanças pela Universidade Portucalense. Obteve a Suficiencia Investigadora outorgada pelo Departamento de Administración y Economia de Empresa da Universidade de Salamanca, no âmbito do programa de doutoramento em Nuevas Tendencias en Dirección de Empresas.
+[nome], nascido a [data] no concelho do Pombal, casado, residente em Leiria, é licenciado em Economia pela Faculdade de Economia da Universidade de Coimbra e mestre em Finanças pela Universidade Portucalense. Obteve a Suficiencia Investigadora outorgada pelo Departamento de Administración y Economia de Empresa da Universidade de Salamanca, no âmbito do programa de doutoramento em [nome] en Dirección de Empresas.
 
 Iniciou a sua actividade em 1979, tendo exercido várias funções na gestão de diversas empresas, com particular incidência na área financeira e de elaboração de projectos de investimentos.
 
@@ -110,6 +112,6 @@ Em 1996 retomou funções no Instituto Superior de Contabilidade e Administraç�
 
 Na qualidade de docente desempenhou funções de regente de disciplina e de coordenação e área disciplinar, presidiu à comissão de coordenação de estágios e é membro do conselho científico. Foi presidente dos conselhos directivo e administrativo e membro da assembleia de representantes do Instituto Superior de Contabilidade e Administração de Coimbra e membro dos conselhos de gestão e geral do Instituto Politécnico de Coimbra.
 
-Participou em diversas conferências, seminários e colóquios, destacando-se em particular as contribuições apresentadas na Conferência Internacional no âmbito das comemorações dos 30 anos da Faculdade de Economia da Universidade de Coimbra, no IX congresso dos ISCA, na 2.ª conferência da Portuguese Finance Network, nas X e XII Jornadas Luso-Espanholas de Gestão Científica, nos congressos da European Accounting Association, realizados na Dinamarca, Grécia e Alemanha, e no congresso da Asociación Española de Contabilidad y Administración, realizado em Saragoça. Tem publicado artigos em revistas de índole científica, participado na organização de diversos eventos científicos, orientado trabalhos e estágios de licenciatura e participado em diversos júris.
+Participou em diversas conferências, seminários e colóquios, destacando-se em particular as contribuições apresentadas na Conferência Internacional no âmbito das comemorações dos 30 anos da Faculdade de Economia da Universidade de Coimbra, no IX congresso dos ISCA, na 2.ª conferência da Portuguese Finance Network, nas X e XII Jornadas Luso-Espanholas de Gestão Científica, nos congressos da European Accounting Association, realizados na Dinamarca, Grécia e Alemanha, e no congresso da [nome], realizado em Saragoça. Tem publicado artigos em revistas de índole científica, participado na organização de diversos eventos científicos, orientado trabalhos e estágios de licenciatura e participado em diversos júris.
 
 É membro de diversas sociedades profissionais, científicas e técnicas, tanto nacionais como internacionais.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1357/2011
 
 Rectificação do procedimento concursal comum para assistente operacional publicado pelo aviso n.º 16377/2011 no Diário da República, 2.ª série, n.º 161, de 23 de Agosto de 2011
 
-O Agrupamento de Escolas Amadeo de Souza Cardoso torna pública esta rectificação ao procedimento concursal comum para assistente operacional publicado pelo aviso n.º 16377/2011 no Diário da República, 2.ª série, n.º 161, de 23 de Agosto de 2011. Por ter saído com inexactidão, no n.º 4, remunerações, rectifica-se que onde se lê «Valor/hora - 3,00 (euro)» deve ler-se «Valor/hora - calculada com base na remuneração mínima mensal garantida (RMMG)».
+O Agrupamento de Escolas [nome] torna pública esta rectificação ao procedimento concursal comum para assistente operacional publicado pelo aviso n.º 16377/2011 no Diário da República, 2.ª série, n.º 161, de 23 de Agosto de 2011. Por ter saído com inexactidão, no n.º 4, remunerações, rectifica-se que onde se lê «Valor/hora - 3,00 (euro)» deve ler-se «Valor/hora - calculada com base na remuneração mínima mensal garantida (RMMG)».
 
 23 de Agosto de 2011. - O Director, Joaquim Artur Pereira Correia.
 

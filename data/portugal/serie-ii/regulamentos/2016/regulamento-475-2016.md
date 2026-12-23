@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74477419:por
 title: Regulamento n.º 475/2016
 short_title: null
-summary: Regulamento dos Docentes Especialmente Contratados do Instituto de Tecnologia Química e Biológica António Xavier
-  da UNL
+summary: Regulamento dos Docentes Especialmente Contratados do Instituto de Tecnologia Química e Biológica [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,11 +116,11 @@ O presente Regulamento foi aprovado em reunião do Colégio de Diretores da Univ
 
 9 de maio de 2016. - O Diretor, Prof. Doutor Cláudio Manuel Simões Loureiro Nuno Soares.
 
-## ANEXO — Regulamento dos Docentes Especialmente Contratados do Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa
+## ANEXO — Regulamento dos Docentes Especialmente Contratados do Instituto de Tecnologia Química e Biológica [nome]
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece as normas aplicáveis ao recrutamento, contratação, renovação e avaliação de docentes especialmente contratados no Instituto de Tecnologia Química e Biológica António Xavier da UNL (a seguir designado por ITQB-UNL).
+O presente regulamento estabelece as normas aplicáveis ao recrutamento, contratação, renovação e avaliação de docentes especialmente contratados no Instituto de Tecnologia Química e Biológica [nome] (a seguir designado por ITQB-UNL).
 
 ###### Artigo 2.º — Docentes Especialmente Contratados
 

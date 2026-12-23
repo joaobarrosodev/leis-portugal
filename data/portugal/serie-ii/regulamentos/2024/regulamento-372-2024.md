@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Preâmbulo
 
 O Concelho de Sardoal, consciente da importância estratégica do turismo para a sua economia local, criou diversos projetos de desenvolvimento turístico, sendo um deles a construção de uma Área de Serviço de Autocaravanas.
 
-A prática do autocaravanismo tem-se revelado um fator de alavancagem dos territórios, do turismo, do comércio local e regional, e entre os turistas que procuram o Concelho de Sardoal, são já muitos aqueles que praticam o autocaravanismo. Esta modalidade de turismo itinerante tem crescido a um ritmo exponencial, sendo um segmento caracterizado por circular todo o ano contrariando a sazonalidade, com reflexos importantes no comércio e restauração dos locais visitados. Este aumento tem sido bastante evidente com a implementação da Rota da Estrada Nacional n.º 2 da qual o Sardoal é Município integrante.
+A prática do autocaravanismo tem-se revelado um fator de alavancagem dos territórios, do turismo, do comércio local e regional, e entre os turistas que procuram o Concelho de Sardoal, são já muitos aqueles que praticam o autocaravanismo. Esta modalidade de turismo itinerante tem crescido a um ritmo exponencial, sendo um segmento caracterizado por circular todo o ano contrariando a sazonalidade, com reflexos importantes no comércio e restauração dos locais visitados. Este aumento tem sido bastante evidente com a implementação da Rota da Estrada [morada] da qual o Sardoal é Município integrante.
 
 Considerando as alterações legislativas efetuadas, em que apenas se torna possível pernoitar no interior de autocaravanas em locais expressamente autorizados para o efeito, a existência de uma Área de Serviço desta natureza faz todo o sentido numa zona que se quer que seja o ponto de partida dos turistas para a visitação das potencialidades do nosso território.
 

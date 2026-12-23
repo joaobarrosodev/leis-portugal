@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ Rectifica o aviso n.º 18 930/2009, publicado no Diário da República, 2.ª sé
 
 Para os devidos efeitos, torna-se público que o aviso n.º 18 930/2009, publicado no Diário da República, 2.ª série, n.º 206, parte J, de 23 de Outubro de 2009, saiu com inexactidão. Assim, onde se lê «Referência n.º 3 - Chefe da Divisão de Desenvolvimento Curricular Escolar» deve ler-se «Referência n.º 3 - Chefe da Divisão de Desenvolvimento Curricular Educativo».
 
-9 de Fevereiro de 2010. - Por subdelegação de competências da Vereadora dos Recursos Humanos, o Director do Departamento, Carlos Santos.
+9 de Fevereiro de 2010. - Por subdelegação de competências da Vereadora dos Recursos Humanos, o Director do Departamento, [nome].
 
 302931685

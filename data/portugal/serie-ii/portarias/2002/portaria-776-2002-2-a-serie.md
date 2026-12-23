@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Quadro de oficiais ENGEL:
 
 Tenente-coronel:
 
-MAJ ENGEL ADCN 062287-H, José do Carmo Marques - NACMA.
+MAJ ENGEL ADCN [número], [nome] - NACMA.
 
-MAJ ENGEL Q 064531-B, Joaquim Pires Martins - DE.
+MAJ ENGEL Q [número], [nome] - DE.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ENGEL 039633-J, José António Fernandes da Mota, verificada em 11 de Março de 2002.
+O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ENGEL [número], [nome], verificada em 11 de Março de 2002.
 
 Conta a antiguidade e os efeitos administrativos desde 11 de Março de 2002.
 

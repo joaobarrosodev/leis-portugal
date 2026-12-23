@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1338/2002 - AP. - Por deliberação de 14 de Maio de 2002 do conselho de administração deste Hospital:
 
-Maria da Piedade Russo Arcanjo Ramos e Maria Isabel Pereira de Carvalho, assistentes hospitalares graduadas - nomeadas, definitivamente, precedendo concurso, chefes de serviço de patologia clínica, da carreira médica hospitalar, do quadro de pessoal do Hospital de Garcia de Orta. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome], assistentes hospitalares graduadas - nomeadas, definitivamente, precedendo concurso, chefes de serviço de patologia clínica, da carreira médica hospitalar, do quadro de pessoal do Hospital de Garcia de Orta. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 21 de Maio de 2002. - O Director, Manuel Barbosa.

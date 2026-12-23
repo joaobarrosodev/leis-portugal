@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,15 +160,15 @@ h) Curriculum vitae e, facultativamente, quaisquer outros elementos que os candi
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - Ofélia Pereira Bento, professora associada.
+Presidente - [nome], professora associada.
 
 Vogais efectivos:
 
-José Luís Tirapicos Nunes, professor associado.
+[nome], professor associado.
 
-Rui Manuel Marques Leitão, professor associado convidado.
+[nome], professor associado convidado.
 
-Vogal suplente - Manuel Cancela d'Abreu, professor associado.
+Vogal suplente - [nome], professor associado.
 
 9 - A lista dos candidatos admitidos e a lista de classificação final serão afixadas nos seguintes locais:
 

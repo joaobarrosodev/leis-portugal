@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ Para os devidos efeitos, torna-se público que por ter sido publicado com inexat
 
 Onde se lê:
 
-«Em face do exposto, e no uso da competência que me foi delegada pelo Sr. Presidente da Câmara, através do Despacho 35/2025, de 10 de novembro, e de acordo com o disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, aplicada à Administração Local pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, por aceitação da proposta apresentada pelo Júri, nomeio o Técnico Superior, Jorge Edgar Rodrigues Lopes, para o cargo de direção intermédia de 2.º Grau - Chefe da Divisão de Planeamento e Projeto, em Comissão de Serviço, pelo período de 3 anos.»
+«Em face do exposto, e no uso da competência que me foi delegada pelo Sr. Presidente da Câmara, através do Despacho 35/2025, de 10 de novembro, e de acordo com o disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, aplicada à Administração Local pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, por aceitação da proposta apresentada pelo Júri, nomeio o Técnico Superior, [nome], para o cargo de direção intermédia de 2.º Grau - Chefe da Divisão de Planeamento e Projeto, em Comissão de Serviço, pelo período de 3 anos.»
 
 deve ler-se:
 
-«Em face do exposto, e no uso da competência que me foi delegada pelo presidente da Câmara, através do Despacho n.º 35/2025, de 10 de novembro, e de acordo com o disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, aplicada à Administração Local pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, por aceitação da proposta apresentada pelo júri, nomeio o técnico superior, Jorge Edgar Rodrigues Lopes, para o cargo de direção intermédia de 2.º grau - chefe da Divisão de Planeamento e Projeto, em comissão de serviço, pelo período de três anos, com efeitos a partir de dia 1 de abril de 2026.
+«Em face do exposto, e no uso da competência que me foi delegada pelo presidente da Câmara, através do Despacho n.º 35/2025, de 10 de novembro, e de acordo com o disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, aplicada à Administração Local pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, por aceitação da proposta apresentada pelo júri, nomeio o técnico superior, [nome], para o cargo de direção intermédia de 2.º grau - chefe da Divisão de Planeamento e Projeto, em comissão de serviço, pelo período de três anos, com efeitos a partir de dia 1 de abril de 2026.
 
 Para efeitos do disposto no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, conjugado com o n.º 1 do artigo 154.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, é autorizada a opção pelo vencimento ou retribuição base da função, cargo ou categoria de origem.»
 

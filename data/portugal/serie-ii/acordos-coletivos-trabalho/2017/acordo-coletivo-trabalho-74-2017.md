@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -387,7 +389,7 @@ Cláusula 16.ª
 
 Tolerâncias de ponto
 
-1 - Serão observadas as seguintes tolerâncias de ponto: Terça-feira de Carnaval e Segunda-feira de Páscoa.
+1 - Serão observadas as seguintes tolerâncias de ponto: Terça-feira de Carnaval e Segunda-feira [nome].
 
 2 - Quando, por motivos de serviço algum trabalhador, ou grupo de trabalhadores, não puder gozar as tolerâncias de ponto, a mesma será gozada posteriormente, em dia a acordar com a EP.
 
@@ -921,17 +923,17 @@ Pelas associações sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Ludovina Maria Gomes de Sousa, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-José Manuel Carvalho da Costa Pereira, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Orlando Sérgio Machado Gonçalves, na qualidade de Mandatário do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte.
+[nome], na qualidade de Mandatário do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte.
 
 Pelo STAAE-ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte.
 
-Humberto Jorge Anjos Salgado Melo, na qualidade de Mandatário do Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte.
+[nome], na qualidade de Mandatário do Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte.
 
 Depositado em 26 de setembro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 111/2017, a fls. 60 do Livro n.º 2.
 

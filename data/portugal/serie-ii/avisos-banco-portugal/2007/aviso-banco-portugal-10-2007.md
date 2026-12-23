@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -511,7 +513,7 @@ ___
 
 (nota 1) ECAI: External Credit Assessment Institutions.
 
-(nota 2) ECA: Export Credit Agencies.
+(nota 2) ECA: [nome].
 
 1.3 - Descrição do processo de notação interna, em relação às seguintes classes de risco:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1870/2001 - AP. - Por deliberação do conselho de administração do Hospital Distrital do Montijo de 12 de Setembro de 2001:
 
-Joana Margarida Morais Félix Dias de Paiva Alves - nomeada, precedendo concurso, técnica de 1.ª classe da carreira de técnico de diagnóstico e terapêutica (área de dietética). (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica de 1.ª classe da carreira de técnico de diagnóstico e terapêutica (área de dietética). (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Setembro de 2001. - A Administradora-Delegada, Ana Maria Nunes.

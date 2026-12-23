@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 # Regulamento n.º 1321/2023
 
-Isaltino Afonso Morais, licenciado em Direito, Presidente da Câmara Municipal de Oeiras, faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 25, realizada em 21 de novembro de 2023, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 25 de outubro de 2023, o Regulamento Municipal de Ação Social Escolar e que seguidamente se transcreve:
+[nome], licenciado em Direito, Presidente da Câmara Municipal de Oeiras, faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 25, realizada em 21 de novembro de 2023, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 25 de outubro de 2023, o Regulamento Municipal de Ação Social Escolar e que seguidamente se transcreve:
 
 Regulamento Municipal de Ação Social Escolar
 
@@ -210,7 +212,7 @@ c) Escalão C - 100 % do valor da refeição.
 
 3 - O Município comparticipa a diferença entre o preço real da refeição fornecida e o preço pago pelas famílias, definido por Despacho do membro do Governo responsável pela área da educação, publicado no Diário da República.
 
-4 - O Município garante o fornecimento da refeição gratuita para as crianças que frequentam o pré-escolar e alunos do ensino básico, beneficiários de escalão A e B do ASE nas escolas abrangidas pelo Contrato Local de Segurança, nomeadamente na EB Pedro Álvares Cabral, na EBI Sophia de Mello Breyner e na EB Amélia Vieira Luís.
+4 - O Município garante o fornecimento da refeição gratuita para as crianças que frequentam o pré-escolar e alunos do ensino básico, beneficiários de escalão A e B do ASE nas escolas abrangidas pelo Contrato Local de Segurança, nomeadamente na EB [nome], na [nome] e na EB [nome].
 
 ###### Artigo 8.º — Gestão e Funcionamento
 

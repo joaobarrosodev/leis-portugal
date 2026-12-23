@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,20 +90,20 @@ validation:
 
 Deliberação n.º 600/2000. - Precedendo parecer da comissão coordenadora do conselho científico do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil e nos termos do artigo 20.º do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, o conselho de administração nomeia o seguinte júri do concurso para recrutamento de um investigador auxiliar do quadro de pessoal deste Centro para a área científica de endocrinologia:
 
-Presidente - Doutor Luís Adriano das Neves Gonçalves Sobrinho.
+Presidente - Doutor [nome].
 
 Vogais:
 
-Doutor José João Galhardas de Moura.
+Doutor [nome].
 
-Doutora Isabel Maria Andrade Martins Galhardas de Moura.
+Doutora [nome].
 
-Dr.ª Maria do Amparo Botelho Pereira Azambujeira Duarte Santos.
+Dr.ª [nome].
 
-Doutor Valeriano Alberto Pais Horta Leite.
+Doutor [nome].
 
-Doutor Eduardo Stadlin Limbert.
+Doutor [nome].
 
-Dr. José Frederico de Brito e Moura Nunes.
+Dr. [nome].
 
-30 de Março de 2000. - O Conselho de Administração: Joaquim Gouveia - João Urbano - Luís d'Orey Manoel - Fernanda Azevedo Silva.
+30 de Março de 2000. - O Conselho de Administração: [nome] - [nome] - [nome] - [nome].

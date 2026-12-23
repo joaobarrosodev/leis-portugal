@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ ii) Artur Torres Pereira, presidente da Assembleia Municipal de Sousel;
 
 iii) Joaquim de Almeida Barreto, presidente da Câmara Municipal de Cabeceiras de Basto;
 
-iv) Armando Manuel Diniz Vieira, presidente da Junta de Freguesia de Oliveirinha.
+iv) [nome], presidente da Junta de Freguesia de Oliveirinha.
 
 b) Câmara dos Poderes Locais, como substitutos dos membros referidos na alínea anterior:
 
@@ -114,7 +116,7 @@ i) Isabel Damasceno Costa, presidente da Câmara Municipal de Leiria;
 
 ii) António Manuel Oliveira Rodrigues, presidente da Câmara Municipal de Torres Novas;
 
-iii) Maria Elisabete Ferreira Correia de Matos, presidente da Junta de Freguesia de Torgueda.
+iii) [nome], presidente da Junta de Freguesia de Torgueda.
 
 c) Câmara das Regiões, como titulares:
 

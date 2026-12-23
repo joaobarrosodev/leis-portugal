@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais MED:
 
 Tenente:
 
-ALF MED 132344 L, Micaela Teresa da Silva Gomes Machado, BA 11.
+ALF MED [número] L, [nome], BA 11.
 
-ALF MED 132342 D, Olívia Fátima Silva Souza, BA 5.
+ALF MED [número] D, [nome], BA 5.
 
-ALF MED 132347 E, Ricardo José da Mata Antunes, BA 5.
+ALF MED [número] E, [nome], BA 5.
 
-ALF MED 132348 C, Artur Manuel Sabugueiro Palmas, BA 4.
+ALF MED [número] C, [nome], BA 4.
 
 Contam a antiguidade desde 1 de Outubro de 2002 e os efeitos administrativos desde 2 de Dezembro de 2003.
 

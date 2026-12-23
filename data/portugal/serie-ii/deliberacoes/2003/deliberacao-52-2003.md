@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 52/2003. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 28 de Novembro de 2002:
 
-Maria Luísa Gonçalves Rodrigues de Sousa Brás e Joaquim Pinheiro Martins Coelho, técnicos superiores principais, escalão 2, índice 560, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Lisboa - nomeados, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assessor, escalão 1, índice 610, considerando-se exonerados do anterior lugar a partir da data da aceitação da nomeação.
+[nome], técnicos superiores principais, escalão 2, índice 560, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Lisboa - nomeados, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assessor, escalão 1, índice 610, considerando-se exonerados do anterior lugar a partir da data da aceitação da nomeação.
 
-Joaquim Valério Soares de Figueiredo, técnico superior principal, escalão 3, índice 590, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Lisboa - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assessor, escalão 2, índice 660, considerando-se exonerado do anterior lugar a partir da data da aceitação da nomeação.
+[nome], técnico superior principal, escalão 3, índice 590, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Lisboa - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assessor, escalão 2, índice 660, considerando-se exonerado do anterior lugar a partir da data da aceitação da nomeação.
 
-Maria Helena de Castro Mota, técnica superior principal, escalão 2, índice 560, do quadro de pessoal da Direcção-Geral da Administração Pública - nomeada, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Lisboa, na categoria de assessora escalão 1, índice 610, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
+[nome], técnica superior principal, escalão 2, índice 560, do quadro de pessoal da Direcção-Geral da Administração Pública - nomeada, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Lisboa, na categoria de assessora escalão 1, índice 610, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

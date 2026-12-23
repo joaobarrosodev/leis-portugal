@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:81041
 title: Autorização da CNPD n.º 8123/2015
 short_title: null
-summary: MANUEL PEREIRA RAMOS (BAR 100%) — Videovigilância
+summary: '[nome] (BAR 100%) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL PEREIRA RAMOS (BAR 100%)'
+- 'Entidade: [nome] (BAR 100%)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,13 +80,13 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 8123/2015
 Pedido
-Manuel Pereira Ramos ( Bar 100% ) vem notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua D. João II n.º2330, 2975-257 Quinta do
+[nome] ( Bar 100% ) vem notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Conde.
 Declara não existir comissão de trabalhadores.
 Pretende a colocação de 4 (quatro) câmaras, na zona de entrada e salas de estar (zona de mesas).
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Direito de Audição
-A Comissão Nacional de Protecção de Dados (doravante CNPD) elaborou, em 17 de dezembro de 2013, projeto de autorização, tendo o requerente Manuel Pereira Ramos (Bar 100%), sido notificado para se pronunciar nos termos e para os efeitos do artigo 100.° do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de novembro, alterado pelo Decreto-lei n.° 6/96, de 31 de janeiro.
+A Comissão Nacional de Protecção de Dados (doravante CNPD) elaborou, em 17 de dezembro de 2013, projeto de autorização, tendo o requerente [nome] (Bar 100%), sido notificado para se pronunciar nos termos e para os efeitos do artigo 100.° do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de novembro, alterado pelo Decreto-lei n.° 6/96, de 31 de janeiro.
 O requerente não exerceu o seu direito de audição pelo que a CNPD delibera manter o sentido do projeto de Autorização n.º 517/2013, nos termos seguintes:
 Apreciação
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta parcialmente adequado, pertinente e não excessivo em relação à finalidade artigo 5.°, n.°1, alínea c)
@@ -104,7 +104,7 @@ DE PROTECÇAO DE DADOS
 IV.
 Decisão
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n. 1, alínea a) da LPD) - que se autoriza nas seguintes condições:
-1. Responsável pelo tratamento - Manuel Pereira Ramos (Bar 100%)
+1. Responsável pelo tratamento - [nome] (Bar 100%)
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

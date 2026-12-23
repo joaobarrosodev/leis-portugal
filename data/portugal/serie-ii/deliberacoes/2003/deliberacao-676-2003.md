@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 676/2003
 
-Deliberação n.º 676/2003. - A firma Otsuka Pharma, G. m. b. H., é titular da autorização de introdução no mercado (AIM) do medicamento Raxar, comprimido revestido, 400 mg, concedida em 15 de Maio de 1998, consubstanciada na autorização com os registos n.os 2643385, 2643484, 2643583, 2643781 e 2643682.
+Deliberação n.º 676/2003. - A firma [nome], G. m. b. H., é titular da autorização de introdução no mercado (AIM) do medicamento Raxar, comprimido revestido, 400 mg, concedida em 15 de Maio de 1998, consubstanciada na autorização com os registos n.os 2643385, 2643484, 2643583, 2643781 e 2643682.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Raxar, comprimido revestido, 400 mg, nas apresentações de blister - 1 unidade, blister - 2 unidades, blister - 5 unidades, blister - 7 unidades e blister - 10 unidades.
 
-Assim, a pedido da sociedade Otsuka Pharma, G. m. b. H., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Raxar, comprimido revestido, 400 mg, consubstanciada nos registos n.os 2643385, 2643484, 2643583, 2643781 e 2643682, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome], G. m. b. H., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Raxar, comprimido revestido, 400 mg, consubstanciada nos registos n.os 2643385, 2643484, 2643583, 2643781 e 2643682, e anular os respectivos registos no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

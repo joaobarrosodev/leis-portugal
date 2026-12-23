@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ validation:
 
 Portaria n.º 865/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do n.º 1 do artigo 393.º, do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, promover ao posto de subtenente os seguintes cadetes da classe de técnicos navais em regime de contrato:
 
-9101003, CAD TN RC Cheila Jiva Pires dos Santos.
+[número], CAD TN RC [nome].
 
-9101303, CAD TN RC Cristiano Fernandes Parreira.
+[número], CAD TN RC [nome].
 
 Concluíram com aproveitamento o curso de formação básica de oficiais e são promovidos a contar de 25 de Julho de 2003, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9100703, subtenente da classe de técnicos navais em regime de contrato Pedro Miguel Freitas Fontes.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de técnicos navais em regime de contrato [nome].
 
 Esta portaria anula e substitui as portarias n.os [1139/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1139-2003-484113), e [1237/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1237-2004-608264), publicadas no Diário da República, 2.ª série, n.os 199 e 276, de 29 de Agosto de 2003 e 24 de Novembro de 2004, respectivamente.
 

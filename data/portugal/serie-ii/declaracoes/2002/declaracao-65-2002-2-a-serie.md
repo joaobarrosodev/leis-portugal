@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 # Declaração n.º 65/2002 (2.ª série)
 
-Declaração n.º 65/2002 (2.ª série). - Para os efeitos previstos no n.º 4 do artigo 4.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de Dezembro, alterada pela [Lei n.º 4/2000](https://diariodarepublica.pt/dr/detalhe/lei/4-2000-495748), de 12 de Abril, declara-se que foi designado por cooptação para fazer parte da Comissão Nacional de Eleições, como representante do Bloco de Esquerda, o licenciado Paulo Areosa Feio.
+Declaração n.º 65/2002 (2.ª série). - Para os efeitos previstos no n.º 4 do artigo 4.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de Dezembro, alterada pela [Lei n.º 4/2000](https://diariodarepublica.pt/dr/detalhe/lei/4-2000-495748), de 12 de Abril, declara-se que foi designado por cooptação para fazer parte da Comissão Nacional de Eleições, como representante do Bloco de Esquerda, o licenciado [nome].
 
 19 de Fevereiro de 2002. - A Secretária-Geral, Adelina Sá Carvalho.

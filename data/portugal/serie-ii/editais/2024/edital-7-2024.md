@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Nos termos dos artigos 3.º, 5.º, 10.º-B, 15.º, 15.º-A, 17.º e 29.º-B do E
 
 8 - Candidaturas - As candidaturas deverão ser formalizadas mediante requerimento dirigido ao Presidente do Instituto Politécnico de Lisboa, enviado para o seguinte endereço eletrónico
 
-cd.pa.deetc.EI.07@isel.pt. No caso de os documentos a anexar, com exceção do requerimento, apresentarem uma dimensão grande e não suportada pelo sistema de email, devem ser empacotados num único ficheiro formato zip e enviado por um sistema de email para transmissão de ficheiros de grande dimensão como por exemplo o filesender da FCCN.
+[número]. No caso de os documentos a anexar, com exceção do requerimento, apresentarem uma dimensão grande e não suportada pelo sistema de email, devem ser empacotados num único ficheiro formato zip e enviado por um sistema de email para transmissão de ficheiros de grande dimensão como por exemplo o filesender da FCCN.
 
 9 - Elementos a constar do requerimento - Dos requerimentos deverão constar, obrigatoriamente, os seguintes elementos: nome completo, filiação, data e local de nascimento, número e data do bilhete de identidade/cartão do cidadão, residência e número de telefone, estado civil, grau académico e respetiva classificação final, categoria profissional e cargo que atualmente ocupa, identificação do concurso a que se candidata e Diário da República que publicita o presente edital, e ainda, todos os elementos que permitam ajuizar sobre aptidões dos interessados.
 
@@ -285,23 +287,23 @@ do regulamento dos concursos para a contratação de pessoal da carreira docente
 
 16 - Júri - Por despacho do Presidente do Instituto Politécnico de Lisboa em 26.10.2023, publicado pelo Despacho n.º 11364/2023 no Diário da República, 2.ª série parte E, n.º 215, de 7 de novembro, o Júri terá a seguinte composição:
 
-Presidente: Doutor Mário Pereira Véstias, Presidente do Departamento de Engenharia Eletrónica de Telecomunicações e de Computadores e Professor Coordenador do Instituto Superior de Engenharia de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+Presidente: Doutor [nome], Presidente do Departamento de Engenharia Eletrónica de Telecomunicações e de Computadores e Professor Coordenador do Instituto Superior de Engenharia de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais Efetivos:
 
-Doutora Ana Maria Dias Madureira Pereira, Professora Coordenadora com Agregação do Instituto Superior de Engenharia do Porto do Instituto Politécnico do Porto;
+Doutora [nome], Professora Coordenadora com Agregação do Instituto Superior de Engenharia do Porto do Instituto Politécnico do Porto;
 
-Doutor Alexandre Paulo Lourenço Francisco, Professor Associado com Agregação do Instituto Superior Técnico da Universidade de Lisboa;
+Doutor [nome], Professor Associado com Agregação do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutora Maria Beatriz Guerra da Piedade, Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria;
+Doutora [nome], Professora Coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria;
 
-Doutor Pedro Miguel Torres Mendes Jorge, Professor Coordenador do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
+Doutor [nome], Professor Coordenador do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
 
 Vogais Suplentes:
 
-Doutor Pedro Abílio Duarte de Medeiros, Professor Associado da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutor [nome], Professor Associado da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutor Arnaldo Joaquim de Castro Abrantes, Professor Coordenador do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
+Doutor [nome], Professor Coordenador do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
 
 17 - Audiência prévia - No caso de haver exclusão de algum dos candidatos por não cumprir os requisitos legais e no final da avaliação efetuada, proceder-se-á à audiência prévia a realizar nos termos do disposto nos artigos 121.º e seguintes do Código de Procedimento Administrativo (CPA), publicado pela [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro.
 

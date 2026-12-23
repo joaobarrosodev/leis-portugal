@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,17 +108,17 @@ Que o júri do concurso seja composto pelos seguintes elementos:
 
 Membros efectivos:
 
-Presidente - José Bernardo Laranjinho Nunes, Chefe de Divisão Administrativa e Financeira
+Presidente - [nome], Chefe de Divisão Administrativa e Financeira
 
-Vogal efectivo: José Pedro Ribeiro Proença Ribeiro, Técnico Superior;
+Vogal efectivo: [nome], Técnico Superior;
 
-Roberto Carlos Ramires Salvador, Técnico Superior.
+[nome], Técnico Superior.
 
 Membros suplentes:
 
-Vogais suplentes: Paulo Jorge Ramalhosa Frade, Coordenador Técnico.
+Vogais suplentes: [nome], Coordenador Técnico.
 
-Maria Arminda Farófias Maçaroco Pereira Barradas, Coordenadora Técnica.
+[nome], Coordenadora Técnica.
 
 Que seja considerada anormalmente baixo o preço das propostas que fique 40 % abaixo do custo previsto para a execução da obra;
 

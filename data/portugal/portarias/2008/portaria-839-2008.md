@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:455639:por
 title: Portaria n.º 839/2008
 short_title: null
-summary: Concessiona, pelo período de 10 anos, a Custódio Dias de Matos a zona de caça turística do Monte da Barca, englobando
-  vários prédios rústicos sitos na freguesia e município de Coruche (processo n.º 4995-DGRF)
+summary: Concessiona, pelo período de 10 anos, a [nome] a zona de caça turística do Monte da Barca, englobando vários prédios
+  rústicos sitos na freguesia e município de Coruche (processo n.º 4995-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Coruche:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 10 anos, renovável automaticamente por um único e igual período, a Custódio Dias de Matos, com o número de identificação fiscal 161508375 e sede na Rua da Escola, Rebocho, 2100-052 Coruche, a zona de caça turística do Monte da Barca (processo n.º 4995-DGRF), englobando vários prédios rústicos sitos na freguesia e município de Coruche, com a área de 1261 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 10 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística do Monte da Barca (processo n.º 4995-DGRF), englobando vários prédios rústicos sitos na freguesia e município de Coruche, com a área de 1261 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

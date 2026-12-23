@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 503/2002 - AP. - Por deliberação de 2 de Janeiro de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Diana Andreia Gonçalves Martins, Maria José Costa Fonseca e Sandra Amélia Leite Silva - ratificada a celebração dos contratos de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por um período de três meses, eventualmente renovável por um único e igual período, com início em 5 de Novembro de 2001, para exercerem funções correspondentes à categoria de auxiliar de acção médica. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+[nome], [nome] - ratificada a celebração dos contratos de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por um período de três meses, eventualmente renovável por um único e igual período, com início em 5 de Novembro de 2001, para exercerem funções correspondentes à categoria de auxiliar de acção médica. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 24 de Janeiro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

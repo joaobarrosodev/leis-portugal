@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 819/2018
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor do Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 26 de julho de 2018.
+Dr. [nome], Diretor do Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 26 de julho de 2018.
 
 Torna público que, a Assembleia Municipal de Elvas, em sua sessão ordinária de 16 de novembro de 2018, aprovou o Regulamento Municipal de Apoios Sociais do Município de Elvas, oportunamente aprovado em reunião de Câmara Municipal realizada no dia 10 de outubro de 2018 e para os efeitos legais é feita a presente publicação do referido regulamento.
 
@@ -628,7 +630,7 @@ b) Existência de eventual situação de desemprego.
 
 ###### Artigo 36.º — Família Numerosas
 
-1 - As famílias numerosas residentes em Elvas usufruem de uma redução de 50 % nos preços/taxas relativas a eventos promovidos pela autarquia nos equipamentos públicos do Município de Elvas.
+1 - As famílias numerosas residentes em [morada] usufruem de uma redução de 50 % nos preços/taxas relativas a eventos promovidos pela autarquia nos equipamentos públicos do Município de Elvas.
 
 2 - Usufruem ainda de Tarifas para serviços de águas para famílias numerosas conforme Regulamento e Tarifário em vigor no Município.
 
@@ -1530,7 +1532,7 @@ O presente Capítulo estabelece os termos, condições de acesso e utilização 
 
 ###### Artigo 124.º — Destinatários
 
-O Cartão Smart Jovem destina-se aos jovens, com idade compreendida entre os 16 (entendendo-se que a partir de 1 de janeiro do ano em que perfaçam os 16, já podem usufruir do Cartão) e os 35 anos, residentes em Elvas e ainda aos jovens que frequentem a Escola Superior Agrária de Elvas.
+O Cartão Smart Jovem destina-se aos jovens, com idade compreendida entre os 16 (entendendo-se que a partir de 1 de janeiro do ano em que perfaçam os 16, já podem usufruir do Cartão) e os 35 anos, residentes em [morada] e ainda aos jovens que frequentem a Escola Superior Agrária de Elvas.
 
 ###### Artigo 125.º — Benefícios
 

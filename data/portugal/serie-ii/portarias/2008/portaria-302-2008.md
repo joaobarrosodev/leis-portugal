@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1141136:por
 title: Portaria n.º 302/2008
 short_title: null
-summary: Promoção ao posto de TCOR dos MAJ TMMEL 045142-J, José Manuel da Silva Marques, e do MAJ TMMEL 045162-C, Carlos Alberto
-  Marques Gonçalves
+summary: Promoção ao posto de TCOR dos MAJ TMMEL [número], [nome], e do MAJ TMMEL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,14 +102,14 @@ Quadro de Oficiais TMMEL
 
 Tenente-coronel:
 
-MAJ TMMEL ADCN 045142-J José Manuel da Silva Marques, IASFA
+MAJ TMMEL ADCN [número] [nome], IASFA
 
-MAJ TMMEL Q 045162-C Carlos Alberto Marques Gonçalves, BA5
+MAJ TMMEL Q [número] [nome], BA5
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TMMEL 036499-B José da Costa Gonçalves, verificada em 29JAN08.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TMMEL [número] [nome], verificada em 29JAN08.
 
 Contam a antiguidade e os efeitos administrativos desde 29 de Janeiro de 2008.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-29 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+29 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

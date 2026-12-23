@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:222239089:por
 title: Deliberação n.º 953/2023
 short_title: null
-summary: Designação, em regime de substituição, do mestre Pedro Campos Andrada Freire Baptista no cargo de chefe da Divisão
-  do Financiamento Sustentável e Adaptação do Departamento de Alterações Climáticas da Agência Portuguesa do Ambiente, I.
-  P. (APA, I. P.)
+summary: Designação, em regime de substituição, do mestre [nome] no cargo de chefe da Divisão do Financiamento Sustentável
+  e Adaptação do Departamento de Alterações Climáticas da Agência Portuguesa do Ambiente, I. P. (APA, I. P.)
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +101,7 @@ validation:
 
 # Deliberação n.º 953/2023
 
-Designação, em regime de substituição, do Mestre Pedro Campos Andrada Freire Baptista, no cargo de Chefe de Divisão do Financiamento Sustentável e Adaptação (DFSA)
+Designação, em regime de substituição, do Mestre [nome], no cargo de Chefe de Divisão do Financiamento Sustentável e Adaptação (DFSA)
 
 do Departamento de Alterações Climáticas (DCLIMA) da Agência Portuguesa do Ambiente, I. P. (APA, I. P.)
 
@@ -110,7 +111,7 @@ Considerando a vacatura do lugar de Chefe da Divisão do Financiamento Sustentá
 
 O Conselho Diretivo da APA, I. P., delibera, nos termos dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, como dirigente intermédio de 2.º grau do Mestre Pedro Campos Andrada Freire Baptista, no cargo de Chefe de Divisão do Financiamento Sustentável e Adaptação (DFSA) do Departamento de Alterações Climáticas (DCLIMA) da APA, I. P.;
+Proceder à designação, em regime de substituição, como dirigente intermédio de 2.º grau do Mestre [nome], no cargo de Chefe de Divisão do Financiamento Sustentável e Adaptação (DFSA) do Departamento de Alterações Climáticas (DCLIMA) da APA, I. P.;
 
 O designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -120,40 +121,6 @@ A presente deliberação produz efeitos a 1 de setembro de 2023.
 
 Síntese curricular
 
-Dados pessoais
-
-Nome: Pedro Campos Andrada Freire Baptista
-
-Data de nascimento: 26 de maio de 1984
-
-Nacionalidade: Portuguesa
-
-Habilitações académicas
-
-Mestrado Integrado em Engenharia do Ambiente - Perfil de Gestão e Sistemas
-
-Ambientais, pela Faculdade de Ciências e Tecnologias (FCT) - Universidade Nova de Lisboa, concluído em 2008.
-
-Formação profissional relevante
-
-Formação de Preparação da Presidência Portuguesa na UE, pelo Centro de Formação do MNE/Instituto Diplomático, 2020;
-
-Curso de Estudos Avançados em Gestão Pública (CEAGP), pela Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas, concluído em 2017.
-
-Atividade profissional
-
-2023 (março-agosto): técnico do Departamento de Alterações Climáticas na Empresa Municipal de Ambiente de Cascais. Elaboração da Matriz Energética e Carbónica de Cascais. Apoio à elaboração da componente de mitigação do Plano de Municipal de Ação Climática de Cascais. Apoio à execução dos projetos Urban ReLeaf (Ecossistemas de dados alimentados por cidadãos para transições urbanas inclusivas e verdes) e Re-Value (Revalorização da qualidade urbana e da neutralidade climática nas cidades europeias à beira-mar).
-
-2013-2023: técnico do Departamento de Alterações Climáticas, na área da adaptação. Acompanhamento da implementação das políticas nacionais e europeias de adaptação, com destaque para a elaboração da Estratégia Nacional de Adaptação às Alterações Climáticas 2020, do Programa de Ação para a Adaptação às Alterações Climáticas, apoio à coordenação do Roteiro Nacional para a Adaptação 2100, e acompanhamento da implementação da Estratégia de Adaptação da UE. Elaboração de reportes de adaptação no contexto de obrigações nacionais, europeias e internacionais (UNFCCC). Representante nacional nos temas de adaptação em redes como a EIONET, Grupo de Trabalho da Adaptação do Comité das Alterações Climáticas (CCC) da Comissão Europeia, Grupo de Peritos de Adaptação (o qual presidiu no segundo semestre de 2020 e primeiro de 2021, na PPUE) do Working Party on International Environment Issues do Conselho da UE. Preparação de posições nacionais, pareceres técnicos, notas e discursos diversos. Apoio à gestão técnica, administrativa e financeira do Programa AdaPT (programa de financiamento EEA Grants).
-
-2013: Consultor na Lasting Values - Consultoria em Gestão e Ambiente. Desenvolvimento de ferramenta de cálculo das pegadas carbónica e hídrica de alguns produtos-chave do Continente (Sonae). Cálculo das emissões de GEE associadas aos gases fluorados para suporte à elaboração do Plano Nacional para as Alterações Climáticas 2020.
-
-2013: técnico na AGENEAL - Agência Municipal de Energia de Almada para elaboração da Estratégia Local para as Alterações Climáticas - Mitigação. Desenvolvimento do inventário de emissões, plano de ação e respetiva monitorização.
-
-2012: Investigador no Centro de Estudos e Estratégias para a Sustentabilidade. Execução do PERDA - Projeto de Estudo e Reflexão sobre Desperdício Alimentar. Modelação de fluxo de massas da balança de aprovisionamento e consumo alimentar de Portugal e estimativa das perdas e desperdícios alimentares.
-
-2010-2011: consultor na E.Value - Ambiente e Economia. Apoio técnico e execução de projetos de políticas climáticas públicas (e.g. Plano Nacional de Ação para a Eficiência Energética, Roteiro Nacional de Baixo Carbono) e corporativas, inventários e gestão de emissões de carbono para clientes do sector bancário, agroindústria, entretenimento e serviços.
-
-2009: colaborador no Centro de Estudos e Estratégias para a Sustentabilidade. Coordenação técnica do projeto "Pegada ecológica do município de Cascais" (análise top-down input-output).
+[…]
 
 316855837

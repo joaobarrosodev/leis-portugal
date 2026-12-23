@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Declaração n.º 111/2007
 
-Declara-se que fica sem efeito a inclusão de José António Cabral Pereira Silva, assessor jurídico principal da Secretaria-Geral do Ministério das Finanças, aviso n.º 7490/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 100, de 29 de Abril de 2000, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assessor jurídico principal da Secretaria-Geral do Ministério das Finanças, aviso n.º 7490/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 100, de 29 de Abril de 2000, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Ivone Farinha Serafim Carinhas, chefe de secção do Centro Hospitalar da Cova da Beira, E. P. E., aviso n.º 3487/2007, publicado no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2007, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], chefe de secção do Centro Hospitalar da Cova da Beira, E. P. E., aviso n.º 3487/2007, publicado no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2007, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Maria do Carmo Esteves, professora da Escola Secundária de Odivelas, aviso n.º 7867/2007, publicado no Diário da República, 2.ª série, n.º 83, de 30 de Abril de 2007, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora da Escola Secundária de Odivelas, aviso n.º 7867/2007, publicado no Diário da República, 2.ª série, n.º 83, de 30 de Abril de 2007, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Maria Lina Marques Duarte Cunha, chefe de secção da Universidade do Minho, aviso n.º 7867/2007, publicado no Diário da República, 2.ª série, n.º 83, de 30 de Abril de 2007, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], chefe de secção da Universidade do Minho, aviso n.º 7867/2007, publicado no Diário da República, 2.ª série, n.º 83, de 30 de Abril de 2007, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 17 de Maio de 2007. - O Presidente do Conselho Directivo, António Maldonado Gonelha.

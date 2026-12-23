@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Lista de classificação final do procedimento concursal conducente ao recrutame
 
 Devidamente homologada por Deliberação do Conselho de Administração da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E., em 02 de setembro de 2025, torna-se pública a lista unitária de ordenação final do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de assistente graduado/a sénior da área hospitalar, da carreira especial médica, da especialidade de Medicina Intensiva (M/F), aberto pelo [Aviso (extrato) n.º 18483/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/18483-2025-926142998), Diário da República, n.º 141, 2.ª série, de 24 de julho de 2025.
 
-1.º Nelson Jorge de Carvalho Barros - 17,50 valores
+1.º [nome] - 17,50 valores
 
 A lista unitária de ordenação final dos candidatos é notificada aos candidatos por correio eletrónico e encontra-se afixada em local visível e público no Serviço de Recursos Humanos do ULSTMAD, E. P. E.
 

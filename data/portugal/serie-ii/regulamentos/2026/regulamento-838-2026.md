@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ O prazo da consulta pública é contado da data da publicação do respetivo Avi
 
 O texto está disponível para ser consultado no Gabinete de Relações Públicas da Câmara Municipal, durante as horas normais de expediente (das 08:30H às 17:00H), e no Portal do Município, em www.cm-nazare.pt.
 
-Qualquer interessado pode apresentar, durante o período de consulta pública, por escrito, sugestões sobre quaisquer questões que possam ser consideradas relevantes no âmbito do presente procedimento, conforme disposto no n.º 2 do citado artigo 101.º do Novo Código do Procedimento Administrativo, sendo que as sugestões/contribuições deverão ser dirigidas à Sra. Vereadora Fátima Lourenço, para o e-mail geral@cm-nazare.pt.
+Qualquer interessado pode apresentar, durante o período de consulta pública, por escrito, sugestões sobre quaisquer questões que possam ser consideradas relevantes no âmbito do presente procedimento, conforme disposto no n.º 2 do citado artigo 101.º do Novo Código do Procedimento Administrativo, sendo que as sugestões/contribuições deverão ser dirigidas à Sra. [nome], para o e-mail geral@cm-nazare.pt.
 
 1 de julho de 2026. - O Presidente da Câmara Municipal da Nazaré, Serafim António Louraço da Silva.
 

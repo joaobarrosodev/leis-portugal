@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 827/2004 (2.ª série)
 
-Portaria n.º 827/2004 (2.ª série). - Considerando que o licenciado Justino Morato Iap, técnico superior principal, da carreira técnica superior, vem exercendo funções dirigentes no cargo de chefe de divisão de Obras Municipais da Câmara Municipal de Alenquer, reúne os requisitos necessários para o acesso à categoria de assessor principal da mesma carreira e requereu a criação do respectivo lugar;
+Portaria n.º 827/2004 (2.ª série). - Considerando que o licenciado [nome], técnico superior principal, da carreira técnica superior, vem exercendo funções dirigentes no cargo de chefe de divisão de Obras Municipais da Câmara Municipal de Alenquer, reúne os requisitos necessários para o acesso à categoria de assessor principal da mesma carreira e requereu a criação do respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, conjugada com o n.º 1 do artigo 1.º do [Decreto-Lei n.º 514/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/514-1999-643089), de 24 de Novembro:
 
@@ -104,13 +106,13 @@ Manda o Governo, pelos Ministros de Estado e das Finanças e das Cidades, Ordena
 
 Nota biográfica
 
-Nome: Justino Morato Iap.
+Nome: [nome].
 
-Data de nascimento: 10 de Maio de 1954.
+Data de nascimento: [data].
 
 Local de nascimento: Timor.
 
-Filiação: Tek Chung e Lay Chon Moi.
+Filiação: [nome].
 
 Carreira: técnica superior.
 

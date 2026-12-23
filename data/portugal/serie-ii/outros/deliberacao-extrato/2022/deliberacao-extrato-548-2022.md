@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182712579:por
 title: Deliberação (extrato) n.º 548/2022
 short_title: null
-summary: Exercício de funções da juíza desembargadora Dr.ª Maria José de Almeida Costeira como juíza no Tribunal Geral da
-  União Europeia
+summary: Exercício de funções da juíza desembargadora Dr.ª [nome] como juíza no Tribunal Geral da União Europeia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +84,8 @@ validation:
 
 # Deliberação (extrato) n.º 548/2022
 
-Por deliberação do Plenário do Conselho Superior da Magistratura, de 05 de abril de 2022, foi cessada a licença sem remuneração para o exercício de funções em organismos internacionais que a Exma. Senhora Juíza Desembargadora Dra. Maria José de Almeida Costeira vem exercendo desde 16 de setembro de 2016 e autorizada a prorrogação do exercício de funções da mesma como Juiz no Tribunal Geral da União Europeia, em comissão de serviço, por seis anos, com início a 01 de setembro de 2022, nos termos do disposto nos artigos 61.º, n.º 3, alínea b) e 63.º, n.º 4 do Estatuto dos Magistrados Judiciais.
+Por deliberação do Plenário do Conselho Superior da Magistratura, de 05 de abril de 2022, foi cessada a licença sem remuneração para o exercício de funções em organismos internacionais que a Exma. Senhora Juíza Desembargadora Dra. [nome] vem exercendo desde 16 de setembro de 2016 e autorizada a prorrogação do exercício de funções da mesma como Juiz no Tribunal Geral da União Europeia, em comissão de serviço, por seis anos, com início a 01 de setembro de 2022, nos termos do disposto nos artigos 61.º, n.º 3, alínea b) e 63.º, n.º 4 do Estatuto dos Magistrados Judiciais.
 
-12 de abril de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+12 de abril de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 315227039

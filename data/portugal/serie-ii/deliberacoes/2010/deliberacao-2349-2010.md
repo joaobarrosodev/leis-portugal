@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -873,9 +875,9 @@ O presente Regulamento entra em vigor no primeiro dia útil do mês seguinte ao 
 
 USF Alcais - Rua Rio da Grades, Piso 1 - 2645-037 Alcabideche
 
-USF Artemisa - Rua José Elias Garcia, 1057, Piso 1 - 2775-218 Parede
+USF Artemisa - Rua [morada], Piso 1 - [morada] Parede
 
-USF Cidadela - Rua Moisés da Silva, Piso 1- 2750-437 Cascais
+USF Cidadela - Rua Moisés da Silva, Piso 1- [morada] Cascais
 
 USF Costa do Estoril - Rua Egas Moniz, 9010, Piso 1 - 2765-618 Estoril
 
@@ -891,15 +893,15 @@ UCSP Cascais - Rua Padre Moisés da Silva, Piso 0 - 2750-437 Cascais
 
 UCSP Estoril - Rua Egas Moniz, 9010, Piso 1 - 2765-618 Estoril
 
-UCSP Parede - Rua José Elias Garcia, 1057, Piso 0 - 2775-218 Parede
+UCSP Parede - Rua [morada], Piso 0 - [morada] Parede
 
-Extensão de Carcavelos - Estrada da Torre, 1483 - Cave - 2775-688 Carcavelos
+Extensão de Carcavelos - Estrada [morada] - Cave - [morada] Carcavelos
 
-UCC Cascais - Rua Rio da Grades, Piso 1 - 2645-037 Alcabideche
+UCC Cascais - Rua Rio da Grades, Piso 1 - [morada] Alcabideche
 
-UCC Parede - Rua José Elias Garcia, 1057, Piso 0 - 2775-218 Parede
+UCC Parede - Rua [morada], Piso 0 - [morada] Parede
 
-USP - Rua Egas Moniz, 9010, Piso 0 - 2765-618 Estoril
+USP - Rua Egas Moniz, 9010, Piso 0 - [morada] Estoril
 
 URAP - Rua Nova Aliança, Piso 3 - 2785-289 S. Domingos de Rana
 

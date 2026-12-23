@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -786,7 +788,7 @@ A taxa relativa a infraestruturas urbanísticas (TMU);
 
 Taxa devida pela não satisfação de estacionamento privativo.
 
-A fundamentação que se segue tem, na determinação do valor do solo, como texto base “Uma fórmula para avaliação pública do solo urbano”, da autoria do Professor Jorge Carvalho, constante na publicação “Urbanismo Operativo, 2020, editora Almedina.
+A fundamentação que se segue tem, na determinação do valor do solo, como texto base “Uma fórmula para avaliação pública do solo urbano”, da autoria do Professor [nome], constante na publicação “Urbanismo Operativo, 2020, editora Almedina.
 
 1 - Valor da compensação por edificabilidade concreta superior ou inferior à abstrata:
 

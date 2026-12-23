@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,9 +119,9 @@ O Proponente
 
 O Vereador do Pelouro do Urbanismo e Equipamentos Municipais
 
-Jorge Carvalho da Silva"
+[nome]"
 
-Submetida a votação, foi a proposta aprovada por maioria e em minuta, com seis votos a favor, do Sr. Presidente da Câmara, Alfredo José Monteiro da Costa e dos Senhores Vereadores Corália Maria Mariano de Almeida Sargaço Loureiro, Joaquim Cesário Cardador dos Santos, Jorge Carvalho da Silva, Carlos Fernando Martins de Brito Mateus, Paula Alexandra Sobral Guerreiro Santos Barbosa e cinco abstenções dos Senhores Vereadores, António Fernando Menezes Rodrigues, Samuel Pedro da Silva Cruz, José Manuel Azevedo Assis, Manuel Pires de Andrade Pereira e João Manuel Sequeira Seabra, ficando os documentos mencionados arquivados no respectivo processo.
+Submetida a votação, foi a proposta aprovada por maioria e em minuta, com seis votos a favor, do Sr. Presidente da Câmara, Alfredo José Monteiro da Costa e dos Senhores Vereadores [nome], [nome], [nome], [nome], [nome] e cinco abstenções dos Senhores Vereadores, [nome], [nome], [nome], [nome], ficando os documentos mencionados arquivados no respectivo processo.
 
 30 de Janeiro de 2009. - O Presidente da Câmara, Alfredo José Monteiro da Costa.
 

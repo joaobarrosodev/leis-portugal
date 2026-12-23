@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2135091:por
 title: Portaria n.º 276/2009
 short_title: null
-summary: Passagem à situação de reserva do TCOR PA 033980-G, Mário Gentil Belard Silvano Barata
+summary: Passagem à situação de reserva do TCOR PA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais PA
 
-TCOR PA SUPRA 033980-G, Mário Gentil Belard Silvano Barata - DP.
+TCOR PA SUPRA [número], [nome] - DP.
 
 Conta esta situação desde 03 de Novembro de 2008.
 
-3 de Novembro de 2008. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Jorge Manuel da Silva Fernandes Lessa, MGEN/PILAV.
+3 de Novembro de 2008. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

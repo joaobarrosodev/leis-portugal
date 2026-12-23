@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 711/2022
 
-O [Aviso n.º 13558/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13558-2022-185836207), publicado no Diário da República, 2.ª série, n.º 131, de 8 de julho de 2022, da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, saiu com inexatidões nos pontos 11.2 e 11.4, que, mediante declaração da entidade emitente, assim se retificam: no ponto 11.2. deve passar a ler-se «A Prova de Conhecimentos terá natureza teórica, revestirá a forma escrita, com consulta, efetuada em suporte de papel, de realização individual, com perguntas de escolha múltipla e com perguntas de desenvolvimento, tendo a duração de 45 minutos, com 15 minutos de tolerância» e, no ponto 11.4, deve passar a ler-se «11.4 - A Prova de Conhecimentos incidirá sobre as temáticas a seguir referenciadas: Temas: Redes de Comunicação de Dados, Fundamentos de Bases de Dados, Hardware, Sistemas Operativos. Bibliografia: Engenharia de redes informáticas, 10ª edição, Edmundo Monteiro, Fernando Boavida, FCA Fundamentos de Bases de Dados, Feliz Gouveia, FCACurso Técnico de Hardware, 7ª edição, José Gouveia, Alberto Magalhães, FCA Linux for Windows Administrators, Mark Minasi, Dan York, Sybex».
+O [Aviso n.º 13558/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13558-2022-185836207), publicado no Diário da República, 2.ª série, n.º 131, de 8 de julho de 2022, da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, saiu com inexatidões nos pontos 11.2 e 11.4, que, mediante declaração da entidade emitente, assim se retificam: no ponto 11.2. deve passar a ler-se «A Prova de Conhecimentos terá natureza teórica, revestirá a forma escrita, com consulta, efetuada em suporte de papel, de realização individual, com perguntas de escolha múltipla e com perguntas de desenvolvimento, tendo a duração de 45 minutos, com 15 minutos de tolerância» e, no ponto 11.4, deve passar a ler-se «11.4 - A Prova de Conhecimentos incidirá sobre as temáticas a seguir referenciadas: Temas: Redes de Comunicação de Dados, Fundamentos de Bases de Dados, Hardware, Sistemas Operativos. Bibliografia: Engenharia de redes informáticas, 10ª edição, [nome], [nome], FCA Fundamentos de Bases de Dados, [nome], FCACurso Técnico de Hardware, 7ª edição, [nome], [nome], FCA Linux for Windows Administrators, [nome], [nome], Sybex».
 
 4 de agosto de 2022. - O Vice-Presidente da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, Joaquim Sardinha.
 

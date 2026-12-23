@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,179 +126,179 @@ Assim, mediante declaração da entidade emitente, republica-se integralmente o 
 
 Especialidade de Oficiais PILAV
 
-TEN PILAV 138103-C, Miguel de Oliveira Robalo Quintas - BA6.
+TEN PILAV [número], [nome] - BA6.
 
-Preenche a vaga em aberto na especialidade PILAV, pela promoção ao posto imediato do CAP PILAV 132134-L, Filipe Miguel Vidigal de Oliveira, em 1 de outubro de 2022.
+Preenche a vaga em aberto na especialidade PILAV, pela promoção ao posto imediato do CAP PILAV [número], [nome], em 1 de outubro de 2022.
 
-TEN PILAV 138102-E, Vasco Manuel Fernandes Lampreia - BA11.
+TEN PILAV [número], [nome] - BA11.
 
-Preenche a vaga em aberto na especialidade PILAV, pela promoção ao posto imediato do CAP PILAV 132915-E, Francisco de Morais Pereira Ferreira, em 1 de outubro de 2022.
+Preenche a vaga em aberto na especialidade PILAV, pela promoção ao posto imediato do CAP PILAV [número], [nome], em 1 de outubro de 2022.
 
-TEN PILAV 138098-C, Alexandre Emanuel Neves Pereira - BA6.
+TEN PILAV [número], [nome] - BA6.
 
-Preenche a vaga em aberto na especialidade PILAV, pela promoção ao posto imediato do CAP PILAV 132966-K, João Paulo Guerra Ferreira, em 1 de outubro de 2022.
+Preenche a vaga em aberto na especialidade PILAV, pela promoção ao posto imediato do CAP PILAV [número], [nome], em 1 de outubro de 2022.
 
-TEN PILAV 138101-G, Bruno Miguel Franco Leal Dias - BA11.
+TEN PILAV [número], [nome] - BA11.
 
-Preenche a vaga em aberto na especialidade PILAV, pela promoção ao posto imediato do CAP PILAV 132965-A, Diogo Ricardo Matis Filipe, em 1 de outubro de 2022.
+Preenche a vaga em aberto na especialidade PILAV, pela promoção ao posto imediato do CAP PILAV [número], [nome], em 1 de outubro de 2022.
 
-TEN PILAV 138096-G, Pedro Miguel Oliveira da Costa - BA6.
+TEN PILAV [número], [nome] - BA6.
 
-Preenche a vaga em aberto na especialidade PILAV, pela promoção ao posto imediato do CAP PILAV 132958-J, Nuno Miguel Correia Santos Rodrigues, em 1 de outubro de 2022.
+Preenche a vaga em aberto na especialidade PILAV, pela promoção ao posto imediato do CAP PILAV [número], [nome], em 1 de outubro de 2022.
 
 Especialidade de Oficiais ENGAER
 
-TEN ENGAER 138080-L, Vasco Henrique Reis Franco - DEP.
+TEN ENGAER [número], [nome] - DEP.
 
-TEN ENGAER 138081-J, João Carlos Marques Correia - DMSA.
+TEN ENGAER [número], [nome] - DMSA.
 
 Preenchem as vagas em aberto na especialidade.
 
 Especialidade de Oficiais ENGEL
 
-TEN ENGEL 138089-D, Hugo Miguel Gomes Marçalo Costa - DI.
+TEN ENGEL [número], [nome] - DI.
 
-TEN ENGEL 137739-G, Rafael Dias Grou - DCSI.
+TEN ENGEL [número], [nome] - DCSI.
 
 Preenchem as vagas em aberto na especialidade.
 
-Especialidade de Oficiais MED
+Especialidade de [nome]
 
-TEN MED 138083-E, Rui Manuel Nunes Ferreira - DS.
+TEN MED [número], [nome] - DS.
 
 Preenche a vaga em aberto na especialidade.
 
-TEN MED 138082-G, Inês Faria Capito - DS.
+TEN MED [número], [nome] - DS.
 
-Preenche a vaga em aberto na especialidade MED, pela promoção ao posto imediato do CAP MED 131727-L, Rafael Sotomaior Ribas Fernandes, em 1 de outubro de 2022.
+Preenche a vaga em aberto na especialidade MED, pela promoção ao posto imediato do CAP MED [número], [nome], em 1 de outubro de 2022.
 
-TEN MED 138084-C, Cátia Daniela Lisboa e Silva - DS.
+TEN MED [número], [nome] - DS.
 
-Preenche a vaga em aberto na especialidade MED, pela promoção ao posto imediato da CAP MED 133032-C, Cristiana Filipa Henriques Silva, em 1 de outubro de 2022.
+Preenche a vaga em aberto na especialidade MED, pela promoção ao posto imediato da CAP MED [número], [nome], em 1 de outubro de 2022.
 
 Especialidade de Oficiais ADMAER
 
-TEN ADMAER 138079-G, José Renato Rodrigues Lopes Ferreira - DFFA.
+TEN ADMAER [número], [nome] - DFFA.
 
-TEN ADMAER 138077-L, Ricardo Alexandre Clemente Pires Lopes Correia - CA.
+TEN ADMAER [número], [nome] - CA.
 
 Preenchem as vagas em aberto na especialidade.
 
-TEN ADMAER 138078-J, Pedro Miguel Frango Taborda - DAT.
+TEN ADMAER [número], [nome] - DAT.
 
-Preenche a vaga em aberto na especialidade ADMAER, pela passagem à situação de adido em comissão normal da CAP ADMAER 130999-E, Carla Lígia Ferreira dos Santos, em 1 de outubro de 2022.
+Preenche a vaga em aberto na especialidade ADMAER, pela passagem à situação de adido em comissão normal da CAP ADMAER [número], [nome], em 1 de outubro de 2022.
 
 Especialidade de Oficiais JUR
 
-TEN JUR 138366-D, Pedro Ruben Mateus Figueira Garcia - SJD.
+TEN JUR [número], [nome] - SJD.
 
 Preenche a vaga em aberto na especialidade.
 
 Especialidade de Oficiais TOCART
 
-TEN TOCART 137785-L, Deodato José Ramalhais Ferreira - CA.
+TEN TOCART [número], [nome] - CA.
 
-TEN TOCART 137133-K, Cristina Ferreira Teixeira - BA1.
+TEN TOCART [número], [nome] - BA1.
 
 Preenchem as vagas em aberto na especialidade TOCART transferidas transitoriamente de qualquer especialidade, em 1 de outubro de 2022.
 
 Especialidade de Oficiais TODCI
 
-TEN TODCI 137786-J, Rita Santos Ascenso - CA.
+TEN TODCI [número], [nome] - CA.
 
-TEN TODCI 137649-H, Rui Soares de Azevedo - CA.
+TEN TODCI [número], [nome] - CA.
 
-TEN TODCI 137651-K, Lénia Cristina Monteiro Pinto - CA.
+TEN TODCI [número], [nome] - CA.
 
 Preenchem as vagas em aberto na especialidade TODCI transferidas transitoriamente de qualquer especialidade, em 1 de outubro de 2022.
 
 Especialidade de Oficiais TMMT
 
-TEN TMMT 138283-H, João Paulo da Nave Silva - DAT.
+TEN TMMT [número], [nome] - DAT.
 
-TEN TMMT 138061-D, Nuno Tiago de Sousa Francisco - BA5.
+TEN TMMT [número], [nome] - BA5.
 
 Preenchem as vagas em aberto na especialidade TMMT transferidas transitoriamente de qualquer especialidade, em 1 de outubro de 2022.
 
 Especialidade de Oficiais TMMEL
 
-TEN TMMEL 137773-G, Jorge Augusto Rodrigues de Oliveira - CFMTFA.
+TEN TMMEL [número], [nome] - CFMTFA.
 
 Preenche a vaga em aberto na especialidade.
 
 Especialidade de Oficiais TMAEQ
 
-TEN TMAEQ 137765-F, Ricardo Manuel das Neves Poças - CTSFA.
+TEN TMAEQ [número], [nome] - CTSFA.
 
-TEN TMAEQ 137771-L, Ruben José Morais Queiroga Pedrosa Évora - CA.
+TEN TMAEQ [número], [nome] - CA.
 
 Preenchem as vagas em aberto na especialidade.
 
 Especialidade de Oficiais TABST
 
-TEN TABST 136672-G, Sérgio Miguel Simões Gonçalo - BA5.
+TEN TABST [número], [nome] - BA5.
 
-TEN TABST 137656-L, Hugo Miguel Matos Lopes - DI.
+TEN TABST [número], [nome] - DI.
 
 Preenchem as vagas em aberto na especialidade.
 
 Especialidade de Oficiais TINF
 
-TEN TINF 137760-E, Tiago Miguel Medronho Brito - DCSI.
+TEN TINF [número], [nome] - DCSI.
 
 Preenche a vaga em aberto na especialidade.
 
 Especialidade de Oficiais TPAA
 
-TEN TPAA 137715-K, Jorge Luís Rendeiro Cardoso - CFMTFA.
+TEN TPAA [número], [nome] - CFMTFA.
 
-TEN TPAA 137661-G, Vera Lúcia Gonçalves de Melo - BA5.
+TEN TPAA [número], [nome] - BA5.
 
 Preenchem as vagas em aberto na especialidade.
 
 Especialidade de Oficiais TS
 
-TEN TS 072066-G, Carlos José Ribeiro Lopes - UAL.
+TEN TS [número], [nome] - UAL.
 
-TEN TS 083256-B, Miguel Sousa Ferreira - DS.
+TEN TS [número], [nome] - DS.
 
-TEN TS 083258-J, Mário Manuel Nogueira Narciso - HFAR-PL.
+TEN TS [número], [nome] - HFAR-PL.
 
-TEN TS 085191-E, Armando Manuel Amaral Nunes - BA6.
+TEN TS [número], [nome] - BA6.
 
-TEN TS 081449-A, Leonel da Fonseca de Sousa - CMA.
+TEN TS [número], [nome] - CMA.
 
-TEN TS 081447-E, Carlos Manuel Filipe Carvalho - HFAR-PL.
+TEN TS [número], [nome] - HFAR-PL.
 
 Preenchem as vagas em aberto na especialidade.
 
-TEN TS 080091-A, Henrique Manuel Batuca Fonseca - CASO.
+TEN TS [número], [nome] - CASO.
 
 O militar mantém-se na situação de adido em comissão normal, ao abrigo do artigo 187.º do EMFAR pelo que não ocupa a vaga em aberto na respetiva especialidade.
 
-TEN TS 084505-B, Paulo José Varela da Rita - CFMTFA.
+TEN TS [número], [nome] - CFMTFA.
 
-TEN TS 085192-C, Danilo Alexandre de Sol Noronha - BA1.
+TEN TS [número], [nome] - BA1.
 
-TEN TS 083125-F, José Carlos de Oliveira Caetano - UAL.
+TEN TS [número], [nome] - UAL.
 
-TEN TS 088130-K, Lino Gonçalves Ribeiro - CMA.
+TEN TS [número], [nome] - CMA.
 
-TEN TS 092884-E, Paulo José Mendes Dias - BA5.
+TEN TS [número], [nome] - BA5.
 
-TEN TS 084573-G, Luís Miguel da Conceição Alves - BA11.
+TEN TS [número], [nome] - BA11.
 
-TEN TS 127779-A, Lina Maria Pereira Nunes - BA11.
+TEN TS [número], [nome] - BA11.
 
-TEN TS 126189-E, Manuel Joaquim Domingues Rodrigues - CMA.
+TEN TS [número], [nome] - CMA.
 
 Preenchem as vagas em aberto na especialidade TS transferidas transitoriamente de qualquer especialidade, em 1 de outubro de 2022.
 
 Especialidade de Oficiais PA
 
-TEN PA 137134-H, Pedro Miguel Mestre Ferreira da Silva - CFMTFA.
+TEN PA [número], [nome] - CFMTFA.
 
-TEN PA 137676-E, Tiago Manuel Mendes Rodrigues - CFMTFA.
+TEN PA [número], [nome] - CFMTFA.
 
 Preenchem as vagas em aberto na especialidade PA transferidas transitoriamente de qualquer especialidade, em 1 de outubro de 2022.
 

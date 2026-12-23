@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:55458
 title: Autorização da CNPD n.º 5095/2013
 short_title: null
-summary: GUIDA DIAS MARTINHO MADEIRA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: GUIDA DIAS MARTINHO MADEIRA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 7156/ 2013
 AUTORIZAÇÃO N.º 5095/ 2013
-GUIDA DIAS MARTINHO MADEIRA, proprietário de estabelecimento de restauração ou de bebidas com salas ou espaço destinados a dança com lotação entre 101 a 1000 lugares1
-, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação DISCOTECA LAGO e lotação de 0 lugares, localiza-se no seguinte endereço ESTRADA NACIONAL 103, 45 5400-805 VILA VERDE DA RAIA
+[nome], proprietário de estabelecimento de restauração ou de bebidas com salas ou espaço destinados a dança com lotação entre 101 a 1000 lugares1
+, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação DISCOTECA LAGO e lotação de 0 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de pagamento/
 Não há visualização das imagens em tempo real.
@@ -93,12 +93,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no artigo 7º, n.º 2, da LPD. O artigo 9.º, n.º1, artigo 31.º da Lei n.º 34/2013, de 16 de maio e artigo 1.º, alínea b), do Decreto-Lei n.º 101/2008, de 16 de junho, constituem o fundamento que legitima a instalação deste sistema.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável GUIDA DIAS MARTINHO MADEIRA
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens e som captados pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto:ESTRADA NACIONAL 103, 45 5400-805
-VILA VERDE DA RAIA
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das gravações
 As gravações só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as gravações efetuadas.
@@ -106,7 +105,7 @@ Noutras situações em que as autoridades solicitem acesso às gravações, tal 
 Fora destas condições não pode o responsável comunicar as gravações.
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há
-Conservação dos dados 30 dias
+Conservação dos dados 30 [nome]
 Qualquer pessoa abrangida pela gravação (titular dos dados) tem o direito de a elas aceder (artigo 11º, n.º1, da LPD), salvo se as mesmas estiverem a ser utilizadas no âmbito de investigação criminal, situação em que o pedido do titular deve ser endereçado à CNPD (n.º 2 do mesmo artigo).
 Ao disponibilizar as imagens ao titular dos dados, o responsável deve adotar as medidas técnicas necessárias para ocultar as imagens de terceiros que possam ter sido abrangidos pela gravação.
 Deverão ser afixados, em locais bem visíveis, avisos informativos da existência de videovigilância, nos termos exigidos pelo artigo 3.º, n.º1, alínea b), do Decreto-lei n.º 101/2008, de 16 de Junho.

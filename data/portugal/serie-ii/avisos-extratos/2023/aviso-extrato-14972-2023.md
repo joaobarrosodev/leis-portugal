@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Aviso (extrato) n.º 14972/2023
 
-Torna-se público que, na sequência do recurso à reserva de recrutamento, existente no âmbito do concurso externo de admissão a estágio para ocupação de um posto de trabalho da carreira não revista de técnico de informática, categoria de técnico de informática, grau 1, nível 1, publicado através do [Aviso n.º 8379/2021](https://diariodarepublica.pt/dr/detalhe/aviso/8379-2021-162830007), publicado no Diário da República, 2.ª série, n.º 88, de 6 de maio, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com o trabalhador Flávio Rebelo Carvalho com início a 01/06/2023, ficando o mesmo sujeito ao regime de estágio de seis meses.
+Torna-se público que, na sequência do recurso à reserva de recrutamento, existente no âmbito do concurso externo de admissão a estágio para ocupação de um posto de trabalho da carreira não revista de técnico de informática, categoria de técnico de informática, grau 1, nível 1, publicado através do [Aviso n.º 8379/2021](https://diariodarepublica.pt/dr/detalhe/aviso/8379-2021-162830007), publicado no Diário da República, 2.ª série, n.º 88, de 6 de maio, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com o trabalhador [nome] com início a 01/06/2023, ficando o mesmo sujeito ao regime de estágio de seis meses.
 
-A contratação foi autorizada por despacho de 09/05/2022 do Pró-Presidente à data, José Carlos Rodrigues Gomes.
+A contratação foi autorizada por despacho de 09/05/2022 do Pró-Presidente à data, [nome].
 
 4 de julho de 2023. - O Vice-Presidente, José Manuel Couceiro Barosa Correia Frade.
 

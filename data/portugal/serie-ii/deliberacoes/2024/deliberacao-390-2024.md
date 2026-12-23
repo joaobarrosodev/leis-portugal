@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Deliberação n.º 390/2024
 
-Considerando a nomeação do Professor Coordenador Rui Miguel Barreiros Rúben como Diretor do Centro para o Desenvolvimento Rápido e Sustentado do Produto e consequentemente:
+Considerando a nomeação do Professor Coordenador [nome] como Diretor do Centro para o Desenvolvimento Rápido e Sustentado do Produto e consequentemente:
 
 A caducidade da [Deliberação n.º 1177/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1177-2022-202786607), publicada no Diário da República, 2.ª série, n.º 209, de 28 de outubro de 2022, operada por força da mudança do titular do órgão delegado, nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA);
 
@@ -126,7 +128,7 @@ O disposto nos artigos 32.º e seguintes do [Decreto-Lei n.º 155/92](https://di
 
 As normas constantes dos artigos 44.º a 50.º do CPA:
 
-1 - O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 15 de fevereiro de 2024, delega no Diretor do Centro para o Desenvolvimento Rápido e Sustentando do Produto, Professor Coordenador Rui Miguel Barreiros Rúben, as competências para:
+1 - O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 15 de fevereiro de 2024, delega no Diretor do Centro para o Desenvolvimento Rápido e Sustentando do Produto, Professor Coordenador [nome], as competências para:
 
 1.1 - Autorizar despesas da respetiva unidade orgânica até ao limite de €12.500, respeitado o plafond anual definido pelo Conselho de Gestão em 13.11.2023;
 

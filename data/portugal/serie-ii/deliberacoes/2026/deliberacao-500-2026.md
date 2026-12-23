@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,13 +84,13 @@ validation:
 
 # Deliberação n.º 500/2026
 
-Considerando a designação do Mestre Nelson Cardoso Oliveira, como Vice-Presidente do Instituto de Gestão Financeira da Segurança Social, IP, com efeitos a 01 de abril de 2026, importa proceder à redefinição das áreas de atuação sob a responsabilidade de cada um dos membros do Conselho Diretivo designados.
+Considerando a designação do Mestre [nome], como Vice-Presidente do Instituto de Gestão Financeira da Segurança Social, IP, com efeitos a 01 de abril de 2026, importa proceder à redefinição das áreas de atuação sob a responsabilidade de cada um dos membros do Conselho Diretivo designados.
 
 Assim, até à conclusão do respetivo processo de reestruturação, e de acordo com a organização interna tal como definida no artigo 1.º dos Estatutos, aprovados pela Portaria n.º 417/2012, de 19 de dezembro, o Conselho Diretivo em reunião extraordinária de 07 de abril de 2026, deliberou:
 
 1 - Proceder à distribuição da gestão das áreas de atuação do IGFSS, I. P., nos seguintes termos:
 
-1.1 - Presidente - Nuno Venes:
+1.1 - Presidente - [nome]:
 
 a) Departamento de Orçamento e Conta;
 
@@ -98,7 +100,7 @@ c) Direção de Recursos Humanos, do Departamento de Gestão e Administração; 
 
 d) Direção de Qualidade e Comunicação, do Departamento de Gestão e Administração.
 
-1.2 - Vice-Presidente - Nelson Oliveira:
+1.2 - Vice-Presidente - [nome]:
 
 a) Departamento de Património Imobiliário;
 
@@ -108,7 +110,7 @@ c) Direção de Administração e Infraestruturas, do Departamento de Gestão e 
 
 d) Fundo Especial de Segurança Social dos Profissionais da Banca dos Casinos, Fundo Especial de Segurança Social dos Profissionais da Área da Cultura, Fundo de Cobrança Executiva da Segurança Social e Fundo Especial de Segurança Social dos Profissionais de Seguros e outros Fundos sob gestão do Departamento de Gestão Financeira, que não estejam expressamente atribuídos a outro membro do Conselho Diretivo.
 
-1.3 - Vogal - Sara Ribeiro:
+1.3 - Vogal - [nome]:
 
 a) Departamento de Gestão da Dívida;
 

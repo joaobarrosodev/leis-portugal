@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2248752:por
 title: Deliberação n.º 1999/2013
 short_title: null
-summary: Autoriza a acumulação de funções privadas a vários enfermeiros na SOMINCOR - Sociedade Mineira de Neves Corvo, S.
-  A.
+summary: Autoriza a acumulação de funções privadas a vários enfermeiros na SOMINCOR - Sociedade Mineira de [nome], S. A.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,13 +84,13 @@ validation:
 
 # Deliberação n.º 1999/2013
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 4 de outubro de 2013, foi autorizada a acumulação de funções privadas na SOMINCOR - Sociedade Mineira de Neves Corvo, SA. Aos enfermeiros abaixo indicados:
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 4 de outubro de 2013, foi autorizada a acumulação de funções privadas na SOMINCOR - Sociedade Mineira de [nome], SA. Aos enfermeiros abaixo indicados:
 
-Francisco José dos Reis Barradas.
+[nome].
 
-Joaquim José Garcia Góis.
+[nome].
 
-Maria de Jesus Rosa Costa Lobo.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

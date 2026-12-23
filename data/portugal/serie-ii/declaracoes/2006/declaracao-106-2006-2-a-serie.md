@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 106/2006 (2.ª série)
 
-Declaração n.º 106/2006 (2.ª série). - Declara-se que fica sem efeito a inclusão de Fernando Vidal Pereira Santos, director municipal da Câmara Municipal de Sintra, no Diário da República, 2.ª série, n.º 105, de 31 de Maio de 2006, bem como à declaração de revogação a p. 7823, em virtude de a aposentação já haver sido publicada em 31 de Março de 2006.
+Declaração n.º 106/2006 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], director municipal da Câmara Municipal de Sintra, no Diário da República, 2.ª série, n.º 105, de 31 de Maio de 2006, bem como à declaração de revogação a p. 7823, em virtude de a aposentação já haver sido publicada em 31 de Março de 2006.
 
 16 de Junho de 2006. - O Presidente do Conselho de Administração, Carlos da Silva Costa.

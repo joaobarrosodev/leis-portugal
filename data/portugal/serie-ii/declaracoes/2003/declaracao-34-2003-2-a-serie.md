@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ A alteração foi registada com o n.º 03.11.14.11/02.02-PP/A em 17 de Dezembro 
 
 Acta n.º 4/2000
 
-Aos 25 dias do mês de Maio de 2000, pelas 21 horas, no pavilhão da Fundação CEBI, em Alverca do Ribatejo, reuniu-se a Assembleia Municipal de Vila Franca de Xira, sob a presidência de Vítor Manuel Lontrão Carola, estando presentes:
+Aos 25 dias do mês de Maio de 2000, pelas 21 horas, no pavilhão da Fundação CEBI, em Alverca do Ribatejo, reuniu-se a Assembleia Municipal de Vila Franca de Xira, sob a presidência de [nome], estando presentes:
 
 [...]
 
@@ -115,7 +117,7 @@ Ponto 4 - AUGI - Terra da Pastoria - Alteração ao Plano de Pormenor.
 
 O presidente da Assembleia colocou a debate este ponto e, não se registando nenhum pedido de intervenção, pô-lo à votação, tendo sido aprovado por unanimidade.
 
-O Presidente da Assembleia Municipal (Assinatura ilegível.) - O 1.º Secretário da Mesa, Joaquim Manuel Mendes Lopes.
+O Presidente da Assembleia Municipal (Assinatura ilegível.) - O 1.º Secretário da Mesa, [nome].
 
 Regulamento
 

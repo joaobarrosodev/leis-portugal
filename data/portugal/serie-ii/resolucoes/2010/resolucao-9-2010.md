@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,17 +113,17 @@ Nos termos do n.º 2 do artigo 7.º dos Estatutos da Parque Escolar, E. P. E., a
 
 1 - Renovar, sob proposta do Ministro de Estado e das Finanças e da Ministra da Educação, o mandato dos seguintes membros do conselho de administração da Parque Escolar, E. P. E.:
 
-Presidente - engenheiro João Miguel Dias Sintra Nunes.
+Presidente - engenheiro [nome].
 
 Vogais:
 
-Arquitecta Teresa Frederica Tojal de Valsassina Heitor.
+[nome].
 
-Dr. José Rui Azedo Domingues dos Reis.
+Dr. [nome].
 
-Engenheiro Gerardo José Sampaio da Silva Saraiva de Menezes.
+Engenheiro [nome].
 
-Dr. Paulo João Grilo Farinha.
+Dr. [nome].
 
 2 - Estabelecer que a presente resolução produz efeitos a 6 de Março de 2010.
 

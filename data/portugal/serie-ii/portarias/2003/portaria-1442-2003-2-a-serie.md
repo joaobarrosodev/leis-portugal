@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 1442/2003 (2.ª série)
 
-Portaria n.º 1442/2003 (2.ª série). - Louvo o tenente-coronel de infantaria, NIM 16600984, Joaquim Alberto Alves Santana, pela forma inteligente, dedicada, competente e eficaz como, ao longo dos dois últimos anos, desempenhou as suas funções no Departamento de Planeamento Estratégico de Defesa, da Direcção-Geral de Política de Defesa Nacional, do Ministério da Defesa Nacional.
+Portaria n.º 1442/2003 (2.ª série). - Louvo o tenente-coronel de infantaria, NIM [número], [nome], pela forma inteligente, dedicada, competente e eficaz como, ao longo dos dois últimos anos, desempenhou as suas funções no Departamento de Planeamento Estratégico de Defesa, da Direcção-Geral de Política de Defesa Nacional, do Ministério da Defesa Nacional.
 
-Salienta-se a forma como desempenhou as tarefas essenciais para o correcto funcionamento do Secretariado Nacional do Comité Interministerial de Alto Nível (CIMIN), especialmente quando este órgão assumiu, cumulativamente, o Secretariado Internacional do CIMIN, período difícil, não só pela necessidade de criar as melhores condições para o emprego da EUROMARFOR na sua primeira operação real, "Operação Coherent Behaviour", mas também por não ter havido qualquer reforço interno do Secretariado para o desempenho desta missão. Salienta-se ter sido referido pelas outras representações nacionais do CIMIN a forma altamente meritória como Portugal desempenhou estas funções, tarefa pesada e muito exigente que ficou praticamente a cargo exclusivo do tenente-coronel Alves Santana.
+Salienta-se a forma como desempenhou as tarefas essenciais para o correcto funcionamento do Secretariado Nacional do Comité Interministerial de Alto Nível (CIMIN), especialmente quando este órgão assumiu, cumulativamente, o Secretariado Internacional do CIMIN, período difícil, não só pela necessidade de criar as melhores condições para o emprego da EUROMARFOR na sua primeira operação real, "Operação [nome]", mas também por não ter havido qualquer reforço interno do Secretariado para o desempenho desta missão. Salienta-se ter sido referido pelas outras representações nacionais do CIMIN a forma altamente meritória como Portugal desempenhou estas funções, tarefa pesada e muito exigente que ficou praticamente a cargo exclusivo do tenente-coronel [nome].
 
 Militar muito bem preparado, integrou-se de uma forma rigorosa, rápida e facilmente nas áreas de responsabilidade que lhe foram atribuídas e esteve sempre disponível, mesmo para além das horas normais de serviço, para satisfazer as mais variadas solicitações. Agindo com grande sentido de responsabilidade, impôs-se no Departamento pela qualidade dos trabalhos desenvolvidos.
 
 As suas capacidades técnico-militares ficaram, aliás, claramente demonstradas ao ter ganho dois concursos internacionais, um para a Organização para a Segurança e Cooperação na Europa e o outro para a Organização das Nações Unidas, o que além de constituir motivo de orgulho para o próprio é também a demonstração de uma condição de excelência para Portugal.
 
-Dotado de excelentes qualidades profissionais e humanas, evidenciou em todos os seus actos dotes de carácter, espírito de obediência e aptidão para bem servir nas diferentes circunstâncias. Íntegro, correcto, disciplinado e de esmerada educação o tenente-coronel Santana praticou em elevado grau a virtude da lealdade, mostrando-se digno de ocupar postos de grande responsabilidade, e vem desempenhando, de uma forma prestigiante, serviços relevantes e de muito mérito.
+Dotado de excelentes qualidades profissionais e humanas, evidenciou em todos os seus actos dotes de carácter, espírito de obediência e aptidão para bem servir nas diferentes circunstâncias. Íntegro, correcto, disciplinado e de esmerada educação o tenente-coronel [nome] praticou em elevado grau a virtude da lealdade, mostrando-se digno de ocupar postos de grande responsabilidade, e vem desempenhando, de uma forma prestigiante, serviços relevantes e de muito mérito.
 
-Assim, manda o Governo, pelo Ministro de Estado e de Defesa Nacional, nos termos da alínea c) do n.º 1 do artigo 20.º, do n.º 2 do artigo 23.º, da alínea b) do artigo 22.º e do n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de mérito militar de 2.ª classe o tenente-coronel Joaquim Alberto Alves Santana.
+Assim, manda o Governo, pelo Ministro de Estado e de Defesa Nacional, nos termos da alínea c) do n.º 1 do artigo 20.º, do n.º 2 do artigo 23.º, da alínea b) do artigo 22.º e do n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de mérito militar de 2.ª classe o tenente-coronel [nome].
 
 4 de Novembro de 2003. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 890/2000 - AP. - Por deliberação do conselho de administração de 28 de Março de 2000:
 
-Lúcia da Trindade Nunes Rodrigues, assistente de pediatria - autorizada a praticar o regime de trabalho de dedicação exclusiva, com horário de 42 horas semanais, com efeitos a 2 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de pediatria - autorizada a praticar o regime de trabalho de dedicação exclusiva, com horário de 42 horas semanais, com efeitos a 2 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Maio de 2000. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ f) Ter desenvolvido a relação com a comunidade científica, no seu contexto na
 
 1 - A FCSH pode associar-se a outros estabelecimentos de ensino superior, nacionais ou estrangeiros, para a realização de ciclos de estudos conducentes ao grau de Doutor.
 
-2 - Os CED em associação poderão reger-se por regulamentos específicos, resultantes de acordo entre as Instituições participantes, devendo ser aprovados pelos órgãos legal e estatutariamente competentes da UNL.
+2 - [nome] em associação poderão reger-se por regulamentos específicos, resultantes de acordo entre as Instituições participantes, devendo ser aprovados pelos órgãos legal e estatutariamente competentes da UNL.
 
 3 - A atribuição e titulação do grau de Doutor a estudantes em CED em associação regem-se pelo definido nos artigos 42.º e 43.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de Junho.
 

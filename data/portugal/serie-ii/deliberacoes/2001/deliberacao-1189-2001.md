@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1189/2001
 
-Deliberação n.º 1189/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/707, de 5 de Março de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Cruz e Costa, sita na Rua de António de Vasconcelos, 71, freguesia de Santa Cruz, concelho de Coimbra, distrito de Coimbra, formulado em 11 de Abril de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
+Deliberação n.º 1189/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/707, de 5 de Março de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Cruz e Costa, sita na Rua [morada], freguesia de Santa Cruz, concelho de Coimbra, distrito de Coimbra, formulado em 11 de Abril de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
 
 Considerando que:
 
@@ -100,6 +102,6 @@ Que não houve qualquer outra candidatura à pretendida transferência;
 
 Que foram ouvidas a ARS e a câmara municipal interessadas, tendo o parecer daquela sido favorável à transferência e não tendo a ARS emitido parecer no prazo legal:
 
-Delibera deferir o pedido de transferência da Farmácia Cruz e Costa para a Rua de Saragoça, 82, freguesia de Santa Cruz, concelho de Coimbra, distrito de Coimbra, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+Delibera deferir o pedido de transferência da Farmácia Cruz e Costa para a Rua [morada], freguesia de Santa Cruz, concelho de Coimbra, distrito de Coimbra, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 5 de Julho de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

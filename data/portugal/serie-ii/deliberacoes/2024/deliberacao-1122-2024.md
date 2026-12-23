@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ Gabinete de Investigação;
 
 Serviço da Qualidade e Gestão do Risco.
 
-1.2 - Na Vogal Executiva, Dr.ª Ana Cecília do Bem Gago, é atribuída a competência de supervisão e coordenação das seguintes áreas funcionais e estruturas:
+1.2 - Na Vogal Executiva, Dr.ª [nome], é atribuída a competência de supervisão e coordenação das seguintes áreas funcionais e estruturas:
 
 Serviços Financeiros;
 
@@ -156,7 +158,7 @@ Gabinete de Controlo de Gestão;
 
 Unidade Local de Gestão do Acesso;
 
-1.3 - Na Vogal Executiva, Dr.ª Rosa Maria Tomás da Conceição, é atribuída a competência de supervisão e coordenação das seguintes áreas funcionais e estruturas:
+1.3 - Na Vogal Executiva, Dr.ª [nome], é atribuída a competência de supervisão e coordenação das seguintes áreas funcionais e estruturas:
 
 Serviço de Aprovisionamento e Gestão de Materiais;
 
@@ -168,7 +170,7 @@ Coordenação e supervisão estratégica do sistema de segurança física das in
 
 Coordenação e supervisão da gestão das áreas de logística, gestão dos equipamentos e instalações das unidades de cuidados primários da responsabilidade da ULSRA, EPE bem como fazer a ligação com as respetivas Câmaras Municipais, no caso de transferência destas competências para as mesmas.
 
-1.4 - No Vogal Executivo, Dr. Alcino Jorge Marcos de Sousa Santos, Diretor Clínico para a área dos cuidados primários, nos termos do artigo 73.º do Anexo Decreto-Lei n.º n.º 52/2022, compete a direção de produção clínica dos cuidados de saúde primários, que compreende a coordenação da assistência prestada aos doentes e a qualidade, conformidade com as boas práticas e efetividade dos cuidados de saúde prestados.
+1.4 - No Vogal Executivo, Dr. [nome], Diretor Clínico para a área dos cuidados primários, nos termos do artigo 73.º do Anexo Decreto-Lei n.º n.º 52/2022, compete a direção de produção clínica dos cuidados de saúde primários, que compreende a coordenação da assistência prestada aos doentes e a qualidade, conformidade com as boas práticas e efetividade dos cuidados de saúde prestados.
 
 1.4.1 - No Diretor Clínico é igualmente atribuído a competência de supervisão e coordenação das seguintes áreas funcionais e estruturas:
 
@@ -180,7 +182,7 @@ Psicologia Clínica da área dos cuidados primários;
 
 Saúde Oral na área dos cuidados primários.
 
-1.5 - Na Vogal executiva, Dr.ª Teresa Margarida Rosendo Vaio, Diretora Clínica para a área dos cuidados hospitalares, nos termos do artigo 73.º do Anexo Decreto-Lei n.º n.º 52/2022, compete a direção de produção clínica dos cuidados de saúde hospitalares, que compreende a coordenação da assistência prestada aos doentes e a qualidade, conformidade com as boas práticas e efetividade dos cuidados de saúde prestados.
+1.5 - Na Vogal executiva, Dr.ª [nome], Diretora Clínica para a área dos cuidados hospitalares, nos termos do artigo 73.º do Anexo Decreto-Lei n.º n.º 52/2022, compete a direção de produção clínica dos cuidados de saúde hospitalares, que compreende a coordenação da assistência prestada aos doentes e a qualidade, conformidade com as boas práticas e efetividade dos cuidados de saúde prestados.
 
 1.5.1 - Na Diretora Clínica é igualmente atribuído a competência de supervisão e coordenação das seguintes áreas funcionais e estruturas:
 
@@ -204,7 +206,7 @@ Conselho Coordenador de Avaliação da Carreira Médica.
 
 Conselho Coordenador de Avaliação da Carreira farmacêutica.
 
-1.6 - No Vogal Executivo, Enf.º Artur Jorge Dias Carvalhinho, Enfermeiro Diretor, nos termos do artigo 74.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), compete a coordenação técnica da atividade de enfermagem do CHBV, EPE, velando pela sua qualidade, conformidade com as boas práticas e efetividade dos cuidados de enfermagem.
+1.6 - No Vogal Executivo, Enf.º [nome], Enfermeiro Diretor, nos termos do artigo 74.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), compete a coordenação técnica da atividade de enfermagem do CHBV, EPE, velando pela sua qualidade, conformidade com as boas práticas e efetividade dos cuidados de enfermagem.
 
 1.6.1 - No Enfermeiro Diretor é igualmente atribuído a competência de supervisão e coordenação das seguintes áreas funcionais e estruturas:
 
@@ -250,7 +252,7 @@ m) Autorizar, em casos excecionais de representação, que os encargos com o alo
 
 n) Autorizar o abate de bens.
 
-2.2 - Nas Vogais Executivas, Dr.ª Ana Gago e Dr.ª Rosa Tomás:
+2.2 - Nas Vogais Executivas, Dr.ª [nome].ª [nome]:
 
 a) Autorizar o gozo e acumulação de férias, bem como aprovar o plano anual do pessoal afeto às áreas sob a sua responsabilidade;
 
@@ -272,7 +274,7 @@ i) Autorizar o abate de bens;
 
 j) Autorizar a despesa referente ao transporte de doentes.
 
-2.3 - Na Vogal Executiva e Diretora Clínica, Dr.ª Teresa Vaio, e sem prejuízo das competências estabelecidas no artigo 9.º do Anexo II do [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro:
+2.3 - Na Vogal Executiva e Diretora Clínica, Dr.ª [nome], e sem prejuízo das competências estabelecidas no artigo 9.º do Anexo II do [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro:
 
 a) Propor ao Conselho de Administração a designação de adjuntos, diretores ou responsáveis de serviços ou unidades da área médica hospitalar, bem como a sua destituição, nos termos da lei;
 
@@ -306,7 +308,7 @@ o) Dar parecer sobre pedidos de material de consumo clinico;
 
 p) Autorizar a emissão de termos de responsabilidade relativos à realização de exames e tratamentos por parte dos serviços hospitalares que a ULSRA, EPE não tenha capacidade interna para a sua realização.
 
-2.4 - No Vogal Executivo e Diretor Clínico, Dr. Alcino Sousa Santos, e sem prejuízo das competências estabelecidas no artigo 9.º do Anexo II do [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro:
+2.4 - No Vogal Executivo e Diretor Clínico, Dr. [nome], e sem prejuízo das competências estabelecidas no artigo 9.º do Anexo II do [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro:
 
 a) Propor ao Conselho de Administração a designação de adjuntos, diretores ou responsáveis de serviços ou unidades da área dos cuidados de saúde primários, bem como a sua destituição, nos termos da lei;
 
@@ -330,7 +332,7 @@ j) Dar parecer na integração dos médicos da área dos cuidados de saúde prim
 
 k) Autorizar a disponibilização de dados clínicos relativos à assistência prestada;
 
-2.5 - No Vogal Executivo e Enfermeiro Diretor, Enf.º Artur Carvalhinho, e sem prejuízo das competências estabelecidas no artigo 10.º do Anexo II do [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro:
+2.5 - No Vogal Executivo e Enfermeiro Diretor, Enf.º [nome], e sem prejuízo das competências estabelecidas no artigo 10.º do Anexo II do [Decreto-Lei n.º 18/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234), de 10 de fevereiro:
 
 a) Autorizar as escalas para o pessoal a seu cargo, bem como a verificação e o cumprimento das mesmas, que não representem realização e pagamento de horas extraordinárias e de prevenção, na medida em que levem a uma racionalização e maior eficiência na aplicação dos recursos existentes;
 
@@ -358,7 +360,7 @@ j) Tomar conhecimento e determinar as medidas adequadas, se for caso disso, sobr
 
 3 - O Conselho de Administração mais delibera a delegação de competências aos membros do Conselho de Administração, relativamente à atribuição de responsabilidades e atribuição de poderes específicos de gestão e acompanhamento nos seguintes Conselhos e Comissões:
 
-3.1 - Na Presidente, Dr.ª Margarida França:
+3.1 - Na Presidente, Dr.ª [nome]:
 
 Comissão da Qualidade e Segurança;
 
@@ -368,17 +370,17 @@ Comissão de Catástrofe e Planeamento Hospitalar de Emergência;
 
 Comissão de Ética.
 
-3.2 - Na Vogal Executiva, Dr.ª Ana Gago:
+3.2 - Na Vogal Executiva, Dr.ª [nome]:
 
 Comissão de Normalização de Consumos;
 
-3.3 - Na Vogal Executiva, Dr.ª Rosa Tomás:
+3.3 - Na Vogal Executiva, Dr.ª [nome]:
 
 Comissão do Hospital sem Tabaco.
 
 Comissão Local de Informatização Clínica.
 
-3.4 - Na Vogal Executiva, Dr.ª Teresa Vaio, Diretora Clínica para a área dos cuidados de saúde hospitalares:
+3.4 - Na Vogal Executiva, Dr.ª [nome], Diretora Clínica para a área dos cuidados de saúde hospitalares:
 
 Comissão de Farmácia e Terapêutica;
 
@@ -388,17 +390,17 @@ Grupo de Coordenação Local do Programa de Prevenção e Controlo de Infeções
 
 Comissão de Coordenação Oncológica.
 
-3.5 - No Vogal Executivo, Dr. Alcino Sousa Santos, Diretor Clínico para a área dos cuidados de saúde primários:
+3.5 - No Vogal Executivo, Dr. [nome], Diretor Clínico para a área dos cuidados de saúde primários:
 
 Conselho Técnico dos Técnicos Superiores de Diagnóstico e Terapêutica;
 
-3.6 - No Vogal Executivo, Enf.º Artur Carvalhinho, Enfermeiro Diretor:
+3.6 - No Vogal Executivo, Enf.º [nome], Enfermeiro Diretor:
 
 Comissão de Aleitamento Materno;
 
 Conselho Coordenador de Avaliação da Carreira de Enfermagem.
 
-4 - A Presidente do Conselho de Administração será substituído nas suas ausências e impedimentos pelos Vogais Executivos, designadamente Dr.ª Teresa Vaio e Dr. Alcino Santos.
+4 - A Presidente do Conselho de Administração será substituído nas suas ausências e impedimentos pelos Vogais Executivos, designadamente Dr.ª [nome]. [nome].
 
 5 - As Vogais serão substituídas nas suas ausências e impedimentos nos termos do estipulado no n.º 2 do Art. 15.º do Regulamento Interno.
 
@@ -408,11 +410,11 @@ Conselho Coordenador de Avaliação da Carreira de Enfermagem.
 
 8 - No âmbito da autorização de despesa e de outorga de contratos, o Conselho de Administração delibera delegar:
 
-8.1 - Na Presidente, Dr.ª Margarida França a competência para autorizar a realização de despesa com a contratação de bens e serviços (locação, concessão, compra e venda) e de empreitadas, no âmbito dos respetivos domínios, quando aquela não exceda o valor de € 75.000,00 (setenta e cinco Mil Euros).
+8.1 - Na Presidente, Dr.ª [nome] a competência para autorizar a realização de despesa com a contratação de bens e serviços (locação, concessão, compra e venda) e de empreitadas, no âmbito dos respetivos domínios, quando aquela não exceda o valor de € 75.000,00 (setenta e cinco Mil Euros).
 
-8.2 - Nas Vogais, Dr.ª Ana Gago e Dr.ª Rosa Tomás, a competência para autorizar a realização de despesa com a contratação de bens e serviços (locação, concessão, compra e venda) e de empreitadas, no âmbito dos respetivos domínios, quando aquela não exceda o valor de € 50.000,00 (cinquenta Mil Euros).
+8.2 - Nas Vogais, Dr.ª [nome].ª [nome], a competência para autorizar a realização de despesa com a contratação de bens e serviços (locação, concessão, compra e venda) e de empreitadas, no âmbito dos respetivos domínios, quando aquela não exceda o valor de € 50.000,00 (cinquenta Mil Euros).
 
-8.3 - É ainda autorizado à Presidente, Dr.ª Margarida França e aos Vogais Executivos Dr.ª Ana Gago e Dr.ª Rosa Tomás movimentar as contas bancárias, quer a crédito quer a débito, através de cheques e outras ordens de pagamento, transferências de fundos e de outros meios bancários necessários à gestão, de acordo com o definido para as instituições bancárias.
+8.3 - É ainda autorizado à Presidente, Dr.ª [nome] e aos Vogais Executivos Dr.ª [nome].ª [nome] movimentar as contas bancárias, quer a crédito quer a débito, através de cheques e outras ordens de pagamento, transferências de fundos e de outros meios bancários necessários à gestão, de acordo com o definido para as instituições bancárias.
 
 9 - É autorizada a subdelegação das competências aqui delegadas no pessoal dirigente e de chefia que deles depende, nos termos do disposto no artigo 46.º do novo Código de Procedimento Administrativo e no n.º 2 do artigo 71.º dos Estatutos aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881).
 
@@ -422,6 +424,6 @@ Conselho Coordenador de Avaliação da Carreira de Enfermagem.
 
 O Conselho de Administração em 31 de maio de 2024.
 
-2024-06-24. - A Técnica Superior do SGRH, Margarida Madalena Martins.
+2024-06-24. - A Técnica Superior do SGRH, [nome].
 
 317832697

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,7 +212,7 @@ d) Maior valor do seguinte quociente: n.º total de unidades curriculares realiz
 
 Aprovado, nos termos dos Estatutos do ISEC, pelo Conselho Técnico-Científico Geral do ISEC, em 20 de dezembro de 2012. O Presidente do Conselho Técnico-Científico Geral, Prof. Doutor José Reis Jorge.
 
-Publique-se. 20 de dezembro de 2012. - Pelo Conselho de Direção do ISEC, a Presidente, Prof. Doutora Maria Cristina Ventura.
+Publique-se. 20 de dezembro de 2012. - Pelo Conselho de Direção do ISEC, a Presidente, Prof. [nome].
 
 20 de dezembro de 2012. - O Presidente da Universitas, Prof. Doutor Ruben A. Elvas Leitão.
 

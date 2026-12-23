@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1678,9 +1680,9 @@ a) Área de estudo do Plano de Urbanização da Meia Praia;
 
 b) Área de estudo do Plano de Urbanização da Luz;
 
-c) Cidade de Lagos, a sul da Estrada Nacional n.º 125.
+c) Cidade de Lagos, a sul da Estrada [morada].
 
-3 - A zona B refere-se à cidade de Lagos, a norte da Estrada Nacional n.º 125.
+3 - A zona B refere-se à cidade de Lagos, a norte da Estrada [morada].
 
 4 - A zona C é composta pelas outras zonas urbanas do município de Lagos.
 
@@ -3412,7 +3414,7 @@ GRÁFICO N.º 1
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/04/083000000/1123511275.pdf)
 
-As zonas predominantemente urbanas aparecem a justificar um valor superior a cerca de 70% dos custos de urbanização do território concelhio, com a cidade a mobilizar mais de 50% do investimento. Não se investiu praticamente nas zonas da Meia Praia, Atalaia e Cama da Vaca. Com o avanço da urbanização da Meia Praia a Câmara ver-se-á confrontada com a necessidade de concretizar um esforço importante de investimento em infra-estruturas, colocando-se a questão do seu financiamento por forma a acautelar a sustentabilidade do próprio plano em curso.
+As zonas predominantemente urbanas aparecem a justificar um valor superior a cerca de 70% dos custos de urbanização do território concelhio, com a cidade a mobilizar mais de 50% do investimento. Não se investiu praticamente nas zonas da Meia Praia, [nome]. Com o avanço da urbanização da Meia Praia a Câmara ver-se-á confrontada com a necessidade de concretizar um esforço importante de investimento em infra-estruturas, colocando-se a questão do seu financiamento por forma a acautelar a sustentabilidade do próprio plano em curso.
 
 5.3 - Arrecadação da receita
 

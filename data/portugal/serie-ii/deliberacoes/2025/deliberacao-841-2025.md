@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,13 +120,13 @@ Inventário Dois Portos
 | Cofre | Junta de Dois Portos | 1 | 0,00 € |
 | Maquina Fotográfica | Junta de Dois Portos | 1 | 0,00 € |
 | Datashow | Junta de Dois Portos | 1 | 0,00 € |
-| Carrinha AB-75-PC | Armazém | 1 | 0,00 € |
-| Carrinha AB-79-PC | Armazém | 1 | 0,00 € |
-| Carrinha Transporter 40-CL-44 | Armazém | 1 | 0,00 € |
-| Carrinha Transporter 86-58-ZM | Armazém | 1 | 0,00 € |
-| Carrinha Caixa aberta 29-24-AC | Armazém | 1 | 0,00 € |
-| Carrinha Transporter 22-94-MI | Armazém | 1 | 0,00 € |
-| Trator CASE 80 (51-ML-40) | Armazém | 1 | 0,00 € |
+| Carrinha [número] | Armazém | 1 | 0,00 € |
+| Carrinha [número] | Armazém | 1 | 0,00 € |
+| Carrinha Transporter [número] | Armazém | 1 | 0,00 € |
+| Carrinha Transporter [número] | Armazém | 1 | 0,00 € |
+| Carrinha Caixa aberta [número] | Armazém | 1 | 0,00 € |
+| Carrinha Transporter [número] | Armazém | 1 | 0,00 € |
+| Trator CASE 80 ([número]) | Armazém | 1 | 0,00 € |
 | Retroescavadora | Armazém | 1 | 0,00 € |
 | Cisterna | Armazém | 1 | 0,00 € |
 | Reboque | Armazém | 1 | 0,00 € |
@@ -165,22 +167,22 @@ Mapa de Pessoal Dois Portos
 
 | Nome | Categoria |
 | --- | --- |
-| Telma Filipa Francisco Mota | Assistente Técnica |
-| Diogo António Francisco Mota | Assistente Operacional |
-| Célia Marina Machado Pardal Jacinto | Assistente Operacional |
-| Hugo Miguel Pereira Dos Santos | Assistente Operacional |
-| Francisco José Ferreira Ribeiro | Assistente Operacional |
-| Victor Manuel Pires Mota | Assistente Operacional |
-| Ana Margarida Dias Simões | Assistente Operacional |
-| Paulo Jorge Mota Lourenço | Assistente Operacional |
-| Joaquim Alberto Mota Lourenço | Assistente Operacional |
+| [nome] | Assistente Técnica |
+| [nome] | Assistente Operacional |
+| [nome] | Assistente Operacional |
+| [nome] | Assistente Operacional |
+| [nome] | Assistente Operacional |
+| [nome] | Assistente Operacional |
+| [nome] | Assistente Operacional |
+| [nome] | Assistente Operacional |
+| [nome] | Assistente Operacional |
 
 Mapa de Pessoal Runa
 
 | Nome | Categoria |
 | --- | --- |
-| Luis Miguel da Silva Coelho | Assistente Operacional |
-| Rui Filipe Jerónimo Gualdino | Assistente Operacional |
+| [nome] | Assistente Operacional |
+| [nome] | Assistente Operacional |
 | Prestador de serviços | Assistente Operacional |
 
 Obrigações a dia 13/06/2025
@@ -191,7 +193,7 @@ Obrigações a dia 13/06/2025
 | 31/05/2025 | Associação de Socorros de Dois Portos | 3 817,61 € |
 | 30/05/2025 | Determafra | 234,27 € |
 | 03/06/2025 | Cooperativa Agricola Sobral de Monte Agraço | 150,08 € |
-| 31/05/2025 | Alves Bandeira | 1 464,17 € |
+| 31/05/2025 | [nome] | 1 464,17 € |
 | 30/05/2025 | Agoclemente | 496,03 € |
 | 27/05/2025 | Jamabé | 541,20 € |
 | 27/05/2025 | Jamabé | 909,94 € |
@@ -205,15 +207,15 @@ Obrigações a dia 13/06/2025
 | 21/02/2025 | Savos Saphety | 36,90 € |
 | 23/10/2024 | Higiex | 730,10 € |
 | 23/12/2024 | Savos Saphety | 36,90 € |
-|  | Escola Agricola Fernando Barros Leal | 9 000,00 € |
+|  | Escola Agricola [nome] | 9 000,00 € |
 |  | Obras em curso | 76 000,00 € |
 | Total |  | 98 430,24 € |
 
 Valores Cativos
 
-| Habitações Degradadas: | Luis Rocha: 5000,00€ |
+| Habitações Degradadas: | [nome]: 5000,00€ |
 | --- | --- |
-|  | Teresa Romão: 2500,00€ |
+|  | [nome]: 2500,00€ |
 | Escritura Outeiro da Zibreira: | 6 000,00 € |
 
 Património Predial - Dois Portos
@@ -341,9 +343,9 @@ Inventário Junta Runa
 | Cinzeiro | Junta de Runa | 1 | 0,00 € |
 | Vaso pequeno com flor artificial | Junta de Runa | 1 | 0,00 € |
 | Aquecedor | Junta de Runa | 1 | 0,00 € |
-| Carrinha caixa aberta (36-23-SI) | Armazém | 1 | 0,00 € |
-| Carrinha Mitsubishi (64-02-IJ) | Armazém | 1 | 0,00 € |
-| Trator SAME 100 (VE-19-68) | Armazém | 1 | 0,00 € |
+| Carrinha caixa aberta ([número]) | Armazém | 1 | 0,00 € |
+| Carrinha Mitsubishi ([número]) | Armazém | 1 | 0,00 € |
+| Trator SAME 100 ([número]) | Armazém | 1 | 0,00 € |
 | Reboque Galucho (I-21733) | Armazém | 1 | 0,00 € |
 | Corta caniços verde | Armazém | 1 | 0,00 € |
 | Corta mato vermelho de engatar | Armazém | 1 | 0,00 € |

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1873/2009
 
-Por nomeação da Directora, no dia 12 de Junho de 2009, tomaram posse: como Subdirectora Maria Jacinta Firmino Ferreira Machacaz e como Adjunta da Directora Cristina Isabel Nascimento Pereira Azevedo Silva, de acordo com o [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril.
+Por nomeação da Directora, no dia 12 de Junho de 2009, tomaram posse: como [nome] e como Adjunta da [nome], de acordo com o [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril.
 
 25 de Junho de 2009. - A Directora, Adelaide Coutinho de Carvalho.
 

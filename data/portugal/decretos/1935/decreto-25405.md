@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:577686:por
 title: Decreto n.º 25405
 short_title: null
-summary: Eleva a pensão mensal que pelo legado instituído pelo arquitecto Ventura Terra é paga a Ana de Lemos
+summary: Eleva a pensão mensal que pelo legado instituído pelo arquitecto [nome] é paga a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

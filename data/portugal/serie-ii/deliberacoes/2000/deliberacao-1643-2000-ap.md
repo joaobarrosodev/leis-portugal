@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ Autorizada a passagem ao regime de horário acrescido pelo período de um ano, p
 
 A partir de 1 de Junho de 2000:
 
-Anabela Fernandes Gomes.
+[nome].
 
-Maria Luísa Martins Archer de Carvalho.
+[nome].
 
 A partir de 6 de Julho de 2000:
 
-Dulcilene Nascimento Carius.
+[nome].
 
 18 de Agosto de 2000. - O Administrador-Delegado, Manuel Andrade.

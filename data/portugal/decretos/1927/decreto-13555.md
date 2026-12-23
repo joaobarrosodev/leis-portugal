@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13555-1927-467583
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13555-1927-467583
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/09000/06810681.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:17:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8a3fef503923e46425681227c7fdf29616678599ee77bbe768d26536f0cf5378
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:17:51Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13555
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09000/06810681.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09000/06810681.pdf)
+
+Atendendo ao que representou a Junta Geral do distrito de Braga, para que seja elevada de 3 a 7 por cento a sua percentagem a cobrar cumulativamente com as contribuições do Estado; -
+
+Considerando que a percentagem actualmente cobrada é de certo modo deficiente para fazer face aos seus encargos; .
+
+Considerando que, sendo tais encargos de natureza obrigatória, necessàriamente se impõe um determinado aumento de receita de que a mesma Junta carece;
+
+Considerando ainda que entre outros serviços que lhe estão adstritos sobrelevam os de assistência e beneficôncia, aos quais se deve prestar o maior desvêlo, e assim se justifica a pretendida elevação daquela percentagem;
+
+Tendo em vista as informações oficiais a que se procedeu ; .
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte : - Artigo 1.º É antorizada a Junta Geral do distrito de Braga a elevar até 7 por cento a percentagem adicional à contribuição industrial directa do Estado.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrçãa, de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêôle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 20 de Abril de 1927. — AxtTÓNIO ÓsCaR DE Fragoso Carmona — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José "Alfredo Mendes de Magalhães — Felisberto Alves Pgdrosa.
+
+XD IODO GATA CT Tm RS

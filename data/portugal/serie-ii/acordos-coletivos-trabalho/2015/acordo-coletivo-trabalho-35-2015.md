@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Atendendo às especificidades dos serviços que o Município de Salvaterra de Ma
 
 Aproveita-se, ainda, o presente Acordo para regular aspetos específicos em matéria de segurança e saúde no trabalho.
 
-Neste sentido, é estabelecido o presente Acordo Coletivo de Empregador Público, entre o Município de Salvaterra de Magos, representado pelo senhor Presidente da Câmara Municipal, Hélder Manuel Ramalho de Sousa Esménio, o Ministério das Finanças, representado pelo senhor Secretário de Estado da Administração Pública, José Leite Martins e o Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP, representado pelos senhores José Joaquim Abraão, na qualidade de Secretário-Geral e Mário Henriques Santos, na qualidade de Secretário Nacional do SINTAP:
+Neste sentido, é estabelecido o presente Acordo Coletivo de Empregador Público, entre o Município de Salvaterra de Magos, representado pelo senhor Presidente da Câmara Municipal, Hélder Manuel Ramalho de Sousa Esménio, o Ministério das Finanças, representado pelo senhor Secretário de Estado da Administração Pública, José Leite Martins e o Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP, representado pelos senhores [nome], na qualidade de Secretário-Geral e [nome], na qualidade de Secretário Nacional do SINTAP:
 
 ### Capítulo I — Área, Âmbito e Vigência
 
@@ -585,9 +587,9 @@ Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP
 
-José Joaquim Abraão, na qualidade de Secretário-Geral do SINTAP.
+[nome], na qualidade de Secretário-Geral do SINTAP.
 
-Mário Henriques Santos, na qualidade de Secretário Nacional do SINTAP.
+[nome], na qualidade de Secretário Nacional do SINTAP.
 
 Depositado em 22 de julho de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 44/2015, a fl. 39 do livro n.º 1.
 

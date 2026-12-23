@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -382,7 +384,7 @@ g) Não contrariedade dos objetivos das atividades propostas face às linhas pro
 
 3 - No momento da recolha de dados junto dos titulares dos dados ou se a recola não ocorrer junto dos titulares da primeira notificação ou ato processual realizado com os titulares após a recolha dos dados, devem ser prestados, por escrito e de modo comprovado, as seguintes informações aos titulares dos dados sobre o tratamento dos dados pessoais e sobre os seus direitos:
 
-a) O responsável pelo tratamento é o Município de Monforte que poderá contactar através do telefone 245 578 060 ou do e-mail geral@cm-Monforte.pt;
+a) O responsável pelo tratamento é o Município de Monforte que poderá contactar através do telefone [número] ou do e-mail geral@cm-Monforte.pt;
 
 b) O Município designou Encarregado de Proteção de Dados o qual poderá ser contactado através do e-mail: epd@cm-monforte.pt;
 

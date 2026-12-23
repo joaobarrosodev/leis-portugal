@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,17 +84,17 @@ validation:
 
 # Declaração de Retificação n.º 224/2025/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 2235/2025, no Diário da República, 2.ª série, n.º 34, de 18 de fevereiro de 2025, que nomeia assessor da Direção da Faculdade, sem remuneração, o Doutor Vasco Becker-Weinberg, professor auxiliar da Faculdade de Direito da Universidade de Lisboa, procede-se à retificação nos seguintes termos:
+Por ter sido publicado com inexatidão o Despacho n.º 2235/2025, no Diário da República, 2.ª série, n.º 34, de 18 de fevereiro de 2025, que nomeia assessor da Direção da Faculdade, sem remuneração, o Doutor [nome], professor auxiliar da Faculdade de Direito da Universidade de Lisboa, procede-se à retificação nos seguintes termos:
 
 Onde se lê:
 
-«[...] nomeio Assessor da Direção da Faculdade, sem remuneração, o Doutor Vasco Becker-Weinberg, Professor Auxiliar da Faculdade de Direito da Universidade de Lisboa, com efeitos a 3 fevereiro de 2024.
+«[...] nomeio Assessor da Direção da Faculdade, sem remuneração, o Doutor [nome], Professor Auxiliar da Faculdade de Direito da Universidade de Lisboa, com efeitos a 3 fevereiro de 2024.
 
 3 de fevereiro de 2024. - O Diretor, Prof. Doutor Eduardo Vera-Cruz Pinto.»
 
 deve ler-se:
 
-«[...] nomeio assessor da Direção da Faculdade, sem remuneração, o Doutor Vasco Becker-Weinberg, professor auxiliar da Faculdade de Direito da Universidade de Lisboa, com efeitos a 3 fevereiro de 2025.
+«[...] nomeio assessor da Direção da Faculdade, sem remuneração, o Doutor [nome], professor auxiliar da Faculdade de Direito da Universidade de Lisboa, com efeitos a 3 fevereiro de 2025.
 
 3 de fevereiro de 2025. - O Diretor, Prof. Doutor Eduardo Vera-Cruz Pinto.»
 

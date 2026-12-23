@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8186-1922-173682
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8186-1922-173682
+  content_url: https://files.diariodarepublica.pt/1s/1922/06/11400/05600560.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:20:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d48cda0f17e9382d549d41180cc9996045040ccde169084b31fe8eaadb281463
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:20:52Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8186
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/06/11400/05600560.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/06/11400/05600560.pdf)
+
+Tornando-se necessário providenciar para que os portngueses residentes no estrangeiro possam eúviar'às instânciás competentes às suas pretensões, sem incorrerem nas penalidades da lei do sêlo, visto que ali não existe papel selado; e
+
+Considerando que da falta de disposições que permitam fazer tais requerimentos resultam prejuízos para os interessados e para o Estado;
+
+Usando da faculdade que me confere o n.º 3.º dó artigo 47.º da Constituição Política da República Portaguesa, e tendo em vista o disposto no artigo 54.º do deereto-lei n.º 5:524, de 8 de Maio de 1919:
+
+Hei por bem, sob proposta dos Ministros das Finanças e des Negócios Estrangeiros, decretar O seguinte:
+
+Artigo 1.º O imposto de sêlo devido pelas petições feitas por portugueses residentes no estrangeiro e atestados de qualquer natureza a passar pelos cônsules portagueses será directamente cobrado nas respectivas chancelarias, mediante o recibo n.º 100 do regulamento consular, aprovado pelo decreto n.º 6:462, de 7 de Março de 1920, devendo o segundo talão anexar-se ao documento.
+
+Art. 2.º O funcionário consular declarará no requerimento ou atestado referidos no artigo anterior a importância paga do imposto do sêlo, indicando o número do recibo, declaração esta que rubricará e legalizará com o sêlo consular,
+
+Art, 3.º Fica revogada a legislação em contrário. Us Ministros das Finanças e dos Negócios Estrangeiros assim o tenham entendido e façam executar. Paços do Govêrno da República, 8 de Junho de 1922. = AnTOnIo José DE ALMEIDA — Albano Augusto de Portugal Durão — José Maria Vilhena Barbosa de Magalhães. CEDIDAS CIDADES DEP COST eta

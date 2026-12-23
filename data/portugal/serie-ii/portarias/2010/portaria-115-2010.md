@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1332859:por
 title: Portaria n.º 115/2010
 short_title: null
-summary: Concessão da medalha da defesa nacional de 1.ª classe ao coronel TIR de artilharia António Pacheco Dias Coimbra
+summary: Concessão da medalha da defesa nacional de 1.ª classe ao coronel TIR de artilharia [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 115/2010
 
-Louvo o coronel TIR de artilharia, NIM 02507881, António Pacheco Dias Coimbra, pela forma altamente prestigiante, muito digna, proficiente e dedicada como tem vindo a exercer as funções de subdirector do Instituto da Defesa Nacional (IDN).
+Louvo o coronel TIR de artilharia, NIM [número], [nome], pela forma altamente prestigiante, muito digna, proficiente e dedicada como tem vindo a exercer as funções de subdirector do Instituto da Defesa Nacional (IDN).
 
 Possuidor de um vasto conjunto de qualidades pessoais e profissionais, que constituem garante do seu excepcional desempenho, o coronel Dias Coimbra tem-se afirmado como um valioso colaborador do director, numa altura particularmente delicada da reestruturação orgânica do IDN e da transformação dos seus cursos e actividades.
 
@@ -94,9 +96,9 @@ O coronel Dias Coimbra tem vindo a desenvolver acções relevantes no que concer
 
 Metódico, sistemático, eficiente e inovador, o coronel Dias Coimbra tem ainda participado intensamente e de modo particularmente prestigiante em todas as actividades do IDN, desde seminários a cerimónias, passando pela organização cuidada do novo Curso de Gestão Civil de Crises e do Curso Intensivo de Segurança e Defesa (ministrado nos Açores), bem como pela representação do Instituto em vários encontros internacionais.
 
-O coronel António Dias Coimbra tem servido devotadamente a instituição militar e o Instituto da Defesa Nacional, sendo de inteira justiça manifestar o meu reconhecimento público pelos serviços prestados, pela sua elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+O coronel [nome] tem servido devotadamente a instituição militar e o Instituto da Defesa Nacional, sendo de inteira justiça manifestar o meu reconhecimento público pelos serviços prestados, pela sua elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao coronel TIR de artilharia António Pacheco Dias Coimbra.
+Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao coronel TIR de artilharia [nome].
 
 26 de Janeiro de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

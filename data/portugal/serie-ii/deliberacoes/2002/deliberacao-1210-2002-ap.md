@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1210/2002 - AP. - Por deliberação do conselho de administração deste Hospital de 12 de Abril de 2002:
 
-Isabel Maria Ribeiro Dias e Luís António Gonçalves da Silva - nomeados definitivamente, por urgente conveniência de serviço, com efeitos a 1 de Maio de 2002, técnicos de 2.ª classe de radiologia da carreira técnica de diagnóstico e terapêutica, a que corresponde o escalão 2, índice 115, e escalão 1, índice 110, da estrutura remuneratória da referida carreira, respectivamente.
+[nome] - nomeados definitivamente, por urgente conveniência de serviço, com efeitos a 1 de Maio de 2002, técnicos de 2.ª classe de radiologia da carreira técnica de diagnóstico e terapêutica, a que corresponde o escalão 2, índice 115, e escalão 1, índice 110, da estrutura remuneratória da referida carreira, respectivamente.
 
 As presentes nomeações são feitas ao abrigo da seguinte legislação: Decretos-Leis n.os [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e [564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -152,7 +154,7 @@ b) Vila Verde da Raia-Chaves, saída da A52, ligação com a A24, km 0, junto à
 
 c) Quintanilha-Bragança, saída da Ponte Internacional IP 4/E 82, nó de saída para Quintanilha ou junto das instalações do CCPA na N 218-1 Quintanilha;
 
-d) Vilar Formoso-Guarda junto da linha de fronteira, Largo da Fronteira, junto ao CCPA, N 16/E 80, ligação 620 Fuentes de Oñoro, Espanha, incluindo o acesso pelo Parque TIR, via camiões, N 16, Vilar Formoso;
+d) [nome] junto da linha de fronteira, Largo da Fronteira, junto ao CCPA, N 16/E 80, ligação 620 Fuentes de Oñoro, Espanha, incluindo o acesso pelo Parque TIR, via camiões, N 16, [nome];
 
 e) Caia-Elvas, saída da A 6, km 158, ligação Caia -Elvas, junto ao Posto de Turismo, Elvas;
 
@@ -180,7 +182,7 @@ a) Miranda do Douro, km 86,990, EN 218;
 
 b) Termas de Monfortinho - Castelo Branco, entroncamento da N 239 com a N 240 em Termas de Monfortinho;
 
-c) Mourão, Ponto de Fronteira de S. Leonardo, km 7, EN 256-1;
+c) Mourão, Ponto de Fronteira de [nome], km 7, EN 256-1;
 
 d) Barrancos, EN 258, km 105,5, que efetua a ligação à HU-9101.
 

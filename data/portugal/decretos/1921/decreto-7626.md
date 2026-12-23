@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7626-1921-509468
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7626-1921-509468
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/15500/10021003.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:50:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1dd4dd320d151a1d1e4e0483dd851e428f025b916e3a83157d04403f7ce3925a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:50:36Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7626
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15500/10021003.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15500/10021003.pdf)
+
+Reconhece-se que no actual ano económico a receita arrecadada proveniente da percentagem sôbre os omolamentos de carceragem nas Cadeias Civis de Lisboa, com aplicação a material e diversas despesas do Arquivo de Identificação, nos termos do artigo 99.º do regulamento de 16 de Novembro de 1899 e da nota (b), exarada a fi. 41 do orçâmento do Ministério da Justiça o dos Cultos, para o actual ano econômico, eleva-se já a 1.172$11, quando a respectiva dotação orçamental é apenas de 7252, havendo assim um excesso da receita arrecadada sôbre a orcada de 447511, e carecendo-se da quantia de 397811 para solução de encargos do mesmo Arquivo, contraídos no presente ano económico :
+
+Hei por bem decretar, sob proposta do Ministro da Justiça e dos Cultos, e tendo ouvido o Conselho de Ministros, com fundamento no artigo 15.º da lei orçamental do Ministério das Finanças de 30 de Junho de 1913, o seguinte:
+
+aberto no Ministério das Finanças, a favor do Ministério da Justiça e dos Cultos, um crédito especial de 397811, a fim de reforçar a verba destinada a « Material e diversas despesas» do Arquivo de Identificação, consignada no capitilo 8.º, artigo 28.º, do orçamento do actual ano ecovômico do referido Ministário da Justiça e dos Cultos.
+
+Este crédito foi registado na Direcção Geral da Contabilidado Pública, nos termos do artigo 1.º do deereto n.º 2 de jô de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de harmonia com a alíinoa 4) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+Os Ministros de todas as Repartições assim o tenham entendido e facim exceutar. Paços do Govêrno da República, 30 de Julho de 1921. — AxTonIo José DE AL-* MEIDA - - Tomé José de Barros Queiroz — Abel Ilipólito —
+
+José do Vale de Iutos Cid — Alberto Carlos da Silveiru — Ricardo Pais Comes — João Carlos de Melo Barreto - antónio Joaquim Cranjo — Celestino Germano Pais de Almeida — Antônio Ginestal Machado — Jálio Ernesto de Lima Duque — Manuel de Sousa da Câmara. RICD ISO IO CICS >
+
+MUNISTÉRIO DAS FINANÇAS

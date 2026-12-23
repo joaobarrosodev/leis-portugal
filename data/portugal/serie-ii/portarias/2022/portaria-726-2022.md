@@ -4,7 +4,7 @@ id: pt:dre:202511029:por
 title: Portaria n.º 726/2022
 short_title: null
 summary: Autoriza a Direção-Geral das Artes a proceder à repartição de encargos referentes aos contratos a celebrar no âmbito
-  da 18.ª Exposição Internacional de Arquitetura - La Biennale di Venezia 2023
+  da 18.ª Exposição Internacional de Arquitetura - [nome] 2023
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ No âmbito das suas atribuições, compete à Direção-Geral das Artes (DGARTES
 
 No domínio da internacionalização das artes compete à DGARTES promover a integração da criação artística e a projeção da imagem das artes contemporâneas portuguesas nos circuitos internacionais, valorizando a participação portuguesa em eventos internacionais, nomeadamente, bienais.
 
-Nos termos do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, na sua redação atual, que estabelece o regime de atribuição de apoios financeiros do Estado às artes através da DGARTES e respetiva regulamentação, encontram-se previstos na tipologia sob a designação de apoio a projetos, entre outros, o financiamento ao projeto curatorial e expositivo para a representação oficial portuguesa na Biennale di Venezia.
+Nos termos do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, na sua redação atual, que estabelece o regime de atribuição de apoios financeiros do Estado às artes através da DGARTES e respetiva regulamentação, encontram-se previstos na tipologia sob a designação de apoio a projetos, entre outros, o financiamento ao projeto curatorial e expositivo para a representação oficial portuguesa na [nome].
 
-No ano de 2022, a DGARTES irá proceder à abertura de concurso limitado para seleção do projeto curatorial e expositivo para a representação oficial portuguesa na 18.ª Exposição Internacional de Arquitetura - La Biennale di Venezia 2023, cuja repartição de encargos se fixa nos anos de 2022 e 2023.
+No ano de 2022, a DGARTES irá proceder à abertura de concurso limitado para seleção do projeto curatorial e expositivo para a representação oficial portuguesa na 18.ª Exposição Internacional de Arquitetura - [nome] 2023, cuja repartição de encargos se fixa nos anos de 2022 e 2023.
 
 Nestes termos, em conformidade com o disposto nos n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual, manda o Governo, pelo Ministro da Cultura e pela Secretária de Estado do Orçamento, o seguinte:
 

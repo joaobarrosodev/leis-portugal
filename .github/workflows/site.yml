@@ -6,6 +6,12 @@ on:
   push:
     branches: [main]
     paths: ["pages/**", "app/icone.png", ".github/social-preview.png", ".github/workflows/site.yml"]
+  # Um commit feito pelo GITHUB_TOKEN não dispara o `push`: sem isto, as contagens que a atualização diária e a
+  # recolha semanal acertam não chegavam ao site.
+  workflow_run:
+    workflows: ["Atualização diária", "Consolidados semanais"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:

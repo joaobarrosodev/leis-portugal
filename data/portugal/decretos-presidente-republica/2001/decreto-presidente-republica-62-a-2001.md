@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:374016:por
 title: Decreto do Presidente da República n.º 62-A/2001
 short_title: null
-summary: Indulta, na parte não cumprida, por razões humanitárias, a pena de prisão aplicada a José Augusto Paulino
+summary: Indulta, na parte não cumprida, por razões humanitárias, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a José Augusto Paulino, de 57 anos de idade, no processo n.º 1578/96.7TACSC do 2.º Juízo Criminal do Tribunal Judicial da Comarca de Cascais, por razões humanitárias.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 57 anos de idade, no processo n.º [número] do 2.º Juízo Criminal do Tribunal Judicial da Comarca de Cascais, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

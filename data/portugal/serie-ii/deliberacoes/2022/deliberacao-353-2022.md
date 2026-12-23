@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:180863401:por
 title: Deliberação n.º 353/2022
 short_title: null
-summary: Designação da mestre Paula Alexandra Ling Gouveia Quadros, em comissão de serviço pelo período de três anos, renovável,
-  no cargo de delegada distrital da Guarda
+summary: Designação da mestre [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de delegada distrital
+  da Guarda
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Pelo aviso n.º 15611/2021, de 19 de agosto, publicado na 2.ª série do Diário da República e divulgado na Bolsa de Emprego Público com o código de oferta OE202108/0448, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - para provimento do cargo de Delegado/a Distrital da Guarda da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa a mestre Paula Alexandra Ling Gouveia Quadros, em comissão de serviço pelo período de três anos, renovável, no cargo de Delegado/a Distrital da Guarda da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa a mestre [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de Delegado/a Distrital da Guarda da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
 
 Detém os requisitos legais para o exercício de cargos dirigentes; a designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo resumo curricular, anexo à presente deliberação, podendo exercer a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
@@ -103,48 +105,6 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 Nota curricular
 
-I - Dados pessoais
-
-Paula Alexandra Ling Gouveia Quadros
-
-Data de nascimento: 18 de maio de 1972
-
-II - Formação Académica:
-
-Curso de Especialização em Estudos Pós-Coloniais: Atlântico(s) Sul - Instituto Camões e Universidade de Bolonha (2013);
-
-Mestrado em Estudos Editoriais - Universidade de Aveiro (2012);
-
-Frequência do Curso de Especialização em Ciências Documentais, variante Biblioteca e Documentação - Universidade Autónoma de Lisboa, concluída parte curricular (2002);
-
-Licenciatura em História, com componente de via de ensino - Universidade Aberta (2002).
-
-III - Formação Profissional:
-
-Curso de Alta Direção em Administração Pública (CADAP) - Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas - INA (2012);
-
-Curso de Especialização em Gestão Pública - Direção-Geral da Qualificação dos
-
-Trabalhadores em Funções Públicas - INA (2012);
-
-IV - Experiência Profissional
-
-Desde 15 de março de 2017 - Técnica superior no Departamento de Atendimento e Apoio ao Utilizador do Instituto da Mobilidade e dos Transportes.
-
-Formadora em vários cursos ministrados no IMT, presencialmente e online em diversas áreas de negócios do IMT, I. P.;
-
-2007 a 2017 - Técnica superior na Delegação Distrital de Viação de Aveiro do IMT, I. P.
-
-Coordenação do atendimento presencial no balcão e da loja do cidadão da Delegação Distrital de Viação de Aveiro;
-
-2001 a 2007 - Técnica superior na Divisão de Documentação e Informação da DireçãoGeral de Transportes Terrestres;
-
-2001 - Assistente administrativa principal no serviço de pessoal da Direção-Geral de Transportes Terrestres;
-
-1997 a 2001 - Técnica profissional na Direção de Internato Médico do Hospital de Curry Cabral.
-
-Nomeada secretária do Projeto Europeu «Hospital Sem Tabaco» no Hospital Curry Cabral;
-
-Nomeada secretaria da Comissão de Ética do Hospital Curry Cabral.
+[…]
 
 315115989

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -423,7 +425,7 @@ c) Licença de Cães perigosos 180 % da taxa N de profilaxia médica.
 
 5 - Os direitos de concessionários de terrenos ou jazigos não poderão ser transmitidos por ato entre vivos sem autorização da Junta de Freguesia e sem pagamento das taxas de concessão de terrenos que estiveram em vigor relativos à área de Jazigos ou de sepultura.
 
-6 - Em qualquer circunstância, a transmissão entre vivos, a ocorrer, terá de constar de documento particular autenticado ou escritura pública, uma vez que está em causa um bem imóvel (cf. artigo 875.º do Código Civil) (De acordo com parecer do CCDRN n.º INF_DSAJAL_LIR_9734/2020).
+6 - Em qualquer circunstância, a transmissão entre vivos, a ocorrer, terá de constar de documento particular autenticado ou escritura pública, uma vez que está em causa um bem imóvel (cf. artigo 875.º do Código Civil) (De acordo com parecer do CCDRN n.º [nome]_9734/2020).
 
 7 - A junta de freguesia só pode autorizar a transmissão da concessão para o familiar do concessionário inicial se todos os herdeiros consentirem nessa transmissão.
 

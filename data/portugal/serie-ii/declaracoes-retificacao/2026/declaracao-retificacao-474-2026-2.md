@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Faz-se público que, no âmbito do procedimento concursal nacional de habilitaç
 
 Onde se lê:
 
-«Cátia Vanessa Teixeira da Cunha
+«[nome]
 
-Hugo André do Nascimento Ferreira»
+[nome]»
 
 deve ler-se:
 
-«Cátia Vanessa Teixeira da Cunha - Aprovado
+«[nome] - Aprovado
 
-Hugo André do Nascimento Ferreira - Aprovado»
+[nome] - Aprovado»
 
 27 de maio de 2026. - A Vogal do Conselho Diretivo, Paula Cabral Oliveira.
 

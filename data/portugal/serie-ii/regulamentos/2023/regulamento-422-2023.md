@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ O requerente receberá um cheque esterilização por parte do município que dev
 
 ###### Artigo 14.º — Informações e Esclarecimentos
 
-Para informações adicionais sobre procedimento deverão contactar o CRO - Centro de Recolha Oficial, disponível no período de horário de atendimento dos serviços municipais através dos números 255320300 ou através do e-mail cro@mun-celoricodebasto.pt.
+Para informações adicionais sobre procedimento deverão contactar o CRO - Centro de Recolha Oficial, disponível no período de horário de atendimento dos serviços municipais através dos números 255320300 ou através do e-mail [número].
 
 ###### Artigo 15.º — Aceitação de regras e condições
 

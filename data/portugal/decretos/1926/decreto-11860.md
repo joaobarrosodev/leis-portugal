@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:154201:por
 title: Decreto n.º 11860
 short_title: null
-summary: Promove a general, continuando na mesma situação, o coronel de infantaria, na situação de reserva, Adolfo Almeida
-  Barbosa
+summary: Promove a general, continuando na mesma situação, o coronel de infantaria, na situação de reserva, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

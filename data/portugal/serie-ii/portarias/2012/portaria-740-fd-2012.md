@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 740-FD/2012
 
-O Paço de Lanheses é um dos mais representativos exemplares da arquitetura civil do século XVIII em Portugal. Construído em meados de Setecentos, o edifício adota uma planta compósita, comum a outros exemplares de casa nobre da época, com dois corpos avançados e porticados ladeando uma escadaria de aparato de lanço único. Compõem o conjunto, além dos espaços residenciais delimitados por muro ameado e portal de acesso armoriado que definem o terreiro, um jardim, a Capela e a Quinta.
+O [nome] é um dos mais representativos exemplares da arquitetura civil do século XVIII em Portugal. Construído em meados de Setecentos, o edifício adota uma planta compósita, comum a outros exemplares de casa nobre da época, com dois corpos avançados e porticados ladeando uma escadaria de aparato de lanço único. Compõem o conjunto, além dos espaços residenciais delimitados por muro ameado e portal de acesso armoriado que definem o terreiro, um jardim, a Capela e a Quinta.
 
 A relevância patrimonial e paisagística dos espaços exteriores é assinalável pela sua qualidade, integridade e diversidade de elementos que o constituem: o jardim, com buxo e cameleiras, normalmente associados aos solares barrocos do Minho; a mata, com pelourinho (classificado como IIP pelo Decreto n.º 23 122, de 11-10-1933); e as dependências de apoio à exploração agrícola, incluindo eira, espigueiro, sequeiro e áreas de cultivo.
 

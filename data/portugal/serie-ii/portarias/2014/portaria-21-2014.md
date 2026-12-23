@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 21/2014
 
-O convento capucho de Santo António de Pinhel, construído com verbas doadas por Frei Manuel das Chagas, funcionou durante pouco mais de um século, entre cerca de 1731 e 1834, data da sua extinção, à qual se seguiu a demolição de parte das dependências conventuais e a destruição das restantes, já no início do século XX, em consequência de um incêndio.
+O convento capucho de Santo António de Pinhel, construído com verbas doadas por [nome], funcionou durante pouco mais de um século, entre cerca de 1731 e 1834, data da sua extinção, à qual se seguiu a demolição de parte das dependências conventuais e a destruição das restantes, já no início do século XX, em consequência de um incêndio.
 
 O complexo é composto pela igreja, de planta longitudinal, sóbria frontaria maneirista e estrutura chã, e pelas ruínas do convento, desenvolvendo-se a partir do templo e do claustro de planta quadrada. A igreja, doada à Santa Casa da Misericórdia local, foi recuperada na década de 80 do século XX. A fachada obedece à depuração própria da arquitetura franciscana da época, sendo aberta pelo amplo vão do nártex antecedendo a porta de verga reta, a eixo da janela e do grande óculo encimado pelas armas portuguesas, rasgados sob a empena que remata o alçado terminado em cruz e pináculos laterais.
 

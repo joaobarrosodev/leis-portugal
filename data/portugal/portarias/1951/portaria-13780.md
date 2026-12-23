@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13780-1951-594505
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13780-1951-594505
+  content_url: https://files.diariodarepublica.pt/1s/1951/12/26700/11621162.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:11:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 97ed4eb9f71ac1697a2cea7af4587417790d2b445d8a9c5c1e6240cbf14209e7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:11:05Z'
+  checked_at: '2026-12-23T14:49:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13780
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/26700/11621162.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/26700/11621162.pdf)
+
+«às características dos vinhos e derivados podem ser alteradas por portaria, nos termos do artigo 22.º do Decreto-Lei n.º 35:846, de 2 de Setembro de 1946.
+
+Considerando a conveniência de suspender temporãriamente o limite máximo de 60 miligramas de gás sul. furoso total fixado para os vinhos espumantes naturais, a fim de evitar situações de desigualdade entre os industriais e enquanto se não encontrar concluído o es. tudo que está a ser realizado sobre o assunto ;
+
+Considerando que, enquanto durar essa suspensão, se torna conveniente que os vinhos em causa fiquem sujeitos a uma limitação do emprego de gás sulfuroso ;
+
+Ouvido o parecer dos organismos competentes :
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, ao abrigo do disposto no artigo 22.º do Decreto-Lei n.º 35:846, o seguinte :
+
+1.º Fica suspenso o limite máximo de gás sulfuroso fixado para os vinhos espumantes naturais. a que se refere o artigo 17.º do Decreto-Lei n.º 35:846, de 2 de Setembro de 1946. e, consequentemente.'o determinado no 8 único do mesmo artigo.
+
+2.º kEnquanto durar essa suspensão é aplicável aos referidos vinhos o preceituado na alínea 4) do artigo 14.º do mesmo decreto-lei.
+
+Ministério da Economia, 22 de Dezembro de 1951... Pelo Ministro da Economia, Domingos Rosalo Victoria Pires, Subsecretário de Estado da Agricultura.

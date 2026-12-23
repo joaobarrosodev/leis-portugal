@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 65/2000 (2.ª série)
 
-Declaração n.º 65/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Monção, declarou a utilidade pública da expropriação e autorizou a tomada de posse administrativa de uma parcela com 33 m2, identificada na planta anexa, a desanexar do prédio com a área total de 1980 m2, sito no lugar do Cabo, Chão de Baixo, a confrontar a norte com caminho, a sul com estrada nacional, a nascente com António Sousa Evangelista e outro e a poente com Marcelino Cerdeira Lourenço, omisso na Conservatória do Registo Predial de Monção, inscrito na matriz predial da freguesia de Barbeita sob o artigo 420, pertencente a António Lindo Alves e Maria do Carmo Barbosa Rodrigues Alves.
+Declaração n.º 65/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Monção, declarou a utilidade pública da expropriação e autorizou a tomada de posse administrativa de uma parcela com 33 m2, identificada na planta anexa, a desanexar do prédio com a área total de 1980 m2, sito no lugar do Cabo, Chão de Baixo, a confrontar a norte com caminho, a sul com estrada nacional, a nascente com [nome] e outro e a poente com [nome], omisso na Conservatória do Registo Predial de Monção, inscrito na matriz predial da freguesia de Barbeita sob o artigo [número], pertencente a [nome].
 
 A expropriação destina-se à conclusão da execução do projecto "Caminho do Macau ao Cabo, Freguesia de Barbeita, Monção".
 

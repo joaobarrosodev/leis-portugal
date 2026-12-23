@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 926/2002 - AP. - Por deliberação do conselho de administração de 11 de Março de 2002:
 
-Paulo Alexandre Rodrigues Baptista Dioniso, técnico de radiologia de 1.ª classe do Hospital de São Bernardo - Setúbal - autorizada a cessação do regime de acumulação de funções a partir de 1 de Abril de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de radiologia de 1.ª classe do Hospital de São Bernardo - Setúbal - autorizada a cessação do regime de acumulação de funções a partir de 1 de Abril de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Março de 2002. - O Director, Alfredo Lacerda Cabral.

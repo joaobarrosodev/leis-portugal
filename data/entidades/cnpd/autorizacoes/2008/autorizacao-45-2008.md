@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:598
 title: Autorização da CNPD n.º 45/2008
 short_title: null
-summary: Joaquim Emílio Silva Pereira — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joaquim Emílio Silva Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 743/07
 AUTORIZAÇÃO N.° 45/2008
-Joaquim Emílio Silva Pereira veio notificar o tratamento de videovigilância nas suas instalações (Posto de abastecimento sito na Estrada Nacional 106 - KM 38 do Porto).
+[nome] veio notificar o tratamento de videovigilância nas suas instalações (Posto de abastecimento sito na [morada]).
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 As câmaras abrangem as seguintes áreas: ilhas de abastecimento, entrada e saída do posto de combustíveis.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -95,7 +95,7 @@ Internet: http://www.cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Joaquim Emílio Silva Pereira 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11. da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, um aviso que intorme as pessoas sobre a recolha de som e imagem com os seguintes dizeres Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem e som» (Art.º13.º n.º3 do Decreto-Lei n.º35/2004, de 21 de Fevereiro).

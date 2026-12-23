@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Por ter sido publicado com inexatidão o Despacho n.º 10064/2024, no Diário da
 
 Onde se lê:
 
-"[...] Professora Adjunta Sara Elisabete Cavaco Palma, desde 23 de julho a 25 de setembro de 2024;
+"[...] Professora Adjunta [nome], desde 23 de julho a 25 de setembro de 2024;
 
-Professora Adjunta Maria de Fátima Caixeiro da Cunha Tavares, desde 12 de julho a 10 de setembro de 2024."
+Professora Adjunta [nome], desde 12 de julho a 10 de setembro de 2024."
 
 deve ler-se:
 
-"[...] Professora Adjunta Sara Elisabete Cavaco Palma, pelos períodos de 23 de julho a 28 de julho de 2024 e 31 de agosto a 25 de setembro de 2024;
+"[...] Professora Adjunta [nome], pelos períodos de 23 de julho a 28 de julho de 2024 e 31 de agosto a 25 de setembro de 2024;
 
-Professora Adjunta Maria de Fátima Caixeiro da Cunha Tavares, pelos períodos de 12 de julho a 31 de julho de 2024 e 31 de agosto a 10 de setembro de 2024."
+Professora Adjunta [nome], pelos períodos de 12 de julho a 31 de julho de 2024 e 31 de agosto a 10 de setembro de 2024."
 
 10 de setembro de 2024. - O Presidente, João Miguel Raimundo Peres Moutão.
 

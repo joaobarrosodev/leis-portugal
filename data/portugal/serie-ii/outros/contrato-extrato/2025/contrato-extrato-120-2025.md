@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:943915107:por
 title: Contrato (extrato) n.º 120/2025
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Doutora Liliana Sofia Sequeira
-  Paulos como professora auxiliar.
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Doutora [nome] como professora
+  auxiliar.
 jurisdiction: portugal
 territory: null
 document_type: contrato-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Contrato (extrato) n.º 120/2025
 
-Por despacho de 14 de novembro de 2024 do Reitor da Universidade do Algarve, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em período experimental de 4 anos e seis meses, com a Doutora Liliana Sofia Sequeira Paulos, como Professora Auxiliar, em regime de exclusividade, na área disciplinar de Ciências da Linguagem e Literaturas, da Faculdade de Ciências Humanas e Sociais, do mapa de pessoal docente do ensino superior universitário da Universidade do Algarve, na sequência de concurso documental aberto através do Edital n.º 1710/2023, auferindo a remuneração ilíquida correspondente ao escalão 1, índice 195, da tabela remuneratória dos docentes do ensino superior universitário, com efeitos a 1 de fevereiro de 2025, considerando-se exonerada da categoria anterior a partir dessa data.
+Por despacho de 14 de novembro de 2024 do Reitor da Universidade do Algarve, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em período experimental de 4 anos e seis meses, com a Doutora [nome], como Professora Auxiliar, em regime de exclusividade, na área disciplinar de Ciências da Linguagem e Literaturas, da Faculdade de Ciências Humanas e Sociais, do mapa de pessoal docente do ensino superior universitário da Universidade do Algarve, na sequência de concurso documental aberto através do Edital n.º 1710/2023, auferindo a remuneração ilíquida correspondente ao escalão 1, índice 195, da tabela remuneratória dos docentes do ensino superior universitário, com efeitos a 1 de fevereiro de 2025, considerando-se exonerada da categoria anterior a partir dessa data.
 
 28/10/2025. - A Diretora dos Serviços de Recursos Humanos, Maria Carlos Ferreira.
 

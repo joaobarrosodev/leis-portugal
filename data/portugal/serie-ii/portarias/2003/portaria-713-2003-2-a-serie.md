@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 713/2003 (2.ª série)
 
-Portaria n.º 713/2003 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior do Exército, nos termos do artigo 289.º do Código de Justiça Militar, nomear o tenente-coronel ADMIL Luís Augusto Vieira para o cargo de defensor oficioso junto do Supremo Tribunal Militar, em substituição do coronel TODCI Paulino de Jesus Belo, que na presente portaria é exonerado por transitar para a situação de reforma.
+Portaria n.º 713/2003 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior do Exército, nos termos do artigo 289.º do Código de Justiça Militar, nomear o tenente-coronel ADMIL [nome] para o cargo de defensor oficioso junto do Supremo Tribunal Militar, em substituição do coronel TODCI [nome], que na presente portaria é exonerado por transitar para a situação de reforma.
 
 O presente diploma produz efeitos em 26 de Maio de 2003. (Não carece de visto do Tribunal de Contas.)
 

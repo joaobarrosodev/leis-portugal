@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5983-1919-366591
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5983-1919-366591
+  content_url: https://files.diariodarepublica.pt/1s/1919/07/15100/18411841.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6358923eeab8018487e4a0219448de12fa0dc5aed70e15e90dc8d26049f114d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:40Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5983
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/15100/18411841.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/15100/18411841.pdf)
+
+Considerando que a legenda «Defesa marítima 1914-1918», que, pelo decreto n.º 5:799, de 28 de Maio de 1919, substituiu a de «No mar 1916-1917-1918», da medalha comemorativa criada por decreto n.º 5:086, de 3 de Janeiro de 1919, por si só não satisfaz ao fim que se tinha em vista, porquanto os serviços que comemora, todos de campanha naval, uns são exercidos no mar e outros nas costas e portos: .
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º À medalha comemorativa das campanhas do exercito português a que se refere o decreto n.º 5:086, de 3 de Janeiro de 1919, e de que foi modificada a legenda por decreto n.º 5:799, de 28 de Maio de 1919, passa a ter legenda «No mar 1916-1917-1918» ou «Defesa maritima 1914-1918», conforme fôr destinada ao pessoal que prestou serviços no mar ou ao que só prestou serviço fora dêle, tendo direito apenas à medalha com a legenda no mar o pessoal que prestou serviço no mar e na defesa maritima.
+
+Art. 2.º Fica revogada a Jegislação em contrário.
+
+O Ministro da Marinha o faça publicar. Paços do Govêrno da República, 31 de Julho de 1919. — João DO Canto E CasTRO SILVA ANTUNES — Silvério Ribeiro da Rocha e Cunha,
+
+DESLOCESICOCECSSS CDC COCO Dee
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES Administração Geral dos Correios e Telégrafos

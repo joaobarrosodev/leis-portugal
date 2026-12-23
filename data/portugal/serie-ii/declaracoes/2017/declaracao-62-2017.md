@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,32 +101,32 @@ O Conselho dos Julgados de Paz procede à transferência e colocações de Juíz
 
 Transferências de Juízes de Paz:
 
-Dr.ª Margarida de Luz Gomes Leitão Simplício, transferida a seu pedido do Julgado de Paz de agrupamento de concelhos de Câmara de Lobos/Funchal e colocada no Julgado de Paz de Vila Nova de Poiares;
+Dr.ª [nome], transferida a seu pedido do Julgado de Paz de agrupamento de concelhos de Câmara de Lobos/Funchal e colocada no Julgado de Paz de Vila Nova de Poiares;
 
-Dr.ª Perpétua Isabel dos Santos Pereira, transferida a seu pedido do Julgado de Paz de Terras de Bouro e colocada no Julgado de Paz de Santa Maria da Feira;
+Dr.ª [nome], transferida a seu pedido do Julgado de Paz de Terras de Bouro e colocada no Julgado de Paz de Santa Maria da Feira;
 
-Dr.ª Daniela dos Santos Costa Braga de Oliveira, transferida a seu pedido do Julgado de Paz de agrupamento de concelhos de Tarouca/ Armamar/ Castro Daire/ Lamego/ Moimenta da Beira/ Resende e colocada no Julgado de Paz de Coimbra;
+Dr.ª [nome], transferida a seu pedido do Julgado de Paz de agrupamento de concelhos de Tarouca/ Armamar/ Castro Daire/ Lamego/ Moimenta da Beira/ Resende e colocada no Julgado de Paz de Coimbra;
 
-Dr. José Henrique Mouro Metelo Ribeiro de Almeida, transferido a seu pedido do Julgado de Paz de agrupamento de concelhos de Aljustrel/Almodôvar/Castro Verde/Mértola/Ourique e colocado no Julgado de Paz de agrupamento de concelhos de Tarouca/Armamar/Castro Daire/Lamego/Moimenta da Beira/Resende.
+Dr. [nome], transferido a seu pedido do Julgado de Paz de agrupamento de concelhos de Aljustrel/Almodôvar/Castro Verde/Mértola/Ourique e colocado no Julgado de Paz de agrupamento de concelhos de Tarouca/Armamar/Castro Daire/Lamego/Moimenta da Beira/Resende.
 
 Nomeações de concursados aprovados e colocações:
 
-Dr.ª Carla Manuela Alves Teixeira, nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos do Oeste;
+Dr.ª [nome], nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos do Oeste;
 
-Dr.ª Cristina Maria da Costa Rodrigues Poceiro, nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos de Aguiar da Beira/Penalva do Castelo/Sátão/Trancoso/Vila Nova de Paiva;
+Dr.ª [nome], nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos de Aguiar da Beira/Penalva do Castelo/Sátão/Trancoso/Vila Nova de Paiva;
 
-Dr.ª Maria Isabel de Sousa Correia Belém, nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos de Cantanhede/Mira/ Montemor-o-Velho;
+Dr.ª [nome], nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos de Cantanhede/Mira/ Montemor-o-Velho;
 
-Dr.ª Cristina Isabel Moreira Eusébio, nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos do Oeste;
+Dr.ª [nome], nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos do Oeste;
 
-Dr.ª Marta Machado Gomes, nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de Terras de Bouro;
+Dr.ª [nome], nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de Terras de Bouro;
 
-Dr.ª Liliana Patrícia Sousa Teixeira, nomeada Juíza de Paz e colocada, interinamente, a seu pedido no Julgado de Paz de agrupamento de concelhos de Palmela/Setúbal;
+Dr.ª [nome], nomeada Juíza de Paz e colocada, interinamente, a seu pedido no Julgado de Paz de agrupamento de concelhos de Palmela/Setúbal;
 
-Dr.ª Isabel Cristina Cabrita Alves da Silva, nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos de Aljustrel/Almodôvar/Castro Verde/Mértola/Ourique;
+Dr.ª [nome], nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos de Aljustrel/Almodôvar/Castro Verde/Mértola/Ourique;
 
-Dr.ª Luísa Maria Almeida Soares, nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos de Câmara de Lobos/Funchal.
+Dr.ª [nome], nomeada Juíza de Paz e colocada a seu pedido no Julgado de Paz de agrupamento de concelhos de Câmara de Lobos/Funchal.
 
-18 de julho de 2017. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+18 de julho de 2017. - O Presidente, [nome], Juiz Conselheiro.
 
 310654621

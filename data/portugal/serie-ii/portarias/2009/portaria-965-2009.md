@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de Oficiais TOCC:
 
 ALF GRAD TEN, o:
 
-TEN TOMET 128155 A, Bruno Miguel dos Anjos Matos, BA4.
+TEN TOMET [número] A, [nome], BA4.
 
 ALF, o:
 
-CADJ SAS 129142 E, Bruno Miguel Amaral da Silva Ventura Barbas, CFMTFA.
+CADJ SAS [número] E, [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 

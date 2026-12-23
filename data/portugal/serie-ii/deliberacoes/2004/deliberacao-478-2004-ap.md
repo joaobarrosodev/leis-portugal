@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 478/2004 - AP
 
-Deliberação n.º 478/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 15 de Janeiro de 2004, foi autorizada a atribuição de subsídio mensal a Cristina Maria Loureiro Castro, no valor correspondente a 35% do índice 100 da tabela salarial do regime geral, pelo exercício de funções de secretariado, nos termos do n.º 3 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 478/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 15 de Janeiro de 2004, foi autorizada a atribuição de subsídio mensal a [nome], no valor correspondente a 35% do índice 100 da tabela salarial do regime geral, pelo exercício de funções de secretariado, nos termos do n.º 3 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Dezembro de 2003. - Pelo Conselho de Administração, o Vogal Executivo, Luís Matias.

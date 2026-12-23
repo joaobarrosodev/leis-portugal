@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3480/2005 - AP. - Por deliberação da comissão instaladora do Hospital do Litoral Alentejano em 15 de Setembro de 2005:
 
-Setelio Sampaio Pinto da Rua, assistente eventual de cirurgia geral, 1.º escalão, índice 120, colocado ao abrigo do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, no Hospital Litoral Alentejano - autorizado o regime de dedicação exclusiva, com quarenta e duas horas semanais, com efeitos a 1 de Outubro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente eventual de cirurgia geral, 1.º escalão, índice 120, colocado ao abrigo do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, no Hospital Litoral Alentejano - autorizado o regime de dedicação exclusiva, com quarenta e duas horas semanais, com efeitos a 1 de Outubro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Setembro de 2005. - O Presidente da Comissão Instaladora, Luís Duarte.

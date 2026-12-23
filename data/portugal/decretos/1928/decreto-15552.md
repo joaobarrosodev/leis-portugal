@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15552-1928-589358
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15552-1928-589358
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/12800/13291329.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:33:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 374768b31e36f323d2a1625b140cae589e53ae7880cd2e0df5a61ee3d209a2f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:33:30Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15552
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/12800/13291329.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/12800/13291329.pdf)
+
+A Procuradoria Geral da República, além das suas atribuições como órgão supremo da magistratura do Ministério Público, desempenha ainda uma função muito importanto: a da consulta sôbre todos os assuntos om que fôr mandada ouvir pelo' Govêrno e sôbre os contratos em que o Estado tiver interêsse.
+
+Esta instituição é pois o advogado e consultor nato do Governo e a natureza de tal missão, que é manifostamento uma, missão do confiança, reclama a faculdade de se poder fazer livremento a substitulção dos seus membros. .
+
+E assim, usando da faculdade que me confero o n.º 8.º do artigo 2.º do docreto com fórça do lei n.º 12:740, de 26 de Novembro de 1996, e por força a o e
+
+Bomusire.. - o « 180 .O proço dos anúncios (pagamento adiantado) CO. cuares o é de 2450 a linhá, acrescido do respectivo fm» O cnscos 3 1 posto do sôlo. Os anúncios a que só reforem os
+
+» o crscaa É || Gg 1.º0 2.º do artigo 2.º do decreto n.º IQr1IS, Avulso: Número do duas páginas 590 ; . de 24-1x-1924, têm 40 por cento da abatimento.
+
+do disposto no artigo 1.º do decreto n.º 15:331, de 9 do Abril de 1928, sob proposta dos Ministros do todas as Repartições :
+
+lei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º O Procurador Geral da República o os sous ajudantes exercem os seus cargos em comissão, podendo ser livremehto exonerados pelo Govêrno.
+
+Art. 2.º Fica revogada a legislação em contrário. Dotermina-se portanto a todas as autoridades a quem o conhecimento e execução do prosente décreto com fórça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 31 de Maio de 1928.-— ANTÓNIO ÓsCAR DE Fracoso Carmona —José Vicente de Freitas — José da Silva Monteiro — António de Olimeira Salazar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimardes — António Alaria de Bettencourt Rodrigues — José Bucelar Bebiano — Duarte Pacheco — Joaquim Nunes Mexia.

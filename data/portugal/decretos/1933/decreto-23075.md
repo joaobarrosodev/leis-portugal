@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:327575:por
 title: Decreto n.º 23075
 short_title: null
-summary: Retira a aprovação ao contrato que a Companhia da Zambézia celebrou em 8 de Novembro de 1911 com Baltasar Freire
-  Cabral e Henry Burnay & C.ª, e conseqüentemente declara rescindida a respectiva sub-concessão mineira
+summary: Retira a aprovação ao contrato que a Companhia da Zambézia celebrou em 8 de Novembro de 1911 com [nome] e Henry Burnay
+  & C.ª, e conseqüentemente declara rescindida a respectiva sub-concessão mineira
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

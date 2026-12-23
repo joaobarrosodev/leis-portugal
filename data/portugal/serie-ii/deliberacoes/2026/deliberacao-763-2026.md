@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -332,23 +334,23 @@ n) Garantir a articulação funcional do Instituto com outras entidades e assegu
 
 3 - Deste modo, e considerando que estão preenchidos todos os requisitos legais exigidos e que as designadas possuem o perfil, a experiência, os conhecimentos adequados à prossecução das atribuições e objetivos das respetivas unidades e são dotadas das necessárias competências para o exercício dos cargos, conforme comprovam as respetivas notas curriculares publicadas em anexo à presente deliberação, e que dela fazem parte integrante, foi deliberado, por unanimidade:
 
-3.1 - Cessar, ao abrigo da alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a comissão de serviço da Dra. Susana Cristina Lourenço de Paiva por extinção da unidade orgânica (UDCC).
+3.1 - Cessar, ao abrigo da alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a comissão de serviço da Dra. [nome] por extinção da unidade orgânica (UDCC).
 
-3.2 - Cessar, ao abrigo do n.º 6 do artigo 27.º da Lei n.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a designação em regime de substituição a Dra. Ana Tavares Almeida no cargo de chefe da UORH.
+3.2 - Cessar, ao abrigo do n.º 6 do artigo 27.º da Lei n.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a designação em regime de substituição a Dra. [nome] no cargo de chefe da UORH.
 
-3.3 - Nomear, em regime de substituição, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a Dra. Ana Lúcia de Oliveira Tavares de Almeida Lucas no cargo de chefe da UORH.
+3.3 - Nomear, em regime de substituição, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a Dra. [nome] no cargo de chefe da UORH.
 
-3.4 - Manter, ao abrigo da alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a comissão de serviço da Dra. Sandra Cristina de Almeida das Neves no cargo de chefe da UFOR.
+3.4 - Manter, ao abrigo da alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a comissão de serviço da Dra. [nome] no cargo de chefe da UFOR.
 
-3.5 - Cessar, ao abrigo do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a designação em regime de substituição da Dra. Paula Margarida Barrocas Salgado no cargo de chefe da UTDI.
+3.5 - Cessar, ao abrigo do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a designação em regime de substituição da Dra. [nome] no cargo de chefe da UTDI.
 
-3.6 - Nomear, em regime de substituição, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a Dra. Paula Margarida Barrocas Salgado no cargo de chefe da UTDI.
+3.6 - Nomear, em regime de substituição, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a Dra. [nome] no cargo de chefe da UTDI.
 
-3.7 - Cessar, ao abrigo do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a designação em regime de substituição da Eng.ª Carla Cristina Guerra de Carvalho Gonçalves como chefe da Área de Relações Comunitárias e Comunicação (ARCC).
+3.7 - Cessar, ao abrigo do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a designação em regime de substituição da Eng.ª [nome] como chefe da Área de Relações Comunitárias e Comunicação (ARCC).
 
-3.8 - Nomear em regime de substituição, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a Eng.ª Carla Cristina Guerra de Carvalho Gonçalves para o cargo de chefe da USIR.
+3.8 - Nomear em regime de substituição, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a Eng.ª [nome] para o cargo de chefe da USIR.
 
-3.9 - Nomear em regime de substituição, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a Eng.ª Sónia Isabel Simões Calção para o cargo de chefe da ARCC.
+3.9 - Nomear em regime de substituição, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a Eng.ª [nome] para o cargo de chefe da ARCC.
 
 4 - Determinar que a presente deliberação produz efeitos a partir de 1 de março de 2026, cessando na mesma data o n.º 2.2 da Deliberação n.º 148/20216 de 16 de fevereiro, o n.º 1.6 da alínea a) da Deliberação 319/2013 de 6 de fevereiro; o n.º 1.2 da [Deliberação n.º 1399/2016](https://diariodarepublica.pt/dr/detalhe/deliberacao/1399-2016-75282487) de 8 de setembro e o n.º 3 da [Deliberação n.º 1197/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1197-2025-935881592) de 19 de setembro.
 
@@ -356,186 +358,6 @@ n) Garantir a articulação funcional do Instituto com outras entidades e assegu
 
 Nota curricular
 
-Dados Pessoais:
-
-Nome: Ana Lúcia de Oliveira Tavares de Almeida Lucas.
-
-Data de nascimento: 14/06/1973.
-
-Naturalidade: Lisboa.
-
-Habilitações Académicas:
-
-Licenciatura em Direito, pela Faculdade de Direito da Universidade de Lisboa (1991-1996).
-
-Atividade Profissional:
-
-Desde 16 de fevereiro de 2026: Chefe da Unidade de Organização e Gestão de Recursos Humanos do Departamento de Administração e Gestão de Recursos, em Regime de Substituição, no Instituto de Financiamento da Agricultura e Pescas, I. P.;
-
-Desde janeiro de 2018: Chefe da Divisão de Recursos Humanos e Formação do Departamento Financeiro e de Recursos Gerais da Agência Portuguesa do Ambiente, I. P.;
-
-Entre junho de 2010 e dezembro de 2017: Técnica Superior da Unidade de Contencioso do Departamento Jurídico do Instituto de Financiamento da Agricultura e Pescas, I. P., exercendo funções de Advogada e Consultora Jurídica;
-
-Entre junho de 2003 e maio de 2010: Técnica Superior do Serviço de Contraordenações e Penhoras do Departamento Jurídico e de Devedores do IFADAP e do INGA, designado após 2009 de IFAP, I. P.
-
-Advogada em prática privada desde agosto de 1996 a junho de 2003.
-
-Formação complementar relevante:
-
-Academia de Liderança, Cultura Organizacional e Engagement - 2024.
-
-Liderança promotora de bem-estar - 2024.
-
-NP 4552-2022: Sistema de Gestão da Conciliação - 2023.
-
-Programa de Formação em Gestão Pública - FORGEP - 2019.
-
-III Curso de Especialização em Direito Laboral Público - 2015.
-
-Patrocínio judiciário e representação do estado em juízo - Curso pós-graduado - 2014.
-
-II Curso Breve Sobre o Novo Código de Procedimento Administrativo - 2014.
-
-Estágio de advocacia da Ordem dos Advogados, concluído em 1998.
-
-Diversa formação na área jurídica e da administração pública.
-
-Nota curricular
-
-Carla Cristina Guerra de Carvalho Gonçalves, nascida na Marinha Grande a 27 de março de 1970. Licenciada em Engenharia Agrícola pela Universidade de Évora.
-
-Experiência profissional mais relevante:
-
-Chefe de Área de Relações Comunitárias e Comunicação (ARCC), no Gabinete de Planeamento Estratégico (GPE) do IFAF, de abril de 2022 a fevereiro 2026, com funções de responsável pela coordenação e acompanhamento de auditorias e inquéritos, realizadas pela Comissão Europeia (CE) e Tribunal de Contas Europeu (TCE), no âmbito do Fundo Europeu Agrícola de Garantia (FEAGA) e do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), e, ainda, responsável pela coordenação da elaboração do plano de comunicação interna, externa e institucional, bem como da gestão do portal institucional do IFAP. Técnica Superior no Departamento de Gestão e Controlo Integrado (DGI), Unidade de Formulários (UFOR) do IFAP de novembro de 2012 a abril de 2022, destacando-se a participação na elaboração de requisitos aplicacionais e testes do Registo da Atividade Agrícola (RAG); coordenação do levantamento de requisitos aplicacionais, testes, elaboração de manuais e acompanhamento da recolha de formulários do Pedido Único de ajudas (PU); coordenação do levantamento de requisitos, testes aplicacionais e notificação de anomalias do controlo administrativo cruzado (CAD); levantamento de requisitos, testes e elaboração do manual do utilizador do módulo de gestão de acessos do iDigital (Unidades Orgânicas e Utilizadores); colaboração no processo de reengenharia do SNIRA nos projetos relativos aos módulos da Declaração de Existências de Ovinos e Caprinos e Registo da Atividade Apícola. Técnica Superior no INGA e no IFAP, de novembro de 1998 e outubro de 2012, destacando-se a participação no Projeto IFADAP/INGA Digital, no âmbito da tarefa de criação do módulo “Caracterização das Explorações Agrícolas”, na tarefa de reengenharia do processo de candidaturas PU e reengenharia do processo do CAD; colaboração na criação do formulário de Identificação do Beneficiário on line e no novo modelo de Gestão de Acessos ao iDigital; participação na implementação da formação e-learning no IFAP, com elaboração de planos de curso, construção de conteúdos e manuais da aplicação, construção de instrumentos de avaliação e acompanhamento dos formandos, no âmbito da formação relativa ao PU; participação na implementação e gestão da Ajuda aos Produtores Portugueses de Cereais (Ajuda Co-financiada): elaboração de requisitos aplicacionais e realização dos testes informáticos da cadeia de apuramento da ajuda, execução do apuramento mensal da ajuda, execução de pagamentos de campanhas anteriores, instrução e análise de processos de recuperação de verbas.
-
-Frequentou, entre outras, formação na área de Inglês para Apresentações, Reuniões e Negociações; O impacto da comunicação (técnicas de assertividade, apresentação e persuasão); TOPAZ Management Simulation; Global GAP; Supervisão e acompanhamento das funções delegadas - Questões de gestão por processos e Questões comportamentais; Formação Inicial Pedagógica de Formadores.
-
-Nota curricular
-
-Informação Pessoal:
-
-Paula Margarida Barrocas Salgado, nascida a 15 de janeiro de 1975.
-
-Habilitações Académicas:
-
-Mestrado em Economia e Estudos Europeus, pelo Instituto Superior de Economia e Gestão (ISEG), Universidade Técnica de Lisboa (2006);
-
-Pós-Graduação em Administração Pública e Desenvolvimento Regional na Perspetiva das Comunidades Europeias, pela Universidade de Évora (1999);
-
-Licenciatura em Economia pelo Instituto Superior de Economia e Gestão (ISEG), Universidade Técnica de Lisboa (1997).
-
-Formação profissional:
-
-Programa de Inteligência Artificial para a Gestão, ISCTE (2025);
-
-Programa Liderar a Transformação Digital, pela Nova School of Business and Economics - Executive Education (2022);
-
-Curso Avançado em Gestão Pública (CAGEP), pelo ISCTE (2021);
-
-Programa de Formação em Gestão Pública - FORGEP, intitulado “Inovação Estratégica e Inteligência Competitiva” (2016).
-
-Experiência profissional:
-
-Possui mais de 20 anos de experiência em projetos de modernização administrativa e transformação digital na Administração Pública, em especial na coordenação de projetos de elevada complexidade, com múltiplos stakeholders e com forte impacto na vida nos cidadãos e na atividade das empresas, destacando-se as seguintes experiências profissionais:
-
-Chefe de Unidade no Departamento de Gestão e Controlo Integrado (DGI,) do Instituto de Financiamento da Agricultura e Pescas, I.P (IFAP, I. P.), responsável pela Transformação Digital e Inovação (desde março/2025);
-
-Gestão do Programa de Transformação Digital do Ministério da Agricultura e Pescas, no âmbito do Plano de Recuperação e Resiliência;
-
-Representante do IFAP no Conselho Consultivo para a Promoção da Digitalização da Agricultura;
-
-Representante do IFAP em diversos Grupos de Trabalho no âmbito do Conselho para o Digital na Administração Pública (Cloud, Governação de Dados e Serviços Digitais);
-
-Presidente do Instituto de Informática, I. P., do Ministério do Trabalho Solidariedade e Segurança Social (fevereiro/2016 a junho/2024);
-
-Representante do Ministério do Trabalho da Solidariedade e da Segurança Social no CTIC - Conselho para as Tecnologias da Informação e Comunicação na Administração Pública;
-
-Representante do Ministério do Trabalho da Solidariedade e da Segurança Social no RSPTIC - Rede de Serviços partilhados TIC na Administração Pública;
-
-Chefe de Unidade no Departamento de Gestão e Controlo Integrado (DGI,) do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), responsável por assegurar a gestão das bases de dados do Pedido Único de Ajudas (PU), do Sistema Nacional de Informação e Registo Animal (SNIRA) e do Sistema de Informação de Beneficiários do IFAP. Foi ainda responsável pela conceção e coordenação de vários projetos ao nível dos sistemas de informação de referência para Instituto (dezembro/2012 a fevereiro/2016);
-
-Técnica Superior no IGFSS, I.P - Instituto de Gestão Financeira da Segurança Social, integrada no Departamento de Gestão de Dívida, com funções nas áreas monitorização, planeamento e do Sistema de Gestão de Qualidade (julho/2011 a novembro/2012);
-
-Assessora do Secretário de Estado da Segurança Social do XVIII Governo Constitucional, (outubro/ 2009 e junho/2011);
-
-Assessora do Secretário de Estado da Segurança Social do XVII Governo Constitucional (julho e outubro/2009);
-
-Técnica Superior do Instituto de Financiamento de Agricultura Portuguesa (IFAP, I. P.), com funções ao nível da gestão de ajudas diretas no âmbito da Política Agrícola Comum. Participação em vários projetos de modernização administrativa dos processos de negócio e de gestão interna do Instituto (dezembro/1998 a julho/2009);
-
-Quadro Superior do Banco Espírito Santo e responsável pela gestão de projetos de investimento da MARCA-ADL (setembro/1997 e novembro/1998).
-
-Nota curricular
-
-Dados biográficos:
-
-Nome: Sandra Cristina de Almeida das Neves;
-
-Data de Nascimento/Naturalidade: a 11 de junho de 1970, natural da freguesia de São Cristóvão e S. Lourenço, concelho de Lisboa.
-
-Formação académica:
-
-Pós-Graduação em Gestão Empresarial pelo INDEG/ISCTE, Instituto para o Desenvolvimento Empresarial, Lisboa (2001);
-
-Licenciada em Engenharia Zootécnica pela Universidade de Trás-os-Montes e Alto Douro, Vila Real (1997);
-
-Formação profissional mais relevante:
-
-“Liderar e gerir equipas à distância” (14h) ministrado por CEGOC - Centro de estudos e organização científica, L.da (12 de outubro de 2020)
-
-“Atualização FORGEP - Curso Avançado de Inovação e Estratégia na Administração Pública” (10 ECTC), ministrado por ISG- Business and Economics School (08 de junho de 2020);
-
-“Atualização FORGEP - Curso Avançado de Inovação e Estratégia na Administração Pública” (60 horas), ministrado por ISG - Business and Economics School (14 de novembro a 13 de dezembro de 2019);
-
-“Seminário Liderança Integradora de equipas Departamentais”, ministrado por Católica-Lisbon School of Business and Economics (20 de novembro de 2019);
-
-“SIADAP3 - Contrução de Objetivos e Indicadores” (16 horas), ministrado por Estrategor - Consultores de Gestão (13 de novembro de 2018);
-
-“Motivação de equipas”, ministrado por AESE Business School (4 de dezembro de 2017);
-
-“FORGEP - Programa de Formação em Gestão Publica” (180 horas), ministrado pelo INA - Instituto Nacional de Administração (17 de março de 2017);
-
-“SIADAP2” (8 horas), ministrado pelo INA - Instituto Nacional de Administração (20 de setembro de 2016).
-
-Experiência profissional:
-
-Renovação da Comissão de serviço por um período de três anos, com efeitos a 8 de setembro de 2023, para o cargo de Chefe de Unidade de Formulários do Departamento de Gestão e Controlo Integrado, do Instituto de Financiamento da Agricultura e Pescas, I. P.;
-
-Renovação da Comissão de serviço por um período de três anos, com efeitos a 8 de setembro de 2020, para o cargo de Chefe de Unidade de Formulários do Departamento de Gestão e Controlo Integrado, do Instituto de Financiamento da Agricultura e Pescas, I. P.;
-
-Nomeada em regime de comissão de serviço, pelo período de três anos, desde setembro de 2017, para o cargo de Chefe de Unidade de Formulários do Departamento de Gestão e Controlo Integrado, do Instituto de Financiamento da Agricultura e Pescas, I. P.;
-
-Nomeada em regime de substituição desde fevereiro de 2016, no cargo de Chefe de Unidade de Formulários do Departamento de Gestão e Controlo Integrado, do Instituto de Financiamento da Agricultura e Pescas, I. P.;
-
-Nomeada em regime de comissão de serviço de dezembro de 2013 a fevereiro de 2016 para o cargo de Coordenadora do Núcleo de Condicionalidade e POSEI do Departamento de Ajudas Diretas, do Instituto de Financiamento da Agricultura e Pescas, I. P., cargo que já exercia desde dezembro de 2012;
-
-Técnica superior no Núcleo/Unidade de Programação e Acompanhamento de Controlo do Instituto Nacional de Intervenção e Garantia Agrícola, I. P., de 2007 a 2012;
-
-Técnica superior no Serviço de Controlo Prévio do Instituto Nacional de Intervenção e Garantia Agrícola, I. P., de 1999 a 2007.
-
-Nota curricular
-
-Nome: Sónia Isabel Simões Calção.
-
-Formação académica: Mestrado em Ciência e Engenharia dos Alimentos na Universidade Técnica de Lisboa (2003); Licenciatura em Engenharia Zootécnica - ramo científico - tecnológico na Universidade de Évora (1998).
-
-Atividade profissional:
-
-Chefe de Divisão dos Regimes de Pagamentos Diretos aos Agricultores, no Gabinete de Planeamento, Políticas e Administração Geral do Ministério da Agricultura e do Mar, de 18 de junho de 2012 a 28 de fevereiro de 2026, destacando-se:
-
-Participação na negociação da reforma da PAC pós 2020 e da PAC pós 2013 ao nível da União Europeia; No âmbito da Presidência Portuguesa do Conselho da União Europeia 2021 participação na equipa do Ministério da Agricultura para negociação da reforma da PAC com o Parlamento Europeu e a Comissão Europeia, com conclusão da reforma da PAC 2023-2027; Acompanhamento e interlocução junto da Comissão Europeia nas matérias de pagamentos diretos, intervenções SIGC do Desenvolvimento Rural, condicionalidade, aconselhamento e simplificação da PAC; Participação como porta-voz nas reuniões do Comité e Grupos de Peritos da Comissão Europeia e nos Grupos de Trabalho do Conselho Europeu nas áreas da Reforma da PAC, das intervenções SIGC, da condicionalidade e da simplificação da PAC; Participação como perito nas reuniões do Grupo de reflexão para a carne de ovino da Comissão Europeia; Representante do GPP na “Comissão para a elaboração do Plano Nacional para os Recursos Genéticos Animais - RGAn”; Participação em seminários e workshops em representação do GPP; Participação na elaboração e negociação do Plano Estratégico da PAC (PEPAC) de Portugal para o período 2023-2027; Preparação e acompanhamento das medidas de implementação nacional dos regimes de pagamentos diretos, condicionalidade, aconselhamento agrícola e intervenções SIGC do Desenvolvimento Rural.
-
-Técnica superior do Gabinete de Planeamento e Relações Comunitárias do Instituto de Financiamento da Agricultura e Pescas, IP (IFAP), com funções ao nível de: Relações comunitárias, elaboração de publicações, atualização e conceção dos conteúdos do Portal da Internet do IFAP, análise e tratamento de legislação nacional e comunitária (de março de 2005 a 17 de junho de 2012);
-
-Participação no projeto “O QCA e os Espaços Rurais” no Gabinete de Planeamento e Política Agro-Alimentar (GPPAA) (de fevereiro 2003 a dezembro de 2004);
-
-Técnica superior no GPPAA na Divisão de Bovinos, Ovinos e Caprinos da Direção de Serviços das Produções Animais com funções de acompanhamento e análise de mercado; elaboração de legislação e normas nacionais na área da rotulagem de carne de bovino; colaboração no estudo “Plano de Dinamização da Pecuária Extensiva”.
-
-Estágio profissional no GPPAA na Direção de Serviços das Produções Animais sobre o estudo dos impactos a nível nacional no setor da carne de bovino no âmbito da Agenda 2000 (novembro de 1997 a maio de 1998).
-
-Publicações e Comunicações:
-
-“Desenvolvimento e Ruralidade - uma análise empírica”, GPPAA e Observatório do QCA III, Lisboa, 2004 - redatora parcial da publicação;
-
-Dissertação de Mestrado “Descontaminação de Carcaças de Suíno em Matadouro Industrial” (2003).
+[…]
 
 320017375

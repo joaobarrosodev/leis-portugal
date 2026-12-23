@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ Quadro de oficiais TMMA
 
 Alferes, a:
 
-CADJ OPSAS 135508-C, Ivanilda de Fátima Vaz Té - BA 6.
+[nome] [número], [nome] - BA 6.
 
 Alferes graduada em tenente, a:
 
-TEN TABST 134445-F, Ana Margarida Caetano Monteiro Mesquita - BA 5.
+TEN TABST [número], [nome] - BA 5.
 
 2 - Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2013.
 

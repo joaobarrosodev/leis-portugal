@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14881-1928-651567
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14881-1928-651567
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/01000/01010101.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:51:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8a72df732b0b796fdb7c602476a93fed1df2a18ea97686279ea6c0c8bff88c4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,54 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:51:01Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14881
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01000/01010101.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01000/01010101.pdf)
+
+Considerando que é indispensável tornar mais rápido, desembaraçando-o de quaisquer expedientes dilatórios, o processo aplicável para obrigar os proprietários ou possuidores a qualquer título de terrenos ou edifícios a consentir nos estudos e obras necessárias a instalações eléctricas ;
+
+Considerando outrossim que é conveniente definir claramente as funções da Administração Geral dos Correios e Telégrafos nesta matéria, para evitar conflitos de jurisdição com as autoridades judiciais;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto-lei n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros da Justiça e dos Cultos e do Comércio e Comunicações:
+
+Hei por bem decretar:
+
+Artigo 1.º O processo prescrito nos artigos 17.º e 18.º do regulamento de 28 de Junho de 1902 para o estabelecimento e conservação das linhas e estações telegráficas e telefónicas do Estado é aplicável aos casos prescritos no artigo 128.º do decreto-lei n.º 5:786, de 10 de Maio de 1919, com as modificações seguintes:
+
+S§ 1.º Nas obras necessárias nos termos do citado artigo 128.º inclui-se o corte de árvores.
+
+§ 2.º O aviso a que se refere o citado artigo 18.º e o aviso e intimação a que se refere o citado artigo 128.º serão substituidos por uma única intimação feita pela referida Administração Geral.
+
+S§ 3.º A intimação a que se refere o parágrafo antecedente compreenderá, alóm da designação do seu objecto, a simples referência ao despacho que a ordenar.
+
+S 4.º À intimação será feita no edifício ou terreno a ocupar na pessoa do dito proprietário, locatário ou possuiídor a qualquer título, na ausência dêstes na de qualquer feitor, administrador ou doméstico e na falta ou ausência dêstes, ou quando haja dificuldade em a fazer, será afixada no local da respectiva freguesia onde fôr costume afixar os editais das autoridades administrativas.
+
+8 5.º A posse administrativa a que se refere o citado artigo 17.º não poderá ser suspensa nem prejudicada por qualquer decisão judicial, ficando porém salvo ao reclamante o direito de pedir posteriormente, isto é, depois de executadas as obras necessárias, uma indemnização nos termos do citado artigo 18.º
+
+§ 6.º As autoridades administrativas e a fôrça pública Jprestarão aos funcionários da referida Administração Geral o auxílio que lhes fôr requisitado para efectivação das obras ou trabalhos.
+
+Art. 2.º O emprêgo do .processo administrativo a que se refere o artigo antecedente não obsta ao procedimento judicial para imposição de multa, nos termos do artigo 53.º do regulamento doe 30 de Novembro de 1912, das concessões de licenças para o estabelecimento e exploração de instalações eléctricas e da lei n.º 1:552, de 1 de Março de 1924.
+
+Art. 3.º O presente decreto-lei aplicar-se há aos casos pendentes, podendo a referida Administração Geral tomar imediatamente posse administrativa dos edífícios ou terrenos a ocupar. |
+
+Art. 4.º Ficam assim substituídos ou modificados os artigos 128.º e 142.º do decreto-lei n.º 5:786, de 10 de Maio de 1919, e os artigos 51.º e 52.º do citado regulamonto de 30 de Novembro de 1912, e revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam i imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 30 de Dezembro de 1927.— AntTóxNIO Ós-CAR DE FRAGOSO CARMONA — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodriques — Artur Tvoens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+IMPRENSA NaáCIONAL Dm L1SEOA

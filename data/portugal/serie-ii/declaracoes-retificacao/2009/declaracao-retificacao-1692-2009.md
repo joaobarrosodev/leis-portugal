@@ -4,7 +4,7 @@ id: pt:dre:1568433:por
 title: Declaração de Rectificação n.º 1692/2009
 short_title: null
 summary: Rectifica o despacho n.º 7650/2009, publicado no Diário da República, 2.ª série, n.º 52, de 16 de Março de 2009,
-  relativo ao mestre Manuel Luís Pinto Galvão Lucas, da Escola Superior de Educação de Coimbra, deste Instituto
+  relativo ao mestre [nome], da Escola Superior de Educação de Coimbra, deste Instituto
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1692/2009
 
-Por ter saído com inexactidão o texto do Despacho n.º 7650/2009, publicado no Diário da República, 2.ª Série, n.º 52, de 16 de Março de 2009, relativo à renovação de contrato administrativo de provimento do Mestre Manuel Luís Pinto Galvão Lucas - rectifica-se onde se lê escalão 1 do índice 185 deve ler-se escalão 2 do índice 195.
+Por ter saído com inexactidão o texto do Despacho n.º 7650/2009, publicado no Diário da República, 2.ª Série, n.º 52, de 16 de Março de 2009, relativo à renovação de contrato administrativo de provimento do Mestre [nome] - rectifica-se onde se lê escalão 1 do índice 185 deve ler-se escalão 2 do índice 195.
 
 7 de Julho de 2009. - O Presidente, José Manuel Torres Farinha.
 

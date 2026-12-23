@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ Publicidade de sentença e citação de credores e outros interessados (anúncio
 
 No Tribunal Judicial de Santa Maria da Feira, 4.º Juízo Cível de Santa Maria da Feira, no dia 6 de Setembro de 2010, foi proferido despacho a determinar o seguinte:
 
-Na sentença proferida no dia 3 de Maio de 2010 e publicitada através do anúncio n.º 5882/2010, no Diário da República, 2.ª série, n.º 121, de 24 de Junho de 2010, onde se lêem os nomes dos devedores passe a ler-se «Fausto Joaquim Alves de Sá, NIF 184632307, e Maria Aurora da Rocha Ribeiro, NIF 191674699».
+Na sentença proferida no dia 3 de Maio de 2010 e publicitada através do anúncio n.º 5882/2010, no Diário da República, 2.ª série, n.º 121, de 24 de Junho de 2010, onde se lêem os nomes dos devedores passe a ler-se «[nome], NIF [número], e [nome], NIF [número]».
 
-8 de Setembro de 2010. - A Juíza de Direito, Dr.ª Ana Maria Ferreira. - O Oficial de Justiça, Ana José Ferreira.
+8 de Setembro de 2010. - A Juíza de Direito, Dr.ª [nome]. - O Oficial de Justiça, [nome].
 
 303675743

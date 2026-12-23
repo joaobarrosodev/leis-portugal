@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22245
 title: Autorização da CNPD n.º 1279/2010
 short_title: null
-summary: ANTÓNIO PAULO PAIVA GOUVEIA — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO PAULO PAIVA GOUVEIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1098/08
-AUTORIZAÇÃON.° 1279 12010 1. António Paulo Paiva Gouveia veio notificar os tratamentos de videovigilância.
+AUTORIZAÇÃON.° 1279 12010 1. [nome] veio notificar os tratamentos de videovigilância.
 (Rua Francisco Sá Carneiro n°28 Rabo de peixe - Ribeira Grande)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras na área do balcão e caixa e na zona de mesa de bilhar.
@@ -100,7 +100,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Não se autoriza a recolha de imagens na área da sala com mesa de bilhar, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àquele local.
 Contudo, a CNPD ressalva a possibilidade de captação de imagens nos acessos à sala de mesa de bilhar. Contempla-se ainda a possibilidade de captação de imagens no interior da sala com mesa de bilhar fora do horário normal de funcionamento do estabelecimento comercial, isto é, em princípio no horário nocturno.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Paulo Paiva Gouveia.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
@@ -131,7 +131,7 @@ DE PROTECÇÃO DE DADOS da sala com mesa de bilhar fora do horário normal de fu
 Notificada, a entidade responsável para se pronunciar nos termos dos artigos 100.º e 101.º do CPA, e a mesma nada tendo dito, determina-se converter o projecto de autorização de 01 de Fevereiro de 2010, na presente autorização.
 Lisboa, 29 MORçO 2010
 Ana Roque, Carlos Lobo, Helena António, Vasco Almeida, Luís Barroso, Luís
-Paiva de Andrade, que relatou
+[nome] de Andrade, que relatou
 Ara Silvers
 Luis Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA

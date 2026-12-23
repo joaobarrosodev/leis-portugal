@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Regulamento do Programa COOPJOVEM
 
 ###### Artigo 1.º — Âmbito de Aplicação
 
-O presente regulamento aplica-se ao Programa COOPJOVEM - Programa de Apoio ao Empreendedorismo Cooperativo, doravante designado COOPJOVEM, criado pela Portaria n.º 354/2015, de 13 de outubro, promovido, gerido e executado pela Cooperativa António Sérgio para a Economia Social - Cooperativa de Interesse Público de Responsabilidade Limitada (CASES), no âmbito das suas atribuições.
+O presente regulamento aplica-se ao Programa COOPJOVEM - Programa de Apoio ao Empreendedorismo Cooperativo, doravante designado COOPJOVEM, criado pela Portaria n.º 354/2015, de 13 de outubro, promovido, gerido e executado pela Cooperativa [nome] para a Economia Social - Cooperativa de Interesse Público de Responsabilidade Limitada (CASES), no âmbito das suas atribuições.
 
 ###### Artigo 2.º — Objeto
 
@@ -582,6 +584,6 @@ O programa será objeto de avaliação em sede da Comissão Permanente da Concer
 
 O presente documento entra em vigor no dia seguinte ao da publicitação no Diário da República.
 
-27 de dezembro de 2016. - A Direção da CASES: Eduardo Graça, Presidente - Carla Pinto, Vice-Presidente.
+27 de dezembro de 2016. - A Direção da CASES: [nome], Presidente - [nome], Vice-Presidente.
 
 310128915

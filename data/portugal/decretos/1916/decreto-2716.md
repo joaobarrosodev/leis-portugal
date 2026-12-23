@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2716-1916-259747
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2716-1916-259747
+  content_url: https://files.diariodarepublica.pt/1s/1916/10/21900/09860986.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:15:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c6d330d269031ae0e3396391451b4111fa1d667f4735ceea0274b82dc41d9d8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:15:11Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2716
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21900/09860986.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21900/09860986.pdf)
+
+Tendo-se. roconheeido que é de conveniência pedagógiea tornar extensivo a todos os professores, quer «fectivos quer interinos, das escolas de ensino normal o princípio contido no § único do artigo é.º do decreto n.º 2:059$, de 28 de Setembro último, o que importa modificações tanto neste decreto como no decreto n.º 2:685, de 21 do eorrente:
+
+Usando da faculdade que me confere o n.º 8.º do ar-.
+
+tigo 47.º da Constituição Política da República Portaguesa :
+
+Hei por bem, sob proposta do Ministro de Instrução
+
+Pública, decretar o seguinte:
+
+Artigo 1.º Na falta ou impedimento dos professores das escolas de ensino normal ou quando haja que efectaar desdobramentos o Govêrno nomeará para a regência das respectivas disciplinas os professores das mesmas escolas,
+
+Art. 3.º Quando os professores do quadro da respee-
+
+“tiva escola se tornem insuficientes para a regência das várias disciplinas nomeará o Govêrno professores interinos de entre:
+
+LAPADA DDS SD DLL ALA PLS
+
+1.º Os professores de instrução primária com seis anos de efectivo e distinto serviço ;
+
+2.º Os professores efectivos de ensino secundário e industrial;
+
+3.º Os indivíduos habilitados com um curso de instrucão secundária, superior ou especial, reconhecidamente competentes, para o exercício: do magistério normal primário.
+
+Art. 3.º Os professores interinos serão obrigados a um número mínimo. de boras de serviço semanais igual ao dos professores do quadro, isto é, doze nas escolas de: Lisboa, Párto ou Coimbra, e dezassete nas restantes.
+
+art. 4:º Nenhum professor pode prestar mais de vinte e quatro horas semanais de serviço, devendo o seu trabalho diário ser interpolado quanto possível com os dos outros professores. )
+
+S§ único. Aos professores, . quer efectivos quer interinos, das escolas de ensino normal não pode, em caso algum, ser dado maior número de horas de serviço, alêm do minimo indicado, quando exerçam cumulativamente o lugar de professores de qualquer estabelecimento de én-: sino oficial. “
+
+Art, 5.º Os professores interinos pereeberão a gratificação anual de 3603, fixada pelo decreto com fôrça de lei de 29 de Março de 1911, abonada em décimos. . - § único. As horas de serviço prestadas quer pelos pro-“fessores efectivos quer pelos interinos, alêm do mínimo fizado pelo artigo 3.º, serão remuneradas com uma quantia correspondente ao cociente da gratificação a que se refere êste artigo, dividido pelo número mínimo de horas. de serviço.
+
+- Art, 6.º Ficam revogados os decretos n.º* 2:658, de 28 de Setembro último e 2:685, de 21 do corrente.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Outubro de 1916. — BeRNARDIXO MACHADO — Joaquim Pedro Martins.

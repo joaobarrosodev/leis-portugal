@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ A natureza abrangente da formação base dos Biólogos confere-lhes uma perspeti
 
 A Ordem dos Biólogos considera que a atribuição de Títulos de Especialista na respetiva área de exercício profissional é a forma de que dispõe para dar pleno cumprimento aos compromissos assumidos simultaneamente com a sociedade - na garantia do adequado desempenho dos Biólogos - e com os seus membros - na defesa do direito ao reconhecimento das suas competências científicas e técnicas.
 
-A [Lei n.º 95/2019](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), de 4 de setembro, que aprova a Lei de Bases da Saúde, determina que todos os profissionais de saúde estão sujeitos a deveres éticos e deontológicos, assim como a competências específicas de Legis Artis.
+A [Lei n.º 95/2019](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), de 4 de setembro, que aprova a Lei de Bases da Saúde, determina que todos os profissionais de saúde estão sujeitos a deveres éticos e deontológicos, assim como a competências específicas de [nome].
 
 A publicação da [Lei n.º 76/2023](https://diariodarepublica.pt/dr/detalhe/lei/76-2023-378285212) de 18 de setembro de 2023, que aprovou o novo Estatuto da Ordem dos Biólogos, é resultado do compromisso assumido pelo Estado Português para com a Comissão Europeia relativo à “Reforma RE-r16”, a qual se integra na Componente 6 (Qualificações e Competências) do Plano de Recuperação e Resiliência (PRR). Nesse sentido, a Ordem dos Biólogos harmoniza os requisitos formativos e de competência dos seus profissionais, a desempenhar funções na área da saúde, de forma a promover a segurança do utente, assim como a não discriminar e facilitar a livre circulação dos profissionais nacionais e dos restantes países da União Europeia.
 

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11662-1926-153140
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11662-1926-153140
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/10300/05040504.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:46:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: de360e0a313c3e673256bfd075c056115de380f15b15b89d81740af917c33646
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:46:52Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11662
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/10300/05040504.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/10300/05040504.pdf)
+
+Considerando que pelo decreto n.º 11:210, de 18 dê Julho de 1925, foi tornada obrigatória a marcação das linhas de carga máxima dos navios, correspondentes a um certificado existente a bordo e merecendo crédito ;
+
+Considerando que essa marcação pode ser feita, num navio bem classificado, por uma qualquer das sociedades de classificação reconhecidas pelo Govêrno da República ; o
+
+Considerando, porém, que os funcionários encarregados da fiscalização nos portos não podem, em geral, conhecer e interpretar a redacção de certificados redigidos em língua estrangeira:
+
+Hei por bem, sob proposta do Ministro da Marinha, ouvido o Conselho de Ministros, e usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Pelítica da República Portuguesa, decretar o seguinte:
+
+Artigo 1.º A partir da data em que entra em vigor o decreto n.º 11:210, de 18 de Julho de 1925, é obrigatória, nas matriculas, a apresentação de um certificado das marcas do Bordo Livre passado pelas capitanias, segundo os modelos publicados com o regulamento daquele decreto.
+
+& 1.º Exceptuam-se das disposições do presente artigo os navios cujos armadores tenham requerido, até 18 "de Julho de 1926, a determinação das marcas do Bordo Livre e que ainda não tenham recebido o respectivo certificado.
+
+8 2.º Nos casos de navios classificados numa; sociedade de classificação reconhecida pelo Govêrno, e possuindo certificado das marcas do Bordo Livre passado por essa sociedade, deverão os respectivos armadores, até 18 de Julho do corrente ano, requerer à capitania a concessão de um certificado do modêôlo anexo ao regulamento do decreto n.º 11:210, juntando ao requerimento o certificado passado pela sociedade de classificação.
+
+Art. 2.º Fica revogada a legislação em contrário. . O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 14 de Maio de 1926. — BERNARDINO MACHA-DO — António Maria da Silva — João Catanho do Meneses — Armando Marques Guedes — José Esteves da Conceição Mascarenhas —Fernando Augusto Pereira da Silva— Vasco Borges — Manuel Gaspar de Lemos — Ernesto Maria Vieira da Rocha — Eduardo Ferreira dos Santos Silva — António Alberto Torres Garcia.
+
+SOCSSSCECSSS SOCSSDSCOS COS SS SESS SS OE OSSt

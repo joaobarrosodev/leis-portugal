@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Em cumprimento do disposto no n.º 2, do artigo 174.º, do Código do Procedimen
 
 Assim, onde se lê:
 
-«Carlos Luís Bessa Monteiro de Morais Gaio, como dirigente intermédio de 2.º grau, Chefe de Divisão de Sistemas de Informação, com efeitos a 1 de maio de 2025.
+«[nome], como dirigente intermédio de 2.º grau, Chefe de Divisão de Sistemas de Informação, com efeitos a 1 de maio de 2025.
 
 [...]
 
-Leonor de Barros Sousa Mendes, como dirigente intermédio de 2.º grau, Chefe de Divisão de Sistemas de Informação, com efeitos a 19 de maio de 2025.»
+[nome], como dirigente intermédio de 2.º grau, Chefe de Divisão de Sistemas de Informação, com efeitos a 19 de maio de 2025.»
 
 deve ler-se:
 
-«Carlos Luís Bessa Monteiro de Morais Gaio, como dirigente intermédio de 2.º grau, Chefe de Divisão Jurídica e de Apoio à Administração, com efeitos a 1 de maio de 2025.
+«[nome], como dirigente intermédio de 2.º grau, Chefe de Divisão Jurídica e de Apoio à Administração, com efeitos a 1 de maio de 2025.
 
 [...]
 
-Leonor de Barros Sousa Mendes, como dirigente intermédio de 2.º grau, Chefe de Divisão Jurídica e de Apoio à Administração, com efeitos a 19 de maio de 2025.»
+[nome], como dirigente intermédio de 2.º grau, Chefe de Divisão Jurídica e de Apoio à Administração, com efeitos a 19 de maio de 2025.»
 
 2 de julho de 2025. - A Presidente da Câmara, Dr.ª Maria Manuel Barbosa Cruz.
 

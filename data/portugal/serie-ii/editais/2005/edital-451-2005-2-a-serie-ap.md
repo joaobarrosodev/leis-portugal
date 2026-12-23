@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1100,7 +1102,7 @@ Em casos especiais, como dietas medicamente prescritas ou outros devidamente jus
 
 1 - A Creche e Jardim-de-infância da Quinta do Lago não garante o transporte.
 
-2 - A Creche e Jardim-de-infância da Azervadinha assegurará o transporte às crianças residentes nas localidades de Montinhos dos Pegos e Rebocho.
+2 - A Creche e Jardim-de-infância da Azervadinha assegurará o transporte às crianças residentes nas localidades de [nome].
 
 3 - A requisição do respectivo transporte deve efectuar-se no acto da inscrição.
 

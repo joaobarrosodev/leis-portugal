@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Ao assumirem uma participação ativa nas decisões políticas do seu concelho, 
 
 Este projeto, cujo âmbito primordial de intervenção é a educação para a cidadania, pretende capacitar os jovens ao nível das competências de comunicação, relações interpessoais, tomada de decisão, negociação e liderança.
 
-Qualquer jovem com idade compreendida entre os 14 e 21 anos, natural ou residente em Abrantes (mesmo que se encontre fora do concelho) ou que estude num dos estabelecimentos de ensino do concelho, há pelo menos um ano, pode fazer parte de uma das listas candidatas à "Câmara dos Jovens" e ser eleito para cumprir o mandato de um ano.
+Qualquer jovem com idade compreendida entre os 14 e 21 anos, natural ou residente em [morada] (mesmo que se encontre fora do concelho) ou que estude num dos estabelecimentos de ensino do concelho, há pelo menos um ano, pode fazer parte de uma das listas candidatas à "Câmara dos Jovens" e ser eleito para cumprir o mandato de um ano.
 
 Os representantes eleitos para a "Câmara dos Jovens" irão desempenhar o papel de porta-voz dos seus pares, sendo responsáveis pela gestão de um orçamento, a definir anualmente, para concretizar os seus projetos, numa lógica de diálogo e sustentabilidade.
 
@@ -277,7 +279,7 @@ Anualmente será formada uma Comissão Eleitoral, composta por dois técnicos do
 
 3 - Podem votar na eleição à "Câmara dos Jovens", jovens entre os 14 e os 21 anos de idade (inclusive), que:
 
-a) Sejam naturais ou residentes em Abrantes (mesmo que se encontrem fora do concelho) e/ou
+a) Sejam naturais ou residentes em [morada] (mesmo que se encontrem fora do concelho) e/ou
 
 b) Estudem numa instituição educativa do concelho de Abrantes, há pelo menos um ano.
 

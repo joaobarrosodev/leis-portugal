@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1069/2005 (2.ª série)
 
-Portaria n.º 1069/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a Luís Maurício Gonçalves Oliveira, constante da relação adjunta desta portaria, da qual faz parte integrante.
+Portaria n.º 1069/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a [nome], constante da relação adjunta desta portaria, da qual faz parte integrante.
 
 28 de Outubro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Medalha de cobre de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-Nadador-salvador Luís Maurício Gonçalves Oliveira. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada em 10 de Março de 2005, com risco da própria vida, ao resgatar um indivíduo que se encontrava em perigo, lançou-se ao mar com afoiteza, com o mar bastante alteroso, com vagas superiores a 2 m, conseguindo trazer com êxito para terra firme o indivíduo, constituindo esta acção um importante serviço na salvação do náufrago.
+Nadador-salvador [nome]. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada em 10 de Março de 2005, com risco da própria vida, ao resgatar um indivíduo que se encontrava em perigo, lançou-se ao mar com afoiteza, com o mar bastante alteroso, com vagas superiores a 2 m, conseguindo trazer com êxito para terra firme o indivíduo, constituindo esta acção um importante serviço na salvação do náufrago.

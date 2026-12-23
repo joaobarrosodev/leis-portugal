@@ -4,7 +4,7 @@ id: pt:dre:2234422:por
 title: Deliberação n.º 931/2011
 short_title: null
 summary: Designação de vogal não executivo do conselho de administração do Côa Parque - Fundação para a Salvaguarda e Valorização
-  do Vale do Côa, engenheiro Gustavo de Sousa Duarte
+  do Vale do Côa, engenheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,10 +89,10 @@ validation:
 
 # Deliberação n.º 931/2011
 
-1 - Ao abrigo do disposto da alínea c) do n.º 1 do artigo 9.º dos Estatutos da Côa Parque - Fundação para a Salvaguarda e Valorização do Vale do Côa, aprovados pelo [Decreto-Lei n.º 35/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2011-279426), de 8 de Março, torna público que a Câmara Municipal de Vila Nova de Foz Côa, na sua reunião extraordinária de 21/03/2011, deliberou designar vogal não executivo do Conselho de Administração da Côa Parque - Fundação para a Salvaguarda e Valorização do Vale do Côa, Eng.º Gustavo de Sousa Duarte.
+1 - Ao abrigo do disposto da alínea c) do n.º 1 do artigo 9.º dos Estatutos da Côa Parque - Fundação para a Salvaguarda e Valorização do Vale do Côa, aprovados pelo [Decreto-Lei n.º 35/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2011-279426), de 8 de Março, torna público que a Câmara Municipal de Vila Nova de Foz Côa, na sua reunião extraordinária de 21/03/2011, deliberou designar vogal não executivo do Conselho de Administração da Côa Parque - Fundação para a Salvaguarda e Valorização do Vale do Côa, Eng.º [nome].
 
 2 - A presente deliberação produz efeitos a partir do dia 21 de Março de 2011.
 
-25 de Março de 2011. - O Presidente da Câmara Municipal de Foz Côa e Presidente do Conselho Directivo da Associação de Municípios do Vale do Côa, Eng.º Gustavo de Sousa Duarte.
+25 de Março de 2011. - O Presidente da Câmara Municipal de Foz Côa e Presidente do Conselho Directivo da Associação de Municípios do Vale do Côa, Eng.º [nome].
 
 304519714

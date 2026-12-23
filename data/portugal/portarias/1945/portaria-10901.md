@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10901-1945-613713
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10901-1945-613713
+  content_url: https://files.diariodarepublica.pt/1s/1945/03/05800/01710171.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:28:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 190889aa834536e7efa0cc5f7743dcbc1622f694feb01ea2b10531a81a088c42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:28:34Z'
+  checked_at: '2026-12-23T14:49:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10901
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/03/05800/01710171.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/03/05800/01710171.pdf)
+
+O decreto n.º 30:021, de 3 de Novembro de 1939, que criou a Comissão Reguladora das Oleaginosas e Oleos Vegetais, admitiu a hipótese de vir a ser julgado necessário submeter ao regime nêle estabelecido e subordinar ao referido organismo a produção, transformação e utilização de óleos de origem animal aplicados nas indústrias.
+
+Para tanto concedeu poderes ao Ministro do Comércio e Indústria, de quem ficou dependendo a Comissão e cujas atribuições passaram “para o Ministro da Economia.
+
+Desde então a experiência adquirida demonstrou a conveniência de. reforçar a disciplina das actividades que se exercem no sector da saboaria, assegurando uma eficiente fiscalização das indústrias que fabricam à base de gorduras que não estão incluídas entre os óleos vegetais.
+
+Surgiu, portanto, a oportunidade que já se previa no artigo 5.º do decreto n.º 30:021.
+
+. Nestes termos, e ao abrigo do n.º 4.º do artigo 1.º do decreto-lei n.º 29:904, de 7 de Setembro de 1939, e do artigo 5.º do decreto n.º 30:021, de 3 de Novembro de 1939:
+
+Manda o CGovêrno da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+Ficam obrigados a inscrição na Comissão Reguladora das Oleaginosas e Óleos Vegetais, dela dependendo o exercício da sua respectiva actividade económica :
+
+a) Os importadores de sebo e óleos hidrogenados para usos industriais ;
+
+b) As emprêsas singulares e colectivas que exerçam o fabrico de sabão ou outros produtos em que entrem como matérias primas o sebo ou os óleos hidrogenados.
+
+Ministério da Economia, 19 de Março de 1945. — O Ministro da Economia, Clotário Luiz Supico Ribeiro Pinto.

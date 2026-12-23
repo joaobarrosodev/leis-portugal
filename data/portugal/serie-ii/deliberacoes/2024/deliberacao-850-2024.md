@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:870296809:por
 title: Deliberação n.º 850/2024
 short_title: null
-summary: Autoriza o licenciado Rui Manuel Proença das Neves Parente a exercer as funções de coordenador do Núcleo de Formação
-  Profissional.
+summary: Autoriza o licenciado [nome] a exercer as funções de coordenador do Núcleo de Formação Profissional.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +106,7 @@ Considerando:
 
 6 - Que os núcleos são dirigidos por coordenadores de núcleo, cargos de direção intermédia de 2.º grau, de acordo com o previsto no n.º 2 do artigo 14.º da lei orgânica do IEFP, I. P., e no n.º 6 do artigo 5.º dos Estatutos do IEFP, I. P.
 
-Assim, tendo em conta o disposto no n.º 1 do artigo 14.º da lei orgânica do IEFP, I. P., e no n.º 6 do artigo 5.º dos Estatutos do IEFP, I. P., e no n.º 3 e 4 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação atual, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), o Conselho Diretivo, delibera autorizar, o licenciado, Rui Manuel Proença das Neves Parente, a exercer as funções de Coordenador de Núcleo do Núcleo de Formação Profissional da Direção de Serviços de Emprego e Formação Profissional, dos Serviços de Coordenação da Delegação Regional de Lisboa e Vale do Tejo, cargo de direção intermédia de 2.º grau, em regime de gestão corrente e pelo prazo máximo de 90 dias, com efeitos a 19 de abril de 2024.
+Assim, tendo em conta o disposto no n.º 1 do artigo 14.º da lei orgânica do IEFP, I. P., e no n.º 6 do artigo 5.º dos Estatutos do IEFP, I. P., e no n.º 3 e 4 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação atual, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), o Conselho Diretivo, delibera autorizar, o licenciado, [nome], a exercer as funções de Coordenador de Núcleo do Núcleo de Formação Profissional da Direção de Serviços de Emprego e Formação Profissional, dos Serviços de Coordenação da Delegação Regional de Lisboa e Vale do Tejo, cargo de direção intermédia de 2.º grau, em regime de gestão corrente e pelo prazo máximo de 90 dias, com efeitos a 19 de abril de 2024.
 
 2024-05-29. - A Diretora de Serviços de Pessoal, Marina Alexandra de Almeida Rana.
 

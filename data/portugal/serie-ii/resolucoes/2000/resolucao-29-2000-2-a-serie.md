@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -79,7 +81,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:3349928:por
-  label: "Exonerado Manuel Augusto Braga Lino pela RES.129/2001(2ªSÉRIE).2001.09.27.PCM, DR.IIS [246] de 23/Out/2001\0\0"
+  label: "Exonerado [nome] pela RES.129/2001(2ªSÉRIE).2001.09.27.PCM, DR.IIS [246] de 23/Out/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/129-2001-3349928
   date: '2001-09-27'
 - type: cites
@@ -110,15 +112,15 @@ Resolução n.º 29/2000 (2.ª série). - O conselho de administração do ICEP 
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o presidente do conselho de administração do ICEP, licenciado Manuel Guilherme Oliveira da Costa, e, em consequência, os vice-presidentes, engenheiro Diogo Mendonça Rodrigues Tavares e licenciado Francisco Manuel Marques Bandeira, e os vogais, licenciada Maria da Piedade Brito Monteiro Valente, licenciado Nuno Sales Vasconcelos Jardim Fernandes, António José da Graça Carneiro Jacinto e licenciado José Ernest Henzler Vieira Branco.
+1 - Exonerar, a seu pedido, o presidente do conselho de administração do ICEP, licenciado [nome], e, em consequência, os vice-presidentes, engenheiro [nome] e licenciado [nome], e os vogais, licenciada [nome], licenciado [nome], [nome] e licenciado [nome].
 
 2 - Nomear o novo conselho de administração do ICEP, com a seguinte constituição:
 
-a) Presidente - licenciado António Luís Neto.
+a) Presidente - licenciado [nome].
 
-b) Vice-presidentes - engenheiro Diogo Mendonça Rodrigues Tavares e licenciado Rui Manuel Martins Coelho Valente.
+b) Vice-presidentes - engenheiro [nome] e licenciado [nome].
 
-c) Vogais - licenciada Maria da Piedade Brito Monteiro Valente, licenciado João Manuel dos Reis Duarte Rodrigues, licenciado José Ernest Henzler Vieira Branco e engenheiro Manuel Augusto Braga Lino.
+c) Vogais - licenciada [nome], licenciado [nome], licenciado [nome] e engenheiro [nome].
 
 3 - A presente resolução produz efeitos desde a data da sua aprovação.
 

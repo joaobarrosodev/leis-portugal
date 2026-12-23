@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 Deliberação n.º 1472/2000. - Por deliberação do conselho directivo de 30 de Janeiro de 1998, publicada no Diário da República, 2.ª série, n.º 55, de 6 de Março de 1998, a conta bancária do Secretariado Nacional para a Reabilitação e Integração das Pessoas com Deficiência pode ser movimenhtada por dois membros que compõem o conselho directivo.
 
-Considerando que o actual conselho directivo do Secretariado Nacional para a Reabilitação e Integração das Pessoas com Deficiência se encontra reduzido a apenas dois dos seus elementos, delibera-se que a referida conta será movimentada durante as ausências e impedimentos de um dos seus membros, pelo membro do conselho directivo presente e pelo licenciado José Manuel Braga Madeira Serôdio, chefe de divisão.
+Considerando que o actual conselho directivo do Secretariado Nacional para a Reabilitação e Integração das Pessoas com Deficiência se encontra reduzido a apenas dois dos seus elementos, delibera-se que a referida conta será movimentada durante as ausências e impedimentos de um dos seus membros, pelo membro do conselho directivo presente e pelo licenciado [nome], chefe de divisão.
 
 A presente deliberação produz efeitos independentemente da sua publicação no Diário da República a partir de 10 de Julho de 2000.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,57 +91,57 @@ validation:
 
 Por portaria de 30 de Setembro de 2008 de S. Exa. o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente da Arma de Infantaria e foram promovidos ao posto de Alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante 10771203, José Pedro Gonçalves Venâncio - 14,70.
+Aspirante [número], [nome] - 14,70.
 
-Aspirante 01716702, Miguel Coldron de Tovar Faro - 14,34.
+Aspirante [número], [nome] - 14,34.
 
-Aspirante 05961403, Armando Gil Teixeira da Rocha - 13,99.
+Aspirante [número], [nome] - 13,99.
 
-Aspirante 10823902, Hugo Filipe Matias de Atouguia de Alvarenga - 13,86.
+Aspirante [número], [nome] - 13,86.
 
-Aspirante 05953802, Jonathan Cardoso de Miranda - 13,83.
+Aspirante [número], [nome] - 13,83.
 
-Aspirante 17950402, Ivan Filipe Martins Nunes - 13,58.
+Aspirante [número], [nome] - 13,58.
 
-Aspirante 06718201, Isidro Miguel Mendes Lopes - 13,34.
+Aspirante [número], [nome] - 13,34.
 
-Aspirante 06549302, João Filipe Pires Xavier - 13,34.
+Aspirante [número], [nome] - 13,34.
 
-Aspirante 08138702, Vítor Abreu Fernandes - 13,18.
+Aspirante [número], [nome] - 13,18.
 
-Aspirante 08487002, Jacinto Gabriel Henriques Rodrigues Franco - 13,12.
+Aspirante [número], [nome] - 13,12.
 
-Aspirante 19568401, Hugo Rodrigo Paulino Silvano Brigas - 12,94.
+Aspirante [número], [nome] - 12,94.
 
-Aspirante 01691603, Hugo José Estrela Paulos - 12,93.
+Aspirante [número], [nome] - 12,93.
 
-Aspirante 19677000, Carlos Francisco Laranjeiro Simões Azedo - 12,90.
+Aspirante [número], [nome] - 12,90.
 
-Aspirante 08821703, Bruno Aguiar Couto - 12,84
+Aspirante [número], [nome] - 12,84
 
-Aspirante 17745102, Hugo Miguel Mansinho Barrote Rodrigues - 12,82
+Aspirante [número], [nome] - 12,82
 
-Aspirante 02995102, Ricardo Nuno Pires Borges - 12,75.
+Aspirante [número], [nome] - 12,75.
 
-Aspirante 07503895, Mamudo Seidi - 12,74.
+Aspirante [número], [nome] - 12,74.
 
-Aspirante 00531402, Jorge Filipe Vilas Boas Sabino - 12,73.
+Aspirante [número], [nome] - 12,73.
 
-Aspirante 05864301, Francisco Sérgio de Oliveira Fernandes - 12,61.
+Aspirante [número], [nome] - 12,61.
 
-Aspirante 18899003, Tiago Manuel Gomes de Sousa - 12,61.
+Aspirante [número], [nome] - 12,61.
 
-Aspirante 10922900, Marco António da Costa e Silva - 12,58.
+Aspirante [número], [nome] - 12,58.
 
-Aspirante 06898403, André Miguel Farinha Bento - 12,58.
+Aspirante [número], [nome] - 12,58.
 
-Aspirante 16675702, Leonel Carvalho Batista Nogueira - 12,56.
+Aspirante [número], [nome] - 12,56.
 
-Aspirante 18093201, João Pedro Serens Rasteiro - 12,38.
+Aspirante [número], [nome] - 12,38.
 
-Aspirante 07200403, José Lúcio da Silva Moreira - 12,26.
+Aspirante [número], [nome] - 12,26.
 
-Aspirante 10128902, Tiago Manuel Oliveira Ribeiro - 12,18.
+Aspirante [número], [nome] - 12,18.
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2008, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

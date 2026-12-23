@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Portaria n.º 1664/2002 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Sílvia de Lacerda Melo Ferreira, técnica superior principal da carreira técnica superior, exerce o cargo de chefe de divisão desde 1 de Maio de 1993, e que a mesma reúne os requisitos legais para acesso à categoria de assessora principal, tendo requerido, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
+Considerando que a licenciada [nome], técnica superior principal da carreira técnica superior, exerce o cargo de chefe de divisão desde 1 de Maio de 1993, e que a mesma reúne os requisitos legais para acesso à categoria de assessora principal, tendo requerido, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
 
 Manda o Governo, pela Ministra de Estado e das Finanças, que seja criado no quadro de pessoal da Direcção-Geral do Património, constante dos mapas anexos às portarias n.os [8/92](https://diariodarepublica.pt/dr/detalhe/portaria/8-1992-567705), de 9 de Janeiro, e [378/99](https://diariodarepublica.pt/dr/detalhe/portaria/378-1999-321564) (2.ª série), de 10 de Abril, um lugar de assessor principal da carreira técnica superior, do grupo de pessoal técnico superior, a extinguir quando vagar.
 

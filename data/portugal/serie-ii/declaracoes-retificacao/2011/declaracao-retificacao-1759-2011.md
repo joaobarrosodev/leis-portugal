@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ A valoração dos métodos anteriormente referidos será convertida numa escala 
 
 O n.º 13, relativo à composição do júri de selecção, onde se lê:
 
-«Presidente - José Coelho Mendes, Presidente da Junta de Quarteira, Vogais efectivos: 1.º Vogal - Carlos Catarino, Secretário da Junta de Freguesia de Quarteira, 2.º Vogal - António Rodrigues Gonçalves, Tesoureiro da Junta de Freguesia. Vogais suplentes: 1.º Vogal - Vera Margarida Vieira Almeida, técnica superior da Carreira de Técnico Superior da Câmara Municipal de Loulé, 2.º Vogal - Dr.ª Ana Carla Vairinhos Rosa. Nas ausências e impedimentos do Presidente do Júri, este será substituído pelo 1.º Vogal Efectivo»
+«Presidente - José Coelho Mendes, Presidente da Junta de Quarteira, Vogais efectivos: 1.º Vogal - [nome], Secretário da Junta de Freguesia de Quarteira, 2.º Vogal - [nome], Tesoureiro da Junta de Freguesia. Vogais suplentes: 1.º Vogal - [nome], técnica superior da Carreira de Técnico Superior da Câmara Municipal de Loulé, 2.º Vogal - Dr.ª [nome]. Nas ausências e impedimentos do Presidente do Júri, este será substituído pelo 1.º Vogal Efectivo»
 
 e em consequência de deliberação do executivo da junta em 24 de Outubro, na qual foi autorizada a alteração do júri do concurso, que passará a ser e a ler-se:
 
@@ -134,15 +136,15 @@ Presidente - José Coelho Mendes, presidente da junta de Quarteira.
 
 Vogais efectivos:
 
-1.ª vogal - Dr.ª Maria João Martins Lopes da Fonseca Pereira e Sousa, técnica superior da Câmara Municipal de Loulé.
+1.ª vogal - Dr.ª [nome], técnica superior da Câmara Municipal de Loulé.
 
-2.º vogal - Carlos Catarino, secretário da junta de freguesia de Quarteira.
+2.º vogal - [nome], secretário da junta de freguesia de Quarteira.
 
 Vogais suplentes:
 
-1.º vogal - António Rodrigues Gonçalves, tesoureiro da junta de freguesia.
+1.º vogal - [nome], tesoureiro da junta de freguesia.
 
-2.ª vogal - Dr.ª Ana Carla Vairinhos Rosa.
+2.ª vogal - Dr.ª [nome].
 
 Nas ausências e impedimentos do presidente do júri, este será substituído pela 1.ª vogal efectiva.»
 

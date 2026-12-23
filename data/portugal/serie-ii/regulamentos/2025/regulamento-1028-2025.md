@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,9 +152,9 @@ b) Frequência do 1.º ao 12.º ano de escolaridade;
 
 c) Matrícula:
 
-i) Na rede pública do Agrupamento de Escolas da Batalha;
+i) Na rede pública do Agrupamento de Escolas [nome];
 
-ii) Em estabelecimento de ensino público fora do concelho da Batalha, exclusivamente nos casos em que não disponham de oferta curricular no Agrupamento de Escolas da Batalha, admitindo apenas para alunos que se encontrem matriculados no 10.º, 11.º e 12.º ano de escolaridade;
+ii) Em estabelecimento de ensino público fora do concelho da Batalha, exclusivamente nos casos em que não disponham de oferta curricular no Agrupamento de Escolas [nome], admitindo apenas para alunos que se encontrem matriculados no 10.º, 11.º e 12.º ano de escolaridade;
 
 d) Aproveitamento escolar no ano letivo anterior, com transição de ano;
 

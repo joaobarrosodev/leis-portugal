@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 337/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Francisco Welton Fernandes Soares | 14/05/1991 |
-| Núbia Fabiane Vieira Thomé | 02/09/1996 |
-| Luciana Antunes Jerónimo | 20/01/1988 |
-| Aurilene Paula Fernandes Artiz | 29/05/1981 |
-| Fabio Rodrigo Teixeira | 09/03/1981 |
-| Carla Del Puppo Martins de Oliveira Ciulin | 22/01/1983 |
-| Jacqueline de Sousa Miranda | 06/12/1994 |
-| Vandalberto Rorigues da Silva | 22/04/1975 |
-| Brasilia Terrezo Muniz | 28/03/1957 |
-| Ana Caroline Alves Gomes | 07/08/2000 |
-| Reno Tiago Ramires | 12/08/1996 |
-| Jeanine Silveira da Costa | 22/06/1983 |
-| Katarina Pereira Mendes de Lima | 29/06/1985 |
-| Laryssa Geovanna Nunes Beckman | 06/12/2002 |
-| Ana Victoria Ferreira da Fonseca | 30/08/2000 |
-| Ricardo Ferreira | 02/12/1975 |
-| Ricardo Fecoldi Figueiredo | 17/12/1969 |
-| Felippe Faulhaber Souza | 09/01/1991 |
-| Gizele Jhuly Neira de Souza | 02/05/1997 |
-| Jussara Ferreira de Sousa | 01/10/1983 |
-| Guilherme Henrique Martins Caetano | 05/12/1999 |
-| Joelton Pereira | 02/03/1986 |
-| Janine das Graças Carneiro | 01/03/1995 |
-| Leonardo Bina Santos | 02/04/1998 |
-| Wiverson Alexandre Cardoso | 02/05/1992 |
-| Italo Luiz Lagos Balarezo | 13/09/1991 |
-| Diogo Riper Rangel de Oliveira Martins | 12/04/1986 |
-| Cintia Santos Pinto Ferreira Rangel | 09/03/1988 |
-| Bruno Cesar de Morais | 04/11/1999 |
-| Guilherme Moura Cavalcante | 14/05/2002 |
-| Natalia de Oliveira Jeronimo Alves | 10/12/1995 |
-| Ioneide Maria Filgueira do Nascimento | 30/03/1987 |
-| Roniclei Sampaio de Oliveira | 21/11/1986 |
-| Bruno da Silva Alves | 13/08/1982 |
-| Márcio Jhones Alves Deucher | 14/08/2001 |
-| Sandra Lucia Sabino do Nascimento | 03/11/1976 |
-| Jessica Bueno Borges | 02/11/1995 |
-| Jadson Felipe de Azevedo Cunha | 29/05/1997 |
-| Wesley Tavares Santos | 15/03/1980 |
-| Raphael Paes Fernandes | 11/01/1992 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 10 de dezembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

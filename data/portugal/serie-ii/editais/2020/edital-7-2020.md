@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,7 +188,7 @@ Márcio Dinarte da Silva Fernandes, Presidente da Câmara Municipal de Santana, 
 
 «Considerando que:
 
-Foi solicitado pelo Senhor "Presidente" Teófilo Alírio Reis Cunha a suspensão do mandato, alterando assim a estrutura do Executivo da Câmara Municipal de Santana, sendo assim necessário proceder a diversos procedimentos no âmbito de gestão diária da autarquia, como é o caso da prática de atos de delegação e subdelegação de competências;
+Foi solicitado pelo Senhor "Presidente" [nome] a suspensão do mandato, alterando assim a estrutura do Executivo da Câmara Municipal de Santana, sendo assim necessário proceder a diversos procedimentos no âmbito de gestão diária da autarquia, como é o caso da prática de atos de delegação e subdelegação de competências;
 
 Nos termos do disposto na alínea b) do artigo 50.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, a delegação de poderes extingue-se por caducidade aquando da mudança de titular do órgão delegante;
 

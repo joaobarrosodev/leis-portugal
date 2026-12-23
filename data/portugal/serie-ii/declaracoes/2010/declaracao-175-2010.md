@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Declaração n.º 175/2010
 
-Por despacho de 2 de Agosto de 2010, por subdelegação do contra-almirante Director do Serviço de Pessoal, promovo por escolha ao posto de sargento-mor da classe de fuzileiros, nos termos da alínea a) do artigo 262.º do Estatuto dos Militares das Forças Armadas ([Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto), o 80971, sargento-chefe FZ Joaquim Pereira Nobre (adido ao quadro) o 187175, sargento-chefe FZ Basílio Ferreira Fernandes (adido ao quadro) e o 112474, sargento-chefe FZ Rogério Manuel Martins (no quadro), a contar de 31 de Maio de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º do EMFAR, preenchendo a vaga ocorrida nesta data, resultante da passagem à situação de reserva do 115471, sargento-mor FZ Miguel António das Neves Aleluia.
+Por despacho de 2 de Agosto de 2010, por subdelegação do contra-almirante Director do Serviço de Pessoal, promovo por escolha ao posto de sargento-mor da classe de fuzileiros, nos termos da alínea a) do artigo 262.º do Estatuto dos Militares das Forças Armadas ([Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto), o [número], sargento-chefe FZ [nome] (adido ao quadro) o [número], sargento-chefe FZ [nome] (adido ao quadro) e o [número], sargento-chefe FZ [nome] (no quadro), a contar de 31 de Maio de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º do EMFAR, preenchendo a vaga ocorrida nesta data, resultante da passagem à situação de reserva do [número], sargento-mor FZ [nome].
 
-Ficam colocados na escala de antiguidade à esquerda do 237474, sargento-mor FZ José Jerónimo Raposo, pela ordem indicada.
+Ficam colocados na escala de antiguidade à esquerda do [número], sargento-mor FZ [nome], pela ordem indicada.
 
 2 de Agosto de 2010. - O Chefe da Repartição de Sargentos e Praças, Luís António de Oliveira Belo Fabião, capitão-de-mar-e-guerra.
 

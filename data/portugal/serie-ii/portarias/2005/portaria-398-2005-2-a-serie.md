@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Quadro de oficiais TINF:
 
 ALF GRAD TEN:
 
-TEN TINF 125822-C, Pedro Filipe Matos da Silva, DINFA.
+TEN TINF [número], [nome], DINFA.
 
-TEN TINF 126161-E, André Manuel Pinheiro Castro, COFA.
+TEN TINF [número], [nome], COFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

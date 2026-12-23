@@ -4,7 +4,7 @@ id: pt:dre:1762612:por
 title: Declaração de Rectificação n.º 519/2011
 short_title: null
 summary: Declaração de rectificação da celebração de contrato de trabalho por tempo indeterminado, após negociação salarial,
-  com António José Neves Moreira, com a categoria de técnico superior
+  com [nome], com a categoria de técnico superior
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Torna-se público que o aviso n.º 4889/2011, publicado no Diário da República, 2.ª série, n.º 34, de 17 de Fevereiro de 2011, foi publicado com lapsos, pelo que vimos pelo presente proceder à sua rectificação.
 
-Para os efeitos do disposto no artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, se torna público que foi celebrado contrato de trabalho por tempo indeterminado, após negociação salarial, com António José Neves Moreira, com a categoria de técnico superior (área de geografia), com o vencimento ilíquido de 1201,48 (euro).
+Para os efeitos do disposto no artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, se torna público que foi celebrado contrato de trabalho por tempo indeterminado, após negociação salarial, com [nome], com a categoria de técnico superior (área de geografia), com o vencimento ilíquido de 1201,48 (euro).
 
 17 de Fevereiro de 2011. - O Presidente da Câmara, Celso Manuel Gomes Ferreira.
 

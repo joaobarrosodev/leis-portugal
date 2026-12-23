@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1510/2002 - AP. - Por deliberação do conselho de administração de 7 de Maio de 2002:
 
-Isabel Maria Ruella Simões Fernandes, educadora de infância - integrada no quadro de pessoal do Hospital de Magalhães Lemos, em lugar a extinguir quando vagar, ao abrigo do n.º 2, do artigo 13.º, do [Decreto-Lei n.º 149/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-1997-359544), de 17 de Janeiro. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], educadora de infância - integrada no quadro de pessoal do Hospital de Magalhães Lemos, em lugar a extinguir quando vagar, ao abrigo do n.º 2, do artigo 13.º, do [Decreto-Lei n.º 149/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-1997-359544), de 17 de Janeiro. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 19 de Junho de 2002. - O Administrador-Delegado, Nuno Valença Ferreira.

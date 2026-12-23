@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:184493987:por
 title: Deliberação n.º 672/2022
 short_title: null
-summary: Nomeação em regime de substituição da licenciada Diana Rute da Cunha Afonso
+summary: Nomeação em regime de substituição da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ A designação em regime de substituição dos cargos de direção intermédia d
 
 Assim, o Conselho Diretivo da ACSS, I. P. na reunião de 26 de maio, deliberou:
 
-1 - Nomear em regime de substituição a licenciada Diana Rute da Cunha Afonso, no cargo de Coordenadora da Unidade de Planeamento, Gestão, Recrutamento e Monitorização de Recursos Humanos da Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Nomear em regime de substituição a licenciada [nome], no cargo de Coordenadora da Unidade de Planeamento, Gestão, Recrutamento e Monitorização de Recursos Humanos da Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente nomeação produz efeitos no dia 1 de junho de 2022.
 
@@ -130,42 +132,6 @@ Assim, o Conselho Diretivo da ACSS, I. P. na reunião de 26 de maio, deliberou:
 
 ## ANEXO — Nota curricular
 
-Dados pessoais:
-
-Nome: Diana Rute da Cunha Afonso;
-
-Data de nascimento: 28 de abril de 1985.
-
-Formação académica:
-
-Frequência do XLIX Curso de Especialização em Administração Hospitalar da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa (2020);
-
-Curso de especialização em contratos administrativos, Centro de Estudos de Direito Público e Regulação da Universidade de Coimbra (2018);
-
-Curso de especialização em avaliação de propostas, Centro de Estudos de Direito Público e Regulação da Universidade de Coimbra (2018);
-
-Curso de especialização em procedimentos de contratação pública, Centro de Estudos de Direito Público e Regulação da Universidade de Coimbra (2018);
-
-Pós-graduada em Direito Fiscal das Empresas, Instituto de Direito das Empresas da Universidade de Coimbra (2011);
-
-Mestre em Ciências Jurídico-Civilísticas pela Universidade de Coimbra (2011);
-
-Licenciada em Direito pela Universidade de Coimbra (2008).
-
-Percurso profissional:
-
-Técnica Especialista no Gabinete do Secretário de Estado Adjunto e da Saúde do XXII Governo Constitucional (de setembro de 2020 a março de 2022);
-
-Técnica Especialista no Gabinete do Secretário de Estado da Saúde do XXII Governo Constitucional (de abril de 2020 a setembro de 2020);
-
-Técnica Superior no Serviço de Gestão dos Recursos Humanos da Administração da Universidade de Coimbra (de julho de 2015 a abril de 2020);
-
-Advogada Associada na AVM - Advogados, Lisboa (de fevereiro de 2015 a julho de 2015);
-
-Advogada em prática individual (de julho de 2012 a fevereiro de 2015);
-
-Advogada-estagiária (2.ª fase) no escritório de F. Leitão da Cunha, Advogado, Vila Nova de Famalicão (de junho de 2009 a julho de 2012);
-
-Advogada-estagiária (1.ª fase) no escritório de Raul Soares de Almeida, Advogado, Mira (de outubro de 2008 a junho de 2009).
+[…]
 
 315379377

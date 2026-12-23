@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,24 +86,24 @@ validation:
 
 Deliberação n.º 976/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 14 de Maio de 2003, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros do quadro deste Hospital abaixo indicados pelos períodos e datas adiante indicados:
 
-Mercedes Gallego Bilbao de Carvalho - 1 de Janeiro de 2003 - seis meses.
+[nome] - 1 de Janeiro de 2003 - seis meses.
 
-Edite Pedro Nobre Diniz - 8 de Janeiro de 2003 - seis meses.
+[nome] - 8 de Janeiro de 2003 - seis meses.
 
-Isidro Francisco Lutas Faustino - 8 de Janeiro de 2003 - seis meses.
+[nome] - 8 de Janeiro de 2003 - seis meses.
 
-Ana Maria Mota Soares - 8 de Janeiro de 2003 - seis meses.
+[nome] - 8 de Janeiro de 2003 - seis meses.
 
-Maria Isabel Coelho Jorge - 8 de Janeiro de 2003 - seis meses.
+[nome] - 8 de Janeiro de 2003 - seis meses.
 
-Mónica Alexandra M. Pereira - 1 de Fevereiro de 2003 - seis meses.
+[nome] - 1 de Fevereiro de 2003 - seis meses.
 
-Maria Clara Silva Vital - 21 de Fevereiro de 2003 - seis meses.
+[nome] - 21 de Fevereiro de 2003 - seis meses.
 
-Mário Alberto Matos Duque - 1 de Março de 2003 - seis meses.
+[nome] - 1 de Março de 2003 - seis meses.
 
-Maria da Graça Silva Quaresma - 1 de Março de 2003 - seis meses.
+[nome] - 1 de Março de 2003 - seis meses.
 
-Armandina Carmo Antunes Lopes - 10 de Março de 2003 - seis meses.
+[nome] - 10 de Março de 2003 - seis meses.
 
 3 de Junho de 2003. - A Presidente do Conselho de Administração, Teresa Sustelo.

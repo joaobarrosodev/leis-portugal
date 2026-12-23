@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ A atribuição de bolsas de estudo por parte da Junta de Freguesia da União das
 
 a) Apoiar o prosseguimento de estudos a estudantes economicamente carenciados e com aproveitamento escolar que, por falta de condições económicas se veem impossibilitados de o fazer;
 
-b) Colaborar na formação de quadros técnicos superiores, residentes nas Freguesias da Parreira e Chouto, contribuindo para um maior e mais equilibrado desenvolvimento social, económico e cultural.
+b) Colaborar na formação de quadros técnicos superiores, residentes nas [morada] da Parreira e Chouto, contribuindo para um maior e mais equilibrado desenvolvimento social, económico e cultural.
 
 ###### Artigo 3.º — Bolsa de Estudo e Forma de Pagamento
 
@@ -122,7 +124,7 @@ O processo para atribuição das bolsas de estudo está aberto, para cada ano le
 
 Podem candidatar-se à atribuição de bolsas de estudo, os estudantes que preencham, cumulativamente, as seguintes condições:
 
-a) Serem residentes nas Freguesias de Parreira e Chouto;
+a) Serem residentes nas [morada] de Parreira e Chouto;
 
 b) Terem ingressado no ensino superior;
 

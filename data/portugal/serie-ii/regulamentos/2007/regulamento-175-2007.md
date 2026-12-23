@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ São espaços de apoio ao uso da Internet, que contempla uma vertente pedagógic
 
 2 - Os espaços Internet do concelho de Vila Real de Santo António estão instalados em:
 
-Rua do Almirante Cândido dos Reis, 11 ao 13 (lateral do Centro Cultural António Aleixo), em Vila Real de Santo António;
+Rua [morada] ao 13 (lateral do Centro Cultural António Aleixo), em Vila Real de Santo António;
 
 Avenida do Infante D. Henrique, Ed. Lourenço, lote 9, em Monte Gordo;
 

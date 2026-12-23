@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8861-1938-229335
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8861-1938-229335
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/07200/06110611.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:42:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 38eafe0e77b98b1e42289a69c2038a5b42e689c00539da7b0fbd9136e204e2f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:42:21Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8861
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/07200/06110611.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/07200/06110611.pdf)
+
+Tendo em consideração o facto de não estar ainda aprovado o médêlo da carta de curso a que se refere o artigo 10.º do decreto n.º 12:539, de 25 de Outubro de
+
+1926, que reorganizou a Escola Superior Colonial:
+
+manda o Govôrno da República Portuguesa, pelo Ministro das Colónias, ao abrigo do artigo 28.º do Acto
+
+Colonial, do artigo 9.º e do n.º 2.º do 8 1.º do artigo 10.º, ambos da vigente Carta Orgânica do Império
+
+ImpReENSA NACIONAL DE LISBOA
+
+, 611
+
+Colonial Português, considerar a certidio passada pela secretaria da referida Escola Superior, comprovando a aprovação em todas as cadeiras que constituem o curso geral colonial, como equivalendo, para todos os efeitos legais, à referida carta de curso, enquanto o respectivo modêlo oficial não fôr aprovado por diploma competente. . É
+
+Para ser publicada nos «Boletins Oficiais» de todas as colónias. "o. Ministério das Colónias, 29 de Março de 1938. —
+
+O Ministro das Colónias, Francisco José Vieira Machado.

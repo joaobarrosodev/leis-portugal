@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 224/2003 (2.ª série)
 
-Portaria n.º 224/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do corpo de alunos da Escola Naval e promover ao posto de guarda-marinha da classe de administração naval, a contar de 1 de Outubro de 2002, o aspirante do curso VALM Magalhães Corrêa 1997-2002, por se encontrar abrangido pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 224/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada abater ao efectivo do corpo de alunos da Escola Naval e promover ao posto de guarda-marinha da classe de administração naval, a contar de 1 de Outubro de 2002, o aspirante do curso VALM [nome] 1997-2002, por se encontrar abrangido pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
 Administração naval:
 
-21896, Ricardo Miguel Abreu Ribeiro de Melo.
+[número], [nome].
 
-Este oficial uma vez promovido será colocado na escala de antiguidade do seu posto e classe à esquerda do 24497, guarda-marinha AN Rui Sérgio Cardoso Fonseca.
+Este oficial uma vez promovido será colocado na escala de antiguidade do seu posto e classe à esquerda do [número], guarda-marinha AN [nome].
 
 Os vencimentos do novo posto são devidos a partir de 1 de Outubro de 2002, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

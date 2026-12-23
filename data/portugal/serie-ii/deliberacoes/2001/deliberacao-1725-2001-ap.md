@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,28 +86,28 @@ validation:
 
 Deliberação n.º 1725/2001 - AP. - Por deliberação do conselho de administração de 15 de Março de 2001:
 
-Madalena Isabel Batanete Cabral, enfermeira do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 2 de Abril de 2001.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 2 de Abril de 2001.
 
-Maria Madalena Simões da Silva Aparício, enfermeira especialista do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 2 de Abril de 2001.
+[nome], enfermeira especialista do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 2 de Abril de 2001.
 
 Por deliberação do conselho de administração de 5 de Abril de 2001:
 
-Zeferina Carvalho Fernandes, enfermeira graduada do quadro de pessoal deste Centro - autorizada a exoneração deste Centro, a partir de 9 de Maio de 2001.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizada a exoneração deste Centro, a partir de 9 de Maio de 2001.
 
 Por deliberação do conselho de administração de 17 de Maio de 2001:
 
-Maria Rosalina Guerreiro Loução e Sílvia Barata Freire Nunes, enfermeiras graduadas do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Junho de 2001.
+[nome], enfermeiras graduadas do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Junho de 2001.
 
 Por deliberação do conselho de administração de 21 de Junho de 2001:
 
-Mónica Alexandra Neves Canhoto, Magda Cátia dos Santos Melo Soares, enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 11 de Junho de 2001.
+[nome], [nome], enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 11 de Junho de 2001.
 
-Maria de Fátima Galriça Costa de Sá, enfermeira graduada do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 11 de Junho de 2001.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 11 de Junho de 2001.
 
-Armanda Maria da Conceição Dias, enfermeira graduada do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 2 de Julho de 2001.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 2 de Julho de 2001.
 
 Por deliberação do conselho de administração de 28 de Junho de 2001:
 
-Joana Maria Esteves Coimbra Gramacho, enfermeira do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Julho de 2001.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Julho de 2001.
 
 23 de Agosto de 2001. - A Chefe de Divisão de Gestão de Efectivos e Formação Profissional, em regime de substituição, Ana Luísa Figueiras.

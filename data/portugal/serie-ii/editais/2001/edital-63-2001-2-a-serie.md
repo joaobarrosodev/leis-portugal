@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,14 +174,14 @@ d) Actividade profissional de engenharia - participação em projectos, nível d
 
 11 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutora Maria Manuela de Almeida Carvalho Vieira, professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
+Presidente - Doutora [nome], professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-Doutor Arnaldo Joaquim de Castro Abrantes, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Mestre Fernando Manuel Gomes de Sousa, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Mestre [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - Doutor Manuel Martins Barata, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
 16 de Janeiro de 2001. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

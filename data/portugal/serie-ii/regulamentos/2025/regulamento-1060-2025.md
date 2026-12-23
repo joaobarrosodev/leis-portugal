@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -387,7 +389,7 @@ A execução dos projetos apoiados no âmbito do CIRCULAR, deve estar finalizada
 
 ###### Artigo 17.º — Esclarecimentos
 
-Os interessados que pretendam solicitar algum esclarecimento relativamente ao presente Regulamento, designadamente, quanto à forma de elaboração e apresentação de uma candidatura, poderão fazê-lo através do endereço de correio eletrónico circular@funchal.pt.
+Os interessados que pretendam solicitar algum esclarecimento relativamente ao presente Regulamento, designadamente, quanto à forma de elaboração e apresentação de uma candidatura, poderão fazê-lo através do endereço de correio eletrónico [número].
 
 ###### Artigo 18.º — Direito subsidiário
 

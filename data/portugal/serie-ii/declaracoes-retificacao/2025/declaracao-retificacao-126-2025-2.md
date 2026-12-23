@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 126/2025/2
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 1287/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1287-2025-903592228), no Diário da República, 2.ª série, n.º 10, de 15 de janeiro de 2025, relativo à consolidação da mobilidade intercarreiras, na carreira geral unicategorial de «técnico superior», no mapa de pessoal da Autoridade para as Condições do Trabalho (ACT), da trabalhadora Janete Cristina Rocha Torrinha Coelho, cumpre proceder à respetiva retificação:
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 1287/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1287-2025-903592228), no Diário da República, 2.ª série, n.º 10, de 15 de janeiro de 2025, relativo à consolidação da mobilidade intercarreiras, na carreira geral unicategorial de «técnico superior», no mapa de pessoal da Autoridade para as Condições do Trabalho (ACT), da trabalhadora [nome], cumpre proceder à respetiva retificação:
 
 Onde se lê:
 

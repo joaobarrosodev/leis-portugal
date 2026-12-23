@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 1143/2025/2
 
-No aviso deste Município n.º 28794/2025/2, publicado no Diário da República, 2.ª série, n.º 225, de 20 de novembro de 2025, retifica-se que onde se lê «foi renovada a comissão de serviço da Mestrada Vera Lúcia Almeida Silva,» deve ler-se «foi renovada a comissão de serviço da Mestre Vera Lúcia Almeida Silva,».
+No aviso deste Município n.º 28794/2025/2, publicado no Diário da República, 2.ª série, n.º 225, de 20 de novembro de 2025, retifica-se que onde se lê «foi renovada a comissão de serviço da [nome],» deve ler-se «foi renovada a comissão de serviço da Mestre [nome],».
 
 25 de novembro de 2025. - O Presidente da Câmara, André Agostinho Martins Silva.
 

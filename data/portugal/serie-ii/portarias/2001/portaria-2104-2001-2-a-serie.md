@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,9 +118,9 @@ Quadro de oficiais NAV:
 
 Coronel:
 
-TCOR NAV Q (002080-L) Germano Marques Ventura Marta, EMFA.
+TCOR NAV Q ([número]) [nome], EMFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR NAV (018569-J) Armando António Boavista Vieira Marques, verificada em 1 de Novembro de 2001.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR NAV ([número]) [nome], verificada em 1 de Novembro de 2001.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Novembro de 2001.
 

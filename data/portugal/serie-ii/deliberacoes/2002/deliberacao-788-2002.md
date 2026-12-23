@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Considerando que no decurso da inspecção se detectou que a rotulagem do medica
 
 Considerando que os boletins analíticos referentes aos lotes n.os 35649, 35650, 35651, 35884, 35886, 35887 e 35888, com o prazo de validade de Junho de 2006, não se encontravam de acordo com as especificações aprovadas em processo de AIM com registo n.º 2107894, nomeadamente o pH, o doseamento de proteínas e a pesquisa de microrganismos patogénicos;
 
-Considerando que não estava implementado o sistema de farmacovigilância previsto na [Portaria n.º 605/99](https://diariodarepublica.pt/dr/detalhe/portaria/605-1999-426770), de 5 de Agosto, tendo sido apenas designada como responsável pelo sistema a Dr.ª Maria Elizebete Nunes R. A. Batalha;
+Considerando que não estava implementado o sistema de farmacovigilância previsto na [Portaria n.º 605/99](https://diariodarepublica.pt/dr/detalhe/portaria/605-1999-426770), de 5 de Agosto, tendo sido apenas designada como responsável pelo sistema a Dr.ª [nome];
 
-Considerando que a sociedade PROSPA - Laboratórios Farmacêuticos, S. A., sita na Rua do Proletariado, 15, em Carnaxide, se encontrava em clara violação do preceituado no [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, no que respeita à produção de medicamentos e às normas aprovadas pela [Portaria n.º 42/92](https://diariodarepublica.pt/dr/detalhe/portaria/42-1992-143325), de 23 de Janeiro (guia das boas práticas de fabrico de medicamentos);
+Considerando que a sociedade PROSPA - Laboratórios Farmacêuticos, S. A., sita na Rua [morada], em Carnaxide, se encontrava em clara violação do preceituado no [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, no que respeita à produção de medicamentos e às normas aprovadas pela [Portaria n.º 42/92](https://diariodarepublica.pt/dr/detalhe/portaria/42-1992-143325), de 23 de Janeiro (guia das boas práticas de fabrico de medicamentos);
 
 Considerando que em 3 de Setembro de 2001 o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 1, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e nos termos das disposições conjugadas dos artigos 15.º, n.º 1, alínea a), 11.º, n.º 1, alínea d), 15.º, alínea d), e 6.º, todos do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, deliberou suspender por um período de 90 dias a AIM e ordenar a retirada do mercado os lotes n.os 35649, 35650, 35651, 35884, 35886, 35887 e 35888, com o prazo de validade de Junho de 2006, do medicamento Ceri-Nutrina, com o registo n.º 2107894, no INFARMED;
 

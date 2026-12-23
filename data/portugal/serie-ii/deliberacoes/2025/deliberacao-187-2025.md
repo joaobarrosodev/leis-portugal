@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:906370170:por
 title: Deliberação n.º 187/2025
 short_title: null
-summary: Designação em regime de comissão de serviço do licenciado Nuno Alexandre Veloso Ferrer Zulmiro.
+summary: Designação em regime de comissão de serviço do licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,43 +96,17 @@ Considerando que os cargos de direção intermédia do 2.º grau são recrutados
 
 Considerando que o procedimento concursal para provimento do cargo de Coordenador da Área de Infraestruturas do Departamento de Administração de Sistemas, aberto pelo [Aviso (extrato) n.º 11027/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11027-2024-865594766), publicado no Diário da República, 2.ª série, n.º 99, de 22/05/2024, no Diário de Notícias em 01/06/2024, e na BEP com o código OE202406/0007 em 03/06/2024, se encontra concluído, tendo sido cumpridas todas as formalidades legais inerentes.
 
-Considerando que o Júri do procedimento concursal propôs que o licenciado Nuno Alexandre Veloso Ferrer Zulmiro fosse designado para o cargo de Coordenador da Área de Infraestruturas do Departamento de Administração de Sistemas por ter o perfil pretendido para prosseguir as atribuições e objetivos do serviço, conforme resultou da aplicação dos métodos de seleção e dos critérios de apreciação e ponderação fixados para o procedimento concursal, nos quais o candidato obteve elevada classificação, manifestando uma excelente capacidade de análise crítica e argumentativa no que se refere às situações que lhe foram apresentadas no âmbito das atividades funcionais a concurso, evidenciando ainda elevado interesse para o exercício das funções em causa, revelando excelente capacidade de comunicação oral, bem como variedade, profundidade e riqueza de experiência profissional em atividades relevantes, demonstrando, assim, ter o perfil mais adequado ao cargo e ao exercício de funções.
+Considerando que o Júri do procedimento concursal propôs que o licenciado [nome] fosse designado para o cargo de Coordenador da Área de Infraestruturas do Departamento de Administração de Sistemas por ter o perfil pretendido para prosseguir as atribuições e objetivos do serviço, conforme resultou da aplicação dos métodos de seleção e dos critérios de apreciação e ponderação fixados para o procedimento concursal, nos quais o candidato obteve elevada classificação, manifestando uma excelente capacidade de análise crítica e argumentativa no que se refere às situações que lhe foram apresentadas no âmbito das atividades funcionais a concurso, evidenciando ainda elevado interesse para o exercício das funções em causa, revelando excelente capacidade de comunicação oral, bem como variedade, profundidade e riqueza de experiência profissional em atividades relevantes, demonstrando, assim, ter o perfil mais adequado ao cargo e ao exercício de funções.
 
-Considerando que o licenciado Nuno Alexandre Veloso Ferrer Zulmiro reúne todos os requisitos legais de provimento.
+Considerando que o licenciado [nome] reúne todos os requisitos legais de provimento.
 
-Nos termos do disposto nos n.os 9 e 10 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo deliberou designar em regime de comissão de serviço, pelo período de 3 anos, com efeitos a 24 de janeiro de 2025, o licenciado Nuno Alexandre Veloso Ferrer Zulmiro, como Coordenador da Área de Infraestruturas do Departamento de Administração de Sistemas (DAS/AI) do Instituto de Informática, I. P., cargo de direção intermédia de 2.º grau.
+Nos termos do disposto nos n.os 9 e 10 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo deliberou designar em regime de comissão de serviço, pelo período de 3 anos, com efeitos a 24 de janeiro de 2025, o licenciado [nome], como Coordenador da Área de Infraestruturas do Departamento de Administração de Sistemas (DAS/AI) do Instituto de Informática, I. P., cargo de direção intermédia de 2.º grau.
 
 Ao abrigo do n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o designado fica autorizado, querendo, a optar pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem.
 
 Nota curricular
 
-Nuno Alexandre Veloso Ferrer Zulmiro, nascido a 09 de abril de 1973.
-
-Habilitações académicas:
-
-Licenciatura em Informática;
-
-Curso ISO/IEC 27001 - Foundation Examination;
-
-Curso Segurança da Informação: Gestão de Risco de TI;
-
-Curso FORGEP - Programa de Formação em Gestão Pública;
-
-Curso ITIL Essentials for IT;
-
-Service Management; Curso: ITIL - Bridge Experiência Profissional:
-
-Desde 01 de março de 2023 foi designado, em regime de substituição, coordenador da Área de Infraestruturas do II, I. P.;
-
-Desde novembro de 2012: Coordenador do Núcleo de Administração de Sistemas e Redes, do Departamento de Serviços de Suporte Tecnológico, designação em regime de substituição, no Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.;
-
-De março de 2012 a novembro de 2012: Técnico Superior, no Departamento de Infraestruturas e Administração de Sistemas, do ex Instituto das Tecnologias de Informação na Justiça, I. P.;
-
-De março de 2009 a fevereiro de 2012: Chefe de Equipa de Projeto «Organização e Administração de Sistemas», do Departamento de Infraestruturas e Administração de Sistemas, no ex Instituto das Tecnologias de Informação na Justiça, I. P.;
-
-De janeiro 2009 a fevereiro de 2009: Técnico Superior com Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, do Departamento de Infraestruturas e Administração de Sistemas, do ex Instituto das Tecnologias de Informação na Justiça, I. P.;
-
-De maio de 2006 a dezembro de 2008: Especialista, da carreira de Especialista, com Contrato Individual de Trabalho, do Quadro Específico do ex Instituto das Tecnologias de Informação na Justiça, I. P.
+[…]
 
 29 de janeiro de 2025. - A Vice-Presidente do Conselho Diretivo do Instituto de Informática, I. P., Carla Sofia Sobral da Costa Coelho.
 

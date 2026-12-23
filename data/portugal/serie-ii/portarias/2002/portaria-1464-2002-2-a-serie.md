@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,14 +87,12 @@ relationships:
   date: '2004-09-07'
 - type: amended_by
   target: pt:dre:1135078:por
-  label: "Substituído o major-general Carlos Castro Leal pela PORT.1064/2004(2ªSérie).02.10.2004.MDN, DR.IIS [233] de 02.10.2004\0\
-    \0"
+  label: "Substituído o major-general [nome] pela PORT.1064/2004(2ªSérie).02.10.2004.MDN, DR.IIS [233] de 02.10.2004\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/1064-2004-1135078
   date: '2004-10-02'
 - type: amended_by
   target: pt:dre:1990178:por
-  label: "Substituído o major-general Carlos Castro Leal pela PORT.1242/2004(2ªSérie).24.11.2004.MDN, DR.IIS [276] de 24.11.2004\0\
-    \0"
+  label: "Substituído o major-general [nome] pela PORT.1242/2004(2ªSérie).24.11.2004.MDN, DR.IIS [276] de 24.11.2004\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/1242-2004-1990178
   date: '2004-11-24'
 - type: cites
@@ -127,6 +127,6 @@ validation:
 
 # Portaria n.º 1464/2002 (2.ª série)
 
-Portaria n.º 1464/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 3.º, 8.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e Portarias n.os [982/81](https://diariodarepublica.pt/dr/detalhe/portaria/982-1981-568481), de 18 de Novembro, e [1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pela [Portaria n.º 1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, nomear o major-general PILAV (001384-G), Carlos Manuel Freitas de Castro Leal, para os cargos de "Adido de Defesa" junto da Embaixada de Portugal em Washington, Estados Unidos da América, acumulando com idênticas funções em Otava, Canadá, e "Representante Nacional de Ligação" junto do Quartel-General do Comando Supremo Aliado do Atlântico (SACLANT), em substituição do contra-almirante EMT (91262), Carlos José de Almeida Rodrigues Rodolfo, que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial general agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2002. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 1464/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 3.º, 8.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e Portarias n.os [982/81](https://diariodarepublica.pt/dr/detalhe/portaria/982-1981-568481), de 18 de Novembro, e [1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pela [Portaria n.º 1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, nomear o major-general PILAV ([número]), [nome], para os cargos de "Adido de Defesa" junto da Embaixada de Portugal em Washington, Estados Unidos da América, acumulando com idênticas funções em Otava, Canadá, e "Representante Nacional de Ligação" junto do Quartel-General do Comando Supremo Aliado do Atlântico (SACLANT), em substituição do contra-almirante EMT ([número]), [nome], que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial general agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2002. (Isenta de visto do Tribunal de Contas.)
 
 20 de Setembro de 2002. - Pelo Ministro de Estado e da Defesa Nacional, Henrique José Praia da Rocha de Freitas, Secretário de Estado da Defesa e Antigos Combatentes. - O Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, António Manuel de Mendonça Martins da Cruz.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -592,7 +594,7 @@ l) Informar sobre projectos de investimento no âmbito do Proder;
 
 m) Promover a candidatura ao benefício fiscal do gasóleo agrícola;
 
-n) Promover Cursos de Formação Profissional na área agrícola (Aplicador de Produtos Fitofarmacos, Operadores de Máquinas Agrícolas);
+n) Promover Cursos de Formação Profissional na área agrícola ([nome], Operadores de Máquinas Agrícolas);
 
 o) Elaborar candidaturas de ajuda de emergência à alimentação animal das áreas ardidas.
 
@@ -696,7 +698,7 @@ s) Assegurar o envio de toda a informação aprovada para publicação no site o
 
 a) Resolução de diversos assuntos em articulação com outras entidades como a DGACCP - Direcção-Geral dos Assuntos Consulares e Comunidades Portuguesas/Min. Negócios Estrangeiros, Embaixadas, Segurança Social, relacionados com pensões de velhice e ou reforma, pensões de viuvez, complemento de reforma, etc.;
 
-b) Prestar apoio na tradução de documentos recebidos por emigrantes relacionados com actualizações de pensões, provas de vida, regularização de dados e, principalmente, com os "Income Taxes" (IRS).
+b) Prestar apoio na tradução de documentos recebidos por emigrantes relacionados com actualizações de pensões, provas de vida, regularização de dados e, principalmente, com os "[nome]" (IRS).
 
 ### CAPÍTULO VII
 

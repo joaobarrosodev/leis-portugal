@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:962955511:por
 title: Deliberação n.º 1515/2025
 short_title: null
-summary: Cessação da comissão de serviço da licenciada Raquel Menezes Carvalho Mendes de Campos Trindade no cargo de diretora
-  executiva do Centro de Educação e Desenvolvimento de Santa Clara.
+summary: Cessação da comissão de serviço da licenciada [nome] no cargo de diretora executiva do Centro de Educação e Desenvolvimento
+  de Santa Clara.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1515/2025
 
-Torna-se público que o Conselho Diretivo, da Casa Pia de Lisboa, I. P., em 13/11/2025, deliberou aceitar o pedido de cessação da respetiva comissão de serviço, no cargo de Diretora Executiva, do Centro de Educação e Desenvolvimento de Santa Clara, da licenciada Raquel Menezes Carvalho Mendes de Campos Trindade, para o qual foi designada, pela [Deliberação n.º 605/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/605-2024-863733916), de 6 de maio, com efeitos a 30/11/2025, nos termos e na forma prevista no art. 25.º, n.º 1, alínea i) do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente.
+Torna-se público que o Conselho Diretivo, da Casa Pia de Lisboa, I. P., em 13/11/2025, deliberou aceitar o pedido de cessação da respetiva comissão de serviço, no cargo de Diretora Executiva, do Centro de Educação e Desenvolvimento de Santa Clara, da licenciada [nome], para o qual foi designada, pela [Deliberação n.º 605/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/605-2024-863733916), de 6 de maio, com efeitos a 30/11/2025, nos termos e na forma prevista no art. 25.º, n.º 1, alínea i) do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente.
 
 26/11/2025. - A Diretora da Unidade de Recursos Humanos, Maria João Ferreira.
 

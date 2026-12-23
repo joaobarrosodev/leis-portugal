@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1196/2000 - AP. - Por deliberação do conselho de administração de 14 de Junho de 2000:
 
-Dr. José Maria Correia Ferronha, chefe de serviço de psiquiatria - nomeado director do departamento de pedopsiquiatria, em comissão de serviço, com efeitos à data da publicação em Diário da República.
+Dr. [nome], chefe de serviço de psiquiatria - nomeado director do departamento de pedopsiquiatria, em comissão de serviço, com efeitos à data da publicação em Diário da República.
 
-Dr. Felizardo Carvalho, equiparado a chefe de serviço de ORL, reconduzido como director de serviço de ORL, com efeitos a 26 de Maio de 2000.
+Dr. [nome], equiparado a chefe de serviço de ORL, reconduzido como director de serviço de ORL, com efeitos a 26 de Maio de 2000.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

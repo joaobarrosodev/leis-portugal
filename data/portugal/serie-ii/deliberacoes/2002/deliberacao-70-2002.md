@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 70/2002. - Na sequência da homologação pelo Secretário de Estado da Solidariedade e Segurança Social das listas de funcionários que transitam para as delegações do IGFSS, o conselho directivo, com vista à gradual implementação do normal funcionamento destas, delibera proceder às seguintes nomeações, em comissão de serviço, nos termos e ao abrigo do [Decreto-Lei n.º 404/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1991-289071), de 16 de Outubro, com efeitos a 1 de Janeiro:
 
-1) Na Delegação de Beja, Secção de Processo - coordenadora, licenciada Paula Cristina das Dores Guerreiro Roque;
+1) Na Delegação de Beja, Secção de Processo - coordenadora, licenciada [nome];
 
-2) Na Delegação de Vila Real, Núcleo Jurídico-Contencioso, Contra-Ordenações e Ilícitos Criminais - coordenador, licenciado Eduardo Fernando Soares Coelho;
+2) Na Delegação de Vila Real, Núcleo Jurídico-Contencioso, Contra-Ordenações e Ilícitos Criminais - coordenador, licenciado [nome];
 
-3) Na Delegação da Guarda, Núcleo Jurídico-Contencioso, Contra-Ordenações e Ilícitos Criminais - coordenador, licenciado João Maria Castanho.
+3) Na Delegação da Guarda, Núcleo Jurídico-Contencioso, Contra-Ordenações e Ilícitos Criminais - coordenador, licenciado [nome].
 
 Os responsáveis pelas demais estruturas orgânicas serão oportunamente nomeados.
 

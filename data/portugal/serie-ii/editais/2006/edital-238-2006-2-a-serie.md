@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ validation:
 
 # Edital n.º 238/2006 (2.ª série)
 
-Edital n.º 238/2006 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Superior de Engenharia na área científica de Engenharia Informática, grupo de disciplinas de Sistemas de Informação, aberto pelo edital n.º 125/2006 (2.ª série), publicado no Diário da República, 2.ª série, n.º 56, de 20 de Março de 2006, é constituído por:
+Edital n.º 238/2006 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Superior de Engenharia na área científica de Engenharia Informática, grupo de disciplinas de Sistemas de Informação, aberto pelo edital n.º 125/2006 (2.ª série), publicado no Diário da República, 2.ª série, n.º 56, de 20 de Março de 2006, é constituído por:
 
-Presidente - Luís de Jesus Santos Soares, professor catedrático e presidente do Instituto Politécnico do Porto.
+Presidente - [nome], professor catedrático e presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-José Manuel Nunes Salvador Tribolet, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+[nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Henrique Santos do Carmo Madeira, professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+[nome], professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Hélder Jorge Pinheiro Pita, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+[nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-João Manuel Simões da Rocha, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
-António Manuel Cardoso da Costa, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
 11 de Maio de 2006. - O Presidente, Luís J. S. Soares.

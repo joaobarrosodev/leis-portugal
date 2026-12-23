@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:455646:por
 title: Portaria n.º 833/2008
 short_title: null
-summary: Concessiona, pelo período de seis anos, a Vasco Manuel Fragoso Rato a zona de caça turística da Herdade da Cabeça
-  Alta, englobando vários prédios rústicos sitos na freguesia de Urra, município de Portalegre, e na freguesia de Crato e
-  Mártires, município do Crato (processo n.º 4975-DGRF)
+summary: Concessiona, pelo período de seis anos, a [nome] a zona de caça turística da Herdade da Cabeça Alta, englobando vários
+  prédios rústicos sitos na freguesia de Urra, município de Portalegre, e na freguesia de Crato e Mártires, município do Crato
+  (processo n.º 4975-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -114,7 +114,7 @@ Ouvidos os Conselhos Cinegéticos Municipais de Portalegre e Crato:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, a Vasco Manuel Fragoso Rato, com o número de identificação fiscal 140091343 e sede na Rua do Marçal, lote 23, 7300-164 Portalegre, a zona de caça turística da Herdade da Cabeça Alta (processo n.º 4975-DGRF), englobando vários prédios rústicos sitos na freguesia de Urra, município de Portalegre, com a área de 299 ha e na freguesia de Crato e Mártires, município do Crato, com a área de 118 ha, perfazendo uma área total de 417 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de seis anos, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade da Cabeça Alta (processo n.º 4975-DGRF), englobando vários prédios rústicos sitos na freguesia de Urra, município de Portalegre, com a área de 299 ha e na freguesia de Crato e Mártires, município do Crato, com a área de 118 ha, perfazendo uma área total de 417 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 26/2004 (2.ª série)
 
-Edital n.º 26/2004 (2.ª série). - Abílio Lima de Carvalho, professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 26/2004 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto, pelo prazo de 30 dias a partir da data da publicação do presente edital no Diário da República, concurso de provas públicas para preenchimento de uma vaga de professor-adjunto do quadro de pessoal docente da Escola Superior de Tecnologia e Gestão, aprovado pela [Portaria n.º 376/96](https://diariodarepublica.pt/dr/detalhe/portaria/376-1996-406574), de 20 de Agosto, para o subgrupo disciplinar de Artes Aplicadas e Design (despacho n.º 1935/2001, Diário da República, 2.ª série, n.º 25, de 30 de Janeiro de 2001).
 
@@ -130,7 +132,7 @@ i) Lista completa da documentação apresentada.
 
 6 - As provas do concurso são as constantes do artigo 25.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-7 - Os documentos de candidatura deverão ser entregues, ou enviados pelo correio, sob registo, no Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim D. Fernando, 4900-367 Viana do Castelo.
+7 - Os documentos de candidatura deverão ser entregues, ou enviados pelo correio, sob registo, no Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial Nun'Álvares, ao Jardim [nome], 4900-367 Viana do Castelo.
 
 8 - O presente concurso considera-se extinto com o preenchimento da vaga em referência.
 
@@ -144,12 +146,12 @@ Presidente - Prof. Doutor Abílio Lima de Carvalho, presidente do Instituto Poli
 
 Vogais:
 
-Doutor Vasco Afonso da Silva Branco, professor auxiliar da Universidade de Aveiro.
+Doutor [nome], professor auxiliar da Universidade de Aveiro.
 
-Doutor Paulo Augusto da Silva Frade, professor auxiliar da Universidade de Aveiro.
+Doutor [nome], professor auxiliar da Universidade de Aveiro.
 
-Doutora Maria Teresa Vicente da Silva Alves Vasconcelos, professora-coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico.
+Doutora [nome], professora-coordenadora da Escola Superior de Tecnologia e Gestão do Instituto Politécnico.
 
-Mestre Carlos Alberto Ferreira Aguiar Pinto, professor auxiliar convidado da Universidade de Aveiro.
+Mestre [nome], professor auxiliar convidado da Universidade de Aveiro.
 
 5 de Janeiro de 2004. - O Presidente, A. Lima de Carvalho.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Considerando que a deliberação da Comissão Directiva do Programa Operacional 
 
 Assim, nos termos das competências próprias definidas na alínea aa) do artigo 45.º do [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2007-640354), de 17 de Setembro, na redacção dada pelo [Decreto-Lei n.º 74/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2008-249865), de 22 de Abril, e pelo [Decreto-Lei n.º 99/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2009-607729), de 28 de Abril, e ao abrigo da faculdade de subdelegação prevista no Despacho do Ministro das Obras Públicas, Transportes e Comunicações n.º 6028/2009, de 13 de Fevereiro, a Comissão Directiva do POVT deliberou, a 7 de Maio de 2009, o seguinte:
 
-1 - Subdelegar todas as competências relativas ao Programa Operacional da Cultura previstas no acima indicado [Despacho n.º 6028/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6028-2009-3172799) do Ministro das Obras Públicas, Transportes e Comunicações, na Presidente da Comissão Directiva do POVT, Helena da Conceição Pinheiro Lourenço de Azevedo, com excepção das referidas no ponto 2 da presente deliberação.
+1 - Subdelegar todas as competências relativas ao Programa Operacional da Cultura previstas no acima indicado [Despacho n.º 6028/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6028-2009-3172799) do Ministro das Obras Públicas, Transportes e Comunicações, na Presidente da Comissão Directiva do POVT, [nome], com excepção das referidas no ponto 2 da presente deliberação.
 
-Nas ausências, faltas ou impedimentos da Presidente da Comissão Directiva do POVT, Helena da Conceição Pinheiro Lourenço de Azevedo, deve ser substituída pelo Vogal Executivo da Comissão Directiva do POVT, Germano Farias Martins, no exercício das competências previstas neste número;
+Nas ausências, faltas ou impedimentos da Presidente da Comissão Directiva do POVT, [nome], deve ser substituída pelo Vogal Executivo da Comissão Directiva do POVT, [nome], no exercício das competências previstas neste número;
 
-2 - Subdelegar na Chefe de Projecto da Unidade de Acompanhamento Financeiro do Programa Operacional da Cultura, Ana Maria Lavadinho Telo Gama Feijó, competências para a prática dos seguintes actos:
+2 - Subdelegar na Chefe de Projecto da Unidade de Acompanhamento Financeiro do Programa Operacional da Cultura, [nome], competências para a prática dos seguintes actos:
 
 a) Verificar a despesa elegível apresentada pelos executores e apresentar proposta para validação da Presidente da Comissão Directiva do POVT;
 
@@ -124,7 +126,7 @@ b) Assegurar o registo dos pagamentos aos beneficiários no homebanking, depois 
 
 c) Assegurar a gestão da correspondência corrente, nomeadamente a assinatura da correspondência a expedir para o exterior e despachar a correspondência recebida pelos respectivos técnicos, à excepção da correspondência trocada com as Autoridades Nacionais e Comunitárias (QCA III) bem como a relativa ao Controlo de 1.º Nível.
 
-3 - à área de Controlo de 1.º Nível do Programa Operacional da Cultura reporta directamente à Presidente da Comissão Directiva do POVT, Helena da Conceição Pinheiro Lourenço de Azevedo;
+3 - à área de Controlo de 1.º Nível do Programa Operacional da Cultura reporta directamente à Presidente da Comissão Directiva do POVT, [nome];
 
 4 - O técnico responsável pelo Controlo de 1.º nível no âmbito da Autoridade de Gestão do Programa Operacional da Cultura mantém essas funções com salvaguarda das exigências específicas de separação de funções, se e enquanto for necessário nessa área.
 

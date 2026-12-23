@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 4006/2005 - AP. - Por despacho de 7 de Novembro de 2005 da vogal do conselho de administração da Administração Regional de Saúde do Norte, foram ratificadas as celebrações dos contratos de trabalho a termo resolutivo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, com as auxiliares de apoio e vigilância:
 
-Maria Manuela Antunes Salgado - Centro de Saúde da Maia e Águas Santas, Unidade de Águas Santas, com início em 16 de Agosto de 2005.
+[nome] - Centro de Saúde da Maia e Águas Santas, Unidade de Águas Santas, com início em 16 de Agosto de 2005.
 
-Isabel Paula Ferreira Mendes Coelho - Centro de Saúde da Maia e Águas Santas, Unidade da Maia, com início em 22 de Julho de 2005.
+[nome] - Centro de Saúde da Maia e Águas Santas, Unidade da Maia, com início em 22 de Julho de 2005.
 
 21 de Novembro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

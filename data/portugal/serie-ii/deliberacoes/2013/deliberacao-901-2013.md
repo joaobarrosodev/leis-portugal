@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1412210:por
 title: Deliberação n.º 901/2013
 short_title: null
-summary: Delegação de competências na coordenadora nacional da Transplantação, licenciada Ana Maria Monteiro Freire Cruz França
+summary: Delegação de competências na coordenadora nacional da Transplantação, licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 901/2013
 
-Nos termos do n.º 3, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, o Conselho Diretivo delibera delegar na Médica, Dra. Ana Maria Monteiro Freire Cruz França, Coordenadora Nacional da Transplantação, a competência para a assinatura da correspondência e do expediente necessário à mera instrução dos processos no âmbito das competências que lhe estão atribuídas, por forma a garantir o normal funcionamento da Unidade Orgânica que coordena, com exceção da dirigida a Autoridades Judiciais. A presente delegação produz efeitos desde 15/03/2013.
+Nos termos do n.º 3, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, o Conselho Diretivo delibera delegar na Médica, Dra. [nome], Coordenadora Nacional da Transplantação, a competência para a assinatura da correspondência e do expediente necessário à mera instrução dos processos no âmbito das competências que lhe estão atribuídas, por forma a garantir o normal funcionamento da Unidade Orgânica que coordena, com exceção da dirigida a Autoridades Judiciais. A presente delegação produz efeitos desde 15/03/2013.
 
 2 de abril de 2013. - O Presidente do Conselho Diretivo, Hélder Fernando Branco Trindade.
 

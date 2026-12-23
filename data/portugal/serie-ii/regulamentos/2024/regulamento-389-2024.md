@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Desde que Portugal é uma democracia que as mudanças no sistema educativo, glob
 
 A procura de habilitações superiores é uma realidade efetiva nas últimas décadas em Portugal, contudo os dados demonstram que, sempre que atravessamos contextos económico-sociais adversos, há uma quebra nesta procura e impactos negativos na frequência do ensino superior.
 
-No mesmo sentido, apesar de cada vez mais estudantes em condições socioeconómicas desfavorecidas frequentarem o ensino superior em Portugal, um estudo recente da iniciativa da Fundação Belmiro de Azevedo indica que o alargamento do ensino superior ainda não é suficiente para combater as desigualdades, continuando a registar-se mais casos de abandono escolar, maiores dificuldades na entrada no mercado de trabalho e "maior risco de desemprego" entre os(as) alunos(as) de contextos socioeconómicos mais frágeis.
+No mesmo sentido, apesar de cada vez mais estudantes em condições socioeconómicas desfavorecidas frequentarem o ensino superior em Portugal, um estudo recente da iniciativa da Fundação [nome] indica que o alargamento do ensino superior ainda não é suficiente para combater as desigualdades, continuando a registar-se mais casos de abandono escolar, maiores dificuldades na entrada no mercado de trabalho e "maior risco de desemprego" entre os(as) alunos(as) de contextos socioeconómicos mais frágeis.
 
 Consciente das dificuldades que estes(as) jovens e as suas famílias enfrentam o Município de Odivelas pretende dar o seu contributo na promoção da igualdade de acesso e frequência no ensino superior e, com isso, colaborar na qualificação profissional dos(as) jovens munícipes, com vista a alcançar um maior desenvolvimento social, económico e cultural no concelho.
 
@@ -384,7 +386,7 @@ b) De cancelamento da atribuição da bolsa de estudo, com a consequente devolu�
 
 1 - O Município de Odivelas, com sede na Rua Guilherme Gomes Fernandes, n.º 72, 2675-267 Odivelas, é a entidade responsável pelo tratamento dos dados pessoais, recolhidos pelos serviços municipais e no estrito âmbito das atribuições e competências do município.
 
-2 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, o(a) Encarregado(a) de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso - Urbanização da Ribeirada, 2675-432 Odivelas.
+2 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, o(a) Encarregado(a) de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida [morada] Piso - Urbanização [morada] Odivelas.
 
 3 - Os dados pessoais são recolhidos pelo Município de Odivelas para efeitos de candidatura e eventual atribuição de Bolsas de Estudo, no âmbito do presente regulamento.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3477608:por
 title: Declaração de Rectificação n.º 1988/2011
 short_title: null
-summary: Declaração de rectificação referente à cessação de funções do Licenciado José Pedro da Fonseca Figueiredo Moreira
-  Amaral, no Grupo Parlamentar do CDS - Partido Popular
+summary: Declaração de rectificação referente à cessação de funções do Licenciado [nome], no Grupo Parlamentar do CDS - Partido
+  Popular
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Secretário-Geral
 
 Por despacho de 24 de Agosto de 2011, do Presidente do Grupo Parlamentar do CDS - Partido Popular:
 
-Licenciado José Pedro da Fonseca Figueiredo Moreira - exonerado, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, do cargo de assessor do Grupo Parlamentar do CDS - Partido Popular, com efeitos a partir do dia 30 de Junho de 2011.
+Licenciado [nome] - exonerado, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, do cargo de assessor do Grupo Parlamentar do CDS - Partido Popular, com efeitos a partir do dia 30 de Junho de 2011.
 
 31 de Agosto de 2011. - A Secretária-Geral, Adelina Sá Carvalho.»
 
@@ -121,7 +123,7 @@ Secretário-Geral
 
 Por despacho de 24 de Agosto de 2011, do Presidente do Grupo Parlamentar do CDS - Partido Popular:
 
-Licenciado José Pedro da Fonseca Figueiredo Moreira Amaral - exonerado, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, do cargo de assessor do Grupo Parlamentar do CDS - Partido Popular, com efeitos a partir do dia 30 de Junho de 2011.
+Licenciado [nome] - exonerado, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, do cargo de assessor do Grupo Parlamentar do CDS - Partido Popular, com efeitos a partir do dia 30 de Junho de 2011.
 
 31 de Agosto de 2011. - A Secretária-Geral, Adelina Sá Carvalho.»
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 234/2010
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 22 021/2009, publicado na 2.ª série do Diário da República, n.º 237, de 9 de Dezembro de 2009, rectifica-se que, a p. 49 583, onde se lê «Joaquim Mário Roque» deve ler-se «Joaquim Maria Roque».
+Por ter saído com inexactidão o aviso n.º 22 021/2009, publicado na 2.ª série do Diário da República, n.º 237, de 9 de Dezembro de 2009, rectifica-se que, a p. 49 583, onde se lê «[nome]» deve ler-se «[nome]».
 
 29 de Janeiro de 2010. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais PILAV:
 
 Coronel:
 
-TCOR PILAV ADCN (012497-E) António Artur de Magalhães Cruz - PONMR.
+TCOR PILAV ADCN ([número]) [nome] - PONMR.
 
-TCOR PILAV Q (031930-K) João José Carvalho Lopes da Silva - IAEFA.
+TCOR PILAV Q ([número]) [nome] - IAEFA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o segundo, nos termos do n.º 5 do artigo 166.º do mesmo Estatuto, ocupa transitoriamente a vaga de MGEN PILAV em aberto no respectivo quadro especial pela promoção ao posto imediato do MGEN PILAV (000273-K) Fernando de Sousa Rodrigues, verificada em 15 de Junho de 2000.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o segundo, nos termos do n.º 5 do artigo 166.º do mesmo Estatuto, ocupa transitoriamente a vaga de MGEN PILAV em aberto no respectivo quadro especial pela promoção ao posto imediato do MGEN PILAV ([número]) [nome], verificada em 15 de Junho de 2000.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Junho de 2000.
 

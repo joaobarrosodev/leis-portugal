@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Nos termos e ao abrigo do disposto no n.º 7 do artigo 12.º da [Lei n.º 2/2020
 
 a) Côa Parque - Fundação para a Salvaguarda e Valorização do Vale do Côa: 595 000 euros;
 
-b) Fundação Arpad Szénes - Vieira da Silva: 450 000 euros;
+b) Fundação [nome] - [nome]: 450 000 euros;
 
 c) Fundação Casa da Música: 10 000 000 euros;
 

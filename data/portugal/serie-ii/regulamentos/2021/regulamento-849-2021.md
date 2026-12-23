@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -241,7 +243,7 @@ d) Isenção total ou parcial do IMT, relativamente aos imóveis que o empreende
 
 e) Isenção total ou parcial do IMI, relativamente aos imóveis nos quais o empreendedor exerça a atividade prevista no PIM;
 
-f) Os PIM aprovados podem beneficiar de isenção total ou parcial das taxas e compensações municipais devidas pela emissão da licença ou outro título administrativo relacionado com a aprovação das operações urbanísticas de edificação e respetiva utilização;
+f) [nome] aprovados podem beneficiar de isenção total ou parcial das taxas e compensações municipais devidas pela emissão da licença ou outro título administrativo relacionado com a aprovação das operações urbanísticas de edificação e respetiva utilização;
 
 g) Redução da taxa de IMI que vigorar no ano a que respeita o imposto, a aplicar ao prédio ou parte de prédio urbano destinado a habitação própria e permanente do sujeito passivo ou do seu agregado familiar, e que seja efetivamente afeto a tal fim, atendendo ao número de dependentes que, nos termos do Código do Imposto sobre o Rendimento Singular (CIRS), compõem o respetivo agregado familiar, nos termos do artigo 112.º-A do Código do IMI (CIMI), aditado pela [Lei n.º 7](https://diariodarepublica.pt/dr/detalhe/lei/7-1913-586462).º-A/2016, de 30 de março;
 
@@ -393,7 +395,7 @@ Nos termos do disposto no n.º 2 do artigo 23.º do RFALEI, as freguesias serão
 
 ###### Artigo 21.º — Projetos de Interesse Municipal
 
-1 - Os PIM abrangem todos os setores de atividade, designadamente, de caráter industrial, comercial e de serviços.
+1 - [nome] abrangem todos os setores de atividade, designadamente, de caráter industrial, comercial e de serviços.
 
 2 - São candidatáveis à classificação como PIM, as iniciativas empresariais que se traduzam na concretização de um investimento com vista ao desenvolvimento de uma atividade económica, assim como outras iniciativas de desenvolvimento económico e social do concelho e projetos diferenciados com impacto na comunidade com reconhecido interesse coletivo, que proporcionem o desenvolvimento sustentável do Concelho da Covilhã, de que resultem, nomeadamente:
 
@@ -489,7 +491,7 @@ e) Verificação do cumprimento do PIM, nos termos da candidatura apresentada e 
 
 ###### Artigo 27.º — Benefícios fiscais
 
-1 - Aos PIM podem ser concedidos, nos termos da alínea d) do artigo 15.º e dos n.os 2 e 3 do artigo 16.º do RFALEI, cumulativamente, os seguintes incentivos fiscais:
+1 - [nome] podem ser concedidos, nos termos da alínea d) do artigo 15.º e dos n.os 2 e 3 do artigo 16.º do RFALEI, cumulativamente, os seguintes incentivos fiscais:
 
 a) Isenção ou redução de IMT, relativamente aos imóveis que o empreendedor tenha adquirido tendo como destino a realização da atividade prevista no PIM;
 
@@ -529,7 +531,7 @@ e) Declaração sob compromisso de honra em como o projeto empresarial para o qu
 
 ###### Artigo 28.º — Taxas e compensações municipais
 
-1 - Os PIM aprovados podem beneficiar de uma isenção ou redução das taxas e compensações municipais devidas pela emissão da licença ou outro título administrativo relacionado com a aprovação das operações urbanísticas de edificação e respetiva utilização, nos termos constantes do Regulamento e Tabela de Taxas, Compensações e Outras Receitas do Município da Covilhã.
+1 - [nome] aprovados podem beneficiar de uma isenção ou redução das taxas e compensações municipais devidas pela emissão da licença ou outro título administrativo relacionado com a aprovação das operações urbanísticas de edificação e respetiva utilização, nos termos constantes do Regulamento e Tabela de Taxas, Compensações e Outras Receitas do Município da Covilhã.
 
 2 - A isenção ou redução de taxas e compensações municipais referida no número anterior será concedida pela Câmara Municipal mediante a outorga do contrato de concessão de apoios ao investimento entre o Município da Covilhã e o empreendedor.
 

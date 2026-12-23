@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44594
 title: Autorização da CNPD n.º 4403/2012
 short_title: null
-summary: Maria Alexandra da Silva Valente de Almeida Resende — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Alexandra da Silva Valente de Almeida Resende'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 3344/2012
 AUTORIZAÇÃO N.° V403
 /2012 1. Do Pedido
-Maria Alexandra da Silva Valente de Almeida Resende notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinar a incidência de Infeção Ferida Operatória (IFO) aguda e crónica, até um ano de pós operatório, e caracterizar os seus fatores de risco.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinar a incidência de Infeção Ferida Operatória (IFO) aguda e crónica, até um ano de pós operatório, e caracterizar os seus fatores de risco.
 Serão incluídos no estudo aproximadamente aproximadamente 5186 indivíduos submetidos a cirurgia ortopédica, em regime de internamento, com o seguimento dos doentes durante um ano, em que serão analisadas variáveis respeitantes ao pré, intra e pós-operatório.
 A participação no estudo consiste na recolha, ao longo das consultas de seguimento durante um ano, de dados da história clínica dos doentes, terapêutica e caracterização do estado de desenvolvimento do doença no momento de inclusão e a sua evolução ao longo do estudo e resultados de exames complementares de diagnóstico.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será arquivada no processo clínico dos doentes.
@@ -106,7 +106,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Maria Alexandra da Silva Valente de Almeida Resende
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para determinar a incidência de Infeção Ferida Operatória (IFO) aguda e crónica, até um ano de pós operatório, e caracterizar os seus fatores de risco.
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade, sexo, peso e IMC), características da cirurgia ortopédica, tensão arterial, frequência cardíaca, resultados de análises laboratoriais, patologia associada, temperatura, análise intra-operatória, procedimento cirúrgico, parâmetros vitais pós-operatório e durante o internamento, destina após a alta, início da alimentação oral, fisioterapia, 1.° levante, intercorrências, sinais de infeção ferida operatória no pós-alta e autonomia nas atividades de vida diária.
 Entidades a quem podem ser comunicados: Não há.

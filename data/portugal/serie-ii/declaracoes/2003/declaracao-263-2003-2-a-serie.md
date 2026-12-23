@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Esta alteração foi registada em 21 de Julho de 2003, com o n.º 4. 12.14.00/02
 
 Acta n.º 10 - 1.ª sessão ordinária da Assembleia Municipal de Portalegre, realizada em 17 de Fevereiro de 2003
 
-Aos 17 dias do mês de Fevereiro do ano 2003, nesta cidade de Portalegre e sala polivalente n.º 1, da Biblioteca Municipal, reuniu a Assembleia Municipal de Portalegre, sob a presidência do Sr. Dr. António Jaime Correia Azedo, com a presença dos Srs. José Manuel Marques de Matos Rosa, Jaime Miguel da Silva Pinheiro, Dr. Fernando Santos Caetano, José Manuel Pinheiro Barradas, Dr. João Filipe Gonçalves Jesus, engenheiro Rui Fernando Antão Silva, engenheira Maria Alexandra Marques Gueifão Carrilho Barata, Dr. António José Calado Carreiras, Altino José Pinheiro Barradas, Dr.ª Maria Luísa Galiano Tavares Moreira, Alfredo Ventura Nunes, Dr. António Manuel Lameira Dias, Valentim Manuel Mourato Nunes, José Cardoso Castanho, António Joaquim André Tavares Oliveira, Dr.ª Maria da Piedade Falcão Murta e José Maria Videira Fitas.
+Aos 17 dias do mês de Fevereiro do ano 2003, nesta cidade de Portalegre e sala polivalente n.º 1, da Biblioteca Municipal, reuniu a Assembleia Municipal de Portalegre, sob a presidência do Sr. Dr. [nome], com a presença dos Srs. [nome], [nome], Dr. [nome], [nome], Dr. [nome], engenheiro [nome], engenheira [nome], Dr. [nome], [nome], Dr.ª [nome], [nome], Dr. [nome], [nome], [nome], [nome], Dr.ª [nome].
 
 9 - Plano de Pormenor da Avenida do Brasil/alteração, deliberação de 5 de Fevereiro de 2003 - presente informação DPEU n.º 85/03, datada de 31 de Janeiro de 2003, respeitente ao Plano de Pormenor em título - alteração sujeita a regime simplificado.
 

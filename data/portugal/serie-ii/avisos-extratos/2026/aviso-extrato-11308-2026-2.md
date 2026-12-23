@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ d) Quando o Conselho Superior da Magistratura assim o delibere por necessidades 
 
 27 - Caso se movimente mais do que um titular, em cada um dos lugares mencionados no Anexo II.3, não será preenchido o lugar do titular com menor antiguidade.
 
-28 - A juiz de direito do 38.º Curso Normal de Formação de Magistrados Judiciais Dina José Ferreira Marcelino e os juízes de direito do 39.º Curso Normal de Formação de Magistrados Judiciais, ainda em primeira nomeação, são obrigatoriamente movimentados para juízos de acesso final, pela respetiva ordem de precedência (artigo 43.º, n.º 2, do EMJ).
+28 - A juiz de direito do 38.º Curso Normal de Formação de Magistrados Judiciais [nome] e os juízes de direito do 39.º Curso Normal de Formação de Magistrados Judiciais, ainda em primeira nomeação, são obrigatoriamente movimentados para juízos de acesso final, pela respetiva ordem de precedência (artigo 43.º, n.º 2, do EMJ).
 
 Destacamento dos Juízes Auxiliares
 
@@ -238,7 +240,7 @@ Juízes do artigo 107.º do ROFTJ
 
 Provimento dos juízes em primeira nomeação
 
-57 - Os juízos a serem providos em primeira nomeação (acesso) são os elencados no Anexo V ao presente Aviso, podendo aos mesmos concorrer a juiz de direito do 39.º Curso Normal de Formação de Magistrados Judiciais, Cláudia Sofia Barbosa Correia, bem como os juízes de direito que completem com sucesso o regime de estágio do 40.º Curso Normal de Formação de Magistrados Judiciais.
+57 - Os juízos a serem providos em primeira nomeação (acesso) são os elencados no Anexo V ao presente Aviso, podendo aos mesmos concorrer a juiz de direito do 39.º Curso Normal de Formação de Magistrados Judiciais, [nome], bem como os juízes de direito que completem com sucesso o regime de estágio do 40.º Curso Normal de Formação de Magistrados Judiciais.
 
 58 - Os Juízes com mais de três anos de serviço efetivo não podem requerer a sua colocação em lugares de primeira nomeação, se já colocados em lugares de juízo local de competência especializada ou em lugares de juízo central (artigo 43.º, n.º 3, do EMJ).
 
@@ -1140,6 +1142,6 @@ Vagas de auxiliar de primeira nomeação - 17
 
 Subtotal - 56
 
-8 de maio de 2026. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias, juíza de direito.
+8 de maio de 2026. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome], juíza de direito.
 
 319997362

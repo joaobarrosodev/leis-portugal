@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9983-1941-348931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9983-1941-348931
+  content_url: https://files.diariodarepublica.pt/1s/1941/12/30400/14821482.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:16:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5acd85f6cd4b76cc93c60aa8200c94dfaab1d07e68eef9cf8935b06a64de0a42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:16:47Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9983
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/12/30400/14821482.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/12/30400/14821482.pdf)
+
+Atendendo ao que representou superiormente a C&mara Municipal do concelho de Santarém quanto à necessidade de ser autorizada a empregar nas obras de urbanização do planalto de S. Bento os fundos provenientes da alienação dos terrenos sobrantes das expropriações efectuadas no mesmo planalto ;
+
+Considerando que no referido local está a ser construído, por conta do Estado, o novo liceu e que a Câmara, por sua parte, está procedendo à construção de avenidas, arruamentos é tado o mais indispensável aos objectivos da urbanização em vista ; .
+
+Considerando que, esgotada a verba do empréstimo com as obras já realizadas, a Câmara não poderá levi-Jas a bom têrmo se o produto de alienações houver dv ter a conversão consignada no § 2.º do artigo 358." do Código Administrativo ;< .
+
+Considerando que a Câmara não dispõe de receitas para fazer face aos encargos com a ultimação das aludidas obras :
+
+Manda o Govgrno du República Portuguesa, pelo Ministro do Intorior, e com fundamento no $& 3." do citado artigo 358.º do Código Administrativo, autorizar a (4 mara Municipal de Santarém a aplicar nas obras de urbanização do planalto de S. Bento o produto da alienação dos terrenos sobrantes das expropriações efectuadas no referido planalto.
+
+Ministério. do Interior, 31 de Dezembro de 1941. O Ministro do Interior, Mário Pais de Sousa.

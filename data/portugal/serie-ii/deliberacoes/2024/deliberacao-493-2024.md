@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:860667395:por
 title: Deliberação n.º 493/2024
 short_title: null
-summary: Nomeação do licenciado José Rolando Magalhães de Andrade Gonçalves, em regime de substituição, como coordenador da
-  Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro I.
+summary: Nomeação do licenciado [nome], em regime de substituição, como coordenador da Unidade de Apoio à Gestão das Lojas
+  AIMA Norte e Centro I.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação do licenciado José Rolando Magalhães de Andrade Gonçalves, em regime de substituição, como Coordenador da Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro I (UAGLANC I), na dependência hierárquica da Direção de Serviços de Gestão das Lojas AIMA Norte e Centro, do Departamento de Acesso Omnicanal da AIMA, I. P..
+1 - Proceder à nomeação do licenciado [nome], em regime de substituição, como Coordenador da Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro I (UAGLANC I), na dependência hierárquica da Direção de Serviços de Gestão das Lojas AIMA Norte e Centro, do Departamento de Acesso Omnicanal da AIMA, I. P..
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, ao Coordenador da Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro I (UAGLANC I), o cargo de dirigente intermédio de 3.º grau.
 
@@ -107,28 +109,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota Curricular
 
-José Rolando Magalhães de Andrade Gonçalves
-
-1 - Dados pessoais:
-
-Nascido a 13 de junho de 1969, na freguesia do Bonfim, Concelho do Porto.
-
-2 - Habilitações Académicas:
-
-Licenciatura em História - vertente científica na Faculdade de Letras da Universidade do Porto.
-
-3 - Experiência Profissional:
-
-Funções exercidas desde setembro de 2006 no Serviço de Estrangeiros e Fronteiras (SEF) e na Agência para a Integração Migrações e Asilo (AIMA):
-
-Análise e emissão de pareceres de Vistos Consulares na Direção Regional do Norte/SEF e Loja AIMA Porto;
-
-Coordenação do posto de atendimento do SEF no Centro Nacional de Apoio Integração de Migrantes do Porto (CNAIM);
-
-Coordenação do posto de atendimento do SEF na Loja do Cidadão do Porto;
-
-Coordenação da Unidade de instrução e análise documental/processual de cidadãos comunitários e familiares na Direção Regional do Norte/SEF
-
-Decisão/despacho para concessão e renovação de Autorizações de Residência na Direção Regional do Norte/SEF.
+[…]
 
 317537119

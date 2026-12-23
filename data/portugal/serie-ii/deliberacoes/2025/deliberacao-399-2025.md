@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:911315652:por
 title: Deliberação n.º 399/2025
 short_title: null
-summary: Autorização para o exercício da atividade mediadora em Portugal pela associação ASA Associazione Solidarietà Adozioni
-  E. T. S.
+summary: Autorização para o exercício da atividade mediadora em Portugal pela associação ASA [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,19 +94,19 @@ validation:
 
 Considerando que o Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro, prevê, no seu artigo 66.º, o exercício da atividade mediadora em Portugal, cujos pressupostos, condições e requisitos são estabelecidos nos artigos 67.º a 75.º do mesmo diploma legal;
 
-Considerando que a associação ASA Associazione Solidarietà Adozioni - E. T. S., é uma associação sem fins lucrativos, com sede em Via del Roveto 7 - 95126 Catânia, Itália, constituída e dotada de personalidade jurídica nos termos da legislação italiana, que apresentou, junto da Autoridade Central para a Adoção Internacional portuguesa, a sua candidatura ao exercício da atividade mediadora em matéria de adoção internacional em Portugal.
+Considerando que a associação ASA [nome] - E. T. S., é uma associação sem fins lucrativos, com sede em Via del Roveto 7 - [número] Catânia, Itália, constituída e dotada de personalidade jurídica nos termos da legislação italiana, que apresentou, junto da Autoridade Central para a Adoção Internacional portuguesa, a sua candidatura ao exercício da atividade mediadora em matéria de adoção internacional em Portugal.
 
-Considerando que de acordo com a respetiva legislação e com as suas normas estatutárias, a ASA Associazione Solidarietà Adozioni - E. T. S., propõe-se mediar a adoção de crianças residentes em Portugal por famílias residentes em Itália, prestando apoio e assistência jurídica, social e psicológica aos candidatos a pais adotivos, bem como prestando aos adotados e respetivas famílias adotivas todo o tipo de assistência necessária à promoção do seu bem-estar pessoal e familiar.
+Considerando que de acordo com a respetiva legislação e com as suas normas estatutárias, a ASA [nome] - E. T. S., propõe-se mediar a adoção de crianças residentes em Portugal por famílias residentes em Itália, prestando apoio e assistência jurídica, social e psicológica aos candidatos a pais adotivos, bem como prestando aos adotados e respetivas famílias adotivas todo o tipo de assistência necessária à promoção do seu bem-estar pessoal e familiar.
 
-Considerando que a ASA Associazione Solidarietà Adozioni - E. T. S., foi autorizada pela Presidenza del Consiglio dei Ministri, Commissione per le Adozioni Internazionali, Autoridade Central para Adoção Internacional italiana, para mediar adoções internacionais com Portugal.
+Considerando que a ASA [nome] - E. T. S., foi autorizada pela Presidenza del Consiglio dei Ministri, Commissione per le [nome], Autoridade Central para Adoção Internacional italiana, para mediar adoções internacionais com Portugal.
 
-Considerando que após a apreciação da sua candidatura, se verificou que a ASA Associazione Solidarietà Adozioni - E. T. S., face aos objetivos que prossegue e aos meios de que dispõe, reúne todos os requisitos definidos no Artigo 67.º e seguintes do Regime Jurídico do Processo de Adoção, aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247) de 8 de setembro.
+Considerando que após a apreciação da sua candidatura, se verificou que a ASA [nome] - E. T. S., face aos objetivos que prossegue e aos meios de que dispõe, reúne todos os requisitos definidos no Artigo 67.º e seguintes do Regime Jurídico do Processo de Adoção, aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247) de 8 de setembro.
 
 Considerando que o Instituto da Segurança Social, I. P., é a Autoridade Central Portuguesa para a Adoção Internacional, nos termos da alínea x), do n.º 2, do artigo 3.º, do [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março e em cumprimento do disposto nos artigos 65.º, 66.º, 67.º, 68.º, 71.º e 72.º do Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro.
 
 O Conselho Diretivo deliberou em 6 de fevereiro de 2025;
 
-a) Conceder à entidade ASA Associazione Solidarietà Adozioni - E. T. S., associação sem fins lucrativos, constituída e com sede na Catânia - Itália, autorização para exercer em Portugal a atividade mediadora em matéria de adoção internacional, nos termos dos artigos 66.º e seguintes do Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro;
+a) Conceder à entidade ASA [nome] - E. T. S., associação sem fins lucrativos, constituída e com sede na Catânia - Itália, autorização para exercer em Portugal a atividade mediadora em matéria de adoção internacional, nos termos dos artigos 66.º e seguintes do Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro;
 
 b) A atividade referida na alínea anterior pode ser exercida em todo o território nacional;
 
@@ -113,6 +114,6 @@ c) A autorização concedida é válida por 3 anos renováveis após avaliação
 
 A presente deliberação produz efeitos a 6 de fevereiro de 2025.
 
-26 de fevereiro de 2025. - Pelo Conselho Diretivo, Octávio Félix de Oliveira, Presidente.
+26 de fevereiro de 2025. - Pelo Conselho Diretivo, [nome], Presidente.
 
 318751941

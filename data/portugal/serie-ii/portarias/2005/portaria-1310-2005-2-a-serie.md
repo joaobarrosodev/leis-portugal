@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1310/2005 (2.ª série)
 
-Portaria n.º 1310/2005 (2.ª série). - Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, exonerar o sargento-chefe MQ (179873) João Maria Pinheiro do Carmo do cargo HE-8011 - administrative assistant no SACT HQ, em Norfolk, Estados Unidos da América, cargo para o qual foi nomeado pela portaria n.º 361/2003 (2.ª série), de 11 de Março, dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, publicada no Diário da República, 2.ª série, n.º 73, de 27 de Março de 2003.
+Portaria n.º 1310/2005 (2.ª série). - Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, exonerar o sargento-chefe MQ ([número]) [nome] do cargo HE-8011 - administrative assistant no SACT HQ, em Norfolk, Estados Unidos da América, cargo para o qual foi nomeado pela portaria n.º 361/2003 (2.ª série), de 11 de Março, dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, publicada no Diário da República, 2.ª série, n.º 73, de 27 de Março de 2003.
 
 A presente portaria produz efeitos desde 1 de Outubro de 2005. (Isenta de visto do Tribunal de Contas.)
 

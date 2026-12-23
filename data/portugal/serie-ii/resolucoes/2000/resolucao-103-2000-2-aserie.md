@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Resolução n.º 103/2000 (2.ª série)
 
-Resolução n.º 103/2000 (2.ª série). - Terminava em 27 de Agosto de 1999 o convénio celebrado, em 27 de Agosto de 1997, entre o Estado Português e a ATA - Aerocondor Transportes Aéreos, Lda., para exploração de serviços aéreos regulares entre Lisboa e Bragança e Vila Real, em regime de exclusivo, nas rotas Lisboa-Bragança v.v. e Bragança-Vila Real-Lisboa v.v.
+Resolução n.º 103/2000 (2.ª série). - Terminava em 27 de Agosto de 1999 o convénio celebrado, em 27 de Agosto de 1997, entre o Estado Português e a ATA - Aerocondor Transportes Aéreos, Lda., para exploração de serviços aéreos regulares entre Lisboa e Bragança e Vila Real, em regime de exclusivo, nas rotas Lisboa-Bragança v.v. e Bragança-Vila [nome] v.v.
 
 Entretanto, tendo sido lançado, em Junho de 1999, de acordo com o previsto no Regulamento CEE n.º 2408/92, do Conselho, de 23 de Julho, um concurso público para adjudicação da exploração, em regime de concessão, dos referidos serviços aéreos regulares, e não tendo sido possível ultimá-lo em tempo oportuno, entendeu o Governo dilatar o prazo de execução do convénio acima referido até à data em que viesse a mostrar-se possível o início da exploração das mesmas rotas ao abrigo de novo convénio, o que fez pelo despacho n.º 16 068/99, de 19 de Agosto.
 
@@ -106,6 +108,6 @@ Considerando o disposto no artigo 4.º do Regulamento CEE n.º 2408/92, do Conse
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Homologar a decisão de adjudicação da exploração dos serviços de transporte aéreo regular à OMNI - Aviação e Tecnologia, Lda., na ligação entre Lisboa-Bragança e Bragança-Vila Real-Lisboa, constante do despacho de 21 de Junho de 2000 do Ministro do Equipamento Social.
+Homologar a decisão de adjudicação da exploração dos serviços de transporte aéreo regular à OMNI - Aviação e Tecnologia, Lda., na ligação entre [nome], constante do despacho de 21 de Junho de 2000 do Ministro do Equipamento Social.
 
 29 de Junho de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

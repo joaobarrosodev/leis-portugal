@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:262334:por
 title: Portaria n.º 16/2007
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a José Rodrigues Palma a zona de caça turística do Jarropal, englobando vários
-  prédios rústicos sitos na freguesia e município de Mértola (processo n.º 4507-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística do Jarropal, englobando vários prédios rústicos
+  sitos na freguesia e município de Mértola (processo n.º 4507-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Mértola:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, a José Rodrigues Palma, com o número de pessoa colectiva 121124070, com sede no Monte do Jarropal, Corvos, 7750 Mértola, a zona de caça turística do Jarropal (processo n.º 4507-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Mértola, com a área de 492 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, a [nome], com o número de pessoa colectiva [número], com sede no [morada], a zona de caça turística do Jarropal (processo n.º 4507-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Mértola, com a área de 492 ha.
 
 2.º A concessão de alguns terrenos incluídos em áreas classificadas poderá terminar, sem direitos a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até um máximo de 10% da área total da zona de caça.
 

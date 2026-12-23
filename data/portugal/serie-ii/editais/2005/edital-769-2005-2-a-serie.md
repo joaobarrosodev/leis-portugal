@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,21 +160,21 @@ j) Quaisquer outros documentos que os candidatos considerem relevantes para a su
 
 14 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Maria José Tavares de Pina Borges Ferreira, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian, de Lisboa.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian, de Lisboa.
 
 Vogais efectivos:
 
-José Joaquim dos Penedos Amendoeira Martins, professor-coordenador da Escola Superior de Enfermagem de Santarém.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Santarém.
 
-João Manuel Galhanas Mendes, professor-coordenador da Escola Superior de Enfermagem de São João de Deus.
+[nome], professor-coordenador da Escola Superior de Enfermagem de São João de Deus.
 
-Alzira da Conceição Ferreira Afonso Ourives, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
 Vogais suplentes:
 
-Ana Paula da Veiga Guerra Romeiras Megre Pires, professora-coordenadora da Escola Superior de Enfermagem de Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-Maria Cândida Rama da Costa Pinheiro Palmeiro Durão, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian, de Lisboa.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian, de Lisboa.
 
 15 - O 1.º vogal efectivo substituirá a presidente nas suas faltas e impedimentos.
 

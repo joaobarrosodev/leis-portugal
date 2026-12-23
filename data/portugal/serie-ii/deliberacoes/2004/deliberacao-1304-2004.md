@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1304/2004. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil, S. A., de 6 de Outubro de 2004:
 
-Sofia Gabriela Afonso Reis Serra, assistente hospitalar de anestesiologia do quadro de pessoal deste Centro, em regime de tempo completo (trinta e cinco horas semanais) - autorizada a sua passagem ao regime de dedicação exclusiva (quarenta e duas horas semanais), com efeitos a 1 de Novembro de 2004. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], assistente hospitalar de anestesiologia do quadro de pessoal deste Centro, em regime de tempo completo (trinta e cinco horas semanais) - autorizada a sua passagem ao regime de dedicação exclusiva (quarenta e duas horas semanais), com efeitos a 1 de Novembro de 2004. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 19 de Outubro de 2004. - A Administradora, Marta Araújo.

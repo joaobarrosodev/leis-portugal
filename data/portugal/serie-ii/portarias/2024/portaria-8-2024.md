@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836371893:por
 title: Portaria n.º 8/2024
 short_title: null
-summary: Nomeação do Coronel Paulo César Cabedal dos Santos para o cargo de adido de defesa junto da Embaixada de Portugal
-  em Berlim, Alemanha
+summary: Nomeação do Coronel [nome] para o cargo de adido de defesa junto da Embaixada de Portugal em Berlim, Alemanha
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, na sua redação atual, e da [Portaria n.º 846/2023](https://diariodarepublica.pt/dr/detalhe/portaria/846-2023-807891440), de 20 de dezembro, o seguinte:
 
-1 - Nomear o 105068-A, COR ENGEL Paulo César Cabedal dos Santos para o cargo de adido de defesa na Embaixada de Portugal em Berlim, Alemanha, acumulando idênticas funções em Talin, Estónia, Vilnius, Lituânia, e Varsóvia, Polónia, em substituição do 22985, CMG Henrique Nelson dos Santos Peyroteo Portela Guedes, que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número], COR ENGEL [nome] para o cargo de adido de defesa na Embaixada de Portugal em Berlim, Alemanha, acumulando idênticas funções em Talin, Estónia, Vilnius, Lituânia, e Varsóvia, Polónia, em substituição do [número], CMG [nome], que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

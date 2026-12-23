@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Estando assim cumpridos todos os requisitos necessários, a seguir se publica as
 
 Fundamentação da proposta de Regulamento Específico de Estacionamento Controlado da Zona 06 - Quinta do Lago (Almancil)
 
-A Loulé Concelho Global, Empresa Municipal, tem por missão gerar valor social, económico e ambiental através da prestação de serviços aos cidadãos, que contribuam para o desenvolvimento económico local, para o crescimento da qualidade de vida e para o desenvolvimento sustentável do concelho de Loulé.
+A [nome], Empresa Municipal, tem por missão gerar valor social, económico e ambiental através da prestação de serviços aos cidadãos, que contribuam para o desenvolvimento económico local, para o crescimento da qualidade de vida e para o desenvolvimento sustentável do concelho de Loulé.
 
 A Quinta do Lago, na Freguesia de Almancil, é uma localidade inserida em pleno Parque Natural da Ria Formosa de elevada e distinta procura turística no período balnear que compreende o período de 1 de junho a 30 de setembro.
 

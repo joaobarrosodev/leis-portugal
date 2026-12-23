@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10878
 title: Autorização da CNPD n.º 2791/2008
 short_title: null
-summary: JOSÉ MANUEL DA COSTA MARTINS — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL DA COSTA MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 3115/08
 AUTORIZAÇÃO N.° 2791 /2008 1. A Eloy Duarte dos Santos, Unipessoal, Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações ("Ourivesaria Eloy Santos")
-sitas na Rua General Conde Jorge de Avilez, 12, em Portalegre.
+sitas na [morada].
 A entidade declara que não existe Comissão de Trabalhadores.
 Pretende-se colocar 4 câmaras nos seguintes locais: zona de entrada da loja e balcão, oficina e escritório (cofre).
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1174887:por
 title: Portaria n.º 550/2011
 short_title: null
-summary: Portaria de ingresso do ALFG ENGAED 132306 H Marta Oliveira dos Santos
+summary: Portaria de ingresso do ALFG ENGAED [número] H [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais ENGAED
 
 Alferes, o:
 
-ALFG ENGAED 132306 H Marta Oliveira dos Santos DI
+ALFG ENGAED [número] H [nome]
 
 Conta a antiguidade e os efeitos administrativos desde 01 de Outubro de 2009.
 
 Fica na situação de supranumerário, nos termos do n.º 1 do artigo 174.º do EMFAR.
 
-É colocado na respectiva lista de antiguidade à esquerda do TEN/ENGAED 130808-E José Pedro Matos Romão.
+É colocado na respectiva lista de antiguidade à esquerda do TEN/ENGAED [número] [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Despacho (extracto) n.º 32762-AO/2008
 
-Por meu despacho de 30 de Dezembro de 2008: Susana Margarida Seabra Vital Leitão, Carla Marisa da Silva Onofre, Francisco José Silva, Cecília Leal Pereira, Elisa da Conceição Lourenço Rosa, Fernando Manuel Alves Moreira, Luísa Alexandra de Magalhães Gonçalo Carneiro, Leonilde Maria Borralho Rijo, Maria Inês Cerqueira Vieira, Margarida Maria Apresentação Oliveira, Maria Fernanda Almendra Gomes, Celina da Conceição Santos Cardoso, Alzira Maria Afonso Parreiras, Maria de Fátima Gonçalves Passos Ferreira Alves, Rui Miguel Martins Xavier, técnicos superiores de 2ª classe do quadro de pessoal do ex-Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, nomeados definitivamente, na categoria de técnico superior de 1ª classe do mesmo quadro de pessoal, com efeitos a partir da data do despacho, nos termos da alínea a) do n.º 2 do artigo 128.º do CPA, ficando exonerados da anterior categoria a partir da mesma data. (Isentos de fiscalização prévia do TC)
+Por meu despacho de 30 de Dezembro de 2008: [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], técnicos superiores de 2ª classe do quadro de pessoal do ex-Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, nomeados definitivamente, na categoria de técnico superior de 1ª classe do mesmo quadro de pessoal, com efeitos a partir da data do despacho, nos termos da alínea a) do n.º 2 do artigo 128.º do CPA, ficando exonerados da anterior categoria a partir da mesma data. (Isentos de fiscalização prévia do TC)
 
 30 de Dezembro de 2008. - O Inspector-Geral do Trabalho, Paulo Jorge Vieira Morgado de Carvalho.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 274/2014
 
-No uso das competências previstas na alínea c) do artigo 38.º, do Decreto -Lei n.º 75/2008 de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, deliberou o conselho administrativo do Agrupamento de Escolas Garcia de Orta, em reunião de 22 de novembro de 2013, delegar, sem possibilidade de subdelegação, a autorização de despesas até cinco mil euros, fiscalização de cobrança de receitas e verificação de legalidade da gestão financeira, conforme preceituado no artigo 35.º do Código do Procedimento Administrativo, no Secretário do Conselho Administrativo, Maria Manuela Oliveira Fonseca da Silva.
+No uso das competências previstas na alínea c) do artigo 38.º, do Decreto -Lei n.º 75/2008 de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, deliberou o conselho administrativo do Agrupamento de Escolas [nome], em reunião de 22 de novembro de 2013, delegar, sem possibilidade de subdelegação, a autorização de despesas até cinco mil euros, fiscalização de cobrança de receitas e verificação de legalidade da gestão financeira, conforme preceituado no artigo 35.º do Código do Procedimento Administrativo, no Secretário do Conselho Administrativo, [nome].
 
 A presente delegação de competências aplica-se também, independentemente do seu valor, a todos os encargos constantes no Bloco C do classificador económico de despesas, aprovado pelo [Decreto-Lei n.º 26/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2002-284358) de 14 de fevereiro, em uso no Ministério da Educação e Ciência e produz efeitos a 22 de novembro de 2013, sendo ratificados todos os atos praticados, no âmbito dos poderes ora delegados.
 

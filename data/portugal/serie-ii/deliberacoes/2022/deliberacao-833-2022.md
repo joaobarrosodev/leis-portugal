@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,59 +99,13 @@ validation:
 
 # Deliberação n.º 833/2022
 
-Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. António Gabriel Gonçalves Martins do ACES Douro I - Marão e Douro Norte, por deliberação de 5 de maio de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designado, a título excecional, o profissional abaixo identificado como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, a produzir efeitos à data da deliberação, atendendo a que reúne as qualificações adequadas para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
+Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. [nome] I - Marão e Douro Norte, por deliberação de 5 de maio de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designado, a título excecional, o profissional abaixo identificado como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, a produzir efeitos à data da deliberação, atendendo a que reúne as qualificações adequadas para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/07/144000000/0014300144.pdf)
 
 Nota Curricular
 
-Pedro Miguel da Costa Araújo Sampaio, nascido a 6 de Agosto de 1984.
-
-Mestrado Integrado em Medicina, 2002/2008 (Faculdade de Medicina da Universidade do Porto).
-
-Interno de Formação Especifica em Medicina Geral e Familiar, 2011/2015 (ARS Norte, ACES Douro Sul, USF Douro Vita.
-
-Assistente de Medicina Geral e Familiar, 2016 até à presente data (ARS Norte, ACES Marão e Douro Norte, USF Fénix).
-
-Membro do Conselho Técnico da USF Fénix, 2016/2021.
-
-Vogal da Comissão da Qualidade e Segurança do ACES Marão e Douro Norte, 2018/2020.
-
-Presidente da Comissão da Qualidade e Segurança do ACES Marão e Douro Norte, 2020 até à presente data.
-
-Membro do Conselho Consultivo do ACES Marão e Douro Norte, 2020 até à presente data.
-
-Coordenador da Unidade de Saúde Familiar Fénix, 2021 até à presente data.
-
-Interlocutor da USF Fénix para as EPVA e NACJR, 2018/2020.
-
-Elemento do GOI e do GOL para o PAPVSS, ACES Marão e Douro Norte, 2021 até à presente data.
-
-Participou na criação e formação dos elementos do Call Center do ACES Marão e Douro Norte na resposta à Pandemia COVID-19.
-
-Curso "Qualificação de Auditores Internos da Qualidade ISSO 9001:2015".
-
-(SGS Academy), março 2021.
-
-Curso "Teleconsulta em tempo real, pela RSE Live | ACES Douro I - Marão e Douro Norte", novembro 2020.
-
-Curso "VI Curso de Transporte do doente crítico", (CHTMAD), janeiro 2020.
-
-Curso "Auditoria Clínica a Normas Clínicas", (DGS, OM), setembro 2019.
-
-Curso "Técnicas de Organização e Planeamento em Medicina Geral e Familiar" (CIMGFZN), novembro 2013.
-
-Curso "Melhoria Contínua da Qualidade em Cuidados de Saúde Primários" (CIMGFZN), setembro 2013.
-
-Curso "Cuidados Continuados" (CIMGFZN), julho 2013.
-
-Curso "Introdução às Metodologias de Investigação" (CIMGFZN), março 2012.
-
-Curso "Revisão Baseada na Evidencia" 2011 (CIMGFZN), julho 2011.
-
-Curso "Comunicação na Consulta em Cuidados de Saúde Primários" (CIMGFZN), junho 2011.
-
-Orientador de Formação Específica do Internato de Medicina Geral e Familiar desde 2020 até à presente data, foi responsável por estágios nos Cuidados de Saúde Primários dos Internos de Formação Especifica de Pediatria na USF Fénix, e foi orientador de internos de ano comum e alunos do curso de medicina.
+[…]
 
 13/07/2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

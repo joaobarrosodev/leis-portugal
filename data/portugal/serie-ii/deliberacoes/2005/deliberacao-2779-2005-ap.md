@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 2779/2005 - AP. - Por deliberações do conselho de administração deste Hospital de 28 de Março de 2003 e de 23 de Março e de 28 de Fevereiro de 2005, respectivamente:
 
-Carlos Jorge Figueiredo Ferreira, assessor da área de farmácia da carreira de técnico superior de saúde do quadro deste Hospital - autorizada a licença de longa duração, com efeitos a partir de 1 de Junho de 2003.
+[nome], assessor da área de farmácia da carreira de técnico superior de saúde do quadro deste Hospital - autorizada a licença de longa duração, com efeitos a partir de 1 de Junho de 2003.
 
-Ana Pontes Silva, técnica de 2.ª classe de cardiopneumologia do quadro deste Hospital - autorizada a licença de longa duração, com efeitos a partir de 1 de Abril de 2005.
+[nome], técnica de 2.ª classe de cardiopneumologia do quadro deste Hospital - autorizada a licença de longa duração, com efeitos a partir de 1 de Abril de 2005.
 
 29 de Abril de 2005. - O Administrador Executivo, Carlos Oliveira.

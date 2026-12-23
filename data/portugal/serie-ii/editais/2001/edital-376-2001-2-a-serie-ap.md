@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 376/2001 (2.ª série) - AP. - Joaquim António Mourão Viegas, vice-presidente da Câmara Municipal de Vila Viçosa:
 
-Torna público que, no uso da competência referida na alínea e) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, a Assembleia Municipal, na sua sessão ordinária de 29 de Junho de 2001, sob proposta da Câmara Municipal de Vila Viçosa aprovada em reunião de Câmara de 23 de Maio de 2001, sancionou a seguinte alteração ao Regulamento de Trânsito em Vila Viçosa: Instaurar trânsito com vias de sentido único, nas Ruas de D. Carlos e D. Catarina de Bragança, na HABIFLOR - Cooperativa de Habitação Económica Florbela Espanca C. R. L., permitindo, deste modo, o estacionamento em ambos os lados da via.
+Torna público que, no uso da competência referida na alínea e) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, a Assembleia Municipal, na sua sessão ordinária de 29 de Junho de 2001, sob proposta da Câmara Municipal de Vila Viçosa aprovada em reunião de Câmara de 23 de Maio de 2001, sancionou a seguinte alteração ao Regulamento de Trânsito em Vila Viçosa: Instaurar trânsito com vias de sentido único, nas Ruas de [nome], na HABIFLOR - Cooperativa de Habitação Económica Florbela Espanca C. R. L., permitindo, deste modo, o estacionamento em ambos os lados da via.
 
 A presente alteração entrará em vigor no dia seguinte ao da sua publicação no Diário da República.
 

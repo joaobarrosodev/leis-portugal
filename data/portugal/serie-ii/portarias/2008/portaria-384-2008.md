@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Quadro de Oficiais TMMA
 
 ALF GRAD TEN, os:
 
-TEN TMMA 130481-L, Paulo Jorge Faria Barros - AFA
+TEN TMMA [número], [nome] - AFA
 
-TEN TMMA 128141-A, Jorge Filipe Nunes Rafael - BA5
+TEN TMMA [número], [nome] - BA5
 
-TEN TMMA 131358-E, João Carlos dos Santos Guerreiro - BA11
+TEN TMMA [número], [nome] - BA11
 
-TEN TMMA 130484-E, João Paulo da Silva Pinto - BA11
+TEN TMMA [número], [nome] - BA11
 
-TEN TOMET 125946-G, Simão Andrade Quartel - BA1
+TEN TOMET [número], [nome] - BA1
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT07.
 

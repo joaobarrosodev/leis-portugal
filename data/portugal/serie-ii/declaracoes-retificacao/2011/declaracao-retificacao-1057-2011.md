@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3394276:por
 title: Declaração de Rectificação n.º 1057/2011
 short_title: null
-summary: Rectificação de assistente graduado sénior para assistente hospitalar - Dr. Orlando
+summary: Rectificação de assistente graduado sénior para assistente hospitalar - Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1057/2011
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 429/2011, publicada no Diário da República, 2.ª serie, n.º 29, de 10 de Fevereiro de 2011, rectifica-se que onde se lê «Assistente Graduado Sénior de Pneumologia, Dr. Orlando Ribeiro Santos» deve ler-se «assistente hospitalar de pneumologia Dr. Orlando Ribeiro Santos».
+Por ter saído com inexactidão a deliberação (extracto) n.º 429/2011, publicada no Diário da República, 2.ª serie, n.º 29, de 10 de Fevereiro de 2011, rectifica-se que onde se lê «Assistente Graduado Sénior de Pneumologia, Dr. [nome]» deve ler-se «assistente hospitalar de pneumologia Dr. [nome]».
 
 17 de Junho de 2011. - O Vogal do Conselho de Administração, António Silva Torres.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Delegação de poderes no âmbito do Sistema de Indemnização aos Investidores 
 
 Delegação de poderes
 
-Considerando que, nos termos do artigo 16.º do [Decreto-Lei n.º 222/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), de 22 de junho, a Comissão do Mercado de Valores Mobiliários (CMVM) assegura os serviços técnicos e administrativos indispensáveis ao bom funcionamento do Sistema de Indemnização aos Investidores (Sistema), em reunião de 07 de abril de 2022 e nos termos da alínea y) do artigo 12.º e do n.º 2 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, o Conselho de Administração da CMVM deliberou delegar no Dr. Manuel Luz, Diretor do Departamento Financeiro, Patrimonial e Administrativo da CMVM, todos os poderes necessários para a prática de atos tendo em vista a perceção das contribuições devidas ao Sistema, previstas nos artigos 4.º e 9.º do [Regulamento da CMVM n.º 2/2000](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2000-2165825), nomeadamente:
+Considerando que, nos termos do artigo 16.º do [Decreto-Lei n.º 222/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), de 22 de junho, a Comissão do Mercado de Valores Mobiliários (CMVM) assegura os serviços técnicos e administrativos indispensáveis ao bom funcionamento do Sistema de Indemnização aos Investidores (Sistema), em reunião de 07 de abril de 2022 e nos termos da alínea y) do artigo 12.º e do n.º 2 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, o Conselho de Administração da CMVM deliberou delegar no Dr. [nome], Diretor do Departamento Financeiro, Patrimonial e Administrativo da CMVM, todos os poderes necessários para a prática de atos tendo em vista a perceção das contribuições devidas ao Sistema, previstas nos artigos 4.º e 9.º do [Regulamento da CMVM n.º [número]](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2000-2165825), nomeadamente:
 
 a) Instruir os processos;
 

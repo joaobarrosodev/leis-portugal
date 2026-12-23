@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3253-1917-497227
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3253-1917-497227
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/12100/05490550.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:39:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 13e78ca0808290aa0284beb54290bfe483e6ed8891e7e84e937621d05e34fd11
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:39:44Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3253
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12100/05490550.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12100/05490550.pdf)
+
+Tendo resultado do actual estado de guerra a impossibilidade de preencher as vacaturas de praças existentes na guarda nacional republicana, com candidatos nas condições do artigo 17.º da lei de 1 de Julho de 19183, o que tem ocasionado manifesto prejuizo dos serviços cometidos à dita corporação, e principalmente dos de segurança e ordem pública: hei por bem, no uso das faculdades concedidas ao (Govêrno pelas: leis n.ºº 373, de 2 de Setembro de 1915, e 491, de 12 de Março de 1916, e com o voto do Conselho de Ministros, decretar o seguinte: ..
+
+Artigo 1.º Emquanto durar o estado de guerra, as vacaturas de praças na guarda nacional republicana, não havendo concorrentes nas condições do artigo 17.º da lei de 1 de Julho de 1913, serão preenchidas por homens que, tendo idade não superior & 35 anos e altura não inferior a 17,56, para a arma de infantaria, satisfaçam aos demais requisitos exigidos por aquela lei.
+
+Art. 2.º Ficam revogadas as disposições em contrá-TÃO.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 25 de Julho de 1917. — BeRxARDINO MacHaDO — Artur PR. de Almeida Iibeiro. — Doce —

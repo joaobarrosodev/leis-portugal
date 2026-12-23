@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -316,7 +318,7 @@ a) A deliberação da comissão científica do senado de 14 de Abril de 1997, pu
 
 b) A deliberação n.º 25/99, da comissão científica do senado, de 11 de Outubro, publicada no Diário da República, 2.ª série, n.º 302, de 30 de Dezembro de 1999, como deliberação n.º 948/99, que introduziu alterações à deliberação referida anteriormente.
 
-20 de Agosto de 2003. - Pelo Vice-Reitor, o Vice-Reitor, J. Sousa Lopes.
+20 de Agosto de 2003. - Pelo Vice-Reitor, o Vice-Reitor, [nome].
 
 Programa de mestrado em Matemática para o Ensino
 

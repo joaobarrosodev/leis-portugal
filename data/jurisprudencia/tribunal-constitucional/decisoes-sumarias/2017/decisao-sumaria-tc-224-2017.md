@@ -120,7 +120,7 @@ Pela 4.ª Secção do Supremo Tribunal de Justiça veio a ser proferido Acórdã
 
 É o seguinte o teor do requerimento de recurso da Autora, ora Recorrente:
 
-“A., casado, maior, portador do Bilhete de Identidade nº 4914927, com NIF 112548660, residente no Beco do Fogo, nº 68, 2205 - 319 Pego, beneficiário de Apoio Judiciário na modalidade de dispensa do pagamento de taxa de justiça e demais encargos com o processo, vem, interpor,
+“A., casado, maior, portador do Bilhete de Identidade nº [número], com NIF [número], residente no [morada], beneficiário de Apoio Judiciário na modalidade de dispensa do pagamento de taxa de justiça e demais encargos com o processo, vem, interpor,
 
 RECURSO,
 

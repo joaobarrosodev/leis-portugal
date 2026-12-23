@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 847/2026/2
 
-Em cumprimento do disposto no n.º 2 do artigo 174.º do Código do Procedimento Administrativo, e uma vez que o [Aviso n.º 21828/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/21828-2026-1166173622), deste Município, publicado no Diário da República, 2.ª série n.º 171, de 3 de setembro de 2026, saiu com incorreção, assim retifica-se que, onde se lê, relativamente a Ana Cristina Fernandes Ferreira: Chefe da Divisão de Compras e Património (DCP), na experiência profissional:
+Em cumprimento do disposto no n.º 2 do artigo 174.º do Código do Procedimento Administrativo, e uma vez que o [Aviso n.º 21828/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/21828-2026-1166173622), deste Município, publicado no Diário da República, 2.ª série n.º 171, de 3 de setembro de 2026, saiu com incorreção, assim retifica-se que, onde se lê, relativamente a [nome]: Chefe da Divisão de Compras e Património (DCP), na experiência profissional:
 
 «Janeiro/2023 a dezembro 2025 Chefe de Divisão de Janeiro/2026 a julho/2026 Chefe de Divisão de Ambiente, Energia e Obras, em regime de substituição; Janeiro/2023 a dezembro 2025 Chefe de Divisão de Ambiente, Energia e Obras;»
 

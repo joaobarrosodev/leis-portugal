@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ f) Indivíduos desempregados à procura de novo emprego - 158;
 
 g) Indivíduos residentes sem actividade económica - 2161;
 
-h) Equipamentos de ensino - Infantário Vieira Gomes, escola básica do 1.º ciclo, biblioteca, ATL;
+h) Equipamentos de ensino - [nome], escola básica do 1.º ciclo, biblioteca, ATL;
 
 i) Serviços - consultório médico, farmácia, posto de abastecimento e banco;
 
@@ -214,7 +216,7 @@ M334 - Capela do Senhor do Bom Sucesso - arquitectónico/monumento;
 
 C335 - Casas Oitocentistas - arquitectónico/conjunto;
 
-S336 A - Villae e Fontanário das Parretas - arquitectónico/arqueológico/sítio;
+S336 A - [nome] - arquitectónico/arqueológico/sítio;
 
 m) Locais de interesse sócio-cultural e turístico - sede da junta; património cultural;
 
@@ -224,11 +226,11 @@ Agrupamento de Escuteiros CNE n.º 458;
 
 AEP - Associação Escuteiros de Portugal - agrupamento n.º 53;
 
-Congregação das Servas Franciscanas Nossa Senhora das Graças;
+Congregação das [nome] Senhora das Graças;
 
-Conjunto Típico Arco Íris;
+Conjunto Típico [nome];
 
-Fundação Vieira Gomes;
+Fundação [nome];
 
 Grupo coral;
 

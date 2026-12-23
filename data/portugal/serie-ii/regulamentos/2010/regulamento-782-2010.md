@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ O presente Regulamento estabelece o regime e os princípios de atribuição de b
 
 ###### Artigo 3.º — Denominação
 
-A bolsa de Estudo a atribuir pela Junta de Freguesia de Lagoa denominar-se-á de "Bolsa de Estudo Hélder Romão":
+A bolsa de Estudo a atribuir pela Junta de Freguesia de Lagoa denominar-se-á de "Bolsa de Estudo [nome]":
 
 ###### Artigo 4.º — Bolsas de Estudo
 

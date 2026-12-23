@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:853818565:por
 title: Portaria n.º 357/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 1.ª classe, ao Coronel de Cavalaria 15750485, José Manuel Carreiro
-  Crespo
+summary: Louva e concede a Medalha da Defesa Nacional, 1.ª classe, ao Coronel de Cavalaria [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,17 +88,17 @@ validation:
 
 # Portaria n.º 357/2024
 
-Louvo, por proposta do Diretor-Geral de Política de Defesa Nacional, o Coronel de Cavalaria 15750485, José Manuel Carreiro Crespo, pela forma altamente competente e empenhada como desempenhou as funções de assessor na Direção de Serviços de Relações Internacionais (DRI) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos dois anos.
+Louvo, por proposta do Diretor-Geral de Política de Defesa Nacional, o Coronel de Cavalaria [número], [nome], pela forma altamente competente e empenhada como desempenhou as funções de assessor na Direção de Serviços de Relações Internacionais (DRI) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos dois anos.
 
-Enquanto responsável pela evolução do ambiente securitário nos países da região do Sahel e da África Ocidental, o Coronel José Crespo revelou, no âmbito técnico-profissional, elevada competência e profundo conhecimento das regiões em apreço, das diversas atividades conduzidas bilateralmente por Portugal, ou por atores terceiros, bem como das ações empreendidas sob a égide da União Europeia ou da Organização das Nações Unidas, no contexto das diversas missões e operações presentes naqueles territórios.
+Enquanto responsável pela evolução do ambiente securitário nos países da região do Sahel e da África Ocidental, o Coronel [nome] revelou, no âmbito técnico-profissional, elevada competência e profundo conhecimento das regiões em apreço, das diversas atividades conduzidas bilateralmente por Portugal, ou por atores terceiros, bem como das ações empreendidas sob a égide da União Europeia ou da Organização das Nações Unidas, no contexto das diversas missões e operações presentes naqueles territórios.
 
 A forma rigorosa como preparou os vários encontros bilaterais ou multilaterais, os contributos por si elaborados em apoio às diferentes reuniões e pareceres atinentes à definição ou recalibração da política de Defesa Nacional refletem bem o seu profundo conhecimento daquelas realidades e as suas qualidades técnicas e humanas.
 
 Também digno de reconhecimento é o seu elevado espírito de sacrifício e compromisso para com o serviço, mesmo com prejuízo para a sua vida pessoal e familiar. Oficial metódico e organizado, evidenciou, também, um excelente espírito de equipa e sã camaradagem, granjeando assim a consideração, o respeito e a amizade de todos os que com ele privaram.
 
-Pelas suas relevantes qualidades pessoais, constante afirmação de elevados dotes de caráter e extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o Coronel de Cavalaria José Manuel Carreiro Crespo desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de dever, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas suas relevantes qualidades pessoais, constante afirmação de elevados dotes de caráter e extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o Coronel de [nome] desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de dever, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 1.ª classe, ao Coronel de Cavalaria 15750485, José Manuel Carreiro Crespo.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 1.ª classe, ao Coronel de Cavalaria [número], [nome].
 
 1 de fevereiro de 2024. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

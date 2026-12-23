@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2624299:por
 title: Portaria n.º 387/2012
 short_title: null
-summary: Promoção ao posto de TEN do ALF TPAA 133528-G Nuno Rodrigo Sebastião da Cruz
+summary: Promoção ao posto de TEN do ALF TPAA [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em regime de contra
 
 Tenente:
 
-ALF TPAA 133528-G Nuno Rodrigo Sebastião da Cruz AFA
+ALF TPAA [número] [nome]
 
 Conta a antiguidade desde 30 de janeiro de 2012.
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-30 de julho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, interino, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+30 de julho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, interino, [nome], MGEN/PILAV.
 
 206317971

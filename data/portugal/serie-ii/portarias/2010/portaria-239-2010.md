@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais TOCART
 
 ALF GRAD TEN, os:
 
-TEN TOCART 131012 H César Manuel Batista Simões BA 11
+TEN TOCART [número] H [nome] 11
 
-TEN TOCART 130010 F Nuno Miguel Santos da Silva BA 4
+TEN TOCART [número] F [nome] 4
 
-TEN TOCART 128828 J Sandra Raquel Rodrigues Correia AFA
+TEN TOCART [número] J [nome]
 
-TEN TOPS 130508 F Edgar Luís Resende de Oliveira Lopes CFMTFA
+TEN TOPS [número] F [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2009.
 

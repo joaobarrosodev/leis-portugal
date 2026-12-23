@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 296/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 14 de Janeiro de 2000:
 
-Dr. José Lourenço Botas, assistente graduado de psiquiatria - nomeado no cargo de director de serviço de psiquiatria, com efeitos a 1 de Dezembro de 2000, em substituição do Dr. António Manuel Gomes.
+Dr. [nome], assistente graduado de psiquiatria - nomeado no cargo de director de serviço de psiquiatria, com efeitos a 1 de Dezembro de 2000, em substituição do Dr. [nome].
 
 19 de Janeiro de 2000. - O Director, José Guilherme Abrantes do Carmo.

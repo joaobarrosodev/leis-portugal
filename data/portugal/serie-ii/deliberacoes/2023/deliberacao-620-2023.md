@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:214618641:por
 title: Deliberação n.º 620/2023
 short_title: null
-summary: Designação da licenciada Maria de Lurdes Fernandes Bernardo, em comissão de serviço pelo período de três anos, renovável,
-  no cargo de chefe do Departamento de Habilitação de Condutores da Direção de Serviços de Formação e Certificação
+summary: Designação da licenciada [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de chefe do
+  Departamento de Habilitação de Condutores da Direção de Serviços de Formação e Certificação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Pelo [Aviso n.º 16922/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16922-2022-200433705), de 30 de agosto, publicado na 2.ª série do Diário da República e divulgado na Bolsa de Emprego Público com o código de oferta OE202208/0888, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - para provimento do cargo de Chefe do Departamento de Habilitação de Condutores, da Direção de Serviços de Formação e Certificação do Instituto da Mobilidade e dos Transportes, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa a licenciada Maria de Lurdes Fernandes Bernardo, em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe do Departamento de Habilitação de Condutores da Direção de Serviços de Formação e Certificação do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa a licenciada [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe do Departamento de Habilitação de Condutores da Direção de Serviços de Formação e Certificação do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
 
 Detém os requisitos legais para o exercício de cargos dirigentes; a designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo resumo curricular, anexo à presente deliberação, podendo exercer a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
@@ -107,46 +109,6 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 Nota curricular
 
-I - Dados pessoais:
-
-Nome: Maria de Lurdes Fernandes Bernardo
-
-Data de nascimento: 20.02.1967
-
-II - Formação académica e Profissional:
-
-Curso FORGEP - Programa de Formação em Gestão Pública (2014)
-
-Licenciatura em Direito (1987-1992)
-
-Formação Profissional:
-
-Regulamento Geral Sobre Proteção de Dados - Privacidade e Proteção de Dados/Violação de Dados Pessoais (2020)
-
-Ética, Integridade e Prevenção da Corrupção na Gestão Pública (2019)
-
-Formação profissional de Inglês de Negócios (2016)
-
-Regime Disciplinar dos Trabalhadores que exercem funções Públicas (2016)
-
-O NOVO SIADAP - Avaliação e Gestão do Desempenho (2008)
-
-SIADAP (2008)
-
-Gestão de Conflitos (2007)
-
-Seminário de Alta Direção (2005)
-
-III - Experiência Profissional
-
-Desde 2015 - Chefe de Departamento da Habilitação de Condutores do Instituto da Mobilidade e dos Transportes, I. P.
-
-De 2008 a 2015 - Coordenadora do Núcleo de Condutores da Direção Regional de Mobilidade e dos Transportes de Lisboa e Vale do Tejo, do Instituto da Mobilidade e dos Transportes, I. P.
-
-De 2003 a 2008 - Técnica Superior, Jurista, da Direção de Serviços de Veículos da Direção-Geral de Viação
-
-De 1996 a 2003 - Técnica Superior, Jurista, da Direção de Serviços de Condutores da Direção-Geral de Viação
-
-De 1993 a 1995 - Advogada
+[…]
 
 316497485

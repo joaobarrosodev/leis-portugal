@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,27 +86,27 @@ validation:
 
 Deliberação n.º 1728/2002 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 18 de Julho de 2002:
 
-Ana Isabel Gonçalves Mano Silva Paixão - nomeada assistente graduada de anestesiologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 28 de Junho de 2002.
+[nome] - nomeada assistente graduada de anestesiologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 28 de Junho de 2002.
 
-Maria Fátima Santos Lima - nomeada assistente graduada de anestesiologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 28 de Junho de 2002.
+[nome] - nomeada assistente graduada de anestesiologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 28 de Junho de 2002.
 
-Maria Manuela Monteiro Vieira - nomeada assistente graduada de anestesiologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 28 de Junho de 2002.
+[nome] - nomeada assistente graduada de anestesiologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 28 de Junho de 2002.
 
-António José Machado Faria Almeida Praça - nomeado assistente graduado de otorrinolaringologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 25 de Junho de 2002.
+[nome] - nomeado assistente graduado de otorrinolaringologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 25 de Junho de 2002.
 
-Manuel Conceição Sousa - nomeado assistente graduado de otorrinolaringologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 25 de Junho de 2002.
+[nome] - nomeado assistente graduado de otorrinolaringologia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 25 de Junho de 2002.
 
-Maria Adélia Resende Rodrigues - nomeada assistente graduada de gastrenterologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 25 de Junho de 2002.
+[nome] - nomeada assistente graduada de gastrenterologia, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 25 de Junho de 2002.
 
-Luís Carlos Noronha Rosário Alberto - nomeado assistente graduado de gastrenterologia, em regime de tempo completo, 1.º escalão, índice 145, com efeitos a 25 de Junho de 2002.
+[nome] - nomeado assistente graduado de gastrenterologia, em regime de tempo completo, 1.º escalão, índice 145, com efeitos a 25 de Junho de 2002.
 
-Maria Céu Alves Frutuoso Rosinha - nomeada assistente graduada de cirurgia pediátrica, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 12 de Junho de 2002.
+[nome] - nomeada assistente graduada de cirurgia pediátrica, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 12 de Junho de 2002.
 
-Agostinho José Sousa Lira - nomeado assistente graduado de patologia clínica, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 12 de Junho de 2002.
+[nome] - nomeado assistente graduado de patologia clínica, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 12 de Junho de 2002.
 
-Paulo Alexandre Correia Lopes - nomeado assistente graduado de patologia clínica, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 12 de Junho de 2002.
+[nome] - nomeado assistente graduado de patologia clínica, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 12 de Junho de 2002.
 
-Rosalina Maria Martins Sousa Fernandes Soares - nomeada assistente graduada de patologia clínica, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 12 de Junho de 2002.
+[nome] - nomeada assistente graduada de patologia clínica, em regime de trabalho de dedicação exclusiva, com horário de quarenta e duas horas semanais, 1.º escalão, índice 145, com efeitos a 12 de Junho de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas)
 

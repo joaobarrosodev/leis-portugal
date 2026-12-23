@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38956
 title: Autorização da CNPD n.º 12169/2011
 short_title: null
-summary: João Tiago dos Santos Pereira — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João Tiago dos Santos Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 10728/2011
 AUTORIZAÇÃO N.º 18/69 12011
 I. Do Pedido
-João Tiago dos Santos Pereira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da telemonitorização e tele-suporte em doentes com síndrome da apneia obstrutiva do sono sob CPAP.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da telemonitorização e tele-suporte em doentes com síndrome da apneia obstrutiva do sono sob CPAP.
 Serão incluídos no estudo 90 indivíduos diagnosticados com a patologia, referenciados para a
 Consulta do Sono do Hospital São Bernardo E.P.E., sendo a amostra dividida em três grupos:
 grupo de tratamento usual, grupo de tratamento com telemonitorização e grupo com telemonitorização e telecuidados.
@@ -109,7 +109,7 @@ II.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: João Tiago dos Santos Pereira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação da telemonitorização e tele-suporte em doentes com síndrome da apneia obstrutiva do sono sob CPAP.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade, sexo, peso e altura), n.° de horas de utilização, fuga, IAH residual e pressão efectiva a 95%.
 Entidades a quem podem ser comunicados: Não há.

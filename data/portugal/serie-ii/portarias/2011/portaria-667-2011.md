@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1436448:por
 title: Portaria n.º 667/2011
 short_title: null
-summary: Promove o capitão TOCC (079236-F) António Romeu Dias a major
+summary: Promove o capitão TOCC ([número]) [nome] a major
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de oficiais TOCC
 
 Major:
 
-CAP - TOCC - ADCN - 079236-F - António Romeu Dias - EMGFA.
+CAP - TOCC - ADCN - [número] - [nome] - EMGFA.
 
-Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TOCC 057394-K, António José Mendes Nunes, verificada em 10DEZ2009.
+Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TOCC [número], [nome], verificada em 10DEZ2009.
 
 Conta a antiguidade e os efeitos administrativos desde 10DEZ2009.
 
-Fica colocado na respectiva lista de antiguidades à esquerda do MAJ TOCC 064899-L, Fernando Jorge da Silva Fatia.
+Fica colocado na respectiva lista de antiguidades à esquerda do MAJ TOCC [número], [nome].
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-15 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+15 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204965839

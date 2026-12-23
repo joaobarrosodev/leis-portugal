@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Portaria n.º 1339/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exérc
 
 Abate aos quadros permanentes:
 
-1SAR SGE (NIM 18166479) Jorge Manuel Morais Araújo do QG/RMN - abate ao efectivo do Exército, nos termos da alínea e) do n.º 1 do artigo 171.º do EMFAR, por motivos particulares, devendo ser considerado nesta situação desde 7 de Julho de 2002.
+1SAR SGE (NIM [número]) [nome]/RMN - abate ao efectivo do Exército, nos termos da alínea e) do n.º 1 do artigo 171.º do EMFAR, por motivos particulares, devendo ser considerado nesta situação desde 7 de Julho de 2002.
 
 7 de Agosto de 2002. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Para os devidos efeitos e por ter saído com inexactidão se rectifica o [Despac
 
 Assim, onde se lê:
 
-«[...] Maria Alice Lopes Alves Gomes, ficando posicionada no escalão 4 índice 274, Maria Isabel Carvalho dos Santos e Carla Vanessa Peleira Fernandes Rebelo, ficando posicionadas no escalão 1 índice 238 [...]»
+«[...] [nome], ficando posicionada no escalão 4 índice 274, [nome], ficando posicionadas no escalão 1 índice 238 [...]»
 
 Deve ler-se:
 
-«[...]Maria Alice Lopes Alves Gomes e Maria Isabel Carvalho dos Santos, ficando posicionadas no escalão 5 índice 295 e Carla Vanessa Peleira Fernandes Rebelo, ficando posicionada no escalão 1 índice 238 [...]»
+«[...][nome], ficando posicionadas no escalão 5 índice 295 e [nome], ficando posicionada no escalão 1 índice 238 [...]»
 
 23 de Janeiro de 2009. - A Directora Regional, Elisabete Velez.

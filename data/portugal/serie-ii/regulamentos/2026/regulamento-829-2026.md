@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1143461304:por
 title: Regulamento n.º 829/2026
 short_title: null
-summary: Procede à publicação do Regulamento Municipal do Selo de Residente no Sítio da Nazaré.
+summary: Procede à publicação do Regulamento Municipal do Selo de Residente no [morada]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Regulamento n.º 829/2026
 
-Torna-se público que a Assembleia Municipal da Nazaré deliberou, na sua sessão de 26 de junho de 2026, conforme proposta da Câmara Municipal, aprovada em reunião do dia 16 de junho de 2026, aprovar o Regulamento Municipal do Selo de Residente no Sítio da Nazaré, que, em cumprimento do estatuído no artigo 139.º do Novo Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na redação vigente, agora se publica.
+Torna-se público que a Assembleia Municipal da Nazaré deliberou, na sua sessão de 26 de junho de 2026, conforme proposta da Câmara Municipal, aprovada em reunião do dia 16 de junho de 2026, aprovar o Regulamento Municipal do Selo de Residente no [morada], que, em cumprimento do estatuído no artigo 139.º do Novo Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na redação vigente, agora se publica.
 
 O projeto de Regulamento foi objeto de período de consulta pública, que teve início no dia 29 de abril de 2026 e terminou no dia 11 de junho de 2026.
 
@@ -111,7 +113,7 @@ Torna-se, ainda, público que o presente Regulamento entra em vigor no primeiro 
 
 29 de junho de 2026. - O Presidente da Câmara Municipal da Nazaré, Serafim António Louraço da Silva.
 
-Regulamento Municipal do Selo de Residente no Sítio da Nazaré
+Regulamento Municipal do Selo de Residente no [morada]
 
 Nota Justificativa
 
@@ -127,17 +129,17 @@ Pretende-se, deste modo, assegurar uma gestão equilibrada do espaço público, 
 
 O Regulamento prevê ainda a definição de critérios claros para a atribuição dos distintivos, os procedimentos para a sua emissão e controlo, bem como os mecanismos de fiscalização aplicáveis, promovendo maior transparência, previsibilidade e eficácia na gestão da mobilidade nesta área.
 
-Assim, e ao abrigo do disposto no n.º 7 do artigo 112.º e no artigo 241.º da Constituição da República Portuguesa, bem como dos artigos 25.º, n.º 1, alínea g), e 33.º, n.º 1, alíneas k) e ee), do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e ainda do artigo 98.º e seguintes do Código do Procedimento Administrativo, é elaborado o presente Projeto de Regulamento Municipal do Selo de Residente do Sítio da Nazaré.
+Assim, e ao abrigo do disposto no n.º 7 do artigo 112.º e no artigo 241.º da Constituição da República Portuguesa, bem como dos artigos 25.º, n.º 1, alínea g), e 33.º, n.º 1, alíneas k) e ee), do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e ainda do artigo 98.º e seguintes do Código do Procedimento Administrativo, é elaborado o presente Projeto de Regulamento Municipal do Selo de Residente do Sítio [nome].
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Norma Habilitante
 
-No uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República portuguesa, e ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º, nas alíneas k) e ee) do n.º 1 do artigo 33.º, ambos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, nas suas redações atuais, é estabelecido o Regulamento Específico do Selo de Residente do Sítio da Nazaré.
+No uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República portuguesa, e ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º, nas alíneas k) e ee) do n.º 1 do artigo 33.º, ambos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, nas suas redações atuais, é estabelecido o Regulamento Específico do Selo de Residente do Sítio [nome].
 
 ###### Artigo 2.º — Objeto e âmbito de aplicação
 
-1 - O presente Regulamento estabelece as regras aplicáveis à atribuição e utilização do Selo de Residente do Sítio da Nazaré, bem como as condições de acesso e circulação automóvel naquela área em períodos de maior afluência.
+1 - O presente Regulamento estabelece as regras aplicáveis à atribuição e utilização do Selo de Residente do Sítio [nome], bem como as condições de acesso e circulação automóvel naquela área em períodos de maior afluência.
 
 2 - O Regulamento tem como objetivos:
 
@@ -165,7 +167,7 @@ d) Utilizadores: Pais/Encarregados de educação (EE) que vão buscar as crianç
 
 e) Cargas e descargas: Local especialmente destinado à paragem e estacionamento de veículos automóveis para a realização de operações de carga e descarga pelo tempo indispensável para o efeito.
 
-###### Artigo 4.º — Selo de Residente Sítio da Nazaré
+###### Artigo 4.º — Selo de Residente [morada]
 
 Os residentes, identificados no artigo 3.º do presente Regulamento, poderão requerer um distintivo especial designado por “Selo de Residente”.
 
@@ -181,7 +183,7 @@ Os residentes, identificados no artigo 3.º do presente Regulamento, poderão re
 
 6 - A emissão do selo de residente é gratuita, podendo a sua substituição por extravio ou dano estar sujeita ao pagamento da taxa prevista no Regulamento de Taxas Municipais.
 
-###### Artigo 5.º — Características do Selo de Residente Sítio da Nazaré
+###### Artigo 5.º — Características do Selo de Residente [morada]
 
 1 - O Selo de Residente pode ser físico ou virtual e não necessita de afixação no vidro do veículo automóvel ou outro meio de transporte.
 
@@ -245,7 +247,7 @@ b) Contrato de arrendamento, acrescido do último recibo de renda.
 
 a) Por correio eletrónico, para o endereço geral@cm-nazare.pt;
 
-b) Por via postal, para o endereço Avenida Vieira Guimarães, n.º 54, 2450-112 Nazaré;
+b) Por via postal, para o endereço Avenida [morada], [morada] Nazaré;
 
 c) Presencialmente, no Balcão Único de Atendimento ao público.
 
@@ -321,7 +323,7 @@ d) Não cumprimento das normas estabelecidas no presente Regulamento.
 
 ###### Artigo 17.º — Fiscalização
 
-1 - A fiscalização do cumprimento das disposições constantes do presente Regulamento é da competência das autoridades policiais, da Câmara Municipal e da empresa municipal Nazaré Qualifica, E. M. Unipessoal, L.da, no exercício das competências, poderes e prerrogativas de autoridade que lhe foram delegadas para o efeito pela Câmara Municipal, com as limitações decorrentes dos respetivos estatutos e será exercida através do pessoal da fiscalização designado para o efeito e que, como tal, seja considerado equiparado a autoridade ou seu agente, após credenciação pela Autoridade Nacional de Segurança Rodoviária.
+1 - A fiscalização do cumprimento das disposições constantes do presente Regulamento é da competência das autoridades policiais, da Câmara Municipal e da empresa municipal [nome], E. M. Unipessoal, L.da, no exercício das competências, poderes e prerrogativas de autoridade que lhe foram delegadas para o efeito pela Câmara Municipal, com as limitações decorrentes dos respetivos estatutos e será exercida através do pessoal da fiscalização designado para o efeito e que, como tal, seja considerado equiparado a autoridade ou seu agente, após credenciação pela Autoridade Nacional de Segurança Rodoviária.
 
 2 - O pessoal de fiscalização deterá as competências e prerrogativas de autoridade pública destinadas à fiscalização, nos termos da lei e normas regulamentares aplicáveis, do cumprimento de todas as disposições legais e do presente Regulamento, dispondo dos mais amplos poderes administrativos e de autoridade cuja delegação seja em direito, permitida.
 

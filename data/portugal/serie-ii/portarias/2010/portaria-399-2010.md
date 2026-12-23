@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ O Convento de São Cristóvão de Lafões, um dos primeiros cenóbios dos «mong
 
 Situado nas imediações da povoação de Santa Cruz de Trapa, implantado no flanco de uma elevação, serpenteada pelo rio Varoso, mantém-se ainda hoje, como outrora, no isolamento que convinha à vida solitária dos monges desta ordem religiosa.
 
-De antiquíssima fundação, primeiro como eremitério, por D. João Peculiar (bispo do Porto entre 1136 e 1138 e arcebispo de Braga entre 1138 e 1175), depois como abadia beneditina, passou à Ordem de Cister entre 1161 e 1163.
+De antiquíssima fundação, primeiro como eremitério, por [nome] (bispo do Porto entre 1136 e 1138 e arcebispo de Braga entre 1138 e 1175), depois como abadia beneditina, passou à Ordem de Cister entre 1161 e 1163.
 
 A igreja, de planta centrada e fachada maneirista, foi reconstruída pela terceira vez em 1704, após o segundo incêndio que quase destruiu todo o conjunto monástico. Este, orientado para sul, em redor do claustro, é também uma reconstrução do início do século xviii. A sua arquitectura é representativa não apenas de um prolongamento do «estilo chão», de derivação monástica, mas de um estilo chão aplicado às normativas cistercienses.
 

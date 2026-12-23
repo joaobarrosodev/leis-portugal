@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Deliberação n.º 928/2005
 
-Deliberação n.º 928/2005. - A empresa BIALFAR - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Brisovent Inalador, 25 mg/dose, suspensão pressurizada para inalação, consubstanciada na autorização com os registos n.os 2271583 e 2271682, concedida em 24 de Abril de 1995, e para a qual solicitou a revogação da respectiva AIM, em virtude da desistência da comercialização do medicamento.
+Deliberação n.º 928/2005. - A empresa BIALFAR - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], 25 mg/dose, suspensão pressurizada para inalação, consubstanciada na autorização com os registos n.os [número] e [número]2, concedida em 24 de Abril de 1995, e para a qual solicitou a revogação da respectiva AIM, em virtude da desistência da comercialização do medicamento.
 
-Assim, nos termos das disposições conjugadas do artigo 15.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Brisovent Inalador, 25 mg/dose, suspensão pressurizada para inalação, e, em consequência, anular os respectivos registos no INFARMED, devendo os serviços competentes actuar em conformidade com a presente deliberação, praticando todos os actos conducentes à sua plena concretização.
+Assim, nos termos das disposições conjugadas do artigo 15.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], 25 mg/dose, suspensão pressurizada para inalação, e, em consequência, anular os respectivos registos no INFARMED, devendo os serviços competentes actuar em conformidade com a presente deliberação, praticando todos os actos conducentes à sua plena concretização.
 
 9 de Junho de 2005. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:907742707:por
 title: Deliberação n.º 230/2025
 short_title: null
-summary: Nomeação da licenciada Paula Alexandra Costa Serrano em regime de substituição como diretora de serviços do Centro
-  de Competências Jurídicas das Migrações.
+summary: Nomeação da licenciada [nome] em regime de substituição como diretora de serviços do Centro de Competências Jurídicas
+  das Migrações.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 13 de janeiro 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à cessação da comissão de serviço da licenciada Paula Alexandra Costa Serrano, enquanto Diretora de Serviços de Sistemas de Gestão da Qualidade (QLD) do Departamento de Procedimentos Administrativos e Qualidade (DPAQ);
+1 - Proceder à cessação da comissão de serviço da licenciada [nome], enquanto Diretora de Serviços de Sistemas de Gestão da Qualidade (QLD) do Departamento de Procedimentos Administrativos e Qualidade (DPAQ);
 
-2 - Proceder à nomeação da licenciada Paula Alexandra Costa Serrano, em regime de substituição, como Diretora de Serviços do Centro de Competências Jurídicas das Migrações (CIM), do Departamento de Procedimentos Administrativos e Qualidade, da AIMA, I. P.
+2 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços do Centro de Competências Jurídicas das Migrações (CIM), do Departamento de Procedimentos Administrativos e Qualidade, da AIMA, I. P.
 
 3 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços do Centro de Competências Jurídicas das Migrações (CIM), do Departamento de Procedimentos Administrativos e Qualidade, da AIMA, I. P., o cargo de dirigente intermédio de 2.º grau.
 
@@ -117,52 +119,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 13 de janeiro 2025,
 
 Nota Curricular
 
-Paula Alexandra Costa Serrano
-
-Nascida a 27 de janeiro de 1978, em Lisboa.
-
-Licenciada em Gestão de Recursos Humanos e Organização Estratégica, pelo Instituto Superior de Línguas e Administração (2004).
-
-Experiência profissional:
-
-Diretora de Serviços de Sistemas de Gestão da Qualidade (QLD), do Departamento de Procedimentos Administrativos e Qualidade, da AIMA, I. P., em regime de substituição, desde 1 de fevereiro de 2024;
-
-Chefe do Núcleo Regional de Administração, do Serviço de Estrangeiros e Fronteiras, entre janeiro de 2021 e dezembro de 2023;
-
-Em 2020 exerceu funções na Força Aérea Portuguesa, na Divisão de Vencimentos;
-
-Entre março de 2017 e janeiro de 2020, exerceu funções no Departamento Geral de Administração na Direção de Recursos Humanos/Divisão de Vencimentos do Ministério dos Negócios Estrangeiros;
-
-De outubro de 2015 até fevereiro de 2017 exerceu funções na área documental no Departamento Regional de Emissão de Documentos, análise e instrução complexa de procedimentos para a renovação para autorizações de residência para investimento (ARI), bem como o reagrupamento familiar requeridas nos termos da Lei n.º 23/07, de 04 de Julho, com as alterações introduzidas pela [Lei n.º 29/2012](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), de 9 de agosto, análise de alegações e reclamações nos termos do artigo 100.º e ss. do Código do Procedimento Administrativo e subsequentes propostas de decisão;
-
-De setembro de 2003 até setembro de 2015, exerceu funções no Núcleo Regional de Administração do SEF, na área de Recursos Humanos e Financeiros na Direção Regional do Algarve e do Norte, no exercício destas funções assessorou a Direção Regional emitindo pareceres técnicos na área de RH;
-
-Atendimento ao Público, Instrução de Processos (2001 a 2003); Outras atividades e formação complementar:
-
-Participação no Grupo de Trabalho “Harmonização de Procedimentos” na área documental da AIMA, I. P.;
-
-Grupo de Trabalho do Processo de Fusão do Serviço de Estrangeiros e Fronteiras e do Alto Comissariado para as Migrações, I. P.;
-
-Júri em diversos procedimentos concursais da AIMA, I. P. e do Serviço de Estrangeiros e Fronteiras;
-
-Formação “Instrumentos Nacionais e Internacionais de Gestão dos Fluxos Migratórios”
-
-“Proteção de Dados Pessoais e segurança da Informação”
-
-“Gestão de Equipas”
-
-“Segurança e Saúde no Trabalho”
-
-“Prevenção do risco de corrupção e infrações conexas”
-
-“Propostas de aquisição de bens e serviços”
-
-“Lei Geral do Trabalho em Funções Públicas”
-
-“Documentação de segurança - eletrónica e biometria”
-
-“Lei de Estrangeiros - conceitos e procedimentos”
-
-“Medidas Cautelares”
+[…]
 
 318659148

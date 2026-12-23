@@ -4,8 +4,7 @@ id: pt:dre:2088881:por
 title: Declaração de Rectificação n.º 1010/2010
 short_title: null
 summary: Rectifica o aviso (extracto) n.º 8405/2010, publicado em 27 de Abril de 2010, referente à celebração de contratos
-  de trabalho por tempo indeterminado com Ana Carla Costa Soares Gomes, Ana Maria Almeida Duarte Lopes, Natália Sofia Reis
-  Alemão, Ana Teresa São Joanico Janicas Tomásio Bernardes e Lucrécia Maria Silvestre Lourenço
+  de trabalho por tempo indeterminado com [nome], [nome], [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1010/2010
 
-Em cumprimento do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e por ter saído com inexactidão, torna-se pública a rectificação ao aviso n.º 8405/2010, referente à celebração de contrato de trabalho por tempo indeterminado com as trabalhadoras Ana Carla Costa Soares Gomes, Ana Maria Almeida Duarte Lopes, Natália Sofia Reis Alemão, Ana Teresa São Joanico Janicas Tomásio Bernardes e Lucrécia Maria Silvestre Lourenço.
+Em cumprimento do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e por ter saído com inexactidão, torna-se pública a rectificação ao aviso n.º 8405/2010, referente à celebração de contrato de trabalho por tempo indeterminado com as trabalhadoras [nome], [nome], [nome], [nome].
 
 Assim, onde se lê «12 de Fevereiro de 2010» deve ler-se «12 de Abril de 2010».
 

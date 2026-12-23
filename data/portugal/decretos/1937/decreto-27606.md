@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27606-1937-418628
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27606-1937-418628
+  content_url: https://files.diariodarepublica.pt/1s/1937/03/07300/02920292.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:18:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4b1867589e8559e4c89d175517631186b49bd3987267159b879e504065867d90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,58 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:18:48Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27606
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/07300/02920292.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/07300/02920292.pdf)
+
+Ao abrigo do disposto no artigo 2.º do regulamento das indústrias insalubres, incóúmodas, perigosas ou tóxicas, aprovado pelo decreto n.º 8:304, de 25 de Agosto de 1922, e tendo sido ouvidos os Conselhos Superiores de Iligiene e da Indústria; :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta o eu promulgo o scguinto:
+
+Artigo único. São meluídas na tabela 1 anexa ao decreto n.º 8:364, do 25 de Agosto de 1922, as rubricas:
+
+Ouro (oficinas para o trabalho do):
+
+«) Coml mais de dez operários ou utilizando fôrça motriz superior a 5 C.V.-— 2.º classe, com os inconvenientes de perigo de incêndio, barulho e trepi- . dação;
+
+b) Empregando de cinco a dez operários ou fórça motriz de 225 C.V.—3.º classe, com os mesmos inconvenientes,
+
+Ouro (oficinas de recuperação do):
+
+Empregando amálgama — 3.º classe, com os in-" convonientos de vapores e fumos nocivos, alteração das águas c perigo de incêndio. -
+
+Ouro (oficinas de afinação do):
+
+Pelos ácidos — 2.º classe, com o inconveniento do cmanações nocivas.
+
+Prata (oficinas para o trabalho da):
+
+V. Ouro (oficinas para o trabalho do).
+
+Prata (oficinas para a reenperação da):
+
+V. Ouro (oficinas do recuperação do).
+
+Trata (oficinas de afinação da):
+
+V. Ouro (oficinas de afinação do).
+
+Publique-se e cumpra-se como nôle se contém.
+
+Paços do Govêrno da República, 30 de Março de 1937. Axrônxio Oscar DE Fragoso CARMONA — Antómio de Oliveira Salazar — Pedro Teotônio Pereira.
+
+COCO CASCAIS AOS

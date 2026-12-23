@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -734,7 +736,7 @@ K2 - fator variável em função da localização, consoante a zona em que se in
 
 a) Vila Ribeira Brava - zona I - 0,50;
 
-b) Ribeira da Tabua, Furna, Espigão, Terreiros, Eira do. Mourão e Achada dos Aparícios - zona II - 0,20;
+b) Ribeira da Tabua, Furna, Espigão, Terreiros, Eira do. [nome] - zona II - 0,20;
 
 c) Restantes sítios da Tabua e Serra de Água - zona III - 0,30;
 
@@ -2088,7 +2090,7 @@ iii) Comerciantes/empresários - 75,00;
 
 d) Os pagamentos poderão ainda ser efetuados com carácter semestral ou anual, mediante a soma dos respetivos valores trimestrais;
 
-e) São interditas aos estacionamentos de moradores e comerciantes/empresários nas ruas Gago Coutinho Sacadura Cabral e Comandante Camacho de Freitas.
+e) São interditas aos estacionamentos de moradores e comerciantes/empresários nas ruas [nome].
 
 143 - Zona Castanha - Dias úteis das 9h às 19h:
 

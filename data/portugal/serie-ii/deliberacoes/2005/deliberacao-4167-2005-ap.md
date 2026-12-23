@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 4167/2005 - AP. - Por despacho de 30 de Setembro de 2005 da v
 
 Centro de Saúde de Baião:
 
-Jorge Manuel Freitas Queirós - início em 27 de Julho de 2005.
+[nome] - início em 27 de Julho de 2005.
 
 Centro de Saúde da Maia e Águas Santas, Unidade de Águas Santas:
 
-Patrícia Maria Páscoa Canhota - início em 20 de Julho de 2005.
+[nome] - início em 20 de Julho de 2005.
 
 Centro de Saúde da Maia e Águas Santas, Unidade da Maia:
 
-Anabela Silva Gadelhe - início em 20 de Julho de 2005.
+[nome] - início em 20 de Julho de 2005.
 
-Paula Cristina Santos Romano - início em 25 de Julho de 2005.
+[nome] - início em 25 de Julho de 2005.
 
 15 de Novembro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

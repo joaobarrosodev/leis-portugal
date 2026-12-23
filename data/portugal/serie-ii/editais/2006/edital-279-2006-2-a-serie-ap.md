@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -3998,7 +4000,7 @@ Norma 8 - Autorização das Operações de Loteamento
 
 5 - Extractos das plantas de implantação e de condicionantes do plano de pormenor, assinalando devidamente a área objecto da operação.
 
-6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de RAN e REN.
+6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de [nome].
 
 7 - Declaração conjunta nos termos do disposto no D.L. 292/95 de 14/11, dos técnicos que integram a equipa técnica, com identificação do coordenador técnico do projecto, quando exigível.
 
@@ -4040,7 +4042,7 @@ Norma 9 - Licenciamento das Operações de Loteamento
 
 5 - Extractos das plantas de ordenamento e de condicionantes do plano municipal de ordenamento do território vigente, de maior pormenor, assinalando a área objecto da operação.
 
-6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de RAN e REN.
+6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de [nome].
 
 7 - Declaração conjunta nos termos do disposto no D.L. 292/95 de 14/11, dos técnicos que integram a equipa técnica, com identificação do coordenador técnico do projecto, quando exigível.
 

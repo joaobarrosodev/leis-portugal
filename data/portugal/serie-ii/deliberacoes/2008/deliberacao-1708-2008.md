@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1750955:por
 title: Deliberação n.º 1708/2008
 short_title: null
-summary: Exoneração, a seu pedido, do cargo de directora do serviço de ginecologia/obstetrícia de Maria Isabel Silva Franco
-  Pedreira Reina, assistente graduada de obstetrícia
+summary: Exoneração, a seu pedido, do cargo de directora do serviço de ginecologia/obstetrícia de [nome], assistente graduada
+  de obstetrícia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo Alentejo, E.P.E. de 5 de Junho de 2008.
 
-Maria Isabel Silva Franco Pedreira Reina, Assistente Graduada de Obstetrícia, exonerada a seu pedido do cargo de Directora do Serviço de Ginecologia/Obstetrícia.
+[nome], Assistente Graduada de Obstetrícia, exonerada a seu pedido do cargo de Directora do Serviço de Ginecologia/Obstetrícia.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

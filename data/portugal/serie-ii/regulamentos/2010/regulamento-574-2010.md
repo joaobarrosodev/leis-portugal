@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Regulamento do Arquivo da Universidade de Coimbra
 
 Preâmbulo
 
-O Arquivo da Universidade de Coimbra é o depositário da maior parte da riquíssima documentação produzida e recebida pela instituição fundada em 1290 por D. Dinis - o Studium Generale - que é hoje a Universidade de Coimbra. As vicissitudes sofridas pela universidade portuguesa ao longo dos tempos foram múltiplas, até que D. João III, em 1537, a fixou definitivamente em Coimbra. Desde então, a massa documental foi-se avolumando, de forma gradual e variada, acompanhando e reflectindo o desenvolvimento da instituição, na sua actividade académica e administrativa.
+O Arquivo da Universidade de Coimbra é o depositário da maior parte da riquíssima documentação produzida e recebida pela instituição fundada em 1290 por [nome] - o [nome] - que é hoje a Universidade de Coimbra. As vicissitudes sofridas pela universidade portuguesa ao longo dos tempos foram múltiplas, até que [nome], em 1537, a fixou definitivamente em Coimbra. Desde então, a massa documental foi-se avolumando, de forma gradual e variada, acompanhando e reflectindo o desenvolvimento da instituição, na sua actividade académica e administrativa.
 
 Em 25 de Abril de 1900, foi nomeado o 1.º Director do Arquivo, e, pelo Decreto n.º 4, de 24 de Dezembro de 1901, o cartório universitário, sob a designação de Arquivo e Museu de Arte da Universidade de Coimbra, passou a repartição autónoma, formada pelo Arquivo da Secretaria e pelo Arquivo da Fazenda.
 
-Facto particularmente importante ocorreu em 1912, quando foi incorporado um dos mais expressivos dos seus documentos - um diploma do rei D. Dinis, de 1 de Março de 1290 -, considerado como carta da fundação da Universidade.
+Facto particularmente importante ocorreu em 1912, quando foi incorporado um dos mais expressivos dos seus documentos - um diploma do rei [nome], de 1 de Março de 1290 -, considerado como carta da fundação da Universidade.
 
-A partir de 1917, o Arquivo da Universidade é enriquecido com outros arquivos provenientes do Seminário diocesano, do Cabido e da Mitra de Coimbra, e, no ano seguinte, com os livros notariais, paroquiais e processos judiciais findos do distrito. Este enriquecimento consolidar-se-ia com a incorporação, designadamente, do acervo documental do Governo Civil, da Polícia de Segurança Pública, da Polícia Judiciária, documentação pertencente ao Arquivo Distrital de Coimbra, criado pelo [Decreto n.º 19952](https://diariodarepublica.pt/dr/detalhe/decreto/19952-1931-530981), de 27 de Julho de 1931, como anexo ao Arquivo da Universidade.
+A partir de 1917, o Arquivo da Universidade é enriquecido com outros arquivos provenientes do Seminário diocesano, do [nome], e, no ano seguinte, com os livros notariais, paroquiais e processos judiciais findos do distrito. Este enriquecimento consolidar-se-ia com a incorporação, designadamente, do acervo documental do Governo Civil, da Polícia de Segurança Pública, da Polícia Judiciária, documentação pertencente ao Arquivo Distrital de Coimbra, criado pelo [Decreto n.º 19952](https://diariodarepublica.pt/dr/detalhe/decreto/19952-1931-530981), de 27 de Julho de 1931, como anexo ao Arquivo da Universidade.
 
-Outros valiosos conjuntos documentais existentes neste organismo são as Colecções de Pergaminhos e as Particulares, como as de Martinho da Fonseca, João Jardim de Vilhena, Belisário Pimenta, D. Luís da Cunha, conde de Arcos, entre outras.
+Outros valiosos conjuntos documentais existentes neste organismo são as Colecções de Pergaminhos e as Particulares, como as de [nome], [nome], [nome], [nome], conde de Arcos, entre outras.
 
 Se, à época da sua criação institucional, o Arquivo teve como missão principal a conservação, valorização e divulgação do património arquivístico da Universidade e, um pouco depois, também o das instituições públicas distritais, com o progressivo desenvolvimento da Escola de que é parte integrante, e o seu próprio incremento, novos horizontes e valores emergentes fazem o Arquivo assumir um papel mais dinâmico e actual, consentâneo com a visão, missão e valores da Universidade.
 

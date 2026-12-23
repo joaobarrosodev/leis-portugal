@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:933234102:por
 title: Declaração n.º 125/2025/2
 short_title: null
-summary: Declara ficar sem efeito a inclusão de Maria João Martins Vieira, assistente técnica do ­Gabinete de Estratégia e
-  Planeamento, da lista publicada através do Despacho n.º 1520/2024, no Diário da República, 2.ª série, n.º 27, de 7 de fevereiro
-  de 2024.
+summary: Declara ficar sem efeito a inclusão de [nome], assistente técnica do Gabinete de Estratégia e Planeamento, da lista
+  publicada através do Despacho n.º 1520/2024, no Diário da República, 2.ª série, n.º 27, de 7 de fevereiro de 2024.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +85,7 @@ validation:
 
 # Declaração n.º 125/2025/2
 
-Declara-se que fica sem efeito a inclusão de Maria João Martins Vieira, assistente técnica do Gabinete de Estratégia e Planeamento, da lista publicada através do Despacho n.º 1520/2024, no Diário da República, 2.ª série, n.º 27, de 7 de fevereiro de 2024, em virtude de ter sido reposta a contagem de pontos SIADAP.
+Declara-se que fica sem efeito a inclusão de [nome], assistente técnica do Gabinete de Estratégia e Planeamento, da lista publicada através do Despacho n.º 1520/2024, no Diário da República, 2.ª série, n.º 27, de 7 de fevereiro de 2024, em virtude de ter sido reposta a contagem de pontos SIADAP.
 
 20 de agosto de 2025. - A Subdiretora-Geral, Rute Guerra.
 

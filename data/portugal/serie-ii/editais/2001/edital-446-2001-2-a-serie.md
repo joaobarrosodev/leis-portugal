@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 446/2001 (2.ª série)
 
-Edital n.º 446/2001 (2.ª série). - José Eduardo Lopes Nunes, professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, torna público, nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 446/2001 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, torna público, nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Se encontram abertos concursos documentais, pelo prazo de 30 dias seguidos, a partir da data da publicação do presente aviso no Diário da República, para efeitos de recrutamento, para a Escola Superior de Gestão do Instituto Politécnico do Cávado e do Ave, de dois professores-adjuntos, um para a área de informática e outro para a área de administração pública, assim referenciados:
 
@@ -138,26 +140,26 @@ e) O resultado de entrevista.
 
 ESG/2001-01(I):
 
-Presidente - Prof. Doutor João Álvaro Brandão Soares de Carvalho.
+Presidente - Prof. [nome].
 
 Vogais efectivos:
 
-Prof. Doutor Luís Alfredo Martins do Amaral.
+Prof. [nome].
 
-Prof. Doutor Henrique Manuel Dinis dos Santos.
+Prof. [nome].
 
 ESG/2001-02(AP):
 
-Presidente - Prof. Doutor José António Oliveira Rocha.
+Presidente - Prof. [nome].
 
 Vogais efectivos:
 
-Prof. Doutor António Cândido Macedo de Oliveira.
+Prof. [nome].
 
-Prof. Doutor Joaquim Filipe Araújo.
+Prof. [nome].
 
 Vogal suplente:
 
-Mestra Maria José da Silva Fernandes.
+[nome].
 
 11 de Maio de 2001. - O Presidente, José Eduardo Lopes Nunes.

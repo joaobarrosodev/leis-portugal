@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 668/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 5 de Março de 2001:
 
-Marta Filipa Saraiva de Moura, enfermeira (nível 1), em regime de contrato administrativo de provimento na Sub-Região de Saúde de Viseu - nomeada, precedendo concurso público, enfermeira (nível 1), da carreira de enfermagem do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Março de 2001, cessando nesta data o contrato administrativo de provimento. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira (nível 1), em regime de contrato administrativo de provimento na Sub-Região de Saúde de Viseu - nomeada, precedendo concurso público, enfermeira (nível 1), da carreira de enfermagem do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Março de 2001, cessando nesta data o contrato administrativo de provimento. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Março de 2001. - O Administrador-Delegado, José Manuel Lopes Martins.

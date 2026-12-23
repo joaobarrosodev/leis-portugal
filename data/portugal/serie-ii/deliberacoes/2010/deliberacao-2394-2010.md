@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1010124:por
 title: Deliberação n.º 2394/2010
 short_title: null
-summary: Nomeação do licenciado Maurício Loureiro Alexandre no cargo de director do Departamento de Contratualização da ARSC,
-  I. P.
+summary: Nomeação do licenciado [nome] no cargo de director do Departamento de Contratualização da ARSC, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 Por aviso publicado no Diário da República, 2.ª série, n.º 165, de 25 de Agosto de 2010 e na Bolsa de Emprego Publico (BEP) publicitou a Administração Regional de Saúde do Centro, I. P., o procedimento concursal comum para provimento do cargo de Direcção Intermédia de 1.º Grau do Departamento de Contratualização, dando assim cumprimento aos procedimentos prévios estabelecidos nos n.os 1 e 2 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto;
 
-Considerando que, o júri do procedimento concursal para provimento do cargo de Direcção Intermédia de 1.º Grau do Departamento de Contratualização, tendo concluído a aplicação dos métodos de selecção, que foram a avaliação curricular e a entrevista pública, elaborou proposta de nomeação do Licenciado Maurício Loureiro Alexandre, invocando as razões de escolha deste candidato;
+Considerando que, o júri do procedimento concursal para provimento do cargo de Direcção Intermédia de 1.º Grau do Departamento de Contratualização, tendo concluído a aplicação dos métodos de selecção, que foram a avaliação curricular e a entrevista pública, elaborou proposta de nomeação do Licenciado [nome], invocando as razões de escolha deste candidato;
 
 Considerando que, os fundamentos da escolha deste candidato assentaram em juízo ponderado dos referidos métodos de selecção, e nos respectivos critérios de apreciação previamente definidos, de acordo com a avaliação e fundamentação que constam das deliberações do júri exaradas nas actas que integram o procedimento concursal;
 
@@ -105,46 +106,12 @@ Considerando que, de acordo com a avaliação do júri, o referido técnico supe
 
 Considerando que a apreciação do mérito do candidato resultou da conjugação da reconhecida experiência, formação e qualificação profissionais no âmbito das actividades a desenvolver pelo Departamento de Contratualização, com um perfil que denota bons conhecimentos da gestão por objectivos e visão estratégica, bem como capacidade de liderança, orientação para os resultados, sentido de responsabilidade, capacidade de inovação, abertura à mudança e a novos desafios, demonstrando ainda no decurso da entrevista que o curriculum apresentado, do qual se publica síntese ilustrativa, corresponde às funções do cargo;
 
-Por isso, e nos termos dos n.os 8 e 9 do artigo 21.º da lei invocada, nomeia-se em comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o técnico superior do mapa de pessoal da Administração Regional de Saúde do Centro, I. P., Dr. Maurício Loureiro Alexandre, no cargo de Director do Departamento de Contratualização, com efeitos a 20 de Dezembro de 2010.
+Por isso, e nos termos dos n.os 8 e 9 do artigo 21.º da lei invocada, nomeia-se em comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o técnico superior do mapa de pessoal da Administração Regional de Saúde do Centro, I. P., Dr. [nome], no cargo de Director do Departamento de Contratualização, com efeitos a 20 de Dezembro de 2010.
 
 Coimbra, 14 de Dezembro de 2010. - O Presidente do Conselho Directivo, Dr. João Pedro Pimentel.
 
 Nota curricular
 
-Identificação:
-
-Nome: Maurício Loureiro Alexandre.
-
-Data de Nascimento: 13 de Outubro de 1975.
-
-Formação académica:
-
-1993/94 - 1999 - Licenciatura em Economia - Faculdade de Economia da Universidade de Coimbra.
-
-Formação pós-graduada:
-
-2010 - DEGP - Diploma de Especialização em Gestão Pública - Instituto Nacional de Administração, I. P.
-
-2007/08 - CADAP - Curso de Alta Direcção em Administração Pública - Instituto Nacional de Administração, I. P.
-
-2001/02 - CEAGP - Curso de Estudos Avançados em Gestão Pública - Instituto Nacional de Administração, I. P.
-
-2000/01 - Frequência da Pós Graduação em Estudos Europeus, vertente de Economia - Faculdade de Direito da Universidade de Coimbra
-
-Experiência profissional:
-
-Desde 2007 até à presente data - Técnico Superior afecto ao Departamento de Gestão Financeira da Administração Regional de Saúde do Centro, I. P., com funções nas áreas de elaboração, acompanhamento e avaliação de projectos de investimento e das candidaturas ao QREN (QCA IV);
-
-2002 - 2007 - Técnico Superior afecto à Direcção de Serviços de Planeamento e Apoio Técnico da Administração Regional de Saúde do Centro, com funções de planeamento, acompanhamento e avaliação dos projectos financiados pelo PIDDAC da Região de Saúde do Centro e das candidaturas aos programas Saúde XXI e PO Centro - Medida II.8, ambos do QCA III;
-
-2000 -
-
-2001 - Responsável de conta de particulares e pequenos negócios no Banco BPI, S. A.
-
-1999 - Exercício de funções administrativas e comerciais na Caixa Geral de Depósitos.
-
-Formação profissional:
-
-Participação em acções de formação profissional, congressos, seminários e conferências em diversas áreas da Gestão Pública, designadamente liderança, gestão estratégica, contratação e despesa pública, gestão e execução do PIDDAC, reforma dos cuidados de saúde primários, tecnologias pesadas para a saúde e controlo interno no sector da saúde.
+[…]
 
 204068293

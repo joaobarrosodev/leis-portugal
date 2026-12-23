@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,8 +80,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1288097:por
-  label: "Renovado, os mandatos de Vítor Manuel Ribeiro Constâncio Manuel Ramos de Sousa Sebastião e Vítor Manuel da Silva\
-    \ Rodrigues Pessoa, pela RES.51/2006(2ªSérie).27.04.2006.PCM, DR.IIS [91] de 11.05.2006\06\0"
+  label: "Renovado, os mandatos de [nome], pela RES.51/2006(2ªSérie).27.04.2006.PCM, DR.IIS [91] de 11.05.2006\06\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/51-2006-1288097
   date: '2006-04-27'
 - type: cites
@@ -120,12 +121,12 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o professor Vítor Manuel Ribeiro Constâncio para o cargo de governador do Banco de Portugal.
+1 - Nomear o professor [nome] para o cargo de governador do Banco de Portugal.
 
-2 - Nomear o Dr. António Manuel Martins Pereira Marta para o cargo de vice-governador do Banco de Portugal.
+2 - Nomear o Dr. [nome] para o cargo de vice-governador do Banco de Portugal.
 
-3 - Nomear o Prof. Doutor Manuel Sebastião e o Dr. Vítor Manuel da Silva Rodrigues Pessoa para os cargos de administradores do Banco de Portugal.
+3 - Nomear o Prof. [nome] e o Dr. [nome] para os cargos de administradores do Banco de Portugal.
 
-4 - Exonerar, a seu pedido, o Dr. Carlos Alberto de Oliveira Cruz do cargo de administrador do Banco de Portugal.
+4 - Exonerar, a seu pedido, o Dr. [nome] do cargo de administrador do Banco de Portugal.
 
 18 de Fevereiro de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

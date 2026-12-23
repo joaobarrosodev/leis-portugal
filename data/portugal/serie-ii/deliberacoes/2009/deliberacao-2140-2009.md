@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2543014:por
 title: Deliberação n.º 2140/2009
 short_title: null
-summary: Autoriza a promoção à categoria de técnico principal de fisioterapia da carreira de TDT de Filipa Alves dos Santos,
-  Centro de Saúde de Aljustrel, da extinta Sub-Região de Saúde de Beja
+summary: Autoriza a promoção à categoria de técnico principal de fisioterapia da carreira de TDT de [nome], Centro de Saúde
+  de Aljustrel, da extinta Sub-Região de Saúde de Beja
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo - EPE, de 14 de Julho de 2009:
 
-Filipa Alves dos Santos - foi promovida à categoria de Técnico Principal de Fisioterapia da Carreira de Técnico de Diagnóstico e Terapêutica, do Quadro do Centro de Saúde de Aljustrel, da extinta Sub-Região de Saúde de Beja - tendo precedido concurso interno de acesso limitado, com efeitos à data da presente publicação.(Não carece de fiscalização prévia do Tribunal de Contas)
+[nome] - foi promovida à categoria de Técnico Principal de Fisioterapia da Carreira de Técnico de Diagnóstico e Terapêutica, do Quadro do Centro de Saúde de Aljustrel, da extinta Sub-Região de Saúde de Beja - tendo precedido concurso interno de acesso limitado, com efeitos à data da presente publicação.(Não carece de fiscalização prévia do Tribunal de Contas)
 
 15 de Julho de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

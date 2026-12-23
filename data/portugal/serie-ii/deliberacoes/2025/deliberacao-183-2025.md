@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de competências
 
-Ao abrigo do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo, conjugado com o n.º 2 do artigo 33.º dos Estatutos da ERC, aprovados em anexo à [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, a Direção Executiva delega na Diretora Executiva, Dr.ª Lília Ana da Cruz Oliveira Martins Águas, as seguintes competências:
+Ao abrigo do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo, conjugado com o n.º 2 do artigo 33.º dos Estatutos da ERC, aprovados em anexo à [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, a Direção Executiva delega na Diretora Executiva, Dr.ª [nome], as seguintes competências:
 
 a) Assegurar a gestão dos serviços da ERC, sob superintendência da Direção Executiva;
 

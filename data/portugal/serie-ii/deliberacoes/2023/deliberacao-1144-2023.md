@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ validation:
 
 Tendo em conta os fundamentos da indisponibilidade manifestada por um membro do júri, respeitante à sua participação no concurso de promoção na carreira de Investigação Científica, categoria de Investigador Principal das áreas científicas de atuação do IPMA, I. P. de, Biologia Pesqueira, Tecnologia da Pesca, Biologia Marinha e Ecologia Marinha, publicitado no Diário da República, 2.ª série, n.º 45, de 28 de fevereiro, através da [Deliberação n.º 247/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/247-2023-208203709), o júri do concurso em apreço passa a ter a seguinte composição:
 
-Presidente: Professor Doutor Jorge Miguel Alberto de Miranda (Professor Catedrático, Universidade de Lisboa).
+Presidente: Professor Doutor [nome] (Professor Catedrático, Universidade de Lisboa).
 
 Vogais:
 
-Professor Doutor Pedro Miguel Barça Ré (Professor Catedrático, Universidade de Lisboa).
+Professor Doutor [nome] (Professor Catedrático, Universidade de Lisboa).
 
-Professor Doutor Karim Erzini (Professor Catedrático, Universidade do Algarve).
+Professor Doutor [nome] (Professor Catedrático, Universidade do Algarve).
 
-Professora Doutora Maria Leonor Cancela da Fonseca (Professora Catedrática, Universidade do Algarve).
+Professora [nome] (Professora Catedrática, Universidade do Algarve).
 
-Professora Doutora Vanda Costa Brotas Gonçalves (Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa).
+Professora [nome] (Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa).
 
-Professora Doutora Maria da Luz da Costa Pereira Mathias (Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa).
+Professora [nome] (Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa).
 
 30 de outubro de 2023. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

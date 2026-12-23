@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Ações infraestruturais;
 
 Sustentabilidade interna.
 
-Esta estratégia enfatiza, desde o seu início, uma forte ligação ao património arbóreo local, por exemplo através da promoção de plantações de milhares de árvores nativas em todo o território (Projeto Plantar Lousada, Plantar Lousada no Quintal, Plantar Lousada no Natal e Árvores Nativas para Todos), com a proteção de bosquetes nativos de interesse municipal (Mata de Vilar, Parque Molinológico de Pias) e com a promoção do arvoredo como ferramentas integradoras da sociedade, nomeadamente utilizando-as como veículos para a educação ambiental (Projeto BioEscola, BioLousada, Casa Ninho, Lousada Jardins). Aliás, o património arbóreo integra e é elemento estruturador da infraestrutura verde no Município, que liga espaços verdes, reforçando os corredores de conectividade ecológica (Paisagem Protegida do Sousa Superior, Guarda Rios). Estes espaços verdes são fundamentais na qualidade de vida e saúde dos habitantes, sendo que os serviços prestados passam pelo seu papel na melhoria da qualidade de água disponível, através da filtração, bem como na regulação da sua quantidade, pois possibilitam a recarga de aquíferos, favorecem a evaporação, evitando inundações e previnem também a erosão e degradação dos solos. Permitem, ainda, o controlo da temperatura e humidade do ar locais, proporcionam sombra, agem como barreiras contra ventos e ruído, sequestram e armazenam carbono, favorecem o bem-estar psicológico e a saúde mental, suportam inúmeros organismos benéficos aos ecossistemas, sustêm biodiversidade mesmo em ambientes urbanizados e representam ainda uma oportunidade de educação ambiental.
+Esta estratégia enfatiza, desde o seu início, uma forte ligação ao património arbóreo local, por exemplo através da promoção de plantações de milhares de árvores nativas em todo o território (Projeto Plantar Lousada, Plantar Lousada no Quintal, Plantar Lousada no Natal e Árvores Nativas para Todos), com a proteção de bosquetes nativos de interesse municipal (Mata de Vilar, Parque Molinológico de Pias) e com a promoção do arvoredo como ferramentas integradoras da sociedade, nomeadamente utilizando-as como veículos para a educação ambiental (Projeto BioEscola, BioLousada, Casa Ninho, Lousada Jardins). Aliás, o património arbóreo integra e é elemento estruturador da infraestrutura verde no Município, que liga espaços verdes, reforçando os corredores de conectividade ecológica (Paisagem Protegida [nome], Guarda Rios). Estes espaços verdes são fundamentais na qualidade de vida e saúde dos habitantes, sendo que os serviços prestados passam pelo seu papel na melhoria da qualidade de água disponível, através da filtração, bem como na regulação da sua quantidade, pois possibilitam a recarga de aquíferos, favorecem a evaporação, evitando inundações e previnem também a erosão e degradação dos solos. Permitem, ainda, o controlo da temperatura e humidade do ar locais, proporcionam sombra, agem como barreiras contra ventos e ruído, sequestram e armazenam carbono, favorecem o bem-estar psicológico e a saúde mental, suportam inúmeros organismos benéficos aos ecossistemas, sustêm biodiversidade mesmo em ambientes urbanizados e representam ainda uma oportunidade de educação ambiental.
 
 As árvores constituem um património valioso pelos bens e serviços que oferecem à sociedade e aos ecossistemas, reconhecendo-se o seu papel, para além do referido no parágrafo anterior, no que respeita às suas funções de controlo dos efeitos da radiação solar, de produção de oxigénio atmosférico, de beneficiação da biodiversidade, da proteção contra fenómenos de erosão, de estruturação da circulação viária, para além de funções culturais, sociais, didáticas e de integração com a paisagem. Estes elementos naturais desempenham também um papel determinante de suporte a uma rede contínua de percursos pedonais (corredores verdes) e/ou a espaços de enquadramento paisagístico, bem como de melhoria da perceção e leitura urbana dos espaços, traduzindo-se numa melhor apropriação dos mesmos por parte da população e no consequente aumento da qualidade de vida dos cidadãos.
 
@@ -1246,7 +1248,7 @@ i) Tomilho-bravo (Thymus caespititius Brot.);
 
 ii) Fentilho (Asplenium billotii F.W.Schultz);
 
-iii) Avencão (Asplenium trichomanes L. Subsp. Quadrivalens D. E. Mey);
+iii) Avencão (Asplenium trichomanes L. Subsp. [nome]);
 
 iv) Arroz-dos-telhados (Sedum album L.), Sedum anglicum Huds.);
 

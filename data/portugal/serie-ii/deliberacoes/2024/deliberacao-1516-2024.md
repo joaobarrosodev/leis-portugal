@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ validation:
 
 Pela Deliberação da Comissão Diretiva n.º 514/2023, publicada no Diário da República, 2.ª série de 17 de maio de 2023, foram designados os titulares dos cargos de Secretários Técnicos e Coordenadores do Programa Regional do Alentejo - Alentejo 2030.
 
-Através do Despacho n.º 12588/2024, do Diário da República, datado de 16 de outubro, foi designada para o cargo de vogal executiva da Comissão Diretiva da Autoridade de Gestão do Programa Regional do Alentejo, Maria do Carmo Abelha Ricardo, que exercia até à data a função de Secretária Técnica da Unidade de Coesão e Sustentabilidade.
+Através do Despacho n.º 12588/2024, do Diário da República, datado de 16 de outubro, foi designada para o cargo de vogal executiva da Comissão Diretiva da Autoridade de Gestão do Programa Regional do Alentejo, [nome], que exercia até à data a função de Secretária Técnica da Unidade de Coesão e Sustentabilidade.
 
 Assim, e com vista à normalização das chefias da Unidade de Coesão e Sustentabilidade, delibera a Comissão Diretiva do Programa Regional do Alentejo 2021-2027:
 
 1 - Designar as titulares dos seguintes cargos:
 
-1.1 - Secretária Técnica da Unidade de Coesão e Sustentabilidade, licenciada Ana Maria Abelha Prates.
+1.1 - Secretária Técnica da Unidade de Coesão e Sustentabilidade, licenciada [nome].
 
-1.2 - Coordenadora da Equipa de Projeto de Investimentos Territoriais Integrados, a licenciada Susana Chaveiro Ferreira de Matos.
+1.2 - Coordenadora da Equipa de Projeto de Investimentos Territoriais Integrados, a licenciada [nome].
 
 2 - As designações agora efetuadas fundamentam-se na reconhecida aptidão, competência técnica, experiência e formação profissional das designados, conforme se evidencia nas respetivas notas curriculares publicadas em anexo ao presente despacho e que dele fazem parte integrante.
 
@@ -122,39 +124,7 @@ Assim, e com vista à normalização das chefias da Unidade de Coesão e Sustent
 
 Notas curriculares
 
-Ana Maria Abelha Prates
-
-1 - Dados pessoais:
-
-Nome: Ana Maria Abelha Prates.
-
-Data de Nascimento: 09 de outubro de 1964.
-
-2 - Habilitações Académicas:
-
-(1990) - Bacharelato em Engenharia Civil pelo Instituto Superior de Engenharia de Lisboa.
-
-(2004) - Licenciatura em Engenharia Civil, pela Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
-
-Programa de formação em Gestão Pública, ministrado pela DGAP.
-
-3 - Experiência Profissional:
-
-02/03/2021 até à presente data:
-
-Coordenadora da Unidade de Sustentabilidade inclusão e Capital Humano - ALENTEJO 2020
-
-Por renovação da duração da equipa de projeto de Sustentabilidade e Inclusão, no âmbito do Secretariado Técnico do Alentejo 2020, pelo Despacho n.º 100756-2021-PRE, de 10 de março de 2021.
-
-Desempenhando funções previstas no [Decreto-Lei n.º 137/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2014-56747378), de 12 de setembro, de acordo com o referido nos pontos 4 e 5 do Anexo IX da [Resolução do Conselho de Ministros n.º 73-B/2014](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/73-b-2014-65908879), de 16 de dezembro.
-
-02/03/2018 a 02/03/2021
-
-Coordenadora da Unidade de Sustentabilidade inclusão e Capital Humano - ALENTEJO 2020
-
-Por renovação da duração da equipa de projeto de Sustentabilidade e Inclusão, no âmbito do Secretariado Técnico do Alentejo 2020, pelo Despacho n.º 6664/2018, do Diário da República, n. º130, de 09 de julho de 2018.
-
-Desempenhando funções previstas no [Decreto-Lei n.º 137/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2014-56747378), de 12 de setembro, de acordo com o referido nos pontos 4 e 5 do Anexo IX da [Resolução do Conselho de Ministros n.º 73-B/2014](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/73-b-2014-65908879), de 16 de dezembro.
+[…]
 
 02/03/2015 - 02/03/2018:
 
@@ -192,15 +162,15 @@ Entre outubro 1990 a maio 1991:
 
 Técnica de Controlo de produção, organização de processos de concurso e orçamentos.
 
-TÉCNICABO LDA - Amadora.
+[nome] - Amadora.
 
-Susana Chaveiro Ferreira de Matos
+[nome]
 
 1 - Dados pessoais:
 
-Nome: Susana Chaveiro Ferreira de Matos.
+Nome: [nome].
 
-Data de Nascimento: 03 de agosto de 1971.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 

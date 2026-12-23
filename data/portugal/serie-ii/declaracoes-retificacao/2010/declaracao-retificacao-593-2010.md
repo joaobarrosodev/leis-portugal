@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 Declaração de rectificação n.º 593/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 31, de 15 de Fevereiro de 2010, o despacho n.º 2941/2010, de 9 de Fevereiro, rectifica-se que, no mesmo despacho, onde se lê «é nomeado, em comissão de serviço, para o exercício das funções de director regional-adjunto da Direcção Regional de Educação do Centro, do Ministério da Educação, o mestre Rui Jorge Figueiredo Costa» deve ler-se «é nomeado, em comissão de serviço, para o exercício das funções de director regional-adjunto da Direcção Regional de Educação do Centro, do Ministério da Educação, o licenciado Rui Jorge Figueiredo Costa».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 31, de 15 de Fevereiro de 2010, o despacho n.º 2941/2010, de 9 de Fevereiro, rectifica-se que, no mesmo despacho, onde se lê «é nomeado, em comissão de serviço, para o exercício das funções de director regional-adjunto da Direcção Regional de Educação do Centro, do Ministério da Educação, o mestre [nome]» deve ler-se «é nomeado, em comissão de serviço, para o exercício das funções de director regional-adjunto da Direcção Regional de Educação do Centro, do Ministério da Educação, o licenciado [nome]».
 
 19 de Março de 2010. - A Chefe do Gabinete, Helena Caniço.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 13304/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13304-2024-895967589) no Diário da República, 2.ª série, n.º 217, de 8 de novembro de 2024, procede-se à sua retificação, nos seguintes termos:
 
-Onde se lê «Ana Lúcia Monteiro Saraiva» deve ler-se «Ana Lúcia Pereira Saraiva».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 20 de novembro de 2024. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

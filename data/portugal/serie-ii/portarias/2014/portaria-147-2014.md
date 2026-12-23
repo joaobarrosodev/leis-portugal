@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3162487:por
 title: Portaria n.º 147/2014
 short_title: null
-summary: Nomeia o capitão-tenente da classe de marinha Rui Pedro Nabais Nunes Ferreira para o cargo de capitão do Porto de
-  Olhão
+summary: Nomeia o capitão-tenente da classe de marinha [nome] para o cargo de capitão do Porto de Olhão
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 ###### Artigo único
 
-Manda o Almirante Autoridade Marítima Nacional nomear o 20890 Capitão-tenente da classe de Marinha Rui Pedro Nabais Nunes Ferreira para o cargo de capitão do Porto de Olhão, em substituição do 24790 Capitão-tenente da classe de Marinha Luís Filipe da Conceição Duarte, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Almirante Autoridade Marítima Nacional nomear o [número] Capitão-tenente da classe de Marinha [nome] para o cargo de capitão do Porto de Olhão, em substituição do [número] Capitão-tenente da classe de Marinha [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 14-02-2014. - O Almirante Autoridade Marítima Nacional, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1965/2001 (2.ª série)
 
-Portaria n.º 1965/2001 (2.ª série). - Por portaria de 24 de Outubro de 2001 do GEN CEME, foram graduados no posto de capitão, nos termos da alínea a) do artigo 69.º do EMFAR, o TEN INF (22156491) Telmo Lau Hing, o TEN INF (05647486) Luís Agostinho Guimarães Dias, o TEN INF (19425593) Eduardo Jorge Antunes Afonso, o TEN INF (03197893) Manuel António Paulo Lourenço, o TEN ART (14558392) Paulo Manuel da Encarnação Rosendo, o TEN ENG (20694191) José António Fernandes Amaral e o TEN TM (23469291) Pedro Alexandre Coutinho dos Santos. A antiguidade destes oficiais no novo posto é contada desde 1 de Outubro de 2001, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do posto de capitão, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Ficam desde a mesma data na situação de demorados na promoção, nos termos da alínea e) do n.º 1 do artigo 62.º, conjugado com o n.º 2 do artigo 198.º, ambos do EMFAR.
+Portaria n.º 1965/2001 (2.ª série). - Por portaria de 24 de Outubro de 2001 do GEN CEME, foram graduados no posto de capitão, nos termos da alínea a) do artigo 69.º do EMFAR, o TEN INF ([número]) [nome], o TEN INF ([número]) [nome], o TEN INF ([número]) [nome], o TEN INF ([número]) [nome], o TEN ART ([número]) [nome], o TEN ENG ([número]) [nome] e o TEN TM ([número]) [nome]. A antiguidade destes oficiais no novo posto é contada desde 1 de Outubro de 2001, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do posto de capitão, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Ficam desde a mesma data na situação de demorados na promoção, nos termos da alínea e) do n.º 1 do artigo 62.º, conjugado com o n.º 2 do artigo 198.º, ambos do EMFAR.
 
 6 de Novembro de 2001. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,20 +118,20 @@ e) Núcleo de Análise Financeira, Económica e Auxílios de Estado.
 
 2 - Confirmar a designação, em comissão de serviço, dos seguintes coordenadores de núcleo:
 
-a) Maria Cristina Vieira Neto Rentroia, coordenadora do Núcleo de Gestão Institucional e Comunicação desde 1 de junho de 2023;
+a) [nome], coordenadora do Núcleo de Gestão Institucional e Comunicação desde 1 de junho de 2023;
 
-b) Marisa Jacinta Marques Gomes, coordenadora do Núcleo de Sistemas de Informação desde 1 de novembro de 2023;
+b) [nome], coordenadora do Núcleo de Sistemas de Informação desde 1 de novembro de 2023;
 
-c) Pedro Luís Calado Galguinho, coordenador do Núcleo de Apoio Informático e Comunicações desde 1 de maio de 2024;
+c) [nome], coordenador do Núcleo de Apoio Informático e Comunicações desde 1 de maio de 2024;
 
-d) Paulo Alexandre Pereira da Silva, coordenador do Núcleo de Apoio Operacional e Logístico desde 1 de junho de 2023;
+d) [nome], coordenador do Núcleo de Apoio Operacional e Logístico desde 1 de junho de 2023;
 
-e) Rui Pedro Miranda Reis Moura da Paz, coordenador do Núcleo de Análise Financeira, Económica e Auxílios de Estado desde 1 de junho de 2023.
+e) [nome], coordenador do Núcleo de Análise Financeira, Económica e Auxílios de Estado desde 1 de junho de 2023.
 
 3 - Estabelecer que, em regra, os coordenadores de núcleo auferem a remuneração correspondente ao nível 61 da Tabela Remuneratória Única.
 
 4 - Determinar que o regime remuneratório definido no número anterior se aplica aos coordenadores referidos nas alíneas b) e d) do n.º 2, com efeitos a partir de 1 de fevereiro de 2026, mantendo-se essa remuneração inalterada relativamente aos coordenadores que já a auferem.
 
-27 de janeiro de 2026. - Pela Comissão Diretiva, a Presidente, Helena Pinheiro de Azevedo.
+27 de janeiro de 2026. - Pela Comissão Diretiva, a Presidente, [nome].
 
 319965026

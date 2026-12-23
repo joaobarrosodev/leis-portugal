@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -179,7 +181,7 @@ Estabelece ainda os princípios e garantias pelos quais se rege a transferência
 
 A citada Lei, implica que se questione a estrutura orgânica interna de modo a acomodar as competências que já foram aceites, bem como as que vierem a ser transferidas por imposição legal;
 
-Em termos de impacto nos serviços, destaca-se o processo de descentralização de competências no domínio da educação, na sequência do qual transitaram, com efeitos a 1 de abril de 2022, para o mapa de pessoal do Município, todo o pessoal não docente do Agrupamento de Escolas de Trancoso, ao qual têm vindo a acrescer novos recrutamentos neste domínio para colmatar as necessidades;
+Em termos de impacto nos serviços, destaca-se o processo de descentralização de competências no domínio da educação, na sequência do qual transitaram, com efeitos a 1 de abril de 2022, para o mapa de pessoal do Município, todo o pessoal não docente do Agrupamento de Escolas [nome], ao qual têm vindo a acrescer novos recrutamentos neste domínio para colmatar as necessidades;
 
 A referida [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877) anuncia que o regime da organização dos serviços das autarquias locais, bem como o estatuto do pessoal dirigente seriam alterados e ajustados tendo em atenção o exercício das novas competências;
 

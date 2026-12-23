@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -353,7 +355,7 @@ Servidão do Aeroporto, nos termos do Decreto-Lei n.º 48542, de 24 de Agosto de
 
 Servidão radioeléctrica/radiofarol VOR/Aeroporto de Lisboa, nos termos do [Decreto Regulamentar n.º 14/85](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-1985-327116), de 25 de Fevereiro;
 
-Servidão do gasoduto de alta pressão, ramal de gás natural de Cabo Ruivo, nos termos dos Decretos-Lei n.º 374/89, de 25 de Outubro e 11/94, de 13 de Janeiro, e normas de protecção nos termos da [Portaria n.º 390/94](https://diariodarepublica.pt/dr/detalhe/portaria/390-1994-304547), de 17 de Junho;
+Servidão do gasoduto de alta pressão, ramal de gás natural de [nome], nos termos dos Decretos-Lei n.º 374/89, de 25 de Outubro e 11/94, de 13 de Janeiro, e normas de protecção nos termos da [Portaria n.º 390/94](https://diariodarepublica.pt/dr/detalhe/portaria/390-1994-304547), de 17 de Junho;
 
 Reserva Ecológica Nacional, ecossistema ribeirinho, nos termos dos Decretos-Leis n.os [93/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1990-333172), de 19 de Março, [213/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-1992-226005), de 12 de Outubro e [79/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-1995-223811), de 20 de Abril;
 

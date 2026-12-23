@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Neste sentido, onde se lê:
 
 Refª. A)
 
-Presidente: Dr. António Vitorino Pereira, Director Departamento de Educação, Cultura e Desporto, que será substituído nas suas faltas e impedimentos pelo primeiro vogal efectivo.
+Presidente: Dr. [nome], Director Departamento de Educação, Cultura e Desporto, que será substituído nas suas faltas e impedimentos pelo primeiro vogal efectivo.
 
-Vogais efectivos: Dra. Laurentina Rosado Miguel, Chefe Divisão de Acção Cultural e Paulo José Soares Guerreiro, Assistente Técnico.
+Vogais efectivos: Dra. [nome], Chefe Divisão de Acção Cultural e [nome], Assistente Técnico.
 
-Vogais suplentes: Dra. Marta Margarida Duarte Pacheco Costa, técnica superior e Dr. Vasco Manuel Oliveira Silva, Chefe Divisão de Recursos Humanos.»
+Vogais suplentes: Dra. [nome], técnica superior e Dr. [nome], Chefe Divisão de Recursos Humanos.»
 
 deve ler-se:
 
@@ -106,19 +108,19 @@ deve ler-se:
 
 Referência A):
 
-Presidente - Dr. António Vitorino Pereira, director de departamento de Educação, Cultura e Desporto, que será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente - Dr. [nome], director de departamento de Educação, Cultura e Desporto, que será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Eng.ª Paula Cristina Guia Santos Pereira, chefe de divisão de Habitação.
+Eng.ª [nome], chefe de divisão de Habitação.
 
-Eng.º Estêvão António Arsénio Duarte, chefe de divisão de Fiscalização Obras Particulares.
+Eng.º [nome], chefe de divisão de Fiscalização Obras Particulares.
 
 Vogais suplentes:
 
-Eng.º Jorge Manuel Alferes Branco, técnico superior.
+Eng.º [nome], técnico superior.
 
-Eng.ª Susana Silva Valente Chaparro, técnica superior.»
+Eng.ª [nome], técnica superior.»
 
 24 de Maio de 2010. - O Vereador do Pelouro dos Recursos Humanos, Jorge Campos.
 

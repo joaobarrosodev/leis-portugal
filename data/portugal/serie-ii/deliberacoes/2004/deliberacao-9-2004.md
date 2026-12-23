@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 # Deliberação n.º 9/2004
 
-Deliberação n.º 9/2004. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, do n.º 1 do artigo 12.º dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados em anexo ao [Decreto-Lei n.º 227/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1999-391577), de 30 de Outubro, e da [Resolução do Conselho de Ministros n.º 82/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/82-2003-692625), de 6 de Novembro, publicada em 28 de Novembro, na sequência da deliberação do conselho de administração tomada em reunião realizada em 19 de Novembro de 2003, são delegadas nos directores de estradas engenheiros Joaquim Adriano Flor de Almeida Rosa, Luís Manuel de Castro Melo, José Alberto da Cunha Martins Peixoto, Manuel Cordeiro Fernandes, Albano Costa Oliveira, José António de Almeida Gomes, Joaquim Mendes dos Santos Bilro, António Joaquim Simões Vasco, Maria de Jesus Coelho de Castro, Luís António Serrano Pinelo, Ana Paula de Sousa Tavares, Joaquim Manuel Ramos Cavalheiro, Alcindo Duarte Cordeiro, José Augusto Santana Gonçalves, António Luís Rodrigues da Cruz, Jorge Manuel da Costa Machado e António dos Anjos Lourenço Tavares Martins, no âmbito das respectivas direcções de estradas, as competências para a prática dos seguintes actos:
+Deliberação n.º 9/2004. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, do n.º 1 do artigo 12.º dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados em anexo ao [Decreto-Lei n.º 227/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1999-391577), de 30 de Outubro, e da [Resolução do Conselho de Ministros n.º 82/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/82-2003-692625), de 6 de Novembro, publicada em 28 de Novembro, na sequência da deliberação do conselho de administração tomada em reunião realizada em 19 de Novembro de 2003, são delegadas nos directores de estradas engenheiros [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], no âmbito das respectivas direcções de estradas, as competências para a prática dos seguintes actos:
 
 a) Assinar o expediente, despacho e correspondência relativa a assuntos correntes e da gestão administrativa das respectivas direcções de estradas;
 
@@ -182,4 +184,4 @@ cc) Autorizar o corte, poda ou plantação de árvores do património do IEP, co
 
 3 - São ratificados todos os actos que, no âmbito dos poderes agora delegados, tenham sido praticados pelos directores supra-identificados desde o dia 12 de Novembro de 2003 até à data da presente deliberação.
 
-19 de Novembro de 2003. - O Conselho de Administração: José Manuel Rosado Catarino, presidente - António Manuel Serrano Pinelo, vice-presidente - Rui Filipe Moura Gomes - Maria Cristina da Cunha Honório Paulino Resende Elvas - Artur José Pontvianne Homem de Trindade, vogais.
+19 de Novembro de 2003. - O Conselho de Administração: José Manuel Rosado Catarino, presidente - António Manuel Serrano Pinelo, vice-presidente - [nome] - [nome] - Artur José Pontvianne Homem de Trindade, vogais.

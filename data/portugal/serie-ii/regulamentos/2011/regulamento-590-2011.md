@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,7 +221,7 @@ Maia Follk;
 
 Bailes de Carnaval e Passagem de Ano do Clube Ana.
 
-d) Desconto de 25 % na utilização dos Bungalows da Praia Formosa, excepto no período do Festival Maré de Agosto e isenção de pagamento de taxa de utilização de Tenda no Parque de Campismo;
+d) Desconto de 25 % na utilização dos Bungalows da [nome], excepto no período do Festival Maré de Agosto e isenção de pagamento de taxa de utilização de Tenda no Parque de Campismo;
 
 e) Acesso com desconto a outras iniciativas culturais, recreativas e desportivas promovidas pela autarquia, em condições a definir em cada programa;
 

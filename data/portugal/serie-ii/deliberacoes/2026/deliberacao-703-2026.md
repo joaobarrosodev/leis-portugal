@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 Nos termos e para os efeitos da alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho e ao abrigo do previsto no artigo 12.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, torna-se público que, por deliberação do Conselho Diretivo de 26 de maio de 2026, foram designadas as coordenadoras dos técnicos superiores das áreas de diagnóstico e terapêutica, adiante identificadas, em regime de comissão de serviço, por um período de 3 anos, renovável por iguais períodos e com efeitos às datas referidas:
 
-Fátima Paula Viegas Roxo Aguiar, técnica superior das áreas de diagnóstico e terapêutica especialista, profissão de saúde ambiental da Sede (Lisboa) - 01/03/2026
+[nome], técnica superior das áreas de diagnóstico e terapêutica especialista, profissão de saúde ambiental da Sede (Lisboa) - 01/03/2026
 
-Patrícia Nair Lopes Mendes, técnica superior das áreas de diagnóstico e terapêutica, profissão de análises clínicas e saúde pública do Laboratório Regional de Saúde Pública de Braga - 26/05/2026
+[nome], técnica superior das áreas de diagnóstico e terapêutica, profissão de análises clínicas e saúde pública do Laboratório Regional de Saúde Pública de Braga - 26/05/2026
 
 19 de junho de 2026. - A Diretora de Gestão de Recursos Humanos, Paula Caires da Luz.
 

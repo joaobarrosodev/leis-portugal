@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão no [Aviso (extrato) n.º 18944/2025/2](https://di
 
 Onde se lê:
 
-«Tânia Sofia Soares Ribeiro Rodrigues»
+«[nome]»
 
 deve ler-se:
 
-«Tânia Cláudia Soares Ribeiro Rodrigues»
+«[nome]»
 
 17 de setembro de 2025. - A Vereadora do Pelouro dos Recursos Humanos, Ana Maduro, Dr.ª
 

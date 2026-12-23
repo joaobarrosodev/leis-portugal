@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2090-1919-150912
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2090-1919-150912
+  content_url: https://files.diariodarepublica.pt/1s/1919/12/24801/24592459.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:43:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: caffd9203d2911e561546874237f1abf3580908249966a884135da3ca0850345
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:43:58Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2090
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/12/24801/24592459.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/12/24801/24592459.pdf)
+
+Tendo-se suscitado dúvidas sôbre se os depósitos à ordem (ouro) e os saldos das contas correntes (ouro) podem ser levantados em ouro;
+
+Atendendo a que o artigo 5.º do decreto n.º 6:268, de
+
+2 do corrente mês, prolbe, dum modo geral, que se reali-
+
+ADIDAS NADA ARARIPINA PIAS zem quaisquer operações que envolvam transferência de ouro para fora do país;
+
+Considerando que o levantamento em ouro daqueles depósitos ou saldos só tem razão de ser quando se destine às relações internacionais, estando neste caso sujeito à concessão da licença a que se refere o 8 2.º do artigo 3.º daquele decreto :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, nos termos do artigo 14.º do mesmo decreto, declarar o seguinte:
+
+1.º Que é independente de qualquer licença o levantamento, em escudos, dos depósitos à ordem (ouro) e dos saldos das contas correntes (ouro);
+
+2.º Que o levantamento em ouro só poderá fazer-se nas condições do artigo 10.º do aludido decreto.
+
+Paços do Govêrno da República, 5 de Dezembro de 1919. —0 Ministro das Finanças, Francisco da Cunha Rêgo Chaves. -

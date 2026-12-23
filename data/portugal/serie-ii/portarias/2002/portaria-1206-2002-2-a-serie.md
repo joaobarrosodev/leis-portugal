@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Portaria n.º 1206/2002 (2.ª série). - Nos termos do artigo 145.º do [Decreto
 
 A acção dos oficiais de ligação tem um papel de decisiva importância na luta contra a criminalidade organizada de natureza transnacional, com especial incidência no combate ao tráfico de estupefacientes e crimes relacionados.
 
-Através da portaria n.º 615/2001, de 6 de Março, publicada no Diário da República, 2.ª série, n.º 76, de 30 de Março de 2001, os Ministros dos Negócios Estrangeiros e da Justiça nomearam oficial de ligação da Polícia Judiciária na República Federativa do Brasil o licenciado Teófilo Américo Santiago.
+Através da portaria n.º 615/2001, de 6 de Março, publicada no Diário da República, 2.ª série, n.º 76, de 30 de Março de 2001, os Ministros dos Negócios Estrangeiros e da Justiça nomearam oficial de ligação da Polícia Judiciária na República Federativa do Brasil o licenciado [nome].
 
 O mesmo oficial de ligação veio solicitar a interrupção da comissão de serviço em causa.
 
@@ -102,7 +104,7 @@ Assim:
 
 Manda o Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas e a Ministra da Justiça o seguinte:
 
-1.º Exoneramos, a seu pedido, o licenciado Teófilo Américo Santiago das funções de oficial de ligação da Polícia Judiciária na República Federativa do Brasil, dando por finda a sua comissão de serviço.
+1.º Exoneramos, a seu pedido, o licenciado [nome] das funções de oficial de ligação da Polícia Judiciária na República Federativa do Brasil, dando por finda a sua comissão de serviço.
 
 2.º A exoneração produz efeitos a partir do dia 19 de Junho de 2002.
 

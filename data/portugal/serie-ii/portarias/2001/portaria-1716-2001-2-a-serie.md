@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,26 +92,26 @@ Portaria n.º 1716/2001 (2.ª série). - Por portaria de 1 de Outubro de 2001 (i
 
 Infantaria:
 
-Aspirante (950893) Luís Manuel Paulico Serra Patrício.
+Aspirante ([número]) [nome].
 
-Aspirante grad. ten. (950885) Diamantino Manuel Ramos Fernandes.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (950882) Nuno Alexandre Carocha Gonçalves.
+Aspirante ([número]) [nome].
 
-Aspirante (961018) Marco Paulo Cura Marques.
+Aspirante ([número]) [nome].
 
-Aspirante (961043) Paulo Alexandre Silva Azevedo.
+Aspirante ([número]) [nome].
 
-Aspirante (961030) Ricardo Jorge Aires Fernandes.
+Aspirante ([número]) [nome].
 
 Cavalaria:
 
-Aspirante (961031) Feliciano José Pinto Amaral.
+Aspirante ([número]) [nome].
 
-Aspirante (961016) Pedro Miguel Pinto Reis.
+Aspirante ([número]) [nome].
 
-Aspirante (961029) João Carvalho Figueiredo.
+Aspirante ([número]) [nome].
 
-Aspirante (961040) Luís Filipe de Carvalho Paiva Cordeiro Dias.
+Aspirante ([número]) [nome].
 
 1 de Outubro de 2001. - O Chefe do Estado-Maior, interino, João Luís da Costa Martins Ares, COR INF.

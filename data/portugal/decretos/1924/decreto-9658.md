@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9658-1924-545415
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9658-1924-545415
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10100/06230623.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:37:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 57ceed6b620b99f730e9b60969f8553ca98d72b641e5c41fb6287b7405482937
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -90,18 +93,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:37:25Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9658
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10100/06230623.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10100/06230623.pdf)
+
+Considerando que as atribuições técnicas e de fiscalização confiadas à Direcção Geral do Trabalho e às eireunscrições industriais, como seus organismos externos, são as constantes do artigo 2.º do decreto n.º 1:177, de 1 de Dezembro de 1914, e que não tenham sido alteradas por diplomas posteriores ;
+
+Considerando que tais atribuições demandam uma enorme despesa com transportes e deslocações de funcionários, que se é certo que se fazem a bem do devido cumprimento das leis do país, também se fazem a bem da indústria nacional;
+
+Considerando que, sem encargos sensíveis para a mesma indústria, pode o Estado conseguir receita bass tante para as despesas acima mencionadas:
+
+Hei por bem, ouvido o Conselho de Ministros, tendo em vista o artigo 1.º da lei n.º 1:545, de 7 de Fevereiro de 1924, o decreto n.º 4:641, de 13 de Julho de 1918, e nos termos do n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte:
+
+Artigo 1.º Os estabelecimentos cuja superintendência ou fiscalização estejam entregues por diplomas especiais à Direcção Geral do Trabalho ou aos seus organismos externos ficam sujeitos ao pagamento dum emolumento anual da importância de 104, o qual será pago por meio de estampilha fiscal colada e devidamente inutilizada pelo chefe da respectiva circunscrigão industrial, no alvará, licença on documento especial que, em virtude da mesma superintendência ou fiscalização, lhes esteja entregue.
+
+Art, 2.º Êisse emolamento deverá Já ser satisfeito até o dia 31 de Dezembro do corrente ano, estabelecendo depois o Ministro do Trabalho, sob proposta da Direeção Geral do Trabalho, a forma é os prazos em que os diferentes estabelecimentos deverão satisfazer o emola-“mento.
+
+Art. 3.º Aquele que faltar ao pagamento do emolumento referido no artigo 1.º do presente decreto, dentro dos prazos mareados, incorrerá na multa igual ao dôbro do emolumento, também paga em estampilha fiscal, nas condições referidas no mesmo artigo 1.º
+
+Art. 4.º 40 por cento da receita a que se refere 0 artigo 1.º do presente decreto deverá ser destinada ao refórço das verbas de ajudas de custo é despesas de transportes e de material e outras despesas da Direeção Geral do Trabalho, na proporção que as conveniências dos serviços aconselharem, ounvindo-se para isso a mesma Direcção Geral. ] :
+
+Art. 3.º A Direcção Geral do Trabalho enviará trimestralmente ao Ministério das Finanças um mapa da receita cobrada em estampilhas fiscais e ocasionada pela, execução do presente decreto.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças e o Ministro do Trabalho assim o tenham entendido e façam executar. Paços do Govêrno da República, 8 de Maio de 1924. — MaxueL TEIXEIRA Goes — Álvaro Xavier de Castro — Júlio Ernesto de Lima Duque.

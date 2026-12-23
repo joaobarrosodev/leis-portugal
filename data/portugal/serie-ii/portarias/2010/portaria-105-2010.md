@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2912149:por
 title: Portaria n.º 105/2010
 short_title: null
-summary: Promoção ao posto de coronel do tenente-coronel de infantaria n.º 1840025, da GNR, Eduardo Augusto Marques Fernandes
+summary: Promoção ao posto de coronel do tenente-coronel de infantaria n.º [número], da GNR, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 105/2010
 
-Manda o Governo da República Portuguesa, pelo Ministro da Administração Interna, ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover, por escolha, ao posto de coronel, em conformidade com o previsto na alínea f) do artigo 198.º do mesmo Estatuto, o tenente-coronel de infantaria (1840025) Eduardo Augusto Marques Fernandes (do quadro da Guarda Nacional Republicana), a contar de 31 de Dezembro de 2006, de acordo com os termos conjugados na alínea c) do n.º 1 com o n.º 2, ambos do artigo 125.º do EMGNR, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, devendo nos termos da alínea d) do n.º 3 do artigo 98.º do EMGNR, ser considerado na situação de supranumerário.
+Manda o Governo da República Portuguesa, pelo Ministro da Administração Interna, ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover, por escolha, ao posto de coronel, em conformidade com o previsto na alínea f) do artigo 198.º do mesmo Estatuto, o tenente-coronel de infantaria ([número]) [nome] (do quadro da Guarda Nacional Republicana), a contar de 31 de Dezembro de 2006, de acordo com os termos conjugados na alínea c) do n.º 1 com o n.º 2, ambos do artigo 125.º do EMGNR, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, devendo nos termos da alínea d) do n.º 3 do artigo 98.º do EMGNR, ser considerado na situação de supranumerário.
 
-Este oficial deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do coronel de infantaria (1756266) Abílio Alves Barreira, por força do n.º 2 do artigo 129.º do mesmo Estatuto.
+Este oficial deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do coronel de infantaria ([número]) [nome], por força do n.º 2 do artigo 129.º do mesmo Estatuto.
 
 4 de Dezembro de 2009. - O Ministro da Administração Interna, Rui Carlos Pereira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Delegação de competências
 
-Nos termos e para os efeitos das disposições conjugadas dos artigos 9.º dos Estatutos do Instituto de Formação Turística, I. P., aprovados em anexo ao [Decreto-Lei n.º 277/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2001-626254), de 19 de Outubro, e 36.º, 37.º e 137.º, todos do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, deliberou o conselho de administração, em reunião realizada em 20 de Setembro de 2006, delegar nos directores das Escolas de Hotelaria e Turismo de Lisboa, Dr.ª Clara Freitas, do Estoril, Dr.ª Elisabete Mendes, do Algarve, Dr. Manuel Faustino, do Porto, Dr. Paulo Vaz, e no subdirector da Escola de Hotelaria e Turismo de Coimbra, Dr. José Luís Marques, a competência para autorizar, nos termos do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de Novembro, artigo 2.º, n.º 1, a condução de viaturas oficiais por funcionários ou trabalhadores da respectiva Escola.
+Nos termos e para os efeitos das disposições conjugadas dos artigos 9.º dos Estatutos do Instituto de Formação Turística, I. P., aprovados em anexo ao [Decreto-Lei n.º 277/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2001-626254), de 19 de Outubro, e 36.º, 37.º e 137.º, todos do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, deliberou o conselho de administração, em reunião realizada em 20 de Setembro de 2006, delegar nos directores das Escolas de Hotelaria e Turismo de Lisboa, Dr.ª [nome], do Estoril, Dr.ª [nome], do Algarve, Dr. [nome], do Porto, Dr. [nome], e no subdirector da Escola de Hotelaria e Turismo de Coimbra, Dr. [nome], a competência para autorizar, nos termos do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de Novembro, artigo 2.º, n.º 1, a condução de viaturas oficiais por funcionários ou trabalhadores da respectiva Escola.
 
 3 de Novembro de 2006. - A Vogal do Conselho de Administração, Cecília Silveira.

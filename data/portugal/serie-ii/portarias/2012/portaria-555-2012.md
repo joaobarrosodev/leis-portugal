@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencionados sejam promovidos ao posto que lhes vai indicado, nos termos do n.º 1 do artigo 183.º e da alínea d) do artigo 216.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazerem as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea b) do n.º 1 do artigo 217.º e no n.º 3 do artigo 254.º do mesmo Estatuto e em conformidade com o despacho n.º 9878-B/2012 de 20 de julho do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional:
 
-Quadro de Oficiais MED:
+Quadro de [nome]:
 
 Capitão:
 
-TEN MED Q 128157-H, João Filipe Gomes da Silva Tavares, HFA.
+TEN MED Q [número], [nome], HFA.
 
-TEN MED Q 130413-F, Rodolfo de Sousa Ramos Coutinho, HFA.
+TEN MED Q [número], [nome], HFA.
 
-TEN MED Q 130810-G, Marcos Tiago Lopes Cabral, DS.
+TEN MED Q [número], [nome], DS.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 
@@ -116,6 +118,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206436596

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,20 +94,20 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao regime de contrato em seguida mencionados, sejam promovidos ao posto de ASPOF, nos termos da alínea a) do n.º 1 do artigo 296.º e alínea a) do artigo 304.º, ambos do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, por terem concluído com aproveitamento a Instrução Complementar da respectiva especialidade:
 
-ASPOFG TOPS 137786 J, Rita Santos Ascenso, BA5.
+[nome] [número] J, [nome], BA5.
 
-ASPOFG TOPS 137784 B, Liliana Isabel Ferreira Marques, BA11.
+[nome] [número] B, [nome], BA11.
 
-ASPOFG TOPS 137785 L, Deodato José Ramalhais Ferreira, CZAA.
+[nome] [número] L, [nome], CZAA.
 
-ASPOFG TOPS 137788 E, Fábio Emanuel Torrado Marques, BA4.
+[nome] [número] E, [nome], BA4.
 
-ASPOFG TOPS 137789 C, Ricardo José Caeiro Apolónio, BA4.
+[nome] [número] C, [nome], BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 18 de Dezembro de 2010.
 
 Mantêm a posição remuneratória em que se encontram.
 
-3 de Novembro de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+3 de Novembro de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, [nome], TGEN/PILAV.
 
 205357302

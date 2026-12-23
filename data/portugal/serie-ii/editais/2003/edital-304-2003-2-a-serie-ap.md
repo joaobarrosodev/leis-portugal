@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -326,7 +328,7 @@ d) Na Rua de Calouste Gulbenkian;
 
 e) Na Rua de Flávio Rodrigues;
 
-f) Na Cruz de Celas e ruas confluentes;
+f) Na [nome] e ruas confluentes;
 
 g) Na zona da Solum, compreendida a norte pela Rua da Infanta D. Maria, sul, com a linha ferroviária do ramal da Lousã, este, Avenida de Fernando Namora e oeste, Rua do D. Manuel I;
 
@@ -700,7 +702,7 @@ r) Largo de José Bolito Matias, Andorinha, freguesia da Lamarosa - lugares n.os
 
 s) Largo de José da Costa Cavaleiro/Capela São Sebastião, Andorinha, freguesia da Lamarosa - lugares n.os 1 a 2;
 
-t) Entroncamento entre a Rua do Cruzeiro/Rua do Vale e Rua do Cedro, Casais de Vera Cruz, freguesia da Lamarosa - lugares n.os 1 e 2;
+t) Entroncamento entre a Rua do Cruzeiro/Rua do Vale e Rua do Cedro, [nome], freguesia da Lamarosa - lugares n.os 1 e 2;
 
 u) Largo do Cruzeiro, Ardazubre, freguesia de Lamarosa - lugar n.º 1;
 
@@ -738,7 +740,7 @@ C) Locais a que se refere o artigo 28.º - (venda de roupas, quinquilharias, cal
 
 D) Locais a que se refere o artigo 29.º - (artesanato):
 
-a) Parque da Cidade, Dr. Manuel Braga - entrada sul - lugares n.os 1 a 4;
+a) Parque da Cidade, Dr. [nome] - entrada sul - lugares n.os 1 a 4;
 
 b) Junto ao Convento de Santa-Clara-a-Nova - lugares n.os 1 e 2.
 

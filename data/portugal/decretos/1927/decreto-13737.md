@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13737-1927-689445
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13737-1927-689445
+  content_url: https://files.diariodarepublica.pt/1s/1927/06/11700/09340934.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:35:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f54e92d33fede1d09f5f4c074ba200e7b79e78c30ddf749bc65215bfa28505a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:35:56Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13737
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/06/11700/09340934.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/06/11700/09340934.pdf)
+
+Atendendo aos beneficios que, para facilidado do'trabalho das classes operárias pobres da cidade de Braga, resultam do estabelecimento de caridade e beneficência legalmente constituido existente naquela cidade e denominado Creche de Braga; e
+
+Considerando que já por lei especial do 4 de Maio do 1896 foi dispensada a Oficina de S. José de Braga do pagamento da contribuição de registo por título oncroso pela aquisição de uma casa para nela so estabelecer, e por lei especial de 21 de Julho de 1899, e, para o mesmo fim da sua instalação, foi à Creche do Santa Marinha de Vila Nova de Gaia concedida isenção do pagamento daquela contribuição ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto com fôrça de lei n.º 12:740, de 26 de Novembro do 1926, sob proposta dos Ministros do todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte: '
+
+Artigo 1.º A Creche de Braga, estabelecimento de caridade é beneficência legalmente constituído existente na cidade de Braga, é dispensada do pagamento da contribuíção de registo por título oneroso relativa À compra que pretonde fazer à Câmara Municipal da mesma cidado de Braga do prédio situado na Rua dos Congregados (Congosta da Palha), que fazia parte dos bons nacionais na posse do Ministério da Guerra e que por êsto Ministério, em tempo e de harmonia com os decretos n.º 1:057, de 18 de Novembro de 1914, o n.º* 3:834 o 4:490, rospectivamente de 12 de Fevereiro e 12 de Junho de 1918, foi vendido à mesma Câmara.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 7 de Junho de 1927. — António OsCaR pE Fragoso CarxoNA — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — Antônio Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeia—João Belo — José - Alfredo Mendes de Magalhães — Helisberto Alves Pedrosa. COS LDEDICLDO DOS DESDE

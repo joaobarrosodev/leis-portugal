@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 Torna-se Público que a Assembleia Municipal de Gondomar, por deliberação tomada na sua sessão de 28 de Abril de 2011, declarou a utilidade pública urgente da expropriação, das seguintes parcelas de terreno, que se destinam à construção do arruamento de ligação da Avenida da Conduta à Zona Industrial da Portelinha:
 
-Parcela de terreno identificada com a letra A, com a área de 49,60m2, sita na freguesia de Gondomar (S. Cosme), inscrita na matriz predial rústica sob o artigo 893, propriedade de Herdeiros de Manuel Gonçalves;
+Parcela de terreno identificada com a letra A, com a área de 49,60m2, sita na freguesia de Gondomar (S. Cosme), inscrita na matriz predial rústica sob o artigo [número], propriedade de Herdeiros de [nome];
 
-Parcela de terreno identificada com a letra B, com a área de 96,60m2, sita na freguesia de Gondomar (S. Cosme), inscrita na matriz predial rústica sob o artigo 892, propriedade de Herdeiros de Serafim Ferreira de Ascensão;
+Parcela de terreno identificada com a letra B, com a área de 96,60m2, sita na freguesia de Gondomar (S. Cosme), inscrita na matriz predial rústica sob o artigo [número], propriedade de Herdeiros de [nome];
 
-Parcela de terreno identificada com a letra C, com a área de 117,50m2, sita na freguesia de Gondomar (S. Cosme), inscrita na matriz predial rústica sob o artigo 891, propriedade de José de Castro Pereira de Sousa.
+Parcela de terreno identificada com a letra C, com a área de 117,50m2, sita na freguesia de Gondomar (S. Cosme), inscrita na matriz predial rústica sob o artigo [número], propriedade de [nome].
 
 Aquela deliberação foi emitida nos termos do que dispõe em geral o Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885) de 18 de Setembro, alterado e republicado pela [Lei n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988) de 4 de Setembro, e em especial os seus artigos 10.º e seguintes, no exercício da competência conferida nos n.º 2 e 3 do artigo 14.º do referido Código, e tem os fundamentos de facto e de direito constantes da proposta aprovada pela Câmara Municipal de Gondomar em sua reunião de 21 de Abril de 2011, e pela Assembleia Municipal de Gondomar em sua sessão de 28 de Abril de 2011.
 

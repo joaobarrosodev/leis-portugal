@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do conselho de administração do Hospital de Magalhães Lemos, E.P.E., de 7 de Abril de 2009:
 
-Autorizada a celebração do contrato de trabalho a termo resolutivo certo, com inicio em 6 de Abril de 2009 e pelo período de seis meses, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com as enfermeiras Joana Peixoto Felix Ramos, Cecília Fernandes Gomes, Clara Cristina Abreu Barros e Cristina Manuela Gomes. (Isento de fiscalização prévia do Tribunal de Contas.)
+Autorizada a celebração do contrato de trabalho a termo resolutivo certo, com inicio em 6 de Abril de 2009 e pelo período de seis meses, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com as enfermeiras [nome], [nome], [nome]. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Setembro de 2009. - A Vogal Executiva, Margarida Madalena Martins França.
 

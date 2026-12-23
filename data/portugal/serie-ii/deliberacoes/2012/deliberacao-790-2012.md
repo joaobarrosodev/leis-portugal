@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1195427:por
 title: Deliberação n.º 790/2012
 short_title: null
-summary: Nomeação, em comissão de serviço, para procuradora-geral distrital do Porto, licenciada Maria Raquel Ribeiro Pereira
-  Desterro Almeida Ferreira
+summary: Nomeação, em comissão de serviço, para procuradora-geral distrital do Porto, licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Deliberação do Conselho Superior do Ministério Público de 30 de maio de 2012:
 
-Licenciada Maria Raquel Ribeiro Pereira Desterro Almeida Ferreira - Procuradora-Geral Adjunta nomeada, em comissão de serviço, Procuradora-Geral Distrital do Porto.
+Licenciada [nome] - Procuradora-Geral Adjunta nomeada, em comissão de serviço, Procuradora-Geral Distrital do Porto.
 
 Isenta de fiscalização prévia do Tribunal de Contas.
 

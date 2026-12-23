@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos, declara-se que a [Deliberação n.º 696/2025](https://
 
 Onde se lê:
 
-«Alexandre José de Oliveira Murgueiro»
+«[nome]»
 
 deve ler-se:
 
-«Alexandre José de Oliveira Murgeiro»
+«[nome]»
 
 28 de maio de 2025. - O Presidente do Conselho Diretivo do Instituto de Informática, I. P., Luís Farrajota.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ Em reunião ordinária, realizada a 1 de junho de 2018, da câmara municipal de 
 
 Após aprovação, a proposta foi submetida, nos termos do artigo 101.º do Código do Procedimento Administrativo, a consulta pública, por um período de 30 dias, através de publicação no Boletim Municipal n.º 978 de 7 de junho de 2018 e no sítio institucional da câmara municipal de Oliveira de Azeméis.
 
-Na fase de consulta pública, de modo a dar cumprimento, ao disposto no artigo 3.º do [Decreto-Lei n.º 48/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1996-469018), de 15 de maio, com a redação que lhe foi dada por posteriores alterações, designadamente o [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, foi promovida a consulta dos serviços e seguintes entidades: Gabinete Central de Fiscalização; Núcleo de Competências Ambiente e Conservação da Natureza; Proprietários dos Estabelecimentos Comerciais denominados, Remédio Santo, Sexto Sentido e Disse-me Um Adivinho; ADICOL - Administração de Condomínios; Associação Comercial de Oliveira de Azeméis e Vale Cambra; Juventude Social-Democrata de Oliveira de Azeméis; Partido Comunista de Oliveira de Azeméis; Guarda Nacional Republicana; Sindicato dos Trabalhadores do Comércio, Escritórios e Serviços de Portugal; Sindicato dos Trabalhadores da Industria de Hotelaria, Turismo, Restaurantes e Similares; Associação Portuguesa para a Defesa do Consumidor (DECO) e Uniões e Juntas de Freguesia do Concelho.
+Na fase de consulta pública, de modo a dar cumprimento, ao disposto no artigo 3.º do [Decreto-Lei n.º 48/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1996-469018), de 15 de maio, com a redação que lhe foi dada por posteriores alterações, designadamente o [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, foi promovida a consulta dos serviços e seguintes entidades: Gabinete Central de Fiscalização; Núcleo de Competências Ambiente e Conservação da Natureza; Proprietários dos Estabelecimentos Comerciais denominados, Remédio Santo, Sexto Sentido e [nome]; ADICOL - Administração de Condomínios; Associação Comercial de Oliveira de Azeméis e Vale Cambra; Juventude Social-Democrata de Oliveira de Azeméis; Partido Comunista de Oliveira de Azeméis; Guarda Nacional Republicana; Sindicato dos Trabalhadores do Comércio, Escritórios e Serviços de Portugal; Sindicato dos Trabalhadores da Industria de Hotelaria, Turismo, Restaurantes e Similares; Associação Portuguesa para a Defesa do Consumidor (DECO) e Uniões e Juntas de Freguesia do Concelho.
 
 Face ao exposto, o Regulamento do Horário de Funcionamento dos Estabelecimentos de Venda ao Público e de Prestação de Serviços do Município de Oliveira de Azeméis foi revisto e adaptado tendo em atenção as referidas alterações legislativas, sem nunca descurar a proteção da segurança e salvaguarda da qualidade de vida e bem-estar dos munícipes, bem como os interesses económicos em presença, ponderando ainda as expectativas e os anseios da comunidade municipal.
 

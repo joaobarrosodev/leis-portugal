@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ validation:
 
 1 - Nos termos e ao abrigo do disposto na alínea d) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, faz-se público que cessaram funções, por aposentação, a 1 de setembro de 2013, os trabalhadores do Centro Hospitalar Lisboa Norte, E. P. E., seguintes:
 
-a) Acidália Maria Coelho Ribeiro Fernandes Luís - Enfermeira Graduada;
+a) [nome] - Enfermeira Graduada;
 
-b) Carlota Virgínia Teodoro Bettencourt - Enfermeira Graduada;
+b) [nome] - Enfermeira Graduada;
 
-c) Maria Helena Casanova Ambrósio Monção Leão - Enfermeira Graduada.
+c) [nome] - Enfermeira Graduada.
 
 2 - Cessou também funções na mesma data, por incapacidade, o trabalhador seguinte:
 
-a) Renato Vicente Tavares - Assistente Operacional.
+a) [nome] - Assistente Operacional.
 
 3 - Cessou ainda funções, em 30 de agosto de 2013, por limite de idade, o trabalhador seguinte:
 
-a) Francisco José Nunes Antunes - Assistente Graduado Sénior de Infecciologia.
+a) [nome] - Assistente Graduado Sénior de Infecciologia.
 
 5 de setembro de 2013. - O Diretor do Serviço de Recursos Humanos, Rogério Alexandre Branco Fernandes Costa.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1404330:por
 title: Declaração de Rectificação n.º 375/2011
 short_title: null
-summary: Rectifica dados referentes ao docente José Manuel Lima Antunes constantes do despacho n.º 6410/2010, publicado no
-  Diário da República, 2.ª série, n.º 70, de 12 de Abril de 2010
+summary: Rectifica dados referentes ao docente [nome] constantes do despacho n.º 6410/2010, publicado no Diário da República,
+  2.ª série, n.º 70, de 12 de Abril de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 375/2011
 
-Por terem sido publicados com inexactidão, no Diário da República, 2.ª série, n.º 70, de 12 de Abril de 2010, no despacho n.º 6410/2010 dados referentes ao docente José Manuel Lima Antunes, que realizou a profissionalização em serviço, no ensino público, nos termos do despacho n.º 7718/2007 (2.ª série), de 15 de Março, publicado no Diário da República, n.º 81, de 26 de Abril de 2007, rectifica-se que onde se lê:
+Por terem sido publicados com inexactidão, no Diário da República, 2.ª série, n.º 70, de 12 de Abril de 2010, no despacho n.º 6410/2010 dados referentes ao docente [nome], que realizou a profissionalização em serviço, no ensino público, nos termos do despacho n.º 7718/2007 (2.ª série), de 15 de Março, publicado no Diário da República, n.º 81, de 26 de Abril de 2007, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/02/031000000/0791807918.pdf)
 

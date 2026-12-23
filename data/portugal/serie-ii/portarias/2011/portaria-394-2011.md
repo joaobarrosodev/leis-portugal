@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ Quadro de Oficiais ADMAER
 
 Tenente, os:
 
-TENG, ADMAER, 133041, B, Elsa de Brito Alves Pereira - BALUM.
+TENG, ADMAER, [número], B, [nome] - BALUM.
 
-TENG, ADMAER, 128163, B, Marlene Jorge de Abreu Cotovio - DGMFA.
+TENG, ADMAER, [número], B, [nome] - DGMFA.
 
-ALF, ADMAER, 132998, H, Luís Filipe dos Santos Rosa - CFMTFA.
+ALF, ADMAER, [número], H, [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT2010.
 
 Os dois primeiros militares mantêm a posição remuneratória em que se encontram e o último é integrado na posição remuneratória 1 do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14OUT.
 
-31 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+31 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204370099

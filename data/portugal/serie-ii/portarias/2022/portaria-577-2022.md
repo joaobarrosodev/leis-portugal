@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ validation:
 
 # Portaria n.º 577/2022
 
-O Palacete Jardim ergue-se numa zona nobre da Covilhã, cidade de forte vocação industrial, a meio de uma encosta de declive acentuado com vista privilegiada sobre o cenográfico vale do Zêzere e o conjunto montanhoso da serra da Estrela. Foi mandado edificar na década de 20 do século xx, pelo industrial belga Joseph Bouhon, proprietário de uma das fábricas de lanifícios da cidade, segundo projeto do arquiteto Ernesto Korrodi.
+O Palacete Jardim ergue-se numa zona nobre da Covilhã, cidade de forte vocação industrial, a meio de uma encosta de declive acentuado com vista privilegiada sobre o cenográfico vale do Zêzere e o conjunto montanhoso da serra da Estrela. Foi mandado edificar na década de 20 do século xx, pelo industrial belga [nome], proprietário de uma das fábricas de lanifícios da cidade, segundo projeto do arquiteto [nome].
 
 Considerado o mais emblemático exemplar arquitetónico de Arte Nova da Covilhã, o palacete integra-se num estilo eclético e internacional, ainda que já algo anacrónico. Possui planta irregular, marcada pela disposição de alpendres e varandas salientes, e fachadas dominadas por um elaborado conjunto ornamental de gramática característica, com motivos naturais e linhas sinuosas. Nele se conjugam harmoniosamente materiais como o granito, as cerâmicas, o mármore e o ferro, representados nas fachadas em molduras, varandas, colunas e revestimentos azulejares de grande qualidade, complementados, nos interiores, por boiseries, pinturas murais e apainelados de evidente interesse decorativo.
 

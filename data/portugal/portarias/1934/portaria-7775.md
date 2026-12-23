@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7775-1934-674376
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7775-1934-674376
+  content_url: https://files.diariodarepublica.pt/1s/1934/02/03900/02320232.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:23:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 64135c9b86a0fd5d484ed8c4c092ff13c85480e08b010a839e5ecd1cdeed0d90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:23:44Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7775
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/02/03900/02320232.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/02/03900/02320232.pdf)
+
+Para cumprimento do disposto no decreto n.º 23:396, de 28 de Dezembro de 1933, na parte referente a concursos para aspirantes estagiários: munda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que se observe o seguinte:
+
+Programa
+
+Artigo 1.º A prova escrita dos concursos para aspirantes estagiários consistirá na resolução do três pontos:
+
+Redacção de ofício, auto ou nota, sendo indicados aos candidatos os elementos que deles deverão constar;
+
+Resolução de um problema aritmético que exija o conhecimento de operações sôbre quobrados e decimais e da regra de três, sendo fornecidos os elementos para O cálculo ;
+
+Preenchimento de impressos em uso nas repartições de finanças, indicando-se aos candidatos os elementos que nêles deverão ser mencionados.
+
+Art. 2.º Além dos três pontos a que se refere o artigo anterior haverá um quarto ponto sôbre lançamento e liquidação da contribuição predial ou industrial, sendo indicada aos candidatos à legislação aplicável.
+
+A resolução dêste ponto não é obrigatória, mas será tomada em consideração pelo júri para valorizar a classificação dos candidatos que o resolverem.
+
+Art. 3.º Na prestação o classificação das provas observar-so-á o disposto na portaria n.º 6:971, de 21 de Novyembro de 1930, na parte aplicável.
+
+Ministório das Finanças, 17 de Fevereiro de 1934. — O Ministro das Finanças, António de Oliveira Salazar.

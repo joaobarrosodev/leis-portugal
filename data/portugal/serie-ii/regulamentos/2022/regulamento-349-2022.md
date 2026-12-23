@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,13 +125,13 @@ Assim, a Assembleia Geral da Ordem dos Notários, reunida em Lisboa, no dia vint
 
 27.º do EON, deliberou aprovar, sob proposta da direção, ao abrigo do disposto no artigo 22.º e na alínea d) do n.º 2 do artigo 31.º, ambos do EON, o seguinte regulamento das despesas dos membros dos órgãos estatutários da Ordem dos Notários e da remuneração do exercício do cargo de bastonário:
 
-Avenida Visconde de Valmor, 19-A
+Avenida [morada]
 
-1000-290 Lisboa
+[morada] Lisboa
 
-Tel: + 351 21 346 81 76
+Tel: + [número]
 
-Fax: + 351 21 346 81 78
+Fax: + [número]
 
 E-mail: geral@notarios.pt
 

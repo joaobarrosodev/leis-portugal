@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,14 +80,13 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1421339:por
-  label: "Proposta a substituição de Carlos Manuel de Sousa Encarnação, pela RES.19/2011.21.10.2011.PCM, DR.IIS [203] de 21.10.2011\0\
-    \0"
+  label: "Proposta a substituição de [nome], pela RES.19/2011.21.10.2011.PCM, DR.IIS [203] de 21.10.2011\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/19-2011-1421339
   date: '2011-10-21'
 - type: amended_by
   target: pt:dre:1114104:por
-  label: "Proposta a substituição de Carlos Manuel Martins do Vale César por Vasco Ilídio Alves Cordeiro e de João Carlos\
-    \ Cunha e Silva por Conceição Almeida Estudante pela RES.8/2013.02.04.2013.PCM, DR.IIS [64] de 02.04.2013\0\0"
+  label: "Proposta a substituição de [nome] por [nome] por [nome] pela RES.8/2013.02.04.2013.PCM, DR.IIS [64] de 02.04.2013\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/8-2013-1114104
   date: '2013-04-02'
 article_structure:
@@ -128,7 +129,7 @@ b) Membros supletivos da Câmara das Regiões:
 
 i) João Carlos Cunha e Silva, Vice-Presidente do Governo Regional da Madeira;
 
-ii) Rodrigo Vasconcelos de Oliveira, subsecretário regional dos Assuntos Europeus e Cooperação Externa e membro do Governo Regional dos Açores;
+ii) [nome], subsecretário regional dos Assuntos Europeus e Cooperação Externa e membro do Governo Regional dos Açores;
 
 iii) Joana Fernanda Ferreira Lima, presidente da Câmara Municipal da Trofa e membro da Junta Metropolitana do Porto.
 
@@ -138,7 +139,7 @@ i) Artur Ryder Torres Pereira, presidente da Assembleia Municipal de Sousel;
 
 ii) Jorge Pulido Valente, presidente da Câmara Municipal de Beja;
 
-iii) Armando Manuel Diniz Vieira, presidente do conselho directivo da Associação Nacional de Freguesias (ANAFRE);
+iii) [nome], presidente do conselho directivo da Associação Nacional de Freguesias (ANAFRE);
 
 d) Membros supletivos da Câmara dos Poderes Locais:
 
@@ -148,7 +149,7 @@ ii) Júlia Paula Pires Pereira Costa, presidente da Câmara Municipal de Caminha
 
 iii) Fernanda Maria Pereira Asseiceira, presidente da Câmara Municipal de Alcanena;
 
-iv) Maria Elisabete Ferreira Correia de Matos, vice-presidente do Conselho Directivo da ANAFRE.
+iv) [nome], vice-presidente do Conselho Directivo da ANAFRE.
 
 11 de Março de 2010. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 

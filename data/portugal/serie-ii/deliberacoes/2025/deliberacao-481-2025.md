@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:913223425:por
 title: Deliberação n.º 481/2025
 short_title: null
-summary: Nomeação da mestre Joana Rita Lopes Figueiredo Bicho Marques, em regime de ­substituição, como diretora da Direção
-  de Serviços de Acolhimento.
+summary: Nomeação da mestre [nome], em regime de substituição, como diretora da Direção de Serviços de Acolhimento.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 28 de novembro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da mestre Joana Rita Lopes Figueiredo Bicho Marques, em regime de substituição, como Diretora da Direção de Serviços de Acolhimento, na dependência hierárquica do Conselho Diretivo da AIMA, I. P..
+1 - Proceder à nomeação da mestre [nome], em regime de substituição, como Diretora da Direção de Serviços de Acolhimento, na dependência hierárquica do Conselho Diretivo da AIMA, I. P..
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora da Direção de Serviços de Acolhimento, o cargo de dirigente intermédio de 2.º grau.
 
@@ -113,9 +114,9 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 28 de novembro de 2
 
 1 - Identificação
 
-Nome: Joana Rita Lopes Figueiredo Bicho Marques
+Nome: [nome]
 
-Data de nascimento: 15/06/1983
+Data de nascimento: [data]
 
 Naturalidade: Almada, Portugal
 

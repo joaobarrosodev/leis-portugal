@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16302-1957-277139
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16302-1957-277139
+  content_url: https://files.diariodarepublica.pt/1s/1957/05/12200/05530554.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:22:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5ff8b3241b86b4e8f09b8a1ae3f644951e6b5408c6be6d6c70bfec743fff40f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:22:37Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16302
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/05/12200/05530554.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/05/12200/05530554.pdf)
+
+Nos termos do disposto no artigo 3.º do Decreto-Lei n.º 31 913, de 12 de Março de 1942, no § 1.º do artigo 88.º e artigo 170.º do Decreto-Lei n.º 85 108, de 7 de Novembro de 1945:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Interior, que o pessoal não compreendido no quadro da delegação do Instituto Superior de Higiene Dr. Ricardo Jorge no Porto seja distribuído pelo seguinte mapa:
+
+Vencimento Número segundo o de talo roria o artigo 12. fancio- Categorias do nários Decreto-Loi n.º 26 115 a) Pessoal administrativo :
+
+1 Terceiro-oficial +... ...c<cc cc... Q 1 Escriturário de 1.º classe . E) 1 Dactilógrafo. . +... ... Jv b) Pessoal técnico e auxiliar técnico :
+
+8 Quimicos-analistas. . .... cc ce. P 1 Bacteriologista-analista . ...... P 4 Preparadores . ...... R c) Pessoal menor:
+
+1 Contínuo de 2.º classe ......ce.s. X 3 Auxiliares de limpeza ....cccc o. VÁ O mapa de péssoal aprovado por esta portaria substitui o mapa aprovado pela Portaria n.º 15 157, de 15 de Dezembro de 1954.
+
+Ministério do Interior, 27 de Maio de 1957. — O Ministro do Interior, Joaquim Trigo de Negreiros.
+
+MINISTÉRIOS DO INTERIOR E DAS FINANÇAS

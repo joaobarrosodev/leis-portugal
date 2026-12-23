@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 790/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 5 de Janeiro de 2001:
 
-Maria Helena Ribeiro Morais Caldas Portela, chefe de serviço de medicina física e reabilitação do quadro do Hospital de D. Estefânia - autorizado o destacamento para a Direcção-Geral da Saúde, ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a a 11 de Janeiro de 2001.
+[nome], chefe de serviço de medicina física e reabilitação do quadro do Hospital de D. Estefânia - autorizado o destacamento para a Direcção-Geral da Saúde, ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a a 11 de Janeiro de 2001.
 
 28 de Março de 2001. - O Presidente do Conselho de Administração, Luís Nunes.

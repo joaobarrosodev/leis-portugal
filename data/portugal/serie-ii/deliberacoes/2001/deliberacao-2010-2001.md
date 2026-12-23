@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 2010/2001
 
-Deliberação n.º 2010/2001. - A firma Sociedade Farmacêutica Gestafarma Lda. (Laboratório Franco-Português), é titular da autorização de introdução no mercado (AIM) do medicamento Complexo B forte, solução injectável, concedida em 3 de Março de 1954, consubstanciada na autorização com o registo n.º 9847509.
+Deliberação n.º 2010/2001. - A firma Sociedade Farmacêutica [nome]. (Laboratório Franco-Português), é titular da autorização de introdução no mercado (AIM) do medicamento Complexo B forte, solução injectável, concedida em 3 de Março de 1954, consubstanciada na autorização com o registo n.º 9847509.
 
 A titular da AIM vem declarar que, em sede de validação da base de dados de medicamentos do INFARMED, deixou de ter interesse no medicamento Complexo B forte, solução injectável, na apresentação de ampola de 6 unidades.
 
-Assim, face ao declarado pela firma Sociedade Farmacêutica Gestafarma Lda. (Laboratório Franco-Português), e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Complexo B forte, solução injectável, consubstanciada no registo n.º 9847509, e anular o respectivo registo no INFARMED.
+Assim, face ao declarado pela firma Sociedade Farmacêutica [nome]. (Laboratório Franco-Português), e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Complexo B forte, solução injectável, consubstanciada no registo n.º 9847509, e anular o respectivo registo no INFARMED.
 
 8 de Outubro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1877/2004 - AP. - Por deliberação de 30 de Agosto de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Marta Cristina Pinto Pinheiro Monteiro - celebrado contrato de trabalho a termo certo como técnica superior de 2.ª classe pelo período de três meses, trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com início em 1 de Setembro de 2004.
+[nome] - celebrado contrato de trabalho a termo certo como técnica superior de 2.ª classe pelo período de três meses, trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com início em 1 de Setembro de 2004.
 
 6 de Setembro de 2004. - Pelo Conselho de Administração, o Vogal, José R. Rodrigues.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1772/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 27 de Junho de 2001:
 
-Custódio Alexandre Simões do Nascimento Dias - contratado ao abrigo do disposto no artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo prazo de seis meses, renovável por iguais períodos, se necessário, até ao máximo de dois anos, para exercer funções de operário da carreira de carpinteiro, remuneração correspondente ao índice 134, com início em 1 de Julho de 2001. (Isenta de visto do Tribunal de Contas.)
+[nome] - contratado ao abrigo do disposto no artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo prazo de seis meses, renovável por iguais períodos, se necessário, até ao máximo de dois anos, para exercer funções de operário da carreira de carpinteiro, remuneração correspondente ao índice 134, com início em 1 de Julho de 2001. (Isenta de visto do Tribunal de Contas.)
 
 10 de Setembro de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

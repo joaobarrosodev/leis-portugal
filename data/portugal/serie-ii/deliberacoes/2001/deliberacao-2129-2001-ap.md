@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 2129/2001 - AP. - Por deliberação de 6 de Novembro de 2001 
 
 Autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), no período de 5 de Novembro a 31 de Dezembro de 2001, com os seguintes enfermeiros do serviço de bloco operatório central:
 
-Cecília dos Santos Pacheco.
+[nome].
 
-Laura Cláudia Fernandes Guimarães.
+[nome].
 
-Lucas Pereira Carvalho Sampaio.
+[nome].
 
-Sandra Maria Paiva de Oliveira Fernandes.
+[nome].
 
 8 de Novembro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

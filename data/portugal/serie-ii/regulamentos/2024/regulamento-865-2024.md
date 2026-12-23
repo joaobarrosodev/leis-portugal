@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1017,7 +1019,7 @@ b) Assegurar a gestão e supervisionar a higienização e limpeza dos Alojamento
 
 c) Fazer cumprir as Normas de Funcionamento do Alojamento de Emergência e Transição.
 
-2 - Compete aos residentes em Alojamentos Temporários:
+2 - Compete aos residentes em [morada]:
 
 a) Cumprir as normas de funcionamento e horários estabelecidos;
 

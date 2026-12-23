@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:21113
 title: Autorização da CNPD n.º 153/2010
 short_title: null
-summary: CONCEIÇÃO DE JESUS NUNES FERNANDES LOPES — estudo observacional, multicentrico, de seguimento retrospectivo e propestivo
-  de doentes com doença de Gaucher, designado por Gaucher Registry…
+summary: '[nome] — estudo observacional, multicentrico, de seguimento retrospectivo e propestivo de doentes com doença de
+  Gaucher, designado por Gaucher Registry…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CONCEIÇÃO DE JESUS NUNES FERNANDES LOPES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 10113/2009
 AUTORIZAÇÃO N.°/ 53/2010
-Conceição de Jesus Nunes Fernandes Lopes, na qualidade de representante do responsável Genzyme Corporation, com sede nos EUA, veio notificar à CNPD um tratamento de dados pessoais relativo a um estudo observacional, multicêntrico, de seguimento retrospectivo e prospectivo de doentes com Doença de Gaucher, designado por Gaucher Registry.
+[nome], na qualidade de representante do responsável Genzyme Corporation, com sede nos EUA, veio notificar à CNPD um tratamento de dados pessoais relativo a um estudo observacional, multicêntrico, de seguimento retrospectivo e prospectivo de doentes com Doença de Gaucher, designado por Gaucher Registry.
 A Etrials Worldwide, Inc, organização de investigação clínica, com sede nos EUA, é a entidade subcontratada para assegurar o arquivo, gestão e estrutura informática do
 Gaucher Registry.
 O estudo consiste no registo genético observacional obtido em consultas de rotina e, em casos seleccionados, o preenchimento de questionários de qualidade de vida e/ou avaliação de dor.
@@ -121,7 +121,7 @@ DE PROTECÇAO DE DADOS
 Verifica-se que a declaração de consentimento junta aos autos não cumpre os requisitos legais. Com efeito, para o tratamento de dados pessoais impõe a lei que seja garantido ao titular o direito de informação previsto no art°10 da Lei n.° 67/98 e que o consentimento seja, ainda, livre, específico expresso e escrito.
 Deve o responsável alterar a referida declaração de forma a garantir a obtenção do consentimento nos termos descritos na Deliberação n.º 227 /2007
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Conceição de Jesus Nunes Fernandes Lopes, na qualidade de representante do responsável Genzyme Corporation,
+Responsável pelo tratamento: [nome], na qualidade de representante do responsável Genzyme Corporation,
 Finalidade: estudo observacional, multicêntrico, de seguimento retrospectivo e prospectivo de doentes com Doença de Gaucher, designado por Gaucher Registry.
 Categoria de Dados pessoais tratados: número de identificação no registo, três iniciais do nome, data da obtenção do consentimento, data de nascimento, género, etnia, número de familiares com a doença diagnosticada, data do diagnóstico, genotipo, existência e características dos sintomas, verificação da terapia enzimática de substituição, história clínica, dados antropométricos, exames complementares de diagnóstico e episódios verificados. Será solicitado ao titular o preenchimento de formulários relativos à qualidade de vida e auto avaliação do estado de saúde, assim como um inventário da dor.
 Para as crianças serão aplicados questionários relativo às funções físicas, emocionais e sociais, incluindo escolares.

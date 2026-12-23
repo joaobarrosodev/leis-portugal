@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -240,7 +242,7 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
 É republicado em anexo o [Regulamento n.º 851/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/851-2015-72927255), de 17 de dezembro.
 
-3 de fevereiro de 2017. - O Conselho de Administração da Entidade Nacional para o Mercado de Combustíveis E. P. E., Filipe Meirinho, Presidente, e José Reis, Vogal Executivo.
+3 de fevereiro de 2017. - O Conselho de Administração da Entidade Nacional para o Mercado de Combustíveis E. P. E., [nome], Presidente, e [nome], Vogal Executivo.
 
 ## ANEXO — (a que se refere o artigo 4.º)
 

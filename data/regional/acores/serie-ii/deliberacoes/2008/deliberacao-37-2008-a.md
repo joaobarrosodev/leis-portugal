@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1189774:por
 title: Deliberação n.º 37/2008/A
 short_title: null
-summary: Licença sem vencimento - Luís Miguel Martins Vale Cordeiro
+summary: Licença sem vencimento - [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 37/2008/A
 
-Por despacho de 29 de Maio de 2008 de SS. Ex.ª o Secretário Regional dos Assuntos Sociais e por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada, E.P.E de 09 de Abril de 2008, autorizado a renovação da licença sem vencimento por um ano com efeitos a 15 de Junho de 2008 ao Técnico de Fisioterapia de 2.ª classe, Luís Miguel Martins do Vale Cordeiro.
+Por despacho de 29 de Maio de 2008 de SS. Ex.ª o Secretário Regional dos Assuntos Sociais e por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada, E.P.E de 09 de Abril de 2008, autorizado a renovação da licença sem vencimento por um ano com efeitos a 15 de Junho de 2008 ao Técnico de Fisioterapia de 2.ª classe, [nome].
 
 4 de Junho de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

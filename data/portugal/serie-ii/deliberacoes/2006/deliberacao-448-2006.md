@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,59 +88,59 @@ Deliberação n.º 448/2006. - Por deliberação do conselho de administração 
 
 1 de Dezembro de 2005:
 
-Fátima Cristina Oliveira Silva Pinho, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
 2 de Dezembro de 2005:
 
-Maria Adelaide Coelho Ribeiro, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Paula Maria Coelho Xavier Sampaio Correia, enfermeira graduada.
+[nome], enfermeira graduada.
 
 12 de Dezembro de 2005:
 
-Paula Maria Carmo Peixoto Cardoso Fonseca, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
 1 de Janeiro de 2006:
 
-Laurentina Silva Ferreira, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Graça Damásio Castro, enfermeira graduada.
+[nome], enfermeira graduada.
 
 3 de Janeiro de 2006:
 
-Luísa Maria Pires Cunha, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Helena Silva Festas Maia, enfermeira graduada.
+[nome], enfermeira graduada.
 
 23 de Janeiro de 2006:
 
-Maria Manuela Vieira Martins Borges, enfermeira supervisora.
+[nome], enfermeira supervisora.
 
 26 de Janeiro de 2006:
 
-Elisabete Conde Pinto Moura, enfermeira especialista.
+[nome], enfermeira especialista.
 
 1 de Fevereiro de 2006:
 
-Lúcia Graça Fernandes Pinto, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Renato António Gomes Pinto, enfermeiro-chefe.
+[nome], enfermeiro-chefe.
 
 4 de Fevereiro de 2006:
 
-Maria Conceição Marques Ferreira, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
 16 de Fevereiro de 2006:
 
-Maria Teresa Valente Matos, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
 1 de Março de 2006:
 
-Maria Fátima Sousa Campos, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Helena Ferreira Vieira Domingues, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Fernanda Dias Vieira, enfermeira especialista.
+[nome], enfermeira especialista.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

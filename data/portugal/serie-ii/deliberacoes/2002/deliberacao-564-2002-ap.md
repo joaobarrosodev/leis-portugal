@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Deliberação n.º 564/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 31 de Outubro de 2001, foram contratadas, ao abrigo do disposto no artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo prazo de seis meses, eventualmente renovável por iguais períodos, se necessário, até ao máximo de dois anos, para exercer funções de enfermeiro, renumeração correspondente ao índice 110 da carreira de enfermagem, com início a partir de 3 de Dezembro de 2001:
 
-Carla Patrícia Machado Alves.
+[nome].
 
-Maria João Bogas Chapeira.
+[nome].
 
-Vera Lúcia de Sá Figueiredo Gomes.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Regulamento n.º 57/2021
 
-Artur Manuel Rodrigues Nunes Dr., Presidente da Câmara Municipal de Miranda do Douro, no uso das competências que lhe são conferidas pelas alínea b) do n.º 1 do artigo 35.º, conjugado com os n.os 1 e 2 do artigo 56.º, todos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, torna público que, por deliberação da Câmara Municipal de Miranda do Douro tomada sua reunião ordinária de 02 de outubro de 2020 e deliberação da Assembleia Municipal de Miranda do Douro, tomada em sessão ordinária realizada no dia 13 de outubro de 2020, deliberaram aprovar em definitivo o Regulamento do Ecocentro Micológico da Terra de Miranda, cujo o Projeto foi aprovado na reunião ordinária da Câmara Municipal realizada no dia 06 de março de 2020 e deliberado pela Assembleia Municipal de Miranda do Douro na sua sessão ordinária de 30 de abril de 2020, sendo tal Projeto publicado na 2.ª serie do Diário da República n.º 157, de 13 de agosto de 2020, para efeitos de consulta pública nos termos dos artigos 100.º e 101.º, do Código do Procedimento Administrativo, aprovado por [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro.
+[nome]., Presidente da Câmara Municipal de Miranda do Douro, no uso das competências que lhe são conferidas pelas alínea b) do n.º 1 do artigo 35.º, conjugado com os n.os 1 e 2 do artigo 56.º, todos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, torna público que, por deliberação da Câmara Municipal de Miranda do Douro tomada sua reunião ordinária de 02 de outubro de 2020 e deliberação da Assembleia Municipal de Miranda do Douro, tomada em sessão ordinária realizada no dia 13 de outubro de 2020, deliberaram aprovar em definitivo o Regulamento do Ecocentro Micológico da Terra de Miranda, cujo o Projeto foi aprovado na reunião ordinária da Câmara Municipal realizada no dia 06 de março de 2020 e deliberado pela Assembleia Municipal de Miranda do Douro na sua sessão ordinária de 30 de abril de 2020, sendo tal Projeto publicado na 2.ª serie do Diário da República n.º 157, de 13 de agosto de 2020, para efeitos de consulta pública nos termos dos artigos 100.º e 101.º, do Código do Procedimento Administrativo, aprovado por [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro.
 
 5 de janeiro de 2021. - O Presidente da Câmara Municipal de Miranda do Douro, Dr. Artur Manuel Rodrigues Nunes.
 

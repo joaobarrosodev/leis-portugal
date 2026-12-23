@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:183230570:por
 title: Deliberação n.º 578/2022
 short_title: null
-summary: Designação da licenciada Maria Carolina Fernandes Estróia Gonçalves para exercer, em regime de substituição, o cargo
-  de diretora de serviços de Cooperação Bilateral
+summary: Designação da licenciada [nome] para exercer, em regime de substituição, o cargo de diretora de serviços de Cooperação
+  Bilateral
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o cargo de Diretor de Serviços de Cooperação Bilateral vai ficar vago, por força da cessação de funções da sua dirigente e atenta a importância das competências que lhe estão cometidas, torna-se necessário proceder à designação de Diretor de Serviços, em regime de substituição, no referido cargo, de forma a assegurar o funcionamento eficiente daquela unidade orgânica;
 
-Considerando que a licenciada Maria Carolina Fernandes Estróia Gonçalves possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular, anexa à presente deliberação, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 17 de março de 2022, deliberou:
+Considerando que a licenciada [nome] possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular, anexa à presente deliberação, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 17 de março de 2022, deliberou:
 
-1 - Designar a licenciada Maria Carolina Fernandes Estróia Gonçalves, técnica superior do mapa de pessoal do Camões - Instituto da Cooperação e da Língua, I. P., para exercer, em regime de substituição, o cargo de Diretora de Serviços de Cooperação Bilateral.
+1 - Designar a licenciada [nome], técnica superior do mapa de pessoal do Camões - Instituto da Cooperação e da Língua, I. P., para exercer, em regime de substituição, o cargo de Diretora de Serviços de Cooperação Bilateral.
 
 2 - Em consequência da designação prevista no número anterior cessa, em 31 de março de 2022, a sua designação, em regime de substituição, no cargo de Chefe da Divisão de Parcerias Estratégicas, efetuada através da [Deliberação n.º 1407/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/1407-2018-117457570), publicada no Diário da República, 2.ª série, n.º 245, de 20 de dezembro.
 
@@ -107,28 +109,6 @@ Considerando que a licenciada Maria Carolina Fernandes Estróia Gonçalves possu
 
 Nota curricular
 
-Nome: Maria Carolina Fernandes Estróia Gonçalves
-
-Data de Nascimento: 25 de outubro de 1972
-
-Formação Académica
-
-Parte curricular do Mestrado em Desenvolvimento e Cooperação pelo ISEG. Universidade Técnica de Lisboa, 2000.
-
-Licenciatura em Ciências do Desenvolvimento e Cooperação. Universidade Moderna, 1995. Bom conhecimento de Inglês, escrito e falado, com o nível 5 da Oxford School de Lisboa.
-
-Experiência Profissional
-
-De setembro de 2018 a março de 2022 Chefe de Divisão das Parcerias Estratégicas da Direção de Serviços de Cooperação Multilateral e Europeia no Camões - Instituto da Cooperação e da Língua, I. P., sendo responsável pelas matérias e projetos relacionados com a cooperação delegada, cooperação triangular e envolvimento do setor privado no desenvolvimento.
-
-De janeiro a agosto de 2018 Técnica Superior na Divisão de Assuntos Bilaterais da Direção de Serviços de Cooperação do Camões - Instituto da Cooperação e da Língua, I. P., acompanhando um projeto de cooperação delegada em Angola e, a cooperação bilateral com aquele principal país parceiro da Cooperação Portuguesa.
-
-De outubro de 2012 a janeiro de 2018 Técnica Superior no Gabinete de Avaliação e Auditoria do Camões - Instituto da Cooperação e da Língua, I. P., desempenhando funções na área da avaliação, nomeadamente avaliação de programas e projetos de cooperação, documentos de reflexão e discussões internacionais sobre avaliação; e auditoria, nomeadamente na elaboração e acompanhamento do Plano de Gestão do Risco incluindo o Risco de Corrupção e Infrações Conexas.
-
-De agosto a outubro de 2012 Técnica Superior na Direção de Serviços dos Assuntos Multilaterais do Camões - Instituto da Cooperação e da Língua, I. P., acompanhando os assuntos relacionados com o CAD/OCDE e Centro de Desenvolvimento da OCDE.
-
-De dezembro de 2005 a julho de 2012 Chefe de Divisão dos Assuntos Multilaterais do Instituto Português de Apoio ao Desenvolvimento, I. P., sendo responsável pelas matérias relacionadas com as Nações Unidas, OCDE/CAD, CPLP, Ibero-Americana e Fundo Global de combate ao HIV/SIDA.
-
-De fevereiro de 1996 a dezembro de 2005 Técnica Superior na Direção de Serviços de Assuntos Europeus e Multilaterais no Instituto da Cooperação Portuguesa e, a partir de 2003, no Instituto Português de Apoio ao Desenvolvimento, I. P., responsável pelo acompanhamento dos trabalhos no âmbito dos diferentes grupos de trabalho do CAD/OCDE, Centro de Desenvolvimento da OCDE e Trust Funds junto do PNUD e da UNESCO.
+[…]
 
 315271321

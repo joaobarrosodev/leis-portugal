@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ A [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/18
 
 Assim, e por despacho do Conselho de Direção, ouvido o Conselho Científico e Conselho Pedagógico, é aprovado o Regulamento dos Regimes de Reingresso e Mudança Par Instituição/Curso, aplicável aos cursos de licenciatura e aos ciclos de estudos integrados conducentes ao grau de mestre da Escola Superior Gallaecia.
 
-3 de maio de 2017. - O Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, Mariana Rita Alberto Rosado Correia.
+3 de maio de 2017. - O Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, [nome].
 
 ###### Artigo 1.º — Objeto
 
@@ -204,7 +206,7 @@ a) Preenchimento do formulário de candidatura;
 
 b) Documento de identificação (B.I., Cartão de Cidadão ou Passaporte);
 
-c) Ficha dos exames nacionais do ensino secundário, emitida pelo Ministério da Educação (Ficha ENES);
+c) Ficha dos exames nacionais do ensino secundário, emitida pelo Ministério da Educação ([nome]);
 
 d) Documento comprovativo de matrícula e inscrição do estabelecimento de ensino superior em que esteve inscrito;
 

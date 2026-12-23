@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2265928:por
 title: Portaria n.º 31/2008
 short_title: null
-summary: Promoção ao posto de ASPOF do ASPOFG TOCART 134432-D, Nuno Alexandre Tampinhas Oriola
+summary: Promoção ao posto de [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Manda o Chefe do Estado-Maior da Força Aérea, que o militar destinado ao regim
 
 TOCART:
 
-ASPOFG TOCART 134432 D Nuno Alexandre Tampinhas Oriola BA11
+ASPOFG TOCART [número] D [nome] BA11
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do ASPOF TOCART 134436-G Catarina Isabel de Jesus Maurício da BA4.
+Fica colocado na lista de antiguidade imediatamente à esquerda do ASPOF TOCART [número] [nome] da BA4.
 
 Conta a antiguidade e os efeitos administrativos desde 08JUL06.
 
-19 de Outubro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+19 de Outubro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

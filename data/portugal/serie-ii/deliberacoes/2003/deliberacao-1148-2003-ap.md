@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1148/2003 - AP. - Por deliberações de 16 de Julho de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo e de 19 de Maio de 2003 do conselho de administração da Administração Regional de Saúde do Centro, por subdelegação:
 
-Isabel Maria Lopes Afonso Borralho, auxiliar de apoio e vigilância, pertencente ao quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal - autorizada a sua transferência para o Centro de Saúde de Fernão de Magalhães, em lugar vago e nunca provido do quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância, pertencente ao quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal - autorizada a sua transferência para o Centro de Saúde de Fernão de Magalhães, em lugar vago e nunca provido do quadro de pessoal da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Agosto de 2003. - Pelo Coordenador, a Directora de Serviços, Adelaide Maria Carvalho China.

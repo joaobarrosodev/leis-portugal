@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2497843:por
 title: Deliberação n.º 1692/2009
 short_title: null
-summary: Mobilidade interna intercarreiras para a categoria de assistente técnico de Paula Maria Pereira de Brito
+summary: Mobilidade interna intercarreiras para a categoria de assistente técnico de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de administração da Maternidade Dr. Alfredo da Costa de 28-04-2009, proferida por competência própria:
 
-Nos termos dos artigos 60.º a 64.º da Lei 12-A/2008 de 27 de Fevereiro - Paula Maria Pereira de Brito, com a categoria de Assistente Operacional do Mapa de Pessoal desta Maternidade, passa, em regime de mobilidade interna intercarreiras, a exercer funções com a categoria de Assistente Técnico da carreira geral de Assistente Técnico - 1.ª posição remuneratória - nível remuneratório 5 a que corresponde a remuneração mensal de 683,13 (euro), com efeitos reportados a 01 de Maio de 2009 e pelo período de um ano.
+Nos termos dos artigos 60.º a 64.º da Lei 12-A/2008 de 27 de Fevereiro - [nome], com a categoria de Assistente Operacional do Mapa de Pessoal desta Maternidade, passa, em regime de mobilidade interna intercarreiras, a exercer funções com a categoria de Assistente Técnico da carreira geral de Assistente Técnico - 1.ª posição remuneratória - nível remuneratório 5 a que corresponde a remuneração mensal de 683,13 (euro), com efeitos reportados a 01 de Maio de 2009 e pelo período de um ano.
 
 12 de Junho de 2009. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.
 

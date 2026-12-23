@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15737-1956-305850
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15737-1956-305850
+  content_url: https://files.diariodarepublica.pt/1s/1956/02/03600/02320232.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 828dbef75f07cda8dfe964cfe24f682d3a8202f7e1b61d879022b0e52c473601
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,72 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:02Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15737
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/02/03600/02320232.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/02/03600/02320232.pdf)
+
+Os fenómenos políticos e sociais ocorridos em territórios ultramarinos ou com eles relacionados apresentam hoje facetas tão especializadas e importantes que se torna necessário centralizar o seu conhecimento e apreciação em organismo próprio, de carácter científico.
+
+Interessa-nos particularmente ter consciência dos fundamentos e métodos da actuação portuguesa, sob aqueles aspectos, nos territórios ultramarinos e dos resultados por ela atingidos, para que o seu confronto com os similares estrangeiros não seja feito em bases puramente empíricas.
+
+Julgando-se que estas finalidades se enquadram nas investigações que o Ministério do Últramar deve realizar, através da Junta das Missões Geográficas e de Investigações Científicas do Ultramar:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1.º É criado na Junta das Missões Geográficas e de Investigações do Ultramar o Centro de Estudos Políticos e Sociais, com o fim de coordenar, estimular e promover o estudo dos fenómenos políticos e sociais verificados em comunidades formadas em territórios ultramarinos ou relacionados com estas, observando e expondo especialmente os fundamentos, características e resultados da acção desenvolvida pelos portugueses no ultramar.
+
+§ único. Nas atribuições referidas neste número incluem-se designadamente :
+
+au) Os estudos de demografia do ultramar português; b) O estudo das doutrinas e orientações estrangeiras ou internacionais que visem territórios ultramarinos ou neles. possam ter projecção;
+
+c) Ôs estudos de antropologia cultural que não estiverem atribuídos a outro organismo.
+
+2.º Para a efectivação dos objectivos referidos no nómero anterior, compete especialmente ao Centro:
+
+a) Estabelecer e executar planos de investigação ou adoptar e auxiliar planos em curso, que se afigurem particularmente importantes ;
+
+b) Estudar e discutir trabalhos de vogais ou estudiosos apresentados ao Centro;
+
+c) Organizar missões de estudo e de especialização; d) Estabelecer e assegurar relações com instituições congéneres, nacionais ou estrangeiras;
+
+e) Colaborar com o Instituto Superior de Estudos Ultramarinos e outras instituições de fins conexos com os seus ;
+
+ff) Recolher, actualizar e conservar a documentação que possa concorrer para auxiliar e desenvolver aquelas investigações ;
+
+g) Realizar inquéritos de âmbito nacional ou internacional ;
+
+h) Subsidiar investigações e conceder bolsas de estudo ; +) Promover a publicação dos resultados das investigações, dos trabalhos dos vogais ou de outras obras que julgue incluídas nos seus fins.
+
+8 1.º Não podem ser concedidos a investigadores subsídios com carácter permanente.
+
+§ 2.º A publicação referida na alinea f) deste número poderá ser feita em colaboração com a Agência-Geral do Ultramar, nos termos que forem estabelecidos pelo Ministro do Ultramar.
+
+3.º O Centro é constituído pelos vogais, investigadores, estagiários, tirocinantes, pessoal técnico e auxiliar.
+
+8 único. O pessoal será admitido por despacho ministerial, sob proposta fundamentada da Comissão Executiva da Junta.
+
+4.º São vogais do .Centro as individualidades nacionais ou e-trangeiras notáveis pela acção desenvolvida ou estudos realizados, nas matérias abrangidas por aquele, que forem nomeadas pelo Ministro do Ultramar, sob proposta da Junta. :
+
+8 1.º O número de vogais do Centro não pode exceder cinquenta.
+
+8 2.º As funções de vogal do Centro são gratuitas. 5.º O director do Centro é nomeado pelo Ministro do Ultramar, sob proposta da Junta, de entre os vogais de nacionalidade portuguesa que em instituições de ensino superior professem matérias relacionadas com os fins do Centro.
+
+& único. O director do Centro perceberá uma gratificação, fixada pelo Ministro do Ultramar, sob proposta da Junta.
+
+6.º Haverá no Centro um conselho orientador, formado por sete dos seus vogais, designados pela Junta, ao qual competirá pronunciar-se sobre os planos de actuação e concessão de subsídios e de bolsas de estudo.
+
+Ministério do Ultramar, 18 de Fevereiro de 1956.— O Ministro do Ultrumar, Raul Jorge Rodrigues Ventura.

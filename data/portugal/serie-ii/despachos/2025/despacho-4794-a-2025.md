@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:915631957:por
 title: Despacho n.º 4794-A/2025
 short_title: null
-summary: Subdelegação de poderes no diretor do Centro Jurídico do Estado, Joaquim Pedro Formigal Cardoso da Costa.
+summary: Subdelegação de poderes no diretor do Centro Jurídico do Estado, [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ validation:
 
 # Despacho n.º 4794-A/2025
 
-1 - Ao abrigo do disposto no n.º 1 do artigo 44.º e nos artigos 46.º e 47.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual (CPA), no n.º 2 do artigo 6.º e no artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, na alínea b) do n.º 6 do artigo 14.º do Regime de Organização e Funcionamento do XXIV Governo Constitucional (ROFG), aprovado pelo [Decreto-Lei n.º 32/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), de 10 de maio, na sua redação atual, e nos Despachos n.os 1277/2025, de 29 de janeiro, e 4742/2025, de 21 de abril, subdelego no diretor do Centro Jurídico do Estado, Joaquim Pedro Formigal Cardoso da Costa, com faculdade de subdelegação nos subdiretores, a competência para a prática dos seguintes atos, no âmbito do Centro Jurídico do Estado (CEJURE):
+1 - Ao abrigo do disposto no n.º 1 do artigo 44.º e nos artigos 46.º e 47.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual (CPA), no n.º 2 do artigo 6.º e no artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, na alínea b) do n.º 6 do artigo 14.º do Regime de Organização e Funcionamento do XXIV Governo Constitucional (ROFG), aprovado pelo [Decreto-Lei n.º 32/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2024-864224972), de 10 de maio, na sua redação atual, e nos Despachos n.os 1277/2025, de 29 de janeiro, e 4742/2025, de 21 de abril, subdelego no diretor do Centro Jurídico do Estado, [nome], com faculdade de subdelegação nos subdiretores, a competência para a prática dos seguintes atos, no âmbito do Centro Jurídico do Estado (CEJURE):
 
 a) Autorizar a realização de despesas e respetivos pagamentos até aos montantes máximos referidos na alínea c) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, bem como a competência para a decisão de contratar e as demais competências atribuídas ao órgão competente para a decisão de contratar, nos termos do disposto nos n.os1 e 3 do artigo 109.º do Código dos Contratos Públicos, aprovado em anexo ao [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual;
 

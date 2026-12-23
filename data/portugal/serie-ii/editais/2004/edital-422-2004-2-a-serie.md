@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Edital n.º 422/2004 (2.ª série). - Por despacho de 2 de Março de 2004 do presidente do Instituto Politécnico de Viana do Castelo:
 
-Mestra Mara do Carmo de Jesus Rocha - professora-adjunta de nomeação provisória do quadro da Escola Superior de Enfermagem de Viana do Castelo deste Instituto - nomeada definitivamente professora-adjunta do quadro para a mesma Escola, com efeitos a partir de 1 de Março de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - professora-adjunta de nomeação provisória do quadro da Escola Superior de Enfermagem de Viana do Castelo deste Instituto - nomeada definitivamente professora-adjunta do quadro para a mesma Escola, com efeitos a partir de 1 de Março de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Março de 2004. - O Administrador, Armando Faria Menezes.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2324750:por
 title: Deliberação n.º 2149/2007
 short_title: null
-summary: Nomeação de Sandra Isaura Pinto dos Santos Tiago na categoria de técnica profissional especialista
+summary: Nomeação de [nome] na categoria de técnica profissional especialista
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2149/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 4 de Outubro de 2007, foi Sandra Isaura Pinto dos Santos Tiago, técnica profissional principal da carreira de biblioteca/documentação e arquivo, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nomeada na categoria de técnico profissional especialista, da mesma carreira e quadro de pessoal, remunerada pelo escalão 1, índice 269, com efeitos à data da deliberação do conselho directivo, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 4 de Outubro de 2007, foi [nome], técnica profissional principal da carreira de biblioteca/documentação e arquivo, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nomeada na categoria de técnico profissional especialista, da mesma carreira e quadro de pessoal, remunerada pelo escalão 1, índice 269, com efeitos à data da deliberação do conselho directivo, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Outubro de 2007. - A Directora do Gabinete de Recursos Humanos, Isabel Grilo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,12 +110,12 @@ Quadro de oficiais MED:
 
 Major:
 
-CAP MED Q (074470-A) João Pedro Sousa Martins Deyrieux Centeno - CMA.
+CAP MED Q ([número]) [nome] - CMA.
 
-Preenche transitoriamente, até 22 de Julho de 1999, nos termos do n.º 5 do artigo 166.º do EMFAR, a vaga de TCOR MED em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR MED (020868-L) Gabriel Arcanjo Branco de Olim, verificada em 19 de Julho de 1999. A partir de 22 de Julho de 1999, passa a ocupar a vaga resultante da promoção ao posto imediato do MAJ MED (064565-G) José Maria Gouveia Duarte.
+Preenche transitoriamente, até 22 de Julho de 1999, nos termos do n.º 5 do artigo 166.º do EMFAR, a vaga de TCOR MED em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR MED ([número]) [nome], verificada em 19 de Julho de 1999. A partir de 22 de Julho de 1999, passa a ocupar a vaga resultante da promoção ao posto imediato do MAJ MED ([número]) [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 19 de Julho de 1999.
 
 À data, é integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 14.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro, aditado pelo n.º 1 do artigo 5.º do [Decreto-Lei n.º 98/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1992-515599), de 28 de Maio.
 
-23 de Outubro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, António José Vaz Afonso, TGEN/PILAV.
+23 de Outubro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, [nome], TGEN/PILAV.

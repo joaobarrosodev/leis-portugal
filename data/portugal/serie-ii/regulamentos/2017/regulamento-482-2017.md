@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -254,7 +256,7 @@ Em todas as construções existentes, processos de loteamentos já devidamente a
 
 9 - Para efeitos do número anterior, o valor dos prédios é calculado nos termos do preceituado no n.º 4 do artigo 68.º do presente Regulamento.
 
-10 - Caso os interessados optem por efetuar o pagamento das taxas/ compensações, por via bancária, o IBAN, da respetiva conta (Millennium BCP), é o seguinte: PT50003300000001014538431.
+10 - Caso os interessados optem por efetuar o pagamento das taxas/ compensações, por via bancária, o IBAN, da respetiva conta (Millennium BCP), é o seguinte: [número].
 
 ###### Artigo 8.º — Erro de liquidação
 

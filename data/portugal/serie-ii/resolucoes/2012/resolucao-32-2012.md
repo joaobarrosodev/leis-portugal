@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:14:55Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -149,15 +152,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo ao [Decret
 
 ## ANEXO — Nota curricular
 
-Dr. António Manuel Monteiro Fradão.
-
-Nasceu no lugar da Tapada, freguesia de Oleiros, Ponte da Barca.
-
-Nacionalidade - portuguesa.
-
-Data de nascimento - 23 de maio 1955.
-
-Experiência profissional:
+[…]
 
 1/2/1982-31/12/1982 - presta Serviço Médico à Periferia no Centro de Saúde de Manteigas;
 

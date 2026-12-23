@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 9273/2022](https://diariodarepublica.pt/dr/detalhe/aviso/9273-2022-183149689), publicado no Diário da República, 2.ª série, n.º 89, de 9 de maio de 2022, retifica-se que, a p. 21, onde se lê «José Francisco Freire Glória, técnico admin. tribut. adjunto N. III,» deve ler-se «José Francisco Freire Glória, gestor tributário e aduaneiro,».
+Por ter saído com inexatidão o [Aviso n.º 9273/2022](https://diariodarepublica.pt/dr/detalhe/aviso/9273-2022-183149689), publicado no Diário da República, 2.ª série, n.º 89, de 9 de maio de 2022, retifica-se que, a p. 21, onde se lê «[nome], técnico admin. tribut. adjunto N. III,» deve ler-se «[nome], gestor tributário e aduaneiro,».
 
 29 de junho de 2022. - O Diretor Central, Vasco Sérgio Costa.
 

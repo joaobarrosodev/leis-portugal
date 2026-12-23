@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Considerando que o [Aviso n.º 3110/2025/2](https://diariodarepublica.pt/dr/deta
 
 Assim, no ponto 12 do [Aviso n.º 3110/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3110-2025-905851976), na composição do júri, onde se lê:
 
-«Doutora Maria José Fazenda, Professora Coordenadora, Escola Superior de Dança do Instituto Politécnico de Leiria;»
+«Doutora [nome], Professora Coordenadora, Escola Superior de Dança do Instituto Politécnico de Leiria;»
 
 deve ler-se:
 
-«Doutora Maria José Fazenda, Professora Coordenadora na Escola Superior de Dança do Instituto Politécnico de Lisboa;»
+«Doutora [nome], Professora Coordenadora na Escola Superior de Dança do Instituto Politécnico de Lisboa;»
 
 14 de março de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

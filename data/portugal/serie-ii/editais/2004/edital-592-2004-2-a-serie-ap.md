@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,25 +106,25 @@ validation:
 
 # Edital n.º 592/2004 (2.ª série) - AP
 
-Edital n.º 592/2004 (2.ª série) - AP. - Regulamento do Concurso Nacional de Poesia Agostinho Gomes. - Ápio Cláudio Carmo Assunção, presidente da Câmara Municipal de Oliveira de Azeméis:
+Edital n.º 592/2004 (2.ª série) - AP. - Regulamento do Concurso Nacional de Poesia [nome]. - Ápio Cláudio Carmo Assunção, presidente da Câmara Municipal de Oliveira de Azeméis:
 
-Torna público que a Assembleia Municipal de Oliveira de Azeméis, na sua sessão ordinária, realizada no dia 30 Julho de 2004, deliberou sob proposta da Câmara Municipal, e após o período de apreciação pública, aprovar o Regulamento do Concurso Nacional de Poesia Agostinho Gomes, que a seguir se pública na íntegra.
+Torna público que a Assembleia Municipal de Oliveira de Azeméis, na sua sessão ordinária, realizada no dia 30 Julho de 2004, deliberou sob proposta da Câmara Municipal, e após o período de apreciação pública, aprovar o Regulamento do Concurso Nacional de Poesia [nome], que a seguir se pública na íntegra.
 
 Para constar e demais efeitos legais, foi elaborado este edital, que vai ser publicado na 2.ª série do Diário da República, no Boletim Municipal e afixado nos lugares do estilo deste município.
 
 2 de Agosto de 2004. - O Presidente da Câmara, Ápio Cláudio Carmo Assunção.
 
-Regulamento do Concurso Nacional de Poesia Agostinho Gomes
+Regulamento do Concurso Nacional de Poesia [nome]
 
 Preâmbulo
 
-Agostinho Gomes nasceu na freguesia de Couto de Cucujães, deste município de Oliveira de Azeméis, a 7 de Janeiro de 1918 e faleceu a 11 de Julho de 1998 em Mafamude, Vila Nova de Gaia.
+[nome] nasceu na freguesia de Couto de Cucujães, deste município de Oliveira de Azeméis, a [data] e faleceu a 11 de Julho de 1998 em Mafamude, Vila Nova de Gaia.
 
 Após a instrução primária e secundária, frequentou a Faculdade de Letras da Universidade de Coimbra, onde concluiu a licenciatura em Filologia Românica e o curso de Ciências Pedagógicas, exercendo professorado em diversos estabelecimentos de ensino.
 
-Para além da colaboração em diversos jornais e revistas como autor literário, está integrado em diversas antologias e foi traduzido e objecto de críticas literárias em França, Bélgica e Espanha tendo publicado vários livros destacando-se como poeta.
+Para além da colaboração em diversos jornais e revistas como autor literário, está integrado em diversas antologias e foi traduzido e objecto de críticas literárias em França, [nome] tendo publicado vários livros destacando-se como poeta.
 
-Considerando as atribuições que estão acometidas às autarquias locais, de âmbito cultural, a Câmara Municipal de Oliveira de Azeméis, com a participação da Junta de Freguesia de Cucujães e do Núcleo de Atletismo de Cucujães, entendeu por bem instituir o concurso nacional de poesia Agostinho Gomes, destinando-se a estimular e a desenvolver a poesia, bem como homenagear o grande poeta do município.
+Considerando as atribuições que estão acometidas às autarquias locais, de âmbito cultural, a Câmara Municipal de Oliveira de Azeméis, com a participação da Junta de Freguesia de Cucujães e do Núcleo de Atletismo de Cucujães, entendeu por bem instituir o concurso nacional de poesia [nome], destinando-se a estimular e a desenvolver a poesia, bem como homenagear o grande poeta do município.
 
 Assim, atento ao estabelecido na [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, e ao abrigo do disposto na alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, após decorrido o prazo de apreciação pública e recolha de sugestões, de acordo com o estatuído no artigo 118.º do Código do Procedimento Administrativo, apresenta-se o presente Regulamento para aprovação da Assembleia Municipal, nos termos da alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro.
 
@@ -132,7 +134,7 @@ Assim, atento ao estabelecido na [Lei n.º 159/99](https://diariodarepublica.pt/
 
 Instituição
 
-O município de Oliveira de Azeméis, através dos serviços da biblioteca municipal, institui pelo presente Regulamento o concurso nacional de poesia Agostinho Gomes com a participação da Junta de Freguesia da Vila de Cucujães, do Núcleo de Atletismo de Cucujães ou outras que se vierem a mostrar interessadas e sejam aceites pela Câmara Municipal.
+O município de Oliveira de Azeméis, através dos serviços da biblioteca municipal, institui pelo presente Regulamento o concurso nacional de poesia [nome] com a participação da Junta de Freguesia da Vila de Cucujães, do Núcleo de Atletismo de Cucujães ou outras que se vierem a mostrar interessadas e sejam aceites pela Câmara Municipal.
 
 ###### Artigo 2.º — Objectivo e periodicidade
 
@@ -156,7 +158,7 @@ d) De cada texto devem ser enviadas seis cópias.
 
 ###### Artigo 4.º — Modo de apresentação de candidaturas
 
-1 - Os trabalhos devem ser assinados com pseudónimo e apresentados em envelope fechado e lacrado, sem qualquer identificação, em cujo rosto se deve escrever "CANDIDATURA AO CONCURSO NACIONAL DE POESIA AGOSTINHO GOMES".
+1 - Os trabalhos devem ser assinados com pseudónimo e apresentados em envelope fechado e lacrado, sem qualquer identificação, em cujo rosto se deve escrever "CANDIDATURA AO CONCURSO NACIONAL DE POESIA [nome]".
 
 2 - Os jovens que pretendam concorrer à categoria do prémio revelação juvenil devem mencionar tal facto no rosto do envelope de apresentação de candidatura atrás referido.
 

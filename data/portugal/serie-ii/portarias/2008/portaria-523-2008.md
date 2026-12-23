@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2391910:por
 title: Portaria n.º 523/2008
 short_title: null
-summary: Ingresso no quadro especial da classe de médicos navais de Anabela Batista Alves
+summary: Ingresso no quadro especial da classe de médicos navais de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,10 +94,10 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e atento o disposto no número 1 do artigo 4.º deste mesmo Decreto-Lei conjugado com o artigo 166.º do EMFAR, ingressar no quadro especial da classe de Médicos Navais, no posto de segundo-tenente, nos termos do número 26 da Portaria 632/78, de 21 de Outubro, a candidata licenciada em Medicina, especializada em Medicina Interna:
 
-7100104 Anabela Batista Alves
+[número] [nome]
 
 graduada em subtenente, a contar de 02 de Abril de 2004, data a partir da qual lhe são devidos os respectivos vencimentos do novo posto, com antiguidade referida a 25 de Janeiro de 2003, nos termos do número 2 do artigo 68.º do EMFAR conjugado com os números 27 e 28 da Portaria 632/78, de 21 de Outubro.
 
-Esta oficial, após o seu ingresso deverá ser colocada na lista de antiguidade do seu posto e classe, respectivamente, à esquerda da 7100202 segundo-tenente da classe de Médicos Navais Inês Maria Tanganho do Nascimento e à direita do 7100103 segundo-tenente da classe de Médicos Navais António José Carmelo Romão.
+Esta oficial, após o seu ingresso deverá ser colocada na lista de antiguidade do seu posto e classe, respectivamente, à esquerda da [número] segundo-tenente da classe de Médicos Navais [nome] e à direita do [número] segundo-tenente da classe de Médicos Navais [nome].
 
 29 de Abril de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

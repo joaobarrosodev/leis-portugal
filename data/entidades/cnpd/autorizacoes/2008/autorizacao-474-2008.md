@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2127
 title: Autorização da CNPD n.º 474/2008
 short_title: null
-summary: ANA CLÁUDIA CORDEIRO PATACÃO — Ensaio Clinico
+summary: '[nome] — Ensaio Clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA CLÁUDIA CORDEIRO PATACÃO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 4436 /2007
 AUTORIZAÇÃO N.° 47Y/0X
-Ana Cláudia Cordeiro Patacão notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão do ensaio clínico com medicamentos de uso humano para avaliar a sua eficácia em doentes com Doença Obstrutiva Crónica (Protocolo 2007-001840-33).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão do ensaio clínico com medicamentos de uso humano para avaliar a sua eficácia em doentes com Doença Obstrutiva Crónica (Protocolo 2007-001840-33).
 Trata-se de um estudo «...prospectivo, controlado, randomizado, multicêntrico, paralelo, oculto para o investigador, por forma a comparar dois tratamentos diferentes com ligantes orais de fosfato durante 24 semanas em pacientes hemodialisados».
 O estudo envolve 248 doentes a realizar na Alemanha, Roménia, Espanha e Polónia e terá a duração de cerca de 24 semanas.
 Previamente ao início do tratamento o doente será avaliado através da sua história clínica, análises ao sangue e teste de gravidez.
@@ -101,7 +101,7 @@ No caso em apreço, a notificação enquadra-se no âmbito tipificado pela refer
 Deliberação.
 A informação tratada é recolhida de forma lícita (art.º 5.°, n.º1, al. a) da ei 67/98, para finalidades determinadas, explícitas e legítimas (cf. Al. b) do mesmo artigo) e a informação recolhida não é excessiva.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a) e 30.º da Lei n.º67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Ana Cláudia Cordeiro Patacão
+Responsável pelo tratamento: [nome]
 Finalidade: gestão do ensaio clínico com medicamentos de uso humano para avaliar a sua eficácia em doentes com Doença Obstrutiva Crónica (Protocolo 2007-001840-33).
 Categoria de Dados Pessoais tratados: Código do doente, n.º específico do estudo, data de nascimento, idade, género, dados de saúde e nome do investigador.
 Entidades a quem podem ser comunicados: não há

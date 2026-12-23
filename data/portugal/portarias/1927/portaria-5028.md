@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5028-1927-682852
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5028-1927-682852
+  content_url: https://files.diariodarepublica.pt/1s/1927/09/19900/18251825.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:30:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0efbe5c8477a80eb9e04049146c2e493510ba1dd0db17d490802a0106ae836d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:30:12Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5028
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/19900/18251825.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/19900/18251825.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que ao abrigo do » artigo 94.º da organização dos serviços postais, telegráficos, telefónicos e exploração das indústrias eléctricas, em vigor, as conversações telefónicas por períodos indivisíveis de três minutos entre as estações ou cabines telefónicas do distrito de Faro actualmente em exploracão sejam reguladas pelas seguintes taxas:
+
+Entre Olhão, Tavira, Conceição, Luz e Vila Real de Santo António ou vice-versa, 28.
+
+Entre estas (com exclusão de Olhão), Faro, Loulé,
+
+Loulé-Gare e Quarteira ou vice-versa, 38.
+
+Paços do Govêrno da República, 30 de Agosto de 1927. — O Ministro do Comércio e Comunicações, Artur Ivens Ferraz.
+
+Para o engenheiro administrador geral dos correios e telégrafos.
+
+TODOS AIDS e

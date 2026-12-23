@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -275,15 +277,15 @@ A lista de classificação final, é notificada aos candidatos nos termos das al
 
 21 - O Júri do concurso será constituído da seguinte forma:
 
-Presidente: Maria de Fátima Mendes Ferreira Vinagre - Vereadora com competências delegadas;
+Presidente: [nome] - Vereadora com competências delegadas;
 
-1.º vogal efetivo: Pedro Miguel de Almeida Sobreira - coordenador técnico de informática;
+1.º vogal efetivo: [nome] - coordenador técnico de informática;
 
-2.º vogal efetivo - Diogo Selas Branco - especialista de informática de grau 2, nível 1;
+2.º vogal efetivo - [nome] - especialista de informática de grau 2, nível 1;
 
-1.º vogal suplente - Patrícia Isabel Marques de Almeida - especialista de informática de grau 1, nível 2;
+1.º vogal suplente - [nome] - especialista de informática de grau 1, nível 2;
 
-2.º vogal suplente - Paula Cristina Ferreira Ribeiro Oliveira - técnica superior.
+2.º vogal suplente - [nome] - técnica superior.
 
 O Presidente do Júri, será substituído nas suas faltas e impedimentos, pelo primeiro vogal efetivo.
 

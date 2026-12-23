@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 223/2001 (2.ª série)
 
-Declaração n.º 223/2001 (2.ª série). - Declara-se que, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e com efeitos a partir de 6 de Junho de 2001, foi convertida em definitiva a nomeação, em comissão de serviço, da auxiliar administrativa deste Serviços Ana Paula Ribeiro Borralho Campos, considerando-se exonerada na mesma data do lugar de auxiliar de acção médica do quadro de pessoal do Hospital de São Francisco Xavier.
+Declaração n.º 223/2001 (2.ª série). - Declara-se que, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e com efeitos a partir de 6 de Junho de 2001, foi convertida em definitiva a nomeação, em comissão de serviço, da auxiliar administrativa deste Serviços [nome], considerando-se exonerada na mesma data do lugar de auxiliar de acção médica do quadro de pessoal do Hospital de São Francisco Xavier.
 
 6 de Julho de 2001. - O Presidente do Conselho de Direcção, Fernando Martins da Palma.

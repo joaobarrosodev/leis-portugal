@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7741
 title: Autorização da CNPD n.º 71/2005
 short_title: null
-summary: PAULO JORGE FREITAS DA SILVA E COSTA — Estudo, alunos praticantes de actividade desportiva, questionário, projecto
-  de mestrado
+summary: '[nome] — Estudo, alunos praticantes de actividade desportiva, questionário, projecto de mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO JORGE FREITAS DA SILVA E COSTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. 582/04
 AUTORIZAÇÃO N. 71 /05
 I. Os factos
-Paulo Jorge Freitas da Silva e Costa solicitou à Comissão Nacional de Protecção de Dados autorização para a realização de um estudo abrangendo "alunos do ensino básico, dos segundo e terceiro ciclos, de ambos os sexos, praticantes (desporto escolar/federado) e não praticantes de actividade desportiva, com idades compreendidas entre os 10 anos e os 14 anos, da Nomenclatura de Unidades
+[nome] solicitou à Comissão Nacional de Protecção de Dados autorização para a realização de um estudo abrangendo "alunos do ensino básico, dos segundo e terceiro ciclos, de ambos os sexos, praticantes (desporto escolar/federado) e não praticantes de actividade desportiva, com idades compreendidas entre os 10 anos e os 14 anos, da Nomenclatura de Unidades
 Territoriais (NUT III) do Cávado (Esposende, Barcelos, Braga, Vila Verde, Amares e
 Terras de Bouro)". O estudo deverá ser realizado em colaboração com as escolas secundárias das referidas localidades.
 Os dados recolhidos destinam-se à investigação científica inscrita num projecto de mestrado do requerente.
@@ -113,7 +112,7 @@ Após a elaboração do estudo, devem os dados relativos à identificação ser 
 III. Conclusão
 Em razão do exposto, a CNPD entende ser legítimo o tratamento de dados pessoais nos termos e condições infra indicadas:
 1.
-Responsável: Paulo Jorge Freitas da Silva e Costa;
+Responsável: [nome];
 Categorias de dados pessoais tratados: nome, data de nascimento e demais dados pessoais constantes do formulário e dos esclarecimentos complementares;
 Finalidade: investigação científica inscrita num projecto de mestrado do requerente;
 4.
@@ -136,7 +135,7 @@ Forma do exercício do direito de acesso e rectificação: através de contacto 
 Transferência de dados para países terceiros: não há;
 10.
 Medidas de segurança do tratamento: copias de backup, password e acesso restrito de pessoas.
-Lisboa, 01 de Paulo de 2005
+Lisboa, 01 de [nome] de 2005
 Luís Barroso (relator)
 Alexandre Pinheiro
 Amadeu

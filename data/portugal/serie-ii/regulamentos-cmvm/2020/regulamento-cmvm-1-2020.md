@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -236,7 +238,7 @@ e) A informação prevista no Anexo IX, relativa às sociedades de capital de ri
 
 2 - As Entidades cujos requisitos prudenciais aplicáveis se encontrem abaixo do legalmente previstos:
 
-a) Informam imediatamente a CMVM desse facto, através do endereço eletrónico prudencial@cmvm.pt;
+a) Informam imediatamente a CMVM desse facto, através do endereço eletrónico [número];
 
 b) Enviam à CMVM, no prazo de um mês a contar da comunicação prevista na alínea anterior, um plano de viabilidade económica e financeira, devidamente calendarizado, com vista à regularização dos requisitos prudenciais aplicáveis, nos termos do Anexo III; e
 
@@ -330,7 +332,7 @@ b) Projeções financeiras para os três anos subsequentes à data do incumprime
 
 c) Medidas devidamente calendarizadas para a regularização prudencial da entidade.
 
-6 - Em situações de incumprimento de requisitos prudenciais, as comunicações a efetuar à CMVM ao abrigo do artigo 40.º do Regime das Empresas de Investimento devem ser efetuadas para o endereço eletrónico: prudencial@cmvm.pt
+6 - Em situações de incumprimento de requisitos prudenciais, as comunicações a efetuar à CMVM ao abrigo do artigo 40.º do Regime das Empresas de Investimento devem ser efetuadas para o endereço eletrónico: [número]
 
 > Aditado pelo/a Artigo 4.º do/a [Regulamento da CMVM n.º 7/2022 - Diário da República n.º 165/2022, Série II de 2022-08-26](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/7-2022-200305642), em vigor a partir de 2022-08-27
 

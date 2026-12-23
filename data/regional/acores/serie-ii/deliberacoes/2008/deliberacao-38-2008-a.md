@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1189975:por
 title: Deliberação n.º 38/2008/A
 short_title: null
-summary: Lista classificativa para terapeuta ocupacional especialista - Maria Carlota Celorico Moreira Pacheco Vieira
+summary: Lista classificativa para terapeuta ocupacional especialista - [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,6 +85,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada, E.P.E de 28 de Maio de 2008, torna-se pública a lista de classificação final da candidata admitida ao concurso interno geral de acesso para provimento de 1 lugar de Terapeuta Ocupacional Especialista, cujo aviso foi publicado no Diário da República 2.ª série n.º 52 de 13 de Março de 2008:
 
-Maria Carlota Celorico Moreira Pacheco Vieira - 17,65 valores
+[nome] - 17,65 valores
 
 5 de Junho de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

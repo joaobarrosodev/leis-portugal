@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1237214:por
 title: Deliberação n.º 1412/2010
 short_title: null
-summary: Nomeação do mestre André Cristóvão Henriques para exercer o cargo de director de Serviços de Regulação, do IPTM,
-  I. P., em comissão de serviço, com início a 1 de Setembro de 2010 e pelo período de três anos, após procedimento concursal
+summary: Nomeação do mestre [nome] para exercer o cargo de director de Serviços de Regulação, do IPTM, I. P., em comissão
+  de serviço, com início a 1 de Setembro de 2010 e pelo período de três anos, após procedimento concursal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,70 +93,12 @@ validation:
 
 # Deliberação n.º 1412/2010
 
-Nos termos do n.º 8 do artigo 21.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e com as alteração introduzidas pelas Leis n.º 64-A/2008, de 31 de Dezembro, e 3-A/2010, de 28 de Abril, o Conselho Directivo nomeia o Mestre André Cristóvão Henriques para exercer o cargo de Director de Serviços de Regulação, do IPTM, I. P., em comissão de serviço, com início a 01-09-2010 e pelo período de três anos, após procedimento concursal, em concordância com a proposta apresentada pelo júri do respectivo procedimento, por reunir os requisitos legais necessários e se considerar ser possuidor do perfil pretendido para o exercício do cargo posto a concurso, conforme decorre do respectivo currículo académico e profissional.
+Nos termos do n.º 8 do artigo 21.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e com as alteração introduzidas pelas Leis n.º 64-A/2008, de 31 de Dezembro, e 3-A/2010, de 28 de Abril, o Conselho Directivo nomeia o Mestre [nome] para exercer o cargo de Director de Serviços de Regulação, do IPTM, I. P., em comissão de serviço, com início a 01-09-2010 e pelo período de três anos, após procedimento concursal, em concordância com a proposta apresentada pelo júri do respectivo procedimento, por reunir os requisitos legais necessários e se considerar ser possuidor do perfil pretendido para o exercício do cargo posto a concurso, conforme decorre do respectivo currículo académico e profissional.
 
-Data: 28 de Julho de 2010. - Cargo: Presidente do Conselho Directivo, Nome: Miguel Sequeira.
+Data: 28 de Julho de 2010. - Cargo: Presidente do Conselho Directivo, Nome: [nome].
 
 Nota curricular
 
-1 - Dados Pessoais
-
-Nome: André Cristóvão Henriques
-
-Nacionalidade: Portuguesa
-
-Data de Nascimento: 03/03/1950
-
-2 - Habilitações académicas
-
-Mestrado em Transportes no IST (UTL)
-
-Licenciatura em Organização e Gestão de Empresas no ISEG (UTL)
-
-Bacharelato especializado em Economia na Universidade de Ottawa-Canada
-
-Bacharelato especializado em Administração Pública na Universidade de Ottawa-Canada
-
-3 - Actividade Profissional
-
-De 2007 até ao presente
-
-Assessor do Conselho de Directivo do Instituto Portuário e dos Transportes Marítimos, I. P. (IPTM);
-
-De 2001 até 2007
-
-Encarregado de Missão do GABLOGIS - Gabinete para o Desenvolvimento do Sistema Logístico Nacional
-
-Até 2001
-
-Funções técnicas, de direcção e de gestão em organismos marítimo-portuários - ITP - Instituto do Trabalho Portuário, IMP - Instituto Marítimo-Portuário, IPTM- Instituto Portuário e dos Transportes Marítimos, IPN - Instituto Portuário do Norte, CCTPL - Centro Coordenador de Trabalho Portuário de Lisboa e no OGMOP - Organismo de Gestão da Mão-de-Obra Portuária de Lisboa;
-
-Membro de órgãos estatutários das 5 Administrações Portuárias nacionais (APDL, APA, APL, APSS e APS);
-
-Gestor de empresas de navegação e transporte marítimo em Portugal e no estrangeiro;
-
-Adjunto de 3 membros do governo nos gabinetes da tutela dos transportes, da logística e da actividade marítima e portuária;
-
-4 - Consultoria e Cooperação
-
-Consultoria e colaboração com associações empresariais e sindicais do sector, no domínio de transportes e actividade marítimo-portuária;
-
-Consultoria técnica portuária, de transportes e logística em projectos nacionais e internacionais;
-
-Participação em missões de cooperação em gestão marítimo-portuária com os PALOP;
-
-5 - Actividades no quadro de organismos internacionais
-
-Chefia de missões internacionais no âmbito de consultoria à UNCTAD ("TrainForTrade") em comércio, actividade portuária, transportes e logística (a Angola, a Moçambique e a Cabo Verde);
-
-Representante nacional em grupos de trabalho, programas e comités de peritos de transportes na União Europeia;
-
-6 - Actividades como docente
-
-Professor convidado na ENIDH-Escola Náutica Infante D. Henrique no âmbito do Mestrado em Gestão Portuária e das Licenciaturas em Gestão de Transportes e Logística e Gestão Portuária;
-
-Docência e organização de cursos de licenciatura e de pós-graduação: Em Transportes, Intermodalidade e Logística no ISEG -Instituto Superior de Economia e Gestão, em Planeamento e Gestão de Redes Logísticas no ISG - Instituto Superior de Gestão, em Gestão Marítima e Portuária no ISTP - Instituto Superior de Transportes e em Gestão das Actividades Marítimas e Portuárias no ISCIA - Instituto Superior de Ciências da Informação e da Administração;
-
-Elaboração, coordenação e docência do Curso de Especialização em Transporte Marítimo, Gestão Portuária e Transporte Intermodal, para Logistel e o Ministério dos Transportes da República Popular de Angola.
+[…]
 
 203572338

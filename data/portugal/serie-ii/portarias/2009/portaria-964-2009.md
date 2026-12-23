@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Quadro de Oficiais TOMET:
 
 ALF GRAD TEN, o:
 
-TEN TOMET 131024 A, Pedro Miguel Portela Miranda, COFA.
+TEN TOMET [número] A, [nome], COFA.
 
 ALF, o:
 
-1SAR OPMET 111826 K, Carlos Augusto Martins Policarpo, BA11 (*).
+1SAR OPMET [número] K, [nome], BA11 (*).
 
 ALF GRAD TEN, o:
 
-TEN TPAA 125841 K Manuel João Gonçalves Rodrigues, BA5.
+TEN TPAA [número] K [nome], BA5.
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 

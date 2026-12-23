@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 348/2001 - AP
 
-Deliberação n.º 348/2001 - AP. - Por deliberação de 29 de Dezembro de 2000 do conselho de administração da Administração Regional de Saúde do Norte, foi deliberada a cessação da acumulação de funções das enfermeiras Maria Rosa da Costa e Ana Maria Marques de Sá Nunes Condeça na Maternidade de Júlio Dinis com esta ARS, com efeitos a partir de 31 de Janeiro de 2001.
+Deliberação n.º 348/2001 - AP. - Por deliberação de 29 de Dezembro de 2000 do conselho de administração da Administração Regional de Saúde do Norte, foi deliberada a cessação da acumulação de funções das enfermeiras [nome] na Maternidade de [nome] com esta ARS, com efeitos a partir de 31 de Janeiro de 2001.
 
 23 de Janeiro de 2001. - Pelo Conselho de Administração, o Vogal, Jorge Caneca.

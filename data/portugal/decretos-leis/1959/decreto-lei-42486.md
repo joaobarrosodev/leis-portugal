@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42486-1959-429258
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42486-1959-429258
+  content_url: https://files.diariodarepublica.pt/1s/1959/09/20100/10251025.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7bd00ad7d69ee1459d5939e7821c7ef7af144e2c649f0245db98b44191fb5f13
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:26Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42486
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/20100/10251025.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/20100/10251025.pdf)
+
+Reconhece-se que, pelo menos até se tornar efectiva a reorganização. de serviços dependentes da Secretaria de Estado do Comércio, não é possível ao titular desta assegurar o despacho dos assuntos que lhe ficaram afectos por força do Decreto-Lei n.º 41 825, de 13 de Agosto de 1958.
+
+Torna-se por isso necessária a criação de um lugar de Subsecretário de Estado. :
+
+Nestes termos: :
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criado na Secretaria de Estado do Comércio um lugar de Subsecretário de Estado.
+
+Art. 2.º A Direcção-Geral da Contabilidade Pública promoverá a inscrição no Orçamento Geral do Estado, por simples decreto referendado pelo Ministro das Finanças, das verbas necessárias à satisfação das despesas resultantes do novo cargo criado por este decreto-lei.
+
+Art. 3.º Este decreto-lei entra imediatamente em vigor. / '
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Setembro de 1959. — AMÉRICO Deus .RopDRIGUES TrHoMAZ — Ántónio de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa — A fonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José Gonçalo da Cunha Sottomayor Correia de Oliveira — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henri que de Miranda Vasconcelos Martins de Carvalho.

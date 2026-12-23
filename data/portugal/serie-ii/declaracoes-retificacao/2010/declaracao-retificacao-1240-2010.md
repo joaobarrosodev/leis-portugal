@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3393069:por
 title: Declaração de Rectificação n.º 1240/2010
 short_title: null
-summary: Declaração de rectificação referente à exoneração do licenciado Francisco de Paula Melo de Azevedo e Silva
+summary: Declaração de rectificação referente à exoneração do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1240/2010
 
-Nos termos do disposto nos n.os 1 e 2 do artigo 9.º do despacho normativo n.º 35-A/2008, de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, declara-se que foi publicado com inexactidão no Diário da República, 2.ª série, n.º 101, de 25 de Maio de 2010, a p. 28791, o despacho (extracto) n.º 8844/2010, da exoneração do licenciado Francisco de Paula Melo de Azevedo e Silva:
+Nos termos do disposto nos n.os 1 e 2 do artigo 9.º do despacho normativo n.º 35-A/2008, de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, declara-se que foi publicado com inexactidão no Diário da República, 2.ª série, n.º 101, de 25 de Maio de 2010, a p. [número], o despacho (extracto) n.º 8844/2010, da exoneração do licenciado [nome]:
 
 Assim, onde se lê:
 
@@ -102,7 +104,7 @@ Secretário-Geral
 
 [...]
 
-Licenciado Francisco de Paula Melo de Azevedo e Silva - exonerado, a seu pedido, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, da categoria de assessor do Gabinete de Apoio do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 31 de Maio de 2010.
+Licenciado [nome] - exonerado, a seu pedido, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, da categoria de assessor do Gabinete de Apoio do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 31 de Maio de 2010.
 
 17 de Maio de 2010. - A Secretária-Geral, Adelina Sá Carvalho.»
 
@@ -116,7 +118,7 @@ Secretário-Geral
 
 [...]
 
-Licenciado Francisco de Paula Melo de Azevedo e Silva - exonerado, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, da categoria de assessor principal do Gabinete de Apoio do Grupo Parlamentar do Partido Social-Democrata, com efeitos a partir do dia 31 de Maio de 2010.
+Licenciado [nome] - exonerado, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, da categoria de assessor principal do Gabinete de Apoio do Grupo Parlamentar do Partido Social-Democrata, com efeitos a partir do dia 31 de Maio de 2010.
 
 17 de Maio de 2010. - A Secretária-Geral, Adelina Sá Carvalho.»
 

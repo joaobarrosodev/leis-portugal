@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -280,7 +282,7 @@ Oncobiologia (tronco comum) ... 6 ... 1,5
 
 Citogenética Molecular (tronco comum) ... 6 ... 1,5
 
-Cancro do Cólon e Recto ... 6 ... 1,5
+Cancro do [nome] ... 6 ... 1,5
 
 Cancro do Estômago ... 6 ... 1,5
 
@@ -294,7 +296,7 @@ Cancro da Próstata ... 6 ... 1,5
 
 Cancro da Bexiga ... 6 ... 1,5
 
-Doença Inflamatória Crónica e Cancerização Gastro-Intestinal ... 6 ... 1,5
+Doença [nome] ... 6 ... 1,5
 
 Farmacogenómica ... 6 ... 1,5
 
@@ -304,13 +306,13 @@ Doenças Metabólicas ... 6 ... 1,5
 
 Endocrinologia ... 6 ... 1,5
 
-Cirrose Hepática ... 6 ... 1,5
+[nome] ... 6 ... 1,5
 
 Insuficiência Cardíaca ... 6 ... 1,5
 
 Hemato-Oncologia ... 6 ... 1,5
 
-Doença Inflamatória Intestinal ... 6 ... 1,5
+Doença [nome] ... 6 ... 1,5
 
 Biologia Molecular Aplicada à Medicina Transfusional ... 6 ... 1,5
 

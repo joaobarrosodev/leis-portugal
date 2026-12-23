@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:261865051:por
 title: Despacho (extrato) n.º 12880/2023
 short_title: null
-summary: Designação, em comissão de serviço, da Major da Guarda Nacional da República Ana Filipa Meleiro Bernardo
+summary: Designação, em comissão de serviço, da Major da Guarda Nacional da República [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 12880/2023
 
-Por despacho da Senhora Procuradora-Geral da República, de 29.11.2023, foi designada, nos termos do disposto no artigo 64.º, da [Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/lei/68-2019-124220738), de 27.8. - EMP, para exercer funções, em comissão de serviço, no Núcleo de Assessoria Técnica da PGR, pelo período de 3 anos, a Major da GNR Ana Filipa Meleiro Bernardo, com efeitos a 1 de dezembro de 2023.
+Por despacho da Senhora Procuradora-Geral da República, de 29.11.2023, foi designada, nos termos do disposto no artigo 64.º, da [Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/lei/68-2019-124220738), de 27.8. - EMP, para exercer funções, em comissão de serviço, no Núcleo de Assessoria Técnica da PGR, pelo período de 3 anos, a Major da GNR [nome], com efeitos a 1 de dezembro de 2023.
 
 29 de novembro de 2023. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

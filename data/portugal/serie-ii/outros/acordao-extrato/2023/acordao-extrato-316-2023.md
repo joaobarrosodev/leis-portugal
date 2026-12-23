@@ -32,7 +32,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ a) Julgar improcedentes os presentes recursos de constitucionalidade e não julg
 
 b) Condenar as recorrentes em custas, atenta a improcedência dos presentes recursos, fixando-se a taxa de justiça, considerando, de forma conjugada e proporcionada, a complexidade e a natureza deste processo, a relevância dos interesses em causa nestes autos e a atividade processual das próprias recorrentes, bem como a praxis processual do TC nesta sede, em 25 (vinte) Unidades de Conta para cada uma das recorrentes (nos termos dos artigos 6.º, n.º 1, e 9.º, n.º 1, do [Decreto-Lei n.º 303/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1998-235931), de 7 de outubro).
 
-Lisboa, 26 de maio de 2023. - Maria Benedita Urbano - Gonçalo Almeida Ribeiro - Rui Guerra da Fonseca - José Teles Pereira - José João Abrantes.
+Lisboa, 26 de maio de 2023. - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Acórdão retificado pelo Acórdão n.º 346/23
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8176
 title: Autorização da CNPD n.º 1094/2004
 short_title: null
-summary: MARIA TERESA CLARO AZEVEDO COELHO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA TERESA CLARO AZEVEDO COELHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 787/04
 AUTORIZAÇÃO N° 2004
-I.1. Maria Teresa Claro Azevedo Coelho veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua loja nos termos que identifica nos autos.
+[nome] veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua loja nos termos que identifica nos autos.
 II. - Apreciando e Decidindo:
 1. Através da Deliberação 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Assim, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação restando aferir in concreto os pressupostos aludidos na citada Deliberação da CNPD.

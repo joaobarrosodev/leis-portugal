@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:202510986:por
 title: Deliberação n.º 1122/2022
 short_title: null
-summary: Nomeação, em regime de substituição, do licenciado Valter Emanuel Pereira Lopes Cardoso para o cargo de chefe de
-  divisão do Gabinete de Gestão Orçamental e Financeira (GOF) da ADSE, I. P.
+summary: Nomeação, em regime de substituição, do licenciado [nome] para o cargo de chefe de divisão do Gabinete de Gestão
+  Orçamental e Financeira (GOF) da ADSE, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Considerando a vacatura do cargo de chefia correspondente ao Gabinete de Gestão
 
 Considerando que importa proceder à designação do dirigente daquela unidade orgânica de forma a garantir o seu normal funcionamento, ainda que em regime de substituição;
 
-Designa-se, em regime de substituição, nos termos do n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprovou o Estatuto do Pessoal Dirigente dos Serviços Organismos da Administração Pública, recolhida a anuência do dirigente máximo da sua atual entidade empregadora, o licenciado Valter Emanuel Pereira Lopes Cardoso, técnico superior do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), para exercer o cargo de Chefe de Divisão do Gabinete de Gestão Orçamental e Financeira (GOF) da ADSE, I. P.;
+Designa-se, em regime de substituição, nos termos do n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprovou o Estatuto do Pessoal Dirigente dos Serviços Organismos da Administração Pública, recolhida a anuência do dirigente máximo da sua atual entidade empregadora, o licenciado [nome], técnico superior do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), para exercer o cargo de Chefe de Divisão do Gabinete de Gestão Orçamental e Financeira (GOF) da ADSE, I. P.;
 
 O trabalhador possui os requisitos legais exigidos para provimento no respetivo cargo dirigente, bem como as capacidades, experiência e conhecimentos adequados ao perfil do lugar a prover, conforme Sinopse Curricular anexa.
 
@@ -105,36 +107,6 @@ A designação produz efeitos desde 1 de maio de 2022.
 
 Sinopse curricular
 
-Dados pessoais:
-
-Nome: Valter Emanuel Pereira Lopes Cardoso.
-
-Data de Nascimento: 26 de abril de 1977.
-
-Habilitações Académicas:
-
-Bacharelato em Contabilidade e Administração e Licenciatura em Gestão de Empresas pela Universidade Lusófona.
-
-Formação Profissional Mais Relevante:
-
-Formação Pedagógica Inicial de Formadores, IEFP, IP, 96 horas, 2003; BO - Business Intelligence (SAP), IEFP/New Link Solutions, 18 horas, 2005; Planeamento no âmbito do GCIPIDDAC, DGEEP/Etnaga, 28 horas, 2006; SNC-AP em regime de e-learning, UniLEO/INA, 169 horas, 2018.
-
-Experiência Profissional:
-
-Membro da Ordem dos Contabilistas Certificados.
-
-Ingressou na Administração Publica em setembro de 1999 no IEFP, IP - Instituto do Emprego e Formação Profissional no Programa REDE - Consultoria, Formação e Apoio à Gestão de Pequenas Empresas, exercendo funções na área financeira.
-
-Em março de 2004, Técnico Superior no Núcleo de Gestão Orçamental no Departamento de Planeamento Estratégico, destacando funções de Gestão da aplicação informática SIGOFA
-
-(ORACLE) no módulo orçamento, administrador da aplicação de Analise Financeira ORACLE Financial.
-
-Em dezembro de 2008, Técnico Superior no Núcleo de Planeamento no Departamento Financeiro e de Controlo de Gestão, destacando o processamento de dados para a elaboração de Relatórios mensais de Execução Física e Financeira e Sínteses mensais dos Programas e Medidas de Emprego e Formação Profissional do IEFP, I. P., elaboração de Relatórios de Atividade e Planos de Atividade anuais do IEFP, I. P.
-
-Em junho de 2011, Técnico Superior no Núcleo de Controlo Financeiro no Departamento de Gestão Financeira do IGFSS, I. P. - Instituto de Gestão Financeira da Segurança Social, destacando a análise e controlo dos Planos de Tesouraria das Instituições do Sistema da Segurança Social (ISSS), Controlo dos processos de Pagamentos no âmbito da Tesouraria Única (TU) e de Abastecimentos financeiros diários às ISSS, participação em grupos de trabalho de desenvolvimentos na Aplicação SIF - Sistema de Informação Financeira para as ISSS (SAP), nomeadamente para implementação da LCPA, e Interface de Extração e Contabilização SICC/SIF.
-
-Em março de 2017, coordenador de núcleo do Núcleo de Contabilidade Financeira e Orçamental, da Direção de Serviços Gestão Administrativa e Financeira, do Departamento de Planeamento, Gestão e Controlo do IEFP, IP, destacando o todo processo do ciclo da despesa, desde o cabimento até ao pagamento, registos da receita, análise de registos contabilísticos e sua classificação, gestão de contas bancárias e suas conciliações, gestão de créditos com articulação com a Área Jurídica.
-
-Em outubro de 2020, técnico superior no Núcleo de Gestão, Planeamento e Execução do Orçamento, da Direção do Orçamento, do Departamento de Orçamento e Conta do IGFSS, I. P., destacando consolidação e controlo da execução do orçamento das Instituições da Segurança Social, participação na implementação no novo Sistema de Informação Financeira (SIF) da Segurança Social em S/4HANA com SNC-AP, e no novo sistema Business Intelligence - SAP Business Planning and Consolidation (BPC).
+[…]
 
 315757696

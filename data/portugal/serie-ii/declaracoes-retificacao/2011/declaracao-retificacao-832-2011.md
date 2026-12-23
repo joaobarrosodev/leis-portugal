@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3495115:por
 title: Declaração de Rectificação n.º 832/2011
 short_title: null
-summary: Autorização de mobilidade da trabalhadora Diana Alexandra Pereira Brigo
+summary: Autorização de mobilidade da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 832/2011
 
-Por ter saído com inexactidão a publicação do aviso n.º 27288/2010 no Diário da República, 2.ª série, n.º 249, de 27 de Dezembro de 2010, a lista de trabalhadores que cessaram funções, por denúncia de contrato, rectifica-se que onde se lê «cessaram funções, por denúncia de contrato Diana Alexandra Pereira Brigo desde 10/10/2010» deve-se ler «autorizada a mobilidade Diana Alexandra Pereira Brigo a partir de 11 de Outubro de 2010.»
+Por ter saído com inexactidão a publicação do aviso n.º 27288/2010 no Diário da República, 2.ª série, n.º 249, de 27 de Dezembro de 2010, a lista de trabalhadores que cessaram funções, por denúncia de contrato, rectifica-se que onde se lê «cessaram funções, por denúncia de contrato [nome] desde 10/10/2010» deve-se ler «autorizada a mobilidade [nome] a partir de 11 de Outubro de 2010.»
 
 6 de Abril de 2011. - A Directora da Administração do Património e Recursos Humanos, Valentina Matoso.
 

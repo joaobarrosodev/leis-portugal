@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12224-1926-164997
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12224-1926-164997
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/19100/11851185.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:07:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 490070f9a718b3cdc5c5d8d796cd23974f23218fee9bd0a190bd32c1e30e216d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:07:52Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12224
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/19100/11851185.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/19100/11851185.pdf)
+
+Tendo sido apreciada pelo Conselho do Comércio Agricola a proposta do administrador do concelho de Setúbal, relativa aos preços e tipos de pão e respectivo diagrama de extracção de farinha, para o abastecimento do referido concelho, conformo o disposto no $& 5.º da base viL do decreto n.º 12:051, de 31 de Julho último:
+
+O Govêrno da República Portuguesa, sob proposta do Ministro da Agricultura, decreta o seguinte:
+
+Artigo 1.º E autorizada a fábrica de moagem da cidade de Setúbal a produzir e a fornecer à indústria de panificação do respectivo concelho os tipos e preços de farinhas seguintes: '
+
+Farinha de 1.º, 2560.
+
+Farinha de 2.º, 1890.
+
+§ único. A extracção de farinhas deve ser feita nas percentagens de 29 por cento de farinha de 1.º é 46 por. cento de farinha de 2.º. Vo
+
+“Art. 2.º Os tipos e preços de venda de pão no referido concelho são os seguintes :
+
+Pão de 1.º, a 2860.
+
+Pão de 2.º, a 1890.
+
+§ único. O pão de 1.º será fabricado com farinha de 1.º o em volumes de 385 gramas; e o de 2.º com farinha de 2.º qualidade com o pêso unitário de 500 ou 1:000 gramas.
+
+Art. 3.º Continuam em vigor no concelho de Setúbal todas as disposições do decreto n.º 12:023, de 81 de Julho dêste ano, não contrariadas pelo presente decreto.
+
+O Ministro da Agricultura assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Agosto de 1926. — António Óscar de Fragoso Carmona — Felisberto Alves Pedrosa.

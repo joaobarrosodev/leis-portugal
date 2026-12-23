@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,19 +190,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 12 - A constituição do júri será a seguinte:
 
-Presidente - Prof. Doutor Rolando Carlos Pereira Simões Dias, presidente do conselho directivo da Escola Superior de Tecnologia e Gestão deste Instituto.
+Presidente - Prof. [nome], presidente do conselho directivo da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 Vogais efectivos:
 
-Mestre Manuel Joaquim da Costa Minhoto, vice-presidente do conselho directivo da Escola Superior de Tecnologia e Gestão deste Instituto.
+Mestre [nome], vice-presidente do conselho directivo da Escola Superior de Tecnologia e Gestão deste Instituto.
 
-Engenheiro Joaquim Almeida Tavares da Silva, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
+Engenheiro [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 Vogais suplentes:
 
-Mestre Elza Maria Morais Fonseca, professora-adjunta da Escola Superior de Tecnologia e Gestão deste Instituto.
+Mestre [nome], professora-adjunta da Escola Superior de Tecnologia e Gestão deste Instituto.
 
-Mestre Paulo Alexandre Gonçalves Piloto, vice-presidente do conselho directivo da Escola Superior de Tecnologia e Gestão deste Instituto.
+Mestre [nome], vice-presidente do conselho directivo da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

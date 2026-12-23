@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,14 +150,14 @@ Presidente - Mestre Eunice Rute Gonçalves, professora-adjunta de nomeação def
 
 Vogais efectivos:
 
-Mestre Rita Maria Carneiro Anselmo de Almeida, professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 
-Mestre Maria da Graça Luís da Conceição Joaquim, professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 
 Vogais suplentes:
 
-Mestre Jorge Manuel Ferraz Martins, professor-adjunto de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professor-adjunto de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 
-Mestre António José Costa Alves Gonçalves, professor-adjunto de nomeação provisória da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professor-adjunto de nomeação provisória da Escola Superior de Hotelaria e Turismo do Estoril.
 
 12 de Fevereiro de 2004. - A Presidente do Conselho Directivo, Eunice Rute Gonçalves.

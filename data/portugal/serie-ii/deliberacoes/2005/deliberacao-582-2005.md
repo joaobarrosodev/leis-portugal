@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 582/2005. - Por deliberação do conselho de administração de 17 de Março de 2005, foi prorrogado, por mais seis meses, a partir das datas indicadas, o regime de horário acrescido, concedido ao pessoal de enfermagem abaixo referido:
 
-Maria Clara Rodrigues Morais, enfermeira especialista - 8 de Abril de 2005.
+[nome], enfermeira especialista - 8 de Abril de 2005.
 
-Maria Paula Sousa Rajão Moreno, enfermeira-chefe - 9 de Abril de 2005.
+[nome], enfermeira-chefe - 9 de Abril de 2005.
 
-Maria Conceição Veiga Guimarães, enfermeira especialista - 9 de Abril de 2005.
+[nome], enfermeira especialista - 9 de Abril de 2005.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

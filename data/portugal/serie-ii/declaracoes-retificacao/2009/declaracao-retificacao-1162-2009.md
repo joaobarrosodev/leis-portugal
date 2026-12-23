@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1162/2009
 
-Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 205 de 22/10/2008, da lista de antiguidade de pessoal docente, reportada a 31/08/2008, onde se lê " Luís Filipe Moreira Azevedo Gago - 4007, 779, 3943, 12.10.10." deve ler-se "Luís Filipe Moreira Azevedo Gago - 3898, 779, 3943, 12.10.10." e onde se lê "Carla Cristina Martins Fernandes - 1461, 2329, 2956, 10.05.10.", deve ler-se "Carla Cristina Martins Fernandes - 1461, 2325, 2932, 10.05.11".
+Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 205 de 22/10/2008, da lista de antiguidade de pessoal docente, reportada a 31/08/2008, onde se lê " [nome] - 4007, 779, 3943, 12.10.10." deve ler-se "[nome] - 3898, 779, 3943, 12.10.10." e onde se lê "[nome] - 1461, 2329, 2956, 10.05.10.", deve ler-se "[nome] - 1461, 2325, 2932, 10.05.11".
 
 24 de Abril de 2009. - O Presidente do Conselho Executivo, José Augusto Ferreira Araújo.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2830/2009
 
-Por ter saído com inexactidão o anexo ao aviso n.º 13 000-D/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, referente a procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para a carreira e categoria de assistente técnico, rectifica-se que onde se lê «Anexo - Postos de trabalho a preencher» deve ler-se «Anexo - Postos de trabalho a preencher - código 160192 - Agrupamento de Escolas de Góis - Avenida de Luís de Camões, 3330-334 Góis - carreira e categoria de assistente técnico - 1». Procede-se à republicação integral do anexo do aviso n.º 13 000-D/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009.
+Por ter saído com inexactidão o anexo ao aviso n.º 13 000-D/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, referente a procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para a carreira e categoria de assistente técnico, rectifica-se que onde se lê «Anexo - Postos de trabalho a preencher» deve ler-se «Anexo - Postos de trabalho a preencher - código [número] - Agrupamento de Escolas [nome] - Avenida de Luís de Camões, 3330-334 Góis - carreira e categoria de assistente técnico - 1». Procede-se à republicação integral do anexo do aviso n.º 13 000-D/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009.
 
 31 de Julho de 2009. - A Directora Regional, Engrácia da Luz Rebelo da Fonseca e Castro.
 

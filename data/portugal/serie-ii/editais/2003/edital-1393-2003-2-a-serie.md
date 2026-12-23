@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Edital n.º 1393/2003 (2.ª série)
 
-Edital n.º 1393/2003 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 17 de Junho de 2003, é dada sem efeito a suspensão da inscrição do Dr. Raul Oliveira (cédula profissional n.º 10 893-L) que consta no edital n.º 296/99 (2.ª série), publicado no Diário da República, 2.ª série, n.º 95, de 23 de Abril de 1999, tendo sido nesta data efectuados todos os averbamentos e comunicações.
+Edital n.º 1393/2003 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 17 de Junho de 2003, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]) que consta no edital n.º [número] (2.ª série), publicado no Diário da República, 2.ª série, n.º 95, de 23 de Abril de 1999, tendo sido nesta data efectuados todos os averbamentos e comunicações.
 
 13 de Novembro de 2003. - O Bastonário, José Miguel Júdice.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Onde se lê:
 
 deve ler-se:
 
-«[...] foi celebrado contrato de trabalho em funções públicas a tempo indeterminado na carreira/categoria de Assistente Operacional, o trabalhador Joel Ferreira Martins [...]»
+«[...] foi celebrado contrato de trabalho em funções públicas a tempo indeterminado na carreira/categoria de Assistente Operacional, o trabalhador [nome] [...]»
 
 26 de agosto de 2026. - O Presidente da Câmara, Carlos Manuel da Fonseca Ascensão.
 

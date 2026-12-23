@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1672/2009
 
-Por ter saído com inexactidão, no mapa anexo ao [Despacho (extracto) n.º 12292/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/12292-2009-2090089), publicado no Diário da República 2.ª série, n.º 99, de 22 de Maio, rectifica -se que, onde se lê "Técnico de Informática" deve ler-se "Especialista de Informática" no Cargo/ Carreira (Carreira não revista) de Maria Teresa Silva Ruivinho Fernandes e Pedro Manuel Silveira Cunha Antunes e onde se lê "Esp. Inf. Grau 2 - Nível 1." dever-se "Téc. Inf. Grau 2 - Nível 1." na categoria de Maria João Barata Martins Fonseca, Maria Telma Fernandes Correia Franco Silva e António Jorge Pires Oliveira.
+Por ter saído com inexactidão, no mapa anexo ao [Despacho (extracto) n.º 12292/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/12292-2009-2090089), publicado no Diário da República 2.ª série, n.º 99, de 22 de Maio, rectifica -se que, onde se lê "Técnico de Informática" deve ler-se "Especialista de Informática" no Cargo/ Carreira (Carreira não revista) de [nome] e onde se lê "Esp. Inf. Grau 2 - Nível 1." dever-se "Téc. Inf. Grau 2 - Nível 1." na categoria de [nome], [nome].
 
 Mais se declara que a mencionada decisão foi aprovada por Decisão do Conselho Directivo do II, I. P. de 25 de Fevereiro de 2009.
 

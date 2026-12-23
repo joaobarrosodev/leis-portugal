@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 729/2010
 
 O aviso n.º 4219/2010, relativo ao procedimento concursal para admissão de um técnico superior para exercer funções de engenheiro civil, publicado no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2010, saiu com inexactidão.
 
-Assim, onde se lê, no n.º 15, «José António Peixoto Lima [...] Maria José Teixeira Marinho» deve ler-se «Arnaldo João Pereira Barros Carneiro [...] Artur Jorge Almeida Cardoso».
+Assim, onde se lê, no n.º 15, «[nome] [...] [nome]» deve ler-se «[nome] [...] [nome]».
 
 6 de Abril de 2010. - O Presidente da Câmara, Joaquim Monteiro da Mota Silva.
 

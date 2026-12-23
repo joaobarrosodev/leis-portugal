@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -189,9 +191,9 @@ Rui Alexandre Novo e Rocha, Presidente da Câmara Municipal de Ansião.
 
 Pela Associação Sindical:
 
-José Manuel Rodrigues Rumaneiro, Membro da Direção Nacional e Mandatário do STAL.
+[nome], Membro da Direção Nacional e Mandatário do STAL.
 
-Manuel dos Santos Pereira, Membro da Direção Nacional e Mandatário do STAL.
+[nome], Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 2 de Fevereiro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 8/2017, a fl. 44 do livro n.º 2, em execução de sentença proferida no processo n.º 2381/11.1BELSB, que correu seus termos na 3.ª Unidade Orgânica do Tribunal Administrativo do Circulo de Lisboa.
 

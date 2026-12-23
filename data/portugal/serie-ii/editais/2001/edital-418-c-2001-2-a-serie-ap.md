@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -537,7 +539,7 @@ Pela emissão da licença e por cada averbamento que não seja da responsabilida
 
 ###### Artigo 37.º — Entidades fiscalizadoras
 
-São competentes para a fiscalização das normas constantes do presente Regulamento a Direcção dos Serviços de Viacção e Transportes Terrestres da Horta, a Câmara Municipal, a Guarda Nacional Republicana e a Polícia de Segurança Pública.
+São competentes para a fiscalização das normas constantes do presente Regulamento a Direcção dos Serviços de [nome], a Câmara Municipal, a Guarda Nacional Republicana e a Polícia de Segurança Pública.
 
 ###### Artigo 38.º — Contra-ordenações
 

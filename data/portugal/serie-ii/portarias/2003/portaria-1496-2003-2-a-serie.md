@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,163 +93,163 @@ Portaria n.º 1496/2003 (2.ª série). - Por portaria do GEN CEME de 15 de Outub
 
 Infantaria:
 
-ALF INF 10552797, José Carlos Pereira de Andrade.
+ALF INF [número], [nome].
 
-TEN GRAD INF 32055092, Paulo Jorge Fernandes Laranjo.
+TEN GRAD INF [número], [nome].
 
-ALF INF 10283495, Hélder Fernando Ramos Parcelas.
+ALF INF [número], [nome].
 
-ALF INF 06312797, Marco Paulo Antunes Rafael Lopes.
+ALF INF [número], [nome].
 
-ALF INF 00079197, Vladimiro Raimundo Emílio Cancela.
+ALF INF [número], [nome].
 
-ALF INF 12159096, Henrique Manuel Alves Montenegro.
+ALF INF [número], [nome].
 
-ALF INF 18256796, Bruno Alexandre Gonçalves Esteves.
+ALF INF [número], [nome].
 
-ALF INF 10075095, Tiago Emanuel Martins Cardoso Ferreira.
+ALF INF [número], [nome].
 
-ALF INF 11758996, Nuno Miguel Flores da Silva.
+ALF INF [número], [nome].
 
-ALF INF 11236797, Bruno Paulo Lobão de Moura.
+ALF INF [número], [nome].
 
-ALF INF 13297295, Bruno Manuel Correia Teixeira.
+ALF INF [número], [nome].
 
-ALF INF 36883693, Alcino José Parada Pires.
+ALF INF [número], [nome].
 
-ALF INF 12039796, Carlos Francisco Rama Monteiro Ferreira.
+ALF INF [número], [nome].
 
-ALF INF 14591396, Eduardo Filipe Cadima Santos Ribeiro.
+ALF INF [número], [nome].
 
-ALF INF 19714395, Henrique José Caetano Carvalho.
+ALF INF [número], [nome].
 
-ALF INF 04341196, António Manuel Morgado Ferreira.
+ALF INF [número], [nome].
 
-ALF INF 13481297, José Edgar Ferreira Rainho de Carvalho.
+ALF INF [número], [nome].
 
-ALF INF 01109796, Rui Pedro Pereira Tavares.
+ALF INF [número], [nome].
 
 Artilharia:
 
-ALF ART 03753197, Sérgio Manuel Oliveira da Rocha.
+ALF ART [número], [nome].
 
-TEN GRAD ART 23918392, João Paulo Catrola Martins.
+TEN GRAD ART [número], [nome].
 
-ALF ART 14605495, Daniel Lage de Oliveira Pegado.
+ALF ART [número], [nome].
 
-ALF ART 03066797, Orlando Belarmino Soares Panza.
+ALF ART [número], [nome].
 
-ALF ART 19407997, Nuno Pedro Leite Gonçalves.
+ALF ART [número], [nome].
 
-ALF ART 16589496, Orlando Raul Marques Moita Rodrigues Rebelo.
+ALF ART [número], [nome].
 
-ALF ART 14838597, Rui Manuel da Silva Almeida Soares.
+ALF ART [número], [nome].
 
-ALF ART 18760596, Hugo Cristiano da Costa Baptista.
+ALF ART [número], [nome].
 
 Cavalaria:
 
-ALF CAV 11785695, Fernando Amorim da Cunha.
+ALF CAV [número], [nome].
 
-ALF CAV 08782597, Jorge Rodrigues dos Santos.
+ALF CAV [número], [nome].
 
-ALF CAV 19939497, Marco António Frontoura Cordeiro.
+ALF CAV [número], [nome].
 
-ALF CAV 07581296, Américo Filipe da Costa Pereira.
+ALF CAV [número], [nome].
 
-ALF CAV 07233197, Adriano Augusto Gomes Branco.
+ALF CAV [número], [nome].
 
-ALF CAV 05152095, Sandro Miguel Nunes Serronha.
+ALF CAV [número], [nome].
 
 Administração militar:
 
-ALF ADMIL 07858197, Luís Filipe Queirós Correia.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 11406897, Margarida Maria Rodrigues dos Santos.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 00898797, Urbano Teixeira Correia.
+ALF ADMIL [número], Urbano [nome].
 
-ALF ADMIL 10799397, Nuno Salvador Vicente Pedro.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 15784797, João Carlos Alves Batista.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 15510995, Nuno Miguel de Sousa Gomes.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 14086195, Tiago Miguel Velhuco Alves Simenta.
+ALF ADMIL [número], [nome].
 
-ALF ADMIL 09503796, Vânia Dalila da Silva Santos.
+ALF ADMIL [número], [nome].
 
 Serviço de saúde/farmácia:
 
-ALF FARM 09951194, Paulo Fernando Coelho da Cruz.
+ALF FARM [número], [nome].
 
 Serviço de saúde/veterinária:
 
-ALF VET 37822993, Júlio Manuel Coutinho Franco Gouveia de Carvalho.
+ALF VET [número], [nome].
 
-ALF VET 39953492, Leonilde Maria Loureiro dos Santos.
+ALF VET [número], [nome].
 
 Técnicos de exploração das transmissões:
 
-ALF TEXPTM 05003585, Francisco José Alcobia dos Santos Mateus.
+ALF TEXPTM [número], [nome].
 
-ALF TEXPTM 00353687, Pedro Manuel da Silva Ferreira.
+ALF TEXPTM [número], [nome].
 
-ALF TEXPTM 01317485, Nuno Manuel Jorge Miranda.
+ALF TEXPTM [número], [nome].
 
-ALF TEXPTM 02666187, Joaquim Manuel Rodrigues Bernardo.
+ALF TEXPTM [número], [nome].
 
 Técnicos de manutenção das transmissões:
 
-ALF TMANTM 17579385, Pedro João Pereira Duarte.
+ALF TMANTM [número], [nome].
 
-ALF TMANTM 14217487, António do Amaral Coelho.
+ALF TMANTM [número], [nome].
 
 Técnicos de manutenção de material:
 
-ALF TMANMAT 00564785, Rui Manuel Antunes Gonçalves.
+ALF TMANMAT [número], [nome].
 
-ALF TMANMAT 09027185, Ernesto Ferreira Véstia.
+ALF TMANMAT [número], [nome].
 
-ALF TMANMAT 15936286, João Paulo Ramos Carrondo.
+ALF TMANMAT [número], [nome].
 
-ALF TMANMAT 11379485, José Maria Sendas Vaz.
+ALF TMANMAT [número], [nome].
 
-ALF TMANMAT 00727388, Paulo Jorge Rodrigues Machado.
+ALF TMANMAT [número], [nome].
 
 Técnicos de pessoal e secretariado:
 
-ALF TPESSECR 14125286, Alcino Fernandes Cardoso Santos.
+[nome] [número], [nome].
 
-ALF TPESSECR 09488388, João Miguel Barros Pereira.
+[nome] [número], [nome].
 
-ALF TPESSECR 07390385, José Domingos Dias Vaz.
+[nome] [número], [nome].
 
-ALF TPESSECR 15885085, Manuel Lopes Correia.
+[nome] [número], [nome].
 
-ALF TPESSECR 13236385, António Manuel Matos Marques.
+[nome] [número], [nome].
 
 Técnicos de transportes:
 
-ALF TTRANS 09588187, Nuno José Lima Morais.
+ALF TTRANS [número], [nome].
 
-ALF TTRANS 18019687, António Marcelino Monteiro Pereira.
+ALF TTRANS [número], [nome].
 
-ALF TTRANS 13397386, Manuel Pires Lourenço.
+ALF TTRANS [número], [nome].
 
-ALF TTRANS 07891588, Luís André Lourenço Rodrigues.
+ALF TTRANS [número], [nome].
 
-ALF TTRANS 06635485, João Miguel Tavares Gurgo e Cirne.
+ALF TTRANS [número], [nome].
 
 Técnicos de enfermagem, diagnóstico e terapêutica:
 
-ALF TEDT 00990689, Manuel Joaquim da Costa Moreira.
+ALF TEDT [número], [nome].
 
-ALF TEDT 10046489, Joaquim José Mota Clemente.
+ALF TEDT [número], [nome].
 
-ALF TEDT 11049591, Fernando Manuel de Matos Marques.
+ALF TEDT [número], [nome].
 
-ALF TEDT 01837690, Rui Alves.
+ALF TEDT [número], [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2003, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Ficam inscritos na lista geral de antiguidade do seu quadro especial nos termos do n.º 1 do artigo 177.º do EMFAR.
 

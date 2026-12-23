@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,87 +92,87 @@ Manda o Governo, pelo Ministro de Estado e da Administração Interna, ao abrigo
 
 Infantaria:
 
-Tenente (1961019) Carlos Nuno da Maia Morgado.
+Tenente ([número]) [nome].
 
-Tenente (1961021) Paulo Alexandre Severino José.
+Tenente ([número]) [nome].
 
-Tenente (1950904) Vítor Hugo Machado Lima.
+Tenente ([número]) [nome].
 
-Tenente (1961042) Hélder Manuel da Silva Costa Barros.
+Tenente ([número]) [nome].
 
-Tenente (1950896) Paulo Jorge André Serra.
+Tenente ([número]) [nome].
 
-Tenente (1961032) Pedro Daniel Macedo Fernandes.
+Tenente ([número]) [nome].
 
-Tenente (1961036) Pedro Miguel Maltês Duarte da Graça.
+Tenente ([número]) [nome].
 
-Tenente (1961037) Adriano Rodrigues Fernandes Resende.
+Tenente ([número]) [nome].
 
-Tenente (1961024) Marco António Ferreira da Cruz.
+Tenente ([número]) [nome].
 
-Tenente (1950889) João Fernando Clara da Fonseca.
+Tenente ([número]) [nome].
 
-Tenente (1940181) Fernando Estaca Dias Cosme.
+Tenente ([número]) [nome].
 
-Tenente (1950890) João Fernando de Sousa Caleiras.
+Tenente ([número]) [nome].
 
-Tenente (1961033) João Rafael Lavado Eufrázio.
+Tenente ([número]) [nome].
 
-Tenente (1961038) Filipe da Silva Martins.
+Tenente ([número]) [nome].
 
-Tenente (1961022) José Joaquim Machado.
+Tenente ([número]) [nome].
 
-Tenente (1950899) Miguel Ângelo da Cunha Santa Cruz Rodrigues.
+Tenente ([número]) [nome].
 
-Tenente (1961047) Felisberto António Massano Português Contente.
+Tenente ([número]) [nome] Português Contente.
 
-Tenente (1950908) Luís Miguel Dias Fortunato Barreto.
+Tenente ([número]) [nome].
 
-Tenente (1950893) Luís Manuel Paulico Serra Patrício.
+Tenente ([número]) [nome].
 
-Tenente (1950885) Diamantino Manuel Ramos Fernandes.
+Tenente ([número]) [nome].
 
-Tenente (1950882) Nuno Alexandre Carocha Gonçalves.
+Tenente ([número]) [nome].
 
-Tenente (1961018) Marco Paulo Cura Marques.
+Tenente ([número]) [nome].
 
-Tenente (1961043) Paulo Alexandre Silva Azevedo.
+Tenente ([número]) [nome].
 
-Tenente (1961030) Ricardo Jorge Aires Fernandes.
+Tenente ([número]) [nome].
 
 Cavalaria:
 
-Tenente (1961025) Pedro Miguel Rico Ramalho.
+Tenente ([número]) [nome].
 
-Tenente (1950901) Luís Miguel Gomes Ferreira.
+Tenente ([número]) [nome].
 
-Tenente (1961027) André Alexandre Dinis Cabral Costa.
+Tenente ([número]) [nome].
 
-Tenente (1961039) José Carlos Almeida Ferreira.
+Tenente ([número]) [nome].
 
-Tenente (1950880) João Paulo dos Santos Martinho.
+Tenente ([número]) [nome].
 
-Tenente (1961020) Marcelo Filipe Ferreira Lourenço Pessoa.
+Tenente ([número]) [nome].
 
-Tenente (1961031) Feliciano José Pinto Amaral.
+Tenente ([número]) [nome].
 
-Tenente (1961016) Pedro Miguel Pinto Reis.
+Tenente ([número]) [nome].
 
 Administração militar:
 
-Tenente (1961029) João Carvalho Figueiredo.
+Tenente ([número]) [nome].
 
-Tenente (1961040) Luís Filipe de Carvalho Paiva Cordeiro Dias.
+Tenente ([número]) [nome].
 
 Quadro técnico de pessoal e secretariado:
 
-Tenente (1846204) António José Esteves Ribeiro.
+Tenente ([número]) [nome].
 
-Tenente (1880009) Francisco Augusto Cordeiro.
+Tenente ([número]) [nome].
 
-Tenente (1836393) João Inácio Cabral Eusébio.
+Tenente ([número]) [nome].
 
-Tenente (1870196) António Pinto de Almeida.
+Tenente ([número]) [nome].
 
 Estes oficiais contam a antiguidade relativa ao posto de capitão desde 1 de Outubro de 2006, data em que reuniram as condições de promoção, previstas na alínea a) do n.º 1 do artigo 125.º, sendo-lhes devidos os vencimentos do novo posto desde a mesma data, nos termos do n.º 2 do artigo 133.º do referido Estatuto dos Militares da Guarda Nacional Republicana.
 

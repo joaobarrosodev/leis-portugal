@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1484152:por
 title: Deliberação n.º 1390/2010
 short_title: null
-summary: Mudança de escalão da enfermeira graduada Cristina Maria Silva Copio Oliveira por lhe ter sido cometida a formação
-  em serviço com efeitos a 2 de Janeiro de 2007
+summary: Mudança de escalão da enfermeira graduada [nome] por lhe ter sido cometida a formação em serviço com efeitos a 2
+  de Janeiro de 2007
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Por não ter sido atempadamente publicitado torna-se público que:
 
 Por deliberação de 01.03.2007 do Conselho de Administração deste Hospital:
 
-Cristina Maria Silva Copio Oliveira, enfermeira graduada do quadro deste Hospital - integrada no escalão 2 indíce 140 com efeitos a partir de 02.01.2007, por lhe ter sido cometida a formação em serviço, nos termos do n.º 8 do artº. 64.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8/11.
+[nome], enfermeira graduada do quadro deste Hospital - integrada no escalão 2 indíce 140 com efeitos a partir de 02.01.2007, por lhe ter sido cometida a formação em serviço, nos termos do n.º 8 do artº. 64.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8/11.
 
 28.07.2010. - A Presidente do Conselho de Administração, Ana Paula Gonçalves.
 

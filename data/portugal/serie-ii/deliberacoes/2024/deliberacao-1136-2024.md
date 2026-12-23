@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ validation:
 
 Ao abrigo do disposto nos n.os 1 e 2 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, do n.º 3 do artigo 5.º do [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro, na sua redação atual, da Portaria n.º 158/2012, de 22 de maio, na sua redação atual, e nos termos e para os efeitos do disposto no artigo 164.º, conjugado com os n.os 1 e 2 do artigo 44.º e no artigo 46.º, e artigos 168.º e 169.º do Código do Procedimento Administrativo, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, alínea f) do artigo 14.º, artigos 109.º e 110.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, que aprovou o Código dos Contratos Públicos, na sua redação atual, bem como dos Despachos n.os 12023/2020 de 10 de dezembro de 2020, 8605/2022, de 13 de julho de 2022 e 10474/2022, de 20 de agosto de 2022, no uso das suas atribuições e competências, o Conselho Diretivo do Instituto Nacional de Emergência Médica, I. P., em reunião de 12 de junho de 2024, deliberou ratificar todos os atos praticados no período compreendido entre 16 de outubro de 2018 a 15 setembro de 2022,
 
-1 - Pelo Presidente do Conselho Diretivo Luís Alberto Rodrigues Alves Meira e pelo Vogal do Conselho Diretivo Pedro Henrique Pires Lavinha, no âmbito das atribuições específicas da gestão das delegações regionais, departamentos, unidades orgânicas e áreas funcionais;
+1 - Pelo Presidente do Conselho Diretivo [nome] e pelo Vogal do Conselho Diretivo [nome], no âmbito das atribuições específicas da gestão das delegações regionais, departamentos, unidades orgânicas e áreas funcionais;
 
 2 - Pelos Diretores Regionais, Diretores de Departamento e Coordenadores de Gabinetes;
 
@@ -253,7 +255,7 @@ j) Autorizar a utilização de veículo o próprio em serviço oficial, nos term
 
 k) Autorizar, caso a caso, e mediante fundamentação adequada, a condução de viaturas oficiais por trabalhadores, nos termos do disposto no [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de dezembro;
 
-l) Autorizar a utilização de veículos próprios da frota do INEM nos termos previsto no Regulamento de Uso de Veículos do INEM, aprovado pela Deliberação n.º 3/2011, do Conselho Diretivo;
+l) Autorizar a utilização de veículos próprios da frota do INEM nos termos previsto no Regulamento de Uso de Veículos [nome], aprovado pela Deliberação n.º 3/2011, do Conselho Diretivo;
 
 m) Autorizar a aquisição de fardamentos, resguardos e calçados, findo os períodos legais de duração;
 

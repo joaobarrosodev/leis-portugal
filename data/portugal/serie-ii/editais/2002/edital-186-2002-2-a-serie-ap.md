@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Empreitada - construção de um edifício escolar de uma sala em Sequeiros.
 
 Forma de atribuição - concurso limitado sem publicação de anúncio.
 
-Adjudicatário - Joaquim Rosa Dias Portela.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 42 332,11 euros.
 
@@ -100,7 +102,7 @@ Empreitada - campo de jogos do parque desportivo da zona escolar.
 
 Forma de atribuição - concurso limitado sem publicação de anúncio.
 
-Adjudicatário - Jeremias de Macedo & C.ª, Lda.
+Adjudicatário - [nome] & C.ª, Lda.
 
 Valor da adjudicação - 84 393,11 euros.
 
@@ -124,7 +126,7 @@ Empreitada - abastecimento de água à Junqueira - construção de um reservató
 
 Forma de adjudicação - concurso limitado sem publicação de anúncio.
 
-Adjudicatário - Joaquim Rosa Dias Portela.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 45 495,73 euros.
 
@@ -140,7 +142,7 @@ Empreitada - infra-estruturas e pavimentação da Rua do Cemitério, pavimentaç
 
 Forma de adjudicação - concurso limitado sem publicação de anúncio.
 
-Adjudicatário - António José Baraças.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 62 599,31 euros.
 
@@ -148,7 +150,7 @@ Empreitada - infra-estruturas e pavimentação da Rua do Cemitério, último Bai
 
 Forma da adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - António José Baraças.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 124 637,20 euros.
 
@@ -156,7 +158,7 @@ Empreitada - infra-estruturas no loteamento de São Sebastião na Cardanha.
 
 Forma de adjudicação - ajuste directo.
 
-Adjudicatário - Joaquim Rosa Dias Portela.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 24 417,76 euros.
 
@@ -164,23 +166,23 @@ Empreitada - pavimentação da Rua da Bacorinha em Mós, rua de acesso à Igreja
 
 Forma da adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - Carlos Augusto Pinto dos Santos & Filhos, Lda.
+Adjudicatário - [nome] & Filhos, Lda.
 
 Valor da adjudicação - 67 538,11 euros.
 
-Empreitada - pavimentação da Rua da Escola último Bairro em Martim Tirado, Rua da Macieirinha, Rua das Peladinhas e arruamentos em Mós.
+Empreitada - pavimentação da Rua da Escola último Bairro em [nome], Rua da Macieirinha, Rua das Peladinhas e arruamentos em Mós.
 
 Forma de adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - Jeremias de Macedo & C.ª, Lda.
+Adjudicatário - [nome] & C.ª, Lda.
 
 Valor da adjudicação - 98 033,74 euros.
 
-Empreitada - pavimentação de arruamento nos Nozelos, Rua da Entrada e de acesso ao cemitério na Junqueira, Bairro dos Chichelos na Horta da Vilariça e Rua da Escola à Junta de Freguesia no Castedo.
+Empreitada - pavimentação de arruamento nos Nozelos, Rua da Entrada e de acesso ao cemitério na Junqueira, Bairro dos Chichelos na [nome] da Escola à Junta de Freguesia no Castedo.
 
 Forma de adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - António José Baraças.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 82 012,35 euros.
 
@@ -188,7 +190,7 @@ Empreitada - pavimentação de arruamento e do Bairro do Operário no Carvalhal 
 
 Forma de adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - Jeremias de Macedo & C.ª, Lda.
+Adjudicatário - [nome] & C.ª, Lda.
 
 Valor da adjudicação - 97 720,51 euros.
 
@@ -196,7 +198,7 @@ Empreitada - pavimentação do Bairro do Loureiro, Rua Nova e Bairro dos Barreir
 
 Forma de adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - António José Baraças.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 77 444,72 euros.
 
@@ -204,7 +206,7 @@ Empreitada - pavimentação do Caminho de Santo Apolinário e de acesso ao Bairr
 
 Forma de adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - Jeremias de Macedo & C.ª, Lda.
+Adjudicatário - [nome] & C.ª, Lda.
 
 Valor da adjudicação - 89 334,52 euros.
 
@@ -212,7 +214,7 @@ Empreitada - pavimentação na Choca-Amarelo/Moncorvo.
 
 Forma de adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - Jeremias de Macedo & C.ª, Lda.
+Adjudicatário - [nome] & C.ª, Lda.
 
 Valor da adjudicação - 52 124,38 euros.
 
@@ -220,7 +222,7 @@ Empreitada - ratificação do cruzamento da Cardanha EM 611.
 
 Forma de adjudicação - ajuste directo.
 
-Adjudicatário - Joaquim Rosa Dias Portela.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 4080,17 euros.
 
@@ -228,7 +230,7 @@ Empreitada - beneficiação da EM 613 - troço Felgar/Maçores.
 
 Forma de adjudicação - público.
 
-Adjudicatário - António José Baraças.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 196 358,11 euros.
 
@@ -236,7 +238,7 @@ Empreitada - beneficiação da EM 611 - troço do IP2/Adeganha.
 
 Forma de adjudicação - público.
 
-Adjudicatário - António José Baraças.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 598 422,30 euros.
 
@@ -244,15 +246,15 @@ Empreitada - beneficiação da EM 623 - troço do IP 2/limite do concelho de Car
 
 Forma de adjudicação - público.
 
-Adjudicatário - Jeremias de Macedo & C.ª, Lda.
+Adjudicatário - [nome] & C.ª, Lda.
 
 Valor da adjudicação - 847 801,47 euros.
 
-Empreitada - rectificação e beneficiação da EM 613 - troço Olgas Urros.
+Empreitada - rectificação e beneficiação da EM 613 - troço [nome].
 
 Forma de adjudicação - público.
 
-Adjudicatário - Jeremias de Macedo & C.ª, Lda.
+Adjudicatário - [nome] & C.ª, Lda.
 
 Valor da adjudicação - 509 381,19 euros.
 
@@ -260,7 +262,7 @@ Empreitada - caminho agrícola Peredo dos Castelhanos - fornecimento e colocaç�
 
 Forma de adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - Jeremias de Macedo & C.ª, Lda.
+Adjudicatário - [nome] & C.ª, Lda.
 
 Valor da adjudicação - 49 755,09 euros.
 
@@ -268,7 +270,7 @@ Empreitada - caminho agrícola Açoreira Pontão - ramal de ligação à capela 
 
 Forma de adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - António José Baraças.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 110 807,95 euros.
 
@@ -276,7 +278,7 @@ Empreitada - construção do cemitério do Carvalhal - Felgar.
 
 Forma de adjudicação - limitado sem publicação de anúncio.
 
-Adjudicatário - Joaquim Rosa Dias Portela.
+Adjudicatário - [nome].
 
 Valor da adjudicação - 38 514,64 euros.
 

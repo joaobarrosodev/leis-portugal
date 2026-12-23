@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2505991:por
 title: Portaria n.º 479/2013
 short_title: null
-summary: Portaria de ingresso no Quadro Permanente do TEN TODCI 133500-G Tiago Messias de Cavaco Henriques Lobo
+summary: Portaria de ingresso no Quadro Permanente do TEN TODCI [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais NAV
 
 Alferes, graduado em Tenente, o:
 
-TEN TODCI AFA 133500 G Tiago Messias de Cavaco Henriques Lobo
+TEN TODCI AFA [número] G [nome]
 
 Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 
 Preenche vaga em aberto no respetivo Quadro.
 
-É colocado na respetiva lista de antiguidade imediatamente à esquerda do TENG/NAV 131362-C Rui Miguel Alvarez Bastos.
+É colocado na respetiva lista de antiguidade imediatamente à esquerda do TENG/NAV [número] [nome].
 
 Mantém a posição remuneratória em que se encontra.
 

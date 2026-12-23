@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 291/2006 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 6 de Janeiro de 2006:
 
-Maria Aurora Fernandes Moreira Marques, assistente administrativa especialista do quadro de pessoal do ex-Departamento de Modernização e Recursos de Saúde - autorizada a transferência em idêntica categoria, para o quadro de pessoal do Centro de Saúde de Vouzela.
+[nome], assistente administrativa especialista do quadro de pessoal do ex-Departamento de Modernização e Recursos de Saúde - autorizada a transferência em idêntica categoria, para o quadro de pessoal do Centro de Saúde de Vouzela.
 
 26 de Janeiro de 2006. - O Coordenador, José Coelho Ferreira de Almeida.

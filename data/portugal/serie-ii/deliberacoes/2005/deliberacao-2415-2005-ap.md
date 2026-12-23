@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2415/2005 - AP. - Por deliberação de 28 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Andry Sobchenko, clínico geral - autorizada a denúncia do contrato de trabalho termo resolutivo certo com a Administração Regional de Saúde de Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Soares dos Reis e Oliveira do Douro, Unidade de Oliveira do Douro, com efeitos a 3 de Janeiro de 2005.
+[nome], clínico geral - autorizada a denúncia do contrato de trabalho termo resolutivo certo com a Administração Regional de Saúde de Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Soares dos Reis e Oliveira do Douro, Unidade de Oliveira do Douro, com efeitos a 3 de Janeiro de 2005.
 
 30 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão Gestão de Recursos Humanos, Maria Leonor Eirado.

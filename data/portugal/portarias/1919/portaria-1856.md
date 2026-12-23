@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1856-1919-366998
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1856-1919-366998
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/12300/16651665.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d08f35e178747c112e7f27c2642507d036707938cf27f30201ca4fbf2086947
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:39Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1856
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/12300/16651665.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/12300/16651665.pdf)
+
+Manda o Govêrio da República Portuguesa, pelo Mi nistro da Marinha, aprovar a lotação do pôsto radiotelegráfico naval de Faro, que faz parte desta portaria é baixa assinada pelo contra-almirante Major General da Armada. |
+
+Paços do Govêrno da República. 26 de Junho do 1919. — O Ministro da Marinha, Vitor José de Deus de Macedo Pinto.
+
+Lotação do pôsto radiotelegráfico naval de Faro, a que se refere a portaria desta data
+
+Oficial director — Capitão-tenente ou primeiro tenento (9). . . .cc cc cce Fiel do pôsto — Primeiro ou segundo sargento telegrafista ()). . . Lc ccccrcc rr. Segundo sargento telegrafista. . . .... cc. qu pra pátáo Cabos ou primeiros marinheiros telegrafistas (e). . Primeiro ou segundo sargento condutor de máquinas. . Cera cs. Servente (praça reformada). . +. .... cc.
+
+(a) Que deverá, quanto possível, estar habilitado oficialmente - para êste cargo.
+
+(b) Emquanto não houver número suficiente de primeiros sargentos.
+
+(c) Emquanto não houver cabos em número suficiente.
+
+Majoria General da Armada, 26 de Junho de 1919. — O Major General da Armada, Alberto Moreno, contra-almirante.
+
+DGI KADDDDKDADO SDL
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

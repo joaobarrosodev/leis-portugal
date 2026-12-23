@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 24/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 5 de Novembro de 2003:
 
-Joaquim Manuel de Abreu Nogueira, assistente graduado de imuno-alergologia do quadro de pessoal do Hospital de D. Estefânia - autorizada a licença sem vencimento de longa duração, ao abrigo do disposto no artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com início a 1 de Novembro de 2003.
+[nome], assistente graduado de imuno-alergologia do quadro de pessoal do Hospital de D. Estefânia - autorizada a licença sem vencimento de longa duração, ao abrigo do disposto no artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com início a 1 de Novembro de 2003.
 
 2 de Dezembro de 2003. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

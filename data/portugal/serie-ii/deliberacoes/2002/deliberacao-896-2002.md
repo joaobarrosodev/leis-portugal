@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 896/2002. - Por meu despacho de 6 de Maio:
 
-Rui Jorge Fernandes Arsénio, técnico de informática do grau 1 de nomeação definitiva do quadro de pessoal da Inspecção-Geral da Defesa Nacional - transita, após procedimento interno de selecção, nos termos do artigo 5.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), para o grau 1, nível 2, índice 370, da mesma categoria, com efeitos a partir de 6 de Maio de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de informática do grau 1 de nomeação definitiva do quadro de pessoal da Inspecção-Geral da Defesa Nacional - transita, após procedimento interno de selecção, nos termos do artigo 5.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), para o grau 1, nível 2, índice 370, da mesma categoria, com efeitos a partir de 6 de Maio de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Maio de 2002. - O Inspector-Geral, Geraldo José Leal Estevens, tenente-general PILAV.

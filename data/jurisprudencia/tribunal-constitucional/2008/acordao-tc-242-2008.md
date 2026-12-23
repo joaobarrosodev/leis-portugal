@@ -97,7 +97,7 @@ Foi proferido despacho que mandou desentranhar este articulado.
 
 Daqui interpôs o opoente recurso de agravo.
 
-Foi, depois, ordenada a apensação de uma acção pendente no 10.º Juízo Cível de Lisboa, na qual o aqui opoente, como autor, pedia contra os aqui réus e também contra os vendedores no mesmo contrato de compra e venda o exercício do mesmo direito de preferência. Nesta acção apensada fora também deduzido pelo aqui autor, Armando Ferro Jorge, um incidente de oposição.
+Foi, depois, ordenada a apensação de uma acção pendente no 10.º Juízo Cível de Lisboa, na qual o aqui opoente, como autor, pedia contra os aqui réus e também contra os vendedores no mesmo contrato de compra e venda o exercício do mesmo direito de preferência. Nesta acção apensada fora também deduzido pelo aqui autor, [nome], um incidente de oposição.
 
 Foi proferido despacho saneador e seguida a demais tramitação adequada até à audiência de julgamento, após a qual foi proferida sentença que declarou os autores B. e A. titulares do direito de preferência na aquisição do prédio urbano em causa e condenou o autor, ao qual viesse, em processo próprio, a ser adjudicado o direito, a pagar aos reconvintes a quantia de 3.394.922$00 contra a adjudicação em execução de sentença da propriedade do prédio ao licitante vencedor.
 
@@ -211,7 +211,7 @@ Esta constatação deixa já perceber em que plano se desenvolve a defesa por ex
 
 São factos que, num plano lógico, actuam depois do que teria (ou poderia ter) sido o nascimento do direito ao qual respeitam, que é um pressuposto da sua própria eficácia; só pode ser impedido, modificado ou extinto aquilo que poderia ter sido uma realidade.
 
-Quando o Armando Ferro Jorge confessou certos factos, mas deles dizendo que só são verdadeiros na medida em que se referem ao negócio que lhe foi proposto no âmbito da sua actividade profissional de mediação imobiliária, agiu no âmbito de uma impugnação motivada, visto introduzir uma alteração na versão que o ora agravante alegara.
+Quando o [nome] confessou certos factos, mas deles dizendo que só são verdadeiros na medida em que se referem ao negócio que lhe foi proposto no âmbito da sua actividade profissional de mediação imobiliária, agiu no âmbito de uma impugnação motivada, visto introduzir uma alteração na versão que o ora agravante alegara.
 
 Não pode, pois, ter-se como processualmente correcta a qualificação, dada no acórdão recorrido ao articulado de fls. 280, de réplica a uma excepção.
 
@@ -221,7 +221,7 @@ Por isso, está dentro do que é previsto no art. 506º, nº 1, que não pode de
 
 O direito processual tem natureza adjectiva; visa permitir que, em tribunal, se façam valer os direitos conferidos pelo direito substantivo, os quais, no caso, ficariam esvaziados de sentido se não adoptássemos o entendimento que deixámos afirmado.
 
-Por isso, o fundamento invocado para a rejeição do articulado em questão – o de não respeitar a factos constitutivos do direito do seu apresentante – não colhe, havendo que revogar o acórdão recorrido e o despacho, por ele confirmado, de fls. 304, a fim de que na 1ª instância possa prosseguir a análise da admissão daquele articulado face às demais objecções levantadas pelo autor Armando Ferro Jorge a fls. 289 e segs..
+Por isso, o fundamento invocado para a rejeição do articulado em questão – o de não respeitar a factos constitutivos do direito do seu apresentante – não colhe, havendo que revogar o acórdão recorrido e o despacho, por ele confirmado, de fls. 304, a fim de que na 1ª instância possa prosseguir a análise da admissão daquele articulado face às demais objecções levantadas pelo autor [nome] a fls. 289 e segs..
 
 Não se declara já sem efeito o processado subsequente ao despacho de fls. 304, porquanto essa consequência não tem que ser declarada sem que o articulado superveniente em causa fique admitido».
 
@@ -237,7 +237,7 @@ Por isso, está dentro do que é previsto no art. 506º, nº 1, que não pode de
 
 Deste modo, o fundamento invocado para a rejeição do articulado em questão – o de não respeitar a factos constitutivos do direito do seu apresentante – não podia subsistir.
 
-A não ser assim, não teria sido ordenado à 1ª instância para prosseguir a análise da admissão daquele articulado face às demais objecções levanta­das pelo autor Armando Ferro Jorge a fls. 289 e segs..
+A não ser assim, não teria sido ordenado à 1ª instância para prosseguir a análise da admissão daquele articulado face às demais objecções levanta­das pelo autor [nome] a fls. 289 e segs..
 
 E bem se compreende que assim seja.
 
@@ -855,7 +855,7 @@ A omissão de pronúncia sobre os concretos termos em que a arguição se encont
 
 24. Diz o impugnado despacho, no seu nº 2.10, que:
 
-a) conforme resulta da leitura do acórdão de 17.5.2007 o mesmo entendeu precisamente em sentido contrário ao referido; impugna-se tal asserção: da leitura de tal acórdão resulta que ele confirma, com a mesma fundamen­tação, o acórdão da Relação, de 29.4.2004, que se pronuncia sobre matéria já decidida pelo STJ por acórdão transitado em julgado, nos termos seguintes: “Acresce que, nessa resposta, nem os factos que a integram encaixam nos defini­dos pelo nº 1 do artº 506 do CPC, nem no conceito de superveniência incerto no nº 2, do mesmo comando processual” – ofendendo o que já se encontrava dito pelo STJ desde 1.10.2002, transitado em julgado, nos termos seguintes: “Por isso está dentro do que é previsto no artº 506º, nº 1, que não pode deixar de ser tido como integrando um mecanismo processual idóneo para que um interessado possa exercer a faculdade que o artº 360, parte final, do CC lhe confere – a de afastando o princípio da indivisibilidade da confissão, provar a inexactidão dos factos ou circunstâncias que integram a declaração confessória e limitam a eficá­cia desta.”; “Por isso o fundamento invocado para a rejeição do articulado em questão – o de não respeitar a factos constitutivos do direito do seu apresentante – não colhe, havendo que revogar o acórdão recorrido e o despacho por ele con­firmado, de fls 304, a fim de que na 1ª instância possa prosseguir a análise da admissão daquele articulado face às demais objecções levantadas pelo autor Armando Ferro Jorge a fls 289 e segs”;
+a) conforme resulta da leitura do acórdão de 17.5.2007 o mesmo entendeu precisamente em sentido contrário ao referido; impugna-se tal asserção: da leitura de tal acórdão resulta que ele confirma, com a mesma fundamen­tação, o acórdão da Relação, de 29.4.2004, que se pronuncia sobre matéria já decidida pelo STJ por acórdão transitado em julgado, nos termos seguintes: “Acresce que, nessa resposta, nem os factos que a integram encaixam nos defini­dos pelo nº 1 do artº 506 do CPC, nem no conceito de superveniência incerto no nº 2, do mesmo comando processual” – ofendendo o que já se encontrava dito pelo STJ desde 1.10.2002, transitado em julgado, nos termos seguintes: “Por isso está dentro do que é previsto no artº 506º, nº 1, que não pode deixar de ser tido como integrando um mecanismo processual idóneo para que um interessado possa exercer a faculdade que o artº 360, parte final, do CC lhe confere – a de afastando o princípio da indivisibilidade da confissão, provar a inexactidão dos factos ou circunstâncias que integram a declaração confessória e limitam a eficá­cia desta.”; “Por isso o fundamento invocado para a rejeição do articulado em questão – o de não respeitar a factos constitutivos do direito do seu apresentante – não colhe, havendo que revogar o acórdão recorrido e o despacho por ele con­firmado, de fls 304, a fim de que na 1ª instância possa prosseguir a análise da admissão daquele articulado face às demais objecções levantadas pelo autor [nome] a fls 289 e segs”;
 
 b) tendo contudo decidido que a decisão do tribunal da 1ª instância, no caso concreto, não desrespeitava a decisão do STJ: impugna-se tal asserção: o acórdão de 17.5.2007 diz: “o acórdão impugnado” (...) “não rejeitou a admissibilidade do articulado superveniente com o mesmo fundamento que não obtivera anteriormente fundamento, antes se reporta, agora, à falta de alegação e prova da superveniência dos factos invocados e à falta de pertinência dos mesmos para a apreciação do litígio dos autos”; só que o acórdão impugnado, tendo-se pro­nunciado sobre matéria que não é objecto do recurso, e incorrido em falsidade, nem sequer se pode haver como juridicamente existente independentemente do sentido da decisão penal final.
 
@@ -933,7 +933,7 @@ g) ordenada a apresentação de alegações;
 
 h) ordenada notificação do presente requerimento ao Ministério Público como aditamento à notificação ordenada por despacho de 12.2.2008.”
 
-O recorrido Armando Ferro Jorge respondeu à reclamação nos seguintes termos:
+O recorrido [nome] respondeu à reclamação nos seguintes termos:
 
 “A.- O recorrente pretende ver reapreciadas as questões suscitadas no respectivo recurso e que esse Tribunal decidiu mediante decisão sumária de 04/01/2008.
 

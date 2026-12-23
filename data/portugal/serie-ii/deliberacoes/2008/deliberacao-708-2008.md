@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:994234:por
 title: Deliberação n.º 708/2008
 short_title: null
-summary: Rescisão de dois contratos administrativos de provimento - Dr.ª Elsa Isabel Moreira da Costa e Dr. Carlos Manuel
-  Santos Soares
+summary: Rescisão de dois contratos administrativos de provimento - Dr.ª [nome]. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 708/2008
 
-Por despacho do Vogal do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E.P.E. de 21/02/2008, foi autorizada a rescisão dos Contratos Administrativos de Provimento, aos Assistentes Eventuais de Cirurgia Geral, Dr.ª Elsa Isabel Moreira da Costa e Dr. Carlos Manuel Santos Soares, com efeitos a 01/02/2008.
+Por despacho do Vogal do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E.P.E. de 21/02/2008, foi autorizada a rescisão dos Contratos Administrativos de Provimento, aos Assistentes Eventuais de Cirurgia Geral, Dr.ª [nome]. [nome], com efeitos a 01/02/2008.
 
 27 de Fevereiro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

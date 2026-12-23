@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 891/2001
 
-Deliberação n.º 891/2001. - A empresa Boots Healhcare Portugal - Produtos de Saúde, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Clearamedb, creme, 50 mg/g e 100 mg/g, consubstanciada na autorização com os registos n.os 2362580 e 2362689, concedida em 29 de Dezembro de 1995.
+Deliberação n.º 891/2001. - A empresa [nome] - Produtos de Saúde, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Clearamedb, creme, 50 mg/g e 100 mg/g, consubstanciada na autorização com os registos n.os 2362580 e 2362689, concedida em 29 de Dezembro de 1995.
 
 As AIM dos medicamentos de uso humano têm uma validade de cinco anos, podendo ser renovadas por iguais períodos a pedido do seu titular pelo menos 90 dias antes do termo da autorização.
 

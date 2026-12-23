@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107962146:por
 title: Regulamento n.º 422/2017
 short_title: null
-summary: Regulamento do «Prémio Martins da Costa»
+summary: Regulamento do «Prémio [nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ validation:
 
 # Regulamento n.º 422/2017
 
-Humberto José Baptista Oliveira, Presidente da Câmara Municipal de Penacova, torna público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e pela alínea c) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Assembleia Municipal em sessão ordinária de 24 de junho de 2017, sob proposta da Câmara Municipal na sua reunião ordinária de 16 de junho de 2017, aprovou o Regulamento do «Prémio Martins da Costa».
+Humberto José Baptista Oliveira, Presidente da Câmara Municipal de Penacova, torna público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e pela alínea c) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Assembleia Municipal em sessão ordinária de 24 de junho de 2017, sob proposta da Câmara Municipal na sua reunião ordinária de 16 de junho de 2017, aprovou o Regulamento do «Prémio [nome]».
 
 5 de julho de 2017. - O Presidente da Câmara Municipal, Humberto Oliveira.
 
-Regulamento do «Prémio Martins da Costa»
+Regulamento do «Prémio [nome]»
 
 Nota Justificativa
 
-Martins da Costa nasceu em Coimbra, estudou Pintura na Escola de Belas-Artes do Porto, viajou por cidades como Florença, Porto, Londres e viveu parte da sua vida em Penacova, onde construiu a sua casa-atelier, na Costa do Sol, localizada no Centro Histórico de Penacova. Daí ter pintado Penacova de vários ângulos e de um modo muito próprio, tendo desta forma contribuído para mostrar este local, bem como a sua beleza para o exterior.
+[nome] nasceu em Coimbra, estudou Pintura na Escola de Belas-Artes do Porto, viajou por cidades como Florença, Porto, Londres e viveu parte da sua vida em Penacova, onde construiu a sua casa-atelier, na Costa do Sol, localizada no Centro Histórico de Penacova. Daí ter pintado Penacova de vários ângulos e de um modo muito próprio, tendo desta forma contribuído para mostrar este local, bem como a sua beleza para o exterior.
 
-Entre 1975 e 1991 Martins da Costa foi professor na Escola Secundária de Penacova e colaborou com várias instituições locais. O artista e pintor deixou uma obra extraordinária devido ao seu traço sensível e, ao mesmo tempo firme e exato.
+Entre 1975 e 1991 [nome] foi professor na Escola Secundária de Penacova e colaborou com várias instituições locais. O artista e pintor deixou uma obra extraordinária devido ao seu traço sensível e, ao mesmo tempo firme e exato.
 
-Por tudo o que foi exposto, decidiu o Município de Penacova instituir o Prémio Martins da Costa.
+Por tudo o que foi exposto, decidiu o Município de Penacova instituir o Prémio [nome].
 
 O presente regulamento é elaborado ao abrigo do uso da competência regulamentar conferida pelo artigo 241.º da Constituição da República Portuguesa, bem como pela alínea k) do n.º 1 do artigo 33.º conjugado com a alínea g) do n.º 1 do artigo 25.º e alínea e) do n.º 2 do artigo 23.º, todos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, tendo ainda em consideração que constituem atribuições do município a promoção e salvaguarda dos interesses próprios das respetivas populações, designadamente no domínio do património, cultura e ciência, conforme decorre do mesmo diploma, que estabelece o Regime Jurídico das Autarquias Locais.
 
 ###### Artigo 1.º — Objetivos
 
-O Prémio de Pintura Martins da Costa, instituído pelo Município de Penacova, tem como objetivo incentivar e premiar a criatividade na área da pintura e desenho e evocar a obra de João Martins da Costa, pintor que viveu grande parte da sua vida em Penacova.
+O Prémio de Pintura [nome], instituído pelo Município de Penacova, tem como objetivo incentivar e premiar a criatividade na área da pintura e desenho e evocar a obra de [nome], pintor que viveu grande parte da sua vida em Penacova.
 
 ###### Artigo 2.º — Tema do concurso
 
-O «Prémio Martins da Costa» tem como tema obrigatório o «Vale do Mondego e Penacova».
+O «Prémio [nome]» tem como tema obrigatório o «Vale do Mondego e Penacova».
 
 ###### Artigo 3.º — Destinatários
 
@@ -144,7 +146,7 @@ f) Os trabalhos a concurso devem ser devidamente identificados no verso da obra 
 
 2 - A entrega das obras poderá ser feita pessoalmente, através de um representante, por correio ou empresa de transporte. Neste último caso, as despesas de envio e o estado de conservação da obra, no ato da entrega, são da responsabilidade do concorrente.
 
-3 - As obras deverão ser entregues totalmente protegidas, em embalagem adequada que deverá mencionar a indicação «Prémio de Pintura Martins da Costa».
+3 - As obras deverão ser entregues totalmente protegidas, em embalagem adequada que deverá mencionar a indicação «Prémio de Pintura [nome]».
 
 4 - No momento da receção das obras será passado um recibo que servirá para a devolução dos trabalhos não premiados.
 
@@ -160,17 +162,17 @@ A devolução dos trabalhos não premiados ocorrerá até 60 dias após a public
 
 1 - Os prémios a atribuir serão:
 
-a) Ao 1.º lugar: montante no valor de 750,00 (setecentos e cinquenta euros) e um exemplar do livro «Contos Vividos - Martins da Costa»
+a) Ao 1.º lugar: montante no valor de 750,00 (setecentos e cinquenta euros) e um exemplar do livro «Contos Vividos - [nome]»
 
-b) Ao 2.º lugar: montante no valor de 400,00 (quatrocentos euros) e um exemplar do livro «Contos Vividos - Martins da Costa»;
+b) Ao 2.º lugar: montante no valor de 400,00 (quatrocentos euros) e um exemplar do livro «Contos Vividos - [nome]»;
 
-c) Ao 3.º lugar: Valor de 200,00 (duzentos euros) e um exemplar do livro «Contos Vividos - Martins da Costa".
+c) Ao 3.º lugar: Valor de 200,00 (duzentos euros) e um exemplar do livro «Contos Vividos - [nome]".
 
 Artigo 9.º
 
 Júri
 
-1 - O júri será constituído por um elemento a designar pela família do pintor Martins da Costa, um representante do Município de Penacova e uma personalidade de reconhecida idoneidade a designar pelo Município e pela família do pintor.
+1 - O júri será constituído por um elemento a designar pela família do pintor [nome], um representante do Município de Penacova e uma personalidade de reconhecida idoneidade a designar pelo Município e pela família do pintor.
 
 2 - O júri examinará todas as candidaturas apresentadas, excluindo liminarmente as que não respeitem as condições do presente Regulamento.
 
@@ -208,13 +210,13 @@ Artigo 14.º
 
 Não cumprimento do regulamento
 
-A participação no Prémio de Pintura Martins da Costa implica a total aceitação do presente Regulamento, não sendo admitidas a concurso obras que não cumpram a totalidade das suas cláusulas.
+A participação no Prémio de Pintura [nome] implica a total aceitação do presente Regulamento, não sendo admitidas a concurso obras que não cumpram a totalidade das suas cláusulas.
 
 Artigo 15.º
 
 Alterações
 
-À Assembleia Municipal, em benefício dos fins do Prémio de Pintura Martins da Costa, reserva-se o direito de, em qualquer altura, alterar a disposição do presente Regulamento.
+À Assembleia Municipal, em benefício dos fins do Prémio de Pintura [nome], reserva-se o direito de, em qualquer altura, alterar a disposição do presente Regulamento.
 
 Artigo 16.º
 

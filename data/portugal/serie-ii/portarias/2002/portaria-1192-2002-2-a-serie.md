@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 1192/2002 (2.ª série)
 
-Portaria n.º 1192/2002 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 21.º, n.º 1, 25.º, alínea a), 62.º, n.º 1, e 67.º, n.º 3, do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-mar-e-guerra Silvério Tavares Martins.
+Portaria n.º 1192/2002 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 21.º, n.º 1, 25.º, alínea a), 62.º, n.º 1, e 67.º, n.º 3, do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-mar-e-guerra [nome].
 
 12 de Julho de 2002. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general.

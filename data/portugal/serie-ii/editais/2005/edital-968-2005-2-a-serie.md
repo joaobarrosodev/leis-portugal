@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,24 +162,24 @@ h) Facultativamente, quaisquer outros elementos que o candidato julgue permitire
 
 7 - A constituição do júri é a seguinte:
 
-Presidente - Vítor Daniel Ferreira Franco, professor auxiliar.
+Presidente - [nome], professor auxiliar.
 
 Vogais efectivos:
 
-Nuno Manuel Gameiro Rebelo dos Santos, professor auxiliar.
+[nome], professor auxiliar.
 
-Maria Madalena Vaz Pereira Melo, professora auxiliar.
+[nome], professora auxiliar.
 
 Vogais suplentes:
 
-Adelinda Maria Araújo Candeias, professora auxiliar.
+[nome], professora auxiliar.
 
-Maria Luísa Fonseca Grácio, professora auxiliar.
+[nome], professora auxiliar.
 
 8 - A lista dos candidatos admitidos e a lista de classificação final serão afixadas nos seguintes locais:
 
 Colégio Espírito Santo - expositor da Reitoria;
 
-Serviços Administrativos - expositor do Gabinete de Gestão de Recursos Humanos Colégio Pedro da Fonseca - expositor do Departamento de Psicologia.
+Serviços Administrativos - expositor do Gabinete de Gestão de Recursos Humanos Colégio [nome] - expositor do Departamento de Psicologia.
 
 23 de Novembro de 2005. - O Reitor, Manuel Ferreira Patrício.

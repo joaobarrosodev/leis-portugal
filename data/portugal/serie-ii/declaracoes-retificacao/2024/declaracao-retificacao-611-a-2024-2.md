@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 8414/2024, de 26 de julho
 
 Onde se lê:
 
-"Pedro Miguel Macedo Leão Ferreira da Silva, como Cônsul para os Assuntos Económicos e Comerciais junto do Consulado-Geral de Portugal em São Francisco."
+"[nome], como Cônsul para os Assuntos Económicos e Comerciais junto do Consulado-Geral de Portugal em São Francisco."
 
 deve ler-se:
 
-"Pedro Miguel Macedo Leão Ferreira da Silva, como vice-cônsul para os Assuntos Económicos e Comerciais junto do Consulado-Geral de Portugal em São Francisco."
+"[nome], como vice-cônsul para os Assuntos Económicos e Comerciais junto do Consulado-Geral de Portugal em São Francisco."
 
 9 de agosto de 2024. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo Artur dos Santos de Castro de Campos Rangel. - 31 de julho de 2024. - O Ministro da Economia, Pedro Trigo de Morais de Albuquerque Reis.
 

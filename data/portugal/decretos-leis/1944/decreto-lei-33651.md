@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33651-1944-548812
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33651-1944-548812
+  content_url: https://files.diariodarepublica.pt/1s/1944/05/10600/04490449.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:26:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: df8b8d611c081154f5ce70f7343a90a0c143f6d2f2659715a71198e5760d62c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:26:51Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33651
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/05/10600/04490449.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/05/10600/04490449.pdf)
+
+Considerando a necessidade de regular a situação dos condutores de automóveis dos serviços centrais que, antes de atingirem o limite de idade legal, perdem as faculdades indispensáveis ao desempenho da sua profissão, e emquanto não fôr revisto, na sua generalidade, o problema das cartas de condutores;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os condutores de automóveis da Presidência da República, da Presidência do Conselho e dos serviços centrais dos Ministérios que tendo atingido a idade de 60 anos ou que antes de a atingirem deixarem de possuir as faculdades necessárias ao bom desempenho da sua profissão serão colocados em lugares de correio, de contínuo ou de porteiro dos quadros do pessoal menor dos Ministérios, sem dependência de quaisquer formalidades, com excepção do visto do Tribunal de Contas. :
+
+§ único. Sempre que da aplicação do presente artigo resulte baixa de vencimento para o interessado, terá êste direito ao abono, a título de compensação, da diferença entre o vencimento da classe para que foi transferido e o que auferia anteriormente.
+
+Art. 2.º A verificação da perda de faculdades -a que “se refere o artigo anterior será feita através de exame organizado pela Direcção Geral dos Serviços de Viação.
+
+Art. 3.º À partir da publicação do presente decreto-lei, e sem prejuízo do disposto no artigo 1.º, só poderão ser contratados para os lugares'de condutor de automóveis e de correio indivíduos de idade não inferior a 21 anos nem superior a 80; aos correios será também exigida à carta de condutor de automóvel.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 19 de Maio de 1944, — AnTÓNIO ÓscaR DE FRAGOSO CARMONA — 4António de Oliveira Salazar — Mário Pais de Sousa — - Adriano Pais da Silva Vaz Serra— João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

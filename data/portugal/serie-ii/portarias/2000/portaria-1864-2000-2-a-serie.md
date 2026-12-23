@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 1864/2000 (2.ª série)
 
-Portaria n.º 1864/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior do Exército, nos termos do artigo 275.º do Código de Justiça Militar, nomear o tenente-general Tito Luiz de Almeida Bouças para o cargo de vogal militar do Supremo Tribunal Militar.
+Portaria n.º 1864/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior do Exército, nos termos do artigo 275.º do Código de Justiça Militar, nomear o tenente-general [nome] para o cargo de vogal militar do Supremo Tribunal Militar.
 
 A presente portaria produz efeitos a partir de 17 de Novembro de 2000. (Não carece do visto do Tribunal de Contas.)
 

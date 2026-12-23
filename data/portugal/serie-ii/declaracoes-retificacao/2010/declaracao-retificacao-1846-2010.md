@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1846/2010
 
-Para os devidos efeitos, declara-se que o despacho n.º 13 831/2010, publicado no Diário da República, 2.ª série, n.º 169, de 31 de Agosto de 2010, saiu com a seguinte inexactidão, que agora de rectifica, pelo que onde se lê «Mestre em Direito Ana Laurinda Sigare Coimbra» deve ler-se «Mestra Ana Laurinda Sirage Coimbra».
+Para os devidos efeitos, declara-se que o despacho n.º 13 831/2010, publicado no Diário da República, 2.ª série, n.º 169, de 31 de Agosto de 2010, saiu com a seguinte inexactidão, que agora de rectifica, pelo que onde se lê «Mestre em Direito [nome]» deve ler-se «[nome]».
 
 31 de Agosto de 2010. - A Governadora Civil, Isabel Santos.
 

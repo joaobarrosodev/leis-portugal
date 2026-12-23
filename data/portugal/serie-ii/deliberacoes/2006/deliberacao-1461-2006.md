@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1461/2006
 
-Por deliberação do conselho de administração de 10 de Agosto de 2006, foi João Miguel Martins Lameiro nomeado enfermeiro especialista em enfermagem de saúde mental e psiquiátrica, da carreira de enfermagem, do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerado do lugar que ocupava anteriormente. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+Por deliberação do conselho de administração de 10 de Agosto de 2006, foi [nome] nomeado enfermeiro especialista em enfermagem de saúde mental e psiquiátrica, da carreira de enfermagem, do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerado do lugar que ocupava anteriormente. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 28 de Setembro de 2006. - A Chefe de Secção, Maria Margarida Nogueira Marques.

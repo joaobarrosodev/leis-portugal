@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de Oficiais PA
 
 TENENTE, o:
 
-TENG PA 133148 F Rodolfo Francisco dos Santos AFA
+TENG PA [número] F [nome]
 
-TENG PA 132421 H Eduardo Filipe Areia da Silva Brás BA 6
+TENG PA [número] H [nome] 6
 
-TENG PA 133548 A Carla Sofia dos Santos Melo AFA
+TENG PA [número] A [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2010.
 
 Mantêm a posição remuneratória em que se encontram.
 
-31 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, O TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+31 de Dezembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, O TGEN CPESFA, [nome], TGEN/PILAV.
 
 204402839

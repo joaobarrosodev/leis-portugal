@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,12 +126,12 @@ A AACS, tendo em consideração as empresas envolvidas no processo de criação 
 
 10 - No que concerne à qualificação dos responsáveis e aos meios humanos a utilizar, o primeiro destaque vai para a chamada "polivalência de recursos humanos" que envolve uma concepção sobre o papel do jornalista num contexto multimédia e prevê a junção, no mesmo profissional, de um conjunto de tarefas tradicionalmente repartidas: gravação do acontecimento, montagem, legendagem e texto da notícia e sua leitura.
 
-11 - O canal dispõe de um director de antena que deverá proceder à elaboração de um "livro de estilo" que assegurará "o pluralismo, o rigor, a objectividade e a independência do canal" - valores que a AACS é chamada a salvaguardar - e apresenta uma estrutura de funcionamento que se afigura adequada às características do projecto. A direcção de antena é assegurada pelo jornalista Carlos Magno, cuja experiência profissional é conhecida.
+11 - O canal dispõe de um director de antena que deverá proceder à elaboração de um "livro de estilo" que assegurará "o pluralismo, o rigor, a objectividade e a independência do canal" - valores que a AACS é chamada a salvaguardar - e apresenta uma estrutura de funcionamento que se afigura adequada às características do projecto. A direcção de antena é assegurada pelo jornalista [nome], cuja experiência profissional é conhecida.
 
 12 - No "estatuto editorial" há destaque para a intenção de produzir uma informação cosmopolita e integradora do espaço universal, balanceada com as raízes locais do projecto e com a consciência de que o público alvo se localiza na região do Grande Porto, bem como para as afirmações de independência editorial e de respeito pelo normativo deontológico em vigor.
 
 13 - Conclusão - apreciado um pedido de autorização apresentado pela Porto TV - Informação e Multimédia, S. A., em 24 de Setembro de 2001, para acesso ao exercício da actividade de televisão por cabo e via satélite, de um canal designado por "ntv", a Alta Autoridade para a Comunicação Social delibera conceder a autorização solicitada e classificar o canal "ntv" como canal temático de âmbito nacional e de acesso não condicionado.
 
-Esta deliberação foi aprovada por unanimidade, com votos de José Garibaldi (relator), Armando Figueira Torres Paulo (presidente), Artur Portela, Sebastião Lima Rego, Amândio de Oliveira, Fátima Resende e Carlos Veiga Pereira.
+Esta deliberação foi aprovada por unanimidade, com votos de [nome] (relator), [nome] (presidente), [nome], [nome], [nome], [nome].
 
 3 de Outubro de 2001. - O Presidente, Armando Figueira Torres Paulo.

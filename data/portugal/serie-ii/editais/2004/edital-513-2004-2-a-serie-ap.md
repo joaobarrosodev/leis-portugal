@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 513/2004 (2.ª série) - AP. - Guilhermino Manuel Figueiredo dos Rei
 
 Faz público que a Assembleia Municipal de Santa Marta de Penaguião, em sessão realizada no dia 18 de Junho do corrente ano, deliberou declarar a utilidade pública e atribuiu o carácter de urgência à expropriação da parcela de terreno a seguir identificada e assinalada na planta anexa, nos termos dos artigos 12.º, 13.º, 14.º e 15.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, por ser indispensável à obra de construção do arruamento de ligação da EN 2 aos Encambalados.
 
-Parcela 2 - parcela de terreno com a área de 1455 m2, a desanexar do prédio rústico, inscrito na matriz cadastral da freguesia de São Miguel de Lobrigos sob o artigo 112-B, e descrito na Conservatória do Registo Predial de Santa Marta de Penaguião sob o n.º 827/08042003, pertencente a Manuel José Veloso e do qual a Maria Angelina Rosa Castro Lacerda Borges.
+Parcela 2 - parcela de terreno com a área de 1455 m2, a desanexar do prédio rústico, inscrito na matriz cadastral da freguesia de São Miguel de Lobrigos sob o artigo [número]B, e descrito na Conservatória do Registo Predial de Santa Marta de Penaguião sob o n.º [número], pertencente a [nome] e do qual a [nome].
 
 Para constar se publica este e outros de igual teor, que vão ser fixados nos lugares públicos do costume e na 2.ª série do Diário da República.
 

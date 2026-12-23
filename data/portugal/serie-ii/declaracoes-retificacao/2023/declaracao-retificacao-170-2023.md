@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º
 
 Na alínea c) do n.º 1, onde se lê:
 
-«c) Mestre Renata Palma Afonso, especialista em Farmácia Hospitalar, Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., docente no Instituto Universitário Egas Moniz.»
+«c) Mestre [nome], especialista em Farmácia Hospitalar, Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., docente no Instituto Universitário Egas Moniz.»
 
 deve ler-se:
 
-«c) Mestre Renata Palma Afonso, farmacêutica hospitalar especialista, mestre em Farmácia Hospitalar, Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.»
+«c) Mestre [nome], farmacêutica hospitalar especialista, mestre em Farmácia Hospitalar, Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.»
 
 20 de fevereiro de 2023. - A Ministra da Ciência, Tecnologia e Ensino Superior, Elvira Maria Correia Fortunato. - 8 de fevereiro de 2023. - O Ministro da Saúde, Manuel Francisco Pizarro de Sampaio e Castro.
 

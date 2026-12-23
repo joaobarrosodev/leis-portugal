@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ validation:
 
 Nos termos do disposto no n.º 1 do artigo 20.º do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, e na sequência de proposta formulada pelo conselho científico do Instituto Nacional de Administração, I. P., por deliberação do Conselho Directivo de 21 de Setembro de 2009, foi nomeado o seguinte júri para o concurso externo para o recrutamento de um lugar de Investigador Principal, na área científica de Ciência Política e Administração Pública, da carreira de investigação científica do mapa de pessoal do Instituto Nacional de Administração, I. P., alterado por despacho de S. E. o Secretário de Estado da Administração Pública, de 24 de Abril de 2009:
 
-Presidente - Professor Doutor António Correia de Campos, Professor Catedrático da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa.
+Presidente - Professor Doutor [nome], Professor Catedrático da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa.
 
 Vogais:
 
-Professor Doutor João Abreu de Faria Bilhim, Professor Catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Professor Doutor [nome], Professor Catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
-Professor Doutor José Manuel Moreira, Professor Catedrático da Universidade de Aveiro.
+Professor Doutor [nome], Professor Catedrático da Universidade de Aveiro.
 
-Professor Doutor Manuel Villaverde Cabral, Investigador Coordenador do Instituto de Ciências Sociais da Universidade de Lisboa
+Professor Doutor [nome], Investigador Coordenador do Instituto de Ciências Sociais da Universidade de Lisboa
 
-Professor Doutor António Costa Pinto, Investigador Coordenador do Instituto de Ciências Sociais da Universidade de Lisboa
+Professor Doutor [nome], Investigador Coordenador do Instituto de Ciências Sociais da Universidade de Lisboa
 
 21 de Setembro de 2009. - O Presidente do Conselho Directivo, em regime de substituição, Rui Afonso Lucas.
 

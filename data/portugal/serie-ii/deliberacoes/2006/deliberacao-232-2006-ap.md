@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 232/2006 - AP. - Por deliberação do conselho de administração deste Hospital de 13 de Janeiro de 2006:
 
-Manuel José Teixeira Rodrigues - nomeado para o quadro deste Hospital, precedendo concurso, para o lugar de assistente de medicina interna, dedicação exclusiva, sendo rescindido o contrato administrativo de provimento a partir da posse.
+[nome] - nomeado para o quadro deste Hospital, precedendo concurso, para o lugar de assistente de medicina interna, dedicação exclusiva, sendo rescindido o contrato administrativo de provimento a partir da posse.
 
 13 de Janeiro de 2006. - O Administrador Executivo, Carlos Oliveira.

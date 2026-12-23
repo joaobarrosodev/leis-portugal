@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,15 +260,15 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 16 - O júri do concurso terá a seguinte composição:
 
-Presidente - Professor-adjunto Henrique Manuel Soares Cruz.
+Presidente - Professor-adjunto [nome].
 
-1.º vogal efectivo - Professor-adjunto Nuno Paulo de Noronha Wagner Geraldes Barba.
+1.º vogal efectivo - Professor-adjunto [nome].
 
-2.º vogal efectivo - Técnico superior principal Isabel Maria Correia Duarte Pereira.
+2.º vogal efectivo - Técnico superior principal [nome].
 
-1.º vogal suplente - Secretário da ESAS António Oliveira Louro Almeirão.
+1.º vogal suplente - Secretário da ESAS [nome].
 
-2.º vogal suplente - Professor-adjunto José António Batista Grego.
+2.º vogal suplente - Professor-adjunto [nome].
 
 Em caso de falta ou impedimento do presidente do júri, este será substituído pelo 1.º vogal efectivo.
 

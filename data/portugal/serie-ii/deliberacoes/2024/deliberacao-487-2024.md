@@ -4,7 +4,7 @@ id: pt:dre:860479816:por
 title: Deliberação n.º 487/2024
 short_title: null
 summary: Designação, em regime de substituição, para o cargo de coordenadora do Departamento de Programas de Apoio do Sul
-  a licenciada Wilma Maria Versteeg.
+  a licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,58 +93,16 @@ Nos termos dos Estatutos do IHRU, I. P., aprovados pela [Portaria n.º 114-A/202
 
 Ao abrigo do disposto no n.º 3 do artigo 1.º dos supracitados Estatutos, o Departamento de Programas de Apoio do Sul, unidade orgânica de 2.º nível, integra a Direção Programas de Apoio à Habitação, unidade orgânica de 1.º nível, estando a sua constituição, designação e competências definidas nos termos do disposto no n.º 4.1.1 da deliberação do Conselho Diretivo n.º 926/2021, publicada no Diário da República, 2.ª série, n.º 172, de 3 de setembro de 2021.
 
-Considerando que a licenciada Wilma Maria Versteeg possui mais de quatro anos de experiência profissional na carreira de técnico superior para cujo provimento é exigível uma licenciatura e reconhecida competência e aptidão para o exercício de funções de coordenação;
+Considerando que a licenciada [nome] possui mais de quatro anos de experiência profissional na carreira de técnico superior para cujo provimento é exigível uma licenciatura e reconhecida competência e aptidão para o exercício de funções de coordenação;
 
 Considerando ainda que possui a Licenciatura em Gestão e Administração Pública, correspondendo assim ao perfil pretendido e evidenciado na nota curricular, em anexo à presente deliberação, da qual faz parte integrante;
 
-O Conselho Diretivo, pela deliberação n.º 7/CD/2024, aprovada em reunião realizada no dia 25 de fevereiro de 2024, delibera designar, em regime de substituição, para o cargo de direção intermédia de 2.º Grau - Coordenadora do Departamento de Programas de Apoio do Sul, a licenciada Wilma Maria Versteeg, com efeitos a 1 de janeiro de 2024.
+O Conselho Diretivo, pela deliberação n.º 7/CD/2024, aprovada em reunião realizada no dia 25 de fevereiro de 2024, delibera designar, em regime de substituição, para o cargo de direção intermédia de 2.º Grau - Coordenadora do Departamento de Programas de Apoio do Sul, a licenciada [nome], com efeitos a 1 de janeiro de 2024.
 
 20 de março de 2024. - O Presidente do Conselho Diretivo, António Manuel Martins Viana Gil Leitão.
 
 ## ANEXO — Nota curricular
 
-Nome: Wilma Maria Versteeg.
-
-Data de Nascimento: 25 de outubro de 1967.
-
-Estado Civil: Divorciada.
-
-Habilitações Literárias:
-
-2023 - Pós-Graduação em Instrumentos de Políticas de Habitação, UL - FAUL.
-
-2019/2021 - Parte letiva do Mestrado em Estudos Urbanos, na fase de elaboração de tese ISCTE - IUL.
-
-2019/2020 - Pós-Graduação em Estudos Urbanos, ISCTE-IUL.
-
-2014 - Frequência do Curso de Especialização em Gestão do Património Imobiliário promovido pelo INA/DGTF.
-
-1987/1991- Licenciatura em Gestão e Administração Pública, ISCSP.
-
-Atividade Profissional:
-
-2020 | 2023 - IHRU, I. P., técnica superior com funções no Departamento de Programas de Apoio à Habitação.
-
-2015 |2020 - IHRU, I. P., técnica superior, com funções na Direção de Gestão do Património com funções na área de Gestão de Condomínios.
-
-2014 | 2015 - IHRU, I. P., técnica superior, com funções na Direção de Gestão do Património - Direção de Reabilitação Urbana Sul.
-
-2007 | 2014 - INH, I. P., Assessor de Direção (Setor A do DCTS - Acordos de Colaboração Prohabita e candidaturas).
-
-1998 | 2007 - INH, I. P., técnica superior, com funções no Departamento de Controle de Crédito Sul.
-
-1996 | 1998 - INH, I. P., técnica superior, com funções na área dos Recursos Humanos;
-
-1993 | 1996 - INH, I. P., Chefe de Departamento de Recursos Humanos, em regime de interinidade
-
-1992 | 1993 - INH, I. P., Chefe de Setor de Recursos Humanos, em regime de interinidade.
-
-1991 | 1992 - INH, I. P., Técnica superior, com funções na Direção Financeira (Departamento de Processamento e Controle de Crédito).
-
-1988 | 1989 - INH, I. P., administrativa, com funções na Direção Financeira (Departamento de Processamento e Controle de Crédito).
-
-1988 | 1991 - INH, I. P., administrativa, com funções na área de Relações Públicas (Gabinete de Relações Públicas e Documentação) Publicações.
-
-Fevereiro/2021 - Versteeg, W.M. - “O Tribunal de Contas e a contratação eletrónica “ in António Ribeiro Gameiro (Org.) - “ O Controlo Financeiro Externo do Estado”, Almedina, Lisboa, 2021.
+[…]
 
 317533271

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2157/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 26 de Outubro de 2000:
 
-Ana Cristina Santos Pereira - nomeada, precedendo concurso público, técnica de 2.ª classe de ortóptica, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 6 de Novembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso público, técnica de 2.ª classe de ortóptica, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 6 de Novembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Novembro de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

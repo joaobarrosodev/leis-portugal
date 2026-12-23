@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,107 +93,107 @@ Portaria n.º 1810/2002 (2.ª série). - Por portaria de 19 de Novembro de 2002 
 
 Infantaria:
 
-TEN INF 32666192, Pedro Miguel Macedo Pinto Garcia Lopes.
+TEN INF [número], [nome].
 
-TEN INF 27220891, Vasco Paulo Osório Seabra Paiva.
+TEN INF [número], [nome].
 
-TEN INF 14776793, Vítor Sérgio Antunes Gomes.
+TEN INF [número], [nome].
 
-TEN INF 22074792, Musa Gonçalves Paulino.
+TEN INF [número], [nome].
 
-TEN INF 09654288, Luís Miguel de Sousa Leal.
+TEN INF [número], [nome].
 
-TEN INF 16430388, Manuel Alves dos Santos.
+TEN INF [número], [nome].
 
-TEN INF 18789590, Arménio Figueiredo dos Santos.
+TEN INF [número], [nome].
 
-TEN INF 13983893, Anselmo Melo Dias.
+TEN INF [número], [nome].
 
-TEN INF 09105892, Paulo Jorge Pires Fernandes Garcia Monteiro.
+TEN INF [número], [nome].
 
-TEN INF 33592593, Alexandre Paulo Marques de Sousa Figueiredo.
+TEN INF [número], [nome].
 
 Artilharia:
 
-TEN ART 10569790, Armando Manuel Leal Simões.
+TEN ART [número], [nome].
 
-TEN ART 30646292, João Ricardo de Sousa Barbosa Dias Costa.
+TEN ART [número], [nome].
 
-TEN ART 33196092, Sérgio Marques Higino de Avelar.
+TEN ART [número], [nome].
 
-TEN ART 22371192, Pedro Luís Raposo Ferreira da Silva.
+TEN ART [número], [nome].
 
-TEN ART 38471191, Nuno Filipe Caldes Pimpão.
+TEN ART [número], [nome].
 
-TEN ART 30737491, Paulo Fernando da Silva Calado Rodrigues.
+TEN ART [número], [nome].
 
-TEN ART 27812592, José Carlos Pires Batista.
+TEN ART [número], [nome].
 
-TEN ART 21433092, Nuno Miguel Marques Baptista.
+TEN ART [número], [nome].
 
 Cavalaria:
 
-TEN CAV 24437892, José Pedro Rebola Mataloto.
+TEN CAV [número], [nome].
 
-TEN CAV 30156491, Paulo Jorge Silva Gonçalves Serrano.
+TEN CAV [número], [nome].
 
-TEN CAV 23014392, Luís António Andrade Seabra Peralta Pimenta.
+TEN CAV [número], [nome].
 
-TEN CAV 01355088, Fernando Augusto Barros de Castro e Sousa.
+TEN CAV [número], [nome].
 
-TEN CAV 02306090, Fernando Luís Ferreira da Silva.
+TEN CAV [número], [nome].
 
-TEN CAV 23021092, Carlos Jorge Veríssimo Bastos Ferreira Marques.
+TEN CAV [número], [nome].
 
 Engenharia:
 
-TEN ENG 25639692, José Miguel Almeida Ramalho.
+TEN ENG [número], [nome].
 
-TEN ENG 22788192, Adalberto José Guerreiro da Silva Centenico.
+TEN ENG [número], [nome].
 
-TEN ENG 17118191, Sidónio Carneiro Dias.
+TEN ENG [número], [nome].
 
 Transmissões:
 
-TEN TM 26475393, Gustavo Alexandre Rodrigues Ferreira Gapo.
+TEN TM [número], [nome].
 
-TEN TM 36287892, Paulo Sérgio Madaleno Soares.
+TEN TM [número], [nome].
 
-TEN TM 29948991, Fernando António Antunes da Silva.
+TEN TM [número], [nome].
 
 Administração militar:
 
-TEN ADMIL 19914490, Paulo José Rodrigues Duarte.
+TEN ADMIL [número], [nome].
 
-TEN ADMIL 22306891, Ana Maria da Silva de Jesus.
+TEN ADMIL [número], [nome].
 
 Medicina:
 
-TEN MED 33857292, Célia Catarina da Silva Cerqueira Bessa.
+TEN MED [número], [nome].
 
-TEN MED 38846091, Pedro Pinto Coelho Moreira Nascimento.
+TEN MED [número], [nome].
 
-TEN MED 18297990, Sérgio Manuel Vieira Santos Seara Alves.
+TEN MED [número], [nome].
 
 Farmácia:
 
-TEN FARM 07898591, Vânia do Carmo Marques Tira-Picos.
+TEN FARM [número], [nome].
 
-TEN FARM 35200391, Luís Manuel Santo Ribeiro Mendonça.
+TEN FARM [número], [nome].
 
-TEN FARM 16788691, Paulo Sérgio da Conceição Cardoso Silva.
+TEN FARM [número], [nome].
 
-TEN FARM 00050392, Vítor Filipe Sá da Silva.
+TEN FARM [número], [nome].
 
-TEN FARM 13958789, Carlos José Saraiva Simões.
+TEN FARM [número], [nome].
 
 Veterinária:
 
-TEN VET 12272492, Daniel Lourenço Simões.
+TEN VET [número], [nome].
 
-TEN VET 03495292, Ana Teresa Ferreira Santos Martins Silva.
+TEN VET [número], [nome].
 
-TEN VET 08146889, Pedro José Godinho Brites.
+TEN VET [número], [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2002, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 Agosto. Ficam inscritos na lista de antiguidades do seu quadro especial, nos termos do n.º 1 do artigo 178.º do EMFAR.
 

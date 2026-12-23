@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -218,7 +220,7 @@ No âmbito de uma utilização cautelosa e racional dos recursos naturais, o uso
 
 3 - A metodologia de cálculo do perigo de incêndio rural e respetivas classes são estabelecidas em manual de processos elaborado conjuntamente pelo IPMA, I. P., ICNF, I. P., AGIF, I. P., e ANEPC.
 
-4 - O perigo de incêndio rural pode ser consultado diariamente no Gabinete Técnico Florestal de Almeida (GTF) e Serviço Municipal de Proteção Civil (SMPC), e na página eletrónica do Município de Almeida e ainda do IPMA.
+4 - O perigo de incêndio rural pode ser consultado diariamente no Gabinete Técnico [nome] (GTF) e Serviço Municipal de Proteção Civil (SMPC), e na página eletrónica do Município de Almeida e ainda do IPMA.
 
 5 - Em caso de perigo de incêndio rural «muito elevado» e «máximo», o GPC de Almeida tem a responsabilidade de informar as Associações de freguesias e ainda freguesias que delas não fazem parte, dentro do concelho de Almeida.
 

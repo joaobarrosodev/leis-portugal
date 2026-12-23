@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2662391:por
 title: Deliberação n.º 410/2009
 short_title: null
-summary: Deliberação de delegação de competências no vice-reitor Prof. Doutor António Manuel de Oliveira Gomes Martins os
-  poderes para autorizar despesa com aquisição de bens e serviços ou realização de empreitadas de obras públicas, que não
-  tenham sido ou venham a ser delegadas nos presidentes dos conselhos directivos e nos directores das unidades orgânicas
+summary: Deliberação de delegação de competências no vice-reitor Prof. [nome] os poderes para autorizar despesa com aquisição
+  de bens e serviços ou realização de empreitadas de obras públicas, que não tenham sido ou venham a ser delegadas nos presidentes
+  dos conselhos directivos e nos directores das unidades orgânicas
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reuni
 
 Tendo em consideração a necessidade de permanência e continuidade na gestão dos assuntos da Universidade e que, por via disso, se mostra aconselhável operacionalizar e agilizar a tomada de decisão de modo a que não se verifiquem falhas ou hiatos de acção, o Conselho de Gestão delibera, nos termos do artigo 8.º do seu Regimento:
 
-1 - Cometer ao seu membro, Vice-Reitor Prof. António Manuel de Oliveira Gomes Martins os poderes para autorizar a realização de despesas com aquisição de bens e serviços ou realização de empreitadas de obras públicas, que não tenham sido ou venham a ser delegadas nos Presidentes dos Conselhos Directivos das Faculdades, nos Directores das Unidades Orgânicas de Ensino e Investigação e das Unidades Orgânicas de Investigação, e nos dirigentes das unidades e serviços de apoio, até aos limites da competência do Conselho de Gestão, bem como autorizar o seu pagamento, sendo estas autorizações submetidas a posterior ratificação do Conselho de Gestão.
+1 - Cometer ao seu membro, Vice-Reitor Prof. [nome] os poderes para autorizar a realização de despesas com aquisição de bens e serviços ou realização de empreitadas de obras públicas, que não tenham sido ou venham a ser delegadas nos Presidentes dos Conselhos Directivos das Faculdades, nos Directores das Unidades Orgânicas de Ensino e Investigação e das Unidades Orgânicas de Investigação, e nos dirigentes das unidades e serviços de apoio, até aos limites da competência do Conselho de Gestão, bem como autorizar o seu pagamento, sendo estas autorizações submetidas a posterior ratificação do Conselho de Gestão.
 
 2 - Cometer a qualquer dos membros os poderes para a prática dos actos de gestão corrente necessários ao normal funcionamento da actividade administrativo-financeira da Universidade.
 

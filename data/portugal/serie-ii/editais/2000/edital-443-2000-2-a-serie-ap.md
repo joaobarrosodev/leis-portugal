@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,9 +162,9 @@ Ao abrigo do disposto nos artigos 112.º, n.º 8, e 241.º da Constituição da 
 
 As instalações desportivas de gestão municipal objecto do presente Regulamento são as seguintes:
 
-a) Polidesportivos municipais da Bela Fria, da Atalaia, do Mato Santo Espírito e do Parque Desportivo do Ginásio Clube de Tavira;
+a) Polidesportivos municipais da [nome], da Atalaia, do Mato Santo Espírito e do Parque Desportivo do Ginásio Clube de Tavira;
 
-b) Pavilhão Desportivo Municipal Dr. Eduardo Mansinho;
+b) Pavilhão Desportivo Municipal Dr. [nome];
 
 c) Piscinas municipais;
 
@@ -170,7 +172,7 @@ d) Parque desportivo do Ginásio Clube de Tavira;
 
 e) Campos de ténis;
 
-f) Campo de futebol do Parque Desportivo do Ginásio Clube de Tavira e campo de futebol anexo ao Pavilhão Desportivo Dr. Eduardo Mansinho;
+f) Campo de futebol do Parque Desportivo do Ginásio Clube de Tavira e campo de futebol anexo ao Pavilhão Desportivo Dr. [nome];
 
 g) Circuito de manutenção;
 
@@ -412,7 +414,7 @@ As taxas serão actualizadas anualmente nos termos definidos no respectivo Regul
 
 Os polidesportivos objecto do presente Regulamento são os seguintes:
 
-a) Polidesportivo da Bela Fria;
+a) Polidesportivo da [nome];
 
 b) Polidesportivo do Mato Santo Espírito;
 
@@ -498,11 +500,11 @@ Aquando da realização de quaisquer provas ou espectáculos, o policiamento do 
 
 Em dias de competição, de realização de provas ou outros espectáculos, a entidade requisitante fica responsável pela entrada dos utentes, verificação dos bilhetes quando emitidos, comportamento do público e cumprimento das normas regulamentares de utilização do polidesportivo em causa.
 
-### CAPÍTULO III — Pavilhão Desportivo Municipal Dr. Eduardo Mansinho
+### CAPÍTULO III — Pavilhão Desportivo Municipal Dr. [nome]
 
 ###### Artigo 31.º — Disposições gerais
 
-1 - O Pavilhão Desportivo Municipal Dr. Eduardo Mansinho é propriedade do Município de Tavira, a quem incumbe estabelecer as regras da sua gestão, utilização e cedência.
+1 - O Pavilhão Desportivo Municipal Dr. [nome] é propriedade do Município de Tavira, a quem incumbe estabelecer as regras da sua gestão, utilização e cedência.
 
 2 - O Pavilhão Desportivo Municipal tem como finalidade principal a prestação de serviços desportivos à população do concelho, em geral, e aos clubes e associações desportivas concelhias, em particular.
 
@@ -514,7 +516,7 @@ Em dias de competição, de realização de provas ou outros espectáculos, a en
 
 ###### Artigo 32.º — Componentes do pavilhão
 
-1 - O pavilhão desportivo Municipal Dr. Eduardo Mansinho é composto pelos seguintes espaços:
+1 - O pavilhão desportivo Municipal Dr. [nome] é composto pelos seguintes espaços:
 
 a) Nave 1;
 
@@ -960,7 +962,7 @@ Nas competições desportivas oficiais ou em qualquer actividade aberta ao públ
 
 1 - Todas as pessoas que desejem praticar a modalidade devem submeter-se às presentes regras.
 
-2 - Este capítulo diz respeito aos campos de ténis municipais situados junto do Pavilhão Desportivo Municipal Dr. Eduardo Mansinho.
+2 - Este capítulo diz respeito aos campos de ténis municipais situados junto do Pavilhão Desportivo Municipal Dr. [nome].
 
 ###### Artigo 74.º — Condições de utilização
 
@@ -1032,7 +1034,7 @@ Nas competições desportivas oficiais ou em qualquer actividade aberta ao públ
 
 ###### Artigo 83.º — Campos de futebol
 
-Os campos de futebol geridos pelo município de Tavira são os seguintes: campo de futebol do parque desportivo do Ginásio Clube de Tavira e campo de futebol anexo ao Pavilhão Desportivo Dr. Eduardo Mansinho, sendo o primeiro de gestão municipal e o segundo de propriedade municipal.
+Os campos de futebol geridos pelo município de Tavira são os seguintes: campo de futebol do parque desportivo do Ginásio Clube de Tavira e campo de futebol anexo ao Pavilhão Desportivo Dr. [nome], sendo o primeiro de gestão municipal e o segundo de propriedade municipal.
 
 ###### Artigo 84.º — Disposições gerais
 

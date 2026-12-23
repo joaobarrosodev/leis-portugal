@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -110,33 +112,33 @@ Lista n.º 304/2024
 
 | Nome | Data de nascimento |
 | --- | --- |
-| André Luiz de Miranda Travassos | 21/07/1996 |
-| Bianca Gildete dos Santos | 03/02/1997 |
-| Bruna Lobato Gonçalves | 08/04/1998 |
-| David Medeiros Cavalcante | 16/12/1987 |
-| Douglas Emmanuel Ramos dos Santos | 08/11/1993 |
-| Emanoele Pires da Igreja | 06/06/1996 |
-| Erica Marques Cavalher | 19/04/1993 |
-| Fabrício dos Santos Franchini | 10/08/1993 |
-| Filipe Ferraz de Albuquerque | 30/03/1995 |
-| Gisele Cristina Paulos Ferreira | 26/09/1986 |
-| Gislaine Verissimo Pereira da Cruz | 19/06/1988 |
-| Graziele Pereira Arantes | 08/09/1986 |
-| Gustavo Rodrigues de Barros | 01/01/1989 |
-| Hugo de Carvalho Silva | 16/05/1990 |
-| Ismael Keffer | 16/01/1995 |
-| Jonathas Braga Baker | 19/02/1991 |
-| José Américo dos Santos Mendes | 01/01/1975 |
-| Jossiel Perale dos Anjos | 19/05/1979 |
-| Kaique Francisco Felix da Costa | 03/09/1999 |
-| Marcos Suan Marques do Nascimento | 05/03/1993 |
-| Nathalia Aline Matozo Rodrigues | 10/01/1993 |
-| Oziel da Cruz Santos | 06/10/1987 |
-| Ramon de Souza Belarmino | 30/01/1984 |
-| Raphael Menezes dos Anjos Magalhães | 09/10/1986 |
-| Raquel Zulema Saez | 31/07/1985 |
-| Rodrigo Vinicius Pereira Sagaz de Camargo | 28/01/1997 |
-| Tamires Regina de Souza | 21/10/1990 |
-| Thais de Almeida Prado Inoue Rodrigues | 12/11/1987 |
-| Tiago Clemente dos Santos | 25/06/1986 |
-| William de Andrade Soares | 09/05/1994 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |

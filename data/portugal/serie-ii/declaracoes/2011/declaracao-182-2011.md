@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Declaração n.º 182/2011
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 31 de Maio de 2011, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever Geral, previsto no artigo 8.º n.º 3, do RDGNR, conjugado com o artigo 372.º, n.º 1, do Código Penal, do Dever de Proficiência, previsto no artigo 11.º, n.º 2, alínea a), do Dever de Zelo, previsto no artigo 12.º, n.º 2, alínea b), concatenado com o n.º 1, do artigo 11.º do EMGNR, e o artigo 170.º, n.º 1, do Código da Estrada, do Dever de Isenção, previsto no artigo 13.º, n.º 2, alínea l), e do Dever de Correcção, previsto no artigo 14.º, n.º 2, alínea a), todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, e, também por violação do Dever Estatutário, previsto na alínea c), do artigo 16.º, do EMGNR, o 1.º Sargento n.º 1906112 - José Pedro Baltazar Mendes, da Unidade de Controlo Costeiro da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 31 de Maio de 2011, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever Geral, previsto no artigo 8.º n.º 3, do RDGNR, conjugado com o artigo 372.º, n.º 1, do Código Penal, do Dever de Proficiência, previsto no artigo 11.º, n.º 2, alínea a), do Dever de Zelo, previsto no artigo 12.º, n.º 2, alínea b), concatenado com o n.º 1, do artigo 11.º do EMGNR, e o artigo 170.º, n.º 1, do Código da Estrada, do Dever de Isenção, previsto no artigo 13.º, n.º 2, alínea l), e do Dever de Correcção, previsto no artigo 14.º, n.º 2, alínea a), todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, e, também por violação do Dever Estatutário, previsto na alínea c), do artigo 16.º, do EMGNR, o 1.º Sargento n.º [número] - [nome], da Unidade de Controlo Costeiro da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
 
-16 de Junho de 2011. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, Cor. Inf.
+16 de Junho de 2011. - O Director de Justiça e Disciplina, [nome], Cor. Inf.
 
 204840969

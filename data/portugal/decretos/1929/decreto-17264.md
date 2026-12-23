@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17264-1929-293151
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17264-1929-293151
+  content_url: https://files.diariodarepublica.pt/1s/1929/08/19500/18971897.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:58:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b3fa386a5ba91d62af57f87c6bc69701080a3435f59b3e0beccb5ac6b2707573
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:58:57Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17264
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19500/18971897.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19500/18971897.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:881, de 9 de Abril de 1928: hei por bem, sob proposta do Ministro do Interior e de harmonia com o artigo 438.º do Código Administrativo de 1896, aprovar o quadro do pessoal do Hospital da Santa Casa da Misericórdia de Aveiro, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+Por concurso
+
+3 médicos, cada um com. , . +... 1:200$00 1 médico radiologista . +. .. «5. 2:400$00.
+
+Por contrato
+
+1 enfermeiro. ,... cc. 0... 1.800$00 1 ajudanto de enfermeiro. . . .... 1.200$00 1 enfermeira. +... .... 0... 1.800$00 1 ajudante de enfermeira. . . .... 1.200$00 1 ajudante para o Raio X o tratamentos eléctricos . . cc... 0... 8.000$00 1 capelão . cc | 138800 1 cartorário . +... cc... 1.920$00 Il contínuo. +... cc. 360500 l governante. +. vu... 40 0:+ 1.200$00
+
+Assalariados
+
+1 cozinheira . +... cc... 0 0. 1.200$00 1 ajudante de cozinheira. . +... 960800 l lavadeira +... cc... 0... 1.200$00 S criadas, cada uma com... «.... 720500 2 criados, cada um com . . . . ... 1.200$00 1 criado para o serviço externo. . . < 1.200$00 Il hortelio. . . cc cce. 1.200$00 Todos estes empregados ficam sem direito a aposentação ou a qualquer melhoria. .
+
+O Ministro do Interior assim o tenha entendido o faça executar. Paços do Govêrno da República, 20 de Agosto de 1929. — Axróxio Oscar DE ErAgoso CARMONA — Artur lvens Ferraz.

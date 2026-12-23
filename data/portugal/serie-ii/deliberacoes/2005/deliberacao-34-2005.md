@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 34/2005
 
-Deliberação n.º 34/2005. - A firma Glaxo Wellcome Farmacêutica, Lda., titular da autorização de introdução no mercado (AIM) do medicamento:
+Deliberação n.º 34/2005. - A firma [nome], Lda., titular da autorização de introdução no mercado (AIM) do medicamento:
 
-Respontin Nebules, solução para inalação por nebulização 0,25 mg/ml, concedida em 1 de Agosto de 2000, consubstanciada na autorização com os registos n.os 3201282 e 3201381;
+[nome], solução para inalação por nebulização 0,25 mg/ml, concedida em 1 de Agosto de 2000, consubstanciada na autorização com os registos n.os 3201282 e 3201381;
 
 requereu ao INFARMED a revogação do mesmo.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Edital n.º 382/2004 (2.ª série) - AP
 
-Edital n.º 382/2004 (2.ª série) - AP. - Teresa Maria da Silva Pais Zambujo, presidente, da Câmara Municipal de Oeiras:
+Edital n.º 382/2004 (2.ª série) - AP. - [nome], presidente, da Câmara Municipal de Oeiras:
 
 Faz público que, esta Câmara Municipal, em reunião ordinária realizada no dia 14 de Abril de 2004, deliberou, no uso das competências fixadas na alínea a) do n.º 6 do artigo 64.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, conjugada com as alíneas a) e l) do artigo 13.º da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, aprovar e submeter à Assembleia Municipal o projecto de Regulamento de Obras e Trabalhos na Via Pública, que seguidamente se transcreve:
 

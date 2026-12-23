@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 452/2001 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 18 de Dezembro de 2000, proferida por competência própria, e tendo sido declarada a urgente conveniência de serviço:
 
-Teresa Matilde Gomes Baiana, assistente administrativa, escalão 2, índice 201, do NSR, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente assistente administrativa principal, escalão 1, índice 215, do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 1 de Fevereiro de 2001.
+[nome], assistente administrativa, escalão 2, índice 201, do NSR, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente assistente administrativa principal, escalão 1, índice 215, do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 1 de Fevereiro de 2001.
 
 2 de Fevereiro de 2001. - O Administrador-Delegado, Leonel Rodrigues.

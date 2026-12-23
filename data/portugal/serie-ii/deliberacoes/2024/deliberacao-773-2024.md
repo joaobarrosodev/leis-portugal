@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868409439:por
 title: Deliberação n.º 773/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Cláudia Silva Araújo no cargo de chefe de divisão de Comunicação, da Comissão
-  de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe de divisão de Comunicação, da Comissão de Coordenação
+  e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Cláudia Silva Araújo, no cargo de Chefe de Divisão de Comunicação.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Comunicação.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,42 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Cláudia Silva Araújo;
-
-Data de nascimento: 18 de março de 1977.
-
-Habilitações literárias:
-
-Mestrado em Comunicação e Jornalismo, Faculdade de Letras da Universidade de Coimbra;
-
-Pós-graduação em Direito da Comunicação Social, Faculdade de Direito da Universidade de Coimbra;
-
-Pós-graduação em Jornalismo Jurídico, Instituto Superior de Ciências da Informática e da Administração de Aveiro;
-
-Licenciatura em Jornalismo, Faculdade de Letras da Universidade de Coimbra.
-
-2 - Experiência profissional:
-
-2023: Coordenadora da Equipa de Comunicação do Programa Regional do Centro (Centro2030);
-
-2002-2022: Assessora de Comunicação na Comissão de Coordenação e Desenvolvimento Regional do Centro (CCDRC);
-
-2006 - 2008: Docente das disciplinas de Direito da Comunicação, Deontologia da Comunicação, Comunicação e Imagem e Géneros Jornalísticos na Escola Superior de Educação de Coimbra (ESEC) do Instituto Politécnico de Coimbra;
-
-2004 - 2005: Colaboradora do Gabinete de Imprensa da Secretaria de Estado da Administração Local, no XVI Governo Constitucional de Portugal;
-
-2001 - 2002: Coordenadora dos conteúdos informativos do site do Jornal Água & Ambiente, Jornal de Negócios da Indústria do Ambiente;
-
-2001: Professora de Comunicação e Difusão (10.º e 11.º anos) na Escola Secundária de S. João do Estoril;
-
-2000 - 2002: Jornalista no Jornal Água & Ambiente, Jornal de Negócios da Indústria do Ambiente;
-
-2000: Colaboradora do Gabinete de Comunicação da Holding IPE- Investimentos e Participações Empresariais;
-
-1999: Estágio académico no Diário de Notícias;
-
-Outra experiência profissional: Autora do livro "Os Crimes dos Jornalistas - Uma análise dos processos judiciais contra a imprensa portuguesa", Almedina, 2010, Coimbra.
+[…]
 
 317752377

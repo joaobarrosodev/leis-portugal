@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Regulamento n.º 668/2010
 
-Dr. José Inácio Marques Eduardo, Presidente da Câmara Municipal de Lagoa (Algarve), torna público que, a Assembleia Municipal, em sua sessão ordinária realizada no dia 19 de Julho de 2010, aprovou sob proposta da Câmara Municipal aprovada na reunião ordinária realizada no dia 9 de Março de 2010 o "Regulamento sobre Licenciamento de Actividades Diversas Previstas no [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro e no [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro, transferência para as Câmaras Municipais de Competências dos Governos Civis", cujo projecto foi nos termos do artigo 118.º do Código do Procedimento Administrativo submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no "Jornal Gazeta de Lagoa", em 26 de Março de 2010 e no Diário da República, 2.ª série, n.º 62 de 30 de Março de 2010
+Dr. José Inácio Marques Eduardo, Presidente da Câmara Municipal de Lagoa (Algarve), torna público que, a Assembleia Municipal, em sua sessão ordinária realizada no dia 19 de Julho de 2010, aprovou sob proposta da Câmara Municipal aprovada na reunião ordinária realizada no dia 9 de Março de 2010 o "Regulamento sobre Licenciamento de Actividades Diversas Previstas no [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro e no [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro, transferência para as Câmaras Municipais de Competências dos Governos Civis", cujo projecto foi nos termos do artigo 118.º do Código do Procedimento Administrativo submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no "Jornal [nome]", em 26 de Março de 2010 e no Diário da República, 2.ª série, n.º 62 de 30 de Março de 2010
 
 Estando assim cumpridos todos os requisitos necessários, a seguir se publica o mencionado Regulamento e respectivos anexos que entrará em vigor no dia seguinte à sua publicação no Diário da República.
 

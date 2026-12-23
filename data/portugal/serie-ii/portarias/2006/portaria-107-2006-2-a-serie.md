@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Tendo sido cumpridos os procedimentos de audição de todos os interessados prev
 
 Considerando que se trata dos restos (uma torre albarrã e panos de muralhas) do antigo Castelo de Atouguia da Baleia, vila que até ao seu declínio, já no início do século XVI, dominava o acesso ao mar e às ilhas de Peniche e do Baleal, hoje penínsulas;
 
-Considerando que o local fazia parte do senhorio das terras de Atouguia, que em 1158 o cruzado Guilherme de Corne (Lacorne ou Licorne) recebeu das mãos de D. Afonso I, para repovoar, onde já existiriam restos de uma antiga fortificação, que terá sido depois reconstruída por D. Dinis e mais tarde por D. João III, em tempo do seu famoso donatário, D. Luís de Ataíde, conde de Atouguia, alcaide-mor de Peniche, duas vezes vice-rei da Índia:
+Considerando que o local fazia parte do senhorio das terras de Atouguia, que em 1158 o cruzado [nome] (Lacorne ou Licorne) recebeu das mãos de [nome] I, para repovoar, onde já existiriam restos de uma antiga fortificação, que terá sido depois reconstruída por [nome] e mais tarde por [nome], em tempo do seu famoso donatário, [nome], conde de Atouguia, alcaide-mor de Peniche, duas vezes vice-rei da Índia:
 
 Nos termos da alínea g) do artigo 199.º da Constituição da República Portuguesa, manda o Governo, pela Ministra da Cultura, o seguinte:
 

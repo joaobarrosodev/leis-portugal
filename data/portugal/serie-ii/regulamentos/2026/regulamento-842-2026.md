@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1144095260:por
 title: Regulamento n.º 842/2026
 short_title: null
-summary: Regulamento do Programa Beato Educa, promovido pela Freguesia do Beato.
+summary: Regulamento do Programa [nome], promovido pela Freguesia do Beato.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 842/2026
 
-Regulamento do Programa Beato Educa, promovido pela Freguesia do Beato
+Regulamento do Programa [nome], promovido pela Freguesia do Beato
 
 Preâmbulo
 
@@ -104,9 +106,9 @@ A Educação é um dos pilares de qualquer civilização e é sobretudo através
 
 Num contexto urbano marcado por desafios socioeconómicos diversos, a criação de respostas complementares à escola e ao sistema educativo tradicional torna-se fundamental para garantir uma efetiva igualdade de oportunidades no acesso à educação, à cultura, ao desporto e ao lazer.
 
-Neste sentido, foi delineado o Programa Beato Educa dirigido a crianças e jovens residentes ou com ligação à freguesia, em particular aqueles que frequentam o jardim-de-infância e o ensino básico, mas também o ensino secundário. O programa abrange diferentes projetos, nomeadamente: o Espaço Jovem, o Projeto Educar para Sentir e o Projeto Educar pelo Desporto.
+Neste sentido, foi delineado o Programa [nome] dirigido a crianças e jovens residentes ou com ligação à freguesia, em particular aqueles que frequentam o jardim-de-infância e o ensino básico, mas também o ensino secundário. O programa abrange diferentes projetos, nomeadamente: o Espaço Jovem, o Projeto Educar para Sentir e o Projeto Educar pelo Desporto.
 
-Para que as atividades do programa Beato Educa se processem de forma correta e racional, é necessário estabelecer um conjunto de normas e princípios a que deve obedecer a sua organização. Assim, foi elaborado o Projeto de Regulamento do Beato Educa da Freguesia do Beato, que foi submetido a Consulta Pública, nos termos do artigo 101.º do Código do Procedimento Administrativo.
+Para que as atividades do programa [nome] se processem de forma correta e racional, é necessário estabelecer um conjunto de normas e princípios a que deve obedecer a sua organização. Assim, foi elaborado o Projeto de Regulamento do [nome] da Freguesia do Beato, que foi submetido a Consulta Pública, nos termos do artigo 101.º do Código do Procedimento Administrativo.
 
 Decorridos os períodos de publicitação de início do procedimento e audiência dos interessados, de 8 de setembro de 2025 a 8 de outubro de 2025, conforme o disposto no artigo 98.º e seguintes do Código do Procedimento Administrativo, sem que tenha chegado a estes serviços qualquer correção ou sugestão ao projeto de Regulamento, deve o presente Regulamento ser levado a aprovação da Assembleia de Freguesia do Beato.
 
@@ -132,13 +134,13 @@ Constitui a política de qualidade proporcionar plena satisfação aos participa
 
 ###### Artigo 5.º — Entidade promotora
 
-1 - Os projetos educativos que compõem o Programa Beato Educa, referidos no anexo I do presente regulamento, têm como entidade promotora e organizadora a Junta de Freguesia do Beato.
+1 - Os projetos educativos que compõem o Programa [nome], referidos no anexo I do presente regulamento, têm como entidade promotora e organizadora a Junta de Freguesia do Beato.
 
 2 - A autarquia poderá ter como parceiros associações e entidades da freguesia, do concelho de Lisboa e de outros concelhos, com a realização de parte ou da totalidade das atividades a desenvolver.
 
 ###### Artigo 6.º — Destinatários
 
-O Programa Beato Educa destina-se a todas as crianças e jovens, entre o Jardim-de-Infância e o Ensino Secundário, consoante as especificações de cada projeto, tal como referido no anexo I do presente regulamento.
+O Programa [nome] destina-se a todas as crianças e jovens, entre o Jardim-de-Infância e o Ensino Secundário, consoante as especificações de cada projeto, tal como referido no anexo I do presente regulamento.
 
 ### CAPÍTULO II — PROJETOS
 
@@ -374,7 +376,7 @@ O Projeto Educar para Sentir visa promover comportamentos e estilos de vida saud
 
 ###### Artigo 24.º — Destinatários
 
-Todos os alunos das turmas de 5 anos do Jardim-de-Infância (JI) e todos os alunos do 1.º Ciclo do Ensino Básico (EB1) das Escolas EB1/JI do Beato, EB1/JI do Bairro Madre de Deus e EB1/JI Engenheiro Duarte Pacheco.
+Todos os alunos das turmas de 5 anos do Jardim-de-Infância (JI) e todos os alunos do 1.º Ciclo do Ensino Básico (EB1) das Escolas EB1/JI do Beato, EB1/[nome]/JI Engenheiro Duarte Pacheco.
 
 ###### Artigo 25.º — Registo Audiovisual
 
@@ -382,7 +384,7 @@ A Junta de Freguesia reserva-se ao direito de recolher imagem e vídeo para regi
 
 ###### Artigo 26.º — Local das Atividades
 
-Este projeto funciona nas Escolas EB1/JI do Beato, EB1/JI do Bairro Madre de Deus e EB1/JI Engenheiro Duarte Pacheco.
+Este projeto funciona nas Escolas EB1/JI do Beato, EB1/[nome]/JI Engenheiro Duarte Pacheco.
 
 ###### Artigo 27.º — Funcionamento e Horários
 
@@ -458,7 +460,7 @@ O Projeto Educar pelo Desporto visa promover a atividade física nas escolas de 
 
 ###### Artigo 32.º — Destinatários
 
-Todos os alunos do Jardim-de-Infância e do 1.º Ciclo do Ensino Básico das Escolas EB1/JI do Beato, EB1/JI do Bairro Madre de Deus e EB1/JI Engenheiro Duarte Pacheco.
+Todos os alunos do Jardim-de-Infância e do 1.º Ciclo do Ensino Básico das Escolas EB1/JI do Beato, EB1/[nome]/JI Engenheiro Duarte Pacheco.
 
 ###### Artigo 33.º — Registo Audiovisual
 
@@ -466,7 +468,7 @@ A Junta de Freguesia reserva-se ao direito de recolher imagem e vídeo para regi
 
 ###### Artigo 34.º — Local das Atividades
 
-Este projeto funciona nas Escolas EB1/JI do Beato, EB1/JI do Bairro Madre de Deus e EB1/JI Engenheiro Duarte Pacheco.
+Este projeto funciona nas Escolas EB1/JI do Beato, EB1/[nome]/JI Engenheiro Duarte Pacheco.
 
 ###### Artigo 35.º — Funcionamento e Horários
 

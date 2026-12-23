@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -269,7 +271,7 @@ Câmara Municipal
 
 Turismo industrial: aplica-se a tabela definida para os grupos escolares.
 
-20 % de desconto no valor de utilização/hora dos equipamentos desportivos da autarquia (pavilhão e campo 11 das travessas, complexo desportivo Paulo Pinto, centro de formação desportiva), dentro do horário destinado ao público em geral e no acesso às piscinas municipais exteriores e na mensalidade da escola de natação, sem prejuízo do respeito pela lotação prevista.
+20 % de desconto no valor de utilização/hora dos equipamentos desportivos da autarquia (pavilhão e campo 11 das travessas, complexo desportivo [nome], centro de formação desportiva), dentro do horário destinado ao público em geral e no acesso às piscinas municipais exteriores e na mensalidade da escola de natação, sem prejuízo do respeito pela lotação prevista.
 
 20 % de desconto nos bilhetes para espetáculos programados pela Casa da Criatividade e Paços da Cultura (exceto, bilhetes nas varandas e 1.ª plateia) e outras atividades ou eventos culturais ou recreativos promovidos pelo município.
 

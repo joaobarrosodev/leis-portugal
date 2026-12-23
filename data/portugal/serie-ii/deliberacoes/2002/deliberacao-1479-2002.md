@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1479/2002
 
-Deliberação n.º 1479/2002. - A firma Schering - Plough Farma, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Trenelone, comprimido revestido, 6 mg, concedida em 27 de Abril de 1961, consubstanciada na autorização com o registo n.º 9038711.
+Deliberação n.º 1479/2002. - A firma Schering - [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Trenelone, comprimido revestido, 6 mg, concedida em 27 de Abril de 1961, consubstanciada na autorização com o registo n.º 9038711.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Trenelone, comprimido revestido, 6 mg, na apresentação de frasco, 20 unidades.
 
-Assim, a pedido da sociedade Schering - Plough Farma, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Trenelone, comprimido revestido, 6 mg, consubstanciada no registo n.º 9038711 e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade Schering - [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Trenelone, comprimido revestido, 6 mg, consubstanciada no registo n.º 9038711 e anular os respectivos registos no INFARMED.
 
 10 de Setembro de 2002. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - A. Marques da Costa, vice-presidente - Manuel M. Neves Dias, vogal - Alexandra Bordalo, vogal.

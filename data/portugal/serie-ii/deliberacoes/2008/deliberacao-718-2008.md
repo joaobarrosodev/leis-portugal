@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2202594:por
 title: Deliberação n.º 718/2008
 short_title: null
-summary: Mobilidade interna de Suzy Lavado Oliveira de Freitas
+summary: Mobilidade interna de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 12 de Fevereiro de 2008, do Conselho Directivo da Administração Regional de Saúde do Centro, I. P:
 
-Suzy Lavado Oliveira de Freitas, Assistente de Clínica Geral, pertencente ao quadro de pessoal da Sub-Região de Saúde de Aveiro/Centro de Saúde de Águeda, autorizada a afectação definitiva, para o quadro de pessoal da Administração Regional Saúde do Centro, I.P- Centro de Saúde da Cantanhede.
+[nome], Assistente de Clínica Geral, pertencente ao quadro de pessoal da Sub-Região de Saúde de Aveiro/Centro de Saúde de Águeda, autorizada a afectação definitiva, para o quadro de pessoal da Administração Regional Saúde do Centro, I.P- Centro de Saúde da Cantanhede.
 
 (Não carece de fiscalização prévia do TC)
 

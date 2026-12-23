@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 341/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 19, de 28 de Janeiro de 2009, o despacho (extracto) n.º 3606/2009, rectifica-se que onde se lê «Professora Associada Ana Cristina Moreira Freire - 8 a 23 de Janeiro» deve ler-se «Professora Associada Ana Cristina Moreira Freire - 18 a 23 de Janeiro».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 19, de 28 de Janeiro de 2009, o despacho (extracto) n.º 3606/2009, rectifica-se que onde se lê «Professora Associada [nome] - 8 a 23 de Janeiro» deve ler-se «Professora Associada [nome] - 18 a 23 de Janeiro».
 
 28 de Janeiro de 2009. - A Chefe de Divisão de Alunos e de Recursos Humanos, Prazeres Freitas.

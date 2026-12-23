@@ -4,7 +4,7 @@ id: pt:dre:934783465:por
 title: Declaração de Retificação n.º 849/2025/2
 short_title: null
 summary: Retificação ao Aviso (extrato) n.º 21878/2025/2, referente à consolidação definitiva da mobilidade intercarreiras
-  de David Filipe dos Santos Pinto.
+  de [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 849/2025/2
 
-Torna-se pública a retificação ao [Aviso (extrato) n.º 21878/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/21878-2025-933766712), publicado no Diário da República, 2.ª série, n.º 168, de 2 de setembro de 2025, referente à consolidação definitiva da mobilidade intercarreiras de David Filipe dos Santos Pinto.
+Torna-se pública a retificação ao [Aviso (extrato) n.º 21878/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/21878-2025-933766712), publicado no Diário da República, 2.ª série, n.º 168, de 2 de setembro de 2025, referente à consolidação definitiva da mobilidade intercarreiras de [nome].
 
 No [Aviso (extrato) n.º 21878/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/21878-2025-933766712), onde se lê «na 2.ª posição remuneratória» deve ler-se «na 1.ª posição remuneratória».
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42703-1959-442476
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42703-1959-442476
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/28000/18621864.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:46:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 692a517a0f73ab8ee6d5b986f3b14fce3fefe1680ea0975ddceb5ba6cc9abd82
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -100,18 +103,134 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:46:54Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42703
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/28000/18621864.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/28000/18621864.pdf)
+
+Atendendo ao que foi proposto pelos governos das províncias ultramarinas e à necessidade de adoptar medidas relativas à respectiva administração;
+
+Considerando que as disposições do presente diploma têm de ser introduzidas nos orçamentos para o ano de 1960, pelo que há urgência na sua publicação;
+
+Tendo em vista o disposto no § 1.º do artigo 150.º da Constituição; |
+
+Usando da faculdade conferida pelo n.º 3.º do mesmo artigo, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Disposições especiais
+
+A) Cabo Yerde
+
+Artigo 1.º Nos serviços de administração civil são criados os seguintes lugares:
+
+a) Pessoal de óomeação:
+
+2 de dactilógrafo.
+
+- b) Pessoal assalariado:
+
+1 de servente.
+
+Art. 2.º Nos serviços de estatística é criada uma rubrica de pessoal assalariado, para auxiliares, com a dotação global de 10.000$$.
+
+Art. 3.º É atribuída a gratificação especial de 200$ mensais a dois directores de curso da Escola Industrial e Comercial do Mindelo, durante dez meses, que se considera incluída no mapa 11 anexo ao Decreto n.º 40 709, de 31 de Julho de 19586.
+
+Art. 4.º É elevada de 106.160$ para 206.160$$ a dotação global destinada ao pagamento de pessoal eventual do ensino primário. .
+
+Art. 5.º Na Imprensa Nacional são introduzidas as seguintes alterações no quadro do pessoal aprovado por lei:
+
+I) Criação de lugares:
+
+a) Pessoal de nomeação:
+
+1 de compositor linotipista;
+
+1 de revisor tipográfico de 1.º classe; 3 de ajudante de compositor de 2.º classe. IT) Eliminação de lugares:
+
+a) Pessoal de nomeação:
+
+2 de aprendiz de 1.º classe.
+
+§ 1.º O Governo de Cabo Verde definirá as funções e as normas de preenchimento do lugar de revisor tipográfico.
+
+§ 2.º Transitarão para os lugares de ajudante de compositor de 2.º classe os actuais aprendizes de 1.º classe, cujos lugares são eliminados no corpo do artigo.
+
+Art. 6.º Nos serviços de saúde são introduzidas as seguintes alterações:
+
+I) Criação de lugares:
+
+a) Pessoal de nomeação:
+
+2 de ajudante de farmácia de 3.º clasee.
+
+b) Pessoal contratado:
+
+3 de encarregada de dispensário de puericultura.
+
+-c) Pessoal assalariado:
+
+3 de servente.
+
+§ único. É atribuída a gratificação mensal de 1.200$ a um veterinário que, não sendo funcionário dos quadros da província, exerça as funções de delegado de sanidade pecuária em S. Vicente.
+
+Art. 7.º Na aldeia-gafaria da ilha do Fogo são criados dois lugares de guarda, assalariados.
+
+Art. 8.º O quadro do pessoal contratado do Corpo de Polícia de Segurança Pública é aumentado de três guardas de 2.º classe.
+
+Art. 9.º São criadas repartições de Fazenda no Porto Novo (Carvoeiros), na ilha de Santo Antão, e nos Mosteiros, na ilha do Fogo.
+
+Art. 10.º Junto de cada repartição de Fazenda criada pelo artigo anterior e nas de Tarrafal, Maio, Paul, Sal e Boa Vista funcionará uma recebedoria de Fazenda.
+
+Art. 11.º Para a execução do disposto nos artigos 9.º e 10.º são introduzidas as seguintes alterações nos serviços de Fazenda e contabilidade:
+
+I) Criação de lugares:
+
+a) Pessoal de nomeação:
+
+3 de terceiro-oficial;
+
+7 de recebedor de 8.º classe.
+
+II) Eliminação de lugares:
+
+à) Pessoal de nomeação:
+
+3 de aspirante. .
+
+§ único. Os lugares de aspirante eliminados no corpo do artigo serão extintos à medida em que forem providos os de terceiro-oficial.
+
+Art. 12.º Nos serviços aduaneiros são atribuídas as seguintes gratificações mensais: i a) Ao tesoureiro da Alfândega de Espargo, 758 para falhas, logo que o referido lugar seja dotado no orçamento geral da província;
+
+b) A dois guardas fiscais, quando destacados em serviço na Alfândega de Espargo, 758 a cada.
+
+- Art. 13.º Nos serviços de justiça são criados os seguintes lugares:
+
+a) Pessoal de nomeação:
+
+1 de amanuense-dactilógrafo com a categoria do grupo U do mapa 1 anexo ao Decreto n.º 40 709, de 31 de Julho de 1956.
+
+b) Pessoal assalariado:
+
+2 de servente.
+
+Art. 14:º É criado o presídio de Chão Bom, destinado a prisão para condenados a pena maior nas comarcas da província, com o seguinte quadro de pessoal:
+
+a) Pessoal de nomeação:
+
+1 de administrador, considerando-se incluído no grupo L do mapa 1 anexo ao Decreto n.º 40 709, de 31 de Julho de 1956.
+
+b) Pessoal assalariado:
+
+1 de cozinheiro.

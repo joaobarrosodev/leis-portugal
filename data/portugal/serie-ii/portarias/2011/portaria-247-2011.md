@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1858736:por
 title: Portaria n.º 247/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 4.ª classe ao primeiro-sargento João Paulo da Cunha de Lemos
+summary: Concessão da medalha da defesa nacional de 4.ª classe ao primeiro-sargento [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 247/2011
 
-Louvo o primeiro-sargento, NII 161184, João Paulo da Cunha de Lemos pela forma extraordinariamente empenhada e competente com que vem desempenhando, desde 1 de Agosto de 2007, o cargo de técnico de abastecimento na Estação Ibéria NATO (EIN).
+Louvo o primeiro-sargento, NII [número], [nome] pela forma extraordinariamente empenhada e competente com que vem desempenhando, desde 1 de Agosto de 2007, o cargo de técnico de abastecimento na Estação Ibéria NATO (EIN).
 
 Desde o início da sua comissão na EIN, o militar revelou excepcionais qualidades e virtudes militares, bem patentes no modo como auxiliou o director em todo o serviço administrativo e logístico, organizando a carga existente em equipamentos e combustíveis bem como o reabastecimento de todo o material e sobressalentes das comunicações satélite (SATCOM) necessários à actividade da estação, contribuindo de forma significativa para o seu adequado e eficiente funcionamento.
 
@@ -94,9 +96,9 @@ Na chefia do serviço de secretaria, revelou um extraordinário desempenho e ele
 
 As distintas capacidades evidenciadas no âmbito técnico-profissional contribuíram para uma excelente cooperação entre os técnicos das diferentes áreas e permitiram optimizar de maneira significativa a aplicação dos recursos energéticos, bem como a utilização eficiente dos equipamentos de comunicações e sistemas de informação, permitindo desta forma uma judiciosa e eficiente aplicação dos recursos financeiros colocados à disposição da EIN.
 
-Pela sua elevada competência de âmbito técnico-profissional e pelas excepcionais qualidades e virtudes militares evidenciadas, considero que o extraordinário desempenho do primeiro-sargento João Paulo da Cunha de Lemos contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Estação Ibéria NATO, da Direcção-Geral de Armamento e Infra-Estruturas de Defesa e consequentemente do Ministério da Defesa Nacional.
+Pela sua elevada competência de âmbito técnico-profissional e pelas excepcionais qualidades e virtudes militares evidenciadas, considero que o extraordinário desempenho do primeiro-sargento [nome] contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Estação Ibéria NATO, da Direcção-Geral de Armamento e Infra-Estruturas de Defesa e consequentemente do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigo 25.º e 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4.ª classe ao primeiro-sargento João Paulo da Cunha de Lemos.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigo 25.º e 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4.ª classe ao primeiro-sargento [nome].
 
 7 de Janeiro de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:207056287:por
 title: Portaria n.º 43/2023
 short_title: null
-summary: Nomeação do Capitão-de-Mar-e-Guerra Sérgio Miguel Raminhos Carrilho da Silva Pinto para o cargo de adido de defesa
-  junto da Embaixada de Portugal em Paris, acumulando com idênticas funções em Atenas, na Haia e em Roma
+summary: Nomeação do Capitão-de-Mar-e-Guerra [nome] para o cargo de adido de defesa junto da Embaixada de Portugal em Paris,
+  acumulando com idênticas funções em Atenas, na Haia e em Roma
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, na sua redação atual, e da [Portaria n.º 780/2015](https://diariodarepublica.pt/dr/detalhe/portaria/780-2015-70510001), de 28 de setembro, cumpridas todas as formalidades legais inerentes, o seguinte:
 
-1 - Nomear o 21987 CMG EN-AL Sérgio Miguel Raminhos Carrilho da Silva Pinto, para o cargo «121.155.001 - Adido de Defesa» no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Paris, França, acumulando com idênticas funções em Atenas, Grécia, na Haia, nos Países Baixos, e em Roma, Itália.
+1 - Nomear o [número] CMG EN-AL [nome], para o cargo «121.155.001 - Adido de Defesa» no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Paris, França, acumulando com idênticas funções em Atenas, Grécia, na Haia, nos Países Baixos, e em Roma, Itália.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,45 +98,45 @@ Onde se lê:
 
 «Por despacho de 31 de janeiro de 2023 do vice-presidente do Instituto Politécnico de Setúbal, em regime de suplência da presidente, ao abrigo do [Despacho n.º 5884/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5884-2022-183378138), publicado no Diário da República, 2.ª série, n.º 92, de 12 de maio:
 
-Sara Raquel Pinto Ascenso - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, como especialista de informática, grau 1, nível 2, na categoria e carreira de especialista de informática, com um período experimental/estágio de seis meses, com a remuneração de 1 441,75 (euro), escalão 1, índice 400, correspondente ao nível remuneratório entre 18 e 19, na sequência de procedimento concursal, com efeitos a 01/02/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, como especialista de informática, grau 1, nível 2, na categoria e carreira de especialista de informática, com um período experimental/estágio de seis meses, com a remuneração de 1 441,75 (euro), escalão 1, índice 400, correspondente ao nível remuneratório entre 18 e 19, na sequência de procedimento concursal, com efeitos a 01/02/2023.
 
 O júri do período experimental/estágio é o seguinte:
 
-Presidente: Sandra Leitão Mena Rodrigues, Chefe de Divisão Informática do IPS;
+Presidente: [nome], Chefe de Divisão Informática do IPS;
 
 Vogais Efetivos:
 
-Margarida Marques da Eira, Coordenadora de Informática, da Divisão de Informática do IPS;
+[nome], Coordenadora de Informática, da Divisão de Informática do IPS;
 
-Rui Filipe da Silva Borralho, Coordenador de Informática, da Divisão de Informática do IPS;
+[nome], Coordenador de Informática, da Divisão de Informática do IPS;
 
 Vogais Suplentes:
 
-João Luís Costa e Silva, Especialista de Informática, grau 1, nível 2, da Divisão de Informática do IPS.
+[nome], Especialista de Informática, grau 1, nível 2, da Divisão de Informática do IPS.
 
-Luís Simões Alpendre, Especialista de Informática, grau 1, nível 2, da Divisão de Informática do IPS.»
+[nome], Especialista de Informática, grau 1, nível 2, da Divisão de Informática do IPS.»
 
 deve ler-se:
 
 «Por despacho de 30 de janeiro de 2023 da presidente do Instituto Politécnico de Setúbal:
 
-Sara Raquel Pinto Ascenso - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, como especialista de informática, grau 1, nível 2, na categoria e carreira de especialista de informática, com um período experimental/estágio de seis meses, com a remuneração de (euro) 1441,75, escalão 1, índice 400, correspondente ao nível remuneratório entre 18 e 19, na sequência de procedimento concursal, com efeitos a 01/02/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, como especialista de informática, grau 1, nível 2, na categoria e carreira de especialista de informática, com um período experimental/estágio de seis meses, com a remuneração de (euro) 1441,75, escalão 1, índice 400, correspondente ao nível remuneratório entre 18 e 19, na sequência de procedimento concursal, com efeitos a 01/02/2023.
 
 O júri do período experimental/estágio é o seguinte:
 
-Presidente: Sandra Leitão Mena Rodrigues, chefe de divisão Informática do IPS;
+Presidente: [nome], chefe de divisão Informática do IPS;
 
 Vogais Efetivos:
 
-Margarida Marques da Eira, coordenadora de informática, da Divisão de Informática do IPS;
+[nome], coordenadora de informática, da Divisão de Informática do IPS;
 
-Rui Filipe da Silva Borralho, coordenador de informática, da Divisão de Informática do IPS;
+[nome], coordenador de informática, da Divisão de Informática do IPS;
 
 Vogais Suplentes:
 
-João Luís Costa e Silva, especialista de informática, grau 1, nível 2, da Divisão de Informática do IPS.
+[nome], especialista de informática, grau 1, nível 2, da Divisão de Informática do IPS.
 
-Luís Simões Alpendre, especialista de informática, grau 1, nível 2, da Divisão de Informática do IPS.»
+[nome], especialista de informática, grau 1, nível 2, da Divisão de Informática do IPS.»
 
 7 de novembro de 2023. - A Administradora, Doutora Lurdes Pedro.
 

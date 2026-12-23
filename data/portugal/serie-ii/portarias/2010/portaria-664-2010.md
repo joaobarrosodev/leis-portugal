@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:979879:por
 title: Portaria n.º 664/2010
 short_title: null
-summary: Concede medalha ao sargento-chefe Carlos Rangel
+summary: Concede medalha ao sargento-chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 664/2010
 
-Louvo o sargento-chefe de comunicações, NII 205274, Carlos Manuel Ferreira Rangel pela forma extraordinariamente empenhada e competente como exerceu as suas funções de sargento do Posto de Controlo de Publicações e Mensagens no Serviço de Apoio Geral (SAG) do Instituto de Estudos Superiores Militares (IESM).
+Louvo o sargento-chefe de comunicações, NII [número], [nome] pela forma extraordinariamente empenhada e competente como exerceu as suas funções de sargento do Posto de Controlo de Publicações e Mensagens no Serviço de Apoio Geral (SAG) do Instituto de Estudos Superiores Militares (IESM).
 
 Possuidor de sólida formação militar e elevados conhecimentos técnicos, com uma total disponibilidade e raro espírito de missão, revelou, em todas as ocasiões e perante os diversos desafios que continuamente se colocaram ao Posto de Controlo, grande lucidez e serenidade, a par de excepcional capacidade de análise, que contribuíram para o muito bom desempenho do serviço. Demonstrou alta organização de trabalho na elaboração, recepção, controlo e expedição de documentos do Posto de Controlo, bem como com lealdade, frontalidade e correcção apresentou propostas de soluções oportunas para os diferentes assuntos à sua responsabilidade.
 
 No seu relacionamento, norteia o seu comportamento por padrões de elevada camaradagem e fino trato, com um raro sentido do dever e dedicação à instituição militar, denotando relevantes qualidades pessoais, pautando sempre a sua actuação pela afirmação constante de elevados dotes de carácter, lealdade e de obediência, granjeando sempre a estima e a consideração de todos os que com ele privaram.
 
-Pela sua elevada competência de âmbito técnico-profissional e pelas excepcionais qualidades e virtudes militares evidenciadas, considero que o extraordinário desempenho do sargento-chefe Carlos Manuel Ferreira Rangel contribuiu significativamente para a eficiência, o prestígio e o cumprimento da missão do Instituto de Estudos Superiores Militares e consequentemente do Ministério da Defesa Nacional.
+Pela sua elevada competência de âmbito técnico-profissional e pelas excepcionais qualidades e virtudes militares evidenciadas, considero que o extraordinário desempenho do sargento-chefe [nome] contribuiu significativamente para a eficiência, o prestígio e o cumprimento da missão do Instituto de Estudos Superiores Militares e consequentemente do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4.ª classe ao sargento-chefe Carlos Manuel Ferreira Rangel.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea d) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4.ª classe ao sargento-chefe [nome].
 
 24 de Agosto de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2279831:por
 title: Regulamento n.º 336/2007
 short_title: null
-summary: Plano de Pormenor de Pero Gil
+summary: Plano de Pormenor de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,7 +76,7 @@ relationships:
 - type: amended_by
   target: pt:dre:75763502:por
   label: Tornado público ter sido aprovada pela Assembleia Municipal de Tavira, a alteração ao Regulamento do Plano de Pormenor
-    de Pêro Gil, pelo(a) Aviso n.º 14489/2016 - Diário da República n.º 222/2016, Série II de 2016-11-18
+    de [nome], pelo(a) Aviso n.º 14489/2016 - Diário da República n.º 222/2016, Série II de 2016-11-18
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso/14489-2016-75763502
   date: '2016-11-18'
 - type: cites
@@ -121,31 +123,31 @@ validation:
 
 # Regulamento n.º 336/2007
 
-Plano de Pormenor de Pêro Gil
+Plano de Pormenor de [nome]
 
-Sob proposta da Câmara Municipal, a Assembleia Municipal de Tavira aprovou, em 19 de Dezembro de 2006, o Plano de Pormenor (PP) de Pêro Gil.
+Sob proposta da Câmara Municipal, a Assembleia Municipal de Tavira aprovou, em 19 de Dezembro de 2006, o Plano de Pormenor (PP) de [nome].
 
-A elaboração do PP de Pêro Gil ocorreu na vigência do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na redacção dada pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407) de 10 de Dezembro, tendo sido cumpridas todas as formalidades legais, designadamente quanto à emissão de pareceres e à discussão pública, a qual decorreu nos termos do artigo 77.º do citado diploma legal, no período compreendido entre 10 de Outubro a 09 de Novembro de 2006.
+A elaboração do [nome] ocorreu na vigência do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na redacção dada pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407) de 10 de Dezembro, tendo sido cumpridas todas as formalidades legais, designadamente quanto à emissão de pareceres e à discussão pública, a qual decorreu nos termos do artigo 77.º do citado diploma legal, no período compreendido entre 10 de Outubro a 09 de Novembro de 2006.
 
-Na área de intervenção do PP de Pêro Gil encontra-se em vigor o Plano Director Municipal (PDM) de Tavira, ratificado pela [Resolução do Conselho de Ministros n.º 97/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-1997-365356), de 19 de Junho e o Plano Regional de Ordenamento do Território do Algarve (PROTAL), aprovado pela Resolução de Conselho de Ministros n.º 102/2007, de 3 de Agosto.
+Na área de intervenção do [nome] encontra-se em vigor o Plano Director Municipal (PDM) de Tavira, ratificado pela [Resolução do Conselho de Ministros n.º 97/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-1997-365356), de 19 de Junho e o Plano Regional de Ordenamento do Território do Algarve (PROTAL), aprovado pela Resolução de Conselho de Ministros n.º 102/2007, de 3 de Agosto.
 
-O PP de Pêro Gil incide sobre a UOPG 7, definida pelo PDM de Tavira para uma área de Espaços Urbanos e Urbanizáveis, dentro do perímetro urbano de Tavira, inserindo-se numa estratégia de desenvolvimento local que visa a estruturação urbanística de uma área de 504 348,54 m2, caracterizada pela desqualificação urbanística existente.
+O [nome] incide sobre a UOPG 7, definida pelo PDM de Tavira para uma área de Espaços Urbanos e Urbanizáveis, dentro do perímetro urbano de Tavira, inserindo-se numa estratégia de desenvolvimento local que visa a estruturação urbanística de uma área de 504 348,54 m2, caracterizada pela desqualificação urbanística existente.
 
-O PP de Pêro Gil tem por objecto estabelecer as regras e orientações a que deverá obedecer a ocupação, uso e transformação do solo dentro dos limites da sua área de intervenção e apresenta total conformidade com o PDM de Tavira e demais disposições legais e regulamentares em vigor.
+O [nome] tem por objecto estabelecer as regras e orientações a que deverá obedecer a ocupação, uso e transformação do solo dentro dos limites da sua área de intervenção e apresenta total conformidade com o PDM de Tavira e demais disposições legais e regulamentares em vigor.
 
 A Comissão de Coordenação e Desenvolvimento Regional do Algarve emitiu parecer favorável, conforme resulta da ficha de apreciação final de controlo, datada de 6 de Dezembro de 2006.
 
-Nos termos da alínea d) do n.º 4 do artigo 148.º do RJIGT, na redacção que lhe foi dada pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, publica-se em anexo o Regulamento, a Planta de Implantação e a Planta de Condicionantes do PP de Pêro Gil.
+Nos termos da alínea d) do n.º 4 do artigo 148.º do RJIGT, na redacção que lhe foi dada pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, publica-se em anexo o Regulamento, a Planta de Implantação e a Planta de Condicionantes do [nome].
 
 8 de Novembro de 2007. - O Presidente da Câmara, José Macário Correia.
 
-Regulamento do Plano de Pormenor de Pêro Gil
+Regulamento do Plano de Pormenor de [nome]
 
 ### CAPÍTULO I — Disposições Gerais
 
 ###### Artigo 1.º — Objecto, Âmbito Territorial e Natureza Jurídica
 
-1 - O presente Regulamento faz parte integrante do Plano de Pormenor de Pêro Gil, adiante designado por Plano, elaborado de acordo com o Decreto - Lei n.º 380/99, de 22 de Setembro, com a redacção dada pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 13 de Dezembro, o qual tem por objecto estabelecer as regras e orientações a que deverá obedecer a ocupação, uso e transformação do solo dentro dos limites da sua área de intervenção, prevista no Plano Director Municipal (PDM) enquanto Unidade Operativa de Planeamento e Gestão (UOPG) e classificada como Áreas Urbanas e Urbanizáveis, C1 - Centro Concelhio Principal (Nível 1).
+1 - O presente Regulamento faz parte integrante do Plano de Pormenor de [nome], adiante designado por Plano, elaborado de acordo com o Decreto - Lei n.º 380/99, de 22 de Setembro, com a redacção dada pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 13 de Dezembro, o qual tem por objecto estabelecer as regras e orientações a que deverá obedecer a ocupação, uso e transformação do solo dentro dos limites da sua área de intervenção, prevista no Plano Director Municipal (PDM) enquanto Unidade Operativa de Planeamento e Gestão (UOPG) e classificada como Áreas Urbanas e Urbanizáveis, C1 - Centro Concelhio Principal (Nível 1).
 
 2 - A área de intervenção do Plano encontra-se delimitada na carta com o título "Planta de Implantação Geral - Síntese", à escala 1:1000, com as seguintes confrontações:
 

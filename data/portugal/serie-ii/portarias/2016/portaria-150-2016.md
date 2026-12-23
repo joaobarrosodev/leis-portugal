@@ -1,0 +1,130 @@
+---
+schema_version: '1.0'
+id: pt:dre:74443122:por
+title: Portaria n.º 150/2016
+short_title: null
+summary: Altera o n.º 2 da Portaria n.º 516/2015, de 30 de junho, publicada no Diário da República, 2.ª série, n.º 130, de
+  7 de julho (Autoriza o Hospital Espírito Santo de Évora, EPE, a assumir um encargo plurianual, até ao montante máximo de
+  EUR 3.129.646,02, ao qual acresce o IVA à taxa legal em vigor, relativo à aquisição de prestação de serviços de confeção
+  e fornecimento de alimentação)
+jurisdiction: portugal
+territory: null
+document_type: portaria
+document_type_label: Portaria
+issuing_authority:
+- Finanças e Saúde - Gabinetes dos Secretários de Estado do Orçamento e da Saúde
+proposing_entity: null
+official_number: 150/2016
+official_date: null
+publication_date: '2016-05-16'
+publication:
+  gazette: Diário da República
+  reference: Diário da República n.º 94/2016, Série II de 2016-05-16
+  number: '94'
+  series: II
+  supplement: null
+  pages: 15237 - 15237
+  pdf_url: https://files.diariodarepublica.pt/2s/2016/05/094000000/1523715237.pdf
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto publicado no Diário da República
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: '74443122'
+  dre_path: /dr/detalhe/portaria/150-2016-74443122
+  internal: pt:dre:74443122:por
+source:
+  id: dre
+  name: Diário da República Eletrónico
+  official_url: https://diariodarepublica.pt/dr/detalhe/portaria/150-2016-74443122
+  metadata_url: null
+  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/150-2016-74443122
+  consolidated_url: null
+  retrieved_at: '2026-12-23T06:31:06Z'
+  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
+  source_modified_at: null
+integrity:
+  source_sha256: 092a9e2c2ed5e8a8472e6b12eda1fe800af87d6518b7042aa4a70987feaca02d
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal DRE
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect dre
+  generated_at: '2026-12-23T06:31:06Z'
+  notes: null
+reuse:
+  status: permitted
+  attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
+  reference: http://data.dre.pt/eli/dec-lei/83/2016/p/dr/pt/html
+  notes: Acesso universal e gratuito ao Diário da República (artigo 3.º do Decreto-Lei n.º 83/2016) e regime de dados abertos
+    (Lei n.º 68/2021). A edição eletrónica do DR é a que faz fé.
+subjects: []
+relationships:
+- type: cites
+  target: pt:dre:178845:por
+  label: null
+  source: null
+- type: cites
+  target: pt:dre:311259:por
+  label: null
+  source: null
+- type: cites
+  target: pt:dre:516051:por
+  label: null
+  source: null
+- type: cites
+  target: pt:dre:542996:por
+  label: null
+  source: null
+- type: cites
+  target: pt:dre:69727407:por
+  label: null
+  source: null
+article_structure:
+  article_count: 0
+  section_count: 0
+  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+derived_material:
+  machine_generated: true
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T06:31:06Z'
+  warnings: []
+  errors: []
+---
+
+# Portaria n.º 150/2016
+
+Através da [Portaria n.º 516/2015](https://diariodarepublica.pt/dr/detalhe/portaria/516-2015-69727407), de 30 de junho, publicada no Diário da República, 2.ª série, n.º 130, de 7 de julho, foi autorizada a assunção de encargos plurianuais decorrentes da aquisição de serviços de confeção e fornecimento de alimentação pelo Hospital Espírito Santo de Évora, E. P. E., sendo, no entanto, necessária a alteração da distribuição anual daqueles encargos.
+
+Assim:
+
+Manda o Governo, pelos Secretários de Estado do Orçamento e da Saúde, ao abrigo do disposto no n.º 2 do artigo 45.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto, na sua atual redação e no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, o seguinte:
+
+1 - É alterado o n.º 2 da [Portaria n.º 516/2015](https://diariodarepublica.pt/dr/detalhe/portaria/516-2015-69727407), de 30 de junho, publicada no Diário da República, 2.ª série, n.º 130, de 7 de julho, que passa a ter a seguinte redação:
+
+«2 - Os encargos resultantes do contrato não excederão, em cada ano económico, os seguintes valores:
+
+2016 - 956.280,73 EUR, a que acresce o IVA à taxa legal em vigor;
+
+2017 - 1.043.215,34 EUR, a que acresce o IVA à taxa legal em vigor;
+
+2018 - 1.043.215,34 EUR, a que acresce o IVA à taxa legal em vigor;
+
+2019 - 86.934,61 EUR, a que acresce o IVA à taxa legal em vigor.»
+
+2 - A presente Portaria entra em vigor no dia seguinte ao da sua publicação.
+
+3 de maio de 2016. - O Secretário de Estado do Orçamento, João Rodrigo Reis Carvalho Leão. - 22 de janeiro de 2016. - O Secretário de Estado da Saúde, Manuel Martins dos Santos Delgado.
+
+209566055

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ A CESPU - Cooperativa de Ensino Superior Politécnico e Universitário, entidade
 
 Regulamento de Creditação de Unidades Curriculares
 
-Por deliberação dos Conselhos Técnico-Científicos da Escola Superior de Saúde do Vale do Ave e da Escola Superior de Saúde do Vale do Sousa e do Conselho Académico do Instituto Politécnico de Saúde do Norte (adiante IPSN), aprovou-se o presente Regulamento de Creditação de Unidades Curriculares que estabelece as normas e procedimentos para a atribuição de creditação de unidades curriculares com vista ao prosseguimento de estudos para obtenção de grau académico ou diploma, conforme previsto no artigo 45.º- A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado e republicado no [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13-09.
+Por deliberação dos Conselhos Técnico-Científicos da Escola Superior de Saúde do Vale do [nome] Superior de Saúde do Vale do Sousa e do Conselho Académico do Instituto Politécnico de Saúde do Norte (adiante IPSN), aprovou-se o presente Regulamento de Creditação de Unidades Curriculares que estabelece as normas e procedimentos para a atribuição de creditação de unidades curriculares com vista ao prosseguimento de estudos para obtenção de grau académico ou diploma, conforme previsto no artigo 45.º- A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado e republicado no [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13-09.
 
 I - Disposições comuns
 
@@ -368,7 +370,7 @@ V - Disposições finais e transitórias
 
 a) Cujos planos de estudos sofram alterações nos termos do regime de transição aprovado pelo Conselho Técnico-Científico. São realizadas diretamente pela secretaria mediante instruções dos órgãos competentes, não sendo necessário o estudante requerer ou pagar emolumentos. Nestes casos pode ser autorizada a realização de exame para melhoria de nota; no IPSN estas creditações designam-se por «Creditação Interna» (CI);
 
-b) Que concluam com aproveitamento UCs em universidades estrangeiras ao abrigo de programa de mobilidade de estudos, como por exemplo ao abrigo do programa Erasmus; no IPSN estas creditações designam-se por «Creditação Erasmus» (ER).
+b) Que concluam com aproveitamento UCs em universidades estrangeiras ao abrigo de programa de mobilidade de estudos, como por exemplo ao abrigo do programa [nome]; no IPSN estas creditações designam-se por «[nome]» (ER).
 
 2 - O presente regulamento entra em vigor no ano letivo de 2017-18, inclusive.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 671/2023
 
-Retifica a [Declaração (extrato) n.º 57/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-extrato/57-2023-214582716), de 20 de junho, que declara a utilidade pública da expropriação com caráter de urgência de terreno necessário para alargamento da Rua Nova e EM 1142 - Execução de corredor pedonal do Eixo Nascente/Poente - Portagem
+Retifica a [Declaração (extrato) n.º 57/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-extrato/57-2023-214582716), de 20 de junho, que declara a utilidade pública da expropriação com caráter de urgência de terreno necessário para alargamento da Rua [morada] - Execução de corredor pedonal do Eixo Nascente/Poente - Portagem
 
 Luis António Abelho Sobreira Vitorino, presidente da Câmara Municipal de Marvão, torna público que, para os devidos efeitos, se procede à retificação da publicação da [Declaração (extrato) n.º 57/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-extrato/57-2023-214582716), de 20 de junho, no Diário da República, 2.ª série, n.º 118, de 20 de junho de 2023, porquanto a área indicada na planta parcelar não está conforme com a área constante da declaração, pelo que, na planta parcelar anexa, onde se lê «465,50 m2» deve ler-se «502 m2».
 

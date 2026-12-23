@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2547539:por
 title: Deliberação n.º 2985/2008
 short_title: null
-summary: Autorizada a transferência à enfermeira graduada Irene Cristina Santos Peixoto para o quadro de pessoal da Administração
-  Regional de Saúde do Norte, I. P., Centro de Saúde de Amarante
+summary: Autorizada a transferência à enfermeira graduada [nome] para o quadro de pessoal da Administração Regional de Saúde
+  do Norte, I. P., Centro de Saúde de Amarante
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 2985/2008
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E.P.E., de 23 de Setembro de 2008, e despacho da Vogal do Conselho Directivo da Administração Regional de Saúde do Norte, I.P., Dr.ª Isabel Oliveira, de 6 de Outubro de 2008, foi autorizada a transferência da Enfermeira Graduada, Irene Cristina Santos Peixoto, do quadro de pessoal do Centro Hospitalar do Tâmega e Sousa, E.P.E., para o quadro de pessoal da Administração Regional de Saúde do Norte, I. P., Centro de Saúde de Amarante.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E.P.E., de 23 de Setembro de 2008, e despacho da Vogal do Conselho Directivo da Administração Regional de Saúde do Norte, I.P., Dr.ª [nome], de 6 de Outubro de 2008, foi autorizada a transferência da Enfermeira Graduada, [nome], do quadro de pessoal do Centro Hospitalar do Tâmega e Sousa, E.P.E., para o quadro de pessoal da Administração Regional de Saúde do Norte, I. P., Centro de Saúde de Amarante.
 
 27 de Outubro de 2008. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.

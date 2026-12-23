@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3634535:por
 title: Despacho (extracto) n.º 32667/2008
 short_title: null
-summary: Nomeação definitiva na categoria de técnica superior principal de Maria Isabel Alves de Carvalho Melo
+summary: Nomeação definitiva na categoria de técnica superior principal de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extracto) n.º 32667/2008
 
-Considerando que na avaliação de desempenho relativa ao ano de 2007, foi atribuída à Técnica Superior de 1.ª Classe, escalão 2, índice 475, Maria Isabel Alves de Carvalho Melo, do quadro de pessoal do ex-INETIndustrial, que se encontra em regime de requisição, a classificação de Excelente;
+Considerando que na avaliação de desempenho relativa ao ano de 2007, foi atribuída à Técnica Superior de 1.ª Classe, escalão 2, índice 475, [nome], do quadro de pessoal do ex-INETIndustrial, que se encontra em regime de requisição, a classificação de Excelente;
 
 Considerando que por força do disposto na alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, a atribuição de excelente confere aos funcionários o direito de promoção na respectiva carreira, independentemente de concurso, caso esteja a decorrer o último ano do período de tempo necessário à promoção;
 

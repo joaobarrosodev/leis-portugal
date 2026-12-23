@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1152437327:por
 title: Declaração n.º 50/2026/2
 short_title: null
-summary: Consolidação definitiva da mobilidade interna intercarreiras da trabalhadora Susana Maria Farias Pereira.
+summary: Consolidação definitiva da mobilidade interna intercarreiras da trabalhadora [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 50/2026/2
 
-Considerando que, por despacho de 30 de abril de 2025, foi autorizada a mobilidade interna intercarreiras da trabalhadora Susana Maria Farias Pereira, da carreira e categoria de Assistente Operacional para a carreira e categoria de Assistente Técnico, ao abrigo do disposto nos artigos 92.º e seguintes da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (Lei Geral do Trabalho em Funções Públicas);
+Considerando que, por despacho de 30 de abril de 2025, foi autorizada a mobilidade interna intercarreiras da trabalhadora [nome], da carreira e categoria de Assistente Operacional para a carreira e categoria de Assistente Técnico, ao abrigo do disposto nos artigos 92.º e seguintes da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (Lei Geral do Trabalho em Funções Públicas);
 
 Considerando que, durante o período em que exerceu funções em regime de mobilidade, a trabalhadora demonstrou possuir os conhecimentos, competências técnicas, aptidão e capacidade necessárias ao exercício das funções inerentes à carreira e categoria de Assistente Técnico, tendo o seu desempenho correspondido plenamente às exigências do posto de trabalho;
 
@@ -110,7 +112,7 @@ Considerando que, nos termos do n.º 5 do artigo 99.º-A da Lei Geral do Trabalh
 
 Determino, no uso da competência conferida pela alínea a) do n.º 2 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, e ao abrigo do disposto no artigo 99.º-A da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual:
 
-1 - A consolidação definitiva da mobilidade intercarreiras da trabalhadora Susana Maria Farias Pereira, na carreira e categoria de Assistente Técnico, mantendo-se afeta à Unidade Administrativa e Recursos Humanos - Subunidade de Recursos Humanos;
+1 - A consolidação definitiva da mobilidade intercarreiras da trabalhadora [nome], na carreira e categoria de Assistente Técnico, mantendo-se afeta à Unidade Administrativa e Recursos Humanos - Subunidade de Recursos Humanos;
 
 2 - O posicionamento remuneratório da trabalhadora na carreira e categoria de Assistente Técnico é efetuado nos termos legalmente aplicáveis, mantendo a remuneração correspondente à posição remuneratória resultante da consolidação da mobilidade, em conformidade com o disposto na Lei Geral do Trabalho em Funções Públicas.
 

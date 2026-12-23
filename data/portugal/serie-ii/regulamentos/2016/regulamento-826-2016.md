@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,33 +163,33 @@ Colocado posteriormente à consulta pública, com publicação na página web da
 
 2 - Os SASUC dispõem das seguintes Residências:
 
-a) Residência Alegria, situada na Rua Alegria, n.º 4, no Polo 1 da UC;
+a) [nome], situada na Rua [morada], no Polo 1 da UC;
 
-b) Residência António José Almeida, situada na Rua António José Almeida, n.º 206, na zona de Celas;
+b) Residência [nome], situada na Rua [morada], na zona de Celas;
 
-c) Residência Combatentes, situada na Rua dos Combatentes da Grande Guerra, n.º 44, na zona de S. José;
+c) Residência Combatentes, situada na Rua [morada], na zona de S. José;
 
-d) Residência João Jacinto, situada na Rua João Jacinto, 22 - bloco A, 24 - bloco B, 26 - bloco C e no Beco da Anarda, n.º 2 - bloco D, no Polo 1 da UC. Nesta Residência há lugares reservados a bolseiros da Fundação Rangel de Sampaio;
+d) Residência [nome], situada na Rua [morada] - bloco A, 24 - bloco B, 26 - bloco C e no Beco [morada] - bloco D, no Polo 1 da UC. Nesta Residência há lugares reservados a bolseiros da Fundação [nome];
 
 e) Residência Observatório, situada no espaço do Observatório Astronómico da UC, com apartamentos de tipologia T0, T1 e T2;
 
-f) Residência Padre António Vieira, situada na Rua Padre António Vieira, n.º 38, no Polo I;
+f) Residência [nome], situada na Rua [morada], no Polo I;
 
 g) Residência Pedro Nunes, situada na Rua Pedro Nunes, Bloco 4;
 
-h) Residência Penedo, situada na Rua Penedo da Saudade, n.º 10;
+h) [nome], situada na Rua [morada];
 
-i) Residência Polo II - 1, situada na Rua Miguel Bombarda, n.º 1, Pinhal de Marrocos, no Polo II da UC;
+i) Residência Polo II - 1, situada na Rua [morada], Pinhal de Marrocos, no Polo II da UC;
 
 j) Residência Polo II - 2, situada na Rua Pedro de Alpoim, Pinhal de Marrocos, no Polo II da UC;
 
 k) Residência Polo III, situada na Azinhaga de Santa Comba, no Polo das Ciências da Saúde da UC;
 
-l) Residência São Salvador, situada no Largo de São Salvador, n.º 7 e na Rua do Loureiro, n.º 58, no Polo I da UC;
+l) Residência São Salvador, situada no Largo de São Salvador, n.º 7 e na Rua [morada], no Polo I da UC;
 
-m) Residência Santos Rocha, situada na Rua Santos Rocha, n.º 23;
+m) Residência [nome], situada na Rua [morada];
 
-n) Residência Teodoro, situada na Rua Teodoro, n.º 197.
+n) [nome], situada na Rua [morada].
 
 3 - As Residências Universitárias estão agrupadas por categorias, tendo em conta a localização, estado de conservação e serviços que prestam, às quais correspondem preços diferenciados.
 
@@ -203,7 +205,7 @@ a) Fazer o acolhimento dos residentes, apresentar o Delegado e demais colegas, d
 
 b) Efetuar o controlo de todas as admissões e saídas que ocorram na Residência Universitária, assegurando o cumprimento dos procedimentos internamente definidos e o disposto no n.º 6 do artigo 7.º e do n.º 1 do artigo 9.º;
 
-c) Confirmar a permanência dos residentes na Residência Universitária e comunicar ao Serviço com competência para a gestão dos alojamentos as ausências durante um longo período;
+c) Confirmar a permanência dos residentes na [morada] e comunicar ao Serviço com competência para a gestão dos alojamentos as ausências durante um longo período;
 
 d) Coordenar o pessoal afeto à Residência Universitária, distribuindo as tarefas e zelando pelo seu cumprimento;
 
@@ -339,7 +341,7 @@ c) Ocorrer falta de aproveitamento escolar, nos termos dos números 4 e 5 do art
 
 10 - O valor total da caução prestada pelo residente só lhe será restituído no final do contrato ou das suas renovações, conforme estipulado no n.º 3 do artigo 9.º, não servindo para cobrir quaisquer encargos da responsabilidade do residente, durante a vigência do contrato.
 
-###### Artigo 9.º — Saída da Residência Universitária
+###### Artigo 9.º — [nome] Universitária
 
 1 - No momento da saída da Residência, ou quando ocorra alguma mudança de quarto, o residente e o responsável pela residência, ou quem o substitua, farão, obrigatoriamente em conjunto, a verificação do estado de conservação dos bens e espaços, procedendo ao seu registo em ficha própria, que ambos assinarão.
 

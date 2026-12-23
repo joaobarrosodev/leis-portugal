@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 1443/2002 (2.ª série)
 
-Portaria n.º 1443/2002 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos do artigo 286.º, n.º 1, do Código de Justiça Militar, nomear o coronel de administração aeronáutica, António Maria Antunes Moreira, promotor de justiça ad hoc junto do Supremo Tribunal Militar para o processo n.º 24/DIS/3/FA/02, pendente nesse Tribunal, com efeitos a partir da data da presente portaria. (Não carece de visto do Tribunal de Contas.)
+Portaria n.º 1443/2002 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos do artigo 286.º, n.º 1, do Código de Justiça Militar, nomear o coronel de administração aeronáutica, [nome], promotor de justiça ad hoc junto do Supremo Tribunal Militar para o processo n.º 24/DIS/3/FA/02, pendente nesse Tribunal, com efeitos a partir da data da presente portaria. (Não carece de visto do Tribunal de Contas.)
 
 18 de Setembro de 2002. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general.

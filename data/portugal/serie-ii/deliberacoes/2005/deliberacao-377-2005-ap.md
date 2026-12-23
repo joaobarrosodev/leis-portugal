@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,56 +88,56 @@ Deliberação n.º 377/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Barão do Corvo:
 
-Maria Amélia Mesquita Paulo - 23 de Junho de 2004.
+[nome] - 23 de Junho de 2004.
 
 Centro de Saúde de Arcozelo e Boa Nova - Unidade de Arcozelo:
 
-João Pedro Florim Nunes Silva - 26 de Maio de 2004.
+[nome] - 26 de Maio de 2004.
 
-Maria Manuela Ferreira Guimarães - 26 de Maio de 2004.
+[nome] - 26 de Maio de 2004.
 
 Centro de Saúde de Arcozelo e Boa Nova - Unidade da Boa Nova:
 
-Anabela Abreu Silva - 22 de Junho de 2004.
+[nome] - 22 de Junho de 2004.
 
-Maria Helena Silva Leal - 22 de Junho de 2004.
+[nome] - 22 de Junho de 2004.
 
-Mimosa Rodrigues Alves Torgo Martins - 15 de Junho de 2004.
+[nome] - 15 de Junho de 2004.
 
 Centro de Saúde de Barão do Corvo:
 
-Maria Amélia Mesquita Paulo - 23 de Junho de 2004.
+[nome] - 23 de Junho de 2004.
 
 Centro de Saúde da Carvalhosa e Foz do Douro - Unidade da Foz do Douro:
 
-Ela Maria Varela Vumbi - 1 de Julho de 2004.
+Ela [nome] - 1 de Julho de 2004.
 
-Raquel Maria Souza - 1 de Julho de 2004.
+[nome] - 1 de Julho de 2004.
 
 Centro de Saúde de Gondomar e Foz do Sousa - Unidade de Gondomar - R. R. E. Sete Caminhos:
 
-Madalena Conceição Ramos Oliveira Santos - 20 de Julho de 2004.
+[nome] - 20 de Julho de 2004.
 
 Centro de Saúde de Paredes e Rebordosa - Unidade de Rebordosa:
 
-Ana Margarida Gonçalves Cunha - 4 de Agosto de 2004.
+[nome] - 4 de Agosto de 2004.
 
-Maria Emília Moreira Cardoso Ferreira - 3 de Agosto de 2004.
+[nome] - 3 de Agosto de 2004.
 
-Maria Filomena Barbosa Ferreira Silva - 3 de Agosto de 2004.
+[nome] - 3 de Agosto de 2004.
 
-Rosa Maria Nunes Ribeiro - 4 de Agosto de 2004.
+[nome] - 4 de Agosto de 2004.
 
 Centro de Saúde de Penafiel e Termas de São Vicente - Unidade de Termas de São Vicente:
 
-Maria Teresa Vieira Pereira Sousa - 17 de Agosto de 2004.
+[nome] - 17 de Agosto de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Modivas:
 
-Maria Celina Faria - 8 de Julho de 2004.
+[nome] - 8 de Julho de 2004.
 
 Centro de Saúde de Valongo:
 
-Maria Antonieta Santos Marques - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
 14 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -750,7 +752,7 @@ e) Realizar o diagnóstico das necessidades do concelho nesta área, programar a
 
 f) Executar as ações no âmbito da competência administrativa do município no que se refere às escolas do ensino secundário, básico e de educação pré-escolar;
 
-g) Assegurar a gestão processual dos prémios “Rebelo Moniz” e “Eça de Queirós”;
+g) Assegurar a gestão processual dos prémios “[nome]” e “Eça de Queirós”;
 
 h) Organizar, manter e desenvolver a rede de transportes escolares, assegurando a respetiva gestão;
 

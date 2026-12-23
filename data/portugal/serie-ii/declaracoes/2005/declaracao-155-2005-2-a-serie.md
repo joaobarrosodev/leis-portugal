@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 155/2005 (2.ª série)
 
-Declaração n.º 155/2005 (2.ª série). - Para os devidos efeitos se declara que Maria Helena Teixeira da Costa Sousa, Maria Teresa Soares de Magalhães Noval e Maria da Conceição Figueira dos Santos, assistentes administrativas do quadro de pessoal do Ministério da Educação, e Fernanda Margarida Brandão Rocha da Purificação, do QPE, classificadas respectivamente em 8.º, 9.º, 10.º e 7.º lugares, com vínculo à Administração Pública, não pertencentes ao quadro do Instituto de Acção Social das Forças Armadas, no concurso interno geral de acesso para assistente administrativo principal do quadro de pessoal civil do Instituto de Acção Social das Forças Armadas, aberto por aviso publicado no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2005, desistiram da sua nomeação.
+Declaração n.º 155/2005 (2.ª série). - Para os devidos efeitos se declara que [nome], [nome], assistentes administrativas do quadro de pessoal do Ministério da Educação, e [nome], do QPE, classificadas respectivamente em 8.º, 9.º, 10.º e 7.º lugares, com vínculo à Administração Pública, não pertencentes ao quadro do Instituto de Acção Social das Forças Armadas, no concurso interno geral de acesso para assistente administrativo principal do quadro de pessoal civil do Instituto de Acção Social das Forças Armadas, aberto por aviso publicado no Diário da República, 2.ª série, n.º 47, de 25 de Fevereiro de 2005, desistiram da sua nomeação.
 
 22 de Junho de 2005. - O Chefe da Repartição de Recursos Humanos, Carlos Eduardo dos Santos Costa e Melo, COR ART.

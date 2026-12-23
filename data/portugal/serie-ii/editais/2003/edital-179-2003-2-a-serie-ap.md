@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ Torna público que, sob proposta da Câmara Municipal, aprovada em reunião de 1
 
 Para constar se lavrou este e outros de igual teor que vão ser afixados nos lugares públicos e de estilo deste município.
 
-E eu, Maria Manuela Ferreira Bessa, chefe de repartição, o subscrevi.
+E eu, [nome], chefe de repartição, o subscrevi.
 
 30 de Dezembro de 2002. - O Presidente da Câmara, Valentim dos Santos de Loureiro.
 
@@ -400,7 +402,7 @@ j) U - é o coeficiente relacionado com a utilização prevista para a(s) unidad
 
 l) L - é o coeficiente que traduz a influência da localização da operação urbanística em áreas geográficas diferenciadas, o qual tomará os seguintes valores:
 
-1 - Nas freguesias de Baguim, Fânzeres, Gondomar (São Cosme), Rio Tinto e Valbom;
+1 - Nas freguesias de Baguim, Fânzeres, Gondomar (São Cosme), Rio [nome];
 
 0.75 - nas freguesias de Jovim e São Pedro da Cova;
 
@@ -486,7 +488,7 @@ I = 0.75 nas zonas industriais ou de armazenagem.
 
 L - é o coeficiente que traduz a influência da localização da operação urbanística em áreas geográficas diferenciadas, o qual tomará os seguintes valores:
 
-1 - nas freguesias de Baguim, Fânzeres, Gondomar (São Cosme), Rio Tinto e Valbom;
+1 - nas freguesias de Baguim, Fânzeres, Gondomar (São Cosme), Rio [nome];
 
 0.75 - nas freguesias de Jovim e São Pedro da Cova;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1697/2000 - AP. - Por deliberações dos conselhos de administração das Administrações Regionais do Centro e de Lisboa e Vale do Tejo de 26 de Julho e de 3 de Agosto de 2000, respectivamente:
 
-Palmira Cardoso Pinto Martins, auxiliar de acção médica do quadro de pessoal do Subgrupo Hospitalar Capuchos/Desterro - autorizada a transferência para idêntico lugar do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das anteriores funções à data de início de funções neste Hospital.
+[nome], auxiliar de acção médica do quadro de pessoal do Subgrupo Hospitalar Capuchos/Desterro - autorizada a transferência para idêntico lugar do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das anteriores funções à data de início de funções neste Hospital.
 
-Maria de Fátima Santos Januário, auxiliar de acção médica do quadro de pessoal do Hospital de Torres Vedras - autorizada a requisição para o Hospital de São Teotónio - Viseu, com a categoria de auxiliar de acção médica.
+[nome], auxiliar de acção médica do quadro de pessoal do Hospital de Torres Vedras - autorizada a requisição para o Hospital de São Teotónio - Viseu, com a categoria de auxiliar de acção médica.
 
 (Isentas de visto do Tribunal de Contas.)
 

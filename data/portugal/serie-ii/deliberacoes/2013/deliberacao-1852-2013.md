@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ António Manuel da Cruz Serra, Reitor, que preside;
 
 João Manuel Pardal Barreiros, Vice-Reitor;
 
-Ana Maria Nunes Maduro Barata Marques, Administradora;
+[nome], Administradora;
 
-Luís Lameiro Santos, Diretor do Departamento de Estratégia e Relações Externas;
+[nome], Diretor do Departamento de Estratégia e Relações Externas;
 
-Hermínio Adães Ribeiro, Diretor do Departamento de Gestão de Recursos Financeiros.
+[nome], Diretor do Departamento de Gestão de Recursos Financeiros.
 
 3 - Determinar que todas as ordens de pagamento que se enquadrem no âmbito da presente deliberação devem, obrigatoriamente, ser assinadas em conjunto, por dois membros do Conselho de Gestão.
 

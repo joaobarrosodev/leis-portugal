@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 8/2003
 
-Deliberação n.º 8/2003. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados em anexo ao [Decreto-Lei n.º 227/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2002-425887), de 30 de Outubro, da Resolução do Conselho de Ministros n.º 76-B/2002, de 7 de Novembro, na sequência da deliberação do conselho de administração tomada em reunião realizada em 11 de Dezembro de 2002, são delegadas nos directores assessores da administração das áreas funcionais do planeamento e desenvolvimento, de projectos e empreendimentos, da conservação, exploração e segurança rodoviária, das concessões e das obras de arte e estruturas especiais, respectivamente, engenheiro José Monteiro Meliço, engenheiro João Albino Correia Grade, engenheiro José Emídio Modesto de Oliveira e engenheiro Rui Manuel Esteves da Costa Manteigas, no âmbito das unidades funcionais e das respectivas estruturas, estabelecidas pela Ordem de Serviço n.º 05/2002/CA, do IEP, de 18 de Novembro, as competências para a prática dos seguintes actos:
+Deliberação n.º 8/2003. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados em anexo ao [Decreto-Lei n.º 227/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2002-425887), de 30 de Outubro, da Resolução do Conselho de Ministros n.º 76-B/2002, de 7 de Novembro, na sequência da deliberação do conselho de administração tomada em reunião realizada em 11 de Dezembro de 2002, são delegadas nos directores assessores da administração das áreas funcionais do planeamento e desenvolvimento, de projectos e empreendimentos, da conservação, exploração e segurança rodoviária, das concessões e das obras de arte e estruturas especiais, respectivamente, engenheiro [nome], engenheiro [nome], engenheiro [nome] e engenheiro [nome], no âmbito das unidades funcionais e das respectivas estruturas, estabelecidas pela Ordem de Serviço n.º 05/2002/CA, do IEP, de 18 de Novembro, as competências para a prática dos seguintes actos:
 
 a) Assinar o expediente, despacho e correspondência relativa a assuntos correntes e da gestão administrativa das respectivas áreas funcionais de coordenação;
 

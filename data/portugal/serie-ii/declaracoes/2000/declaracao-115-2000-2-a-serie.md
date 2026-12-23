@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 115/2000 (2.ª série)
 
-Declaração n.º 115/2000 (2.ª série). - Para os devidos efeitos se declara ineficaz a transferência para o quadro de pessoal da Biblioteca Nacional, a que se refere o despacho (extracto) n.º 4305/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 45, de 25 de Fevereiro de 2000, respeitante a Ana Rita Corte-Real Alves Pereira Teixeira e Silva, técnica superior de 2.ª classe da carreira técnica superior do quadro único de pessoal dos organismos e serviços centrais, regionais e tutelados do Ministério da Educação, por ter recusado aceitar o lugar.
+Declaração n.º 115/2000 (2.ª série). - Para os devidos efeitos se declara ineficaz a transferência para o quadro de pessoal da Biblioteca Nacional, a que se refere o despacho (extracto) n.º 4305/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 45, de 25 de Fevereiro de 2000, respeitante a [nome], técnica superior de 2.ª classe da carreira técnica superior do quadro único de pessoal dos organismos e serviços centrais, regionais e tutelados do Ministério da Educação, por ter recusado aceitar o lugar.
 
 24 de Março de 2000. - O Director de Serviços de Administração Geral, Abel Carlos R. Santos Martins.

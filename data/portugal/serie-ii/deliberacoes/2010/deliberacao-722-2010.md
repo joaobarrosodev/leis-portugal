@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,6 +246,6 @@ e) Autorizar a celebração de acordos ocupacionais.
 
 A presente deliberação produz efeitos a partir do dia 15 de Dezembro de 2009.
 
-Data: 05/04/2010. - Cargo: Directora do Departamento de Gestão e Administração Geral, Nome: Maria Judite de Castro Oliveira.
+Data: 05/04/2010. - Cargo: Directora do Departamento de Gestão e Administração Geral, Nome: [nome].
 
 203142268

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24486-1934-444936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24486-1934-444936
+  content_url: https://files.diariodarepublica.pt/1s/1934/09/21500/17141715.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:49:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3e93f3829d9c539faece8419b5628a37283db4db750516b4e45b4ba1098e652e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:49:15Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24486
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21500/17141715.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21500/17141715.pdf)
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo 0 seguinte:
+
+- Artigo único. O tribunal competente a que se refere 0 artigo 40.º do decreto n.º 16:180, de 25 de Setembro de 1928, é o tribunal ou juízo fiscal a que pertencer o concelho ou bairro da residência dos donos dos animais a que se refere o artigo 35.º daquele diploma, tendo . fôrça exequível a certidão ou auto de verificação do não pagamento das respectivas taxas no prazo estabelecido -pela Direcção Geral dos Serviços Pecuários. Instaurada a execução, as guias de pagamento serão passadas a favor da intendência ou delegação de pecuária da respectiva área.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do.Govêrno da República, 12 de Setembro de 1934. —- AxróNIO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Leovigildo Queimado Franco de Sousa.

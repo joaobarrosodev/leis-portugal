@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,12 +170,12 @@ Presidente - Prof. Doutor João Pedro de Barros, professor-coordenador sem agreg
 
 Vogais efectivos:
 
-Prof. Doutor Mário Miguel Machado Osório Gonçalves, professor associado com agregação do Instituto de Educação e Psicologia da Universidade do Minho.
+Prof. [nome], professor associado com agregação do Instituto de Educação e Psicologia da Universidade do Minho.
 
-Prof. Doutor Saul Neves de Jesus, professor associado com agregação do Departamento de Psicologia da Universidade do Algarve.
+Prof. [nome], professor associado com agregação do Departamento de Psicologia da Universidade do Algarve.
 
-Prof. Doutora Teresa de Vasconcelos, professora-coordenadora sem agregação da Escola Superior de Educação de Lisboa.
+Prof. [nome], professora-coordenadora sem agregação da Escola Superior de Educação de Lisboa.
 
-Vogal suplente - Prof. Doutor Leandro da Silva Almeida, professor catedrático do Instituto de Educação e Psicologia da Universidade do Minho.
+Vogal suplente - Prof. [nome], professor catedrático do Instituto de Educação e Psicologia da Universidade do Minho.
 
 6 de Setembro de 2002. - O Presidente, João Pedro de Barros.

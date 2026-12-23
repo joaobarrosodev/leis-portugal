@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:690418:por
 title: Decreto n.º 14117
 short_title: null
-summary: Determina que ao professor Dr. Tomás de Melo Breyner, encarregado da regência do curso trimestral de sifiligrafia
-  da Faculdade de Medicina da Universidade de Lisboa, sejam abonados os vencimentos em dívida, a partir do ano lectivo de
-  1922-1923
+summary: Determina que ao professor Dr. [nome], encarregado da regência do curso trimestral de sifiligrafia da Faculdade de
+  Medicina da Universidade de Lisboa, sejam abonados os vencimentos em dívida, a partir do ano lectivo de 1922-1923
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1231/2011
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 1346/2011, no Diário da República, 2.ª série, n.º 128, de 6 de Julho de 2011, a p. 28 409, rectifica-se que onde se lê «DRA. MARIA CRISTINA FLORA SANTOS, Juíza de direito do Tribunal Tributário de Lisboa, em acumulação de serviço no Tribunal Administrativo e Fiscal do Funchal (área tributária) - dada por finda a referida acumulação de serviço, com efeitos a 30 de Junho de 2011» deve ler-se «Dr.ª Maria Cristina Flora Santos, juíza de direito do Tribunal Tributário de Lisboa, em acumulação de serviço no Tribunal Administrativo e Fiscal do Funchal (área tributária) - dada por finda a referida acumulação de serviço, com efeitos a partir de 12 de Julho de 2011» e onde se lê «DR. HÉLDER FRAZÃO VIEIRA BONITO, juiz de direito do Tribunal Administrativo e Fiscal de Leiria, em acumulação de serviço no Tribunal Administrativo e Fiscal do Funchal (área administrativa) - dada por finda a referida acumulação de serviço, com efeitos a 30 de Junho de 2011» deve ler-se «Dr. Hélder Frazão Vieira Bonito, juiz de direito do Tribunal Administrativo e Fiscal de Leiria, em acumulação de serviço no Tribunal Administrativo e Fiscal do Funchal (área administrativa) - dada por finda a referida acumulação de serviço, com efeitos a partir de 12 de Julho de 2011».
+Por ter saído com inexactidão a deliberação (extracto) n.º 1346/2011, no Diário da República, 2.ª série, n.º 128, de 6 de Julho de 2011, a p. 28 409, rectifica-se que onde se lê «DRA. [nome], Juíza de direito do Tribunal Tributário de Lisboa, em acumulação de serviço no Tribunal Administrativo e Fiscal do Funchal (área tributária) - dada por finda a referida acumulação de serviço, com efeitos a 30 de Junho de 2011» deve ler-se «Dr.ª [nome], juíza de direito do Tribunal Tributário de Lisboa, em acumulação de serviço no Tribunal Administrativo e Fiscal do Funchal (área tributária) - dada por finda a referida acumulação de serviço, com efeitos a partir de 12 de Julho de 2011» e onde se lê «DR. [nome], juiz de direito do Tribunal Administrativo e Fiscal de Leiria, em acumulação de serviço no Tribunal Administrativo e Fiscal do Funchal (área administrativa) - dada por finda a referida acumulação de serviço, com efeitos a 30 de Junho de 2011» deve ler-se «Dr. [nome], juiz de direito do Tribunal Administrativo e Fiscal de Leiria, em acumulação de serviço no Tribunal Administrativo e Fiscal do Funchal (área administrativa) - dada por finda a referida acumulação de serviço, com efeitos a partir de 12 de Julho de 2011».
 
 29 de Julho de 2011. - O Presidente, Lúcio Alberto de Assunção Barbosa.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:186708:por
 title: Decreto n.º 29943
 short_title: null
-summary: Abre um crédito para pagamento de indemnização a Fernando Guedes da Silva e espôsa, fixada por sentença do Tribunal
-  da Relação do Pôrto de 28 de Janeiro de 1939
+summary: Abre um crédito para pagamento de indemnização a [nome] e espôsa, fixada por sentença do Tribunal da Relação do Pôrto
+  de 28 de Janeiro de 1939
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

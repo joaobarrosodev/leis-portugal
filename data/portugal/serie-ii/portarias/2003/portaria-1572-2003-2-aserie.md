@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ d) Coníferas: espécies florestais da família das gimnospérmicas, designadas 
 
 e) Coníferas destinadas à plantação: plantas de viveiro de espécies coníferas destinadas a serem plantadas ou replantadas;
 
-f) Coníferas hospedeiras: árvores de coníferas dos géneros Abies Mill., Cedrus Trew, Larix Mill., Picea A. Dietr., Pinus L., Pseudotsuga Carr. e Tsuga Carr., com excepção dos seus frutos e sementes;
+f) Coníferas hospedeiras: árvores de coníferas dos géneros Abies Mill., Cedrus Trew, Larix Mill., Picea A. Dietr., Pinus L., Pseudotsuga [nome]. e [nome]., com excepção dos seus frutos e sementes;
 
 g) Constatação ou medida oficial: verificação efectuada ou medida adoptada por inspector fitossanitário, destinada à emissão de passaporte fitossanitário ou de certificado fitossanitário, nos termos do [Decreto-Lei n.º 14/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-1999-486163), de 12 de Janeiro, com as alterações introduzidas pelos Decretos-Leis n.os [517/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/517-1999-627033), de 4 de Dezembro, [63/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2000-522802), de 19 de Abril, [160/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2000-314421), de 27 de Julho, [269/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2001-621168), de 6 de Outubro, [172/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2002-197359), de 25 de Julho, [142/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2003-667118), de 2 de Julho, e [231/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2003-493696), de 27 de Setembro;
 
@@ -400,7 +402,7 @@ Montijo ... Todas.
 
 Palmela ... Todas.
 
-Salvaterra de Magos ... Foros de Salvaterra e Salvaterra de Magos.
+Salvaterra de Magos ... [nome].
 
 Santiago do Cacém ... São Francisco da Serra, Santo André, Santa Cruz, São Bartolomeu da Serra e Santiago do Cacém.
 

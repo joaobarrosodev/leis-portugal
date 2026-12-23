@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8601-1937-422580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8601-1937-422580
+  content_url: https://files.diariodarepublica.pt/1s/1937/01/01700/00450045.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:17:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2a3a24475360aa7e89f2696b05b944390e94ee87de68b097c8852baf4aa60d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:17:07Z'
+  checked_at: '2026-12-23T14:49:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8601
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/01/01700/00450045.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/01/01700/00450045.pdf)
+
+Competindo aos comerciantes agremiados no Grémio do Comércio de Exportação de Vinhos a expedição para as ilhas adjacentes dos vinhos e seus derivados, e tendo-se suscitado dúvidas sôbre os organismos corporativos aos quais incumbe a cobrança da taxa para a Federação dos Vinicultores do Centro e Sul de Portugal, em harmonia com o disposto no decreto-lei n.º 26:317, de 30 de Janeiro de 1936, relativamente ao vinho expedido com despacho de cabotagem pelos portos do continente:
+
+Manda o Ctovêrno da República Portuguesa, pelo Ministro do Comércio e Indústria, esclarecer que é da competência do Grémio do Comércio de Exportação de Vinhos a cobrança da taxa relativa às quantidades de vinhos e seus derivados expedidos com despacho de cabotagem para as ilhas adjacentes e que é da competência do Grémio «los Armazenistas de Vinhos a cobrança da mesma taxa no caso de despachos de cabotagem para os portos do continente.
+
+Ministério do Comércio e Indústria, 21 de Janeiro de 1937. — O Ministro do Comércio e Indústria, Pedro Teotónio Pereira.

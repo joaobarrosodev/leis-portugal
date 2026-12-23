@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7937-1921-579753
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7937-1921-579753
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/25700/15811582.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:18:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e60bd7c959140bc873fd72fe3348fcce985adb17db784c2bedfc6a951abfd6ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:18:42Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7937
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25700/15811582.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25700/15811582.pdf)
+
+Considerando que, pelo decreto n.º 724, publicado no Diário do Govêrno n.º 133, 1.º sério, de 4 db Agosto de 1914, foi cedido à Câmara Municipal de Tondela, distrito de Viseu, para instalação de uma escola oficial e residência da respectiva professora, a antiga residência paroquial da freguesia de Tondela; mas
+
+Considerando que a cessionária não deu ao prédio a aplicação consignada no decreto, mas que o deixou arruinar;
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 112.º da lei de 20 de Abril de 1911:
+
+Hei por bem decretar que seja anulado o referido de-' creto n.º 724, de 4 de Agosto de 1914, cedendo à Camara Municipal de Tondela o antigo presbitério da freguesia de Tonda, e que êste seja definitivamente encorporado na Fazenda Nacional.
+
+| Paços do Govêrno da Répública, 15 de Dezembro de 1921. — AnrónIO JosÉ DE ALMEIDA — Vasco Guedes de Vasconcelos.

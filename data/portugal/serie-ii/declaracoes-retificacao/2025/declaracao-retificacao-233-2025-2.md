@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ deve ler-se:
 
 «Presidente: Martinho Magno Martins, Vereador da Câmara Municipal de Vinhais;
 
-1.º Vogal: Pedro António Pereira dos Santos, Dirigente Intermédio de 3.º grau, em regime de substituição, da Unidade de Ambiente e Mobilidade;
+1.º Vogal: [nome], Dirigente Intermédio de 3.º grau, em regime de substituição, da Unidade de Ambiente e Mobilidade;
 
-2.º Vogal: Samuel Fidalgo Salgado, Dirigente Intermédio de 4.º grau, em regime de substituição, do Serviço de Desenvolvimento e Cooperação Social.»
+2.º Vogal: [nome], Dirigente Intermédio de 4.º grau, em regime de substituição, do Serviço de Desenvolvimento e Cooperação Social.»
 
 24 de fevereiro de 2025. - O Presidente da Câmara Municipal, Luís dos Santos Fernandes.
 

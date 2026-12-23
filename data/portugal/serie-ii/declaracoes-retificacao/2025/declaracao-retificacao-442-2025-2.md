@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 7684/2025/2](https://diario
 
 Onde se lê:
 
-«Foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, em período experimental de cinco anos, com o Doutor Ricardo João Luís Marques Correia, como Professor Adjunto, ao abrigo do n.º 1 do artigo 10B, do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678) de 01 de julho, e [Decreto-Lei n.º 207/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490) de 31 de agosto, para o exercício de funções na Escola Superior de Tecnologia e Gestão de Viseu, com efeitos à data de 17-02-2025 posicionada no escalão 1, índice 185 da tabela remuneratória do pessoal docente do ensino superior politécnico, em regime de tempo integral e exclusividade.»
+«Foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, em período experimental de cinco anos, com o Doutor [nome], como Professor Adjunto, ao abrigo do n.º 1 do artigo 10B, do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678) de 01 de julho, e [Decreto-Lei n.º 207/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490) de 31 de agosto, para o exercício de funções na Escola Superior de Tecnologia e Gestão de Viseu, com efeitos à data de 17-02-2025 posicionada no escalão 1, índice 185 da tabela remuneratória do pessoal docente do ensino superior politécnico, em regime de tempo integral e exclusividade.»
 
 deve ler-se:
 
-«Foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, em período experimental de cinco anos, com o Doutor Ricardo João Luís Marques Correia, como Professor Adjunto, ao abrigo do n.º 1 do artigo 10B, do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678) de 01 de julho, e [Decreto-Lei n.º 207/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490) de 31 de agosto, para o exercício de funções na Escola Superior de Tecnologia e Gestão de Viseu, com efeitos à data de 17-02-2025 posicionada no escalão 1, índice 185 da tabela remuneratória do pessoal docente do ensino superior politécnico, em regime de tempo integral e sem exclusividade.»
+«Foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, em período experimental de cinco anos, com o Doutor [nome], como Professor Adjunto, ao abrigo do n.º 1 do artigo 10B, do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678) de 01 de julho, e [Decreto-Lei n.º 207/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490) de 31 de agosto, para o exercício de funções na Escola Superior de Tecnologia e Gestão de Viseu, com efeitos à data de 17-02-2025 posicionada no escalão 1, índice 185 da tabela remuneratória do pessoal docente do ensino superior politécnico, em regime de tempo integral e sem exclusividade.»
 
 31 de março de 2025. - A Administradora, Carla Arminda Resende Coimbra.
 

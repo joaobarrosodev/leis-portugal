@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,51 +87,51 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de aspirante a oficial os, cadetes da classe de Técnicos Superiores Navais em Regime de Contrato:
 
-9106110, Pedro Miguel Moreira da Cruz Lóios
+[número], [nome]
 
-9103510, Susana Ribeiro da Mata
+[número], [nome]
 
-9104810, Francisco Alves Segurado
+[número], [nome]
 
-9104610, Pedro José Serrano Gandola
+[número], [nome]
 
-9103010, Teresa Maria Silva Campos
+[número], [nome]
 
-9104210, Diana Rafaela Antunes de Almeida Reis
+[número], [nome]
 
-9105310, Ricardo Filipe Lemos Paiva
+[número], [nome]
 
-9104910, Rui Manuel Fernandes Rodrigues
+[número], [nome]
 
-9105710, Nuno Miguel Monteiro de Almeida Duarte Pereira
+[número], [nome]
 
-9104310, Solange Patrícia Sousa Esteves
+[número], [nome]
 
-9106010, Vítor Hernâni Ferraz dos Santos
+[número], [nome]
 
-9105410, Luís Miguel Malfeito Ferreira Xavier da Cunha
+[número], [nome]
 
-9103610, Joana Daniela Gomes Soares
+[número], [nome]
 
-9105610, Tiago Miguel Dionísio Ala
+[número], [nome]
 
-9104110, Sofia Teixeira Lopes
+[número], [nome]
 
-9104010, Dalila Maria Vale Lemos da Silva
+[número], [nome]
 
-9105210, Vítor Hugo Moniz Camacho
+[número], [nome]
 
-9104710, Nelson Davide Silva Reis
+[número], [nome]
 
-9103110, Helena Maria Ramalho Marques
+[número], [nome]
 
-9103910, Catarina Gabriela Guimarães Mendonça
+[número], [nome]
 
-9105510, Fábio Fernando Santos Mota
+[número], [nome]
 
 que concluíram com aproveitamento o Curso de Formação Básica de Oficiais, em 03 de Dezembro de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda da 9100810 aspirante da classe de Técnicos Superiores Navais em Regime de Contrato Charlene Soel Izaque.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda da [número] aspirante da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 Ministério da Defesa Nacional - Marinha, 28-12-2010. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

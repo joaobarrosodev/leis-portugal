@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ validation:
 
 Regulamento do 2.º Ciclo de Estudos Conducente ao Grau de Mestre em Educação Pré-Escolar e Ensino do 1.º Ciclo do Ensino Básico
 
-Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009, do artigo n.º 140.º n.º 3 de RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, ouvido o Conselho Técnico-Científico, em 04.10.2018, que deu parecer favorável, é aprovado o presente Regulamento pelo Diretor da Escola em 09.10.2018, vem a Associação de Jardins-Escolas João de Deus, Entidade Instituidora da Escola Superior de Educação João de Deus, promover a publicação na 2.ª série do Diário da República, do Regulamento do 2.º Ciclo de Estudos Conducente ao Grau de Mestre em Educação Pré-Escolar e Ensino do 1.º Ciclo do Ensino Básico, da Escola Superior de Educação João de Deus.
+Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009, do artigo n.º 140.º n.º 3 de RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, ouvido o Conselho Técnico-Científico, em 04.10.2018, que deu parecer favorável, é aprovado o presente Regulamento pelo Diretor da Escola em 09.10.2018, vem a Associação de Jardins-Escolas [nome], Entidade Instituidora da Escola Superior de Educação [nome], promover a publicação na 2.ª série do Diário da República, do Regulamento do 2.º Ciclo de Estudos Conducente ao Grau de Mestre em Educação Pré-Escolar e Ensino do 1.º Ciclo do Ensino Básico, da Escola Superior de Educação [nome].
 
 21 de dezembro de 2018. - O Presidente da Direção, António de Deus Ramos Ponces de Carvalho.
 
 ###### Artigo 1.º — Objetivos
 
-Os objetivos dos cursos de Mestrado (2.º Ciclo de Estudos), da Escola Superior de Educação João de Deus (ESEJD), são oferecer uma formação profissional que corresponda a duas finalidades fundamentais:
+Os objetivos dos cursos de Mestrado (2.º Ciclo de Estudos), da Escola Superior de Educação [nome] (ESEJD), são oferecer uma formação profissional que corresponda a duas finalidades fundamentais:
 
 a) Desenvolvimento do conhecimento científico no domínio da Formação de Docentes em geral e na área de especialização em particular (Educação Pré-Escolar e Ensino do 1.º Ciclo do Ensino Básico);
 
@@ -370,7 +372,7 @@ do Ensino Básico
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2019/01/012000000/0239402397.pdf)
 
-Coordenador do Curso: Maria Paula Reis
+Coordenador do Curso: [nome]
 
 Educação Pré-Escolar e Ensino do 1.º Ciclo do Ensino Básico
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Deliberação n.º 653/2004
 
-Deliberação n.º 653/2004. - Por deliberação da assembleia geral da sociedade Administração dos Portos do Triângulo e do Grupo Ocidental, S. A., de 22 de Dezembro de 2003, foi levantada a incompatibilidade do engenheiro Francisco José Melo da Silva do cargo de vogal eleito para o conselho de administração desta mesma sociedade, nos termos previstos no n.º 3 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, alterada pela [Lei n.º 28/95](https://diariodarepublica.pt/dr/detalhe/lei/28-1995-434626), de 18 de Agosto, e com os fundamentos que abaixo se transcrevem da acta n.º 2/2003:
+Deliberação n.º 653/2004. - Por deliberação da assembleia geral da sociedade Administração dos Portos do Triângulo e do Grupo Ocidental, S. A., de 22 de Dezembro de 2003, foi levantada a incompatibilidade do engenheiro [nome] do cargo de vogal eleito para o conselho de administração desta mesma sociedade, nos termos previstos no n.º 3 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407), de 26 de Agosto, alterada pela [Lei n.º 28/95](https://diariodarepublica.pt/dr/detalhe/lei/28-1995-434626), de 18 de Agosto, e com os fundamentos que abaixo se transcrevem da acta n.º 2/2003:
 
-"a) É do conhecimento público que as ditas funções de perito avaliador que o engenheiro Francisco José Melo da Silva vem exercendo tanto no sector bancário como judiciário na área de jurisdição da ilha do Faial, onde é residente, radicam essencialmente no seu reconhecido mérito profissional (sustentado na elevada valia técnica e probidade) não havendo por parte das entidades a quem presta este tipo de serviço a mínima intenção, tão pouco o interesse em dispensá-lo da continuidade desta sua actividade, contrariando inclusive a vontade por ele manifestada.
+"a) É do conhecimento público que as ditas funções de perito avaliador que o engenheiro [nome] vem exercendo tanto no sector bancário como judiciário na área de jurisdição da ilha do Faial, onde é residente, radicam essencialmente no seu reconhecido mérito profissional (sustentado na elevada valia técnica e probidade) não havendo por parte das entidades a quem presta este tipo de serviço a mínima intenção, tão pouco o interesse em dispensá-lo da continuidade desta sua actividade, contrariando inclusive a vontade por ele manifestada.
 
 E porque não descortinam nesta ilha outros profissionais, como técnicos que possa proficientemente suprir estes seus serviços, torna-se imperioso concluir pela relevância social do seu contributo neste específico domínio, importando não o interromper.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31419-1941-358083
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31419-1941-358083
+  content_url: https://files.diariodarepublica.pt/1s/1941/07/17100/06560656.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:14:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2847a8a36d2bf364516ac346aef09afbf38ef5fd024ebe9df223db1dd6c2f582
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:14:51Z'
+  checked_at: '2026-12-23T14:48:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31419
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/07/17100/06560656.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/07/17100/06560656.pdf)
+
+O govêrno da colónia de Cabo Verde, expondo as di. ficuldades algumas vezes existentes de encontrar individuos que possam desempenhar os cargos de substitutos dos magistrados judiciais e do Ministério Público, pondera a conveniência do ôsses cargos poderem ser exercidos pelos administradores dos concelhos :
+
+. Ouvido o Conselho do Império Colonial, êste não só emitiu voto favorável, como sugere que a medida. seja extensiva a todas as colónias ;
+
+Considerando - que os administradores de concelho, como os de circunscrição, são já autoridades judiciais pelo desempenho das funções de juízes instrutores, que lhos são incumbidas pelos artigos 49.º e 61.º, n.º 2.º, da Reforma Administrativa Ultramarina ;
+
+Convindo assim exceptuar, quando for de interêsse público, o exercício das referidas funções de substitutos da regra do artigo 210.º da Reforma Administrativa UÍtramarina, como permite a parte final do mesmo artigo;
+
+Tendo em vista O disposto no artigo 28.º do Acto Colonial e usando da faculdade conferida pelo artigo 10.º da Carta Orgânica do Império, o Ministro das Colónias decreta e eu promulgo o seguinte :
+
+Artigo único. Em casos de necessidade do serviço público podem os administradores de circunscrição ou do concelho, cumulativamente com as funções do seu cargo, desempenhar as funções de substitutos dos magistrados judiciais ou do Ministério Público.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no « Boletim Oficial» de todas as colónias.
+
+Paços do-ftovêrno.da República, 25 de Julho de 1941, — ANTÓNIO ÓSCAR DE Fragoso Carmoxa — António de Oliveira Salazar — Francisco José Vieira Machado. WOOOPOOODOOGOSGOVODOCODOLDODOGCODO LDO

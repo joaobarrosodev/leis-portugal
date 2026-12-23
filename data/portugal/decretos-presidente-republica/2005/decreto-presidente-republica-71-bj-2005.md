@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597545:por
 title: Decreto do Presidente da República n.º 71-BJ/2005
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Warley Jardim de Oliveira
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Warley Jardim de Oliveira, de 28 anos de idade, no processo n.º 821/02.0PECSC, do 2.º Juízo de Competência Criminal do Tribunal Judicial de Oeiras, é revogada, por indulto, por razões de socialização e humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 28 anos de idade, no processo n.º [número], do 2.º Juízo de Competência Criminal do Tribunal Judicial de Oeiras, é revogada, por indulto, por razões de socialização e humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

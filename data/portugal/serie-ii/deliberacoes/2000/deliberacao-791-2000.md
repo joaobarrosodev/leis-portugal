@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 791/2000. - Por deliberação de 2 de Junho de 2000 do conselho de administração do IFT - Instituto de Financiamento e Apoio ao Turismo, no uso da competência subdelegada pelo Secretário de Estado do Turismo, nos termos da alínea i) do despacho n.º 9954/2000, publicado no Diário da República, 2.ª série, de 16 de Maio de 2000:
 
-Marta Maria de Albuquerque Alter Palhinha, técnica superior principal do quadro de pessoal do IFT - autorizada a passar à situação de licença sem vencimento de longa duração, com efeitos a partir de 6 de Maio de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior principal do quadro de pessoal do IFT - autorizada a passar à situação de licença sem vencimento de longa duração, com efeitos a partir de 6 de Maio de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Junho de 2000. - Pelo Conselho de Administração, (Assinaturas ilegíveis.)

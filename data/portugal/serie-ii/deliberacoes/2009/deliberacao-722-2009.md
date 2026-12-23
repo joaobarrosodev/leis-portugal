@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1350748:por
 title: Deliberação n.º 722/2009
 short_title: null
-summary: Nomeado adjunto do enfermeiro-director o enfermeiro-chefe João Alberto Lança Fragoso
+summary: Nomeado adjunto do enfermeiro-director o enfermeiro-chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E.P.E. de 3 de Março de 2009:
 
-João Alberto Lança Fragoso, enfermeiro chefe do Centro de Saúde de Castro Verde, nomeado em Comissão de Serviço como Adjunto do Enfermeiro Director para a área dos Centros de Saúde que integram a Unidade Local de Saúde do Baixo Alentejo, E.P.E. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro chefe do Centro de Saúde de Castro Verde, nomeado em Comissão de Serviço como Adjunto do Enfermeiro Director para a área dos Centros de Saúde que integram a Unidade Local de Saúde do Baixo Alentejo, E.P.E. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Março de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.

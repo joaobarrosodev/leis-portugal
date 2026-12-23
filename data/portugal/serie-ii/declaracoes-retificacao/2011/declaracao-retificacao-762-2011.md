@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,47 +95,47 @@ Nos termos do n.º 2 do artigo 35.º da [Portaria n.º 83-A/2009](https://diario
 
 Assim, onde se lê:
 
-«12.º Carla Isabel Rodrigues Nunes 10,78
+«12.º [nome] 10,78
 
-12.º Carlos Manuel Marques da Silva 10,78
+12.º [nome] 10,78
 
-12.º Maria Alexandra Roxo Salvado Baptista 10,78
+12.º [nome] 10,78
 
-12.º Vera Cristina Peres Valente Ramos 10,78
+12.º [nome] 10,78
 
-16.º Maria Eugenia Mendes Rodrigues Manso 10,60
+16.º [nome] 10,60
 
-16.º Maria Manuela Prata Rosa Ramos 10,60
+16.º [nome] 10,60
 
-16.º Susana Maria Xavier Antunes 10,60
+16.º [nome] 10,60
 
-19.º Andreia Catarina Pinheiro Antunes 10,43
+19.º [nome] 10,43
 
-19.º Mariyana Georgieva Ivanova 10,43
+19.º [nome] 10,43
 
-19.º Sofia Farinha Martins 10,43»
+19.º [nome] 10,43»
 
 deve ler-se:
 
-«12.º Maria Alexandra Roxo Salvado Baptista 10,78
+«12.º [nome] 10,78
 
-13.º Carla Isabel Rodrigues Nunes 10,78
+13.º [nome] 10,78
 
-14.º Vera Cristina Peres Valente Ramos 10,78
+14.º [nome] 10,78
 
-15.º Carlos Manuel Marques da Silva 10,78
+15.º [nome] 10,78
 
-16.º Maria Eugenia Mendes Rodrigues Manso 10,60
+16.º [nome] 10,60
 
-17.º Susana Maria Xavier Antunes 10,60
+17.º [nome] 10,60
 
-18.º Maria Manuela Prata Rosa Ramos 10,60
+18.º [nome] 10,60
 
-19.º Sofia Farinha Martins 10,43
+19.º [nome] 10,43
 
-20.º Andreia Catarina Pinheiro Antunes 10,43
+20.º [nome] 10,43
 
-21.º Mariyana Georgieva Ivanova 10,43»
+21.º [nome] 10,43»
 
 A presente lista encontra-se disponível para consulta na página electrónica, em www.cm-castelobranco.pt e afixada no átrio dos Paços do Município.
 

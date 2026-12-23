@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 288/2005
 
-Deliberação n.º 288/2005. - Nos termos e para os efeitos previstos no n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, por deliberação do conselho de administração de 9 de Fevereiro de 2005, foi homologada a acta única do júri designado para avaliação curricular da assistente de radiologia Maria José da Costa Clemente, a qual confere as condições necessárias e exigidas para a progressão desta médica a assistente graduada de radiologia, da carreira hospitalar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 288/2005. - Nos termos e para os efeitos previstos no n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, por deliberação do conselho de administração de 9 de Fevereiro de 2005, foi homologada a acta única do júri designado para avaliação curricular da assistente de radiologia [nome], a qual confere as condições necessárias e exigidas para a progressão desta médica a assistente graduada de radiologia, da carreira hospitalar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Fevereiro de 2005. - O Vogal Executivo, José Albino e Silva.

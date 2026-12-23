@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1077/2002
 
-Deliberação n.º 1077/2002. - A firma Jaba Farmacêutica, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento OHB12B1, pó e solvente para solução injectável, 5 mg/2 ml, concedida em 21 de Julho de 1969, consubstanciada na autorização com o registo n.º 9226225.
+Deliberação n.º 1077/2002. - A firma [nome], S. A., é titular da autorização de introdução no mercado (AIM) do medicamento OHB12B1, pó e solvente para solução injectável, 5 mg/2 ml, concedida em 21 de Julho de 1969, consubstanciada na autorização com o registo n.º 9226225.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento OHB12B1, pó e solvente para solução injectável, 5 mg/2 ml, na apresentação de ampola, 6 unidades.
 
-Assim, a pedido da sociedade Jaba Farmacêutica, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento OHB12B1, pó e solvente para solução injectável, 5 mg/2 ml, consubstanciada no registo n.º 9226225, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome], S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento OHB12B1, pó e solvente para solução injectável, 5 mg/2 ml, consubstanciada no registo n.º 9226225, e anular o respectivo registo no INFARMED.
 
 27 de Maio de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

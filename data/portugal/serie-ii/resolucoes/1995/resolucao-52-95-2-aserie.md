@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,24 @@ relationships:
   date: '1996-10-24'
 - type: amended_by
   target: pt:dre:1216785:por
-  label: "Exonerado Júlio da Piedade Nunes Henriques do cargo de Governador Civil do distrito de Leiria, pela RES.68/96IIS.1996.11.21.PCM,\
-    \ DR.IIS [282] de 06/Dez/1996\0\0"
+  label: "Exonerado [nome] do cargo de Governador Civil do distrito de Leiria, pela RES.68/96IIS.1996.11.21.PCM, DR.IIS [282]\
+    \ de 06/Dez/1996\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/68-1996-1216785
   date: '1996-11-21'
 - type: amended_by
   target: pt:dre:3241002:por
-  label: "Exonerado António Manuel do Carmo Saleiro pela RES.119/97(2ªSÉRIE).1997.11.27.PCM, DR.IIS [287] de 1997.12.13\0\0"
+  label: "Exonerado [nome] pela RES.119/97(2ªSÉRIE).1997.11.27.PCM, DR.IIS [287] de 1997.12.13\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/119-1997-3241002
   date: '1997-11-27'
 - type: amended_by
   target: pt:dre:1982250:por
-  label: "Exonerado Victor Manuel Bento Baptista, pelo RES.126/99(2ªSÉRIE).1999.08.26.PCM DR.IIS [210] DE 08/SET/1999\0\0"
+  label: "Exonerado [nome], pelo RES.126/99(2ªSÉRIE).1999.08.26.PCM DR.IIS [210] DE 08/SET/1999\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/126-1999-1982250
   date: '1999-08-26'
 - type: amended_by
   target: pt:dre:2689904:por
-  label: "Exonerados Antero Gaspar de Paiva Vieira, Pedro Bacelar de Vasconcelos, Guilhermino Augusto Paz Dias, José de Sampaio\
-    \ Lopes, Henrique António de Oliveira Troncho, Joaquim Américo Fialho Anastácio, Fernando Henriques Lopes, Alberto Manuel\
-    \ Avelino, João Galinha Barreto, Carlos Jorge da Costa Barral, Alberto Marques Antunes, Alberto Marques de Oliveira e\
-    \ Silva, Artur João Lourenço Vaz, João Luís da Inês Vaz, António Alberto Almada Guerra e Raul Fernando Sousela da Costa\
-    \ Brito pela RES.150/99(2ªSÉRIE).1999.11.11.PCM, DR.IIS [279] de 30/Nov/1999\0\0"
+  label: "Exonerados [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome],\
+    \ [nome], [nome] pela RES.150/99(2ªSÉRIE).1999.11.11.PCM, DR.IIS [279] de 30/Nov/1999\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/150-1999-2689904
   date: '1999-11-11'
 article_structure:

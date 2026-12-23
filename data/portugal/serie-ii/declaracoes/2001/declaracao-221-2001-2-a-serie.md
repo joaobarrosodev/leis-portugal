@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 221/2001 (2.ª série)
 
-Declaração n.º 221/2001 (2.ª série). - Por se ter verificado uma incorrecção na lista de admissão de candidatos ao concurso externo para vigilante da natureza, a que se refere o Diário da República, 2.ª série, n.º 127, de 1 de Junho de 2001, em relação ao candidato identificado sob o número da ordem 150, Pedro Miguel Geraldes da Silva Pereira, nas colunas "CT" e "AC" onde se lê "S" e "A" deve ler-se "N" e "E", respectivamente.
+Declaração n.º 221/2001 (2.ª série). - Por se ter verificado uma incorrecção na lista de admissão de candidatos ao concurso externo para vigilante da natureza, a que se refere o Diário da República, 2.ª série, n.º 127, de 1 de Junho de 2001, em relação ao candidato identificado sob o número da ordem 150, [nome], nas colunas "CT" e "AC" onde se lê "S" e "A" deve ler-se "N" e "E", respectivamente.
 
 21 de Junho de 2001. - O Presidente do Júri, José Marques Moreira.

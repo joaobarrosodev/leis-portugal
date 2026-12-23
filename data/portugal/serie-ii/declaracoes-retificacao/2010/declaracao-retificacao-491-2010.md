@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 491/2010
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 3322/2009, publicada no Diário da República, 2.ª série, n.º 242, de 16 de Dezembro de 2009, rectifica-se que onde se lê: «Severino de Carvalho Oliveira, Paulo Jorge Freire Calado, Jorge Alberto Gomes Simões» deve ler-se «Severino de Carvalho Oliveira, Paulo Jorge Freira Calado, Rui Manuel Lopes Zacarias, Jorge Alberto Gomes Simões».
+Por ter saído com inexactidão a deliberação (extracto) n.º 3322/2009, publicada no Diário da República, 2.ª série, n.º 242, de 16 de Dezembro de 2009, rectifica-se que onde se lê: «[nome], [nome], [nome]» deve ler-se «[nome], [nome], [nome], [nome]».
 
-26 de Fevereiro de 2010. - O Delegado Regional, António Carlos de Paiva Ramalheira.
+26 de Fevereiro de 2010. - O Delegado Regional, [nome].
 
 202992508

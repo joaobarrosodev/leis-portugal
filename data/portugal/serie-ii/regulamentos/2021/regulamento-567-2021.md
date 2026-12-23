@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -368,7 +370,7 @@ O FP-I3ID possui uma área dedicada à informação e divulgação das suas ativ
 
 1 - O FP-I3ID, enquanto unidade orgânica gestora das atividades de I&D.i tuteladas pela Fundação Ensino e Cultura Fernando Pessoa (FFP), concretizará, no prazo máximo de noventa dias, a integração das duas unidades de investigação já em funcionamento na UFP - o FP-ENAS e o FP-B2S - promovendo a adequação dos seus regulamentos e da sua orgânica interna ao presente regulamento interno, no respeito pelas normas da FCT que lhes são aplicadas.
 
-2 - Todas as unidades, centros, laboratórios, observatórios, núcleos, grupos ou gabinetes de investigação científica inorgânica, existentes atualmente na UFP, apresentarão ao diretor do FP-I3ID, no mesmo prazo de noventa dias, e com vista à análise da cessação da sua atividade ou da sua integração, enviarão ao gabinete técnico de apoio à gestão do FP-I3ID (i3id@fundacaofernandopessoa.pt) um relatório do qual constem, pelo menos, as seguintes informações: data de constituição, investigadores internos e/ou externos, unidade orgânica de ensino a que pertencem, atividade desenvolvida e/ou em desenvolvimento.
+2 - Todas as unidades, centros, laboratórios, observatórios, núcleos, grupos ou gabinetes de investigação científica inorgânica, existentes atualmente na UFP, apresentarão ao diretor do FP-I3ID, no mesmo prazo de noventa dias, e com vista à análise da cessação da sua atividade ou da sua integração, enviarão ao gabinete técnico de apoio à gestão do FP-I3ID ([número]) um relatório do qual constem, pelo menos, as seguintes informações: data de constituição, investigadores internos e/ou externos, unidade orgânica de ensino a que pertencem, atividade desenvolvida e/ou em desenvolvimento.
 
 ###### Artigo 19.º — Dúvidas e omissões
 

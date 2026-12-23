@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:3472
 title: Autorização da CNPD n.º 37/2007
 short_title: null
-summary: ISABEL MARIA DOS SANTOS PAIS LOUREIRO DIAS — Tese de mestrado, Alunos, ensino básico
+summary: '[nome] — Tese de mestrado, Alunos, ensino básico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ISABEL MARIA DOS SANTOS PAIS LOUREIRO DIAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc 3129/06
 AUTORIZAÇÃO N° 37 /07 1. O Pedido
-Isabel Maria dos Santos Pais Loureiro Dias, professora da Escola Básica dos 2° e 3° Ciclos da Escola Básica Santa Isabel, em Coimbra, vem solicitar autorização para tratamento dos dados respeitantes à investigação necessária para a sua tese de mestrado, dedicada ao tema iO Treino de Relaxamento como Potenciador do Sucesso Escolar em
+[nome], professora da Escola Básica dos 2° e 3° Ciclos da Escola Básica Santa Isabel, em Coimbra, vem solicitar autorização para tratamento dos dados respeitantes à investigação necessária para a sua tese de mestrado, dedicada ao tema iO Treino de Relaxamento como Potenciador do Sucesso Escolar em
 Crianças do 3° Ciclo do Ensino Básico".
 b) Os dados serão obtidos através da resposta a três questionários, a ser propostos, respectivamente, a alunos, pais e professores.
 A interessada afirma que garantirá a confidencialidade das respostas, que serão apenas do seu conhecimento.
@@ -121,7 +121,7 @@ Visto estarem em causa dados sensíveis, devem ser respeitadas as medidas de seg
 3. Autorização
 Pelos fundamentos expostos, a CNPD decide autorizar o tratamento em causa, ao abrigo dos artigos 7°, n° 1 e 2, 15° e 28°, n°1, al a) da Lei n° 67/98, nos termos seguintes:
 a) Responsável
-Isabel Maria dos Santos Pais Loureiro Dias b) Finalidade
+[nome] b) Finalidade
 Investigação para elaboração de tese de mestrado c) Dados tratados
 As informações sobre características fisiológicas, psíquicas e morais constantes dos questionários anexos à declaração d) Legitimidade
 Consentimento expresso dos titulares ou seus representantes e) Interconexão

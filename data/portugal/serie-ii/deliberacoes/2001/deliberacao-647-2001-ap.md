@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 647/2001 - AP. - Por deliberação de 22 de Novembro de 2000, do conselho de administração da Administração Regional de Saúde do Centro, por delegação:
 
-Luís Manuel Sousa e Oliveira Guerra, licenciado em Sociologia - celebrado contrato de avença, pelo período de um ano, com início em 1 de Novembro de 2000, para proceder a todos os estudos inerentes à elaboração de uma base de dados que permita em qualquer momento obter todos os indicadores sociais, demográficos e económicos. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], licenciado em Sociologia - celebrado contrato de avença, pelo período de um ano, com início em 1 de Novembro de 2000, para proceder a todos os estudos inerentes à elaboração de uma base de dados que permita em qualquer momento obter todos os indicadores sociais, demográficos e económicos. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Fevereiro de 2001. - A Coordenadora Sub-Regional, Maria Hermínia Simões.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 793/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 18 de Março de 2004, proferida por delegação:
 
-José António Duarte Pais Varela - renovada a comissão de serviço no cargo de chefe de divisão de gestão financeira da Sub-Região de Saúde de Viseu, com efeitos a partir de 17 de Maio de 2004.
+[nome] - renovada a comissão de serviço no cargo de chefe de divisão de gestão financeira da Sub-Região de Saúde de Viseu, com efeitos a partir de 17 de Maio de 2004.
 
 31 de Março de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

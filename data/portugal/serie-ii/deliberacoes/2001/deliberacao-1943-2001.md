@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1943/2001
 
-Deliberação n.º 1943/2001. - A empresa A. Martins & Fernandes, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Hexabrix 200d, solução injectável, 245,4 mg/ml+122,7 mg/ml, consubstanciada na autorização com os registos n.os 8792739, 8792713, 8792671, 8792721, 8792689, 8792697, 8792705 e 8792663, concedida em 15 de Agosto de 1991.
+Deliberação n.º 1943/2001. - A empresa [nome] & Fernandes, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Hexabrix 200d, solução injectável, 245,4 mg/ml+122,7 mg/ml, consubstanciada na autorização com os registos n.os 8792739, 8792713, 8792671, 8792721, 8792689, 8792697, 8792705 e 8792663, concedida em 15 de Agosto de 1991.
 
 O [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro (estatuto do medicamento), prevê no seu artigo 12.º que a "autorização de introdução no mercado é válida por cinco anos, renováveis por iguais períodos", determinando o artigo 13.º, n.º 1, do mesmo diploma, com a redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, que "o pedido de renovação deve ser apresentado pelo titular da autorização de introdução do medicamento no mercado pelo menos 90 dias antes do termo da autorização, sem o que esta caducará".
 

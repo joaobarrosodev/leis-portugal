@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 180/2016
 
-Miguel Fernando da Silva Gonçalves Pinto, Professor Catedrático e Diretor da Faculdade de Medicina Dentária da Universidade do Porto:
+[nome], Professor Catedrático e Diretor da Faculdade de Medicina Dentária da Universidade do Porto:
 
 Torna público, no uso da competência que lhe é cometida pela alínea q) do artigo 18.º dos Estatutos da Faculdade de Medicina Dentária da Universidade do Porto (FMDUP), que foi aprovado no dia 27 de janeiro de 2016 pelo Conselho Científico da FMDUP e homologado por despacho do Senhor Reitor de 2 de fevereiro de 2016, o Regulamento das provas de apresentação, discussão e defesa públicas de casos clínicos, que se publica infra.
 

@@ -1,0 +1,147 @@
+---
+schema_version: '1.0'
+id: eu:celex:31995D0009:por
+title: DECISÃO DA COMISSÃO de 18 de Janeiro de 1995
+short_title: null
+summary: DECISÃO DA COMISSÃO de 18 de Janeiro de 1995 relativa aos pedidos de certificados de importação de arroz Basmati
+  apresentados durante os cinco primeiros dias úteis do mês de Janeiro de 1995 no âmbito do regime previsto pelo Regulamento
+  (CEE) nº 3877/86 do Conselho
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1995/9
+official_date: null
+publication_date: '1995-01-25'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 17 de 25.1.1995
+  number: '17'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/bdf976b2-3eac-4144-b74d-c09f0d2fe54d.0002.01/DOC_1
+entry_into_force_dates:
+- '1995-01-19'
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31995D0009
+  eli: http://data.europa.eu/eli/dec/1995/9(1)/oj
+  oj: oj:JOL_1995_017_R_0015_022
+  dre: null
+  dre_path: null
+  internal: eu:celex:31995D0009:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31995D0009
+  metadata_url: http://publications.europa.eu/resource/cellar/bdf976b2-3eac-4144-b74d-c09f0d2fe54d.0002
+  content_url: http://publications.europa.eu/resource/cellar/bdf976b2-3eac-4144-b74d-c09f0d2fe54d.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:56Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-15T07:21:26.458+02:00'
+integrity:
+  source_sha256: e9139019d773af4ca5f4aa46d4598292c6eb373a327fa13022b413adbaf29fc1
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:56Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- arroz
+- direito nivelador à importação
+- licença de importação
+- redução pautal
+relationships:
+- type: based_on
+  target: celex:31986R3877
+  label: null
+  source: http://publications.europa.eu/resource/cellar/1bb81182-bc66-4df9-8761-d995c23e9488
+  date: '1986-12-20'
+- type: based_on
+  target: celex:31992R0081
+  label: null
+  source: http://publications.europa.eu/resource/cellar/402b4228-9cac-4306-ad83-b4b2f9415f77
+  date: '1992-01-16'
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:56Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# DECISÃO DA COMISSÃO de 18 de Janeiro de 1995
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/bdf976b2-3eac-4144-b74d-c09f0d2fe54d.0002.01/DOC_1).
+
+DECISÃO DA COMISSÃO de 18 de Janeiro de 1995 relativa aos pedidos de certificados de importação de arroz Basmati apresentados durante os cinco primeiros dias úteis do mês de Janeiro de 1995 no âmbito do regime previsto pelo Regulamento (CEE) n.º 3877/86 do Conselho
+
+(95/9/CE)
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 3877/86 do Conselho, de 16 de Dezembro de 1986, relativo às importações de arroz da variedade Basmati, aromático, de grãos longos ('), alterado pelo Regulamento (CEE) n.º 3130/91 0,
+
+Tendo em conta o Regulamento (CEE) n.º 81 /92 da Comissão, de 15 de Janeiro de 1992, que estabelece regras de execução do Regulamento (CEE) n.º 3877/86 do Conselho relativo às importações de arroz da variedade Basmati, aromático, de grãos longos (3), e, nomeadamente, o n.º 1 do seu artigo 5?,
+
+Considerando que, nos termos do referido n.º 1 do artigo 5? do Regulamento (CEE) n.º 81 /92, a Comissão deve comunicar aos Estados-membros num prazo de treze dias a partir do último dia do prazo da apresentação dos pedidos de certificados :
+
+— que os certificados podem ser emitidos para a totalidade das quantidades pedidas, ou
+
+— que se deve aplicar a estas quantidades uma percentagem uniforme de redução, ou
+
+— que as condições de aplicação do direito nivelador reduzido não estão preenchidas ;
+
+Considerando que o exame, em relação às quantidades disponíveis, das quantidades para as quais foram apresen ­ (>) JO n.º L 361 de 20. 12. 1986, p. 1 .
+
+(2) JO n.º L 297 de 29. 10. 1991 , p. 1 .
+
+(3) JO n.º L 10 de 16. 1 . 1992, p. 9.
+
+tados pedidos, bem como das cotações do arroz Basmati durante os cinco primeiros dias úteis do mês de Janeiro de 1995, revelou que podem ser emitidos certificados mediante a aplicação de uma percentagem uniforme de redução,
+
+ADOPTOU A PRESENTE DECISÃO :
+
+###### Artigo 1.º
+
+Os pedidos de certificados de importação de arroz Basmati do código NC 1006 no âmbito do regime previsto pelo Regulamento (CEE) n.º 3877/86, apresentados durante os cinco primeiros dias úteis do mês de Janeiro de 1995 e que foram objecto da comunicação à Comissão conforme previsto no artigo 7? do Regulamento
+
+(CEE) n.º 81 /92 podem dar origem à emissão dos respectivos certificados de importação após aplicação às quantidades pedidas de uma percentagem uniforme de redução de 94,54 % .
+
+###### Artigo 2.º
+
+Os Estados-membros são os destinatários da presente decisão.
+
+Feito em Bruxelas, em 18 de Janeiro de 1995.
+
+Pela Comissão René STEICHEN Membro da Comissão

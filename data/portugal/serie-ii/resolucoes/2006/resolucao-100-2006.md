@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,15 +101,15 @@ validation:
 
 # Resolução n.º 100/2006
 
-O Prof. Doutor engenheiro Rui Jorge Fernandes Ferreira dos Santos pediu a sua exoneração de vogal do conselho directivo do Instituto Regulador de Águas e Resíduos, para o qual foi nomeado pela [Resolução do Conselho de Ministros n.º 60/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/60-2006-632452), de 26 de Junho. Torna-se assim necessário proceder à nomeação de um vogal daquele Instituto, a qual, nos termos do artigo 9.º dos respectivos Estatutos, aprovados pelo [Decreto-Lei n.º 362/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/362-1998-229307), de 18 de Novembro, na redacção dada pelo [Decreto-Lei n.º 151/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2002-158586), de 23 de Maio, é efectuada por resolução do Conselho de Ministros.
+O Prof. Doutor engenheiro [nome] pediu a sua exoneração de vogal do conselho directivo do Instituto Regulador de Águas e Resíduos, para o qual foi nomeado pela [Resolução do Conselho de Ministros n.º 60/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/60-2006-632452), de 26 de Junho. Torna-se assim necessário proceder à nomeação de um vogal daquele Instituto, a qual, nos termos do artigo 9.º dos respectivos Estatutos, aprovados pelo [Decreto-Lei n.º 362/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/362-1998-229307), de 18 de Novembro, na redacção dada pelo [Decreto-Lei n.º 151/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2002-158586), de 23 de Maio, é efectuada por resolução do Conselho de Ministros.
 
 Assim:
 
 Ao abrigo do disposto nos n.os 1 e 2 do artigo 9.º dos Estatutos do Instituto Regulador de Águas e Resíduos, aprovados pelo [Decreto-Lei n.º 362/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/362-1998-229307), de 18 de Novembro, e nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o Prof. Doutor engenheiro Rui Jorge Fernandes Ferreira dos Santos de vogal do conselho directivo do Instituto Regulador de Águas e Resíduos.
+1 - Exonerar, a seu pedido, o Prof. Doutor engenheiro [nome] de vogal do conselho directivo do Instituto Regulador de Águas e Resíduos.
 
-2 - Nomear, sob proposta do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o licenciado em Economia João Paulo Simão Pires vogal do conselho directivo do Instituto Regulador de Águas e Resíduos.
+2 - Nomear, sob proposta do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o licenciado em Economia [nome] vogal do conselho directivo do Instituto Regulador de Águas e Resíduos.
 
 3 - A presente resolução produz efeitos a partir de 2 de Novembro de 2006.
 

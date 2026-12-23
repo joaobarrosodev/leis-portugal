@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11181-1925-202988
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11181-1925-202988
+  content_url: https://files.diariodarepublica.pt/1s/1925/10/23100/13401340.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:50:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6363f485c0178aa1f11638b029ceda0ac939b80e02907072b631b02baae47f60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:50:24Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11181
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/23100/13401340.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/23100/13401340.pdf)
+
+Determinando-se nos artigos 298.º e 294.º do decreto n.º 10:062, de 2 de Setembro de 1924. a distribuição gratuita de uniformes de campanha aos oficiais e sargentos ajudantes da brigada da guarda naval, não se tendo atribuído por lapso igual regalia às demais brigadas, mas não permitindo as precárias condições do Tesouro a efectivação duma tal medida, que só poderia considerar-se justa quando extensiva a todo o pessoal da armada, o que se não coadunaria com a crise financeira que assoberba o país e só recomenda a mais severa e estrita economia em todo o serviço público:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar que o corpo dos artigos 293.º e 294.º do regalamento geral urgânico das brigadas da armada, aprovado pelo decreto n.º 10:062, de 2 de Setembro de 1924, passe.a ser do teor seguinte:
+
+Artigo 298.º Os oficiais em serviço na brigada da guarda naval usam os seus uniformes próprios, sem alteração. .
+
+Artigo 294.º Os sargentos ajudantes da brigada da guarda naval usam uniformes iguais aos dos outros sargentos ajudantes da armada, com equipamento próprio da brigada.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrno da República, 27 de Outubro de 1925. — ManveL Teixeira Gomes — Fernando Augusto Pereira da Silva.

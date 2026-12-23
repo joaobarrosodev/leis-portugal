@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar Cova da Beira, E. P. E. de 2010/04/27 - foram, na sequência de concurso interno de acesso limitado, autorizadas as celebrações de contratos de trabalho por tempo indeterminado em funções públicas, ao abrigo da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02 de Decretos-Lei n.º 233/2005, de 29.12, n.º 437/91, de 08.12, n.º 412/98, de 30.12 e n.º 411/99, de 15.10, com os seguintes trabalhadores:
 
-a) Cristina Maria Soares da Cruz, na categoria de Enfermeiro Especialista em Enfermagem de Reabilitação, escalão 4, índice 190;
+a) [nome], na categoria de Enfermeiro Especialista em Enfermagem de Reabilitação, escalão 4, índice 190;
 
-b) Anabela de Jesus Nina da Silva, na categoria de Enfermeiro Especialista em Enfermagem de Saúde Infantil e Pediátrica, escalão 3, índice 175;
+b) [nome], na categoria de Enfermeiro Especialista em Enfermagem de Saúde Infantil e Pediátrica, escalão 3, índice 175;
 
-c) Ana Maria Gaspar Alves e Maria Goreti dos Santos Pires, na categoria de Enfermeiro Especialista em Enfermagem Médico-Cirúrgica, escalão 5, índice 205 e escalão 2, índice 160, respectivamente.
+c) [nome], na categoria de Enfermeiro Especialista em Enfermagem Médico-Cirúrgica, escalão 5, índice 205 e escalão 2, índice 160, respectivamente.
 
 Data: 28 de Abril de 2010. - O Presidente do Conselho de Administração, Dr. João José Casteleiro Alves.
 

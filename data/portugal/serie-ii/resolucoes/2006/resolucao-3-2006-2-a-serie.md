@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,8 +80,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2514312:por
-  label: "Exonerado Pedro Ribeiro de Menezes e revogado o presente diploma, pela RES.31/2007.11.07.2007.PCM, DR.IIS [132]\
-    \ de 11.07.2007\0\0"
+  label: "Exonerado [nome] e revogado o presente diploma, pela RES.31/2007.11.07.2007.PCM, DR.IIS [132] de 11.07.2007\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/31-2007-2514312
   date: '2007-07-11'
 - type: cites
@@ -120,9 +121,9 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve o seguinte:
 
-1 - Designar para integrar a comissão paritária, a que se refere o artigo 29.º da Concordata, o embaixador Pedro José Ribeiro de Menezes, o director do Departamento de Assuntos Jurídicos do Ministério dos Negócios Estrangeiros e o director do Gabinete para as Relações Internacionais, Europeias e de Cooperação do Ministério da Justiça, sendo a delegação portuguesa presidida pelo primeiro.
+1 - Designar para integrar a comissão paritária, a que se refere o artigo 29.º da Concordata, o embaixador [nome], o director do Departamento de Assuntos Jurídicos do Ministério dos Negócios Estrangeiros e o director do Gabinete para as Relações Internacionais, Europeias e de Cooperação do Ministério da Justiça, sendo a delegação portuguesa presidida pelo primeiro.
 
-2 - Designar para integrar a comissão bilateral, a que se refere o artigo 23.º da Concordata, o ministro plenipotenciário de 1.ª classe Filipe Augusto Ruivo Guterres, o director de serviços da Direcção-Geral do Património do Ministério das Finanças e o director do Instituto Português de Museus do Ministério da Cultura, sendo a delegação portuguesa presidida pelo primeiro.
+2 - Designar para integrar a comissão bilateral, a que se refere o artigo 23.º da Concordata, o ministro plenipotenciário de 1.ª classe [nome], o director de serviços da Direcção-Geral do Património do Ministério das Finanças e o director do Instituto Português de Museus do Ministério da Cultura, sendo a delegação portuguesa presidida pelo primeiro.
 
 3 - Ambas as comissões são apoiadas administrativamente pelos serviços do Ministério dos Negócios Estrangeiros.
 

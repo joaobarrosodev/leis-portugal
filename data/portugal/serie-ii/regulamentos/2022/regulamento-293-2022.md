@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180903363:por
 title: Regulamento n.º 293/2022
 short_title: null
-summary: Aprovação do Regulamento do Prémio Júlio Fogaça
+summary: Aprovação do Regulamento do Prémio [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,19 +97,19 @@ validation:
 
 # Regulamento n.º 293/2022
 
-Prémio Júlio Fogaça
+Prémio [nome]
 
-Nos termos do legado feito por Júlio de Melo Fogaça à Academia das Ciências de Lisboa (ACL) em 1980, foram instituídos prémios anuais destinados a galardoar trabalhos de investigação sobre História de Portugal. O montante dos prémios foi então fixado com carácter indicativo, tendo por base o rendimento líquido dos bens legados pelo testador à ACL.
+Nos termos do legado feito por [nome] à Academia das Ciências de Lisboa (ACL) em 1980, foram instituídos prémios anuais destinados a galardoar trabalhos de investigação sobre História de Portugal. O montante dos prémios foi então fixado com carácter indicativo, tendo por base o rendimento líquido dos bens legados pelo testador à ACL.
 
-Tendo sido finalmente criadas as condições que permitem reativar a atribuição do Prémio Júlio Fogaça, e interpretando com as necessárias adaptações o sentido último da vontade do testador, a ACL aprova o respetivo Regulamento.
+Tendo sido finalmente criadas as condições que permitem reativar a atribuição do Prémio [nome], e interpretando com as necessárias adaptações o sentido último da vontade do testador, a ACL aprova o respetivo Regulamento.
 
 ###### Artigo 1.º — Objeto
 
-O Prémio Júlio Fogaça, instituído pela Academia das Ciências de Lisboa em cumprimento da vontade do testador Júlio de Melo Fogaça, destina-se a galardoar "obras e trabalhos que lancem nova luz sobre a evolução histórica do povo português, quer pela matéria apresentada, quer pelo tratamento dos dados colhidos".
+O Prémio [nome], instituído pela Academia das Ciências de Lisboa em cumprimento da vontade do testador [nome], destina-se a galardoar "obras e trabalhos que lancem nova luz sobre a evolução histórica do povo português, quer pela matéria apresentada, quer pelo tratamento dos dados colhidos".
 
 ###### Artigo 2.º — Valor
 
-O Prémio Júlio Fogaça tem o valor monetário de 7500 euros.
+O Prémio [nome] tem o valor monetário de 7500 euros.
 
 ###### Artigo 3.º — Periodicidade
 

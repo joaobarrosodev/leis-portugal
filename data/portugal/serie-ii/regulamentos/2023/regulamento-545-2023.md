@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -233,7 +235,7 @@ A Medalha de Honra do Município de Figueira de Castelo Rodrigo exibe no seu anv
 
 1 - A Medalha de Mérito do Município de Figueira de Castelo Rodrigo constitui uma condecoração que distingue as pessoas singulares ou coletivas que se destaquem pelo seu significativo contributo no campo autárquico, nos vários ramos das ciências, na atividade cultural e desportiva, económica, humanitária, ou outras de notável importância e de cujos atos produzam assinaláveis benefícios para a Vila e/ou para o Concelho, que justifique esse reconhecimento.
 
-2 - A atribuição de Medalha de Mérito do Município de Figueira de Castelo Rodrigo, confere ao agraciado singular o título de "Cidadão de Mérito de Figueira de Castelo Rodrigo", e às entidades coletivas o título de "Entidade de Mérito de Figueira de Castelo Rodrigo".
+2 - A atribuição de Medalha de Mérito do Município de Figueira de Castelo Rodrigo, confere ao agraciado singular o título de "Cidadão de Mérito de [nome]", e às entidades coletivas o título de "Entidade de Mérito de [nome]".
 
 ###### Artigo 19.º — Constituição Heráldica
 

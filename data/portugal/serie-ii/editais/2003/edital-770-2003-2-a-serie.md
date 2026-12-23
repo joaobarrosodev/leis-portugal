@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,16 +158,16 @@ g) Certificado de habilitações académicas.
 
 10 - O júri é constituído por:
 
-Presidente - Mestra Joana Maria Bettencourt Pacheco de Castro, professor-adjunta do quadro da Escola Superior de Educação de Lisboa.
+Presidente - [nome], professor-adjunta do quadro da Escola Superior de Educação de Lisboa.
 
 Vogais efectivos:
 
-Mestra Clara do Nascimento Baptista Rolo, professora-adjunta do quadro da Escola SUperior de Educação de Lisboa.
+[nome], professora-adjunta do quadro da Escola SUperior de Educação de Lisboa.
 
-Mestra Maria Cristina da Cunha Santos Loureiro, professora-adjunta do quadro da Escola Superior de Educação de Lisboa.
+[nome], professora-adjunta do quadro da Escola Superior de Educação de Lisboa.
 
 Vogal suplente:
 
-Mestra Maria Elisa dos Santos Diogo Leandro.
+[nome].
 
 14 de Maio de 2003. - A Presidente do Conselho Directivo, Maria de Lurdes Marquês Serrazina.

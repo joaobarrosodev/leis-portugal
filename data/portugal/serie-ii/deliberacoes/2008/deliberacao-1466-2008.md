@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2089796:por
 title: Deliberação n.º 1466/2008
 short_title: null
-summary: Nomeação dietista Cristina Teixeira
+summary: Nomeação dietista [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1466/2008
 
-Por deliberação do Conselho de Administração do Hospital de São Teotónio, EPE, de 08 de Maio de 2008, foi nomeada Técnica Principal de Dietética, da carreira dos TDT, do quadro de pessoal do extinto Hospital de São Teotónio - Viseu, Cristina Maria Rodrigues Teixeira. (isento de visto de Tribunal de Contas).
+Por deliberação do Conselho de Administração do Hospital de São Teotónio, EPE, de 08 de Maio de 2008, foi nomeada Técnica Principal de Dietética, da carreira dos TDT, do quadro de pessoal do extinto Hospital de São Teotónio - Viseu, [nome]. (isento de visto de Tribunal de Contas).
 
 15 de Maio de 2008. - O Director de Recursos Humanos, José Manuel Lopes Martins.

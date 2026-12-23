@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,109 +86,109 @@ validation:
 
 Por deliberação do Conselho Superior do Ministério Público, são nomeados Procuradores da República, em regime de estágio, e colocados nas comarcas que vão indicadas, com efeitos a partir de 16 de julho de 2026, os seguintes auditores de justiça:
 
-Licenciada Diana Margarida Pratas Ferreira - Comarca de Aveiro/Aveiro;
+Licenciada [nome] - Comarca de Aveiro/Aveiro;
 
-Licenciada Bruna Alexandre da Silva - Comarca de Faro/Faro;
+Licenciada [nome] - Comarca de Faro/Faro;
 
-Licenciada Joana Luísa de Abreu Oliveira Passos - Comarca de Lisboa Oeste/Amadora;
+Licenciada [nome] - Comarca de Lisboa Oeste/Amadora;
 
-Licenciada Diana Maria Pinão Esteves - Comarca de Aveiro/Aveiro;
+Licenciada [nome] - Comarca de Aveiro/Aveiro;
 
-Licenciada Vanessa Nunes Monteiro - Comarca de Vila Real/Vila Real;
+Licenciada [nome] - Comarca de Vila Real/Vila Real;
 
-Licenciada Maria Inês Martins das Neves - Comarca de Santarém/Santarém;
+Licenciada [nome] - Comarca de Santarém/Santarém;
 
-Licenciada Carolina Raquel Figueiredo e Peixoto - Comarca de Aveiro/Aveiro;
+Licenciada [nome] - Comarca de Aveiro/Aveiro;
 
-Licenciada Patrícia da Silva Reis - Comarca do Porto/Matosinhos;
+Licenciada [nome] - Comarca do Porto/Matosinhos;
 
-Licenciada Ana BeIa Veiga Costa - Comarca de Viana do Castelo/Viana do Castelo;
+Licenciada [nome] - Comarca de Viana do Castelo/Viana do Castelo;
 
-Licenciada Ana Margarida Gonçalves de Castro Novais - Comarca do Porto Este/Paredes;
+Licenciada [nome] - Comarca do Porto Este/Paredes;
 
-Licenciada Maria Margarida Guerreiro de Matos Bento e Silva - Comarca de Lisboa/Lisboa;
+Licenciada [nome] - Comarca de Lisboa/Lisboa;
 
-Licenciada Adriana Sofia Salazar Pereira - Comarca do Porto/Matosinhos;
+Licenciada [nome] - Comarca do Porto/Matosinhos;
 
-Licenciada Salomé Branco Simões - Comarca de Leiria/Pombal;
+Licenciada [nome] - Comarca de Leiria/Pombal;
 
-Licenciada Celeste Maria Cunha de Almeida - Comarca de Coimbra/figueira da Foz;
+Licenciada [nome] - Comarca de Coimbra/figueira da Foz;
 
-Licenciada Juliana Filipa Sousa Campos - Comarca de Viseu/Viseu;
+Licenciada [nome] - Comarca de Viseu/Viseu;
 
-Licenciada Maria João Miranda da Costa - Comarca de Lisboa/Lisboa;
+Licenciada [nome] - Comarca de Lisboa/Lisboa;
 
-Licenciada Mónica Raquel de Sousa Domingues - Comarca de Leiria/Leiria;
+Licenciada [nome] - Comarca de Leiria/Leiria;
 
-Licenciada Margarida Gonçalves Pereira - Comarca de Viana do Castelo/Viana do Castelo;
+Licenciada [nome] - Comarca de Viana do Castelo/Viana do Castelo;
 
-Licenciado João Pedro da Ascensão Gonçalves - Comarca do Porto/Maia;
+Licenciado [nome] - Comarca do Porto/Maia;
 
-Licenciada Helena de Fátima Macedo Alves - Comarca do Porto/Porto;
+Licenciada [nome] - Comarca do Porto/Porto;
 
-Licenciada Hélia Margarida Gaspar Costa - Comarca de Leiria/Leiria;
+Licenciada [nome] - Comarca de Leiria/Leiria;
 
-Licenciada Ana Rita de Jesus Severino Pinto - Comarca de Lisboa Norte/loures;
+Licenciada [nome] - Comarca de Lisboa Norte/loures;
 
-Licenciada Joana Rita Gouveia Tavares - Comarca de Coimbra/Figueira da Foz;
+Licenciada [nome] - Comarca de Coimbra/Figueira da Foz;
 
-Licenciada Cláudia Teixeira Belo Marques - Comarca de Lisboa Oeste/Amadora;
+Licenciada [nome] - Comarca de Lisboa Oeste/Amadora;
 
-Licenciada Carolina da Costa Louro - Comarca do Porto/Porto;
+Licenciada [nome] - Comarca do Porto/Porto;
 
-Licenciada Ana Cristina Gomes Fonte - Comarca do Porto/Maia;
+Licenciada [nome] - Comarca do Porto/Maia;
 
-Licenciado Ricardo Miguel de Oliveira Cardoso - Comarca do Porto/Vila Nova de Gaia;
+Licenciado [nome] - Comarca do Porto/Vila Nova de Gaia;
 
-Licenciada Ana Margarida Santos Norte - Comarca de Lisboa Oeste/Sintra;
+Licenciada [nome] - Comarca de Lisboa Oeste/Sintra;
 
-Licenciada Cátia Marina Fernandes Moreira - Comarca de Lisboa Norte/Loures;
+Licenciada [nome] - Comarca de Lisboa Norte/Loures;
 
-Licenciada Maria Bárbara Sanfona Raposo - Comarca de Lisboa Oeste/Sintra;
+Licenciada [nome] - Comarca de Lisboa Oeste/Sintra;
 
-Licenciado Tiago António Neves Ferreira - Comarca do Porto Este/Penafiel;
+Licenciado [nome] - Comarca do Porto Este/Penafiel;
 
-Licenciada Tânia Soares da Silva - Comarca de Aveiro/Santa Maria da Feira;
+Licenciada [nome] - Comarca de Aveiro/Santa Maria da Feira;
 
-Licenciada Cláudia Sofia de Campos Amado Pereira Caramelo - Comarca de Lisboa Norte/Loures;
+Licenciada [nome] - Comarca de Lisboa Norte/Loures;
 
-Licenciada Raquel Brás Pinheiro dos Santos Marques - Comarca de Santarém/Tomar;
+Licenciada [nome] - Comarca de Santarém/Tomar;
 
-Licenciada Mayra Barros Teixeira - Comarca de Lisboa Oeste/Sintra;
+Licenciada [nome] - Comarca de Lisboa Oeste/Sintra;
 
-Licenciado Joel Tiago Ferreira Vilaça - Comarca de Braga/Fafe;
+Licenciado [nome] - Comarca de Braga/Fafe;
 
-Licenciada Carolina Rocha Antunes - Comarca de Lisboa Oeste/Sintra;
+Licenciada [nome] - Comarca de Lisboa Oeste/Sintra;
 
-Licenciada Sandra Afonso Pereira - Comarca de Santarém/Santarém;
+Licenciada [nome] - Comarca de Santarém/Santarém;
 
-Licenciada Maria Beatriz de Aguiar Fernandes - Comarca de Lisboa/Lisboa;
+Licenciada [nome] - Comarca de Lisboa/Lisboa;
 
-Licenciada Ana Patrícia Viegas Borges da Cunha - Comarca de Santarém/Tomar;
+Licenciada [nome] - Comarca de Santarém/Tomar;
 
-Licenciada Vanda Sofia Madureira de Almeida - Comarca de Lisboa Oeste/Sintra;
+Licenciada [nome] - Comarca de Lisboa Oeste/Sintra;
 
-Licenciada Cecília Susana Fernandes Soares Pereira Cação - Comarca de Coimbra/Coimbra;
+Licenciada [nome] - Comarca de Coimbra/Coimbra;
 
-Licenciada Marta Inês Ribeiro da Costa Marinho - Comarca de Viseu/Viseu;
+Licenciada [nome] - Comarca de Viseu/Viseu;
 
-Licenciada Ana Maria Faneca - Comarca de Santarém/Santarém;
+Licenciada [nome] - Comarca de Santarém/Santarém;
 
-Licenciada Catarina da Silva Dias Duarte - Comarca de Lisboa/Lisboa;
+Licenciada [nome] - Comarca de Lisboa/Lisboa;
 
-Licenciada Ana Rita Rodrigues de Oliveira e Moura - Comarca de Lisboa Oeste/Oeiras;
+Licenciada [nome] - Comarca de Lisboa Oeste/Oeiras;
 
-Licenciada Sónia Marisa Machado Prata - Comarca de Santarém/Torres Novas;
+Licenciada [nome] - Comarca de Santarém/Torres Novas;
 
-Licenciada Regina Carla Comes Penedo - Comarca de Braga/Braga;
+Licenciada [nome] - Comarca de Braga/Braga;
 
-Licenciada Zélia Margarida Cardoso Quinteiro - Comarca de Coimbra/Coimbra;
+Licenciada [nome] - Comarca de Coimbra/Coimbra;
 
-Licenciada Tânia Carreira - Comarca de Lisboa/Lisboa;
+Licenciada [nome] - Comarca de Lisboa/Lisboa;
 
-Licenciada Cláudia Mota - Comarca de Faro/Portimão;
+Licenciada [nome] - Comarca de Faro/Portimão;
 
-Licenciada Cristiana Conceição Martins Sousa - Comarca de Lisboa/Barreiro.
+Licenciada [nome] - Comarca de Lisboa/Barreiro.
 
 22 de julho de 2026. - O Vice-Procurador-Geral da República, Paulo Morgado de Carvalho.
 

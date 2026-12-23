@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 740-EN/2012
 
-Mandada edificar na primeira metade do século XVI pela Confraria de São Pedro Gonçalves Telmo, ou Compromisso Marítimo, a Igreja de Nossa Senhora das Ondas conserva a memória da antiga pujança económica, social e urbana de Tavira e da sua confraria de mareantes.
+Mandada edificar na primeira metade do século XVI pela Confraria de São Pedro [nome], ou Compromisso Marítimo, a Igreja de Nossa Senhora das Ondas conserva a memória da antiga pujança económica, social e urbana de Tavira e da sua confraria de mareantes.
 
 Formalmente inscrita na modernidade do primeiro Renascimento, a igreja pertence ao conjunto das obras centrais de uma prolífica escola regional de arquitetura. A reconstrução barroca que se seguiu ao sismo de 1755 manteve-se dentro do elevado nível da construção original. Da decoração totalizante do interior destaca-se o mais antigo teto pintado em perspetiva do Algarve, que se junta a diversas peças de talha barroca e de boa pintura e escultura setecentista e oitocentista.
 

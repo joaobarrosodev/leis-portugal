@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1153/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 130, de 8 de Julho de 2011, aviso n.º 13918/2011, o nome referente à candidata Daniela Maria Miranda Leitão Gonçalves, 1.ª classificada no âmbito do procedimento concursal comum de recrutamento para o preenchimento de um posto de trabalho na carreira de técnico superior para a área de gestão pública e autárquica, rectifica-se que onde se lê «Daniela Maria Miranda Gonçalves Leitão» deve ler-se «Daniela Maria Miranda Leitão Gonçalves».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 130, de 8 de Julho de 2011, aviso n.º 13918/2011, o nome referente à candidata [nome], 1.ª classificada no âmbito do procedimento concursal comum de recrutamento para o preenchimento de um posto de trabalho na carreira de técnico superior para a área de gestão pública e autárquica, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 13 de Julho de 2011. - O Presidente da Câmara, Gil Nadais.
 

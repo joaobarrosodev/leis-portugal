@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos, retifica-se a [Deliberação n.º 229/2025](https://dia
 
 Onde se lê:
 
-«foi autorizada a celebração de contrato individual de trabalho sem termo com a Dra. Margarida Isabel Dias Alexandra Oliveira, como Assistente Graduado Sénior de Reumatologia da carreira médica hospitalar»
+«foi autorizada a celebração de contrato individual de trabalho sem termo com a Dra. [nome], como Assistente Graduado Sénior de Reumatologia da carreira médica hospitalar»
 
 deve ler-se:
 
-«foi autorizada a celebração de contrato individual de trabalho sem termo com a Dra. Margarida Isabel Dias Alexandre Oliveira, como Assistente Graduado Sénior de Reumatologia da carreira médica hospitalar».
+«foi autorizada a celebração de contrato individual de trabalho sem termo com a Dra. [nome], como Assistente Graduado Sénior de Reumatologia da carreira médica hospitalar».
 
 19 de fevereiro de 2025. - O Presidente do Conselho de Administração, Prof. Doutor João Pedro Marques Gomes.
 

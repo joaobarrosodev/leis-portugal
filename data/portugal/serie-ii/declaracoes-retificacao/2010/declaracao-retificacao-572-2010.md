@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Para os devidos efeitos se declara que na bolsa de emprego público, oferta de e
 
 1 - Em relação ao perfil do candidato, onde se lê «possuir experiência profissional comprovada no exercício de funções na área específica do lugar a prover, nomeadamente na prossecução de acções de promoção, divulgação e sensibilização do público em geral para a temática da cooperação para o desenvolvimento» deve ler-se «possuir experiência profissional comprovada no exercício de funções na área específica do lugar a prover, nomeadamente na prossecução de acções de promoção, divulgação e sensibilização do público em geral para a temática da cooperação para o desenvolvimento, assim como o exercício de funções em organismo internacional no âmbito da cooperação para o desenvolvimento, como um dos critérios preferenciais».
 
-2 - No que concerne à constituição do júri, nomeadamente no que se refere ao 2.º vogal, onde se lê «Prof. Doutor José Fialho, do Instituto Superior das Ciências do Trabalho e da Empresa» deve ler-se «Professor auxiliar, Doutor Hugo Marco Consciência Silvestre, do Instituto Superior de Ciências Sociais e Políticas, da Universidade Técnica de Lisboa», ficando salvaguardadas todas as candidaturas que entretanto deram entrada.
+2 - No que concerne à constituição do júri, nomeadamente no que se refere ao 2.º vogal, onde se lê «Prof. [nome], do Instituto Superior das Ciências do Trabalho e da Empresa» deve ler-se «Professor auxiliar, [nome], do Instituto Superior de Ciências Sociais e Políticas, da Universidade Técnica de Lisboa», ficando salvaguardadas todas as candidaturas que entretanto deram entrada.
 
 18 de Fevereiro de 2010. - O Vice-Presidente, Artur Lami.
 

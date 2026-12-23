@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2114474:por
 title: Deliberação n.º 1338/2008
 short_title: null
-summary: Autorizada licença sem vencimento de 90 dias à Dr.ª Tina Sanai, assistente eventual de cirurgia geral
+summary: Autorizada licença sem vencimento de 90 dias à Dr.ª [nome], assistente eventual de cirurgia geral
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo Alentejo, E.P.E. de 14 de Abril de 2008.
 
-Tina Sanai, assistente eventual de Cirurgia Geral, foi autorizada a licença sem vencimento pelo período de noventa dias, ao abrigo do artigo 74.º do Decreto-Lei n.º100/99, de 31 de Março, a partir de 2 de Junho de 2008.
+[nome], assistente eventual de Cirurgia Geral, foi autorizada a licença sem vencimento pelo período de noventa dias, ao abrigo do artigo 74.º do Decreto-Lei n.º100/99, de 31 de Março, a partir de 2 de Junho de 2008.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:207025737:por
 title: Despacho (extrato) n.º 1796/2023
 short_title: null
-summary: Manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Doutor Fernando Joaquim Ganhão
-  Pereira como professor adjunto
+summary: Manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Doutor [nome] como professor
+  adjunto
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Despacho (extrato) n.º 1796/2023
 
-Após avaliação do período experimental, foi deliberado em 07 de dezembro de 2022, pelo Conselho Técnico-Científico do Instituto Superior de Engenharia de Lisboa, manter o contrato de trabalho em funções públicas, por tempo indeterminado, iniciado em 04 de janeiro de 2018, do Doutor Fernando Joaquim Ganhão Pereira como Professor Adjunto deste Instituto, com efeitos reportados a 04 de janeiro de 2023, nos termos do disposto no artigo 10.º-B do [Decreto-Lei n.º 207/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), de 31 de agosto, com a redação dada pela [Lei n.º 7/2010](https://diariodarepublica.pt/dr/detalhe/lei/7-2010-615030), de 13 de maio, com a remuneração correspondeste ao escalão 1, índice 185, em regime de dedicação exclusiva, da tabela aplicável aos docentes do ensino superior politécnico.
+Após avaliação do período experimental, foi deliberado em 07 de dezembro de 2022, pelo Conselho Técnico-Científico do Instituto Superior de Engenharia de Lisboa, manter o contrato de trabalho em funções públicas, por tempo indeterminado, iniciado em 04 de janeiro de 2018, do Doutor [nome] como Professor Adjunto deste Instituto, com efeitos reportados a 04 de janeiro de 2023, nos termos do disposto no artigo 10.º-B do [Decreto-Lei n.º 207/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), de 31 de agosto, com a redação dada pela [Lei n.º 7/2010](https://diariodarepublica.pt/dr/detalhe/lei/7-2010-615030), de 13 de maio, com a remuneração correspondeste ao escalão 1, índice 185, em regime de dedicação exclusiva, da tabela aplicável aos docentes do ensino superior politécnico.
 
 23 de janeiro de 2023. - O Presidente do Instituto Superior de Engenharia de Lisboa, Prof. Doutor José Manuel Peixoto do Nascimento.
 

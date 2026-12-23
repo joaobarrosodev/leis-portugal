@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,18 +102,18 @@ Quadro de Oficiais NAV
 
 Tenente-coronel:
 
-MAJ NAV ADCN 041909-F José Manuel da Silva Coelho IASFA
+MAJ NAV ADCN [número] [nome]
 
-MAJ NAV ADCN 038731-C Francisco José Pereira Gonçalves IASFA
+MAJ NAV ADCN [número] [nome]
 
-MAJ NAV ADCN 059486-F António Luís Beja Eugénio IESM
+MAJ NAV ADCN [número] [nome]
 
-MAJ NAV Q 042125-B José Eusébio Pereira Barata Cordeiro de Araújo AFA
+MAJ NAV Q [número] [nome]
 
-Os três primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o quarto oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR NAV 037797-L Jorge Manuel Ferreira Pimenta, verificada em 29JAN08.
+Os três primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o quarto oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR NAV [número] [nome], verificada em 29JAN08.
 
 Contam a antiguidade e os efeitos administrativos desde 29JAN08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-29 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+29 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

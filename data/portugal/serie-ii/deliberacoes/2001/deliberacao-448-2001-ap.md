@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 448/2001 - AP. - Por deliberação de 21 de Novembro de 2000 
 
 Autorizada a renovação do regime de horário acrescido, por mais três meses, com início em 1 de Dezembro de 2000, às enfermeiras abaixo indicadas:
 
-Ana Maria Silva Cerqueira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Fátima Linhares Sendim Passos, enfermeira do nível 1.
+[nome], enfermeira do nível 1.
 
-Teresa Maria Salvado Correia Gomes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Isabel Cristina Santos Jesus Pinheiro, enfermeira graduada.
+[nome], enfermeira graduada.
 
 22 de Janeiro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

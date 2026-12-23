@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1092/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 3434/2009, Diário da República, 2.ª série, n.º 29, de 11.02.09, relativo à nomeação, em regime de substituição, no cargo de chefe do Serviço de Finanças de Golegã, rectifica-se que onde se lê "Rui Maria Faria, no cargo de chefe do Serviço de Finanças de Golegã, por vacatura do lugar, com efeitos reportados a 01.09.08" deve ler-se "Rui Maia Faria, no cargo de chefe do Serviço de Finanças de Golegã, por vacatura do lugar, com efeitos a 01.01.09".
+Por ter saído com inexactidão o aviso (extracto) n.º 3434/2009, Diário da República, 2.ª série, n.º 29, de 11.02.09, relativo à nomeação, em regime de substituição, no cargo de chefe do Serviço de Finanças de Golegã, rectifica-se que onde se lê "[nome], no cargo de chefe do Serviço de Finanças de Golegã, por vacatura do lugar, com efeitos reportados a 01.09.08" deve ler-se "[nome], no cargo de chefe do Serviço de Finanças de Golegã, por vacatura do lugar, com efeitos a 01.01.09".
 
 23 de Março de 2009. - O Director de Serviços, Laudelino Pinheiro.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1012,7 +1014,7 @@ e) No caso dos dirigentes e equiparados, cessação da comissão de serviço a t
 
 ###### Artigo 43.º — Dúvidas, omissões e sugestões
 
-1 - São dirigidos ao Responsável pelo Cumprimento Normativo, através do endereço de correio eletrónico rcn@oeiras.pt:
+1 - São dirigidos ao Responsável pelo Cumprimento Normativo, através do endereço de correio eletrónico [número]:
 
 a) Os pedidos de esclarecimento de dúvidas na interpretação ou aplicação deste Código;
 

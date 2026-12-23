@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ Na sequência do disposto nos artigos 23.º e 24.º do Estatuto do Pessoal Dirig
 
 | Cargo de direção intermédia de 1.º grau | Dirigente | Data de produção<br>de efeitos |
 | --- | --- | --- |
-| Diretor de Serviços da Direção de Serviços de Emprego e Formação Profissional, dos Serviços de Coordenação da Delegação Regional do Alentejo | José Francisco Varandas Costa | 01-04-2024 |
-| Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Porto | Mónica Soares Quaresma do Nascimento Trindade Moura | 11-05-2024 |
+| Diretor de Serviços da Direção de Serviços de Emprego e Formação Profissional, dos Serviços de Coordenação da Delegação Regional do Alentejo | [nome] | 01-04-2024 |
+| Diretora-Adjunta de Centro do Centro de Emprego e Formação Profissional do Porto | [nome] | 11-05-2024 |
 
 | Cargo de direção intermédia de 2.º grau | Dirigente | Data de produção<br>de efeitos |
 | --- | --- | --- |
-| Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira do Centro de Emprego e Formação Profissional do Alentejo Litoral | Teresa Isabel Monteiro Ferreira Guerreiro Gaspar | 15-06-2024 |
-| Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego da Maia | Cláudia Susana Moutinho Pinto | 15-04-2024 |
-| Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira do Centro de Emprego e Formação Profissional de Braga | Paula Maria de Araújo Monteiro | 01-04-2024 |
-| Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego e Formação Profissional de Entre Douro e Vouga | Rosa Branca Gomes da Costa Pinto | 15-04-2024 |
-| Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego de Gondomar | Teresa Paula Oliveira Coutinho | 17-05-2024 |
+| Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira do Centro de Emprego e Formação Profissional do Alentejo Litoral | [nome] | 15-06-2024 |
+| Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego da Maia | [nome] | 15-04-2024 |
+| Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira do Centro de Emprego e Formação Profissional de Braga | [nome] | 01-04-2024 |
+| Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego e Formação Profissional de Entre Douro e Vouga | [nome] | 15-04-2024 |
+| Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego do Centro de Emprego de Gondomar | [nome] | 17-05-2024 |
 
 2024-04-15. - A Diretora do Departamento de Recursos Humanos, Marina Alexandra de Almeida Rana.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:936380101:por
 title: Declaração n.º 139/2025/2
 short_title: null
-summary: 2.ª alteração por adaptação do Plano de Pormenor do Rego Travesso.
+summary: 2.ª alteração por adaptação do Plano de Pormenor do [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ validation:
 
 # Declaração n.º 139/2025/2
 
-2.ª Alteração por Adaptação do Plano de Pormenor do Rego Travesso
+2.ª Alteração por Adaptação do Plano de Pormenor do [nome]
 
-Joaquim Carlos Coelho Tavares, Vice - Presidente da Câmara Municipal do Seixal, torna público que, nos termos do n.º 1 e n.º 2 do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial, aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atualizada, a Câmara Municipal do Seixal deliberou, na sua reunião extraordinária de 16 de julho de 2025, através da Deliberação n.º 264/2025-CMS, aprovar a alteração por adaptação do Plano de Pormenor do Rego Travesso (PPTR), ao Plano Regional de Ordenamento do Território da Área Metropolitana de Lisboa (PROTAML) - [Resolução do Conselho de Ministros n.º 68/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/68-2002-302557), publicada a 8 de abril, ao Programa Regional de Ordenamento Florestal de Lisboa e Vale do Tejo (PROFLVT), aprovado pela Portaria n.º 52/2019 de 11 de fevereiro, retificada pela Declaração de Retificação n.º 13/2019, de 12 de abril, ao Plano de Gestão dos Riscos de Inundações (PGRI) do 2.º Ciclo, segundo o disposto nas alíneas b) e c) do n.º 4 da [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de Abril, às Servidões Administrativas e de Restrições de Utilidade Pública (SARUP), no seguimento da 1.ª alteração por adaptação da 1.ª Revisão do Plano Diretor Municipal do Seixal (PDMS) publicada no Diário da República 2.ª série - n.º 160 - 20 de agosto de 2024, pela Declaração n.º 58/2024 com a Declaração de Retificação n.º 760/2024 de, publicada no Diário da República 2.ª série - n.º 179 - 16 de Setembro de 2024, e de acordo com o disposto na alínea s) do n.º 1 do artigo 17.º do Sistema de Gestão Integrada de Fogos Rurais no Território Continental (versão atualizada), após publicação do Programa Sub-Regional de Ação de Gestão Integrada de Fogos Rurais da Área Metropolitana de Lisboa (PSA-AML) (DR n.º 159, 2.ª série, [Aviso n.º 17830/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/17830-2024-884584101), de 19 de agosto de 2024).
+Joaquim Carlos Coelho Tavares, Vice - Presidente da Câmara Municipal do Seixal, torna público que, nos termos do n.º 1 e n.º 2 do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial, aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua redação atualizada, a Câmara Municipal do Seixal deliberou, na sua reunião extraordinária de 16 de julho de 2025, através da Deliberação n.º 264/2025-CMS, aprovar a alteração por adaptação do Plano de Pormenor do [nome] (PPTR), ao Plano Regional de Ordenamento do Território da Área Metropolitana de Lisboa (PROTAML) - [Resolução do Conselho de Ministros n.º 68/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/68-2002-302557), publicada a 8 de abril, ao Programa Regional de Ordenamento Florestal de Lisboa e Vale do Tejo (PROFLVT), aprovado pela Portaria n.º 52/2019 de 11 de fevereiro, retificada pela Declaração de Retificação n.º 13/2019, de 12 de abril, ao Plano de Gestão dos Riscos de Inundações (PGRI) do 2.º Ciclo, segundo o disposto nas alíneas b) e c) do n.º 4 da [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de Abril, às Servidões Administrativas e de Restrições de Utilidade Pública (SARUP), no seguimento da 1.ª alteração por adaptação da 1.ª Revisão do Plano Diretor Municipal do Seixal (PDMS) publicada no Diário da República 2.ª série - n.º 160 - 20 de agosto de 2024, pela Declaração n.º 58/2024 com a Declaração de Retificação n.º 760/2024 de, publicada no Diário da República 2.ª série - n.º 179 - 16 de Setembro de 2024, e de acordo com o disposto na alínea s) do n.º 1 do artigo 17.º do Sistema de Gestão Integrada de Fogos Rurais no Território Continental (versão atualizada), após publicação do Programa Sub-Regional de Ação de Gestão Integrada de Fogos Rurais da Área Metropolitana de Lisboa (PSA-AML) (DR n.º 159, 2.ª série, [Aviso n.º 17830/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/17830-2024-884584101), de 19 de agosto de 2024).
 
 As adaptações incidem na totalidade da área do PPRT e recaem sobre o Regulamento, através da alteração do artigo 2.º - Destino e parâmetros espaciais, artigo 3.º - Programa funcional e ocupação do solo, artigo 4.º - Parcelamento, artigo 5.º - Tipologia da ocupação edificada, artigo 6.º - Tipologia dos espaços exteriores, artigo 8.º - Redes de infraestruturas e artigo 9.º - Condicionamentos, o aditamento do artigo 9.º - A - Estrutura Ecológica Municipal - âmbito e regime de ocupação, a revogação a alínea a) do n.º 1 do artigo 3.º, o n.º 5 do artigo 6.º e os n.os2 e 3 do artigo 9.º, o desdobramento da Planta Implantação - Áreas de Risco Potencial Significativo de Inundações (1A), o desdobramento da Planta de Implantação - Áreas homogéneas do Programa Regional do Ordenamento Florestal de Lisboa e Vale do Tejo e da Estrutura Ecológica Municipal (1B) e atualização da Planta de Condicionamentos (2A e 2B).
 
@@ -130,7 +132,7 @@ Esta alteração por adaptação entra em vigor no dia útil seguinte à sua pub
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente aviso procede à 2.ª alteração por adaptação do Regulamento do Plano de Pormenor do Rego Travesso, que decorre do seguinte:
+1 - O presente aviso procede à 2.ª alteração por adaptação do Regulamento do Plano de Pormenor do [nome], que decorre do seguinte:
 
 a) Adaptação ao Plano Regional de Ordenamento do Território da Área Metropolitana de Lisboa (PTOTAML) - [Resolução do Conselho de Ministros n.º 68/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/68-2002-302557), publicada em 8 de abril;
 
@@ -142,9 +144,9 @@ d) Atualização das Servidões Administrativas e Restrições de Utilidade Púb
 
 e) Observância da alínea s) do n.º 1 do artigo 17.º do Sistema de Gestão Integrada de Fogos Rurais no Território Continental (versão atualizada), após publicação do Programa Sub-Regional de Ação de Gestão Integrada de Fogos Rurais da Área Metropolitana de Lisboa (PSA-AML) (DR n.º 159, 2.ª série, [Aviso n.º 17830/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/17830-2024-884584101), de 19 de agosto de 2024).
 
-###### Artigo 2.º — Alteração ao Regulamento do Plano de Pormenor do Rego Travesso
+###### Artigo 2.º — Alteração ao Regulamento do Plano de Pormenor do [nome]
 
-São alterados os artigos 2.º a 6.º, 8 e 9.º do Regulamento do Plano de Pormenor do Rego Travesso, e aditado o artigo 9-A.º, que passam ter a seguinte redação:
+São alterados os artigos 2.º a 6.º, 8 e 9.º do Regulamento do Plano de Pormenor do [nome], e aditado o artigo 9-A.º, que passam ter a seguinte redação:
 
 “Artigo 2.º
 
@@ -156,7 +158,7 @@ São alterados os artigos 2.º a 6.º, 8 e 9.º do Regulamento do Plano de Porme
 
 3 - [...]
 
-4 - A área do Plano de Pormenor do Rego Travesso encontra-se integrada nas sub-regiões homogéneas Arribas - Arrábida e Península de Setúbal do Programa Regional de Ordenamento Florestal de Lisboa e Vale do Tejo (PROFLVT), identificadas na Planta de Implantação - Áreas homogéneas do Programa Regional do Ordenamento Florestal de Lisboa e Vale do Tejo e da Estrutura Ecológica Municipal.
+4 - A área do Plano de Pormenor do [nome] encontra-se integrada nas sub-regiões homogéneas Arribas - Arrábida e Península de Setúbal do Programa Regional de Ordenamento Florestal de Lisboa e Vale do Tejo (PROFLVT), identificadas na Planta de Implantação - Áreas homogéneas do Programa Regional do Ordenamento Florestal de Lisboa e Vale do Tejo e da Estrutura Ecológica Municipal.
 
 ###### Artigo 3.º — [...]
 
@@ -240,11 +242,11 @@ De acordo com o fixado na Planta de condicionamentos (peças desenhadas n.º 2A 
 
 1:
 
-a) Recursos Ecológicos: Reserva Ecológica Nacional (REN) - Leitos dos Cursos de água, Reserva Ecológica Nacional e Áreas Excluídas de REN;
+a) Recursos Ecológicos: Reserva Ecológica Nacional (REN) - Leitos dos Cursos de água, Reserva Ecológica Nacional e Áreas Excluídas [nome];
 
-b) Recursos Agrícolas e Florestais: Reserva Agrícola Nacional (RAN) - Reserva Agrícola Nacional e Áreas Excluídas de RAN;
+b) Recursos Agrícolas e Florestais: Reserva Agrícola Nacional (RAN) - Reserva Agrícola Nacional e Áreas Excluídas [nome];
 
-c) Recursos Ecológicos: Rede Natura 2000 - Zona Especial de conservação de Fernão Ferro/Lagoa de Albufeira;
+c) Recursos Ecológicos: Rede Natura 2000 - Zona Especial de conservação de [nome]/Lagoa de Albufeira;
 
 d) Recursos Hídricos: Domínio Público Hídrico - Leitos das Águas fluviais e respetivas margens;
 
@@ -252,7 +254,7 @@ e) Recursos Agrícolas e Florestais: Sobreiros - Povoamentos de Sobreiros;
 
 f) Recursos Agrícolas e Florestais: Proteção ao Risco de Incêndio: Classe de Risco de Incêndio (alta ou muito alta) e Rede Viária Florestal de 1.ª e 3.ª Ordem;
 
-g) Infraestruturas: Drenagem de Águas Residuais - Bombagem ou Tratamento de águas Residuais (ETAR de Fernão Ferro);
+g) Infraestruturas: Drenagem de Águas Residuais - Bombagem ou Tratamento de águas Residuais ([nome]);
 
 h) Infraestruturas: Rede Rodoviária Nacional e Regional - Estrada Nacional (EN 378);
 
@@ -276,7 +278,7 @@ c) de recreio e valorização da paisagem
 
 3 - Na área do plano de pormenor a EEM corresponde a solos afetos a:
 
-a) Área Prioritária1 - área estruturante de proteção e conservação, inserida no sítio de importância comunitária PTCON00054 - Fernão Ferro/Lagoa de Albufeira, área sujeita ao regime do Plano Setorial da Rede Natura 2000, bem como, área estruturante secundária da Rede Ecológica Metropolitana do PROTAML e Sub-região homogénea Arribas-Arrábida do PROFLVT;
+a) Área Prioritária1 - área estruturante de proteção e conservação, inserida no sítio de importância comunitária PTCON00054 - [nome]/Lagoa de Albufeira, área sujeita ao regime do Plano Setorial da Rede Natura 2000, bem como, área estruturante secundária da Rede Ecológica Metropolitana do PROTAML e Sub-região homogénea Arribas-Arrábida do PROFLVT;
 
 b) Área Vital - compreende as áreas que, complementarmente às Áreas Prioritárias, contribuem para a sustentabilidade do território, correspondendo aos espaços livres considerados como vitais para a manutenção da função ecológica dominante e da conectividade entre as áreas e os corredores;
 
@@ -288,11 +290,11 @@ c) Corredor Estruturante Principal - estrutura linear que corresponde ao leito e
 
 ###### Artigo 3.º — Norma Revogatória
 
-São revogados a alínea a) do n.º 1 do artigo 3.º, o n.º 5 do artigo 6.º e os n.os2 e 3 do artigo 9.º do Regulamento do Plano de Pormenor do Rego Travesso.
+São revogados a alínea a) do n.º 1 do artigo 3.º, o n.º 5 do artigo 6.º e os n.os2 e 3 do artigo 9.º do Regulamento do Plano de Pormenor do [nome].
 
 ###### Artigo 4.º — Republicação
 
-É republicado em anexo o Regulamento do Plano de Pormenor do Rego Travesso na sua redação atual.
+É republicado em anexo o Regulamento do Plano de Pormenor do [nome] na sua redação atual.
 
 ###### Artigo 5.º — Entrada em vigor
 
@@ -300,13 +302,13 @@ A presente alteração entra em vigor no dia seguinte ao da sua publicação.
 
 ## ANEXO — (a que se refere o artigo 4.º)
 
-Regulamento do Plano de Pormenor do Rego Travesso
+Regulamento do Plano de Pormenor do [nome]
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-1 - O plano de pormenor do Rego Travesso abrange uma zona conhecida por Quinta do Rego Travesso, tal como se encontra delimitada no extrato da planta de síntese do PDMS - Plano Diretor Municipal do Seixal (planta n.º 3 dos elementos anexos do presente plano de pormenor).
+1 - O plano de pormenor do [nome] abrange uma zona conhecida por Quinta do Rego [nome], tal como se encontra delimitada no extrato da planta de síntese do PDMS - Plano Diretor Municipal do Seixal (planta n.º 3 dos elementos anexos do presente plano de pormenor).
 
-2 - O plano de pormenor do Rego Travesso institui-se nos termos e para os efeitos do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 211/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-1992-228186), de 8 de outubro, e em conformidade com o Plano Diretor Municipal (publicado no Diário da República por força da [Resolução do Conselho de Ministros n.º 65/93](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-1993-690795), de 14 de outubro).
+2 - O plano de pormenor do [nome] institui-se nos termos e para os efeitos do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 211/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-1992-228186), de 8 de outubro, e em conformidade com o Plano Diretor Municipal (publicado no Diário da República por força da [Resolução do Conselho de Ministros n.º 65/93](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-1993-690795), de 14 de outubro).
 
 ###### Artigo 2.º — Destino e parâmetros espaciais
 
@@ -316,7 +318,7 @@ Regulamento do Plano de Pormenor do Rego Travesso
 
 3 - A área bruta total de construção admitida é de 57 375 m2 e resulta do definido na UNOP, tendo em consideração o n.º 1 do artigo 39.º e o artigo 22.º do Regulamento do PDMS.
 
-4 - A área do plano de pormenor do Rego Travesso encontra-se integrada nas sub-regiões homogénea Arribas - Arrábida e da Península de Setúbal do Programa Regional de Ordenamento Florestal de Lisboa e Vale do Tejo (PROFLVT), identificadas na Planta de Implantação - Áreas homogéneas do Programa Regional do Ordenamento Florestal de Lisboa e Vale do Tejo e da Estrutura Ecológica Municipal.
+4 - A área do plano de pormenor do [nome] encontra-se integrada nas sub-regiões homogénea Arribas - Arrábida e da Península de Setúbal do Programa Regional de Ordenamento Florestal de Lisboa e Vale do Tejo (PROFLVT), identificadas na Planta de Implantação - Áreas homogéneas do Programa Regional do Ordenamento Florestal de Lisboa e Vale do Tejo e da Estrutura Ecológica Municipal.
 
 ###### Artigo 3.º — Programa funcional e ocupação do solo
 
@@ -393,7 +395,7 @@ Parcela n.º 3 - hotel - 47 404 m2;
 
 Parcela n.º 4 - aparthotel ou apartamentos turísticos - 55 048 m2.
 
-3 - A diferença entre a área total de 1 019 989 m2 e a soma das parcelas referidas no n.º 2 é absorvida pela área de implantação da ETAR de Fernão Ferro - 23 651 m2 - e pela área ocupada pela via pública a criar para acesso aos empreendimentos - 8 252 m2.
+3 - A diferença entre a área total de 1 019 989 m2 e a soma das parcelas referidas no n.º 2 é absorvida pela área de implantação da [nome] - [número] m2 - e pela área ocupada pela via pública a criar para acesso aos empreendimentos - 8 252 m2.
 
 4 - As parcelas designadas por campo de golfe, aldeamento turístico, hotel e aparthotel ou apartamentos turísticos darão origem à constituição de lotes, nos termos e para os efeitos do [Decreto-Lei n.º 448/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1991-308715), de 29 de novembro.
 
@@ -599,7 +601,7 @@ d) Rede primária de esgotos - dada a localização da ETAR e perante as pendent
 
 Prevê-se a ligação do esgoto do hotel ao coletor que corre ao longo do limite nascente do terreno, devendo o clube de golfe ligar-se ao coletor de ligação ao aldeamento turístico e ao aparthotel/apartamentos turísticos. Quanto às instalações de apoio ao campo de golfe [nomeadamente os sanitários a que se refere a alínea d) do n.º 1 do artigo 5.º do presente Regulamento], dependendo da respetiva localização, poderão dispor de ligações aos tramos das redes que lhe estiverem mais próximas e para onde essa ligação se apresente tecnicamente conveniente;
 
-e) Rede primária de águas - o abastecimento deverá ser assegurado a partir de uma ligação à conduta distribuidora existente junto à entrada do Laranjeiro. Esta deverá ser estendida até à entrada no Rego Travesso através de uma conduta de 450 mm, a executar em PVC.
+e) Rede primária de águas - o abastecimento deverá ser assegurado a partir de uma ligação à conduta distribuidora existente junto à entrada do Laranjeiro. Esta deverá ser estendida até à entrada no [nome] através de uma conduta de 450 mm, a executar em PVC.
 
 No desenvolvimento do respetivo projeto de execução (a levar a cabo em fase ulterior e em correspondência com o faseamento definido neste plano de pormenor), deverá adotar-se uma capitação de 300 l por dia por habitante e um coeficiente de afluência de 0,8.
 
@@ -613,11 +615,11 @@ De acordo com o fixado na Planta de condicionamentos (peças desenhadas n.º 2A 
 
 1:
 
-a) Recursos Ecológicos: Reserva Ecológica Nacional (REN) - Leitos dos Cursos de água, Reserva Ecológica Nacional e Áreas Excluídas de REN;
+a) Recursos Ecológicos: Reserva Ecológica Nacional (REN) - Leitos dos Cursos de água, Reserva Ecológica Nacional e Áreas Excluídas [nome];
 
-b) Recursos Agrícolas e Florestais: Reserva Agrícola Nacional (RAN) - Reserva Agrícola Nacional e Áreas Excluídas de RAN.
+b) Recursos Agrícolas e Florestais: Reserva Agrícola Nacional (RAN) - Reserva Agrícola Nacional e Áreas Excluídas [nome].
 
-c) Recursos Ecológicos: Rede Natura 2000 - Zona Especial de conservação de Fernão Ferro/Lagoa de Albufeira;
+c) Recursos Ecológicos: Rede Natura 2000 - Zona Especial de conservação de [nome]/Lagoa de Albufeira;
 
 d) Recursos Hídricos: Domínio Público Hídrico - Leitos das Águas fluviais e respetivas margens;
 
@@ -625,7 +627,7 @@ e) Recursos Agrícolas e Florestais: Sobreiros - Povoamentos de Sobreiros;
 
 f) Recursos Agrícolas e Florestais: Proteção ao Risco de Incêndio: Classe de Risco de Incêndio (alta ou muito alta);
 
-g) Infraestruturas: Drenagem de Águas Residuais - Bombagem ou Tratamento de águas Residuais (ETAR de Fernão Ferro);
+g) Infraestruturas: Drenagem de Águas Residuais - Bombagem ou Tratamento de águas Residuais ([nome]);
 
 h) Infraestruturas: Rede Rodoviária Nacional e Regional - Estrada Nacional (EN 378);
 
@@ -649,7 +651,7 @@ f) De recreio e valorização da paisagem
 
 3 - Na área do plano de pormenor a EEM corresponde a solos afetos a:
 
-a) Área Prioritária1 - área estruturante de proteção e conservação, inserida no sítio de importância comunitária PTCON00054 - Fernão Ferro/Lagoa de Albufeira, área sujeita ao regime do Plano Setorial da Rede Natura 2000, bem como, área estruturante secundária da Rede Ecológica Metropolitana do PROTAML e Sub-região homogénea Arribas-Arrábida do PROFLVT;
+a) Área Prioritária1 - área estruturante de proteção e conservação, inserida no sítio de importância comunitária PTCON00054 - [nome]/Lagoa de Albufeira, área sujeita ao regime do Plano Setorial da Rede Natura 2000, bem como, área estruturante secundária da Rede Ecológica Metropolitana do PROTAML e Sub-região homogénea Arribas-Arrábida do PROFLVT;
 
 b) Área Vital - compreende as áreas que, complementarmente às Áreas Prioritárias, contribuem para a sustentabilidade do território, correspondendo aos espaços livres considerados como vitais para a manutenção da função ecológica dominante e da conectividade entre as áreas e os corredores;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Rectificação ao aviso n.º 6519/2011, publicado no Diário da República, 2.ª
 
 Para os devidos efeitos, torna-se público que, por lapso, o aviso mencionado em epígrafe saiu com uma inexactidão, pelo que onde se lê «a designação dos seguintes técnicos superiores como chefes das equipas multidisciplinares, com efeitos a partir de 10 de Janeiro de 2010» deve ler-se «a designação dos seguintes técnicos superiores como chefes das equipas multidisciplinares, com efeitos a partir de 10 de Janeiro de 2011».
 
-17 de Março de 2011. - Por subdelegação de competências da Vereadora dos Recursos Humanos, o Director do Departamento, Carlos Santos.
+17 de Março de 2011. - Por subdelegação de competências da Vereadora dos Recursos Humanos, o Director do Departamento, [nome].
 
 304534991

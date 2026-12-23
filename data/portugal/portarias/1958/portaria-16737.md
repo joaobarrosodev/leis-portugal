@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16737-1958-353480
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16737-1958-353480
+  content_url: https://files.diariodarepublica.pt/1s/1958/06/13100/05070507.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:23:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a1d32a8183f5f65b595ead02b20b0766c2cfb976fb360a9b86efe6e31bd6c3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:23:34Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16737
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/13100/05070507.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/13100/05070507.pdf)
+
+Convindo providenciar no sentido do regular funcionamento dos serviços da Força Aérea:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional, que se observe 0 seguinte:
+
+1.º O pessoal militar permanente e não permanente da Força Aérea, fixado nos artigos 5.º e 9.º do Decreto-Lei n.º 41 492, de 31 de Dezembro de 1957, pode, dentro das suas especialidades, ser subespecializado por forma a poder desempenhar funções que, embora no âmbito dos seus conhecimentos, tenham características de acentuada particularidade.
+
+§ único. As subespecialidades a considerar serão fixadas em despacho do Subsecretário de Estado da Aeronáutica.
+
+2.º O pessoal referido no número anterior é, em relação às suas especialidades ou subespecialidades, ainda classificado de acordo com a sua aptidão profissonal.
+
+§ único. As normas para a classificação da aptidão profissional são fixadas em despacho do Subsecretário de Estado da Aeronáutica.
+
+8.º À colocação do pessoal referido nos números amteriores no Subsecretariado de Estado da Aeronáutica, nas direcções dos serviços da Força Aérea, nos comandos das regiões e zonas aéreas e nas unidades da Força Aérea faz-se normalmente tendo em consideração, por ordem de prioridade:
+
+Posto e especialidade; |
+
+Subespecialidade;
+
+Aptidão profissional e outros factores.
+
+§ único. Quando a observância das prioridades estahelecidas no corpo deste número conduza à atribuição a determinado pessoal de funções para o desempenho “das quais não possua a necessária subespecialidade, deverá tal pessoal ser mandado subespecializar-se.
+
+Presidência do Conselho, 20 de Junho de 1958. — O Subsecretário de Estado da Aeronáutica, Kaulza Oliverra de Arriaga.

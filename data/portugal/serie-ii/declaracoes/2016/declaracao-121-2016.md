@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 121/2016
 
-Declara-se que fica sem efeito a inclusão de Fátima Maria Miranda Sousa Vieira, assistente operacional da Secretaria Regional da Educação Madeira, publicada no Diário da República, n.º 151, 2.ª série, de 8 de agosto de 2016 (aviso n.º 9748/2016) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assistente operacional da Secretaria Regional da Educação Madeira, publicada no Diário da República, n.º 151, 2.ª série, de 8 de agosto de 2016 (aviso n.º 9748/2016) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2016-08-30. - O Diretor Central, Serafim R. Amorim.
 

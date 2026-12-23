@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1932/2010
 
-Isaura Maria Elias Crisóstomo Bernardino Morais, Presidente da Câmara Municipal de Rio Maior, cumprindo o estipulado no n.º 1.º do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 29/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2010-612653) de 1 de Abril, torna público o procedimento por ajuste directo aprovado pelo seu despacho emitido no dia 19 de Agosto de 2010, para a prestação de serviços de elaboração dos projectos de execução do Centro Escolar n.º 3 - S. João da Ribeira, com o preço base de (euro) 40.000,00 (quarenta mil euros), acrescidos de IVA, convidando as seguintes empresas: António da Silva & Nunes, Lda.; A.G.P. - Ambiente, Gestão e Projectos, Lda.; Inplenitus - Arquitectura e Soluções, Unipessoal, Lda.; D.& A. - Design e Arquitectura, Lda. e Armando Venâncio - Engenharia, Lda.
+Isaura Maria Elias Crisóstomo Bernardino Morais, Presidente da Câmara Municipal de Rio Maior, cumprindo o estipulado no n.º 1.º do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 29/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2010-612653) de 1 de Abril, torna público o procedimento por ajuste directo aprovado pelo seu despacho emitido no dia 19 de Agosto de 2010, para a prestação de serviços de elaboração dos projectos de execução do Centro Escolar n.º 3 - S. João da Ribeira, com o preço base de (euro) 40.000,00 (quarenta mil euros), acrescidos de IVA, convidando as seguintes empresas: [nome] & Nunes, Lda.; A.G.P. - Ambiente, Gestão e Projectos, Lda.; Inplenitus - Arquitectura e Soluções, Unipessoal, Lda.; D.& A. - Design e Arquitectura, Lda. e [nome] - Engenharia, Lda.
 
 14 de Outubro de 2010. - A Presidente da Câmara, Isaura Maria Elias Crisóstomo Bernardino Morais.
 

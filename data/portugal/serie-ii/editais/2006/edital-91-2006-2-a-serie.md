@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,32 +92,32 @@ Edital n.º 91/2006 (2.ª série). - Notificação de cancelamento da inscriçã
 
 Número de mediador ... Nome ... Autorização
 
-4015760 ... Agostinho José Pereira Ribeiro ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4137565 ... Ana Catarina Caldas Custódio Silva ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4028705 ... António Guilherme Barbosa Leite Perry ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4027956 ... António Jorge Pinto Ferreira Alves ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4016181 ... Fernando Santos Machado ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4121619 ... Jaime Alberto Moreira Mendes ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4076109 ... José Francisco Guerreiro ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4152204 ... José Miguel Perlico Machado Brandão ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4010900 ... José Manuel Pinto Barbosa ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4163480 ... Luís Miguel Dionísio Sousa ... Vida.
+[número] ... [nome] ... Vida.
 
-4065143 ... Maria Fernanda Gomes Silva Abreu ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4162736 ... Rui Manuel Monteiro Sousa ... Vida.
+[número] ... [nome] ... Vida.
 
-4122339 ... Sérgio Hernani Santos Maroco ... Vida e não vida.
+[número] ... [nome] ... Vida e não vida.
 
-4155878 ... Vanessa Alexandra Santos Coelho ... Não vida.
+[número] ... [nome] ... Não vida.
 
 6 de Fevereiro de 2006. - O Director-Geral, António Egídio Reis.

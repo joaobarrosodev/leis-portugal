@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -357,7 +359,7 @@ As superfícies ocupadas com árvores florestais, naturais ou plantadas, com uma
 
 As superfícies ocupadas com árvores florestais em que as quercíneas, sobreiro, azinheira, carvalho negral ou outro tipo de quercus, são predominantes, mais de 75 % do coberto arbóreo, e em que o sob coberto é utilizado para a produção vegetal com culturas temporárias ou com pastagem permanente.
 
-2.1.2 - Sob coberto de Castanheiro, Alfarrobeira ou Pinhal Manso:
+2.1.2 - Sob coberto de Castanheiro, Alfarrobeira ou [nome]:
 
 As superfícies ocupadas com árvores florestais em que o castanheiro, a alfarrobeira ou o pinheiro manso é predominante, mais de 75 % do coberto arbóreo, e em que o sob coberto é utilizado para a produção vegetal com culturas temporárias ou com pastagem permanente.
 
@@ -723,7 +725,7 @@ As superfícies ocupadas com árvores florestais, naturais ou plantadas, com uma
 
 As superfícies ocupadas com árvores florestais em que as quercíneas, sobreiro, azinheira, carvalho negral ou outro tipo de quercus, são predominantes, mais de 75 % do coberto arbóreo, e em que o sob coberto é utilizado para a produção vegetal com culturas temporárias ou com pastagem permanente.
 
-2.1.2 - Sob coberto de Castanheiro, Alfarrobeira ou Pinhal Manso
+2.1.2 - Sob coberto de Castanheiro, Alfarrobeira ou [nome]
 
 As superfícies ocupadas com árvores florestais em que o castanheiro, a alfarrobeira ou o pinheiro manso é predominante, mais de 75 % do coberto arbóreo, e em que o sob coberto é utilizado para a produção vegetal com culturas temporárias ou com pastagem permanente.
 

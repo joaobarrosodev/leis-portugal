@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2324751:por
 title: Deliberação n.º 2150/2007
 short_title: null
-summary: Nomeação de João Nuno Mendonça na categoria de técnico profissional principal
+summary: Nomeação de [nome] na categoria de técnico profissional principal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2150/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 6 de Setembro de 2007, João Nuno Mendonça, técnico profissional principal, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., foi nomeado na categoria de técnico profissional especialista do mesmo quadro de pessoal, remunerado pelo escalão 1, índice 269, com efeitos à data da deliberação do conselho directivo, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 6 de Setembro de 2007, [nome], técnico profissional principal, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., foi nomeado na categoria de técnico profissional especialista do mesmo quadro de pessoal, remunerado pelo escalão 1, índice 269, com efeitos à data da deliberação do conselho directivo, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Outubro de 2007. - A Directora do Gabinete de Recursos Humanos, Isabel Grilo.

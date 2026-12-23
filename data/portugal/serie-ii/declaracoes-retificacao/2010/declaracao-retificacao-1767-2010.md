@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1786154:por
 title: Declaração de Rectificação n.º 1767/2010
 short_title: null
-summary: Equiparação a bolseiro do juiz de direito Dr. José Emanuel Correia Garcia
+summary: Equiparação a bolseiro do juiz de direito Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 1767/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 161, de 19 de Agosto de 2010, a p. 44 412, o despacho (extracto) n.º 13 438/2010, onde se lê «Juiz de Direito, Dr. José Emanuel Correia Garcia, pelo período de um ano, a iniciar a 02 de Setembro de 2010 e com final em 31.08.2010,» deve ler-se «juiz de direito, Dr. José Emanuel Correia Garcia, pelo período de um ano, a iniciar a 2 de Setembro de 2010 e com final em 31 de Agosto de 2011,».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 161, de 19 de Agosto de 2010, a p. 44 412, o despacho (extracto) n.º 13 438/2010, onde se lê «Juiz de Direito, Dr. [nome], pelo período de um ano, a iniciar a 02 de Setembro de 2010 e com final em 31.08.2010,» deve ler-se «juiz de direito, Dr. [nome], pelo período de um ano, a iniciar a 2 de Setembro de 2010 e com final em 31 de Agosto de 2011,».
 
-24 de Agosto de 2010. - A Juíza-Secretária, Maria João de Sousa e Faro.
+24 de Agosto de 2010. - A Juíza-Secretária, [nome].
 
 203628122

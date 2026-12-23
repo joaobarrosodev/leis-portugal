@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1804678:por
 title: Declaração de Rectificação n.º 604/2009
 short_title: null
-summary: Declaração de rectificação referente à licenciada Maria del Pilar Villoria Miguel
+summary: Declaração de rectificação referente à licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 604/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, n.º 232, de 5 de Dezembro de 2005, o Despacho (extracto) n.º 24 965/2005 (2.ª Série), referente à Lic.ª Maria del Pilar Villoria Miguel, rectifica-se que onde se Lê: "assistente convidada a tempo parcial (10 %)" deve ler-se "assistente convidada a tempo parcial (20 %).
+Por ter saído com inexactidão a publicação inserta no Diário da República, n.º 232, de 5 de Dezembro de 2005, o Despacho (extracto) n.º 24 965/2005 (2.ª Série), referente à Lic.ª [nome], rectifica-se que onde se Lê: "assistente convidada a tempo parcial (10 %)" deve ler-se "assistente convidada a tempo parcial (20 %).
 
 19 de Fevereiro de 2009. - A Chefe de Divisão do Expediente e Pessoal, Alda Bebiano Ribeiro.

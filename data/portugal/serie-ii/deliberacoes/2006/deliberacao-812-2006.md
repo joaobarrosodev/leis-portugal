@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 812/2006. - 1 - Nos termos dos artigos 35.º a 37.º do Código do Procedimento Administrativo e do artigo 6.º do [Decreto-Lei n.º 129/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2001-163641), de 18 de Abril, o conselho de direcção dos Serviços Sociais do Ministério da Justiça deliberou por unanimidade delegar os poderes próprios do conselho de direcção e subdelegar os poderes previstos nas alíneas i), l), m) e p) do despacho n.º 13 099/2005, de 15 de Junho:
 
-a) No vogal João Carlos Ouro Sardinha, as competências para a prática de actos de gestão nas áreas orçamental e realização de despesa, Direcção de Recursos Humanos e Financeiros e Núcleo de Sistemas de Informação;
+a) No vogal [nome], as competências para a prática de actos de gestão nas áreas orçamental e realização de despesa, Direcção de Recursos Humanos e Financeiros e Núcleo de Sistemas de Informação;
 
-b) No vogal Pedro Gonçalo Avilez Sá Nogueira Ferreira, as competências para a prática de actos de gestão na área da Direcção de Saúde e Acção Social, bem como as competências para autorizar a admissão de beneficiários, suspender o direito a benefícios ou cancelar a sua inscrição, nos termos da legislação aplicável.
+b) No vogal [nome], as competências para a prática de actos de gestão na área da Direcção de Saúde e Acção Social, bem como as competências para autorizar a admissão de beneficiários, suspender o direito a benefícios ou cancelar a sua inscrição, nos termos da legislação aplicável.
 
 2 - A presente deliberação produz efeitos desde 16 de Janeiro de 2006, ficando por este meio ratificados todos os actos praticados, nos termos do disposto no n.º 3 do artigo 137.º do Código do Procedimento Administrativo.
 

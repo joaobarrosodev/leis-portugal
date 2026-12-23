@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 566/2002 - AP. - Por deliberação de 16 de Janeiro de 2002 do conselho de administração:
 
-Dr. Artur Freitas Vieira de Brito, director de serviço de medidina interna - não renovada a comissão de serviço anterior do cargo de director do referido serviço, com efeitos a partir de 16 de Janeiro de 2002, por revogação da deliberação do conselho de administração de 18 de Janeiro de 2001.
+Dr. [nome], director de serviço de medidina interna - não renovada a comissão de serviço anterior do cargo de director do referido serviço, com efeitos a partir de 16 de Janeiro de 2002, por revogação da deliberação do conselho de administração de 18 de Janeiro de 2001.
 
 28 de Janeiro de 2002. - O Administrador-Delegado, Luis Gonzaga Machado Ferreira.

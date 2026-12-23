@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39026-1952-669831
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39026-1952-669831
+  content_url: https://files.diariodarepublica.pt/1s/1952/12/27400/12411242.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:11:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6ab3a9563051e595010098bde2b983fee214146c0e943f8c8d5b59d10a8a060d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:11:50Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39026
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/12/27400/12411242.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/12/27400/12411242.pdf)
+
+Tornando-se necessário dotar a escola primária anexa à Escola Normal Luís de Camões, da cidade de Goa, com o pessoal correspondente às suas necessidades pedagógicas e rever as condições do seu provimento ;
+
+Atendendo ao que representou o Governo-Geral do Estado da Índia, e com parecer da Secção Permanente do Conselho do Governo e do Conselho de Instrução Pública;
+
+- Tendo .em vista o disposto no $& 1.º do artigo 150.º da Constituição, por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º do mesmo diploma, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º O quadro docente da escola primária anexa à Escola Normal Luís de Camões, da cidade de Goa, é constituído de cinco professores, devendo, pelo menos, um ser do sexo feminino e continuando a competir a todos os vencimentos atribuídos aos professores de 1.º classe do ensino primário do Estado da Índia.
+
+Art. 2.º O provimento dos lugares referidos no artigo anterior será feito, mediante concurso documental, entre professores diplomados para o ensino primário, com a valorização de diploma não inferior a 15 valores, devendo ter preferência absoluta os que possuam a habilitação das cadeiras de Ciências Pedagógicas das Faculdades de Letras.
+
+Art. 3.º Transitam para o quadro a que se refere este decreto os três lugares criados no quadro do ensino primário oficial para cumprimento do disposto na alínea, 6) do artigo 5.º do Diploma Legislativo Ministerial n.º 1, datado de Goa em 25 de Abril de 1952, devendo ser neles providas as professoras da extinta Escola Nacional do Sexo Feminino, sem mais formalidades e sem direito à gratificação especial que a lei prevê para as situações em que vão ser investidas.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 6 de Dezembro de 1952. — Francisco Higino CraveIrRO Lopes — António de Oliveira Salazar — Manuel Maria Sarmento Rodrigues.
+
+Para ser publicado no Boletim Oficial do Estado da Índia. — M. M. Sarmento Rodrigues.

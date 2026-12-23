@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1277/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 31 de Maio de 2001:
 
-Graça Maria Rebelo Ferreira Guiomar Oliveira, Albertina Correia de Almeida Breia de Jesus, Maria Esmeralda Coelho Lourenço da Silva Marques, Ana Cristina Narciso Leitão Rodrigues, Isabel Maria Ramires da Silva Felgueira, Anabela de Jesus Ramos Lopes, Maria de Fátima Simões dos Santos Cruz, Carla Isabel Albuquerque Amaral Fernandes Esteves, Maria Eugénia Mamede Oliveira Trindade, Ermelinda Maria Figueiredo da Cunha e Fernanda Isabel Figueiredo Lopes, técnicas profissionais de 2.ª classe do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeadas, precedendo concurso, técnicas profissionais de 1.ª classe, da carreira de secretária/recepcionista, do quadro de pessoal deste Hospital, com efeitos reportados a 1 de Junho de 2001, por urgência de serviço, com exoneração das anteriores funções nesta data. (Isenta de visto do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], técnicas profissionais de 2.ª classe do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeadas, precedendo concurso, técnicas profissionais de 1.ª classe, da carreira de secretária/recepcionista, do quadro de pessoal deste Hospital, com efeitos reportados a 1 de Junho de 2001, por urgência de serviço, com exoneração das anteriores funções nesta data. (Isenta de visto do Tribunal de Contas.)
 
 18 de Junho de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

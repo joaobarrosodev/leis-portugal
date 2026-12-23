@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:455883:por
 title: Portaria n.º 586/2008
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Maria Luísa dos Reis Mota de Campos a zona de caça turística do Pombal, englobando
-  vários prédios rústicos sitos na freguesia e município de Castelo Branco (processo n.º 4871-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística do Pombal, englobando vários prédios rústicos
+  sitos na freguesia e município de Castelo Branco (processo n.º 4871-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Castelo Branco:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a Maria Luísa dos Reis Mota de Campos, com o número de identificação fiscal 139693394 e sede na Avenida de Luís Bívar, 93, 4.º, esquerdo, 1050-143 Lisboa, a zona de caça turística do Pombal (processo n.º 4871-DGRF), englobando vários prédios rústicos sitos na freguesia e município de Castelo Branco, com a área de 1037 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística do Pombal (processo n.º 4871-DGRF), englobando vários prédios rústicos sitos na freguesia e município de Castelo Branco, com a área de 1037 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

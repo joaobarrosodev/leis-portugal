@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 429/2005. - Por deliberação de 27 de Janeiro de 2005 do conselho de administração:
 
-Emília Maria Pinheiro Cardoso Mendes e Maria Manuela Castro Costa Póvoa, enfermeiras graduadas - autorizado o regime de horário acrescido a partir de 1 de Março de 2005. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiras graduadas - autorizado o regime de horário acrescido a partir de 1 de Março de 2005. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 4 de Março de 2005. - A Administradora, Célia Gouveia Rosa.

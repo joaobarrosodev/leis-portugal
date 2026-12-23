@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,13 +125,13 @@ Em face do exposto, é estabelecido o presente Acordo Coletivo de Empregador Pú
 
 Pelo empregador público
 
-Nuno Filipe André Gaudêncio, Presidente da Junta de Freguesia de Odivelas,
+[nome], Presidente da Junta de Freguesia de Odivelas,
 
 Pelas associações sindicais
 
-Pedro Manuel Dias Salvado e Tiago Miguel Borges Rocha, em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos;
+[nome], em representação do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos;
 
-João Carlos Quintino Samina Coelho e Ludgero Paulo Nascimento Pintão, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
+[nome], em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
 
 Doravante designadas partes, quando referidas conjuntamente.
 
@@ -1029,21 +1031,21 @@ Odivelas, 29 de agosto de 2018.
 
 Pelo Empregador Público:
 
-Nuno Filipe André Gaudêncio, na qualidade de Presidente da Junta de Freguesia de Odivelas.
+[nome], na qualidade de Presidente da Junta de Freguesia de Odivelas.
 
 Pelas Associações Sindicais:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Pedro Manuel Dias Salvado, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
-Tiago Miguel Borges Rocha, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-João Carlos Quintino Samina Coelho, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
-Ludgero Paulo Nascimento Pintão, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Depositado em 14 de setembro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 137/2018, a fls. 92 do Livro n.º 2.
 

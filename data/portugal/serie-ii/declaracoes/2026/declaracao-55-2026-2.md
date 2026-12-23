@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 # Declaração n.º 55/2026/2
 
-Considerando o pedido de escusa apresentado pela Doutora Maribel Yasmina Campos Alves Santos, Professora Catedrática do Departamento de Sistemas de Informação da Escola de Engenharia da Universidade do Minho, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri, nomeado por meu despacho de 12 de maio de 2026, do concurso documental, de âmbito internacional, de recrutamento para um posto de trabalho de professor associado, na área disciplinar de Sistemas de Informação nas Organizações e na Sociedade da Escola de Engenharia, relativo ao Edital n.º 630/2026, publicado no Diário da República, 2.ª série, n.º 103, de 28 de maio de 2026, o qual passa a ter a seguinte composição:
+Considerando o pedido de escusa apresentado pela Doutora [nome], Professora Catedrática do Departamento de Sistemas de Informação da Escola de Engenharia da Universidade do Minho, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri, nomeado por meu despacho de 12 de maio de 2026, do concurso documental, de âmbito internacional, de recrutamento para um posto de trabalho de professor associado, na área disciplinar de Sistemas de Informação nas Organizações e na Sociedade da Escola de Engenharia, relativo ao Edital n.º 630/2026, publicado no Diário da República, 2.ª série, n.º 103, de 28 de maio de 2026, o qual passa a ter a seguinte composição:
 
 Presidente: Reitor da Universidade do Minho
 
 Vogais:
 
-Doutor António Maria Palma dos Reis, Professor Catedrático do Departamento de Gestão do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Gestão do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Doutor Fernando José Ferreira Lucas Bação, Professor Catedrático, Instituto Superior de Estatística e Gestão da Informação, Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático, Instituto Superior de Estatística e Gestão da Informação, Universidade Nova de Lisboa;
 
-Doutor Tiago André Gonçalves Félix de Oliveira, Professor Catedrático do Instituto Superior de Estatística e Gestão da Informação da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior de Estatística e Gestão da Informação da Universidade Nova de Lisboa;
 
-Doutora Silvina Maria Vagos Santana, Professora Catedrática do Departamento de Economia, Gestão e Engenharia Industrial e Turismo da Universidade de Aveiro;
+Doutora [nome], Professora Catedrática do Departamento de Economia, Gestão e Engenharia Industrial e Turismo da Universidade de Aveiro;
 
-Doutor João Álvaro Brandão Soares de Carvalho, Professor Catedrático do Departamento de Sistemas de Informação da Escola de Engenharia da Universidade do Minho;
+Doutor [nome], Professor Catedrático do Departamento de Sistemas de Informação da Escola de Engenharia da Universidade do Minho;
 
-Doutora Cristiane Drebes Pedron, Professora Titular, Universidade Nove de Julho - UNINOVE, Brasil.
+Doutora [nome], Professora Titular, Universidade Nove de Julho - UNINOVE, Brasil.
 
 4 de agosto de 2026. - O Reitor da Universidade do Minho, Pedro Miguel Ferreira Martins Arezes.
 

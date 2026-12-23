@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -230,7 +232,7 @@ a) Formulário de candidatura, devidamente preenchido, disponível nos Serviços
 
 b) Declaração, sob compromisso de honra, de que o candidato não tem nacionalidade portuguesa, nem está abrangida pelas exceções previstas no n.º 2 do artigo 2.º deste regulamento;
 
-c) Documento comprovativo da conclusão do ensino secundário português (Ficha ENES) ou de habilitação legalmente equivalente, bem como das respetivas classificações obtidas; ou
+c) Documento comprovativo da conclusão do ensino secundário português ([nome]) ou de habilitação legalmente equivalente, bem como das respetivas classificações obtidas; ou
 
 d) Documento comprovativo da titularidade de uma qualificação que, no país em que foi obtida, lhe confira o direito de candidatura e ingresso no ensino superior desse país, bem como da respetiva classificação, fazendo prova da sua validação pela entidade competente desse país;
 

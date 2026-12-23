@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 6633/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/6633-2026-1125716801), no Diário da República, 2.ª série, n.º 100, de 25 de maio de 2026, retifica-se que onde se lê:
 
-«Presidente - Maria Paula Vieira Campos Pereira Claro (Subdiretora);
+«Presidente - [nome] (Subdiretora);
 
-1.º Vogal efetivo - Ana Sofia Rodrigues Dias (Psicóloga), que substituirá o Presidente nas suas ausências e impedimentos;
+1.º Vogal efetivo - [nome] (Psicóloga), que substituirá o Presidente nas suas ausências e impedimentos;
 
-2.º Vogal efetivo - Luís Filipe Pacheco Carreiro (Adjunto);
+2.º Vogal efetivo - [nome] (Adjunto);
 
-1.º Vogal suplente - Paula Maria Carvalho da Silva (Psicóloga);»
+1.º Vogal suplente - [nome] (Psicóloga);»
 
 deve ler-se:
 
-«Presidente - Ana Sofia Rodrigues Dias (Psicóloga);
+«Presidente - [nome] (Psicóloga);
 
-1.º Vogal efetivo - Paula Maria Carvalho da Silva (Psicóloga), que substituirá o Presidente nas suas ausências e impedimentos;
+1.º Vogal efetivo - [nome] (Psicóloga), que substituirá o Presidente nas suas ausências e impedimentos;
 
-2.º Vogal efetivo - Maria Paula Vieira Campos Pereira Claro (Subdiretora);
+2.º Vogal efetivo - [nome] (Subdiretora);
 
-1.º Vogal suplente - Luís Filipe Pacheco Carreiro (Adjunto);»
+1.º Vogal suplente - [nome] (Adjunto);»
 
 25 de maio de 2026. - A Diretora, Anabela da Purificação Rosa Pereira.
 

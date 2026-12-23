@@ -4,7 +4,7 @@ id: pt:dre:205691000:por
 title: Despacho n.º 89/2023
 short_title: null
 summary: Designação, em regime de comissão de serviço, para o cargo de chefe de equipa da Unidade de Suporte Monitorização,
-  Avaliação e Estratégia da «Recuperar Portugal», do mestre Tomás Fidélis da Silva Nogueira
+  Avaliação e Estratégia da «Recuperar Portugal», do mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ O n.º 1 do artigo 6.º do referido diploma legal estabelece que a coordenação
 
 Para os pretendidos efeitos, dispõe a referida RCM que a «Recuperar Portugal» é dirigida por um presidente, um vice-presidente e quatro coordenadores de equipas de projeto, podendo o presidente designar, em regime de comissão de serviço, até cinco chefes de equipas das unidades de suporte, os quais são remunerados até ao nível 70 da tabela remuneratória única dos trabalhadores que exercem funções públicas, nos termos e com as limitações legalmente previstas.
 
-Nesta medida, e havendo necessidade de preencher, desde já, a Unidade de Suporte Monitorização, Avaliação e Estratégia da «Recuperar Portugal», é designado, em regime de comissão de serviço, com o nível remuneratório 63 da tabela remuneratória única dos trabalhadores que exercem funções públicas, o mestre Tomás Fidélis da Silva Nogueira, como Chefe de Equipa da Unidade de Suporte Monitorização, Avaliação e Estratégia da «Recuperar Portugal» nos termos e para os efeitos legalmente previstos nos n.os 4, in fine, 13, 17 e 22, todos da Resolução do Conselho de Ministros n.º 46B/2021, de 4 de maio, na sua atual redação introduzida pela [Resolução do Conselho de Ministros n.º 93/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/93-2022-202345718), de 18 de outubro.
+Nesta medida, e havendo necessidade de preencher, desde já, a Unidade de Suporte Monitorização, Avaliação e Estratégia da «Recuperar Portugal», é designado, em regime de comissão de serviço, com o nível remuneratório 63 da tabela remuneratória única dos trabalhadores que exercem funções públicas, o mestre [nome], como Chefe de Equipa da Unidade de Suporte Monitorização, Avaliação e Estratégia da «Recuperar Portugal» nos termos e para os efeitos legalmente previstos nos n.os 4, in fine, 13, 17 e 22, todos da Resolução do Conselho de Ministros n.º 46B/2021, de 4 de maio, na sua atual redação introduzida pela [Resolução do Conselho de Ministros n.º 93/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/93-2022-202345718), de 18 de outubro.
 
 O designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos da unidade orgânica em causa e é dotado da necessária competência e aptidão para o exercício do cargo, conforme evidenciado pela nota curricular anexa ao presente despacho.
 
@@ -115,8 +117,6 @@ O presente despacho produz efeitos a 1 de janeiro de 2023.
 
 Nota curricular
 
-Mestre em Gestão pela Católica-Lisbon School of Business and Economics da Universidade Católica Portuguesa, com licenciatura em Economia pela Católica-Lisbon School of Business and Economics da Universidade Católica Portuguesa. Entre 2013 e 2014, lecionou na Universidade Católica Portuguesa, onde foi assistente de investigação e exerceu funções de diretor executivo de uma start-up ligada a inovações em saúde designada Patient Innovation.
-
-Entre 2014 e 2021 desempenhou funções de analista financeiro e de associado financeiro em capital de risco, na empresa Oxy Capital.
+[…]
 
 315987517

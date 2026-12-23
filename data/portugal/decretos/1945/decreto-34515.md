@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34515-1945-614816
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34515-1945-614816
+  content_url: https://files.diariodarepublica.pt/1s/1945/04/08500/02790280.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:12:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c1fe921082a751c21636d1195a3660da1c2182b195ce979a39217bd4fd9119eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:12:57Z'
+  checked_at: '2026-12-23T14:48:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34515
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/04/08500/02790280.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/04/08500/02790280.pdf)
+
+Tendo sido solicitada pela Unitarian Service Committeo isenção dos direitos de importação de roupa usada para “distribuição gratuita em Portugal;
+
+Observando-se no presente caso circunstâncias idênticas às que determinaram a promulgação dos decretos n.º 29:436 e 29:539, respectivamente de 10 de Fevereiro e 18 de Abril de 1939, n.ºº 30:268 e 30:314, respectivamente de 12 de Janeiro e 13 de Março de 1940, n.º 33:194, de 6 de Novembro de 1948, e n.º 34:095, de 9 de Novembro do ano findo ;
+
+Visto o § único do artigo 3.º e o n.º 10.º do artigo 4.º da Reforma Aduaneira, aprovada pelo decreto-lei n.º 31:665, de 22 de Novembro de 1941; ,
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É concedida isenção dos direitos de importação a roupas usadas, com o pôso aproximado de 1:000 quilogramas, destinadas à Unitarian Service Committee, a fim de por ela serem gratuitamente distribuídas a pessoas pobros.
+
+8 único. A alfândega serão fornecidas listas em duplicado dos objectos a que se refore o artigo 1.º
+
+Art. 2.º A aplicação diversa da que fica consignada neste decreto das mercadorias isentas de direitos será considerada como delito de descaminho de direitos e punida conforme as disposições legáis em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Abril de 1945. — Axrónio ÓscAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite.

@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -806,9 +808,9 @@ O presente Regulamento entra em vigor, após a sua publicação no Diário da Re
 
 ## ANEXO I — Tipologia da praia marítima da Nazaré
 
-Nazaré - Urbana - NZ-P3
+[nome] - Urbana - NZ-P3
 
-## ANEXO II — Dimensionamento das Instalações na Praia Marítima da Nazaré
+## ANEXO II — Dimensionamento das Instalações na [nome]
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/918125045/918125134.png) |
 | --- |
@@ -905,7 +907,7 @@ Definição: Conjunto de instalações, de caráter amovível ou fixo, para apoi
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/918125045/918125140.png) |
 | --- |
 
-## ANEXO IV — Planos de Praia da Nazaré
+## ANEXO IV — Planos de [nome]
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/918125045/918125141.png) |
 | --- |

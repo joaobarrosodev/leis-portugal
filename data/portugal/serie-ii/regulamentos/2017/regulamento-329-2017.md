@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Preâmbulo
 
-Joaquim Morão, em representação do Secretariado Executivo Intermunicipal, da Comunidade Intermunicipal da Beira Baixa, torna público, que a alteração ao "Regulamento de Adesão e Uso da Marca Beira Baixa" foi aprovado pelo Conselho Intermunicipal na sua sessão ordinária realizada em 4 de maio de 2017. Assim, nos termos do estatuído no artigo 139.º conjugado com o n.º 2 do artigo 119.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro para efeitos de eficácia do presente regulamento, publica-se nos seguintes moldes após inserção de novo artigo alusivo aos anexos necessários para adesão à marca, com entrada em vigor no dia útil seguinte à data da sua publicação.
+[nome], em representação do Secretariado Executivo Intermunicipal, da Comunidade Intermunicipal da Beira Baixa, torna público, que a alteração ao "Regulamento de Adesão e Uso da Marca Beira Baixa" foi aprovado pelo Conselho Intermunicipal na sua sessão ordinária realizada em 4 de maio de 2017. Assim, nos termos do estatuído no artigo 139.º conjugado com o n.º 2 do artigo 119.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro para efeitos de eficácia do presente regulamento, publica-se nos seguintes moldes após inserção de novo artigo alusivo aos anexos necessários para adesão à marca, com entrada em vigor no dia útil seguinte à data da sua publicação.
 
 Regulamento de Adesão e Uso da Marca "Beira Baixa"
 
@@ -284,6 +286,6 @@ d) Anexo IV - Declaração de Compromisso (Aplicável aos Empresários em Nome I
 
 2 - Qualquer caso omisso ou situação não prevista no presente Regulamento será devidamente analisado e deliberado pela CIMBB, regulando-se em instâncias seguintes com recurso a demais legislação sobre propriedade industrial.
 
-4 de maio de 2017. - O Secretariado Executivo Intermunicipal, Joaquim Morão.
+4 de maio de 2017. - O Secretariado Executivo Intermunicipal, [nome].
 
 310533664

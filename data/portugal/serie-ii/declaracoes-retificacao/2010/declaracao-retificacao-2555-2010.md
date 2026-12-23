@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 2555/2010
 
 A listagem (extracto) n.º 199/2010, publicada no Diário da República, 2.ª série, n.º 219, de 11 de Novembro de 2010, a p. 55777, saiu com incorrecções. Assim, onde se lê:
 
-«Cátia Margarida da Costa Monteiro
+«[nome]
 
-Sérgio de Jesus Grandil»
+[nome]»
 
 deve ler-se:
 
-«Cátia Margarida da Costa Pereira.
+«[nome].
 
-Sérgio de Jesus Gradil.»
+[nome].»
 
 2 de Dezembro de 2010. - O Presidente do Conselho de Administração, Fernando Almeida.
 

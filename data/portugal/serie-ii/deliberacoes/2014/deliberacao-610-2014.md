@@ -4,7 +4,7 @@ id: pt:dre:2049507:por
 title: Deliberação n.º 610/2014
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., no respetivo vice-presidente
-  Paulo Jorge Antunes Ferreira
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ validation:
 
 # Deliberação n.º 610/2014
 
-Na sequência da designação, em regime de substituição, para o cargo de Vice-Presidente do Conselho Diretivo do licenciado Paulo Jorge Antunes Ferreira, torna-se necessário proceder à necessária delegação de competências.
+Na sequência da designação, em regime de substituição, para o cargo de Vice-Presidente do Conselho Diretivo do licenciado [nome], torna-se necessário proceder à necessária delegação de competências.
 
 Atendendo ainda à designação de novo Vogal do CD, que alterou os pressupostos em que assentou a distribuição, pelos respetivos membros, das áreas de intervenção deste organismo, tornou-se necessário proceder a uma redistribuição dessas áreas de atuação, que se efetuou pela deliberação n.º 27/14, de 28 de janeiro, do Conselho Diretivo deste Instituto, amplamente publicitada pela sua Intranet.
 
-Assim, e tendo presente a orgânica do Instituto da Segurança Social, I. P. (ISS, I. P.), aprovada pelo [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 167/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2013-483884), de 30 de dezembro, que define a missão e as atribuições deste Instituto, bem como a organização interna dos seus serviços, constante dos Estatutos aprovados em anexo à Portaria n.º 135/2012, de 8 de maio, no contexto descrito e ao abrigo do disposto no n.º 1 do artigo 35.º do Código do Procedimento Administrativo (CPA), conjugado com o disposto no n.º 6 do artigo 21.º da lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo delibera delegar no Vice-presidente, licenciado Paulo Jorge Antunes Ferreira, com a faculdade de subdelegação, os poderes necessários para:
+Assim, e tendo presente a orgânica do Instituto da Segurança Social, I. P. (ISS, I. P.), aprovada pelo [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 167/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2013-483884), de 30 de dezembro, que define a missão e as atribuições deste Instituto, bem como a organização interna dos seus serviços, constante dos Estatutos aprovados em anexo à Portaria n.º 135/2012, de 8 de maio, no contexto descrito e ao abrigo do disposto no n.º 1 do artigo 35.º do Código do Procedimento Administrativo (CPA), conjugado com o disposto no n.º 6 do artigo 21.º da lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo delibera delegar no Vice-presidente, licenciado [nome], com a faculdade de subdelegação, os poderes necessários para:
 
 1 - No âmbito do Departamento de Prestações e Contribuições (DPC), decidir todos os processos e assuntos que versem sobre as matérias da responsabilidade deste Serviço, referidas no artigo 5.º dos Estatutos do ISS, I. P.; superintender, coordenar e dirigir a atividade do serviço, praticando todos os atos e emitindo as instruções e orientações que entender por necessárias e convenientes à boa prossecução das suas finalidades e objetivos que se destinem, designadamente, a uniformizar e melhorar procedimentos, circuitos e maneiras de agir, quer ao nível dos próprios serviços quer a nível nacional, bem como a divulgar medidas e diretivas específicas no âmbito das competências da respetiva área e aprovar os correspondentes plano de ação anual e relatório de atividades.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:204118898:por
 title: Deliberação n.º 1309/2022
 short_title: null
-summary: Cessação da designação, em regime de substituição, da licenciada Maria Teresa Pacheco Martins no cargo de chefe do
-  Gabinete de Processamento da Prestação Convencionada, do Departamento de Administração de Benefícios da ADSE, I. P.
+summary: Cessação da designação, em regime de substituição, da licenciada [nome] no cargo de chefe do Gabinete de Processamento
+  da Prestação Convencionada, do Departamento de Administração de Benefícios da ADSE, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Considerando que:
 
-Se encontra a ser exercido, em regime de substituição, ao abrigo do Estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, o cargo Chefe do Gabinete de Processamento da Prestação Convencionada (GPPC), do Departamento de Administração de Benefícios, pela licenciada Maria Teresa Pacheco Martins;
+Se encontra a ser exercido, em regime de substituição, ao abrigo do Estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, o cargo Chefe do Gabinete de Processamento da Prestação Convencionada (GPPC), do Departamento de Administração de Benefícios, pela licenciada [nome];
 
 A licenciada acima mencionada será designada, em regime de substituição, Diretora do Departamento de Administração de Benefícios (DAB), cargo de direção intermédia de 1.º grau, com produção de efeitos em 1 de novembro de 2022;
 

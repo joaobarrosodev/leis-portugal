@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:478823:por
 title: Decreto do Presidente da República n.º 81-G1/94
 short_title: null
-summary: Reduz, por indulto, em dois anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a João Teixeira
-  Dias no processo comum n.º 24/91 da 4.ª Secção do Tribunal de Círculo de Penafiel
+summary: Reduz, por indulto, em dois anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome]
+  no processo comum n.º [número] da 4.ª Secção do Tribunal de Círculo de Penafiel
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a João Teixeira Dias, de 62 anos de idade, no processo comum n.º 24/91 da 4.ª Secção do Tribunal de Círculo de Penafiel é reduzida, por indulto, em dois anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 62 anos de idade, no processo comum n.º [número] da 4.ª Secção do Tribunal de Círculo de Penafiel é reduzida, por indulto, em dois anos de prisão, por razões humanitárias.
 
 Assinado em 22 de Dezembro de 1994.
 

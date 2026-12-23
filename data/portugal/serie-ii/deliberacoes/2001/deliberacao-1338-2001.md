@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1338/2001
 
-Deliberação n.º 1338/2001. - A empresa Laboratórios Atral, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Lincomicina Atralq, solução injectável a 600 mg/2 ml, consubstanciada na autorização com o registo n.º 2370997, concedida em 29 de Dezembro de 1995.
+Deliberação n.º 1338/2001. - A empresa Laboratórios Atral, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], solução injectável a 600 mg/2 ml, consubstanciada na autorização com o registo n.º 2370997, concedida em 29 de Dezembro de 1995.
 
 As AIM dos medicamentos de uso humano têm uma validade de cinco anos, podendo ser renovadas por iguais períodos, a pedido do seu titular, pelo menos 90 dias antes do termo da autorização.
 

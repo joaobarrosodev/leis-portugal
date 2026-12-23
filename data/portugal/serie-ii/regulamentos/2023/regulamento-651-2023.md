@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1185,7 +1187,7 @@ Regras de utilização das instalações
 
 ANEXO IV.1
 
-Regulamento de Admissão de Resíduos na Unidade de Valorização de Resíduos de Paradela
+Regulamento de Admissão de Resíduos na Unidade de Valorização de Resíduos [nome]
 
 Artigo 1.º
 
@@ -1235,7 +1237,7 @@ Em resposta à solicitação, e sem prejuízo da eventual aplicabilidade do disp
 
 2.1.1 - O presente Regulamento;
 
-2.1.2 - Pedido de Autorização para Utilização da UVR de Paradela (GCC.03);
+2.1.2 - Pedido de Autorização para Utilização da [nome] (GCC.03);
 
 2.2 - Fase 2: Preenchimento e Envio da Documentação Pelo Produtor/Detentor
 
@@ -1263,7 +1265,7 @@ Em resposta à solicitação, e sem prejuízo da eventual aplicabilidade do disp
 
 4.1 - Incumprimento dos termos da Autorização e/ou do "Regulamento de Admissão de Resíduos Equiparados a Urbanos na UVR de Paradela" (GCC.02);
 
-4.2 - Alteração da informação descrita no Pedido de Autorização para Utilização da UVR de Paradela (GCC.03) por parte do produtor;
+4.2 - Alteração da informação descrita no Pedido de Autorização para Utilização da [nome] (GCC.03) por parte do produtor;
 
 4.3 - decisão da RESULIMA por motivos técnicos, legais, cessação da atividade e/ou de força maior.
 
@@ -1403,7 +1405,7 @@ Localização
 
 Os resíduos podem ser entregues nas seguintes instalações:
 
-1) Unidade de Valorização de Resíduos de Paradela
+1) Unidade de Valorização de Resíduos [nome]
 
 Rua de Santa Marinha, 3933
 
@@ -1503,7 +1505,7 @@ Monstros
 
 2 - A responsabilidade pela recolha dos Monstros é do município, que os entrega na Resulima.
 
-3 - Qualquer munícipe que pretenda entregar Monstros diretamente na Resulima, deve solicitar, por telefone (800 911 400), ou por correio eletrónico (atendimento@linhadareciclagem.pt) indicando a freguesia, o tipo e quantidade de monstros que pretende entregar.
+3 - Qualquer munícipe que pretenda entregar Monstros diretamente na Resulima, deve solicitar, por telefone ([número]), ou por correio eletrónico (atendimento@linhadareciclagem.pt) indicando a freguesia, o tipo e quantidade de monstros que pretende entregar.
 
 4 - A Resulima informa o município deste pedido de entrega de monstros solicitando a sua aprovação, que deve ocorrer em 2 dias úteis.
 
@@ -1551,7 +1553,7 @@ Em todos os casos omissos a RESULIMA decidirá.
 
 ANEXO IV.3
 
-Manual de Exploração Aterro de Paradela
+Manual de Exploração Aterro [nome]
 
 1 - Enquadramento
 
@@ -1621,7 +1623,7 @@ Outros Utilizadores ou Particulares - entidades não municipais cujas instalaç�
 
 É ainda de salientar a cláusula 58.ª do capítulo XII "Disposições finais" do Contrato de Concessão, datado de 30 de setembro de 2015, que refere: As atividades de tratamento de resíduos urbanos de grandes produtores exercidas à data da celebração do presente contrato podem continuar a ser desenvolvidas pela Concessionária por um período de seis meses, findo o qual o respetivo exercício dependerá de autorização expressa do Concedente, precedida de pareceres obrigatórios da Autoridade da Concorrência e da Entidade Reguladora de Águas e Resíduos, nos termos legais aplicáveis. Neste particular, refira-se que a Resulima detém a autorização do concedente desde 22 de março de 2016.
 
-3 - Exploração do Aterro Sanitário de Paradela
+3 - Exploração do Aterro Sanitário [nome]
 
 3.1 - Forma de controlo de resíduos à entrada da instalação
 

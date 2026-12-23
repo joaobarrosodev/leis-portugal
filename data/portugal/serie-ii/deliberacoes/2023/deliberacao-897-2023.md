@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,96 +88,96 @@ validation:
 
 # Deliberação n.º 897/2023
 
-Na sequência do procedimento concursal destinado ao preenchimento de 67 (sessenta e sete) postos de trabalho na categoria de enfermeiro especialista, das carreiras de enfermagem e especial de enfermagem, no âmbito do mapa de pessoal do Hospital - Garcia de Orta, E. P. E., a que se reporta o [Aviso (extrato) n.º 12759/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12759-2022-185229314), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho e por deliberação de 26-07-2023 do Conselho de Administração do Hospital Garcia de Orta, E. P. E., são nomeados os enfermeiros infra identificados, na categoria de enfermeiros especialistas.
+Na sequência do procedimento concursal destinado ao preenchimento de 67 (sessenta e sete) postos de trabalho na categoria de enfermeiro especialista, das carreiras de enfermagem e especial de enfermagem, no âmbito do mapa de pessoal do Hospital - [nome], E. P. E., a que se reporta o [Aviso (extrato) n.º 12759/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12759-2022-185229314), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho e por deliberação de 26-07-2023 do Conselho de Administração do Hospital Garcia de Orta, E. P. E., são nomeados os enfermeiros infra identificados, na categoria de enfermeiros especialistas.
 
 Enfermeiros especialistas em Enfermagem de Saúde Materna e Obstétrica
 
 | Nome | Tipo de vínculo | Produção de efeitos |
 | --- | --- | --- |
 |  |  |  |
-| Adriana Marta Costa Candeias Sousa Silva... | Contrato de trabalho... | 04-01-2023 |
-| Ana Margarida Branco Ribeiro... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Ana Sofia Silva Pereira... | Contrato de trabalho... | 04-01-2023 |
-| Andreia Isabel Alcântara Neves Ferreira... | Contrato de trabalho... | 04-01-2023 |
-| Catarina Silva Ferreira... | Contrato de trabalho... | 04-01-2023 |
-| Cátia Andreia Santos Lopes... | Contrato de trabalho... | 04-01-2023 |
-| Débora Bianca Sancho Westermann... | Contrato de trabalho... | 04-01-2023 |
-| Marilyne Dinis Vieira Mateus... | Contrato de trabalho... | 04-01-2023 |
-| Mónica Sofia Couto Antunes... | Contrato de trabalho... | 04-01-2023 |
-| Vera Lúcia Silva Ferreira... | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
 
 Enfermeiros especialistas em Enfermagem de Saúde Infantil e Pediátrica
 
 | Nome | Tipo de vínculo | Produção de efeitos |
 | --- | --- | --- |
 |  |  |  |
-| Ana Isabel Canária Santos... | Contrato de trabalho... | 04-01-2023 |
-| Ana Luísa Rodrigues Brito... | Contrato de trabalho... | 04-01-2023 |
-| Ana Maria Jacinto Guerreiro... | Contrato de trabalho... | 04-01-2023 |
-| Carla Isabel Ferreira Sérvio... | Contrato de trabalho... | 04-01-2023 |
-| Cristiana Cruz Rodrigues... | Contrato de trabalho... | 10-04-2023 |
-| Marta Cristina Godinho Bentes... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Paula Cristina Lopes Sequeira... | Contrato de trabalho... | 04-01-2023 |
-| Rita Susana Pinheiro Silva... | Contrato de trabalho... | 04-01-2023 |
-| Vanda Micaela Rocha Vicente... | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 10-04-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
 
 Enfermeiros especialistas em Enfermagem de Saúde Mental e Psiquiátrica
 
 | Nome | Tipo de vínculo | Produção de efeitos |
 | --- | --- | --- |
 |  |  |  |
-| Ana Margarida Rodrigues Dâmaso ... | Contrato de trabalho... | 04-01-2023 |
-| Diana Patrícia Santos Cunha Afonso... | Contrato de trabalho... | 04-01-2023 |
-| Maria Carmo Fialho Vargas... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Maria Helena Quinta Guerreiro... | Contrato de trabalho... | 04-01-2023 |
-| Sara Isabel Guerrilha Martins... | Contrato de trabalho... | 17-04-2023 |
-| Soraia Marques Lopes Ferreira... | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 17-04-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
 
 Enfermeiros especialistas em Enfermagem de Reabilitação
 
 | Nome | Tipo de vínculo | Produção de efeitos |
 | --- | --- | --- |
 |  |  |  |
-| Almerinda Silva Carvalho Viana... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Ana Isabel Martins Nunes Afonso... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Ana Sofia Mota Chicaro Gonçalves... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Catarina Ferreira Vicente Amador... | Contrato de trabalho... | 04-01-2023 |
-| Clara Filipa Henriques Assis... | Contrato de trabalho... | 04-01-2023 |
-| Gonçalo Luís Coelho Rosa... | Contrato de trabalho... | 04-01-2023 |
-| Joana Filipa Rego Medeiros... | Contrato de trabalho... | 04-01-2023 |
-| Luís Manuel Rodrigues Bento... | Contrato de trabalho... | 04-01-2023 |
-| Marisa Isabel Gonçalves Sousa Brás... | Contrato de trabalho... | 04-01-2023 |
-| Marlene Fonseca Pereira Monteiro... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Raquel Jesus Mocinho Espadaneira... | Contrato de trabalho... | 04-01-2023 |
-| Ricardo José Lourenço Almeida... | Contrato de trabalho... | 04-01-2023 |
-| Sónia Alexandra Abrantes Loureiro... | Contrato de trabalho... | 04-01-2023 |
-| Susana Cristina Courela... | Contrato de trabalho... | 04-01-2023 |
-| Tânia Isabel Gil Caeiro Franco... | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
 
 Enfermeiros especialistas em Enfermagem Médico-cirúrgica
 
 | Nome | Tipo de vínculo | Produção de efeitos |
 | --- | --- | --- |
 |  |  |  |
-| Alexandra Maria Vitorino Silveira... | Contrato de trabalho... | 04-01-2023 |
-| Ana Margarida Arede Nunes... | Contrato de trabalho... | 04-01-2023 |
-| Ana Marta Costa Correia Gomes... | Contrato de trabalho... | 04-01-2023 |
-| Andreia Filipa Frango Oliveira... | Contrato de trabalho... | 04-01-2023 |
-| Daniela Guilherme Fernandes... | Contrato de trabalho... | 04-01-2023 |
-| Edite Moura Antunes Dias... | Contrato de trabalho... | 04-01-2023 |
-| Filomena Conceição Ribeiro Costa... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Luísa Maria Fernandes Conchinha... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Maria José Carreiras Marques... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Maria de Lurdes Jesus Francisco Barbosa... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Miguel Alexandre Marchão Leitão... | Contrato de trabalho... | 04-01-2023 |
-| Patrícia Joelle Fernandes Agnes... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Rita Margarida Neves Gomes... | Contrato de trabalho... | 04-01-2023 |
-| Sandra Cristina Correia Santos... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Sandra Maria Rodrigues Sousa Costa Gonçalves... | Contrato de trabalho em funções públicas | 04-01-2023 |
-| Soraia Daniela Almeida Fernandes... | Contrato de trabalho... | 04-01-2023 |
-| Tiago Alexandre Pessoa Marcelino... | Contrato de trabalho... | 04-01-2023 |
-| Vera Lúcia Candeias Barbosa... | Contrato de trabalho... | 04-01-2023 |
-| Verónica Cristina Vieira Cansado Chaíça... | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho em funções públicas | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
+| [nome] | Contrato de trabalho... | 04-01-2023 |
 
 22/08/2023. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

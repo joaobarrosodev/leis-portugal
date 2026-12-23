@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1483255:por
 title: Portaria n.º 603/2010
 short_title: null
-summary: Nomeação do tenente-coronel João Carlos Marques Serrão Guedes Jorge para o cargo de oficial de ligação junto à NAMSA
-  (Pólo NAMSA), no Luxemburgo
+summary: Nomeação do tenente-coronel [nome] para o cargo de oficial de ligação junto à NAMSA (Pólo NAMSA), no Luxemburgo
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,8 +79,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1610666:por
-  label: "Exonerado o tenente-coronel ADMAER João Carlos Marques Serrão Guedes Jorge, pela PORT.432/2013.02.07.2013.MNE, DR.IIS\
-    \ [125] de 02.07.2013\0\0"
+  label: "Exonerado o tenente-coronel ADMAER [nome], pela PORT.432/2013.02.07.2013.MNE, DR.IIS [125] de 02.07.2013\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/432-2013-1610666
   date: '2013-07-02'
 - type: cites
@@ -108,9 +108,9 @@ validation:
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional que, nos termos do disposto na alínea e) do n.º 1 do artigo 1.º, no artigo 3.º e no n.º 1 do artigo 8.º, todos do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e na [Portaria n.º 265/2000](https://diariodarepublica.pt/dr/detalhe/portaria/265-2000-274233), de 17 de Maio, por proposta do General Chefe do Estado-Maior da Força Aérea:
 
-1 - Exonerar o coronel SMAT Mário Jorge de Sande Pimentel da Cruz do cargo de oficial de ligação junto à NAMSA (Pólo NAMSA), no Luxemburgo, para o qual foi nomeado pela portaria n.º 749/2007, de 19 de Julho, publicada no Diário da República, 2.ª série, de 12 de Setembro de 2009;
+1 - Exonerar o coronel SMAT [nome] do cargo de oficial de ligação junto à NAMSA (Pólo NAMSA), no Luxemburgo, para o qual foi nomeado pela portaria n.º 749/2007, de 19 de Julho, publicada no Diário da República, 2.ª série, de 12 de Setembro de 2009;
 
-2 - Nomear o tenente-coronel ADMAER João Carlos Marques Serrão Guedes Jorge para o cargo de oficial de ligação junto à NAMSA (Pólo NAMSA), no Luxemburgo.
+2 - Nomear o tenente-coronel ADMAER [nome] para o cargo de oficial de ligação junto à NAMSA (Pólo NAMSA), no Luxemburgo.
 
 A presente portaria produz efeitos a partir de 1 de Setembro de 2010. (Isenta de visto do Tribunal de Contas.)
 

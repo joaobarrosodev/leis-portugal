@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2624292:por
 title: Portaria n.º 380/2012
 short_title: null
-summary: Promoção ao posto de COR do TCOR TABST 045237-J, António Jorge Lopes de Oliveira
+summary: Promoção ao posto de COR do TCOR TABST [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais TABST
 
 Coronel:
 
-TCOR TABSTADCN 045237-J António Jorge Lopes de Oliveira SGERMDN
+TCOR TABSTADCN [número] [nome]
 
-Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupa a vaga de COR em aberto no respetivo quadro especial pela passagem à situação de reserva do COR TABST 018029-H Armindo Ferreira Gomes, verificada em 29 de dezembro de 2011.
+Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupa a vaga de COR em aberto no respetivo quadro especial pela passagem à situação de reserva do COR TABST [número] [nome], verificada em 29 de dezembro de 2011.
 
 Conta a antiguidade desde 11 de junho de 2012.
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-7 de agosto de 2012. - O Chefe do Estado-Maior em exercício de funções, Victor Manuel Lourenço Morato, TGEN/PILAV.
+7 de agosto de 2012. - O Chefe do Estado-Maior em exercício de funções, [nome], TGEN/PILAV.
 
 206320198

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1066,7 +1068,7 @@ c) Os marcos de incêndio deverão ter encaixe do tipo Storz;
 
 d) As tampas das câmaras visita serão em ferro fundido com diâmetro útil de 0,55 m, com auto-fecho, sem acessórios de travamento, com fácil abertura e com resistência de acordo com NP-EN R4/1989;
 
-e) Todas as tampas terão que estar identificadas com as seguintes inscrições: C. M. S. e Águas;
+e) Todas as tampas terão que estar identificadas com as seguintes inscrições: [nome];
 
 f) Os ramais de ligação aos lotes, terão que ter um marco em alvenaria, onde será instalada a torneira de segurança com portinhola e caixa de contador, conforme pormenor a fornecer pelos serviços;
 
@@ -1202,7 +1204,7 @@ Emissão de alvará de licença ou autorização para obras de construção
 
 a) Espaço urbano e urbanizável de nível I (Sobral de Monte Agraço) ... 4,00
 
-b) Espaço urbano e urbanizável de nível II e nível III (Pêro Negro e Sapataria) ... 3,00
+b) Espaço urbano e urbanizável de nível II e nível III ([nome]) ... 3,00
 
 c) Espaço urbano e urbanizável de nível IV (restantes áreas urbanas) ... 2,00
 

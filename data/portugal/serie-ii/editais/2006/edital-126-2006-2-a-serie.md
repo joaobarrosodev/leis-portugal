@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Max Welch Guerra, professor catedrático da Universidade de Bauhaus, Weimar.
+Doutor [nome], professor catedrático da Universidade de Bauhaus, Weimar.
 
-Doutora Teresa Margarida Marcão Barata Salgueiro, professora catedrática da Faculdade de Letras da Universidade de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Letras da Universidade de Lisboa.
 
-Doutor Artur da Rosa Pires, professor catedrático da Universidade de Aveiro.
+Doutor [nome], professor catedrático da Universidade de Aveiro.
 
-Doutor Paulo Manuel Neto da Costa Pinho, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Doutor Carlos Diogo Pereira Moreira, professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
-Doutora Maria Clara Teles Mendes, professora catedrática da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
-Doutor Fernando António Marques Caria, professor associado da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

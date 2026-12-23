@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:221064644:por
 title: Portaria n.º 469/2023
 short_title: null
-summary: Nomeação do Capitão Rui Miguel Rodrigues de Andrade para o cargo de «Oficial para intercâmbio, treino e formação
-  junto da Força Aérea Belga», na Base Aérea de Florennes
+summary: Nomeação do Capitão [nome] para o cargo de «Oficial para intercâmbio, treino e formação junto da Força Aérea Belga»,
+  na Base Aérea de Florennes
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 469/2023
 
-Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do General Chefe do Estado-Maior da Força Aérea, nos termos do artigo 2.º do [Decreto-Lei n.º 172/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2000-336153), de 8 de agosto, e do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, conjugado com o [Despacho n.º 27676/2007](https://diariodarepublica.pt/dr/detalhe/despacho/27676-2007-1882831), dos Ministros de Estado e das Finanças e da Defesa Nacional, publicado no Diário da República, 2.ª série, n.º 237, de 10 de dezembro de 2007, nomear o Capitão PILAV 134602-E, Rui Miguel Rodrigues de Andrade para o cargo de «Oficial para intercâmbio, treino e formação junto da Força Aérea Belga», na Base Aérea de Florennes, em substituição do Major PILAV 132924-D, Paulo Miguel Soares Rebelo Pereira, que é exonerado do referido cargo, com efeitos a partir de 28 de setembro de 2023.
+Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do General Chefe do Estado-Maior da Força Aérea, nos termos do artigo 2.º do [Decreto-Lei n.º 172/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2000-336153), de 8 de agosto, e do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, conjugado com o [Despacho n.º 27676/2007](https://diariodarepublica.pt/dr/detalhe/despacho/27676-2007-1882831), dos Ministros de Estado e das Finanças e da Defesa Nacional, publicado no Diário da República, 2.ª série, n.º 237, de 10 de dezembro de 2007, nomear o Capitão PILAV [número], [nome] para o cargo de «Oficial para intercâmbio, treino e formação junto da Força Aérea Belga», na Base Aérea de Florennes, em substituição do Major PILAV [número], [nome], que é exonerado do referido cargo, com efeitos a partir de 28 de setembro de 2023.
 
 1 de agosto de 2023. - O Ministro dos Negócios Estrangeiros, João Titterington Gomes Cravinho. - 26 de julho de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

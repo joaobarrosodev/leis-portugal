@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ validation:
 
 # Edital n.º 556/2002 (2.ª série)
 
-Edital n.º 556/2002 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de duas vagas de professor-coordenador do Instituto Superior de Engenharia na área científica de Matemática, grupo de disciplinas de Matemática Aplicada, aberto pelo edital n.º 357/2001, publicado no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 2001, é constituído por:
+Edital n.º 556/2002 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de duas vagas de professor-coordenador do Instituto Superior de Engenharia na área científica de Matemática, grupo de disciplinas de Matemática Aplicada, aberto pelo edital n.º 357/2001, publicado no Diário da República, 2.ª série, n.º 113, de 16 de Maio de 2001, é constituído por:
 
 Vogais:
 
-Carlos Manuel Novais Madureira, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+[nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Joaquim João de Alarcão Júdice, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+[nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-José da Silva Lourenço Vitória, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+[nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Rui Manuel Silva Ralha, professor associado da Escola de Ciências da Universidade do Minho.
+[nome], professor associado da Escola de Ciências da Universidade do Minho.
 
-Maria Helena Pereira de Almeida Ferreira Vieira da Silva, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
-Júlia Alberta Almeida Martins Mendes Valério, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
-Ilídio Adérito Barreiras Fonseca, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
 13 de Fevereiro de 2002. - O Presidente, Luís J. S. Soares.

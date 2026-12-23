@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 437/2002 - AP. - Por deliberação de 23 de Janeiro de 2002 do conselho de administração:
 
-Maria Fernanda Oliveira Souto Bragança, técnica principal de farmácia, escalão 4, índice 180, do quadro do Hospital de São José - nomeada, precedendo concurso, técnica especialista de farmácia, escalão 3, índice 195, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, ficando exonerado do anterior lugar desde a data da aceitação da nomeação.
+[nome], técnica principal de farmácia, escalão 4, índice 180, do quadro do Hospital de São José - nomeada, precedendo concurso, técnica especialista de farmácia, escalão 3, índice 195, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, ficando exonerado do anterior lugar desde a data da aceitação da nomeação.
 
 24 de Janeiro de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

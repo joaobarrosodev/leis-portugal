@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Quadro de oficiais TMMEL:
 
 ALF GRAD TEN:
 
-TEN TMMEL (111880-D) Miguel Jorge Morgado Simões - CFMTFA.
+TEN TMMEL ([número]) [nome] - CFMTFA.
 
 ALF:
 
-1SAR MELECA (073148-L) Vítor Manuel Maia Couto - CFMTFA.
+1SAR MELECA ([número]) [nome] - CFMTFA.
 
 São colocados na respectiva lista de antiguidade pela ordem indicada.
 

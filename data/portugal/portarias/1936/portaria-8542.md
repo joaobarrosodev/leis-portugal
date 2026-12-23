@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8542-1936-322340
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8542-1936-322340
+  content_url: https://files.diariodarepublica.pt/1s/1936/10/25300/13511351.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:55:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2dc8c970c4298f88676e5d39017e6c867906752752081171a4cacbce2d7ef47c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:55:17Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8542
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/25300/13511351.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/25300/13511351.pdf)
+
+Atendendo ao que foi solicitado pela Câmara Municipal do concelho de Sines e tendo em consideração o parecer da comissão de heráldica da Associação dos Arqueólogos Portugueses: manda O Govêrno da República Portuguesa, pelo Ministro do Interior, que a constituição heráldica da bandeira, armas e sélo do referido município seja como segue:
+
+Bandeira: esquartelada de branco e de vermelho. Cordões e borlas de prata e de vermelho. Haste e nça douradas.
+
+Armas: campo xadrezado de ouro e de vermelho de três peças em faixa e cinco em pala, sendo as de venhsiho darregadas de dois filetes de prata postos em faia: Castelo de prata realçado de negro, aberto de 24-1x-1924, tôm 40 por cento de abatimento. e iluminado de vermelho, tendo a tôrre central carregada pela eruz de Santiago de vermelho. O castelo assente num mar de seis faixas ondadas, três de verde e três de prata. Coroa mural de prata de quatro tôrres. Listel branco com os dizeres «Vila de Sines» a negro.
+
+Selo: circular, tendo ao centro as peças das armas, sem indicação dos esmaltes. Em volta, dentro de círculos concêntricos, os dizeres «Câmara Muniícipal de Sines».
+
+Ministério do Interior, 28 de Outubro de 1936. — O Ministro do Interior, Mário Pais de Sousa.

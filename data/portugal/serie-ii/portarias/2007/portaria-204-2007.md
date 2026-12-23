@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3167662:por
 title: Portaria n.º 204/2007
 short_title: null
-summary: Reconhecimento da Fundação Comendador Manuel Correia Botelho
+summary: Reconhecimento da Fundação [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -70,8 +72,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1877370:por
-  label: "Dada publicidade à decisão de extinção da Fundação Comendador Manuel Correia Botelho, pelo AV.11976/2013.25.09.2013.MVILA\
-    \ REAL, DR.IIS [185] de 25.09.2013\0\0"
+  label: "Dada publicidade à decisão de extinção da Fundação [nome], pelo AV.11976/2013.25.09.2013.MVILA REAL, DR.IIS [185]\
+    \ de 25.09.2013\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso/11976-2013-1877370
   date: '2013-09-25'
 - type: cites
@@ -94,6 +96,6 @@ validation:
 
 # Portaria n.º 204/2007
 
-Nos termos do disposto no artigo 158.º, n.º 2, do Código Civil, no artigo 17.º do [Decreto-Lei n.º 215/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775), de 29 de Maio, e ao abrigo do despacho de delegação de competências n.º 10 493/2005 (2.ª série), de 24 de Abril, publicado no Diário da República, 2.ª série, n.º 91, de 11 de Maio de 2005, manda o Governo, pelo Subsecretário de Estado da Administração Interna, reconhecer a Fundação Comendador Manuel Correia Botelho.
+Nos termos do disposto no artigo 158.º, n.º 2, do Código Civil, no artigo 17.º do [Decreto-Lei n.º 215/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775), de 29 de Maio, e ao abrigo do despacho de delegação de competências n.º 10 493/2005 (2.ª série), de 24 de Abril, publicado no Diário da República, 2.ª série, n.º 91, de 11 de Maio de 2005, manda o Governo, pelo Subsecretário de Estado da Administração Interna, reconhecer a Fundação [nome].
 
 30 de Janeiro de 2007. - O Subsecretário de Estado da Administração Interna, Fernando António Portela Rocha de Andrade.

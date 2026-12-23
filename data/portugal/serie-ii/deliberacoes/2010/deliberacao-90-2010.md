@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 90/2010
 
-Aos quinze dias do mês de Junho do ano de dois mil e nove, o Director deste agrupamento, de acordo com as competências que lhe são adstritas através de definido no n.º 5 do artigo 21.º e n.º 3 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril e de acordo com o n.º 3 do artigo 2.º do Despacho n.º 9745, de 8 de Abril, nomeou como Adjuntos do Director, os docentes Dr. Paulo Jorge de Sousa Martins e Dr.ª Inês Manuela Fonseca Pena Cavaleiro.
+Aos quinze dias do mês de Junho do ano de dois mil e nove, o Director deste agrupamento, de acordo com as competências que lhe são adstritas através de definido no n.º 5 do artigo 21.º e n.º 3 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril e de acordo com o n.º 3 do artigo 2.º do Despacho n.º 9745, de 8 de Abril, nomeou como Adjuntos do Director, os docentes Dr. [nome].ª [nome].
 
 07 de Janeiro de 2010. - O Director, Manuel António de Almeida Portugal.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:215139758:por
 title: Deliberação n.º 687/2023
 short_title: null
-summary: Delegação de competências do diretor do Centro (em regime de substituição), licenciado Jorge Manuel Marques Rosado
+summary: Delegação de competências do diretor do Centro (em regime de substituição), licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Delegação de competências do Diretor do Centro
 
-O Conselho de Administração, ao abrigo do disposto na alínea d) do artigo 6.º do Protocolo que cria o Centro Protocolar de Formação Profissional para o Sector da Justiça (CPJ), homologado pela [Portaria n.º 538/88](https://diariodarepublica.pt/dr/detalhe/portaria/538-1988-377296), de 10 de agosto, delibera delegar no Diretor, nomeado em regime de substituição, por deliberação do mesmo órgão, datada de 23 de maio de 2023, o licenciado Jorge Manuel Marques Rosado, competência para, no âmbito das atribuições do CPJ, exercer os seguintes poderes:
+O Conselho de Administração, ao abrigo do disposto na alínea d) do artigo 6.º do Protocolo que cria o Centro Protocolar de Formação Profissional para o Sector da Justiça (CPJ), homologado pela [Portaria n.º 538/88](https://diariodarepublica.pt/dr/detalhe/portaria/538-1988-377296), de 10 de agosto, delibera delegar no Diretor, nomeado em regime de substituição, por deliberação do mesmo órgão, datada de 23 de maio de 2023, o licenciado [nome], competência para, no âmbito das atribuições do CPJ, exercer os seguintes poderes:
 
 1.1 - No âmbito da gestão corrente:
 
@@ -230,7 +232,7 @@ d) O cumprimento das deliberações específicas do Conselho de Administração.
 
 6 - A presente delegação de competências é de aplicação imediata, considerando-se ratificados, nos termos do n.º 3 do artigo 164.º do Código do Procedimento Administrativo, os atos praticados pelo delegado, desde 11 de maio de 2023 até à presente data, que se mostrem em conformidade com os termos da delegação de competências ora efetuada.
 
-7 - É revogada a anterior delegação de competências na Dr.ª Ana Elisa da Silva da Costa Santos, aprovada pela deliberação do Conselho de Administração na 308.ª reunião, realizada aos dez dias do mês de setembro do ano dois mil e vinte e um e publicada como [Deliberação n.º 143/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/143-2022-178716270) no Diário da República, 2.ª série, n.º 26, Parte C, de 7 de fevereiro.
+7 - É revogada a anterior delegação de competências na Dr.ª [nome], aprovada pela deliberação do Conselho de Administração na 308.ª reunião, realizada aos dez dias do mês de setembro do ano dois mil e vinte e um e publicada como [Deliberação n.º 143/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/143-2022-178716270) no Diário da República, 2.ª série, n.º 26, Parte C, de 7 de fevereiro.
 
 23 de maio de 2023. - A Presidente do Conselho de Administração, Ana Paula Gonçalves Antunes.
 

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12122-1926-163194
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12122-1926-163194
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/17900/10211022.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:03:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59a6eb098cd86ef3acd4379b29596f6e11e6000a7d4ca76d5556cedc9b47752f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -97,18 +100,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:03:51Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12122
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17900/10211022.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17900/10211022.pdf)
+
+Atendendo ao que representou a Junta Autónoma das Instalações Marítimas do Pôrto (Douro-Leixzões) sôbre a necessidade urgente de fazer várias obras e melhoramentos nos cais do rio Douro e de Leixões, para os quais não tem fundos suficientes ;
+
+Atendendo a que as obras a fazer nos cais são do grande vantagem para as cargas o descargas de mereadorias, que assim podem suportar um ónus, embora pequeno, para os custear;
+
+Propondo a Junta Autónoma que para o efeito se crie um imposto de 1 por mil sôbre o valor da mercadoria embarcada e desembarcada, imposto que chegará para: a construção e manutenção dessas pequenas-obras e que dará ainda o suficiente para as despesas com a conservação do edifício da Bôlsa e do Tribunal do Comércio do Pórto, podendo ser abolido o que a êste fim foi consignado no artigo 4.º do decreto n.º 3:747, de 10 de Janeiro de 1918, que não tem produzido o suficiente para custear tais despesas:
+
+O Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+- Artigo 1.º E criado no pôrto do Douro e de Leixões um imposto de cais, de 1 por mil sôbre o valor, aceite pelas alfândegas, das mercadorias submetidas a despacho de importação e exportação na sede da. Alfândega do Pôrto e sua delegação em Leixões.
+
+§ único. São isentas dêste imposto as mercadorias em regime de trânsito ou de reexportação.
+
+Art. 2.º O imposto criado pela presente lei constitui receita da Junta Autónoma das Instalações Marítimas (Douro-Leixões), sendo-lhe entregue o seu produto em conjunto com o dos restantes impostos que constituem receita, da mesma Junta, e será aplicado em obras do melhoramento e aparelhagem dos cais do Douro e de Leixões, com exclusão de uma décima parte, que será por ela entregue em duodécimos à Associação Comercial do Pôrto, como subsídio para a conservação do edifício da Bôlsa e do Tribunal do Comércio e em substituição do que lhe foi consignado no artigo 4.º do decreto n.º 8:447, de 10 de Janeiro de 1918.
+
+S único. A Associação Comercial do Pôrto fica autorizada a reembolsar-se dos suprimentos feitos para ocorrer aos deficits de exercícios anteriores da conta da conservação daquele edifício pela fôrça do produto do subsídio que a Junta Autónoma lhe entregará de harmonia com o presente decreto.
+
+Art. 3.º A Junta Autónoma fica autorizada a determinar a prioridade das obras a executar pela força da receita do imposto de cais, aplicando-a respectivamente em melhoramentos dos cais do rio Douro e Leixões, desde que tais melhoramentos façam parte do plano geral aprovado para cada secção.
+
+'S único. A receita da parte do imposto de cais relativa a cada fandeadouro será escriturada separadamente.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 13 de Agosto de 1926. — António Oscar de Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abílio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+CEDRO” DETIDOS GOSTOS

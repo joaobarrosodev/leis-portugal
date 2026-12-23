@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32051
 title: Autorização da CNPD n.º 5379/2011
 short_title: null
-summary: Patrícia Glória Dinis Dias — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Patrícia Glória Dinis Dias'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 5263/2011
 AUTORIZAÇÃO N.º 5379 12011
-Patrícia Glória Dinis Dias notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o efeito de interacção entre fármacos anti-inflamatórios não esteróides e anti-hipertensores sobre a pressão arterial e a incidência de acidente vascular cerebral.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o efeito de interacção entre fármacos anti-inflamatórios não esteróides e anti-hipertensores sobre a pressão arterial e a incidência de acidente vascular cerebral.
 Serão incluídos no estudo os doentes hipertensos que tenham tido um AVC e indivíduos com hipertensão mas sem eventos cérebro-vasculares, com características sócio-demográficas semelhantes. A médica assistente, investigadora no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos pelo médico assistente num caderno de recolha de dados, em suporte electrónico.
 No "caderno de recolha de dados" não há identificação nominal do titular, sendo aposto um código de participante no estudo. A chave desta codificação só pode ser conhecida da investigadora.
@@ -102,7 +102,7 @@ DIS. 2006; 15 (6): 260-265, junto aos autos.
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Patrícia Glória Dinis Dias
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar o efeito de interacção entre fármacos anti-inflamatórios não esteróides e anti-hipertensores sobre a pressão arterial e a incidência de acidente vascular cerebral.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade, sexo, peso, altura, perímetro da cintura e raça), perfil lipídico, diagnóstico de fibrilhação auricular, consumo de álcool, hipertrofia ventricular esquerda e prática de actividade física/sedentarismo.
 Entidades a quem podem ser comunicados: Não há.

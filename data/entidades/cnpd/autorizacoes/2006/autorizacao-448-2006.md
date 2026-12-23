@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5664
 title: Autorização da CNPD n.º 448/2006
 short_title: null
-summary: PAULA CRISTINA NUNES DA SILVA F. DE OLIVEIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULA CRISTINA NUNES DA SILVA F. DE OLIVEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ DE PROTECÇAO DE DADOS
 Proc 1091/06
 Autorização n°4XX 106
 A) O pedido
-Paula Cristina Nunes da Silva Faustino de Oliveira, proprietária da Farmácia
-Dias, vem notificar um tratamento de vídeovigilância constituído por 4 câmaras fixas, destinadas à captação de imagem com gravação (sistema CCTV), no seu estabelecimento sito na Rua 5 de Outubro, 115/117, 7600-054 Aljustrel. As câmaras vão abranger a zona interior do estabelecimento comercial.
+[nome], proprietária da Farmácia
+Dias, vem notificar um tratamento de vídeovigilância constituído por 4 câmaras fixas, destinadas à captação de imagem com gravação (sistema CCTV), no seu estabelecimento sito na [morada]. As câmaras vão abranger a zona interior do estabelecimento comercial.
 Como finalidade do tratamento é indicada a protecção de pessoas e bens.
 Afirma-se que não haverá comunicação nem interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.
 B) Apreciação

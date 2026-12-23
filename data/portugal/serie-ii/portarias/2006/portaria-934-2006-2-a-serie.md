@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ validation:
 
 # Portaria n.º 934/2006 (2.ª série)
 
-Portaria n.º 934/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes (QP) o 1SAR ENG NIM 12917384, Luís Fernando Neves Pratas Jerónimo do QG/GML, nos termos do n.º 7 do artigo 206.º, conjugado com a alínea e) do n.º 1 do artigo 170.º, do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com a redacção e republicação dadas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, com as alterações constantes no Decretos-Leis n.os [70/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2005-574568), de 17 de Março, e [166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de Setembro (EMFAR), por não ter efectuado a sua apresentação da situação de licença ilimitada desde 9 de Agosto de 2005.
+Portaria n.º 934/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes (QP) o 1SAR ENG NIM [número], [nome]/GML, nos termos do n.º 7 do artigo 206.º, conjugado com a alínea e) do n.º 1 do artigo 170.º, do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com a redacção e republicação dadas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, com as alterações constantes no Decretos-Leis n.os [70/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2005-574568), de 17 de Março, e [166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de Setembro (EMFAR), por não ter efectuado a sua apresentação da situação de licença ilimitada desde 9 de Agosto de 2005.
 
 11 de Abril de 2006. - O Chefe do Estado-Maior do Exército, Luís Vasco Valença Pinto, general.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,12 +186,12 @@ f) Trabalhos de investigação técnicos ou didácticos e outros elementos que p
 
 11 - O júri terá a seguinte composição:
 
-Presidente - Professor-coordenador Doutor Rui Manuel Pais de Almeida, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Presidente - Professor-coordenador Doutor [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
 Vogais:
 
-Professor-adjunto licenciado Jaime Abrantes da Silva Matos, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Professor-adjunto licenciado [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
-Professor-adjunto licenciado Domingos da Silva Ferreira, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Professor-adjunto licenciado [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
 19 de Julho de 2005. - O Presidente do Conselho Directivo, Júlio César Duarte Ferrolho.

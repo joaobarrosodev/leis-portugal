@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1840-1915-416378
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1840-1915-416378
+  content_url: https://files.diariodarepublica.pt/1s/1915/08/16400/08170817.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:14:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cfef0df5b3397bd111c4ad0b0707c8462de9f68e24a1489edcbc6cef795b551b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:14:59Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1840
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/16400/08170817.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/16400/08170817.pdf)
+
+Atendendo a que, como auxiliar:de vários serviços da Misericórdia do Lisboa, existo um numeroso pessoal cxtraordinário, cuja maioria conta longos anos de exercicio, o que não pode ser dispensado por mutivo do natural e crescento desenvolvimento em que a bencmórita noção daquelo instituto so tem sucessivamente expanidó; e
+
+Considerando que, emquanto os poderes competentes não modificarem por uma medida legislativa, como aliás ó do rigorosa justiça, a precária situação em que êles so - encontram, quer encorporando-os num quadro especial o definitivo, quer concedendo-lhes as garantias que em regra cabem ao funcionalismo público, podo o Govêrno, no exercício das suas funções privativas, acudir desdo já a essa situação, melhorando as condições em quo aqueles empregailos se encontram para os efeitos de promoção, o aproveitando ao mesmo tempo os conhecimentos que uma diuturna prática lhes tem dado dos serviços da Misoricórdia :
+
+Nei por bem, sob proposta do Ministro do Interior, docrotar o soguinto:
+
+Artigo 1.º Os lugares de segundos amanuenses da Contadoria da Miscricórdia do Lishoa serão providos, independentemonto de concurso, por promoção entre os em-pregados oxtraordinários daquela instituição.
+
+Art. 2.º Para os efeitos da promoção preferem as habilitações literárias que mais aplicação tenham ao cxercicio daqueles lugares c a prática de bons c efoctivos serviços.
+
+Dado nos Paços do Govêrno da República, o publiendo em 19 de Agosto do 1915. — Joaquim Teófilo Bragu — José Augusto Ferreira da Silva.

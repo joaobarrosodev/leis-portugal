@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Por ter sido publicado com inexactidão o despacho n.º 8312/2010, publicado no Diário da República, 2.ª série, n.º 95, de 17 de Maio de 2010, faz-se a sua republicação com as devidas alterações:
 
-«Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pela [Declaração de Rectificação n.º 265/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/265-1991-176765), de 31 de Dezembro, [Declaração de Rectificação n.º 22-A/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-1992-302359), de 29 de Fevereiro, [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e Acórdão TC n.º 118/97, de 24 de Abril, e ao abrigo do disposto no n.º 7 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, delego, sem possibilidade de delegação, no subdirector António Manuel de Oliveira Santos Almeida as competências que a seguir se discriminam, no âmbito da gestão e administração da Escola Secundária Infanta D. Maria de Coimbra:
+«Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pela [Declaração de Rectificação n.º 265/91](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/265-1991-176765), de 31 de Dezembro, [Declaração de Rectificação n.º 22-A/92](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-1992-302359), de 29 de Fevereiro, [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e Acórdão TC n.º 118/97, de 24 de Abril, e ao abrigo do disposto no n.º 7 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, delego, sem possibilidade de delegação, no subdirector [nome] as competências que a seguir se discriminam, no âmbito da gestão e administração da Escola Secundária Infanta D. Maria de Coimbra:
 
 1 - Nas minhas faltas e impedimentos, nos termos e ao abrigo do n.º 1 do artigo 41.º do CPA, e em conformidade com o definido no n.º 8 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, todas as competências que a lei, a directora regional e o regulamento interno me conferem;
 

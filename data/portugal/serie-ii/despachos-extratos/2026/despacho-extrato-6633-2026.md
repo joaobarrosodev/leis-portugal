@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Por via do Despacho n.º 4240-C/2026, que procede à subdelegação de poderes nos diretores dos agrupamentos de escolas e escolas não agrupadas e nos presidentes das comissões administrativas provisórias para a realização de procedimentos concursais comuns, conjugada com a autorização definida pela Agência para a Gestão do Sistema Educativo para a ocupação de um posto de trabalho, na modalidade de relação jurídica de emprego público por tempo indeterminado, destinado a um técnico superior (Psicólogo), a afetar à Escola Secundária Dr. Joaquim Gomes Ferreira Alves, Valadares, Vila Nova de Gaia, venho, abrigo do [Decreto-Lei n.º 132/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2012-178492), de 27 de junho, com a redação dada pelo Decreto-Lei n.º 83-A/2009, de 22 de janeiro e com as alterações introduzidas pela portaria 145-A/2011, de 6 de abril, designar os elementos do júri abaixo indicados para dar seguimento ao procedimento concursal:
 
-Presidente - Maria Paula Vieira Campos Pereira Claro (Subdiretora);
+Presidente - [nome] (Subdiretora);
 
-1.º vogal efetivo - Ana Sofia Rodrigues Dias (Psicóloga), que substituirá o Presidente nas suas ausências e impedimentos;
+1.º vogal efetivo - [nome] (Psicóloga), que substituirá o Presidente nas suas ausências e impedimentos;
 
-2.º vogal efetivo - Luís Filipe Pacheco Carreiro (Adjunto);
+2.º vogal efetivo - [nome] (Adjunto);
 
-1.º vogal suplente - Paula Maria Carvalho da Silva (Psicóloga);
+1.º vogal suplente - [nome] (Psicóloga);
 
-2.º vogal suplente - Maria Conceição Silva Panda (docente do grupo de recrutamento 420).
+2.º vogal suplente - [nome] (docente do grupo de recrutamento 420).
 
 18 de maio de 2026. - A Diretora, Anabela da Purificação Rosa Pereira.
 

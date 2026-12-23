@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Edital n.º 265/2002 (2.ª série) - AP
 
-Edital n.º 265/2002 (2.ª série) - AP. - Teresa Maria da Silva Pais Zambujo, presidente, em exercício, da Câmara Municipal de Oeiras:
+Edital n.º 265/2002 (2.ª série) - AP. - [nome], presidente, em exercício, da Câmara Municipal de Oeiras:
 
 Faz público que, a Assembleia Municipal de Oeiras, em sessão ordinária realizada em 26 de Fevereiro de 2002, aprovou, mediante proposta desta Câmara Municipal, tomada em reunião ordinária, realizada em 14 de Novembro de 2001, o Regulamento dos Espaços Verdes Municipais, que seguidamente se transcreve:
 

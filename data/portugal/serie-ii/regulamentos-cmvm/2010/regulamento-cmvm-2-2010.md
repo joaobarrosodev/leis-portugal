@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Por outro lado, na senda da clarificação efectuada pelo [Decreto-Lei n.º 162/
 
 Em terceiro lugar, destaca-se a actualização do elenco dos instrumentos financeiros cobertos, através da remissão para a Directiva relativa aos mercados de instrumentos financeiros (DMIF) e a introdução de alguns ajustamentos pontuais, em matérias de carácter operacional.
 
-Assim, ao abrigo do disposto no n.º 3 do artigo 6.º e n.º 3 do artigo 23.º do [Decreto-Lei n.º 222/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), de 22 de Junho, e ouvidos o Banco de Portugal, a Comissão Directiva do Sistema de Indemnização aos Investidores, a Associação Portuguesa de Bancos, a APC - Associação Portuguesa de Sociedades Corretoras e Financeiras de Corretagem e a APFIPP - Associação Portuguesa de Fundos de
+Assim, ao abrigo do disposto no n.º 3 do artigo 6.º e n.º 3 do artigo 23.º do [Decreto-Lei n.º 222/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), de 22 de Junho, e ouvidos o Banco de Portugal, a Comissão Directiva do Sistema de Indemnização aos Investidores, a Associação Portuguesa de Bancos, a APC - Associação Portuguesa de Sociedades [nome] e a APFIPP - Associação Portuguesa de Fundos de
 
 Investimento Pensões e Patrimónios, o Conselho Directivo da Comissão do Mercado de Valores Mobiliários aprovou o seguinte regulamento:
 

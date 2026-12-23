@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,9 +126,9 @@ Clavamox 500, pó para suspensão oral, 500 mg + 125 mg, concedida em 12 de Maio
 
 Clavamox 2000, pó para solução para perfusão, 2000 mg + 200 mg, concedida em 11 de Maio de 1999, consubstanciada na autorização com o registo n.º 2909794;
 
-Clavamox 250, pó para suspensão oral, 250 mg + 62,5 mg, concedida em 12 de Maio de 1989, consubstanciada na autorização com o registo n.º 9596270;
+Clavamox 250, pó para suspensão oral, 250 mg + 62,5 mg, concedida em 12 de Maio de 1989, consubstanciada na autorização com o registo n.º [número];
 
-Clavamox Gotas, gotas orais, suspensão, 100 mg/ml + 25 mg/ml, concedida em 11 de Maio de 1999, consubstanciada na autorização com o registo n.º 2909398;
+[nome], gotas orais, suspensão, 100 mg/ml + 25 mg/ml, concedida em 11 de Maio de 1999, consubstanciada na autorização com o registo n.º 2909398;
 
 Neufil, supositórios, 500 mg, concedida em 30 de Março de 1984, consubstanciada na autorização com o registo n.º 9426635;
 

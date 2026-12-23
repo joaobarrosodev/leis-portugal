@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Deliberação n.º 1669/2005
 
-Deliberação n.º 1669/2005. - Considerando que a sociedade José Pinto Coelho de Freitas, Lda., com sede social na Rua de Sacadura Cabral, 4, 2400 Leiria, é detentora da declaração de autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A023/97, de 8 de Julho, para instalações sitas na Rua de Sacadura Cabral, 4, 2400 Leiria;
+Deliberação n.º 1669/2005. - Considerando que a sociedade [nome], Lda., com sede social na Rua de Sacadura Cabral, 4, 2400 Leiria, é detentora da declaração de autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A023/97, de 8 de Julho, para instalações sitas na Rua de Sacadura Cabral, 4, 2400 Leiria;
 
 Considerando que, em 4 de Novembro de 2005, a sociedade remeteu a este Instituto o original de declaração da autorização provisória com o registo A023/97, de 8 de Julho, e requereu o cancelamento da mencionada declaração de autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com fundamento na cessação da actividade acima identificada:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a declaração de autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo n.º A023/97, de 8 de Julho, concedida à sociedade José Pinto Coelho de Freitas, Lda., para as instalações sitas na Rua de Sacadura Cabral, 4, 2400 Leiria, freguesia de Leiria, concelho de Leiria, distrito de Leiria, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a declaração de autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo n.º A023/97, de 8 de Julho, concedida à sociedade [nome], Lda., para as instalações sitas na Rua de Sacadura Cabral, 4, 2400 Leiria, freguesia de Leiria, concelho de Leiria, distrito de Leiria, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
 
 30 de Novembro de 2005. - (Assinaturas ilegíveis.)

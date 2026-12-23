@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -277,7 +279,7 @@ Para assinar o documento deve usar a assinatura digital do seu cartão do cidad�
 
 Após os serviços validarem o pedido, receberá um e-mail com a confirmação da conclusão do processo e a partir daí pode aceder aos serviços online e efetuar os pedidos que entender.
 
-Em caso de dúvida, poderá contactar os serviços de informática através do telefone 232 740 740 - opção 9 - Serviço de Informática/E-mail para contacto: servicosonline@cm-vouzela.pt.
+Em caso de dúvida, poderá contactar os serviços de informática através do telefone [número] - opção 9 - Serviço de Informática/E-mail para contacto: servicosonline@cm-vouzela.pt.
 
 O registo de utilizador vai permitir o acesso aos serviços online da Ação Social, Educação, Cultura e Desporto e todos os outros serviços online disponibilizados pelo Município de Vouzela, bem como acompanhar o desenvolvimento dos processos.
 

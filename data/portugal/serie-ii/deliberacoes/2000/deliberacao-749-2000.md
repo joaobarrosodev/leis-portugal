@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 749/2000. - Por deliberação de 2 de Junho de 2000 do conselho directivo:
 
-Paulo Jorge Cardoso Pires, motorista de ligeiros, em comissão de serviço, na Inspecção-Geral do Ministério do Trabalho e da Solidariedade - nomeado, após concurso, provisoriamente, em comissão de serviço e pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de motorista de ligeiros da carreira de motorista de ligeiros do grupo de pessoal auxiliar do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], motorista de ligeiros, em comissão de serviço, na Inspecção-Geral do Ministério do Trabalho e da Solidariedade - nomeado, após concurso, provisoriamente, em comissão de serviço e pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de motorista de ligeiros da carreira de motorista de ligeiros do grupo de pessoal auxiliar do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Junho de 2000. - Pelo Conselho Directivo, o Vice-Presidente, Joaquim Coelho Lima.

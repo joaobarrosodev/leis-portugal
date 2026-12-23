@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Deliberação n.º 513/2006. - Considerando que a sociedade VALPOR - Indústria 
 
 Considerando que a sociedade VALPOR - Indústria e Comércio de Produtos Químicos e Alimentares, Lda., não deu cumprimento ao disposto no artigo 39.º do [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, para obtenção da autorização para o exercício da actividade de distribuição por grosso de medicamentos veterinários;
 
-Considerando que o alvará n.º 1209, de 4 de Junho de 1990, que licenciou as instalações sitas na Rua do Coronel Moreira e Sales, 5, rés-do-chão, 2530 Lourinhã, e que posteriormente foi averbado à sociedade VALPOR - Indústria e Comércio de Produtos Alimentares e Químicos, Lda., foi cancelado pela deliberação n.º 1557-A/2001, de 14 de Setembro;
+Considerando que o alvará n.º 1209, de 4 de Junho de 1990, que licenciou as instalações sitas na Rua do Coronel [nome], 5, rés-do-chão, 2530 Lourinhã, e que posteriormente foi averbado à sociedade VALPOR - Indústria e Comércio de Produtos Alimentares e Químicos, Lda., foi cancelado pela deliberação n.º 1557-A/2001, de 14 de Setembro;
 
 Considerando que, em 25 de Maio de 2001, a sociedade VALPOR - Indústria e Comércio de Produtos Alimentares e Químicos, Lda., solicitou informação sobre os requisitos para o licenciamento de instalações sitas na Estrada Nacional n.º 361, quilómetro 3, Nadrupe, Lourinhã, tendo sido remetida a respectiva notificação pelo nosso ofício n.º 036469, de 23 de Julho de 2001;
 

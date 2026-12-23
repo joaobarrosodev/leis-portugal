@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24569-1934-448738
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24569-1934-448738
+  content_url: https://files.diariodarepublica.pt/1s/1934/10/24500/18811881.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:51:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bf328dc4cbcd537ea6db941632f53a73bf0811d0fb57347d661dc5156cb350cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:51:52Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24569
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/10/24500/18811881.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/10/24500/18811881.pdf)
+
+Considerando que das nove colecções de obras publicadas no País e remetidas à Biblioteca Nacional, como sede central e nacional do depósito legal, nos termos do artigo 80.º do decreto com tôrça de lei n.º 19:952, de 27 de Junho de 1931, oito são integralmente remetidas às oito primeiras bibliotecas descritas no 8 3.º do artigo 81.º do mesmo diploma e a última, destinada à Biblioteca Popular Central de Lisboa, só é utilizada na parte que à mesma Biblioteca interessa, isto é, na parto - respectiva às obras de vulgarização científica e profissional e às publicações literárias, especialmente no domínio da literatura de ficção;
+
+Considerando que, nestes termos, sem prejuízo do disposto no citado § 3.º do artigo 81.º do decreto com fôrca de lei n.º 19:952, se pode dar ao remanescente da nona colecção, recebida na Biblioteca Nacional a título de depósito legal, a aplicação que mais convenha aos superiores interêsses culturais da Nação;
+
+Considerando que entre as bibliotecas beneficiárias do depósito legal não se inclue a biblioteca da Academia Nacional de Belas Artes, instituição que servo a Academia e a Escola de Belas Artes de Lisboa e ministra a leitura pública, e para a qual convém que reverta um exemplar das obras portuguesas de interêsse artístico o arqueológico quando essas obras, pelo seu carácter popular ou de vulgarização, não tenham de dar entrada na Biblioteca Popular Central de Lisboa, em harmonia com o preceituado na legislação em vigor;
+
+Atendendo à proposta da Inspecção Geral das Bibliotecas o Arquivos;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. A Biblioteca Nacional remeterá à biblioteca da Academia Nacional de Belas Artes um exemplar de todas as obras do interêôsse artístico e arqueológico recebidas a título de depósito legal sempre que essas obras, não se revestindo de carácter popular ou de vulgarização, não devam dar entrada na Biblioteca Popular Central de Lisboa, em harmonia com o preceituado no 8 3.º, in fine, do artigo 81.º do decreto com fórça de lei n.º 19:952, de 27 de Junho de 1931.
+
+§ único. Quando, acêrea do destino das obras acima indicadas, se: suscitem dúvidas, resolverá o inspector geral das bibliotecas e arquivos.
+
+Publique-se o cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Outubro de 1934. — AntóxiO Óscar DE Fragoso CARMONA — Manuel Rodrigues Júnior.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,23 +91,23 @@ validation:
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 163, de 23 de Agosto de 2010, o aviso (extracto) n.º 16 728/2010, rectifica-se que onde se lê:
 
-«João Luis Barradas Martins Barão, com a remuneração correspondente à 5.ª posição remuneratória da carreira de técnico superior e nível remuneratório 27 da tabela remuneratória única, com efeitos a 15 de Abril de 2009;
+«[nome], com a remuneração correspondente à 5.ª posição remuneratória da carreira de técnico superior e nível remuneratório 27 da tabela remuneratória única, com efeitos a 15 de Abril de 2009;
 
-Manuel Eddy Valente Resende, com a remuneração correspondente à 5.ª posição remuneratória da carreira de técnico superior e nível remuneratório 27 da tabela remuneratória única, com efeitos a 15 de Abril de 2009.
+[nome], com a remuneração correspondente à 5.ª posição remuneratória da carreira de técnico superior e nível remuneratório 27 da tabela remuneratória única, com efeitos a 15 de Abril de 2009.
 
 Da reserva de recrutamento, ao abrigo do artigo 40.º da Portaria 83-A/2009, de 22 de Janeiro:
 
-Maria João Teixeira Pinto Carneiro, com a remuneração correspondente à 4.ª posição remuneratória da carreira de técnico superior e nível remuneratório 23 da tabela remuneratória única, com efeitos a 19 de Abril de 2009.»
+[nome], com a remuneração correspondente à 4.ª posição remuneratória da carreira de técnico superior e nível remuneratório 23 da tabela remuneratória única, com efeitos a 19 de Abril de 2009.»
 
 deve ler-se:
 
-«João Luís Barradas Martins Barão, com a remuneração correspondente à 5.ª posição remuneratória da carreira de técnico superior e nível remuneratório 27 da tabela remuneratória única, com efeitos a 15 de Abril de 2010.
+«[nome], com a remuneração correspondente à 5.ª posição remuneratória da carreira de técnico superior e nível remuneratório 27 da tabela remuneratória única, com efeitos a 15 de Abril de 2010.
 
-Manuel Eddy Valente Resende, com a remuneração correspondente à 5.ª posição remuneratória da carreira de técnico superior e nível remuneratório 27 da tabela remuneratória única, com efeitos a 15 de Abril de 2010.
+[nome], com a remuneração correspondente à 5.ª posição remuneratória da carreira de técnico superior e nível remuneratório 27 da tabela remuneratória única, com efeitos a 15 de Abril de 2010.
 
 Da reserva de recrutamento, ao abrigo do artigo 40.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro:
 
-Maria João Teixeira Pinto Carneiro, com a remuneração correspondente à 4.ª posição remuneratória da carreira de técnico superior e nível remuneratório 23 da tabela remuneratória única, com efeitos a 19 de Abril de 2010.»
+[nome], com a remuneração correspondente à 4.ª posição remuneratória da carreira de técnico superior e nível remuneratório 23 da tabela remuneratória única, com efeitos a 19 de Abril de 2010.»
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 # Despacho n.º 7638-A/2019
 
-No âmbito da educação, a dinamização do Desporto Escolar ganha especial relevância, quer como programa que fomenta a introdução à prática desportiva e à competição, quer enquanto estratégia de promoção do sucesso educativo e de estilos de vida saudáveis e, ainda, como meio para desenvolver as áreas de competências, atitudes e valores previstos no Perfil dos Alunos à Saída da Escolaridade Obrigatória.
+No âmbito da educação, a dinamização do Desporto Escolar ganha especial relevância, quer como programa que fomenta a introdução à prática desportiva e à competição, quer enquanto estratégia de promoção do sucesso educativo e de estilos de vida saudáveis e, ainda, como meio para desenvolver as áreas de competências, atitudes e valores previstos no Perfil dos Alunos à [nome].
 
 O Programa de Desporto Escolar, refletindo os propósitos enunciados, e tendo presente o disposto no [Decreto-Lei n.º 55/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2018-115652962), de 6 de julho, visa criar condições para o alargamento gradual da oferta de atividades físicas e desportivas, de caráter formal e não formal, a todos os alunos, permitindo o desenvolvimento atlético dos mesmos, bem como a deteção de alunos com elevado potencial desportivo, através dos quadros competitivos locais, regionais, nacionais e internacionais.
 

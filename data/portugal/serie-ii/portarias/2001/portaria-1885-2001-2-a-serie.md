@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Portaria n.º 1885/2001 (2.ª série)
 
-Portaria n.º 1885/2001 (2.ª série). - A Brahma Kumaris - Academia para Um Mundo Melhor, instituição de utilidade pública, solicitou a cessão do imóvel situado na Rua do Guarda-Jóias, 52, 52-C e 52-D, em Lisboa, freguesia da Ajuda, com a área coberta de 501 m2 e descoberta de 2349 m2, para instalação da sede, em Lisboa, e desenvolvimento das suas actividades, em diversas áreas.
+Portaria n.º 1885/2001 (2.ª série). - A [nome] - Academia para Um Mundo Melhor, instituição de utilidade pública, solicitou a cessão do imóvel situado na Rua [morada], 52-C e 52-D, em Lisboa, freguesia da Ajuda, com a área coberta de 501 m2 e descoberta de 2349 m2, para instalação da sede, em Lisboa, e desenvolvimento das suas actividades, em diversas áreas.
 
 Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Brahma Kumaris - Academia para Um Mundo Melhor, do imóvel sito na Rua do Guarda-Jóias, 52, 52-C e 52-D, a destacar da inscrição matricial sob o artigo 450, da freguesia da Ajuda, em Lisboa, e da descrição n.º 1964/950202 da 3.ª Conservatória do Registo Predial de Lisboa, inscrição G19950131006, a favor do Estado.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à [nome] - Academia para Um Mundo Melhor, do imóvel sito na Rua [morada], 52-C e 52-D, a destacar da inscrição matricial sob o artigo 450, da freguesia da Ajuda, em Lisboa, e da descrição n.º 1964/950202 da 3.ª Conservatória do Registo Predial de Lisboa, inscrição G19950131006, a favor do Estado.
 
 2.º Reconhecer o interesse público da cessão, uma vez que o imóvel se destina à sede da instituição e ao desenvolvimento das suas actividades, em benefício da população.
 

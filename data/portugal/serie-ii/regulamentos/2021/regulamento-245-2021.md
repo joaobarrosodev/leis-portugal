@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1021,7 +1023,7 @@ As paragens para recolha ou largada de passageiros, dos veículos afetos ao tran
 
 a) Comboio turístico;
 
-b) Tuk Tuk;
+b) [nome];
 
 c) Minibuses com capacidade superior a 10 lugares e inferior a 40;
 
@@ -1029,7 +1031,7 @@ c) Minibuses com capacidade superior a 10 lugares e inferior a 40;
 
 4 - No caso específico dos "tuk tuk" apenas serão atribuídos lugares de estacionamento destinados a veículos elétricos.
 
-###### Artigo 69.º — Carruagem Puxadas por Solípedes
+###### Artigo 69.º — [nome] por Solípedes
 
 1 - Entende-se por carruagens puxadas por solípedes os veículos de tração animal, destinados ao transporte de passageiros em pequenos percursos com fins turísticos ou de diversão.
 

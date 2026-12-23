@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Em face deste regime legal, e de acordo com o previsto na [Lei n.º 59/2008](htt
 
 - O Município de Bombarral, representado pelo Vice-Presidente da Câmara Municipal, Nuno Manuel Mota da Silva;
 
-- O SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelo membro dirigente do respetivo Secretariado Nacional, Ângelo Feijão Monforte, do SINTAP, com poderes para o ato, conforme credencial em anexo.
+- O SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelo membro dirigente do respetivo Secretariado Nacional, [nome], do SINTAP, com poderes para o ato, conforme credencial em anexo.
 
 ### Capítulo I — Âmbito de aplicação e vigência
 
@@ -253,7 +255,7 @@ Pela Associação Sindical,
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Ângelo Feijão Monforte, membro dirigente do Secretariado Nacional do SINTAP, com poderes para o ato.
+[nome], membro dirigente do Secretariado Nacional do SINTAP, com poderes para o ato.
 
 Depositado em 4 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 385/2015, a fl. 86 do Livro n.º 1.
 

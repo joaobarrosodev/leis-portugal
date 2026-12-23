@@ -4,7 +4,7 @@ id: pt:dre:320498:por
 title: Decreto n.º 22693
 short_title: null
 summary: Nomeia definitivamente professor auxiliar do 4.º grupo (medicina legal e toxicologia forense) da Faculdade de Medicina
-  da Universidade de Lisboa o professor auxiliar contratado Dr. Artur Cardoso Pereira
+  da Universidade de Lisboa o professor auxiliar contratado Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

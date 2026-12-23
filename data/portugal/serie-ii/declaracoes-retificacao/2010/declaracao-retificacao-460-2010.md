@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Por ter saído com inexactidão a publicação do despacho n.º 3271/2010, publi
 
 «De harmonia com o disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo e nos termos conjugados do n.º 5 do artigo 27.º dos Estatutos do Instituto Politécnico do Porto e da alínea b) do n.º 2 do despacho n.º 26445/2009, do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 235, de 4 de Dezembro de 2009, através do Despacho IPP/P-013/2010 delibera delegar:
 
-1 - No Vice-Presidente do Instituto Politécnico do Porto (IPP), Prof. Doutor José de Freitas Santos, no âmbito dos Serviços de Apoio à Presidência, as seguintes competências:
+1 - No Vice-Presidente do Instituto Politécnico do Porto (IPP), Prof. [nome], no âmbito dos Serviços de Apoio à Presidência, as seguintes competências:
 
 a) Autorizar a participação dos trabalhadores em congressos, seminários, reuniões, colóquios, jornadas e outras actividades semelhantes levadas a efeito no País e no estrangeiro, reconhecendo, se for o caso, a sua equiparação a bolseiro;
 
@@ -127,7 +129,7 @@ f) Autorizar os trabalhadores a acumular o exercício de funções com o de outr
 
 g) Autorizar a participação dos trabalhadores em júris externos ao Serviço de Apoio à Presidência.
 
-2 - Subdelego no Vice-Presidente do Instituto Politécnico do Porto (IPP), Prof. Doutor José de Freitas Santos, no âmbito dos Serviços de Apoio à Presidência, as seguintes competências:
+2 - Subdelego no Vice-Presidente do Instituto Politécnico do Porto (IPP), Prof. [nome], no âmbito dos Serviços de Apoio à Presidência, as seguintes competências:
 
 a) Autorizar, em situações excepcionais devidamente fundamentadas, relativamente às deslocações ao estrangeiro e no estrangeiro de todos quantos exercem funções nos Serviços de Apoio à Presidência, incluindo o próprio, e sempre que o título jurídico que os vincule o permita, que os encargos com alojamento e alimentação sejam satisfeitos contra documento comprovativo das despesas efectuadas, não podendo, em qualquer caso, o abono de ajuda de custo ser inferior a 20 % do valor fixado na tabela em vigor, nos termos do disposto no artigo 5.º do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 28 de Julho, bem como o alojamento em estabelecimento hoteleiro superior a 3 estrelas, sem prejuízo da atribuição de 70 % de ajudas de custo diárias, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 28 de Julho, conjugado com o previsto no respectivo decreto-lei de execução orçamental e na [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728), de 5 de Maio;
 
@@ -143,7 +145,7 @@ c) Outorgar Protocolos institucionais relativos a pessoal docente e não docente
 
 d) Decidir, sob proposta do Conselho Técnico-Científico de cada Escola, a composição dos júris previstos no Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico.
 
-4 - Subdelego no Vice-presidente, Prof. Doutor José de Freitas Santos, no âmbito de todo o Instituto Politécnico do Porto, as seguintes competências:
+4 - Subdelego no Vice-presidente, Prof. [nome], no âmbito de todo o Instituto Politécnico do Porto, as seguintes competências:
 
 a) Autorizar a contratação, o procedimento, a adjudicação e as despesas inerentes a empreitadas de obras públicas, relativas à execução de planos ou programas plurianuais legalmente aprovados, cujo valor global não ultrapasse o limite de (euro) 20.000.000,00 com exclusão da aprovação de programas preliminares e de projectos de execução;
 
@@ -159,7 +161,7 @@ deve ler-se:
 
 «De harmonia com o disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo e nos termos conjugados do n.º 5 do artigo 27.º dos Estatutos do Instituto Politécnico do Porto e da alínea b) do n.º 2 do despacho n.º 26445/2009, do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 235, de 4 de Dezembro de 2009:
 
-1 - Delego no vice-presidente do Instituto Politécnico do Porto (IPP) Prof. Doutor José de Freitas Santos, no âmbito dos Serviços de Apoio à Presidência, as seguintes competências:
+1 - Delego no vice-presidente do Instituto Politécnico do Porto (IPP) Prof. [nome], no âmbito dos Serviços de Apoio à Presidência, as seguintes competências:
 
 h) Autorizar a participação dos trabalhadores em congressos, seminários, reuniões, colóquios, jornadas e outras actividades semelhantes levadas a efeito no País e no estrangeiro, reconhecendo se for o caso a sua equiparação a bolseiro;
 
@@ -185,13 +187,13 @@ r) Autorizar a condução de viaturas oficiais e permitir, por motivos de servi�
 
 s) Autorizar, nos termos legais o recrutamento e provimento de pessoal não docente e dirigente, seja qual for o regime legal de prestação de serviço, bem como autorizar relativamente ao mesmo pessoal a prorrogação ou a renovação dos contratos, a rescisão ou a denúncia dos contratos, bem como a exoneração.
 
-2 - Subdelego no vice-presidente do Instituto Politécnico do Porto (IPP) Prof. Doutor José de Freitas Santos, no âmbito dos Serviços de Apoio à Presidência, as seguintes competências:
+2 - Subdelego no vice-presidente do Instituto Politécnico do Porto (IPP) Prof. [nome], no âmbito dos Serviços de Apoio à Presidência, as seguintes competências:
 
 c) Autorizar, em situações excepcionais devidamente fundamentadas, relativamente às deslocações ao estrangeiro e no estrangeiro de todos quantos exercem funções nos Serviços de Apoio à Presidência, incluindo o próprio, e sempre que o título jurídico que os vincule o permita, que os encargos com alojamento e alimentação sejam satisfeitos contra documento comprovativo das despesas efectuadas, não podendo, em qualquer caso, o abono de ajuda de custo ser inferior a 20 % do valor fixado na tabela em vigor, nos termos do disposto no artigo 5.º do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 28 de Julho, bem como o alojamento em estabelecimento hoteleiro superior a 3 estrelas, sem prejuízo da atribuição de 70 % de ajudas de custo diárias, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 28 de Julho, conjugado com o previsto no respectivo decreto-lei de execução orçamental e na [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728), de 5 de Maio;
 
 d) Autorizar, em casos excepcionais de representação, que os encargos com o alojamento e alimentação inerentes a deslocações em serviço público possam ser satisfeitos contra documento comprovativo das despesas efectuadas, não havendo nesse caso lugar ao abono de ajudas de custo, nos termos do artigo 33.º do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de Abril, conjugado com o disposto no respectivo decreto-lei de execução orçamental e na [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728), de 5 de Maio.
 
-3 - Delego no vice-presidente do Instituto Politécnico do Porto (IPP) Prof. Doutor José de Freitas Santos, no âmbito de todo o Instituto Politécnico do Porto, as seguintes competências:
+3 - Delego no vice-presidente do Instituto Politécnico do Porto (IPP) Prof. [nome], no âmbito de todo o Instituto Politécnico do Porto, as seguintes competências:
 
 e) Autorizar o provimento do pessoal docente ou não docente, através do recurso a qualquer figura de mobilidade, ouvida a respectiva escola;
 
@@ -201,7 +203,7 @@ g) Outorgar protocolos institucionais relativos a pessoal docente e não docente
 
 h) Decidir, sob proposta do conselho técnico-científico de cada escola, a composição dos júris previstos no Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico.
 
-6 - Subdelego no vice-presidente Prof. Doutor José de Freitas Santos, no âmbito de todo o Instituto Politécnico do Porto, as seguintes competências:
+6 - Subdelego no vice-presidente Prof. [nome], no âmbito de todo o Instituto Politécnico do Porto, as seguintes competências:
 
 e) Autorizar a contratação, o procedimento, a adjudicação e as despesas inerentes a empreitadas de obras públicas, relativas à execução de planos ou programas plurianuais legalmente aprovados, cujo valor global não ultrapasse o limite de (euro) 20 000 000, com exclusão da aprovação de programas preliminares e de projectos de execução;
 

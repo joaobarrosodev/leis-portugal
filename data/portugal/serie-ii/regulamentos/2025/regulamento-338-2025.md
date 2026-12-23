@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Ricardo Manuel Oliveira da Silva Cruz, Presidente da Câmara Municipal de Tábua, torna público, no uso da sua competência que lhe confere o artigo 35.º, n.º 1, alínea t), em cumprimento com o disposto no artigo 56.º, ambos do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, na sua atual redação, que por deliberação tomada em Reunião Pública da Câmara Municipal de 27 de fevereiro de 2025, e nos termos do artigo 100.º do Código do Procedimento Administrativo, aprovado em Anexo pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação, é submetido a audiência dos interessados, para recolha de sugestões, o Projeto de Regulamento de Bolsas de Jovens Criadores do Município de Tábua, pelo prazo de 30 dias, a contar da data da publicação do presente Edital no Diário da República, 2.ª série, e página eletrónica www.cm-tabua.pt.
 
-Mais torna público, que os interessados podem consultar o referido Projeto junto do Balcão Único da Câmara Municipal de Tábua, no Edifício dos Paços do Concelho, sito na Praça da República, em Tábua, ou na página eletrónica www.cm-tabua.pt, e sobre ele formularem, por escrito, as sugestões tidas por convenientes. As sugestões devem ser dirigidas ao Presidente da Câmara Municipal de Tábua, podendo estas ser enviadas por carta normal ou registada, com aviso de receção, para esta morada ou aí entregues pessoalmente, bem como remetidas para o e-mail gab.juridico@cm-tabua.pt.
+Mais torna público, que os interessados podem consultar o referido Projeto junto do Balcão Único da Câmara Municipal de Tábua, no Edifício dos Paços do Concelho, sito na Praça da República, em Tábua, ou na página eletrónica www.cm-tabua.pt, e sobre ele formularem, por escrito, as sugestões tidas por convenientes. As sugestões devem ser dirigidas ao Presidente da Câmara Municipal de Tábua, podendo estas ser enviadas por carta normal ou registada, com aviso de receção, para esta morada ou aí entregues pessoalmente, bem como remetidas para o e-mail [número].
 
 Para produzir os devidos efeitos, publica-se o presente Projeto de Regulamento, que vai ser publicado no Diário da República, 2.ª série, na página eletrónica www.cm-tabua.pt, e afixado nos lugares públicos do costume.
 

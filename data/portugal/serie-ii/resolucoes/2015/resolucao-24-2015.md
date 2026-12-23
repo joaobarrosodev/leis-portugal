@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,9 +121,9 @@ Assim:
 
 Nos termos do artigo 18.º dos Estatutos da ERSAR, aprovados em anexo à [Lei n.º 10/2014](https://diariodarepublica.pt/dr/detalhe/lei/10-2014-572143), de 6 de março, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro do Ambiente, Ordenamento do Território e Energia, Orlando José Manuel de Castro Borges, Paulo José Martins Raposo Lopes Marcelo e Ana Teresa Peralta Barreto de Carvalho Albuquerque, respetivamente, para os cargos de presidente e de vogais do conselho de administração da Entidade Reguladora dos Serviços de Águas e Resíduos (ERSAR), cuja idoneidade, independência e competência técnica, aptidão, experiência profissional e formação para o adequado exercício das respetivas funções são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
+1 - Nomear, sob proposta do Ministro do Ambiente, Ordenamento do Território e Energia, [nome], [nome], respetivamente, para os cargos de presidente e de vogais do conselho de administração da Entidade Reguladora dos Serviços de Águas e Resíduos (ERSAR), cuja idoneidade, independência e competência técnica, aptidão, experiência profissional e formação para o adequado exercício das respetivas funções são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
-2 - Estabelecer que os mandatos de Orlando José Manuel de Castro e Borges, Paulo José Martins Raposo Lopes Marcelo e Ana Teresa Peralta Barreto de Carvalho Albuquerque têm a duração, respetivamente, de seis anos, cinco anos e seis meses e cinco anos, nos termos n.º 5 do artigo 18.º dos Estatutos da ERSAR.
+2 - Estabelecer que os mandatos de [nome], [nome] têm a duração, respetivamente, de seis anos, cinco anos e seis meses e cinco anos, nos termos n.º 5 do artigo 18.º dos Estatutos da ERSAR.
 
 3 - Determinar que a presente resolução produz efeitos a partir de 20 de abril de 2015, inclusive.
 
@@ -131,13 +133,13 @@ Nos termos do artigo 18.º dos Estatutos da ERSAR, aprovados em anexo à [Lei n.
 
 Presidente
 
-Nome: Orlando José Manuel de Castro e Borges
+Nome: [nome]
 
-Data de nascimento: 5 de abril de 1960
+Data de nascimento: [data]
 
 Habilitações Académicas e Formação Complementar mais relevante:
 
-Licenciado em Geografia na Universidade de Lisboa (1984); frequentou o Curso de Planeamento e Gestão de Recursos Naturais (FSE - Instituto Superior Técnico 1987); estagiou no Flood Hazard Research Centre - Middlesex Palytechnic - Inglaterra (Avaliação Económica de Projetos) e foi Bolseiro do British Council (Tratado de Windsor 1989), na School of Geography & Planning (Bolsa JNICT); Mestrado em Planeamento Regional e Urbano no Instituto Superior Técnico (1999) e Seminário de Alta Direção do Instituto Nacional de Administração (2005).
+Licenciado em Geografia na Universidade de Lisboa (1984); frequentou o Curso de Planeamento e Gestão de Recursos Naturais (FSE - Instituto Superior Técnico 1987); estagiou no Flood Hazard Research Centre - [nome] - Inglaterra (Avaliação Económica de Projetos) e foi Bolseiro do British Council (Tratado de Windsor 1989), na School of Geography & Planning (Bolsa JNICT); Mestrado em Planeamento Regional e Urbano no Instituto Superior Técnico (1999) e Seminário de Alta Direção do Instituto Nacional de Administração (2005).
 
 Experiência Profissional mais relevante:
 
@@ -145,9 +147,9 @@ Chefe de Divisão da Direção Geral dos Recursos Naturais; Vice-Presidente e Pr
 
 Vogal
 
-Nome: Ana Teresa Peralta Barreto de Carvalho Albuquerque
+Nome: [nome]
 
-Data de nascimento: 10 de maio de 1969
+Data de nascimento: [data]
 
 Habilitações Académicas e Formação Complementar mais relevante:
 
@@ -155,17 +157,17 @@ Licenciada em Economia pela Universidade Católica e MBA da Universidade Nova.
 
 Experiência Profissional mais relevante:
 
-Gestora de Clientes no Departamento de Grandes Empresas do Banco de Fomento/Banco BPI; Consultora Sénior na Arthur D. Little; Diretora Adjunta na Direção de Planeamento Estratégico da José de Mello SGPS e Diretora Geral no Departamento de Planeamento Estratégico e Desenvolvimento de Negócios da EFACEC; Assistente das cadeiras de Estatística e Introdução à Economia, na Católica Lisbon School of Business & Economics e de Teoria das Organizações e Gestão da Qualidade na Nova School of Business & Economics; Gestora do Programa de Mestrado em Finanças da Nova School of Business & Economics; Diretora Executiva no Nova Finance Center, um Knowledge Center que agrega as atividades da área de finanças da Nova School of Business & Economics; Colaborou no projeto do Novo Campus e orientou alunos dos mestrados, CEMS MIM e Finanças.
+Gestora de Clientes no Departamento de Grandes Empresas do Banco de Fomento/Banco BPI; Consultora Sénior na [nome]; Diretora Adjunta na Direção de Planeamento Estratégico da [nome] Geral no Departamento de Planeamento Estratégico e Desenvolvimento de Negócios da EFACEC; Assistente das cadeiras de Estatística e Introdução à Economia, na [nome] of Business & Economics e de Teoria das Organizações e Gestão da Qualidade na Nova School of Business & Economics; Gestora do Programa de Mestrado em Finanças da Nova School of Business & Economics; Diretora Executiva no Nova Finance Center, um Knowledge Center que agrega as atividades da área de finanças da Nova School of Business & Economics; Colaborou no projeto do Novo Campus e orientou alunos dos mestrados, CEMS MIM e Finanças.
 
 Vogal
 
-Nome: Paulo José Martins Raposo Lopes Marcelo
+Nome: [nome]
 
-Data de nascimento: 4 de outubro de 1973
+Data de nascimento: [data]
 
 Habilitações Académicas e Formação Complementar mais relevante:
 
-Mestre em Direito Europeu da Concorrência pelo Kings College da Universidade Londres (2010); Assistente da Faculdade de Direito da Universidade de Lisboa, admitido por concurso público (2001); Executive MBA na AESE/IESE Business School (em finalização); Licenciado em Direito, na vertente jurídico-económicas, pela Faculdade de Direito da Universidade de Lisboa (1997).
+Mestre em Direito Europeu da Concorrência pelo Kings College da Universidade Londres (2010); Assistente da Faculdade de Direito da Universidade de Lisboa, admitido por concurso público (2001); Executive MBA na AESE/[nome] (em finalização); Licenciado em Direito, na vertente jurídico-económicas, pela Faculdade de Direito da Universidade de Lisboa (1997).
 
 Experiência Profissional mais relevante:
 
@@ -173,6 +175,6 @@ Docente da Faculdade de Direito da Universidade de Lisboa, tendo lecionado, entr
 
 Livros Publicados:
 
-"A Blindagem da Empresa Plurissocietária", editora Almedina, 2002; "Tratado de Lisboa Anotado e Comentado" (obra coletiva), editora Almedina, 2012; "Enciclopédia da Constituição Portuguesa" (obra coletiva), editora Quid Juris, 2013; "The Constitution Beyond the Treaties: Does European Constitutional Competition Law Exist?", editora LAP - Lambert Academic Publishing, 2014.
+"A Blindagem da Empresa Plurissocietária", editora Almedina, 2002; "Tratado de Lisboa Anotado e Comentado" (obra coletiva), editora Almedina, 2012; "Enciclopédia da Constituição Portuguesa" (obra coletiva), editora Quid Juris, 2013; "The Constitution Beyond the Treaties: Does European [nome]?", editora LAP - Lambert Academic Publishing, 2014.
 
 208573708

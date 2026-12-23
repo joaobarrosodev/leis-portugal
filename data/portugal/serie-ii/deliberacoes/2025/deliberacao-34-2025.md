@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:902209921:por
 title: Deliberação n.º 34/2025
 short_title: null
-summary: Designação da licenciada Ana Paula Machado Rodrigues Silva como diretora de Serviços de Planeamento e Gestão, em
-  regime de substituição.
+summary: Designação da licenciada [nome] como diretora de Serviços de Planeamento e Gestão, em regime de substituição.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +92,9 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o cargo de Diretor de Serviços de Planeamento e Gestão se encontra vago e atenta a importância das competências que lhe estão cometidas, torna-se necessário proceder à designação de Diretor de Serviços, em regime de substituição, no referido cargo, de forma a assegurar o funcionamento eficiente daquela unidade orgânica;
 
-Considerando que a licenciada Ana Paula Machado Rodrigues Silva possui mais de seis anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular, em anexo, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., deliberou:
+Considerando que a licenciada [nome] possui mais de seis anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular, em anexo, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., deliberou:
 
-1 - Designar a licenciada Ana Paula Machado Rodrigues Silva, técnica superior pertencente ao mapa de pessoal da Secretaria-Geral do Ministério da Defesa Nacional para exercer, em regime de substituição, o cargo de Diretora de Serviços de Planeamento e Gestão, podendo a interessada optar nos termos do n.º 3 do artigo 31.º do Estatuto de Pessoal Dirigente pela remuneração da categoria de origem.
+1 - Designar a licenciada [nome], técnica superior pertencente ao mapa de pessoal da Secretaria-Geral do Ministério da Defesa Nacional para exercer, em regime de substituição, o cargo de Diretora de Serviços de Planeamento e Gestão, podendo a interessada optar nos termos do n.º 3 do artigo 31.º do Estatuto de Pessoal Dirigente pela remuneração da categoria de origem.
 
 2 - A presente designação produz efeitos a 01 de janeiro de 2025.
 
@@ -101,8 +102,6 @@ Considerando que a licenciada Ana Paula Machado Rodrigues Silva possui mais de s
 
 Nota curricular
 
-Ana Paula Machado Rodrigues Silva, Licenciada em Economia pelo Instituto Superior de Economia e Gestão (ISEG) da Universidade Técnica de Lisboa; Pós-Graduação em Contratação Pública pela Faculdade de Direito da Universidade Católica de Lisboa; Pós-Graduação em Direito e prática da Contratação Pública, pela Faculdade de Direito da Universidade Católica de Lisboa; Formação em Gestão Pública - FORGEP (Formação Especializada); Chefe de Divisão na Unidade Local de Saúde de São José - Departamento de Gestão de Compras, Logística e Distribuição
-
-(01/01/2024 até ao presente); Coordenadora (Chefe de Divisão) da Unidade de Administração Geral na Administração Regional de Saúde de Lisboa e Vale do Tejo (08/04/2018-31/12/2023); Chefe de Equipa de Contratação do Departamento de Administração, Património e Obras do Instituto da Segurança Social, IP (08/12/2010 - 24/06/2015); Técnica Superior no Ministério da Defesa Nacional-Secretaria-Geral-Unidade Ministerial de Compras (25/06/2016-07/04/2018); Orientadora em estágios, designadamente para efeitos de aplicação do Sistema Integrado de Gestão e Avaliação de Desempenho na Administração Pública; Certificado de Competências Pedagógicas pelo Instituto do Emprego e Formação Profissional, I. P.; Formação específica em diversas áreas relacionadas com a Administração Geral; Contabilidade; Gestão de Processos; Estatística; Arquivo; GCPIDDAC; Aquisições Públicas de Bens e Serviços; Estratégia de Compras; Auditoria; Fiscalidade; Microsoft Project; Ballanced Scorecard; Código Procedimento Administrativo; Inglês Técnico para Meetings e Apresentações; Novo Regime de Proteção de Dados-Impactos na Administração Pública; Gestão de Processos em Liderança Organizacional; Auditoria de Recursos Humanos na Administração Pública; Técnicas e Ferramentas de Qualidade; Fiscalidade Aplicada à Administração Pública; Fundamentação da Despesa, entre outras.
+[…]
 
 318508033

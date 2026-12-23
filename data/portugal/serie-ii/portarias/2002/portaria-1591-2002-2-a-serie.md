@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 1591/2002 (2.ª série)
 
-Portaria n.º 1591/2002 (2.ª série). - Por portaria de 14 de Outubro de 2002 do GEN CEME, ingressou no quadro especial de veterinária, desde 3 de Agosto de 2002, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas, na vaga autorizada por despacho de 9 de Novembro de 2001 do GEN CEME, e foi promovido ao posto de alferes o ALF GRAD VET 37822993, Júlio Manuel Coutinho Franco Carvalho.
+Portaria n.º 1591/2002 (2.ª série). - Por portaria de 14 de Outubro de 2002 do GEN CEME, ingressou no quadro especial de veterinária, desde 3 de Agosto de 2002, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas, na vaga autorizada por despacho de 9 de Novembro de 2001 do GEN CEME, e foi promovido ao posto de alferes o ALF GRAD VET [número], [nome].
 
 Conta a antiguidade no posto de alferes desde 1 de Outubro de 2002.
 

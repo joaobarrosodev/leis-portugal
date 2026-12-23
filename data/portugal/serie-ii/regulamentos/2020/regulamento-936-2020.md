@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -261,6 +263,6 @@ O presente Regulamento entra em vigor no primeiro dia após a sua publicação n
 
 Aprovado pelo Presidente do Instituto Superior de Ciências Sociais e Políticas em 9 de outubro de 2020.
 
-9 de outubro de 2020. - O Presidente, Professor Associado com Agregação Ricardo Ramos Pinto.
+9 de outubro de 2020. - O Presidente, Professor Associado com Agregação [nome].
 
 313638395

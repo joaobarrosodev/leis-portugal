@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 765/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 5 de Abril de 2000:
 
-Carla Alexandra Lopes da Costa Quaresma, enfermeira graduada, do quadro do Hospital de D. Estefânia - autorizada a licença sem vencimento, ao abrigo do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com início a 9 de Abril de 2000 e término a 30 de Abril de 2000.
+[nome], enfermeira graduada, do quadro do Hospital de D. Estefânia - autorizada a licença sem vencimento, ao abrigo do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com início a 9 de Abril de 2000 e término a 30 de Abril de 2000.
 
 13 de Abril de 2000. - A Administradora-Delegada, Teresa Sustelo.

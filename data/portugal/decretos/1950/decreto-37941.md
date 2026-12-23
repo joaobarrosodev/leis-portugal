@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37941-1950-481879
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37941-1950-481879
+  content_url: https://files.diariodarepublica.pt/1s/1950/08/16600/05730573.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:23:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 293c5278d007bb4ed95dcc487e1d5e1f3544fe9b67507a1f1354cb190b7177b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:23:54Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37941
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/08/16600/05730573.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/08/16600/05730573.pdf)
+
+Pelo Decreto-Lei n.º 37:566, de 28 de Setembro de 1949, foi prorrogado por um ano o período do mandato dos componentes em exercício dos órgios das autarquias locais, com excepção dos presidentes das câmaras municipais.
+
+O referido diploma estabeleceu ainda que o Governo fixaria oportunamente as datas em que, no decurso do ano de 1950, se deveriam realizar os actos de designação dos novos membros daqueles órgãos, sua constituição e entrada em exercicio.
+
+Nestes termos :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. Os actos a que se refere o § único do artigo 1.º do Decreto-Lei n.º 37:566 efectuar-se-ão nas datas fixadas no Código Administrativo para as diferentes autarquias locais.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 26 de Agosto de 1950. — Axróxio Oscar DE FRAGoso CARMONA — Ántónio de Oliveira Salazar— Joaquim Trigo de Negreiros.

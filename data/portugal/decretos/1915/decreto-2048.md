@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2048-1915-418028
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2048-1915-418028
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/23400/12531253.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 419f057c8c26f6454664b806a06b4a29a711cfda39618cad0150f0c304d55644
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:31Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2048
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23400/12531253.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23400/12531253.pdf)
+
+No desenvolvimento do orçamento da despesa do Ministério do Fomento, para o ano econômico do 1915-1916, fixado por lei de 31 de Agosto do corrente. ano, foram ' Alentejo», respectivamente, as verbas de 4.500 e 2.000. A inscrição destas verbas, subordinadas às referidas rubricas, teve evidentemente por fim considerar os postos agrários da «Herdade da Mitra» e de «Viana do Alentejo», criados por decretós de,30 do Junho de 1915, da mesma natureza daqueles a que se refero o artigo 64.º da lei n.º 26, de 9 de Julho de 1913, tanto assim que a dotação para os demais postos agrários, criados ao abrigo do artigo 68.º da referida lei, ficou inscrita na aludida tabela orçamental, sob a rubrica de «Postos Agrários Móveis» ;. e
+
+Nestas condições, tendo em vista que aqueles postos agrários estão instalados em propriedades do Estado;
+
+Considerando indispensável impulsionar os serviços que nos mesmos postos tem de ser executados para bezefício da lavoura nacional; e
+
+Usando da faculdade concedida ao Poder Executivo pela lei n.º 373, de 2 de Setembro de 1915:
+
+Hei por bem, sob proposta do Ministro do Fomento e tendo ouvido o Conselho de Ministros, decretar que sejam considerados, como' postos agrários fixos, 0 «Pôsto Agrário da Herdade da Mitra» e o «Posto Agrário de Viana do Alentejo», criados por .decretos de'30 de Juuho de 1915, ao custeio dos quais serão aplicadas, respectivamente, as verbas inscritas no desenvolvimento do orçamento da despesa do Ministério do Fomento para o ano económico de 1915-1916 sob as rubricas «Pôsto Agrário da Mitra» e «Pôsto Agrário de Viana do Alentejo».
+
+O Presidente do Ministério o Ministro da Marinha e os Ministros das demais Repartições assim o tenham entendido e façam executar. Dado ns Paços do Govêrno da República, e publicado em 15 de Novembro de 1915. — Bernardino Machado — José de Castro— José ' Augusto Ferreira da Silva-— João Gatanho de Meneses — Vitorino Máximo de Carvalho Guinarães — José Menles Ribeiro Norton de Matos — Manuel Monteiro — Alfredo Rodrigues (Gaspar — João Lopes da Silva Martins

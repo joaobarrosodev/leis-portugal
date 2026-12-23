@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Regulamento de Bolsas de Mérito e de Valor
 
 Nota Justificativa
 
-O presente regulamento surge como complemento ao Regulamento das Bolsas de Estudos, em que o município procura apoiar a frequência no Ensino Superior aos residentes no Funchal, de modo a melhorar a literacia no concelho. Esta medida, em específico, visa recompensar quem, após finalizar o ciclo de estudos, demonstrou brio e sucesso no seu percurso académico e pessoal.
+O presente regulamento surge como complemento ao Regulamento das Bolsas de Estudos, em que o município procura apoiar a frequência no Ensino Superior aos residentes no [morada], de modo a melhorar a literacia no concelho. Esta medida, em específico, visa recompensar quem, após finalizar o ciclo de estudos, demonstrou brio e sucesso no seu percurso académico e pessoal.
 
 Este regulamento baseia-se na assunção de que a cidade é um espaço de educação e formação integral do indivíduo. Numa cidade educadora, como a Cidade do Funchal, a formação, e neste caso o mérito do individuo que dela decorre, nunca poderá apenas ser aferido pela componente formal da educação, mas também pelas componentes não formal e mesmo informal que marcaram o seu percurso como estudantes e cidadãos.
 

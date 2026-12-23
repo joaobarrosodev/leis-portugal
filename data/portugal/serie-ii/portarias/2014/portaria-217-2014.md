@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ validation:
 
 Quadro de Oficiais ENGEL
 
-ALFG ENGEL 135360 J Ivo Maurílio Agrela Diniz DEP
+ALFG ENGEL [número] J [nome]
 
 2 - Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 
 3 - Fica na situação de supranumerário, nos termos do n.º 1 do art.º 174.º do Estatuto dos Militares das Forças Armadas.
 
-4 - É colocado imediatamente à esquerda do TEN/ENGEL 135432-K Marco André Lourenço Nunes.
+4 - É colocado imediatamente à esquerda do TEN/ENGEL [número] [nome].
 
 5 - Mantém a posição remuneratória em que se encontra.
 

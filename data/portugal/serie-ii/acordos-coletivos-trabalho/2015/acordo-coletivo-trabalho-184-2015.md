@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Acordo Coletivo de Empregador Público entre o Município de Castro Verde e o ST
 
 O Município de Castro Verde, Pessoa Coletiva n.º 501 135 960, com sede em Castro Verde, na Praça de República, aqui representado por Francisco José Caldeira Duarte, na qualidade de Presidente da Câmara Municipal, com poderes bastantes para este ato, cf. o determina o disposto no artigo 35.º/1-a) e 2 do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro; e
 
-O STAL - Sindicato dos Trabalhadores da Administração Local, com o NIF n.º 500 912 742, com sede em Lisboa, na Rua D. Luís I, 20 F, aqui representado por Vasco de Brito Soares Santana e Henrique Jesus Robalo Vilallonga, Dirigentes Nacionais desta estrutura, com poderes bastantes para este ato, conforme credenciais que se juntam.
+O STAL - Sindicato dos Trabalhadores da Administração Local, com o NIF n.º 500 912 742, com sede em Lisboa, na Rua D. Luís I, 20 F, aqui representado por [nome], Dirigentes Nacionais desta estrutura, com poderes bastantes para este ato, conforme credenciais que se juntam.
 
 Entre as partes aqui presentes, é formalmente celebrado o Acordo Coletivo de Entidade Empregadora Pública estabelecido entre o Município de Castro Verde e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional que se rege pelas seguintes cláusulas:
 
@@ -327,7 +329,7 @@ Pelo Município de Castro Verde, o Presidente da Câmara, Francisco José Caldei
 
 Pela Associação Sindical:
 
-Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Vasco de Brito Soares Santana e Henrique Jesus Robalo Vilallonga, dirigentes nacionais e mandatários do STAL nos termos conjugados dos artigos 48.º e 45.º dos Estatutos do STAL.
+Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, [nome], dirigentes nacionais e mandatários do STAL nos termos conjugados dos artigos 48.º e 45.º dos Estatutos do STAL.
 
 Depositado em 4 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 193/2015, a fls. 60 do livro n.º 1.
 

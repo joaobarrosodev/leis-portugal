@@ -4,7 +4,7 @@ id: pt:dre:869532:por
 title: Deliberação n.º 749/2010
 short_title: null
 summary: Subdelega competências do conselho do gestão sobre autorização de despesas na presidente da Escola Superior de Educação
-  de Viseu, Doutora Maria Cristina Coelho de Carvalho Gomes Azevedo Santos Silva, até ao limite de (euro)5000
+  de Viseu, Doutora [nome], até ao limite de (euro)5000
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 749/2010
 
-Ao abrigo da deliberação n.º 603/2010 de 26 de Fevereiro do Conselho de Gestão do Instituto Politécnico de Viseu, publicado no Diário da República 2.ª série, n.º 62 de 30 de Março, conjugado com o disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, o Conselho Administrativo da Escola Superior de Educação de Viseu deliberou, em reunião de 08 de Abril de 2010, subdelegar na sua Presidente, Professora Doutora Maria Cristina Coelho de Carvalho Gomes Azevedo Santos Silva, a autorização de despesas relativas à locação e aquisição de bens móveis e serviços até ao limite de 5.000,00(euro).
+Ao abrigo da deliberação n.º 603/2010 de 26 de Fevereiro do Conselho de Gestão do Instituto Politécnico de Viseu, publicado no Diário da República 2.ª série, n.º 62 de 30 de Março, conjugado com o disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, o Conselho Administrativo da Escola Superior de Educação de Viseu deliberou, em reunião de 08 de Abril de 2010, subdelegar na sua Presidente, Professora [nome], a autorização de despesas relativas à locação e aquisição de bens móveis e serviços até ao limite de 5.000,00(euro).
 
 Consideram-se ratificados todos os actos praticados pela Presidente do Conselho Administrativo desde 1 de Abril de 2010, no âmbito dos poderes ora subdelegados, até à publicação da presente deliberação no Diário da República.
 

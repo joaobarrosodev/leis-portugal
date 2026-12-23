@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 70/2014
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 12 de março de 2014, foi aplicada a pena disciplinar de 121 (cento e vinte e um) dias de suspensão agravada, nos termos das disposições conjugadas dos artigos 27.º, alínea d), 31.º e 41.º, n.º 1 e n.º 2, alínea b), todos do Regulamento de Disciplina da Guarda Nacional Republicana, suspensa na sua execução pelo período de 2 (dois) anos ao abrigo do preceito do artigo 44, do RDGNR, o Cabo n.º 1910118 - José Augusto Lázaro Rita, do Comando Territorial de Setúbal da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 12 de março de 2014, foi aplicada a pena disciplinar de 121 (cento e vinte e um) dias de suspensão agravada, nos termos das disposições conjugadas dos artigos 27.º, alínea d), 31.º e 41.º, n.º 1 e n.º 2, alínea b), todos do Regulamento de Disciplina da Guarda Nacional Republicana, suspensa na sua execução pelo período de 2 (dois) anos ao abrigo do preceito do artigo 44, do RDGNR, o Cabo n.º [número] - [nome], do Comando Territorial de Setúbal da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do artigo 36.º, n.º 2, e 106.º n.º 4, ambos do RDGNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro.)
 

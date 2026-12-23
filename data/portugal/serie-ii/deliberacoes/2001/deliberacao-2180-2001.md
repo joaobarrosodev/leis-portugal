@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ validation:
 
 # Deliberação n.º 2180/2001
 
-Deliberação n.º 2180/2001. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Hospital Dr. José Maria Antunes Júnior, por deliberação de 21 de Novembro de 2001, delega, com a faculdade de subdelegar, e subdelega na administradora-delegada Dr.ª Ana Palmira Antunes de Almeida as seguintes competências:
+Deliberação n.º 2180/2001. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º a 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Hospital Dr. José Maria Antunes Júnior, por deliberação de 21 de Novembro de 2001, delega, com a faculdade de subdelegar, e subdelega na administradora-delegada Dr.ª [nome] as seguintes competências:
 
 1 - Por delegação:
 

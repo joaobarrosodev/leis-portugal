@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,17 +230,17 @@ Presidente: Reitor da Universidade dos Açores, Professor Doutor João Luís Roq
 
 Vogais:
 
-Doutora Ana Nunes de Almeida, Investigadora Coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa.
+Doutora [nome], Investigadora Coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa.
 
-Doutor António Firmino da Costa, Professor Catedrático da Escola de Sociologia e Políticas Públicas do ISCTE - Instituto Universitário de Lisboa.
+Doutor [nome], Professor Catedrático da Escola de Sociologia e Políticas Públicas do ISCTE - Instituto Universitário de Lisboa.
 
-Doutor Carlos José Cândido Guerreiro Fortuna, Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.
 
-Doutor Carlos Manuel da Silva Gonçalves, Professor Catedrático da Faculdade de Letras da Universidade do Porto.
+Doutor [nome], Professor Catedrático da Faculdade de Letras da Universidade do Porto.
 
-Doutor João Miguel Trancoso Vaz Teixeira Lopes, Professor Catedrático da Faculdade de Letras da Universidade do Porto.
+Doutor [nome], Professor Catedrático da Faculdade de Letras da Universidade do Porto.
 
-Doutor José Carlos Gaspar Venâncio, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior.
 
 5.2 - As competências do júri, assim como o respetivo apoio de secretariado, funcionamento, tipo de reuniões e prazos para o proferimento de decisões respeitam o disposto nos artigos 9.º a 14.º do RRPD.
 

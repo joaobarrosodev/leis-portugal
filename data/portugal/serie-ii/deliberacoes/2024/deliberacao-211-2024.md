@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ i) Autorizar a constituição, modificação e cessação de fundos de maneio.
 
 2 - Ao abrigo das disposições conjugadas das alíneas b) e h) do n.º 1 e n.º 2 do artigo 9.º da Lei Orgânica das Comissões de Coordenação e Desenvolvimento Regional, aprovada e publicada em Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633) de 26 de maio, conjugados com o artigo 44.º e seguintes do Código do Procedimento Administrativo, em reunião de 6 de junho de 2023, o Conselho Diretivo deliberou ainda as seguintes delegações de competências:
 
-2.1 - No Vice-Presidente Beraldino José Vilarinho Pinto as competências e os poderes necessários para:
+2.1 - No Vice-Presidente [nome] as competências e os poderes necessários para:
 
 2.2 - Decidir e praticar todos os atos da competência do Conselho Diretivo, no âmbito do Apoio Jurídico e à Administração Local;
 
@@ -175,7 +177,7 @@ b) Nas deslocações em serviço, autorizar a utilização de viaturas da CCDR-N
 
 2.7 - Decidir e praticar todos os atos da competência do Conselho Diretivo, no âmbito do Centro Qualifica.
 
-2.8 - Na Vice-Presidente Célia Maria Gomes Oliveira Ramos, com a faculdade de subdelegação, as competências e os poderes necessários nos seguintes âmbitos:
+2.8 - Na Vice-Presidente [nome], com a faculdade de subdelegação, as competências e os poderes necessários nos seguintes âmbitos:
 
 a) Ambiente;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 Deliberação n.º 1747/2001 - AP. - Por deliberação de 28 de Agosto de 2001 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, foram nomeadas definitivamente, procedendo concurso, na categoria de enfermeiro especialista em saúde à pessoa adulta e idosa em situação de doença crónica, da carreira de enfermagem do quadro de pessoal do Hospital de Garcia de Orta, as enfermeiras a seguir identificadas, com efeitos à data do despacho de autorização da nomeação:
 
-Paula Alexandra Antunes Espírito Santo Pinto.
+[nome].
 
-Ana Cristina Mendes Gaspar Lousa.
+[nome].
 
-Maria Paula Camilo Ribeiro.
+[nome].
 
 As nomeações efectuaram-se ao abrigo do preceituado no artigo 41.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, e no n.º 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Identificadores das imagens e respetivos endereços do sítio do SNIT
 
 70090 - [https://ssaigt.dgterritorio.pt/i/PCond_70090_0102_CON10.jpg](https://ssaigt.dgterritorio.pt/i/PCond_70090_0102_CON10.jpg)
 
-70090 - [https://ssaigt.dgterritorio.pt/i/PCond_70090_EXT_CARVALHAIS.jpg](https://ssaigt.dgterritorio.pt/i/PCond_70090_EXT_CARVALHAIS.jpg)
+[número] - [https://ssaigt.dgterritorio.pt/i/PCond_[número]_[nome].jpg](https://ssaigt.dgterritorio.pt/i/PCond_70090_EXT_CARVALHAIS.jpg)
 
 70090 - [https://ssaigt.dgterritorio.pt/i/PCond_70090_EXT_CRISTELO_1_2.jpg](https://ssaigt.dgterritorio.pt/i/PCond_70090_EXT_CRISTELO_1_2.jpg)
 

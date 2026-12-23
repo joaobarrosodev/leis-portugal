@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +91,8 @@ validation:
 
 Portaria n.º 1256/2005 (2.ª série). - Manda o Chefe do Estado Maior do Exército promover ao posto de tenente desde 11 de Setembro de 2005, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF SP TRAD LIC GERMANICAS RC (13079494) Celso Francisco Martins de Vasconcelos Figueiredo.
+[nome] ([número]) [nome].
 
-ALF SP LIC DIREITO RC (18503695) Laércio Osvaldo Pereira Novais.
+ALF SP LIC DIREITO RC ([número]) [nome].
 
 22 de Novembro de 2005. - O Chefe da Repartição, por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, José Manuel P. Esperança da Silva, COR INF.

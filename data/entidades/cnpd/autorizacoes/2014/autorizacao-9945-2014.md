@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:70298
 title: Autorização da CNPD n.º 9945/2014
 short_title: null
-summary: 'Joana Gomes Pinheiro — Estudo designado "Sentir, Pensar e Agir: Núcleo de apoio à inserção de indivíduos com dificuldade
-  intelectual e desenvolvimental no mercado de trabalho no concelho da Covilhã".'
+summary: '[nome] — Estudo designado "Sentir, Pensar e Agir: Núcleo de apoio à inserção de indivíduos com dificuldade intelectual
+  e desenvolvimental no mercado de trabalho no concelho da Covilhã".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joana Gomes Pinheiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.º 9945 12014
 I. Pedido
-Joana Gomes Pinheiro, no âmbito de Tese de Doutoramento em Educação pela
+[nome], no âmbito de Tese de Doutoramento em Educação pela
 Universidade da Beira Interior, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo designado 'Sentir, Pensar e Agir: Núcleo de Apoio à Inserção de Indivíduos com
 Dificuldade Intelectual e Desenvolvimental no Mercado de Trabalho no Concelho da
 Covilhã".
@@ -135,7 +135,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Joana Gomes Pinheiro;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo designado "Sentir, Pensar e Agir: Núcleo de Apoio à Inserção de
 Indivíduos com Dificuldade Intelectual e Desenvolvimental no Mercado de Trabalho no
 Concelho da Covilhã";

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 221/2013
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 18 de setembro de 2013, o Cabo de Cavalaria n.º 2030717 Pedro Jorge Bernardo de Almeida, do Comando Territorial de Viseu da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 18 de setembro de 2013, o Cabo de Cavalaria n.º [número] [nome], do Comando Territorial de Viseu da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 2 de outubro de 2013. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

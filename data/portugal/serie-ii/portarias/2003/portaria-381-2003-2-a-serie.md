@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Portaria n.º 381/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-1SAR INF (88000458) José Correia Barros - passa à situação de reserva, nos termos da alínea a) do artigo 167.º do EMFAR, aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, devendo ser considerado nesta situação desde 10 de Junho de 1995. Fica com a remuneração mensal de 161 500$ (Euro 805,56), desde 26 de Janeiro de 2001, data da sua apresentação em Portugal, nos termos do n.º 2 do artigo 1.º do [Decreto-Lei n.º 227/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1975-336099), de 13 de Maio. Conta 61 anos, 2 meses e 14 dias de serviço, nos termos do artigo 45.º do EMFAR.
+1SAR INF ([número]) [nome] - passa à situação de reserva, nos termos da alínea a) do artigo 167.º do EMFAR, aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, devendo ser considerado nesta situação desde 10 de Junho de 1995. Fica com a remuneração mensal de 161 500$ (Euro 805,56), desde 26 de Janeiro de 2001, data da sua apresentação em Portugal, nos termos do n.º 2 do artigo 1.º do [Decreto-Lei n.º 227/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1975-336099), de 13 de Maio. Conta 61 anos, 2 meses e 14 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 11 de Fevereiro de 2003. - Pelo Chefe do Estado-Maior do Exército, por subdelegação, o Director de Administração e Mobilização do Pessoal, José Manuel Freire Nogueira, major-general.

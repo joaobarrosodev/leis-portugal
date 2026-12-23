@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:245313:por
 title: Portaria n.º 740/2005
 short_title: null
-summary: Concessiona, pelo período de 10 anos, a José Vaz Gamboa a zona de caça turística Angelino Gamboa (processo n.º 3988-DGRF),
-  englobando vários prédios rústicos sitos nas freguesias de Sorval e Póvoa d'El-Rei, município de Pinhel
+summary: Concessiona, pelo período de 10 anos, a [nome] a zona de caça turística [nome] (processo n.º 3988-DGRF), englobando
+  vários prédios rústicos sitos nas freguesias de Sorval e Póvoa d'El-Rei, município de Pinhel
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -124,7 +124,7 @@ Ouvido o Conselho Cinegético Municipal de Pinhel:
 
 Manda o Governo, pelos Ministros da Economia e da Inovação e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 10 anos, a José Vaz Gamboa, com o número de identificação fiscal 156949261 e sede na Quinta do Valongo, Sorval, 6400-641 Pinhel, a zona de caça turística Angelino Gamboa (processo n.º 3988-DGRF), englobando vários prédios rústicos sitos nas freguesias de Sorval e Póvoa d'El-Rei, município de Pinhel, com a área de 338 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 10 anos, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística [nome] (processo n.º 3988-DGRF), englobando vários prédios rústicos sitos nas freguesias de Sorval e Póvoa d'El-Rei, município de Pinhel, com a área de 338 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, parecer favorável, condicionado à emissão de parecer favorável ao projecto do pavilhão de caça, à conclusão da obra no prazo de 12 meses a contar da data de notificação da aprovação do projecto e à verificação da conformidade da obra com o projecto aprovado.
 

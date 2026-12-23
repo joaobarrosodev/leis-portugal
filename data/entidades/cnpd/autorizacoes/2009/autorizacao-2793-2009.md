@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17360
 title: Autorização da CNPD n.º 2793/2009
 short_title: null
-summary: CAROLINA GUIOMAR GONÇALVES BRITO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CAROLINA GUIOMAR GONÇALVES BRITO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 2443/09
-AUTORIZAÇÃO N°Z 193/2009 1 - O Pedido 1. Carolina Guiomar Gonçalves Brito veio notificar o tratamento de videovigilância na sua propriedade.
+AUTORIZAÇÃO N°Z 193/2009 1 [nome] veio notificar o tratamento de videovigilância na sua propriedade.
 Pretende-se a colocação de 1 câmara na varanda da residência captando o passeio com o objectivo de captar os carros estacionados.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
 elaborou o projecto de autorização de 8 de Junho de 2009, no sentido de não autorizar a recolha de imagem na zona na via pública, tendo sido a entidade requerente notificada do referido projecto, através do ofício n.º6845, de 8 de Junho de 2009, nos termos e para os efeitos do disposto no artigo 100.º do Código do
@@ -129,7 +129,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Carolina Guiomar Gonçalves Brito.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3465141:por
 title: Declaração de Rectificação n.º 640/2010
 short_title: null
-summary: Rectifica o anúncio n.º 1745/2010, de 22 de Fevereiro, em que é insolvente António Aurélio Rodrigues dos Santos
+summary: Rectifica o anúncio n.º 1745/2010, de 22 de Fevereiro, em que é insolvente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Declaração de rectificação n.º 640/2010
 
 Processo n.º 52/10.5TJPRT
 
-Insolvente: António Aurélio Rodrigues dos Santos.
+Insolvente: [nome].
 
-Por ter saído com inexactidão o anúncio n.º 1745/2010, publicado no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, rectifica-se onde se lê «número de identificação fiscal 155870599» deve ler-se «número de identificação fiscal 108587533».
+Por ter saído com inexactidão o anúncio n.º 1745/2010, publicado no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, rectifica-se onde se lê «número de identificação fiscal [número]» deve ler-se «número de identificação fiscal [número]».
 
-19 de Março de 2010. - A Juíza de Direito, Benedita Assunção. - A Escrivã Auxiliar, Paula Almeida.
+19 de Março de 2010. - A Juíza de Direito, [nome]. - A Escrivã Auxiliar, [nome].
 
 303057494

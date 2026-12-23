@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2678570:por
 title: Declaração de Rectificação n.º 1450/2011
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 11482/2011, de 7 de Setembro, referente à Doutora Ana Paula Loução Martins
+summary: Rectifica o despacho (extracto) n.º 11482/2011, de 7 de Setembro, referente à Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1450/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011, a p. 36370, o despacho (extracto) n.º 11482/2011, rectifica-se que onde se lê «Doutora Ana Paula Louçã Martins» deve ler-se «Doutora Ana Paula Loução Martins».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011, a p. [número], o despacho (extracto) n.º 11482/2011, rectifica-se que onde se lê «Doutora [nome]» deve ler-se «Doutora [nome]».
 
 16 de Setembro de 2011. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

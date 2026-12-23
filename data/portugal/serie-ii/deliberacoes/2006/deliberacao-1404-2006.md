@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 15 de Setembro de 2006, proferida por competência própria:
 
-Foi Luísa da Conceição Rodrigues Grencho Cristóvão, técnica superior principal do regime geral, escalão 1, índice 510, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, promovida à categoria de assessora da carreira técnica superior do regime geral, escalão 1, índice 610, do NSR do mesmo quadro de pessoal, por aplicação do previsto no n.º 2 e na alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, publicada no Diário da República, 1.ª série-A, n.º 69, de 22 de Março de 2004, com produção de efeitos à data de publicação da presente promoção.
+Foi [nome], técnica superior principal do regime geral, escalão 1, índice 510, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, promovida à categoria de assessora da carreira técnica superior do regime geral, escalão 1, índice 610, do NSR do mesmo quadro de pessoal, por aplicação do previsto no n.º 2 e na alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, publicada no Diário da República, 1.ª série-A, n.º 69, de 22 de Março de 2004, com produção de efeitos à data de publicação da presente promoção.
 
-Foi Ana Maria Pereira Varela de Sousa, auxiliar de acção médica, escalão 5, índice 181, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, promovida à categoria de auxiliar de acção médica principal, escalão 3, índice 204, do NSR do mesmo quadro de pessoal, por aplicação do previsto no n.º 2 e na alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, publicada no Diário da República, 1.ª série-A, n.º 69, de 22 de Março de 2004, com produção de efeitos à data de publicação da presente nomeação.
+Foi [nome], auxiliar de acção médica, escalão 5, índice 181, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, promovida à categoria de auxiliar de acção médica principal, escalão 3, índice 204, do NSR do mesmo quadro de pessoal, por aplicação do previsto no n.º 2 e na alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, publicada no Diário da República, 1.ª série-A, n.º 69, de 22 de Março de 2004, com produção de efeitos à data de publicação da presente nomeação.
 
 21 de Setembro de 2006. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -364,7 +366,7 @@ A utilização por não seniores quando não tenham que utilizar a iluminação 
 
 As associações de modalidades para a formação dos seus técnicos.
 
-h) No Aeródromo Gonçalves Lobato:
+h) No Aeródromo [nome]:
 
 As aeronaves nacionais ou estrangeiras, civis ou militares, em missão oficial;
 
@@ -390,7 +392,7 @@ l) As autorizações para a realização de obras ao abrigo dos programas PROHAB
 
 ###### Artigo 33.º — Taxas de aterragem
 
-1 - As taxas de aterragem e descolagem, no Aeródromo Gonçalves Lobato, incluem a utilização e estacionamento durante noventa minutos.
+1 - As taxas de aterragem e descolagem, no Aeródromo [nome], incluem a utilização e estacionamento durante noventa minutos.
 
 2 - A tonelagem da aeronave é a constante do certificado de navegações.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,35 +87,33 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2837204:por
-  label: "Exonerdo o licenciado Orlando Pinto Madeira Carrasco do cargo de presidente do conselho directivo do ITP e do cargo\
-    \ de vice-presidente do conselho directivo do ICEP - Portugal, I.P, pela RES.55/2006(2ªSérie).11.05.2006.PCM, DR.IIS [102]\
-    \ de 26.05.2006\0\0"
+  label: "Exonerdo o licenciado [nome] do cargo de presidente do conselho directivo do ITP e do cargo de vice-presidente do\
+    \ conselho directivo do ICEP - Portugal, I.P, pela RES.55/2006(2ªSérie).11.05.2006.PCM, DR.IIS [102] de 26.05.2006\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/55-2006-2837204
   date: '2006-05-11'
 - type: amended_by
   target: pt:dre:1636242:por
-  label: "Exonerado o licenciado Abel Cubal Tavares de Almeida nomeado pelo presente diploma, pela RES.3/2007.28.12.2006.PCM,\
-    \ DR.IIS [15] de 22.01.2007\0\0"
+  label: "Exonerado o licenciado [nome] nomeado pelo presente diploma, pela RES.3/2007.28.12.2006.PCM, DR.IIS [15] de 22.01.2007\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/3-2007-1636242
   date: '2006-12-28'
 - type: amended_by
   target: pt:dre:2664847:por
-  label: "Exonerado o Dr. Luís Filipe dos Santos Costa, a Drª Maria Clara de Carvalho Rosa Braga da Costa, o Dr. João Jorge\
-    \ Arede Correia Neves e o Dr. Hélder Manuel Barreiros Raimundo, todos nomeados pelo presente diploma pela RES.6/2007.18.01.2007.PCM,\
+  label: "Exonerado o Dr. [nome], a Drª [nome], o Dr. [nome] e o Dr. [nome], todos nomeados pelo presente diploma pela RES.6/2007.18.01.2007.PCM,\
     \ DR.IIS [26] de 06.02.2007\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/6-2007-2664847
   date: '2007-01-18'
 - type: amended_by
   target: pt:dre:3459930:por
-  label: "Exonerado João Manuel Veríssimo Marques da Cruz,pela RES.10/2007.15.03.2007.PCM, DR.IIS [63] de 29.03.2007\0\0"
+  label: "Exonerado [nome],pela RES.10/2007.15.03.2007.PCM, DR.IIS [63] de 29.03.2007\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/10-2007-3459930
   date: '2007-03-15'
 - type: amended_by
   target: pt:dre:1265216:por
   label: "Mantidos em exercício de funções, até à conclusão do processo de extinção e fusão parcial do Instituto de Formação\
-    \ Turística (INFTUR) o Prof. Doutor Jorge Manuel Rodrigues Umbelino e a Drª Maria Teresa Lourenço da Silva Leal Ferreira,\
-    \ respectivamente, no cargo de presidente e de vogal do conselho directivo daquele organismo, ambos nomeados pelo presente\
-    \ diploma, pelo DESP.12021/2007.02.05.2007.SETU-MEI, DR.IIS [115] de 18.06.2007\0\0"
+    \ Turística (INFTUR) o Prof. [nome] e a Drª [nome], respectivamente, no cargo de presidente e de vogal do conselho directivo\
+    \ daquele organismo, ambos nomeados pelo presente diploma, pelo DESP.12021/2007.02.05.2007.SETU-MEI, DR.IIS [115] de 18.06.2007\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/12021-2007-1265216
   date: '2007-05-02'
 - type: amended_by
@@ -124,8 +124,8 @@ relationships:
   date: '2008-04-22'
 - type: amended_by
   target: pt:dre:789154:por
-  label: "Renovado o mandato do Prof. Doutor Miguel Jorge de Campos Cruz como vogal do conselho directivo do IAPMEI, pelo\
-    \ DESP.727/2009.12.01.2009.PCM, DR.IIS [7] de 12.01.2009\0\0"
+  label: "Renovado o mandato do Prof. [nome] como vogal do conselho directivo do IAPMEI, pelo DESP.727/2009.12.01.2009.PCM,\
+    \ DR.IIS [7] de 12.01.2009\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/727-2009-789154
   date: '2009-01-12'
 - type: cites
@@ -178,7 +178,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:12:51Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -204,147 +205,147 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 a) Exonerar, a seu pedido, os seguintes membros do conselho directivo, nomeados para os respectivos cargos nos termos da resolução n.º 105/2004 (2.ª série), de 30 de Setembro:
 
-Presidente - Dr. Manuel Carlos Costa da Silva.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Alfredo Manuel Antas Teles.
+Dr. [nome].
 
-Engenheiro Diogo de Mendonça Rodrigues Tavares.
+Engenheiro [nome].
 
-Dr. Hélder Manuel Ramos Oliveira.
+Dr. [nome].
 
-Dr.ª Maria José Celestino Soares Rodrigues Pereira Brito.
+Dr.ª [nome].
 
 b) Exonerar, por conveniência de serviço, nos termos do disposto no n.º 3 do artigo 20.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, os seguintes membros do conselho directivo, nomeados para os respectivos cargos nos termos da resolução n.º 105/2004 (2.ª série), de 30 de Setembro:
 
-Vice-presidente - Dr. Manuel Godinho de Almeida.
+Vice-presidente - Dr. [nome].
 
-Vogal - Engenheiro João Francisco Ferreira de Almada e Quadros Saldanha.
+Vogal - Engenheiro [nome].
 
 c) Nomear membros do conselho directivo do IAPMEI as seguintes personalidades:
 
-Presidente - Prof. Doutor Jaime Serrão Andrez.
+Presidente - Prof. [nome].
 
-Vice-presidente - Dr. José Carlos Athaíde dos Remédios Furtado.
+Vice-presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Abel Cubal Tavares de Almeida.
+Dr. [nome].
 
-Engenheiro António Braz dos Santos Costa.
+Engenheiro [nome].
 
-Dr. Luís Filipe dos Santos Costa.
+Dr. [nome].
 
-Dr.ª Maria Clara de Carvalho Rosa Braga da Costa.
+Dr.ª [nome].
 
-Prof. Doutor Miguel Jorge de Campos Cruz.
+Prof. [nome].
 
 2 - Sob proposta dos Ministros de Estado e dos Negócios Estrangeiros e da Economia e da Inovação e nos termos do disposto no artigo 9.º dos Estatutos do ICEP Portugal, I. P., aprovados pelo [Decreto-Lei n.º 264/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2000-532862), de 18 de Outubro, com a redacção introduzida pelos Decretos-Leis n.os [35-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2003-361880), de 27 de Fevereiro, e [77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março:
 
 a) Exonerar, a seu pedido, os seguintes membros do conselho directivo, nomeados para os respectivos cargos nos termos da resolução n.º 105/2004 (2.ª série), de 30 de Setembro:
 
-Presidente - Dr. Manuel Carlos Costa da Silva.
+Presidente - Dr. [nome].
 
 Vice-presidentes:
 
-Dr. Diogo Mendonça Rodrigues Tavares.
+Dr. [nome].
 
-Dr. Alfredo Manuel Antas Teles.
+Dr. [nome].
 
 Vogais:
 
-Mestre Hélder Manuel Ramos Oliveira.
+Mestre [nome].
 
-Dr.ª Maria José Celestino Soares Rodrigues Pereira Brito.
+Dr.ª [nome].
 
 b) Exonerar, por conveniência de serviço, nos termos do disposto no n.º 3 do artigo 20.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, os seguintes membros do conselho directivo, nomeados para os respectivos cargos nos termos da resolução n.º 105/2004 (2.ª série), de 30 de Setembro:
 
-Vice-presidente - Dr. Manuel Godinho de Almeida.
+Vice-presidente - Dr. [nome].
 
-Vogal - Engenheiro João Francisco Ferreira de Almada e Quadros Saldanha.
+Vogal - Engenheiro [nome].
 
 c) Nomear membros do conselho directivo do ICEP as seguintes personalidades:
 
-Presidente - Mestre João Manuel Veríssimo Marques da Cruz.
+Presidente - Mestre [nome].
 
-Vice-presidente - Dr. Orlando Pinto Madeira Carrasco.
+Vice-presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Abel Cubal Tavares de Almeida.
+Dr. [nome].
 
-Dr.ª Maria Clara de Carvalho Rosa Braga da Costa.
+Dr.ª [nome].
 
-Dr.ª Maria Teresa Quintela Pinto Bessa Pereira de Moura.
+Dr.ª [nome].
 
 3 - Sob proposta do Ministro da Economia e da Inovação e nos termos do disposto no artigo 8.º dos Estatutos do Instituto de Turismo de Portugal, I. P. (ITP), aprovados pelo [Decreto-Lei n.º 308/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-1999-426693), de 10 de Agosto, com a redacção introduzida pelo [Decreto-Lei n.º 77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março:
 
 a) Exonerar, a seu pedido, os seguintes membros do conselho directivo, nomeados para os respectivos cargos nos termos da resolução n.º 45/2004 (2.ª série), de 15 de Abril:
 
-Presidente - Dr. José Manuel Saldanha Bento.
+Presidente - Dr. [nome].
 
 Vice-presidentes:
 
-Engenheiro Diogo de Mendonça Rodrigues Tavares.
+Engenheiro [nome].
 
-Dr.ª Maria Madalena Monteiro da Mata Torres Pitta e Cunha.
+Dr.ª [nome].
 
 Vogais:
 
-Dr.ª Maria José Martins Catarino.
+Dr.ª [nome].
 
-Dr. Rui Manuel Martins Coelho Valente.
+Dr. [nome].
 
 b) Nomear membros do conselho directivo do ITP as seguintes personalidades:
 
-Presidente - Dr. Orlando Pinto Madeira Carrasco.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Frederico de Freitas Costa.
+Dr. [nome].
 
-Dr.ª Maria José Martins Catarino.
+Dr.ª [nome].
 
 4 - Sob proposta do Ministro da Economia e da Inovação e nos termos do disposto no artigo 8.º dos Estatutos do Instituto de Formação Turística, I. P. (INFTUR), aprovados pelo [Decreto-Lei n.º 277/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2001-626254), de 19 de Outubro:
 
-a) Exonerar, a seu pedido, o presidente do conselho directivo, Dr. Francisco António Dias Vieira, nomeado para o respectivo cargo nos termos da resolução n.º 8/2003 (2.ª série), de 29 de Janeiro;
+a) Exonerar, a seu pedido, o presidente do conselho directivo, Dr. [nome], nomeado para o respectivo cargo nos termos da resolução n.º 8/2003 (2.ª série), de 29 de Janeiro;
 
-b) Nomear presidente do conselho directivo do INFTUR o Prof. Doutor Jorge Manuel Rodrigues Umbelino;
+b) Nomear presidente do conselho directivo do INFTUR o Prof. [nome];
 
-c) Confirmar a nomeação da vogal do conselho directivo Dr.ª Maria Teresa Lourenço da Silva Leal Ferreira, realizada pela resolução n.º 8/2003 (2.ª série), de 29 de Janeiro.
+c) Confirmar a nomeação da vogal do conselho directivo Dr.ª [nome], realizada pela resolução n.º 8/2003 (2.ª série), de 29 de Janeiro.
 
 5 - Sob proposta do Ministro da Economia e da Inovação e nos termos do disposto no artigo 7.º dos Estatutos do INPI, aprovados pelo [Decreto-Lei n.º 400/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/400-1998-191557), de 17 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 520/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/520-1999-632392), de 10 de Dezembro:
 
-a) Exonerar, a seu pedido, o presidente do conselho directivo do INPI, Prof. Doutor Jaime Serrão Andrez, nomeado para o respectivo cargo nos termos da resolução n.º 43/2004 (2.ª série), de 30 de Abril;
+a) Exonerar, a seu pedido, o presidente do conselho directivo do INPI, Prof. [nome], nomeado para o respectivo cargo nos termos da resolução n.º 43/2004 (2.ª série), de 30 de Abril;
 
-b) Nomear para presidente do conselho directivo do INPI o mestre António-Serge de Pinho Campinos.
+b) Nomear para presidente do conselho directivo do INPI o mestre [nome].
 
 6 - Sob proposta do Ministro da Economia e da Inovação, no âmbito do PRIME - Programa de Incentivos à Modernização da Economia, e de acordo com o disposto no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, conjugado com o artigo 33.º do Decreto-Lei n.º 54-A/2002, de 7 de Abril, e nos termos da Resolução n.º 27/2000, de 16 de Maio:
 
 a) Exonerar, a seu pedido, os seguintes membros do Gabinete do PRIME - Programa de Incentivos à Modernização da Economia:
 
-O coordenador da componente para o Sector da Indústria, Energia, Construção e Transportes, Prof. Doutor Miguel Jorge de Campos Cruz;
+O coordenador da componente para o Sector da Indústria, Energia, Construção e Transportes, Prof. [nome];
 
-O coordenador da componente para o Sector do Turismo, mestre Hélder Manuel Barreiros Raimundo;
+O coordenador da componente para o Sector do Turismo, mestre [nome];
 
-O coordenador da componente para o Sector do Comércio e Serviços, Dr.ª Maria da Piedade Brito Monteiro Valente;
+O coordenador da componente para o Sector do Comércio e Serviços, Dr.ª [nome];
 
 b) Nomear as seguintes personalidades para membros do Gabinete do PRIME - Programa de Incentivos à Modernização da Economia:
 
-Coordenador da componente para o Sector da Indústria, Energia, Construção e Transportes, Dr. João Jorge Arede Correia Neves;
+Coordenador da componente para o Sector da Indústria, Energia, Construção e Transportes, Dr. [nome];
 
-Coordenador da componente para o Sector do Turismo, mestre Hélder Manuel Barreiros Raimundo;
+Coordenador da componente para o Sector do Turismo, mestre [nome];
 
-Coordenador da componente para o Sector do Comércio e Serviços, Dr.ª Maria da Piedade Brito Monteiro Valente;
+Coordenador da componente para o Sector do Comércio e Serviços, Dr.ª [nome];
 
 c) Determinar a aplicação, em termos de funções e estatuto remuneratório, aos coordenadores nomeados nos termos da alínea anterior do disposto no n.º 4 do n.º 9.º do anexo I da Resolução n.º 27/2000, de 16 de Maio.
 
-7 - Estabelecer que o vice-presidente do conselho directivo do ICEP Dr. Orlando Carrasco é nomeado em regime de acumulação de funções com o cargo de presidente que desempenha no ITP e não terá qualquer acréscimo de remuneração em virtude desta acumulação, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março.
+7 - Estabelecer que o vice-presidente do conselho directivo do ICEP Dr. [nome] é nomeado em regime de acumulação de funções com o cargo de presidente que desempenha no ITP e não terá qualquer acréscimo de remuneração em virtude desta acumulação, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março.
 
-8 - Estabelecer que a vogal do conselho directivo do ICEP Dr.ª Maria Clara de Carvalho Rosa Braga da Costa é nomeada em regime de acumulação de funções com o cargo que desempenha no IAPMEI e não terá qualquer acréscimo de remuneração em virtude desta acumulação, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março.
+8 - Estabelecer que a vogal do conselho directivo do ICEP Dr.ª [nome] é nomeada em regime de acumulação de funções com o cargo que desempenha no IAPMEI e não terá qualquer acréscimo de remuneração em virtude desta acumulação, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março.
 
-9 - Estabelecer que o vogal do conselho directivo do IAPMEI Dr. Abel Cubal Tavares de Almeida é nomeado em regime de acu mulação de funções com o cargo que desempenha no ICEP e não terá qualquer acréscimo de remuneração em virtude desta acumulação, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março.
+9 - Estabelecer que o vogal do conselho directivo do IAPMEI Dr. [nome] é nomeado em regime de acu mulação de funções com o cargo que desempenha no ICEP e não terá qualquer acréscimo de remuneração em virtude desta acumulação, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março.
 
 10 - Determinar que a presente resolução produz efeitos a contar da data da sua aprovação.
 
@@ -352,7 +353,7 @@ c) Determinar a aplicação, em termos de funções e estatuto remuneratório, a
 
 ## ANEXO I — Currículo pessoal
 
-Jaime Serrão Andrez, 50 anos, casado e pai de três filhos.
+[nome], 50 anos, casado e pai de três filhos.
 
 Licenciado em Organização e Gestão de Empresas, em 1977-1978, pelo Instituto Superior de Economia e Gestão (ISEG), da Universidade Técnica de Lisboa, com 15 valores.
 
@@ -362,7 +363,7 @@ Quadro do Ministério da Economia (assessor principal), desde 1978, é actualmen
 
 No passado recente foi Secretário de Estado do Comércio e Turismo (XIII Governo Constitucional), vogal do conselho de administração do Centro Tecnológico da Cortiça (CTCOR), vogal do conselho directivo do Instituto de Formação Empresarial Avançada (IFEA), coordenador de programas (subdirector-geral) do gabinete do gestor do PEDIP e PEDIP II e vogal dos conselhos de administração do IAPMEI, da COMNEXO - Rede de Comunicações, S. A., da SPR - Sociedade Portuguesa de Risco, da SOGEO - Sociedade Geotérmica dos Açores, S. A., e da Fundação da Juventude.
 
-No âmbito de cursos de pós-graduações, destaca-se o de Intelectual Property and Tecnology Transfer, do International Law Institute, George Town University, Washington.
+No âmbito de cursos de pós-graduações, destaca-se o de Intelectual Property and Tecnology Transfer, do International Law Institute, [nome], Washington.
 
 Autor de diversos estudos e artigos publicados em revistas, jornais e outras publicações da especialidade, intervém habitualmente nos diversos seminários nacionais e internacionais sobre áreas da sua especialidade.
 
@@ -370,57 +371,13 @@ Para além de diversos louvores e reconhecimentos públicos - ministeriais e aut
 
 ## ANEXO II — Notas curriculares
 
-José Carlos Athaíde dos Remédios Furtado, 45 anos.
-
-Habilitações literárias:
-
-Licenciatura em Gestão de Empresas - ISCTE, Lisboa;
-
-Programa de mestrado (plano curricular concluído) - MIT, Boston;
-
-Programa de doutoramento (interrompido após conclusão do plano curricular) - City, Londres.
-
-Experiência profissional:
-
-Administrador da AdP - Águas de Portugal, SGPS, S. A.;
-
-Administrador da IPE - Investimentos e Participações Empresariais, S. A.;
-
-Administrador do IAPMEI - Instituto de Apoio às PME e ao Investimento;
-
-Presidente da IPE Capital, Sociedade de Investimento, S. A. (hoje API Capital);
-
-Presidente do Fundo para a Revitalização e Modernização Empresarial, SGPS, S. A.;
-
-Administrador do FIEP - Fundo para a Internacionalização das Empresas Portuguesas, SGPS, S. A.;
-
-Administrador da SPGM, Sociedade de Investimento, S. A.;
-
-Administrador da BNU Capital, Sociedade de Capital de Risco, S. A. (hoje Caixa Capital);
-
-Presidente da APCRI - Associação Portuguesa de Capital de Risco;
-
-Administrador da EVCA - European Private Equity and Venture Capital Association;
-
-Administrador da AECM - Associação Europeia de Caucionamento Mútuo;
-
-Coordenador do Observatório Europeu das PME para a área de capital e finanças;
-
-Direcção financeira do IAPMEI;
-
-Direcção financeira da EMPTEL, S. A./Siemens, S. A.;
-
-Auditoria e controlo de gestão - BDO, Binder e Centrel, S. A.;
-
-Docente da cadeira de Gestão Financeira no ISCTE;
-
-Ex-membro do conselho directivo do ISCTE.
+[…]
 
 ## ANEXO III — Notas curriculares
 
-Abel Cubal Tavares de Almeida.
+[nome].
 
-Data de nascimento - 5 de Setembro de 1955.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Economia pela Universidade do Porto, 1977.
 
@@ -456,67 +413,13 @@ Consultadoria.
 
 ## ANEXO IV — Notas curriculares
 
-António Braz dos Santos Costa.
+[nome].
 
-Data de nascimento - 24 de Dezembro de 1962.
-
-Habilitações literárias - 1989 - licenciatura em Engenharia Metalomecânica pela UMinho.
-
-Experiência profissional:
-
-Outubro de 1988-Junho de 1994 - docente (Sistemas de Representação Computacionais) do Departamento de Engenharia Mecânica da UMinho;
-
-Maio de 1989-Junho de 1992 - director da qualidade, SIM Portuguesa, Peças para Motores, Lda.;
-
-Fevereiro de 1992-Dezembro de 1999 - director-geral do IDITE-Minho - Instituto de Desenvolvimento e Inovação Tecnológica do Minho;
-
-Maio de 1995-Junho de 1996 - comissão instaladora da APMP - Associação para a Promoção do Multimédia em Portugal;
-
-Junho de 1996-Dezembro de 1999 - vogal de direcção da APMP - Associação para a Promoção do Multimédia em Portugal;
-
-Janeiro de 1998-Dezembro de 1999 - representante das infra-estruturas tecnológicas do Norte de Portugal na comunidade de trabalho Galiza-Norte de Portugal;
-
-Maio de 1999-Dezembro de 1999 - vogal de direcção da Agência de Energia e Ambiente do Vale do Ave;
-
-Janeiro de 2000-Dezembro de 2001 - consultor do IDITE-Minho, exercendo a direcção executiva de Projectos de Desenvolvimento de Bens de Equipamento (SiProFiT);
-
-Janeiro de 2000-Maio de 2001 - vogal da direcção da RECET - Associação dos Centros Tecnológicos de Portugal;
-
-Março de 2003-Março de 2004 - membro da equipa de missão do Projecto Dínamo;
-
-Abril de 2002-Julho de 2004 - presidente da mesa da assembleia geral da Associação de Desenvolvimento Regional do Vale do Cávado;
-
-Janeiro de 2002-Junho de 2004 - membro do Comité de Gestão do programa PRAI Centro;
-
-Março de 2004-Setembro de 2004 - membro do Sherpas Group - I&D+I - High Level Group for Textile & Clothing Sector in Europe 2010-2015;
-
-Janeiro de 2000 - director-geral do CITEVE - Centro Tecnológico das Indústrias Têxtil e do Vestuário de Portugal.
-
-Presentemente:
-
-Janeiro de 2000 - director-geral do CITEVE;
-
-Abril de 2000 - presidente da direcção da AFTEBI (Escola Tecnológica da Beira Interior, e Escola Tecnológica Têxtil);
-
-Novembro de 2000 - membro do comité executivo da TEXTRANET - Textile Transfer Network, Rede Europeia de Centros Tecnológicos Têxteis;
-
-Junho de 2001 - presidente da direcção da RECET - Associação dos Centros Tecnológicos de Portugal;
-
-Setembro de 2002 - membro do GEDRT - Groupe Européen d'Éxchange d'Expériences sur la Direction de la Recherche Textile;
-
-Janeiro de 2003 - membro do conselho consultivo do Departamento de Engenharia Têxtil da Universidade do Minho;
-
-Março de 2003 - membro do Comité Iberoamericano de Centros Tecnológicos;
-
-Abril de 2004 - vogal do conselho de direcção permanente do Comité Ibero-Americano de Centros Tecnológicos;
-
-Dezembro de 2004 - membro do comité científico da APLIMATEC - Feria Internacional de Aplicaciones de los Materiales Textiles;
-
-Janeiro de 2005 - co-leader do Research and Technological Development EuroMed Dialogue Group (Textiles & Clothing).
+[…]
 
 ## ANEXO V — Resumo curricular
 
-Luís Filipe dos Santos Costa, 47 anos.
+[nome], 47 anos.
 
 Habilitações literárias - licenciatura em Economia pelo Instituto Superior de Economia, na área de Política Monetária e Relações Económicas Internacionais.
 
@@ -526,7 +429,7 @@ Director do Banco Português de Negócios, S. A., e administrador de empresa imo
 
 Administrador da Partinvest Imobiliária SGPS, S. A., e de cerca de uma dezena de empresas de promoção imobiliária com projectos no Algarve, Alcochete, Lisboa, Cascais, Leiria, Aveiro e Porto;
 
-Director na área financeira do Banco Bilbao Vizcaya e Argentaria (BBVA);
+Director na área financeira do Banco [nome] (BBVA);
 
 Director administrativo e financeiro do Credit Lyonnais Portugal, S. A. (CLP);
 
@@ -546,43 +449,13 @@ Formação - participação em diversos cursos e seminários especializados, em 
 
 ## ANEXO VI — Notas curriculares
 
-Maria Clara de Carvalho Rosa Braga da Costa.
+[nome].
 
-Data de nascimento - 28 de Fevereiro de 1959.
-
-Habilitações literárias:
-
-Licenciatura em Administração e Gestão de Empresas pela Universidade Católica Portuguesa;
-
-Marketing Management e Advance Lending, pela London Business School e Morgan Bank.
-
-Experiência profissional:
-
-Chefe de gabinete do Ministro da Economia e Inovação (2005);
-
-Assessora da comissão executiva do Grupo Lusomundo Média-PT (2004);
-
-Representante do conselho de administração do Grupo Lusomundo, nos jornais Açoreano Oriental e Diário de Notícias da Madeira (2004);
-
-Membro do conselho de gerência do Jornal do Fundão (2004);
-
-Membro do conselho de gerência da Editorial Notícias, Lda. (1995-2004);
-
-Membro do conselho de gerência da Oficina do Livro, Lda. (2000-2004);
-
-Assessora do conselho de administração do Grupo Lusomundo Média PT (1992-1995);
-
-Directora de corporate finance da FISECO - Sociedade Financeira, S. A. (1989-1992);
-
-Subdirectora do Deutsch Bank (1984-1989);
-
-Técnica comercial da empresa pública Notícias Capital (1983-1984);
-
-Auditora júnior da Ernst & Whinney, S. A. (1982-1983).
+[…]
 
 ## ANEXO VII — Resumo curricular
 
-Nome - Miguel Jorge de Campos Cruz, 37 anos.
+Nome - [nome], 37 anos.
 
 Habilitações literárias:
 
@@ -626,47 +499,17 @@ Fez publicações diversas de estudos e outros artigos na área da economia.
 
 ## ANEXO VIII — Curriculum vitae
 
-Nome - Orlando Pinto Madeira Carrasco.
-
-Data de nascimento - 20 de Junho de 1950.
-
-Estado civil - casado.
-
-Residência - Praça da Rainha Santa, 1, 5.º, esquerdo, 1600-687 Lisboa.
-
-Habilitações:
-
-Licenciatura em Finanças pelo Instituto Superior de Economia de Lisboa (1969/1974);
-
-Membro da Associação Portuguesa de Técnicos de Contas.
-
-1975-1984 - técnico superior na Administração Pública (Ministério do Plano e Coordenação Económica e Ministério da Agricultura e Pescas) nas áreas de planeamento e colaboração na definição de ajudas governamentais ao sector.
-
-1984-1987 - nomeado chefe dos Serviços Financeiros do Fundo de Turismo.
-
-De 1987 a Janeiro 1989 - consultadoria na República de Cabo Verde.
-
-1989 (Janeiro a Março) - director-geral de uma empresa do sector de obras públicas e construção civil.
-
-1989 (Março a Outubro 1991) - director-geral-adjunto da Delegação de Lisboa de uma empresa de locação financeira mobiliária.
-
-De 1991 a Dezembro de 1994 - director-geral de uma empresa de factoring, participada pelo principal grupo financeiro nacional.
-
-De Janeiro de 1995 a Junho de 1997 - consultor em regime de profissão liberal.
-
-De Junho de 1997 à data - administrador e presidente da comissão executiva de uma sociedade de capital de risco com intervenção na área do turismo - F. Turismo - Capital de Risco, S. A.
-
-A partir de 15 de Março de 2001 até à presente data - nomeado administrador e presidente da comissão executiva da sociedade F. Turismo - Sociedade Gestora de Fundos de Investimento Imobiliário, S. A.
+[…]
 
 ## ANEXO IX — Notas curriculares
 
-Maria Teresa Quintela Pinto Bessa Pereira de Moura.
+[nome].
 
 Habilitações literárias:
 
 Licenciada em Economia pelo ISEG (1971);
 
-Curso de pós-graduação em Marketing e Estudos de Mercado (Paris Hautes Études Commerciales de Jouy-o-Josas (HEC) (1973).
+Curso de pós-graduação em Marketing e Estudos de Mercado ([nome] (HEC) (1973).
 
 Experiência profissional:
 
@@ -682,7 +525,7 @@ Directora-geral das Relações Económicas Internacionais (DGREI) do Ministério
 
 Subdirectora-geral dos Assuntos Comunitários (DGAC) do Ministério dos Negócios Estrangeiros, equiparada a directora-geral para representação de Portugal (1985-1998) em:
 
-Negociações do Uruguay Round;
+Negociações do [nome];
 
 CIG da UEM;
 
@@ -704,57 +547,13 @@ Técnica do secretariado técnico da Presidência do Conselho (actual DPP) (1971
 
 ## ANEXO X — Curriculum vitae
 
-Nome - Frederico de Freitas Costa.
-
-Data de nascimento - 29 de Janeiro de 1965 (40 anos).
-
-Nacionalidade - portuguesa.
-
-Estado civil - casado.
-
-Contactos - 213956216/218442022/969195453/frederico.costagpousadas.pt.
-
-Habilitações académicas:
-
-1986-1989 - curso de Gestão e Técnica Hoteleira pela Escola de Hotelaria e Turismo do Porto;
-
-1989 - curso de pós-graduação em Turismo pelo Centre Internacional de Glion;
-
-1990-1991 - frequência do mestrado em Turismo Internacional pela Universidade de Bournemouth.
-
-Experiência profissional:
-
-2004-... - director de marketing e vendas das Pousadas de Portugal, director comercial de área do Grupo Pestana (Pestana Palace, Atlantic Gardens e Pestana Porto) e director coordenador da área corporate de todo o Grupo Pestana;
-
-2003-2004 - director de Promoção Turística do ICEP em Lisboa (sede). Coordenação da área do turismo do ICEP, concertação da actuação promocional no estrangeiro dos órgãos regionais e locais de turismo e empresas turísticas, bem como das delegações do ICEP;
-
-1998-2003 - delegado do ICEP para os Estados Unidos da América - delegação em Nova Iorque/área Turismo;
-
-1997-1998 - director-adjunto na Direcção de Promoção Turística do ICEP em Lisboa;
-
-1994-1997 - coordenador do Sector de Mercados Internacionais na Direcção de Promoção Turística do ICEP em Lisboa;
-
-1993-1994 - técnico de promoção na Direcção de Promoção Turística do ICEP em Lisboa, coordenador da actividade promocional nos mercados do Reino Unido, Irlanda e Áustria;
-
-1993 - técnico de promoção para o mercado do Reino Unido na Delegação do ICEP em Londres;
-
-1989-1992 - técnico de promoção para o mercado do Reino Unido no Centro de Turismo de Portugal em Londres (Instituto de Promoção Turística).
-
-Outras experiências profissionais:
-
-1999-2003 - secretário-geral e tesoureiro, por eleição, da European Travel Commission para a actividade no mercado dos Estados Unidos da América;
-
-2003:
-
-Representante do Ministério da Economia na Comissão Estratégica dos Oceanos;
-
-Representante do Ministério da Economia na Comissão Interministerial para as Comunidades Portuguesas.
+[…]
 
 ## ANEXO XI — Curriculum vitae
 
-Nome - Maria José Martins Catarino.
+Nome - [nome].
 
-Data de nascimento - 21 de Novembro de 1952.
+Data de nascimento - [data].
 
 Naturalidade - São Bartolomeu de Messines, Silves.
 
@@ -798,61 +597,13 @@ Quadro técnico da Direcção-Geral do Equipamento Escolar do Ministério da Edu
 
 ## ANEXO XII — Curriculum vitae
 
-Jorge Manuel Rodrigues Umbelino.
-
-Habilitação académica - Geógrafo (Universidade de Lisboa), mestre em Planeamento Regional e Urbano (Universidade Técnica de Lisboa) e doutor em Geografia e Planeamento Regional (Universidade Nova de Lisboa).
-
-Actividade profissional - professor da Escola Superior de Hotelaria e Turismo do Estoril; professor da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa; ex-subdirector-geral do Turismo.
-
-Investigação - investigador do CESTUR (Centro de Estudos de Turismo Escola Superior de Hotelaria e Turismo do Estoril), do Instituto de Dinâmica do Espaço (Universidade Nova de Lisboa) e do e-Geo/Centro de Estudos de Geografia e Planeamento Regional (Universidade Nova de Lisboa).
-
-Outras funções:
-
-Membro do júri da Fundação para a Ciência e Tecnologia - candidaturas a bolsas de investigação, grupo de geografia;
-
-Membro da direcção da Comissão Nacional de Geografia;
-
-Presidente da assembleia geral da Associação Portuguesa de Geógrafos;
-
-Consultor do Ministério da Ciência, Inovação e Ensino Superior para a revisão dos programas curriculares no âmbito da adesão ao Tratado de Bolonha - grupo de trabalho do turismo;
-
-Consultor do Ministério da Educação para a revisão de programas da disciplina de Geografia no ensino secundário;
-
-Director da GeoINova, revista do Departamento de Geografia e Planeamento Regional;
-
-Coordenador do Departamento de Geografia e Planeamento Regional, Faculdade de Ciências Sociais e Humanas, Universidade Nova de Lisboa.
-
-Ordenamento do território e planeamento regional e urbano (trabalhos recentes):
-
-Estudo do impacte territorial determinado pelos sistemas de apoio ao turismo - GESTURIS, Programa INTERREG III - Madeira/Açores/Canárias;
-
-Plano Estratégico de Desenvolvimento Turístico das Beiras (IDE/CEDRU);
-
-Plano de Ordenamento Turístico da Região Alentejo (IDE/CEDRU).
-
-Alguns textos publicados:
-
-Livros:
-
-2000 - Sustainable Tourism, Lisboa, Centro de Estudos de Geografia e Planeamento Regional, série "Estudos", n.º 3 (coordenador);
-
-2000 - Textos de Turismo - I, Lisboa, Centro de Estudos de Geografia e Planeamento Regional, série "Documentos", n.º 2 (coordenador);
-
-1999 - Lazer e Território, Lisboa, Centro de Estudos de Geografia e Planeamento Regional, série "Estudos", n.º 1;
-
-1988 - O Triângulo Turístico de Portalegre/Castelo de Vide/Marvão - Exemplo para o Estudo do Relacionamento entre Turismo e Planeamento Integrado, Portalegre, ed. do a.;
-
-Artigos recentes:
-
-2004 - "The European Union enlargement, Portugal and tourism" (com José Sancho Silva e Carlos Costa), in Actas de International Conference Borderless Frontiers, Nicosia, Chipre (no prelo);
-
-2004 - "Ambiente versus turismo: caminhos de convergência", in GeoINova, n.º 9, pp. 125-139.
+[…]
 
 ## ANEXO XIII
 
-António-Serge de Pinho Campinos.
+[nome].
 
-Data de nascimento - 24 de Outubro de 1968.
+Data de nascimento - [data].
 
 Habilitações literárias:
 
@@ -884,7 +635,7 @@ Publicações:
 
 "L'exercice du droit de veto par le Président de la République portugaise depuis 1976", tese de mestrado (1994);
 
-"O exercício do direito de veto pelo Presidente da República Mário Soares de 1986 a 1994", in Mélanges Campinos (1994);
+"O exercício do direito de veto pelo Presidente da República [nome] de 1986 a 1994", in [nome] (1994);
 
 "O sistema de previdência português ou crónica de um asfixiar anunciado", in revista Exame, Junho (1995);
 
@@ -894,47 +645,11 @@ Publicações:
 
 ## ANEXO XIV — Resumo curricular
 
-João Jorge Arede Correia Neves, 47 anos.
-
-Habilitações literárias:
-
-Licenciatura em Economia, pelo Instituto Superior de Economia da Universidade Técnica de Lisboa;
-
-Mestre em Administração e Políticas Públicas, pelo ISCTE.
-
-Experiência profissional:
-
-Director-geral da Empresa do Ministério da Economia e da Inovação;
-
-Director regional de Lisboa e Vale do Tejo do Ministério da Economia;
-
-Gestor da medida "Economia" do Programa Operacional Regional de Lisboa e Vale do Tejo do QCA III;
-
-Director-geral da Indústria;
-
-Director de serviços da Fundação para a Ciência e a Tecnologia, do Ministério da Ciência e Tecnologia, responsável pelo Serviço de Apoio às Instituições Científicas e Tecnológicas, sendo uma das funções específicas a gestão dos apoios concedidos pela FCT a instituições de I&D
-
-Director de serviços e chefe de divisão na Direcção-Geral da Indústria:
-
-Membro da comissão de contrapartidas;
-
-Delegado nacional do programa "Inovação e PME" do V Programa Quadro de I&D da União Europeia;
-
-Responsável directo pelas medidas do PEDIP afectas à DGI;
-
-Gestão dos programas PRISMA, PERIFRA e RETEX e assegurou a representação da DGI na concepção do PEDIP II e a gestão das suas medidas atribuídas à DGI;
-
-Chefe de gabinete de membros do Governo;
-
-Participação na formulação, negociação e gestão de diversos programas nacionais e ou comunitários dirigidos à indústria em geral, a actividades específicas e as regiões de forte concen tração têxtil (PRISMA, RETEX, PERIFRA Programa Têxtil - IMIT), bem como participação na concepção e gestão do PEDIP II (QCA II);
-
-Membro da comissão de investimentos das sociedades de capital de risco NORPEDIP e SULPEDIP;
-
-Participação na concepção e concretização de um conjunto de iniciativas visando a consolidação, modernização, crescimento e internacionalização do sector do calçado, em articulação com a APICCAPS e o Centro Tecnológico do Calçado.
+[…]
 
 ## ANEXO XV — Resumo curricular
 
-Hélder Manuel Barreiros Raimundo, 39 anos.
+[nome], 39 anos.
 
 Habilitações literárias:
 
@@ -942,7 +657,7 @@ Mestrado em Economia Internacional no Instituto Superior de Economia e Gestão -
 
 Classificação da parte lectiva - 17 valores (Bom com distinção) - classificação mais elevada do curso. Bolseiro da JNICT para a frequência e realização do mestrado;
 
-Dissertação sobre o tema "diferenciação tipológica de estruturas bancárias", elaborada em colaboração com o Institut Orléanais de Finances (Universidade de Orléans);
+Dissertação sobre o tema "diferenciação tipológica de estruturas bancárias", elaborada em colaboração com o [nome] (Universidade de Orléans);
 
 Licenciatura em Economia no Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
@@ -978,57 +693,15 @@ Docente da cadeira Sistemas de Informação para a Gestão da licenciatura em Di
 
 ## ANEXO XVI — Notas curriculares
 
-Maria da Piedade Brito Monteiro Valente.
+[nome].
 
-Data de nascimento - 20 de Setembro de 1944.
-
-Habilitações literárias:
-
-ISCEF - Instituto Superior de Ciências Económicas e Financeiras (Universidade Técnica de Lisboa) - licenciatura em Finanças - Lisboa, 1971;
-
-Faculdade de Ciências Económicas e Empresariais (Universidade Católica Portuguesa) - Programa de Gestão para Executivos - Lisboa, 1995;
-
-Harvard Business School - curso sobre marketing de exportação - Ofir (Portugal), 1972;
-
-International Trade Centre - UNCTAD/GATT - estágio sobre promoção de exportações - Genebra, 1980;
-
-Workshop sobre strategic approaches and systematic development processes for export promotion - Genebra, 1985.
-
-Experiência profissional:
-
-1971 a 1974, técnica no ex-FFE - Fundo de Fomento de Exportação;
-
-1974 a 1976, assessoria técnica no Gabinete dos Secretários de Estado do Abastecimento e Preços;
-
-1976 a 1977, responsável pela Direcção de Serviços de Bens de Equipamento e pela Comissão de Concorrência dos Produtos Siderúrgicos, na Direcção-Geral do Comércio não Alimentar;
-
-1977 a 1982, técnica no ex-FFE e posteriormente ICEP;
-
-1982 a 1992, directora dos serviços no ICEP responsáveis pela área de incentivos à exportação, e assessoria do conselho de administração;
-
-1992 a 1996, directora-coordenadora para a área do comércio e responsável pela coordenação global da participação do ICEP em programas com co-financiamento comunitário;
-
-1996 a 1998, administradora executiva da Sociedade Portugal-Frankfurt 97, S. A.;
-
-1991 a Julho de 2002, representante do ICEP no CGF - Conselho de Garantias Financeiras;
-
-Janeiro a Julho de 2000, membro da comissão executiva e do conselho coordenador do POE - Programa Operacional da Economia (órgãos transitórios de gestão e coordenação - fase de operacionalização do Programa);
-
-1996 a 2002, vogal do conselho de administração do ICEP;
-
-2001, membro do conselho consultivo da SPI - Sociedade de Promoção de Investimentos (emp. desenvolv. de capitais portugueses e da República de São Tomé e Príncipe);
-
-Julho de 2002, quadro superior do ICEP a prestar serviço no Gabinete da Secretária de Estado da Indústria, Comércio e Serviços;
-
-Agosto de 2003, encarregada de missão da intervenção operacional da Economia, na componente para os sectores do comércio e serviços;
-
-Agraciada em 1990 com o grau de oficial da Ordem de Mérito Agrícola e Industrial (classe do mérito industrial).
+[…]
 
 ## ANEXO XVII — Notas curriculares
 
-João Manuel Veríssimo Marques da Cruz.
+[nome].
 
-Data de nascimento - 23 de Maio de 1961.
+Data de nascimento - [data].
 
 Habilitações literárias:
 
@@ -1060,7 +733,7 @@ Experiência em administração:
 
 Administrador da sociedade anónima Air Portugal Tours, S. A., detida a 100% pela TAP, de 1993 a 1996;
 
-Administrador das empresas internacionais da aliança Qualiflyer designadas por Qualiflyer Ground Service e Qualiflyer Loyalty Limited (1999 e 2000);
+Administrador das empresas internacionais da aliança [nome] designadas por [nome] (1999 e 2000);
 
 Administrador da holding TAPGER, S. A., de 1996 até 2000;
 

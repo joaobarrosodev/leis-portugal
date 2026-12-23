@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Regulamento para Atribuição de Incentivos à Capacitação de Jovens e Adultos
 
 Preâmbulo
 
-O Projeto "IPV Região Impulsiona e Inclui" liderado pelo Instituto Politécnico de Viseu (IPV) e envolvendo a participação da Universidade Aberta (UA), pretende que mais de 3000 jovens e adultos beneficiem da sua candidatura aos Programas Impulso Jovens STEAM e Impulso Adultos, apoiados pelo Plano de Recuperação e Resiliência (PRR/RRP). A proposta inclui a construção de um novo espaço (um Bright Learning Farm) e a adoção de modelos de aprendizagem inovadores, que serão aplicados em cursos de áreas como a transição climática, a transição digital, a indústria e o turismo.
+O Projeto "IPV Região Impulsiona e Inclui" liderado pelo Instituto Politécnico de Viseu (IPV) e envolvendo a participação da Universidade Aberta (UA), pretende que mais de 3000 jovens e adultos beneficiem da sua candidatura aos Programas Impulso Jovens STEAM e Impulso Adultos, apoiados pelo Plano de Recuperação e Resiliência (PRR/RRP). A proposta inclui a construção de um novo espaço (um [nome]) e a adoção de modelos de aprendizagem inovadores, que serão aplicados em cursos de áreas como a transição climática, a transição digital, a indústria e o turismo.
 
 O Programa Impulso jovens STEAM "visa iniciativas que abrangem programas de formação e práticas pedagógicas inovadoras, visando aumentar a formação superior dos jovens nas áreas da ciência, tecnologia, engenharia, artes liberais e matemática, desenvolvimento de plataformas inovadoras, combinando e diversificando formas de ensino e aprendizagem, com autoaprendizagem e metodologias ativas, desenvolvimento de competências transversais que vão desde a capacidade de trabalho em equipa, espírito crítico e criatividade na resolução de problemas, empreendedorismo ou competências digitais, fomentando a atratividade de estudantes sub-representados, inclusive em termos de cobertura geográfica e opções de cursos, bem como a atratividade de mulheres, para carreiras científicas e tecnológicas."
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,9 +128,9 @@ João Paulo Saraiva, Vice-Presidente da Câmara Municipal de Lisboa.
 
 Pelo Sindicato dos Trabalhadores do Município de Lisboa:
 
-José Vítor Reis, Presidente da Direção;
+[nome], Presidente da Direção;
 
-Delfino Navalha Serras, Comissão Executiva.
+[nome], Comissão Executiva.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -564,9 +566,9 @@ Pela Associação Sindical:
 
 Pelo STML - Sindicato dos Trabalhadores do Município de Lisboa:
 
-José Vítor Reis, na qualidade de Presidente da Direção do STML.
+[nome], na qualidade de Presidente da Direção do STML.
 
-Delfino Navalha Serras, na qualidade de membro da Comissão Executiva do STML.
+[nome], na qualidade de membro da Comissão Executiva do STML.
 
 Depositado em 27 de dezembro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 96/2019, a fls. 16 do Livro n.º 3.
 

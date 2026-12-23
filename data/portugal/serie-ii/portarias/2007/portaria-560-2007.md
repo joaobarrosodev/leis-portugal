@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2514500:por
 title: Portaria n.º 560/2007
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ TMMT ADCN 035860-G, António Manuel da Silva Ferreira, e do MAJ TMMT Q 036614-F,
-  João Manuel Batista Cabral
+summary: Promoção ao posto de TCOR do MAJ TMMT ADCN [número], [nome], e do MAJ TMMT Q [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +102,11 @@ Quadro de oficiais TMMT:
 
 Tenente-coronel:
 
-MAJ TMMT ADCN 035860-G, António Manuel da Silva Ferreira, EMGFA.
+MAJ TMMT ADCN [número], [nome], EMGFA.
 
-MAJ TMMT Q 036614-F, João Manuel Batista Cabral, RT.
+MAJ TMMT Q [número], [nome], RT.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMMT 032090-A, Miguel Martins Fortunato, verificada em 2 de Maio de 2007.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMMT [número], [nome], verificada em 2 de Maio de 2007.
 
 Contam a antiguidade e os efeitos administrativos desde 2 de Maio de 2007.
 

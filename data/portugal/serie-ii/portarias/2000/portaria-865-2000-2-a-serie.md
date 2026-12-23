@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 # Portaria n.º 865/2000 (2.ª série)
 
-Portaria n.º 865/2000 (2.ª série). - Pela [Portaria n.º 471/76](https://diariodarepublica.pt/dr/detalhe/portaria/471-1976-430838), de 2 de Agosto, foi expropriado o prédio rústico denominado "Carregouceirinha", inscrito na matriz cadastral sob o artigo 3, secção AD, da freguesia do Couço, concelho de Coruche, com a área de 377,1500 ha, em nome de Joaquim Falcão Marques dos Santos e Companhia Agrícola do Maranhão - CAMAR, S. A.
+Portaria n.º 865/2000 (2.ª série). - Pela [Portaria n.º 471/76](https://diariodarepublica.pt/dr/detalhe/portaria/471-1976-430838), de 2 de Agosto, foi expropriado o prédio rústico denominado "Carregouceirinha", inscrito na matriz cadastral sob o artigo [número], secção AD, da freguesia do Couço, concelho de Coruche, com a área de 377,1500 ha, em nome de [nome] - CAMAR, S. A.
 
-Organizado e instaurado o processo administrativo, na sequência do pedido de reversão da área de 188,5750 ha do referido prédio rústico, ao abrigo do artigo 44.º, n.º 1, da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, apresentado por Maria Hermengarda Dias de Almeida, herdeira de Joaquim Falcão Marques dos Santos, confirmou-se a posse detida por aquela herdeira, requisito legal exigido para a reversão pretendida.
+Organizado e instaurado o processo administrativo, na sequência do pedido de reversão da área de 188,5750 ha do referido prédio rústico, ao abrigo do artigo 44.º, n.º 1, da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, apresentado por [nome], herdeira de [nome], confirmou-se a posse detida por aquela herdeira, requisito legal exigido para a reversão pretendida.
 
 Nestes termos, manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, reverter a área de 188,5750 ha a favor do anterior proprietário, determinando para o efeito a derrogação da [Portaria n.º 471/76](https://diariodarepublica.pt/dr/detalhe/portaria/471-1976-430838), de 2 de Agosto, que expropriou o prédio.
 

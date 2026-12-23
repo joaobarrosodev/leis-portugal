@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Por ter saído com inexactidão o acordo colectivo de trabalho n.º 11/2010, pub
 
 Assim, onde se lê:
 
-«15 de Novembro de 2010-Pela Entidade Empregadora Pública: o Presidente do Tribunal de Contas - Guilherme d'Oliveira Martins -o Director-Geral do Tribunal de Contas - José Fernandes Farinha Tavares - Pelas Associações Sindicais: pela Federação Nacional dos Sindicatos da Função Pública - Luís Pedro Correia Pesca - Paulo Jorge Agostinho Trindade.
+«15 de Novembro de 2010-Pela Entidade Empregadora Pública: o Presidente do Tribunal de Contas - Guilherme d'Oliveira Martins -o Director-Geral do Tribunal de Contas - José Fernandes Farinha Tavares - Pelas Associações Sindicais: pela Federação Nacional dos Sindicatos da Função Pública - [nome] - [nome].
 
 Depositado em 2 de Dezembro de 2010, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela Lei nº 59/2008, de 11 de Setembro, sob o nº 12 /2010, a fls. 2 do livro nº1.»
 
 deve ler-se:
 
-«15 de Novembro de 2010. - Pela Entidade Empregadora Pública: o Presidente do Tribunal de Contas, Guilherme d'Oliveira Martins - o Director-Geral do Tribunal de Contas, José Fernandes Farinha Tavares. - Pelas Associações Sindicais: pela Federação Nacional dos Sindicatos da Função Pública: Luís Pedro Correia Pesca - Paulo Jorge Agostinho Trindade.
+«15 de Novembro de 2010. - Pela Entidade Empregadora Pública: o Presidente do Tribunal de Contas, Guilherme d'Oliveira Martins - o Director-Geral do Tribunal de Contas, José Fernandes Farinha Tavares. - Pelas Associações Sindicais: pela Federação Nacional dos Sindicatos da Função Pública: [nome] - [nome].
 
 Para os efeitos da alínea b) do n.º 3 do artigo 347.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, o presente acordo colectivo de entidade empregadora pública mereceu a concordância do Secretário de Estado da Administração Pública, em 8 de Novembro de 2010.
 

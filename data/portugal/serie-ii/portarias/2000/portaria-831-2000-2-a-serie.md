@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 831/2000 (2.ª série)
 
-Portaria n.º 831/2000 (2.ª série). - Considerando que a licenciada Maria Cecília Serpa de Lança Falcão da Fonseca Dias, técnica superior principal da carreira técnica superior de arquivo, vem exercendo funções dirigentes no cargo de director do Arquivo Distrital da Guarda, reúne os requisitos necessários para o acesso à categoria de assessor principal da mesma carreira e requereu a criação do respectivo lugar;
+Portaria n.º 831/2000 (2.ª série). - Considerando que a licenciada [nome], técnica superior principal da carreira técnica superior de arquivo, vem exercendo funções dirigentes no cargo de director do Arquivo Distrital da Guarda, reúne os requisitos necessários para o acesso à categoria de assessor principal da mesma carreira e requereu a criação do respectivo lugar;
 
 Considerando o disposto no n.º 1 do artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

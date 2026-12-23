@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 347/2006 - AP. - Por deliberação de 8 de Fevereiro de 2006 do conselho de administração do Hospital do Litoral Alentejano:
 
-Maria Angelina Prazeres Mouta Carvalho, técnica especialista de farmácia do quadro de pessoal do Hospital do Conde de Bracial, em comissão de serviço extraordinária no Hospital do Litoral Alentejano - autorizada a coordenação do serviço de farmácia por dois anos, com início a 8 de Fevereiro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica especialista de farmácia do quadro de pessoal do Hospital do Conde de Bracial, em comissão de serviço extraordinária no Hospital do Litoral Alentejano - autorizada a coordenação do serviço de farmácia por dois anos, com início a 8 de Fevereiro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Fevereiro de 2006. - A Presidente do Conselho de Administração, Adelaide Belo.

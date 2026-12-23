@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2213907:por
 title: Portaria n.º 740-CS/2012
 short_title: null
-summary: Classifica como sítio de interesse público a Villa Romana da Quinta do Pião, na Quinta do Pião, freguesia e concelho
-  de Alter do Chão, distrito de Portalegre, área classificada como non aedificandi
+summary: Classifica como sítio de interesse público a [nome], na Quinta do Pião, freguesia e concelho de Alter do Chão, distrito
+  de Portalegre, área classificada como non aedificandi
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,11 +115,11 @@ validation:
 
 # Portaria n.º 740-CS/2012
 
-A Villa Romana da Quinta do Pião regista vestígios de inegável importância para o conhecimento da área rural contígua à cidade de Abelterium (Alter do Chão), enquadrando-se na tipologia das grandes villae imperiais. Como resultado dos trabalhos arqueológicos já realizados, foram identificadas as pars urbana, rustica e fructuaria, permitindo reconhecer a excelente qualidade das estruturas, cujos muros denotam uma robustez e monumentalidade assinalável, complementada ainda por uma decoração requintada de estuques pintados e pavimentos em mosaico, dos quais apenas se preservaram alguns fragmentos.
+A [nome] regista vestígios de inegável importância para o conhecimento da área rural contígua à cidade de Abelterium (Alter do Chão), enquadrando-se na tipologia das grandes villae imperiais. Como resultado dos trabalhos arqueológicos já realizados, foram identificadas as pars urbana, rustica e fructuaria, permitindo reconhecer a excelente qualidade das estruturas, cujos muros denotam uma robustez e monumentalidade assinalável, complementada ainda por uma decoração requintada de estuques pintados e pavimentos em mosaico, dos quais apenas se preservaram alguns fragmentos.
 
 Do conjunto arqueológico importa ainda destacar o complexo termal da villa, bem como a presença de uma necrópole tardia. No seu todo este sítio arqueológico evidencia uma importante e longa diacronia de ocupação, desde o Baixo-Império até à Antiguidade Tardia.
 
-A classificação da Villa Romana da Quinta do Pião reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetônica, urbanística e paisagística, à sua importância do ponto de vista da investigação histórica e científica.
+A classificação da [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetônica, urbanística e paisagística, à sua importância do ponto de vista da investigação histórica e científica.
 
 Tendo em vista a necessidade de manter o sítio como testemunho de vivências e do que representa para a memória coletiva, e nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, toda a área agora classificada é considerada zona non aedificandi.
 
@@ -131,7 +133,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo único — Classificação
 
-1 - É classificada como sítio de interesse público a Villa Romana da Quinta do Pião, na Quinta do Pião, freguesia e concelho de Alter do Chão, distrito de Portalegre, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+1 - É classificada como sítio de interesse público a [nome], na Quinta do Pião, freguesia e concelho de Alter do Chão, distrito de Portalegre, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 2 - Nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, toda a área agora classificada é considerada zona non aedificandi.
 

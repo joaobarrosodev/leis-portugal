@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 244/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, N.º 22, de 31 de Janeiro, o [Despacho (extracto) n.º 1504/2007](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1504-2007-2024759), referente à Licença sem vencimento de Maria Alice Real Sainhas, rectifica-se que onde se lê «com início em 6 de Setembro de 2006 e até 31 de Agosto de 2007» deve ler-se «com início em 6 de Setembro de 2006 e até 5 de Setembro de 2007».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, N.º 22, de 31 de Janeiro, o [Despacho (extracto) n.º 1504/2007](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1504-2007-2024759), referente à Licença sem vencimento de [nome], rectifica-se que onde se lê «com início em 6 de Setembro de 2006 e até 31 de Agosto de 2007» deve ler-se «com início em 6 de Setembro de 2006 e até 5 de Setembro de 2007».
 
 22 de Janeiro de 2009. - A Chefe de Divisão do Expediente e Pessoal, Alda Bebiano Ribeiro.

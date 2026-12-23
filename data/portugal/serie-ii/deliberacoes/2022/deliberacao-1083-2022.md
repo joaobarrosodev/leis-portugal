@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:202066862:por
 title: Deliberação n.º 1083/2022
 short_title: null
-summary: Designação, em regime de comissão de serviço, da licenciada Ana Sofia Reis Leite Furtado Gonçalves Nuno no cargo
-  de diretora técnica do Centro de Educação e Desenvolvimento de Nossa Senhora da Conceição
+summary: Designação, em regime de comissão de serviço, da licenciada [nome] no cargo de diretora técnica do Centro de Educação
+  e Desenvolvimento de Nossa Senhora da Conceição
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1083/2022
 
-Findo o procedimento concursal para provimento do cargo de Diretor Técnico do Centro de Educação e Desenvolvimento de Nossa Senhora da Conceição (doravante CED NSC), da Casa Pia de Lisboa, I. P. (doravante CPL, IP), aberto pelo [Aviso n.º 6379/2022](https://diariodarepublica.pt/dr/detalhe/aviso/6379-2022-181161515), publicado na 2.ª série do Diário da República n.º 61/2022, 28/03, cargo de direção intermédia de 3.º grau, torna-se público que, em reunião realizada no dia 03/08/2022, o Conselho Diretivo designou a licenciada Ana Sofia Reis Leite Furtado Gonçalves Nuno, em regime de comissão de serviço, no referido cargo dirigente, pelo período de três anos, renovável por iguais períodos de tempo, nos termos do disposto no artigo 21.º, n.º 11 do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, sendo nesse ato autorizada a opção pelo vencimento do cargo ou da categoria de origem, ao abrigo da faculdade conferida pelo artigo 31.º, n.º 3 do suprarreferido estatuto, com produção de efeitos a 04/08/2022, porquanto a mesma revela possuir o perfil e a experiência profissional adequada para o desempenho do cargo, reunindo outrossim as condições técnicas necessárias para o exercício do mesmo.
+Findo o procedimento concursal para provimento do cargo de Diretor Técnico do Centro de Educação e Desenvolvimento de Nossa Senhora da Conceição (doravante CED NSC), da Casa Pia de Lisboa, I. P. (doravante CPL, IP), aberto pelo [Aviso n.º 6379/2022](https://diariodarepublica.pt/dr/detalhe/aviso/6379-2022-181161515), publicado na 2.ª série do Diário da República n.º 61/2022, 28/03, cargo de direção intermédia de 3.º grau, torna-se público que, em reunião realizada no dia 03/08/2022, o Conselho Diretivo designou a licenciada [nome], em regime de comissão de serviço, no referido cargo dirigente, pelo período de três anos, renovável por iguais períodos de tempo, nos termos do disposto no artigo 21.º, n.º 11 do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, sendo nesse ato autorizada a opção pelo vencimento do cargo ou da categoria de origem, ao abrigo da faculdade conferida pelo artigo 31.º, n.º 3 do suprarreferido estatuto, com produção de efeitos a 04/08/2022, porquanto a mesma revela possuir o perfil e a experiência profissional adequada para o desempenho do cargo, reunindo outrossim as condições técnicas necessárias para o exercício do mesmo.
 
 26/09/2022. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 
@@ -107,7 +109,7 @@ Interlocutora dos Serviços Técnicos de Apoio Sócio Educativo (STASE), do CED 
 
 Coordenadora da Equipa de Admissões do CED NSC, desde 2011 até 2020;
 
-Interlocutora da Saúde do CED NSC, desde 2015 ao presente;
+[nome], desde 2015 ao presente;
 
 Representante da CPL, IP, na modalidade alargada da CPCJ Lisboa Ocidental, desde 2017 até ao presente;
 

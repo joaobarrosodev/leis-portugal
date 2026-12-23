@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -848,7 +850,7 @@ Livro/Monografia
 
 APELIDO, Nome (repetir se houver mais do que um; a partir de três autores, ao primeiro apelido acrescentar apenas et al.) - Título: subtítulo. N.º de Edição (se houver mais do que uma). Local de publicação: Editor, ano de publicação. ISBN:
 
-DIJK, Teun A. van - Texto y contexto: semântica y pragmática del discurso. 2.ª ed. Madrid: Cátedra, 1984. ISBN 84-376-0219-X.
+DIJK, [nome] van - Texto y contexto: semântica y pragmática del discurso. 2.ª ed. Madrid: Cátedra, 1984. ISBN 84-376-0219-X.
 
 Obras traduzidas de língua estrangeira
 
@@ -860,7 +862,7 @@ SCHWAB, Klaus, A Quarta Revolução Industrial (trad. do inglês), Lisboa, Levoi
 
 APELIDO, Nome - Título da parte ou do capítulo: complemento de título. In nome do autor ou coordenador - Título do livro. Local de publicação: Editor, ano de publicação. Vol., n.º, p. xx-xx. ISBN:
 
-LEDBETTER, Joe O. - Prevention and control. In Air pollution. New York: Marcel Dekker, 1974. Pt. B. ISBN 0-8247-1406-7.
+LEDBETTER, [nome] - Prevention and control. In Air pollution. New York: [nome], 1974. Pt. B. ISBN 0-8247-1406-7.
 
 ###### Artigo de periódico
 
@@ -872,7 +874,7 @@ Dissertação/tese
 
 APELIDO, Nome - Título. Local de apresentação, ano. Tese/Dissertação de Doutoramento/Mestrado em (área científica), apresentada à Nome da Instituição de Ensino (polic.ª).
 
-SOUSA, Elisabeth Regina da Cruz - Agroindústria, competitividade e desenvolvimento regional. Salvador, 1998. Tese de Doutoramento em Administração, apresentada à Universidade Federal da Bahia (polic.ª).
+SOUSA, [nome] - Agroindústria, competitividade e desenvolvimento regional. Salvador, 1998. Tese de Doutoramento em Administração, apresentada à Universidade Federal da Bahia (polic.ª).
 
 Trabalhos publicados em atas de congressos/eventos científicos
 
@@ -886,7 +888,7 @@ Livro/Monografia
 
 APELIDO, Nome - Título [Em linha]. N.º de Edição (se houver mais do que uma). Local de edição: Editor, ano de edição. Disponível em: [Consult. em dia-mês-ano]. ISBN.
 
-OOLSON, Nancy B. [et al.] - Cataloging Internet resources [Em linha]. 2nd ed. Dublin: OCLC, 1997, atual. 22-06-1999. Disponível em: http://www.purl.org/oclc/cataloging-internet [Consult. em 24-03-2001]. ISBN 1-55653-236-9.
+OOLSON, [nome] [et al.] - Cataloging Internet resources [Em linha]. 2nd ed. Dublin: OCLC, 1997, atual. 22-06-1999. Disponível em: http://www.purl.org/oclc/cataloging-internet [Consult. em 24-03-2001]. ISBN 1-55653-236-9.
 
 ### Capítulo de livro
 
@@ -904,13 +906,13 @@ Dissertação/tese
 
 APELIDO, Nome - Título. Local de apresentação, ano. Tese/Dissertação de Doutoramento/Mestrado em (área científica), apresentada à Nome da Instituição de Ensino (polic.ª). Disponível em: [Consult. em dia-mês-ano].
 
-PINTO, Carina Alexandra Garcia - O papel da estrutura morfológica nos processos de leitura de palavras. Lisboa, 2017. Tese de Doutoramento em Linguística, apresentada à Universidade de Lisboa (polic.ª). Disponível em: http://repositorio.ul.pt/handle/10451/32145 [Consult. em 22-01-2018].
+PINTO, [nome] - O papel da estrutura morfológica nos processos de leitura de palavras. Lisboa, 2017. Tese de Doutoramento em Linguística, apresentada à Universidade de Lisboa (polic.ª). Disponível em: http://repositorio.ul.pt/handle/10451/32145 [Consult. em 22-01-2018].
 
 Trabalhos publicados em atas de congressos/eventos científicos
 
 APELIDO, Nome - Título. In Nome do evento científico, n.º do mesmo, local, data. Local de publicação: Editor, data de publicação, p. xx-xx. Disponível em: [Consult. em dia-mês-ano]. ISBN:
 
-SANTO, Arnaldo do Espírito - A mãe da eterna memória: leitura e reminiscência dos clássicos em Damião de Góis, referências diretas. In Congresso Internacional Damião De Góis Na Europa Do Renascimento: Atas, 2003. Braga: Publicações da Faculdade de Filosofia, Universidade Católica Portuguesa, 2003, p. 349-363. Disponível em http://repositorio.ul.pt/handle/10451/33700. [Consult. em 30-04-2018]. ISBN 972-697-170-5.
+SANTO, [nome] - A mãe da eterna memória: leitura e reminiscência dos clássicos em [nome], referências diretas. In Congresso Internacional [nome] Na Europa Do Renascimento: Atas, 2003. Braga: Publicações da Faculdade de Filosofia, Universidade Católica Portuguesa, 2003, p. 349-363. Disponível em http://repositorio.ul.pt/handle/10451/33700. [Consult. em 30-04-2018]. ISBN 972-697-170-5.
 
 6 - Citações
 
@@ -926,7 +928,7 @@ SANTO, Arnaldo do Espírito - A mãe da eterna memória: leitura e reminiscênci
 
 6.2.1 - No interior do texto, na chamada fórmula autor-data, em que se usa o apelido do autor, tal como aparece na bibliografia final, separado de vírgula entre a data do documento e do sinal de dois pontos para a menção à página, se for o caso: (PINTO, 2018:178) ou (PINTO, 2018, p. 178), esta última em consonância com as normas da APA.
 
-6.2.2 - Recorrendo a uma citação numérica(1), que remete para uma nota de rodapé, pode usar-se a mesma fórmula, autor-data, ou a citação completa: APELIDO, Nome do autor - Título, n.º da página: BORGES, Maria Manuel - De Alexandria a Xanadu, p. 25.
+6.2.2 - Recorrendo a uma citação numérica(1), que remete para uma nota de rodapé, pode usar-se a mesma fórmula, autor-data, ou a citação completa: APELIDO, Nome do autor - Título, n.º da página: BORGES, [nome] - De Alexandria a Xanadu, p. 25.
 
 6.2.2.1 - Nas citações numéricas os números são sequenciais e cada citação tem um número diferente, recorrendo-se a Idem no caso de se repetir a citação anterior e a Ibidem para uma terceira citação igual, incluindo o número da página.
 
@@ -1052,12 +1054,12 @@ Aprovado, por unanimidade, na reunião do Conselho Científico de 22 de maio de 
 
 O Presidente do Conselho Científico,
 
-Professor Doutor Armindo Saraiva Matias
+Professor Doutor [nome]
 
 Homologado em 11 de junho de 2019
 
 O Reitor
 
-Professor Doutor José Manuel Amado da Silva
+Professor Doutor [nome]
 
 312393643

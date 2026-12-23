@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 745/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 764/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/764-2009-789408), no Diário da República, 2.ª série, n.º 7, a páginas 985 e 986, de 12 de Janeiro de 2009, relativo à nomeação em comissão de serviço do licenciado Fernando Ribeiro Delgado no cargo de Director de Serviços de Inovação e Competitividade, rectifica-se que onde se lê " 1996-2004 e 2005-2007 - Director de Serviços de Planeamento e Política Agro-Alimentar ", deve ler-se " 1996-2004 - Director de Serviços de Planeamento e Política Agro-Alimentar; 2005-2007 - Director de Serviços de Desenvolvimento Rural".
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 764/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/764-2009-789408), no Diário da República, 2.ª série, n.º 7, a páginas 985 e 986, de 12 de Janeiro de 2009, relativo à nomeação em comissão de serviço do licenciado [nome] no cargo de Director de Serviços de Inovação e Competitividade, rectifica-se que onde se lê " 1996-2004 e 2005-2007 - Director de Serviços de Planeamento e Política Agro-Alimentar ", deve ler-se " 1996-2004 - Director de Serviços de Planeamento e Política Agro-Alimentar; 2005-2007 - Director de Serviços de Desenvolvimento Rural".
 
 (Não carece de visto do Tribunal de Contas).
 

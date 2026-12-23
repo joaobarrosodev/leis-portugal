@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Delegação de competências no vogal do conselho directivo licenciado
 
-António Manuel Soares Nogueira de Lemos (alteração)
+[nome] (alteração)
 
-Pelo despacho n.º 3/2006, de 3 de Maio, exarado ao abrigo do artigo 8.º, n.º 1, alínea c), dos Estatutos do Instituto de Segurança Social, I. P., aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, na sua redacção actual, o presidente do conselho directivo atribuiu a área de actuação do planeamento e sistemas de informação ao licenciado António Manuel Soares Nogueira de Lemos.
+Pelo despacho n.º 3/2006, de 3 de Maio, exarado ao abrigo do artigo 8.º, n.º 1, alínea c), dos Estatutos do Instituto de Segurança Social, I. P., aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, na sua redacção actual, o presidente do conselho directivo atribuiu a área de actuação do planeamento e sistemas de informação ao licenciado [nome].
 
 Sendo certo que este membro do conselho directivo o acumulará com as áreas de actuação a que originariamente ficou afecto, impõe-se muni-lo dos meios legais necessários à prossecução dos objectivos ou finalidades para que os serviços do organismo relacionados com o pelouro em causa estão legalmente vocacionados.
 

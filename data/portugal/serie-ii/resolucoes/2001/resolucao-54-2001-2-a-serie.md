@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2666601:por
-  label: "Prorrogada por seis meses a nomeação de Leonardo Charles de Zaffiri Duarte Mathias pela RES.8/2002(2ªSÉRIE).2002.01.10.PCM\
-    \ DR.IIS [26] de 31/Jan/2002\0\0"
+  label: "Prorrogada por seis meses a nomeação de [nome] pela RES.8/2002(2ªSÉRIE).2002.01.10.PCM DR.IIS [26] de 31/Jan/2002\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/8-2002-2666601
   date: '2002-01-10'
 - type: cites
@@ -103,7 +105,7 @@ validation:
 
 Resolução n.º 54/2001 (2.ª série). - Nos termos da alínea g) do artigo 199.º da Constituição, conjugada com o n.º 1 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, o Conselho de Ministros resolve:
 
-1 - Nomear o embaixador Leonardo Charles de Zaffiri Duarte Mathias como encarregado de missão junto do Ministro dos Negócios Estrangeiros para a questão de Timor-Leste.
+1 - Nomear o embaixador [nome] como encarregado de missão junto do Ministro dos Negócios Estrangeiros para a questão de Timor-Leste.
 
 2 - O encarregado de missão é equiparado a director-geral para efeitos remuneratórios e de representação.
 

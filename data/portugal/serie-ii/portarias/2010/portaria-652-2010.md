@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,64 +98,64 @@ Alferes:
 
 RHL-OFI:
 
-ASPOF, RHL-OFI, 136382, E, Mónica Sofia Cruz Fonseca - HFA
+ASPOF, RHL-OFI, [número], E, [nome] - HFA
 
-ASPOF, RHL-OFI, 136390, F, Sónia Patrícia Moreira Fernandes - BA6
+ASPOF, RHL-OFI, [número], F, [nome] - BA6
 
-ASPOF, RHL-OFI, 133002, A, Ricardo Botelho Correia - DAT
+ASPOF, RHL-OFI, [número], A, [nome] - DAT
 
-ASPOF, RHL-OFI, 136391, D, Cedric Oliveira Da Costa - CZAA
+ASPOF, RHL-OFI, [número], D, [nome] - CZAA
 
-ASPOF, RHL-OFI, 133005, F, Tiago Miguel Rodrigues Martins - CRFA
+ASPOF, RHL-OFI, [número], F, [nome] - CRFA
 
-ASPOF, RHL-OFI, 135573, C, Ligia Maria Bizarro Fernandes - CFMTFA
+ASPOF, RHL-OFI, [número], C, [nome] - CFMTFA
 
-ASPOF, RHL-OFI, 136394, J, Eduardo Luís Pereira Tavares - AM1
+ASPOF, RHL-OFI, [número], J, [nome] - AM1
 
-ASPOF, RHL-OFI, 133019, F, José do Carmo Candido de Brito - CFMTFA
+ASPOF, RHL-OFI, [número], F, [nome] - CFMTFA
 
 TMAEQ:,
 
-ASPOF, TMAEQ, 133006, D, Miguel Alexandre Mendes Sobreira - CA
+ASPOF, TMAEQ, [número], D, [nome] - CA
 
-ASPOF, TMAEQ, 136398, A, Cláudia de Vasconcelos Freitas - DMSA
+ASPOF, TMAEQ, [número], A, [nome] - DMSA
 
-ASPOF, TMAEQ, 133007, B, Vítor Bruno da Costa Pereira - BA11
+ASPOF, TMAEQ, [número], B, [nome] - BA11
 
 TMMA:,
 
-ASPOF, TMMA, 133009, J, Duarte Maia Correia - BA5
+ASPOF, TMMA, [número], J, [nome] - BA5
 
-ASPOF, TMMA, 136395, G, Ricardo Filipe Bango Correia - BA5
+ASPOF, TMMA, [número], G, [nome] - BA5
 
 TMMEL:,
 
-ASPOF, TMMEL, 136396, E, Nuno Filipe Teixeira Ramos - CFMTFA
+ASPOF, TMMEL, [número], E, [nome] - CFMTFA
 
-ASPOF, TMMEL, 136397, C, Óscar Fernando Lopes Franco - CFMTFA
+ASPOF, TMMEL, [número], C, [nome] - CFMTFA
 
 TOPS:,
 
-ASPOF, TOPS, 133011, L, Pedro Filipe da Silva Morais - CA
+ASPOF, TOPS, [número], L, [nome] - CA
 
-ASPOF, TOPS, 134062, L, Mário Jorge Ferraz da Cunha - BA5
+ASPOF, TOPS, [número], L, [nome] - BA5
 
-ASPOF, TOPS, 136399, K, Bruno Gomes Romão Lavado Brotas - CA
+ASPOF, TOPS, [número], K, [nome] - CA
 
-ASPOF, TOPS, 133016, A, Bruno Miguel Monteiro Moita - BA6
+ASPOF, TOPS, [número], A, [nome] - BA6
 
-ASPOF, TOPS, 136401, E, Pedro Filipe Quental Nunes Caetano - BA4
+ASPOF, TOPS, [número], E, [nome] - BA4
 
-ASPOF, TOPS, 134459, F, Patricia Cristina Esteves Fernandes - BA1
+ASPOF, TOPS, [número], F, [nome] - BA1
 
-ASPOF, TOPS, 133015, C, Joel Filipe da Cunha Goncalves - BA11
+ASPOF, TOPS, [número], C, [nome] - BA11
 
-ASPOF, TOPS, 133014, E, Ana Catarina Santos Silva - CFMTFA
+ASPOF, TOPS, [número], E, [nome] - CFMTFA
 
 Contam a antiguidade e os efeitos administrativos desde 20DEZO09.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do art.º 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-Ministério da Defesa Nacional, 10 de Fevereiro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Ministério da Defesa Nacional, 10 de Fevereiro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 203651701

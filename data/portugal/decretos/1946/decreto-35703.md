@@ -4,8 +4,8 @@ id: pt:dre:155009:por
 title: Decreto n.º 35703
 short_title: null
 summary: Concede isenção de direitos e de outras imposições aduaneiras, com excepção do imposto do selo do despacho, para
-  vários produtos importados na colónia de Cabo Verde por José de Matos, Limitada, e destinados exclusivamente à preparação
-  de sabões na sua fábrica instalada na ilha de S. Vicente
+  vários produtos importados na colónia de Cabo Verde por [nome], Limitada, e destinados exclusivamente à preparação de sabões
+  na sua fábrica instalada na ilha de S. Vicente
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

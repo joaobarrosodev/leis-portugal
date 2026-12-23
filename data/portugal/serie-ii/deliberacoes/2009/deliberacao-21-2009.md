@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2265657:por
 title: Deliberação n.º 21/2009
 short_title: null
-summary: Licença sem vencimento de longa duração do assistente administrativo Ricardo Jorge Mota dos Santos
+summary: Licença sem vencimento de longa duração do assistente administrativo [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 21/2009
 
-Por deliberação do conselho de administração da maternidade Dr. Alfredo da Costa de 2 de Dezembro de 2008, proferida por competência própria:
+Por deliberação do conselho de administração da maternidade Dr. [nome] de 2 de Dezembro de 2008, proferida por competência própria:
 
-Nos termos do artigo 73.º-A, aditado ao [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31 de Março pelo Decreto-Lei n.º 169/06 de 17 de Agosto, concedida nova licença sem vencimento de longa duração ao assistente administrativo do quadro de pessoal desta Maternidade - Ricardo Jorge Mota dos Santos, com efeitos reportados a 1 de Dezembro de 2008.
+Nos termos do artigo 73.º-A, aditado ao [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31 de Março pelo Decreto-Lei n.º 169/06 de 17 de Agosto, concedida nova licença sem vencimento de longa duração ao assistente administrativo do quadro de pessoal desta Maternidade - [nome], com efeitos reportados a 1 de Dezembro de 2008.
 
 18 de Dezembro de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

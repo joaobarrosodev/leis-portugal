@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Edital n.º 343/2000 (2.ª série) - AP. - Maria Amélia Macedo Antunes, presidente da Câmara Municipal do Montijo:
 
-Torna público que, por deliberação tomada em reunião do executivo municipal de 21 de Junho do ano em curso titulada pela proposta n.º 2609/00, foi aprovada a elaboração de um plano de pormenor a executar no prazo máximo de um ano, nos termos do artigo 74.º, n.º 1, do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, para uma propriedade com a área de 23 973 m2 sita na Estrada da Charnequinha, freguesia de Alto Estanqueiro/Jardia, deste concelho, melhor identificada na planta apensa à referida deliberação, a confrontar do norte com a Estrada da Charnequinha do sul com Bairro do Miranda, Ana da Silva Nicolau e outros, do nascente com José Bernardo de Oliveira Maluco, Henrique Lopes do Amaral e outro e José Francisco Maria Maldonado e do poente com Manuel Francisco Marques Mendes.
+Torna público que, por deliberação tomada em reunião do executivo municipal de 21 de Junho do ano em curso titulada pela proposta n.º 2609/00, foi aprovada a elaboração de um plano de pormenor a executar no prazo máximo de um ano, nos termos do artigo 74.º, n.º 1, do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, para uma propriedade com a área de 23 973 m2 sita na Estrada da Charnequinha, freguesia de Alto Estanqueiro/Jardia, deste concelho, melhor identificada na planta apensa à referida deliberação, a confrontar do norte com a Estrada da Charnequinha do sul com Bairro do Miranda, [nome] e outros, do nascente com [nome], [nome] e outro e [nome] e do poente com [nome].
 
 Mais torna público que se irá dar a devida publicidade no Diário da República e através da comunicação social, bem como conhecimento à Comissão de Coordenação da Região de Lisboa e Vale do Tejo (CCRLVT) para os efeitos previstos nos artigos 74.º, n.º 1, e 75.º, n.º 7, do aludido diploma legal.
 
 Para constar se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume.
 
-E eu, José António M. da Cunha, director do Departamento Administrativo e Financeiro, o subscrevo.
+E eu, [nome], director do Departamento Administrativo e Financeiro, o subscrevo.
 
 19 de Julho de 2000. - A Presidente da Câmara, Maria Amélia Antunes.

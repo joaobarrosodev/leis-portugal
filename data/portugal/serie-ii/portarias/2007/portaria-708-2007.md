@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3256327:por
 title: Portaria n.º 708/2007
 short_title: null
-summary: Promoção ao posto de COR do TCOR ENGEL 050020-J, Luís Filípe Basto Damásio
+summary: Promoção ao posto de COR do TCOR ENGEL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais ENGEL:
 
 Coronel:
 
-TCOR ENGEL Q 050020-J, Luís Filipe Basto Damásio - EMFA.
+TCOR ENGEL Q [número], [nome] - EMFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGEL 040476-E, Tomaz António Nunes de Campos, verificada em 4 de Junho de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGEL [número], [nome], verificada em 4 de Junho de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 4 de Junho de 2007.
 

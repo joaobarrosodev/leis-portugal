@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:796156:por
 title: Declaração de Rectificação n.º 1611/2011
 short_title: null
-summary: Rectificação da acumulação de funções privadas de João Patrício de Sousa e Alvim Bismark do Agro
+summary: Rectificação da acumulação de funções privadas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1611/2011
 
-Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 154, de 11 de Agosto de 2011, a deliberação (extracto) n.º 1496/2011, rectifica-se que onde se lê «foi ao Dr. João Patrício de Sousa e Alvim Bismarck do Agro, Assistente Graduado de Pediatria do mapa de pessoal deste Hospital, autorizada a acumulação de funções privadas, em consultório privado.» deve ler-se «foi ao Dr. João Patrício de Sousa e Alvim Bismark do Agro, assistente graduado de pediatria do mapa de pessoal deste Hospital, autorizada a acumulação de funções privadas, em consultório privado.».
+Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 154, de 11 de Agosto de 2011, a deliberação (extracto) n.º 1496/2011, rectifica-se que onde se lê «foi ao Dr. [nome], Assistente Graduado de Pediatria do mapa de pessoal deste Hospital, autorizada a acumulação de funções privadas, em consultório privado.» deve ler-se «foi ao Dr. [nome], assistente graduado de pediatria do mapa de pessoal deste Hospital, autorizada a acumulação de funções privadas, em consultório privado.».
 
 21 de Outubro de 2011. - O Administrador, Licínio Oliveira de Carvalho.
 

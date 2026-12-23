@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,27 +94,27 @@ validation:
 
 Lista unitária de ordenação final dos candidatos
 
-Para os devidos efeitos se faz público que no aviso n.º 16672/2010, publicado no Diário da República, 2.ª série, n.º 162, de 20 de Agosto de 2010, onde se lê «Em cumprimento do disposto no n.º 6 do artigo 36.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, torna-se pública a Lista unitária de ordenação final dos candidatos, referente ao procedimento concursal comum, que visa a constituição de relação jurídica de emprego público na modalidade de contrato de trabalho em funções públicas por tempo indeterminado com 1 Técnico Superior, na área de Engenharia Civil, aberto através do [Aviso n.º 5046/2010](https://diariodarepublica.pt/dr/detalhe/aviso/5046-2010-3054927), publicado no Diário da República, 2.ª série, n.º 48 de 10 de Março de 2010, a qual foi homologada por despacho do Sr. Vice-Presidente da Câmara em 5 de Agosto de 2010.
+Para os devidos efeitos se faz público que no aviso n.º 16672/2010, publicado no Diário da República, 2.ª série, n.º 162, de 20 de Agosto de 2010, onde se lê «Em cumprimento do disposto no n.º 6 do artigo 36.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, torna-se pública a Lista unitária de ordenação final dos candidatos, referente ao procedimento concursal comum, que visa a constituição de relação jurídica de emprego público na modalidade de contrato de trabalho em funções públicas por tempo indeterminado com 1 Técnico Superior, na área de Engenharia Civil, aberto através do [Aviso n.º 5046/2010](https://diariodarepublica.pt/dr/detalhe/aviso/5046-2010-3054927), publicado no Diário da República, 2.ª série, n.º 48 de 10 de Março de 2010, a qual foi homologada por despacho do Sr. [nome] em 5 de Agosto de 2010.
 
 Candidatos Aprovados:
 
-1.º Sandra Cristina dos Reis Figueira Sousa - 19,36 valores.
+1.º [nome] - 19,36 valores.
 
 Candidatos Excluídos:
 
-Ana Maria Dias Mourão Sousa Teixeira - a)
+[nome] - a)
 
-Ana Patrícia Taveira Louçano - a)
+[nome] - a)
 
-Eurico Manuel Martins Parreira - b)
+[nome] - b)
 
-Pedro Jorge Alfaiate Marto - a)
+[nome] - a)
 
-Ricardo Penedo Gonçalves - a)
+[nome] - a)
 
-Rute Alexandra Pereira de Azevedo - a)
+[nome] - a)
 
-Vânia Francisca Domingues Rocha - a)
+[nome] - a)
 
 a) Excluído(a) do procedimento concursal, por não comparecer à Prova de conhecimentos de forma escrita de natureza teórica.
 
@@ -122,23 +124,23 @@ A lista unitária de ordenação final dos candidatos encontra-se publicitada na
 
 Candidatos aprovados:
 
-1.º Sandra Cristina dos Reis Figueira Sousa - 19,36 valores.
+1.º [nome] - 19,36 valores.
 
 Candidatos excluídos:
 
-Ana Maria Dias Mourão Sousa Teixeira (a).
+[nome] (a).
 
-Ana Patrícia Taveira Louçano (a).
+[nome] (a).
 
-Eurico Manuel Martins Parreira (b).
+[nome] (b).
 
-Pedro Jorge Alfaiate Marto (a).
+[nome] (a).
 
-Ricardo Penedo Gonçalves (a).
+[nome] (a).
 
-Rute Alexandra Pereira de Azevedo (a).
+[nome] (a).
 
-Vânia Francisca Domingues Rocha (a).
+[nome] (a).
 
 (a) Excluído(a) do procedimento concursal, por não comparecer à prova de conhecimentos de forma escrita de natureza teórica.
 

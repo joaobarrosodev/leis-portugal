@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,23 +90,23 @@ Por ter saído com inexactidão o aviso n.º 3437/2010, publicado no Diário da 
 
 «[...] nomeei para júri do período experimental:
 
-Presidente - Dr.ª Joana Janeiro da Costa, chefe de divisão de Administração Geral.
+Presidente - Dr.ª [nome], chefe de divisão de Administração Geral.
 
-Vogal efectivo - Dr. Carlos Alberto Vieira Lima, chefe de divisão da Formação Contínua.
+Vogal efectivo - Dr. [nome], chefe de divisão da Formação Contínua.
 
-Vogal suplente - Dr.ª Isabel Domingues Branco Santos, técnica superior.»
+Vogal suplente - Dr.ª [nome], técnica superior.»
 
 deve ler-se:
 
 «[...] nomeei para júri do período experimental:
 
-Presidente - Dr. Nuno Marques Pereira, vice-presidente do conselho directivo; 1.º vogal efectivo - Dr.ª Joana Janeiro da Costa, chefe de divisão de Administração Geral.
+Presidente - Dr. [nome], vice-presidente do conselho directivo; 1.º vogal efectivo - Dr.ª [nome], chefe de divisão de Administração Geral.
 
-2.º vogal efectivo - Dr. Carlos Alberto Vieira Lima, chefe de divisão da Formação Contínua.
+2.º vogal efectivo - Dr. [nome], chefe de divisão da Formação Contínua.
 
-1.º vogal suplente - Dr.ª Isabel Domingues Branco Santos, técnica superior.
+1.º vogal suplente - Dr.ª [nome], técnica superior.
 
-2.º vogal suplente - Dr.ª Maria do Rosário Fonseca, técnica superior.»
+2.º vogal suplente - Dr.ª [nome], técnica superior.»
 
 31 de Março de 2010. - O Presidente do Conselho Directivo, Rui Manuel Leal Marqueiro.
 

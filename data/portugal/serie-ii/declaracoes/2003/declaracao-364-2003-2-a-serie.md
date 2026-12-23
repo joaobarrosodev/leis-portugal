@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 364/2003 (2.ª série)
 
-Declaração n.º 364/2003 (2.ª série). - Declara-se que o Dr. Joel Teixeira Frederico da Silveira renunciou ao mandato de membro da Alta Autoridade para a Comunicação Social, nos termos da alínea b) do artigo 14.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, com efeitos a partir de 20 do corrente mês.
+Declaração n.º 364/2003 (2.ª série). - Declara-se que o Dr. [nome] renunciou ao mandato de membro da Alta Autoridade para a Comunicação Social, nos termos da alínea b) do artigo 14.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, com efeitos a partir de 20 do corrente mês.
 
 13 de Novembro de 2003. - O Presidente, Armando Figueira Torres Paulo.

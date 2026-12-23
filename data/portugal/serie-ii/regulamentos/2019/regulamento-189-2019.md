@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -331,7 +333,7 @@ b) De abril a outubro, inclusive - das 08:00 às 20:00 horas;
 
 c) Fora do horário estabelecido, os cadáveres ficarão em depósito, aguardando a inumação dentro das horas regulamentares, salvos casos especiais, em que, com autorização do Presidente da Câmara Municipal de Vila Flor, poderão ser imediatamente inumados.
 
-d) Não estão sujeitos ao regime de horário referido no presente artigo os atos religiosos de caráter geral, nomeadamente celebrações dos Dias de Todos os Santos e dos Fiéis Defuntos.
+d) Não estão sujeitos ao regime de horário referido no presente artigo os atos religiosos de caráter geral, nomeadamente celebrações dos Dias de Todos os [nome].
 
 #### SECÇÃO II — Serviços
 

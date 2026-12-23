@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -795,7 +797,7 @@ Enquanto titular ou representante do titular dos dados pessoais, prestamos infor
 
 Confirmação de que os dados pessoais são objeto de tratamento:
 
-Sim Não
+[nome]
 
 Se SIM, no exercício do direito de acesso aos dados pessoais, prestamos as seguintes informações: Dados pessoais em tratamento:
 
@@ -811,19 +813,19 @@ Arquivístico para as Autarquias Locais.
 
 Os dados pessoais foram recolhidos junto do titular:
 
-Sim Não
+[nome]
 
 Se NÃO, foram cedidos à Junta de Freguesia de Aljezur por:
 
 Existem decisões automatizadas:
 
-Sim Não
+[nome]
 
 Se SIM prestamos informações úteis relativas à lógica subjacente, bem como a importância e as consequências previstas de tal tratamento para o titular dos dados:
 
 Existe a definição de perfis:
 
-Sim Não
+[nome]
 
 Se SIM prestamos informações úteis relativas à lógica subjacente, bem como a importância e as consequências previstas de tal tratamento para o titular dos dados:
 
@@ -833,7 +835,7 @@ Tem ainda o direito de apresentar reclamação à Autoridade de Controlo - Comis
 
 Direito de retificação:
 
-Sim Não
+[nome]
 
 Se SIM, foram retificados os seguintes dados:
 
@@ -841,7 +843,7 @@ Se NÃO, os motivos foram os seguintes:
 
 Direito à limitação do tratamento:
 
-Sim Não
+[nome]
 
 Se SIM, os fundamentos foram os seguintes:
 
@@ -849,7 +851,7 @@ Se NÃO, os fundamentos foram os seguintes:
 
 Comunicação aos destinatários da retificação ou apagamento ou limitação do tratamento dos dados pessoais.
 
-Sim Não
+[nome]
 
 Se SIM, quais os destinatários:
 
@@ -861,7 +863,7 @@ O (A) Funcionário (a)
 
 ## ANEXO I - C — Informação sobre o tratamento de dados e direitos dos titulares
 
-Responsável pelo tratamento de dados pessoais: Junta de Freguesia de Aljezur, com sede na Rua Capitão Salgueiro Maia - 8670-005 ALJEZUR, contactável através do Website www.jf-aljezur.pt ou correio eletrónico: geral@jf-aljezur.pt ou pelo Tel. 282 998 343, ou ainda presencialmente no horário de funcionamento da Junta de Freguesia de Aljezur.
+Responsável pelo tratamento de dados pessoais: Junta de Freguesia de Aljezur, com sede na Rua Capitão Salgueiro Maia - 8670-005 ALJEZUR, contactável através do Website www.jf-aljezur.pt ou correio eletrónico: geral@jf-aljezur.pt ou pelo Tel. [número], ou ainda presencialmente no horário de funcionamento da Junta de Freguesia de Aljezur.
 
 Encarregado de proteção de dados: O encarregado de proteção de dados da Junta de Freguesia de Aljezur, contactável através do correio eletrónico: protecaodedadospessoais@jf-aljezur.pt ou pelo telefone Finalidade do tratamento: A tramitação nos serviços, por exigência legal, de procedimentos administrativos ou contratuais seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 

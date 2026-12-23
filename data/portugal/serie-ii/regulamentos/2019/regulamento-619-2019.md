@@ -4,8 +4,7 @@ id: pt:dre:123737606:por
 title: Regulamento n.º 619/2019
 short_title: null
 summary: Regulamento de creditação de unidades curriculares dos ciclos de estudos em funcionamento nas unidades orgânicas
-  do Instituto Politécnico de Saúde do Norte - Escola Superior de Saúde do Vale do Ave e Escola Superior de Saúde do Vale
-  do Sousa
+  do Instituto Politécnico de Saúde do Norte - Escola Superior de Saúde do Vale do [nome] Superior de Saúde do Vale do Sousa
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +112,7 @@ A CESPU - Cooperativa de Ensino Superior Politécnico e Universitário, entidade
 
 Regulamento de Creditação de Unidades Curriculares do Instituto Politécnico de Saúde do Norte
 
-Por deliberação dos Conselhos Técnico-Científicos da Escola Superior de Saúde do Vale do Ave e da Escola Superior de Saúde do Vale do Sousa e do Conselho Académico do Instituto Politécnico de Saúde do Norte (adiante IPSN), aprovou-se o presente Regulamento de Creditação de Unidades Curriculares que estabelece as normas e procedimentos para a atribuição de creditação de unidades curriculares com vista ao prosseguimento de estudos para obtenção de grau académico ou diploma, conforme previsto no artigo 45.º- A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado e republicado no [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16-08.
+Por deliberação dos Conselhos Técnico-Científicos da Escola Superior de Saúde do Vale do [nome] Superior de Saúde do Vale do Sousa e do Conselho Académico do Instituto Politécnico de Saúde do Norte (adiante IPSN), aprovou-se o presente Regulamento de Creditação de Unidades Curriculares que estabelece as normas e procedimentos para a atribuição de creditação de unidades curriculares com vista ao prosseguimento de estudos para obtenção de grau académico ou diploma, conforme previsto no artigo 45.º- A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado e republicado no [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16-08.
 
 I - Disposições comuns
 

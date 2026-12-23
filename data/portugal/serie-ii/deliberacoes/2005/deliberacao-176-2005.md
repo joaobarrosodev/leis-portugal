@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ validation:
 
 # Deliberação n.º 176/2005
 
-Deliberação n.º 176/2005. - Nos termos e para os efeitos do disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, conjugado com o disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, e tendo por base o uso da faculdade conferida pelo Secretário de Estado Adjunto do Ministro da Saúde, a coberto do despacho n.º 27 271/2004, publicado no Diário da República, 2.ª série, n.º 304, de 30 de Dezembro de 2004, o conselho de administração do Hospital de Santa Luzia de Elvas deliberou, em 11 de Janeiro de 2005, delegar e subdelegar na pessoa da vogal executiva do seu conselho de administração, Dr.ª Rosa Maria Martinho Simões do Paço Salgueira, os poderes necessários para a prática dos seguintes actos:
+Deliberação n.º 176/2005. - Nos termos e para os efeitos do disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, conjugado com o disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, e tendo por base o uso da faculdade conferida pelo Secretário de Estado Adjunto do Ministro da Saúde, a coberto do despacho n.º 27 271/2004, publicado no Diário da República, 2.ª série, n.º 304, de 30 de Dezembro de 2004, o conselho de administração do Hospital de Santa Luzia de Elvas deliberou, em 11 de Janeiro de 2005, delegar e subdelegar na pessoa da vogal executiva do seu conselho de administração, Dr.ª [nome], os poderes necessários para a prática dos seguintes actos:
 
 Delegações:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3199000:por
 title: Regulamento n.º 483/2011
 short_title: null
-summary: Regulamento do «Prémio Solicitador Daniel Lopes Cardoso»
+summary: Regulamento do «Prémio Solicitador [nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,8 +75,7 @@ subjects:
 relationships:
 - type: repealed_by
   target: pt:dre:1828833:por
-  label: Revogado o Regulamento do «Prémio Solicitador Daniel Lopes Cardoso» pelo REGULAMENTO.127/2013.08.04.2013.CS, DR.IIS
-    [68] de 08.04.2013
+  label: Revogado o Regulamento do «Prémio Solicitador [nome]» pelo REGULAMENTO.127/2013.08.04.2013.CS, DR.IIS [68] de 08.04.2013
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/regulamento/127-2013-1828833
   date: '2013-04-08'
 article_structure:
@@ -93,15 +94,15 @@ validation:
 
 # Regulamento n.º 483/2011
 
-Regulamento do «Prémio Solicitador Daniel Lopes Cardoso»
+Regulamento do «Prémio Solicitador [nome]»
 
-1 - O prémio Solicitador Daniel Lopes Cardoso visa incentivar a criação de trabalhos literários, de carácter técnico, ou que se debrucem sobre a história, a ética e a deontologia dos Solicitadores Portugueses.
+1 - O prémio Solicitador [nome] visa incentivar a criação de trabalhos literários, de carácter técnico, ou que se debrucem sobre a história, a ética e a deontologia dos Solicitadores Portugueses.
 
 2 - O concurso é aberto bienalmente, nele podendo participar todos os Solicitadores, Solicitadores Estagiários e alunos de Cursos de Solicitadoria.
 
 3 - Os trabalhos devem ser apresentados em dois exemplares dactilografados, a dois espaços, em letra tipo 11, em folhas formato A4 numeradas, com um limite máximo de 125 páginas, sendo obrigatoriamente assinados sob pseudónimo não relacionável com o autor.
 
-4 - Os exemplares dos trabalhos têm de ser entregues, na secretaria do Conselho Geral da Câmara dos Solicitadores, até ao dia 30 de Junho do ano em causa em sobrescrito endereçado ao Presidente da Câmara dos Solicitadores, com a epígrafe: "Prémio Daniel Lopes Cardoso".
+4 - Os exemplares dos trabalhos têm de ser entregues, na secretaria do Conselho Geral da Câmara dos Solicitadores, até ao dia 30 de Junho do ano em causa em sobrescrito endereçado ao Presidente da Câmara dos Solicitadores, com a epígrafe: "Prémio [nome]".
 
 5 - No sobrescrito contendo os trabalhos o remetente só se pode identificar com o pseudónimo.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -418,7 +420,7 @@ A Câmara Municipal reserva-se o direito de solicitar aos estabelecimentos de en
 
 As bolsas concedidas ao abrigo do presente regulamento são cumuláveis com quaisquer outras bolsas de estudo de natureza social.
 
-### CAPÍTULO IV — PRÉMIO DE MÉRITO ESCOLAR "MARIA HELENA XAVIER RODRIGUES E MANUEL VIANA XAVIER RODRIGUES"
+### CAPÍTULO IV — PRÉMIO DE MÉRITO ESCOLAR "[nome]"
 
 ###### Artigo 28.º — Objeto
 
@@ -530,7 +532,7 @@ Sem prejuízo do disposto na lei geral sobre a matéria, as competências confer
 
 3 - No momento da recolha de dados junto dos titulares dos dados ou se a recolha não ocorrer junto dos titulares da primeira notificação ou ato processual realizado com os titulares após a recolha dos dados, devem ser prestados, por escrito e de modo comprovado, as seguintes informações aos titulares dos dados sobre o tratamento dos dados pessoais e sobre os seus direitos:
 
-a) O responsável pelo tratamento é o Município de Alandroal que poderá contactar através do telefone 268440040 ou do e-mail geral@cm-alandroal.pt;
+a) O responsável pelo tratamento é o Município de Alandroal que poderá contactar através do telefone [número] ou do e-mail geral@cm-alandroal.pt;
 
 b) O Município designou Encarregado de Proteção de Dados o qual poderá ser contacto através do e-mail dpo@cm-alandroal.pt;
 

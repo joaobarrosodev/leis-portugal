@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ A referida alteração por adaptação poderá ser consultada na Página de inte
 
 Deliberação
 
-A Câmara deliberou, com a ausência do Senhor Vereador José Miguel Ribeiro Oliveira e com a abstenção dos Senhores Vereadores Carlos Alberto Pinto e Adolfo Miguel Baptista Mesquita Nunes, nos termos da proposta, aprovar:
+A Câmara deliberou, com a ausência do Senhor [nome] e com a abstenção dos Senhores Vereadores [nome], nos termos da proposta, aprovar:
 
 a) Aprovar por Declaração, ao abrigo do artigo 121.º do RJIGT, a alteração por adaptação do PDM da Covilhã (4.º alteração) decorrente da Revogação do Plano de Pormenor dos Penedos Altos e do Plano de Pormenor da Palmeira, e que constitui a 4.ª Alteração do PDM da Covilhã, nos termos da proposta que consta do documento anexo;
 

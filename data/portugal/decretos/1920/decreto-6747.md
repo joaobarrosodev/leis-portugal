@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6747-1920-220320
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6747-1920-220320
+  content_url: https://files.diariodarepublica.pt/1s/1920/07/145e200/09130913.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:31:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d4e4bfbea70770580eeed85e16775ef8bb43186748413bc16c992d55465dcea6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:31:25Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6747
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/145e200/09130913.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/145e200/09130913.pdf)
+
+Com fundamento no artigo 11.º do decreto-lei n.º 5:519, de 8 de Maio de 1919, que organizou os serviços da éontabilidade pública, sob proposta do Ministro do Trabalho, e tendo ouvido o Conselho de Ministros: hei por bem decretar, nos termos do § 1.º do referido artigo 11.º daquele diploma, que do orçamento da despesa do Ministério do Trabalho para 1919-1920 sejam transferidas para 0 orçamento da despesa do mencionado Ministério, para o corrente ano económico, as importâncias abaixo designadas, na totalidade de 792.057$38, pela seguinte forma:
+
+O e
+
+Clusslficação , relativa aos orçamentos para os anos econômicos
+
+Desiguação Importâncias da despesa no orçamento transferidas . De por De para 1920-1921
+
+1919-1920 1920-1921 êsto diploma Capi-| Arti- | Capi-=| Artitulos | gos | tulos| gos
+
+13.º) — |11.º) — | Instituto de Seguros Sociais
+
+Obrigatórios e de Previdência Geral.
+
+29.º) —- |28.º) Despesas do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral, nos termos do decreto-lei n.º 5:640, de 10 de Maio de 1919. Para construção de um hospital de alienados em Coimbra. . .... 150.000$00
+
+Bairros Sociais
+
+Despesas de pessoal, material e outras relativas à construção dos bairros sociais. ... " 180.000$00
+
+Crise de trabalho
+
+Despesas de pessoal, material e outras relativas à crise de trabalho. . . .. . =g-. Despesas de pessoal, material é outras relativas à reconstrução do edifício
+
+. da Praça do Comércio des- truído pelo incêndio de 2 de Maio de 1919. . ... 250.000$00 Subsídios e. despesas de pessoal, material e outras relativas à crise de trabalho 6.000$00 a e
+
+Saúde pública
+
+'*o
+
+36.º | — | 340 Extinção do tifo exantemático e doutras epidemias 50.000$00 37.º| — 135º Para instalações de aquecimento nos hospitais do Estado +. .... Pera. 110.000$00 38.º] — 136º Para conclusão da construção da Maternidade de
+
+Lisboa +. ....c... 20.000$00 89º] — |37.º Para pagamento do vapor de serviço da Inspecção de Sanidade Maritima de
+
+Lisboa ..... cc... 18.057$33 19º] — |38º ,
+
+Para compra de um barco movido a gasoliua, destinado aus serviços sanitários do Pôrto de Lisboa. . 8.000$00
+
+5 o e 792.057$33 O presente docreto scrá rogistado na Direcção Gural da Contabilidade Pública c seguidamonto publicado no

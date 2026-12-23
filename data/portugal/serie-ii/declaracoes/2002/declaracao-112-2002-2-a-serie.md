@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ O presidente da Câmara explicou o teor da proposta.
 
 Verificaram-se as seguintes intervenções:
 
-José Luís Azevedo comentou a proposta, afirmando que se verifica a correcção de umas curvas com a introdução de outras e questionou as razões da presente proposta de alteração;
+[nome] comentou a proposta, afirmando que se verifica a correcção de umas curvas com a introdução de outras e questionou as razões da presente proposta de alteração;
 
-Juvenal Silva também questionou as razões da presente proposta;
+[nome] também questionou as razões da presente proposta;
 
-Álvaro Maio questionou quem é o proprietário que não foi expropriado e se a Câmara Municipal na devida altura não poderia ter exigido a realização da obra de harmonia com o Plano de Urbanização.
+[nome] questionou quem é o proprietário que não foi expropriado e se a Câmara Municipal na devida altura não poderia ter exigido a realização da obra de harmonia com o Plano de Urbanização.
 
 A todas as questões respondeu e prestou esclarecimentos o presidente da Câmara.
 

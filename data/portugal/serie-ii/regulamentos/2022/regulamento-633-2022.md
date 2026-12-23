@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -364,7 +366,7 @@ ii) A Concessão a Termo termina no momento da morte da pessoa em nome da qual e
 
 b) Concessão Perpétua: A sepultura fica averbada em nome do requerente ou requerentes a título perpétuo.
 
-4 - A Concessão a Termo ou Perpétua de Sepulturas do geral podem ser suspensas em caso de manifesta necessidade de espaço para novas inumações.
+4 - A Concessão a Termo ou [nome] do geral podem ser suspensas em caso de manifesta necessidade de espaço para novas inumações.
 
 5 - Logo que seja decidida uma exumação, a Junta de Freguesia fará publicar avisos convidando os interessados a acordarem com os serviços do cemitério, no prazo de 30 dias, quanto à data em que aquela terá lugar e sobre o destino das ossadas.
 

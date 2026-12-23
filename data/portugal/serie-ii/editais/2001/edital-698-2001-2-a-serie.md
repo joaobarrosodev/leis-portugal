@@ -86,6 +86,6 @@ validation:
 
 # Edital n.º 698/2001 (2.ª série)
 
-Edital n.º 698/2001 (2.ª série). - Para os devidos e legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 24 de Setembro do corrente e com efeitos a partir da mesma data, e ao abrigo do artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e no artigo 11.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, foi levantada a suspensão da inscrição da Dr.ª Marta Patrício (cédula profissional n.º 12651 L), tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 698/2001 (2.ª série). - Para os devidos e legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 24 de Setembro do corrente e com efeitos a partir da mesma data, e ao abrigo do artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e no artigo 11.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, foi levantada a suspensão da inscrição da Dr.ª [nome] (cédula profissional n.º [número]), tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 4 de Outubro de 2001. - O Bastonário, António Pires de Lima.

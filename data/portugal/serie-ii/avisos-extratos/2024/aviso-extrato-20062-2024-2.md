@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:887093166:por
 title: Aviso (extrato) n.º 20062/2024/2
 short_title: null
-summary: Designação da licenciada Célia Maria dos Santos Falacho no cargo de direção intermédia de 3.º grau, chefe de serviço
-  da Secção de Fiscalização Municipal, em regime de comissão de serviço.
+summary: Designação da licenciada [nome] no cargo de direção intermédia de 3.º grau, chefe de serviço da Secção de Fiscalização
+  Municipal, em regime de comissão de serviço.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ validation:
 
 # Aviso (extrato) n.º 20062/2024/2
 
-Nos termos e para os efeitos previstos no n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação (EPD), aplicável à Administração Local por força do artigo 1.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, faz-se público que foi designada a Licenciada Célia Maria dos Santos Falacho, ao abrigo do n.º 9 da citada disposição legal, em regime de comissão de serviço no cargo de Chefe de Serviço da Secção de Fiscalização Municipal do mapa de pessoal do Município da Guarda, na sequência da proposta do Júri do Procedimento de Seleção designado para proceder ao recrutamento para o cargo de direção intermédia de 3.º grau supra referido, aberto por aviso publicitado na Bolsa de Emprego Público (BEP) com o código OE202405/0182, no Diário da República, 2.ª série n.º 88, [Aviso (extrato) n.º 9616/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/9616-2024-863762326) de 07/05/2024 e no Jornal o Público de 06/05/2024, com efeitos a 01 de setembro de 2024, por ter revelado um perfil adequado e pretendido para a prossecução das atribuições e competências do referido cargo.
+Nos termos e para os efeitos previstos no n.º 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação (EPD), aplicável à Administração Local por força do artigo 1.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, faz-se público que foi designada a Licenciada [nome], ao abrigo do n.º 9 da citada disposição legal, em regime de comissão de serviço no cargo de Chefe de Serviço da Secção de Fiscalização Municipal do mapa de pessoal do Município da Guarda, na sequência da proposta do Júri do Procedimento de Seleção designado para proceder ao recrutamento para o cargo de direção intermédia de 3.º grau supra referido, aberto por aviso publicitado na Bolsa de Emprego Público (BEP) com o código OE202405/0182, no Diário da República, 2.ª série n.º 88, [Aviso (extrato) n.º 9616/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/9616-2024-863762326) de 07/05/2024 e no Jornal o Público de 06/05/2024, com efeitos a 01 de setembro de 2024, por ter revelado um perfil adequado e pretendido para a prossecução das atribuições e competências do referido cargo.
 
 Nota Relativa ao Currículo Académico e Profissional da Designada:
 
 Dados Pessoais:
 
-Nome: Célia Maria dos Santos Falacho.
+Nome: [nome].
 
-Data de Nascimento: 26 de dezembro de 1978.
+Data de Nascimento: [data].
 
 Formação Académica:
 
@@ -135,7 +137,7 @@ Plano de Prevenção de Riscos de Corrupção e Infrações Conexas, promovida p
 
 Curso de Acesso à Carreira Especial de Inspeção promovido pela ASAE (2020);
 
-Seminar on Food Safety Management for Eurasian Countries, ministrado pelo Ministério do Comércio e pelo China Nacional Research Institute of Food and Fermentation Industries Corporation Limited - CNRIFFI, Pequim, República Popular da China (2019);
+Seminar on Food Safety Management for [nome], ministrado pelo Ministério do Comércio e pelo [nome] Research Institute of Food and [nome] - CNRIFFI, Pequim, República Popular da China (2019);
 
 Diversas ações promovidas pelo Instituto Nacional de Administração (2017 a 2022), pela BTSF - Academy Online Course Certificate (2017 a 2020) e pela CEPOL - Learning Management System, European Union Agency for Law Enforcement Training (2017 a 2020).
 

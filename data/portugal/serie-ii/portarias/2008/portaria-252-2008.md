@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2201749:por
 title: Portaria n.º 252/2008
 short_title: null
-summary: Nomeação do segundo-cabo Mário Manuel Caixeirinho Nogueira
+summary: Nomeação do segundo-cabo [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 252/2008
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Tenente-general Adjunto do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, 8.º, n.º 1, e 10.º, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e [Portaria n.º 390/2002](https://diariodarepublica.pt/dr/detalhe/portaria/390-2002-303379) (2.ª série), de 6 de Fevereiro, nomear o Segundo-cabo RC (05333198) Mário Manuel Caixeirinho Nogueira, para o cargo de "Auxiliar" do sub-registo e Órgãos de Apoio Geral da Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, em substituição do Cabo-adjunto MMT RC (128459-C) Luciano Fernandes do Amaral, que fica exonerado do referido cargo pela presente portaria na data em que a praça agora nomeada assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Tenente-general Adjunto do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, 8.º, n.º 1, e 10.º, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e [Portaria n.º 390/2002](https://diariodarepublica.pt/dr/detalhe/portaria/390-2002-303379) (2.ª série), de 6 de Fevereiro, nomear o Segundo-cabo RC ([número]) [nome], para o cargo de "Auxiliar" do sub-registo e Órgãos de Apoio Geral da Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, em substituição do Cabo-adjunto MMT RC ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que a praça agora nomeada assuma funções.
 
 Nos termos do artigo 8.º, n.º 1, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste o decurso normal da mesma.
 

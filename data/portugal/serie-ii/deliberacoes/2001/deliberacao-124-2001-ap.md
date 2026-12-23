@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 124/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 14 de Dezembro de 2000:
 
-Nazaré do Carmo Lopes dos Santos Domingues, técnica superior de serviço social de 1.ª classe, da carreira de técnico superior de serviço social do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, técnica superior de serviço social principal, da mesma carreira do quadro de pessoal deste Hospital, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
+[nome], técnica superior de serviço social de 1.ª classe, da carreira de técnico superior de serviço social do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, técnica superior de serviço social principal, da mesma carreira do quadro de pessoal deste Hospital, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
 
-Maria da Conceição Alves Cardoso, fisioterapeuta de 1.ª classe, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, fisioterapeuta principal, da mesma carreira do quadro de pessoal deste Hospital, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
+[nome], fisioterapeuta de 1.ª classe, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, fisioterapeuta principal, da mesma carreira do quadro de pessoal deste Hospital, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
 
-José Augusto Henriques Mota e António de Jesus Correia Feliciano, auxiliares de apoio e vigilância do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados, precedendo concurso público, encarregados de sector de aprovisionamento e vigilância, da carreira de pessoal dos serviços gerais do quadro de pessoal deste Hospital, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
+[nome], auxiliares de apoio e vigilância do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados, precedendo concurso público, encarregados de sector de aprovisionamento e vigilância, da carreira de pessoal dos serviços gerais do quadro de pessoal deste Hospital, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

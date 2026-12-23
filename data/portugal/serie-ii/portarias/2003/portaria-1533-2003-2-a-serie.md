@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1533/2003 (2.ª série)
 
-Portaria n.º 1533/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, exonerar o sargento-ajudante CE (117768) Manuel Baltazar Roque do cargo de secretário da Secção de Coordenação na Célula de Planeamento da UEO, em Bruxelas, reino da Bélgica, cargo para o qual foi nomeado pela portaria n.º 438/99 (2.ª série), de 14 de Abril, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 99, de 28 de Abril de 1999.
+Portaria n.º 1533/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, exonerar o sargento-ajudante CE ([número]) [nome] do cargo de secretário da Secção de Coordenação na Célula de Planeamento da UEO, em Bruxelas, reino da Bélgica, cargo para o qual foi nomeado pela portaria n.º 438/99 (2.ª série), de 14 de Abril, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 99, de 28 de Abril de 1999.
 
 A presente portaria produz efeitos desde 1 de Agosto de 2002. (Isenta de visto do Tribunal de Contas.)
 

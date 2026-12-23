@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais PA:
 
 ALF:
 
-ASPOFG PA (060409-H) Francisco José de Almeida Filipe, BA 6.
+ASPOFG PA ([número]) [nome], BA 6.
 
-ASPOFG PA (057245-E) Francisco António Marreiros Bernardo, BA 4.
+ASPOFG PA ([número]) [nome], BA 4.
 
 ALF GRAD TEN:
 
-TEN PA (120320-H) Sérgio Rafael Soares Agostinho, BA 5.
+TEN PA ([número]) [nome], BA 5.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 

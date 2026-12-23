@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 1324/2002 (2.ª série)
 
-Portaria n.º 1324/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército exonerar, nos termos do disposto na alínea f) do artigo 238.º do Código de Justiça Militar, do cargo de juiz presidente do 2.º Tribunal Militar Territorial do Porto, o COR INF (NIM 05754164) José Adelino Mota e Castro Carneiro, com efeitos desde 29 de Agosto de 2002, data em que transita para a situação de reserva, por ter atingido o limite de idade estabelecido para o respectivo posto, nos termos do disposto na alínea a) do artigo 153.º do Estatuto dos Militares das Forças Armadas.
+Portaria n.º 1324/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército exonerar, nos termos do disposto na alínea f) do artigo 238.º do Código de Justiça Militar, do cargo de juiz presidente do 2.º Tribunal Militar Territorial do Porto, o COR INF (NIM [número]) [nome], com efeitos desde 29 de Agosto de 2002, data em que transita para a situação de reserva, por ter atingido o limite de idade estabelecido para o respectivo posto, nos termos do disposto na alínea a) do artigo 153.º do Estatuto dos Militares das Forças Armadas.
 
 30 de Julho de 2002. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

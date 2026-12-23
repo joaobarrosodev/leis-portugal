@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1468039:por
 title: Deliberação n.º 831/2007
 short_title: null
-summary: Nomeação do procurador-geral-adjunto licenciado Francisco Teodósio Jacinto como inspector do Ministério Público
+summary: Nomeação do procurador-geral-adjunto licenciado [nome] como inspector do Ministério Público
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 831/2007
 
-Por deliberação do conselho superior do Ministério Público de 27 de Abril de 2007, foi o procurador-geral adjunto licenciado Francisco Teodósio Jacinto nomeado, em comissão de serviço, inspector do Ministério Público. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho superior do Ministério Público de 27 de Abril de 2007, foi o procurador-geral adjunto licenciado [nome] nomeado, em comissão de serviço, inspector do Ministério Público. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Abril de 2007. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Assim, nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 3/2004](htt
 
 1.1.1 - Direção de Serviços de Formação e Qualificação;
 
-1.2 - Vogal do Conselho Diretivo, Mestre António Abel Carreira da Silva:
+1.2 - Vogal do Conselho Diretivo, Mestre [nome]:
 
 1.2.1 - Direção de Conhecimento, Inovação e Desenvolvimento;
 
@@ -125,15 +127,15 @@ Assim, nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 3/2004](htt
 
 1.2.3 - Presidência do Conselho Editorial do INA, por delegação da Presidente do Conselho Diretivo;
 
-1.3 - Vogal do Conselho Diretivo, Mestre Miguel Martins Agrochão:
+1.3 - Vogal do Conselho Diretivo, Mestre [nome]:
 
 1.3.1 - Direção de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais.
 
 2 - Em matéria de suplência dos membros do Conselho Diretivo observa-se o seguinte:
 
-2.1 - A Presidente do Conselho Diretivo é substituída nos termos do n.º 3 do artigo 19.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, pelo Vogal do Conselho Diretivo Mestre Miguel Martins Agrochão;
+2.1 - A Presidente do Conselho Diretivo é substituída nos termos do n.º 3 do artigo 19.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, pelo Vogal do Conselho Diretivo Mestre [nome];
 
-2.2 - O Vogal do Conselho Diretivo Mestre Miguel Martins Agrochão é substituído pelo Vogal Mestre António Abel Carreira da Silva.
+2.2 - O Vogal do Conselho Diretivo Mestre [nome] é substituído pelo Vogal Mestre [nome].
 
 2.3 - Nas ausências, faltas e impedimentos de um dos Vogais do Conselho Diretivo, a sua suplência é assegurada pela Presidente do Conselho Diretivo, incluindo o exercício das competências ora delegadas.
 
@@ -167,7 +169,7 @@ Assim, nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 3/2004](htt
 
 3.6 - Todas as competências previstas no Despacho n.º 8826/2024, publicado no Diário da República, 2.ª série, n.º 152, de 7 de agosto.
 
-4 - São ainda delegadas no Vogal do Conselho Diretivo Mestre Miguel Martins Agrochão, as seguintes competências:
+4 - São ainda delegadas no Vogal do Conselho Diretivo Mestre [nome], as seguintes competências:
 
 4.1 - Promover a elaboração, monitorização e controlo dos instrumentos de gestão financeiros do INA, I. P., nomeadamente o Orçamento e Conta de Gerência;
 
@@ -205,7 +207,7 @@ Assim, nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 3/2004](htt
 
 5.1.3 - Proceder ao controlo efetivo da assiduidade, pontualidade e cumprimento do período normal de trabalho, justificar e considerar injustificadas faltas do pessoal dos trabalhadores da Direção a seu cargo.
 
-5.2 - Na Diretora da Direção de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais, Dra. Susana Alexandra de Almeida Martins, os poderes para a prática de atos respeitantes às matérias que se passam a indicar:
+5.2 - Na Diretora da Direção de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais, Dra. [nome], os poderes para a prática de atos respeitantes às matérias que se passam a indicar:
 
 5.2.1 - Autorizar, decidir, contratar, adjudicar a realização de despesas com a aquisição de bens e serviços, até ao limite de 5.000 euros (cinco mil euros);
 

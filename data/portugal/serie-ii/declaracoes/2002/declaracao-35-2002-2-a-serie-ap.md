@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 35/2002 (2.ª série) - AP. - Por despachos dos conselhos de administração do Hospital de São Teotónio - Viseu e do Hospital de Cândido de Figueiredo, de Tondela, de 29 de Maio, de 20 de Junho e de 8 de Outubro de 2002, respectivamente:
 
-Francisco José Martins e Sousa, Sandra Isabel Pereira dos Santos e José Amadeu Martins Marques, técnicos de diagnóstico e terapêutica de 2.ª classe da área de radiologia do quadro de pessoal do Hospital de São Teotónio - Viseu - autorizada a acumulação de funções em regime de dezoito horas semanais no Hospital de Cândido de Figueiredo, Tondela, com efeitos reportados a 15 de Maio e a 1 de Agosto de 2002, respectivamente, por um período de um ano, sendo a remuneração proporcional. (Não carece de fiscalização do Tribunal de Contas.)
+[nome], [nome], técnicos de diagnóstico e terapêutica de 2.ª classe da área de radiologia do quadro de pessoal do Hospital de São Teotónio - Viseu - autorizada a acumulação de funções em regime de dezoito horas semanais no Hospital de Cândido de Figueiredo, Tondela, com efeitos reportados a 15 de Maio e a 1 de Agosto de 2002, respectivamente, por um período de um ano, sendo a remuneração proporcional. (Não carece de fiscalização do Tribunal de Contas.)
 
 9 de Outubro de 2002. - O Administrador-Delegado, José Manuel Lopes Martins.

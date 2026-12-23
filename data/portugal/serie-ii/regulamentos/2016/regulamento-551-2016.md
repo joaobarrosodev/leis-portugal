@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74605278:por
 title: Regulamento n.º 551/2016
 short_title: null
-summary: Regulamento do Museu Hebraico Sahar Hassamaim - Portas do Céu
+summary: Regulamento do Museu [nome] - Portas do Céu
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ validation:
 
 # Regulamento n.º 551/2016
 
-Regulamento do Museu Hebraico Sahar Hassamaim - Portas Do Céu
+Regulamento do Museu [nome] - Portas Do Céu
 
-José Manuel Cabral Dias Bolieiro, Presidente da Câmara Municipal de Ponta Delgada, torna público, para os devidos efeitos e conforme o preceituado no artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Ponta Delgada, em sessão ordinária de 28 de abril de 2016, aprovou o Regulamento do Museu Hebraico Sahar Hassamaim - Portas Do Céu.
+José Manuel Cabral Dias Bolieiro, Presidente da Câmara Municipal de Ponta Delgada, torna público, para os devidos efeitos e conforme o preceituado no artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Ponta Delgada, em sessão ordinária de 28 de abril de 2016, aprovou o Regulamento do Museu [nome] - Portas Do Céu.
 
 19 de maio de 2016. - O Presidente da Câmara, José Manuel Cabral Dias Bolieiro.
 
-Regulamento do Museu Hebraico Sahar Hassamaim - Portas Do Céu
+Regulamento do Museu [nome] - Portas Do Céu
 
 Nota justificativa
 
@@ -111,17 +113,17 @@ Nos termos do artigo 99.º do Código do Procedimento Administrativo, aprovado p
 
 Registe-se ainda que, tendo sido publicado em 19 de fevereiro de 2016, ao abrigo do n.º 1 do artigo 98.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Aviso de determinação do início do procedimento do estabelecimento do presente Regulamento, não houve a constituição de interessados prevista em tal articulado, nem foram apresentados quaisquer contributos por cidadãos.
 
-Regulamento do Museu Hebraico Sahar Hassamaim - Portas Do Céu
+Regulamento do Museu [nome] - Portas Do Céu
 
 ### Capítulo I — Disposições Gerais
 
 ###### Artigo 1.º — Designação
 
-O atual Núcleo Museológico e Cultural de Ponta Delgada passa a adotar a designação "Museu Hebraico Sahar Hassamaim - Portas do Céu".
+O atual Núcleo Museológico e Cultural de Ponta Delgada passa a adotar a designação "Museu [nome] - Portas do Céu".
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-O presente regulamento determina as regras relativas à estrutura, gestão, funcionamento e fruição do Museu Hebraico Sahar Hassamaim - Portas do Céu, adiante enunciado por Museu.
+O presente regulamento determina as regras relativas à estrutura, gestão, funcionamento e fruição do Museu [nome] - Portas do Céu, adiante enunciado por Museu.
 
 ###### Artigo 3.º — Conceito
 
@@ -131,7 +133,7 @@ O Museu é uma valência cultural da Câmara Municipal de Ponta Delgada de cará
 
 1 - O Museu situa-se na Rua do Brum, n.º 16, na cidade de Ponta Delgada.
 
-2 - O Museu integra a antiga casa e sinagoga Sahar Hassamaim - Portas do Céu.
+2 - O Museu integra a antiga casa e sinagoga [nome] - Portas do Céu.
 
 ###### Artigo 5.º — Objetivos
 

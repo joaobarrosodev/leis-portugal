@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5194-1928-650772
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5194-1928-650772
+  content_url: https://files.diariodarepublica.pt/1s/1928/02/02900/02570257.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:04:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ed9094ad4c0b6661e6ffbd0b0ea07dcd792af00b8449745420402477a172472
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:04:00Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5194
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/02900/02570257.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/02900/02570257.pdf)
+
+Manda o Govêrno da República Portnguesa, pelo Ministro da Justiça e dos Cultos, que, nos termos dos, artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho . de 1926, sejam entregues, em uso e administração, à corporação encarregada do culto católico na freguesia de Vila Cais, concelho de Amarante, distrito do Pôrto, o edifício da igreja paroquial da mesma freguesia, suas dependências, móveis, paramentos, alfaias, vasos sagrados e imagens, e a antiga residência paroquial; com o quintal ou logradouro contíguo, tudo oportunamente arrolado por efeito da lei de 20 de Abril de 1911, de-“vendo à cntrega ser efectuada pelas entidades em cujo poder, guarda ou administração êsses bens se encontram actualmente, com intervenção do administrador do concelho, observando-se o disposto na portaria n.º 1:244, de 4 de Março de 1918, e declarando a corporação cultual de que se trata, no competento auto do entrega, que se responsabiliza pelas despesas anuais com a guarda, consorvação, reparação e seguro, em nome do Estado, dos mesmos bens.
+
+toses. previstas no § 2.º do artigo 11.º o no artigo 13.º do citado decreto n.º 11:887.
+
+Paços do Govêrno da República, 2 de Fevereiro de 1928. — O Ministro da Justiça e dos Cultos, Manuel Rodrigues Júnior.

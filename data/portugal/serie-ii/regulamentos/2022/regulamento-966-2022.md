@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,9 +144,9 @@ Tipologicamente, estamos na presença de um museu de território, direcionado pa
 
 O processo de formação do MTB coincide com o dealbar do século XXI e integra-se no movimento de maior sensibilização e valorização do património cultural que vem marcando a atuação das autarquias nas últimas décadas e que ficou patente no surgimento de museus municipais um pouco por todo o país. Neste panorama, o MTB pretende concretizar um projeto museológico rigoroso e coerente, direcionado para a disponibilização de uma oferta cultural de qualidade e para a promoção do desenvolvimento sustentável da região.
 
-O projeto museológico foi desenvolvido entre os anos de 2001 e 2010, no seguimento de uma campanha de recolha de objetos etnográficos junto da comunidade local. Em 2004, iniciaram-se as obras de adaptação do Solar de Santa Ana, no núcleo antigo da cidade de Tondela, para receber a exposição permanente e outras valências do Museu, como a Sala de Exposições Temporárias, o Auditório, o Centro de Documentação e vários gabinetes técnicos. O projeto foi criado pelo arquiteto António Manuel Latino Tavares, com a colaboração do arquiteto Sebastian Vilhena de Oliveira. O espaço seria inaugurado em 2009, assistindo-se, logo no ano seguinte, à inauguração do discurso expositivo.
+O projeto museológico foi desenvolvido entre os anos de 2001 e 2010, no seguimento de uma campanha de recolha de objetos etnográficos junto da comunidade local. Em 2004, iniciaram-se as obras de adaptação do Solar de Santa Ana, no núcleo antigo da cidade de Tondela, para receber a exposição permanente e outras valências do Museu, como a Sala de Exposições Temporárias, o Auditório, o Centro de Documentação e vários gabinetes técnicos. O projeto foi criado pelo arquiteto [nome], com a colaboração do arquiteto [nome]. O espaço seria inaugurado em 2009, assistindo-se, logo no ano seguinte, à inauguração do discurso expositivo.
 
-Acresce dizer que o referido Solar, concluído entre 1739 e 1740, a expensas do clérigo Alexandre Marques do Valle (1699-1762), integra a casa nobre residencial e uma capela particular, consagrada a Santa Ana. O imóvel foi adquirido pelo Município de Tondela em 1983, tendo ali funcionado, a partir de 1988, a Biblioteca Municipal Tomaz Ribeiro. A 11 de abril de 2006, a Autarquia procedeu à classificação do Solar de Santa Ana como Imóvel de Interesse Municipal, avançando-se, em 2018, para o procedimento de reclassificação como Monumento de Interesse Público.
+Acresce dizer que o referido Solar, concluído entre 1739 e 1740, a expensas do clérigo [nome] (1699-1762), integra a casa nobre residencial e uma capela particular, consagrada a Santa Ana. O imóvel foi adquirido pelo Município de Tondela em 1983, tendo ali funcionado, a partir de 1988, a Biblioteca Municipal Tomaz Ribeiro. A 11 de abril de 2006, a Autarquia procedeu à classificação do Solar de Santa Ana como Imóvel de Interesse Municipal, avançando-se, em 2018, para o procedimento de reclassificação como Monumento de Interesse Público.
 
 Seguindo as funções museológicas definidas pelo Conselho Internacional de Museus (ICOM) e pela Lei-Quadro dos Museus Portugueses, a missão, a vocação e os objetivos que norteiam o MTB são: investigar, recolher, conservar, documentar e divulgar, através de uma sistemática ação educativa, o património cultural do território concelhio. A sua atuação é multidisciplinar, pois multidisciplinares são as características geográficas e humanas que o marcam.
 
@@ -156,13 +158,13 @@ Paralelamente, o MTB pretende fomentar uma política cultural de descentralizaç
 
 a) As Reservas Museológicas, instaladas no Solar dos Almiros (atual União das Freguesias de Tondela e Nandufe). O edifício foi oferecido à Junta de Freguesia, a qual acordou com o Município de Tondela a recuperação do mesmo e posterior afetação para fins museológicos. Foram as primeiras instalações do MTB, inauguradas em 2005. Este espaço reflete claramente uma estratégia assente nas funções de investigação, de inventariação, de conservação e de reserva, essenciais à formação e à continuidade de um projeto cultural rigoroso;
 
-b) A Anta da Arquinha da Moura, situada na freguesia de Lajeosa do Dão. Trata-se de um monumento funerário com mais de 5 mil anos de idade, constituindo assim um dos vestígios mais antigos da presença humana no território do atual concelho. É um testemunho notável do megalitismo e possui pinturas rupestres em alguns esteios da sua câmara. Durante as escavações arqueológicas ali realizadas, foi recolhido um conjunto numeroso de objetos líticos e cerâmicos, bem como cerca de centena e meia de ossadas humanas. O monumento está classificado como Imóvel de Interesse Público desde 2002;
+b) A [nome], situada na freguesia de Lajeosa do Dão. Trata-se de um monumento funerário com mais de 5 mil anos de idade, constituindo assim um dos vestígios mais antigos da presença humana no território do atual concelho. É um testemunho notável do megalitismo e possui pinturas rupestres em alguns esteios da sua câmara. Durante as escavações arqueológicas ali realizadas, foi recolhido um conjunto numeroso de objetos líticos e cerâmicos, bem como cerca de centena e meia de ossadas humanas. O monumento está classificado como Imóvel de Interesse Público desde 2002;
 
 c) A Estela-menir de Caparrosa, localizada junto à Estrada Nacional 228, na fronteira entre os concelhos de Tondela e Viseu (atual União das Freguesias de Caparrosa e Silvares). Este monumento megalítico, constituído por um grande monólito de granito erguido pelo Homem pré-histórico algures entre finais do V milénio ou inícios do IV milénio a.C., distingue-se pela sua imponência e por apresentar todas as faces decoradas com gravuras. O monumento está classificado como Imóvel de Interesse Público desde 1997;
 
-d) A Estação de Arte Rupestre de Molelinhos, situada no lugar de Carvalheira, freguesia de Molelos. Identificada em 1932 pelo médico e arqueólogo António Almiro do Vale, esta Estação é constituída por seis painéis de xisto, adornados com dezenas de gravuras feitas por picotagem, abrasão e incisão, representando sobretudo armas, foices, motivos vegetalistas e figuras geométricas. As gravuras rupestres estão classificadas como Imóvel de Interesse Público desde 1992;
+d) A Estação de Arte Rupestre de Molelinhos, situada no lugar de Carvalheira, freguesia de Molelos. Identificada em 1932 pelo médico e arqueólogo [nome], esta Estação é constituída por seis painéis de xisto, adornados com dezenas de gravuras feitas por picotagem, abrasão e incisão, representando sobretudo armas, foices, motivos vegetalistas e figuras geométricas. As gravuras rupestres estão classificadas como Imóvel de Interesse Público desde 1992;
 
-e) O núcleo Ambientes do Ar, localizado na União das Freguesias de Caparrosa e Silvares. Tendo por base um conjunto de moinhos hidráulicos existente junto à aldeia serrana de Souto Bom, este polo museológico foi concebido como um centro de educação e de investigação, nos âmbitos ambiental e patrimonial. Do total dos moinhos que se alinham ao longo da ribeira da Pena e que acompanham a encosta íngreme, foram requalificados sete, quer ao nível da sua estrutura (ainda que preservando a traça original), quer ao nível dos acessos (tendo sido ligados entre si por plataformas de madeira). Cada moinho foi apetrechado com equipamento pedagógico diferente, apelando à descoberta do Universo, da Natureza e das energias renováveis.
+e) O núcleo Ambientes do Ar, localizado na União das Freguesias de Caparrosa e Silvares. Tendo por base um conjunto de moinhos hidráulicos existente junto à aldeia serrana de [nome], este polo museológico foi concebido como um centro de educação e de investigação, nos âmbitos ambiental e patrimonial. Do total dos moinhos que se alinham ao longo da ribeira da Pena e que acompanham a encosta íngreme, foram requalificados sete, quer ao nível da sua estrutura (ainda que preservando a traça original), quer ao nível dos acessos (tendo sido ligados entre si por plataformas de madeira). Cada moinho foi apetrechado com equipamento pedagógico diferente, apelando à descoberta do Universo, da Natureza e das energias renováveis.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -262,7 +264,7 @@ g) Instalações sanitárias.
 
 a) As Reservas Museológicas;
 
-b) A Anta da Arquinha da Moura;
+b) A [nome];
 
 c) A Estela-menir de Caparrosa;
 
@@ -276,13 +278,13 @@ e) O núcleo Ambientes do Ar.
 
 2 - As Reservas Museológicas, instaladas no Solar dos Almiros, localizam-se no centro da povoação de Nandufe, junto à igreja, sendo as coordenadas geográficas 40.542245º (latitude) e -8.076553º (longitude).
 
-3 - A Anta da Arquinha da Moura situa-se num caminho vicinal que parte da estrada de ligação entre Ferreirós e Lajeosa do Dão, sendo as coordenadas geográficas 40.508408º (latitude) e -8.008731º (longitude).
+3 - A [nome] situa-se num caminho vicinal que parte da estrada de ligação entre Ferreirós e Lajeosa do Dão, sendo as coordenadas geográficas 40.508408º (latitude) e -8.008731º (longitude).
 
 4 - A Estela-menir de Caparrosa localiza-se numa berma da Estrada Nacional 228, junto à povoação de Caparrosa, sendo as coordenadas geográficas 40.633136º (latitude) e -8.085511º (longitude).
 
 5 - A Estação de Arte Rupestre de Molelinhos localiza-se no lugar de Carvalheira, na freguesia de Molelos, sendo as coordenadas geográficas 40.503854º (latitude) e -8.132255º (longitude).
 
-6 - O núcleo Ambientes do Ar situa-se na Estrada Municipal 623, nas proximidades da aldeia de Souto Bom, sendo as coordenadas geográficas 40.631390º (latitude) e -8.110168º (longitude).
+6 - O núcleo Ambientes do Ar situa-se na Estrada Municipal 623, nas proximidades da aldeia de [nome], sendo as coordenadas geográficas 40.631390º (latitude) e -8.110168º (longitude).
 
 ###### Artigo 9.º — Contactos
 
@@ -292,7 +294,7 @@ a) Endereço postal: Museu Terras de Besteiros, Solar de Santa Ana, Rua Dr. Sim�
 
 b) Endereço eletrónico: museu.terras.besteiros@cm-tondela.pt;
 
-c) Telefone: (+351) 232 811 125.
+c) Telefone: (+351) [número].
 
 2 - Para contactos relativos aos polos museológicos, devem utilizar-se as vias referidas no número anterior.
 
@@ -346,7 +348,7 @@ b) Evoca os virotes utilizados pelos besteiros no municionamento da besta, uma a
 
 1 - O Solar de Santa Ana, onde está instalado o núcleo-sede do MTB, está classificado como Imóvel de Interesse Municipal desde 2006, encontrando-se em processo de reclassificação como Monumento de Interesse Público.
 
-2 - A Anta da Arquinha da Moura está classificada desde 2002 como Imóvel de Interesse Público ([Decreto n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/decreto/5-2002-278071), publicado no Diário da República, 1.ª série-B, n.º 42, de 19 de fevereiro).
+2 - A [nome] está classificada desde 2002 como Imóvel de Interesse Público ([Decreto n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/decreto/5-2002-278071), publicado no Diário da República, 1.ª série-B, n.º 42, de 19 de fevereiro).
 
 3 - A Estela-menir de Caparrosa está classificada desde 1997 como Imóvel de Interesse Público (Despacho de Homologação de 18 de março do Ministro da Cultura).
 
@@ -1102,7 +1104,7 @@ e) O Regulamento do MTB.
 
 2 - É igualmente vedado o acesso a pessoas que apresentem indícios de embriaguez ou outro estado suscetível de provocar desordem.
 
-3 - Nenhum visitante pode entrar nas salas de exposição ou no interior da Anta da Arquinha da Moura com objetos que, pelo seu volume ou características, possam ameaçar a segurança dos bens culturais e/ou perturbar a visita do restante público.
+3 - Nenhum visitante pode entrar nas salas de exposição ou no interior da [nome] com objetos que, pelo seu volume ou características, possam ameaçar a segurança dos bens culturais e/ou perturbar a visita do restante público.
 
 4 - Os objetos referidos no número anterior, de que são exemplos as malas de viagem, mochilas de grande volume, guarda-chuvas, lâminas ou tintas, devem ser guardados no local indicado pelo trabalhador do MTB.
 
@@ -1300,7 +1302,7 @@ a) Nas publicações de índole cultural apoiadas/editadas pelo Município de To
 
 b) Na política de permutas estabelecida com várias autarquias e com diversas instituições culturais e académicas, nos contextos nacional e internacional;
 
-c) Na integração de espólios documentais, nomeadamente o do Dr. António Almiro do Vale.
+c) Na integração de espólios documentais, nomeadamente o do Dr. [nome].
 
 3 - Dando-se prevalência ao critério da qualidade sobre o da quantidade, o CDMTB deve privilegiar a construção de um fundo documental cujo conteúdo esteja em consonância com a missão, a vocação e os objetivos do MTB.
 

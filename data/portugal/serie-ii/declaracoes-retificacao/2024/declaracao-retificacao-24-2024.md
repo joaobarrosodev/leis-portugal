@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,21 +96,21 @@ Onde se lê:
 
 Presidente:
 
-Doutor José Júlio Alves Alferes, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, por delegação de competência.
+Doutor [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, por delegação de competência.
 
 Vogais:
 
-Doutora Laura Rodríguez, Professora Catedrática, Facultat de Química, Universitat de Barcelona (UB);
+Doutora [nome], Professora Catedrática, Facultat de Química, Universitat de Barcelona (UB);
 
-Doutora Maria Teresa Nogueira Leal da Silva Duarte, Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutora Maria Paula Alves Robalo, Professora Coordenadora com Agregação, Instituto Superior de Engenharia de Lisboa /Centro de Química Estrutural - Instituto Superior Técnico - Universidade de Lisboa;
+Doutora [nome], Professora Coordenadora com Agregação, Instituto Superior de Engenharia de Lisboa /Centro de Química Estrutural - Instituto Superior Técnico - Universidade de Lisboa;
 
-Doutor Baltazar Manuel Romão de Castro, Professor Catedrático Jubilado, Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático Jubilado, Faculdade de Ciências da Universidade do Porto;
 
-Doutor João Carlos dos Santos Silva e Pereira de Lima, Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
+Doutor [nome], Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
 
-Doutor Marco Diogo Richter Gomes da Silva, Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa.»
+Doutor [nome], Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa.»
 
 deve ler-se:
 
@@ -116,21 +118,21 @@ deve ler-se:
 
 Presidente:
 
-Doutor José Júlio Alves Alferes, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, por delegação de competência.
+Doutor [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, por delegação de competência.
 
 Vogais:
 
-Doutora Laura Rodríguez, Professora Catedrática, Facultat de Química, Universitat de Barcelona (UB);
+Doutora [nome], Professora Catedrática, Facultat de Química, Universitat de Barcelona (UB);
 
-Doutora Maria Teresa Nogueira Leal da Silva Duarte, Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutora Maria Paula Alves Robalo, Professora Coordenadora com Agregação, Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa;
+Doutora [nome], Professora Coordenadora com Agregação, Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa;
 
-Doutor Baltazar Manuel Romão de Castro, Professor Catedrático Jubilado, Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático Jubilado, Faculdade de Ciências da Universidade do Porto;
 
-Doutor João Carlos dos Santos Silva e Pereira de Lima, Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
+Doutor [nome], Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
 
-Doutor Marco Diogo Richter Gomes da Silva, Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa.»
+Doutor [nome], Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa.»
 
 22 de dezembro de 2023. - O Diretor, Prof. Doutor José Júlio Alferes.
 

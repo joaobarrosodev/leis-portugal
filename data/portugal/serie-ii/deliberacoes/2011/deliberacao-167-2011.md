@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,35 +101,13 @@ validation:
 
 # Deliberação n.º 167/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, Glória Maria Rodrigues Liberal Ferreira Pinto, no cargo de Directora de Centro do Centro de Emprego e Formação Profissional de Arganil da Delegação Regional do Centro, cargo de direcção intermédia de 1.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, [nome], no cargo de Directora de Centro do Centro de Emprego e Formação Profissional de Arganil da Delegação Regional do Centro, cargo de direcção intermédia de 1.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, a licenciada ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota Curricular
 
-Glória Maria Rodrigues Liberal Ferreira Pinto, nascida a 10 de Janeiro de 1970.
-
-Licenciada em Economia pela Faculdade de Economia da Universidade de Coimbra.
-
-No período compreendido entre 6 de Março de 2010 e até à presente data, exerceu em regime de substituição, o cargo de Directora de Centro do Centro de Emprego e Formação Profissional de Arganil.
-
-No período compreendido entre 5 de Janeiro de 2010 e 5 de Março de 2010, exerceu em regime de substituição, o cargo de Directora de Centro do Centro de Emprego e Formação Profissional de Arganil.
-
-No período compreendido entre Maio de 2006 à presente data, Coordenadora do Centro Novas Oportunidades do Centro de Emprego e Formação Profissional de Arganil.
-
-No período compreendido entre Janeiro de 2005 e 4 de Janeiro de 2010, exerceu o cargo de Chefe de Serviços do Centro de Emprego e Formação Profissional de Arganil.
-
-No período compreendido entre 2003 e 2004, Presidente do Conselho de Fiscalização do CINTERBEI - Centro de Formação Interempresas da Beira Serra, em representação do IEFP, IP.
-
-No período compreendido entre 2003 e 2004, exerceu funções de técnica superior no Centro de Emprego de Arganil.
-
-No período compreendido entre Agosto de 2000 até Dezembro de 2002, exerceu funções de técnica superior com exercício de funções na Delegação Regional do Centro, Direcção de Serviços Administrativos e Financeiros.
-
-No período compreendido entre 1999 e Julho de 2000, foi Consultora Especialista no Programa PME INTEGRAL 99 (Associação Empresarial Portuguesa/ Associação Comercial e Industrial de Coimbra).
-
-No período compreendido entre 1996 e 1999, executou projectos de investimento para candidatura a fundos comunitários.
-
-No período compreendido entre 1996 e 1997, participou na execução do Estudo Global do projecto de recuperação e modernização da Baixa de Coimbra, no âmbito do PROCOM - Projectos Especiais/Urbanismo Comercial.
+[…]
 
 2011-01-07. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

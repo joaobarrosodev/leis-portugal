@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Assim, torna-se público que, após a publicação do Regulamento supra referido
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de estilo e publicitados na página eletrónica do Município.
 
-E eu, Maria Manuela Paula de Castro, Chefe de Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa e Financeira, o subscrevi.
 
 12 de agosto de 2015. - O Presidente da Câmara Municipal, assinado, José Alberto Quintino, Eng.º
 
@@ -190,7 +192,7 @@ b) No caso da aquisição direta de livros e/ou material escolar, os mesmos deve
 
 ###### Artigo 7.º — Processo de candidatura
 
-1 - O formulário de candidatura, disponível no sítio eletrónico do Município, no Serviço de Educação do Município ou no Agrupamento de Escolas Joaquim Inácio da Cruz Sobral deve ser acompanhado por:
+1 - O formulário de candidatura, disponível no sítio eletrónico do Município, no Serviço de Educação do Município ou no Agrupamento de Escolas [nome] deve ser acompanhado por:
 
 a) Documentos de identificação do/a encarregado/a de educação e da criança ou do/a estudante;
 
@@ -248,9 +250,9 @@ f) Não entreguem a documentação solicitada pelo Serviço de Educação, dentr
 
 g) Prestem falsas declarações, tanto por inexatidão como por omissão, no processo de candidatura.
 
-###### Artigo 11.º — Competências do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral
+###### Artigo 11.º — Competências do Agrupamento de Escolas [nome]
 
-1 - São competências do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral:
+1 - São competências do Agrupamento de Escolas [nome]:
 
 a) Proceder à entrega dos boletins de inscrição aos/às encarregados/as de educação, aquando da matrícula ou renovação da mesma.
 

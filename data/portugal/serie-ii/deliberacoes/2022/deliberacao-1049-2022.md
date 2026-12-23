@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201585286:por
 title: Deliberação n.º 1049/2022
 short_title: null
-summary: Designação do Dr. Lourenço Braga, responsável pelo Serviço de Apoio ao Utente (SAU), e subdelegação de competências
+summary: Designação do Dr. [nome], responsável pelo Serviço de Apoio ao Utente (SAU), e subdelegação de competências
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ validation:
 
 # Deliberação n.º 1049/2022
 
-Designação do Dr. Lourenço Braga, responsável pelo Serviço de Apoio ao Utente (SAU) e Subdelegação de Competências
+Designação do Dr. [nome], responsável pelo Serviço de Apoio ao Utente (SAU) e Subdelegação de Competências
 
-No âmbito da Deliberação do CA de 23/12/2019 foi designada a Dra. Maria do Céu Valente responsável pela criação do Serviço de Apoio ao Utente (SAU), em substituição do Serviço de Gestão de Doentes.
+No âmbito da Deliberação do CA de 23/12/2019 foi designada a Dra. [nome] responsável pela criação do Serviço de Apoio ao Utente (SAU), em substituição do Serviço de Gestão de Doentes.
 
-Tendo a Dra. Maria do Céu Valente sido aposentada no início deste mês, o CA delibera designar para a Direção do SAU, interinamente e em sua substituição, o Dr. Lourenço Braga, responsável pela área da Receção Central e Ambulatório que assim passará a coordenar também as áreas do SAU, a saber:
+Tendo a Dra. [nome] sido aposentada no início deste mês, o CA delibera designar para a Direção do SAU, interinamente e em sua substituição, o Dr. [nome], responsável pela área da Receção Central e Ambulatório que assim passará a coordenar também as áreas do SAU, a saber:
 
 Centro de Contactos;
 
@@ -111,7 +113,7 @@ Casa Mortuária;
 
 Secretariado do HPV.
 
-Nos termos do artigo 7.º/3 do anexo III ao DL 18/2017 de 10/2 e ao abrigo do disposto no artigo 44.º e seguintes do Código de Procedimento Administrativo aprovado pelo DL 4/2015 de 07/09, a Vogal Executiva da área de Gestão de Doentes, Maria de Lourdes Bastos, no âmbito dos ponto 2.22 e 3. da Delegação de Competências do CA publicado em 23 de junho de 2022 DR n.º 120, 2.ª série, subdelega no Dr. Lourenço Braga os poderes e competências necessárias para a assinatura de requisições para realização de Meios Complementares de Diagnóstico e Terapêutica no exterior, bem como a delegação para autorização da respetiva despesa com a realização destes pedidos, nos termos e montantes definidos pelo CA, bem como demais correspondência necessária para a regularização dos diversos assuntos relacionados com as referidas áreas.
+Nos termos do artigo 7.º/3 do anexo III ao DL 18/2017 de 10/2 e ao abrigo do disposto no artigo 44.º e seguintes do Código de Procedimento Administrativo aprovado pelo DL 4/2015 de 07/09, a Vogal Executiva da área de Gestão de Doentes, [nome], no âmbito dos ponto 2.22 e 3. da Delegação de Competências do CA publicado em 23 de junho de 2022 DR n.º 120, 2.ª série, subdelega no Dr. [nome] os poderes e competências necessárias para a assinatura de requisições para realização de Meios Complementares de Diagnóstico e Terapêutica no exterior, bem como a delegação para autorização da respetiva despesa com a realização destes pedidos, nos termos e montantes definidos pelo CA, bem como demais correspondência necessária para a regularização dos diversos assuntos relacionados com as referidas áreas.
 
 A presente Deliberação entrará em vigor no próximo dia 12 de setembro de 2022.
 

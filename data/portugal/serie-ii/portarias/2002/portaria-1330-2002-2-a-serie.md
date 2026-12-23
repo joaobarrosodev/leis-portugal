@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 1330/2002 (2.ª série)
 
-Portaria n.º 1330/2002 (2.ª série). - Considerando que o licenciado Luís Artur Gonçalves Pereira da Silva, assessor principal da carreira técnica superior, por lugar criado a extinguir quando vagar pelo [Despacho Normativo n.º 87/91](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/87-1991-614316), publicado no Diário da República, 1.ª série-B, n.º 82, de 9 de Abril de 1991, no quadro único do ex-Ministério do Planeamento e da Administração do Território, dotação da Direcção-Geral do Desenvolvimento Regional, foi autorizado a transferir-se para o quadro de pessoal da Direcção-Geral das Pescas e Aquicultura;
+Portaria n.º 1330/2002 (2.ª série). - Considerando que o licenciado [nome], assessor principal da carreira técnica superior, por lugar criado a extinguir quando vagar pelo [Despacho Normativo n.º 87/91](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/87-1991-614316), publicado no Diário da República, 1.ª série-B, n.º 82, de 9 de Abril de 1991, no quadro único do ex-Ministério do Planeamento e da Administração do Território, dotação da Direcção-Geral do Desenvolvimento Regional, foi autorizado a transferir-se para o quadro de pessoal da Direcção-Geral das Pescas e Aquicultura;
 
 Considerando o disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção que lhe foi dada pelo artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho:
 

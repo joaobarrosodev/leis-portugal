@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ validation:
 
 # Edital n.º 784/2004 (2.ª série) - AP
 
-Edital n.º 784/2004 (2.ª série) - AP. - Pedro Luís Filipe, director do Departamento de Administração Geral e Finanças, no uso dos poderes que me foram delegados pela presidente da Câmara Municipal de Almada, através do seu despacho n.º 165/2002, de 26 de Março:
+Edital n.º 784/2004 (2.ª série) - AP. - [nome], director do Departamento de Administração Geral e Finanças, no uso dos poderes que me foram delegados pela presidente da Câmara Municipal de Almada, através do seu despacho n.º 165/2002, de 26 de Março:
 
 Torna público que a Câmara Municipal de Almada, na sua reunião de 1 de Setembro de 2004, e a Assembleia Municipal, na sessão de 24 de Setembro de 2004, aprovaram o Regulamento de Licenciamento de Actividades Diversas, previstas no [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro, e no [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1131/2001 - AP. - Por deliberação do conselho de administração de 24 de Abril de 2001:
 
-Maria José Leite Botelho Lopes Henriques, técnica de 2.ª classe de anatomia patológica, citológica e tanatológica, em regime de contrato de trabalho a termo certo, no Subgrupo Hospitalar dos Capuchos e Desterro - nomeada provisoriamente, precedendo concurso, técnica de 2.ª classe de anatomia patológica, citológica e tanatológica, escalão 1, índice 110, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 2.ª classe de anatomia patológica, citológica e tanatológica, em regime de contrato de trabalho a termo certo, no Subgrupo Hospitalar dos Capuchos e Desterro - nomeada provisoriamente, precedendo concurso, técnica de 2.ª classe de anatomia patológica, citológica e tanatológica, escalão 1, índice 110, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Maio de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

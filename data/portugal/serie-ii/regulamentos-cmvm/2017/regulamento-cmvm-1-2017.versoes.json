@@ -93,7 +93,7 @@
    "heading": "Artigo 4.º — Modo de envio da informação",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 4.º — Modo de envio da informação\n\nA informação requerida nos anexos I e II é enviada à CMVM em ficheiro informático, nos termos previstos no Regulamento da CMVM n.º 3/2016 relativo aos Deveres de Reporte de Informação, através:\n\na) Do domínio de extranet da CMVM, no caso do anexo I;\n\nb) De correio eletrónico (peritos@cmvm.pt), no caso do anexo II."
+   "markdown": "###### Artigo 4.º — Modo de envio da informação\n\nA informação requerida nos anexos I e II é enviada à CMVM em ficheiro informático, nos termos previstos no Regulamento da CMVM n.º 3/2016 relativo aos Deveres de Reporte de Informação, através:\n\na) Do domínio de extranet da CMVM, no caso do anexo I;\n\nb) De correio eletrónico ([número]), no caso do anexo II."
   },
   "215195371": {
    "fragment_id": "215195635",
@@ -101,7 +101,7 @@
    "heading": "Artigo 5.º — Regime transitório",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 5.º — Regime transitório\n\nTodos os peritos avaliadores de imóveis registados junto da CMVM comunicam, por correio eletrónico (peritos@cmvm.pt), até 31 março de 2017, a informação referente à atividade de avaliação de imóveis prestada no ano de 2016, nos termos do anexo II."
+   "markdown": "###### Artigo 5.º — Regime transitório\n\nTodos os peritos avaliadores de imóveis registados junto da CMVM comunicam, por correio eletrónico ([número]), até 31 março de 2017, a informação referente à atividade de avaliação de imóveis prestada no ano de 2016, nos termos do anexo II."
   },
   "215195372": {
    "fragment_id": "215195636",
@@ -122,10 +122,10 @@
   "215195374": {
    "fragment_id": "215195638",
    "type": 14,
-   "heading": "Anexo II — Prestação de informação a enviar através de correio eletrónico (peritos@cmvm.pt)",
+   "heading": "Anexo II — Prestação de informação a enviar através de correio eletrónico ([número])",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "## Anexo II — Prestação de informação a enviar através de correio eletrónico (peritos@cmvm.pt)\n\nQuanto ao nome do ficheiro:\n\n(ver documento original)\n\nNo caso das situações indicadas na alínea a) do n.º 2 do artigo 3 e artigo 5.º (Regime transitório), a comunicação que indica os elementos da atividade deverá ser composta pelos seguintes campos de preenchimento obrigatório:\n\nNúmero de avaliações de imóveis efetuadas (Campo 1): Preencher com o número de avaliações efetuadas a entidades do sistema financeiro nacional, ou seja, avaliações concluídas, entregues e faturadas, até 31 de dezembro de cada ano.\n\nMontante global dos imóveis avaliados (Campo 2): Preencher com o montante global dos imóveis avaliados (em (euro) para entidades do sistema financeiro nacional até 31 de dezembro de cada ano. O formato deve ser sem referência à moeda, sem separação das unidades de milhar e arredondado à unidade.\n\nMontante total de faturação dos serviços de avaliação de imóveis prestados (Campo 3): Preencher com as importâncias faturadas a entidades do sistema financeiro nacional respeitantes a serviços prestados (em (euro), sem IVA), ou seja, avaliações concluídas, entregues e faturadas, até 31 de dezembro de cada ano. O formato deve ser sem referência à moeda, sem separação das unidades de milhar e arredondado à unidade.\n\nIndicação de elementos da atividade\n\n(ver documento original)\n\nNo caso das situações indicadas nas alíneas b) e c) do n.º 2 do artigo 3 mantém-se o dever de comunicação. O ficheiro obedece à mesma nomenclatura e o seu conteúdo deve apenas ser composto pela palavra \"Nulo\".\n\n310223263"
+   "markdown": "## Anexo II — Prestação de informação a enviar através de correio eletrónico ([número])\n\nQuanto ao nome do ficheiro:\n\n(ver documento original)\n\nNo caso das situações indicadas na alínea a) do n.º 2 do artigo 3 e artigo 5.º (Regime transitório), a comunicação que indica os elementos da atividade deverá ser composta pelos seguintes campos de preenchimento obrigatório:\n\nNúmero de avaliações de imóveis efetuadas (Campo 1): Preencher com o número de avaliações efetuadas a entidades do sistema financeiro nacional, ou seja, avaliações concluídas, entregues e faturadas, até 31 de dezembro de cada ano.\n\nMontante global dos imóveis avaliados (Campo 2): Preencher com o montante global dos imóveis avaliados (em (euro) para entidades do sistema financeiro nacional até 31 de dezembro de cada ano. O formato deve ser sem referência à moeda, sem separação das unidades de milhar e arredondado à unidade.\n\nMontante total de faturação dos serviços de avaliação de imóveis prestados (Campo 3): Preencher com as importâncias faturadas a entidades do sistema financeiro nacional respeitantes a serviços prestados (em (euro), sem IVA), ou seja, avaliações concluídas, entregues e faturadas, até 31 de dezembro de cada ano. O formato deve ser sem referência à moeda, sem separação das unidades de milhar e arredondado à unidade.\n\nIndicação de elementos da atividade\n\n(ver documento original)\n\nNo caso das situações indicadas nas alíneas b) e c) do n.º 2 do artigo 3 mantém-se o dever de comunicação. O ficheiro obedece à mesma nomenclatura e o seu conteúdo deve apenas ser composto pela palavra \"Nulo\".\n\n310223263"
   },
   "215197875": {
    "fragment_id": "215195632",
@@ -155,7 +155,7 @@
    "changed_by": [
     "Revogado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01"
    ],
-   "markdown": "###### Artigo 4.º — Modo de envio da informação\n\nA informação requerida nos anexos I e II é enviada à CMVM em ficheiro informático, nos termos previstos no Regulamento da CMVM n.º 3/2016 relativo aos Deveres de Reporte de Informação, através:\n\na) Do domínio de extranet da CMVM, no caso do anexo I;\n\nb) De correio eletrónico (peritos@cmvm.pt), no caso do anexo II.\n\n> Revogado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01"
+   "markdown": "###### Artigo 4.º — Modo de envio da informação\n\nA informação requerida nos anexos I e II é enviada à CMVM em ficheiro informático, nos termos previstos no Regulamento da CMVM n.º 3/2016 relativo aos Deveres de Reporte de Informação, através:\n\na) Do domínio de extranet da CMVM, no caso do anexo I;\n\nb) De correio eletrónico ([número]), no caso do anexo II.\n\n> Revogado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01"
   },
   "215197878": {
    "fragment_id": "215195635",
@@ -165,7 +165,7 @@
    "changed_by": [
     "Revogado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01"
    ],
-   "markdown": "###### Artigo 5.º — Regime transitório\n\nTodos os peritos avaliadores de imóveis registados junto da CMVM comunicam, por correio eletrónico (peritos@cmvm.pt), até 31 março de 2017, a informação referente à atividade de avaliação de imóveis prestada no ano de 2016, nos termos do anexo II.\n\n> Revogado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01"
+   "markdown": "###### Artigo 5.º — Regime transitório\n\nTodos os peritos avaliadores de imóveis registados junto da CMVM comunicam, por correio eletrónico ([número]), até 31 março de 2017, a informação referente à atividade de avaliação de imóveis prestada no ano de 2016, nos termos do anexo II.\n\n> Revogado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01"
   },
   "215525748": {
    "fragment_id": "215525552",

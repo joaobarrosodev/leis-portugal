@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -298,7 +300,7 @@ c) Sábados das 8h00 às 20h00 e aos Domingos das 09h00 às 13h00, no período c
 
 3 - Os cadáveres que derem entrada fora do horário estabelecido ficarão em depósito, aguardando a inumação ou cremação dentro das horas regulamentares, salvo casos especiais, em que, mediante autorização do presidente da Câmara Municipal ou do vereador com competência delegada, poderão ser imediatamente inumados ou cremados.
 
-4 - Não estão sujeitos ao regime de horário referido no n.º 1 os actos religiosos de carácter geral, tal como as missas campais e outras cerimónias similares, e as celebrações dos Dias de Todos os Santos e dos Fiéis Defuntos.
+4 - Não estão sujeitos ao regime de horário referido no n.º 1 os actos religiosos de carácter geral, tal como as missas campais e outras cerimónias similares, e as celebrações dos Dias de Todos os [nome].
 
 ### CAPÍTULO III — Da remoção
 

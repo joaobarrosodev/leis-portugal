@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão, retifica-se que, no Despacho n.º 5692/2024, publicado no Diário da República, 2.ª série, n.º 99, de 22 de maio de 2024, onde se lê:
 
-"1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como chefe do meu Gabinete o mestre Manuel Isabelinho Miguéns."
+"1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como chefe do meu Gabinete o mestre [nome]."
 
 deve ler-se:
 
-"1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como chefe do meu Gabinete o mestre Manuel Isabelinho Miguéns, na situação de aposentado."
+"1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como chefe do meu Gabinete o mestre [nome], na situação de aposentado."
 
 24 de maio de 2024. - O Secretário de Estado Adjunto e da Educação, Manuel Alexandre Mateus Homem Cristo.
 

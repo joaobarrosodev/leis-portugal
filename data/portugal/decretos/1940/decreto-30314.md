@@ -4,9 +4,9 @@ id: pt:dre:194810:por
 title: Decreto n.º 30314
 short_title: null
 summary: Concede isenção de direitos a quarenta e nove peças de tecidos de algodão e a duzentos pares de sapatos de coiro,
-  procedentes de S. Paulo, Brasil, destinados às Escolas-Cantinas Portugal Novo, de Manuel da Rocha Melo, situadas em Bustelo
-  e Novelas, e a diversos objectos trabalhados por alunos das Escolas Maternal e da Bandeira, em Votorantim, do Estado de
-  S. Paulo, destinados às Escolas, Cantina e Creche Portugal Novo
+  procedentes de S. Paulo, Brasil, destinados às Escolas-Cantinas Portugal Novo, de [nome], situadas em Bustelo e Novelas,
+  e a diversos objectos trabalhados por alunos das Escolas Maternal e da Bandeira, em Votorantim, do Estado de S. Paulo, destinados
+  às Escolas, Cantina e Creche Portugal Novo
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

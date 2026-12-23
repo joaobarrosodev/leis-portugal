@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:905324361:por
 title: Regulamento n.º 173/2025
 short_title: null
-summary: Alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação na Urbanização da Videira Norte.
+summary: Alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação na Urbanização da [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ validation:
 
 # Regulamento n.º 173/2025
 
-Alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação na Urbanização da Videira Norte
+Alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação na Urbanização da [nome]
 
 Artur Jorge Ribeiro Fresco, Presidente da Câmara Municipal de Mira:
 
-Faz público, nos termos e para os efeitos do disposto o artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos termos do artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Mira, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou na sua sessão extraordinária de 18 de dezembro de 2024, sob proposta da Câmara Municipal de Mira aprovada em reunião ordinária pública de 10 de dezembro de 2024, a alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação na Urbanização da Videira Norte que entrará em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República e que aqui se publica.
+Faz público, nos termos e para os efeitos do disposto o artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos termos do artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Mira, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou na sua sessão extraordinária de 18 de dezembro de 2024, sob proposta da Câmara Municipal de Mira aprovada em reunião ordinária pública de 10 de dezembro de 2024, a alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação na Urbanização da [nome] que entrará em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República e que aqui se publica.
 
 22 de janeiro de 2025. - O Presidente da Câmara Municipal, Artur Jorge Ribeiro Fresco.
 
-Proposta de Alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação na Urbanização da Videira Norte
+Proposta de Alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação na Urbanização da [nome]
 
 Nota justificativa
 
@@ -106,7 +108,7 @@ Atualmente o Município de Mira dispõe de lotes de terreno dos quais é legitim
 
 Neste sentido, refira-se as atribuições municipais ao nível da habitação, ordenamento do território e urbanismo, pelo que a regulamentação do procedimento de alienação de lotes municipais para construção de habitação própria ou para arrendamento, deverá possibilitar, de uma forma mais justa, objetiva e clara, o acesso à habitação, e contribuindo deste modo, para o incentivo à fixação de população no concelho e, simultaneamente, para o desenvolvimento do território.
 
-Ora, o atual Regulamento foi aprovado em 2019 e estabeleceu as regras e condições a que deve obedecer a alienação dos lotes para construção de habitação unifamiliar, que compõem a urbanização designada de “Videira Norte”, sita na freguesia da Praia de Mira, concelho de Mira, não tendo sido alvo de qualquer alteração até ao momento.
+Ora, o atual Regulamento foi aprovado em 2019 e estabeleceu as regras e condições a que deve obedecer a alienação dos lotes para construção de habitação unifamiliar, que compõem a urbanização designada de “[nome]”, sita na freguesia da Praia de Mira, concelho de Mira, não tendo sido alvo de qualquer alteração até ao momento.
 
 Sem questionar o caráter meritório da sua aplicação, o referido diploma padece das necessárias atualizações no que respeita às soluções normativas oferecidas no que respeita ao procedimento de atribuição, garantindo sempre a imperativa transparência na gestão do património imobiliário do município.
 
@@ -126,21 +128,21 @@ Do ponto de vista dos encargos, a alteração proposta ao Regulamento não irá 
 
 Resulta, assim, tendo sido ponderados os custos e benefícios das medidas projetadas, que se têm como vantajosas e adequadas para o Município e para os munícipes, que a aprovação da presente proposta de alteração ao Regulamento se apresenta claramente como uma mais-valia para garantir o acesso à habitação, o incentivo à fixação de população no concelho, o desenvolvimento do território e, simultaneamente, impedir a especulação imobiliária deste tipo de terrenos.
 
-Assim, ao abrigo das respetivas competências conferidas nos termos do art. 241.º da Constituição da República Portuguesa, da alínea g) do n.º 1 do artigo 25.º, conjugada com as alíneas g), h e k) do n.º 1 do artigo 33.º, ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, é elaborada a alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da Videira Norte Grande.
+Assim, ao abrigo das respetivas competências conferidas nos termos do art. 241.º da Constituição da República Portuguesa, da alínea g) do n.º 1 do artigo 25.º, conjugada com as alíneas g), h e k) do n.º 1 do artigo 33.º, ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, é elaborada a alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da [nome] Grande.
 
 Foram cumpridas as formalidades previstas nos artigos 98.º, 99.º, 100.º e 101.º do Código Procedimento Administrativo.
 
-Em reunião de Câmara realizada em 12 de junho de 2024, foi aprovada a proposta de alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da Videira Norte Grande, que após aprovação foi submetida, nos termos do artigo 101.º do Código do Procedimento Administrativo, a consulta pública, por período de 30 dias, através da sua publicação no Diário da República n.º 177, 2.ª série, 12 de setembro de 2024.
+Em reunião de Câmara realizada em 12 de junho de 2024, foi aprovada a proposta de alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da [nome], que após aprovação foi submetida, nos termos do artigo 101.º do Código do Procedimento Administrativo, a consulta pública, por período de 30 dias, através da sua publicação no Diário da República n.º 177, 2.ª série, 12 de setembro de 2024.
 
 Finda a consulta pública a presente revisão do regulamento foi aprovada em reunião de Câmara de 10 de dezembro de 2024 e sessão ordinária de Assembleia Municipal realizada no dia 18 de dezembro de 2024.
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento procede à primeira alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da Videira Norte Grande, aprovado pela Assembleia Municipal em 26 de setembro de 2019, publicado no Diário da República, 2.ª série, n.º 203, de 22 de outubro de 2019, [Aviso n.º 16857/2019](https://diariodarepublica.pt/dr/detalhe/aviso/16857-2019-125560138), de 27 de setembro de 2019.
+O presente regulamento procede à primeira alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da [nome], aprovado pela Assembleia Municipal em 26 de setembro de 2019, publicado no Diário da República, 2.ª série, n.º 203, de 22 de outubro de 2019, [Aviso n.º 16857/2019](https://diariodarepublica.pt/dr/detalhe/aviso/16857-2019-125560138), de 27 de setembro de 2019.
 
-###### Artigo 2.º — Alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da Videira Norte Grande
+###### Artigo 2.º — Alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da [nome]
 
-Os artigos 2.º, 4.º, 5.º, 6.º, 8.º, 9.º, 10.º, 11.º, 12.º, 13.º, 14.º, 15.º, 16.º, 17.º e 19.º do Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da Videira Norte Grande, passam a ter a seguinte redação:
+Os artigos 2.º, 4.º, 5.º, 6.º, 8.º, 9.º, 10.º, 11.º, 12.º, 13.º, 14.º, 15.º, 16.º, 17.º e 19.º do Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da [nome], passam a ter a seguinte redação:
 
 «Artigo 2.º
 
@@ -412,15 +414,15 @@ Caso haja lugar à reversão do lote e construção para o Município e seja rec
 
 ###### Artigo 3.º — Republicação e entrada em vigor
 
-1 - É republicado em anexo e faz parte integrante da presente alteração o Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da Videira Norte Grande, com a redação atual,
+1 - É republicado em anexo e faz parte integrante da presente alteração o Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da [nome], com a redação atual,
 
-2 - A presente alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da Videira Norte Grande entra em vigor no dia seguinte ao da sua publicação.
+2 - A presente alteração ao Regulamento de Venda de Lotes de Terreno para Construção de Habitação - Urbanização da [nome] Grande entra em vigor no dia seguinte ao da sua publicação.
 
-## ANEXO — Regulamento de atribuição de lotes de terreno para construção de habitação própria na urbanização da Videira Norte
+## ANEXO — Regulamento de atribuição de lotes de terreno para construção de habitação própria na urbanização da [nome]
 
 Preâmbulo
 
-O presente Regulamento estabelece as regras e condições a que deve obedecer a alienação dos lotes para construção de habitação unifamiliar, que compõem a urbanização designada de “Videira Norte”, sita na freguesia da Praia de Mira, concelho de Mira.
+O presente Regulamento estabelece as regras e condições a que deve obedecer a alienação dos lotes para construção de habitação unifamiliar, que compõem a urbanização designada de “[nome]”, sita na freguesia da Praia de Mira, concelho de Mira.
 
 A alienação realizar-se-á em regime de propriedade plena, destinando -se os lotes a famílias com capacidade para promover a construção, nos prazos e condições definidas, desde que obedeçam aos critérios definidos no presente Regulamento.
 
@@ -740,7 +742,7 @@ O presente Regulamento entrará em vigor 15 dias após a sua publicação no Di�
 
 ## ANEXO I — Declaração
 
-Eu, ..., portador do documento de identificação n.º ..., válido até ..., emitido por ..., declaro ter pleno conhecimento do Regulamento de atribuição de lotes de terreno para construção de habitação própria na urbanização da Videira Norte e aceitar todas as condições nele existentes, e que a candidatura apresentada está de acordo com o disposto regulamentar. Declaro ainda por minha honra, que todas as declarações e documentos que fazem parte da presente candidatura são verdadeiros.
+Eu, ..., portador do documento de identificação n.º ..., válido até ..., emitido por ..., declaro ter pleno conhecimento do Regulamento de atribuição de lotes de terreno para construção de habitação própria na urbanização da [nome] e aceitar todas as condições nele existentes, e que a candidatura apresentada está de acordo com o disposto regulamentar. Declaro ainda por minha honra, que todas as declarações e documentos que fazem parte da presente candidatura são verdadeiros.
 
 Mira, ... de ... de ...
 

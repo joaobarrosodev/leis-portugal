@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,14 +138,14 @@ f) Outras informações julgadas importantes.
 
 Júri do concurso:
 
-Presidente - Prof. Doutor João Nogueira Pimentel, professor-coordenador com agregação da Escola Superior de Educação de Viseu.
+Presidente - Prof. [nome], professor-coordenador com agregação da Escola Superior de Educação de Viseu.
 
 Vogais efectivos:
 
-Prof. Doutor Francisco Emiliano Dias Mendes, professor-coordenador da Escola Superior de Educação de Viseu.
+Prof. [nome], professor-coordenador da Escola Superior de Educação de Viseu.
 
-Mestre Maria Teresa Mateus Oliveira, professora-adjunta da Escola Superior de Educação de Viseu.
+Mestre [nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
-Vogal suplente - Mestre Abel Aurélio Figueiredo, professor-adjunto da Escola Superior de Educação de Viseu.
+Vogal suplente - Mestre [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
 1 de Março de 2000. - O Presidente, João Pedro Barros.

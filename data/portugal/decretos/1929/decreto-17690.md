@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:289270:por
 title: Decreto n.º 17690
 short_title: null
-summary: Determina que o segundo sargento sinaleiro n.º 1701, Francisco Simão, passe a adido ao quadro dos médicos navais
-  na qualidade de médico auxiliar e no pôsto de segundo tenente
+summary: Determina que o segundo sargento sinaleiro n.º 1701, [nome], passe a adido ao quadro dos médicos navais na qualidade
+  de médico auxiliar e no pôsto de segundo tenente
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

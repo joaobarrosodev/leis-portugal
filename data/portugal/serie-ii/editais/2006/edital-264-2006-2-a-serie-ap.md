@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 264/2006 (2.ª série) - AP. - Maria da Luz Gameiro Beja Ferreira Ro
 
 Para constar se publicam o presente edital na 2.ª série do Diário da República e outros de igual teor que vão ser afixados nos locais do costume.
 
-E eu, Maria Paula Cordeiro Ascensão, directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral, o subscrevi.
 
 21 de Abril de 2006. - A Presidente da Câmara, Maria da Luz Rosinha.
 

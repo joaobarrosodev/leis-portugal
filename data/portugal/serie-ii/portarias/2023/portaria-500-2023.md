@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:221988022:por
 title: Portaria n.º 500/2023
 short_title: null
-summary: Louva e concede a Medalha de Serviços Distintos, grau prata, ao Capitão-de-Fragata Ricardo Manuel Nunes dos Santos
-  Arrabaça
+summary: Louva e concede a Medalha de Serviços Distintos, grau prata, ao Capitão-de-Fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +88,9 @@ validation:
 
 # Portaria n.º 500/2023
 
-Louvo, por proposta do Secretário de Estado da Defesa Nacional, o 23188 Capitão-de-Fragata Ricardo Manuel Nunes dos Santos Arrabaça pela forma extraordinariamente competente, dedicada e eficiente como desempenhou as exigentes funções de assessor do Secretário de Estado da Defesa Nacional.
+Louvo, por proposta do Secretário de Estado da Defesa Nacional, o [número] Capitão-de-Fragata [nome] pela forma extraordinariamente competente, dedicada e eficiente como desempenhou as exigentes funções de assessor do Secretário de Estado da Defesa Nacional.
 
-Oficial dotado de relevantes qualidades e virtudes militares e de elevada competência profissional, o comandante Santos Arrabaça executou as suas funções de forma empenhada, demonstrando sempre uma grande eficiência na prossecução de todas as tarefas que lhe foram atribuídas, contribuindo, assim, com a sua experiência e saber, para os respetivos processos de decisão de forma isenta, cuidada e oportuna.
+Oficial dotado de relevantes qualidades e virtudes militares e de elevada competência profissional, o comandante [nome] executou as suas funções de forma empenhada, demonstrando sempre uma grande eficiência na prossecução de todas as tarefas que lhe foram atribuídas, contribuindo, assim, com a sua experiência e saber, para os respetivos processos de decisão de forma isenta, cuidada e oportuna.
 
 Possuidor de sólidos conhecimentos técnico-profissionais e de uma profunda experiência profissional na área da Marinha e da Autoridade Marítima Nacional, demonstrou, em todas as circunstâncias, um enorme rigor técnico e notáveis capacidades de trabalho e de organização, tornando-se um elemento fundamental para o acompanhamento e concretização de processos relevantes do Gabinete do Secretário de Estado da Defesa Nacional.
 
@@ -97,9 +98,9 @@ Os seus conhecimentos e determinação foram determinantes no acompanhamento dos
 
 Ao seu elevado profissionalismo, vincado sentido de serviço público e permanente disponibilidade aliam-se as suas notórias qualidades humanas, de que destaco a perseverança, a solidariedade, a lealdade e o espírito de equipa, que em muito contribuíram para a coesão e eficácia do Gabinete.
 
-Pelos elevados dotes de caráter e virtudes militares de natureza extraordinária e pela excecional conduta moral e profissional posta no cumprimento das suas ações, devem os altos serviços prestados pelo Capitão-de-Fragata Ricardo Manuel Nunes dos Santos Arrabaça, ser considerados como extraordinários, relevantes e distintos, dos quais resultaram honra e lustre para a Defesa Nacional e para Portugal.
+Pelos elevados dotes de caráter e virtudes militares de natureza extraordinária e pela excecional conduta moral e profissional posta no cumprimento das suas ações, devem os altos serviços prestados pelo Capitão-de-Fragata [nome], ser considerados como extraordinários, relevantes e distintos, dos quais resultaram honra e lustre para a Defesa Nacional e para Portugal.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau prata, ao 23188 Capitão-de-Fragata Ricardo Manuel Nunes dos Santos Arrabaça.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau prata, ao [número] Capitão-de-Fragata [nome].
 
 13 de setembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

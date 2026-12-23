@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42133-1959-591542
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42133-1959-591542
+  content_url: https://files.diariodarepublica.pt/1s/1959/02/02800/01330133.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:38:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4a98246368aba2091c5e55391d22b8b28ef33e8a1110bdd16dc94e74d33b601c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:38:16Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42133
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/02800/01330133.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/02800/01330133.pdf)
+
+Atendendo ao que representou a maioria absoluta dos habitantes do lugar de Penados, da freguesia de. Ventosa, concelho de . Alenquer, no sentido de à referida povoação passar a denominar-se Penedos de Alenquer;.
+
+Considerando que numa carta do Instituto Geográfico, publicada em 1868, junta ao processo, aquela póvoação se denominava Penedos;
+
+Considerando que é de presumir representar a actual nomenclatura uma deturpação do antigo nome do referido lugar;
+
+Considerando que nos cóncelhos limítrofes da Azambuja e Torres Vedras existem povoações com o nome de Penedos;
+
+Tendo em vista os pareceres concordantes do gorernador civil do distrito de Lisboa e da Junta de Província da Estremadura, emitidos nos termos do artigo 12.º do Código Administrativo; |
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. A povoação de Penados, da freguesia de Ventosa, do concelho de Alenquer, passa a denominar-se « Penedos de Alenquer».
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 3 de Fevereiro de 1959. — Américo Deus Ropricues THomaz — Antómo de Oliveira Salazar — Arnaldo Schulz.

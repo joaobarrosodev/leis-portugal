@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 686/2009
 
-Por ter saído com inexactidão o despacho n.º 4594/2009 publicado no Diário da República, 2.ª série, n.º 26 de 6 de Fevereiro de 2009 a p.p. 5452 e 5453, rectifica-se, onde se lê na lista nominativa "Luís Filipe Silva Neves Santos Pereira na categoria Téc.Profissional Esp. de Desenho" deve ler-se "Luís Filipe Silva Neves Santos Pereira na categoria Téc.Profissional Esp. de Topografia" e "João José Teixeira Pires na categoria de Assessor" deve ler-se "João José Teixeira Pires na categoria de Técnico Superior Principal".
+Por ter saído com inexactidão o despacho n.º 4594/2009 publicado no Diário da República, 2.ª série, n.º 26 de 6 de Fevereiro de 2009 a p.p. 5452 e 5453, rectifica-se, onde se lê na lista nominativa "[nome] na categoria Téc.Profissional Esp. de Desenho" deve ler-se "[nome] na categoria Téc.Profissional Esp. de Topografia" e "[nome] na categoria de Assessor" deve ler-se "[nome] na categoria de Técnico Superior Principal".
 
 12 de Fevereiro de 2009. - A Directora de Serviços, Isabel Azevedo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 14/2000 - AP. - Por deliberação de 24 de Novembro de 1999 do conselho de administração do Hospital do Conde de Bertiandos:
 
-Dr.ª Maria do Carmo Ramos Afonso, assistente de reumatologia deste Hospital - nomeada assistente graduada de reumatologia, com o horário de 35 horas semanais, sem exclusividade, com efeitos reportados a 25 de Maio de 1999 (data da publicação no Diário da República, 2.ª série, n.º 121, de 25 de Maio de 1999, do despacho de 5 de Maio de 1999 do director de serviços de psiquiatria e de saúde mental que homologou a lista de classificação final do concurso de habilitação ao grau de consultor da carreira médica hospitalar na especialidade de reumatologia). (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assistente de reumatologia deste Hospital - nomeada assistente graduada de reumatologia, com o horário de 35 horas semanais, sem exclusividade, com efeitos reportados a 25 de Maio de 1999 (data da publicação no Diário da República, 2.ª série, n.º 121, de 25 de Maio de 1999, do despacho de 5 de Maio de 1999 do director de serviços de psiquiatria e de saúde mental que homologou a lista de classificação final do concurso de habilitação ao grau de consultor da carreira médica hospitalar na especialidade de reumatologia). (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Novembro de 1999. - O Presidente do Conselho de Administração, Domingos Pinto de Araújo.

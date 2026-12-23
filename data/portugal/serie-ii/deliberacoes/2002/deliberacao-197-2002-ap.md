@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 197/2002 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda de 6 de Dezembro de 2001:
 
-Dr. Francisco José Fernandes Luís - nomeado, definitivamente, assistente de cardiologia, escalão 3, índice 135, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, por urgente conveniência de serviço, com efeitos a 1 de Janeiro de 2002, após concurso de provimento, em regime de exclusividade (quarenta e duas horas semanais).
+Dr. [nome] - nomeado, definitivamente, assistente de cardiologia, escalão 3, índice 135, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, por urgente conveniência de serviço, com efeitos a 1 de Janeiro de 2002, após concurso de provimento, em regime de exclusividade (quarenta e duas horas semanais).
 
 11 de Dezembro de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

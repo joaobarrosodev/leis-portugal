@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1206941:por
 title: Portaria n.º 425/2009
 short_title: null
-summary: Rectificação da antiguidade do tenente NIM 08015895, Francisco Medeiros
+summary: Rectificação da antiguidade do tenente NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por portaria de 13 de Novembro de 2008 de S. Ex.ª o general Chefe do Estado-Maior do Exército, nos termos do n.º 1 do artigo 178.º e do n.º 2 do artigo 213.º do EMFAR, foi rectificada a antiguidade nos postos de Alferes e Tenente, do:
 
-TEN VET 08015895 - Francisco Miguel Miranda de Carvalho Morais de Medeiros
+TEN VET [número] - [nome]
 
 Conta a antiguidade no posto de Alferes desde 01 de Outubro de 2004;
 
@@ -93,6 +95,6 @@ Conta a antiguidade no posto de Tenente desde 01 de Outubro de 2005, data a part
 
 Mantém a situação de Quadro nos termos do artigo 172.º do EMFAR.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do TEN VET 00028299 - Ricardo Manuel Martins de Matos e à direita do TEN VET 02171099 - Pedro Miguel Tomás Silva.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do TEN VET [número] - [nome] e à direita do TEN VET [número] - [nome].
 
 3 de Março de 2009. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

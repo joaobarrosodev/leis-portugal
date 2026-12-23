@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 155/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 28 de Novembro de 2002:
 
-Isabel Maria Gonçalves da Costa, assistente de ortopedia, da carreira médica hospitalar - autorizada a concessão de licença sem vencimento pelo período de 90 dias, com efeitos a partir de 1 de Dezembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de ortopedia, da carreira médica hospitalar - autorizada a concessão de licença sem vencimento pelo período de 90 dias, com efeitos a partir de 1 de Dezembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 10 de Dezembro de 2002. - O Administrador-Delegado, Jorge Nobre Mourão.

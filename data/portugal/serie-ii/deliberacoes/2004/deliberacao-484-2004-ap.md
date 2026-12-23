@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Deliberação n.º 484/2004 - AP. - Por deliberações do conselho de administração do Hospital de Nossa Senhora da Assunção - Seia de 30 de Outubro e de 25 de Novembro de 2003 respectivamente, foram celebrados contratos de trabalho a termo certo, com a categoria de auxiliar de acção médica, por um período de três meses, renovados por igual período, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com as seguintes profissionais:
 
-Raquel Patrocínio Ricardo Ferreira, com efeitos a 3 de Novembro de 2003.
+[nome], com efeitos a 3 de Novembro de 2003.
 
-Maria Isabel Oliveira Cardoso, com efeitos a 3 de Novembro de 2003.
+[nome], com efeitos a 3 de Novembro de 2003.
 
-Vera Lúcia Ferreira Silva, com efeitos a 7 de Dezembro de 2003.
+[nome], com efeitos a 7 de Dezembro de 2003.
 
-Ana Conceição Cardoso Cruz, com efeitos a 2 de Dezembro de 2003.
+[nome], com efeitos a 2 de Dezembro de 2003.
 
-Alice Maria Almeida Pinto Santos, com efeitos a 26 de Novembro de 2003.
+[nome], com efeitos a 26 de Novembro de 2003.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

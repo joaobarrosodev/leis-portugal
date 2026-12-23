@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 1 - O Conselho Administrativo na Reitoria desta Universidade, em reunião realizada no dia 2 de Maio de 2008, sob presidência do Reitor, Professor Doutor António Manuel Sampaio da Nóvoa, e com a presença dos vogais, deliberou, ao abrigo dos artigos 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e 35.º e 41.º do Código do Procedimento Administrativo, delegar:
 
-Na Directora de Serviços Administrativos, Licenciada Lídia Soalheiro Manteigas, a competência para autorizar despesas com a aquisição de bens e serviços, no âmbito da Reitoria, até ao montante de (euro) 5.000, e a autorização do pagamento de valor superior a (euro) 5.000, das despesas já autorizadas superiormente.
+Na Directora de Serviços Administrativos, Licenciada [nome], a competência para autorizar despesas com a aquisição de bens e serviços, no âmbito da Reitoria, até ao montante de (euro) 5.000, e a autorização do pagamento de valor superior a (euro) 5.000, das despesas já autorizadas superiormente.
 
-No Chefe de Divisão de Recursos Financeiros, Mestre Luis Manuel Lameiro Santos a autorização de pagamentos respeitantes a despesas já autorizadas, até ao montante de (euro) 5 000.
+No Chefe de Divisão de Recursos Financeiros, Mestre [nome] a autorização de pagamentos respeitantes a despesas já autorizadas, até ao montante de (euro) 5 000.
 
 2 - O Conselho Administrativo deliberou, em consequência, revogar a alínea d) do n.º 1 da deliberação n.º 1813/2007, publicada no Diário da República, 2.ª série, n.º 176, de 12 de Setembro de 2007.
 
@@ -104,17 +106,17 @@ a) No Reitor, Professor Doutor António Manuel Seixas Sampaio da Nóvoa, a compe
 
 b) No Vice-Reitor, Professor Doutor António Manuel Barros Gomes de Vallêra, a competência para autorizar despesas no âmbito da Reitoria e dos serviços dependentes, prevista na alínea b) do n.º 2 e alínea b) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante (euro) 200.000;
 
-c) Na Administradora, Mestre Maria Luísa Machado Cerdeira, a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até ao montante de (euro) 50.000;
+c) Na Administradora, Mestre [nome], a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até ao montante de (euro) 50.000;
 
-d) Na Directora de Serviços Administrativos, Licenciada Lídia Soalheiro Manteigas, a competência para autorizar despesas com a aquisição de bens e serviços, no âmbito da Reitoria, até ao montante de (euro) 5.000, e a autorização do pagamento de valor superior a (euro) 5.000, das despesas já autorizadas superiormente.
+d) Na Directora de Serviços Administrativos, Licenciada [nome], a competência para autorizar despesas com a aquisição de bens e serviços, no âmbito da Reitoria, até ao montante de (euro) 5.000, e a autorização do pagamento de valor superior a (euro) 5.000, das despesas já autorizadas superiormente.
 
-e) No Chefe de Divisão de Recursos Financeiros, Mestre Luís Manuel Lameiro Santos a autorização de pagamentos respeitantes a despesas já autorizadas, até ao montante de (euro) 5 000.
+e) No Chefe de Divisão de Recursos Financeiros, Mestre [nome] a autorização de pagamentos respeitantes a despesas já autorizadas, até ao montante de (euro) 5 000.
 
-f) Para efeitos de autorização de pagamentos, a directora Licenciada Lídia Soalheiro Manteigas será substituída na sua ausência pelo Chefe da Divisão de Recursos Financeiros, Mestre Luís Manuel Lameiro Santos.
+f) Para efeitos de autorização de pagamentos, a directora Licenciada [nome] será substituída na sua ausência pelo Chefe da Divisão de Recursos Financeiros, Mestre [nome].
 
-g) Na Coordenadora do Núcleo da Politécnica, Professora Doutora Ana Maria de Carvalho Barbosa da Cruz de Sousa Eiró a competência para autorizar despesas com a aquisição de bens e serviços no Museu Nacional de História Natural, no Instituto Geofísico do Infante D. Luís e no Museu de Ciência até ao montante de (euro) 5.000, para cada um deles.
+g) Na Coordenadora do Núcleo da Politécnica, Professora [nome] a competência para autorizar despesas com a aquisição de bens e serviços no Museu Nacional de História Natural, no Instituto Geofísico do Infante D. Luís e no Museu de Ciência até ao montante de (euro) 5.000, para cada um deles.
 
-h) No Director Executivo do Complexo Interdisciplinar, Doutor António Sá Fonseca a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de (euro) 5.000.
+h) No Director Executivo do Complexo Interdisciplinar, Doutor [nome] a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de (euro) 5.000.
 
 2 - Deliberou, ainda, o Conselho Administrativo que os meios de pagamento apenas serão válidos com as assinaturas de dois membros do Conselho Administrativo.
 

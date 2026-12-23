@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2103/2002 - AP. - Por deliberações de 7 e 29 de Agosto de 2002 dos conselhos de administração da Administração Regional de Saúde do Norte e da Administração Regional de Saúde de Lisboa e Vale do Tejo, respectivamente:
 
-Maria Ernestina Correia Caneca Brito da Silva, enfermeira graduada - autorizada a transferência do quadro de pessoal do Hospital de Egas Moniz para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Soares dos Reis.
+[nome], enfermeira graduada - autorizada a transferência do quadro de pessoal do Hospital de Egas Moniz para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Soares dos Reis.
 
 8 de Outubro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

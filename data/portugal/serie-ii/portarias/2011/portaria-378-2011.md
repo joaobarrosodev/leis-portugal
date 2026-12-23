@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1673388:por
 title: Portaria n.º 378/2011
 short_title: null
-summary: Promoção a coronel do Tenente Coronel NIM 08929484, António Melo
+summary: Promoção a coronel do Tenente Coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 18 de Outubro de 2010 de SE.xa o General Chefe do Estado-Maior do Exército, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), foi promovido por escolha ao posto de Coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas respectivamente nos artigos 56.º e 242.º do referido Estatuto, o:
 
-TCor TM, 08929484, António Melchior Pereira de Melo.
+TCor TM, [número], [nome].
 
 Este oficial conta a antiguidade no novo posto desde 12 de Outubro de 2010, em consequência de vacatura ocorrida nessa data e a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439) de 14 de Outubro.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do Cor TM, 19886885, Luís Filipe Camelo Duarte Santos.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do Cor TM, [número], [nome].
 
 12 de Novembro de 2010. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

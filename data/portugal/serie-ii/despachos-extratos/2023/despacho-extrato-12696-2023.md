@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,31 +88,31 @@ Por despachos da presidente do Instituto Politécnico de Setúbal, proferidos na
 
 De 21/06/2023:
 
-Nuno Miguel Formiga Borges - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 526,18(euro), correspondente ao escalão 1, índice 185, pelo período de 22/06/2023 a 31/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 526,18(euro), correspondente ao escalão 1, índice 185, pelo período de 22/06/2023 a 31/08/2023.
 
 De 31/07/2023:
 
-Mário Luís Rodrigues Fernandes - autorizada, pelo período de 01/08/2023 a 31/08/2024, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de acumulação a tempo parcial a 50 % para 55 %, com a remuneração mensal de 632,77(euro), correspondente ao escalão 1, índice 100 para exercer funções na Escola Superior de Educação deste Instituto Politécnico.
+[nome] - autorizada, pelo período de 01/08/2023 a 31/08/2024, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de acumulação a tempo parcial a 50 % para 55 %, com a remuneração mensal de 632,77(euro), correspondente ao escalão 1, índice 100 para exercer funções na Escola Superior de Educação deste Instituto Politécnico.
 
 De 07/08/2023:
 
-Pedro Miguel Agulhas Vitoriano - autorizada, pelo período de 16/08/2023 a 31/03/2024, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de acumulação a tempo parcial a 45 % para 40 %, com a remuneração mensal de 460,20 (euro), correspondente ao escalão 1, índice 100 para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico.
+[nome] - autorizada, pelo período de 16/08/2023 a 31/03/2024, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de acumulação a tempo parcial a 45 % para 40 %, com a remuneração mensal de 460,20 (euro), correspondente ao escalão 1, índice 100 para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico.
 
 De 07/09/2023
 
-Filipa Susana Graça Ferreira - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 50 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 575,25(euro), correspondente ao escalão 1, índice 100, pelo período de 18/09/2023 a 31/08/2024.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 50 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 575,25(euro), correspondente ao escalão 1, índice 100, pelo período de 18/09/2023 a 31/08/2024.
 
 De 25/09/2023:
 
-Tanya Mendes Silveira autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 631,42(euro), correspondente ao escalão 1, índice 185, pelo período de 01/10/2023 a 31/08/2024.
+[nome] autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 631,42(euro), correspondente ao escalão 1, índice 185, pelo período de 01/10/2023 a 31/08/2024.
 
 De 28/09/2023:
 
-Carla Alexandra Jesus Salgueiro da Maia Fernandes - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 345,15(euro), correspondente ao escalão 1, índice 100, pelo período de 28/09/2023 a 31/08/2024.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 345,15(euro), correspondente ao escalão 1, índice 100, pelo período de 28/09/2023 a 31/08/2024.
 
 De 29/09/2023:
 
-Maria Ana Manso Dionísio - autorizada, pelo período 01/10/2023 a 31/03/2024, a alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de tempo parcial de 50 % para 80 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico.
+[nome] - autorizada, pelo período 01/10/2023 a 31/03/2024, a alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de tempo parcial de 50 % para 80 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico.
 
 20 de novembro de 2023. - A Administradora, Doutora Lurdes Pedro.
 

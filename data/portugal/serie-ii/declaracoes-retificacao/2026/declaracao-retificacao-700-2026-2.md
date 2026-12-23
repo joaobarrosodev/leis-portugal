@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Para os devidos efeitos, declara-se que o [Aviso n.º 10933/2026/2](https://diar
 
 Onde se lê:
 
-«Joana Patrícia Barbosa Pereira, com efeitos a 01/05/2025»
+«[nome], com efeitos a 01/05/2025»
 
 deve ler-se:
 
-«Joana Patrícia Barbosa Pereira, com efeitos a 01/05/2024»
+«[nome], com efeitos a 01/05/2024»
 
 e onde se lê:
 
-«Rita Fernandes Gomes, com efeitos a 01/07/2025»
+«[nome], com efeitos a 01/07/2025»
 
 deve ler-se:
 
-«Rita Fernandes Gomes, com efeitos a 01/07/2024»
+«[nome], com efeitos a 01/07/2024»
 
 15 de julho de 2026. - A Vereadora dos Recursos Humanos, Ana Luísa Gomes.
 

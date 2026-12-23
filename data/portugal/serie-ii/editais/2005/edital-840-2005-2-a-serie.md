@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,13 +130,13 @@ Presidente - Presidente do Instituto Politécnico de Santarém.
 
 Vogais:
 
-Prof.ª Doutora Maria Clara Lopes Dias Ferrão Bandeira Tavares, professora-coordenadora com agregação da Escola Superior de Educação de Santarém.
+Prof.ª [nome], professora-coordenadora com agregação da Escola Superior de Educação de Santarém.
 
-Prof. Doutor António Mendes dos Santos Moderno, professor catedrático da Universidade de Aveiro.
+Prof. [nome], professor catedrático da Universidade de Aveiro.
 
-Prof. Doutor Nuno Manuel de Carvalho Ferreira Guimarães, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Prof. [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Prof. Doutor Paulo Maria Bastos Silva Dias, professor catedrático do Instituto de Educação e Psicologia da Universidade do Minho.
+Prof. [nome], professor catedrático do Instituto de Educação e Psicologia da Universidade do Minho.
 
 9 - Nos termos do n.º 3 do artigo 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o presidente do Instituto Politécnico de Santarém poderá delegar a presidência do júri.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 2330/2005 - AP. - Por deliberação de 28 de Abril de 2005 do
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro - Unidade de Soares dos Reis:
 
-Andry Sobchenko - início em 9 de Dezembro de 2004.
+[nome] - início em 9 de Dezembro de 2004.
 
-Vasyl Dupriychuk - início em 9 de Novembro de 2004.
+[nome] - início em 9 de Novembro de 2004.
 
 Centro de Saúde de Felgueiras:
 
-António José Paz Rey - início em 17 de Dezembro de 2004.
+[nome] - início em 17 de Dezembro de 2004.
 
-Raul Llontop Viera - início em 8 de Novembro de 2004.
+[nome] - início em 8 de Novembro de 2004.
 
-Ricardo Sobrino Travieso - início em 15 de Dezembro de 2004.
+[nome] - início em 15 de Dezembro de 2004.
 
 24 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

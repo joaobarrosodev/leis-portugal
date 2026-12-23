@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -242,7 +244,7 @@ i) Declaração emitida pela entidade competente a comprovar a categoria e o per
 
 a) Desconto de 30 % no acesso às Piscinas Municipais;
 
-b) Desconto de 30 % em todos os eventos no Cine Teatro Camacho Costa;
+b) Desconto de 30 % em todos os eventos no [nome];
 
 c) Redução de 30 % nas tarifas de utilização do serviço de abastecimento de água prevista no artigo 66.º do Regulamento de Abastecimento de Água do Município de Odemira;
 
@@ -260,7 +262,7 @@ b) Financiamento de 100 % da parte não comparticipada pelo Serviço Nacional de
 
 c) Desconto de 50 % no acesso às Piscinas Municipais;
 
-d) Desconto de 50 % em todos os eventos no Cine Teatro Camacho Costa.
+d) Desconto de 50 % em todos os eventos no [nome].
 
 3 - Os financiamentos referidos nas alíneas a) e b) do n.º 2 do presente artigo, anualmente e por beneficiário, não podem exceder metade do valor do salário mínimo nacional.
 

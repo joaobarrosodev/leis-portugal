@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 678/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 29 de Dezembro de 2004:
 
-Rosalina Pedrosa Maia Aguiar, assistente graduada da carreira médica de clínica geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva, quarenta e duas horas semanais, na Administração Regional de Saúde do Norte, Sub-Região do Porto, Centro de Saúde de Amarante, com efeitos a partir de 1 de Janeiro de 2005.
+[nome], assistente graduada da carreira médica de clínica geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva, quarenta e duas horas semanais, na Administração Regional de Saúde do Norte, Sub-Região do Porto, Centro de Saúde de Amarante, com efeitos a partir de 1 de Janeiro de 2005.
 
 31 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

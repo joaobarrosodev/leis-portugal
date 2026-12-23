@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1203/2010
 
-O despacho (extracto) n.º 9810/2010, de 21 de Maio, publicado no Diário da República, 2.ª série, n.º 111, de 9 de Junho de 2010, foi publicado com inexactidão, que importa corrigir, pelo que se rectifica que onde se lê «Por meu despacho de 22 de Abril de 2010, foi autorizada a contratação da Doutora Maria Cristina Castro Ribeiro» deve ler-se «Por meu despacho de 30 de Março de 2010, foi autorizada a contratação da Doutora Maria Cristina Castro Ribeiro».
+O despacho (extracto) n.º 9810/2010, de 21 de Maio, publicado no Diário da República, 2.ª série, n.º 111, de 9 de Junho de 2010, foi publicado com inexactidão, que importa corrigir, pelo que se rectifica que onde se lê «Por meu despacho de 22 de Abril de 2010, foi autorizada a contratação da Doutora [nome]» deve ler-se «Por meu despacho de 30 de Março de 2010, foi autorizada a contratação da Doutora [nome]».
 
 14 de Junho de 2010. - O Presidente, João Manuel Simões da Rocha.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Ao abrigo do n.º 2 do artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 29 de Julho, e alterado pelo [Despacho Normativo n.º 13/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2009-1142925), de 1 de Abril, declara-se que o despacho n.º 14027/2011, de 6 de Outubro, publicado no Diário da República, 2.ª série, n.º 200, de 18 de Outubro de 2011, saiu com a seguinte inexactidão, que, mediante declaração da entidade emitente, assim se rectifica:
 
-Onde se lê «o assistente operacional António da Silva Machado» deve ler-se «o assistente operacional Antonino da Silva Machado».
+Onde se lê «o assistente operacional [nome]» deve ler-se «o assistente operacional [nome]».
 
 21 de Outubro de 2011. - O Chefe do Gabinete, João Miguel Barros.
 

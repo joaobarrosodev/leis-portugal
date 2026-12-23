@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:125016424:por
 title: Regulamento n.º 759/2019
 short_title: null
-summary: Publicação do Regulamento de Avaliação do Desempenho dos Docentes da Escola Superior de Saúde Egas Moniz
+summary: Publicação do Regulamento de Avaliação do Desempenho dos Docentes da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,17 +113,17 @@ validation:
 
 # Regulamento n.º 759/2019
 
-Nos termos do artigo 41.º/2 dos Estatutos da Egas Moniz - Cooperativa de Ensino Superior, CRL, publicados na 2.ª série do Diário da República, n.º 123, de 1 de julho de 2019, e em cumprimento do artigo 142.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, promove-se a publicação do Regulamento de Avaliação do Desempenho dos Docentes da Escola Superior de Saúde Egas Moniz, aprovado em reunião de Direção da Cooperativa do dia 31 de maio de 2019.
+Nos termos do artigo 41.º/2 dos Estatutos da Egas Moniz - Cooperativa de Ensino Superior, CRL, publicados na 2.ª série do Diário da República, n.º 123, de 1 de julho de 2019, e em cumprimento do artigo 142.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, promove-se a publicação do Regulamento de Avaliação do Desempenho dos Docentes da Escola Superior de Saúde [nome], aprovado em reunião de Direção da Cooperativa do dia 31 de maio de 2019.
 
 11 de setembro de 2019. - O Presidente da Direção, José João Baltazar Mendes.
 
-Regulamento de Avaliação do Desempenho dos Docentes da Escola Superior de Saúde Egas Moniz
+Regulamento de Avaliação do Desempenho dos Docentes da Escola Superior de Saúde [nome]
 
 Preâmbulo
 
 Egas Moniz - Cooperativa de Ensino Superior, CRL, adiante designada abreviadamente por Egas Moniz, em conformidade com os seus estatutos, tem por objeto a criação de estabelecimentos de ensino superior, universitário e politécnico com a missão de promover o ensino, a investigação científica e a prestação de serviços à comunidade.
 
-É, assim, a entidade instituidora da Escola Superior de Saúde Egas Moniz, que é uma instituição orientada para a criação, transmissão e difusão da cultura, do saber e da ciência e tecnologia, em conformidade com o estatuído no [Decreto-Lei n.º 381/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1999-559020), de 22 de setembro, que procedeu ao seu reconhecimento público, que, adiante, é designado, abreviadamente, por ESSEM ou Escola.
+É, assim, a entidade instituidora da Escola Superior de Saúde [nome], que é uma instituição orientada para a criação, transmissão e difusão da cultura, do saber e da ciência e tecnologia, em conformidade com o estatuído no [Decreto-Lei n.º 381/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1999-559020), de 22 de setembro, que procedeu ao seu reconhecimento público, que, adiante, é designado, abreviadamente, por ESSEM ou Escola.
 
 Por sua vez, através do [Despacho n.º 12473/2015](https://diariodarepublica.pt/dr/detalhe/despacho/12473-2015-70907837), foram registados os estatutos da Escola, cujo texto foi publicado em anexo e que, adiante, serão referidos, abreviadamente, como Estatutos. De harmonia com o seu artigo 5.º "a ESSEM rege-se pela legislação aplicável ao ensino superior, pelos presentes estatutos e pelos regulamentos internos".
 
@@ -131,13 +133,13 @@ Considerando, por último, que nos termos do artigo 31.º dos Estatutos da ESSEM
 
 "1 - O pessoal docente da ESSEM é admitido de acordo com as habilitações necessárias e adequadas ao exercício da docência no ensino superior politécnico, nos termos da lei;
 
-2 - No processo de admissão atender-se-à às habilitações e à experiência científica, pedagógica e profissional dos docentes, sendo ouvido o Conselho Técnico-Científico" e que em conformidade com o disposto no n.º 3 do artigo 35.º "Para a progressão na carreira atender-se-à às qualificações académicas, ao mérito e avaliação do exercício da atividade docente e à disponibilidade no quadro, nos termos do respetivo regulamento" é aprovado o presente Regulamento de Avaliação do Desempenho dos Docentes da Escola Superior de Saúde Egas Moniz com as normas que se seguem.
+2 - No processo de admissão atender-se-à às habilitações e à experiência científica, pedagógica e profissional dos docentes, sendo ouvido o Conselho Técnico-Científico" e que em conformidade com o disposto no n.º 3 do artigo 35.º "Para a progressão na carreira atender-se-à às qualificações académicas, ao mérito e avaliação do exercício da atividade docente e à disponibilidade no quadro, nos termos do respetivo regulamento" é aprovado o presente Regulamento de Avaliação do Desempenho dos Docentes da Escola Superior de Saúde [nome] com as normas que se seguem.
 
 ### Capítulo I — Disposições Gerais
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-O presente regulamento é aplicável a todos os docentes da Escola Superior de Saúde Egas Moniz (ESSEM ou Escola) de que a Egas Moniz - Cooperativa de Ensino Superior, CRL (Egas Moniz) é a entidade instituidora.
+O presente regulamento é aplicável a todos os docentes da Escola Superior de Saúde [nome] (ESSEM ou Escola) de que a Egas Moniz - Cooperativa de Ensino Superior, CRL (Egas Moniz) é a entidade instituidora.
 
 ###### Artigo 2.º — Fundamento
 
@@ -277,7 +279,7 @@ d) Extensão universitária - considera o desempenho de atividades de extensão 
 
 ###### Artigo 14.º — Parâmetros da avaliação
 
-1 - Na pontuação a atribuir em cada parâmetro de avaliação deve ser considerada a contribuição prestada à realização do plano estratégico de desenvolvimento da EGAS MONIZ, CRL e da ESSEM, designadamente:
+1 - Na pontuação a atribuir em cada parâmetro de avaliação deve ser considerada a contribuição prestada à realização do plano estratégico de desenvolvimento da [nome], CRL e da ESSEM, designadamente:
 
 a) Presença regular ao serviço e aos locais onde as ações de serviço decorram;
 
@@ -469,7 +471,7 @@ d) Homologação.
 
 ###### Artigo 28.º — Início do processo
 
-Cabe ao Diretor desencadear o procedimento de avaliação, no início de janeiro, do ano seguinte ao período a que respeita a avaliação, emitindo a respetiva ordem de serviço ou comunicação por escrito, dando conhecimento ao Presidente da Direção da EGAS MONIZ.
+Cabe ao Diretor desencadear o procedimento de avaliação, no início de janeiro, do ano seguinte ao período a que respeita a avaliação, emitindo a respetiva ordem de serviço ou comunicação por escrito, dando conhecimento ao Presidente da Direção da [nome].
 
 ###### Artigo 29.º — Autoavaliação
 
@@ -585,9 +587,9 @@ A primeira avaliação a realizar na Escola, nos termos do presente regulamento,
 
 Este Regulamento entra em vigor após a sua aprovação.
 
-Este Regulamento de Avaliação do Desempenho dos Docentes da Escola Superior de Saúde Egas Moniz foi aprovado em reunião da Direção da EGAS MONIZ - Cooperativa de Ensino Superior, CRL, sua entidade instituidora, depois de ouvido o Diretor, e sem audição de organizações sindicais por falta de representatividade, em 31 de maio de 2019.
+Este Regulamento de Avaliação do Desempenho dos Docentes da Escola Superior de Saúde [nome] foi aprovado em reunião da Direção da [nome] - Cooperativa de Ensino Superior, CRL, sua entidade instituidora, depois de ouvido o Diretor, e sem audição de organizações sindicais por falta de representatividade, em 31 de maio de 2019.
 
-## ANEXO — Avaliação do Desempenho dos Docentes da ESSEM - Escola Superior de Saúde Egas Moniz
+## ANEXO — Avaliação do Desempenho dos Docentes da ESSEM - Escola Superior de Saúde [nome]
 
 1 - Apuramento da avaliação final
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Assim, no uso da competência regulamentar prevista nos artigos 112.º n.º 7 e 
 
 2 - A organização do mercado de rua é da responsabilidade da Câmara Municipal de Mértola.
 
-3 - O mercado de rua realiza-se no Centro Histórico e arrabalde da vila de Mértola estando pré-definidas para a sua instalação as seguintes ruas: da Igreja, Dr. Manuel Francisco Gomes, Largo da Alcachofra e Largo Vasco da Gama.
+3 - O mercado de rua realiza-se no Centro Histórico e arrabalde da vila de Mértola estando pré-definidas para a sua instalação as seguintes ruas: da Igreja, Dr. [nome], Largo da Alcachofra e Largo Vasco da Gama.
 
 4 - Caso assim a organização entenda o mercado pode ser expandido para outras zonas do Centro Histórico.
 
@@ -173,7 +175,7 @@ e) Os projetos a apresentar não deverão contemplar a venda de bebidas alcoóli
 
 1 - Após a comunicação da seleção das candidaturas, as inscrições deverão ser formalizadas através do pagamento até ao último dia útil do mês de abril do ano do festival.
 
-2 - O pagamento deverá ser efetuado na tesouraria da Câmara Municipal de Mértola, sita no Largo Vasco da Gama em Mértola ou através de transferência bancária para o NIB 003504590000043473006 (neste caso exige-se o envio de cópia do talão de depósito).
+2 - O pagamento deverá ser efetuado na tesouraria da Câmara Municipal de Mértola, sita no Largo Vasco da Gama em Mértola ou através de transferência bancária para o NIB [número] (neste caso exige-se o envio de cópia do talão de depósito).
 
 3 - O não pagamento da inscrição até à data estipulada no n.º 1 determina a exclusão automática do candidato.
 

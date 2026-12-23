@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18515
 title: Autorização da CNPD n.º 3713/2009
 short_title: null
-summary: SANDRA MARGARIDA FERREIRA DA SILVA — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SANDRA MARGARIDA FERREIRA DA SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 1686/07
 AUTORIZAÇÃO N° 3713 12009
-I - O Pedido 1. Sandra Margarida Ferreira da Silva veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Av. José Gregório n° 218 - 1°
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Av. José Gregório n° 218 - 1°
 Dto. Dr. L - Marinha Grande)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no gabinete, recepção frente e traseira do edifício.
@@ -148,7 +148,7 @@ Finalmente refira-se que a CNPD aprecia as notificações de tratamento de video
 Pelo supra exposto e em síntese por entender que a recolha de imagem é desproporcional e excessiva no âmbito da actividade profissional exercida pela requerente, a CNPD decide manter a posição adoptada no projecto de autorização entretanto remetido à entidade requerente, negando a captação de imagens no interior do gabinete durante o período de trabalho da mesma.
 III- Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Sandra Margarida Ferreira da Silva.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 Rua de São Bento, 148-3" • 1200-821 LISBOA

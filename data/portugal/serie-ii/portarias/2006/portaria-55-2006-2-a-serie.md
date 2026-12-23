@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TABST:
 
 Major:
 
-CAP/TABST Q 057404-L, Hermínio António de Jesus dos Santos, DGMFA.
+CAP/TABST Q [número], [nome], DGMFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST 020231-C, António Maria da Silva Gomes, verificada em 10 de Outubro de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST [número], [nome], verificada em 10 de Outubro de 2005.
 
 Conta a antiguidade e os efeitos administrativos desde 10 de Outubro de 2005.
 

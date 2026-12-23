@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:206678834:por
 title: Deliberação n.º 115/2023
 short_title: null
-summary: Designação da mestre Vera Lúcia Ascensão Alves Sousa para exercer, em regime de comissão de serviço, o cargo de chefe
-  de divisão do Gabinete de Documentação e Comunicação
+summary: Designação da mestre [nome] para exercer, em regime de comissão de serviço, o cargo de chefe de divisão do Gabinete
+  de Documentação e Comunicação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,42 +95,14 @@ validation:
 
 Ao abrigo do disposto no n.º 1 do artigo 20.º e nos n.os 1 e 2 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Camões - Instituto da Cooperação e da Língua, I. P. procedeu à abertura de procedimento concursal para recrutamento e seleção do titular do cargo de Chefe de Divisão do Gabinete de Documentação e Comunicação, publicitado no Diário da República através do [Aviso (extrato) n.º 13899/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/13899-2022-185971735), Parte J1, n.º 133, de 12 de julho de 2022.
 
-Cumpridos os formalismos legais e de seleção, a escolha do júri recaiu na mestre Vera Lúcia Ascensão Alves Sousa por se considerar que reunia as condições adequadas ao cargo a prover, designadamente, ser detentora de um currículo profissional adequado às exigências e responsabilidades, com experiência em cargos de direção, bem como excelente motivação para ocupar o cargo e, ainda, conhecimentos relevantes para a função a concurso, conforme resulta da nota curricular, que se anexa.
+Cumpridos os formalismos legais e de seleção, a escolha do júri recaiu na mestre [nome] por se considerar que reunia as condições adequadas ao cargo a prover, designadamente, ser detentora de um currículo profissional adequado às exigências e responsabilidades, com experiência em cargos de direção, bem como excelente motivação para ocupar o cargo e, ainda, conhecimentos relevantes para a função a concurso, conforme resulta da nota curricular, que se anexa.
 
-Assim, torna-se público que, por deliberação do Conselho Diretivo de 7 de dezembro de 2022, foi designada, em comissão de serviço, pelo período de três anos, a mestre Vera Lúcia Ascensão Alves Sousa, técnica superior do Gabinete de Comunicação, Imagem e Relações Públicas da Reitoria da Universidade Nova de Lisboa, para exercer o cargo de Chefe de Divisão do Gabinete de Documentação e Comunicação, com efeitos àquela data.
+Assim, torna-se público que, por deliberação do Conselho Diretivo de 7 de dezembro de 2022, foi designada, em comissão de serviço, pelo período de três anos, a mestre [nome], técnica superior do Gabinete de Comunicação, Imagem e Relações Públicas da Reitoria da Universidade Nova de Lisboa, para exercer o cargo de Chefe de Divisão do Gabinete de Documentação e Comunicação, com efeitos àquela data.
 
 11 de janeiro de 2023. - O Presidente do Conselho Diretivo, João Ribeiro de Almeida.
 
 Nota Curricular
 
-Nome: Vera Lúcia Ascensão Alves Sousa
-
-Formação Académica
-
-Pós-graduação em Digital Marketing and Analytics, na NOVA Information Management School da Universidade Nova de Lisboa. (2015)
-
-Mestrado em Comunicação, Cultura e Tecnologias de Informação no ISCTE - Instituto Universitário de Lisboa. (2013)
-
-Licenciatura em Ciências da Comunicação na Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa. (2005)
-
-Formação complementar:
-
-FORGEP - Programa de Formação em Gestão Pública; Curso "Essencial do RGPD"; Regulamento Geral sobre Proteção de Dados/ Geral - Formação base de gestão executiva e técnicooperacional;
-
-Formação de acompanhamento no software Archeevo; Formação Pedagógica Inicial de Formadores; Análise de Redes Sociais; Técnicas de Redação Online: internet, intranet, mail, newsletter; E-mail marketing; Google Tag Manager Fundamentals; Learn to Program: the Fundamentals; Google Analytics Platform Principles; Certificate in Advanced English; Gestão de Projetos; Introduction to Infographics and Data Visualization; grupo de trabalho da Portaria Arquivística da UNL; formação RCAAP - Repositório Científico de Acesso Aberto de Portugal; participação em diversos seminários de marketing e comunicação. Participação em representação institucional nas rede de Pontos Focais de Comunicação para a Cooperação Ibero-Americana, Rede de Comunicação para o Desenvolvimento (DevCom) da OCDE e Rede de Comunicação para o Desenvolvimento da União Europeia.
-
-Experiência Profissional:
-
-Chefe de Divisão do Gabinete de Documentação e Comunicação do Camões - Instituto da Cooperação e da Língua, I. P. (desde 2016)
-
-Técnica Superior no Gabinete de Comunicação, Imagem e Relações Públicas da Reitoria da Universidade Nova de Lisboa (2006-2016)
-
-Técnica na área de Comunicação e Marketing na editora Publisher Team (2005)
-
-Membro da Assembleia Geral do Conselho Nacional de Juventude (2012-2014)
-
-Publicações:
-
-Coautora do livro «INTERNET: Comunicação em Rede (Edição 2013)» Dissertação de Mestrado: «Multitasking na sociedade em rede: diferenças geracionais nas atividades realizadas em regime de multitarefa» (2013)
+[…]
 
 316067252

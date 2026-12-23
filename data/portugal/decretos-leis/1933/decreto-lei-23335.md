@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23335-1933-326479
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23335-1933-326479
+  content_url: https://files.diariodarepublica.pt/1s/1933/12/28200/21372137.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:44:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c1f8696188da1d659090aa4aa9f4247903834f978f877c8059b156ca143db01b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:44:22Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23335
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/28200/21372137.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/28200/21372137.pdf)
+
+O § 2.º do artigo 30.º do decreto-lei n.º 18:381, de 24 de Maio de 1930, permite ao Ministro das Finanças autorizar o pagamento de reposições em prestações mensais, desde que o seu número não exceda o têrmo do ano económico seguinte àquele em que o despacho fôr proferido.
+
+Tendo-se verificado porém que por vezes se apresentam requerimentos solicitando autorizações para o pagamento em prestações de quantias superiores à totalidade dos vencimentos a que os funcionários requerentes terão direito durante o período que decorre até ao limite fixado no referido parágrafo;
+
+Tendo em atenção a necessidade de acautelar os interêsses do Tesouro, sem contudo alterar as disposições legais que facultam a entrega em prestações das importâncias a repor;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Se algum funcionário, empregado ou pensionista do Estado houver de repor quantia superior a 50 por cento da totalidade dos vencimentos a que tiver direito durante o período máximo previsto no § 2.º do artigo 30.º do decreto-lei n.º 18:381, de 24 de Maio de 1930, poderá ser aumentado o número de prestações a que se refere o citado parágrafo até completo reembôlso pelo Estado da totalidade da importância devida.
+
+§ único. O funcionário, empregado ou pensionista do Estado que pretenda lhe seja aplicado o que neste artigo se estabelece deverá declarar os vencimentos que está percebendo e rendimentos que usufrue, ficando sujeito à apresentação de documentos comprovativos das suas declarações quando se-entender conveniente.
+
+Art. 2.º Às reposições efectuadas nos termos do artigo anterior e nos do § 2.º do artigo 30.º do decreto-lei n.º 18:381, de 24 de Maio de 1930, não estão sujeitas a juros de mora. -
+
+Publique-se e eumpra-se como nêle se contóm.
+
+Paços do Govêrno da República, 11 de Dezembro de 1933.— ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira— Aníbal de Mesquita Guimarãis— José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebasão Garcia Ramires — Leovigitdo Queimado Franco de ousa.

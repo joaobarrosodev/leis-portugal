@@ -132,7 +132,7 @@ validation:
 
 de 13 de Julho
 
-Pela [Portaria n.º 667-L6/93](https://diariodarepublica.pt/dr/detalhe/portaria/667-l6-1993-402133), de 14 de Julho, foi concedida a Heliodoro Francisco Garvato Pereira uma zona de caça turística com uma área de 1194,8250 ha, situada no município de Alcácer do Sal.
+Pela [Portaria n.º 667-L6/93](https://diariodarepublica.pt/dr/detalhe/portaria/667-l6-1993-402133), de 14 de Julho, foi concedida a [nome] uma zona de caça turística com uma área de 1194,8250 ha, situada no município de Alcácer do Sal.
 
 O concessionário requereu agora a anexação de algumas propriedades com uma área de 145,30 ha.
 
@@ -146,9 +146,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados "Herdade de Vale Ferreira", "Herdade de Alfebre do Mar" e "Herdade da Arouquinha", sitos na freguesia de Santiago, município de Alcácer do Sal, com uma área de 1340,1250 ha, conforme planta anexa ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 14 de Julho de 2002, a Heliodoro Francisco Garvato Pereira, entidade equiparada a pessoa colectiva com o n.º 804085498 e sede na Rua dos Almocreves, 3, Alcácer do Sal, a zona de caça turística das Herdades de Vale Ferreira e Alfebre do Mar (processo n.º 1456 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 14 de Julho de 2002, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística das Herdades de Vale Ferreira e Alfebre do Mar (processo n.º 1456 do Instituto Florestal).
 
-3.º Heliodoro Francisco Garvato Pereira, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,27 +93,27 @@ No n.º 4, «Remunerações», onde se lê «correspondente à 1.ª posição re
 
 No n.º 9, «Composição do júri», onde se lê:
 
-«Presidente: Prof.º Carlos Manuel Nunes Nunes, adjunto da directora.
+«Presidente: Prof.º [nome], adjunto da directora.
 
-1.º vogal efectivo: Prof.ª Marília Salvador Henriques Fernandes, subdirectora, legal substituto do presidente do júri nas respectivas faltas, audiências e impedimentos.
+1.º vogal efectivo: Prof.ª [nome], subdirectora, legal substituto do presidente do júri nas respectivas faltas, audiências e impedimentos.
 
-2.º Vogal efectivo: Ana Cristina da Conceição Marreiros Berto, encarregada da coordenação do pessoal assistente operacional.
+2.º Vogal efectivo: [nome], encarregada da coordenação do pessoal assistente operacional.
 
-1.º Vogal suplente: Prof.ª Graça Maria Dias Fernandes, directora.
+1.º Vogal suplente: Prof.ª [nome], directora.
 
-2.º Vogal suplente: Alice da Conceição Martins Viriato Guerreiro, assistente operacional»
+2.º Vogal suplente: [nome], assistente operacional»
 
 deve ler-se:
 
-«Presidente: Prof.ª Anabela Menor Gamboa Campos, adjunta da directora.
+«Presidente: Prof.ª [nome], adjunta da directora.
 
-1.º Vogal efectivo: Prof.ª Ana Cristina Silva Martins Valadares Marques, subdirectora, legal substituta da presidente do júri nas respectivas faltas, audiências e impedimentos.
+1.º Vogal efectivo: Prof.ª [nome], subdirectora, legal substituta da presidente do júri nas respectivas faltas, audiências e impedimentos.
 
-2.º Vogal efectivo: Ana Cristina da Conceição Marreiros Berto, encarregada da coordenação do pessoal assistente operacional.
+2.º Vogal efectivo: [nome], encarregada da coordenação do pessoal assistente operacional.
 
-1.º Vogal suplente: Prof.ª Graça Maria Dias Fernandes, directora.
+1.º Vogal suplente: Prof.ª [nome], directora.
 
-2.º Vogal suplente: Alice da Conceição Martins Viriato Guerreiro, assistente operacional.»
+2.º Vogal suplente: [nome], assistente operacional.»
 
 4 de Fevereiro de 2010. - A Directora, Graça Maria Dias Fernandes.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +89,19 @@ Declaração de rectificação n.º 258/2011
 
 Por meu despacho de 20 de Janeiro de 2011, foi alterado o júri do procedimento concursal comum para recrutamento de 25 postos de trabalho na carreira/categoria de técnico superior constantes do mapa de pessoal da Autoridade para as Condições do Trabalho, na modalidade de contrato em funções públicas por tempo indeterminado, publicado pelo despacho n.º 20793/2009 no Diário da República, 2.ª série, n.º 180, de 16 de Setembro de 2009, a pp. 37880 a 37883, que passa a ter a seguinte constituição:
 
-«Presidente - Dr. Luís Filipe do Nascimento Lopes, coordenador executivo para a Promoção da Segurança e Saúde no Trabalho.
+«Presidente - Dr. [nome], coordenador executivo para a Promoção da Segurança e Saúde no Trabalho.
 
 Vogais efectivos:
 
-1.º Dr. Carlos Manuel da Fonseca Graça, inspector superior principal, que substitui o presidente nas suas faltas e impedimentos.
+1.º Dr. [nome], inspector superior principal, que substitui o presidente nas suas faltas e impedimentos.
 
-2.º Arquitecto José Manuel Nicolau Santos, director de serviços para a Promoção da Segurança e Saúde no Trabalho.
+2.º [nome], director de serviços para a Promoção da Segurança e Saúde no Trabalho.
 
 Vogais suplentes:
 
-1.º Dr. Humberto Augusto Brito da Silva, chefe de divisão de Promoção e Avaliação de Programas e Estudos.
+1.º Dr. [nome], chefe de divisão de Promoção e Avaliação de Programas e Estudos.
 
-2.º Dr. João Paulo Nogueira Estanislau, técnico superior.»
+2.º Dr. [nome], técnico superior.»
 
 25 de Janeiro de 2011. - O Inspector-Geral do Trabalho, José Luís Forte.
 

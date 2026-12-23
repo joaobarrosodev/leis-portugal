@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,6 +136,6 @@ Manda o Governo, pelo Secretário de Estado da Administração Patrimonial e Equ
 
 4.º A presente Portaria produz efeitos a partir da data da sua assinatura.
 
-8 de novembro de 2013. - O Secretário de Estado Adjunto e do Orçamento, Hélder Manuel Gomes dos Reis. - O Secretário de Estado da Administração Patrimonial e Equipamentos do Ministério da Justiça (competência delegada por [Despacho n.º 7463/2013](https://diariodarepublica.pt/dr/detalhe/despacho/7463-2013-1170066), da Ministra da Justiça de 27 de maio de 2013, publicado em DR, 2.ª série, de 11 junho de 2013), Fernando Ferreira Santo.
+8 de novembro de 2013. - O Secretário de Estado Adjunto e do Orçamento, Hélder Manuel Gomes dos Reis. - O Secretário de Estado da Administração Patrimonial e Equipamentos do Ministério da Justiça (competência delegada por [Despacho n.º 7463/2013](https://diariodarepublica.pt/dr/detalhe/despacho/7463-2013-1170066), da Ministra da Justiça de 27 de maio de 2013, publicado em DR, 2.ª série, de 11 junho de 2013), [nome].
 
 207393108

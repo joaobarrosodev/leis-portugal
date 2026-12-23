@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57927
 title: Autorização da CNPD n.º 7391/2013
 short_title: null
-summary: Ângelo Paiva Oliveira — Estudo Observacional para avaliação da tolerância e controlo do cancro da próstata...
+summary: '[nome] — Estudo Observacional para avaliação da tolerância e controlo do cancro da próstata...'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ângelo Paiva Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.º 7391 12013
 I. Do Pedido
-Ângelo Paiva Oliveira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da tolerância e controlo do cancro da próstata com radioterapia de hipofracionamento extremo em dois esquemas terapêuticos.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da tolerância e controlo do cancro da próstata com radioterapia de hipofracionamento extremo em dois esquemas terapêuticos.
 Serão incluídos no estudo indivíduos diagnosticados com a patologia, em estádio cT1c-cT3a sem indicação para irradiação profilática ganglionar, que recorram às consultas de Radioncologia do IPO Porto.
 A participação no estudo implica a inclusão num dos braços do estudo, um dos quais receberá radioterapia ao longo de nove dias alternados e o outro ao longo de 28 dias, sendo recolhidos dados demográficos e dados de saúde do processo clínico pelo médico assistente.
 O médico assistente, investigador no estudo, solicitará o consentimento informado dos participantes no estudo, cujo investigador principal conservará em lugar de acesso reservado no hospital.
@@ -106,7 +106,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Angelo Paiva Oliveira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação da tolerância e controlo do cancro da próstata com radioterapia de hipofracionamento extremo em dois esquemas terapêuticos.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
@@ -126,7 +126,7 @@ Prazo de conservação: Os dados pessoais devem ser destruídos um mês após o 
 Dos termos e condições fixados na Deliberação n.º 227/ 2007 e na presente
 Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 22 de outubro de 2013
-Luis Paiva de Andrade (Relator), Luís Barroso, Ana Roque, Carlos Campos Lobo,
+Luis [nome] de Andrade (Relator), Luís Barroso, Ana Roque, Carlos Campos Lobo,
 Helena Delgado António, Vasco Almeida
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

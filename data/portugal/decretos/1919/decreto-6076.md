@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6076-1919-360367
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6076-1919-360367
+  content_url: https://files.diariodarepublica.pt/1s/1919/09/17600/19321932.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:19:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e617fff4ae55db32681209a6053ffb5740e2a5938df3119eee995b22feb52a0f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:19:49Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6076
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/17600/19321932.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/17600/19321932.pdf)
+
+Achando-se em pleno vigor, emquanto não for revisto e alterado, o decreto n.º 4:655, de 10 de Julho do 1918, que aprovou o regulamento da produção o comércio dos vinhos do Pórto; o
+
+E tornando-se necessário normalizar definitivamento a vida da Comissão de Viticultura da Região do Douro, à cargo da qual estão todos os importantes serviços de que dependo a defesa dum dos nossos mais ricos produtos de exportação;
+
+Sob proposta do Ministro. da Agricultara:
+
+“Hei por bem decretar o seguinte: x 1.º Que se proceda à eleição da Comissão de Viticultura da Região do Douro. no segundo domingo do mês de Dezembro próximo. .
+
+2:º Que as relações'dos quarenta maiores vinicultores de cada concelho sejam organizadas é afixadas dúrante o mês de Setembro, dovendo as reclamações acôrca da relação de cada concelho ser apresentadas até o dia 15 de Outubró c resolvidas pela Comissão de Viticultura até 30 do mesmo més, e até 25 de Novembro os recursos para o Conselho Superior de Agricultara,
+
+3.º Que em tudo mais se cumpra integralmente o exposto na secção 1.º do capítulo 3.º, artigos 7.º e seguintes, do decreto n.º 4:655, de 10 de Julho de 1918.
+
+4.º Quo figuem revogadas as disposições em contrário.
+
+O Ministro da Agricultura o faça publicar. Paços do Govêrno da República, 2 de Setembro de 1919. — João DO OaxTO E CASTRO SILVA ANTUXES— César Justino de Lima Alves. o
+
+MI SPP DANDIA BELLA PI PPINANDRADA.

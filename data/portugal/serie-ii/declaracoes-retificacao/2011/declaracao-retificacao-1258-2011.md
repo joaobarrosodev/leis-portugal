@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,105 +105,105 @@ Onde se lê:
 
 Chefe de Gabinete
 
-Pedro Miguel Pires Ramos
+[nome]
 
 Consultores
 
-Alda Maria Cortes Mota
+[nome]
 
-Ana Paula Soares de Sousa
+[nome]
 
-António José Rodrigues
+[nome]
 
-Armando Rodrigues
+[nome]
 
-Carlos Alberto Vaz Chaparro
+[nome]
 
-Deolinda Leal Santos de Matos Bernardino
+[nome]
 
-Eduardo Ferreira Nunes
+[nome]
 
-Elsa Margarida Manteigas Pedro
+[nome]
 
-Eugénio Baeta Ribeiro Pisco
+[nome]
 
-Francisco Joaquim Lourenço Pereira
+[nome]
 
-Joana Isabel de Brito Guterres Flores
+[nome]
 
-João Armando Castelo dos Santos
+[nome]
 
-Judite Alice de Almeida Rôxo
+[nome]
 
-Luís Manuel Ventura Corceiro Mendes
+[nome]
 
-Manuel Clemente Gonçalves Ferreira
+[nome]
 
-Manuel Eugénio Pacheco da Costa Ruivo
+[nome]
 
-Maria Alice Carregosa Rodrigo
+[nome]
 
-Maria da Conceição Morais Matias
+[nome]
 
-Maria do Céu de Oliveira Ferreira
+[nome]
 
-Maria Margarida Jesus Simão Martinho
+[nome]
 
-Maria Olga Domingos Constança
+[nome]
 
-Maria Olívia Pires Ferro
+[nome]
 
-Ramiro Silvestre Lopes Machado da Silva
+[nome]
 
-Valdemar Lopes dos Santos
+[nome]
 
-Virgolino dos Santos Rodrigo
+[nome]
 
-Zózimo Felício Neves Pereira Amado
+[nome]
 
 Adjunto de Gabinete
 
-Ana Maria Gloria Serrano
+[nome]
 
 Assessores
 
-João Manuel Barros Carreiro Neves
+[nome]
 
-Lúcia Alexandra Pereira de Sousa Gomes
+[nome]
 
-Ricardo Jorge Fialho Oliveira
+[nome]
 
 Secretárias de Gabinete
 
-Ana Paula Oliveira Barata
+[nome]
 
-Ana Paula Pereira Batalha
+[nome]
 
-Anabela Teixeira Costa Cunha
+[nome]
 
-Maria da Conceição Patrocínio Correia Castanheiro
+[nome]
 
-Maria Gabriela Geraldes Pedroso
+[nome]
 
 Secretários Auxiliares
 
-Álvaro Miguel Bernardo Figueiredo
+[nome]
 
-Maria Fernanda Gomes
+[nome]
 
-Maria Margarida Paiva Amador
+[nome]
 
-Tânia Cristina Mateus Costa
+[nome]
 
 Auxiliar Administrativo
 
-José João Duarte Pacheco
+[nome]
 
-Pedro Miguel Pires Ramos, funcionário do Município de Setúbal, técnico superior de 2.ª classe junto da Divisão de Turismo e Actividades Económicas;
+[nome], funcionário do Município de Setúbal, técnico superior de 2.ª classe junto da Divisão de Turismo e Actividades Económicas;
 
-Joana Isabel de Brito Guterres Flores, funcionária do Município de Vila Franca de Xira, assistente administrativa principal junto da Divisão de Informação e Relações Públicas; e
+[nome], funcionária do Município de Vila Franca de Xira, assistente administrativa principal junto da Divisão de Informação e Relações Públicas; e
 
-Tânia Cristina Mateus Costa, funcionária do Município de Loures, aí colocada na Divisão de Informação e Relações Públicas, foram requisitados nos termos da lei aplicável, aos respectivos Municípios, tendo sido obtido o respectivo despacho de autorização devidamente assinado.
+[nome], funcionária do Município de Loures, aí colocada na Divisão de Informação e Relações Públicas, foram requisitados nos termos da lei aplicável, aos respectivos Municípios, tendo sido obtido o respectivo despacho de autorização devidamente assinado.
 
 4 de Julho de 2011. - A Secretária-Geral, Conselheira Adelina Sá Carvalho.»
 
@@ -209,101 +211,101 @@ deve ler-se:
 
 «Por despacho de 22 de Junho de 2011 do presidente do Grupo Parlamentar do Partido Comunista Português, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, e ainda da [Lei n.º 13/2010](https://diariodarepublica.pt/dr/detalhe/lei/13-2010-334321), de 19 de Julho, e da [Lei n.º 55/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-2010-306575), de 24 de Dezembro, e ainda da alínea h) do artigo 9.º do Regimento da Assembleia da República, são nomeados, com efeitos a partir do dia 20 de Junho de 2011, o seguinte pessoal para o gabinete de apoio do Grupo Parlamentar do Partido Comunista Português:
 
-Chefe de gabinete - Pedro Miguel Pires Ramos.
+Chefe de gabinete - [nome].
 
 Consultores:
 
-Alda Maria Cortes Mota.
+[nome].
 
-António José Rodrigues.
+[nome].
 
-Armando Rodrigues.
+[nome].
 
-Carlos Alberto Vaz Chaparro.
+[nome].
 
-Deolinda Leal Santos de Matos Bernardino.
+[nome].
 
-Eduardo Ferreira Nunes.
+[nome].
 
-Elsa Margarida Manteigas Pedro.
+[nome].
 
-Eugénio Baeta Ribeiro Pisco.
+[nome].
 
-Francisco Joaquim Lourenço Pereira.
+[nome].
 
-Joana Isabel de Brito Guterres Flores.
+[nome].
 
-João Armando Castelo dos Santos.
+[nome].
 
-Judite Alice de Almeida Rôxo.
+[nome].
 
-Luís Manuel Ventura Corceiro Mendes.
+[nome].
 
-Manuel Clemente Gonçalves Ferreira.
+[nome].
 
-Manuel Eugénio Pacheco da Costa Ruivo.
+[nome].
 
-Maria Alice Carregosa Rodrigo.
+[nome].
 
-Maria da Conceição Morais Matias.
+[nome].
 
-Maria do Céu de Oliveira Ferreira.
+[nome].
 
-Maria Margarida Jesus Simão Martinho.
+[nome].
 
-Maria Olga Domingos Constança.
+[nome].
 
-Maria Olívia Pires Ferro.
+[nome].
 
-Ramiro Silvestre Lopes Machado da Silva.
+[nome].
 
-Valdemar Lopes dos Santos.
+[nome].
 
-Virgolino dos Santos Rodrigo.
+[nome].
 
-Zózimo Felício Neves Pereira Amado.
+[nome].
 
 Adjunto de Gabinete.
 
-Ana Maria Gloria Serrano.
+[nome].
 
 Assessores:
 
-João Manuel Barros Carreiro Neves.
+[nome].
 
-Lúcia Alexandra Pereira de Sousa Gomes.
+[nome].
 
-Ricardo Jorge Fialho Oliveira.
+[nome].
 
 Secretárias de Gabinete.
 
-Ana Paula Oliveira Barata.
+[nome].
 
-Ana Paula Pereira Batalha.
+[nome].
 
-Anabela Teixeira Costa Cunha.
+[nome].
 
-Maria da Conceição Patrocínio Correia Castanheiro.
+[nome].
 
-Maria Gabriela Geraldes Pedroso.
+[nome].
 
 Secretários auxiliares:
 
-Álvaro Miguel Bernardo Figueiredo.
+[nome].
 
-Maria Fernanda Gomes.
+[nome].
 
-Maria Margarida Paiva Amador.
+[nome].
 
-Tânia Cristina Mateus Costa.
+[nome].
 
-Auxiliar administrativo - José João Duarte Pacheco.
+Auxiliar administrativo - [nome].
 
-Pedro Miguel Pires Ramos, funcionário do município de Setúbal, técnico superior de 2.ª classe junto da Divisão de Turismo e Actividades Económicas;
+[nome], funcionário do município de Setúbal, técnico superior de 2.ª classe junto da Divisão de Turismo e Actividades Económicas;
 
-Joana Isabel de Brito Guterres Flores, funcionária do município de Vila Franca de Xira, assistente administrativa principal junto da Divisão de Informação e Relações Públicas; e
+[nome], funcionária do município de Vila Franca de Xira, assistente administrativa principal junto da Divisão de Informação e Relações Públicas; e
 
-Tânia Cristina Mateus Costa, funcionária do município de Loures, aí colocada na Divisão de Informação e Relações Públicas,
+[nome], funcionária do município de Loures, aí colocada na Divisão de Informação e Relações Públicas,
 
 foram requisitados, nos termos da lei aplicável, aos respectivos municípios, tendo sido obtido o respectivo despacho de autorização devidamente assinado.
 

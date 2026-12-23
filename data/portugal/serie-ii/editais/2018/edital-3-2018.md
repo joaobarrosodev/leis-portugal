@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Delegação de competências para autorização de requisições internas e autorização de despesas e adjudicação de aquisição de bens e serviços
 
-Dr. Joaquim Barbosa Ferreira Couto, presidente da câmara municipal de Santo Tirso, torna público, para efeitos do disposto no n.º 2 do artigo 47.º e artigo 159.º do Código do Procedimento Administrativo, aprovado pelo DL n.º 4/2015, de 7 de janeiro, e artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que, por seu despacho de 30 de novembro do corrente ano, foi delegada no senhor vereador Dr. Alberto Manuel Martins Costa, a competência prevista na alínea f) do n.º 1 do artigo 35.º do referido Anexo I, para autorizar o fornecimento/aquisição de bens ou serviços, cabendo nesta competência a autorização da respetiva despesa, a aprovação dos respetivos programas de procedimento e caderno de encargos, e a consequente decisão de adjudicação, até ao limite da sua competência própria (149 639,00 (euro)).
+Dr. Joaquim Barbosa Ferreira Couto, presidente da câmara municipal de Santo Tirso, torna público, para efeitos do disposto no n.º 2 do artigo 47.º e artigo 159.º do Código do Procedimento Administrativo, aprovado pelo DL n.º 4/2015, de 7 de janeiro, e artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que, por seu despacho de 30 de novembro do corrente ano, foi delegada no senhor vereador Dr. [nome], a competência prevista na alínea f) do n.º 1 do artigo 35.º do referido Anexo I, para autorizar o fornecimento/aquisição de bens ou serviços, cabendo nesta competência a autorização da respetiva despesa, a aprovação dos respetivos programas de procedimento e caderno de encargos, e a consequente decisão de adjudicação, até ao limite da sua competência própria (149 639,00 (euro)).
 
 Foi ainda delegada no identificado vereador a competência para autorizar requisições internas, quer relativamente a pedidos de bens e serviços necessários ao desenvolvimento das áreas de gestão municipal que lhe compete coordenar, quer noutras áreas de gestão municipal, sendo que, neste último caso, os pedidos (requisições internas) devam ser objeto de prévio despacho do vereador com superintendência na respetiva área de gestão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2329/2010
 
-Por ter saído com inexactidão o despacho n.º 16 639/2010, publicado no Diário da República, 2.ª série, n.º 212, de 2 de Novembro de 2010, a p. 54 359, relativo ao contrato de trabalho em funções públicas por tempo indeterminado do mestre José Alberto de Sousa Rodrigues, rectifica-se que onde se lê «Licenciado José Alberto de Sousa Rodrigues» deve ler-se Mestre José Alberto de Sousa Rodrigues» e onde se lê «com efeitos a partir da data do início de funções» deve ler-se «com efeitos a partir de 13 de Julho de 2009». (Isento de fiscalização prévia do Tribunal de Contas.)
+Por ter saído com inexactidão o despacho n.º 16 639/2010, publicado no Diário da República, 2.ª série, n.º 212, de 2 de Novembro de 2010, a p. 54 359, relativo ao contrato de trabalho em funções públicas por tempo indeterminado do mestre [nome], rectifica-se que onde se lê «Licenciado [nome]» deve ler-se Mestre [nome]» e onde se lê «com efeitos a partir da data do início de funções» deve ler-se «com efeitos a partir de 13 de Julho de 2009». (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Novembro de 2010. - O Presidente, José Carlos Lourenço Quadrado.
 

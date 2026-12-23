@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,15 +105,15 @@ Na p. 5, onde se lê:
 
 PEDOPSIQUIATRIA - Ref.ª A
 
-Presidente: Dr.ª Paula Cristina Moreira Antunes Correia
+Presidente: Dr.ª [nome]
 
-1.º vogal efetivo: Dr.ª Ana Rita Dinis Borges
+1.º vogal efetivo: Dr.ª [nome]
 
-2.º vogal efetivo: Dr.ª Ana Rita Marques Saraiva
+2.º vogal efetivo: Dr.ª [nome]
 
-1.º vogal suplente: Dr. Jorge Manuel Jesus Silva
+1.º vogal suplente: Dr. [nome]
 
-2.º vogal suplente: Dr.ª Alexandre Fonseca Amaral»
+2.º vogal suplente: Dr.ª [nome]»
 
 deve ler-se:
 
@@ -119,15 +121,15 @@ deve ler-se:
 
 PEDOPSIQUIATRIA - Ref.ª A
 
-Presidente: Dr.ª Paula Cristina Moreira Antunes Correia
+Presidente: Dr.ª [nome]
 
-1.º vogal efetivo: Carla Alexandra de Menezes Borges de Pinho
+1.º vogal efetivo: [nome]
 
-2.º vogal efetivo: Filipa Manuela da Silva Sousa
+2.º vogal efetivo: [nome]
 
-1.º vogal suplente: Teresa Margarida da Cruz Cartaxo
+1.º vogal suplente: [nome]
 
-2.º vogal suplente: Maria Silvina Salvado Fontes».
+2.º vogal suplente: [nome]».
 
 12 de junho de 2025. - O Presidente do Conselho de Administração, Dr. João Pedro Marques Gomes.
 

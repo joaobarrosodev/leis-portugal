@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27138-1936-322715
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27138-1936-322715
+  content_url: https://files.diariodarepublica.pt/1s/1936/10/24700/13231324.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:26:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c4e029526f527f243d3ad17d606602e6717342e5025a794541df26041b5da2d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:26:12Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27138
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/24700/13231324.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/24700/13231324.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinto:
+
+Artigo 1.º As comissões reguladoras e juntas nacionais foncionando ao abrigo do docreto-lei n.º 26:757, de —.8 do Julho de 1936, terão um conselho administrativo. aaa aaa tntnaAg — . Art. 2.º Compete no conselho administrativo:
+
+1.º Fiscalizar a aplicação das receitas;
+
+2.º Estudar e elaborár os projectos de orçamento;
+
+3.º Organizar no fim de cada ano económico a conta de gerência, que, acompanhada dos originais das despesas, deve ser enviada, para visto, ao Tribunal de Contas ;
+
+4.º Aprovar o balanço anual;
+
+5.º Assinar cheques e mais documentos relativos ao levantamento e recebimento de fundos;
+
+6.º Elaborar o inventário 'circunstanciado dos móveis
+
+'e utensílios.
+
+Art. 3.º O conselho administrativo será constituído pelo presidente e vice-presidente da comissão reguladora
+
+IMPRENSA NácioNaL DS on junta nacional e por um vogal escolhido. anualmente em sessão para tal fim convocada.
+
+8 único. Os documentos referidos no n.º 5.º do artigo anterior devem ser assinados pelo presideute e por um dos outros membros do conselho .administrativo, ou por ambos na «ausência ou impedimento daquele.
+
+Art. 4.º Ao vogal escolhido para fazer parte do conselho administrativo poderá ser fixada remuneração pela respectiva comissão reguladora ou junta nacional.
+
+Publique-se e cumpra-se 'como nêle.se contém.
+
+Paços do Govêrno da República, 21 de Outubro de 1936.— AnTÓNIO OSCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — Pedro Teotónio Pereira.

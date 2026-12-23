@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,7 +201,7 @@ O prazo para a constituição de interessados e apresentação de contributos de
 
 Apesar disso, e considerando a relevância do tema e o facto de se prever a audição prévia das entidades representativas dos interessados em causa, nomeadamente de associações representativas do setor e dos consumidores, no caso de aprovação do regulamento interno para o exercício das atividades de comércio a retalho e de restauração e bebidas não sedentária por feirantes e vendedores ambulantes, é intenção deste Município sujeitar o presente projeto de regulamento municipal à auscultação das entidades externas com representação no concelho através da audiência dos interessados e também ser objeto de consulta pública, nos termos dos artigos 100.º e 101.º do código do Procedimento Administrativo.
 
-Pretende-se pois que as entidades representativas dos interesses em causa, consultadas no âmbito da audiência dos interessados e apreciação pública, nos termos dos artigos 114.º a 117.º do código do procedimento administrativo sejam: Junta de Freguesia de Pedrógão Grande, Junta de Freguesia da Graça, Junta de freguesia de Vila Facaia, Associação Empresarial Penedo Granada, Associação Portuguesa de Direito do Consumo - apDC, Associação nacional de Defesa do Consumidor - DECO, a Federação Nacional de Associações de Feirantes e a Associação dos Vendedores Ambulantes Portugueses.
+Pretende-se pois que as entidades representativas dos interesses em causa, consultadas no âmbito da audiência dos interessados e apreciação pública, nos termos dos artigos 114.º a 117.º do código do procedimento administrativo sejam: Junta de Freguesia de Pedrógão Grande, Junta de Freguesia da Graça, Junta de freguesia de Vila Facaia, Associação Empresarial [nome], Associação Portuguesa de Direito do Consumo - apDC, Associação nacional de Defesa do Consumidor - DECO, a Federação Nacional de Associações de Feirantes e a Associação dos Vendedores Ambulantes Portugueses.
 
 Findo esse procedimento e analisados e tomados em consideração eventuais comentários e sugestões o projeto será submetido à aprovação da Câmara Municipal e da Assembleia Municipal nos termos da alínea k) do artigo 33.º e alínea g) do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 

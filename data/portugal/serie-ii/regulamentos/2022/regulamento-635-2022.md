@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -234,7 +236,7 @@ Elegibilidade e âmbito
 
 2 - Os títulos de transporte do tipo «passe mensal» abrangidos pelo presente Capítulo são os de âmbito municipal, isto é, títulos de transporte válidos entre paragens/estações/apeadeiros com início e termo, ambos localizados no território do município de Amarante: serviços de transporte público rodoviário e ferroviário de passageiros;
 
-3 - Sobre os passes mensais com Descontos PART previstos no presente Capítulo podem incidir bonificações e descontos tarifários adicionais e cumulativos, determinadas pelo Estado ou pelos municípios, nos termos legais, designadamente os passes 4_18@escola.tp, os passes sub23@escola.tp ou outros em vigor, os quais são também abrangidos pelo presente Capítulo, sendo as respetivas compensações financeiras calculadas e pagas nos termos previstos no ato que os determinar.
+3 - Sobre os passes mensais com Descontos PART previstos no presente Capítulo podem incidir bonificações e descontos tarifários adicionais e cumulativos, determinadas pelo Estado ou pelos municípios, nos termos legais, designadamente os passes 4_[número], os passes [número] ou outros em vigor, os quais são também abrangidos pelo presente Capítulo, sendo as respetivas compensações financeiras calculadas e pagas nos termos previstos no ato que os determinar.
 
 4 - Exclui-se também do âmbito do presente Capítulo os Passes Estudante, no âmbito dos Transportes Escolares, da responsabilidade do Município de Amarante.
 
@@ -286,7 +288,7 @@ f) O cumprimento da legislação relativa à proteção de dados pessoais.
 
 5 - Em caso de omissão, incorreção da informação transmitida após notificação do Município de Amarante ao Operador, este dispõe de 10 (dez) dias de calendário para proceder às correções ou aditamentos necessários ou fundamentar as divergências verificadas.
 
-6 - A obtenção de comparticipações relativas às bonificações e descontos tarifários adicionais e cumulativos, determinadas pelo Estado ou pelos municípios, nos termos legais, designadamente os passes 4_18@escola.tp, os passes sub23@escola.tp ou outros em vigor, realizam-se diretamente pelos Operadores, junto das entidades responsáveis pelo pagamento de compensações respeitantes a tais bonificações e descontos tarifários adicionais.
+6 - A obtenção de comparticipações relativas às bonificações e descontos tarifários adicionais e cumulativos, determinadas pelo Estado ou pelos municípios, nos termos legais, designadamente os passes 4_[número], os passes [número] ou outros em vigor, realizam-se diretamente pelos Operadores, junto das entidades responsáveis pelo pagamento de compensações respeitantes a tais bonificações e descontos tarifários adicionais.
 
 Artigo V/198.º
 
@@ -398,7 +400,7 @@ A - Transporte Público Rodoviário
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/07/134000000/0044200450.pdf)
 
-2) Os Passes Bonificados (sub23@escola.tp, 4_18@escola.tp ou outros) têm como preço de referência as tarifas de venda ao público dos passes normais com desconto PART, aplicando-se-lhes posteriormente e cumulativamente as regras de descontos e comparticipações definidas na lei e pelo Instituto da Mobilidade e dos Transportes para estes tipos de passes bonificados.
+2) Os Passes Bonificados ([número], 4_[número] ou outros) têm como preço de referência as tarifas de venda ao público dos passes normais com desconto PART, aplicando-se-lhes posteriormente e cumulativamente as regras de descontos e comparticipações definidas na lei e pelo Instituto da Mobilidade e dos Transportes para estes tipos de passes bonificados.
 
 ANEXO V/5
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,4 +130,4 @@ O conselho administrativo do Instituto Politécnico de Leiria, reunido em 13 de 
 
 3) Consideram-se ratificados todos os actos, que no âmbito dos poderes agora delegados, tenham sido entretanto praticados pelo presidente do Instituto Politécnicos desde 3 de Abril de 2008 e até à publicação da presente deliberação no Diário da República.
 
-13 de Novembro de 2008. - Os Vice-Presidentes: João Paulo dos Santos Marques - Nuno André Oliveira Mangas Pereira. - A Administradora, Eugénia Maria Lucas Ribeiro.
+13 de Novembro de 2008. - Os Vice-Presidentes: [nome] - [nome]. - A Administradora, Eugénia Maria Lucas Ribeiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 185/2002
 
-Deliberação n.º 185/2002. - Deliberação sobre a renovação de alvará para o exercício da actividade de radiodifusão sonora com a denominação de Rádio Riba Távora, de que é titular Rádio Riba Távora, Moimenta da Beira, Cooperativa de Produções Radiofónicas, C. R. L. - 1 - A Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Riba Távora, na frequência de 90.5MHz do concelho de Moimenta da Beira, de que é titular Rádio Riba Távora, Moimenta da Beira, Cooperativa de Produções Radiofónicas, C. R. L., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
+Deliberação n.º 185/2002. - Deliberação sobre a renovação de alvará para o exercício da actividade de radiodifusão sonora com a denominação de Rádio [nome], de que é titular Rádio [nome], Moimenta da Beira, Cooperativa de Produções Radiofónicas, C. R. L. - 1 - A Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio [nome], na frequência de 90.5MHz do concelho de Moimenta da Beira, de que é titular Rádio [nome], Moimenta da Beira, Cooperativa de Produções Radiofónicas, C. R. L., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
 
 2 - A AACS, para cumprimento desta sua competência, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes elementos:
 
@@ -110,15 +112,15 @@ Deliberação n.º 185/2002. - Deliberação sobre a renovação de alvará para
 
 2.6 - Linhas gerais da programação, mapa dos programas a emitir e do respectivo horário;
 
-2.7 - Estatuto editorial da Rádio Riba Távora;
+2.7 - Estatuto editorial da Rádio [nome];
 
 2.8 - Memória descritiva da actividade desenvolvida nos últimos dois anos;
 
 2.9 - Informação relativa às contas dos últimos dois anos de exercício.
 
-3 - Da análise dos referidos elementos, conclui-se que a Rádio Riba Távora, Moimenta da Beira, Cooperativa de Produções Radiofónicas, C. R. L.:
+3 - Da análise dos referidos elementos, conclui-se que a Rádio [nome], Moimenta da Beira, Cooperativa de Produções Radiofónicas, C. R. L.:
 
-3.1 - Requereu à AACS a renovação do seu alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Riba Távora, de acordo com o estabelecido no artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689);
+3.1 - Requereu à AACS a renovação do seu alvará para o exercício de radiodifusão sonora, com a denominação de Rádio [nome], de acordo com o estabelecido no artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689);
 
 3.2 - Detém esse alvará desde 30 de Março de 1989, pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de validade de 10 anos para uma rádio de cobertura local;
 
@@ -134,10 +136,10 @@ Deliberação n.º 185/2002. - Deliberação sobre a renovação de alvará para
 
 3.8 - A actividade desenvolvida nos últimos dois anos tem-se mantido, conforme informação enviada pela própria, fiel ao seu projecto inicial, no qual se destaca a importância dada à informação do concelho em que está inserida;
 
-3.9 - Analisada a documentação económico-financeira constante do processo, verifica-se que a Rádio Riba Távora, C. R. L., demonstrou sinais de recuperação e possui a sua situação regularizada face ao Estado e outros entes públicos.
+3.9 - Analisada a documentação económico-financeira constante do processo, verifica-se que a Rádio [nome], C. R. L., demonstrou sinais de recuperação e possui a sua situação regularizada face ao Estado e outros entes públicos.
 
-4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a AACS, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora com a denominação de Rádio Riba Távora, de que é titular Rádio Riba Távora, Moimenta da Beira, Cooperativa de Produções Radiofónicas, C. R. L., do concelho de Moimenta da Beira, que emite em FM, na frequência de 90.5MHz.
+4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a AACS, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora com a denominação de Rádio [nome], de que é titular Rádio [nome], Moimenta da Beira, Cooperativa de Produções Radiofónicas, C. R. L., do concelho de Moimenta da Beira, que emite em FM, na frequência de 90.5MHz.
 
-Esta deliberação foi aprovada por unanimidade com votos a favor de Fátima Resende (relatora), juiz-conselheiro Armando Torres Paulo (presidente), José Garibaldi (vice- presidente), Artur Portela, Sebastião Lima Rego, Joel Frederico da Silveira, Maria de Lurdes Monteiro, Jorge Pegado Liz, Carlos Veiga Pereira e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade com votos a favor de [nome] (relatora), juiz-conselheiro [nome] (presidente), [nome] (vice- presidente), [nome], [nome], [nome], [nome], [nome], [nome].
 
 6 de Fevereiro de 2002. - O Presidente, Armando Torres Paulo.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:855279610:por
 title: Deliberação n.º 320/2024
 short_title: null
-summary: Designação, em regime de substituição, do licenciado António André Pinto Matoso Pereira no cargo de administrador
-  da Administração da Região Hidrográfica do Alentejo (ARH Alentejo), da Agência Portuguesa do Ambiente, I. P.
+summary: Designação, em regime de substituição, do licenciado [nome] no cargo de administrador da Administração da Região
+  Hidrográfica do Alentejo (ARH Alentejo), da Agência Portuguesa do Ambiente, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ validation:
 
 # Deliberação n.º 320/2024
 
-Designação, em regime de substituição do licenciado António André Pinto Matoso Pereira, no cargo de Administrador da Administração da Região Hidrográfica do Alentejo (ARH Alentejo) da Agência Portuguesa do Ambiente, I. P.
+Designação, em regime de substituição do licenciado [nome], no cargo de Administrador da Administração da Região Hidrográfica do Alentejo (ARH Alentejo) da Agência Portuguesa do Ambiente, I. P.
 
-De acordo com os artigos 23.º e 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprova o Estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, e apesar do desempenho relevante, que se reconhece ao licenciado António André Pinto Matoso Pereira, no exercício da sua comissão de serviço como Administrador da Administração da Região Hidrográfica do Alentejo, a referida comissão não é renovada, dado que não foi manifestado interesse, pelo titular do cargo, nesta mesma renovação.
+De acordo com os artigos 23.º e 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprova o Estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, e apesar do desempenho relevante, que se reconhece ao licenciado [nome], no exercício da sua comissão de serviço como Administrador da Administração da Região Hidrográfica do Alentejo, a referida comissão não é renovada, dado que não foi manifestado interesse, pelo titular do cargo, nesta mesma renovação.
 
-Pese embora, e porque o dirigente em causa deu o seu consentimento para o efeito, deliberou o Conselho Diretivo manter, em regime de substituição, ao abrigo do artigo 27.º da Lei supra citada, o Licenciado António André Pinto Matoso Pereira, no cargo de Administrador da Administração da Região Hidrográfica do Alentejo, até à designação de novo titular do cargo ou, no limite, pelo prazo máximo de 90 dias, com efeitos a 16 de janeiro de 2024.
+Pese embora, e porque o dirigente em causa deu o seu consentimento para o efeito, deliberou o Conselho Diretivo manter, em regime de substituição, ao abrigo do artigo 27.º da Lei supra citada, o Licenciado [nome], no cargo de Administrador da Administração da Região Hidrográfica do Alentejo, até à designação de novo titular do cargo ou, no limite, pelo prazo máximo de 90 dias, com efeitos a 16 de janeiro de 2024.
 
 16 de fevereiro de 2024. - O Vice-Presidente do Conselho Diretivo da APA, I. P., José Pimenta Machado.
 

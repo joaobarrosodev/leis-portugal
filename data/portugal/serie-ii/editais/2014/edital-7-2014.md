@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Afetação ao domínio público do município - Canada da Bela Vista, freguesia 
 
 José Manuel Cabral Dias Bolieiro, Presidente da Câmara Municipal de Ponta Delgada:
 
-Faz saber, de acordo com o estipulado na alínea t) do n.º 1 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Ponta Delgada, em sessão ordinária realizada no dia 19 de dezembro de 2013, mediante proposta da Câmara Municipal aprovada em sua reunião de 06 de novembro de 2013, aprovou a afetação ao domínio público da parcela de terreno com a área de 167,00 m2, sita na Canada da Bela Vista, freguesia de São Vicente Ferreira, a desanexar do descrito sob o n.º 2118/S. Vicente Ferreira.
+Faz saber, de acordo com o estipulado na alínea t) do n.º 1 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Ponta Delgada, em sessão ordinária realizada no dia 19 de dezembro de 2013, mediante proposta da Câmara Municipal aprovada em sua reunião de 06 de novembro de 2013, aprovou a afetação ao domínio público da parcela de terreno com a área de 167,00 m2, sita na Canada da Bela Vista, freguesia de São Vicente Ferreira, a desanexar do descrito sob o n.º 2118/[nome].
 
 A planta de localização encontra-se afixada junto ao respetivo edital, no rés-do-chão, do edifício dos Paços do Concelho.
 

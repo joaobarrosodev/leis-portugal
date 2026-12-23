@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54632
 title: Autorização da CNPD n.º 4277/2013
 short_title: null
-summary: Marcel Bruno Pereira Braga — ACTIVIDADE EDUCATIVA
+summary: '[nome] — ACTIVIDADE EDUCATIVA'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marcel Bruno Pereira Braga'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 4277 12013
 I. Do Pedido
-Marcel Bruno Pereira Braga, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional intitulado "Uma Análise do Conteúdo do Livro Didático de Física e suas
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional intitulado "Uma Análise do Conteúdo do Livro Didático de Física e suas
 Implicações no Ensino-Aprendizagem da Termodinâmica: Um Estudo Comparativo
 Portugal-Brasil".
 O estudo pretende recolher informações sobre a aprendizagem dos alunos a partir de um diagnóstico sobre os manuais escolares adotados pelas escolas para a disciplina de Física. Para o efeito, serão recolhidas cópias de materiais de planeamento das aulas, registo audio das aulas e de entrevistas, e serão aplicados questionários e testes aos alunos.
@@ -109,7 +109,7 @@ A informação tratada é recolhida de forma licita (cfr. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Marcel Bruno Pereira Braga
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

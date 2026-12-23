@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,60 +88,60 @@ Deliberação n.º 1319/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizado o regime de horário acrescido pelo período de seis meses com efeitos a partir de 1 de Junho de 2000 aos seguintes enfermeiros:
 
-Alberta Maria Dinis Moreira.
+[nome].
 
-Amélia Oliveira Rodrigues Barbosa.
+[nome].
 
-Ana Paula Costa Gouveia Silva.
+[nome].
 
-Ana de Jesus Cardoso.
+[nome].
 
-Ana Maria Moreira Matos Fonseca.
+[nome].
 
-Ascenção dos Anjos Lopes Rodrigues.
+[nome].
 
-Cassilda Maria Antunes Gomes.
+[nome].
 
-Elisabete Azevedo Cardoso.
+[nome].
 
-Emília Júlia Carneiro Andrade.
+[nome].
 
-Emília Maria Costa Oliveira Fontes.
+[nome].
 
-Guilhermina Moreira Martins.
+[nome].
 
-Joaquim Silva Martins.
+[nome].
 
-José Carlos Ferreira Arcipreste.
+[nome].
 
-Laurinda Fernanda Carvalho Osório.
+[nome].
 
-Manuel Costa Novais.
+[nome].
 
-Maria Amélia Matos Carneiro.
+[nome].
 
-Maria Aurora Henriques.
+[nome].
 
-Maria Carminda Novais Carvalho Araújo.
+[nome].
 
-Maria do Carmo Lopes Sousa Nogueira.
+[nome].
 
-Maria Conceição Antunes Ribeiro Carneiro.
+[nome].
 
-Maria Dias Mirra Pimenta.
+[nome].
 
-Maria Júlia Silva Dias.
+[nome].
 
-Maria Julieta Moreira Pinheiro.
+[nome].
 
-Maria de Lurdes Andrade Araújo.
+[nome].
 
-Maria Madalena Coelho da Silva.
+[nome].
 
-Maria do Sameiro Varela Martins Oliveira.
+[nome].
 
-Reinaldo Meireles Barbosa.
+[nome].
 
-Susana Eduarda Ferreira Silva.
+[nome].
 
 12 de Julho de 2000. - O Administrador-Delegado, Carlos Alberto.

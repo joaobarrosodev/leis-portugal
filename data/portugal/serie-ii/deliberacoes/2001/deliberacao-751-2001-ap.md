@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 751/2001 - AP. - Por deliberação do conselho de administração de 8 de Março de 2001:
 
-Maria Teresa Rodrigues Coelho, enfermeira - concedida a redução do horário de trabalho para trinta e quatro horas semanais, nos termos do n.º 3 do artigo 57.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos à data da deliberação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - concedida a redução do horário de trabalho para trinta e quatro horas semanais, nos termos do n.º 3 do artigo 57.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos à data da deliberação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Março de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

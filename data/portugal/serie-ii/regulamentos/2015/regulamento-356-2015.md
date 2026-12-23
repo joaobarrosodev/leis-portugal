@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -344,13 +346,13 @@ A socioterapia é um processo que se baseia na relação interpessoal desenvolvi
 
 Anthony, W. A. (2000). Recovery from mental illness: The guiding vision of the mental health service system in the 1990's. Psychiatric Rehabilitation Journal, 16(4):159.
 
-Arthanat, S. et Nochajski, S.M. et Stone, J. (2004) The International classification of functioning - disability and health and its application to cognitive disorders. Desabil Rehabil. 26(4): 235-45.
+Arthanat, S. et Nochajski, S.M. et Stone, J. (2004) The International classification of functioning - disability and health and its application to cognitive disorders. [nome]. 26(4): 235-45.
 
 Australian College of Mental Health Nurses inc. (2010) Standards of Practice for Australian Mental Health Nurses 2010. ACMHN, Canberra.
 
-Bandura, A. (1994). Self-efficacy. In V. S. Ramachaudran (Ed.), Encyclopedia of human behavior (Vol. 4, pp. 71-81). New York: Academic Press. (Reprinted in H. Friedman [Ed.], Encyclopedia of mental health. San Diego: Academic Press, 1998.
+Bandura, A. (1994). Self-efficacy. In V. S. Ramachaudran (Ed.), Encyclopedia of human behavior (Vol. 4, pp. 71-81). New York: Academic Press. (Reprinted in H. Friedman [Ed.], Encyclopedia of mental health. [nome]: Academic Press, 1998.
 
-Clarkson, Petrüska (2003). The Therapeutic Relationship. (2nd Edition). NJ Hoboken: John Wiley.
+Clarkson, Petrüska (2003). The Therapeutic Relationship. (2nd Edition). NJ Hoboken: [nome].
 
 Carta de Ottawa. 1.ª Conferência Internacional sobre Promoção da Saúde. Canadá, 1986. (disponível em www.saudepublica.web.pt/05-PromocaoSaude/Dec_Ottawa.htm).
 
@@ -358,7 +360,7 @@ Chalifour, J. (2008). A Intervenção Terapêutica: Os Fundamentos existencial-h
 
 Friedmann, J. (1996). Empowerment: Uma política de desenvolvimento alternativo. Oeiras: Celta.
 
-Gelso, Charles; Hayes, Jeffrey (1998). The Psychotherapy Relationship. Theory, Research, and Practice. NJ Hoboken: John Wiley.
+Gelso, Charles; Hayes, Jeffrey (1998). The Psychotherapy Relationship. Theory, Research, and Practice. NJ Hoboken: [nome].
 
 Goffman E. (1990). Stigma: Notes On The Management of Spoiled Identity, Penguin Group, London, England.
 
@@ -386,39 +388,39 @@ Rotter, J. B.(1966). Generalized expectancies for internal versus external contr
 
 Teixeira, J.M. (2008). Conceito de Funcionalidade em doentes com perturbações mentais. Ciências Sociais, Psicologia: vol. 10, n.º 4. Pág. 7-9.
 
-Townsend, Mary C. (2011). Enfermagem em Saúde Mental e Psiquiátrica, Conceitos de cuidados na prática baseada na evidência. Loures: Lusociência, p. 4.
+Townsend, [nome] (2011). Enfermagem em Saúde Mental e Psiquiátrica, Conceitos de cuidados na prática baseada na evidência. Loures: Lusociência, p. 4.
 
-Ville Lehtinnen (2008). Building Up Good Mental Health. Guidelines based on existing knowledge. Monitoring Positive Mental Health Environments Project. Stakes, Finland.
+[nome] (2008). Building Up Good Mental Health. Guidelines based on existing knowledge. Monitoring Positive Mental Health Environments Project. Stakes, Finland.
 
 WHO. World Health Organization. (2001). International classification of functioning, disability and health: ICF. World Health Organization.
 
-World Health Organization (1998). Health Promotion Glossary: Health Promotion, Education and Communications, HWO/HPR/HEP/98.1 Genève. 10.
+World Health Organization (1998). Health [nome]: Health Promotion, Education and Communications, HWO/HPR/HEP/98.1 Genève. 10.
 
 Zimmerman, M. (1995). Psychological empowerment. American Journal of Community Psychology, 23 (5), 583.
 
 Zimmerman, M. (1990). Taking aim on empowerment research: On the distinction between individual and psycological conceptions. American Journal of Community Psychology, 18 (1), 169-177.
 
-(1) Townsend, Mary C. (2011). Enfermagem em Saúde Mental e Psiquiátrica, Conceitos de cuidados na prática baseada na evidência. Loures: Lusociência, p. 4.
+(1) Townsend, [nome] (2011). Enfermagem em Saúde Mental e Psiquiátrica, Conceitos de cuidados na prática baseada na evidência. Loures: Lusociência, p. 4.
 
 (2) North American Nursing Diagnosis Association (1997). NANDA nursing diagnoses: Defïnitions and classification. Filadélfia, 1997.
 
 (3) Ordem dos Enfermeiros. (2001) - Padrões de Qualidade dos Cuidados de Enfermagem. Enquadramento conceptual. Enunciados descritivos. Conselho de Enfermagem.
 
-(4) Ville Lehtinnen (2008). Building Up Good Mental Health. Guidelines based on existing knowledge. Monitoring Positive Mental Health Environments Project. Stakes, Finland.
+(4) [nome] (2008). Building Up Good Mental Health. Guidelines based on existing knowledge. Monitoring Positive Mental Health Environments Project. Stakes, Finland.
 
-(5) Bandura, A. (1994). Self-efficacy. In V. S. Ramachaudran (Ed.), Encyclopedia of human behavior (Vol. 4, pp. 71-81). New York: Academic Press. (Reprinted in H. Friedman [Ed.], Encyclopedia of mental health. San Diego: Academic Press, 1998.
+(5) Bandura, A. (1994). Self-efficacy. In V. S. Ramachaudran (Ed.), Encyclopedia of human behavior (Vol. 4, pp. 71-81). New York: Academic Press. (Reprinted in H. Friedman [Ed.], Encyclopedia of mental health. [nome]: Academic Press, 1998.
 
 (6) Chalifour, J. (2008). A Intervenção Terapêutica: Os Fundamentos existencial-humanistas da relação de ajuda, vol. 1. Loures: Lusodidacta.
 
 (7) Chalifour, J. (2008). A Intervenção Terapêutica: Os Fundamentos existencial-humanistas da relação de ajuda, vol. 1. Loures: Lusodidacta.
 
-(8) Ville Lehtinnen (2008). Building Up Good Mental Health. Guidelines based on existing knowledge. Monitoring Positive Mental Health Environments Project. Stakes, Finland.
+(8) [nome] (2008). Building Up Good Mental Health. Guidelines based on existing knowledge. Monitoring Positive Mental Health Environments Project. Stakes, Finland.
 
 (9) http://www.health.vic.gov.au/healthpromotion/downloads/mhr_determinants.pdf.
 
 (10) Carta de Ottawa. 1.ª Conferência Internacional sobre Promoção da Saúde. Canadá, 1986. (disponível em www.saudepublica.web.pt/05-PromocaoSaude/Dec_Ottawa.htm).
 
-(11) World Health Organization (1998). Health Promotion Glossary: Health Promotion, Education and Communications, HWO/HPR/HEP/98.1 Genève.
+(11) World Health Organization (1998). Health [nome]: Health Promotion, Education and Communications, HWO/HPR/HEP/98.1 Genève.
 
 (12) Zimmerman, M. (1990). Taking aim on empowerment research: On the distinction between individual and psycological conceptions. American Journal of Community Psychology, 18 (1), 169 - 177.; Zimmerman, M. (1995). Psychological empowerment. American Journal of Community Psychology, 23 (5), 583.; Friedmann, J. (1996). Empowerment: Uma política de desenvolvimento alternativo. Oeiras: Celta.
 
@@ -434,11 +436,11 @@ Zimmerman, M. (1990). Taking aim on empowerment research: On the distinction bet
 
 (18) OMS. (2004).Classificação Internacional de Funcionalidade e Incapacidade e Saúde. Lisboa. Direção Geral de Saúde.
 
-(19) Arthanat, S. et Nochajski, S.M. et Stone, J. The International classification of functioning - disability and health and its application to cognitive disorders. Desabil Rehabil. 2004; 26(4): 235-45.
+(19) Arthanat, S. et Nochajski, S.M. et Stone, J. The International classification of functioning - disability and health and its application to cognitive disorders. [nome]. 2004; 26(4): 235-45.
 
-(20) World Health Organization (1998). Health Promotion Glossary: Health Promotion, Education and Communications, HWO/HPR/HEP/98.1 Genève. 10.
+(20) World Health Organization (1998). Health [nome]: Health Promotion, Education and Communications, HWO/HPR/HEP/98.1 Genève. 10.
 
-(21) Ville Lehtinnen (2008). Building Up Good Mental Health. Guidelines based on existing knowledge. Monitoring Positive Mental Health Environments Project. Stakes, Finland.
+(21) [nome] (2008). Building Up Good Mental Health. Guidelines based on existing knowledge. Monitoring Positive Mental Health Environments Project. Stakes, Finland.
 
 (22) Rotter, J. B.(1966). Generalized expectancies for internal versus external control of reinforcements: Psychological Monographs, 80.
 
@@ -450,13 +452,13 @@ Zimmerman, M. (1990). Taking aim on empowerment research: On the distinction bet
 
 (26) Australian College of Mental Health Nurses inc. (2010) Standards of Practice for Australian Mental Health Nurses 2010. ACMHN, Canberra.
 
-(27) Clarkson, Petrüska (2003). The Therapeutic Relationship. (2nd Edition). NJ Hoboken: John Wiley.; Gelso, Charles; Hayes, Jeffrey (1998). The Psychotherapy Relationship. Theory, Research, and Practice. NJ Hoboken: John Wiley.; Lopes, Joaquim. (2010). O Aconselhamento como Cuidado de Enfermagem numa Equipa de Tratamento. Revista Toxicodependências. Lisboa: IDT. Vol. 16. N.º 1, 65-77; Nabais, António (2008). Enfermagem de saúde mental e psiquiátrica: âmbitos e contextos. Revista da Ordem dos Enfermeiros, n.º 30.
+(27) Clarkson, Petrüska (2003). The Therapeutic Relationship. (2nd Edition). NJ Hoboken: [nome].; Gelso, Charles; Hayes, Jeffrey (1998). The Psychotherapy Relationship. Theory, Research, and Practice. NJ Hoboken: [nome].; Lopes, Joaquim. (2010). O Aconselhamento como Cuidado de Enfermagem numa Equipa de Tratamento. Revista Toxicodependências. Lisboa: IDT. Vol. 16. N.º 1, 65-77; Nabais, António (2008). Enfermagem de saúde mental e psiquiátrica: âmbitos e contextos. Revista da Ordem dos Enfermeiros, n.º 30.
 
 (28) Ordem dos Enfermeiros. Conselho de Enfermagem (2011).
 
 (29) Australian College of Mental Health Nurses inc. (2010) Standards of Practice for Australian Mental Health Nurses 2010. ACMHN, Canberra.
 
-(30) Ville Lehtinnen (2008). Building Up Good Mental Health. Guidelines based on existing knowledge. Monitoring Positive Mental Health Environments Project. Stakes, Finland.
+(30) [nome] (2008). Building Up Good Mental Health. Guidelines based on existing knowledge. Monitoring Positive Mental Health Environments Project. Stakes, Finland.
 
 3 de junho de 2015. - O Bastonário, Germano Rodrigues Couto.
 

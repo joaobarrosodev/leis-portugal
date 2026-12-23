@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,17 +172,17 @@ Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, presidente do Institut
 
 Vogais:
 
-Prof. Doutor Manuel Ribau Teixeira, equiparado a professor-coordenador da Escola Superior de Tecnologia de Tomar.
+Prof. [nome], equiparado a professor-coordenador da Escola Superior de Tecnologia de Tomar.
 
-Prof. Doutor Fernando Luís Mota Figueira, professor-coordenador da Escola Superior de Gestão de Tomar.
+Prof. [nome], professor-coordenador da Escola Superior de Gestão de Tomar.
 
-Arquitecto Fernando Sanchez Salvador, professor-adjunto da Escola Superior de Tecnologia de Tomar.
+[nome], professor-adjunto da Escola Superior de Tecnologia de Tomar.
 
-Engenheiro José Manuel Palma Redes Ramos, professor-adjunto da Escola Superior de Tecnologia de Tomar.
+Engenheiro [nome], professor-adjunto da Escola Superior de Tecnologia de Tomar.
 
-Doutora Olívia Maria Marques da Silva, equiparada a professor-adjunto do Instituto Politécnico do Porto.
+Doutora [nome], equiparada a professor-adjunto do Instituto Politécnico do Porto.
 
-10 - O presidente será substituído nos seus impedimentos pelo vogal Prof. Doutor Manuel Ribau Teixeira, equiparado a professor-coordenador da Escola Superior de Tecnologia de Tomar.
+10 - O presidente será substituído nos seus impedimentos pelo vogal Prof. [nome], equiparado a professor-coordenador da Escola Superior de Tecnologia de Tomar.
 
 11 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

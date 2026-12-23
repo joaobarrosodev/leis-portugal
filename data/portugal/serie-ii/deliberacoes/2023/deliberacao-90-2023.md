@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de Poderes
 
-A Comissão Diretiva do Sistema de Indemnização aos Investidores (SII), deliberou, em reunião de 19 de dezembro de 2022, nos termos dos artigos 44.º do Código do Procedimento Administrativo (CPA), 109.º n.os 1 e 3 do Código dos Contratos Públicos (CCP) e 22.º da [Portaria n.º 1266/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1266-2001-595103), de 6 de novembro (Regulamento do SII) delegar na Dr.ª Inês Drumond, Presidente da Comissão Diretiva do Sistema de Indemnização aos Investidores (SII) os poderes para:
+A Comissão Diretiva do Sistema de Indemnização aos Investidores (SII), deliberou, em reunião de 19 de dezembro de 2022, nos termos dos artigos 44.º do Código do Procedimento Administrativo (CPA), 109.º n.os 1 e 3 do Código dos Contratos Públicos (CCP) e 22.º da [Portaria n.º 1266/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1266-2001-595103), de 6 de novembro (Regulamento do SII) delegar na Dr.ª [nome], Presidente da Comissão Diretiva do Sistema de Indemnização aos Investidores (SII) os poderes para:
 
 a) Autorizar despesas relativas a atos de gestão corrente ou de mero expediente;
 

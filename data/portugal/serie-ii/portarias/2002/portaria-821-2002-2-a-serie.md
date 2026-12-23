@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,12 +89,12 @@ validation:
 
 # Portaria n.º 821/2002 (2.ª série)
 
-Portaria n.º 821/2002 (2.ª série). - Por portaria de 30 de Abril de 2002 do GEN CEME foi promovido ao posto de major, nos termos do n.º 1 do artigo 184.º e da alínea c) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea c), e 241.º do referido Estatuto, o CAP SGE 18649479, António José Fernandes Gonçalves.
+Portaria n.º 821/2002 (2.ª série). - Por portaria de 30 de Abril de 2002 do GEN CEME foi promovido ao posto de major, nos termos do n.º 1 do artigo 184.º e da alínea c) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea c), e 241.º do referido Estatuto, o CAP SGE [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 1 de Janeiro de 2002, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Fica na situação de supranumerário no respectivo QE, nos termos do n.º 1 do artigo 175.º do EMFAR, ocupando transitoriamente uma vaga de qualquer quadro especial (QQEsp), aprovado pelo despacho n.º 53/CEME/02, de 27 de Março.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ SGE 12671976, Júlio Francisco Chinita Branco.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ SGE [número], [nome].
 
 6 de Maio de 2002. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8485-1936-360726
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8485-1936-360726
+  content_url: https://files.diariodarepublica.pt/1s/1936/07/15900/07780779.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:33:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 622badbf36a51c38366e958b9d0e8e56a779e93feb93fd0302d80cc782b4d97c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:33:36Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8485
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/15900/07780779.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/15900/07780779.pdf)
+
+Considerando que o decreto-lei n.º 23:447, de 5 de Janeiro de 1934 (Estatuto do Ensino Particular), ao instituir d obrigatoriedade da inscrição oficial dos alunos externos, sob pena de não poderem ser admitidos a exame, não previu O caso de a sua falta ser imputável a terceiros e a consegiento responsabilidade ;
+
+Considerando que o mesmo diploma é omisso quanto aos alunos que hajam recebido o ensino em colónias onde se não encontra ainda estabelecido o serviço de inscrição de alunos externos;
+
+Considerando que a Inspecção do Ensino Particular, cuja eficiência já em muito se fez sentir na elevação dêste, ainda se não encontra, pelo que respeita ao ensino primário, em condições de exercer uma fiscalização que justifique a rigorosa sanção da perda de um ano, que tem por pressuposto tal fiscalização, e que por outro lado ao Estado interessa verificar é conhecer o grau de habilitasão do maior número de portugueses:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Educação Nacional, o seguinte:
+
+1.º São autorizados, na presente época, a fazerem o exame do 2.º grau do ensino primário e de admissão aos liceus os alunos que, embora não comprovem estar inscritos na 4.º classe, satisfaçam a todos os outros requisitos legais, entre 8les o do impreterível mínimo de idade estabelecido por lei;
+
+2.º Os candidatos pagarão, além do sêlo que seja devido pelo exame, o de 105 correspondente a registo de inscrição, e ainda o de 505 pela inscrição fora do prazo vos. (artigos 26.º, alinea a), e 29.º, 8 1.º, do Estatuto do Ensino Particalar);
+
+3.º Os requerimentos poderão ser apresentados até ao dia 12 do mês corrente.
+
+Ministério da Educação Nacional, 4 de Julho de
+
+1936. — O Ministro da Educação Nacional, António Faria Carneiro Pacheco.
+
+— ——emotoe-— iO.* Repartição da Direcção Geral da Contabilidade Pública

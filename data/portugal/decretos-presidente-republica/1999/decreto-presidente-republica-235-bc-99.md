@@ -4,7 +4,7 @@ id: pt:dre:380690:por
 title: Decreto do Presidente da República n.º 235-BC/99
 short_title: null
 summary: Comuta parcialmente, na parte que excede três meses, em pena de prestação de trabalho a favor da comunidade a pena
-  de prisão de um ano aplicada a Maria Inês da Silva Machado Oliveira
+  de prisão de um ano aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena de prisão de um ano aplicada a Maria Inês da Silva Machado Oliveira no processo n.º 488/91 do Tribunal da Comarca de Guimarães é comutada parcialmente, na parte que excede três meses, em pena de prestação de trabalho a favor da comunidade, devendo tal prestação de trabalho iniciar-se após o cumprimento da parte da pena de prisão não comutada.
+A pena de prisão de um ano aplicada a [nome] no processo n.º [número] do Tribunal da Comarca de Guimarães é comutada parcialmente, na parte que excede três meses, em pena de prestação de trabalho a favor da comunidade, devendo tal prestação de trabalho iniciar-se após o cumprimento da parte da pena de prisão não comutada.
 
 Assinado em 15 de Dezembro de 1999.
 

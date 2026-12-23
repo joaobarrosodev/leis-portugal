@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1005/2024
 
-Na sequência do Procedimento de recrutamento - manifestação de interesse individual para nomeação de Diretor do Serviço de Urgência Médico-Cirúrgica da Guarda, aberto pelo [Aviso n.º 8605/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/8605-2024-862751360), publicado no Diário da República, 2.ª série, n.º 80, de 23 de abril e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 07 de junho de 2024, é nomeado Diretor do Serviço de Urgência Médico-Cirúrgica da Guarda, o candidato selecionado, Dr. Nuno Miguel Alexandre de Sousa, em regime de contrato de trabalho em comissão de serviço, pelo período de 3 (três) anos, renovável por iguais períodos de tempo, com efeitos a 11 de junho de 2024.
+Na sequência do Procedimento de recrutamento - manifestação de interesse individual para nomeação de Diretor do Serviço de Urgência Médico-Cirúrgica da Guarda, aberto pelo [Aviso n.º 8605/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/8605-2024-862751360), publicado no Diário da República, 2.ª série, n.º 80, de 23 de abril e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 07 de junho de 2024, é nomeado Diretor do Serviço de Urgência Médico-Cirúrgica da Guarda, o candidato selecionado, Dr. [nome], em regime de contrato de trabalho em comissão de serviço, pelo período de 3 (três) anos, renovável por iguais períodos de tempo, com efeitos a 11 de junho de 2024.
 
 8 de julho de 2024. - A Diretora do Serviço de Recursos Humanos, Dr.ª Isabel Lobão.
 

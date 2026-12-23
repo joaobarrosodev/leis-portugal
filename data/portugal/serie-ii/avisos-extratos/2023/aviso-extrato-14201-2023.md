@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:216305822:por
 title: Aviso (extrato) n.º 14201/2023
 short_title: null
-summary: Conclusão do período experimental da técnica superior Rosa Maria Cardoso Almeida
+summary: Conclusão do período experimental da técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 14201/2023
 
-Torna-se público que, por deliberação do Conselho Diretivo de 29 de junho de 2023, nos termos do disposto no artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, Rosa Maria Cardoso Almeida concluiu com sucesso o período experimental na carreira e categoria de Técnico Superior, após ter celebrado com este instituto público um contrato de trabalho em funções públicas por tempo indeterminado.
+Torna-se público que, por deliberação do Conselho Diretivo de 29 de junho de 2023, nos termos do disposto no artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, [nome] concluiu com sucesso o período experimental na carreira e categoria de Técnico Superior, após ter celebrado com este instituto público um contrato de trabalho em funções públicas por tempo indeterminado.
 
 30 de junho de 2023. - A Diretora do Departamento de Gestão e Administração Geral, Sara Magalhães.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ As incursões na pista continuam a ser uma das ameaças mais persistentes para a
 
 O Regulamento da Autoridade Nacional da Aviação Civil (adiante designada ANAC) n.º 8/2018, de 29 de novembro de 2017, publicado na 2.ª série do Diário da República, n.º 6, de 9 de janeiro de 2018, que aprovou os requisitos para a implementação do Plano de Ação Europeu para a Prevenção de Incursões na Pista e que revogou o Regulamento da ANAC n.º 767/2016, de 17 de março de 2016, publicado na 2.ª série do Diário da República, n.º 146, de 1 de agosto de 2016, veio garantir e robustecer a efetiva aplicação das recomendações constantes no plano em causa, considerado um meio idóneo para aumentar a segurança das operações nas pistas.
 
-Contudo, a evolução internacional da temática conduziu, em dezembro de 2023, à publicação do Global Action Plan for the Prevention of Runway Incursions (GAPPRI), documento desenvolvido com base no enquadramento do ICAO Global Aviation Safety Plan e do Global Aviation Runway Safety Action Plan, o qual estabelece um conjunto de boas práticas complementares à regulamentação em vigor e aos padrões e práticas recomendas pela OACI e que constitui a orientação a seguir pelos Estados, organizações internacionais e indústria, no atinente à prevenção de incursões de pista.
+Contudo, a evolução internacional da temática conduziu, em dezembro de 2023, à publicação do Global Action Plan for the Prevention of [nome] (GAPPRI), documento desenvolvido com base no enquadramento do ICAO Global Aviation Safety Plan e do Global Aviation Runway Safety Action Plan, o qual estabelece um conjunto de boas práticas complementares à regulamentação em vigor e aos padrões e práticas recomendas pela OACI e que constitui a orientação a seguir pelos Estados, organizações internacionais e indústria, no atinente à prevenção de incursões de pista.
 
 O GAPPRI prevê que os riscos de incursão na pista incluem uma combinação complexa de fatores que devem ser abordados através de uma aproximação colaborativa que envolva operadores de aeronaves, prestadores de serviços de navegação aérea, operadores de aeródromos, fabricantes de aeronaves e reguladores.
 
@@ -194,7 +196,7 @@ j) «CLSP», Comité Local de Segurança de Pista;
 
 k) «CTA», Controlador de Tráfego Aéreo;
 
-l) «GAPPRI (Global Action Plan for the Prevention of Runway Incursions), Plano de Ação Global para a Prevenção de Incursões em Pista;
+l) «GAPPRI (Global Action Plan for the Prevention of [nome]), Plano de Ação Global para a Prevenção de Incursões em Pista;
 
 m) «Incursão na pista», qualquer ocorrência num aeródromo que envolva a presença indevida de uma aeronave, veículo ou pessoa na área protegida de uma superfície destinada à aterragem e descolagem de aeronaves;
 

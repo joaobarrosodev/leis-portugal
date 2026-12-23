@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 697/2004 - AP. - Por deliberação de 2 de Março de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Dr.ª Maria da Conceição Vidigal Monteiro Marques, assistente graduada de clínica geral do Centro de Saúde de Sátão - autorizada a cessação do regime de dedicação exclusiva, com efeitos a partir de 1 de Agosto de 2004.
+Dr.ª [nome], assistente graduada de clínica geral do Centro de Saúde de Sátão - autorizada a cessação do regime de dedicação exclusiva, com efeitos a partir de 1 de Agosto de 2004.
 
 11 de Março de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,31 +88,31 @@ Por deliberação do Conselho Directivo da Administração Regional de Saúde do
 
 Nomeados, na sequência de concurso interno de acesso limitado, para a categoria de Técnico Superior Principal do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., e após confirmação de cabimento orçamental, ficando exonerados das categorias anteriores à data da tomada de aceitação, os Técnicos Superiores de 1.ª classe abaixo mencionados:
 
-Maria João dos Santos Serra Caetano Laborinho Lúcio.
+[nome].
 
-José Alberto Martins Coelho.
+[nome].
 
-Maurício Loureiro Alexandre.
+[nome].
 
-Ana Paula Soares Ramos Pereira de Abreu.
+[nome].
 
-Palmira Maria Simões Pereira Duarte Vieira.
+[nome].
 
-Victor Manuel Batista do Amaral.
+[nome].
 
-Luísa Maria Silva Brites Teixeira.
+[nome].
 
-Ruben Manuel Antunes Tavares.
+[nome].
 
-Helena Maria Almeida Neves.
+[nome].
 
-Luís Filipe Toscano Campos Lopes Belo.
+[nome].
 
-Isabel Gestrudes Silva Romão Pechincha.
+[nome].
 
-Ana Cristina Gomes Bragança.
+[nome].
 
-Fernando António Vicente Alves Madeira.
+[nome].
 
 (Isento de Fiscalização prévia do Tribunal de Contas.)
 

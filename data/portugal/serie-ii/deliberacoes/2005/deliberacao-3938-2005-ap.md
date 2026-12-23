@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,50 +86,50 @@ validation:
 
 Deliberação n.º 3938/2005 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 11 de Novembro de 2005, proferida por competência própria:
 
-Maria Zuleide Martins de Branco e Brito, assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Ana Maria Madeira de Almeida, assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Fernando Manuel Bolete Rodrigues dos Santos, assistente administrativa principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Maria Judite Galhano Marques, assistente administrativa principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Maria Helena Pereira da Silva Costa, assistente administrativa principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Maria Odete Pires António Silva Cardoso, assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Cristina Maria Saraiva Sequeira Félix, assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Maria de Lurdes Rodrigues Carvalho, assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Manuel Bento dos Santos Aleluia, assistente administrativo principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativa especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativo principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativa especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Maria Olinda de Carvalho Pinto, assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Fernando Antunes Vieira, assistente administrativo principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativo principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Maria José das Neves Santos Carvalho Figueiredo, assistente administrativa principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-José Lopes Águas, assistente administrativo principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativo principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Maria de Fátima Teixeira Rodrigues Alves, assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-José Humberto Barroso Rodrigues, assistente administrativo principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativo principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Catarina Maria Mesquita Pedro, assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Maria José Gualdino Monteiro, assistente administrativa principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 5, índice 269, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 2, índice 280, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Carlos Manuel Pereira da Silva, assistente administrativo principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativo principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-António Luís Guerreiro dos Santos, assistente administrativo principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativo principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeado assistente administrativo especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Maria do Carmo Silva Andrade Mendes, assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 4, índice 316, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Ana Cristina Gomes de Almeida Santos, assistente administrativa principal, escalão 4, índice 254, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 4, índice 254, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Maria Grinoalda Ferreira de Sousa de Jesus, assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
-Emília Dias Sequeira Amorim Tavares, assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
+[nome], assistente administrativa principal, escalão 2, índice 233, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada assistente administrativa especialista, escalão 1, índice 269, do mesmo quadro de pessoal, precedendo concurso de acesso misto, com produção de efeitos à data da publicação da presente nomeação.
 
 14 de Novembro de 2005. - A Vogal Executiva do Conselho de Administração, Maria Margarida Moura Theias.

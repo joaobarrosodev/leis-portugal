@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 360/2010
 
-Por deliberação de 03.02.2010 do Conselho de Administração deste Hospital, e precedendo concurso, foi autorizado a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Ana Bela Antunes Pires Santos e Carla Susana Tarrafa Rasteiro, na categoria de Técnica de 1.ª classe de Cardiopneumologia da carreira de técnico de diagnóstico e terapêutica do mapa deste Hospital, com efeitos à data da publicação.
+Por deliberação de 03.02.2010 do Conselho de Administração deste Hospital, e precedendo concurso, foi autorizado a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome], na categoria de Técnica de 1.ª classe de Cardiopneumologia da carreira de técnico de diagnóstico e terapêutica do mapa deste Hospital, com efeitos à data da publicação.
 
-04.02.2010. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+04.02.2010. - A Técnica Superior de Recursos Humanos, [nome].
 
 202896726

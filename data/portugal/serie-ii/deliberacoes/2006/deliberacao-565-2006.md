@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 565/2006. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração do Hospital de Joaquim Urbano, na sua sessão de 14 de Março de 2006, deliberou o seguinte:
 
-1 - Delegar no vogal não executivo e director clínico Doutor Rui Manuel do Rosário Sarmento e Castro, as seguintes competências:
+1 - Delegar no vogal não executivo e director clínico Doutor [nome], as seguintes competências:
 
 1) No âmbito da organização interna do Hospital:
 

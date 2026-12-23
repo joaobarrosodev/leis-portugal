@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1465/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 27 de Abril de 2001, rectificada por deliberação do mesmo conselho de administração de 19 de Setembro de 2001, foram autorizadas as prorrogações do regime de horários acrescidos aos enfermeiros do Centro de Saúde de Barcelinhos, a partir de 10 de Novembro de 2000 e até 9 de Novembro de 2001:
 
-Adérito António Ferreira Gomes, Célia Giralda Castro Magalhães Gonçalves, José Manuel Faria Igreja, Luís Adriano Pais Neto Duarte, Maria Armanda Ramos Pereira da Costa, Maria de Fátima Rodrigues Neiva Pacheco, Maria José P. Ballester Crespo Gonçalves, Maria Luísa Dantas Alves Ferreira e Rosa de Carvalho Ribeiro Gonçalves.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
-De acordo com o conteúdo das mesmas deliberações foi ainda prorrogado o regime de horário acrescido a partir de 2 de Dezembro de 2000 e até 1 de Dezembro de 2001 à enfermeira Maria do Carmo Carvalho Oliveira Silva.
+De acordo com o conteúdo das mesmas deliberações foi ainda prorrogado o regime de horário acrescido a partir de 2 de Dezembro de 2000 e até 1 de Dezembro de 2001 à enfermeira [nome].
 
-Atribuído o regime de horário acrescido à enfermeira Maria de Fátima Dias, com início em 1 de Junho de 2001 e feito cessar o regime de horário acrescido à enfermeira Deolinda Miranda Maciel a partir de 1 de Fevereiro de 2002.
+Atribuído o regime de horário acrescido à enfermeira [nome], com início em 1 de Junho de 2001 e feito cessar o regime de horário acrescido à enfermeira [nome] a partir de 1 de Fevereiro de 2002.
 
 (Não carecem de fiscalização prévia. Não são devidos emolumentos.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 93/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 21 de Novembro de 2001, dá-se por findo o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, a 31 de Janeiro de 2002, aos seguintes técnicos de diagnóstico e terapêutica de análises clínicas e saúde pública:
 
-Antero Rogério de Carvalho Martins.
+[nome].
 
-Maria Isabel Fino Ramalho.
+[nome].
 
-Ana Maria Silva Correia.
+[nome].
 
-Maria de Fátima Morgado Nicau.
+[nome].
 
 17 de Dezembro de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

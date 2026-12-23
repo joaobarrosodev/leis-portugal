@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ validation:
 
 # Portaria n.º 46/2014
 
-Da Quinta da Costeira existem notícias desde o primeiro quartel do século XVII. A casa original, de desenho neoclássico tardio, convive com a quinta agrícola, estando ainda rodeada por um frondoso parque florestal. Deve-se a um seu proprietário, D. Manuel Bastos Pina, conde de Arganil e bispo de Coimbra, ligado ao primeiro restauro da Sé Velha desta cidade, a campanha de ampliação da casa principal, em cujo exterior se destaca o frontão triangular decorado com o brasão episcopal.
+Da Quinta da Costeira existem notícias desde o primeiro quartel do século XVII. A casa original, de desenho neoclássico tardio, convive com a quinta agrícola, estando ainda rodeada por um frondoso parque florestal. Deve-se a um seu proprietário, [nome], conde de Arganil e bispo de Coimbra, ligado ao primeiro restauro da Sé Velha desta cidade, a campanha de ampliação da casa principal, em cujo exterior se destaca o frontão triangular decorado com o brasão episcopal.
 
-Data igualmente desta época a conversão da quinta em residência episcopal e santuário de peregrinação mariano, inspirado no santuário pirenaico de Lourdes, em função do qual os terrenos foram ordenados por largas alamedas articulando entre si o jardim de buxo que antecede a residência episcopal, o volume da capela dedicada a Nossa Senhora de Lourdes e um jardim de inspiração religiosa e romântica, onde se desenvolvem patamares com pequenas arquiteturas cenográficas, bem como dois lagos em torno de um monte artificial. Num terreiro da mata envolvente fica a Gruta de Nossa Senhora e duas outras grutas semelhantes, entre diversos grupos escultóricos em barro e madeira, uma pequena fonte e um obelisco comemorativo da visita de D. Manuel II, em 1910.
+Data igualmente desta época a conversão da quinta em residência episcopal e santuário de peregrinação mariano, inspirado no santuário pirenaico de Lourdes, em função do qual os terrenos foram ordenados por largas alamedas articulando entre si o jardim de buxo que antecede a residência episcopal, o volume da capela dedicada a Nossa Senhora de Lourdes e um jardim de inspiração religiosa e romântica, onde se desenvolvem patamares com pequenas arquiteturas cenográficas, bem como dois lagos em torno de um monte artificial. Num terreiro da mata envolvente fica a Gruta de Nossa Senhora e duas outras grutas semelhantes, entre diversos grupos escultóricos em barro e madeira, uma pequena fonte e um obelisco comemorativo da visita de [nome], em 1910.
 
-A capela de Nossa Senhora de Lourdes é precedida por uma pitoresca escadaria pontuada por rochedos e esculturas em barro da fábrica das Devesas, à laia de percurso devocional cenografado. No interior devem nomear-se as pinturas dos tetos, da autoria de José Maria Pereira Júnior, cenógrafo e ceramista lisbonense, e os azulejos do artista conimbricense Miguel da Costa, que também assina duas telas.
+A capela de Nossa Senhora de Lourdes é precedida por uma pitoresca escadaria pontuada por rochedos e esculturas em barro da fábrica das Devesas, à laia de percurso devocional cenografado. No interior devem nomear-se as pinturas dos tetos, da autoria de [nome], cenógrafo e ceramista lisbonense, e os azulejos do artista conimbricense [nome], que também assina duas telas.
 
 A classificação da Quinta da Costeira reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

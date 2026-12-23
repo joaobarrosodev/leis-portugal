@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1546-1918-178149
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1546-1918-178149
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/22000/17751775.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:03:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bdb8a84910fc0c9aa079f3c6595b9f4aac51776bc159a674907f33641d60b390
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:03:57Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1546
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22000/17751775.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22000/17751775.pdf)
+
+Tendo a sociedade do seguros mútuos sôbre a vida, A, Equitativa de Portugal e Ultramar, com sede em Lisboa, requerido para so transformar numa sociedade anónima de responsabilidade limitada, com o capital mínimo de 1:000.000$, representado em acções de 505 cada uia e com o desembôlso inicial de 50 por cento;
+
+Considerando que nenhuma disposição legal sc opõe à transformação solicitada:
+
+Manda o Govêrno da República Portuguesa, pelo Socretário de Estado do Trabalho, de conformidade com a consulta favorável do Conselho de Segurós, autorizãr que a sociedade de seguros mútuos sôbre a vida À lequitativa de Portugal e Ultramar, com sede cm Lisboa, se transforme, em sociedade anónima de responsabilidade limitada, segundo as basos aprovadas na assemblea extraordinária de 5 de Setembro do corrente ano, observando-se para todos os cícitos as disposições legais quo dizem respeito-ao excrcício da indústria de seguros.
+
+Paços do Govêrno da República, 8 de. Outubro do 1918. — O Secrctário de Estado do Trabalho, Henrique Forbes de Bessa. O

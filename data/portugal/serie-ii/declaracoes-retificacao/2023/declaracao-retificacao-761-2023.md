@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho n.º 9760/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9760-2023-221904023) no Diário da República, 2.ª série, n.º 184, de 21 de setembro de 2023, retifica-se que onde se lê:
 
-«[...] designo para o cargo de Vice-Presidente do Conselho Administrativo, a Subdiretora, Catarina Marques Gomes [...]»
+«[...] designo para o cargo de Vice-Presidente do Conselho Administrativo, a Subdiretora, [nome] [...]»
 
 deve ler-se:
 
-«[...] designo para o cargo de subdiretora a docente Catarina Marques Gomes [...]»
+«[...] designo para o cargo de subdiretora a docente [nome] [...]»
 
 29 de setembro de 2023. - A Diretora, Isabel Marques Gomes Veiga.
 

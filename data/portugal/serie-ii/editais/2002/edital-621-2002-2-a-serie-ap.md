@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Edital n.º 621/2002 (2.ª série) - AP. - Alteração do Regulamento de Abastecimento de Água do Concelho de Moura. - Dr. José Maria Prazeres Pós de Mina, presidente da Câmara Municipal de Moura:
 
-Faz público, em obediência ao consignado no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Câmara Municipal na sua reunião ordinária de 13 de Novembro de 2002, deliberou por unanimidade e em conformidade com o disposto na alínea j) do n.º 1 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, actualizar em 3%, as tarifas de fornecimento de água para os valores adiante mencionados, nas localidades fornecidas a partir das estações da Fonte da Telha e Sobral da Adiça.
+Faz público, em obediência ao consignado no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Câmara Municipal na sua reunião ordinária de 13 de Novembro de 2002, deliberou por unanimidade e em conformidade com o disposto na alínea j) do n.º 1 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, actualizar em 3%, as tarifas de fornecimento de água para os valores adiante mencionados, nas localidades fornecidas a partir das estações da Fonte da Telha e [nome].
 
 Esta alteração não abrange os consumidores fornecidos pelo sistema de abastecimento de água do Ardila.
 

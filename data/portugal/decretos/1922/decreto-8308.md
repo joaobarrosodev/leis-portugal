@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8308-1922-166237
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8308-1922-166237
+  content_url: https://files.diariodarepublica.pt/1s/1922/08/15900/08020802.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:09:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9a8e3fec062842fc48322d27fb124e890b900ceee5d1c4f46a3983ca95c5a0e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:09:07Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8308
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/08/15900/08020802.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/08/15900/08020802.pdf)
+
+Com fundamento no & único do artigo 3.º do decreto-“lei n.º 5:519, de 8 de Maio de 1919: hei por bem decretar, sob proposta do Ministro do Trabalho e tendo ouvido o Conselho de Ministros, que no Ministério das Finanças seja aberto, a favor do Ministério do Trabalho, um crédito especial de 280.000$, quantia que reforçará as verbas que constituem as seguintes rubricas.do capítulo 11.º, artigo 29.º, do orçâmento da despesa do último dos referidos Ministérios para o ano éconómico de 1921-1922. .
+
+Fando Nacional de Assistência”. . 100.0005800 Importância correspondente ao Imposto do Assistência Pública, de que trata o decreto n.º 6:561, de
+
+20 de Abril de 1920 . .... 180.000$00
+
+Total + . c- 280.0005800 De conformidade com o mencionado artigo 3.º do aludido diploma, não poderão ser pagas importâncias superiores às que foram arrecadadas até 30 de Junho último, - e que, nos termos do citado § único daquele artigo, o orçamento das receitas para.o mesmo ano económico. deve ser reforçado pela seguinte forma:
+
+Capítulo 9.º, artigo 165.º, «Fundo
+
+Nacional de Assistência» . . 100.000$00 Capítulo 9.º, artigo 178.º, «Receita nos termos do decreto n.º 6:561, de 20 de Abril de 1920 (Assis-
+
+- tência Pública)» +... 180.000$00
+
+Total «+... 280.000$00
+
+DA RRARARARARAA
+
+Êiste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2, de 18 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de harmonia com as disposições da alínea a) do n.º 2.º do artigo 10.º do decreto-lei n.º 5:525, de 8 de Maio de 1919,
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 30 de Julho de 1922. — AnxTÓNIO José DE ÁL-MEIDA — António Maria da Silva João Catanho de Meneses — Albano Augusto de Portugal Durão — António Xavier Correia Barreto — Vitor Ilugo de Azevedo Coutinho — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro. ec

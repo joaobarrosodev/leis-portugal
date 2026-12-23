@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 Para os devidos efeitos e por ter saído com inexactidão se rectifica o [Despacho n.º 28165/2008](https://diariodarepublica.pt/dr/detalhe/despacho/28165-2008-2764133), inserto no Diário da República, 2.ª Série, n.º 213, de 3 de Novembro de 2008, página n.º 44842.
 
-Assim, no 1.º parágrafo e no n.º 1, onde se lê «PRAIA-TUR - Sociedade Hoteleira da Praia da Rocha, S. A.» deve ler-se «PRAITUR - Sociedade Hoteleira da Praia da Rocha, S. A.».
+Assim, no 1.º parágrafo e no n.º 1, onde se lê «PRAIA-TUR - Sociedade Hoteleira da [nome], S. A.» deve ler-se «PRAITUR - Sociedade Hoteleira da [nome], S. A.».
 
 17 de Novembro de 2008. - O Secretário-Geral-Adjunto, Vicente Martins.

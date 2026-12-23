@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1000/2002
 
-Deliberação n.º 1000/2002. - Por deliberação de 8 de Abril de 2002, o conselho de administração do INFARMED renovou a autorização de introdução no mercado (AIM) do medicamento Cefotaxima Solução Injectávelb, pó e solvente para solução injectável a 1000 mg/4 ml, consubstanciada nos números de registo 2391597, 4606992 e 4607099, AIM de 11 de Maio de 1996 e cujo titular é a LABESFAL - Laboratórios Almiro, S. A.
+Deliberação n.º 1000/2002. - Por deliberação de 8 de Abril de 2002, o conselho de administração do INFARMED renovou a autorização de introdução no mercado (AIM) do medicamento [nome], pó e solvente para solução injectável a 1000 mg/4 ml, consubstanciada nos números de registo [número], [número] e [número], AIM de 11 de Maio de 1996 e cujo titular é a LABESFAL - [nome], S. A.
 
 A referida deliberação contém algumas incorrecções, dado que nem todos os números de registo foram referidos, nomeadamente os registos n.os 2391696, 4606794 e 4606893.
 

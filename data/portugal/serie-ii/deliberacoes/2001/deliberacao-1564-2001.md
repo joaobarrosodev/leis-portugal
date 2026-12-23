@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1564/2001. - Por deliberação do conselho de administração de 19 de Setembro de 2001, foi homologada a lista de classificação final do exame de saída de internato complementar de pediatria médica, realizado em 23 de Julho de 2001, das médicas a seguir mencionadas, conferindo-lhes o grau de assistente na referida área:
 
-Dr.ª Margarida de Jesus Rolo Pereira Cardoso Silva - 19 valores.
+Dr.ª [nome] - 19 valores.
 
-Dr.ª Sara Lúcia Almeida Figueiredo Teles Lopes - 19 valores.
+Dr.ª [nome] - 19 valores.
 
 20 de Setembro de 2001. - A Administradora-Delegada, Maria Regina Vieira.

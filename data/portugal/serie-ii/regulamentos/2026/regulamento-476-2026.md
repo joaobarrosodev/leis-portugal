@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,7 +226,7 @@ e) Cálculo do montante a pagar.
 
 3 - O pagamento das taxas poderá ser reduzido até à isenção total quando os requerentes sejam, comprovadamente, particulares de fracos recursos financeiros. Para tal, o interessado deverá apresentar declaração da Segurança Social comprovativa da ausência de qualquer subsídio e declaração da Autoridade Tributária de inexistência de bens ou rendimentos, devendo apresentar tantas declarações quantos os elementos do agregado familiar.
 
-4 - Podem requerer isenção do pagamento das taxas previstas no presente Regulamento, desde que sediadas na freguesia, as cooperativas, suas uniões, federações e confederações, bem como associações, coletividades desportivas, culturais, recreativas, comissões de festas e outras instituições de carácter social, que prossigam fins não lucrativos, relativamente a atividades destinadas à promoção da cultura e do desenvolvimento social de Vilar Formoso, mediante requerimento devidamente fundamentado.
+4 - Podem requerer isenção do pagamento das taxas previstas no presente Regulamento, desde que sediadas na freguesia, as cooperativas, suas uniões, federações e confederações, bem como associações, coletividades desportivas, culturais, recreativas, comissões de festas e outras instituições de carácter social, que prossigam fins não lucrativos, relativamente a atividades destinadas à promoção da cultura e do desenvolvimento social de [nome], mediante requerimento devidamente fundamentado.
 
 5 - A Assembleia de Freguesia pode, por proposta da Junta de Freguesia e através de deliberação fundamentada, conceder isenções totais ou parciais relativamente às taxas previstas no presente Regulamento.
 

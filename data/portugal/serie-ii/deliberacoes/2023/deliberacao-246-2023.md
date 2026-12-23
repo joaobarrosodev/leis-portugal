@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Ao abrigo da [Deliberação (extrato) n.º 1056/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1056-2021-172806227) publicada no Diário da República, 2.º série, n.º 200, de 14 de outubro, do Conselho de Gestão do Instituto Politécnico de Viseu, retificada pela [Declaração de Retificação n.º 791/2021](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/791-2021-174103595) de 10 de novembro e ao abrigo do disposto nos artigos 44.º a 51.º do Código do Procedimento Administrativo, o Conselho Administrativo da Escola Superior de Saúde de Viseu, reunido a nove de janeiro de dois mil e vinte e três, deliberou:
 
-1) Subdelegar no Presidente da Escola e do Conselho Administrativo, Professor Doutor Daniel Marques da Silva, as seguintes competências:
+1) Subdelegar no Presidente da Escola e do Conselho Administrativo, Professor Doutor [nome], as seguintes competências:
 
 a) Autorizar as despesas previstas na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 08 de junho, até ao montante de 90.000,00 (euro) (noventa mil euros), bem como autorizar os respetivos pagamentos;
 
@@ -105,7 +107,7 @@ b) Autorizar as despesas e respetivos pagamentos referentes a abonos de ajudas d
 
 c) Autorizar, ainda, os pagamentos relativos a outros abonos variáveis e eventuais que tenham sido previamente autorizados.
 
-2) Subdelegar nos restantes membros do órgão as competências acima referidas, bem como na Professora Maria Odete Pereira Amaral, tendo em vista dar cumprimento ao princípio da segregação de funções e assegurar uma gestão mais eficiente.
+2) Subdelegar nos restantes membros do órgão as competências acima referidas, bem como na Professora [nome], tendo em vista dar cumprimento ao princípio da segregação de funções e assegurar uma gestão mais eficiente.
 
 3) A prática dos atos acima referidos deve respeitar o princípio da segregação de funções;
 

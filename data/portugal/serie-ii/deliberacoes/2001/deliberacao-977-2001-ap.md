@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 977/2001 - AP. - Por deliberação do conselho de administração de 12 de Abril de 2001:
 
-César Telmo de Oliveira e Costa - nomeado com a categoria de técnico superior de informática de 1.ª classe da carreira técnica superior do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso.
+[nome] - nomeado com a categoria de técnico superior de informática de 1.ª classe da carreira técnica superior do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso.
 
 O regime de trabalho é o de tempo completo, trinta e cinco horas semanais, a que corresponde o escalão 1, índice 540. (Não está sujeita a fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 

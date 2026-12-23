@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 1567/2000 (2.ª série)
 
-Portaria n.º 1567/2000 (2.ª série). - No âmbito de aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, a Maria José Parreira Capas e Sousa e a António Dias Capas e Sousa o prédio rústico denominado "S. Bartolomeu, Zambujosa e Monte branco", com 715,2980 ha, sito na freguesia e município de Alvito e inscrito na respectiva matriz cadastral sob o artigo 1 das secções J-J1.
+Portaria n.º 1567/2000 (2.ª série). - No âmbito de aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, a [nome] e a [nome] o prédio rústico denominado "S. Bartolomeu, Zambujosa e Monte branco", com 715,2980 ha, sito na freguesia e município de Alvito e inscrito na respectiva matriz cadastral sob o artigo 1 das secções J-J1.
 
 Na sequência do processo de cálculo das respectivas indemnizações definitivas pelos serviços da Direcção Regional de Agricultura do Alentejo, verificou-se que a área excedente a todas as operações fundiárias de restituição da propriedade aos sujeitos passivos da expropriação ou seus herdeiros, contabilizada em 10,9250 ha, 10,75 ha de LCA (Curso Leito Água) e outra de 0,1750 ha, regressou à posse dos mesmos, sendo revertível ao abrigo do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1499656:por
 title: Deliberação n.º 1496/2010
 short_title: null
-summary: Publicação das medidas preventivas relativas à revisão do PU do Carvalhal e Lagoas Travessa e Formosa
+summary: Publicação das medidas preventivas relativas à revisão do [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,21 +96,21 @@ validation:
 
 # Deliberação n.º 1496/2010
 
-Medidas Preventivas relativas à Revisão do Plano de Urbanização do Carvalhal e Lagoas Travessa e Formosa
+Medidas Preventivas relativas à Revisão do Plano de Urbanização do [nome]
 
-Carlos Vicente Morais Beato, Presidente da Câmara Municipal de Grândola, torna público, nos termos e para os efeitos do disposto na alínea e) do n.º 4 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019) de 22 de Setembro, com a redacção dada pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059) de 20 de Fevereiro, que a Câmara Municipal de Grândola deliberou por maioria, na sua reunião de 06/05/2010, aprovar as Medidas Preventivas relativas à Revisão do Plano de Urbanização do Carvalhal e Lagoas Travessa e Formosa e remeter o processo à Assembleia Municipal para aprovação.
+Carlos Vicente Morais Beato, Presidente da Câmara Municipal de Grândola, torna público, nos termos e para os efeitos do disposto na alínea e) do n.º 4 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019) de 22 de Setembro, com a redacção dada pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059) de 20 de Fevereiro, que a Câmara Municipal de Grândola deliberou por maioria, na sua reunião de 06/05/2010, aprovar as Medidas Preventivas relativas à Revisão do Plano de Urbanização do [nome] e remeter o processo à Assembleia Municipal para aprovação.
 
-Mais torna público que a Assembleia Municipal de Grândola, na sua 2.ª Sessão Extraordinária realizada no dia 06/08/2010, deliberou por maioria aprovar as Medidas Preventivas relativas à Revisão do Plano de Urbanização do Carvalhal e Lagoas Travessa e Formosa, nos termos do n.º 1 do artigo 109.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019) de 22 de Setembro com a redacção dada pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059) de 20 de Setembro.
+Mais torna público que a Assembleia Municipal de Grândola, na sua 2.ª Sessão Extraordinária realizada no dia 06/08/2010, deliberou por maioria aprovar as Medidas Preventivas relativas à Revisão do Plano de Urbanização do [nome], nos termos do n.º 1 do artigo 109.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019) de 22 de Setembro com a redacção dada pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059) de 20 de Setembro.
 
 Grândola, Paços do Concelho, aos 18 dias do mês Agosto de 2010. - O Presidente da Câmara, Carlos Beato.
 
 ###### Artigo 1.º — Âmbito territorial e objectivos
 
-São estabelecidas medidas preventivas na área identificada na planta anexa com cerca de 13,4 ha, correspondente à UOG n.os 11, 12 e 14 identificadas na planta de zonamento e na planta de unidades operativas de gestão, no âmbito da revisão do Plano de Urbanização UNOR3 Carvalhal e Lagoas Travessa e Formosa, em curso.
+São estabelecidas medidas preventivas na área identificada na planta anexa com cerca de 13,4 ha, correspondente à UOG n.os 11, 12 e 14 identificadas na planta de zonamento e na planta de unidades operativas de gestão, no âmbito da revisão do Plano de Urbanização [morada] [nome], em curso.
 
 ###### Artigo 2.º — Suspensão
 
-As medidas preventivas têm por efeito nos termos do artigo 107.º, n.º 3 do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na redacção conferida pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro, a suspensão dos parâmetros tipologia de ocupação e cércea máxima, constantes do quadro inserto no n.º 2 do artigo 29.º do regulamento do Plano de Urbanização UNOR3 Carvalhal e Lagoas Travessa e Formosa aprovado por deliberação da Assembleia Municipal de Grândola de 9 de Janeiro de 2004 e ratificado pela [Resolução do Conselho de Ministros n.º 143/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-2004-576720), publicada no Diário da República n.º 246, 1.ª série B, de 19 de Outubro de 2004.
+As medidas preventivas têm por efeito nos termos do artigo 107.º, n.º 3 do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na redacção conferida pelo [Decreto-Lei n.º 46/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), de 20 de Fevereiro, a suspensão dos parâmetros tipologia de ocupação e cércea máxima, constantes do quadro inserto no n.º 2 do artigo 29.º do regulamento do Plano de Urbanização [morada] [nome] aprovado por deliberação da Assembleia Municipal de Grândola de 9 de Janeiro de 2004 e ratificado pela [Resolução do Conselho de Ministros n.º 143/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/143-2004-576720), publicada no Diário da República n.º 246, 1.ª série B, de 19 de Outubro de 2004.
 
 ###### Artigo 3.º — Âmbito material
 
@@ -116,9 +118,9 @@ As medidas preventivas consistem na consistem na sujeição dos actos ou activid
 
 ###### Artigo 3.º — Âmbito temporal
 
-1 - O prazo de vigência das medidas preventivas é de um ano a contar da sua publicação no Diário da República, prorrogável por mais um, caducando com a entrada em vigor da revisão do Plano de Urbanização UNOR3 Carvalhal e Lagoas Travessa e Formosa.
+1 - O prazo de vigência das medidas preventivas é de um ano a contar da sua publicação no Diário da República, prorrogável por mais um, caducando com a entrada em vigor da revisão do Plano de Urbanização [morada] [nome].
 
-2 - Durante o prazo de vigência referido no número anterior, ficam suspensos os parâmetros tipologia de ocupação e cércea, constantes do quadro inserto no n.º 2 do artigo 29.º do regulamento do Plano de Urbanização UNOR3 Carvalhal e Lagoas Travessa e Formosa, na área abrangida pelas medidas preventivas.
+2 - Durante o prazo de vigência referido no número anterior, ficam suspensos os parâmetros tipologia de ocupação e cércea, constantes do quadro inserto no n.º 2 do artigo 29.º do regulamento do Plano de Urbanização [morada] [nome], na área abrangida pelas medidas preventivas.
 
 ###### Artigo 4.º — Entrada em vigor
 

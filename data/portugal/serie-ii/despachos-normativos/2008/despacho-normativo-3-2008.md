@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2154244:por
 title: Despacho Normativo n.º 3/2008
 short_title: null
-summary: Aprova o Regulamento Interno Organizativo do INEM, I. P.
+summary: Aprova o Regulamento Interno Organizativo [nome], I. P.
 jurisdiction: portugal
 territory: null
 document_type: despacho-normativo
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ O [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-le
 
 Assim:
 
-Nos termos do disposto no n.º 1 do artigo 12º e na alínea a) do 4 do artigo 41.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com as alterações constantes do [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, aprova o Governo pelos Ministros de Estado e das Finanças e da Saúde o Regulamento Interno Organizativo do INEM, I. P., em anexo ao presente despacho normativo.
+Nos termos do disposto no n.º 1 do artigo 12º e na alínea a) do 4 do artigo 41.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com as alterações constantes do [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, aprova o Governo pelos Ministros de Estado e das Finanças e da Saúde o Regulamento Interno Organizativo [nome], I. P., em anexo ao presente despacho normativo.
 
 21 de Dezembro de 2007. - O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos. - Pelo Ministro da Saúde, Carmen Madalena da Costa Gomes e Cunha Pignatelli, Secretária de Estado Adjunta e da Saúde.
 

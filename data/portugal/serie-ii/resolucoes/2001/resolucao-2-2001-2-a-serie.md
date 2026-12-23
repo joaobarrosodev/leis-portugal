@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar, ao abrigo do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, a Direcção-Geral do Património a adquirir os terrenos onde se encontram edificados a parte nova do Hospital Distrital de Évora/Hospital do Espírito Santo, a Escola Superior de Enfermagem São João de Deus, unidade de hemodiálise, serviço de tuberculose e doenças respiratórias e consultas de urgência do Centro de Saúde de Évora, lavandaria, portaria do Hospital, heliporto e oficinas, inscritos na matriz predial urbana da freguesia da Sé, concelho de Évora, sob o artigo 9953 e artigo 9954, descritos na Conservatória do Registo Predial de Évora sob o n.º 152, a fl. 134 v.º do livro B-2 e na ficha n.º 02437/080288, respectivamente, pelo montante de 228 000 000$00, correspondente a 1 137 259,21 euros, com dispensa da realização de oferta pública, nos termos da [Resolução do Conselho de Ministros n.º 20/83](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/20-1983-308559), de 31 de Janeiro.
+1 - Autorizar, ao abrigo do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, a Direcção-Geral do Património a adquirir os terrenos onde se encontram edificados a parte nova do Hospital Distrital de Évora/Hospital do Espírito Santo, a Escola Superior de Enfermagem São João de Deus, unidade de hemodiálise, serviço de tuberculose e doenças respiratórias e consultas de urgência do Centro de Saúde de Évora, lavandaria, portaria do Hospital, heliporto e oficinas, inscritos na matriz predial urbana da freguesia da Sé, concelho de Évora, sob o artigo [número] e artigo 9954, descritos na Conservatória do Registo Predial de Évora sob o n.º [número], a fl. 134 v.º do livro B-2 e na ficha n.º 02437/080288, respectivamente, pelo montante de 228 000 000$00, correspondente a 1 137 259,21 euros, com dispensa da realização de oferta pública, nos termos da [Resolução do Conselho de Ministros n.º 20/83](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/20-1983-308559), de 31 de Janeiro.
 
 2 - O pagamento do preço é efectuado da seguinte forma:
 

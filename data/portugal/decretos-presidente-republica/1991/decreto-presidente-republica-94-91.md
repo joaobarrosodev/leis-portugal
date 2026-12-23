@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:195223:por
 title: Decreto do Presidente da República n.º 94/91
 short_title: null
-summary: Indulta a pena acessória de inibição definitiva da faculdade de conduzir veículos automóveis aplicada a Honório Alcalde
-  Gonçalves Marques
+summary: Indulta a pena acessória de inibição definitiva da faculdade de conduzir veículos automóveis aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-É indultada a pena acessória de inibição definitiva da faculdade de conduzir veículos automóveis aplicada a Honório Alcalde Gonçalves Marques, de 33 anos de idade, no processo n.º 5488/80, da 2.ª Secção do 4.º Juízo do Tribunal Judicial da Comarca de Sintra.
+É indultada a pena acessória de inibição definitiva da faculdade de conduzir veículos automóveis aplicada a [nome], de 33 anos de idade, no processo n.º [número], da 2.ª Secção do 4.º Juízo do Tribunal Judicial da Comarca de Sintra.
 
 Assinado em 21 de Dezembro de 1991.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +184,7 @@ validation:
 
 # Regulamento n.º 114/2015
 
-Jorge Humberto Noé Gonçalves, Chefe de Divisão de Administração e Finanças, no uso dos poderes que me foram subdelegados pelo Exmo. Senhor Diretor de Departamento de Administração e Recursos Humanos, através do seu Despacho n.º 02/XI/DDARH/2014, de 17 de janeiro de 2014, e nos termos conjugados e para os efeitos do disposto no artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e no n.º 5 do artigo 62.º do [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto, ambos na redação em vigor, torno público que por deliberação da Assembleia Municipal da Moita, tomada em sessão ordinária realizada em 27 de fevereiro de 2015 e no uso da competência atribuída na alínea g) do n.º 1 do artigo 25.º do Anexo I à mencionada lei, sob proposta apresentada pela Câmara Municipal da Moita, aprovada em reunião extraordinária de 19 de fevereiro de 2015, no uso da competência atribuida na alínea k) do n.º 1 do artigo 33.º do Anexo I à referida lei, foi aprovada a Alteração ao Regulamento do Serviço de Gestão de Resíduos Urbanos do Município da Moita.
+[nome], Chefe de Divisão de Administração e Finanças, no uso dos poderes que me foram subdelegados pelo Exmo. Senhor Diretor de Departamento de Administração e Recursos Humanos, através do seu Despacho n.º 02/XI/DDARH/2014, de 17 de janeiro de 2014, e nos termos conjugados e para os efeitos do disposto no artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e no n.º 5 do artigo 62.º do [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto, ambos na redação em vigor, torno público que por deliberação da Assembleia Municipal da Moita, tomada em sessão ordinária realizada em 27 de fevereiro de 2015 e no uso da competência atribuída na alínea g) do n.º 1 do artigo 25.º do Anexo I à mencionada lei, sob proposta apresentada pela Câmara Municipal da Moita, aprovada em reunião extraordinária de 19 de fevereiro de 2015, no uso da competência atribuida na alínea k) do n.º 1 do artigo 33.º do Anexo I à referida lei, foi aprovada a Alteração ao Regulamento do Serviço de Gestão de Resíduos Urbanos do Município da Moita.
 
 Torna-se ainda público que a alteração acima referida e que integra o presente aviso para todos os efeitos legais, se encontra também disponível ao público através de edital afixado nos locais públicos do costume, no edifício sede do Município e onde se efetue atendimento ao público, no boletim municipal e no sítio da Internet da Câmara Municipal da Moita em www.cm-moita.pt.
 
@@ -214,7 +216,7 @@ Durante o período de consulta pública foi solicitado à entidade reguladora do
 
 O período de consulta pública terminou sem que tenham sido apresentadas sugestões.
 
-Em sede de audiência de interessados foram ouvidas as seguintes entidades representativas dos interesses afetados: Junta de Freguesia da Moita, Junta de Freguesia de Alhos Vedros, União das Freguesias de Gaio-Rosário e Sarilhos Pequenos, União das Freguesias de Baixa da Banheira e Vale da Amoreira, Guarda Nacional Republicana - Destacamento Territorial do Montijo, Polícia de Segurança Pública - Divisão Policial do Barreiro, Associação Portuguesa para a Defesa do Consumidor - DECO, Associação Portuguesa de Direito do Consumo - APDC e os Agrupamentos de Escolas Fragata do Tejo, Dom João I, José Afonso, Mouzinho da Silveira, Vale da Amoreira e Moita
+Em sede de audiência de interessados foram ouvidas as seguintes entidades representativas dos interesses afetados: Junta de Freguesia da Moita, Junta de Freguesia de Alhos Vedros, União das Freguesias de Gaio-Rosário e Sarilhos Pequenos, União das Freguesias de Baixa da Banheira e Vale da Amoreira, Guarda Nacional Republicana - Destacamento Territorial do Montijo, Polícia de Segurança Pública - Divisão Policial do Barreiro, Associação Portuguesa para a Defesa do Consumidor - DECO, Associação Portuguesa de Direito do Consumo - APDC e os Agrupamentos de Escolas Fragata do Tejo, [nome] I, [nome], Mouzinho da Silveira, Vale da Amoreira e Moita
 
 Apresentaram contributos a Associação Portuguesa de Direito do Consumo - APDC, a Associação Portuguesa para a Defesa do Consumidor - DECO e os alunos do 11.º A1 e 12.º A1 da Escola Secundária da Moita, os quais foram apreciados e ponderados.
 

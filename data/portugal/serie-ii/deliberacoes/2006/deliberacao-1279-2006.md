@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1279/2006
 
-Por deliberação de 11 de Agosto de 2006 do conselho de administração do Hospital Amato Lusitano - Castelo Branco, foi autorizada a Lisa Marina do Espírito Santo Lopes Amâncio, técnica de 2.ª classe de farmácia, a seu pedido, a exoneração do respectivo cargo, com efeitos a partir de 3 de Setembro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 11 de Agosto de 2006 do conselho de administração do Hospital Amato Lusitano - Castelo Branco, foi autorizada a Lisa [nome], técnica de 2.ª classe de farmácia, a seu pedido, a exoneração do respectivo cargo, com efeitos a partir de 3 de Setembro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Setembro de 2006. - O Presidente do Conselho de Administração, José Manuel Sanches Pires.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9570-1924-652301
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9570-1924-652301
+  content_url: https://files.diariodarepublica.pt/1s/1924/04/07500/05030503.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:52:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: af1ce32424b24404ea184e4d08388a3ea45447077f896392a1de326f6d695689
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:52:21Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9570
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/07500/05030503.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/07500/05030503.pdf)
+
+Considerando a conveniência de facilitar o trânsito - para Espanha de minérios e adubos que consignados a tal regime descarrogarem no pôrto de Viana do Castelo, cuja delegação alfandegária de 1.º classe não possui a faculdade de processar despachos de trânsito: hei por bem, sob proposta do Ministro das Finanças e nos termos do § único do artigo 2.º do decreto n.º 4:560, decretar o seguinte:
+
+Artigo 1.º Fica habilitada a delegação de 1.º classe da Alfândega do Pôrto em Viana do Castelo a processar despachos de trânsito de minérios e adubos que no porto daquela localidade descarreguem sob êsse reginie fiscal.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Abril de 1924. — ManuEL Teixerra Gomes — Alvaro Xavier de Castro.

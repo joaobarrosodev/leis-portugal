@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 O Conselho Geral do ISCTE-IUL, tendo em conta o disposto no n.º 1, do artigo 27.º, do Regulamento Eleitoral ISCTE-IUL ([Regulamento n.º 365/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/365-2010-869503), de 22 de abril), de acordo com o qual o procedimento eleitoral será conduzido por uma comissão eleitoral constituída por dois vogais e um presidente escolhidos pelo Conselho Geral, de entre os seus membros, determinou a sua composição do seguinte modo:
 
-Presidente: Margarida Marques.
+Presidente: [nome].
 
-Vogais: Eurico Brilhante Dias e Pierre Guibentif.
+Vogais: [nome].
 
 O Conselho deliberou ainda a presença do funcionário e de um aluno na qualidade de observadores, sem direito a voto.
 
-Observadores: António Casqueiro e João Mineiro.
+Observadores: [nome].
 
 13 de setembro de 2013. - O Presidente do Conselho Geral, Carlos Lopes.
 

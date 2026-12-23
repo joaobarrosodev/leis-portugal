@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -401,19 +403,19 @@ Pelo empregador público:
 
 Pela Junta de Freguesia de Vila Verde de Ficalho:
 
-Bento José Santana Godinho, na qualidade de Presidente
+[nome], na qualidade de Presidente
 
-Nuno Alexandre Martins Sidoncha, na qualidade de Secretário
+[nome], na qualidade de Secretário
 
-Ana Luísa Caldas Dimas, na qualidade de Tesoureiro
+[nome], na qualidade de Tesoureiro
 
 Pela associação sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Vasco de Brito Soares Santana, na qualidade de Membro da Direcção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direcção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Henrique Jesus Robalo Vilallonga, na qualidade de Membro da Direcção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direcção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 31 de janeiro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 18/2018, a fls. 75 do Livro n.º 2.
 

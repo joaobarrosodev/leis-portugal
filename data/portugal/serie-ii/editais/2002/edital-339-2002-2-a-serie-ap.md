@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Torna público, nos termos da alínea v) do n.º 1 do artigo 68.º da [Lei n.º 
 
 Comissão municipal de toponímia - Nos termos do artigo 4.º, n.º 1, do Regulamento Municipal de Toponímia, proponho que a Câmara Municipal de Ílhavo aprove a seguinte constituição da comissão municipal de toponímia para o mandato autárquico de 2002-2005:
 
-Presidente da Assembleia Municipal de Ílhavo, capitão Adriano Agualusa Nordeste.
+Presidente da Assembleia Municipal de Ílhavo, capitão [nome].
 
 Presidente da Câmara Municipal de Ílhavo, engenheiro José Agostinho Ribau Esteves.
 
-Vereadores em exercício, com funções delegadas: Dr. António Francisco das Neves Vieira, engenheiro Fernando Fidalgo Caçoilo, engenheiro Marcos Labrincha Ré e engenheiro Paulo Sérgio Teixeira Costa.
+Vereadores em exercício, com funções delegadas: Dr. [nome], engenheiro [nome], engenheiro [nome] e engenheiro [nome].
 
-Presidentes das Juntas de Freguesia do concelho de Ílhavo: Rufino Manuel Martins Filipe, freguesia de São Salvador, Manuel Garcia Lopes Mendes Serra, freguesia da Gafanha da Nazaré, Dr. Eduardo Conde Pinto, freguesia da Gafanha da Encarnação, e Domingos Vilarinho, freguesia da Gafanha do Carmo.
+Presidentes das Juntas de Freguesia do concelho de Ílhavo: [nome], freguesia de São Salvador, [nome], freguesia da Gafanha da Nazaré, Dr. [nome], freguesia da Gafanha da Encarnação, e [nome], freguesia da Gafanha do Carmo.
 
 3 de Junho de 2002. - O Presidente da Câmara, José Agostinho Ribau Esteves.
 

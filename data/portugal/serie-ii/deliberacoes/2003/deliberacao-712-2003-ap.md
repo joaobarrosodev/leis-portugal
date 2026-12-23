@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 712/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 16 de Maio de 2003, proferida por competência própria:
 
-Elsa Maria de Jesus Ferreira Dias Villaverde Gonçalves, assistente eventual de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 130, do NSR, a exercer funções na Maternidade do Dr. Alfredo da Costa em regime de contrato administrativo de provimento, celebrado nos termos do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - nomeada definitivamente assistente de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 130, do NSR, daquele quadro de pessoal, precedendo concurso de provimento, com produção de efeitos à data de publicação da presente nomeação, considerando-se automaticamente rescindida a anterior relação contratual.
+[nome], assistente eventual de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 130, do NSR, a exercer funções na Maternidade do Dr. Alfredo da Costa em regime de contrato administrativo de provimento, celebrado nos termos do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - nomeada definitivamente assistente de ginecologia/obstetrícia da carreira médica hospitalar, escalão 2, índice 130, do NSR, daquele quadro de pessoal, precedendo concurso de provimento, com produção de efeitos à data de publicação da presente nomeação, considerando-se automaticamente rescindida a anterior relação contratual.
 
 20 de Maio de 2003. - O Administrador-Delegado, Leonel Rodrigues.

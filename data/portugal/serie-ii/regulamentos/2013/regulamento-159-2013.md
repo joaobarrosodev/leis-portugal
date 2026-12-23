@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ validation:
 
 # Regulamento n.º 159/2013
 
-Carla Alexandra Coelho Pereira Mestre, Chefe de Divisão de Administração Geral, no uso dos poderes que me foram subdelegados pelo Exmo. Senhor Diretor de Departamento de Administração e Finanças, através do seu Despacho n.º 01/DDAF/09, de 10 de novembro de 2009 torno público que por deliberação da Assembleia Municipal da Moita, em sessão ordinária realizada em 19 de abril de 2013, sob proposta apresentada pela Câmara Municipal da Moita de 03 de abril de 2013, foi aprovado o Regulamento dos Serviços de Abastecimento Público de Água e de Saneamento de Águas Residuais Urbanas do Município da Moita.
+[nome], Chefe de Divisão de Administração Geral, no uso dos poderes que me foram subdelegados pelo Exmo. Senhor Diretor de Departamento de Administração e Finanças, através do seu Despacho n.º 01/DDAF/09, de 10 de novembro de 2009 torno público que por deliberação da Assembleia Municipal da Moita, em sessão ordinária realizada em 19 de abril de 2013, sob proposta apresentada pela Câmara Municipal da Moita de 03 de abril de 2013, foi aprovado o Regulamento dos Serviços de Abastecimento Público de Água e de Saneamento de Águas Residuais Urbanas do Município da Moita.
 
 Torno ainda público que o Regulamento dos Serviços de Abastecimento Público de Água e de Saneamento de Águas Residuais Urbanas do Município da Moita, se encontra disponível ao público através de edital afixado nos lugares públicos do costume, no edifício dos Paços do Município e onde se efetue atendimento ao público, bem como na página da Câmara Municipal da Moita na Internet em www.cm-moita.pt.
 

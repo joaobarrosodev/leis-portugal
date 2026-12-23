@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Para os devidos efeitos, rectifica-se o aviso n.º 15 910/2009, publicado por este município no Diário da República, 2.ª série, n.º 176, de 10 de Setembro de 2009, que passará a ter a seguinte redacção:
 
-«Usando da competência que me confere o disposto no n.º 3 do artigo 74.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e nos termos aí prescritos, nomeei Carlos Jorge Valente Oliveira, para as funções de secretário pessoal do vereador em regime de permanência a tempo inteiro, Hermínio Gaspar Monteiro, estando abrangido, enquanto tal, pelo disposto nos n.os 5 e 6 do referido artigo 74.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), 11 de Janeiro.
+«Usando da competência que me confere o disposto no n.º 3 do artigo 74.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e nos termos aí prescritos, nomeei [nome], para as funções de secretário pessoal do vereador em regime de permanência a tempo inteiro, Hermínio Gaspar Monteiro, estando abrangido, enquanto tal, pelo disposto nos n.os 5 e 6 do referido artigo 74.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), 11 de Janeiro.
 
 Esta nomeação produz efeitos a 1 de Setembro de 2009.»
 

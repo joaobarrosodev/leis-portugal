@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Por deliberação do conselho de administração do Centro Hospitalar de Lisboa Central, E. P. E., de 11 de Julho de 2007:
 
-Foram Dulce do Céu Gonçalves Marques e Maria Fernanda Barreiro Fernandes, assistentes administrativas principais do quadro residual do ex-Hospital de Santa Marta, E. P. E., promovidas a assistentes administrativas especialistas do quadro do mesmo ex-Hospital, considerando-se exoneradas da anterior categoria a partir da data de aceitação da nomeação.
+Foram [nome], assistentes administrativas principais do quadro residual do ex-Hospital de Santa Marta, E. P. E., promovidas a assistentes administrativas especialistas do quadro do mesmo ex-Hospital, considerando-se exoneradas da anterior categoria a partir da data de aceitação da nomeação.
 
-Foi Maria da Graça Correia Martins Tomé, assistente administrativa especialista do quadro de pessoal da Biblioteca Nacional, nomeada assistente administrativa especialista do quadro residual do ex-Hospital de Santa Marta, E. P. E., considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação.
+Foi [nome], assistente administrativa especialista do quadro de pessoal da Biblioteca Nacional, nomeada assistente administrativa especialista do quadro residual do ex-Hospital de Santa Marta, E. P. E., considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação.
 
 18 de Julho de 2007. - O Vogal Executivo, Daniel Ferro.
 

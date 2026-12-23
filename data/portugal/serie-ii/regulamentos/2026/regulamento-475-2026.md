@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -870,7 +872,7 @@ g) Coordenar e elaborar candidaturas a Galardões na área do ambiente, das vár
 
 h) Avaliar situações de incomodidade sonora no âmbito das competências municipais e assegurar o cumprimento das disposições legais sobre o ruído;
 
-i) Colaborar na fiscalização das áreas de RAN e REN com o objetivo de assegurar a sua preservação;
+i) Colaborar na fiscalização das áreas de [nome] com o objetivo de assegurar a sua preservação;
 
 j) Assegurar a salvaguarda do património natural e paisagístico suscetível de degradação ou perda pelo exercício da atividade económica ou práticas urbanas incorretas;
 

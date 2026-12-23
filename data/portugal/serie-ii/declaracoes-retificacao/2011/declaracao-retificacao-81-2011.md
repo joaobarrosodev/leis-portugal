@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2364810:por
 title: Declaração de Rectificação n.º 81/2011
 short_title: null
-summary: Rectificação da classificação profissional do docente Pedro Miguel Barros da Silva
+summary: Rectificação da classificação profissional do docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 81/2011
 
-Por terem sido publicados com inexactidão, no Diário da República, 2.ª série, n.º 227, 23 de Novembro de 2010, despacho n.º 17603/2010, dados relativos ao docente Pedro Miguel Barros da Silva, que concluiu o curso de profissionalização em serviço, na Universidade Aberta, nos termos do despacho n.º 10 151/2009, de 2 de Abril, e do despacho n.º 4037/2010, de 1 de Março, rectifica-se que onde se lê:
+Por terem sido publicados com inexactidão, no Diário da República, 2.ª série, n.º 227, 23 de Novembro de 2010, despacho n.º 17603/2010, dados relativos ao docente [nome], que concluiu o curso de profissionalização em serviço, na Universidade Aberta, nos termos do despacho n.º 10 151/2009, de 2 de Abril, e do despacho n.º 4037/2010, de 1 de Março, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/01/009000000/0258702587.pdf)
 

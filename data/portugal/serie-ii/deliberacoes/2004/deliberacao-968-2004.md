@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 968/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio S. A., de 2 de Julho de 2004:
 
-António Quim Gonçalves Almeida Santos e Paula Cristina Sobral Figueira - nomeados, precedendo concurso, técnicos superiores de 1.ª classe da carreira técnica superior do quadro de pessoal do extinto Hospital de São Teotónio - Viseu. (Isento de visto do Tribunal de Contas.)
+[nome] - nomeados, precedendo concurso, técnicos superiores de 1.ª classe da carreira técnica superior do quadro de pessoal do extinto Hospital de São Teotónio - Viseu. (Isento de visto do Tribunal de Contas.)
 
 6 de Julho de 2004. - O Administrador de Recursos Humanos, Luís Botelho.

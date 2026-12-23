@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -648,7 +650,7 @@ c) A instalação de estabelecimentos industriais do tipo 1, bem como de estabel
 
 d) A instalação de oleodutos, de teleféricos, de funiculares e de elevadores panorâmicos ou estruturas similares;
 
-e) A instalação de estufas para produção intensiva, exceto na área de intervenção específica do Perímetro de Rega do Mira;
+e) A instalação de estufas para produção intensiva, exceto na área de intervenção específica do Perímetro de Rega [nome];
 
 f) A instalação de explorações intensivas de suinicultura, avicultura ou quaisquer outras explorações pecuárias sem terra;
 
@@ -858,7 +860,7 @@ f) As obras de manutenção, de conservação e de beneficiação das infraestru
 
 g) As obras de reconstrução, ampliação, alteração e conservação das edificações, nos termos dos artigos 55.º e 56.º;
 
-h) As obras de conservação das infraestruturas do Perímetro de Rega do Mira;
+h) As obras de conservação das infraestruturas do Perímetro de Rega [nome];
 
 i) A abertura de furos e poços para abastecimento de água a edificações isoladas;
 
@@ -930,7 +932,7 @@ g) A abertura de poços e de furos com meios de extração superiores a 5 cv de 
 
 2 - ...
 
-3 - O disposto nos números anteriores não se aplica à área de intervenção específica do Perímetro de Rega do Mira, cujo regime de utilização está definido nos artigos 45.º e 46.º
+3 - O disposto nos números anteriores não se aplica à área de intervenção específica do Perímetro de Rega [nome], cujo regime de utilização está definido nos artigos 45.º e 46.º
 
 4 - ...
 
@@ -1000,7 +1002,7 @@ v) ...
 
 vi) ...
 
-e) Perímetro de Rega do Mira (Odemira, Aljezur) que se encontra assinalado na planta de síntese.
+e) Perímetro de Rega [nome] (Odemira, Aljezur) que se encontra assinalado na planta de síntese.
 
 5 - ...
 
@@ -1136,7 +1138,7 @@ d) Garantir soluções adequadas em matéria de abastecimento de água, tratamen
 
 4 - Até à aprovação do plano municipal de ordenamento do território previsto no número anterior, ou durante a sua suspensão, esta área de intervenção específica está sujeita a regime de proteção.
 
-###### Artigo 41.º — Área de intervenção específica do Espartal (Aljezur), Martinhal, Moledos e Quinta da Fortaleza (Vila do Bispo)
+###### Artigo 41.º — Área de intervenção específica do Espartal (Aljezur), Martinhal, [nome] (Vila do Bispo)
 
 [...]
 
@@ -1152,13 +1154,13 @@ d) Garantir soluções adequadas em matéria de abastecimento de água, tratamen
 
 [...]
 
-#### SECÇÃO V — Área de intervenção específica do Perímetro de Rega do Mira
+#### SECÇÃO V — Área de intervenção específica do Perímetro de Rega [nome]
 
-###### Artigo 45.º — Disposições gerais relativas à área de intervenção específica do Perímetro de Rega do Mira
+###### Artigo 45.º — Disposições gerais relativas à área de intervenção específica do Perímetro de Rega [nome]
 
 [...]
 
-###### Artigo 46.º — Disposições específicas relativas à área de intervenção específica do Perímetro de Rega do Mira
+###### Artigo 46.º — Disposições específicas relativas à área de intervenção específica do Perímetro de Rega [nome]
 
 1 - ...
 
@@ -1168,7 +1170,7 @@ a) ...
 
 b) ...
 
-3 - Nas áreas agrícolas do Perímetro de Rega do Mira as regras de utilização agrícola do solo devem respeitar os seguintes condicionamentos:
+3 - Nas áreas agrícolas do Perímetro de Rega [nome] as regras de utilização agrícola do solo devem respeitar os seguintes condicionamentos:
 
 a) ...
 
@@ -1230,7 +1232,7 @@ q) ...
 
 r) ...
 
-4 - Em casos excecionais, quando estejam em causa explorações agrícolas que sejam consideradas ambientalmente sustentáveis, energeticamente eficientes e que utilizem as melhores técnicas disponíveis, podem ser autorizadas derrogações aos limiares previstos nas subalíneas i) a vi) da alínea o) do número anterior pelo ICNB, I. P., após avaliação de incidências ambientais, tendo em conta o parecer da entidade concessionária do Perímetro de Rega do Mira.
+4 - Em casos excecionais, quando estejam em causa explorações agrícolas que sejam consideradas ambientalmente sustentáveis, energeticamente eficientes e que utilizem as melhores técnicas disponíveis, podem ser autorizadas derrogações aos limiares previstos nas subalíneas i) a vi) da alínea o) do número anterior pelo ICNB, I. P., após avaliação de incidências ambientais, tendo em conta o parecer da entidade concessionária do Perímetro de Rega [nome].
 
 5 - Nas áreas agrícolas, a autorização de edificações depende da verificação dos seguintes requisitos:
 
@@ -1252,7 +1254,7 @@ b) Construções para alojamento de trabalhadores agrícolas temporários, nos c
 
 i) Estejam tipificadas como construções amovíveis ou ligeiras;
 
-ii) Sejam objeto de compromisso escrito entre a empresa responsável pela exploração agrícola, a entidade concessionária do Perímetro de Rega do Mira e o ICNB, I. P., que ateste da sua necessidade e do período de utilização necessário, findo o qual deverão ser objeto de remoção;
+ii) Sejam objeto de compromisso escrito entre a empresa responsável pela exploração agrícola, a entidade concessionária do Perímetro de Rega [nome] e o ICNB, I. P., que ateste da sua necessidade e do período de utilização necessário, findo o qual deverão ser objeto de remoção;
 
 c) Obras de reconstrução, conservação de edifícios e ampliação, para garantir as condições mínimas de habitabilidade, desde que a área total de implantação, ou seja, a soma das áreas de implantação existente e a ampliar, seja inferior ou igual a 200 m2, para efeitos de habitação própria e permanente do agricultor a título principal, desde que cumpram os seguintes requisitos:
 
@@ -1342,7 +1344,7 @@ i) ...
 
 ###### Artigo 50.º — Agricultura e pecuária
 
-1 - A prática de atividades agrícolas e pecuárias na área do Parque Natural do Sudoeste Alentejano e Costa Vicentina encontra-se definida no presente artigo e deve ser realizada em conformidade com o Código das Boas Práticas Agrícolas, com exceção da área agrícola do Perímetro de Rega do Mira, cujas utilizações permitidas se encontram definidas nos artigos 45.º e 46.º
+1 - A prática de atividades agrícolas e pecuárias na área do Parque Natural do Sudoeste Alentejano e Costa Vicentina encontra-se definida no presente artigo e deve ser realizada em conformidade com o Código das Boas Práticas Agrícolas, com exceção da área agrícola do Perímetro de Rega [nome], cujas utilizações permitidas se encontram definidas nos artigos 45.º e 46.º
 
 2 - ...
 
@@ -1520,7 +1522,7 @@ c) Área de exploração entre os 7 ha e os 15 ha - 110 m2 de área máxima de i
 
 d) Área de exploração superior a 15 ha - 150 m2 de área máxima de implantação de infraestruturas para apoio.
 
-11 - Nas áreas de proteção complementar do tipo II coincidentes com as áreas agrícolas do Perímetro de Rega do Mira as obras de edificação obedecem ao disposto no artigo 46.º
+11 - Nas áreas de proteção complementar do tipo II coincidentes com as áreas agrícolas do Perímetro de Rega [nome] as obras de edificação obedecem ao disposto no artigo 46.º
 
 12 - A alteração de uso das edificações existentes está sujeita a parecer do ICNB, I. P., e deve respeitar o disposto no presente regulamento.
 
@@ -1696,7 +1698,7 @@ c) Área de construção máxima: ampliação até 50 % da área existente, desd
 
 [...]
 
-###### Artigo 72.º — Área de intervenção específica do Estuário do rio Mira (Odemira)
+###### Artigo 72.º — Área de intervenção específica do Estuário do rio [nome] (Odemira)
 
 [...]
 
@@ -2820,9 +2822,9 @@ Artigo 74.º
 
 UOPG 2: estuário do Mira
 
-1 - A UOPG 2 abrange o troço final do rio Mira, até à sua primeira curva, incluindo as praias marítimas a ele associadas, a praia do Farol e a praia das Furnas.
+1 - A UOPG 2 abrange o troço final do rio [nome], até à sua primeira curva, incluindo as praias marítimas a ele associadas, a praia do Farol e a praia das Furnas.
 
-2 - Esta UOPG deve ser objeto de um plano geral que permita definir com rigor as áreas passíveis de serem utilizadas com fins turísticos, de recreio ou outros fins, como a aquicultura ou a mariscagem, compatíveis com a preservação e valorização dos ecossistemas e dos valores naturais e culturais em presença; o plano deverá ainda prever as intervenções destinadas à regularização da foz do rio Mira, com vista à viabilização do acesso de embarcações ao estuário.
+2 - Esta UOPG deve ser objeto de um plano geral que permita definir com rigor as áreas passíveis de serem utilizadas com fins turísticos, de recreio ou outros fins, como a aquicultura ou a mariscagem, compatíveis com a preservação e valorização dos ecossistemas e dos valores naturais e culturais em presença; o plano deverá ainda prever as intervenções destinadas à regularização da foz do rio [nome], com vista à viabilização do acesso de embarcações ao estuário.
 
 3 - A UOPG do estuário do Mira deverá integrar um núcleo de recreio náutico com as instalações terrestres e portuárias, obras marítimas e acessos viários definidos de acordo com os quadros n.os 14 e 15 do anexo I ao presente Regulamento.
 
@@ -2844,7 +2846,7 @@ c) A interdição do acesso a menos de 50 m das arribas, salvo para viaturas de 
 
 4 - Em colaboração com a Câmara Municipal de Odemira, deverá ser elaborado um projeto de reconversão e requalificação do núcleo edificado da entrada da Barca, no qual se definam as construções suscetíveis de serem mantidas e as que devem ser demolidas.»
 
-###### Artigo 76.º — UOPG 4: Amoreira - Monte Clérigo
+###### Artigo 76.º — UOPG 4: Amoreira - Monte [nome]
 
 [...]
 
@@ -3726,7 +3728,7 @@ c) Categoria III - Algoceira, Azenha do Mar, S. Miguel, Baiona, Brejão, Cavalei
 
 ###### Artigo 10.º — Delimitação dos perímetros urbanos
 
-1 - Foram delimitados nas cartas à escala 1:5000 - Plantas de Ordenamento dos Aglomerados - referidas no n.º 3, do artigo 5.º, do presente Regulamento, os Perímetros Urbanos dos Aglomerados Urbanos - Categorias I, II e III: Algoceira; Almograve; Amoreiras-Gare; Azenha do Mar; Baiona; Bicos; Boavista dos Pinheiros; Brejão; Cavaleiro; Colos; Cruzamento do Almograve; Fataca; Longueira; Luzianes-Gare; Malavado; Odemira; Pereiras-Gare; Portas do Transval; Relíquias; S. Luís; S. Miguel; S. Teotónio; Sabóia; Santa Clara-a-Velha; São Martinho das Amoreiras; Vale de Santiago; Vila Nova de Milfontes e Zambujeira do Mar.
+1 - Foram delimitados nas cartas à escala 1:5000 - Plantas de Ordenamento dos Aglomerados - referidas no n.º 3, do artigo 5.º, do presente Regulamento, os Perímetros Urbanos dos Aglomerados Urbanos - Categorias I, II e III: Algoceira; Almograve; Amoreiras-Gare; Azenha do Mar; Baiona; Bicos; Boavista dos Pinheiros; Brejão; Cavaleiro; Colos; Cruzamento do Almograve; Fataca; [nome]; Luzianes-Gare; Malavado; Odemira; Pereiras-Gare; Portas do Transval; Relíquias; S. Luís; S. Miguel; S. Teotónio; Sabóia; Santa Clara-a-Velha; São Martinho das Amoreiras; Vale de Santiago; Vila Nova de Milfontes e Zambujeira do Mar.
 
 2 - Foi delimitado nas cartas à escala 1:25000 - Planta de Ordenamento - referidas no n.º 2, do artigo 5.º, do presente Regulamento, o Perímetro Urbano dos Alagoachos conforme Plano de Pormenor dos Alagoachos publicado no Diário da República, 1.ª série-B, n.º 28, de 3 de fevereiro de 1993 - [Portaria n.º 123/93](https://diariodarepublica.pt/dr/detalhe/portaria/123-1993-599141), de 3 de fevereiro.
 
@@ -3738,7 +3740,7 @@ Os Povoamentos Rurais, identificados no Anexo I do presente Regulamento, são de
 
 1 - O fracionamento ilegal da Propriedade Rústica reveste-se de um carácter específico no Município de Odemira, que resulta de vários fatores, nomeadamente processos de aforamento, contratos de realização de benfeitorias e parcelamento por "mortis causa", conjugado com a inexistência de alternativas no mercado de solos.
 
-2 - A Área de Fracionamento Ilegal da Propriedade Rústica, caracterizada no ponto anterior, encontra-se identificada nas cartas à escala 1/25.000 - Planta de Ordenamento - referida no n.º 2, do artigo 5.º, do presente Regulamento e integra as seguintes zonas: Malhadinhas, Brunheiras e Foros do Galeado, Freixial, Lagoa dos Gansos, Brejo das Figueiras, Alpendurada, Foros da Pereira e Pereirinha.
+2 - A Área de Fracionamento Ilegal da Propriedade Rústica, caracterizada no ponto anterior, encontra-se identificada nas cartas à escala 1/25.000 - Planta de Ordenamento - referida no n.º 2, do artigo 5.º, do presente Regulamento e integra as seguintes zonas: Malhadinhas, [nome], Freixial, Lagoa dos Gansos, Brejo das Figueiras, Alpendurada, [nome].
 
 ###### Artigo 13.º — Áreas para equipamentos e infraestruturas
 
@@ -3750,9 +3752,9 @@ Os Povoamentos Rurais, identificados no Anexo I do presente Regulamento, são de
 
 ###### Artigo 14.º — Áreas afetas a albufeiras de águas públicas
 
-1 - As Zonas de Proteção das Albufeiras de Sta. Clara e Corte Brique encontram-se identificadas nas cartas à escala 1/25.000 - Planta de Ordenamento - referidas no n.º 2, do artigo 5.º, do presente Regulamento.
+1 - As Zonas de Proteção das Albufeiras de Sta. Clara e Corte [nome] encontram-se identificadas nas cartas à escala 1/25.000 - Planta de Ordenamento - referidas no n.º 2, do artigo 5.º, do presente Regulamento.
 
-2 - As Zonas de Proteção das futuras albufeiras de Ribeira da Gema e Água Branca encontram-se identificadas nas cartas à escala 1/25.000 - Planta de Ordenamento - referida no n.º 2, do artigo 5.º, do presente Regulamento. Para efeitos de delimitação destas áreas são consideradas as seguintes cotas correspondentes ao Nível de Pleno Armazenamento (NPA) previsto para cada uma:
+2 - As Zonas de Proteção das futuras albufeiras de Ribeira da [nome] encontram-se identificadas nas cartas à escala 1/25.000 - Planta de Ordenamento - referida no n.º 2, do artigo 5.º, do presente Regulamento. Para efeitos de delimitação destas áreas são consideradas as seguintes cotas correspondentes ao Nível de Pleno Armazenamento (NPA) previsto para cada uma:
 
 Ribeira de Gema: 124 m;
 
@@ -3782,7 +3784,7 @@ a) Solos de capacidade de uso A e B e da subclasse Ch;
 
 b) Os solos de toda a classe C nas freguesias onde não existem solos das classes A e B;
 
-c) As áreas beneficiadas pelos aproveitamentos hidroagrícolas do Mira, Campilhas e Corte Brique; e as áreas a beneficiar pelos aproveitamentos hidroagrícolas projetados de Ribeira de Gema e Água Branca; e,
+c) As áreas beneficiadas pelos aproveitamentos hidroagrícolas do Mira, [nome]; e as áreas a beneficiar pelos aproveitamentos hidroagrícolas projetados de Ribeira de [nome]; e,
 
 d) Outros solos já integrados nesta classe de espaço.
 
@@ -3806,7 +3808,7 @@ d) Espaços de Proteção e Valorização Ambiental 4.
 
 a) Praias, dunas e falésias; faixa ao longo de toda a costa marítima cuja largura é limitada pela linha de máxima preia-mar de águas vivas equinociais e a batimétrica dos 30 metros;
 
-b) Estuário do Rio Mira e da Ribeira de Seixe;
+b) Estuário do Rio [nome];
 
 c) Leitos normais dos cursos de água, zonas de galerias e faixas amortecedoras, além das suas margens naturais;
 
@@ -3816,7 +3818,7 @@ e) Encostas com declives superiores a 25 % na Planície litoral, na Planície da
 
 4 - A subzona designada por Espaços de Proteção e Valorização Ambiental 2 é constituída por:
 
-a) Encostas com declives superiores a 25 % nos Estuários do Rio Mira e da Ribeira de Seixe;
+a) Encostas com declives superiores a 25 % nos Estuários do Rio [nome];
 
 b) Zonas de transição entre as Dunas e Falésias, incluídas nos Espaços de Proteção e Valorização Ambiental 1 e os Espaços Agrícolas, na Zona Costeira e Planície Litoral.
 
@@ -3828,7 +3830,7 @@ b) Zonas de máxima infiltração;
 
 c) Cabeceiras dos cursos de água, localizadas na Bacia Hidrográfica da Albufeira de Sta. Clara;
 
-d) Cabeceiras do rio Mira e das ribeiras de Seixe, Vale de Gomes, Seissal, João Pais e Gema.
+d) Cabeceiras do rio [nome] e das ribeiras de Seixe, Vale de Gomes, Seissal, [nome].
 
 6 - A Subzona designada por Espaços de Proteção e Valorização Ambiental 4 é constituída pelas encostas com declives superiores a 35 %, em todo o território, à exceção das pertencentes aos Espaços de Proteção e Valorização Ambiental 1, 2 e 3.
 
@@ -3868,9 +3870,9 @@ b) Margens de 50 m além da linha de água e máxima preia-mar de águas vivas e
 
 c) Margens de 30 m além do limite do leito (em condições de cheia média) de outras águas navegáveis ou flutuáveis (lagoas e albufeiras).
 
-###### Artigo 22.º — Aproveitamentos Hidroagrícolas do Mira, Campilhas e Corte Brique
+###### Artigo 22.º — Aproveitamentos Hidroagrícolas [nome], [nome]
 
-1 - Nas áreas do Município abrangidas pelos Aproveitamentos Hidroagrícolas do Mira, Campilhas e Corte Brique serão observadas as disposições relativas a servidões e outras restrições de utilidade pública aplicáveis àquelas unidades.
+1 - Nas áreas do Município abrangidas pelos Aproveitamentos Hidroagrícolas [nome], [nome] serão observadas as disposições relativas a servidões e outras restrições de utilidade pública aplicáveis àquelas unidades.
 
 2 - As áreas beneficiadas dos Aproveitamentos Hidroagrícolas fazem parte integrante da Reserva Agrícola Nacional, de acordo com a alínea a), do n.º l, do Artigo 9.º, do [Decreto-Lei n.º 73/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2009-603209) de 31 de março.
 
@@ -3982,7 +3984,7 @@ c) As soluções arquitetónicas devem valorizar o património cultural e ou his
 
 1 - Fora dos Aglomerados Populacionais encontra-se em funcionamento o Parque de Campismo e Caravanismo do SITAVA (Sitava Turismo, S. A.), localizado no Brejo da Zimbreira e identificado nas cartas à escala 1/25.000 - Planta de Ordenamento - referidas no n.º 2, do artigo 5.º, do presente Regulamento.
 
-2 - Os condicionamentos previstos no presente Regulamento têm em vista a viabilização de novas unidades. Dada a relação estreita entre este tipo de equipamento e a proximidade das praias, do Rio Mira e da Albufeira de Sta. Clara, define-se, para efeitos de localização preferencial, o número máximo de novas unidades nos seguintes sectores:
+2 - Os condicionamentos previstos no presente Regulamento têm em vista a viabilização de novas unidades. Dada a relação estreita entre este tipo de equipamento e a proximidade das praias, do Rio [nome] de Sta. Clara, define-se, para efeitos de localização preferencial, o número máximo de novas unidades nos seguintes sectores:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/09/187000001/0000300167.pdf)
 
@@ -4088,13 +4090,13 @@ Forte de Milfontes - (Imóvel de Interesse Público);
 
 Muralhas do Antigo Castelo de Odemira (troços existentes) (Classificação em estudo);
 
-Árvore Quercus faginea - Carvalho Cerquinho (Classificação em estudo);
+Árvore Quercus faginea - [nome] (Classificação em estudo);
 
 Igreja de Sta. Maria em Odemira (Classificação em estudo);
 
 Palácio de Vila Nova de Milfontes (troços existentes) (Classificação em estudo);
 
-Ponte Romana sobre o Rio Mira em Santa Clara-a-Velha (Classificação em estudo);
+Ponte Romana sobre o [nome] em Santa Clara-a-Velha (Classificação em estudo);
 
 Igreja da Misericórdia em Odemira (Classificação em estudo).
 
@@ -4320,7 +4322,7 @@ Licenciamento de construções nos termos do [Decreto-Lei n.º 555/99](https://d
 
 Índice de Utilização Líquido: 1,50; e
 
-Número Máximo de Pisos: 3 nos Aglomerados Populacionais da Categoria I e 2 nos restantes Aglomerados desde que devidamente integrados na envolvente.
+Número [nome]: 3 nos Aglomerados Populacionais da Categoria I e 2 nos restantes Aglomerados desde que devidamente integrados na envolvente.
 
 ##### SUBSECÇÃO IV — Condicionamentos nos espaços industriais
 
@@ -4512,7 +4514,7 @@ iv) Cércea máxima - 6,50 m excetuando-se instalações tecnicamente justificad
 
 3 - Preconizam-se as seguintes ações de planeamento urbanístico:
 
-3.1 - Aglomerados Urbanos a sujeitar a Planos de Urbanização: * Almograve, Vila Nova de Milfontes e Zambujeira do Mar; * Odemira, S. Luís e S. Teotónio, Brejão, Cavaleiro, Fataca e Malavado, Azenha do Mar e Longueira.
+3.1 - Aglomerados Urbanos a sujeitar a Planos de Urbanização: * Almograve, Vila Nova de Milfontes e Zambujeira do Mar; * Odemira, S. Luís e S. Teotónio, Brejão, Cavaleiro, Fataca e Malavado, [nome].
 
 3.2 - Aglomerados Urbanos a sujeitar a Planos de Urbanização, caso a expansão urbana o justifique: Bicos, Colos, Luzianes-Gare, Pereiras-Gare, Relíquias, Sabóia, Santa Clara-a-Velha, S. Martinho das Amoreiras, Vale de Santiago.
 
@@ -4542,7 +4544,7 @@ Plano de Urbanização da Zambujeira do Mar, ratificado por despacho de 5 de ago
 
 Plano de Pormenor de Reconversão de Clandestinos do Monte Vistoso - Vila Nova de Milfontes, ratificado por Despacho S.E.A.L.O.T. de 6 de dezembro de 1991 e publicado no Diário da República, 2.ª série, n.º 83 de 8 de abril de 1992;
 
-Plano de Pormenor do Arneiro do Gregório - Vila Nova de Milfontes, ratificado pela [Portaria n.º 1048/93](https://diariodarepublica.pt/dr/detalhe/portaria/1048-1993-668573), de 23 de setembro e publicado no Diário da República, 1.ª série-B, n.º 245 de 19 de outubro de 1993;
+Plano de Pormenor do [nome] - Vila Nova de Milfontes, ratificado pela [Portaria n.º 1048/93](https://diariodarepublica.pt/dr/detalhe/portaria/1048-1993-668573), de 23 de setembro e publicado no Diário da República, 1.ª série-B, n.º 245 de 19 de outubro de 1993;
 
 Plano de Pormenor de Reconversão de Clandestinos do Cabecinho - Almograve, ratificado pela [Portaria n.º 1090/93](https://diariodarepublica.pt/dr/detalhe/portaria/1090-1993-664309) de 11 de agosto e publicado no Diário da República, 1.ª série-B, n.º 254 de 29 de outubro de 1993;
 
@@ -4608,7 +4610,7 @@ Deverão ainda ser considerados:
 
 1 - O Perímetro Urbano dos Alagoachos delimitado nas cartas à escala 1:25000 - Planta de Ordenamento - referidas no n.º 2, do artigo 5.º, do presente Regulamento, conforme Plano de Pormenor publicado no Diário da República - 1.ª série B, n.º 28, de 3 de fevereiro de 1993 - [Portaria n.º 123/93](https://diariodarepublica.pt/dr/detalhe/portaria/123-1993-599141).
 
-2 - As zonas de Malhadinhas, Brunheiras e Foros do Galeado, Freixial, Lagoa dos Gansos, Brejo das Figueiras, Alpendurada, Foros da Pereira e Pereirinha, todas na Freguesia de Vila Nova de Milfontes que integram a Área de Fracionamento Ilegal da Propriedade Rústica, caracterizada no artigo 10.º do presente regulamento e identificada nas cartas à escala 1/25.000 - Planta de Ordenamento - referida no n.º 2, do Artigo 5.º, do presente Regulamento.
+2 - As zonas de Malhadinhas, [nome], Freixial, Lagoa dos Gansos, Brejo das Figueiras, Alpendurada, [nome], todas na Freguesia de Vila Nova de Milfontes que integram a Área de Fracionamento Ilegal da Propriedade Rústica, caracterizada no artigo 10.º do presente regulamento e identificada nas cartas à escala 1/25.000 - Planta de Ordenamento - referida no n.º 2, do Artigo 5.º, do presente Regulamento.
 
 ## ANEXO II — Equipamentos e infraestruturas
 
@@ -4682,7 +4684,7 @@ Para efeitos da aplicação do presente regulamento, são adotadas as seguintes 
 
 a) «Atividades desportivas, recreativas e culturais», a atividade desportiva, recreativa ou cultural realizada em regime organizado, com ou sem fins comerciais, suscetíveis ou não de mobilização de público e não se enquadrem nas atividades de turismo de natureza;
 
-b) «Área fluvial», a área que inclui o leito e as águas dos estuários do rio Mira, das ribeiras de Seixe, de Aljezur, da Carrapateira e de Vale Barão;
+b) «Área fluvial», a área que inclui o leito e as águas dos estuários do rio [nome], das ribeiras de Seixe, de Aljezur, da Carrapateira e de Vale Barão;
 
 c) «Área marinha», a área cujo limite exterior é uma linha cujos pontos distam dois quilómetros do ponto mais próximo das linhas de base e cujo limite norte, na costa alentejana, e este, na costa algarvia, é perpendicular ao limite da área terrestre, e que inclui os fundos e águas do mar, bem como todos os recifes, rochedos emersos e ilhéus, desde a praia de São Torpes a sul do cabo de Sines, até à praia do Burgau no barlavento algarvio, com uma superfície aproximada de 29 000 hectares;
 
@@ -4706,7 +4708,7 @@ a) Aeródromos;
 
 b) Águas minerais naturais;
 
-c) Aproveitamento Hidroagrícola do Mira;
+c) Aproveitamento Hidroagrícola [nome];
 
 d) Áreas percorridas por incêndios;
 
@@ -4810,7 +4812,7 @@ c) A instalação de estabelecimentos industriais do tipo 1, bem como de estabel
 
 d) A instalação de oleodutos, de teleféricos, de funiculares e de elevadores panorâmicos ou estruturas similares;
 
-e) A instalação de estufas para produção intensiva, exceto na área de intervenção específica do Perímetro de Rega do Mira;
+e) A instalação de estufas para produção intensiva, exceto na área de intervenção específica do Perímetro de Rega [nome];
 
 f) A instalação de explorações intensivas de suinicultura, avicultura ou quaisquer outras explorações pecuárias sem terra;
 
@@ -4830,7 +4832,7 @@ m) A recolha de amostras geológicas ou quaisquer atos que contribuam para a deg
 
 n) A circulação e o estacionamento de veículos motorizados fora dos locais devidamente sinalizados para o efeito, excepto em missões de vigilância, fiscalização e militares, em situações de emergência, na atividade agrícola e florestal e nas atividades de defesa da floresta contra incêndios;
 
-o) O sobrevoo por aeronaves abaixo dos 1 000 pés, salvo no corredor de acesso ao aeródromo de Sines, e com exceção dos voos com carácter de emergência, dos voos para trabalhos científicos autorizados pelo ICNB, I. P., dos voos exclusivamente necessários à proteção florestal e dos voos para fins agrícolas na área do Perímetro de Rega do Mira fora do período de nidificação da avifauna;
+o) O sobrevoo por aeronaves abaixo dos 1 000 pés, salvo no corredor de acesso ao aeródromo de Sines, e com exceção dos voos com carácter de emergência, dos voos para trabalhos científicos autorizados pelo ICNB, I. P., dos voos exclusivamente necessários à proteção florestal e dos voos para fins agrícolas na área do Perímetro de Rega [nome] fora do período de nidificação da avifauna;
 
 p) As competições desportivas motorizadas suscetíveis de provocar poluição ou de deteriorarem os valores naturais da área, nomeadamente raids organizados de veículos todo-o-terreno, de motociclos, de ciclomotores e similares, fora das estradas nacionais ou municipais, bem como a motonáutica e demais formas de navegação a motor, com exceção das expressamente admitidas neste regulamento ou nos planos de ordenamento das albufeiras de águas públicas;
 
@@ -4870,7 +4872,7 @@ l) A deposição de dragados, com o objetivo da proteção das margens ou conser
 
 m) A deposição de lamas em solos agrícolas;
 
-n) A afetação de novas áreas para a agricultura intensiva excepto na área agrícola do Perímetro de Rega do Mira;
+n) A afetação de novas áreas para a agricultura intensiva excepto na área agrícola do Perímetro de Rega [nome];
 
 o) A alteração da morfologia do solo ou do coberto vegetal, com exceção da normal gestão florestal e agrícola, nos termos dos artigos 49.º, 50.º e 52.º;
 
@@ -4890,7 +4892,7 @@ a) A limpeza de matos, o corte de sebes de compartimentação e de galerias rip�
 
 b) A instalação de sinalética e de painéis de índole cultural, turística ou publicitária, com exceção da sinalização específica decorrente das obrigações legais ou em conformidade com os regulamentos municipais;
 
-c) A vedação dos terrenos com malha inferior à da rede ovelheira e para alturas superiores a 1,5 m com exceção do disposto artigos 45.º e 46.º, dentro da área agrícola do Perímetro de Rega do Mira;
+c) A vedação dos terrenos com malha inferior à da rede ovelheira e para alturas superiores a 1,5 m com exceção do disposto artigos 45.º e 46.º, dentro da área agrícola do Perímetro de Rega [nome];
 
 d) A realização fora das estradas nacionais e municipais de competições desportivas e de atividades desportivas e recreativas organizadas, excepto em equipamentos existentes, como campos de futebol, piscinas, centros hípicos ou pavilhões polidesportivos, assim como concursos de pesca desportiva nas linhas de água e outros planos de água, excepto quando a atividade estiver prevista na Carta de Desporto da Natureza;
 
@@ -5012,7 +5014,7 @@ i) As ações de monitorização, conservação da natureza e sensibilização a
 
 j) As ações de vigilância e fiscalização;
 
-k) As obras de conservação das infraestruturas do Perímetro de Rega do Mira.
+k) As obras de conservação das infraestruturas do Perímetro de Rega [nome].
 
 2 - As áreas de proteção parcial do tipo I são espaços non aedificandi, sem prejuízo do disposto no número seguinte.
 
@@ -5048,7 +5050,7 @@ f) As obras de manutenção, de conservação e de beneficiação das infraestru
 
 g) As obras de reconstrução, ampliação, alteração e conservação das edificações, nos termos dos artigos 55.º e 56.º;
 
-h) As obras de conservação das infraestruturas do Perímetro de Rega do Mira;
+h) As obras de conservação das infraestruturas do Perímetro de Rega [nome];
 
 i) A abertura de furos e poços para abastecimento de água a edificações isoladas;
 
@@ -5136,7 +5138,7 @@ a) A prática de atividades desportivas e recreativas organizadas, nos termos do
 
 b) A prática de atividades de turismo de natureza nas modalidades que envolvam veículos motorizados, nos termos do artigo 53.º
 
-3 - O disposto nos números anteriores não se aplica à área de intervenção específica do Perímetro de Rega do Mira, cujo regime de utilização está definido nos artigos 45.º e 46.º
+3 - O disposto nos números anteriores não se aplica à área de intervenção específica do Perímetro de Rega [nome], cujo regime de utilização está definido nos artigos 45.º e 46.º
 
 4 - Sob proposta fundamentada do ICNB, I. P., pode ficar sujeita a prévia avaliação de impacte ambiental ou de incidências ambientais a autorização para a prática das atividades referidas nos n.os 1 e 2, nos termos da legislação em vigor.
 
@@ -5162,7 +5164,7 @@ c) Valorizar o património cultural;
 
 d) Valorizar o património edificado;
 
-e) Harmonizar a gestão do Parque Natural do Sudoeste Alentejano e Costa Vicentina com o Perímetro de Rega do Mira.
+e) Harmonizar a gestão do Parque Natural do Sudoeste Alentejano e Costa Vicentina com o Perímetro de Rega [nome].
 
 4 - As áreas de intervenção específica integram cinco tipologias, definidas em função dos valores presentes e do seu estado de conservação:
 
@@ -5202,7 +5204,7 @@ i) Zonas de povoamento disperso;
 
 ii) Zona de povoamento disperso a norte de Vila Nova de Milfontes (Odemira);
 
-iii) Espartal (Aljezur), Martinhal, Moledos e Quinta da Fortaleza (Vila do Bispo);
+iii) Espartal (Aljezur), Martinhal, [nome] (Vila do Bispo);
 
 iv) Vale da Telha e Paisagem Oceano (Aljezur);
 
@@ -5210,7 +5212,7 @@ v) Área de equipamentos e uso turístico a norte de Aljezur (Aljezur) e do Cami
 
 vi) Carriços (Vila do Bispo);
 
-e) Perímetro de Rega do Mira (Odemira, Aljezur) que se encontra assinalado na planta de síntese.
+e) Perímetro de Rega [nome] (Odemira, Aljezur) que se encontra assinalado na planta de síntese.
 
 5 - O ICNB, I. P., deve promover, com a participação e a colaboração de outras entidades com jurisdição nos locais ou competências na matéria em causa, a implementação das intervenções que decorrem do número anterior no âmbito das suas atribuições, conforme especificado no programa de execução que acompanha o POPNSACV.
 
@@ -5344,7 +5346,7 @@ Artigo 39.º
 
 2 - As zonas abrangidas por esta área de intervenção específica, que se encontram identificadas na planta de síntese, correspondem aos seguintes lugares:
 
-a) No concelho de Sines: Terça Parte, Foros de Pouca Farinha e Fontemouro;
+a) No concelho de Sines: Terça Parte, [nome];
 
 b) No concelho de Odemira: Ribeira da Azenha, Castelão, Carapeto, Carrasqueira, Troviscais, Vale Bejinha, Vale do Corvo, Caçapeira, Marafonha, São Pedro, Vale Pegas, Água de Bacias, Alcaria, Cabeço de Arvéola, Estibeira, Fontelhinha, Foz do Rio, Monte Novo da Fataca, Daroeiras, Verdascal, Entrada da Barca, Samoqueira, Sardanito, Valas e Vale Figueira;
 
@@ -5392,7 +5394,7 @@ d) Garantir soluções adequadas em matéria de abastecimento de água, tratamen
 
 Artigo 41.º
 
-Área de intervenção específica do Espartal (Aljezur), Martinhal, Moledos e Quinta da Fortaleza (Vila do Bispo)
+Área de intervenção específica do Espartal (Aljezur), Martinhal, [nome] (Vila do Bispo)
 
 [...]
 
@@ -5416,27 +5418,27 @@ Artigo 44.º
 
 SECÇÃO V
 
-Área de intervenção específica do Perímetro de Rega do Mira
+Área de intervenção específica do Perímetro de Rega [nome]
 
 Artigo 45.º
 
-Disposições gerais relativas à área de intervenção específica do Perímetro de Rega do Mira
+Disposições gerais relativas à área de intervenção específica do Perímetro de Rega [nome]
 
 [...]
 
 Artigo 46.º
 
-Disposições específicas relativas à área de intervenção específica do Perímetro de Rega do Mira
+Disposições específicas relativas à área de intervenção específica do Perímetro de Rega [nome]
 
-1 - O presente artigo aplica-se exclusivamente à área do Perímetro de Rega do Mira que se sobrepõe ao território do Parque Natural do Sudoeste Alentejano e Costa Vicentina, designadamente às áreas agrícolas e às áreas de valor natural elevado e excecional, abrangidas pelos níveis de proteção parcial e de proteção complementar, identificadas na planta síntese.
+1 - O presente artigo aplica-se exclusivamente à área do Perímetro de Rega [nome] que se sobrepõe ao território do Parque Natural do Sudoeste Alentejano e Costa Vicentina, designadamente às áreas agrícolas e às áreas de valor natural elevado e excecional, abrangidas pelos níveis de proteção parcial e de proteção complementar, identificadas na planta síntese.
 
-2 - As áreas agrícolas do Perímetro de Rega do Mira, atendendo às suas características biofísicas e às infraestruturas hidroagrícolas existentes, destinam-se à produção agrícola em regadio, tendo os seguintes objetivos:
+2 - As áreas agrícolas do Perímetro de Rega [nome], atendendo às suas características biofísicas e às infraestruturas hidroagrícolas existentes, destinam-se à produção agrícola em regadio, tendo os seguintes objetivos:
 
 a) Assegurar as condições necessárias ao desenvolvimento da produção agrícola com aproveitamento do potencial produtivo criado pelas infraestruturas de regadio;
 
 b) Garantir as condições necessárias à preservação do padrão de diversidade da paisagem agrícola.
 
-3 - Nas áreas agrícolas do Perímetro de Rega do Mira as regras de utilização agrícola do solo devem respeitar os seguintes condicionamentos:
+3 - Nas áreas agrícolas do Perímetro de Rega [nome] as regras de utilização agrícola do solo devem respeitar os seguintes condicionamentos:
 
 a) Os impactes negativos significativos da atividade agrícola no meio envolvente devem ser evitados;
 
@@ -5460,7 +5462,7 @@ j) O encabeçamento máximo permitido é de 2 CN/ha de SF, com exceção dos cen
 
 k) As instalações pecuárias devem assegurar uma gestão adequada dos efluentes que evite a poluição da água e do solo;
 
-l) A drenagem dos terrenos nas parcelas agrícolas tem que ser compatível com a rede de drenagem primária e secundária definidas para o Perímetro de Rega do Mira, não podendo as valas ultrapassar 1,0 m de profundidade, salvo em casos excecionais em que é admitida outra profundidade, carecendo esta situação de autorização da entidade concessionária do Perímetro de Rega do Mira, com consulta ao ICNB, I. P., que deve responder no prazo de 20 dias úteis;
+l) A drenagem dos terrenos nas parcelas agrícolas tem que ser compatível com a rede de drenagem primária e secundária definidas para o Perímetro de Rega [nome], não podendo as valas ultrapassar 1,0 m de profundidade, salvo em casos excecionais em que é admitida outra profundidade, carecendo esta situação de autorização da entidade concessionária do Perímetro de Rega [nome], com consulta ao ICNB, I. P., que deve responder no prazo de 20 dias úteis;
 
 m) A desinfeção química do solo restringe-se a situações de exceção por ausência fundamentada de alternativa técnica, comprovada anualmente pela Autoridade Fitossanitária Nacional ou demais entidades competentes tendo em conta os resultados de monitorização de qualidade da água e carece de parecer anual do ICNB, I. P., mediante a apresentação de um plano de utilização da exploração;
 
@@ -5484,7 +5486,7 @@ viii) É proibida a descarga em linha de água e no solo da solução de drenage
 
 ix) A cessação da atividade implica a remoção das infraestruturas e o seu encaminhamento adequado;
 
-x) A área de ocupação de estufas não pode ultrapassar 30 % da área de ocupação total do Perímetro de Rega do Mira;
+x) A área de ocupação de estufas não pode ultrapassar 30 % da área de ocupação total do Perímetro de Rega [nome];
 
 o) A instalação de pomares ou de culturas protegidas em abrigos, estufins ou túneis elevados obedece às seguintes condições:
 
@@ -5498,7 +5500,7 @@ p) Quando a área total explorada com hortifruticultura e culturas ornamentais, 
 
 q) A alteração da morfologia do solo decorrente das normais atividades agrícolas não carece de parecer do ICNB, I. P..
 
-4 - Em casos excecionais, quando estejam em causa explorações agrícolas que sejam consideradas ambientalmente sustentáveis, energeticamente eficientes e que utilizem as melhores técnicas disponíveis, podem ser autorizadas derrogações aos limiares previstos nas subalíneas i) a vi) da alínea o) do número anterior pelo ICNB, I. P., após avaliação de incidências ambientais, tendo em conta o parecer da entidade concessionária do Perímetro de Rega do Mira.
+4 - Em casos excecionais, quando estejam em causa explorações agrícolas que sejam consideradas ambientalmente sustentáveis, energeticamente eficientes e que utilizem as melhores técnicas disponíveis, podem ser autorizadas derrogações aos limiares previstos nas subalíneas i) a vi) da alínea o) do número anterior pelo ICNB, I. P., após avaliação de incidências ambientais, tendo em conta o parecer da entidade concessionária do Perímetro de Rega [nome].
 
 5 - Nas áreas agrícolas, a autorização de edificações depende da verificação dos seguintes requisitos:
 
@@ -5520,7 +5522,7 @@ b) Construções para alojamento de trabalhadores agrícolas temporários, nos c
 
 i) Estejam tipificadas como construções amovíveis ou ligeiras;
 
-ii) Sejam objeto de compromisso escrito entre a empresa responsável pela exploração agrícola, a entidade concessionária do Perímetro de Rega do Mira e o ICNB, I. P., que ateste da sua necessidade e do período de utilização necessário, findo o qual deverão ser objeto de remoção;
+ii) Sejam objeto de compromisso escrito entre a empresa responsável pela exploração agrícola, a entidade concessionária do Perímetro de Rega [nome] e o ICNB, I. P., que ateste da sua necessidade e do período de utilização necessário, findo o qual deverão ser objeto de remoção;
 
 c) Obras de reconstrução, conservação de edifícios e ampliação, para garantir as condições mínimas de habitabilidade, desde que a área total de implantação, ou seja, a soma das áreas de implantação existente e a ampliar, seja inferior ou igual a 200 m2, para efeitos de habitação própria e permanente do agricultor a título principal, desde que cumpram os seguintes requisitos:
 
@@ -5532,15 +5534,15 @@ iii) A área a ampliar não exceda 50 % da área de implantação existente;
 
 d) A autorização referida na alínea c) determina a interdição de nova ampliação nos 10 anos subsequentes.
 
-6 - As cortinas de abrigo instaladas contra a ação dos ventos na área do Perímetro de Rega do Mira são obras subsidiárias da obra de Aproveitamento Hidroagrícola do Mira, nos termos dos Decretos-Leis n.os 145/72, de 3 de maio, e n.º 269/82, de 10 de julho, com a redação conferida pelo [Decreto-Lei n.º 86/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2002-303136), de 6 de abril, e regem-se pelo disposto nestes diplomas e legislação complementar.
+6 - As cortinas de abrigo instaladas contra a ação dos ventos na área do Perímetro de Rega [nome] são obras subsidiárias da obra de Aproveitamento Hidroagrícola [nome], nos termos dos Decretos-Leis n.os 145/72, de 3 de maio, e n.º 269/82, de 10 de julho, com a redação conferida pelo [Decreto-Lei n.º 86/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2002-303136), de 6 de abril, e regem-se pelo disposto nestes diplomas e legislação complementar.
 
-7 - Nas áreas do Perímetro de Rega do Mira abrangidas por área de proteção parcial do tipo I aplica-se o disposto no artigo 15.º
+7 - Nas áreas do Perímetro de Rega [nome] abrangidas por área de proteção parcial do tipo I aplica-se o disposto no artigo 15.º
 
-8 - Nas áreas do Perímetro de Rega do Mira abrangidas por área de proteção parcial do tipo II aplica-se o disposto no artigo 17.º
+8 - Nas áreas do Perímetro de Rega [nome] abrangidas por área de proteção parcial do tipo II aplica-se o disposto no artigo 17.º
 
-9 - Nas áreas do Perímetro de Rega do Mira abrangidas por área de proteção complementar do tipo I, que correspondem a faixas de proteção de 50 m relativamente a charcos temporários, para além do disposto no artigo 19.º, não são permitidas a drenagem, a mobilização do solo com destruição do imperme, o nivelamento e a desinfeção do solo, bem como a instalação de estufas e pomares.
+9 - Nas áreas do Perímetro de Rega [nome] abrangidas por área de proteção complementar do tipo I, que correspondem a faixas de proteção de 50 m relativamente a charcos temporários, para além do disposto no artigo 19.º, não são permitidas a drenagem, a mobilização do solo com destruição do imperme, o nivelamento e a desinfeção do solo, bem como a instalação de estufas e pomares.
 
-10 - Nas áreas do Perímetro de Rega do Mira abrangidas por área de proteção complementar do tipo II aplica-se o disposto no artigo 21.º
+10 - Nas áreas do Perímetro de Rega [nome] abrangidas por área de proteção complementar do tipo II aplica-se o disposto no artigo 21.º
 
 11 - As áreas de valor natural elevado e excecional incluem:
 
@@ -5550,11 +5552,11 @@ b) Linhas de água, incluindo o leito, a margem e a respetiva faixa de proteçã
 
 c) Faixa de proteção de 50 metros aos charcos temporários mediterrânicos integrados em proteção complementar do tipo I.
 
-12 - Para as áreas de valor natural elevado e excecional deve ser estabelecido um programa de gestão e monitorização da biodiversidade, incluindo a avaliação do impacte do pastoreio, com base em indicadores biológicos adequados, que deve ser objeto de um protocolo de colaboração envolvendo as entidades com jurisdição na área do Perímetro de Rega do Mira.
+12 - Para as áreas de valor natural elevado e excecional deve ser estabelecido um programa de gestão e monitorização da biodiversidade, incluindo a avaliação do impacte do pastoreio, com base em indicadores biológicos adequados, que deve ser objeto de um protocolo de colaboração envolvendo as entidades com jurisdição na área do Perímetro de Rega [nome].
 
-13 - As empresas agropecuárias do Perímetro de Rega do Mira, em articulação com a Associação de Beneficiários do Mira, devem promover/desenvolver ações de conservação da natureza designadamente nas áreas onde ocorrem charcos temporários, com a colaboração do ICNB, I. P.
+13 - As empresas agropecuárias do Perímetro de Rega [nome], em articulação com a Associação de Beneficiários do Mira, devem promover/desenvolver ações de conservação da natureza designadamente nas áreas onde ocorrem charcos temporários, com a colaboração do ICNB, I. P.
 
-14 - As empresas agropecuárias instaladas no Perímetro de Rega do Mira à data de entrada em vigor do presente plano dispõem de um período de transição de cinco anos contados a partir daquela data, para adaptarem a sua atividade às disposições nele contidas.
+14 - As empresas agropecuárias instaladas no Perímetro de Rega [nome] à data de entrada em vigor do presente plano dispõem de um período de transição de cinco anos contados a partir daquela data, para adaptarem a sua atividade às disposições nele contidas.
 
 15 - Excetuam-se do disposto no número anterior os investimentos com vida útil superior a um ano, já instalados à data de entrada em vigor do presente plano, cuja adaptação se deve fazer aquando da sua alteração ou reinstalação.
 
@@ -5576,7 +5578,7 @@ b) As áreas edificadas de Bacelos do Rio, sitas no concelho de Aljezur;
 
 c) A área terrestre de jurisdição do Instituto Portuário e dos Transportes Marítimos, I. P., - Delegação do Sul no porto da Baleeira;
 
-d) As áreas de povoamento disperso de Picão, Chabouco e Carrapateira Norte, sitas no concelho de Aljezur.
+d) As áreas de povoamento disperso de Picão, [nome], sitas no concelho de Aljezur.
 
 3 - As áreas edificadas do Espartal, do Vale da Telha e da Paisagem Oceano, sitas no concelho de Aljezur e as áreas edificadas do Martinhal, da Quinta da Fortaleza e de Moledos, sitas no concelho de Vila do Bispo são também consideradas áreas não abrangidas pelo regime de proteção até à entrada em vigor de plano municipal de ordenamento do território que as qualifiquem como perímetros urbanos.
 
@@ -5622,7 +5624,7 @@ Artigo 50.º
 
 Agricultura e pecuária
 
-1 - A prática de atividades agrícolas e pecuárias na área do Parque Natural do Sudoeste Alentejano e Costa Vicentina encontra-se definida no presente artigo e deve ser realizada em conformidade com o Código das Boas Práticas Agrícolas, com exceção da área agrícola do Perímetro de Rega do Mira, cujas utilizações permitidas se encontram definidas nos artigos 45.º e 46.º
+1 - A prática de atividades agrícolas e pecuárias na área do Parque Natural do Sudoeste Alentejano e Costa Vicentina encontra-se definida no presente artigo e deve ser realizada em conformidade com o Código das Boas Práticas Agrícolas, com exceção da área agrícola do Perímetro de Rega [nome], cujas utilizações permitidas se encontram definidas nos artigos 45.º e 46.º
 
 2 - A prática de atividades agrícolas e pecuárias na área do Parque Natural do Sudoeste Alentejano e Costa Vicentina encontra-se sujeita às seguintes restrições:
 
@@ -5656,7 +5658,7 @@ d) A prática de atividades agrícolas e pecuárias:
 
 i) Em áreas de proteção parcial do tipo I, com exceção das práticas que se verifiquem à data da publicação do presente regulamento;
 
-ii) Em charcos naturais, lagoachos e depressões temporariamente húmidas situados nas áreas de proteção parcial do tipo II, abrangidas por área de intervenção específica ou na área do Perímetro de Rega do Mira.
+ii) Em charcos naturais, lagoachos e depressões temporariamente húmidas situados nas áreas de proteção parcial do tipo II, abrangidas por área de intervenção específica ou na área do Perímetro de Rega [nome].
 
 6 - Nas áreas de proteção parcial do tipo II e nas áreas de proteção complementar, a instalação de vedações carece de autorização do ICNB, I. P., cuja emissão depende da observância das seguintes condições:
 
@@ -5810,7 +5812,7 @@ c) Área de exploração entre os 7 ha e os 15 ha - 110 m2 de área máxima de i
 
 d) Área de exploração superior a 15 ha - 150 m2 de área máxima de implantação de infraestruturas para apoio.
 
-11 - Nas áreas de proteção complementar do tipo II coincidentes com as áreas agrícolas do Perímetro de Rega do Mira as obras de edificação obedecem ao disposto no artigo 46.º
+11 - Nas áreas de proteção complementar do tipo II coincidentes com as áreas agrícolas do Perímetro de Rega [nome] as obras de edificação obedecem ao disposto no artigo 46.º
 
 12 - A alteração de uso das edificações existentes está sujeita a parecer do ICNB, I. P., e deve respeitar o disposto no presente POPNSACV.
 
@@ -6038,7 +6040,7 @@ Artigo 71.º
 
 Artigo 72.º
 
-Área de intervenção específica do Estuário do rio Mira (Odemira)
+Área de intervenção específica do Estuário do rio [nome] (Odemira)
 
 [...]
 
@@ -7194,7 +7196,7 @@ b) UOPG 2: estuário do Mira;
 
 c) UOPG 3: cabo Sardão-entrada da Barca;
 
-d) UOPG 4: Amoreira-Monte Clérigo;
+d) UOPG 4: [nome];
 
 e) UOPG 5: Arrifana;
 
@@ -7212,9 +7214,9 @@ Artigo 74.º
 
 UOPG 2: estuário do Mira
 
-1 - A UOPG 2 abrange o troço final do rio Mira, até à sua primeira curva, incluindo as praias marítimas a ele associadas, a praia do Farol e a praia das Furnas.
+1 - A UOPG 2 abrange o troço final do rio [nome], até à sua primeira curva, incluindo as praias marítimas a ele associadas, a praia do Farol e a praia das Furnas.
 
-2 - Esta UOPG deve ser objeto de um plano geral que permita definir com rigor as áreas passíveis de serem utilizadas com fins turísticos, de recreio ou outros fins, como a aquicultura ou a mariscagem, compatíveis com a preservação e valorização dos ecossistemas e dos valores naturais e culturais em presença; o plano deverá ainda prever as intervenções destinadas à regularização da foz do rio Mira, com vista à viabilização do acesso de embarcações ao estuário.
+2 - Esta UOPG deve ser objeto de um plano geral que permita definir com rigor as áreas passíveis de serem utilizadas com fins turísticos, de recreio ou outros fins, como a aquicultura ou a mariscagem, compatíveis com a preservação e valorização dos ecossistemas e dos valores naturais e culturais em presença; o plano deverá ainda prever as intervenções destinadas à regularização da foz do rio [nome], com vista à viabilização do acesso de embarcações ao estuário.
 
 3 - A UOPG do estuário do Mira deverá integrar um núcleo de recreio náutico com as instalações terrestres e portuárias, obras marítimas e acessos viários definidos de acordo com os quadros n.os 14 e 15 do anexo I ao presente Regulamento.
 
@@ -7236,7 +7238,7 @@ c) A interdição do acesso a menos de 50 m das arribas, salvo para viaturas de 
 
 4 - Em colaboração com a Câmara Municipal de Odemira, deverá ser elaborado um projeto de reconversão e requalificação do núcleo edificado da entrada da Barca, no qual se definam as construções suscetíveis de serem mantidas e as que devem ser demolidas.»
 
-###### Artigo 76.º — UOPG 4: Amoreira - Monte Clérigo
+###### Artigo 76.º — UOPG 4: Amoreira - Monte [nome]
 
 [...]
 

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,11 +153,11 @@ c) É fixada a zona especial de protecção (ZEP) da Igreja de São Cristóvão,
 
 A Igreja Paroquial de Lavos, construída no século xviii (1744), é dedicada a Nossa Senhora da Conceição, orago da freguesia, sendo contudo também denominada por Igreja de Santa Luzia, certamente por ter sido construída no local onde se encontrava a antiga ermida de Santa Luzia, cuja belíssima imagem foi colocada no nicho exterior do novo templo.
 
-Lavos, denominado no primeiro foral (1217) por Lavos da Marinha, receberá foral de D. Manuel I em 1519, onde surge como «Lávões», foi couto, vila e sede de concelho, extinto em 1835 para integrar o da Figueira da Foz.
+Lavos, denominado no primeiro foral (1217) por Lavos da Marinha, receberá foral de [nome] I em 1519, onde surge como «Lávões», foi couto, vila e sede de concelho, extinto em 1835 para integrar o da Figueira da Foz.
 
 A igreja, exteriormente, a nível arquitectónico, insere-se na tipologia comum às de outros templos localizados na região, apresentando uma fachada principal muito simples, onde se destaca o portal, de verga recta, dominado pelo referido nicho, de pilastras e aletas. É rematada por frontão triangular onde se abre um óculo, com peanha central para a cruz e pináculos laterais, sendo que a torre, de remate piramidal, se situa à esquerda.
 
-Destaca-se todavia pela riqueza a nível do espólio artístico do interior, de que se salientam os retábulos principal e colaterais, do século xviii, de estilo coimbrão da época rococó, em talha dourada e policromada. No principal, sobressai a tela representando Nossa Senhora da Conceição, atribuída a Pasquale Parente, da mesma época. Realçam-se ainda as pinturas seiscentistas dos caixotões do tecto do corpo da igreja, as capelas laterais, o púlpito, o lambril de azulejos, o coro-alto e o órgão, de finais do século xviii, bem como a estatuária.
+Destaca-se todavia pela riqueza a nível do espólio artístico do interior, de que se salientam os retábulos principal e colaterais, do século xviii, de estilo coimbrão da época rococó, em talha dourada e policromada. No principal, sobressai a tela representando Nossa Senhora da Conceição, atribuída a [nome], da mesma época. Realçam-se ainda as pinturas seiscentistas dos caixotões do tecto do corpo da igreja, as capelas laterais, o púlpito, o lambril de azulejos, o coro-alto e o órgão, de finais do século xviii, bem como a estatuária.
 
 A zona especial de protecção definida, que abarca a primeira zona que constitui o cemitério, a norte, face ao seu interesse e proximidade com o imóvel classificado, teve em conta a localização e implantação urbana da igreja, face ao seu enquadramento urbanístico e à realidade urbana local, o contexto espacial e os «pontos de vista»/eixos visuais.
 
@@ -167,7 +169,7 @@ O Convento de Almiara, também conhecido por Mosteiro de Verride, é extremament
 
 Situado na antiquíssima freguesia de Verride, que foi couto do referido mosteiro de Santa Cruz, a Quinta de Almiara faz parte dos importantes testemunhos da antiguidade deste local, pois a referência a «Almeara» surge já num documento de doação feita em 1194, e está associada à tradicional cultura de arroz em Portugal, introduzida pelos frades crúzios nas suas grandes propriedades de Montemor-o-Velho.
 
-O convento integra-se na «arquitectura pombalina», apresentando uma longa fachada setecentista. Na capela privativa, dedicada a Santo Agostinho, onde ainda se conservam alguns restos dos conjuntos azulejares do século xviii, manufacturados de Coimbra, em azul e branco, representando a vida dos crúzios e de Santo Agostinho, envolvidas pelas belas talhas dos altares, existiam três telas atribuídas a Pedro Alexandrino (1730-1810), representando Santo Agostinho e Santa Mónica, hoje retiradas do local.
+O convento integra-se na «arquitectura pombalina», apresentando uma longa fachada setecentista. Na capela privativa, dedicada a Santo Agostinho, onde ainda se conservam alguns restos dos conjuntos azulejares do século xviii, manufacturados de Coimbra, em azul e branco, representando a vida dos crúzios e de Santo Agostinho, envolvidas pelas belas talhas dos altares, existiam três telas atribuídas a [nome] (1730-1810), representando Santo Agostinho e Santa Mónica, hoje retiradas do local.
 
 A área classificada integra ainda a zona envolvente próxima do imóvel, englobando elementos circundantes com intrínseca ligação ao mesmo, nomeadamente parte da extensa quinta, com diversas estruturas de carácter agrícola, e segue, a norte, a designada por linha de caminho de ferro da Beira Alta.
 
@@ -177,7 +179,7 @@ A relação do convento, classificado como monumento de interesse público, com 
 
 ## ANEXO III
 
-A igreja de São Cristóvão que hoje se conhece foi construída apenas no século xviii (1716-1719), substituindo uma outra de época anterior e que se erguia num local diferente. Estas informações constam da escritura do retábulo-mor, com data de 1715, ano em que a capela-mor não estava ainda concluída. A descoberta do documento de 1715 fez recuar um ano a data do início dos trabalhos apontada por Américo Costa, que balizava a sua construção entre 1716 e 1719.
+A igreja de São Cristóvão que hoje se conhece foi construída apenas no século xviii (1716-1719), substituindo uma outra de época anterior e que se erguia num local diferente. Estas informações constam da escritura do retábulo-mor, com data de 1715, ano em que a capela-mor não estava ainda concluída. A descoberta do documento de 1715 fez recuar um ano a data do início dos trabalhos apontada por [nome], que balizava a sua construção entre 1716 e 1719.
 
 A fachada é seccionada por pilastras que, no primeiro registo definem a base das torres, muito estreitas e rematadas por coruchéus. O pano central é aberto pelo portal de verga recta com cornija saliente, no eixo do qual se encontra o nicho com a imagem do orago, flanqueado por duas janelas muito reduzidas. Termina em frontão triangular com cruz na empena.
 

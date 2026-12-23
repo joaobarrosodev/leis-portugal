@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,4 +189,4 @@ a) Funções de centro de contacto;
 
 b) Apoio e prestação de serviços aos utilizadores dos sistemas geridos pelo ITIJ, I. P.
 
-5 de Junho de 2007. - O Conselho Directivo: Mário Francisco Valente Baltazar Valente, presidente - Hugo Hilário Taxa,vogal - Rui Fernando Nunes Simões, vogal.
+5 de Junho de 2007. - O Conselho Directivo: Mário Francisco Valente Baltazar Valente, presidente - [nome],vogal - Rui Fernando Nunes Simões, vogal.

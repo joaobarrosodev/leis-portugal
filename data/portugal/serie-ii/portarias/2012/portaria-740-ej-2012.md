@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Portaria n.º 740-EJ/2012
 
-A Igreja de Nossa Senhora dos Milagres é herdeira da primeira matriz de Assumar, de provável fundação tercentista, cujo padroado fora dado em 1263 aos frades agostinhos de Santa Cruz de Coimbra. Erguida junto da muralha medieval de Assumar, a atual igreja remonta pelo menos a meados do século XIV, sendo então da invocação de São Pedro. Desta época conservam-se a estrutura interna e alguns elementos do exterior, incluindo o portal principal, já que o templo foi objeto de posteriores campanhas decorativas que modificaram bastante a sua configuração original. A antiguidade do edifício é ainda atestada pela sua representação no Livro das Fortalezas de Duarte D Armas (c. 1509).
+A Igreja de Nossa Senhora dos Milagres é herdeira da primeira matriz de Assumar, de provável fundação tercentista, cujo padroado fora dado em 1263 aos frades agostinhos de Santa Cruz de Coimbra. Erguida junto da muralha medieval de Assumar, a atual igreja remonta pelo menos a meados do século XIV, sendo então da invocação de São Pedro. Desta época conservam-se a estrutura interna e alguns elementos do exterior, incluindo o portal principal, já que o templo foi objeto de posteriores campanhas decorativas que modificaram bastante a sua configuração original. A antiguidade do edifício é ainda atestada pela sua representação no Livro das [nome] D Armas (c. 1509).
 
-Do monumento destacam-se sobretudo os vestígios medievais em arco apontado, incluindo o portal da fachada principal, inscrito em gablete, dois portais laterais e uma fresta, bem como a placa comemorativa da edificação da muralha no reinado de D. Afonso IV, embutida na torre sineira setecentista.
+Do monumento destacam-se sobretudo os vestígios medievais em arco apontado, incluindo o portal da fachada principal, inscrito em gablete, dois portais laterais e uma fresta, bem como a placa comemorativa da edificação da muralha no reinado de [nome], embutida na torre sineira setecentista.
 
 Demolido o castelo depois de meados do século XVIII, a Igreja de Nossa Senhora dos Milagres, também conhecida por Igreja de Santa Maria da Graça, passou a constituir o património mais relevante da vila de Assumar, e o mais antigo testemunho do seu passado histórico e arquitectónico.
 

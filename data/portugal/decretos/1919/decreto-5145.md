@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5145-1919-207023
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5145-1919-207023
+  content_url: https://files.diariodarepublica.pt/1s/1919/02/02900/02130214.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:05:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4f5fe1e0f0f67cbcb262f6ae4e10548db9ce2cbe1186b1e5d1ba54a4448af4c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:05:58Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5145
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/02900/02130214.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/02900/02130214.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no n.º 2.º do artigo 34.º da 3.º das cartas de lei, de 9 de Setembro de 1908, e de harmonia com o 8 único do artigo 4.º da lei de 29 de Abril de 1913: hei por bem, tendo ouvido o Conselho de Ministros, decretar que, no Ministério das Finanças e a seu favor, seja aberto um crédito especial da quantia de 164438, destinada a ocorrer ao pagamento, à Caixa Geral de Depósitos, da comissão liquidada ao empréstimo de 300.000$ para o Instituto Superior Técnico, relativa ao período de 1 a 20 de Julho último, e a inscrever no capitulo 1.º, artigo 7.º, do orçamento do mencionado Ministério das Finanças em vigor no actual ano económico.
+
+Este crédito foi registado na Direcção Geral da Contabilidado Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894 e examinado e visado pelo Conselho Superior da Administração Financeira do Estado, nos da alinea a) do n.º 2.º do artigo 13.º do regimento do mesmo Conselho, de 17 de Agosto de 1915.
+
+O Presidente do Ministério e Ministro do Intcrior e os Ministros das demais Repartições assim o tenham entendido o façam executar. Paços do Govêrno da República, 5 do Fevereiro de 1919. — João DO CANTQ E CASTRO SILVA ANTUNES — José Relvas — Francisco Manuel Couceiro da Costa — António Paiva Gomes — António Maria de Freitas Soares — Tito Augusto de Morais —- Manuel José Pinto Osório — José Carlos da Maia — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes — João Henriques Pinheiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,41 +86,41 @@ validation:
 
 Por despacho do Presidente do Instituto Politécnico de Lisboa de 26.09.2023 foram autorizadas as renovações dos contratos de trabalho em funções públicas a termo resolutivo certo na categoria de Professor Adjunto Convidado para o Instituto Superior de Contabilidade e Administração de Lisboa, auferindo o vencimento correspondente ao escalão 1 índice 185 da tabela do pessoal docente do ensino superior politécnico dos seguintes docentes:
 
-Iryna Berova Alves, em regime de tempo integral com dedicação exclusiva no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo integral com dedicação exclusiva no período de 01.10.2023 a 30.09.2024.
 
-Cristina Maria Pereira Pedro, em regime de tempo integral com dedicação exclusiva no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo integral com dedicação exclusiva no período de 01.10.2023 a 30.09.2024.
 
-Ricardo Manuel de Barbosa Marques de Moraes e Soares, em regime de tempo integral no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo integral no período de 01.10.2023 a 30.09.2024.
 
-Rui Brito Serra Geraldes, em regime de tempo integral no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo integral no período de 01.10.2023 a 30.09.2024.
 
-Mário Simões Barata, em regime de tempo parcial 20 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 20 % no período de 01.10.2023 a 30.09.2024.
 
-Paula Cristina Ribeiro Vicente, em regime de tempo parcial 20 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 20 % no período de 01.10.2023 a 30.09.2024.
 
-Ana Cristina da Silva Ramos Lucas Martins, em regime de tempo parcial 35 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 35 % no período de 01.10.2023 a 30.09.2024.
 
-Frederico Gonçalo da Silva Leal, em regime de tempo parcial 35 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 35 % no período de 01.10.2023 a 30.09.2024.
 
-Rita Isabel Almeida Silva, em regime de tempo parcial 40 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 40 % no período de 01.10.2023 a 30.09.2024.
 
-João Rui Ribeiro Paulo Salvado Querido, em regime de tempo parcial 50 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 50 % no período de 01.10.2023 a 30.09.2024.
 
-Francisco Ernesto Freire Mira, em regime de tempo parcial 50 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 50 % no período de 01.10.2023 a 30.09.2024.
 
-Jorge Fernando Regateiro de Jesus Carvalheiro, em regime de tempo parcial 50 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 50 % no período de 01.10.2023 a 30.09.2024.
 
-Manuel do Carmo Lopes Fanico, em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
 
-Carlos Manuel de Jesus e Sousa de Araújo Ribeiro, em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
 
-Mário Nuno Neves da Silva Mata, em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
 
-José Nuno Teixeira de Abreu de Albuquerque Sacadura, em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
 
-Pedro Nuno Ramos Roque, em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
 
-Tânia Mafalda Antunes Saraiva, em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
+[nome], em regime de tempo parcial 60 % no período de 01.10.2023 a 30.09.2024.
 
 23.10.2023. - O Vice-Presidente, Prof. Doutor Manuel Matos.
 

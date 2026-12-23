@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 40/2002 (2.ª série)
 
-Declaração n.º 40/2002 (2.ª série). - Nos termos da alínea a) do artigo 42.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, a candidata Ilda Maria Figueiredo Carias, classificada em 1.º lugar, é deduzida da lista de classificação final do concurso interno de acesso misto para a categoria de técnico profissional especialista da carreira de desenhador, a que de refere o aviso n.º 8908/2001, publicado no Diário da República, 2.ª série, n.º 159, de 11 de Julho de 2001, em virtude de recusa de provimento no respectivo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 40/2002 (2.ª série). - Nos termos da alínea a) do artigo 42.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, a candidata [nome], classificada em 1.º lugar, é deduzida da lista de classificação final do concurso interno de acesso misto para a categoria de técnico profissional especialista da carreira de desenhador, a que de refere o aviso n.º 8908/2001, publicado no Diário da República, 2.ª série, n.º 159, de 11 de Julho de 2001, em virtude de recusa de provimento no respectivo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Janeiro de 2002. - A Chefe de Divisão de Formação e Gestão dos Recursos Humanos, Teresa C. Paiva de Almeida.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1080168117:por
 title: Deliberação n.º 397/2026
 short_title: null
-summary: Delegação de competências na diretora do Serviço de Compras e Logística, Dr.ª Ana Lúcia Martins Amaral, com faculdade
-  de subdelegação.
+summary: Delegação de competências na diretora do Serviço de Compras e Logística, Dr.ª [nome], com faculdade de subdelegação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 # Deliberação n.º 397/2026
 
-1 - Nos termos conjugados do artigo 44.º do novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delega-se na Diretora do Serviço de Compras e Logística, Dr.ª Ana Lúcia Martins Amaral, as competências para a prática dos seguintes atos:
+1 - Nos termos conjugados do artigo 44.º do novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delega-se na Diretora do Serviço de Compras e Logística, Dr.ª [nome], as competências para a prática dos seguintes atos:
 
 a) Autorizar despesas com aquisição de bens e serviços até ao montante de € 74.999,99, acrescido de IVA, bem como, para os mesmos efeitos, e ao abrigo do artigo 109.º do Código dos Contratos Públicos, as competências legalmente atribuídas ao órgão competente para a decisão de contratar, designadamente, escolher o critério de adjudicação, aprovar as peças do procedimento, proceder à retificação dos erros e omissões, prorrogar prazos de apresentação de propostas ou candidaturas, designar ou, quando for o caso, dispensar o júri, nomear comissões de análises ou peritos, adjudicar, aprovar a minuta do contrato ou, quando for o caso, dispensar a redução a escrito do contrato, e proceder, em representação da Unidade Local de Saúde Amadora/Sintra, E. P. E., à outorga dos contratos;
 

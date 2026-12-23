@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3120-a-1917-349919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3120-a-1917-349919
+  content_url: https://files.diariodarepublica.pt/1s/1917/05/07101/334A334C.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:59:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eb5f70035bdde629ce7d885c20191fb937f625d5c0b036a97c9cb974c0222185
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:59:48Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3120-A
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/07101/334A334C.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/07101/334A334C.pdf)
+
+Considerando que o Escotismo é uma escola de formação do carácter e um meio valioso de preparar a mocidade para o desempenho dos seus deveres para com à Pátria e para com a Humanidade, como tem sido provado nos países em que essa instituição se tem desenvolvido ;
+
+Considerando que o estabelecimento e a generalização dêsse sistema em Portugal seria um dos melhores proócessos de avigorar as qualidades da raça portuguesa e de conduzir o País, pelo aperfeiçoamento dos seus homens do futuro, ao grau de prosperidade e grandeza que constitui a suprema aspiração da República e de todos os verdadeiros patriotas ;
+
+Considerando que a experiência feita nestes últimos anos tem dadv os melhores resultados, provando à evidência quanto é possível conseguir, pelo Escotismo, dos rapazes portugueses, despertando neles as mais belas qualidades e conduzindo-os à prática de actos que tem causado a admiração geral;
+
+. Mas, convindo conjugar todos os esforços para a realização desta obra eminentemente patriótica e cortar de comêço quanto possa prejudicá-la, sobretudo impedindo a má compreensão dos processos adoptados pelo Escotismo e a formação de organismos mal preparados para a realização do objectivo a que ela visa;
+
+Atendendo aos resultados que a Associação dos Escoteiros de Portugal tem conseguido alcançar e as provas coneludentes que esta instituição tem dado sôbre a sua capacidade para estabelecer e difundir o Escotismo pelo País, como bem o demonstram os actos de abnegação, coragem e patriotismo patricados pelos seus escoteiros, principalmente por ocasião da revolução de 14 de Maio e nos incêndios do Depósito de Fardamentos e da Escola Naval, actos que tem merecido por parte do Govêrno e outras entidades oficiais as mais elogiosas referências ;
+
+Considerando ainda que, embora não sendo uma instituição de carácter militar, o Escotismo é um dos melhores processos de preparar a mocidade para o desempenho dos seus deveres militares, contribuindo assim dum modo muito proveitoso para a realização do programa militar que a República estabeleceu : hei por bem, sob próposta do Ministro da Guerra, decretar o seguinte:

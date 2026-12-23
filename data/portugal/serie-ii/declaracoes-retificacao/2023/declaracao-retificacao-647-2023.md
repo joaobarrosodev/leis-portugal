@@ -4,7 +4,7 @@ id: pt:dre:221069120:por
 title: Declaração de Retificação n.º 647/2023
 short_title: null
 summary: Retifica o Aviso n.º 13043/2023, de 6 de julho, publicado no Diário da República, 2.ª série, n.º 130, de 6 de julho
-  de 2023, referente à concessão de licença sem remuneração por 12 meses ao assistente operacional Ludgero Augusto Marques
+  de 2023, referente à concessão de licença sem remuneração por 12 meses ao assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 647/2023
 
-Na sequência da publicação do [Aviso n.º 13043/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13043-2023-215269874), no Diário da República, 2.ª série, n.º 130, de 6 de julho de 2023, referente à concessão de licença sem remuneração por 12 meses ao assistente operacional Ludgero Augusto Marques, retifica-se o seguinte:
+Na sequência da publicação do [Aviso n.º 13043/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13043-2023-215269874), no Diário da República, 2.ª série, n.º 130, de 6 de julho de 2023, referente à concessão de licença sem remuneração por 12 meses ao assistente operacional [nome], retifica-se o seguinte:
 
 Assim, onde se lê: «[...] com início a 26 de junho de 2023 e término a 25 de junho de 2024.» deve ler-se «[...] com início a 29 de julho de 2023 e término a 28 de julho de 2024.».
 

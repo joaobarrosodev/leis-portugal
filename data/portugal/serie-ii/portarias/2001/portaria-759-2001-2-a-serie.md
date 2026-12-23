@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Portaria n.º 759/2001 (2.ª série). - Por despacho de 13 de Março de 2001 do general Chefe do Estado-Maior do Exército, foi reconstituída a carreira militar, nos diferentes postos, por se encontrar abrangido pelos artigos 1.º, 2.º e 6.º da [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, regulamentada pelo [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto, do seguinte militar:
 
-SCH INF (01701370) José Cesar Eleutério Paulo.
+SCH INF ([número]) [nome].
 
 Com a aplicação da citada lei, compete-lhe a reconstituição da carreira conforme se indica:
 
@@ -121,6 +123,6 @@ Tem direito à atribuição da gratificação de pára-quedista na totalidade (7
 
 Conta a antiguidade no posto de sargento-chefe desde 1 de Janeiro de 1996 e tem direito aos vencimentos do novo posto, após revisão, desde 1 de Setembro de 2000, nos termos do artigo 4.º do [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto. Transita para o escalão 2 em 1 de Janeiro de 1998 e para o escalão 3 em 1 de Janeiro de 2001 da estrutura remuneratória no posto de sargento-chefe, em conformidade com o disposto no n.º 2 do artigo 15.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro, conjugado com o n.º 2 do artigo 13.º, do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Fica posicionado na escala de antiguidade do quadro especial de infantaria, no posto de SCH, à esquerda do SCH INF (02336664) Mário de Jesus Damas e à direita do SCH INF (03567070) António Morgado Luís.
+Fica posicionado na escala de antiguidade do quadro especial de infantaria, no posto de SCH, à esquerda do SCH INF ([número]) [nome] e à direita do SCH INF ([número]) [nome].
 
 5 de Abril de 2001. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, COR ART.

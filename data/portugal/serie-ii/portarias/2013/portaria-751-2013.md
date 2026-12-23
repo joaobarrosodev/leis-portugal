@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3404174:por
 title: Portaria n.º 751/2013
 short_title: null
-summary: Prorrogação da comissão de serviço, do Coronel CAV Alberto Sebastião Neves Marinheiro
+summary: Prorrogação da comissão de serviço, do Coronel CAV [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 751/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, prorrogar por seis meses a comissão de serviço do coronel CAV (03009380) Alberto Sebastião Neves Marinheiro, no cargo "Adido de Defesa" junto da Embaixada de Portugal em Paris, França, para que foi nomeado pela portaria n.º 483/2010, de 14 de junho, publicada no Diário da República (2.ª série) n.º 130, de 07 de julho de 2010.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o General Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, prorrogar por seis meses a comissão de serviço do coronel CAV ([número]) [nome], no cargo "Adido de Defesa" junto da Embaixada de Portugal em Paris, França, para que foi nomeado pela portaria n.º 483/2010, de 14 de junho, publicada no Diário da República (2.ª série) n.º 130, de 07 de julho de 2010.
 
 A presente portaria produz efeitos a partir de 15 de outubro de 2013. (Isenta de visto do Tribunal de Contas.)
 

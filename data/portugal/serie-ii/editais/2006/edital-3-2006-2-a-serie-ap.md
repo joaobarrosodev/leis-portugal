@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Edital n.º 3/2006 (2.ª série) - AP. - Engenheiro José Agostinho Ribau Esteve
 
 Para constar se lavrou o presente edital e outros de igual teor que vão ser afixados nos lugares públicos do costume e publicados no Diário da República, 2.ª série, e num jornal local.
 
-E eu, Rui Manuel Pais Farinha, técnico superior de 1.ª classe, o subscrevi.
+E eu, [nome], técnico superior de 1.ª classe, o subscrevi.
 
 28 de Novembro de 2005. - O Presidente da Câmara, José Agostinho Ribau Esteves.

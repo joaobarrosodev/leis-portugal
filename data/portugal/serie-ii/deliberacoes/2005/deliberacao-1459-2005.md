@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,7 +238,7 @@ Deliberação n.º 1459/2005. - Delegação de competências do conselho directi
 
 A presente delegação de competências é de aplicação imediata, e, por força da sua entrada em vigor, ficam desde logo ratificados todos os actos entretanto praticados pelos dirigentes referidos no âmbito das matérias por ela abrangidos, ao abrigo e nos termos do artigo 137.º do CPA.
 
-4 - Ao abrigo do disposto conjugadamente no artigo 15.º do [Decreto-Lei n.º 64/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-1989-612243), de 25 de Fevereiro, no artigo 35.º, n.º 1, do Código do Procedimento Administrativo e nos artigos 4.º, n.º 2, alínea g), e 7.º, n.º 2, dos Estatutos do Instituto de Segurança Social, I. P., aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 112/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2004-268650), de 13 de Maio, o conselho directivo delibera delegar no seu presidente, licenciado Edmundo Emílio Mão de Ferro Martinho, com a faculdade de subdelegação, a competência para, na área de jurisdição do organismo, despachar os processos de contra-ordenações instaurados a beneficiários no âmbito do regime jurídico das prestações de segurança social e para aplicar coimas.
+4 - Ao abrigo do disposto conjugadamente no artigo 15.º do [Decreto-Lei n.º 64/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-1989-612243), de 25 de Fevereiro, no artigo 35.º, n.º 1, do Código do Procedimento Administrativo e nos artigos 4.º, n.º 2, alínea g), e 7.º, n.º 2, dos Estatutos do Instituto de Segurança Social, I. P., aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 112/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2004-268650), de 13 de Maio, o conselho directivo delibera delegar no seu presidente, licenciado [nome], com a faculdade de subdelegação, a competência para, na área de jurisdição do organismo, despachar os processos de contra-ordenações instaurados a beneficiários no âmbito do regime jurídico das prestações de segurança social e para aplicar coimas.
 
 5 - A presente deliberação produz efeitos imediatos, ficando desde já ratificados todos os actos no entretanto praticados pelo referido dirigente que se insiram no seu alcance substantivo e geográfico de aplicação, nos termos do artigo 137.º do Código do Procedimento Administrativo.
 

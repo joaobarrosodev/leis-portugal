@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ Declaração de rectificação n.º 2034/2010
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 179, de 14 de Setembro de 2010, a pp. 47024, 47025 e 47026, o aviso n.º 18101/2010, referente ao procedimento concursal para constituição de reservas de recrutamento, para a carreira e categoria de técnico superior, do mapa de pessoal do Centro Distrital de Lisboa - Instituto da Segurança Social, I. P., rectifica-se onde se lê, no n.º 9, «os métodos de selecção a aplicar serão a prova de conhecimentos» deve ler-se «os métodos de selecção a aplicar serão a avaliação curricular».
 
-14 de Setembro de 2010. - O Vogal do Conselho Directivo, José Silva e Sá, em substituição do Vogal do Conselho Directivo, António Nogueira de Lemos.
+14 de Setembro de 2010. - O Vogal do Conselho Directivo, José Silva e Sá, em substituição do Vogal do Conselho Directivo, [nome].
 
 203745913

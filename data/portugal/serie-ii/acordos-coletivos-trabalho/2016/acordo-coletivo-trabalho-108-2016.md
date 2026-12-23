@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +105,11 @@ Considerando que a Junta de Freguesia da Bordeira (Aljezur), empenhada na maior 
 
 Pela Junta de Freguesia da Bordeira (Aljezur):
 
-João Paulo da Encarnação dos Santos, Presidente da Junta de Freguesia.
+[nome], Presidente da Junta de Freguesia.
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé, na qualidade de Secretario Nacional e mandatário do SINTAP.
+[nome], na qualidade de Secretario Nacional e mandatário do SINTAP.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -635,13 +637,13 @@ Pelo Empregador Público:
 
 Junta de Freguesia da Bordeira, representada por:
 
-João Paulo da Encarnação Santos, na qualidade de Presidente da Junta de Freguesia da Bordeira.
+[nome], na qualidade de Presidente da Junta de Freguesia da Bordeira.
 
 Pela Associação Sindical:
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por:
 
-João Paulo dos Santos Barnabé, na qualidade de Secretário Nacional e Mandatário do SINTAP.
+[nome], na qualidade de Secretário Nacional e Mandatário do SINTAP.
 
 Depositado em 22 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 456/2015, a fls. 95 do livro n.º 1.
 

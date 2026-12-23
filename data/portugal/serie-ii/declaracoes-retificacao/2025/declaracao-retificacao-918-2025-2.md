@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 918/2025/2
 
-No [Aviso n.º 11946/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/11946-2025-917312151), publicado na 2.ª série do Diário da República, n.º 89, de 9 de maio de 2025, onde se lê «[…] Bruno Miguel Folgado Teixeira, com início de funções a 01 de abril de 2025, na categoria de Técnico Superior (Serviço Social) […]» deve ler-se «[…] Bruno Rafael Baeta Santos, com início de funções a 01 de abril de 2025, na categoria de Técnico Superior (Serviço Social) […]».
+No [Aviso n.º 11946/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/11946-2025-917312151), publicado na 2.ª série do Diário da República, n.º 89, de 9 de maio de 2025, onde se lê «[…] [nome], com início de funções a 01 de abril de 2025, na categoria de Técnico Superior (Serviço Social) […]» deve ler-se «[…] [nome], com início de funções a 01 de abril de 2025, na categoria de Técnico Superior (Serviço Social) […]».
 
 25 de setembro de 2025. - O Diretor do Departamento de Gestão Administrativa e Jurídica, Fernando Paulo Serra Barreiros.
 

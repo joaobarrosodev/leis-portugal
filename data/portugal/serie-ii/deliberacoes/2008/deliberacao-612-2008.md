@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1743671:por
 title: Deliberação n.º 612/2008
 short_title: null
-summary: Movimentação de Maria do Céu Monteiro dos Santos
+summary: Movimentação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação de 17OUT07 do Conselho Directivo da Administração Regional de Saúde do Centro, I.P.:
 
-Maria do Céu Cabral Monteiro dos Santos, Telefonista, do quadro de pessoal da ex-Sub-Região de Saúde de Coimbra - autorizada a sua movimentação na mesma categoria, para o Centro de Saúde de Penacova. (Não carece de fiscalização prévia do T.C.)
+[nome], Telefonista, do quadro de pessoal da ex-Sub-Região de Saúde de Coimbra - autorizada a sua movimentação na mesma categoria, para o Centro de Saúde de Penacova. (Não carece de fiscalização prévia do T.C.)
 
 19 de Novembro de 2007. - O Presidente do Conselho Directivo, João Pedro Pimentel.

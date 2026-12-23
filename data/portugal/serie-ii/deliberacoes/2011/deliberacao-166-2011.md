@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,33 +101,13 @@ validation:
 
 # Deliberação n.º 166/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, Maria Luís Paliotes Veiga, no cargo de Chefe de Divisão da Divisão Financeira da Direcção de Serviços de Gestão da Delegação Regional do Centro, cargo de direcção intermédia de 2.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, [nome], no cargo de Chefe de Divisão da Divisão Financeira da Direcção de Serviços de Gestão da Delegação Regional do Centro, cargo de direcção intermédia de 2.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, a licenciada ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota Curricular
 
-Maria Luís Paliotes Veiga, nascida em 17 de Agosto de 1968
-
-Licenciada em Gestão, pela Universidade Autónoma de Lisboa.
-
-No período compreendido entre 1994 e Maio de 1996, exerceu funções enquanto técnica superior no então Departamento de Gestão Integrada de Programas, dos Serviços Centrais do IEFP, I. P.
-
-No período compreendido entre Maio e Setembro de 1996, exerceu funções na Estrutura de Gestão das Iniciativas Comunitárias "Emprego e "ADAPT", como Técnica Superior.
-
-No período compreendido entre Dezembro de 1996 e Dezembro de 1997, exerceu funções, enquanto técnica superior na Divisão de Acompanhamento dos Serviços de Coordenação da Delegação Regional do Centro do IEFP, I. P.
-
-No período compreendido entre Janeiro de 1998 e Março de 1999, exerceu funções na então Direcção de Serviços de Planeamento e Controlo de Gestão dos Serviços de Coordenação da Delegação Regional do Centro do IEFP, I. P., como Técnica Superior.
-
-No período compreendido entre Março de 1999 e Junho de 2002, exerceu funções enquanto técnica superior na então Direcção de Serviços Administrativos e Financeiros, onde desempenhou funções nas várias áreas da Direcção de Serviços, nomeadamente na Divisão de Administração Geral e na Estrutura de Apoio a Programas.
-
-No período compreendido entre Março e Agosto de 2001, foi Orientadora de Estágio em Posto de Trabalho na Acção de Formação Inicial de Técnicos Superiores.
-
-No período de compreendido entre Julho de 2002 e Dezembro de 2009, exerceu o cargo de Chefe de Divisão Financeira da Direcção de Serviços de Gestão.
-
-No período compreendido entre 29 de Dezembro de 2009 e 26 de Fevereiro de 2010, exerceu em regime de substituição, o cargo de Chefe de Divisão da Divisão Financeira, dos Serviços de Coordenação da Delegação Regional do Centro.
-
-No período compreendido entre 27 de Fevereiro de 2010 e até à presente data, exerceu em regime de substituição, o cargo de Chefe de Divisão da Divisão Financeira, dos Serviços de Coordenação da Delegação Regional do Centro.
+[…]
 
 7 de Janeiro de 2011. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

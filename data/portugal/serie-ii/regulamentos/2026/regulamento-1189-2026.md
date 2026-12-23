@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Regulamento de Funcionamento e Utilização dos Parques de Estacionamento e das 
 
 Nota justificativa
 
-De acordo com o disposto no n.º 1 do artigo 5.º do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro, e por via do contrato de concessão de serviço público aeroportuário, celebrado com o Estado Português a 14 de dezembro de 2012, nos aeroportos situados em Portugal Continental e na Região Autónoma dos Açores, bem como do contrato de concessão de serviço público aeroportuário, celebrado com o Estado Português e a ANAM - Aeroportos e Navegação Aérea da Madeira, S. A., a 10 de setembro de 2013, nos aeroportos situados na Região Autónoma da Madeira, transmitido para a ANA, S. A., na sequência de processo de fusão por incorporação ocorrido em 2014, a ANA, S. A., detém, em regime de exclusivo, a concessão de serviço público aeroportuário de apoio à aviação civil nos aeroportos de Lisboa (Humberto Delgado), do Porto (Francisco Sá Carneiro), de Faro (Gago Coutinho), de Ponta Delgada (João Paulo II), de Santa Maria, da Horta, das Flores, da Madeira (Cristiano Ronaldo), de Porto Santo e do Terminal Civil de Beja, até ao termo do prazo fixado nos referidos contratos de concessão.
+De acordo com o disposto no n.º 1 do artigo 5.º do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro, e por via do contrato de concessão de serviço público aeroportuário, celebrado com o Estado Português a 14 de dezembro de 2012, nos aeroportos situados em Portugal Continental e na Região Autónoma dos Açores, bem como do contrato de concessão de serviço público aeroportuário, celebrado com o Estado Português e a ANAM - Aeroportos e Navegação Aérea da Madeira, S. A., a 10 de setembro de 2013, nos aeroportos situados na Região Autónoma da Madeira, transmitido para a ANA, S. A., na sequência de processo de fusão por incorporação ocorrido em 2014, a ANA, S. A., detém, em regime de exclusivo, a concessão de serviço público aeroportuário de apoio à aviação civil nos aeroportos de Lisboa (Humberto Delgado), do Porto (Francisco Sá Carneiro), de Faro (Gago Coutinho), de Ponta Delgada ([nome]), de Santa Maria, da Horta, das Flores, da Madeira ([nome]), de Porto Santo e do Terminal Civil de Beja, até ao termo do prazo fixado nos referidos contratos de concessão.
 
 Para a prossecução do serviço público ora concessionado, a ANA, S. A., detém, entre outros poderes e prorrogativas de autoridade, o poder de elaboração e aplicação de normas regulamentares no âmbito da atividade concessionada, designadamente em matéria de segurança, ambiente, acesso e utilização dos serviços englobados nas atividades e serviços aeroportuários, nos termos da alínea g) do n.º 1 do artigo 7.º do [Decreto-Lei n.º 254/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2012-190615), de 28 de novembro, bem como da alínea f) cláusula 31.1. e da alínea f) da cláusula 30.ª, respetivamente, dos mencionados Contratos de Concessão.
 

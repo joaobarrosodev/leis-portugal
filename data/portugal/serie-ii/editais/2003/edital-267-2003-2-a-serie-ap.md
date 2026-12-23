@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Edital n.º 267/2003 (2.ª série) - AP. - Joaquim António Mourão Viegas, vice
 
 Torna público que, no uso da competência referida na alínea a) n.º 2 do artigo 53.º da Lei 5-A/2002, de 11 de Janeiro, a Assembleia Municipal, em sua sessão ordinária, realizada no dia 14 de Fevereiro de 2003, sob proposta da Câmara Municipal de Vila Viçosa, aprovada nas reuniões ordinárias dos dias 22 de Janeiro e 5 de Fevereiro de 2003, aprovou as alterações ao Regulamento de Trânsito de Vila Viçosa.
 
-Proibir o estacionamento e paragem em frente do jardim-de-infância, junto à Estrada Nacional n.º 254, com excepção da entrada e saída de passageiros.
+Proibir o estacionamento e paragem em frente do jardim-de-infância, junto à Estrada [morada], com excepção da entrada e saída de passageiros.
 
 Criar um espaço para estacionamento exclusivamente destinado a operações de cargas e descargas no período entre as 9 e as 19 horas, na Rua de André Gomes Pereira, junto aos prédios da Agalde.
 

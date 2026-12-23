@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:828535:por
 title: Deliberação n.º 958/2010
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Nélio Filipe Ribeiro Bernardo
-  Santos como chefe de serviço (assistente graduado sénior) de patologia clínica
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome] como chefe de serviço (assistente
+  graduado sénior) de patologia clínica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Deliberação n.º 958/2010
 
-Por deliberação de 19.05.2010 do Conselho de Administração deste Hospital, e precedendo concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Nélio Filipe Ribeiro Bernardo Santos, na categoria de Chefe de Serviço (Assistente Graduado Sénior) de Patologia Clínica, da carreira médica hospitalar, do mapa de pessoal deste Hospital, com efeitos à data da publicação.
+Por deliberação de 19.05.2010 do Conselho de Administração deste Hospital, e precedendo concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome], na categoria de Chefe de Serviço (Assistente Graduado Sénior) de Patologia Clínica, da carreira médica hospitalar, do mapa de pessoal deste Hospital, com efeitos à data da publicação.
 
-20.05.2010. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+20.05.2010. - A Técnica Superior de Recursos Humanos, [nome].
 
 203290466

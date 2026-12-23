@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:47687
 title: Autorização da CNPD n.º 7668/2012
 short_title: null
-summary: Rui Manuel Antunes da Cruz Pereira — Estudo observacional para avaliar a pneumonia adquirida na comunidade no centro
-  Hospitalar Lisboa Central…
+summary: '[nome] — Estudo observacional para avaliar a pneumonia adquirida na comunidade no centro Hospitalar Lisboa Central…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rui Manuel Antunes da Cruz Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 7 66812012
 I. Do Pedido
-Rui Manuel Antunes da Cruz Pereira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a pneumonia adquirida na comunidade no Centro Hospitalar Lisboa Central.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a pneumonia adquirida na comunidade no Centro Hospitalar Lisboa Central.
 Serão incluídos no estudo indivíduos com a patologia, a receber cuidados médicos no
 Hospital de São José, Hospital Santo António dos Capuchos, Hospital Santa Marta,
 Hospital Dona Estefânia e Hospital de São Lázaro.
@@ -107,7 +106,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.° 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Rui Manuel Antunes da Cruz Pereira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a pneumonia adquirida na comunidade no Centro Hospitalar Lisboa Central.
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (idade, sexo e se é sem-abrigo), serviço de internamento, data de admissão hospitalar, tempo de internamento, resultado hospitalar, diagnóstico de pneumonia, encaminhamento de serviço de urgência, hospitalizações nos últimos 90 dias, medicação, hábitos tabágicos, história clínica, exames e meios complementares de diagnóstico realizados, imunossupressão, sinais vitais e avaliação do prognóstico clínico.
 Entidades a quem podem ser comunicados: Não há.

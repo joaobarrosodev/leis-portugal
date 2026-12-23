@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1120/2003. - Por deliberação do conselho de administração deste Hospital de 27 de Junho de 2003:
 
-Dr.ª Bárbara Maria Rodrigues Xavier, com a categoria de assistente graduada de medicina interna - nomeada em comissão de serviço directora do serviço de medicina intensiva, com efeitos à data da deliberação (27 de Junho de 2003), cargo não remunerado. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+Dr.ª [nome], com a categoria de assistente graduada de medicina interna - nomeada em comissão de serviço directora do serviço de medicina intensiva, com efeitos à data da deliberação (27 de Junho de 2003), cargo não remunerado. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 3 de Julho de 2003. - O Presidente do Conselho de Administração, Álvaro de Castro.

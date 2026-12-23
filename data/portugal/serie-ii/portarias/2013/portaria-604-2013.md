@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada graduar no posto de aspirante a oficial em regime de contrato, nos termos do disposto na alínea d) do n.º 1 do artigo 68.º, do artigo 69.º e da alínea a) do n.º 2 do artigo 294.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, em conjugação com o disposto no n.º 1 do artigo 36.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, os seguintes militares da classe de Fuzileiros em Regime de Contrato:
 
-9600313 Ricardo Alexandre Malhadas Fernandes
+[número] [nome]
 
-9600913 Nuno Miguel Faustino de Paiva
+[número] [nome]
 
-9600713 Ricardo Filipe Alves Batista
+[número] [nome]
 
-9600513 Joaquim António Freire Santos Moreira
+[número] [nome]
 
-9600413 João Pedro Massano Morais
+[número] [nome]
 
-9601013 Paulo Alexandre Castro Fernandes
+[número] [nome]
 
 Os referidos militares contam a graduação no posto de aspirante a oficial desde 23 de agosto de 2013, data em que completam três meses após o início da instrução complementar.
 

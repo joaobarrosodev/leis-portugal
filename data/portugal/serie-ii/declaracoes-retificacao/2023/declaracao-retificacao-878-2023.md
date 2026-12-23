@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 878/2023
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 208, de 26 de outubro de 2023, o [Aviso n.º 20553/2023](https://diariodarepublica.pt/dr/detalhe/aviso/20553-2023-223317456), respeitante à designação da mestre Maria da Conceição Pereira Girão para titular do cargo de coordenadora executiva da Faculdade de Ciências e Tecnologia, retifica-se a data de designação da comissão de serviço:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 208, de 26 de outubro de 2023, o [Aviso n.º 20553/2023](https://diariodarepublica.pt/dr/detalhe/aviso/20553-2023-223317456), respeitante à designação da mestre [nome] para titular do cargo de coordenadora executiva da Faculdade de Ciências e Tecnologia, retifica-se a data de designação da comissão de serviço:
 
 Onde se lê:
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2859147:por
 title: Declaração de Rectificação n.º 241/2009
 short_title: null
-summary: Rectificação da publicação da lista de concurso de professores titulares do Agrupamento de Escolas do Conde de Castelo
-  Melhor
+summary: Rectificação da publicação da lista de concurso de professores titulares do Agrupamento de Escolas do [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,22 +90,22 @@ validation:
 
 Por ter sido publicado com inexactidão no Diário da República 2.º Série n.º 154 de 11 de Agosto de 2008, no [Despacho n.º 20959/2008](https://diariodarepublica.pt/dr/detalhe/despacho/20959-2008-3187873), onde se lê:
 
-Grupo 220 - Esmeralda Maria Almeida Rodrigues Brunido - Matemática e Ciências Experimentais
+Grupo 220 - [nome] - Matemática e Ciências Experimentais
 
-Grupo 910 - Arminda Gonçalves Ferreira - Expressões
+Grupo 910 - [nome] - Expressões
 
-Grupo 910 - Maria Filomena Narra Bettencourt Furtado - Expressões
+Grupo 910 - [nome] - Expressões
 
-Grupo 910 - João Manuel Figueiredo Alves - Expressões
+Grupo 910 - [nome] - Expressões
 
 Deve ler-se:
 
-Grupo 230 - Esmeralda Maria Almeida Rodrigues Brunido - Matemática e Ciências Experimentais
+Grupo 230 - [nome] - Matemática e Ciências Experimentais
 
-Grupo 240 - Arminda Gonçalves Ferreira - Expressões
+Grupo 240 - [nome] - Expressões
 
-Grupo 240 - Maria Filomena Narra Bettencourt Furtado - Expressões
+Grupo 240 - [nome] - Expressões
 
-Grupo 260 - João Manuel Figueiredo Alves - Expressões
+Grupo 260 - [nome] - Expressões
 
 26 de Agosto de 2008. - A Presidente da Comissão Provisória, Teresa Paula Nabais Preto Chaves.

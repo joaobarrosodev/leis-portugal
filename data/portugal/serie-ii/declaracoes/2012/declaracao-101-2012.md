@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Nos termos do n.º 2 do artigo 11.º da [Lei n.º 22/2008](https://diariodarepublica.pt/dr/detalhe/lei/22-2008-249237), de 13 de maio, e em cumprimento de deliberação da Comissão Nacional de Proteção de Dados (CNPD) de 19 de setembro de 2012, declara-se que a CNPD nomeou para o Conselho Superior de Estatística os seus vogais:
 
-Licenciado Luís António Neves Paiva de Andrade (membro efetivo);
+Licenciado [nome] (membro efetivo);
 
-Licenciado Luís Durão Barroso (membro suplente).
+Licenciado [nome] (membro suplente).
 
 23 de maio de 2012. - A Secretária, Isabel Cristina Cruz.
 

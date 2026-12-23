@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexatidão o [Despacho n.º 9282/2023](https://diariodarepub
 
 Onde se lê:
 
-«Por despacho do Senhor Presidente, foi autorizada a renovação do contrato de trabalho em funções públicas a termo resolutivo certo, mediante celebração de adenda, com António Emanuel Santos Coelho, detentor da categoria de Assistente Técnico, para o exercício de funções na plataforma SASocial do Instituto Politécnico de Viseu, auferindo a remuneração correspondente à 1.ª posição e nível 7 da tabela remuneratória única, com efeitos a 01-08-2023.»
+«Por despacho do Senhor Presidente, foi autorizada a renovação do contrato de trabalho em funções públicas a termo resolutivo certo, mediante celebração de adenda, com [nome], detentor da categoria de Assistente Técnico, para o exercício de funções na plataforma SASocial do Instituto Politécnico de Viseu, auferindo a remuneração correspondente à 1.ª posição e nível 7 da tabela remuneratória única, com efeitos a 01-08-2023.»
 
 deve ler-se:
 
-«Por despacho do presidente, foi autorizada a renovação do contrato de trabalho em funções públicas a termo resolutivo certo, mediante celebração de adenda, com António Emanuel Santos Coelho, detentor da categoria de assistente técnico, para o exercício de funções nos Serviços de Ação Social do Instituto Politécnico de Viseu, auferindo a remuneração correspondente à 1.ª posição e nível 7 da tabela remuneratória única, com efeitos a 1 de agosto de 2023.»
+«Por despacho do presidente, foi autorizada a renovação do contrato de trabalho em funções públicas a termo resolutivo certo, mediante celebração de adenda, com [nome], detentor da categoria de assistente técnico, para o exercício de funções nos Serviços de Ação Social do Instituto Politécnico de Viseu, auferindo a remuneração correspondente à 1.ª posição e nível 7 da tabela remuneratória única, com efeitos a 1 de agosto de 2023.»
 
 8 de setembro de 2023. - A Vice-Presidente do Instituto Politécnico de Viseu, Helena Maria Vala Correia.
 

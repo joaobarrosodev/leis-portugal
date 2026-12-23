@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Tendo sido publicada com inexatidão a designação dos vice-presidentes da Comi
 
 No n.º 1, onde se lê:
 
-"Jorge Miguel Meleiro Sobrado, com início de funções a 01.02.2024"
+"[nome], com início de funções a 01.02.2024"
 
 deve ler-se:
 
-"Jorge Miguel Meleiro Sobrado, com início de funções a 19.02.2024"
+"[nome], com início de funções a 19.02.2024"
 
 26 de fevereiro de 2024. - O Presidente do Conselho Diretivo da CCDR Norte, I. P., António Augusto Magalhães da Cunha.
 

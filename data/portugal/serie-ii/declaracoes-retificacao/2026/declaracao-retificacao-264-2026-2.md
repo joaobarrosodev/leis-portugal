@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,27 +97,27 @@ Nos termos do disposto no n.º 2 do artigo 11.º do Regulamento de Publicação 
 
 No sumário, onde se lê:
 
-«Autoriza, a título excecional, a licenciada Maria Helena Ferreira Gonçalves a exercer atividade médica, de natureza assistencial, na Unidade Local de Saúde do Alto Alentejo, E. P. E.»
+«Autoriza, a título excecional, a licenciada [nome] a exercer atividade médica, de natureza assistencial, na Unidade Local de Saúde do Alto Alentejo, E. P. E.»
 
 deve ler-se:
 
-«Autoriza, a título excecional, a licenciada Maria Helena Ferreira Gonçalves a exercer atividade médica, de natureza assistencial, na Unidade Local de Saúde do Alentejo Central, E. P. E.»
+«Autoriza, a título excecional, a licenciada [nome] a exercer atividade médica, de natureza assistencial, na Unidade Local de Saúde do Alentejo Central, E. P. E.»
 
 No primeiro parágrafo do preâmbulo, onde se lê:
 
-«Considerando que a especialista em Medicina Geral e Familiar Dr.ª Maria Helena Ferreira Gonçalves foi designada membro do conselho de administração da Unidade Local de Saúde do Alto Alentejo, E. P. E., com efeitos a 11 de novembro de 2025, nos termos da [Resolução do Conselho de Ministros n.º 173/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/173-2025-945116917), publicada no Diário da República, 1.ª série, n.º 217, de 10 de novembro;»
+«Considerando que a especialista em Medicina Geral e Familiar Dr.ª [nome] foi designada membro do conselho de administração da Unidade Local de Saúde do Alto Alentejo, E. P. E., com efeitos a 11 de novembro de 2025, nos termos da [Resolução do Conselho de Ministros n.º 173/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/173-2025-945116917), publicada no Diário da República, 1.ª série, n.º 217, de 10 de novembro;»
 
 deve ler-se:
 
-«Considerando que a especialista em Medicina Geral e Familiar Dr.ª Maria Helena Ferreira Gonçalves foi designada membro do conselho de administração da Unidade Local de Saúde do Alentejo Central, E. P. E., com efeitos a 11 de novembro de 2025, nos termos da [Resolução do Conselho de Ministros n.º 173/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/173-2025-945116917), publicada no Diário da República, 1.ª série, n.º 217, de 10 de novembro;»
+«Considerando que a especialista em Medicina Geral e Familiar Dr.ª [nome] foi designada membro do conselho de administração da Unidade Local de Saúde do Alentejo Central, E. P. E., com efeitos a 11 de novembro de 2025, nos termos da [Resolução do Conselho de Ministros n.º 173/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/173-2025-945116917), publicada no Diário da República, 1.ª série, n.º 217, de 10 de novembro;»
 
 No n.º 1, onde se lê:
 
-«1 - Autoriza-se, a título excecional, a licenciada Maria Helena Ferreira Gonçalves, designada diretora clínica para a área dos cuidados de saúde primários, do Conselho de Administração da Unidade Local de Saúde do Alto Alentejo, E. P. E., a exercer atividade médica, de natureza assistencial, no referido estabelecimento de saúde.»
+«1 - Autoriza-se, a título excecional, a licenciada [nome], designada diretora clínica para a área dos cuidados de saúde primários, do Conselho de Administração da Unidade Local de Saúde do Alto Alentejo, E. P. E., a exercer atividade médica, de natureza assistencial, no referido estabelecimento de saúde.»
 
 deve ler-se:
 
-«1 - Autoriza-se, a título excecional, a licenciada Maria Helena Ferreira Gonçalves, designada diretora clínica para a área dos cuidados de saúde primários, do Conselho de Administração da Unidade Local de Saúde do Alentejo Central, E. P. E., a exercer atividade médica, de natureza assistencial, no referido estabelecimento de saúde.»
+«1 - Autoriza-se, a título excecional, a licenciada [nome], designada diretora clínica para a área dos cuidados de saúde primários, do Conselho de Administração da Unidade Local de Saúde do Alentejo Central, E. P. E., a exercer atividade médica, de natureza assistencial, no referido estabelecimento de saúde.»
 
 26 de março de 2026. - A Secretária-Geral, Ana Pedroso.
 

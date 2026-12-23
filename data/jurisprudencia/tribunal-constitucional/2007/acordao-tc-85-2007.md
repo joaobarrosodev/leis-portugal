@@ -91,7 +91,7 @@ O representante do Ministério Público no Tribunal do Comércio de Vila Nova de
 
 O despacho impugnado é do seguinte teor:
 
-“A., SA, com sede na Avenida … , 1050‑053 Lisboa, veio instaurar a presente acção de insolvência contra B., residente na Urbanização …, n.º …, …. Frente, Moreira da Maia, 4470‑587 Maia.
+“A., SA, com sede na Avenida … , 1050‑053 Lisboa, veio instaurar a presente acção de insolvência contra B., residente na [morada].
 
 Cumpre apreciar e decidir.
 

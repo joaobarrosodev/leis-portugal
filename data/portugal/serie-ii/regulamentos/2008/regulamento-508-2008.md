@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -752,7 +754,7 @@ Rua Poço do Freixo;
 
 Rua Professor Reynaldo Santos;
 
-Rua Projectada à Alves Redol;
+Rua Projectada à [nome];
 
 Rua Quinta do Bulhão;
 
@@ -834,7 +836,7 @@ Cruzamento entre a Rua José Carlos Ary dos Santos, Rua José Van Zeller Pereira
 
 Cruzamento entre a Rua Camilo Castel Branco, Rua Gomes Leal e Rua Eça de Queiroz;
 
-Intersecção entre a Rua Júlia Van Zeller Pereira Palha e Rua Calouste Gulbenkian;
+Intersecção entre a Rua Júlia Van [nome] Calouste Gulbenkian;
 
 Cruzamento entre a Estrada Marciano Mendonça e a via de acesso ao nó 2 da A1.
 
@@ -1366,7 +1368,7 @@ O Lado Nascente: em toda a sua extensão;
 
 Rua Heróis da Guerra Peninsular, em toda a sua extensão e de ambos os lados;
 
-Rua João José Nascimento e Costa:
+Rua João [nome]:
 
 O Lado Nascente: entre o Lote 4 e a Rua António Lúcio Baptista;
 
@@ -1430,11 +1432,11 @@ Rua Poço do Freixo, em toda a sua extensão e de ambos os lados;
 
 Rua Professor Reynaldo dos Santos, em toda a sua extensão de ambos os lados, excepto junto à entrada da morgue do Hospital e nos lugares recuados junto ao viaduto;
 
-Rua Projectada à Alves Redol:
+Rua Projectada à [nome]:
 
 O Lado Norte: em toda a sua extensão;
 
-O Lado Sul: junto à entrada para as garagens do edifício Alves Redol;
+O Lado Sul: junto à entrada para as garagens do edifício [nome];
 
 Rua Quinta do Bulhão, entre o LP1 e a entrada para o arruamento que serve o L1 Bloco A e o L1 Bloco B;
 
@@ -1592,7 +1594,7 @@ Variante das Oficinas da Câmara, em toda a sua extensão e de ambos os lados, e
 
 2 - São classificados como áreas destinadas ao estacionamento de veículos de aluguer de passageiros/táxis, os seguintes locais:
 
-a) Avenida Pedro Victor, 2 veículos;
+a) Avenida [morada] veículos;
 
 b) Largo Marquês de Pombal, 16 veículos;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Declaração n.º 226/2001 (2.ª série)
 
-Declaração n.º 226/2001 (2.ª série). - 1 - Interbanco, S. A., Volkswagen Bank, G. m. b. H. - sociedade de direito alemão, SIVA, SGPS (actualmente SAG GEST, SGPS), e João Manuel Pereira Coutinho celebraram entre si um acordo de associação e participação, tendo solicitado a este Conselho declaração de legalidade do mesmo ou de inaplicabilidade do artigo 2.º do [Decreto-Lei n.º 371/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/371-1993-664319), de 29 de Outubro.
+Declaração n.º 226/2001 (2.ª série). - 1 - Interbanco, S. A., Volkswagen Bank, G. m. b. H. - sociedade de direito alemão, SIVA, SGPS (actualmente SAG GEST, SGPS), e [nome] celebraram entre si um acordo de associação e participação, tendo solicitado a este Conselho declaração de legalidade do mesmo ou de inaplicabilidade do artigo 2.º do [Decreto-Lei n.º 371/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/371-1993-664319), de 29 de Outubro.
 
-2 - O âmbito do acordo corresponde a um aparte da actividade levada a cabo em Portugal pelo Interbanco, empresa sobre a qual Manuel João Pereira Coutinho, sendo accionista maioritário da holding SGC SGPS, S. A., exerce por essa via controlo conjunto, bem como controlo exclusivo sobre a SAG GEST.
+2 - O âmbito do acordo corresponde a um aparte da actividade levada a cabo em Portugal pelo Interbanco, empresa sobre a qual [nome], sendo accionista maioritário da holding SGC SGPS, S. A., exerce por essa via controlo conjunto, bem como controlo exclusivo sobre a SAG GEST.
 
 A actividade em causa é a da prestação de serviços financeiros às empresas que comercializam as marcas de veículos Volkswagen (representados pela SAG GEST), VW, Audi e Skoda, bem como aos consumidores, abrangendo a concessão de créditos, qualquer que seja a sua forma, e poderá estender-se à marca Seat se qualquer das partes vier a adquirir o controlo do importador da Seat em Portugal.
 

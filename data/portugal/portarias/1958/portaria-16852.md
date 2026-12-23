@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16852-1958-350685
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16852-1958-350685
+  content_url: https://files.diariodarepublica.pt/1s/1958/09/18600/09260926.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:19:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c15f4055299d7cb12fa1687f80eeb22c18ed43c0645e0ba773558d7a69e877ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:19:03Z'
+  checked_at: '2026-12-23T14:49:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16852
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/09/18600/09260926.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/09/18600/09260926.pdf)
+
+Pela Portaria Ministerial n.º 16 704, de 16 de Maio do corrente ano, tornou-se extensivo ao ultramar o Decreto n.º 19 490, de 21 de Março de 1981, que criou como nova modalidade de crédito o extracto de factura, mas, por lapso, não se adaptaram as disposições dos artigos 1.º e 15.º, 8 1.º, o que ora se faz.
+
+Nestes termos:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, de harmonia com o disposto no n.º 111 da base Lxxxvrir da Lei Orgânica do Ultramar, de 27 de Junho de 1953, que os artigos 1.º e 15.º, 8 1.º, do Decreto n.º 19 490, de 21 de Março de 1931, passem a ter a seguinte redacção na sua aplicação ao ultramar:
+
+Artigo 1.º Nos contratos de compra e venda mercantil a prazo celebrados entre comerciantes da metrópole, ilhas adjacentes e províncias ultramarinas, sempre que o preço não seja representado por letras, deve, no acto da entrega real, presumida ou simbólica, da mercadoria, passar-se uma factura ou conta, que será acompanhada de um extracto, nos termos do artigo 3.º
+
+Art. 15º lc § 1.º Estes livros ficam sujeitos a taxa do selo a estabelecer, nas províncias ultramarinas, por medida legislativa adequada.
+
+Ministério do Ultramar, 1 de Setembro de 1958. — O Ministro do Ultramar, Vasco Lopes Alves.
+
+Para ser publicada no Boletim Oficial de todas as províncias ultramarinas. — Vasco Lopes Alves.

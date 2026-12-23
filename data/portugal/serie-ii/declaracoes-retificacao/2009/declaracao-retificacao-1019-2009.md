@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1232485:por
 title: Declaração de Rectificação n.º 1019/2009
 short_title: null
-summary: Rectifica os dados relativos à classificação profissional da docente Maria Cristina Nunes Telo de Morais, publicados
-  com inexactidão no Diário da República, 2.ª série, n.º 41, de 27 de Fevereiro de 2007
+summary: Rectifica os dados relativos à classificação profissional da docente [nome], publicados com inexactidão no Diário
+  da República, 2.ª série, n.º 41, de 27 de Fevereiro de 2007
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de rectificação n.º 1019/2009
 
-Por ter adquirido nova habilitação académica, rectifica-se, nos termos do [Decreto-Lei n.º 432/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1977-279382), de 15 de Outubro, a classificação profissional publicada no Diário da República, 2.ª série, n.º 78, de 3 de Abril de 1990, relativa à profissionalização em serviço da docente Maria Cristina Nunes Telo de Morais, cujo nome foi rectificado pela [Rectificação n.º 245/2007](https://diariodarepublica.pt/dr/detalhe/rectificacao/245-2007-3607992), publicada no Diário da República, 2.ª série, n.º 41, de 27 de Fevereiro de 2007, pelo que onde se lê:
+Por ter adquirido nova habilitação académica, rectifica-se, nos termos do [Decreto-Lei n.º 432/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1977-279382), de 15 de Outubro, a classificação profissional publicada no Diário da República, 2.ª série, n.º 78, de 3 de Abril de 1990, relativa à profissionalização em serviço da docente [nome], cujo nome foi rectificado pela [Rectificação n.º 245/2007](https://diariodarepublica.pt/dr/detalhe/rectificacao/245-2007-3607992), publicada no Diário da República, 2.ª série, n.º 41, de 27 de Fevereiro de 2007, pelo que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/04/069000000/1432514325.pdf)
 

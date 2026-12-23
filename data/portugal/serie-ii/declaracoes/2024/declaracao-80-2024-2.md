@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Mapa da Parcela
 
 | Parcela | Interessados/Proprietário | Domicílio | Área | Número<br>descrição CRP | Artigo matricial<br>Rústico | Freguesia |
 | --- | --- | --- | --- | --- | --- | --- |
-| P2 | Claúdia Maria Oliveira Campos Pereira Serra Duque | Rua Conde S. Bento, n.º 170, APT 1034785-296 Trofa | 4.316,00 | 3267/20040630 | 659 | U.F. Bougado (S. Martinho Santiago/extinta Freguesia de São Martinho) |
+| P2 | [nome] | Rua [morada], APT 1034785-296 Trofa | 4.316,00 | 3267/20040630 | 659 | U.F. Bougado ([nome]/extinta Freguesia de São Martinho) |
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/889626693/889626539.png) |
 | --- |

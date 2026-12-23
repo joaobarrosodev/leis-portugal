@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Quadro de oficiais PSI:
 
 ALF GRAD TEN:
 
-TEN RHL 120630 D, Cristina Paula de Almeida Fachada, AFA.
+TEN RHL [número] D, [nome], AFA.
 
-TEN RHL 126154 B, Sandra Maria Guerreiro Branquinho Arvelos, CPSIFA.
+TEN RHL [número] B, [nome], CPSIFA.
 
 Contam a antiguidade desde 1 de Outubro de 2003 e os efeitos administrativos desde 12 de Dezembro de 2003.
 

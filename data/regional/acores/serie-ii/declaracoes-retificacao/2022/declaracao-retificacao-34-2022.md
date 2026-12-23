@@ -4,8 +4,7 @@ id: pt:dre:184876678:por
 title: Declaração de Rectificação n.º 34/2022
 short_title: null
 summary: Retifica o extrato de despacho n.º 206/2022, de 15 de junho, publicado no Jornal Oficial n.º 114, II Série, de 15
-  de junho de 2022. (Nomeia Marco Paulo Cunha da Silva, para assessor do gabinete do Grupo Parlamentar do Partido Social Democrática
-  / PSD.)
+  de junho de 2022. (Nomeia [nome], para assessor do gabinete do Grupo Parlamentar do Partido Social Democrática / PSD.)
 jurisdiction: regional
 territory: acores
 document_type: declaracao-retificacao
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

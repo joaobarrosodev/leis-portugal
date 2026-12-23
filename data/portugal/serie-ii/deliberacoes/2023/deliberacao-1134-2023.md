@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 Considerando que, de acordo com o [Despacho n.º 39/2023](https://diariodarepublica.pt/dr/detalhe/despacho/39-2023-205639888) da Senhora Presidente da Escola Superior de Saúde de Viseu, datado de 01 de agosto, o Conselho Administrativo da Escola Superior de Saúde de Viseu passou a ter a seguinte constituição:
 
-Presidente: Professora Doutora Manuela Maria da Conceição Ferreira
+Presidente: Professora [nome]
 
-Vice-Presidente: Professora Doutora Maria Odete Pereira Amaral
+Vice-Presidente: Professora [nome]
 
-Coordenadora Técnica: Irene Maria Marques Rodrigues de Almeida Neves;
+Coordenadora Técnica: [nome];
 
 O Conselho de Gestão do Instituto Politécnico de Viseu, em reunião de 26 de setembro de 2023 deliberou, ao abrigo do disposto nos números 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, n.º 4 e 5 do artigo 40.º dos Estatutos do Instituto Politécnico de Viseu, no artigo 27.º dos Estatutos da Escola Superior de Saúde de Viseu, no artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259) de 8 de junho, no [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619) de 28 de julho e nos artigos 44 a 51.º do Código de Procedimento Administrativo, o seguinte:
 
@@ -116,7 +118,7 @@ b) Autorizar as despesas e respetivos pagamentos de despesas referentes a abonos
 
 c) Autorizar, ainda, os pagamentos relativos a outros abonos variáveis e eventuais que tenham sido previamente autorizados.
 
-2 - Autorizar que o Conselho Administrativo subdelegue as competências acima referidas nos membros do órgão, bem como no Vice-Presidente, Professor Olivério de Paiva Ribeiro, tendo em vista dar o cumprimento ao princípio da segregação de funções e assegurar uma gestão mais eficiente.
+2 - Autorizar que o Conselho Administrativo subdelegue as competências acima referidas nos membros do órgão, bem como no Vice-Presidente, Professor [nome], tendo em vista dar o cumprimento ao princípio da segregação de funções e assegurar uma gestão mais eficiente.
 
 3 - Consideram-se ratificados todos os atos que tenham sido praticados no âmbito dos poderes ora delegados, desde 01 de agosto até à publicação da presente deliberação no Diário da República.
 

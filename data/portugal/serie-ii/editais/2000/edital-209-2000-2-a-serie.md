@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,16 +142,16 @@ a) Experiência profissional na área da Tecnologia Educativa e da Comunicação
 
 Júri do concurso:
 
-Presidente - Prof. Doutor Belmiro Tavares da Silva Rego, professor-adjunto da Escola Superior de Educação de Viseu.
+Presidente - Prof. [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
 Vogais efectivos:
 
-Prof. Doutor António José Mendes, professor auxiliar da Universidade de Coimbra.
+Prof. [nome], professor auxiliar da Universidade de Coimbra.
 
-Mestra Maria Cristina Azevedo Gomes, professora-adjunta da Escola Superior de Educação de Viseu.
+[nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
 Vogal suplente:
 
-Prof.ª Doutora Isabel Maria Cabrita dos Reis Pereira, professora auxiliar da Universidade de Aveiro.
+Prof.ª [nome], professora auxiliar da Universidade de Aveiro.
 
 1 de Março de 2000. - O Presidente, João Pedro de Barros.

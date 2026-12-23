@@ -4,7 +4,7 @@ id: pt:dre:2113175:por
 title: Declaração de Rectificação n.º 1218/2009
 short_title: null
 summary: Declaração de rectificação do aviso n.º 4529/2009 da renovação do contrato a termo resolutivo por mais dois anos
-  de Miguel Alexandre Azevedo Costa
+  de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1218/2009
 
-Para os devidos efeitos se procede à rectificação do aviso n.º 4529/2009, publicado no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2009, o qual passará a ter a seguinte redacção, por alteração efectuada em 01/04/2009: «se torna público que em 30 de Janeiro de 2009, foi renovado o contrato a termo resolutivo por um período de mais dois anos, com Miguel Alexandre Azevedo Costa, para a categoria e carreira de Assistente Técnico, terminando agora o mesmo em 28 de Fevereiro de 2011».
+Para os devidos efeitos se procede à rectificação do aviso n.º 4529/2009, publicado no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2009, o qual passará a ter a seguinte redacção, por alteração efectuada em 01/04/2009: «se torna público que em 30 de Janeiro de 2009, foi renovado o contrato a termo resolutivo por um período de mais dois anos, com [nome], para a categoria e carreira de Assistente Técnico, terminando agora o mesmo em 28 de Fevereiro de 2011».
 
 23 de Abril de 2009. - O Presidente da Câmara, Padre Albino José Silva Carneiro.
 

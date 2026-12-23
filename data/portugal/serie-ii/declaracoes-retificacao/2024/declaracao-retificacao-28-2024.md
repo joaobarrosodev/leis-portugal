@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 28/2024
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 209, de 27 de outubro de 2023, o [Aviso n.º 20804/2023](https://diariodarepublica.pt/dr/detalhe/aviso/20804-2023-223414316), respeitante à a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Doutor Jorge Carlos dos Santos Cardoso, como professor auxiliar, retifica-se o local para o exercício de funções:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 209, de 27 de outubro de 2023, o [Aviso n.º 20804/2023](https://diariodarepublica.pt/dr/detalhe/aviso/20804-2023-223414316), respeitante à a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Doutor [nome], como professor auxiliar, retifica-se o local para o exercício de funções:
 
 Onde se lê «no Departamento de Engenharia Informática da Faculdade de Letras da Universidade de Coimbra» deve ler-se «no Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra».
 

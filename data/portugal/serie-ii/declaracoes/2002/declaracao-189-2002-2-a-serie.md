@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Declaração n.º 189/2002 (2.ª série). - Em conformidade com a acta n.º 198/2002, de 9 de Maio, da Comissão de Observação e Acompanhamento dos Concursos para Cargos Dirigentes, declara-se que a composição do júri do concurso para chefe de divisão de aplicação de convenções, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 156, de 7 de Julho de 1999, se considera alterada conforme segue:
 
-"Presidente do júri - Licenciada Maria João Burnay de Lancastre Lourenço.
+"Presidente do júri - Licenciada [nome].
 
-1.º vogal efectivo - Licenciado Fernando Manuel Gomes de Matos.
+1.º vogal efectivo - Licenciado [nome].
 
-2.º vogal efectivo - Licenciado Manuel Ferreira dos Santos.
+2.º vogal efectivo - Licenciado [nome].
 
-1.º vogal suplente - Licenciado João António Serranito Nunes.
+1.º vogal suplente - Licenciado [nome].
 
-2.º vogal suplente - Licenciado Luís Manuel Figueiredo Duarte de Macedo."
+2.º vogal suplente - Licenciado [nome]."
 
 31 de Maio de 2002. - A Vice-Presidente, Luísa Maria Tomás.

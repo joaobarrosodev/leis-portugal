@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Declaração de Retificação n.º 493/2024/2
 
-O Chefe do Estado-Maior-General das Forças Armadas, António Silva Ribeiro, Almirante, por seu despacho na data abaixo indicada e nos termos dos artigos 20.º, 22.º, 23.º, 34.º e 39.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, e alterado pelo [Decreto-Lei n.º 77/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), de 7 de novembro, por ter sido publicado com inexatidão no [Despacho n.º 12971/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12971-2023-442682961), publicado no Diário da República, 2.ª série, n.º 243, de 19 de dezembro de 2023, a p. 30, retifica-se que:
+O Chefe do Estado-Maior-General das Forças Armadas, [nome], Almirante, por seu despacho na data abaixo indicada e nos termos dos artigos 20.º, 22.º, 23.º, 34.º e 39.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, e alterado pelo [Decreto-Lei n.º 77/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), de 7 de novembro, por ter sido publicado com inexatidão no [Despacho n.º 12971/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12971-2023-442682961), publicado no Diário da República, 2.ª série, n.º 243, de 19 de dezembro de 2023, a p. 30, retifica-se que:
 
-Deve considerar-se nulo e sem quaisquer efeitos o "073156-A, Tenente-Coronel Técnico de Operações de Meteorologia, José Luís Mateus Feliz. Estado-Maior-General das Forças Armadas, 31 de outubro de 2023.".
+Deve considerar-se nulo e sem quaisquer efeitos o "[número], Tenente-Coronel Técnico de Operações de Meteorologia, [nome]. Estado-Maior-General das Forças Armadas, 31 de outubro de 2023.".
 
 20 de junho de 2024. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

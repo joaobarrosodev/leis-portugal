@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3285569:por
 title: Portaria n.º 616/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 1.ª classe à licenciada Ema Maria Lemos Gomes de Favila Vieira Alcobia
+summary: Concessão da medalha da defesa nacional de 1.ª classe à licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 616/2011
 
-Ao cessar as minhas funções como Ministro da Defesa Nacional, louvo a licenciada Ema Maria Lemos Gomes de Favila Vieira Alcobia pela lealdade, profissionalismo, competência, dedicação e permanente disponibilidade com que exerceu - aliás, de forma pioneira - as funções de chefe do meu Gabinete.
+Ao cessar as minhas funções como Ministro da Defesa Nacional, louvo a licenciada [nome] pela lealdade, profissionalismo, competência, dedicação e permanente disponibilidade com que exerceu - aliás, de forma pioneira - as funções de chefe do meu Gabinete.
 
 O seu desempenho foi absolutamente essencial para o trabalho nele desenvolvido e, assim, para o cumprimento das minhas próprias funções, como responsável pela pasta da defesa nacional.
 
 Da sua parte contei, em todas as horas, com empenhamento, atenção e solidariedade. Cultivou um relacionamento exemplar com as Forças Armadas e os serviços centrais de suporte do Ministério, de que muitíssimo beneficiei e que colheu o reconhecimento unânime de todos quantos tiveram o privilégio do seu contacto.
 
-São inexcedíveis as suas capacidades de trabalho, as suas qualidades pessoais e a energia que imprime na coordenação e motivação de equipas. É por isso mais do que credora deste louvor público, considerando o desempenho da licenciada Ema Maria Lemos Gomes de Favila Vieira Alcobia como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+São inexcedíveis as suas capacidades de trabalho, as suas qualidades pessoais e a energia que imprime na coordenação e motivação de equipas. É por isso mais do que credora deste louvor público, considerando o desempenho da licenciada [nome] como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe à licenciada Ema Maria Lemos Gomes de Favila Vieira Alcobia.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe à licenciada [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 952/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Diagnóstico Pneumológico:
 
-Helena Margarida Kaltenrieder Foito Santos Madeira - com início em 3 de Setembro de 2004.
+[nome] - com início em 3 de Setembro de 2004.
 
 Centro de Saúde do Bonfim e Batalha/Unidade da Batalha:
 
-Gisela Rosa Vieira Lima - com início em 3 de Agosto de 2004.
+[nome] - com início em 3 de Agosto de 2004.
 
 Centro de Saúde da Maia e Águas Santas/Unidade da Maia:
 
-Cátia Madalena Couto Sanfins - com início em 5 de Julho de 2004.
+[nome] - com início em 5 de Julho de 2004.
 
 1 de Março de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

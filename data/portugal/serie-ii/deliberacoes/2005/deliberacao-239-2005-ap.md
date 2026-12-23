@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ Autorizadas as rescisões dos contratos de trabalho a termo certo, celebrados co
 
 Centro de Saúde de Penafiel e Termas de São Vicente/Unidade Termas de São Vicente:
 
-Ana Cristina Pinto Martins, com efeitos a 1 de Dezembro de 2003.
+[nome], com efeitos a 1 de Dezembro de 2003.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Carla Sofia Gonçalves Delgado, com efeitos a 2 de Novembro de 2003.
+[nome], com efeitos a 2 de Novembro de 2003.
 
 Centro de Saúde de Marco de Canaveses:
 
-Helena Cláudia Lencastre Magalhães T. Costa Melo, com efeitos a 30 de Setembro de 2003.
+[nome], com efeitos a 30 de Setembro de 2003.
 
 Centro de Saúde da Cavalhosa e Foz do Douro/Unidade Foz do Douro:
 
-Sónia Maria Monteiro Correia Rei, com efeitos a 31 de Outubro de 2003.
+[nome], com efeitos a 31 de Outubro de 2003.
 
 5 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

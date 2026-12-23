@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Despacho (extracto) n.º 14722/2009
 
-Por despacho de 20 de Maio de 2009, da vogal do Conselho Directivo da Administração Regional de Saúde do Norte, I.P. Dra. Isabel Oliveira, e, precedendo concurso interno geral de ingresso para provimento de 46 lugares para a categoria de enfermeiro/enfermeiro graduado, da carreira de enfermagem, aberto por aviso n.º 18 682/2008, publicado no Diário da República, 2.ª Série, n.º 122, de 26 de Junho, cuja lista de classificação final, foi homologada, em 23/12/2008 pelo Coordenador da Sub-Região de Saúde de Braga, e publicada pelo aviso n.º 1112/2009 no Diário da República, 2.ª Série, n.º 8, de 13 de Janeiro de 2009, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com os candidatos abaixo mencionados, nos termos do artigo 1.º do Regime do RCTFP, aprovado Lei 59/2008, de 11 de Setembro, conjugado com o disposto no artigo 10.º do Dec-Lei n.º 437/91, de 8 de Novembro com a nova redacção dada pelo Dec-Lei n.º 411/99, de 15 de Outubro, para o mapa de pessoal da Administração Regional do Norte, I.P./da ex-Sub-Região de Saúde de Braga/vários Centros de Saúde:
+Por despacho de 20 de Maio de 2009, da vogal do Conselho Directivo da Administração Regional de Saúde do Norte, I.P. Dra. [nome], e, precedendo concurso interno geral de ingresso para provimento de 46 lugares para a categoria de enfermeiro/enfermeiro graduado, da carreira de enfermagem, aberto por aviso n.º 18 682/2008, publicado no Diário da República, 2.ª Série, n.º 122, de 26 de Junho, cuja lista de classificação final, foi homologada, em 23/12/2008 pelo Coordenador da Sub-Região de Saúde de Braga, e publicada pelo aviso n.º 1112/2009 no Diário da República, 2.ª Série, n.º 8, de 13 de Janeiro de 2009, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com os candidatos abaixo mencionados, nos termos do artigo 1.º do Regime do RCTFP, aprovado Lei 59/2008, de 11 de Setembro, conjugado com o disposto no artigo 10.º do Dec-Lei n.º 437/91, de 8 de Novembro com a nova redacção dada pelo Dec-Lei n.º 411/99, de 15 de Outubro, para o mapa de pessoal da Administração Regional do Norte, I.P./da ex-Sub-Região de Saúde de Braga/vários Centros de Saúde:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/07/125000000/2559025591.pdf)
 

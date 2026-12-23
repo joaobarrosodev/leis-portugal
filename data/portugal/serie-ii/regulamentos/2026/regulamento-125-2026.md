@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -349,7 +351,7 @@ b) As afixações obrigatórias relativas a estabelecimentos comerciais e servi�
 
 c) As operações urbanísticas de alteração e/ou ampliação de edifícios a reabilitar situados nos Núcleos Históricos delimitados, como tal, no Plano Diretor Municipal vigente e nas áreas de reabilitação urbana (ARU) devidamente aprovadas pela Assembleia Municipal, referentes à comparticipação na realização, manutenção e reforço das infraestruturas gerais e de comparticipação por cada lugar de estacionamento em deficit, relativamente a operações urbanísticas de alteração e ou ampliação, em edifícios a reabilitar;
 
-d) As operações urbanísticas desenvolvidas no âmbito do Polo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setúbal (Madan Parque) e em edificações destinadas a Indústrias de Base Tecnológica localizadas em espaços I&D (Investigação e Desenvolvimento) previstos no PDMA;
+d) As operações urbanísticas desenvolvidas no âmbito do Polo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setúbal ([nome]) e em edificações destinadas a Indústrias de Base Tecnológica localizadas em espaços I&D (Investigação e Desenvolvimento) previstos no PDMA;
 
 e) As situações, diretamente, previstas na tabela de taxas anexa ao presente regulamento;
 
@@ -1226,7 +1228,7 @@ Tabela de taxas
 | 8.13.1.14 | UNOP 14 - Aroeira | Por m2 | 67,44 € |  |
 | 8.13.2 | Por m² de construção para empreendimentos turísticos, o valor da taxa é obtido pela aplicação do índice 0,20 ao valor base definido em 8.13.1, visando o incentivo ao desenvolvimento económico e turístico do concelho | Por m2 |  |  |
 | 8.13.3 | Por m2 de construção para habitação a custos controlados (HCC), o valor da taxa é obtido pela aplicação do índice 0,20 ao valor base definido em 8.13.1, visando o incentivo à construção de habitação própria permanente, para arrendamento habitacional em regime de renda condicionada ou para venda ao Município | Por m2 |  |  |
-| 8.13.4 | Em operações urbanísticas desenvolvidas no âmbito do Pólo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setúbal (Madan Parque) e em edificações destinadas a Indústrias de Base Tecnológica localizadas em espaços I&D (Investigação e Desenvolvimento) previstos no PDMA -isento |  | Isento | Visa o incentivo ao desenvolvimento económico e sustentável do concelho |
+| 8.13.4 | Em operações urbanísticas desenvolvidas no âmbito do Pólo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setúbal ([nome]) e em edificações destinadas a Indústrias de Base Tecnológica localizadas em espaços I&D (Investigação e Desenvolvimento) previstos no PDMA -isento |  | Isento | Visa o incentivo ao desenvolvimento económico e sustentável do concelho |
 | 8.13.5 | Nas operações urbanísticas em áreas em que as infraestruturas não estejam asseguradas pelo loteador ou em lotes constituídos ao abrigo do artigo 6.º, n.os 4 e 5 do RJUE, na sua atual redação, à área edificável definida para o lote é aplicado o índice 0,5 do referido em 8.13.1, para além do valor previsto em 8.13.1 para cada m2de construção | Por m2 |  |  |
 | 8.13.6 | Taxa de reforço de infraestruturas em Área Urbana Consolidada, Núcleo Histórico e Área de Reabilitação Urbana, por m2de área de construção para habitação, comércio e serviços, à exceção das operações urbanísticas de alteração e ou ampliação, em edifícios a reabilitar, o valor da taxa é obtido pela aplicação do índice 3 ao valor base definido em 8.13.1 | Por m2 |  |  |
 | 8.13.7 | Outras operações materiais do solo para fins não exclusivamente agrícolas, pecuários, florestais, mineiros ou de abastecimento público de água, o valor da taxa é obtido pela aplicação do índice 0,5 ao valor base definido em 8.13.1, por m2 de solo utilizado | Por m2 |  |  |
@@ -2172,7 +2174,7 @@ Quadro resumo do apuramento por taxa
 | 8.13.1.14 | UNOP 14 - Aroeira |  |  | 70,99 € |  | 70,99 | 1,00 | 0,95 | 67,44 € |
 | 8.13.2 | Por m² de construção para empreendimentos turísticos, o valor da taxa é obtido pela aplicação do índice 0,20 ao valor base definido em 8.13.1, visando o incentivo ao desenvolvimento económico e turístico do concelho |  |  |  |  |  |  |  |  |
 | 8.13.3 | Por m2 de construção para habitação a custos controlados (HCC), o valor da taxa é obtido pela aplicação do índice 0,20 ao valor base definido em 8.13.1, visando o incentivo à construção de habitação própria permanente, para arrendamento habitacional em regime de renda condicionada ou para venda ao Município |  |  |  |  |  |  |  |  |
-| 8.13.4 | Em operações urbanísticas desenvolvidas no âmbito do Pólo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setúbal (Madan Parque) e em edificações destinadas a Indústrias de Base Tecnológica localizadas em espaços I&D (Investigação e Desenvolvimento) previstos no PDMA -isento, visando o incentivo ao desenvolvimento económico e sustentável do concelho |  |  |  |  |  |  |  | Isento |
+| 8.13.4 | Em operações urbanísticas desenvolvidas no âmbito do Pólo Tecnológico de Empresas de Inovação do Parque de Ciências e Tecnologia Almada/Setúbal ([nome]) e em edificações destinadas a Indústrias de Base Tecnológica localizadas em espaços I&D (Investigação e Desenvolvimento) previstos no PDMA -isento, visando o incentivo ao desenvolvimento económico e sustentável do concelho |  |  |  |  |  |  |  | Isento |
 | 8.13.5 | Nas operações urbanísticas em áreas em que as infraestruturas não estejam asseguradas pelo loteador ou em lotes constituídos ao abrigo do artigo 6.º, n.os 4 e 5 do RJUE, na sua atual redação, à área edificável definida para o lote é aplicado o índice 0,5 do referido em 8.13.1, para além do valor previsto em 8.13.1 para cada m2 de construção |  |  |  |  |  |  |  |  |
 | 8.13.6 | Taxa de reforço de infraestruturas em Área Urbana Consolidada, Núcleo Histórico e Área de Reabilitação Urbana, por m2 de área de construção para habitação, comércio e serviços, à exceção das operações urbanísticas de alteração e ou ampliação, em edifícios a reabilitar, o valor da taxa é obtido pela aplicação do índice 3 ao valor base definido em 8.13.1 |  |  |  |  |  |  |  |  |
 | 8.13.7 | Outras operações materiais do solo para fins não exclusivamente agrícolas, pecuários, florestais, mineiros ou de abastecimento público de água, o valor da taxa é obtido pela aplicação do índice 0,5 ao valor base definido em 8.13.1, por m2 de solo utilizado |  |  |  |  |  |  |  |  |

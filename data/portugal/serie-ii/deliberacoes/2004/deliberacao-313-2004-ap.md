@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 313/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 14 de Janeiro de 2004:
 
-Maria Leonor Baptista de Sousa Eirado - autorizada, após concurso, a nomeação em comissão de serviço, por urgente conveniência de serviço, para o cargo de chefe de divisão de Gestão de Recursos Humanos da Sub-Região de Saúde do Porto.
+[nome] - autorizada, após concurso, a nomeação em comissão de serviço, por urgente conveniência de serviço, para o cargo de chefe de divisão de Gestão de Recursos Humanos da Sub-Região de Saúde do Porto.
 
 26 de Janeiro de 2004. - A Coordenadora, Maria Georgina Cruz.

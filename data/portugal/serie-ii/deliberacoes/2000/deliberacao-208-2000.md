@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 208/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 3 de Fevereiro de 2000:
 
-Ana Rosa Cardoso do Polme e Manuel José Fernandes Pereira, assistentes administrativos especialistas do quadro do Centro Regional de Segurança Social do Alentejo - nomeados, após concurso, chefes de secção do mesmo quadro, considerando-se exonerados dos lugares anteriores a partir da data da aceitação dos novos lugares. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistentes administrativos especialistas do quadro do Centro Regional de Segurança Social do Alentejo - nomeados, após concurso, chefes de secção do mesmo quadro, considerando-se exonerados dos lugares anteriores a partir da data da aceitação dos novos lugares. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Fevereiro de 2000. - O Vogal do Conselho Directivo, Carlos Silva Barbas.

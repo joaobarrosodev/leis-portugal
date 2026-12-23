@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ validation:
 
 # Deliberação n.º 396/2006
 
-Deliberação n.º 396/2006. - Considerando que a empresária Agrorosa de Maria Rosa Coelho Ribeiro Gonçalves, com sede social na Rua de São Francisco Xavier, 50, 3830-618 Gafanha da Nazaré, é detentora do alvará de armazém de comércio de medicamentos especializados, concedido ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo de alvará n.º 1006, de 22 de Junho de 1983, para as instalações sitas na Rua de São Francisco Xavier, 50, 3830-618 Gafanha da Nazaré;
+Deliberação n.º 396/2006. - Considerando que a empresária [nome], com sede social na Rua de São Francisco Xavier, 50, 3830-618 Gafanha da Nazaré, é detentora do alvará de armazém de comércio de medicamentos especializados, concedido ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo de alvará n.º 1006, de 22 de Junho de 1983, para as instalações sitas na Rua de São Francisco Xavier, 50, 3830-618 Gafanha da Nazaré;
 
-Considerando que, com a entrada em vigor do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, a empresária Agrorosa de Maria Rosa Coelho Ribeiro Gonçalves deu cumprimento ao disposto no artigo 16.º do referido [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, tendo requerido, em 12 de Dezembro de 1995, a obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano ao abrigo da mencionada legislação;
+Considerando que, com a entrada em vigor do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, a empresária [nome] deu cumprimento ao disposto no artigo 16.º do referido [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, tendo requerido, em 12 de Dezembro de 1995, a obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano ao abrigo da mencionada legislação;
 
-Considerando que, em 15 de Novembro de 1999, a empresária Agrorosa de Maria Rosa Coelho Ribeiro Gonçalves comunicou que cessaria, em 31 de Dezembro de 1999, a actividade comercial de venda por grosso de medicamentos de uso humano e de medicamentos veterinários e que a empresária Agrorosa de Maria Rosa Coelho Ribeiro Gonçalves foi notificada pelo ofício n.º 022574, de 15 de Abril de 2005, para proceder ao envio do original do alvará com o registo n.º 1006, de 22 de Junho de 1983, para se proceder ao seu cancelamento e que o original do mencionado documento não foi remetido:
+Considerando que, em 15 de Novembro de 1999, a empresária [nome] comunicou que cessaria, em 31 de Dezembro de 1999, a actividade comercial de venda por grosso de medicamentos de uso humano e de medicamentos veterinários e que a empresária [nome] foi notificada pelo ofício n.º 022574, de 15 de Abril de 2005, para proceder ao envio do original do alvará com o registo n.º 1006, de 22 de Junho de 1983, para se proceder ao seu cancelamento e que o original do mencionado documento não foi remetido:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar o alvará de armazém de medicamentos especializados com o registo n.º 1006, de 22 de Junho de 1983, concedido a Agrorosa de Maria Rosa Coelho Ribeiro Gonçalves para as instalações sitas na Rua de São Francisco Xavier, 50, Gafanha da Nazaré, 3830-618 Gafanha da Nazaré, freguesia de Gafanha da Nazaré, concelho de Ílhavo, distrito de Aveiro, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar o alvará de armazém de medicamentos especializados com o registo n.º 1006, de 22 de Junho de 1983, concedido a [nome] para as instalações sitas na Rua de São Francisco Xavier, 50, Gafanha da Nazaré, 3830-618 Gafanha da Nazaré, freguesia de Gafanha da Nazaré, concelho de Ílhavo, distrito de Aveiro, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
 
 9 de Março de 2006. - O Conselho de Administração: Hélder Mota Filipe, vice-presidente - Emília Alves, vogal - Fernando Bello, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 383/2002
 
-Deliberação n.º 383/2002. - A firma Solvay Farma, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Sufralem S 25, comprimido revestido - 25 mg, concedida em 12 de Fevereiro de 1973, consubstanciada na autorização com os registos n.os 8344911 e 8344903.
+Deliberação n.º 383/2002. - A firma [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Sufralem S 25, comprimido revestido - 25 mg, concedida em 12 de Fevereiro de 1973, consubstanciada na autorização com os registos n.os 8344911 e 8344903.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Sufralem S 25, comprimido revestido - 25 mg, nas apresentações de blister - 15 unidades, e blister - 60 unidades.
 
-Assim, a pedido da sociedade Solvay Farma, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Sufralem S 25, comprimido revestido - 25 mg, consubstanciada nos registos n.os 8344911 e 8344903, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Sufralem S 25, comprimido revestido - 25 mg, consubstanciada nos registos n.os 8344911 e 8344903, e anular os respectivos registos no INFARMED.
 
 14 de Fevereiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

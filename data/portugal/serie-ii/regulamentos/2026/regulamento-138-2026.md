@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2723,7 +2725,7 @@ cc) Executar outras tarefas e competências atribuídas por regulamento municipa
 
 2 - Arquivo Municipal;
 
-3 - Casa da Cultura J. Rentes de Carvalho;
+3 - Casa da Cultura [nome];
 
 4 - Casa das Artes e Ofícios;
 
@@ -2747,9 +2749,9 @@ cc) Executar outras tarefas e competências atribuídas por regulamento municipa
 
 14 - Edifício dos Serviços Sociais;
 
-15 - Auditório Francisco Pinto;
+15 - Auditório [nome];
 
-16 - Centro de Arte Contemporânea Manuel Barroco.
+16 - Centro de Arte Contemporânea [nome].
 
 2 - À Gestão do Funcionamento e Programação dos Edifícios Municipais compete, designadamente:
 

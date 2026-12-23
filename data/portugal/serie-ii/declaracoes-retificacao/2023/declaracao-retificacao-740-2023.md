@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido detetada uma inexatidão no que se refere ao [Despacho (extrato) n.
 
 Onde se lê:
 
-«Pedro Nuno Rego Miranda - 19,45»
+«[nome] - 19,45»
 
 deve ler-se:
 
-«Pedro Nuno Rego Miranda - 18,45»
+«[nome] - 18,45»
 
 22 de setembro de 2023. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

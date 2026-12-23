@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3395572:por
 title: Declaração de Rectificação n.º 1572/2009
 short_title: null
-summary: Rectifica a concessão de equiparação a bolseiro à professora Manuela Alexandrina David Aguiar
+summary: Rectifica a concessão de equiparação a bolseiro à professora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 1572/2009
 
 Para os devidos efeitos se rectifica que, na publicação (despacho extracto n.º 13716/2009) inserta no Diário da República, 2.ª série, n.º 113 de 15 de Junho de 2009, a p. 23495, onde se lê "no período de 14 a 18 de Junho" deve ler-se "no período de 14 a 18 de Julho".
 
-19 de Junho de 2009. - A Técnica Superior, Lídia Soares.
+19 de Junho de 2009. - A Técnica Superior, [nome].
 
 201933019

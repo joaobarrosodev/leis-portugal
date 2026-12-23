@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:896828789:por
 title: Deliberação n.º 1510/2024
 short_title: null
-summary: Nomeação da licenciada Maria Teresa Robinson Barata Gomes Arteiro em regime de substituição como diretora de serviços
-  de Arquitetura de Sistemas e Usabilidade do Departamento de Sistemas de Informação.
+summary: Nomeação da licenciada [nome] em regime de substituição como diretora de serviços de Arquitetura de Sistemas e Usabilidade
+  do Departamento de Sistemas de Informação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 18 de setembro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada, Maria Teresa Robinson Barata Gomes Arteiro, em regime de substituição, como Diretora de Serviços Arquitetura de Sistemas e Usabilidade (DASU), do Departamento de Sistemas de Informação da AIMA, I. P.
+1 - Proceder à nomeação da licenciada, [nome], em regime de substituição, como Diretora de Serviços Arquitetura de Sistemas e Usabilidade (DASU), do Departamento de Sistemas de Informação da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços Arquitetura de Sistemas e Usabilidade (DASU), o cargo de dirigente intermédio de 2.º grau.
 
@@ -111,56 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 18 de setembro de 2
 
 ## ANEXO — Nota Curricular
 
-Maria Teresa Robinson Barata Gomes Arteiro
-
-Data de nascimento: 5 agosto 1963
-
-Nacionalidade: Portuguesa
-
-Naturalidade: Angola
-
-Habilitações literárias:
-
-Licenciada em Estatística e Gestão de Informação (1996) - pré-Bolonha pelo ISEGI, UNL (atual Nova BSE)
-
-Bacharel em Biologia pela Bowdoin College, Brunswick, ME, EUA (1996) - equivalência pela Faculdade de Ciências da Universidade de Lisboa.
-
-Experiência profissional mais relevante:
-
-Especialista de Tecnologias e Sistemas de Informação/Coordenadora de Projeto no Serviço de Estrangeiros e Fronteiras e posteriormente na AIMA I. P., desde 01-10-2022 até ao presente.
-
-Coordenadora dos Projetos SIGAP e SIGAP II, bem como acompanhamento do SIISEF/SIIAIMA desde dezembro 2023, gerindo as prioridades a nível de manutenção e evolução aplicacional nas aplicações em produção; coordenando as equipas externas de prestação de serviços de desenvolvimento aplicacional; responsável pela contratação de serviços na área aplicacional e pelo acompanhamento, controlo e avaliação dos contratos realizados;
-
-Responsável pela produção e análise de dados de aplicações diversas para o Conselho Diretivo e a Tutela, com análise crítica aos resultados.
-
-Membro do VIS Advisory Group (eu-LISA) até outubro de 2023, altura em que este projeto transitou para a UCFE/SSI.
-
-Chefe de Núcleo de Desenvolvimento de Aplicações no Serviço de Estrangeiros e Fronteiras entre 1 outubro 2019 e 31 julho 2020.
-
-Responsável pela plataforma aplicacional do SEF (mais de 10 aplicações) e pela integração entre as mesmas e a respetiva evolução em modelo sustentável;
-
-Gestão das prioridades a nível de manutenção e evolução aplicacional nas aplicações em produção, coordenação da equipa interna de desenvolvimento e das várias equipas externas de prestação de serviços de desenvolvimento aplicacional, contratação de serviços na área aplicacional e pelo acompanhamento, controlo e avaliação dos contratos realizados;
-
-Membro do VIS Advisory Group (eu-LISA), participando em reuniões de definição de políticas e evolução de sistemas aplicacionais de larga escala a nível da União Europeia.
-
-Especialista de Informática no Serviço de Estrangeiros e Fronteiras entre 6 outubro 2004 e 30 setembro 2020 a desempenhar funções no Núcleo de Desenvolvimento de Aplicações.
-
-Gestora de projetos, e analista de requisitos, acompanhando o desenvolvimento de aplicações-chave a cargo de empresas externas - Sistema Integrado de Informação do SEF (SIISEF), Sistema Automático de Pré-Agendamento (SAPA I e SAPA II), Sistema Informático de Gestão de Atendimento ao Público (SIGAP), Portal ARI, Registo de Cidadãos Comunitários (RCC), entre outros.
-
-Ministrou formação interna e externa em vários projetos e sistemas da área de informática, nas Câmaras Municipais, ao abrigo do protocolo estabelecido entre o SEF e a Associação Portuguesa de Municípios, bem como ao abrigo de protocolos de cooperação entre a EU e as CPLP.
-
-Formação profissional mais relevante:
-
-Nintex Automation - K2.5
-
-Segurança da Informação Classificada (CISIC) - Gabinete Nacional de Segurança
-
-Introdução à Inteligência Artificial, Inovação e Grandes Dados, Cibersegurança, Data Scientist:
-
-Transformar dados em Conhecimento, Introdução à Automação de processos Robóticos (RPA), Segurança da Informação: Soluções técnicas
-
-Novos Standards de controlo em SI: COBIT, ITIL e ISO 27002
-
-Curso de Multimédia na Universidade Nova de Lisboa - IEFP/SEF
+[…]
 
 318321936

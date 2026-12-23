@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,4 +94,4 @@ Deliberação n.º 2129/2001. - Por deliberação de 27 de Setembro de 2001 do c
 
 (Não carece de fiscalização do Tribunal de Contas.)
 
-19 de Novembro de 20001. - O Director dos Recursos Humanos, Rui Corrêa de Mello.
+19 de Novembro de [número]. - O Director dos Recursos Humanos, [nome].

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -217,7 +219,7 @@ h) ...
 
 Artigo 8.º
 
-São delegados no Diretor do Gabinete de Auditoria Interna, João Paulo Alves Chorão, os seguintes poderes, no âmbito das atribuições do respetivo Gabinete:
+São delegados no Diretor do Gabinete de Auditoria Interna, [nome], os seguintes poderes, no âmbito das atribuições do respetivo Gabinete:
 
 a) ...
 
@@ -463,7 +465,7 @@ n) Proceder ao envio, nos termos e prazos previstos na Lei de Organização e Pr
 
 ###### Artigo 3.º
 
-São delegados na Diretora de Contratos, Maria Teresa da Silva Lopes Vilão, os seguintes poderes, no âmbito das atribuições da respetiva Direção:
+São delegados na Diretora de Contratos, [nome], os seguintes poderes, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos, esclarecimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -493,7 +495,7 @@ m) Outorgar quaisquer contratos públicos em que a Parque Escolar seja parte, qu
 
 ###### Artigo 4.º
 
-1 - São delegados na Diretora de Gestão de Ativos, Ana Isabel Palácios Castanheira Almeida Vasques, os seguintes poderes, no âmbito das atribuições da respetiva Direção, sem prejuízo do disposto no n.º 3 do artigo 2.º:
+1 - São delegados na Diretora de Gestão de Ativos, [nome], os seguintes poderes, no âmbito das atribuições da respetiva Direção, sem prejuízo do disposto no n.º 3 do artigo 2.º:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente, nomeadamente declarações abonatórias, declarações de execução de obra e declarações sobre a conformidade técnica e legal dos elementos da solução das obras;
 
@@ -569,7 +571,7 @@ ii) Decidir sobre as reclamações ou reservas apresentadas ao conteúdo dos aut
 
 ###### Artigo 5.º
 
-São delegados na Diretora Financeira, Ana Rita França Lobo, os seguintes poderes, no âmbito das atribuições da respetiva Direção:
+São delegados na Diretora Financeira, [nome], os seguintes poderes, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -617,7 +619,7 @@ v) Aprovar as alterações orçamentais, devidamente fundamentadas, que não env
 
 ###### Artigo 6.º
 
-São delegados na Diretora de Recursos Humanos, Ana Sofia Gonçalves Filipe Vaz do Castelo, os seguintes poderes, no âmbito das atribuições da respetiva Direção:
+São delegados na Diretora de Recursos Humanos, [nome], os seguintes poderes, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos, a apresentar perante entidades públicas e privadas, relativos a matéria laboral e de recursos humanos;
 
@@ -643,7 +645,7 @@ k) Outorgar quaisquer contratos públicos em que a Parque Escolar seja parte, qu
 
 ###### Artigo 7.º
 
-São delegados no Diretor de Sistemas de Informação e Inovação, Raul Manuel Dias Félix, os seguintes poderes, no âmbito das atribuições da respetiva Direção:
+São delegados no Diretor de Sistemas de Informação e Inovação, [nome], os seguintes poderes, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -663,7 +665,7 @@ h) Outorgar quaisquer contratos públicos em que a Parque Escolar seja parte, qu
 
 ###### Artigo 8.º
 
-São delegados no Diretor do Gabinete de Auditoria Interna, João Paulo Alves Chorão, os seguintes poderes, no âmbito das atribuições do respetivo Gabinete:
+São delegados no Diretor do Gabinete de Auditoria Interna, [nome], os seguintes poderes, no âmbito das atribuições do respetivo Gabinete:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -681,7 +683,7 @@ f) Outorgar quaisquer contratos públicos em que a Parque Escolar seja parte, qu
 
 ###### Artigo 10.º
 
-São delegados na Diretora do Gabinete Jurídico e de Contencioso, Leonor Maria Barros de Castro Relvas de Assunção, os seguintes poderes, no âmbito das atribuições do respetivo Gabinete:
+São delegados na Diretora do Gabinete Jurídico e de Contencioso, [nome], os seguintes poderes, no âmbito das atribuições do respetivo Gabinete:
 
 a) Subscrever declarações, requerimentos, esclarecimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -713,7 +715,7 @@ n) Representar a Parque Escolar nos assuntos respeitantes à atualização e reg
 
 ###### Artigo 11.º
 
-São delegados na Secretária-Geral, Alexandra Viana Ribeiro, os seguintes poderes, no âmbito das atribuições da Secretaria Geral:
+São delegados na Secretária-Geral, [nome], os seguintes poderes, no âmbito das atribuições da Secretaria Geral:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -783,21 +785,21 @@ iii) Sem faculdade de subdelegação, os poderes conferidos nas alíneas b), d),
 
 iv) Os poderes conferidos nas alíneas a), b), c), e), i), k) e l) do n.º 2 do artigo 2.º, com faculdade de subdelegação nos gestores do contrato nomeados e, em caso de ausência ou impedimento destes, nos suplentes que houverem sido nomeados;
 
-c) Maria Teresa da Silva Lopes Vilão, autorizada a subdelegar, nas coordenadoras de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas a), d), f), h) i), j), k) e l) do artigo 3.º;
+c) [nome], autorizada a subdelegar, nas coordenadoras de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas a), d), f), h) i), j), k) e l) do artigo 3.º;
 
-d) Ana Isabel Palácios Castanheira Almeida, autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos nas alíneas e), f), h), i), k), r), t), u), z), cc) e dd) do artigo 4.º;
+d) [nome], autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos nas alíneas e), f), h), i), k), r), t), u), z), cc) e dd) do artigo 4.º;
 
-e) Ana Rita França Lobo, autorizada a subdelegar, sem faculdade de subdelegação, nos coordenadores de si direta e hierarquicamente dependentes os poderes conferidos nas alíneas c), d), f), n), o), r) e s) do n.º 1 do artigo 5.º;
+e) [nome], autorizada a subdelegar, sem faculdade de subdelegação, nos coordenadores de si direta e hierarquicamente dependentes os poderes conferidos nas alíneas c), d), f), n), o), r) e s) do n.º 1 do artigo 5.º;
 
-f) Ana Sofia Gonçalves Filipe Vaz do Castelo, autorizada a subdelegar, nos trabalhadores de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas c), d) e j) do artigo 6.º
+f) [nome], autorizada a subdelegar, nos trabalhadores de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas c), d) e j) do artigo 6.º
 
-g) Raul Manuel Dias Félix, autorizado a subdelegar, sem faculdade de subdelegação, no coordenador de si direta e hierarquicamente dependente os poderes conferidos nas alíneas d) e g) do artigo 7.º;
+g) [nome], autorizado a subdelegar, sem faculdade de subdelegação, no coordenador de si direta e hierarquicamente dependente os poderes conferidos nas alíneas d) e g) do artigo 7.º;
 
 h) (Revogada.)
 
-i) Leonor Maria Barros de Castro Relvas de Assunção, autorizada a subdelegar, nos trabalhadores de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas a), b) c), f), i), j), k) e n) do artigo 10.º;
+i) [nome], autorizada a subdelegar, nos trabalhadores de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas a), b) c), f), i), j), k) e n) do artigo 10.º;
 
-j) Alexandra Viana Ribeiro, autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos pelas alíneas c), f) e j) do artigo 11.º
+j) [nome], autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos pelas alíneas c), f) e j) do artigo 11.º
 
 2 - Todos os atos praticados ao abrigo da delegação ou subdelegação de poderes serão reportados mensalmente ao delegante ou subdelegante.
 

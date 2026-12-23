@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 930/2003. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 4 de Junho de 2003, no uso das competências delegadas:
 
-Clarisse Maria Sousa Magalhães, Alexandra Isabel Gomes Pereira, Maria de Jesus Monteiro Alves Luís, Esmeralda Maria Sousa Nunes, José Barbosa Lima e Maria Goreti Gonçalves Araújo Moreira - promovidos, precedendo concurso, no lugar de enfermeiros especialistas do quadro de pessoal deste Centro, ficando exonerados do lugar anterior à data de aceitação no novo lugar. (Isentos de declaração de conformidade do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome] - promovidos, precedendo concurso, no lugar de enfermeiros especialistas do quadro de pessoal deste Centro, ficando exonerados do lugar anterior à data de aceitação no novo lugar. (Isentos de declaração de conformidade do Tribunal de Contas.)
 
 6 de Junho de 2003. - A Administradora, Marta Araújo.

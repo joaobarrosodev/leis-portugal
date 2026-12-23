@@ -4,7 +4,7 @@ id: pt:dre:859718291:por
 title: Declaração de Retificação n.º 257/2024/2
 short_title: null
 summary: Retifica o Despacho n.º 2071/2024, de 23 de fevereiro, relativo à renovação da comissão de serviço do investigador
-  José Alberto Gonçalves de Figueiredo como investigador de acidentes e incidentes com aeronaves.
+  [nome] como investigador de acidentes e incidentes com aeronaves.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ No sumário, onde se lê:
 
 deve ler-se:
 
-"Renova a comissão de serviço do investigador José Alberto Gonçalves de Figueiredo como investigador de acidentes e incidentes com aeronaves"
+"Renova a comissão de serviço do investigador [nome] como investigador de acidentes e incidentes com aeronaves"
 
 26 de março de 2024. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

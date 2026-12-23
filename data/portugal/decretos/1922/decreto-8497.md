@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8497-1922-207837
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8497-1922-207837
+  content_url: https://files.diariodarepublica.pt/1s/1922/11/24000/13521352.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:09:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b089d1af0d192dad90080e0aed9e5bc6ae0b9da795321c55c801e288830102eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:09:01Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8497
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/24000/13521352.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/24000/13521352.pdf)
+
+Atendendo ao que representaram algumas emprêsas particulares que desempenham serviços de utilidade públiea e que pretendem adquirir material de que carecem na sua indústria por conta das reparações em espécie que devem ser satisfeitas a Portugal pela Alemanha ;
+
+Considerando que, sem se preterirem os interêsses dos que sofreram directamente danos e depradações provenientes da guerra, podem ser satisfeitas algumas destas requisições com vantagem para a economia nacional e utilidade directa do Estado, visto que as emprêsas que as aproveitem são obrigadas ao respectivo pagamento ;
+
+Considerando que o contrato Bemelmans se não opõe, antes admito, o caso de que se trata;
+
+Considerando que se torna necessário regular o modo por que as emprêsas particulares hajam de satisfazer as importâncias do material que recebam:
+
+Hei por bem, sob proposta dos Ministros de todas as Ropartições, decretar o seguinte:
+
+Artigo 1.º Quando haja requisições de material podendo ser fornecido a emprêsas particulares que se reconheça desempenharem serviços de utilidade pública, o Govêrno poderá considerá-las e inclui-las nos contingentes a receber da Alemanha, devendo, porém, ser pagas as respectivas importâncias pela forma que fôr determinada em diploma especial.
+
+Art..2.º Fora dêste caso, continuam em vigor, para todos os efeitos, as instruções aprovadas por decreto do 21 de Outubro último.
+
+Art. 3.º Fica revogada a legislação em contrário. Paços do Govêrno da República, 20 de Novembro de 1922. António José DE ALMEIDA — António Maria da Silva — João Catanho de Meneses — Vitorino Máximo de Carvalho Guimarães — António Xavier Correia Barreto— Vitor Flugo de Azevedo Coutinho — José Maria Vilhena Barbosa de Magalhães — Alfredo Rodrigues G'aspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro.
+
+ARARAS AR OA SA mana +

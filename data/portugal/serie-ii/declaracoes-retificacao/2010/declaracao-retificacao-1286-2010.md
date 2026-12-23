@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1286/2010
 
 Alteração da tabela de taxas municipais
 
-António Maria dos Santos Sousa, presidente da Câmara Municipal da Murtosa, torna público que, após a verificação do edital n.º 636/2010, publicado no Diário da República, 2.ª série, n.º 119, de 22 de Junho de 2010, foram detectadas as seguintes incorrecções na Tabela de Taxas Municipais que a seguir se publicam.
+[nome] dos Santos Sousa, presidente da Câmara Municipal da Murtosa, torna público que, após a verificação do edital n.º 636/2010, publicado no Diário da República, 2.ª série, n.º 119, de 22 de Junho de 2010, foram detectadas as seguintes incorrecções na Tabela de Taxas Municipais que a seguir se publicam.
 
 No capítulo ii, secção iv, artigo 16.º, onde se lê «Outros licenciamentos e serviços (algumas taxas não estão previstas na Tabela em vigor. Valores propostos a título indicativo)», deve ler-se «Outros licenciamentos e serviços».
 

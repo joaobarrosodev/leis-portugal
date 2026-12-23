@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ O presente regulamento tem por objecto estabelecer as condições de acesso e in
 
 1 - As candidaturas à instalação no Centro Empresarial e Tecnológico de Arganil decorrem de forma permanente e são formalizadas através do preenchimento de um formulário de candidatura disponível no Gabinete da Presidência da Câmara Municipal de Arganil, Balcão Único Municipal, Secretariado de Apoio ao Centro Empresarial e Tecnológico de Arganil ou no site www.cm-arganil.pt, o qual terá que ser entregue devidamente acompanhado de fotocópia do Bilhete de Identidade, Cartão de Contribuinte, Documentos Comprovativos da Situação Fiscal e Contribuições para a Segurança Social Regularizadas, no caso de pessoas singulares, e de Bilhete de Identidade, Número de Identificação Fiscal, Documentos Comprovativos da Situação Fiscal e Contribuições para a Segurança Social Regularizadas e Certidão Permanente, no caso de pessoas colectivas.
 
-2 - A formalização da candidatura pode ser feita pessoalmente ou por correio registado com aviso de recepção, dirigida ao Presidente da Câmara Municipal de Arganil e enviada para Gabinete da Presidência do Município de Arganil, Praça Simões Dias - Apartado 10, 3304-954 Arganil ou para Centro Empresarial e Tecnológico de Arganil, Avenida Irmãos Duarte, 3300-013 Arganil. A candidatura poderá também ser remetida por correio electrónico para geral@cm-arganil.pt ou ceta@cm-arganil.pt ou por fax para o 235 200158 ou 235 200 211.
+2 - A formalização da candidatura pode ser feita pessoalmente ou por correio registado com aviso de recepção, dirigida ao Presidente da Câmara Municipal de Arganil e enviada para Gabinete da Presidência do Município de Arganil, Praça Simões Dias - Apartado 10, 3304-954 Arganil ou para Centro Empresarial e Tecnológico de Arganil, Avenida Irmãos Duarte, 3300-013 Arganil. A candidatura poderá também ser remetida por correio electrónico para geral@cm-arganil.pt ou ceta@cm-arganil.pt ou por fax para o [número] ou [número].
 
 ###### Artigo 6.º — Critérios de selecção de candidaturas
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1031758718:por
 title: Despacho (extrato) n.º 1141/2026
 short_title: null
-summary: Autoriza o contrato de trabalho em funções públicas por tempo indeterminado com Ricardo André Gomes Pereira, como
-  professor adjunto para a Escola Superior de Música.
+summary: Autoriza o contrato de trabalho em funções públicas por tempo indeterminado com [nome], como professor adjunto para
+  a Escola Superior de Música.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 1141/2026
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa de 19.12.2025 foi autorizada a contratação de trabalho em funções públicas por tempo indeterminado, após concurso documental com período experimental de três anos, com Ricardo André Gomes Pereira, com a categoria de Professor Adjunto, em regime de dedicação exclusiva, para a Escola Superior de Música, auferindo o vencimento correspondente ao escalão 1, índice 185 da tabela do pessoal do ensino superior politécnico, com início em 01.01.2026.
+Por despacho do Presidente do Instituto Politécnico de Lisboa de 19.12.2025 foi autorizada a contratação de trabalho em funções públicas por tempo indeterminado, após concurso documental com período experimental de três anos, com [nome], com a categoria de Professor Adjunto, em regime de dedicação exclusiva, para a Escola Superior de Música, auferindo o vencimento correspondente ao escalão 1, índice 185 da tabela do pessoal do ensino superior politécnico, com início em 01.01.2026.
 
 14.01.2026. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

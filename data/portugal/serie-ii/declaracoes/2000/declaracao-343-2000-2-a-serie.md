@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 343/2000 (2.ª série)
 
-Declaração n.º 343/2000 (2.ª série). - Por despacho do conselheiro Procurador-Geral da República de 12 de Outubro de 2000, foi declarado vago no Conselho Superior do Ministério Público o lugar de procurador-adjunto eleito pelo distrito judicial de Coimbra, por virtude da promoção do primeiro suplente, licenciado Manuel Gonçalves, à categoria de procurador da República, por deliberação do Conselho de 12 de Julho de 2000, publicada no Diário da República, 2.ª série, de 14 de Setembro de 2000, chamado a ocupar o lugar de procurador-adjunto efectivo, licenciado Carlos José de Sousa Mendes, promovido a procurador da República por deliberação do Conselho de 3 de Novembro de 1999, publicada no Diário da República, 2.ª série, de 25 de Janeiro de 2000, e da falta do segundo suplente, licenciado Manuel Almeida Domingues Júnior, promovido a idêntica categoria por deliberação do conselho de 3 de Novembro de 1999, publicada no Diário da República, 2.ª série, de 25 de Janeiro de 2000.
+Declaração n.º 343/2000 (2.ª série). - Por despacho do conselheiro Procurador-Geral da República de 12 de Outubro de 2000, foi declarado vago no Conselho Superior do Ministério Público o lugar de procurador-adjunto eleito pelo distrito judicial de Coimbra, por virtude da promoção do primeiro suplente, licenciado [nome], à categoria de procurador da República, por deliberação do Conselho de 12 de Julho de 2000, publicada no Diário da República, 2.ª série, de 14 de Setembro de 2000, chamado a ocupar o lugar de procurador-adjunto efectivo, licenciado [nome], promovido a procurador da República por deliberação do Conselho de 3 de Novembro de 1999, publicada no Diário da República, 2.ª série, de 25 de Janeiro de 2000, e da falta do segundo suplente, licenciado [nome], promovido a idêntica categoria por deliberação do conselho de 3 de Novembro de 1999, publicada no Diário da República, 2.ª série, de 25 de Janeiro de 2000.
 
 13 de Outubro de 2000. - O Secretário, José Luís Lopes da Mota.

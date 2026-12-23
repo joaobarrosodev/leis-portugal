@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:172056271:por
 title: Regulamento n.º 885/2021
 short_title: null
-summary: Alteração ao Regulamento do Parque Municipal de Campismo de Vila Franca de Xira Dr. Jaime Marques Dias Simão
+summary: Alteração ao Regulamento do Parque Municipal de Campismo de Vila Franca de Xira Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ validation:
 
 # Regulamento n.º 885/2021
 
-Nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01, publica-se a alteração ao Regulamento do Parque Municipal de Campismo de Vila Franca de Xira Dr. Jaime Marques Dias Simão, aprovada pela Assembleia Municipal na sua sessão ordinária de 2021/09/09, mediante proposta da Câmara Municipal, aprovada na sua reunião ordinária de 2021/08/25, cujo projeto foi submetido a consulta pública mediante publicação do aviso n.º 11233/2021, no Diário da República, 2.ª série, n.º 116, de 2021/06/17, conforme consta no edital n.º 564/2021, datado de 2021/09/14.
+Nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01, publica-se a alteração ao Regulamento do Parque Municipal de Campismo de Vila Franca de Xira Dr. [nome], aprovada pela Assembleia Municipal na sua sessão ordinária de 2021/09/09, mediante proposta da Câmara Municipal, aprovada na sua reunião ordinária de 2021/08/25, cujo projeto foi submetido a consulta pública mediante publicação do aviso n.º 11233/2021, no Diário da República, 2.ª série, n.º 116, de 2021/06/17, conforme consta no edital n.º 564/2021, datado de 2021/09/14.
 
 Alteração ao Regulamento do Parque Municipal de Campismo de Vila Franca de Xira
 
-Dr. Jaime Marques Dias Simão
+Dr. [nome]
 
 ### CAPÍTULO I — Disposições Gerais
 
@@ -122,7 +124,7 @@ O presente Regulamento é elaborado ao abrigo da alínea k) do n.º 1 do artigo 
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento estabelece as disposições aplicáveis ao Parque Municipal de Campismo Dr. Jaime Marques Dias Simão incluído no Complexo Municipal de Desporto Recreio e Lazer de Vila Franca de Xira, adiante designado por "Parque".
+O presente Regulamento estabelece as disposições aplicáveis ao Parque Municipal de Campismo Dr. [nome] incluído no Complexo Municipal de Desporto Recreio e Lazer de Vila Franca de Xira, adiante designado por "Parque".
 
 ###### Artigo 3.º — Definições
 

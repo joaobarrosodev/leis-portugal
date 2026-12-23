@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 770/2011
 
-Por ter saído com inexactidão o aviso n.º 9095/2011, publicado no Diário da República, 2.ª série, n.º 7, de 15 de Abril de 2011, rectifica-se que onde se lê «dado por concluído, com sucesso, o período experimental dos Licenciados Telmo Jorge Vieira Prazeres, Pedro Manuel da Fonseca Antunes, Márcia Mendes de Campos Machado, Eulálio Tomé Canário Patrício, Pedro Miguel Mendes Marques e João Alberto Coelho de Sousa, na categoria/carreira técnica superior.» deve ler-se «dado por concluído, com sucesso, o período experimental do Doutor Telmo Jorge Vieira Prazeres e dos licenciados Pedro Manuel da Fonseca Antunes, Márcia Mendes de Campos Machado, Eulálio Tomé Canário Patrício, Pedro Miguel Mendes Marques e João Alberto Coelho de Sousa, na categoria/carreira técnica superior.»
+Por ter saído com inexactidão o aviso n.º 9095/2011, publicado no Diário da República, 2.ª série, n.º 7, de 15 de Abril de 2011, rectifica-se que onde se lê «dado por concluído, com sucesso, o período experimental dos Licenciados [nome], [nome], [nome], [nome], [nome], na categoria/carreira técnica superior.» deve ler-se «dado por concluído, com sucesso, o período experimental do Doutor [nome] e dos licenciados [nome], [nome], [nome], [nome], na categoria/carreira técnica superior.»
 
 15 de Abril de 2011. - A Directora de Serviços, Ana Maria Veríssimo.
 

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3249-1917-499790
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3249-1917-499790
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/11900/05390540.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:41:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3fef9af4ff528da894196849a65baa4b0b378dfb6f3adf0a8d10d26d38179517
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:41:00Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3249
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11900/05390540.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11900/05390540.pdf)
+
+Sendo de 211.500$ a dotação destinada ao Fundo Nacional de Assistência Pública, no capítulo 5.º, artigo 26.º, do orçamento da despesa do Ministério do Interior para 1915-1916, e de 281.654$07 a receita para aquele Fundo cobrada: no referido ano econômico ; e
+
+Sendo necessário remediar o inconveniente de se achar a Assistência Pública desapossada, desde aquele ano, da quantia de 70.154$07, em que a receita para aquele fm cobrada excedeu a prevista;
+
+Tenda ouvido o Conselho de Ministros; e
+
+Usando das autorizações concedidas ao (Govêrno na alinea f) do artigo 16.º da lei orçamental do Ministério das Finanças, de 30 de Junho de 1913, e da lei n.º 373, de 2 de Setembro de 1915:
+
+Hei por bom decretar o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério dq Interior, um crédito especial da quantia de 70.154$07, representativa da receita cobrada pertencente ao Fundo Nacional de Assistência no ano económico de 1915-1916, e ainda não entregue pelo Estado.
+
+Art. 2.º A referida quantia será adicionada à dotação destinada àquele Fundo no capítulo 5.º, artigo 26.º, do orçamento do Ministério do Interior para o ano económico de 1915-1916.
+
+& único. E autorizada a Direcção Geral da Contabilidade Pública a rectificar a liquidação, e, conseguentemente, a autorização do citado ano económico.
+
+Art. 3.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da Repú-. blica, 23 de Julho de 1917..- BERNARDINO MACHADO — Afonso Costa — Artur R. de Almeida Ribeiro — Alexandre Braga — José Mendes Ribeiro Norton de Matos — José António Arantes Pedroso — Augusto Luts Vieira Soares — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto.
+
+Visado. — Conselho Superior da Administração Financeira do Estado, 17 de Julho de 1917. — Mariano Mar-. tins.

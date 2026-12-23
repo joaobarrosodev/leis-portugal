@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -458,6 +460,6 @@ Onde: a = 2 m; t = 1; CMensal: 40,00€
 
 Assim: 2 x 1 x (45/30) = 3,00€
 
-20 de novembro de 2025. - O Presidente da Junta de Freguesia, José Manuel Lopes Pereira. - O Tesoureiro da Junta de Freguesia, Paulo Alexandre Pereira Martinho. - A Secretária da Junta de Freguesia, Elisabete de Matos Rodrigues.
+20 de novembro de 2025. - O Presidente da Junta de Freguesia, José Manuel Lopes Pereira. - O Tesoureiro da Junta de Freguesia, [nome]. - A Secretária da Junta de Freguesia, Elisabete de Matos Rodrigues.
 
 319942974

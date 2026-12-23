@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8405-1922-209256
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8405-1922-209256
+  content_url: https://files.diariodarepublica.pt/1s/1922/10/20700/10781078.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:13:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 616498bc45fdb6f955343f839d355c400801c839ad51a298a3abf2e666bc7349
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:13:13Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8405
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/10/20700/10781078.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/10/20700/10781078.pdf)
+
+Sob proposta do Ministro das Finanças e nos termos do artigo 88.º, § 3.º, da Constituição Política da República Portuguesa, e com fundamento na parte final do artigo 18.º da lei n.º 1:311, de 14 de Agosto de 1922:
+
+Havemos por bem decretar o seguinte:
+
+- É aberto no Ministório das Finanças, e a seu favor, um crédito especial da quantia de 2:015.000$, destinado a ocorrer aos encargos resultantes do cumprimento das disposições da lei n.º 1:811, de 14 ds Agosto do 1922, em relação aos anos econômicos findos de 1919-1920 a 1921-1922. :
+
+O rerédito referido será inscrito na despesa extraordipária do Ministério das Finanças em novo artigo numerado 91.º=A do capítulo 22.º, sob a rubrica seguinte :
+
+«Encargos resultantes da Jei n.º 1:811, de 14 de
+
+Agosto de 1922».
+
+Abonos relativos a anos económicos findos.
+
+(1919-1920 a 1921-1923)
+
+Pensões. ..ccccccccc 275.000$00 Ajuda de ensto de vida . . +... +. 1:740,000800
+
+2:015.000$00 fiste crédito foi registado na Direeção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 13 de Dezembro de 1894, o examinado e-visado pelo Conselho Superior do Finanças, nos da alínea «) do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições, assim o tenham entendido e façam executar. Paços do Govêrno da Repáblica, 26 de Setembro de 1922. — António Maria da Silva — João Catanho de Meneses — Vitorino Máximo de Carvalho Guimarães — António Xavier Correia Barreto — Vitor Hugo de Azevedo Coutinho — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro.

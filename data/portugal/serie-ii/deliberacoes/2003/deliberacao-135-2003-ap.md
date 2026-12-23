@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 135/2003 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 21 de Novembro de 2002:
 
-Francisco Bernardo Paula Marques Costa Almeida - nomeado assistente graduado de ortopedia, em regime de tempo completo, 1.º escalão, com efeitos a 22 de Fevereiro de 2002.
+[nome] - nomeado assistente graduado de ortopedia, em regime de tempo completo, 1.º escalão, com efeitos a 22 de Fevereiro de 2002.
 
-João Carlos Esteves Fernandes - nomeado assistente graduado de nefrologia, em regime de tempo completo, 1.º escalão, com efeitos a 5 de Junho de 2002.
+[nome] - nomeado assistente graduado de nefrologia, em regime de tempo completo, 1.º escalão, com efeitos a 5 de Junho de 2002.
 
-José António Campos Lemos - nomeado assistente graduado de ortopedia, em regime de trabalho de tempo completo, 1.º escalão, com efeitos a 22 de Fevereiro de 2002.
+[nome] - nomeado assistente graduado de ortopedia, em regime de trabalho de tempo completo, 1.º escalão, com efeitos a 22 de Fevereiro de 2002.
 
-Rolando Manuel Bezerra de Freitas - nomeado assistente graduado de ortopedia, em regime de trabalho de tempo completo, 1.º escalão, com efeitos a 22 de Fevereiro de 2002.
+[nome] - nomeado assistente graduado de ortopedia, em regime de trabalho de tempo completo, 1.º escalão, com efeitos a 22 de Fevereiro de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

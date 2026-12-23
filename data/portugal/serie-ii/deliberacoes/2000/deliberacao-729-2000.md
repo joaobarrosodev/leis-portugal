@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 729/2000
 
-Deliberação n.º 729/2000. - A firma Solvay Farma, Lda., é detentora da autorização de introdução no mercado do medicamento Alvityl, xarope, consubstanciada na autorização com o registo n.º 2 312 684, concedida em 30 de Dezembro de 1994.
+Deliberação n.º 729/2000. - A firma [nome], Lda., é detentora da autorização de introdução no mercado do medicamento Alvityl, xarope, consubstanciada na autorização com o registo n.º 2 312 684, concedida em 30 de Dezembro de 1994.
 
 O [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro (Estatuto do Medicamento), prevê no seu artigo 12.º que a "autorização de introdução no mercado é válida por cinco anos, renováveis por iguais períodos", determinando o artigo 13.º, n.º 1, do mesmo diploma, com a redacção introduzida pelo [Decreto-Lei n.º 271/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-1995-668484), de 23 de Outubro, que "o pedido de renovação deve ser apresentado pelo titular da autorização de introdução do medicamento no mercado, pelo menos 90 dias antes do termo da autorização, sem o que esta caducará".
 

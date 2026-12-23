@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -774,7 +776,7 @@ O organograma dos SASNOVA encontra-se em Anexo ao presente Regulamento.
 
 Este regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-18-03-2010- A Administradora para a Acção Social - Maria Teresa Lemos
+18-03-2010- A Administradora para a Acção Social - [nome]
 
 ## ANEXO — Organograma
 

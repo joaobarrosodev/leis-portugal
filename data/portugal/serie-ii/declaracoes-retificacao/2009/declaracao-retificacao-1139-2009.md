@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1139/2009
 
-No édito n.º 192/2009, publicado no Diário da República, 2.ª série, n.º 74, de 16 de Abril de 2009, onde se lê Câmaras Municipais de Batalha, Pombal e Figueira da Foz deve ler-se Câmaras Municipais de Batalha, Pombal, Leiria e Figueira da Foz.
+No édito n.º 192/2009, publicado no Diário da República, 2.ª série, n.º 74, de 16 de Abril de 2009, onde se lê Câmaras Municipais [nome], [nome] deve ler-se Câmaras Municipais [nome], Pombal, Leiria e Figueira da Foz.
 
 20 de Abril de 2009. - O Director de Serviços de Electricidade, Martins de Carvalho.
 

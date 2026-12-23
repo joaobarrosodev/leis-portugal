@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:862751301:por
 title: Deliberação n.º 547/2024
 short_title: null
-summary: Designa em regime de substituição a licenciada Lúcia Maria Salgado Soares no cargo de diretora técnica do Centro
-  de Educação e Desenvolvimento Jacob Rodrigues Pereira.
+summary: Designa em regime de substituição a licenciada [nome] no cargo de diretora técnica do Centro de Educação e Desenvolvimento
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ validation:
 
 # Deliberação n.º 547/2024
 
-Faz-se publicamente saber que, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, I. P.), em reunião realizada, no dia passado dia 14/02/2024, ao abrigo do disposto, conjugadamente, nos artigos 20.º, n.º 1, 27.º e 31.º, todos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art.º 2.º, n.º 5 a 7 dos Estatutos da CPL, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, deliberou designar em regime de substituição a licenciada Lúcia Maria Salgado Soares, no cargo de Diretora Técnica, do Centro de Educação e Desenvolvimento Jacob Rodrigues Pereira (CED JRP), cargo de direção intermédia de 3.º grau; podendo a mesma optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, com efeitos a 14/02/2024.
+Faz-se publicamente saber que, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, I. P.), em reunião realizada, no dia passado dia 14/02/2024, ao abrigo do disposto, conjugadamente, nos artigos 20.º, n.º 1, 27.º e 31.º, todos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, e no art.º 2.º, n.º 5 a 7 dos Estatutos da CPL, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, deliberou designar em regime de substituição a licenciada [nome], no cargo de Diretora Técnica, do Centro de Educação e Desenvolvimento [nome] (CED JRP), cargo de direção intermédia de 3.º grau; podendo a mesma optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, com efeitos a 14/02/2024.
 
 Nota biográfica
 
-Nome: Lúcia Maria Salgado Soares, nascida a 19 de março de 1967.
+Nome: [nome], nascida a [data].
 
 Habilitações académicas e profissionais:
 
@@ -107,7 +109,7 @@ Exerceu o cargo de Diretora Técnica do CED JRP, desde junho de 2010 a novembro 
 
 Exerceu o cargo de Presidente do Conselho Pedagógico do CED JRP, desde novembro de 2013 até a atualidade.
 
-De junho de 2001 a 2008, exerceu o cargo de Assessora de Direção no CED D. Nuno Alvares Pereira.
+De junho de 2001 a 2008, exerceu o cargo de Assessora de Direção no [nome].
 
 Entre 2006 e 2007, integrou a Equipa RIS (Criação do Novo Modelo de rede de Intervenção Social, na CPL, I. P.).
 
@@ -117,7 +119,7 @@ Entre 1996 e 1998, exerceu o cargo de Coordenadora de Estágio junto da Escola S
 
 Ingressou no mapa de pessoal da CPL, I. P., em maio de 1992.
 
-Inicia funções docentes no CED D. Maria Pia, em setembro de 1989.
+Inicia funções docentes no [nome], em setembro de 1989.
 
 03/04/2024. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 

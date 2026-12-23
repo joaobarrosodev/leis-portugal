@@ -91,7 +91,7 @@ RELATÓRIO
 
 1. Nos presentes autos de fiscalização concreta da constitucionalidade o Tribunal Judicial da Comarca de Leiria proferiu a seguinte decisão, datada de 31 de Maio de 2006:
 
-“--- HOSPITAL A., S.A., com sede na Rua ..., Leiria, intentou a presente acção declarativa de condenação, com processo sumário, contra B., residente na Rua ..., Marinha Pequena, Marinha Grande, pedindo a condenação do réu no pagamento da quantia de €:4.865,23, acrescida de €: 322,71 de juros de mora já vencidos e dos vincendos à taxa legal, desde a citação até efectivo embolso. -----
+“--- HOSPITAL A., S.A., com sede na Rua ..., Leiria, intentou a presente acção declarativa de condenação, com processo sumário, contra B., residente na [morada] réu no pagamento da quantia de €:4.865,23, acrescida de €: 322,71 de juros de mora já vencidos e dos vincendos à taxa legal, desde a citação até efectivo embolso. -----
 
 --- Para tanto alegou, em síntese, que no dia 15 de Maio de 2001 o réu deu entrada no seu serviço de urgências para aí receber tratamento médico, tendo ficado internado até ao dia 22 de Maio de 2001, pelo facto de naquele dia e em circunstâncias desconhecidas, ter sofrido diversas lesões. -----
 

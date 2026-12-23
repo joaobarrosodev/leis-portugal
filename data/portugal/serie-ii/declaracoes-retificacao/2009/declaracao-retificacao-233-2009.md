@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 233/2009
 
 Para os devidos efeitos se rectifica o aviso deste Município publicado com o n.º 30551/2008 no Diário da República n.º 250, 2.ª Série de 29 de Dezembro, referente a reclassificação de funcionários.
 
-Assim , onde se lê. "... António José Rijo Bagorro..."deve ler-se. "...António Joaquim Rijo Bagorro...".
+Assim , onde se lê. "... [nome]..."deve ler-se. "...[nome]...".
 
-Onde se lê. "...Rui Manuel Tavares Pinheiro, com a categoria de Cantoneiro de Vias Municipais, escalão 3, índice 155, para a categoria de Cantoneiro de Limpeza, escalão 2, índice 165..."
+Onde se lê. "...[nome], com a categoria de Cantoneiro de Vias Municipais, escalão 3, índice 155, para a categoria de Cantoneiro de Limpeza, escalão 2, índice 165..."
 
-Deve ler-se "...Rui Manuel Tavares Pinheiro, com a categoria de Cantoneiro de Vias Municipais, escalão 3, índice 155, para a categoria de Cantoneiro de Limpeza, escalão 1, índice 155...".
+Deve ler-se "...[nome], com a categoria de Cantoneiro de Vias Municipais, escalão 3, índice 155, para a categoria de Cantoneiro de Limpeza, escalão 1, índice 155...".
 
 5 de Janeiro de 2009. - O Presidente da Câmara, Rui Manuel Maia da Silva.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 # Regulamento n.º 546/2022
 
-Nos termos e ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, conjugado com os artigos 7.º, n.os 1 e 2, alínea f) e 9.º, n.º 1, alínea f) do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, Pedro Miguel Tadeu Costa, Presidente da Junta de Freguesia de Campo de Ourique, torna público, ao abrigo da competência que lhe confere a alínea h), do n.º 1 do artigo 16.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia de Freguesia de Campo de Ourique, em sessão ordinária de 20 de dezembro de 2021, deliberou aprovar, após consulta pública, o Regulamento de Fundo Social da Junta de Freguesia de Campo de Ourique, o qual entra em vigor no 5.º dia seguinte à publicação do presente aviso no Diário da República.
+Nos termos e ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, conjugado com os artigos 7.º, n.os 1 e 2, alínea f) e 9.º, n.º 1, alínea f) do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, [nome], Presidente da Junta de Freguesia de Campo de Ourique, torna público, ao abrigo da competência que lhe confere a alínea h), do n.º 1 do artigo 16.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia de Freguesia de Campo de Ourique, em sessão ordinária de 20 de dezembro de 2021, deliberou aprovar, após consulta pública, o Regulamento de Fundo Social da Junta de Freguesia de Campo de Ourique, o qual entra em vigor no 5.º dia seguinte à publicação do presente aviso no Diário da República.
 
 16 de maio de 2022. - O Presidente da Junta de Freguesia de Campo de Ourique, Pedro Miguel Tadeu Costa.
 

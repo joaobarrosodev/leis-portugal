@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1664/2006
 
-Por deliberação de 6 de Setembro de 2006 do conselho de administração do Centro Hospitalar de Lisboa (Zona Central), foi autorizada a licença sem vencimento de longa duração a Arnaldo Manuel Rodrigues Conceição, enfermeiro graduado do quadro do Centro Hospitalar de Lisboa (Zona Central), com efeitos a 4 de Outubro de 2006, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Não carece de declaração prévia de conformidade do Tribunal de Contas.)
+Por deliberação de 6 de Setembro de 2006 do conselho de administração do Centro Hospitalar de Lisboa (Zona Central), foi autorizada a licença sem vencimento de longa duração a [nome], enfermeiro graduado do quadro do Centro Hospitalar de Lisboa (Zona Central), com efeitos a 4 de Outubro de 2006, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Não carece de declaração prévia de conformidade do Tribunal de Contas.)
 
 25 de Outubro de 2006. - O Director de Serviços, Inácio Oliveira.

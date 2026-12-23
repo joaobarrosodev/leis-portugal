@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 439/2002 (2.ª série)
 
-Portaria n.º 439/2002 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 33.º, 35.º, n.º 2, alínea c), 39.º, n.os 1 e 2, e 67.º, n.º 3, do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de mérito militar de 3.ª classe o tenente de infantaria Pedro Miguel Macedo Pinto Garcia Lopes.
+Portaria n.º 439/2002 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 33.º, 35.º, n.º 2, alínea c), 39.º, n.os 1 e 2, e 67.º, n.º 3, do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de mérito militar de 3.ª classe o tenente de infantaria [nome].
 
 8 de Fevereiro de 2002. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general.

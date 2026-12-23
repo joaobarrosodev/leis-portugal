@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Edital n.º 152/2002 (2.ª série) - AP. - Aristides Lourenço Sécio, presidente da Câmara Municipal do concelho do Cadaval:
 
-Torna público, nos termos e para efeitos do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, alterado pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, articulado com o artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que, durante o período de 60 dias a contar da data da publicação no Diário da República, é submetido a discussão pública, o pedido apresentado em nome de Maria das Mercês Ribeiro Martins Gonçalves e outros, referente a uma operação de loteamento n.º 103/2001.
+Torna público, nos termos e para efeitos do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, alterado pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, articulado com o artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que, durante o período de 60 dias a contar da data da publicação no Diário da República, é submetido a discussão pública, o pedido apresentado em nome de [nome] e outros, referente a uma operação de loteamento n.º 103/2001.
 
 Durante este período poderão os interessados consultar o mencionado projecto, na Divisão de Obras Particulares e Gestão Urbanística, sita nos Paços do Concelho, e sobre ele serem formuladas as sugestões que se entendam e que deverão ser dirigidas ao presidente da Câmara.
 

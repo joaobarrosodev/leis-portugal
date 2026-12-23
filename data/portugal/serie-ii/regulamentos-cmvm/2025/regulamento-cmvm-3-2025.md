@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1628,11 +1630,11 @@ Tipologia do investimento (Campo 4): Campo de preenchimento obrigatório que ide
 
 Identificação do mercado (Campo 5): Campo de preenchimento obrigatório que identifica o mercado onde se realizam as operações, sendo preenchido com:
 
-“EL”, para preçários dos serviços relacionados com operações do mercado Euronext Lisbon;
+“EL”, para preçários dos serviços relacionados com operações do mercado [nome];
 
 “ER”, para preçários dos serviços relacionados com operações dos mercados
 
-Euronext, exceto o Euronext Lisbon;
+Euronext, exceto o [nome];
 
 “US”, para preçários dos serviços relacionados com operações dos mercados norte-americanos, designadamente, NYSE e NASDAQ;
 

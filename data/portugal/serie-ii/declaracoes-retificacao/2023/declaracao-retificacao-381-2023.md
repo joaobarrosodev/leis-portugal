@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 381/2023
 
-Por ter saído com inexatidão a publicação do [Despacho (extrato) n.º 3718/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/3718-2023-210543476) no Diário da República, 2.ª série, n.º 59, de 23 de março de 2023, a p. 104, retifica-se que onde se lê «Andreia Daniel da Costa Oliveira» deve ler-se «Andreia Daniela da Costa Oliveira».
+Por ter saído com inexatidão a publicação do [Despacho (extrato) n.º 3718/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/3718-2023-210543476) no Diário da República, 2.ª série, n.º 59, de 23 de março de 2023, a p. 104, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 3 de maio de 2023. - A Diretora da Direção de Serviços de Gestão e Administração de Pessoal, Eugénia Simões Silva.
 

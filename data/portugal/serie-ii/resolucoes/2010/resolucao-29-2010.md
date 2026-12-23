@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,12 +106,12 @@ Assim:
 
 Nos termos da alínea c) do n.º 1 e do n.º 5 do artigo 3.º e do artigo 5.º da [Lei n.º 108/91](https://diariodarepublica.pt/dr/detalhe/lei/108-1991-674430), de 17 de Agosto, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar como representante suplente do Governo no Conselho Económico e Social o engenheiro Mário Pedro Alcario Salgueiro Grácio, director-geral da Agência Portuguesa do Ambiente, substituindo a designação do Prof. Doutor António Nuno Fernandes Gonçalves Henriques, operada pela resolução n.º 11/2010, de 3 de Maio.
+1 - Designar como representante suplente do Governo no Conselho Económico e Social o engenheiro Mário Pedro Alcario Salgueiro Grácio, director-geral da Agência Portuguesa do Ambiente, substituindo a designação do Prof. [nome], operada pela resolução n.º 11/2010, de 3 de Maio.
 
 2 - Determinar que a presente resolução produz efeitos desde a data da sua aprovação.
 
 21 de Outubro de 2010. - O Primeiro-Ministro, José Sócrates
 
-Carvalho Pinto de Sousa.
+[nome].
 
 27592010

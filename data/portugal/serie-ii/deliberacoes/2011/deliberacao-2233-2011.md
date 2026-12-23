@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,29 +133,29 @@ Em conformidade com o previsto nos artigos 35.º a 37.º do Código do Procedime
 
 1 - Delegar nos dirigentes do IFAP a seguir discriminados:
 
-João Pedro Soares Bandeira Silva Veloso, Director do Gabinete de Planeamento e Relações Comunitárias;
+[nome], Director do Gabinete de Planeamento e Relações Comunitárias;
 
-Henrique Manuel dos Santos Ramos Vicente, Director do Gabinete de Auditoria;
+[nome], Director do Gabinete de Auditoria;
 
-João Carlos Lopes Pinto, Director do Gabinete de Inovação e Qualidade;
+[nome], Director do Gabinete de Inovação e Qualidade;
 
-José Manuel Brites Sanches Salvado, Chefe da Unidade do Fundo Florestal Permanente;
+[nome], Chefe da Unidade do Fundo Florestal Permanente;
 
-Marlene Rocha Diniz, Directora do Departamento de Ajudas Directas;
+[nome], Directora do Departamento de Ajudas Directas;
 
-Maria do Rosário Gama Martins dos Santos de Sousa Sequeira, Directora do Departamento de Apoios ao Investimento;
+[nome], Directora do Departamento de Apoios ao Investimento;
 
-Sandra Marina Azevedo Ferreira Barata Vicente de Garcia, Directora do Departamento de Controlo;
+[nome], Directora do Departamento de Controlo;
 
-Fausto Manuel das Neves Portugal, Director do Departamento de Sistemas de Informação;
+[nome], Director do Departamento de Sistemas de Informação;
 
-Lélio Simões Guerreiro Amado, Director do Departamento Financeiro;
+[nome], Director do Departamento Financeiro;
 
-Abel Costa Bravo, Director do Departamento Jurídico e de Devedores;
+[nome], Director do Departamento Jurídico e de Devedores;
 
-Maria José Dias da Silva Formosinho, Directora do Departamento de Administração Geral e Recursos Humanos;
+[nome], Directora do Departamento de Administração Geral e Recursos Humanos;
 
-João Avelino Gonçalves Baptista, Director do Departamento de Apoios Comunitários na Região Autónoma da Madeira;
+[nome], Director do Departamento de Apoios Comunitários na Região Autónoma da Madeira;
 
 para aplicação no âmbito estrito das respectivas unidades orgânicas, as seguintes competências:
 
@@ -217,21 +219,21 @@ d) Realizar a audiência prévia nos termos dos artigos 100.º e seguintes do CP
 
 1.2.6 - Delegar no Director do Departamento Financeiro e para aplicação no âmbito estrito do respectivo Departamento:
 
-a) Autorizar, conjuntamente com Francisco da Conceição Motaco, ou Filipe Tiago Pereira Morais, ou José Carlos Ferreira Correia, cancelamentos de hipotecas e outras garantias a favor do IFAP, bem como a emissão de declarações de liquidação de dívida e de termos de autenticação de documentos, nos termos do Código do Notariado;
+a) Autorizar, conjuntamente com [nome], ou [nome], ou [nome], cancelamentos de hipotecas e outras garantias a favor do IFAP, bem como a emissão de declarações de liquidação de dívida e de termos de autenticação de documentos, nos termos do Código do Notariado;
 
-b) Assinar, conjuntamente com José Carlos Ferreira Correia ou Francisco da Conceição Motaco, credenciais ao abrigo do protocolo do acordo relativo ao crédito "PAR";
+b) Assinar, conjuntamente com [nome] ou [nome], credenciais ao abrigo do protocolo do acordo relativo ao crédito "PAR";
 
-c) Autorizar, conjuntamente com José Carlos Ferreira Correia ou Francisco da Conceição Motaco, pedidos de mutuários de crédito PAR para reembolsos antecipados, desde que assegurado o cumprimento das condições fixadas na Resolução do Conselho de Ministros n.º 245/80, de 03 de Julho (Diário da República, 1.ª série, n.º 159, de 12/07/1980);
+c) Autorizar, conjuntamente com [nome] ou [nome], pedidos de mutuários de crédito PAR para reembolsos antecipados, desde que assegurado o cumprimento das condições fixadas na Resolução do Conselho de Ministros n.º 245/80, de 03 de Julho (Diário da República, 1.ª série, n.º 159, de 12/07/1980);
 
-d) Movimentar as contas de depósitos à ordem, em nome do IFAP, para sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar tudo o necessário ao mencionado fim de movimentação das contas, conjuntamente com Fernando José Ribeiro Correia, Francisco da Conceição Motaco e Virgílio Neves da Silva, de acordo com as seguintes regras:
+d) Movimentar as contas de depósitos à ordem, em nome do IFAP, para sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar tudo o necessário ao mencionado fim de movimentação das contas, conjuntamente com [nome], [nome], de acordo com as seguintes regras:
 
 d.1) Assinatura, por dois elementos referidos em d), para valor igual ou inferior a (euro) 15.000,00, inclusive;
 
-d.2) Assinatura, por dois elementos, sendo um obrigatoriamente Lélio Simões Guerreiro Amado e o outro algum dos referidos em d), para valor igual ou inferior a (euro) 50.000,00, inclusive;
+d.2) Assinatura, por dois elementos, sendo um obrigatoriamente [nome] e o outro algum dos referidos em d), para valor igual ou inferior a (euro) 50.000,00, inclusive;
 
-d.3) Assinatura, por Lélio Simões Guerreiro Amado e um membro o Conselho Directivo, de cheques ou ordens de transferência de valor superior a (euro) 50.000,00;
+d.3) Assinatura, por [nome] e um membro o Conselho Directivo, de cheques ou ordens de transferência de valor superior a (euro) 50.000,00;
 
-e) Actuação, conjuntamente com Francisco da Conceição Motaco ou José Carlos Ferreira Correia ou Virgílio Neves da Silva, em situações de débitos ou de créditos de bonificações, de débitos e de créditos de operações ao abrigo dos apoios ao sector primário e assinatura da correspondência corrente de natureza equivalente à referida na alínea e) do ponto 1.1 relacionada com todos estes actos;
+e) Actuação, conjuntamente com [nome] ou [nome] ou [nome], em situações de débitos ou de créditos de bonificações, de débitos e de créditos de operações ao abrigo dos apoios ao sector primário e assinatura da correspondência corrente de natureza equivalente à referida na alínea e) do ponto 1.1 relacionada com todos estes actos;
 
 f) Autorizar despesas, pagamentos e outorgar ou denunciar contratos de aquisição de bens e de serviços necessários ao funcionamento do IFAP, de valor igual ou inferior a (euro) 5.000,00;
 
@@ -307,11 +309,11 @@ j) Em matéria de recursos humanos, assinar todos os actos com publicação obri
 
 1.2.9 - Delegar no Director do Departamento de Apoios Comunitários na Região Autónoma da Madeira e para aplicação no âmbito estrito do respectivo Departamento:
 
-a) Movimentar a conta de depósitos à ordem, em nome do IFAP, aberta no Funchal, para sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar todos os actos necessários ao mencionado fim de movimentação da referida conta, conjuntamente com Maria José Andrade Abreu e Duarte Sérgio Gaspar Vasconcelos, de acordo com as seguintes regras:
+a) Movimentar a conta de depósitos à ordem, em nome do IFAP, aberta no Funchal, para sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar todos os actos necessários ao mencionado fim de movimentação da referida conta, conjuntamente com [nome], de acordo com as seguintes regras:
 
 a.1) Assinatura, por dois elementos referidos em a), de valor igual ou inferior a (euro)1.000,00, inclusive;
 
-a.2) Assinatura conjunta, por um dos elementos referidos em a), sendo a outra obrigatoriamente a de João Avelino Gonçalves Baptista, de valor superior a (euro) 1.000,00;
+a.2) Assinatura conjunta, por um dos elementos referidos em a), sendo a outra obrigatoriamente a de [nome], de valor superior a (euro) 1.000,00;
 
 b) Representar o IFAP, em todos os actos que respeitem ao condomínio, relativamente às fracções em que estejam instalados os serviços regionais;
 
@@ -321,33 +323,33 @@ d) Realizar a audiência prévia nos termos dos artigos 100.º e seguintes do CP
 
 2 - Designar os substitutos dos dirigentes do IFAP, I. P.:
 
-O Director do Gabinete de Planeamento e Relações Comunitárias (João Pedro Soares Bandeira Silva Veloso) será substituído nas suas ausências e impedimentos por Paulo Jorge Ferreira Lafuente de Oliveira;
+O Director do Gabinete de Planeamento e Relações Comunitárias ([nome]) será substituído nas suas ausências e impedimentos por [nome];
 
-O Director do Gabinete de Auditoria (Henrique Manuel dos Santos Ramos Vicente) será substituído nas suas ausências e impedimentos por Maria Margarida Quintela Ribeiro Andrade;
+O Director do Gabinete de Auditoria ([nome]) será substituído nas suas ausências e impedimentos por [nome];
 
-O Director do Gabinete de Inovação e Qualidade (João Carlos Lopes Pinto) será substituído nas suas ausências e impedimentos por António Luís Nobre Anastácio;
+O Director do Gabinete de Inovação e Qualidade ([nome]) será substituído nas suas ausências e impedimentos por [nome];
 
-O Chefe da Unidade do Fundo Florestal Permanente (José Manuel Brites Sanches Salvado) será substituído nas suas ausências e impedimentos por Susana Isabel Afonso Capote Fernandes Lopes;
+O Chefe da Unidade do Fundo Florestal Permanente ([nome]) será substituído nas suas ausências e impedimentos por [nome];
 
-A Directora do Departamento de Ajudas Directas (Marlene Rocha Diniz) será substituída nas suas ausências e impedimentos por Maria de Fátima Lisboa Leitão;
+A Directora do Departamento de Ajudas Directas ([nome]) será substituída nas suas ausências e impedimentos por [nome];
 
-A Directora do Departamento de Apoios ao Investimento (Maria do Rosário Gama Martins dos Santos de Sousa Sequeira) será substituída nas suas ausências e impedimentos por António Moita Brites;
+A Directora do Departamento de Apoios ao Investimento ([nome]) será substituída nas suas ausências e impedimentos por [nome];
 
-A Directora do Departamento de Controlo (Sandra Marina Azevedo Ferreira Barata Vicente de Garcia) será substituída nas suas ausências e impedimentos por André Manuel Delfim Padrão da Silva Ferrão;
+A Directora do Departamento de Controlo ([nome]) será substituída nas suas ausências e impedimentos por [nome];
 
-O Director do Departamento de Sistemas de Informação (Fausto Manuel das Neves Portugal) será substituído nas suas ausências e impedimentos por Jorge Alexandre Bandeira Guerreiro;
+O Director do Departamento de Sistemas de Informação ([nome]) será substituído nas suas ausências e impedimentos por [nome];
 
-O Director do Departamento Financeiro (Lélio Simões Guerreiro Amado) será substituído nas suas ausências e impedimentos por Fernando José Ribeiro Correia;
+O Director do Departamento Financeiro ([nome]) será substituído nas suas ausências e impedimentos por [nome];
 
-O Director do Departamento Jurídico e de Devedores (Abel da Costa Bravo) será substituído nas suas ausências e impedimentos por Sandra Maria Sousa de Almeida;
+O Director do Departamento Jurídico e de Devedores ([nome]) será substituído nas suas ausências e impedimentos por [nome];
 
-A Directora do Departamento de Administração Geral e Recursos Humanos (Maria José Dias da Silva Formosinho) será substituída nas suas ausências e impedimentos por Carlos Américo dos Santos Pestana Trindade;
+A Directora do Departamento de Administração Geral e Recursos Humanos ([nome]) será substituída nas suas ausências e impedimentos por [nome];
 
-O Director do Departamento de Apoios Comunitários na Região Autónoma da Madeira (João Avelino Gonçalves Baptista) será substituído nas suas ausências e impedimentos por Maria José Abreu.
+O Director do Departamento de Apoios Comunitários na Região Autónoma da Madeira ([nome]) será substituído nas suas ausências e impedimentos por [nome].
 
 3 - Que mediante proposta ao Conselho Directivo, dos dirigentes mencionados no ponto 1, as competências objecto da presente delegação possam ser subdelegadas.
 
-4 - Delegar na Secretária do Conselho Directivo, Isabel Maria da Mota Veiga e Neta as seguintes competências específicas:
+4 - Delegar na Secretária do Conselho Directivo, [nome] as seguintes competências específicas:
 
 a) Assinar as Deliberações tomadas em reunião do Conselho Directivo e dirigidas aos diferentes órgãos do Instituto, bem como a correspondência, na sequência de instruções directamente emanadas pelo Conselho Directivo;
 

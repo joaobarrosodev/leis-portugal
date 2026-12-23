@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41699-1958-353125
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41699-1958-353125
+  content_url: https://files.diariodarepublica.pt/1s/1958/06/13800/05370538.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:06:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dfa72a9266bfeefb9dee71dcf101d46793b49fa14bcd1f9f0dd4b0c59fcf3cd3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:06:03Z'
+  checked_at: '2026-12-23T14:49:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41699
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/13800/05370538.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/13800/05370538.pdf)
+
+Considerando o estabelecido no artigo 1.º do Decreto n.º 35 993, de 24 de Dezembro de 1945;
+
+- Considerando o preceituado no artigo 6.º do Decreto n.º 38 678, de 17 de Março de 1952;
+
+Tendo em vista a justiça que assiste na actualização das remunerações fixadas para o Estado da Índia, por aquele primeiro decreto, quanto ao serviço de exames de admissão aos liceus e serviço de exames liceais respeitantes aos alunos externos;
+
+Atendendo ao que o Governo-Geral do Estado da Índia e o Governo da província da Guiné representaram;
+
+Ouvido o Conselho Ultramarino;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º O serviço de exames de admissão aos liceus e o serviço de exames liceais respeitante aos alunos externos serão remunerados, nos liceus do Estado da Índia e da Guiné Portuguesa, nos termos seguintes:
+
+A) Exames de admissão aos liceus:
+
+a) Por cada prova escrita receberá o professor classificador a gratificação de 68;
+
+b) Por cada prova oral receberá o professor que fizer o interrogatório a pratificação de 88; c) Por cada candidato cujas provas forem classificadas receberá o reitor, como presidente do júri único a que se refere o § 1.º do artigo 4.º do Decreto n.º 34 646, de 4 de Junho de 1945, a gratificação de 68.
+
+B) Exames liceais:
+
+a) Por cada prova escrita ou prática receberá o professor classificador a gratificação de 8$; b) Por cada prova oral receberá o professor que fizer o interrogatório a gratificação de 128. Art. 2.º Os professores a que se refere o n.º 1 do artigo 543.º do Decreto n.º 36 508, de 17 de Setembro de 1947, com a redacção dada, para o Estado da Índia, pela Portaria n.º 12238, de 9 de Janeiro de 1948, e pura a província da Guiné pela Portaria n.º 16 681, de 25 de Abril de 1958, receberão por cada recurso em que emitirem parecer a gratificação de 508.
+
+Art. 3.” As gratificações mensais a abonar ao pessoal do Liceu Honório Barreto, criado pelo Decreto-Lei n.º 41 588, de 14 de Março de 1958, serão as seguintes: ao vice-reitor, 5008; ao secretário, 5008; aos directores de ciclo, durante o ano lectivo, 3008; aos directores de instalações, durante o ano lectivo, 2008; aos auxiliares de instalações, 100%, e ao chefe do pessoal menor, 1008. '
+
+Art. 4.º São autorizados o governador-geral do Estado da Índia e o governador da província da Guiné a abrir, observadas as disposições legais aplicáveis, os créditos especiais necessários para suportar os encargos criados pelo presente decreto, servindo de contrapartida disponibilidades ou recursos orçamentais.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Junho de 1958. — Francisco Hrcino Craverro Lores — Antónão de Oliveira Salgzar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim. Oficial do Tistado da Índia e da Guiné. — R. Ventura.

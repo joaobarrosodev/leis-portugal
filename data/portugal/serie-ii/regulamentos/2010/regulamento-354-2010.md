@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,25 +110,25 @@ validation:
 
 # Regulamento n.º 354/2010
 
-"Joaquim Carlos Dias Valente, Presidente da Câmara Municipal da Guarda, ao abrigo da competência constante da alínea v) do n.º 1 do artigo 68.º e para os efeitos do estatuido no n.º 1 do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pelas Leis n.os [5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro e [67/2007](https://diariodarepublica.pt/dr/detalhe/lei/67-2007-628004), de 31 de Dezembro, doravante designada LAL, torna público que por deliberação da Assembleia Municipal da Guarda de 26 de Fevereiro de 2010, foi aprovado, ao abrigo da alínea a) do n.º 2 do artigo 53.º da LAL, das als. d) e e) do n.º 1 do artigo 13.º, da alínea f) do n.º 2 do artigo 19.º e da alínea a) do n.º 1 do artigo 20.º todas da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, o Regulamento da Biblioteca Municipal Eduardo Lourenço.
+"Joaquim Carlos Dias Valente, Presidente da Câmara Municipal da Guarda, ao abrigo da competência constante da alínea v) do n.º 1 do artigo 68.º e para os efeitos do estatuido no n.º 1 do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pelas Leis n.os [5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro e [67/2007](https://diariodarepublica.pt/dr/detalhe/lei/67-2007-628004), de 31 de Dezembro, doravante designada LAL, torna público que por deliberação da Assembleia Municipal da Guarda de 26 de Fevereiro de 2010, foi aprovado, ao abrigo da alínea a) do n.º 2 do artigo 53.º da LAL, das als. d) e e) do n.º 1 do artigo 13.º, da alínea f) do n.º 2 do artigo 19.º e da alínea a) do n.º 1 do artigo 20.º todas da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, o Regulamento da Biblioteca Municipal Eduardo [nome].
 
 Mais se informa que a Câmara Municipal da Guarda deliberou sobre o projecto de regulamento, na sua Reunião de 22 de Setembro de 2009, justificando-se ainda o presente Regulamento face aos objectivos enunciados no seu artigo 2.º
 
 Assim, torna-se público o Regulamento acima referido que se publica na globalidade integrando o presente Aviso para todos os efeitos legais, encontrando-se também disponível na página www.mun-guarda.pt."
 
-Regulamento da Biblioteca Municipal Eduardo Lourenço, da Guarda
+Regulamento da Biblioteca Municipal Eduardo [nome], da Guarda
 
 ### CAPÍTULO I — Âmbito e estrutura
 
 ###### Artigo 1.º — Definição
 
-A Biblioteca Municipal Eduardo Lourenço é um serviço público, que tem como finalidade facilitar o acesso à informação, cultura, educação e lazer, regendo-se o seu funcionamento pelas normas definidas no presente regulamento.
+A Biblioteca Municipal Eduardo [nome] é um serviço público, que tem como finalidade facilitar o acesso à informação, cultura, educação e lazer, regendo-se o seu funcionamento pelas normas definidas no presente regulamento.
 
 ###### Artigo 2.º — Objectivos gerais
 
-1 - São objectivos gerais da Biblioteca Municipal Eduardo Lourenço contribuir para o pleno desenvolvimento de valores humanos fundamentais e o exercício dos direitos democráticos e de cidadania. Assim, proporciona o livre acesso à cultura e à informação a todos os munícipes, independentemente das suas idades, sexos, raças, níveis culturais, credos religiosos ou opções políticas. Para isso facilita o acesso da população ao uso de equipamentos de tecnologias de informação e comunicação, à consulta/leitura de livros, periódicos, documentos audiovisuais, multimédia e electrónicos, adquirindo-os, organizando-os e disponibilizando-os para, deste modo, dar resposta às necessidades de informação, cultura, lazer e educação permanente das pessoas, no pleno respeito pela diversidade de gostos e escolhas, segundo os princípios definidos pelo Manifesto da UNESCO para as Bibliotecas Públicas.
+1 - São objectivos gerais da Biblioteca Municipal Eduardo [nome] contribuir para o pleno desenvolvimento de valores humanos fundamentais e o exercício dos direitos democráticos e de cidadania. Assim, proporciona o livre acesso à cultura e à informação a todos os munícipes, independentemente das suas idades, sexos, raças, níveis culturais, credos religiosos ou opções políticas. Para isso facilita o acesso da população ao uso de equipamentos de tecnologias de informação e comunicação, à consulta/leitura de livros, periódicos, documentos audiovisuais, multimédia e electrónicos, adquirindo-os, organizando-os e disponibilizando-os para, deste modo, dar resposta às necessidades de informação, cultura, lazer e educação permanente das pessoas, no pleno respeito pela diversidade de gostos e escolhas, segundo os princípios definidos pelo Manifesto da UNESCO para as Bibliotecas Públicas.
 
-2 - Para atingir estes objectivos são atribuídas à Biblioteca Municipal Eduardo Lourenço as seguintes funções:
+2 - Para atingir estes objectivos são atribuídas à Biblioteca Municipal Eduardo [nome] as seguintes funções:
 
 a) Difundir informação útil e actualizada, em diversos suportes, recorrendo à utilização das novas tecnologias.
 
@@ -150,7 +152,7 @@ j) Respeitar os princípios do Manifesto da UNESCO para a Leitura Pública.
 
 ###### Artigo 3.º — Actividades
 
-Com vista à concretização dos seus objectivos gerais, a Biblioteca Municipal Eduardo Lourenço, também designada neste documento por BMEL, desenvolverá diversas actividades preferencialmente integradas nestes objectivos, podendo no entanto abrir os seus espaços a outras desde que não concorrentes com as seguintes:
+Com vista à concretização dos seus objectivos gerais, a Biblioteca Municipal Eduardo [nome], também designada neste documento por BMEL, desenvolverá diversas actividades preferencialmente integradas nestes objectivos, podendo no entanto abrir os seus espaços a outras desde que não concorrentes com as seguintes:
 
 a) Actualização permanente dos recursos informativos e tecnológicos, bem como do fundo documental, de forma a que possam satisfazer as necessidades e expectativas dos utilizadores.
 
@@ -172,7 +174,7 @@ a) Acesso público
 
 a) Átrio - zona de recepção e acolhimento por excelência, onde se concentra todo o movimento de entrada e saída do edifício. É dotado de um balcão de atendimento onde, para além de funcionar o Serviço de Informação e Referência, se centra o serviço de Empréstimo Domiciliário da BMEL. Disponibiliza ainda um espaço informal de leitura com sofás e mesas de apoio e ainda espaço para pequenas exposições temáticas.
 
-b) Sala de Adultos com o nome "Nau de Ícaro"- espaço dotado de livros, publicações periódicas e computadores para consulta de CD-ROM's, DVD's e acesso à INTERNET, audição e visionamento de vídeos e CD's, e ainda sistema de som para audição de música, com uso de auscultadores. Esta sala tem uma zona destinada ao fundo bibliográfico oferecido pelo Professor Doutor Eduardo Lourenço.
+b) Sala de Adultos com o nome "[nome]"- espaço dotado de livros, publicações periódicas e computadores para consulta de CD-ROM's, DVD's e acesso à INTERNET, audição e visionamento de vídeos e CD's, e ainda sistema de som para audição de música, com uso de auscultadores. Esta sala tem uma zona destinada ao fundo bibliográfico oferecido pelo Professor Doutor [nome].
 
 c) Sala Infanto-Juvenil com o nome "Nós como futuro"- espaço dotado de bibliografia, publicações periódicas, computadores para consulta de CD's, CD-ROM's, DVD's e acesso à INTERNET, audição e visionamento de vídeos, e equipamento apropriado à idade, com especial atenção para a Sala do Conto destinada a actividades de animação da leitura.
 
@@ -230,7 +232,7 @@ d) Depósito - espaço destinado ao armazenamento e arrumação de publicações
 
 5 - Os documentos estão dispostos nas estantes por assuntos, segundo a CDU - Classificação Decimal Universal.
 
-6 - As etiquetas com a CDU - Classificação Decimal Universal têm uma barra colorida de acordo com as 9 classes: 0 Generalidades - azul claro, 1 Filosofia - salmão, 2 Religião - violeta, 3 Ciências Sociais - amarelo, 5 Ciências Exactas - verde claro, 6 Medicina e Ciências aplicadas - cinza, 7 Artes e Desporto - rosa, 8 Literatura e Linguística - azul escuro, 9 História e Geografia - cor de laranja e ainda o Fundo Eduardo Lourenço - verde escuro e o Fundo Local - vermelho.
+6 - As etiquetas com a CDU - Classificação Decimal Universal têm uma barra colorida de acordo com as 9 classes: 0 Generalidades - azul claro, 1 Filosofia - salmão, 2 Religião - violeta, 3 Ciências Sociais - amarelo, 5 Ciências Exactas - verde claro, 6 Medicina e Ciências aplicadas - cinza, 7 Artes e Desporto - rosa, 8 Literatura e Linguística - azul escuro, 9 História e Geografia - cor de laranja e ainda o Fundo [nome] - verde escuro e o Fundo Local - vermelho.
 
 7 - Os livros e outros documentos retirados das estantes para consulta, devem ser deixados sobre as mesas para posterior contagem estatística e arrumação.
 
@@ -280,7 +282,7 @@ d) Depósito - espaço destinado ao armazenamento e arrumação de publicações
 
 6 - São aceites devoluções de documentos por outros que não o utilizador requisitante, ainda que a este continue a caber a responsabilidade de tal acto, pressupondo-se que isso ocorre com o seu conhecimento e autorização.
 
-7 - Estão disponíveis para empréstimo domiciliário todos os documentos, com excepção das obras de referência (dicionários, enciclopédias, etc.), publicações periódicas, obras raras ou em mau estado de conservação, Fundo Antigo, Fundo local, Fundo Eduardo Lourenço e outras obras devidamente identificadas com um sinal de cor vermelha junto à etiqueta da cota.
+7 - Estão disponíveis para empréstimo domiciliário todos os documentos, com excepção das obras de referência (dicionários, enciclopédias, etc.), publicações periódicas, obras raras ou em mau estado de conservação, Fundo Antigo, Fundo local, Fundo [nome] e outras obras devidamente identificadas com um sinal de cor vermelha junto à etiqueta da cota.
 
 8 - O leitor deverá consultar a base bibliográfica para saber se o documento que pretende requisitar está disponível para empréstimo ou se o seu estado é de leitura de presença ou acesso condicionado.
 
@@ -510,7 +512,7 @@ e) Deslocar qualquer material informático instalado na sala, ou ligar aos compu
 
 2 - Cada utilizador é responsável por toda e qualquer actividade que seja efectuada com os recursos informáticos que lhe forem disponibilizados.
 
-3 - A Biblioteca Municipal Eduardo Lourenço não se responsabiliza por eventuais infracções praticadas pelos utilizadores no acesso a sites da Internet.
+3 - A Biblioteca Municipal Eduardo [nome] não se responsabiliza por eventuais infracções praticadas pelos utilizadores no acesso a sites da Internet.
 
 ###### Artigo 23.º — Penalizações por má utilização
 

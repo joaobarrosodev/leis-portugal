@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10587
 title: Autorização da CNPD n.º 14/1998
 short_title: null
-summary: JOÃO ANTº DE FIGUEIREDO TAVARES FORTUNA (REGIMED) — MEDIVITAL, base de dados, doentes
+summary: '[nome] (REGIMED) — MEDIVITAL, base de dados, doentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO ANTº DE FIGUEIREDO TAVARES FORTUNA (REGIMED)'
+- 'Entidade: [nome] (REGIMED)'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,11 +82,11 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 AUTORIZAÇÃO N° 14/ 98
-O Dr. João António de Figueiredo Tavares Fortuna, médico, veio requerer à
+O Dr. [nome], médico, veio requerer à
 Comissão Nacional de Protecção de Dados Pessoais Informatizados autorização para o funcionamento do tratamento automatizado relativo a dados de saúde dos seus doentes.
 O tratamento automatizado em causa é gerido através da aplicação MEDIVITAL, sobre o qual a Comissão se pronunciou através da Deliberação 15/97, que definiu os contornos comuns da finalidade e das condições de tratamento de dados pessoais.
 Nestes termos, de acordo com o n° 1 alínea b) do art° 8° da lei n° 10/91 de 29 de Abril, a Comissão autoriza o tratamento em causa, nos seguintes termos :
-Responsável do ficheiro: Dr. João António de Figueiredo Tavares Fortuna
+Responsável do ficheiro: Dr. [nome]
 Condições gerais
 O programa Medivital permite a informatização do registo de informações do acto médico e o interface com o Cartão Vital ( já alvo das autorizações desta Comissão n°s 15/96, 92/96 e 113/96).
 Rua de São Bento, n." 148, 3." - 1200 LISBOA — Telefones: (01) 396-62-28 - 396 61 90 - Fax: (01) 397 68 32 3928400
@@ -144,7 +144,7 @@ médico titular da aplicação. Desde que autorizados pelo médico, pessoal admi
 Abril). Os dados administrativos podem ser acedidos directamente pelo titular.
 II) A inserção de dados relativos ao estado de saúde depende de consentimento do titular, que tem que ser expresso, com conhecimento das condições de acesso e utilização, nos termos do artigo 17° n° 2 da lei n° 10/91 de 29 de Abril.
 Lisboa, em i de Fevereiro de 1998 2A 2.205
-João Alfredo M. Labescat da Silva ( Relator )
+[nome] Alfredo M. Labescat da Silva ( Relator )
 Mário Manuel Varges Gomes caler lus
 Amadeu Francisco Ribeiro Guerra
 Rua de São Bento, n." 148, 3." - 1200 LISBOA — Telefones: (01) 396 62 28 - 396 61 90 - Fax: (01) 397 68 32

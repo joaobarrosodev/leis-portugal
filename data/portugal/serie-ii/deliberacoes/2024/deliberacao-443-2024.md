@@ -4,7 +4,7 @@ id: pt:dre:859640469:por
 title: Deliberação n.º 443/2024
 short_title: null
 summary: Designa para o cargo de chefe de unidade de Ajudas Específicas do Departamento de Apoios de Mercado a licenciada
-  Ana Catarina Marques Guerreiro, em regime de comissão de serviço, pelo período de três anos.
+  [nome], em regime de comissão de serviço, pelo período de três anos.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,19 +95,19 @@ validation:
 
 1 - De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, na sua redação atual, foi aberto procedimento concursal para seleção do titular do cargo de direção intermédia de 2.º grau, de Chefe de Unidade de Ajudas Específicas do Departamento de Apoios de Mercado, previsto no n.º 2 do artigo 2.º dos Estatutos do Instituto de Financiamento da Agricultura e Pescas, I. P., aprovados pela Portaria n.º 393/2012, de 29 de novembro.
 
-2 - O referido procedimento foi publicitado e concluído de acordo com os respetivos condicionalismos e formalismos legais, tendo o Júri do concurso apresentado proposta de designação da licenciada Ana Catarina Marques Guerreiro, para o desempenho daquele cargo, com base nos factos, razões e fundamentos constantes da referida proposta, que integra o respetivo procedimento concursal.
+2 - O referido procedimento foi publicitado e concluído de acordo com os respetivos condicionalismos e formalismos legais, tendo o Júri do concurso apresentado proposta de designação da licenciada [nome], para o desempenho daquele cargo, com base nos factos, razões e fundamentos constantes da referida proposta, que integra o respetivo procedimento concursal.
 
 3 - Tendo em conta a citada proposta de designação considera-se que a candidata possui a competência técnica, a experiência profissional e a aptidão necessárias para o exercício do cargo, bem como o perfil adequado para o exercício das funções em causa.
 
-4 - Pelo exposto, o Conselho Diretivo deliberou, em 07 de março de 2024, aprovar a proposta e designar para o cargo de Chefe de Unidade de Ajudas Específicas do Departamento de Apoios de Mercado, a licenciada Ana Catarina Marques Guerreiro, em regime de comissão de serviço, pelo período de três anos, com efeitos a partir de 07 de março de 2024, nos termos dos n.os9 e 10 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, na sua redação atual, cuja nota curricular se encontra em anexo à presente deliberação.
+4 - Pelo exposto, o Conselho Diretivo deliberou, em 07 de março de 2024, aprovar a proposta e designar para o cargo de Chefe de Unidade de Ajudas Específicas do Departamento de Apoios de Mercado, a licenciada [nome], em regime de comissão de serviço, pelo período de três anos, com efeitos a partir de 07 de março de 2024, nos termos dos n.os9 e 10 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, na sua redação atual, cuja nota curricular se encontra em anexo à presente deliberação.
 
 15 de março de 2024. - O Presidente do Conselho Diretivo, Rui Manuel Costa Martinho.
 
 Dados biográficos
 
-Nome: Ana Catarina Marques Guerreiro
+Nome: [nome]
 
-Data de Nascimento/Naturalidade: 6 de janeiro de 1978, Lisboa
+Data de Nascimento/Naturalidade: [data], Lisboa
 
 Formação académica:
 

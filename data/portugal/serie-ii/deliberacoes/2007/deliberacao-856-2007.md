@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1178987:por
 title: Deliberação n.º 856/2007
 short_title: null
-summary: Transferência do motorista de ligeiros Elvo João Gonçalves Rodrigues
+summary: Transferência do motorista de ligeiros [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 856/2007
 
-Por deliberações de 20 de Dezembro de 2006 do conselho de administração da Administração Regional de Saúde do Norte e de 23 de Janeiro de 2007 do conselho directivo da Administração Regional de Saúde do Centro, I. P., foi autorizada a transferência do motorista de ligeiros Elvo João Gonçalves Rodrigues do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., Sub-Região de Saúde de Coimbra, Centro de Saúde de Norton de Matos, para o quadro de pessoal da Administração Regional de Saúde do Norte, I. P., Sub-Região de Saúde de Braga, Centro de Saúde de Fafe.
+Por deliberações de 20 de Dezembro de 2006 do conselho de administração da Administração Regional de Saúde do Norte e de 23 de Janeiro de 2007 do conselho directivo da Administração Regional de Saúde do Centro, I. P., foi autorizada a transferência do motorista de ligeiros [nome] do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., Sub-Região de Saúde de Coimbra, Centro de Saúde de Norton de Matos, para o quadro de pessoal da Administração Regional de Saúde do Norte, I. P., Sub-Região de Saúde de Braga, Centro de Saúde de Fafe.
 
 20 de Abril de 2007. - O Coordenador, José Agostinho Dias de Castro e Freitas.

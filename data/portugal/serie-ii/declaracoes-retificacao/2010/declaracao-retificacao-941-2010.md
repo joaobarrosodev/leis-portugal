@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1295245:por
 title: Declaração de Rectificação n.º 941/2010
 short_title: null
-summary: Rectifica o despacho n.º 6873/2010 - nomeação do Doutor António Carlos Luz Correia, em regime de substituição, como
-  coordenador do Núcleo de Apoio ao Conselho Universitário
+summary: Rectifica o despacho n.º 6873/2010 - nomeação do Doutor [nome], em regime de substituição, como coordenador do Núcleo
+  de Apoio ao Conselho Universitário
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Tendo sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 75, de 19 de Abril de 2010, o despacho n.º 6873/2010, procede-se à sua republicação integral, ficando o anterior despacho, em consequência, revogado.
 
-«1 - Considerando o disposto na alínea c) do n.º 1 do artigo 25.º da Lei n. 2/2004, de 15 de Janeiro, com a nova redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e face à publicação do despacho n.º 5972/2010, de 5 de Abril, que aprovou o novo Regulamento Orgânico da Reitoria da Universidade de Lisboa, o Doutor António Carlos Luz Correia cessa a comissão de serviço que vinha exercendo como coordenador do Gabinete de Avaliação, Referência e Acreditação;
+«1 - Considerando o disposto na alínea c) do n.º 1 do artigo 25.º da Lei n. 2/2004, de 15 de Janeiro, com a nova redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e face à publicação do despacho n.º 5972/2010, de 5 de Abril, que aprovou o novo Regulamento Orgânico da Reitoria da Universidade de Lisboa, o Doutor [nome] cessa a comissão de serviço que vinha exercendo como coordenador do Gabinete de Avaliação, Referência e Acreditação;
 
 2 - Considerando que a Divisão Pedagógica integra o Núcleo de Apoio ao Conselho Universitário por força da alínea a) do n.º 3 do artigo 8.º do Regulamento Orgânico da Universidade de Lisboa;
 
@@ -101,7 +103,7 @@ Tendo sido publicado com inexactidão, no Diário da República, 2.ª série, n.
 
 4 - Considerando a competência que me confere a alínea g) do n.º 1 do artigo 31.º dos Estatutos da Universidade de Lisboa, publicados no Diário da República, 2.ª serie, n.º 148, de 1 de Agosto de 2008:
 
-5 - Considerando, ainda, o disposto no artigo 27.º da supra-referida [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a nova redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, o Doutor António Carlos Luz Correia é nomeado, em regime de substituição, como coordenador do Núcleo de Apoio ao Conselho Universitário, cargo de direcção intermédia de 3.º grau, considerado o nível de responsabilidade e de complexidade das atribuições do Núcleo.
+5 - Considerando, ainda, o disposto no artigo 27.º da supra-referida [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a nova redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, o Doutor [nome] é nomeado, em regime de substituição, como coordenador do Núcleo de Apoio ao Conselho Universitário, cargo de direcção intermédia de 3.º grau, considerado o nível de responsabilidade e de complexidade das atribuições do Núcleo.
 
 6 - O presente despacho produz efeitos a 6 de Abril de 2010.»
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Ajuste directo para prestação dos serviços de fiscalização da empreitada "EB 1 VENTEIRA 1 - elaboração/execução de salas de J.I." Amadora - Abertura (proposta n.º 333/2009).
 
-No tocante ao assunto em epígrafe, foi apresentada uma proposta, subscrita pelo Sr. Vereador Gabriel Oliveira, com o seguinte teor:
+No tocante ao assunto em epígrafe, foi apresentada uma proposta, subscrita pelo Sr. [nome], com o seguinte teor:
 
 "Considerando que:
 
@@ -123,7 +125,7 @@ Delegar no referido júri, nos termos do n.º 1 do artigo 109.º, conjugado com 
 
 A presente deliberação, n.º 311/CMA/2009, foi aprovada, por unanimidade, em minuta nos termos do n.º 3 do artigo 92.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua actual redacção.
 
-Na votação não estava presente o Sr. Vereador Carlos Reis.
+Na votação não estava presente o Sr. [nome].
 
 7 de Agosto de 2009. - O Presidente da Câmara, Joaquim Moreira Raposo.
 

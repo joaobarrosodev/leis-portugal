@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ O Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P., por sua deliberação 
 
 A Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, integra o Núcleo de Documentação e Comunicação, que entre outras competências assumirá as inerentes à imagem, comunicação e à definição de uma política editorial do instituto, bem como também as relacionadas com a gestão documental, matérias de inquestionável importância nesta fase da CCDR Lisboa e Vale do Tejo, I. P.; pelo que importa dotar a mencionada unidade com o necessário e adequado chefe de equipa.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Eládio Joel da Costa Pais Gonçalves Moreira, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe de equipa do Núcleo de Documentação e Comunicação, da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe de equipa do Núcleo de Documentação e Comunicação, da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe de equipa do Núcleo de Documentação e Comunicação, da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, depois de ponderado o curriculum e desempenho do Eládio Joel da Costa Pais Gonçalves Moreira do Pós-Graduado em Digitalização da Administração Pública e licenciado em Filosofia, o Conselho Diretivo, em reunião datada de 14 de fevereiro de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo de Chefe de equipa do Núcleo de Documentação e Comunicação, da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação.
+Assim, e para o preenchimento e exercício do lugar de Chefe de equipa do Núcleo de Documentação e Comunicação, da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação, depois de ponderado o curriculum e desempenho do [nome] em Digitalização da Administração Pública e licenciado em Filosofia, o Conselho Diretivo, em reunião datada de 14 de fevereiro de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo de Chefe de equipa do Núcleo de Documentação e Comunicação, da Unidade de Comunicação, Inovação, Sistemas e Tecnologias de Informação.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
@@ -117,7 +119,7 @@ A nota curricular consta em anexo.
 
 28 de fevereiro de 2024. - A Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., Maria Teresa Mourão de Almeida.
 
-Eládio Joel da Costa Pais Gonçalves Moreira
+[nome]
 
 Habilitações académicas:
 

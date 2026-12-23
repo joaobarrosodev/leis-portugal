@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 31/2006 (2.ª série)
 
-Declaração n.º 31/2006 (2.ª série). - Declara-se que fica sem efeito a inclusão de João Martinho Marques Abaladas, barbeiro-cabeleireiro do Hospital Pulido Valente, E. P. E., no Diário da República, 2.ª série, n.º 76, de 30 de Março de 2004, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 31/2006 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], barbeiro-cabeleireiro do Hospital Pulido Valente, E. P. E., no Diário da República, 2.ª série, n.º 76, de 30 de Março de 2004, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 16 de Fevereiro de 2006. - O Administrador, Vítor Fernandes.

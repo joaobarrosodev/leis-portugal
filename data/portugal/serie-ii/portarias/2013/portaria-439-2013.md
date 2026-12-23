@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1830427:por
 title: Portaria n.º 439/2013
 short_title: null
-summary: Promoção ao posto imediato de TCOR TMAEQ Carlos Neves
+summary: Promoção ao posto imediato de TCOR TMAEQ [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais TMAEQ
 
 Coronel:
 
-TCOR TMAEQADCN 045153-D Carlos Manuel da Silva Paiva Neves DGAIED
+TCOR TMAEQADCN [número] [nome]
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do COR TMAEQ 032126-F Vítor Manuel Rebelo Caria, ocorrida em 16 de novembro de 2011. Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do COR TMAEQ [número] [nome], ocorrida em 16 de novembro de 2011. Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR.
 
 Conta a antiguidade desde 1 de outubro de 2012.
 

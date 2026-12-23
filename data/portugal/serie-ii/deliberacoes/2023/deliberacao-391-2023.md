@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ c) à prossecução das competências que estão cometidas ao Gabinete de Planea
 
 d) à realização de despesa até ao limite de cinco mil euros.
 
-2 - Na Senhora Vogal do Conselho Diretivo, Dr.ª Paula Pedro Loureiro, as competências que são legalmente atribuídas relativamente:
+2 - Na Senhora Vogal do Conselho Diretivo, Dr.ª [nome], as competências que são legalmente atribuídas relativamente:
 
 a) À prossecução das competências que estão cometidas à Direção de Serviços de Planeamento e Gestão e que se encontram definidas nos n.os 1, 2, 3, 4, e 6 do artigo 5.º do anexo à Portaria n.º 194/2012, de 20 de junho, alterada pela Portaria n.º 215/2018, de 19 de julho;
 

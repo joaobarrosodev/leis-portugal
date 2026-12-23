@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ Celebram a Câmara Municipal de Ílhavo e a Junta de Freguesia de São Salvador,
 
 1.ª outorgante - Câmara Municipal de Ílhavo, adiante designada por CMI ou por primeira outorgante, pessoa colectiva de direito público n.º 680010793, representada pelo seu presidente, engenheiro José Agostinho Ribau Esteves, que outorga em nome dela e no uso das competências que lhe são atribuídas nos termos do n.º 1 do artigo 66.º e da alínea a) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro.
 
-2.ª outorgante - Junta de Freguesia de São Salvador, adiante designada por JFSS ou por segunda outorgante, pessoa colectiva de direito público n.º 680029729 representada pelo seu presidente Rufino Manuel Martins Filipe, que nessa qualidade, outorga em nome da referida autarquia e no uso das competências que lhe são atribuídas nos termos do artigo 37.º e 38.º, n.º 1, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro.
+2.ª outorgante - Junta de Freguesia de São Salvador, adiante designada por JFSS ou por segunda outorgante, pessoa colectiva de direito público n.º [número] representada pelo seu presidente [nome], que nessa qualidade, outorga em nome da referida autarquia e no uso das competências que lhe são atribuídas nos termos do artigo 37.º e 38.º, n.º 1, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro.
 
 Ambos os outorgantes, celebram o presente protocolo, livremente e de boa fé, o qual se rege pelas seguintes cláusulas:
 
@@ -205,4 +207,4 @@ O presente protocolo entra em vigor no dia imediato ao da sua outorga.
 
 Pela primeira outorgante, o presidente da Câmara Municipal de Ílhavo. - José Agostinho Ribau Esteves.
 
-Pela segunda outorgante, o presidente da Junta de Freguesia de São Salvador. - Rufino Manuel Martins Filipe.
+Pela segunda outorgante, o presidente da Junta de Freguesia de São Salvador. - [nome].

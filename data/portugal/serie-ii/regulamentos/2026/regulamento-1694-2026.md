@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -889,7 +891,7 @@ a) Pela ocupação de terrapleno para parqueamento de embarcação, que terá se
 
 1 - Às embarcações e navios não avençados, é cobrada TUP, de acordo com o quadro seguinte:
 
-| GT Embarcação | TUP Diária (€) |
+| GT Embarcação | [nome] (€) |
 | --- | --- |
 | Até 10 GT | 1,21 € |
 | De 10,1 a 20 GT | 1,26 € |
@@ -902,7 +904,7 @@ a) Pela ocupação de terrapleno para parqueamento de embarcação, que terá se
 
 2 - Às embarcações e navios, avençadas, são devidas nos Portos, as seguintes taxas anuais:
 
-| Embarcações avençadas (CFF) | TUP Avença (€) |
+| Embarcações avençadas (CFF) | [nome] (€) |
 | --- | --- |
 | Embarcações até 9,99 m | 51,60 € |
 | Embarcações 10-15,99 m | 102,80 € |
@@ -1276,7 +1278,7 @@ Pórtico Auto Rolante
 | 1018,01 a 21,00 mQualquer boca | 238,12 € | 270,89 € |
 | 11Superior a 21,00 mQualquer boca | 314,66 € | 353,25 € |
 
-Grua Móvel (Portos de Peniche e Nazaré)
+Grua Móvel (Portos de [nome])
 
 | €/h | |
 | --- | --- |
@@ -1347,7 +1349,7 @@ Tv - Tempo total de ocupação em dias indivisíveis
 
 a) TUP - Tarifa de Uso de Porto em avença, por embarcação, nos termos do artigo 38.º;
 
-3 - Pelo estacionamento das embarcações de apoio à atividade Marítimo-Turística, em pontão específico afeto a esta atividade, é devida nos Portos de Peniche e Nazaré, a taxa anual por estadia, calculada em função da área (Comprimento Fora a Fora x Boca da Embarcação).
+3 - Pelo estacionamento das embarcações de apoio à atividade Marítimo-Turística, em pontão específico afeto a esta atividade, é devida nos Portos de [nome], a taxa anual por estadia, calculada em função da área (Comprimento Fora a Fora x Boca da Embarcação).
 
 | Área (m2) | Taxa (€) | Área (m2) | Taxa (€) | Área (m2) | Taxa (€) | Área (m2) | Taxa (€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1462,7 +1464,7 @@ Ingressos
 
 ###### Artigo 45.º — Tarifa de Utilização de Infraestruturas - Núcleo de Recreio
 
-1 - A Utilização de Infraestruturas no Núcleo de Recreio do Porto de Peniche, está sujeita às regras e procedimentos constantes no Regulamento Específico de Utilização do Núcleo de Recreio do Porto de Peniche “Marina da Ribeira”, aprovado nos termos do Alvará de Licença emitido ao Clube Naval de Peniche, enquanto este se mantiver válido e em vigor.
+1 - A Utilização de Infraestruturas no Núcleo de Recreio do Porto de Peniche, está sujeita às regras e procedimentos constantes no Regulamento Específico de Utilização do Núcleo de Recreio do Porto de Peniche “[nome]”, aprovado nos termos do Alvará de Licença emitido ao Clube Naval de Peniche, enquanto este se mantiver válido e em vigor.
 
 2 - Às embarcações estacionadas, pela gestão de resíduos, é devida a taxa de 9,50 €/ano.
 
@@ -1769,7 +1771,7 @@ Tarifa de Serviços Diversos e Especiais
 
 | Fornecimento de Água Potável | Instalações | Embarcações | |
 | --- | --- | --- | --- |
-| Variável (€/m3) | Nazaré a) | 2,04 € | 3,07 € |
+| Variável (€/m3) | [nome] a) | 2,04 € | 3,07 € |
 | Peniche | 1,99 € | 2,90 € | |
 
 a) O Fornecimento de água potável, no cais de descarga, a embarcações do arrasto está sujeito à taxa de 30,00 €/abastecimento sendo que, para as embarcações de pesca artesanal a taxa é de 10,00 €/abastecimento. Os fornecimentos esporádicos nas restantes zonas portuárias estão sujeitos à taxa de 7,00 €/dia.
@@ -1780,7 +1782,7 @@ Fornecimento de Água Salgada
 
 | | Instalações de 0 a 200 m³ | Instalações > de 201 m³ | Embarcações | |
 | --- | --- | --- | --- | --- |
-| Taxa Variável (€/m3) | Nazaré | 0,79 € | 2,04 € | 0,54 € |
+| Taxa Variável (€/m3) | [nome] | 0,79 € | 2,04 € | 0,54 € |
 | Peniche | 0,79 € | 2,04 € | 0,54 € | |
 
 8 - Sempre que seja solicitado pelo utente a interrupção e o restabelecimento do fornecimento serão devidas as seguintes taxas nos Portos, em Euros:
@@ -1813,7 +1815,7 @@ Tarifa de Serviços Diversos e Especiais
 
 Tarifa de Recursos Hídricos - Água
 
-| €/m3 | Nazaré | 0,04 € |
+| €/m3 | [nome] | 0,04 € |
 | --- | --- | --- |
 | Peniche | 0,039 € | |
 
@@ -1843,7 +1845,7 @@ Pelo fornecimento de Pessoal, incluindo a sua deslocação da base ao local da r
 
 Drenagem de Águas Residuais
 
-| | Nazaré | Peniche |
+| | [nome] | Peniche |
 | --- | --- | --- |
 | Fixa €/mês | 0,80 € | 0,64 € |
 | Variável €/m³ | 2,00 € | 2,33 € |
@@ -1854,7 +1856,7 @@ Drenagem de Águas Residuais
 
 Tarifa de Recursos Hídricos - Saneamento
 
-| | Nazaré | Peniche |
+| | [nome] | Peniche |
 | --- | --- | --- |
 | €/m³ | 0,017 € | 0,029 € |
 
@@ -1878,7 +1880,7 @@ Tarifa de Disponibilidade
 | De 51 a 100 mm | 62,49 € |
 | Superior a 100 mm | 100 € |
 
-8 - Pela prestação do serviço de recolha e gestão de resíduos serão devidas as seguintes taxas nos Portos da Nazaré e Peniche, em Euros, calculadas mensalmente em função dos m³ de água consumida doce e salgada:
+8 - Pela prestação do serviço de recolha e gestão de resíduos serão devidas as seguintes taxas nos Portos da [nome], em Euros, calculadas mensalmente em função dos m³ de água consumida doce e salgada:
 
 Recolha de Lixo
 
@@ -1925,7 +1927,7 @@ Nota. - O escalão é fixado em função do valor de consumo mensal.
 
 Terraplenos na Zona Portuária
 
-| Ocupações a Descoberto (€/m2/ano) | Nazaré | Peniche |
+| Ocupações a Descoberto (€/m2/ano) | [nome] | Peniche |
 | --- | --- | --- |
 | Esplanadas | 7,48 € | 7,48 € |
 | Fins Comerciais ou não habitacionais | 6,11 € | 6,11 € |
@@ -1956,7 +1958,7 @@ Nota. - Aos montantes cobrados pela ocupação de terraplenos para parqueamento 
 
 Nota. - As taxas fixadas para os armazéns de aprestos, são incrementadas em 25 % para os titulares não profissionais da pesca.
 
-| Ocupações a Coberto €/m2/ano | Nazaré | Peniche |
+| Ocupações a Coberto €/m2/ano | [nome] | Peniche |
 | --- | --- | --- |
 | Edificações de Particulares: a) | | |
 | Armazéns de Aprestos | 6,98 € | 6,98 € |
@@ -1995,7 +1997,7 @@ a) Pela ocupação de área para a realização de exposições ou de outros eve
 
 Até uma Semana = 10 %
 
-| Ocupações Subterrâneas e Aéreas | Nazaré | Peniche |
+| Ocupações Subterrâneas e Aéreas | [nome] | Peniche |
 | --- | --- | --- |
 | Condutas de captação/descarga água salgada €/ml/ano | 10,60 € | 10,60 € |
 | Postos de abastecimento marítimo €/m2/ano | 10,90 € | 10,90 € |

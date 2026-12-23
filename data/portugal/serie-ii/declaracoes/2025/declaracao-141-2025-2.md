@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,11 +148,11 @@ Alteração por Adaptação do Plano de Pormenor da Frente Ribeirinha de Setúba
 
 André Valente Martins, Presidente da Câmara Municipal de Setúbal, declara, nos termos do n.º 2 do artigo 121.º, articulado com o artigo 198.º, do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que a Câmara Municipal de Setúbal deliberou, em reunião realizada a 18 de junho de 2025, aprovar a alteração do Plano de Pormenor da Frente Ribeirinha de Setúbal por adaptação ao Programa da Orla Costeira de Espichel-Ocedeixe, publicado pela [Resolução do Conselho de Ministros n.º 87-A/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/87-a-2022-201907981), de 4 de outubro de 2022, e ao Plano de Gestão dos Riscos de Inundações, publicado pela [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril de 2024.
 
-As adaptações incidem na área relativa à orla costeira e na zona centro da cidade de Setúbal e recaíram sobre o Regulamento do Plano, Planta de Implantação GAU 001 EK (folha 1) e Planta de Implantação GAU 002 EK (folha 2).
+As adaptações incidem na área relativa à orla costeira e na zona centro da cidade de Setúbal e recaíram sobre o Regulamento do Plano, Planta de [nome] 001 EK (folha 1) e Planta de [nome] 002 EK (folha 2).
 
 Nos termos do n.º 4 do artigo 121.º do mesmo diploma, a presente declaração foi transmitida à Assembleia Municipal de Setúbal e, posteriormente, à Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo.
 
-Para efeitos de eficácia, nos termos do n.º 1 e da alínea k), do n.º 4, do artigo 191.º do referido diploma, publicam-se em anexo as alterações ao Regulamento do Plano de Pormenor da Frente Ribeirinha de Setúbal, Planta de Implantação GAU 001 EK (folha 1) e Planta de Implantação GAU 002 EK (folha 2).
+Para efeitos de eficácia, nos termos do n.º 1 e da alínea k), do n.º 4, do artigo 191.º do referido diploma, publicam-se em anexo as alterações ao Regulamento do Plano de Pormenor da Frente Ribeirinha de Setúbal, Planta de [nome] 001 EK (folha 1) e Planta de [nome] 002 EK (folha 2).
 
 2 de julho de 2025. - O Presidente da Câmara, André Valente Martins.
 
@@ -204,7 +206,7 @@ Foram aditados os Capítulos IV e V relativos às áreas de risco potencial sign
 
 Âmbito e identificação
 
-1 - A presente secção procede à integração no Plano de Pormenor da Frente Ribeirinha de Setúbal das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do Sado e Mira (RH6), aplicáveis na área assinalada na Planta de Implantação, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
+1 - A presente secção procede à integração no Plano de Pormenor da Frente Ribeirinha de Setúbal das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do [nome] (RH6), aplicáveis na área assinalada na Planta de Implantação, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
 
 2 - As normas transpostas do PGRI, constantes do presente Capítulo, vigoram cumulativamente com as do presente Plano, prevalecendo as mais restritivas.
 
@@ -970,7 +972,7 @@ i) Redução da velocidade de circulação para 40 km/h;
 
 ii) Repavimentação da via para um piso mais poroso (pavimento com camada de desgaste em betuminoso modificado com borracha);
 
-c) Áreas envolventes à R. dos Trabalhadores do Mar, R. Ocidental do Mercado, Lg. José Afonso, R. Cláudio Lagrange, R. Teotónio Bahia, R. do Gás; R. João de Deus e R. José Augusto dos Santos:
+c) Áreas envolventes à R. dos Trabalhadores do Mar, R. Ocidental do Mercado, Lg. [nome], R. Cláudio Lagrange, R. Teotónio Bahia, R. do Gás; [nome]:
 
 i) Redução da velocidade de circulação para 30 km/h;
 
@@ -1090,7 +1092,7 @@ a) Para as árvores a plantar, a cubicagem mínima da cova de plantação é de 
 
 b) Para as árvores instaladas em valas contínuas, a largura da vala não pode ser inferior a 1,20 m de largura x 1,20 de profundidade. Em toda a sua extensão a vala deve ser preenchida com composto de plantação.
 
-##### SUBSECÇÃO II — DOS ARRUAMENTOS E ESPAÇOS PEDONAIS, DO AREAL A REQUALIFICAR, DA ÁREA ENVOLVENTE À DOCA DAS FONTAÍNHAS E DA ÁREA DA AVENIDA LUÍSA TODI
+##### SUBSECÇÃO II — DOS ARRUAMENTOS E ESPAÇOS PEDONAIS, DO AREAL A REQUALIFICAR, DA ÁREA ENVOLVENTE À DOCA DAS FONTAÍNHAS E DA ÁREA DA AVENIDA [nome]
 
 ###### Artigo 22.º — Arruamentos e espaços pedonais
 
@@ -1120,7 +1122,7 @@ A área envolvente da Doca das Fontainhas será objeto de um projeto a desenvolv
 
 ###### Artigo 25.º-A — Âmbito e identificação
 
-1 - A presente secção procede à integração no Plano de Pormenor da Frente Ribeirinha de Setúbal das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do Sado e Mira (RH6), aplicáveis na área assinalada na Planta de Implantação, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
+1 - A presente secção procede à integração no Plano de Pormenor da Frente Ribeirinha de Setúbal das normas do Plano de Gestão dos Riscos de Inundações (PGRI) para a Região Hidrográfica do [nome] (RH6), aplicáveis na área assinalada na Planta de Implantação, nos termos do disposto na [Resolução do Conselho de Ministros n.º 63/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-2024-862566384), de 22 de abril.
 
 2 - As normas transpostas do PGRI, constantes do presente Capítulo, vigoram cumulativamente com as do presente Plano, prevalecendo as mais restritivas.
 

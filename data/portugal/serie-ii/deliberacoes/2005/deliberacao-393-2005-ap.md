@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 393/2005 - AP. - Por deliberação do conselho de administra�
 
 Serviços de âmbito sub-regional:
 
-Armando Esperança Santos - início em 15 de Outubro de 2004.
+[nome] - início em 15 de Outubro de 2004.
 
 Centro de Saúde da Campanhã:
 
-Sara Neto Lopes Silva - início em 13 de Setembro de 2004.
+[nome] - início em 13 de Setembro de 2004.
 
 Centro de Saúde de Castelo da Maia:
 
-Manuel Silva Coelho - início em 13 de Outubro de 2004.
+[nome] - início em 13 de Outubro de 2004.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Nuno Filipe Silva Campos - início em 6 de Outubro de 2004.
+[nome] - início em 6 de Outubro de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas, Unidade de Vila do Conde:
 
-Gaspar José Oliveira Santos - início em 30 de Setembro de 2004.
+[nome] - início em 30 de Setembro de 2004.
 
 18 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

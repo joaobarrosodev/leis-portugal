@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 1058/2022
 
-Visto ter saído com incorreção, no [Aviso n.º 23154/2022](https://diariodarepublica.pt/dr/detalhe/aviso/23154-2022-204311836), no Diário da República, 2.ª série, n.º 233, de 5 de dezembro de 2022, a designação da carreira da assistente técnica Aida Paula da Silva Ferreira, procede-se à retificação do mesmo. Assim, onde se lê «na carreira de técnica superior» deve ler-se «na carreira de assistente técnica».
+Visto ter saído com incorreção, no [Aviso n.º 23154/2022](https://diariodarepublica.pt/dr/detalhe/aviso/23154-2022-204311836), no Diário da República, 2.ª série, n.º 233, de 5 de dezembro de 2022, a designação da carreira da assistente técnica [nome], procede-se à retificação do mesmo. Assim, onde se lê «na carreira de técnica superior» deve ler-se «na carreira de assistente técnica».
 
 7 de dezembro de 2022. - A Vereadora dos Recursos Humanos, Dr.ª Agostinha Freitas.
 

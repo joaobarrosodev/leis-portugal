@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,26 +94,26 @@ Por ter saído com inexatidão a [Declaração de Retificação n.º 144/2025/2]
 | Pos. | Categoria | N.º Matrícula | Nome | Comando |
 | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] | [...] |
-| 69 | Chefe | 143437 | José Joaquim Miguel Marques Amaral | CM Lisboa a) |
+| 69 | Chefe | [número] | [nome] | CM Lisboa a) |
 | [...] | [...] | [...] | [...] | [...] |
-| 83 | Chefe | 142992 | Victor Paulo do Carmo | CM Lisboa a) |
+| 83 | Chefe | [número] | [nome] | CM Lisboa a) |
 | [...] | [...] | [...] | [...] | [...] |
-| 127 | Chefe | 141531 | Mário José Ferreira Gomes | CM Porto a) |
+| 127 | Chefe | [número] | [nome] | CM Porto a) |
 | [...] | [...] | [...] | [...] | [...] |
-| 392 | Chefe | 146865 | Nuno Miguel de Ornelas Ramos | CM Lisboa a) |
+| 392 | Chefe | [número] | [nome] | CM Lisboa a) |
 
 deve ler-se:
 
 | Pos. | Categoria | N.º Matrícula | Nome | Comando |
 | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] | [...] |
-| 69 | Chefe | 143437 | José Joaquim Miguel Marques Amaral | CM Lisboa |
+| 69 | Chefe | [número] | [nome] | CM Lisboa |
 | [...] | [...] | [...] | [...] | [...] |
-| 83 | Chefe | 142992 | Victor Paulo do Carmo | CM Lisboa |
+| 83 | Chefe | [número] | [nome] | CM Lisboa |
 | [...] | [...] | [...] | [...] | [...] |
-| 127 | Chefe | 141531 | Mário José Ferreira Gomes | CM Porto |
+| 127 | Chefe | [número] | [nome] | CM Porto |
 | [...] | [...] | [...] | [...] | [...] |
-| 392 | Chefe | 146865 | Nuno Miguel de Ornelas Ramos | CM Lisboa |
+| 392 | Chefe | [número] | [nome] | CM Lisboa |
 
 20 de fevereiro de 2025. - O Diretor de Recursos Humanos, Superintendente Luís Filipe Jorge de Almeida Guerra.
 

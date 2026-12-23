@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,17 +156,17 @@ d) Com capacidade de investigação e desejo de se integrar num dos centros de i
 
 9 - As candidaturas serão apreciadas pelo júri constituído por:
 
-Prof.ª Doutora Maria Ivette Leal de Carvalho Gomes, professora catedrática do Departamento de Estatística e Investigação Operacional.
+Prof.ª [nome], professora catedrática do Departamento de Estatística e Investigação Operacional.
 
-Prof. Doutor Dinis Duarte Ferreira Pestana, professor catedrático do Departamento de Estatística e Investigação Operacional.
+Prof. [nome], professor catedrático do Departamento de Estatística e Investigação Operacional.
 
-Prof. Doutor Kamil Feridun Turkman, professor catedrático do Departamento de Estatística e Investigação Operacional.
+Prof. [nome], professor catedrático do Departamento de Estatística e Investigação Operacional.
 
-Prof.ª Doutora Maria Antónia Abrantes Amaral Turkman, professora catedrática do Departamento de Estatística e Investigação Operacional.
+Prof.ª [nome], professora catedrática do Departamento de Estatística e Investigação Operacional.
 
 Prof. Doutor José Manuel Pinto Paixão, professor catedrático do Departamento de Estatística e Investigação Operacional.
 
-Prof. Doutor Fernando Manuel Fialho Rosado, professor catedrático do Departamento de Estatística e Investigação Operacional.
+Prof. [nome], professor catedrático do Departamento de Estatística e Investigação Operacional.
 
 10 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos através de ofício registado.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17061-1929-294926
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17061-1929-294926
+  content_url: https://files.diariodarepublica.pt/1s/1929/07/14800/16111611.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:03:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8bf31716bb61f5338947f9049696d73849c367fbe71b1a37f0d0af0d3075f774
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:03:24Z'
+  checked_at: '2026-12-23T14:48:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17061
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/07/14800/16111611.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/07/14800/16111611.pdf)
+
+Ropresenta a Câmara Municipal do concelho de Alcocheto no sentido de serem actualizados os rendimentos obtidos pelas avaliações do 1919 feitas à propriedade rústica, por não ter o seu resultado correspondido ao verdadeiro rendimento quo a propriedade tinha naquela época, visto quo da aplicação do factor 7,55 fixado no 8 1.º do artigo 1.º do decreto com fórça de lei n.º 16:731, de 13 de Abril de 1929, resulta rendimento inferior àquele que lhe corresponderia se o que ela tinha em 1914 fôsse multiplicado por 22.
+
+Confirmam as informações oficiais a representação e mostram quo o resultado das avaliações do 1919, no concelho de Alcochete, deram um aumento de rendimento oleetável de 121 por cento para a pequena propriedade e de 23,5 por cento para a grande. |.
+
+Considerando que de tal facto resulta manifesta desigualdade tributária entre a propriedade avaliada o a que o não foi, por isso que, pela aplicação dos factores fixados no 8 1.º do artigo 1.º do decreto com força de lei n.º 16:731 ao resultado das avaliações feitas em 1919, a pequena e a grande propriedade ficaram com rendimento inferior em 31 por cento e 135 por centô, respectivamente, ao rendimento dos prédios não avaliados,
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381; de 9 de Abril do 1928, sob proposta dos Ministros de todas as Repartições: .
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º São anulados 'os rendimentos colectáveis dos .prédios: rústicos inscritos nas matrizes do concelho “de Alcochete por efeito das avaliações realizadas em 1919.
+
+Art. 2.º Os rendimentos colectáveis que Gsses prédios tinham anteriormente a 1919 serão corrigidos nos ter- mos do artigo 1.º e seu & 1.º do decreto com fórça de - Jei n.º 16:731.
+
+-: dirt 8.º Exceptuam-se do disposto nos artigos ante-giores.os prédios que foram avaliados no ano de 1919 é - Que estavam omissos nas matrizes.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+“—Determina-se portanto a todas as autoridades a quem O conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram é façim cumprir.e guardar "tam inteiramento como nêle se contém.
+
+Os Ministros de todas as Repartições o façam impri-inir, publicar e.correr. Dado nos Paços do Govêrno da “ República, em 29 do Junho do 1929. — ANTÓNIO ÓSCAR DE Fragoso Carmona — José Vicente de Freitas — Mário de Figueiredo — António de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimardes —- Manuel Carlos Quintão Meireles — Gustavo - Cordeiro Ramos -— Pedro de Castro Pinto Bravo.
+
+MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS .

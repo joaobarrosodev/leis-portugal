@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,19 +160,19 @@ Ata aprovada em minuta da reunião ordinária da Câmara Municipal de Sertã
 
 Aos sete dias do mês de junho do ano de dois mil e vinte e um pelas 14:00 horas, neste concelho, por videoconferência, reuniu-se a Câmara Municipal de Sertã, sob a presidência do Senhor José Farinha Nunes, Presidente da Câmara e com a participação dos Senhores Vereadores:
 
-Carlos Alberto de Miranda
+[nome]
 
-Rogério António Farinha Fernandes
+[nome]
 
-Cláudia Sofia Farinha André
+[nome]
 
-Cristina Alexandra dos Reis Nunes
+[nome]
 
-Jorge Manuel Marques Coluna
+[nome]
 
-Mário Barata Simões
+[nome]
 
-A reunião foi secretariada por Maria de Lurdes Silva Teixeira Sequeira, Técnica Superior.
+A reunião foi secretariada por [nome], Técnica Superior.
 
 Declarada aberta a reunião pelo Senhor Presidente, foram tomadas as seguintes deliberações
 
@@ -264,7 +266,7 @@ f) Que se promova a publicação da declaração no Diário da República;
 
 g) Que a declaração seja disponibilizada na página institucional da internet da Câmara Municipal e publicada no Boletim Municipal.
 
-Solicitou intervenção o Senhor Vereador Carlos Miranda cuja intervenção se passa a transcrever:
+Solicitou intervenção o Senhor [nome] cuja intervenção se passa a transcrever:
 
 "PDM
 
@@ -288,15 +290,15 @@ Salientou que em determinada altura foi uma prioridade para a Câmara Municipal 
 
 Considerou que a revisão do PDM vai ser efetuada dentro dos prazos, que entretanto foram alargados.
 
-A Senhora Vereadora Cristina Nunes solicitou intervenção salientando que não percebe porque não é efetuada uma revisão na íntegra que há muito tempo é defendida. Um documento de segunda geração estruturado, bem cuidado e com qualidade. Ficou também surpresa de ver agora a integração a correr para cumprir prazo, não se sabia deste prazo? Os POAs foram publicados há uns largos anos e alguns até já se encontram em revisão. Será que são só estes documentos de âmbito regional que vamos transcrever para o PDM, que requerem integração? Será que quem está a gerir internamente o PDM não sabe que existe um plano regional de ordenamento florestal, que tem que ser também integrado, porque não aproveitaram e não fizeram o reporte de todos os planos setoriais que têm que ser integrados conjuntamente? Só estão preocupados com uns em detrimento de outros? Não é só em perda de candidaturas, mas a preocupação maior é vincular os particulares, e outros planos setoriais. Advertiu que existe uma área que vai ficar com um vazio, em termos de POA, muito provavelmente devido aos limites administrativos da CAOP - Carta Administrativa Oficial de Portugal. Por estas questões, porquê só integrar uma área setorial, os POAS? Porquê só agora? Por que é que a elaboração do documento não foi efetuada por uma equipa interdisciplinar interna, já que não se contratou nenhuma empresa exterior. Existem outros municípios que para além de terem avançado para Planos de segunda geração alguns até já se encontram na terceira geração, de acordo com as normas nacionais e quanto a essas não podemos fugir.
+A Senhora [nome] solicitou intervenção salientando que não percebe porque não é efetuada uma revisão na íntegra que há muito tempo é defendida. Um documento de segunda geração estruturado, bem cuidado e com qualidade. Ficou também surpresa de ver agora a integração a correr para cumprir prazo, não se sabia deste prazo? Os POAs foram publicados há uns largos anos e alguns até já se encontram em revisão. Será que são só estes documentos de âmbito regional que vamos transcrever para o PDM, que requerem integração? Será que quem está a gerir internamente o PDM não sabe que existe um plano regional de ordenamento florestal, que tem que ser também integrado, porque não aproveitaram e não fizeram o reporte de todos os planos setoriais que têm que ser integrados conjuntamente? Só estão preocupados com uns em detrimento de outros? Não é só em perda de candidaturas, mas a preocupação maior é vincular os particulares, e outros planos setoriais. Advertiu que existe uma área que vai ficar com um vazio, em termos de POA, muito provavelmente devido aos limites administrativos da CAOP - Carta Administrativa Oficial de Portugal. Por estas questões, porquê só integrar uma área setorial, os POAS? Porquê só agora? Por que é que a elaboração do documento não foi efetuada por uma equipa interdisciplinar interna, já que não se contratou nenhuma empresa exterior. Existem outros municípios que para além de terem avançado para Planos de segunda geração alguns até já se encontram na terceira geração, de acordo com as normas nacionais e quanto a essas não podemos fugir.
 
 Mais esclareceu, que ainda continua em vigor o POACB, que data de 2003. Ainda não há nova revisão, a qual passará a ser designada por Programa Especial da Albufeira de Castelo de Bode. Em 2018 só foi aprovada a legislação para a revisão mas o documento ainda não foi concluído.
 
 O Senhor Presidente prestou os devidos esclarecimentos. A preocupação com os planos das albufeiras prende-se com o prazo, trata-se apenas da transposição de normas constantes nos planos especiais das albufeiras que abrangem o concelho.
 
-O Senhor Vereador Jorge Coluna salientou que a revisão ao Plano da Albufeira de Castelo do Bode foi concluída há muito pouco tempo sendo também o motivo por que só agora se está a adaptar o PDM. Referiu que o PDM não tem que estar concluído em julho, a primeira reunião preparatória tem que ser efetuada em março. Mesmo que se tenha o PDM terminado, se vier um plano regional ou nacional que faça algumas alterações nós temos que efetuar revisões. Concorda que as autarquias deviam ter mais autonomia, mas também temos que perceber que estes planos nacionais são para obrigar a que não venha um qualquer populista com ideias (casas ao pé do mar, linha de TGV a atravessar a Sertã ou um aeroporto na Ermida) têm que existir regras e não à vontade de cada um.
+O Senhor [nome] salientou que a revisão ao Plano da Albufeira de Castelo do Bode foi concluída há muito pouco tempo sendo também o motivo por que só agora se está a adaptar o PDM. Referiu que o PDM não tem que estar concluído em julho, a primeira reunião preparatória tem que ser efetuada em março. Mesmo que se tenha o PDM terminado, se vier um plano regional ou nacional que faça algumas alterações nós temos que efetuar revisões. Concorda que as autarquias deviam ter mais autonomia, mas também temos que perceber que estes planos nacionais são para obrigar a que não venha um qualquer populista com ideias (casas ao pé do mar, linha de TGV a atravessar a Sertã ou um aeroporto na Ermida) têm que existir regras e não à vontade de cada um.
 
-A solicitou intervenção a Senhora Vereadora Cláudia André que referiu que uma das vantagens do PDM era alargar os perímetros urbanos das localidades, seria uma forma do m2 de terreno ter um preço mais reduzido. Salientou que nas grandes cidades também existe PDM e não é por isso que recusa pessoas, se for algo pensado com rigor e estratégia será um instrumento para fixar população, assim o executivo e o seu líder o queiram. Relativamente à proposta apresentada vai abster-se porque não está convicta com o conteúdo do documento, por exemplo na pág. 67 n.º 4 artigo 67.º - " É ainda admitida a localização de campos e golfe, desde que precedida de um estudo de impacte ambiental. Os greens, tees e fairways deverão...". Deveria vir um técnico à reunião explicar o presente documento. Não consegue perceber o que o presente documento traz de novo.
+A solicitou intervenção a Senhora [nome] que referiu que uma das vantagens do PDM era alargar os perímetros urbanos das localidades, seria uma forma do m2 de terreno ter um preço mais reduzido. Salientou que nas grandes cidades também existe PDM e não é por isso que recusa pessoas, se for algo pensado com rigor e estratégia será um instrumento para fixar população, assim o executivo e o seu líder o queiram. Relativamente à proposta apresentada vai abster-se porque não está convicta com o conteúdo do documento, por exemplo na pág. 67 n.º 4 artigo 67.º - " É ainda admitida a localização de campos e golfe, desde que precedida de um estudo de impacte ambiental. Os greens, tees e fairways deverão...". Deveria vir um técnico à reunião explicar o presente documento. Não consegue perceber o que o presente documento traz de novo.
 
 Deliberação: A Câmara Municipal aprovou por maioria, contabilizando 1 (uma) abstenção e 6 (seis) votos a favor:
 
@@ -1762,7 +1764,7 @@ c) Serão murados e inacessíveis pelo exterior.
 
 5 - Nas categorias de espaços não urbanos é admissível o recreio balnear, respetivas infraestruturas e equipamentos de apoio.
 
-6 - Nas categorias de espaços não urbanos os usos devem ser compatíveis com os admissíveis no Capítulo VIII - Albufeira de Cabril Bouça, e Santa Luzia.
+6 - Nas categorias de espaços não urbanos os usos devem ser compatíveis com os admissíveis no Capítulo VIII - Albufeira de [nome], e Santa Luzia.
 
 #### SECÇÃO II — Edificações isoladas
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/867-1917-263041
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/867-1917-263041
+  content_url: https://files.diariodarepublica.pt/1s/1917/02/02100/00920092.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cc846099e037cd6dfc5cf2f3b3d68b8d5fc31a7c25a1ad084feb9168a6d8b1d8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:52Z'
+  checked_at: '2026-12-23T14:46:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 867
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/02100/00920092.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/02100/00920092.pdf)
+
+Tendo-se levantado dúvidas sôbre se os abonos feitos aos tesoureiros da Fazenda Pública para pagamento dos propostos estão sujeitos ao pagamento de direito de encarte, dúvida suscitada pelo disposto no artigo 12.º da lei de 4 de Junho de 1913 que manda abonar a cada tesouraria uma certa importância conforme a sua classe:
+
+Considerando que pela letra e espírito da lei e do regulamento sôbre direito de encarte, é evidente que êsto tambêm recai sôbre os rendimentos atribuídos aos tesoureiros para poderem ter propostos; 2
+
+Considerando que o 8 4.º do artigo 2.º do regulamento do 31 de Dezembro de 1913 não oferece dúvidas sôbre a obrigação do pagamento dêsse direito, visto que não se compreendem nas isenções do mesmo direito os-abonos para pagamento a auxiliares da confiança dos funcioná-TiOs; :
+
+Considerando que o abôno de que se trata é feito directamente aos tesoureiros, os quais estabelecem a retribulção aos propostos segundo o seu arbítrio;
+
+' Considerando, portanto, que sendo um provento do tesoureiro se encontra incluído no artigo 2.º da lei n.º 6, de 5 de Julho de 1913 e artigo 1.º do seu regulamento, aprovado por decreto n.º 257, de 31 de Dezembro de . Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, declarar que o abôno de que trata o artigo 12.º da lei de 4 de Junho de 1913 está sujeito ao pagamento do direito de encarte, devendo os respectivos tesoureiros encartar-se pela totalidade dos vencimentos abonados pelo Estado e continuando a fazer-se-lhes o desconto a que se refere o artigo 8.º do citado regulamento, até que os mesmos tesoureiros apresentem a sua verba declaratória em relação à totalidade dos mesmos vencimentos.
+
+Paços do Govêrno da República, 6 de Fevereiro de 1917. O Ministro das Finanças, Afonso Costa.
+
+—s ç NDA m———o

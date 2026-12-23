@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9020-1923-317353
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9020-1923-317353
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/16700/08390840.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:17:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1969fdc99ade8ffba6f1439d2b06104bdb08f8a4319bd4399c00782171fba5cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:17:17Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9020
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/16700/08390840.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/16700/08390840.pdf)
+
+Sob proposta do Presidente do Ministério e Ministro do Interior, tendo ouvido o Conselho de Ministros, com fundamento no artigo 46.º da lei n.º 1:355, de 15 de Setembro de 1922, n.º 1.º do artigo 34.º da lei de 9 de Setembro de 1908, e para execução do disposto nos de-0 (In — em mem Ta eretos n.º 8:395, de 29 de Setembro de 1922, e n.º 8:92T, de 19 de Junho de 1923, 8 3.º do artigo 2.º e § 3.º do artigo 6.º da lei n.º 1:452, de 20 de Julho de 19283:
+
+Mei por bem decretar que no Ministério das Finanças seja aberto, a favor do Ministério do Interior, um crédito especial da quantia de 1:000.000$, destinada a reforçar a segunda das dotações inscritas no capítulo 1.º da despesa extraordinária do orçamento do segundo dos reforidos Ministérios, fixada para o ano econômico de 1922-1923 por lei n.º 1:278, de 30 de Junho de 1923, sob a rubrica «Melhoria de vencimentos».
+
+Êste crédito foi registado na Direcção (Gteral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e oxaminado e visado pelo Conselho Superior de Finanças, de harmonia com as disposições da alínea a) do n.º 2.º do artigo 10.º do decreto-lei n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Julho de 1923. — AntróniO JOSÉ DE ALMEIDA — António Maria da Silva — António Abranches Ferrão — Vitorino Máximo de Carvalho Guimarães — Domingos Leite Pereira—João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Abel Fontoura da Costa.

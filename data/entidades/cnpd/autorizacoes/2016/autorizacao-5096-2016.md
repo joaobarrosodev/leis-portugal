@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:91228
 title: Autorização da CNPD n.º 5096/2016
 short_title: null
-summary: Pascoal Salvador Lima Neto da Conceição — Estudo intitulado "Fatores de insucesso à terapêutica antirretrovírica
-  em imigrantes africanos residentes numa área metropolitana de Lisboa, Portugal"…
+summary: '[nome] — Estudo intitulado "Fatores de insucesso à terapêutica antirretrovírica em imigrantes africanos residentes
+  numa área metropolitana de Lisboa, Portugal"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pascoal Salvador Lima Neto da Conceição'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º S0S6 12016
 I. Pedido
-Pascoal Salvador Lima Neto da Conceição, no âmbito de Doutoramento em Saúde
+[nome], no âmbito de Doutoramento em Saúde
 Pública, pela Universidade Nova de Lisboa, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Fatores de Insucesso à terapêutica antirretrovírica em imigrantes africanos residentes numa área metropolitana de Lisboa, Portugal'.
 O principal objetivo deste estudo consiste em determinar a associação entre os fatores socioeconómicos e demográficos e o insucesso da terapêutica antirretrovírica (TARV), em imigrantes africanos infetados por VIH/SIDA, em tratamento e seguimento no
@@ -149,7 +149,7 @@ A informação tratada é recolhida de forma licita (artigo 5.°, n.º1 alínea 
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados
 Pessoais, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Pascoal Salvador Lima Neto da Conceição;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado Fatores de Insucesso à terapêutica antirretrovírica em imigrantes africanos residentes numa área metropolitana de Lisboa, Portugal".
 Categoria de Dados pessoais tratados: código de participação; Idade (em n° de anos), sexo (masculino, feminino ou outro), estado civil, nacionalidade (país de origem, apátrida ou outra), escolaridade (nível mais alto de estudos)), agregado familiar (n° de pessoas a cargo, n° de famílias), situação de emprego (categoria profissional, profissão que exerce neste momento, situação de desemprego, estudante, reformado, serviço militar ou outra), situação profissional (trabalhador por conta própria, por conta de outrem, tipo de entidade patronal, n° de trabalhadores na empresa, n° de horas de trabalho), habitos sociais (fumador, não fumador, consumo de alcool, consumo de outras drogas), situação financeira (estimativa de rendimento mensal, meios de comunicação social - TV ou rádio disponíveis), situação de migração (tempo de estadia, situação de residência - vistos de turismo, autorização de residência, autorização de trabalho);
 - Situação geral de saúde (perceção do seu próprio estado de saúde, antecedente de doenças, existência ou não de seguros de saúde, tipo de cobertura de seguros, recurso ou não aos sistemas de comparticipação, distância percorrida com autonomia,

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3354105:por
 title: Regulamento n.º 124/2014
 short_title: null
-summary: Regulamento para atribuição de prémio de mérito escolar «Joaquim Pestana»
+summary: Regulamento para atribuição de prémio de mérito escolar «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,13 +109,13 @@ validation:
 
 # Regulamento n.º 124/2014
 
-Regulamento para atribuição de prémio de mérito escolar «Joaquim Pestana»
+Regulamento para atribuição de prémio de mérito escolar «[nome]»
 
-Pedro Emanuel Abreu Coelho, Presidente da Câmara Municipal de Câmara de Lobos, torna público que, a Assembleia Municipal, em sessão realizada em 26 de fevereiro de 2014, ao abrigo do artigo 241.º, da Constituição da República Portuguesa, e no uso da competência conferida pela alínea g), do n.º 1, do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na atual redação, aprovou o Regulamento para atribuição de prémio de mérito escolar «Joaquim Pestana», cujo projeto e proposta, foram aprovados pela Câmara Municipal, em reuniões realizadas em 21 de novembro de 2013 e 30 de janeiro de 2014, respetivamente.
+Pedro Emanuel Abreu Coelho, Presidente da Câmara Municipal de Câmara de Lobos, torna público que, a Assembleia Municipal, em sessão realizada em 26 de fevereiro de 2014, ao abrigo do artigo 241.º, da Constituição da República Portuguesa, e no uso da competência conferida pela alínea g), do n.º 1, do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na atual redação, aprovou o Regulamento para atribuição de prémio de mérito escolar «[nome]», cujo projeto e proposta, foram aprovados pela Câmara Municipal, em reuniões realizadas em 21 de novembro de 2013 e 30 de janeiro de 2014, respetivamente.
 
 Nos termos do artigo 130.º, do Código do Procedimento Administrativo, publica-se o referido regulamento, cujo teor é o seguinte:
 
-Regulamento para atribuição de prémio de mérito escolar «Joaquim Pestana»
+Regulamento para atribuição de prémio de mérito escolar «[nome]»
 
 Preâmbulo
 
@@ -121,7 +123,7 @@ A Educação é uma área prioritária e fundamental para o desenvolvimento do c
 
 Justifica-se, por isso, a criação de um prémio ao melhor aluno de cada um dos anos de escolaridade dos 1.º, 2.º e 3.º ciclos; ensino secundário; cursos de educação e formação (CEF) e cursos profissionais, contemplando todas as escolas básicas e secundárias do município.
 
-Sendo assim, considera-se relevante atribuir o nome de Joaquim Pestana, ao Prémio de Mérito, um autodidata assumido. Este poeta nasceu na freguesia de Câmara de Lobos a 24 de dezembro de 1840, localidade onde viveu a maior parte da sua vida, numa moradia contígua ao adro da histórica Capela do Espírito Santo. Segundo José António Gonçalves, escritor madeirense, «parece ser indiscutível a sua fama de poeta, disputado por publicações nacionais e estrangeiras, com realce para as brasileiras, colocando-o num patamar de glória até hoje sem seguidor nas letras madeirenses...». Importa referir que, em termos políticos, Joaquim Pestana foi Vereador da Câmara Municipal de Câmara de Lobos e, citando o Padre Eduardo Pereira, «ajudou a dotar o concelho de alguns melhoramentos importantes».
+Sendo assim, considera-se relevante atribuir o nome de [nome], ao Prémio de Mérito, um autodidata assumido. Este poeta nasceu na freguesia de Câmara de Lobos a 24 de dezembro de 1840, localidade onde viveu a maior parte da sua vida, numa moradia contígua ao adro da histórica Capela do Espírito Santo. Segundo [nome], escritor madeirense, «parece ser indiscutível a sua fama de poeta, disputado por publicações nacionais e estrangeiras, com realce para as brasileiras, colocando-o num patamar de glória até hoje sem seguidor nas letras madeirenses...». Importa referir que, em termos políticos, [nome] foi Vereador da Câmara Municipal de Câmara de Lobos e, citando o [nome], «ajudou a dotar o concelho de alguns melhoramentos importantes».
 
 De entre as atribuições cometidas às Autarquias Locais, encontramos no artigo 33.º, n.º 1, alínea u), conjugado com a alínea k), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a educação e elaboração de projetos de regulamentos externos do município, bem como aprovação de regulamentos internos.
 
@@ -141,11 +143,11 @@ c) Alínea k), conjugado com a alínea u), do n.º 1, do artigo 33.º, da [Lei n
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento estabelece as normas de atribuição do Prémio de Mérito Escolar, denominado «Joaquim Pestana», por parte da Câmara Municipal de Câmara de Lobos, sem prejuízo da colaboração de outras instituições públicas e privadas, aos melhores alunos dos 1.º, 2.º, 3.º, 4.º, 5.º, 6.º, 7.º, 8.º, 9.º, 10.º, 11.º, 12.º anos; 1.º, 2.º, 3.º anos dos cursos profissionais; 1.º e 2.º anos dos cursos CEF e turmas de Percursos Curriculares Alternativos (PCA) de cada estabelecimento de ensino público do concelho de Câmara de Lobos.
+O presente Regulamento estabelece as normas de atribuição do Prémio de Mérito Escolar, denominado «[nome]», por parte da Câmara Municipal de Câmara de Lobos, sem prejuízo da colaboração de outras instituições públicas e privadas, aos melhores alunos dos 1.º, 2.º, 3.º, 4.º, 5.º, 6.º, 7.º, 8.º, 9.º, 10.º, 11.º, 12.º anos; 1.º, 2.º, 3.º anos dos cursos profissionais; 1.º e 2.º anos dos cursos CEF e turmas de Percursos Curriculares Alternativos (PCA) de cada estabelecimento de ensino público do concelho de Câmara de Lobos.
 
 ###### Artigo 3.º — Candidatos
 
-São considerados candidatos ao Prémio de Mérito Escolar «Joaquim Pestana» todos os alunos que frequentem estabelecimentos de ensino sediados no concelho.
+São considerados candidatos ao Prémio de Mérito Escolar «[nome]» todos os alunos que frequentem estabelecimentos de ensino sediados no concelho.
 
 ###### Artigo 4.º — Seleção dos candidatos
 

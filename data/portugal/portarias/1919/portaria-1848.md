@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1848-1919-364325
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1848-1919-364325
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/11600/16181618.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2750f7fd7f59cf4ae3e0c9ae8eafa2b990ad8088514a92e8c8c87a9a86b8a1f5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:18Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1848
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11600/16181618.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11600/16181618.pdf)
+
+Tendo-se verificado pela prática a urgente necessidade de modificar a portaria n.º 1:814, de 29 de Maio de 1919, para a venda a retalho das carnes congeladas na cidade de Lisboa, de acôrdo com o que sôbre a referida venda foi ponderado ao Govêrno pelos marchantes e donos dos talhos da mesma cidade: manda o Govêrno da República Portuguesa, pelo Ministro dos Abastecimentos:
+
+1.º Que a carne congelada de vaca possa ser vendida nos talhos, em qualquer dia da semana, excepto às sextas-feiras, sendo porem obrigatória essa venda nos sábados e domingos, e excluindo-se nestes dois dias a venda de qualquer outra carne. .
+
+2.º Que a matança de reses bovinas, ovinas e caprinas, nos matadouros do Lisboa, só seja permitida nos domingos, segundas e têrças-feiras, em quantidades que o serviço de abastecimento de carnes repute necessárias à venda e consumo das segundas, têrças, quartas c quintas-feiras.
+
+3.º Que a entrada de carne de gado ovino ou caprino, pelas barreiras da cidade, só seja permitida às segundas, têrças e quartas-feiras, mediante inspecção veterinária.
+
+4.º Que seja em absoluto proibida a entrada, pelas barreiras da cidade, de quaisquer porções de carne do vaca ou de vitela.
+
+5.º Que, se algum talho se recusar a receber e a Vender carne congelada, conforme o preceituado nesta portaria, seja obrigado a fechar as suas portas aos sábados e domingos.
+
+6.º Que as infracções cometidas pelo pessoal dos talhos, no cumprimento da tabela que faz parte integrante da portaria n.º 1:814, sejam punidas, de cada vez, com multa de 103, dando-se ao infractor o prazo de 10 dias para o pagamento voluntário da referida multa.
+
+Paços do Govêrno da República, 18 de Junho de 1919.-— O Ministro dos Abastecimontos e Transportes, Luis de Brito Quimaries. ' ra PN MIND O elo A re ea mma

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 2013/2002 - AP
 
-Deliberação n.º 2013/2002 - AP. - Por deliberação de 7 de Agosto de 2002 do conselho de administração da Administração Regional de Saúde do Norte e por despacho de 29 de Maio de 2002 da administradora-delegada do Hospital Central e Especializado de Crianças Maria Pia:
+Deliberação n.º 2013/2002 - AP. - Por deliberação de 7 de Agosto de 2002 do conselho de administração da Administração Regional de Saúde do Norte e por despacho de 29 de Maio de 2002 da administradora-delegada do Hospital Central e Especializado de Crianças [nome]:
 
-Maria da Graça Tribuzi Correia de Melo Santos Silva, assistente administrativa principal - autorizada a transferência do quadro de pessoal do Hospital Central e Especializado de Crianças Maria Pia para o quadro da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Ermesinde.
+[nome], assistente administrativa principal - autorizada a transferência do quadro de pessoal do Hospital Central e Especializado de Crianças [nome] para o quadro da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Ermesinde.
 
 18 de Setembro de 2002. - Pelo Coordenador, a Directora de Serviços, Maria Elisa F. Silva Nata.

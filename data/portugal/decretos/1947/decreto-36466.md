@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36466-1947-181641
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36466-1947-181641
+  content_url: https://files.diariodarepublica.pt/1s/1947/08/18500/07860786.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 20795ea87b04eb13030622bc8ed4e38a0460f4ba4d2d2bbf6fa0c1fad6951ef0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:33Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36466
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/08/18500/07860786.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/08/18500/07860786.pdf)
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Portaguês, e nos termos do seu $& 2.º, por motiva de urgência ;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte: :
+
+Artigo 1.º Às infracções dos preceitos legais que regulam a realização e o pagamento das despesas públicas .. serão aplicadas as sanções respectivas nos termos da legislação vigente, podendo, porém, a entidade competento para o julgamento das contas ou para 0 exame e verificação dos documentos de despesa, quando das infracções praticadas não tenha resultado dano ou prejuízo para o Estado e não haja o propósito de fraude, relevar a responsabilidade em que os infractores tenham incorrido ou reduzi-la, aplicando-lhes nesta segunda hipótese multa de 5008 a 10.000$, segundo a gravidade das faltas, ou o equivalente na moeda local ao câmbio do dia da condenação. '
+
+§ único. As multas reverterão a favor da Fazenda da colónia e, se não forem volantâriamente pagas. no prazo de trinta dias, contados da notificação da respectiva decisão, devem ser cobradas pelo processo das execuções fiscais administrativas.
+
+Art. 2.º O disposto no artigo anterior será aplicável às responsabilidades existentes à data da sua vigência se, dentro de sessenta dias, a contar da sua publicação no Boletim Oficial da respectiva colónia, ou da data da notificação da decisão, os responsáveis requererem a revisão da decisão que os condenou ou que não sancionou o acto praticado.
+
+No caso de a decisão não ser mantida, devem os interessados ser reembolsados das importâncias que porventura tenham pago. .
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Governo da República, 12 de Agosto de 1947. — Axrónxio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Teófilo Duarte.
+
+ImpBeNSa NACIONAL DE LISBOA

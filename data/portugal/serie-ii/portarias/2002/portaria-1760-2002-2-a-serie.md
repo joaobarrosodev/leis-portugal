@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,16 +84,16 @@ validation:
 
 # Portaria n.º 1760/2002 (2.ª série)
 
-Portaria n.º 1760/2002 (2.ª série). - Louvo o tenente-coronel médico NIP 020997-L, Manuel Marques Pinto Calixto, pela forma dedicada, competente, eficiente e eficaz como vem desempenhando as funções que lhe foram cometidas no Serviço de Apoio Médico (SAMED) do Centro de Apoio Social de Oeiras (CAS - Oeiras) e no Instituto de Acção Social das Forças Armadas (IASFA) desde 6 de Janeiro de 1998. Inicialmente como adjunto-médico do chefe do SAMED e, posteriormente, desde 21 de Novembro de 2000, como chefe do Serviço.
+Portaria n.º 1760/2002 (2.ª série). - Louvo o tenente-coronel médico NIP [número], [nome], pela forma dedicada, competente, eficiente e eficaz como vem desempenhando as funções que lhe foram cometidas no Serviço de Apoio Médico (SAMED) do Centro de Apoio Social de Oeiras (CAS - Oeiras) e no Instituto de Acção Social das Forças Armadas (IASFA) desde 6 de Janeiro de 1998. Inicialmente como adjunto-médico do chefe do SAMED e, posteriormente, desde 21 de Novembro de 2000, como chefe do Serviço.
 
 Oficial distinto, culto, dotado de uma forte personalidade e notória formação humana, vem demonstrando, no desempenho das suas funções como chefe do SAMED, reconhecidas qualidades intelectuais, espírito de missão e de bem servir, determinação e perseverança, procurando em cada dia as soluções mais ajustadas, salientando-se a integridade de carácter e o bom senso e as suas frontalidade e sensibilidade para resolver as questões com que diariamente se depara. Profissionalmente esclarecido e experimentado, os seus bom senso, ponderação e sentido de disciplina têm permitido estabelecer uma excelente articulação entre os serviços que dirige, a direcção do CAS - Oeiras e o conselho de direcção do IASFA, com resultados altamente proveitosos na rentabilização dos serviços de apoio médico de que os beneficiários do IASFA usufruem.
 
 É de relevar ainda, mercê do culto que lhe merece a área da solidariedade social, a forma carinhosa, atenciosa e devotada para com os elementos internados no Centro de Recuperação, de que são testemunho as inúmeras referências e cartas que famílias e amigos fazem chegar ao CAS - Oeiras e à direcção do IASFA.
 
-Por todo este conjunto de atributos e qualidades, pela sua preocupação na aplicação dos princípios da justiça social, racionalização e flexibilização dos meios que lhe são postos à disposição, é profundamente grato reconhecer publicamente o valor e a importância dos serviços prestados pelo tenente-coronel Calixto como chefe dos SAMED do CAS Oeiras e no IASFA e classifica os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultam honra e lustre para o ramo a que pertence, a Força Área, e para as Forças Armadas.
+Por todo este conjunto de atributos e qualidades, pela sua preocupação na aplicação dos princípios da justiça social, racionalização e flexibilização dos meios que lhe são postos à disposição, é profundamente grato reconhecer publicamente o valor e a importância dos serviços prestados pelo tenente-coronel [nome] como chefe dos SAMED do CAS Oeiras e no IASFA e classifica os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultam honra e lustre para o ramo a que pertence, a Força Área, e para as Forças Armadas.
 
 Assim:
 
-Manda o Governo, pelo Ministro de Estado e da Defesa Nacional condecorar com a medalha de prata de serviços distintos, por ter sido considerado ao abrigo do artigo 21.º e da alínea a) do artigo 25.º, com referência ao n.º 3 do artigo 67.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas de 20 de Dezembro de 1971, o tenente-coronel médico NIP 020997-L, Manuel Marques Pinto Calixto.
+Manda o Governo, pelo Ministro de Estado e da Defesa Nacional condecorar com a medalha de prata de serviços distintos, por ter sido considerado ao abrigo do artigo 21.º e da alínea a) do artigo 25.º, com referência ao n.º 3 do artigo 67.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas de 20 de Dezembro de 1971, o tenente-coronel médico NIP [número], [nome].
 
 12 de Novembro de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

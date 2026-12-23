@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 225/2003
 
-Deliberação n.º 225/2003. - Considerando que Instituto Nacional da Farmácia e do Medicamento (INFARMED), recebeu um alerta de classe II, emitido pela Agência Inglesa do Medicamento (MCA), em 3 de Fevereiro de 2003, comunicando que, na sequência de terem surgido dúvidas nos resultados obtidos na revisão do processo de validação quanto à garantia de esterilidade do produto, a Ipsen Biopharm Limited iniciou a recolha voluntária do medicamento Erwinase 10000 UI, pó para solução injectável;
+Deliberação n.º 225/2003. - Considerando que Instituto Nacional da Farmácia e do Medicamento (INFARMED), recebeu um alerta de classe II, emitido pela Agência Inglesa do Medicamento (MCA), em 3 de Fevereiro de 2003, comunicando que, na sequência de terem surgido dúvidas nos resultados obtidos na revisão do processo de validação quanto à garantia de esterilidade do produto, a [nome] iniciou a recolha voluntária do medicamento Erwinase [número] UI, pó para solução injectável;
 
 O medicamento Erwinase 10000 UI, pó para solução injectável, tem como titular da autorização de introdução no mercado (AIM) a firma Ipsen Portugal - Produtos Farmacêuticos, S. A., com sede na Rua do General Ferreira Martins, Edifício Eça Queiróz, 8, 9.º, B;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -126,19 +128,19 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Américo Temporão Reis.
+[nome].
 
-Carlos Alberto Ponte da Luz.
+[nome].
 
 Representantes dos agricultores:
 
-Henrique Manuel Ponte da Luz.
+[nome].
 
-Carlos Alberto Fernandes Machado.
+[nome].
 
-Autarca de freguesia - Fernando Manuel de Barros Gonçalves.
+Autarca de freguesia - [nome].
 
-Representante da Autoridade Florestal Nacional - Augusto João Barbosa Maia.
+Representante da Autoridade Florestal Nacional - [nome].
 
 > Alterado pelo/a [Portaria n.º 1077/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1077-2009-3228002), publicado em 2009-10-23.
 

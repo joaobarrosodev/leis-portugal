@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1523/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 10 de Outubro de 2002:
 
-Rosa Maria Abrantes Silva, Ondina Maria da Silva Paiva Pinto, Maria Manuela Carvalho Moreira e Maria Augusta Ferreira Ribeiro, assistentes administrativas, escalão 1, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação do Porto - nomeadas, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exoneradas dos anteriores lugares a partir da data da aceitação do novo lugar.
+[nome], [nome], [nome], assistentes administrativas, escalão 1, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação do Porto - nomeadas, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exoneradas dos anteriores lugares a partir da data da aceitação do novo lugar.
 
-Maria Helena Pereira Dias Martins Ferreira, assistente administrativa principal, escalão 2, índice 225, do quadro de pessoal da Direcção-Geral de Transportes Terrestres - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação do Porto, na categoria de assistente administrativo principal, escalão 2, índice 225, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 2, índice 225, do quadro de pessoal da Direcção-Geral de Transportes Terrestres - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação do Porto, na categoria de assistente administrativo principal, escalão 2, índice 225, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

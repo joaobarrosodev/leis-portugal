@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 261/2002
 
-Deliberação n.º 261/2002. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelos despachos n.os 59/96, de 28 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, de 20 de Março de 1996, e 20 711/2001, de 11 de Setembro, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, de 3 de Outubro de 2001, o conselho de administração do Hospital de São José de Fafe delega e subdelega no director, Doutor José Alberto Dias dos Santos, a competência para a prática dos seguintes actos:
+Deliberação n.º 261/2002. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelos despachos n.os 59/96, de 28 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, de 20 de Março de 1996, e 20 711/2001, de 11 de Setembro, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, de 3 de Outubro de 2001, o conselho de administração do Hospital de São José de Fafe delega e subdelega no director, Doutor [nome], a competência para a prática dos seguintes actos:
 
 1 - Por delegação:
 
@@ -134,4 +136,4 @@ Deliberação n.º 261/2002. - Ao abrigo do disposto no n.º 2 do artigo 5.º do
 
 Esta deliberação produz efeitos a partir de 1 de Junho de 2001, ficando assim ratificados os actos praticados no âmbito das competências delegadas e subdelegadas.
 
-28 de Fevereiro de 2002. - O Conselho de Administração, José Alberto Dias dos Santos - Carmezinda Leite Martins.
+28 de Fevereiro de 2002. - O Conselho de Administração, José Alberto Dias dos Santos - [nome].

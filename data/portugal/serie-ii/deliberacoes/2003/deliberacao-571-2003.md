@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 571/2003. - Por deliberação de 26 de Março de 2003 do conselho de administração deste Centro:
 
-Marta Isabel Correia Fernandes, enfermeira, em regime de contrato de trabalho a termo certo neste Centro celebrado ao abrigo do [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro - autorizada a seu pedido a rescisão do contrato a partir de 7 de Abril de 2003.
+[nome], enfermeira, em regime de contrato de trabalho a termo certo neste Centro celebrado ao abrigo do [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro - autorizada a seu pedido a rescisão do contrato a partir de 7 de Abril de 2003.
 
 7 de Abril de 2003. - O Administrador Hospitalar, Carlos Gante.

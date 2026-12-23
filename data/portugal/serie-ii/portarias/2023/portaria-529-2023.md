@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:222692370:por
 title: Portaria n.º 529/2023
 short_title: null
-summary: Concessão da Medalha de Coragem, Abnegação e Humanidade, grau cobre, ao agente de 1.ª classe Nuno Alexandre de Matos
-  Alves e ao agente de 1.ª classe Carlos Manuel Gomes Barreto
+summary: Concessão da Medalha de Coragem, Abnegação e Humanidade, grau cobre, ao agente de 1.ª classe [nome] e ao agente de
+  1.ª classe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de coragem, abnegação e humanidade, grau cobre, ao 31001996 Agente de 1.ª Classe Nuno Alexandre de Matos Alves e ao 31001098 Agente de 1.ª Classe Carlos Manuel Gomes Barreto, pelos importantes serviços prestados no salvamento marítimo e socorro a náufragos.
+É concedida a medalha de coragem, abnegação e humanidade, grau cobre, ao [número] Agente de 1.ª Classe [nome] e ao [número] Agente de 1.ª Classe [nome], pelos importantes serviços prestados no salvamento marítimo e socorro a náufragos.
 
 28-09-2023. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

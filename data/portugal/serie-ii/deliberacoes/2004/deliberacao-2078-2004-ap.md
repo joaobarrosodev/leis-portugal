@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2078/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Outubro de 2004:
 
-Ana Isabel Marques Cardoso - autorizada a renovação do contrato de trabalho a termo certo, como enfermeira, a exercer funções no Centro de Saúde de Viseu 3, pelo período de três meses, a partir de 1 de Outubro de 2004.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, como enfermeira, a exercer funções no Centro de Saúde de Viseu 3, pelo período de três meses, a partir de 1 de Outubro de 2004.
 
 15 de Outubro de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

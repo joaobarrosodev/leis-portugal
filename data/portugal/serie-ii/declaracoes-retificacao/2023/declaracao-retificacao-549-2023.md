@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ deve ler-se:
 
 (3) O estudante deverá ter concluído o mínimo de 30 créditos ECTS.
 
-(4) RUN-EU (Regional University Network), composta pelas seguintes instituições parceiras: Instituto Politécnico de Leiria, que coordena, Technological University of the Shannon: Midlands Midwest (Irlanda), Széchenyi István University (SZE) (Hungria), Häme University of Applied Sciences HAMK (Finlândia), NHL Stenden University of Applied Sciences (Holanda), e FH Vorarlberg University of Applied Sciences (Áustria).
+(4) RUN-EU (Regional University Network), composta pelas seguintes instituições parceiras: Instituto Politécnico de Leiria, que coordena, Technological University of the Shannon: [nome] (Irlanda), [nome] (SZE) (Hungria), Häme University of Applied Sciences HAMK (Finlândia), NHL Stenden University of Applied Sciences (Holanda), e FH Vorarlberg University of Applied Sciences (Áustria).
 
 27 de junho de 2023. - A Presidente do IPCA, Maria José da Silva Fernandes.
 

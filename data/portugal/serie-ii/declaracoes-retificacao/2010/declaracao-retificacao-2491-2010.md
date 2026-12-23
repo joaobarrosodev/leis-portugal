@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ Para os devidos efeitos se declara que o aviso n.º 19778/2010, publicado no Di�
 
 3 - Âmbito do recrutamento - nos termos do disposto no n.º 4 do artigo 6.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, com as alterações introduzidas pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, o recrutamento faz-se de entre trabalhadores com relação jurídica de emprego público por tempo indeterminado previamente estabelecida.
 
-4 - Local de trabalho - Autoridade para as Condições de Trabalho, Praça de Alvalade, 1, em Lisboa.
+4 - Local de trabalho - Autoridade para as Condições de Trabalho, Praça [morada], em Lisboa.
 
 5 - Caracterização do posto de trabalho - um posto de trabalho na carreira de assistente técnico, categoria de coordenador técnico, para o sector de pessoal e assuntos gerais para coordenar as áreas de pessoal, expediente e arquivo com o conteúdo funcional:
 
@@ -191,7 +193,7 @@ e) Cumprimento das leis de vacinação obrigatória.
 
 11.1 - Não serão aceites candidaturas enviadas por correio electrónico.
 
-11.2 - Local de entrega das candidaturas - a apresentação da candidatura é efectuada pessoalmente, das 9 horas e 30 minutos às 12 horas e 30 minutos e das 14 horas e 30 minutos às 17 horas e 30 minutos, ou através de correio registado, com aviso de recepção, dirigido ao inspector-geral do Trabalho da Autoridade para as Condições de Trabalho, procedimento concursal - carreira de assistente técnico, da categoria de coordenador técnico - Praça de Alvalade, 1, 1749-073 Lisboa, até ao termo do prazo fixado para a apresentação das candidaturas.
+11.2 - Local de entrega das candidaturas - a apresentação da candidatura é efectuada pessoalmente, das 9 horas e 30 minutos às 12 horas e 30 minutos e das 14 horas e 30 minutos às 17 horas e 30 minutos, ou através de correio registado, com aviso de recepção, dirigido ao inspector-geral do Trabalho da Autoridade para as Condições de Trabalho, procedimento concursal - carreira de assistente técnico, da categoria de coordenador técnico - Praça [morada], [morada] Lisboa, até ao termo do prazo fixado para a apresentação das candidaturas.
 
 12 - Identificação dos documentos exigidos - a apresentação da candidatura deverá ser acompanhada, sob pena de exclusão, de:
 
@@ -297,15 +299,15 @@ c) A não reunião dos requisitos de admissão.
 
 27 - Composição do júri - o presente procedimento é composto por um presidente, dois vogais efectivos e dois vogais suplentes, a saber:
 
-Presidente - Maria Joana Sardinha Soldador, directora de serviços.
+Presidente - [nome], directora de serviços.
 
-1.º Vogal efectivo - António Norberto Rodrigues, chefe de divisão, que substituirá a presidente do júri nas suas faltas e impedimentos.
+1.º Vogal efectivo - [nome], chefe de divisão, que substituirá a presidente do júri nas suas faltas e impedimentos.
 
-2.º Vogal efectivo - José Serras Inácio, técnico superior.
+2.º Vogal efectivo - [nome], técnico superior.
 
-1.º Vogal suplente - Maria da Luz Veneno Santos, técnica superior.
+1.º Vogal suplente - [nome], técnica superior.
 
-2.º Vogal suplente - Maria Eduarda Abrunhosa da Silva Caridade, técnica superior.
+2.º Vogal suplente - [nome], técnica superior.
 
 28 - Nos termos previstos no n.º 2 do artigo 21.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, a presidente e o 2.º vogal efectivo possuem experiência na actividade inerente ao posto de trabalho a ocupar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,20 +164,20 @@ c) Mérito científico na elaboração de trabalhos de investigação e em proje
 
 10 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Mestre Luís Manuel Vicente Ferreira Simões, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Presidente - Mestre [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
 Vogais efectivos:
 
-Prof. Doutor António Gabriel da Silva St. Aubyn, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Prof. [nome]. Aubyn, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Prof.ª Doutora Adélia da Costa Sequeira dos Ramos Silva, professora associada com agregação do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Prof.ª [nome], professora associada com agregação do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Prof. Doutor Bento José Carrilho Miguéns Louro, professor associado da Universidade Nova de Lisboa.
+Prof. [nome], professor associado da Universidade Nova de Lisboa.
 
-Licenciada Maria Cecília E. M. G. Moura da Silva, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Licenciada [nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Licenciada Maria Amélia G. Brandão Jerónimo, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Licenciada [nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Vogal suplente - Licenciada Olívia de Vasconcelos e Sá Oliveira, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Vogal suplente - Licenciada [nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
 16 de Janeiro de 2003. - Pelo Presidente do Conselho Directivo, (Assinatura ilegível.)

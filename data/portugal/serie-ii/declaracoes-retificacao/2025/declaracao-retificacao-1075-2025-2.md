@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 12841/2025](ht
 
 Onde se lê:
 
-«Por despacho de 24/09/2025, da Presidente do Instituto Politécnico de Setúbal: Vera Lúcia Ferreira Martins Morgado - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo como assistente convidado, em regime de tempo parcial a 25 %, para exercer funções na Escola Superior de Saúde, com a remuneração mensal de 305,82 €, correspondente ao escalão 1, índice 100, pelo período de 22/09/2025 a 21/03/2026.»
+«Por despacho de 24/09/2025, da Presidente do Instituto Politécnico de Setúbal: [nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo como assistente convidado, em regime de tempo parcial a 25 %, para exercer funções na Escola Superior de Saúde, com a remuneração mensal de 305,82 €, correspondente ao escalão 1, índice 100, pelo período de 22/09/2025 a 21/03/2026.»
 
 deve ler-se:
 
-«Por despacho de 24/09/2025, da Presidente do Instituto Politécnico de Setúbal: Vera Lúcia Ferreira Martins Morgado - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo como assistente convidado, em regime de tempo parcial a 25 %, para exercer funções na Escola Superior de Saúde, com a remuneração mensal de 305,82 €, correspondente ao escalão 1, índice 100, pelo período de 01/10/2025 a 21/03/2026.»
+«Por despacho de 24/09/2025, da Presidente do Instituto Politécnico de Setúbal: [nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo como assistente convidado, em regime de tempo parcial a 25 %, para exercer funções na Escola Superior de Saúde, com a remuneração mensal de 305,82 €, correspondente ao escalão 1, índice 100, pelo período de 01/10/2025 a 21/03/2026.»
 
 19 de novembro de 2025. - A Administradora, Dr.ª Célia Costa.
 

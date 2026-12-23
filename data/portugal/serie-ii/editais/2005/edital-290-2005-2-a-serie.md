@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,19 +162,19 @@ Os requerentes que tenham obtido o grau de licenciado por equivalência concedid
 
 14 - O júri para seriação dos candidatos é constituído pelos seguintes professores da Escola Superior de Enfermagem de Bissaya Barreto:
 
-Presidente - Fernando Manuel Dias Henriques, professor-coordenador.
+Presidente - [nome], professor-coordenador.
 
 Vogais efectivos:
 
-Maria Paula Assis de Almeida Cordeiro, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Maria da Graça Campos Oliveira, professora-adjunta.
+[nome], professora-adjunta.
 
 Vogais suplentes:
 
-António José Pinto de Morais, professor-coordenador.
+[nome], professor-coordenador.
 
-Carlos Alberto Cruz Oliveira, professor-adjunto.
+[nome], professor-adjunto.
 
 15 - As reclamações a apresentar devem ser dirigidas à presidente do conselho directivo da Escola Superior de Enfermagem de Bissaya Barreto.
 

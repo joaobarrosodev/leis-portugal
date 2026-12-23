@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ validation:
 
 # Declaração de Retificação n.º 937/2024/2
 
-Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 53, de 14 de março de 2024, o Despacho n.º 2740/2024, de 22 de fevereiro, referente à delegação de competências na subdiretora, Prof.ª Doutora Ana Maria Matias Santos Balcão Reis Peão da Costa, retifica-se que onde se lê:
+Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 53, de 14 de março de 2024, o Despacho n.º 2740/2024, de 22 de fevereiro, referente à delegação de competências na subdiretora, Prof.ª [nome], retifica-se que onde se lê:
 
-"1 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do n.º 2 do artigo 28.º dos Estatutos da Faculdade de Economia da Universidade Nova de Lisboa - Nova School of Business and Economics (Nova SBE), homologados pelo Despacho n.º 3662/2022, de 10 de março de 2022, publicado no Diário da República, 2.ª série, n.º 61, de 28 de março de 2022 e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de janeiro, na redação atual, delego na Subdiretora desta Faculdade, Professora Doutora Ana Maria Matias Santos Balcão Reis Peão da Costa, as seguintes competências:"
+"1 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do n.º 2 do artigo 28.º dos Estatutos da Faculdade de Economia da Universidade Nova de Lisboa - Nova School of Business and Economics (Nova SBE), homologados pelo Despacho n.º 3662/2022, de 10 de março de 2022, publicado no Diário da República, 2.ª série, n.º 61, de 28 de março de 2022 e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de janeiro, na redação atual, delego na Subdiretora desta Faculdade, Professora [nome], as seguintes competências:"
 
 deve ler-se:
 
-"1 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, no n.º 1 do artigo 13.º dos Estatutos da Faculdade de Economia da Universidade Nova de Lisboa - Nova School of Business and Economics (Nova SBE), homologados pelo Despacho n.º 3662/2022, de 10 de março, publicado no Diário da República, 2.ª série, n.º 61, de 28 de março de 2022, e no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de janeiro, na redação atual, delego na subdiretora desta Faculdade, Prof.ª Doutora Ana Maria Matias Santos Balcão Reis Peão da Costa, as seguintes competências:".
+"1 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, no n.º 1 do artigo 13.º dos Estatutos da Faculdade de Economia da Universidade Nova de Lisboa - Nova School of Business and Economics (Nova SBE), homologados pelo Despacho n.º 3662/2022, de 10 de março, publicado no Diário da República, 2.ª série, n.º 61, de 28 de março de 2022, e no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de janeiro, na redação atual, delego na subdiretora desta Faculdade, Prof.ª [nome], as seguintes competências:".
 
 21 de outubro de 2024. - O Diretor, Prof. Doutor Pedro Manuel Sousa Mendes Oliveira.
 

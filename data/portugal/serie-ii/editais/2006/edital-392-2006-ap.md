@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1150,7 +1152,7 @@ Os actos e operações de natureza administrativa a praticar no âmbito das oper
 
 4 - Para efeitos de aplicação das taxas previstas no presente capítulo e no seguinte são consideradas as seguintes zonas geográficas do concelho, hierarquizadas em função da estimativa do custo médio do metro quadrado de terreno onde se insere a operação urbanística:
 
-Zona/nível I: matriz, Conceição e Ribeira Seca;
+Zona/nível I: matriz, [nome];
 
 Zona/nível II: Pico da Pedra e Rabo de Peixe;
 
@@ -1302,7 +1304,7 @@ A1 (metros quadrados) - o valor, em metros quadrados, da totalidade ou de parte 
 
 V1 - valor em euros para efeitos de cálculo correspondente ao custo do metro quadrado de construção na área do município, em conformidade com os seguintes valores estimativos hierarquizados em função da localização:
 
-Zona/nível I: matriz, Conceição e Ribeira Seca - Euro 90;
+Zona/nível I: matriz, [nome] - Euro 90;
 
 Zona/nível II: Pico da Pedra e Rabo de Peixe - Euro 50;
 

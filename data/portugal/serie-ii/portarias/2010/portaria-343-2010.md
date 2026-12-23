@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1469801:por
 title: Portaria n.º 343/2010
 short_title: null
-summary: Concessão da medalha da defesa nacional de 2.ª classe ao tenente-coronel ADMIL António Manuel Pereira Baptista
+summary: Concessão da medalha da defesa nacional de 2.ª classe ao tenente-coronel ADMIL [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 343/2010
 
-Louvo o tenente-coronel ADMIL NIM 06207184, António Manuel Pereira Baptista, pela forma muito competente e empenhada como, durante quatro anos, tem vindo a exercer as funções na área de ensino de Administração, no Instituto de Estudos Superiores Militares (IESM).
+Louvo o tenente-coronel ADMIL NIM [número], [nome], pela forma muito competente e empenhada como, durante quatro anos, tem vindo a exercer as funções na área de ensino de Administração, no Instituto de Estudos Superiores Militares (IESM).
 
-O tenente-coronel Pereira Baptista evidenciou elevados dotes de carácter, excepcional competência profissional e excelentes aptidões pedagógicas, como professor responsável por leccionar matérias da área de ensino de Administração, nomeadamente Teoria Geral de Administração, Gestão das Organizações, Administração de Recursos Financeiros e Emprego e Funcionamento de Serviços, aos diversos cursos ministrados no IESM, dos três ramos das Forças Armadas e da Guarda Nacional Republicana, bem como à componente específica do curso de Promoção a Oficial Superior do Exército, desenvolvendo a sua actividade com rigor conceptual e profundidade na abordagem às matérias, demonstrando uma natural aptidão para a docência, consubstanciada no inegável interesse que sempre despertou no corpo discente dos cursos a que se dirigiu.
+O tenente-coronel [nome] evidenciou elevados dotes de carácter, excepcional competência profissional e excelentes aptidões pedagógicas, como professor responsável por leccionar matérias da área de ensino de Administração, nomeadamente Teoria Geral de Administração, Gestão das Organizações, Administração de Recursos Financeiros e Emprego e Funcionamento de Serviços, aos diversos cursos ministrados no IESM, dos três ramos das Forças Armadas e da Guarda Nacional Republicana, bem como à componente específica do curso de Promoção a Oficial Superior do Exército, desenvolvendo a sua actividade com rigor conceptual e profundidade na abordagem às matérias, demonstrando uma natural aptidão para a docência, consubstanciada no inegável interesse que sempre despertou no corpo discente dos cursos a que se dirigiu.
 
-Oficial dotado de grande lealdade e de excelente capacidade de adaptação à natureza das tarefas, o tenente-coronel Pereira Baptista demonstrou ainda perseverança para melhorar as suas competências de docente. Escolhido para proferir a lição inaugural no ano lectivo 2005-2006, primeira sessão de abertura solene após a criação do IESM, foi a mesma objecto de apreciações elogiosas por parte das várias entidades presentes.
+Oficial dotado de grande lealdade e de excelente capacidade de adaptação à natureza das tarefas, o tenente-coronel [nome] demonstrou ainda perseverança para melhorar as suas competências de docente. Escolhido para proferir a lição inaugural no ano lectivo 2005-2006, primeira sessão de abertura solene após a criação do IESM, foi a mesma objecto de apreciações elogiosas por parte das várias entidades presentes.
 
-Merece, também, referência o excelente desempenho do tenente-coronel Pereira Baptista enquanto assessor no âmbito da cooperação técnico-militar com Angola, tendo sido objecto de uma referência elogiosa por parte do director do Instituto Superior de Ensino Militar de Angola.
+Merece, também, referência o excelente desempenho do tenente-coronel [nome] enquanto assessor no âmbito da cooperação técnico-militar com Angola, tendo sido objecto de uma referência elogiosa por parte do director do Instituto Superior de Ensino Militar de Angola.
 
-Em todas as actividades em que esteve envolvido, o tenente-coronel Pereira Baptista sempre pautou a sua acção pela clareza de propósitos, capacidade de análise e de decisão, reveladoras de um elevado potencial e aptidão para organizar, chefiar ou comandar, que o apontam como um oficial particularmente dotado para o desempenho de cargos de grande responsabilidade.
+Em todas as actividades em que esteve envolvido, o tenente-coronel [nome] sempre pautou a sua acção pela clareza de propósitos, capacidade de análise e de decisão, reveladoras de um elevado potencial e aptidão para organizar, chefiar ou comandar, que o apontam como um oficial particularmente dotado para o desempenho de cargos de grande responsabilidade.
 
-Pelas exemplares qualidades de abnegação, de lealdade e pelo excepcional espírito de integração e de cooperação demonstrados nas múltiplas actividades em que tem vindo a participar, o tenente-coronel Pereira Baptista tornou-se credor do reconhecimento público, exercendo com notabilidade as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
+Pelas exemplares qualidades de abnegação, de lealdade e pelo excepcional espírito de integração e de cooperação demonstrados nas múltiplas actividades em que tem vindo a participar, o tenente-coronel [nome] tornou-se credor do reconhecimento público, exercendo com notabilidade as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Instituto de Estudos Superiores Militares e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao tenente-coronel ADMIL António Manuel Pereira Baptista.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao tenente-coronel ADMIL [nome].
 
 2 de Março de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

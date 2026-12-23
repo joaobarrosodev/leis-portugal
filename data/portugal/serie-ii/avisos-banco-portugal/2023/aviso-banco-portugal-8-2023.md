@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -283,32 +285,32 @@ A comunicação ao Banco de Portugal das informações previstas no presente Avi
 | 100 |  |  | Nome | A/N | Nome do prestador de serviços/subcontratante. |  |
 | 110 |  |  | País da sede do fornecedor | A/N | País da sede do prestador de serviços/subcontratante. |  |
 | 120 |  |  | Morada do prestador de serviços | A/N | Morada do prestador de serviços/subcontratante. |  |
-| 130 |  |  | Prestador intragrupo? | ("Intragrupo"/ "SPI"/ "Não") | "Intragrupo" se o prestador de serviços/subcontratante faz parte do grupo da Instituição ou é detido por instituições do grupo. No caso de o serviço ser subcontratado em cadeia a prestador(es) fora do grupo da instituição, o acordo de subcontratação não deverá ser considerado como intragrupo;<br>"SPI" se o acordo estiver abrangido um Sistema de Proteção Institucional da instituição;<br>"Não" se nenhuma das opções se verificar. |  |
+| 130 |  |  | [nome] | ("Intragrupo"/ "SPI"/ "Não") | "Intragrupo" se o prestador de serviços/subcontratante faz parte do grupo da Instituição ou é detido por instituições do grupo. No caso de o serviço ser subcontratado em cadeia a prestador(es) fora do grupo da instituição, o acordo de subcontratação não deverá ser considerado como intragrupo;<br>"SPI" se o acordo estiver abrangido um Sistema de Proteção Institucional da instituição;<br>"Não" se nenhuma das opções se verificar. |  |
 | 140 |  |  | Nome da Autoridade de supervisão do prestador de serviços | A/N | Nome da Autoridade de supervisão do prestador de serviços/subcontratante no contexto do parágrafo 63a das Guidelines da EBA sobre acordos de subcontratação, no caso de o prestador de serviços ser uma entidade supervisionada. Caso contrário, preencher "N/A". |  |
 | 150 |  |  | Empresa-mãe | A/N | Nome da empresa mãe do prestador de serviços/subcontratante. |  |
 | 160 |  |  | País da sede da empresa-mãe | A/N | País da sede da empresa mãe do prestador de serviços/subcontratante. |  |
-| 221 | Função<br>subcontratada | Aplicável a todos<br>os acordos | Categoria da função subcontratada | Numérico | A categoria principal da função subcontratada;<br>Seleção de um dos seguintes critérios:<br>1 - Serviços administrativos<br>2 - Prevenção de Branqueamento de Capitais e Financiamento ao Terrorismo<br>3 - Serviços de Gestão e Transporte de Numerário<br>4 - Serviços de Apoio ao Cliente<br>5 - Serviços de Custódia e Gestão de Organismos de Investimento Coletivo<br>6 - Finanças, Tesouraria, Contabilidade e Reporte<br>7 - Serviços de Tecnologias de Informação e Comunicação<br>8 - Atividades de Funções de Controlo Interno<br>9 - Serviços de Investimentos | ✔ |
+| 221 | Função<br>subcontratada | Aplicável a todos<br>os acordos | Categoria da função subcontratada | Numérico | A categoria principal da função subcontratada;<br>Seleção de um dos seguintes critérios:<br>1 - Serviços administrativos<br>2 - Prevenção de Branqueamento de Capitais e Financiamento ao Terrorismo<br>3 - Serviços de Gestão e Transporte de Numerário<br>4 - Serviços de Apoio ao Cliente<br>5 - Serviços de [nome]<br>6 - Finanças, Tesouraria, Contabilidade e Reporte<br>7 - Serviços de Tecnologias de Informação e Comunicação<br>8 - Atividades de Funções de Controlo Interno<br>9 - Serviços de Investimentos | ✔ |
 |  |  |  |  |  | 10 - Serviços de Financiamento<br>11 - Outros<br>12 - Serviços de Pagamentos<br>13 - Serviços em Valores Mobiliários<br>Selecione a opção "Outras" se nenhuma das categorias aí identificadas se enquadrar. |  |
 | 230 |  |  | Breve descrição da função subcontratada | A/N | Breve descrição da função subcontratada em texto livre (máximo 300 carateres).<br>Deve ser sempre preenchida quando a escolha da categoria e subcategoria de atividades não permita por si só compreender claramente qual o âmbito e a exata natureza da função subcontratada, mas em especial quando a categoria "Outras" é escolhida nas colunas anteriores. |  |
-| 231 |  |  | Função essencial ou importante? | ("Sim"/"Não") | Indicação sobre se a função é ou não considerada essencial ou importante. ("Sim"/"Não") |  |
+| 231 |  |  | [nome] | ("Sim"/"Não") | Indicação sobre se a função é ou não considerada essencial ou importante. ("Sim"/"Não") |  |
 | 232 |  |  | Instituições no âmbito da consolidação prudencial que recorrem à função subcontratada | A/N | Instituições abrangidas pelo âmbito da consolidação prudencial que recorrem à função subcontratada. |  |
 | 233 |  |  | Nível de dependência | ("Reduzida"/"Média"/"Elevada"/"Impossível") | Se a capacidade para substituir o prestador de serviços da função subcontratada é "Reduzida", "Média", "Elevada" ou "Impossível", inclusive pela própria Instituição, considerando ainda o impacto de interrupção da função em causa, de acordo com a avaliação interna da própria instituição. |  |
 | 240 |  |  | Se foram ou não transferidos dados pessoais ou se o seu tratamento foi subcontratado a um prestador de serviços | ("Sim"/"Não") | Se o acordo envolve a partilha de dados pessoais com terceiros (incluindo o prestador de serviços e/ou os subcontratantes)". ("Sim"/"Não") |  |
-| 250 |  |  | País(es) de armazenamento dos dados | A/N | País(es) onde os dados serão (eventualmente) armazenados. |  |
-| 260 |  |  | País(es) em que são prestados os serviços | A/N | País(es) em que são prestados os serviços subcontratados. |  |
+| 250 |  |  | [nome] | A/N | País(es) onde os dados serão (eventualmente) armazenados. |  |
+| 260 |  |  | [nome] | A/N | País(es) em que são prestados os serviços subcontratados. |  |
 | 300 |  |  | Modelo de serviço de computação em nuvem | ("Software-as-a-Service", "Infrastructure-as-a-Service", "Platform-as-a-Service", "Other", "N/A") | Modelo do serviço de computação em nuvem de entre as seguintes opções: "Software-as-a-Service", "Infrastructure-as-a-Service", "Platform-as-a-Service", "Other" or "N/A". |  |
 | 310 |  |  | Modelo de implementação do serviço de computação em nuvem | ("Publica", "Privada", "Híbrida", "Comunitária", "N/A") | Modelo de distribuição do serviço de computação em nuvem de entre as seguintes opções: "Publica", "Privada", "Híbrida", "Comunitária" or "N/A". |  |
 | 320 |  |  | Computação em nuvem - natureza dos dados objeto da subcontratação | A/N | Breve descrição da natureza dos dados que são armazenados através de computação em nuvem; "N/A" se não utilizar computação em nuvem. |  |
-| 470 |  | Acordos essenciais/<br>importantes | Resultado da avaliação da substituibilidade do prestador de serviços | ("Fácil"/ "Difícil"/ "Impossível") | Seleção de uma das seguintes opções: "Fácil"; "Difícil"; "Impossível", de acordo com a avaliação da instituição |  |
+| 470 |  | Acordos essenciais/<br>importantes | [nome] | ("Fácil"/ "Difícil"/ "Impossível") | Seleção de uma das seguintes opções: "Fácil"; "Difícil"; "Impossível", de acordo com a avaliação da instituição |  |
 | 480 |  |  | Dificuldade de reintegração da função subcontratada | ("Reduzida"/"Elevada"/"Impossível") | Selecionar de entre as seguintes opções: "Reduzida"; "Elevada" ou; "Impossível". |  |
-| 490 |  |  | Impacto de descontinuar a função subcontratada | A/N | Breve descrição (máximo de 300 carateres) do impacto de descontinuar a função subcontratada. |  |
+| 490 |  |  | [nome] | A/N | Breve descrição (máximo de 300 carateres) do impacto de descontinuar a função subcontratada. |  |
 | 510 |  |  | Apoio a operações de negócio urgentes | ("Sim"/"Não") | Se a função subcontratada apoia operações de negócio que sejam urgentes ("Sim"/"Não"). |  |
 | 500 |  |  | Nomes de prestadores de serviços alternativos | A/N | Exemplos de potenciais prestadores de serviços alternativos a quem a Instituição poderia igualmente subcontratar a função subcontratada, de acordo com a avaliação efetuada na coluna anterior. Se apresentar vários, separar por ";". |  |
 | 011 | Subcontratação<br>em cadeia | Acordos essenciais/<br>importantes | Número de referência interno da relação de subcontratação em cadeia | A/N | Número de referência interno da relação de subcontratação em cadeia atribuído pela instituição. | ✔ |
-| 420 |  |  | Nome do(s) Subcontra-tante(s) em Cadeia | A/N | Nome do prestador de serviços em cadeia. |  |
-| 430 |  |  | País de Registo do(s) Prestador(es) de Serviço em Cadeia | A/N | País onde o prestador de serviços em cadeia está registado. |  |
-| 440 |  |  | País(es) onde o serviço vai ser prestado pelo(s) Prestador(es) de Serviço em Cadeia | A/N | País(es) onde o prestador de serviços em cadeia irá prestar o serviço. |  |
-| 450 |  |  | País(es) de armazenamento dos dados pelo(s) Prestador(es) de Serviço em Cadeia | A/N | País(es) onde os dados serão (eventualmente) armazenados pelo prestador de serviços em cadeia. |  |
+| 420 |  |  | [nome] | A/N | Nome do prestador de serviços em cadeia. |  |
+| 430 |  |  | [nome] | A/N | País onde o prestador de serviços em cadeia está registado. |  |
+| 440 |  |  | [nome] | A/N | País(es) onde o prestador de serviços em cadeia irá prestar o serviço. |  |
+| 450 |  |  | [nome] | A/N | País(es) onde os dados serão (eventualmente) armazenados pelo prestador de serviços em cadeia. |  |
 | 460 |  |  | Se foram ou não transferidos dados pessoais ou se o seu tratamento foi sujeito a subcontratação em cadeia | ("Sim"/"Não") | Se a prestação de serviços em cadeia envolve a partilha de dados pessoais com terceiros". ("Sim"/"Não") |  |
 
 ## ANEXO II — Modelo de formato para comunicação de funções subcontratadas
@@ -360,31 +362,31 @@ A comunicação ao Banco de Portugal das informações previstas no presente Avi
 | 100 |  |  | Nome | A/N | Nome do prestador de serviços/subcontratante. |  |
 | 110 |  |  | País da sede do fornecedor | A/N | País da sede do prestador de serviços/subcontratante. |  |
 | 120 |  |  | Morada do prestador de serviços | A/N | Morada do prestador de serviços/subcontratante. |  |
-| 130 |  |  | Prestador intragrupo? | ("Intragrupo"/ "SPI"/ "Não") | "Intragrupo" se o prestador de serviços/subcontratante faz parte do grupo da Instituição ou é detido por instituições do grupo. No caso de o serviço ser subcontratado em cadeia a prestador(es) fora do grupo da instituição, o acordo de subcontratação não deverá ser considerado como intragrupo;<br>"SPI" se o acordo estiver abrangido um Sistema de Proteção Institucional da instituição;<br>"Não" se nenhuma das opções se verificar. |  |
+| 130 |  |  | [nome] | ("Intragrupo"/ "SPI"/ "Não") | "Intragrupo" se o prestador de serviços/subcontratante faz parte do grupo da Instituição ou é detido por instituições do grupo. No caso de o serviço ser subcontratado em cadeia a prestador(es) fora do grupo da instituição, o acordo de subcontratação não deverá ser considerado como intragrupo;<br>"SPI" se o acordo estiver abrangido um Sistema de Proteção Institucional da instituição;<br>"Não" se nenhuma das opções se verificar. |  |
 | 140 |  |  | Nome da Autoridade de supervisão do prestador de serviços | A/N | Nome da Autoridade de supervisão do prestador de serviços/subcontratante no contexto do parágrafo 63a das Guidelines da EBA sobre acordos de subcontratação, no caso de o prestador de serviços ser uma entidade supervisionada. Caso contrário, preencha "N/A". |  |
 | 150 |  |  | Empresa-mãe | A/N | Nome da empresa mãe do prestador de serviços/subcontratante. |  |
 | 160 |  |  | País da sede da empresa-mãe | A/N | País da sede da empresa mãe do prestador de serviços/subcontratante. |  |
-| 221 | Função<br>subcontratada | Aplicável a todos<br>os acordos | Categoria da função subcontratada | Numérico | A categoria principal da função subcontratada;<br>Seleção de um dos seguintes critérios:<br>1 - Serviços administrativos<br>2 - Prevenção de Branqueamento de Capitais e Financiamento ao Terrorismo<br>3 - Serviços de Gestão e Transporte de Numerário<br>4 - Serviços de Apoio ao Cliente<br>5 - Serviços de Custódia e Gestão de Organismos de Investimento Coletivo<br>6 - Finanças, Tesouraria, Contabilidade e Reporte<br>7 - Serviços de Tecnologias de Informação e Comunicação<br>8 - Atividades de Funções de Controlo Interno<br>9 - Serviços de Investimentos<br>10 - Serviços de Financiamento<br>11 - Outros<br>12 - Serviços de Pagamentos<br>13 - Serviços em Valores Mobiliários<br>Selecione a opção "Outras" se nenhuma das categorias aí identificadas se enquadrar. | ✔ |
+| 221 | Função<br>subcontratada | Aplicável a todos<br>os acordos | Categoria da função subcontratada | Numérico | A categoria principal da função subcontratada;<br>Seleção de um dos seguintes critérios:<br>1 - Serviços administrativos<br>2 - Prevenção de Branqueamento de Capitais e Financiamento ao Terrorismo<br>3 - Serviços de Gestão e Transporte de Numerário<br>4 - Serviços de Apoio ao Cliente<br>5 - Serviços de [nome]<br>6 - Finanças, Tesouraria, Contabilidade e Reporte<br>7 - Serviços de Tecnologias de Informação e Comunicação<br>8 - Atividades de Funções de Controlo Interno<br>9 - Serviços de Investimentos<br>10 - Serviços de Financiamento<br>11 - Outros<br>12 - Serviços de Pagamentos<br>13 - Serviços em Valores Mobiliários<br>Selecione a opção "Outras" se nenhuma das categorias aí identificadas se enquadrar. | ✔ |
 | 230 |  |  | Breve descrição da função subcontratada | A/N | Breve descrição da função subcontratada em texto livre (máximo 300 carateres).<br>Deve ser sempre preenchida quando a escolha da categoria e subcategoria de atividades não permita por si só compreender claramente qual o âmbito e a exata natureza da função subcontratada, mas em especial quando a categoria "Outras" é escolhida nas colunas anteriores. |  |
-| 231 |  |  | Função essencial ou importante? | ("Sim"/"Não") | Indicação sobre se a função é ou não considerada essencial ou importante. ("Sim"/"Não") |  |
+| 231 |  |  | [nome] | ("Sim"/"Não") | Indicação sobre se a função é ou não considerada essencial ou importante. ("Sim"/"Não") |  |
 | 232 |  |  | Instituições no âmbito da consolidação prudencial que recorrem à função subcontratada | A/N | Instituições abrangidas pelo âmbito da consolidação prudencial que recorrem à função subcontratada. |  |
 | 233 |  |  | Nível de dependência | ("Reduzida"/"Média"/"Elevada"/"Impossível") | Se a capacidade para substituir o prestador de serviços da função subcontratada é "Reduzida", "Média", "Elevada" ou "Impossível", inclusive pela própria Instituição, considerando ainda o impacto de interrupção da função em causa, de acordo com a avaliação interna da própria instituição. |  |
 | 240 |  |  | Se foram ou não transferidos dados pessoais ou se o seu tratamento foi subcontratado a um prestador de serviços | ("Sim"/"Não") | Se o acordo envolve a partilha de dados pessoais com terceiros (incluindo o prestador de serviços e/ou os subcontratantes)". ("Sim"/"Não") |  |
-| 250 |  |  | País(es) de armazenamento dos dados | A/N | País(es) onde os dados serão (eventualmente) armazenados. |  |
-| 260 |  |  | País(es) em que são prestados os serviços | A/N | País(es) em que são prestados os serviços subcontratados. |  |
+| 250 |  |  | [nome] | A/N | País(es) onde os dados serão (eventualmente) armazenados. |  |
+| 260 |  |  | [nome] | A/N | País(es) em que são prestados os serviços subcontratados. |  |
 | 300 |  |  | Modelo de serviço de computação em nuvem | ("Software-as-a-Service", "Infrastructure-as-a-Service", "Platform-as-a-Ser-vice", "Other", "N/A") | Modelo do serviço de computação em nuvem de entre as seguintes opções: "Software-as-a-Service", "Infrastructure-as-a-Service", "Platform-as-a-Service", "Other" or "N/A". |  |
 | 310 |  |  | Modelo de implementação do serviço de computação em nuvem | ("Publica", "Privada", "Híbrida", "Comunitária", "N/A") | Modelo de distribuição do serviço de computação em nuvem de entre as seguintes opções: "Publica", "Privada", "Híbrida", "Comunitária" or "N/A". |  |
 | 320 |  |  | Computação em nuvem - natureza dos dados objeto da subcontratação | A/N | Breve descrição da natureza dos dados que são armazenados através de computação em nuvem; "N/A" se não utilizar computação em nuvem. |  |
-| 470 |  | Acordos essenciais/<br>importantes | Resultado da avaliação da substituibilidade do prestador de serviços | ("Fácil"/ "Difícil"/ "Impossível") | Seleção de uma das seguintes opções: "Fácil"; "Difícil"; "Impossível", de acordo com a avaliação da instituição |  |
+| 470 |  | Acordos essenciais/<br>importantes | [nome] | ("Fácil"/ "Difícil"/ "Impossível") | Seleção de uma das seguintes opções: "Fácil"; "Difícil"; "Impossível", de acordo com a avaliação da instituição |  |
 | 480 |  |  | Dificuldade de reintegração da função subcontratada | ("Reduzida"/Elevada"/"Impossível") | Selecionar de entre as seguintes opções: "Reduzida"; "Elevada" ou; "Impossível". |  |
-| 490 |  |  | Impacto de descontinuar a função subcontratada | A/N | Breve descrição (máximo de 300 carateres) do impacto de descontinuar a função subcontratada. |  |
+| 490 |  |  | [nome] | A/N | Breve descrição (máximo de 300 carateres) do impacto de descontinuar a função subcontratada. |  |
 | 510 |  |  | Apoio a operações de negócio urgentes | ("Sim"/"Não") | Se a função subcontratada apoia operações de negócio que sejam urgentes ("Sim"/"Não"). |  |
 | 500 |  |  | Nomes de prestadores de serviços alternativos | A/N | Exemplos de potenciais prestadores de serviços alternativos a quem a Instituição poderia igualmente subcontratar a função subcontratada, de acordo com a avaliação efetuada na coluna anterior. Se apresentar vários, separar por ";". |  |
 | 011 | Subcontratação<br>em cadeia | Acordos essenciais/<br>importantes | Número de referência interno da relação de subcontratação em cadeia | A/N | Número de referência interno da relação de subcontratação em cadeia atribuído pela instituição. | ✔ |
-| 420 |  |  | Nome do(s) Subcontra-tante(s) em Cadeia | A/N | Nome do prestador de serviços em cadeia. |  |
-| 430 |  |  | País de Registo do(s) Prestador(es) de Serviço em Cadeia | A/N | País onde o prestador de serviços em cadeia está registado. |  |
-| 440 |  |  | País(es) onde o serviço vai ser prestado pelo(s) Prestador(es) de Serviço em Cadeia | A/N | País(es) onde o prestador de serviços em cadeia irá prestar o serviço. |  |
-| 450 |  |  | País(es) de armazenamento dos dados pelo(s) Prestador(es) de Serviço em Cadeia | A/N | País(es) onde os dados serão (eventualmente) armazenados pelo prestador de serviços em cadeia. |  |
+| 420 |  |  | [nome] | A/N | Nome do prestador de serviços em cadeia. |  |
+| 430 |  |  | [nome] | A/N | País onde o prestador de serviços em cadeia está registado. |  |
+| 440 |  |  | [nome] | A/N | País(es) onde o prestador de serviços em cadeia irá prestar o serviço. |  |
+| 450 |  |  | [nome] | A/N | País(es) onde os dados serão (eventualmente) armazenados pelo prestador de serviços em cadeia. |  |
 | 460 |  |  | Se foram ou não transferidos dados pessoais ou se o seu tratamento foi sujeito a subcontratação em cadeia | ("Sim"/"Não") | Se a prestação de serviços em cadeia envolve a partilha de dados pessoais com terceiros". ("Sim"/"Não") |  |
 
 317140283

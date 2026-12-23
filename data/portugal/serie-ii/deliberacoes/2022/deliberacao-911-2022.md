@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 O Conselho de Administração da SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E. (SPMS, E. P. E.), ao abrigo do disposto nos n.os 1 e 2, do artigo 11.º, e nas alíneas a) e b) do n.º 1 do artigo 12.º dos respetivos Estatutos, aprovados em anexo ao [Decreto-Lei n.º 19/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2010-611341), de 22 de março, na sua redação atual, e de harmonia com o disposto nos artigos 44.º a 46.º do Código do Procedimento Administrativo, delibera:
 
-1 - Delegar na Vogal do Conselho de Administração, Sandra Paula Nunes Cavaca Saraiva de Almeida, com a faculdade de subdelegar, os poderes para:
+1 - Delegar na Vogal do Conselho de Administração, [nome], com a faculdade de subdelegar, os poderes para:
 
 a) Autorizar a abertura de procedimentos e realização de despesa com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao limite de (euro) 350.000,00 (trezentos e cinquenta mil euros) e praticar todos os atos subsequentes aos respetivos procedimentos de aquisição;
 
@@ -103,7 +105,7 @@ c) Autorizar, em conjunto com um dos membros do Conselho de Administração, a a
 
 d) Autorizar, em conjunto com um dos membros do Conselho de Administração, o pagamento de despesa superior a (euro) 350.000,00 (trezentos e cinquenta mil euros).
 
-2 - Delegar no Vogal do Conselho de Administração, Ponciano Manuel Castanheira de Oliveira, com a faculdade de subdelegar, os poderes para:
+2 - Delegar no Vogal do Conselho de Administração, [nome], com a faculdade de subdelegar, os poderes para:
 
 a) Autorizar a abertura de procedimentos e realização de despesa com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao limite de (euro) 350.000,00 (trezentos e cinquenta mil euros) e praticar todos os atos subsequentes aos respetivos procedimentos de aquisição;
 

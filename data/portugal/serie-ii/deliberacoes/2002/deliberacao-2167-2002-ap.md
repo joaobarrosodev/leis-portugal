@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 2167/2002 - AP
 
-Deliberação n.º 2167/2002 - AP. - O conselho de direcção do Instituto Nacional de Emergência Médica, ao abrigo do disposto nos artigos 35.º, n.os 1 e 2, 36.º e 39.º do Código do Procedimento Administrativo, delibera proceder à atribuição do pelouro da área da Direcção dos Serviços de Planeamento e Informática ao vogal Dr. Pedro José Pinto Homem e Sousa.
+Deliberação n.º 2167/2002 - AP. - O conselho de direcção do Instituto Nacional de Emergência Médica, ao abrigo do disposto nos artigos 35.º, n.os 1 e 2, 36.º e 39.º do Código do Procedimento Administrativo, delibera proceder à atribuição do pelouro da área da Direcção dos Serviços de Planeamento e Informática ao vogal Dr. [nome].
 
 O presente despacho produz efeitos reportados a 1 de Agosto de 2002, ficando ratificados todos os actos entretanto praticados no respectivo âmbito.
 

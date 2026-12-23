@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1491982:por
 title: Despacho (extracto) n.º 18355/2009
 short_title: null
-summary: Equiparação a bolseiro sem vencimento concedida à técnica superior Luiza Margarida Gehl da Fonseca Bastos Baptista
-  Melo
+summary: Equiparação a bolseiro sem vencimento concedida à técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 18355/2009
 
-Por despacho da Professora Ana Reis, de 27 de Julho de 2008, proferido por delegação de competências, foi concedida equiparação a bolseiro sem vencimento, de 1 de Outubro de 2009 a 30 de Setembro de 2010, à técnica superior Luiza Margarida Gehl da Fonseca Bastos Mesquita Melo.
+Por despacho da Professora [nome], de 27 de Julho de 2008, proferido por delegação de competências, foi concedida equiparação a bolseiro sem vencimento, de 1 de Outubro de 2009 a 30 de Setembro de 2010, à técnica superior [nome].
 
 31 de Julho de 2009. - A Chefe de Divisão, Prazeres Freitas.
 

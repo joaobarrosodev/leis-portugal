@@ -32,7 +32,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:889143863:por'
     detail: Revogado pelo Acordo Colectivo de Trabalho n.º 79/2024
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -894,11 +896,11 @@ Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regi
 
 Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014:
 
-Eduardo da Rocha Ferreira.
+[nome].
 
 Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014:
 
-António Ricardo da Silva Ferreira.
+[nome].
 
 Depositado em 11 de janeiro de 2022, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 1/2022, a fls. 33 do Livro n.º 3.
 

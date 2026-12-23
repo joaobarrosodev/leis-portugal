@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -257,7 +259,7 @@ Os casos omissos no presente Regulamento são resolvidos por deliberação do Co
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-(1) Manual de Frascati: proposta de práticas exemplares para inquéritos sobre investigação e desenvolvimento experimental/OCDE - Organização para a Cooperação e Desenvolvimento Económico; trad. More Than Just Words; rev. Sophie Arnaut. - [S.l.]: F-Iniciativas, imp. 2007 (Assafarge: Gráfica de Coimbra). - 333 p.; 24 cm. - Bibliografia, p. 319-323.
+(1) Manual de Frascati: proposta de práticas exemplares para inquéritos sobre investigação e desenvolvimento experimental/OCDE - Organização para a Cooperação e Desenvolvimento Económico; trad. [nome]; rev. [nome]. - [S.l.]: F-Iniciativas, imp. 2007 (Assafarge: Gráfica de Coimbra). - 333 p.; 24 cm. - Bibliografia, p. 319-323.
 
 23 de março de 2023. - O Presidente do Conselho Diretivo do Instituto Português do Mar e da Atmosfera, I. P., Jorge Miguel Alberto de Miranda.
 

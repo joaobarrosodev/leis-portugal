@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75566071:por
 title: Regulamento n.º 955/2016
 short_title: null
-summary: Regulamento do Teatro Académico de Gil Vicente
+summary: Regulamento do Teatro Académico de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ validation:
 
 Nos termos do n.º 2 do artigo 26.º e da alínea x) do n.º 1 do artigo 49.º dos Estatutos da Universidade de Coimbra, homologados pelo despacho normativo n.º 43/2008, de 1 de setembro, ouvido o Senado na sua reunião de 7 de setembro de 2016, aprovo, por despacho de 28 de setembro de 2016, o seguinte Regulamento:
 
-Regulamento do Teatro Académico de Gil Vicente
+Regulamento do Teatro Académico de [nome]
 
 Preâmbulo
 
-Inaugurado em 1961, o Teatro Académico de Gil Vicente (TAGV) é o único edifício teatral universitário do país, possuindo, assim, caráter de exceção cultural no território português. Remodelado em 2015 e 2016, o TAGV tem tido um papel único na oferta cultural da Universidade, da cidade de Coimbra e de Portugal, com uma programação cultural diversificada e intensa, bem integrada nas redes nacionais e internacionais do teatro, da dança, da música, da performance e do cinema.
+Inaugurado em 1961, o Teatro Académico de [nome] (TAGV) é o único edifício teatral universitário do país, possuindo, assim, caráter de exceção cultural no território português. Remodelado em 2015 e 2016, o TAGV tem tido um papel único na oferta cultural da Universidade, da cidade de Coimbra e de Portugal, com uma programação cultural diversificada e intensa, bem integrada nas redes nacionais e internacionais do teatro, da dança, da música, da performance e do cinema.
 
 ###### Artigo 1.º — Natureza
 
-O Teatro Académico de Gil Vicente (TAGV) é, nos termos do artigo 26.º dos Estatutos da Universidade de Coimbra, uma Unidade de Extensão Cultural e de Apoio à Formação da Universidade de Coimbra, que desenvolve as suas atividades de acordo com aqueles Estatutos, as disposições do presente regulamento e as orientações estratégicas definidas pelos órgãos competentes da Universidade de Coimbra (UC).
+O Teatro Académico de [nome] (TAGV) é, nos termos do artigo 26.º dos Estatutos da Universidade de Coimbra, uma Unidade de Extensão Cultural e de Apoio à Formação da Universidade de Coimbra, que desenvolve as suas atividades de acordo com aqueles Estatutos, as disposições do presente regulamento e as orientações estratégicas definidas pelos órgãos competentes da Universidade de Coimbra (UC).
 
 ###### Artigo 2.º — Missão e atribuições
 
@@ -192,11 +194,11 @@ As dúvidas e omissões que resultem da aplicação do presente regulamento são
 
 ###### Artigo 9.º — Disposições transitórias
 
-O mandato do atual diretor do Teatro Académico de Gil Vicente mantém-se com a entrada em vigor do presente regulamento.
+O mandato do atual diretor do Teatro Académico de [nome] mantém-se com a entrada em vigor do presente regulamento.
 
 ###### Artigo 10.º — Norma revogatória
 
-Todas as anteriores versões do regulamento do Teatro Académico de Gil Vicente são revogadas com a entrada em vigor do presente regulamento.
+Todas as anteriores versões do regulamento do Teatro Académico de [nome] são revogadas com a entrada em vigor do presente regulamento.
 
 ###### Artigo 11.º — Entrada em vigor
 

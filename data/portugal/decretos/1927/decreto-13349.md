@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13349-1927-458575
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13349-1927-458575
+  content_url: https://files.diariodarepublica.pt/1s/1927/03/06300/04520453.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:00:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dc68a2879652d172f00c71f90ff4abb490e935de52d7f339b73e61f9c9f941de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:00:46Z'
+  checked_at: '2026-12-23T14:47:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13349
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/06300/04520453.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/06300/04520453.pdf)
+
+Considerando a conveniência de fisar o modo de reexutamento do pessoal menor das escolas primárias no sentido de se obter maior rendimento do seu trabaiho com manifesta economia para o Estado, sem prejuizo do legítimos direitos adquiridos :
+
+Convindo estabelecer normas equitativas no que respeita à fixação do número de serventes que devem corresponder ao serviço de cada escola:
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições: .
+
+Hei por bem deeretar, para valer como lei, o se guinte:
+
+Artigo 1.º Os setventes das escolas de ensino primário geral e infantil serão assalariados, podendo ser dis. pensados do serviço por simples despacho, quando tal se julgue conveniente.
+
+& ímico. De futuro só indivíduos do sexo feminino poderão ser assalariados para desempenhar as funções de servente.
+
+Art. 2.º Em cada escola o número de serventes será igual ao cociente inteiro do número de professores por três.
+
+§ 1.º Continua a observar-se o disposto na segunda alínea do artigo 5.º do decreto n.º 8:517, de 23 de Novembro de 1922.
+
+§ 2.º Em cada escola de Lisboa e Pôrto haverá, pelo menos, um servente.
+
+Art. 3.º Os vencimentos anuais dos serventes são os seguintes :
+
+Nas escolas de 1.º categoria, . 240500 Nas escolas do 2.º categoria. .. 180800 Nas escolas de 3.º categoria. +... 120500 § único. Os vencimentos a que se refere êste artigo são multiplicados pelo coeficiente 12 estabelecido pela lei n.º 1:668 ou por outro que venha a ser fixado.
+
+Art. 4.º Os actuais serventes contratados continuarão na mesma situação até finalizar o seu contrato, que não será renovado.
+
+Art. 5.º Os serventes de nomeação vitalícia continuam ao abrigo das disposições em vigor à data da publicação do presente decreto, podendo ser deslocados por conveniência de serviço dentro da mesma localidade.
+
+Art. 6.º Os serventes não podem fazer-se substituir no desempenho das suas funções.
+
+Art. 7.º Os serventes assalariados têm direito à aposentação nos termos do decreto n.º 1 de 17 de Julho de 1886.
+
+Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 26 de Março de 1927. — AxtÔxIO ÓSCAR DE FRAGOSO CARONA — Adriano da Costa Macedo—Manuel Rodrigues Júnior — João José Sinel de Cordes-— Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Curvalho Teixeira — João Belo — José Alfredo Mendes de Mogalhães =- Felisberto Alves Pedrosa.

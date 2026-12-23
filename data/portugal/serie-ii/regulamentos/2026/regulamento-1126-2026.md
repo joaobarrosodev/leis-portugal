@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -498,7 +500,7 @@ Em tudo o que não for expressamente previsto no presente regulamento em matéri
 
 6 - A pessoa titular singular tem direito ao acesso, retificação, oposição e apagamento dos dados fornecidos, com as limitações previstas no RGPD, bem como à reclamação junto da Comissão Nacional de Proteção de Dados ou outra entidade de controlo competente.
 
-7 - Qualquer reclamação deverá ser dirigida ao(à) Encarregado(a) de Proteção de Dados da Câmara Municipal de Odivelas, através dos seguintes meios: endereço eletrónico (protecaodedados@cm-odivelas.pt) ou contacto telefónico (219320000).
+7 - Qualquer reclamação deverá ser dirigida ao(à) Encarregado(a) de Proteção de Dados da Câmara Municipal de Odivelas, através dos seguintes meios: endereço eletrónico (protecaodedados@cm-odivelas.pt) ou contacto telefónico ([número]).
 
 ###### Artigo 29.º — Entrada em vigor
 

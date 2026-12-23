@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:204852268:por
 title: Deliberação n.º 1352/2022
 short_title: null
-summary: Torna público que Cláudia Semedo Brito concluiu com sucesso o período experimental na carreira e categoria de técnico
-  superior
+summary: Torna público que [nome] concluiu com sucesso o período experimental na carreira e categoria de técnico superior
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Conclusão com sucesso do período experimental
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 junho, que aprovou a Lei Geral do Trabalho em Funções Públicas (LTFP), torna-se público que concluiu com sucesso o período experimental, Cláudia Semedo Brito, com nota final de 18 valores (Muito Bom), e cuja classificação final homologuei em 3 de novembro, no âmbito do procedimento concursal comum, [Aviso n.º 9890/2021](https://diariodarepublica.pt/dr/detalhe/aviso/9890-2021-164090083), publicado no Diário da República, 2.ª série, 26 de maio de 2021, para a carreira e categoria de técnico superior do mapa de pessoal do Alto Comissariado para as Migrações, I. P.
+Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 junho, que aprovou a Lei Geral do Trabalho em Funções Públicas (LTFP), torna-se público que concluiu com sucesso o período experimental, [nome], com nota final de 18 valores (Muito Bom), e cuja classificação final homologuei em 3 de novembro, no âmbito do procedimento concursal comum, [Aviso n.º 9890/2021](https://diariodarepublica.pt/dr/detalhe/aviso/9890-2021-164090083), publicado no Diário da República, 2.ª série, 26 de maio de 2021, para a carreira e categoria de técnico superior do mapa de pessoal do Alto Comissariado para as Migrações, I. P.
 
 22-11-2022. - O Vogal do Conselho Diretivo, José Reis.
 

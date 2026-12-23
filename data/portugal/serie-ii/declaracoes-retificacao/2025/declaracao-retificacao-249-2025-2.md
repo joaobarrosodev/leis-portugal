@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 Retifica o [Aviso n.º 1975/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/1975-2025-904235327), publicado no Diário da República, 2.ª série, n.º 15, de 22 de janeiro de 2025, e o [Aviso n.º 4082/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/4082-2025-906944134), publicado no Diário da República, 2.ª série, n.º 29, de 11 de fevereiro de 2025
 
-No Aviso, deste Município, n.º 1975/2025/2, publicado no Diário da República, 2.ª série, n.º 15, de 22 de janeiro de 2025, onde se lê «Paula Alexandra Alves Cardoso Ferreira, com efeitos a 01 de novembro de 2024, posicionado na 1.ª posição remuneratória, nível 5, da tabela remuneratória única da carreira/categoria de Técnica Superior» deve ler-se «Paula Alexandra Alves Cardoso Ferreira, com efeitos a 1 de novembro de 2024, posicionada na 1.ª posição remuneratória, nível 16, da tabela remuneratória única da carreira/categoria de técnica superior».
+No Aviso, deste Município, n.º 1975/2025/2, publicado no Diário da República, 2.ª série, n.º 15, de 22 de janeiro de 2025, onde se lê «[nome], com efeitos a 01 de novembro de 2024, posicionado na 1.ª posição remuneratória, nível 5, da tabela remuneratória única da carreira/categoria de Técnica Superior» deve ler-se «[nome], com efeitos a 1 de novembro de 2024, posicionada na 1.ª posição remuneratória, nível 16, da tabela remuneratória única da carreira/categoria de técnica superior».
 
-No Aviso, deste Município, n.º 4082/2025/2, publicado no Diário da República, 2.ª série, n.º 29, de 11 de fevereiro de 2025, onde se lê «José Manuel Matos Biscaia» deve ler-se «José Manuel Biscaia Matos».
+No Aviso, deste Município, n.º 4082/2025/2, publicado no Diário da República, 2.ª série, n.º 29, de 11 de fevereiro de 2025, onde se lê «[nome]» deve ler-se «[nome]».
 
 11 de fevereiro de 2025. - O Presidente da Câmara, Flávio Miguel Tacanho Massano.
 

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5253-1919-205430
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5253-1919-205430
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/05200/04140414.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:00:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 80c824090fd0d66769a6c268aa6c7b345ddfebce8f16621691ba935080af0796
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:00:17Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5253
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05200/04140414.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05200/04140414.pdf)
+
+'Tornando-so necessário reforçar a verba destinada a ocorrer, no corrente ano económico, ao pagamento das despesas relativas à extinção do tifo exantemático c do outras epidemias que continuam grassando no paiss
+
+Em nomo da Nação, o Govêrno da República Portuguesa decreta, e cu promulgo, para valer como lei, o seguinto: , o
+
+Artigo 1.º É aberto no Ministério dás Finanças, a favor do Ministério do Trabalho, um credito extraordinário de 8300.0008, quantia que reforçarã a dotação do artigo 51.º, capítulo 12.º, do orçamento da despesa extrãordinária do último dos mencionados Ministérios para 0 ano econômico de 1918-1919.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, 2 quom o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramento como nôle se contêm.
+
+O Presidente do Ministério o os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 12 de Março de 1919, — João no Canto | Casrro Siva ANTUNES —- José Relvas — Francisco Manuel Couceiro da Costa— António de Paiva Gomes — António Maria de Preitas Soares — Tito Augusto de Morais — Júlio do Patrocínio Martins — José Carlos da Muia — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 2176/2010
 
 Por ter sido publicado com inexactidão o aviso n.º 13710/2008 Diário da República, 2.ª série, n.º 86, de 5 de Maio de 2008, relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «natural de Luanda» deve ler-se «natural do Lubango».
 
-22 de Outubro de 2010. - Pelo Director Nacional, Teresa Maria Carneiro de Andrade, Inspectora Superior.
+22 de Outubro de 2010. - Pelo Director Nacional, [nome], Inspectora Superior.
 
 203846961

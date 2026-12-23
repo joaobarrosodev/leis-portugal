@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,19 +124,19 @@ f) Seis exemplares do curriculum vitae detalhado e quaisquer documentos que prov
 
 5 - O júri do concurso, nomeado por meu despacho de 8 de Maio de 2000, terá a seguinte composição:
 
-Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Presidente - Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais:
 
-Prof.ª Doutora Maria Teresa Anes Duarte Nogueira, professora auxiliar da Faculdade de Ciências da Universidade de Lisboa.
+Prof.ª [nome], professora auxiliar da Faculdade de Ciências da Universidade de Lisboa.
 
-Prof.ª Doutora Raquel Ramos de Olival Prata dos Santos, professora auxiliar da Faculdade de Ciências da Universidade de Lisboa.
+Prof.ª [nome], professora auxiliar da Faculdade de Ciências da Universidade de Lisboa.
 
-Professor-coordenador José Manuel Borges Henriques Faria Paixão da Escola Superior de Gestão do Instituto Politécnico de Tomar.
+Professor-coordenador [nome] Superior de Gestão do Instituto Politécnico de Tomar.
 
-Professor-coordenador Luís Miguel Merca Fernandes da Escola Superior de Tecnologia do Instituto Politécnico de Tomar.
+Professor-coordenador [nome] Superior de Tecnologia do Instituto Politécnico de Tomar.
 
-O presidente será substituído nos seus impedimentos pelo vogal professor-coordenador José Manuel Borges Henriques Faria Paixão.
+O presidente será substituído nos seus impedimentos pelo vogal professor-coordenador [nome].
 
 6 - O concurso é válido apenas para o preenchimento do lugar em referência.
 

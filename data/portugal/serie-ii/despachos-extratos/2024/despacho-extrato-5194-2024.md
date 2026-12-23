@@ -4,7 +4,7 @@ id: pt:dre:864389479:por
 title: Despacho (extrato) n.º 5194/2024
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor
-  coordenador com agregação com Luís Manuel Ferreira da Silva.
+  coordenador com agregação com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 5194/2024
 
-Por despacho do presidente do Instituto Politécnico de Lisboa, de 12 de abril de 2024, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor coordenador com agregação, com o Doutor Luís Manuel Ferreira da Silva, decorrente da obtenção do título de agregado, com a remuneração mensal correspondente ao escalão 2, índice 255, com início a 28.03.2024.
+Por despacho do presidente do Instituto Politécnico de Lisboa, de 12 de abril de 2024, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professor coordenador com agregação, com o Doutor [nome], decorrente da obtenção do título de agregado, com a remuneração mensal correspondente ao escalão 2, índice 255, com início a 28.03.2024.
 
 26 de abril de 2024. - O Presidente do Instituto Superior de Engenharia de Lisboa, Prof. Doutor José Manuel Peixoto Nascimento.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2447956:por
 title: Portaria n.º 233/2011
 short_title: null
-summary: Nomeação do capitão-de-fragata Paulo Jorge de Oliveira Cavaleiro Ângelo
+summary: Nomeação do capitão-de-fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 7.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro:
 
-Exonerar o capitão-de-mar-e-guerra M (24681) Paulo Jorge da Silva Ribeiro, do cargo OPS 432 - staff officer, NDC, no International Military Staff (IMS), em Bruxelas, Reino da Bélgica.
+Exonerar o capitão-de-mar-e-guerra M ([número]) [nome], do cargo OPS 432 - staff officer, NDC, no International Military Staff (IMS), em Bruxelas, Reino da Bélgica.
 
-Nomear o capitão-de-fragata M (20085) Paulo Jorge de Oliveira Cavaleiro Ângelo, para o cargo OPS/432 - staff officer, education & training exercices, no referido IMS.
+Nomear o capitão-de-fragata M ([número]) [nome], para o cargo OPS/432 - staff officer, education & training exercices, no referido IMS.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 1 de Agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma.
 

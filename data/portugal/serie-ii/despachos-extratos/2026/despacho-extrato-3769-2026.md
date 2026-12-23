@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1074947714:por
 title: Despacho (extrato) n.º 3769/2026
 short_title: null
-summary: Autoriza a celebração de contrato de trabalho em funções públicas como assistente convidado com João Miguel Marreiros.
+summary: Autoriza a celebração de contrato de trabalho em funções públicas como assistente convidado com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de 05/02/2026 do(a) Presidente do Instituto Politécnico de Setúbal, Ângela Maria Gomes Teles de Matos Cremon de Lemos.
 
-João Miguel Marreiros - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 244,66 € como Assistente convidado a 20 %, correspondente ao escalão 1, índice 100, pelo período de 02/02/2026 a 01/08/2026, para exercer funções na Escola Superior de Ciências Empresariais.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 244,66 € como Assistente convidado a 20 %, correspondente ao escalão 1, índice 100, pelo período de 02/02/2026 a 01/08/2026, para exercer funções na Escola Superior de Ciências Empresariais.
 
 13 de março de 2026. - A Administradora, Dr.ª Célia Costa.
 

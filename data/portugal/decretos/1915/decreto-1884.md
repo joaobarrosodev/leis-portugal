@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1884-1915-415633
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1884-1915-415633
+  content_url: https://files.diariodarepublica.pt/1s/1915/09/18600/09950995.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:13:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 72c5722675c11fc5705e78b50d40e6d18af1d0d6b875f5d7c516b048c6592691
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:13:45Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1884
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/18600/09950995.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/18600/09950995.pdf)
+
+Existindo actualmente uma vaga de Senador em cada um dos distritos de Coimbra, Funchal o Ponta Delgada; hei por bem, sob proposta do Ministro -do Interior, e nos termos do artigo 17.º da Jei de 1 de Junho do corrento ano, convocar para o dia 24 do próximo mês de Qutubro os colégios eleitorais das respectivas circunscrições, para preenchimento das ditas vagas de Senadores, devendo em tudo cumpiir-se o que dispõe o Código Eleitoral de 3 de Julho de 1913 e demais legislação eleitoral em vigor.
+
+O Ministro do Interior assim o .tenha entendido e faça executar. Dado nos Paços do Governo da República, em- 110 publicado em. 15 do “Setembro. de 1915.-— Jog.
+
+Teófilo Braga — José Augustó Ferreira da Silva.

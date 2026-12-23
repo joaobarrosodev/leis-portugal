@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Quadro de Oficiais TPAA
 
 ALF GRAD TEN, os:
 
-TEN TPAA 129445 J Vítor Emanuel de Carvalho Rodrigues de Almeida AT1
+TEN TPAA [número] J [nome] AT1
 
-TEN RHL-OFI 133230 K Daniela Filipa Alves dos Anjos Morato Lourenço DP
+TEN RHL-OFI [número] K [nome]
 
-TEN TPAA 129428 J Tiago Miguel Antunes Teotóneo AFA
+TEN TPAA [número] J [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT2009.
 
 Preenchem vagas em aberto no respectivo Quadro.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TPAA 128158-F Valter Joaquim Silvestre da Cruz.
+São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TPAA [número] [nome].
 
 Mantêm o escalão remuneratório em que se encontram.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:99849
 title: Autorização da CNPD n.º 120/2017
 short_title: null
-summary: Gina Santiago Rubino — Prescrição medicamentosa eletrónica
+summary: '[nome] — Prescrição medicamentosa eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Gina Santiago Rubino'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 12987/2016 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 120 2017 1 - O Pedido
-Gina Santiago Rubino, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+[nome], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 Como dados pessoais registados vêm referidos nome e número de utente do Sistema
 Nacional de Saúde, os quais são recolhidos de forma direta presencialmente.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitam presencialmente junto do responsável.
@@ -138,7 +138,7 @@ Dias úteis das 10 às 13 h
 Processo n° 12987/2016 | 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável: Gina Santiago Rubino.
+Responsável: [nome].
 Finalidade: prescrição eletrónica de medicamentos.
 Categorias de dados pessoais tratados: os dados enunciados no artigo 9.°, n.º 1 da Portaria
 Forma de exercício do direito de acesso e retificação: No momento da recolha de dados deve ser assegurado o direito de informação nos termos dos artigos 10.° da LPDP. Deve ainda ser assegurado o direito de acesso nos termos do artigo 11.° da LPDP.

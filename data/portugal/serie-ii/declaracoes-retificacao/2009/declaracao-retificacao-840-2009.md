@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2307789:por
 title: Declaração de Rectificação n.º 840/2009
 short_title: null
-summary: Rectifica o posto do comandante Mendes dos Santos
+summary: Rectifica o posto do comandante [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 840/2009
 
-Por ter saído com inexactidão no Diário da República n.º 40, de 26 de Fevereiro de 2009, a p. 7694, os números 1 e 2 do [Despacho n.º 6309/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6309-2009-1803805), de 19 de Fevereiro de 2009, rectifica-se onde se lê "Capitão-de-mar-e-guerra Manuel Patrocínio Mendes dos Santos" deve ler-se "Capitão-de-fragata Manuel Patrocínio Mendes dos Santos".
+Por ter saído com inexactidão no Diário da República n.º 40, de 26 de Fevereiro de 2009, a p. 7694, os números 1 e 2 do [Despacho n.º 6309/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6309-2009-1803805), de 19 de Fevereiro de 2009, rectifica-se onde se lê "Capitão-de-mar-e-guerra [nome]" deve ler-se "Capitão-de-fragata [nome]".
 
 12 de Março de 2009. - O Director-Geral, José Manuel Penteado e Silva Carreira, vice-almirante.

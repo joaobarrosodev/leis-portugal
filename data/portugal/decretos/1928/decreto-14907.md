@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14907-1928-652547
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14907-1928-652547
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/01400/01430143.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:53:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f84604bd066a38594d0f245d4a196b62fc53339ea43bde0983da31f8e25947e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:53:36Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14907
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01400/01430143.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01400/01430143.pdf)
+
+Considerando que, pelo decreto n.º 10:929, publicado no Diário do Govêrno n.º 158, 1.º série, de 17 de Julho de 1925, foram definitivamente cedidos à Janta de Freguesia do Alfena, concelho de Valongo, distrito do Pôrto, para a construção de edifícios destinados à instalação das escolas de ensino primário geral, habitação dos professores, campo de gimnástica e do jogos, o antigo presbrtério da mosma freguesia bem como todo o terreno do passal;
+
+Considerando que à Junta de Freguesia cessionária foi arbitrado o prazo. de seis e de vinte e quatro meses, para rospectivamente so iniciarem e concluírem as obras designadas no decreto, sob pena de êste ser declarado sem efeito, revertendo os bens cedidos à posse do Estado, sem direito a indomaização ou restituição por parte da unta ;
+
+Considerando que, embora tenha a Junta de Freguesia dado a uma parte do antigo passal, à aplicação consignada no decreto de cedência, construindo os edifícios escolares, habitação dos professores, campo de gimnástica e de jogos o jardins, nenhuma aplicação tiveram o edifício do presbitério, o quintal anexo e uma porção de terrono do passal, adjacente ao quintal e separado do resto do terreno pela avenida de acesso aos odifícios escolares ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro da Justiça e dos Cultos, ouvida a Comissão Jurisdicional dos Bens Cuituais: hei por bem decretar que seja considerado sem ofeito o decreto n.º 10:929, publicado no Diário do Govêrno n.º 158, 1.º série, de 17 do Julho de 1925, na parte em que cede à Junta de Freguesia de Alfena, concelho de Valongo, distrito do Porto, o antigo presbitério da freguesia e quintal anexo o uma porção de terreno do antigo passal, confinante com o mencionado quintal e limitado pela avenida de acesso aos edifícios escolares, que revertem à posse o propriedado do Estado, mantondo-se a cedência quanto ao terreno do passal já ocupado com os referidos edifícios escolares, habitação dos professores, campo de gimnástica e de jogos e jardins.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Covêrno da Repáblica, 16 de Janeiro de 1928..— António ÓsCAR DE FRAgoso Carmona — Manuel Rodrigues Júnior.

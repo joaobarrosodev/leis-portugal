@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -812,32 +814,32 @@ Neste artigo os preços enquadram-se no Tipo A - os que decorrem de um ato admin
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CAPÍTULO VVENDASArtigo 6.ºMerchandising |  |  |  |  |  |  |  |  |  |  |  |
 | 1 - Vitrine: |  |  |  |  |  |  |  |  |  |  |  |
-| 1.1 - Livro És tu - Susana Jorge | 0,00 € | 0,00 € | 8,58 € | 0,00 € | 0,00 € | 0,00 € | 8,58 € | 12,26 € | 1 | 0 % | 43 % |
-| 1.2 - Livro O que vês? - Susana Jorge | 0,00 € | 0,00 € | 7,92 € | 0,00 € | 0,00 € | 0,00 € | 7,92 € | 11,32 € | 1 | 0 % | 43 % |
-| 1.3 - Livro Coração sem cor - Susana Jorge | 0,00 € | 0,00 € | 7,92 € | 0,00 € | 0,00 € | 0,00 € | 7,92 € | 11,32 € | 1 | 0 % | 43 % |
-| 1.4 - Livro Coração sem cor…sem diferenças - Susana Jorge | 0,00 € | 0,00 € | 7,92 € | 0,00 € | 0,00 € | 0,00 € | 7,92 € | 11,32 € | 1 | 0 % | 43 % |
-| 1.5 - Livro Quando eu for grande…quero ser jornalista - Nathalie Dias | 0,00 € | 0,00 € | 9,25 € | 0,00 € | 0,00 € | 0,00 € | 9,25 € | 13,21 € | 1 | 0 % | 43 % |
-| 1.6 - Livro Niko Panduru e a Missão especial - Paula Marinho | 0,00 € | 0,00 € | 11,57 € | 0,00 € | 0,00 € | 0,00 € | 11,57 € | 12,26 € | 1 | 0 % | 6 % |
-| 1.7 - Livro Artes, Ofícios, Tradições e Figuras Típicas do concelho de Loulé - Fernando Graça | 0,00 € | 0,00 € | 18,87 € | 0,00 € | 0,00 € | 0,00 € | 18,87 € | 18,87 € | 1 | 0 % | 0 % |
-| 1.8 - Livro Lendas de Loulé Ilustradas - Fernando Graça | 0,00 € | 0,00 € | 14,15 € | 0,00 € | 0,00 € | 0,00 € | 14,15 € | 14,15 € | 1 | 0 % | 0 % |
-| 1.9 - Livro O Resgate dos cavalos-marinhos - Goreti Costa - Talentos Unidos | 0,00 € | 0,00 € | 4,72 € | 0,00 € | 0,00 € | 0,00 € | 4,72 € | 4,72€ | 1 | 0 % | 0 % |
-| 1.10 - Livro João Camaleão e o Mistério das obras de arte - Goreti Costa - Talentos Unidos | 0,00 € | 0,00 € | 4,72 € | 0,00 € | 0,00 € | 0,00 € | 4,72 € | 4,72€ | 1 | 0 % | 0 % |
-| 1.11 - Livro E o Amor… - Sílvia Viegas | 0,00 € | 0,00 € | 12,26 € | 0,00 € | 0,00 € | 0,00 € | 12,26 € | 13,21 € | 1 | 0 % | 8 % |
-| 1.12 - Livro João Balão e Maria Garfina - Filipa Madeira | 0,00 € | 0,00 € | 7,55 € | 0,00 € | 0,00 € | 0,00 € | 7,55 € | 9,43 € | 1 | 0 % | 25 % |
-| 1.13 - Livro Fantabulosidades d’Aqui e d’Além - Vanda de La Salete | 0,00 € | 0,00 € | 10,38 € | 0,00 € | 0,00 € | 0,00 € | 10,38 € | 11,32 € | 1 | 0 % | 9,1 % |
-| 1.14 - Livro Afinal, o que esconde o Natal? - Vanda de La Salete | 0,00 € | 0,00 € | 10,38 € | 0,00 € | 0,00 € | 0,00 € | 10,38 € | 11,32 € | 1 | 0 % | 9,1 % |
-| 1.15 - Livro As minhas e outras Memórias de Quarteira - César Correia | 0,00 € | 0,00 € | 17,24 € | 0,00 € | 0,00 € | 0,00 € | 17,24 € | 17,24 € | 1 | 0 % | 0 % |
-| 1.16 - Livro A Villa romana de Vilamoura. Uma visita - Miguel de Aragão Soares | 0,00 € | 0,00 € | 14,00 € | 0,00 € | 0,00 € | 0,00 € | 14,00€ | 14,15 € | 1 | 0 % | 1,1 % |
-| 1.17 - Livro Este livro que vos deixo - volume I - António Aleixo | 0,00 € | 0,00 € | 10,55 € | 0,00 € | 0,00 € | 0,00 € | 10,55 € | 14,06 € | 1 | 0 % | 33,3 % |
-| 1.18 - Livro Este livro que vos deixo: inéditos - volume II - António Aleixo | 0,00 € | 0,00 € | 10,55 € | 0,00 € | 0,00 € | 0,00 € | 10,55 € | 14,06 € | 1 | 0 % | 33,3 % |
+| 1.1 - Livro És tu - [nome] | 0,00 € | 0,00 € | 8,58 € | 0,00 € | 0,00 € | 0,00 € | 8,58 € | 12,26 € | 1 | 0 % | 43 % |
+| 1.2 - Livro O que vês? - [nome] | 0,00 € | 0,00 € | 7,92 € | 0,00 € | 0,00 € | 0,00 € | 7,92 € | 11,32 € | 1 | 0 % | 43 % |
+| 1.3 - Livro Coração sem cor - [nome] | 0,00 € | 0,00 € | 7,92 € | 0,00 € | 0,00 € | 0,00 € | 7,92 € | 11,32 € | 1 | 0 % | 43 % |
+| 1.4 - Livro Coração sem cor…sem diferenças - [nome] | 0,00 € | 0,00 € | 7,92 € | 0,00 € | 0,00 € | 0,00 € | 7,92 € | 11,32 € | 1 | 0 % | 43 % |
+| 1.5 - Livro Quando eu for grande…quero ser jornalista - [nome] | 0,00 € | 0,00 € | 9,25 € | 0,00 € | 0,00 € | 0,00 € | 9,25 € | 13,21 € | 1 | 0 % | 43 % |
+| 1.6 - Livro [nome] e a Missão especial - [nome] | 0,00 € | 0,00 € | 11,57 € | 0,00 € | 0,00 € | 0,00 € | 11,57 € | 12,26 € | 1 | 0 % | 6 % |
+| 1.7 - Livro Artes, Ofícios, Tradições e Figuras Típicas do concelho de Loulé - [nome] | 0,00 € | 0,00 € | 18,87 € | 0,00 € | 0,00 € | 0,00 € | 18,87 € | 18,87 € | 1 | 0 % | 0 % |
+| 1.8 - Livro Lendas de [nome] - [nome] | 0,00 € | 0,00 € | 14,15 € | 0,00 € | 0,00 € | 0,00 € | 14,15 € | 14,15 € | 1 | 0 % | 0 % |
+| 1.9 - Livro O Resgate dos cavalos-marinhos - [nome] - Talentos Unidos | 0,00 € | 0,00 € | 4,72 € | 0,00 € | 0,00 € | 0,00 € | 4,72 € | 4,72€ | 1 | 0 % | 0 % |
+| 1.10 - Livro [nome] e o Mistério das obras de arte - [nome] - Talentos Unidos | 0,00 € | 0,00 € | 4,72 € | 0,00 € | 0,00 € | 0,00 € | 4,72 € | 4,72€ | 1 | 0 % | 0 % |
+| 1.11 - Livro E o Amor… - [nome] | 0,00 € | 0,00 € | 12,26 € | 0,00 € | 0,00 € | 0,00 € | 12,26 € | 13,21 € | 1 | 0 % | 8 % |
+| 1.12 - Livro [nome] - [nome] | 0,00 € | 0,00 € | 7,55 € | 0,00 € | 0,00 € | 0,00 € | 7,55 € | 9,43 € | 1 | 0 % | 25 % |
+| 1.13 - Livro Fantabulosidades d’Aqui e d’Além - [nome] | 0,00 € | 0,00 € | 10,38 € | 0,00 € | 0,00 € | 0,00 € | 10,38 € | 11,32 € | 1 | 0 % | 9,1 % |
+| 1.14 - Livro Afinal, o que esconde o Natal? - [nome] | 0,00 € | 0,00 € | 10,38 € | 0,00 € | 0,00 € | 0,00 € | 10,38 € | 11,32 € | 1 | 0 % | 9,1 % |
+| 1.15 - Livro As minhas e outras Memórias de Quarteira - [nome] | 0,00 € | 0,00 € | 17,24 € | 0,00 € | 0,00 € | 0,00 € | 17,24 € | 17,24 € | 1 | 0 % | 0 % |
+| 1.16 - Livro A Villa romana de Vilamoura. Uma visita - [nome] | 0,00 € | 0,00 € | 14,00 € | 0,00 € | 0,00 € | 0,00 € | 14,00€ | 14,15 € | 1 | 0 % | 1,1 % |
+| 1.17 - Livro Este livro que vos deixo - volume I - [nome] | 0,00 € | 0,00 € | 10,55 € | 0,00 € | 0,00 € | 0,00 € | 10,55 € | 14,06 € | 1 | 0 % | 33,3 % |
+| 1.18 - Livro Este livro que vos deixo: inéditos - volume II - [nome] | 0,00 € | 0,00 € | 10,55 € | 0,00 € | 0,00 € | 0,00 € | 10,55 € | 14,06 € | 1 | 0 % | 33,3 % |
 | 1.19 - Livro Em cima do Mar Salgado - Poeta Pardal | 0,00 € | 0,00 € | 11,32 € | 0,00 € | 0,00 € | 0,00 € | 11,32 € | 11,32 € | 1 | 0 % | 0 % |
 | 1.20 - Livro As Aventuras do Octávio - A Ânfora da Amizade | 0,00 € | 0,00 € | 5,16 € | 0,00 € | 0,00 € | 0,00 € | 5,16 € | 7,08 € | 1 | 0 % | 37,1 % |
-| 1.21 - Livro As Aventuras do Octávio - O Amor Anda no Mar | 0,00 € | 0,00 € | 5,16 € | 0,00 € | 0,00 € | 0,00 € | 5,16 € | 7,08 € | 1 | 0 % | 37,1 % |
+| 1.21 - Livro As Aventuras do Octávio - O [nome] no Mar | 0,00 € | 0,00 € | 5,16 € | 0,00 € | 0,00 € | 0,00 € | 5,16 € | 7,08 € | 1 | 0 % | 37,1 % |
 | 1.22 - Livro As Aventuras do Octávio - O Fantasma Feniscadinho | 0,00 € | 0,00 € | 5,16 € | 0,00 € | 0,00 € | 0,00 € | 5,16 € | 7,08 € | 1 | 0 % | 37,1 % |
 | 1.23 - Lápis Octávio | 0,00 € | 0,00 € | 0,75 € | 0,00 € | 0,00 € | 0,00 € | 0,75 € | 1,22 € | 1 | 0 % | 62,6 % |
 | 1.24 - Pin logótipo em serigrafia | 0,00 € | 0,00 € | 1,85 € | 0,00 € | 0,00 € | 0,00 € | 1,85 € | 2,03 € | 1 | 0 % | 9,9 % |
 | 1.25 - Pin brasão metálico | 0,00 € | 0,00 € | 1,02 € | 0,00 € | 0,00 € | 0,00 € | 1,02 € | 1,22 € | 1 | 0 % | 19,6 % |
-| 1.26 - Pin Nossa Senhora da Conceição | 0,00 € | 0,00 € | 0,95 € | 0,00 € | 0,00 € | 0,00 € | 0,95 € | 1,06 € | 1 | 0 % | 11,2 % |
+| 1.26 - [nome] Senhora da Conceição | 0,00 € | 0,00 € | 0,95 € | 0,00 € | 0,00 € | 0,00 € | 0,95 € | 1,06 € | 1 | 0 % | 11,2 % |
 | 1.27 - Garrafa azul 590 ml | 0,00 € | 0,00 € | 3,23 € | 0,00 € | 0,00 € | 0,00 € | 3,23 € | 3,66 € | 1 | 0 % | 13,3 % |
 | 1.28 - Garrafa transparente 500 ml | 0,00 € | 0,00 € | 2,27 € | 0,00 € | 0,00 € | 0,00 € | 2,27 € | 3,25 € | 1 | 0 % | 43,3 % |
 | 1.29 - Caneta simples | 0,00 € | 0,00 € | 0,12 € | 0,00 € | 0,00 € | 0,00 € | 0,12 € | 0,41 € | 1 | 0 % | 238,7 % |
@@ -855,29 +857,29 @@ Neste artigo os preços enquadram-se no Tipo A - os que decorrem de um ato admin
 | 1.41 - Emblema bordado | 0,00 € | 0,00 € | 1,30 € | 0,00 € | 0,00 € | 0,00 € | 1,30 € | 2,03 € | 1 | 0 % | 56,3 % |
 | 1.42 - Emblema estampado | 0,00 € | 0,00 € | 1,46 € | 0,00 € | 0,00 € | 0,00 € | 1,46 € | 1,63 € | 1 | 0 % | 11,4 % |
 | 1.43 - Copo reutilizável | 0,00 € | 0,00 € | 0,20 € | 0,00 € | 0,00 € | 0,00 € | 0,20 € | 0,81 € | 1 | 0 % | 306,5 % |
-| 1.44 - Livro Pedro e Inês Numa Aventura em Busca das Memórias Perdidas - Rute Rodrigues | 0,00 € | 0,00 € | 13,21 € | 0,00 € | 0,00 € | 0,00 € | 13,21 € | 13,21 € | 1 | 0 % | 0 % |
-| 1.45 - Livro Benny tem um sonho - Lídia Farinha | 0,00 € | 0,00 € | 8,49 € | 0,00 € | 0,00 € | 0,00 € | 8,49 € | 8,49 € | 1 | 0 % | 0 % |
-| 1.46 - Livro O Gangue do Circo - Renato Valentim | 0,00 € | 0,00 € | 9,34 € | 0,00 € | 0,00 € | 0,00 € | 9,34 € | 10,38€ | 1 | 0 % | 11,1 % |
-| 1.47 - Livro Missão Salvamento - Renato Valentim | 0,00 € | 0,00 € | 9,34 € | 0,00 € | 0,00 € | 0,00 € | 9,34 € | 10,38€ | 1 | 0 % | 11,1 % |
-| 1.48 - Livro O Reino dos Cães de 3 Patas - Nathalie Dias | 0,00 € | 0,00 € | 10,57 € | 0,00 € | 0,00 € | 0,00 € | 10,57 € | 13,21 € | 1 | 0 % | 25 % |
-| 1.49 - Livro Dona Caroba - A história de uma alfarrobeira - Goreti Costa - Talentos Unidos | 0,00 € | 0,00 € | 4,72€ | 0,00 € | 0,00 € | 0,00 € | 4,72 € | 4,72 € | 1 | 0 % | 0 % |
-| 1.50 - Livro Gota e Pingo - Susana Jorge - Talentos Unidos | 0,00 € | 0,00 € | 7,55 € | 0,00 € | 0,00 € | 0,00 € | 7,55 € | 9,43 € | 1 | 0 % | 25 % |
-| 1.51 - Livro Benny descobre um tesouro - Lídia Farinha | 0,00 € | 0,00 € | 8,49 € | 0,00 € | 0,00 € | 0,00 € | 8,49 € | 8,49 € | 1 | 0 % | 0 % |
-| 1.52 - Livro Finitamente Infinito - David Santos | 0,00 € | 0,00 € | 13,21 € | 0,00 € | 0,00 € | 0,00 € | 13,21 € | 13,21 € | 1 | 0 % | 0 % |
-| 1.53 - Livro Um Paraíso “Maria” - Sílvia Viegas | 0,00 € | 0,00 € | 11,32 € | 0,00 € | 0,00 € | 0,00 € | 11,32 € | 11,32 € | 1 | 0 % | 0 % |
-| 1.54 - Livro A magia dos pastéis - Magaly Gouveia | 0,00 € | 0,00 € | 9,43 € | 0,00 € | 0,00 € | 0,00 € | 9,43 € | 9,43 € | 1 | 0 % | 0 % |
-| 1.55 - Livro Yoga na Amazónia - Cátia Ramos | 0,00 € | 0,00 € | 9,43 € | 0,00 € | 0,00 € | 0,00 € | 9,43 € | 9,43 € | 1 | 0 % | 0 % |
+| 1.44 - Livro [nome] em Busca das Memórias Perdidas - [nome] | 0,00 € | 0,00 € | 13,21 € | 0,00 € | 0,00 € | 0,00 € | 13,21 € | 13,21 € | 1 | 0 % | 0 % |
+| 1.45 - Livro Benny tem um sonho - [nome] | 0,00 € | 0,00 € | 8,49 € | 0,00 € | 0,00 € | 0,00 € | 8,49 € | 8,49 € | 1 | 0 % | 0 % |
+| 1.46 - Livro O Gangue do Circo - [nome] | 0,00 € | 0,00 € | 9,34 € | 0,00 € | 0,00 € | 0,00 € | 9,34 € | 10,38€ | 1 | 0 % | 11,1 % |
+| 1.47 - Livro Missão Salvamento - [nome] | 0,00 € | 0,00 € | 9,34 € | 0,00 € | 0,00 € | 0,00 € | 9,34 € | 10,38€ | 1 | 0 % | 11,1 % |
+| 1.48 - Livro O Reino dos Cães de 3 Patas - [nome] | 0,00 € | 0,00 € | 10,57 € | 0,00 € | 0,00 € | 0,00 € | 10,57 € | 13,21 € | 1 | 0 % | 25 % |
+| 1.49 - Livro Dona Caroba - A história de uma alfarrobeira - [nome] - Talentos Unidos | 0,00 € | 0,00 € | 4,72€ | 0,00 € | 0,00 € | 0,00 € | 4,72 € | 4,72 € | 1 | 0 % | 0 % |
+| 1.50 - Livro Gota e Pingo - [nome] - Talentos Unidos | 0,00 € | 0,00 € | 7,55 € | 0,00 € | 0,00 € | 0,00 € | 7,55 € | 9,43 € | 1 | 0 % | 25 % |
+| 1.51 - Livro Benny descobre um tesouro - [nome] | 0,00 € | 0,00 € | 8,49 € | 0,00 € | 0,00 € | 0,00 € | 8,49 € | 8,49 € | 1 | 0 % | 0 % |
+| 1.52 - Livro Finitamente Infinito - [nome] | 0,00 € | 0,00 € | 13,21 € | 0,00 € | 0,00 € | 0,00 € | 13,21 € | 13,21 € | 1 | 0 % | 0 % |
+| 1.53 - Livro Um Paraíso “[nome]” - [nome] | 0,00 € | 0,00 € | 11,32 € | 0,00 € | 0,00 € | 0,00 € | 11,32 € | 11,32 € | 1 | 0 % | 0 % |
+| 1.54 - Livro A magia dos pastéis - [nome] | 0,00 € | 0,00 € | 9,43 € | 0,00 € | 0,00 € | 0,00 € | 9,43 € | 9,43 € | 1 | 0 % | 0 % |
+| 1.55 - Livro Yoga na Amazónia - [nome] | 0,00 € | 0,00 € | 9,43 € | 0,00 € | 0,00 € | 0,00 € | 9,43 € | 9,43 € | 1 | 0 % | 0 % |
 | 1.56 - Livro de atividades - Octávio, o Polvo de Quarteira | 0,00 € | 0,00 € | 2,28 € | 0,00 € | 0,00 € | 0,00 € | 2,28 € | 4,25 € | 1 | 0 % | 86 % |
-| 1.57 - Livro Contos…e descontos - Isabel Bita Gomes | 0,00 € | 0,00 € | 13,11 € | 0,00 € | 0,00 € | 0,00 € | 13,11 € | 13,11 € | 1 | 0 % | 0 % |
-| 1.58 - Livro Freguesia de Quarteira com História - Fernando Graça | 0,00 € | 0,00 € | 18,58€ | 0,00 € | 0,00 € | 0,00 € | 18,58€ | 18,58€ | 1 | 0 % | 0 % |
+| 1.57 - Livro Contos…e descontos - [nome] | 0,00 € | 0,00 € | 13,11 € | 0,00 € | 0,00 € | 0,00 € | 13,11 € | 13,11 € | 1 | 0 % | 0 % |
+| 1.58 - Livro Freguesia de Quarteira com História - [nome] | 0,00 € | 0,00 € | 18,58€ | 0,00 € | 0,00 € | 0,00 € | 18,58€ | 18,58€ | 1 | 0 % | 0 % |
 | 1.59 - Livro Porque o Mar é salgado? - Nicaelli Reis | 0,00 € | 0,00 € | 13,21€ | 0,00 € | 0,00 € | 0,00 € | 13,21€ | 13,21€ | 1 | 0 % | 0 % |
 | 1.60 - Livro As Aventuras de Octávio - O Mistério das Boias Desaparecidas | 0,00 € | 0,00 € | 5,16€ | 0,00 € | 0,00 € | 0,00 € | 7,08€ | 7,08€ | 1 | 0 % | 37,10 % |
-| 1.61 - Livro Libório entre a vida e a lenda - Sérgio Gravato | 0,00 € | 0,00 € | 13,21€ | 0,00 € | 0,00 € | 0,00 € | 13,21€ | 13,21€ | 1 | 0 % | 0 % |
-| 1.62 - Livro O Franzino - José Neves | 0,00 € | 0,00 € | 13,21€ | 0,00 € | 0,00 € | 0,00 € | 13,21€ | 13,21€ | 1 | 0 % | 0 % |
-| 1.63 - Livro Esperança e os sonhos de menina - Alexandra Marques | 0,00 € | 0,00 € | 10,57€ | 0,00 € | 0,00 € | 0,00 € | 10,57€ | 10,57€ | 1 | 0 % | 0 % |
-| 1.64 - Livro Lápis Azul - Laurinda Silva | 0,00 € | 0,00 € | 12,26€ | 0,00 € | 0,00 € | 0,00 € | 12,26€ | 12,26€ | 1 | 0 % | 0 % |
-| 1.65 - Livro Continuar a sonhar - Nathalie Dias | 0,00 € | 0,00 € | 13,21€ | 0,00 € | 0,00 € | 0,00 € | 13,21€ | 13,21€ | 1 | 0 % | 0 % |
-| 1.66 - Livro Não sou metade, sou inteira - Mafalda Loução | 0,00 € | 0,00 € | 13,21€ | 0,00 € | 0,00 € | 0,00 € | 13,21€ | 13,21€ | 1 | 0 % | 0 % |
+| 1.61 - Livro Libório entre a vida e a lenda - [nome] | 0,00 € | 0,00 € | 13,21€ | 0,00 € | 0,00 € | 0,00 € | 13,21€ | 13,21€ | 1 | 0 % | 0 % |
+| 1.62 - Livro O Franzino - [nome] | 0,00 € | 0,00 € | 13,21€ | 0,00 € | 0,00 € | 0,00 € | 13,21€ | 13,21€ | 1 | 0 % | 0 % |
+| 1.63 - Livro Esperança e os sonhos de menina - [nome] | 0,00 € | 0,00 € | 10,57€ | 0,00 € | 0,00 € | 0,00 € | 10,57€ | 10,57€ | 1 | 0 % | 0 % |
+| 1.64 - Livro Lápis Azul - [nome] | 0,00 € | 0,00 € | 12,26€ | 0,00 € | 0,00 € | 0,00 € | 12,26€ | 12,26€ | 1 | 0 % | 0 % |
+| 1.65 - Livro Continuar a sonhar - [nome] | 0,00 € | 0,00 € | 13,21€ | 0,00 € | 0,00 € | 0,00 € | 13,21€ | 13,21€ | 1 | 0 % | 0 % |
+| 1.66 - Livro Não sou metade, sou inteira - [nome] | 0,00 € | 0,00 € | 13,21€ | 0,00 € | 0,00 € | 0,00 € | 13,21€ | 13,21€ | 1 | 0 % | 0 % |
 | 1.67 - Livro As Aventuras de Octávio - Os Mestres da Cidade Limpa | 0,00 € | 0,00 € | 5,16€ | 0,00 € | 0,00 € | 0,00 € | 7,08€ | 7,08€ | 1 | 0 % | 0 % |
 
 Serviços no âmbito da fundamentação económico-financeira do valor de taxas e preços e revisão dos regulamentos gerais de taxas e de preços
@@ -938,24 +940,24 @@ Serviços no âmbito da fundamentação económico-financeira do valor de taxas 
 | Nota 1: É realizado um único pagamento para a inscrição nos Grupos de Teatro (artigo 5.º) e/ou de Grupos de Danças (artigo 5.º). |  |  |
 | CAPÍTULO VVENDASArtigo 6.ºMerchandising |  |  |
 | 1 - Vitrine: |  |  |
-| 1.1 - Livro És tu - Susana Jorge | 12,26 € | a) |
-| 1.2 - Livro O que vês? - Susana Jorge | 11,32 € | a) |
-| 1.3 - Livro Coração sem cor - Susana Jorge | 11,32 € | a) |
-| 1.4 - Livro Coração sem cor…sem diferenças - Susana Jorge | 11,32 € | a) |
-| 1.5 - Livro Quando eu for grande…quero ser jornalista - Nathalie Dias | 13,21 € | a) |
-| 1.6 - Livro Niko Panduru e a Missão especial - Paula Marinho | 12,26 € | a) |
-| 1.7 - Livro Artes, Ofícios, Tradições e Figuras Típicas do concelho de Loulé - Fernando Graça | 18,87 € | a) |
-| 1.8 - Livro Lendas de Loulé Ilustradas - Fernando Graça | 14,15 € | a) |
-| 1.9 - Livro O Resgate dos cavalos-marinhos - Goreti Costa - Talentos Unidos | 4,72 € | a) |
-| 1.10 - Livro João Camaleão e o Mistério das obras de arte - Goreti Costa - Talentos Unidos | 4,72 € | a) |
-| 1.11 - Livro E o Amor… - Sílvia Viegas | 13,21 € | a) |
-| 1.12 - Livro João Balão e Maria Garfina - Filipa Madeira | 9,43 € | a) |
-| 1.13 - Livro Fantabulosidades d’Aqui e d’Além - Vanda de La Salete | 11,32 € | a) |
-| 1.14 - Afinal, o que esconde o Natal? - Vanda de La Salete | 11,32 € | a) |
-| 1.15 - Livro As minhas e outras Memórias de Quarteira - César Correia | 18,87 € | a) |
-| 1.16 - Livro A villa romana de Vilamoura. Uma visita - Miguel de Aragão Soares | 14,15 € | a) |
-| 1.17 - Livro Este livro que vos deixo - volume I - António Aleixo | 14,06 € | a) |
-| 1.18 - Livro Este livro que vos deixo: inéditos - volume II - António Aleixo | 14,06 € | a) |
+| 1.1 - Livro És tu - [nome] | 12,26 € | a) |
+| 1.2 - Livro O que vês? - [nome] | 11,32 € | a) |
+| 1.3 - Livro Coração sem cor - [nome] | 11,32 € | a) |
+| 1.4 - Livro Coração sem cor…sem diferenças - [nome] | 11,32 € | a) |
+| 1.5 - Livro Quando eu for grande…quero ser jornalista - [nome] | 13,21 € | a) |
+| 1.6 - Livro [nome] e a Missão especial - [nome] | 12,26 € | a) |
+| 1.7 - Livro Artes, Ofícios, Tradições e Figuras Típicas do concelho de Loulé - [nome] | 18,87 € | a) |
+| 1.8 - Livro Lendas de [nome] - [nome] | 14,15 € | a) |
+| 1.9 - Livro O Resgate dos cavalos-marinhos - [nome] - Talentos Unidos | 4,72 € | a) |
+| 1.10 - Livro [nome] e o Mistério das obras de arte - [nome] - Talentos Unidos | 4,72 € | a) |
+| 1.11 - Livro E o Amor… - [nome] | 13,21 € | a) |
+| 1.12 - Livro [nome] - [nome] | 9,43 € | a) |
+| 1.13 - Livro Fantabulosidades d’Aqui e d’Além - [nome] | 11,32 € | a) |
+| 1.14 - Afinal, o que esconde o Natal? - [nome] | 11,32 € | a) |
+| 1.15 - Livro As minhas e outras Memórias de Quarteira - [nome] | 18,87 € | a) |
+| 1.16 - Livro A villa romana de Vilamoura. Uma visita - [nome] | 14,15 € | a) |
+| 1.17 - Livro Este livro que vos deixo - volume I - [nome] | 14,06 € | a) |
+| 1.18 - Livro Este livro que vos deixo: inéditos - volume II - [nome] | 14,06 € | a) |
 | 1.19 - Livro Em cima do Mar Salgado - Poeta Pardal | 11,32 € | a) |
 | 1.20 - Livro As Aventuras do Octávio - A Ânfora da Amizade | 7,08 € | a) |
 | 1.21 - Livro As Aventuras do Octávio - Um Mergulho na História | 7,08 € | a) |
@@ -963,7 +965,7 @@ Serviços no âmbito da fundamentação económico-financeira do valor de taxas 
 | 1.23 - Lápis Octávio | 1,22 € | a) |
 | 1.24 - Pin logótipo em serigrafia | 2,03 € | a) |
 | 1.25 - Pin brasão metálico | 1,22 € | a) |
-| 1.26 - Pin Nossa Senhora da Conceição | 1,06 € | a) |
+| 1.26 - [nome] Senhora da Conceição | 1,06 € | a) |
 | 1.27 - Garrafa azul 590 ml | 3,66 € | a) |
 | 1.28 - Garrafa transparente 500 ml | 3,25 € | a) |
 | 1.29 - Caneta simples | 0,41 € | a) |
@@ -981,29 +983,29 @@ Serviços no âmbito da fundamentação económico-financeira do valor de taxas 
 | 1.41 - Emblema bordado | 2,03 € | a) |
 | 1.42 - Emblema estampado | 1,63 € | a) |
 | 1.43 - Copo reutilizável | 0,81 € | a) |
-| 1.44 - Livro Pedro e Inês Numa Aventura em Busca das Memórias Perdidas - Rute Rodrigues | 13,21 € | a) |
-| 1.45 - Livro Benny tem um sonho - Lídia Farinha | 8,49 € | a) |
-| 1.46 - Livro O Gangue do Circo - Renato Valentim | 10,38 € | a) |
-| 1.47 - Livro Missão Salvamento - Renato Valentim | 10,38 € | a) |
-| 1.48 - Livro O Reino dos Cães de 3 Patas - Nathalie Dias | 13,21 € | a) |
-| 1.49 - Livro Dona Caroba - A história de uma alfarrobeira - Goreti Costa - Talentos Unidos | 4,72 € | a) |
-| 1.50 - Livro Gota e Pingo - Susana Jorge - Talentos Unidos | 9,43 € | a) |
-| 1.51 - Livro Benny descobre um tesouro - Lídia Farinha | 8,49 € | a) |
-| 1.52 - Livro Finitamente Infinito - David Santos | 13,21 € | a) |
-| 1.53 - Livro Um Paraíso “Maria” - Sílvia Viegas | 11,32 € | a) |
-| 1.54 - Livro A magia dos pastéis - Magaly Gouveia | 9,43 € | a) |
-| 1.55 - Livro Yoga na Amazónia - Cátia Ramos | 9,43 € | a) |
+| 1.44 - Livro [nome] em Busca das Memórias Perdidas - [nome] | 13,21 € | a) |
+| 1.45 - Livro Benny tem um sonho - [nome] | 8,49 € | a) |
+| 1.46 - Livro O Gangue do Circo - [nome] | 10,38 € | a) |
+| 1.47 - Livro Missão Salvamento - [nome] | 10,38 € | a) |
+| 1.48 - Livro O Reino dos Cães de 3 Patas - [nome] | 13,21 € | a) |
+| 1.49 - Livro Dona Caroba - A história de uma alfarrobeira - [nome] - Talentos Unidos | 4,72 € | a) |
+| 1.50 - Livro Gota e Pingo - [nome] - Talentos Unidos | 9,43 € | a) |
+| 1.51 - Livro Benny descobre um tesouro - [nome] | 8,49 € | a) |
+| 1.52 - Livro Finitamente Infinito - [nome] | 13,21 € | a) |
+| 1.53 - Livro Um Paraíso “[nome]” - [nome] | 11,32 € | a) |
+| 1.54 - Livro A magia dos pastéis - [nome] | 9,43 € | a) |
+| 1.55 - Livro Yoga na Amazónia - [nome] | 9,43 € | a) |
 | 1.56 - Livro de atividades - Octávio, o Polvo de Quarteira | 4,25 € | a) |
-| 1.57 - Livro Contos…e descontos - Isabel Bita Gomes | 13,11 € | a) |
-| 1.58 - Livro Freguesia de Quarteira com História - Fernando Graça | 18,58 € | a) |
+| 1.57 - Livro Contos…e descontos - [nome] | 13,11 € | a) |
+| 1.58 - Livro Freguesia de Quarteira com História - [nome] | 18,58 € | a) |
 | 1.59 - Livro Porque o Mar é salgado? - Nicaelli Reis | 13,21 € | a) |
 | 1.60 - Livro As Aventuras de Octávio - O Mistério das Boias Desaparecidas | 7,08 € | a) |
-| 1.61 - Livro Libório entre a vida e a lenda - Sérgio Gravato | 13,21 € | a) |
-| 1.62 - Livro O Franzino - José Neves | 13,21 € | a) |
-| 1.63 - Livro Esperança e os sonhos de menina - Alexandra Marques | 10,57 € | a) |
-| 1.64 - Livro Lápis Azul - Laurinda Silva | 12,26 € | a) |
-| 1.65 - Livro Continuar a sonhar - Nathalie Dias | 13,21 € | a) |
-| 1.66 - Livro Não sou metade, sou inteira - Mafalda Loução | 13,21 € | a) |
+| 1.61 - Livro Libório entre a vida e a lenda - [nome] | 13,21 € | a) |
+| 1.62 - Livro O Franzino - [nome] | 13,21 € | a) |
+| 1.63 - Livro Esperança e os sonhos de menina - [nome] | 10,57 € | a) |
+| 1.64 - Livro Lápis Azul - [nome] | 12,26 € | a) |
+| 1.65 - Livro Continuar a sonhar - [nome] | 13,21 € | a) |
+| 1.66 - Livro Não sou metade, sou inteira - [nome] | 13,21 € | a) |
 | 1.67 - Livro As Aventuras de Octávio - Os Mestre da Cidade Limpa | 7,08 € | a) |
 
 a) Aos valores apresentados acresce IVA à taxa legal em vigor.

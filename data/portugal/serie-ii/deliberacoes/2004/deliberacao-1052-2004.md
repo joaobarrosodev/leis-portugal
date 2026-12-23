@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Deliberação n.º 1052/2004. - A firma Abbott Laboratórios, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Sulfato Gentamicina Abbott, solução para perfusão 0,8 mg/ml, concedida em 23 de Outubro de 1989, consubstanciada na autorização com os registos n.os 8727339 e 8727313;
+[nome], solução para perfusão 0,8 mg/ml, concedida em 23 de Outubro de 1989, consubstanciada na autorização com os registos n.os 8727339 e 8727313;
 
-Sulfato Gentamicina A13bott, solução para perfusão 0,9 mg/ml, concedida em 23 de Outubro de 1989, consubstanciada na autorização com os registos n.os 8727370 e 8727354;
+Sulfato Gentamicina A13bott, solução para perfusão 0,9 mg/ml, concedida em 23 de Outubro de 1989, consubstanciada na autorização com os registos n.os 8727370 e [número];
 
-Sulfato Gentamicina Abbott, solução para perfusão 1 mg/ml, concedida em 23 de Outubro de 1989, consubstanciada na autorização com os registos n.os 8727412 e 8727396;
+[nome], solução para perfusão 1 mg/ml, concedida em 23 de Outubro de 1989, consubstanciada na autorização com os registos n.os 8727412 e [número];
 
-Sulfato Gentamicina Abbott, solução para perfusão 1,2 mg/ml, concedida em 23 de Outubro de 1989, consubstanciada na autorização com os registos n.os 8727446 e 8727420;
+[nome], solução para perfusão 1,2 mg/ml, concedida em 23 de Outubro de 1989, consubstanciada na autorização com os registos n.os 8727446 e [número];
 
-Sulfato Gentamicina Abbott, solução para perfusão 1,4 mg/ml, concedida em 23 de Outubro de 1989, consubstanciada na autorização com os registos n.os 8727487 e 8727461;
+[nome], solução para perfusão 1,4 mg/ml, concedida em 23 de Outubro de 1989, consubstanciada na autorização com os registos n.os 8727487 e 8727461;
 
 requereu ao INFARMED a revogação dos mesmos.
 

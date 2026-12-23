@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,11 +112,11 @@ Nos termos do disposto nos n.º 2 e 3 do artigo 12.º do Regulamento de Publica�
 
 No [Aviso n.º 7052/2022](https://diariodarepublica.pt/dr/detalhe/aviso/7052-2022-181754770), de 28 de março, publicado no Diário da República, 2.ª série, n.º 69, Parte C, de 7 de abril de 2022, onde se lê:
 
-«Por deliberação do Conselho Geral de 28 de abril de 2022 e nos termos do disposto nos artigos 21.º e 22.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, e do Regulamento do concurso publicado na página eletrónica deste Agrupamento, http://www.aepbs.net, torna-se público que se encontra aberto o procedimento concursal prévio à eleição do Diretor do Agrupamento de Escolas de Padre Benjamim Salgado, Joane, Vila Nova de Famalicão, pelo prazo de dez dias úteis, a contar do dia seguinte ao da publicação do presente Aviso no Diário da República.»
+«Por deliberação do Conselho Geral de 28 de abril de 2022 e nos termos do disposto nos artigos 21.º e 22.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, e do Regulamento do concurso publicado na página eletrónica deste Agrupamento, http://www.aepbs.net, torna-se público que se encontra aberto o procedimento concursal prévio à eleição do Diretor do Agrupamento de Escolas de [nome], Joane, Vila Nova de Famalicão, pelo prazo de dez dias úteis, a contar do dia seguinte ao da publicação do presente Aviso no Diário da República.»
 
 deve ler-se:
 
-«Por deliberação do Conselho Geral de 28 de março de 2022 e nos termos do disposto nos artigos 21.º e 22.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, e do Regulamento do concurso publicado na página eletrónica deste Agrupamento, http://www.aepbs.net, torna-se público que se encontra aberto o procedimento concursal prévio à eleição do Diretor do Agrupamento de Escolas de Padre Benjamim Salgado, Joane, Vila Nova de Famalicão, pelo prazo de dez dias úteis, a contar do dia seguinte ao da publicação do presente Aviso no Diário da República.»
+«Por deliberação do Conselho Geral de 28 de março de 2022 e nos termos do disposto nos artigos 21.º e 22.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, e do Regulamento do concurso publicado na página eletrónica deste Agrupamento, http://www.aepbs.net, torna-se público que se encontra aberto o procedimento concursal prévio à eleição do Diretor do Agrupamento de Escolas de [nome], Joane, Vila Nova de Famalicão, pelo prazo de dez dias úteis, a contar do dia seguinte ao da publicação do presente Aviso no Diário da República.»
 
 7 de abril de 2022. - O Presidente do Conselho Geral, Sérgio Luís B. C. Guimarães.
 

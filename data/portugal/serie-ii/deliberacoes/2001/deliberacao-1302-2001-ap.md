@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1302/2001 - AP. - Por deliberação de 30 de Maio de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria Helena da Silva Ribeiro, enfermeira especialista - autorizada a acumulação de funções a partir de 20 de Junho de 2001 do Hospital de São Marcos - Braga, para o Centro de Saúde de Póvoa de Lanhoso, em regime de dezoito horas semanais. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+[nome], enfermeira especialista - autorizada a acumulação de funções a partir de 20 de Junho de 2001 do Hospital de São Marcos - Braga, para o Centro de Saúde de Póvoa de Lanhoso, em regime de dezoito horas semanais. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 21 de Junho de 2001. - O Coordenador, José Manuel de Barros Guerra.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7998
 title: Autorização da CNPD n.º 1239/2004
 short_title: null
-summary: HELDER FILIPE ALMEIDA BRITO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HELDER FILIPE ALMEIDA BRITO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 10 de 10 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,10 +80,10 @@ DE PROTECÇÃO DE DADOS
 Proc. 431/2004
 AUTORIZAÇÃO N.° 1234 /2004
 I. O pedido
-Hélder Filipe Almeida Brito vem notificar a colocação de um sistema de videovigilância cuja finalidade é assegurar a «protecção de pessoas e bens» no lugar de garagem da sua fracção.
+[nome] vem notificar a colocação de um sistema de videovigilância cuja finalidade é assegurar a «protecção de pessoas e bens» no lugar de garagem da sua fracção.
 Para o efeito recorre à colocação de 1 camera fixa que procedem à gravação de imagem pelo prazo máximo de 30 dias.
 Acedem às imagens (cf. ponto 10 do formulário) o responsável do tratamento.
-Segundo informações fornecidas (cf. cópia da acta junta ao processo) foi aprovado por maioria que «o Sr. Hélder Filipe de Brito tem autorização para filmar o seu lugar de garagem, fracção BB, bem como alguma área comum, tendo 1 voto contra e uma abstenção». Foi ainda consignado na acta que «qualquer condómino terá o mesmo direito, tendo que avisar a administração do condomínio».
+Segundo informações fornecidas (cf. cópia da acta junta ao processo) foi aprovado por maioria que «o Sr. [nome] tem autorização para filmar o seu lugar de garagem, fracção BB, bem como alguma área comum, tendo 1 voto contra e uma abstenção». Foi ainda consignado na acta que «qualquer condómino terá o mesmo direito, tendo que avisar a administração do condomínio».
 No local encontram-se afixados avisos que informam sobre a existência de recolha de imagens.
 A CNPD proferiu projecto de autorização, em 28 de Setembro de 2004, o qual foi notificado ao responsável nos termos do CPA. Não foi apresentada qualquer resposta, pelo que há que proferir a decisão definitiva.
 II. Apreciação jurídica sobre o tratamento de dados com recurso a sistemas de videovigilância 1. O Tribunal Constitucional, em acórdão de 12 de Junho de 2002(), caracterizou as implicações do tratamento de dados por sistemas de videovigilância na esfera das pessoas. Citando Paulo Mota Pinto, considerou que "a permissão da utilização dos referidos equipamentos constitui uma limitação ou uma restrição do direito à reserva da () Publicado na Ia Série - A do Diário da República de 8 de Julho de 2002, pág. 5237

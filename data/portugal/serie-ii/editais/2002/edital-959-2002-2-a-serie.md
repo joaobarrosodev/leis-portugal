@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,33 +92,33 @@ validation:
 
 # Edital n.º 959/2002 (2.ª série)
 
-Edital n.º 959/2002 (2.ª série). - Por despacho de 18 de Julho de 2002 do reitor da Universidade Técnica de Lisboa, professor J. Lopes da Silva, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 511/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 40, de 16 de Fevereiro de 2002, para provimento de um lugar de professor catedrático do Departamento de Botânica e Engenharia Biológica do Instituto Superior de Agronomia, nos seguintes termos:
+Edital n.º 959/2002 (2.ª série). - Por despacho de 18 de Julho de 2002 do reitor da Universidade Técnica de Lisboa, professor [nome], é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 511/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 40, de 16 de Fevereiro de 2002, para provimento de um lugar de professor catedrático do Departamento de Botânica e Engenharia Biológica do Instituto Superior de Agronomia, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Winchil Luís Cláudio Vaz, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutora Elvira Isabel Moreira dos Santos, professora catedrática da Faculdade de Ciências da Universidade do Porto.
+Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade do Porto.
 
-Doutor António Augusto Vasconcelos Xavier, professor catedrático do Instituto de Tecnologia Química e Biológica da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático do Instituto de Tecnologia Química e Biológica da Universidade Nova de Lisboa.
 
-Doutora Isabel Maria Spencer Vieira Martins, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor Joaquim Manuel Sampaio Cabral, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor João Manuel Dias dos Santos Pereira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Cândido Pereira Pinto Ricardo, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor António José Saraiva de Almeida Monteiro, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Raul Filipe Xisto Bruno de Sousa, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutora Maria Wanda Sarujine Viegas, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutora Maria Manuela Coelho Cabral Ferreira Chaves, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

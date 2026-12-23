@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 O Mosteiro de Celas (Mosteiro de Santa Maria de Celas), classificado como monumento nacional por Decreto de Junho de 1910, fica localizado em Coimbra, no Largo de Celas, na freguesia de Santo António dos Olivais.
 
-Trata-se de um antigo mosteiro de religiosas, fundado por volta de 1215 por D. Sancha, filha do rei D. Sancho I, no sítio de Vimarães, localizado na direcção da Porta do Sol da cidade de Coimbra. A nova fundação recebeu o nome de Celas de Vimarães e filiou-se na ordem de Cister.
+Trata-se de um antigo mosteiro de religiosas, fundado por volta de 1215 por [nome], filha do rei [nome] I, no sítio de Vimarães, localizado na direcção da Porta do Sol da cidade de Coimbra. A nova fundação recebeu o nome de Celas de Vimarães e filiou-se na ordem de Cister.
 
 Um dos principais motivos de interesse artístico deste Mosteiro reside no claustro, com um núcleo de capitéis historiados da transição do século xiii para o xiv; no século xvi foi alvo de grandes reformas, datando desta época, por exemplo, o portal do átrio da igreja (1530), da frontaria, mas também aqui se encontram elementos já do século xviii, nomeadamente a porta interior de acesso à igreja (1753).
 

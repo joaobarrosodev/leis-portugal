@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 1238/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Amarante:
 
-Lina Maria Dias Garrido - início em 10 de Agosto de 2004.
+[nome] - início em 10 de Agosto de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas:
 
 Unidade Modivas:
 
-Marta Alexandra Oliveira Rocha - início em 6 de Outubro de 2004.
+[nome] - início em 6 de Outubro de 2004.
 
 Unidade de Vila do Conde:
 
-Maria José Silva Augusto - início em 12 de Outubro de 2004.
+[nome] - início em 12 de Outubro de 2004.
 
 18 de Março de 2005. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1733/2001 - AP. - Por deliberações do conselho de administração da Administração Regional de Saúde do Norte de 16 de Maio e 5 de Julho de 2001, e deliberações de 25 de Maio e 31 de Julho de 2001, do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Margarida Cabral Torres Horta, enfermeira especialista - autorizada a transferência do quadro de pessoal do Hospital Sousa Martins da Guarda, para o quadro de pessoal da Administração Regional de Saúde do Norte - Sub-Região de Saúde do Porto, Centro de Saúde Soares dos Reis, com efeitos a 1 de Junho de 2001.
+[nome], enfermeira especialista - autorizada a transferência do quadro de pessoal do Hospital Sousa Martins da Guarda, para o quadro de pessoal da Administração Regional de Saúde do Norte - Sub-Região de Saúde do Porto, Centro de Saúde Soares dos Reis, com efeitos a 1 de Junho de 2001.
 
 11 de Setembro de 2001. - Pelo Coordenador da Sub-Região, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

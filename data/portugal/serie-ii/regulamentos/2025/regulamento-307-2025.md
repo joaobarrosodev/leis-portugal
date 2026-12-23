@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,9 +223,9 @@ c) Outras que possam vir a ser implementadas pelo Município de Almada.
 
 6 - As atividades que decorrem durante as interrupções letivas, sendo geridas por entidades parceiras e funcionando nas instalações dos estabelecimentos de educação e ensino, deverão, em articulação com os agrupamentos de escolas ou escolas não agrupadas a que pertencem, comunicar aos serviços da Câmara Municipal de Almada os dias em que irão estar a funcionar e garantir que a requisição das refeições, na plataforma SIGA ou equivalente, corresponde às refeições necessárias para cada dia.
 
-7 - Para efeitos do número anterior, os Agrupamentos de Escolas em articulação com as entidades parceiras deverão enviar a solicitação, através de correio eletrónico para o endereço cidade.educadora@cma.m-almada.pt, até 15 dias antes da interrupção letiva.
+7 - Para efeitos do número anterior, os Agrupamentos de Escolas em articulação com as entidades parceiras deverão enviar a solicitação, através de correio eletrónico para o endereço [número], até 15 dias antes da interrupção letiva.
 
-8 - Durante o mês de agosto, que equivale a férias escolares e não interrupção letiva, as entidades parceiras que, no âmbito das suas atividades previamente autorizadas, necessitam do serviço de refeições, deverão solicitar através de correio eletrónico para o endereço cidade.educadora@cma.m-almada.pt, até ao dia 31 de maio de cada ano.
+8 - Durante o mês de agosto, que equivale a férias escolares e não interrupção letiva, as entidades parceiras que, no âmbito das suas atividades previamente autorizadas, necessitam do serviço de refeições, deverão solicitar através de correio eletrónico para o endereço [número], até ao dia 31 de maio de cada ano.
 
 9 - Os refeitórios escolares apenas fornecem refeições que, habitualmente, correspondem à segunda refeição do dia: o almoço.
 
@@ -249,11 +251,11 @@ c) Outras que possam vir a ser implementadas pelo Município de Almada.
 
 2 - Excecionalmente, os refeitórios escolares podem ser utilizados por visitantes, estagiários ou outros, ao abrigo de projetos e atividades intercalares ou intercâmbios, doravante mencionados como outros utentes, desde que devidamente autorizados pelo serviço municipal competente, e que tal não prejudique a sua utilização pelas crianças e alunos do próprio estabelecimento de educação e ensino.
 
-3 - Para efeitos do número anterior, deve ser solicitada autorização prévia ao serviço municipal competente, através de correio eletrónico para o endereço cidade.educadora@cma.m-almada.pt, até 15 dias úteis anteriores ao consumo, com indicação de toda a informação necessária para o efeito.
+3 - Para efeitos do número anterior, deve ser solicitada autorização prévia ao serviço municipal competente, através de correio eletrónico para o endereço [número], até 15 dias úteis anteriores ao consumo, com indicação de toda a informação necessária para o efeito.
 
 4 - Os refeitórios escolares podem também servir refeições aos pais e/ou encarregados de educação, mediante solicitação junto da direção do agrupamento de escolas ou escola não agrupada e consentimento desta e do Município de Almada.
 
-5 - Para a concretização do número anterior, os pais e/ou encarregados de educação deverão solicitar, através de correio eletrónico para o endereço cidade.educadora@cma.m-almada.pt, a possibilidade de consumir a refeição no refeitório escolar do seu educando.
+5 - Para a concretização do número anterior, os pais e/ou encarregados de educação deverão solicitar, através de correio eletrónico para o endereço [número], a possibilidade de consumir a refeição no refeitório escolar do seu educando.
 
 6 - Os refeitórios escolares poderão servir mais do que um estabelecimento de educação e ensino, quando tal vise uma melhor racionalização dos recursos humanos e materiais, em particular nos estabelecimentos de educação e ensino que recebem refeições diferidas ou transportadas.
 
@@ -261,7 +263,7 @@ c) Outras que possam vir a ser implementadas pelo Município de Almada.
 
 1 - A cedência de espaços de cozinha, refeitório, equipamentos e palamenta a pessoas ou entidades exteriores é da competência da Câmara Municipal de Almada, em articulação com os diretores dos agrupamentos de escolas ou escolas não agrupadas.
 
-2 - A cedência dos espaços mencionados no número anterior carece de autorização prévia da Câmara Municipal de Almada, após parecer escrito do diretor do agrupamento de escolas ou escola não agrupada a que pertence, devendo esta ser solicitada através de correio eletrónico para o endereço cidade.educadora@cma.m-almada.pt, com 45 dias de antecedência face à data da iniciativa.
+2 - A cedência dos espaços mencionados no número anterior carece de autorização prévia da Câmara Municipal de Almada, após parecer escrito do diretor do agrupamento de escolas ou escola não agrupada a que pertence, devendo esta ser solicitada através de correio eletrónico para o endereço [número], com 45 dias de antecedência face à data da iniciativa.
 
 3 - A cedência dos espaços só pode ser efetivada após comunicação da respetiva autorização pelos serviços municipais.
 
@@ -323,7 +325,7 @@ g) Refeição de recurso, disponibilizada em situações excecionais, por motivo
 
 6 - A situação prevista no número anterior carece de formalização, pelo que o encarregado de educação deverá preencher o “Termo de Responsabilidade” e apresentá-lo no agrupamento de escolas ou escola não agrupada a que pertence, acompanhada de declaração médica comprovativa da situação clínica/nutricional.
 
-7 - As informações relativas aos Termos de Responsabilidade deverão ser enviadas, pelos agrupamentos de escolas ou escolas não agrupadas, no início do ano letivo ou sempre que necessário, para os serviços municipais, através de correio eletrónico para o endereço cidade.educadora@cma.m-almada.pt, indicando o nome da criança e a patologia/dieta associada.
+7 - As informações relativas aos Termos de Responsabilidade deverão ser enviadas, pelos agrupamentos de escolas ou escolas não agrupadas, no início do ano letivo ou sempre que necessário, para os serviços municipais, através de correio eletrónico para o endereço [número], indicando o nome da criança e a patologia/dieta associada.
 
 8 - O Termo de Responsabilidade deverá ser renovado todos os anos letivos.
 
@@ -435,7 +437,7 @@ d) No final de cada ano escolar, é enviada notificação, via carta registada c
 
 3 - Nas situações de interrupções letivas, poderão, excecionalmente e depois de verificar junto dos alunos e/ou encarregados de educação, adultos e/ou outros utentes, os Agrupamentos de Escolas e/ou Escolas Não Agrupadas, informar os serviços municipais da lista de crianças e alunos que não necessitarão de refeição durante a interrupção letiva.
 
-4 - Nos casos em que não seja possível cumprir o determinado no n.º 1. supra, devem os pais e/ou encarregados de educação solicitar, via cidade.educadora@cma.m-almada.pt, desmarcação da refeição nos termos excecionais que propõe, devidamente fundamentados, a qual será analisada casuisticamente pelos serviços competentes do Município de Almada, mediante prévia validação da coordenação de estabelecimento de educação e ensino ou direção do Agrupamento de Escolas, reservando-se ao Município o direito de decisão final.
+4 - Nos casos em que não seja possível cumprir o determinado no n.º 1. supra, devem os pais e/ou encarregados de educação solicitar, via [número], desmarcação da refeição nos termos excecionais que propõe, devidamente fundamentados, a qual será analisada casuisticamente pelos serviços competentes do Município de Almada, mediante prévia validação da coordenação de estabelecimento de educação e ensino ou direção do Agrupamento de Escolas, reservando-se ao Município o direito de decisão final.
 
 5 - O valor das refeições é creditado automaticamente no saldo do cartão escolar pré-pago, no ato da desmarcação das mesmas.
 
@@ -457,7 +459,7 @@ b) MBWAY, através da introdução do número de telemóvel na plataforma SIGA o
 
 c) PAYSHOP, através de referência atribuída na plataforma SIGA ou equivalente, efetuando o pagamento nos agentes disponíveis para o efeito;
 
-d) Vale social em formato digital, o qual os pais e/ou encarregados de educação deverão associar ao Município de Almada, através das plataformas digitais das entidades emissoras dos vales. Após esse processo, deverá ser enviada a respetiva informação, através de correio eletrónico para o endereço cidade.educadora@cma.m-almada.pt, com a indicação do nome, NIF do aluno, estabelecimento de educação e ensino que frequenta e valor do vale social, para que seja emitida a respetiva fatura no valor total do mesmo, sendo este creditado no saldo da plataforma SIGA ou equivalente.
+d) Vale social em formato digital, o qual os pais e/ou encarregados de educação deverão associar ao Município de Almada, através das plataformas digitais das entidades emissoras dos vales. Após esse processo, deverá ser enviada a respetiva informação, através de correio eletrónico para o endereço [número], com a indicação do nome, NIF do aluno, estabelecimento de educação e ensino que frequenta e valor do vale social, para que seja emitida a respetiva fatura no valor total do mesmo, sendo este creditado no saldo da plataforma SIGA ou equivalente.
 
 e) Vale social em formato papel, com o qual os pais e/ou encarregados de educação deverão dirigir-se a um dos Espaços Cidadão da Câmara Municipal de Almada, nos quais será emitida a respetiva fatura no valor total do mesmo, sendo este creditado no saldo da plataforma SIGA ou equivalente.
 
@@ -583,7 +585,7 @@ Compete à empresa ou entidade fornecedora do serviço de refeições:
 
 ###### Artigo 28.º — Sugestões e reclamações
 
-As sugestões ou reclamações podem ser apresentadas diretamente na plataforma SIGA ou equivalente, através de formulário próprio, nos estabelecimentos de educação e ensino dos agrupamentos de escolas ou escolas não agrupadas, nos Espaços Cidadão ou através de correio eletrónico para o endereço cidade.educadora@cma.m-almada.pt.
+As sugestões ou reclamações podem ser apresentadas diretamente na plataforma SIGA ou equivalente, através de formulário próprio, nos estabelecimentos de educação e ensino dos agrupamentos de escolas ou escolas não agrupadas, nos Espaços Cidadão ou através de correio eletrónico para o endereço [número].
 
 ###### Artigo 29.º — Aceitação
 
@@ -605,11 +607,11 @@ Cabe ao Vereador com competência delegada na área da educação, decidir sobre
 
 | Agrupamento de Escolas ou Escolas Não Agrupadas | Escola | Refeitório (tipo de confeção) |
 | --- | --- | --- |
-| Anselmo Andrade | Escola Básica e Secundária Anselmo de Andrade | Local |
+| [nome] | Escola Básica e Secundária Anselmo de Andrade | Local |
 | EB Feliciano Oleiro | Local |  |
 | EB Pragal | Local |  |
-| António Gedeão | Escola Secundária António Gedeão | Transportada |
-| EB Comandante Conceição e Silva | Transportada |  |
+| [nome] | Escola Secundária António Gedeão | Transportada |
+| [nome] | Transportada |  |
 | EB N.º 1 Cova da Piedade | Local |  |
 | EB N.º 2 Cova da Piedade | Transportada |  |
 | EB Alfeite | Local |  |
@@ -617,51 +619,51 @@ Cabe ao Vereador com competência delegada na área da educação, decidir sobre
 | Caparica | Escola Básica e Secundária Monte de Caparica | Local |
 | EB Costa de Caparica | Local |  |
 | EB N.º 2 da Costa de Caparica | Local |  |
-| EB José Cardoso Pires | Local |  |
+| EB [nome] | Local |  |
 | EB Vila Nova de Caparica | Local |  |
-| Carlos Gargaté | Escola Básica e Secundária Carlos Gargaté | Local |
+| [nome] | Escola Básica e Secundária Carlos [nome] | Local |
 | EB Santa Maria | Local |  |
 | EB Louro Artur | Local |  |
-| Daniel Sampaio | Escola Secundária Daniel Sampaio | Local |
+| [nome] | Escola Secundária Daniel [nome] | Local |
 | EB Vale Rosal | Local |  |
-| EB Marco Cabaço | Local |  |
+| EB [nome] | Local |  |
 | EB N.º 2 Vale Figueira | Local |  |
-| EB Presidente Maria Emília | Local |  |
-| JI Marco Cabaço | Transportada |  |
+| EB Presidente [nome] | Local |  |
+| JI [nome] | Transportada |  |
 | JI Vale Rosal | Local |  |
-| Elias Garcia | Escola Básica Elias Garcia | Local |
-| EB Miquelina Pombo | Local |  |
+| [nome] | Escola Básica Elias [nome] | Local |
+| EB [nome] | Local |  |
 | JI Sobreda | Transportada |  |
 | Emídio Navarro | Escola Secundária Emídio Navarro | Local |
-| EB D. António da Costa | Transportada |  |
+| EB D. [nome] | Transportada |  |
 | EB Almada | Transportada |  |
 | JI Almada | Transportada |  |
 | EB Cova da Piedade | Local |  |
 | EB N.º 3 Cova da Piedade | Local |  |
 | EB Cataventos da Paz | Local |  |
-| Francisco Simões | Escola Básica e Secundária Francisco Simões | Local |
-| EB Maria Rosa Colaço | Local |  |
+| [nome] | Escola Básica e Secundária Francisco [nome] | Local |
+| EB [nome] | Local |  |
 | EB Chegadinho | Local |  |
 | JI Feijó | Transportada |  |
 | Miradouro de Alfazina | Escola Básica Miradouro de Alfazina | Local |
-| EB Maria Adelaide Silva | Local |  |
+| EB [nome] | Local |  |
 | Monte de Caparica | Escola Básica Monte de Caparica | Local |
 | EB N.º 1 Monte de Caparica | Local |  |
-| EB Rogério Ribeiro | Local |  |
+| EB [nome] | Local |  |
 | EB N.º 3 Monte da Caparica | Local |  |
 | EB Fonte Santa | Transportada |  |
-| Romeu Correia | Escola Secundária Romeu Correia | Local |
+| [nome] | Escola Secundária Romeu [nome] | Local |
 | EB Alembrança | Local |  |
 | EB N.º 1 do Feijó | Local |  |
 | EB N.º 2 do Feijó | Transportada |  |
 | EB Vale Flores | Local |  |
-| Prof. Ruy Luís Gomes | Escola Básica e Secundária Prof. Ruy Luís Gomes | Local |
+| Prof. [nome] | Escola Básica e Secundária Prof. Ruy Luís [nome] | Local |
 | EB N.º 1 Laranjeiro | Local |  |
-| EB Alexandre Castanheira | Local |  |
+| EB [nome] | Local |  |
 | EB N.º 1 Alfeite | Local |  |
 | Trafaria | Escola Básica Trafaria | Local |
 | EB N.º 1 Trafaria | Local |  |
-| EB Cremilde Castro e Norvinda Silva | Local |  |
+| EB [nome] | Local |  |
 | EB N.º 3 Trafaria | Local |  |
 | Escola Secundária Cacilhas-Tejo | Local |  |
 | Escola Secundária Fernão Mendes Pinto | Local |  |

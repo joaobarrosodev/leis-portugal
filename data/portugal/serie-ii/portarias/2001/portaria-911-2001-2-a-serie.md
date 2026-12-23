@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 911/2001 (2.ª série)
 
-Portaria n.º 911/2001 (2.ª série). - Por portaria de 17 de Abril de 2001 do general Chefe do Estado-Maior do Exército foi promovido ao posto de major, e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150) de 8 de Agosto, conjugada com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305) de 7 de Novembro, o ALF ART (falecido) 00539049, Fausto Manteigas Fonseca Ferraz.
+Portaria n.º 911/2001 (2.ª série). - Por portaria de 17 de Abril de 2001 do general Chefe do Estado-Maior do Exército foi promovido ao posto de major, e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150) de 8 de Agosto, conjugada com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305) de 7 de Novembro, o ALF ART (falecido) [número], [nome].
 
 Com a aplicação da citada lei, compete-lhe a correcção de antiguidade conforme se indica:
 
@@ -103,7 +105,7 @@ Capitão com a antiguidade de 1 de Dezembro de 1956;
 
 Major com a antiguidade de 25 de Maio de 1966.
 
-Fica posicionado na escala de antiguidade do quadro especial de artilharia à esquerda do major de artilharia 50278111, António Máximo de Oliveira Calisto e Silva, e à direita do major de artilharia 51460411, Altino Fernandes Gonçalves.
+Fica posicionado na escala de antiguidade do quadro especial de artilharia à esquerda do major de artilharia [número], [nome], e à direita do major de artilharia [número], [nome].
 
 Considerando a data de ingresso no quadro permanente, no posto de alferes (1 de Novembro de 1952), e a data que foi separado do serviço (24 de Dezembro de 1966), tem direito à remuneração pelo posto de major com a antiguidade de 25 de Maio de 1966. Os efeitos financeiros da presente correcção da antiguidade produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

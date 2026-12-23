@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25403
 title: Autorização da CNPD n.º 4281/2010
 short_title: null
-summary: ALBERTO GUERREIRO ASCENSIO — Videovigilância - Restauração - Avª Sá Carneiro - Quarteira
+summary: '[nome] — Videovigilância - Restauração - Avª Sá Carneiro - Quarteira'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALBERTO GUERREIRO ASCENSIO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 10037/08
 AUTORIZAÇÃO N.° 4281 12010
-Alberto Guerreiro Ascênsio, Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Av. Sá Carneiro, Edifício Pentágono, loja B, em
+[nome], Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Quarteira.
 O sistema é constituído por 5 câmaras que abrangem as seguintes áreas: escadaria da entrada da fabrica, copa/cozinha, entrada e sala de atendimento e caixa registadora.
 Através da deliberação n.º 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ Considera no entanto, a CNPD que se apresenta como excessiva - por violar a «li
 Nestes termos, a câmara colocada no referido local deve apenas incidir no acesso a este espaço sem captar o seu interior. Pretende-se desta forma, proteger os direitos dos trabalhadores, dissuadindo, no entanto, da prática de actos ilícitos por terceiros estranhos às instalações.
 Mais acresce que, a câmara n.º 3 deve ser instalada de modo a não abranger a sala/balcão de atendimento onde os clientes se encontram a tomar as suas refeições, devendo portanto, apenas captar imagens da entrada.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Alberto Guerreiro Ascênsio, Lda.
+1. Responsável pelo tratamento - [nome], Lda.
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

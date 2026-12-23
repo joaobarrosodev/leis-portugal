@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ A Secretaria-Geral do Ministério da Administração Interna é a entidade respo
 
 Neste contexto, a área governativa da Administração Interna procura estabelecer parcerias de colaboração com as autarquias locais para a execução das responsabilidades de construção e reabilitação de instalações e edifícios.
 
-Considerando que os Municípios constituem parceiros privilegiados do Governo na manutenção de um Estado seguro, a área governativa da Administração Interna, através da Secretaria-Geral do Ministério da Administração Interna, e a Guarda Nacional Republicana (GNR), celebraram, no dia 25 de março de 2021, um Contrato de Cooperação Interadministrativo (CI) com o Município de Alvito, tendo em vista a aquisição de uma empreitada de obras públicas para a requalificação e adaptação do Posto Territorial da GNR de Alvito.
+Considerando que os Municípios constituem parceiros privilegiados do Governo na manutenção de um Estado seguro, a área governativa da Administração Interna, através da Secretaria-Geral do Ministério da Administração Interna, e a Guarda Nacional Republicana (GNR), celebraram, no dia 25 de março de 2021, um Contrato de Cooperação Interadministrativo (CI) com o Município de Alvito, tendo em vista a aquisição de uma empreitada de obras públicas para a requalificação e adaptação do Posto Territorial da GNR [nome].
 
 O encargo orçamental inicialmente previsto decorrente das obrigações previstas no CI, era 1.135.400,00(euro) (um milhão, cento e trinta e cinco mil e quatrocentos euros), acrescidos de IVA à taxa legal em vigor, a executar durante os anos económicos 2021 a 2023, motivo pelo qual, foi precedido de autorização concedida através da [Portaria n.º 758/2020](https://diariodarepublica.pt/dr/detalhe/portaria/758-2020-151423216), publicada no Diário da República, 2.ª série, n.º 244, de 17 de dezembro de 2020.
 
@@ -129,7 +131,7 @@ Assim, considerando que a autorização para a assunção de encargos plurianuai
 
 ###### Artigo 1.º
 
-Fica a Secretaria-Geral do Ministério da Administração Interna autorizada a assumir os encargos orçamentais relativos ao Contrato de Cooperação Interadministrativo com o Município de Alvito, tendo em vista a contratação de empreitada de obras públicas para reabilitação e adaptação do edifício do Posto Territorial da GNR de Alvito, para os anos de 2023 a 2026, até ao montante máximo de 1.927.350,75(euro) (um milhão, novecentos e vinte e sete mil, trezentos e cinquenta euros e setenta e cinco cêntimos), acrescidos de IVA à taxa legal em vigor.
+Fica a Secretaria-Geral do Ministério da Administração Interna autorizada a assumir os encargos orçamentais relativos ao Contrato de Cooperação Interadministrativo com o Município de Alvito, tendo em vista a contratação de empreitada de obras públicas para reabilitação e adaptação do edifício do Posto Territorial da GNR [nome], para os anos de 2023 a 2026, até ao montante máximo de 1.927.350,75(euro) (um milhão, novecentos e vinte e sete mil, trezentos e cinquenta euros e setenta e cinco cêntimos), acrescidos de IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 445/2003. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 28 de Fevereiro de 2003:
 
-Maria Júlia Alcobia Dias Azinheira, ajudante de cozinha do quadro de vinculação do distrito de Lisboa, afecta à Escola Secundária de Gago Coutinho, Alverca do Ribatejo, remunerada pelo escalão 2, índice 141 - nomeada, na sequência de concurso de provimento, na categoria de operadora de reprografia do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Sede, escalão 3, índice 146, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], ajudante de cozinha do quadro de vinculação do distrito de Lisboa, afecta à Escola Secundária de Gago Coutinho, Alverca do Ribatejo, remunerada pelo escalão 2, índice 141 - nomeada, na sequência de concurso de provimento, na categoria de operadora de reprografia do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Sede, escalão 3, índice 146, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Março de 2003. - A Directora de Carreiras e de Desenvolvimento, Isabel Rodrigues.

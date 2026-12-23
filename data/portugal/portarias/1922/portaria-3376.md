@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3376-1922-206847
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3376-1922-206847
+  content_url: https://files.diariodarepublica.pt/1s/1922/11/23700/13401340.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:27:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bbdcda7e3331dd5def4ddca70899b49b6d73561e96c3e26869879dcdec8cc0f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:27:06Z'
+  checked_at: '2026-12-23T14:46:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3376
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/23700/13401340.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/23700/13401340.pdf)
+
+Não prevendo o regnlamento das indústrias insalubres, incómodas, perigosas ou tóxicas o caso de mudança doe proprietário do estabelecimento sem alteração das condições essenciais da indústria, e não sendo por isso justa a exigência de novo alvaré; usundo da faculdado que lhe confere o artigo 52.º do citado regulamento e ouvida a Direcção Geral do Trabalho: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que quando a exploração duma indústria insalubre, incómoda, perigosa ou tóxica mudar de propríetário, som alteração das condições essencínis da indústria, seja esse facto comunicado ao chefe da Circunscrição Industrial respectiva, que averbará, por apostila, o alvará em nome do novo proprietário, satisfazendo ôêste o emolumento em dinheiro do 54, que terá a aplicação do 8 2.º do artigo 49.º do mesmo regulamento.
+
+Paços do Govêrno da República, 16 de Novembro de 1922.— O Ministro do Trabalho, Vasco Borges.
+
+Rectificação ao regulamento das caldeiras, aprovado pelo decreto n.º 8:332, de 17 de Agosto último, e publicado no «Diário do Govêrnoo n.º 167, 1.º série, da mesma data :
+
+Artigo 56.º Das infracções será levantado auto pela Cireunscrição Industrial ou Mineira, que aplicará a competente multa e fixará o prazo dentro do qual o infractor deverá satisfazêér a respectiva importância.
+
+§ único. O produto das multas & que se refere éste nrtigo será dividido, cabendo 40 por cento ano Estado, 20 por cento à corporação a que pertence a entidado fiscalizadora que primeiramente der conhecimento da infracção, 20 por cento à entidade que fizer a cobrança e a parto resthato no pessoal da Direcção Geral do Trabalho ou no da Direcção Geral do Minas ou ainda aos agentes do. fiscalização técnica junto das emprêsas ou companhias particulares, conforme a entidade, de entre estas, a quem competir a superintendência na indústria respectiva.
+
+Paços do Govêrno da República, 21 de Outubro de 1922.— O Ministro do Trabalho, Vasco Borges.
+
+—— ENDOIID—

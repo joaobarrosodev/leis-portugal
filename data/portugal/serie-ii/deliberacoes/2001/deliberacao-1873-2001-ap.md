@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1873/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 12 de Setembro de 2001:
 
-António José Marques Sá e Ester Duarte Gomes de Oliveira - nomeados provisoriamente, precedendo concurso externo de ingresso, para lugares do quadro de pessoal deste Hospital, com a categoria de assistentes administrativos em regime de tempo completo e com eficácia produzida a 1 de Outubro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeados provisoriamente, precedendo concurso externo de ingresso, para lugares do quadro de pessoal deste Hospital, com a categoria de assistentes administrativos em regime de tempo completo e com eficácia produzida a 1 de Outubro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 1 de Outubro de 2001. - O Administrador-Delegado, Jorge Nobre Mourão.

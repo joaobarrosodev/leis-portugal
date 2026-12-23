@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:30999293:por
 title: Resolução n.º 181/82
 short_title: null
-summary: "Adjudica ao Professor Costa Lobo, a elaboração do Plano de Urbanização da Cidade da Praia da Vitória, pelo valor\
-  \ de 2.700.000$00.\0"
+summary: Adjudica ao Professor [nome], a elaboração do Plano de Urbanização da Cidade da Praia da Vitória, pelo valor de 2.700.000$00.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -30,6 +29,7 @@ notes:
 - 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-046-S1.pdf, 2026-12-23): OCR (Tesseract,
   português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
   Faz fé o PDF.'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -91,6 +91,6 @@ validation:
 
 > Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-046-S1.pdf)
 
-O Governo, com base nos resultados do concurso público realizado pela Secretaria Regional do Equipamento Social, em 2 de Agosto de 1982, resolve adjudicar ao Professor Costa Lobo, pelo valor de 2 700 000$00, a elaboração do Piano de Urbanização da cidade de Praia da Vitória.
+O Governo, com base nos resultados do concurso público realizado pela Secretaria Regional do Equipamento Social, em 2 de Agosto de 1982, resolve adjudicar ao Professor [nome], pelo valor de 2 700 000$00, a elaboração do Piano de Urbanização da cidade de Praia da Vitória.
 
 Aprovada em Conselho, em 9 de Dezembro de 1982. — O Presidente do Governo Regional, João Bosco Mota Amaral.

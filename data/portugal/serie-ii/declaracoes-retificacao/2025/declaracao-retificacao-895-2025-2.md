@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,6 +101,6 @@ deve ler-se:
 
 «Nos termos do disposto no n.º 4 do artigo 30.º e do artigo 33.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, conjugados com o artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, autorizado através do despacho do chefe da Repartição de Militarizados e Civis, de 9 de setembro de 2025, proferido ao abrigo da competência subdelegada pelo Despacho n.º 4595/2023, do diretor de pessoal, torna-se público a abertura, pelo período de 10 dias úteis, a contar do dia da publicitação na Bolsa de Emprego Público (BEP), do procedimento concursal comum para preenchimento de quatro postos de trabalho, na carreira especial de técnico de sistemas e tecnologias da informação, previsto e não ocupado no Mapa de Pessoal Civil da Marinha (MPCM), na modalidade de contrato de trabalho em funções públicas por tempo indeterminado.»
 
-25 de setembro de 2025. - O Chefe da Repartição de Militarizados e Civis, Paulo Jorge Mateus, Capitão-de-Mar-e-Guerra.
+25 de setembro de 2025. - O Chefe da Repartição de Militarizados e Civis, [nome], Capitão-de-Mar-e-Guerra.
 
 319584435

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Retificação do [Aviso n.º 22746/2022](https://diariodarepublica.pt/dr/detalhe
 
 Por ter sido publicado com inexatidão o [Aviso n.º 22746/2022](https://diariodarepublica.pt/dr/detalhe/aviso/22746-2022-203974380), no Diário da República, 2.ª série, n.º 229, de 28 de novembro de 2022, para os devidos efeitos se torna pública a retificação, pelo que onde se lê:
 
-«Na dirigente intermédia de 3.º grau, Aline Sofia Duarte Contente [...]»
+«Na dirigente intermédia de 3.º grau, [nome] [...]»
 
 deve ler-se:
 
-«Na chefe de divisão municipal, Aline Sofia Duarte Contente [...]»
+«Na chefe de divisão municipal, [nome] [...]»
 
 28 de novembro de 2022. - O Presidente da Câmara, Luís António Alves da Encarnação.
 

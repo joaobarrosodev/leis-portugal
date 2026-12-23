@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38962
 title: Autorização da CNPD n.º 12175/2011
 short_title: null
-summary: Ana Sofia Correia Marques de Oliveira — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Sofia Correia Marques de Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 11268/2011
 AUTORIZAÇÃON: 12175 12011
 I. Do Pedido
-Ana Sofia Marques Correia de Oliveira, no âmbito da sua Tese de Mestrado, notificou à
+[nome], no âmbito da sua Tese de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para descrever a necessidade de informação e de formação sobre antibioterapia em Medicina
 Dentária.
 O estudo envolve uma vertente qualitativa e uma vertente quantitativa, pelo que serão realizadas no âmbito da primeira entrevistas semi-estruturadas a médicos dentistas seleccionados intencionalmente, e no quadro da segunda um inquérito a uma amostra representativa do grupo profissional.
@@ -107,7 +107,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Ana Sofia Marques Correia de Oliveira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para descrever a necessidade de informação e de formação sobre antibioterapia em Medicina Dentária.
 Categoria de Dados pessoais tratados: gravação da voz, há quantos anos é médico dentista, exerce no meio rural/urbano, que medicamentos receita mais, em que situações prescreve antibióticos, costuma ter dúvidas quanto à indicação/espectro/dose/interacção/contra-indicações, a que fontes de informação recorre, sente necessidade em ter formação na área de antibioterapia, qual a modalidade de formação e horário prefere.
 Entidades a quem podem ser comunicados: Não há.

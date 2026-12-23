@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1401834:por
 title: Deliberação n.º 358/2010
 short_title: null
-summary: Prorrogação da mobilidade interna na categoria do Dr. José Garcia Garcia
+summary: Prorrogação da mobilidade interna na categoria do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 358/2010
 
-Por deliberação das Entidades Competentes, foi autorizada a prorrogação da mobilidade interna na categoria ao Dr. José Garcia Garcia, Clínico Geral, do mapa de pessoal do Hospital do Barlavento Algarvio, E. P. E., para o Centro de Saúde de Lagos, ao abrigo dos artigos 59.º e 60.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, até 31 de Dezembro de 2010.
+Por deliberação das Entidades Competentes, foi autorizada a prorrogação da mobilidade interna na categoria ao Dr. [nome], Clínico Geral, do mapa de pessoal do Hospital do Barlavento Algarvio, E. P. E., para o Centro de Saúde de Lagos, ao abrigo dos artigos 59.º e 60.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, até 31 de Dezembro de 2010.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 942/2006 (2.ª série)
 
-Portaria n.º 942/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, os primeiros-tenentes da classe de engenheiros navais 20189, 1TEN EN-MEC Paulo Alexandre Marques Pires da Silva, 20688, 1TEN EN-MEC José Francisco Cordeiro Salgado, 20989, 1TEN EN-AEL Eduardo José Ludovico Bolas, 501785, 1TEN EN-AEL João Manuel Fiúza Vicente, 21289, 1TEN EN-MEC Hélder João Craveiro Dias, e 21388, 1TEN EN-MEC Rogério Pedro Pereira Santana (no quadro), que satisfizeram as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Janeiro de 2006, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de nove vacaturas resultantes da fixação dos quadros especiais aprovado pelo despacho n.º 34/2006, de 23 de Fevereiro, do ALM CEMA.
+Portaria n.º 942/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, os primeiros-tenentes da classe de engenheiros navais [número], 1TEN EN-MEC [nome], [número], 1TEN EN-MEC [nome], [número], 1TEN EN-AEL [nome], [número], 1TEN EN-AEL [nome], [número], 1TEN EN-MEC [nome], e [número], 1TEN EN-MEC [nome] (no quadro), que satisfizeram as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Janeiro de 2006, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de nove vacaturas resultantes da fixação dos quadros especiais aprovado pelo despacho n.º 34/2006, de 23 de Fevereiro, do ALM CEMA.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 21988, capitão-tenente da classe de engenheiros navais Carlos Jorge Serra Rodrigues Marques.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-tenente da classe de engenheiros navais [nome].
 
 15 de Maio de 2006. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

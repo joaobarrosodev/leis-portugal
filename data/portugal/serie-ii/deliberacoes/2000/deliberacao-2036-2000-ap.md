@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,42 +92,42 @@ Deliberação n.º 2036/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizada a transição nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, e ponto 3.1 da CN n.º 7/99, de 19 de Agosto, para a categoria de enfermeiro graduado, com efeitos a partir das datas indicadas:
 
-Alcide Isabel Bandeira Coimbra Vale - 17 de Agosto de 2000.
+[nome] - 17 de Agosto de 2000.
 
-Ana Cláudia de Melo Dinis Rebelo - 8 de Agosto de 2000.
+[nome] - 8 de Agosto de 2000.
 
-Ana Cristina Lopes - 17 de Agosto de 2000.
+[nome] - 17 de Agosto de 2000.
 
-Ana Cristina Teixeira Brás - 11 de Abril de 2000.
+[nome] - 11 de Abril de 2000.
 
-Ana Maria da Conceição de Sá Gomes - 21 de Março de 2000.
+[nome] - 21 de Março de 2000.
 
-Ana Maria dos Santos Coelho Seixas - 1 de Agosto de 2000.
+[nome] - 1 de Agosto de 2000.
 
-Anabela de Matos Castanheira - 8 de Agosto de 2000.
+[nome] - 8 de Agosto de 2000.
 
-Célia Maria Jesus Ferreira - 1 de Agosto de 2000.
+[nome] - 1 de Agosto de 2000.
 
-Cláudia Manuela Mendonça Rodrigues - 8 de Agosto de 2000.
+[nome] - 8 de Agosto de 2000.
 
-Graça Maria Carvalho de Jesus Pinto - 20 de Setembro de 2000.
+[nome] - 20 de Setembro de 2000.
 
-Maria da Graça da Silva Dias - 16 de Agosto de 2000.
+[nome] - 16 de Agosto de 2000.
 
-Maria Isabel Fernandes Rodrigues - 13 de Junho de 2000.
+[nome] - 13 de Junho de 2000.
 
-Maria Leionor Pais Loureiro - 8 de Agosto de 2000.
+[nome] - 8 de Agosto de 2000.
 
-Paula Maria Almeida Ferreira - 17 de Agosto de 2000.
+[nome] - 17 de Agosto de 2000.
 
-Paula Maria da Costa Oliveira - 20 de Julho de 2000.
+[nome] - 20 de Julho de 2000.
 
-Sandra Cristina Almeida Albuquerque - 10 de Agosto de 2000.
+[nome] - 10 de Agosto de 2000.
 
-Sónia Cristina Garcia de Sá - 16 de Agosto de 2000.
+[nome] - 16 de Agosto de 2000.
 
-Teresa Maria Pinheiro Matos Marques - 30 de Julho de 2000.
+[nome] - 30 de Julho de 2000.
 
-Zita Maria Martins Figueiredo Carvalho - 16 de Agosto de 2000.
+[nome] - 16 de Agosto de 2000.
 
 31 de Outubro de 2000. - O Chefe da Repartição de Pessoal, António Martins da Silva.

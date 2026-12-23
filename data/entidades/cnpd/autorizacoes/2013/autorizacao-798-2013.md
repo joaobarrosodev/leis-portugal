@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51042
 title: Autorização da CNPD n.º 798/2013
 short_title: null
-summary: Andreia Filipa Luís Martins — Estudo observacional para avaliação dos "Hábitos de Higiene do Sono numa população
-  dom Cncelho de Sintra"…
+summary: '[nome] — Estudo observacional para avaliação dos "Hábitos de Higiene do Sono numa população dom Cncelho de Sintra"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Andreia Filipa Luís Martins'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.° 798 12013
 Do Pedido
-Andreia Filipa Luís Martins notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação dos "Hábitos de
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação dos "Hábitos de
 Higiene do Sono numa população do concelho de Sintra".
 O estudo pretende caraterizar os hábitos de higiene do sono de crianças com idades compreendidas entre os quatro e os dez anos, que recorram à consulta de Saúde
 Infantil do Centro de Saúde de Monte Abraão.
@@ -124,7 +123,7 @@ DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Andreia Filipa Luís Martins
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação dos "Hábitos de Higiene do Sono numa população do concelho de Sintra".
 Categoria de Dados pessoais tratados:
 - dados das crianças: código de participante, dados sociodemográficos (idade, sexo, raça e escolaridade), dados antropométricos (peso, altura e tensão arterial), doenças/comorbilidades confirmadas, hábitos de sono (hora de deitar, local onde adormece, com quem adormece, medo do escuro), comportamento no sono, acorda durante a noite, hábitos do acordar (hora, humor, dificuldade em sair da cama e apetite), sonolência diurna, aproveitamento escolar, n.º de reprovações, atividades extracurriculares;
@@ -145,9 +144,9 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Dos termos e condições fixados na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 29 de janeiro de 2013
-Ana Roque, Helena Delgado António, Luís Barroso (Relator), Luís Paiva de andrade,
+Ana Roque, Helena Delgado António, [nome] Barroso (Relator), Luís Paiva de andrade,
 Vasco Almeida
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

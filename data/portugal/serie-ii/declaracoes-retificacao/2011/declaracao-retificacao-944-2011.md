@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:964004:por
 title: Declaração de Rectificação n.º 944/2011
 short_title: null
-summary: Mobilidade interna intercarreiras de Olinda Maria Monteiro de Almeida
+summary: Mobilidade interna intercarreiras de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 Por ter saído com inexactidão a redacção do despacho (extracto) n.º 5588/2011 no Diário da República, 2.ª série, n.º 64, de 31 de Março de 2011, rectifica-se que onde se lê:
 
-«Por meu despacho de 10 de Março de 2011, foi autorizada a mobilidade interna intercarreiras ao abrigo do artigo 60.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, com as alterações introduzidas pelo n.º 3 do [Despacho n.º 15248-A/2010](https://diariodarepublica.pt/dr/detalhe/despacho/15248-a-2010-998545), de 07.10.2010 e o disposto na alínea d), do n.º 2, do artigo 24.º, da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro, para o desempenho de funções da carreira/categoria de Assistente Técnico, de Olinda Maria Monteiro de Almeida, com efeitos a 15.03.2011.»
+«Por meu despacho de 10 de Março de 2011, foi autorizada a mobilidade interna intercarreiras ao abrigo do artigo 60.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, com as alterações introduzidas pelo n.º 3 do [Despacho n.º 15248-A/2010](https://diariodarepublica.pt/dr/detalhe/despacho/15248-a-2010-998545), de 07.10.2010 e o disposto na alínea d), do n.º 2, do artigo 24.º, da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro, para o desempenho de funções da carreira/categoria de Assistente Técnico, de [nome], com efeitos a 15.03.2011.»
 
 deve ler-se:
 
-«Por meu despacho de 10 de Março de 2011, foi autorizada a mobilidade interna intercarreiras, ao abrigo do artigo 60.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e do disposto na alínea d) do n.º 2 do artigo 24.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro, para o desempenho de funções inerentes à carreira/categoria de assistente técnica de Olinda Maria Monteiro de Almeida, com efeitos a 15 de Março de 2011.»
+«Por meu despacho de 10 de Março de 2011, foi autorizada a mobilidade interna intercarreiras, ao abrigo do artigo 60.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e do disposto na alínea d) do n.º 2 do artigo 24.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro, para o desempenho de funções inerentes à carreira/categoria de assistente técnica de [nome], com efeitos a 15 de Março de 2011.»
 
 24 de Maio de 2011. - O Director-Geral, Rui Sá Gomes.
 

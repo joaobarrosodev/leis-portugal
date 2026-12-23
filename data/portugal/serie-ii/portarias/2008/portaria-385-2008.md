@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Quadro de Oficiais TINF
 
 ALF GRAD TEN, os:
 
-TEN TPAA 126167-D Henrique Jorge Antas Espingardeiro - BA4
+TEN TPAA [número] [nome] - BA4
 
-TEN TOCC 130997-J Maria Manuela Machado Sabarigo - DINFA
+TEN TOCC [número] [nome] - DINFA
 
-TEN TINF 128224-H Nuno Manuel Palhotas Caetano - BALUM
+TEN TINF [número] [nome] - BALUM
 
 ALF, o:
 
-1SAR OPINF 114261-F Fernando Miguel Vieira Cardoso - COFA
+1SAR OPINF [número] [nome] - COFA
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT07.
 

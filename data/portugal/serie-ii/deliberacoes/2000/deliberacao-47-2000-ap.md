@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 47/2000 - AP. - Por deliberação de 18 de Novembro de 1999 do conselho de administração:
 
-Alberto José Roque Teixeira Abrunhosa, enfermeiro, nível 1, do quadro de pessoal deste Hospital - autorizado a acumular funções no Serviço de Prevenção e Tratamento da Toxicodependência da Direcção Regional do Norte, com o horário de 18 horas semanais.
+[nome], enfermeiro, nível 1, do quadro de pessoal deste Hospital - autorizado a acumular funções no Serviço de Prevenção e Tratamento da Toxicodependência da Direcção Regional do Norte, com o horário de 18 horas semanais.
 
 26 de Novembro de 1999. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

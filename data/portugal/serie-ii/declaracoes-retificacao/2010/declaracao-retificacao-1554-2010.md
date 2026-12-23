@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -235,15 +237,15 @@ VF = 70 %AC + 30 %EPS
 
 23 - Composição e identificação do júri:
 
-Presidente - Licenciada Virgínia Maria Barbosa da Silva, directora de serviços.
+Presidente - Licenciada [nome], directora de serviços.
 
-1.º vogal efectivo - Licenciada Maria de Fátima Madeira de Almeida, técnica superior, a qual substituirá a presidente nas suas ausências e impedimentos.
+1.º vogal efectivo - Licenciada [nome], técnica superior, a qual substituirá a presidente nas suas ausências e impedimentos.
 
-2.º vogal efectivo - Licenciado António José Fernandes Catarino, técnico superior.
+2.º vogal efectivo - Licenciado [nome], técnico superior.
 
-1.º vogal suplente - Licenciado Paulo Alexandre Pires Santos, técnico superior.
+1.º vogal suplente - Licenciado [nome], técnico superior.
 
-2.º vogal suplente - Licenciada Maria José Salazar Leite, técnica superior.
+2.º vogal suplente - Licenciada [nome], técnica superior.
 
 24 - Actas do júri - nos termos da alínea t) do n.º 3 do artigo 19.º da Portaria n.º 83-A/2008, as actas do júri, onde constam os parâmetros de avaliação e respectiva ponderação da cada um dos métodos de selecção a utilizar, a grelha classificativa e o sistema de valoração final do método são facultadas aos candidatos sempre que por estes solicitadas.
 
@@ -261,8 +263,8 @@ b) Na página electrónica da SGMFAP, http://www.sgmf.pt/Institucional/Paginas/C
 
 c) Em jornal de expansão nacional, por extracto, no prazo máximo de três dias úteis contados da data da publicitação no Diário da República.
 
-Lisboa, 18 de Junho de 2010. - O Secretário-Geral, J. A. de Mendonça Canteiro.»
+Lisboa, 18 de Junho de 2010. - O Secretário-Geral, [nome].»
 
-26 de Julho de 2010. - O Secretário-Geral, J. A. de Mendonça Canteiro.
+26 de Julho de 2010. - O Secretário-Geral, [nome].
 
 203538131

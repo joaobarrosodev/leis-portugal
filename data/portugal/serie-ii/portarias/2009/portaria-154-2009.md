@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Quadro de Oficiais PA
 
 Tenente, os:
 
-TENG PA-OFI, 132108 A, Hugo Pedro dos Santos, AFA.
+TENG PA-OFI, [número] A, [nome], AFA.
 
-TENG PA-OFI, 132109 K, Pedro Dinis Rognes Peres Resendes, COFA.
+TENG PA-OFI, [número] K, [nome], COFA.
 
-ALF PA-OFI, 133186 J, Bruno Luís Salvador Domingos, BA1 (*)
+ALF PA-OFI, [número] J, [nome], BA1 (*)
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 
 Mantêm o escalão remuneratório em que se encontram com excepção do militar indicado com (*) que é integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-13 de Janeiro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+13 de Janeiro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

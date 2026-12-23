@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,15 +230,15 @@ Presidente - Reitor da Universidade dos Açores, Professor Doutor João Luís Ro
 
 Vogais:
 
-Doutor João António de Sampaio Rodrigues Queiroz, Professor Catedrático da Faculdade de Ciências da Saúde da Universidade da Beira Interior.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Saúde da Universidade da Beira Interior.
 
-Doutor João Filipe Colardelle da Luz Mano, Professor Catedrático do Departamento de Química da Universidade de Aveiro.
+Doutor [nome], Professor Catedrático do Departamento de Química da Universidade de Aveiro.
 
-Doutor João Paulo Serejo Goulão Crespo, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor José António Couto Teixeira, Professor Catedrático da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], Professor Catedrático da Escola de Engenharia da Universidade do Minho.
 
-Doutor Nelson José de Oliveira Simões, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade dos Açores.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade dos Açores.
 
 5.2 - As competências do júri, assim como o respetivo apoio de secretariado, funcionamento, tipo de reuniões e prazos para o proferimento de decisões respeitam o disposto nos artigos 9.º a 14.º do RRPD.
 

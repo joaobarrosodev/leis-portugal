@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:69181
 title: Autorização da CNPD n.º 8841/2014
 short_title: null
-summary: 'Maria Manuela Amaral Bastos — Estudo denominado "Resiliência em Adolescentes com Diabetes Tipo 1: Resultado Adaptativo
-  e Controlo…'
+summary: '[nome] — Estudo denominado "Resiliência em Adolescentes com Diabetes Tipo 1: Resultado Adaptativo e Controlo…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Manuela Amaral Bastos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 834| 12014
 I. Pedido
-Maria Manuela Amaral Bastos notificou à Comissão Nacional de Proteção de dados (CNPD) um tratamento de dados pessoais no âmbito de tese de Doutoramento em
+[nome] notificou à Comissão Nacional de Proteção de dados (CNPD) um tratamento de dados pessoais no âmbito de tese de Doutoramento em
 Enfermagem com a finalidade de elaborar um estudo denominado Resiliência em
 Adolescentes com Diabetes Tipo 1: Resultado Adaptativo e Controlo Metabólico.
 O objetivo principal do estudo consiste em relacionar o nível de resiliência dos adolescentes com o stress, as estratégias de coping, o locus de controlo e o controlo da Diabetes.
@@ -125,7 +124,7 @@ II.
 Conclusão
 Em face do exposto, a CNPD propõe-se autorizar o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7., da alínea a) do n.° 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, com as condições e limites fixados na referida
 Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Manuela Amaral Bastos;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo denominado Resiliência em Adolescentes com Diabetes Tipo 1:
 Resultado Adaptativo e Controlo Metabólico;
 Categoria de Dados pessoais tratados: código de participante; género; data de nascimento; índice de massa corporal; tensão arterial; Escala dos Acontecimentos

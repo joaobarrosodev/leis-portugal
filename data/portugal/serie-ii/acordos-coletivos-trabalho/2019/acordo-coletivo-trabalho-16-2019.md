@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ Nos termos e ao abrigo do disposto no n.º 2 do art. 14.º da Lei Geral do Traba
 
 Pelo Empregador Público:
 
-Fábio Martins de Sousa, Presidente da Junta de Freguesia de Carnide; e
+[nome], Presidente da Junta de Freguesia de Carnide; e
 
 Pelo Sindicato dos Trabalhadores do Município de Lisboa:
 
-José Vitor dos Reis, Presidente da Direção;
+[nome], Presidente da Direção;
 
-Delfino Navalho Serras, Comissão Executiva.
+[nome], Comissão Executiva.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -524,11 +526,11 @@ Pelo empregador Público:
 
 Pela Junta de Freguesia de Carnide:
 
-Fábio Martins de Sousa, na qualidade de Presidente da Junta de Freguesia de Carnide Pela associação sindical:
+[nome], na qualidade de Presidente da Junta de Freguesia de Carnide Pela associação sindical:
 
-José Vitor dos Reis, na qualidade de Presidente da Direção e
+[nome], na qualidade de Presidente da Direção e
 
-Delfino Navalho Serras na qualidade de membro da Comissão Executiva e mandatários.
+[nome] na qualidade de membro da Comissão Executiva e mandatários.
 
 Depositado em 23 de agosto de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 134/2018, a fls. 92 do Livro n.º 2.
 

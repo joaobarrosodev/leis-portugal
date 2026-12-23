@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ Ao abrigo dos artigos 44.º a 50.º do Código do Procedimento Administrativo (C
 
 a) Até ao limite de € 100.000 (cem mil euros), nos membros do Conselho de Gestão:
 
-Prof. Doutor Luís Manuel Madeira de Carvalho, Presidente;
+Prof. [nome], Presidente;
 
-Prof.ª Doutora Esmeralda Sofia Costa Delgado, Vice-Presidente;
+Prof.ª [nome], Vice-Presidente;
 
-b) Até ao limite de € 75.000 (setenta e cinco mil euros), no vogal do Conselho de Gestão, Mestre Paulo Sérgio de Figueiredo Ferreira, Diretor Executivo;
+b) Até ao limite de € 75.000 (setenta e cinco mil euros), no vogal do Conselho de Gestão, Mestre [nome], Diretor Executivo;
 
-c) Até ao limite de € 25.000,00 (vinte e cinco mil euros), no vogal do Conselho de Gestão, Mestre Nelson José Soares Ribeiro, Chefe da Divisão de Recursos Financeiros.
+c) Até ao limite de € 25.000,00 (vinte e cinco mil euros), no vogal do Conselho de Gestão, Mestre [nome], Chefe da Divisão de Recursos Financeiros.
 
 3 - Determinar que todas as ordens de pagamento, meios de movimentação de contas, cheques ou transferências bancárias que se enquadrem no âmbito da presente deliberação carecem, obrigatoriamente, de ser assinadas em conjunto por 2 (dois) membros do Conselho de Gestão.
 

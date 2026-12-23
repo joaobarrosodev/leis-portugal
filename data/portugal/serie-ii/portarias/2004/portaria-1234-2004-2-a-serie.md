@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Portaria n.º 1234/2004 (2.ª série)
 
-Portaria n.º 1234/2004 (2.ª série). - Considerando que o especialista de investigação de nomeação definitiva pertencente ao quadro de pessoal do ex-Instituto Nacional de Investigação Agrária Adolfo Ribeiro Lima, na situação de licença sem vencimento, para prestar serviço em organismo internacional, desde 7 de Fevereiro de 1997, foi autorizado a regressar à actividade por ter terminado a sua colaboração com a Comissão Internacional para a Conservação do Atum Atlântico;
+Portaria n.º 1234/2004 (2.ª série). - Considerando que o especialista de investigação de nomeação definitiva pertencente ao quadro de pessoal do ex-Instituto Nacional de Investigação Agrária [nome], na situação de licença sem vencimento, para prestar serviço em organismo internacional, desde 7 de Fevereiro de 1997, foi autorizado a regressar à actividade por ter terminado a sua colaboração com a Comissão Internacional para a Conservação do Atum Atlântico;
 
 Considerando que, nos termos do artigo 68.º do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, os especialistas de investigação mantêm o vínculo e são equiparados à categoria de assistente de investigação;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,51 +96,51 @@ Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida menci
 
 Quadro de Oficiais PILAV
 
-TEN PILAV 131413 A, Jorge Alexandre Valente Lobo - BA11.
+TEN PILAV [número] A, [nome] - BA11.
 
-TEN PILAV 131454 J, Gonçalo Manuel Dias Silva Mourato - BA6.
+TEN PILAV [número] J, [nome] - BA6.
 
-TEN PILAV 130722 D, Ricardo Miguel de Oliveira E Santos - BA6.
+TEN PILAV [número] D, [nome] - BA6.
 
-TEN PILAV 131447 F, João Miguel Martins Gonçalves - BA11.
+TEN PILAV [número] F, [nome] - BA11.
 
-TEN PILAV 131433 F, Diogo Miguel Beja Pereira Bento - BA11.
+TEN PILAV [número] F, [nome] - BA11.
 
-TEN PILAV 130772 L, João Manuel dos Santos Marreiros - BA11.
+TEN PILAV [número] L, [nome] - BA11.
 
-TEN PILAV 131531 F, Tomás Filipe Esperança Virgílio - BA11.
+TEN PILAV [número] F, [nome] - BA11.
 
-TEN PILAV 130695 C, Hugo Filipe Almeida Máximo - BA11.
+TEN PILAV [número] C, [nome] - BA11.
 
-TEN PILAV 131425 E, Gonçalo Jorge Veiga Trindade - BA11.
+TEN PILAV [número] E, [nome] - BA11.
 
-TEN PILAV 130730 E, Diamantino José Costa Ferreira - BA11.
+TEN PILAV [número] E, [nome] - BA11.
 
-TEN PILAV 130771 B, Pedro Manuel Amaro Sampaio Hilário - BA11.
+TEN PILAV [número] B, [nome] - BA11.
 
-TEN PILAV 131535 J, Ayaz Manuel Flores Lakhani - BA11.
+TEN PILAV [número] J, [nome] - BA11.
 
-TEN PILAV 131449 B, Pedro Alves Luís - BA11.
+TEN PILAV [número] B, [nome] - BA11.
 
-TEN PILAV 131424 G, Luís Manuel do Bem Nunes da Rocha - BA11.
+TEN PILAV [número] G, [nome] - BA11.
 
-TEN PILAV 130702 K, Pedro Gonçalo Pereira Bernardo de Lemos Martins - BA6.
+TEN PILAV [número] K, [nome] - BA6.
 
-TEN PILAV 131444 A, Guilherme Alexandre Monteiro Borges Lopes Guerra - BA11.
+TEN PILAV [número] A, [nome] - BA11.
 
-TEN PILAV 130697 K, André Rafael Serrano Raposo Serra - BA11.
+TEN PILAV [número] K, [nome] - BA11.
 
-TEN PILAV 130756 J, Ariel Simão Fernandes Morgado Abreu - BA11.
+TEN PILAV [número] J, [nome] - BA11.
 
-TEN PILAV 131532 D, José António das Neves Freire Higino Rebelo - BA6.
+TEN PILAV [número] D, [nome] - BA6.
 
-TEN PILAV 131417 D, Nuno Ricardo Monteiro de Carvalho - BA11.
+TEN PILAV [número] D, [nome] - BA11.
 
-TEN PILAV 130757 G, João Pedro Inês - BA11.
+TEN PILAV [número] G, [nome] - BA11.
 
-TEN PILAV 131453 L, Bruno Manuel Valadas Rebocho - BA6.
+TEN PILAV [número] L, [nome] - BA6.
 
-TEN PILAV 130762 C, Francisco Miguel Abreu dos Santos Rovisco - BA6.
+TEN PILAV [número] C, [nome] - BA6.
 
 23 de Abril de 2009. - O Chefe do Estado-Maior da Força Aérea, Luís Evangelista Esteves de Araújo, general.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1005857:por
 title: Deliberação n.º 3339/2008
 short_title: null
-summary: Afectação definitiva do enfermeiro graduado João Manuel Graça Frade
+summary: Afectação definitiva do enfermeiro graduado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por Deliberação de 03OUT08 do Conselho Directivo da Administração Regional de Saúde do Centro, I.P.:
 
-João Manuel Graça Frade, Enfermeiro Graduado, pertencente ao quadro de pessoal do Centro de Saúde de Penacova, autorizada a sua afectação definitiva ao quadro de pessoal do Centro de Saúde de Condeixa-a-Nova, na mesma categoria, com efeitos a 01NOV08.
+[nome], Enfermeiro Graduado, pertencente ao quadro de pessoal do Centro de Saúde de Penacova, autorizada a sua afectação definitiva ao quadro de pessoal do Centro de Saúde de Condeixa-a-Nova, na mesma categoria, com efeitos a 01NOV08.
 
 (Não carece de fiscalização prévia do T.C)
 

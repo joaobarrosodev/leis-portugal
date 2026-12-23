@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ validation:
 
 # Portaria n.º 314/2002 (2.ª série)
 
-Portaria n.º 314/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o estipulado na alínea b) do n.º 4 do artigo 223.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com a redacção que lhe foi dada pela [Lei n.º 25/2000](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143), de 23 de Agosto, ingressar na categoria de oficial, na classe de oficiais do serviço técnico, no ramo de especialistas, o 1SAR MQ (406286) Francisco Manuel da Silva Ramos Correia, o 1SAR ETC (850488) Mário João Pinto Alves, o 1SAR ETA (500784) Agostinho Jorge de Almeida Silva e o 1MAR M (148887) Francisco José dos Santos no posto de subtenente, a contar de 21 de Dezembro de 2001, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os respectivos vencimentos, para efeitos do disposto no n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório previsto nos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Portaria n.º 314/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o estipulado na alínea b) do n.º 4 do artigo 223.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com a redacção que lhe foi dada pela [Lei n.º 25/2000](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143), de 23 de Agosto, ingressar na categoria de oficial, na classe de oficiais do serviço técnico, no ramo de especialistas, o 1SAR MQ ([número]) [nome], o 1SAR ETC ([número]) [nome], o 1SAR ETA ([número]) [nome] e o 1MAR M ([número]) [nome] no posto de subtenente, a contar de 21 de Dezembro de 2001, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os respectivos vencimentos, para efeitos do disposto no n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório previsto nos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Estes oficiais, uma vez promovidos, deverão ser, tal como vão ordenados, colocados na lista de antiguidade à esquerda do subtenente da classe de serviço técnico (112080) José Ascenço Pereira.
+Estes oficiais, uma vez promovidos, deverão ser, tal como vão ordenados, colocados na lista de antiguidade à esquerda do subtenente da classe de serviço técnico ([número]) [nome].
 
 4 de Fevereiro de 2002. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

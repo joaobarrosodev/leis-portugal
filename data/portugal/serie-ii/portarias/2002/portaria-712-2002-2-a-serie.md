@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 712/2002 (2.ª série)
 
-Portaria n.º 712/2002 (2.ª série). - Encontrando-se a exercer funções em regime de requisição no Museu Nacional de Arte Antiga a técnica superior de 1.ª classe Maria Celina Bastos de Matos, da carreira técnica superior, do quadro do Instituto Português do Património Arquitectónico, em lugar criado a extinguir quando vagar;
+Portaria n.º 712/2002 (2.ª série). - Encontrando-se a exercer funções em regime de requisição no Museu Nacional de Arte Antiga a técnica superior de 1.ª classe [nome], da carreira técnica superior, do quadro do Instituto Português do Património Arquitectónico, em lugar criado a extinguir quando vagar;
 
 Havendo interesse, por parte do Museu Nacional de Arte Antiga, na transferência da referida técnica superior de 1.ª classe, importa criar o correspondente lugar no respectivo quadro de pessoal:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,19 +162,19 @@ d) Quaisquer outros documentos que os candidatos entendam dever apresentar por c
 
 13 - O júri terá a seguinte composição:
 
-Presidente - António Soares de Sousa, vice-presidente do ISPV.
+Presidente - [nome], vice-presidente do ISPV.
 
 Vogais efectivos:
 
-Dr.ª Maria Liseta Rocha Pereira Neto, secretária da ESEV.
+Dr.ª [nome], secretária da ESEV.
 
-Dr. Jorge Manuel Borges da Silva Antas de Barros, secretário da ESTV.
+Dr. [nome], secretário da ESTV.
 
 Vogais suplentes:
 
-Eduardo Jorge dos Santos Vasconcelos, técnico superior de 1.ª classe.
+[nome], técnico superior de 1.ª classe.
 
-José da Silva Tomé, técnico superior de 1.ª classe.
+[nome], técnico superior de 1.ª classe.
 
 14 - O presidente do júri será substituído nas suas faltas ou impedimentos pelo 1.º vogal efectivo.
 

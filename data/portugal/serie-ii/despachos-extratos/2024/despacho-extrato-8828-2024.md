@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,34 +102,34 @@ Lista n.º 126/2024
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Alessandro de Lima | 09/01/1991 |
-| Brunno Henrique Queiroz Mendes | 17/05/2005 |
-| Daniele Silva Nascimento | 15/04/1988 |
-| Denise Antônio Canto | 02/09/1990 |
-| Gabriel Hatschbach Litwinowicz | 16/09/2002 |
-| Jackson Tavares Martins | 06/07/1995 |
-| Jonathan John Lopes da Silva | 16/10/1992 |
-| Jorge Henrique Aquino Galvão | 02/11/1962 |
-| José Robson de Araújo Oliveira | 05/01/1985 |
-| Jucinilde Aguiar de Magalhães | 10/11/1990 |
-| Juliana de Paula Ricardo das Dores | 24/02/1971 |
-| Leandro Jales dos Santos | 07/06/1991 |
-| Lourenço Bergamo de Mattos | 30/01/1973 |
-| Lucas Gabriel dos Santos Salvador | 18/03/1997 |
-| Mirian Barbosa da Silva de Oliveira | 16/03/1981 |
-| Paulo Carra Lima Neto | 04/09/1984 |
-| Pedro Araujo Bittencourt Serva | 18/04/1995 |
-| Philippe Cesar da Silva Souza | 27/04/1989 |
-| Rivair Alefe da Silva | 22/10/1993 |
-| Rodolfo Menjou de Paula Vieira | 14/01/1959 |
-| Rodolpho de Borba Gomes | 26/05/1986 |
-| Ronis Pereira Prates | 10/10/1969 |
-| Thalita dos Santos Carra Jeovanini | 11/03/1986 |
-| Thiago Santos da Silva | 27/10/1986 |
-| Thiago Silva Santos | 03/12/1993 |
-| Tim Michellepis de Siqueira | 03/04/2004 |
-| Vanessa Vitoria Ferreira da Silva | 17/03/1994 |
-| Willian Christian das Dores | 26/11/1972 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 9 de julho de 2024. - A Vogal do Conselho Diretivo, Ana de Oliveira Monteiro.
 

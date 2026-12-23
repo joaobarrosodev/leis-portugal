@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,29 +87,29 @@ validation:
 
 Portaria n.º 1618/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP da arma de artilharia e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL 11079894, Pedro Alexandre Bretes Ferro Amador ... 14,13
+ASP OF AL [número], [nome] ... 14,13
 
-ASP OF AL 00827995, Nuno Miguel Lopes Salvado ... 14,00
+ASP OF AL [número], [nome] ... 14,00
 
-ASP OF AL 18313295, Jorge Jerónimo de Almeida Nascimento ... 13,88
+ASP OF AL [número], [nome] ... 13,88
 
-ASP OF AL 03033795, Muno Miguel Cirne Serrano Mira ... 13,82
+ASP OF AL [número], [nome] ... 13,82
 
-ASP OF AL 15130094, Rui Jorge de Matos Alvarinho ... 13,67
+ASP OF AL [número], [nome] ... 13,67
 
-ASP OF AL 01597594, João Francisco Dias Pimenta ... 13,58
+ASP OF AL [número], [nome] ... 13,58
 
-ASP OF AL 12390594, Luís Miguel Parreira Roberto ... 13,34
+ASP OF AL [número], [nome] ... 13,34
 
-ASP OF AL 04548994, Sandro José Robalo Geraldes ... 13,06
+ASP OF AL [número], [nome] ... 13,06
 
-ASP OF AL 08498494, Rui César Sequeira Heleno ... 12,91
+ASP OF AL [número], [nome] ... 12,91
 
-ASP OF AL 15876194, Fernando Jorge Marques Machado ... 12,83
+ASP OF AL [número], [nome] ... 12,83
 
-ASP OF AL 08926794, José Luís Nunes dos Santos Correia ... 12,73
+ASP OF AL [número], [nome] ... 12,73
 
-ASP OF AL 38452993, Paulo Jorge Coixão dos Reis Bento ... 12,22
+ASP OF AL [número], [nome] ... 12,22
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2000, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes.
 

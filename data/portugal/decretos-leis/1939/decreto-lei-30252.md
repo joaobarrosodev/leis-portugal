@@ -27,10 +27,23 @@ publication:
   supplement: null
   pages: 1735 - 1736
   pdf_url: https://files.diariodarepublica.pt/1s/1939/12/30402/17351736.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1940-01-01'
+entry_into_force:
+  date: '1940-01-01'
+  rule: em 1 de Janeiro de 1940
+  method: clausula
+  article: art-8
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,13 +62,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30252-1939-534611
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30252-1939-534611
+  content_url: https://files.diariodarepublica.pt/1s/1939/12/30402/17351736.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:21:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ed74a7a3b0c83c80f324fd11c242c5d360f982aaf19c4ab403d50cb3eb1346b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -183,18 +196,134 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:21:33Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30252
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/12/30402/17351736.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/12/30402/17351736.pdf)
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu . promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Durante o ano de 1940 são elevados ao dôbro os direitos específicos constantes da pauta de direitos de exportação e é fixada em 2,5 por cento a taxa dos direitos ad valorem, quando não seja aplicável pela pauta taxa superior.
+
+§ único. Exceptuam-se do disposto no corpo dêste artigo as mercadorias constantes da tabela 1 anexa a êste decreto-lei, sôbre as quais continuarão a cobrar-se os direitos da pauta em vigor, e as mencionadas na tabela II, que pagarão as taxas especiais nela indicadas.
+
+: Art. 2.º Fica o Ministro das Finanças autorizado a, mediante proposta dos Ministros do Comércio e Indústria ou da Agricultura, e por simples despacho publicado no Diário do Govêrno, alterar as taxas resultantes dêste decreto-lei até ao limite das fixadas na pauta em vigor.
+
+Art. 8.º Este decreto-lei entra em vigor em 1 de Janeiro de 1940.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Dezembro de 19389. — António Óscar DE Fracoso CARMONA — António de Oliveira, Salazar — Mério Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco—João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+DECRETO DESTA DATA ema crer cr a e ra a ISFSSLIAÍPIO o o o nen? mta
+
+553:675.743$b10 .. cer TRRÓSSAGIO À o ee SITFIIÍOZTIAÍPDIO Cerca eva cera rr va + + TO6:293.000
+
+553:675.743jp1o O ATI AL ES SA AS TO API A PO Mc em Cet d cottiyem SACEMIBLAA dE Abi da MEGLEMARE 0
+
+Tabela I
+
+Mercadorias em relação às quais são mantidos durante o ano de 1940 os direitos de exportação da pauta em vigor
+
+Ei pera Mercadorias
+
+14 Água-raz.
+
+Madeira :
+
+36 De pinheiro, em bruto, não especificada.
+
+do Em bruto, para tanoaria ou marcenaria, excepto ' de pinheiro.
+
+65 Alfarroba.
+
+Amêndoa :
+
+66 Com casca.
+
+67 Em miolo.
+
+76 Figos.
+
+Frutas :
+
+8 Cristalizadas ou em calda.
+
+79 Sêcas, não especificadas.
+
+Uvas:
+
+98 Frescas.
+
+94 Em passas. -
+
+Vinhos não licorosos :
+
+98 Engarrafados.
+
+99 Não engarrafados.
+
+Cortiça :
+
+105 Em aglomerados.
+
+-— 106 Em discos. .
+
+108 Em rôlhas.
+
+109 Em obra não especificada.
+
+1736 |
+
+Tabela IL .
+
+Mercadorias em relação às quais são cobradas durante o ano de 1940 as taxas especiais que seguem
+
+Artigos Mercadorias Unidades Taxas da pauta
+
+Cortiça:
+
+28 Em aparas, virgem e serradura Ton. g45 29 - Em pranchas e refugo . ... » 875
+
+Madeira:
+
+35 De eucalipto, em toros até 3 metros de comprimento . . .. » 825 35-A De pinheiro, em toros, com casca ou descascados, com o com- . primento de 07,80 a 17,25 e com o diâmetro de 01,75 a
+
+07,20 no tôpo mais delgado » $33 37 De pinheiro, para construção, em vigas, vigotas e tabuado, com mais de 55 milimetros de espessura . cc... » RES) 38 Em barrotes de esquina viva |. » 833 39 Em barcotes redondos, até 12 centímetros na extremidade mais delgada e comprimento até 6050 .. cc... » s15 Artigos Mercadorias Unidades | Taxas da pauta
+
+4 Em esteios para minas, diâme- .
+
+tro até 15 centimetros no tôpo mais delgado e comprimento até 32,50, e-de diâmetro de mais de 15 até 21 centimetros . no tôpo mais delgado e comprimento até 28,75... ... Ton. 805
+
+42 Em postes telegráficos e mastros para embarcações . . . » 4800
+
+50 Pez louro (colofónia). . . .... » 1350
+
+60 Vimes +. cc 0. + + | Quilog. got
+
+63-A| Tecidos bordados, em peça ou em ' obra(a) +... cc cc... | adval, | 1,59 . Conservas alimentícias (incluindo as taras interiores):
+
+73 De peixe... ....... | Quilog.| 5004)
+
+Cortiça :
+
+107 Em quadros. . . . . ... . | “Ton 815
+
+Madeira :
+
+110 Em tabuado não especificado e fasquiado . . +. cc. » S25 ui Em travessas para caminhos de ferro... cc cc... » 1526 . 112-A Em cêstos ......cc.. » 815
+
+(a) Mantóm-so om vigor o disposto no artigo 5.º do decreto n.º 27:853, do 13 do : Julho do 1987.

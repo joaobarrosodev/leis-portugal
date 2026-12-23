@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2293-1916-611158
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2293-1916-611158
+  content_url: https://files.diariodarepublica.pt/1s/1916/03/05400/02690270.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:09:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b4f3c2ee73e0c3b9613fd041d681528279e9fe716f452cea140a2cc0358baec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:09:07Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2293
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/05400/02690270.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/05400/02690270.pdf)
+
+Atendendo ao que me representou o Ministro das Finanças, e usando da autorização concedida pelas leis n.º 378, de 2 de Setembro de 1915, e n.º 491, de 12 do | Março de 1916: hei por bem, ouvido o Conselho de Mi-. nistros, decretar o seguinte:
+
+Artigo 1.º Emquanto durar o estado de guerra, e desde já, o pagamento dos coupons e títulos amortizados da dívida externa portuguesa de 3 por cento, e bem assim o dos coupons e obrigações amortizadas de 41/a por cento (tabacos), realizar-se há no estrangeiro, exclusivamente nas praças de Londres «e de Paris, e em Portugal, nos termos dos decretos de 29 de Agosto de 1914 e de 3 de Outubro do mesmo ano, pelo câmbio daquela das duas praças mais favorável ao portador.
+
+Art. 2.º A Junta do Crédito Público e a Companhia dos Tabacos de Portugal tomarão respectivamente as providências que tiverem por convenientes para a imediata execução déste decreto, por forms. a ser suspenso aquele pagamento fora das praças mencionadas no artigo anterior, não só em relação a coupons já vencidos e titulos amortizados em semestres anteriores, mas tambêm aos coupons e titulos pagáveis desde 1 de Abril. próximo, com relação aos empréstimos de 4 1/ por cento de 1891 o 1896, e desde 1 de Julho de 1916, com relação à divida externa do 3 por conto.
+
+Art. 3.º Os coupons vencidos e os titulos amortizados desde 1 de Julho de 1916, do empréstimo de 4 por cento de 1886, do Muuicípio de Lisboa, passam a ser pagos sómente em Lisboa, na Junta do Crédito Público, emquanto durar o estado de guerra, observando-se quanto ao câmbio o decreto de 29 de Agosto de 1914.
+
+Art. 4.º Ficam revogadas as disposições em contrário.
+
+Os Ministros de todas as repartições assim o tenham entendido e façam executar. Paços do Govêrno da Repúbiica, 22 de Março de 1916. — Bernardino Machado — António José de Almeida — António Pereira Reis — Luis Pinto de Mesquita Carvalho — Afonso Costa— José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José Fernandes Costa — Joaquim Pedro Martins — António Maria da Silva.

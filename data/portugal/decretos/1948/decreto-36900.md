@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36900-1948-389268
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36900-1948-389268
+  content_url: https://files.diariodarepublica.pt/1s/1948/06/12700/04850485.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:50:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 17c920f2aec52a5871f786576174f017693cf5fe6af965d956fd315b1813e108
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:50:49Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36900
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/12700/04850485.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/12700/04850485.pdf)
+
+Nos termos do decreto-lei n.º 28:853, de 13 de Julho de 1938, e usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo único. O artigo 25.º do regulamento aprovado pelo decreto n.º 31:325, de 18 de Junho de 1941, passa a ter a seguinte redacção :
+
+Artigo 25.º As transgressões aos preceitos contidos neste regulamento ou à desobediência às determinações da Junta Nacional das Frutas sobre a matéria são punidas com a apreensão da mercadoria e perda, a favor da Junta, do produto da sua venda em hasta pública, ou de harmonia com o disposto nas alinas c), d) e e) do 8 2.º do artigo 10.º do decreto-lei n.º 26:757, de 8 de Junho de 1936.
+
+8 1.º Quando se verificar risco de deterioração ou quebra apreciável da mercadoria apreendida, a sua venda poderá fazer-se nos mercados abastecedores, nos termos estabelecidos neste regulamento e sem dependência de mais formalidades.
+
+8 2.º Às empresas transportadoras que transportarem volumes contendo mercadorias sujeitas ao disposto neste regulamento exigirio sempre que eles se encontrem devidamente selados ou acompanhados de documento bastante, passado pelos servigos da Junta Nacional das Frutas, sujeitando-se às penalidades aplicáveis ao expedidor ou ao destinatário quando assim não procedam.
+
+Publique-se e cumpra-se como mele se contém.
+
+Paços do Governo da República, 2 de Junho de 1948.— AntÓxIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz—José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

@@ -31,7 +31,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:1076923206:por#art-12'
     detail: É revogado o [Regulamento n.º 190/2015], de 23 de abril.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Regulamento do Perfil de Competências do Enfermeiro de Cuidados Gerais
 
 Preâmbulo
 
-A formulação do perfil de competências do enfermeiro de cuidados gerais resultou de um percurso de construção de consensos, partindo do documento "ICN Framework of Competencies for the Generalist Nurse", tendo sido, em 2003, publicado e amplamente divulgado. A apresentação em domínios das 96 competências foi reorganizada, mantendo-se todas as competências definidas e reagrupando-se numa estrutura que visa, principalmente, ser adequada para o processo de certificação.
+A formulação do perfil de competências do enfermeiro de cuidados gerais resultou de um percurso de construção de consensos, partindo do documento "ICN Framework of Competencies for the [nome]", tendo sido, em 2003, publicado e amplamente divulgado. A apresentação em domínios das 96 competências foi reorganizada, mantendo-se todas as competências definidas e reagrupando-se numa estrutura que visa, principalmente, ser adequada para o processo de certificação.
 
 Tendo em conta que:
 

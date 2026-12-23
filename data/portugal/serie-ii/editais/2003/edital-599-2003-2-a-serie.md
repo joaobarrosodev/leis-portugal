@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,13 +178,13 @@ b) Maior tempo de serviço.
 
 12 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Enfermagem da Guarda, em 19 de Março de 2003, é a seguinte:
 
-Presidente - Ana Maria Jorge, professora coordenadora da Escola Superior de Enfermagem da Guarda.
+Presidente - [nome], professora coordenadora da Escola Superior de Enfermagem da Guarda.
 
-1.º vogal - Maria Irene da Paz Valente, professora-coordenadora da Escola Superior de Enfermagem da Guarda, que substitui a presidente nas suas faltas e impedimentos.
+1.º vogal - [nome], professora-coordenadora da Escola Superior de Enfermagem da Guarda, que substitui a presidente nas suas faltas e impedimentos.
 
-2.ª vogal - Maria José Martins Amaro Barata da Silva, professora-coordenadora da Escola Superior de Enfermagem da Guarda.
+2.ª vogal - [nome], professora-coordenadora da Escola Superior de Enfermagem da Guarda.
 
-Suplente - Luís Manuel Capelo Martins, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+Suplente - [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
 13 - O júri reserva-se a possibilidade de solicitar informações complementares, se tal for considerado necessário.
 

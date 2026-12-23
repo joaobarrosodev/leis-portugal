@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar o Dr. Mário Alberto Nobre Lopes Soares para o cargo de presidente da Comissão da Liberdade Religiosa, nos termos do n.º 1 do artigo 5.º e do artigo 7.º do [Decreto-Lei n.º 308/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-2003-429402), de 10 de Dezembro, alterado pelo [Decreto-Lei n.º 204/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2007-638518), de 28 de Maio.
+1 - Designar o Dr. [nome] para o cargo de presidente da Comissão da Liberdade Religiosa, nos termos do n.º 1 do artigo 5.º e do artigo 7.º do [Decreto-Lei n.º 308/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-2003-429402), de 10 de Dezembro, alterado pelo [Decreto-Lei n.º 204/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2007-638518), de 28 de Maio.
 
 2 - A presente resolução produz efeitos a partir da data da sua aprovação.
 

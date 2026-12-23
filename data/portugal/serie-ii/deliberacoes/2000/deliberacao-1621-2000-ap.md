@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1621/2000 - AP. - Por deliberação do conselho de administração de 23 de Agosto de 2000:
 
-Raimundo Rouquete de Oliveira - autorizada a renovação do regime de horário acrescido de quarenta e duas horas semanais, com efeitos a partir de 1 de Setembro de 2000, pelo período de um ano. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a renovação do regime de horário acrescido de quarenta e duas horas semanais, com efeitos a partir de 1 de Setembro de 2000, pelo período de um ano. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
-28 de Agosto 2000. - A Enfermeira-Directora, Olga Ferreira.
+28 de Agosto 2000. - A Enfermeira-Directora, [nome].

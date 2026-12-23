@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -240,7 +242,7 @@ l) «Colocação no mercado»: a primeira disponibilização de um produto no me
 
 m) «Componente»: uma parte identificável de um produto montado constituída por um ou mais materiais;
 
-n) «Concentração máxima tolerável no ponto de utilização pelo consumidor» (Maximum Tolerable Concentration at the tap, MTCtap)»: a concentração máxima permitida de uma substância que migra de um material específico para a água destinada ao consumo humano;
+n) «Concentração máxima tolerável no ponto de utilização pelo consumidor» ([nome] at the tap, MTCtap)»: a concentração máxima permitida de uma substância que migra de um material específico para a água destinada ao consumo humano;
 
 o) «Constituinte»: qualquer um dos seguintes:
 

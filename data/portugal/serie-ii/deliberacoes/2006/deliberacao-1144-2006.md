@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ d) Constituir mandatários e designar representantes do ICP-ANACOM junto de outr
 
 e) Autorizar a realização de despesas até ao montante de Euro 40 000, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultadoria externa cuja decisão é do conselho de administração;
 
-2) Delegar no vice-presidente do conselho de administração, Dr. Alberto Afonso Souto de Miranda, os poderes necessários para:
+2) Delegar no vice-presidente do conselho de administração, Dr. [nome], os poderes necessários para:
 
 a) Decidir os assuntos desenvolvidos e tratados pelas seguintes direcções e departamento:
 
@@ -214,7 +216,7 @@ q) Determinar a averiguação de factos e de situações objecto de denúncia ou
 
 r) Autorizar a realização de despesas até ao montante de Euro 40 000, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultadoria externa cuja decisão é do conselho de administração;
 
-3) Delegar no vogal do conselho de administração, Dr. José Manuel Ferrari Careto, os poderes necessários para:
+3) Delegar no vogal do conselho de administração, Dr. [nome], os poderes necessários para:
 
 a) Decidir os assuntos desenvolvidos e tratados pelas seguintes direcções:
 
@@ -276,7 +278,7 @@ y) Autorizar a emissão e validação de certificados de calibração;
 
 z) Autorizar a realização de despesas até ao montante de Euro 40 000, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultadoria externa cuja decisão é do conselho de administração;
 
-4) Delegar no vogal do conselho de administração Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro, os poderes necessários para:
+4) Delegar no vogal do conselho de administração Prof. [nome], os poderes necessários para:
 
 a) Decidir os assuntos desenvolvidos e tratados pelos seguintes departamentos e direcção:
 
@@ -308,7 +310,7 @@ j) Autorizar a certificação de amadores de radiocomunicações, nos termos do 
 
 k) Autorizar a realização de despesas até ao montante de Euro 40 000, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultadoria externa cuja decisão é do conselho de administração;
 
-5) Delegar na vogal Dr.ª Maria Teresa Rodrigues Xavier Pintado Maury, os poderes necessários para autorizar a realização de despesas até ao montante de Euro 40 000, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultadoria externa cuja decisão é do conselho de administração;
+5) Delegar na vogal Dr.ª [nome], os poderes necessários para autorizar a realização de despesas até ao montante de Euro 40 000, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultadoria externa cuja decisão é do conselho de administração;
 
 6) Delegar nos directores a assinatura da correspondência e do expediente necessários à execução de deliberações e decisões superiormente tomadas em processos que corram pelas respectivas direcções e departamentos;
 
@@ -316,13 +318,13 @@ k) Autorizar a realização de despesas até ao montante de Euro 40 000, com exc
 
 8) Fixar em Euro 5000 o limite máximo da subdelegação da competência nos directores para autorização de despesas inerentes à actividade das respectivas direcções e departamentos e limitar a Euro 2500 o montante máximo que estes podem subdelegar nos respectivos adjuntos, chefes de delegação, chefes de divisão e coordenadores de núcleo;
 
-9) Na ausência ou impedimento do presidente do conselho de administração, Prof. Doutor José Manuel Amado da Silva, as competências neste delegadas pela presente deliberação têm-se por delegadas no vice-presidente, Dr. Alberto Afonso Souto de Miranda;
+9) Na ausência ou impedimento do presidente do conselho de administração, Prof. Doutor José Manuel Amado da Silva, as competências neste delegadas pela presente deliberação têm-se por delegadas no vice-presidente, Dr. [nome];
 
-10) Na ausência ou impedimento do vice-presidente do conselho de administração, Dr. Alberto Afonso Souto de Miranda, as competências neste delegadas pela presente deliberação têm-se por delegadas na vogal, Dr.ª Maria Teresa Rodrigues Xavier Pintado Maury e, na ausência desta, no vogal, Dr. José Manuel Ferrari Careto;
+10) Na ausência ou impedimento do vice-presidente do conselho de administração, Dr. [nome], as competências neste delegadas pela presente deliberação têm-se por delegadas na vogal, Dr.ª [nome] e, na ausência desta, no vogal, Dr. [nome];
 
-11) Na ausência ou impedimento do vogal do conselho de administração Dr. José Manuel Ferrari Careto, as competências neste delegadas pela presente deliberação têm-se por delegadas no vogal, Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro, e, na ausência deste, na vogal Dr.ª Maria Teresa Rodrigues Xavier Pintado Maury;
+11) Na ausência ou impedimento do vogal do conselho de administração Dr. [nome], as competências neste delegadas pela presente deliberação têm-se por delegadas no vogal, Prof. [nome], e, na ausência deste, na vogal Dr.ª [nome];
 
-12) Na ausência ou impedimento do vogal do conselho de administração, Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro, as competências neste delegadas pela presente deliberação têm-se por delegadas no vogal, Dr. José Manuel Ferrari Careto, e, na ausência deste, na vogal, Dr.ª Maria Teresa Rodrigues Xavier Pintado Maury;
+12) Na ausência ou impedimento do vogal do conselho de administração, Prof. [nome], as competências neste delegadas pela presente deliberação têm-se por delegadas no vogal, Dr. [nome], e, na ausência deste, na vogal, Dr.ª [nome];
 
 13) A presente deliberação produz efeitos a partir da data da sua publicação, considerando-se ratificados todos os actos praticados pelo presidente, pelo vice-presidente e pelos vogais do conselho de administração do ICP-ANACOM que se incluam no âmbito desta delegação de competências.
 

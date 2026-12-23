@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 407/2009
 
-Na 2.ª série do Diário da República n.º 16, de 23-01-2009, na página 3514, foi publicado o aviso de renovação da comissão de serviço no cargo de Chefe da Divisão Municipal Jurídica, o qual passamos a rectificar onde se lê «Dr.ª Aida Fernandes das Neves Freire,» deve ler-se «Dr.ª Aida Fernanda das Neves Freire,».
+Na 2.ª série do Diário da República n.º 16, de 23-01-2009, na página 3514, foi publicado o aviso de renovação da comissão de serviço no cargo de Chefe da Divisão Municipal Jurídica, o qual passamos a rectificar onde se lê «Dr.ª [nome],» deve ler-se «Dr.ª [nome],».
 
-27 de Janeiro de 2009. - O Vereador dos Serviços Municipais de Recursos Humanos, Organização, Informática, Actividades Económicas e Serviços Urbanos, e Serviço de Saúde Ocupacional, Carlos Manuel Coelho Revés.
+27 de Janeiro de 2009. - O Vereador dos Serviços Municipais de Recursos Humanos, Organização, Informática, Actividades Económicas e Serviços Urbanos, e Serviço de Saúde Ocupacional, [nome].
 
 301318504

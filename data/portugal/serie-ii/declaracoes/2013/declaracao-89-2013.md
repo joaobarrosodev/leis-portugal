@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 89/2013
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 22 de fevereiro de 2013, foi aplicada a pena disciplinar de 121 dias de suspensão agravada, nos termos das disposições conjugadas dos artigo 27.º, alínea d), artigo 31.º, artigo 41.º, n.º 1 e n.º 2, alínea b), por violação do dever de proficiência, nos termos do artigo 11.º, n.º 2, alínea d), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, ao Cabo na situação de reserva n.º 1830259 - António Augusto, adstrito ao Comando Territorial de Aveiro, da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 22 de fevereiro de 2013, foi aplicada a pena disciplinar de 121 dias de suspensão agravada, nos termos das disposições conjugadas dos artigo 27.º, alínea d), artigo 31.º, artigo 41.º, n.º 1 e n.º 2, alínea b), por violação do dever de proficiência, nos termos do artigo 11.º, n.º 2, alínea d), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, ao Cabo na situação de reserva n.º [número] - [nome], adstrito ao Comando Territorial de Aveiro, da Guarda Nacional Republicana.
 
 (Declaração é feita nos termos do artigo 36.º, n.º 2, do RD/GNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro.)
 

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7523-1921-513219
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7523-1921-513219
+  content_url: https://files.diariodarepublica.pt/1s/1921/05/10900/07700770.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:56:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98bed0c8626af545443b95928dfa53268536e307ee80909ef81fa763a253c2dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:56:04Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7523
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/05/10900/07700770.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/05/10900/07700770.pdf)
+
+Considerando que à data da promulgação da lei n.º 1:041, de 30 de Agosto de 1920, havia vários candi: datos aprovados em concurso efectuado em Dezembro de 1919 com direito à promoção a alferes do quadro de oficiais de administração de saúde das colónias, nos termos da legislação anterior ;
+
+Considerando que alguns dêles' foram promovidos a êsse pôsto, respeitando-se-lhes êsses legítimos direitos ;
+
+Considerando, porém, que a lei n.º 1:041, de 30 de Agosto de 1920, não prevendo o caso de a esta data existirem militares com direito à promoção a alferes de administração de saúde das colónias, adquirido ao abrigo da lei anterior, não .legislou, transitóriamente, acêrca deles ;
+
+ponvindo, portanto, regular a sua situação; e
+
+Tendo ouvido o Conselho Superior de Disciplina e Promoções do Exército Colonial, com cujo parecer me conformo ;
+
+Usando da faculdade que me confere o artigo 3.º da lei n.º 1:005, de 7 de Agosto de 1920, que alterou a Constituição Política da República Portuguesa, e nos termos do § 1.º do artigo 3.º da lei n.º 1:022, de 20 do referido mês de Agosto:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte: .
+
+Artigo 1.º São promovidos a alferes, nas vagas que ocorrerem no quadro de oficiais de administração de saúde das colónias, pór ordem da sua classificação em concurso e ao abrigo da legislação anterior à lein.º 1:041, de 80 de Agosto de 1920, os militares que à data da promulgação dêsse diploma haviam adquirido o direito à promoção.
+
+§ único. Emquanto existirem candidatos à promoção nos termos dêste artigo nenhum outro militar poderá ser promovido.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar.
+
+Para serem publicados nos «Boletins Oficiais» de todas as colónias.
+
+Paços do CGovêrno da República, 23 de Maio de 1921. — António José DE ALMEIDA — Bernardino Luis Machado Guimardes — Artur Alberto Camacho Lopes Curdoso — António Maria da Silva— Álvaro Xavier de Castro — Fernando Brederode — Domingos Leite Pereira— António Joaquim Ferreira da Fonseca — Antônio de Paiva Gomes — Júlio do Patrocínio Martins — José Domingues dos Santos,

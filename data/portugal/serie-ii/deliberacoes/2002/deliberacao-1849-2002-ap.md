@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,84 +88,84 @@ Deliberação n.º 1849/2002 - AP. - Por deliberação de 25 de Março de 2002 d
 
 Centro de Saúde de Aldoar:
 
-Carla Luz Gonçalves Martins - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
-Pedro Sérgio Azevedo Ribeiro - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
 Centro de Saúde de Amarante:
 
-Cidália Marlene Teixeira Ferreira - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
 Centro de Saúde de Barão do Corvo:
 
-Carla Lígia Alves Oliveira - início em 26 de Fevereiro de 2002.
+[nome] - início em 26 de Fevereiro de 2002.
 
-Vanessa Filipa Ferreira Dias - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
 Centro de Saúde dos Carvalhos:
 
-Anabela Cristina Moutinho Rocha Maia - início em 26 de Fevereiro de 2002.
+[nome] - início em 26 de Fevereiro de 2002.
 
-Marco Luís Valente Oliveira - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
-Paula Cristina Ferreira Vasconcelos - início em 1 de Março de 2002.
+[nome] - início em 1 de Março de 2002.
 
-Raquel Alexandra Azevedo Coelho - início em 1 de Março de 2002.
+[nome] - início em 1 de Março de 2002.
 
 Centro de Saúde da Carvalhosa:
 
-Cláudia Maria Magalhães Reis Miranda - início em 5 de Março de 2002.
+[nome] - início em 5 de Março de 2002.
 
-Elisabete Brito Bateira - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
-Maria Cristina Domingos Celeiro - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
-Sónia Patrícia Teixeira Silva Alves - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
 Centro de Saúde de Ermesinde:
 
-Dina Márcia Borges Pereira - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
-Ivone Manuela Ferreira Santos - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
-Leonor Jesus Teixeira Santos - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
-Maria Isabel Vilaça Bastos - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
 Centro de Saúde de Foz do Douro:
 
-Olga Maria Telo Pousa - início em 1 de Abril de 2002.
+[nome] - início em 1 de Abril de 2002.
 
-Célia Maria Vasconcelos Valente - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
-Luísa Maria Lemos Senhorinho França Santos - início em 23 de Fevereiro de 2002.
+[nome] - início em 23 de Fevereiro de 2002.
 
 Centro de Saúde de Foz do Sousa:
 
-André Tiago Silva Correia - início em 2 de Março de 2002.
+[nome] - início em 2 de Março de 2002.
 
 Centro de Saúde de Gondomar:
 
-Alexandra Joana Sousa Ferreira - início em 2 de Março de 2002.
+[nome] - início em 2 de Março de 2002.
 
 Centro de Saúde de Lousada:
 
-Sandra Maria Leal Vieira Cunha Almeida - início em 7 de Março de 2002.
+[nome] - início em 7 de Março de 2002.
 
 Centro de Saúde de Marco de Canaveses:
 
-Rosália Maria Silva Soares Nogueira - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
 Centro de Saúde de Termas de São Vicente:
 
-Hélder Filipe Correia Rocha - início em 4 de Março de 2002.
+[nome] - início em 4 de Março de 2002.
 
 Centro de Saúde da Trofa:
 
-Olga Maria Dias - início em 4 de Março de 2002.
+[nome] - início em 4 de Março de 2002.
 
 Centro de Saúde de Vila do Conde:
 
-José Manuel Rodriguez Gregori - início em 24 de Março de 2002.
+[nome] - início em 24 de Março de 2002.
 
 23 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

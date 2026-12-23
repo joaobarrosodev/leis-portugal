@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2331735:por
 title: Portaria n.º 706/2013
 short_title: null
-summary: Abate ao QP do tenente NIM 11972501, João Barroso
+summary: Abate ao QP do tenente NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 706/2013
 
-Manda o general Chefe do Estado-Maior do Exército, por portaria de 9 de setembro de 2013, abater ao quadro permanente o TEN CAV NIM 11972501, João Pedro Faria Leite Barroso (40778)SO do RC 6, nos termos da alínea c) do n.º 1 do artigo 170.º do EMFAR, a partir de 28 de agosto de 2013.
+Manda o general Chefe do Estado-Maior do Exército, por portaria de 9 de setembro de 2013, abater ao quadro permanente o TEN CAV NIM [número], [nome] ([número])SO do RC 6, nos termos da alínea c) do n.º 1 do artigo 170.º do EMFAR, a partir de 28 de agosto de 2013.
 
 2 de outubro de 2013. - O Chefe da Repartição, José Domingos Sardinha Dias, COR ART.
 

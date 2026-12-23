@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Assim:
 
 Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, alterado e republicado pelo [Decreto-Lei n.º 244/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2012-191998), de 9 de novembro, dos n.os 2 e 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e retificado pela Declaração de Retificação n.º 2/2012, de 25 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, Teresa CristinaVaz Fernandes, para o cargo de vogal executivodo conselho de administração da Unidade Local de Saúde de Matosinhos, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetivasinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, [nome], para o cargo de vogal executivodo conselho de administração da Unidade Local de Saúde de Matosinhos, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetivasinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua publicação.
 
@@ -141,44 +143,4 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Teresa CristinaVaz Fernandes
-
-Nascida em 6 de abril 1972
-
-Formação académica:
-
-Pós-graduação em Gestão e Administração Hospitalar, pela Universidade Portucalense - Porto;
-
-Licenciatura em Gestão pela Faculdade de Economia da Universidade do Porto (1991-1996).
-
-Outra formação relevante:
-
-Qualidade e Auditoria, «BalancedScorecard», SIADAP, Contabilidade e Análise de Balanços.
-
-Experiência Profissional:
-
-De 19/03/2009 até à presente data - Administradora do ACES da ULS Matosinhos;
-
-De 20/09/2004 a 18/03/2009 - Membro da Direção do Centro de Saúde de Matosinhos;
-
-De 1/04/1998 a 19/09/2004 - Diretora Financeira no Grupo ETIBOR, S.A.;
-
-Formadora no Centro Hospitalar V. N. Gaia Espinho e Hospitais S. João de Deus e S. Teotónio.
-
-De 1/03/1997 a 31/01/1998 - Assistente Comercial na SEGAIA, Lda.
-
-De 1/11/1996 a 28/02/1997 - Consultora Previdência Privada - Compª Seguros "O Trabalho"
-
-De 2/01/1996 a 31/03/1996 - Técnica de Contabilidade na CockburnSmithes& Ca, Lda.;
-
-De 2/01/1995 a 30/04/1995 - Docente na Escola Gomes Teixeira e na Escola Augusto Gomes;
-
-De 1/07/1990 a 30/06/1991 - Técnica de Informática na Escola Superior de Biotecnologia;
-
-De 1/07/1990 a 31/12/1990 - Assessora do Diretor de Produção, na CockburnSmithes, Lda.;
-
-Informação Adicional:
-
-Participação na obra «Política da Saúde»; Membro do CCA; Auditora Interna; TOC; Participação em projeto de "Boas Práticas da Governação" e na definição de Centros de Custo dos ACES.
-
-772013
+[…]

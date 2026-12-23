@@ -4,7 +4,7 @@ id: pt:dre:2581695:por
 title: Declaração de Rectificação n.º 2952/2009
 short_title: null
 summary: Rectifica o Despacho n.º 22228/2009, publicado no Diário da República, 2.ª série, n.º 194, de 7 de Outubro, relativo
-  à ZIF das Ribeiras da Lamarosa e Magos e da Charneca de Muge
+  à [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 # Declaração de rectificação n.º 2952/2009
 
-Por ter saído com inexactidão o mapa a que se refere o n.º 1 do despacho n.º 22 228/2009, publicado no Diário da República, 2.ª série, n.º 194, de 7 de Outubro de 2009, relativamente à criação da Zona de Intervenção Florestal das Ribeiras da Lamarosa e Magos e da Charneca de Muge (ZIF n.º 88, processo n.º 160/AFN) publica-se a rectificação do referido mapa.
+Por ter saído com inexactidão o mapa a que se refere o n.º 1 do despacho n.º 22 228/2009, publicado no Diário da República, 2.ª série, n.º 194, de 7 de Outubro de 2009, relativamente à criação da Zona de Intervenção Florestal das Ribeiras da [nome] (ZIF n.º 88, processo n.º 160/AFN) publica-se a rectificação do referido mapa.
 
 16 de Outubro de 2009. - O Presidente, António José Rego.
 
 ## ANEXO — (Mapa a que se refere o n.º 1 do despacho n.º 22 228/2009, publicado no Diário da República, 2.ª série, n.º 194, de 7 de Outubro de 2009)
 
-Zona de Intervenção Florestal das Ribeiras da Lamarosa e Magos e da Charneca de Muge
+Zona de Intervenção Florestal das Ribeiras da [nome]
 
 Municípios de Coruche e Salvaterra de Magos
 

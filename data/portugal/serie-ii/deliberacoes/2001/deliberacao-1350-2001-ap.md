@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1350/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a renovação do horário acrescido de quarenta e duas horas semanais, por um período de seis meses, com início em 1 de Julho de 2001 aos seguintes técnicos superiores de farmácia:
 
-Maria Paula Pinto Martins Salazar Costa Reis.
+[nome].
 
-Celeste Conceição Marques Oliveira Melo e Silva.
+[nome].
 
-Adriano Nélson Fernandes Castro Gomes.
+[nome].
 
 18 de Junho de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

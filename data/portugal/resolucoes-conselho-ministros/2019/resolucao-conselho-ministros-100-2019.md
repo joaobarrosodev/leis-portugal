@@ -120,7 +120,7 @@ Presidência do Conselho de Ministros, 13 de junho de 2019. - O Primeiro-Ministr
 
 Nota curricular
 
-Licínio Oliveira de Carvalho, nascido a 25 de dezembro de 1965, na Figueira da Foz.
+Licínio Oliveira de Carvalho, nascido a [data], na Figueira da Foz.
 
 Registo Académico: Diploma em Administração Hospitalar - Escola Nacional de Saúde Pública (1989/1991, quinze valores). Licenciatura em Direito - Universidade de Coimbra (1984/1989, catorze valores). Aprovação na parte escolar do Curso de Mestrado em Ciências Jurídico-Políticas, na Faculdade de Direito da Universidade de Coimbra, nas cadeiras de Direito Administrativo e de Direito Constitucional.
 

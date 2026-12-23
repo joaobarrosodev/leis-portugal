@@ -3,10 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1666465:por
 title: Declaração de Rectificação n.º 2322/2010
 short_title: null
-summary: Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 190, de 29 de Setembro de 2010, a p. 48716,
-  o despacho n.º 14957/2010, referente à mestre Aleida Lopes Vaz de Carvalho, rectifica-se que onde se lê «Universidade do
-  Minho, Escola de Economia e Gestão, 1 de Setembro de 2010» deve ler-se «Universidade do Minho, Escola de Economia e Gestão,
-  9 de Agosto de 2010»
+summary: Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 190, de 29 de Setembro de 2010, a p. [número],
+  o despacho n.º 14957/2010, referente à mestre [nome], rectifica-se que onde se lê «Universidade do Minho, Escola de Economia
+  e Gestão, 1 de Setembro de 2010» deve ler-se «Universidade do Minho, Escola de Economia e Gestão, 9 de Agosto de 2010»
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 2322/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 190, de 29 de Setembro de 2010, a p. 48716, o despacho n.º 14957/2010, referente à mestre Aleida Lopes Vaz de Carvalho, rectifica-se que onde se lê «Universidade do Minho, Escola de Economia e Gestão, 1 de Setembro de 2010» deve ler-se «Universidade do Minho, Escola de Economia e Gestão, 9 de Agosto de 2010».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 190, de 29 de Setembro de 2010, a p. [número], o despacho n.º 14957/2010, referente à mestre [nome], rectifica-se que onde se lê «Universidade do Minho, Escola de Economia e Gestão, 1 de Setembro de 2010» deve ler-se «Universidade do Minho, Escola de Economia e Gestão, 9 de Agosto de 2010».
 
 5 de Novembro de 2010. - O Presidente, José António Oliveira Rocha.
 

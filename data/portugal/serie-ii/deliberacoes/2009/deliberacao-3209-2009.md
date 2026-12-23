@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Considerando os termos do artigo 4.º do Regimento do Conselho Geral foi eleito na 1.ª reunião ordinária do Conselho Geral o seu Presidente, Doutor Carlos Lopes.
 
-Foi nomeado 1.º vogal, Edmundo Martinho a quem incube substitui-lo nas ausências e impedimentos, assumindo a qualidade de Vice-Presidente.
+Foi nomeado 1.º vogal, [nome] a quem incube substitui-lo nas ausências e impedimentos, assumindo a qualidade de Vice-Presidente.
 
-Foi nomeado 2.º vogal, Rui Pena Pires, a quem incube apoiá-lo na preparação e condução das reuniões.
+Foi nomeado 2.º vogal, [nome], a quem incube apoiá-lo na preparação e condução das reuniões.
 
 11 de Setembro de 2009. - O Presidente do Conselho Geral, Carlos Lopes.
 

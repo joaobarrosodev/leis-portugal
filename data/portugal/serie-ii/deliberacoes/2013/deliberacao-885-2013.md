@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1828866:por
 title: Deliberação n.º 885/2013
 short_title: null
-summary: Passagem à situação de licença sem vencimento de longa duração da Enfermeira Fernanda Nazaré Braga Oliveira
+summary: Passagem à situação de licença sem vencimento de longa duração da Enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 885/2013
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Médio Ave, E. P. E. de 21 de janeiro de 2013, passou à situação de licença sem vencimento de longa duração, a Enfermeira Fernanda Nazaré Braga Oliveira, deste Centro Hospitalar, nos termos do n.º 5 do artigo 47.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31 de março, com efeitos a partir de 21 de dezembro de 2012.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Médio Ave, E. P. E. de 21 de janeiro de 2013, passou à situação de licença sem vencimento de longa duração, a Enfermeira [nome], deste Centro Hospitalar, nos termos do n.º 5 do artigo 47.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31 de março, com efeitos a partir de 21 de dezembro de 2012.
 
 1 de abril de 2013. - O Presidente do Conselho de Administração, Dr. José Maria Dias.
 

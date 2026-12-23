@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2498724:por
 title: Deliberação n.º 1673/2008
 short_title: null
-summary: Equiparação a bolseiro dos enfermeiros Antonino e Fátima Antunes
+summary: Equiparação a bolseiro dos enfermeiros [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 28/05/2008:
 
-Maria Fátima Santos Antunes, Enfermeira Graduada e Antonino Luis Pereira Costa, Enfermeiro Graduado, deste Hospital - autorizada equiparação a bolseiro no período de 22/09/2008 a 27/03/2009, no âmbito do curso de Pós-Licenciatura Especialização em Enfermagem de Reabilitação.
+[nome], Enfermeira [nome], Enfermeiro Graduado, deste Hospital - autorizada equiparação a bolseiro no período de 22/09/2008 a 27/03/2009, no âmbito do curso de Pós-Licenciatura Especialização em Enfermagem de Reabilitação.
 
 6 de Junho de 2008. - A Chefe de Repartição, Maria Noémia R. Sequeira Santos.

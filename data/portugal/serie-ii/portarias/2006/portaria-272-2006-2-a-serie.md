@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,58 +93,58 @@ Portaria n.º 272/2006 (2.ª série). - Por portaria de 14 de Dezembro de 2005 d
 
 ... Classificação - Valores
 
-TEN GRAD 08015296, Nélson Dias Pereira ... 13,78
+TEN GRAD [número], [nome] ... 13,78
 
-ALF 03374899, Pedro Gonçalo Martins Fernandes Luís ... 14,41
+ALF [número], [nome] ... 14,41
 
-ALF 12730400, Jorge Manuel Martins Magalhães ... 14,36
+ALF [número], [nome] ... 14,36
 
-ALF 15816900, João Paulo Vilar do Souto ... 13,54
+ALF [número], [nome] ... 13,54
 
-ALF 07059800, Michael Mota Augusto ... 13,43
+ALF [número], [nome] ... 13,43
 
-ALF 16725400, Nuno Miguel Martins Ribeiro ... 13,33
+ALF [número], [nome] ... 13,33
 
-ALF 05808900, Diogo Gonçalo Ferreira Duarte ... 13,21
+ALF [número], [nome] ... 13,21
 
-ALF 12615800, António Xavier Mendes Rocha Pereira Coutinho ... 12,98
+ALF [número], [nome] ... 12,98
 
-ALF 10824599, Nuno Alexandre Vieira Fernandes ... 12,79
+ALF [número], [nome] ... 12,79
 
-ALF 03599400, Luís Miguel Rodrigues Gomes ... 12,74
+ALF [número], [nome] ... 12,74
 
-ALF 16153700, Mário José Oliveira Quesado ... 12,71
+ALF [número], [nome] ... 12,71
 
-ALF 09337199, Pedro Albino Lopes Castanheira ... 12,65
+ALF [número], [nome] ... 12,65
 
-ALF 01475397, Ricardo Vieira Azevedo Estrela ... 12,63
+ALF [número], [nome] ... 12,63
 
-ALF 09748497, Paulo Rui Gomes Lemos ... 12,60
+ALF [número], [nome] ... 12,60
 
-ALF 19144498, Hélio Gonçalves da Silva ... 12,54
+ALF [número], [nome] ... 12,54
 
-ALF 15669599, Nuno Gonçalo Ribeiro Pires ... 12,51
+ALF [número], [nome] ... 12,51
 
-ALF 01369400, Pedro Miguel da Cunha Arede Vasconcelos ... 12,48
+ALF [número], [nome] ... 12,48
 
-ALF 19659398, Nuno Alexandre Ferrer Morgado ... 12,48
+ALF [número], [nome] ... 12,48
 
-ALF 04221298, Rodolfo Manuel da Costa Romeiro ... 12,34
+ALF [número], [nome] ... 12,34
 
-ALF 18148100, João Carlos Gonçalves dos Reis ... 12,33
+ALF [número], [nome] ... 12,33
 
-ALF 19363200, Carlos Jorge Oliveira Antunes ... 12,17
+ALF [número], [nome] ... 12,17
 
-ALF 12534698, Rui Miguel Coelho Borges ... 12,11
+ALF [número], [nome] ... 12,11
 
-ALF 13987997, João Carlos Fonseca Tomás ... 12
+ALF [número], [nome] ... 12
 
-ALF 04093397, João Martins Faria Dias Pereira ... 11,83
+ALF [número], [nome] ... 11,83
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2005, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Ficam inscritos na lista geral de antiguidade do seu quadro especial nos termos do n.º 1 do artigo 177.º do EMFAR.
 
-O TEN RC 08015296, Nélson Dias Pereira é graduado no posto de tenente, nos termos do n.º 4 do artigo 167.º do EMFAR, sendo-lhe atribuído o diferencial para o novo posto nos termos do n.º 2 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+O TEN RC [número], [nome] é graduado no posto de tenente, nos termos do n.º 4 do artigo 167.º do EMFAR, sendo-lhe atribuído o diferencial para o novo posto nos termos do n.º 2 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 21 de Dezembro de 2005. - O Chefe da Repartição, Carlos Manuel Martins Branco, COR INF.

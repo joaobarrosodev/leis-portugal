@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração, de 28 de Janeiro de 2007:
 
-Maria do Céu Ribeiro Lamas, técnica de diagnostico e terapêutica principal, área de análises clinicas e saúde publica - nomeada definitivamente, precedendo concurso, técnica de diagnostico e terapêutica especialista, área de análises clinicas e saúde publica, do quadro de pessoal deste Hospital, com efeitos a 06 de Junho de 2007.
+[nome], técnica de diagnostico e terapêutica principal, área de análises clinicas e saúde publica - nomeada definitivamente, precedendo concurso, técnica de diagnostico e terapêutica especialista, área de análises clinicas e saúde publica, do quadro de pessoal deste Hospital, com efeitos a 06 de Junho de 2007.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:925590370:por#n-12'
     detail: 12 - Com a publicação da presente deliberação fica revogada a [Deliberação n.º 806/2024], de 27 de março, publicada
       no DRE, 2.ª de 20/06.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -189,7 +191,7 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde Arr�
 
 1.4.1 - Autorizar a requisição de transporte de doentes a entidades externas, nas seguintes áreas: transporte não urgente de doentes, o transporte urgente de doentes (apesar de reunir critério clínico não necessita de transporte de urgência/emergência pré-hospitalar - CODU/INEM), o transporte de produtos de e para os doentes (produtos sanguíneos, próteses, etc.) e outra tipologia enquadrada pela missão da ULSA, E. P. E.
 
-2 - No Vogal Executivo do Conselho de Administração, Dr. João Pedro Mendes dos Santos, a coordenação do Serviço de Gestão Financeira, Serviço de Gestão de Instalações e Equipamentos, Serviço de Gestão de Hotelaria, Serviço de Gestão de Sistemas e Tecnologia de Informação, Gestor de Energia e Recursos, Serviço de Planeamento e Controlo de Gestão, Serviço de Acompanhamento da Produção, atribuindo-lhe competência para:
+2 - No Vogal Executivo do Conselho de Administração, Dr. [nome], a coordenação do Serviço de Gestão Financeira, Serviço de Gestão de Instalações e Equipamentos, Serviço de Gestão de Hotelaria, Serviço de Gestão de Sistemas e Tecnologia de Informação, Gestor de Energia e Recursos, Serviço de Planeamento e Controlo de Gestão, Serviço de Acompanhamento da Produção, atribuindo-lhe competência para:
 
 2.1 - Atos de gestão corrente no âmbito das áreas de coordenação direta:
 
@@ -243,7 +245,7 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde Arr�
 
 2.2.12 - Assinar a correspondência ou expediente respeitante a matérias da área financeira.
 
-3 - No Diretor Clínico para a área dos cuidados de saúde hospitalares e Vogal Executivo do Conselho de Administração, Dr. Nuno Miguel da Silva Marques, para além das competências próprias inerentes à Direção Clínica e à governação clínica nos serviços, departamentos, unidades de ação médica e de diagnóstico e terapêutica, Direção do Internato Médico das especialidades hospitalares, Responsável pelo Acesso à Informação, Encarregado de Proteção de Dados, Centro de Formação, Ensino e Investigação, Serviços Farmacêuticos, Serviço Social, Equipa de Gestão de Altas (EGA), Serviço de Segurança e Saúde no Trabalho, Unidade Local do Programa de Prevenção e Controlo de Infeções e de Resistência aos Antimicrobianos, Comissão de Coordenação Oncológica, Comissão de Ética para a Saúde, Comissão de Farmácia e Terapêutica, Comissão Transfusional e de Hemoderivados, Comissão para a Exposição a Radiações em Medicina, Conselho Médico, atribuindo-lhe competência para:
+3 - No Diretor Clínico para a área dos cuidados de saúde hospitalares e Vogal Executivo do Conselho de Administração, Dr. [nome], para além das competências próprias inerentes à Direção Clínica e à governação clínica nos serviços, departamentos, unidades de ação médica e de diagnóstico e terapêutica, Direção do Internato Médico das especialidades hospitalares, Responsável pelo Acesso à Informação, Encarregado de Proteção de Dados, Centro de Formação, Ensino e Investigação, Serviços Farmacêuticos, Serviço Social, Equipa de Gestão de Altas (EGA), Serviço de Segurança e Saúde no Trabalho, Unidade Local do Programa de Prevenção e Controlo de Infeções e de Resistência aos Antimicrobianos, Comissão de Coordenação Oncológica, Comissão de Ética para a Saúde, Comissão de Farmácia e Terapêutica, Comissão Transfusional e de Hemoderivados, Comissão para a Exposição a Radiações em Medicina, Conselho Médico, atribuindo-lhe competência para:
 
 3.1 - Atos de gestão corrente no âmbito das áreas de coordenação direta:
 
@@ -275,7 +277,7 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde Arr�
 
 3.1.14 - Assinar correspondência e expediente.
 
-4 - Na Diretora Clínica para a área dos cuidados de saúde primários e Vogal Executiva do Conselho de Administração, Dra. Sara Silveira André, para além das competências próprias inerentes à Direção Clínica e à governação clínica nos serviços, departamentos e unidades funcionais dos cuidados de saúde primários, Direção do Internato Médico de Medicina Geral e Familiar e de Saúde Pública, Unidade de Nutrição, Unidade de Psicologia Clínica, Comissão de Qualidade e da Segurança do Doente, Comissão Técnica de Certificação de Interrupção de Gravidez, Comissão Local de Informatização Clínica, Conselho dos Técnicos Superiores de Diagnóstico e Terapêutica, atribuindo-lhe competência para:
+4 - Na Diretora Clínica para a área dos cuidados de saúde primários e Vogal Executiva do Conselho de Administração, Dra. [nome], para além das competências próprias inerentes à Direção Clínica e à governação clínica nos serviços, departamentos e unidades funcionais dos cuidados de saúde primários, Direção do Internato Médico de Medicina Geral e Familiar e de Saúde Pública, Unidade de Nutrição, Unidade de Psicologia Clínica, Comissão de Qualidade e da Segurança do Doente, Comissão Técnica de Certificação de Interrupção de Gravidez, Comissão Local de Informatização Clínica, Conselho dos Técnicos Superiores de Diagnóstico e Terapêutica, atribuindo-lhe competência para:
 
 4.1 - Atos de gestão corrente no âmbito das áreas de coordenação direta:
 
@@ -301,7 +303,7 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde Arr�
 
 4.1.11 - Assinar correspondência e expediente;
 
-5 - Na Enfermeira Diretora e Vogal Executiva do Conselho de Administração, Enfermeira Gestora Maria Violante Canhão Pereira Nunes, para além das competências próprias que compreendem a direção técnica da atividade de enfermagem, gestão dos enfermeiros e assistentes operacionais em funções nos serviços assistenciais, a coordenação da Direção de Enfermagem, Unidade de Esterilização, Serviço de Assistência Espiritual e Religiosa, Comissão de Aleitamento Materno, Comissão para a Promoção de Igualdade de Género, Comissão de Humanização do Hospital, Comissão de Integração e Cuidados de Saúde, Equipa de Prevenção de Violência em adultos (EPVA), Núcleos de Apoio à Criança e Jovem em Risco, Grupo Coordenador de Violência contra os Profissionais de Saúde, atribuindo-lhe competência para:
+5 - Na Enfermeira Diretora e Vogal Executiva do Conselho de Administração, Enfermeira [nome], para além das competências próprias que compreendem a direção técnica da atividade de enfermagem, gestão dos enfermeiros e assistentes operacionais em funções nos serviços assistenciais, a coordenação da Direção de Enfermagem, Unidade de Esterilização, Serviço de Assistência Espiritual e Religiosa, Comissão de Aleitamento Materno, Comissão para a Promoção de Igualdade de Género, Comissão de Humanização do Hospital, Comissão de Integração e Cuidados de Saúde, Equipa de Prevenção de Violência em adultos (EPVA), Núcleos de Apoio à Criança e Jovem em Risco, Grupo Coordenador de Violência contra os Profissionais de Saúde, atribuindo-lhe competência para:
 
 5.1 - Atos de gestão corrente no âmbito das áreas de coordenação direta:
 

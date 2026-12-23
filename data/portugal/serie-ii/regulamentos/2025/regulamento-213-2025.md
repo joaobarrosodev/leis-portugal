@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,7 +260,7 @@ Para efeitos do disposto no presente regulamento, entende-se por:
 
 2 - A adesão ao sistema de transporte flexível ao abrigo do disposto no presente regulamento apenas poderá acontecer após concluídas as experiências piloto municipais e intermunicipais.
 
-3 - O formulário preenchido deve ser remetido por correio eletrónico para a CIMAC, para o endereço transporte.flexivel@cimac.pt ou por via postal dirigida à CIMAC para a seguinte morada: Rua 24 de Julho, n.º 1, 7000-673 Évora, indicando os meios de contacto para efeitos da execução da Prestação de Serviços, nomeadamente contacto telefónico e correio eletrónico, para garantir o cumprimento o disposto no artigo 7.º
+3 - O formulário preenchido deve ser remetido por correio eletrónico para a CIMAC, para o endereço [número] ou por via postal dirigida à CIMAC para a seguinte morada: [morada] para efeitos da execução da Prestação de Serviços, nomeadamente contacto telefónico e correio eletrónico, para garantir o cumprimento o disposto no artigo 7.º
 
 4 - A CIMAC procede à verificação do preenchimento dos requisitos de adesão ao Sistema de Transporte Flexível no prazo de 8 (oito) dias úteis após a data de recebimento do formulário referido no número anterior.
 
@@ -561,7 +563,7 @@ k) Usar cinto de segurança.
 
 2 - A linha telefónica de apoio estará disponível todos os dias úteis no período compreendido entre as 09h00 e as 12h00 e as 14h00 e as 17h00;
 
-3 - Poderão ainda utilizar como canal de apoio o seguinte endereço de e-mail transporte.flexivel@cimac.pt, devendo para o efeito indicar os seguintes dados: nome, contacto telefónico, morada de residência, motivo de contacto. Caso se encontrem a reportar uma ocorrência relativamente a um dos serviços deverão ainda indicar: data e hora da ocorrência, paragem de origem e destino da viagem e descrição da ocorrência.
+3 - Poderão ainda utilizar como canal de apoio o seguinte endereço de e-mail [número], devendo para o efeito indicar os seguintes dados: nome, contacto telefónico, morada de residência, motivo de contacto. Caso se encontrem a reportar uma ocorrência relativamente a um dos serviços deverão ainda indicar: data e hora da ocorrência, paragem de origem e destino da viagem e descrição da ocorrência.
 
 ###### Artigo 26.º — Proteção de dados pessoais
 
@@ -696,9 +698,9 @@ O tratamento dos dados constantes no presente formulário respeitará a legisla�
 
 Titulares dos dados: São titulares dos dados pessoais as pessoas singulares que utilizem o serviço de Transporte Público Flexível do Alentejo Central (TPF-AC), disponibilizado pela CIMAC, bem como os seus encarregados de educação, no caso de menores de idade.
 
-Responsável pelo tratamento dos dados: Comunidade Intermunicipal do Alentejo Central (CIMAC), com sede na Rua 24 de Julho, n.º 1, 7000-673 Évora, e-mail: geral@cimac.pt, telefone: 266 749 420, NIPC 509 364 390.
+Responsável pelo tratamento dos dados: Comunidade Intermunicipal do Alentejo Central (CIMAC), com sede na Rua 24 de Julho, n.º 1, 7000-673 Évora, e-mail: geral@cimac.pt, telefone: [número], NIPC [número].
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados da Comunidade Intermunicipal do Alentejo Central, Rua 24 de Julho, n.º 1, 7000-673 Évora, e-mail: dpo@cimac.pt.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados da Comunidade Intermunicipal do Alentejo Central, Rua 24 de Julho, n.º 1, 7000-673 Évora, e-mail: [número].
 
 Finalidades do tratamento: Gestão da prestação do serviço de Transporte Público Flexível do Alentejo Central (TPF-AC).
 
@@ -712,7 +714,7 @@ Transmissão de dados pessoais: Os dados pessoais constantes do presente formul�
 
 Prazo de conservação dos dados pessoais: Os dados pessoais serão tratados pela CIMAC durante o período de execução do contrato de prestação de serviços de transporte e, após o termo deste período, pelo tempo estritamente necessário ao cumprimento das obrigações legais, a que a CIMAC estiver adstrita, período após o qual serão eliminados.
 
-Direitos dos titulares dos dados: Os titulares dos dados têm direito de acesso (artigo 15.º, do RGPD), de retificação (artigo 16.º, do RGPD), de apagamento (artigo 17.º, do RGPD), de limitação do tratamento (artigo 18.º, do RGPD), de obter informação sobre os destinatários dos dados, através do responsável pelo tratamento (artigo 19.º, do RGPD), de portabilidade dos dados (artigo 20.º do RGPD), de oposição (artigo 21.º, do RGPD) e de retirar o consentimento, a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado. Têm ainda direito a receber uma resposta do responsável pelo tratamento nos prazos legais e a serem informados de qualquer violação de dados, bem como, direito a apresentar reclamação perante a Comissão Nacional de Proteção de Dados (CNPD) através do sítio www.cnpd.pt, ou por carta dirigida para a Av. D. Carlos I, 134, 1.º, 1200-651 Lisboa e os contactos de telefone: 213 928 400, Fax: 213 976 832, e-mail geral@cnpd.pt ou de recorrer aos tribunais comuns.
+Direitos dos titulares dos dados: Os titulares dos dados têm direito de acesso (artigo 15.º, do RGPD), de retificação (artigo 16.º, do RGPD), de apagamento (artigo 17.º, do RGPD), de limitação do tratamento (artigo 18.º, do RGPD), de obter informação sobre os destinatários dos dados, através do responsável pelo tratamento (artigo 19.º, do RGPD), de portabilidade dos dados (artigo 20.º do RGPD), de oposição (artigo 21.º, do RGPD) e de retirar o consentimento, a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado. Têm ainda direito a receber uma resposta do responsável pelo tratamento nos prazos legais e a serem informados de qualquer violação de dados, bem como, direito a apresentar reclamação perante a Comissão Nacional de Proteção de Dados (CNPD) através do sítio www.cnpd.pt, ou por carta dirigida para a Av. [morada], [morada] Lisboa e os contactos de telefone: [número], Fax: [número], e-mail geral@cnpd.pt ou de recorrer aos tribunais comuns.
 
 Outras informações: A comunicação dos dados pessoais neste procedimento é necessária para a prossecução das finalidades a que o mesmo se destina. Caso não forneça os dados o seu pedido ou pretensão não poderá ser tratado. Não existem decisões automatizadas, nem a definição de perfis. Para além do cumprimento da obrigação legal de tratamento para arquivo, não haverá tratamento posterior dos dados pessoais para finalidades distintas das que presidiram à recolha. Qualquer violação de dados pessoais será levada a conhecimento do titular no prazo legal.
 

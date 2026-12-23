@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,56 +110,20 @@ O n.º 3 do Mapa I da [Resolução do Conselho de Ministros n.º 14/2023](https:
 
 Nos termos do disposto no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, os secretários técnicos e os coordenadores de equipas de projeto são livremente designados e exonerados pela Comissão Diretiva da Autoridade de Gestão do PESSOAS 2030.
 
-Considerando a cessação da designação do licenciado Nuno Adelino Proença Lopes, efetuada pela [Deliberação n.º 758/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/758-2023-216596825), de 3 de julho, publicada no Diário da República n.º 149, 2.ª série, de 2 de agosto, como responsável pela Unidade de Assuntos Jurídicos, Controlo e Contencioso, com efeitos a partir de 14 de agosto de 2024, pela tomada de posse de outro cargo, nos termos do disposto na alínea a) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, torna-se necessário proceder à designação de novo secretário técnico, de forma a garantir o normal funcionamento da respetiva Unidade.
+Considerando a cessação da designação do licenciado [nome], efetuada pela [Deliberação n.º 758/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/758-2023-216596825), de 3 de julho, publicada no Diário da República n.º 149, 2.ª série, de 2 de agosto, como responsável pela Unidade de Assuntos Jurídicos, Controlo e Contencioso, com efeitos a partir de 14 de agosto de 2024, pela tomada de posse de outro cargo, nos termos do disposto na alínea a) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, torna-se necessário proceder à designação de novo secretário técnico, de forma a garantir o normal funcionamento da respetiva Unidade.
 
 Nestes termos, a Comissão Diretiva do PESSOAS 2030, em reunião realizada a 02-09-2024, ao abrigo da competência prevista no n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, e da alínea d) do n.º 17 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de janeiro, delibera o seguinte:
 
-1 - Designar a mestre Marta Susana Cancela Carvalho secretária técnica da Unidade de Assuntos Jurídicos, Controlo e Contencioso, com efeitos a 9 de setembro de 2024.
+1 - Designar a mestre [nome] secretária técnica da Unidade de Assuntos Jurídicos, Controlo e Contencioso, com efeitos a 9 de setembro de 2024.
 
 2 - A designação a que se refere o número anterior fundamenta-se na experiência profissional, aptidão e competência técnica da designada para o exercício de funções no respetivo cargo, conforme comprova a nota curricular publicada em anexo à presente deliberação.
 
 Visto e aprovado em 02 de setembro de 2024
 
-2 de setembro de 2024. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, Ana Coelho.
+2 de setembro de 2024. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, [nome].
 
 Nota curricular
 
-1 - Dados pessoais:
-
-Nome: Marta Susana Cancela Carvalho.
-
-Data de nascimento: 3 de dezembro de 1982.
-
-2 - Habilitações académicas:
-
-Mestrado em Administração Pública pelo ISCTE - Instituto Universitário de Lisboa, 2018;
-
-Diploma de Estudos Avançados em Gestão Pública (CEAGP) pelo Instituto Nacional de Administração, 2012;
-
-Pós-graduação em Justiça Administrativa e Fiscal pela Faculdade de Direito da Universidade de Coimbra, 2007;
-
-Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra, 2005.
-
-3 - Experiência profissional:
-
-Desde 12 de junho de 2023 até à presente data, desempenha funções de Diretora da Assessoria da Qualidade Jurídica e de Auditoria do Instituto do Emprego e da Formação Profissional, I. P.;
-
-De janeiro de 2023 até 11 de junho de 2023, desempenhou funções de Diretora da Assessoria da Qualidade Jurídica e de Auditoria do Instituto do Emprego e da Formação Profissional, I. P., em regime de substituição;
-
-Entre março de 2022 e janeiro de 2023, desempenhou funções como adjunta do Gabinete do Secretário de Estado do Trabalho, no XXIII Governo Constitucional;
-
-Entre outubro de 2020 e março de 2022, desempenhou funções como adjunta do Gabinete do Secretário de Estado Adjunto, do Trabalho e da Formação Profissional, no XXII Governo Constitucional;
-
-Entre março de 2019 e outubro de 2020, desempenhou funções como chefe de divisão de Apoio Jurídico e Avaliação Normativa, em regime de substituição, na Direção de Serviços de Condições de Trabalho da Direção-Geral do Emprego e das Relações de Trabalho (DGERT);
-
-Entre junho de 2014 e fevereiro de 2019, desempenhou funções como técnica superior na Unidade de Justiça Civil do Gabinete de Relações Internacionais, da Direção-Geral da Política de Justiça (DGPJ);
-
-Entre julho de 2012 e maio de 2014, desempenhou funções como técnica superior na Direção de Serviços de Regulamentação Coletiva e Organizações do Trabalho, da Direção-Geral do Emprego e das Relações de Trabalho;
-
-Entre janeiro e dezembro de 2010 colaborou em projetos do OPJ - Observatório Permanente da Justiça Portuguesa (Centro de Estudos Sociais da Universidade de Coimbra);
-
-Entre julho de 2008 e setembro de 2011 - advogada em escritório próprio;
-
-Entre outubro de 2005 e outubro de 2007 - advogada estagiária.
+[…]
 
 318078986

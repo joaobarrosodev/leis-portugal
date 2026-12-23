@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 # Despacho n.º 16229/2001 (2.ª série)
 
-Despacho n.º 16 229/2001 (2.ª série). - Nos termos do disposto no n.º 1 do artigo 6.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, exonero, com efeitos reportados a 15 de Julho, por ter sido nomeada para desempenhar outras funções públicas, a licenciada Ana Luísa Vaz Cardoso Nunes das funções de adjunta do meu Gabinete.
+Despacho n.º 16 229/2001 (2.ª série). - Nos termos do disposto no n.º 1 do artigo 6.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, exonero, com efeitos reportados a 15 de Julho, por ter sido nomeada para desempenhar outras funções públicas, a licenciada [nome] das funções de adjunta do meu Gabinete.
 
 16 de Julho de 2001. - O Ministro da Justiça, António Luís Santos Costa.

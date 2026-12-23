@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:31223939:por
 title: Resolução n.º 9/2005
 short_title: null
-summary: "Atribui ao Secretário Regional da Agricultura e Florestas, a habitação sita na Rua Marcelino Lima, Bloco 3, 1º Frente\
-  \ - 9900-122 Horta, com efeitos a partir de 1 de Janeiro de 2005.\0"
+summary: Atribui ao Secretário Regional da Agricultura e Florestas, a habitação [morada], com efeitos a partir de 1 de Janeiro
+  de 2005.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Américo Manuel Machado Gegaloto, primeiro-secretário da Assembleia Municipal d
 
 ###### Artigo 123.º
 
-1 - Para a área abrangida pelo PPU da Quinta do Conde, aprovado e publicado no Diário da República, 2.ª série, de 22 de Novembro de 1986, serão respeitados os índices urbanísticos por ele definidos."
+1 - Para a área abrangida pelo [nome], aprovado e publicado no Diário da República, 2.ª série, de 22 de Novembro de 1986, serão respeitados os índices urbanísticos por ele definidos."
 
 Por ser verdade, mandei passar a presente certidão que assino e faço autenticar com o selo branco da Assembleia Municipal.
 

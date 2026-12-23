@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2411/2010
 
 Procedimento concursal comum de recrutamento para a constituição de relação jurídica de emprego pública por tempo indeterminado para vários postos de trabalho
 
-Para os devidos efeitos se torna pública a presente rectificação, referente ao aviso n.º 23 003/2010, publicado na 2.ª série do Diário da República, n.º 218, de 10 de Novembro de 2010. Assim, rectifica-se que onde se lê «António João Carlos Cardoso Gonçalves Conde» deve ler-se «António João Cardoso Gonçalves Conde».
+Para os devidos efeitos se torna pública a presente rectificação, referente ao aviso n.º 23 003/2010, publicado na 2.ª série do Diário da República, n.º 218, de 10 de Novembro de 2010. Assim, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 10 de Novembro de 2010. - O Presidente, António Serrano.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,20 +158,20 @@ c) A lição na área e no grupo de disciplinas em que é aberto o concurso.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Licenciada Maria da Graça Pinheiro das Neves Veloso Paes de Faria, professora-coordenadora do quadro transitório do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
+Presidente - Licenciada [nome], professora-coordenadora do quadro transitório do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
 
 Vogais efectivos:
 
-Professor Fernando Chagas Gomes, professor-coordenador do quadro do ISEL, na situação de aposentado.
+Professor [nome], professor-coordenador do quadro do ISEL, na situação de aposentado.
 
-Professor João José Esteves Santana, professor catedrático do Instituto Superior Técnico.
+Professor [nome], professor catedrático do Instituto Superior Técnico.
 
-Professor Victor Manuel Fernandes Mendes, professor-coordenador do quadro do ISEL.
+Professor [nome], professor-coordenador do quadro do ISEL.
 
-Professor Elmano da Fonseca Margato, porofessor-coordenador do quadro do ISEL.
+Professor [nome], porofessor-coordenador do quadro do ISEL.
 
-Professor José Fernando Alves da Silva, professor associado do Instituto Superior Técnico.
+Professor [nome], professor associado do Instituto Superior Técnico.
 
-Vogal suplente - Professor Gil Domingos Marques, professor associado do Instituto Superior Técnico.
+Vogal suplente - Professor [nome], professor associado do Instituto Superior Técnico.
 
 11 de Abril de 2001. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

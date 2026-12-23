@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +184,7 @@ d) Recetáculo para depósito dos cupões.
 
 4 - Aquando da entrega do “Kit” referido no número anterior, os representantes dos estabelecimentos têm de assinar o termo de aceitação - Anexo II ao presente Regulamento.
 
-5 - Caso se esgotem os cupões disponibilizados no “Kit” de participação referido no n.º 3 do presente artigo, o estabelecimento aderente deve efetuar o pedido de novos cupões com uma antecedência mínima, que lhe permita ter sempre cupões disponíveis, para o endereço eletrónico concurso.cultura@cm-satao.pt, ou para o contacto telefónico 232980000.
+5 - Caso se esgotem os cupões disponibilizados no “Kit” de participação referido no n.º 3 do presente artigo, o estabelecimento aderente deve efetuar o pedido de novos cupões com uma antecedência mínima, que lhe permita ter sempre cupões disponíveis, para o endereço eletrónico concurso.cultura@cm-satao.pt, ou para o contacto telefónico [número].
 
 6 - O presente regulamento ficará disponível nos estabelecimentos aderentes, e deve ser apresentado sempre que o cliente o solicite.
 

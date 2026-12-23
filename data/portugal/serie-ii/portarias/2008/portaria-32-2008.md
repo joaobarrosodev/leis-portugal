@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TOCART:
 
-ASPOFG TOCART 134433 B, Carlos Alberto Coelho Marinho BA6
+ASPOFG TOCART [número] B, [nome] BA6
 
-ASPOFG TOCART 134434 L, Marco Antonio Guerreiro da Silva BA4
+ASPOFG TOCART [número] L, [nome] BA4
 
-ASPOFG TOCART 134439 A, Claudia Patricia da Silva Maeiro BA11
+ASPOFG TOCART [número] A, [nome] BA11
 
-ASPOFG TOCART 134436 G, Catarina Isabel de Jesus Mauricio BA
+ASPOFG TOCART [número] G, [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 08JUL06.
 
-19 de Outubro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+19 de Outubro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

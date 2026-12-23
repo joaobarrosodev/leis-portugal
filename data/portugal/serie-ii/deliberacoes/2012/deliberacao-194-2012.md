@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1701518:por
 title: Deliberação n.º 194/2012
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Joana Ferrão Henriques Leitão
-  - técnica de diagnóstico e terapêutica de 2.ª classe - área Radiologia
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome] - técnica de diagnóstico
+  e terapêutica de 2.ª classe - área Radiologia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,8 +97,8 @@ validation:
 
 # Deliberação n.º 194/2012
 
-Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 24-01-2012, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, nos termos do disposto na alínea b) do n.º 1 e n.º 2 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, com Joana Ferrão Henriques Leitão, na categoria de Técnica de Diagnóstico e Terapêutica de 2.ª classe - área Radiologia, ficando posicionada no escalão 1 - índice 114 da Tabela III constante do Anexo II ao [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768) de 21-12, a que corresponde na tabela única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732) de 27 de fevereiro, uma posição intermédia entre o nível remuneratório 11 e 12, na sequência de procedimento concursal comum com vista à ocupação de um posto de trabalho do mapa de pessoal desta Maternidade, com efeitos a 01 de fevereiro de 2012.
+Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 24-01-2012, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, nos termos do disposto na alínea b) do n.º 1 e n.º 2 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, com [nome], na categoria de Técnica de Diagnóstico e Terapêutica de 2.ª classe - área Radiologia, ficando posicionada no escalão 1 - índice 114 da Tabela III constante do Anexo II ao [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768) de 21-12, a que corresponde na tabela única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732) de 27 de fevereiro, uma posição intermédia entre o nível remuneratório 11 e 12, na sequência de procedimento concursal comum com vista à ocupação de um posto de trabalho do mapa de pessoal desta Maternidade, com efeitos a 01 de fevereiro de 2012.
 
-8 de fevereiro de 2012. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias, Mestre.
+8 de fevereiro de 2012. - A Vogal Executiva do Conselho de Administração, [nome], Mestre.
 
 205717997

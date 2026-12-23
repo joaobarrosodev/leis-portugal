@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -70,15 +72,15 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3381622:por
-  label: Confirmado o estatuto de utilidade pública da Fundação Batalha de Aljubarrota, declarado pela presente declaração,
-    pelo DESP.3203/2013.28.02.2013.SEPCM-PCM, DR.IIS [42] de 28.02.2013
+  label: Confirmado o estatuto de utilidade pública da Fundação [nome], declarado pela presente declaração, pelo DESP.3203/2013.28.02.2013.SEPCM-PCM,
+    DR.IIS [42] de 28.02.2013
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/3203-2013-3381622
   date: '2013-02-28'
 - type: amended_by
   target: pt:dre:125389663:por
-  label: Renovado, com efeitos a 28.02.2018, o estatuto de utilidade pública da Fundação Batalha de Aljubarrota obtido pelo
-    presente diploma e confirmado pelo Desp 3203/2013 de 28-fev pelo(a) Despacho n.º 9366/2019 - Diário da República n.º 200/2019,
-    Série II de 2019-10-17
+  label: Renovado, com efeitos a 28.02.2018, o estatuto de utilidade pública da Fundação [nome] obtido pelo presente diploma
+    e confirmado pelo Desp 3203/2013 de 28-fev pelo(a) Despacho n.º 9366/2019 - Diário da República n.º 200/2019, Série II
+    de 2019-10-17
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/9366-2019-125389663
   date: '2019-10-17'
 - type: cites
@@ -115,7 +117,7 @@ Associação Humanitária dos Bombeiros Voluntários de Riba de Ave, com sede em
 
 Associação da Juventude Vidigalense, com sede em Pousos, Leiria;
 
-Fundação Batalha de Aljubarrota, com sede em Calvaria de Cima, Porto de Mós;
+Fundação [nome], com sede em Calvaria de Cima, Porto de Mós;
 
 Ginásio Clube de Alcobaça, com sede em Alcobaça;
 

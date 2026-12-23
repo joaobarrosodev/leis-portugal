@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -247,15 +249,15 @@ Os candidatos devem declarar no n.º 8.1 do formulário de candidatura, para al�
 
 30 - Composição do júri - o júri, homologado por meu despacho de 6 de Setembro de 2011, e que será também o júri de acompanhamento e avaliação do período experimental, terá a seguinte composição:
 
-Presidente - Graciano do Nascimento Nobre Paulo, vice-presidente da ESTeSC.
+Presidente - [nome], vice-presidente da ESTeSC.
 
-1.ª vogal efectiva - Cristiana da Luz Cunha Tourais, chefe de divisão do Departamento de Gestão Financeira do IPC, que substituirá o presidente nas suas faltas e impedimentos.
+1.ª vogal efectiva - [nome], chefe de divisão do Departamento de Gestão Financeira do IPC, que substituirá o presidente nas suas faltas e impedimentos.
 
-2.ª vogal efectiva - Joana Margarida de Sousa Pereira Ramos, técnica superior da ESTeSC.
+2.ª vogal efectiva - [nome], técnica superior da ESTeSC.
 
-1.º vogal suplente - João Maria Montezuma de Carvalho, técnico superior da ESTeSC.
+1.º vogal suplente - [nome], técnico superior da ESTeSC.
 
-2.ª vogal suplente - Isabel de Jesus Costa Reis, técnica superior da ESTeSC.
+2.ª vogal suplente - [nome], técnica superior da ESTeSC.
 
 31 - Publicitação do aviso - nos termos do disposto no n.º 1 do artigo 19.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, alterada e republicada pela [Portaria n.º 145-A/2011](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), de 6 de Abril, o presente aviso será publicitado na bolsa de emprego público no sítio www.bep.gov.pt no 1.º dia útil seguinte à publicação no Diário da República, por extracto na página electrónica da Escola Superior de Tecnologia da Saúde de Coimbra e, no prazo máximo de três dias úteis contados da data da publicação no Diário da República, num jornal de expansão nacional.»
 

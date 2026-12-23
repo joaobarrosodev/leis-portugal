@@ -3,10 +3,9 @@ schema_version: '1.0'
 id: pt:dre:560635:por
 title: Decreto n.º 21431
 short_title: null
-summary: Concede a Francisco Gouveia da Silva Júnior a suspensão da execução da sentença que o condenou no 1.º juízo criminal
-  de Lisboa pelo crime de homicídio voluntário na pessoa de Armando Gomes da Silva, devendo ser imediatamente restituído à
-  liberdade e aguardando sem caução o julgamento de Joaquim Roque, pronunciado agora pelo mesmo crime, do declarante e das
-  testemunhas pronunciadas por falsas declarações e perjúrio
+summary: Concede a [nome] a suspensão da execução da sentença que o condenou no 1.º juízo criminal de Lisboa pelo crime de
+  homicídio voluntário na pessoa de [nome], devendo ser imediatamente restituído à liberdade e aguardando sem caução o julgamento
+  de [nome], pronunciado agora pelo mesmo crime, do declarante e das testemunhas pronunciadas por falsas declarações e perjúrio
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

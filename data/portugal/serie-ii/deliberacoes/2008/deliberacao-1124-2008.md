@@ -4,7 +4,7 @@ id: pt:dre:1941531:por
 title: Deliberação n.º 1124/2008
 short_title: null
 summary: Autorizada a passagem ao regime de trabalho de tempo completo de trinta e cinco horas semanais, com efeitos a partir
-  1 de Março de 2008, do Dr. Alfredo José Barroco Gouveia
+  1 de Março de 2008, do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Por deliberação do conselho de administração de 14 de Março de 2008:
 
-Dr. Alfredo José Barroco Gouveia, assistente hospitalar de ginecologia/obstetrícia - autorizada a passagem ao regime de trabalho de tempo completo de trinta e cinco horas semanais, com efeitos a partir 1 de Março de 2008.
+Dr. [nome], assistente hospitalar de ginecologia/obstetrícia - autorizada a passagem ao regime de trabalho de tempo completo de trinta e cinco horas semanais, com efeitos a partir 1 de Março de 2008.
 
 4 de Abril de 2008. - A Directora de Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.

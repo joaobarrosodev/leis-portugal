@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1163/2004 - AP. - Por deliberação de 23 de Abril de 2004 do conselho de administração da Administração Regional de Saúde do Centro, ratificada pela mesma deliberação:
 
-Joana Andreia Pereira Almeida Magalhães, enfermeiro do nível 1 - autorizada a celebração do contrato de trabalho a termo certo, por um período de três meses, com início em 10 de Maio de 2004, para o Centro de Saúde de Mira. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro do nível 1 - autorizada a celebração do contrato de trabalho a termo certo, por um período de três meses, com início em 10 de Maio de 2004, para o Centro de Saúde de Mira. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 1 de Junho de 2004. - O Coordenador, Luiz Miguel Santiago.

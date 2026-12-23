@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Tendo, ainda, em consideração que esta linha de apoio tem um elevado número d
 
 Neste enquadramento, ao abrigo do disposto no n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, que aprovou a Lei-Quadro dos Institutos Públicos, com a redação dada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, alterada pelo [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 de junho, o Conselho Diretivo deliberou:
 
-1 - Atribuir ao Diretor do Departamento de Gestão e Acompanhamento de Projetos da Direção de Apoio ao Investimento, Eng. José Manuel Riscado dos Santos, a competência para aprovar os pedidos de moratória que se enquadrem no sistema de moratória simplificada.
+1 - Atribuir ao Diretor do Departamento de Gestão e Acompanhamento de Projetos da Direção de Apoio ao Investimento, Eng. [nome], a competência para aprovar os pedidos de moratória que se enquadrem no sistema de moratória simplificada.
 
 2 - A presente deliberação inicia a produção de efeitos a 7 de junho de 2023.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 260/2002 (2.ª série)
 
-Edital n.º 260/2002 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, faz saber que:
+Edital n.º 260/2002 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, faz saber que:
 
 1 - Autorizado por seu despacho de 28 de Dezembro de 2001, se encontra aberto, pelo prazo de 30 dias a contar da publicação no Diário da República, concurso documental para recrutamento de um professor-adjunto para a área científica de Ciências do Desporto e Educação Física, para integrar o corpo docente da Escola Superior de Educação deste Instituto Politécnico.
 
@@ -160,13 +162,13 @@ f) Declaração escrita por parte do candidato em como aceita as condições e r
 
 10 - O júri terá a seguinte constituição:
 
-Presidente - José António Ribeiro Maia, professor associado com agregação da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
+Presidente - [nome], professor associado com agregação da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
 
 Vogais:
 
-Vítor Pires Lopes, professor-coordenador da Escola Superior de Educação de Bragança.
+[nome], professor-coordenador da Escola Superior de Educação de Bragança.
 
-João do Nascimento Quina, professor-adjunto de nomeação definitiva da Escola Superior de Educação de Bragança.
+[nome], professor-adjunto de nomeação definitiva da Escola Superior de Educação de Bragança.
 
 11 - A apresentação das candidaturas é feita directamente ao Instituto Politécnico de Bragança ou enviadas pelo correio, registadas e com aviso de recepção, para o Instituto Politécnico de Bragança, Quinta de Santa Apolónia, apartado 1038, 5301-854 Bragança.
 

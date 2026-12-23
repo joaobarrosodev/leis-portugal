@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -458,7 +460,7 @@ h) As isenções ou reduções previstas neste artigo, não dispensam a prévia 
 
 4 - À utilização da pista de atletismo aplicam-se as isenções previstas nos números anteriores.
 
-5 - Ficam isentas do pagamento de taxas pela utilização do campo relvado e pelado do Complexo Desportivo de Valbom, as associações sedeadas no Município que integrem plano de desenvolvimento desportivo e estejam inscritas no Cadastro Municipal do Movimento Associativo.
+5 - Ficam isentas do pagamento de taxas pela utilização do campo relvado e pelado do Complexo Desportivo [nome], as associações sedeadas no Município que integrem plano de desenvolvimento desportivo e estejam inscritas no Cadastro Municipal do Movimento Associativo.
 
 6 - As isenções aqui reguladas cessam nos casos em que as associações pretendam utilizar as instalações para a prática de atividades sujeitas a pagamento de mensalidade, com exceção de jogos oficiais.
 

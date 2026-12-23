@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Minuta de deliberação
 
 (4.ª sessão ordinária, de 26 de Setembro de 2003)
 
-Entrando no ponto 3 da ordem de trabalhos - discussão e votação da deliberação da Câmara, tomada em reunião de 8 de Setembro de 2003, sobre a alteração ao Plano de Salvaguarda do Núcleo Histórico - Plano de Pormenor, ao abrigo do n.º 1 do artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, o Sr. Presidente da Assembleia Municipal abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: presidente da Câmara Municipal de Tomar; Américo Manso Marques, do Partido Socialista; José Pedro Gomes Correia de Vasconcelos, do Partido Socialista; Fernando Lopes de Jesus, primeiro-secretário da Assembleia Municipal e José Pedro Gomes Correia de Vasconcelos, do Partido Socialista (2.ª intervenção).
+Entrando no ponto 3 da ordem de trabalhos - discussão e votação da deliberação da Câmara, tomada em reunião de 8 de Setembro de 2003, sobre a alteração ao Plano de Salvaguarda do Núcleo Histórico - Plano de Pormenor, ao abrigo do n.º 1 do artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, o Sr. Presidente da Assembleia Municipal abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: presidente da Câmara Municipal de Tomar; [nome], do Partido Socialista; [nome], do Partido Socialista; [nome], primeiro-secretário da Assembleia Municipal e [nome], do Partido Socialista (2.ª intervenção).
 
 Não havendo mais inscrições, o Sr. Presidente da Assembleia Municipal passou à votação, tendo sido aprovada, por unanimidade, quando estavam presentes 30 Srs. Deputados Municipais.
 

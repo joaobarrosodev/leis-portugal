@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 163/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Jessica Rocha da Silva | 05/09/1992 |
-| Elegildo Inocêncio do Vale | 09/04/1983 |
-| Clebson Bezerra de Araujo | 21/08/1994 |
-| Ysolda Ferreira dos Santos | 19/05/1974 |
-| Jhonattan Matiesque de Almeida | 20/09/1999 |
-| Jose Carlos Silva Santos | 19/05/1982 |
-| Mario Rodrigues Schttini | 19/09/1979 |
-| Hugo Amorim de Lyra | 27/11/1987 |
-| Gabriela Maia de Castro | 22/06/1987 |
-| Ana Clara Bugarin Correia | 15/04/2004 |
-| Lucas da Silva Fernandes Herrera | 16/10/1989 |
-| Thales Simao do Amaral Camargo | 13/12/1995 |
-| Moises Gomes Gonçalves | 28/10/1991 |
-| Renato Dantas Diniz | 01/10/1971 |
-| Alvaro André Pereira da Costa | 15/10/1971 |
-| Marrieth Garcia da Cruz | 24/06/1985 |
-| Ana Beatriz Alves de Mattos | 31/10/1999 |
-| Camila Duarte Alves | 27/06/2002 |
-| Tamara Schmit Oliveira | 11/01/1997 |
-| Patrícia Lima Sales | 31/08/1984 |
-| Charles Barbosa Silva | 08/03/1978 |
-| Lucas Flavio Pimenta | 09/08/1985 |
-| Lais Brito Nascimento Lopes | 29/11/1988 |
-| Leticia Fernandes Garcia | 02/09/1987 |
-| Bruno Lopes | 13/08/1987 |
-| Abdelilah Sabbane | 09/07/1979 |
-| Cleidiane Rosangela da Silva Ferreira | 14/05/1984 |
-| Yasmin da Paixão Monteiro | 02/03/1983 |
-| Jardel Antonio da Silva | 30/07/1990 |
-| Geraldo Clemente da Silva Marciano | 21/06/1990 |
-| Veronica da Silva Pereira | 27/11/1987 |
-| Tiago Chagas da Silva Jacob | 15/09/1982 |
-| Paulo Ricardo Sousa Lopes da Silva | 10/12/1994 |
-| Célia de Jesus Mota | 11/06/1982 |
-| Leonardo Roberto Alves Zillig Cirqueira | 20/02/1999 |
-| Gleyce Demetrio Almeida | 24/12/1982 |
-| Amhan Bertolazi Lopes da Silva | 01/04/1995 |
-| Darcy Silva de Carvalho | 25/02/1992 |
-| Paola Patricia Vieira | 03/07/1998 |
-| Angela Marisia Xavier Costa Coutinho | 20/02/1974 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 2 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

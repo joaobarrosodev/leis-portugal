@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 55/2000 - AP. - Por deliberação de 9 de Novembro de 1999 do conselho de administração deste Centro:
 
-Andreia Patrícia Martins Lopes Alves, Anabela Gomes Filipe Quental, Paula Cristina Lucas Relvão Carvalho, Rosa Maria Nunes Ferreira e Vera Lúcia Carpinteiro dos Santos - nomeadas, definitivamente, auxiliares de acção médica, da carreira de pessoal dos serviços gerais, do quadro deste Centro, mediante prévia aprovação em concurso. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome] - nomeadas, definitivamente, auxiliares de acção médica, da carreira de pessoal dos serviços gerais, do quadro deste Centro, mediante prévia aprovação em concurso. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 29 de Novembro de 1999. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

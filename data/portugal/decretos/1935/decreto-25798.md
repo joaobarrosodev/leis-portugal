@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:535242:por
 title: Decreto n.º 25798
 short_title: null
-summary: Abre um crédito para pagamento dos vencimentos de Artur Pinto da Costa, tesoureiro da Fazenda Pública
+summary: Abre um crédito para pagamento dos vencimentos de [nome], tesoureiro da Fazenda Pública
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

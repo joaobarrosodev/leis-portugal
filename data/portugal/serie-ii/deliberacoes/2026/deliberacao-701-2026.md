@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1119,7 +1121,7 @@ d) Assegurar as ações de suporte adequadas ao desenvolvimento das atividades d
 
 7 - À Divisão de Fiscalização (DF) compete:
 
-a) Fiscalizar as medidas de defesa da RAN e da REN, assegurando o cumprimento das normas estabelecidas e a realização das ações com elas relacionadas;
+a) Fiscalizar as medidas de defesa da [nome], assegurando o cumprimento das normas estabelecidas e a realização das ações com elas relacionadas;
 
 b) Assegurar a fiscalização da aplicação do Regime de Exercício da Atividade Pecuária;
 

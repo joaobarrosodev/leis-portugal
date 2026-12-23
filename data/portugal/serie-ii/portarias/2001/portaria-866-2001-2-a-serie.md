@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de oficiais PILAV:
 
 Tenente-coronel:
 
-MAJ PILAV Q 038685-F, Jorge Esteves Pereira Nunes dos Santos - BA6.
+MAJ PILAV Q [número], [nome] - BA6.
 
-Ao abrigo do n.º 5 do artigo 166.º do EMFAR, ocupa a vaga de COR PILAV que se encontrava transitoriamente preenchida nos mesmos termos, tendo ficado em aberto pela passagem à situação de adido em comissão normal do TCOR PILAV 039612-F, Nuno Manuel Henriques Pestana Mendes Calado, verificada em 9 de Março de 2001.
+Ao abrigo do n.º 5 do artigo 166.º do EMFAR, ocupa a vaga de COR PILAV que se encontrava transitoriamente preenchida nos mesmos termos, tendo ficado em aberto pela passagem à situação de adido em comissão normal do TCOR PILAV [número], [nome], verificada em 9 de Março de 2001.
 
 Conta a antiguidade e os efeitos administrativos desde 9 de Março de 2001.
 

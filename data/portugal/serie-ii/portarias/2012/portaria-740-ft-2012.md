@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,15 +99,15 @@ validation:
 
 # Portaria n.º 740-FT/2012
 
-A Biblioteca Nacional inaugurou em 1969 as suas instalações atuais, após ter estado sucessivamente instalada no torreão ocidental do Terreiro do Paço, e, desde 1837, no Convento de São Francisco da Cidade. Fundada em 1796 sob a designação de Real Biblioteca Pública da Corte, cumpre a missão de reunir, conservar e tornar acessível o património documental português. O seu acervo é composto por cerca de 4 milhões de espécies, compreendendo fundos muito diversificados, manuscritos e impressos, desde o século XI até à atualidade, e ocupa o último edifício de Porfírio Pardal Monteiro, projetado em 1955-56 e concluído já após a sua morte, sob supervisão do seu sobrinho, António Pardal Monteiro.
+A Biblioteca Nacional inaugurou em 1969 as suas instalações atuais, após ter estado sucessivamente instalada no torreão ocidental do Terreiro do Paço, e, desde 1837, no Convento de São Francisco da Cidade. Fundada em 1796 sob a designação de Real Biblioteca Pública da Corte, cumpre a missão de reunir, conservar e tornar acessível o património documental português. O seu acervo é composto por cerca de 4 milhões de espécies, compreendendo fundos muito diversificados, manuscritos e impressos, desde o século XI até à atualidade, e ocupa o último edifício de [nome], projetado em 1955-56 e concluído já após a sua morte, sob supervisão do seu sobrinho, [nome].
 
 As instalações da Biblioteca Nacional revelaram-se modelares para a época e revolucionaram, com a sua escala e estilo arquitetónico, a paisagem urbana de Lisboa. O depósito central é uma torre de dez pisos, integralmente construída em betão armado, que se articula com diversos espaços de leitura e outras áreas documentais, serviços de inventário, catalogação e oficinas, átrios públicos, gabinetes para investigadores e pessoal especializado, auditório e espaços para exposições temporárias, organizados em três andares essenciais.
 
-Como obra de Estado intimamente vinculada ao Modernismo oficial, a Biblioteca Nacional contou com a contribuição de vários artistas plásticos que conferiram ao conjunto uma uniformidade estilística só possível no quadro das obras de patrocínio público da Segunda República. A conceção dos interiores, mobiliário e equipamentos das principais zonas públicas do edifício é de Daciano da Costa, cuja intervenção garantiu luminosidade e escala humana ao espaço. A coordenação das obras de arte deve-se a Raul Lino, com quem colaboraram nomes como os de Guilherme Camarinha, autor da excelente tapeçaria historicista alusiva à Leitura Nova, que tutela a Sala de Leitura Geral, Leopoldo de Almeida, autor dos baixos relevos da fachada principal, Lino António, Carlos Botelho, Jorge Barradas, Martins Correia e António Duarte, entre muitos outros.
+Como obra de Estado intimamente vinculada ao Modernismo oficial, a Biblioteca Nacional contou com a contribuição de vários artistas plásticos que conferiram ao conjunto uma uniformidade estilística só possível no quadro das obras de patrocínio público da Segunda República. A conceção dos interiores, mobiliário e equipamentos das principais zonas públicas do edifício é de Daciano da Costa, cuja intervenção garantiu luminosidade e escala humana ao espaço. A coordenação das obras de arte deve-se a [nome], com quem colaboraram nomes como os de [nome], autor da excelente tapeçaria historicista alusiva à Leitura Nova, que tutela a Sala de Leitura Geral, Leopoldo de Almeida, autor dos baixos relevos da fachada principal, [nome], [nome], [nome], [nome], entre muitos outros.
 
 Os jardins e espaços exteriores refletem igualmente princípios modernistas, patentes nos princípios ecológicos de seleção de espécies autóctones ou bem adaptadas ao clima lisboeta, incluindo exemplares notáveis de árvores de grande porte, bem como no desenho funcional, e ao mesmo tempo acolhedor, da envolvente do edifício central, cujo necessário isolamento visual e sonoro é garantido pela criação de uma cortina arbórea periférica.
 
-De realçar que a fisionomia modernista do edifício não sofreu alterações ao longo dos anos, conservando as suas características fundacionais mesmo após a recente ampliação, de resto já prevista por Pardal Monteiro.
+De realçar que a fisionomia modernista do edifício não sofreu alterações ao longo dos anos, conservando as suas características fundacionais mesmo após a recente ampliação, de resto já prevista por [nome].
 
 A classificação do Edifício da Biblioteca Nacional de Portugal e jardins envolventes reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem; o génio do respetivo criador; o seu valor estético, técnico e material intrínseco; a sua conceção arquitetónica, urbanística e paisagística; a extensão do bem e o que nela se reflete do ponto de vista da memória coletiva.
 

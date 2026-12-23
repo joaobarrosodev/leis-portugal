@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 17-B/2004 (2.ª série) - AP
 
-Declaração n.º 17-B/2004 (2.ª série) - AP. - Declaração de utilidade pública com carácter de urgência - expropriação. - Torna-se público, nos termos do n.º 1 do artigo 17.º da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro (Código das Expropriações), que a Assembleia Municipal de Resende, reunida em sessão ordinária de 30 de Setembro findo, deliberou, por unanimidade dos presentes, declarar a utilidade pública com carácter de urgência da expropriação de uma parcela de terreno com a área de 165 m2, a dexanexar de uma terra de horta sita no lugar da Portela, freguesia e concelho de Resende, propriedade de José Fernando Pinto e esposa, residentes no lugar de Mosteirô, freguesia de Anreade, deste concelho, descrita na Conservatória do Registo Predial sob o n.º 01102/171096 e inscrita na matriz sob o artigo rústico 1667 da freguesia de Resende, identificada na planta anexa.
+Declaração n.º 17-B/2004 (2.ª série) - AP. - Declaração de utilidade pública com carácter de urgência - expropriação. - Torna-se público, nos termos do n.º 1 do artigo 17.º da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro (Código das Expropriações), que a Assembleia Municipal de Resende, reunida em sessão ordinária de 30 de Setembro findo, deliberou, por unanimidade dos presentes, declarar a utilidade pública com carácter de urgência da expropriação de uma parcela de terreno com a área de 165 m2, a dexanexar de uma terra de horta sita no lugar da Portela, freguesia e concelho de Resende, propriedade de [nome] e esposa, residentes no [morada], descrita na Conservatória do Registo Predial sob o n.º [número] e inscrita na matriz sob o artigo rústico [número] da freguesia de Resende, identificada na planta anexa.
 
 A urgência da expropriação justifica-se no facto de a parcela de terreno se destinar ao acesso à Portela, previsto no Plano de Pormenor da Portela e Fazenda, que completa e integrará a obra de requalificação urbana de vila de Resende, a qual está já em estado avançado de execução, mas que se encontra suspensa na zona em questão, sendo que a sua execução acarretará a melhoria das condições de segurança, conforto e melhor uso das infra-estruturas públicas.
 

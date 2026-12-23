@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,10 +162,10 @@ Presidente - Paulo José Parente Gonçalves, presidente do conselho directivo da
 
 Vogais:
 
-Abel Avelino de Paiva e Silva, professor-coordenador da Escola Superior de Enfermagem de São João.
+[nome], professor-coordenador da Escola Superior de Enfermagem de São João.
 
-Ana Leonor Alves Ribeiro, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
-Maria Manuela Ferreira Pereira Silva Martins, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
 23 de Dezembro de 2004. - O Presidente do Conselho Directivo, Paulo José Parente Gonçalves.

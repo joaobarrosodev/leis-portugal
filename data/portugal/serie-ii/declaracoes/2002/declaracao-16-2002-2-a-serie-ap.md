@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 16/2002 (2.ª série) - AP. - Por despacho do conselho de administração deste Hospital de 14 de Março de 2002:
 
-Rosa Maria Cruz Rodrigues, enfermeira especialista (nível 2), em enfermagem de saúde mental e psiquiátrica - autorizada a prorrogação do regime de horário acrescido (quarenta e duas horas semanais), com efeitos a 5 de Março de 2002, pelo período de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista (nível 2), em enfermagem de saúde mental e psiquiátrica - autorizada a prorrogação do regime de horário acrescido (quarenta e duas horas semanais), com efeitos a 5 de Março de 2002, pelo período de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Abril de 2002. - O Administrador-Delegado, José Manuel Lopes Martins.

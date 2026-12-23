@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 224/2009
 
-Para os devidos efeitos se declara que, o Aviso n.º 24731/2008, publicado no Diário da República, 2.ª Série, n.º 194, de 7 de Outubro, continha uma incorrecção, pelo que a seguir se rectifica. Relativamente à funcionária Tânia Marta Neves Maneira, onde se lê "... pelo período de um ano ...", deverá ler-se "... pelo período de três anos ..." (Isento de visto do Tribunal de Contas)
+Para os devidos efeitos se declara que, o Aviso n.º 24731/2008, publicado no Diário da República, 2.ª Série, n.º 194, de 7 de Outubro, continha uma incorrecção, pelo que a seguir se rectifica. Relativamente à funcionária [nome], onde se lê "... pelo período de um ano ...", deverá ler-se "... pelo período de três anos ..." (Isento de visto do Tribunal de Contas)
 
 2 de Dezembro de 2008. - O Presidente da Câmara, Francisco Ivo de Lima Portela.
 

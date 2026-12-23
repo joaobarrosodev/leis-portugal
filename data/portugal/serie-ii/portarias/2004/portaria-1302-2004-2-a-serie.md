@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,41 +102,41 @@ Capitão:
 
 Quadro de oficiais NAV:
 
-TEN NAV (106905-F) Vítor José Lazera Martins, BA 6.
+TEN NAV ([número]) [nome], BA 6.
 
-TEN NAV (096666-F) Fernando Manuel Oliveira Lopes Almeida, BA 1.
+TEN NAV ([número]) [nome], BA 1.
 
 Quadro de oficiais TMI:
 
-TEN TMI (042210-L) Carlos Francisco Afonso, DI.
+TEN TMI ([número]) [nome], DI.
 
-TEN TMI (057170-K) Adelino Alves, DI.
+TEN TMI ([número]) [nome], DI.
 
-TEN TMI (096796-D) Florindo Miguel de Matos Canas, DI.
+TEN TMI ([número]) [nome], DI.
 
-TEN TMI (064776-E) Emídio Laranjeira Mendes, Di.
+TEN TMI ([número]) [nome], Di.
 
 Quadro de oficiais TABST:
 
-TEN TABST (065995-K) José Eduardo Tomás Casimiro, BA 5.
+TEN TABST ([número]) [nome], BA 5.
 
-TEN TABST (057342-G) Vítor Manuel Gonçalves Cardoso, DGMFA.
+TEN TABST ([número]) [nome], DGMFA.
 
 Quadro de oficiais TS:
 
-TEN TS (029298-C) Manuel Coelho Fernandes, DS.
+TEN TS ([número]) [nome], DS.
 
-TEN TS (038240-L) Cândido Carvalhosa Pereira, HFA.
+TEN TS ([número]) [nome], HFA.
 
-TEN TS (029297-E) Luís dos Santos Malhadas, DGPRM.
+TEN TS ([número]) [nome], DGPRM.
 
-TEN TS (029351-C) Manuel da Costa Godinho, EMFADI.
+TEN TS ([número]) [nome], EMFADI.
 
-TEN TS (029342-D) António Henrique Costa Joaquim, EMFADI.
+TEN TS ([número]) [nome], EMFADI.
 
-TEN TS (039489-A) António Luís Cardoso Castanheira, HFA.
+TEN TS ([número]) [nome], HFA.
 
-TEN TS (040378-E) António Teixeira Gomes, CMA.
+TEN TS ([número]) [nome], CMA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

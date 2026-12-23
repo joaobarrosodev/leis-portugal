@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 1112/2001 - AP. - Por despacho de 27 de Abril de 2001 do Secr
 
 Nome ......................... Data de início da renovação
 
-Susana Maria da Silva Pais ... 1-12-2000
+[nome] ... 1-12-2000
 
-António Frade Costa Pires .... 1-1-2001
+[nome] .... 1-1-2001
 
 16 de Maio de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

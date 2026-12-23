@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,17 +91,17 @@ Por o aviso n.º 22520/2009, publicado no Diário da República, 2.ª série, n.
 
 Assim:
 
-Onde se lê «Sérgio Manuel Simões Pratas - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional».
+Onde se lê «[nome] - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional».
 
-Onde se lê «Helena Maria Guerreiro Pereira - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional».
+Onde se lê «[nome] - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional».
 
-Onde se lê «Luis António Carrasco Leal - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional»
+Onde se lê «[nome] - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional»
 
-Onde se lê «António Sequeira da Silva - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional».
+Onde se lê «[nome] - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional».
 
-Onde se lê «Otília Maria Palma Lança - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional».
+Onde se lê «[nome] - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional».
 
-E onde se lê «José Silva Costa Romeiros - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional».
+E onde se lê «[nome] - Carreira e Categoria de Assistente Técnico» deve ler-se «[...] carreira e categoria de assistente operacional».
 
 9 de Abril de 2010. - O Presidente da Câmara, Pedro Nuno Raposo Prazeres do Carmo.
 

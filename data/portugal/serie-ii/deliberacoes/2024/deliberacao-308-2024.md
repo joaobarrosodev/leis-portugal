@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,15 +142,15 @@ r) Avaliar o cumprimento por parte das empresas e entidades subcontratantes ou r
 
 Assim, o Conselho Diretivo do IGeFE, reunido no dia 24 de janeiro de 2024, determinou:
 
-1 - Designar, no cumprimento do disposto no n.º 1 do artigo 6.º do artigo 37.º do RGPD, Wilson António Duarte Lucas como encarregado da proteção de dados do IGeFE, trabalhador com contrato de trabalho em funções públicas por tempo indeterminado, por reconhecidamente deter as qualidades profissionais e as aptidões necessárias ao desempenho dessas funções.
+1 - Designar, no cumprimento do disposto no n.º 1 do artigo 6.º do artigo 37.º do RGPD, [nome] como encarregado da proteção de dados do IGeFE, trabalhador com contrato de trabalho em funções públicas por tempo indeterminado, por reconhecidamente deter as qualidades profissionais e as aptidões necessárias ao desempenho dessas funções.
 
 2 - Designar, nos termos do n.º 5 da [Deliberação n.º 496/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/496-2023-212905187), de 5 de janeiro de 2023, do Conselho Diretivo do IGeFE, publicada no Diário da República, 2.ª série, n.º 91, de 11 de maio de 2023:
 
-a) Wilson António Duarte Lucas como responsável de segurança da área governativa da educação;
+a) [nome] como responsável de segurança da área governativa da educação;
 
 b) O núcleo de suporte operacional (NSO), a operar no IGeFE, como ponto de contacto permanente da área governativa da educação;
 
-c) António Manuel Pacheco David, Diretor do Departamento de Gestão de Infraestruturas Tecnológicas como ponto de contacto alternativo da área governativa da educação.
+c) [nome], Diretor do Departamento de Gestão de Infraestruturas Tecnológicas como ponto de contacto alternativo da área governativa da educação.
 
 3 - Revogar:
 

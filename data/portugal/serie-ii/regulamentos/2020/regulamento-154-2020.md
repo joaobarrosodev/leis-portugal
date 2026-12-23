@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:129543104:por
 title: Regulamento n.º 154/2020
 short_title: null
-summary: Regulamento da Biblioteca Pública Municipal «João Brandão» de Tábua
+summary: Regulamento da Biblioteca Pública Municipal «[nome]» de Tábua
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ validation:
 
 # Regulamento n.º 154/2020
 
-Mário de Almeida Loureiro, Presidente da Câmara Municipal de Tábua, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, torna público, para os devidos efeitos, que a Assembleia Municipal de Tábua na sua Sessão Ordinária de 20 de dezembro de 2019, no uso da competência atribuída pelo disposto na alínea g) do n.º 1 do artigo 25.º, ex vi alínea k) do n.º 1 do artigo 33.º, ambos do Anexo I da citada Lei, aprovou o Regulamento Biblioteca Pública Municipal "João Brandão" de Tábua, sob proposta da Câmara Municipal de Tábua aprovada na Reunião Ordinária de 12 de dezembro de 2019.
+Mário de Almeida Loureiro, Presidente da Câmara Municipal de Tábua, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, torna público, para os devidos efeitos, que a Assembleia Municipal de Tábua na sua Sessão Ordinária de 20 de dezembro de 2019, no uso da competência atribuída pelo disposto na alínea g) do n.º 1 do artigo 25.º, ex vi alínea k) do n.º 1 do artigo 33.º, ambos do Anexo I da citada Lei, aprovou o Regulamento Biblioteca Pública Municipal "[nome]" de Tábua, sob proposta da Câmara Municipal de Tábua aprovada na Reunião Ordinária de 12 de dezembro de 2019.
 
-Mais torna público que o Regulamento Biblioteca Pública Municipal "João Brandão" de Tábua, foi objeto de audiência dos interessados e consulta pública, de acordo com os artigos 100.º e 101.º, do Código do Procedimento Administrativo.
+Mais torna público que o Regulamento Biblioteca Pública Municipal "[nome]" de Tábua, foi objeto de audiência dos interessados e consulta pública, de acordo com os artigos 100.º e 101.º, do Código do Procedimento Administrativo.
 
 Para constar publica-se o presente Edital, que vai ser afixado no edifício dos Paços do Concelho, no Diário da República 2.ª série e na página eletrónica www.cm-tabua.pt.
 
-Regulamento da Biblioteca Pública Municipal «João Brandão» de Tábua
+Regulamento da Biblioteca Pública Municipal «[nome]» de Tábua
 
 Preâmbulo
 
@@ -192,7 +194,7 @@ A gestão das atividades e a programação, bem como o funcionamento das instala
 
 a) Receção/Átrio;
 
-b) Sala de leitura Camilo Pessanha;
+b) Sala de leitura [nome];
 
 c) Área de leitura de periódicos;
 

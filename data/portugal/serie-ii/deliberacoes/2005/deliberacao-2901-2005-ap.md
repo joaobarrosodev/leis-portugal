@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,230 +86,230 @@ validation:
 
 Deliberação n.º 2901/2005 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 20 de Junho de 2005, foi prorrogado até 31 de Dezembro de 2005 o regime de horário acrescido (quarenta e duas horas semanais), praticado pelos funcionários desta Maternidade a seguir referenciados:
 
-Aida Beatriz Neves, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Ana Maria Dores Monteiro Clemente Pastor, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Anabela Rodrigues Silva Dias, enfermeira especialista.
+[nome], enfermeira especialista.
 
-António Manuel da Costa Maurício, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Berta Hermínia Vila Real, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Cecília Maria Vicente Artilheiro Silvestre, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Emília Lopes Francisco Coelho, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Esmeralda Maria Mealha Martins Pereira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Hélder Francisco Silva Rego, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Margareth Rosa Oliveira Nunes Durão, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Alice Dias Pedro Egreja, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Celeste Almeida Sousa Pinto, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria de Fátima Andrade Trindade Morais, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Fátima Mendes Santiago Marques, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Glória Marques da Silva, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Graças Cosme Soares, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria José Correia Neves Sobreira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Leopoldina Jorge Leitão Moreira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Lourdes Miguens Rijo Branco Jorge, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Luísa Vieira Martinho, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Lurdes Monteiro Colaço, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Luz Nascimento Silva Santos, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Madalena Santos Anunciação Sousa Vieira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Margarida Amaral Dâmaso, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Paula Maria Sequeira Pereira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Rosa Maria Pereira Leal Almeida Carvalho, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Semoa Filomena da Silva Simão, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Teresa Maria Ramos, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Ana Cristina Gomes Lopes Pereira Nero, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ana Maria Frias Silva Coutinho Veiga, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ana Paula Lopes Ferreira Cândido, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Anabela de Jesus Sousa Silva, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Anacleta Maria Lima Gaspar Pequeno, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ângela Maria Palma Santos, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ariete Margarida Abreu Figueiredo, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Carla Sofia Gomes Oliveira Colimão, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Cecília Maria Lopes Rodrigues Marques, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Célia Maria Marques Barroso, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Cristina Maria Almeida Mira Trindade Sobreiro, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Dina Lopes Calado, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Dora Cristina Louro Gardete, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Elisabete Conceição Morais, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Eulália Luísa Correia, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Filomena Maria Ribeiro Lima Coimbra, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Helena Maria Merendeiro Ribau, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Henriqueta Maria Morais Pinto, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Idalina da Silva Pereira Vicente, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Isabel Maria Silva Rodrigues Domingues, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Isménia de Jesus Moreno, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ivete Ferreira Rodrigues Amorim, enfermeira graduada.
+[nome], enfermeira graduada.
 
-João Gabriel Reis Quintinha, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Jorge Manuel Santos Martins, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Lucinda Amélia Mano Reverendo Rodrigues, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Fátima Teixeira Pereira Martins Grácio, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria José Patrício S. G. Pinto Mendes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Almerinda Aires Batista, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Antónia Queirós Cardoso Baptista, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Cecília Goulart Leal, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Clarisse Amado Couto, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Cristina Melo Martins, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria de Jesus Carvalho Testa, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Eduarda Nunes Vargas, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Emília Fernandes Areias, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Fátima Gonçalves Vasconcelos Luís, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Fátima Santos Batista Gomes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Glória Pinheiro Gonçalves Trindade, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Helena Portássio Delgadinho Miranda, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Hermínia Amaral, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Ivone da Conceição Marques, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Jesus Neves Andrade, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria José Mota Moreira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Manuela Bento Imperadeiro, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Manuela Ferreira Neves Santos Mendes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Raquel Vieira Lino Nunes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Teresa Barreiro Ramos Freixo, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Teresa Ramalhinho Cruz, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Matilde Maria Monteiro Faria Morgado, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Odete Antónia Ourives Rolão Gervásio, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Olga Maria Pires Costa Cardoso Rodrigues, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Paula Cristina Martins Matias, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Paula Sofia Colaço Gomes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Rosa Sofia Valério Gomes Sobreiro, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Sandra Isabel Malheiro Castanho, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Silvina Damásio Corrêa Pinheiro Silva, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Teresa Amorim Mendes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ana Sofia Gata Monteiro Grilo, enfermeira.
+[nome], enfermeira.
 
-Ana Cristina Ranha dos Santos, enfermeira.
+[nome], enfermeira.
 
-Cristina Isabel Duarte Guerreiro Valério, enfermeira CAP.
+[nome], enfermeira CAP.
 
-Diana Madaleno Ribeiro da Silva, enfermeira.
+[nome], enfermeira.
 
-Fátima da Silva Albino, enfermeira.
+[nome], enfermeira.
 
-Filipa Silveira Machado do Soveral Rodrigues, enfermeira.
+[nome], enfermeira.
 
-Isabel Maria Duarte Viçoso, enfermeira.
+[nome], enfermeira.
 
-Lina Maria Reis da Silva, enfermeira.
+[nome], enfermeira.
 
-Luís Filipe Rodrigues Pedro, enfermeiro.
+[nome], enfermeiro.
 
-Marcelina António do Nascimento, enfermeira.
+[nome], enfermeira.
 
-Maria Isabel Ruivo Veredas, enfermeira.
+[nome], enfermeira.
 
-Maria Joana Paulo Quimpolo, enfermeira.
+[nome], enfermeira.
 
-Maria Teresa Bravo Portas Faias, enfermeira.
+[nome], enfermeira.
 
-Maura Lígia Matos Fernandes Oliveira, enfermeira.
+[nome], enfermeira.
 
-Mónica Maria da Silva Morais, enfermeira CAP.
+[nome], enfermeira CAP.
 
-Olinda Rosa Gasôpo Tanganho Ventura, enfermeira.
+[nome], enfermeira.
 
-Óscar Puerto Bellido, enfermeiro.
+[nome], enfermeiro.
 
-Paula Isabel da Costa Correia, enfermeira.
+[nome], enfermeira.
 
-Remédios Agudo Regajo, enfermeira.
+[nome], enfermeira.
 
-Rute Alexandra Bernardino Pereira, enfermeira.
+[nome], enfermeira.
 
-Sandra Cristina da Conceição Branquinho, enfermeira.
+[nome], enfermeira.
 
-Sandrina Arnelas Vassalo Peixoto, enfermeira.
+[nome], enfermeira.
 
-Sara Isabel da Silva Paula, enfermeira.
+[nome], enfermeira.
 
-Sílvia Esther Contreras Pareja, enfermeira.
+[nome], enfermeira.
 
-Sofia Isabel Correia Pimenta, enfermeira.
+[nome], enfermeira.
 
-Tânia Soraia Bravo Lopes, enfermeira.
+[nome], enfermeira.
 
-Teresa de Jesus Castro, enfermeira.
+[nome], enfermeira.
 
-Vânia Margarida Pereira Candeias, enfermeira.
+[nome], enfermeira.
 
 20 de Julho de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

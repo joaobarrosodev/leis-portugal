@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 Deliberação n.º 268/2000. - Delegação de competências. - No uso dos poderes que lhe são concedidos pelo artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, o conselho directivo do Centro Regional de Segurança Social de Lisboa e Vale do Tejo, delibera:
 
-1 - Delegar na directora do Centro de Reabilitação de Paralisia Cerebral Calouste Gulbenkian, a seguir designado por Centro, licenciada Maria Manuela Veloso de Sousa Moreira da Silva Aguiar, a competência para:
+1 - Delegar na directora do Centro de Reabilitação de Paralisia Cerebral Calouste Gulbenkian, a seguir designado por Centro, licenciada [nome], a competência para:
 
 1.1 - Dirigir e orientar a actividade desenvolvida no Centro;
 

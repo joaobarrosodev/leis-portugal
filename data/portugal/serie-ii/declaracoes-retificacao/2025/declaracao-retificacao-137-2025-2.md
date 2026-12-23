@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter saído com inexatidão o Despacho n.º 1458/2025, no Diário da Repúbli
 
 Onde se lê:
 
-«Delegação de competências do presidente do conselho diretivo do Instituto de Emprego e Formação Profissional, I. P., na diretora do Departamento de Recursos Humanos, licenciada Paula Susana Aparício Gonçalves Matos Ferreira.»
+«Delegação de competências do presidente do conselho diretivo do Instituto de Emprego e Formação Profissional, I. P., na diretora do Departamento de Recursos Humanos, licenciada [nome].»
 
 deve ler-se:
 
-«Delegação de competências do presidente do conselho coordenador de avaliação na diretora do Departamento de Recursos Humanos, a licenciada Paula Susana Aparício Gonçalves Matos Ferreira.»
+«Delegação de competências do presidente do conselho coordenador de avaliação na diretora do Departamento de Recursos Humanos, a licenciada [nome].»
 
 31 de janeiro de 2025. - O Presidente do Conselho Coordenador de Avaliação, Domingos Jorge Ferreira Lopes.
 

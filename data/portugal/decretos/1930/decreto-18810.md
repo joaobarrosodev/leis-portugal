@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18810-1930-655346
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18810-1930-655346
+  content_url: https://files.diariodarepublica.pt/1s/1930/09/20500/17911792.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:56:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 69259021dd5204b2e444e136a444c49af2c805cab661f276179a7120c2b3379b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:56:21Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18810
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/09/20500/17911792.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/09/20500/17911792.pdf)
+
+Tendo-se levantado dúvidas sôbre se o livro do apresentação de letras a protesto e o livro de registo de' emolumentos provenientes do serviço de protesto de le-“tras, criados pelos n.º 1,º e 3.º do artigo 12.º do decreto n.º 18:454, de 13 de Junho último, estão ou não sujeitos ao imposto do sêlo do artigo 112 da tabela geral aprovada pelo decreto-lei n.º 16:304, de 28 de Dezembro de 1928; '
+
+Considerando que a citada tabela, no seu artigo 112, tributa os livros de registo dos notários ;
+
+Considerando que aqueles livros, obrigatórios para os - notários privativos dos protestos de letras de Lisboa e
+
+Pôrto e para os notários de todas as outras comarcas, são evidentemente livros de registo, devendo por isso ser incluídos naquela expressão «livros de registo dos notários»;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n:º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições : , :
+
+Bei por bem decretar, para valer como lei, o seguinte: .- . .
+
+Artigo 1.º Os livros referidos nos n.º 1.º e 3.º do ar-' tigo 12.º do decreto-lei n.º 18:454, de 13 de Junho último, devem considerar-se incluídos no artigo 112 da tabela geral aprovada pelo decreto-lei n.º 16:304, de 28 de Dezembro de 1928. .
+
+S§ único. A importância do imposto do' sêlo devido até a publicação deste decreto e porventura não pago nos prazos legais sê-lo há, sem qualquer multa, juntamente
+
+1
+
+11492
+
+- com a importância que deve ser entregue nos cofres públicos em relação ao mês de Agosto corrente.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presento decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar o correr. Dado nos Paços do Govêrno da República, em 4 de Setembro de 1980. — AntÓNIO ÓSCAR DE Fragoso Carmona — Domingos Augusto Alves dá Costa Oliveira — António Lopes Mateus — Luís Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Corveia — Fernando Augusto Branco — João Antunes Guimardes — Eduardo Augusto Marques — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

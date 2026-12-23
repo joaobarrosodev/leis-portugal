@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,7 +211,7 @@ d) Ordem Dos Médicos Veterinários;
 
 e) Associação Patudos D'Amares;
 
-f) Associação Abandoned Pets;
+f) Associação [nome];
 
 O Projeto de Regulamento foi ainda submetido a consulta pública para recolha de sugestões no prazo de 30 dias a contar da publicação do mesmo em conformidade do disposto no n.º 1 e no n.º 2 do artigo 101.º do novo Código do Procedimento Administrativo, sendo para o efeito publicado no Diário da República, 2.ª série e no sítio eletrónico oficial do Município em http://municipioamares.pt/.
 

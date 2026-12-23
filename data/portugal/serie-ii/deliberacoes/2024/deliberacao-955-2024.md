@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873179976:por
 title: Deliberação n.º 955/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Paulo Faustino Canelas Brás no cargo de chefe da Divisão de Acompanhamento
-  de Políticas e Apoios de Mercado, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Acompanhamento de Políticas e Apoios
+  de Mercado, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O Conselho Diretivo da CCDRC, I. P., é a entidade competente para a designaçã
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição Paulo Faustino Canelas Brás, no cargo de Chefe da Divisão de Acompanhamento de Políticas e Apoios de Mercado.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Acompanhamento de Políticas e Apoios de Mercado.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -129,54 +131,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Paulo Faustino Canelas Brás;
-
-Data de nascimento: 25 de novembro de 1966;
-
-Naturalidade: Vidago, Chaves.
-
-2 - Habilitações literárias:
-
-Licenciatura em Gestão de Empresas, pela Universidade de Évora (1995);
-
-Pós-Graduação: FORGEP - Programa de Formação em Gestão Pública, pelo Instituto Nacional de Administração, I. P. (INA).
-
-3 - Experiência profissional:
-
-1995 - Início de funções, na Direção Regional de Agricultura da Beira Interior (DRABI), em regime de aquisição de serviços, na Direção de Serviços de Desenvolvimento Rural;
-
-1998 - Exercício de funções, na DRABI, na Direção de Serviços de Administração;
-
-1999 - Contratado na DRABI ao abrigo do [Decreto-Lei n.º 81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), de 21 de junho - nomeado definitivamente, mediante concurso, na categoria de técnico superior de 2.ª classe da carreira de técnico superior;
-
-2000/2005 - Chefe de Divisão de Gestão Financeira e Controlo Orçamental da DRABI;
-
-Junho 2002 - Interlocutor da DRABI com a IGA (Inspeção-Geral e Auditoria de Gestão) para o levantamento e caracterização dos circuitos de informação financeira estabelecidos entre a administração financeira do Estado e as entidades totais ou parcialmente financiadas pelo Orçamento do Estado (SIAFE);
-
-Julho 2005 - Afetação à Direção de Serviços de Planeamento e Política Agroalimentar/Planeamento e Controlo;
-
-2006/2007 - Colaborador junto da Direção de Serviços de Desenvolvimento Rural, para garantir o encerramento da Medida 7 - Formação Profissional - POAGRO e da Ação 8 - Dinamização de Desenvolvimento Agroflorestal e Rural - da Medida AGRIS;
-
-2009/2019 - Afetação à Direção de Serviços de Inovação e Competitividade/Investimento, na Direção Regional de Agricultura e Pescas do Centro (DRAP Centro);
-
-Desde 16 de janeiro de 2019, Diretor de Serviços de Controlo e Estatística da DRAP Centro;
-
-4 - Formação profissional:
-
-Ações de formação nas áreas contabilísticas/financeiras: Planeamento e Controlo de Gestão; Controlo Orçamental e Prestação de Contas; A Gestão Orçamental Pública e o
-
-Controlo Orçamental; Reforma da Administração Financeira do Estado; Plano Oficial de Contabilidade Pública;
-
-Ações de formação profissional nas áreas dos programas PAMAF, AGRIS, PRODER,
-
-PDR2020: Acompanhamento e Controlo de Candidaturas da Medida 6 do PAMAF; C2A1 Gestão de Projetos e sua Dinâmica; Análise de Pedidos de Pagamento/Reanálise de Pedidos de Pagamento; APP2013 - Análise de Pedidos de Pagamento; Termo de Aceitação - Pedido de Pagamento; PDR2020 - Controlo Administrativo; TAPP2017 - Termo de Aceitação - Pedido de Pagamento;
-
-Participação em cursos de formação nas áreas de SUP1, SUP2 e Condicionalidade:
-
-Apoio Zonal de Caráter Agroambiental Montesinho Nogueira, Douro Internacional, Sabor, Maçãs e Vale do Coa; Florestação de Terras; Ação 7.8 Recursos Genéticos Manutenção de Raças Autóctones em Risco; Pastoreio Extensivo e Silvoambientais; Outras Áreas Estepárias; Conservação do Solo, Uso Eficiente da Água, Culturas
-
-Permanentes Tradicionais, Mosaico Agroflorestal e Apoio Agroambiental à Apicultura; Agricultura Biológica e Produção Integrada; Constituição do Relatório de Controlo, Manutenção da Atividade Agrícola em Zonas Desfavorecidas e Pagamento Natura; Vitis; Ecorregimes e ANIUP; Curso: SIADAP 1 - QUAR - Quadro de Avaliação e Responsabilização; Curso: Regime Geral de Prevenção da Corrupção - RGPC”.
+[…]
 
 317753292

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,13 @@ validation:
 
 # Deliberação n.º 889/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 28 de Fevereiro de 2011, nos termos e ao abrigo dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela Lei n.º 64-a/2008, de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, Nuno Artur Esteves Ferreira Rodrigues, no cargo de Director de Centro do Centro de Formação Profissional de Chaves da Delegação Regional do Norte, cargo de direcção intermédia de 1.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 28 de Fevereiro de 2011, nos termos e ao abrigo dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela Lei n.º 64-a/2008, de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, [nome], no cargo de Director de Centro do Centro de Formação Profissional de Chaves da Delegação Regional do Norte, cargo de direcção intermédia de 1.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, o licenciado ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota Curricular
 
-Nuno Artur Esteves Ferreira Rodrigues, nascido a 25 de Maio de 1973.
-
-Licenciado em Engenharia Electrotécnica, no ramo de Automação, Energia e Electrónica, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
-
-No período compreendido entre 27 de Fevereiro de 2010 e até à presente data, exerceu em regime de substituição, o cargo de Director de Centro do Centro de Formação Profissional de Chaves.
-
-No período compreendido entre 29 de Dezembro de 2009 e 26 de Fevereiro de 2010, exerceu em regime de substituição, o cargo de Director de Centro do Centro de Formação Profissional de Chaves.
-
-No período compreendido entre 1 de Setembro de 2005 e 28 de Dezembro de 2009, exerceu o cargo de Director de Centro do Centro de Formação Profissional de Chaves.
-
-Desde 9 de Outubro de 2005, é Vereador da Câmara Municipal de Chaves.
-
-No período compreendido entre 15 de Setembro e Abril de 2008, foi Vice Provedor da Santa Casa da Misericórdia de Chaves.
-
-No período compreendido entre Abril de 2000 e Junho de 2002, foi Vice-Presidente da Direcção do Grupo Desportivo de Chaves.
+[…]
 
 2011-03-25. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

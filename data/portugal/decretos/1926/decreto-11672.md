@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11672-1926-153168
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11672-1926-153168
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/10700/05170518.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:47:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8e584b7dbb81cf3d71c3816eb64631ca9545e9f5daded4f686216b6b19c8c890
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:47:02Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11672
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/10700/05170518.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/10700/05170518.pdf)
+
+Não sendo ainda suficiente, atento o desenvolvimento das transacções normais de câmbios efectuadas nas pra- gas de Lisboa e Pôrto, o número de agentes de câmbios fixado no artigo 41.º do decreto n.º 10:071, de 6 de Setembro de 1924, e decreto n.º 10:296, de 17 de Novembro do mesmo ano: hei por bem, nos termos do artigo 47.º da Constituição Política da República Portuguesa, e de conformidade com o artigo 39.º do decreto n.º 8:442, de 21 de Outubro de 1922, e mais legislação aplicável, decretar que o dito número seja elevado a doze para os agentes de câmbios em Lisboa e a seis no Pórto.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 19 de Maio de 1926. —BesnaRDINO MacHA-DO— Antônio Maria da Silva — Jodo Cotanho de Meneses-— Armando Marques Guedes — José Esteves da Conceição Mascarenhas — Fernando Augusto Pereira da Silva— Vasco Borges — Manúel Gaspar de Lemos — Ernesto Maria Vieira da Rocha — Eduardo Ferreira dos Santos Bilva— António Alberto Tôrres Garcia.
+
+TOIROS COTA AO Ot

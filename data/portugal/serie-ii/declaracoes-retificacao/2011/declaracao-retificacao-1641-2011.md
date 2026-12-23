@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ Insolvência n.º 2717/11.5TJVNF
 
 Insolvente: Teia Verde - Comércio de Sucatas, Unipessoal, Lda.
 
-Por ter saído com inexactidão o anúncio n.º 14 895/2011, publicado no Diário da República, 2.ª série, n.º 199, de 17 de Outubro de 2011, rectifica-se que onde se lê «Insolvente: TRANSMAIA - Transportes Lda.» deve ler-se «Insolvente: Teia Verde - Comércio de Sucatas, Unipessoal, Lda.».
+Por ter saído com inexactidão o anúncio n.º 14 895/2011, publicado no Diário da República, 2.ª série, n.º 199, de 17 de Outubro de 2011, rectifica-se que onde se lê «Insolvente: TRANSMAIA - [nome].» deve ler-se «Insolvente: Teia Verde - Comércio de Sucatas, Unipessoal, Lda.».
 
-18 de Outubro de 2011. - A Juíza de Direito, Sílvia Barbosa. - O Escrivão de Direito, Avelino Santos.
+18 de Outubro de 2011. - A Juíza de Direito, [nome]. - O Escrivão de Direito, [nome].
 
 305256425

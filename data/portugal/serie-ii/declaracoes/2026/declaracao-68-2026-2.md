@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1197996141:por
 title: Declaração n.º 68/2026/2
 short_title: null
-summary: Anulação do procedimento concursal prévio à eleição do diretor do Conservatório de Vila Real ― Comendador Manuel
-  Correia Botelho (quadriénio de 2026-2030) e abertura de novo procedimento concursal.
+summary: Anulação do procedimento concursal prévio à eleição do diretor do Conservatório de Vila Real ― [nome] (quadriénio
+  de 2026-2030) e abertura de novo procedimento concursal.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 68/2026/2
 
-Anulação do Procedimento Concursal prévio à Eleição do Diretor do Conservatório de Vila Real - Comendador Manuel Correia Botelho (quadriénio 2026-2030) e Abertura de Novo Procedimento Concursal
+Anulação do Procedimento Concursal prévio à Eleição do Diretor do Conservatório de Vila Real - [nome] (quadriénio 2026-2030) e Abertura de Novo Procedimento Concursal
 
 Em cumprimento da deliberação tomada pelo Conselho Geral Transitório em reunião de 10 de novembro de 2026, torna-se público o seguinte:
 
@@ -91,7 +93,7 @@ Em cumprimento da deliberação tomada pelo Conselho Geral Transitório em reuni
 
 2 - Anulação do Procedimento Concursal: Atendendo ao não cumprimento desta formalidade, determina-se a anulação de todo o Procedimento Concursal, com efeitos retroativos à data do aviso de abertura n.º 22733/2026/2 publicado no Diário da República n.º 179, 2.ª série, de 15-09-2026.
 
-3 - Abertura de Novo Procedimento: Informa-se que será publicado um novo Aviso de Abertura do Procedimento Concursal prévio à Eleição do Diretor do Conservatório de Vila Real - Comendador Manuel Correia Botelho, reabrindo-se na íntegra o prazo legal para a apresentação de candidaturas (10 dias úteis).
+3 - Abertura de Novo Procedimento: Informa-se que será publicado um novo Aviso de Abertura do Procedimento Concursal prévio à Eleição do Diretor do Conservatório de Vila Real - [nome], reabrindo-se na íntegra o prazo legal para a apresentação de candidaturas (10 dias úteis).
 
 4 - Situação da Candidatura Submetida: O candidato que havia formalizado a sua candidatura no procedimento agora anulado será notificado individualmente por correio eletrónico.
 

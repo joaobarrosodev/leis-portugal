@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1608700:por
 title: Deliberação n.º 1282/2007
 short_title: null
-summary: Nomeação de Ilse Ester da Silva Barros Monteiro Fontes como chefe de serviço de patologia clínica
+summary: Nomeação de [nome] como chefe de serviço de patologia clínica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1282/2007
 
-Por deliberação do conselho de administração do Hospital de Santa Luzia de Elvas, organismo da Administração Pública, proferida em 13 de Março de 2007, nos termos do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, Ilse Ester da Silva Barros Monteiro Fontes com nomeação definitiva no quadro deste Hospital na categoria de assistente graduada de patologia clínica, da carreira médica hospitalar, foi promovida chefe de serviço de patologia clínica, da carreira médica hospitalar, na sequência de concurso institucional interno geral de provimento para um lugar na categoria de chefe de serviço de patologia clínica da carreira médica hospitalar, considerando-se simultaneamente desligada da anterior situação desde a data da aceitação do novo lugar.(Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital de Santa Luzia de Elvas, organismo da Administração Pública, proferida em 13 de Março de 2007, nos termos do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, [nome] com nomeação definitiva no quadro deste Hospital na categoria de assistente graduada de patologia clínica, da carreira médica hospitalar, foi promovida chefe de serviço de patologia clínica, da carreira médica hospitalar, na sequência de concurso institucional interno geral de provimento para um lugar na categoria de chefe de serviço de patologia clínica da carreira médica hospitalar, considerando-se simultaneamente desligada da anterior situação desde a data da aceitação do novo lugar.(Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Março de 2007. - A Vogal Executiva do Conselho de Administração, Rosa Maria Paço Salgueira.

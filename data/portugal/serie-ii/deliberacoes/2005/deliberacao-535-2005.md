@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,9 +130,9 @@ O curso de mestrado em Antropologia, Multiculturalismo e Identidades visa fornec
 
 Coordenação científica
 
-1 - O mestrado será coordenado pela comissão de mestrado e pelo coordenador científico, que é o Prof. Doutor Miguel Vale de Almeida. Compete ao coordenador científico coordenar as actividades lectivas e tutoriais em conjunto com a comissão de mestrado, bem como propor os júris das provas de mestrado, depois de ouvidos os respectivos orientadores.
+1 - O mestrado será coordenado pela comissão de mestrado e pelo coordenador científico, que é o Prof. Doutor [nome]. Compete ao coordenador científico coordenar as actividades lectivas e tutoriais em conjunto com a comissão de mestrado, bem como propor os júris das provas de mestrado, depois de ouvidos os respectivos orientadores.
 
-2 - Integram a comissão de mestrado os Profs. Doutores Clara Carvalho e Miguel Vale de Almeida.
+2 - Integram a comissão de mestrado os Profs. Doutores [nome].
 
 Compete à comissão de mestrado coadjuvar o coordenador científico e organizar e coordenar o curso, designadamente no que se refere a:
 
@@ -148,7 +150,7 @@ Estrutura curricular e plano de estudos
 
 A estrutura curricular prevê a existência de quatro grupos de cadeiras e dois seminários:
 
-a) Cadeiras de enquadramento genérico - com a finalidade de formar o aluno nos grandes problemas teóricos que confrontam a área de especialidade dos estudos sobre Multiculturalismo e Identidades, a cadeira Teoria Antropológica: Multiculturalismo e Identidades e Colonialismo e Pós-Colonialismo;
+a) Cadeiras de enquadramento genérico - com a finalidade de formar o aluno nos grandes problemas teóricos que confrontam a área de especialidade dos estudos sobre Multiculturalismo e Identidades, a cadeira Teoria Antropológica: [nome];
 
 b) Cadeira de formação metodológica - com a finalidade de formar o aluno nos grandes problemas metodológicos com que se confrontará quer ao longo da parte lectiva do curso quer durante a investigação conducente à redacção de uma dissertação de mestrado, a cadeira Estratégias Metodológicas;
 
@@ -372,7 +374,7 @@ O curso de mestrado iniciará o seu funcionamento no ano lectivo 2005-2006, de a
 
 Teoria Antropológica: Multiculturalismo e Identidades ... 2 ... 30
 
-Colonialismo e Pós-Colonialismo ... 2 ... 30
+[nome] e [nome] ... 2 ... 30
 
 Poder e Conhecimento ... 2 ... 30
 

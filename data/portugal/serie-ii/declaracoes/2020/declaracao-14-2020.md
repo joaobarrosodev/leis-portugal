@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 14/2020
 
-Declara-se que o Senhor Prof. Doutor Licínio Lopes Martins eleito pela Assembleia da República para membro, suplente, do Conselho Superior dos Tribunais Administrativos e Fiscais, apresentou, em 12 de dezembro de 2019, declaração escrita de renúncia às suas funções, que não depende de aceitação e produz efeitos imediatamente, da qual este Conselho tomou conhecimento na sessão de 20 de janeiro de 2020.
+Declara-se que o Senhor Prof. Doutor [nome] eleito pela Assembleia da República para membro, suplente, do Conselho Superior dos Tribunais Administrativos e Fiscais, apresentou, em 12 de dezembro de 2019, declaração escrita de renúncia às suas funções, que não depende de aceitação e produz efeitos imediatamente, da qual este Conselho tomou conhecimento na sessão de 20 de janeiro de 2020.
 
 23 de janeiro de 2020. - A Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, Dulce Manuel da Conceição Neto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,23 +100,23 @@ Deliberação n.º 1471/2000. - Por deliberações de 2 e de 20 de Outubro de 20
 
 Categoria de técnico superior de 2.ª classe de serviço social:
 
-Sónia Catarina da Costa Coutinho de Sousa - com efeitos desde 20 de Janeiro de 2000.
+[nome] - com efeitos desde 20 de Janeiro de 2000.
 
-Anabela das Neves Moreira Dengucho - com efeitos desde 27 de Março de 2000.
+[nome] - com efeitos desde 27 de Março de 2000.
 
-Marta Maria Jerónimo Toscano Neto - com efeitos desde 27 de Março de 2000.
+[nome] - com efeitos desde 27 de Março de 2000.
 
-Silvina Maria Bernardino Ribeiro Menezes da Silva - com efeitos desde 27 de Março de 2000.
+[nome] - com efeitos desde 27 de Março de 2000.
 
-Maria Filomena Oliveira Matias Bernardes - com efeitos desde 8 de Abril de 2000.
+[nome] - com efeitos desde 8 de Abril de 2000.
 
-Cristina Maria Mendes Simões Sebastião - com efeitos desde 15 de Outubro de 2000.
+[nome] - com efeitos desde 15 de Outubro de 2000.
 
 Categoria de assistente administrativo:
 
-Paula Alexandra Dinis Ribeiro Marques de Campos Pleno - com efeitos desde 11 de Abril de 2000.
+[nome] - com efeitos desde 11 de Abril de 2000.
 
-Paula Cristina Marques da Silva Gama - com efeitos desde 11 de Abril de 2000.
+[nome] - com efeitos desde 11 de Abril de 2000.
 
 (Isentas de visto do Tribunal de Contas.)
 

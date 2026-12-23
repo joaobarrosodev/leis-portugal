@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 338/2006 - AP. - Por deliberação do conselho de administração de 3 de Fevereiro de 2006:
 
-Maria Luísa Ribeiro da Costa Martins, assistente administrativa da carreira administrativa do quadro de pessoal do Hospital Distrital de Chaves - nomeada mediante concurso, por urgente conveniência de serviço, a partir de 1 de Fevereiro de 2006, no lugar de assistente administrativa principal, da mesma carreira e quadro, sendo exonerada da categoria anterior a partir da data da aceitação do referido lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa da carreira administrativa do quadro de pessoal do Hospital Distrital de Chaves - nomeada mediante concurso, por urgente conveniência de serviço, a partir de 1 de Fevereiro de 2006, no lugar de assistente administrativa principal, da mesma carreira e quadro, sendo exonerada da categoria anterior a partir da data da aceitação do referido lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 8 de Fevereiro de 2006. - O Presidente do Conselho de Administração, Amílcar Salomão Pires Salgado.

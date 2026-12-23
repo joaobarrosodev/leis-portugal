@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 85/2023
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 1301/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1301-2023-206269641), no Diário da República, 2.ª série, n.º 13, de 18 de janeiro de 2023, relativamente ao nome que consta na assinatura do presidente, retifica-se que onde se lê «Feliciano Dias Castro» deve ler-se «Germano Francisco Pires Batista».
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 1301/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1301-2023-206269641), no Diário da República, 2.ª série, n.º 13, de 18 de janeiro de 2023, relativamente ao nome que consta na assinatura do presidente, retifica-se que onde se lê «[nome]» deve ler-se «Germano Francisco Pires Batista».
 
 18 de janeiro de 2023. - O Presidente da União das Freguesias de Montalegre e Padroso, Germano Francisco Pires Batista.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 943/2003 - AP. - Por despacho do Secretário de Estado Adjunto do Ministro da Saúde de 11 de Junho de 2003:
 
-Ana Maria Escoval da Silva - autorizada a continuação da equiparação a bolseiro pelo período de seis meses, com dispensa total do exercício de funções, nos termos do artigo 3.º do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, com efeitos a 1 de Junho de 2003, à administradora hospitalar do quadro de pessoal do Centro Hospitalar de Coimbra.
+[nome] - autorizada a continuação da equiparação a bolseiro pelo período de seis meses, com dispensa total do exercício de funções, nos termos do artigo 3.º do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, com efeitos a 1 de Junho de 2003, à administradora hospitalar do quadro de pessoal do Centro Hospitalar de Coimbra.
 
 11 de Julho de 2003. - O Director do Serviço de Pessoal, João Tomé Fèteira.

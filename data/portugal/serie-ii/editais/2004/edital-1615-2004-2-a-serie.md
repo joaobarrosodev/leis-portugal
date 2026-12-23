@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,19 +144,19 @@ g) Curriculum vitae e outros elementos que o interessado julgue constituir motiv
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - Lucília Maria Costa Valente, professora associada.
+Presidente - [nome], professora associada.
 
 Vogais efectivos:
 
-Laureano Martins Carreira, professor auxiliar convidado.
+[nome], professor auxiliar convidado.
 
-Isabel Maria Gonçalves Bezelga, assistente.
+[nome], assistente.
 
 Vogais suplentes:
 
-Luís Filipe Santos Varela, professor auxiliar convidado.
+[nome], professor auxiliar convidado.
 
-Tiago Manuel Mora Porteiro, assistente.
+[nome], assistente.
 
 9 - A lista dos candidatos admitidos e a lista de classificação final será afixada nos seguintes locais:
 

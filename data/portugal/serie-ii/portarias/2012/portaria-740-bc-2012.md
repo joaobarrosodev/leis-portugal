@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Portaria n.º 740-BC/2012
 
-A Anta da Serrinha integra o património megalítico do concelho de Monforte, inserindo-se globalmente nas características do Megalitismo do Norte Alentejano. O Megalitismo funerário ortostático constitui evidência das primeiras sociedades camponesas em toda a Europa Ocidental, sendo particularmente representativo o conjunto de sepulcros ainda conservados no Alentejo, integráveis genericamente no 4.º e 3.º milénios a.C. A Anta da Serrinha foi identificada na primeira década do século XX, estando referenciada na obra de Georg e Vera Leisner. Este sepulcro pré-histórico corresponde a um monumento megalítico de câmara poligonal e possível corredor. Entre a câmara e o corredor encontra-se uma grande laje com covinhas, provável tampa de corredor.
+A Anta da Serrinha integra o património megalítico do concelho de Monforte, inserindo-se globalmente nas características do [nome]. O Megalitismo funerário ortostático constitui evidência das primeiras sociedades camponesas em toda a Europa Ocidental, sendo particularmente representativo o conjunto de sepulcros ainda conservados no Alentejo, integráveis genericamente no 4.º e 3.º milénios a.C. A Anta da Serrinha foi identificada na primeira década do século XX, estando referenciada na obra de [nome]. Este sepulcro pré-histórico corresponde a um monumento megalítico de câmara poligonal e possível corredor. Entre a câmara e o corredor encontra-se uma grande laje com covinhas, provável tampa de corredor.
 
 A classificação da Anta da Serrinha reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: a importância do bem do ponto de vista da investigação histórica e científica e a conceção arquitetónica, urbanística e paisagística.
 

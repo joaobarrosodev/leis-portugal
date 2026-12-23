@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Aviso (extrato) n.º 6065/2025/2
 
-Por despacho de 13.01.2025, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. Veríssimo Milhazes:
+Por despacho de 13.01.2025, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. [nome]:
 
-Nuno Miguel da Silva Lopes, Guarda Principal, Jorge Manuel Viana Ribeiro Martins Forte, Cabo, do mapa de pessoal da Guarda Nacional Republicana, Márcio Leonel Guedes Pereira, Segurança, Rui Miguel Mesquita Gonçalves, Segurança, Bruno Filipe Rodrigues Lameirão, Assistente Operacional, do mapa de pessoal da Polícia Judiciária, Marisa Dolores Carreira Moreira, Chefe, Dennis António Rodrigues Viegas, Agente Principal, Fábio Miguel Silva Fernandes, Agente Principal, Susana Cláudia Brito Mendes, Agente Principal, Pedro Miguel Fernandes Antunes Tinoco Palha, Agente, do mapa de pessoal da Polícia de Segurança Pública, Ema Filipa Coias Gomes, Técnica Superior, do mapa de pessoal dos Serviços Municipalizados de Sintra, Carla Filipa dos Santos Rocha, Assistente Técnica, do mapa de pessoal da Direção Geral de Reinserção e Serviços Prisionais, Pedro Dinis Lopes André, Técnico Superior, do mapa de pessoal da Agência para o Desenvolvimento e Coesão I. P., Inês Magalhães Castela, Técnica Superior, do mapa de pessoal da Câmara Municipal de Silves, Rui Filipe Mesquita Belchior, Técnico Superior, do mapa de pessoal da Secretaria Geral da Presidência do Conselho de Ministros, Miguel André Rodrigues Gamito, Especialista de Sistemas e Tecnologias de Informação, do mapa de pessoal da Câmara Municipal de Albufeira, Marco Manuel Gonçalves Borges, Sargento-Ajudante, do mapa de pessoal do Exército Português, Gabriela Meurer Lemes, Técnica Superior, do mapa de pessoal dos Serviços Municipalizados de Água e Saneamento de Almada, Inês Teixeira Bem-Haja, Técnica Superior, do mapa de pessoal da Câmara Municipal de Vila Nova de Gaia, Paulo Manuel Pereira Nunes, Subchefe de 2.ª Classe de Bombeiros Sapadores da Câmara Municipal de Lisboa.
+[nome], Guarda Principal, [nome], Cabo, do mapa de pessoal da Guarda Nacional Republicana, [nome], Segurança, [nome], Segurança, [nome], Assistente Operacional, do mapa de pessoal da Polícia Judiciária, [nome], Chefe, [nome], Agente Principal, [nome], Agente Principal, [nome], Agente Principal, [nome], Agente, do mapa de pessoal da Polícia de Segurança Pública, [nome], Técnica Superior, do mapa de pessoal dos Serviços Municipalizados de Sintra, [nome], Assistente Técnica, do mapa de pessoal da Direção Geral de Reinserção e Serviços Prisionais, [nome], Técnico Superior, do mapa de pessoal da Agência para o Desenvolvimento e Coesão I. P., [nome], Técnica Superior, do mapa de pessoal da Câmara Municipal de Silves, [nome], Técnico Superior, do mapa de pessoal da Secretaria Geral da Presidência do Conselho de Ministros, [nome], Especialista de Sistemas e Tecnologias de Informação, do mapa de pessoal da Câmara Municipal de Albufeira, [nome], Sargento-Ajudante, do mapa de pessoal do Exército Português, [nome], Técnica Superior, do mapa de pessoal dos Serviços Municipalizados de Água e Saneamento de Almada, [nome], Técnica Superior, do mapa de pessoal da Câmara Municipal de Vila Nova de Gaia, [nome], Subchefe de 2.ª Classe de Bombeiros Sapadores da Câmara Municipal de Lisboa.
 
 São designados para frequentar, em regime de comissão de serviço, o 6.º Curso de Formação de Especialista de Polícia Científica, após aprovação em procedimento concursal comum de ingresso com vista à admissão de candidatos ao Curso de Formação de Especialista de Polícia Científica do mapa de pessoal de Polícia Judiciária, nos termos da alínea b), do n.º 1 do artigo 9.º da Lei Geral do Trabalho em Funções Públicas aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, conjugado com a alínea c), do n.º 1, do artigo 4.º da referida [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a partir de 17 de fevereiro de 2025.
 

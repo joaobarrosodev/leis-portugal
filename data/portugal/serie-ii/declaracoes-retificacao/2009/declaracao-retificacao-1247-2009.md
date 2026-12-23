@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1247/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª Série, n.º 8, de 13 de Janeiro de 2009, a p. 1373, a indicação da especialidade científica em que se insere a prova para obtenção do grau de doutor requerida pela Mestre Ana Maria da Conceição Maduro Soares de Oliveira, rectifica-se que onde se lê "Pedagogia e Educação Intercultural" deve ler-se "Educação Intercultural".
+Por ter sido publicado com inexactidão no Diário da República, 2.ª Série, n.º 8, de 13 de Janeiro de 2009, a p. 1373, a indicação da especialidade científica em que se insere a prova para obtenção do grau de doutor requerida pela Mestre [nome], rectifica-se que onde se lê "Pedagogia e Educação Intercultural" deve ler-se "Educação Intercultural".
 
 14 de Abril de 2009. - O Reitor, Carlos António Alves dos Reis.
 

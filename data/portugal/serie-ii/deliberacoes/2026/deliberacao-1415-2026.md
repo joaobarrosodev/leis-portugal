@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1204380986:por
 title: Deliberação n.º 1415/2026
 short_title: null
-summary: Cessação, a pedido, da designação de Francisco Eduardo Durão Carreiro, em regime de substituição, no cargo de diretor
-  executivo de nível 1 do Centro de Educação e Desenvolvimento de Santa Catarina.
+summary: Cessação, a pedido, da designação de [nome], em regime de substituição, no cargo de diretor executivo de nível 1
+  do Centro de Educação e Desenvolvimento de Santa Catarina.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1415/2026
 
-Por deliberação de 27 de agosto de 2026, o Conselho Diretivo da Casa Pia de Lisboa, I. P., ao abrigo do disposto no n.º 6 do artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, determinou, a pedido do interessado, a cessação da designação, em regime de substituição, de Francisco Eduardo Durão Carreiro no cargo de diretor executivo de nível 1 do Centro de Educação e Desenvolvimento de Santa Catarina, conferida pela [Deliberação n.º 729/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/729-2026-1138561673), de 26 de junho. A cessação produz efeitos a partir de 15 de setembro de 2026.
+Por deliberação de 27 de agosto de 2026, o Conselho Diretivo da Casa Pia de Lisboa, I. P., ao abrigo do disposto no n.º 6 do artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, determinou, a pedido do interessado, a cessação da designação, em regime de substituição, de [nome] no cargo de diretor executivo de nível 1 do Centro de Educação e Desenvolvimento de Santa Catarina, conferida pela [Deliberação n.º 729/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/729-2026-1138561673), de 26 de junho. A cessação produz efeitos a partir de 15 de setembro de 2026.
 
 4 de dezembro de 2026. - A Diretora da Unidade de Desenvolvimento do Potencial Humano, Maria João Martins Ferreira.
 

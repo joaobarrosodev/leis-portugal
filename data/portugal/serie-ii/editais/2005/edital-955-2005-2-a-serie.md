@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,13 +172,13 @@ Presidente - Mestre Paulo Jorge Morais Alexandre, professor adjunto e presidente
 
 Vogais efectivos:
 
-Prof.ª Doutora Maria João Reis e Sousa de Matos, professora-coordenadora da Escola Superior de Teatro e Cinema.
+Prof.ª [nome], professora-coordenadora da Escola Superior de Teatro e Cinema.
 
-Prof. José Pedro Micael Franco Caiado, professor-adjunto da Escola Superior de Teatro e Cinema.
+Prof. [nome], professor-adjunto da Escola Superior de Teatro e Cinema.
 
-Prof. Gil Mendo Valente Branco, professor-coordenador da Escola Superior de Dança de Lisboa.
+Prof. [nome], professor-coordenador da Escola Superior de Dança de Lisboa.
 
-Vogal suplente - Prof. José Valentim da Silva Lemos, professor-adjunto da Escola Superior de Teatro e Cinema.
+Vogal suplente - Prof. [nome], professor-adjunto da Escola Superior de Teatro e Cinema.
 
 12 - O presidente do júri será substituído, na sua falta ou impedimento, pelo 1.º vogal efectivo.
 

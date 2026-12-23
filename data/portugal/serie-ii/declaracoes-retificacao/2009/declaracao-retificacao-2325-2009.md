@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2591219:por
 title: Declaração de Rectificação n.º 2325/2009
 short_title: null
-summary: Rectificação do despacho (extracto) n.º 19185/2009, relativo à nomeação da escrivã auxiliar Maria Natalina Rodrigues
-  Ramalho como secretária de inspecção do Conselho dos Oficiais de Justiça
+summary: Rectificação do despacho (extracto) n.º 19185/2009, relativo à nomeação da escrivã auxiliar [nome] como secretária
+  de inspecção do Conselho dos Oficiais de Justiça
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ Declaração de rectificação n.º 2325/2009
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª Serie, n.º 160 de 19.08.09 o Despacho (extracto) N.º 19185/2009, Pág. 33786, rectifica-se que:
 
-Onde se lê "[...] Maria Natália Rodrigues Ramalho[...]".
+Onde se lê "[...] [nome][...]".
 
-Deve ler-se: "[...] Maria Natalina Rodrigues Ramalho[...]
+Deve ler-se: "[...] [nome][...]
 
 26 de Agosto de 2009. - A Directora de Serviços, Helena Almeida.
 

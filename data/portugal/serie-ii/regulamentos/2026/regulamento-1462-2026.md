@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -337,7 +339,7 @@ d) Medalha de Mérito e Dedicação.
 
 ###### Artigo 9.º — Aquisição de “Capacete de Cristal”
 
-A Câmara Municipal aprova anualmente a aquisição de “Capacete de Cristal”, para o prémio “Bombeiro de Mérito - Comandante do Quadro de Honra Dr. Eduardo Agostinho e Estagiário de Mérito, atribuído pela Associação Humanitária de Bombeiros Voluntários de Rio Maior de acordo com o seu regulamento, até final do mês de outubro do ano a que respeita.
+A Câmara Municipal aprova anualmente a aquisição de “Capacete de Cristal”, para o prémio “Bombeiro de Mérito - Comandante do Quadro de Honra Dr. [nome] de Mérito, atribuído pela Associação Humanitária de Bombeiros Voluntários de Rio Maior de acordo com o seu regulamento, até final do mês de outubro do ano a que respeita.
 
 ###### Artigo 10.º — Cumulação com Outros Benefícios
 

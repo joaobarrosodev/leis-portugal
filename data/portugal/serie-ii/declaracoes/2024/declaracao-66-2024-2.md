@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:886474144:por
 title: Declaração n.º 66/2024/2
 short_title: null
-summary: Eleição da Dr.ª Maria Gabriela Gonçalves da Cunha como representante dos juízes de paz para o Conselho dos Julgados
-  de Paz.
+summary: Eleição da Dr.ª [nome] como representante dos juízes de paz para o Conselho dos Julgados de Paz.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Nos termos da norma contida na al. f), do n.º 2 do artigo 65.º da Lei dos Julgados de Paz, aprovada pela [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, na redação conferida pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho, os juízes de paz elegem um representante para o Conselho dos Julgados de Paz.
 
-Assim, para efeitos do cumprimento do disposto na norma supra referida, dá-se público conhecimento que a Sr.ª Dr.ª Maria Gabriela Gonçalves da Cunha foi eleita no passado dia 6 de junho para o Conselho dos Julgados de Paz, nos termos do n.º 7 da Deliberação n.º 31/2013, de 3 de outubro.
+Assim, para efeitos do cumprimento do disposto na norma supra referida, dá-se público conhecimento que a Sr.ª Dr.ª [nome] foi eleita no passado dia 6 de junho para o Conselho dos Julgados de Paz, nos termos do n.º 7 da Deliberação n.º 31/2013, de 3 de outubro.
 
 21 de agosto de 2024. - O Presidente do Conselho dos Julgados de Paz, Vítor Gomes.
 

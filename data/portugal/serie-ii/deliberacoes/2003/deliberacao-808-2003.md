@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ A aprovação na parte lectiva do mestrado, incluindo todas as disciplinas de fo
 
 Coordenação
 
-O mestrado será coordenado por uma comissão científica, constituída pela Prof.ª Doutora Isabel Salavisa Lança, pelo Prof. Doutor José Maria Castro Caldas e pela. Prof.ª Doutora Maria Eduarda Barroso Gonçalves. Terá como coordenadora científica a Prof.ª Doutora Isabel Salavisa Lança.
+O mestrado será coordenado por uma comissão científica, constituída pela Prof.ª [nome], pelo Prof. [nome] e pela. Prof.ª [nome]. Terá como coordenadora científica a Prof.ª [nome].
 
 1 - Compete à comissão científica do mestrado:
 

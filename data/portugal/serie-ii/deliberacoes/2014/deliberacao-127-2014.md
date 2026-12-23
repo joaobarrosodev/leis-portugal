@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2017986:por
 title: Deliberação n.º 127/2014
 short_title: null
-summary: Autorização da redução do horário semanal de trabalho do médico Ismael do Nascimento Pereira da Mota
+summary: Autorização da redução do horário semanal de trabalho do médico [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Entre o Douro e Vouga, E. P. E., de 24 de abril de 2013:
 
-Ismael do Nascimento Pereira da Mota, Assistente Graduado de Ginecologia/Obstetrícia, do mapa de pessoal do Centro Hospitalar de Entre o Douro e Vouga, E. P. E. - unidade de Santa Maria da Feira - autorizada a redução do seu horário semanal de trabalho (de 37 horas para 36 horas), ao abrigo do disposto na alínea c) do n.º 2 do artigo 5 do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430), de 31 de dezembro.
+[nome], Assistente Graduado de Ginecologia/Obstetrícia, do mapa de pessoal do Centro Hospitalar de Entre o Douro e Vouga, E. P. E. - unidade de Santa Maria da Feira - autorizada a redução do seu horário semanal de trabalho (de 37 horas para 36 horas), ao abrigo do disposto na alínea c) do n.º 2 do artigo 5 do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430), de 31 de dezembro.
 
 16 de dezembro de 2013. - O Presidente do Conselho de Administração, Fernando Silva.
 

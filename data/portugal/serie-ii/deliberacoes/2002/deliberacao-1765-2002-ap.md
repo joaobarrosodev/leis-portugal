@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1765/2002 - AP. - Por deliberação do conselho de administração deste Hospital de 5 de Junho de 2002 e por deliberação do conselho de administração do Hospital de São Marcos de 10 de Julho de 2002:
 
-Cristina Paula Silva Oliveira, técnica de 1.ª classe de análises clínicas e saúde pública do Hospital de São Marcos, Braga - autorizada a renovação da acumulação de funções neste Hospital, em regime de doze horas semanais. (Não carece de visto do Tribunal de Contas.)
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública do Hospital de São Marcos, Braga - autorizada a renovação da acumulação de funções neste Hospital, em regime de doze horas semanais. (Não carece de visto do Tribunal de Contas.)
 
 24 de Julho de 2002. - A Chefe de Repartição do Serviço de Pessoal, Maria Helena Pedroso Carvalho Larguesa.

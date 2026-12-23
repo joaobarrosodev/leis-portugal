@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:854050543:por
 title: Deliberação n.º 284/2024
 short_title: null
-summary: Designação de Rita Alexandra Rebelo Alves Botelho no cargo de chefe da Equipa de Verificação de Incapacidades Permanentes,
-  da Unidade de Prestações, do Centro Distrital de Lisboa.
+summary: Designação de [nome] no cargo de chefe da Equipa de Verificação de Incapacidades Permanentes, da Unidade de Prestações,
+  do Centro Distrital de Lisboa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 O Conselho Diretivo deliberou, em 7 de dezembro de 2023, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, artigo 27.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar, em regime de substituição, a seguinte trabalhadora do mapa de pessoal do ISS, I. P., que detém a competência técnica e aptidão para o exercício das referidas funções, conforme evidencia a respetiva nota curricular, anexa à presente deliberação:
 
-Rita Alexandra Rebelo Alves Botelho, no cargo de Chefe de Equipa de Verificação de Incapacidades Permanentes, da Unidade de Prestações, do Centro Distrital de Lisboa.
+[nome], no cargo de Chefe de Equipa de Verificação de Incapacidades Permanentes, da Unidade de Prestações, do Centro Distrital de Lisboa.
 
 A presente Deliberação produz efeitos imediatos.
 
@@ -101,12 +103,6 @@ A presente Deliberação produz efeitos imediatos.
 
 Nota Curricular
 
-Rita Alexandra Rebelo Alves Botelho, Licenciada em Design de Comunicação, pela Faculdade de Tecnologias e Artes de Lisboa, é técnica superior do Instituto da Segurança Social, I. P.
-
-De setembro de 2018 a março de 2021, desempenhou funções administrativas como colaboradora externa, no Centro Distrital de Lisboa, na Unidade de Prestações.
-
-Ingressou a 5 de abril de 2021, no ISS, no Centro Distrital de Lisboa, na Unidade de Prestações, na carreira de Assistente Técnico, no Núcleo de Verificação de Incapacidades Permanentes. A 23 de maio de 2022, foi nomeada em regime de substituição no cargo de Chefe de Equipa de Verificação de Incapacidades Permanentes, da Unidade de Prestações, do Centro Distrital de Lisboa.
-
-De 1 de abril de 2023 a 10 de novembro de 2023, concluiu com sucesso o período experimental de função, na carreira de técnico superior no Instituto da Segurança Social, I. P., no Centro Distrital de Lisboa, na Unidade de Prestações, na categoria de técnico superior, no Núcleo de Verificação de Incapacidades Permanentes.
+[…]
 
 317354164

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1463/2000 - AP. - Por deliberação do Conselho de Administração do Centro de 6 de Junho de 2000:
 
-António João Mendes Moreira e Artur Jorge Ascenço Simões, enfermeiros especialistas, nível II do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 6 de Junho de 2000, pelo período de dois meses.
+[nome], enfermeiros especialistas, nível II do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 6 de Junho de 2000, pelo período de dois meses.
 
-Alda Mendes Peça, Alice Paula da Cunha, Fernando Manuel Pereira Pais, Judite Maria Ferreira Silva, Luís Manuel das Neves Veloso, Margarida Paula Arroteia Afonso, Maria da Conceição Jasmins Pereira Lopes dos Santos e Rodrigo Octávio da Mata Nunes, enfermeiros graduados, nível I, do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 6 de Junho de 2000, pelo período de dois meses.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros graduados, nível I, do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 6 de Junho de 2000, pelo período de dois meses.
 
-Carla Patrícia Arribança Rato, Dora Isabel Matias Guímaro, Raquel Sofia Macieira Nogueira e Paula Manuela Pires Marques Miguel Batista, enfermeiros, nível I, do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 6 de Junho de 2000, pelo período de dois meses.
+[nome], [nome], [nome], enfermeiros, nível I, do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 6 de Junho de 2000, pelo período de dois meses.
 
-António José Alves Magalhães, Cláudia Loureiro dos Santos, Helena Martins Duarte da Conceição, Maria Odete Godinho Borges, Maria Sofia Costa Carneirinho, Marlene João Soares Bernardes, enfermeiros, nível I, em regime de CAP neste Centro - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 6 de Junho de 2000, pelo período de dois meses.
+[nome], [nome], [nome], [nome], [nome], [nome], enfermeiros, nível I, em regime de CAP neste Centro - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 6 de Junho de 2000, pelo período de dois meses.
 
 13 de Julho de 2000. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

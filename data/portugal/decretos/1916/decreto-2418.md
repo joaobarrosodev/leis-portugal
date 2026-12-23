@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2418-1916-266590
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2418-1916-266590
+  content_url: https://files.diariodarepublica.pt/1s/1916/06/10800/05220522.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:22:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 178c919d7547f4e2f38f143766b04fcdaad2389e199bc7a838be8d78349a68b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:22:14Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2418
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/10800/05220522.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/10800/05220522.pdf)
+
+Atendendo ao que me representaram os Ministros do Interior e da Guerra e usando da autorização concedida pelas leis n.º 343, de 2 de Setembro de 1915, e n.º 491 de 12 de Março de 1916, hei por bem decretar o seguinte:
+
+Artigo 1.º Os alferes médicos milicianos, promovidos nos fermos dos decretos n.º 2:345, de 20 de Abril, e n.º 2:367, de 4 de Maio do corrente ano, são obrigados a apresentarem-se nos quartéis generais das divisões onde foram inspeccionados no prazo de. dez dias, a contar da data da publicação do decreto da sua promoção ou nomeação em Ordem do Exército.
+
+Art. 2.º Em seguida à sua apresentação serão licenciados os que não estiverem incluídos nas relações que serão enviadas aos respectivos quartéis generais pela Secretaria da Guerra, para receberem instrução imediata.
+
+Art, 3.º A instrução determinada pelo § 2.º do artigo 3.º do decreto n.º 2:367, de 4 de Maio corrente, será feita por turnos. '
+
+Art. 4.º As nomeações para o primeiro turno são feitas per escala, começando pelos primeiros promovidos e nomeados, exceptuando os que tiverem provado serem únicos clínicos nas localidades ou áreas de partidos, sem possibilidade de serem substitaidos por outros médicos do mesmo concelho.
+
+Art. 5.º Nos quartéis generais das divisões respectivas serão elaboradas relações dos oficiais médicos que estiverem nas condições do artigo antecedente, em vista dos documentos comprovativos que lhes serão enviados pelas respectivas autoridades civis, trabalho que deverá ser efectuado rápidamente, de forma a ser enviado à 5.º Repartição da 2.º Direcção (feral no prazo máximo de oito dias, a contar da publicação dêste decreto no Diário do Govêrno..
+
+Art. 6.º Instruído o primeiro turno, as nomeações para, a instrução continuarão a fazer-se como preceitua a primeira parte do artigo 4.º, devendo ser ministrada, sem interrupção, até que esteja completa a de todos os milicianos promovidos.
+
+Art. 7.º As funções dos dispensados do primeiro turno de instrução, por estarem nas condições preceituadas pelo artigo 4.º, segunda parte, serão exercidas, durante o período de instrução dos proprietários dos respectivos lugares, por os que já a tenham recebido que se oferecerem para os desempenhar ou forem nomeados por escala para êste fim, até onde o permitir o número instruído no supracitado turno.
+
+Art. 8.º No caso de não chegarem para efectuar todas as substituições necessárias os já instruídos, proceder-se há como fica preceitnado para o primeiro turno na seganda parte do artigo 4.º dêste decreto.
+
+Art. 9.º Os oficiais médicos milicianos destacados para êste serviço, oferecidos ou nomeados por escala, receberão todos os vencimentos e abonos como se estivessem em serviço militar nas localidades das suas residências on fora delas.
+
+Art. 10.º Este decreto entra imediatamente em vigor. Os Ministros do Interior e da Guerra assim o tenham entendido e façam executar, Paços do (Glovêrno da República, 1 de Junho de 1916. — Bernardino Machado — Brás Mousinho de Albuquerque — Jose Mendes Ribeiro Norton de Matos.
+
+rem Dr rermonam,

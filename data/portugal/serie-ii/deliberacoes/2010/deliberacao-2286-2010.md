@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:851184:por
 title: Deliberação n.º 2286/2010
 short_title: null
-summary: 20.ª Deliberação da Secção Permanente de Coordenação Estatística relativa à actualização da Norma ISO Alpha 2 para
-  utilização no âmbito do Sistema Estatístico Nacional
+summary: 20.ª Deliberação da Secção Permanente de Coordenação Estatística relativa à actualização da Norma [nome] 2 para utilização
+  no âmbito do Sistema Estatístico Nacional
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 20.ª Deliberação da Secção Permanente de Coordenação Estatística
 
-Actualização da Norma ISO Alpha 2 para utilização no âmbito do Sistema Estatístico Nacional
+[nome] 2 para utilização no âmbito do Sistema Estatístico Nacional
 
-Considerando que a Nomenclatura de Países - "Norma ISO Alpha 2" foi aprovada para utilização no Sistema Estatístico Nacional (SEN) pela 198.ª Deliberação do CSE e divulgada por publicação no Diário da República (D.R. n.º 280/2000,de 5 Dez., 2.ª série).
+Considerando que a Nomenclatura de Países - "Norma [nome] 2" foi aprovada para utilização no Sistema Estatístico Nacional (SEN) pela 198.ª Deliberação do CSE e divulgada por publicação no Diário da República (D.R. n.º 280/2000,de 5 Dez., 2.ª série).
 
 Considerando que a nível internacional a responsabilidade de efectuar alterações a esta Nomenclatura é assegurada pela International Standard Organization (ISO), sendo necessário proceder posteriormente às respectivas actualizações para adopção pelo SEN.
 
@@ -104,7 +106,7 @@ Considerando que das referidas actualizações deverá, na sequência da sua apr
 
 A Secção Permanente de Coordenação Estatística, nos termos das suas competências previstas no n.º 2 do anexo B da 2.ª|2008 Deliberação do CSE, do mecanismo previsto no artigo 24.º do Regulamento Interno do Conselho e respeitando ainda a sua 1.ª|2008 Deliberação, delibera:
 
-a) Aprovar, com efeitos a 1 de Janeiro de 2011, as seguintes alterações a introduzir à Nomenclatura de Países - Norma ISO Alpha 2:
+a) Aprovar, com efeitos a 1 de Janeiro de 2011, as seguintes alterações a introduzir à Nomenclatura de Países - Norma [nome] 2:
 
 Alteração de Designação
 
@@ -112,7 +114,7 @@ Alteração de Designação
 
 b) Divulgar, nos termos da [Lei n.º 22/2008](https://diariodarepublica.pt/dr/detalhe/lei/22-2008-249237) de 13 de Maio e do Regulamento Interno do CSE, estas deliberações através de publicitação no Diário da República.
 
-A versão integral actualizada da Nomenclatura de Países - Norma ISO Alpha 2 ficará disponível no Portal de Estatísticas Oficiais do Instituto Nacional de Estatística em www.ine.pt, a partir de 1 de Janeiro de 2011.
+A versão integral actualizada da Nomenclatura de Países - Norma [nome] 2 ficará disponível no Portal de Estatísticas Oficiais do Instituto Nacional de Estatística em www.ine.pt, a partir de 1 de Janeiro de 2011.
 
 Lisboa, 15 de Novembro de 2010. - O Presidente da Secção, João Cadete de Matos. - A Secretária do CSE, Maria da Graça Fernandes Caeiro Bento.
 

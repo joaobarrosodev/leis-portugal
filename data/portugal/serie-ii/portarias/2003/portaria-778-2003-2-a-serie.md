@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,24 +86,24 @@ validation:
 
 Portaria n.º 778/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente os seguintes aspirantes da classe de fuzileiros em regime de contrato, que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, no artigo 56.º e na alínea a) do n.º 1 do artigo 60.º do mencionado Estatuto, a contar de 8 de Fevereiro de 2003, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto:
 
-9601901, Lázaro Emanuel dos Santos Montezo.
+[número], [nome].
 
-9602001, Ivo Miguel Romaneiro Pinto.
+[número], [nome].
 
-9602201, José Luís Filipe dos Reis.
+[número], [nome].
 
-9302201, Daniel da Cruz Neves.
+[número], [nome].
 
-9314199, Jorge Manuel David Rosa Reis.
+[número], [nome].
 
-9602601, Miguel Ângelo Martins Luís.
+[número], [nome].
 
-9602401, António José Baleiras Mendes.
+[número], [nome].
 
-9602701, João Filipe Coelho Gomes da Silva.
+[número], [nome].
 
-9602501, João Rui Morais Batista.
+[número], [nome].
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9303200, subtenente da classe de fuzileiros em regime de contrato André Filipe Castro Santos.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de fuzileiros em regime de contrato [nome].
 
 3 de Junho de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

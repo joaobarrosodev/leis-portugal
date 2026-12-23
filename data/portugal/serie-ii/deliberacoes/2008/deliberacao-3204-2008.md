@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2582878:por
 title: Deliberação n.º 3204/2008
 short_title: null
-summary: Regresso antecipado da licença sem vencimento de Hugo Filipe Martins Ferreira
+summary: Regresso antecipado da licença sem vencimento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 3204/2008
 
-Por deliberação do conselho de administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 15 de Outubro de 2008, foi autorizado o regresso antecipado da licença sem vencimento por um ano, ao abrigo do artigo 76.º, n.º 3, do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, do auxiliar de acção médica principal, do quadro de pessoal do ex-Hospital do Barlavento Algarvio, Hugo Filipe Martins Ferreira, com efeitos a 1 de Novembro de 2008. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 15 de Outubro de 2008, foi autorizado o regresso antecipado da licença sem vencimento por um ano, ao abrigo do artigo 76.º, n.º 3, do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, do auxiliar de acção médica principal, do quadro de pessoal do ex-Hospital do Barlavento Algarvio, [nome], com efeitos a 1 de Novembro de 2008. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Novembro de 2008. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.

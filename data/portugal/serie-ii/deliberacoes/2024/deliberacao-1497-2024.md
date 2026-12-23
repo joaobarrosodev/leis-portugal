@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:896585471:por
 title: Deliberação n.º 1497/2024
 short_title: null
-summary: Designação, em regime de comissão de serviço, da licenciada Helga Patrícia Fino da Silva Beirão Paulo, como diretora
-  do Departamento de Organização e Gestão de Pessoas.
+summary: Designação, em regime de comissão de serviço, da licenciada [nome], como diretora do Departamento de Organização
+  e Gestão de Pessoas.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,23 +97,17 @@ Considerando que os cargos de direção intermédia do 1.º grau são recrutados
 
 Considerando que o procedimento concursal para provimento do cargo de Diretor do Departamento de Organização e Gestão de Pessoas, aberto pelo [Aviso (extrato) n.º 9857/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/9857-2024-864253832), publicado no Diário da República, 2.ª série, n.º 90, de 09/05/2024, no Diário de Notícias em 14/05/2019, e na BEP com o código OE202405/0479 em 14/05/2024, se encontra concluído, tendo sido cumpridas todas as formalidades legais inerentes.
 
-Considerando que o Júri do procedimento concursal propôs que a licenciada Helga Patrícia Fino da Silva Beirão Paulo fosse nomeada para o cargo de Diretora do Departamento de Organização e Gestão de Pessoas por ter o perfil pretendido para prosseguir as atribuições e objetivos do serviço, conforme resultou da aplicação dos métodos de seleção e dos critérios de apreciação e ponderação fixados para o procedimento concursal, nos quais a candidata obteve elevada classificação, manifestando uma excelente capacidade de análise crítica e argumentativa no que se refere às situações que lhe foram apresentadas no âmbito das atividades funcionais a concurso, evidenciando ainda elevado interesse para o exercício das funções em causa, revelando excelente capacidade de comunicação oral, bem como variedade, profundidade e riqueza de experiência profissional em atividades relevantes, demonstrando, assim, ter o perfil mais adequado ao cargo e ao exercício de funções.
+Considerando que o Júri do procedimento concursal propôs que a licenciada [nome] fosse nomeada para o cargo de Diretora do Departamento de Organização e Gestão de Pessoas por ter o perfil pretendido para prosseguir as atribuições e objetivos do serviço, conforme resultou da aplicação dos métodos de seleção e dos critérios de apreciação e ponderação fixados para o procedimento concursal, nos quais a candidata obteve elevada classificação, manifestando uma excelente capacidade de análise crítica e argumentativa no que se refere às situações que lhe foram apresentadas no âmbito das atividades funcionais a concurso, evidenciando ainda elevado interesse para o exercício das funções em causa, revelando excelente capacidade de comunicação oral, bem como variedade, profundidade e riqueza de experiência profissional em atividades relevantes, demonstrando, assim, ter o perfil mais adequado ao cargo e ao exercício de funções.
 
-Considerando que a licenciada Helga Patrícia Fino da Silva Beirão Paulo reúne todos os requisitos legais de provimento.
+Considerando que a licenciada [nome] reúne todos os requisitos legais de provimento.
 
-Nos termos do disposto nos números 9 e 10 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo deliberou designar em regime de comissão de serviço, pelo período de 3 anos, com efeitos a 03 de outubro de 2024, a licenciada Helga Patrícia Fino da Silva Beirão Paulo, como Diretora do Departamento de Organização e Gestão de Pessoas (DOGP) do Instituto de Informática, I. P., cargo de direção intermédia de 1.º grau.
+Nos termos do disposto nos números 9 e 10 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo deliberou designar em regime de comissão de serviço, pelo período de 3 anos, com efeitos a 03 de outubro de 2024, a licenciada [nome], como Diretora do Departamento de Organização e Gestão de Pessoas (DOGP) do Instituto de Informática, I. P., cargo de direção intermédia de 1.º grau.
 
 Ao abrigo do n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a nomeada fica autorizada, querendo, a optar pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem.
 
 Nota curricular
 
-Helga Patrícia Fino da Silva Beirão Paulo, nascida em 27 de setembro de 1974. Licenciada em Auditoria, bacharelato em Contabilidade e Administração, pelo Instituto Superior de Contabilidade e Administração de Lisboa, curso de estudos superiores especializados em Auditoria e Revisão de Contas, pelo Instituto Politécnico Autónomo, qualificada com pós-graduação pelo Curso de Alta Direção em Administração Pública, pelo Instituto Superior de Ciências do Trabalho e da Empresa, presidente do 11.º Programa de Gestão e Liderança da AESE Business School.
-
-É técnica superior do mapa de pessoal do Instituto Nacional para a Reabilitação, I. P.
-
-É membro da Ordem dos Contabilistas Certificados.
-
-Iniciou funções na Administração Pública em 1996. De 28 de novembro de 2000 a 14 de maio de 2006, coordenou a Divisão de Gestão Financeira e Contabilidade e a Secção de Património e Economato do ex-Secretariado Nacional para a Reabilitação e Integração das Pessoas com Deficiência. De 15 de maio de 2006 a 30 de novembro de 2008, dirigiu a Divisão de Aprovisionamento da Câmara Municipal de Odivelas, substituindo o Diretor de Departamento de Gestão e Administração Geral nas suas ausências. De 01 de dezembro de 2008 a 21 de setembro de 2012, dirigiu a Unidade de Compras do Instituto da Segurança Social, I. P. De 13 de novembro de 2012 a 02 de abril de 2013, coordenou a Área Financeira e Administrativa do Departamento de Administração Geral do Instituto de Informática, I. P. Desde 03 de abril de 2013 até 30 de maio de 2021 foi coordenadora da Área de Organização do Departamento de Organização e Gestão de Pessoas do Instituto de Informática, I. P., com as responsabilidades de gestão administrativa, orçamental, financeira, patrimonial e de contratação pública. Desde 1 de junho de 2021 foi nomeada, em regime de substituição, Diretora do Departamento de Organização e Gestão de Pessoas do Instituto de Informática, I. P.
+[…]
 
 5 de novembro de 2024. - A Vice-Presidente do Conselho Diretivo do Instituto de Informática, I. P., Carla Sofia Sobral da Costa Coelho.
 

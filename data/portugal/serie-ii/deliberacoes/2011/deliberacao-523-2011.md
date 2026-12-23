@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 523/2011
 
-No cumprimento do n.º 5 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro, torna-se público que, através do meu Despacho n.º 1/2011-PC de 3 de Janeiro de 2011, no uso da possibilidade legal prevista no n.º 3 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18 de Setembro, na redacção vigente, e ratificado por deliberação tomada em reunião ordinária da Câmara Municipal do Cartaxo realizada no dia 11 Janeiro de 2011, com efeitos retroactivos a 1 de Janeiro de 2011, e em conformidade com o disposto no n.º 3 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro, na sua actual redacção, foi constituída a Equipa Multidisciplinar de Fiscalização, composta pelos seguintes elementos: Fernando Gabriel Damas Leitão, Fiscal Municipal Especialista; Nuno Álvaro Moita da Cunha, Fiscal Municipal de 1.ª Classe; Maria Elisabete Faustino Soares Ferreira, Assistente Técnica;
+No cumprimento do n.º 5 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro, torna-se público que, através do meu Despacho n.º 1/2011-PC de 3 de Janeiro de 2011, no uso da possibilidade legal prevista no n.º 3 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18 de Setembro, na redacção vigente, e ratificado por deliberação tomada em reunião ordinária da Câmara Municipal do Cartaxo realizada no dia 11 Janeiro de 2011, com efeitos retroactivos a 1 de Janeiro de 2011, e em conformidade com o disposto no n.º 3 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro, na sua actual redacção, foi constituída a Equipa Multidisciplinar de Fiscalização, composta pelos seguintes elementos: [nome], Fiscal Municipal Especialista; [nome], Fiscal Municipal de 1.ª Classe; [nome], Assistente Técnica;
 
 11 de Fevereiro de 2011. - O Presidente da Câmara, Paulo Alexandre Fernandes Varela Simões Caldas.
 

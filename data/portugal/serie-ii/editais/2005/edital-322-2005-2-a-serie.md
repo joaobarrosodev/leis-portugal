@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Edital n.º 322/2005 (2.ª série)
 
-Edital n.º 322/2005 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 18 de Janeiro de 2005, é dada sem efeito a suspensão da inscrição do Dr. António Horta (cédula profissional n.º 240-E), que consta do edital n.º 72/2005, publicado no Diário da República, 2.ª série, n.º 8, de 12 de Janeiro de 2005, tendo sido nesta data efectuados todos os averbamentos e comunicações.
+Edital n.º 322/2005 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 18 de Janeiro de 2005, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), que consta do edital n.º [número], publicado no Diário da República, 2.ª série, n.º 8, de 12 de Janeiro de 2005, tendo sido nesta data efectuados todos os averbamentos e comunicações.
 
 25 de Janeiro de 2005. - O Bastonário, Rogério Alves.

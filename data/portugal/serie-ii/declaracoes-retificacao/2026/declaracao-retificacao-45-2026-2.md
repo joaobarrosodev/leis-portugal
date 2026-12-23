@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos se declara que o [Despacho (extrato) n.º 13919/2025](ht
 
 Onde se lê:
 
-«comissão de serviço do licenciado Carlos Alberto Martins Meireles»
+«comissão de serviço do licenciado [nome]»
 
 deve ler-se:
 
-«comissão de serviço do licenciado Carlos Alberto Meireles Martins»
+«comissão de serviço do licenciado [nome]»
 
 Onde se lê:
 

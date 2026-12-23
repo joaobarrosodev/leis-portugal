@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:53902
 title: Autorização da CNPD n.º 3533/2013
 short_title: null
-summary: Alexandre Coutinho Borges Gouveia — Formulário de Notificação Geral Processo Notificação Geral - criado electrónicamente
-  pelos formulários Finalidade Prescrição medicamentosa electrónica…
+summary: '[nome] — Formulário de Notificação Geral Processo Notificação Geral - criado electrónicamente pelos formulários
+  Finalidade Prescrição medicamentosa electrónica…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Alexandre Coutinho Borges Gouveia'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.º: 3453/2013
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 3 S'33 2013 1. Pedido de autorização
-Alexandre Coutinho Borges Gouveia notificou à CNPD um tratamento de dados pessoais decorrente do registo no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão de consultas d) Faturação.
@@ -157,7 +157,7 @@ Proc. N.9: 3453/2013 5
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Termos do tratamento:
-1. Responsável: Alexandre Coutinho Borges Gouveia 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.° de
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.° de
 Bl/Passaporte/Carta de Condução, NIF, n.° de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico,
 MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos
 Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de faturação.

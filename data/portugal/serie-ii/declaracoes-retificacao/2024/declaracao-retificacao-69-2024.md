@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão, retifica-se o [Despacho n.º 505/2024](https://diariodarepublica.pt/dr/detalhe/despacho/505-2024-837096605), publicado no Diário da República, 2.ª série, n.º 13, de 18 de janeiro de 2024, no qual, onde se lê, no n.º 2:
 
-«b) A Inspetora Ana Isabel Dias Ferreira, Chefe da Equipa Multidisciplinar de Auditoria e Controlo de Apoios Nacionais e Europeus (CEM AC);»
+«b) A Inspetora [nome], Chefe da Equipa Multidisciplinar de Auditoria e Controlo de Apoios Nacionais e Europeus (CEM AC);»
 
 deve ler-se:
 
-«b) O Inspetor Jorge Manuel Paiva Costeira, Chefe da Equipa Multidisciplinar de Auditoria e Controlo de Apoios Nacionais e Europeus (CEM AC);»
+«b) O Inspetor [nome], Chefe da Equipa Multidisciplinar de Auditoria e Controlo de Apoios Nacionais e Europeus (CEM AC);»
 
 18 de janeiro de 2024. - O Inspetor-Geral, José Manuel Brito e Silva.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:900157774:por
 title: Declaração de Retificação n.º 1082/2024/2
 short_title: null
-summary: Declara sem efeito o Louvor n.º 388/2024, de 12 de abril, que louva o técnico especialista João Paulo Bento Beja,
-  decorrente do teor do ato ter sido publicado em duplicado.
+summary: Declara sem efeito o Louvor n.º 388/2024, de 12 de abril, que louva o técnico especialista [nome], decorrente do
+  teor do ato ter sido publicado em duplicado.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 1082/2024/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 5, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, S. A., em 30 de julho de 2024, e obtido parecer favorável da entidade emitente, declara-se sem efeito o [Louvor n.º 388/2024](https://diariodarepublica.pt/dr/detalhe/louvor/388-2024-860270851), publicado no Diário da República, 2.ª série, n.º 73, de 12 de abril de 2024, que louva o técnico especialista João Paulo Bento Beja, decorrente de ter sido publicado em duplicado o teor deste ato.
+Para os devidos efeitos, observado o disposto nos n.os2, 5, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, S. A., em 30 de julho de 2024, e obtido parecer favorável da entidade emitente, declara-se sem efeito o [Louvor n.º 388/2024](https://diariodarepublica.pt/dr/detalhe/louvor/388-2024-860270851), publicado no Diário da República, 2.ª série, n.º 73, de 12 de abril de 2024, que louva o técnico especialista [nome], decorrente de ter sido publicado em duplicado o teor deste ato.
 
 11 de dezembro de 2024. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

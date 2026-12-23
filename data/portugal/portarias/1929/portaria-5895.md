@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5895-1929-357324
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5895-1929-357324
+  content_url: https://files.diariodarepublica.pt/1s/1929/02/02700/03280328.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:28:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4cd908173a3e6a20d1b56a96541854b947735d1f096032c11a2ca52cdb7aa937
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:28:17Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5895
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/02700/03280328.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/02700/03280328.pdf)
+
+Manda o Govêrao da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos dos artigos 10.º o 11.º do decreto n.º 11:387, de 6 do Julho de 1926, que à corporação encarregada de promover o sustentar o culto na freguesia de Buarcus, concelho da Figueira da Foz, distrito de Coimbra, sejam entreguos, em uso e administração, a igreja paroquial e as capelas dostinadas e aplicadas actualmente ao culto, com excepção da capela de Santa Catarina, pertencente ao Ministério da Guerra, com todas us suas dependências o objectos cultuais, bons estes oportunamento arrolados por cfcito da lei de 20 de Abril do 1911, cujá entrega será feita, mediante inventário, pelas entidades a quem está actualmento confiada a sua guarda ou administração, com intervenção do administrador do concelho.
+
+A corporação cultual declarará, no competente anto de entroga, que sc responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens quo recobe, ficando obrigada a apresentar no Ministério da Justiça e dos Cultos um duplicado do referido auto do entrega, no prazo de três mesos. o
+
+Esta entrega caducará, caso se dê a hipótoso do artigo 13.º do decroto n.º 11:887, ou se deixarem de ser cumpridas as obrigações aqui consignadas, nos prazos marcados, que começam a decorrer desde a publicação déste diploma.
+
+Paços do Govêrno da República, 29 do Janeiro de 1929. — O Ministro da Justiça e dos Cultos, Mário de Figueiredo.

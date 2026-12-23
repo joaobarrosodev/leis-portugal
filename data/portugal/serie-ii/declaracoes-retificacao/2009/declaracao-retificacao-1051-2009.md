@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de rectificação n.º 1051/2009
 
-Em virtude de no [Despacho n.º 17478/2008](https://diariodarepublica.pt/dr/detalhe/despacho/17478-2008-3290831), publicado no Diário da República 2.ª Série - N.º 123, de 27 de Junho de 2008, conter um nome que não devia constar da lista dos docentes nomeados, deve considerar-se sem efeito o nome na lista : "Grupo: 110 - Maria Fernanda Conceição Vinhas da Silva, Departamento: 1.º ciclo do ensino básico," de acordo com o [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio, com efeitos a 1 de Setembro de 2007:
+Em virtude de no [Despacho n.º 17478/2008](https://diariodarepublica.pt/dr/detalhe/despacho/17478-2008-3290831), publicado no Diário da República 2.ª Série - N.º 123, de 27 de Junho de 2008, conter um nome que não devia constar da lista dos docentes nomeados, deve considerar-se sem efeito o nome na lista : "Grupo: 110 - [nome], Departamento: 1.º ciclo do ensino básico," de acordo com o [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio, com efeitos a 1 de Setembro de 2007:
 
 7 de Abril de 2009. - O Presidente do Conselho Executivo, Manuel António Pereira.
 

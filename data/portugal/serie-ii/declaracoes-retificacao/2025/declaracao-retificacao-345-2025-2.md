@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ deve ler-se:
 
 «[...] do período experimental de 30 dias [...]»
 
-25/03/2025. - Administradora da Universidade de Évora, Ana Cristina Centeno.
+25/03/2025. - Administradora da Universidade de Évora, [nome].
 
 318861883

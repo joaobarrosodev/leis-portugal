@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23447
 title: Autorização da CNPD n.º 2587/2010
 short_title: null
-summary: MARÍLIA ALEXANDRA ALVES OLIVEIRA BARROS — Videovigilância - Instalações - Farmácia
+summary: '[nome] — Videovigilância - Instalações - Farmácia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARÍLIA ALEXANDRA ALVES OLIVEIRA BARROS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.º 8721/08
 AUTORIZAÇÃO N.° 258- 12010
 I. O Pedido
-Marília Alexandra Alves de Oliveira Barros veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Farmácia do Aeroporto
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Farmácia do Aeroporto
 Internacional de Faro em Faro.
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 2 câmaras que abrangem a zona de atendimento ao público.
@@ -106,7 +106,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Marília Alexandra Alves de Oliveira Barros
+1. Responsável pelo tratamento - [nome]
 Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

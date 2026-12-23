@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1804686:por
 title: Despacho (extracto) n.º 6451/2009
 short_title: null
-summary: Designação de júri para provas de agregação do Doutor Paulo José Tente da Rocha Santos Osório
+summary: Designação de júri para provas de agregação do Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,24 +86,24 @@ validation:
 
 Por despacho do reitor da Universidade da Beira Interior de 2009-02-06:
 
-Designados, para fazerem parte do júri das provas para obtenção do título de agregado, requeridas pelo Doutor Paulo José Tente da Rocha Santos Osório, os seguintes professores:
+Designados, para fazerem parte do júri das provas para obtenção do título de agregado, requeridas pelo Doutor [nome], os seguintes professores:
 
 Presidente - Reitor da Universidade da Beira Interior
 
 Vogais:
 
-Doutor Jorge Manuel Morais Gomes Barbosa, professor catedrático jubilado da Universidade de Coimbra
+Doutor [nome], professor catedrático jubilado da Universidade de Coimbra
 
-Doutor Àngel Marcos Dios, professor catedrático da Facultad de Filologia da Universidad de Salamanca
+Doutor [nome], professor catedrático da Facultad de Filologia da Universidad de Salamanca
 
-Doutora Maria Teresa Rijo Fonseca Lino, professora catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa
+Doutora [nome], professora catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa
 
-Doutor Moisés Adão de Lemos Martins, professor catedrático da Universidade do Minho
+Doutor [nome], professor catedrático da Universidade do Minho
 
-Doutor José Carlos Gaspar Venâncio, professor catedrático da Universidade da Beira Interior
+Doutor [nome], professor catedrático da Universidade da Beira Interior
 
-Doutor Carlos da Costa Assunção, professor catedrático da Universidade de Trás-os-Montes e Alto Douro
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro
 
-Doutor António dos Santos Pereira, professor catedrático da Universidade da Beira Interior
+Doutor [nome], professor catedrático da Universidade da Beira Interior
 
 6 de Fevereiro de 2009. - O Reitor, Manuel José dos Santos Silva.

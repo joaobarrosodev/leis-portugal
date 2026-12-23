@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1164/2004 - AP. - Por deliberação de 21 de Maio de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-António Jorge Henriques Seco, João Carlos Ferreira Gouveia, José Dias Fernandes, Miguel Ângelo Olivença dos Santos, Tânia de Fátima Simões Rodrigues, Susana Ribeiro Lavrador - autorizada a prorrogação do regime de horário acrescido, pelo período de seis meses, com início em 1 de Abril de 2004, no Centro e Saúde de Pampilhosa da Serra. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome] - autorizada a prorrogação do regime de horário acrescido, pelo período de seis meses, com início em 1 de Abril de 2004, no Centro e Saúde de Pampilhosa da Serra. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 8 de Junho de 2004. - O Coordenador, Luiz Miguel Santiago.

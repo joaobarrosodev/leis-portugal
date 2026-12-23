@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1152437017:por
 title: Deliberação n.º 844/2026
 short_title: null
-summary: Designação, em regime de substituição, do licenciado João Francisco Marinho Louro para o cargo de diretor técnico
-  do Centro de Educação e Desenvolvimento Cultura e Arte ― Centro Cultural Casapiano.
+summary: Designação, em regime de substituição, do licenciado [nome] para o cargo de diretor técnico do Centro de Educação
+  e Desenvolvimento Cultura e Arte ― Centro Cultural Casapiano.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ validation:
 
 # Deliberação n.º 844/2026
 
-Torna-se público que o Conselho Diretivo da Casa Pia de Lisboa, I. P., em reunião de 11 de junho de 2026, deliberou, ao abrigo do disposto, conjugadamente, nos artigos 20.º, n.º 1, e 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e nos artigos 2.º, n.º 3, e 6.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, designar, em regime de substituição e com efeitos a 13 de maio de 2026, o licenciado João Francisco Marinho Louro para o cargo de Diretor Técnico do Centro de Educação e Desenvolvimento Cultura e Arte - Centro Cultural Casapiano, cargo de direção intermédia de 3.º grau, podendo o designado optar pelo vencimento ou pela retribuição base da sua função, cargo ou categoria de origem, nos termos legalmente aplicáveis.
+Torna-se público que o Conselho Diretivo da Casa Pia de Lisboa, I. P., em reunião de 11 de junho de 2026, deliberou, ao abrigo do disposto, conjugadamente, nos artigos 20.º, n.º 1, e 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e nos artigos 2.º, n.º 3, e 6.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, designar, em regime de substituição e com efeitos a 13 de maio de 2026, o licenciado [nome] para o cargo de Diretor Técnico do Centro de Educação e Desenvolvimento Cultura e Arte - Centro Cultural Casapiano, cargo de direção intermédia de 3.º grau, podendo o designado optar pelo vencimento ou pela retribuição base da sua função, cargo ou categoria de origem, nos termos legalmente aplicáveis.
 
 15 de julho de 2026. - A Diretora da Unidade de Desenvolvimento do Potencial Humano, Maria João Martins Ferreira.
 
 Nota biográfica
 
-João Francisco Marinho Louro
+[nome]
 
 Licenciado em Línguas e Literaturas Modernas, variante de Estudos Portugueses, pela Universidade Autónoma de Lisboa.
 

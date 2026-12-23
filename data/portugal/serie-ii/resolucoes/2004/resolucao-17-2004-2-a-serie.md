@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição e ao abrigo do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, o Conselho de Ministros resolve:
 
-1 - Nomear o licenciado João Manuel Pereira Teixeira coordenador do Programa Polis - Programa de Requalificação Urbana e Valorização Ambiental das Cidades, junto do Ministro das Cidades, Ordenamento do Território e Ambiente.
+1 - Nomear o licenciado [nome] coordenador do Programa Polis - Programa de Requalificação Urbana e Valorização Ambiental das Cidades, junto do Ministro das Cidades, Ordenamento do Território e Ambiente.
 
 2 - Atribuir ao nomeado a remuneração correspondente a vogal do conselho de administração de empresa pública do grupo A, nível 1.
 

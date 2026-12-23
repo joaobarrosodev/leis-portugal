@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 47/2011
 
-Por ter sido publicado com inexactidão o louvor n.º 429/2010, inserto no Diário da República, 2.ª série, n.º 156, de 12 de Agosto de 2010, procede-se à rectificação. Assim, onde se lê «No momento em que cesso as funções de Directora da Escola Secundária Drª Laura Ayres, louvo publicamente os elementos da Comissão de Auto-Avaliação, professores Ana Rosa Gonçalves Saavedra de Almeida, Helena Maria Silva Pereira, Eduardo Costa Fernandes e Emídio Filipe Nunes Lourenço; a assistente técnica Carla Maria Abrantes Santos; a mãe Maria de Lurdes de Sousa Magalhães Santos Martins, e o aluno Francisco José Dias Martins pela competência e pelo profissionalismo com que desempenharam as funções que lhes foram confiadas.» deve ler-se «No momento em que cesso as funções de directora da Escola Secundária Dr.ª Laura Ayres, louvo publicamente os elementos da comissão de auto-avaliação, professores Ana Rosa Gonçalves Saavedra de Almeida, Helena Maria Silva Pereira, Eduardo Costa Fernandes, Emídio Filipe Nunes Lourenço e Milene Isabel Agostinho Martins, a assistente técnica Carla Maria Abrantes Santos, a mãe Maria de Lurdes de Sousa Magalhães Santos Martins e o aluno Francisco José Dias Martins pela competência e pelo profissionalismo com que desempenharam as funções que lhes foram confiadas.».
+Por ter sido publicado com inexactidão o louvor n.º 429/2010, inserto no Diário da República, 2.ª série, n.º 156, de 12 de Agosto de 2010, procede-se à rectificação. Assim, onde se lê «No momento em que cesso as funções de Directora da Escola Secundária Drª [nome], louvo publicamente os elementos da Comissão de Auto-Avaliação, professores [nome], [nome], [nome]; a assistente técnica [nome]; a mãe [nome], e o aluno [nome] pela competência e pelo profissionalismo com que desempenharam as funções que lhes foram confiadas.» deve ler-se «No momento em que cesso as funções de directora da Escola Secundária Dr.ª Laura [nome], louvo publicamente os elementos da comissão de auto-avaliação, professores [nome], [nome], [nome], [nome], a assistente técnica [nome], a mãe [nome] e o aluno [nome] pela competência e pelo profissionalismo com que desempenharam as funções que lhes foram confiadas.».
 
 Pelo desempenho evidenciado, pela lealdade demonstrada e pelo contributo dado para a melhoria da imagem da escola, é de inteira justiça conferir-lhes este público louvor.
 

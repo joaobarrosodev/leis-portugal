@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1883114:por
 title: Deliberação n.º 2370/2007
 short_title: null
-summary: Nomeação em comissão de serviço de Mário Albano Vaz de Carvalho como director do departamento de anestesiologia
+summary: Nomeação em comissão de serviço de [nome] como director do departamento de anestesiologia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de administração de 25 de Outubro de 2007:
 
-Mário Albano Vaz de Carvalho, assistente graduado de anestesiologia da carreira médica hospitalar deste Hospital - nomeado, em comissão de serviço, como director do departamento de anestesiologia e cuidados críticos, com efeitos a partir de 1 de Novembro de 2007, com acréscimo salarial.
+[nome], assistente graduado de anestesiologia da carreira médica hospitalar deste Hospital - nomeado, em comissão de serviço, como director do departamento de anestesiologia e cuidados críticos, com efeitos a partir de 1 de Novembro de 2007, com acréscimo salarial.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

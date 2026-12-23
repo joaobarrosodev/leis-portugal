@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -276,7 +278,7 @@ m) Que não sejam comissionadas por marcas registadas, abrangidas por direitos d
 
 7 - Após o término da análise técnica, será publicada uma lista provisória dos projetos do OPJ Ansião a submeter a votação.
 
-8 - Os participantes que não concordarem com a análise técnica e/ou com a adaptação a projeto da proposta apresentada poderão reclamar através do e-mail opjansiao@gmail.com, no prazo para reclamação, previamente estipulado.
+8 - Os participantes que não concordarem com a análise técnica e/ou com a adaptação a projeto da proposta apresentada poderão reclamar através do e-mail [número], no prazo para reclamação, previamente estipulado.
 
 9 - Findo o prazo previamente definido para resposta às reclamações, será publicada a lista definitiva de projetos a submeter a votação.
 

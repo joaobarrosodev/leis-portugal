@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 691/2003 - AP
 
-Deliberação n.º 691/2003 - AP. - Por despacho do conselho de administração do Hospital Doutor José Maria Grande de 29 de Abril de 2003, foi deliberado conceder gratificação de função à secretária de administração, Rute Isabel Lourenço Barroqueiro Parreiras, cessando a gratificação concedida a Ana Zulmira Proença Salgueiro Bonacho Costa, com efeitos a 1 de Maio de 2003. ( Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 691/2003 - AP. - Por despacho do conselho de administração do Hospital Doutor José Maria Grande de 29 de Abril de 2003, foi deliberado conceder gratificação de função à secretária de administração, [nome], cessando a gratificação concedida a [nome], com efeitos a 1 de Maio de 2003. ( Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Maio de 2003. - O Administrador-Delegado, José Carlos Freixinho.

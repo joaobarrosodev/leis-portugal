@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,16 +186,16 @@ b) Entrevista profissional de selecção.
 
 15 - O júri tem a seguinte composição:
 
-Presidente - João Claudino Junceiro, subdirector da Escola.
+Presidente - [nome], subdirector da Escola.
 
-1.º vogal - Francisco Alberto Mourato Vidinha, presidente do conselho científico.
+1.º vogal - [nome], presidente do conselho científico.
 
-2.º vogal - Maria de Fátima Freitas da Silva, professora-adjunta.
+2.º vogal - [nome], professora-adjunta.
 
 Suplentes:
 
-Maria Margarida Costa Lobo Fialho, professora-adjunta.
+[nome], professora-adjunta.
 
-José Rui Casaca Duro Costa, professor-adjunto.
+[nome], professor-adjunto.
 
 24 de Janeiro de 2000. - A Directora, Ana Maria Álvares Bual do Casal Ribeiro.

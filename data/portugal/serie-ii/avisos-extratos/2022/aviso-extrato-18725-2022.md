@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:201585001:por
 title: Aviso (extrato) n.º 18725/2022
 short_title: null
-summary: Renova a comissão de serviço do inspetor tributário e aduaneiro Manuel Fernandes Martins no cargo de diretor de finanças
-  adjunto da Direção de Finanças de Braga
+summary: Renova a comissão de serviço do inspetor tributário e aduaneiro [nome] no cargo de diretor de finanças adjunto da
+  Direção de Finanças de Braga
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Aviso (extrato) n.º 18725/2022
 
-Em cumprimento do disposto na alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por despacho da Senhora Diretora-geral da Autoridade Tributária e Aduaneira, foi renovada a comissão de serviço do inspetor tributário e aduaneiro Manuel Fernandes Martins, no cargo diretor de finanças adjunto, da Direção de Finanças de Braga, ao abrigo do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação introduzida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 03 de setembro.
+Em cumprimento do disposto na alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por despacho da Senhora Diretora-geral da Autoridade Tributária e Aduaneira, foi renovada a comissão de serviço do inspetor tributário e aduaneiro [nome], no cargo diretor de finanças adjunto, da Direção de Finanças de Braga, ao abrigo do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a última redação introduzida pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 03 de setembro.
 
 20 de setembro de 2022. - O Chefe de Divisão, Manuel Silvares Pinheiro.
 

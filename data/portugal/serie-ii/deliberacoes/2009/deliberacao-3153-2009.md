@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1280375:por
 title: Deliberação n.º 3153/2009
 short_title: null
-summary: Mobilidade intercarreiras para a carreira técnica superior das assistentes técnicas Helena Maria dos Santos Rodrigues,
-  Maria Rosa da Silva Costa e Olímpia Maria Rocha Antunes Duarte
+summary: Mobilidade intercarreiras para a carreira técnica superior das assistentes técnicas [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +92,11 @@ Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal,
 
 Autorizada a mobilidade intercarreiras, no mesmo local de trabalho, nos termos e para os efeitos do disposto no artigo 59.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, pelo prazo de um ano a partir de 1 de Novembro de 2009, na carreira técnica superior, às seguintes assistentes técnicas do mapa de pessoal do INML, I. P.:
 
-Lic. Helena Maria dos Santos Rodrigues, auferindo a remuneração mensal correspondente à 1.ª posição remuneratória, 11.º nível remuneratório da tabela única dos trabalhadores que exercem funções públicas, a que corresponde em 2009 o valor de 995,51(euro).
+Lic. [nome], auferindo a remuneração mensal correspondente à 1.ª posição remuneratória, 11.º nível remuneratório da tabela única dos trabalhadores que exercem funções públicas, a que corresponde em 2009 o valor de 995,51(euro).
 
-Lic. Maria Rosa da Silva Costa, auferindo a remuneração mensal correspondente à 1.ª posição remuneratória, 11.º nível remuneratório da tabela única dos trabalhadores que exercem funções públicas, a que corresponde em 2009 o valor de 995,51(euro).
+Lic. [nome], auferindo a remuneração mensal correspondente à 1.ª posição remuneratória, 11.º nível remuneratório da tabela única dos trabalhadores que exercem funções públicas, a que corresponde em 2009 o valor de 995,51(euro).
 
-Lic. Olímpia Maria Rocha Antunes Duarte, auferindo a remuneração mensal correspondente à 2.ª posição remuneratória, 15.º nível remuneratório da tabela única dos trabalhadores que exercem funções públicas, a que corresponde em 2009 o valor de 1.201,48(euro).
+Lic. [nome], auferindo a remuneração mensal correspondente à 2.ª posição remuneratória, 15.º nível remuneratório da tabela única dos trabalhadores que exercem funções públicas, a que corresponde em 2009 o valor de 1.201,48(euro).
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

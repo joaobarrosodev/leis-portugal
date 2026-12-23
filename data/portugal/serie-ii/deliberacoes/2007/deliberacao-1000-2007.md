@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Deliberação n.º 1000/2007
 
-Por deliberação de 2 de Maio de 2007 do conselho directivo, foram Célia Maria Bento Pereira Lopes, Ana Cristina Maia Silva, Maria de Fátima Caldeira Ventura e Maria Alzira Fraga da Silva, técnicas superiores de 1.ª classe do quadro de pessoal deste Centro, nomeadas, precedendo concurso, definitivamente, na categoria de técnico superior principal, da carreira técnica superior, do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exoneradas da categoria de origem a partir da data da aceitação do lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 2 de Maio de 2007 do conselho directivo, foram [nome], [nome], [nome], técnicas superiores de 1.ª classe do quadro de pessoal deste Centro, nomeadas, precedendo concurso, definitivamente, na categoria de técnico superior principal, da carreira técnica superior, do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exoneradas da categoria de origem a partir da data da aceitação do lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Maio de 2007. - A Presidente do Conselho Directivo, Gertrudes Conceição Loureiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Nos termos do artigo 6.º da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de janeiro, declara-se que, em sessão plenária realizada em 6 de julho de 2017, foram eleitos pelo Tribunal Constitucional os membros da Entidade das Contas e Financiamentos Políticos:
 
-Presidente: Professor Doutor José Eduardo de Oliveira Figueiredo Dias;
+Presidente: Professor Doutor [nome];
 
-Vogal: Mestre Tânia Sofia Pena Rodrigues Meireles da Cunha;
+Vogal: Mestre [nome];
 
-Vogal: Licenciada Carla Alexandra Ribeiro Curado Correia Cardoso (Revisora Oficial de Contas).
+Vogal: Licenciada [nome] (Revisora Oficial de Contas).
 
 7 de julho de 2017. - O Presidente do Tribunal Constitucional, Manuel da Costa Andrade.
 

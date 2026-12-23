@@ -30,7 +30,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4386-1925-437073
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4386-1925-437073
+  content_url: https://files.diariodarepublica.pt/1s/1925/04/07300/03770377.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e52f2e819271516c45e814805af75757edcb37634ac991a3937b5b221ff9409f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:50Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4386
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/07300/03770377.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/07300/03770377.pdf)
+
+Sendo conveniente, para os interôsses do Estado, que haja uma entidado na metrópole que trate com o Ministério das Colónias e demais repartições públicas dos assuntos relativos ao Padroado Português da Índia o Extremo-Oriento, nos termos da que já existe para a» missões civilizadoras religiosas de África o Timor: manda » Govêrno da República Portuguesa, pelo Ministro das Colônias, quo as disposições do & 1.º do artigo 3.º do decreto n.º 8:391, de 26 de Agosto de 1922, e da parte om vigor do artigo 10.º do decreto n.º 6:322, do 24 de Dezembro de 1919, sejam tornadas extensivas ao Padroado Português da Índia e Extremo Oriente, competindo também aos prelados das dioceses sufragâneas de Goa, incluindo a de Macau, enviar anualmente relatórios sobre o movimento eivilizador nos territórios sob & sua jurisdição ao Patriarca das Índias, com cujos elementos elaborará um só relatório, que remeterá até o fim de Março do ano seguinte ao Ministério das Colónias, por intermédio do respectivo procurador geral.
+
+Para ser publicada nos « Boletins Oficiais» das províncias da Índia e Macau.
+
+Paços do Govêrno da República, 3 de Abril do | 1925. — O Ministro das Colónias, Henrique Monteiro” Correia da Silva.

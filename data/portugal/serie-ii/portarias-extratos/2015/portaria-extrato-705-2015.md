@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:70329653:por
 title: Portaria (extrato) n.º 705/2015
 short_title: null
-summary: Nomeação do Tenente-Coronel Carlos Pedro Silvestre Oliveira
+summary: Nomeação do Tenente-Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria (extrato) n.º 705/2015
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a), do n.º 3, do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o Tenente-coronel INF (12755091) Carlos Pedro Silvestre Oliveira para o cargo "OLC TER 0020 - Staff Officer (Evaluation)", no Land Command Headquarters (LANDCOM), em Izmir, Turquia, em substituição do Tenete-coronel ART (1687887) Rui Pedro Magro do Gago, que fica exonerado do referido cargo pela presente portaria na data em que o militar ora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a), do n.º 3, do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o Tenente-coronel INF ([número]) [nome] para o cargo "OLC TER 0020 - Staff Officer (Evaluation)", no Land Command Headquarters (LANDCOM), em Izmir, Turquia, em substituição do Tenete-coronel ART ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o militar ora nomeado assuma funções.
 
 Nos termos do n.º 1, do artigo 6.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

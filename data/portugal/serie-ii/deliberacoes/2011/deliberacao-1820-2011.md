@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2530738:por
 title: Deliberação n.º 1820/2011
 short_title: null
-summary: Designa a enfermeira Maria Fátima Costa Fraga para integrar a lista de enfermeiros avaliadores do ACES Cávado II
-  - Gerês/Cabreira
+summary: Designa a enfermeira [nome] para integrar a lista de enfermeiros avaliadores do ACES Cávado II - Gerês/Cabreira
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 1820/2011
 
-Por deliberação do Conselho Directivo, datada de 2011-05-12, foi designada a enfermeira especialista Maria Fátima Costa Fraga para integrar a lista dos enfermeiros avaliadores do Agrupamento de Centros de Saúde do Cávado II - Gerês/Cabreira, em substituição da enfermeira especialista Maria Conceição Lobo Silva, entretanto aposentada.
+Por deliberação do Conselho Directivo, datada de 2011-05-12, foi designada a enfermeira especialista [nome] para integrar a lista dos enfermeiros avaliadores do Agrupamento de Centros de Saúde do Cávado II - Gerês/Cabreira, em substituição da enfermeira especialista [nome], entretanto aposentada.
 
 17/05/2011. - O Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

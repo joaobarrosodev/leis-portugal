@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ O n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/de
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), na sua reunião de 31 de janeiro de 2022, deliberou:
 
-1 - Determinar a cessação de funções da licenciada Paula Pinto Leite Cabral Oliveira, no cargo de Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da ACSS, I. P., em regime de substituição, para o qual foi designada com efeitos a 1 de julho de 2020, nos termos da [Deliberação n.º 795/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/795-2020-139679205), publicada no Diário da República, 2.ª série, n.º 152/2020, de 6 de agosto.
+1 - Determinar a cessação de funções da licenciada [nome], no cargo de Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da ACSS, I. P., em regime de substituição, para o qual foi designada com efeitos a 1 de julho de 2020, nos termos da [Deliberação n.º 795/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/795-2020-139679205), publicada no Diário da República, 2.ª série, n.º 152/2020, de 6 de agosto.
 
 2 - A presente deliberação produz efeitos a partir de 1 de fevereiro de 2022.
 

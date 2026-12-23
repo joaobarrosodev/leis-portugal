@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Regulamento n.º 29/2005 - AP
 
-Regulamento n.º 29/2005 - AP. - Regulamento Municipal do Prémio de Arquitectura Eugénio dos Santos do Município de Alcobaça. - Carlos Manuel Bonifácio, vice-presidente da Câmara Municipal de Alcobaça, faz saber que, por deliberação tomada em reunião ordinária realizada no dia 6 de Junho de 2005, a Câmara Municipal de Alcobaça aprova o Regulamento referenciado em epígrafe, o qual foi submetido à aprovação da Assembleia Municipal de Alcobaça em reunião ordinária realizada no dia 30 de Junho de 2005, conforme certidão emitida pelo seu presidente datada de 4 de Outubro de 2005.
+Regulamento n.º 29/2005 - AP. - Regulamento Municipal do Prémio de Arquitectura [nome] de Alcobaça. - Carlos Manuel Bonifácio, vice-presidente da Câmara Municipal de Alcobaça, faz saber que, por deliberação tomada em reunião ordinária realizada no dia 6 de Junho de 2005, a Câmara Municipal de Alcobaça aprova o Regulamento referenciado em epígrafe, o qual foi submetido à aprovação da Assembleia Municipal de Alcobaça em reunião ordinária realizada no dia 30 de Junho de 2005, conforme certidão emitida pelo seu presidente datada de 4 de Outubro de 2005.
 
 9 de Novembro de 2005. - O Vice-Presidente da Câmara, Carlos Manuel Bonifácio.
 
 Regulamento Municipal do Prémio de Arquitectura
 
-Eugénio dos Santos do Município de Alcobaça
+[nome] de Alcobaça
 
 Nota introdutória
 
@@ -114,7 +116,7 @@ Assim, nos termos do disposto nos artigos 112.º, n.º 8, e 241.º da Constitui�
 
 ###### Artigo 1.º — Objectivos, denominação e âmbito
 
-1 - O Prémio de Arquitectura Eugénio dos Santos do Município de Alcobaça, instituído pela Câmara Municipal, visa promover e incentivar o exercício da arquitectura que contribua para a valorização e salvaguarda do património do concelho de Alcobaça e para a dignificação da imagem urbana e destina-se a distinguir os donos de obra, tanto privados como públicos, os construtores e os autores dos projectos de arquitectura das obras.
+1 - O Prémio de Arquitectura [nome] de Alcobaça, instituído pela Câmara Municipal, visa promover e incentivar o exercício da arquitectura que contribua para a valorização e salvaguarda do património do concelho de Alcobaça e para a dignificação da imagem urbana e destina-se a distinguir os donos de obra, tanto privados como públicos, os construtores e os autores dos projectos de arquitectura das obras.
 
 2 - O Prémio será distribuído pelas seguintes categorias:
 
@@ -124,7 +126,7 @@ Categoria B - Edifícios recuperados.
 
 ###### Artigo 2.º — Natureza do prémio
 
-1 - O Prémio de Arquitectura Eugénio dos Santos do Município de Alcobaça é bienal será atribuído por cada categoria e nele será reconhecido o promotor, o construtor e o autor ou autores dos projectos de arquitectura das obras.
+1 - O Prémio de Arquitectura [nome] de Alcobaça é bienal será atribuído por cada categoria e nele será reconhecido o promotor, o construtor e o autor ou autores dos projectos de arquitectura das obras.
 
 2 - Na categoria A, a autarquia atribui um valor pecuniário de Euro 5000 ao autor ou autores do projecto de arquitectura da obra premiada.
 
@@ -158,9 +160,9 @@ Levantamento fotográfico que permita avaliar a intervenção, referindo, se pos
 
 ###### Artigo 4.º — Exclusão
 
-1 - Não podem ser consideradas, para efeitos de atribuição do Prémio de Arquitectura Eugénio dos Santos do Município de Alcobaça, obras em cujos projectos tenham, a qualquer título, participado algum dos membros do júri.
+1 - Não podem ser consideradas, para efeitos de atribuição do Prémio de Arquitectura [nome] de Alcobaça, obras em cujos projectos tenham, a qualquer título, participado algum dos membros do júri.
 
-2 - Não serão consideradas, para efeitos do concurso, obras que tenham participado nas anteriores edições do Prémio de Arquitectura Eugénio dos Santos do Município de Alcobaça.
+2 - Não serão consideradas, para efeitos do concurso, obras que tenham participado nas anteriores edições do Prémio de Arquitectura [nome] de Alcobaça.
 
 ###### Artigo 5.º — Dos critérios de avaliação e da atribuição do prémio
 
@@ -230,7 +232,7 @@ b) Tenham relações de parentesco em linha recta ou até ao 2.º grau da linha 
 
 ###### Artigo 9.º — Calendarização
 
-O Prémio de Arquitectura Eugénio dos Santos do Município de Alcobaça realiza-se de dois em dois anos e no decorrer de cada ano em que ocorre cumprirá o seguinte calendário:
+O Prémio de Arquitectura [nome] de Alcobaça realiza-se de dois em dois anos e no decorrer de cada ano em que ocorre cumprirá o seguinte calendário:
 
 Divulgação do concurso - Janeiro a Março;
 

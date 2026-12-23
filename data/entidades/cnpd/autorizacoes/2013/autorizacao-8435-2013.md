@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58970
 title: Autorização da CNPD n.º 8435/2013
 short_title: null
-summary: CHEN XIANFENG — Videovigilância - Avª Almirante Reis - Lisboa - Está na pasta do 1986/09
+summary: '[nome] — Videovigilância - Avª Almirante Reis - Lisboa - Está na pasta do 1986/09'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CHEN XIANFENG'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 6505/10 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 8435 12013
-Chen Xian Feng, Lda. veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Av. Almirante Reis, 86 A-D, 1150-013 Lisboa).
+[nome], Lda. veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. ([morada]).
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 8 câmaras na área comercial.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-hhh-1919-274473
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-hhh-1919-274473
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09823/1346NNNN1346NNNN.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b922194742f8d3ed150be8416203789e3b7706cbec824d30fdfac382a7468a12
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:08Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-HHH
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09823/1346NNNN1346NNNN.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09823/1346NNNN1346NNNN.pdf)
+
+* Considerando ser indispensável haver quem substitua os comandantes dos batalhões da guarda fiscal quando estes tenham de se transportar a qualquer ponto para certificar-se do modo come são executados 08 serviços cometidos à mesma guarda ou qualquer outro impedimento, sem que dai resulto a menor perturbação na orientação dos serviços dos batalhões;
+
+Considerando que pela natnreza especial do serviço da guarda fiscal a principal acção dos comandos 6 a inspeefio às difarentos unidades que se acham dispersas pelas ironteiras terrestre e marítima, bem como pelas linhas de fiscalização de Lisboa e Porto;
+
+- Considerando finalmente que é sempre para atender quando dum pequeno aumento de despesa, como o de que trata &ste decreto, se melhoram os serviços de modo a que o Estado venha auferir proventos mais compensadores: e. .
+
+Em nome .da Nação, o Grovêrno da República Portnguesa decreta, e eu Promulgo, para valer como lei, a ge guinteo: o.
+
+Artigo 1.º Que seja criado em cada um dos batalhões da guarda fiscal o Ingar de segundo comandante, que será desempenhado por um major ou tenente-coro. nel de infantaria, preferindo-se sempre os oficiais que já tenham servido na guarda fiscal. "
+
+§ único, Os segundos comandantes dos batalhões terão à competência disciplinar e-as atribuições . fixadas para Os segundos comandantes das antigas circunscrições da guarda fiscal montada, e os vencimentos correspondentes à sua patente, fixados ne tabela I do deereto n.º 5:069, de 10 do corrente. - .
+
+Art. 2.º Fica revogada a legislação em contrário. Determiba-se portanto a todas as autoridades, a quem o conhecimento e a execução. do presente daéreto com força de lei pertencer, o cumpram e façam cumprir é guardar tam inteiramente como nele se contém.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 10 de Maio de 1919. — João po Canto E CastRO SILVA ANTUNES — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista-— Vitor José de Deus de Macedo Pinto— Xavier da Silva Júnior — Júlio do Patrocinio Martins João Lopes Soares — Leonardo José Coimbra — Jorge de Vascontelos Nunes—Luis de Brito Guimarães. .

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 793/2000
 
-Deliberação n.º 793/2000. - A comissão executiva delega no director de serviços de Desenvolvimento Organizacional, licenciado António Aguiar Ferreira, sem prejuízo do direito de avocação, competência para, no âmbito das atribuições que incumbem à direcção de serviços que dirige:
+Deliberação n.º 793/2000. - A comissão executiva delega no director de serviços de Desenvolvimento Organizacional, licenciado [nome], sem prejuízo do direito de avocação, competência para, no âmbito das atribuições que incumbem à direcção de serviços que dirige:
 
 a) Assinar a correspondência e o expediente necessários ao bom funcionamento dos serviços em actos de gestão corrente, cumprindo as normas legais e de relacionamento interinstitucional, com excepção da correspondência e demais documentos destinados aos órgãos de soberania e respectivos titulares, às entidades e organismos internacionais, ao Provedor de Justiça, aos tribunais e às confederações patronais e sindicais, aos órgãos sociais do Instituto do Emprego e Formação Profissional e aos delegados regionais;
 

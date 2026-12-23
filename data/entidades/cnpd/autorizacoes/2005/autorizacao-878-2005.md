@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7025
 title: Autorização da CNPD n.º 878/2005
 short_title: null
-summary: ARLINDO RODRIGUES — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ARLINDO RODRIGUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 1474/2005
-AUTORIZAÇÃO N.° 878 12005 1. Arlindo Rodrigues veio notificar um tratamento de videovigilância em funcionamento nas suas instalações.
+AUTORIZAÇÃO N.° 878 12005 1. [nome] veio notificar um tratamento de videovigilância em funcionamento nas suas instalações.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 Efectivamente, justifica-se que sejam utilizados estes meios de prevenção num estabelecimento como este. A área abrangida e o facto de poder ser objecto de furto ou vandalismo durante a noite justifica a utilização de meios complementares de vigilância das instalações.

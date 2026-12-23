@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,35 +86,35 @@ validation:
 
 Por terem sido nomeados na categoria de inspetor da Polícia Judiciária, após conclusão com aproveitamento do curso de formação, são exonerados da PSP, os polícias abaixo identificados, com efeitos a 22/05/2023:
 
-Comissário M/154612 Rogério Daniel Marques Pires da Silva, do Comando Metropolitano do Porto;
+Comissário M/[número] [nome], do Comando Metropolitano do Porto;
 
-Subcomissário M/155034 Pedro José Duarte Carvalho, do Comando Distrital de Lisboa;
+Subcomissário M/[número] [nome], do Comando Distrital de Lisboa;
 
-Chefe M/155803 Patrícia Marina Fernandes Domingues, do Comando Metropolitano de Lisboa;
+Chefe M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Chefe M/155254 Cláudio Manuel da Silva Cruz, do Comando Distrital de Setúbal;
+Chefe M/[número] [nome], do Comando Distrital de Setúbal;
 
-Agente Principal M/154069 Francisco Xavier Silva Bruschy Martins, do Comando Metropolitano de Lisboa;
+Agente Principal M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Agente Principal M/157483 Filipe da Silva Martins, do Comando Metropolitano de Lisboa;
+Agente Principal M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Agente Principal M/157128 Elisiário João Miguel, do Comando Metropolitano de Lisboa;
+Agente Principal M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Agente Principal M/157314 Daniel Gomes Maio, do Comando Metropolitano de Lisboa;
+Agente Principal M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Agente Principal M/156226 Corey Arthur Lett Gonçalves, do Comando Metropolitano de Lisboa;
+Agente Principal M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Agente Principal M/156574 André Filipe Marques Lourinho, do Comando Metropolitano de Lisboa;
+Agente Principal M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Agente Principal M/156143 Rui Filipe Macedo da Silva, do Comando Metropolitano de Lisboa;
+Agente Principal M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Agente Principal M/156389 José Emanuel Areias Fortunato, do Comando Metropolitano de Lisboa;
+Agente Principal M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Agente M/158181 Tiago Miguel Alves Esteves, do Comando Metropolitano de Lisboa;
+Agente M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Agente M/159188 Alexandra Pereira Fonseca, do Comando Metropolitano de Lisboa;
+Agente M/[número] [nome], do Comando Metropolitano de Lisboa;
 
-Agente M/159273 Ricardo Filipe Fernandes Calchaldora, do Comando Metropolitano de Lisboa.
+Agente M/[número] [nome], do Comando Metropolitano de Lisboa.
 
 13 de setembro de 2024. - O Diretor do DRH, Luís Filipe Jorge de Almeida Guerra, superintendente.
 

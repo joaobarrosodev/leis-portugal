@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,8 +114,8 @@ k) De gestão, previstas na lei geral, em matéria de administração financeira
 
 l) De libertação de créditos à Direção-Geral do Orçamento, de acordo com as suas necessidades e por conta da dotação global que lhe é distribuída (n.º 1 do artigo 6.º da [Lei n.º 36/2007](https://diariodarepublica.pt/dr/detalhe/lei/36-2007-636932), de 14 de agosto).
 
-Para os fins previstos no n.º 3 do artigo 6.º da [Lei n.º 36/2007](https://diariodarepublica.pt/dr/detalhe/lei/36-2007-636932), de 14 de agosto, o Plenário do Conselho Superior da Magistratura designa o Vice-Presidente, Juiz Conselheiro António Joaquim Piçarra.
+Para os fins previstos no n.º 3 do artigo 6.º da [Lei n.º 36/2007](https://diariodarepublica.pt/dr/detalhe/lei/36-2007-636932), de 14 de agosto, o Plenário do Conselho Superior da Magistratura designa o Vice-Presidente, Juiz Conselheiro [nome].
 
-3 de outubro de 2013. - O Juiz-Secretário, Joel Timóteo Ramos Pereira.
+3 de outubro de 2013. - O Juiz-Secretário, [nome].
 
 207316199

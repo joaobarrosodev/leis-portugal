@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -283,7 +285,7 @@ Decorridas que sejam duas inspecções periódicas, as mesmas passarão a ter pe
 
 ###### Artigo 8.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
 
 2 - Sempre que dos acidentes resultem mortes, feridos graves ou prejuízos materiais importantes deve a EI proceder à sua imediata imobilização e selagem, por solicitação da Câmara Municipal, enquanto realiza uma inspecção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -311,9 +313,9 @@ Decorridas que sejam duas inspecções periódicas, as mesmas passarão a ter pe
 
 2 - Os instaladores devem entregar na Câmara Municipal, até 31 de Janeiro e 31 de Julho de cada ano, um lista em suporte informático com a relação de todas as instalações que colocaram em serviço, nos seis meses anteriores.
 
-3 - As EMA devem entregar na Câmara Municipal, até 30 de Novembro do presente ano, uma lista em suporte informático com todas as instalações por cuja manutenção sejam responsáveis.
+3 - [nome] devem entregar na Câmara Municipal, até 30 de Novembro do presente ano, uma lista em suporte informático com todas as instalações por cuja manutenção sejam responsáveis.
 
-4 - As EMA devem entregar na Câmara Municipal, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis.
+4 - [nome] devem entregar na Câmara Municipal, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis.
 
 ###### Artigo 12.º — Arquivos
 

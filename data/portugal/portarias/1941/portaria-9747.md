@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9747-1941-416190
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9747-1941-416190
+  content_url: https://files.diariodarepublica.pt/1s/1941/03/04900/02300230.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:12:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc75858201155b611d388a46866e321c625e5761a5dbfb41d0bd59eefcf7d7ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:12:50Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9747
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/04900/02300230.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/04900/02300230.pdf)
+
+Atendendo a que o decreto n.º 21:360, de 3 de Junho de 1932, publicado no Diário do Govêrno n.º 137, de 14 de Junho de 1932, torna dependente de autorização do Ministro da Marinha a exportação de navios para o estrangeiro e, mais especialmente, a venda de navios de comércio ;
+
+Atendendo a que, no momento actual, se torna necessário ampliar a parte aplicável do regime instituído naquele diploma a todas as restantes embarcações ; '
+
+Atendendo à autorização conferida ao Ctovêrno pelo decreto-lei n.º 29:904, de 7 de Setembro de 1939:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que a venda para o estrangeiro de embarcações de qualquer tipo ou destino fique condicionada a autorização do mesmo Ministro, seguindo-se, na parte aplicável, as disposições e forma de processo consignadas no decreto n.º 21:360, de 3 de Junho de 1932, para navios de comércio.
+
+Ministério da Marinha, 1 de Março de 1941. — O Ministro da Marinha, Manuel Ortins de Bettencourt.
+
+J00090000000000090000000000000000000000060000000f

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Deliberação n.º 216/2000. - Delegação de competência do conselho directivo em cada um dos seus membros. - 1 - Nos termos do artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, o conselho directivo delibera delegar:
 
-1.1 - No presidente, licenciado Manuel da Cruz Pires, a competência para decidir todos os assuntos relacionados com as funções dos seguintes serviços:
+1.1 - No presidente, licenciado [nome], a competência para decidir todos os assuntos relacionados com as funções dos seguintes serviços:
 
 Direcção de Serviços de Acção Social;
 
@@ -114,7 +116,7 @@ Gabinete de Relações Públicas e Documentação;
 
 Serviço de Fiscalização.
 
-1.2 - No vogal licenciado José Jesus Brilhante, a competência para decidir todos os assuntos relacionados com as funções dos seguintes serviços:
+1.2 - No vogal licenciado [nome], a competência para decidir todos os assuntos relacionados com as funções dos seguintes serviços:
 
 Direcção de Serviços de Gestão de Regimes de Segurança Social;
 
@@ -122,7 +124,7 @@ Auditoria;
 
 Gabinete de Programação e Avaliação.
 
-1.3 - No vogal licenciado Joaquim Manuel Cardoso dos Santos, a competência para decidir todos os assuntos relacionados com as funções dos seguintes serviços:
+1.3 - No vogal licenciado [nome], a competência para decidir todos os assuntos relacionados com as funções dos seguintes serviços:
 
 Direcção de Serviços Jurídicos e de Contra-Ordenações;
 

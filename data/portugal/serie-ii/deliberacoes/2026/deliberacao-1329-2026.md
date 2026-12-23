@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,45 +103,15 @@ Considerando:
 
 2 - A publicação da [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, que aprova os Estatutos do IEFP, I. P., os quais estabelecem a organização interna dos serviços centrais e dos serviços desconcentrados e operam transformações significativas com vista a racionalizar os recursos e a garantir ganhos de eficácia e eficiência nos diversos níveis de intervenção. Assim, ao abrigo dos artigos 2.º e 3.º dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para o Departamento de Formação Profissional, em regime de substituição e até à conclusão dos respetivos procedimentos concursais para recrutamento e provimento, sem prejuízo do direito de opção pelo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, as seguintes trabalhadoras, que detêm a competência técnica e aptidão para o exercício das funções, conforme evidenciam as respetivas notas curriculares em anexo:
 
-O doutor, Joaquim Manuel Rocha Fialho, no cargo de Coordenador de Núcleo do Núcleo para a Conceção, Inovação e Qualidade, na dependência hierárquica da Unidade de Conceção, Inovação e Qualidade da Formação Profissional;
+O doutor, [nome], no cargo de Coordenador de Núcleo do Núcleo para a Conceção, Inovação e Qualidade, na dependência hierárquica da Unidade de Conceção, Inovação e Qualidade da Formação Profissional;
 
-A licenciada, Elsa Maria da Silva Lopes, no cargo de Coordenadora de Núcleo do Núcleo de Processos de Qualificação, na dependência hierárquica da Unidade de Apoio, Gestão e Implementação dos Processos de Qualificação.
+A licenciada, [nome], no cargo de Coordenadora de Núcleo do Núcleo de Processos de Qualificação, na dependência hierárquica da Unidade de Apoio, Gestão e Implementação dos Processos de Qualificação.
 
 A presente deliberação produz efeitos a 1 de novembro de 2026.
 
 Notas curriculares
 
-Joaquim Manuel Rocha Fialho
-
-Data de nascimento: 17/01/1973.
-
-Doutorado em Sociologia, com investigação sobre a rede de cooperação entre entidades formadoras, mestre em Sociologia, com uma tese sobre a integração de públicos desfavorecidos no mercado de trabalho, e licenciado em Serviço Social. O seu percurso académico articula as áreas da cooperação institucional, da formação profissional e da inclusão socioprofissional.
-
-Técnico superior do IEFP, possui um percurso consolidado na Administração Pública, com experiência de coordenação na área da formação profissional. Entre 2016 e setembro de 2026, exerceu funções de Coordenador do Núcleo da Formação Profissional da Delegação Regional do Alentejo, experiência que constitui uma componente central do seu perfil de gestão pública. Anteriormente, entre 1999 e 2015, desenvolveu a sua atividade no Centro de Emprego e Formação Profissional de Évora. Em outubro de 2026, integrou o Departamento de Formação Profissional, como técnico superior.
-
-A sua preparação para o exercício de funções de gestão pública é reforçada pelo FORGEPCurso de Formação em Gestão da Administração Pública. Possui igualmente o Certificado de Competências Pedagógicas de Coordenador de Formação (CCPCF) e o Certificado de Competências Pedagógicas de Formador à Distância (E-Formador). Desenvolve atividade como formador interno no IEFP, conjugando a experiência de coordenação com a capacitação e a partilha de conhecimento em contexto institucional.
-
-Desde 2008, exerce funções de professor convidado em universidades portuguesas, lecionando nas áreas da sociologia, do planeamento e das estratégias de intervenção social. Esta atividade complementa o seu percurso na Administração Pública, articulando conhecimento científico e prática profissional.
-
-É autor e coautor de mais de uma dezena de livros, entre os quais “Sociedade sem ecrãs”, “Redes sociais: ilusão, obsessão e manipulação” (livro que integra no Plano Nacional de Leitura), “Planeamento da Intervenção Social”, “Manual para a Intervenção social” e “Diagnóstico Social”. A sua produção científica inclui ainda mais de meia centena de artigos e capítulos de livros.
-
-Tem coordenado projetos de investigação de âmbito nacional, entre os quais “As competências digitais dos portugueses” e “Scoll, logo existo! Os comportamentos aditivos no uso dos ecrãs”, acrescentando ao seu percurso experiência de coordenação de projetos e de produção de conhecimento sobre desafios sociais contemporâneos.
-
-Participa regularmente nos meios de comunicação social, contribuindo para o debate público sobre tecnologia, saúde mental, educação digital e dependências. Através desta intervenção, promove a transferência de conhecimento científico para a sociedade.
-
-Elsa Maria da Silva Lopes
-
-Data de nascimento 22/06/1970.
-
-Licenciada em Gestão pelo Instituto Superior de Economia e Gestão (ISEG).
-
-Desde dezembro de 2012, exerce funções de Coordenadora do Núcleo de Acompanhamento da Atividade Formativa da Direção de Serviços de Coordenação da Oferta Formativa do Departamento de Formação Profissional do Instituto do Emprego e Formação Profissional, I. P., onde tem assumido a coordenação direta do acompanhamento aos centros de gestão protocolar da rede do IEFP, tendo ainda assumido a coordenação dos investimentos destes centros, no âmbito do PRR.
-
-Representou o Instituto do Emprego e Formação Profissional, I. P., em várias comissões paritárias de acordos de cooperação e grupos de trabalho.
-
-Foi Presidente da Comissão de Fiscalização do Centro de Formação Profissional dos Trabalhadores de Escritório, Comércio, Serviços e Novas Tecnologias (CITEFORMA). É atualmente Vogal do Conselho Técnico-Pedagógico do mesmo Centro.
-
-Concluiu em 2014 o FORGEP - Programa de Formação em Gestão Pública. Tem certificação como formadora e e-tutora, além da frequência de inúmeras ações de formação em diversos domínios relacionados com a temática da formação profissional, da matéria financeira e de planeamento e de ferramentas informáticas.
+[…]
 
 2026-11-18. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

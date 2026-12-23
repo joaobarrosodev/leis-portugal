@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Recondução da Diretora do Agrupamento de Escolas Severim de Faria (Évora) - Quadriénio 2026/2030
 
-Nos termos do artigo 25.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, torna-se público que, em reunião do Conselho Geral, realizada a 25 de fevereiro de 2026, foi deliberada, por maioria, a recondução da Diretora do Agrupamento de Escolas Severim de Faria, Professora Ana Isabel Trigacheiro Pires Fernandes, para um novo mandato, com início em 20 de maio de 2026.
+Nos termos do artigo 25.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, torna-se público que, em reunião do Conselho Geral, realizada a 25 de fevereiro de 2026, foi deliberada, por maioria, a recondução da Diretora do Agrupamento de Escolas Severim de Faria, Professora [nome], para um novo mandato, com início em 20 de maio de 2026.
 
 13 de abril de 2026. - A Presidente do Conselho Geral, Maria Paula Barradas Mendonça Carvalho.
 

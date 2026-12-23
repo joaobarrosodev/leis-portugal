@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13153-1927-459271
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13153-1927-459271
+  content_url: https://files.diariodarepublica.pt/1s/1927/02/03200/02260226.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:03:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6bac79a62fd253e3769e7c50e7dfdb7e9d7d15b119c948d5df177607ff974e5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:03:38Z'
+  checked_at: '2026-12-23T14:47:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13153
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/02/03200/02260226.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/02/03200/02260226.pdf)
+
+Atendendo às representações dos conselhos escolares das Faculdades de Medicina de Lisboa e Pôrto, no sentido de ser modificada a organização das respectivas secretarias, fizada no artigo 16.º do decreto com fórça de lei n.º 12:492, de 14 de Outubro de 1926, para as secretarias das Faculdades com frequência média, nos áltimos três anos, superior a 100 alunos :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º As secretarias das Faculdades de Medicina de Lisboa e Pôrto terão a organização seguinte:
+
+1 Chefe de secretaria. '
+
+1 Segundo oficial.
+
+2 Terceiros oficiais.
+
+1 Dactilógrafo.
+
+1 Chefe do pessoal menor.
+
+2 Contínuos.
+
+Imprensa Nactonar Dk Lisboa
+
+8 único. Se o conselho de qualquer das Faculdades assim o entender poderá o chefe do pessoal menor ser - substituído por úm arquivista.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr, Dado nos Paços do Governo da República, em 28 de Janeiro de 1927. AnTónIO ÓSCAR DE FRAGOSO CarMONA— Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa — Juime Afreixo — António Maria de Bettencourt Rodrigues — Júlio . César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa,

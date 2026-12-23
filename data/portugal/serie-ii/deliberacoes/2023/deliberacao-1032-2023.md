@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Articular com as Unidades Orgânicas competentes do ISS, I. P. para elaborar os 
 
 Elaborar, anualmente, relatório de atividades desenvolvidas pela Equipa, com a finalidade de ser mais um instrumento de suporte à decisão.
 
-Designar como Coordenadora da Equipa de Projeto para a Gestão da Comunicação com a Imprensa, a licenciada Ana Cristina Silva Santos, técnica superior do mapa de pessoal da Câmara Municipal de Alcochete, que detém a competência técnica e aptidão para o exercício destas funções, conforme evidencia a respetiva nota curricular anexa à presente Deliberação, e pela qual auferirá a remuneração equivalente a Chefe de Setor;
+Designar como Coordenadora da Equipa de Projeto para a Gestão da Comunicação com a Imprensa, a licenciada [nome], técnica superior do mapa de pessoal da Câmara Municipal de Alcochete, que detém a competência técnica e aptidão para o exercício destas funções, conforme evidencia a respetiva nota curricular anexa à presente Deliberação, e pela qual auferirá a remuneração equivalente a Chefe de Setor;
 
 A equipa de projeto terá a duração de 24 meses, podendo ser prorrogada se assim se justificar, e integrará ainda que a tempo parcial, trabalhadores das diversas áreas de atuação, cujo contributo e especialização nas matérias tratadas, sejam fundamentais para o trabalho a desenvolver pela Equipa;
 
@@ -112,6 +114,6 @@ A presente deliberação produz efeitos a 13 de abril de 2023.
 
 Nota Curricular
 
-Ana Cristina da Silva dos Santos, nascida a 22 de dezembro de 1979, natural de Alcochete. Habilitações literárias: Licenciatura em Comunicação Social (ramo de Comunicação Cultural) pela Escola Superior de Educação de Setúbal, com a classificação final de 14 valores; Percurso Profissional: De dezembro de 2020 a março de 2023 exerceu funções como Técnica Superior na Câmara Municipal de Alcochete, primeiramente como coordenadora da Biblioteca Municipal de Alcochete (dezembro de 2020 a fevereiro de 2022) e, depois, assumindo a coordenação do Gabinete de Comunicação e Imagem do Município de Alcochete (fevereiro de 2022 a março de 2023). Foi Técnica Superior na Câmara Municipal do Montijo, de 2003 a 2020, integrando a equipa do Gabinete de Comunicação e Relações Públicas, sendo responsável, entre outras funções, pela assessoria de imprensa junto da Presidência da Câmara, gestão de redes socais e meios digitais, coordenação e edição da revista municipal. Outras atividades: Assume funções como secretária da Junta de Freguesia da União das Freguesias de Montijo e Afonsoeiro (mandato 2021-2025). É membro dos órgãos sociais de duas IPSS do concelho do Montijo: Associações Pontes de Afeto e Centro Social de São Pedro do Afonsoeiro.
+[…]
 
 316899229

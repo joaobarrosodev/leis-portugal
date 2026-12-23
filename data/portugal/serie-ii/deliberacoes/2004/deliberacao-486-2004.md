@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,87 +90,87 @@ Deliberação n.º 486/2004. - Por deliberação do conselho de administração 
 
 Enfermeiras especialistas:
 
-Ana Cândida Silva Ferreira Alves.
+[nome].
 
-Ana Paula Romero Sousa.
+[nome].
 
-Eugénia Maria Barbosa Oliveira.
+[nome].
 
-Maria Alzira Vale Martins Morais.
+[nome].
 
-Maria Praxedes Lopes Pinto Januário.
+[nome].
 
-Paula Cristina Bernardo Carneiro.
+[nome].
 
 Enfermeiros graduados:
 
-Ana Maria Nogueira Januário Gomes Lemos.
+[nome].
 
-António Manuel Ganhão Marques Freitas.
+[nome].
 
-Augusta Cármen Costa Coelho Ramalho Vieira.
+[nome].
 
-Cristina Maria Vale Magalhães.
+[nome].
 
-Elisa Maria Santos Cardoso.
+[nome].
 
-Francisco José Sousa Santos Sardo.
+[nome].
 
-Francisco Miguel Rocha Pinto Sousa.
+[nome].
 
-Isabel Maria Pereira Silva.
+[nome].
 
-José António Von Stein Ferreira Gomes.
+[nome].
 
-Lídia Maria Lopes Azevedo.
+[nome].
 
-Lúcia Fernanda Tavares.
+[nome].
 
-Margarida Paula Andrade Amaral Santos.
+[nome].
 
-Maria Assunção Henriques Duarte.
+[nome].
 
-Maria Clara Silva Cunha Soares.
+[nome].
 
-Maria Isabel Bento Lopo Teixeira.
+[nome].
 
-Maria Lurdes Ferreira Silva Elvas.
+[nome].
 
-Paula Alexandra Rodrigues Gonçalves.
+[nome].
 
-Rosa Maria Romão Jesus Jacinto.
+[nome].
 
-Sónia Maria Silva Rocha Gomes.
+[nome].
 
-Stela Marina Marques Benídio.
+[nome].
 
 2 de Abril de 2004:
 
 Enfermeira especialista:
 
-Maria Fernanda Alves Branco Miguel.
+[nome].
 
 Enfermeira graduada:
 
-Roseira Maria Dias Maia Seabra.
+[nome].
 
 8 de Abril de 2004:
 
 Enfermeira especialista:
 
-Maria Clara Rodrigues Morais.
+[nome].
 
 Enfermeira graduada:
 
-Zulmira Duarte Cruz Dias Guimarães.
+[nome].
 
 9 de Abril de 2004:
 
 Enfermeiras especialistas:
 
-Maria Conceição Veiga Guimarães.
+[nome].
 
-Maria Paula Sousa Rajão Moreno.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

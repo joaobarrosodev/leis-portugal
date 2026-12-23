@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 980/2022
 
-Por ter sido publicado com inexatidão o [Despacho n.º 11801/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11801-2022-201913350), de 7 de outubro, no Diário da República, 2.ª série, n.º 194/2022, retifica-se que onde se lê «Licenciado Luís Miguel Nunes Serra da Silva, com efeitos a partir de 19.09.2022;» deve ler-se «Mestre Luís Miguel Nunes Serra da Silva, com efeitos a partir de 19.09.2022;».
+Por ter sido publicado com inexatidão o [Despacho n.º 11801/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11801-2022-201913350), de 7 de outubro, no Diário da República, 2.ª série, n.º 194/2022, retifica-se que onde se lê «Licenciado [nome], com efeitos a partir de 19.09.2022;» deve ler-se «Mestre [nome], com efeitos a partir de 19.09.2022;».
 
 16 de novembro de 2022. - O Inspetor-Geral, Luís Capela.
 

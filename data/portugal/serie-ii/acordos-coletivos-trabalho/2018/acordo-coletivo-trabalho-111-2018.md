@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,11 +116,11 @@ Dr. Basílio Horta, na qualidade de Presidente do Conselho de Administração do
 
 Pela FESAP, Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Sr. José Joaquim Abraão, na qualidade de Secretário-Geral e Mandatário da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
+Sr. [nome], na qualidade de Secretário-Geral e Mandatário da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Sr. Carlos Miguel Dias Moreira, na qualidade de Mandatário do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
+Sr. [nome], na qualidade de Mandatário do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -590,11 +592,11 @@ Pela Associação Sindical:
 
 Pela FESAP, Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, na qualidade de Secretário-Geral e Mandatário da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
+[nome], na qualidade de Secretário-Geral e Mandatário da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Carlos Miguel Dias Moreira, na qualidade de Mandatário do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
+[nome], na qualidade de Mandatário do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
 
 Depositado em 30 de maio de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 95/2018, a fls. 86 do Livro n.º 2.
 

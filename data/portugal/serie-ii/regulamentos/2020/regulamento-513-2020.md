@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -243,7 +245,7 @@ k) Coletor: tubagem, em geral enterrada, destinada a assegurar a condução das 
 
 l) Concedente: o Município de Oliveira de Azeméis
 
-m) Entidade Gestora: a sociedade anónima denominada INDAQUA Oliveira de Azeméis - Gestão de Águas de Oliveira de Azeméis, S. A.,
+m) Entidade Gestora: a sociedade anónima denominada INDAQUA Oliveira de Azeméis - Gestão de [nome], S. A.,
 
 n) Contador: instrumento concebido para medir, totalizar e indicar o volume, nas condições da medição, da água que passa através do transdutor de medição;
 

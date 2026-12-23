@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:148963670:por
 title: Regulamento n.º 1034/2020
 short_title: null
-summary: Alteração ao Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista Manuel Gomes da Costa
+summary: Alteração ao Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -43,7 +43,9 @@ legal_status_basis:
     detail: O presente regulamento, uma vez homologado pelo Reitor da U.Porto, entra em vigor no dia seguinte ao da respetiva
       publicação no Diário da República, e revoga o [Regulamento n.º 1034/2020], publicado no Diário da República, 2.ª série,
       n.º 253, de 31 de dezembro de 2020.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Regulamento n.º 1034/2020
 
-Alteração ao Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista Manuel Gomes da Costa
+Alteração ao Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista [nome]
 
 Rogério Bacalhau Coelho, Presidente da Câmara Municipal de Faro, torna público que a alteração ao regulamento referido em título foi aprovada em reunião da Câmara Municipal de 06/04/2020 e em sessão da Assembleia Municipal de 07/10/2020, tendo sido o respetivo projeto de regulamento precedido de apreciação pública, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, mediante publicação no Diário da República, 2.ª série, n.º 93, de 13/05/2020.
 
@@ -118,13 +120,13 @@ E para constar e legais efeitos se lavrou o presente edital, o qual vai ser afix
 
 16 de outubro de 2020. - O Presidente da Câmara Municipal, Rogério Bacalhau Coelho.
 
-Alteração do Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista Manuel Gomes da Costa
+Alteração do Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista [nome]
 
-A Câmara Municipal de Faro, reconhecendo a importância de distinguir e homenagear os melhores profissionais e promotores com maior mérito na preservação do património edificado e na construção do meio urbano e no sentido de dar maior visibilidade e atração ao Prémio, pretende implementar alterações no regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista Manuel Gomes da Costa.
+A Câmara Municipal de Faro, reconhecendo a importância de distinguir e homenagear os melhores profissionais e promotores com maior mérito na preservação do património edificado e na construção do meio urbano e no sentido de dar maior visibilidade e atração ao Prémio, pretende implementar alterações no regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista [nome].
 
 Foi neste contexto que se consultaram as entidades: Direção Regional de Cultura do Algarve, a Associação Portuguesa dos Arquitetos Paisagistas, a Ordem dos Arquitetos e Universidade do Algarve no sentido de apresentarem os seus contributos ao projeto do regulamento, bem como pelo facto de se prever virem a fazer parte do júri do Prémio.
 
-Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, nos termos do disposto no artigo 23.º, n.º 2, alínea e) e na alínea k) do n.º 1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, a Câmara Municipal aprovou e submeteu a presente alteração ao Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista Manuel Gomes da Costa, a consulta pública, ao abrigo e nos termos do artigo 101.º do CPA.
+Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, nos termos do disposto no artigo 23.º, n.º 2, alínea e) e na alínea k) do n.º 1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, a Câmara Municipal aprovou e submeteu a presente alteração ao Regulamento do Prémio Municipal de Arquitetura e Arquitetura Paisagista [nome], a consulta pública, ao abrigo e nos termos do artigo 101.º do CPA.
 
 A presente alteração ao regulamento foi aprovado em reunião da Câmara Municipal de 06/04/2020 e posteriormente, em sessão da Assembleia Municipal de 07/10/2020, tendo sido o respetivo projeto de alteração ao regulamento submetido a apreciação pública, nos termos do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, mediante publicação no Diário da República, 2.ª série, n.º 93, de 13 de maio de 2020.
 

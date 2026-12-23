@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter saído com inexatidão o Despacho n.º 14247/2025, publicado no Diário 
 
 Onde se lê:
 
-«[...] Alexandre Mata de Oliveira.»
+«[...] [nome].»
 
 deve ler-se:
 
-«[...] Carlos Fernando Araújo Pinto.»
+«[...] [nome].»
 
 11 de dezembro de 2025. - A Diretora do Departamento de Recursos Humanos, Paula Susana Aparício Gonçalves Matos Ferreira.
 

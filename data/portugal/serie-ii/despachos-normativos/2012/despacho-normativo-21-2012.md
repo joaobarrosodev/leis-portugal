@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Ao abrigo do disposto no artigo 69.º da [Lei n.º 62/2007](https://diariodarepu
 
 O presente despacho entra em vigor no quinto dia após a sua publicação no Diário da República, nos termos do n.º 3 do artigo 58.º dos Estatutos da Universidade de Lisboa.
 
-26 de setembro de 2012. - O Secretário de Estado do Ensino Superior, ao abrigo de competência delegada pelo despacho n.º 645/2012, publicado no Diário da República, 2.ª série, n.º 12, de 17 de janeiro de 2012, João Filipe Cortez Rodrigues Queiró.
+26 de setembro de 2012. - O Secretário de Estado do Ensino Superior, ao abrigo de competência delegada pelo despacho n.º 645/2012, publicado no Diário da República, 2.ª série, n.º 12, de 17 de janeiro de 2012, [nome].
 
 ## ANEXO — (aos Estatutos da Universidade de Lisboa)
 

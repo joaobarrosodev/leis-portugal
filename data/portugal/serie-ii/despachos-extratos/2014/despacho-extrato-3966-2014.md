@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2225292:por
 title: Despacho (extrato) n.º 3966/2014
 short_title: null
-summary: Subdelega competências na diretora do Gabinete de Relações Internacionais e Protocolo, Dr.ª Ana Rita Ferreira
+summary: Subdelega competências na diretora do Gabinete de Relações Internacionais e Protocolo, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -104,9 +106,9 @@ validation:
 
 # Despacho (extrato) n.º 3966/2014
 
-Por despacho do Adjunto do Secretário-Geral da Assembleia da República, Dr. José Manuel Saraiva de Lemos Araújo, foi efetuada a seguinte subdelegação de competências:
+Por despacho do Adjunto do Secretário-Geral da Assembleia da República, Dr. [nome], foi efetuada a seguinte subdelegação de competências:
 
-1 - Nos termos e para os efeitos dos artigos 36.º e 37.º do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de novembro, na redação dada pelo Decreto-Lei n.º 6/96, de 31 de janeiro, subdelego na diretora do Gabinete de Relações Internacionais e Protocolo, Dr.ª Ana Rita Manteigas Sousa Pinto Ferreira, as seguintes competências que me foram delegadas pelo Despacho n.º 3599/2014, do Senhor Secretário-Geral da Assembleia da República, publicado no Diário da República, 2.ª série, n.º 47, de 7 de março de 2014:
+1 - Nos termos e para os efeitos dos artigos 36.º e 37.º do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de novembro, na redação dada pelo Decreto-Lei n.º 6/96, de 31 de janeiro, subdelego na diretora do Gabinete de Relações Internacionais e Protocolo, Dr.ª [nome], as seguintes competências que me foram delegadas pelo Despacho n.º 3599/2014, do Senhor Secretário-Geral da Assembleia da República, publicado no Diário da República, 2.ª série, n.º 47, de 7 de março de 2014:
 
 a) A autorização de aquisição de bens e serviços e as correspondentes despesas até (euro) 3000,00, desde que previamente cabimentadas e que não tenham natureza de encargo plurianual;
 

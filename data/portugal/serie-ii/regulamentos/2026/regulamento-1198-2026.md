@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -620,7 +622,7 @@ Aprovação pela Junta de Freguesia
 
 As alterações ao Regulamento e Tabela Geral de Taxas e Licenças da Freguesia Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo foi aprovado em reunião do Órgão Executivo da Junta de Freguesia, ao abrigo do disposto na alínea h) do n.º 1 do artigo 16º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
-13 de abril de 2026. - O Presidente da Junta de Freguesia, Sérgio Miguel Duarte Salvado. - O Secretário da Junta de Freguesia, Jorge Miguel Salvado Craveiro. - A Tesoureira da Junta de Freguesia, Elsa Maria de Jesus Pombo. - O Primeiro Vogal da Junta de Freguesia, Francisco Oliveira Gonçalves. - O Segundo Vogal da Junta de Freguesia, António João Correia dos Santos Mendes.
+13 de abril de 2026. - O Presidente da Junta de Freguesia, Sérgio Miguel Duarte Salvado. - O Secretário da Junta de Freguesia, Jorge Miguel Salvado Craveiro. - A Tesoureira da Junta de Freguesia, [nome]. - O Primeiro Vogal da Junta de Freguesia, Francisco Oliveira Gonçalves. - O Segundo Vogal da Junta de Freguesia, António João Correia dos Santos Mendes.
 
 Aprovação pela Assembleia de Freguesia
 

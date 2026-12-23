@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4610-1926-208010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4610-1926-208010
+  content_url: https://files.diariodarepublica.pt/1s/1926/04/08500/04340434.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3a4fe4637c904dba2f82a274e3cf6ca2d159e79e28c324dc11d9a0dcf1fbe2cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:56Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4610
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/08500/04340434.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/08500/04340434.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mi-“nistro das Colónias, de conformidade com o disposto no artigo 9.º do decreto n.º 11:376, de 23 de Dezembro de 1925, declarar que, a partir do dia 24 de Abril de 1926, será efectuado na tesouraria da Caixa Geral de Depósitos, em Lisboa, o pagamento das obrigações (séries 4.º, 5.º, 6.º, 7.º e 8.º), emitidas pelo govêrno geral da província de Angola, nos termos dos seus diplomas legislativos n.º 63 e 85, respectivamente, de 20 de Janeiro e 17 de Abril de 1925, que não tiverem sido satisfeitas na: mesma província, devendo observar-se as disposições aplicáveis do citado decreto n.º 11:370, de 23 de Dezembro de 1925. o
+
+Para ser publicada nos «Boletins Oficiais» de todas as colónias. -
+
+Paços do Govêrno da República, 2 de Abril de 1926.--.0 Ministro das Colônias, Ernesto Maria Vieira da Rocha.

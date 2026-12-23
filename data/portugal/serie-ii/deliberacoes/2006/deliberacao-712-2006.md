@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 712/2006. - Por deliberação do conselho de administração deste Instituto de 26 de Abril de 2006:
 
-Carlos Manuel Videira Correia Góis, enfermeiro-chefe, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Maio de 2006, pelo período de três meses.
+[nome], enfermeiro-chefe, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Maio de 2006, pelo período de três meses.
 
-Ana Maria Pereira Santos Seiça, enfermeira especialista, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Maio de 2006, pelo período de três meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Maio de 2006, pelo período de três meses.
 
-Maria do Carmo Pereirinha Vaz Flores, enfermeira especialista, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 3 de Maio de 2006, pelo período de três meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 3 de Maio de 2006, pelo período de três meses.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

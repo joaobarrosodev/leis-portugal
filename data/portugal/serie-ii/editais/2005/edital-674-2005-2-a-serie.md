@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ validation:
 
 # Edital n.º 674/2005 (2.ª série)
 
-Edital n.º 674/2005 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Superior de Engenharia na área científica de Engenharia Civil, grupo de disciplinas de Construções, aberto pelo edital n.º 600/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 105, de 1 de Junho de 2005, é constituído por:
+Edital n.º 674/2005 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Superior de Engenharia na área científica de Engenharia Civil, grupo de disciplinas de Construções, aberto pelo edital n.º 600/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 105, de 1 de Junho de 2005, é constituído por:
 
-Presidente - Maria de Fátima Lopes da Silva Ramos Morgado, professora-coordenadora, vice-presidente do Instituto Politécnico do Porto (por despacho de delegação de competências do presidente do Instituto Politécnico do Porto, publicado no Diário da República, 2.ª série, n.º 303, de 29 de Dezembro de 2004).
+Presidente - [nome], professora-coordenadora, vice-presidente do Instituto Politécnico do Porto (por despacho de delegação de competências do presidente do Instituto Politécnico do Porto, publicado no Diário da República, 2.ª série, n.º 303, de 29 de Dezembro de 2004).
 
 Vogais:
 
-José Ângelo Vasconcelos de Paiva, investigador-coordenador do Departamento de Edifícios do Laboratório Nacional de Engenharia Civil.
+[nome], investigador-coordenador do Departamento de Edifícios do Laboratório Nacional de Engenharia Civil.
 
-José Manuel Cardoso Teixeira, professor associado da Secção de Construções da Universidade do Minho.
+[nome], professor associado da Secção de Construções da Universidade do Minho.
 
-Aníbal Guimarães da Costa, professor associado com agregação do Departamento de Engenharia Civil da Faculdade de Engenharia da Universidade do Porto.
+[nome], professor associado com agregação do Departamento de Engenharia Civil da Faculdade de Engenharia da Universidade do Porto.
 
-Vítor Carlos Trindade Abrantes Almeida, professor cadedrático do Departamento de Engenharia Civil da Faculdade de Engenharia da Universidade do Porto.
+[nome], professor cadedrático do Departamento de Engenharia Civil da Faculdade de Engenharia da Universidade do Porto.
 
-José Manuel Carvalho, professor-coordenador do grupo de Construções do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professor-coordenador do grupo de Construções do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
 29 de Junho de 2005. - O Presidente, Luís J. S. Soares.

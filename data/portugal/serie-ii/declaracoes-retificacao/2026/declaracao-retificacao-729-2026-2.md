@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 2491/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/2491-2026-1062229533), publicado no Diário da República, 2.ª série, n.º 40, de 26 de fevereiro de 2026, retifica-se que onde se lê:
 
-«Por despacho do Presidente do Instituto Politécnico de Lisboa de 09.02.2026 foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de três anos, com Teresa Maria Pinto Eduardo Rombo.»
+«Por despacho do Presidente do Instituto Politécnico de Lisboa de 09.02.2026 foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de três anos, com [nome].»
 
 deve ler-se:
 
-«Por despacho do Presidente do Instituto Politécnico de Lisboa de 09.02.2026 foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de cinco anos, com Teresa Maria Pinto Eduardo Rombo.»
+«Por despacho do Presidente do Instituto Politécnico de Lisboa de 09.02.2026 foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado, com período experimental de cinco anos, com [nome].»
 
 27 de julho de 2026. - O Presidente do IPL, Prof. Doutor António José da Cruz Belo.
 

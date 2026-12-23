@@ -4,7 +4,7 @@ id: pt:dre:934179821:por
 title: Despacho (extrato) n.º 10533/2025
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas a termo resolutivo certo, na carreira/categoria de técnico
-  superior, com Rafaela Pinto Marimon.
+  superior, com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho (extrato) n.º 10533/2025
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência do Procedimento Concursal Comum aberto pelo Aviso n.º 1764/2024, publicado no Diário da República n.º 17, 2.ª série, de 24 de janeiro, e Código de Oferta de Emprego Público n.º OE202401/0753, publicado em 24/01, para ocupação de 1 posto de trabalho na carreira e categoria de Técnico Superior, e por Despacho, de 27 de fevereiro de 2024, do Senhor Presidente da Faculdade de Medicina Veterinária da Universidade de Lisboa, Professor Doutor Rui Manuel de Vasconcelos e Horta Caldeira, que homologou a lista unitária de ordenação final, foi preenchido um posto de trabalho disponível no Mapa de Pessoal da Faculdade de Medicina Veterinária da Universidade de Lisboa, mediante celebração de Contrato de Trabalho em Funções Públicas a termo resolutivo certo, com Rafaela Pinto Marimon, com efeitos a 01 de março de 2024, em período experimental, com a duração de 30 dias, ficando a trabalhadora posicionada na primeira posição remuneratória e nível remuneratório 16, da tabela remuneratória única dos trabalhadores que exercem Funções Públicas.
+Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência do Procedimento Concursal Comum aberto pelo Aviso n.º 1764/2024, publicado no Diário da República n.º 17, 2.ª série, de 24 de janeiro, e Código de Oferta de Emprego Público n.º OE202401/0753, publicado em 24/01, para ocupação de 1 posto de trabalho na carreira e categoria de Técnico Superior, e por Despacho, de 27 de fevereiro de 2024, do Senhor Presidente da Faculdade de Medicina Veterinária da Universidade de Lisboa, Professor Doutor [nome], que homologou a lista unitária de ordenação final, foi preenchido um posto de trabalho disponível no Mapa de Pessoal da Faculdade de Medicina Veterinária da Universidade de Lisboa, mediante celebração de Contrato de Trabalho em Funções Públicas a termo resolutivo certo, com [nome], com efeitos a 01 de março de 2024, em período experimental, com a duração de 30 dias, ficando a trabalhadora posicionada na primeira posição remuneratória e nível remuneratório 16, da tabela remuneratória única dos trabalhadores que exercem Funções Públicas.
 
 30 de setembro de 2024. - O Diretor Executivo, João Carlos Mingachos Oliveira.
 

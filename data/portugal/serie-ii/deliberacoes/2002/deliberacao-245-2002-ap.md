@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 245/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 20 de Setembro de 2001:
 
-Ivone Maria Loureiro Vilaça, enfermeira-chefe do quadro do Hospital Amato Lusitano - Castelo Branco, colocada no Hospital de D. Estefânia em regime de requisição, desde 28 de Agosto de 2000 - autorizada a prorrogação do regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de Novembro, com efeitos a 1 de Outubro de 2001.
+[nome], enfermeira-chefe do quadro do Hospital Amato Lusitano - Castelo Branco, colocada no Hospital de D. Estefânia em regime de requisição, desde 28 de Agosto de 2000 - autorizada a prorrogação do regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de Novembro, com efeitos a 1 de Outubro de 2001.
 
 2 de Janeiro de 2002. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

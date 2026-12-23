@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -284,13 +286,13 @@ Curry, S. (1995). Identificação das necessidades e das dificuldades das famíl
 
 Frost, M. et al (2010). Improving Family - Centered Care Through Research. Journal of Pediatric Nursing. 25. pp. 144-147.
 
-Harrison, T. (2010). Family - Centered Pediatric Nursing Care: State of the Science. Journal of Pediatric Nursing. 25. pp. 335-343.
+Harrison, T. (2010). Family - [nome]: State of the Science. Journal of Pediatric Nursing. 25. pp. 335-343.
 
 Farrell, M. (1992). Partnership in care: Paediatric nursing model. British Journal of Nursing. 1(4). pp. 175-176.
 
 Farrel, M.; Frost C. (1992). The most important needs of parents of critically ill children: parent's perceptions. Intensive Critical Care Nursing. 8. pp. 130-139.
 
-Figueiredo, M.; Charepe, Z. (2010). Intervenção Familiar: dos Conceitos aos Sistemas Terapêuticos. In Sequeira, C.; Sá, L. Do Diagnóstico à Intervenção em Saúde Mental (pp. 108-116). Porto: Sociedade Portuguesa de Enfermagem de Saúde Mental.
+Figueiredo, M.; Charepe, Z. (2010). Intervenção Familiar: dos Conceitos aos Sistemas Terapêuticos. [nome], C.; Sá, L. Do Diagnóstico à Intervenção em Saúde Mental (pp. 108-116). Porto: Sociedade Portuguesa de Enfermagem de Saúde Mental.
 
 Gibson, F.; Fletcher, M.; Casey, A. (2003). Classifying general and specialist children's nursing competencies. Journal of Advanced Nursing. 44(6). pp. 591-602.
 
@@ -318,7 +320,7 @@ Pedro, J. (2009) - Parceiros no cuidar: a perspectiva do enfermeiro no cuidar co
 
 [Regulamento n.º 123/2011](https://diariodarepublica.pt/dr/detalhe/regulamento/123-2011-3477012) de 18 de fevereiro. Diário da República, 2.ª série, n.º 35 (2011). Regulamento das Competências Específicas do Enfermeiro Especialista em Enfermagem de Saúde da Criança e do Jovem. Ordem dos Enfermeiros.
 
-Shields, L. et al (2009). Family - centered care for children in hospital (Review). The Cochrane Collaboration. John Wiley & Sons. 28p.
+Shields, L. et al (2009). Family - centered care for children in hospital (Review). The [nome]. [nome] & Sons. 28p.
 
 Taylor, J. (2000). Partnership in the community and hospital: a comparison. Paediatric Nursing. 12(5). pp. 28-30.
 

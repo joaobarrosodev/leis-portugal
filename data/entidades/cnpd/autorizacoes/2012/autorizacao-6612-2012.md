@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46804
 title: Autorização da CNPD n.º 6612/2012
 short_title: null
-summary: MARIA MANUELA PINHO PÓVOAS GODINHO — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA MANUELA PINHO PÓVOAS GODINHO'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 8716/ 2012
 AUTORIZAÇÃO N.º 6612/ 2012
-MARIA MANUELA PINHO PÓVOAS GODINHO , proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação farmácia póvoas godinho unipessoal Lda e endereço rua 1º de dezembro, nº19 Samouco 2890-214 samouco
+[nome] , proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação farmácia [nome] unipessoal Lda e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Área pagamento/ Área de venda/
 Há visualização das imagens em tempo real.
@@ -94,11 +94,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável MARIA MANUELA PINHO PÓVOAS GODINHO
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ o acesso às imagens é feito presencialmente na farmácia. ao responsável no seguinte endereço/contacto: rua 1º de dezembro, nº19 samouco 2890-214 samouco
+Por solicitação Presencial/ o acesso às imagens é feito presencialmente na farmácia. ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

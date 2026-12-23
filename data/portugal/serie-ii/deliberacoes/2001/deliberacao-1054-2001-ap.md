@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1054/2001 - AP. - Por deliberação de 19 de Abril de 2001 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Anabela Reis dos Santos Girão, enfermeira - autorizada a concessão do regime de horário acrescido, com efeitos a 1 de Maio de 2001, até ao provimento de um lugar de enfermeiro, nível 1, através da transferência já em curso, no Centro de Saúde de Lousã. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - autorizada a concessão do regime de horário acrescido, com efeitos a 1 de Maio de 2001, até ao provimento de um lugar de enfermeiro, nível 1, através da transferência já em curso, no Centro de Saúde de Lousã. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Maio de 2001. - A Coordenadora Sub-Regional, Maria Hermínia Simões.

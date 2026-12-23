@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,8 +148,8 @@ Presidente - Eunice Rute Gonçalves, professora-adjunta da Escola Superior de Ho
 
 Vogais:
 
-Jorge Manuel Umbelino, professor associado da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa.
+[nome], professor associado da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa.
 
-Vítor Manuel Cadete Ambrósio, professor-adjunto da Escola Superior de Hotelaria e Turismo do Estoril.
+[nome], professor-adjunto da Escola Superior de Hotelaria e Turismo do Estoril.
 
 16 de Julho de 2001. - A Presidente do Conselho Directivo, Eunice Rute Gonçalves.

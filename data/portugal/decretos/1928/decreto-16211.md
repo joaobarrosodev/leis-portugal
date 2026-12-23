@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16211-1928-602736
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16211-1928-602736
+  content_url: https://files.diariodarepublica.pt/1s/1928/12/28400/24982499.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:59:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9da2a8c3cce012d1a69acebe983239d4d81bbdef7d3fe143c9961afe71c9f3ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:59:17Z'
+  checked_at: '2026-12-23T14:48:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16211
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/12/28400/24982499.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/12/28400/24982499.pdf)
+
+Considerando que os sargentos do secretariado militar, cujo quadro foi. criado pelo decreto n.º 3:919, de 28 de Fevereiro de 1918, são destinados ao serviço de amanuenses.-das repartições e estabelecimentos militares;
+
+Considerando que o mesmo decreto determinou que uma das concições de preferência para a colocação na escala dos sargentos que ingressassem no mesmo quadro, em igualdado de classificação de provas do con-“curso, era a habilitação especial de dactilografia, que facilitava o serviço de amanuense;
+
+Considerando que hojo a máquina de eserover é empregada geralmente nas repartições e estabelecimentos militares o que por isso é absolutamente indispensável que aquela habilitação passe a ser exigida não só aos actuais sargentos do quadro referido, como aos que-de futuro nêle vierem a ingressar; :
+
+Usando da faculdade que mo confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1920, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinto:
+
+Artigo 1.º Os actuais sargentos de quadro do seere-“tariado militar são obrigados 20. uso da máquina de escrever para a execução correcta do expediente que lhes for determinado, não sendo concedidas readmissões aos que, no prazo de um áno, a tal não estiverem habilitados, o que será, dentro deste prazo ou findo êle, devidamente atestado pelos chefes sob cujas ordens servirem.
+
+Art. 2.º Os actuais segundos sargentos do mesmo quadro que satisfizerem às condições de promoção ao - pôsto imediato não serão promovidos sem posguirem a reforila habilitação, sendo-lhes demorada a promoção, e 10 Dk DEZEMBRO DE 1928 reservadas as respectivas vagas dentro do prazo de seis meses; destinado a poderem adquiri-la, findo o qual serão preteridos,
+
+Art. 3.º Para os.actuais sargentos do mesmo quadro que estão fregiientando a Escola Central de Sargentas o gue rio concluam .o respectivo curso serão os prazos a que se referem os artigos anteriores contados desde a data em que se aprosentarem nas repartições e estabelezimentos militares. de regresso. da mesma Escola.
+
+Art. 4.º A roferida habilitação será de futuro exigida para q ingresso no citado quadro.
+
+Art. 5:º Fica revogada a legislação cm contrário. Deicrminu-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+O: Ministros de todas as Repartições o façam imprimir, nublicar e correr. Dado nos Paços do Govêrno da República, em 10 de Dezembro de 1928. — AxtÓxIO ÓsCAR DE Fragoso CarmoNA — José Vicente de Freitas — Mário de Figueiredo — António de Oliveira Solazar — Júlio Lrnesio de Morais Sarmento — Anibal de Mesquita Quimarães — Eduardo Aguiar Bragança — José Bacelar Bebiono-— Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo.
+
+cratera A e mera

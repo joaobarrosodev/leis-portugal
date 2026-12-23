@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,17 +84,17 @@ validation:
 
 # Portaria n.º 16/2011
 
-Manda o Chefe do Estado-Maior da Armada, promover no posto de Segundo-Tenente Aluno da classe Médicos Navais, pela ordem que vão indicados a contar de 01 de Outubro de 2010, os Guarda - Marinha do Curso ALM Roboredo e Silva, que concluíram com aproveitamento o 6.º ano, de acordo com o Despacho n.º 77/2004 de 29 de Novembro do Almirante CEMA, nos termos da alínea c) do n.º 1 do artigo 68.º do EMFAR.
+Manda o Chefe do Estado-Maior da Armada, promover no posto de Segundo-Tenente Aluno da classe Médicos Navais, pela ordem que vão indicados a contar de 01 de Outubro de 2010, os Guarda - Marinha do Curso [nome], que concluíram com aproveitamento o 6.º ano, de acordo com o Despacho n.º 77/2004 de 29 de Novembro do Almirante CEMA, nos termos da alínea c) do n.º 1 do artigo 68.º do EMFAR.
 
 Médicos navais:
 
-27704, Tiago Manuel Ribeiro de Oliveira.
+[número], [nome].
 
-27604, Maria Rita Sousa Dias Araújo.
+[número], [nome].
 
-27804, Sílvia Guiomar Lúcio Vieira.
+[número], [nome].
 
-27904, Mário António Ferreira Canastro.
+[número], [nome].
 
 Os vencimentos do novo posto são devidos a partir de 01 de Outubro de 2010, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

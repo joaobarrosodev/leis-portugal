@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -886,7 +888,7 @@ I.6.1.3.2 - Em material reprodutível ... 7,20
 
 1.6.3.3 - Acetato ... 1,55
 
-1.6.4 - De originais fotográficos do Arquivo Américo Ribeiro - por cada fotografia em formato postal ... 9,25
+1.6.4 - De originais fotográficos do Arquivo [nome] - por cada fotografia em formato postal ... 9,25
 
 1.6.5 - De documentos sonoros - por cada unidade de suporte utilizado para gravação:
 
@@ -2196,7 +2198,7 @@ Nota. - Nos estabelecimentos em que sejam devidas taxas pela intervenção do Se
 
 ### CAPÍTULO XX — Pavilhões gimnodesportivos
 
-20.1 - Pavilhão escolar/Municipal João dos Santos - por hora ou fracção:
+20.1 - Pavilhão escolar/Municipal [nome] - por hora ou fracção:
 
 20.1.1 - Treinos/ensaios/montagens/desmontagens:
 
@@ -2646,7 +2648,7 @@ Nota. - Nos estabelecimentos em que sejam devidas taxas pela intervenção do Se
 
 24.2.3.4 - Entidades privadas não concelhias ... 69,10
 
-24.3 - Cedência do fórum municipal Luísa Todi:
+24.3 - Cedência do fórum municipal [nome]:
 
 24.3.1 - Ensaios/montagens/desmontagens por cada meio-dia de utilização):
 
@@ -2714,7 +2716,7 @@ Nota. - Nos estabelecimentos em que sejam devidas taxas pela intervenção do Se
 
 24.3.3 - As taxas previstas em 24.3 acresce, por cada hora suplementar (percentagem) ... 30,00
 
-24.4 - Cinema Charlot - auditório municipal:
+24.4 - [nome] - auditório municipal:
 
 24.4.1 - Ensaios/montagens/desmontagens (por cada meio-dia de utilização):
 
@@ -2784,7 +2786,7 @@ Nota. - Nos estabelecimentos em que sejam devidas taxas pela intervenção do Se
 
 24.5 - Entradas em Museus Municipais - Galeria de Pintura Quinhentista, Casa do Corpo Santo, Casa de Bocage,
 
-Museu Sebastião da Gama e Museu do Trabalho ... 1,05
+Museu [nome] do Trabalho ... 1,05
 
 ### CAPÍTULO XXV — Urbanismo e edificação
 

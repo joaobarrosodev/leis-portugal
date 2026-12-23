@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2068771:por
 title: Deliberação n.º 633/2007
 short_title: null
-summary: Nomeação de António Rodrigues Assunção na categoria de assistente de cirurgia vascular da carreira médica hospitalar
+summary: Nomeação de [nome] na categoria de assistente de cirurgia vascular da carreira médica hospitalar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 633/2007
 
-Por deliberação do conselho de administração de 27 de Fevereiro de 2007, António Rodrigues Assunção, assistente eventual de cirurgia vascular do Hospital Geral de Santo António, E. P. E., foi nomeado definitivamente, por urgente conveniência de serviço, precedendo concurso, na categoria de assistente de cirurgia vascular, escalão 1, índice 120, da carreira médica hospitalar do quadro de pessoal deste Hospital, no regime de trabalho de tempo completo, ficando exonerado do lugar que ocupa, com efeitos a partir de 27 de Fevereiro de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 27 de Fevereiro de 2007, [nome], assistente eventual de cirurgia vascular do Hospital Geral de Santo António, E. P. E., foi nomeado definitivamente, por urgente conveniência de serviço, precedendo concurso, na categoria de assistente de cirurgia vascular, escalão 1, índice 120, da carreira médica hospitalar do quadro de pessoal deste Hospital, no regime de trabalho de tempo completo, ficando exonerado do lugar que ocupa, com efeitos a partir de 27 de Fevereiro de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Março de 2007. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

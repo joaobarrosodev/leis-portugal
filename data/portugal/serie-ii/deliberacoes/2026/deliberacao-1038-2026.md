@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Considerando que, o RGPD prevê, no seu artigo 37.º, que a entidade responsáve
 
 Considerando que, a Encarregado de Proteção de Dados da APA, I. P., designada a coberto da [Deliberação n.º 289/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/289-2023-208641124), de 27 de janeiro, do Conselho Diretivo da APA I. P., publicada no DR n.º 53/2023, 2.ª série, de 15 de março de 2023, cessa as respetivas funções a 30 de abril de 2026;
 
-O Conselho Diretivo da APA, I. P., no âmbito das competências próprias constantes do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e da Lei Orgânica da APA, I. P. e dando cumprimento ao citado no artigo 37.º do RGPD, delibera designar como Encarregado de Proteção de Dados da APA, I. P., a técnica superior, Vera Alexandra Miranda Monge, integrada no mapa de pessoal da APA, I. P., por deter o perfil profissional necessário ao desempenho das correspondentes funções.
+O Conselho Diretivo da APA, I. P., no âmbito das competências próprias constantes do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e da Lei Orgânica da APA, I. P. e dando cumprimento ao citado no artigo 37.º do RGPD, delibera designar como Encarregado de Proteção de Dados da APA, I. P., a técnica superior, [nome], integrada no mapa de pessoal da APA, I. P., por deter o perfil profissional necessário ao desempenho das correspondentes funções.
 
 A presente deliberação produz efeitos a partir de 1 de maio de 2026.
 

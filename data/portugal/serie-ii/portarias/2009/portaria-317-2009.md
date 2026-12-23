@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,33 +91,33 @@ validation:
 
 Por portaria de 30 de Setembro de 2008 de S.Exa. o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente do Serviço de administração militar e foram promovidos ao posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante 16409801, Edgar Miguel Vicente Fontes - 14,23
+Aspirante [número], [nome] - 14,23
 
-Aspirante 11013003, Hélio de Jesus Branco Fernandes - 13,91
+Aspirante [número], [nome] - 13,91
 
-Aspirante 18994403, Rodrigo Garcia Gonçalves Brito - 13,78
+Aspirante [número], [nome] - 13,78
 
-Aspirante 06542102, Mário Sérgio Oliveira Miguel - 13,55
+Aspirante [número], [nome] - 13,55
 
-Aspirante 05775103, Nuno Manuel Tavares Fernandes - 13,36
+Aspirante [número], [nome] - 13,36
 
-Aspirante 02637801, Pedro Filipe Martins Ferreira - 13,18
+Aspirante [número], [nome] - 13,18
 
-Aspirante 18768300, Rui Daniel Farinha Oliveira - 13,15
+Aspirante [número], [nome] - 13,15
 
-Aspirante 16000801, Bruno Miguel Henriques Pereira - 13,11
+Aspirante [número], [nome] - 13,11
 
-Aspirante 12497103, André Miguel Maroco Carvalho - 13,10
+Aspirante [número], [nome] - 13,10
 
-Aspirante 18225602, Carlos Manuel Paixão de Carvalho - 13,03
+Aspirante [número], [nome] - 13,03
 
-Aspirante 16278397, Luís Miguel Jorge Branco - 12,96
+Aspirante [número], [nome] - 12,96
 
-Aspirante 11502802, António Marcos Medeiros Silva - 12,71
+Aspirante [número], [nome] - 12,71
 
-Aspirante 05253803, Carlos Miguel Isidoro de Oliveira - 12,65
+Aspirante [número], [nome] - 12,65
 
-Aspirante 04586502, José Manuel Mendes Henriques - 12,59
+Aspirante [número], [nome] - 12,59
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2008, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

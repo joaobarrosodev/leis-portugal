@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,19 +160,19 @@ h) Outras experiências relevantes, com implicação directa ou indirecta no des
 
 12 - Composição do júri:
 
-Presidente - Ana Maria Lobato de Andrade dos Santos Martins Pacheco, presidente da Escola Superior de Enfermagem - Calouste Gulbenkian.
+Presidente - [nome], presidente da Escola Superior de Enfermagem - Calouste Gulbenkian.
 
 Vogais efectivos:
 
-Beatriz Rodrigues de Araújo, professora-coordenadora da Escola Superior de Enfermagem - Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem - Calouste Gulbenkian.
 
-Maria Manuela Almendra Magalhães, professora-adjunta da Escola Superior de Enfermagem - Calouste Gulbenkian.
+[nome], professora-adjunta da Escola Superior de Enfermagem - Calouste Gulbenkian.
 
 Vogais suplentes:
 
-Arminda Anes Pinheiro, professora-coordenadora da Escola Superior de Enfermagem - Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem - Calouste Gulbenkian.
 
-Maria Goreti Silva Ramos Mendes, professora-coordenadora da Escola Superior de Enfermagem - Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem - Calouste Gulbenkian.
 
 Legislação aplicável - Decretos-Leis n.os [185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, [192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, e, supletivamente, [204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho.
 

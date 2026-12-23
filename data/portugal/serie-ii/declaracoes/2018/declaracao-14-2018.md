@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ validation:
 
 # Declaração n.º 14/2018
 
-O Conselho dos Julgados de Paz, pela [Deliberação n.º 18/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/18-2018-114453515), de 9 de abril e atento o disposto no artigo 65.º n.º 4 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07; considerando o volume de atos inspetivos; e que, brevemente, a seu pedido, será aposentado o Sr. Inspetor deste Conselho, Dr. António dos Santos Carreiro; nomeia, para a realização de atos inspetivos, a título de "auxiliar", a Sr.ª Juíza de Paz, Dr.ª Maria de Ascensão Ribeiro Pires Arriaga, mantendo, nesta situação, titularidade do Julgado de Paz onde se encontra colocada, nos termos legais.
+O Conselho dos Julgados de Paz, pela [Deliberação n.º 18/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/18-2018-114453515), de 9 de abril e atento o disposto no artigo 65.º n.º 4 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07; considerando o volume de atos inspetivos; e que, brevemente, a seu pedido, será aposentado o Sr. Inspetor deste Conselho, Dr. [nome]; nomeia, para a realização de atos inspetivos, a título de "auxiliar", a Sr.ª [nome], Dr.ª [nome], mantendo, nesta situação, titularidade do Julgado de Paz onde se encontra colocada, nos termos legais.
 
 Posse no Conselho dos Julgados de Paz, na data que acordar com o Presidente deste Conselho.
 
 Para publicação no Diário da República, 2.ª série.
 
-12 de abril de 2018. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+12 de abril de 2018. - O Presidente, [nome], Juiz Conselheiro.
 
 311272562

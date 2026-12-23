@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,10 +102,10 @@ Faz saber que, nos termos da alínea m) do n.º 2 do artigo 68.º da [Lei n.º 1
 
 O município de Vila Franca de Xira mandará demolir as barracas que se mantiverem em situação ilegal para além do prazo concedido.
 
-Na impossibilidade de serem consultados todos os interessados, tendo em conta que não foi possível notificá-los pessoalmente, os que queiram pronunciar-se sobre a presente decisão deverão fazê-lo, por escrito, até dia 15 de Novembro de 2002, para o vereador Ramiro Matos, processo n.º 98 751 DAG/DGA GENERI, do DHU/DAHU, Rua de Joaquim Pedro Monteiro, 35 e 37, 2600 Vila Franca de Xira.
+Na impossibilidade de serem consultados todos os interessados, tendo em conta que não foi possível notificá-los pessoalmente, os que queiram pronunciar-se sobre a presente decisão deverão fazê-lo, por escrito, até dia 15 de Novembro de 2002, para o vereador [nome], processo n.º 98 751 DAG/DGA GENERI, do DHU/DAHU, Rua [morada] e 37, 2600 Vila Franca de Xira.
 
 Para constar se publica o presente edital no Diário da República, num jornal mais lido na área do concelho e nos locais do costume.
 
-E eu, Maria Paula Cordeiro Ascensão, directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral, o subscrevi.
 
 17 de Outubro de 2002. - Por competência delegada da Presidente da Câmara, o Vereador, Ramiro Matos.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1076923184:por
 title: Deliberação n.º 379/2026
 short_title: null
-summary: Designação, em regime de substituição, da Mestre Inês Ferreira de Sousa Alves, no cargo de Administradora da Região
-  Hidrográfica do Algarve da Agência Portuguesa do Ambiente, I. P.
+summary: Designação, em regime de substituição, da Mestre [nome], no cargo de Administradora da Região Hidrográfica do Algarve
+  da Agência Portuguesa do Ambiente, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação n.º 379/2026
 
-Designação, em regime de substituição, da Mestre Inês Ferreira de Sousa Alves, no cargo de Administradora da Região Hidrográfica do Algarve da Agência Portuguesa do Ambiente, I. P.
+Designação, em regime de substituição, da Mestre [nome], no cargo de Administradora da Região Hidrográfica do Algarve da Agência Portuguesa do Ambiente, I. P.
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelos [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto, [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro, [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7 de dezembro e [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -115,7 +117,7 @@ Considerando a vacatura do lugar de Administrador da Região Hidrográfica do Al
 
 O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, da Mestre Inês Ferreira de Sousa Alves, no cargo de Administradora da Região Hidrográfica do Algarve.
+Proceder à designação, em regime de substituição, da Mestre [nome], no cargo de Administradora da Região Hidrográfica do Algarve.
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -125,26 +127,6 @@ A presente deliberação produz efeitos a 1 de março de 2026.
 
 Síntese curricular
 
-Dados pessoais:
-
-Nome: Inês Ferreira de Sousa Alves
-
-Data de nascimento: 05 de outubro de 1976 Habilitações académicas:
-
-Mestre em Engenharia do Ambiente, perfil Ordenamento do Território e Impactes Ambientais (2011).
-
-Pós-graduada em Gestão e Políticas do Ambiente (2005). Licenciada em Engenharia do Ambiente (pré-Bolonha) (2002).
-
-Atividade profissional:
-
-Técnica superior da Divisão de Ordenamento e Valorização do Departamento do Litoral e Proteção Costeira da APA, I. P.(2021-presente): Responsável pela apreciação e elaboração de pareceres técnicos no âmbito da colaboração da APA, I. P. com o Ministério Público, em ações de reconhecimento de propriedade privada e outras ações judiciais incidentes no litoral; Representante da Autoridade Nacional da Água - APA, I. P., nas mencionadas ações judiciais; gestão e instrução de processos de domínio público hídrico/marítimo; elaboração de pareceres técnicos e notas de apoio à decisão, com foco no Domínio Público Hídrico/Marítimo e zona costeira; Elaboração, acompanhamento e gestão técnica e revisão de projetos e planos; Apoio à análise e elaboração de pareceres técnicos no âmbito de AIA e AAE; em matéria de contratação pública (CCP): preparação de peças, metodologias de avaliação, análise de propostas e acompanhamento da execução contratual.
-
-Chefe de Projeto/Técnica superior com responsabilidade na gestão de projetos da Polis Litoral Sudoeste - Sociedade para a Requalificação e Valorização do Sudoeste Alentejano e Costa Vicentina, S. A. (2016-2021): Gestão técnica e acompanhamento de contratos de empreitadas e de prestações de serviços com intervenção específica na gestão do litoral e defesa costeira, ordenamento do território e conservação da natureza; Condução de procedimentos de contratação pública (CCP) e preparação de candidaturas a fundos europeus; Preparação de processos para visto prévio do Tribunal de Contas e articulação de pareceres/licenciamentos com ICNF, municípios, APA/ARH, CCDR e capitanias; Coordenação de equipas e consultores; sessões de participação pública e gestão de stakeholders.
-
-Chefe de Projeto/Técnica superior nas Direções de Gestão de Projetos e Prospeção e Conceção da Parque EXPO 98, S. A. (2009-2016): Gestão integrada de investimentos de proteção costeira e requalificação ambiental; Contratação pública (CCP) - peças, júris,
-
-relatórios e gestão contratual; candidaturas e execução de projetos cofinanciados; Processos de Tribunal de Contas e articulação com entidades setoriais e territoriais; comunicação pública; Implementação de sistemas de gestão da qualidade e ambiente (ISO 9001 e ISO 14001) e responsável pelo desenvolvimento da componente ambiental e estratégias de sustentabilidade de operações integradas de requalificação urbana e ambiental em projetos nacionais e internacionais, de interesse público.
-
-Experiência anterior (breve síntese) - Consultoria, auditoria, docência e investigação (2005-2008) - ALGAR: apoio à implementação de sistema integrado de gestão (qualidade e ambiente) e preparação para certificação ISO (9001/14001) no operador regional do sistema de gestão de resíduos urbanos do Algarve; APA e CCDR Algarve: contributos para indicadores de desenvolvimento sustentável e relatório de estado do ambiente; Docência/formação/bolseira de investigação.
+[…]
 
 319977342

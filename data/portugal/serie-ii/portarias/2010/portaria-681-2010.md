@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1314752:por
 title: Portaria n.º 681/2010
 short_title: null
-summary: Promoção ao posto de TEN do ALF TMMT 133924-K Francisco Araújo Morais
+summary: Promoção ao posto de TEN do ALF TMMT [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Quadro de Oficiais TMMT
 
 Tenente, o:
 
-ALF, TMMT, 133924-K, Francisco Araújo Morais, BA4
+ALF, TMMT, [número], [nome], BA4
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2009.
 
 Mantém o escalão remuneratório em que se encontra.
 
-Ministério da Defesa Nacional, 11 de Janeiro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, Carlos José Tia, TGEN/PILAV.
+Ministério da Defesa Nacional, 11 de Janeiro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, [nome], TGEN/PILAV.
 
 203682669

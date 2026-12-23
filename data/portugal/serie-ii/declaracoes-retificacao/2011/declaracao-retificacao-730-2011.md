@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 730/2011
 
-Por ter saído com inexactidão o aviso n.º 5486/2011 no Diário da República, 2.ª série, n.º 38, de 23 de Fevereiro de 2011, procede-se à rectificação do mesmo. Assim, onde se lê «42501, Maria Arminda Diogo, Assistente Operacional, Direcção Municipal de Recursos Humanos» deve ler-se «42501, Maria Arminda Diogo, assistente técnica, Direcção Municipal de Recursos Humanos».
+Por ter saído com inexactidão o aviso n.º 5486/2011 no Diário da República, 2.ª série, n.º 38, de 23 de Fevereiro de 2011, procede-se à rectificação do mesmo. Assim, onde se lê «[número], [nome], Assistente Operacional, Direcção Municipal de Recursos Humanos» deve ler-se «[número], [nome], assistente técnica, Direcção Municipal de Recursos Humanos».
 
 5 de Abril de 2011. - A Directora do Departamento Municipal de Gestão de Recursos Humanos, Verónica Torgal Ferreira.
 

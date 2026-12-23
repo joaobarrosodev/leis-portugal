@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, 
 
 «Vogais:
 
-Doutor José Júlio Alferes, Professor Catedrático do Departamento de Informática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
+Doutor [nome], Professor Catedrático do Departamento de Informática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
 
 deve ler-se:
 
 «Vogais:
 
-Doutor José Júlio Alves Alferes, professor catedrático do Departamento de Informática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
+Doutor [nome], professor catedrático do Departamento de Informática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
 
 18 de Julho de 2011. - O Reitor, João Gabriel Monteiro de Carvalho e Silva.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,16 +168,16 @@ Presidente - Luís Miguel Salvador Machado Gomes, professor-adjunto e presidente
 
 Vogais efectivos:
 
-Nélia de Fátima Pinheiro Vaz, professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
 
-Rosa Maria Carvalhal da Silva, professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Angra do Heroísmo.
 
-Lucília Rosa Mateus Nunes, professora-adjunta da Escola Superior de Saúde de Setúbal.
+[nome], professora-adjunta da Escola Superior de Saúde de Setúbal.
 
 Vogais suplentes:
 
-Dulce dos Santos Gaspar Cabete, professora-adjunta da Escola Superior de Saúde de Setúbal.
+[nome], professora-adjunta da Escola Superior de Saúde de Setúbal.
 
-Maria de Lurdes dos Santos Martins, professora-adjunta da Escola Superior de Saúde de Setúbal.
+[nome], professora-adjunta da Escola Superior de Saúde de Setúbal.
 
 23 de Novembro de 2004. - O Presidente do Conselho Directivo, Luís Miguel Salvador Machado Gomes.

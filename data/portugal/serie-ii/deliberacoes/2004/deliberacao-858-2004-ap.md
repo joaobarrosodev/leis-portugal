@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 858/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 24 de Março de 2004:
 
-Paulo Jorge da Silva Guerreiro, auxiliar de apoio e vigilância do quadro de pessoal do Hospital de D. Estefânia - autorizada a licença parental por 15 dias, ao abrigo do disposto no n.º 2 do artigo 26.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com início a 19 de Março de 2004 e término a 2 de Abril do corrente ano.
+[nome], auxiliar de apoio e vigilância do quadro de pessoal do Hospital de D. Estefânia - autorizada a licença parental por 15 dias, ao abrigo do disposto no n.º 2 do artigo 26.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com início a 19 de Março de 2004 e término a 2 de Abril do corrente ano.
 
 31 de Março de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

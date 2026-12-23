@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 152/2006. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 23 de Janeiro de 2006, que ratificou o despacho do seu Presidente de 10 de Janeiro de 2006:
 
-Dr.ª Cristina Alexandra Paulo Coelho da Silva, juíza de direito em exercício de funções no Tribunal Administrativo e Fiscal de Loures e, em acumulação, no Tribunal Administrativo e Fiscal de Beja desde 6 de Outubro de 2005 - mantido o regime de acumulação até às próximas férias judiciais de Verão. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], juíza de direito em exercício de funções no Tribunal Administrativo e Fiscal de Loures e, em acumulação, no Tribunal Administrativo e Fiscal de Beja desde 6 de Outubro de 2005 - mantido o regime de acumulação até às próximas férias judiciais de Verão. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 24 de Janeiro de 2006. - O Presidente, Manuel Fernando dos Santos Serra.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Delegação de competências do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., no seu Presidente
 
-O Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., em reunião realizada em 27 de novembro de 2025, deliberou, ao abrigo das competências que lhe são conferidas pelo n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprovou o Novo Estatuto do Serviço Nacional de Saúde, e nos termos e para os efeitos do disposto no artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, bem como no artigo 6.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, delegar no seu Presidente, Dr. José Luís Gaspar Jorge, com faculdade de subdelegação, as seguintes competências:
+O Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., em reunião realizada em 27 de novembro de 2025, deliberou, ao abrigo das competências que lhe são conferidas pelo n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprovou o Novo Estatuto do Serviço Nacional de Saúde, e nos termos e para os efeitos do disposto no artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, bem como no artigo 6.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, delegar no seu Presidente, Dr. [nome], com faculdade de subdelegação, as seguintes competências:
 
 a) Autorizar despesas relativas à conservação, reparação e beneficiação das instalações, bem como à aquisição de bens e serviços, até ao montante de €40 000,00, incluindo a autorização para a abertura de procedimentos, a escolha do procedimento a adotar e a prática de todos os demais atos necessários à formação dos contratos, designadamente a decisão de qualificação dos concorrentes e a decisão de adjudicação;
 

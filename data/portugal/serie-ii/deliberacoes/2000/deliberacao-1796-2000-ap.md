@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1796/2000 - AP:
 
-David António Pinto Madanelo, enfermeiro graduado do quadro de pessoal deste Hospital - exonerado, a seu pedido, por despacho do conselho de administração de 28 de Setembro de 2000, com efeitos a 27 de Setembro de 2000, inclusive. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro graduado do quadro de pessoal deste Hospital - exonerado, a seu pedido, por despacho do conselho de administração de 28 de Setembro de 2000, com efeitos a 27 de Setembro de 2000, inclusive. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Setembro de 2000. - Pelo Conselho de Administração, o Administrador-Delegado, Vasconcellos Guimarães.

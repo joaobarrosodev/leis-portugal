@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1691/2011
 
 Rectifica o aviso n.º 20298/2011, publicado no Diário da República, 2.ª série, n.º 196, de 12 de Outubro de 2011
 
-Assim, onde se lê «foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com início de funções a 03 Outubro de 2011, com Rogério Paulo da Silva Guerra, para a carreira/categoria de Assistente Operacional/Coveiro, com remuneração pela 1.ª posição remuneratória/nível remuneratório 2.º, correspondente a 487,46 (euro) (quatrocentos e oitenta e sete euros e quarenta e seis cêntimos. (Isento de visto prévio)» deve ler-se «foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com início de funções a 3 de Outubro de 2011, com Rogério Paulo da Silva Guerra, para a carreira/categoria de assistente operacional/coveiro, com remuneração pela 1.ª posição remuneratória/nível remuneratório 1, correspondente a (euro) 485. (Isento de visto prévio)».
+Assim, onde se lê «foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com início de funções a 03 Outubro de 2011, com [nome], para a carreira/categoria de Assistente Operacional/Coveiro, com remuneração pela 1.ª posição remuneratória/nível remuneratório 2.º, correspondente a 487,46 (euro) (quatrocentos e oitenta e sete euros e quarenta e seis cêntimos. (Isento de visto prévio)» deve ler-se «foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com início de funções a 3 de Outubro de 2011, com [nome], para a carreira/categoria de assistente operacional/coveiro, com remuneração pela 1.ª posição remuneratória/nível remuneratório 1, correspondente a (euro) 485. (Isento de visto prévio)».
 
 28 de Outubro de 2011. - O Presidente, António F. da Fonseca Pereira.
 

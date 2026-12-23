@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 2077/2004 - AP. - Por deliberação de 7 de Outubro de 2004 do conselho de administração da Administração Regional de Saúde do Centro, foram autorizadas as celebrações de contratos de trabalho a termo certo, por um período de três meses, aos enfermeiros de nível 1 abaixo indicados:
 
-Andreia Sofia Santos Sousa, para o Centro de Saúde de Penacova, com início em 13 de Outubro de 2004.
+[nome], para o Centro de Saúde de Penacova, com início em 13 de Outubro de 2004.
 
-Magda Alexandra Costa Teixeira, para o Centro de Saúde de Penacova, com início em 12 de Outubro de 2004.
+[nome], para o Centro de Saúde de Penacova, com início em 12 de Outubro de 2004.
 
-Maria Armanda Correia Lucas, para o Centro de Saúde de Fernão de Magalhães, com início em 12 de Outubro de 2004.
+[nome], para o Centro de Saúde de Fernão de Magalhães, com início em 12 de Outubro de 2004.
 
-Paulo Alexandre Gomes Nunes, para o Centro de Saúde de Fernão de Magalhães, com início em 13 de Outubro de 2004.
+[nome], para o Centro de Saúde de Fernão de Magalhães, com início em 13 de Outubro de 2004.
 
 (Isento de fiscalização do Tribunal de Contas.)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2096061:por
 title: Portaria n.º 91/2011
 short_title: null
-summary: Passagem à situação de reforma do COR NIM 09119565, José Carlos da Assunção Teixeira
+summary: Passagem à situação de reforma do COR NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,8 +93,8 @@ validation:
 
 # Portaria n.º 91/2011
 
-Manda o Chefe do Estado-Maior do Exército que o COR NIM 09119565, José Carlos da Assunção Teixeira transite para a Situação de reforma Nos termos da alínea c) do n.º 1 do Artigo 17.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) de 26 de Fevereiro, conjugado com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444) de 06 de Março, devendo ser considerado nesta situação desde 30 de Dezembro de 2010.
+Manda o Chefe do Estado-Maior do Exército que o COR NIM [número], [nome] transite para a Situação de reforma Nos termos da alínea c) do n.º 1 do Artigo 17.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) de 26 de Fevereiro, conjugado com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444) de 06 de Março, devendo ser considerado nesta situação desde 30 de Dezembro de 2010.
 
-29 de Dezembro de 2010. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+29 de Dezembro de 2010. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, [nome], COR INF.
 
 204139492

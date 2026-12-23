@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:788801:por
 title: Deliberação n.º 126/2008
 short_title: null
-summary: Autorização do pedido de transferência da Interna da Especialidade de Pedopsiquiatria Sílvia Maria Andrade Barbosa
-  Tavares para a Unidade Hospitalar Maria Pia
+summary: Autorização do pedido de transferência da Interna da Especialidade de [nome] para a Unidade Hospitalar [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 126/2008
 
-Por deliberação do Conselho Directivo da Administração Central do Sistema de Saúde, IP de 27.09.2007, foi autorizado o pedido de transferência da interna de especialidade de Pedopsiquiatria, Sílvia Maria Andrade Barbosa Tavares, do Centro Hospitalar de Coimbra para o Centro Hospitalar do Porto, E. P. E., Unidade Hospital Maria Pia, com efeitos desde 2 de Novembro de 2007.
+Por deliberação do Conselho Directivo da Administração Central do Sistema de Saúde, IP de 27.09.2007, foi autorizado o pedido de transferência da interna de especialidade de Pedopsiquiatria, [nome], do Centro Hospitalar de Coimbra para o Centro Hospitalar do Porto, E. P. E., Unidade Hospital Maria Pia, com efeitos desde 2 de Novembro de 2007.
 
 13 de Dezembro de 2007. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.

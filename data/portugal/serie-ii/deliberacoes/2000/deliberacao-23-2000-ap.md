@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 23/2000 - AP. - Por deliberação do conselho de administração de 18 de Novembro de 1999:
 
-Beatriz Gusmão Pinheiro, assistente hospitalar de medicina interna deste Hospital - autorizada a praticar o regime de dedicação exclusiva, com o horário de trabalho de 42 horas semanais, previstos no n.º 3 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, a partir de 1 de Janeiro de 2000. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome], assistente hospitalar de medicina interna deste Hospital - autorizada a praticar o regime de dedicação exclusiva, com o horário de trabalho de 42 horas semanais, previstos no n.º 3 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, a partir de 1 de Janeiro de 2000. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 24 de Novembro de 1999. - O Administrador-Delegado, Vasconcellos Guimarães.

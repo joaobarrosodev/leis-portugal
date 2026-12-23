@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 11/2002 - AP. - Por deliberação de 6 de Novembro de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Dr. António Américo Ventura Pinto Coelho - autorizada a renovação da nomeação em comissão de serviço, pelo período de três anos, para o cargo de chefe de divisão de Apoio Técnico da Sub-Região de Saúde do Porto.
+Dr. [nome] - autorizada a renovação da nomeação em comissão de serviço, pelo período de três anos, para o cargo de chefe de divisão de Apoio Técnico da Sub-Região de Saúde do Porto.
 
 22 de Novembro de 2001. - Pelo Coordenador Sub-Regional, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

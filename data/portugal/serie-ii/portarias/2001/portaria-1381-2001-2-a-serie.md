@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1381/2001 (2.ª série)
 
-Portaria n.º 1381/2001 (2.ª série). - Manda o Chefe do Estato-Maior da Armada, em harmonia com a proposta do director do ISN, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao patrão de salva-vidas Jacinto Fernando Nascimento Neves, ao motorista de salva-vidas Eugénio Manuel M. de Abreu e aos marinheiros de salva-vidas Nuno Alexandre Castro Domingos e Tiago Alexandre Patuleia Pereira Bernardino, constante de relação adjunta que faz parte integrante desta portaria.
+Portaria n.º 1381/2001 (2.ª série). - Manda o Chefe do [nome], em harmonia com a proposta do director do ISN, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao patrão de salva-vidas [nome], ao motorista de salva-vidas [nome] e aos marinheiros de salva-vidas [nome], constante de relação adjunta que faz parte integrante desta portaria.
 
 26 de Julho de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.
 

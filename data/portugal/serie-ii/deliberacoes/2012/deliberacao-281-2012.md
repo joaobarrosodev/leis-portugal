@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 Ao abrigo das competências próprias constantes dos artigos 21.º e 38.º, n.os 2 e 3, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, republicada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, do n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, do [Decreto-Lei n.º 215/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2007-638538), de 29 de maio, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro e do artigo 35.º do Código do Procedimento Administrativo, que aprovaram, respetivamente, a Lei-quadro dos institutos públicos, o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, o diploma orgânico do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS) o regime das despesas públicas e o Código dos Contratos Públicos, o conselho diretivo do mesmo instituto delibera o seguinte:
 
-1 - Delegar no diretor do Departamento de Apoio Técnico do IGFSS, licenciado João André Esteves Martins Margalho, a competência para a instrução e pedido do parecer prévio vinculativo a que se referem o n.º 4 do artigo 26.º da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), que aprovou o Orçamento do Estado para o ano de 2012, e a Portaria n.º 9/2012, de 10 de janeiro.
+1 - Delegar no diretor do Departamento de Apoio Técnico do IGFSS, licenciado [nome], a competência para a instrução e pedido do parecer prévio vinculativo a que se referem o n.º 4 do artigo 26.º da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), que aprovou o Orçamento do Estado para o ano de 2012, e a Portaria n.º 9/2012, de 10 de janeiro.
 
 2 - A presente delegação de competências produz efeitos a 11 de janeiro de 2012, ratificando-se todos os atos praticados no âmbito das competências ora delegadas.
 

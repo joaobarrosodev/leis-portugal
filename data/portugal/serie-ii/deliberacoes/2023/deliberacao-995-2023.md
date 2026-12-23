@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222547415:por
 title: Deliberação n.º 995/2023
 short_title: null
-summary: Celebração de contratos de trabalho em funções públicas na categoria de enfermeiro gestor de Margarida Isabel Torgal
-  Marques Martins e Ana Maria Gaspar Alves
+summary: Celebração de contratos de trabalho em funções públicas na categoria de enfermeiro gestor de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 995/2023
 
-Por deliberação do Conselho de Administração do Centro Hospitalar Universitário Cova da Beira, E. P. E., de 02 de junho de 2023, e após conclusão do procedimento concursal comum para ocupação de dois postos de trabalho na categoria de enfermeiro gestor, com efeitos a 17 de março de 2023, data da homologação, foi autorizada a celebração de contratos de trabalho em funções públicas por tempo indeterminado, com Margarida Isabel Torgal Marques Martins e Ana Maria Gaspar Alves.
+Por deliberação do Conselho de Administração do Centro Hospitalar Universitário Cova da Beira, E. P. E., de 02 de junho de 2023, e após conclusão do procedimento concursal comum para ocupação de dois postos de trabalho na categoria de enfermeiro gestor, com efeitos a 17 de março de 2023, data da homologação, foi autorizada a celebração de contratos de trabalho em funções públicas por tempo indeterminado, com [nome].
 
 19 de setembro de 2023. - O Presidente do Conselho de Administração, Dr. João José Casteleiro Alves.
 

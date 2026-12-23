@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-José Custódio Marques Lucas, Enfermeiro Especialista, exerce funções na Unidade de Cuidados de Saúde Personalizados (UCSP) de Beja, acumulando funções no Instituto Politécnico de Beja.
+[nome], Enfermeiro Especialista, exerce funções na Unidade de Cuidados de Saúde Personalizados (UCSP) de Beja, acumulando funções no Instituto Politécnico de Beja.
 
-Carina Isabel Martins Rodrigues, Enfermeira Especialista exercendo funções no Centro de Saúde de Castro Verde, acumulando funções Instituto Politécnico de Beja.
+[nome], Enfermeira Especialista exercendo funções no Centro de Saúde de Castro Verde, acumulando funções Instituto Politécnico de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

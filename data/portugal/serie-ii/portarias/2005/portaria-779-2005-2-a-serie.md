@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TODCI:
 
 Major:
 
-CAP TODCI Q 049913-H, Fernando Manuel Rodrigues Palma Cavaco, DE.
+CAP TODCI Q [número], [nome], DE.
 
-CAP TODCI Q 049925-A, João Paulo Caldeira do Amaral Ramos Morgado, COFA.
+CAP TODCI Q [número], [nome], COFA.
 
-CAP TODCI Q 049968-E, Paulo Jorge de Pinho Fernandes, COFA.
+CAP TODCI Q [número], [nome], COFA.
 
 Preenchem as vagas em aberto no respectivo quadro especial, criadas pelo despacho n.º 19/2005/A, de 29 de Abril, do CEMFA.
 

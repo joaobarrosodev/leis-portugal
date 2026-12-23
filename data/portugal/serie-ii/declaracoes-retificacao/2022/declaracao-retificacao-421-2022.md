@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 421/2022
 
-Por ter saído inexata a publicação no Diário da República, 2.ª série, n.º 71, de 11 de abril de 2022, da [Deliberação n.º 455/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/455-2022-181901318), de 6 de janeiro de 2021, relativamente à delegação de competências do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., retifica-se no ponto ii, no vogal executivo Pedro Filipe Figueiredo Machado Ruas, alínea ii), parágrafo 4, onde se lê:
+Por ter saído inexata a publicação no Diário da República, 2.ª série, n.º 71, de 11 de abril de 2022, da [Deliberação n.º 455/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/455-2022-181901318), de 6 de janeiro de 2021, relativamente à delegação de competências do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., retifica-se no ponto ii, no vogal executivo [nome], alínea ii), parágrafo 4, onde se lê:
 
 «Para assegurar a regularidade da cobrança das receitas e dos pagamentos das despesas da ULSLA, EPE é constituído mandatário forense quando necessário ou conveniente, na falta ou impedimento da Presidente do Conselho de Administração;»
 

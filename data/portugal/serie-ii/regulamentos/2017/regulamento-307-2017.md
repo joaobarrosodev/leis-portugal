@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107486741:por
 title: Regulamento n.º 307/2017
 short_title: null
-summary: Regulamento do Arquivo Municipal Sophia de Mello Breyner
+summary: Regulamento do Arquivo Municipal [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,9 +122,9 @@ validation:
 
 # Regulamento n.º 307/2017
 
-Regulamento do Arquivo Municipal Sophia de Mello Breyner
+Regulamento do Arquivo Municipal [nome]
 
-Eduardo Vítor Rodrigues, Presidente da Câmara Municipal de Vila Nova de Gaia, torna público, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que a Câmara Municipal, em reunião ordinária realizada no dia 3 de abril de 2017, e a Assembleia Municipal de Vila Nova de Gaia, em reunião ordinária de 4 de maio de 2017, deliberaram aprovar, após consulta pública, o Regulamento do Arquivo Municipal Sophia de Mello Breyner, que se publica, nos termos e para os efeitos do disposto no artigo 139.º do Código do Procedimento Administrativo, o qual entra em vigor no dia imediato à sua publicação no Diário da República, sem prejuízo de tal publicação ser igualmente feita no Boletim Municipal e na Internet no sítio institucional do Município.
+Eduardo Vítor Rodrigues, Presidente da Câmara Municipal de Vila Nova de Gaia, torna público, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que a Câmara Municipal, em reunião ordinária realizada no dia 3 de abril de 2017, e a Assembleia Municipal de Vila Nova de Gaia, em reunião ordinária de 4 de maio de 2017, deliberaram aprovar, após consulta pública, o Regulamento do Arquivo Municipal [nome], que se publica, nos termos e para os efeitos do disposto no artigo 139.º do Código do Procedimento Administrativo, o qual entra em vigor no dia imediato à sua publicação no Diário da República, sem prejuízo de tal publicação ser igualmente feita no Boletim Municipal e na Internet no sítio institucional do Município.
 
 8 de maio de 2017. - O Presidente da Câmara, Eduardo Vítor Rodrigues.
 
@@ -130,11 +132,11 @@ Preâmbulo
 
 Considerando que:
 
-O património arquivístico municipal de Vila Nova de Gaia passou a ser promovido, conservado, preservado e difundido, a partir de um equipamento próprio designado por Arquivo Municipal Sophia de Mello Breyner, sem que tal tenha sido objeto de previsão regulamentar;
+O património arquivístico municipal de Vila Nova de Gaia passou a ser promovido, conservado, preservado e difundido, a partir de um equipamento próprio designado por Arquivo Municipal [nome], sem que tal tenha sido objeto de previsão regulamentar;
 
 Uma gestão verdadeiramente eficiente da documentação produzida e recebida pela Câmara Municipal de Vila Nova de Gaia, assim como pelos restantes órgãos, serviços e empresas municipais, depende de regras preestabelecidas atualizadas que garantam a sua recolha, tratamento, preservação, controlo e comunicação, no quadro da legislação e regulamentação arquivística aplicável;
 
-Importa, assim, definir, através de um novo regulamento, as funções do Arquivo Municipal Sophia de Mello Breyner, já no quadro da nova legislação aplicável, nomeadamente, da que aprova o regime de acesso à informação administrativa e ambiental e de reutilização dos documentos administrativos ([Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto) articulando, em condições de eficácia e eficiência, a sua relação com os restantes serviços, órgãos e empresas municipais, assim como com o público em geral.
+Importa, assim, definir, através de um novo regulamento, as funções do Arquivo Municipal [nome], já no quadro da nova legislação aplicável, nomeadamente, da que aprova o regime de acesso à informação administrativa e ambiental e de reutilização dos documentos administrativos ([Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto) articulando, em condições de eficácia e eficiência, a sua relação com os restantes serviços, órgãos e empresas municipais, assim como com o público em geral.
 
 Durante o período de consulta pública foram recolhidas sugestões dos interessados nos termos e para os efeitos do artigo 101.º, n.º 1 do Código do Procedimento Administrativo e foi ouvida, nos termos legais, a Direção Geral do Livro, dos Arquivos e das Bibliotecas (DGLAB):
 
@@ -148,7 +150,7 @@ O presente Regulamento é elaborado ao abrigo e nos termos do disposto nos artig
 
 ###### Artigo 2.º — Objeto
 
-1 - O presente Regulamento estabelece as normas gerais de funcionamento do Arquivo Municipal Sophia Mello Breyner, doravante designado por AMSMB, com sede na rua Conselheiro Veloso da Cruz, 711-723, em Vila Nova de Gaia.
+1 - O presente Regulamento estabelece as normas gerais de funcionamento do Arquivo Municipal [nome], doravante designado por AMSMB, com sede na rua Conselheiro [nome], 711-723, em Vila Nova de Gaia.
 
 2 - O AMSMB depende da competente unidade orgânica do Município de Vila Nova de Gaia e tem por função, recolher, conservar e difundir toda a documentação arquivística da autarquia, nos termos legais e regulamentares, incluindo conjuntos não orgânicos de documentos de arquivo de valor histórico, cultural, científico, social, ou outro, provenientes de entidades terceiras que revistam, para a autarquia, interesse público relevante.
 

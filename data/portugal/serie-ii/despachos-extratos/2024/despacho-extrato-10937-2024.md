@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,61 +132,61 @@ validation:
 
 # Despacho (extrato) n.º 10937/2024
 
-Por despacho de 04 de setembro de 2024, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. Luís Neves:
+Por despacho de 04 de setembro de 2024, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. [nome]:
 
 São delegadas nos dirigentes da Polícia Judiciária (PJ), no âmbito das respetivas unidades orgânicas, nos termos do n.º 2 do artigo 22.º do [Decreto-Lei n.º 137/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), de 13 de setembro (LOPJ), ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro (CPA), e no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro (CCP), todos na sua redação atual:
 
-Orlando Jorge Correia da Silva do Vale Mascarenhas, no Instituto de Polícia Judiciária e Ciências Criminais:
+[nome], no Instituto de Polícia Judiciária e Ciências Criminais:
 
-António Manuel Rodrigues Correia de Oliveira, na Unidade de Informação Financeira;
+[nome], na Unidade de Informação Financeira;
 
-Paula Cristina Sequeira do Sacramento, no Gabinete de Recuperação de Ativos;
+[nome], no Gabinete de Recuperação de Ativos;
 
-Francisco José dos Santos Silva, na Unidade de Prevenção e Apoio Tecnológico;
+[nome], na Unidade de Prevenção e Apoio Tecnológico;
 
-José Manuel Pires Leal, na Unidade de Informação Criminal;
+[nome], na Unidade de Informação Criminal;
 
-João Luís Simão Martins, na Unidade de Sistemas de Informação e Comunicações;
+[nome], na Unidade de Sistemas de Informação e Comunicações;
 
-Rui Gonçalo Corwissiano Domingos de Sousa Mamede, na Unidade de Armamento e Segurança;
+[nome], na Unidade de Armamento e Segurança;
 
-Alexandra Maria da Silva André Milhazes, no Laboratório de Polícia Científica;
+[nome], no Laboratório de Polícia Científica;
 
-José Luís Pereira Braguês, na Unidade de Perícia Financeira e Contabilística;
+[nome], na Unidade de Perícia Financeira e Contabilística;
 
-José Carlos Homem de Gouveia Pessoa Nunes, na Unidade de Perícia Tecnológica e Informática;
+[nome], na Unidade de Perícia Tecnológica e Informática;
 
-Manuela Dinis dos Santos, na Unidade Nacional Contraterrorismo;
+[nome], na Unidade Nacional Contraterrorismo;
 
-Pedro Miguel Ventura Pratas da Fonseca, na Unidade Nacional de Combate à Corrupção;
+[nome], na Unidade Nacional de Combate à Corrupção;
 
-Artur António Carvalho Vaz, na Unidade Nacional de Combate ao Tráfico de Estupefacientes;
+[nome], na Unidade Nacional de Combate ao Tráfico de Estupefacientes;
 
-Carlos Manuel Antão Cabreiro, na Unidade Nacional de Combate ao Cibercrime e à Criminalidade Tecnológica;
+[nome], na Unidade Nacional de Combate ao Cibercrime e à Criminalidade Tecnológica;
 
-José Pedro Mendes Leite Machado, na Diretoria do Norte;
+[nome], na Diretoria do Norte;
 
-João Manuel Alves de Oliveira, na Diretoria de Lisboa e Vale do Tejo;
+[nome], na Diretoria de Lisboa e Vale do Tejo;
 
-Fernando Manuel Pedrosa Jordão, na Diretoria do Sul;
+[nome], na Diretoria do Sul;
 
-Avelino José Faria Lima, no Departamento de Investigação Criminal de Leiria;
+[nome], no Departamento de Investigação Criminal de Leiria;
 
-Ricardo Filipe Tecedeiro, no Departamento de Investigação Criminal da Madeira;
+[nome], no Departamento de Investigação Criminal da Madeira;
 
-João Manuel Silva Bugia, no Departamento de Investigação Criminal de Setúbal;
+[nome], no Departamento de Investigação Criminal de Setúbal;
 
-José Alexandre Gomes da Silva Branco, no Departamento de Investigação Criminal de Portimão;
+[nome], no Departamento de Investigação Criminal de Portimão;
 
-Álvaro Davide Esteves Pires, na Direção de Serviços de Gestão Financeira e Patrimonial;
+[nome], na Direção de Serviços de Gestão Financeira e Patrimonial;
 
-Eugénia Maria Sirgado Simões da Silva, na Direção de Serviços de Gestão e Administração de Pessoal:
+[nome], na Direção de Serviços de Gestão e Administração de Pessoal:
 
-Paulo Jorge Veiga Sanches, na Direção de Serviços de Inovação e Desenvolvimento;
+[nome], na Direção de Serviços de Inovação e Desenvolvimento;
 
-Carla Maria Martins Arrabaça Falua, na Direção de Serviços de Planeamento, Qualidade e Avaliação;
+[nome], na Direção de Serviços de Planeamento, Qualidade e Avaliação;
 
-Luísa Trindade da Palma Carrajola, na Direção de Serviços de Disciplina e Inspeção,
+[nome], na Direção de Serviços de Disciplina e Inspeção,
 
 1 - As seguintes competências:
 
@@ -206,13 +208,13 @@ h) Decidir, com observância das regras legalmente definidas, designadamente no 
 
 i) Decidir sobre a atribuição de outros abonos e regalias a que os trabalhadores tenham direito, nos termos da lei.
 
-2 - É ainda delegada em Álvaro Davide Esteves Pires competência para:
+2 - É ainda delegada em [nome] competência para:
 
 a) Decidir, ao abrigo do disposto nos artigos 36.º e 38.º do CCP e com observância das demais normas legais e orçamentais, sobre a escolha do tipo de procedimento, a abertura e o desenvolvimento de processos de aquisição de bens e serviços, bem como sobre a realização de despesas inerentes, até ao limite de 49.000,00 euros (quarenta e nove mil);
 
 b) A elaboração da conta de gerência e para credenciação/submissão de documentos na plataforma eContas.
 
-3 - São ainda delegadas em Eugénia Maria Sirgado Simões da Silva competências para:
+3 - São ainda delegadas em [nome] competências para:
 
 a) Autorizar a trabalhadores em funções na PJ o gozo de direitos atribuídos no âmbito da proteção da parentalidade, previstos nos artigos 33.º a 65.º do CT;
 

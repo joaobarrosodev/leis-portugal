@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 Considerando o disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, nos artigos 21.º, n.os 1 e 2, e 38.º, n.º 3, da Lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as alterações entretanto ocorridas, no artigo 5.º da Lei Orgânica do Instituto da Habitação e da Reabilitação Urbana, I. P., aprovada pelo [Decreto-Lei n.º 223/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2007-638731), de 30 de maio, e o disposto na deliberação n.º 422/2012, de 27 de fevereiro, publicada no Diário da República, 2.ª série, n.º 55, de 16 de março de 2012, os membros do conselho diretivo deliberam que:
 
-1 - O presidente do conselho diretivo, arquiteto Vítor Manuel Roque Martins dos Reis, será substituído nas suas faltas, ausências e impedimentos pelo vogal arquiteto Luís Maria Vieira Pereira Roxo Gonçalves e, na ausência deste, pela vogal Dr.ª Marta Rebelo de Andrade de Pimentel Santos d'Arruda Moreira.
+1 - O presidente do conselho diretivo, arquiteto [nome], será substituído nas suas faltas, ausências e impedimentos pelo vogal arquiteto [nome] e, na ausência deste, pela vogal Dr.ª [nome].
 
-2 - O vogal do conselho diretivo arquiteto Luís Maria Vieira Pereira Roxo Gonçalves será substituído nas suas faltas, ausência e impedimentos pelo presidente, arquiteto Vítor Manuel Roque Martins dos Reis e, na ausência deste, pela vogal Dr.ª Marta Rebelo de Andrade de Pimentel Santos d'Arruda Moreira.
+2 - O vogal do conselho diretivo arquiteto [nome] será substituído nas suas faltas, ausência e impedimentos pelo presidente, arquiteto [nome] e, na ausência deste, pela vogal Dr.ª [nome].
 
-3 - A vogal do conselho diretivo Dr.ª Marta Rebelo de Andrade de Pimentel Santos d'Arruda Moreira será substituída nas suas faltas, ausências e impedimentos pelo vogal arquiteto Luís Maria Vieira Pereira Roxo Gonçalves e, na ausência deste, pelo presidente, arquiteto Vítor Manuel Roque Martins dos Reis.
+3 - A vogal do conselho diretivo Dr.ª [nome] será substituída nas suas faltas, ausências e impedimentos pelo vogal arquiteto [nome] e, na ausência deste, pelo presidente, arquiteto [nome].
 
 4 - É revogado o n.º 8 da deliberação n.º 422/2012, de 27 de fevereiro, publicada no Diário da República, 2.ª série, n.º 55, de 16 de março de 2012.
 

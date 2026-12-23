@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 1257/2003 (2.ª série)
 
-Portaria n.º 1257/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas dos artigos 252.º, n.º 2, 255.º, n.º 3, 240.º, n.º 2, e 233.º, n.os 1 e 2, do Código de Justiça Militar, nomear o tenente-general António Marques Abrantes dos Santos para o cargo de promotor de justiça no 1.º Tribunal Militar Territorial de Lisboa, no âmbito do processo n.º 151/97, que corre termos no mesmo Tribunal, e exonerar do mesmo cargo o tenente-general José Alberto Cardeira Rino, por ter transitado para a situação de reserva.
+Portaria n.º 1257/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas dos artigos 252.º, n.º 2, 255.º, n.º 3, 240.º, n.º 2, e 233.º, n.os 1 e 2, do Código de Justiça Militar, nomear o tenente-general [nome] para o cargo de promotor de justiça no 1.º Tribunal Militar Territorial de Lisboa, no âmbito do processo n.º 151/97, que corre termos no mesmo Tribunal, e exonerar do mesmo cargo o tenente-general [nome], por ter transitado para a situação de reserva.
 
 17 de Setembro de 2003. - O Chefe do Estado-Marior do Exército, Luís Valença Pinto, General.

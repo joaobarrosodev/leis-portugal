@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Por ter saído com inexactidão o aviso n.º 15 685/2010, respeitante ao procedi
 
 [...]
 
-2.º vogal efectivo: Maria Isabel Marques Pereira Marques, assistente operacional, ACES Grande Lisboa XII - Vila Franca de Xira.»
+2.º vogal efectivo: [nome], assistente operacional, ACES Grande Lisboa XII - Vila Franca de Xira.»
 
 deve ler-se:
 
@@ -98,7 +100,7 @@ deve ler-se:
 
 [...]
 
-2.º vogal efectivo: Isabel Maria Marques Pereira Marques, assistente operacional, ACES Grande Lisboa XII - Vila Franca de Xira.»
+2.º vogal efectivo: [nome], assistente operacional, ACES Grande Lisboa XII - Vila Franca de Xira.»
 
 30 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

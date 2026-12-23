@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ e) Substância activa;
 
 f) Classificação farmacoterapêutica;
 
-g) Código ATC (Anatomical Therapeutic Chemical);
+g) Código ATC ([nome]);
 
 h) Classificação do medicamento quanto à dispensa ao público;
 
@@ -219,7 +221,7 @@ Os elementos necessários à avaliação são considerados indispensáveis para 
 
 2 - Procedimentos para submissão dos pedidos de avaliação prévia
 
-Os pedidos de avaliação prévia devem ser exclusivamente remetidos por via electrónica para o endereço de correio electrónico existente para o efeito: avalia.hospitalar@infarmed.pt.
+Os pedidos de avaliação prévia devem ser exclusivamente remetidos por via electrónica para o endereço de correio electrónico existente para o efeito: [número].
 
 Em simultâneo com a submissão do primeiro pedido de avaliação prévia, os titulares de AIM ou seu representante legal devem enviar para o INFARMED duas vias da convenção sobre o valor probatório dos documentos electrónicos, devidamente assinadas (link para convenção).
 
@@ -235,7 +237,7 @@ No caso de haver já uma convenção assinada no âmbito dos pedidos de comparti
 
 3.4 - Para quaisquer informações e esclarecimentos sobre as presentes regras ou questões relacionadas com os pedidos de avaliação, deve ser contactada a Direcção de Economia do Medicamento e Produtos de Saúde (DEMPS) através dos seguintes meios:
 
-E-mail: avalia.hospitalar@infarmed.pt;
+E-mail: [número];
 
 Telefones: 217987230; 217985206.
 

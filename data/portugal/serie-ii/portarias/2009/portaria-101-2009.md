@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1636831:por
 title: Portaria n.º 101/2009
 short_title: null
-summary: Promoção ao posto de ASPOF do ASPOFG TOCART 135183-E, Henrique Manuel da Graça Pedro
+summary: Promoção ao posto de [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Manda o Chefe do Estado-Maior da Força Aérea, que o militar destinado ao regim
 
 TOCART:
 
-ASPOFG TOCART 135183 E Henrique Manuel da Graça Pedro BA11
+ASPOFG TOCART [número] E [nome] BA11
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do ALF TOCART 135271-H Mafalda Sofia Santos Monteiro da BA4.
+Fica colocado na lista de antiguidade imediatamente à esquerda do ALF TOCART [número] [nome] da BA4.
 
 Conta a antiguidade e os efeitos administrativos desde 07JUL07.
 
-22 de Dezembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Carlos Alberto de Carvalho Gromicho, MGEN/PILAV.
+22 de Dezembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.

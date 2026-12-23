@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1117,7 +1119,7 @@ b) A respectiva saliência não poderá exceder 0,10 m do plano marginal do edif
 
 ###### Artigo 72.º — Cartazes, bandeirolas e outros semelhantes
 
-Não é permitida a afixação de cartazes, bandeirolas e outros semelhantes, em todo a área do Centro Histórico de Celorico da Beira bem como, na Aldeia de Linhares da Beira.
+Não é permitida a afixação de cartazes, bandeirolas e outros semelhantes, em todo a área do Centro Histórico de Celorico da Beira bem como, na [nome].
 
 ### CAPÍTULO VIII — Contra-ordenações
 

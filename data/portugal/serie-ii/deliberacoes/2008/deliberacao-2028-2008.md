@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1737989:por
 title: Deliberação n.º 2028/2008
 short_title: null
-summary: Celebração de contrato de trabalho a termo resolutivo certo com Maria Helena Cavaca Basílio
+summary: Celebração de contrato de trabalho a termo resolutivo certo com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por deliberação do Conselho Directivo, da Administração Regional de Saúde do Alentejo, I.P. datada de 03/12/2007:
 
-Maria Helena Cavaca Basílio - autorizada a celebração de contrato de trabalho a termo resolutivo certo, ao abrigo do n.º 3 do artigo 18.º-A, do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15/01, com a redacção dada pelo [Decreto-Lei n.º 276-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685), de 31 de Julho, pelo período de seis meses, para exercer funções equiparadas à categoria de Assistente Administrativa, da carreira de Assistente Administrativo, no Centro de Saúde de Évora, com efeitos a 10 de Dezembro de 2007.
+[nome] - autorizada a celebração de contrato de trabalho a termo resolutivo certo, ao abrigo do n.º 3 do artigo 18.º-A, do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15/01, com a redacção dada pelo [Decreto-Lei n.º 276-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685), de 31 de Julho, pelo período de seis meses, para exercer funções equiparadas à categoria de Assistente Administrativa, da carreira de Assistente Administrativo, no Centro de Saúde de Évora, com efeitos a 10 de Dezembro de 2007.
 
 10 de Julho de 2008. - A Vogal do Conselho Directivo, Maria da Conceição Margalha.
 

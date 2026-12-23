@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,7 +171,7 @@ b) O espaço de Depósito, destinado ao armazenamento dos bens arqueológicos m�
 
 Esta área está preparada para acondicionar os diferentes materiais arqueológicos provenientes das intervenções realizadas no concelho. A sala é separada por paredes e porta das demais áreas da RAMO, sendo o seu acesso restrito à equipa responsável pela sua gestão.
 
-2 - Numa segunda fase, a RAMO localizar-se-á em instalações adaptadas no Mosteiro de S. Dinis e S. Bernardo de Odivelas.
+2 - Numa segunda fase, a RAMO localizar-se-á em instalações adaptadas no Mosteiro de S. Dinis e [nome].
 
 ###### Artigo 5.º — Condições de acesso
 
@@ -303,7 +305,7 @@ As competências da Câmara Municipal, previstas no presente Regulamento, consid
 
 2 - Os dados pessoais são recolhidos pelo Município de Odivelas para efeitos de registo, comunicação e arquivo, de acordo com os artigos do presente Regulamento e ao abrigo da legislação referida no «Preâmbulo».
 
-3 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, o Encarregado de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso, Urbanização da Ribeirada 2675-432 Odivelas.
+3 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, o Encarregado de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida [morada] Piso, Urbanização [morada] Odivelas.
 
 4 - As pessoas singulares, titulares dos dados, têm direito:
 

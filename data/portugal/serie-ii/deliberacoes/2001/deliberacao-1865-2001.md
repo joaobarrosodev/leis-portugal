@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Deliberação n.º 1865/2001. - Por deliberação do conselho de administração
 
 Electricista:
 
-José João Veríssimo do Carmo Nunes, GP - 5A; GD - 4; BR - 11.
+[nome], GP - 5A; GD - 4; BR - 11.
 
 15 de Outubro de 2001. - O Vogal do Conselho de Administração, João Américo Sales Pereira.

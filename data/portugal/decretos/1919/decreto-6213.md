@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6213-1919-350283
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6213-1919-350283
+  content_url: https://files.diariodarepublica.pt/1s/1919/11/23000/24012401.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:00:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a8c6c0c0fd1e7d6a8f27dcc6ff8142c61b5b96ed861ce1b0aeb079b2a223a83
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:00:19Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6213
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/23000/24012401.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/23000/24012401.pdf)
+
+Tendo o director dos Hospitais da Universidade de Coimbra ponderado a necessidade de se modificar a tabela das taxas e pensões diárias a aplicar aos doentes pensionistas daqueles hospitais: hei por bem decretar o seguinte: .
+
+Artigo 1.º São fixadas em 34, 2550 e 450 diários as taxas que têm a pagar os pensionistas, respectivamente, de 1.º, 2.º é 3.º classe dos Hospitais da Universidade de Coimbra. .
+
+§ único. Cada doente pensionista depositará, para garantia da pensão, a importância relativa a um mês.
+
+Art. 2.º São fixados em 430 diários as taxas dos doentos sob a responsabilidade das câmaras municipais, que estão ou venham a ser internados pos referidos Hospitais, sendo os termos de responsabilidade dêstes doentes substitnídos pelas cartas de guia, a que se refere o n.º 13.º do artigo 122.º do Código Administrativo.
+
+Art. 3.º O pernoitamento de pessoa de família, que será permitido quando autorizado pelo clínico, obriga ao pagamento da taxa suplementar de $60 por noite, e, quando essa pessoa utilize comida, pagará mais 1940, devendo fazer o depósito prévio da quantia correspondente a quinze noites ou quinze dias.
+
+§ único. À cargo dos doentes pensionistas fica tambêm o pagamento de quatro dias de pensão, embora a permanência seja por prazo inferior, e bem assim das despesas resultantes de quaisquer exigências extraordinárias não previstas nas tabelas e formulários gerais dos aludidos hospitais.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Paços do Govêrno da República, 11 de Novembro de 1919. .- Antônio José DE ÁLMEIDA — José Domingues dos Santos.

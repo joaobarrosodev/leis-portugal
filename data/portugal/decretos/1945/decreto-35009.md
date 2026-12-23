@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35009-1945-468214
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35009-1945-468214
+  content_url: https://files.diariodarepublica.pt/1s/1945/10/22800/08200820.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:19:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a273f554f6e5760561e2b07ae232a29e3aeed989caaa72b4fde56eb76ced51d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:19:08Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35009
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/22800/08200820.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/22800/08200820.pdf)
+
+Considerando que se torna necessário contrair encargos com a aquisição de material destinado à construção do navio-tanque autorizada pelo decreto-lei n.º 32:885, de 29 de Junho de 1943, encargos que abrangem, além do presente ano económico, os de 1946, 1947 e 1948;
+
+Tendo em vista o preceituado no § único do artigo 4.º do decreto-lei n.º 27:563, de 13 de Março de 1987; |
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte: .
+
+Artigo único. É autorizado o Ministério da Marinha, por intermédio do Arsenal do Alfeite, a contrair com a aquisição de material destinado à construção do naviotanque autorizada pelo decreto-lei n.º 82:885, de 29 de Junho de 1943, encargos que se distribuem pelos anos económicos do 1946, 1947 e 1948, nas importâncias seguintes :
+
+Ano de 1946 — 1.111:750 coroas dinamarquesas livres.
+
+Ano de 1947 -- 530:000 coroas dinamarquesas livres.
+
+Ano de 1948 — 265:000 coroas dinamarquesas livres. |
+
+Publique-se e cumpra-se como nêle se contém. , Paços do Govêrno da República, 13 de Outubro de 1945. — António Óscar DE Fragoso Carmona — Auiênio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus. Rodrigues Tomaz — Augusto Cancela de Abreu — José Caciro da Mata — Clotário Luiz Supico Ribeiro Pinto.

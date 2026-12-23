@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:76503
 title: Autorização da CNPD n.º 3787/2015
 short_title: null
-summary: Olga Esmeralda Padrão Azevedo da Silva — "Estudo da prevalência da deficiência da lipase ácida em doentes com dislipidémia
-  grave e doença coronária prematura".
+summary: '[nome] — "Estudo da prevalência da deficiência da lipase ácida em doentes com dislipidémia grave e doença coronária
+  prematura".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Olga Esmeralda Padrão Azevedo da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 3787 12015
 I. Pedido
-Olga Esmeralda Padrão Azevedo da Silva notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo da Prevalência da Deficiência da Lipase Ácida em Doentes com Dislipidémia
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo da Prevalência da Deficiência da Lipase Ácida em Doentes com Dislipidémia
 Grave e Doença Coronária Prematura".
 Este estudo prevê a participação de aproximadamente 500 doentes adultos seguidos em consulta, recrutados num período de cerca de 1 ano, em 12 centros de cardiologia, localizados em hospitais centrais e distritais de Portugal Continental.
 A participação no estudo consistirá na recolha dos dados pelo médico assistente, investigador no estudo, no âmbito do acompanhamento clínico habitual da doença.
@@ -134,7 +134,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo N.º 17450/2014 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Olga Esmeralda Padrão Azevedo da Silva;
+Responsável pelo tratamento: [nome];
 Finalidade: "Estudo da Prevalência da Deficiência da Lipase Ácida em Doentes com
 Dislipidémia Grave e Doença Coronária Prematura";
 Categoria de Dados pessoais tratados: código do participante; género; data de nascimento; sinais vitais; peso; altura; raça; IMC; história clínica pessoal e familiar;

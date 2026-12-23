@@ -41,7 +41,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:1005856774:por#art-22'
     detail: a) O [Regulamento n.º 557/2017], de 17 de outubro
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ O presente regulamento vem definir o Processo de Acreditação da Idoneidade For
 
 ###### Artigo 3.º — Modalidades, finalidades e progressividade
 
-1 - Os CPC para o desenvolvimento dos processos formativos podem ser acreditados em três modalidades, designadas por IFCPC Padrão, IFCPC de Referência e IFCPC Modelo, desde que cumpram os itens dos requisitos estabelecidos no respetivo RAIF.
+1 - Os CPC para o desenvolvimento dos processos formativos podem ser acreditados em três modalidades, designadas por IFCPC Padrão, [nome], desde que cumpram os itens dos requisitos estabelecidos no respetivo RAIF.
 
 2 - A IFCPC Padrão define os requisitos mínimos necessários para os processos formativos, a IFCPC de Referência dá resposta ao aprofundamento dos processos de controlo e a IFCPC Modelo visa potenciar a inovação e desenvolvimento.
 

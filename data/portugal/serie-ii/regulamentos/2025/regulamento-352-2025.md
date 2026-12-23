@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -698,7 +700,7 @@ Artigo 11.º-J
 
 Tramitação do ato público
 
-1 - As propostas de preços serão abertas no primeiro dia útil seguinte à data-limite para a apresentação das propostas, pelas 10h00, na Salão Nobre da Câmara Municipal, ou noutra sala nos Paços do Concelho, a indicar na ocasião.
+1 - As propostas de preços serão abertas no primeiro dia útil seguinte à data-limite para a apresentação das propostas, pelas 10h00, na Salão [nome], ou noutra sala nos Paços do Concelho, a indicar na ocasião.
 
 2 - Poderão assistir ao ato público todas as pessoas interessadas, podendo intervir os candidatos ou os seus representantes devidamente credenciados para o efeito.
 
@@ -1150,7 +1152,7 @@ c - valor por metro quadrado proposto.
 
 ###### Artigo 11.º-J — Tramitação do ato público
 
-1 - As propostas de preços serão abertas no primeiro dia útil seguinte à data-limite para a apresentação das propostas, pelas 10h00, na Salão Nobre da Câmara Municipal, ou noutra sala nos Paços do Concelho, a indicar na ocasião.
+1 - As propostas de preços serão abertas no primeiro dia útil seguinte à data-limite para a apresentação das propostas, pelas 10h00, na Salão [nome], ou noutra sala nos Paços do Concelho, a indicar na ocasião.
 
 2 - Poderão assistir ao ato público todas as pessoas interessadas, podendo intervir os candidatos ou os seus representantes devidamente credenciados para o efeito.
 

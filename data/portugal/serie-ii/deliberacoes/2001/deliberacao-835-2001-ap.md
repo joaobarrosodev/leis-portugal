@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 835/2001 - AP. - Por deliberação do conselho de administração deste Centro de 20 de Março de 2001:
 
-Óscar Marques Vilão, assistente graduado de medicina interna do quadro de pessoal deste Centro - nomeado chefe de serviço de medicina interna, em regime de dedicação exclusiva de quarenta e duas horas semanais, escalão 1, índice 175, mediante prévia aprovação em concurso. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de medicina interna do quadro de pessoal deste Centro - nomeado chefe de serviço de medicina interna, em regime de dedicação exclusiva de quarenta e duas horas semanais, escalão 1, índice 175, mediante prévia aprovação em concurso. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 29 de Março de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

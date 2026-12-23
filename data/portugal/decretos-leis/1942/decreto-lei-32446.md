@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32446-1942-364891
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32446-1942-364891
+  content_url: https://files.diariodarepublica.pt/1s/1942/11/27201/14431444.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:14:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ae36f2f352e35e86c528b450c0f4aa8341defa3da67fe58573c15dc4a33e4036
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -91,18 +94,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:14:38Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32446
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/27201/14431444.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/27201/14431444.pdf)
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O abono a dinheiro para batata, hbortaliça e temperos, por dia e por praça abonada de ração na caldeira, a que se referem as tabelas de rações aprovadas pelo decreto n.º 20:101, de 30 de Junho de 1931, e de que tratam também os decretos n.ºº 22:081, de 7 de Janeiro de 1933, e 27:226, de 21 de Novembro de 1936, passa a ser, no continente da República e nas ilhas adjacentes, o seguinte:
+
+a) Se o número de abonados na caldeira fôr superior à 100... 1... 1... 885 b) Se êsse número fôr de 25 a 100. . . . 890 c) Se fôr inferior a 25. . .. 1... 1500 Art. 2.º Nas colónias e no estrangeiro o abono para hortaliça e temperos de que tratam os decretos n.º 22:764, de 29 de Junho de 1933, e 15:733, de 7 de Julho de 1928, passa a ser, por dia e por praça abonada de ração na caldeira, o seguinte:
+
+a) Se o número de abonados na caldeira fôr superior à 100 “1... e... 1800 b) Se êsse número fôr de 25 a 100. 1810 c) Se for inferior a 25 . . .. .... 1820 8 único. Nestas situações a batata é adquirida pelos conselhos administrativos do mesmo modo que o pão e a carne.
+
+Art. 3.º Em qualquer dos casos dos artigos 1.º e 2.º não deve ser abonada quantia inferior àquela que, pelo artigo respectivo, compete a menor número de abonados.
+
+Art. 4.º Os abonos fixados no artigo 1.º mantôm-se até à chegada do navio ao primeiro pôrto colonial ou do estrangeiro, passando então a vigorar os abonos fixados no artigo 2.º até o navio chegar de novo ao primeiro pôrto do continente ou das ilhas adjacentes.
+
+Art. 5.º O abono de 18 nos dias feriados é acumulável com os outros abonos e é devido sempre que os navios estejam em pôrto onde se celebre o feriado municipal. |
+
+Part. 6.º Éste decreto-lei entra em vigor no dia 1 de Dezembro de 1942.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Novembro de 1942. — AnTÓNIO ÓsCAR DE FraGoso CARMONA — Antómo de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

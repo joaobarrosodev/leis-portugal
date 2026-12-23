@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 1863/2002 - AP. - Por deliberação de 23 de Janeiro de 2002 
 
 Autorizadas as renovações dos contratos de trabalho a termo certo, celebradas pelo período de seis meses, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, com as assistentes administrativas abaixo designadas:
 
-Centro de Saúde de Arcozelo - RRE S. Félix da Marinha:
+Centro de Saúde de Arcozelo - [nome]:
 
-Adriana Susana Santos, com início em 17 de Janeiro de 2002.
+[nome], com início em 17 de Janeiro de 2002.
 
-Ana Paula Loureiro Vieira, com início em 28 de Março de 2002.
+[nome], com início em 28 de Março de 2002.
 
-Carla Manuela Magalhães Alves, com início em 28 de Março de 2002.
+[nome], com início em 28 de Março de 2002.
 
-Sónia Maria Silva Pereira, com início em 28 de Março de 2002.
+[nome], com início em 28 de Março de 2002.
 
 Centro de Saúde de Negrelos:
 
-Carla Maria Couto Pereira Carvalho, com início em 13 de Março de 2002.
+[nome], com início em 13 de Março de 2002.
 
-Joana Maria Ferreira Silva, com início em 17 de Março de 2002.
+[nome], com início em 17 de Março de 2002.
 
 26 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

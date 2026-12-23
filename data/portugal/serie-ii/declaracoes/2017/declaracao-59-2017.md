@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107795951:por
 title: Declaração n.º 59/2017
 short_title: null
-summary: Alteração por Adaptação do PDM de Moura ao POAAP
+summary: Alteração por Adaptação do PDM [nome] ao POAAP
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -870,7 +872,7 @@ b) Entre áreas de utilização recreativa e de lazer sucessivas a implantar obs
 
 3 - Foram delimitados os perímetros urbanos dos seguintes aglomerados populacionais: Moura, Amareleja, Estrela, Póvoa de São Miguel, Safara, Santo Aleixo da Restauração, Santo Amador e Sobral da Adiça.
 
-4 - A aldeia da Estrela e a Póvoa de S. Miguel são qualificados como Núcleos Urbanos de Turismo e Lazer, estando sujeitos obrigatoriamente à elaboração de plano de pormenor ou plano de urbanização que promovam a implementação de funções dominantemente turísticas e de restauração e serviços de apoio às atividades turísticas e de lazer.
+4 - A aldeia da Estrela e a [nome] são qualificados como Núcleos Urbanos de Turismo e Lazer, estando sujeitos obrigatoriamente à elaboração de plano de pormenor ou plano de urbanização que promovam a implementação de funções dominantemente turísticas e de restauração e serviços de apoio às atividades turísticas e de lazer.
 
 ###### Artigo 25.º — Unidades operativas de planeamento e gestão
 
@@ -1226,7 +1228,7 @@ g) A constituição de depósitos de materiais de construção.
 
 ###### Artigo 47.º — Albufeira e faixa envolvente
 
-1 - Inclui a albufeira localizada a N. W. de Sobral da Adiça, junto à ribeira de S. Pedro, e uma faixa envolvente a esta albufeira de 100 m além do nível de pleno armazenamento, medida na horizontal. Para as albufeiras de menor dimensão marcou-se uma faixa de proteção mínima de 75 m ou de 50 m, dependendo dos casos.
+1 - Inclui a albufeira localizada a [nome], junto à ribeira de S. Pedro, e uma faixa envolvente a esta albufeira de 100 m além do nível de pleno armazenamento, medida na horizontal. Para as albufeiras de menor dimensão marcou-se uma faixa de proteção mínima de 75 m ou de 50 m, dependendo dos casos.
 
 2 - Nas albufeiras e respetiva faixa envolvente, além do disposto no artigo 40.º, são interditas as seguintes ações:
 
@@ -1244,7 +1246,7 @@ f) A utilização intensiva de biocidas e de fertilizantes químicos ou orgânic
 
 g) O depósito de adubos, pesticidas, combustíveis e outros produtos tóxicos e perigosos;
 
-h) A aquacultura intensiva, na albufeira a N. W. de Sobral da Adiça, junto à ribeira de S. Pedro;
+h) A aquacultura intensiva, na albufeira a [nome], junto à ribeira de S. Pedro;
 
 i) As operações de mobilização do solo com fins agrícolas ou silvopastoris segundo a linha de maior declive das encostas.
 

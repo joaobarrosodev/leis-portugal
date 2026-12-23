@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ Por ter sido publicado com inexactidão o despacho (extracto) n.º 16547/2010, p
 
 «Por despacho autorizador de 17-05-2010 do Senhor Presidente do Instituto Politécnico de Viseu.
 
-Celebrado Contrato de Trabalho em Funções Públicas por Tempo Indeterminado com as trabalhadoras Ana Paula Ferreira e Dálila de Matos Campos da Costa detentoras da categoria de Assistente Operacional, com a Retribuição de 635,07(euro), correspondente ao Nível Remuneratório 4 da tabela remuneratória única, para desempenho de funções nos Serviços de Acção Social do Instituto Politécnico de Viseu, com efeitos a 01 de Janeiro de 2010.»
+Celebrado Contrato de Trabalho em Funções Públicas por Tempo Indeterminado com as trabalhadoras [nome] detentoras da categoria de Assistente Operacional, com a Retribuição de 635,07(euro), correspondente ao Nível Remuneratório 4 da tabela remuneratória única, para desempenho de funções nos Serviços de Acção Social do Instituto Politécnico de Viseu, com efeitos a 01 de Janeiro de 2010.»
 
 deve ler-se:
 
 «Por despacho do presidente do Instituto Politécnico de Viseu, Fernando Lopes Rodrigues Sebastião, de 17 de Maio de 2010, foi determinada, em cumprimento do disposto no artigo 46.º, n.os 1 a 5, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, a alteração da posição remuneratória das trabalhadoras do mapa de pessoal dos Serviços de Acção Social deste Instituto Politécnico, que reuniam os requisitos legais necessários para efeitos da alteração de posicionamento remuneratório gestionária, com efeitos a 1 de Janeiro de 2010.»
 
-Assim, para efeitos do disposto na alínea b) do n.º 1 do artigo 37.º da Lei n.º.12-A/2008, de 27 de Fevereiro, torna-se público que se procedeu à outorga do contrato de trabalho em funções públicas por tempo indeterminado, nos termos do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, em virtude da alteração da posição remuneratória com as trabalhadoras Ana Paula Ferreira e Dálila de Matos Campos da Costa, detentoras da categoria de assistente operacional, com a retribuição de (euro) 635,07, correspondente ao nível remuneratório 4 da tabela remuneratória única, para desempenho de funções nos Serviços de Acção Social do Instituto Politécnico de Viseu.
+Assim, para efeitos do disposto na alínea b) do n.º 1 do artigo 37.º da Lei n.º.12-A/2008, de 27 de Fevereiro, torna-se público que se procedeu à outorga do contrato de trabalho em funções públicas por tempo indeterminado, nos termos do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, em virtude da alteração da posição remuneratória com as trabalhadoras [nome], detentoras da categoria de assistente operacional, com a retribuição de (euro) 635,07, correspondente ao nível remuneratório 4 da tabela remuneratória única, para desempenho de funções nos Serviços de Acção Social do Instituto Politécnico de Viseu.
 
 3 de Novembro de 2010. - O Administrador, Mário Luís Guerra de Sequeira e Cunha.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,32 +100,32 @@ Por deliberação do Conselho Directivo de 20 de Março de 2008:
 
 Autorizada a nomeação após concurso interno de acesso limitado, para a categoria de Chefe de Serviço da carreira médica hospitalar, do quadro de pessoal transitório do Instituto da Droga e da Toxicodependência, aprovado pela [Portaria n.º 658-A/2006](https://diariodarepublica.pt/dr/detalhe/portaria/658-a-2006-273829), de 30 de Junho, ao abrigo da alínea c) do n.º 1 do artigo 23º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março e nº. 8 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7/12, dos funcionários abaixo indicados:
 
-Alcino Américo da Silva Fernandes
+[nome]
 
-Alfredo Manuel Baptista Frade
+[nome]
 
-Ana Maria Ferreira Soares Mendes
+[nome]
 
-António Joaquim Ribeiro Felisberto
+[nome]
 
-Carlos Jorge Vasques Carvalho de Sousa
+[nome]
 
-João Frederico Cerveira Pires Tavares
+[nome]
 
-José António dos Santos Silva
+[nome]
 
-José Manuel Pinto Pádua
+[nome]
 
-Lucinda Margarida Pereira Neves
+[nome]
 
-Maria Cristina Recalde Yurrita
+[nome]
 
-Maria Helena Valente dos Santos Dias Lopes
+[nome]
 
-Maria José de Sousa Santos Varanda
+[nome]
 
-Olga Maria Guedes Fortes
+[nome]
 
-Paula Cristina Amaral Brum Prezado Santos Damião Pinheiro
+[nome]
 
 26 de Março de 2008. - O Vogal do Conselho Directivo, Manuel Ribeiro Cardoso.

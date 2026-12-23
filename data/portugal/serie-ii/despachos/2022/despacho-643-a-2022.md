@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:177634318:por
 title: Despacho n.º 643-A/2022
 short_title: null
-summary: Exonera do cargo de Vice-Chefe do Estado-Maior da Armada o Vice-Almirante Jorge Manuel Novo Palma
+summary: Exonera do cargo de Vice-Chefe do Estado-Maior da Armada o Vice-Almirante [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -71,9 +73,9 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:177687476:por
-  label: Homologada, a exoneração do Vice-Almirante Jorge Manuel Novo Palma do cargo de Vice-Chefe do Estado-Maior da Armada,
-    constante do presente despacho, pelo(a) Decreto do Presidente da República n.º 48-A/2022 - Diário da República n.º 10/2022,
-    1º Suplemento, Série I de 2022-01-14
+  label: Homologada, a exoneração do Vice-Almirante [nome] do cargo de Vice-Chefe do Estado-Maior da Armada, constante do
+    presente despacho, pelo(a) Decreto do Presidente da República n.º 48-A/2022 - Diário da República n.º 10/2022, 1º Suplemento,
+    Série I de 2022-01-14
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-presidente-republica/48-a-2022-177687476
   date: '2022-01-14'
 - type: cites
@@ -98,7 +100,7 @@ validation:
 
 Nos termos do disposto no n.º 3 do artigo 25.º da Lei Orgânica de Bases da Organização das Forças Armadas, aprovada pela [Lei Orgânica n.º 2/2021](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), de 9 de agosto, determino, sob proposta do Chefe do Estado-Maior da Armada:
 
-A exoneração do Vice-Almirante Jorge Manuel Novo Palma do cargo de Vice-Chefe do Estado-Maior da Armada, em virtude de o mesmo ter solicitado a transição para a situação de reserva, com efeitos a 30 de dezembro de 2021.
+A exoneração do Vice-Almirante [nome] do cargo de Vice-Chefe do Estado-Maior da Armada, em virtude de o mesmo ter solicitado a transição para a situação de reserva, com efeitos a 30 de dezembro de 2021.
 
 30 de dezembro de 2021. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

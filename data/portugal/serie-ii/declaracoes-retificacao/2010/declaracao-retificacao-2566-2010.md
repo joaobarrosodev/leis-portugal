@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2566/2010
 
 Rectificação da listagem n.º 217/2010, publicada no Diário da República, 2.ª série, n.º 233, de 2 de Dezembro de 2010
 
-Por lapso, o nome da candidata Patrícia Alexandra Carvalho Martins não consta da lista publicada, contudo encontra-se admitida ao procedimento concursal.
+Por lapso, o nome da candidata [nome] não consta da lista publicada, contudo encontra-se admitida ao procedimento concursal.
 
 2 de Dezembro de 2010. - A Presidente do Júri, Ana Luísa Chambel Costa da Graça Miguéns.
 

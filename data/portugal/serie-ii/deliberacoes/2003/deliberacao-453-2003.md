@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ validation:
 
 Deliberação n.º 453/2003. - Por deliberação do conselho de administração deste Hospital de 30 de Abril de 2002, foi autorizada a renovação dos contratos de exercício de funções em regime de acumulação entre este Hospital e os enfermeiros abaixo indicados, pertententes ao quadro de pessoal do Hospital de São Marcos, Braga, por um período de um ano, eventualmente renovável, com início em 1 de Maio de 2002 e horário semanal de dezoito horas, ao abrigo das normas conjugadas dos artigos 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com observância do disposto no artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, e ainda das circulares normativas n.os 16/94 e 4/02 do DMRS, para exercer funções de enfermeiro especialista na área de saúde materna/obstétrica:
 
-António Augusto Martins Sousa.
+[nome].
 
-Belmira de Lurdes Rebelo Gomes Alves Pereira.
+[nome].
 
-Maria João Amorim Rodrigues.
+[nome].
 
-Maria de Fátima Alves Ferreira Oliveira Lobo.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -9,6 +9,14 @@ Só o que está em aberto. O que já foi feito saiu daqui a 7/12/2026: fica no h
 - **Nada vai a um advogado, nem os casos, enquanto o produto não responder bem**, mesmo quando o advogado escreve de forma simples.
 - **Ordem a seguir:** fechar a auditoria, depois reconstruir o índice e depois publicá-lo.
 
+## Opus 5.6: passa a ser o modelo da aplicação (decisão do João, 23/12)
+
+- **Decidido depois de medido** (n = 110 com fonte e 10 sem resposta, três juízes às cegas): 74 certas nos dois; não certas, 7 no 5.5 e 4 no 5.6. O 5.6 não ficou pior. As ressalvas estão no `rag/README.md`.
+- **O Fable 5.2 também foi medido** nas mesmas perguntas, com os três modelos julgados de novo (n = 110 com fonte): certas / não certas, 70 / 7, contra 74 / 4 do 5.6 e 73 / 8 do 5.5. Custa o dobro por token. O João fica com o 5.6 para já (23/12).
+- **Só chega às pessoas na próxima versão da aplicação.** Quem já gravou o modelo nas Definições fica com o que escolheu.
+- **Os resultados publicados (cerca de 95%) continuam a ser do Opus 5.5** e dizem-no; não foram refeitos com o 5.6.
+- **Retenção:** o 5.6 exige que a conta aceite guardar os pedidos 30 dias. Quem não aceita escolhe o 5.5, que continua ativo pelo menos até 22/9/2027.
+
 ## OCR das leis do DRE só com PDF: escrito no `data/` a 7/12 e a 18/12
 
 São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado. Método: OCR (Tesseract; o Vision quando falha o título), corte do diploma e correção pelo Claude Opus a ler as páginas (`avaliacao/ocr-dre/CORRIGIR.md`). Cada registo diz isto na nota, na ficha e no aviso do texto.
@@ -75,6 +83,9 @@ Está tudo em [`reports/acores-texto.md`](reports/acores-texto.md). O catálogo 
 - **Recolhidos os números completos, desde 1977 (decisão do João, 22/12):** 17.364 dos 20.095 atos em falta estão cortados, 12.351 sem particulares à vista e 5.013 por rever. Os textos ficam em `recolhas/acores/`, fora do git. Até 2001 são OCR por corrigir, e os de 1977 a 1981 são os piores.
 - **Decidido (João, 23/12):** publicar todos os prontos, de 1977 a 2025, com aviso de OCR nos que vêm de digitalização. Não se pede cópia ao Jornal Oficial (João, 22/12).
 - **Aplicados (23/12):** 12.045 textos dos números completos (`collect joacores --aplicar FICHEIRO`; a lista está fora do git), 7.682 de OCR e 4.363 do próprio PDF. Saíram mais três depois de aplicados, por terem a morada de uma casa ligada a uma pessoa: voltaram a ter só os metadados. O acervo passou na validação sem erros.
+- **Limpos, mas não publicados (23/12):** 2.329 dos 5.013 por rever, com os nomes, números e moradas de particulares cortados por regra (`scripts/joacores_limpar.py`). **Por decidir (João):** se se publicam. A regra também corta lugares e escolas com nome de pessoa.
+- **Continuam retidos:** 2.451 com o OCR ilegível e 233 com currículos, mapas de proprietários, moradas de emigrantes ou nomes que a regra não consegue tirar.
+- **Sumários com particulares (23/12):** o DRE publica sumários que dizem a quem foi dada uma casa, um empréstimo ou uma licença. São 289 nos Açores. A correção (`reports/sumarios-sem-particulares.jsonl`) está aplicada no `data/` desde 23/12, com `scripts/aplicar_sumarios_limpos.py`. **Por decidir (João):** o histórico do git, a exportação de 27/11 (tem os 289) e o Hugging Face (tem 84). O resto do acervo, sobretudo a 2.ª Série nacional, não foi visto.
 - **Falta:** medir e só então mexer no índice e publicar no Hugging Face.
 
 ## Texto em vigor contra o DRE: o que ficou por resolver (1/12)
@@ -189,8 +200,28 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
   - **Ourém, Pombal e Vila de Rei:** publicam os regulamentos como editais, avisos e extratos, e não com o tipo «Regulamento». Da pesquisa do DR por emitente, com um assunto de regulamento, taxas, postura ou código de conduta, 205 já estavam no acervo e entraram os 177 que faltavam (projetos e consultas públicas incluídos). Vila de Rei só anuncia: o texto dos regulamentos está no site do município.
   - **Os sitemaps do DRE não listam tudo:** 107 desses 177 não estão neles, entre eles o Edital n.º 242/2022 e a Deliberação n.º 129/2011, que são de tipos dados como completos. As percentagens de cobertura são face aos sitemaps, não face a tudo o que o DR publicou. Falta medir quanto falta no resto do país.
   - **Tribunal Constitucional:** dos 13 acórdãos sem texto no site, o 652/2021 (extrato) e o 405/2004 vieram da 2.ª Série do DR. Os outros 11 não têm texto no site nem nas cópias do arquivo.pt que se conseguiram abrir, e o DR não os dá na pesquisa.
-- **2.ª Série de tipos que a atualização diária não pede, por decidir (João):** portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série, e o catálogo dos Açores, só entram com `collect dre --missing`. A 23/12 recolheram-se os que faltavam desde 27/10. Ficaram de fora 104 que o DR publica com nomes de pessoas (`reports/dre-2serie-com-nomes.jsonl`). Pôr estes tipos na atualização diária publicava esses nomes todos os dias. As deliberações, que já lá estão, também os trazem.
+- **2.ª Série na atualização diária:** as portarias, resoluções, despachos normativos e declarações de retificação passam a entrar todos os dias, com os dados de particulares cortados (`reports/filtro-serie-ii-diaria.md`). O catálogo dos Açores só entra com `collect dre --missing`. Falta aplicar o mesmo corte aos atos destes tipos que já estão no acervo e aos 104 que ficaram de fora a 23/12 por terem nomes (`reports/dre-2serie-com-nomes.jsonl`). Os outros tipos da 2.ª Série que a atualização diária e a recolha semanal trazem (deliberações, editais, regulamentos, avisos, despachos) passam pelo mesmo corte, incluindo os históricos dos consolidados. Os que já estão no acervo só mudam quando forem limpos à parte ou recolhidos de novo, e 333 dos 485 históricos da 2.ª Série têm dados a cortar.
 - **Texto mudado por causa de dados pessoais (23/12):** o nome do recorrente no Acórdão n.º 405/2004 passou a iniciais, e saiu o endereço de correio de um trabalhador em avisos de Pombal. Cada registo di-lo em `notes`. Recolher outra vez estes registos repõe o original.
+
+## Atos da UE já fora de vigor: 71.880 gravados, o resto fora do repositório (23/12)
+
+Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em português, 44.481 em inglês, 15.213 em francês e um em alemão. Entraram no `data/` 71.880 em português, em duas vezes (64.926 e 6.954); os outros textos estão fora do repositório.
+
+- **Regra do João (23/12):** português quando existe; senão, a versão inglesa, traduzida depois. Os que nem inglês têm ficaram em francês, à espera da palavra dele.
+- **Nomes:** a primeira procura (4.325 atos retidos) deixou passar nomeações e particulares. Uma segunda, mais larga, só nos textos em português, reteve mais 3.579. Ficaram retidos 7.904 e gravaram-se 64.926. Falta repeti-la nos 59.695 sem português.
+- **Decisão do João (23/12):** publicar os 64.926. Sabe que podem ter escapado alguns nomes, até cerca de 0,6 % dos atos, e que ficam no histórico.
+- **Os retidos (23/12):** dos 7.904, só 7.056 têm versão em português; os outros 848 seguem com a tradução. Cortaram-se os nomes e gravaram-se 6.954, com o sim do João no cartão. Ficam de fora 102: listas longas de pessoas, listas de sanções, moradas ou datas de nascimento e textos estragados. O que se mediu está em `reports/eurlex-fora-de-vigor.md`.
+- **Falta:** decidir o que fazer aos 102 e acabar a tradução, que corre à parte.
+- **Imagem de partilha:** o `.github/social-preview.py` já tem os números novos (530 mil e 127 mil), mas o PNG só se gera no Mac, por causa das fontes. Falta correr o script lá.
+
+## 2.ª Série do DR: faltam mais atos do que os sitemaps dizem (23/12)
+
+- **O achado:** os sitemaps do DRE deixam de fora a maior parte dos avisos de 2000 a 2021 e muitos despachos de 2015 a 2021. Também faltam portarias e declarações de retificação da 2.ª Série. Números, amostra e ressalvas em `reports/serie-ii-por-recolher.md`.
+- **Âmbito:** todos os atos da 2.ª Série desde 1977. O índice (`collect dre-serie2 indice`) está feito quando cada dia, fins de semana incluídos, estiver lido ou tiver o motivo registado.
+- **Feito a 23/12:** o índice dos dias úteis de 2015 a 2026 (3.124 dias, 804.986 atos) e a medição da triagem em 200 atos de 2020, 2021 e 2026.
+- **Por fazer:** acabar o índice; medir a triagem nos anos anteriores a 2020; recolher os textos pela ordem do relatório, a seguir às portarias; limpar e medir os nomes antes de publicar.
+- **Portarias de 2015 a 2021 (23/12):** 3.882 no acervo e 1.546 de fora (atos sobre pessoas, 36 retidas na revisão e 28 que identificam o prédio de um particular). Recolher outra vez as 7 com nomes em iniciais (`notes`) repõe os nomes.
+- **Por decidir (João):** o que fazer aos atos sobre pessoas.
 
 ## Numeração dos artigos
 

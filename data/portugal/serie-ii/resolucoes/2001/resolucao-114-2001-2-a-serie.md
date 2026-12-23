@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Considerando que tal solução decorre do facto de os serviços regionais sector
 
 Reconhecendo que assim sucede, com efeito, com os serviços do Instituto do Emprego e Formação Profissional, daí decorrendo a necessidade de se proceder à nomeação de coordenadores para a gestão das medidas sectoriais regionalmente desconcentradas dotados de autonomia orgânico-funcional por relação aos serviços daquele Instituto, por forma a guardar a observância aos princípios da transparência na gestão e da imparcialidade da decisão;
 
-Considerando que, ao abrigo do n.º 10 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, foi nomeada através da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, sob proposta do Ministro do Trabalho e da Solidariedade, coordenadora da intervenção sectorial desconcentrada do emprego, formação e desenvolvimento social incluída na Intervenção Operacional Regional do Algarve a licenciada Elisabete dos Santos Azevedo, com estatuto de encarregada de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
+Considerando que, ao abrigo do n.º 10 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, foi nomeada através da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, sob proposta do Ministro do Trabalho e da Solidariedade, coordenadora da intervenção sectorial desconcentrada do emprego, formação e desenvolvimento social incluída na Intervenção Operacional Regional do Algarve a licenciada [nome], com estatuto de encarregada de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
 Considerando que a mesma solicitou que fosse dado por findo o exercício das suas funções de coordenação da intervenção sectorial desconcentrada do emprego, formação e desenvolvimento social incluída na Intervenção Operacional Regional do Algarve;
 
@@ -116,9 +118,9 @@ Considerando o disposto no n.º 4 do artigo 26.º e no n.º 10 do artigo 33.º d
 
 Assim, nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, a licenciada Elisabete dos Santos Azevedo do cargo de coordenadora da intervenção sectorial desconcentrada do emprego, formação e desenvolvimento social incluída na Intervenção Operacional Regional do Algarve.
+1 - Exonerar, a seu pedido, a licenciada [nome] do cargo de coordenadora da intervenção sectorial desconcentrada do emprego, formação e desenvolvimento social incluída na Intervenção Operacional Regional do Algarve.
 
-2 - Nomear coordenadora da intervenção sectorial desconcentrada do emprego, formação e desenvolvimento social incluída na Intervenção Operacional Regional do Algarve a licenciada Cristina Isabel Rodrigues Guerreiro dos Santos, com o estatuto de encarregada de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, sendo a respectiva remuneração, incluindo o abono de despesas de representação, a suportar pelo Instituto do Emprego e Formação Profissional, equiparada à de director-geral.
+2 - Nomear coordenadora da intervenção sectorial desconcentrada do emprego, formação e desenvolvimento social incluída na Intervenção Operacional Regional do Algarve a licenciada [nome], com o estatuto de encarregada de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, sendo a respectiva remuneração, incluindo o abono de despesas de representação, a suportar pelo Instituto do Emprego e Formação Profissional, equiparada à de director-geral.
 
 3 - A presente resolução produz efeitos a partir de 15 de Junho de 2001.
 
@@ -126,6 +128,4 @@ Assim, nos termos da alínea d) do artigo 199.º da Constituição, o Conselho d
 
 Curriculum vitae
 
-(síntese de nota biográfica)
-
-Cristina Isabel Rodrigues Guerreiro Santos, nascida a 6 de Março de 1975, licenciada em Gestão de Empresas pela Universidade do Algarve, em 1997. Frequentou o curso de "Experto" Universitário em Educação Social e Animação Sócio-Cultural pela Universidade de Sevilha. De Dezembro de 1997 a Fevereiro de 1998 frequentou o curso para jovens quadros superiores promovido pelo Instituto Português da Juventude. De Março a Junho de 1998 desempenhou funções de técnica superior na Fundação da Juventude. De Julho de 1998 a Outubro de 1999 desempenhou funções na área financeira no desenvolvimento de projectos co-financiados por fundos comunitários através do Fundo Social Europeu no Centro Regional de Segurança Social do Algarve e até 30 de Junho de 2000 desempenhou funções de coordenação da área financeira da medida n.º 4 do Subprograma Integrar no Centro Regional de Segurança Social do Algarve. Desde 1 de Julho de 2000 assume funções na Intervenção Desconcentrada da Medida Emprego, Formação e Desenvolvimento Social do ProAlgarve.
+[…]

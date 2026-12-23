@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,25 +94,25 @@ Autorizados os regimes de horário acrescido de 42 horas/semanais, pelo período
 
 Unidade de Alcoologia
 
-Maria João Ruas da Silva Ramos
+[nome]
 
 Unidade de Desabituação
 
-Cátia Sofia Lopes Marouvo Gonçalves
+[nome]
 
 CRI de Aveiro
 
-Ana Clara Lírio Morais
+[nome]
 
 CRI de Coimbra
 
-Leopoldina Monteiro Ferreira dos Santos
+[nome]
 
-Nídia Raquel Pereira Rosa
+[nome]
 
 CRI de Leiria
 
-Ana Susete de Abreu Simões
+[nome]
 
 29 de abril de 2013. - O Presidente do Conselho Diretivo da Administração Regional de Saúde do Centro, I. P., Dr. José Manuel Azenha Tereso.
 

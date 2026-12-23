@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Carla Sofia Farinha Pinheiro, Técnica Superior de Diagnostico e Terapêutica Especialista, exercendo funções no serviço de Nutrição, acumulando funções na Santa Casa da Misericórdia de Serpa.
+[nome], Técnica Superior de Diagnostico e Terapêutica Especialista, exercendo funções no serviço de Nutrição, acumulando funções na Santa Casa da Misericórdia de Serpa.
 
-Alexandra Isabel Feio dos Anjos Baptista, Enfermeira Gestora, acumulando funções no Instituto Politécnico de Beja.
+[nome], Enfermeira Gestora, acumulando funções no Instituto Politécnico de Beja.
 
-Maria Cristina Milheiro de Mira Galvão, Assistente Graduada de Medicina Geral e Familiar, formadora na Escola Superior de Saúde do Instituto Politécnico de Beja e na Escola Superior de Saúde de Leiria, do Instituto Politécnico de Leiria.
+[nome], Assistente Graduada de Medicina Geral e Familiar, formadora na Escola Superior de Saúde do Instituto Politécnico de Beja e na Escola Superior de Saúde de Leiria, do Instituto Politécnico de Leiria.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

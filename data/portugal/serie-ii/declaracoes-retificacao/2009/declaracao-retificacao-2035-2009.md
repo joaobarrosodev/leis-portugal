@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ deve ler-se "A não apresentação de qualquer dos documentos constantes das al�
 
 deve ler-se "b) Declaração autenticada do serviço a que pertence, comprovativa da detenção de contrato de trabalho em funções públicas por tempo indeterminado, determinado ou determinável, consoante o caso, bem como a carreira de que é titular, respectiva antiguidade, avaliações de desempenho, respectivas funções e o órgão ou serviço onde as exerce ou, no caso de não possuir vínculo à administração, declaração assinada pelo próprio candidato neste sentido".
 
-3 - No n.º 14., Onde se lê: "1.º Vogal efectivo: Dr. Vasco Bettencourt Espírito Santo Neves",
+3 - No n.º 14., Onde se lê: "1.º Vogal efectivo: Dr. [nome]",
 
-deve ler-se "1.º Vogal efectivo: Dr. Vasco Bettencourt Espírito Santo Nunes".
+deve ler-se "1.º Vogal efectivo: Dr. [nome]".
 
 13 de Agosto de 2009. - A Vice-Presidente do Conselho Directivo, em substituição do Presidente, Luísa Carvalho.
 

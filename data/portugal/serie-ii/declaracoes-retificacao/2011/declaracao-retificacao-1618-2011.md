@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,465 +103,465 @@ Por ter sido publicado com inexactidão o aviso n.º 17602/2011, inserto no Diá
 
 Candidatos admitidos
 
-Alexandra Carreira Simões
+[nome]
 
-Alexandra Cristina Ferreira de Sousa
+[nome]
 
-Ana Carreira Batista
+[nome]
 
-Ana Catarina Gradim Pinho
+[nome]
 
-Ana Cristina Luís Gaspar
+[nome]
 
-Ana Filipa da Costa Lopes
+[nome]
 
-Ana Isabel Cabral Monteiro
+[nome]
 
-Ana Luísa Álvares Bordalo
+[nome]
 
-Ana Margarida da Cruz Janica
+[nome]
 
-Ana Margarida Dias de Oliveira
+[nome]
 
-Ana Raquel Mendes Pereira
+[nome]
 
-Ana Raquel Rodrigues Loio Pinto
+[nome]
 
-Ana Rita Pereira Gomes
+[nome]
 
-Ana Teresa Bogalho Rebelo de Assunção
+[nome]
 
-Anabela Castro Valente
+[nome]
 
-Andreia Filipa Lopes Lemos
+[nome]
 
-Andreia Karina Rodrigues Correia
+[nome]
 
-Andreia Liane Oliveira Ferreira Amaral
+[nome]
 
-Andreia Maria Jarmelo dos Santos Azevedo
+[nome]
 
-Andreia Sofia Marques Fernandes
+[nome]
 
-Ângela de Araújo Barros Coelho
+[nome]
 
-Ângelo Marques Braz
+[nome]
 
-António José de Almeida Miranda
+[nome]
 
-António Rui Freitas Ala de Resende
+[nome]
 
-Avelino José Oliveira Gonçalves
+[nome]
 
-Bárbara Alexandra Pinho Silva
+[nome]
 
-Bárbara Carina Resende Pinto
+[nome]
 
-Bárbara Joana Sousa Nogueira Freitas
+[nome]
 
-Bruno Ferraz Macedo
+[nome]
 
-Bruno Miguel Silva Loureiro
+[nome]
 
-Carina de Amorim Alves
+[nome]
 
-Carla Alexandra Sequeira Pais
+[nome]
 
-Carla Gonçalves Figueiredo
+[nome]
 
-Carla Maria Tavares de Oliveira
+[nome]
 
-Carla Patrícia da Cunha Gomes
+[nome]
 
-Carla Sofia Justiniano Cristo
+[nome]
 
-Carla Sofia Mendes Faim
+[nome]
 
-Carla Sofia Pereira Gonçalves
+[nome]
 
-Carlos André Nunes Agostinho
+[nome]
 
-Carlos Filipe Dinis Domingos de Oliveira
+[nome]
 
-Carlos Manuel Cadinha Ferreira
+[nome]
 
-Cassandra Velho Inácio
+[nome]
 
-Catarina Alexandra Figueiredo Santos
+[nome]
 
-Catarina Isabel Nobre Maleita
+[nome]
 
-Cátia Carina Ribeiro Oliveira
+[nome]
 
-Célia Manuela Salgado Rodrigues
+[nome]
 
-Clara Isabel Serra Dias
+[nome]
 
-Cláudia Cristina Sequeira Sobral
+[nome]
 
-Cláudia Elisabete dos Santos Viana
+[nome]
 
-Cláudia Maria Rodrigues dos Santos
+[nome]
 
-Cláudia Maria Teixeira Pereira Marinho
+[nome]
 
-Cláudia Susana Neto da Costa
+[nome]
 
-Cristina Margarida Magalhães Ferreira
+[nome]
 
-Cristina Maria Fernandes dos Santos
+[nome]
 
-Cristina Maria Gomes de Macedo
+[nome]
 
-Daniela Filipa Gomes Esteves
+[nome]
 
-Diana Catarina de Oliveira Caetano
+[nome]
 
-Diana Isabel Martins Fernandes
+[nome]
 
-Dina Carla da Costa Maia do Amaral
+[nome]
 
-Diva Raquel da Silva Martins
+[nome]
 
-Dora Filipa Nascimento Marques
+[nome]
 
-Élia Margarida Filipe do Vale
+[nome]
 
-Eliana Figueiredo Correia
+[nome]
 
-Elisabete Catarina Teixeira Fernandes
+[nome]
 
-Elisabete Esteves Ferreira
+[nome]
 
-Emanuel Fernandes Almeida Rodrigues
+[nome]
 
-Eunice Isabel Fontes Ferreira
+[nome]
 
-Fernanda Daniela Moura Silva
+[nome]
 
-Filipa Marisa Marques Guerra
+[nome]
 
-Filipe José Paulo Gomes
+[nome]
 
-Filipe Oliveira Viegas
+[nome]
 
-Francisco Daniel Marinho de Oliveira
+[nome]
 
-Gonçalo José Neves Redondo
+[nome]
 
-Helena Isabel de Almeida Grelha
+[nome]
 
-Inês Alves Duarte
+[nome]
 
-Inês Ribeiro Leitão
+[nome]
 
-Iolanda Sofia Sarmento Alves Pereira
+[nome]
 
-Isabel Martins Soares
+[nome]
 
-Janete Fernanda dos Santos Ferreira
+[nome]
 
-Janete Marina Cazimiro Ferreira
+[nome]
 
-Jenny Figueiredo Santos
+[nome]
 
-Joana Clara Rasteiro Fonseca
+[nome]
 
-Joana Filipa da Costa Santos
+[nome]
 
-Joana Neves Simões
+[nome]
 
-Julieta Isabel Ribeiro Campos
+[nome]
 
-Lígia Maria das Neves Rosa
+[nome]
 
-Liliana Filipa Simões Galvão
+[nome]
 
-Liliana Rodrigues Caiado
+[nome]
 
-Lúcia Catarina Marques Ramalho
+[nome]
 
-Mafalda Catarina Machado Seixas
+[nome]
 
-Manuela Andreia Corga Estanqueiro
+[nome]
 
-Manuela Cristina Almeida Rocha
+[nome]
 
-Margarida Maria Sereno Salsedas
+[nome]
 
-Maria Conceição Santos Coimbra
+[nome]
 
-Maria de Fátima Martins Melo Marques
+[nome]
 
-Maria do Carmo Santiago Martins
+[nome]
 
-Maria Gabriela Alves Correia
+[nome]
 
-Maria Glória Veiga da Lomba
+[nome]
 
-Maria Helena Batista Mendes Correia Leite
+[nome]
 
-Maria João Proença Miranda Vilaranda
+[nome]
 
-Maria José Oliveira Mingatos
+[nome]
 
-Maria Solange Norton de Oliveira
+[nome]
 
-Marisa Alexandra Matos Rodrigues
+[nome]
 
-Marisa Cristina Ferreira Figueira
+[nome]
 
-Marisa Elisabete Coelho Nunes Podence
+[nome]
 
-Marisa Reis Pinto
+[nome]
 
-Marlene Isabel Almeida Moutinho
+[nome]
 
-Milene Antunes Cortesão
+[nome]
 
-Mónica Catarina Martins Tavares
+[nome]
 
-Nádia Andreia Amaro Lopes
+[nome]
 
-Nanci Judite Borges Batista
+[nome]
 
-Natércia Catarina Domingues Ferreira
+[nome]
 
-Neide Raquel Galvão Veríssimo
+[nome]
 
-Nelly Augusta Silva
+[nome]
 
-Nuno Gonçalo Batista Carvalho
+[nome]
 
-Patrícia Alexandra Carvalho Martins
+[nome]
 
-Patrícia Alexandra Ferreira Gomes
+[nome]
 
-Patrícia Joana Saraiva Pinto da Cunha
+[nome]
 
-Paula Cristina da Silva Paiva
+[nome]
 
-Paula Cristina Mendes de Brito
+[nome]
 
-Paula João Sousa da Silva
+[nome]
 
-Paula Margarida Alves Carvalho
+[nome]
 
-Paula Margarida Figueiredo de Almeida
+[nome]
 
-Pedro Miguel Afonso Mateus
+[nome]
 
-Pedro Miguel Dinis Cristóvão
+[nome]
 
-Raquel Patrícia Alves do Couto Bessa
+[nome]
 
-Rita Filipa Barros Magalhães
+[nome]
 
-Rita Joana Paiva Marques dos Santos
+[nome]
 
-Rodrigo Crespo dos Reis
+[nome]
 
-Romana Tavares de Sá
+[nome]
 
-Rosa Maria Ferreira Seabra
+[nome]
 
-Salomé Maria Oliveira Belinha
+[nome]
 
-Sandra Isabel Esteves da Varanda Figueiredo
+[nome]
 
-Sandra Maria Silva Sousa Marques
+[nome]
 
-Sara Isabel da Cruz Figueira
+[nome]
 
-Sara Isabel Lindo Lopes
+[nome]
 
-Sara Maria Cáceres Roque
+[nome]
 
-Sérgio Augusto Martins da Silva
+[nome]
 
-Silvana Andreia Pereira Almeida
+[nome]
 
-Sílvia Marisa Ferreira Marques
+[nome]
 
-Sofia Isabel das Neves Alves
+[nome]
 
-Sónia Cristina Catarino Domingues
+[nome]
 
-Sónia Isabel Lopes Almeida Pinto
+[nome]
 
-Susana Catarina Rios Almeida
+[nome]
 
-Susana Cristina Costa de Figueiredo
+[nome]
 
-Svitlana Rosnovska
+[nome]
 
-Tatiana Masliucov
+[nome]
 
-Tiago André Campos Amado
+[nome]
 
-Vânia Raquel Duarte Alves de Sousa
+[nome]
 
-Vera Mónica Silva da Cruz
+[nome]
 
-Verónica Almeida Cunha Novo
+[nome]
 
-Vítor Hugo Ferreira Gomes
+[nome]
 
-Vítor Manuel Ramísio Neves
+[nome]
 
 Candidatos excluídos
 
-Alexandre José Reis dos Santos Pereira - a)
+[nome] - a)
 
-Ana Catarina Marta da Silva - a)
+[nome] - a)
 
-Ana Elisa Relva de Sá Caracitas - a)
+[nome] - a)
 
-Ana Filipa Baptista Afonso - a)
+[nome] - a)
 
-Ana Isabel Ramisote Santos - a)
+[nome] - a)
 
-Ana Luísa de Oliveira Campos - a)
+[nome] - a)
 
-Ana Marta da Silva Martins Gaspar - a)
+[nome] - a)
 
-Ana Patrícia Rebelo Amaral - a)
+[nome] - a)
 
-Ana Raquel Ribeiro Freire - a)
+[nome] - a)
 
-Ana Rita da Silva Gonçalves - a)
+[nome] - a)
 
-Ana Rita dos Santos Regala - a)
+[nome] - a)
 
-Ana Sofia Campos Nabais - a)
+[nome] - a)
 
-Ana Teresa Lourenço dos Santos Ruivo Martins - a)
+[nome] - a)
 
-Andreia Jesus Rocha - a)
+[nome] - a)
 
-Bárbara Zita Ferrás Mendes - a)
+[nome] - a)
 
-Betty Andrade Rodrigues - a)
+[nome] - a)
 
-Carla Andreia Domingos da Silva - a)
+[nome] - a)
 
-Carla Maria dos Santos Trindade - a)
+[nome] - a)
 
-Carlos Amaro Lopes Gaspar - a)
+[nome] - a)
 
-Cláudia Patrícia dos Santos Ribeiro - a)
+[nome] - a)
 
-Crisálida Jesus Ferreira - a)
+[nome] - a)
 
-Cristina Isabel Gonçalves Simões - a)
+[nome] - a)
 
-Cristina Manuela Martins Nunes Gaspar Pereira - a)
+[nome] - a)
 
-Cristina Ventura de Oliveira - a)
+[nome] - a)
 
-Daniela Alexandra da Silva Oliveira - a)
+[nome] - a)
 
-Daniela Azevedo Mota Resende Martins - a)
+[nome] - a)
 
-Diana Maria Campos Pinto Torres Cibrão - a)
+[nome] - a)
 
-Eunice Raquel Gonçalves Pedro - a)
+[nome] - a)
 
-Filipa da Conceição Coelho Simões - a)
+[nome] - a)
 
-Filipa de Brito Homem - a)
+[nome] - a)
 
-Gisela Pinho Ferreira - a)
+[nome] - a)
 
-Inês Homem Ilharco Montenegro Monteiro - a)
+[nome] - a)
 
-Inês Tabau Orvalho - a)
+[nome] - a)
 
-Joana Isabel Pereira Trancoso - a)
+[nome] - a)
 
-Joana Rita Ramalheira Mendes - a)
+[nome] - a)
 
-Joana Sofia Tavares Coutinho - a)
+[nome] - a)
 
-Joana Teles Agostinho - a)
+[nome] - a)
 
-Juliana Pires Ferraz - a)
+[nome] - a)
 
-Karine Janicas de Oliveira - a)
+[nome] - a)
 
-Lara Cristina Rodrigues Guerra - a)
+[nome] - a)
 
-Liliana Marques Rodrigues - a)
+[nome] - a)
 
-Lisbeth Vanessa dos Reis Gonçalves - a)
+[nome] - a)
 
-Luís Filipe Oliveira - a)
+[nome] - a)
 
-Maria de La Salete Carvalho Pereira - a)
+[nome] - a)
 
-Maria Isabel Oliveira Silva - a)
+[nome] - a)
 
-Maria Manuela Vieira da Silva - a)
+[nome] - a)
 
-Mariana Isabel da Silva Ribeiro - a)
+[nome] - a)
 
-Mariana Santiago Ferreira - a)
+[nome] - a)
 
-Mariline Almeida Ligeiro - a)
+[nome] - a)
 
-Marina da Conceição Pereira - a)
+[nome] - a)
 
-Marisa Cristina Rodrigues Martins - a)
+[nome] - a)
 
-Marisa Raquel Silva Tavares - a)
+[nome] - a)
 
-Marta Gabriela Gil de Oliveira - a)
+[nome] - a)
 
-Marta Sofia Ribeiro Martins - a)
+[nome] - a)
 
-Patrícia Raquel Soares de Amorim - a)
+[nome] - a)
 
-Paula Alexandra Ferreira dos Santos - a)
+[nome] - a)
 
-Paula Bernardete Ramos de Matos - a)
+[nome] - a)
 
-Paula Cristina Silvestre Catarino - a)
+[nome] - a)
 
-Paula Mariana Fernandes Caetano - a)
+[nome] - a)
 
-Raquel Matos Duarte - a)
+[nome] - a)
 
-Rita Ribeiro Ramos - a)
+[nome] - a)
 
-Romeu Filipe Dias Jorge - a)
+[nome] - a)
 
-Sara Margarida de Almeida Melo e Rosa - a)
+[nome] - a)
 
-Sérgio Sabença Matias - a)
+[nome] - a)
 
-Sílvia Inácio Simões - b)
+[nome] - b)
 
-Sílvia Maria Fernandes Pereira - a)
+[nome] - a)
 
-Sofia Maria Simões Pires - a)
+[nome] - a)
 
-Sónia Lisete Gonçalves de Oliveira Soares - a)
+[nome] - a)
 
-Sónia Marisa Loureiro da Silva Sousa - a)
+[nome] - a)
 
-Tânia Alexandra Loureiro Marques - a)
+[nome] - a)
 
-Tânia Sofia Pereira Correia - a)
+[nome] - a)
 
-Teresa Helena Henriques de Almeida - a)
+[nome] - a)
 
-Vânia Isabel Libânio Pacheco Ferreira - a)
+[nome] - a)
 
-Vânia Liete Gonçalves Mendes - a)
+[nome] - a)
 
-Vasco Rafael Gonçalves Nunes - a)
+[nome] - a)
 
-Vera Oliveira Tino - a)
+[nome] - a)
 
 a) Sem relação jurídica de emprego público previamente constituída, por tempo indeterminado, determinado ou determinável - 7.2. b) do Aviso 17370/2010.
 
@@ -575,467 +577,467 @@ deve ler-se:
 
 Candidatos admitidos:
 
-Alexandra Carreira Simões.
+[nome].
 
-Alexandra Cristina Ferreira de Sousa.
+[nome].
 
-Ana Carreira Batista.
+[nome].
 
-Ana Catarina Gradim Pinho.
+[nome].
 
-Ana Cristina Luís Gaspar.
+[nome].
 
-Ana Filipa da Costa Lopes.
+[nome].
 
-Ana Isabel Cabral Monteiro.
+[nome].
 
-Ana Luísa Álvares Bordalo.
+[nome].
 
-Ana Margarida da Cruz Janica.
+[nome].
 
-Ana Margarida Dias de Oliveira.
+[nome].
 
-Ana Raquel Mendes Pereira.
+[nome].
 
-Ana Raquel Rodrigues Loio Pinto.
+[nome].
 
-Ana Rita Pereira Gomes.
+[nome].
 
-Ana Teresa Bogalho Rebelo de Assunção.
+[nome].
 
-Anabela Castro Valente.
+[nome].
 
-Anabela das Neves Rodrigues de Morais.
+[nome].
 
-Andreia Filipa Lopes Lemos.
+[nome].
 
-Andreia Karina Rodrigues Correia.
+[nome].
 
-Andreia Liane Oliveira Ferreira Amaral.
+[nome].
 
-Andreia Maria Jarmelo dos Santos Azevedo.
+[nome].
 
-Andreia Sofia Marques Fernandes.
+[nome].
 
-Ângela de Araújo Barros Coelho.
+[nome].
 
-Ângelo Marques Braz.
+[nome].
 
-António José de Almeida Miranda.
+[nome].
 
-António Rui Freitas Ala de Resende.
+[nome].
 
-Avelino José Oliveira Gonçalves.
+[nome].
 
-Bárbara Alexandra Pinho Silva.
+[nome].
 
-Bárbara Carina Resende Pinto.
+[nome].
 
-Bárbara Joana Sousa Nogueira Freitas.
+[nome].
 
-Bruno Ferraz Macedo.
+[nome].
 
-Bruno Miguel Silva Loureiro.
+[nome].
 
-Carina de Amorim Alves.
+[nome].
 
-Carla Alexandra Sequeira Pais.
+[nome].
 
-Carla Gonçalves Figueiredo.
+[nome].
 
-Carla Maria Tavares de Oliveira.
+[nome].
 
-Carla Patrícia da Cunha Gomes.
+[nome].
 
-Carla Sofia Justiniano Cristo.
+[nome].
 
-Carla Sofia Mendes Faim.
+[nome].
 
-Carla Sofia Pereira Gonçalves.
+[nome].
 
-Carlos André Nunes Agostinho.
+[nome].
 
-Carlos Filipe Dinis Domingos de Oliveira.
+[nome].
 
-Carlos Manuel Cadinha Ferreira.
+[nome].
 
-Cassandra Velho Inácio.
+[nome].
 
-Catarina Alexandra Figueiredo Santos.
+[nome].
 
-Catarina Isabel Nobre Maleita.
+[nome].
 
-Cátia Carina Ribeiro Oliveira.
+[nome].
 
-Célia Manuela Salgado Rodrigues.
+[nome].
 
-Clara Isabel Serra Dias.
+[nome].
 
-Cláudia Cristina Sequeira Sobral.
+[nome].
 
-Cláudia Elisabete dos Santos Viana.
+[nome].
 
-Cláudia Maria Rodrigues dos Santos.
+[nome].
 
-Cláudia Maria Teixeira Pereira Marinho.
+[nome].
 
-Cláudia Susana Neto da Costa.
+[nome].
 
-Cristina Margarida Magalhães Ferreira.
+[nome].
 
-Cristina Maria Fernandes dos Santos.
+[nome].
 
-Cristina Maria Gomes de Macedo.
+[nome].
 
-Daniela Filipa Gomes Esteves.
+[nome].
 
-Diana Catarina de Oliveira Caetano.
+[nome].
 
-Diana Isabel Martins Fernandes.
+[nome].
 
-Dina Carla da Costa Maia do Amaral.
+[nome].
 
-Diva Raquel da Silva Martins.
+[nome].
 
-Dora Filipa Nascimento Marques.
+[nome].
 
-Élia Margarida Filipe do Vale.
+[nome].
 
-Eliana Figueiredo Correia.
+[nome].
 
-Elisabete Catarina Teixeira Fernandes.
+[nome].
 
-Elisabete Esteves Ferreira.
+[nome].
 
-Emanuel Fernandes Almeida Rodrigues.
+[nome].
 
-Eunice Isabel Fontes Ferreira.
+[nome].
 
-Fernanda Daniela Moura Silva.
+[nome].
 
-Filipa Marisa Marques Guerra.
+[nome].
 
-Filipe José Paulo Gomes.
+[nome].
 
-Filipe Oliveira Viegas.
+[nome].
 
-Francisco Daniel Marinho de Oliveira.
+[nome].
 
-Gonçalo José Neves Redondo.
+[nome].
 
-Helena Isabel de Almeida Grelha.
+[nome].
 
-Inês Alves Duarte.
+[nome].
 
-Inês Ribeiro Leitão.
+[nome].
 
-Iolanda Sofia Sarmento Alves Pereira.
+[nome].
 
-Isabel Martins Soares.
+[nome].
 
-Janete Fernanda dos Santos Ferreira.
+[nome].
 
-Janete Marina Cazimiro Ferreira.
+[nome].
 
-Jenny Figueiredo Santos.
+[nome].
 
-Joana Clara Rasteiro Fonseca.
+[nome].
 
-Joana Filipa da Costa Santos.
+[nome].
 
-Joana Neves Simões.
+[nome].
 
-Julieta Isabel Ribeiro Campos.
+[nome].
 
-Lígia Maria das Neves Rosa.
+[nome].
 
-Liliana Filipa Simões Galvão.
+[nome].
 
-Liliana Rodrigues Caiado.
+[nome].
 
-Lúcia Catarina Marques Ramalho.
+[nome].
 
-Mafalda Catarina Machado Seixas.
+[nome].
 
-Manuela Andreia Corga Estanqueiro.
+[nome].
 
-Manuela Cristina Almeida Rocha.
+[nome].
 
-Margarida Maria Sereno Salsedas.
+[nome].
 
-Maria Conceição Santos Coimbra.
+[nome].
 
-Maria de Fátima Martins Melo Marques.
+[nome].
 
-Maria do Carmo Santiago Martins.
+[nome].
 
-Maria Gabriela Alves Correia.
+[nome].
 
-Maria Glória Veiga da Lomba.
+[nome].
 
-Maria Helena Batista Mendes Correia Leite.
+[nome].
 
-Maria João Proença Miranda Vilaranda.
+[nome].
 
-Maria José Oliveira Mingatos.
+[nome].
 
-Maria Solange Norton de Oliveira.
+[nome].
 
-Marisa Alexandra Matos Rodrigues.
+[nome].
 
-Marisa Cristina Ferreira Figueira.
+[nome].
 
-Marisa Elisabete Coelho Nunes Podence.
+[nome].
 
-Marisa Reis Pinto.
+[nome].
 
-Marlene Isabel Almeida Moutinho.
+[nome].
 
-Milene Antunes Cortesão.
+[nome].
 
-Mónica Catarina Martins Tavares.
+[nome].
 
-Nádia Andreia Amaro Lopes.
+[nome].
 
-Nanci Judite Borges Batista.
+[nome].
 
-Natércia Catarina Domingues Ferreira.
+[nome].
 
-Neide Raquel Galvão Veríssimo.
+[nome].
 
-Nelly Augusta Silva.
+[nome].
 
-Nuno Gonçalo Batista Carvalho.
+[nome].
 
-Patrícia Alexandra Carvalho Martins.
+[nome].
 
-Patrícia Alexandra Ferreira Gomes.
+[nome].
 
-Patrícia Joana Saraiva Pinto da Cunha.
+[nome].
 
-Paula Cristina da Silva Paiva.
+[nome].
 
-Paula Cristina Mendes de Brito.
+[nome].
 
-Paula João Sousa da Silva.
+[nome].
 
-Paula Margarida Alves Carvalho.
+[nome].
 
-Paula Margarida Figueiredo de Almeida.
+[nome].
 
-Pedro Miguel Afonso Mateus.
+[nome].
 
-Pedro Miguel Dinis Cristóvão.
+[nome].
 
-Raquel Patrícia Alves do Couto Bessa.
+[nome].
 
-Rita Filipa Barros Magalhães.
+[nome].
 
-Rita Joana Paiva Marques dos Santos.
+[nome].
 
-Rodrigo Crespo dos Reis.
+[nome].
 
-Romana Tavares de Sá.
+[nome].
 
-Rosa Maria Ferreira Seabra.
+[nome].
 
-Salomé Maria Oliveira Belinha.
+[nome].
 
-Sandra Isabel Esteves da Varanda Figueiredo.
+[nome].
 
-Sandra Maria Silva Sousa Marques.
+[nome].
 
-Sara Isabel da Cruz Figueira.
+[nome].
 
-Sara Isabel Lindo Lopes.
+[nome].
 
-Sara Maria Cáceres Roque.
+[nome].
 
-Sérgio Augusto Martins da Silva.
+[nome].
 
-Silvana Andreia Pereira Almeida.
+[nome].
 
-Sílvia Marisa Ferreira Marques.
+[nome].
 
-Sofia Isabel das Neves Alves.
+[nome].
 
-Sónia Cristina Catarino Domingues.
+[nome].
 
-Sónia Isabel Lopes Almeida Pinto.
+[nome].
 
-Susana Catarina Rios Almeida.
+[nome].
 
-Susana Cristina Costa de Figueiredo.
+[nome].
 
-Svitlana Rosnovska.
+[nome].
 
-Tatiana Masliucov.
+[nome].
 
-Tiago André Campos Amado.
+[nome].
 
-Vânia Raquel Duarte Alves de Sousa.
+[nome].
 
-Vera Mónica Silva da Cruz.
+[nome].
 
-Verónica Almeida Cunha Novo.
+[nome].
 
-Vítor Hugo Ferreira Gomes.
+[nome].
 
-Vítor Manuel Ramísio Neves.
+[nome].
 
 Candidatos excluídos:
 
-Alexandre José Reis dos Santos Pereira - a).
+[nome] - a).
 
-Ana Catarina Marta da Silva - a).
+[nome] - a).
 
-Ana Elisa Relva de Sá Caracitas - a).
+[nome] - a).
 
-Ana Filipa Baptista Afonso - a).
+[nome] - a).
 
-Ana Isabel Ramisote Santos - a).
+[nome] - a).
 
-Ana Luísa de Oliveira Campos - a).
+[nome] - a).
 
-Ana Marta da Silva Martins Gaspar - a).
+[nome] - a).
 
-Ana Patrícia Rebelo Amaral - a).
+[nome] - a).
 
-Ana Raquel Ribeiro Freire - a).
+[nome] - a).
 
-Ana Rita da Silva Gonçalves - a).
+[nome] - a).
 
-Ana Rita dos Santos Regala - a).
+[nome] - a).
 
-Ana Sofia Campos Nabais - a).
+[nome] - a).
 
-Ana Teresa Lourenço dos Santos Ruivo Martins - a).
+[nome] - a).
 
-Andreia Jesus Rocha - a).
+[nome] - a).
 
-Bárbara Zita Ferrás Mendes - a).
+[nome] - a).
 
-Betty Andrade Rodrigues - a).
+[nome] - a).
 
-Carla Andreia Domingos da Silva - a).
+[nome] - a).
 
-Carla Maria dos Santos Trindade - a).
+[nome] - a).
 
-Carlos Amaro Lopes Gaspar - a).
+[nome] - a).
 
-Cláudia Patrícia dos Santos Ribeiro - a).
+[nome] - a).
 
-Crisálida Jesus Ferreira - a).
+[nome] - a).
 
-Cristina Isabel Gonçalves Simões - a).
+[nome] - a).
 
-Cristina Manuela Martins Nunes Gaspar Pereira - a).
+[nome] - a).
 
-Cristina Ventura de Oliveira - a).
+[nome] - a).
 
-Daniela Alexandra da Silva Oliveira - a).
+[nome] - a).
 
-Daniela Azevedo Mota Resende Martins - a).
+[nome] - a).
 
-Diana Maria Campos Pinto Torres Cibrão - a).
+[nome] - a).
 
-Eunice Raquel Gonçalves Pedro - a).
+[nome] - a).
 
-Filipa da Conceição Coelho Simões - a).
+[nome] - a).
 
-Filipa de Brito Homem - a).
+[nome] - a).
 
-Gisela Pinho Ferreira - a).
+[nome] - a).
 
-Inês Homem Ilharco Montenegro Monteiro - a).
+[nome] - a).
 
-Inês Tabau Orvalho - a).
+[nome] - a).
 
-Joana Isabel Pereira Trancoso - a).
+[nome] - a).
 
-Joana Rita Ramalheira Mendes - a).
+[nome] - a).
 
-Joana Sofia Tavares Coutinho - a).
+[nome] - a).
 
-Joana Teles Agostinho - a).
+[nome] - a).
 
-Juliana Pires Ferraz - a).
+[nome] - a).
 
-Karine Janicas de Oliveira - a).
+[nome] - a).
 
-Lara Cristina Rodrigues Guerra - a).
+[nome] - a).
 
-Liliana Marques Rodrigues - a).
+[nome] - a).
 
-Lisbeth Vanessa dos Reis Gonçalves - a).
+[nome] - a).
 
-Luís Filipe Oliveira - a).
+[nome] - a).
 
-Maria de La Salete Carvalho Pereira - a).
+[nome] - a).
 
-Maria Isabel Oliveira Silva - a).
+[nome] - a).
 
-Maria Manuela Vieira da Silva - a).
+[nome] - a).
 
-Mariana Isabel da Silva Ribeiro - a).
+[nome] - a).
 
-Mariana Santiago Ferreira - a).
+[nome] - a).
 
-Mariline Almeida Ligeiro - a).
+[nome] - a).
 
-Marina da Conceição Pereira - a).
+[nome] - a).
 
-Marisa Cristina Rodrigues Martins - a).
+[nome] - a).
 
-Marisa Raquel Silva Tavares - a).
+[nome] - a).
 
-Marta Gabriela Gil de Oliveira - a).
+[nome] - a).
 
-Marta Sofia Ribeiro Martins - a).
+[nome] - a).
 
-Patrícia Raquel Soares de Amorim - a).
+[nome] - a).
 
-Paula Alexandra Ferreira dos Santos - a).
+[nome] - a).
 
-Paula Bernardete Ramos de Matos - a).
+[nome] - a).
 
-Paula Cristina Silvestre Catarino - a).
+[nome] - a).
 
-Paula Mariana Fernandes Caetano - a).
+[nome] - a).
 
-Raquel Matos Duarte - a).
+[nome] - a).
 
-Rita Ribeiro Ramos - a).
+[nome] - a).
 
-Romeu Filipe Dias Jorge - a).
+[nome] - a).
 
-Sara Margarida de Almeida Melo e Rosa - a).
+[nome] - a).
 
-Sérgio Sabença Matias - a).
+[nome] - a).
 
-Sílvia Inácio Simões - b).
+[nome] - b).
 
-Sílvia Maria Fernandes Pereira - a).
+[nome] - a).
 
-Sofia Maria Simões Pires - a).
+[nome] - a).
 
-Sónia Lisete Gonçalves de Oliveira Soares - a).
+[nome] - a).
 
-Sónia Marisa Loureiro da Silva Sousa - a).
+[nome] - a).
 
-Tânia Alexandra Loureiro Marques - a).
+[nome] - a).
 
-Tânia Sofia Pereira Correia - a).
+[nome] - a).
 
-Teresa Helena Henriques de Almeida - a).
+[nome] - a).
 
-Vânia Isabel Libânio Pacheco Ferreira - a).
+[nome] - a).
 
-Vânia Liete Gonçalves Mendes - a).
+[nome] - a).
 
-Vasco Rafael Gonçalves Nunes - a).
+[nome] - a).
 
-Vera Oliveira Tino - a).
+[nome] - a).
 
 a) Sem relação jurídica de emprego público previamente constituí-da, por tempo indeterminado, determinado ou determinável - n.º 7.2, alínea b), do aviso n.º 17370/2010.
 

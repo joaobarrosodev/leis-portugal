@@ -109,13 +109,13 @@ Não foram cumpridas, por isso, as formalidades da citação feita em pessoa div
 
 Igualmente, uma interpretação, como a que o Tribunal recorrido e a decisão sumária fazem das regras da citação, é claramente inconstitucional por violadora, do princípio de que os Tribunais, não podem aplicar, com sucede no caso ora em recurso, normas que infrinjam o disposto na Constituição, nem os princípios nela consagrados, estabelecido no artigo 204 da Constituição da República
 
-Acresce que a decisão do Tribunal a quo e a decisão sumária ora reclamada, resolveram extrair dos autos uma conclusão, não se compreende bem ou mal com que fundamento, conclusão essa a de que a citanda e ora reclamante reside na Rua do Freixo nº e juntamente com o seu filho.
+Acresce que a decisão do Tribunal a quo e a decisão sumária ora reclamada, resolveram extrair dos autos uma conclusão, não se compreende bem ou mal com que fundamento, conclusão essa a de que a citanda e ora reclamante reside na [morada] e juntamente com o seu filho.
 
 Não se vislumbra como é que tais decisões chegaram a essa conclusão, nem tal jamais foi alegado por qualquer das partes, em parte alguma. Tal foi uma errada suposição, sem qualquer fundamento tirada pelo Tribunal da Relação e aceite pela decisão recorrida.
 
 Na verdade, tal conclusão só e apenas foi concluída pelo Tribunal da Relação e, portanto, só neste recurso poderia a reclamante impugná-la e a sua constitucionalidade.
 
-Na realidade e conforme já foi alegado e é do perfeito conhecimento das partes, a reclamante, jamais residiu ou reside na Rua do Freixo, mas reside sim há já 40 anos na Rua de Cascais nº 20, em Lordelo do Ouro, no Porto, motivo pelo qual a carta foi recebida pelo seu filho Daniel, que vive nesse local há cerca de 10 anos, em união de facto com uma sua namorada.
+Na realidade e conforme já foi alegado e é do perfeito conhecimento das partes, a reclamante, jamais residiu ou reside na [morada] pelo qual a carta foi recebida pelo seu filho [nome], que vive nesse local há cerca de 10 anos, em união de facto com uma sua namorada.
 
 De resto tal local na Rua do Freixo, trata-se de uma casa quase inabitável, que tinha instalada no seu rés do chão um comércio de produção e venda de vinho, com lagares instalados e fixos no solo e que o filho da reclamante, tem realizado pequenas obras no seu 1º andar, onde habita.
 
@@ -161,7 +161,7 @@ Acresce que o Tribunal da Relação afigura-se ter chegado à conclusão de que 
 
 Conclusão que foi a de que a recorrente vive com o seu filho que recebeu a carta de citação no local em causa nos autos, isto é, na Rua do Freixo, no Porto e, por isso, a carta com a citação logo lhe teria sido entregue.
 
-Ora, nada disto, além de não ter sido alegado por ninguém corresponde à verdade a realidade, pois a recorrente jamais viveu nesse local, mas vive sim, o que aliás é de perfeito conhecimento dos exequentes, há já longos anos juntamente com o seu marido José Luís Nunes de Morais, há mais de 40 anos na Rua de Cascais, n.º 20, em Lordelo do Ouro, no Porto, e não no local em causa.
+Ora, nada disto, além de não ter sido alegado por ninguém corresponde à verdade a realidade, pois a recorrente jamais viveu nesse local, mas vive sim, o que aliás é de perfeito conhecimento dos exequentes, há já longos anos juntamente com o seu marido [nome], há mais de 40 anos na [morada], em Lordelo do Ouro, no Porto, e não no local em causa.
 
 Tal local, trata-se de um prédio quase em ruínas herdado por falecimento dos pais da recorrente e que também jamais lá habitaram, mas sim na Rua do Bonjardim no Porto.
 

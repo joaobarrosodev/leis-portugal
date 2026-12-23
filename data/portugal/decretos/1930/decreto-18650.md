@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18650-1930-224381
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18650-1930-224381
+  content_url: https://files.diariodarepublica.pt/1s/1930/07/16700/14541454.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:34:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5987a9be150a8ac27289f726bbac8f5d2dcc7bb11e285899533c14d9e0e05bdf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:34:57Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18650
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16700/14541454.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16700/14541454.pdf)
+
+Considerando que se torna necessário defender a pro-dução nacional do azeite da desleal concorrência do azeite de produção estrangeira, importado por vezes sem possibilidade de uma rigorosa análise;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Mi. nistros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: .
+
+Artigo 1.º À importação de azeite, bem como a dos óleos comestíveis, autorizada por diploma legal, só pode ser efectuada por intermédio das Alfândegas «e Lisboa, Pôrto o delegações de Vila Real de Santo António e Setúbal.
+
+Art. 2.º Continua permitida a importação de azeite estrangeiro com acidez de O a 4º, devendo porém satisfazer às exigências a que por lei está sujeito o azeite nacional, e sendo elevado o direito do azeite com mais de 1º,2 a 205 ouro por quilograma.
+
+- Art. 8.º Os importadores de azeite e óleo de mendobi ficam obrigados a comunicar à Inspecção Técnica das Indústrias e Comércio Agrícolas a quantidade e quali. dade do azeite e óleos comestíveis importados, tornando-se necessário para que possa correr o despacho que a mesma Inspecção Técnica informe as alfândegas' de que recebeu essa comunicação,
+
+Art. 4.º As fábricas nacionais de óleo de mendobi são obrigadas a encorporar-lhe 5 por cento de óleo de gergelim como percentagem mínima, ficando os óleos comestíveis importados sujeitos igualmente a esta lotação obrigatória, sem o que não poderão ser despachados.
+
+8 1.º O disposto neste artigo, quanto aos óleos nacionais a sair das fábricas, é aplicado desde a data da publicação dêste decreto, e os óleos importados, provadamente éxistentes à data da publicação do presente decreto na alfândega, entrepostos ou em trânsito, ficam sujeitos ao disposto no mesmo artigo vinte dias depois da data da mesma publicação.
+
+§ 2.º Todo o óleo que sessenta dias depois da publi- . cação dêste decreto fôr encontrado no comércio e não satisfaça às condições por êle impostas fica sujeito ao que dispõe o seu artigo 5.º
+
+Artigo 5.º-As infracções ao que fica exposto no pre- sento decreto serão punidas pela Inspecção Técnica das Indústrias e Comércio Agricolas com a apreensão do produto e multa igual ao décuplo do seu valor comercial, podendo ser substituída, na falta de pagamento, por prisão de três meses a um ano..
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 21 de Julho de 1930. AnTóxIO ÓSCAR. DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luts Maria, Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia — Fernando Augusto Branco — Jodo Antunes Guimarães — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+Imenensa NaciONAL DN Lignoa

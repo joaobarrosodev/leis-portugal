@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:914194390:por
 title: Deliberação n.º 517/2025
 short_title: null
-summary: Recondução da diretora do Agrupamento de Escolas Pintor José de Brito ― quadriénio de 2025-2029.
+summary: Recondução da diretora do Agrupamento de Escolas [nome] ― quadriénio de 2025-2029.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ validation:
 
 # Deliberação n.º 517/2025
 
-Recondução da diretora do Agrupamento de Escolas Pintor José de Brito - Quadriénio de 2025-2029
+Recondução da diretora do Agrupamento de Escolas [nome] - Quadriénio de 2025-2029
 
-Nos termos do artigo 25.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, nomeadamente aos pontos 1, 2, 3 e 4 do artigo 25.º, torna-se público que, em reunião do Conselho Geral, realizada a 25 de março de 2025, foi deliberada a recondução da Diretora do Agrupamento de Escolas Pintor José de Brito, Professora Maria Teresa da Gama Marques, para um novo mandato, com início e, 21 de julho de 2025.
+Nos termos do artigo 25.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, nomeadamente aos pontos 1, 2, 3 e 4 do artigo 25.º, torna-se público que, em reunião do Conselho Geral, realizada a 25 de março de 2025, foi deliberada a recondução da Diretora do Agrupamento de Escolas [nome], Professora [nome], para um novo mandato, com início e, 21 de julho de 2025.
 
 27 de março de 2025. - A Presidente do Conselho Geral, Maria do Céu Moura e Silva Vilela.
 

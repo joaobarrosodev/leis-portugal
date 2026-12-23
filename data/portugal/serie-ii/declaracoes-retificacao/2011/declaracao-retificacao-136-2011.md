@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 136/2011
 
-Por ter sido saído com inexactidão a deliberação (extracto) n.º 1613/2010, publicada no Diário da República, 2.ª série, n.º 176, de 9 de Setembro de 2010, rectifica-se que onde se lê «foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, a licenciada, Maria de Fátima Guerreiro Cortes, no cargo de Directora de Serviços da Direcção de Serviços de Emprego e Formação Profissional da Delegação Regional do Algarve, a cargo de direcção intermédia de 1.º grau.» deve ler-se «foi nomeada, em regime de comissão de serviço, pelo período de três anos, a licenciada Maria de Fátima Guerreiro Cortes no cargo de director de serviços de Emprego e Formação Profissional da Delegação Regional do Algarve, cargo de direcção intermédia do 1.º grau.
+Por ter sido saído com inexactidão a deliberação (extracto) n.º 1613/2010, publicada no Diário da República, 2.ª série, n.º 176, de 9 de Setembro de 2010, rectifica-se que onde se lê «foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, a licenciada, [nome], no cargo de Directora de Serviços da Direcção de Serviços de Emprego e Formação Profissional da Delegação Regional do Algarve, a cargo de direcção intermédia de 1.º grau.» deve ler-se «foi nomeada, em regime de comissão de serviço, pelo período de três anos, a licenciada [nome] no cargo de director de serviços de Emprego e Formação Profissional da Delegação Regional do Algarve, cargo de direcção intermédia do 1.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, a licenciada ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.»
 

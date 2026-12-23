@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:96868
 title: Autorização da CNPD n.º 10780/2016
 short_title: null
-summary: António de Oliveira Alves Duarte — Estudo - "Estudo sobre a Influência dos Mapas Conceptuais sobre a Aprendizagem
-  em Filosofia".
+summary: '[nome] — Estudo - "Estudo sobre a Influência dos Mapas Conceptuais sobre a Aprendizagem em Filosofia".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António de Oliveira Alves Duarte'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Processo N.° 9888/2016 | 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 10780/2016
-António de Oliveira Alves Duarte notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um ‚¿Estudo sobre a Influência dos Mapas Conceptuais sobre a Aprendizagem em Filosofia".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um ‚¿Estudo sobre a Influência dos Mapas Conceptuais sobre a Aprendizagem em Filosofia".
 Analisado o processo, foi proferido o Projeto de Deliberação n.º 222/2016, de 6 de setembro de 2016, que determinava que para que o estudo se pudesse manter anónimo (como o responsável tinha declarado que pretendia), não deveriam ser recolhidos os dados nome e turma, devendo ser aposto um código "cego" de emparelhamento, isto é, um código que não permitisse regressar à identidade dos respondentes, mas que servisse o propósito de relacionar as respostas nos dois momentos.
 Notificado para exercer o direito de audição que lhe assistia, nos termos do artigo 121.° do Código do Procedimento Administrativo aprovado pelo Decreto-Lei n.º 4/2015, de 7 de janeiro, o responsável pelo tratamento veio pronunciar-se pela necessidade de recolher esses dados, para tal apresentando os seguintes fundamentos:
 "1-É indispensável para o projeto de investigação a recolha da turma da qual os alunos fazem parte já que três das turmas são turmas de controlo[...].
@@ -103,7 +102,7 @@ O investigador compromete-se a respeitar, como não podia deixar de acontecer, t
 Analisados os argumentos apresentados, vem a CNPD converter em Autorização o
 Projeto supra mencionado.
 I. Pedido
-António de Oliveira Alves Duarte notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um iEstudo sobre a Influência dos Mapas Conceptuais sobre a Aprendizagem em Filosofia".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um iEstudo sobre a Influência dos Mapas Conceptuais sobre a Aprendizagem em Filosofia".
 • estudo terá como população-alvo os alunos de 10.° ano de alunos da Escola
 Secundária Padre Alberto Neto.
 O estudo consistirá na observação naturalista de aulas da disciplina de Filosofia em que se utilizem mapas conceptuais e de outras em que se trabalhe sem mapas conceptuais.
@@ -153,7 +152,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados Pessoais, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: António de Oliveira Alves Duarte;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo sobre a Influência dos Mapas Conceptuais sobre a Aprendizagem em Filosofia";
 Categoria de Dados pessoais tratados: nome; turma; respostas da ficha de avaliação;
 Entidades a quem podem ser comunicados: Não há.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Infraestruturas e Comunicações, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado Nuno Alexandre Veloso Ferrer Zulmiro, para exercer, em regime de substituição, o cargo de Diretor da Unidade de Infraestruturas e Comunicações.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado [nome], para exercer, em regime de substituição, o cargo de Diretor da Unidade de Infraestruturas e Comunicações.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -117,48 +119,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota Curricular
 
-1 - Dados Pessoais:
-
-Nome: Nuno Alexandre Veloso Ferrer Zulmiro.
-
-Nacionalidade: Portuguesa.
-
-Data de nascimento: 9 de abril de 1973.
-
-2 - Habilitações Académicas:
-
-Licenciatura em Informática.
-
-3 - Formação Profissional:
-
-Governance Business - Dirigentes.
-
-Coaching na Liderança;
-
-Awareness Comunicação de Crises; Alterações ao SIADAP (DL n.º 12/2024) ISO/IEC 27001 - Foundation Examination;
-
-Segurança da Informação: Gestão de Risco de TI;
-
-Curso FORGEP - Programa de Formação em Gestão Pública;
-
-ITIL Essentials for IT Service Management;
-
-ITIL - Bridge.
-
-4 - Experiência Profissional:
-
-De 24 de janeiro de 2025 até ao presente, exerce funções de coordenador da Área de Infraestruturas, em regime de comissão de serviço, no Instituto de Informática, I. P.;
-
-De 01 de março de 2023 a 23 de janeiro de 2025, exerceu funções de coordenador da Área de Infraestruturas, em regime de substituição, no Instituto de Informática, I. P.;
-
-De 01 de junho de 2021 a 28 de fevereiro de 2023, exerceu funções de coordenador do Núcleo de Administração de Sistemas e Redes, em regime de comissão de serviço, no IGFEJ, I. P.;
-
-De novembro de 2012 a maio de 2021, exerceu funções de coordenador do Núcleo de Administração de Sistemas e Redes, em regime de substituição, no IGFEJ, I. P.;
-
-De março de 2012 a novembro de 2012 exerceu funções de Técnico Superior, no ITIJ, I. P.;
-
-De março de 2009 a fevereiro de 2012 exerceu funções de Chefe de Equipa de Projeto «Organização e Administração de Sistemas”» no Departamento de Infraestruturas e Administração de Sistemas, no ITIJ, I. P.;
-
-De maio de 2006 a março de 2009 exerceu funções na antiga carreira de Especialista de Informática, revista posteriormente para Técnico Superior do quadro do ITIJ, I. P.;
+[…]
 
 320066396

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 155/2025
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., de 28/11/2024, nomeia-se José Manuel Gonçalves Baião para o cargo de Diretor do Serviço de Gestão Hoteleira, Segurança e Transportes, na sequência do Processo de Acolhimento de Manifestação de Interesse Individual conducente ao recrutamento de Diretor(a) de Serviço de Gestão de Hoteleira, Segurança e Transportes, publicado no Diário da República n.º 162, de 22 de agosto de 2024 aberto por Deliberação do Conselho de Administração de 13/06/2024, com efeitos ao dia 13 de janeiro de 2025. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., de 28/11/2024, nomeia-se [nome] para o cargo de Diretor do Serviço de Gestão Hoteleira, Segurança e Transportes, na sequência do Processo de Acolhimento de Manifestação de Interesse Individual conducente ao recrutamento de Diretor(a) de Serviço de Gestão de Hoteleira, Segurança e Transportes, publicado no Diário da República n.º 162, de 22 de agosto de 2024 aberto por Deliberação do Conselho de Administração de 13/06/2024, com efeitos ao dia 13 de janeiro de 2025. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de janeiro de 2025. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

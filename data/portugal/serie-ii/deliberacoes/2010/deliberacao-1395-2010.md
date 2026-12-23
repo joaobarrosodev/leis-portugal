@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Curricula dos gestores, respectiva remuneração e cargos acumulados, bem como r
 
 Nos termos e para os efeitos do disposto no artigo 13.º-B do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, com a redacção que lhe foi aditada pelo [Decreto-Lei n.º 300/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2007-640899), de 23 de Agosto, informa-se que por deliberação da assembleia geral da SIMLIS - Saneamento Integrado dos Municípios do Lis, S. A., de 23 de Março de 2009, foram eleitos, para o mandato 2009/2011, os seguintes membros do conselho de administração:
 
-1 - Nome: João Pedro Cortez de Moraes Rodrigues
+1 - Nome: [nome]
 
 a) Elementos curriculares (curriculum)
 
@@ -126,7 +128,7 @@ b) Cargos ocupados noutras empresas: os referidos nos curricula
 
 c) Remunerações totais, ilíquidas anuais previstas no contrato de gestão: Não aplicável
 
-2 - Nome: Jaime António Pires Gabriel Silva
+2 - Nome: [nome]
 
 a) Elementos curriculares (curriculum)
 
@@ -150,7 +152,7 @@ b) Cargos ocupados noutras empresas: os referidos nos curricula
 
 c) Remunerações totais, ilíquidas anuais previstas no contrato de gestão: (euro) 45.626,00, sendo que este valor corresponde a 50 % da remuneração atribuída, uma vez que o Administrador Delegado é repartido com a empresa Águas do Mondego, S. A., que assume o pagamento dos restantes 50 % da remuneração.
 
-3 - Nome: Raul Miguel de Castro
+3 - Nome: [nome]
 
 Cooptado por ratificação em Assembleia Geral da SIMLIS - Saneamento Integrado dos Municípios do Lis, realizada em 24 de Março de 2010.
 
@@ -164,7 +166,7 @@ Carreira Profissional
 
 No presente, desde 27 de Outubro de 2009, assumiu o cargo de Presidente da Câmara Municipal de Leiria.
 
-Consultor. Aposentado como Subdirector Geral da DGCI. Presidente da Câmara Municipal da Batalha de 1990 a 1997. Vereador da Câmara Municipal de Leiria 1998/2001 e 2005/2009. Outras actividades: Representação nos órgãos Sociais das seguintes Entidades: Gestinleiria, AMAE, AMLEI,CIMPL, SIMLIS, LEIRISPORT e ANMP. Actividades Sociais exercidas ou em exercício: Presidente da Assembleia Geral do Bairro dos Anjos e do Núcleo Sportinguista de Leiria, Presidente do Conselho Fiscal do União Desportiva de Leiria e da Federação de Andebol de Portugal e Auditor da Federação Internacional de Andebol.
+Consultor. Aposentado como Subdirector Geral da DGCI. Presidente da Câmara Municipal da Batalha de 1990 a 1997. Vereador da Câmara Municipal de Leiria 1998/2001 e 2005/2009. Outras actividades: Representação nos órgãos Sociais das seguintes Entidades: Gestinleiria, AMAE, AMLEI,CIMPL, SIMLIS, LEIRISPORT e ANMP. Actividades Sociais exercidas ou em exercício: Presidente da Assembleia Geral do Bairro dos [nome], Presidente do Conselho Fiscal do União Desportiva de Leiria e da Federação de Andebol de Portugal e Auditor da Federação Internacional de Andebol.
 
 b) Cargos ocupados noutras empresas: Os referidos no curricula
 
@@ -172,6 +174,6 @@ c) Remunerações totais, ilíquidas anuais previstas no contrato de gestão: N�
 
 Também nos termos do aludido artigo 13.º B, alínea g) informa-se que a remuneração auferida por cada membro do órgão de fiscalização é a seguinte: 13.700,00.
 
-Leiria, 29 de Julho de 2010. - Jaime António Pires Gabriel Silva, Administrador-Delegado.
+Leiria, 29 de Julho de 2010. - [nome], Administrador-Delegado.
 
 203561192

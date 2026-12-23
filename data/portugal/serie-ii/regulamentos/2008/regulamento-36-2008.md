@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1880,19 +1882,19 @@ b) Por mês - (euro) 17 (d)
 
 CE empresas 0202069999; CE particulares 04012312
 
-8) Com ocupação do campo de aquecimento e boxes anexas ao Hipódromo Manuel Possolo, por mês - (euro) 84,5 (d)
+8) Com ocupação do campo de aquecimento e boxes anexas ao [nome], por mês - (euro) 84,5 (d)
 
 9) Com depósito de materiais, maquinarias, produtos acabados e semi-acabados - por metro quadrado ou fracção e por mês - (euro) 5 (d)
 
 CE 070201
 
-10) Utilização, com celebração de casamentos, baptizados, missas e outras comemorações da Capela de S Sebastião anexa ao Museu Conde Castro Guimarães:
+10) Utilização, com celebração de casamentos, baptizados, missas e outras comemorações da Capela de S Sebastião anexa ao Museu [nome]:
 
 a) Por casamento - (euro) 185 (d)
 
 b) Por baptizado, missas e outras celebrações - (euro) 92,5 (d)
 
-11) Utilização para celebração de casamentos civis, baptizados, missas e outras celebrações na Sala das Sessões do Edifício dos Paços do Concelho e na Sala Vermelha do Museu-Biblioteca Condes Castro Guimarães - (euro) 185 (d)
+11) Utilização para celebração de casamentos civis, baptizados, missas e outras celebrações na Sala das Sessões do Edifício dos Paços do Concelho e na Sala Vermelha do Museu-Biblioteca [nome] - (euro) 185 (d)
 
 a) Os valores fixados serão acrescidos:
 

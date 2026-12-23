@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 308/2023
 
-Por ter sido publicado, com inexatidão, no [Despacho n.º 12969/2022](https://diariodarepublica.pt/dr/detalhe/despacho/12969-2022-203215817), inserto no Diário da República, 2.ª série, n.º 216, de 9 de novembro de 2022, dado referente à homologação da classificação profissional da docente Ana Gabriela Catarina Carreira, na sequência da conclusão do Curso de Profissionalização em Serviço, retifica-se que na coluna «Classificação profissional» onde se lê «11» deve ler-se «13,5».
+Por ter sido publicado, com inexatidão, no [Despacho n.º 12969/2022](https://diariodarepublica.pt/dr/detalhe/despacho/12969-2022-203215817), inserto no Diário da República, 2.ª série, n.º 216, de 9 de novembro de 2022, dado referente à homologação da classificação profissional da docente [nome], na sequência da conclusão do Curso de Profissionalização em Serviço, retifica-se que na coluna «Classificação profissional» onde se lê «11» deve ler-se «13,5».
 
 29 de março de 2023. - A Diretora-Geral da Administração Escolar, Susana Maria Godinho Barreira Castanheira Lopes.
 

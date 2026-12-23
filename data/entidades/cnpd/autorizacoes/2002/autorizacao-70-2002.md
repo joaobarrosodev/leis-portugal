@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9810
 title: Autorização da CNPD n.º 70/2002
 short_title: null
-summary: VASCO ALEXANDRE C.T.B. MERCA - IN-SIDE — Videovigilância
+summary: '[nome] - IN-SIDE — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VASCO ALEXANDRE C.T.B. MERCA - IN-SIDE'
+- 'Entidade: [nome] - IN-SIDE'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,14 +79,14 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 768/200A
 AUTORIZAÇÃO N. 70/2002
-Vasco Alexandre Couceiro Torres Branquinho Merca, vem notificar a CNPD da recolha de imagens com vista à segurança das instalações e protecção de pessoas e bens, no estabelecimento IN-Side.
+[nome], vem notificar a CNPD da recolha de imagens com vista à segurança das instalações e protecção de pessoas e bens, no estabelecimento IN-Side.
 As imagens são recolhidas por 4 câmaras, sendo feita a gravação de som e imagem pelo período de 30 dias e sem que haja qualquer tratamento posterior. As imagens só poderão ser utilizadas nos termos previstos na lei.
 A recolha e tratamento de dados faz-se nos termos da lei (DL 231/98, de 22 de Julho), sendo necessário assegurar o direito de informação, nos termos estabelecidos no artigo 12.° n.º 3 do referido diploma, através da inclusão de um texto - em local bem visível - com os seguintes dizeres: «Para sua protecção este local encontra-se sob vigilância de um circuito fechado de televisão».
-Vasco Alexandre Branquinho Merca informa que tem estes avisos afixados (cf.
+[nome] Branquinho [nome] informa que tem estes avisos afixados (cf.
 anexo ao formulário).
 A CNPD autoriza o tratamento (cf. art. 4.° n.° 4, 27.° n.° 1, 28.° n.° 1 al. a) e 29.° da
 Lei 67/98, de 26 de Outubro), consignando-se o seguinte:
-1. Responsável: Vasco Alexandre Couceiro Torres Branquinho Merca 2. Categorias de dados pessoais tratados: Gravação de imagem nos locais indicados no ponto 3 do formulário, nas instalações do estabelecimento IN-Side, na R. Álvaro
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Gravação de imagem nos locais indicados no ponto 3 do formulário, nas instalações do estabelecimento IN-Side, na R. Álvaro
 Velho, n.º 1A, CP 2830 no Barreiro.
 3. Finalidade: Segurança das instalações e protecção de pessoas e bens.
 Rua de São Bento, 148 - 3.° - 1200 - 821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832
@@ -107,7 +107,7 @@ Mário Varges Gomes
 Aneden kus
 Amadeu Guerra
 Catarina Sarmento e Castro
-Alexandre Pinheiro
+[nome] Pinheiro
 Gui LIver
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148 - 3.°-

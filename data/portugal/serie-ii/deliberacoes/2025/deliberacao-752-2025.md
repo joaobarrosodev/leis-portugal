@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,574 +130,574 @@ Assim, delibera o Conselho Diretivo da AIMA, I. P., proceder à delegação de p
 
 ## ANEXO I — Trabalhadores AIMA, IP
 
-Adélia Maria Conceição Tavares
+[nome]
 
-Adelino Domingues Costa
+[nome]
 
-Adnilson Nazareno Nobre Santos
+[nome]
 
-Aissatú Baldé Barros
+[nome]
 
-Alberto Dias Teixeira
+[nome]
 
-Alexandra Maria Coelho Silva Pacheco
+[nome]
 
-Alona Ivanivna Shotropa
+[nome]
 
-Álvaro Jorge Andrade Gonçalves
+[nome]
 
-Álvaro Jorge Sacadura Ramos Gaspar
+[nome]
 
-Amândio José Ribeiro Rodrigues Moreira
+[nome]
 
-Ana Carina Azevedo dos Santos Oliveira
+[nome]
 
-Ana Catarina Santos Fernandes Sardinha Martins
+[nome]
 
-Ana Cristina Carvalho Alves Botelho
+[nome]
 
-Ana Cristina Magalhães Lopes
+[nome]
 
-Ana Cristina Mateus Alves Freire
+[nome]
 
-Ana Filipa Batista Carrilho
+[nome]
 
-Ana Isabel Vaz Pereira
+[nome]
 
-Ana Lúcia Pereira Paula
+[nome]
 
-Ana Luísa Parola Águia
+[nome]
 
-Ana Mafalda Correia Tadeu
+[nome]
 
-Ana Margarida Rosado Pimenta
+[nome]
 
-Ana Maria Pereira Lopes Barros
+[nome]
 
-Ana Sofia Machado Raposo
+[nome]
 
-Anabela Costa Fraga Morais
+[nome]
 
-Anabela Freitas Lopes
+[nome]
 
-Anabela Mateus Maltinha Damião
+[nome]
 
-Anabela Oliveira Rivais
+[nome]
 
-Anabela Queirós Costa Santos Lisboa Vaz Carvalho
+[nome]
 
-André Filipe Vieira Macedo
+[nome]
 
-André Gonçalves Batista Veríssimo
+[nome]
 
-Andreia Patrícia Fontainha Ribeiro
+[nome]
 
-António José Pereira Gouveia Pinto
+[nome]
 
-António Manuel D’Almeida Pereira
+[nome]
 
-Ariana Filipa Cruz Fernandes Mina
+[nome]
 
-Armando Embaná
+[nome]
 
-Artur Jorge Rodrigues Amorim Girão
+[nome]
 
-Aura Maria Gonçalves de Medeiros
+[nome]
 
-Áurea Alexandra Tavares Teixeira Brandão Ribeiro
+[nome]
 
-Beatriz Soares Simões Chaves
+[nome]
 
-Bruno Jorge Gonçalves Gomes Silvestre
+[nome]
 
-Carina Conceição Dias Nogeira
+[nome]
 
-Carina Maria Lopes Máximo
+[nome]
 
-Carla Alexandra Rodrigues Prior
+[nome]
 
-Carla Gertrudes Maurício Guerreiro
+[nome]
 
-Carla Manuela Amaro Santos
+[nome]
 
-Carla Manuela Costa Lopes
+[nome]
 
-Carla Maria Palhares Espirito Santo
+[nome]
 
-Carla Maria Simões Nunes
+[nome]
 
-Carla Marlene Teixeira Lopes Ramos
+[nome]
 
-Carlos Jorge Graça José
+[nome]
 
-Carolina Maria Mata Pequeno Godinho
+[nome]
 
-Carolina Parreira Silva Pedrulho
+[nome]
 
-Cassilda Nazaré Ascensão Adriano
+[nome]
 
-Catarina Nise Martins Ramos
+[nome]
 
-Cátia Sofia Martins Lourenço
+[nome]
 
-Cátia Sofia Sousa Pinheiro
+[nome]
 
-Cecília Maria Sousa Lopes Pina
+[nome]
 
-Célia Maria Pombo Fernandes Silva Peres
+[nome]
 
-Clarisse Fátima Fragoso Pombo
+[nome]
 
-Cláudia Filipa Lourenço Matos Feijão
+[nome]
 
-Cristiana Palma Afonso
+[nome]
 
-Cristina Maria Pereira Gonçalves
+[nome]
 
-Daniel Alexandre Nunes Duarte
+[nome]
 
-Daniela Conceição Daná Santos
+[nome]
 
-Débora Victor Silva
+[nome]
 
-Délio Filipe Ferro Capitão
+[nome]
 
-Diogo Filipe Querido Franco
+[nome]
 
-Dulce Maria Freitas Nunes Gama
+[nome]
 
-Dúnia Silva Oliveira
+[nome]
 
-Edite Lameiras Ribeirinho
+[nome]
 
-Edite Maria Coelho Simão Crespo
+[nome]
 
-Elisabete Maria Lima Mália
+[nome]
 
-Elisabete Ramos Ferrão Quelhas
+[nome]
 
-Elisangela Carvalho Medeiros
+[nome]
 
-Elsa Carla Dia Barros
+[nome]
 
-Elsa Cristina Neves Monteiro
+[nome]
 
-Elsa Fátima Cruz Gabriel
+[nome]
 
-Elsa Maria de Oliveira Antunes
+[nome]
 
-Elzita Manuela Viegas Azinheira
+[nome]
 
-Ema Paula Silva Tristão
+[nome]
 
-Erina Pratas Correia
+[nome]
 
-Ermelinda Moreira Oliveira Cabral
+[nome]
 
-Esmeralda Luz Rebelo Machado Fraga
+[nome]
 
-Ester Saldanha da Gama
+[nome]
 
-Eunice Vieira Pereira
+[nome]
 
-Fábio Rúben Gomes Sá
+[nome]
 
-Fátima Conceição Dias Teixeira
+[nome]
 
-Felisbela Márcia Silva Azevedo
+[nome]
 
-Felismina Mª Godinho Conde Paz Pires
+Felismina Mª [nome]
 
-Fernanda Maria Oliveira Alves
+[nome]
 
-Fernanda Maria Sousa Vaz Faria
+[nome]
 
-Fernando Manuel Nunes Palma Gomes Medeiros
+[nome]
 
-Fernando Rocha da Silva
+[nome]
 
-Filipa Daniela da Silva Lopes Alves
+[nome]
 
-Filipe Duarte Martins Carvalho
+[nome]
 
-Filipe Miguel Lima Simões
+[nome]
 
-Filomena Maria Jesus Cabral
+[nome]
 
-Francisco Rui Martins Lobinho
+[nome]
 
-Helena Machado Bettencourt Emílio
+[nome]
 
-Heloisa Maria Correia Barradas
+[nome]
 
-Hudson Vieira Luz Santana
+[nome]
 
-Hugo Lopes Santos Branco Pereira
+[nome]
 
-Ilídio José da Costa Nunes
+[nome]
 
-Inês João Gomes Franco Batista
+[nome]
 
-Iolanda Maria Brito Cruz
+[nome]
 
-Isabel Cristina Giadas Freitas
+[nome]
 
-Isabel Cristina Nunes Lima Oliveira
+[nome]
 
-Isabel Cristina Santos Garcia
+[nome]
 
-Isabel Maria da Silva Anjos
+[nome]
 
-Isabel Maria de Sousa Lopes
+[nome]
 
-Isabel Maria Mateus Alves Freire
+[nome]
 
-Isabel Maria Nunes Grade Cristina Rodrigues
+[nome]
 
-Ismael Margarido Pires Sá Menezes
+[nome]
 
-Ivo Marcelo Fernandes Sousa
+[nome]
 
-Jaime Filipe Ascensão Santos
+[nome]
 
-Joana Margarida Sena Gato
+[nome]
 
-João Carlos Sousa Leite
+[nome]
 
-João Francisco Rodrigues Ribeiro
+[nome]
 
-João José Pereira Lopes
+[nome]
 
-João Vitor Alves Rodrigues
+[nome]
 
-Joaquim José Godinho Guerra
+[nome]
 
-Jorge Emanuel Gomes da Silva
+[nome]
 
-José João Trindade Bento
+[nome]
 
-José Joaquim Estriga Cordeiro
+[nome]
 
-José Rolando Magalhães Andrade Gonçalves
+[nome]
 
-Júlia Alexandra Vieira Loureiro
+[nome]
 
-Júlia Maria Pereira
+[nome]
 
-Lara Cristina Ramires Neto
+[nome]
 
-Larysa Mikulich
+[nome]
 
-Licínia Maria Fernandes
+[nome]
 
-Lilia Maria Correia Alexandre Andrez
+[nome]
 
-Lúcia Maria Teixeira Rodrigues
+[nome]
 
-Lucilene Sousa Francisca Rodrigues
+[nome]
 
-Lucília da Silva Correia
+[nome]
 
-Lucinda Maria Pereira Barrosinho Campos
+[nome]
 
-Luis Alberto Barão Santos
+[nome]
 
-Luisa Maria Pombal Gomes
+[nome]
 
-Luisa Maria Vargas Ferrão
+[nome]
 
-Lyubov Patravchan
+[nome]
 
-Mª Antonieta Oliveira Carvalho Saldanha
+Mª [nome]
 
-Mª João Ferreira Rendall Piedade
+Mª [nome]
 
-Madalena Maria Araújo Pinho
+[nome]
 
-Mafalda Sofia Rodrigues Antunes
+[nome]
 
-Manuela Armanda Dias Câmara Carvalho Melo
+[nome]
 
-Márcia Patrícia Costa Gouveia
+[nome]
 
-Marco André Reis Martins
+[nome]
 
-Marco António Ramos Beltrão
+[nome]
 
-Marco António Rosélio Alvarez
+[nome]
 
-Marco Paulo Barbosa Neves Batista
+[nome]
 
-Margarida Varela Batista Costa
+[nome]
 
-Maria Alcina Jesus Chaves Liagre
+[nome]
 
-Maria Antónia Oliveira Teixeira
+[nome]
 
-Maria Cândida Nunes Marques
+[nome]
 
-Maria Cândida Sousa Teixeira Gonçalves
+[nome]
 
-Maria Cristina Dinis Gonçalves
+[nome]
 
-Maria da Conceição Casas Novas Correia Courelas
+[nome]
 
-Maria da Luz Lobato Lajeira
+[nome]
 
-Maria de Fátima Costa Gouveia
+[nome]
 
-Maria de Fátima Rodrigues Pereira Saldanha
+[nome]
 
-Maria de Fátima Vieira Fernandes
+[nome]
 
-Maria Deiac Vitória
+[nome]
 
-Maria Demian
+[nome]
 
-Maria do Carmo Moleiro Pita Monteiro
+[nome]
 
-Maria Dulce Mourato Ceia Guerreiro
+[nome]
 
-Maria Dulce Neto Domingues
+[nome]
 
-Maria Eugénia Gonçalves Moço Patrão
+[nome]
 
-Maria Eva Serrão
+[nome]
 
-Maria Fátima Ribeiro Queiroz Alves
+[nome]
 
-Maria Fátima Tomé Reino
+[nome]
 
-Maria Fernanda Alves Monteiro
+[nome]
 
-Maria Fernanda Coelho Cascalho
+[nome]
 
-Maria Fernanda Coelho Nunes Marques Santiago
+[nome]
 
-Maria Gabriela Guerra Flor
+[nome]
 
-Maria Gomes Furtado
+[nome]
 
-Maria Goretti Fontes Lourenço Velez
+[nome]
 
-Maria Grabilina
+[nome]
 
-Maria Manuela Lourenço Oliveira
+[nome]
 
-Maria Isabel Antunes Lopes Fernandes
+[nome]
 
-Maria Isabel Neves Correia Calado Glória
+[nome]
 
-Maria Isabel Ventura Marmelindo
+[nome]
 
-Maria João Conceição Santos Rodrigues
+[nome]
 
-Maria João Dias Ribeiro Mendes
+[nome]
 
-Maria José Matos Gomes
+[nome]
 
-Maria Laurentina Alexandre Monteiro Mera
+[nome]
 
-Maria Leonor Silva Martinho
+[nome]
 
-Maria Luisa Ribeiro Borges Carvalho
+[nome]
 
-Maria Lurdes Pires Lopes Fernandes
+[nome]
 
-Maria Manuela Ferreira Silva
+[nome]
 
-Maria Manuela Inês Niza Ribeiro
+[nome]
 
-Maria Manuela Lourenço Oliveira
+[nome]
 
-Maria Margarida Pereira Leal
+[nome]
 
-Maria Paula Fontaínhas Milheiro
+[nome]
 
-Maria Quaresma Calatróia
+[nome]
 
-Maria Reis Vaz
+[nome]
 
-Maria Rosário Pacheco São Pedro
+[nome]
 
-Maria Rute Costa Matos Rodrigues
+[nome]
 
-Maria Susana Antunes Reis
+[nome]
 
-Maria Susete Vicente António Lopes
+[nome]
 
-Maria Teresa Ferreira Baltazar Inácio
+[nome]
 
-Mariana Bezerra Bogalheira
+[nome]
 
-Mariana Melentii da Rocha
+[nome]
 
-Mariana Teles Meneses Morais Campilho
+[nome]
 
-Mário Rui Gouveia Fonseca
+[nome]
 
-Mário Soares Barata Cruz
+[nome]
 
-Marisa Alexandra Marinheiro Gonçalves
+[nome]
 
-Marisa Alexandra Silva Nascimento
+[nome]
 
-Marisa Isabel Vieira Prata Eliseu
+[nome]
 
-Marta Priscila Gonçalves Ferrer
+[nome]
 
-Matilde Flor Mendes Menau
+[nome]
 
-Mércia Carmo Conceição Louzeiro
+[nome]
 
-Miguel Joaquim Tavares Cebolas
+[nome]
 
 Mina Bakkas
 
-Mónica Sofia Reis Ramos
+[nome]
 
-Natacha Ferreira
+[nome]
 
-Natércia Maria Almeida Farinha
+[nome]
 
-Noémia Jesus Ramos Monteiro
+[nome]
 
-Nuno André Curral Brito
+[nome]
 
-Oksana Tsavalyuk
+[nome]
 
-Olga Guiomar Marques Bárbara
+[nome]
 
-Olga Repina
+[nome]
 
-Ondina Flora Jesus Vieira Duarte Gonçalves
+[nome]
 
-Paula Alexandra Franco Castro Pires
+[nome]
 
-Paula Alexandra Soares Gonçalves
+[nome]
 
-Paula Cristina Costa Silva
+[nome]
 
-Paula Cristina Pereira Silva Basílio Rebelo
+[nome]
 
-Paula Isabel Rebelo Correia
+[nome]
 
-Paulo Alexandre Lopes Dias
+[nome]
 
-Paulo António Jacinto Moreira
+[nome]
 
-Paulo Jorge Batista Silva Dias
+[nome]
 
-Paulo Renato Catarino Pereira
+[nome]
 
-Pedro Nuno Cerqueira Barbosa
+[nome]
 
-Preciosa Maria Domingos Marques
+[nome]
 
-Raquel Cristina Laranjeira Faria
+[nome]
 
-Raquel Natália Palmeira Sousa
+[nome]
 
-Renata Morais Sabaa Srur
+[nome]
 
-Ricardo Jorge Pinto Garcia
+[nome]
 
-Rosa Maria Fernandes Rodrigues
+[nome]
 
-Rui Jorge Guerreiro Parreira
+[nome]
 
-Rute Alexandra Veiga Amante
+[nome]
 
-Rute Filipa Batista Carvalho
+[nome]
 
-Sabrina Lopes Castro
+[nome]
 
-Sandra Cristina Martins
+[nome]
 
-Sandra Elisabete Mendonça Tavares
+[nome]
 
-Sandra Manuela Abreu Bértolo
+[nome]
 
-Sara Martins Almeida
+[nome]
 
-Sara Pires Nunes Santos
+[nome]
 
-Sérgio Miguel Reis Lopes
+[nome]
 
-Silvia Cristina Barreira Ramos
+[nome]
 
-Sílvia Cristina Oliveira Dias
+[nome]
 
-Sílvia Letícia Neves Rangel
+[nome]
 
-Silvia Maria Silva Gonçalves
+[nome]
 
-Silvia Maria Videiras Barbosa
+[nome]
 
-Silvia Miranda Ferreira
+[nome]
 
-Sílvio Encarnação Pestana
+[nome]
 
-Sónia Alexandra Pereira Santos
+[nome]
 
-Sónia Cristina Correia Cardoso Barradas
+[nome]
 
-Sónia Ferreira Coelho
+[nome]
 
-Sónia Magda Silva Gomes Faria
+[nome]
 
-Sónia Margarida Matos Rodrigues
+[nome]
 
-Sónia Patricia Gomes Nogueira Drago
+[nome]
 
-Sónia Patrícia Sousa Camacho Gil
+[nome]
 
-Sonya Alves Aguiar
+[nome]
 
-Susana Andreína Conde Sancha
+[nome]
 
-Susana Cristina Branco Peneda
+[nome]
 
-Susana Mafalda Moreira Oliveira
+[nome]
 
-Susana Maria Ferreira Abreu
+[nome]
 
-Susete Maria Piedade Rosa
+[nome]
 
-Tanya Diyanova Gicheva
+[nome]
 
-Tatiana Melissa Pereira Portela
+[nome]
 
-Telma Cristina Ferreira Formigo
+[nome]
 
-Telma Maria Fernandes Oliveira
+[nome]
 
-Tenylle Patrícia Barbosa Silva Valbom
+[nome]
 
-Teresa Maria da Eira Vieira
+[nome]
 
-Teresa Maria Gama Lopes
+[nome]
 
-Teresa Paula Moreira Vicente
+[nome]
 
-Tiago Filipe Silva Marques
+[nome]
 
-Valéria Alexandrovna Repina
+[nome]
 
-Vanda Matilde Gonçalves Louro
+[nome]
 
-Vânia Marisa Pereira Louro
+[nome]
 
-Vera Lúcia Picamilho Fernandes
+[nome]
 
-Viktoriya Greznova
+[nome]
 
-Vlademiro Jorge Fortes Duarte
+[nome]
 
-Zélia Maria Dias Garcia
+[nome]
 
-Zita de Jesus Silva Mendes
+[nome]
 
-Zulmira Graça Lopes Clemente Carvalho
+[nome]
 
 319137866

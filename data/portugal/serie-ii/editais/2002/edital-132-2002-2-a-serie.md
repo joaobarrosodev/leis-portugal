@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,19 +126,19 @@ f) Quatro exemplares do currículo profissional detalhado e actualizado e quatro
 
 9 - Constituição do júri:
 
-Presidente - Professor-coordenador João Pedro Martins da Luz (ESACB).
+Presidente - Professor-coordenador [nome] (ESACB).
 
 Vogais efectivos:
 
-Professora-adjunta Ofélia Maria Serralha dos Anjos (ESACB).
+Professora-adjunta [nome] (ESACB).
 
-Professor-adjunto Fernando José de Queirós Alves Monteiro (ESACB).
+Professor-adjunto [nome] (ESACB).
 
 Vogais suplentes:
 
-Professora-adjunta Maria Margarida Chagas de Ataíde Ribeiro (ESACB).
+Professora-adjunta [nome] (ESACB).
 
-Professor-adjunto Fernando Manuel Leite Pereira (ESACB).
+Professor-adjunto [nome] (ESACB).
 
 10 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

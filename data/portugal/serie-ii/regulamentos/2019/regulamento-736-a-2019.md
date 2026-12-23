@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:124879296:por
 title: Regulamento n.º 736-A/2019
 short_title: null
-summary: Alteração ao Regulamento Bolsas Jerónimo Martins
+summary: Alteração ao Regulamento Bolsas [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 # Regulamento n.º 736-A/2019
 
-Alteração ao Regulamento Bolsas Jerónimo Martins
+Alteração ao Regulamento Bolsas [nome]
 
-No âmbito da parceria estabelecida entre a Universidade de Aveiro e a Jerónimo Martins, conforme consagrado Protocolo de Cooperação de 20 de dezembro de 2017, com vista, nomeadamente, à atribuição de bolsas aos estudantes que ingressem no Mestrado em Gestão Comercial com classificação e competências adequadas, designadamente com formação ou experiência profissional relevantes na perspetiva das operações do Retalho e Distribuição, e tendo em conta a experiência resultante do último processo de atribuição, cumpre efetuar algumas alterações ao Regulamento de Bolsas Jerónimo Martins, [Regulamento n.º 457/2018](https://diariodarepublica.pt/dr/detalhe/regulamento/457-2018-115777193), publicado no Diário da República, n.º 143, 2.ª série, de 26 de julho.
+No âmbito da parceria estabelecida entre a Universidade de Aveiro e a [nome], conforme consagrado Protocolo de Cooperação de 20 de dezembro de 2017, com vista, nomeadamente, à atribuição de bolsas aos estudantes que ingressem no Mestrado em Gestão Comercial com classificação e competências adequadas, designadamente com formação ou experiência profissional relevantes na perspetiva das operações do Retalho e Distribuição, e tendo em conta a experiência resultante do último processo de atribuição, cumpre efetuar algumas alterações ao Regulamento de Bolsas [nome], [Regulamento n.º 457/2018](https://diariodarepublica.pt/dr/detalhe/regulamento/457-2018-115777193), publicado no Diário da República, n.º 143, 2.ª série, de 26 de julho.
 
-É nesta conformidade que, promovida a consulta pública do respetivo projeto nos termos do n.º 3 do artigo 110.º do Regime Jurídico das Instituições do Ensino Superior, aprovado pela [Lei n.º 65/2007](https://diariodarepublica.pt/dr/detalhe/lei/65-2007-629393), de 10 de setembro, de harmonia com os normativos consagrados sobre esta matéria no artigo 101.º do Código do Procedimento Administrativo, nos termos do disposto na alínea m) do n.º 3 do artigo 23.º dos Estatutos da Universidade de Aveiro, na versão homologada pelo Despacho normativo n.º 1-C/2017, de 19 de abril, publicado no Diário da República, n.º 80, 2.ª série, de 24 de abril, é aprovada a alteração ao Regulamento Bolsas Jerónimo Martins da Universidade de Aveiro, nos termos que se seguem:
+É nesta conformidade que, promovida a consulta pública do respetivo projeto nos termos do n.º 3 do artigo 110.º do Regime Jurídico das Instituições do Ensino Superior, aprovado pela [Lei n.º 65/2007](https://diariodarepublica.pt/dr/detalhe/lei/65-2007-629393), de 10 de setembro, de harmonia com os normativos consagrados sobre esta matéria no artigo 101.º do Código do Procedimento Administrativo, nos termos do disposto na alínea m) do n.º 3 do artigo 23.º dos Estatutos da Universidade de Aveiro, na versão homologada pelo Despacho normativo n.º 1-C/2017, de 19 de abril, publicado no Diário da República, n.º 80, 2.ª série, de 24 de abril, é aprovada a alteração ao Regulamento Bolsas [nome], nos termos que se seguem:
 
 ###### Artigo 1.º — Alterações
 
@@ -134,7 +136,7 @@ Artigo 3.º
 
 [...]
 
-1 - A Bolsa Jerónimo Martins consubstancia-se na atribuição de um beneficio financeiro consignado ao pagamento da propina devida pelo estudante, tendo como limite superior o montante da propina devida por um estudante nacional.
+1 - A Bolsa Jerónimo [nome] consubstancia-se na atribuição de um beneficio financeiro consignado ao pagamento da propina devida pelo estudante, tendo como limite superior o montante da propina devida por um estudante nacional.
 
 2 - [...]
 

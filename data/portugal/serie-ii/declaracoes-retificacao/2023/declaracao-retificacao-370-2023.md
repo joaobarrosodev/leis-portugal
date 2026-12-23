@@ -88,7 +88,7 @@ validation:
 
 Retifica o [Aviso n.º 8238/2023](https://diariodarepublica.pt/dr/detalhe/aviso/8238-2023-212118257), publicado no Diário da República, 2.ª série, n.º 79, de 21 de abril de 2023
 
-Por ter saído com inexatidão o [Aviso n.º 8238/2023](https://diariodarepublica.pt/dr/detalhe/aviso/8238-2023-212118257), publicado no Diário da República, 2.ª série, n.º 79, de 21 de abril de 2023, retifica-se a data de nascimento constante na nota curricular. Onde se lê «Data de nascimento: 10 de outubro de 1979» deve ler-se «Data de nascimento: 13 de outubro de 1979».
+Por ter saído com inexatidão o [Aviso n.º 8238/2023](https://diariodarepublica.pt/dr/detalhe/aviso/8238-2023-212118257), publicado no Diário da República, 2.ª série, n.º 79, de 21 de abril de 2023, retifica-se a data de nascimento constante na nota curricular. Onde se lê «Data de nascimento: [data]» deve ler-se «Data de nascimento: [data]».
 
 21 de abril de 2023. - O Presidente da Câmara, Henrique Bertino Batista Antunes.
 

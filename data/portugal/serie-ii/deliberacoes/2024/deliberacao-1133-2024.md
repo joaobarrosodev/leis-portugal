@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:885783062:por
 title: Deliberação n.º 1133/2024
 short_title: null
-summary: Designação, em regime de substituição, do mestre Luís Miguel Coelho Baltazar no cargo de chefe da Divisão de Sistemas
-  de Informação do Departamento de Tecnologias e Sistemas de Informação da Agência Portuguesa do Ambiente, I. P.
+summary: Designação, em regime de substituição, do mestre [nome] no cargo de chefe da Divisão de Sistemas de Informação do
+  Departamento de Tecnologias e Sistemas de Informação da Agência Portuguesa do Ambiente, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,13 +105,13 @@ validation:
 
 # Deliberação n.º 1133/2024
 
-Designação, em regime de substituição, do Mestre Luís Miguel Coelho Baltazar, no cargo de Chefe da Divisão de Sistemas de Informação do Departamento de Tecnologias e Sistemas de Informação da Agência Portuguesa do Ambiente, I. P.
+Designação, em regime de substituição, do Mestre [nome], no cargo de Chefe da Divisão de Sistemas de Informação do Departamento de Tecnologias e Sistemas de Informação da Agência Portuguesa do Ambiente, I. P.
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto, pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro e pelo [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P.;
 
 Considerando a vacatura do lugar de Chefe da Divisão de Sistemas de Informação (DSI) do Departamento de Tecnologias e Sistemas de Informação (DTSI) da APA, I. P.;
 
-O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual proceder à designação, em regime de substituição, do Mestre Luís Miguel Coelho Baltazar, no cargo de Chefe da Divisão de Sistemas de Informação (DSI) do Departamento de Tecnologias e Sistemas de Informação (DTSI) da APA, I. P.;
+O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual proceder à designação, em regime de substituição, do Mestre [nome], no cargo de Chefe da Divisão de Sistemas de Informação (DSI) do Departamento de Tecnologias e Sistemas de Informação (DTSI) da APA, I. P.;
 
 O designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -117,41 +119,7 @@ A presente deliberação produz efeitos a 1 de agosto de 2024.
 
 Síntese Curricular
 
-Nome: Luís Miguel Coelho Baltazar
-
-Naturalidade: Lisboa
-
-Data de Nascimento: 23/09/1966
-
-Habilitações Académicas:
-
-A 10/02/2012 - Mestrado em Sistemas de Informação Geográfica e Modelação Territorial aplicados ao ordenamento no Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa.
-
-A 29/07/2004 - Licenciatura em Geografia - Variante de Cartografia e Sistemas de Informação Geográfica na Faculdade de Letras da Universidade de Lisboa.
-
-Experiência Profissional:
-
-Desde 06/03/2006 - Especialista de Sistemas e Tecnologias de Informação na Agência Portuguesa do Ambiente com atividade na área da Geomática (aquisição, produção, validação, gestão, administração e distribuição de informação geográfica) e coordenação da equipa responsável pela gestão da Infraestrutura de Dados Espaciais da APA.
-
-De 01/04/2000 a 06/03/2006 - Técnico de Informática na Direção Geral do Ambiente/Instituto do Ambiente/Agência Portuguesa do Ambiente com atividade na produção e validação de informação geográfica e gestão de conteúdos na internet.
-
-De 01/10/1993 a 01/04/2000 - Operador de Sistemas na Direção Geral do Ambiente com atividade na produção e validação de informação geográfica e gestão de conteúdos na internet.
-
-De 12/04/1989 a 01/10/1993 - Desenhador Cartógrafo no Atlas do Ambiente, Direção Geral dos Recursos Naturais.
-
-Outras Atividades:
-
-Desde 2017 - Vice-presidente da Secção de Ordenamento do Território e Ambiente da Sociedade de Geografia de Lisboa.
-
-Nomeado por despacho do Secretário de Estado do Ambiente (Despacho n.º 16702/2013), representante da Secretaria de Estado do Ambiente no Grupo de Trabalho de Observação da Terra (configuração técnica), criado pelo Ministério para a Educação e Ciência com a missão de definir um plano de ação com vista a potenciar e criar capacidades para a utilização dos dados de observação da Terra no desempenho das responsabilidades dos organismos da Administração Pública.
-
-Desde 2012 - Representante da APA no Conselho de Orientação do Sistema Nacional de Informação Geográfica (CO-SNIG).
-
-Desde 2012 - Membro da Eionet da Agência Europeia do Ambiente com as funções de National Reference Center (NRC) para a temática Uso do Solo.
-
-Acompanhamento e coorientação de diversos estágios curriculares de alunos do Departamento de Geografia da Faculdade de Letras da Universidade de Lisboa, da Escola Profissional de Ciências Geográficas, do Instituto Politécnico de Tomar e da Escola Superior de Hotelaria e Turismo do Estoril, desenvolvidos no âmbito das atividades da Agência Portuguesa do Ambiente.
-
-Orientação de 2 estágios integrados no programa “Leonardo Da Vinci” com alunos provenientes da Polónia (Universidade de Varsóvia) e Espanha (Universidade da Extremadura).
+[…]
 
 6 de agosto de 2024. - O Vice-Presidente do Conselho Diretivo da APA, I. P., José Pimenta Machado.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1198/2004 - AP. - Por deliberação de 23 de Março de 2004 do conselho de administração deste Centro Hospitalar (não carece de fiscalização prévia do Tribunal de Contas):
 
-Maria Anunciação Filipe da Silva Ferreira, auxiliar de acção médica principal do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho a meio tempo, ao abrigo dos n.os 1 e 2 do artigo 11.º do [Decreto-Lei n.º 259/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1989-619168), de 18 de Agosto, com início a 6 de Junho de 2004, por um período de dois anos.
+[nome], auxiliar de acção médica principal do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho a meio tempo, ao abrigo dos n.os 1 e 2 do artigo 11.º do [Decreto-Lei n.º 259/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1989-619168), de 18 de Agosto, com início a 6 de Junho de 2004, por um período de dois anos.
 
 15 de Junho de 2004. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

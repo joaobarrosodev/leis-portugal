@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -413,9 +415,9 @@ Amilcar José Nunes Salvador, Presidente da Câmara Municipal de Trancoso
 
 Pela Associação Sindical:
 
-Maria Helena Rodrigues, Presidente do STE
+[nome], Presidente do STE
 
-Jorge Alves Pereira, Vice-Presidente do STE
+[nome], Vice-Presidente do STE
 
 Depositado em 24 de março de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 165/2016, a fls. 27 do Livro n.º 2.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1415/2010
 
-Foi presente à reunião de 15 de Outubro de 2009, uma informação do Chefe de Divisão de Obras Municipais acerca do procedimento para a adjudicação da empreitada de Remodelação e Ampliação do Centro Escolar de Fornos de Algodres, a qual aqui se dá como transcrita e se considera como fazendo parte integrante desta deliberação. Após a sua análise, a Câmara deliberou concordar com as razões invocadas na informação e anular o procedimento em causa, bem como desencadear novo procedimento para o mesmo efeito através de ajuste directo, devendo ser convidadas as seguintes empresas: João Augusto Pinto Aveleira & Filhos, Lda.; MONTALVIA - Construtora, S. A., e FICAL - Empreiteiros de Figueiredo e Carvalho, S. A.
+Foi presente à reunião de 15 de Outubro de 2009, uma informação do Chefe de Divisão de Obras Municipais acerca do procedimento para a adjudicação da empreitada de Remodelação e Ampliação do Centro Escolar de Fornos de Algodres, a qual aqui se dá como transcrita e se considera como fazendo parte integrante desta deliberação. Após a sua análise, a Câmara deliberou concordar com as razões invocadas na informação e anular o procedimento em causa, bem como desencadear novo procedimento para o mesmo efeito através de ajuste directo, devendo ser convidadas as seguintes empresas: [nome] & Filhos, Lda.; MONTALVIA - Construtora, S. A., e FICAL - Empreiteiros de [nome], S. A.
 
 Fornos de Algodres, 4 de Agosto de 2010. - O Presidente da Câmara, Dr. José Severino Soares Miranda.
 

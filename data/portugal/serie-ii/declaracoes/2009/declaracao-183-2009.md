@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Declaração n.º 183/2009
 
-Tendo em consideração o [Decreto-Lei n.º 128/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1990-331978), de 17 de Abril, declara-se que se encontra registado na Direcção-Geral do Ensino Superior como Reitor da Universidade Católica Portuguesa o Prof. Doutor Manuel António Garcia Braga da Cruz, que foi reconduzido para novo mandato de quatro anos (2008-2012).
+Tendo em consideração o [Decreto-Lei n.º 128/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1990-331978), de 17 de Abril, declara-se que se encontra registado na Direcção-Geral do Ensino Superior como Reitor da Universidade Católica Portuguesa o Prof. Doutor [nome], que foi reconduzido para novo mandato de quatro anos (2008-2012).
 
 27 de Maio de 2009. - O Director-Geral, António Morão Dias.
 

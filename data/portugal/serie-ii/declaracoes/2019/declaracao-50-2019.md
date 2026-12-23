@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1485,9 +1487,9 @@ c) Almada Poente, que inclui a área afeta ao Plano Integrado de Almada, e que c
 
 d) Vale Mourelos, que inclui a zona nascente de Vale Mourelos, delimitada pela Autoestrada do Sul, a via rápida da Costa da Caparica e o caminho municipal n.º 1011;
 
-e) Monte de Caparica, que inclui o aglomerado urbano do Monte de Caparica e a sua área envolvente, bem como a área afeta à Faculdade de Ciências e Tecnologia e demais instalações da Universidade Nova de Lisboa, assim como as suas áreas de expansão. Trata-se de uma área de transição entre a expansão da cidade de Almada e os espaços agrícolas e naturais de Pêra e Costas de Cão;
+e) Monte de Caparica, que inclui o aglomerado urbano do Monte de Caparica e a sua área envolvente, bem como a área afeta à Faculdade de Ciências e Tecnologia e demais instalações da Universidade Nova de Lisboa, assim como as suas áreas de expansão. Trata-se de uma área de transição entre a expansão da cidade de Almada e os espaços agrícolas e naturais de [nome];
 
-f) Pêra, que inclui os aglomerados de Pêra e de Costas de Cão e as áreas agrícolas e naturais que os envolvem, desde a via rápida para a Costa da Caparica até à falésia ribeirinha;
+f) Pêra, que inclui os aglomerados de [nome] e as áreas agrícolas e naturais que os envolvem, desde a via rápida para a Costa da Caparica até à falésia ribeirinha;
 
 g) Trafaria-Costa da Caparica, que inclui os aglomerados urbanos do mesmo nome e ainda os de São João e Santo António da Caparica, desde a Trafaria à foz da ribeira do Rego, sendo limitada a nascente pela Arriba Fóssil da Costa da Caparica. É essencialmente constituída pela plataforma de abrasão, sendo uma zona onde se exerce uma forte procura para o recreio e o turismo, mercê da extensão e beleza das suas praias;
 
@@ -1499,7 +1501,7 @@ j) Charneca, que inclui uma área interior do concelho onde os loteamentos legai
 
 k) Sobreda-Vales, área interior do concelho cujo crescimento urbano assentou dominantemente em loteamentos ilegais, mas onde ainda perduram importantes zonas de vale, que se prevê venham a constituir a estrutura verde principal do interior do concelho. Trata-se de uma área em avançado processo de recuperação urbanística, o qual contempla a localização de novos espaços industriais previstos para o concelho;
 
-l) Quintinhas-Vale Cavala, tal como a anterior, é uma área que ficou a dever o seu crescimento a loteamentos e construções ilegais, embora domine aqui a segunda residência, sendo por isso uma área ainda relativamente pouco ocupada;
+l) [nome], tal como a anterior, é uma área que ficou a dever o seu crescimento a loteamentos e construções ilegais, embora domine aqui a segunda residência, sendo por isso uma área ainda relativamente pouco ocupada;
 
 m) Matas, constituída por espaços florestais e naturais que incluem a Mata Nacional dos Medos e a Mata das Dunas da Trafaria e Costa da Caparica (que inclui a Mata da Ribeira da Foz do Rego) e a área não loteada ilegalmente do Pinhal do Inglês;
 
@@ -2045,11 +2047,11 @@ Estes espaços ocupam os vales que cruzam todo o território da unidade e consti
 
 Enquanto não se proceder à sua concretização com a instalação de equipamento coletivo só é admissível o uso agrícola.
 
-#### SECÇÃO XII — UNOP 12 - Quintinhas-Vale Cavala
+#### SECÇÃO XII — UNOP 12 - [nome]
 
 ###### Artigo 66.º — Uso do solo
 
-1 - Na unidade operativa de Quintinhas-Vale Cavala o uso dominante é o residencial, nomeadamente o de segunda residência. Na zona de fronteira com o concelho do Seixal, a urbanização deverá ser articulada com aquele município, sobretudo no que se refere à continuidade e calendarização das redes de infraestruturas.
+1 - Na unidade operativa de [nome] o uso dominante é o residencial, nomeadamente o de segunda residência. Na zona de fronteira com o concelho do Seixal, a urbanização deverá ser articulada com aquele município, sobretudo no que se refere à continuidade e calendarização das redes de infraestruturas.
 
 2 - Esta unidade operativa inclui as seguintes classes e categorias de espaços, cuja ocupação e transformação são reguladas, nomeadamente, pelas disposições específicas do capítulo III deste Regulamento:
 
@@ -2071,7 +2073,7 @@ d) Espaços verdes de proteção e enquadramento.
 
 2 - Nas áreas arborizadas a edificação dos lotes deverá processar-se de tal modo que seja possível manter a maior parte da arborização existente.
 
-3 - A urbanização da zona de Vale Cavala está condicionada à resolução do problema da drenagem das águas pluviais.
+3 - A urbanização da zona de Vale [nome] está condicionada à resolução do problema da drenagem das águas pluviais.
 
 #### SECÇÃO XIII — UNOP 13 - Matas
 

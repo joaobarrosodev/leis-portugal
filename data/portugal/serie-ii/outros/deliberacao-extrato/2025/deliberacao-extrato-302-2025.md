@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ Nomeação e colocação como Procuradores da República, provenientes do 39.º 
 
 Por deliberação do Plenário do Conselho Superior do Ministério Público de 25 de fevereiro de 2025, são nomeados e colocados, em regime de destacamento e por conveniência de serviço, com efeitos a partir de 1 de março de 2025 e até à produção de efeitos do próximo movimento de magistrados do Ministério Público em 1 de setembro de 2025, nos lugares que vão indicados os seguintes Procuradores da República:
 
-Licenciada Joana Marcelino Lopes - Leiria/Leiria;
+Licenciada [nome] - Leiria/Leiria;
 
-Licenciada Maria Teresa Moreira da Fonseca - Coimbra/Coimbra;
+Licenciada [nome] - Coimbra/Coimbra;
 
-Licenciada Daniela Figueiredo Patrício - Braga/Braga;
+Licenciada [nome] - Braga/Braga;
 
-Licenciado António Manuel Ferreira Borges - Lisboa Oeste/Sintra.
+Licenciado [nome] - Lisboa Oeste/Sintra.
 
 26 de fevereiro de 2025. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,67 +101,67 @@ Por portaria de 07 de Outubro de 2010 do major-general director de Administraç�
 
 Técnicos de exploração de transmissões
 
-Tenente 12986491, Paulo Jorge Martins da Silva
+Tenente [número], [nome]
 
 Técnicos de manutenção de transmissões
 
-Tenente 06866290, Sérgio Filipe Campos da Costa
+Tenente [número], [nome]
 
 Técnicos de manutenção de material
 
-Tenente 17049392, Pedro José Gago De Brito
+Tenente [número], [nome]
 
-Tenente 00913492, Ricardo José Ribeiro Fernandes
+Tenente [número], [nome]
 
-Tenente 20648093, Ana Cristina Barroso Cardoso Ferreira Véstia
+Tenente [número], [nome]
 
-Tenente 02753992, Miguel Nuno Tavares de Almeida Agostinho
+Tenente [número], [nome]
 
-Tenente 04878089, José Augusto Pulido Catelas
+Tenente [número], [nome]
 
 Técnicos de transportes
 
-Tenente 19229792, Jorge Manuel Antunes Simões
+Tenente [número], [nome]
 
-Tenente 02175991, Joaquim Manuel Teixeira Guerreiro
+Tenente [número], [nome]
 
-Tenente 11414792, João Manuel Paixão Quirino
+Tenente [número], [nome]
 
-Tenente 13241091, Rui António Cordeiro Rodrigues
+Tenente [número], [nome]
 
-Tenente 02384490, Firmino António Gomes Vital
+Tenente [número], [nome]
 
 Técnicos de pessoal e secretariado
 
-Tenente 16504991, Vítor Miguel Martins de Jesus
+Tenente [número], [nome]
 
-Tenente 16575992, Jorge Manuel da Silva Ferreira
+Tenente [número], [nome]
 
-Tenente 00050192, José António Saraiva Guimarães Carvalho
+Tenente [número], [nome]
 
-Tenente 35434093, Bento Ragageles Paulino Diniz
+Tenente [número], [nome]
 
-Tenente 01840989, António Manuel Cardoso Osório
+Tenente [número], [nome]
 
-Tenente 15566690, António Joaquim Braz Cunha
+Tenente [número], [nome]
 
-Tenente 03385992, Artur Manuel Trindade Mimoso
+Tenente [número], [nome]
 
-Tenente 00424291, Eduardo Vital da Cunha Vilarinho
+Tenente [número], [nome]
 
-Tenente 01862291, Paulo Jorge Henriques Figueira
+Tenente [número], [nome]
 
-Tenente 04978193, Paula Cristina Gonçalves Branco
+Tenente [número], [nome]
 
-Tenente 01048789, José António Reis Costa
+Tenente [número], [nome]
 
-Tenente 03988791, David José Valente Ramos Silva
+Tenente [número], [nome]
 
-Tenente 05662790, Cármen Dolores Faria Santos
+Tenente [número], [nome]
 
-Tenente 14674090, José Manuel dos Santos Rosa
+Tenente [número], [nome]
 
-Tenente 02048291, Antonio José Rego Estopa
+Tenente [número], [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2010, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439) de 14 de Outubro.
 

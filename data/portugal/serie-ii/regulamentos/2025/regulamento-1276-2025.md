@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -269,7 +271,7 @@ f) Refeições escolares e atividades de apoio à família nos jardins de infân
 
 g) Acesso gratuito do beneficiário aos espaços museológicos sob a gestão do Município de Santa Maria da Feira;
 
-h) Desconto de 10 % na aquisição de bilhetes, para o beneficiário, nos espetáculos da programação oficial do Cineteatro António Lamoso, com compra obrigatória na bilheteira local ou no Posto de Turismo, não acumulável com outros descontos ou promoções;
+h) Desconto de 10 % na aquisição de bilhetes, para o beneficiário, nos espetáculos da programação oficial do [nome], com compra obrigatória na bilheteira local ou no Posto de Turismo, não acumulável com outros descontos ou promoções;
 
 i) Acesso gratuito aos eventos culturais designados por Viagem Medieval e Perlim para o beneficiário e descendentes diretos, que deverá ser articulado com as Associações, a Cruz Vermelha de Sanguedo, a Empresa Feira Viva - Cultura e Desporto, E. M., e o Serviço Municipal de Proteção Civil.
 

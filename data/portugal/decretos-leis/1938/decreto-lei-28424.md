@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28424-1938-230740
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28424-1938-230740
+  content_url: https://files.diariodarepublica.pt/1s/1938/01/01500/00710072.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:59:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f0405c5c50a1df24f71db8ea467ff48b38f0264fcf36d36b9dd911f59ea29f06
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:59:48Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28424
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/01/01500/00710072.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/01/01500/00710072.pdf)
+
+Com o fim de contribuir para o desenvolvimento do turismo na Ilha de S. Miguel foi publicado o decreto-lei n.º 28:095, de 19 de Outubro de 1937, que isentou do imposto de tonelagem os navios que no pôrto de Ponta Delgada limitassem as suas operações comerciais ao embarque e desembarque de passageiros.
+
+Reconheceu-se posteriormente à conveniência de substituir êsse diploma por outro que tenha também em conta os restantes interêsses económicos da Ilha, pois certas mercadorias correm o risco de não serem transportadas, em vista de os navios de passageiros se negarem a recebê-las, para evitarem o pagamento do imposto de tonelagem, e de não haver, por outro lado, uavios de carga que façam carreira para os portos a que essas mercaderias se destinam.
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os navios de passageiros que no pôrto de Ponta Delgada só façam operações comerciais de embarque e desembarque de passageiros são isentos do pagamento do imposto de tonelagem se se demorarem no pôrto por tempo igual ou superior a cinco horas.
+
+§ único. Sendo a demora inferior a cinco horas. mas igual ou superior a duas horas, o imposto de tonelagem : será de 520 por tonelada de arqueação bruta.
+
+Art. 2.º Havendo operações de carga ou de descarga, ou sendo a demora do navio de passageiros inferior a duas horas, é mantida à taxa de 330 por tonelada de arqueação bruta, estabelecida no deereto n.º 24:459, de 3 de Setembro de 1934.
+
+Art. 3.º Não havendo navios de carga para a regular exportação de qualquer dos produtos da Ilha de S. Miguel, directamente ou com baldeação em pôrto de distribuição próximo do pôrto de destino, podem os navios de passageiros ampliar as operações comerciais à carga e descarga de mercadorias, no regime de redução e de isenção previsto no artigo 1.º, desde que, no total, o pêso das mercadorias movimentadas não vá além de 50 toneladas.
+
+Art. 4.º À contagem de tempo para efeitos do § único do artigo 1.º será comprovada por comunicação oficial da Capitania do pôrto à Alfândega de Ponta Delgada.
+
+Art. 5.º O presente diploma entra imediatamente em vigor e substitue o decreto-lei n.º 28:095, de 19 de Outubro de 1937.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 19 de Janeiro de 1938, — ANTÓNIO ÓscaR DE FraGoso CARMONA — Amntónio de Oliveira Salazar — Mário Pais de Sousa —-Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

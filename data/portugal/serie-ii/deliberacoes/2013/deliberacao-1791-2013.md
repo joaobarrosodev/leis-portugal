@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,9 +176,9 @@ I - Nestes termos, o Conselho Diretivo, na sua reunião de 26 de junho de 2013, 
 
 3.1.11 - Determinar e controlar a capacidade de venda dos comerciantes de vinho do Porto, em função do estabelecido nas leis e regulamentos em vigor.
 
-3.1.12 - Certificar e proceder ao Controlo Administrativo de Aguardente Vínica, decidir sobre as ações de controlo com vista à verificação da conformidade da certificação do produto e verificar as quantidades detidas pelos agentes económicos;
+3.1.12 - Certificar e proceder ao Controlo Administrativo de [nome], decidir sobre as ações de controlo com vista à verificação da conformidade da certificação do produto e verificar as quantidades detidas pelos agentes económicos;
 
-3.1.13 - Emitir os documentos de suporte ao trânsito de produtos vínicos no SIvv e articular com o Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.) no âmbito das normas de cumprimento da Medida de Apoio ao Setor do Vinho (Prestação Vínica);
+3.1.13 - Emitir os documentos de suporte ao trânsito de produtos vínicos no SIvv e articular com o Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.) no âmbito das normas de cumprimento da Medida de Apoio ao Setor do Vinho (Prestação [nome]);
 
 3.1.14 - Certificar os lotes de vinho no âmbito da Utilização do Ano de Colheita e ou de Castas de Uva.
 

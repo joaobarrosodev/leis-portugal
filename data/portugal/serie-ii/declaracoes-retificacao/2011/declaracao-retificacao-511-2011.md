@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ Declaração de rectificação n.º 511/2011
 
 Passagem à situação de reforma
 
-Por ter saído com inexactidão a portaria n.º 371/2011, publicada no Diário da República, 2.ª série, n.º 35, de 18 de Fevereiro de 2011, a p. 8551, rectifica-se que onde se lê «MAJ NIM 16880082, José Alberto Magalhães Valdez Bragança Moura» deve ler-se «MAJ NIM 16880082, José Alberto Magalhães Valdez Bragança Moutinho».
+Por ter saído com inexactidão a portaria n.º 371/2011, publicada no Diário da República, 2.ª série, n.º 35, de 18 de Fevereiro de 2011, a p. 8551, rectifica-se que onde se lê «MAJ NIM [número], [nome]» deve ler-se «MAJ NIM [número], [nome]».
 
-23 de Fevereiro de 2011. - Por delegação do Director de Administração de Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, coronel de infantaria.
+23 de Fevereiro de 2011. - Por delegação do Director de Administração de Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], coronel de infantaria.
 
 204408428

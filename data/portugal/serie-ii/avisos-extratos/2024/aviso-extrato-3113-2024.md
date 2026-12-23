@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Ref.ª A - Descrição sumária da atividade: Encarregado Operacional (Serviço 
 
 Ref.ª B - Descrição sumária da atividade: Assistente Operacional -Área de Sapador Florestal - para além das funções enquadradas no conteúdo funcional da carreira e categoria de assistente operacional, constantes no anexo a que se refere o artigo 88.º n.º 2 da LTFP e às quais corresponde o grau de complexidade funcional 1, as atividades a exercem são as seguintes: No âmbito das exigências específicas para o posto de trabalho exerce atividades de silvicultura e defesa da floresta, designadamente: Silvicultura preventiva, na vertente da gestão de combustível florestal, com recurso a técnicas manuais, moto manuais, mecânicas ou fogo controlado, entre outras; manutenção e proteção de povoamentos florestais, no âmbito da gestão florestal e do controlo de agentes bióticos nocivos; silvicultura de caráter geral; manutenção e beneficiação de infraestruturas de defesa da floresta e de apoio à gestão florestal; Sensibilização das populações para as normas de conduta em matéria de proteção florestal, nomeadamente no âmbito do uso do fogo, da limpeza das florestas e da fitossanidade; vigilância armada, primeira intervenção em incêndios florestais, apoio a operações de rescaldo e vigilância ativa pós-rescaldo, no âmbito da proteção civil, sendo ainda um agente de proteção civil; Execução de tarefas de apoio elementares, indispensáveis ao funcionamento dos órgãos e serviços, podendo comportar esforço físico. Responsabilidade pelos equipamentos sob sua guarda e pela sua correta utilização, procedendo, quando necessário, à manutenção e reparação dos mesmos.
 
-5 - Nos termos do disposto no artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, a publicação integral do presente aviso será efetuada na Bolsa de Emprego Público (www.bep.gov.pt), no 3.º dia útil seguinte à sua publicação por extrato no Diário da República e na página eletrónica do Município de Mortágua (www.cm-mortagua.pt). Quaisquer outras informações podem ser solicitadas no Serviço de Recursos Humanos e Pessoal deste Município, durante o horário de expediente, através do n.º de telefone 231927460 ou para o seguinte endereço de e-mail: pessoal@cm-mortagua.pt.
+5 - Nos termos do disposto no artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, a publicação integral do presente aviso será efetuada na Bolsa de Emprego Público (www.bep.gov.pt), no 3.º dia útil seguinte à sua publicação por extrato no Diário da República e na página eletrónica do Município de Mortágua (www.cm-mortagua.pt). Quaisquer outras informações podem ser solicitadas no Serviço de Recursos Humanos e Pessoal deste Município, durante o horário de expediente, através do n.º de telefone [número] ou para o seguinte endereço de e-mail: pessoal@cm-mortagua.pt.
 
 6 - Forma e prazo de candidatura A apresentação de candidaturas deverá ser efetuada, no prazo de 10 dias úteis contados a partir da data de publicação do aviso na Bolsa de Emprego Público (BEP), obrigatoriamente em suporte de papel.
 

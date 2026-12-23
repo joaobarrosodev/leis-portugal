@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação do Conselho de Curadores para homologação da eleição do Reitor da Universidade do Porto
 
-O Conselho Geral da Universidade do Porto, em 24 de abril de 2026, após audição pública dos candidatos, reuniu-se e elegeu Reitor o Professor Doutor Pedro Nuno de Freitas Lopes Teixeira, para o mandato de quatro anos, entre 2026 e 2030, conforme artigo 87.º do RJIES e artigo 33.º dos Estatutos desta Universidade, eleição que foi homologada pelo Conselho de Curadores da Universidade do Porto em 28 de abril de 2026, nos termos do disposto do artigo 4.º, n.º 1, alínea c) do Regimento do Conselho de Curadores da Universidade do Porto, aprovado a 28 de março de 2017 e alterado a 27 de junho de 2024.
+O Conselho Geral da Universidade do Porto, em 24 de abril de 2026, após audição pública dos candidatos, reuniu-se e elegeu Reitor o Professor Doutor [nome], para o mandato de quatro anos, entre 2026 e 2030, conforme artigo 87.º do RJIES e artigo 33.º dos Estatutos desta Universidade, eleição que foi homologada pelo Conselho de Curadores da Universidade do Porto em 28 de abril de 2026, nos termos do disposto do artigo 4.º, n.º 1, alínea c) do Regimento do Conselho de Curadores da Universidade do Porto, aprovado a 28 de março de 2017 e alterado a 27 de junho de 2024.
 
 15 de maio de 2026. - O Presidente do Conselho Geral, Fernando Freire de Sousa.
 

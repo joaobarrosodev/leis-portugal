@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -732,7 +734,7 @@ c) Na remoção de um obstáculo jurídico ao comportamento dos particulares.
 
 As receitas provenientes da cobrança das taxas e licenças, previstas na Tabela de Taxas anexa ao CR, constituem receitas do município, não recaindo qualquer adicional para o Estado, a não ser nos casos legalmente previstos.
 
-###### Artigo 8.º — Aplicação do IVA e do Imposto do Selo
+###### Artigo 8.º — Aplicação do [nome]
 
 Às taxas e outras receitas do Munícipio previstas no CR e Tabela de Taxas acresce o Imposto sobre o Valor Acrescentado (IVA) ou o Imposto do Selo à taxa legal, quando legalmente devidos.
 
@@ -6602,7 +6604,7 @@ Gestão e Utilização das Instalações
 
 ###### Artigo 526.º — Normas Gerais
 
-A Piscina Municipal de Odemira, sita na Horta dos Reis, integra o património do Município de Odemira e constitui um equipamento privilegiado para a prática de actividades aquáticas com carácter pedagógico, social, recreativo e desportivo.
+A Piscina Municipal de Odemira, sita na [nome], integra o património do Município de Odemira e constitui um equipamento privilegiado para a prática de actividades aquáticas com carácter pedagógico, social, recreativo e desportivo.
 
 ###### Artigo 527.º — Objectivos
 
@@ -8334,7 +8336,7 @@ Dia - 9 e 10 - Vale Ferro - Freguesia de Relíquias;
 
 Dia - 4.º Sábado, e, Domingo seguinte - Cavaleiro - Freguesia de S. Teotónio;
 
-Dia - 2.º Domingo - João de Ribeiras - Freguesia de S. Teotónio;
+Dia - 2.º Domingo - [nome] - Freguesia de S. Teotónio;
 
 Dia - 22 - Camachos - Freguesia de S. Teotónio;
 
@@ -8358,9 +8360,9 @@ Dia - 2.º Domingo de cada mês - Boavista dos Pinheiros - Freguesia de Santa Ma
 
 Dia - 4.ª, Segunda-feira de cada mês --- S. Luís;
 
-Dia - 1.º Domingo de cada mês - Aldeia de S. Martinho das Amoreiras;
+Dia - 1.º Domingo de cada mês - [nome];
 
-Dia - 3.º Sábado de cada mês - Cortes Malhão - Freguesia de S. Martinho das Amoreiras;
+Dia - 3.º Sábado de cada mês - [nome] - Freguesia de S. Martinho das Amoreiras;
 
 Dia - Último Sábado de cada mês - Amoreiras-Gare;
 
@@ -8720,7 +8722,7 @@ Todos os dias - Longueira, Algoceira, S. Pedro, Bemposta e Portas do Transval.
 
 Freguesia de Santa Clara-a-Velha
 
-Todos os dias - Margem esquerda do Rio Mira - Espaço na várzea, Bairro Municipal, Corte Brique, Cortes Pereiras.
+Todos os dias - Margem esquerda do [nome] - Espaço na várzea, Bairro Municipal, Corte Brique, Cortes Pereiras.
 
 Freguesia de Santa Maria
 
@@ -8728,7 +8730,7 @@ Boavista dos Pinheiros - Todas as Sextas-feiras - Na área do mercado.
 
 Odemira - Aos Sábados de 15 em 15 dias - Mercado Municipal.
 
-Todos os dias - Bemposta, Aldeia de Cima e Portas do Transval.
+Todos os dias - Bemposta, [nome].
 
 Freguesia de S. Luís
 
@@ -8746,7 +8748,7 @@ Trajanitos - Terças-feiras - Junto à paragem dos autocarros.
 
 Troviscais - Sextas-feiras - Largo.
 
-Aldeia de S. Luís - Segundas-feiras - Local da feira e mercados.
+[nome] - Segundas-feiras - Local da feira e mercados.
 
 Vale Bejinha - Sábados -Junto à Escola Primária.
 

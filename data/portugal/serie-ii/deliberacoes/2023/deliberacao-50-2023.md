@@ -4,7 +4,7 @@ id: pt:dre:205870186:por
 title: Deliberação n.º 50/2023
 short_title: null
 summary: Contratação, na carreira médica, na categoria de assistente graduado sénior da especialidade de Ginecologia e Obstetrícia,
-  da Dr.ª Maria Conceição Marques Nunes
+  da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 50/2023
 
-Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior da área hospitalar de Ginecologia e Obstetrícia, aberto pelo [Aviso n.º 13845/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13845-2022-185969768), publicado no Diário da República, 2.ª série, n.º 133 de 12 de julho de 2022 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 14 de dezembro de 2022, a Dra. Maria Conceição Marques Nunes, assistente graduada de Ginecologia e Obstetrícia, celebra contrato de trabalho em funções públicas para a categoria de assistente graduada sénior de Ginecologia e Obstetrícia, da carreira médica, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., com efeitos a 14 de dezembro de 2022, ficando exonerada da categoria anterior.
+Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior da área hospitalar de Ginecologia e Obstetrícia, aberto pelo [Aviso n.º 13845/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13845-2022-185969768), publicado no Diário da República, 2.ª série, n.º 133 de 12 de julho de 2022 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 14 de dezembro de 2022, a Dra. [nome], assistente graduada de Ginecologia e Obstetrícia, celebra contrato de trabalho em funções públicas para a categoria de assistente graduada sénior de Ginecologia e Obstetrícia, da carreira médica, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., com efeitos a 14 de dezembro de 2022, ficando exonerada da categoria anterior.
 
 20 de dezembro de 2022. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

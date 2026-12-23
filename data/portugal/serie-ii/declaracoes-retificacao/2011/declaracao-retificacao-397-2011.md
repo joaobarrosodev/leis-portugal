@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 397/2011
 
-Por ter saído com inexactidão a declaração de rectificação n.º 231/2011, publicada no Diário da República, 2.ª série, n.º 21, de 31 de Janeiro de 2011, a p. 5900, rectifica-se que onde se lê «Sandra Marisa Alexandre Saraiva Pedro» deve ler-se «Sandra Marisa Alexandre Saraiva».
+Por ter saído com inexactidão a declaração de rectificação n.º 231/2011, publicada no Diário da República, 2.ª série, n.º 21, de 31 de Janeiro de 2011, a p. 5900, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 31 de Janeiro de 2011. - A Directora da Unidade de Gestão Administrativa de Recursos Humanos do Departamento de Recursos Humanos, Lurdes Lourenço.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -98,27 +100,27 @@ Ordem Militar de Cristo
 
 Grã-Cruz
 
-Juiz Conselheiro Henrique Luís de Brito Araújo.
+Juiz Conselheiro [nome].
 
 Ordem de Camões
 
 Grã-Cruz
 
-Professor Doutor Artur Anselmo de Oliveira Soares.
+Professor Doutor [nome].
 
-Professor Doutor Hélder Malta Macedo.
+Professor Doutor [nome].
 
-Professor Doutora Maria Vitalina Leal de Matos.
+Professor Doutora [nome].
 
-Professor Doutor Vítor Manuel de Aguiar e Silva, a título póstumo.
+Professor Doutor [nome], a título póstumo.
 
 Grande-Oficial
 
-Professora Doutora Barbara Spaggiari, de nacionalidade suíça
+Professora [nome], de nacionalidade suíça
 
 Comendador
 
-Professor Doutor André Barros Penafiel, de nacionalidade brasileira.
+Professor Doutor [nome], de nacionalidade brasileira.
 
 Por Alvará de 27 de maio de 2024:
 
@@ -126,7 +128,7 @@ Ordem do Mérito
 
 Grã-Cruz
 
-Embaixador Julio César Duarte Van Humbeck, de nacionalidade paraguaia.
+[nome], de nacionalidade paraguaia.
 
 Por Alvará de 24 de maio de 2024:
 
@@ -134,21 +136,21 @@ Ordem do Mérito
 
 Comendador
 
-João de Matos Bernardino.
+[nome].
 
 Ordem de Instrução Pública
 
 Membro-Honorário
 
-Deutsche Schule Lissabon - Escola Alemã de Lisboa.
+[nome] - Escola Alemã de Lisboa.
 
 Por Alvará de 21 de maio de 2024:
 
-Ordem Militar de Sant’Iago da Espada
+Ordem Militar de Sant’[nome]
 
 Membro-Honorário
 
-Fundação Arpad Szenes-Viera da Silva.
+Fundação [nome].
 
 Ordem do Infante D. Henrique
 
@@ -178,7 +180,7 @@ Ordem do Mérito
 
 Comendador
 
-Professor Francisco Sales Gomes Ramires.
+Professor [nome].
 
 Por Alvará de 15 de maio de 2024:
 
@@ -186,7 +188,7 @@ Ordem de Instrução Pública
 
 Membro-Honorário
 
-Liceu Francês Charles Lepierre.
+[nome].
 
 Por Alvará de 14 de maio de 2024:
 
@@ -210,7 +212,7 @@ Ordem de Camões
 
 Comendador
 
-Dra. Maria Papadima, de nacionalidade grega.
+Dra. [nome], de nacionalidade grega.
 
 Por Alvará de 17 de novembro de 2023:
 
@@ -218,7 +220,7 @@ Ordem do Mérito
 
 Comendador
 
-Embaixadora Maria Salvador Ortiz Ortiz, de nacionalidade costarricense.
+[nome], de nacionalidade costarricense.
 
 Por Alvará de 15 de junho de 2023:
 
@@ -226,7 +228,7 @@ Ordem do Infante D. Henrique
 
 Comendador
 
-Professora Doutora Maria João Rodrigues Araújo.
+Professora [nome].
 
 Por Alvará de 10 de junho de 2023:
 
@@ -238,4 +240,4 @@ Serviço Regional de Proteção Civil e Bombeiros dos Açores.
 
 Centro de Informação de Vigilância Sismovulcânica dos Açores.
 
-Fundação João Pereira.
+Fundação [nome].

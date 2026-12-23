@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 8236/2026/2](https://diario
 
 Assim, onde se lê:
 
-«Para os devidos efeitos se torna público que, findo o procedimento concursal para provimento do cargo de dirigente intermédio de 3.º Grau, para a Unidade Orgânica de Apoios Sociais e Família do Município de Viseu, publicado através do [Aviso n.º 20242/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/20242-2025-928480310), no Diário da República, 2.ª série, n.º 153, no dia 11 de agosto de 2025, na BEP - Bolsa de Emprego Público, com o Código de Oferta n.º OE202508/0339, nos termos do disposto nos n.os09, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, em concordância com a proposta apresentada pelo respetivo Júri, designei, por despacho datado de 12 de março de 2026, em regime de comissão de serviço, pelo período de 3 (três) anos, renovável por iguais períodos de tempo, a dirigente Ana Sofia Coelho Lopes, por considerar que possui o perfil adequado e pretendido para a prossecução das atribuições e competências da Unidade Orgânica.»
+«Para os devidos efeitos se torna público que, findo o procedimento concursal para provimento do cargo de dirigente intermédio de 3.º Grau, para a Unidade Orgânica de Apoios Sociais e Família do Município de Viseu, publicado através do [Aviso n.º 20242/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/20242-2025-928480310), no Diário da República, 2.ª série, n.º 153, no dia 11 de agosto de 2025, na BEP - Bolsa de Emprego Público, com o Código de Oferta n.º OE202508/0339, nos termos do disposto nos n.os09, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, em concordância com a proposta apresentada pelo respetivo Júri, designei, por despacho datado de 12 de março de 2026, em regime de comissão de serviço, pelo período de 3 (três) anos, renovável por iguais períodos de tempo, a dirigente [nome], por considerar que possui o perfil adequado e pretendido para a prossecução das atribuições e competências da Unidade Orgânica.»
 
 deve ler-se:
 
-«Para os devidos efeitos se torna público que, findo o procedimento concursal para provimento do cargo de dirigente intermédio de 3.º Grau, para a Unidade Orgânica de Apoios Sociais e Família do Município de Viseu, publicado através do [Aviso n.º 20242/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/20242-2025-928480310), no Diário da República, 2.ª série, n.º 153, no dia 11 de agosto de 2025, na BEP - Bolsa de Emprego Público, com o Código de Oferta n.º OE202508/0339, nos termos do disposto nos n.os09, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, em concordância com a proposta apresentada pelo respetivo Júri, foi designada, por despacho do Senhor Presidente da Câmara, datado de 12 de março de 2026, em regime de comissão de serviço, pelo período de 3 (três) anos, renovável por iguais períodos de tempo, a dirigente Ana Sofia Coelho Lopes, por considerar que possui o perfil adequado e pretendido para a prossecução das atribuições e competências da Unidade Orgânica.»
+«Para os devidos efeitos se torna público que, findo o procedimento concursal para provimento do cargo de dirigente intermédio de 3.º Grau, para a Unidade Orgânica de Apoios Sociais e Família do Município de Viseu, publicado através do [Aviso n.º 20242/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/20242-2025-928480310), no Diário da República, 2.ª série, n.º 153, no dia 11 de agosto de 2025, na BEP - Bolsa de Emprego Público, com o Código de Oferta n.º OE202508/0339, nos termos do disposto nos n.os09, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, em concordância com a proposta apresentada pelo respetivo Júri, foi designada, por despacho do Senhor Presidente da Câmara, datado de 12 de março de 2026, em regime de comissão de serviço, pelo período de 3 (três) anos, renovável por iguais períodos de tempo, a dirigente [nome], por considerar que possui o perfil adequado e pretendido para a prossecução das atribuições e competências da Unidade Orgânica.»
 
 Por delegação de competências do presidente da câmara, conferida pelo Despacho n.º 013/P, de 7 de novembro de 2025.
 

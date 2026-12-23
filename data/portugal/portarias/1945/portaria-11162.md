@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11162-1945-464032
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11162-1945-464032
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/25100/09300930.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:44:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b7023600383778be96864d36e8948a7466e1f384150a1fec123e3b0554857140
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:18Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11162
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/25100/09300930.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/25100/09300930.pdf)
+
+Não tendo The Anglo-Portuguese Telephone Company, Limited, tarifa especial para a inscrição dos postos telefônicos principais em nome de duas ou mais. pessoas, singulares ou colectivas, que residam, exerçam a sua profissão, comércio ou indústria, ou tenham a sua sede nas casas onde se encontram instalados os referidos postos;
+
+Reconhecendo-se haver vantagem em estabelecer êste serviço nas mesmas condições em que foi pôsto em vigor nos serviços da Administração Geral dos Correios, Telégrafos e Telefones, pelo regulamento de exploração e tarifas da rêde telefónica nacional, aprovado pelo decreto n.º 32:253, de 10 de Setembro de 1942:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que na tabela iv anexa ao docreto-lei n.º 26:716, de 23 de Junho de 1936, seja adicionada a seguinte tarifa:
+
+.Inscrições-de postos telefônicos em mais de um nome, a pedido do assinante, nas listas telefónicas de Lisboa e Pôrto:
+
+Duplicações do nome do assinante, cada . . 75800 Inscrições de estranhos, cada . +... . 100800 Ministério das Obras Públicas e Comunicações, 12 de Novembro de 1945. — Pelo Ministro das Obras Públicas e Comunicações, Roberto de Espregueira Mendes, Sub-Secretário de Estado das Comunicações.

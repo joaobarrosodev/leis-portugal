@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 8405/2023](htt
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
 | ... | ... | ... | ... | ... | ... | ... |
-| Inês Bilou dos Santos ... | ... | Enfermeira ... | Enfermeira ... | ... | ... | ... |
+| [nome] ... | ... | Enfermeira ... | Enfermeira ... | ... | ... | ... |
 | ... | ... | ... | ... | ... | ... | ... |
-| Mário Augusto Palmeira da Silva. | ... | Assistente técnica ... | Assistente técnica ... | ... | ... | ... |
+| [nome]. | ... | Assistente técnica ... | Assistente técnica ... | ... | ... | ... |
 
 deve ler-se:
 
@@ -103,9 +105,9 @@ deve ler-se:
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
 | ... | ... | ... | ... | ... | ... | ... |
-| Inês Bilou dos Santos ... |  | Técnica superior diagnóstico e terapêutica. | Técnica superior diagnóstico e terapêutica. | ... | ... | ... |
+| [nome] ... |  | Técnica superior diagnóstico e terapêutica. | Técnica superior diagnóstico e terapêutica. | ... | ... | ... |
 | ... | ... | ... | ... | ... | ... | ... |
-| Mário Augusto Palmeira da Silva. | ... | Assistente técnico ... | Assistente técnico ... | ... | ... | ... |
+| [nome]. | ... | Assistente técnico ... | Assistente técnico ... | ... | ... | ... |
 
 20 de setembro de 2023. - O Presidente do Conselho Diretivo, Fernando Celso Vicente de Campos Serafino, Tenente-General.
 

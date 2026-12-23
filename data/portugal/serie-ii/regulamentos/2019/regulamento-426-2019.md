@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -342,7 +344,7 @@ No ato da candidatura, os candidatos devem apresentar o seguinte documento:
 
 a) Diploma de Especialização Tecnológica com a média final de curso;
 
-b) Ficha ENES, caso aplicável.
+b) [nome], caso aplicável.
 
 ### CAPÍTULO V — Titulares de um Diploma de Técnico Superior Profissional
 
@@ -386,7 +388,7 @@ No ato da candidatura, os candidatos devem apresentar os seguintes documentos:
 
 1) Diploma de Técnico Superior Profissional;
 
-2) Ficha ENES, caso aplicável.
+2) [nome], caso aplicável.
 
 ### CAPÍTULO VI — Titulares de outros cursos superiores
 

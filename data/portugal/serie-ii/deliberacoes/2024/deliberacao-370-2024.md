@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857146388:por
 title: Deliberação n.º 370/2024
 short_title: null
-summary: Nomeação do licenciado Luís Esquetim Carrilho, em regime de substituição, como diretor do Serviço de Património.
+summary: Nomeação do licenciado [nome], em regime de substituição, como diretor do Serviço de Património.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, IP (AIMA, IP), na sua sessão de 15 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação do licenciado Luís Miguel Esquetim Carrilho, em regime de substituição, como Diretor do Serviço de Património (DSPAT), do Departamento de Administração Geral.
+1 - Proceder à nomeação do licenciado [nome], em regime de substituição, como Diretor do Serviço de Património (DSPAT), do Departamento de Administração Geral.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído ao Diretor do Serviço de Património, do Departamento de Administração Geral (DSPAT), o cargo de dirigente intermédio de 2.º grau.
 
@@ -110,52 +112,6 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 ## ANEXO — Nota Curricular
 
-1 - Dados Pessoais:
-
-Nome: Luís Miguel Esquetim Carrilho
-
-Data de nascimento: 21 de março de 1970
-
-2 - Formação académica:
-
-2012-2013 - Pós-Graduação em Infraestruturas e Segurança Interna, pelo Instituto Superior de Ciências Policiais e Segurança Interna;
-
-2012 - Curso de Formação de Peritos Qualificados do Sistema de Certificação Energética (Formação para Gestores Locais de Energia e Carbono, no âmbito do ECO.AP - GLEC);
-
-1995 - Pós-Graduação em Arquitetura Ecológica e Património, pelo San Francisco Institute of Architecture - E.U.A. (“Master Degree Ecological Architecture & Heritage - Studies inBiospheric Design”)/Reabilitação e Revitalização do Património;
-
-1988-1993 - Licenciado em Arquitetura pela Universidade Lusíada - UL-Lisboa;
-
-3 - Percurso profissional:
-
-Desde março de 2022 - Técnico Superior (arquiteto) na Direção de Infraestruturas (DIE)/Divisão de Planeamento, Projetos e Fiscalização (DPPF), pertencendo ao Comando de Administração de Recursos Internos (CARI), da Guarda Nacional Republicana /GNR.
-
-2020-2022 - Técnico Superior (arquiteto) na Direção de Serviços de Administração de Recursos/DSAR - Departamento de Recursos Patrimoniais/DRP, do Instituto da Mobilidade e dos Transportes, I. P.
-
-2019-2020 - Técnico Superior (arquiteto) na Direção Central de Gestão e Administração (DCGA)/Núcleo da Frota Automóvel Instalações e Segurança (NFAIS), do Serviço de Estrangeiros e Fronteiras /SEF.
-
-2014-2019 - Técnico Superior (arquiteto) na Direção de Infraestruturas (DIE)/ Divisão de Planeamento, Projetos e Fiscalização (DPPF), pertencendo ao Comando de Administração de Recursos Internos (CARI), da Guarda Nacional Republicana /GNR.
-
-2012-2014 - Técnico Superior (arquiteto) na Direção de Serviços de Projetos e Obras/DSPO, estando inserido na Divisão de Projetos /DP - DGIE/Ministério da Administração Interna.
-
-2001-2012 - Técnico Superior (arquiteto) no Departamento de Gestão Urbanística/Divisão de Obras Particulares da Câmara Municipal de Palmela e no Gabinete do Centro Histórico de Palmela.
-
-4 - Outra experiência profissional:
-
-De 2012 a 2013 - Formador no Curso de Pós-graduação em Infraestruturas e Segurança Interna,
-
-Módulo I (especificidades das instalações e Infraestruturas das Forças de Segurança), no Instituto Superior de Ciências Policiais e Segurança Interna;
-
-De 2004 e 2009 - Avaliador (Perito Local) pela Direção de Finanças de Setúbal no Distrito de Setúbal/2.ª Repartição de Setúbal;
-
-1994 - Participação como orador na exposição e debate alusivo ao tema “Centro Urbano Antigo” sobre Prevenção e Segurança, no auditório da Biblioteca Municipal de Setúbal, inserido nas III Jornadas da ANBP (Associação Nacional de Bombeiros Profissionais), Delegação de Setúbal, de 1 a 16 de maio de 1994;
-
-De 1994 a 2000 - Lecionou as disciplinas de Geometria Descritiva; Desenho; Educação Visual; Educação Visual e Tecnológica; História de Arte; Teoria da Arquitetura; Introdução ao Desenho Técnico, do 5.º ano até ao 12.º ano;
-
-1993-2023 - Acumulação de funções como profissional liberal, elaborando e coordenando diversos projetos de arquitetura/engenharia e fiscalização de obras em Gabinete Próprio;
-
-5 - Louvor:
-
-Louvor/Diploma emitido em 1 de março de 2019, pelo Ex.mo Senhor Major-General Maurício Simão Tendeiro Raleiras, Comandante do Comando da Administração dos Recursos Internos/CARI, da Guarda Nacional Republicana Comando-Geral.
+[…]
 
 317433577

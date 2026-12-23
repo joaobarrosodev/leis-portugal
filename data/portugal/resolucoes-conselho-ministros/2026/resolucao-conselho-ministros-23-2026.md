@@ -152,7 +152,7 @@ Nota curricular
 
 Nome: Paula Cristina Martins Louro.
 
-Data de nascimento: 31 de março de 1975.
+Data de nascimento: [data].
 
 Habilitações literárias: licenciatura em Auditoria e Revisão de Contas (1995) e bacharelato em Contabilidade e Auditoria pelo Instituto Superior Autónomo de Estudos Politécnicos (IPA).
 

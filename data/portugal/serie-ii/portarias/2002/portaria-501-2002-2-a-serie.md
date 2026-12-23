@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,18 +95,18 @@ validation:
 
 Portaria n.º 501/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 16 de Dezembro de 2001, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP TM Explor. Transm. RC (16044797) Aleixo Vilela Oliveira Dores.
+ASP TM Explor. Transm. RC ([número]) [nome].
 
-ASP A Camp. Info. Obs. Ligac. RC (19049796) Ana Cláudia Cordeiro Fernandes.
+ASP A Camp. Info. Obs. Ligac. RC ([número]) [nome].
 
-ASP SP Secretariado RC (04386099) Anabela Esteves de Brito.
+ASP SP Secretariado RC ([número]) [nome].
 
-ASP TM Explor. Transm. RC (00825194) Miguel Ângelo Semedo Folgado.
+ASP TM Explor. Transm. RC ([número]) [nome].
 
-ASP TM Explor. Transm. RC (08556398) Paulo Alexandre Cristão Peres Cura.
+ASP TM Explor. Transm. RC ([número]) [nome].
 
-ASP I Atirador RC (01066796) Paulo Jorge Costa Pinto.
+ASP I Atirador RC ([número]) [nome].
 
-ASP TM Explor. Transm. RC (09153495) Raul Fernando Basto Silva Ferreira.
+ASP TM Explor. Transm. RC ([número]) [nome].
 
-27 de Fevereiro de 2002. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Manuel Cardoso Ferreira, COR INF CMD.
+27 de Fevereiro de 2002. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF CMD.

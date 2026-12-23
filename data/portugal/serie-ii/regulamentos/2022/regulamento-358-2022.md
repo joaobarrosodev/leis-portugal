@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181901883:por
 title: Regulamento n.º 358/2022
 short_title: null
-summary: Regulamento Municipal da Gestão da Praia Fluvial da Ronqueira
+summary: Regulamento Municipal da Gestão da [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ validation:
 
 # Regulamento n.º 358/2022
 
-Dr. Ricardo Manuel Oliveira da Silva Cruz, Presidente da Câmara Municipal de Tábua, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, torna público que a Assembleia Municipal de Tábua na sua Sessão Ordinária de 28 de dezembro de 2021, no uso da competência atribuída pelo disposto na alínea g) do n.º 1 do artigo 25.º, ex vi da alínea k) do n.º 1 do artigo 33.º, ambos do Anexo I da citada Lei, aprovou o Regulamento Municipal da Gestão da Praia Fluvial da Ronqueira, sob proposta da Câmara Municipal de Tábua aprovada na Reunião Ordinária de 09 de dezembro de 2021.
+Dr. Ricardo Manuel Oliveira da Silva Cruz, Presidente da Câmara Municipal de Tábua, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, torna público que a Assembleia Municipal de Tábua na sua Sessão Ordinária de 28 de dezembro de 2021, no uso da competência atribuída pelo disposto na alínea g) do n.º 1 do artigo 25.º, ex vi da alínea k) do n.º 1 do artigo 33.º, ambos do Anexo I da citada Lei, aprovou o Regulamento Municipal da Gestão da [nome], sob proposta da Câmara Municipal de Tábua aprovada na Reunião Ordinária de 09 de dezembro de 2021.
 
 Mais torna público, que o projeto de regulamento foi objeto de audiência dos interessados e consulta pública, de acordo com os artigos 100.º e 101.º, do Código do Procedimento Administrativo, aprovado em Anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
 Para constar publica-se o presente Regulamento, que vai ser publicado no Diário da República 2.ª série e na página eletrónica www.cm-tabua.pt.
 
-Regulamento Municipal da Gestão da Praia Fluvial da Ronqueira
+Regulamento Municipal da Gestão da [nome]
 
 Preâmbulo
 
@@ -126,7 +128,7 @@ O turismo é hoje um dos principais setores da economia portuguesa e as praias f
 
 As praias fluviais têm características, como a segurança, a proximidade à natureza, a excelência dos equipamentos e a tranquilidade, que são fatores preponderantes, que demarcam estas praias relativamente às praias do litoral.
 
-Torna-se assim fulcral definir regras para a Praia Fluvial da Ronqueira - Zona de Apoio Balnear, que permitam compatibilizar os vários usos e atividades, com a proteção e valorização do património natural e cultural em presença, bem como o bem-estar dos utilizadores da praia no quadro da estratégia turística de Tábua.
+Torna-se assim fulcral definir regras para a [nome] - Zona de Apoio Balnear, que permitam compatibilizar os vários usos e atividades, com a proteção e valorização do património natural e cultural em presença, bem como o bem-estar dos utilizadores da praia no quadro da estratégia turística de Tábua.
 
 Tem características marcadamente sazonais, que permite criar uma oferta complementar para a atração e fixação de turistas para o concelho de Tábua.
 
@@ -148,7 +150,7 @@ Assim, nos termos do disposto nos artigos 238.º e 241.º da Constituição da R
 
 ###### Artigo 2.º — Funcionamento e Administração
 
-1 - A manutenção, conservação e gestão da Praia Fluvial da Ronqueira, integrada no domínio público do Estado, é da competência da Câmara Municipal de Tábua, competindo-lhe, designadamente:
+1 - A manutenção, conservação e gestão da [nome], integrada no domínio público do Estado, é da competência da Câmara Municipal de Tábua, competindo-lhe, designadamente:
 
 a) Proceder à limpeza e à respetiva recolha de resíduos urbanos;
 
@@ -184,7 +186,7 @@ d) Por gestos, atitudes, comportamentos ou palavras perturbem o ambiente, ou os 
 
 e) Desrespeitem de forma ostensiva e intencional as condições de acessibilidade existentes.
 
-3 - Os utilizadores que se encontrem em alguma das situações previstas nas alíneas do número anterior poderão ser convidados a abandonar a Praia Fluvial da Ronqueira podendo, em casos mais graves, ser expulsos pelos nadadores salvadores ou por outra entidade competente para o efeito.
+3 - Os utilizadores que se encontrem em alguma das situações previstas nas alíneas do número anterior poderão ser convidados a abandonar a [nome] podendo, em casos mais graves, ser expulsos pelos nadadores salvadores ou por outra entidade competente para o efeito.
 
 4 - Os utilizadores da Praia Fluvial devem respeitar os lugares reservados, no parque de estacionamento, destinados às viaturas particulares que transportem pessoas com mobilidade reduzida ou condicionada.
 
@@ -232,7 +234,7 @@ b) Vigiar atentamente os utilizadores para garantir a sua segurança e integrida
 
 c) Comunicar de imediato, às autoridades competentes para o efeito, qualquer anomalia verificada na qualidade da água.
 
-3 - Para complemento do estabelecido no ponto 1, a Câmara Municipal de Tábua dispõe de uma Comissão de Gestão da Praia Fluvial da Ronqueira.
+3 - Para complemento do estabelecido no ponto 1, a Câmara Municipal de Tábua dispõe de uma Comissão de Gestão da [nome].
 
 4 - Sem prejuízo do disposto no número anterior, a Comissão de Gestão da PFR tem como principais funções a elaboração de propostas orientadoras de melhoria da qualidade da praia da Ronqueira, a verificação de equipamentos e serviços antes do início da época balnear, e realização de auditorias com frequência.
 
@@ -302,7 +304,7 @@ r) Utilização de recipientes de vidro e outros, de material cortante, que cons
 
 2 - Os utilizadores da praia são responsáveis pelos danos causados tanto a terceiros como aos equipamentos existentes na praia, estando obrigados ao ressarcimento dos prejuízos causados e/ou repor os bens danificados, sem prejuízo de recurso à via judicial;
 
-3 - O Município de Tábua não se responsabiliza por quaisquer danos em veículos estacionados fora dos limites do parque de estacionamento, incluindo os que se encontrem estacionados ao longo das estradas de acesso à Praia Fluvial da Ronqueira, bem como por quaisquer veículos estacionados fora dos limites do concelho.
+3 - O Município de Tábua não se responsabiliza por quaisquer danos em veículos estacionados fora dos limites do parque de estacionamento, incluindo os que se encontrem estacionados ao longo das estradas de acesso à [nome], bem como por quaisquer veículos estacionados fora dos limites do concelho.
 
 ###### Artigo 9.º — Delegação de competências
 
@@ -354,7 +356,7 @@ A aplicação de sanções referidas no Capítulo VI não isenta o infrator das 
 
 ###### Artigo 16.º — Interpretação e Integração de lacunas
 
-As dúvidas e omissões suscitadas na interpretação e aplicação destas normas de organização e funcionamento da Praia Fluvial da Ronqueira são decididas e integradas por deliberação da Câmara Municipal de Tábua.
+As dúvidas e omissões suscitadas na interpretação e aplicação destas normas de organização e funcionamento da [nome] são decididas e integradas por deliberação da Câmara Municipal de Tábua.
 
 ###### Artigo 17.º — Entrada em vigor
 

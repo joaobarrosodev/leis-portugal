@@ -35,7 +35,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:329015:por'
     detail: Revogada pelo(a) Portaria n.º 602/78 - Diário da República n.º 226/1978, Série I de 1978-09-30
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -54,13 +57,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15524-1955-236878
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15524-1955-236878
+  content_url: https://files.diariodarepublica.pt/1s/1955/08/19200/07740774.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:48:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1c1e9723389e6f0aed7adc898358bbef629624bb03ded9c692c9c5a190bc6376
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:48:49Z'
+  checked_at: '2026-12-23T14:49:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15524
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/19200/07740774.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/19200/07740774.pdf)
+
+As presentes circunstâncias permitem que se continue a simplificar ou a suprimir determinadas formalidades a que estão sujeitas algumas operações comerciais.
+
+Assim, no que respeita à exportação e reexportação de mercadorias destinadas ao normal abastecimento de navios mercantes, a ausência de restrições ao comércio interno de bens de consumo e, de modo geral, as condições actuais são de molde a permitir uma simplificação mais ampla do regime de registo prévio em vigor, aliás já encetada com a diminuição progressiva do número de produtos sujeitos a tais formalidades.
+
+Dessa simplificação, que quase atinge a abolição total do registo prévio relativo àquelas operações de comércio, resultará também, como é natural, benefício incontestável para os navios que procuram os portos da metrópole.
+
+As excepções que se prevêem, em número insignificante, hão-de encontrar, para subsistir, forte justificação em motivos de interesse económico geral.
+
+A Junta Nacional da Marinha Mercante e as capitanias dos portos ficarão, como até aqui, com competência para proceder à emissão das licenças respeitantes aos raros produtos que ainda constituirão as excepções referidas, a qual lhes será delegada nos termos do artigo 12.º do Decreto-Lei n.º 38 008, de 1 de Novembro de 1950. O conhecimento que possuem do problema, aliás já demonstrado na perfeita execução do sistema, que pela presente portaria se simplifica, e a vizinhança em que o mesmo se situa de funções que lhes são próprias contribuirão decerto para a mais rápida emissão daquelas licenças.
+
+Ássim:
+
+Com fundamento no disposto no artigo 1.º, n.º 3.º, do Decreto-Lei n.º 29 904, de 7 de Setembro de 1939:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia:
+
+1.º Fica isento de autorização prévia o despacho de exportação ou reexportação de mercadorias destinadas ao abastecimento normal de navios mercantes nacionais e estrangeiros.
+
+2.º Por despacho ministerial, sob proposta da Direcção-Geral do Comércio, poderá a reexportação de quaisquer mercadorias estrangeiras nas condições da disposição anterior ficar dependente da apresentação prévia de licença.
+
+3.º A competência para a emissão das licenças, delegada nos termos da lei, será exercida pela Junta .Nacional da Marinha Mercante em relação às mercadorias destinadas ao abastecimento dos navios mercantes nacionais e pelas capitanias dos portos quanto às destinadas aos Davios mercantes estrangeiros.
+
+4.º Os despachos a que se refere o n.º 2.º serão publicados no Diário do Governo.
+
+5.º O presente diploma entra imediatamente em vigor. Ministório da Economia, 30 de Agosto de 1955. — O Ministro da Economia, Ulisses Cruz de Aguiar Cortês.

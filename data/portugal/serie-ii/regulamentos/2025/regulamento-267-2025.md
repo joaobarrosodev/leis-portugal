@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,6 +238,6 @@ O Conselho de Ética elaborará um relatório bienal sobre a sua atividade.
 
 O Conselho de Ética poderá rever o presente regulamento quando o entender por conveniente.
 
-18 de fevereiro de 2025. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+18 de fevereiro de 2025. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 318713766

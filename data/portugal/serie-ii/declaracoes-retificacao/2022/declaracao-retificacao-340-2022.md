@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Retificação ao [Aviso n.º 7167/2022](https://diariodarepublica.pt/dr/detalhe/
 
 Por ter saído com inexatidão o [Aviso n.º 7167/2022](https://diariodarepublica.pt/dr/detalhe/aviso/7167-2022-181847326), de 24 de março, publicado no Diário da República, 2.ª série, n.º 70, de 8 de abril de 2022, se retifica que onde se lê:
 
-«Subdiretor - Nuno Miguel Veiga da Fonseca, Prof. do Grupo de Recrutamento 110, Q. A. do Agrupamento de Escolas da Lousã.»
+«Subdiretor - [nome], Prof. do Grupo de Recrutamento 110, [nome].»
 
 deve ler-se:
 
-«Subdiretor - Nuno Miguel Veiga da Fonseca, Prof. do Grupo de Recrutamento 110, Q. A. do Agrupamento de Escolas de Penacova.»
+«Subdiretor - [nome], Prof. do Grupo de Recrutamento 110, Q. A. do Agrupamento de Escolas de Penacova.»
 
 8 de abril de 2022. - O Diretor, Rui Gualdino de Jesus Vicente Cardoso.
 

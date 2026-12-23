@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ validation:
 
 Nos termos e ao abrigo do disposto no n.º 4 do artigo 5.º do [Decreto-Lei n.º 46/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2012-542588), de 24 de fevereiro, na sua redação atual, que aprovou a orgânica do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P. (INFARMED, I. P.), e dos n.os1 e 2 do artigo 44.º e 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, de harmonia com o disposto no n.º 6 do artigo 21.º e no artigo 38.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e atenta a organização interna prevista nos seus Estatutos aprovados pela Portaria n.º 267/2012, de 31 de agosto, também na sua atual redação, e no seu Regulamento Interno aprovado em anexo à [Deliberação n.º 395-A/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/395-a-2025-910933620), de 6 de março, alterada e republicada pela [Deliberação n.º 230/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/230-2026-1066940146), de 26 de fevereiro, bem como a Deliberação do Conselho Diretivo n.º 14/CD/2026, de 12 de fevereiro, relativa à distribuição das áreas de atividade pelos membros do Conselho Diretivo e ao modelo de governação, bem como a necessidade de assegurar uma adequada articulação funcional entre os membros do Conselho Diretivo, promovendo uma gestão integrada, eficiente e célere, sem prejuízo das competências próprias legalmente atribuídas ao órgão, o Conselho Diretivo do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P., na sua sessão de 20 de agosto de 2026, deliberou o seguinte:
 
-1 - Delegar no Presidente, Prof. Dr. Rui Santos Ivo, os poderes para assegurar, no respeito pelas competências que lhe estejam legalmente cometidas, a coordenação da atividade global do INFARMED, I. P., e a articulação entre as diferentes áreas funcionais e unidades orgânicas, bem como a coordenação e definição das linhas gerais de orientação estratégica, relações com a Tutela e institucionais, assuntos europeus, internacionais e cooperação, comunicação e informação, e relações externas, cabendo-lhe especificamente:
+1 - Delegar no Presidente, Prof. Dr. [nome], os poderes para assegurar, no respeito pelas competências que lhe estejam legalmente cometidas, a coordenação da atividade global do INFARMED, I. P., e a articulação entre as diferentes áreas funcionais e unidades orgânicas, bem como a coordenação e definição das linhas gerais de orientação estratégica, relações com a Tutela e institucionais, assuntos europeus, internacionais e cooperação, comunicação e informação, e relações externas, cabendo-lhe especificamente:
 
 a) Na área da comunicação, coordenar a execução da comunicação institucional do INFARMED, I. P., de acordo com a estratégia aprovada pelo Conselho Diretivo, assegurando a gestão da imagem institucional, da comunicação interna e externa, incluindo as relações com os meios de comunicação social e os canais institucionais de comunicação;
 
@@ -132,7 +134,7 @@ b) Na área da cooperação e relações internacionais, coordenar a execução 
 
 c) No âmbito da coordenação transversal da atividade do INFARMED, I. P., assegurar em particular a coordenação das comissões técnicas especializadas, da área de sistemas de informação, transformação digital e simplificação, as matérias de supervisão e fiscalização da conformidade regulamentar, desenvolvimento de reservas estratégicas e preparação para situações de crise ou emergência, bem como áreas emergentes.
 
-2 - Delegar no Presidente, Prof. Dr. Rui Santos Ivo, no âmbito do Sistema Nacional de Avaliação de Tecnologias de Saúde (SiNATS), os poderes necessários para assegurar a prossecução das atividades de supervisão e coordenação estratégica do SiNATS, incluindo a coordenação do Comité Negocial do SiNATS, bem como para, nos termos do n.º 2 do artigo 32.º do [Decreto-Lei n.º 118/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), de 17 de junho, praticar os seguintes atos:
+2 - Delegar no Presidente, Prof. Dr. [nome], no âmbito do Sistema Nacional de Avaliação de Tecnologias de Saúde (SiNATS), os poderes necessários para assegurar a prossecução das atividades de supervisão e coordenação estratégica do SiNATS, incluindo a coordenação do Comité Negocial do SiNATS, bem como para, nos termos do n.º 2 do artigo 32.º do [Decreto-Lei n.º 118/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780), de 17 de junho, praticar os seguintes atos:
 
 a) Decidir sobre a disponibilização de medicamentos genéricos e medicamentos biológicos similares;
 
@@ -144,7 +146,7 @@ d) Decidir sobre a disponibilização de novas apresentações de medicamentos f
 
 e) Decidir sobre a disponibilização de novos dispositivos médicos e outras tecnologias de saúde similares a outros já financiados.
 
-3 - Delegar no Presidente, Prof. Dr. Rui Santos Ivo, com a faculdade de subdelegar, competências para:
+3 - Delegar no Presidente, Prof. Dr. [nome], com a faculdade de subdelegar, competências para:
 
 a) Praticar todos os atos decisórios relacionados com a realização e autorização de despesas com empreitadas de obras públicas, locação ou aquisição de bens móveis e aquisição de serviços, nos termos conjugados das disposições aplicáveis do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, que aprova o Código dos Contratos Públicos e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, até aos montantes referidos na alínea b) do n.º 1 e na alínea b) do n.º 3 do artigo 17.º, todos do referido [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), bem como a competência para a decisão de contratar e as demais competências atribuídas, nos termos do disposto nos n.os1 e 3 do artigo 109.º do Código dos Contratos Públicos;
 
@@ -166,7 +168,7 @@ i) Celebrar acordos de cedência de interesse público e de mobilidade geral, be
 
 j) Autorizar o recebimento de benefícios atribuídos por empresas fornecedoras de bens e serviços, nas áreas dos medicamentos, dos dispositivos médicos e outras tecnologias de saúde que, comprovadamente, não comprometam a isenção e a imparcialidade dos estabelecimentos e serviços do Serviço Nacional de Saúde, independentemente da sua natureza jurídica, e dos serviços e organismos do Ministério da Saúde, nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 5/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2017-105711790), de 6 de janeiro.
 
-4 - Delegar no Presidente, Prof. Dr. Rui Santos Ivo, com a faculdade de subdelegar, os poderes, conferidos por lei, portaria ou regulamento, pela Lei Orgânica e pelos Estatutos do INFARMED, I. P. e respetivo Regulamento Interno, relativamente à esfera de intervenção, das seguintes direções, gabinetes, unidades e áreas de desenvolvimento organizacional:
+4 - Delegar no Presidente, Prof. Dr. [nome], com a faculdade de subdelegar, os poderes, conferidos por lei, portaria ou regulamento, pela Lei Orgânica e pelos Estatutos do INFARMED, I. P. e respetivo Regulamento Interno, relativamente à esfera de intervenção, das seguintes direções, gabinetes, unidades e áreas de desenvolvimento organizacional:
 
 a) Direção de Inspeção e Licenciamento (DIL);
 
@@ -190,7 +192,7 @@ j) Auditoria de Melhor Regulação (UAR);
 
 k) Unidade Executiva e de Projetos e Políticas Institucionais (UEP).
 
-5 - Delegar na Vice-Presidente, Prof. Doutora Raquel Maria Sousa e Silva Ascenção, com a faculdade de subdelegar, os poderes, conferidos por lei, portaria ou regulamento, pela Lei Orgânica e pelos Estatutos do INFARMED, I. P., e pelo respetivo Regulamento Interno, relativamente à esfera de intervenção das seguintes direções, gabinetes, unidades e áreas de desenvolvimento organizacional:
+5 - Delegar na Vice-Presidente, Prof. [nome], com a faculdade de subdelegar, os poderes, conferidos por lei, portaria ou regulamento, pela Lei Orgânica e pelos Estatutos do INFARMED, I. P., e pelo respetivo Regulamento Interno, relativamente à esfera de intervenção das seguintes direções, gabinetes, unidades e áreas de desenvolvimento organizacional:
 
 a) Direção de Avaliação de Medicamentos (DAM);
 
@@ -208,7 +210,7 @@ g) Gabinete de Aconselhamento Regulamentar e Científico (ARC);
 
 h) Programa INCLUIR.
 
-6 - Delegar no Vogal, Prof. Doutor Eduardo Polena Pacheco Araújo Costa, com a faculdade de subdelegar, os poderes, conferidos por lei portaria ou regulamento, pela Lei Orgânica e pelos Estatutos do INFARMED, I. P., e pelo respetivo Regulamento Interno, relativamente à esfera de intervenção dos seguintes direções, gabinetes, unidades e áreas de desenvolvimento organizacional:
+6 - Delegar no Vogal, Prof. [nome], com a faculdade de subdelegar, os poderes, conferidos por lei portaria ou regulamento, pela Lei Orgânica e pelos Estatutos do INFARMED, I. P., e pelo respetivo Regulamento Interno, relativamente à esfera de intervenção dos seguintes direções, gabinetes, unidades e áreas de desenvolvimento organizacional:
 
 a) Direção de Avaliação de Tecnologias de Saúde (DATS);
 
@@ -242,11 +244,11 @@ b) A assinatura da correspondência e a prática dos atos inerentes ao regular f
 
 9 - Em matéria de suplência dos membros do Conselho Diretivo, para os efeitos previstos no artigo 42.º do Código do Procedimento Administrativo e demais legislação aplicável, observar-se-á o seguinte nas situações de ausência, falta ou impedimento dos membros do Conselho Diretivo do INFARMED, I. P.:
 
-a) O Presidente, Prof. Dr. Rui dos Santos Ivo, é substituído nas suas faltas, ausências e impedimentos, pela Vice-Presidente, Prof. Doutora Raquel Maria Sousa e Silva Ascenção, e na ausência desta, pelo Vogal, Prof. Doutor Eduardo Polena Pacheco Araújo Costa;
+a) O Presidente, Prof. Dr. [nome], é substituído nas suas faltas, ausências e impedimentos, pela Vice-Presidente, Prof. [nome], e na ausência desta, pelo Vogal, Prof. [nome];
 
-b) A Vice-Presidente, Prof. Doutora Raquel Maria Sousa e Silva Ascenção é substituída nas suas faltas, ausências e impedimentos, pelo Presidente, Prof. Dr. Rui dos Santos Ivo e, na ausência deste, pelo Vogal, Prof. Doutor Eduardo Polena Pacheco Araújo Costa;
+b) A Vice-Presidente, Prof. [nome] é substituída nas suas faltas, ausências e impedimentos, pelo Presidente, Prof. Dr. [nome] e, na ausência deste, pelo Vogal, Prof. [nome];
 
-c) O Vogal, Prof. Doutor Eduardo Polena Pacheco Araújo Costa é substituído nas suas faltas, ausências e impedimentos, pelo Presidente, Prof. Dr. Rui dos Santos Ivo e, na ausência deste, pela Vice-Presidente, Prof. Doutora Raquel Maria Sousa e Silva Ascenção.
+c) O Vogal, Prof. [nome] é substituído nas suas faltas, ausências e impedimentos, pelo Presidente, Prof. Dr. [nome] e, na ausência deste, pela Vice-Presidente, Prof. [nome].
 
 10 - Sem prejuízo das respetivas competências próprias, é autorizada a subdelegação dos poderes ora delegados, nos termos suprarreferidos.
 

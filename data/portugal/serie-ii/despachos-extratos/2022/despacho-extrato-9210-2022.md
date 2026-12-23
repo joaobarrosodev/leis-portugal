@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:186724698:por
 title: Despacho (extrato) n.º 9210/2022
 short_title: null
-summary: Autorizados contratos de trabalho em funções públicas, na categoria e carreira de técnico superior, com Andreia Sofia
-  Moita Marques de Sousa, Dilar Mendes Rosado e Maria da Graça Leite Couto
+summary: Autorizados contratos de trabalho em funções públicas, na categoria e carreira de técnico superior, com [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +86,13 @@ validation:
 
 Por despachos de 31 de março de 2022 do presidente do Instituto Politécnico de Setúbal:
 
-Andreia Sofia Moita Marques de Sousa - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, na categoria e carreira de técnica superior, para exercer funções neste Instituto Politécnico, com a remuneração base de 1 632,82 (euro), situada na 4.ª posição remuneratória e nível remuneratório 23, da tabela remuneratória única, na sequência da consolidação da mobilidade interna, com efeitos a partir de 01/04/2022.
+[nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, na categoria e carreira de técnica superior, para exercer funções neste Instituto Politécnico, com a remuneração base de 1 632,82 (euro), situada na 4.ª posição remuneratória e nível remuneratório 23, da tabela remuneratória única, na sequência da consolidação da mobilidade interna, com efeitos a partir de 01/04/2022.
 
-Dilar Mendes Rosado - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, na categoria e carreira de técnica superior, para exercer funções neste Instituto Politécnico, com a remuneração base de 1 424,38 (euro), situada na 3.ª posição remuneratória e nível remuneratório 19, da tabela remuneratória única, na sequência da consolidação da mobilidade interna, com efeitos a partir de 01/04/2022.
+[nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, na categoria e carreira de técnica superior, para exercer funções neste Instituto Politécnico, com a remuneração base de 1 424,38 (euro), situada na 3.ª posição remuneratória e nível remuneratório 19, da tabela remuneratória única, na sequência da consolidação da mobilidade interna, com efeitos a partir de 01/04/2022.
 
 Por despacho de 29 de abril de 2022 da presidente do Instituto Politécnico de Setúbal:
 
-Maria da Graça Leite Couto - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, na categoria e carreira de técnica superior, para exercer funções neste Instituto Politécnico, com a remuneração base de 1 632,82 (euro), situada na 4.ª posição remuneratória e nível remuneratório 23, da tabela remuneratória única, na sequência da consolidação da mobilidade interna, com efeitos a partir de 01/05/2022.
+[nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, na categoria e carreira de técnica superior, para exercer funções neste Instituto Politécnico, com a remuneração base de 1 632,82 (euro), situada na 4.ª posição remuneratória e nível remuneratório 23, da tabela remuneratória única, na sequência da consolidação da mobilidade interna, com efeitos a partir de 01/05/2022.
 
 19 de julho de 2022. - A Administradora, Doutora Maria de Lurdes Cardina Pedro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Resolução n.º 15/2000 (2.ª série). - Pela Resolução n.º 30/SP/99, da secção pedagógica do senado, em reunião de 9 de Dezembro de 1999, foi deliberado, sob proposta do conselho pedagógico da Faculdade de Ciências desta Universidade, aprovar o Prémio Professor Moreira de Araújo, sujeito ao seguinte regulamento:
 
-Regulamento do Prémio Escolar Professor Moreira de Araújo
+Regulamento do Prémio Escolar Professor [nome]
 
-1 - O Prémio Professor Moreira de Araújo - Fundação Belmiro de Azevedo será atribuído ao aluno que conclua, com a classificação final mais elevada, a licenciatura em qualquer ramo da Física, na Faculdade de Ciências da Universidade do Porto, e que não poderá ser inferior a 16 valores.
+1 - O Prémio Professor Moreira de Araújo - Fundação [nome] será atribuído ao aluno que conclua, com a classificação final mais elevada, a licenciatura em qualquer ramo da Física, na Faculdade de Ciências da Universidade do Porto, e que não poderá ser inferior a 16 valores.
 
 2 - O montante do Prémio é de E 1000. Ao aluno contemplado será entregue um diploma justificativo da atribuição do mesmo.
 
@@ -96,7 +98,7 @@ Regulamento do Prémio Escolar Professor Moreira de Araújo
 
 A repartição do montante do Prémio não prejudicará o direito de cada um dos premiados a receber um título ou diploma justificativo da atribuição do Prémio.
 
-5 - A entrega do Prémio será feita em dia, hora e local da Universidade, a designar pelo director da Faculdade de Ciências, de acordo com a Fundação Belmiro de Azevedo.
+5 - A entrega do Prémio será feita em dia, hora e local da Universidade, a designar pelo director da Faculdade de Ciências, de acordo com a Fundação [nome].
 
 6 - À Fundação reserva-se o direito de extinguir o Prémio e, bem assim, o de modificar ou alterar o regime da sua atribuição, o seu montante e o local de entrega. É, porém, sua intenção mantê-lo durante três anos.
 

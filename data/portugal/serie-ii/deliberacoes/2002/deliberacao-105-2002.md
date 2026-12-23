@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,6 +142,6 @@ f) Estatuto editorial.
 
 4 - Nestes termos, a Alta Autoridade para a Comunicação Social, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora da Voz de Almada - Cooperativa de Radiodifusão, CRL, a favor da LUSOCANAL - Sociedade de Radiodifusão, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará, do concelho de Almada, que emite em FM, na frequência de 97,8 MHz.
 
-Esta deliberação foi aprovada por maioria, com votos a favor de Fátima Resende (relatora), Armando Torres Paulo (presidente), José Garibaldi (vice-presidente), Sebastião Lima Rego, Jorge Pegado Liz, Carlos Veiga Pereira e José Manuel Mendes e abstenção de Artur Portela.
+Esta deliberação foi aprovada por maioria, com votos a favor de [nome] (relatora), [nome] (presidente), [nome] (vice-presidente), [nome], [nome], [nome] e abstenção de [nome].
 
 16 de Janeiro de 2002. - O Presidente, Armando Torres Paulo.

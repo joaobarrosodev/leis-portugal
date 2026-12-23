@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -464,7 +466,7 @@ b) Grupo de Produtos Naturais;
 
 2 - Unidades de Serviços e de Apoio à Investigação (USAIs):
 
-Neste momento existe uma USAI que realiza trabalho nas áreas da Cromatografia e Espectrometria de Massa, Ressonância Magnética Nuclear, Microscopia Eletrónica, Técnicas de Fluorescência e de Liofilização de amostras.
+Neste momento existe uma USAI que realiza trabalho nas áreas da Cromatografia e Espectrometria de Massa, Ressonância Magnética Nuclear, Microscopia Eletrónica, Técnicas de [nome] de amostras.
 
 3 - Projetos especiais (PEs):
 

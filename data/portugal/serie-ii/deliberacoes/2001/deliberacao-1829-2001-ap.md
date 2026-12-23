@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1829/2001 - AP. - Por deliberação do conselho de administração de 14 de Setembro de 2001:
 
-Sandra Maria da Conceição Silva, enfermeira do Hospital Distrital do Montijo - autorizada a alteração do horário de regime de acumulação de funções de trinta e cinco horas semanais para dezanove horas semanais. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do Hospital Distrital do Montijo - autorizada a alteração do horário de regime de acumulação de funções de trinta e cinco horas semanais para dezanove horas semanais. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 20 de Setembro de 2001. - O Director, Alfredo Lacerda Cabral.

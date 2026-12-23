@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,7 +230,7 @@ Zona A:
 
 Parquímetro n.º 1 (com a máquina n.º 57970), encontra-se localizado na Praça 25 de Abril, em frente do edifício da Câmara Municipal, com 10 lugares para estacionamento.
 
-Parquímetro n.º 2 (com a máquina n.º 75776), encontra-se localizado na Rua António Sérgio, em frente à Florista Begónia, com 10 lugares para estacionamento.
+Parquímetro n.º 2 (com a máquina n.º 75776), encontra-se localizado na Rua António Sérgio, em frente à [nome], com 10 lugares para estacionamento.
 
 Parquímetro n.º 3 (com a máquina n.º 57972), localizado na Praça 25 de Abril, em frente da Igreja e do Café Maratona, com 20 lugares para estacionamento.
 
@@ -240,7 +242,7 @@ Parquímetro n.º 5 (com a máquina n.º 75776), localizado na Rua Dr. Leão Aze
 
 Zona C:
 
-Parquímetro n.º 6 (com a máquina n.º 57969), localizado no arruamento Sul da Praça da República, em frente da empresa Joaquim Baptista, Lda., com quatro lugares para estacionamento.
+Parquímetro n.º 6 (com a máquina n.º 57969), localizado no arruamento Sul da Praça da República, em frente da empresa [nome], Lda., com quatro lugares para estacionamento.
 
 Parquímetro n.º 7 (com a máquina n.º 58894) localizado no arruamento Norte da Praça da República, antes do parque de estacionamento da PSP, com quatro lugares para estacionamento.
 
@@ -260,7 +262,7 @@ Parquímetro n.º 12 (com a máquina n.º 75796), localizado em ambos os lados d
 
 Zona G:
 
-Parquímetro n.º 13 (com a caixa n.º 1073766), localizado na Rua Coronel Andrada Mencoça, entre os entroncamentos formados com a Rua Miguel Bombarda e a Rua e a Rua Dr. José Saudade e Silva, com 13 lugares para estacionamento.
+Parquímetro n.º 13 (com a caixa n.º [número]), localizado na Rua Coronel Andrada Mencoça, entre os entroncamentos formados com a Rua Miguel Bombarda e a Rua e a Rua Dr. José Saudade e Silva, com 13 lugares para estacionamento.
 
 Para constar se passa o presente edital e outros de integral teor, vão ser afixados nos lugares de estilo e procedesse à sua publicação no Diário da República.
 

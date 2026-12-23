@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1088525383:por
 title: Deliberação n.º 486/2026
 short_title: null
-summary: Designação da licenciada Teresa Manuela Flores Machado Veríssimo como assessora da coordenadora nacional para os
-  Comportamentos Aditivos e as Dependências.
+summary: Designação da licenciada [nome] como assessora da coordenadora nacional para os Comportamentos Aditivos e as Dependências.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Considerando que, nos termos do disposto na alínea a) do n.º 6 do artigo 5.º 
 
 Considerando que a área de assessoria ao coordenador nacional para os Comportamentos Aditivos e as Dependências, foi criada nos termos da alínea c) do artigo 8.º do Regulamento Interno do ICAD, I. P., aprovado em anexo ao [Regulamento n.º 752/2024](https://diariodarepublica.pt/dr/detalhe/regulamento/752-2024-872107053), de 16 de julho;
 
-O Conselho Diretivo deliberou, em reunião realizada em 13.03.2026, designar a licenciada, Teresa Manuela Flores Machado Veríssimo, como assessora da Coordenadora Nacional para os Comportamentos Aditivos e as Dependências, nos termos da alínea c) do artigo 8.º do Regulamento Interno do ICAD, I. P., com efeitos a partir de 01.03.2026.
+O Conselho Diretivo deliberou, em reunião realizada em 13.03.2026, designar a licenciada, [nome], como assessora da Coordenadora Nacional para os Comportamentos Aditivos e as Dependências, nos termos da alínea c) do artigo 8.º do Regulamento Interno do ICAD, I. P., com efeitos a partir de 01.03.2026.
 
 O currículo e a qualificação da trabalhadora, refletem um perfil adequado para o desempenho das funções em questão.
 

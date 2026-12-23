@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37338-1949-387298
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37338-1949-387298
+  content_url: https://files.diariodarepublica.pt/1s/1949/03/05400/01670168.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:50:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b61bc4693bd55bd05d88bda824e8cc7c975d462b5f7b549e68e5ad50245a69ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:50:09Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37338
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/03/05400/01670168.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/03/05400/01670168.pdf)
+
+O emprego judicioso de produtos maltados na indústria de panificação, autorizado em vários paises onde os problemas de higiene alimentar estão cuidadosamente regulamentados, tem trazido manifesta melhoria ao pão, tanto no aspecto como na própria qualidade, pois, além dê um apreciável aumento de volume e consequentemente uma maior esponjosidade de miolo, se traduz por maior grau de digestibilidade e maior poder de resistência ao endurecimento.
+
+O malte, pelos açúcares imediatamente fermentiscíveis e pelo poder diastásico que contém, revela a sua benéfica acção, em especial, quando empregado em massas feitas eom farinhas obtidas de cereais recentemente colhidos ou com farinhas utilizadas pouco depois de fabricadas.
+
+Entre nós, país normalmente deficitário em trigos, onde nem sempre é possivel, pelo necessário repouso, o «amadurecimento» das farinhas (formação de açúcares indispensáveis para a fermentação das massas), o emprego de produtos maltados no fabrico de pão tem particular justificação.
+
+Nestes termos, usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta o eu promulgo o seguinte:
+
+Artigo 1.º É permitido, no continente e ilhas adjacentes, o emprego de extractos de malte no fabrico do pão.
+
+§ único. A quantidade de malte no fabrico dos tipos comuns de pão não poderá exceder o correspondente a 1,3 por cento de açúcares redutores, expressos em maltose, em relação à farinha empregada.
+
+Art. 2.º São considerados extractos de malte os produtos que provenham de cereais previamente germinados e em cujo preparo não intervenham agentes químicos.
+
+Tais produtos conterão, pelo menos, 62 por cento de açúcares redutores expressos em maltose e terão um poder diastásico não inferior a 90º Lintner.
+
+Art. 3.º O acondicionamento destes produtos só poderá ser feito em recipientes de alumínio, folha-de-fiandres, ferro estanhado ou de qualquer outro material autorizado pela Inspecção-Geral dos Produtos Agrícolas e Industriais, com a capacidade máxima de 10 quilogramas, fechados com selo de garantia da genuinidade do seu conteúdo, aposto pelo fabricante, e em que se farão constar as seguintes indicações:
+
+«) Nome comercial do produto, que poderá ser registado na Repartição da Propriedade Industrial;
+
+b) Nome do fabricante e local do fabrico;
+
+c) Percentagem minima dos açúcares redutores expressos em maltose;
+
+d) Poder diastásico mínimo em graus Lintner ; e) Quantidade máxima a empregar por sacas de
+
+75 quilogramas ;
+
+?) Preço de venda ao consumidor.
+
+Art. 4.º Os processos de fabrico, a venda, a exposição à venda e a aplicação de produtos cujas caracteristicas não obedeçam ao estabelecido no artigo 2.º constituem delito de falsificação, cujo julgamento é da competência do Tribunal Colectivo dos Géneros Alimentícios.
+
+Art. 5.º O emprego de embalagens em contravenção do disposto no artigo 3.º será punido com a malta de 5005 a 5.000$, imposta pela Inspecção-Geral dos Produtos Agrícolas e Industriais.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Março de 1949. — AnTÓNIO Óscar DE FRAgoso CARMONA — António de Oliveira Salazar — Antônio Júlio de Castro Fer-

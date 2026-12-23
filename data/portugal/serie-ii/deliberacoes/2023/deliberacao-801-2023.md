@@ -4,7 +4,7 @@ id: pt:dre:220059161:por
 title: Deliberação n.º 801/2023
 short_title: null
 summary: Delegação de competências no diretor do DINÂMIA'CET - Centro de Estudos sobre a Mudança Socioeconómica e o Território,
-  Prof. Doutor Paulo Alexandre Tormenta Pinto
+  Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Deliberação n.º 801/2023
 
-1 - Nos termos do disposto no n.º 6 do artigo 34.º e no n.º 2 do artigo 60.º dos Estatutos do Iscte - Instituto Universitário de Lisboa, alterados e republicados pelo [Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), de 22 de julho de 2019, publicado no Diário da República, 2.ª série, n.º 174.º, de 11 de setembro de 2019, conjugado com o disposto no n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na redação em vigor, e nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho de Gestão do ISCTE - Instituto Universitário de Lisboa, reunido em 27 de julho de 2023, deliberou delegar no diretor do DINÂMIA'CET - Centro de Estudos sobre a Mudança Socioeconómica e o Território, Professor Doutor Paulo Alexandre Tormenta Pinto, os poderes e as competências, condicionado ao orçamento próprio e respetivas rubricas orçamentais, para a prática dos seguintes atos:
+1 - Nos termos do disposto no n.º 6 do artigo 34.º e no n.º 2 do artigo 60.º dos Estatutos do Iscte - Instituto Universitário de Lisboa, alterados e republicados pelo [Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), de 22 de julho de 2019, publicado no Diário da República, 2.ª série, n.º 174.º, de 11 de setembro de 2019, conjugado com o disposto no n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na redação em vigor, e nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho de Gestão do ISCTE - Instituto Universitário de Lisboa, reunido em 27 de julho de 2023, deliberou delegar no diretor do DINÂMIA'CET - Centro de Estudos sobre a Mudança Socioeconómica e o Território, Professor Doutor [nome], os poderes e as competências, condicionado ao orçamento próprio e respetivas rubricas orçamentais, para a prática dos seguintes atos:
 
 1.1 - Autorizar a realização e o pagamento de despesas com aquisição de bens e serviços, exceto equipamento de telecomunicações, nos termos conjugados das disposições do Código dos Contratos Públicos e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, até ao montante de 5.000,00 (euro) (cinco mil euros), acrescido de IVA à taxa Legal em vigor, por despesa, para execução de programas ou projetos de investigação, desenvolvimento e inovação, de programas de doutoramento ou de contratos de prestação de serviços.
 

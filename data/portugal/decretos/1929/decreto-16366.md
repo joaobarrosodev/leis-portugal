@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16366-1929-356484
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16366-1929-356484
+  content_url: https://files.diariodarepublica.pt/1s/1929/01/01200/01120112.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:11:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d21f4c896e62d80c080d04260fd4a267f65f7c3087f4aca4d6f6b027d298266d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:11:48Z'
+  checked_at: '2026-12-23T14:48:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16366
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01200/01120112.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01200/01120112.pdf)
+
+Considerando que não chegaram a constituir-se as Câmaras de Compensação de Lisboa e Pôrto, e que convém ao seu bom funcionamento a redução do número de estabelecimentos bancários que, segundo o decreto «n.º 12:852, as haviam do formar;
+
+Usando da faculdade que me confere o n.º 2.º do ar» tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º São reduzidos a nove e a cinco respectivamente os estabelecimentos bancários que devem constituir as Câmaras de Compensação de Lisboa e Porto, nos termos do artigo 2.º do decreto n.º 12:582, de 20 de. Dezembro de 1926. O Ministro das Finanças determinará, sob consulta do Banco de Portugal, quais os estalecimentos que, além dêste, serão os associados fundadores das referidas Câmaras.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força de lei pertencer o cumpram é façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 15 de Janeiro de 1929. — AnTÓNIO Ós-CAR DE FrAGoso CARMONA — José Vicente de Freitas — Mário de Figueiredo — Antônio de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimarães — Manuel Carlos Quintão Meireles— José Bacelar Bebiano — Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo.

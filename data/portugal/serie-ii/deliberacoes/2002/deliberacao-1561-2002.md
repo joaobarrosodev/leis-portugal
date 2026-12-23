@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 # Deliberação n.º 1561/2002
 
-Deliberação n.º 1561/2002. - No uso da faculdade conferida pelo despacho, do Secretário de Estado Adjunto do Ministro da Saúde, n.º 21 428/2002, de 23 de Agosto, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002, e ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, bem como do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, o conselho de administração do Hospital de Santa Maria delega e subdelega, com a faculdade de subdelegar, no administrador-delegado Dr. João Manuel Alves da Silveira Ribeiro a competência para a prática dos seguintes actos:
+Deliberação n.º 1561/2002. - No uso da faculdade conferida pelo despacho, do Secretário de Estado Adjunto do Ministro da Saúde, n.º 21 428/2002, de 23 de Agosto, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002, e ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, bem como do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, o conselho de administração do Hospital de Santa Maria delega e subdelega, com a faculdade de subdelegar, no administrador-delegado Dr. [nome] a competência para a prática dos seguintes actos:
 
 1 - Por delegação:
 
@@ -214,4 +216,4 @@ Deliberação n.º 1561/2002. - No uso da faculdade conferida pelo despacho, do 
 
 3 - Esta deliberação produz efeitos a 5 de Agosto de 2002, ficando ratificados por este meio todos os actos entretanto praticados no âmbito dos poderes agora delegados e subdelegados.
 
-31 de Outubro de 2002. - O Conselho de Administração: F. Coelho Rosa, presidente. - João Silveira Ribeiro, administrador-delegado. - J. A. Correia da Cunha, director clínico.
+31 de Outubro de 2002. - O Conselho de Administração: F. Coelho Rosa, presidente. - João Silveira Ribeiro, administrador-delegado. - [nome], director clínico.

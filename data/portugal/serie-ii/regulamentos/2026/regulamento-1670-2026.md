@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -913,7 +915,7 @@ Custos com utilidades
 
 5 - Proporcionalidade. A percentagem de 5 % corresponde a uma fração reduzida da receita bruta, que não compromete a viabilidade da exploração nem o objetivo de promoção da mobilidade elétrica.
 
-6 - Quantificação. O benefício auferido pelo titular resulta da exploração, em exclusivo, de uma parcela do domínio público municipal. Considerando uma receita média de carregamento de 0,50 €/kWh (sem IVA), a taxa de 5 % corresponde a 0,025 €/kWh, pelo que só igualaria a margem de exploração se o custo médio da energia fornecida fosse de 0,475 €/kWh. O preço médio acumulado do mercado diário em Portugal em 2026 é de cerca de 0,083 €/kWh e o preço médio de outubro de 2026 de cerca de 0,165 €/kWh (fonte: OMIE/REN Data Hub, consultado em 29 de outubro de 2026), valores que, mesmo acrescidos das tarifas de acesso às redes e de outros encargos, ficam substancialmente abaixo daquele limite. A taxa representa assim uma fração reduzida do benefício auferido, em conformidade com o n.º 1 do artigo 4.º do RGTAL.
+6 - Quantificação. O benefício auferido pelo titular resulta da exploração, em exclusivo, de uma parcela do domínio público municipal. Considerando uma receita média de carregamento de 0,50 €/kWh (sem IVA), a taxa de 5 % corresponde a 0,025 €/kWh, pelo que só igualaria a margem de exploração se o custo médio da energia fornecida fosse de 0,475 €/kWh. O preço médio acumulado do mercado diário em Portugal em 2026 é de cerca de 0,083 €/kWh e o preço médio de outubro de 2026 de cerca de 0,165 €/kWh (fonte: OMIE/[nome], consultado em 29 de outubro de 2026), valores que, mesmo acrescidos das tarifas de acesso às redes e de outros encargos, ficam substancialmente abaixo daquele limite. A taxa representa assim uma fração reduzida do benefício auferido, em conformidade com o n.º 1 do artigo 4.º do RGTAL.
 
 QUADRO III
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1263/2006
 
-Nos termos do disposto nos artigos 2.º, 7.º, 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e na sequência do provimento concursal aberto nos termos legalmente estabelecidos, por despacho do presidente do Instituto Politécnico de Lisboa de 24 de Fevereiro de 2006, foi nomeada em regime de comissão de serviço chefe de divisão na área de serviços académicos (cargo de direcção intermédia) a técnica superior de 1.ª classe Maria das Dores Gomes Delgado Marques, cuja nota curricular se anexa.
+Nos termos do disposto nos artigos 2.º, 7.º, 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e na sequência do provimento concursal aberto nos termos legalmente estabelecidos, por despacho do presidente do Instituto Politécnico de Lisboa de 24 de Fevereiro de 2006, foi nomeada em regime de comissão de serviço chefe de divisão na área de serviços académicos (cargo de direcção intermédia) a técnica superior de 1.ª classe [nome], cuja nota curricular se anexa.
 
 A presente nomeação acolhe a proposta do júri na acta n.º 2, que conclui que a candidata, face ao currículo e às características manifestadas na entrevista pública, foi a que reuniu melhores condições para ser nomeada.
 
@@ -98,54 +100,6 @@ A presente nomeação produz efeitos desde 19 de Julho de 2006.
 
 22 de Agosto de 2006. - O Vice-Presidente, Fernando Otero.
 
-Nota curricular de Maria das Dores Gomes Delgado Marques
+Nota curricular de [nome]
 
-Habilitações literárias:
-
-Licenciatura em Engenharia Química Industrial (ISEL, média final de 13 valores);
-
-Curso de estudos superiores especializados em Engenharia Química Industrial (ISEL, média final de 14 valores);
-
-Bacharelato em Engenharia Química (ISEL, média final de 13 valores).
-
-Experiência profissional:
-
-Coordenadora dos seguintes gabinetes do Instituto Superior de Engenharia de Lisboa:
-
-Gabinete de Informação e Imagem;
-
-Gabinete de Auto-Avaliação e Estatística;
-
-Gabinete de Relações Internacionais;
-
-Coordenação do pessoal técnico e administrativo adstrito aos gabinetes;
-
-Assessoria ao conselho directivo da escola em todo o tipo de actividades que estejam no campo de actuação dos gabinetes;
-
-Organização, promoção e realização de diversas acções de formação e informação a funcionários docentes e não docentes da escola;
-
-Elaboração de diversos documentos/publicações:
-
-Guia do aluno, com toda a informação sobre o ISEL, os cursos ministrados, as normas e regulamentos de avaliação de conhecimentos, inscrição, frequência e transição de ano dos alunos, bolsas de estudo, legislação pertinente, etc.;
-
-Relatório com dados estatísticos referentes ao corpo discente, docente e não docente do ISEL;
-
-Relatório com informação estatística de alunos do programa DIMAS 6, para o Ministério da Ciência, Tecnologia e Ensino Superior;
-
-Relatórios e planos de actividade da instituição;
-
-Manual de acolhimento para os novos funcionários da instituição;
-
-Guia informativo com procedimentos para as inscrições e matrículas;
-
-Impressos e formulários para as inscrições e matrículas;
-
-Assegurar, em pareceria com a repartição e serviços académicos, o correcto funcionamento das inscrições e matrículas, estabelecendo os procedimentos necessários, garantindo nesses períodos a existência dos meios adequados e de toda a documentação indispensável;
-
-Prestar informações sobre as condições de ingresso e frequência dos alunos nos cursos ministrados no Instituto, preparando os elementos necessários para responder às solicitações;
-
-Desenvolver junto dos alunos do ensino secundário acções de promoção e divulgação do ISEL e seus cursos;
-
-Promover, em cooperação com o conselho pedagógico, o projecto de avaliação pedagógica, que visa a avaliação ou diagnóstico da qualidade pedagógica do ensino ministrado no Instituto, através do levantamento e diagnóstico dos indicadores de qualidade associados ao ensino e às práticas pedagógicas dos docentes, junto dos alunos;
-
-Garantir a interligação entre o ISEL e instituições da União Europeia no domínio da promoção e coordenação de programas que envolvam professores, investigadores, estudantes e funcionários.
+[…]

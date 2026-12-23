@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Portaria n.º 1018/2003 (2.ª série). - Por portaria do CEME de 17 de Julho de 2003, em regime de substituição, foi graduado no posto de alferes, nos termos do artigo 69.º do EMFAR, conjugado com o n.º 23 da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, o seguinte militar:
 
-ASPOF GRAD FARM 08176795, Eduardo Esperança de Carvalho.
+[nome] [número], [nome].
 
 Conta a graduação no posto de alferes desde 19 de Maio de 2003, data a partir da qual tem direito aos vencimentos de alferes em RC.
 

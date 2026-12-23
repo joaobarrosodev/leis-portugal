@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1498/2000 - AP
 
-Deliberação n.º 1498/2000 - AP. - Por deliberação de 31 de Maio de 2000 do conselho de administração da ARS de Lisboa e Vale do Tejo e na sequência dos pareceres favoráveis das instituições envolvidas, foi autorizada a permuta das assistentes administrativas Paula Alexandra Reis Miguel Casanova do Carmo e Maria José dos Santos Silva Batista, dos quadros de pessoal do Hospital do Montijo e Hospital de Garcia de Orta, respectivamente, com efeitos a partir de 5 de Junho de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1498/2000 - AP. - Por deliberação de 31 de Maio de 2000 do conselho de administração da ARS de Lisboa e Vale do Tejo e na sequência dos pareceres favoráveis das instituições envolvidas, foi autorizada a permuta das assistentes administrativas [nome], dos quadros de pessoal do Hospital do Montijo e Hospital de Garcia de Orta, respectivamente, com efeitos a partir de 5 de Junho de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 20 de Julho de 2000. - A Administradora-Delegada, Ana Maria Nunes.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -275,7 +277,7 @@ Tabela de tarifas e preços dos serviços do Município de Alpiarça
 |  | i) Pela primeira | 3,00 |
 |  | ii) Por cada página além da primeira | 0,02 |
 |  | 2 - No caso de fotocópias a cores, acrescem 50 % aos valores das taxas previstas nos números anteriores |  |
-|  | 3 - Fotocópias realizadas na Biblioteca, quando solicitadas por alunos do Agrupamento José Relvas têm uma redução de 50 % |  |
+|  | 3 - Fotocópias realizadas na Biblioteca, quando solicitadas por alunos do Agrupamento [nome] têm uma redução de 50 % |  |
 | 2.º | Impressões em papel de documentos administrativos em suporte digital |  |
 |  | 1 - Para A4, |  |
 |  | a) Pela primeira | 2,00 |
@@ -284,7 +286,7 @@ Tabela de tarifas e preços dos serviços do Município de Alpiarça
 |  | a) Pela primeira | 3,00 |
 |  | b) Por cada página além da primeira | 0,02 |
 |  | 3 - No caso de impressões a cores, acrescem 50 % aos valores das taxas previstas nos números anteriores. |  |
-|  | 4 - Fotocópias realizadas na Biblioteca, quando solicitadas por alunos do Agrupamento José Relvas têm uma redução de 50 % |  |
+|  | 4 - Fotocópias realizadas na Biblioteca, quando solicitadas por alunos do Agrupamento [nome] têm uma redução de 50 % |  |
 | 3.º | Reprodução de documentos (por outros processos que não fotocópias) |  |
 |  | O fornecimento de cópias em outros formatos que não em papel normal será fornecido mediante pedido de orçamento |  |
 |  | 1 - Pedido de orçamento | 5,00 |
@@ -430,7 +432,7 @@ Tabela de tarifas e preços dos serviços do Município de Alpiarça
 |  | ii) Cadeira | 2,00 |
 |  | 6 - Venda de produtos aos utilizadores |  |
 |  | a) Fraldas | 2,00 |
-| 20.º | Estádio municipal e Pista de Ciclismo (Estádio Municipal Dr. Raúl José das Neves), por hora ou fração |  |
+| 20.º | Estádio municipal e Pista de Ciclismo (Estádio Municipal Dr. Raúl [nome]), por hora ou fração |  |
 |  | 1 - Competições com entradas pagas | 80,00 |
 |  | 2 - Competições sem entradas pagas | 57,00 |
 |  | 3 - Escolas, empresas e instituiçoes, por cada equipa | 34,00 |
@@ -460,8 +462,8 @@ Tabela de tarifas e preços dos serviços do Município de Alpiarça
 |  | 1 - Canoas (2 lugares), por hora ou fração | 3,00 |
 | 24.º | Cartão “Livre Trânsito Desportivo” |  |
 |  | Cartão de Acesso individual a todas as instalações desportivas todas as instalações desportivas (12 frações) | 25,00 |
-|  | SECÇÃO IIIPAVILHÃO MIGUEL JORDAN |  |
-| 25.º | Utilização do pavilhão Miguel Jordan, por hora ou fração |  |
+|  | SECÇÃO [nome] |  |
+| 25.º | Utilização do pavilhão [nome], por hora ou fração |  |
 |  | 1 - Em dias úteis | 20,00 |
 |  | 2 - Aos sábados, domingos e feriados | 30,00 |
 |  | SECÇÃO IVQUINTA DOS PATUDOS - RESERVA NATURAL DO CAVALO SORRAIA, RESERVA NATURAL LOCAL DO PAUL DA GOUXA E ESTAÇÕES ARQUEOLÓGICAS |  |
@@ -501,9 +503,9 @@ Tabela de tarifas e preços dos serviços do Município de Alpiarça
 |  | 20 - Visita Temática ao Paul da Gouxa, por pessoa, mínimo de 10 pessoas | 5,00 |
 |  | 21 - Profissionais (jornalistas, fotografos e outras áreas relacionadas) | 15,00 |
 |  | Notas:a) A reserva/aluguer de espaços no parque de merendas deve será efectuada mediante pedido de orçamentob) Varia de acordo com o tipo de provas |  |
-|  | SECÇÃO VBIBLIOTECA MUNICIPAL (B.M.) DR. HERMINIO DUARTE PACIÊNCIA |  |
-| 27.º | Biblioteca Municipal (B.M.) Dr. Herminio Duarte Paciência |  |
-|  | 1 - Utilização do Auditório Mário Feliciano, por hora ou fração |  |
+|  | SECÇÃO VBIBLIOTECA MUNICIPAL (B.M.) DR. [nome] |  |
+| 27.º | Biblioteca Municipal (B.M.) Dr. [nome] |  |
+|  | 1 - Utilização do Auditório [nome], por hora ou fração |  |
 |  | a) Utilização no período de funcionamento da B.M. |  |
 |  | i) Estabelecimentos de Ensino, IPSS, Instituições recreativas, desportivas e culturais do Munícipio, sem fins lucrativos | Isento |
 |  | ii) Entidades Privadas, Instituições não concelhias e Particulares, | 10,00 |
@@ -535,7 +537,7 @@ Tabela de tarifas e preços dos serviços do Município de Alpiarça
 |  | 21 - Saleiro Flor - Vistalegre | 35,00 |
 |  | 22 - Prato Retangular - Vistalegre | 32,50 |
 |  | 23 - O filho da República - Livro | 10,00 |
-|  | 24 - Fotobiografia José Relvas - Livro | 38,50 |
+|  | 24 - [nome] - Livro | 38,50 |
 |  | 25 - Alpiarça, um concelho da república - livro | 13,00 |
 |  | 26 - Fragmentos da Eternidade - Livro/catálogo | 12,50 |
 |  | 27 - Filhos do Sol, Filhos da Lua - Livro/catálogo | 17,50 |

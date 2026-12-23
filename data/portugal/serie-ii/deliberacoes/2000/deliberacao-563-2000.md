@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 563/2000
 
-Deliberação n.º 563/2000. - 1 - Considerando a necessidade de imprimir maior celeridade e eficácia às decisões administrativas com base num sistema de desconcentração de poderes e no uso da faculdade que a lei confere, o conselho administrativo da Direcção-Geral das Florestas subdelega no director de Serviços de Administração, Dr. Pedro Marques Alves Lecercle Sirvoicar, a competência para a prática dos seguintes actos de administração corrente:
+Deliberação n.º 563/2000. - 1 - Considerando a necessidade de imprimir maior celeridade e eficácia às decisões administrativas com base num sistema de desconcentração de poderes e no uso da faculdade que a lei confere, o conselho administrativo da Direcção-Geral das Florestas subdelega no director de Serviços de Administração, Dr. [nome], a competência para a prática dos seguintes actos de administração corrente:
 
 1.1 - Autorizar despesas com locação e aquisição de bens e serviços, a que se refere a alínea c) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, conjugado com o n.º 3 do artigo 28.º do mesmo diploma, até ao limite de 5000 contos;
 
@@ -100,4 +102,4 @@ Deliberação n.º 563/2000. - 1 - Considerando a necessidade de imprimir maior 
 
 2 - O presente despacho ratifica os actos praticados desde 28 de Outubro de 1999, inclusive, pelo supracitado dirigente.
 
-11 de Abril de 2000. - Pelo Conselho Administrativo: Carlos José Egreja Morais - Maria Teresa Franco Alves da Silva - Pedro Marques Alves Lecercle Sirvoicar - António José Figueiredo Leite.
+11 de Abril de 2000. - Pelo Conselho Administrativo: [nome] - [nome] - [nome] - [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1097/2004
 
-Deliberação n.º 1097/2004. - Por deliberação do conselho de administração de 5 de Agosto de 2004, foi homologada a classificação atribuída pelo júri de avaliação final do internato complementar de anestesiologia atribuída à Dr.ª Maria de Fátima Moreira Simões Correia de Oliveira, de 19,20 valores.
+Deliberação n.º 1097/2004. - Por deliberação do conselho de administração de 5 de Agosto de 2004, foi homologada a classificação atribuída pelo júri de avaliação final do internato complementar de anestesiologia atribuída à Dr.ª [nome], de 19,20 valores.
 
 As provas tiveram lugar na época de avaliação de Julho de 2004.
 

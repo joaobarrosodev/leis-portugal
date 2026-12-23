@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27758-1937-426365
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27758-1937-426365
+  content_url: https://files.diariodarepublica.pt/1s/1937/06/13700/05760576.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:25:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 37f89ed8dcd4ba4d300c46400e739e765c32f8d64d93f99049e710db08c1284e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,62 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:25:35Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27758
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/06/13700/05760576.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/06/13700/05760576.pdf)
+
+Atendendo ao que propôs a comissão nomeada por portaria de 15 de Abril de 1937 para estudo do regulamento da lei do condicionamento industrial, ouvido o Conselho Superior da Indústria;
+
+Usando da faculdade conferida pelas bases mI e Iv da lei n.º 1:956, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Emquanto não fôr publicada a relação das indústrias ou modalidades industriais a que se refere a base 11 da lei n.º 1:956, consideram-se, desde a publicação do presente decreto, isentas das obrigações do condicionamento industrial as seguintes modalidades industriais, que ficam no entanto sujeitas a toda a outra legislação sôbre instalações industriais ou fabris: .
+
+1) Todas e quaisquer oficinas manuais, sem emprêgo de máquinas ou fornos de fundição de metais, excluindo as sujeitas à disciplina de organismos corporativos;
+
+2) Oficinas de alfaiate, modistas, sapateiros e roupa branca;
+
+3) Fábricas de botões, fivelas e acessórios do vestuário;
+
+4) Fabrico de alpercatas, não incluindo o fabrico” de sola de borracha;
+
+5) Oficinas de encadernação e cartonagem ;
+
+6) Fábricas de refrigerantes;
+
+7) Pastelarias e confeitarias;
+
+8) Garages sem oficinas, além das previstas na alínea 1);
+
+9) Estações de serviço para automóveis;
+
+10) Depósitos de líquidos inflamáveis até 10:000 1itros;
+
+11) Fabricas de telha e tejolo sem emprêgo de fórça motriz é com capacidade total de fornos não superior a 10 metros cúbicos;
+
+12) Fornos de cal sem emprêgo de fôrça motriz; 13) Olarias manuais;
+
+14) Oficinas de vulcanização de pneus, excluindo a recauchutagem ;
+
+15) Torrefacções e moagens de café, salvo as industriais;
+
+16) Oficinas de derretimento de sebo;
+
+17) Oficinas de moagem de sal.
+
+Pablique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 15 de Junho de 1937. — AntóxIO Oscar DE FRAGOsO CARMONA — Antónto de Oliveira Salazar — Pedro Teotónio Pereira.

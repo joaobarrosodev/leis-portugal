@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,9 +206,9 @@ Câmara Municipal de Sernancelhe
 
 3640-240 Sernancelhe
 
-Telefone: 254 598 300
+Telefone: [número]
 
-Telemóvel: 968 992 073/4
+Telemóvel: [número]/4
 
 Email: geral@cm-sernancelhe.pt e sasc@cm-sernancelhe.pt
 

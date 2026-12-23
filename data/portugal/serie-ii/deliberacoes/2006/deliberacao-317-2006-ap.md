@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 317/2006 - AP. - Por deliberação de 12 de Janeiro de 2006 da comissão instaladora do Hospital do Litoral Alentejano:
 
-Maria Dulce Félix Cândido Lopes, assistente administrativa principal do quadro de pessoal do Hospital do Conde do Bracial, em comissão de serviço extraordinária no Hospital do Litoral Alentejano - autorizado o regresso de licença sem vencimento de longa duração, com efeitos a partir de 2 de Fevereiro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa principal do quadro de pessoal do Hospital do Conde do Bracial, em comissão de serviço extraordinária no Hospital do Litoral Alentejano - autorizado o regresso de licença sem vencimento de longa duração, com efeitos a partir de 2 de Fevereiro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Janeiro de 2006. - O Presidente da Comissão Instaladora, Luís Duarte.

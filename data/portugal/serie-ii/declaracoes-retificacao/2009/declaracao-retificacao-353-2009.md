@@ -4,7 +4,7 @@ id: pt:dre:3571450:por
 title: Declaração de Rectificação n.º 353/2009
 short_title: null
 summary: Rectificação do aviso n.º 251/2009, publicado no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2009 -
-  reclassificação profissional de Maria de Lurdes Santos Vaz Escoto
+  reclassificação profissional de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,15 +87,15 @@ validation:
 
 Declaração de rectificação n.º 353/2009
 
-Rectificação do aviso n.º 251/2009, publicado no Diário da República, 2.ª série, n.º 3 de 06 de Janeiro de 2009 reclassificação profissional de Maria de Lurdes Santos Vaz Escoto. - Para os devidos efeitos informa-se que, por lapso, o aviso mencionado em epígrafe saiu com inexactidão;
+Rectificação do aviso n.º 251/2009, publicado no Diário da República, 2.ª série, n.º 3 de 06 de Janeiro de 2009 reclassificação profissional de [nome]. - Para os devidos efeitos informa-se que, por lapso, o aviso mencionado em epígrafe saiu com inexactidão;
 
 Assim onde se lê:
 
-"...por despacho superior de 12 de Dezembro de 2008, o funcionário Rodrigo Carlos Francisco Coelho, com a categoria de Técnico de 2.ª classe..."
+"...por despacho superior de 12 de Dezembro de 2008, o funcionário [nome], com a categoria de Técnico de 2.ª classe..."
 
 Deve ler-se:
 
-"...por despacho superior de 16 de Dezembro, a funcionária Maria de Lurdes Santos Vaz Escoto, com a categoria de Assistente Administrativo..."
+"...por despacho superior de 16 de Dezembro, a funcionária [nome], com a categoria de Assistente Administrativo..."
 
 E onde se lê:
 
@@ -103,6 +105,6 @@ Deve ler-se:
 
 "...Técnico Superior de Gestão de 2.ª classe..."
 
-6 de Janeiro de 2009. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora de Departamento, Cristina Silva.
+6 de Janeiro de 2009. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora de Departamento, [nome].
 
 301218583

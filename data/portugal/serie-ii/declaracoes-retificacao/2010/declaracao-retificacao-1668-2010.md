@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Declaração de rectificação n.º 1668/2010
 
 Por ter saído com inexactidão o aviso n.º 15718/2010, respeitante procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego público por tempo indeterminado, para o preenchimento de 15 postos de trabalho de assistente técnico, no âmbito regional do mapa de pessoal da ARS de Lisboa e Vale do Tejo, I. P., publicado no Diário da República, 2.ª série, n.º 152, de 6 de Agosto de 2010, rectifica-se que onde se lê «Perfil de competências - experiência profissional comprovada no contexto dos serviços que integram o serviço para o qual é aberto o presente procedimento, no mínimo de três anos, que tenha permitido adquirir conhecimentos nas matérias relacionadas com as actividades a desenvolver.» deve ler-se «Perfil de competências - experiência profissional comprovada no contexto dos serviços que integram o serviço para o qual é aberto o presente procedimento, no mínimo de dois anos, que tenha permitido adquirir conhecimentos nas matérias relacionadas com as actividades a desenvolver.»
 
-Onde se lê «2.º Vogal suplente: Manuela Conceição Rodrigues, assistente técnica, ARSLVT, I. P./UGRH.» deve ler-se «2.º Vogal suplente: Maria Manuela Salema Rodrigues, assistente técnica, ARSLVT, I. P./UGRH.»
+Onde se lê «2.º Vogal suplente: [nome], assistente técnica, ARSLVT, I. P./UGRH.» deve ler-se «2.º Vogal suplente: [nome], assistente técnica, ARSLVT, I. P./UGRH.»
 
 Face ao que antecede, o prazo de abertura do procedimento concursal a que respeita a presente declaração rectificativa começa a contar no dia seguinte à sua publicação.
 

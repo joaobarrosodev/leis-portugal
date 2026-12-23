@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 A ENSIGAIA - Educação e Formação, Sociedade Unipessoal, Lda., entidade instituidora do Instituto Politécnico de Gestão e Tecnologia (ISLA), cuja criação foi autorizada ao abrigo da [Portaria n.º 791/89](https://diariodarepublica.pt/dr/detalhe/portaria/791-1989-547234), publicada no Diário da República, 1.ª série, n.º 207, de 8 de setembro de 1989, e reconhecido de interesse público como instituto superior politécnico, pelo [Decreto-Lei n.º 147/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2013-502871), de 22 de outubro, com estatutos publicados na Portaria n.º 28/2014, de 4 de fevereiro, procede, nos termos do n.º 1 do artigo 10.º, do n.º 2 do artigo 11.º e do n.º 3 do artigo 24.º do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, à alteração do regulamento n.º 358/2014, de 8 de agosto, dos cursos técnicos superiores profissionais.
 
-7 de outubro de 2014. - O Gerente, Manuel de Almeida Damásio.
+7 de outubro de 2014. - O Gerente, [nome].
 
 Regulamento dos Cursos Técnicos Superiores Profissionais
 

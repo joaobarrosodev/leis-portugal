@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1570/2003. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 22 de Setembro de 2003:
 
-Dr. Lino José Baptista Rodrigues Ribeiro, juiz desembargador, além do quadro, na Secção de Contencioso Administrativo do Tribunal Central Administrativo - colocado na vaga entretanto ocorrida na referida Secção e Tribunal.
+Dr. [nome], juiz desembargador, além do quadro, na Secção de Contencioso Administrativo do Tribunal Central Administrativo - colocado na vaga entretanto ocorrida na referida Secção e Tribunal.
 
 25 de Setembro de 2003. - O Presidente, Manuel Fernando dos Santos Serra.

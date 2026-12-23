@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ A referida tabela entrará em vigor cinco dias após a publicação deste edital
 
 E para constar se passou o presente edital e outros de igual teor, que vão ser afixados nos lugares de estilo, Câmara Municipal e sedes das juntas de freguesia, e publicado nos diversos jornais regionais do concelho de Ovar e no Jornal de Notícias.
 
-E eu, Eduardo Manuel Ramos Teixeira, director do Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], director do Departamento Administrativo e Financeiro, o subscrevi.
 
 20 de Dezembro de 2005. - O Presidente da Câmara, Manuel Alves de Oliveira.

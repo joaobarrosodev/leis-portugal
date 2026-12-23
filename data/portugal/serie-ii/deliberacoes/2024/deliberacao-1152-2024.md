@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:886310107:por
 title: Deliberação n.º 1152/2024
 short_title: null
-summary: Criação da equipa de Projeto de Gestão de Obras Estratégicas do PRR e designação do chefe da equipa de projeto, Daniel
-  da Silva Monteiro.
+summary: Criação da equipa de Projeto de Gestão de Obras Estratégicas do PRR e designação do chefe da equipa de projeto, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +110,7 @@ Considerando:
 
 O Conselho Diretivo, após audição do Conselho de Administração, na sua reunião de 29 de fevereiro, nos termos do disposto no n.º 5 do artigo 2.º dos Estatutos do IEFP, I. P., na atual redação, deliberou criar a Equipa de Projeto com o objeto, duração e recursos humanos, constante do anexo que faz parte integrante da presente deliberação.
 
-Tendo em conta o disposto na alínea b), do n.º 5, do artigo 2.º, conjugada com o n.º 2 do artigo 3.º, dos Estatutos do IEFP, I. P., e ao abrigo do n.º 10 do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de janeiro, por remissão do artigo 33.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, ambos na sua última redação, o Conselho Diretivo deliberou ainda nomear Daniel da Silva Monteiro, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, como Chefe de Projeto da Equipa de Projeto de Gestão de Obras Estratégicas do PRR, equiparado, para efeitos remuneratórios, a diretor de serviços.
+Tendo em conta o disposto na alínea b), do n.º 5, do artigo 2.º, conjugada com o n.º 2 do artigo 3.º, dos Estatutos do IEFP, I. P., e ao abrigo do n.º 10 do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de janeiro, por remissão do artigo 33.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, ambos na sua última redação, o Conselho Diretivo deliberou ainda nomear [nome], que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, como Chefe de Projeto da Equipa de Projeto de Gestão de Obras Estratégicas do PRR, equiparado, para efeitos remuneratórios, a diretor de serviços.
 
 Mais deliberou que a Equipa de Projeto de Gestão de Obras Estratégicas do PRR fica na dependência do Conselho Diretivo.
 
@@ -145,15 +146,15 @@ Até ao encerramento do PRR.
 
 Dotação de referência: 1 Chefe de Projeto e 4 Técnicos Superiores;
 
-Chefe de projeto: Daniel da Silva Monteiro, equiparado a Diretor de Serviços para efeitos remuneratórios, de acordo com a alínea b) do n.º 5 do artigo 2.º da Portaria n.º 319/2012, de 12 de outubro, que aprovou os Estatutos do IEFP, I. P.
+Chefe de projeto: [nome], equiparado a Diretor de Serviços para efeitos remuneratórios, de acordo com a alínea b) do n.º 5 do artigo 2.º da Portaria n.º 319/2012, de 12 de outubro, que aprovou os Estatutos do IEFP, I. P.
 
 5 - Nota Curricular do Chefe de Projeto
 
 1 - Dados pessoais:
 
-Nome: Daniel da Silva Monteiro
+Nome: [nome]
 
-Data de nascimento: 25 de maio de 1982.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -167,7 +168,7 @@ Técnico Superior - Instituto Português do Desporto e Juventude (2017/2024) Ges
 
 Desenvolvimento e Monitorização de Programas e Projetos de Desenvolvimento Desportivo e Social - Jamor para Todos (2020/2024)
 
-Coordenação e Implementação de Projetos Nacionais e Internacionais como Semana Europeia do Desporto, Jogos Mundiais de Desporto para Todos TAFISA 2021, European School Sports Day, Programa Nacional de Desporto para Todos, Orçamento Participativo Portugal, Orçamento Participativo Jovem, Escola a Tempo Inteiro, entre outros (2017/2020).
+Coordenação e Implementação de Projetos Nacionais e Internacionais como Semana Europeia do Desporto, Jogos Mundiais de Desporto para Todos TAFISA 2021, European School [nome], Programa Nacional de Desporto para Todos, Orçamento Participativo Portugal, Orçamento Participativo Jovem, Escola a Tempo Inteiro, entre outros (2017/2020).
 
 Implementação, Gestão e Reporte de Projetos Cofinanciados pela União Europeia Erasmus + (2017/2024).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,45 +88,45 @@ Declaração de rectificação n.º 2418/2009
 
 Por ter saído com inexactidão o edital n.º 949/2009, publicado no Diário da República, 2.ª série, n.º 172, de 4 de Setembro de 2009, referente à constituição do júri do concurso de provas públicas para professor coordenador, área científica de Engenharia Electrotécnica, referência ISE/D/6/2009, rectifica-se que onde se lê:
 
-«Presidente - José de Freitas Santos, professor coordenador e vice-presidente do Instituto Politécnico do Porto, por delegação de competências, que poderá subdelegar, nos termos da lei.
+«Presidente - [nome], professor coordenador e vice-presidente do Instituto Politécnico do Porto, por delegação de competências, que poderá subdelegar, nos termos da lei.
 
 Vogais:
 
-Alexandre Manuel Moutela Nunes da Mota, professor associado do Departamento de Electrónica, Telecomunicações e Informática da Universidade de Aveiro;
+[nome], professor associado do Departamento de Electrónica, Telecomunicações e Informática da Universidade de Aveiro;
 
-José Alberto Gouveia Fonseca, professor associado do Departamento de Electrónica, Telecomunicações e Informática da Universidade de Aveiro;
+[nome], professor associado do Departamento de Electrónica, Telecomunicações e Informática da Universidade de Aveiro;
 
-Helena Maria Santos Geirinhas Ramos, professor associado do Departamento de Engenharia Electrotécnica e de Computadores do Instituto Superior Técnico;
+[nome], professor associado do Departamento de Engenharia Electrotécnica e de Computadores do Instituto Superior Técnico;
 
-José Carlos Lourenço Quadrado, professor coordenador do Instituto Superior de Engenharia de Lisboa;
+[nome], professor coordenador do Instituto Superior de Engenharia de Lisboa;
 
-José Miguel Costa Dias Pereira, professor coordenador do Departamento de Sistemas e Informática da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal.»
+[nome], professor coordenador do Departamento de Sistemas e Informática da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal.»
 
 deve ler-se:
 
-«Presidente - José de Freitas Santos, professor coordenador e vice-presidente do Instituto Politécnico do Porto, por delegação de competências, que poderá subdelegar, nos termos da lei.
+«Presidente - [nome], professor coordenador e vice-presidente do Instituto Politécnico do Porto, por delegação de competências, que poderá subdelegar, nos termos da lei.
 
 Vogais:
 
-Alexandre Manuel Moutela Nunes da Mota, professor associado do Departamento de Electrónica, Telecomunicações e Informática da Universidade de Aveiro;
+[nome], professor associado do Departamento de Electrónica, Telecomunicações e Informática da Universidade de Aveiro;
 
-José Alberto Gouveia Fonseca, professor associado do Departamento de Electrónica, Telecomunicações e Informática da Universidade de Aveiro;
+[nome], professor associado do Departamento de Electrónica, Telecomunicações e Informática da Universidade de Aveiro;
 
-Helena Maria Santos Geirinhas Ramos, professora associada do Departamento de Engenharia Electrotécnica e de Computadores do Instituto Superior Técnico;
+[nome], professora associada do Departamento de Engenharia Electrotécnica e de Computadores do Instituto Superior Técnico;
 
-José Carlos Lourenço Quadrado, professor coordenador do Instituto Superior de Engenharia de Lisboa;
+[nome], professor coordenador do Instituto Superior de Engenharia de Lisboa;
 
-José Miguel Costa Dias Pereira, professor coordenador do Departamento de Sistemas e Informática da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal;
+[nome], professor coordenador do Departamento de Sistemas e Informática da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal;
 
-José António Tenreiro Machado, professor coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto;
+[nome], professor coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto;
 
-Zita Maria Almeida Vale, professor coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto;
+[nome], professor coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto;
 
-Alexandra Maria Soares Ferreira Galhano, coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto;
+[nome], coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto;
 
-Custódio João Pais Dias, coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.
+[nome], coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.
 
-Vogal suplente - José António Beleza Carvalho, Coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.»
+Vogal suplente - [nome], Coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.»
 
 16 de Setembro de 2009. - O Vice-Presidente, José de Freitas Santos.
 

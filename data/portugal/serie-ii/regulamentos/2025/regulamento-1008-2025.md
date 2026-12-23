@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ O Museu de Fafe possui coleções heterogéneas relacionadas com o património c
 
 1 - O Museu de Fafe assume por esta denominação o conjunto constituído por polos museológicos criados ou que venham a ser criados na dependência do seu quadro administrativo ou que lhe estão funcionalmente ligados por mecanismos protocolares ou contratuais.
 
-2 - É um Museu sustentado numa rede descentralizada e distribuída pelo concelho de Fafe, que integra os seguintes espaços museológicos: Povoado Castrejo de Santo Ovídio, Museu das Migrações e das Comunidades, Estação Memória - museu interpretativo, Museu da Imprensa de Fafe, Museu da Educação (S. Martinho de Silvares), Museu da Palha - Centro de Etnotecnologia e Design (Golães), Museu Hidroelétrico de Santa Rita (Fornelos), Museu do Moinho e do Povo de Aboim, Museu da Casca de Carvalho (Aboim), Engenho de Recovelas (Ribeiros), FunLab Planet Savers - Luílhas (Monte/Queimadela), Museu do Rali.
+2 - É um Museu sustentado numa rede descentralizada e distribuída pelo concelho de Fafe, que integra os seguintes espaços museológicos: Povoado Castrejo de Santo Ovídio, Museu das Migrações e das Comunidades, Estação Memória - museu interpretativo, Museu da Imprensa de Fafe, Museu da Educação (S. Martinho de Silvares), Museu da Palha - Centro de Etnotecnologia e Design (Golães), Museu Hidroelétrico de Santa Rita (Fornelos), Museu do Moinho e do Povo [nome], Museu da Casca de Carvalho (Aboim), Engenho de Recovelas (Ribeiros), [nome] - Luílhas (Monte/Queimadela), Museu do Rali.
 
 ###### Artigo 4.º — Missão, Visão e Vocação do Museu
 

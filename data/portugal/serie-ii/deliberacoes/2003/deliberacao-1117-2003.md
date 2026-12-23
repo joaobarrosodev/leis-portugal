@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,10 +102,10 @@ validation:
 
 Deliberação n.º 1117/2003. - Por deliberação de 14 de Julho de 2003 do conselho de administração deste Hospital:
 
-Henriqueta Maria Miranda de Almeida Cunha Pinto Ferreira, assistente de dermatologia do quadro de pessoal médico do Hospital de Nossa Senhora do Rosário, S. A., Barreiro - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de assistente de dermatologia da carreira médica hospitalar do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho de tempo completo, trinta de cinco horas semanais, ficando exonerada do lugar anterior a partir da data de aceitação do novo lugar.
+[nome], assistente de dermatologia do quadro de pessoal médico do Hospital de Nossa Senhora do Rosário, S. A., Barreiro - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de assistente de dermatologia da carreira médica hospitalar do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho de tempo completo, trinta de cinco horas semanais, ficando exonerada do lugar anterior a partir da data de aceitação do novo lugar.
 
-Por despacho exarado por este conselho de administração em 7 de Julho de 2003, e de acordo com o artigo 127.º do Código do Procedimento Administrativo, determina-se que a nomeação de Amanda Sheila Pedgen Alves como assistente de medicina interna da carreira médica hospitalar do quadro de pessoal do Hospital Garcia de Orta, S. A., produz efeitos a 15 de Julho de 2003.
+Por despacho exarado por este conselho de administração em 7 de Julho de 2003, e de acordo com o artigo 127.º do Código do Procedimento Administrativo, determina-se que a nomeação de [nome] como assistente de medicina interna da carreira médica hospitalar do quadro de pessoal do Hospital Garcia de Orta, S. A., produz efeitos a 15 de Julho de 2003.
 
-Por despacho exarado por este conselho de administração em 8 de Julho de 2003, e de acordo com o artigo 127.º do Código do Procedimento Administrativo, determina-se que a nomeação de Corinna Lohmann como assistente de medicina interna da carreira médica hospitalar do quadro de pessoal do Hospital Garcia de Orta, S. A., produz efeitos a 14 de Julho de 2003.
+Por despacho exarado por este conselho de administração em 8 de Julho de 2003, e de acordo com o artigo 127.º do Código do Procedimento Administrativo, determina-se que a nomeação de [nome] como assistente de medicina interna da carreira médica hospitalar do quadro de pessoal do Hospital Garcia de Orta, S. A., produz efeitos a 14 de Julho de 2003.
 
 16 de Julho de 2003. - Pelo Conselho de Administração, Paulo Martins.

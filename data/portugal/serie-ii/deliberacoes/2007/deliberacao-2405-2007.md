@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Deliberação n.º 2405/2007
 
-Nos termos e ao abrigo dos n.os 2 e 4, do artigo 2.º, da [Portaria n.º 1301/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1301-2007-641731), de 3 de Outubro, que cria a Comissão de Recursos, prevista no artigo 67.º do [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de Novembro, o Conselho de administração delibera nomear, sob proposta do Conselho Directivo, em comissão de serviço, no regime do contrato individual de trabalho da Administração Pública, pelo período de 3 anos, para o exercício do cargo de Vice-Coordenador Regional, adstrito à estrutura da Delegação Regional de Lisboa e Vale do Tejo, o Licenciado, Antero Felizardo Lúcio Brotas, cargo equiparado, para efeitos remuneratórios, a Director de Serviços da estrutura dirigente do IEFP, I. P.
+Nos termos e ao abrigo dos n.os 2 e 4, do artigo 2.º, da [Portaria n.º 1301/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1301-2007-641731), de 3 de Outubro, que cria a Comissão de Recursos, prevista no artigo 67.º do [Decreto-Lei n.º 220/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202), de 3 de Novembro, o Conselho de administração delibera nomear, sob proposta do Conselho Directivo, em comissão de serviço, no regime do contrato individual de trabalho da Administração Pública, pelo período de 3 anos, para o exercício do cargo de Vice-Coordenador Regional, adstrito à estrutura da Delegação Regional de Lisboa e Vale do Tejo, o Licenciado, [nome], cargo equiparado, para efeitos remuneratórios, a Director de Serviços da estrutura dirigente do IEFP, I. P.
 
 A presente deliberação produz efeitos em 1 de Novembro de 2007.
 

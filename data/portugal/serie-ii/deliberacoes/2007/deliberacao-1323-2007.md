@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ e) Constituir mandatários e designar representantes do ICP-ANACOM junto de outr
 
 f) Autorizar a realização de despesas até ao montante de Euro 40 000, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa cuja decisão é do conselho de administração.
 
-2 - Delegar no vice-presidente do conselho de administração, Dr. Alberto Afonso Souto de Miranda, os poderes necessários para:
+2 - Delegar no vice-presidente do conselho de administração, Dr. [nome], os poderes necessários para:
 
 a) Decidir os assuntos desenvolvidos e tratados pelas seguintes direcções e gabinete:
 
@@ -224,7 +226,7 @@ r) Adoptar providências restritivas, proferir soluções provisórias de litíg
 
 s) Autorizar a realização de despesas até ao montante de Euro 40 000, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa cuja decisão é do conselho de administração.
 
-3 - Delegar na vogal do conselho de administração Dr.ª Maria Teresa Xavier Pintado Maury os poderes necessários para:
+3 - Delegar na vogal do conselho de administração Dr.ª [nome] os poderes necessários para:
 
 a) Decidir os assuntos desenvolvidos e tratados pelos seguintes gabinete e direcções:
 
@@ -264,7 +266,7 @@ o) Assegurar a actualização e produção de normas técnicas aplicáveis às i
 
 p) Autorizar a realização de despesas até ao montante de Euro 40 000, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa cuja decisão é do conselho de administração.
 
-4 - Delegar no vogal do conselho de administração Dr. José Manuel Ferrari Careto os poderes necessários para:
+4 - Delegar no vogal do conselho de administração Dr. [nome] os poderes necessários para:
 
 a) Decidir os assuntos desenvolvidos e tratados pelas seguintes direcções:
 
@@ -318,7 +320,7 @@ v) Assegurar o sistema de gestão da qualidade dos laboratórios de acordo com a
 
 x) Autorizar a realização de despesas até ao montante de Euro 40 000, com excepção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa cuja decisão é do conselho de administração.
 
-5 - Delegar no vogal do conselho de administração Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro os poderes necessários para:
+5 - Delegar no vogal do conselho de administração Prof. [nome] os poderes necessários para:
 
 a) Decidir os assuntos desenvolvidos e tratados pelos seguintes gabinete e direcções:
 
@@ -338,25 +340,25 @@ d) Autorizar a realização de despesas até ao montante de Euro 40 000, com exc
 
 7 - Autorizar que os poderes ora delegados nos membros do conselho de administração sejam, total ou parcialmente, subdelegados nos respectivos directores, adjuntos de directores, chefes de delegação, chefes de divisão, coordenadores de núcleo ou outros responsáveis em razão de processos específicos.
 
-8 - Autorizar o vice-presidente do conselho de administração, Dr. Alberto Afonso Souto de Miranda, a subdelegar poderes de autorizar a inscrição de prestadores intermediários de serviços em rede nos termos do [Decreto-Lei n.º 7/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775), de 7 de Janeiro, na directora de Comunicação e Imagem relativamente aos processos que corram trâmites pela DCI.
+8 - Autorizar o vice-presidente do conselho de administração, Dr. [nome], a subdelegar poderes de autorizar a inscrição de prestadores intermediários de serviços em rede nos termos do [Decreto-Lei n.º 7/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775), de 7 de Janeiro, na directora de Comunicação e Imagem relativamente aos processos que corram trâmites pela DCI.
 
-9 - Autorizar a vogal do conselho de administração Dr.ª Maria Teresa Xavier Pintado Maury a subdelegar poderes de autorizar a inscrição de projectistas e de instaladores de infra-estruturas de telecomunicações em edifícios, respectivas renovações e alterações, bem como o tratamento de termos de responsabilidade e certificados de conformidade, nos termos do [Decreto-Lei n.º 59/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2000-522799), de 19 de Abril, na directora de Gestão do Espectro e no director financeiro e administrativo relativamente a processos que corram trâmites pelas delegações e pelos serviços do ICP-ANACOM estabelecidos na cidade do Porto, respectivamente.
+9 - Autorizar a vogal do conselho de administração Dr.ª [nome] a subdelegar poderes de autorizar a inscrição de projectistas e de instaladores de infra-estruturas de telecomunicações em edifícios, respectivas renovações e alterações, bem como o tratamento de termos de responsabilidade e certificados de conformidade, nos termos do [Decreto-Lei n.º 59/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2000-522799), de 19 de Abril, na directora de Gestão do Espectro e no director financeiro e administrativo relativamente a processos que corram trâmites pelas delegações e pelos serviços do ICP-ANACOM estabelecidos na cidade do Porto, respectivamente.
 
-10 - Autorizar o vogal do conselho de administração Dr. José Manuel Ferrari Careto a subdelegar na directora de Comunicação e Imagem poderes de autorizar o registo de utilizadores de estações do Serviço de Rádio Pessoal - Banda do Cidadão, suas alterações e cancelamento, nos termos do [Decreto-Lei n.º 47/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2000-508468), de 24 de Março, bem como autorizar a certificação de amadores de radiocomunicações nos termos do [Decreto-Lei n.º 5/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1995-146567), de 17 de Janeiro, relativamente a processos que corram trâmites pelo serviço de atendimento na sede do ICP-ANACOM.
+10 - Autorizar o vogal do conselho de administração Dr. [nome] a subdelegar na directora de Comunicação e Imagem poderes de autorizar o registo de utilizadores de estações do Serviço de Rádio Pessoal - Banda do Cidadão, suas alterações e cancelamento, nos termos do [Decreto-Lei n.º 47/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2000-508468), de 24 de Março, bem como autorizar a certificação de amadores de radiocomunicações nos termos do [Decreto-Lei n.º 5/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1995-146567), de 17 de Janeiro, relativamente a processos que corram trâmites pelo serviço de atendimento na sede do ICP-ANACOM.
 
 11 - Fixar em Euro 5000 o limite máximo da subdelegação da competência nos directores para autorização de despesas inerentes à actividade das respectivas direcções e gabinetes e limitar a Euro 2500 o montante máximo que estes podem subdelegar nos respectivos adjuntos, chefes de delegação, chefes de divisão e coordenadores de núcleo.
 
-12 - Na ausência ou impedimento do presidente do conselho de administração, Prof. Doutor José Manuel Amado da Silva, as competências neste delegadas pela presente deliberação têm-se por delegadas no vice-presidente, Dr. Alberto Afonso Souto de Miranda.
+12 - Na ausência ou impedimento do presidente do conselho de administração, Prof. Doutor José Manuel Amado da Silva, as competências neste delegadas pela presente deliberação têm-se por delegadas no vice-presidente, Dr. [nome].
 
-13 - Na ausência ou impedimento do vice-presidente do conselho de administração, Dr. Alberto Afonso Souto de Miranda, as competências neste delegadas pela presente deliberação têm-se por delegadas na vogal Dr.ª Maria Teresa Rodrigues Xavier Pintado Maury e, na ausência desta, no vogal Dr. José Manuel Ferrari Careto.
+13 - Na ausência ou impedimento do vice-presidente do conselho de administração, Dr. [nome], as competências neste delegadas pela presente deliberação têm-se por delegadas na vogal Dr.ª [nome] e, na ausência desta, no vogal Dr. [nome].
 
-14 - Na ausência ou impedimento da vogal do conselho de administração Dr.ª Maria Teresa Rodrigues Xavier Pintado Maury, as competências nela delegadas pela presente deliberação têm-se por delegadas no Dr. José Manuel Ferrari Careto e, na ausência deste, no Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro.
+14 - Na ausência ou impedimento da vogal do conselho de administração Dr.ª [nome], as competências nela delegadas pela presente deliberação têm-se por delegadas no Dr. [nome] e, na ausência deste, no Prof. [nome].
 
-15 - Na ausência ou impedimento do vogal do conselho de administração Dr. José Manuel Ferrari Careto, as competências neste delegadas pela presente deliberação têm-se por delegadas no vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro e, na ausência deste, na vogal Dr.ª Maria Teresa Rodrigues Xavier Pintado Maury.
+15 - Na ausência ou impedimento do vogal do conselho de administração Dr. [nome], as competências neste delegadas pela presente deliberação têm-se por delegadas no vogal Prof. [nome] e, na ausência deste, na vogal Dr.ª [nome].
 
-16 - Na ausência ou impedimento do vogal do conselho de administração Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro, as competências neste delegadas pela presente deliberação têm-se por delegadas no vogal Dr. José Manuel Ferrari Careto e, na ausência deste, na vogal Dr.ª Maria Teresa Rodrigues Xavier Pintado Maury.
+16 - Na ausência ou impedimento do vogal do conselho de administração Prof. [nome], as competências neste delegadas pela presente deliberação têm-se por delegadas no vogal Dr. [nome] e, na ausência deste, na vogal Dr.ª [nome].
 
-17 - O director-adjunto do conselho de administração para projectos especiais depende organicamente do vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro e, funcionalmente, do vogal do conselho de administração responsável pela área em que se integre cada projecto que coordena.
+17 - O director-adjunto do conselho de administração para projectos especiais depende organicamente do vogal Prof. [nome] e, funcionalmente, do vogal do conselho de administração responsável pela área em que se integre cada projecto que coordena.
 
 18 - A presente deliberação produz efeitos a partir da data da sua publicação, considerando-se ratificados todos os actos praticados que se incluam no âmbito desta delegação de competências.
 

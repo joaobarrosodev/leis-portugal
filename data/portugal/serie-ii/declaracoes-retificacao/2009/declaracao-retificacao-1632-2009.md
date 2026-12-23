@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,35 +88,35 @@ Declaração de rectificação n.º 1632/2009
 
 Por ter saído com inexactidão o aviso n.º 10387/2009, publicada no D.R. n.º 106, 2.ª série, de 2 de Junho de 2009, rectifica-se onde se lê
 
-"...Maria José Gamito Amarante - 17,52 valores
+"...[nome] - 17,52 valores
 
-Maria Helena Cabecinha Guerreiro Lucas - 16,13 valores
+[nome] - 16,13 valores
 
-Susana Maria Garlito Sanches - 15,46 valores
+[nome] - 15,46 valores
 
-Arnaldo Dias Gaspar - 14,94 valores
+[nome] - 14,94 valores
 
-Olívia Maria Jesus Pacheco Lourenço - 14,64 valores
+[nome] - 14,64 valores
 
-Domingas Perpétua Carrasco Cardadeiro - 14,43 valores
+[nome] - 14,43 valores
 
-Jofrina Zinaenda Patrício - 13,15 valores..."
+[nome] - 13,15 valores..."
 
 deve ler-se
 
-"...Maria José Gamito Amarante - 17,63 valores
+"...[nome] - 17,63 valores
 
-Maria Helena Cabecinha Guerreiro Lucas - 16,2valores
+[nome] - 16,2valores
 
-Susana Maria Garlito Sanches - 15,66 valores
+[nome] - 15,66 valores
 
-Arnaldo Dias Gaspar - 15,09 valores
+[nome] - 15,09 valores
 
-Olívia Maria Jesus Pacheco Lourenço - 14,39 valores
+[nome] - 14,39 valores
 
-Domingas Perpétua Carrasco Cardadeiro - 14,28 valores
+[nome] - 14,28 valores
 
-Jofrina Zinaenda Patrício - 13,35 valores..."
+[nome] - 13,35 valores..."
 
 30 de Junho de 2009. - A Presidente do Conselho de Administração, Adelaide Belo.
 

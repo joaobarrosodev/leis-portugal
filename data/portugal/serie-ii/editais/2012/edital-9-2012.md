@@ -4,7 +4,7 @@ id: pt:dre:1949908:por
 title: Edital n.º 9/2012
 short_title: null
 summary: Publicitação da elaboração do Plano de Pormenor, na modalidade específica de Plano de Intervenção no Espaço Rural
-  (PIER) para a área de intervenção do Monte das Águas Frias
+  (PIER) para a área de intervenção do Monte das [nome]
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 # Edital n.º 9/2012
 
-Elaboração do Plano de Pormenor, na modalidade específica de Plano de Intervenção no Espaço Rural (PIER) para a área de intervenção do Monte das Águas Frias
+Elaboração do Plano de Pormenor, na modalidade específica de Plano de Intervenção no Espaço Rural (PIER) para a área de intervenção do Monte das [nome]
 
 João Maria Aranha Grilo, Presidente da Câmara Municipal de Alandroal, torna público, para os efeitos previstos no artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019) de 22 de Setembro, alterado e Republicado pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219) de 19 de Setembro, adiante designado de RJIGT, que a Câmara Municipal de Alandroal, na sua reunião ordinária realizada em 16 de Novembro de 2011, deliberou o seguinte:
 
 Proceder à elaboração do Plano de Pormenor na Modalidade Específica de Plano de Intervenção no Espaço Rural (PIER) a implementar na freguesia de N.ª Sra. da Conceição, de acordo com o previsto no artigo 74.º do RJIGT
 
-A aprovação dos termos de referência do plano de pormenor, na modalidade específica de PIER, do Monte das Águas Frias de Baixo e;
+A aprovação dos termos de referência do plano de pormenor, na modalidade específica de PIER, do Monte das [nome] e;
 
-O prazo de 18 meses para a elaboração do Plano de Pormenor na modalidade específica de PIER do Monte das Águas Frias de Baixo.
+O prazo de 18 meses para a elaboração do Plano de Pormenor na modalidade específica de PIER do Monte das [nome].
 
 Mais deliberou a publicitação das aludidas deliberações nos termos do disposto do artigo 77.º do RJIGT, e bem assim, a solicitação do acompanhamento do Plano à CCDR Alentejo, nos termos do disposto no artigo 75.º do RJIGT, após a decorrência do período de participação pública, nos termos da lei em vigor.
 

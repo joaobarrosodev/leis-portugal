@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Portaria n.º 136/2002 (2.ª série). - Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que em 30 de Junho de 1996 cessou a comissão de serviço a licenciada Maria Laura Prestes Maia e Silva, à data chefe da Divisão de Organização e Pessoal do quadro de pessoal da Secretaria-Geral do Ministério das Finanças;
+Considerando que em 30 de Junho de 1996 cessou a comissão de serviço a licenciada [nome], à data chefe da Divisão de Organização e Pessoal do quadro de pessoal da Secretaria-Geral do Ministério das Finanças;
 
 Manda o Governo, pelos Ministros das Finanças e da Reforma do Estado e da Administração Pública, o seguinte:
 

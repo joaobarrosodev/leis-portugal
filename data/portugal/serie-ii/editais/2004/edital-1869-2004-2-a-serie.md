@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,12 +162,12 @@ Os candidatos que sejam docentes do Instituto Politécnico de Viseu estão dispe
 
 10 - O júri do concurso será constituído pelos seguintes elementos:
 
-Presidente - Prof. Doutor Jorge António Colaço, professor catedrático do Departamento de Zootecnia da Universidade de Trás-os-Montes e Alto Douro.
+Presidente - Prof. [nome], professor catedrático do Departamento de Zootecnia da Universidade de Trás-os-Montes e Alto Douro.
 
 Vogais efectivos:
 
-Mestre Fernando José dos Santos Delgado, professor-adjunto de nomeação definitiva do Departamento de Ciências Zootécnicas da Escola Superior Agrária de Coimbra.
+Mestre [nome], professor-adjunto de nomeação definitiva do Departamento de Ciências Zootécnicas da Escola Superior Agrária de Coimbra.
 
-Mestre António de Fátima de Melo Antunes Pinto, professor-adjunto de nomeação definitiva do Departamento de Produção Vegetal da Escola Superior Agrária de Viseu.
+Mestre [nome], professor-adjunto de nomeação definitiva do Departamento de Produção Vegetal da Escola Superior Agrária de Viseu.
 
 18 de Outubro de 2004. - O Presidente, João Pedro de Barros.

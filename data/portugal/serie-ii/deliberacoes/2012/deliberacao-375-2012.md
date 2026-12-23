@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 375/2012
 
-1 - De acordo com o previsto no n.º 3 do artigo 25.º dos Estatutos do Instituto Politécnico de Coimbra e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão do Instituto Politécnico de Coimbra delibera delegar na Comissão de Gestão dos Serviços da Presidência, composta pelo Presidente do IPC, Prof. Doutor Rui Jorge da Silva Antunes, pelo Vice-Presidente do IPC, Prof. João Benjamim Rodrigues Pereira, e pelo Administrador do IPC, Dr. Manuel Filipe Mateus dos Reis, a competência para a prática dos seguintes atos:
+1 - De acordo com o previsto no n.º 3 do artigo 25.º dos Estatutos do Instituto Politécnico de Coimbra e nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão do Instituto Politécnico de Coimbra delibera delegar na Comissão de Gestão dos Serviços da Presidência, composta pelo Presidente do IPC, Prof. Doutor Rui Jorge da Silva Antunes, pelo Vice-Presidente do IPC, Prof. [nome], e pelo Administrador do IPC, Dr. [nome], a competência para a prática dos seguintes atos:
 
 a) Gerir o orçamento aprovado pelo Conselho Geral para os Serviços da Presidência;
 
@@ -106,7 +108,7 @@ d) Aprovar as alterações orçamentais que envolvam aumento do montante das des
 
 4 - O Conselho de Gestão do IPC delega, ainda, em cada um dos membros da Comissão de Gestão, a competência para autorização de despesas, no âmbito do orçamento atribuído aos Serviços da Presidência, até ao montante máximo de 5.000 euros.
 
-5 - O Conselho de Gestão do IPC delibera ratificar todos os atos que se inscrevam no âmbito desta deliberação e que tenham sido praticados pelo atual Administrador do IPC, Dr. Manuel Filipe Mateus dos Reis.
+5 - O Conselho de Gestão do IPC delibera ratificar todos os atos que se inscrevam no âmbito desta deliberação e que tenham sido praticados pelo atual Administrador do IPC, Dr. [nome].
 
 6 - O Conselho de Gestão do IPC delibera ainda ratificar todos os atos que se inscrevam no âmbito desta deliberação e que tenham sido praticados pela Comissão de Gestão ou pelos seus membros até à publicação da mesma no Diário da República.
 

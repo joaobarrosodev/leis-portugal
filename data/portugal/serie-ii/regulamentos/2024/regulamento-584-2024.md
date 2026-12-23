@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1108,7 +1110,7 @@ Os planos de recebimentos em prestações, devidamente formalizados e depois de 
 
 6 - Trimestralmente deverão ser verificados os rácios considerados em orçamento relativos à reciclagem multimaterial, identificando os desvios associados e as possíveis alternativas para o cumprimento dos valores de receita e despesa previstos em orçamento.
 
-7 - As quantidades de material processado nos Centros de Triagem (Centro de Triagem, nova linha de Triagem Automática de Embalagens (TAE) e Triagem de Resíduos de Cemitérios) e nas plataformas da LIPOR devem ser conferidas mensalmente pelos Dirigentes da DGCO e do DLI, respetivamente, ou alguém por eles designado, com recurso aos equipamentos de contagem associados.
+7 - As quantidades de material processado nos Centros de Triagem (Centro de Triagem, nova linha de Triagem Automática de Embalagens (TAE) e Triagem de Resíduos de Cemitérios) e nas plataformas da LIPOR devem ser conferidas mensalmente pelos Dirigentes da [nome], respetivamente, ou alguém por eles designado, com recurso aos equipamentos de contagem associados.
 
 8 - No caso de a operação ser feita por entidades externas à LIPOR, deverão adicionalmente ser adotados procedimentos de controlo, que permitam que todos os registos de pesagem sejam disponibilizados e gravados em tempo real e em suporte informático.
 
@@ -1502,7 +1504,7 @@ l) Elaborar no final do contrato, Relatório de execução do mesmo.
 
 3 - Os documentos referidos nos números anteriores são arquivados no armazém, com exceção das faturas, as quais são remetidas para o setor do registo de correspondência.
 
-###### Artigo 90.º — Saída de Bens
+###### Artigo 90.º — [nome]
 
 1 - A saída de bens dos armazéns só é permitida mediante pedido formalizado por documento específico, disponível na aplicação informática. Mensalmente, o armazém envia para os responsáveis de cada Unidade Orgânica os consumos que lhe foram afetos.
 

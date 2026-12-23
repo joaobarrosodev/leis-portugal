@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ O início de funções nas secretarias dos tribunais e dos serviços do Ministé
 
 Lista de Promoções
 
-Número: 44728 Nome: Fernanda Maria Cunha Urbano
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Loures
 
-N.º Ordem: 219/2019 Antiguidade: 23 anos, 3 meses e 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 23 anos, 3 meses e 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -116,13 +118,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 46475 Nome: Sandro Filipe Cabrita Gonçalves
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Portimão
 
-N.º Ordem: 278/2019 Antiguidade: 22 anos, 0 meses e 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 22 anos, 0 meses e 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -132,13 +134,13 @@ Tribunal: Núcleo de Lisboa
 
 Prazo para início de funções: 2 dias
 
-Número: 46977 Nome: Fernando Augusto Ferreira Martins
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Tribunal da Relação do Porto
 
-N.º Ordem: 328/2019 Antiguidade: 21 anos, 6 meses e 12 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 6 meses e 12 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -148,13 +150,13 @@ Tribunal: Núcleo de Santo Tirso
 
 Prazo para início de funções: 2 dias
 
-Número: 47129 Nome: Nuno Augusto de Mira Curva Ferro
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal administrativo e fiscal de Loulé
 
-N.º Ordem: 350/2019 Antiguidade: 21 anos, 3 meses e 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 21 anos, 3 meses e 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -164,13 +166,13 @@ Tribunal: Núcleo de Beja
 
 Prazo para início de funções: 2 dias
 
-Número: 48016 Nome: Duarte José de Carvalho Nascimento
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Vila Real
 
-N.º Ordem: 372/2019 Antiguidade: 20 anos, 11 meses e 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 11 meses e 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -180,13 +182,13 @@ Tribunal: Núcleo de Macedo de Cavaleiros
 
 Prazo para início de funções: 2 dias
 
-Número: 49609 Nome: Marcelino de Sousa Canelas Gonçalves
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 473/2019 Antiguidade: 20 anos, 6 meses e 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 6 meses e 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -196,13 +198,13 @@ Tribunal: Núcleo de Cascais
 
 Obs: Mantém comissão de serviço no Serviço de Inspeção/Conselho Superior da Magistratura com declaração de vacatura de lugar
 
-Número: 48619 Nome: Jorge Manuel Gomes da Silva
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Faro
 
-N.º Ordem: 501/2019 Antiguidade: 20 anos, 5 meses e 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 5 meses e 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -214,13 +216,13 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 2 dias
 
-Número: 50437 Nome: Cristina Maria dos Santos de Oliveira e Silva
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 523/2019 Antiguidade: 20 anos, 4 meses e 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 4 meses e 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -230,13 +232,13 @@ Tribunal: Núcleo de Cascais
 
 Obs: Mantém comissão de serviço no Conselho Superior da Magistratura com declaração de vacatura de lugar
 
-Número: 50634 Nome: Vitor Manuel Peixoto Pais
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 541/2019 Antiguidade: 20 anos, 4 meses e 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 4 meses e 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -246,13 +248,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 50417 Nome: Carlos Alberto Enes Rodrigues
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Fafe
 
-N.º Ordem: 545/2019 Antiguidade: 20 anos, 4 meses e 5 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 4 meses e 5 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -264,13 +266,13 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 15 dias
 
-Número: 49593 Nome: Bernardino José Batalha Trindade
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 589/2019 Antiguidade: 20 anos, 3 meses e 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 3 meses e 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -280,13 +282,13 @@ Tribunal: Núcleo de Sesimbra
 
 Prazo para início de funções: 2 dias
 
-Número: 50556 Nome: Maria João Valente Lopes
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Santarém
 
-N.º Ordem: 596/2019 Antiguidade: 20 anos, 3 meses e 18 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 3 meses e 18 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -296,13 +298,13 @@ Tribunal: Núcleo de Vila Franca de Xira
 
 Prazo para início de funções: 2 dias
 
-Número: 48470 Nome: Maria João de Oliveira Lopes Correia
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Cascais
 
-N.º Ordem: 644/2019 Antiguidade: 20 anos, 1 meses e 9 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 20 anos, 1 meses e 9 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -312,13 +314,13 @@ Tribunal: Núcleo de Cascais
 
 Prazo para início de funções: 2 dias
 
-Número: 50444 Nome: Elisabete Saraiva Ventura Castelo
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Pinhel
 
-N.º Ordem: 675/2019 Antiguidade: 19 anos, 10 meses e 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 10 meses e 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -328,13 +330,13 @@ Tribunal: Núcleo de Portalegre
 
 Prazo para início de funções: 3 dias
 
-Número: 51434 Nome: Vitor Manuel Fernandes
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 682/2019 Antiguidade: 19 anos, 9 meses e 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 9 meses e 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -344,13 +346,13 @@ Tribunal: Núcleo de Sintra
 
 Obs: Mantém comissão de serviço no IGFEJ com declaração de vacatura de lugar
 
-Número: 51398 Nome: Leila Catarina Carreira da Silva
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Supremo Tribunal Administrativo
 
-N.º Ordem: 687/2019 Antiguidade: 19 anos, 9 meses e 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 9 meses e 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -360,13 +362,13 @@ Tribunal: Núcleo de Benavente
 
 Prazo para início de funções: 2 dias
 
-Número: 51413 Nome: Maria Eduarda Mota Arnaud
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal da Relação de Évora
 
-N.º Ordem: 714/2019 Antiguidade: 19 anos, 8 meses e 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 8 meses e 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -376,13 +378,13 @@ Tribunal: Núcleo de Cascais
 
 Obs: Mantém comissão de serviço no Tribunal da Relação de Lisboa com declaração de vacatura de lugar
 
-Número: 53003 Nome: Dora Elisabete Custódio Sequeira
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Portimão
 
-N.º Ordem: 801/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -392,13 +394,13 @@ Tribunal: Núcleo de Portimão
 
 Obs: Artigo 40.º, al. b)
 
-Número: 51952 Nome: Dulce Maria Rodrigues Bernardo Barreiros
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 823/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -408,13 +410,13 @@ Tribunal: Núcleo de Sesimbra
 
 Prazo para início de funções: 2 dias
 
-Número: 49727 Nome: Isabel Maria Filipe Rocadas Rodrigues Gomes
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 832/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -424,13 +426,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52854 Nome: Cláudia Isabel Capricho Esteves
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 836/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -440,13 +442,13 @@ Tribunal: Núcleo de Mafra
 
 Obs: Mantém comissão de serviço no Serviço de Inspeção/CSMP com declaração de vacatura de lugar
 
-Número: 52707 Nome: Filomena Maria Ferreira Marques Lopes
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 839/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -456,13 +458,13 @@ Tribunal: Núcleo de Cascais
 
 Prazo para início de funções: 2 dias
 
-Número: 52128 Nome: Sofia do Rosário Basílio Simões
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 854/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -472,13 +474,13 @@ Tribunal: Núcleo de Cascais
 
 Prazo para início de funções: 3 dias
 
-Número: 52938 Nome: Rui Pedro Antunes Marques
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 861/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -488,13 +490,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52680 Nome: António João de Figueiredo Ferreira
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Cascais
 
-N.º Ordem: 863/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -502,13 +504,13 @@ Tec.Just.Adjunto
 
 Tribunal: Núcleo de Cascais
 
-Número: 52529 Nome: Anabela Teixeira dos Santos
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal administrativo e fiscal de Sintra
 
-N.º Ordem: 878/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -518,13 +520,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52630 Nome: Maria de Fátima Azevedo André da Silva
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Loures
 
-N.º Ordem: 879/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -534,13 +536,13 @@ Tribunal: Núcleo de Loures
 
 Prazo para início de funções: 2 dias
 
-Número: 52687 Nome: Maria Cristina de Gouveia Fernandes Melo
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 883/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -550,13 +552,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52913 Nome: Maria João Macedas Mourato Duarte
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 885/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -566,13 +568,13 @@ Tribunal: Núcleo de Sintra
 
 Obs: Mantém comissão de serviço na DGAJ/DGF com declaração de vacatura de lugar
 
-Número: 52573 Nome: João José Ribeiro Marques
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Portalegre
 
-N.º Ordem: 886/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -582,13 +584,13 @@ Tribunal: Núcleo de Portalegre
 
 Prazo para início de funções: 2 dias
 
-Número: 52021 Nome: Francisco António Alves do Espírito Santo
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 887/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -598,13 +600,13 @@ Tribunal: Núcleo de Cascais
 
 Prazo para início de funções: 2 dias
 
-Número: 52641 Nome: Sandra Maria Resende Pereira Correia
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 889/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -612,13 +614,13 @@ Escrivão Adjunto
 
 Tribunal: Núcleo de Loures
 
-Número: 51962 Nome: Luís Miguel Rolo Fernandes
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 890/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -628,13 +630,13 @@ Tribunal: Núcleo de Cascais
 
 Obs: Mantém comissão de serviço na DGRSP com declaração de vacatura de lugar
 
-Número: 52066 Nome: Carla de Jesus Bravo Fialho
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Sintra
 
-N.º Ordem: 891/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -644,13 +646,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 51964 Nome: Sónia Inês Casmarrinha Castor
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Sintra
 
-N.º Ordem: 894/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -660,13 +662,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52109 Nome: Alcides Trigo Gonçalves
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 895/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -676,13 +678,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 51927 Nome: Maria Helena Martins Judíce Bicker
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 898/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -692,13 +694,13 @@ Tribunal: Núcleo de Cascais
 
 Prazo para início de funções: 2 dias
 
-Número: 52845 Nome: Lídia Maria Pereira Rodrigues
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal administrativo e fiscal de Sintra
 
-N.º Ordem: 899/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -708,13 +710,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52023 Nome: António Miguel Simões Abrantes
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 900/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -722,13 +724,13 @@ Escrivão Adjunto
 
 Tribunal: Núcleo de Sintra
 
-Número: 52195 Nome: Ilda Maria de Aguiar Alves Monteiro
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 902/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -738,13 +740,13 @@ Tribunal: Núcleo de Loures
 
 Obs: Mantém comissão de serviço no Tribunal de Contas com declaração de vacatura de lugar
 
-Número: 52936 Nome: Margarida Helena Rodrigues Morgado Pais
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 904/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -754,13 +756,13 @@ Tribunal: Núcleo de Cascais
 
 Obs: Mantém comissão de serviço no Tribunal da Relação de Lisboa com declaração de vacatura de lugar
 
-Número: 46766 Nome: Silvéria de Fátima Fernandes de Almeida Simões
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 909/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -770,13 +772,13 @@ Tribunal: Núcleo de Cascais
 
 Prazo para início de funções: 2 dias
 
-Número: 52803 Nome: Henrique Alfredo Diogo César
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 911/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -786,13 +788,13 @@ Tribunal: Núcleo de Loures
 
 Obs: Mantém comissão de serviço no IGFEJ com declaração de vacatura de lugar
 
-Número: 52559 Nome: Nuno Filipe Cordeiro Figueiredo
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 916/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -802,13 +804,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52700 Nome: Lara Cristina Duarte Baia Teixeira
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 920/2019 Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 26 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -818,13 +820,13 @@ Tribunal: Núcleo de Loures
 
 Prazo para início de funções: 2 dias
 
-Número: 52642 Nome: Maria da Conceição dos Santos Lopes Osório
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Sesimbra
 
-N.º Ordem: 925/2019 Antiguidade: 19 anos, 3 meses e 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -832,13 +834,13 @@ Escrivão Adjunto
 
 Tribunal: Núcleo de Sesimbra
 
-Número: 52711 Nome: Laura da Silva Ricardo
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Macedo de Cavaleiros
 
-N.º Ordem: 975/2019 Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -848,13 +850,13 @@ Tribunal: Núcleo de Moura
 
 Prazo para início de funções: 5 dias
 
-Número: 52818 Nome: Nuno Miguel Pereira Alves
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 996/2019 Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -864,13 +866,13 @@ Tribunal: Núcleo de Cascais
 
 Obs: Mantém comissão de serviço Serviço de Inspeção/COJ com declaração de vacatura de lugar
 
-Número: 52167 Nome: Patrícia Carla de Faro Ferraz Martins dos Santos
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1038/2019 Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -880,13 +882,13 @@ Tribunal: Núcleo de Loures
 
 Obs: Mantém comissão de serviço na DGAJ/CF com declaração de vacatura de lugar
 
-Número: 52162 Nome: Lúcia Maria Rodrigues Figueiredo
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Albufeira
 
-N.º Ordem: 1053/2019 Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -898,13 +900,13 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 2 dias
 
-Número: 52165 Nome: José Manuel Miranda dos Santos
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Albufeira
 
-N.º Ordem: 1054/2019 Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -916,13 +918,13 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 2 dias
 
-Número: 52864 Nome: Mário Miguel Marcelino Costa
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Sintra
 
-N.º Ordem: 1072/2019 Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -932,13 +934,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52130 Nome: Maria João Sequeira Silva da Cruz Coutinho
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Loures
 
-N.º Ordem: 1075/2019 Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -948,13 +950,13 @@ Tribunal: Núcleo de Loures
 
 Prazo para início de funções: 2 dias
 
-Número: 52960 Nome: Augusta da Conceição Tereso Tomás Alonso
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 1083/2019 Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -964,13 +966,13 @@ Tribunal: Núcleo de Loures
 
 Prazo para início de funções: 2 dias
 
-Número: 52558 Nome: Norberto Paulo da Costa Grabulho
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1086/2019 Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -980,13 +982,13 @@ Tribunal: Núcleo de Sintra
 
 Obs: Mantém comissão de serviço no Tribunal Constitucional com declaração de vacatura de lugar
 
-Número: 52918 Nome: Manuel Evaristo Esgueira Mendes Cardoso
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1092/2019 Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -996,13 +998,13 @@ Tribunal: Núcleo de Loures
 
 Obs: Mantém comissão de serviço no Supremo Tribunal de Justiça com declaração de vacatura de lugar
 
-Número: 51941 Nome: Pedro Albino Silva Lopes
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1105/2019 Antiguidade: 19 anos, 3 meses e 23 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 23 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1012,13 +1014,13 @@ Tribunal: Núcleo de Fronteira
 
 Obs: Mantém comissão de serviço no Serviço de Inspeção/COJ com declaração de vacatura de lugar
 
-Número: 52178 Nome: Maria da Graça Miranda Lima
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal administrativo e fiscal de Almada
 
-N.º Ordem: 1113/2019 Antiguidade: 19 anos, 3 meses e 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1028,13 +1030,13 @@ Tribunal: Núcleo de Loures
 
 Prazo para início de funções: 2 dias
 
-Número: 52625 Nome: Alexandre Paulo da Silva Sinfrósio
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Mafra
 
-N.º Ordem: 1119/2019 Antiguidade: 19 anos, 3 meses e 19 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 19 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1044,13 +1046,13 @@ Tribunal: Núcleo de Loures
 
 Prazo para início de funções: 2 dias
 
-Número: 52742 Nome: José Manuel dos Santos Pereira
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 1124/2019 Antiguidade: 19 anos, 3 meses e 17 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 17 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1060,13 +1062,13 @@ Tribunal: Núcleo de Loures
 
 Prazo para início de funções: 2 dias
 
-Número: 37431 Nome: Maria Salomé Belo Nunes Flambo
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Supremo Tribunal Administrativo
 
-N.º Ordem: 1133/2019 Antiguidade: 19 anos, 3 meses e 15 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 15 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1076,13 +1078,13 @@ Tribunal: Núcleo de Fronteira
 
 Prazo para início de funções: 3 dias
 
-Número: 52839 Nome: Carla Sofia Fonseca Moreno Silva
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Loures
 
-N.º Ordem: 1141/2019 Antiguidade: 19 anos, 3 meses e 13 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 13 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1092,13 +1094,13 @@ Tribunal: Núcleo de Loures
 
 Prazo para início de funções: 2 dias
 
-Número: 53000 Nome: Euníce Caldeira Trindade
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Portalegre
 
-N.º Ordem: 1143/2019 Antiguidade: 19 anos, 3 meses e 13 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 13 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1108,13 +1110,13 @@ Tribunal: Núcleo de Fronteira
 
 Prazo para início de funções: 2 dias
 
-Número: 52522 Nome: Carla Fernanda Afonso Dantas Galvão
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1149/2019 Antiguidade: 19 anos, 3 meses e 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1124,13 +1126,13 @@ Tribunal: Núcleo de Odemira
 
 Obs: Mantém comissão de serviço na DGAJ/CF com declaração de vacatura de lugar
 
-Número: 52380 Nome: Susana Maria dos Santos e Sousa Luciano
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 1158/2019 Antiguidade: 19 anos, 3 meses e 10 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 10 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1140,13 +1142,13 @@ Tribunal: Núcleo de Cascais
 
 Prazo para início de funções: 2 dias
 
-Número: 53125 Nome: Esmeralda Maria Neves da Silva
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Setúbal
 
-N.º Ordem: 1166/2019 Antiguidade: 19 anos, 3 meses e 10 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 10 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1158,23 +1160,23 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 3 dias
 
-Número: 52465 Nome: Paulo Manuel Lopes Garcia
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 1167/2019 Antiguidade: 19 anos, 3 meses e 10 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 10 dias Classific. Serv.: Muito Bom
 
 Prazo para início de funções: 2 dias
 
-Número: 51371 Nome: Carlos Manuel Ramos Pontes Queimado
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1190/2019 Antiguidade: 19 anos, 3 meses e 6 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 6 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1184,13 +1186,13 @@ Tribunal: Núcleo de Sintra
 
 Obs: Mantém comissão de serviço no Tribunal de Contas com declaração de vacatura de lugar
 
-Número: 52394 Nome: Lina Maria Ferreira Espinheira
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo do Barreiro e Moita
 
-N.º Ordem: 1202/2019 Antiguidade: 19 anos, 3 meses e 5 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 5 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1200,13 +1202,13 @@ Tribunal: Núcleo de Mafra
 
 Prazo para início de funções: 2 dias
 
-Número: 52375 Nome: Francisco Roque Eusébio
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1207/2019 Antiguidade: 19 anos, 3 meses e 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1216,13 +1218,13 @@ Tribunal: Núcleo de Odemira
 
 Obs: Mantém comissão de serviço na DGAJ/DSRH com declaração de vacatura de lugar
 
-Número: 52643 Nome: Rui Manuel Alves de Matos Barata
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 1222/2019 Antiguidade: 19 anos, 3 meses e 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 3 meses e 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1232,13 +1234,13 @@ Tribunal: Núcleo de Odemira
 
 Obs: Mantém comissão de serviço no Tribunal Constitucional com declaração de vacatura de lugar
 
-Número: 51993 Nome: Ana Natália Fialho Silva
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Beja
 
-N.º Ordem: 1236/2019 Antiguidade: 19 anos, 2 meses e 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 2 meses e 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1248,13 +1250,13 @@ Tribunal: Núcleo de Serpa
 
 Prazo para início de funções: 2 dias
 
-Número: 53095 Nome: João Gomes dos Santos
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 1241/2019 Antiguidade: 19 anos, 2 meses e 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 2 meses e 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1264,23 +1266,23 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52929 Nome: Pedro Miguel Cardoso Figueiredo Calejo Machado
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1253/2019 Antiguidade: 19 anos, 2 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 2 meses e 24 dias Classific. Serv.: Muito Bom
 
 Obs: Mantém comissão de serviço no Supremo Tribunal de Justiça com declaração de vacatura de lugar
 
-Número: 52636 Nome: Sónia Margarida Henriques Lopes
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Alenquer
 
-N.º Ordem: 1265/2019 Antiguidade: 19 anos, 2 meses e 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 2 meses e 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1290,13 +1292,13 @@ Tribunal: Núcleo de Alenquer
 
 Obs: Mantém comissão de serviço na DGAJ/DSRH com declaração de vacatura de lugar
 
-Número: 52061 Nome: Teresa Cristina Silva Martins
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1293/2019 Antiguidade: 19 anos, 2 meses e 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 2 meses e 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1306,13 +1308,13 @@ Tribunal: Núcleo de Sintra
 
 Obs: Mantém comissão de serviço no IGFEJ com declaração de vacatura de lugar
 
-Número: 53034 Nome: Vitor Manuel da Silva Ferreira
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1295/2019 Antiguidade: 19 anos, 2 meses e 7 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 2 meses e 7 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1322,13 +1324,13 @@ Tribunal: Núcleo de Sintra
 
 Obs: Mantém comissão de serviço no IGFEJ com declaração de vacatura de lugar
 
-Número: 52461 Nome: Luís Miguel Fernandes Pinto
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1305/2019 Antiguidade: 19 anos, 2 meses e 2 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 2 meses e 2 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1338,13 +1340,13 @@ Tribunal: Núcleo de Sintra
 
 Obs: Mantém comissão de serviço no Tribunal Central Administrativo do Sul com declaração de vacatura de lugar
 
-Número: 52177 Nome: José Avelino Pedreiro Garrido
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1310/2019 Antiguidade: 19 anos, 1 meses e 28 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 1 meses e 28 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1354,13 +1356,13 @@ Tribunal: Núcleo de Odemira
 
 Obs: Mantém comissão de serviço na CEJ com declaração de vacatura de lugar
 
-Número: 51949 Nome: Rui Pedro César Damião
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Loures
 
-N.º Ordem: 1314/2019 Antiguidade: 19 anos, 1 meses e 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 1 meses e 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1370,23 +1372,23 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 53039 Nome: Joaquim Francisco Abreu Silva
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1325/2019 Antiguidade: 19 anos, 1 meses e 18 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 1 meses e 18 dias Classific. Serv.: Muito Bom
 
 Obs: Mantém comissão de serviço na DGAJ/DPO com declaração de vacatura de lugar
 
-Número: 52071 Nome: Marília Camilo Grilo
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 1341/2019 Antiguidade: 19 anos, 0 meses e 24 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 0 meses e 24 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1396,13 +1398,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52466 Nome: Maria do Céu dos Reis Valente Ribeiro
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1364/2019 Antiguidade: 19 anos, 0 meses e 8 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 0 meses e 8 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1412,13 +1414,13 @@ Tribunal: Núcleo de Odemira
 
 Obs: Mantém comissão de serviço no Conselho Superior de Magistratura com declaração de vacatura de lugar
 
-Número: 53023 Nome: Maria da Conceição Vieira de Sousa Alves Meireles
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo da Póvoa de Varzim
 
-N.º Ordem: 1374/2019 Antiguidade: 19 anos, 0 meses e 4 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 19 anos, 0 meses e 4 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1430,13 +1432,13 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 5 dias
 
-Número: 33834 Nome: Raúl Manuel Lázaro Rego
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Supremo Tribunal de Justiça
 
-N.º Ordem: 1379/2019 Antiguidade: 18 anos, 12 meses e 3 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 18 anos, 12 meses e 3 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1446,13 +1448,13 @@ Tribunal: Núcleo de Odemira
 
 Prazo para início de funções: 3 dias
 
-Número: 52382 Nome: Rui Miguel Gonçalves Capela
+Número: [número] Nome: [nome]
 
 Categoria: Técnico de Justiça Auxiliar
 
 Tribunal: Núcleo de Lisboa
 
-N.º Ordem: 1386/2019 Antiguidade: 18 anos, 11 meses e 18 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 18 anos, 11 meses e 18 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1462,13 +1464,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 52312 Nome: Vanda Maria Fernandes Imperial
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal administrativo e fiscal de Sintra
 
-N.º Ordem: 1391/2019 Antiguidade: 18 anos, 11 meses e 11 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 18 anos, 11 meses e 11 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção Tec.Just.Adjunto
 
@@ -1476,13 +1478,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 50757 Nome: Carla Estela da Silva Semedo Alves da Cunha
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Loures
 
-N.º Ordem: 1401/2019 Antiguidade: 18 anos, 10 meses e 27 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 18 anos, 10 meses e 27 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1492,13 +1494,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 53862 Nome: Rui Pedro Miranda Batista
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal administrativo e fiscal de Sintra
 
-N.º Ordem: 1431/2019 Antiguidade: 18 anos, 9 meses e 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 18 anos, 9 meses e 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1508,13 +1510,13 @@ Tribunal: Núcleo de Sintra
 
 Prazo para início de funções: 2 dias
 
-Número: 53921 Nome: Nuno Pedro de Mascarenhas Jaques Cotta
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal não atribuído
 
-N.º Ordem: 1441/2019 Antiguidade: 18 anos, 9 meses e 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 18 anos, 9 meses e 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1526,13 +1528,13 @@ Obs: Artigo 40.º, al. b) - Cessa comissão de serviço no Tribunal da Relação
 
 Prazo para início de funções: 15 dias
 
-Número: 54286 Nome: Adriana Isabel Benedicto Simões
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Portimão
 
-N.º Ordem: 1442/2019 Antiguidade: 18 anos, 9 meses e 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 18 anos, 9 meses e 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1544,13 +1546,13 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 2 dias
 
-Número: 54004 Nome: Paulo Alexandre dos Santos Chaves
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Tribunal administrativo e fiscal de Viseu
 
-N.º Ordem: 1484/2019 Antiguidade: 18 anos, 9 meses e 25 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 18 anos, 9 meses e 25 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1562,13 +1564,13 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 15 dias
 
-Número: 55046 Nome: Fernanda Maria Barbosa de Oliveira
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo da Póvoa de Varzim
 
-N.º Ordem: 1732/2019 Antiguidade: 18 anos, 3 meses e 20 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 18 anos, 3 meses e 20 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1580,13 +1582,13 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 15 dias
 
-Número: 54919 Nome: Francisco Manuel Serra Nunes
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Ponta Delgada
 
-N.º Ordem: 1841/2019 Antiguidade: 18 anos, 3 meses e 1 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 18 anos, 3 meses e 1 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1598,13 +1600,13 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 15 dias
 
-Número: 54314 Nome: Ana Margarida de Sousa Silva Carvalho
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Ponta Delgada
 
-N.º Ordem: 2036/2019 Antiguidade: 14 anos, 2 meses e 13 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 14 anos, 2 meses e 13 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 
@@ -1616,13 +1618,13 @@ Obs: Artigo 40.º, al. b)
 
 Prazo para início de funções: 2 dias
 
-Número: 56095 Nome: Maria Helena Ildefonso Mendes Rodrigues
+Número: [número] Nome: [nome]
 
 Categoria: Escrivão Auxiliar
 
 Tribunal: Núcleo de Oliveira do Bairro
 
-N.º Ordem: 2120/2019 Antiguidade: 10 anos, 8 meses e 29 dias Classific. Serv.: Muito Bom
+N.º Ordem: [número] Antiguidade: 10 anos, 8 meses e 29 dias Classific. Serv.: Muito Bom
 
 Provimento: Promoção
 

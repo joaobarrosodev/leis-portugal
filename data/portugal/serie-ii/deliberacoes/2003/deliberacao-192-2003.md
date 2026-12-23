@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Deliberação n.º 192/2003
 
-Deliberação n.º 192/2003. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 30 de Dezembro de 2002, foi ratificada a deliberação do conselho de administração deste Hospital de 24 de Outubro de 2002 que autorizou a celebração de contrato de trabalho a termo certo com Catarina Sofia Pereira Vasconcelos Seabra e Maria das Dores Rodrigues Oliveira Cardoso, ao abrigo dos n.os 3 e 4 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, por um período de três meses, para exercerem funções de auxiliar de acção médica, remuneração correspondente ao índice 137 do grupo de pessoal auxiliar, com efeitos a partir de 29 de Outubro e 1 de Novembro de 2002, respectivamente. (Isento de visto do Tribunal de Contas.)
+Deliberação n.º 192/2003. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 30 de Dezembro de 2002, foi ratificada a deliberação do conselho de administração deste Hospital de 24 de Outubro de 2002 que autorizou a celebração de contrato de trabalho a termo certo com [nome], ao abrigo dos n.os 3 e 4 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, por um período de três meses, para exercerem funções de auxiliar de acção médica, remuneração correspondente ao índice 137 do grupo de pessoal auxiliar, com efeitos a partir de 29 de Outubro e 1 de Novembro de 2002, respectivamente. (Isento de visto do Tribunal de Contas.)
 
 22 de Janeiro de 2003. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 254/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 18 de Dezembro de 2002, precedendo concurso interno geral de ingresso para chefe de repartição:
 
-Maria Helena Cardoso de Matos - nomeada, com efeitos a partir de 1 de Janeiro de 2003, para lugar do quadro de pessoal e na categoria de chefe de repartição, ficando exonerada da categoria anterior na data da nova aceitação. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, com efeitos a partir de 1 de Janeiro de 2003, para lugar do quadro de pessoal e na categoria de chefe de repartição, ficando exonerada da categoria anterior na data da nova aceitação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Janeiro de 2003. - O Administrador-Delegado, Jorge Nobre Mourão.

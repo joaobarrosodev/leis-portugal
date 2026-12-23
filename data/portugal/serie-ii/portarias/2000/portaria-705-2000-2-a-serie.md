@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Junta de Freguesia de Figueiredo de Alva, da parcela de terreno com 1490 m2, sita em Farrapa, junto à EN 228, inscrita na matriz predial rústica da freguesia de Figueiredo de Alva sob o artigo 3258, descrita na Conservatória do Registo Predial de São Pedro do Sul sob o n.º 00921/111198 e registada a favor do Estado pela inscrição G-1.
+1.º Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Junta de Freguesia de Figueiredo de Alva, da parcela de terreno com 1490 m2, sita em Farrapa, junto à EN 228, inscrita na matriz predial rústica da freguesia de Figueiredo de Alva sob o artigo [número], descrita na Conservatória do Registo Predial de São Pedro do Sul sob o n.º [número] e registada a favor do Estado pela inscrição G-1.
 
 2.º Reconhecer o interesse público da cessão, uma vez que se destina a zona de lazer, parque de merendas e descanso.
 

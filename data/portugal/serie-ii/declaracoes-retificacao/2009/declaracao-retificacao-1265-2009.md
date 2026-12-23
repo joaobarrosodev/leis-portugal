@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2884117:por
 title: Declaração de Rectificação n.º 1265/2009
 short_title: null
-summary: Rectifica o grau académico de Graça Maria Boal Palhais
+summary: Rectifica o grau académico de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexactidão a categoria dos elementos do júri no [Edital n.
 
 Onde se lê:
 
-Doutora Graça Maria Boal Palheiros - Professora Adjunta da Escola Superior de Educação do Instituto Politécnico do Porto;
+Doutora [nome] - Professora Adjunta da Escola Superior de Educação do Instituto Politécnico do Porto;
 
 Deve ler-se:
 
-Professora Doutora Graça Maria Boal Palheiros - Professora Adjunta da Escola Superior de Educação do Instituto Politécnico do Porto;
+Professora [nome] - Professora Adjunta da Escola Superior de Educação do Instituto Politécnico do Porto;
 
 7 de Maio de 2009. - A Presidente do Conselho Directivo, Maria Cristina da Cunha Santos Loureiro.
 

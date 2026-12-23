@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:116720607:por
 title: Regulamento n.º 689/2018
 short_title: null
-summary: Alteração ao Regulamento do Prémio Literário «António Mendes Moreira»
+summary: Alteração ao Regulamento do Prémio Literário «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Regulamento n.º 689/2018
 
-Alteração ao Regulamento do Prémio Literário «António Mendes Moreira»
+Alteração ao Regulamento do Prémio Literário «[nome]»
 
-Francisco Manuel Moreira Leal, Vice-Presidente da Câmara Municipal de Paredes, torna público que, nos termos e para os efeitos estabelecidos no artigo n.º 139, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, publica-se a alteração ao Regulamento do Prémio Literário «António Mendes Moreira», aprovado em sessão ordinária da Assembleia Municipal realizada no dia 28 de setembro de 2018, mediante proposta da Câmara Municipal de 6 de setembro de 2018. Cumpridos que estão os requisitos legalmente exigidos, o Regulamento entrará em vigor no quinto dia após à sua publicação, ficando disponível na página eletrónica da autarquia, em www.cm-paredes.pt.
+Francisco Manuel Moreira Leal, Vice-Presidente da Câmara Municipal de Paredes, torna público que, nos termos e para os efeitos estabelecidos no artigo n.º 139, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, publica-se a alteração ao Regulamento do Prémio Literário «[nome]», aprovado em sessão ordinária da Assembleia Municipal realizada no dia 28 de setembro de 2018, mediante proposta da Câmara Municipal de 6 de setembro de 2018. Cumpridos que estão os requisitos legalmente exigidos, o Regulamento entrará em vigor no quinto dia após à sua publicação, ficando disponível na página eletrónica da autarquia, em www.cm-paredes.pt.
 
 4 de outubro de 2018. - O Vice-Presidente da Câmara, Francisco Manuel Moreira Leal, Dr.
 
-Alteração ao Regulamento do Prémio Literário «António Mendes Moreira»
+Alteração ao Regulamento do Prémio Literário «[nome]»
 
-1 - O Prémio Literário «António Mendes Moreira» é promovido pela Câmara Municipal de Paredes pretendendo contribuir e estimular a produção e divulgação literária junto da população em geral.
+1 - O Prémio Literário «[nome]» é promovido pela Câmara Municipal de Paredes pretendendo contribuir e estimular a produção e divulgação literária junto da população em geral.
 
-2 - O Prémio Literário «António Mendes Moreira» destina-se a distinguir textos inéditos, a editar pelo Município de Paredes e consistirá na atribuição dos seguintes Prémios:
+2 - O Prémio Literário «[nome]» destina-se a distinguir textos inéditos, a editar pelo Município de Paredes e consistirá na atribuição dos seguintes Prémios:
 
 1.º Prémio - o valor pecuniário de 250 euros (duzentos e cinquenta euros) e publicação na Revista Cultural do Município (impressa ou digital); 2.º prémio - publicação na Revista Cultural do Município (impressa ou digital) e um livro; 3.º prémio - publicação na Revista Cultural do Município (impressa ou digital).
 
-3 - Nos textos a publicar deverá constar o título do prémio - «Prémio António Mendes Moreira», o lugar de classificação, bem como o ano da sua atribuição.
+3 - Nos textos a publicar deverá constar o título do prémio - «Prémio [nome]», o lugar de classificação, bem como o ano da sua atribuição.
 
 4 - Os textos concorrentes têm de ser inéditos, escritos em língua portuguesa, respeitando a temática previamente proposta para o efeito.
 

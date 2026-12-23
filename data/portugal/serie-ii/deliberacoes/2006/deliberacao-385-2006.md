@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 385/2006
 
-Deliberação n.º 385/2006. - Por deliberação de 17 de Novembro de 2005, o conselho de administração do INFARMED anulou o registo existente no INFARMED da autorização de introdução no mercado (AIM) dos medicamentos Viaflex Glucose 4,8%, Solução injectável a 48 mg/ml, Viaflex Nacl 0,9%, Solução injectável a 9 mg/ml, VIAFLEX GLUCOSE 5%, Solução injectável a 50 mg/ml, Viaflex Glucose a 5% Nacl a 0,9%, Solução injectável a 50 mg/ml+9 mg/ml e Viaflex Hartmann Solução injectável Associação, do titular Baxter Médico-Farmacêutica, Lda.
+Deliberação n.º 385/2006. - Por deliberação de 17 de Novembro de 2005, o conselho de administração do INFARMED anulou o registo existente no INFARMED da autorização de introdução no mercado (AIM) dos medicamentos [nome] 4,8%, Solução injectável a 48 mg/ml, [nome] 0,9%, Solução injectável a 9 mg/ml, [nome] 5%, Solução injectável a 50 mg/ml, [nome] a 5% [nome] a 0,9%, Solução injectável a 50 mg/ml+9 mg/ml e [nome] injectável Associação, do titular Baxter Médico-Farmacêutica, Lda.
 
 No entanto, a referida deliberação está errada uma vez que dela constam números de registo que não correspondem aos medicamentos revogados.
 
-Ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a deliberação relativa à revogação dos medicamentos Viaflex Glucose 4,8%, Solução injectável a 48 mg/ml, Viaflex Nacl 0,9%, Solução injectável a 9 mg/ml, Viaflex Glucose a 5%, Solução injectável a 50 mg/ml, Viaflex Glucose a 5% NACL a 0,9% Solução injectável a 50 mg/ml+9 mg/ml e Viaflex Hartmann, Solução injectável Associação, presente na acta n.º 67/CA/2005, de 17 de Novembro.
+Ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a deliberação relativa à revogação dos medicamentos [nome] 4,8%, Solução injectável a 48 mg/ml, [nome] 0,9%, Solução injectável a 9 mg/ml, [nome] a 5%, Solução injectável a 50 mg/ml, [nome] a 5% NACL a 0,9% Solução injectável a 50 mg/ml+9 mg/ml e [nome], Solução injectável Associação, presente na acta n.º 67/CA/2005, de 17 de Novembro.
 
 Mais delibera o conselho de adminisstração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

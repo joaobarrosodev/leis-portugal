@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Mértola do imóvel denominado ex-Posto Fiscal de Corte do Pinto, com a área coberta de 148 m2 e descoberta de 250 m2, para instalação de um centro de dia e actividades de apoio domiciliário, inscrito na matriz predial urbana da freguesia de Corte do Pinto sob o artigo n.º 2238, descrito na Conservatória do Registo Predial de Mértola sob o n.º 5485, a fl. 49 v.º do livro B-16, inscrição n.º 891, a fls. 195 e 195 v.º do livro G-2, a favor do Estado.
+1.º Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Mértola do imóvel denominado ex-Posto Fiscal de Corte do Pinto, com a área coberta de 148 m2 e descoberta de 250 m2, para instalação de um centro de dia e actividades de apoio domiciliário, inscrito na matriz predial urbana da freguesia de Corte do Pinto sob o artigo n.º [número], descrito na Conservatória do Registo Predial de Mértola sob o n.º [número], a fl. 49 v.º do livro B-16, inscrição n.º 891, a fls. 195 e 195 v.º do livro G-2, a favor do Estado.
 
 2.º Reconhecer o interesse público da cessão uma vez que se destina à instalação de um centro de dia e actividades de apoio domiciliário.
 

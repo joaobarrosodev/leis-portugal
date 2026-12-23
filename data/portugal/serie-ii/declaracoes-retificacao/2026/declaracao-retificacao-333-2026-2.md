@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,13 +84,13 @@ validation:
 
 # Declaração de Retificação n.º 333/2026/2
 
-Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 72, de 14 de abril de 2026, o Despacho n.º 4834/2026, referente à extinção da delegação e subdelegação de competências efetuadas no subdiretor Prof. Doutor Miguel Luís Sousa de Almeida Ferreira, retifica-se que, no n.º 1, onde se lê:
+Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 72, de 14 de abril de 2026, o Despacho n.º 4834/2026, referente à extinção da delegação e subdelegação de competências efetuadas no subdiretor Prof. [nome], retifica-se que, no n.º 1, onde se lê:
 
-«1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 50.º do Código do Procedimento Administrativo, revogo a delegação e subdelegação de competência efetuadas no Subdiretor desta Faculdade, Professor Doutor Miguel Luís Sousa de Almeida Ferreira, pelo meu Despacho n.º 2698/2023 de 7 de fevereiro de 2023, publicado no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2023.»
+«1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 50.º do Código do Procedimento Administrativo, revogo a delegação e subdelegação de competência efetuadas no Subdiretor desta Faculdade, Professor Doutor [nome], pelo meu Despacho n.º 2698/2023 de 7 de fevereiro de 2023, publicado no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2023.»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 50.º do Código do Procedimento Administrativo, revogo a delegação e subdelegação de competência efetuadas no subdiretor desta Faculdade, Prof. Doutor Miguel Luís Sousa de Almeida Ferreira, pelo meu Despacho n.º 2743/2024, publicado no Diário da República, 2.ª série, n.º 53, de 14 de março de 2024.»
+«1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 50.º do Código do Procedimento Administrativo, revogo a delegação e subdelegação de competência efetuadas no subdiretor desta Faculdade, Prof. [nome], pelo meu Despacho n.º 2743/2024, publicado no Diário da República, 2.ª série, n.º 53, de 14 de março de 2024.»
 
 14 de abril de 2026. - O Diretor, Prof. Doutor Pedro Manuel Sousa Mendes Oliveira.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Em virtude do ponto 17 do aviso n.º 7611/2009, publicado na 2.ª série do Diá
 
 Presidente: Eng.º João Manuel Ventura Grilo de Melo Lobo, Vice-Presidente da Câmara.
 
-Vogais efectivos: Dra. Anabela da Silva Lopes, Técnica Superior (Jurista) e Prof. João Crisóstomo Pereira Cavalheiro Manso, Vereador a Tempo Inteiro.
+Vogais efectivos: Dra. [nome], Técnica Superior (Jurista) e Prof. João Crisóstomo Pereira Cavalheiro Manso, Vereador a Tempo Inteiro.
 
-Vogais suplentes: Dra. Paula Cristina Marques Balau Esteves, Técnica Superior (Acção Social) e Dra. Carla Sofia Justino Gaspar (Biblioteca e Documentação).
+Vogais suplentes: Dra. [nome], Técnica Superior (Acção Social) e Dra. [nome] (Biblioteca e Documentação).
 
 O 1.º vogal efectivo substituirá o Presidente nas suas faltas e impedimentos."
 
@@ -101,11 +103,11 @@ Deve ler-se:
 
 "Composição do Júri:
 
-Presidente: Dra. Carla Sofia Justino Gaspar, Técnica Superior (Biblioteca e Documentação).
+Presidente: Dra. [nome], Técnica Superior (Biblioteca e Documentação).
 
-Vogais efectivos: Dra. Anabela da Silva Lopes, Técnica Superior (Jurista) e Virgílio Dias Moreira, Assistente Técnico.
+Vogais efectivos: Dra. [nome], Técnica Superior (Jurista) e [nome], Assistente Técnico.
 
-Vogais suplentes: Dr. Nuno Miguel Cardoso Marçal, Técnico Superior (Biblioteca e Documentação), e Rui Fernando Martins Sebastião, Assistente Técnico.
+Vogais suplentes: Dr. [nome], Técnico Superior (Biblioteca e Documentação), e [nome], Assistente Técnico.
 
 O 1.º vogal efectivo substituirá o Presidente nas suas faltas e impedimentos."
 

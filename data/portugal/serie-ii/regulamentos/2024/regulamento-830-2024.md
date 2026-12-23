@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ O presente regulamento aplica-se a todos os cursos ministrados pela Escola Super
 
 3 - A não realização da Transferência Bancária até ao prazo limite de pagamento, está sujeita à aplicação das penalizações previstas neste Regulamento.
 
-4 - Sempre que o pagamento é realizado por Transferência Bancária, o estudante deve enviar de imediato para o Departamento Financeiro (financeiro@abs.pt) um e-mail com o respetivo comprovativo.
+4 - Sempre que o pagamento é realizado por Transferência Bancária, o estudante deve enviar de imediato para o Departamento Financeiro ([número]) um e-mail com o respetivo comprovativo.
 
 5 - O pagamento só é considerado válido na data em que o comprovativo é recebido pela ABS, pelo que a não entrega do comprovativo é equiparado ao não pagamento, incorrendo o estudante em multa, taxas e outras despesas nos termos do artigo 27.º e seguintes deste regulamento, mesmo nos casos em que a transferência tenha efetivamente sido realizada nos prazos devidos.
 

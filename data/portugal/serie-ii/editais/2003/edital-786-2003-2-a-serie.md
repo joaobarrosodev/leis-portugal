@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 786/2003 (2.ª série)
 
-Edital n.º 786/2003 (2.ª série). - Para os devidos efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 14 de Maio de 2003, é dada sem efeito a suspensão da inscrição do Dr. Domingos Ramos Fonseca (cédula profissional n.º 2348-P), que consta do edital publicado no Diário da República, 3.ª série, n.º 295, de 20 de Dezembro de 1993, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 786/2003 (2.ª série). - Para os devidos efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 14 de Maio de 2003, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), que consta do edital publicado no Diário da República, 3.ª série, n.º 295, de 20 de Dezembro de 1993, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 5 de Junho de 2003. - O Bastonário, José Miguel Júdice.

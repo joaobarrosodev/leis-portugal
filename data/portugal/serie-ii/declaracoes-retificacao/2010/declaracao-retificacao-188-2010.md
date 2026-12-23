@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Por despacho de 21 de Dezembro de 2009 da Sr.ª Presidente desta Câmara, rectif
 
 No ponto 7 da coluna da direita, a p. 40 836, onde se lê:
 
-«Presidente - Dr. Luís Manuel Madeira Pargana, Chefe da Divisão Municipal de Equipamentos Culturais;
+«Presidente - Dr. [nome], Chefe da Divisão Municipal de Equipamentos Culturais;
 
-Primeiro Vogal Efectivo - Dr.ª Maria Ângela Correia Luzia, Chefe da Divisão Municipal de Museus e Património Cultural,»
+Primeiro Vogal Efectivo - Dr.ª [nome], Chefe da Divisão Municipal de Museus e Património Cultural,»
 
 deve ler-se:
 
-«Presidente - Dr.ª Maria Ângela Correia Luzia, Chefe da Divisão Municipal de Museus e Património Cultural;
+«Presidente - Dr.ª [nome], Chefe da Divisão Municipal de Museus e Património Cultural;
 
-Primeiro Vogal Efectivo - Dr. Luís Filipe Collaço Nascimento, Chefe da Divisão Municipal de Equipamentos Culturais, em regime de substituição,».
+Primeiro Vogal Efectivo - Dr. [nome], Chefe da Divisão Municipal de Equipamentos Culturais, em regime de substituição,».
 
 O processo não carece de fiscalização prévia do Tribunal de Contas.
 

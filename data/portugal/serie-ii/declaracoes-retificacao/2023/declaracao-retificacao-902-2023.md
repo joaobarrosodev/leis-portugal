@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 902/2023
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 10291/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10291-2023-222476590), no Diário da República, 2.ª série, n.º 194, de 6 de outubro de 2023, no que diz respeito ao escalão e índice do Doutor João Nuno Pinto Miranda Garcia, procede-se à respetiva retificação:
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 10291/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10291-2023-222476590), no Diário da República, 2.ª série, n.º 194, de 6 de outubro de 2023, no que diz respeito ao escalão e índice do Doutor [nome], procede-se à respetiva retificação:
 
 Onde se lê «com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 15.09.2023.» deve ler-se«com a remuneração mensal, correspondente ao escalão 2, índice 230, com início a 15.09.2023.».
 

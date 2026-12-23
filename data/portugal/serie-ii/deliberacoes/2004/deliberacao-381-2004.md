@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ validation:
 
 # Deliberação n.º 381/2004
 
-Deliberação n.º 381/2004. - Por deliberação da secção permanente do senado, em reunião de 10 de Dezembro de 2003, foi aprovada a criação do curso de mestrado em Literatura e Cultura Comparadas da Faculdade de Letras desta Universidade, sujeito ao seguinte Regulamento:
+Deliberação n.º 381/2004. - Por deliberação da secção permanente do senado, em reunião de 10 de Dezembro de 2003, foi aprovada a criação do curso de mestrado em Literatura e Cultura [nome] da Faculdade de Letras desta Universidade, sujeito ao seguinte Regulamento:
 
-Regulamento do Curso de Mestrado em Literatura e Cultura Comparadas
+Regulamento do Curso de Mestrado em Literatura e Cultura [nome]
 
 1.º
 
 Criação
 
-A Universidade do Porto, através da Faculdade de Letras, confere o grau de mestre em Literatura e Cultura Comparadas.
+A Universidade do Porto, através da Faculdade de Letras, confere o grau de mestre em Literatura e Cultura [nome].
 
 2.º
 
@@ -152,7 +154,7 @@ Habilitações de acesso
 
 Diploma
 
-Os alunos que completem com sucesso todas as disciplinas que integram o curso de especialização têm direito a um diploma específico. O diploma deverá conter indicação clara do seguinte: diploma do curso de especialização em Literatura e Cultura Comparadas pela Faculdade de Letras da Universidade do Porto.
+Os alunos que completem com sucesso todas as disciplinas que integram o curso de especialização têm direito a um diploma específico. O diploma deverá conter indicação clara do seguinte: diploma do curso de especialização em Literatura e Cultura [nome] pela Faculdade de Letras da Universidade do Porto.
 
 Este diploma será passado pela Faculdade de Letras da Universidade do Porto.
 
@@ -262,7 +264,7 @@ O montante das propinas será fixado pelo senado, com base em proposta do consel
 
 ## ANEXO I
 
-O elenco das disciplinas e as respectivas unidades de crédito a integrar o curso de especialização que constitui a parte escolar do mestrado em Literatura e Cultura Comparadas a vigorar no ano lectivo de 2004-2006 na Faculdade de Letras da Universidade do Porto são os seguintes:
+O elenco das disciplinas e as respectivas unidades de crédito a integrar o curso de especialização que constitui a parte escolar do mestrado em Literatura e Cultura [nome] a vigorar no ano lectivo de 2004-2006 na Faculdade de Letras da Universidade do Porto são os seguintes:
 
 Estrutura curricular
 
@@ -276,7 +278,7 @@ Literatura Comparada I - 4 unidades de crédito;
 
 Literatura Comparada II - 4 unidades de crédito;
 
-Poéticas Comparadas - 4 unidades de crédito;
+[nome] - 4 unidades de crédito;
 
 Interculturalidades - 4 unidades de crédito.
 
@@ -288,7 +290,7 @@ Interculturalidades - 4 unidades de crédito.
 
 Literatura Comparada I ... 60 T ... 4
 
-Poéticas Comparadas ... 60 T ... 4
+[nome] ... 60 T ... 4
 
 2.º semestre
 
@@ -296,6 +298,6 @@ Literatura Comparada II ... 60 T ... 4
 
 Interculturalidades ... 60 T ... 4
 
-Anualmente, e mediante articulação com os seminários de pós-graduação previstos nos diferentes departamentos da Faculdade de Letras do Porto, a comissão coordenadora do mestrado definirá o elenco de seminários que poderão ser frequentados em alternativa a um dos seguintes seminários: Poéticas Comparadas ou lnterculturalidades.
+Anualmente, e mediante articulação com os seminários de pós-graduação previstos nos diferentes departamentos da Faculdade de Letras do Porto, a comissão coordenadora do mestrado definirá o elenco de seminários que poderão ser frequentados em alternativa a um dos seguintes seminários: [nome] ou lnterculturalidades.
 
 8 de Março de 2004. - O Reitor, José Ângelo Novais Barbosa.

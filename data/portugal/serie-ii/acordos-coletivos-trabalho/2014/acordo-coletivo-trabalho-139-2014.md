@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,15 +146,15 @@ Filipe Martiniano Martins de Sousa, Presidente da Câmara Municipal (CMSC).
 
 b) Pelas Associações Sindicais:
 
-Pábulo Manuel Gouveia Freitas, na qualidade de mandatário e membro para representar o Sindicato Nacional de Bombeiros Profissionais, doravante abreviadamente designado por SNBP;
+[nome], na qualidade de mandatário e membro para representar o Sindicato Nacional de Bombeiros Profissionais, doravante abreviadamente designado por SNBP;
 
-José Dídio Cabral Rodrigues Castanho, na qualidade de mandatário e membro para representar o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, doravante abreviadamente designado por SINTAP, nos termos dos artigos 13.º, alínea a) e 62.º, n.º 2, dos Estatutos do SINTAP;
+[nome], na qualidade de mandatário e membro para representar o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, doravante abreviadamente designado por SINTAP, nos termos dos artigos 13.º, alínea a) e 62.º, n.º 2, dos Estatutos do SINTAP;
 
-Maria Baptista Rodrigues da Silva Marcial, na qualidade de mandatário e membro para representar o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, doravante abreviadamente designado por SINTAP, nos termos dos artigos 13.º, alínea a), e 62.º, n.º 2, dos Estatutos do SINTAP;
+[nome], na qualidade de mandatário e membro para representar o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, doravante abreviadamente designado por SINTAP, nos termos dos artigos 13.º, alínea a), e 62.º, n.º 2, dos Estatutos do SINTAP;
 
-António João Mendonça Monteiro, na qualidade de mandatário e membro da Direção Nacional, para representar o Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, doravante abreviadamente designado por STAL, nos termos dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL;
+[nome], na qualidade de mandatário e membro da Direção Nacional, para representar o Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, doravante abreviadamente designado por STAL, nos termos dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL;
 
-Maritza Moreira Abreu Pereira, na qualidade de mandatário e membro da Direção Nacional, para representar o Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, doravante abreviadamente designado por STAL, nos termos dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], na qualidade de mandatário e membro da Direção Nacional, para representar o Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, doravante abreviadamente designado por STAL, nos termos dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
 2 - O presente ACEEP aplica-se aos trabalhadores filiados nos Sindicatos subscritores, em regime de contrato de trabalho em funções públicas que exercem funções na CMSC.
 
@@ -690,11 +692,11 @@ Filipe Martiniano Martins de Sousa, Presidente da Câmara Municipal de Santa Cru
 
 Pelas Associações Sindicais:
 
-António João Mendonça Monteiro e Maritza Moreira Abreu Pereira, na qualidade de membros da Direção Nacional e mandatários, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], na qualidade de membros da Direção Nacional e mandatários, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
-Pábulo Manuel Gouveia Freitas, na qualidade de mandatário do Sindicato Nacional de Bombeiros Profissionais.
+[nome], na qualidade de mandatário do Sindicato Nacional de Bombeiros Profissionais.
 
-José Dídio Cabral Rodrigues Castanho e Maria Baptista Rodrigues da Silva Marcial, na qualidade de membros e mandatários do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, nos termos das cláusulas 13.ª, alínea a), e 62.ª, n.º 2, dos Estatutos do SINTAP.
+[nome], na qualidade de membros e mandatários do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, nos termos das cláusulas 13.ª, alínea a), e 62.ª, n.º 2, dos Estatutos do SINTAP.
 
 Depositado em 20 de outubro de 2014, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 125/2014, a fls. 26 do livro n.º 1.
 

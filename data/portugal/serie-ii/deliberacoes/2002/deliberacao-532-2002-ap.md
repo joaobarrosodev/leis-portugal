@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 532/2002 - AP. - Por deliberação de l4 de Novembro de 2001 
 
 Autorizada a atribuição do regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, às enfermeiras abaixo mencionadas, da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Gondomar:
 
-Angélica Marques Prucha Nogueira Santos, enfermeira graduada - início em 10 de Dezembro de 2001.
+[nome], enfermeira graduada - início em 10 de Dezembro de 2001.
 
-Felismina Cardoso Camarão Salgado, enfermeira especialista - início em 10 de Dezembro de 2001.
+[nome], enfermeira especialista - início em 10 de Dezembro de 2001.
 
-Maria Manuela Moreira Freire Cunha Reis, enfermeira graduada - início em 11 de Dezembro de 2001.
+[nome], enfermeira graduada - início em 11 de Dezembro de 2001.
 
-Maria Manuela Neves Morais Silva Mendes, enfermeira especialista - início em 11 de Dezembro de 2001.
+[nome], enfermeira especialista - início em 11 de Dezembro de 2001.
 
-Maria Olema Batista Quinteiros Pinto, enfermeira graduada - início em 10 de Dezembro de 2001.
+[nome], enfermeira graduada - início em 10 de Dezembro de 2001.
 
-Sandra Andreia Ferreira Castro Medeiros Teixeira, enfermeira - início em 12 de Dezembro de 2001.
+[nome], enfermeira - início em 12 de Dezembro de 2001.
 
 4 de Fevereiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

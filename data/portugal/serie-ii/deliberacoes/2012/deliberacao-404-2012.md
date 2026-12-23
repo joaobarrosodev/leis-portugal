@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ validation:
 
 O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP), no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com a última redação dada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, e da sua Lei Orgânica, aprovada pelo [Decreto-Lei n.º 87/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2007-520468), de 29 de março e em conformidade com o disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com a última redação dada pela [Lei n.º 30/2008](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), de 10 de julho, deliberou na sua reunião de 02 de dezembro de 2011, o seguinte:
 
-1 - Delegar no vogal Luís Miguel Gaudêncio Simões do Souto Barreiros, com a faculdade de subdelegar, as competências para dirigir, acompanhar e avaliar as atividades desenvolvidas pelo Departamento de Controlo (DCO), incluindo aplicar sanções e penalizações no âmbito da Condicionalidade e determinar a reposição de valores indevidamente recebidos, e ainda, pelo Gabinete de Planeamento e Relações Comunitárias (GPRC) e pela Unidade de Identificação do Beneficiário (UIBD).
+1 - Delegar no vogal [nome], com a faculdade de subdelegar, as competências para dirigir, acompanhar e avaliar as atividades desenvolvidas pelo Departamento de Controlo (DCO), incluindo aplicar sanções e penalizações no âmbito da Condicionalidade e determinar a reposição de valores indevidamente recebidos, e ainda, pelo Gabinete de Planeamento e Relações Comunitárias (GPRC) e pela Unidade de Identificação do Beneficiário (UIBD).
 
-2 - Delegar no vogal Fernando Manuel Fernandes Alves, com a faculdade de subdelegar, as competências para dirigir, acompanhar e avaliar as atividades desenvolvidas pelo Departamento de Administração Geral e Recursos Humanos (DAG).
+2 - Delegar no vogal [nome], com a faculdade de subdelegar, as competências para dirigir, acompanhar e avaliar as atividades desenvolvidas pelo Departamento de Administração Geral e Recursos Humanos (DAG).
 
-3 - Delegar no vogal João Carlos Mourão Pastorinho da Rosa, com a faculdade de subdelegar, as competências para aprovar os apoios a conceder, nos termos da alínea c) do artigo 5.º do Regulamento do Fundo Florestal Permanente, aprovado e anexo à Portaria n.º 113/2011, de 23 de março, da qual faz parte integrante, e outorgar os respetivos contratos, nos termos da alínea g) do mesmo artigo, até ao limite de (euro) 5 000 000,00, por beneficiário.
+3 - Delegar no vogal [nome], com a faculdade de subdelegar, as competências para aprovar os apoios a conceder, nos termos da alínea c) do artigo 5.º do Regulamento do Fundo Florestal Permanente, aprovado e anexo à Portaria n.º 113/2011, de 23 de março, da qual faz parte integrante, e outorgar os respetivos contratos, nos termos da alínea g) do mesmo artigo, até ao limite de (euro) 5 000 000,00, por beneficiário.
 
 4 - Determinar que a presente deliberação produz efeitos no dia seguinte ao da sua publicação, mantendo em vigor a deliberação n.º 2245/2011, publicada no Diário da República, 2.ª série, n.º 232, de 05 de dezembro de 2011, salvo em tudo o que contrarie o disposto na presente deliberação.
 

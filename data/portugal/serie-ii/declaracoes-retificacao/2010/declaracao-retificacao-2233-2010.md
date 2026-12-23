@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 2233/2010
 
 Rectifica o aviso n.º 18364/2010, publicado no Diário da República, 2.ª série, n.º 181, de 16 de Setembro de 2010, a p. 47444
 
-Faz-se público que, na parte final da lista de candidatos aprovados, onde se lê «Diamantino Tiago Castelo Lopes» deve ler-se «Diamantino Tiago Castelo Roque».
+Faz-se público que, na parte final da lista de candidatos aprovados, onde se lê «[nome]» deve ler-se «[nome]».
 
 11 de Outubro de 2010. - A Presidente do Conselho de Administração, Ana Cristina Carrilho Manteiga.
 

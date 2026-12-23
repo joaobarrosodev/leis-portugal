@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Deliberação de autorização de exercício de competências
 
-O Conselho de Administração (CA) do Modatex ao abrigo do disposto na alínea d) do protocolo que criou o Centro, homologado pela Portaria n.º 135/2011 de 4 de abril, delibera delegar no Diretor do Centro, José Manuel Almeida de Castro, sem prejuízo do direito de avocação, o exercício das competências a seguir descriminadas;
+O Conselho de Administração (CA) do Modatex ao abrigo do disposto na alínea d) do protocolo que criou o Centro, homologado pela Portaria n.º 135/2011 de 4 de abril, delibera delegar no Diretor do Centro, [nome], sem prejuízo do direito de avocação, o exercício das competências a seguir descriminadas;
 
 1 - Em matéria de gestão corrente
 
@@ -153,11 +155,11 @@ O Conselho de Administração (CA) do Modatex ao abrigo do disposto na alínea d
 
 4.4 - Assinar certificados e diplomas referentes à certificação escolar e profissional.
 
-O Conselho de Administração, nos termos do n.º 1 do artigo 46.º do Código do Procedimento Administrativo, deliberou, ainda, autorizar o Diretor do Centro, Dr. José Manuel Almeida de Castro a subdelegar as competências supra referidas em 1.2, 1.4 (até ao limite máximo de despesa de (euro)2.000,00 (dois mil euros), 1.9, 2.2.,2.3, 2.4, 3.1, 3.3., 3.6, 4.1. e 4.3., nas delegadas da Covilhã e de Lisboa.
+O Conselho de Administração, nos termos do n.º 1 do artigo 46.º do Código do Procedimento Administrativo, deliberou, ainda, autorizar o Diretor do Centro, Dr. [nome] a subdelegar as competências supra referidas em 1.2, 1.4 (até ao limite máximo de despesa de (euro)2.000,00 (dois mil euros), 1.9, 2.2.,2.3, 2.4, 3.1, 3.3., 3.6, 4.1. e 4.3., nas delegadas da Covilhã e de Lisboa.
 
 Deliberou ainda autorizar a criação e gestão de um fundo de maneio no valor máximo de (euro)15.000 (quinze mil euros) e um fundo fixo de (euro)400,00 (quatrocentos euros), para a delegação da Covilhã e a criação e gestão de um fundo de maneio com o limite máximo de (euro)15.000,00 (quinze mil euros), um fundo fixo de (euro)500,00 (quinhentos euros) e um Caixa de (euro)100,00 (cem euros), para a delegação de Lisboa.
 
-O Conselho de Administração delibera que ficam expressamente ratificados todos os atos praticados pelo Diretor do Centro, Dr. José Manuel Almeida Castro, desde a data de 18 de dezembro de 2018, no exercício das competências que lhe são delegadas.
+O Conselho de Administração delibera que ficam expressamente ratificados todos os atos praticados pelo Diretor do Centro, Dr. [nome], desde a data de 18 de dezembro de 2018, no exercício das competências que lhe são delegadas.
 
 5 de maio de 2023. - A Presidente do Conselho de Administração, Maria Helena de Carvalho Chaves. - O Vogal em representação da ATP, João Oliveira da Costa.
 

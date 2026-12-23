@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 30/2005
 
-Deliberação n.º 30/2005. - A firma Vedim Pharma (Produtos Químicos e Farmacêuticos), Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 30/2005. - A firma [nome] (Produtos Químicos e Farmacêuticos), Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Valket Retard, cápsula dura de libertação prolongada 100 mg, concedida em 17 de Outubro de 2000, consubstanciada na autorização com os registos n.os 4529889, 3334687, 4529988 e 3334786;
+[nome], cápsula dura de libertação prolongada 100 mg, concedida em 17 de Outubro de 2000, consubstanciada na autorização com os registos n.os 4529889, 3334687, 4529988 e [número];
 
-Valket Retard, cápsula dura de libertação prolongada 200 mg, concedida em 17 de Outubro de 2000, consubstanciada na autorização com os registos n.os 3334885, 4530085 e 3334984;
+[nome], cápsula dura de libertação prolongada 200 mg, concedida em 17 de Outubro de 2000, consubstanciada na autorização com os registos n.os 3334885, 4530085 e 3334984;
 
 requereu ao INFARMED a revogação dos mesmos.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Regulamento n.º 617/2022
 
-Maria Cristina Andrade Pedra Costa, por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de abril de 2022 e publicitado pelo [Edital n.º 216/2022](https://diariodarepublica.pt/dr/detalhe/edital/216-2022-179671348), da mesma data, Vice-Presidente, torna público que a Câmara Municipal aprovou em reunião ordinária de 16 de junho de 2022 e a Assembleia Municipal em sessão ordinária de 22 de junho do corrente ano, o Regulamento do Apoio "RE-ABRIR", cujo teor se publica em anexo.
+[nome], por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de abril de 2022 e publicitado pelo [Edital n.º 216/2022](https://diariodarepublica.pt/dr/detalhe/edital/216-2022-179671348), da mesma data, Vice-Presidente, torna público que a Câmara Municipal aprovou em reunião ordinária de 16 de junho de 2022 e a Assembleia Municipal em sessão ordinária de 22 de junho do corrente ano, o Regulamento do Apoio "RE-ABRIR", cujo teor se publica em anexo.
 
 23 de junho de 2022. - A Vice-Presidente, Maria Cristina Andrade Pedra Costa.
 
@@ -220,7 +222,7 @@ a) Apresentar contrato de arrendamento válido para o espaço comercial, restaur
 
 b) Que o contrato de arrendamento tenha sido celebrado em data posterior ao da abertura da empresa ou do início de atividade.
 
-c) Enviar mensalmente o recibo da renda para o endereço balcao.investidor@funchal.pt, pelo período que durar o pagamento do apoio.
+c) Enviar mensalmente o recibo da renda para o endereço [número], pelo período que durar o pagamento do apoio.
 
 4 - Os apoios previstos serão atribuídos mediante candidatura, por ordem sequencial e de acordo com o momento de apresentação do pedido de apoio, devidamente instruído, até ser esgotada a dotação financeira alocada.
 
@@ -228,7 +230,7 @@ c) Enviar mensalmente o recibo da renda para o endereço balcao.investidor@funch
 
 1 - O pedido de apoio exige, obrigatoriamente, apresentação de candidatura eletrónica, mediante submissão, em formulário próprio disponibilizado no site oficial do Município do Funchal (www.funchal.pt);
 
-2 - Após submissão do formulário de candidatura, o candidato deverá enviar para o endereço eletrónico balcao.investidor@funchal.pt, no prazo de cinco dias, os seguintes documentos:
+2 - Após submissão do formulário de candidatura, o candidato deverá enviar para o endereço eletrónico [número], no prazo de cinco dias, os seguintes documentos:
 
 a) Fotocópia de documento de identificação válido;
 

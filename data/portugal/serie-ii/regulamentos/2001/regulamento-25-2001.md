@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -297,7 +299,7 @@ b) A retirada dos honorários do advogado.
 
 3.9.2.2 - Quando o advogado que está obrigado a subscrever um tal seguro de responsabilidade profissional no Estado-Membro de origem exerça uma actividade profissional num Estado-Membro de acolhimento, deve esforçar-se por obter a extensão deste seguro à sua actividade profissional no Estado-Membro de acolhimento.
 
-3.9.2.3 - Quando as normas do Estado-Membro de origem não exijam que o advogado subscreva tal seguro, ou quando a extensão do seguro prevista no n.º 3.9.2.2 não seja possível, o advogado deve, não obstante, subscrever um seguro para a sua actividade profissional desenvolvida num Estado-Membro de acolhimento ao serviço de clientes desse Estado-Membro de acolhimento, numa medida pelo menos igual à aplicável aos advogados do Estado-Membro de acolhimento, salvo se lhe for impossível obter tal seguro.
+3.9.2.3 - Quando as normas do Estado-Membro de origem não exijam que o advogado subscreva tal seguro, ou quando a extensão do seguro prevista no n.º [número] não seja possível, o advogado deve, não obstante, subscrever um seguro para a sua actividade profissional desenvolvida num Estado-Membro de acolhimento ao serviço de clientes desse Estado-Membro de acolhimento, numa medida pelo menos igual à aplicável aos advogados do Estado-Membro de acolhimento, salvo se lhe for impossível obter tal seguro.
 
 3.9.2.4 - No caso de não ser possível ao advogado obter um seguro em conformidade com as regras precedentes, deve informar os seus clientes do risco de sofrerem prejuízos em consequência da falta de seguro.
 

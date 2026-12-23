@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:41745
 title: Autorização da CNPD n.º 1550/2012
 short_title: null
-summary: Alda Pereira da Silva Oliveira — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Alda Pereira da Silva Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n.º 210/2012
 AUTORIZAÇÃO N.º 1550
 /2012
 I. Do Pedido
-Alda Pereira da Silva Oliveira, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobreiOs
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobreiOs
 Centenários em Portugal: contribuição para o estudo de factores genéticos e ambientais associados à longevidade".
 Serão incluídos no estudo 230 indivíduos com mais de cem anos e 250 indivíduos com idades compreendidas entre os 65 e os 70 anos, enquanto grupo de controlo.
 O contacto com a amostra do estudo será realizado mediante informações das autarquias, instituições de Terceira Idade, Lares de Misericórdia e Centros de Saúde. Os potenciais participantes que pretendam colaborar no estudo, autorizarão estas entidades a transmitirem os seus dados de contacto à investigadora, para que seja posteriormente agendada uma visita domiciliária.
@@ -135,7 +135,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Alda Pereira da Silva Oliveira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre "Os Centenários em Portugal: contribuição para o estudo de factores genéticos e ambientais associados à longevidade".
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

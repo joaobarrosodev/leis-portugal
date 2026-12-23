@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8041-1935-379963
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8041-1935-379963
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/05800/03720372.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:52:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b8a7ab043b85442ff0ee5e2bdbb4853596e00a2aa8cd3b4aaa35b328fd43d6c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:52:14Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8041
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05800/03720372.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05800/03720372.pdf)
+
+Sendo necessário regulay a expediçio dos diplomas de nomeação, promoção, transferência, aposentação, reforma, etc., dos funcionários civis 'e militares do Ministório das Colónias e dos quadros coloniais: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, ohservar,o seguinte: o :
+
+1.º As repartições competentes do Ministério das Colónias, .depais. do despachados os processos relativos a nomeações, promoções, transferências, aposentações, reformas, etc., dos funcionários eivis e militares, redigirão e, sempre com nota de remessa, enviarão-0s respectivos diplomas à Repartição de Contabilidade dêste Ministério a que competir a informação do cabimento de verba. . .
+
+2.º Os diplomas a que se refere o número antecedente serão informados c devolvidos pela competonte Repartição de Contabilidade, quando haja verba aplicável e com cabimento, com a informação dêste, no prazo de quatro dias; quando não haja cabimento de verba e emquanto o não houver, a mesma Repartição guardará os diplomas, na situação de pendentes, até poder dar-lhes o andamento determinado na primeira parte dêste número.
+
+3.º No caso da segunda parte do número anterior, a Repartição de Contabilidade respectiva efectuará as diligências necessárias para a averiguação da existência de verba aplicável e de cabimento nela e para remediar, quanto possível, a falta verificada.
+
+4.º Depois de informados acêrca do cabimento de verba serão os diplomas submetidos à assinatura do Ministro “das Colónias e em seguida enviados ao Tribunal de
+
+Contas para efeito de visto.
+
+5.º Os diplomas para cuja execução, depois de cumpridas as diligências referidas no n.º 3.º, não se obtiver verba aplicável nem cabimento serão devolvidos à procedência com informação nesse sentido.
+
+6.º O disposto na presente portaria é aplicável, núa parte em que o dever ser, a quaisquer minutas de contratos de prestação de serviços ao Estado que tenham de ser lavrados e assinados no Ministério das Colónias.
+
+Ministério das Colônias, 13 de Março de 1935. — O Ministro das Colônias, Armindo Rodrigues Monteiro.

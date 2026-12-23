@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Para efeitos do disposto no [Decreto-Lei n.º 13/94](https://diariodarepublica.p
 
 3 - O referido estudo estará patente, durante 30 dias, na Direcção de Projectos, na sede da EP - Estradas de Portugal, S A.
 
-2 de Agosto de 2011. - O Conselho de Administração: José Castel-Branco - Ana Tomaz.
+2 de Agosto de 2011. - O Conselho de Administração: [nome] - [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/08/152000000/3289432895.pdf)
 

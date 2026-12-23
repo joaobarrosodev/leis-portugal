@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2374437:por
 title: Deliberação n.º 150/2008
 short_title: null
-summary: Exoneração da assistente graduada de patologia clínica Dr.ª Luísa Conceição Garcia Vila Afonso
+summary: Exoneração da assistente graduada de patologia clínica Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 150/2008
 
-Por deliberação do Conselho de administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E.P.E. de 12/12/2008, foi autorizada a exoneração à assistente Graduada de Patologia Clínica, Dr.ª Luísa da Conceição Garcia Vila Afonso, com efeitos a 01/01/2008.
+Por deliberação do Conselho de administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E.P.E. de 12/12/2008, foi autorizada a exoneração à assistente Graduada de Patologia Clínica, Dr.ª [nome], com efeitos a 01/01/2008.
 
 4 de Janeiro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

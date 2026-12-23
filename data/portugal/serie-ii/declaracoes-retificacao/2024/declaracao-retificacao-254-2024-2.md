@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 43, d
 
 Onde se lê:
 
-"Paula Cristina Oliveira Santos"
+"[nome]"
 
 deve ler-se:
 
-"Paula Sofia Oliveira Santos"
+"[nome]"
 
 18 de março de 2024. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

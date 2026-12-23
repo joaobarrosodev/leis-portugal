@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,18 +84,18 @@ validation:
 
 # Portaria n.º 1153/2002 (2.ª série)
 
-Portaria n.º 1153/2002 (2.ª série). - Louvo o major-general Alberto Hugo Rocha Lisboa pela forma eficiente, competente e notável como, durante mais de dois anos, exerceu as funções de subdirector-geral de Pessoal e Recrutamento Militar (DGPRM) do Ministério da Defesa Nacional.
+Portaria n.º 1153/2002 (2.ª série). - Louvo o major-general [nome] pela forma eficiente, competente e notável como, durante mais de dois anos, exerceu as funções de subdirector-geral de Pessoal e Recrutamento Militar (DGPRM) do Ministério da Defesa Nacional.
 
-Oficial-general possuidor de uma longa e prestigiada carreira no Exército e nas Forças Armadas e dotado de vasta experiência nos domínios da organização e gestão militares, em especial nas áreas do pessoal e recursos humanos, o major-general Rocha Lisboa demonstrou, no período em que desempenhou as suas funções, assinaláveis qualidades pessoais, de que se destacam a capacidade de iniciativa, a forte personalidade, o sentido de missão e o espírito de bem-servir.
+Oficial-general possuidor de uma longa e prestigiada carreira no Exército e nas Forças Armadas e dotado de vasta experiência nos domínios da organização e gestão militares, em especial nas áreas do pessoal e recursos humanos, o major-general [nome] demonstrou, no período em que desempenhou as suas funções, assinaláveis qualidades pessoais, de que se destacam a capacidade de iniciativa, a forte personalidade, o sentido de missão e o espírito de bem-servir.
 
-Centrando as suas funções preferencialmente no acompanhamento e desenvolvimento do novo regime do serviço militar e no recrutamento, o major-general Rocha Lisboa contribuiu, com as elevadas competências adquiridas no decurso da sua carreira, para o processo de transição do sistema de prestação obrigatória para um sistema de voluntariado, matéria de grande sensibilidade para o País e para as suas Forças Armadas.
+Centrando as suas funções preferencialmente no acompanhamento e desenvolvimento do novo regime do serviço militar e no recrutamento, o major-general [nome] contribuiu, com as elevadas competências adquiridas no decurso da sua carreira, para o processo de transição do sistema de prestação obrigatória para um sistema de voluntariado, matéria de grande sensibilidade para o País e para as suas Forças Armadas.
 
-Em face da sua elevada capacidade de trabalho, o major-general Rocha Lisboa emprestou, ainda, a sua acção a outras decisivas áreas de trabalho da DGPRM, como sejam, de entre outras, o regime de incentivos à prestação do serviço militar, a definição dos efectivos das Forças Armadas ou a preparação do Dia da Defesa Nacional.
+Em face da sua elevada capacidade de trabalho, o major-general [nome] emprestou, ainda, a sua acção a outras decisivas áreas de trabalho da DGPRM, como sejam, de entre outras, o regime de incentivos à prestação do serviço militar, a definição dos efectivos das Forças Armadas ou a preparação do Dia da Defesa Nacional.
 
-Por tais razões, considero justo reconhecer publicamente os serviços prestados pelo major-general Alberto Hugo Rocha Lisboa como subdirector-geral de Pessoal e Recrutamento Militar, classificando-os como extraordinários, relevantes, distintos e de elevado mérito, deles resultando lustre para a Defesa Nacional, as Forças Armadas e o País.
+Por tais razões, considero justo reconhecer publicamente os serviços prestados pelo major-general [nome] como subdirector-geral de Pessoal e Recrutamento Militar, classificando-os como extraordinários, relevantes, distintos e de elevado mérito, deles resultando lustre para a Defesa Nacional, as Forças Armadas e o País.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o major-general Alberto Hugo Rocha Lisboa.
+Manda o Ministro da Defesa Nacional, nos termos do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o major-general [nome].
 
 19 de Julho de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

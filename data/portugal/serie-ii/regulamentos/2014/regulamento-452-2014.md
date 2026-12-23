@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 452/2014
 
-Dr. Carlos Alexandre Henriques Saldanha, Chefe de Divisão de Administração Urbanismo e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 21 de novembro de 2013.
+Dr. [nome], Chefe de Divisão de Administração Urbanismo e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 21 de novembro de 2013.
 
 Torna público que, a Assembleia Municipal de Elvas, em sessão ordinária de 29 de setembro de 2014, aprovou o Regulamento Municipal do Cartão Smart Jovem oportunamente aprovado em reunião de Câmara Municipal realizada no dia 24 de setembro de 2014 e para os efeitos legais é feita a presente publicação do referido regulamento.
 
@@ -104,7 +106,7 @@ Regulamento Municipal do Cartão Smart Jovem
 
 Nota justificativa
 
-O Cartão Smart Jovem (CSJ) é uma iniciativa desta Autarquia, que visa proporcionar aos jovens, com idade compreendida entre os 16 e os 30 anos, residentes em Elvas e ainda aos jovens que frequente a Escola Superior Agrária de Elvas, um conjunto de vantagens que se traduzem em reduções e isenções em produtos e ou serviços prestados pela Autarquia bem como descontos ao nível do comércio, serviços e indústria elvense.
+O Cartão Smart Jovem (CSJ) é uma iniciativa desta Autarquia, que visa proporcionar aos jovens, com idade compreendida entre os 16 e os 30 anos, residentes em [morada] e ainda aos jovens que frequente a Escola Superior Agrária de Elvas, um conjunto de vantagens que se traduzem em reduções e isenções em produtos e ou serviços prestados pela Autarquia bem como descontos ao nível do comércio, serviços e indústria elvense.
 
 Desta forma é ainda incrementado o desenvolvimento económico do Concelho, uma vez que os comerciantes e outras entidades públicas ou privadas que adiram ao programa fomentarão um potencial aumento de clientelas: os titulares do Cartão Smart Jovem.
 
@@ -132,7 +134,7 @@ O presente Regulamento estabelece os termos, condições de acesso e utilizaçã
 
 ###### Artigo 4.º — Destinatários
 
-O Cartão Smart Jovem destina-se aos jovens, com idade compreendida entre os 16 e os 30 anos, residentes em Elvas e ainda aos jovens que frequente a Escola Superior Agrária de Elvas.
+O Cartão Smart Jovem destina-se aos jovens, com idade compreendida entre os 16 e os 30 anos, residentes em [morada] e ainda aos jovens que frequente a Escola Superior Agrária de Elvas.
 
 ###### Artigo 5.º — Benefícios
 

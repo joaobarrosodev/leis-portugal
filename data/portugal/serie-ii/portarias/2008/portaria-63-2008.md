@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2373873:por
 title: Portaria n.º 63/2008
 short_title: null
-summary: Promoção ao posto de TCOR dos MAJ TODCI 035834-H, Paulo Jorge Ribeiro da Fonseca dos Santos Mendes, e do MAJ TODCI
-  036526-C, António Manuel Estudante Mendes de Oliveira
+summary: Promoção ao posto de TCOR dos MAJ TODCI [número], [nome], e do MAJ TODCI [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,14 +102,14 @@ Quadro de Oficiais TODCI
 
 Tenente-coronel:
 
-MAJ TODCI ADCN 035834-H Paulo Jorge Ribeiro da Fonseca dos Santos Mendes, EMGFA
+MAJ TODCI ADCN [número] [nome], EMGFA
 
-MAJ TODCI Q 036526-C António Manuel Estudante Mendes de Oliveira, AM1
+MAJ TODCI Q [número] [nome], AM1
 
-O primeiro-oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o segundo ocupa provisoriamente, nos termos do n.º 5 do artigo 165º do EMFAR, a vaga deixada em aberto pela passagem à situação reserva do COR TODCI 016530-B António Oliveira da Silva, verificada em 17DEZ07.
+O primeiro-oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191º do EMFAR, e o segundo ocupa provisoriamente, nos termos do n.º 5 do artigo 165º do EMFAR, a vaga deixada em aberto pela passagem à situação reserva do COR TODCI [número] [nome], verificada em 17DEZ07.
 
 Contam a antiguidade e os efeitos administrativos desde 17DEZ07.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-17 de Dezembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+17 de Dezembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

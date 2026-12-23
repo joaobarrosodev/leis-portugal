@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:894169:por
 title: Deliberação n.º 2163/2010
 short_title: null
-summary: Nomeação em regime de substituição da licenciada Dina Maria Nascimento de Brito Alves no cargo de chefe do Departamento
-  de Formação e Certificação de Profissionais da Direcção de Serviços de Formação e Certificação
+summary: Nomeação em regime de substituição da licenciada [nome] no cargo de chefe do Departamento de Formação e Certificação
+  de Profissionais da Direcção de Serviços de Formação e Certificação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,48 +111,14 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerada a vacatura do lugar de Chefe do Departamento de Formação e Certificação de Profissionais da Direcção de Serviços de Formação e Certificação, unidade orgânica de nível II, a partir de 31 de Outubro de 2010 e prevendo-se que persista para além dos sessenta dias, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I. P., (IMTT, IP), no desenvolvimento da qual foram aprovados pela Portaria n.º 545/2007, de 30 de Abril os Estatutos que determinam a sua organização interna, e nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010 e com os artigos 1.º a 8.º do Regulamento que aprova o Regime Retributivo do IMTT,I. P., deliberou, em 20 de Outubro de 2010, nomear a licenciada Dina Maria Nascimento de Brito Alves, para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
+Considerada a vacatura do lugar de Chefe do Departamento de Formação e Certificação de Profissionais da Direcção de Serviços de Formação e Certificação, unidade orgânica de nível II, a partir de 31 de Outubro de 2010 e prevendo-se que persista para além dos sessenta dias, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I. P., (IMTT, IP), no desenvolvimento da qual foram aprovados pela Portaria n.º 545/2007, de 30 de Abril os Estatutos que determinam a sua organização interna, e nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010 e com os artigos 1.º a 8.º do Regulamento que aprova o Regime Retributivo do IMTT,I. P., deliberou, em 20 de Outubro de 2010, nomear a licenciada [nome], para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
 
 A presente nomeação produz efeitos a partir de 1 de Novembro de 2010
 
-Lisboa, 11 de Novembro de 2010. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
+Lisboa, 11 de Novembro de 2010. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
 
 Nota Curricular
 
-I - Dados pessoais
-
-Nome: Dina Maria Nascimento de Brito Alves
-
-Data de nascimento: 21-11-1949
-
-II - Habilitações Literárias
-
-Licenciatura em Finanças, em 1977/01/23, pelo Instituto Superior de Economia, com a classificação final de 14 valores.
-
-III - Experiência Profissional
-
-Categoria - técnica superior do Instituto da Mobilidade e dos Transportes Terrestres
-
-De 1 de Novembro de 2007 até ao presente - exerce as funções de Chefe de Departamento de Formação e Certificação Profissional da Direcção de Serviços de Formação e Certificação.
-
-Desde 1998 a 1 de Novembro de 2007 - exerceu as funções de Chefe de Divisão do Acesso à Actividade da Direcção de Serviços de Transportes Rodoviários de Mercadorias.
-
-Desde 1 de Novembro de 2007, nomeada Vice-Presidente do Júri de Exames de Capacidade Profissional, bem como, desde Junho de 2008, suplente, para a prova escrita, do Presidente do Júri de Exame para a Certificação de Maquinistas e Agente de Acompanhamento de Comboios.
-
-De 1995 a 2000, nomeada vogal para os júris de exames para obtenção de capacidade profissional para transporte rodoviário de mercadorias por conta de outrem, de âmbito nacional, e desde 1997, de âmbito internacional. Nomeada Presidente do júri destes exames, de âmbito nacional, em 1998.
-
-Nomeada em 2000 Vice-Presidente do Júri de Exames de Gerentes de Transportes Rodoviários, para a área de Mercadorias.
-
-Substituta do Presidente do Júri de exames para Técnicos Transitários.
-
-De 1995 a 1998 - funções de técnica superior principal da carreira de economista na extinta Direcção-Geral de Transportes Terrestres, na Direcção de Serviços de Transportes Rodoviários de Mercadorias, Divisão de Acesso à Actividade.
-
-Em Novembro/Dezembro de 1994 - funções na Divisão de Estatística da Direcção de Serviços de Planeamento e Estatística da DGCI, exerceu funções de gestão de base tributária do IRC, com vista a produção de posterior relatório, tendo também colaborado no trabalho de equiparação das rubricas orçamentais do OGE de 1994 ao de 1995, com vista à transição dos respectivos saldos.
-
-De 1977 a Novembro de 1994 - funções na extinta Direcção-Geral da Marinha de Comércio (DGMC), um dos organismos que deu origem à Direcção-Geral de Navegação e Transportes Marítimos, Direcção-Geral de Portos, Navegação e Transportes Marítimos e, actualmente Instituto Portuário e dos Transportes Marítimos,
-
-Em Julho de 1970 - admitida na função pública, na Agência Militar.
-
-De Junho de 1987 a Fevereiro de 1989, também exerceu funções como técnica de contas, na DATA E, uma empresa de estudos de mercado, associada à Marktest, tendo também colaborado na publicação General and Marketing Facts, brochura então publicada regularmente por esta última empresa, que tratava da divulgação de dados económicos, financeiros e de mercado.
+[…]
 
 203949978

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,15 +207,15 @@ c) Maior duração do vínculo à Administração Pública, em sentido amplo, ai
 
 18 - Composição e identificação do júri:
 
-Presidente: Fausto José Conceição Alexandre Pinto - Assistente Graduado Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
+Presidente: [nome] - Assistente Graduado Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-1.º Vogal Efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos: Dulce Alves Brito - Assistente Graduada Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
+1.º Vogal Efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos: [nome] - Assistente Graduada Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-2.º Vogal Efetivo: João Manuel Frazão Rodrigues de Sousa - Assistente Graduado Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
+2.º Vogal Efetivo: [nome] - Assistente Graduado Sénior - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-1.º Vogal Suplente: Maria Manuela Gouveia Fiúza das Neves - Assistente Graduada - Unidade Local de Saúde de Santa Maria, E. P. E.;
+1.º Vogal Suplente: [nome] - Assistente Graduada - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-2.º Vogal Suplente: Pedro Pinto Cardoso - Assistente Graduado - Unidade Local de Saúde de Santa Maria, E. P. E.
+2.º Vogal Suplente: [nome] - Assistente Graduado - Unidade Local de Saúde de Santa Maria, E. P. E.
 
 19 - Política de igualdade: em cumprimento do disposto na alínea h) do artigo 9.º da Constituição da República Portuguesa e no artigo 99.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, na sua redação atual, a Unidade Local de Saúde de Santa Maria, E. P. E. promove ativamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação, e assegura os princípios da igualdade de oportunidades, da imparcialidade, da boa-fé e da não discriminação, bem como da publicidade, assentando o presente processo de recrutamento na adequação dos trabalhadores às funções a desempenhar.
 

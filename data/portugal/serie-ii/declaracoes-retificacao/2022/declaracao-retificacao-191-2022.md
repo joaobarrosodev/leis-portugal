@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Por ter saído com inexatidões a [Portaria n.º 357/2022](https://diariodarepub
 
 Onde se lê:
 
-1.º parágrafo: «Louvo, por proposta do Chefe do Sub-Registo do Ministério da Defesa Nacional, o 19735884 Sargento-Mor de Comunicações [...];»
+1.º parágrafo: «Louvo, por proposta do Chefe do Sub-Registo do Ministério da Defesa Nacional, o [número] Sargento-Mor de Comunicações [...];»
 
-Último parágrafo: «[...] concedo a Medalha da Defesa Nacional, 3.ª classe, ao NII 19735884, Sargento-Mor de Comunicações [...]»
+Último parágrafo: «[...] concedo a Medalha da Defesa Nacional, 3.ª classe, ao NII [número], Sargento-Mor de Comunicações [...]»
 
 deve ler-se:
 
-1.º parágrafo: «Louvo, por proposta do Chefe do Sub-Registo do Ministério da Defesa Nacional, o 902088 Sargento-Mor de Comunicações [...]»
+1.º parágrafo: «Louvo, por proposta do Chefe do Sub-Registo do Ministério da Defesa Nacional, o [número] Sargento-Mor de Comunicações [...]»
 
-Último parágrafo: «[...] concedo a Medalha da Defesa Nacional, 3.ª classe, ao 902088 Sargento-Mor de Comunicações [...]»
+Último parágrafo: «[...] concedo a Medalha da Defesa Nacional, 3.ª classe, ao [número] Sargento-Mor de Comunicações [...]»
 
 23 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

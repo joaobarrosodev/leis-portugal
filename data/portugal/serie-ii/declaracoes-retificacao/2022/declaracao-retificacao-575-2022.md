@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ Faz-se público que o [Aviso n.º 11654/2022](https://diariodarepublica.pt/dr/de
 
 Onde se lê:
 
-«Plano Municipal de Defesa da Floresta Contra Incêndios de Resende 2021-2030
+«Plano Municipal de Defesa da Floresta Contra Incêndios [nome] 2021-2030
 
 Dr. Manuel Garcez Trindade, na qualidade de Presidente da Câmara Municipal de Resende:
 
-Faz público que, na sessão da Assembleia Municipal de 29 de abril de 2022, sob proposta da Câmara Municipal, deliberou aprovar o PMDFCI - Plano Municipal de Defesa da Floresta Contra Incêndios de Resende, para vigorar entre os anos 2021 e 2030.
+Faz público que, na sessão da Assembleia Municipal de 29 de abril de 2022, sob proposta da Câmara Municipal, deliberou aprovar o PMDFCI - Plano Municipal de Defesa da Floresta Contra Incêndios [nome], para vigorar entre os anos 2021 e 2030.
 
 Mais se torna público que, os documentos do referido Plano ficarão disponíveis, com carácter de permanência no sítio eletrónico do Município de Resende (https://www.cm-resende.pt) onde poderão ser consultados.
 
@@ -111,11 +113,11 @@ O PMDFCI de Resende entra em vigor no dia seguinte ao da sua publicação na 2.�
 
 deve ler-se:
 
-«Plano Municipal de Defesa da Floresta Contra Incêndios de Resende 2021-2030
+«Plano Municipal de Defesa da Floresta Contra Incêndios [nome] 2021-2030
 
 Dr. Manuel Garcez Trindade, na qualidade de presidente da Câmara Municipal de Resende:
 
-Faz público que, na sessão da Assembleia Municipal de 29 de abril de 2022, sob proposta da Câmara Municipal, deliberou aprovar o PMDFCI - Plano Municipal de Defesa da Floresta Contra Incêndios de Resende, para vigorar entre os anos 2021 e 2030.
+Faz público que, na sessão da Assembleia Municipal de 29 de abril de 2022, sob proposta da Câmara Municipal, deliberou aprovar o PMDFCI - Plano Municipal de Defesa da Floresta Contra Incêndios [nome], para vigorar entre os anos 2021 e 2030.
 
 Mais se torna público que, os documentos do referido Plano ficarão disponíveis, com carácter de permanência no sítio eletrónico do Município de Resende (https://www.cm-resende.pt) onde poderão ser consultados.
 
@@ -123,13 +125,13 @@ O PMDFCI de Resende entra em vigor no dia seguinte ao da sua publicação na 2.�
 
 16 de maio de 2022. - O Presidente da Câmara, Dr. M. Garcez Trindade.
 
-Plano Municipal de Defesa da Floresta Contra Incêndios de Resende
+Plano Municipal de Defesa da Floresta Contra Incêndios [nome]
 
 Artigo 1.º
 
 Âmbito Territorial
 
-O Plano Municipal de Defesa da Floresta Contra Incêndios de Resende, adiante designado por PMDFCI - Resende, ou Plano, de âmbito municipal, na sua área de abrangência, mereceu parecer prévio favorável da Comissão Municipal de Defesa da Floresta (CMDF), a 30 de novembro de 2021 e parecer vinculativo positivo do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), a 21 de dezembro de 2021, tendo sido sujeito a consulta pública, publicitada por Edital e Aviso n.º 85/2022, publicado na Segunda Série do Diário da República n.º 17, de 25 de janeiro de 2022, de acordo com determinado nos n.os 6 e 7 do artigo 4.º do Anexo ao referido [Despacho n.º 443-A/2018](https://diariodarepublica.pt/dr/detalhe/despacho/443-a-2018-114493095), de 5 de janeiro, na sua atual redação, que estabelece o Regulamento Plano Municipal de Defesa da Floresta Contra Incêndios. Este contém as ações necessárias à defesa da floresta contra incêndios e, para além das ações de prevenção, incluem a previsão e a programação integrada das intervenções das diferentes entidades envolvidas perante a eventual ocorrência de incêndio.
+O Plano Municipal de Defesa da Floresta Contra Incêndios [nome], adiante designado por PMDFCI - Resende, ou Plano, de âmbito municipal, na sua área de abrangência, mereceu parecer prévio favorável da Comissão Municipal de Defesa da Floresta (CMDF), a 30 de novembro de 2021 e parecer vinculativo positivo do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), a 21 de dezembro de 2021, tendo sido sujeito a consulta pública, publicitada por Edital e Aviso n.º 85/2022, publicado na Segunda Série do Diário da República n.º 17, de 25 de janeiro de 2022, de acordo com determinado nos n.os 6 e 7 do artigo 4.º do Anexo ao referido [Despacho n.º 443-A/2018](https://diariodarepublica.pt/dr/detalhe/despacho/443-a-2018-114493095), de 5 de janeiro, na sua atual redação, que estabelece o Regulamento Plano Municipal de Defesa da Floresta Contra Incêndios. Este contém as ações necessárias à defesa da floresta contra incêndios e, para além das ações de prevenção, incluem a previsão e a programação integrada das intervenções das diferentes entidades envolvidas perante a eventual ocorrência de incêndio.
 
 Artigo 2.º
 

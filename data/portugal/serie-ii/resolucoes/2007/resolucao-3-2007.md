@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,9 +132,9 @@ Assim:
 
 Ao abrigo do artigo 9.º dos Estatutos do ICEP Portugal, I. P., aprovados pelo [Decreto-Lei n.º 264/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2000-532862), de 18 de Outubro, com a redacção introduzida pelos Decretos-Leis n.os [35-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2003-361880), de 27 de Fevereiro, e [77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março, e nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado Abel Cubal Tavares de Almeida do cargo de vogal do conselho directivo do ICEP Portugal, I. P., e do cargo de vogal do Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento, I. P. (IAPMEI), cargos para os quais foi nomeado nos termos da resolução n.º 28/2005 (2.ª série), de 6 de Junho.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de vogal do conselho directivo do ICEP Portugal, I. P., e do cargo de vogal do Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento, I. P. (IAPMEI), cargos para os quais foi nomeado nos termos da resolução n.º 28/2005 (2.ª série), de 6 de Junho.
 
-2 - Nomear, sob proposta dos Ministros de Estado e dos Negócios Estrangeiros e da Economia e da Inovação, vogal do conselho directivo do ICEP o Prof. Doutor Rui Manuel Boavista Vieira Marques.
+2 - Nomear, sob proposta dos Ministros de Estado e dos Negócios Estrangeiros e da Economia e da Inovação, vogal do conselho directivo do ICEP o Prof. [nome].
 
 3 - Estabelecer que a presente resolução produz efeitos desde a data da sua aprovação.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:204338622:por
 title: Portaria n.º 870/2022
 short_title: null
-summary: Concessão da Medalha de Filantropia e Dedicação, grau prata, à assistente técnica administrativa Elisabete Neves
-  Reis Dias
+summary: Concessão da Medalha de Filantropia e Dedicação, grau prata, à assistente técnica administrativa [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a da medalha de filantropia e dedicação, grau prata, à 21515792 ASS TEC ADMIN Elisabete Neves Reis Dias, pelos relevantes serviços prestados ao ISN considerados como muito importantes no âmbito, indireto, do salvamento marítimo e socorro a náufragos.
+É concedida a da medalha de filantropia e dedicação, grau prata, à [número] ASS TEC ADMIN [nome], pelos relevantes serviços prestados ao ISN considerados como muito importantes no âmbito, indireto, do salvamento marítimo e socorro a náufragos.
 
 25-11-2022. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3939-1924-650493
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3939-1924-650493
+  content_url: https://files.diariodarepublica.pt/1s/1924/03/05000/03460346.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:03:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: be9962029f9b0c06af1a1cd25ebee77bcc2682cf91e01f58280ac6211486599f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:03:14Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3939
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/05000/03460346.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/05000/03460346.pdf)
+
+Determinando a lei n.º 1:552, de 1 do mês corrente, no n.º 2.º do & 2.º do seu artigo 1.º, que a taxa do papel selado passe a ser de 1810, incluindo o custo do papel; existindo ainda em circulação e em depósito na Casa da Moeda papel selado da taxa de 430, nos termos da lei n.º 1:198, de 31 de Agosto de 1921, o qual não pode ser prontamente trocado, 6 havendo toda a converiiência para o Estado no aproveitamento. dêsse papel antes de entrar no consumo o da nova taxa: manda o Govêrno da República Portuguesa declarar, pelo Ministro das Finanças, que no papel selado da taxa de $30 é permitido, até 31 de Maio do corrente ano, completar a taxa devida, segundo a nova lei, com a aposição de estampilhas do mesmo na - importância de S70, que serão inutilizadas nos termos regulamentares pelo signatário do documento escrito no mesmo papel. .
+
+Paços do Govêrno da República, 6 de Março de 1924. — O Ministro das Finanças, :llvaro Xavier de Castro.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -410,7 +412,7 @@ c) Os animais em situação de sequestro sanitário ficam alojados nas celas sem
 
 ###### Artigo 22.º — Entregas voluntárias de animais
 
-1 - Qualquer pessoa individual ou coletiva, residente em Alandroal, pode voluntariamente entregar no CRO cães e gatos de que seja dono ou detentor, nos seguintes casos, e sempre mediante o preenchimento de impresso próprio e o pagamento prévio da respetiva taxa:
+1 - Qualquer pessoa individual ou coletiva, residente em [morada], pode voluntariamente entregar no CRO cães e gatos de que seja dono ou detentor, nos seguintes casos, e sempre mediante o preenchimento de impresso próprio e o pagamento prévio da respetiva taxa:
 
 a) Para eutanásia, no caso de lesão ou doença irrecuperável do animal, claramente visível ou devidamente comprovada por atestado do médico veterinário assistente, e que lhe cause significativo sofrimento, ou no caso de perturbações comportamentais graves e persistentes do animal que ponham em causa a integridade física, a saúde ou a segurança de pessoas ou de outros animais, depois de cumpridas as medidas de isolamento e quarentena estabelecidas no Programa Nacional de Luta e Vigilância - PNLVERAZ quando aplicáveis;
 

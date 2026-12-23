@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,12 +99,12 @@ validation:
 
 Por despacho de 29 de Agosto de 2008, de SS. Ex.ª o Secretário de Estado da Administração Pública, ao abrigo da competência delegada no [Despacho n.º 17553/2008](https://diariodarepublica.pt/dr/detalhe/despacho/17553-2008-3233188), de 17 de Junho, publicado no Diário da República, 2.ª Série, n.º 124, de 30 de Junho de 2008, na situação de mobilidade especial autorizados a passar à licença extraordinária, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro:
 
-Jorge Eduardo Câmara Lomelino Câmara, chefe de serviço de psiquiatria da carreira médica hospitalar, do quadro do Instituto da Droga e da Toxicodependência, IP, pelo período de treze anos, com início em 15 de Julho de 2008;
+[nome], chefe de serviço de psiquiatria da carreira médica hospitalar, do quadro do Instituto da Droga e da Toxicodependência, IP, pelo período de treze anos, com início em 15 de Julho de 2008;
 
-Marinela de Deus Rosa Rosado, chefe de serviço de psiquiatria da carreira médica hospitalar, do quadro do Instituto da Droga e da Toxicodependência, IP, pelo período de dez anos, com início em 15 de Julho de 2008;
+[nome], chefe de serviço de psiquiatria da carreira médica hospitalar, do quadro do Instituto da Droga e da Toxicodependência, IP, pelo período de dez anos, com início em 15 de Julho de 2008;
 
-Elisa Maria Soares de Almeida, assistente administrativo especialista, do quadro da Administração Regional de Saúde do Centro, IP, Serviços do âmbito da Sub-região de Saúde de Viseu, pelo período de dez anos, com início em 1 de Agosto de 2008;
+[nome], assistente administrativo especialista, do quadro da Administração Regional de Saúde do Centro, IP, Serviços do âmbito da Sub-região de Saúde de Viseu, pelo período de dez anos, com início em 1 de Agosto de 2008;
 
-Pedro Manuel Grave dos Santos, técnico profissional principal, do quadro da ex-Direcção-Geral das Instalações e Equipamentos da Saúde, pelo período de cinco anos, com início em 29 de Julho de 2008.
+[nome], técnico profissional principal, do quadro da ex-Direcção-Geral das Instalações e Equipamentos da Saúde, pelo período de cinco anos, com início em 29 de Julho de 2008.
 
 30 de Setembro de 2008. - O Secretário-Geral, João Nabais.

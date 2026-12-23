@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Beneficiário ... Valor(em euros) ... Deliberação
 
 Associação Pinhais do Zêzere ... 19 200,00 ... 16-1-2002
 
-Grupo Desportivo Pampilhosense ... 15 961,53 ... 16-1-2002
+Grupo Desportivo [nome] ... 15 961,53 ... 16-1-2002
 
 Adesa - Assoc. de Desenv. da Serra do Açôr ... 29 040,00 ... 16-1-2002
 
@@ -108,7 +110,7 @@ Associação Europeia dos Eleitos de Montanha ... 800,00 ... 20-2-2002
 
 Santa Casa da Misericórdia ... 8 159,19 ... 6-3-2002
 
-Liga de Melhoramentos da Póvoa da Raposeira ... 750,00 ... 15-5-2002
+Liga de Melhoramentos da [nome] ... 750,00 ... 15-5-2002
 
 Junta de Freguesia de Unhais-o-Velho ... 167,85 ... 15-5-2002
 
@@ -178,7 +180,7 @@ Lousamel ... 1 750,00 ... 9-9-2002
 
 Adesa - Assoc. de Desenv. da Serra do Açôr ... 2 686,05 ... 18-9-2002
 
-Grupo Musical Fraternidade Pampilhosense ... 2 500,00 ... 18-9-2002
+Grupo Musical [nome] ... 2 500,00 ... 18-9-2002
 
 Casa do Concelho de Pampilhosa da Serra ... 3 000,00 ... 20-11-2002
 

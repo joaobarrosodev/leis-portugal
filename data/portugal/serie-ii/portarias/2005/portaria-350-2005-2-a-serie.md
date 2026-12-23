@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 350/2005 (2.ª série)
 
-Portaria n.º 350/2005 (2.ª série). - O coronel reformado António Manuel Marques Júnior, deputado à Assembleia da República, é um dos parlamentares mais conhecidos e prestigiados da área de segurança e defesa. Durante o período desta legislatura foi um interlocutor de elevada responsabilidade, notável sentido de estado e profundo sentido de oportunidade na discussão dos assuntos de defesa nacional. Os consensos essenciais em matérias de defesa nacional são muito tributários do seu modo de agir e proceder.
+Portaria n.º 350/2005 (2.ª série). - O coronel reformado [nome], deputado à Assembleia da República, é um dos parlamentares mais conhecidos e prestigiados da área de segurança e defesa. Durante o período desta legislatura foi um interlocutor de elevada responsabilidade, notável sentido de estado e profundo sentido de oportunidade na discussão dos assuntos de defesa nacional. Os consensos essenciais em matérias de defesa nacional são muito tributários do seu modo de agir e proceder.
 
 O conhecimento profundo dos assuntos relacionados com as Forças Armadas, aliado a um sentido de dever e bem servir, contribuiu de forma decisiva para que fossem partilhados com o principal partido da oposição os grandes assuntos e os documentos estruturantes relativos à política de defesa nacional, guardando, em todos os momentos, impecável sentido de reserva de estado.
 
-Durante este período foram revistos o Conceito Estratégico de Defesa Nacional, o CEM, o SF e as MFA, tendo o coronel Marques Júnior, no decorrer dos debates e das negociações, demonstrado elevado sentido de estado, promovendo o diálogo e obtendo os consensos necessários com vista ao cumprimento dos objectivos propostos, tão importantes para o bom funcionamento da instituição militar e sua modernização.
+Durante este período foram revistos o Conceito Estratégico de Defesa Nacional, o CEM, o SF e as MFA, tendo o coronel [nome], no decorrer dos debates e das negociações, demonstrado elevado sentido de estado, promovendo o diálogo e obtendo os consensos necessários com vista ao cumprimento dos objectivos propostos, tão importantes para o bom funcionamento da instituição militar e sua modernização.
 
 Ainda no decorrer da legislatura, foi constante a dedicação com que acompanhou de perto as questões de defesa, formulando, sempre que necessário, avisados conselhos, críticas ponderadas, mantendo sempre uma atitude digna e pautando as suas intervenções com elevada correcção, fossem ou não concordantes com o Governo.
 
 Assim:
 
-Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe o coronel reformado António Manuel Marques Júnior.
+Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe o coronel reformado [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

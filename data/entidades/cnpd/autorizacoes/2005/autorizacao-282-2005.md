@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7417
 title: Autorização da CNPD n.º 282/2005
 short_title: null
-summary: JOÃO LUÍS CANEVA MOUTINHO RIBEIRO DA CRUZ — Tese de doutoramento, actividade e condição física
+summary: '[nome] — Tese de doutoramento, actividade e condição física'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO LUÍS CANEVA MOUTINHO RIBEIRO DA CRUZ'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc 832/05
 Autorização n°2e≥ /2005 1) O pedido
-O mestre João Luís Caneva Moutinho Ribeira da Cruz vem notificar um tratamento de dados pessoais respeitante à tese de doutoramento que está a preparar no âmbito da
+O mestre [nome] vem notificar um tratamento de dados pessoais respeitante à tese de doutoramento que está a preparar no âmbito da
 Facultad de Ciencias del Deporte, Universidad de Extremadura, Espanha.
 Pretende avaliar o impacto verificado ao longo de 3 anos, em jovens do sexo masculino que frequentam o 10º ano do ensino secundário e o 1º ano do ensino superior, no que respeita a marcadores de stress oxidativo e capacidade anti-oxidante do organismo, na composição corporal e capacidade cardio-respiratória, provocadas pelas alterações nos seus hábitos alimentares e de actividade física"
 Para tal necessita de "realizar alguns testes em alunos do 10° ano e acompanhá-los ao longo do seu percurso no ensino secundário (10°, 11° e 12º anos) necessitando apenas de uma semana por ano para a recolha de dados, em Maio de 2005, 2006 e 2007). No entanto durante esse semana, somente será necessário proceder à recolha de sangue, entre as 08.30H e as 11.00F'
@@ -141,7 +141,7 @@ DE PROTECÇÃO DE DADOS estejam identificados apenas com um código cuja chave e
 A destruição dos documentos (em suporte de papel e informático) e das amostras de sangue, ocorrerá 6 meses após a última recolha, i.e., Novembro de 2008, conforme declarado pelo responsável.
 III) Conclusão
 A CNPD autoriza, pois, o tratamento de dados declarado, nas seguintes condições:
-1. Responsável: João Luís Caneva Moutinho Ribeiro da Cruz 2. Finalidade: Trabalho de investigação, destinado a tese de doutoramento na área da fisiologia - actividade fisíca e saúde - com vista a verificar "quais as alterações que os hábitos alimentares e de actividade fisica provocam ao nível da composição corporal, VO2máx, peri-oxidação lipídica e capacidade anti-oxidante".
+1. Responsável: [nome] 2. Finalidade: Trabalho de investigação, destinado a tese de doutoramento na área da fisiologia - actividade fisíca e saúde - com vista a verificar "quais as alterações que os hábitos alimentares e de actividade fisica provocam ao nível da composição corporal, VO2máx, peri-oxidação lipídica e capacidade anti-oxidante".
 3. Categorias de dados pessoais tratados: Identificação dos titulares mediante indicação do nome; informações relativas à sáude, hábitos alimentares e tabágicos constantes dos questionários anexos à declaração.
 4. Entidades às quais os dados podem ser comunicados: não há.
 5. Entidade encarregue do processamento dos dados: a responsável.
@@ -156,7 +156,7 @@ Internet: http://www.cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Lisboa, 7 de Junho de 2005
-Luís Lingnau da Silveira (Presidente e relator)
+[nome] Lingnau da Silveira (Presidente e relator)
 Arden C
 Amadeu Guerra
 Luís Barroso

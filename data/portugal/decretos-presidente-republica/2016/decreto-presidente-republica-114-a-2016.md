@@ -4,8 +4,8 @@ id: pt:dre:105604803:por
 title: Decreto do Presidente da República n.º 114-A/2016
 short_title: null
 summary: É indultada, parcialmente, na medida de um ano, a pena de prisão cuja execução foi modificada para o regime de permanência
-  na habitação com vigilância eletrónica, aplicada a Alfredo Rodrigues da Cruz, de 85 anos de idade, no Proc.º n.º 525/14.0TXCBR-F,
-  do Tribunal de Execução de Penas de Coimbra - Secção Única, por razões humanitárias
+  na habitação com vigilância eletrónica, aplicada a [nome], de 85 anos de idade, no Proc.º n.º [número], do Tribunal de Execução
+  de Penas de Coimbra - Secção Única, por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -90,7 +90,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, parcialmente, na medida de um ano, a pena de prisão cuja execução foi modificada para o regime de permanência na habitação com vigilância eletrónica, aplicada a Alfredo Rodrigues da Cruz, de 85 anos de idade, no Proc.º n.º 525/14.0TXCBR-F, do Tribunal de Execução de Penas de Coimbra - Secção Única, por razões humanitárias.
+É indultada, parcialmente, na medida de um ano, a pena de prisão cuja execução foi modificada para o regime de permanência na habitação com vigilância eletrónica, aplicada a [nome], de 85 anos de idade, no Proc.º n.º [número], do Tribunal de Execução de Penas de Coimbra - Secção Única, por razões humanitárias.
 
 Assinado em 22 de dezembro de 2016.
 

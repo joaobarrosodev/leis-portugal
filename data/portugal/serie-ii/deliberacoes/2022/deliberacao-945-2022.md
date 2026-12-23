@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:200305613:por
 title: Deliberação n.º 945/2022
 short_title: null
-summary: Designa, em regime de substituição, por urgente conveniência do serviço, Susana Rita Caria Gerald Queiroz da Fonseca
-  e Costa para exercer o cargo de coordenadora do Núcleo de Contratação Pública do Instituto de Gestão Financeira da Educação,
-  I. P.
+summary: Designa, em regime de substituição, por urgente conveniência do serviço, [nome] para exercer o cargo de coordenadora
+  do Núcleo de Contratação Pública do Instituto de Gestão Financeira da Educação, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +93,7 @@ validation:
 
 # Deliberação n.º 945/2022
 
-1 - Ao abrigo e no cumprimento do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na redação em vigor, nos artigos 21.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação vigente o Conselho Diretivo do IGeFE, reunido no dia 21 de julho de 2022, deliberou designar, por urgente conveniência de serviço, Susana Rita Caria Gerald Queiroz da Fonseca e Costa para o exercício do cargo de coordenadora do Núcleo de Contratação Pública, em regime de substituição.
+1 - Ao abrigo e no cumprimento do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na redação em vigor, nos artigos 21.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação vigente o Conselho Diretivo do IGeFE, reunido no dia 21 de julho de 2022, deliberou designar, por urgente conveniência de serviço, [nome] para o exercício do cargo de coordenadora do Núcleo de Contratação Pública, em regime de substituição.
 
 2 - A ora designada possui currículo académico e profissional que evidencia o perfil adequado e demonstrativo de aptidão e da experiência profissional necessárias para o desempenho do cargo em que é investida, e cuja nota curricular se anexa ao presente despacho.
 
@@ -102,26 +103,6 @@ validation:
 
 Nota curricular
 
-Susana Rita Caria Gerald Queiroz da Fonseca e Costa.
-
-I - Habilitações Académicas:
-
-Licenciatura em Direito pela Universidade Internacional.
-
-II - Formação Profissional:
-
-Formação Inicial para Técnicos Superiores, pela Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas - INA; frequência de diversos cursos, ações de formação e seminários, nomeadamente nas áreas de contratação pública, direito administrativo, gestão dos recursos humanos, regime jurídico do trabalho em funções públicas, SIADAP, tecnologias da informação e comunicação, e contabilidade.
-
-III - Percurso e Experiência Profissional:
-
-Técnica Superior na Divisão de Aquisições e Administração Geral, do Departamento de Gestão Financeira e Patrimonial do Tribunal de contas (2022);
-
-Técnica Superior no Núcleo de Contratação, do Departamento de Administração Geral, do Instituto de Gestão Financeira e Equipamentos de Justiça, I. P. (2014-2022);
-
-Técnica Superior na Direção de Serviços de Orçamento das Escolas, no Gabinete de Gestão Financeira do Ministério da Educação/Direção-Geral de Planeamento e Gestão Financeira do Ministério da Educação (2011-2014);
-
-Exerceu funções de tesoureira (2010-2011) e na contabilidade gestão de pessoal e vencimentos (2004-2010) na Escola Secundária de Camarate;
-
-Advogada (2002-2004) e advogada estagiária (2000-2002).
+[…]
 
 315624628

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,62 +100,62 @@ Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencio
 
 a) TINF:
 
-TENG TINF 133389 F Carlos Jorge Mazaroto Pombeiro DCSI
+TENG TINF [número] F [nome]
 
-TENG TINF 134440 E Fernando Manuel dos Santos Fonseca DCSI
+TENG TINF [número] E [nome]
 
 b) TOCC:
 
-TENG TOCC 133519 H Marco Paulo da Vasa Morais Ferreira BA1
+TENG TOCC [número] H [nome] BA1
 
 c) TOMET:
 
-TENG TOMET 133551 A Telmo Filipe Fernandes de Frias BA5
+TENG TOMET [número] A [nome] BA5
 
 d) TOCART:
 
-TENG TOCART 129235 J André Alexandre Barros Casimiro BA5
+TENG TOCART [número] J [nome] BA5
 
 e) TODCI:
 
-TENG TODCI 133532 E António Pedro Boavida Sequeira Costa CA
+TENG TODCI [número] E [nome]
 
-TENG TODCI 134486 C Rui Gomes Lopes CA
+TENG TODCI [número] C [nome]
 
 f) TMMA:
 
-TENG TMMA 129421 A Paulo Fernando Fonseca Costa BA6
+TENG TMMA [número] A [nome] BA6
 
-TENG TMMA 132111 A Miguel Bruno Ascenção Carneiro BA1
+TENG TMMA [número] A [nome] BA1
 
 g) TMAEQ:
 
-TENG TMAEQ 134739 L António Rui Hilário de Azevedo DMSA
+TENG TMAEQ [número] L [nome]
 
 h) TABST:
 
-TENG TABST 133153 B Sérgio Alexandre Vilela Campão DAT
+TENG TABST [número] B [nome]
 
 i) TPAA:
 
-TENG TPAA 129445 J Vítor Emanuel de Carvalho Rodrigues de Almeida AT1
+TENG TPAA [número] J [nome] AT1
 
-TENG TPAA 133230 K Daniela Filipa Alves dos Anjos Morato Lourenço DP
+TENG TPAA [número] K [nome]
 
-TENG TPAA 129428 J Tiago Miguel Antunes Teotoneo AFA
+TENG TPAA [número] J [nome]
 
 j) TS:
 
-ALF TS 126109 G Liliana Faustino Martins HFA (*)
+ALF TS [número] G [nome] (*)
 
-TENG TS 129552 H Ana Isabel Antunes Barata Martins Ferrão CMA
+TENG TS [número] H [nome]
 
-TENG TS 131773 D Lourdes Triana Santos de Andrade CMA
+TENG TS [número] D [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT2010.
 
 Mantêm a posição remuneratória em que se encontram, com excepção do militar indicado com (*) que é integrado na posição remuneratória 1 do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14OUT.
 
-12 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, Carlos José Tia, TGEN/PILAV.
+12 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, [nome], TGEN/PILAV.
 
 204699535

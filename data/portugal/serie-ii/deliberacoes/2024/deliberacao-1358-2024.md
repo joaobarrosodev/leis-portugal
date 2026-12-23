@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:891174412:por
 title: Deliberação n.º 1358/2024
 short_title: null
-summary: Renovação da comissão de serviço da mestre Amélia Santos Areias Carr no cargo de chefe do Departamento de Equipamentos
-  e Infraestruturas de Transporte.
+summary: Renovação da comissão de serviço da mestre [nome] no cargo de chefe do Departamento de Equipamentos e Infraestruturas
+  de Transporte.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ validation:
 
 Pelo [Aviso n.º 278/2021](https://diariodarepublica.pt/dr/detalhe/aviso/278-2021-153025624), publicado no Diário da República, n.º 3, 2.ª série, de 06.01.2021 e divulgado na Bolsa de Emprego Público, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - Chefe de Departamento de Equipamentos e Infraestruturas de Transporte da Direção de Serviços Regulamentação Técnica, de Qualidade e Segurança do Instituto da Mobilidade e dos Transportes, I. P. - conforme n.º 2 do artigo 2.º da Portaria n.º 209/2015, de 16 de julho, que aprovou em anexo os Estatutos do IMT, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do respetivo júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EDP), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), na sua versão atual, o Conselho Diretivo do IMT, I. P. por deliberação 20 de outubro de 2021 designou, em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe de Departamento de Equipamentos e Infraestruturas de Transporte, a mestre Amélia Santos Areias Carr, publicada no Diário da República, n.º 220/2021, 2.ª série, de 12.11.2021, como [Deliberação n.º 1177/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/1177-2021-174250738), de 12 de novembro.
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do respetivo júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EDP), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), na sua versão atual, o Conselho Diretivo do IMT, I. P. por deliberação 20 de outubro de 2021 designou, em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe de Departamento de Equipamentos e Infraestruturas de Transporte, a mestre [nome], publicada no Diário da República, n.º 220/2021, 2.ª série, de 12.11.2021, como [Deliberação n.º 1177/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/1177-2021-174250738), de 12 de novembro.
 
 Considerando que, nos termos do EPD, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos;
 
 Considerando que a dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo, por Deliberação IMTCD/2024/1367, de 02.10.2024, renova a comissão de serviço da mestre Amélia Santos Areias Carr no cargo de Chefe de Departamento de Equipamentos e Infraestruturas de Transporte, por um período de três anos, com efeitos a 1 de novembro de 2024.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo, por Deliberação IMTCD/2024/1367, de 02.10.2024, renova a comissão de serviço da mestre [nome] no cargo de Chefe de Departamento de Equipamentos e Infraestruturas de Transporte, por um período de três anos, com efeitos a 1 de novembro de 2024.
 
 11 de outubro de 2024. - O Presidente do Conselho Diretivo, João Jesus Caetano. - 11 de outubro de 2024. - A Vogal do Conselho Diretivo, Maria da Luz António. - 10 de outubro de 2024. - O Vogal do Conselho Diretivo, Pedro Miguel Silva.
 

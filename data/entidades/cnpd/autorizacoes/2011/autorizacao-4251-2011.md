@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:30918
 title: Autorização da CNPD n.º 4251/2011
 short_title: null
-summary: TERESA ALEXANDRA DA SILVA BARREIRO — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TERESA ALEXANDRA DA SILVA BARREIRO'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 5678/ 2011
 AUTORIZAÇÃO N.º 4251/ 2011
-TERESA ALEXANDRA DA SILVA BARREIRO, proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação FARMÁCIA BARREIRO e endereço AV. ANTONIO GRANJO, Nº7 5400-080 CHAVES
+[nome], proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação FARMÁCIA [nome] e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Área de venda/ Zona de exposição de produtos/ Atendimento ao público nocturno/
 Há visualização das imagens em tempo real.
@@ -94,12 +94,11 @@ O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra
 de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável TERESA ALEXANDRA DA SILVA BARREIRO
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto: AV. ANTONIO GRANJO, Nº7 5400-080
-CHAVES
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infracção penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ validation:
 
 Deliberação n.º 1072/2000. - Delegação de competências. - Ao abrigo do disposto no artigo 35.º do Código de Procedimento Administrativo e do artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, o conselho directivo delega, com efeitos retroactivos desde 6 de Dezembro de 1999, nos directores de serviços do mesmo Centro e bem assim nos seus chefes de divisão e coordenadores, quando não adstritos a nenhuma das direcções de serviços existentes, as seguintes competências:
 
-Em matéria da Direcção de Serviços de Administração, no director de serviços Dr. Carlos Guerreiro Moura:
+Em matéria da Direcção de Serviços de Administração, no director de serviços Dr. [nome]:
 
 1) Despachar os processos relativos a licença especial para assistência a familiares, nos termos legais;
 
@@ -182,7 +184,7 @@ Em matéria da Direcção de Serviços de Administração, no director de servi�
 
 24) Autorizar o abate de material inventariável afecto aos diversos serviços da sede;
 
-Em matéria de gestão financeira, na directora de serviços Maria Emília da Cunha Quintela Castro Ferreira:
+Em matéria de gestão financeira, na directora de serviços [nome]:
 
 1) Visar documentos de receita e despesa;
 
@@ -196,7 +198,7 @@ Em matéria de gestão financeira, na directora de serviços Maria Emília da Cu
 
 6) Assinar declarações comprovativas de situação contributiva, ao abrigo da legislação em vigor;
 
-Em matéria de gestão de pessoal e informática, no director de serviços engenheiro Ramiro Miranda:
+Em matéria de gestão de pessoal e informática, no director de serviços engenheiro [nome]:
 
 1) Autorizar os pedidos formulados pelos trabalhadores-estudantes, nos termos da [Lei n.º 116/97](https://diariodarepublica.pt/dr/detalhe/lei/116-1997-675641), de 4 de Novembro;
 
@@ -208,13 +210,13 @@ Em matéria de gestão de pessoal e informática, no director de serviços engen
 
 5) Decidir sobre os meios de prova apresentados pelos funcionários, ao abrigo do n.º 4 do artigo 33.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março;
 
-Em matéria de auditoria e fiscalização, no chefe de divisão Duarte Amaral:
+Em matéria de auditoria e fiscalização, no chefe de divisão [nome]:
 
 1) Determinar a elaboração pelos contribuintes de folhas de remunerações nas situações de incumprimento das obrigações legais;
 
 2) Proceder à elaboração oficiosa de folhas de remuneração para os efeitos previstos no artigo 9.º do [Decreto-Lei n.º 511/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/511-1976-431396), de 3 de Julho;
 
-Em matéria da Direcção de Serviços de Segurança Social, no director de serviços Dr. Vítor Barradas Sequeira:
+Em matéria da Direcção de Serviços de Segurança Social, no director de serviços Dr. [nome]:
 
 1) Proceder à definição de uma política de investimentos em matéria de acção social em consonância com as orientações preconizadas pela tutela;
 
@@ -222,7 +224,7 @@ Em matéria da Direcção de Serviços de Segurança Social, no director de serv
 
 3) Proceder à realização de acções de auditoria e fiscalização relativamente às políticas desenvolvidas no âmbito do n.º 1, em colaboração directa com a Divisão de Auditoria e Fiscalização;
 
-Em matéria do Gabinete Jurídico, na chefe de divisão Dr.ª Maria Rosa André:
+Em matéria do Gabinete Jurídico, na chefe de divisão Dr.ª [nome]:
 
 1) Passar certidões de dívida ao Centro Regional para fundamentar a sua exigência judicial e relacionar-se com os tribunais cíveis e criminais e demais serviços de justiça fiscal;
 
@@ -242,7 +244,7 @@ Em matéria do Gabinete Jurídico, na chefe de divisão Dr.ª Maria Rosa André:
 
 9) Constituir representantes pessoais do Centro Regional a fim de garantir a presença e actuação pessoal do Centro Regional em juízo e em qualquer processo em que seja parte ou interessado ou que nele seja designado, bem como em todas as diligências que se verifiquem em processos crime, intervindo e subscrevendo participações criminais, prestando declarações, requerendo ou extinguindo o procedimento criminal e manifestando a posição do Centro Regional;
 
-Em matéria do Núcleo de Averiguações de Ilícitos Criminais, no coordenador do Núcleo, Dr. Fernando Gomes Cunha:
+Em matéria do Núcleo de Averiguações de Ilícitos Criminais, no coordenador do Núcleo, Dr. [nome]:
 
 1) Subscrever toda a correspondência oficiosa referente à instrução de processos de averiguações, incluindo notificações aos arguidos;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,35 +89,35 @@ validation:
 
 # Deliberação n.º 16/2023
 
-Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E. de 09 de dezembro de 2022, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 11 (onze) postos de trabalho de enfermeiro especialista, da carreira de enfermagem e especial de enfermagem de Saúde Materna e Obstétrica, no âmbito do mapa de pessoal do Hospital - Garcia de Orta, E. P. E., a que se reporta o [Aviso (extrato) n.º 12759/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12759-2022-185229314), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
+Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E. de 09 de dezembro de 2022, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 11 (onze) postos de trabalho de enfermeiro especialista, da carreira de enfermagem e especial de enfermagem de Saúde Materna e Obstétrica, no âmbito do mapa de pessoal do Hospital - [nome], E. P. E., a que se reporta o [Aviso (extrato) n.º 12759/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12759-2022-185229314), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
 
-1 - Marta Cristina Belmonte Pereira - 15,47 valores;
+1 - [nome] - 15,47 valores;
 
-2 - Marilyne Dinis Vieira Mateus - 15,30 valores;
+2 - [nome] - 15,30 valores;
 
-3 - Cátia Andreia dos Santos Lopes - 13,99 valores;
+3 - [nome] - 13,99 valores;
 
-4 - Ana Carina Andrade Severo Picão Lobo - 13,15 valores;
+4 - [nome] - 13,15 valores;
 
-5 - Liliana Henriques Susana Gouveia - 12,77 valores;
+5 - [nome] - 12,77 valores;
 
-6 - Mónica Sofia Couto Antunes - 12,46 valores;
+6 - [nome] - 12,46 valores;
 
-7 - Verónica Leitão Santos - 11,90 valores;
+7 - [nome] - 11,90 valores;
 
-8 - Débora Bianca Sancho Westermann - 11,42 valores;
+8 - [nome] - 11,42 valores;
 
-9 - Andreia Isabel Alcântara Neves Ferreira - 11,30 valores;
+9 - [nome] - 11,30 valores;
 
-10 - Catarina da Silva Ferreira - 11,10 valores;
+10 - [nome] - 11,10 valores;
 
-11 - Adriana Marta Costa Candeias Sousa Silva - 10,40 valores;
+11 - [nome] - 10,40 valores;
 
-12 - Ana Margarida Branco Ribeiro - 10,37 valores;
+12 - [nome] - 10,37 valores;
 
-13 - Vera Lucia da Silva Ferreira - 10,16 valores;
+13 - [nome] - 10,16 valores;
 
-14 - Ana Sofia Silva Pereira - 9,68 valores.
+14 - [nome] - 9,68 valores.
 
 A presente homologação será disponibilizada na página eletrónica do Hospital Garcia de Orta, E. P. E.
 

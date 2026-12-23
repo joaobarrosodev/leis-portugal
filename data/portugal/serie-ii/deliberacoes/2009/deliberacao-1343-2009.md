@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1284410:por
 title: Deliberação n.º 1343/2009
 short_title: null
-summary: Designo o licenciado José Carlos Almeida Mendes Borga presidente do conselho clínico do Agrupamento de Centros de
-  Saúde Beira Interior Sul
+summary: Designo o licenciado [nome] presidente do conselho clínico do Agrupamento de Centros de Saúde Beira Interior Sul
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de Fevereiro, delibera-se o seguinte:
 
-1 - Designar para presidente do conselho clínico do ACES Beira Interior Sul o Licenciado José Carlos Almeida Mendes Borga, Chefe de Serviços de Medicina Geral e Familiar, com base na proposta do director executivo.
+1 - Designar para presidente do conselho clínico do ACES Beira Interior Sul o Licenciado [nome], Chefe de Serviços de Medicina Geral e Familiar, com base na proposta do director executivo.
 
 2 - O presente despacho produz efeitos à data da sua assinatura.
 
@@ -101,32 +102,6 @@ Nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 28/2008](https://dia
 
 Resumo Curricular
 
-José Carlos Almeida Mendes Borga, 57 anos, casado, licenciado em Medicina pela Faculdade de Ciências Médicas da Universidade Nova de Lisboa em 28 de Fevereiro de 1978, média final de 15,3 valores. Efectuou concurso de acesso ao Grau de Generalista com a classificação de 17,5 valores e o Concurso de Provimento para Chefe de Serviço com 17,8 valores.
-
-Especialista em Medicina Geral e Familiar e Especialista em Medicina do Trabalho, pela Ordem dos Médicos, é actualmente Chefe de Serviço de Clínica Geral no Centro de Saúde de Castelo Branco, onde trabalha desde 1983, com um ficheiro de 1800 utentes.
-
-Coordenador da ECL Castelo Branco Sul da Rede Nacional de Cuidados Continuados Integrados e Coordenar da Equipa de Cuidados Continuados Integrados, Professor Associado Convidado da Faculdade de Ciências da Saúde da UBI e Coordenador Distrital de Programa de Luta e Controle da Doença de Hansen, Perito Médico-Legal do Gabinete de Medicina Legal de Castelo Branco e perito médico do Tribunal de Trabalho.
-
-Na comunidade foi membro da Direcção, Adjunto de Comando e actualmente Adjunto Médico da Corporação de Bombeiros Voluntários de Castelo Branco. É coordenador de um grupo de voluntariado, membro da direcção da Rádio Juventude CRL e Presidente das Assembleias-gerais de 3 Associações socioculturais da cidade.
-
-Desempenhou funções de Autoridade Concelhia de Saúde, Coordenador da Unidade de Apoio Integrado e da Equipa de Apoio Domiciliário Integrado, Assessor Médico do Serviço de Planeamento e Estatística da ARS e da Sub-região, Coordenador do grupo responsável pela elaboração do Plano Integrado de Saúde do Distrito, Membro da Comissão Municipal de Higiene, Representante da Sub-região de Saúde de Castelo Branco no Sistema Nacional de Fármaco-vigilância, Responsável Distrital pelo Registo Nacional de Não Dadores (RENDA), Vogal da Junta Médica de Avaliação de Incapacidades Permanentes.
-
-Fez parte do Gabinete de Instalação do Centro de Saúde de Castelo Branco, da Comissão Técnica Distrital de Listagem de Medicamentos e do Programa de Controlo de Gastos com medicamentos da Sub-região.
-
-A nível autárquico foi Presidente do Conselho Municipal de Idanha a Nova de 1981 a 1983 e Membro da Assembleia Municipal de Castelo Branco de 1986 a 1994.
-
-Efectuou a Pós Graduação em Medicina do Trabalho e um curso de Cuidados de Saúde Primários ministrados pela Escola Nacional de Saúde Pública, o curso de Planeamento em Saúde - Lisboa organizado pelo Departamento de Estudos e Planeamento da Saúde, da DGS e um curso de Cuidados Continuados da Unidade de Missão para Cuidados Continuados, na Catalunha, com vista à implementação da RNCCI - Julho de 2006.
-
-Autor de alguns trabalhos, publicados"Centro de Saúde e Autarquias", "Humanização da Saúde-Centro de Saúde Aberto" e "Centro de Saúde-Novo Modelo de Organização" e comunicados "Vacinação-A cada criança a sua oportunidade" "Interação Cuidados Primários/Cuidados Secundários" "Novos modelos organizacionais em Clínica Geral/Medicina Familiar" "O trabalho em equipa no Centro de Saúde de Castelo Branco" e de investigação ""Imunização e surto de sarampo", "Grau de satisfação dos utentes da Sub-região de Saúde", "Impacto do Formulário Distrital de Medicamentos no perfil de prescrição dos médicos da ARS de Castelo Branco".
-
-Integrou a Comissão Organizadora de várias (7) acções de formação de âmbito profissional e colaborou com o Instituto de Clínica Geral da Zona Centro como formador em três dos Programas de Formação Especifica da carreira e como palestrante, em 14 acções de formação profissional da área da Clínica Geral e da Organização de Serviços e Cuidados Continuados.
-
-Foi monitor de estágio de curso de medicina do trabalho 1992/93 da Escola Nacional de Saúde Pública Monitor no curso de Higiene Saúde e Segurança no Trabalho, Prelector em 2 Cursos de Higiene e Segurança. Docente da cadeira de Medicina do Trabalho do ISMAG Universidade Lusófona e professor da disciplina de saúde do 10.º ano no EXTERNATO Cooperativo da Benedita.
-
-É sócio da Associação Portuguesa de Médicos de Clínica Geral e foi membro da Direcção - Tesoureiro da Secção Distrital da Associação.
-
-Participou como presidente de Júri e como vogal em vários concursos de provimento e de um exame final.
-
-Recebeu um voto de louvor expresso pelo Presidente da ARS Centro por dedicação e empenho ao serviço.
+[…]
 
 201758627

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1350995:por
 title: Deliberação n.º 724/2009
 short_title: null
-summary: Reclassificação profissional na carreira de assistente administrativa da funcionária Dora da Conceição Cuco Costa
+summary: Reclassificação profissional na carreira de assistente administrativa da funcionária [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 724/2009
 
-Considerando que a funcionária Dora da Conceição Cuco Costa, ao serviço nesta Junta de Freguesia desde 12 de Julho de 2002, como Auxiliar Administrativa, se encontra desde essa data a desempenhar as funções de Assistente Administrativa, escalão1 índice 199, delibera a sua reclassificação profissional na carreira de Assistente Administrativa, nos termos do n.º 1 do artigo 34.º, alínea d) da Lei 169/99 de 18 de Setembro, com as alterações introduzidas na [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504) de 11 de Janeiro, conjugado com o disposto no artigo 3 do [Decreto-Lei n.º 218/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2000-577708) de 9 de Setembro nos termos da alínea e) do artigo 2 do respectivo diploma legal.
+Considerando que a funcionária [nome], ao serviço nesta Junta de Freguesia desde 12 de Julho de 2002, como Auxiliar Administrativa, se encontra desde essa data a desempenhar as funções de Assistente Administrativa, escalão1 índice 199, delibera a sua reclassificação profissional na carreira de Assistente Administrativa, nos termos do n.º 1 do artigo 34.º, alínea d) da Lei 169/99 de 18 de Setembro, com as alterações introduzidas na [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504) de 11 de Janeiro, conjugado com o disposto no artigo 3 do [Decreto-Lei n.º 218/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2000-577708) de 9 de Setembro nos termos da alínea e) do artigo 2 do respectivo diploma legal.
 
 7 de Novembro de 2008. - O Presidente, Custódio João da Conceição Costa.
 

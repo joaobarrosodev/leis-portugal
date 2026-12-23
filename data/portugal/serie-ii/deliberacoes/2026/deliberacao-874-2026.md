@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1152761148:por
 title: Deliberação n.º 874/2026
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Luís Filipe Fabião Pessoa.
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 874/2026
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., datado de 1 de abril de 2025, e após conclusão do procedimento concursal comum para bolsa de recrutamento na categoria de técnico auxiliar de saúde principal da carreira especial de técnico auxiliar de saúde, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Luís Filipe Fabião Pessoa, posição 1, nível 13, com efeitos a 1 de julho de 2026.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., datado de 1 de abril de 2025, e após conclusão do procedimento concursal comum para bolsa de recrutamento na categoria de técnico auxiliar de saúde principal da carreira especial de técnico auxiliar de saúde, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], posição 1, nível 13, com efeitos a 1 de julho de 2026.
 
 23 de julho de 2026. - O Presidente do Conselho de Administração, Prof. Doutor João Pedro Marques Gomes.
 

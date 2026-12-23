@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 203/2006 (2.ª série) - AP
 
-Edital n.º 203/2006 (2.ª série) - AP. - Fernando Sousa Caeiros, presidente da Câmara Municipal do concelho de Castro Verde, torna público que esta Câmara, em sua reunião realizada no dia 15 de Março de 2006, deliberou proceder, nos termos do n.º 5 do artigo 7.º, conjugado com o artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, e do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado e republicado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, à divulgação do teor da deliberação camarária no que se refere ao aditamento e alteração do loteamento municipal, sito na Exp. Nasc., Ruas de Jacinto Manuel Faleiro e Álvaro Cunhal em Entradas:
+Edital n.º 203/2006 (2.ª série) - AP. - Fernando Sousa Caeiros, presidente da Câmara Municipal do concelho de Castro Verde, torna público que esta Câmara, em sua reunião realizada no dia 15 de Março de 2006, deliberou proceder, nos termos do n.º 5 do artigo 7.º, conjugado com o artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, e do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado e republicado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, à divulgação do teor da deliberação camarária no que se refere ao aditamento e alteração do loteamento municipal, sito na Exp. Nasc., Ruas de [nome] em Entradas:
 
 1 - A alteração ao loteamento municipal consiste na ampliação do lote n.º 1, que passa a ter a área de 1568 m2, com a área máxima de implantação de 1000 m2 e de construção máxima de 1000 m2, destinado a indústria/comércio/armazém:
 

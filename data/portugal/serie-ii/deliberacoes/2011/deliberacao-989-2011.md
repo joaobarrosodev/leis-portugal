@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1225764:por
 title: Deliberação n.º 989/2011
 short_title: null
-summary: Equiparação a bolseiro da Dr.ª Ana Paula Harfouche
+summary: Equiparação a bolseiro da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 989/2011
 
-Por deliberação do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., datada de 18 de Março de 2010, aprovada em 25 de Março de 2010, foi autorizado, por um ano, o pedido de equiparação a bolseiro apresentado pela Administradora Hospitalar Ana Paula de Jesus Harfouche, no ano lectivo de 2010-2011, para a frequência de curso de Doutoramento sob o tema: «A Reforma do Sistema de Saúde Pós 2002», no Instituto Superior de Ciências Sociais e Politicas, com vista à execução e obtenção de Doutoramento, atendendo a que as competências que vão ser adquiridas são do interesse e previsivelmente terão impacto na actividade do Instituto.
+Por deliberação do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., datada de 18 de Março de 2010, aprovada em 25 de Março de 2010, foi autorizado, por um ano, o pedido de equiparação a bolseiro apresentado pela Administradora Hospitalar [nome], no ano lectivo de 2010-2011, para a frequência de curso de Doutoramento sob o tema: «A Reforma do Sistema de Saúde Pós 2002», no Instituto Superior de Ciências Sociais e Politicas, com vista à execução e obtenção de Doutoramento, atendendo a que as competências que vão ser adquiridas são do interesse e previsivelmente terão impacto na actividade do Instituto.
 
 31 de Março de 2011. - A Vogal Executiva do Conselho de Administração, Maria de Fátima Baptista Pinheiro Nogueira.
 

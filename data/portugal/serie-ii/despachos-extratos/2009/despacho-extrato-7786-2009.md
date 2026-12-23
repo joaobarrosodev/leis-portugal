@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2124791:por
 title: Despacho (extracto) n.º 7786/2009
 short_title: null
-summary: Rescisão de contrato docente Mestre Manuel Teixeira Faim Pessoa - Instituto Superior de Engenharia do Instituto Politécnico
-  de Coimbra
+summary: Rescisão de contrato docente [nome] - Instituto Superior de Engenharia do Instituto Politécnico de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Despacho (extracto) n.º 7786/2009
 
-Ao abrigo da alínea b) do artigo 14.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 01.07. autorizo a rescisão do contrato celebrado entre a Escola Superior de Educação de Coimbra deste Instituto e o Mestre Manuel Teixeira Faim Pessoa com efeitos a partir de 24 de Abril de 2009.
+Ao abrigo da alínea b) do artigo 14.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 01.07. autorizo a rescisão do contrato celebrado entre a Escola Superior de Educação de Coimbra deste Instituto e o Mestre [nome] com efeitos a partir de 24 de Abril de 2009.
 
 6 de Março de 2009. - O Presidente, José Manuel Torres Farinha.

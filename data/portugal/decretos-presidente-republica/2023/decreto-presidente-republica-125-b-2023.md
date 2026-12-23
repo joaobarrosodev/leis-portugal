@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:835663451:por
 title: Decreto do Presidente da República n.º 125-B/2023
 short_title: null
-summary: É indultado do remanescente do somatório das penas de prisão (14 anos e 10 meses), aplicadas a António Augusto Figueiredo
-  nos processos n.os 14/14.3SVLSB do Juízo Central Criminal de Lisboa e 134/04.2PAENT do Juízo Central Criminal de Santarém,
-  por razões humanitárias
+summary: É indultado do remanescente do somatório das penas de prisão (14 anos e 10 meses), aplicadas a [nome] nos processos
+  n.os [número] do Juízo Central Criminal de Lisboa e 134/04.2PAENT do Juízo Central Criminal de Santarém, por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -90,7 +89,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado do remanescente do somatório das penas de prisão (14 anos e 10 meses), aplicadas a António Augusto Figueiredo nos processos n.os 14/14.3SVLSB do Juízo Central Criminal de Lisboa e 134/04.2PAENT do Juízo Central Criminal de Santarém, por razões humanitárias.
+É indultado do remanescente do somatório das penas de prisão (14 anos e 10 meses), aplicadas a [nome] nos processos n.os [número] do Juízo Central Criminal de Lisboa e 134/04.2PAENT do Juízo Central Criminal de Santarém, por razões humanitárias.
 
 Assinado em 22 de dezembro de 2023.
 

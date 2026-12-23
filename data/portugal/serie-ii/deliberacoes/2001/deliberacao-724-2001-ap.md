@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 724/2001 - AP. - Por deliberações do conselho de administra
 
 Autorizadas a praticar o regime de trabalho de horário acrescido, com efeitos a 12 de Março de 2001:
 
-Maria Luísa Moreira Vargas, técnica principal - área de análises clínicas e saúde pública.
+[nome], técnica principal - área de análises clínicas e saúde pública.
 
-Isabel Maria Ribeiro Freitas Pedra, assistente principal - ramo de laboratório.
+[nome], assistente principal - ramo de laboratório.
 
-Maria Alice Costa Ferreira Novais, assistente principal - ramo de laboratório.
+[nome], assistente principal - ramo de laboratório.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

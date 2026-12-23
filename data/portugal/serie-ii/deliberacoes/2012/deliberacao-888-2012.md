@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,50 +96,12 @@ Considerando que no mapa de pessoal da AMTP, se encontra vago o lugar de Chefe d
 
 Considerando a deliberação do Conselho Executivo de 19 de junho de 2012;
 
-Foi nomeada em regime de substituição e por urgente conveniência de serviço, ao abrigo do disposto conjugadamente nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a técnica superior da carreira técnica superior do mapa de pessoal da Gaiurb - Urbanismo e Habitação, EEM, que reúne os requisitos legais e é detentora de aptidão técnica para o exercício de funções de direção, coordenação e controlo, a mestre Paula Cristina David Vaz Ribeiro Ramos, no cargo de Chefe de Divisão de Estudos e Projetos com efeitos a partir de 1 de julho de 2012.
+Foi nomeada em regime de substituição e por urgente conveniência de serviço, ao abrigo do disposto conjugadamente nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a técnica superior da carreira técnica superior do mapa de pessoal da Gaiurb - Urbanismo e Habitação, EEM, que reúne os requisitos legais e é detentora de aptidão técnica para o exercício de funções de direção, coordenação e controlo, a mestre [nome], no cargo de Chefe de Divisão de Estudos e Projetos com efeitos a partir de 1 de julho de 2012.
 
 25 de junho de 2012. - Pelo Conselho Executivo, o Presidente, Joaquim Cavalheiro.
 
 Nota curricular
 
-I - Elementos de identificação:
-
-Nome: Paula Cristina David Vaz Ribeiro Ramos.
-
-Data de Nascimento: 6 de julho de 1973.
-
-II - Formação académica:
-
-Licenciatura em Engenharia Civil (opção de Planeamento do Território), FEUP, 1997;
-
-Mestrado em Planeamento e Projeto do Ambiente Urbano, FEUP/FAUP, 2002.
-
-III - Formação Profissional:
-
-Competências teórico-práticas adquiridas e conferidas por certificados de formação profissional e de participação em congressos, seminários, conferências e jornadas nas áreas do Planeamento do Território, Transportes e Informação Geográfica. Publicação de artigos técnicos e científicos, em coautoria, no âmbito do Planeamento, Transportes e Monitorização.
-
-IV- Experiência Profissional:
-
-Engenheira na Autoridade Metropolitana de Transportes de Porto, em regime de cedência de interesse público, a exercer funções nas áreas de Planeamento e Regulação, desde maio de 2011;
-
-Colaboradora externa da "Quaternaire Portugal, Consultoria para o Desenvolvimento" SA, desde outubro de 2010;
-
-Coordenadora da Unidade de Monitorização do Departamento de Planeamento Urbanístico da "Gaiurb, EEM Empresa Municipal de Urbanismo e Paisagem Urbana de Vila Nova de Gaia" (entre fevereiro de 2008 e abril de 2011);
-
-Funcionária do Departamento de Planeamento Urbanístico da "Gaiurb, EEM Empresa Municipal de Urbanismo e Paisagem Urbana de Vila Nova de Gaia" (entre julho de 2004 e janeiro de 2008);
-
-Funcionária do Departamento de Paisagem Urbana da "Gaiurb, EEM, Empresa Municipal de Urbanismo e Paisagem Urbana de Vila Nova de Gaia" (entre outubro 2002 e julho de 2004);
-
-Bolseira de Investigação na Secção de Planeamento do Território e Ambiente da Faculdade de Engenharia da Universidade do Porto, no Projecto "Permanent Regional CO-operation in PublicTransportModes - PRECO", CCDR-N/FEUP (fevereiro 2001 a outubro 2002);
-
-Bolseira de Investigação (Bolsa para Técnico de Investigação - Fundação da Ciência e Tecnologia) na Secção de Planeamento do Território e Ambiente da Faculdade de Engenharia da Universidade do Porto, no Projeto "Impactos do Transporte Público Urbano no Desenvolvimento da Área Metropolitana do Porto" (outubro de 1999 a fevereiro de 2001);
-
-Engenheira Civil, inscrita na Ordem dos Engenheiros (desde fevereiro de 2000)
-
-Estagiária em Engenharia Civil na empresa "ERM, Portugal" (1998-1999);
-
-Colaboradora no Projeto "RE-URBE", CCDR-N/FEUP/FAUP, 1998;
-
-Bolseira de Investigação (Bolsa de Iniciação à Investigação Cientifica - PRAXIS XXI), a tempo parcial, na Secção de Planeamento do Território e Ambiente da Faculdade de Engenharia da Universidade do Porto, no Projeto "Regeneração Urbana na Área Metropolitana do Porto" (1997 - 1999).
+[…]
 
 206207698

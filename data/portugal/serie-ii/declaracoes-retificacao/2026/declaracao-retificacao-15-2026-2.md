@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,19 +101,19 @@ Ao abrigo do disposto na alínea f) do n.º 3 do artigo 5.º do anexo i do [Decr
 
 1 - No sumário, onde se lê:
 
-«Designa Eva Margarida Bastos Bruno para exercer funções de apoio técnico-administrativo no Gabinete do Secretário de Estado do Desporto.»
+«Designa [nome] para exercer funções de apoio técnico-administrativo no Gabinete do Secretário de Estado do Desporto.»
 
 deve ler-se:
 
-«Designa Eva Margarida Bastos Bruno para exercer as funções de secretária pessoal do Gabinete do Secretário de Estado do Desporto.»
+«Designa [nome] para exercer as funções de secretária pessoal do Gabinete do Secretário de Estado do Desporto.»
 
 2 - No n.º 1, onde se lê:
 
-«1 - Ao abrigo do disposto na alínea d) do n.º 1 do artigo 3.º, nos n.os1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de apoio técnico-administrativo no meu Gabinete Eva Margarida Bastos Bruno.»
+«1 - Ao abrigo do disposto na alínea d) do n.º 1 do artigo 3.º, nos n.os1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de apoio técnico-administrativo no meu Gabinete [nome].»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto na alínea d) do n.º 1 do artigo 3.º, nos n.os1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de secretária pessoal do meu Gabinete Eva Margarida Bastos Bruno.»
+«1 - Ao abrigo do disposto na alínea d) do n.º 1 do artigo 3.º, nos n.os1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de secretária pessoal do meu Gabinete [nome].»
 
 2 de janeiro de 2026. - O Secretário-Geral Adjunto, Joaquim Cruz.
 

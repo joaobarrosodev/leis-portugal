@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 81/2001 - AP
 
-Deliberação n.º 81/2001 - AP. - Por deliberações dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico Sant'Iago do Outão, respectivamente de 22 e 29 de Novembro de 2000:
+Deliberação n.º 81/2001 - AP. - Por deliberações dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico Sant'[nome], respectivamente de 22 e 29 de Novembro de 2000:
 
-Susana da Conceição técnica de radiologia de 2.ª classe do Hospital de São Bernardo - Setúbal - autorizada a praticar o regime de acumulação de funções neste Hospital, trinta e cinco horas semanais, com efeitos a partir de 1 de Dezembro de 2000. (Isentas de fiscalização prévia do Tribunal de Contas.)
+[nome] técnica de radiologia de 2.ª classe do Hospital de São Bernardo - Setúbal - autorizada a praticar o regime de acumulação de funções neste Hospital, trinta e cinco horas semanais, com efeitos a partir de 1 de Dezembro de 2000. (Isentas de fiscalização prévia do Tribunal de Contas.)
 
 5 de Dezembro de 2000. - O Director, Alfredo Lacerda Cabral.

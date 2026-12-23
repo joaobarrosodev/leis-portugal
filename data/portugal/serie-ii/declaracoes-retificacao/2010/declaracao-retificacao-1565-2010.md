@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,27 +90,27 @@ Por ter sido publicado com inexactidão o aviso n.º 15026/2010 no Diário da Re
 
 E no n.º 12 do mesmo aviso, onde se lê:
 
-«Presidente: Carla Maria Antunes da Graça Silva - Chefe de Divisão do Instituto Superior de Engenharia de Lisboa;
+«Presidente: [nome] - Chefe de Divisão do Instituto Superior de Engenharia de Lisboa;
 
-1.º vogal efectivo: João Pedro Salvador da Conceição Silva, Secretário da Escola Superior de Tecnologias da Saúde de Lisboa;
+1.º vogal efectivo: [nome], Secretário da Escola Superior de Tecnologias da Saúde de Lisboa;
 
-2.º vogal efectivo: Maria João Estrela Soares - técnica superior do Instituto Superior de Contabilidade e Administração de Lisboa;
+2.º vogal efectivo: [nome] - técnica superior do Instituto Superior de Contabilidade e Administração de Lisboa;
 
-1.º vogal: Maria da Conceição Silva Santos Libânio - Técnico Superior do Instituto Superior de Engenharia de Lisboa;
+1.º vogal: [nome] - Técnico Superior do Instituto Superior de Engenharia de Lisboa;
 
-2.º vogal: Maria Águeda da Cruz Ferreira Salgueiro Marques - Assistente Técnica do Instituto Superior de Engenharia de Lisboa.»
+2.º vogal: [nome] - Assistente Técnica do Instituto Superior de Engenharia de Lisboa.»
 
 deve ler-se:
 
-«Presidente - Carla Maria Antunes da Graça Silva, chefe de divisão do Instituto Superior de Engenharia de Lisboa;
+«Presidente - [nome], chefe de divisão do Instituto Superior de Engenharia de Lisboa;
 
-1.º vogal efectivo - Maria da Conceição Silva Santos Libânio, técnica superior do Instituto Superior de Engenharia de Lisboa;
+1.º vogal efectivo - [nome], técnica superior do Instituto Superior de Engenharia de Lisboa;
 
-2.º vogal efectivo - Maria João Estrela Soares - técnica superior do Instituto Superior de Contabilidade e Administração de Lisboa;
+2.º vogal efectivo - [nome] - técnica superior do Instituto Superior de Contabilidade e Administração de Lisboa;
 
-1.º vogal suplente - Carla Isabel de Jesus Silva Brito Tomaz;
+1.º vogal suplente - [nome];
 
-2.º vogal suplente - Maria Águeda da Cruz Ferreira Salgueiro Marques, assistente técnica do Instituto Superior de Engenharia de Lisboa.»
+2.º vogal suplente - [nome], assistente técnica do Instituto Superior de Engenharia de Lisboa.»
 
 29 de Julho de 2010. - O Administrador, António José Carvalho Marques.
 

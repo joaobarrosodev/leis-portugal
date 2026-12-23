@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10963-1925-211790
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10963-1925-211790
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/16500/08400840.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e0a4e5ed9f4c930ab50c5bfb93a47741e62fd530147232298d2ec390d1e80c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:51Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10963
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16500/08400840.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16500/08400840.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no artigo 4.º do decreto n.º 5:019, de 8 de Maio de 1919, mantido em pleno vigor pelo artigo 3.º da lei n.º 1:763, de 30 de Março de 1925: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+É aberto no Ministério das Finanças e a seu favor um crédito especial da quantia de 3:000.000$, a fim de reforçar a verba de 4:002.000$, inscrita na proposta orcamental do reforido Ministório do ano económico - de 1924-1925, no capítulo 11.4, artigo 51.-A, sob a rubrica «Cofro Geral de lbmolumentos do Ministério das Finanças», devendo inscrever-se igual quantia no capítulo 8.º, artigo 129.º, da proposta orçamental da receita do mesmo Ministério para o ano econômico de 1924-1925.
+
+Íisto crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alínea «) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro da Guerra e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 27 de Julho de 1925. — MaxuEL TerxeIRA Gomes — António Maria da Silva — Germano Lopes Martins — Augusto Cusimiro Alves Monteiro — Eduardo Alberto Lima Basto — Fernando Augusto Pereira da Silva— Manuel Gaspar de Lemos — Fitemon da Silveira Duarte de Almeida — Eduardo Ferreira dos Santos Silva — António Joaquim Machado do Lago Cerqueira — António Alberto Torres Garcia.
+
+DELA OO CRT, ACTO ta
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES
+
+Caminhos de Ferro do Estado

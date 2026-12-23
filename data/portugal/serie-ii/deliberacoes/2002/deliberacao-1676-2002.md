@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1676/2002
 
-Deliberação n.º 1676/2002. - A firma LABESFAL - Laboratórios Almiro, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Açúcar Invertido, 5%, solução injectável, 25 mg/ml+25 mg/ml, concedida em 23 de Outubro de 1990, consubstanciada na autorização com os registos n.os 9763805 e 9763813.
+Deliberação n.º 1676/2002. - A firma LABESFAL - [nome], S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Açúcar Invertido, 5%, solução injectável, 25 mg/ml+25 mg/ml, concedida em 23 de Outubro de 1990, consubstanciada na autorização com os registos n.os 9763805 e 9763813.
 
 A titular das AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Açúcar Invertido, 5%, solução injectável, 25 mg/ml+25 mg/ml, nas apresentações de frasco para injectáveis de 500 ml e frasco para injectáveis de 1000 ml.
 
-Assim, a pedido da sociedade LABESFAL - Laboratórios Almiro, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Açúcar Invertido, 5%, solução injectável, 25 mg/ml+25 mg/ml, consubstanciada nos registos n.os 9763805 e 9763813, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade LABESFAL - [nome], S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Açúcar Invertido, 5%, solução injectável, 25 mg/ml+25 mg/ml, consubstanciada nos registos n.os 9763805 e 9763813, e anular os respectivos registos no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

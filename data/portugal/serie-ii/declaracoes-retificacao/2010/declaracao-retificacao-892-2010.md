@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 892/2010
 
-Por ter saído com inexactidão, o despacho n.º 6243/2010, publicado no Diário da República, 2.ª série, n.º 68, de 8 de Abril de 2010, referente à nomeação da licenciada Maria João Silva Seabra Capaz Coelho no cargo de chefe de divisão, no anexo, síntese curricular, rectifica-se que onde se lê «Data de nascimento: 12 de Fevereiro de 1969» deve ler-se «Data de nascimento: 19 de Junho de 1963».
+Por ter saído com inexactidão, o despacho n.º 6243/2010, publicado no Diário da República, 2.ª série, n.º 68, de 8 de Abril de 2010, referente à nomeação da licenciada [nome] no cargo de chefe de divisão, no anexo, síntese curricular, rectifica-se que onde se lê «Data de nascimento: [data]» deve ler-se «Data de nascimento: [data]».
 
 9 de Abril de 2010. - A Vice-Presidente, Helena Matos Silva.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Organização e objectivos
 
 1 - A Câmara Municipal de Oeiras oferece aos visitantes e munícipes do concelho os seguintes postos de turismo:
 
-Posto de Turismo de Algés, sito no Palácio Ribamar, Alameda de Hermano Patrone;
+Posto de Turismo de Algés, sito no [nome], Alameda de Hermano Patrone;
 
 Posto de Turismo de Barcarena, sito na Fábrica da Pólvora na Estrada das Fontainhas;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 297/2006 - AP. - Por deliberação dos conselhos de Administração Regional de Saúde do Centro e da Administração Regional de Saúde de Lisboa e Vale do Tejo de 21 de Dezembro de 2005 e de 6 de Janeiro de 2006, respectivamente:
 
-Dulce Maria Rocha Correia, técnica de diagnóstico e terapêutica de 2.ª classe, área de fisioterapia do quadro de pessoal do Centro Hospitalar de Torres Vedras - autorizada a permuta com Arlete Carla Mendonça Barrocas da Fonseca Oliveira, técnica de diagnóstico e terapêutica de 2.ª classe, área de fisioterapia do quadro de pessoal deste Centro Hospitalar, nos termos do artigo 26.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de diagnóstico e terapêutica de 2.ª classe, área de fisioterapia do quadro de pessoal do Centro Hospitalar de Torres Vedras - autorizada a permuta com [nome], técnica de diagnóstico e terapêutica de 2.ª classe, área de fisioterapia do quadro de pessoal deste Centro Hospitalar, nos termos do artigo 26.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Fevereiro de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

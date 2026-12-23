@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1062/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 14 de Maio de 2001:
 
-Vicente Letran Sanchez, Maria José das Neves Mota, Paula Isabel da Costa Correia, Alfonso Perez Piñera, Isabel Aguiar de Oliveira - nomeados, precedendo concurso, enfermeiros de nível 1, índice 110, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome], [nome], [nome], [nome], [nome] - nomeados, precedendo concurso, enfermeiros de nível 1, índice 110, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 17 de Maio de 2001. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

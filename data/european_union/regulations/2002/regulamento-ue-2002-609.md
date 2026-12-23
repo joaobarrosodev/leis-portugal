@@ -1,0 +1,157 @@
+---
+schema_version: '1.0'
+id: eu:celex:32002R0609:por
+title: Regulamento (CE) n.° 609/2002 da Comissão, de 9 de Abril de 2002
+short_title: null
+summary: Regulamento (CE) n.° 609/2002 da Comissão, de 9 de Abril de 2002, que altera o Regulamento (CE) n.° 395/2002 e que
+  eleva para cerca de 25000 toneladas o concurso permanente para a venda no mercado interno de arroz na posse do organismo
+  de intervenção italiano
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 2002/609
+official_date: null
+publication_date: '2002-04-10'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 93 de 10.4.2002
+  number: '93'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/cb0cdc64-7798-4007-97f5-3649cbe854f1.0010.02/DOC_1
+entry_into_force_dates:
+- '2002-04-13'
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 32002R0609
+  eli: http://data.europa.eu/eli/reg/2002/609/oj
+  oj: oj:JOL_2002_093_R_0003_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:32002R0609:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A32002R0609
+  metadata_url: http://publications.europa.eu/resource/cellar/cb0cdc64-7798-4007-97f5-3649cbe854f1.0010
+  content_url: http://publications.europa.eu/resource/cellar/cb0cdc64-7798-4007-97f5-3649cbe854f1.0010.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:42Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-03-27T22:42:18.900+01:00'
+integrity:
+  source_sha256: 10e75effda9d749f41310488119d249ab58da5224c4ccb0178f7b6f493027d01
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:42Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- Itália
+- adjudicação por contrato
+- arroz
+- mercado interno
+- organismo de intervenção
+- venda
+relationships:
+- type: amends
+  target: celex:32002R0395
+  label: null
+  source: http://publications.europa.eu/resource/cellar/8c873879-bba5-4f38-8318-b6a12194d9e0
+  date: '2002-03-05'
+- type: based_on
+  target: celex:31995R3072
+  label: null
+  source: http://publications.europa.eu/resource/cellar/744e62dc-f3be-4277-b824-0bcb124cba0e
+  date: '1995-12-30'
+- type: cites
+  target: celex:31991R0075
+  label: null
+  source: http://publications.europa.eu/resource/cellar/ea0aaafd-aaa4-4eea-9e57-59c42c8f8999
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:42Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# Regulamento (CE) n.° 609/2002 da Comissão, de 9 de Abril de 2002
+
+Regulamento (CE) n.o 609/2002 da Comissão
+
+de 9 de Abril de 2002
+
+que altera o Regulamento (CE) n.o 395/2002 e que eleva para cerca de 25000 toneladas o concurso permanente para a venda no mercado interno de arroz na posse do organismo de intervenção italiano
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CE) n.o 3072/95 do Conselho, de 22 de Dezembro de 1995, que estabelece a organização comum de mercado do arroz(1), com a última redacção que lhe foi dada pelo Regulamento (CE) n.o 411/2002 da Comissão(2), e, nomeadamente, a alínea b), último travessão, do seu artigo 8.o,
+
+Considerando o seguinte:
+
+(1) O Regulamento (CEE) n.o 75/91 da Comissão(3) fixa os processos e condições da colocação à venda do arroz paddy pelos organismos de intervenção.
+
+(2) O Regulamento (CE) n.o 395/2002 da Comissão(4) abriu um concurso permanente para a venda no mercado interno de cerca de 20000 toneladas de arroz paddy de grãos redondos na posse do organismo de intervenção italiano.
+
+(3) Na situação actual do mercado, é oportuno aumentar a quantidade posta à venda no mercado interno de cerca de 5000 toneladas de arroz paddy de grãos longos B na posse do organismo de intervenção italiano.
+
+(4) O Comité de Gestão dos Cereais não emitiu qualquer parecer no prazo limite estabelecido pelo seu presidente,
+
+ADOPTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1.º
+
+No artigo 1.o do Regulamento (CE) n.o 395/2002, a parte de frase "de cerca de 20000 toneladas de arroz paddy de grãos redondos por si detidas" é substituída por "de cerca de 25000 toneladas de arroz paddy por si detidas, das quais cerca de 20000 toneladas de arroz paddy de grãos redondos e cerca de 5000 toneladas de arroz paddy de grãos longos B".
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor no terceiro dia seguinte ao da sua publicação no Jornal Oficial das Comunidades Europeias.
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
+
+Feito em Bruxelas, em 9 de Abril de 2002.
+
+Pela Comissão
+
+Franz Fischler
+
+Membro da Comissão
+
+(1) JO L 329 de 30.12.1995, p. 18.
+
+(2) JO L 62 de 5.3.2002, p. 27.
+
+(3) JO L 9 de 12.1.1991, p. 15.
+
+(4) JO L 61 de 2.3.2002, p. 3.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Portaria n.º 1264/2005 (2.ª série). - Nos termos do artigo 145.º do [Decreto
 
 A acção dos oficiais de ligação tem um papel de decisiva importância na luta contra a criminalidade organizada de natureza transnacional, com especial incidência no combate ao tráfico de estupefacientes e crimes relacionados.
 
-Dentro da contingentação estabelecida pelo despacho conjunto n.º 978/2000, de 14 de Setembro, dos Ministros das Finanças e da Justiça, publicado no Diário da República, 2.ª série, n.º 227, de 30 de Setembro de 2000, mostra-se necessário decidir acerca da prorrogação da comissão de serviço do coordenador de investigação criminal licenciado José Joaquim da Cunha Monteiro, nomeado oficial de ligação da Polícia Judiciária na República Federativa do Brasil.
+Dentro da contingentação estabelecida pelo despacho conjunto n.º 978/2000, de 14 de Setembro, dos Ministros das Finanças e da Justiça, publicado no Diário da República, 2.ª série, n.º 227, de 30 de Setembro de 2000, mostra-se necessário decidir acerca da prorrogação da comissão de serviço do coordenador de investigação criminal licenciado [nome], nomeado oficial de ligação da Polícia Judiciária na República Federativa do Brasil.
 
 Deve ser considerado na decisão em causa que o n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, permite, tal como o permitia anteriormente o artigo 7.º do [Decreto-Lei n.º 421/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/421-1991-343891), de 29 de Outubro, a prorrogação da comissão de serviço do referido oficial de ligação.
 
@@ -106,7 +108,7 @@ Deve igualmente ser tido em conta que o mesmo adquiriu uma formação específic
 
 Assim, ao abrigo do disposto no artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro:
 
-Mandam os Ministros de Estado e dos Negócios Estrangeiros e da Justiça que, ao abrigo do n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, seja prorrogada a comissão de serviço do coordenador de investigação criminal licenciado José Joaquim da Cunha Monteiro, nomeado oficial de ligação para a na República Federativa do Brasil até 19 de Dezembro de 2005.
+Mandam os Ministros de Estado e dos Negócios Estrangeiros e da Justiça que, ao abrigo do n.º 2 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, seja prorrogada a comissão de serviço do coordenador de investigação criminal licenciado [nome], nomeado oficial de ligação para a na República Federativa do Brasil até 19 de Dezembro de 2005.
 
 A presente portaria produz efeitos desde 19 de Junho de 2005.
 

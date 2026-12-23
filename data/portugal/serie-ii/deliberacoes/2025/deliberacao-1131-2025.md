@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Em conformidade com as disposições conjugadas do n.º 4 do artigo 13.º do [De
 
 Nestes termos, atendendo ao disposto no n.º 9 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, na sua redação atual, conjugado com o disposto nas alíneas a) e b) do n.º 20 e com os limites previstos na alínea c) do mesmo artigo da RCM n.º 14/2023, de 10 de fevereiro, na sua redação atual, e face à necessidade de garantir que o secretariado técnico da Autoridade de Gestão assegura os perfis, experiência, conhecimentos e competências necessários para o seu regular funcionamento, delibera a Comissão Diretiva do PESSOAS 2030 o seguinte:
 
-1 - Designar, como consultor do PESSOAS 2030, em regime de comissão de serviço, com remuneração fixada de acordo com a sua experiência e conhecimentos, nomeadamente em Business Intelligence e Análise de Dados e a sua aplicação ao contexto dos fundos europeus, Ruben Gonçalo Pacheco David, nível remuneratório 31 da Tabela Remuneratória Única;
+1 - Designar, como consultor do PESSOAS 2030, em regime de comissão de serviço, com remuneração fixada de acordo com a sua experiência e conhecimentos, nomeadamente em Business Intelligence e Análise de Dados e a sua aplicação ao contexto dos fundos europeus, [nome], nível remuneratório 31 da Tabela Remuneratória Única;
 
 2 - O designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do PESSOAS 2030, bem como reconhecida aptidão para o exercício das funções descritas, conforme resulta das notas curriculares anexas à presente deliberação.
 
@@ -103,28 +105,10 @@ Nestes termos, atendendo ao disposto no n.º 9 do artigo 14.º do [Decreto-Lei n
 
 Visto e aprovado em 31 de julho de 2025.
 
-31 de julho de 2025. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, Ana Coelho.
+31 de julho de 2025. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, [nome].
 
-## ANEXO — Nota curricular de Ruben Gonçalo Pacheco David
+## ANEXO — Nota curricular de [nome]
 
-1 - Dados Pessoais:
-
-Nome: Ruben Gonçalo Pacheco David.
-
-Nacionalidade: Portuguesa.
-
-Data de Nascimento: 27 de agosto de 1998.
-
-2 - Habilitações Académicas:
-
-2020 - 2021: Certificado pelo programa UPskill, 1.ª edição.
-
-2016 - 2019: Licenciatura em Publicidade e Marketing pela Escola Superior de Comunicação Social - Instituto Politécnico de Lisboa.
-
-3 - Experiência Profissional:
-
-Agosto de 2024 até à presente data - Analytics Engineer na empresa Celfocus onde trabalhou em projetos do domínio público (Redes Energéticas Nacionais) e privado (Vodafone Alemanha).
-
-Setembro 2021 - agosto 2024 - Consultor de BI na empresa Axians onde trabalhou em projetos internacionais (Autoridade Tributária da Zâmbia) e nacionais (Transição operações MEA no âmbito do PESSOAS 2030).
+[…]
 
 319503418

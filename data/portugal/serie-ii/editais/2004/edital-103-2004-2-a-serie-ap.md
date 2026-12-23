@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -222,7 +224,7 @@ Imposto selo - 0,80.
 
 Atestado de residência e outros fins não sociais - 3 euros.
 
-Atestado de residência para licença de uso e porte de arma - 11 euros.
+Atestado de residência para licença de uso e porte de arma - [número] euros.
 
 Atestado para abono de família - 2 euros.
 

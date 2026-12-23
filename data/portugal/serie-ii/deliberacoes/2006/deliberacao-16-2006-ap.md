@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 16/2006 - AP. - Por despacho de 7 de Novembro de 2005 da voga
 
 Centro de Saúde de Bonfim e Batalha, Unidade da Batalha:
 
-Cátia Sofia Costa Almeida - início em 16 de Agosto de 2005.
+[nome] - início em 16 de Agosto de 2005.
 
-Genialda Adelaide Ventura Rebelo Camilo - início em 12 de Agosto de 2005.
+[nome] - início em 12 de Agosto de 2005.
 
-Gustavo Luís Almeida Lucas - início em 17 de Agosto de 2005.
+[nome] - início em 17 de Agosto de 2005.
 
 21 de Novembro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

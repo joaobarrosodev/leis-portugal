@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 293/2004
 
-Deliberação n.º 293/2004. - A firma Jaba Farmacêutica, S. A., titular das autorizações de introdução no mercado (AIM) dos medicamentos Dilatol SRO, cápsula dura de libertação prolongada, 2,5 mg, concedida em 20 de Maio de 1994, consubstanciada na autorização com o registo n.º 2223782, e Normoprost, comprimido revestido, 80 mg, concedida em 21 de Maio de 1994, consubstanciada na autorização com os registos n.os 2225993 e 2226090, requereu ao INFARMED a revogação dos mesmos.
+Deliberação n.º 293/2004. - A firma [nome], S. A., titular das autorizações de introdução no mercado (AIM) dos medicamentos [nome], cápsula dura de libertação prolongada, 2,5 mg, concedida em 20 de Maio de 1994, consubstanciada na autorização com o registo n.º 2223782, e Normoprost, comprimido revestido, 80 mg, concedida em 21 de Maio de 1994, consubstanciada na autorização com os registos n.os 2225993 e 2226090, requereu ao INFARMED a revogação dos mesmos.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

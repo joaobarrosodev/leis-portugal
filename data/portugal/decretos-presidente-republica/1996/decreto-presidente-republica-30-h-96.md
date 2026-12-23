@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:440349:por
 title: Decreto do Presidente da República n.º 30-H/96
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a José Eduardo Sanches Brito
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 20 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a José Eduardo Sanches Brito, de 42 anos de idade, no processo n.º 137/95 da 3.ª Secção da 6.ª Vara do Tribunal Criminal de Lisboa é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 42 anos de idade, no processo n.º [número] da 3.ª Secção da 6.ª Vara do Tribunal Criminal de Lisboa é revogada, por indulto.
 
 Assinado em 20 de Dezembro de 1996.
 

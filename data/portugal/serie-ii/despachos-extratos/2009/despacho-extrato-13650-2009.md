@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3128371:por
 title: Despacho (extracto) n.º 13650/2009
 short_title: null
-summary: Autorizada a nomeação definitiva do Doutor Paulo Alexandre Silva Armada da Silva, como Professor Auxiliar, com efeitos
-  a partir de 5 de Fevereiro de 2009
+summary: Autorizada a nomeação definitiva do Doutor [nome], como Professor Auxiliar, com efeitos a partir de 5 de Fevereiro
+  de 2009
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Despacho (extracto) n.º 13650/2009
 
-Por despacho do Presidente do Conselho Directivo, da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa de 17 de Dezembro de 2008, proferido por delegação de competências, foi autorizada a nomeação definitiva ao Doutor Paulo Alexandre Silva Armada da Silva, como Professor Auxiliar, com efeitos a partir de 5 de Fevereiro de 2009.
+Por despacho do Presidente do Conselho Directivo, da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa de 17 de Dezembro de 2008, proferido por delegação de competências, foi autorizada a nomeação definitiva ao Doutor [nome], como Professor Auxiliar, com efeitos a partir de 5 de Fevereiro de 2009.
 
 (Isento de fiscalização prévia do T.C.)
 
 1 de Junho de 2009. - O Secretário da Faculdade, João Mendes Jacinto.
 
-Relatório a que se refere o n.º 3 do artigo 21.º do estatuto da carreira docente universitária publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho referente à nomeação definitiva do professor auxiliar, doutor Paulo Alexandre Silva Armada da Silva.
+Relatório a que se refere o n.º 3 do artigo 21.º do estatuto da carreira docente universitária publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho referente à nomeação definitiva do professor auxiliar, doutor [nome].
 
-Com base nos pareceres subscritos, pelo Doutor José Henrique Fuentes Gomes Pereira, Professor Catedrático, da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa e Doutora Maria José Cabrita Lucas Laires, Professora Catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa, nos termos do artigo 25 conjugado com o artigo 20.º do Estatuto da Carreira Docente Universitária, publicado em anexo à Lei 19/80, de 16 de Julho, sobre o relatório de actividades desenvolvidas no quinquénio 2004/2009 que ficam arquivados no processo individual do interessado, o conselho científico da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa, tendo em conta que a actividade científica e pedagógica desenvolvida satisfaz os requisitos legais, deliberou aprovar a nomeação definitiva como professor auxiliar, do Doutor Paulo Alexandre Silva Armada da Silva.
+Com base nos pareceres subscritos, pelo Doutor [nome], Professor Catedrático, da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa e Doutora [nome], Professora Catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa, nos termos do artigo 25 conjugado com o artigo 20.º do Estatuto da Carreira Docente Universitária, publicado em anexo à Lei 19/80, de 16 de Julho, sobre o relatório de actividades desenvolvidas no quinquénio 2004/2009 que ficam arquivados no processo individual do interessado, o conselho científico da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa, tendo em conta que a actividade científica e pedagógica desenvolvida satisfaz os requisitos legais, deliberou aprovar a nomeação definitiva como professor auxiliar, do Doutor [nome].
 
 17 de Dezembro de 2008. - A Presidente do conselho científico, Maria Leonor Frazão Moniz Pereira da Silva.
 

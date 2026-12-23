@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,16 +148,16 @@ g) Trabalhos de investigação realizados - os elementos fornecidos deverão per
 
 11 - O júri terá a seguinte composição:
 
-Presidente - Prof. Doutor Mário José Miranda Ceia, professor coordenador da Escola Superior de Educação integrada no Instituto Politécnico de Portalegre.
+Presidente - Prof. [nome], professor coordenador da Escola Superior de Educação integrada no Instituto Politécnico de Portalegre.
 
 Vogais efectivos:
 
-Prof.ª Doutora Maria da Natividade Carvalho Pires, professora coordenadora do Instituto Politécnico de Castelo Branco.
+Prof.ª [nome], professora coordenadora do Instituto Politécnico de Castelo Branco.
 
-Prof.ª Doutora Maria Lúcia Torres Lepecki, professora catedrática da Universidade de Lisboa.
+Prof.ª [nome], professora catedrática da Universidade de Lisboa.
 
-Prof. Doutor Arminho Teixeira Mesquita, professor associado da Universidade de Trás-os-Montes e Alto Douro.
+Prof. [nome], professor associado da Universidade de Trás-os-Montes e Alto Douro.
 
-Prof. Doutor Eduardo Emílio Castelo Branco da Fonseca, professor-coordenador do Instituto Politécnico de Leiria.
+Prof. [nome], professor-coordenador do Instituto Politécnico de Leiria.
 
 16 de Março de 2004. - O Presidente, Nuno Manuel Grilo de Oliveira.

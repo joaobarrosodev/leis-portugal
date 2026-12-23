@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Considerando que:
 
 O n.º 1 do artigo 65.º da Constituição da República Portuguesa consagra como um direito fundamental o acesso a uma habitação de dimensão adequada, em condições de higiene e conforto e que preserve a intimidade pessoal e a privacidade da família;
 
-O Município da Figueira da Foz, através da Figueira Domus, E. M., tem vindo a assumir, no quadro das suas competências, nomeadamente através dos fogos de habitação social de que dispõe, uma política de habitação social que visa garantir habitação aos agregados familiares mais necessitados;
+O Município da Figueira da Foz, através da [nome], E. M., tem vindo a assumir, no quadro das suas competências, nomeadamente através dos fogos de habitação social de que dispõe, uma política de habitação social que visa garantir habitação aos agregados familiares mais necessitados;
 
 O Regulamento de Atribuição e Gestão de Habitação Social do Município da Figueira da Foz (RAGHS) responde às situações mais graves, mas não consegue resolver os problemas habitacionais da maioria dos munícipes que têm dificuldades em arrendar uma habitação no Município;
 

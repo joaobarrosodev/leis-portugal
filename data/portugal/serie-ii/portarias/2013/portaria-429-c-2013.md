@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ validation:
 
 # Portaria n.º 429-C/2013
 
-O Conjunto de Nossa Senhora da Graça corresponde a uma área geográfica relativamente vasta, situada em torno da ponte de Nossa Senhora da Graça e da vizinha ermida, formando um todo harmonioso do ponto de vista paisagístico e patrimonial. Aqui se encontram diversos monumentos e vestígios arqueológicos que testemunham a presença humana na região da Ribeira de Nisa ao longo do tempo, dos quais o mais arcaico é um castro pré-romano que poderia marcar a origem da povoação medieval tradicionalmente conhecida por Nisa-a-Velha, supostamente situada a norte da atual vila e arrasada no século XIII por ordem do infante D. Afonso.
+O Conjunto de Nossa Senhora da Graça corresponde a uma área geográfica relativamente vasta, situada em torno da ponte de Nossa Senhora da Graça e da vizinha ermida, formando um todo harmonioso do ponto de vista paisagístico e patrimonial. Aqui se encontram diversos monumentos e vestígios arqueológicos que testemunham a presença humana na região da Ribeira de Nisa ao longo do tempo, dos quais o mais arcaico é um castro pré-romano que poderia marcar a origem da povoação medieval tradicionalmente conhecida por Nisa-a-Velha, supostamente situada a norte da atual vila e arrasada no século XIII por ordem do infante [nome].
 
-Da presença romana restam vários elementos, incluindo troços de uma via calcetada, as fundações da já referida ponte, a lápide embutida numa parede da ermida de Nossa Senhora da Graça e diversos achados arqueológicos de superfície. Destacam-se ainda, inseparáveis da ampla e característica paisagem envolvente, as ermidas setecentistas de Nossa Senhora da Graça (de muito remota origem), de Nossa Senhora dos Prazeres e dos Fiéis de Deus, as ruínas da Igreja de Santiago e o cruzeiro fronteiro, datado de 1638, e quatro fontes, estando uma destas coberta e outra atualmente soterrada.
+Da presença romana restam vários elementos, incluindo troços de uma via calcetada, as fundações da já referida ponte, a lápide embutida numa parede da ermida de Nossa Senhora da Graça e diversos achados arqueológicos de superfície. Destacam-se ainda, inseparáveis da ampla e característica paisagem envolvente, as ermidas setecentistas de Nossa Senhora da Graça (de muito remota origem), de Nossa Senhora dos [nome], as ruínas da Igreja de Santiago e o cruzeiro fronteiro, datado de 1638, e quatro fontes, estando uma destas coberta e outra atualmente soterrada.
 
 A este importante conjunto paisagístico, arqueológico e arquitetónico alia-se ainda uma componente de património imaterial, uma vez que se trata de uma zona de peregrinação ligada à antiga devoção local por Nossa Senhora da Graça, cuja ermida ainda é o centro de uma romaria anual.
 

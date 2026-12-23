@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 1895/2002 - AP. - Por deliberação do conselho de administra
 
 Autorizada a passagem ao regime de dedicação exclusiva de quarenta e duas horas, com efeitos a 16 de Setembro de 2002, às seguintes médicas:
 
-Maria Clara Barcelos Morais Barbot, chefe de serviço de neuropediatria.
+[nome], chefe de serviço de neuropediatria.
 
-Maria Manuela de Almeida Santos, assistente graduada de neuropediatria.
+[nome], assistente graduada de neuropediatria.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

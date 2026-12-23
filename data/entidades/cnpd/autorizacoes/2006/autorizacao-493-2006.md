@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5546
 title: Autorização da CNPD n.º 493/2006
 short_title: null
-summary: CARLOS GONÇALVES ESTEVES — Videovigilância, escolas
+summary: '[nome] — Videovigilância, escolas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS GONÇALVES ESTEVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc 1079/06
 Autorização n°443/2006
 A) O pedido
-Carlos Gonçalves Esteves, proprietário do estabelecimento comercial denominado Ourivesaria Esteves, sito na Ava João Paulo II, 760, 4410-406
+[nome], proprietário do estabelecimento comercial denominado Ourivesaria [nome], sito na [morada]
 Arcozelo VNG, vem notificar um tratamento de videovigilância realizado nas suas instalações. O sistema é constituído por 2 câmaras fixas, destinadas à captação e gravação de imagem. Como finalidade do tratamento aponta-se a protecção de pessoas e bens. Afirma-se que não haverá interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.
 Não existe comissão de trabalhadores. A segurança das informações é assegurada por acesso restrito ao responsável pelo tratamento.
 B) Apreciação

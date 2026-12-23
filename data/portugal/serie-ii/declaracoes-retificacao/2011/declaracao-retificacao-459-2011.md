@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Assim, onde se lê:
 
 «Ao abrigo do disposto nos pontos 1 e 2 do artigo 2.º da Portaria n.º 759/2009, de 16 de Junho, delego:
 
-1 - Na Subdirectora Maria Carlos Quinzico Delgado na Adjunta Maria Carlos Gonçalves Marques Cordeiro Fernandes e na Chefe de Serviços de Administração Escolar, Alice Alves António Nunes, a competência de avaliação dos Assistentes Operacionais e dos Assistentes Técnicos.»
+1 - Na [nome] na Adjunta [nome] e na Chefe de Serviços de Administração Escolar, [nome], a competência de avaliação dos Assistentes Operacionais e dos Assistentes Técnicos.»
 
 deve ler-se:
 
 «Ao abrigo do disposto nos n.os 1 e 2 do artigo 2.º da Portaria n.º 759/2009, de 16 de Junho, delego:
 
-1 - Na subdirectora Maria Carlos Quinzico Delgado, na adjunta Maria Carlos Gonçalves Marques Cordeiro Fernandes, na chefe de serviços de Administração Escolar, Alice Alves António Nunes, e nas coordenadoras de estabelecimento Maria João Correia Marques de Sousa Nunes, Filomena Bombas da Florência Santos, Maria Teresa Calisto Eusébio da Florência Alves, Maria Manuela Antunes Felícia Mendes, Eugénia do Rio Lucas, Flor Bela Geada Policarpo da Silva, Maria de Fátima Silva Belo Catela, Deolinda Maria Boarqueiro Pequicho Vasco e Isabel da Conceição Rosa Coelho Matias, a competência de avaliação dos assistentes operacionais e dos assistentes técnicos.»
+1 - Na subdirectora [nome], na adjunta [nome], na chefe de serviços de Administração Escolar, [nome], e nas coordenadoras de estabelecimento [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], a competência de avaliação dos assistentes operacionais e dos assistentes técnicos.»
 
 16 de Fevereiro de 2011. - O Director, Jorge Augusto Sousa.
 

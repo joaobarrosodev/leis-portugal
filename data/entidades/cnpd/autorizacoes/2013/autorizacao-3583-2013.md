@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53915
 title: Autorização da CNPD n.º 3583/2013
 short_title: null
-summary: SONGNIAN GUO — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SONGNIAN GUO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Proc. n° 1657/09
 AUTORIZAÇÃO N° 3583/2013
 O Pedido
-Songnian Gou veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua do Paraíso, n.º88-90 em Lisboa.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 Não existe comissão de trabalhadores.
 Pretende-se colocar 8 câmaras que abrangem o interior do estabelecimento.
 II.
@@ -107,7 +107,7 @@ No entanto, as imagens não podem servir para controlo do desempenho profissiona
 Trabalho (2).
 Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Songnian Gou.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

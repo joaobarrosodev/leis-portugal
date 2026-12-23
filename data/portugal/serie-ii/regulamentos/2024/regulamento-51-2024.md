@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Neste contexto, compete ao Estado e demais entes públicos, no âmbito dos dever
 
 Neste seguimento, a [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro vem determinar que todos têm direito à fruição dos valores e bens que integram o património cultural, incumbindo às autarquias locais o seu conhecimento, estudo, proteção, valorização e divulgação.
 
-A criação do Prémio Fotografia - Guerra Junqueiro, para além de constituir a justa homenagem ao respetivo escritor, cuja vida e/ou obras se encontram intimamente ligados a Freixo de Espada à Cinta, consubstanciam iniciativas de especial relevância no âmbito da literatura nacional, a qual integra o nosso património cultural imaterial como Pátria e Povo, contribuindo, assim, para incentivar a produção literária e, grosso modo, contribuindo para a defesa e enriquecimento da língua portuguesa.
+A criação do Prémio Fotografia - Guerra Junqueiro, para além de constituir a justa homenagem ao respetivo escritor, cuja vida e/ou obras se encontram intimamente ligados a Freixo de Espada à Cinta, consubstanciam iniciativas de especial relevância no âmbito da literatura nacional, a qual integra o nosso património cultural imaterial como [nome], contribuindo, assim, para incentivar a produção literária e, grosso modo, contribuindo para a defesa e enriquecimento da língua portuguesa.
 
 Por outro lado, a instituição do prémio não é alheia a uma permanente preocupação de divulgação da nossa cultura a que acresce um incentivo à criatividade literária e ao gosto pela escrita e leitura, elevando, ao mesmo tempo, os padrões de cultura de toda a sociedade, que se pretende esclarecida e interventiva.
 
@@ -130,7 +132,7 @@ Assim, ao abrigo do disposto no artigo 241.º da Constituição da República Po
 
 1 - Os objetivos do lançamento do Prémio Fotografia - Guerra Junqueiro são:
 
-a) Homenagear o escritor Abílio Guerra Junqueiro cuja vida e/ou obras se encontram intimamente ligados a Freixo de Espada à Cinta;
+a) Homenagear o escritor [nome] cuja vida e/ou obras se encontram intimamente ligados a Freixo de Espada à Cinta;
 
 b) Homenagear os locais que inspiraram Guerra Junqueiro, locais onde o escritor viveu e paisagens de Trás-os-Montes e do Douro ainda desconhecidas ou pouco conhecidas;
 
@@ -142,7 +144,7 @@ e) Enriquecer o acervo fotográfico do Município com imagens inéditas que most
 
 f) Promover a arte fotográfica e reconhecer a importância da fotografia na cultura contemporânea como documento identitário, cultural e social;
 
-g) Promover olhares mais críticos e outras perspetivas sobre o património material e imaterial de Freixo de Espada à Cinta e/ou dos locais onde o escritor freixenista Abílio Guerra Junqueiro também viveu, permitindo assim uma maior participação cívica;
+g) Promover olhares mais críticos e outras perspetivas sobre o património material e imaterial de Freixo de Espada à Cinta e/ou dos locais onde o escritor freixenista [nome] também viveu, permitindo assim uma maior participação cívica;
 
 h) Valorizar a vila de Freixo de Espada à Cinta, enquanto referência cultural.
 
@@ -182,7 +184,7 @@ Uma folha A4, com a indicação completa do nome do (a) autor(a), morada complet
 
 2 - Todas as fotografias a concurso bem como os documentos referidos no ponto 3) do Artigo 4.º devem ser entregues/enviados, em envelope fechado (aqueles que sejam enviados por correio, deverão vir por carta registada), no/para o seguinte endereço:
 
-Ana Luísa Peleira, Vice-Presidente
+[nome], Vice-Presidente
 
 Câmara Municipal de Freixo de Espada à Cinta,
 
@@ -192,7 +194,7 @@ Praceta do Município S/N
 
 ###### Artigo 6.º — Júri
 
-1 - O Prémio será atribuído por um Júri, a divulgar oportunamente, do qual fará parte um fotógrafo oriundo de um dos países de língua oficial portuguesa, um representante da CMFEC, um representante de uma das IPSS do concelho de Freixo de Espada à Cinta e um dos familiares do escritor homenageado, Abílio Guerra Junqueiro.
+1 - O Prémio será atribuído por um Júri, a divulgar oportunamente, do qual fará parte um fotógrafo oriundo de um dos países de língua oficial portuguesa, um representante da CMFEC, um representante de uma das IPSS do concelho de Freixo de Espada à Cinta e um dos familiares do escritor homenageado, [nome].
 
 2 - O Júri delibera com total independência e em plena liberdade de critérios (para além dos já mencionados no artigo 4.º, alínea a)), por maioria dos votos dos seus membros, cabendo em caso de empate, ao Presidente do Júri o voto de qualidade.
 

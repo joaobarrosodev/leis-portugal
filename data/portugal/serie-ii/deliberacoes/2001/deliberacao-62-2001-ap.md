@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Deliberação n.º 62/2001 - AP. - Por deliberação do conselho de administraç
 
 Celebrados contratos de trabalho a termos certo, nos termos do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, entre este Centro Hospitalar e os seguintes enfermeiros de nível 1:
 
-Élia Guiomar da Costa Pedro - de 7 de Agosto a 6 de Novembro de 2000.
+[nome] - de 7 de Agosto a 6 de Novembro de 2000.
 
-Maria da Conceição Mendes Feliciano - de 7 de Agosto a 6 de Novembro de 2000.
+[nome] - de 7 de Agosto a 6 de Novembro de 2000.
 
-Marina Isabel Ramos de Carvalho - de 7 de Agosto a 6 de Novembro de 2000.
+[nome] - de 7 de Agosto a 6 de Novembro de 2000.
 
-Miguel Ângelo Silva Bento Sousa - de 7 de Agosto a 6 de Novembro de 2000.
+[nome] - de 7 de Agosto a 6 de Novembro de 2000.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

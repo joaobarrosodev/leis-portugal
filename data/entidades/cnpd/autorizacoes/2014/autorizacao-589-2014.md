@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:60817
 title: Autorização da CNPD n.º 589/2014
 short_title: null
-summary: Americo Nelson Silvestre dos Santos — Autorização Americo Nelson Silvestre dos Santos
+summary: '[nome] — Autorização [nome]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Americo Nelson Silvestre dos Santos'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º
 AUTORIZAÇÃO N.º 589/ 2014
-Americo Nelson Silvestre dos Santos notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de Gestão dos meios da empresa dos trabalhadores.
+[nome] notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de Gestão dos meios da empresa dos trabalhadores.
 Foi declarado:
  Ser objeto de controlo o telefone fixo/telemóvel/;
  Que não tem trabalhadores abrangidos por especial obrigação de sigilo ;
@@ -92,12 +92,12 @@ Decorrem ainda os seguintes limites específicos em função do meio objeto de c
 Comunicações Telefónicas
 - Nas situações de faturação detalhada o registo deve ser efetuado com a eliminação dos últimos quatro dígitos.
 Assim, com os limites fixados e com os fundamentos constantes na Deliberação n.º 1638/2013, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Americo Nelson Silvestre dos Santos
+Responsável [nome]
 Finalidade Gestão dos meios da empresa dos trabalhadores 1 Disponível em http://www.cnpd.pt/bin/orientacoes/Delib_controlo_comunic.pdf
 
 Categoria de dados pessoais tratados - Identificação do utilizador;
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto:Rua da Barraca n5 Fornos 3020-923 Coimbra
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação de Dados Não há
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há

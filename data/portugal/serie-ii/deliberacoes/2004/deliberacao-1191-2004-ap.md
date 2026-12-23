@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1191/2004 - AP. - Por deliberação de 12 de Maio de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Arminda Rosa Soares, enfermeira graduada - autorizada a cessação da acumulação de funções, dezoito horas semanais, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, com efeitos a 31 de Dezembro de 2003.
+[nome], enfermeira graduada - autorizada a cessação da acumulação de funções, dezoito horas semanais, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, com efeitos a 31 de Dezembro de 2003.
 
 8 de Junho de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

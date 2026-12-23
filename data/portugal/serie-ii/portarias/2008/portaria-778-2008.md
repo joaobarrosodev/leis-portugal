@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1870965:por
 title: Portaria n.º 778/2008
 short_title: null
-summary: Ingresso no QP e promoção por reconstituição de carreira do Alf MIL INF (DFA) NIM 02113765, José Luís Ribeiro de
-  Almeida Leite
+summary: Ingresso no QP e promoção por reconstituição de carreira do [nome] (DFA) NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +105,7 @@ validation:
 
 # Portaria n.º 778/2008
 
-Por portaria de 22 de Julho de 2008 do Chefe do Estado-Maior do Exército, ingressou no Quadro Permanente do Quadro Especial da Arma de Infantaria o ALF MIL INF (DFA) 02113765, José Luís Ribeiro de Almeida Leite desde 26 de Junho de 2001, data da declaração de opção pelo serviço activo em regime que dispense plena validez, ao abrigo do n.º 2 do artigo 7.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 09 de Maio, no posto de Alferes com antiguidade reportada a 01 de Novembro de 1967 e à reconstituição de carreira, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo Decreto-Lei 236/99 de 25 de Junho, conjugado com a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), e para execução da sentença de 08 de Outubro de 2007 do Tribunal Administrativo do Círculo de Lisboa, com promoção aos seguintes postos:
+Por portaria de 22 de Julho de 2008 do Chefe do Estado-Maior do Exército, ingressou no Quadro Permanente do Quadro Especial da Arma de Infantaria o ALF MIL INF (DFA) [número], [nome] desde 26 de Junho de 2001, data da declaração de opção pelo serviço activo em regime que dispense plena validez, ao abrigo do n.º 2 do artigo 7.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 09 de Maio, no posto de Alferes com antiguidade reportada a 01 de Novembro de 1967 e à reconstituição de carreira, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo Decreto-Lei 236/99 de 25 de Junho, conjugado com a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), e para execução da sentença de 08 de Outubro de 2007 do Tribunal Administrativo do Círculo de Lisboa, com promoção aos seguintes postos:
 
 Tenente, com antiguidade de 01 de Dezembro de 1968;
 
@@ -116,7 +117,7 @@ Tenente-coronel, com antiguidade de 15 de Outubro de 1989;
 
 Coronel, com antiguidade de 22 de Novembro de 1999.
 
-Fica intercalado na Lista Geral de Antiguidades da sua arma, à esquerda do então COR INF 08861863, Manuel Estêvão Martinho da Silva Rolão, promovido com a mesma antiguidade.
+Fica intercalado na Lista Geral de Antiguidades da sua arma, à esquerda do então COR INF [número], [nome], promovido com a mesma antiguidade.
 
 Foi qualificado de DFA por despacho de 11 de Dezembro de 2000 de S. Ex.ª o Secretário de Estado da Defesa Nacional, nos termos do [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028) de 20 de Janeiro.
 

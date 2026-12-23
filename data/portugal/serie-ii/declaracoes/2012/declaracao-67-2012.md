@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Assembleia Municipal de Tomar
 
 Deliberação
 
-Entrando no Ponto Um da Ordem de Trabalhos - Discussão e votação da Deliberação de Câmara tomada em reunião de 23.12.2011, sobre o "Plano de Pormenor do Parque Desportivo ao Açude de Pedra - Versão Atualizada", nos termos do n.º 1, do Artigo 79, do DL. N.º 380/99, de 22 de setembro, o Senhor Presidente da Assembleia Municipal abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: Presidente da Câmara Municipal de Tomar; João Manuel Pimenta Henriques Simões, dos Independentes por Tomar; Paulo Jorge da Encarnação Silva Bacelar de Macedo, da Coligação Democrática Unitário; Hugo Renato Ferreira Cristóvão, do partido Socialista; Paulo Alexandre Martins Mendes, do Bloco de Esquerda e Presidente da Câmara Municipal de Tomar (2.ª intervenção).
+Entrando no Ponto Um da Ordem de Trabalhos - Discussão e votação da Deliberação de Câmara tomada em reunião de 23.12.2011, sobre o "Plano de Pormenor do Parque Desportivo ao Açude de Pedra - Versão Atualizada", nos termos do n.º 1, do Artigo 79, do DL. N.º 380/99, de 22 de setembro, o Senhor Presidente da Assembleia Municipal abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: Presidente da Câmara Municipal de Tomar; [nome], dos Independentes por Tomar; [nome], da Coligação Democrática Unitário; [nome], do partido Socialista; [nome], do Bloco de Esquerda e Presidente da Câmara Municipal de Tomar (2.ª intervenção).
 
 Não havendo mais inscrições, o Senhor Presidente da Assembleia Municipal passou à votação, tendo sido aprovada com vinte e seis votos a favor do Partido Social Democrata, Partido Socialista, CDS/ Partido Popular e do senhor Deputado Municipal não inscrito, três votos contra da Coligação Democrática Unitária e Bloco de Esquerda e oito abstenções dos Independentes por Tomar.
 
@@ -719,7 +721,7 @@ c) Pagar à Câmara Municipal uma compensação em numerário ou em espécie, qu
 
 ###### Artigo 22.º — Disposições gerais
 
-1 - A elaboração do Plano decorre e enquadra-se no âmbito do Programa Polis de Tomar, nomeadamente nas linhas mestras do mesmo definidas em Plano Estratégico.
+1 - A elaboração do Plano decorre e enquadra-se no âmbito do Programa [nome], nomeadamente nas linhas mestras do mesmo definidas em Plano Estratégico.
 
 2 - O Plano foi elaborado tendo em conta a legislação vigente para os Planos Municipais de Ordenamento do Território.
 

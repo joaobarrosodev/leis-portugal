@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40477-1955-248836
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40477-1955-248836
+  content_url: https://files.diariodarepublica.pt/1s/1955/12/28700/13271327.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a1e99b5065da11643d35d0afeb2f13b0f5b4dcdf6e74ef64038a0163fd9626e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:53Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40477
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/12/28700/13271327.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/12/28700/13271327.pdf)
+
+Para habilitar o Fundo de Fomento Nacional a emitir promissórias no ano corrente, em execução do artigo 2.º do Decreto-Lei n.º 38 415, de 10 de Setembro de 1951, tem de fixar-se o correspondente montante dentro do limite máximo previsto no mesmo artigo.
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. É fixado em 388:260.000$ o limite do valor das promissórias do fomento nacional a emitir até ao fim do ano de 1956, nos termos do Decreto-Lei n.º 38 415, de 10 de Setembro de 1951.
+
+§ único. O limite estabelecido no corpo do artigo poderá ser elevado do montante que venha a amortizar-se, no corrente ano, nas promissórias em circulação.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 31 de Dezembro de 1955. — Francisco Higino CRAVEIRO LOPES — Antônio de Oliveira Salazar — Marcello Caetano — António Manuel Pinto Barbosa.

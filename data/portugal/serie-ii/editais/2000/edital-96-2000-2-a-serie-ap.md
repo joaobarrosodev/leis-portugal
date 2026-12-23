@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Torna público, e para os efeitos previstos no artigo 276.º do [Decreto-Lei n.�
 
 2.2 - Fonte luminosa na antiga Praça do Brasil, equipamento mecânico:
 
-2.2.1 - Francisco Certo, Empreiteiro de Obras Publicas, Lda., Vila das Aves, número de identificação fiscal 502994517;
+2.2.1 - [nome], Empreiteiro de Obras Publicas, Lda., Vila das Aves, número de identificação fiscal [número];
 
 2.2.2 - Valor - 9 996 420$00 + IVA, preço global;
 
@@ -132,7 +134,7 @@ Torna público, e para os efeitos previstos no artigo 276.º do [Decreto-Lei n.�
 
 2.3 - Caminho Agrícola-Douro-Carapinhal/Ribeira da Laranjeira:
 
-2.3.1 - Delfim de Jesus Martins & Irmão, Lda., Pombal, número de identificação fiscal 507756400;
+2.3.1 - [nome] & Irmão, Lda., Pombal, número de identificação fiscal [número];
 
 2.3.2 - Valor - 14 695 860$00 + IVA, preço global;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24866
 title: Autorização da CNPD n.º 3719/2010
 short_title: null
-summary: CARLOS MANUEL FRAGOSO ALEIXO — Videovigilância - Loja Sapadores - Rua Penha de França - Lisboa
+summary: '[nome] — Videovigilância - Loja Sapadores - Rua Penha de França - Lisboa'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS MANUEL FRAGOSO ALEIXO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 7974/08
-AUTORIZAÇÃO N.º 3719 /2010 1. Carlos Manuel Fragoso Aleixo veio notificar os tratamentos de videovigilância. (Loja Sapadores - Rua Penha de França n°10 C - Lisboa)
+AUTORIZAÇÃO N.º 3719 /2010 1. [nome] veio notificar os tratamentos de videovigilância. (Loja Sapadores - Rua Penha de França n°10 C - Lisboa)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na zona de caixa, balcão e zona de trabalho.
 Através da deliberação n.º 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -98,7 +98,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (), pelo que não se autoriza a recolha de imagens na zona de trabalho.
 Contudo, ressalva-se a possibilidade de captação de imagens nos acessos à zona de trabalho. Contempla-se ainda a possibilidade de captação de imagens no interior da zona de trabalho fora do horário normal de funcionamento do estabelecimento comercial.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Carlos Manuel Fragoso Aleixo.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.
@@ -128,7 +128,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Notificada, a entidade responsável para se pronunciar nos termos dos artigos 100.º e 101.° do CPA, e a mesma nada tendo dito, determina-se converter o projecto de autorização de 12 de Julho de 2010, na presente autorização.
 Lisboa, 11 OutubRO 2010
-Ana Roque, Carlos Lobo (Relator), Helena Delgado António, Vasco Almeida, Luís
+Ana Roque, [nome] Lobo (Relator), Helena Delgado António, Vasco Almeida, Luís
 Barroso, Luís Paiva de Andrade,
 Luís Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA

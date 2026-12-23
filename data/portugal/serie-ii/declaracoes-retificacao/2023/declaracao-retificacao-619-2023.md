@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:220259639:por
 title: Declaração de Retificação n.º 619/2023
 short_title: null
-summary: Retifica o Despacho n.º 6790/2023, relativo à nomeação de António Luís Vieira da Luz Araújo Sol como coordenador
-  do Núcleo de Técnicos e Administrativos e Bolseiros
+summary: Retifica o Despacho n.º 6790/2023, relativo à nomeação de [nome] como coordenador do Núcleo de Técnicos e Administrativos
+  e Bolseiros
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Nos termos do disposto nos n.os 2 a 4 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o [Despacho n.º 6790/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6790-2023-214780592), publicado no Diário da República, 2.ª série, n.º 122, de 26 de junho de 2023, saiu com as seguintes inexatidões que, mediante declaração da entidade emitente, assim se retificam:
 
-1 - Onde se lê «António Luís Vieira de Araújo Sol» deve ler-se «António Luís Vieira da Luz Araújo Sol»; e
+1 - Onde se lê «[nome]» deve ler-se «[nome]»; e
 
 2 - Onde se lê, na parte final do 4.º parágrafo do despacho, «em ata datada de 31 de outubro de 2023» deve ler-se «em ata datada de 31 de outubro de 2022».
 

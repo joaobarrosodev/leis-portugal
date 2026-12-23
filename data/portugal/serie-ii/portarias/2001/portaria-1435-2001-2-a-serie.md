@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,27 +104,27 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos Caçadores:
 
-Joaquim Manuel Guimarães Lima.
+[nome].
 
-Armando Leite Cunha.
+[nome].
 
 Representantes dos agricultores:
 
-João Gonçalves Monteiro.
+[nome].
 
-Joaquim Fernando Pereira Alves.
+[nome].
 
 Representante das associações de defesa do ambiente:
 
-Rui Adérito de Carvalho Valente.
+[nome].
 
 Autarca de freguesia:
 
-Joaquim Barbosa Fernandes.
+[nome].
 
 Representante da Direcção Regional de Agricultura de Entre-Douro e Minho:
 
-Álvaro Manuel Vieira Gonçalves.
+[nome].
 
 2 - Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1621352:por
 title: Portaria n.º 7/2011
 short_title: null
-summary: Promove ao posto de segundo-tenente da classe do serviço técnico o subtenente graduado em segundo-tenente Bruno Alexandre
-  Gonçalves Neves
+summary: Promove ao posto de segundo-tenente da classe do serviço técnico o subtenente graduado em segundo-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, o subtenente graduado em segundo-tenente da classe do Serviço Técnico:
 
-9101499 Bruno Alexandre Gonçalves Neves
+[número] [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 21 de Julho de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, deixando de estar graduado em segundo-tenente, ficando colocado na 1.ª posição remuneratória do novo posto, tendo direito, se aplicável, ao diferencial remuneratório previsto no n.º 2 do artigo 12.º do decreto-lei n.º 328/99, de 18 de Agosto, conforme previsto no n.º 2 do artigo 34.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 217990 segundo-tenente da classe do Serviço Técnico Carlos Manuel Ferreiro Marques e à direita do 9101703 segundo-tenente da classe do Serviço Técnico Miguel Neno de Almeida.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe do Serviço Técnico [nome] e à direita do [número] segundo-tenente da classe do Serviço Técnico [nome].
 
 Ministério da Defesa Nacional - Marinha, 14-12-2010. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

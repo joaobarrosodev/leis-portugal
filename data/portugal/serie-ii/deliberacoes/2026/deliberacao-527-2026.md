@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,7 +201,7 @@ b) EUR 5.000,00 (cinco mil euros) para períodos de formação com duração má
 
 3 - Os encargos referidos no número anterior deverão ser previamente validados pelo Turismo de Portugal, mediante apresentação pelos bolseiros, de declaração escrita contendo a previsão das despesas a realizar, a entregar com uma antecedência mínima de 3 (três) meses relativamente à data de início da formação em causa.
 
-4 - O pagamento aos bolseiros dos apoios financeiros previstos no presente Regulamento depende da prévia apresentação, mediante comunicação eletrónica a remeter para o endereço bolsaluispatrao@turismodeportugal.pt, dos respetivos comprovativos de despesas, com exceção do apoio referido na alínea b) do n.º 1 do Artigo 6.º
+4 - O pagamento aos bolseiros dos apoios financeiros previstos no presente Regulamento depende da prévia apresentação, mediante comunicação eletrónica a remeter para o endereço [número], dos respetivos comprovativos de despesas, com exceção do apoio referido na alínea b) do n.º 1 do Artigo 6.º
 
 5 - Nos casos em que o valor anual das propinas fixado pelo estabelecimento de ensino inclua já os custos com alojamento e alimentação, o Turismo de Portugal suportará apenas, além dos valores relativos a inscrições, propinas, taxas e demais despesas administrativas inerentes à frequência do plano de estudo, o montante correspondente a 30 % dos montantes previstos nas alíneas a) e b) do n.º 1 anterior, consoante o que for aplicável.
 
@@ -373,7 +375,7 @@ d) O elenco dos candidatos constantes da lista de reserva.
 
 ###### Artigo 17.º — Aceitação das bolsas
 
-1 - Os candidatos admitidos devem confirmar a aceitação da bolsa junto do Turismo de Portugal, através de comunicação eletrónica a remeter para o endereço bolsaluispatrao@turismodeportugal.pt, no prazo de 5 (cinco) dias a contar da notificação da atribuição das bolsas.
+1 - Os candidatos admitidos devem confirmar a aceitação da bolsa junto do Turismo de Portugal, através de comunicação eletrónica a remeter para o endereço [número], no prazo de 5 (cinco) dias a contar da notificação da atribuição das bolsas.
 
 2 - Nos casos em que os candidatos admitidos não tenham entregado com o formulário de candidatura, documento comprovativo da admissão efetiva ao programa de estudos ou de formação profissional especializada, emitido pelo estabelecimento de ensino correspondente, terão obrigatoriamente de o fazer dentro do prazo indicado no número anterior.
 

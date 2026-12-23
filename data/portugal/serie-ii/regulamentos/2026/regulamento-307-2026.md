@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Partindo destas premissas, é elaborado e instituído o presente Regulamento, ao
 
 ###### Artigo 1.º — Âmbito de aplicação e objeto
 
-1 - Constitui-se como objeto deste Regulamento o espaço conhecido como “Fonte Grande”, situado na aldeia de Alte, Município de Loulé, constituído por um anfiteatro com bancadas, parques de merendas, dois espaços de snack-bar com respetivas esplanadas, casas de banho públicas, uma piscina natural, um lavadouro tradicional, bem como pelas nascentes que lhes fornecem água, e incluindo toda a estrada que, partindo do Passeio Cândido Guerreiro (Fonte Pequena) conduz ao espaço da Fonte Grande. Para efeitos do presente Regulamento, todo o espaço, incluindo os seus componentes supracitados, será doravante referido como Espaço da Fonte Grande.
+1 - Constitui-se como objeto deste Regulamento o espaço conhecido como “Fonte Grande”, situado na aldeia de Alte, Município de Loulé, constituído por um anfiteatro com bancadas, parques de merendas, dois espaços de snack-bar com respetivas esplanadas, casas de banho públicas, uma piscina natural, um lavadouro tradicional, bem como pelas nascentes que lhes fornecem água, e incluindo toda a estrada que, partindo do Passeio [nome] (Fonte Pequena) conduz ao espaço da Fonte Grande. Para efeitos do presente Regulamento, todo o espaço, incluindo os seus componentes supracitados, será doravante referido como Espaço da Fonte Grande.
 
 2 - Este Regulamento visa estabelecer e disciplinar normas de utilização e de conduta, cuja observância deve ser cumprida por todos os visitantes do Espaço da Fonte Grande.
 

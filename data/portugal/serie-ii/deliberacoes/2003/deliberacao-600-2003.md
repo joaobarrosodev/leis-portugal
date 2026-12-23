@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 600/2003. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 9 de Abril de 2003:
 
-Doutora Ana Cristina Rodrigues Teixeira - nomeada, precedendo concurso, assessora superior, ramo de laboratório, da carreira de técnico superior de saúde do quadro de pessoal do Hospital de São Teotónio, S. A. (Isenta de visto do Tribunal de Contas.)
+Doutora [nome] - nomeada, precedendo concurso, assessora superior, ramo de laboratório, da carreira de técnico superior de saúde do quadro de pessoal do Hospital de São Teotónio, S. A. (Isenta de visto do Tribunal de Contas.)
 
 10 de Abril de 2003. - O Chefe da Repartição de Pessoal, António Martins da Silva.

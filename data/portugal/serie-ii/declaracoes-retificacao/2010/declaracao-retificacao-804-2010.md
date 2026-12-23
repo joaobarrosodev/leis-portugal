@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 804/2010
 
-Para os devidos efeitos se torna público que o aviso n.º 4007/2010, publicado na 2.ª série do Diário da República, n.º 38, de 24 de Fevereiro de 2010, saiu com incorrecção. Assim, onde se lê «por despacho proferido em 17 de Março de 2008, pelo Exmo Sr. Dr. Arménio Ferreira Bernardes, na altura Director Municipal de Administração e Finanças» deve ler-se «por despachos proferidos em 28 de Novembro de 2005 e 19 de Janeiro de 2009, pelo Dr. Arménio Ferreira Bernardes, na altura director municipal de Administração e Finanças».
+Para os devidos efeitos se torna público que o aviso n.º 4007/2010, publicado na 2.ª série do Diário da República, n.º 38, de 24 de Fevereiro de 2010, saiu com incorrecção. Assim, onde se lê «por despacho proferido em 17 de Março de 2008, pelo Exmo Sr. Dr. [nome], na altura Director Municipal de Administração e Finanças» deve ler-se «por despachos proferidos em 28 de Novembro de 2005 e 19 de Janeiro de 2009, pelo Dr. [nome], na altura director municipal de Administração e Finanças».
 
 2 de Março de 2010. - A Directora Municipal para a Administração e Finanças, Maria Isabel Fraústo Antunes de Azevedo Veiga Ferrão.
 

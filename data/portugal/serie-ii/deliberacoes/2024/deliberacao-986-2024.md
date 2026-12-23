@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873614432:por
 title: Deliberação n.º 986/2024
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Rosa Maria Bento de Matos Sécio Raposeiro para exercer o cargo
-  de chefe de divisão da Divisão de Apoio à Gestão e Compliance.
+summary: Designação, em regime de substituição, da licenciada [nome] para exercer o cargo de chefe de divisão da Divisão de
+  Apoio à Gestão e Compliance.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que nos termos do n.º 2 do artigo 2.º, conjugado com o n.º 2 do artigo 1.º, todos dos Estatutos da ANQEP, I. P., aprovados em anexo à [Portaria n.º 142/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/142-2024-859517106), de 5 de abril, as divisões são dirigidas por chefes de divisão, cargos de direção intermédia de 2.º grau;
 
-Considerando que a licenciada Rosa Maria Bento de Matos Sécio Raposeiro é possuidora de um relevante currículo profissional, revelador de que a mesma detém características adequadas ao exercício do cargo de chefe de divisão da Divisão de Apoio à Gestão e Compliance da ANQEP, I. P.;
+Considerando que a licenciada [nome] é possuidora de um relevante currículo profissional, revelador de que a mesma detém características adequadas ao exercício do cargo de chefe de divisão da Divisão de Apoio à Gestão e Compliance da ANQEP, I. P.;
 
-Torna-se público que, por deliberação n.º 39 de 6 de junho de 2024 e ao abrigo dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo da ANQEP, I. P., procedeu à designação, em regime de substituição, da licenciada Rosa Maria Bento de Matos Sécio Raposeiro, técnica superior especialista em orçamento e finanças públicas, do mapa de pessoal da Direção-Geral do Tesouro e Finanças, para exercer o cargo de chefe de divisão da Divisão de Apoio à Gestão e Compliance da ANQEP, I. P., com efeitos a 17 de junho de 2024.
+Torna-se público que, por deliberação n.º 39 de 6 de junho de 2024 e ao abrigo dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo da ANQEP, I. P., procedeu à designação, em regime de substituição, da licenciada [nome], técnica superior especialista em orçamento e finanças públicas, do mapa de pessoal da Direção-Geral do Tesouro e Finanças, para exercer o cargo de chefe de divisão da Divisão de Apoio à Gestão e Compliance da ANQEP, I. P., com efeitos a 17 de junho de 2024.
 
 Nos termos do n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, a ora designada, opta pela remuneração base da carreira de origem.
 
@@ -122,46 +124,6 @@ Como parte integrante da referida deliberação consta a nota curricular da desi
 
 ## ANEXO — Nota curricular
 
-1 - Dados pessoais:
-
-Nome: Rosa Maria Bento de Matos Sécio Raposeiro;
-
-Data de nascimento: 09 de outubro de 1965, em Abrantes.
-
-2 - Habilitações académicas:
-
-Licenciatura em Direito - Faculdade de Direito de Lisboa, variante de Ciências Jurídicas (1984-1989);
-
-Mestrado em Direito e Economia - Contratação Pública, parte curricular concluída, 2015-2016;
-
-Pós-graduação em Direito e Prática da Contratação Pública, Faculdade de Direito da Universidade Católica Portuguesa (2013);
-
-Curso de Alta Direção em Gestão Unidades de Saúde para Gestores, Instituto Superior de Ciências Sociais e Políticas (2013-2014).
-
-3 - Experiência profissional:
-
-Desde 02 de abril de 2024, de 15 de outubro de 2018 a 18 de dezembro de 2019 e de 30 de março de 2022 a 10 de abril de 2022 Técnica Superior Especialista em Orçamento e Finanças Públicas com funções de assessoria jurídica na Direção-Geral do Tesouro e Finanças.
-
-De 11 de abril de 2022 a 01 de abril de 2024, Adjunta do Gabinete do Secretário de Estado da Educação do XXIII Governo Constitucional, na área jurídica.
-
-De 19 de dezembro de 2019 a 29 de março de 2022, Adjunta do Gabinete do Ministro do Planeamento do XXII Governo Constitucional, na área jurídica.
-
-Desde 16 de novembro de 2018, vogal efetiva do Conselho Fiscal do Centro Hospitalar Universitário São João, E. P. E., atual Unidade Local de Saúde de São João, E. P. E.
-
-De 26 de novembro de 2015 a 14 de outubro de 2018, Adjunta do Gabinete do Ministro da Saúde do XXI Governo Constitucional na área jurídica, responsável pela agenda legislativa e substituta da Chefe do Gabinete nas suas ausências e impedimentos.
-
-De 30 de outubro de 2015 a 25 de novembro de 2015, Adjunta do Gabinete do Ministro da Saúde do XX Governo Constitucional na área jurídica e substituta do Chefe do Gabinete nas suas ausências e impedimentos.
-
-Entre fevereiro de 2015 e outubro de 2015, Adjunta do Gabinete do Ministro da Saúde do XIX Governo Constitucional, na área jurídica, articulação do processo legislativo e substituta do Chefe do Gabinete nas suas ausências e impedimentos.
-
-De setembro de 2012 a janeiro de 2015 Técnica Especialista, com funções de assessoria jurídica no Gabinete do Ministro da Saúde, do XIX Governo Constitucional.
-
-De 2003 a 2012, Diretora de Serviços de Gestão de Recursos, área financeira, patrimonial e de recursos humanos da Direção-Geral do Tesouro e Finanças.
-
-Entre 1998 e 2003 Chefe de Divisão de Recursos Humanos, da Direção-Geral do Tesouro.
-
-De 1991 a 1998 exerceu funções de Jurista, no Gabinete Jurídico da Direção-Geral do Tesouro.
-
-Entre 1989 e 1991 exerceu advocacia.
+[…]
 
 317851707

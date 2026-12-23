@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,4 +122,4 @@ O conselho administrativo do IPL, reunido em 14 de Setembro de 2004, delibera de
 
 2) Remodelação dos gabinetes de docentes GLx e GOx do edifício A. Custo estimado de Euro 124 000.
 
-14 de Setembro de 2004. - Os Vice-Presidentes: João Paulo dos Santos Marques - Nuno André Oliveira Mangas Pereira. - A Administradora, Eugénia Maria Lucas Ribeiro.
+14 de Setembro de 2004. - Os Vice-Presidentes: [nome] - [nome]. - A Administradora, Eugénia Maria Lucas Ribeiro.

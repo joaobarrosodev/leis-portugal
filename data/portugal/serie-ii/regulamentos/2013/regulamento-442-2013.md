@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -821,7 +823,7 @@ Sistemas de acesso fixo baseados em fibra ótica e cobre
 
 Redes de comunicação de dados locais, LAN - Equipamentos Ativos
 
-Redes de comunicação de dados metropolitanas e públicas, MAN e WAN - equipamentos ativos
+Redes de comunicação de dados metropolitanas e públicas, [nome] - equipamentos ativos
 
 Instalação de infraestruturas de telecomunicações em edifícios (ITED) e urbanizações (ITUR) - equipamentos passivos
 

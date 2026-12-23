@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,14 +162,14 @@ j) Quatro exemplares dos diplomas dos cursos referido no curriculum vitae.
 
 9 - O júri tem a seguinte constituição:
 
-Presidente - Licenciado Jorge Humberto Oliveira Santos Rocha, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Presidente - Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-Licenciada Maria Armanda Serra, professora auxiliar do quadro do Instituto Superior de Engenharia de Lisboa.
+Licenciada [nome], professora auxiliar do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Licenciado António Manuel Matos Guerra, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+Licenciado [nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - Licenciado Octávio Luís Carolo, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 10 de Maio de 2002. - Pelo Presidente do Conselho Directivo, (Assinatura ilegível.)

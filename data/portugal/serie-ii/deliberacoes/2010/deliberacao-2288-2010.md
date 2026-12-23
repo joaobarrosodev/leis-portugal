@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, do n.º 1 do artigo 109.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I. P., (ITIJ, I. P.) delibera:
 
-1 - Delegar, no Director do Departamento de Administração Geral o Dr. Álvaro Davide Esteves Pires, a competência para a prática dos seguintes actos:
+1 - Delegar, no Director do Departamento de Administração Geral o Dr. [nome], a competência para a prática dos seguintes actos:
 
 1.1 - Justificar ou injustificar faltas nos termos da lei,
 

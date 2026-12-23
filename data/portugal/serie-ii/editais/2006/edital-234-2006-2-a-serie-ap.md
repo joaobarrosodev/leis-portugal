@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ O prazo para a apresentação das questões será de 30 dias contados a partir d
 
 Para que conste, e os devidos efeitos, se lavrou o presente edital.
 
-E eu Cláudia Afonso, técnica superior de 2.ª classe, o subscrevi.
+E eu [nome], técnica superior de 2.ª classe, o subscrevi.
 
 6 de Abril de 2006. - O Presidente da Câmara, José Joaquim Gameiro de Sousa Gomes.
 

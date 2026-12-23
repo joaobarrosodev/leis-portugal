@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos, declara-se que o [Aviso n.º 24949/2025/2](https://diar
 
 Onde se lê:
 
-«Patrícia Isabel Marques Alves, para a carreira e categoria de assistente técnico, posição 1 - nível 7, com efeitos a partir de 01/07/2025;»
+«[nome], para a carreira e categoria de assistente técnico, posição 1 - nível 7, com efeitos a partir de 01/07/2025;»
 
 deve ler-se:
 
-«Patrícia Isabel Martins Alves, para a carreira e categoria de assistente técnico, posição 1 - nível 7, com efeitos a partir de 01/07/2025;»
+«[nome], para a carreira e categoria de assistente técnico, posição 1 - nível 7, com efeitos a partir de 01/07/2025;»
 
 16 de outubro de 2025. - O Presidente da Câmara Municipal, Francisco Manuel Firmino de Jesus.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:63572
 title: Autorização da CNPD n.º 3308/2014
 short_title: null
-summary: Alexandre Oliveira Ferreira — Estudo Observacional
+summary: '[nome] — Estudo Observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Alexandre Oliveira Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 3308/2014
 I. Do Pedido
-Alexandre Oliveira Ferreira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional prospetivo designado por Sedação com Propofol por não anestesistas em colonoscopia.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional prospetivo designado por Sedação com Propofol por não anestesistas em colonoscopia.
 O objetivo é a avaliação da segurança, impacto na qualidade de vida e satisfação dos doentes e médicos, na realização de colonoscopias de rotina com sedação com
 Propofol, administrada por gastroenterologistas ou anestesistas.
 Serão criados dois grupos de intervenção. O método de sedação será determinado aleatoriamente, com dupla ocultação.
@@ -107,7 +107,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Alexandre Oliveira Ferreira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional designado por Sedação com Propofol por não anestesistas em colonoscopia
 Categoria de Dados pessoais tratados: código da participante, dados demográficos (idade, género), dados antropométricos (peso e altura, frequência cardíaca, tensão arterial, saturação de oxigénio no sangue), comorbilidades, medicação habitual, dados
 Rua de São Bento, 148-3° • 1200-821 LISBOA

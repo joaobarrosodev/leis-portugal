@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8059-1935-379084
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8059-1935-379084
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/06800/04270427.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:51:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5591efccf9b4f3cc3e5d6e0419ad0d496545ac02f616095c8842d1044c9e3efa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:51:09Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8059
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06800/04270427.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06800/04270427.pdf)
+
+Atendendo ao que foi solicitado pela Câmara Municipal do concelho de Nelas, distrito de Viseu, e tendo em consideração o parecer da comissão de heráldica da Associação dos Arqueólogos Portugueses :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, quo a constituição heráldica da bandeira, armas e sêlo do referido Município seja como se gue:
+
+De prata, com uma faixa ao centro de negro carregada de três espigas de milho de prata folhadas do mesmo. No chefe, dois cachos de uvas de púrpura folhados de verde e no contra-chefe um cacho igual. Coroa mural de quatro tôrres de prata e listel branco com os dizeres «Vila de Nelas» a letras pretas.
+
+Bandeira esquartelada de branco e de púrpura, por serem estes os esmaltes das peças principais das armas. Cordões e borlas de prata e de púrpura. Haste e lança donradas.
+
+Selo circular incluindo as peças das armas sem indicação dos esmaltes e dentro de circulos concêntricos os dizeres «Câmara Municipal de Nelas», Ministério do Interior, 25 de Março de 1935.— O Ministro do Interior, Henrique Lirhares de Lima.

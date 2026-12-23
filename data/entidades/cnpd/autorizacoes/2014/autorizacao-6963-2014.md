@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67283
 title: Autorização da CNPD n.º 6963/2014
 short_title: null
-summary: Inês de Castro Vasconcelos Martins do Amaral — Estudo clínico observacional.
+summary: '[nome] — Estudo clínico observacional.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Inês de Castro Vasconcelos Martins do Amaral'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N. 6963 12014
 I. Pedido
-Inês de Castro Vasconcelos Martins do Amaral, no âmbito da sua tese de doutoramento, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo subordinado ao tema "As Crianças e o Espaço: Abordagem ao Design de Espaços de Lazer Inclusivos para Crianças entre os Três e os Seis Anos".
+[nome], no âmbito da sua tese de doutoramento, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo subordinado ao tema "As Crianças e o Espaço: Abordagem ao Design de Espaços de Lazer Inclusivos para Crianças entre os Três e os Seis Anos".
 O estudo terá como população-alvo crianças inscritas no ensino pré-escolar entre os três e os seis anos: 140 crianças na região Norte, 86 na região Centro, 112 na região de Lisboa, 29 no Alentejo e 17 no Algarve.
 A participação no estudo consistirá na resposta a questões sobre as preferências, gostos, necessidades relativas a elementos a constar num espaço de lazer.
 Cada questionário será numerado e conterá informação relativa à escola da criança, género, idade e características antropométricas.
@@ -114,7 +114,7 @@ Proc. N.º: 5586/2014 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Inês de Castro Vasconcelos Martins do Amaral.
+Responsável pelo tratamento: [nome].
 Finalidade: estudo subordinado ao tema "As Crianças e o Espaço: Abordagem ao
 Design de Espaços de Lazer Inclusivos para Crianças entre os Três e os Seis Anos";
 Categoria de Dados pessoais tratados: código de participante (número do questionário); idade; região de residência; escola; dificuldade em ver, ouvir, ou motora;

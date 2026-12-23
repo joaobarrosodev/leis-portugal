@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Portaria n.º 451/2012
 
-A Torre de São Patrício, Casa Verdades de Faria, é um edifício projetado por Raul Lino em 1918, resultando de uma encomenda feita ao arquiteto pelo empresário e herdeiro da coroa irlandesa Jorge O'Neill. Dedicada ao santo padroeiro da Irlanda, a casa, apresenta um exuberante conjunto de gosto neomedieval aliado às tradições arquitetónicas portuguesas que Raul Lino recuperou e enalteceu, envolto num jardim de traçado romântico, caracterizado pelo exotismo de algumas espécies vegetais e pelos recantos de lazer.
+A Torre de São Patrício, Casa Verdades de Faria, é um edifício projetado por [nome] em 1918, resultando de uma encomenda feita ao arquiteto pelo empresário e herdeiro da coroa irlandesa [nome]. Dedicada ao santo padroeiro da Irlanda, a casa, apresenta um exuberante conjunto de gosto neomedieval aliado às tradições arquitetónicas portuguesas que [nome] recuperou e enalteceu, envolto num jardim de traçado romântico, caracterizado pelo exotismo de algumas espécies vegetais e pelos recantos de lazer.
 
 De linhas sóbrias e imponentes, o conjunto da Torre de São Patrício é composto por três corpos distintos, a torre, a casa apalaçada e o claustro que se ergue nas traseiras desta, sumptuosamente decorados por um programa neomanuelino, evidenciado nos arcos, pilastras e capitéis vegetalistas de portais e janelas.
 

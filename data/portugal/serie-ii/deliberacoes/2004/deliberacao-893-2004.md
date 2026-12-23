@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 893/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 3 de Junho de 2004:
 
-Alexandre Pina Gonçalves, técnico de 2.ª classe, escalão 2, índice 305, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Coimbra - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de técnico de 1.ª classe, escalão 1, índice 340, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 2.ª classe, escalão 2, índice 305, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Coimbra - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de técnico de 1.ª classe, escalão 1, índice 340, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 8 de Junho de 2004. - A Directora de Carreiras e de Desenvolvimento, Isabel Rodrigues.

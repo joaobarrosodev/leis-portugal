@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ b) Negar provimento ao recurso.
 
 Sem custas, por não serem devidas.
 
-Lisboa, 26 de abril de 2017. - Gonçalo Almeida Ribeiro - Maria José Rangel de Mesquita (Com declaração que anexa) - Joana Fernandes Costa - Maria Clara Sottomayor - João Pedro Caupers.
+Lisboa, 26 de abril de 2017. - [nome] - [nome] (Com declaração que anexa) - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

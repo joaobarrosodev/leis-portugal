@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,20 +136,20 @@ h) Compete à Unidade de Recursos Genéticos, Reprodução e Melhoramento Animal
 
 3 - Por urgente conveniência de serviço e até à competente contratação em regime de comissão de serviço, conforme previsto no n.º 3 do artigo 4.º dos Estatutos do INRB, I.P., nomear, desde já, Coordenadores das Unidades de Investigação e Desenvolvimento Tecnológico referidas nos pontos anteriores, os seguintes investigadores:
 
-a) Unidade de Ambiente e Recursos Naturais - Doutor Pedro Manuel Barbosa Vasconcelos Jordão
+a) Unidade de Ambiente e Recursos Naturais - Doutor [nome]
 
-b) Unidade de Sistemas Agrários e Desenvolvimento - Doutora Maria de Fátima de Sousa Calouro, em acumulação com o cargo de Directora do INIA
+b) Unidade de Sistemas Agrários e Desenvolvimento - Doutora [nome], em acumulação com o cargo de Directora do INIA
 
-c) Unidade de Recurso Genéticos, Ecofisiologia e Melhoramento de Plantas - Doutor Benvindo Martins Maçãs
+c) Unidade de Recurso Genéticos, Ecofisiologia e Melhoramento de Plantas - Doutor [nome]
 
-d) Unidade de Protecção de Plantas - Doutora Amélia Maria Pereira Lopes
+d) Unidade de Protecção de Plantas - Doutora [nome]
 
-e) Unidade de Silvicultura e Produtos Florestais - Engenheiro Rui Fernando de Oliveira e Silva
+e) Unidade de Silvicultura e Produtos Florestais - Engenheiro [nome]
 
-f) Unidade de Tecnologia Alimentar - Doutor Carlos Alberto Nunes Santos
+f) Unidade de Tecnologia Alimentar - Doutor [nome]
 
-g) Unidade de Produção Animal - Doutor João Manuel Ramalho Ribeiro
+g) Unidade de Produção Animal - Doutor [nome]
 
-h) Unidade de Recursos Genéticos, Reprodução e Melhoramento Animal - Doutor Luís Lavadinho Telo da Gama
+h) Unidade de Recursos Genéticos, Reprodução e Melhoramento Animal - Doutor [nome]
 
 4 de Março de 2008. - A Presidente do Conselho Directivo, Rosa Sá.

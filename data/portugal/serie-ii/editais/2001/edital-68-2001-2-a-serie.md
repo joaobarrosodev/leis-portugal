@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,14 +156,14 @@ i) Quatro exemplares dos trabalhos mencionados.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Licenciado Manuel Eduardo Costa e Almeida Vasques, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
+Presidente - Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
 
 Vogais efectivos:
 
-Doutora Maria da Graça Dias Alfaro Lopes, professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutora [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Mestre Rui Nunes Fortes, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+Mestre [nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - Licenciado Mário Salazar Roque da Fonseca, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 16 de Janeiro de 2001. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

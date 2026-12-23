@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,9 +113,9 @@ A atual Igreja de Nossa Senhora da Lapa foi erguida entre 1756 e 1863, embora a 
 
 A igreja apresenta-se como uma das mais imponentes da cidade, oferecendo um testemunho erudito muito representativo da transição entre as linguagens rocócó e neoclássica, e destacando-se pela qualidade intrínseca do edifício, que a nível estrutural exibe já a planimetria e clareza compositiva resultantes da revisão da tratadística clássica, e do seu património integrado.
 
-No interior destaca-se o conjunto retabular, um dos mais relevantes do país no estilo neoclássico e rocócó, mantendo notável grau de integridade. Aqui se inclui o imponente altar-mor de Manuel Moreira da Silva, concluído em 1806, verdadeiro mostruário da linguagem neoclássica, e o mausoléu que guarda o coração de D. Pedro IV, que a cidade do Porto acolheu e apoiou durante o cerco absolutista. Merece ainda relevo o magnífico órgão de tubos alemão, da firma Georg Jann, que demonstra a importância da música sacra na programação litúrgica e cultural da Igreja da Lapa.
+No interior destaca-se o conjunto retabular, um dos mais relevantes do país no estilo neoclássico e rocócó, mantendo notável grau de integridade. Aqui se inclui o imponente altar-mor de [nome], concluído em 1806, verdadeiro mostruário da linguagem neoclássica, e o mausoléu que guarda o coração de [nome], que a cidade do Porto acolheu e apoiou durante o cerco absolutista. Merece ainda relevo o magnífico órgão de tubos alemão, da firma [nome], que demonstra a importância da música sacra na programação litúrgica e cultural da Igreja da Lapa.
 
-Para além do templo, o edifício é composto por uma série de volumes que incluem a primitiva Casa do Despacho, a Sala dos Quadros, uma antiga Escola Primária, inaugurada em 1800 e onde lecionaram personagens como Eça de Queirós, Ricardo Jorge e Ramalho Ortigão, e a imponente Sacristia. O espólio artístico que estes espaços albergam inclui uma vasta coleção de retratos a óleo, estatuária, faiança, ourivesaria e paramentaria de grande qualidade.
+Para além do templo, o edifício é composto por uma série de volumes que incluem a primitiva Casa do Despacho, a Sala dos Quadros, uma antiga Escola Primária, inaugurada em 1800 e onde lecionaram personagens como Eça de Queirós, [nome], e a imponente Sacristia. O espólio artístico que estes espaços albergam inclui uma vasta coleção de retratos a óleo, estatuária, faiança, ourivesaria e paramentaria de grande qualidade.
 
 Ao tardoz da igreja implanta-se o cemitério, fundado oficialmente em 1833, e que constitui o mais antigo cemitério privativo moderno em funcionamento em Portugal, modelo para toda a região noroeste do país. O Cemitério da Lapa é um paradigma da arte funerária romântica, com arruamentos ajardinados projetados como locais de meditação, podendo ser visitado como um autêntico «museu da morte». É também o suporte de memória por excelência das elites portuenses oitocentistas, com uma secção de jazigos-capelas que constitui um dos mais importantes conjuntos deste género na Europa.
 

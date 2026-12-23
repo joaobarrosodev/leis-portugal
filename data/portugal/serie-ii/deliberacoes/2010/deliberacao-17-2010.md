@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Por deliberação do Conselho Directivo da Administração Central do Sistema de Saúde, I. P., de 03.12.2009, no uso de competência delegada pela Ministra da Saúde:
 
-Rosa Maria Martinho Simões do Paço Salgueira - promovida a administradora do 1.º grau do quadro único de administradores hospitalares, com efeitos reportados a 1 de Março de 1998.
+[nome] - promovida a administradora do 1.º grau do quadro único de administradores hospitalares, com efeitos reportados a 1 de Março de 1998.
 
-Carlos Manuel Gregório dos Santos - promovido a administrador do 3.º grau do quadro único de administradores hospitalares, com efeitos reportados a 9 de Julho de 1995.
+[nome] - promovido a administrador do 3.º grau do quadro único de administradores hospitalares, com efeitos reportados a 9 de Julho de 1995.
 
-José Miguel Botelho Perpétuo - promovido a administrador do 3.º grau do quadro único de administradores hospitalares, com efeitos a 9 de Julho de 1995.
+[nome] - promovido a administrador do 3.º grau do quadro único de administradores hospitalares, com efeitos a 9 de Julho de 1995.
 
-Maria de Fátima Baptista Pinheiro Nogueira - promovida a administradora do 3.º grau do quadro único de administradores hospitalares, com efeitos a 1 de Setembro de 1998.
+[nome] - promovida a administradora do 3.º grau do quadro único de administradores hospitalares, com efeitos a 1 de Setembro de 1998.
 
 10 de Dezembro de 2009. - O Presidente do Conselho Directivo, Manuel Teixeira.
 

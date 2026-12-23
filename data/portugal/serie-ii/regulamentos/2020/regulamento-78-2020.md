@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -470,9 +472,9 @@ b) ATF - Auto Transportes do Fundão, S. A. (ATF)
 
 i) Ligações Municipais e Intermunicipais:
 
-1 - SERVIÇO 101 ALCAINS (ESTAÇÃO) - TINALHAS, correspondendo à Autorização Provisória (AP) CTB/M/0003/2018;
+1 - SERVIÇO 101 ALCAINS (ESTAÇÃO) - TINALHAS, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-2 - SERVIÇO 117 CASTELO BRANCO - PARTIDA, correspondendo à Autorização Provisória (AP) CTB/M/0007/2018.
+2 - SERVIÇO 117 CASTELO BRANCO - PARTIDA, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018.
 
 ii) Ligações Inter-Regionais:
 
@@ -486,39 +488,39 @@ c) Rodoviária da Beira Interior, S. A. (RBI)
 
 i) Ligações Urbanas
 
-1 - SERVIÇO 145 TERMINAL RODOVIÁRIO - TERMINAL RODOVIÁRIO (LINHA VERMELHA), correspondendo à Autorização Provisória (AP) CTB/M/0011/2018;
+1 - SERVIÇO 145 TERMINAL RODOVIÁRIO - TERMINAL RODOVIÁRIO (LINHA VERMELHA), correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-2 - SERVIÇO 146 SRA DE MERCOLES - ALEGRO (LINHA AZUL), correspondendo à Autorização Provisória (AP) CTB/M/0011/2018;
+2 - SERVIÇO 146 SRA DE MERCOLES - ALEGRO (LINHA AZUL), correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-3 - SERVIÇO 147 AVENIDA DE ESPANHA - Z. INDUSTRIAL DELPHI (CIRCUITO ESPECIAL), correspondendo à Autorização Provisória (AP) CTB/M/0011/2018;
+3 - SERVIÇO 147 AVENIDA DE ESPANHA - Z. INDUSTRIAL DELPHI (CIRCUITO ESPECIAL), correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-4 - SERVIÇO 148 TERMINAL RODOVIÁRIO - TERMINAL RODOVIÁRIO (LINHA LARANJA), correspondendo à Autorização Provisória (AP) CTB/M/0011/2018;
+4 - SERVIÇO 148 TERMINAL RODOVIÁRIO - TERMINAL RODOVIÁRIO (LINHA LARANJA), correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-5 - SERVIÇO 149 R. E. PARANÁ - EB 2.3 PALMEIRAS, correspondendo à Autorização Provisória (AP) CTB/M/0011/2018;
+5 - SERVIÇO 149 R. E. PARANÁ - EB 2.3 PALMEIRAS, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-6 - SERVIÇO 150 EST V. ROMEIRO - EB23 (PALMEIRAS), correspondendo à Autorização Provisória (AP) CTB/M/0011/2018.
+6 - SERVIÇO 150 [nome] - EB23 (PALMEIRAS), correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018.
 
 ii) Ligações Municipais e Intermunicipais:
 
-1 - SERVIÇO 6 ALCAINS - CASTELO BRANCO EST, correspondendo à Autorização Provisória (AP) CTB/M/0001/2018;
+1 - SERVIÇO 6 ALCAINS - CASTELO BRANCO EST, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-2 - SERVIÇO 8. ALCAINS EST. - S. VICENTE DA BEIRA, correspondendo à Autorização Provisória (AP) CTB/M/0002/2018;
+2 - SERVIÇO 8. ALCAINS EST. - S. VICENTE DA BEIRA, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-3 - SERVIÇO 24 CARREGAIS - PROENÇA-A-NOVA, correspondendo à Autorização Provisória (AP) CIMBB/M/0003/2018;
+3 - SERVIÇO 24 CARREGAIS - PROENÇA-A-NOVA, correspondendo à Autorização Provisória (AP) CIMBB/M/[número]/2018;
 
 4 - SERVIÇO 31. CASTELO BRANCO - FRATEL, correspondendo à Autorização Provisória (AP) CIMBB/IM/0005/2018;
 
-5 - SERVIÇO 32 CASTELO BRANCO - VALE DE RAMADAS, correspondendo à Autorização Provisória (AP) CTB/M/0009/2018;
+5 - SERVIÇO 32 CASTELO BRANCO - VALE DE RAMADAS, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
 6 - SERVIÇO 36 CASTELO BRANCO - CEBOLAIS DE BAIXO, correspondendo à Autorização Provisória (AP) CIMBB/IM/0004/2018;
 
-7 - SERVIÇO 38 CASTELO BRANCO - MAXIAL DO CAMPO, correspondendo à Autorização Provisória (AP) CTB/M/0004/2018;
+7 - SERVIÇO 38 CASTELO BRANCO - MAXIAL DO CAMPO, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-8 - SERVIÇO 42 CASTELO BRANCO EST. - VALE DE ÁGUA, correspondendo à Autorização Provisória (AP) CTB/M/0008/2018;
+8 - SERVIÇO 42 CASTELO BRANCO EST. - VALE DE ÁGUA, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-9 - SERVIÇO 43 CASTELO BRANCO - MONFORTE DA BEIRA, correspondendo à Autorização Provisória (AP) CTB/M/0005/2018;
+9 - SERVIÇO 43 CASTELO BRANCO - MONFORTE DA BEIRA, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
-10 - SERVIÇO 44 CASTELO BRANCO - MONFORTE DA BEIRA, correspondendo à Autorização Provisória (AP) CTB/M/0006/2018;
+10 - SERVIÇO 44 CASTELO BRANCO - MONFORTE DA BEIRA, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
 11 - SERVIÇO 45 CASTELO BRANCO EST. - MONFORTINHO TERMAS, correspondendo à Autorização Provisória (AP) CIMBB/IM/0008/2018;
 
@@ -548,7 +550,7 @@ ii) Ligações Municipais e Intermunicipais:
 
 24 - SERVIÇO 110 CARDOSA - SARNADAS S. SIMÃO X, correspondendo à Autorização Provisória (AP) CIMBB/IM/0002/2018;
 
-25 - SERVIÇO 116 PORTELA DA LAMEIRA - RIBEIRA DE EIRAS, correspondendo à Autorização Provisória (AP) CTB/M/0010/2018;
+25 - SERVIÇO 116 PORTELA DA LAMEIRA - RIBEIRA DE EIRAS, correspondendo à Autorização Provisória (AP) CTB/M/[número]/2018;
 
 26 - SERVIÇO 121 PENAMACOR - SALVADOR, correspondendo à Autorização Provisória (AP) CIMBB/IM/0020/2018;
 

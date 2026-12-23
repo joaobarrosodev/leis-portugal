@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Para os devidos efeitos retifica-se o Aviso desta Câmara Municipal n.º 605/2024, publicado no Diário da República, 2.ª série, n.º 8, de 11 de janeiro de 2024:
 
-Onde se lê "foi deferido o pedido de exoneração da trabalhadora Maria Manuela Cestinha Lopes Manuel, com efeitos a partir de 01 de dezembro de 2023." deve ler-se "foi deferido o pedido de exoneração da trabalhadora Maria Manuela Cestinha Lopes Manuel, com efeitos a partir de 21 de fevereiro de 2023.".
+Onde se lê "foi deferido o pedido de exoneração da trabalhadora [nome], com efeitos a partir de 01 de dezembro de 2023." deve ler-se "foi deferido o pedido de exoneração da trabalhadora [nome], com efeitos a partir de 21 de fevereiro de 2023.".
 
 26 de fevereiro de 2024. - A Vereadora do Pelouro de Recursos Humanos, Felícia Maria Cavaleiro da Costa.
 

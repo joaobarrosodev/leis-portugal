@@ -137,7 +137,7 @@ b) A João Manuel de Assunção Fernandes, a sanção de coima no valor de 5 (ci
 
 15) Depois desta data, os órgãos do Partido nunca permitiram ou facilitaram ao arguido a consulta de livros contabilísticos, documentos, etc., assim como o Escritório de Contabilidade nunca lhe forneceu quaisquer elementos.
 
-16) Assim como, depois desta data, os órgãos do Partido nunca entregaram ao arguido qualquer documentação que lhe fosse endereçada e que a este assunto se refira, nunca tendo o arguido recebido o carta registada que foi remetida pela ENTIDADE em 04/01/2019 para a morada: Rua de Pedrouços, n.° 27 - Gabinete 11 - E - Lisboa (sede atual do Partido como é público) e que foi recebida pela senhora Lucília Monteiro.
+16) Assim como, depois desta data, os órgãos do Partido nunca entregaram ao arguido qualquer documentação que lhe fosse endereçada e que a este assunto se refira, nunca tendo o arguido recebido o carta registada que foi remetida pela ENTIDADE em 04/01/2019 para a morada: [morada] - E - Lisboa (sede atual do Partido como é público) e que foi recebida pela senhora Lucília Monteiro.
 
 17) Daria esta carta registada a oportunidade ao arguido de corrigir o que assinou de boa-fé? Não sabemos: os presentes autos são de 2020.
 

@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 1267/2004 (2.ª série)
 
-Edital n.º 1267/2004 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho de Deontologia de Lisboa no processo disciplinar n.º 64/D/2003, foi aplicada ao Dr. José António da Silva Rocha, que também usa J. A. Silva Rocha, titular da cédula profissional n.º 8278-L, a pena disciplinar de um ano de suspensão do exercício da advocacia, por violação do disposto nos artigos 76.º, n.os 1 e 3, 78.º, alínea b), 79.º, alíneas a) e e), e 158.º, todos do Estatuto da Ordem dos Advogados.
+Edital n.º 1267/2004 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho de Deontologia de Lisboa no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de um ano de suspensão do exercício da advocacia, por violação do disposto nos artigos 76.º, n.os 1 e 3, 78.º, alínea b), 79.º, alíneas a) e e), e 158.º, todos do Estatuto da Ordem dos Advogados.
 
 O cumprimento da presente pena de suspensão terá início no dia seguinte àquele que tiver lugar o levantamento da suspensão da inscrição, situação em que presentemente se encontra.
 

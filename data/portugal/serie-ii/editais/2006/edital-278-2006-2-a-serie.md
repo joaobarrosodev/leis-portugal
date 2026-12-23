@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,13 +178,13 @@ c) Organização de eventos científicos, orientação e co-orientação de pós
 
 8 - O júri do concurso tem a seguinte constituição:
 
-Presidente - Carlos Alberto Ferreira de Sousa Oliveira, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Presidente - [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
 Vogais:
 
-1.º João Carlos Vinagre Nascimento dos Santos, professor-coordenador da Escola Superior de Tecnologia do Barreiro do Instituto Politécnico de Setúbal.
+1.º [nome], professor-coordenador da Escola Superior de Tecnologia do Barreiro do Instituto Politécnico de Setúbal.
 
-2.º Carlos Alberto Pereira Martins, professor-adjunto da Escola Superior de Tecnologia da Universidade do Algarve.
+2.º [nome], professor-adjunto da Escola Superior de Tecnologia da Universidade do Algarve.
 
 9 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

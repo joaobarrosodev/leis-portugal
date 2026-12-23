@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,29 +94,29 @@ Em virtude de ter sido publicada com inexactidão a lista de classificação fin
 
 Júri n.º 1 (Norte):
 
-Anabela Braga Silva Travassos - aprovada.
+[nome] - aprovada.
 
-António Miguel Correia Reis Carneiro - aprovado.
+[nome] - aprovado.
 
-António Paulo Oliveira Cardoso - aprovado.
+[nome] - aprovado.
 
-Daniel Luís Martins Fonseca - faltou.
+[nome] - faltou.
 
-João Paulo Garcia Valadares Souto - aprovado.
+[nome] - aprovado.
 
-Joaquim António Santos Paquete - aprovado.
+[nome] - aprovado.
 
-Jorge Américo Dinis Machado - aprovado.
+[nome] - aprovado.
 
-José Carlos Portela Pastrana - aprovado.
+[nome] - aprovado.
 
-Lucinda Conceição Vila Cordeiro - faltou.
+[nome] - faltou.
 
-Manuel António Oliveira Fernandes - aprovado.
+[nome] - aprovado.
 
-Maria Guilhermina Sousa Pita - aprovada.
+[nome] - aprovada.
 
-Maria Manuela Santos O. Martins Policarpo Oliveira - faltou.»
+[nome] - faltou.»
 
 deve ler-se:
 
@@ -122,33 +124,33 @@ deve ler-se:
 
 Júri n.º 1 (Norte):
 
-Anabela Braga Silva Travassos - aprovada.
+[nome] - aprovada.
 
-António Miguel Correia Reis Carneiro - aprovado.
+[nome] - aprovado.
 
-António Paulo Oliveira Cardoso - aprovado.
+[nome] - aprovado.
 
-Daniel Luís Martins Fonseca - faltou.
+[nome] - faltou.
 
-João Paulo Garcia Valadares Souto - aprovado.
+[nome] - aprovado.
 
-Joaquim António Santos Paquete - aprovado.
+[nome] - aprovado.
 
-Jorge Américo Dinis Machado - aprovado.
+[nome] - aprovado.
 
-José Carlos Portela Pastrana - aprovado.
+[nome] - aprovado.
 
-Lucinda Conceição Vila Cordeiro - faltou.
+[nome] - faltou.
 
-Manuel António Oliveira Fernandes - aprovado.
+[nome] - aprovado.
 
-Maria Guilhermina Sousa Pita - aprovada.
+[nome] - aprovada.
 
-Maria Manuela Santos O. Martins Policarpo Oliveira - faltou.
+[nome] - faltou.
 
-Paulo Manuel Peixoto Conceição Vilares Morgado - aprovado.
+[nome] - aprovado.
 
-Pedro Alberto Froufe dos Santos - Faltou.»
+[nome] - Faltou.»
 
 25 de Novembro de 2009. - O Presidente do Conselho Directivo, Manuel Teixeira.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ José Maria da Cunha Costa, Presidente da Câmara Municipal de Viana do Castelo,
 
 Mais se informa que o presente Projeto de Regulamento está disponível para consulta no Serviço de Atendimento ao Município (SAM) desta Câmara Municipal, sito no Passeio das Mordomas da Romaria, durante o horário de expediente, bem como na página eletrónica do município, www.cm-viana-castelo.pt.
 
-As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no SAM da Câmara Municipal, enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido.
+As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no [nome], enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido.
 
-Projeto de Regulamento da Incubadora de Viana do Castelo na Praia Norte
+Projeto de Regulamento da Incubadora de Viana do Castelo na [nome]
 
 Preâmbulo
 
@@ -117,13 +119,13 @@ Assim, o Município de Viana do Castelo, com vista à potenciação de recursos,
 
 De forma a que a Incubadora criada possa associar à oferta de espaços equipados serviços de elevado valor para os projetos empresariais a incubar, a Câmara Municipal, na prossecução destes objetivos e procurando otimizar a utilização do espaço de que é proprietária, dos seus recursos e dos serviços de apoio, celebrou um Protocolo de Colaboração com o IPVC - Instituto Politécnico de Viana do Castelo, destinado às atividades de suporte ao funcionamento da Incubadora.
 
-Sendo uma das competências da Câmara Municipal, nos termos da al. ff), do n.º 1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, "promover e apoiar o desenvolvimento de atividades e a realização de eventos relacionados com a atividade económica de interesse municipal", institui-se o presente regulamento, o qual define a estrutura e o funcionamento da Incubadora de Viana do Castelo na Praia Norte, determinando as condições para a sua utilização e todos os seus procedimentos de funcionamento.
+Sendo uma das competências da Câmara Municipal, nos termos da al. ff), do n.º 1 do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, "promover e apoiar o desenvolvimento de atividades e a realização de eventos relacionados com a atividade económica de interesse municipal", institui-se o presente regulamento, o qual define a estrutura e o funcionamento da Incubadora de Viana do Castelo na [nome], determinando as condições para a sua utilização e todos os seus procedimentos de funcionamento.
 
 ### Capítulo I — Disposições Gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento define as condições de adesão à "Incubadora de Viana do Castelo na Praia Norte", bem como o processo de candidatura, e ainda os procedimentos da mesma.
+O presente regulamento define as condições de adesão à "Incubadora de Viana do Castelo na [nome]", bem como o processo de candidatura, e ainda os procedimentos da mesma.
 
 ###### Artigo 2.º — Entidade Gestora
 

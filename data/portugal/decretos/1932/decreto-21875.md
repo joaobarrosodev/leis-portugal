@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21875-1932-596932
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21875-1932-596932
+  content_url: https://files.diariodarepublica.pt/1s/1932/11/27100/22372238.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:49:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4681b5733c66d87a8f794b96b7573eec417a63debb285b307b97b149de0d0120
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -96,18 +99,66 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:49:59Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21875
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/27100/22372238.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/27100/22372238.pdf)
+
+O valor e a beleza arquitectónica de um grande edifício ou de um monumento artístico não provêm sômente da harmonia das suas proporções, da elegância das suas linhas, do arrôjo da sua concepção, da riqueza ou bom 'gósto dos seus materiais; resultâm ainda, e por vezes muitíssimo, do ambientb em que o edifício vive, da moldura em que o enquadra o conjunto de edificações que o cercam,
+
+Em todos os tempos o valor artístico o monuméntal dos edifícios públicos revelou sempre o grau de cultura e civilização dos povos, O seu anseio de progresso e a sua capacidade realizadora.
+
+Integrado neste pensamento, o (Govêrno, que tem a forte esperança e a vontade inguebrantável de reanimar a vida nacional, define alguns princípios simples que muito podem contribuir para a valorização do património nacional dos edifícios públicos.
+
+Nestes termos :
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto com fôrça de lei n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as: Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Fica o Govêrno autorizado a estabelecer zonas do protecção dos edifícios públicos de reconhocido valor arquitectónico. . =
+
+§ 1.º Às zonas de protecção serão fixadas pelo Ministro das Obras Públicas e Comunicações, mediante parecer do Conselho Superior de Obras Públicas e sob proposta, devidamente fundamentada, da Direcção Geral dos Edifícios e Monumentos Nacionais, de juntas e comissões administrativas autônomas ou de quaisquer organismos do Estado encarregados da construção o conservação de edifícios públicos.
+
+§ 2.º As propostas serão acompanhadas do parecer do Conselho Superior de Belas Artes quando se trato de monumentos nacionais.
+
+Art. 2.º As propostas referentes às zonas do protoe: im teta e eee mt m——— a metem cão dos edifícios públicos construídos, em construção ou já projectados deverão ser apresentadas no Ministério das Obras Públicas e Comunicações no prazo máximo de três meses, a contar da data da publicação dêste deereto.
+
+Art. 3.º De futuro os projectos de novos edifícios ou de grandes reconstruções em edifícios do Estado serão sempre submetidos à aprovação do Ministro das Obras Públicas e Comunicações, acompanhados de uma planta geral onde estejam indicados as construções e os arruamentos construídos ou projectados nas proximidades da construção projectada e de fotografias do local da sua implantação, e ainda, quando a natureza da construção o justifique, da proposta da criação da respectiva zona de protecção.
+
+Art. 4.º Nenhuma construção ou reconstrução poderá ser efectuada nas zonas de protecção dos edificios públicos sem próvia autorização do Ministro das Obras Públicas e Comunicações.
+
+& 1.º Dentro das zonas de protecção podem ser fixadas áreas vedadas à construção.
+
+8 2.º A inobservância do disposto neste artigo determina a demolição, por parte do Estado, da construção feita, não tendo o proprietário direito a qualquer indemnização.
+
+Art. 5.º A Secretaria Geral do Ministério das Obras Públicas e Comunicações dará cónhecimento aos municípios interessados, no prazo máximo de oito dias da data do respectivo despacho ministerial, das zonas de protecção fixadas pelo Govêrno. '
+
+8 1.º Os municípios deverão patentear ao público as zonas de protecção de edifícios públicos estabelecidas pelo Govêrno, afixando nos seus átrios plantas que as definam.
+
+8 2.º As câmaras municipais não poderão conceder licenças para construções ou reconstruções de edifícios particulares dentro das zonas de protecção de edifícios públicos sem prévia aprovação dos respectivos projectos pelo Ministro das Obras Públicas e Comunicações, que decidirá depois de ouvidas as entidades a que se referem os 88 1.º e 2.º do artigo 1.º
+
+Art. 6.º Aos proprietários dos terrenos vedados à construção dentro das zonas de protecção de edifícios públicos é assegurado o direito de requerer ao Estado a sua expropriação, nos termos das leis e regulamentos em vigor sôbre expropriação por utilidade pública.
+
+Art. 7.º Fica o Ministro das Obras Públicas e Comanicações autorizado a ordenar a suspensão e a promover a expropriação, nos termos das leis e regulamentos em vigor sôbre expropriações por utilidade pública, das construções iniciadas ou concluídas à data da publicação dêste decreto, nas áreas vedadas à construção dentro das zonas de protecção, nos casos especiais de grande e urgente interêsse público reconhecido pelo Conselho de Ministros.
+
+Art. 8.º À construção de novos edifícios do Estado deverá sempre subordinar-se aos planos de urbanização estabelecidos pelos municípios ou pela Direcção Geral dos Edifícios e Monumentos Nacionais, nos termos do decreto n.º 21:697, de 19 de Setembro de 1932.
+
+§ único. Se houver vantagem em alterar êsses planos com a construção projectada, poderá a entidade encarregada da construção propor as alterações que julgar convenientes ao respectivo município ou à Direcção Geral dos Edifícios e Monumentos Nacionais, devendo o assunto ser resolvido em última instância pelo Ministro das Obras Públicas e Comunicações, mediante parecer do Conselho Saperior de Obras Públicas.
+
+Art. 9.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem 9 conhecimento e execução do presente decreto com Ífôrça de lei pertencer o cumpram é façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, em 18 do Novembro de 1932.— ANTÓNIO ÓSCAR DE Fragoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimaráis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia amires.
+
+DOCS DDS SS

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:70085
 title: Autorização da CNPD n.º 9732/2014
 short_title: null
-summary: José António Jeremias Costa — Autorização José António Jeremias Costa
+summary: '[nome] — Autorização [nome]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José António Jeremias Costa'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 14333/ 2014
 AUTORIZAÇÃO N.º 9732/ 2014
-José António Jeremias Costa notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de
+[nome] notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de
 Gestão dos meios da empresa.
 Foi declarado:
  Ser objeto de controlo o acesso à Internet ;
@@ -95,12 +95,12 @@ Internet
 - Não se permite o controlo dos sítios visitados;
 - É proibido o acesso ao perfil pessoal dos trabalhadores em redes sociais.
 Assim, com os limites fixados e com os fundamentos constantes na Deliberação n.º 1638/2013, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável José António Jeremias Costa
+Responsável [nome]
 Finalidade Gestão dos meios da empresados trabalhadores 1 Disponível em http://www.cnpd.pt/bin/orientacoes/Delib_controlo_comunic.pdf
 
 Categoria de dados pessoais tratados - Identificação do utilizador;
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ pela internet ao responsável no seguinte endereço/contacto:rua infante sagres loja a bloco a 8400-244 parchal
+Por solicitação Presencial/ pela internet ao responsável no seguinte endereço/contacto:[morada]
 Comunicação de Dados Não há
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há

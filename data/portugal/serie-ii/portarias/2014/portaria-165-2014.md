@@ -4,7 +4,7 @@ id: pt:dre:1938600:por
 title: Portaria n.º 165/2014
 short_title: null
 summary: Constitui comissão de delimitação do domínio público marítimo para a delimitação das marinhas de sal denominadas
-  Boa Vista, Puchadouros, Tanoeira, Leonarda e Gravita todas sitas na Ria de Aveiro
+  Boa Vista, Puchadouros, Tanoeira, [nome] todas sitas na Ria de Aveiro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Portaria n.º 165/2014
 
-As marinhas de Sal denominadas "Boa Vista", "Puchadouros", "Tanoeira", "Leonarda" e "Gravita", sitas na Ria de Aveiro, descritas na Conservatória do Registo Predial de Aveiro sob os números 232/19860915, 326/19870323, 536/19890301, 2126/20080718 e 2157/20090225, freguesia de Vera Cruz, concelho de Aveiro, respetivamente, encontram-se atualmente inscritas a favor de Canal do Peixe - Atividades Piscícolas, Lda. que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público hídrico na confrontação com esses cinco prédios, conforme processo que corre termos na Agência Portuguesa do Ambiente, I.P. sob o n.º 36/2012.
+As marinhas de Sal denominadas "Boa Vista", "Puchadouros", "Tanoeira", "Leonarda" e "Gravita", sitas na Ria de Aveiro, descritas na Conservatória do Registo Predial de Aveiro sob os números [número], [número], [número], [número] e 2157/20090225, freguesia de Vera Cruz, concelho de Aveiro, respetivamente, encontram-se atualmente inscritas a favor de Canal do Peixe - Atividades Piscícolas, Lda. que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público hídrico na confrontação com esses cinco prédios, conforme processo que corre termos na Agência Portuguesa do Ambiente, I.P. sob o n.º 36/2012.
 
 Da documentação para o efeito apresentada consta um despacho proferido pelo Juiz do Tribunal da Comarca do Baixo Vouga, no âmbito do processo n.º 1143/11.0T2AVR, no qual a requerente é autora, que determina a suspensão da instância até que se mostre realizado, na sequência de requerimento a formular pela autora ao abrigo do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, o procedimento administrativo de delimitação dos leitos e margens dominiais confinantes com as marinhas de sal de que a autora reclama a propriedade, por entender que essa delimitação deve ser feita pela via administrativa.
 
@@ -123,7 +125,7 @@ Manda o Governo, pelo Secretário de Estado do Ambiente, no uso das competência
 
 ###### Artigo 1.º — Constituição da comissão de delimitação
 
-1 - É constituída a comissão de delimitação do domínio público marítimo para a delimitação das marinhas de sal denominadas "Boa Vista", "Puchadouros", "Tanoeira", "Leonarda" e "Gravita", todas sitas na Ria de Aveiro, e descritas na Conservatória do Registo Predial de Aveiro sob os números 232/19860915, 326/19870323, 536/19890301, 2126/20080718 e 2157/20090225, da freguesia de Vera Cruz, concelho de Aveiro, respetivamente.
+1 - É constituída a comissão de delimitação do domínio público marítimo para a delimitação das marinhas de sal denominadas "Boa Vista", "Puchadouros", "Tanoeira", "Leonarda" e "Gravita", todas sitas na Ria de Aveiro, e descritas na Conservatória do Registo Predial de Aveiro sob os números [número], [número], [número], [número] e 2157/20090225, da freguesia de Vera Cruz, concelho de Aveiro, respetivamente.
 
 2 - A comissão de delimitação referida no número anterior é composta por:
 

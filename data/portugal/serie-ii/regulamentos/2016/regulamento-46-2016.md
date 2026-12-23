@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ O Conselho Nacional de Delegados, ao abrigo da alínea d) do artigo 19.º do Est
 
 Assim, o Conselho Diretivo Nacional, em cumprimento do artigo 101.º, n.º 1, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, faz publicar o projeto de Regulamento do Colégio de Arquitetos Urbanistas para consulta pública dos interessados, nos próximos 30 dias, que se propõe apresentar ao Conselho Nacional de Delegados.
 
-No âmbito do processo de Consulta Pública, as sugestões devem ser comunicadas por correio eletrónico consulta.publica@ordemdosarquitectos.pt ou entregues pessoalmente na sede da Ordem ou nas Secções Regionais Norte e Sul (A/C da Comissão de Coordenação. Regulamentos EOA, Travessa do Carvalho 23, 1249-003 Lisboa ou na Rua de D. Hugo, n.º 5-7, 4050-305 Porto).
+No âmbito do processo de Consulta Pública, as sugestões devem ser comunicadas por correio eletrónico [número] ou entregues pessoalmente na sede da Ordem ou nas Secções Regionais Norte e Sul (A/C da Comissão de Coordenação. Regulamentos EOA, Travessa do Carvalho 23, 1249-003 Lisboa ou na Rua de D. Hugo, n.º 5-7, 4050-305 Porto).
 
 ### CAPÍTULO I — Disposições Gerais
 
@@ -461,6 +463,6 @@ d) Organização da biblioteca e aquisição de livros, revistas e material did�
 
 O presente regulamento entra em vigor no primeiro dia do mês seguinte ao da sua publicação no Diário da República.
 
-21 de dezembro de 2015. - O Presidente, Arqt. João Santa-Rita.
+21 de dezembro de 2015. - O Presidente, Arqt. [nome].
 
 209215227

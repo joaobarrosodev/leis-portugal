@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Por deliberação do conselho de administração de 18 de Janeiro de 2007, foi nomeada a comissão de avaliação curricular, área de medicina interna, ao abrigo da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, constituída pelos seguintes elementos:
 
-Presidente - Dr. João Manuel Bento Pinto, chefe de serviço de medicina interna.
+Presidente - Dr. [nome], chefe de serviço de medicina interna.
 
 Vogais:
 
-Dr.ª Maria Amélia Fonseca Pereira, chefe de serviço de medicina interna.
+Dr.ª [nome], chefe de serviço de medicina interna.
 
-Dr.ª Maria de Fátima Loureiro Faria Saraiva Guedes, assistente graduada de medicina interna.
+Dr.ª [nome], assistente graduada de medicina interna.
 
 22 de Janeiro de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

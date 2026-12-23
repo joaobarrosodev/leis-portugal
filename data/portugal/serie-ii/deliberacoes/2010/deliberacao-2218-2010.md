@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1132890:por
 title: Deliberação n.º 2218/2010
 short_title: null
-summary: Nomeação, em regime de substituição, do licenciado José Guilherme Ribeiro Graça no cargo de chefe do Departamento
-  de Autorização de Serviços de Transporte Público
+summary: Nomeação, em regime de substituição, do licenciado [nome] no cargo de chefe do Departamento de Autorização de Serviços
+  de Transporte Público
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,46 +111,14 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerada a vacatura do lugar de Chefe do Departamento de Autorização de Serviços de Transporte Público da Direcção de Serviços de Regulação Jurídico-Económica, unidade orgânica de nível ii, a partir de 31 de Outubro de 2010 e prevendo-se que persista para além dos sessenta dias, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I. P. (IMTT, IP), no desenvolvimento da qual foram aprovados pela Portaria n.º 545/2007, de 30 de Abril os Estatutos que determinam a sua organização interna, e nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5,2.ª série, de 8 de Janeiro de 2010 e com os artigos 1.º a 8.º do Regulamento que aprova o Regime Retributivo do IMTT, I. P., deliberou, em 20 de Outubro de 2010, nomear o licenciado José Guilherme Ribeiro Graça, para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
+Considerada a vacatura do lugar de Chefe do Departamento de Autorização de Serviços de Transporte Público da Direcção de Serviços de Regulação Jurídico-Económica, unidade orgânica de nível ii, a partir de 31 de Outubro de 2010 e prevendo-se que persista para além dos sessenta dias, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I. P. (IMTT, IP), no desenvolvimento da qual foram aprovados pela Portaria n.º 545/2007, de 30 de Abril os Estatutos que determinam a sua organização interna, e nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5,2.ª série, de 8 de Janeiro de 2010 e com os artigos 1.º a 8.º do Regulamento que aprova o Regime Retributivo do IMTT, I. P., deliberou, em 20 de Outubro de 2010, nomear o licenciado [nome], para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
 
 A presente nomeação produz efeitos a partir de 1 de Novembro de 2010
 
-Lisboa, 18 de Novembro de 2010. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
+Lisboa, 18 de Novembro de 2010. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
 
 Nota Curricular
 
-Dados Pessoais
-
-Nome: José Guilherme Ribeiro Graça
-
-Data de Nascimento: 1 de Março de 1955
-
-Habilitações Académicas
-
-Licenciatura em Engenharia Civil (Urbanização e Transportes), pelo Instituto Superior Técnico de Lisboa, em 1978.
-
-Carreira Profissional
-
-Em 1986 ingressa no quadro permanente da Direcção-Geral de Transportes Terrestres, como técnico superior de 2.ª classe, exercendo funções na Direcção de Serviços de Transportes.
-
-Em Novembro de 1994, é nomeado em comissão de serviço, Chefe de Divisão, exercendo este cargo na Divisão de Transportes Regulares.
-
-Em Julho de 1997 é colocado na Delegação de Transportes de Lisboa, a chefiar a Divisão de Exploração e de Acompanhamento das Infra-estruturas de Transportes.
-
-A partir de Junho de 1999 volta a assumir o cargo de Chefe de Divisão de Transportes Regulares da Direcção de Serviços de Transportes Rodoviários de Passageiros, cargo que mantém até à presente data.
-
-Desde Novembro de 2007 até à presente data desempenha as funções de Chefe de Departamento da Autorização de Serviços de Transporte Público, do Instituto da Mobilidade e dos Transportes Terrestres.
-
-Actividade Profissional
-
-A sua actividade desenvolve-se em todas as áreas ligadas à organização, planeamento e gestão do sistema de transportes colectivos de passageiros, destacando:
-
-Estudo do encerramento das linhas ferroviárias de tráfego reduzido, especificamente Linha do Sabor, Linha do Corgo, Linha do Tâmega e troço Pocinho - Barca d'Alva da Linha do Douro;
-
-Elaboração do Plano Integrado de Transportes para a EXPO 98;
-
-Participação na concepção do novo quadro regulador do acesso à actividade e organização do mercado do transporte público de passageiros;
-
-Chefe de projecto do SIGITI - Sistema de Informação Geográfica Interactivo de Transportes Interurbanos.
+[…]
 
 203982214

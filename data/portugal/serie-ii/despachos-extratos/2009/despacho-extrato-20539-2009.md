@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:983166:por
 title: Despacho (extracto) n.º 20539/2009
 short_title: null
-summary: Nomeação, em comissão de serviço, da assessora principal licenciada Maria Fernanda Joanaz Silva Martins no cargo
-  de director de serviços de Participações do Estado
+summary: Nomeação, em comissão de serviço, da assessora principal licenciada [nome] no cargo de director de serviços de Participações
+  do Estado
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Nos termos do disposto no n.º 5, do artigo 21.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, foi publicitada a oferta de emprego no Diário da República através do [Aviso (extracto) n.º 22164/2008](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/22164-2008-2646954) (2.ª série) de 19 de Agosto de 2008, e na Bolsa de Emprego Público, em 25 de Agosto de 2008 (código de oferta OE200808/0247), com vista à selecção e provimento do cargo de direcção intermédia de 1.º grau de Director de Serviços da Direcção de Serviços de Participações do Estado da Direcção-Geral do Tesouro e Finanças.
 
-Concluído o respectivo procedimento concursal e mediante proposta fundamentada de nomeação apresentada pelo Júri do procedimento concursal, nos termos dos n.os 8, 9 e 10 do artigo 21.º do Estatuto do Pessoal Dirigente, republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, nomeio em comissão de serviço pelo período de três anos, renovável por iguais períodos, a assessora principal do quadro desta Direcção-Geral, Maria Fernanda Joanaz Silva Martins, para o cargo de Directora de Serviços da Direcção de Serviços de Participações do Estado da Direcção-Geral do Tesouro e Finanças, cuja nota relativa ao currículo académico e profissional se anexa.
+Concluído o respectivo procedimento concursal e mediante proposta fundamentada de nomeação apresentada pelo Júri do procedimento concursal, nos termos dos n.os 8, 9 e 10 do artigo 21.º do Estatuto do Pessoal Dirigente, republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, nomeio em comissão de serviço pelo período de três anos, renovável por iguais períodos, a assessora principal do quadro desta Direcção-Geral, [nome], para o cargo de Directora de Serviços da Direcção de Serviços de Participações do Estado da Direcção-Geral do Tesouro e Finanças, cuja nota relativa ao currículo académico e profissional se anexa.
 
 28 de Agosto de 2009. - O Director-Geral, Carlos Durães da Conceição.
 

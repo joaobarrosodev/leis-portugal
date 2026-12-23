@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:267000:por
 title: Decreto n.º 22206
 short_title: null
-summary: Inscreve no orçamento a verba para pagamento aos herdeiros de José de Matos da importância que o Tesouro tem de lhes
-  satisfazer
+summary: Inscreve no orçamento a verba para pagamento aos herdeiros de [nome] da importância que o Tesouro tem de lhes satisfazer
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

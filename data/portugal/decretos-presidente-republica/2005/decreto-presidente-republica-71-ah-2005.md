@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597519:por
 title: Decreto do Presidente da República n.º 71-AH/2005
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Bernardino Tavares Horta
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Bernardino Tavares Horta, de 20 anos de idade, no processo n.º 108/02.8PAAMD, da 2.ª Secção da 6.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões de socialização e humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 20 anos de idade, no processo n.º [número], da 2.ª Secção da 6.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões de socialização e humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

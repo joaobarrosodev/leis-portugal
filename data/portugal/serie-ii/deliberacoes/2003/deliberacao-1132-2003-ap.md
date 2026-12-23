@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1132/2003 - AP. - Por deliberação do conselho de administração de 24 de Julho de 2003 do Hospital do Conde do Bracial:
 
-Leolinda Maria Gonçalves, Fernanda Maria Rodrigues Sobral Gamito Cavalinhos, Maria Martins Nunes Catarino, Maria Alexandrina Neves Pereira Gonçalves, Elisabete da Conceição Rosa Lourenço, Irene Simões Pinela Coelho, Ana Paula Marques Cruz Nunes, Maria José Matias Pereira Martins, Renato José de Sousa Pereira, Maria de Fátima da Luz Silva, Maria da Conceição Campos Samoqueira Calado, auxiliares de acção médica do quadro de pessoal do Hospital do Conde do Bracial - providas, após concurso, à categoria de auxiliar de acção médica principal, 1.º escalão, índice 177, do mesmo quadro de pessoal, ficando exoneradas da categoria anterior a partir da data da aceitação dos lugares. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], auxiliares de acção médica do quadro de pessoal do Hospital do Conde do Bracial - providas, após concurso, à categoria de auxiliar de acção médica principal, 1.º escalão, índice 177, do mesmo quadro de pessoal, ficando exoneradas da categoria anterior a partir da data da aceitação dos lugares. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Julho de 2003. - O Administrador-Delegado, Varandas de Sousa.

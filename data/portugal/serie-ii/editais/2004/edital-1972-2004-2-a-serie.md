@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ validation:
 
 # Edital n.º 1972/2004 (2.ª série)
 
-Edital n.º 1972/2004 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto do Instituto Superior de Engenharia na área científica de Engenharia Electrotécnica, grupo de disciplinas de Sistemas de Energia, aberto pelo edital n.º 1818/2004, publicado no Diário da República, 2.ª série, n.º 248, de 21 de Outubro de 2004, é constituído por:
+Edital n.º 1972/2004 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto do Instituto Superior de Engenharia na área científica de Engenharia Electrotécnica, grupo de disciplinas de Sistemas de Energia, aberto pelo edital n.º 1818/2004, publicado no Diário da República, 2.ª série, n.º 248, de 21 de Outubro de 2004, é constituído por:
 
-Presidente - Maria de Fátima Lopes da Silva Ramos Morgado, professora-coordenadora, vice-presidente do Instituto Politécnico do Porto.
+Presidente - [nome], professora-coordenadora, vice-presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-António Carlos Sepúlveda Machado e Moura, professor catedrático do Departamento de Engenharia Electrotécnica e Computadores da Faculdade de Engenharia da Universidade do Porto.
+[nome], professor catedrático do Departamento de Engenharia Electrotécnica e Computadores da Faculdade de Engenharia da Universidade do Porto.
 
-Manuel da Ressurreição Cordeiro, professor catedrático da Secção de Engenharias da Universidade de Trás-os-Montes e Alto Douro.
+[nome], professor catedrático da Secção de Engenharias da Universidade de Trás-os-Montes e Alto Douro.
 
-José Américo Dias Pinto, professor-coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+[nome], professor-coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Constantino Vital Sopa Soares, professor-coordenador do Departamento de Engenharia Electrotécnica e Automação do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+[nome], professor-coordenador do Departamento de Engenharia Electrotécnica e Automação do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Zita Maria Almeida do Vale, professora-coordenadora do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professora-coordenadora do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
-José António Beleza Carvalho, professor-coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
-Alfredo Campante Ferreira, professor-adjunto do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professor-adjunto do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
 19 de Novembro de 2004. - O Presidente, Luís J. S. Soares.

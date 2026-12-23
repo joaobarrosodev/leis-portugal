@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Deliberação n.º 1969/2004 - AP. - Por deliberação de 10 de Setembro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, exarada por competência subdelegada, foram autorizadas as renovações dos contratos de trabalho a termo certo por três meses, ao abrigo do n.º 4 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, aprovado pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, para desempenharem funções inerentes à categoria de assistente administrativo, no Centro de Saúde do Montijo, com a remuneração mensal de Euro 617,56, aos profissionais abaixo indicados:
 
-Alexandra Cristina Lança Patarra - com efeitos a 7 de Agosto de 2004.
+[nome] - com efeitos a 7 de Agosto de 2004.
 
-Patrícia Alexandra da Silva Duarte - com efeitos a 10 de Agosto de 2004.
+[nome] - com efeitos a 10 de Agosto de 2004.
 
-Maria Lucília Antunes Amaral Andrés de Sousa - com efeitos a 1 de Setembro de 2004.
+[nome] - com efeitos a 1 de Setembro de 2004.
 
 (Não carece de fiscalização prévia.)
 

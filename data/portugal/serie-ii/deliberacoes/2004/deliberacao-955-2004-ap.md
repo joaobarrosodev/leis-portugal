@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 955/2004 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 1 de Abril de 2004:
 
-Dr.ª Maria de Fátima Domingues Azeredo Cabral, assistente graduada de dermatologia - reconduzida no cargo de directora do serviço de dermatologia com efeitos a partir de 8 de Fevereiro de 2004.
+Dr.ª [nome], assistente graduada de dermatologia - reconduzida no cargo de directora do serviço de dermatologia com efeitos a partir de 8 de Fevereiro de 2004.
 
 2 de Abril de 2004. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

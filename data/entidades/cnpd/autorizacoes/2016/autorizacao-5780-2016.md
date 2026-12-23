@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:91828
 title: Autorização da CNPD n.º 5780/2016
 short_title: null
-summary: Consultório Dentário Dr. Luis Sousa Cardoso — Gestão de Processos Clínicos
+summary: Consultório Dentário Dr. [nome] — Gestão de Processos Clínicos
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Consultório Dentário Dr. Luis Sousa Cardoso'
+- 'Entidade: Consultório Dentário Dr. [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 5780/20/6
 I - O Pedido
-Consultório Dentário Dr Luis Sousa Cardoso, notificou à Comissão Nacional de
+[nome], notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 Os dados pessoais objeto de registo são os seguintes: nome, morada, localidade, subsistema de saúde, NIF, idade, doenças, medicação, alergias.
 Os dados são recolhidos de forma direta, presencialmente.
@@ -121,7 +121,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.º da LPDP, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Consultório Dentário Dr Luis Sousa Cardoso;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: nome, morada, localidade, subsistema de saúde, NIF, idade, doenças, medicação, alergias;
 Comunicação de dados: não se verifica;

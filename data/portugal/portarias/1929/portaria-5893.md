@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5893-1929-357322
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5893-1929-357322
+  content_url: https://files.diariodarepublica.pt/1s/1929/02/02700/03270327.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:28:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d978ed6a39edc6c6b0c485b7cd8992647a0f490c20bbb09687c316d360b4579d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:28:16Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5893
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/02700/03270327.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/02700/03270327.pdf)
+
+Sondo do reconhecida necessidado a criação do um organismo que, fazendo parto do quadro da secretaria da Camara Municipal do concelho de Vila Nova do Famalicão, distrito de Braga, seja destinado exclusivamente a assuntos que eram versados na extinta Administração do niesmo concelho: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, tendo em vista o que dispõo o artigo 28.º (transitório) do deereto n.º 14:812, do 31 do Dezembró de 1927, e com fundamento no quo foi deliberado pela competonte comissão administrativa, que o quadro da citada Câmara seja dotado com uma secção que sorá chefiada pelo secretário da extinta Admitistração do concelho e na qual serão tratados todos os assuntos que à referida Administração pertenciam.
+
+Paços do Govêrno da República, 30 de. Janeiro de 1929. — O Ministro do Intorior, José Vicente de. Freitas.
+
+Misericórdia de Lisboa
+
+Para os devidos efoitos se declara que o. docreto n,º 16:316, quo fez transitar para a Misoriçórdia- do Lisboa dois visitadores da extinta Provedoria do Assistôncia, publicado no Diário do Govêrno n.º 1, 1.º sério, de 2 do Janeiro do corrente ano, foi visado polo Conselho Superior de Finanças em 28 do-refetido mês'e ano.
+
+Misericórdia de Lisboa, 30 de Janeiro de 1999:—.0 Provedor, José da Silva Ramos.

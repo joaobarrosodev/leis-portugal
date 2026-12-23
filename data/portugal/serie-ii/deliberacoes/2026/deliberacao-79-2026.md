@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1020467744:por
 title: Deliberação n.º 79/2026
 short_title: null
-summary: Designação do secretário técnico do Programa Regional Lisboa 2030, licenciado Fernando José Soares Morgado.
+summary: Designação do secretário técnico do Programa Regional Lisboa 2030, licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 79/2026
 
-Designação do Secretário Técnico do Programa Regional Lisboa 2030, Licenciado Fernando José Soares Morgado
+Designação do Secretário Técnico do Programa Regional Lisboa 2030, Licenciado [nome]
 
 O [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, estabelece o modelo de governação dos fundos europeus para o período de programação 2021 -2027 e define as competências das autoridades de gestão dos programas do Portugal 2030, designadamente dos programas regionais do continente.
 
@@ -116,7 +118,7 @@ O cargo de secretário técnico para a Unidade de Gestão Demografia e Inclusão
 
 Assim, nos termos do n.º 10 do citado artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, a Comissão Diretiva da autoridade de gestão do Programa Regional de Lisboa 2030, reunida em 30/12/2025, deliberou o seguinte:
 
-1 - Designar o Licenciado Fernando José Soares Morgado, secretário técnico para a Unidade de Gestão Demografia e Inclusão (UG DI).
+1 - Designar o Licenciado [nome], secretário técnico para a Unidade de Gestão Demografia e Inclusão (UG DI).
 
 2 - A nota curricular do designado fundamenta a aptidão, competência técnica, experiência profissional para o exercício do cargo e é publicada em anexo à presente deliberação.
 
@@ -126,40 +128,6 @@ Assim, nos termos do n.º 10 do citado artigo 14.º do [Decreto-Lei n.º 5/2023]
 
 Nota curricular
 
-Dados pessoais:
-
-Fernando José Soares Morgado.
-
-Data de nascimento: 25 de julho de 1974.
-
-Habilitações literárias:
-
-Pós-graduação em Estudos Europeus - Variante Economia Europeia - Faculdade de Direito da Universidade de Coimbra.
-
-Licenciatura em Gestão e Administração Pública - Especialização em Estudos Europeus pelo Instituto Superior de Ciências Sociais e Políticas - Universidade Técnica de Lisboa.
-
-Experiência profissional relevante:
-
-De janeiro de 2024 até à presente data, exerce funções de Técnico Superior de Análise e Acompanhamento de Candidaturas no Programa Regional Lisboa 2030-CCDR-LVT - Comissão de Coordenação de Lisboa e Vale do Tejo.
-
-De julho de 2022 a dezembro de 2023, exerceu as funções de Dirigente Intermédio 2.º Grau - Chefe da Divisão Financeira em regime de substituição no IPMA, I. P. - Instituto Português do Mar e da Atmosfera.
-
-De novembro de 2019 a junho de 2022, exerceu funções de Técnico Superior de Análise e Acompanhamento de Candidaturas no Programa Operacional Regional Lisboa 2020-CCDR-LVT - Comissão de Coordenação de Lisboa e Vale do Tejo.
-
-De janeiro de 2016 a outubro de 2019, exerceu funções de Técnico Superior de Análise e Acompanhamento de Candidaturas no POCH - Programa Operacional Capital Humano.
-
-De abril de 2015 a janeiro de 2016, exerceu funções de Técnico Superior, na Unidade de Compliance e Controlo Interno do POCH - Programa Operacional Capital Humano.
-
-De agosto de 2013 a abril de 2015, exerceu funções de Técnico Superior, na Unidade de Avaliação e Controlo Interno do POPH - Programa Operacional Potencial Humano.
-
-De julho de 2008 a julho de 2013, exerceu funções de Técnico Superior, de Análise e Acompanhamento de Candidaturas no POPH - Programa Operacional Potencial Humano - Núcleo Regional do Centro.
-
-De março de 2002 a julho de 2008, exerceu funções de Técnico Superior Análise e Acompanhamento de Candidaturas, do IEFP - Instituto de Emprego e Formação Profissional, na Estrutura do Gestor do POEFDS - Programa Operacional de Emprego Formação e Desenvolvimento Social - Unidade Técnica de Análise da Região Centro.
-
-Outros dados relevantes:
-
-[Louvor n.º 113/2024](https://diariodarepublica.pt/dr/detalhe/louvor/113-2024-853982541), de 12 de fevereiro, concedido pelo Conselho Diretivo do Instituto Português do Mar e da Atmosfera, publicado no Diário da República n.º 44, 2.ª série do dia 01/03/2024.
-
-Delegado Nacional (maio de 2023 a dezembro 2023), AFG - Administrative and Finance Group, junto da EUMETSAT - Organização Europeia para a Exploração de Satélites Meteorológicos.
+[…]
 
 319953548

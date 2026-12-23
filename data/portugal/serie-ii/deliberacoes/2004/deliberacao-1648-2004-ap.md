@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Deliberação n.º 1648/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 15 de Julho de 2004:
 
-Carlos Alberto Santos Silva, assistente eventual de ginecologia/obstetrícia, colocado na Maternidade do Dr. Alfredo da Costa - prorrogado por mais um ano o contrato administrativo de provimento, nos termos do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, produzindo efeitos a referida prorrogação a partir de 15 de Julho de 2004.
+[nome], assistente eventual de ginecologia/obstetrícia, colocado na Maternidade do Dr. Alfredo da Costa - prorrogado por mais um ano o contrato administrativo de provimento, nos termos do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, produzindo efeitos a referida prorrogação a partir de 15 de Julho de 2004.
 
-Raul Avelino Querido Varela, assistente eventual de ginecologia/obstetrícia, colocado na Maternidade do Dr. Alfredo da Costa - prorrogado por mais um ano o contrato administrativo de provimento, nos termos do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, e na situação de licença sem vencimento concedida ao abrigo do Estatuto do Serviço Nacional de Saúde para o exercício de funções no Hospital de Amadora-Sintra, produzindo efeitos a referida prorrogação a partir de 15 de Julho de 2004.
+[nome], assistente eventual de ginecologia/obstetrícia, colocado na Maternidade do Dr. Alfredo da Costa - prorrogado por mais um ano o contrato administrativo de provimento, nos termos do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, e na situação de licença sem vencimento concedida ao abrigo do Estatuto do Serviço Nacional de Saúde para o exercício de funções no Hospital de Amadora-Sintra, produzindo efeitos a referida prorrogação a partir de 15 de Julho de 2004.
 
 26 de Julho de 2004. - O Presidente do Conselho de Administração, Jorge Branco.

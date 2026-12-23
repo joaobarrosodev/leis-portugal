@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1864/2001. - Por deliberação de 11 de Outubro de 2001 do conselho directivo:
 
-Carla Sofia de Abreu Severino Cadete, assistente administrativa principal do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - autorizada licença sem vencimento por um ano, ao abrigo do regime disposto nos artigos 72.º e seguintes do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com efeitos a partir de 15 de Outubro de 2001.
+[nome], assistente administrativa principal do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - autorizada licença sem vencimento por um ano, ao abrigo do regime disposto nos artigos 72.º e seguintes do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, com efeitos a partir de 15 de Outubro de 2001.
 
 17 de Outubro de 2001. - O Director de Recursos Humanos, Rui Corrêa de Mello.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:440348:por
 title: Decreto do Presidente da República n.º 30-G/96
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Ivo Mendes Tavares
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 20 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Ivo Mendes Tavares, de 32 anos de idade, no processo n.º 2410/91 da 1.ª Secção do 2.º Juízo do Tribunal Judicial de Loulé é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 32 anos de idade, no processo n.º [número] da 1.ª Secção do 2.º Juízo do Tribunal Judicial de Loulé é revogada, por indulto.
 
 Assinado em 20 de Dezembro de 1996.
 

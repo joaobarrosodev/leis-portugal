@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ António Alberto Almeida Matos Gomes, Vereador do Pelouro do Ambiente, da Câmar
 
 Torna público, de harmonia com a deliberação da Câmara Municipal tomada em reunião ordinária de vinte e sete de Outubro do corrente ano, e nos termos do disposto no artigo 118.º, do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850) de 31 de Janeiro, que a partir da publicação do presente edital no Diário da República e pelo prazo de 30 dias, irá decorrer inquérito público, para recolha de sugestões sobre o Projecto de Regulamento dos Serviços de Abastecimento de Água e de Drenagem de Águas Residuais do Município de Vale de Cambra.
 
-As sugestões serão dirigidas ao Presidente da Câmara Municipal de Vale de Cambra, por via postal, entregues directamente nos Serviços de Atendimento ao Munícipe no Edifício Municipal, por fax - 256420519 ou e-mail pedrovalente@cm-valedecambra.pt.
+As sugestões serão dirigidas ao Presidente da Câmara Municipal de Vale de Cambra, por via postal, entregues directamente nos Serviços de Atendimento ao Munícipe no Edifício Municipal, por fax - [número] ou e-mail pedrovalente@cm-valedecambra.pt.
 
 O projecto de Regulamento poderá ser consultado nos Serviços de Atendimento ao Munícipe, Sedes das Juntas de Freguesia do Concelho e na página Internet da Câmara Municipal www.cm-valedecambra.pt.
 
@@ -1138,7 +1140,7 @@ f) Torneira inserida na tubagem de saída, destinada à recolha de água para an
 
 Natureza dos materiais.
 
-1 - Os reservatórios podem ser construídos em Aço Inox (AISI 316 L ou superior) ou outros materiais, que reúnam as necessárias condições de utilização.
+1 - Os reservatórios podem ser construídos em [nome] (AISI 316 L ou superior) ou outros materiais, que reúnam as necessárias condições de utilização.
 
 2 - Nos reservatórios de água destinada a fins alimentares e sanitários, os materiais e revestimentos usados na sua construção não devem alterar a sua qualidade.
 

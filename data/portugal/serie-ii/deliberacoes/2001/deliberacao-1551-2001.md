@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Ao abrigo do disposto nas alíneas h), k) e l) do n.º 2 do artigo 10.º do [Dec
 
 1 - Ordenar a realização de uma inspecção às instalações da sociedade FARMABIOL - Produtos Químicos e Farmacêuticos para Pecuária, Lda., cujo armazém se situa na Estrada da Avessada, na Malveira.
 
-2 - Para a execução da presente deliberação o conselho de administração do INFARMED credencia os funcionários Luís Filipe de Matos Aires, Maria Fernanda Ralha, Gertudes Salema, Rita Guedes Amieiro e Fátima Costa, que poderão proceder à fiscalização e ou apreensão de todas as matérias-primas, medicamentos, produtos, produtos acabados, equipamentos, acondiconamentos primários e secundários de medicamentos, documentação técnica e demais documentos, bem como, em caso de necessidade e como medida cautelar, proceder ao encerramento das instalações, assim como praticar todos os actos que se afigurem necessários à realização da inspecção às mencionadas instalações.
+2 - Para a execução da presente deliberação o conselho de administração do INFARMED credencia os funcionários [nome], [nome], [nome], [nome], que poderão proceder à fiscalização e ou apreensão de todas as matérias-primas, medicamentos, produtos, produtos acabados, equipamentos, acondiconamentos primários e secundários de medicamentos, documentação técnica e demais documentos, bem como, em caso de necessidade e como medida cautelar, proceder ao encerramento das instalações, assim como praticar todos os actos que se afigurem necessários à realização da inspecção às mencionadas instalações.
 
 12 de Setembro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente.

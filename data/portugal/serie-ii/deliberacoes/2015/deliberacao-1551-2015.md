@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ f) N.º de Identificação Fiscal;
 
 g) N.º de Identificação Bancária;
 
-h) Enquadramento fiscal em sede de IVA e IRS;
+h) Enquadramento fiscal em sede de [nome];
 
 i) Local de obtenção de rendimentos.
 
@@ -176,7 +178,7 @@ d) N.º de Identificação Fiscal;
 
 e) N.º de Identificação Bancária;
 
-f) Enquadramento fiscal em sede de IVA e IRS;
+f) Enquadramento fiscal em sede de [nome];
 
 g) Local de obtenção de rendimentos.
 
@@ -422,7 +424,7 @@ f) N.º de Identificação Fiscal;
 
 g) N.º de Identificação Bancária;
 
-h) Enquadramento fiscal em sede de IVA e IRS;
+h) Enquadramento fiscal em sede de [nome];
 
 i) Local de obtenção de rendimentos.
 
@@ -438,7 +440,7 @@ d) N.º de Identificação Fiscal;
 
 e) N.º de Identificação Bancária;
 
-f) Enquadramento fiscal em sede de IVA e IRS;
+f) Enquadramento fiscal em sede de [nome];
 
 g) Local de obtenção de rendimentos.
 

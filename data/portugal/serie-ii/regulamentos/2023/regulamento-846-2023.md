@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,13 +156,13 @@ Os Espaços de Cowork da CIM-RL estão acessíveis a trabalhadores da Administra
 
 1 - Os Espaços de Coworj da CIM-RL são os seguintes:
 
-a) Espaço Cowork de Pombal;
+a) Espaço Cowork [nome];
 
 b) Espaço Cowork de Figueiró dos Vinhos.
 
-2 - O Espaço Cowork de Pombal tem a sua instalação localizada na Rua Miguel Bombarda, n.º 34, em Pombal.
+2 - O Espaço Cowork [nome] tem a sua instalação localizada na Rua [morada], em Pombal.
 
-3 - O Espaço de Cowork SONUMA, tem a sua instalação localizada na Figueiró Call's You, no Complexo Empresarial SONUMA, sito na Rua Major Neutel de Abreu, n.º 116, em Figueiró dos Vinhos.
+3 - O Espaço de Cowork SONUMA, tem a sua instalação localizada na [nome], no Complexo Empresarial SONUMA, sito na Rua [morada], em Figueiró dos Vinhos.
 
 4 - A gestão e a divulgação do espaço são asseguradas pelo Município Gestor.
 
@@ -182,7 +184,7 @@ b) Espaço Cowork de Figueiró dos Vinhos.
 
 1 - O Espaço de Cowork da CIM-RL disponibiliza os seguintes espaços:
 
-a) Espaço Cowork de Pombal:
+a) Espaço Cowork [nome]:
 
 i) Uma zona de espera/meeting dotado de maple duplo, cadeira e mesa de apoio;
 

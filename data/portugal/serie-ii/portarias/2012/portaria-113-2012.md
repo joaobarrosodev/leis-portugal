@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ Quadro de Oficiais TODCI:
 
 Alferes, a:
 
-ALF TODCI 135104 E, Sónia Rodrigues Martins Araújo - CA.
+ALF TODCI [número] E, [nome] - CA.
 
 Alferes graduado em Tenente, o:
 
-TEN TODCI 133534 A, Luís Filipe Simões Vaz - CA.
+TEN TODCI [número] A, [nome] - CA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2010.
 
 Preenchem vagas em aberto no respetivo Quadro.
 
-O primeiro militar é colocado na respetiva lista de antiguidade imediatamente à esquerda do ALF/TODCI 132426-J Miguel Cândido de Figueiredo Brás e o segundo imediatamente à esquerda do TENG/ TODCI 131389-E Daniel Rui Vaz Pinto Serrano.
+O primeiro militar é colocado na respetiva lista de antiguidade imediatamente à esquerda do ALF/TODCI [número] [nome] e o segundo imediatamente à esquerda do TENG/ TODCI [número] [nome].
 
 Mantêm a posição remuneratória em que se encontram.
 

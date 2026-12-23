@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3774-1923-379516
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3774-1923-379516
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/20800/11301130.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:51:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2f298b73bb225e4d10f722ea95eff046314f816d2c56b9f93f247736521a36a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:51:42Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3774
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20800/11301130.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20800/11301130.pdf)
+
+Tendo a Forsikrings Aktieselskabet Skandinavia, sociedade estrangeira de seguros, com sede em Copenhague e agência em Lisboa, solicitado autorização para usar um novo modêlo de apólices do seguro marítimo e três:
+
+novos modelos de condições especiais de apólices para o mesmo ramo de seguros: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, de harmonia com o parecer favorável do Conselho de Seguros, autorizar a referida Forsikrings Aktieselskabet Skandina.
+
+via, sociedade estrangeira de seguros, com sede em Copenhague e agência em Lisboa, a usar, além do já aprovado, um novo modêlo de condições gerais de apólice de seguro marítimo é três novos modelos, além dos já aprovados, de condições: especiais de apólices para o mesmo ramo de seguros, tado em conformidade com os documentos que apresentou -e ficam arquivados-na Direcsão dos Serviços de Seguros Industriais.
+
+Paços do Govêrno da República, 28 de Setembro de
+
+1923. — O Ministro do Trabalho, Alberto da Cunha Rocha Saraiva,
+
+TARARE MARA AnRANA RARAARAMAAANAA AMAMAADRRS, re IMPRENSA NAC
+
+Direcção dos Serviços de Seguros Sociais Obrigatórios de Desastres no Trabalho o das Sociedades Mútuas

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria Teresa Carapinha Baltazar Ameixa, Enfermeira, no Lar de Santo António e na Santa Casa da Misericórdia de Vila Alva;
+[nome], Enfermeira, no Lar de Santo António e na Santa Casa da Misericórdia de Vila Alva;
 
-António Marciano Graça Lopes, Técnico Superior, no Instituto Politécnico de Beja;
+[nome], Técnico Superior, no Instituto Politécnico de Beja;
 
-Alexandra Isabel Feio dos Anjos Baptista, Enfermeira Gestora, na Escola Profissional da Cuba.
+[nome], Enfermeira Gestora, na Escola Profissional da Cuba.
 
-Carina Isabel Martins Rodrigues, Enfermeira Especialista, na Escola Superior de Saúde de Beja;
+[nome], Enfermeira Especialista, na Escola Superior de Saúde de Beja;
 
-José Custódio Marques Lucas, Enfermeiro Especialista, no Instituto Politécnico de Beja;
+[nome], Enfermeiro Especialista, no Instituto Politécnico de Beja;
 
-Maria Isabel Silva Marques Lança, Enfermeira, na Santa Casa da Misericórdia de Vila Alva.
+[nome], Enfermeira, na Santa Casa da Misericórdia de Vila Alva.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

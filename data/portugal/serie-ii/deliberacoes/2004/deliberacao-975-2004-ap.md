@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 975/2004 - AP. - Por deliberação do conselho de administra�
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Francisco Marques Vitela (auxiliar de apoio e vigilância) - início em 16 de Fevereiro de 2004.
+[nome] (auxiliar de apoio e vigilância) - início em 16 de Fevereiro de 2004.
 
 Centro de Saúde de Vimioso:
 
-Daniel de Oliveira Gomes (enfermeiro) - início em 17 de Fevereiro de 2004.
+[nome] (enfermeiro) - início em 17 de Fevereiro de 2004.
 
 21 de Abril de 2004. - O Coordenador, A. Manuel Subtil.

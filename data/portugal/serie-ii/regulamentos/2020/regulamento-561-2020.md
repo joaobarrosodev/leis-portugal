@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -553,7 +555,7 @@ j) Rua Bispo Idácio;
 
 k) Rua da Misericórdia;
 
-l) Rua da Ordem 3.ª;
+l) Rua [morada].ª;
 
 m) Rua da Trindade;
 
@@ -649,7 +651,7 @@ c) Rua Cândido dos Reis;
 
 d) Rua da Maria Rita;
 
-e) Rua de Infantaria 19;
+e) Rua [morada];
 
 f) Rua de Santo António;
 

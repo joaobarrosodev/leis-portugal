@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TODCI:
 
 Major:
 
-CAP TODCI Q 038736-D, António José Freire Lopes dos Santos, NAEWCFC.
+CAP TODCI Q [número], [nome], NAEWCFC.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TODCI 004506-D, António Teixeira Cardoso, verificada em 2 de Junho de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TODCI [número], [nome], verificada em 2 de Junho de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 2 de Junho de 2004.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Nos termos do n.º 2 do artigo 9.º do Regulamento da Publicação de Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 29 de Julho, e alterado pelo despacho normativo n.º 13/2009, de 1 de Abril, declara-se que o despacho n.º 26503/2009, de 27 de Novembro, publicado no Diário da República, 2.ª série, n.º 236, de 7 de Dezembro de 2009, saiu com a seguinte inexactidão que, mediante declaração da entidade emitente, assim se rectifica:
 
-No n.º 1, onde se lê «Nomeio a licenciada Ana Madalena Viana de Queirós Azeredo Pontes» deve ler-se «Nomeio Ana Madalena Viana de Queirós Azeredo Pontes».
+No n.º 1, onde se lê «Nomeio a licenciada [nome]» deve ler-se «Nomeio [nome]».
 
 14 de Dezembro de 2009. - A Chefe do Gabinete, Célia Maria da Conceição Chamiça Pereira.
 

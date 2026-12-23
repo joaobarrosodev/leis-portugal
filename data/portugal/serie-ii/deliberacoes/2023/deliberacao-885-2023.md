@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,13 +111,13 @@ Assim, de harmonia com o disposto no n.º 3 do artigo 95.º da [Lei n.º 62/2007
 
 1 - O Conselho de Gestão desta Universidade, em reunião de 27 de julho de 2023, deliberou por unanimidade, delegar, sem prejuízo dos poderes de avocação e revogação e sem possibilidade de subdelegação, nos Diretores das unidades orgânicas de ensino e investigação da Universidade e seguidamente indicados:
 
-Prof. Doutor José Alexandre da Rocha Almeida, Diretor do Departamento de Matemática;
+Prof. [nome], Diretor do Departamento de Matemática;
 
-Prof. Doutor Mário Jorge Ferreira Rodrigues, Diretor da Escola Superior de Tecnologia e Gestão de Águeda;
+Prof. [nome], Diretor da Escola Superior de Tecnologia e Gestão de Águeda;
 
-Prof. Carlos Francisco da Cunha Picado, Diretor do Instituto Superior de Contabilidade e Administração;
+Prof. [nome], Diretor do Instituto Superior de Contabilidade e Administração;
 
-Prof.ª Doutora Carla Alexandra de Figueiredo Patinha, Diretora do Departamento de Geociências;
+Prof.ª [nome], Diretora do Departamento de Geociências;
 
 a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam asseguradas a cabimentação e o compromisso orçamentais:
 

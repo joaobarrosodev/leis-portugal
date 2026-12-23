@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,18 +166,18 @@ g) Curriculum vitae detalhado, datado e assinado, donde constem graus académico
 
 7 - As candidaturas serão apreciadas pelo júri constituído por:
 
-Presidente - Prof. Doutor Alexandre Gomes Cerveira, professor catedrático do Departamento de Ciências Exactas e Tecnológicas da Universidade Aberta.
+Presidente - Prof. [nome], professor catedrático do Departamento de Ciências Exactas e Tecnológicas da Universidade Aberta.
 
 Vogais efectivos:
 
-Prof.ª. Doutora Teresa Paula Costa Azinheira Oliveira, professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
+Prof.ª. Doutora [nome], professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
 
-Prof. Doutor João Jorge Ribeiro Soares Gonçalves de Araújo, professor auxiliar do Departamento de Ciências Exactas e Tecnológicas.
+Prof. [nome], professor auxiliar do Departamento de Ciências Exactas e Tecnológicas.
 
 Vogais suplentes:
 
-Prof.ª. Doutora Maria João Chaves Marques da Cunha Oliveira, professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
+Prof.ª. Doutora [nome], professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
 
-Doutor Mário Jorge Edmundo, assistente do Departamento de Ciências Exactas e Tecnológicas.
+Doutor [nome], assistente do Departamento de Ciências Exactas e Tecnológicas.
 
 6 de Novembro de 2003. - A Reitora, Maria José Ferro Tavares.

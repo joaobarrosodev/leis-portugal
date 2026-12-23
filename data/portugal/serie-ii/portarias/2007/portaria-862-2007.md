@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,72 +102,72 @@ Alferes:
 
 a) PA-OFI:
 
-ASPOF PA-OFI 134460-K, Luís Miguel Reis Teixeira, AT 1.
+ASPOF PA-OFI [número], [nome], AT 1.
 
-ASPOF PA-OFI 134406-E, Vasco Rafael Rodrigues Nunes, BA 6.
+ASPOF PA-OFI [número], [nome], BA 6.
 
-ASPOF PA-OFI 134489-H, David Cunha da Silva, BA 4.
+ASPOF PA-OFI [número], [nome], BA 4.
 
-ASPOF PA-OFI 134455-C, Cláudia Patrícia Trindade Cruz, BA 5.
+ASPOF PA-OFI [número], [nome], BA 5.
 
-ASPOF PA-OFI 134452-J, Tiago André dos Santos Gomes, BA 4.
+ASPOF PA-OFI [número], [nome], BA 4.
 
-ASPOF PA-OFI 134457-K, Lara Filipa Carvalho Nascimento, CFMTFA.
+ASPOF PA-OFI [número], [nome], CFMTFA.
 
-ASPOF PA-OFI 134454-E, Daniel Guímaro de Matos, GAEMFA.
+ASPOF PA-OFI [número], [nome], GAEMFA.
 
 b) TPAA:
 
-ASPOF TPAA 134407-C, Bruno João Gonçalves Ribeiro, AT 1.
+ASPOF TPAA [número], [nome], AT 1.
 
-ASPOF TPAA 134410-C, Nuno Miguel Rodrigues Fernandes, BA 4.
+ASPOF TPAA [número], [nome], BA 4.
 
-ASPOF TPAA 134408-A, Cláudia Alexandra Malpique Pires, DFFA.
+ASPOF TPAA [número], [nome], DFFA.
 
-ASPOF TPAA 134405-G, Bruno Daniel Pacheco Pinto, CFMTFA.
+ASPOF TPAA [número], [nome], CFMTFA.
 
-ASPOF TPAA 134411-A, Miguel Ângelo Paulino da Silva, CFMTFA.
+ASPOF TPAA [número], [nome], CFMTFA.
 
 c) TABST:
 
-ASPOF TABST 134446-D, Pedro Jorge de Melo Marques, CPSIFA.
+ASPOF TABST [número], [nome], CPSIFA.
 
-ASPOF TABST 134443-K, Liliana Isabel Abrantes Ribeiro, SDFA.
+ASPOF TABST [número], [nome], SDFA.
 
-ASPOF TABST 134442-A, Leonor Pereira Teles de Meneses, DE.
+ASPOF TABST [número], [nome], DE.
 
-ASPOF TABST 134447-B, João Miguel da Luz de Matos, CFMTFA.
+ASPOF TABST [número], [nome], CFMTFA.
 
 d) TOCC:
 
-ASPOF TOCC 134430-H, Cristina Colaço Ferreira, BA 4.
+ASPOF TOCC [número], [nome], BA 4.
 
-ASPOF TOCC 134428-F, Bruno Alexandre Cardoso Ribeiro, GAEMFA.
+ASPOF TOCC [número], [nome], GAEMFA.
 
-ASPOF TOCC 134431-F, Nuno Miguel Castanheira Carvalho, BA LUM.
+ASPOF TOCC [número], [nome], [nome].
 
-ASPOF TOCC 134484-G, Carla Sofia Fialho Sebastião, EMGFA.
+ASPOF TOCC [número], [nome], EMGFA.
 
 e) TINF:
 
-ASPOF TINF 134441-C, Ana Raquel Maia Alves, CFMTFA.
+ASPOF TINF [número], [nome], CFMTFA.
 
-ASPOF TINF 134440-E, Fernando Manuel dos Santos Fonseca, AFA.
+ASPOF TINF [número], [nome], AFA.
 
 f) RHL-OFI:
 
-ASPOF RHL-OFI 134449-J, Sérgio Miguel Pereira Mota Martins, DINST.
+[nome] [número], [nome], DINST.
 
-ASPOF RHL-OFI 134448-L, Catarina Guerrilha Jerónimo, BA 11.
+[nome] [número], [nome], BA 11.
 
-ASPOF RHL-OFI 134450-B, Susana Geralda Dionízio, DGMFA.
+[nome] [número], [nome], DGMFA.
 
-ASPOF RHL-OFI 133989-D, Rita Sá de Almeida Amaral, DI.
+[nome] [número], [nome], DI.
 
-ASPOF RHL-OFI 134485-E, Pedro Alexandre Tavares Gonçalves Ventura, AFA.
+[nome] [número], [nome], AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 8 de Julho de 2007.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-30 de Agosto de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, João Pedro Azevedo de Oliveira, MGEN/MED.
+30 de Agosto de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/MED.

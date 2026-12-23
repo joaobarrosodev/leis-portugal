@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ Acordo Coletivo de Entidade Empregadora Pública celebrado entre o Município de
 
 Aos trinta dias do mês de abril do ano de 2014, no Gabinete da Presidência da Câmara Municipal de Mondim de Basto, compareceram como outorgantes:
 
-Primeiro: Município de Mondim de Basto, titular do cartão de identificação de pessoa coletiva N.º 506967107, representado neste ato por Humberto da Costa Cerqueira, casado, natural da Freguesia e Concelho de Ponte de Lima, residente na Rua do Cavalo - N.º 21 - 1.º Esquerdo - 4880 - Mondim de Basto, na qualidade de Presidente da Câmara Municipal de Mondim de Basto e no uso de competência própria, que lhe é conferida pelo disposto no artigo 35.º n.º 2 alínea a) da Lei 75/2013 de 12 de setembro e em conformidade com o parecer favorável, emitido, por unanimidade, por deliberação da Câmara Municipal de Mondim de Basto de 29 de abril de 2014, adiante designado por Entidade Empregadora Pública (EEP).
+Primeiro: Município de Mondim de Basto, titular do cartão de identificação de pessoa coletiva N.º [número], representado neste ato por [nome], casado, natural da Freguesia e Concelho de Ponte de Lima, residente na [morada], na qualidade de Presidente da Câmara Municipal de Mondim de Basto e no uso de competência própria, que lhe é conferida pelo disposto no artigo 35.º n.º 2 alínea a) da Lei 75/2013 de 12 de setembro e em conformidade com o parecer favorável, emitido, por unanimidade, por deliberação da Câmara Municipal de Mondim de Basto de 29 de abril de 2014, adiante designado por Entidade Empregadora Pública (EEP).
 
-Segundo: STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Publicas, Concessionárias e Afins, NIF 500 912 742, com sede na Rua D. Luís I, 20 F, Lisboa, representado por Carlos Fernando Costa Martins e José Manuel Salgado Félix, na qualidade de membros da Direção Nacional do STAL e mandatários no uso das Credenciais em anexo ao presente e do qual fazem parte integrante emitidas em 11 de abril de 2014 por Francisco José dos Santos Braz, na qualidade de Presidente do STAL e António Augusto Pires da Conceição, na qualidade de Tesoureiro do STAL, cujos poderes de representação lhe são conferidos pelos Estatuados do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
+Segundo: STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Publicas, Concessionárias e Afins, NIF 500 912 742, com sede na Rua D. Luís I, 20 F, Lisboa, representado por [nome], na qualidade de membros da Direção Nacional do STAL e mandatários no uso das Credenciais em anexo ao presente e do qual fazem parte integrante emitidas em 11 de abril de 2014 por [nome], na qualidade de Presidente do [nome], na qualidade de Tesoureiro do STAL, cujos poderes de representação lhe são conferidos pelos Estatuados do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -319,13 +321,13 @@ Resolução de Conflitos Coletivos
 
 Pelo Empregador Público:
 
-Humberto da Costa Cerqueira - Presidente da Câmara Municipal de Mondim de Basto.
+[nome] - Presidente da Câmara Municipal de Mondim de Basto.
 
 Pela Associação Sindical:
 
-Carlos Fernando Costa Martins - Membro da Direção Nacional e Mandatário do STAL.
+[nome] - Membro da Direção Nacional e Mandatário do STAL.
 
-José Manuel Salgado Félix - Membro da Direção Nacional e Mandatário do STAL.
+[nome] - Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 15 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 52/2016, a fls. 11 do Livro n.º 2.
 

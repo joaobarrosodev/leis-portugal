@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32074-1942-315965
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32074-1942-315965
+  content_url: https://files.diariodarepublica.pt/1s/1942/06/13200/04690469.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:15:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 842bc617bfff964f5bb50b044e697dc78050384191ead07ba3d6f306e781c471
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:15:18Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32074
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/06/13200/04690469.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/06/13200/04690469.pdf)
+
+Tendo a Câmara Municipal de Pêso da Régua celebrado com a Companhia Hidro-Eléctrica do Varosa, com sedo em Riba de Ave, uma escritura de concessão com Sdeclaração de utilidade pública para distribuição de energia eléctrica na área do concelho de Pêso da Régua;
+
+Realizado o inquérito administrativo, nos termos da legislação em vigor ;
+
+Ouvido o Conselho Superior de Obras Públicas ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: “
+
+Artigo único. É aprovada e declarada de utilidade pública a concessão outorgada pela Câmara Municipal de Peso da Régua à Companhia Hidro-Eléctrica do Varosa, com sede em Riba de Ave, para distribuição de energia eléctrica para iluminação pública q particular, - fôrça motriz e outros usos na área do concelho de Pêso da Régua, nos termos da respectiva escritura, datada de 2 de Março de 1942. . .
+
+Paços do Govêrno da República, 8 de Junho de 1942. — AxTÓNIO Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Duarte

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11599-1946-149182
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11599-1946-149182
+  content_url: https://files.diariodarepublica.pt/1s/1946/11/27300/11671168.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:41:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2f9bd36e21cf309da4bdd017cd988a01fafc051de59641c55eac486dd085880
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,86 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:41:42Z'
+  checked_at: '2026-12-23T14:49:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11599
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/11/27300/11671168.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/11/27300/11671168.pdf)
+
+Manda o Governo da República Portaguesa, pelo Ministro da Marinha, fixar a lotação provisória do navio hidrográfico Almirante Lacerda, que vigorará até que seja aprovada a lotação do respectivo pessoal europeu quando esse navio estiver ao serviço da missão hidrográfica da colónia de Moçambique,
+
+Oficiais -
+
+Capitão de fragata ou capitão-tenento . .
+
+Capitão-tenente ou primeiro-tenente . ..
+
+Primeiros ou segundos-tenentes. . +...
+
+Primeiro ou segundo-tenente médico. . ..
+
+há figa tá fi Segundo-tenente engenheiro maguinista naval ou maquinista naval. . .........
+
+Primeiro ou segundo-tenente de administração naval. . cc... cc.
+
+1.º brigada
+
+Primeiro ou segundo-sargento artilheiro . ..
+
+Primeiro-marinheiro artilheiro. . +...
+
+Grumetes artilheiros. . . ...
+
+o 2.º brigada
+
+Primeiros ou segundos-sargentos condutores de máquinas +. ..ccc.ccl..
+
+Cabos fogueiros ....ccccrccic.
+
+Primeiros ou segundos -marinheiros fogueiros
+
+Grumetes fogueiros . +... .....
+
+Cabo torpodeiro +. ...cccccccc.
+
+Primeiros ou segundos-marinheiros torpedeiros Ha DO fi CG) tua DO > Primeiro ou sogundo-sargento telegrafista. . .
+
+Primeiros ou segundos-marinheiros telegrafistas (a) cc cclclc. o...
+
+3 83 8.º brigada
+
+Primeiro ou segundo-sargento de manobra . .
+
+Cabo de manobra. . .....c.ccc.
+
+Primeiros ou segundos-marinheiros (b) . ...
+
+Grumetes de manobra ou segundos-grumetes pop Primeiro ou segaundo-sargonto enfermeiro. . .
+
+Primeiro ou segundo-sargento carpinteiro. . .
+
+Primeiro ou segundo-despenseiro . .....
+
+Primeiro-cozinbeiro . . . . «+. 1 Segundo-cozinheiro . . 1 Primeiros ou segundos-criados ....... 2 Padeiro . o 1
+
+Total .
+
+(a) Um das marinheiros telegrafistas deve ter a especialização de primeiro-detector DAS. o
+
+(b) Dois dos marinheiros de manobra devem ter à especialização de sinais.
+
+Ministório da Marinha, 30 de Novembro de 1946. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.
+
+3 » 39 OSS A GSSSSSSSSSSSSSSSGSSSSSSSSSSSSSSSSGSSSSVDS

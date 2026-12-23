@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1535/2011
 
-Para os devidos efeitos se rectifica o aviso n.º 19841/2011, inserido no Diário da República, 2.ª série, n.º 192, de 6 de Outubro de 2011, pelo que onde se lê «Ana Patrícia Fernandes Antunes» deve ler-se «Ana Patrícia Ferreira Antunes».
+Para os devidos efeitos se rectifica o aviso n.º 19841/2011, inserido no Diário da República, 2.ª série, n.º 192, de 6 de Outubro de 2011, pelo que onde se lê «[nome]» deve ler-se «[nome]».
 
 6 de Outubro de 2011. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

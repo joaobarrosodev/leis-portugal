@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ Ao vencedor da Chamada para Projetos Artísticos, é atribuída pela Câmara Mun
 
 1 - No âmbito do procedimento concursal da Chamada para Projetos Artísticos, compete à Câmara Municipal do Funchal deliberar a abertura do concurso, fixar a respetiva calendarização, onde se inclui, o período de apresentação de candidaturas e o anúncio do vencedor.
 
-2 - As candidaturas devem ser remetidas para o endereço de correio eletrónico galeriaimpulso@funchal.pt, num único documento em formato PDF, nos termos do artigo seguinte.
+2 - As candidaturas devem ser remetidas para o endereço de correio eletrónico [número], num único documento em formato PDF, nos termos do artigo seguinte.
 
 3 - Sem prejuízo de eventuais alterações na orgânica dos serviços do Município do Funchal, é da responsabilidade do Departamento de Cultura a tramitação do concurso, bem como a prestação de informações e esclarecimentos aos candidatos.
 

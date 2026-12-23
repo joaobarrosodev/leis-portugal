@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 740-CG/2012
 
-A Ponte Antiga de Valhelhas, sobre o rio Zêzere, foi construída por volta do ano de 1631, aproveitando possivelmente a localização de uma antiga ponte construída durante a ocupação romana da região, situada no antigo eixo viário que ligaria a vila de Valhelhas a Boiça. A ponte atual remonta ao período de intensificação e reconstrução viária do tempo dos Filipes, sendo igualmente testemunha da importância que Valhelhas, um dos maiores concelhos medievais do território nacional, detinha à época. Edificada pelo mestre pedreiro Paulo Roiz, ou Rodrigues, é uma ponte de granito com quatro arcos de volta perfeita de dimensões desiguais, delimitados por aduelas e defendidos por três talha-mares, sobre os quais assenta tabuleiro plano com gárgulas de descarga e guardas constituídas por fiadas de aparelho regular. Está atualmente reservada a travessias pedonais.
+A Ponte Antiga de Valhelhas, sobre o rio Zêzere, foi construída por volta do ano de 1631, aproveitando possivelmente a localização de uma antiga ponte construída durante a ocupação romana da região, situada no antigo eixo viário que ligaria a vila de Valhelhas a Boiça. A ponte atual remonta ao período de intensificação e reconstrução viária do tempo dos Filipes, sendo igualmente testemunha da importância que Valhelhas, um dos maiores concelhos medievais do território nacional, detinha à época. Edificada pelo mestre pedreiro [nome], ou Rodrigues, é uma ponte de granito com quatro arcos de volta perfeita de dimensões desiguais, delimitados por aduelas e defendidos por três talha-mares, sobre os quais assenta tabuleiro plano com gárgulas de descarga e guardas constituídas por fiadas de aparelho regular. Está atualmente reservada a travessias pedonais.
 
 A classificação da Ponte Antiga de Valhelhas reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao valor estético, técnico e material intrínseco do bem, à sua conceção arquitetônica e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade.
 

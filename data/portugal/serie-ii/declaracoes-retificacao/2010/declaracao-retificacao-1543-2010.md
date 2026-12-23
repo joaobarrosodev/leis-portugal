@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,33 +91,33 @@ Por ter sido publicado com inexactidão o aviso (extracto) n.º 11565/2010, no D
 
 «Lista de classificação final
 
-Janainna Alves Lobo - 17,72
+[nome] - 17,72
 
-Tatiana Rijac - 16,36
+[nome] - 16,36
 
-Ana Helena Leal da Mata Arthur - 15,84
+[nome] - 15,84
 
-Alexandre Pereira Marcela - 14,72
+[nome] - 14,72
 
-Fernanda Iglesias Jeremias Martins - 16,68
+[nome] - 16,68
 
-Andry Sobchenki - 13,60»
+[nome] - 13,60»
 
 deve ler-se:
 
 «Lista de classificação final
 
-Janainna Alves Lobo - 17,72;
+[nome] - 17,72;
 
-Tatiana Rijac - 16,36;
+[nome] - 16,36;
 
-Ana Helena Leal da Mata Arthur - 15,84;
+[nome] - 15,84;
 
-Alexandre Pereira Marcela - 14,72;
+[nome] - 14,72;
 
-Fernanda Iglesias Jeremias Martins - 14,68;
+[nome] - 14,68;
 
-Andriy Sobchenko - 13,60.»
+[nome] - 13,60.»
 
 19 de Julho de 2010. - O Presidente do Conselho Directivo, Rui Lourenço.
 

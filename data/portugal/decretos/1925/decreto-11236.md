@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11236-1925-202596
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11236-1925-202596
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/24500/14391440.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:48:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2c4e6e7540edf5c60cf07055b3f8f3a7d2a7a088d1a61ea717e509f849492a5a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:48:59Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11236
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24500/14391440.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24500/14391440.pdf)
+
+Considerando que a pauta dos direitos de exportação, aprovada por decreto n.º 9:812, de 17 de Junho de 1924, não satisfaz já hoje às necessidades da economia nacional, que tem sofrido as repercussões constantes das transformações que nos últimos tempos se têm operado na produção e no'comércio mundiais ;
+
+Considerando que a deminuição das taxas é a política comercial que mais convém a um país que precisa de desenvolver as suas exportações, exceptuando-se aquelas mercadorias que, pela, sua natureza especial, se tornam necessárias ao desenvolvimento das nossas indústrias; :
+
+Considerando que a nossa situação cambial, suscepti-“vel de agravar-se em! consequência da crise indnstrial que atravessamos, pode e deve encontrar um coeficiente
+
+Observações
+
+Visto das autoridades militares, fiscais ou administrativas de correcção apreciável nas facilidades concodidas à exportação:
+
+Hei por bem, sob proposta do Conselho de Ministros, e nos termos do n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte:
+
+Artigo 1.º A pauta dos direitos de exportação aprovada por decreto n.º 9:812, de 17 de Junho de 1924, é substituída pela que vai anexa q êste decreto para entrar em vigor no continente da República e ilhas adjacentes em 30 do corrento. |.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido efaçam executar. Paços do Govêrno da República, -13 de Novembro de 1925. — MAanvEL Terxesra GOMES — Domingos Leite Pereira — Augusto Casimiro Alves Monteiro— Antonio Alberto Tôrres Carcia — José Esteves da Conceição Mascarenhas — Fernando Augusto Pereira da Silva — Vasco Borges -— Nuno Simões — Ernesto Maria Vieira da Rocha — João José da Conceição Camoesas — Francisco Alberto da Costa Cabral — Manuel Gaspar de Lemos.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

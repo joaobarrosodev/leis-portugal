@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1289/2004. - Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, prevê no seu artigo 2.º, n.º 4, conjugado com os artigos 20.º e 21.º, que o recrutamento dos titulares dos cargos de direcção intermédia é efectuado por escolha de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo, adequadas ao exercício das respectivas funções;
 
-Considerando que a Dr.ª Maria Beatriz Gonçalves Soares Tavares corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que a mesma detém as características especificamente adequadas ao exercício do cargo de coordenador da Unidade de Recursos Humanos:
+Considerando que a Dr.ª [nome] corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que a mesma detém as características especificamente adequadas ao exercício do cargo de coordenador da Unidade de Recursos Humanos:
 
 Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.º e 21.º, n.º 3, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro:
 
-1 - É nomeada coordenadora da Unidade de Recursos Humanos a Dr.ª Maria Beatriz Gonçalves Soares Tavares Soares.
+1 - É nomeada coordenadora da Unidade de Recursos Humanos a Dr.ª [nome].
 
 2 - O presente despacho produz efeitos à data do despacho de nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
@@ -100,46 +102,4 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.�
 
 Nota curricular
 
-Dados pessoais
-
-Maria Beatriz Gonçalves Soares Tavares Soares, nascida em 18 de Abril de 1967, no concelho de Lisboa, casada e residente em Lisboa.
-
-Habilitações académicas
-
-Licenciatura em Gestão de Recursos Humanos e Psicologia do Trabalho no Instituto Superior de Línguas e Administração.
-
-Formação complementar
-
-Formação SIADAP - Sistema Integrado de Avaliação do Desempenho da Administração Pública, ministrado pelo Instituto Nacional de Administração (INA).
-
-Curso de organização, sistemas e métodos, ministrado pelo Instituto Nacional de Administração (INA).
-
-Curso de gestão do tempo, ministrado pela Success Skills Consulting.
-
-Curso de auditoria social, ministrado pela Price Waterhouse.
-
-Curso de avaliação de desempenho, ministrado pela Price Waterhouse.
-
-Participação nas jornadas de GRH 2001, sob o tema "Fusões, cisões e gestão de recursos humanos", promovidas pela Universidade Lusófona.
-
-Congressista no 33.º Encontro Nacional da Associação Portuguesa dos Gestores e Técnicos dos Recursos Humanos, subordinado ao tema "Gestão do conhecimento - Viagem das empresas para o futuro".
-
-Participação na conferência sob o tema "Gestão de competências" promovida pela MGI.
-
-Participação na conferência sob o tema "Desempenho e remuneração".
-
-Formação em Meta/4, ministrada pelo ICEP Portugal.
-
-Curso de Microsoft Project 2000, ministrado pela Rumos.
-
-Curso de Excel, nível 2, ministrado pela TECNIDATA.
-
-Curso de Word/Excel Avançado, ministrado pela PROLÓGICA.
-
-Experiência profissional
-
-Tem 16 anos de experiência profissional na área de recursos humanos.
-
-Iniciou a sua actividade profissional no então ICEP - Instituto do Comércio Externo de Portugal, no Departamento de Pessoal, Organização e Informática, em 1988, onde exerceu funções na área de gestão administrativa até 1993.
-
-De 1993 até à presente data, exerce funções na área de desenvolvimento e formação da Unidade de Recursos Humanos do ICEP Portugal/IAPMEI.
+[…]

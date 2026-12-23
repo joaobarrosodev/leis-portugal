@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,32 +90,32 @@ validation:
 
 Deliberação n.º 1249/2002. - Considerando os problemas de saúde pública relacionados com o uso de produtos farmacêuticos homeopáticos com matérias-primas de origem animal (nosodos e outros), o conselho de administração deliberou, em 7 de Agosto de 2001, que todas as empresas produtoras deste tipo de produtos deveriam enviar a este Instituto documentação de forma a comprovar a sua inocuidade e segurança;
 
-Considerando que a empresa Meckel Spenglersan, GmbH, deu entrada neste Instituto de 10 pedidos de registo de produtos farmacêuticos homeopáticos ao abrigo do período transitório (artigo 13.º do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio), todos eles contendo na sua composição antigénios e ou antóxinas de várias espécies de bactérias e vírus;
+Considerando que a empresa [nome], GmbH, deu entrada neste Instituto de 10 pedidos de registo de produtos farmacêuticos homeopáticos ao abrigo do período transitório (artigo 13.º do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio), todos eles contendo na sua composição antigénios e ou antóxinas de várias espécies de bactérias e vírus;
 
-Considerando que a empresa Meckel Spenglersan, GmbH, não deu cumprimento ao solicitado, a situação foi submetida à consideração superior e, de acordo com a deliberação n.º 120/DAPS/02, dediciu o conselho de administração do INFARMED suspender a comercialização dos produtos em causa por 90 dias;
+Considerando que a empresa [nome], GmbH, não deu cumprimento ao solicitado, a situação foi submetida à consideração superior e, de acordo com a deliberação n.º 120/DAPS/02, dediciu o conselho de administração do INFARMED suspender a comercialização dos produtos em causa por 90 dias;
 
 Considerando que a empresa, após a suspensão, em carta de 19 de Junho de 2002 vem entregar a documentação em falta, embora ainda não tenha sido avaliada a demonstração da sua inocuidade e segurança:
 
 O conselho de administração do INFARMED delibera o levantamento da suspensão da comercialização dos seguintes produtos farmacêuticos homeopáticos:
 
-Spenglersa Kolloid A, solução cutânea;
+[nome] A, solução cutânea;
 
-Spenglersa Kolloid D, solução cutânea;
+[nome] D, solução cutânea;
 
-Spenglersa Kolloid Dx, solução cutânea;
+[nome], solução cutânea;
 
-Spenglersa Kolloid E, solução cutânea;
+[nome], solução cutânea;
 
-Spenglersa Kolloid G, solução cutânea;
+[nome] G, solução cutânea;
 
-Spenglersa Kolloid K, solução cutânea;
+[nome] K, solução cutânea;
 
-Spenglersa Kolloid M, solução cutânea;
+[nome] M, solução cutânea;
 
-Spenglersa Kolloid OM, solução cutânea;
+[nome], solução cutânea;
 
-Spenglersa Kolloid R, solução cutânea;
+[nome] R, solução cutânea;
 
-Spenglersa Kolloid T, solução cutânea.
+[nome] T, solução cutânea.
 
 12 de Julho de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

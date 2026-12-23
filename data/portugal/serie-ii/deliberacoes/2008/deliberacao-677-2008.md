@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2525711:por
 title: Deliberação n.º 677/2008
 short_title: null
-summary: Nomeação de Estela Renata Mouta Ferreira na categoria de estagiária da carreira de pessoal técnico superior
+summary: Nomeação de [nome] na categoria de estagiária da carreira de pessoal técnico superior
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração de 12 de Fevereiro de 2008:
 
-Estela Renata Mouta Ferreira, assistente administrativo da carreira de assistente administrativo do quadro de pessoal deste Hospital - nomeada em comissão de serviço, precedendo concurso, na categoria de estagiária, escalão 1, índice 321, da carreira de pessoal técnico superior, com efeitos à data da aceitação de nomeação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], assistente administrativo da carreira de assistente administrativo do quadro de pessoal deste Hospital - nomeada em comissão de serviço, precedendo concurso, na categoria de estagiária, escalão 1, índice 321, da carreira de pessoal técnico superior, com efeitos à data da aceitação de nomeação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas).
 
 18 de Fevereiro de 2008. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

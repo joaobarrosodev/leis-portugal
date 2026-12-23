@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -177,7 +179,7 @@ O prémio instituído pelo presente regulamento tem como finalidade reconhecer o
 
 3 - A Junta de Freguesia poderá solicitar outros documentos que considere necessários e/ou convenientes à análise da candidatura, assim como o envio dos documentos originais, quando a candidatura seja submetida por correio eletrónico.
 
-4 - A candidatura é apresentada pessoalmente na Junta de Freguesia ou remetida, por correio eletrónico, para: freguesiadesaojorge@gmail.com.
+4 - A candidatura é apresentada pessoalmente na Junta de Freguesia ou remetida, por correio eletrónico, para: [número].
 
 ###### Artigo 7.º — Direitos da Junta de Freguesia
 

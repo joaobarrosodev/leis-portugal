@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ validation:
 
 Deliberação n.º 2161/2004 - AP. - Por deliberação do conselho de administração de 14 de Julho de 2004 e ratificação de 16 de Setembro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso de subdelegação de competências:
 
-Ana Augusta Sousa, Ana Paula Henriques Santos Duarte, Celina Vitória Sicato, Celso Gonçalves Cardoso, Custódia Maria Cavaco Amaro Roberto, David Diogo Nogueira Barbosa, Diana Carla Gomes Alves, Domingos Teodoro Silvestre, Esmeralda Ventura Pratas, Gracinda Conceição Capelo Sousa Dias, Irina Maria Amarelinho Pereira, João Nuno Alves Silva, José Henrique Careto Lopes, Lênia Conceição Rosado Bugalho, Liliana Sofia Reis Cunha, Lizete Gomes Ferreira Marques Vieira, Lucinda Carmo Viegas Iria Freitas, Luís Miguel Major Silva, Manuel Santos Mascarenhas Rico, Maria Elisabete Gonçalves Alves Silva, Maria Helena Magalhães Carvalho, Maria Ivone Bártolo Ribeiro, Maria Lurdes Garção Madeira Guimarães, Maria Natália Oliveira Pereira, Paulo Fernando Almeida Cunha, Pedro Alexandre Vital Tavares Monteiro, Pedro Miguel Matos Paulo, Ricardo Jorge Barbosa Camelo, Rute Rocha Brito Kjolner Worm, Sandra Cristina Costa Correia, Sara Conceição Santos, Sérgio Alexandre Beira, Sílvia Fátima Araújo Monteiro, Sónia Alexandra Ferreira Alves, Suzana André e Vanessa Lúcia Leal Mata - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único e igual período, com início em 14 de Julho de 2004, para exercerem as funções correspondentes à categoria de auxiliar de acção médica da carreira de pessoal dos serviços gerais. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único e igual período, com início em 14 de Julho de 2004, para exercerem as funções correspondentes à categoria de auxiliar de acção médica da carreira de pessoal dos serviços gerais. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Outubro de 2004. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

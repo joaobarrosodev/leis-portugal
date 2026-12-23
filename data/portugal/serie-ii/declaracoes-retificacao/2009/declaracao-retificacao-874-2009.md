@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Onde se lê:
 
 ...
 
-Patrícia Isabel Mota Carvalho - 13,645
+[nome] - 13,645
 
 ...
 
@@ -104,7 +106,7 @@ Centro de Saúde de Braga II
 
 ...
 
-Patrícia Isabel Mota Carvalho - 13,645
+[nome] - 13,645
 
 ...
 
@@ -112,7 +114,7 @@ Centro de Saúde de Famalicão II
 
 ...
 
-Patrícia Isabel Mota Carvalho - 13,645
+[nome] - 13,645
 
 ...
 
@@ -120,7 +122,7 @@ Centro de Saúde de Vizela
 
 ...
 
-Patrícia Isabel Mota Carvalho - 13,645"
+[nome] - 13,645"
 
 Deve ler-se:
 
@@ -128,7 +130,7 @@ Deve ler-se:
 
 ...
 
-Patrícia Isabel Mota Carvalho de Brito - 13,645
+[nome] - 13,645
 
 ...
 
@@ -136,7 +138,7 @@ Centro de Saúde de Braga II
 
 ...
 
-Patrícia Isabel Mota Carvalho de Brito - 13,645
+[nome] - 13,645
 
 ...
 
@@ -148,7 +150,7 @@ Centro de Saúde de Famalicão II
 
 ...
 
-Patrícia Isabel Mota Carvalho de Brito - 13,645
+[nome] - 13,645
 
 ...
 
@@ -156,6 +158,6 @@ Centro de Saúde de Vizela
 
 ...
 
-Patrícia Isabel Mota Carvalho de Brito - 13,645"
+[nome] - 13,645"
 
 16 de Março de 2009. - O Coordenador, José Agostinho Dias de Castro e Freitas.

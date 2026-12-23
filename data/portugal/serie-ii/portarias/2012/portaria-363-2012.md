@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,109 +114,109 @@ Tenente:
 
 JUR
 
-ALF JUR 135300 E António Manuel Carreira Paixão - DJFA
+ALF JUR [número] E [nome] - DJFA
 
 RHL-OFI
 
-ALF RHL-OFI 135293 J, Tiago Alexandre Cunha dos Santos - CRFA
+ALF RHL-OFI [número] J, [nome] - CRFA
 
-ALF RHL-OFI 135298 K, Pedro Miguel Flamino Moleiro - HFA
+ALF RHL-OFI [número] K, [nome] - HFA
 
-ALF RHL-OFI 135292 L, Ana Rita dos Santos Costa - CMA
+ALF RHL-OFI [número] L, [nome] - CMA
 
-ALF RHL-OFI 135291 B, Eduardo Manuel de Matos Gonçalves - AM1
+ALF RHL-OFI [número] B, [nome] - AM1
 
-ALF RHL-OFI 135290 D, Sandra da Igreja Torrado Pires - DINST
+ALF RHL-OFI [número] D, [nome] - DINST
 
-ALF RHL-OFI 135065 L, Inês Margarida dos Santos Ferreira - CFMTFA
+ALF RHL-OFI [número] L, [nome] - CFMTFA
 
-ALF RHL-OFI 135294 G, Ana Rita Martins Alves Bragadesto Lopes - CRFA
+ALF RHL-OFI [número] G, [nome] - CRFA
 
 TINF
 
-ALF TINF 135269 F, Miguel Loureiro Weigel Stella - DCSI
+ALF TINF [número] F, [nome] - DCSI
 
-ALF TINF 135281 E, António de Andrade Justino Madeira - DCSI
+ALF TINF [número] E, [nome] - DCSI
 
-ALF TINF 135109 F, Carlos Eduardo Cunha Chaves - ESSM
+ALF TINF [número] F, [nome] - ESSM
 
 TOCC
 
-ALF TOCC 135108 H, Maria Leonor Prazeres Lopes - CA
+ALF TOCC [número] H, [nome] - CA
 
-ALF TOCC 135107 K, Alcino Nuno Correia da Silva - AM1
+ALF TOCC [número] K, [nome] - AM1
 
 TOMET
 
-ALF TOMET 135101 L, Bruno Miguel de Cardoso Assunção - CA
+ALF TOMET [número] L, [nome] - CA
 
-ALF TOMET 135103 G, Tiago Miguel Vital dos Santos - CA
+ALF TOMET [número] G, [nome] - CA
 
-ALF TOMET 135102 J, Sónia Isabel de Cardoso Assunção - CA
+ALF TOMET [número] J, [nome] - CA
 
 TOCART
 
-ALF TOCART 135278 E, Hélio Ramos Cruz - BA5
+ALF TOCART [número] E, [nome] - BA5
 
-ALF TOCART 135272 F, Ricardo Daniel Sousa Santos - AM1
+ALF TOCART [número] F, [nome] - AM1
 
-ALF TOCART 135275 L, Mónica Patrícia Baião Lopes - BA11
+ALF TOCART [número] L, [nome] - BA11
 
-ALF TOCART 135273 D, Nuno Ricardo de Oliveira dos Santos Assunção - BA6
+ALF TOCART [número] D, [nome] - BA6
 
-ALF TOCART 135271 H, Mafalda Sofia Santos Monteiro - BA1
+ALF TOCART [número] H, [nome] - BA1
 
-ALF TOCART 135183 E, Henrique Manuel da Graça Pedro - CA
+ALF TOCART [número] E, [nome] - CA
 
-ALF TOCART 135106 A, Mariana Andreia Lopes Ferreira da Silva - BA1
+ALF TOCART [número] A, [nome] - BA1
 
 TODCI
 
-ALF TODCI 135282 C, Pedro Miguel Pereira Tavares - CA
+ALF TODCI [número] C, [nome] - CA
 
-ALF TODCI 135274 B, Pedro Miguel Campos Couto - CA
+ALF TODCI [número] B, [nome] - CA
 
-ALF TODCI 134009 D, António Moisés dos Santos Freire - CA
+ALF TODCI [número] D, [nome] - CA
 
-ALF TODCI 135105 C, Francisco Luís Carvalho Ferreira - CA
+ALF TODCI [número] C, [nome] - CA
 
 TPAA
 
-ALF TPAA 135098 G, Ricardo Monteiro Carvalho Santos - AM1
+ALF TPAA [número] G, [nome] - AM1
 
-ALF TPAA 135097 J, João Nuno Amaro de Bettencourt Calado - AFA
+ALF TPAA [número] J, [nome] - AFA
 
-ALF TPAA 135178 J, João Carlos Oliveira Silva - BALUM
+ALF TPAA [número] J, [nome] - BALUM
 
-ALF TPAA 135297 A, Pedro Miguel Barroso Monteiro - EMGFA
+ALF TPAA [número] A, [nome] - EMGFA
 
-ALF TPAA 135182 G, Patricia Lopes Rocha Barata - AT1
+ALF TPAA [número] G, [nome] - AT1
 
-ALF TPAA 135042 A, Ana Célia Rodrigues de Jesus - CPESFA
+ALF TPAA [número] A, [nome] - CPESFA
 
-ALF TPAA 135296 C, Luís Miguel Brás Pimentel - CT
+ALF TPAA [número] C, [nome] - CT
 
-ALF TPAA 135284 K, José Gonçalo Sampaio Peres - SAF
+ALF TPAA [número] K, [nome] - SAF
 
-ALF TPAA 135081 B, Ana Raquel Rato Borracha - BALUM
+ALF TPAA [número] B, [nome] - BALUM
 
-ALF TPAA 135096 L, Nuno Miguel Santos Pereira - SDFA
+ALF TPAA [número] L, [nome] - SDFA
 
-ALF TPAA 135301 C, Juliana da Conceição Gonçalves Faria - AFA
+ALF TPAA [número] C, [nome] - AFA
 
-ALF TPAA 135304 H, Ângela Mónica de Sousa Gonçalves - BA5
+ALF TPAA [número] H, [nome] - BA5
 
-ALF TPAA 135303 K, Inês Alexandra Carvalho da Silva - MUSAR
+ALF TPAA [número] K, [nome] - MUSAR
 
 PA-OFI
 
-ALF PA-OFI 134435 J, Miguel Alexandre Valente Meireles da Silva - CFMTFA
+ALF PA-OFI [número] J, [nome] - CFMTFA
 
-ALF PA-OFI 135186 K, Filipe Joaquim Trindade Veiga - CT
+ALF PA-OFI [número] K, [nome] - CT
 
-ALF PA-OFI 135111 H, Daniel Filipe dos Santos Correia - AT1
+ALF PA-OFI [número] H, [nome] - AT1
 
-ALF PA-OFI 135112 F, Etel Sofia Piçarra de Castro Ribeiro de Matos - BA6
+ALF PA-OFI [número] F, [nome] - BA6
 
 Contam a antiguidade desde 07 de julho de 2012.
 
@@ -222,6 +224,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-30 de julho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Interino, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+30 de julho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Interino, [nome], MGEN/PILAV.
 
 206296985

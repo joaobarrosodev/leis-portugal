@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16167-1957-653302
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16167-1957-653302
+  content_url: https://files.diariodarepublica.pt/1s/1957/02/03400/01020102.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:08:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa6d30eb45577715eca7b8b1415ac962865b857981ebe3b84148eaba9b0097a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:08:09Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16167
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/03400/01020102.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/03400/01020102.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1.º Nos termos da alinea e) do artigo 3.º do Decreto n.º 35 T70, de 29 de Julho de 1946, com a nova redacção que lhe foi dada pelo artigo 4.º do Decreto n.º 40712, de 1 de Agosto de 1950, conjugado com o artigo 6.º do mesmo Decreto n.º 35 770, abrir um crédito especial de 1:700.000$. destinado a reforçar a verba do capítulo 10.º, artigo 1450.º, n.º 4), alínea b) «Encargos gevais — Diversas despesas — Despesas eventuais — Não especificadas — Na província — Governo-Geral», da tabela de despesa ordinária do orçamento geral de 1956 da província de Moçambique, tomando como contrapartida o excesso de cobrança da verba do capítulo 2.º, artigo 12.º, alínea a) «Impostos indirectos — Direitos de importação — Mercadorias nacionais ou nacionalizadas», do orçamento de receita do referido orçamento geral.
+
+2.º Nos termos do artigo 13.º do Decreto n.º 35 TTO, de 29 de Julho de 1946, abrir em Angola um crédido especial de 25.500$ para pagamento dos salários, relativos ao ano de 1955, devidos a vinte e seis professores do ensino rudimentar, tomando como contrapartida igual importância da verba do capítulo 10.º, artigo 1243.º «Encargos gerais — Saldo orçamental», da tabela de despesa ordinária do orçamento geral de 1956 daquela província ultramarina.
+
+Ministério do Ultramar, 12 de Fevereiro de 1957. — Pelo Ministro do Ultramar, Carlos Arus Abecasis, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de Angola e Moçambique. — Carlos Abecasis.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:874082355:por
 title: Regulamento n.º 816/2024
 short_title: null
-summary: Aprova o Regulamento de Acesso às Praias da Dona Ana e do Camilo.
+summary: Aprova o Regulamento de Acesso às Praias da [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 Sandra Maria Almada de Oliveira, vereadora da Câmara Municipal de Lagos:
 
-A Assembleia Municipal de Lagos, na sua Sessão Extraordinária de julho/2024, realizada no dia 19/07/2024, sob proposta da Câmara Municipal tomada em reunião de 3 de abril de 2024 (Deliberação n.º 91/2024), aprovou o Regulamento de Acesso às Praias da Dona Ana e do Camilo, em anexo ao presente edital.
+A Assembleia Municipal de Lagos, na sua Sessão Extraordinária de julho/2024, realizada no dia 19/07/2024, sob proposta da Câmara Municipal tomada em reunião de 3 de abril de 2024 (Deliberação n.º 91/2024), aprovou o Regulamento de Acesso às Praias da [nome], em anexo ao presente edital.
 
 O referido regulamento entra em vigor quinze dias após a sua publicação na 2.ª série do Diário da República.
 
@@ -118,7 +120,7 @@ E para geral conhecimento, se publica o presente e outros de igual teor, que vã
 
 23 de julho de 2024. - A Vereadora, Sandra Maria Almada de Oliveira.
 
-Regulamento de Acesso às Praias da Dona Ana e do Camilo
+Regulamento de Acesso às Praias da [nome]
 
 Nota justificativa
 
@@ -128,11 +130,11 @@ Esta linha de costa constitui um dos setores do território em que a gestão com
 
 Torna-se, assim, fulcral definir regras que permitam harmonizar os diversos usos e atividades, com a salvaguarda do meio e o bem-estar dos utilizadores das praias. De acordo com o [Decreto-Lei n.º 97/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2018-117128623), de 27 de novembro, compete aos órgãos municipais do Município de Lagos a gestão das praias marítimas, fluviais e lacustres integradas no domínio público hídrico do Estado, ao abrigo do artigo 19.º da [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877), de 16 de agosto.
 
-Ladeadas por arribas altas e íngremes, o acesso ao areal das zonas balneares - Praia da Dona Ana e Praia do Camilo efetua-se, exclusivamente, através das escadarias particularmente extensas, e de configuração sinuosa acentuada. A sua largura permite unicamente o cruzamento, em condições de segurança, de utentes que não transportem consigo equipamentos volumosos.
+Ladeadas por arribas altas e íngremes, o acesso ao areal das zonas balneares - [nome] efetua-se, exclusivamente, através das escadarias particularmente extensas, e de configuração sinuosa acentuada. A sua largura permite unicamente o cruzamento, em condições de segurança, de utentes que não transportem consigo equipamentos volumosos.
 
-A aprovação do presente regulamento visa, estabelecer um conjunto de regras, por forma a garantir que o acesso às praias da Dona Ana e Camilo, ambas praias balneares e praias de banhos, do concelho de Lagos, se efetua com as devidas condições de segurança, salvaguardado os seus utentes.
+A aprovação do presente regulamento visa, estabelecer um conjunto de regras, por forma a garantir que o acesso às praias da [nome], ambas praias balneares e praias de banhos, do concelho de Lagos, se efetua com as devidas condições de segurança, salvaguardado os seus utentes.
 
-Pela deliberação n.º 165/2023, tomada na reunião de Câmara de 17 de maio foi aprovado dar início ao procedimento de elaboração do “Regulamento de Acesso às Praias da Dona Ana e do Camilo”, nos termos previstos no artigo 98.º do Código de Procedimento Administrativo (CPA) e aprovar o projeto de Regulamento e submetê-lo a consulta pública, nos termos do artigo 101.º do CPA, tendo a versão final sido aprovada pela Assembleia Municipal de Lagos na sua Sessão Extraordinária de julho/2024 realizada no dia 19 de julho de 2024.
+Pela deliberação n.º 165/2023, tomada na reunião de Câmara de 17 de maio foi aprovado dar início ao procedimento de elaboração do “Regulamento de Acesso às Praias da [nome]”, nos termos previstos no artigo 98.º do Código de Procedimento Administrativo (CPA) e aprovar o projeto de Regulamento e submetê-lo a consulta pública, nos termos do artigo 101.º do CPA, tendo a versão final sido aprovada pela Assembleia Municipal de Lagos na sua Sessão Extraordinária de julho/2024 realizada no dia 19 de julho de 2024.
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
@@ -152,11 +154,11 @@ e) [Decreto-Lei n.º 97/2018](https://diariodarepublica.pt/dr/detalhe/decreto-le
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento define as regras de acesso à praia da Dona Ana e praia do Camilo, ambas praias balneares, classificadas como praias de banhos, do Município de Lagos.
+O presente regulamento define as regras de acesso à praia da [nome] e praia do Camilo, ambas praias balneares, classificadas como praias de banhos, do Município de Lagos.
 
 ###### Artigo 3.º — Âmbito de Aplicação
 
-O disposto neste regulamento abrange os acessos, efetuados pelas escadarias existentes, às zonas balneares existentes nas praias da Dona Ana e do Camilo, do Concelho de Lagos.
+O disposto neste regulamento abrange os acessos, efetuados pelas escadarias existentes, às zonas balneares existentes nas praias da [nome], do Concelho de Lagos.
 
 ###### Artigo 4.º — Definições
 
@@ -182,13 +184,13 @@ e) "Uso balnear" - Conjunto de funções e atividades destinada ao recreio físi
 
 ###### Artigo 6.º — Considerações gerais de acessibilidade
 
-1 - O acesso às praias “Dona Ana” e “Camilo” é realizada através das escadarias existentes, devendo a sua utilização ocorrer de forma a garantir as condições de segurança e conforto dos seus utentes.
+1 - O acesso às praias “[nome]” e “[nome]” é realizada através das escadarias existentes, devendo a sua utilização ocorrer de forma a garantir as condições de segurança e conforto dos seus utentes.
 
 2 - As escadarias poderão ser utilizadas pelos utentes, para uso balnear, sem qualquer restrição.
 
 3 - Os utentes das escadarias deverão abster-se de adotar comportamentos suscetíveis de causar danos na infraestrutura e de colocar em risco a segurança dos demais utentes.
 
-4 - A utilização das escadarias de acesso às praias da Dona Ana e do Camilo pelos utentes praticantes de atividades náuticas desportivas com equipamento fica condicionada ao disposto no artigo seguinte.
+4 - A utilização das escadarias de acesso às praias da [nome] pelos utentes praticantes de atividades náuticas desportivas com equipamento fica condicionada ao disposto no artigo seguinte.
 
 5 - A Assembleia Municipal pode, mediante proposta da Câmara Municipal devidamente fundamentada, aprovar outras normas de utilização destinadas a salvaguardar a segurança dos utentes, devendo as mesmas ser devidamente publicitadas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Declaração n.º 47/2001 (2.ª série)
 
-Declaração n.º 47/2001 (2.ª série). - Torna-se público que esta Direcção-Geral registou em 9 de Janeiro de 2001, com o n.º 03.11.07.00/OE-01-PD, uma alteração ao Plano Director Municipal de Loures, ratificado pela [Resolução do Conselho de Ministros n.º 54/94](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/54-1994-298575), publicada no Diário da República, 1.ª série-B, n.º 161, de 14 de Julho de 1994, objecto de alterações de pormenor constantes da declaração n.º 116/99, publicada no Diário da República, 2.ª série, n.º 96, de 14 de Abril de 1999, e da declaração n.º 168/99, publicado no Diário da República, 2.ª série, n.º 140, de 18 de Junho de 1999.
+Declaração n.º 47/2001 (2.ª série). - Torna-se público que esta Direcção-Geral registou em 9 de Janeiro de 2001, com o n.º 03.11.07.00/[número], uma alteração ao Plano Director Municipal de Loures, ratificado pela [Resolução do Conselho de Ministros n.º 54/94](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/54-1994-298575), publicada no Diário da República, 1.ª série-B, n.º 161, de 14 de Julho de 1994, objecto de alterações de pormenor constantes da declaração n.º 116/99, publicada no Diário da República, 2.ª série, n.º 96, de 14 de Abril de 1999, e da declaração n.º 168/99, publicado no Diário da República, 2.ª série, n.º 140, de 18 de Junho de 1999.
 
 Trata-se de uma alteração sujeita a regime simplificado, que incidiu apenas sobre a planta de ordenamento do plano, publicando-se em anexo a esta declaração, nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a deliberação da Assembleia Municipal de Loures de 20 de Julho de 2000, que aprovou esta alteração, bem como a planta de ordenamento alterada.
 

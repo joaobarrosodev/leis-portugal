@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:894162:por
 title: Deliberação n.º 2156/2010
 short_title: null
-summary: Nomeação em regime de substituição do licenciado Luís Alberto Guerreiro Mendes no cargo de chefe do Departamento
-  de Apoio ao Utilizador da DSSI
+summary: Nomeação em regime de substituição do licenciado [nome] no cargo de chefe do Departamento de Apoio ao Utilizador
+  da DSSI
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,64 +111,14 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerada a vacatura do lugar de Chefe do Departamento de Apoio ao Utilizador da Direcção de Serviços de Sistemas de Informação, unidade orgânica de nível II, a partir de 31 de Outubro de 2010 e prevendo-se que persiste para além dos sessenta dias, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I. P., (IMTT,IP), no desenvolvimento da qual foram aprovados pela Portaria n.º 545/2007, de 30 de Abril os Estatutos que determinam a sua organização interna, e nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010 e com os artigos 1.º a 8.º do Regulamento que aprova o Regime Retributivo do IMTT,I. P., deliberou, em 20 de Outubro de 2010, nomear o licenciado Luís Alberto Guerreiro Mendes, para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
+Considerada a vacatura do lugar de Chefe do Departamento de Apoio ao Utilizador da Direcção de Serviços de Sistemas de Informação, unidade orgânica de nível II, a partir de 31 de Outubro de 2010 e prevendo-se que persiste para além dos sessenta dias, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I. P., (IMTT,IP), no desenvolvimento da qual foram aprovados pela Portaria n.º 545/2007, de 30 de Abril os Estatutos que determinam a sua organização interna, e nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010 e com os artigos 1.º a 8.º do Regulamento que aprova o Regime Retributivo do IMTT,I. P., deliberou, em 20 de Outubro de 2010, nomear o licenciado [nome], para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
 
 A presente nomeação produz efeitos a partir de 1 de Novembro de 2010.
 
-Lisboa, 11 de Novembro de 2010. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
+Lisboa, 11 de Novembro de 2010. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
 
 Nota Curricular
 
-I - Dados pessoais
-
-Nome: Luís Alberto Guerreiro Mendes
-
-Data de nascimento: 21 de Dezembro de 1949
-
-II - Formação Académica
-
-Bacharelato em Contabilidade e Administração pelo Instituto Superior de Contabilidade e Administração de Lisboa;
-
-Estudos Superiores Especializados em Controlo Financeiro;
-
-Programa Avançado de Gestão para Executivos pela Universidade Católica Portuguesa;
-
-Especialização Profissional em Eng.ª Informática - Gestão de Projectos Informáticos pelo Instituto Superior Técnico.
-
-III - Experiência Profissional
-
-1) No Instituto da Mobilidade e dos Transportes Terrestres
-
-Chefe do Departamento de Apoio ao Utilizador da Direcção de Serviços e Sistemas de Informação.
-
-2) Na Direcção-Geral de Viação (1995/2007)
-
-Assessoria, na Direcção de Serviços de Informática, em acções decorrentes da definição das linhas de orientação estratégica com incidência em áreas de intervenção informática, quer no âmbito de programas que envolvam acções de suporte à tomada de decisão, quer em matérias relacionadas com o desenvolvimento e com a contratação de sistemas de informação, nos domínios condutor, veículo e segurança rodoviária.
-
-3) No Departamento de Prospectiva e Planeamento (1990/94)
-
-Concepção e desenvolvimento informático do projecto pluridisciplinar "Especialização Produtiva Portuguesa" que, visou caracterizar a evolução da especialização da economia portuguesa na década de 80 e identificar as tendências de evolução a médio prazo.
-
-Assessoria e definição de soluções informáticas no âmbito dos projectos: Investimento e Transformação da Estrutura Espacial da Economia Portuguesa; Análise dos Recursos Humanos; Consumo Privado em Portugal; Base de Dados Económico-Social.
-
-4) No Instituto Nacional de Estatística (1970/90)
-
-Chefe de Divisão de projectos informáticos de âmbito estatístico nas áreas da indústria, demografia, agrícola e transportes rodoviários.
-
-Chefe de Divisão de Programação e Manutenção de aplicações informáticas.
-
-Responsável pela concepção e desenvolvimento de sistemas de informação em projectos no contexto de inquéritos estatísticos.
-
-Participou em missões no âmbito de projectos informáticos de suporte ao recenseamento agrícola de 1980.
-
-5) Noutras entidades
-
-Responsável pela concepção e desenvolvimento informático de projecto sobre consumo de energia no âmbito de inquéritos lançados pelo Ministério da Indústria.
-
-Membro do grupo executivo criado na Direcção-Geral de Energia, para o estudo, acompanhamento e publicação de informação sobre a análise dos factores que influenciam o consumo de energia no sector doméstico.
-
-Integrou equipas de projecto de âmbito estatístico para o Eurostat quando da integração de Portugal na Comunidade Europeia.
-
-Integrou comissões de análise de propostas para aquisição de equipamentos informáticos.
+[…]
 
 203951572

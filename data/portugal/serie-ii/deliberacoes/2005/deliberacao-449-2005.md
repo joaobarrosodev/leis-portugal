@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 449/2005. - Por deliberação do conselho de administração de 23 de Fevereiro de 2004, foram homologadas as classificações finais do exame final de saída de internato complementar de pediatria médica das médicas abaixo mencionadas, nos termos da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, conferindo-lhes o grau de assistente na referida área:
 
-Dr.ª Alzira Glória Sarmento - 19,3 valores;
+Dr.ª [nome] - 19,3 valores;
 
-Dr.ª Maria Ana Gonzalez Castillo Campos - 19 valores;
+Dr.ª [nome] - 19 valores;
 
-Dr.ª Sandra Manuela Silva Mesquita - 19,2 valores.
+Dr.ª [nome] - 19,2 valores.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

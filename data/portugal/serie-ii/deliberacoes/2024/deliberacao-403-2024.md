@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ A Unidade Agroalimentar e Licenciamentos, integra a Divisão Agroalimentar e Des
 
 As atribuições e competências prosseguidas por esta Unidade, resultaram do processo de integração da Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo, na CCDR Lisboa e Vale do Tejo, I. P. e da efetiva assunção das atribuições e competências daquela Direção Regional por este Instituto no dia 1 de março de 2024, pelo que importa dotar a mencionada divisão com o necessário e adequado dirigente intermédio de 2.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Eufémia Maria Ramalho Condeixa Capucho, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão Agroalimentar e Desenvolvimento Rural, da Unidade Agroalimentar e Licenciamentos, deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão Agroalimentar e Desenvolvimento Rural, da Unidade Agroalimentar e Licenciamentos, deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão Agroalimentar e Desenvolvimento Rural, da Unidade Agroalimentar e Licenciamentos, depois de ponderado o curriculum e desempenho da Licenciada em Engenharia Alimentar e Bacharel em Tecnologia das Indústrias Agroalimentares, Eufémia Maria Ramalho Condeixa Capucho, o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão Agroalimentar e Desenvolvimento Rural, da Unidade Agroalimentar e Licenciamentos, depois de ponderado o curriculum e desempenho da Licenciada em Engenharia Alimentar e Bacharel em Tecnologia das Indústrias Agroalimentares, [nome], o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, produzindo efeitos a 1 de março de 2024.
 
@@ -127,104 +129,6 @@ A nota curricular consta em anexo.
 
 Nota curricular
 
-Eufémia Maria Ramalho Condeixa Capucho.
-
-Data de Nascimento: 04 de janeiro de 1968.
-
-Formação Académica:
-
-Licenciatura em Engenharia Alimentar, 2008.
-
-Bacharelato em Tecnologia das Indústrias Agro-Alimentares, 1993.
-
-Experiência Profissional:
-
-Janeiro de 2022 até à data - Chefe da Divisão de Agricultura, Alimentação e Território com responsabilidades no:
-
-1 - Planeamento, acompanhamento, coordenação e definição de objetivos no âmbito do Siadap;
-
-2 - Garantir a execução das medidas de política agrícola, alimentar, ambiental e territorial;
-
-3 - Assegurar a aplicação das medidas de política no âmbito da Organização Comum dos Mercados, designadamente quanto ao potencial vitícola e outras medidas apoiadas por fundos comunitários, e ainda as relacionadas com os benefícios fiscais, designadamente quanto ao Gasóleo Colorido e Marcado;
-
-4 - Assegurar a emissão de autorização do arranque e corte raso de oliveiras;
-
-5 - Executar as ações definidas nos planos oficiais de controlo, no âmbito da sanidade vegetal e da segurança alimentar de géneros alimentícios de origem não animal, respetivamente, na produção e circulação dos materiais de multiplicação de plantas, e nas agroindústrias;
-
-6 - Desenvolver as ações necessárias ao controlo do registo fitossanitário e licenciamento de produtores e fornecedores de materiais de multiplicação de plantas, e à emissão de passaportes fitossanitários;
-
-7 - Executar as ações relativas à certificação de sementes;
-
-8 - Gerir os processos e ações que se relacionam com os organismos geneticamente modificados;
-
-9 - Assegurar a realização de vistorias, arbitragens e peritagens e emissão de pareceres ou relatórios, em matéria agrícola, alimentar, ambiental e territorial;
-
-10 - Assegurar o apoio técnico e administrativo à Entidade Regional da Reserva Agrícola de Lisboa e Vale do Tejo.
-
-Setembro 2021 a 31 dezembro de 2021 - Chefe da Divisão de Agricultura, Alimentação e Desenvolvimento Rural na DRAPLVT; com responsabilidades no:
-
-1 - Planeamento, acompanhamento, coordenação e definição de objetivos no âmbito do Siadap;
-
-2 - Garantir a execução das medidas de política agrícola, alimentar e de desenvolvimento rural, sob a coordenação dos serviços e organismos centrais competentes em razão da matéria, designadamente no âmbito das organizações comuns de mercado, outras medidas apoiadas por fundos comunitários e medidas relacionadas com benefícios fiscais (Gasóleo Colorido e Marcado (GCM) e Gestão do Potencial Vitícola)
-
-3 - Executar as ações definidas nos planos oficiais de controlo, no âmbito da segurança alimentar de géneros alimentícios de origem não animal na produção e nas agroindústrias, em articulação com os serviços e organismos centrais competentes em razão de matéria
-
-4 - Promover, apoiar e prestar apoio técnico aos setores produtivos regionais, em articulação com outras entidades (Olival: [Decreto-Lei n.º 120/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1986-226977) de 28 de maio; Pedidos de arranque de Olival e Visita e Emissão de pareceres no que respeita aos vários setores de atividade agrícola).
-
-5 - Coordenar e assegurar a recolha, análise e tratamento da informação estatística regional, no quadro do sistema estatístico nacional e dos sistemas de informação agrária, em articulação dos serviços e organismos centrais competentes em razão da matéria (RICA, SIMA, ECPC, QPV, VPP).
-
-Setembro 2018 a 31 de agosto de 2021 - Chefe da Divisão de Fitossanidade e da Certificação na DRAPLVT, com responsabilidades no planeamento, acompanhamento, coordenação e definição de objetivos no âmbito do Siadap;
-
-Assegurar a execução das ações definidas nos planos oficiais de controlo, no âmbito da Sanidade vegetal e da qualidade e segurança alimentar de géneros alimentícios de origem não animal na importação e exportação, em articulação com os serviços e organismos centrais competentes em razão da matéria.
-
-Junho 2017 a agosto 2018 - Chefe da Divisão de Fitossanidade e da Certificação em regime de substituição na DRAPLVT, com responsabilidades no planeamento, acompanhamento, coordenação e definição de objetivos no âmbito do Siadap, nas seguintes áreas: Certificação e controlo da qualidade alimentar de produtos de Origem não animal; Inspeção fitossanitária de produtos vegetais na importação, exportação e em circulação e autorização da emissão de passaportes fitossanitários; Prospeção e Zonagem de organismos prejudiciais às plantas e considerados de quarentena, bem como na execução de ações de controlo e erradicação dos mesmos; Emissão de pareceres e realização de inspeções fitossanitárias aos processos de registo fitossanitário/licenciamento dos operadores de materiais de propagação de plantas; Certificação de materiais de multiplicação vegetativa e sementes; Controlo das ajudas às retiradas das frutas e hortícolas para distribuição gratuita.
-
-Abril de 2010 até junho 2017 - Técnica Superior na Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo (DRAPLVT), na Divisão de Fitossanidade e Certificação (DFC), desenvolvendo atividades na certificação da qualidade alimentar de produtos de origem não animal na importação e exportação, Controlo a Ajudas Comunitárias e Outras Medidas de Politica: Ajudas à transformação e Controlo de qualidade da transformação de tomate, execução do Plano de Controlo das Agroindústrias (PCAI), Plano de Controlo da Produção Primária - PCPP (área dos rebentos),Plano Nacional de Controlo dos Materiais em Contacto com os géneros alimentícios (PCMC); Plano de Controlo da Alimentação Especial (PCAE).
-
-Formação Profissional:
-
-BTSF-Training Course on Food hygiene at primary production - Plant products de 23-10-2023 a 27-10-2023 Budapest.
-
-BTSF - Sustainable Use of Pesticides with special focus on Integrated Pest Management (vegetable crops), 2023-june-26-29 Berlin, Germany
-
-Sustainable Use of Pesticides with a focus on Integrated Pest Management (Apple trees) 16-19 de outubro de 2023 Cracóvia, Polónia.
-
-BTSF new EU plant health regime 19 to 23 september 2022_Estónia-Tallinn
-
-O Processo da Contraordenação 11 de maio de 2022
-
-Curso Programa de Formação em Gestão Pública (FORGEP) 2021;
-
-Curso de Inspetores Fitossanitários - janeiro a junho de 2021;
-
-International Workshop: Mycotoxins in Food and Feed - 1 de junho de 2021;
-
-Webinar: Biological Control Conference - 28 abril 2021;
-
-Webinar sobre técnicas de pulverização em cereais- 21 de abril de 2021;
-
-BTSF Training Course on Food Contact Materials - (Valência, Espanha, 21 -24 de janeiro de 2020).
-
-Atualização de conhecimentos para técnicos de materiais vitícolas - Controlo Documental e Carregamento de Inspeções - DGAV, 18 -04 -2018;
-
-Xylella fastidiosa - Santarém, DGAV - 05-04 -2018;
-
-Alegações Nutricionais e de saúde - DGAV, Tapada da Ajuda, 26 -01 -2017;
-
-BTSF e-learning: Princípios das Auditorias de Análise de Perigos e Pontos Críticos de Controlo 9h - 20 de julho a 26 de setembro de 2016;
-
-BTSF e-learning: Regras Gerais de Controlo dos Materiais em Contacto (FCM) -6h - 27de julho a 28 de setembro de 2016;
-
-Webinar - Exportação de Produtos Alimentares e Materiais e Objetos destinados a entrar em Contacto com Alimentos;
-
-PCAI - Elaboração de relatórios. Abordagem da DGAV-DRAPLVT, Santarém 2016;
-
-Seminário Certificar para exportar -Valorização da origem Portugal - DRAPLVT - DGV - Portugal Fresh, Santarém, ESAS, 28 -06 -2016;
-
-PCAI - Regulamento (CE) n.º 2073/2005 - DGAV, Oeiras, 21 -06 -2016;
-
-Aditivos, Aromas e Enzimas - Formação prática - DRAPLVT, Santarém, 2016;
-
-Rotulagem - Regulamento (EU) n.º 1169/2011 de 25 de outubro - DRAPLVT, Santarém, 2016.
+[…]
 
 317481472

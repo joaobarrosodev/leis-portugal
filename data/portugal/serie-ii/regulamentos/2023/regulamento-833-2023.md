@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Preâmbulo
 
 A Junta de Freguesia de Alcáçovas, reconhece o seu dever de demonstrar a gratidão e o apreço institucionais aos cidadãos e/ou entidades coletivas (com ou sem fins lucrativos) que, tenham contribuído para o desenvolvimento e dignificação da respetiva comunidade.
 
-Adriano Ayres Trigo de Sousa, Médico, natural de São Jorge de Arroios (Lisboa), nasceu a 23-07-1905 e faleceu a 05-05-1987. Colocado como Médico em Alcáçovas com 24 anos de idade, fez dela a sua terra adotiva e aí morreu. Exerceu clínica durante 30 anos, acorrendo a todos mesmo a latas horas da noite, sem nunca se recusar. A pé ou montado na sua velha égua Violeta, atravessava ribeiras e vales e percorria grandes distâncias sem cobrar honorários e pagando às vezes do seu bolso os medicamentos que receitava. Por isso lhe chamavam o «pai dos pobres».
+[nome], Médico, natural de São Jorge de Arroios (Lisboa), nasceu a 23-07-1905 e faleceu a 05-05-1987. Colocado como Médico em Alcáçovas com 24 anos de idade, fez dela a sua terra adotiva e aí morreu. Exerceu clínica durante 30 anos, acorrendo a todos mesmo a latas horas da noite, sem nunca se recusar. A pé ou montado na sua velha égua Violeta, atravessava ribeiras e vales e percorria grandes distâncias sem cobrar honorários e pagando às vezes do seu bolso os medicamentos que receitava. Por isso lhe chamavam o «pai dos pobres».
 
 Com objetivo de enobrecer e clarificar a atribuição de condecorações, reconhece a Junta de Freguesia de Alcáçovas a necessidade de estabelecer, objetivamente, um regulamento que defina as regras e os critérios a utilizar em todo o processo da referida atribuição.
 
@@ -118,17 +120,17 @@ O presente Regulamento é enquadrado no disposto no artigo 241.º da Constituiç
 
 1 - O presente Regulamento visa instituir e disciplinar as condições e o procedimento de concessão de distinção honorífica pela Freguesia de Alcáçovas.
 
-2 - O prémio Dr. Adriano Ayres Trigo de Sousa, destina-se a galardoar cidadãos e/ou entidades coletivas (com ou sem fins lucrativos) que, tenham contribuído para o desenvolvimento e dignificação da respetiva comunidade da Freguesia de Alcáçovas.
+2 - O prémio Dr. [nome], destina-se a galardoar cidadãos e/ou entidades coletivas (com ou sem fins lucrativos) que, tenham contribuído para o desenvolvimento e dignificação da respetiva comunidade da Freguesia de Alcáçovas.
 
 3 - O prémio poderá ser atribuído a título póstumo.
 
 ###### Artigo 3.º — Condecoração
 
-A Freguesia de Alcáçovas atribui o prémio Dr. Adriano Ayres Trigo de Sousa sob a forma de Medalha.
+A Freguesia de Alcáçovas atribui o prémio Dr. [nome] sob a forma de Medalha.
 
-###### Artigo 4.º — Composição do Conselho do prémio Dr. Adriano Ayres Trigo de Sousa
+###### Artigo 4.º — Composição do Conselho do prémio Dr. [nome]
 
-1 - O Conselho do prémio Dr. Adriano Ayres Trigo de Sousa é composto por:
+1 - O Conselho do prémio Dr. [nome] é composto por:
 
 a) Um Presidente;
 
@@ -136,19 +138,19 @@ b) Um a três vogais com reconhecidas ligações à Freguesia de Alcáçovas.
 
 2 - O Conselho reúne ordinariamente uma vez por ano, em junho, e extraordinariamente sempre que se justifique.
 
-3 - Os membros do Conselho do prémio Dr. Adriano Ayres Trigo de Sousa são nomeados pela Junta de Freguesia, sob proposta do Presidente da Junta, para um mandato de dois anos, coincidente com cada mandato autárquico.
+3 - Os membros do Conselho do prémio Dr. [nome] são nomeados pela Junta de Freguesia, sob proposta do Presidente da Junta, para um mandato de dois anos, coincidente com cada mandato autárquico.
 
 4 - Os membros do Conselho poderão ser nomeados no máximo por três mandatos consecutivos.
 
 5 - Os membros do Conselho não são remunerados.
 
-6 - O Conselho do prémio Dr. Adriano Ayres Trigo de Sousa é apoiado pelos Serviços da Junta de Freguesia, que devem assegurar as condições necessárias ao seu funcionamento, incluindo o secretariado das suas reuniões.
+6 - O Conselho do prémio Dr. [nome] é apoiado pelos Serviços da Junta de Freguesia, que devem assegurar as condições necessárias ao seu funcionamento, incluindo o secretariado das suas reuniões.
 
-###### Artigo 5.º — Competências do Conselho do prémio Dr. Adriano Ayres Trigo de Sousa
+###### Artigo 5.º — Competências do Conselho do prémio Dr. [nome]
 
-1 - O Conselho do prémio Dr. Adriano Ayres Trigo de Sousa é o órgão consultivo da Junta de Freguesia para efeitos de atribuição do prémio Dr. Adriano Ayres Trigo de Sousa.
+1 - O Conselho do prémio Dr. [nome] é o órgão consultivo da Junta de Freguesia para efeitos de atribuição do prémio Dr. [nome].
 
-2 - Compete ao Conselho do prémio Dr. Adriano Ayres Trigo de Sousa:
+2 - Compete ao Conselho do prémio Dr. [nome]:
 
 a) Receber a proposta de atribuição do prémio e emitir parecer prévio não vinculativo fundamentado;
 
@@ -156,17 +158,17 @@ b) Pronunciar-se sobre a perda do direito ao uso de Medalha.
 
 ###### Artigo 6.º — Atribuição
 
-1 - A atribuição do prémio Dr. Adriano Ayres Trigo de Sousa depende de deliberação tomada em reunião da Junta de Freguesia, por proposta do Presidente ou de um Vogal, ou na sequência de recomendação dirigida ao Presidente pela Assembleia da Freguesia, devendo a sua atribuição ser escrutinada através de voto secreto no caso de o galardoado ser pessoa singular.
+1 - A atribuição do prémio Dr. [nome] depende de deliberação tomada em reunião da Junta de Freguesia, por proposta do Presidente ou de um Vogal, ou na sequência de recomendação dirigida ao Presidente pela Assembleia da Freguesia, devendo a sua atribuição ser escrutinada através de voto secreto no caso de o galardoado ser pessoa singular.
 
-2 - A atribuição do prémio Dr. Adriano Ayres Trigo de Sousa outorga ao agraciado singular o título de "Cidadão de Honra da Freguesia de Alcáçovas, Viana do Alentejo", cabendo às entidades coletivas o de «Benemérita da Freguesia de Alcáçovas, Viana do Alentejo".
+2 - A atribuição do prémio Dr. [nome] outorga ao agraciado singular o título de "Cidadão de Honra da Freguesia de Alcáçovas, Viana do Alentejo", cabendo às entidades coletivas o de «Benemérita da Freguesia de Alcáçovas, Viana do Alentejo".
 
-3 - O prémio Dr. Adriano Ayres Trigo de Sousa será entregue em cerimónia solene, realizada no dia da Freguesia, a 17 de agosto.
+3 - O prémio Dr. [nome] será entregue em cerimónia solene, realizada no dia da Freguesia, a 17 de agosto.
 
 Artigo 7.º
 
 Configuração da Medalha
 
-1 - A medalha referente ao prémio Dr. Adriano Ayres Trigo de Sousa serão circulares com cerca de 4 cm a 8 cm de diâmetro e de prata dourada.
+1 - A medalha referente ao prémio Dr. [nome] serão circulares com cerca de 4 cm a 8 cm de diâmetro e de prata dourada.
 
 2 - Na medalha deve constar: na parte superior, o brasão da Freguesia de Alcáçovas com a inscrição "Freguesia de Alcáçovas - Município de Viana do Alentejo" em alto-relevo; no verso, em campo circundado deverá constar a legenda indicativa da condecoração atribuída ("Prémio Dr. Adriano Ayres Trigo de Sousa") em alto-relevo, assim como a gravação do nome da personalidade ou da instituição galardoada e a data da sua atribuição.
 
@@ -178,7 +180,7 @@ Artigo 8.º
 
 Registo
 
-1 - O registo dos agraciados com prémio Dr. Adriano Ayres Trigo de Sousa será feito pelos Serviços da Junta de Freguesia, a qual arquivará uma cópia digital do despacho de atribuição, e promoverá a publicação no sítio da internet da Junta de Freguesia de Alcáçovas.
+1 - O registo dos agraciados com prémio Dr. [nome] será feito pelos Serviços da Junta de Freguesia, a qual arquivará uma cópia digital do despacho de atribuição, e promoverá a publicação no sítio da internet da Junta de Freguesia de Alcáçovas.
 
 2 - O registo dos agraciados deve ser tornado público, com o fundamento das mesmas, no sítio da internet da Freguesia de Alcáçovas.
 

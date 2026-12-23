@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,11 +139,11 @@ Dada a extensão da rectificação, procede-se, em anexo, à republicação do d
 
 [Despacho n.º 19319/2009](https://diariodarepublica.pt/dr/detalhe/despacho/19319-2009-1728278)
 
-Com vista à construção do futuro Hospital de Lisboa Oriental, a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P. (ARSLVT), veio requerer, nos termos dos artigos 1.º, 12.º a 15.º e 19.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, alterada e republicada pela [Lei n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988), de 4 de Setembro, a declaração de utilidade pública, com carácter urgente, do prédio descrito na 8.ª Conservatória do Registo Predial de Lisboa, sob a ficha n.º 4588, da freguesia de Santa Maria dos Olivais, e inscrito na matriz predial urbana sob os artigos 810 e 811, da freguesia de Marvila.
+Com vista à construção do futuro Hospital de Lisboa Oriental, a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P. (ARSLVT), veio requerer, nos termos dos artigos 1.º, 12.º a 15.º e 19.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, alterada e republicada pela [Lei n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988), de 4 de Setembro, a declaração de utilidade pública, com carácter urgente, do prédio descrito na 8.ª Conservatória do Registo Predial de Lisboa, sob a ficha n.º 4588, da freguesia de Santa Maria dos Olivais, e inscrito na matriz predial urbana sob os artigos [número], da freguesia de Marvila.
 
 Assim:
 
-1 - No exercício das competências previstas na alínea a) do n.º 1 do artigo 14.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, alterada e republicada pela [Lei n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988), de 4 de Setembro, em harmonia com o disposto nos artigos 1.º e 10.º a 15.º do mesmo Código, bem como no artigo 23.º do [Decreto-Lei n.º 185/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2002-171692), de 20 de Agosto, alterado pelo [Decreto-Lei n.º 176/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2009-493009), de 4 de Agosto, e ainda com os fundamentos constantes da deliberação do conselho directivo da ARSLVT n.º 49/2009, acta n.º 47, de 5 de Agosto de 2009, declaro a utilidade pública e atribuo carácter de urgência à expropriação do prédio descrito na 8.ª Conservatória do Registo Predial de Lisboa, sob a ficha n.º 4588, da freguesia de Santa Maria dos Olivais, e inscrito na matriz predial urbana sob os artigos 810 e 811, da freguesia de Marvila, necessário à construção do futuro Hospital de Lisboa Oriental, identificado no anexo ao presente despacho, do qual faz parte integrante.
+1 - No exercício das competências previstas na alínea a) do n.º 1 do artigo 14.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, alterada e republicada pela [Lei n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988), de 4 de Setembro, em harmonia com o disposto nos artigos 1.º e 10.º a 15.º do mesmo Código, bem como no artigo 23.º do [Decreto-Lei n.º 185/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2002-171692), de 20 de Agosto, alterado pelo [Decreto-Lei n.º 176/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2009-493009), de 4 de Agosto, e ainda com os fundamentos constantes da deliberação do conselho directivo da ARSLVT n.º 49/2009, acta n.º 47, de 5 de Agosto de 2009, declaro a utilidade pública e atribuo carácter de urgência à expropriação do prédio descrito na 8.ª Conservatória do Registo Predial de Lisboa, sob a ficha n.º 4588, da freguesia de Santa Maria dos Olivais, e inscrito na matriz predial urbana sob os artigos [número], da freguesia de Marvila, necessário à construção do futuro Hospital de Lisboa Oriental, identificado no anexo ao presente despacho, do qual faz parte integrante.
 
 2 - Os encargos com a expropriação são da responsabilidade da ARSLVT.
 

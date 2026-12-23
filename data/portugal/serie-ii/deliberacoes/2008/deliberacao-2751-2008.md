@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1218935:por
 title: Deliberação n.º 2751/2008
 short_title: null
-summary: Prorrogação do contrato administrativo de provimento celebrado com Bruno Manuel Leitão Nogueira, ao abrigo do Decreto-Lei
-  n.º 112/98, de 24 de Abril
+summary: Prorrogação do contrato administrativo de provimento celebrado com [nome], ao abrigo do Decreto-Lei n.º 112/98, de
+  24 de Abril
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ validation:
 
 Por deliberação do Conselho Directivo da Administração Central do Sistema de Saúde de 04 de Setembro de 2008, proferida por delegação e na sequência do processo de colocação de médicos para reinicio de funções pelo período de mais três anos, conforme os lugares constantes do mapa anexo à [Deliberação n.º 2162/2008](https://diariodarepublica.pt/dr/detalhe/deliberacao/2162-2008-2871536) - 1.ª época 2008:
 
-Prorrogado o contrato administrativo de provimento anteriormente celebrado entre Bruno Manuel Leitão Nogueira e a Maternidade Dr. Alfredo da Costa, nos termos da al. b) do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335) de 24-04, para continuação do exercício de funções neste Maternidade, com a categoria de Assistente Eventual de Ginecologia/Obstetrícia da carreira médica hospitalar, com produção de efeitos reportada a 01 de Setembro de 2008.
+Prorrogado o contrato administrativo de provimento anteriormente celebrado entre [nome] e a Maternidade Dr. Alfredo da Costa, nos termos da al. b) do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335) de 24-04, para continuação do exercício de funções neste Maternidade, com a categoria de Assistente Eventual de Ginecologia/Obstetrícia da carreira médica hospitalar, com produção de efeitos reportada a 01 de Setembro de 2008.
 
 14 de Outubro de 2008. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

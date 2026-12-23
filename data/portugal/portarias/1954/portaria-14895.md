@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14895-1954-635414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14895-1954-635414
+  content_url: https://files.diariodarepublica.pt/1s/1954/05/11100/06030604.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:43:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 66c1e89bb565b5bb959f9bdbb2e3e63420f401ab4513c6e0b87e56af1c3655b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:43:45Z'
+  checked_at: '2026-12-23T14:49:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14895
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/05/11100/06030604.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/05/11100/06030604.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, aumentar ao efectivo dos navios da Armada, em 17 de Maio de 1954, e na situação de armamento normal, um draga-minas, com a designação de Velas e seguinte lotação : :
+
+Oficiais
+
+Primeiro-tenente . +... cc cc.
+
+Segundos-tenentes ... cc. cc. [e
+
+Sargentos e praças do Corpo de Marinheiros
+
+. da Armada à.º brigada
+
+Marinheiros artilheiros .......... 2 . Primeiro-grumete artilheiro. . . ...... 1/3
+
+2.* brigada
+
+Primeiro-sargento artífice condutor de máquinas
+
+Segundo-sargento artífice condutor de máquinas
+
+Cabo artífice condutor de máquinas . . ...
+
+Marinheiros fogueiros motoristas . . . ...
+
+Primeiros-grumetes fogueiros motoristas . ..
+
+Segundo-sargento electricista. . . . pá pa rd OO DO pi ps ja foi fd O A Segundo-sargento artífice electricista. . . ..
+
+Marinheiros electricistas. . +. +. cc. co
+
+Marinheiro torpedeiro detector . . .....
+
+Marinheiros radiotelegrafistas. . . .....
+
+Primeiro-grumete radiotelegrafista. . . ...
+
+Marinheiro radarista +... cc...
+
+——mr"———""""mhÕhmhmhÕõmr[0[0[[[[—"D"""———— —e—— [e
+
+3.º brigada
+
+Segundo-sargento de manobra 1
+
+Marinheiros de manobra . 5 Marinheiros sinaleixos . 2 Segundos-grumetes . 2 Caho enfermeiro . 1
+
+Primeiro-cozinheiro . 1
+
+Segundo-criado . 1 48
+
+Total . . 39. Ministério da Marinha, 21 de Maio de 1954. — Q Ministro da Marinha, Américo Deus Rodrigues Thomaz.

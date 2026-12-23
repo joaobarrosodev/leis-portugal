@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 1057/2005 (2.ª série)
 
-Portaria n.º 1057/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada graduar no posto de aspirante a oficial os cadetes do curso Gaspar Côrte-Real que concluíram com aproveitamento o 4.º ano da Escola Naval, a contar de 5 de Setembro de 2005, nos termos do artigo 198.º, n.º 1, do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1057/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada graduar no posto de aspirante a oficial os cadetes do curso [nome] que concluíram com aproveitamento o 4.º ano da Escola Naval, a contar de 5 de Setembro de 2005, nos termos do artigo 198.º, n.º 1, do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
-9308999, Ângela Marisa Luís Bento, AN.
+[número], [nome], AN.
 
-9322998, Luís Filipe Cardoso Nunes dos Santos, M.
+[número], [nome], M.
 
 Os vencimentos do novo posto são devidos a partir de 5 de Setembro de 2005, nos termos do n.º 2 do artigo 69.º do Estatuto dos Militares das Forças Armadas.
 

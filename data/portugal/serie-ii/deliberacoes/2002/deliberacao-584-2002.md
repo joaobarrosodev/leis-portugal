@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ validation:
 
 Deliberação n.º 584/2002. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 9 de Janeiro de 2002, face à publicação do despacho n.º 20 711/2001, de 11 de Setembro, publica-se de novo a seguinte delegação de competências:
 
-Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, ex vi artigo 54.º do [Decreto-Lei n.º 273/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-1992-597569), de 3 de Dezembro, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho do Secretário de Estado da Saúde n.º 20 711/2001, de 11 de Setembro, publicado no Diário da República, 2.ª série, n.º 230, de 3 de Outubro de 2001, o conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil delega, com faculdade de subdelegar, e subdelega na administradora-delegada Dr.ª Elizabete da Silva Castela a competência para a prática dos seguintes actos:
+Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, ex vi artigo 54.º do [Decreto-Lei n.º 273/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-1992-597569), de 3 de Dezembro, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho do Secretário de Estado da Saúde n.º 20 711/2001, de 11 de Setembro, publicado no Diário da República, 2.ª série, n.º 230, de 3 de Outubro de 2001, o conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil delega, com faculdade de subdelegar, e subdelega na administradora-delegada Dr.ª [nome] a competência para a prática dos seguintes actos:
 
 1 - Por delegação:
 
@@ -260,4 +262,4 @@ Fica a administradora-delegada autorizada a subdelegar as competências ora dele
 
 A presente deliberação produz efeitos desde 4 de Julho de 2001, ficando desde já ratificados os actos que, no âmbito dos poderes delegados e subdelegados, tenham sido praticados pela referida dirigente.
 
-12 de Março de 2002. - O Administrador Hospitalar, J. M. Aguiar Coelho.
+12 de Março de 2002. - O Administrador Hospitalar, [nome].

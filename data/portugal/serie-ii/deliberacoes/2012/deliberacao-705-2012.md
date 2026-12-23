@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,7 +209,7 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 2.2 - Movimentar as contas bancárias tituladas pelo IFAP no IGCP ou em outras instituições bancárias, para sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar tudo o necessário ao mencionado fim de movimentação dessas contas.
 
-3 - Delegar no vice-presidente e nos vogais do conselho diretivo, respetivamente, Tiago Filipe Garrido Pessoa Filho, António Miguel Ulrich de Saavedra Temes e Fausto Paulo de Melo Bessa Gomes, com a faculdade de subdelegar, as competências para, individualmente:
+3 - Delegar no vice-presidente e nos vogais do conselho diretivo, respetivamente, [nome], [nome], com a faculdade de subdelegar, as competências para, individualmente:
 
 3.1 - Autorizar as despesas com a aquisição de bens e serviços, no âmbito do orçamento de funcionamento, bem como, as despesas decorrentes de protocolos celebrados pelo IFAP, de acordo com as suas atribuições e competências, até ao limite de (euro) 100 000,00, nos termos da alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, aplicável por força da alínea f) do n.º 1 do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, conjugado com o artigo 109.º do Código dos Contratos Públicos, aprovado por este último decreto-lei, com a última alteração introduzida pelo [Decreto-Lei n.º 131/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2010-307201) de 14 de dezembro;
 
@@ -215,15 +217,15 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 3.3 - Autorizar as despesas relativas à execução de planos ou programas plurianuais legalmente aprovados, até ao limite de (euro) 500 000,00, nos termos da alínea b) do n.º 3 do artigo 17.º do mesmo [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), aplicável por força das disposições citadas nos números anteriores.
 
-4 - Delegar no vice-presidente e nos vogais do conselho diretivo, respetivamente, Tiago Filipe Garrido Pessoa Filho, António Miguel Ulrich de Saavedra Temes e Fausto Paulo de Melo Bessa Gomes, com a faculdade de subdelegar, as competências para, conjuntamente com outro vogal do conselho diretivo:
+4 - Delegar no vice-presidente e nos vogais do conselho diretivo, respetivamente, [nome], [nome], com a faculdade de subdelegar, as competências para, conjuntamente com outro vogal do conselho diretivo:
 
 4.1 - Autorizarem as despesas previstas nos n.os 3.1. a 3.3. até aos limites de (euro) 150 000,00, (euro) 250 000,00 e (euro) 750 000,00, respetivamente;
 
 4.2 - Movimentar as contas bancárias tituladas pelo IFAP no IGCP ou em outras instituições bancárias, para sacar e endossar cheques, emitir ordens de transferência e, em geral, assinar e praticar tudo o necessário ao mencionado fim de movimentação dessas contas.
 
-5 - Delegar no presidente, no vice-presidente e nos vogais do conselho diretivo, respetivamente, Luís Miguel Gaudêncio Simões de Souto Barreiros, Tiago Filipe Garrido Pessoa Filho, António Miguel Ulrich de Saavedra Temes e Fausto Paulo de Melo Bessa Gomes com a faculdade de subdelegar, as competências para autorizar deslocações em serviço de trabalhadores que exercem funções públicas no IFAP, bem como, todas as correspondentes despesas associadas a essas deslocações, designadamente ajudas de custo, despesas de transporte e despesas de alojamento e refeições, se for o caso, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, e do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 26 de julho, ambos alterados pelo [Decreto-Lei n.º 137/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2010-306615), de 28 de dezembro.
+5 - Delegar no presidente, no vice-presidente e nos vogais do conselho diretivo, respetivamente, Luís Miguel Gaudêncio Simões de Souto Barreiros, [nome], [nome] com a faculdade de subdelegar, as competências para autorizar deslocações em serviço de trabalhadores que exercem funções públicas no IFAP, bem como, todas as correspondentes despesas associadas a essas deslocações, designadamente ajudas de custo, despesas de transporte e despesas de alojamento e refeições, se for o caso, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, e do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 26 de julho, ambos alterados pelo [Decreto-Lei n.º 137/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2010-306615), de 28 de dezembro.
 
-6 - Delegar no vice-presidente do conselho diretivo, Tiago Filipe Garrido Pessoa Filho, com a faculdade de subdelegar, as competências para:
+6 - Delegar no vice-presidente do conselho diretivo, [nome], com a faculdade de subdelegar, as competências para:
 
 6.1 - Dirigir, acompanhar e avaliar as atividades desenvolvidas pelo Gabinete de Planeamento e Relações Comunitárias (GPRC), pelo Departamento de Sistemas de Informação (DSI) e pelo Departamento de Administração Geral e Recursos Humanos (DAG);
 
@@ -239,7 +241,7 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 6.7 - Autorizar o processamento das remunerações, respetivos encargos, descontos e eventuais recuperações dos trabalhadores do IFAP, bem como, o envio dos correspondentes registos às entidades oficiais.
 
-7 - Delegar no vogal do conselho diretivo, Fausto Paulo de Melo Bessa Gomes, com a faculdade de subdelegar, as competências para:
+7 - Delegar no vogal do conselho diretivo, [nome], com a faculdade de subdelegar, as competências para:
 
 7.1 - Dirigir, acompanhar e avaliar as atividades desenvolvidas pelo Departamento Financeiro (DFI), pelo Gabinete de Auditoria (GAU);
 
@@ -251,7 +253,7 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 7.5 - Autorizar, no âmbito do orçamento de funcionamento, o pagamento de remunerações e de outras atribuições patrimoniais aos trabalhadores do IFAP, até ao limite de (euro)1 700 000,00 e, conjuntamente com outro membro do conselho diretivo, até ao limite de (euro) 3 100 000,00, bem como a dedução, aos referidos valores, dos descontos obrigatórios e voluntários e a entrega destes às entidades competentes.
 
-8 - Delegar no vogal do conselho diretivo, António Miguel Ulrich de Saavedra Temes, com a faculdade de subdelegar, as competências para:
+8 - Delegar no vogal do conselho diretivo, [nome], com a faculdade de subdelegar, as competências para:
 
 8.1 - Dirigir, acompanhar e avaliar as atividades desenvolvidas pelo Gabinete de Inovação e Qualidade (GIQ), pelo Departamento de Controlo (DCO), pelo Departamento Jurídico e de Devedores (DJU) pela Unidade de Identificação do Beneficiário (UIBD);
 

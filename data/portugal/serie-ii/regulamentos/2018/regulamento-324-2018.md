@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,7 +211,7 @@ c) Documentos comprovativos de todos os elementos necessários à análise da ca
 
 i) Cartão de cidadão ou outro documento de identificação civil e fiscal;
 
-ii) Documento comprovativo da classificação final do ensino secundário (10.º/12.º anos ou equivalente) e das classificações obtidas nos exames nacionais das provas de ingresso fixadas para o curso a que se candidata (Ficha ENES ou documento equivalente);
+ii) Documento comprovativo da classificação final do ensino secundário (10.º/12.º anos ou equivalente) e das classificações obtidas nos exames nacionais das provas de ingresso fixadas para o curso a que se candidata ([nome] ou documento equivalente);
 
 iii) Certidão autenticada de um curso do ensino secundário (10.º/12.º anos ou equivalente) com as disciplinas discriminadas, emitida ou traduzida em língua portuguesa ou inglesa (só para estudantes provenientes de estabelecimento de ensino superior estrangeiro);
 

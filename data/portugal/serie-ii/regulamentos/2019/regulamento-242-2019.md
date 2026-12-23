@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:121312724:por
 title: Regulamento n.º 242/2019
 short_title: null
-summary: Regulamento Prémio Literário Francisco de Sá de Miranda 2019 Amares
+summary: Regulamento Prémio Literário [nome] 2019 Amares
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ validation:
 
 # Regulamento n.º 242/2019
 
-Manuel da Rocha Moreira, Presidente da Câmara Municipal de Amares, torna público que a Assembleia Municipal de Amares na sua 1.ª Sessão Ordinária realizada no dia 27 de fevereiro de 2019, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), anexo I de 12 de setembro, aprovou, o Regulamento Prémio Literário Francisco de Sá de Miranda 2019 Amares, deliberação tomada na reunião ordinária da Câmara Municipal, realizada no dia 25 de fevereiro de 2019, o qual entrará em vigor no primeiro dia útil seguinte ao da publicação deste edital na 2.ª série do Diário da República. Mais se torna público que, o Regulamento referido que se publica em anexo, poderá ser consultado na página oficial deste Município em www.cm-amares.pt.
+Manuel da Rocha Moreira, Presidente da Câmara Municipal de Amares, torna público que a Assembleia Municipal de Amares na sua 1.ª Sessão Ordinária realizada no dia 27 de fevereiro de 2019, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), anexo I de 12 de setembro, aprovou, o Regulamento Prémio Literário [nome] 2019 Amares, deliberação tomada na reunião ordinária da Câmara Municipal, realizada no dia 25 de fevereiro de 2019, o qual entrará em vigor no primeiro dia útil seguinte ao da publicação deste edital na 2.ª série do Diário da República. Mais se torna público que, o Regulamento referido que se publica em anexo, poderá ser consultado na página oficial deste Município em www.cm-amares.pt.
 
 28 de fevereiro de 2019. - O Presidente da Câmara, Manuel Rocha Moreira.
 
-Regulamento Prémio Literário Francisco de Sá de Miranda 2019 Amares
+Regulamento Prémio Literário [nome] 2019 Amares
 
 Preâmbulo
 
-Francisco de Sá de Miranda nasceu em Coimbra, possivelmente em 1487. Estudou Gramática, Retórica e Humanidades na Escola de Santa Cruz e frequentou depois a Universidade, ao tempo estabelecida em Lisboa, onde fez o curso de Leis, alcançando o grau de doutor em Direito. Nesta universidade foi professor considerado e frequentador da Corte até 1521, onde compôs cantigas, vilancetes e esparsas, ao gosto dos poetas do século xv. O Cancioneiro Geral de Garcia de Resende, impresso em 1516, publica treze poesias do Doutor Francisco de Sá de Miranda.
+[nome] nasceu em Coimbra, possivelmente em 1487. Estudou Gramática, Retórica e Humanidades na Escola de Santa Cruz e frequentou depois a Universidade, ao tempo estabelecida em Lisboa, onde fez o curso de Leis, alcançando o grau de doutor em Direito. Nesta universidade foi professor considerado e frequentador da Corte até 1521, onde compôs cantigas, vilancetes e esparsas, ao gosto dos poetas do século xv. O Cancioneiro Geral de [nome], impresso em 1516, publica treze poesias do Doutor [nome].
 
 Entre 1521 e 1526 ou 1527, Sá de Miranda viaja pela Itália e lá conhece o ambiente literário do Renascimento, do qual absorve as linhas principais. Ao assimilar as ideias italianas do Renascimento, torna-se o pioneiro a utilizar as formas clássicas, iniciando o Renascimento em Portugal. Sá de Miranda é assim o introdutor no nosso país do verso decassílabo.
 
-Foi casado com D.ª Briolanja de Azevedo, filha de Francisco Machado, 2.º Senhor das Terras de Entre Homem e Cávado (Amares) até ao ano da sua morte em 1558. Sá de Miranda e sua esposa D.ª Briolanja de Azevedo adquiriram uma propriedade em 1530, que, anexando terrenos, se veio a transformar na Quinta da Tapada, sita na freguesia de Fiscal em Amares, de cuja Casa Sá de Miranda foi 1.º Senhor até à sua morte. Encontra-se hoje sepultado na Igreja de Carrazedo - Amares.
+Foi casado com D.ª Briolanja de Azevedo, filha de [nome], 2.º Senhor das Terras de Entre Homem e Cávado (Amares) até ao ano da sua morte em 1558. Sá de Miranda e sua esposa D.ª Briolanja de Azevedo adquiriram uma propriedade em 1530, que, anexando terrenos, se veio a transformar na Quinta da Tapada, sita na freguesia de Fiscal em Amares, de cuja Casa Sá de Miranda foi 1.º Senhor até à sua morte. Encontra-se hoje sepultado na Igreja de Carrazedo - Amares.
 
 No sentido de homenagear esta grande figura das letras, o Município de Amares decidiu criar um Prémio Literário, na modalidade de poesia, com o seu nome. A ideia de criar este prémio literário, que será atribuído bienalmente pela Câmara Municipal de Amares, visa incentivar a criatividade literária e o gosto pela criação na modalidade de poesia.
 
@@ -118,15 +120,15 @@ Assim, no uso dos poderes regulamentares conferidos às autarquias locais pelo a
 
 ###### Artigo 1.º — Objeto
 
-O Prémio Literário Francisco de Sá de Miranda, instituído e patrocinado pelo Município de Amares, com a sua primeira edição em 2019, tem uma periodicidade bienal e destina-se a homenagear e divulgar o poeta e humanista Francisco de Sá de Miranda, bem como incentivar a criação literária no domínio da poesia.
+O Prémio Literário [nome], instituído e patrocinado pelo Município de Amares, com a sua primeira edição em 2019, tem uma periodicidade bienal e destina-se a homenagear e divulgar o poeta e humanista [nome], bem como incentivar a criação literária no domínio da poesia.
 
 ###### Artigo 2.º — Género literário
 
-O Prémio Literário Francisco de Sá de Miranda contempla a modalidade de poesia e destina-se a autores de língua portuguesa.
+O Prémio Literário [nome] contempla a modalidade de poesia e destina-se a autores de língua portuguesa.
 
 ###### Artigo 3.º — Valor do prémio
 
-a) O valor monetário do Prémio Literário Francisco de Sá de Miranda é de 7500,00(euro) (sete mil e quinhentos euros).
+a) O valor monetário do Prémio Literário [nome] é de 7500,00(euro) (sete mil e quinhentos euros).
 
 b) Será atribuído apenas um único prémio, por cada período bienal.
 
@@ -140,7 +142,7 @@ c) As obras a concurso poderão ser entregues até ao dia 23 de abril, pessoalme
 
 d) No caso de o dia 23 de abril coincidir com um feriado, sábado ou domingo, a data limite para entrega será o dia útil imediatamente a seguir, comprovada no carimbo do correio ou pelo comprovativo de entrega de candidatura fornecido pelos serviços de atendimento da Biblioteca Municipal Francisco de Sá de Miranda.
 
-e) As obras a concurso devem ser enviadas com a indicação específica, em documento anexo, identificando o título e mencionando a Candidatura ao Prémio Literário Francisco de Sá de Miranda, bem como os dados de identificação e contactos.
+e) As obras a concurso devem ser enviadas com a indicação específica, em documento anexo, identificando o título e mencionando a Candidatura ao Prémio Literário [nome], bem como os dados de identificação e contactos.
 
 f) Apenas serão admitidas a concurso obras de autores maiores de 18 anos.
 
@@ -156,7 +158,7 @@ b) A deliberação do júri deverá ser conhecida no prazo máximo de dois meses
 
 c) A decisão do júri deverá ser tomada por maioria, não podendo haver abstenções.
 
-d) O Prémio Literário Francisco de Sá de Miranda não será atribuído se o júri entender que as obras a concurso carecem de qualidade estético-literária.
+d) O Prémio Literário [nome] não será atribuído se o júri entender que as obras a concurso carecem de qualidade estético-literária.
 
 e) A deliberação do júri não é passível de recurso.
 
@@ -166,15 +168,15 @@ A entrega do prémio decorrerá em cerimónia pública, em data a anunciar aquan
 
 ###### Artigo 8.º — Reedição da obra premiada
 
-As edições subsequentes da obra premiada deverão mencionar na capa e de forma explícita a menção do prémio atribuído nos seguintes termos: Prémio Literário Francisco de Sá de Miranda (seguido do ano a que se refere o prémio) do Município de Amares.
+As edições subsequentes da obra premiada deverão mencionar na capa e de forma explícita a menção do prémio atribuído nos seguintes termos: Prémio Literário [nome] (seguido do ano a que se refere o prémio) do Município de Amares.
 
 ###### Artigo 9.º — Disposições finais
 
 a) As obras a concurso não serão devolvidas.
 
-b) O Prémio Literário Francisco de Sá de Miranda só pode ser atribuído uma vez ao mesmo autor.
+b) O Prémio Literário [nome] só pode ser atribuído uma vez ao mesmo autor.
 
-c) A candidatura ao Prémio Literário Francisco de Sá de Miranda implica a aceitação do presente regulamento.
+c) A candidatura ao Prémio Literário [nome] implica a aceitação do presente regulamento.
 
 ###### Artigo 10.º — Casos omissos
 

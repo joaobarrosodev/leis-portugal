@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 Aprovação do Regulamento de Utilização e Cedência de Viaturas
 
-Germano Manuel Baptista Porfírio, Presidente da Junta de Freguesia da União das Freguesias de Gavião e Atalaia, torna público para efeitos do disposto na alínea h) do n.º 1, do artigo 16.º e alínea f) do n.º 1 do artigo 9.º, ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, conjugado com o disposto no artigo 139.º do Código de Procedimento Administrativo, aprovado pelo anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que o Projeto de Regulamento de Utilização e Cedência de Viaturas, publicitado através do Diário da República, 2.ª série, n.º 156 de 14 de agosto de 2025, sob o Edital n.º 2, após o decurso do prazo para consulta pública, foi aprovado por maioria, na sessão ordinária de 22 de dezembro de 2025, da Assembleia de Freguesia da União das Freguesias de Gavião e Atalaia. Mais torna público, que para geral conhecimento se publica este e outros de igual teor, os quais serão afixados nos lugares de estilo desta Freguesia e na página eletrónica freguesiagaviaoatalaia@gmail.com.
+Germano Manuel Baptista Porfírio, Presidente da Junta de Freguesia da União das Freguesias de Gavião e Atalaia, torna público para efeitos do disposto na alínea h) do n.º 1, do artigo 16.º e alínea f) do n.º 1 do artigo 9.º, ambos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, conjugado com o disposto no artigo 139.º do Código de Procedimento Administrativo, aprovado pelo anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que o Projeto de Regulamento de Utilização e Cedência de Viaturas, publicitado através do Diário da República, 2.ª série, n.º 156 de 14 de agosto de 2025, sob o Edital n.º 2, após o decurso do prazo para consulta pública, foi aprovado por maioria, na sessão ordinária de 22 de dezembro de 2025, da Assembleia de Freguesia da União das Freguesias de Gavião e Atalaia. Mais torna público, que para geral conhecimento se publica este e outros de igual teor, os quais serão afixados nos lugares de estilo desta Freguesia e na página eletrónica [número].
 
 8 de janeiro de 2026. - O Presidente da União das Freguesias de Gavião e Atalaia, Germano Manuel Baptista Porfírio.
 

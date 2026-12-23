@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 213/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 24 de Novembro de 1999:
 
-Alcina da Conceição Santos Cardoso, encarregada de sector da carreira do pessoal dos serviços gerais, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - promovida, na sequência de concurso, a encarregada dos serviços gerais, do quadro do Hospital de Santa Marta, com efeitos a partir de 6 de Dezembro de 1999, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], encarregada de sector da carreira do pessoal dos serviços gerais, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - promovida, na sequência de concurso, a encarregada dos serviços gerais, do quadro do Hospital de Santa Marta, com efeitos a partir de 6 de Dezembro de 1999, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria a partir da mesma data. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Janeiro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -526,7 +528,7 @@ Detalhe da fundamentação económico-financeira relativa ao valor das taxas
 
 Fundamentação Económica e Financeira das Taxas do Município de Amares
 
-O presente estudo foi elaborado por aceaAP[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/01/014000000/0210402151.pdf) sob coordenação de Pedro Mota e Costa em estreita colaboração com os serviços do Município de Amares e visa dar cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro, designadamente proceder à fundamentação económica e financeira das Taxas Municipais.
+O presente estudo foi elaborado por aceaAP[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/01/014000000/0210402151.pdf) sob coordenação de [nome] em estreita colaboração com os serviços do Município de Amares e visa dar cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro, designadamente proceder à fundamentação económica e financeira das Taxas Municipais.
 
 A. Enquadramento normativo
 

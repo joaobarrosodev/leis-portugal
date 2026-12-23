@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1400-1918-171890
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1400-1918-171890
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/12900/08960896.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:00:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: de9ec56de0f9638f7280d6e508752d3da6bfac9d426dd19eb740e1990c09ea18
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:00:01Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1400
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12900/08960896.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12900/08960896.pdf)
+
+Estando estabelecido que todos os funcionários das colónias quando na metrópole com licença da Junta de Saúde das Colónias possam estar nesta situação até o tempo máximo do 360 dias, nos termos do $& 1.º do artigo 1.º do docreto n.º 1:141, de 28 de Novembro de 1914;
+
+Atendendo a que os sargentos das companhias de saúde das colónias ou das guarnições ultramarinas, no gõôzo de licença graciosa, podem permanecer na metrópole, pelo mesmo período de tempo, em harmonia com os artigos 5.º e 10.º do-citado diploma ;
+
+Sendo justo por isso que os referidos sargentos, quando com licença da Junta de Saúde das Colónias, possam tambêm permanecer nesta situação até o tempo máximo de 360 dias:
+
+Como princípio de equidade e justiça, manda o Govêrno da República Portuguesa, pelo Secretário de Es-“tado das Colónias, que aos sargentos das companhias de saúdo das colónias ou das guarnições ultramarinas seja permitida a estada na metrópole até o tempo máximo de 360 dias, quando na situação de licença da Junta de Saúde das Colônias, nos termos do § 1.º do artigo 1,º do deereto n.º 1:141, de 28 de Novembro de 1914.
+
+Paçus do Govêrno da República, 6 de Maio de 1918.— O Secretário de Estado das Colónias, Alexandre José Botelho de Vasconcelos e Sá.
+
+GEDDEL SECRETARIA DE ESTADO DA INSTRUÇÃO PÚBLICA

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ validation:
 
 # Deliberação n.º 812/2002
 
-Deliberação n.º 812/2002. - I - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo despacho n.º 20 711/2001 (2.ª série), de 11 de Setembro, do Secretário de Estado da Saúde, publicado na 2.ª série do Diário da República, de 3 de Outubro de 2001, o conselho de administração do Subgrupo Hospitalar dos Capuchos e Desterro delega, com a faculdade de subdelegar, e subdelega no administrador-delegado, Dr. Manuel Martins dos Santos Delgado, a competência para a prática dos seguintes actos:
+Deliberação n.º 812/2002. - I - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo despacho n.º 20 711/2001 (2.ª série), de 11 de Setembro, do Secretário de Estado da Saúde, publicado na 2.ª série do Diário da República, de 3 de Outubro de 2001, o conselho de administração do Subgrupo Hospitalar dos Capuchos e Desterro delega, com a faculdade de subdelegar, e subdelega no administrador-delegado, Dr. [nome], a competência para a prática dos seguintes actos:
 
 1 - Por delegação:
 
@@ -214,13 +216,13 @@ II - 1 - Autorizar a subdelegação das competências incluídas nesta delibera�
 
 2 - Subdelegar as competências para autorizar a inscrição e participação de funcionários em estágios, congressos, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes que decorram em território nacional nos seguintes elementos:
 
-No que respeita às carreiras médicas, no director do Hospital, Dr. Carlos Fernando Pereira Alves, e no director clínico do Hospital, Dr. Manuel Rosendo Souto Teixeira;
+No que respeita às carreiras médicas, no director do Hospital, Dr. [nome], e no director clínico do Hospital, Dr. [nome];
 
-No que respeita à carreira de administração hospitalar e de técnico superior, no administrador-delegado, Dr. Manuel Martins dos Santos Delgado;
+No que respeita à carreira de administração hospitalar e de técnico superior, no administrador-delegado, Dr. [nome];
 
-No que respeita à carreira de enfermagem, na enfermeira-directora, Maria Amália Silva Baptista Bonzinho;
+No que respeita à carreira de enfermagem, na enfermeira-directora, [nome];
 
-No que respeita às restantes carreiras, na administradora do Serviço de Gestão de Recursos Humanos, Dr.ª Maria Teresa Lopes Ribeiro Maurício.
+No que respeita às restantes carreiras, na administradora do Serviço de Gestão de Recursos Humanos, Dr.ª [nome].
 
 3 - Subdelegar nos mesmos elementos, e relativamente às mesmas carreiras, a competência para autorizar a participação nas actividades referidas no n.º 1 quando realizadas no estrangeiro.
 

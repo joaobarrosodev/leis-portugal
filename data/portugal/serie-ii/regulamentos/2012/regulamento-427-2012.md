@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -382,11 +384,11 @@ O presente regulamento entra em vigor no dia seguinte à sua publicação no Di�
 
 A área a ser proposta como Reserva Natural Local do Sapal do Rio Coina e Mata Nacional da Machada encontra-se situada no Concelho do Barreiro, Distrito de Setúbal, estando integrada na sub-região NUTS III - Península de Setúbal. Localmente abrange áreas pertencentes às freguesias de Santo André, Palhais e Coina e confere geograficamente em 11º14'8,212"W 35º53'47,411"N, confrontando:
 
-A Norte: Desde o caminho que divide a propriedade Quinta da Caldeira e a zona denominada por Sete Portais na freguesia de Santo André, para Este ao longo da extrema da propriedade da Quinta dos Moinhos, com exceção da área que abrange o futuro traçado da travessia Barreiro-Seixal, com a Estrada Nacional 10-3 na zona de Vale Romão e para Oeste e no extremo da Propriedade denominada por Seca do Bacalhau e em plano de água com a extrema do Concelho do Seixal.
+A Norte: Desde o caminho que divide a propriedade Quinta da Caldeira e a zona denominada por Sete Portais na freguesia de Santo André, para Este ao longo da extrema da propriedade da Quinta dos Moinhos, com exceção da área que abrange o futuro traçado da travessia Barreiro-Seixal, com a Estrada [morada]-3 na zona de Vale Romão e para Oeste e no extremo da Propriedade denominada por Seca do Bacalhau e em plano de água com a extrema do Concelho do Seixal.
 
-A Sul: Inteiramente na freguesia de Coina, na zona denominada por várzea de Coina, confinando no extremo sul com a linha de caminho-de-ferro, a Este com a delimitação da Propriedade Quinta da Areia e a Oeste com a Estrada Nacional 10.
+A Sul: Inteiramente na freguesia de Coina, na zona denominada por várzea de Coina, confinando no extremo sul com a linha de caminho-de-ferro, a Este com a delimitação da Propriedade Quinta da Areia e a Oeste com a Estrada [morada].
 
-A Este: Em linha reta com o traçado do Itinerário Complementar 21, desde o nó que interceta o anterior com a Estrada Nacional 11-2, na extrema das freguesias de Palhais e Santo António, até ao nó em que o primeiro interceta o Itinerário Complementar 32, na zona denominada por Penalva, a Oeste com a Mata Nacional da Machada.
+A Este: Em linha reta com o traçado do Itinerário Complementar 21, desde o nó que interceta o anterior com a Estrada [morada]-2, na extrema das freguesias de Palhais e Santo António, até ao nó em que o primeiro interceta o Itinerário Complementar 32, na zona denominada por Penalva, a Oeste com a Mata Nacional da Machada.
 
 A Oeste: Inteiramente em plano de água na extrema que divide os concelhos do Barreiro e Seixal.
 

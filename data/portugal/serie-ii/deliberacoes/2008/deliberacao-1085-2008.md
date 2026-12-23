@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1099806:por
 title: Deliberação n.º 1085/2008
 short_title: null
-summary: Autorização de pedido de licença sem vencimento até 90 dias a Maria Inês Gonçalves Pereira Leite
+summary: Autorização de pedido de licença sem vencimento até 90 dias a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1085/2008
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Médio Ave, E.P.E., de 04 de Janeiro de 2008, foi autorizado o pedido de Licença sem Vencimento por um período até 90 dias, a Maria Inês Gonçalves Pereira Leite, Assistente Hospitalar de Cirurgia, ao abrigo do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31 de Março, com efeitos a partir de 01 de Janeiro de 2008.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Médio Ave, E.P.E., de 04 de Janeiro de 2008, foi autorizado o pedido de Licença sem Vencimento por um período até 90 dias, a [nome], Assistente Hospitalar de Cirurgia, ao abrigo do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31 de Março, com efeitos a partir de 01 de Janeiro de 2008.
 
 3 de Abril de 2008. - O Presidente do Conselho de Administração, José Maria Dias.

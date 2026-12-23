@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 352/2009
 
 Para os devidos efeitos se rectifica o aviso (extracto) n.º 30 904-H/2008, publicado na 2.ª série do Diário da República, n.º 252, de 31 de Dezembro, assim:
 
-Onde se lê «José Almeida Silva Afonso, no lugar de...» deverá ler-se «Manuel José Almeida Silva Afonso, no lugar de...».
+Onde se lê «[nome], no lugar de...» deverá ler-se «[nome], no lugar de...».
 
 31 de Dezembro 2008. - O Presidente da Câmara, José Lopes Gonçalves Barbosa.
 

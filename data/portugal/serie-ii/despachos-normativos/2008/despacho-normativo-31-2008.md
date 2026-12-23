@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho normativo n.º 31/2008
 
-Por despacho da Presidente do Conselho Executivo do Agrupamento de Escolas de Vilarinho do Bairro, no uso das competências que lhe foram delegadas pela Directora Regional de Educação do Centro através do [Despacho n.º 23189/2006](https://diariodarepublica.pt/dr/detalhe/despacho/23189-2006-3015474) publicado no Diário da República 2.ª Série n.º 219 de 14 de Novembro de 2006, e de acordo com o Decreto Lei n.º 200/2007 de 22 de Maio, foram nomeados na categoria de Professor Titular do Agrupamento de Escolas de Vilarinho do Bairro, com efeitos a 1 de Setembro de 2007, os docentes abaixo indicados:
+Por despacho da Presidente do Conselho Executivo do Agrupamento de Escolas de [nome], no uso das competências que lhe foram delegadas pela Directora Regional de Educação do Centro através do [Despacho n.º 23189/2006](https://diariodarepublica.pt/dr/detalhe/despacho/23189-2006-3015474) publicado no Diário da República 2.ª Série n.º 219 de 14 de Novembro de 2006, e de acordo com o Decreto Lei n.º 200/2007 de 22 de Maio, foram nomeados na categoria de Professor Titular do Agrupamento de Escolas de [nome], com efeitos a 1 de Setembro de 2007, os docentes abaixo indicados:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/06/112000000/2590625907.pdf)
 

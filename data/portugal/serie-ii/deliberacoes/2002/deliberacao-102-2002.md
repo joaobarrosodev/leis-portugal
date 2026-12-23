@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Autorizada aos profissionais de enfermagem abaixo mencionados a equiparação a 
 
 Nome ... Local de trabalho ... Início ... Termo
 
-Carlos Alberto Abreu ... C. S. Arganil ... 1-1-2002 ... 31-7-2002
+[nome] ... C. S. Arganil ... 1-1-2002 ... 31-7-2002
 
-Aida Isabel Domingues Mendes Távora ... C. S. Mira ... 8-10-2001 ... 31-7-2002
+[nome] ... [nome] ... 8-10-2001 ... 31-7-2002
 
-Marília Lourenço Simões ... C. S. Mira ... 1-10-2002 ... 31-3-2003
+[nome] ... [nome] ... 1-10-2002 ... 31-3-2003
 
 (Não carece de fiscalização do Tribunal de Contas.)
 

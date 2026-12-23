@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26541-1936-691997
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26541-1936-691997
+  content_url: https://files.diariodarepublica.pt/1s/1936/04/09400/04470447.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:41:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eefca3d3e4d6d3e68be31808cc54e7916893fbcecb4c1b17975970007d317682
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:41:52Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26541
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/04/09400/04470447.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/04/09400/04470447.pdf)
+
+Sendo necessário providenciar quanto às despesas com a aquisição de valores postais destinados à colónia de Angola, visto que na tabela de despesa do orçamento privativo da Administração dos Correios, Telégratos e Telefones da mesma colónia não foi inserita a verba para êsse fim, e considerando o que o governador geral da mesma colónia informou ;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e por motive de urgência;
+
+Usando da faculdade conferida pelo n.º 4.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º O governador geral da colónia de Angola é autorizado a abrir, com as formalidades legais, um crédito especial de 100.000,00, destinado à aquisição de. valores postais no corrente ano econômico de 1935-1936 (dezóito meses), utilizando para contrapartida as disponibilidades existentes na verba destinada aos vencimentos do pessoal dos quadros aprovados por lei e inscrita no artigo 1.º, n.º 1), alínea a), da tabela de despesa do orçamento privativo da despesa da Administração dos Correios, Telégrafos e Telefones de Angola, anexo ao orçamento geral da eolónia em vigor.
+
+Art: 2.º O referido erédito de 100.000,00 deverá ser adicionado à referida tabela de despesa e desdobrado pela seguinte forma:
+
+A pagar na metrópole — 97.500,00.
+
+A pagar na colônia — 2.500,00.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colómia de Angola. |
+
+Paços do Govêrno da República, 23 de Abril do 1936. — Axtónio ÓSCAR DE FRAGoso CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado.

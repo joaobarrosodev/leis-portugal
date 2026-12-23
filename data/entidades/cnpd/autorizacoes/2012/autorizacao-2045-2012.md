@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42253
 title: Autorização da CNPD n.º 2045/2012
 short_title: null
-summary: MARIA DE LURDES ROQUE MONSANTO SOUSA — Videovigilância - Instalações - Bairro do Condado - Lisboa
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE LURDES ROQUE MONSANTO SOUSA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.º 9895/08
 AUTORIZAÇÃO N.º 2045/2012
 I. O Pedido
-Maria de Lurdes Roque Monsanto Sousa veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Bairro do Condado, 566 - B3 em Lisboa.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no [morada].
 A responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 2 câmaras que estão direccionadas para a entrada do estabelecimento.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -116,7 +116,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.º n.º 2 e 28.9 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria de Lurdes Roque Monsanto Sousa 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres: «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem».
@@ -134,6 +134,6 @@ ou investigação criminal), razão pela qual os pedidos de acesso devem ser enc
 10. As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras incidir regularmente sobre estes durante a actividade laboral (cf. artigo 20.º do Código do Trabalho).
 11. A recolha de imagens deve confinar-se ao perímetro da propriedade e não podem envolver a recolha de imagens nas zonas limítrofes ou na via pública.
 Lisboa, 5 maRco L012u
-Ana Roque (Relator), Luís Barroso, Vasco Almeida, Luís Paiva de Andrade, Helena
+Ana [nome] (Relator), Luís Barroso, Vasco Almeida, Luís Paiva de Andrade, Helena
 António, Carlos Lobo
 Luis Silveira (Presidente)

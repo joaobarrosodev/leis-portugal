@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3387911:por
 title: Declaração de Rectificação n.º 1235/2011
 short_title: null
-summary: Autoriza ao assistente de neurorradiologia João Fernando Cardoso Teixeira a passagem ao regime de horário de tempo
-  parcial, com a duração de dezoito horas semanais
+summary: Autoriza ao assistente de neurorradiologia [nome] a passagem ao regime de horário de tempo parcial, com a duração
+  de dezoito horas semanais
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1235/2011
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011, a p. 4236, rectifica-se que onde se lê «Por deliberação do conselho de administração [...], foi autorizado ao assistente de neurorradiologia João Fernando Cardoso Teixeira a passagem ao regime de horário de tempo parcial, com a duração de dezoito horas semanais [...] por um período de um ano, com início em 1 de Maio de 2010» deve ler-se «Por deliberação do conselho de administração [...] foi autorizado ao assistente de neurorradiologia João Fernando Cardoso Teixeira a passagem ao regime de horário de tempo parcial, com a duração de dezoito horas semanais [...] por um período de um ano, com início em 1 de Setembro de 2010».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011, a p. 4236, rectifica-se que onde se lê «Por deliberação do conselho de administração [...], foi autorizado ao assistente de neurorradiologia [nome] a passagem ao regime de horário de tempo parcial, com a duração de dezoito horas semanais [...] por um período de um ano, com início em 1 de Maio de 2010» deve ler-se «Por deliberação do conselho de administração [...] foi autorizado ao assistente de neurorradiologia [nome] a passagem ao regime de horário de tempo parcial, com a duração de dezoito horas semanais [...] por um período de um ano, com início em 1 de Setembro de 2010».
 
 12 de Julho de 2011. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

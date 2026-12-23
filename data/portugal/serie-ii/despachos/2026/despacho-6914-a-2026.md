@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ I - Delegação de competências próprias
 
 1 - Ao abrigo do n.º 2 do artigo 9.º do Estatuto do Pessoal Dirigente e do n.º 1 do artigo 196.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (LTFP), delego nos Secretários-Gerais Adjuntos do Governo, com faculdade de subdelegação, e sem prejuízo do poder de avocação, as competências relativas:
 
-1.1 - No Secretário-Geral Adjunto do Governo, licenciado Joaquim Maria Reis Catarino Biancard Cruz:
+1.1 - No Secretário-Geral Adjunto do Governo, licenciado [nome]:
 
 a) À organização, funcionamento e gestão da Direção de Serviços de Suporte à Decisão, com exceção das competências no domínio da integridade e da transparência;
 
@@ -186,7 +188,7 @@ b) À organização, funcionamento e gestão da Divisão de Cooperação Institu
 
 c) Às atribuições conferidas pelas alíneas e) a g) do n.º 3 do artigo 5.º do anexo i ao [Decreto-Lei n.º 43-B/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938), de 2 de julho, quanto à publicação dos diplomas do Governo no Diário da República, aqui se incluindo as retificações para correção de erros materiais provenientes de divergência entre o texto original e o texto publicado e o arquivamento dos originais respetivos, de acordo com as orientações do membro do Governo responsável pelo processo legislativo.
 
-1.2 - Na Secretária-Geral Adjunta do Governo, licenciada Mafalda Sofia Nunes Lopes dos Santos:
+1.2 - Na Secretária-Geral Adjunta do Governo, licenciada [nome]:
 
 a) À organização, funcionamento e gestão das seguintes unidades orgânicas:
 
@@ -198,11 +200,11 @@ iii) Núcleo de Coordenação de Desempenho;
 
 b) À instauração de procedimentos disciplinares, nos termos do n.º 1 do artigo 196.º da LTFP.
 
-1.3 - No Secretário-Geral Adjunto do Governo, licenciado Carlos Daniel Batalha do Rosário:
+1.3 - No Secretário-Geral Adjunto do Governo, licenciado [nome]:
 
 À organização, funcionamento e gestão da Direção de Serviços de Comunicação Institucional, com exceção das competências respeitantes à cooperação institucional e relações internacionais.
 
-1.4 - Na Secretária-Geral Adjunta do Governo, licenciada Maria de Fátima Rodrigues Henriques Costa Ferreira:
+1.4 - Na Secretária-Geral Adjunta do Governo, licenciada [nome]:
 
 a) À organização, funcionamento e gestão das seguintes unidades orgânicas e equipas multidisciplinares:
 
@@ -244,7 +246,7 @@ xv) Qualificar como acidente de trabalho os acidentes sofridos pelos trabalhador
 
 xvi) Praticar os atos necessários ao regular funcionamento do Arquivo, designadamente os inerentes à formalização dos processos de transferência ou incorporação na Secretaria-Geral, garantindo as condições adequadas à sua utilização, conservação e acesso.
 
-1.5 - No Secretário-Geral Adjunto do Governo, o mestre Rui Nuno Almeida Dias Fernandes:
+1.5 - No Secretário-Geral Adjunto do Governo, o mestre [nome]:
 
 a) À organização, funcionamento e gestão das seguintes unidades orgânicas e equipas multidisciplinares:
 
@@ -256,7 +258,7 @@ iii) Equipa Multidisciplinar de Avaliação de Risco;
 
 b) À autorização e à emissão dos meios de pagamento, nos termos do n.º 1 do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de julho, na sua redação atual.
 
-1.6 - No Secretário-Geral Adjunto do Governo, o mestre Filipe Manuel Lourenço Pereira:
+1.6 - No Secretário-Geral Adjunto do Governo, o mestre [nome]:
 
 a) À organização, funcionamento e gestão das seguintes unidades orgânicas e equipas multidisciplinares:
 
@@ -290,9 +292,9 @@ II - Subdelegação de competências
 
 1 - No uso da faculdade que me foi concedida pelo n.º 1 do Despacho n.º 6548/2026, de 22 de maio, do Ministro da Presidência, subdelego nos Secretários-Gerais Adjuntos do Governo, sem prejuízo do poder de avocação, as competências para:
 
-1.1 - Na Secretária-Geral Adjunta do Governo, licenciada Mafalda Sofia Nunes Lopes dos Santos, instaurar inquéritos e sindicâncias aos serviços, nos termos do n.º 1 do artigo 229.º da LTFP.
+1.1 - Na Secretária-Geral Adjunta do Governo, licenciada [nome], instaurar inquéritos e sindicâncias aos serviços, nos termos do n.º 1 do artigo 229.º da LTFP.
 
-1.2 - Na Secretária-Geral Adjunta do Governo, licenciada Maria de Fátima Rodrigues Henriques Costa Ferreira:
+1.2 - Na Secretária-Geral Adjunta do Governo, licenciada [nome]:
 
 a) Autorizar a celebração de acordos de cedência de interesse público, nos termos do n.º 2 do artigo 241.º da LTFP;
 
@@ -304,7 +306,7 @@ d) Autorizar a concessão e renovação de licença especial para o exercício t
 
 e) Autorizar a equiparação a bolseiro no País, nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de agosto, na sua redação atual.
 
-1.3 - No Secretário-Geral Adjunto do Governo, o mestre Rui Nuno Almeida Dias Fernandes:
+1.3 - No Secretário-Geral Adjunto do Governo, o mestre [nome]:
 
 a) Autorizar as alterações orçamentais das subentidades que integram a Ação Governativa e Secretaria-Geral nos termos do disposto nas normas estabelecidas na Lei de Enquadramento Orçamental e no decreto-lei de Enquadramento Orçamental, desde que não careçam de intervenção do membro do Governo responsável pela área das finanças;
 
@@ -318,7 +320,7 @@ e) Autorizar o alojamento em estabelecimento hoteleiro superior a três estrelas
 
 f) Autorizar, dentro dos limites estabelecidos anualmente pelo Orçamento de Estado, as transferências de verbas para os orçamentos dos serviços de origem dos trabalhadores que beneficiem do acesso à dotação centralizada na Presidência do Conselho de Ministros, nos termos do n.º 2 do artigo 27.º do Estatuto do Perito Nacional Destacado, aprovado em anexo ao [Decreto-Lei n.º 129/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2025-992627241), de 24 de dezembro.
 
-1.4 - No Secretário-Geral Adjunto do Governo, o mestre Filipe Manuel Lourenço Pereira:
+1.4 - No Secretário-Geral Adjunto do Governo, o mestre [nome]:
 
 a) Autorizar, nos termos da Lei do Orçamento do Estado aplicável, em situações excecionais e devidamente fundamentadas e desde que demonstrada a impossibilidade de satisfação das necessidades por via de recursos próprios, a aquisição de serviços cujo objeto sejam estudos, pareceres, projetos, serviços de consultoria ou outros serviços especializados, incluindo a renovação de eventuais contratos em vigor, até ao limite de 5 .000 € (cinquenta mil euros);
 
@@ -330,7 +332,7 @@ d) Autorizar o aluguer de veículos por prazo não superior a 60 dias, nos termo
 
 III - Disposições comuns
 
-1 - Nos termos do artigo 42.º do CPA, designo, para me substituir nas minhas faltas, ausências ou impedimentos, o Secretário-Geral Adjunto do Governo, licenciado Joaquim Maria Reis Catarino Biancard Cruz.
+1 - Nos termos do artigo 42.º do CPA, designo, para me substituir nas minhas faltas, ausências ou impedimentos, o Secretário-Geral Adjunto do Governo, licenciado [nome].
 
 2 - Mantenho as competências referentes à Equipa Multidisciplinar de Transição Governativa e à Equipa Multidisciplinar de Apoio aos Gabinetes Governamentais, que funcionarão na minha dependência direta.
 
@@ -338,9 +340,9 @@ III - Disposições comuns
 
 4 - Para efeitos do número anterior, ficam expressamente ratificados, ao abrigo da mesma disposição legal:
 
-a) Os atos praticados pelo mestre João Manuel Domingos da Silva Rolo, no exercício de funções de Secretário-Geral Adjunto do Governo, entre 9 de abril de 2026 e 17 de maio de 2026, data da cessação de funções;
+a) Os atos praticados pelo mestre [nome], no exercício de funções de Secretário-Geral Adjunto do Governo, entre 9 de abril de 2026 e 17 de maio de 2026, data da cessação de funções;
 
-b) Os atos praticados pelo mestre Rui Nuno Almeida Dias Fernandes, no exercício de funções de Secretário-Geral Adjunto do Governo, no âmbito das competências que lhe foram cometidas pelo presente despacho, desde 18 de maio de 2026, data da respetiva nomeação, e até à data da publicação do presente despacho.
+b) Os atos praticados pelo mestre [nome], no exercício de funções de Secretário-Geral Adjunto do Governo, no âmbito das competências que lhe foram cometidas pelo presente despacho, desde 18 de maio de 2026, data da respetiva nomeação, e até à data da publicação do presente despacho.
 
 28 de maio de 2026. - O Secretário-Geral do Governo, António Vicente.
 

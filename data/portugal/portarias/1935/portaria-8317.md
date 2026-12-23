@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8317-1935-539654
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8317-1935-539654
+  content_url: https://files.diariodarepublica.pt/1s/1935/12/29300/18971897.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d9293f7648f7e152ad2a0830632ee5d118dc2676a38c79fe190569047420c46f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:58Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8317
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/29300/18971897.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/29300/18971897.pdf)
+
+Tendo em vista o parecer da comissão de heráldica da Associação dos Arqueólogos Portagueses 6 atendendo ao que foi representado pela comissão administrativa da Câmara Municipal do concelho de Melgaço, distrito de Viana do Castelo: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que a constituição heráldica das armas, bandeira e sêlo daquele Município seja a seguinte:
+
+Armas: de prata com um monte de negro, sustendo um castelo de vermelho aberto e iluminado do campo e acompanhado por dois leões de vermelho armados e linguados do mesmo, sustidos no monte, afrontados e sustendo, em chefe, nas mãos, uma quina antiga de Portugal de azul com onze besantes de prata. Em contrachefe três faixas ondadas, duas de prata e uma de azul. Coroa mural de prata de quatro tôrres. Listel branco com os dizeres: «Vila de Melgaço».
+
+Bandeira : de vermelho. Cordões e borlas de prata e de vermelho. Lança e haste douradas.
+
+Selo: circular; tendo ao centro as peças das armas. sem indicação dos esmaltes. Em volta, dentro de círculos concêntricos, os dizeres: «Câmara Municipal de Melgaço».
+
+Ministério do Interior, 17 de Dezembro de 1935. — O Ministro do Interior, Henrique Linhares de Lima.

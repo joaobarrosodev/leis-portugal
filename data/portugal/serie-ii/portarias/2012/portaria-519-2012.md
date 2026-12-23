@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Manda o general Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 20012, ingressar no quadro permanente do serviço de medicina veterinária no posto de tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, o seguinte militar:
 
-Alferes aluno 07037105 David Manuel Oliveira Figueiredo de la Cueva Couto - 14,39
+Alferes aluno [número] [nome] - 14,39
 
 Conta a antiguidade no posto de alferes desde 01 de outubro de 2010.
 

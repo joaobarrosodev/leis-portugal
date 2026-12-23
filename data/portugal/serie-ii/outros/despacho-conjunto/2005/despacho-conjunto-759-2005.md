@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Despacho conjunto n.º 759/2005. - Considerando que a [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, definiu a estrutura orgânica do QCA III, prevendo, no que se refere à Intervenção Operacional Regional do Norte, que o respectivo gestor é apoiado, no exercício das suas funções, pelos gestores dos eixos prioritários da referida intervenção operacional.
 
-Considerando que, nos termos do n.º 3 do artigo 1.º do anexo III à mesma resolução, foi a licenciada Teresa Cristina Costa Leite de Azevedo nomeada gestora do eixo prioritário relativo a acções integradas de base territorial da Intervenção Operacional Regional do Norte;
+Considerando que, nos termos do n.º 3 do artigo 1.º do anexo III à mesma resolução, foi a licenciada [nome] nomeada gestora do eixo prioritário relativo a acções integradas de base territorial da Intervenção Operacional Regional do Norte;
 
 Considerando que a actual gestora daquele eixo prioritário pediu a sua exoneração:
 
@@ -112,7 +114,7 @@ Determina-se:
 
 Ao abrigo do disposto no n.º 3 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, e na alínea j) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, ambos com a redacção que lhes foi dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto:
 
-1 - A licenciada Teresa Cristina Costa Leite de Azevedo é exonerada, a seu pedido, como gestora do eixo prioritário relativo a acções integradas de base territorial da Intervenção Operacional Regional do Norte.
+1 - A licenciada [nome] é exonerada, a seu pedido, como gestora do eixo prioritário relativo a acções integradas de base territorial da Intervenção Operacional Regional do Norte.
 
 2 - O presente despacho produz efeitos a partir de 5 de Setembro de 2005.
 

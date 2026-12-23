@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:889939920:por
 title: Regulamento n.º 1100/2024
 short_title: null
-summary: Aprovação do Regulamento do Teatro Ribeiro Conceição do Município de Lamego.
+summary: Aprovação do Regulamento do Teatro [nome] de Lamego.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ validation:
 
 # Regulamento n.º 1100/2024
 
-Aprovação da alteração do Regulamento do Teatro Ribeiro Conceição do Município de Lamego
+Aprovação da alteração do Regulamento do Teatro [nome] de Lamego
 
-Francisco Manuel Lopes, Presidente da Câmara Municipal de Lamego, torna público, nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, no uso da competência conferida pela alínea t) do n.º 1 do artigo 35.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em conjugação com o artigo 56.º da referida Lei, que a Assembleia Municipal em sessão ordinária realizada no dia 28 de junho de 2024, sob proposta da Câmara Municipal aprovada na reunião ordinária de 21 de maio de 2024, aprovou o projeto de alteração do Regulamento do Teatro Ribeiro Conceição do Município de Lamego, que ora se publica, e que entrará em vigor no 1.º dia útil após a sua publicação no Diário da República, conforme o disposto no artigo 47.º da presente alteração, conjugado com os artigos 139.º e 140.º, ambos do supracitado Código do Procedimento Administrativo.
+Francisco Manuel Lopes, Presidente da Câmara Municipal de Lamego, torna público, nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, no uso da competência conferida pela alínea t) do n.º 1 do artigo 35.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em conjugação com o artigo 56.º da referida Lei, que a Assembleia Municipal em sessão ordinária realizada no dia 28 de junho de 2024, sob proposta da Câmara Municipal aprovada na reunião ordinária de 21 de maio de 2024, aprovou o projeto de alteração do Regulamento do Teatro [nome] de Lamego, que ora se publica, e que entrará em vigor no 1.º dia útil após a sua publicação no Diário da República, conforme o disposto no artigo 47.º da presente alteração, conjugado com os artigos 139.º e 140.º, ambos do supracitado Código do Procedimento Administrativo.
 
 21 de agosto de 2024. - O Presidente da Câmara Municipal, Francisco Manuel Lopes.
 
-Regulamento do Teatro Ribeiro Conceição do Município de Lamego
+Regulamento do Teatro [nome] de Lamego
 
 Nota justificativa
 
-O Município de Lamego, ciente das necessidades de atualizar e regulamentar as atividades dos seus equipamentos culturais, nomeadamente o Teatro Ribeiro Conceição enquanto centro cultural de excelência do concelho que aliando a valorização da sua memória histórica com um discurso artístico e criativo contemporâneo, que valorize os atores culturais, através da realização de eventos e projetos multiculturais em estrita ligação com as estruturais locais, regionais e nacionais tem necessidade de atualizar a sua forma de funcionamento de forma a permitir que o mesmo cumpre todas as funções para o qual foi criado.
+O Município de Lamego, ciente das necessidades de atualizar e regulamentar as atividades dos seus equipamentos culturais, nomeadamente o Teatro [nome] enquanto centro cultural de excelência do concelho que aliando a valorização da sua memória histórica com um discurso artístico e criativo contemporâneo, que valorize os atores culturais, através da realização de eventos e projetos multiculturais em estrita ligação com as estruturais locais, regionais e nacionais tem necessidade de atualizar a sua forma de funcionamento de forma a permitir que o mesmo cumpre todas as funções para o qual foi criado.
 
 ### CAPÍTULO I
 
@@ -122,7 +124,7 @@ O presente Regulamento é elaborado ao abrigo do n.º 7 do artigo 112.º e artig
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento estabelece o regime de funcionamento, de acolhimento do público, de segurança das instalações, conduta e de utilização geral bem como os critérios de cedência das respetivas do Teatro Municipal de Lamego, Teatro Ribeiro Conceição - doravante designado TRC ou, simplesmente, Teatro.
+O presente Regulamento estabelece o regime de funcionamento, de acolhimento do público, de segurança das instalações, conduta e de utilização geral bem como os critérios de cedência das respetivas do Teatro Municipal de Lamego, Teatro [nome] - doravante designado TRC ou, simplesmente, Teatro.
 
 ###### Artigo 3.º — Âmbito de aplicação
 
@@ -132,7 +134,7 @@ As disposições das presentes Normas vinculam os funcionários e os utentes do 
 
 ###### Artigo 4.º — Natureza Jurídica e Sede
 
-O Teatro Ribeiro Conceição, localizado na Av. Visconde Guedes Teixeira, em Lamego, é propriedade do Município de Lamego, pessoa coletiva de direito público, titular do número de identificação de pessoa coletiva 506 572 211, com sede na Rua Padre Alfredo Pinto Teixeira.
+O Teatro [nome], localizado na Av. Visconde Guedes Teixeira, em Lamego, é propriedade do Município de Lamego, pessoa coletiva de direito público, titular do número de identificação de pessoa coletiva [número], com sede na [morada]
 
 ###### Artigo 5.º — Gestão
 
@@ -148,7 +150,7 @@ O Teatro Ribeiro Conceição, localizado na Av. Visconde Guedes Teixeira, em Lam
 
 ### CAPÍTULO III — FUNCIONAMENTO
 
-###### Artigo 7.º — Instalações do Teatro Ribeiro Conceição
+###### Artigo 7.º — Instalações do Teatro [nome]
 
 1 - As instalações do TRC estão distribuídas por quatro pisos, compreendendo os principais espaços funcionais a seguir indicados:
 
@@ -686,7 +688,7 @@ As situações não previstas no presente documento, bem como quaisquer dúvidas
 
 Declaração
 
-Declaro, na qualidade de representante do cessionário, que aceito e assumo a responsabilidade integral pelo cumprimento das regras de cedência de espaço do Teatro Ribeiro de Conceição.
+Declaro, na qualidade de representante do cessionário, que aceito e assumo a responsabilidade integral pelo cumprimento das regras de cedência de espaço do Teatro [nome].
 
 O representante do Cessionário
 

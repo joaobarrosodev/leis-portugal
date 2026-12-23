@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6616-1930-531393
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6616-1930-531393
+  content_url: https://files.diariodarepublica.pt/1s/1930/01/01700/01080108.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c94f6912d190ba26586995817b775abae98f492c1a9e0771c65a6f3da6e5881f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:42Z'
+  checked_at: '2026-12-23T14:49:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6616
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/01700/01080108.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/01700/01080108.pdf)
+
+Convindo modificar desde já o disposto no regulamento. interno do Cológio Militar por forma a permitir que 'as . - praças de pré que ali servem fiquem súbordinadas a um comando único, o que traz apreciáveis vantagens para O serviço do mesmo Cológio e para a disciplina e administração das referidas praças: manda o Govêrno da Répública Portuguesa, pelo Ministro da Guerra, aprovar e pôr ém execução as seguintes disposições, que alteram o que actualmente está preceituado sôbre o assunto:
+
+- Artigo 1.º As pragas de pré quo servem no Colégio Militar, seja qual fôr a natureza do serviço quo desempenham, passam a constituir a formação do comando do mesmo Colégio. .
+
+§ único. Farão parte da formação do comando os so-Hpedes e viaturas destinados ao serviço do mesmo esta: “belecimento. o
+
+Art. 2.º A formação do comando terá por comandante o instrutor de equitação. .
+
+& único. Para efeitos de abono de gratificação o comando da formação será considerado como comando de esquadrão. .
+
+Art. 3.º O- serviço na formação será regulado na parte aplicável pelo regulamento geral do serviço do exóreito, quando não alterado por disposições especiais do regulamento. do serviço interno do Colégio Militar.
+
+- Art. 4.º Para exceução do serviço intorno próprio da formação disporá esta de um primeiro sargento e quatro segundos sargentos dos que taçam parto do actual quadro do Colégio. .
+
+& único. Um dos segundos sargentos a que êste artigo so refere ficará especiulmento encarregado do serviço das cavalariças, compreendendo o trato dos solípedes, o das carroças, o da arrecadação dos arreios e os depósitos do grão e palha. Êste sargento deverá pertencer à arma de cavalaria.
+
+Art. 5.º Às praças liconciadas que foram contratadas para servirem no Colégio Militar serio mantidos todos | os direitos e regalias que lhes foram conferidos polos respectivos contratos.
+
+Paços do Govêrno da República, 7 de Janciro de 1930. — O Ministro da Guerra, Hamilcar Barcinio Pinto. 1 SERIE —NOMERO 17

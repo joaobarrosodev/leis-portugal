@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:80138
 title: Autorização da CNPD n.º 7318/2015
 short_title: null
-summary: Carla Sofia Fernandes Branco Lopes João — Estudo
+summary: '[nome] — Estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carla Sofia Fernandes Branco Lopes João'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7318/2015
 I. Pedido
-Carla Sofia Fernandes Branco Lopes João notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado " Fatores Preditivos para o Desenvolvimento de
 Miringosclerose após Miringotomia com Colocação de Tubos Transtimpânicos".
 Este estudo prevê a participação de aproximadamente 130 doentes com indicação para miringotomia com colocação de tubos transtimpânicos uni ou bilateral seguidos no Serviço de Otorrinolaringologia do hospital de Vila Franca de Xira.
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Carla Sofia Fernandes Branco Lopes João;
+Responsável pelo tratamento: [nome];
 Finalidade: "Fatores Preditivos para o Desenvolvimento de Miringosclerose após
 Miringotomia com Colocação de Tubos Transtimpânicos";
 Categoria de Dados pessoais tratados: código do participante; idade; género;

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, prevê no artigo 23.º a renovação da comissão de serviço dos titulares dos cargos de direção intermédia;
 
-Considerando que o licenciado Jorge Manuel Ramos Afonso de Magalhães corresponde ao perfil pretendido para continuar as atribuições e objetivos do Departamento de Metodologia e Sistemas de Informação do INE, I. P., e que o mesmo detém as características especificamente adequadas ao exercício do cargo de diretor, cargo de direção intermédia do 1.º grau;
+Considerando que o licenciado [nome] corresponde ao perfil pretendido para continuar as atribuições e objetivos do Departamento de Metodologia e Sistemas de Informação do INE, I. P., e que o mesmo detém as características especificamente adequadas ao exercício do cargo de diretor, cargo de direção intermédia do 1.º grau;
 
-O Conselho Diretivo deliberou renovar a comissão de serviço do Diretor do Departamento de Metodologia e Sistemas de Informação do INE, I. P., licenciado Jorge Manuel Ramos Afonso de Magalhães, a partir de 1 de janeiro de 2023.
+O Conselho Diretivo deliberou renovar a comissão de serviço do Diretor do Departamento de Metodologia e Sistemas de Informação do INE, I. P., licenciado [nome], a partir de 1 de janeiro de 2023.
 
 22 de dezembro de 2022. - O Presidente do Conselho Diretivo, Francisco Lima.
 

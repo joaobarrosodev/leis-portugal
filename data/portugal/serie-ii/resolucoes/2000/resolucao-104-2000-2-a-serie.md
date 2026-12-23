@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 Resolução n.º 104/2000 (2.ª série). - O edifício sede do Ministério da Administração Interna na Praça do Comércio, em Lisboa, não oferece condições para instalação adequada da maioria dos seus serviços, permanecendo ali instalados alguns deles em situação muito limitada, pondo em causa o seu melhor funcionamento. Outros serviços daquele Ministério encontram-se dispersos pela cidade de Lisboa, o que implica dispêndios acrescidos.
 
-O Ministério da Administração Interna pretende adquirir para o Estado, mediante a celebração prévia de um contrato-promessa de compra e venda com eficácia real, o imóvel sito em Lisboa, no Largo de Rafael Bordalo Pinheiro, 13 a 19, para ocorrer às situações mais urgentes quanto à instalação de alguns dos seus serviços e organismos.
+O Ministério da Administração Interna pretende adquirir para o Estado, mediante a celebração prévia de um contrato-promessa de compra e venda com eficácia real, o imóvel sito em Lisboa, no Largo [morada] a 19, para ocorrer às situações mais urgentes quanto à instalação de alguns dos seus serviços e organismos.
 
 Considerando que tal aquisição permite boa adaptação à função pretendida e a localização reúne as condições adequadas à urgente instalação dos serviços que se encontram dispersos, com vista a maximizar a sua operacionalidade, bem como redistribuir racionalmente os espaços do edifício da Praça do Comércio, em situação de sobreocupação;
 
@@ -115,7 +117,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolveu:
 
-1 - Autorizar a Direcção-Geral do Património, ao abrigo do n.º 2 do artigo 1.º do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 227/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1985-183014), de 4 de Julho, a adquirir o imóvel sito no Largo de Rafael Bordalo Pinheiro, 13 a 19, Lisboa, concelho de Lisboa, inscrito na matriz predial urbana da freguesia do Sacramento sob o artigo 153, descrito na 5.ª Conservatória do Registo Predial de Lisboa sob o n.º 6076, a fl. 181 v.º do livro B-17, pela importância de 251 000 000$00, correspondente a E 1 251 982,72, com dispensa da realização de oferta pública prevista no n.º 3 da [Resolução do Conselho de Ministros n.º 20/83](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/20-1983-308559), de 31 de Janeiro.
+1 - Autorizar a Direcção-Geral do Património, ao abrigo do n.º 2 do artigo 1.º do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 227/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1985-183014), de 4 de Julho, a adquirir o imóvel sito no Largo [morada] a 19, Lisboa, concelho de Lisboa, inscrito na matriz predial urbana da freguesia do Sacramento sob o artigo [número], descrito na 5.ª Conservatória do Registo Predial de Lisboa sob o n.º 6076, a fl. 181 v.º do livro B-17, pela importância de 251 000 000$00, correspondente a E 1 251 982,72, com dispensa da realização de oferta pública prevista no n.º 3 da [Resolução do Conselho de Ministros n.º 20/83](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/20-1983-308559), de 31 de Janeiro.
 
 2 - O pagamento do preço da aquisição é efectuado da seguinte forma:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 916/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Março de 2006, foi Luís Manuel Facco Simões Ferreira, chefe de serviço de pedopsiquiatria do quadro do Hospital de D. Estefânia, nomeado director do Departamento de Saúde Mental da Infância e da Adolescência, com efeitos a 22 de Março de 2006.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Março de 2006, foi [nome], chefe de serviço de pedopsiquiatria do quadro do Hospital de D. Estefânia, nomeado director do Departamento de Saúde Mental da Infância e da Adolescência, com efeitos a 22 de Março de 2006.
 
 26 de Maio de 2006. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

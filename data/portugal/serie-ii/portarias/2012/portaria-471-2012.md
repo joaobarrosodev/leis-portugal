@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1584042:por
 title: Portaria n.º 471/2012
 short_title: null
-summary: Ingresso na especialidade MED do ALF/134686-F, João Pedro Cardoso Felício
+summary: Ingresso na especialidade [nome]/[número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado, que concluiu o Curso de Mestrado em Aeronáutica Militar, da especialidade de Medicina em 21 de junho de 2012, tenha o posto e ingresse no quadro que lhe vai indicado, desde 22 de junho de 2012, nos termos do n.º 1 do artigo 167.º, dos n.os 1 e 2 do artigo 213.º e do n.º 1 do artigo 249.º, do Estatuto dos Militares das Forças Armadas, aprovado pelo Decreto-Lei n.º 236/1999, de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto.
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 ALF, o:
 
-ALFG MED 134686 F João Pedro Cardoso Felício AFA
+[nome] [número] F [nome]
 
 Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 

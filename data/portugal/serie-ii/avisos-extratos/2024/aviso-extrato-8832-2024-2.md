@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ Lista nominativa de transição de assistente operacionais para a Câmara Munici
 
 | Caracterização de Posto deTrabalho | Nome | Carreira | Categoria | NívelRemuneratório | Observações |
 | --- | --- | --- | --- | --- | --- |
-| - Funções de natureza executiva, de caráter manual ou mecânico, enquadradas em diretivas gerais bem definidas e com graus de complexidade variáveis;- Execução de tarefas de apoio elementares, indispensáveis ao funcionamento dos órgãos e serviços, podendo compor esforço físico;- Responsabilidade pelos equipamentos sob sua guarda e pela sua correta utilização, procedendo, quando necessário à manutenção e reparação dos mesmos; | Ana Maria Santos Rodrigues | AssistenteOperacional | AssistenteOperacional | 5 | a) |
-| Ana Cristina Aparício Teodoro Pedreira | AssistenteOperacional | AssistenteOperacional | 5 | d) |  |
+| - Funções de natureza executiva, de caráter manual ou mecânico, enquadradas em diretivas gerais bem definidas e com graus de complexidade variáveis;- Execução de tarefas de apoio elementares, indispensáveis ao funcionamento dos órgãos e serviços, podendo compor esforço físico;- Responsabilidade pelos equipamentos sob sua guarda e pela sua correta utilização, procedendo, quando necessário à manutenção e reparação dos mesmos; | [nome] | AssistenteOperacional | AssistenteOperacional | 5 | a) |
+| [nome] | [nome] | AssistenteOperacional | 5 | d) |  |
 
 a) Trabalhador com Contrato de Trabalho em Funções Públicas por Tempo Indeterminado
 

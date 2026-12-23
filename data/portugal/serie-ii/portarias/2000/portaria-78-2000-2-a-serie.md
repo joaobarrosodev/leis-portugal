@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ Quadro de oficiais TOCART:
 
 Major:
 
-CAP TOCART Q 013250-A, Amílcar António Sebastião - CFMTFA.
+CAP TOCART Q [número], [nome] - CFMTFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TOCART 036525-E, Jerónimo Joaquim Coelho dos Santos Silva, verificada em 7 de Abril de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ TOCART [número], [nome], verificada em 7 de Abril de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 7 de Abril de 1999.
 

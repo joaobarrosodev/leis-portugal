@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2755/2009
 
-Para os devidos efeitos se rectifica que, no despacho (extracto) n.º 10 185/2009, inserto no Diário da República, 2.ª série, n.º 74, de 16 de Abril de 2009, a p. 15 497, relativo ao período de equiparação a bolseiro fora do País do Doutor Paulo Jorge Fonseca Ferreira da Cunha, onde se lê «de 4 a 8 de Junho» deve ler-se «de 4 a 7 Junho».
+Para os devidos efeitos se rectifica que, no despacho (extracto) n.º 10 185/2009, inserto no Diário da República, 2.ª série, n.º 74, de 16 de Abril de 2009, a p. 15 497, relativo ao período de equiparação a bolseiro fora do País do Doutor [nome], onde se lê «de 4 a 8 de Junho» deve ler-se «de 4 a 7 Junho».
 
 27 de Outubro de 2009. - O Presidente do Conselho Directivo, José Neves Cruz.
 

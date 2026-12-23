@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus
 
 Acordam no Tribunal Constitucional:
 
-Nestes autos de recurso de constitucionalidade, em que é recorrente o Ministério Público e recorrido A. , residente na Rua …, … – Porto,
+Nestes autos de recurso de constitucionalidade, em que é recorrente o Ministério Público e recorrido A. , residente na [morada]
 
 Considerando que o recurso havia sido obrigatoriamente interposto de decisão que aplicara norma (a do artigo 64.º, n.º 5, do Código da Estrada) em momento precedente julgada inconstitucional pelo Tribunal Constitucional [artigo 280.º, n.º 5, da Constituição da República (CRP)];
 

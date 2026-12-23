@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -278,23 +280,23 @@ VII.5 - O processo integral do concurso pode ser consultado pelos/as candidatos/
 
 VIII - Júri do concurso:
 
-Presidente: Edmundo Heitor da Silva Monteiro, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Presidente: [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais:
 
-António Joaquim Rosa Amorim Barbosa, Professor Catedrático do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
+[nome], Professor Catedrático do Departamento de Física da Faculdade de Ciências da Universidade de Lisboa;
 
-Katharina Lorenz, Investigadora Coordenadora do Instituto Superior Técnico da Universidade de Lisboa;
+[nome], Investigadora Coordenadora do Instituto Superior Técnico da Universidade de Lisboa;
 
-Luís António Ferreira Martins Dias Carlos, Professor Catedrático do Departamento de Física da Universidade de Aveiro;
+[nome], Professor Catedrático do Departamento de Física da Universidade de Aveiro;
 
-Miguel Sousa da Costa, Professor Catedrático do Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto;
+[nome], Professor Catedrático do Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto;
 
-José António de Carvalho Paixão, Professor Catedrático do Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Catedrático do Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Maria Constança Mendes Pinheiro da Providência Santarém e Costa, Professora Catedrática do Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+[nome], Professora Catedrática do Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Prof. Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático e Vice-Reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Prof. Doutor José António de Carvalho Paixão, Professor Catedrático do Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Prof. [nome], Professor Catedrático e Vice-Reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Prof. [nome], Professor Catedrático do Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Para constar se lavrou o presente Edital, que vai ser publicado na 2.ª série do Diário da República, na Bolsa de Emprego Público (BEP), e em língua portuguesa e inglesa, na plataforma informática Apply UC e no portal EURAXESS Portugal, em https://www.euraxess.pt/.
 

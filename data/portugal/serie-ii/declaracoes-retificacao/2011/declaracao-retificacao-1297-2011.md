@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração de rectificação n.º 1297/2011
 
-Por ter saído com inexactidão o despacho n.º 10015/2011 no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2011, rectifica-se que onde se lê «Ana Isabel Lasso de La Vega e Charters Amaral Marques» deve ler-se «Ana Isabel Lasso de la Vega e Charters».
+Por ter saído com inexactidão o despacho n.º 10015/2011 no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2011, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 16 de Agosto de 2011. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo de Sacadura Cabral Portas.
 

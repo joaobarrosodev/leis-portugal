@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -240,7 +242,7 @@ Para constar se lavrou o presente Edital e outros de igual teor, que vão ser af
 
 www.cm-ilhavo.pt e 2.ª série do Diário da República.
 
-E eu,Rui Manuel Pais Farinha, Chefe da Divisão de Administração Geral, em regime de substituição, o subscrevi.
+E eu,[nome], Chefe da Divisão de Administração Geral, em regime de substituição, o subscrevi.
 
 1 de julho de 2013. - O Vice-Presidente da Câmara Municipal,
 
@@ -3378,7 +3380,7 @@ No século xx, a evolução tecnológica, a disponibilidade de fontes energétic
 
 Em Portugal, apesar de uma tradição reconhecida da arquitetura ter uma relação privilegiada com o sítio e o sol, a normalização formal/construtiva, a perda da identidade regional e da consciência climática da maioria das construções contemporâneas, a resistência à mudança, são realidades constrangedoras apoiadas no mito de um clima ameno.
 
-Numa altura em que a economia do nosso Pais enfrenta os inúmeros constrangimentos relacionados com o desenvolvimento económico, e considerando que a "Construção sustentável" não é mais do que "construir o necessário para satisfazer as necessidades atuais sem comprometer o futuro e empobrecer as novas gerações", é necessário avançar e intervir nesta problemática sobre as várias vertentes que melhor e mais capazmente possam enfrentar esses constrangimentos. Torna-se por isso conveniente abordar este tema de forma integrada e abrangente, seja na vertente de sustentabilidade ambiental, seja na vertente da sustentabilidade económica, seja igualmente na vertente da sustentabilidade sócio-cultural.
+Numa altura em que a economia do nosso [nome] enfrenta os inúmeros constrangimentos relacionados com o desenvolvimento económico, e considerando que a "Construção sustentável" não é mais do que "construir o necessário para satisfazer as necessidades atuais sem comprometer o futuro e empobrecer as novas gerações", é necessário avançar e intervir nesta problemática sobre as várias vertentes que melhor e mais capazmente possam enfrentar esses constrangimentos. Torna-se por isso conveniente abordar este tema de forma integrada e abrangente, seja na vertente de sustentabilidade ambiental, seja na vertente da sustentabilidade económica, seja igualmente na vertente da sustentabilidade sócio-cultural.
 
 Aspetos como a escolha do terreno com o objetivo de construir, ocupar e demolir e com a preocupação de não agredir o ambiente, a aplicação dos Sistemas de Certificação Energética e de Qualidade do Ar no Interior dos Edifícios que nos possam levar à poupança de energia e à proteção do ambiente são pois alguns dos assuntos a ter em consideração no ato de construir. Acresce a este aspeto a necessária formação dos quadros incluindo os próprios projetistas e construtores, deveras importante para o êxito da missão, que haverá que empreender.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3081832:por
 title: Despacho (extracto) n.º 8975/2011
 short_title: null
-summary: Rectificação da REN de Ponte de Sor
+summary: '[nome]'
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Despacho (extracto) n.º 8975/2011
 
-Rectificação da REN de Ponte de Sor
+[nome]
 
 Nos termos do disposto no n.º 2 do artigo 19.º do [Decreto-Lei n.º 166/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2008-453518), de 22 de Agosto, é efectuada a correcção material de uma área identificada como espaço verde urbano equipado que, erradamente, foi transposta para a planta da REN, da carta correspondente à Carta Militar n.º 356 da Reserva Ecológica Nacional do Município de Ponte de Sor, republicando a mesma corrigida, atenta a apreciação devidamente fundamentada da referida correcção cuja documentação fica registada nesta CCDR.
 

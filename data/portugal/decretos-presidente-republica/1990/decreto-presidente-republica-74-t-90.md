@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:237977:por
 title: Decreto do Presidente da República n.º 74-T/90
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Eugénio Romero Caicedo
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Eugênio Romero Caicedo, de 61 anos de idade, no processo n.º 363/87 da 2.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca de Lisboa é reduzida, por indulto, em dois anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 61 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca de Lisboa é reduzida, por indulto, em dois anos de prisão, por razões humanitárias.
 
 Assinado em 22 de Dezembro de 1990.
 

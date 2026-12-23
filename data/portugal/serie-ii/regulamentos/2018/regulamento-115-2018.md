@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -319,9 +321,9 @@ Filename rules
 
 NORMAL AJOG_YYYYMMDDHH24_[GameVault _code].xml
 
-REPROCESSED AJOG_YYYYMMDDHH24_[GameVault _code]rp.xml
+[nome]_YYYYMMDDHH24_[GameVault _code]rp.xml
 
-EXAMPLE AJOG_2015040221_2AA.xml
+[nome]_2015040221_2AA.xml
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2018/02/034000000/0528705289.pdf)
 

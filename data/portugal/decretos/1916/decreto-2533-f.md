@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2533-f-1916-417976
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2533-f-1916-417976
+  content_url: https://files.diariodarepublica.pt/1s/1916/07/150a00/736C736C.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1daf500ebe856af45eb25d0e281955cc3c5e28af46f0407f7ae0dd953708753c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:02Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2533-F
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/150a00/736C736C.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/150a00/736C736C.pdf)
+
+Sendo urgente, a fim de ocorrer à actual crise de trabalho, reforçar a verba orçamental do Ministério do Fomento destinada a edificios públicos ;
+
+Usando da autorização conferida ao Govêrno pela lei n.º 373, de 2 de Setembro último;
+
+Sob proposta do Ministro do Fomento e tendo ouvido o Conselho de Ministros:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, à favor do Ministério do Fomento, um crédito especial de 145.000$ destinado a despesas com edifícios públicos e a adicionar à verba consignada a construção, reparação, melhoramentos e conservação dos mesmos edifícios no artigo 29.º, capítulo 2.º, do orçamento do segundo dos mencionados Ministérios para o ano econômico de 1915-1916.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Gavêrno da República, 30 de Julho de 1916. — BERNARDINO MACHADO — António José de Almeida — Brás Mousinho de Albuquerque — Luis de Mesquita Carvalho -— José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Francisco José Fernandes Costa -— Joaquim Pedro Martins — António Maria da Silva.

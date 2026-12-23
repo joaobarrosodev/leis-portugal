@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:366217:por
 title: Decreto n.º 28709
 short_title: null
-summary: Outorga a Sebastião Ferreira Mendes a concessão de um aproveitamento de energia das águas do rio Sousa, no local
-  de Montalto
+summary: Outorga a [nome] a concessão de um aproveitamento de energia das águas do rio Sousa, no local de Montalto
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

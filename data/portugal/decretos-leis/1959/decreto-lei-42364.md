@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42364-1959-433002
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42364-1959-433002
+  content_url: https://files.diariodarepublica.pt/1s/1959/07/15100/07550756.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8165bfaacf3429d28b23d8e8b904195336efcfe14ff35e3ba219d442a20b701e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:37Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42364
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/15100/07550756.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/15100/07550756.pdf)
+
+Tornando-se necessário actualizar: os vencimentos do pessoal da Polícia de Segurança Pública, em face do 28 de Dezembro de 1958;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte: .
+
+Artigo 1.º Os vencimentos mensais a abonar aos oficlais da Polícia de Segurança Pública são-os seguintes:
+
+Comandante-geral : 10.000$00 1.º comandante da Polícia de Segu-rança Pública de Lisboa . . . . . 9.000$$00 1.º comandante da Polícia de Segurança Pública do Porto . . . . :. 8.000$00 2.º comandante. da Polícia de Segurança Pública de Lisboa . : 7.000$00 Comandante da Polícia de Segurança i
+
+Pública de Coimbra (a) . . .— 6.500$00 2.º comandante da Polícia de Segurança Pública do Porto (a) . 6.500 $00 Chefe de. sopartição e PAjunto. do Co =" | mando-GCeral . .-. . . —6.500$00 Inspector . . : 5.900$00 Adjuntos dos Comandos de Tisboa e :
+
+Porto co... 5.400$00 Comandantes distritais 5.400$$00 Comandantes de divisão . 5.400$00 Tesoureiros . . et 4.500$00 Comandantes de secção : . 4.500$00 Adjuntos dos comandos distritais : 4.500$$00. Adjuntos de divisão 4.500$00 Art. 2.º Os agentes da Polícia de Segurança Pública serão abonados Aos seguintes vencimentos mensais:
+
+Lishoa e Porto Provincia Comissário-chefe 3.600$00 —b— Comissário . : 3.400$00 3.200$00 Chefe de esquadra : 2.600$800 2.400$00 Subchefe-ajudante . 2.200$00 2.000$00 Primeiro-subchefe . 2.100$00 1.900$00 Segundo-subchefe 2.000$00 . 1.800$00 Guarda de 1.º classe com mais de cinco anos . . . 1.450$00 1.350$00 Guarda de 1.º. classe com . | menos de cinco anos . . . 1.400$800 1.300$00 Guarda de 2.º classe com — i * mais de cinco anos . . . 1.350$00 1.300$00 Guarda de 2:º classe com .
+
+menos de cinco ânos . ; . 1.300$$00 .1.250$00 Guarda provisório . . 1.250$00 1.150$00 > Art. 3.º O soldo ou ordenado s será igual a JN dos vencimentos mensais constantes dos artigos “anteriores e o vencimento de exercício a * ' :
+
+Art. 4.º Os encargos que resultem da execução deste. diploma serão satisfeitos em 1959 pelas sobras que se verificarem nas respectivas dotações orçamentais.
+
+Art. 5.º Às disposições do presente decreto-lei vigoram a partir de 1 de Janeiro de 1959.
+
+(uau) Quando as funções forem desempenhadas por um ca-; pitão, competir-lhe-á o vencimento de 5.900$,
+
+Publique-se e.cumpra-se como nele se contém.
+
+Paços do Governo da República, 4 de Julho de 1959. — AmÉérICO Dreus RoprIGUES TmoMAZ— António de Oliveira Salazar — Pedro Theotómo Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa — A fonso Magalhães de Almeida Fernandes — Fernando Quintandha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo. de Arantes e Oliveira — Francisco de Paula Leite Pinto — José do Nascimento Ferreira. Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de ' Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho. |
+
+Para ser presente à Assembleia Nacional.
+
+o MINISTÉRIO DAS FINANÇAS

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ Aos 27 dias do mês de Setembro de 2002, pelas 21 horas e 30 minutos, reuniu, no
 
 A mesa foi constituída como segue:
 
-Presidente - Raul Chagas Fernandes Ramos;
+Presidente - [nome];
 
-1.º secretário - António Albino de Jesus Araújo Ramos das Neves;
+1.º secretário - [nome];
 
-2.º secretário - Rui Ferreira de Espinheira Quelhas.
+2.º secretário - [nome].
 
 Da ordem de trabalhos constam os seguintes pontos:
 
@@ -139,13 +141,13 @@ g) Participação na PRIMUS - Promoção e Desenvolvimento, S. A. - proposta de 
 
 d) Conselho Municipal de Segurança - alteração ao regulamento:
 
-Intervieram os deputados Teixeira de Sousa, António Braz, Susana Nogueira, Álvaro de Sousa, Manuel Martins e Joaquim Viana.
+Intervieram os deputados [nome], [nome], [nome], [nome], [nome].
 
 Este ponto foi aprovado por maioria, com 28 votos a favor do PSD e 8 votos contra do PS e CDS-PP.
 
 e) Mercados e feiras - redução das taxas de ocupação das lojas e bancas dos mercados municipais.:
 
-Intervieram os deputados Susana Nogueira, Rio Fernandes e Manuel Martins.
+Intervieram os deputados [nome], Rio [nome].
 
 Foi apresentada uma proposta alternativa pela CDU, que foi rejeitada por maioria.
 
@@ -153,13 +155,13 @@ Foi aprovado este ponto por maioria, com 38 votos a favor (28 votos do PSD e 10 
 
 f) Processo n.º 3922/2002, freguesia de Gondomar (São Cosme) Pedido de ampliação de indústria - requerente: Sociedade Portuense de Drogas, S. A. (rectificação do Plano de Urbanização de São Cosme):
 
-Intervieram os deputados Teixeira de Sousa, Rio Fernandes, Artur Monteiro e António Braz.
+Intervieram os deputados [nome], [nome], [nome].
 
 Este ponto foi aprovado por maioria, com 35 votos a favor (28 do PSD e 7 do PS), 4 votos contra da CDU e uma abstenção do CDS-PP.
 
 g) Participação da PRIMUS - Promoção e Desenvolvimento, S. A. proposta de subscrição do aumento do capital social:
 
-Intervieram os Deputados Rio Fernandes, Rui Almeida e Fernando Cerqueira;
+Intervieram os Deputados [nome], [nome];
 
 Aprovada por maioria, com 29 votos a favor do PSD e CDS-PP, 4 votos contra da CDU e 7 abstenções do PS.
 

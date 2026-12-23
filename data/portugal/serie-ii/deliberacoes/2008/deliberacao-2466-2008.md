@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 2466/2008
 
-Sob proposta da Comissão Científica do Programa de Doutoramento em Enfermagem, nos termos do protocolo estabelecido entre a Universidade de Lisboa e as Escolas Superiores de Enfermagem de Artur Ravara, Francisco Gentil, Maria Fernanda Resende e Calouste Gulbenkian de Lisboa a 16 de Março de 2004, e pela deliberação n.º 29/2007, da Comissão Científica do Senado, de 22 de Janeiro, foi aprovada a adequação do Programa de Doutoramento em Enfermagem, registada pela Direcção-Geral do Ensino Superior com o número R/B-AD-1011/2007, conforme Despacho do Director-Geral, de 22 de Junho de 2007, publicado no Diário da República, n.º 162, 2.ª Série, de 23 de Agosto, com o n.º 19107-B/2007, com entrada em funcionamento no ano lectivo de 2007-2008 e cuja estrutura curricular e plano de estudos se publicam de seguida, de acordo com o n.º 6 do referido despacho.
+Sob proposta da Comissão Científica do Programa de Doutoramento em Enfermagem, nos termos do protocolo estabelecido entre a Universidade de Lisboa e as Escolas Superiores de Enfermagem de [nome], Francisco Gentil, [nome] a 16 de Março de 2004, e pela deliberação n.º 29/2007, da Comissão Científica do Senado, de 22 de Janeiro, foi aprovada a adequação do Programa de Doutoramento em Enfermagem, registada pela Direcção-Geral do Ensino Superior com o número R/B-AD-1011/2007, conforme Despacho do Director-Geral, de 22 de Junho de 2007, publicado no Diário da República, n.º 162, 2.ª Série, de 23 de Agosto, com o n.º 19107-B/2007, com entrada em funcionamento no ano lectivo de 2007-2008 e cuja estrutura curricular e plano de estudos se publicam de seguida, de acordo com o n.º 6 do referido despacho.
 
 Programa de Doutoramento em Enfermagem
 
@@ -103,7 +105,7 @@ Constituem objectivos deste ciclo de estudos:
 
 1 - Estrutura curricular
 
-1. Estabelecimento de Ensino: Universidade de Lisboa (Protocolo entre a Universidade de Lisboa e as quatro Escolas Superiores de Enfermagem Públicas de Lisboa - Escolas Superiores de Enfermagem de Artur Ravara, Francisco Gentil, Maria Fernanda Resende e Calouste Gulbenkian de Lisboa)
+1. Estabelecimento de Ensino: Universidade de Lisboa (Protocolo entre a Universidade de Lisboa e as quatro Escolas Superiores de Enfermagem Públicas de Lisboa - Escolas Superiores de Enfermagem de [nome], Francisco Gentil, [nome])
 
 2. Unidade orgânica: Reitoria da Universidade de Lisboa
 
@@ -125,7 +127,7 @@ Os dois semestres lectivos (60 créditos) correspondem ao curso de Formação Av
 
 2 - Plano de Estudos
 
-Universidade de Lisboa e Escolas Superiores de Enfermagem de Artur Ravara, Francisco Gentil, Maria Fernanda Resende e Calouste Gulbenkian de Lisboa
+Universidade de Lisboa e Escolas Superiores de Enfermagem de [nome], Francisco Gentil, [nome]
 
 Reitoria da Universidade de Lisboa
 

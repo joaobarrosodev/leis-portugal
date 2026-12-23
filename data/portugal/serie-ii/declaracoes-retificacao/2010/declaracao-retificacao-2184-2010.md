@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2246607:por
 title: Declaração de Rectificação n.º 2184/2010
 short_title: null
-summary: Rectificação do despacho n.º 15968/2010, relativo à equiparação a bolseiro do Doutor Paulo Frias da Costa
+summary: Rectificação do despacho n.º 15968/2010, relativo à equiparação a bolseiro do Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2184/2010
 
-No despacho (extracto) n.º 15968/2010, publicado no Diário da República, 2.ª série, n.º 205, de 21 de Outubro de 2010, rectifica-se que onde se lê «Doutor Paulo Frias da Costa [...] da Tabela Remuneratória Única aplicável aos docentes.» deve ler-se «Doutor Paulo Frias da Costa [...] da tabela remuneratória aplicável aos docentes universitários.».
+No despacho (extracto) n.º 15968/2010, publicado no Diário da República, 2.ª série, n.º 205, de 21 de Outubro de 2010, rectifica-se que onde se lê «Doutor [nome] [...] da Tabela Remuneratória Única aplicável aos docentes.» deve ler-se «Doutor [nome] [...] da tabela remuneratória aplicável aos docentes universitários.».
 
 21 de Outubro de 2010. - A Directora, Maria de Fátima Aires Pereira Marinho Saraiva.
 

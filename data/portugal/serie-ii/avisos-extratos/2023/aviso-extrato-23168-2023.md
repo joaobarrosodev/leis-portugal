@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,24 +93,24 @@ Nos termos do disposto nos n.os 4 a 6 do artigo 46.º da Lei Geral do Trabalho e
 | Nome | Categoria/Carreira | Data do despacho | Classificação final<br>do P.E. |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| Tiago Miguel Monteiro Gaio... | Guarda Prisional... | 05/09/2023 | 15,50 |
-| Joana Isabel Araújo Vinagre de Sousa... | Técnico Superior... | 30/10/2023 | 16,00 |
-| Margarida Maria Carreiro de Castro Lopes... | Técnico Superior... | 30/10/2023 | 19,00 |
-| André Filipe da Conceição Franco... | Técnico Superior... | 30/10/2023 | 17,00 |
-| João Pedro dos Santos Solano... | Técnico Superior... | 09/11/2023 | 18,00 |
-| João Luís Amado Coelho... | Técnico Superior... | 09/11/2023 | 17,50 |
-| Mariana Lopes de Carvalho... | Técnico Superior... | 09/11/2023 | 16,00 |
-| Ana Marta Brito Torres Pinheiro Gonçalves... | Técnico Superior... | 09/11/2023 | 17,00 |
-| Ângela Patrícia Aveiro dos Santos... | Técnico Superior... | 09/11/2023 | 16,50 |
-| José Agostinho Cardoso Correia... | Técnico Superior... | 09/11/2023 | 17,00 |
-| Sílvia Margarida Meireles Vasconcelos... | Técnico Superior... | 09/11/2023 | 18,00 |
-| Sara Filipa Hipólito Martins... | Assistente Técnico... | 09/11/2023 | 18,00 |
-| Sílvia Liliana Pinto Ribeiro... | Assistente Técnico... | 09/11/2023 | 17,00 |
-| Maria Cidalina Mendes da Conceição Simões Ferreira | Assistente Técnico... | 09/11/2023 | 18,00 |
-| Sandra Cristina Crespo Jorge... | Assistente Técnico... | 09/11/2023 | 18,00 |
-| Adriana Rocha Pinto... | Assistente Técnico... | 09/11/2023 | 13,50 |
-| Cristina Maria Fragoso Gonçalves Pereira... | Assistente Técnico... | 09/11/2023 | 15,00 |
-| Paula Cristina Monteiro da Silva... | Assistente Técnico... | 09/11/2023 | 17,00 |
+| [nome] | Guarda Prisional... | 05/09/2023 | 15,50 |
+| [nome] | Técnico Superior... | 30/10/2023 | 16,00 |
+| [nome] | Técnico Superior... | 30/10/2023 | 19,00 |
+| [nome] | Técnico Superior... | 30/10/2023 | 17,00 |
+| [nome] | Técnico Superior... | 09/11/2023 | 18,00 |
+| [nome] | Técnico Superior... | 09/11/2023 | 17,50 |
+| [nome] | Técnico Superior... | 09/11/2023 | 16,00 |
+| [nome] | Técnico Superior... | 09/11/2023 | 17,00 |
+| [nome] | Técnico Superior... | 09/11/2023 | 16,50 |
+| [nome] | Técnico Superior... | 09/11/2023 | 17,00 |
+| [nome] | Técnico Superior... | 09/11/2023 | 18,00 |
+| [nome] | Assistente Técnico... | 09/11/2023 | 18,00 |
+| [nome] | Assistente Técnico... | 09/11/2023 | 17,00 |
+| [nome] | Assistente Técnico... | 09/11/2023 | 18,00 |
+| [nome] | Assistente Técnico... | 09/11/2023 | 18,00 |
+| [nome] | Assistente Técnico... | 09/11/2023 | 13,50 |
+| [nome] | Assistente Técnico... | 09/11/2023 | 15,00 |
+| [nome] | Assistente Técnico... | 09/11/2023 | 17,00 |
 
 20 de novembro de 2023. - A Diretora de Serviços de Recursos Humanos, Maria José Cruz e Silva.
 

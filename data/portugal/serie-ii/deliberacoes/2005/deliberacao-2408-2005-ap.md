@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 2408/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Amarante:
 
-Francisco Paulo Oliveira Silva - início em 25 de Janeiro de 2005.
+[nome] - início em 25 de Janeiro de 2005.
 
-Maria Teresa Teixeira Ferreira Pinto - início em 25 de Janeiro de 2005.
+[nome] - início em 25 de Janeiro de 2005.
 
 Centro de Saúde de Campanhã:
 
-Cristiana Ribeiro Silva Azevedo - início em 29 de Novembro de 2004.
+[nome] - início em 29 de Novembro de 2004.
 
-João Paulo Martins Mota - início em 2 de Dezembro de 2004.
+[nome] - início em 2 de Dezembro de 2004.
 
-Lina Maria Dias Garrido - início em 2 de Dezembro de 2004.
+[nome] - início em 2 de Dezembro de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Modivas:
 
-Marta Alexandra Oliveira Rocha - início em 10 de Janeiro de 2005.
+[nome] - início em 10 de Janeiro de 2005.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Vila do Conde:
 
-Alba Suzana Antunes Avelino - início em 10 de Janeiro de 2005.
+[nome] - início em 10 de Janeiro de 2005.
 
-Maria José Silva Augusto - início em 19 de Janeiro de 2005.
+[nome] - início em 19 de Janeiro de 2005.
 
 27 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

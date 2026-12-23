@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30743-1940-195586
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30743-1940-195586
+  content_url: https://files.diariodarepublica.pt/1s/1940/09/21100/10381038.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:42:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bb210f472929a93e23aaf6561bb83ffd5bbcfad7cef7d15054856c5befb63e3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:42:16Z'
+  checked_at: '2026-12-23T14:48:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30743
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/09/21100/10381038.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/09/21100/10381038.pdf)
+
+Tendo o govêrno da colónia da Guiné, invocando o decreto n.º 13:698, de 30 de Março de 1927, e alterações contidas no decreto n.º 16:473, de 6 de Fevereiro de 1929, publicado o diploma legislativo n.º 455, de 15 de Abril de 1929, que aprovou e pôs em vigor o regulamento dos tribunais privativos dos índigenas da colónia;
+
+Considerando que o referido diploma criou um tribunal especial índigena para julgamento dos delitos, , crimes ou contravenções praticados pelos régulos (ou chefes de território), contendo, assim, no seu capítulo vI matéria que, não sendo meramente regulamentar, excedeu o âmbito dos preceitos consignados no . decreto n.º 16:473, de 6 de Fevereiro de 1929, pelo que a legitimidade do mesmo diploma legislativo poderia ser contestada;
+
+Atendendo, porém, a que convém ressalvar a validade de todos os actos praticados pelo referido tribunal; e
+
+Considerando ainda Que a sua existência é reclamada pelos superiores interêsses da administração da colónia;
+
+Ouvido o Conselho do Império Colonial e tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo n.º 5.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. E confirmado o regulamento dos tribunais privativos dos índigenas, aprovado pelo diploma legislativo do govêrno da colónia da Guiné n.º 455, de 15 de Abril de 1929, e reconhecida a validade do mesmo desde a data da sua publicação.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no « Boletim Oficial» da colómia da Guiné.
+
+Paços do Govêrno da República, 10 de Setembro de 1940. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Francisco José Vieira Machado.

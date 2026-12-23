@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1361133:por
-  label: "Substituido o Coronel Fernandes Xavier Alves Romão pela RES.51/2002(2ªSÉRIE).2002.06.12.PCM, DR.IIS [151] de 03/Jul/2002\0\
-    \0"
+  label: "Substituido o Coronel [nome] pela RES.51/2002(2ªSÉRIE).2002.06.12.PCM, DR.IIS [151] de 03/Jul/2002\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/51-2002-1361133
   date: '2002-06-12'
 - type: cites
@@ -117,6 +118,6 @@ Por motivo da renúncia ao mandato de um dos vogais da Comissão, torna-se neces
 
 Assim, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Substituir o vogal da Comissão coronel Fernando Xavier Alves Romão pelo coronel Vítor Manuel de Almeida Rodrigues da Silva.
+Substituir o vogal da Comissão coronel [nome] pelo coronel [nome].
 
 11 de Janeiro de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

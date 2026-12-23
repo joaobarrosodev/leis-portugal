@@ -4,8 +4,8 @@ id: pt:dre:161676:por
 title: Decreto n.º 12519
 short_title: null
 summary: Melhora as pensões de sangue às famílias do Dr. António Granjo, do vice-almirante Machado Santos, dos capitães de
-  fragata Carlos da Maia e Freitas da Silva e do capitão-tenente Raúl Cascais, à divorciada do coronel de cavalaria Botelho
-  e Vasconcelos e à família do chauffeur Carlos Jorge Gentil
+  fragata Carlos da Maia e [nome] e do capitão-tenente [nome], à divorciada do coronel de cavalaria [nome] e à família do
+  chauffeur [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

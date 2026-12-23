@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 295/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Mário Manuel Ferreira de Seixas Antão vem exercendo, em comissão de serviço, o cargo de chefe da Divisão de Processamento Administrativo da Cobrança do IVA, reúne os requisitos legais para provimento na categoria de assessor principal e requereu a criação do respectivo lugar:
+Considerando que o licenciado [nome] vem exercendo, em comissão de serviço, o cargo de chefe da Divisão de Processamento Administrativo da Cobrança do IVA, reúne os requisitos legais para provimento na categoria de assessor principal e requereu a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros das Finanças e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal da Direcção-Geral dos Impostos, aprovado pela [Portaria n.º 663/94](https://diariodarepublica.pt/dr/detalhe/portaria/663-1994-299463), de 19 de Julho, um lugar de assessor principal da carreira técnica superior, a extinguir quando vagar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 89/2004
 
-Deliberação n.º 89/2004. - A empresa Plough Farma, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento CORICIDIL-Dd, 2 mg+12,5 mg +500 mg, comprimido, consubstanciada na autorização com o registo n.º 9904011, concedida em 9 de Junho de 1989.
+Deliberação n.º 89/2004. - A empresa [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento CORICIDIL-Dd, 2 mg+12,5 mg +500 mg, comprimido, consubstanciada na autorização com o registo n.º 9904011, concedida em 9 de Junho de 1989.
 
 No âmbito da avaliação do pedido de alteração tipo II decorrente da avaliação do processo de renovação da AIM do medicamento supracitado, o INFARMED concluiu que não existe interesse terapêutico da associação tripla em causa relativamente aos seus constituintes isolados ou em associação dupla para as indicações pretendidas, pelo que propôs o indeferimento do pedido de alteração tipo II e consequente revogação da AIM.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3254614:por
 title: Portaria n.º 283/2012
 short_title: null
-summary: Exoneração do sargento-ajudante António José Bento Gonçalves e nomeação do sargento-chefe INF Edmundo José Correia
-  Viana
+summary: Exoneração do sargento-ajudante [nome] e nomeação do sargento-chefe INF [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +107,9 @@ validation:
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de novembro, com a nova redação que lhe foi passada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de novembro, e [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de junho, o seguinte:
 
-1 - Exonerar o sargento-ajudante (733781) António José Bento Gonçalves do cargo de amanuense arquivista no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Bissau, na Guiné-Bissau, para o qual foi nomeado pela portaria n.º 656/2009, de 8 de junho, publicada no Diário da República, 2.ª série, n.º 136, de 16 de julho de 2009, com efeitos a partir de 15 de maio de 2012.
+1 - Exonerar o sargento-ajudante ([número]) [nome] do cargo de amanuense arquivista no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Bissau, na Guiné-Bissau, para o qual foi nomeado pela portaria n.º 656/2009, de 8 de junho, publicada no Diário da República, 2.ª série, n.º 136, de 16 de julho de 2009, com efeitos a partir de 15 de maio de 2012.
 
-2 - Nomear o sargento-chefe de infantaria (12731081) Edmundo José Correia Viana no cargo de amanuense arquivista no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Bissau, na Guiné-Bissau, com efeitos a partir de 20 de junho de 2012.
+2 - Nomear o sargento-chefe de infantaria ([número]) [nome] no cargo de amanuense arquivista no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Bissau, na Guiné-Bissau, com efeitos a partir de 20 de junho de 2012.
 
 Nos termos do artigo 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, a duração normal da comissão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

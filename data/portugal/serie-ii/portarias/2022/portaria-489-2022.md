@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182679749:por
 title: Portaria n.º 489/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª Ana Cristina Teixeira de Mira Godinho
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 489/2022
 
-Louvo a Dr.ª Ana Cristina Teixeira de Mira Godinho pela competência, zelo, dedicação, profissionalismo e elevado sentido de serviço público com que desempenhou as exigentes funções de assessoria técnico-jurídica no meu Gabinete.
+Louvo a Dr.ª [nome] pela competência, zelo, dedicação, profissionalismo e elevado sentido de serviço público com que desempenhou as exigentes funções de assessoria técnico-jurídica no meu Gabinete.
 
 Possuidora de vastos conhecimentos e experiência jurídica e profissional diversificada, demonstrou, em todas as circunstâncias, uma grande competência e rigor técnico. Destaco a sua extrema lealdade, seriedade, dedicação e frontalidade. O seu elevado sentido de serviço público levou-a sempre a procurar boas soluções de longo prazo.
 
@@ -96,11 +98,11 @@ Destaco ainda o seu apoio à preparação e organização da agenda para o Conse
 
 Nos últimos meses assumiu ainda, com grande competência, as funções de chefe do Gabinete em substituição.
 
-A Dr.ª Ana Mira Godinho evidenciou em todas as circunstâncias excelentes qualidades profissionais, pessoais e humanas e foi por isso um elemento essencial no meu Gabinete.
+A Dr.ª [nome] evidenciou em todas as circunstâncias excelentes qualidades profissionais, pessoais e humanas e foi por isso um elemento essencial no meu Gabinete.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento à Dr.ª Ana Mira Godinho, que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento à Dr.ª [nome], que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª Ana Cristina Teixeira de Mira Godinho.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

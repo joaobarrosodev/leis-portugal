@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Deliberação n.º 262/2000 - AP. - Por deliberação de 28 de Dezembro de 1999 
 
 Autorizada a afectação definitiva aos lugares pretendidos, dos médicos abaixo indicados:
 
-António José Alegre Sarmento, chefe de serviços de saúde pública - do Centro de Saúde de Barcelos, para o Centro de Saúde de Braga III.
+[nome], chefe de serviços de saúde pública - do Centro de Saúde de Barcelos, para o Centro de Saúde de Braga III.
 
-Fernanda Estela de Paiva Guimarães Cardoso Oliveira, chefe de serviços de saúde pública - do Centro de Saúde de Famalicão II, para o Centro de Saúde das Taipas.
+[nome], chefe de serviços de saúde pública - do Centro de Saúde de Famalicão II, para o Centro de Saúde das Taipas.
 
-Albino Rui Miranda Natividade, assistente de saúde pública - do Centro de Saúde de Vila Verde, para o Centro de Saúde de Celorico de Basto.
+[nome], assistente de saúde pública - do Centro de Saúde de Vila Verde, para o Centro de Saúde de Celorico de Basto.
 
-Jorge Manuel Oliveira Gonçalves, assistente de saúde pública - do Centro de Saúde de Amares, para o Centro de Saúde de Guimarães.
+[nome], assistente de saúde pública - do Centro de Saúde de Amares, para o Centro de Saúde de Guimarães.
 
-Luciano Manuel Maia dos Santos, assistente de saúde pública - do Centro de Saúde das Taipas, para o Centro de Saúde de Guimarães.
+[nome], assistente de saúde pública - do Centro de Saúde das Taipas, para o Centro de Saúde de Guimarães.
 
-Maria de Fátima Magalhães Dourado, assistente de saúde pública - do Centro de Saúde de Fafe, para o Centro de Saúde de Cabeceiras de Basto.
+[nome], assistente de saúde pública - do Centro de Saúde de Fafe, para o Centro de Saúde de Cabeceiras de Basto.
 
 (Isentos de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 

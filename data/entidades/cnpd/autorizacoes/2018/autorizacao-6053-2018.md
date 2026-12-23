@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:120372
 title: Autorização da CNPD n.º 6053/2018
 short_title: null
-summary: 'Ana Raquel Saraiva Ribeiro — Finalidade estudo intitulado "Preditores da ligação à Escola e sucesso escolar na criança
-  com problemas de comportamento: o papel dos Pais e da relaçºao professor-Aluno".'
+summary: '[nome] — Finalidade estudo intitulado "Preditores da ligação à Escola e sucesso escolar na criança com problemas
+  de comportamento: o papel dos Pais e da relaçºao professor-Aluno".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Raquel Saraiva Ribeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 6053/2018
 I. Pedido
-Ana Raquel Saraiva Ribeiro, no âmbito de Doutoramento em Psicologia, da Faculdade de
+[nome], no âmbito de Doutoramento em Psicologia, da Faculdade de
 Psicologia da Universidade de Lisboa, notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Preditores da ligação à Escola e sucesso escolar na criança com problemas de comportamento: o papel dos Pais e da relação Professor-Aluno".
 O estudo tem como objetivo geral contribuir para o conhecimento dos fatores preditores da ligação à escola e sucesso escolar em alunos com problemas de comportamento e em alunos sem problemas de comportamento.
@@ -116,7 +116,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 d
 III. Conclusão
 Em face do exposto, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados
 Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima estabelecida, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Raquel Saraiva Ribeiro, no âmbito de Doutoramento em
+Responsável pelo tratamento: [nome]
 Psicologia, da Faculdade de Psicologia da Universidade de Lisboa;
 Finalidade: estudo intitulado "Preditores da ligação à Escola e sucesso escolar na criança com problemas de comportamento: o papel dos Pais e da relação Professor-Aluno";
 Categoria de dados pessoais tratados: código do participante, idade, profissão e escolaridade dos pais, co-habitação, estatuto conjugal dos pais e concelho onde habita a tamília.

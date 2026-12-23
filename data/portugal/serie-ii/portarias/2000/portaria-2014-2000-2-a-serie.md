@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1 - Autorizar nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Campo Maior, do Posto Fiscal de Ouguela, inscrito na matriz predial urbana da freguesia de São João Baptista sob o artigo 1118, registado na Conservatória do Registo Predial de Campo Maior sob o n.º 02246/971006 e inscrição a favor do Estado G-1.
+1 - Autorizar nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Campo Maior, do Posto Fiscal de Ouguela, inscrito na matriz predial urbana da freguesia de São João Baptista sob o artigo [número], registado na Conservatória do Registo Predial de Campo Maior sob o n.º 02246/971006 e inscrição a favor do Estado G-1.
 
 2 - Reconhecer o interesse público da cessão, uma vez que o imóvel se destina a fins desportivos e de ocupação dos tempos livres, ficando a cessão sujeita ao preceituado no artigo 2.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, devendo tal utilização ser conferida no prazo máximo de dois anos.
 

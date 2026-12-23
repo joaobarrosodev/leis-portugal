@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 373/2005 - AP. - Por deliberação de 12 de Junho de 2004 do 
 
 Centro de Saúde de Paredes e Rebordosa, Unidade de Paredes:
 
-Alexandra Rosário Silva Seabra - início em 6 de Setembro de 2004.
+[nome] - início em 6 de Setembro de 2004.
 
-Claúdia Sofia Cunha Coelho - início em 8 de Setembro de 2004.
+[nome] - início em 8 de Setembro de 2004.
 
-Fernando Emanuel Oliveira Ferreira - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
-Hélio Alexandre Nunes Jesus - início em 8 de Setembro de 2004.
+[nome] - início em 8 de Setembro de 2004.
 
 10 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

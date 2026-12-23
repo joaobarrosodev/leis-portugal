@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8296-1922-166254
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8296-1922-166254
+  content_url: https://files.diariodarepublica.pt/1s/1922/07/15300/07830783.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:09:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 58f3e3fb7122cd2678fba66d139023c2cd6f33d6c6464899683e35c90e1cc211
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:09:12Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8296
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/15300/07830783.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/15300/07830783.pdf)
+
+* Encontrando-se incompleta, na parte respeitante aos caminhos de ferro do Estado, a tabela das ajudas de custo e despesas de transporte do Ministério do Comércio é Comunicações, anexa ao decreto n.º 8:128, de 5 de Maio findo, para vigorar no segundo trimestre do corrente ano:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, e usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar a seguinte tabela das ajudas de custo a vigorar para os caminhos de ferro do Estado, no referido trimestre, a qual substitui na parte respectiva a que acompanha o decreto acima citado:
+
+Presidente e vogais da Comissão Administrativa, engenheiros consultores, directores e sub-directores ....... 20800 Engenheiros, secretário da Administração Geral, chefes de Repartição, chefes e sub-chefes dos Serviços Médicos . .... ' 18800 Engenheiros auxiliares, chefes de secção, engenheiros praticantes e inspectores . +... 16800 Pagadores, desenhadores, inspectores do pessoal de trens e sub-inspectoros . . .... 14500 Traçadores, chefes do pessoal de trens, chefes e sub-chefes de revisores de bilhetes, escriturários, enfermeiros e revisores de pontes 12500 Mestres e contramestres das oficinas, mestres é encarregados de obras, aparelhadores e encarregados de assentamento . 10500 Apontadores, contínuos é serventes, ajudantes de aparelhadores, ajudantes de enfermeiros, terramenteiros e medidores. . . ..... 8400 Os Ministros das Finanças e do Comércio e Comunica; ções assim o tenham entendido e façam execntar, Paçow. . do Govêrno da República, 29 de Julho de 1922, — An- -TÓNIO José DE ALMEIDA — Albano Augusto de Portugal Durão — Eduardo Alberto Lima Basto.
+
+DA DA ATO A ASA O AS SO Sd a an

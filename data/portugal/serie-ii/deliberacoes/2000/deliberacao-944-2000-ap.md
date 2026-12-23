@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Autorizados a praticar o regime de trabalho de horário acrescido, os seguintes 
 
 Com efeitos a 24 de Maio de 2000:
 
-Maria Cândida Guedes de Oliveira - técnica especialista, área de análises clínicas e saúde pública.
+[nome] - técnica especialista, área de análises clínicas e saúde pública.
 
-Rosa Maria Ferreira Ramalho Leite - técnica coordenadora, área de análises clínicas e saúde pública.
+[nome] - técnica coordenadora, área de análises clínicas e saúde pública.
 
 Com efeitos a 1 de Junho de 2000:
 
-Américo Mário Santos Macedo - técnico coordenador, área de radiologia.
+[nome] - técnico coordenador, área de radiologia.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

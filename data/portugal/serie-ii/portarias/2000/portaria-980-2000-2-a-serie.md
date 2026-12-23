@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 980/2000 (2.ª série)
 
-Portaria n.º 980/2000 (2.ª série). - Considerando que a licenciada Maria Catarina Finuras Varela exerceu funções dirigentes no cargo de chefe de divisão no ex-Gabinete de Planeamento e Coordenação do Combate à Droga desde 15 de Dezembro de 1989 até 9 de Fevereiro de 1999, data em que cessou essas funções por extinção do Gabinete, nos termos do disposto no [Decreto-Lei n.º 31/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-1999-169004), de 5 de Fevereiro;
+Portaria n.º 980/2000 (2.ª série). - Considerando que a licenciada [nome] exerceu funções dirigentes no cargo de chefe de divisão no ex-Gabinete de Planeamento e Coordenação do Combate à Droga desde 15 de Dezembro de 1989 até 9 de Fevereiro de 1999, data em que cessou essas funções por extinção do Gabinete, nos termos do disposto no [Decreto-Lei n.º 31/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-1999-169004), de 5 de Fevereiro;
 
 Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, mantido em vigor nos termos do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e dos n.os 6 e 8 do artigo 32.º da mesma lei:
 

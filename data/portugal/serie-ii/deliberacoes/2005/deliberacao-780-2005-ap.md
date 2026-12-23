@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Deliberação n.º 780/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Vinhais:
 
-Sílvia Maria Mesquita Pereira, enfermeira - início em 13 de Setembro de 2004.
+[nome], enfermeira - início em 13 de Setembro de 2004.
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Helena Cristina Figueiredo Lopes Pereira, enfermeira - início em 27 de Setembro de 2004.
+[nome], enfermeira - início em 27 de Setembro de 2004.
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Marco Paulo Malojo Borges, enfermeiro - início em 2 de Novembro de 2004.
+[nome], enfermeiro - início em 2 de Novembro de 2004.
 
-Sónia Perez Martin, enfermeira - início em 2 de Novembro de 2004.
+[nome], enfermeira - início em 2 de Novembro de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

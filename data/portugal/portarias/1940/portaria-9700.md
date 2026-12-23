@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9700-1940-200637
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9700-1940-200637
+  content_url: https://files.diariodarepublica.pt/1s/1940/12/28600/14531453.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:20:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 992024617a1600321cd5c39538d55f6099daaf140e09e151766d5b50e1d0fa4a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:20:04Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9700
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/28600/14531453.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/28600/14531453.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, de harmonia com o disposto no artigo 5.º do decreto-lei n.º 28:326, de 27 de Dezembro de 1937, abrir um crédito especial da importância de 40.000$, destinado a reforçar a verba inscrita no capitulo- 1.º, artigo 9.º, n.º 1), alinea b) «Diversos servicos — Publicidade — Despesas com a publicação de relatórios e outros trabalhos», do orçamento da Agência Geral das Colónias para o corrente ano económico, aprovado pela portaria n.º 9:398, de 8 de Dezembro de 1939, tendo como contrapartida as disponibilidades a sair das seguintes verbas do capítulo 1.º da mesma tabela:
+
+Artigo 4.º, n.º 1), alinea a). . cc cc. 1.000$00 Artigo 4.º, n.º 1), alinea Db). . +... 6.000$00 Artigo 4.º, n.º 1), alínea c) . +... 4.000$00 Artigo 5.º, n.º 2), alinea q). . ... 1.030$00 Artigo 5.º,.n.º 2), alinea 6). . cc... 3,9703800 Artigo 6.9,n.º 1) ..cc cc cc. 3.000$00 Artigo 8.º,n.º2) cc cc 3.600$00 Artigo 8.º,0.03) .ccccep cc 10.000$00 Artigo 9.º, n.º 2), alinea d) ,'. +... 8000500
+
+40.000$00 Ministério das Colónias, 10 de Dezembro de 1940. — O Ministro das Colónias, Francisco José Pira Machado. SD DD DO DO TESTEI Na a a im

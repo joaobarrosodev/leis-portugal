@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:15824
 title: Autorização da CNPD n.º 1853/2009
 short_title: null
-summary: RICARDO JOSÉ MARTINS PINTO — estudo designado " Psicopatologia, queixas de saúde e comportamento de risco em jovens
-  com e sem história de maltrato, identificada na infância"…
+summary: '[nome] — estudo designado " Psicopatologia, queixas de saúde e comportamento de risco em jovens com e sem história
+  de maltrato, identificada na infância"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RICARDO JOSÉ MARTINS PINTO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 9663/08
 AUTORIZAÇÃO N° 0S1209
-Ricardo José Martins Pinto, no âmbito do seu doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo designado "Psicopatologia, queixas de saúde e comportamento de risco em jovens com e sem história de maltrato, identificada na infância."
+[nome], no âmbito do seu doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo designado "Psicopatologia, queixas de saúde e comportamento de risco em jovens com e sem história de maltrato, identificada na infância."
 O investigador declara que:
 Assim, com este estudo pretende-se contribuir para uma maior compreensão e clarificação das trajectórias de vulnerabilidade/resiliência, avaliando no final da adolescência indivíduos que foram sinalizados durante a infância pelas instituições oficiais de protecção, e contornar algumas limitações metodológicas apontadas na literatura recente.
 Resumidamente, este estudo tem como objectivos:
@@ -133,7 +133,7 @@ O fundamento de legitimidade será o consentimento expresso dos titulares dos da
 Dispensa-se o consentimento dos detentores do poder paternal visto ser de afastar a possibilidade de recusa dos eventuais autores dos maus tratos e tal consentimento ser permitido plenamente aos maiores de dezasseis anos pois estes têm capacidade de exercício do direito de queixa o que acarreta que, na matéria em causa no estudo, o seu consentimento seja suficiente (cf. artigo 113.° - n.º 3 do Código Penal). Atenta a natureza do estudo, o consentimento deverá revestir-se de especiais cuidados, designadamente deve ter sempre em conta o superior interesse da criança.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30º da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Ricardo José Martins Pinto
+Responsável pelo tratamento: [nome]
 Finalidade: estudo designado "Psicopatologia, queixas de saúde e comportamento de risco em jovens com e sem história de maltrato, identificada na infância."
 Categoria de Dados pessoais tratados: Código da criança, dados demográficos, dados de saúde relacionados com a situação, comportamentos de risco e estilo de vida.
 Entidades a quem podem ser comunicados: Não há.

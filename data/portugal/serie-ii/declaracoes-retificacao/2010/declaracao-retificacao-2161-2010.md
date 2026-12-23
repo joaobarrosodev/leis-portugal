@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ No n.º 7, onde se lê «Inicio de funções com termo a 18 de Dezembro de 2009;
 
 No n.º 13.1, onde se lê «ano escolar (2009/2010» deve ler-se «ano escolar 2010-2011».
 
-No n.º 14, onde se lê «Felicidade Maria Alves de Oliveira Lucas, Encarregada das Assistentes Operacionais» deve ler-se «Olga Maria Proença Sena Gomes Heitor Rosa, encarregada das assistentes operacionais».
+No n.º 14, onde se lê «[nome], Encarregada das Assistentes Operacionais» deve ler-se «[nome], encarregada das assistentes operacionais».
 
 15 de Outubro de 2010. - O Director, Carlos Jorge Pimenta dos Reis.
 

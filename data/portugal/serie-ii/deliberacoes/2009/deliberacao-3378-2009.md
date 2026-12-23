@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ validation:
 
 # Deliberação n.º 3378/2009
 
-Por deliberação de 18 de Maio de 2009 e ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, os membros do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, Alcindo Salgado Maciel Barbosa, o seu Vice-presidente, Fernando Manuel Ferreira Araújo, o seu Vogal, António José da Silva Pimenta Marinho, a sua Vogal Isabel Maria de Oliveira e Silva e a sua Vogal Maria Suzete dos Santos Gonçalves, decidem subdelegar:
+Por deliberação de 18 de Maio de 2009 e ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, os membros do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, [nome], o seu Vice-presidente, [nome], o seu Vogal, [nome], a sua Vogal [nome] e a sua Vogal [nome], decidem subdelegar:
 
-1 - Na Directora do Departamento de Gestão e Administração Geral, Dr.ª Maria Judite de Castro Oliveira, as seguintes competências:
+1 - Na Directora do Departamento de Gestão e Administração Geral, Dr.ª [nome], as seguintes competências:
 
 1.1 - Justificar ou injustificar faltas;
 
@@ -128,6 +130,6 @@ b.No caso do n.º 2 do artigo 17.º, até (euro)300 000.
 
 2 - A presente subdelegação de competências produz efeitos desde 18 de Março de 2009, ficando por este meio ratificados todos aqueles actos que no âmbito destas competências tenham sido praticados.
 
-Data: 11/12/2009. - Cargo: Directora do Departamento de Gestão e Administração Geral, Nome: Maria Judite Castro Oliveira.
+Data: 11/12/2009. - Cargo: Directora do Departamento de Gestão e Administração Geral, Nome: [nome].
 
 202706886

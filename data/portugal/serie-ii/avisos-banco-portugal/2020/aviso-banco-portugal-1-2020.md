@@ -4,7 +4,7 @@ id: pt:dre:128523462:por
 title: Aviso do Banco de Portugal n.º 1/2020
 short_title: null
 summary: Regulamenta o conteúdo da notificação prevista no n.º 3 do artigo 8.º do Decreto-Lei n.º 147/2019, de 30 de setembro
-  e determina que a mesma deve ser enviada para brexit.notificacoes@bportugal.pt
+  e determina que a mesma deve ser enviada para [número]
 jurisdiction: portugal
 territory: null
 document_type: aviso-banco-portugal
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Beneficiam do regime previsto nos n.os 1 e 2 do artigo 8.º do [Decreto-Lei n.º
 
 1 - As instituições referidas no artigo anterior devem notificar o Banco de Portugal da sua pretensão no prazo de três meses após a produção de efeitos do [Decreto-Lei n.º 147/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2019-125016440), de 30 de setembro, e do presente Aviso.
 
-2 - A notificação referida no número anterior deverá ser transmitida por correio eletrónico para o endereço «brexit.notificacoes@bportugal.pt» em ficheiro zip encriptado com password, seguindo a respetiva password de acesso para o mesmo endereço eletrónico, por mensagem de correio eletrónico enviada separadamente e em momento temporalmente distinto.
+2 - A notificação referida no número anterior deverá ser transmitida por correio eletrónico para o endereço «[número]» em ficheiro zip encriptado com password, seguindo a respetiva password de acesso para o mesmo endereço eletrónico, por mensagem de correio eletrónico enviada separadamente e em momento temporalmente distinto.
 
 3 - O Banco de Portugal divulga, no seu sítio da internet, informação a respeito da identidade das instituições que notifiquem o Banco de Portugal nos termos do presente Aviso.
 
@@ -199,7 +201,7 @@ Os referidos direitos são exercidos através de solicitação à Encarregada da
 
 Correio eletrónico:
 
-encarregado.protecao.dados@bportugal.pt; ou,
+[número]; ou,
 
 Correio postal:
 

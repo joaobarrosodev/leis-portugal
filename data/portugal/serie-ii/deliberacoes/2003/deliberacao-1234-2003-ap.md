@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1234/2003 - AP. - Por deliberação do conselho de administração de 1 de Julho de 2003 e ratificação de 6 de Agosto de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso de subdelegação de competências:
 
-Alexandra Maria Santos Aguiar Murça, Ana Luísa Sacramento Castro, Bruno Miguel Barata Almeida, Carla Sofia Duarte António, Célia Cristina Dias Aveiro, Elisabete Dias Farinha, Hugo Bernardo Fortunato, Lúcia Maria Brunheta Rosa, Maria Lurdes Araújo Encarnação Neto, Rute Maria Dias Alves Batista, Susana Ferreira Matos e Susana Maria Lopes Costa - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único e igual período, com início em 1 de Julho de 2003, para exercerem as funções correspondentes à categoria de assistente administrativo da carreira de pessoal administrativo. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único e igual período, com início em 1 de Julho de 2003, para exercerem as funções correspondentes à categoria de assistente administrativo da carreira de pessoal administrativo. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Agosto de 2003. - A Administradora Hospitalar, Teresa Ribeiro.

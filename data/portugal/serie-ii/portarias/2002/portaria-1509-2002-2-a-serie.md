@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 1509/2002 (2.ª série)
 
-Portaria n.º 1509/2002 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, nos termos do artigo 290.º do Código de Justiça Militar, reconduzir, por conveniência do serviço, o coronel TODCI, Paulino de Jesus Belo, no cargo de defensor oficioso junto do Supremo Tribunal Militar, para o qual foi nomeado por portaria de 29 de Julho de 1994, publicada no Diário da República, 2.ª série, n.º 187, de 13 de Agosto de 1994.
+Portaria n.º 1509/2002 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, nos termos do artigo 290.º do Código de Justiça Militar, reconduzir, por conveniência do serviço, o coronel TODCI, [nome], no cargo de defensor oficioso junto do Supremo Tribunal Militar, para o qual foi nomeado por portaria de 29 de Julho de 1994, publicada no Diário da República, 2.ª série, n.º 187, de 13 de Agosto de 1994.
 
 O presente diploma produz efeitos em 25 de Outubro de 2002.
 

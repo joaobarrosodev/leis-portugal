@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,9 +161,9 @@ a) Na sede da Junta de Freguesia e seus respetivos polos, no horário normal de 
 
 b) Nas Sessões de Esclarecimento do OP;
 
-c) Via correio eletrónico: op2016@jfarroios.pt;
+c) Via correio eletrónico: [número];
 
-d) Através de correio postal, dirigido à JFA, para Largo do Intendente Pina Manique 27, 1100-285 Lisboa (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
+d) Através de correio postal, dirigido à JFA, para Largo [morada], [morada] Lisboa (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
 
 ###### Artigo 7.º — Apreciação de Propostas
 
@@ -201,9 +203,9 @@ i) A proposta não deverá ser demasiado genérica ou muito abrangente, podendo 
 
 a) Na sede da Junta de Freguesia e respetivos polos, nos períodos normais de funcionamento;
 
-b) Via correio eletrónico: op2016@jfarroios.pt;
+b) Via correio eletrónico: [número];
 
-c) Através de correio postal, dirigido à JFA, para Largo do Intendente Pina Manique 27, 1100-285 Lisboa (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
+c) Através de correio postal, dirigido à JFA, para Largo [morada], [morada] Lisboa (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
 
 ###### Artigo 9.º — Votação dos Projetos
 

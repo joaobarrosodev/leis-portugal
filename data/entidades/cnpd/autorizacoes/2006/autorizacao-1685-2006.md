@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4033
 title: Autorização da CNPD n.º 1685/2006
 short_title: null
-summary: MANUEL ANTÓNIO DA PALMA / GINÁSIO CENTRO DO FERRO — Videovigilância
+summary: '[nome] / GINÁSIO CENTRO DO FERRO — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL ANTÓNIO DA PALMA / GINÁSIO CENTRO DO FERRO'
+- 'Entidade: [nome] / GINÁSIO CENTRO DO FERRO'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -137,7 +137,7 @@ CNPD.
 H. A recolha de imagens deve confinar-se ao perímetro da propriedade e não pode envolver a recolha de imagens nas zonas limítrofes ou na via pública.
 Lisboa, 23 de NOvelle Gro de 2006
 Eduardo Campos lagreeee
-Helena Delgado António
+Helena Delgado [nome]
 Luís Barroso (relator)
 Luís Lingnau Silveira (Presidente)
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832

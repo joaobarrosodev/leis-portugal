@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/316-1914-663961
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/316-1914-663961
+  content_url: https://files.diariodarepublica.pt/1s/1914/02/02500/01010102.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:06:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dbc4f9dd1fa397abea40f349e0db34c968e4f42c25023290fcfbb286aed1124a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:06:28Z'
+  checked_at: '2026-12-23T14:47:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 316
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/02/02500/01010102.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/02/02500/01010102.pdf)
+
+Tendo sido determinado, pelo artigo 28.º da lei de 30 de Junho do ano findo, que o lugar de chefe da 2.º Seccão da 2.º Repartição da Direcção Geral das Alfândegas seja desempenhado por um oficial do exército, revogando assim o disposto no artigo 32.º § 2.º do decreto n.º 1 de 27 de Maio de 1911, que, conjugado com o prescrito no seu § 3.º, estabelecia que, de futuro, o referido lugar seria exercido por um empregado do quadro geral aduaneiro, e, atendendo à necessidade de ser acrescido com um sub-inspector do quadro da mencionada Direcção Geral: hei por bem, sob proposta do Ministro das Finaacas, ouvido o Conselho da Direcção Geral das Alfindegas, e nos termos do artigo 83.º do já citado decreto n.º 1 de 27 de Máio de 1911, determinar que a distribuição do pessoal do aludido quadro geral aduaneiro seja feita de conformidade com a tabela que faz parte do presente decreto e baixa assinada pelo Ministro das Finanças, em substituição da tabela idêntica aprovada por decreto de 81 de Agosto de 1912.
+
+- Dado nos Paços do Govêrno da República; e publicado em 18 de Fevereiro de 1914. == Manuel de Arriaga == Tomás Cabreira. .
+
+Funchal.
+
+74|Sub-inspectores . .'. . «+. 7/32/95] 4) 2) 2] 2 8lTesoureirosdasalfândegasaço-) - | - | -|-| 1) 1] 1 reanas. -
+
+289) Aspirantes (0). +. cc .. 21/1830] 94] 15] 11] 9] 9 a eme a er
+
+(a) Quatro lugares de inspector, quatro de sub-inspeetor e seis de aspirante acham-se preenchidos por empregados do quadro privativo da Direcção Geral. .
+
+(b) Na distribuição da presente tabela tem de abater-se dois lugares de aspirante à Alfândega de Lisboa, dois à-do Pôrto, um à do Funchal é um à de Ponta Delgada, por não terem sido preenchidas seis vagas de empregados desta classe, em vista das disposições do artigo 110.º do decreto n.º 1 de 27 de Maio de 1911.
+
+Ministério das Finanças, em 18 de Fevereiro de 1914.==0 Ministro das Finanças, Tomás Cabreira.

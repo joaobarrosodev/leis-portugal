@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305411:por
 title: Decreto do Presidente da República n.º 49/87
 short_title: null
-summary: Reduz, por indulto, em oito anos e seis meses de prisão a pena residual de prisão aplicada a Maria de Lurdes Cardoso
-  dos Santos no processo n.º 423/79 da 3.ª Secção do 1.º Juízo do Tribunal Judicial de Abrantes
+summary: Reduz, por indulto, em oito anos e seis meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º
+  [número] da 3.ª Secção do 1.º Juízo do Tribunal Judicial de Abrantes
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Maria de Lurdes Cardoso dos Santos, de 31 anos de idade, no processo n.º 423/79 da 3.ª Secção do 1.º Juízo do Tribunal Judicial de Abrantes é reduzida, por indulto, em oito anos e seis meses de prisão.
+A pena residual de prisão aplicada a [nome], de 31 anos de idade, no processo n.º [número] da 3.ª Secção do 1.º Juízo do Tribunal Judicial de Abrantes é reduzida, por indulto, em oito anos e seis meses de prisão.
 
 Assinado em 22 de Dezembro de 1987.
 

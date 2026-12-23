@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2373488:por
 title: Despacho (extracto) n.º 1841/2009
 short_title: null
-summary: Reclassificação para técnico superior de Susana Henriques e de Saúl Alemão
+summary: Reclassificação para técnico superior de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Por despacho do Senhor Reitor, de 22-12-2008:
 
-Susana Maria Jerónimo Oliveira Henriques, assistente administrativo especialista do quadro da Faculdade de Medicina da Universidade de Lisboa - reclassificada, nos termos da alínea e) artigo 4.º n.º 2 alínea d) do artigo 4.º, artigo 6.º, artigo 7.º e n.º 1 do artigo 10.º do Decreto-Lei 497/99, de 19 de Novembro, na categoria de estagiária da carreira técnico superior, escalão 1, índice 400, considerando-se exonerada da categoria anterior a partir da data de aceitação do lugar.
+[nome], assistente administrativo especialista do quadro da Faculdade de Medicina da Universidade de Lisboa - reclassificada, nos termos da alínea e) artigo 4.º n.º 2 alínea d) do artigo 4.º, artigo 6.º, artigo 7.º e n.º 1 do artigo 10.º do Decreto-Lei 497/99, de 19 de Novembro, na categoria de estagiária da carreira técnico superior, escalão 1, índice 400, considerando-se exonerada da categoria anterior a partir da data de aceitação do lugar.
 
-Saúl Oliveira Martins Alemão, assistente administrativo especialista do quadro da Faculdade de Medicina da Universidade de Lisboa - reclassificado, nos termos da alínea e) artigo 4.º n.º 2 alínea d) do artigo 4.º, artigo 6.º, artigo 7.º e n.º 1 do artigo 10.º do Decreto-Lei 497/99, de 19 de Novembro, na categoria de técnico superior, escalão 1, índice 400, considerando-se exonerado da categoria anterior a partir da data de aceitação do lugar.
+[nome], assistente administrativo especialista do quadro da Faculdade de Medicina da Universidade de Lisboa - reclassificado, nos termos da alínea e) artigo 4.º n.º 2 alínea d) do artigo 4.º, artigo 6.º, artigo 7.º e n.º 1 do artigo 10.º do Decreto-Lei 497/99, de 19 de Novembro, na categoria de técnico superior, escalão 1, índice 400, considerando-se exonerado da categoria anterior a partir da data de aceitação do lugar.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

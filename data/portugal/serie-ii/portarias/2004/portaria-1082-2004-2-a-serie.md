@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TOCART:
 
 Major:
 
-CAP TOCART Q 059809-H, Alberto Manuel Silva de Vasconcelos, BA 11.
+CAP TOCART Q [número], [nome], BA 11.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TOCART 045101-A, Rui Alberto Gama Barbosa, verificada em 13 de Julho de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TOCART [número], [nome], verificada em 13 de Julho de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 13 de Julho de 2004.
 

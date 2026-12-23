@@ -30,6 +30,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9268-1923-372041
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9268-1923-372041
+  content_url: https://files.diariodarepublica.pt/1s/1923/12/25600/13901391.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:39:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 58c26ac68a240d98562a42d55734f9e89eb1ce2a1a7badc1b9133b6fb98c999f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:39:28Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9268
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/25600/13901391.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/25600/13901391.pdf)
+
+Tendo os alunos da secção de sciências filosóficas das Faculdades do Letras das Universidades de Coimbra, Lisboa e Pôrto pedido para serem dispensados da prova oral de aproveitamento a que se refere o artigo 9.º do decreto n.º £:651, do 14 de Julho de 1918;
+
+Atendendo aos pareceres favoráveis dos Conselhos Escolares das três mencionadas Faculdades ;
+
+"7 [[[[[][[ [WWW —— mm meme eo meme
+
+Tendo em vista o disposto no decreto n.º 4:945, de 1 de Novembro de 1918, eno artigo 3.º do decreto n.º 5:691, de 1 de Novembro de 1919;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa :
+
+Hei por bem, sob proposta do Ministro da Instrução . Páblica, decretar o seguinte:
+
+Artigo 1.º Os alunos da secção de sciências filosóficas das três Faculdades de Letras da República são obrigados à freguência"dos três anos da cadeira de língua e literatura inglesa e do seu respectivo curso prático, ou da cadeira de língua e literatura alemã e do seu respectivo curso prático, conforme seja esta ou aquela a língua que tenham estudado nos liceus.
+
+Art. 2.º Nos cursos práticos das linguas inglesa ou alemã, são dispensados os alunos da secção de sciências filosóficas da prova oral de aproveitamento de que trata *o artigo 9.º do decreto n.º 4:651, de 14 de Julho de 1918.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 3 de Dezembro de 1923. ManueL TEIXEIRA GOMES — Manuel Soares de Melo e Simas.
+
+Trrvrnaço é d IARA E GAP AL NA

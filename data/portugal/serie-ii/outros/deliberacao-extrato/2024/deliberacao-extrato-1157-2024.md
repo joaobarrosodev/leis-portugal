@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,51 +91,51 @@ validation:
 
 Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 26 de julho de 2024, ao abrigo e para os fins dos artigos 68.º, n.º 1, e 70.º, n.º 1, da [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), de 14 de janeiro, foram nomeados como juízes de direito, em regime de estágio, com efeitos a partir de 1 de setembro de 2024, inclusive, e para exercerem funções nos tribunais a seguir indicados:
 
-1 - Pedro Marreiros Leite Roma - Tribunal Administrativo e Fiscal de Almada;
+1 - [nome] - Tribunal Administrativo e Fiscal de Almada;
 
-2 - Sílvia Cristina de Morais Ferreira Esteves - Tribunal Administrativo de Círculo de Lisboa/Tribunal Tributário de Lisboa;
+2 - [nome] - Tribunal Administrativo de Círculo de Lisboa/Tribunal Tributário de Lisboa;
 
-3 - Ivone Gil Ferreira de Sousa Costa - Tribunal Administrativo de Círculo de Lisboa/Tribunal Tributário de Lisboa;
+3 - [nome] - Tribunal Administrativo de Círculo de Lisboa/Tribunal Tributário de Lisboa;
 
-4 - Cláudia Sofia Duarte Vieira - Tribunal Administrativo e Fiscal de Almada;
+4 - [nome] - Tribunal Administrativo e Fiscal de Almada;
 
-5 - Carlos Manuel Teixeira Mendes Pinto - Tribunal Administrativo e Fiscal do Porto;
+5 - [nome] - Tribunal Administrativo e Fiscal do Porto;
 
-6 - Vanessa Pereira da Fonseca - Tribunal Administrativo de Círculo de Lisboa/Tribunal Tributário de Lisboa;
+6 - [nome] - Tribunal Administrativo de Círculo de Lisboa/Tribunal Tributário de Lisboa;
 
-7 - Sara Beatriz Lourenço Silva - Tribunal Administrativo e Fiscal de Sintra;
+7 - [nome] - Tribunal Administrativo e Fiscal de Sintra;
 
-8 - Inês Domingues Mineiro Correia de Almeida - Tribunal Administrativo e Fiscal de Aveiro (administrativo)/Tribunal Administrativo e Fiscal de Viseu (tributário);
+8 - [nome] - Tribunal Administrativo e Fiscal de Aveiro (administrativo)/Tribunal Administrativo e Fiscal de Viseu (tributário);
 
-9 - Maria Célia Carvalho Dias Azevedo - Tribunal Administrativo e Fiscal de Sintra;
+9 - [nome] - Tribunal Administrativo e Fiscal de Sintra;
 
-10 - Mafalda Sofia Campos Vilaça - Tribunal Administrativo e Fiscal de Braga;
+10 - [nome] - Tribunal Administrativo e Fiscal de Braga;
 
-11 - Ana Filipa da Silva Morais de Afonseca - Tribunal Administrativo e Fiscal de Braga;
+11 - [nome] - Tribunal Administrativo e Fiscal de Braga;
 
-12 - Vanessa Sofia Martins Alves da Veiga - Tribunal Administrativo e Fiscal de Almada;
+12 - [nome] - Tribunal Administrativo e Fiscal de Almada;
 
-13 - Diogo André Pereira Ferreira dos Santos - Tribunal Administrativo e Fiscal de Sintra;
+13 - [nome] - Tribunal Administrativo e Fiscal de Sintra;
 
-14 - Sandro Miguel Matias Martins - Tribunal Administrativo de Círculo de Lisboa/Tribunal Tributário de Lisboa;
+14 - [nome] - Tribunal Administrativo de Círculo de Lisboa/Tribunal Tributário de Lisboa;
 
-15 - Ana Marisa Monteiro de Moura Pinto - Tribunal Administrativo e Fiscal do Porto;
+15 - [nome] - Tribunal Administrativo e Fiscal do Porto;
 
-16 - Raluca Tabita Ghiurco Silva - Tribunal Administrativo e Fiscal de Sintra;
+16 - [nome] - Tribunal Administrativo e Fiscal de Sintra;
 
-17 - Isabel Maria Batista Louro - Tribunal Administrativo e Fiscal de Coimbra (administrativo)/Tribunal Administrativo e Fiscal de Viseu (tributário);
+17 - [nome] - Tribunal Administrativo e Fiscal de Coimbra (administrativo)/Tribunal Administrativo e Fiscal de Viseu (tributário);
 
-18 - Rafaela Valente Pereira - Tribunal Administrativo e Fiscal de Braga;
+18 - [nome] - Tribunal Administrativo e Fiscal de Braga;
 
-19 - Sara Daniela Vaz da Cunha - Tribunal Administrativo e Fiscal de Braga;
+19 - [nome] - Tribunal Administrativo e Fiscal de Braga;
 
-20 - Tânia José Lemos Marques Ramos - Tribunal Administrativo e Fiscal do Porto;
+20 - [nome] - Tribunal Administrativo e Fiscal do Porto;
 
-21 - Rute Joana Vasconcelos Alves Portugal - Tribunal Administrativo e Fiscal de Coimbra (administrativo)/Tribunal Administrativo e Fiscal de Viseu (tributário);
+21 - [nome] - Tribunal Administrativo e Fiscal de Coimbra (administrativo)/Tribunal Administrativo e Fiscal de Viseu (tributário);
 
-22 - Ana Isabel Santos Silva - Tribunal Administrativo e Fiscal de Aveiro (administrativo)/Tribunal Administrativo e Fiscal de Viseu (tributário);
+22 - [nome] - Tribunal Administrativo e Fiscal de Aveiro (administrativo)/Tribunal Administrativo e Fiscal de Viseu (tributário);
 
-23 - Luís Miguel Pascoalinho Fialho - Tribunal Administrativo e Fiscal do Porto.
+23 - [nome] - Tribunal Administrativo e Fiscal do Porto.
 
 Posse: Dia 3 de setembro de 2024, pelas 15h, perante a Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, nas instalações do Supremo Tribunal Administrativo, ou no primeiro dia útil subsequente ao termo de eventual gozo de férias, de licenças de casamento, parentalidade, ou ao terminus de período de faltas por doença.
 

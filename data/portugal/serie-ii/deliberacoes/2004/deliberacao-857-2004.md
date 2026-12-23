@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 02 Biologia ... Ciências Naturales ... Espanha.
 
-02 Biologia ... Biologie Humaine et Physique ... França.
+02 Biologia ... [nome] et Physique ... França.
 
 02 Biologia ... Sciences Naturelles/Biologie ... Suíça.
 
@@ -197,7 +199,7 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 04 Direito ... Economia/Derecho ... Espanha.
 
-04 Direito ... Economie, Droit, Informatique et Societé ... Suíça.
+04 Direito ... [nome], Droit, Informatique et Societé ... Suíça.
 
 04 Direito ... Droit Administratif ... Bélgica.
 
@@ -207,7 +209,7 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 04 Direito ... Law ... Canadá.
 
-04 Direito ... Economie d'Enterprise/Science Jurídique ... Suíça.
+04 Direito ... [nome]/Science Jurídique ... Suíça.
 
 04 Direito ... Enterprise et Droit ... Bélgica.
 
@@ -215,9 +217,9 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 05 Economia ... Economia e Contabilita ... Itália.
 
-05 Economia ... Economie et Gestion ... França.
+05 Economia ... [nome] et Gestion ... França.
 
-05 Economia ... Economie d'Enterprise/Science Jurídique ... Suíça.
+05 Economia ... [nome]/Science Jurídique ... Suíça.
 
 05 Economia ... Economia Nacional ... Suíça.
 
@@ -225,7 +227,7 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 05 Economia ... Economics ... A. I. C. E.
 
-05 Economia ... Economie d'Entreprise et Droit ... Suíça.
+05 Economia ... [nome] et Droit ... Suíça.
 
 05 Economia ... Sciences Economiques ... Suíça.
 
@@ -235,7 +237,7 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 05 Economia ... Sciences Economiques et Sociales ... França.
 
-05 Economia ... Vwl Und Bwl Mit Wirtschaftlicham Rw ... Alemanha.
+05 Economia ... Vwl [nome] ... Alemanha.
 
 06 Filosofia ... Theory of Knowledge ... International Baccalaureate.
 
@@ -245,7 +247,7 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 07 Física ... Física y Química ... Espanha.
 
-07 Física ... Sciences Physiques ... França.
+07 Física ... Sciences [nome] ... França.
 
 07 Física ... Physics ... A. I. C. E.
 
@@ -325,7 +327,7 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 18 Matemática ... Mathematical Studies SL ... International Baccalaureate.
 
-18 Matemática ... Mathematiques Appliquées Economie et Sciences Sociales. ... França.
+18 Matemática ... [nome] et Sciences Sociales. ... França.
 
 18 Matemática ... Matemáticas Aplicadas a las Ciencias Sociales ... Espanha.
 
@@ -347,11 +349,11 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 18 Matemática ... Mathematics ... A. I. C. E.
 
-18 Matemática ... Further Matematics ... A. I. C. E.
+18 Matemática ... [nome] ... A. I. C. E.
 
 18 Matemática ... General Mathematics ... EUA.
 
-18 Matemática ... Mathematiques-Sciences Physiques ... França.
+18 Matemática ... [nome] ... França.
 
 19 Português ... Português ... Brasil.
 
@@ -365,7 +367,7 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 19 Português ... Português ... Escola Europeia.
 
-19 Português ... LV1 Complementaire Portugais Commerciale ... França.
+19 Português ... LV1 [nome] ... França.
 
 20 Psicologia ... Social Psychology II ... EUA.
 
@@ -373,7 +375,7 @@ Prova de ingresso ... Disciplina estrangeira considerada homóloga ... Origem
 
 21 Química ... Physique-Chimie ... França.
 
-21 Química ... Genie Chimique ... França.
+21 Química ... [nome] ... França.
 
 22 Sociologia ... Initiation aux Sciences Humaines ... Canadá.
 

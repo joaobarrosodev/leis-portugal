@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873179980:por
 title: Deliberação n.º 959/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Rufina Lucília Marques Vilão no cargo de chefe da Divisão Sub-Regional de
-  Leiria, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão Sub-Regional de Leiria, da Comissão de
+  Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Rufina Lucília Marques Vilão, no cargo de Chefe da Divisão Sub-Regional de Leiria.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão Sub-Regional de Leiria.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,32 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Rufina Lucília Marques Vilão;
-
-Data de nascimento: 23 de abril de 1966, no Porto.
-
-2 - Habilitações literárias:
-
-Licenciatura em Engenharia Civil, pela Faculdade de Engenharia da Universidade do Porto, concluída em julho de 1992.
-
-3 - Experiência profissional:
-
-Desde maio de 2003 até à data - Chefe da Divisão Sub-Regional de Leiria da Comissão de Coordenação e Desenvolvimento Regional do Centro;
-
-De abril de 2001 a maio de 2003 - Chefe da Divisão Sub-Regional de Leiria da Direção Regional do Ambiente e do Ordenamento do Território do Centro;
-
-De agosto de 1999 a abril de 2001 - Chefe de Divisão do Núcleo Operativo de Leiria da Comissão de Coordenação da Região Centro;
-
-De janeiro de 1995 a julho de 1999 - Técnica superior, na Comissão de Coordenação da Região do Centro/Núcleo Operativo de Leiria;
-
-De fevereiro de 1993 a dezembro de 1994 - Técnica superior do quadro de pessoal da Direção Regional dos Assuntos Culturais da Secretaria Regional da Educação e Cultura da Região Autónoma dos Açores;
-
-De janeiro a dezembro de 1992 - Gabinete de Estudos e de Orçamentos e Propostas da Sociedade de Empreitadas Adriano, S. A. - Grupo Geril.
-
-4 - Formações relevantes:
-
-Curso de “Gestão Pública - FORGEP”, ministrado pelo Instituto Nacional da Administração.
+[…]
 
 317753365

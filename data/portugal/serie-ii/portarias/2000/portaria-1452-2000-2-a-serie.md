@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 1452/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria Margarida Mouzinho Mourato exerceu, em comissão de serviço, o cargo de chefe de divisão do Gabinete de Programação e Avaliação do Centro Regional de Segurança Social de Lisboa e Vale do Tejo, mantendo-se no exercício de funções em gestão corrente, reúne os requisitos legais para provimento na categoria de assessor principal de serviço social e requereu a criação do correspondente lugar:
+Considerando que a licenciada [nome] exerceu, em comissão de serviço, o cargo de chefe de divisão do Gabinete de Programação e Avaliação do Centro Regional de Segurança Social de Lisboa e Vale do Tejo, mantendo-se no exercício de funções em gestão corrente, reúne os requisitos legais para provimento na categoria de assessor principal de serviço social e requereu a criação do correspondente lugar:
 
 Manda o Governo, pelos Ministros do Trabalho e da Solidariedade e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, um lugar de assessor principal de serviço social da carreira técnica superior de serviço social, a extinguir quando vagar.
 

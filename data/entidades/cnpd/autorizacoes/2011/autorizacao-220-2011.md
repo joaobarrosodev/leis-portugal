@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26926
 title: Autorização da CNPD n.º 220/2011
 short_title: null
-summary: PIZZARIA BEIRA RIO - ROSA ALICE MAIA ARAÚJO — Videovigilância - Restauração - Azenhas de D. Prior - Viana do Castelo
+summary: PIZZARIA BEIRA RIO - [nome] — Videovigilância - Restauração - Azenhas de D. Prior - Viana do Castelo
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PIZZARIA BEIRA RIO - ROSA ALICE MAIA ARAÚJO'
+- 'Entidade: PIZZARIA BEIRA RIO - [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 4369/08
 AUTORIZAÇÃON.° CZO /2011
-I - O Pedido 1. A empresa Pizzaria Beira Rio - Rosa Alice Maia Araújo, Lda. veio notificar os tratamentos de videovigilância. (Azenhas de D. Prior - Meadelas - Viana do
+[nome], Lda. veio notificar os tratamentos de videovigilância. (Azenhas de D. Prior - Meadelas - Viana do
 Castelo)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras na sala do restaurante, zona de balcão com caixa registadora e cozinha.
@@ -129,7 +129,7 @@ DE PROTECÇAO DE DADOS
 Ressalva-se ainda a captação de imagens nas zonas de mesas mas apenas nos locais de pagamento, isto é, as câmaras apenas podem captar os balcões de atendimento e zonas de caixa.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Pizzaria Beira Rio - Rosa Alice Maia Araújo, Lda.
+1. Responsável pelo tratamento - Pizzaria Beira Rio - [nome], Lda.
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

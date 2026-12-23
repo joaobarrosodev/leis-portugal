@@ -99,12 +99,12 @@ Júlia Guilhermina Pereira de Castro Soeiro Gândara Esteves;
 
 Fernando António da Gândara Esteves;
 
-todos residentes na Avenida de Guerra Junqueiro, 16, 4.º, Lisboa;
+todos residentes na [morada];
 
 Duarte da Cunha Fernandes;
 
 Fernanda Emídio Gândara Esteves da Cunha Fernandes;
 
-residentes na Avenida de Guerra Junqueiro, 16, 6.º, Lisboa.
+residentes na [morada].
 
 Presidência do Conselho de Ministros, 10 de Julho de 1975. - O Primeiro-Ministro, Vasco dos Santos Gonçalves.

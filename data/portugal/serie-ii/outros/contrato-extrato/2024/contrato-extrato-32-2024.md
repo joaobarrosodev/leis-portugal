@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857147012:por
 title: Contrato (extrato) n.º 32/2024
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas com Cristina Maria Lopes da Palma Severo Lourenço, como assistente
-  técnica.
+summary: Celebração de contrato de trabalho em funções públicas com [nome], como assistente técnica.
 jurisdiction: portugal
 territory: null
 document_type: contrato-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Contrato (extrato) n.º 32/2024
 
-Por despacho de 20 de dezembro de 2023 do Reitor da Universidade do Algarve e em conformidade com o disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, nos termos do n.º 5, do artigo 25.º, da Portaria n.º 233/2022 de 9 de setembro, com recurso à reserva de recrutamento interna, criada na sequência do procedimento concursal aberto pelo [Aviso (extrato) n.º 12829/2021](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12829-2021-166789477), publicado no Diário da República, 2.ª série, n.º 132, de 9 de julho de 2021, e Código de Oferta BEP OE202107/0315, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em período experimental com a duração de 180 dias, com Cristina Maria Lopes da Palma Severo Lourenço, para o exercício de funções na carreira e categoria de assistente técnica, com efeitos a 2 de fevereiro de 2024, tendo sido integrada na 1.ª posição remuneratória, nível 7, da tabela remuneratória única, rescindindo nesta data o contrato anterior.
+Por despacho de 20 de dezembro de 2023 do Reitor da Universidade do Algarve e em conformidade com o disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, nos termos do n.º 5, do artigo 25.º, da Portaria n.º 233/2022 de 9 de setembro, com recurso à reserva de recrutamento interna, criada na sequência do procedimento concursal aberto pelo [Aviso (extrato) n.º 12829/2021](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12829-2021-166789477), publicado no Diário da República, 2.ª série, n.º 132, de 9 de julho de 2021, e Código de Oferta BEP OE202107/0315, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em período experimental com a duração de 180 dias, com [nome], para o exercício de funções na carreira e categoria de assistente técnica, com efeitos a 2 de fevereiro de 2024, tendo sido integrada na 1.ª posição remuneratória, nível 7, da tabela remuneratória única, rescindindo nesta data o contrato anterior.
 
 01-03-2024. - A Diretora dos Serviços de Recursos Humanos, Maria Carlos Ferreira.
 

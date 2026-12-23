@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -784,7 +786,7 @@ Publicitação da discussão pública do alvará/ou loteamento
 
 Para constar se lavrou o presente edital e outros de igual teor que também vão ser afixados nos lugares públicos do estilo e publicado nos Paços do Município e no Portal da Câmara Municipal.
 
-E eu, Paula Cristina Pinheiro Vasconcelos Mateus, Chefe de Divisão de Administrativa da Câmara Municipal o subscrevi.
+E eu, [nome], Chefe de Divisão de Administrativa da Câmara Municipal o subscrevi.
 
 18 de Novembro de 2011. - O Presidente da Câmara, Jorge Salgueiro Mendes.
 

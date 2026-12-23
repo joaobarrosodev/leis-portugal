@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,7 +260,7 @@ Ficarão isentas do pagamento das taxas previstas as Coletividades, Associaçõe
 
 Caso o ato seja realizado fora do horário de funcionamento dos serviços da Junta de Freguesia acresce o trabalho extraordinário do colaborador destacado para o efeito.
 
-Formalização do pedido - a cedência das instalações deve ser sempre precedida por um pedido apresentado, com pelo menos 8 dias de antecedência, através de correio ou por mensagem de correio eletrónico para rosario@jf-cascaisestoril.pt, ou ainda em formulário próprio disponibilizado no Espaço Sénior do Bairro do Rosário.
+Formalização do pedido - a cedência das instalações deve ser sempre precedida por um pedido apresentado, com pelo menos 8 dias de antecedência, através de correio ou por mensagem de correio eletrónico para [número], ou ainda em formulário próprio disponibilizado no Espaço Sénior do Bairro do Rosário.
 
 No pedido de cedência deverá obrigatoriamente constar a seguinte informação:
 

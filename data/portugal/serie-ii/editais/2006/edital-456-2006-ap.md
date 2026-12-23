@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -339,9 +341,9 @@ Rua do Algarve - um lugar no adro da igreja reservado a serviço religioso;
 
 Rua da Laracha - quatro lugares reservados à Câmara Municipal de Almodôvar nos dias úteis entre as 8 horas e 30 minutos e as 17 horas e 30 minutos;
 
-Praceta dos Bombeiros - um lugar junto à Escola EB 2, 3/S Dr. João de Brito Camacho, destinado a transportes escolares;
+Praceta dos Bombeiros - um lugar junto à Escola EB 2, 3/S Dr. [nome], destinado a transportes escolares;
 
-Parque de estacionamento junto à Escola EB 2, 3/S Dr. João de Brito Camacho - um lugar reservado a deficientes;
+Parque de estacionamento junto à Escola EB 2, 3/S Dr. [nome] - um lugar reservado a deficientes;
 
 Parque de estacionamento do pavilhão gimnodesportivo:
 

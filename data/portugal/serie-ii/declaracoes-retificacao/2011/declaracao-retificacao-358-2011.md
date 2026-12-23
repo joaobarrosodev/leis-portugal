@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 358/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 13, de 19 de Janeiro de 2011, p. 3946, o aviso (extracto) n.º 1934/2011, referente à manutenção do contrato de trabalho em funções públicas por tempo indeterminado da Doutora Ana Madalena Peres de Drummond Ludovice, rectifica-se que onde se lê «Ana Madalena Peres de Drummond Ludovice» deve ler-se «Ana Madalena Peres de Drummond Ludovice Mendes Gomes».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 13, de 19 de Janeiro de 2011, p. 3946, o aviso (extracto) n.º 1934/2011, referente à manutenção do contrato de trabalho em funções públicas por tempo indeterminado da Doutora [nome], rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 25 de Janeiro de 2011. - O Administrador, Luís Filipe Gaspar.
 

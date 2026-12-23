@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais ENGAER:
 
 Tenente-coronel:
 
-MAJ ENGAER Q 043552-L, Hélder Mário Antunes de Jesus - DMA.
+MAJ ENGAER Q [número], [nome] - DMA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido ao quadro do TCOR ENGAER 014111-K, António Francisco Costa Ramalho, verificada em 21 de Setembro de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido ao quadro do TCOR ENGAER [número], [nome], verificada em 21 de Setembro de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 21 de Setembro de 1999.
 

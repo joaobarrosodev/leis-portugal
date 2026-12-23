@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3272-g-1917-239850
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3272-g-1917-239850
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/12501/594C594C.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:47:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5382685ea6a6fa2ea24b0da6018a3d7f3bf33f856e874250303c21b63e79cd12
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:47:39Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3272-G
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12501/594C594C.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12501/594C594C.pdf)
+
+Sob proposta do Ministro das Finanças, usando da fadade concedida 2o Govêrno pela alínea db) do artigo 3.º da lei de 29 de Abril de 1913: hei por bem, tendo ouvido o Conselho de Ministros, decretar que no Ministério das Finanças seja aberto um crédito especial, a favor do mesmo Ministério, da importância de 17.598$58, destinado a reforçar as verbas para impressos, descritas nos diversos capítulos e artigos do orçamento de 1916-1917, pela seguinte forma:
+
+Capítulo 9.º, artigo 40.º
+
+Direcção Geral da Contabilidade Pública. . 12.178$58
+
+Capítulo 10.º, artigo 44.º
+
+Direcção Geral da Estatística . 4.8367520
+
+Capítulo 15.º, artigo T0.º
+
+Direcção Geral das Alfandegas . 1.052$80
+
+17.598$58 Este crédito foi registado no Direcção Cteral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, examinado e visado pelo Conselho Superior da Administração Financeira do Estado, nos termos da alinea u) do n.º 2.º do artigo 13.º do regimento do mesmo Conselho, de 17 de Agosto de 1915. .
+
+O Presidente do Ministério c os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Julho de 1917. — BerNARDINO MACHADO -— Afonso Costa — Artur R. de Almeida ribeiro — Alexandre Braga — José Mendes Ri- . . beiro Norton de Matos — José António «lrantes Pedroso — Augusto Luis Vieira Soares — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena José Maria Vilhena Barbosa. de Magalhães — Eduardo -berto Lima Basto.

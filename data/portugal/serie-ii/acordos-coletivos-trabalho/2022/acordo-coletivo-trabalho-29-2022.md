@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ Em face do exposto e de acordo com a Lei supracitada, é estabelecido o presente
 
 Pelo Empregador Público:
 
-Adriano Barbeiro Neto, na qualidade de Presidente da Junta de Freguesia de Amor.
+[nome], na qualidade de Presidente da Junta de Freguesia de Amor.
 
 Pela Associação Sindical:
 
-Ângelo Feijão Monforte, na qualidade de Membro do Secretariado Nacional e Mandatário.
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário.
 
-José Ribeiro Jacinto dos Santos, na qualidade de Membro do Secretariado Nacional e Mandatário.
+[nome], na qualidade de Membro do Secretariado Nacional e Mandatário.
 
 ### CAPÍTULO I — Âmbito de aplicação e vigência
 
@@ -489,15 +491,15 @@ Junta de Freguesia de Amor, 2 de maio de 2022.
 
 Pela Empregador Público:
 
-Adriano Barbeiro Neto, Presidente da Junta de Freguesia de Amor.
+[nome], Presidente da Junta de Freguesia de Amor.
 
 Pela associação sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Ângelo Feijão Monforte, na qualidade de membro do Secretariado Nacional e Mandatário.
+[nome], na qualidade de membro do Secretariado Nacional e Mandatário.
 
-José Ribeiro Jacinto dos Santos, na qualidade de membro do Secretariado Nacional e Mandatário.
+[nome], na qualidade de membro do Secretariado Nacional e Mandatário.
 
 Depositado em 24 de maio de 2022, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 21/2022, a fls. 36 do Livro n.º 3.
 

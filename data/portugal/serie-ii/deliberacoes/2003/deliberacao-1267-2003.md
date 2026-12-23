@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1267/2003. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 1 de Agosto de 2003:
 
-Sónia de Fátima Rodrigues Almeida - nomeada, precedendo concurso, técnica principal de fisioterapia da carreira dos TDT do quadro de pessoal do extinto Hospital de São Teotónio, S. A., Viseu. (Isento de visto do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica principal de fisioterapia da carreira dos TDT do quadro de pessoal do extinto Hospital de São Teotónio, S. A., Viseu. (Isento de visto do Tribunal de Contas.)
 
 5 de Agosto de 2003. - Pelo Chefe de Repartição de Pessoal, Maria Seabra.

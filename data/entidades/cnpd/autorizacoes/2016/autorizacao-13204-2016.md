@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:99333
 title: Autorização da CNPD n.º 13204/2016
 short_title: null
-summary: Maria Isabel Pires Rosa da Costa Pinto — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Isabel Pires Rosa da Costa Pinto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 13204 12016
 I. Pedido
-Maria Isabel Pires Rosa da Costa Pinto, no âmbito de Tese de Doutoramento em
+[nome], no âmbito de Tese de Doutoramento em
 Medicina na especialidade de Ortopedia pela Faculdade de Ciências Médicas da
 Universidade Nova de Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção intitulado Fraturas Maleolares - a importância da competência do ligamento deltoide".
 O objetivo do estudo consiste em determinar se a ecografia, quando comparada com outro método de imagem (RX Stress convencional) poderá revelar-se uma ferramenta eficaz na avaliação da competência do ligamento deltoide, tornando-se assim fator fundamental da decisão terapêutica, bem como na avaliação da necessidade de suturar ou não. O estudo pretende ainda avaliar a repercussão que esta lesão terá na funcionalidade articular e no desenvolvimento da osteoartrose, após um ano de seguimento.
@@ -119,7 +119,7 @@ Cabe ao Investigador assegurar a confidencialidade dos dados pessoais e da infor
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.° 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Isabel Pires Rosa da Costa Pinto;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo clínico sem intervenção intitulado "Fraturas Maleolares - a importância da competência do ligamento deltoide";
 Categoria de Dados pessoais tratados: código de participante; dados de saúde -antecedentes pessoais HTA, Diabetes, Obesidade, Patologia cardiaca, antecedentes cirúrgicos, doença neurológica, resultados de exames imagiológicos;
 Entidades a quem podem ser comunicados: Não há.

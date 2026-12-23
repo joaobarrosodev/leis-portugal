@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10962-1925-211789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10962-1925-211789
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/16500/08400840.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e0a4e5ed9f4c930ab50c5bfb93a47741e62fd530147232298d2ec390d1e80c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:51Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10962
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16500/08400840.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16500/08400840.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no n.º 3.º do artigo 34.º da lei de 9 de Setembro de 1908, e de harmonia com o § único do artigo 4.º da lei de 29 de Abril de 1913: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+E aberto no Ministério das Finanças, ea seú favor, um crédito especial da quantia de 19.905$, a inscrever na proposta orçamental do referido Ministério do ano econômico de 1924-1925, no capítulo 1.º, «Encargos da Divida Pública», em novo artigo numerado 8.º-C, sob a rubrica «Diversos encargos da Dívida Pública», a fim de se satisfazerem as comissões debitadas ao Tesouro por Baring Brothers & Cº, Ltd, de Londres, sôbre o pagamento dos encargos das obrigações dos tabacos.
+
+Este crédito foi registado na Direcção Geral de Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e risado pelo Conselho Superior do Finanças, nos termos da alinea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, - de 8 de Maio de 1919.. -
+
+O Presidente do Ministério o Ministro da Guerrae os “Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 27 de Julho de 1925. — ManurL TrIXEIRA GOMES — António Maria da Silva — Germano Lopes Martins — Augusto Casimiro Alves Monteiro — Eduardo Alberto Lima Basto — Fernando Augusto Pereira da Silva — Manuel
+
+' da Silveira Duarte de Aimeida — Eduardo Ferreira dos Santos Silva — António . Joaquim Maciado do Lago Cerqueira — António Alberto Tôrres Garcia.

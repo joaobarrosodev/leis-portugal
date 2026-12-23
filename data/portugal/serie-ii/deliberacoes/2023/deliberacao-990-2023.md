@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222514967:por
 title: Deliberação n.º 990/2023
 short_title: null
-summary: Designa a licenciada Dália Sofia Gonçalves Mota para o cargo de chefe de divisão do Serviço de Gestão de Recursos
-  Humanos
+summary: Designa a licenciada [nome] para o cargo de chefe de divisão do Serviço de Gestão de Recursos Humanos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +94,11 @@ validation:
 
 Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro na sua redação atual, adiante designada por Estatuto do Pessoal Dirigente (EPD) prevê que o recrutamento para os titulares dos cargos de direção intermédia é efetuado, por procedimento concursal, de entre trabalhadores em funções públicas contratados ou designados por tempo indeterminado dotados de competência técnica e aptidão para o exercício de funções de direção, coordenação e controlo que reúnam seis ou quatro anos de experiência profissional em funções, cargos, carreiras ou categorias para cujo exercício ou provimento seja legalmente exigível uma licenciatura, consoante se trate de cargos de direção intermédia do 1.º ou 2.º grau, respetivamente, foi aberto procedimento com vista ao provimento do cargo de chefe de divisão do Serviço de Gestão de Recursos Humanos - cargo de direção intermédia de 2.º grau, na sequência da Deliberação publicitada através do [Aviso (extrato) n.º 11787/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11787-2023-214618628), publicado no Diário da República n.º 119/2023, Série II de 21 de junho, Oferta de Emprego Público: OE202306/0928.
 
-Cumpridos todos os formalismos legais e concluído o processo de seleção, o Conselho Diretivo verificou que a candidata, Dália Sofia Gonçalves Mota, da carreira de técnica superior do mapa de pessoal deste Instituto, reúne os requisitos definidos no artigo 20.º do EPD, e detém o perfil adequado para prosseguir as atribuições e objetivos da respetiva unidade orgânica, como se evidencia na síntese curricular anexa ao presente despacho.
+Cumpridos todos os formalismos legais e concluído o processo de seleção, o Conselho Diretivo verificou que a candidata, [nome], da carreira de técnica superior do mapa de pessoal deste Instituto, reúne os requisitos definidos no artigo 20.º do EPD, e detém o perfil adequado para prosseguir as atribuições e objetivos da respetiva unidade orgânica, como se evidencia na síntese curricular anexa ao presente despacho.
 
 Assim, o Conselho Diretivo, no uso da competência que lhe é conferida pelo n.º 9 do artigo 21.º do EPD, deliberou:
 
-Designar a licenciada Dália Sofia Gonçalves Mota, para o exercício do cargo de chefe de divisão do Serviço de Gestão de Recursos Humanos - cargo de direção intermédia de 2.º grau, em regime de comissão de serviço;
+Designar a licenciada [nome], para o exercício do cargo de chefe de divisão do Serviço de Gestão de Recursos Humanos - cargo de direção intermédia de 2.º grau, em regime de comissão de serviço;
 
 A presente designação produz efeitos a 20 de setembro de 2023 e tem a duração de três anos, renovável por iguais períodos de tempo, nos termos dos n.os 9 e 10 do artigo 21.º do EPD;
 
@@ -107,58 +108,6 @@ Esta deliberação seja publicada no Diário da República, conforme determina o
 
 Síntese curricular
 
-Dália Sofia Gonçalves Mota
-
-Data e local de nascimento - 03 de agosto de 1979, Torres Vedras
-
-Nacionalidade - Portuguesa
-
-Habilitações académicas
-
-Licenciada em Gestão de Recursos Humanos pelo Instituto Superior Politécnico do Oeste -
-
-Grupo Lusófona.
-
-Formação profissional
-
-Formadora profissional acreditada pelo Instituto de Emprego e Formação Profissional, IP e certificada pela Direção Geral do Emprego e das Relações de Trabalho.
-
-Diversas formações de curta/média duração na área do capital humano e legislação laboral como o Sistema de Normalização Contabilística para as Administrações Públicas SC-AP - 2.ª edição do Plano Global de Formação - INA/DGAEP e UniLEO; GeADAP para novos Administradores - Centro de formação da Entidade dos Serviços Partilhados da Administração Pública, IP; Gestão de Recursos Humanos: a Reforma da Administração Pública (SInASE);
-
-Formações Modulares do Catálogo Nacional de Qualificações: Legislação Administrativa e Código do Procedimento Administrativo (CPA); Aquisição de equipamentos e serviços (Contratação Pública); Auditoria e Controlo Interno; Gestão de Equipas; Gestão do Tempo; Exercício do poder disciplinar, congressos, webinars e conferências dinamizados por diversas entidades - INA, IGAS, SPMS, de entre outros.
-
-Percurso profissional
-
-Desde 01 de janeiro de 2023 até ao presente - a exercer funções de chefe de divisão do Serviço de Gestão de Recursos Humanos, do Instituto de Oftalmologia Dr. Gama Pinto - Ministério da Saúde, em regime de substituição;
-
-2018 a 2022 - Técnica superior no Serviço de Gestão de Recursos Humanos do Instituto de Oftalmologia Dr. Gama Pinto - Ministério da Saúde;
-
-2014 a 2018 - Assessora da Coordenação do Internato Médico de Medicina Geral e Familiar da ARSLVT, IP - Ministério da Saúde;
-
-2013 a 2014 - Assistente técnica no Departamento de Recursos Humanos do Agrupamento de Centros de Saúde Oeste Sul - ARSLVT, IP - Ministério da Saúde, onde assumiu funções de responsável do núcleo e coordenação das equipas descentralizadas;
-
-2009 a 2012 - Assistente técnica no Núcleo Regional de Administração, setor de Recursos Humanos da Direção Regional de Lisboa, Vale do Tejo e Alentejo do Serviço de Estrangeiros e Fronteiras - Ministério da Administração Interna;
-
-2001 a 2009 - Especialista adjunta da carreira de regime especial de apoio à investigação e fiscalização do Serviço de Estrangeiros e Fronteiras - Ministério da Administração Interna. Delegação Regional de Cascais, Direção Regional de Lisboa, Vale do Tejo e Alentejo e posto de Atendimento da Loja do Cidadão dos Restauradores onde coordenou equipa;
-
-1999 (outubro) a 2000 - Tarefeira na Conservatória dos Registos Centrais - Ministério da Justiça.
-
-Gestora de projetos/Nomeações/Grupos de trabalho
-
-Membro do Grupo de Trabalho - "Gestão Integrada da Informação" do Ministério da Saúde da Secretaria-Geral do Ministério da Saúde;
-
-Membro do Grupo de Trabalho da Humanização do Instituto de Oftalmologia Dr. Gama Pinto - Grupo Satélite da Comissão da Qualidade e Segurança;
-
-Membro do Grupo de Trabalho da Acreditação do Instituto de Oftalmologia Dr. Gama Pinto - Unidades de Saúde de Ambulatório;
-
-Membro do Grupo de Trabalho do Instituto de Oftalmologia Dr. Gama Pinto e Gestora de projetos/candidaturas relacionadas com a capacitação do capital humano - Bolsas; financiamento externo e parcerias estratégicas;
-
-Membro do Conselho Coordenador de Avaliação - SIADAP 2 e 3 do Instituto de Oftalmologia Dr. Gama Pinto;
-
-Gestora de projeto e implementação da aplicação informática de Gestão de Horários - GH, RISI Software no Instituto de Oftalmologia Dr. Gama Pinto;
-
-Membro de Júri de vários procedimentos concursais;
-
-Representante eleita pelos trabalhadores da Comissão Paritária do SIADAP 3, quadriénio 2019-2022;
+[…]
 
 316893567

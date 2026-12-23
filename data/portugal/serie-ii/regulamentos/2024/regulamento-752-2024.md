@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -602,7 +604,7 @@ v) CRI do Norte Alentejano - concelhos de Alter do Chão, Arronches, Avis, Campo
 
 w) CRI do Algarve - concelhos de Albufeira, Alcoutim, Aljezur, Castro Marim, Faro, Lagoa, Lagos, Loulé, Monchique, Olhão, Portimão, São Brás de Alportel, Silves, Tavira, Vila do Bispo e Vila Real de Santo António;
 
-x) CRI - Centro das Taipas - freguesias da Ajuda, Alcântara, Alvalade, Areeiro, Arroios, Avenidas Novas, Belém, Benfica, Campo Ourique, Campolide, Estrela, Lumiar, Misericórdia, S. Domingos Benfica, Santa Clara, Santa Maria Maior, Santo António e São Vicente do concelho de Lisboa.
+x) CRI - Centro das Taipas - freguesias da Ajuda, Alcântara, Alvalade, Areeiro, Arroios, Avenidas Novas, Belém, Benfica, Campo Ourique, Campolide, Estrela, Lumiar, Misericórdia, [nome], Santa Clara, Santa Maria Maior, Santo António e São Vicente do concelho de Lisboa.
 
 2 - Sem prejuízo do disposto no número seguinte, as Unidades de Intervenção Local, previstas na alínea b) do n.º 1 do artigo 11.º dos estatutos do ICAD, I. P., tendo âmbito territorial nacional, exercem preferencialmente a sua atividade nos seguintes territórios:
 
@@ -624,11 +626,11 @@ iii) Comunidade Terapêutica do Restelo: o correspondente em geral ao Continente
 
 4 - As Unidades de Intervenção Local previstas na alínea d) do n.º 1 do artigo 11.º dos estatutos do ICAD, I. P., tendo âmbito territorial nacional, exercem preferencialmente a sua atividade nos seguintes territórios:
 
-i) Unidade de Alcoologia do Porto - Dr. José Barrias: o correspondente em geral ao Continente e em particular ao da Região Norte;
+i) Unidade de Alcoologia do Porto - Dr. [nome]: o correspondente em geral ao Continente e em particular ao da Região Norte;
 
-ii) Unidade de Alcoologia de Coimbra - Dra. Maria Lucília Mercês de Mello: o correspondente em geral ao Continente e em particular ao da Região Centro;
+ii) Unidade de Alcoologia de Coimbra - Dra. [nome]: o correspondente em geral ao Continente e em particular ao da Região Centro;
 
-iii) Unidade de Alcoologia de Lisboa - Dr. António Flores: o correspondente em geral ao Continente e em particular ao da Região de Lisboa e Vale do Tejo, apoiando ainda as Regiões do Alentejo e do Algarve.
+iii) Unidade de Alcoologia de Lisboa - Dr. [nome]: o correspondente em geral ao Continente e em particular ao da Região de Lisboa e Vale do Tejo, apoiando ainda as Regiões do Alentejo e do Algarve.
 
 ###### Artigo 17.º — Organização de Tempo do Trabalho
 

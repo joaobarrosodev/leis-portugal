@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Assim, onde se lê:
 
 «6 - Composição do júri:
 
-Vogais efectivos: Olímpia Maria Ferreira Mota (que substituirá a Presidente nas suas faltas e impedimentos).»
+Vogais efectivos: [nome] (que substituirá a Presidente nas suas faltas e impedimentos).»
 
 deve ler-se:
 
 «6 - Composição do júri:
 
-Vogais efectivos: Olímpia Maria Caeiro Mósca Ferreira Mota (que substituirá a presidente nas suas faltas e impedimentos) e Ana Maria Lourenço dos Santos.»
+Vogais efectivos: [nome] (que substituirá a presidente nas suas faltas e impedimentos) e [nome].»
 
 29 de Julho de 2011. - A Directora, Maria Arlete Pereira da Cruz.
 

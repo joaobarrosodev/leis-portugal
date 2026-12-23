@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ Quadro de Oficiais PA
 
 Tenente:
 
-TENG PA-OFI 134406 E, Vasco Rafael Rodrigues Nunes - CT
+TENG PA-OFI [número] E, [nome] - CT
 
-TENG PA-OFI 133516 C, Luís Miguel Ribeiro Louro Pinto - BA4
+TENG PA-OFI [número] C, [nome] - BA4
 
 2 - As presentes promoções são realizadas ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazerem necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -122,6 +124,6 @@ TENG PA-OFI 133516 C, Luís Miguel Ribeiro Louro Pinto - BA4
 
 5 - Mantêm a posição remuneratória em que se encontram.
 
-31 de dezembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+31 de dezembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207567834

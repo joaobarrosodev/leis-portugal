@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 10185/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/10185-2026-1106828145), no Diário da República, 2.ª série, n.º 86, de 5 de maio de 2026, retifica-se que onde se lê:
 
-«Nos termos do disposto no [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação que lhe foi conferida pelo [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 2 de julho, torna-se público que, em reunião realizada no dia 26 de março de 2026, o Conselho Geral deliberou, por unanimidade, a recondução da professora Anabela da Purificação Rosa Pereira, nas funções de Diretora da Escola Secundária Dr. Joaquim Gomes Ferreira Alves, Vila Nova de Gaia, para o quadriénio 2026-2030.»
+«Nos termos do disposto no [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação que lhe foi conferida pelo [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 2 de julho, torna-se público que, em reunião realizada no dia 26 de março de 2026, o Conselho Geral deliberou, por unanimidade, a recondução da professora [nome], nas funções de Diretora da Escola Secundária Dr. Joaquim Gomes Ferreira Alves, Vila Nova de Gaia, para o quadriénio 2026-2030.»
 
 deve ler-se:
 
-«Nos termos do disposto no [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação que lhe foi conferida pelo [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 2 de julho, torna-se público que, em reunião realizada no dia 26 de março de 2026, o Conselho Geral deliberou, por unanimidade, a recondução da professora Anabela da Purificação Rosa Pereira, nas funções de Diretora da Escola Secundária Dr. Joaquim Gomes Ferreira Alves, Vila Nova de Gaia, para o quadriénio 2026-2030, tomando posse a 21/07/2026.»
+«Nos termos do disposto no [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação que lhe foi conferida pelo [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 2 de julho, torna-se público que, em reunião realizada no dia 26 de março de 2026, o Conselho Geral deliberou, por unanimidade, a recondução da professora [nome], nas funções de Diretora da Escola Secundária Dr. Joaquim Gomes Ferreira Alves, Vila Nova de Gaia, para o quadriénio 2026-2030, tomando posse a 21/07/2026.»
 
 6 de maio de 2026. - A Presidente do Conselho Geral, Helena Cristina de Morais Calheiros Cruz.
 

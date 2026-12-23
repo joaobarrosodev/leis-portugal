@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 908/2004 - AP. - Por deliberação de 29 de Março de 2004 do conselho de administração da Administração Regional de Saúde do Centro, foi ratificada a renovação do CTTC, celebrado ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde e autorizada por despacho de 29 de Fevereiro de 2004, do coordenador sub-regional de Saúde, por delegação do presidente do conselho de administração da Administração Regional de Saúde do Centro, respeitante ao profissional abaixo indicado:
 
-David José Forte Martins - funções inerentes à categoria de enfermeiro, no Centro de Saúde da Figueira da Foz, com efeitos a 9 de Março de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - funções inerentes à categoria de enfermeiro, no Centro de Saúde da Figueira da Foz, com efeitos a 9 de Março de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Abril de 2004. - O Coordenador, Luiz Miguel Santiago.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2846720:por
 title: Portaria n.º 685/2012
 short_title: null
-summary: Portaria de passagem à reserva dO TCOR TOCART 045061-J, João Vilares
+summary: Portaria de passagem à reserva dO TCOR TOCART [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,10 +100,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais TOCART:
 
-TCORTOCART Q-e 045061-J, João Fernando Rodrigues Vilares - EMFA.
+TCORTOCART Q-e [número], [nome] - EMFA.
 
 Conta esta situação desde 1 de outubro de 2012.
 
-1 de outubro de 2012. - O Diretor, por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, José Alberto Fangueiro da Mata, MGEN/PILAV.
+1 de outubro de 2012. - O Diretor, por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, [nome], MGEN/PILAV.
 
 206530741

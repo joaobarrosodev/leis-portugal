@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -790,7 +792,7 @@ d) Não haja entrega à Entidade Gestora da totalidade dos resíduos produzidos 
 
 e) Se verifique a existência de dívidas à Entidade Gestora sobre serviços prestados.
 
-#### SECÇÃO V — CENTRO CIRCULAR DE RESÍDUOS DE MIRA (CCR - MIRA)
+#### SECÇÃO V — CENTRO CIRCULAR DE RESÍDUOS [nome] (CCR - MIRA)
 
 ###### Artigo 36.º — Disposições gerais
 
@@ -1532,7 +1534,7 @@ A aplicação das contraordenações referidas no artigo 79.º não isenta o inf
 
 1 - Os litígios de consumo entre as entidades gestoras e os utilizadores finais no âmbito do presente serviço estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Arbitragem de Conflitos de Consumo do Distrito de Coimbra, Avenida Fernão de Magalhães, n.º 240, 1.º Andar, 3000-172, Coimbra, contacto 239 821 289.
+2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Arbitragem de Conflitos de Consumo do Distrito de Coimbra, Avenida Fernão de Magalhães, n.º 240, 1.º Andar, 3000-172, Coimbra, contacto [número].
 
 3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios.
 

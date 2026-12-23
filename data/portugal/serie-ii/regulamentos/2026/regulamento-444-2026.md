@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 Nos termos do n.º 3 do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual e tendo sido aprovado pela Senhora Presidente do ISAVE - Instituto Superior de Saúde o Regulamento do Concurso Especial para Acesso e Ingresso dos Estudantes Internacionais, vem a SINTDEI - Sociedade Internacional de Desenvolvimento, Ensino e Investigação, L.da, entidade instituidora do ISAVE - Instituto Superior de Saúde, proceder à respetiva publicação, para vigorar a partir do ano letivo de 2026-2027 inclusive, substituindo o [Regulamento n.º 608/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/608-2022-185669155).
 
-13 de março de 2026. - O Gerente, Fausto José Robalo Amaro.
+13 de março de 2026. - O Gerente, [nome].
 
 Regulamento do Concurso Especial para Acesso e Ingresso dos Estudantes Internacionais
 

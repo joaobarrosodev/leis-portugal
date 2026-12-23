@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Assim, nos termos do artigo 10.º do DL n.º 42/2026, de 16 de fevereiro, os car
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 1.º e 2.º grau, os trabalhadores infra elencados, que cessam funções, com efeitos a 31 de julho de 2026:
 
-Sandra Vidal Azenhas, no cargo de Diretora de Centro do Centro de Emprego de Loulé;
+[nome], no cargo de Diretora de Centro do Centro de Emprego de Loulé;
 
-Ana Isabel Branco Vieira, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional do Barlavento;
+[nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional do Barlavento;
 
-José António Baptista Tocha, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Faro;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Faro;
 
-Ana Sofia Alves Delgado Orega Mendonça, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Faro;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Faro;
 
-Sandra Filipa Mateus Moreira Guerreiro Nunes, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Faro;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Faro;
 
-Anabela de Brito Lourenço Marcos, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Loulé.
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Loulé.
 
 13-08-2026. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

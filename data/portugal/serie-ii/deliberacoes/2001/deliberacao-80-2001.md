@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 80/2001
 
-Deliberação n.º 80/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Novembro de 2000 (acta n.º 34/CA/2000), analisada a proposta/DSFIF/309, de 23 de Novembro de 2000, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Lusa, sita na Rua da Estrada Nacional n.º 209, 4370-C, na freguesia de Lordelo, concelho de Paredes, distrito do Porto, formulado em 11 de Fevereiro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, considerando que:
+Deliberação n.º 80/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Novembro de 2000 (acta n.º 34/CA/2000), analisada a proposta/DSFIF/309, de 23 de Novembro de 2000, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Lusa, sita na Rua [morada], 4370-C, na freguesia de Lordelo, concelho de Paredes, distrito do Porto, formulado em 11 de Fevereiro de 2000, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, considerando que:
 
 Para o local pretendido não existe aberto concurso para instalação de farmácia (n.º 16.º, n.º 1, da citada portaria);
 

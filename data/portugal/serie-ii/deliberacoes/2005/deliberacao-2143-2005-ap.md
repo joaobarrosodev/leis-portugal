@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2143/2005 - AP. - Por deliberação de 21 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Adelaide Maria Carvalho China, assessora principal do quadro de pessoal da Administração Regional de Saúde, serviços de âmbito sub-regional, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996 - ratificada e renovada a comissão de serviço no cargo de directora de serviços de administração geral, com efeitos a 6 de Novembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assessora principal do quadro de pessoal da Administração Regional de Saúde, serviços de âmbito sub-regional, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996 - ratificada e renovada a comissão de serviço no cargo de directora de serviços de administração geral, com efeitos a 6 de Novembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 13 de Maio de 2005. - O Coordenador, Luiz Miguel Santiago.

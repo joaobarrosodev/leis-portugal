@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 Cristina de Fátima Silva Calisto, Presidente da Câmara Municipal de Lagoa-Açores:
 
-Torna público, que por deliberação da Assembleia Municipal, em sua sessão ordinária realizada no dia 18 de setembro de 2023, foi aprovado a alteração ao Regulamento da Biblioteca Municipal Tomaz Borba Vieira, o qual se republica na integra.
+Torna público, que por deliberação da Assembleia Municipal, em sua sessão ordinária realizada no dia 18 de setembro de 2023, foi aprovado a alteração ao Regulamento da Biblioteca Municipal Tomaz Borba [nome], o qual se republica na integra.
 
 29 de setembro de 2023. - A Presidente da Câmara Municipal, Cristina de Fátima Silva Calisto.
 
@@ -102,13 +104,13 @@ Regulamento da Biblioteca Municipal Tomaz Borba Vieira
 
 Preâmbulo
 
-O presente documento visa regular o funcionamento da Biblioteca Municipal Tomaz Borba Vieira (BMTBV) nos termos definidos neste regulamento.
+O presente documento visa regular o funcionamento da Biblioteca Municipal Tomaz Borba [nome] (BMTBV) nos termos definidos neste regulamento.
 
 Trata-se de uma instituição do município de Lagoa, ilha de S. Miguel, arquipélago dos Açores, concebida para proporcionar aos munícipes o acesso à informação, à educação, à cultura e ao lazer.
 
 Espaços
 
-A Biblioteca Municipal Tomaz Borba Vieira disponibiliza aos utilizadores os seguintes espaços:
+A Biblioteca Municipal Tomaz Borba [nome] disponibiliza aos utilizadores os seguintes espaços:
 
 Receção;
 
@@ -124,7 +126,7 @@ Instalações sanitárias;
 
 Arquivo;
 
-Sala Tomaz Borba Vieira;
+Sala [nome];
 
 Arquivo histórico (com regulamento próprio.
 
@@ -132,7 +134,7 @@ O acolhimento aos utilizadores é feito na receção, onde se localiza o balcão
 
 Na sala de leitura principal encontra-se o acervo principal em livre acesso, podendo igualmente aceder à internet através dos postos disponíveis, bem como, à rede wireless. Neste espaço, o leitor poderá consultar as publicações periódicas disponíveis, bem como conhecer as novidades/sugestões que a biblioteca apresenta.
 
-Na sala que contém o fundo de Tomaz Borba Vieira, o leitor dispõe do espólio doado pelo patrono desta biblioteca, bem como de outro espólio.
+Na sala que contém o fundo de [nome], o leitor dispõe do espólio doado pelo patrono desta biblioteca, bem como de outro espólio.
 
 Na sala infantojuvenil encontram-se os livros dedicados aos mais novos, realizando-se nesta sala atividades de promoção da leitura e do livro.
 
@@ -192,7 +194,7 @@ Proporcionar as condições e desenvolver ações que possibilitem a autoformaç
 
 Estimular a utilização da Biblioteca e dos seus serviços como forma de ocupação salutar de tempos livres;
 
-Otimizar, rentabilizar e inovar os serviços prestados pela Biblioteca Municipal Tomaz Borba Vieira;
+Otimizar, rentabilizar e inovar os serviços prestados pela Biblioteca Municipal Tomaz Borba [nome];
 
 Possibilitar e contribuir para uma oferta educativa e cultural no concelho de Lagoa.
 
@@ -283,7 +285,7 @@ d) A reserva de documentação poderá ser feita através das seguintes opções
 
 e) O empréstimo coletivo poderá ser facultado a instituições, grupos de leitores organizados, escolas, devendo cada grupo instituir um responsável pela requisição que, no caso das escolas, será obrigatoriamente um professor.
 
-f) Estão disponíveis para empréstimo os acervos bibliográficos presentes na Sala de Leitura Principal, Sala Infantojuvenil e Fundo Tomaz Borba Vieira, salvo as exceções abaixo elencadas.
+f) Estão disponíveis para empréstimo os acervos bibliográficos presentes na Sala de Leitura Principal, Sala Infantojuvenil e Fundo [nome], salvo as exceções abaixo elencadas.
 
 g) Não são suscetíveis de empréstimo domiciliário: obras de referência e documentação para consulta local, livros que pelo seu estado de conservação requerem outros cuidados de preservação.
 

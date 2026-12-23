@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5163-1919-207210
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5163-1919-207210
+  content_url: https://files.diariodarepublica.pt/1s/1919/02/03400/02350235.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:06:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 506e4f1b7f9fdb953f377d3f3223dba6448f0138587d1960db18b5184481094d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:06:36Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5163
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/03400/02350235.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/03400/02350235.pdf)
+
+Tendo-se reconhecido a necessidade de admitir imediatamente nos quadros dos correios c dos telégrafos e telcfonos os alunos do 2.º grau da Escola Prática do Correios o Tel grafos, os quais no ano lectivo findo terminaram o 1.º ano do respectivo curso o no presente ano lectivo têm frequentado o 2.º ano, em instrução intensiva, nos termos do decreto n.º 4:918, do 23 de Outubro de 1918: hei por bem, sob proposta do Ministro do Comércio, determinar que os cxames finais do mesmo curso tenham lugar dentro do corrente mês do Fevereiro.
+
+O Ministro do Comércio assim o tenha entendido c faça executar. Paços do Govêruo da República, 14 do Fovereiro de 1919. — JoÃo po Canto E Castro SiLva Áx-TUNES — Manuel José Pinto Osório.

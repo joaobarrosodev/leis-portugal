@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Para os devidos efeitos se declara que o [Despacho (extracto) n.º 15431/2009](h
 
 Onde se lê:
 
-José Manuel Machado Cardoso - após conclusão de procedimento interno de selecção nos termos do regime previsto no [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, autorizada a sua mudança de nível para o nível 3 da categoria Técnico de Informática de Grau 3.
+[nome] - após conclusão de procedimento interno de selecção nos termos do regime previsto no [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, autorizada a sua mudança de nível para o nível 3 da categoria Técnico de Informática de Grau 3.
 
 deve ler-se:
 
-José Manuel Machado Cardoso - após conclusão de procedimento interno de selecção nos termos do regime previsto no [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, autorizada a sua mudança de nível para o nível 2 da categoria Especialista de Informática de Grau 3.
+[nome] - após conclusão de procedimento interno de selecção nos termos do regime previsto no [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, autorizada a sua mudança de nível para o nível 2 da categoria Especialista de Informática de Grau 3.
 
 (Não carece de fiscalização prévia do Tribunal de Contas)
 

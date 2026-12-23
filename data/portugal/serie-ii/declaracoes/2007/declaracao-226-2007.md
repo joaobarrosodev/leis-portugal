@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,7 +238,7 @@ As parcelas F1 e F2 destinam-se a equipamentos colectivos de apoio ao parque emp
 
 1 - É respeitado o distanciamento legalmente exigido relativamente a margens e zonas inundáveis, excepto no que se refere à consolidação da via existente, de acordo com autorização emitida pela entidade competente.
 
-2 - É respeitada a zona de servidão non aedificandi relativa à Estrada Nacional 258, integrada, segundo a legislação aplicável, na Rede Complementar.
+2 - É respeitada a zona de servidão non aedificandi relativa à Estrada [morada], integrada, segundo a legislação aplicável, na Rede Complementar.
 
 ###### Artigo 14.º — Sistemas e Unidades de Execução
 

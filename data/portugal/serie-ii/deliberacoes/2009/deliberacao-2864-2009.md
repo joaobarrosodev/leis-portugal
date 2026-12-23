@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -378,7 +380,7 @@ c) Faixa interior.
 
 a) Centro concelhio: Grândola;
 
-b) Centros sub-concelhios: Carvalhal/Lagoa Formosa; Melides; Azinheira de Barros; Água Derramada;
+b) Centros sub-concelhios: [nome]/Lagoa Formosa; Melides; Azinheira de Barros; Água [nome];
 
 c) Centros locais: Santa Margarida da Serra; Canal Caveira; Amoreiras/Bairro da Liberdade; Bairro da Linha/Isaías/Tirana;
 
@@ -406,7 +408,7 @@ Densidade populacional máxima - 75 hab./ha;
 
 Índice máximo de construção líquido - 0,6;
 
-a4) Os índices urbanísticos a respeitar são os seguintes para os aglomerados de Carvalhal/Lagoa Formosa e Melides:
+a4) Os índices urbanísticos a respeitar são os seguintes para os aglomerados de Carvalhal/Lagoa [nome]:
 
 Densidade populacional máxima - 75 hab./ha;
 
@@ -442,7 +444,7 @@ Cércea máxima - quatro pisos ou 12,5 m;
 
 Área mínima de estacionamento-1,5 lugares/fogo.
 
-2 - Os Planos de Urbanização de Carvalhal/Lagoa Formosa e Melides respeitarão, para os espaços urbanizáveis, os seguintes indicadores:
+2 - [nome]/Lagoa [nome] respeitarão, para os espaços urbanizáveis, os seguintes indicadores:
 
 Densidade populacional máxima - 90 hab./ha;
 
@@ -470,7 +472,7 @@ Cércea máxima - dois pisos ou 6,5 m;
 
 Área mínima de estacionamento - um lugar/fogo.
 
-4 - Os Planos de Urbanização de Carvalhal/Lagoa Formosa, Melides, Azinheira de Barros e Água Derramada deverão prever a implantação de uma área de reserva para actividades económicas (ARAE) No interior de cada um dos perímetros urbanos, que terá acesso às redes públicas de infra-estruturas, onde serão instalados estabelecimentos industriais da classe C, cuja ocupação será regulamentada por um plano de pormenor, que, sem prejuízo de outras especificações que para cada caso se considerem necessárias, definirá:
+4 - [nome]/Lagoa Formosa, Melides, [nome] deverão prever a implantação de uma área de reserva para actividades económicas (ARAE) No interior de cada um dos perímetros urbanos, que terá acesso às redes públicas de infra-estruturas, onde serão instalados estabelecimentos industriais da classe C, cuja ocupação será regulamentada por um plano de pormenor, que, sem prejuízo de outras especificações que para cada caso se considerem necessárias, definirá:
 
 a) Zonamento;
 
@@ -502,7 +504,7 @@ as áreas que se destinam predominantemente à instalação de empreendimentos e
 
 UNOR-1 - Tróia;
 
-UNOR-3 - Carvalhal;
+UNOR-3 - [nome];
 
 UNOR-4 - Fontainhas;
 
@@ -926,15 +928,15 @@ a) Planos de urbanização (PU):
 
 2) PU de Melides;
 
-3) PU de Azinheira de Barros;
+3) [nome];
 
 4) PU de Santa Margarida da Serra;
 
-5) PU de Água Derramada;
+5) PU de Água [nome];
 
 6) PU de Lousal;
 
-7) PU da UNOR-3 - Carvalhal;
+7) PU da UNOR-3 - [nome];
 
 b) Planos de pormenor (PP):
 
@@ -948,7 +950,7 @@ b) Planos de pormenor (PP):
 
 5) PP da ZIL;
 
-6) PP do Núcleo Mineiro de Caveira;
+6) [nome];
 
 7) PP da Área de Desenvolvimento Turístico de Tróia;
 
@@ -1066,7 +1068,7 @@ c) Terreno denominado «Sítio na Fontainha de Baixo».
 
 a) Ruínas de Tróia;
 
-b) Dólmen da Pedra Branca;
+b) [nome];
 
 c) Monumento megalítico do Lousal;
 
@@ -1074,7 +1076,7 @@ d) Monumento megalítico da Pata do Cavalo no Monte das Boiças;
 
 e) Necrópole de Cistas das Casas Velhas;
 
-f) Barragem do Pego da Moura.
+f) Barragem do [nome].
 
 2 - As zonas de protecção dos imóveis referidos no número anterior abrangem uma área envolvente ao imóvel até 50 m contados a partir dos seus limites.
 
@@ -1442,7 +1444,7 @@ O Plano não inclui referências às áreas de jurisdição e de servidão da Ad
 
 Solicita-se que a referência ao acesso da estrada nacional n.º 261 para a Praia da Raposa, através dos terrenos do Estabelecimento Prisional de Pinheiro da Cruz, seja diferenciada da de caminho municipal (caminho municipal n.º 1145), por se tratar de acesso particular.
 
-A comissão técnica solicita que as áreas com interesse para a conservação da Natureza pertencentes ao Programa Biótopos CORINE sejam cartografadas nesta planta, visto não se tratar de uma condicionante legalmente instituída.
+A comissão técnica solicita que as áreas com interesse para a conservação da Natureza pertencentes ao Programa [nome] sejam cartografadas nesta planta, visto não se tratar de uma condicionante legalmente instituída.
 
 Planta de condicionantes:
 
@@ -1550,6 +1552,6 @@ Antes de serem submetidos à aprovação da Assembleia Municipal, os elementos f
 
 Pelo acompanhamento efectuado e ajustamentos realizados ao longo do processo, a comissão técnica considera que o PDM de Grândola poderá ser ratificado na totalidade.
 
-Évora, 3 de Agosto de 1995. - A Comissão Técnica: Marco Aurélio de Carvalho Andrade (CCRA/DROT) - Margarida Cancela d'Abreu (CCRA/DROT) - Hipólito Bettencourt (DGOTDU) - António da Cunha Lucas (JAE/DEDS) - José Corrêa Guedes (DGT) - Ana Cristina Martins (DRARNA).
+Évora, 3 de Agosto de 1995. - A Comissão Técnica: [nome] (CCRA/DROT) - [nome] (CCRA/DROT) - [nome] (DGOTDU) - [nome] (JAE/DEDS) - [nome] (DGT) - [nome] (DRARNA).
 
 202401044

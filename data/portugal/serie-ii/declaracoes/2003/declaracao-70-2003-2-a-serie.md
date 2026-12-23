@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 70/2003 (2.ª série)
 
-Declaração n.º 70/2003 (2.ª série). - Declara-se que foi convertida em nomeação definitiva desde 28 de Janeiro de 2003, nos termos do disposto no n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a nomeação em comissão de serviço das auxiliares administrativas do quadro de pessoal dos Serviços Sociais do Ministério da Justiça Maria Emília Rocha Pedro e Maria de Fátima Ruivo da Rita Pereira, considerando-se exoneradas dos lugares anteriores a partir dessa data.
+Declaração n.º 70/2003 (2.ª série). - Declara-se que foi convertida em nomeação definitiva desde 28 de Janeiro de 2003, nos termos do disposto no n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a nomeação em comissão de serviço das auxiliares administrativas do quadro de pessoal dos Serviços Sociais do Ministério da Justiça [nome], considerando-se exoneradas dos lugares anteriores a partir dessa data.
 
 29 de Janeiro de 2003. - A Presidente do Conselho de Direcção, Manuela Avelar.

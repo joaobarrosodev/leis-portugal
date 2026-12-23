@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Presidente - José de Freitas Santos, Vice-Presidente do Instituto Politécnico 
 
 Vogais efectivos:
 
-Maria do Rosário Silva Fernandes, Administradora do Instituto Politécnico do Porto, que substituirá o presidente nas suas faltas e impedimentos;
+[nome], Administradora do Instituto Politécnico do Porto, que substituirá o presidente nas suas faltas e impedimentos;
 
-Maria Manuela Cruz Cunha, Professor Coordenador da Escola Superior de Tecnologia do Instituto Politécnico do Vale e do Ave;
+[nome], Professor Coordenador da Escola Superior de Tecnologia do Instituto Politécnico do Vale e do Ave;
 
 Vogais suplentes:
 
-Luís Carlos Soares Fernandes, Chefe de Divisão dos Serviços de Apoio à Presidência do Instituto Politécnico do Porto;
+[nome], Chefe de Divisão dos Serviços de Apoio à Presidência do Instituto Politécnico do Porto;
 
 Marina Amélia Amorim de Sousa Ferreira, Vice-Presidente do Instituto Politécnico do Porto.»
 
@@ -112,15 +114,15 @@ Presidente - Marina Amélia Amorim de Sousa Ferreira, vice-presidente do Institu
 
 Vogais efectivos:
 
-Maria do Rosário Silva Fernandes, administradora do Instituto Politécnico do Porto, que substituirá o presidente nas suas faltas e impedimentos;
+[nome], administradora do Instituto Politécnico do Porto, que substituirá o presidente nas suas faltas e impedimentos;
 
-Maria Manuela Cruz Cunha, professora-coordenadora da Escola Superior de Tecnologia do Instituto Politécnico do Vale e do Ave;
+[nome], professora-coordenadora da Escola Superior de Tecnologia do Instituto Politécnico do Vale e do Ave;
 
 Vogais suplentes:
 
-Luís Miguel Rosário da Silva Pinho, pró-presidente do Instituto Politécnico do Porto;
+[nome], pró-presidente do Instituto Politécnico do Porto;
 
-Luís Carlos Soares Fernandes, chefe de divisão dos Serviços Centrais do Instituto Politécnico do Porto.»
+[nome], chefe de divisão dos Serviços Centrais do Instituto Politécnico do Porto.»
 
 12 de Janeiro de 2010. - O Vice-Presidente, José de Freitas Santos.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Subdelegação de competências na responsável do Serviço de Compras e Logística da Unidade Local de Saúde de Castelo Branco, E. P. E. (ULSCB)
 
-1 - Nos termos do art. 71.º/2 do Capítulo IV dos Estatutos da Unidades Locais de Saúde constantes no DL. 52/2022 de 04.08, com respeito pelo DL. 133/2013 de 03.10 e, dos artigos 44.º e seguintes do Código do Procedimento Administrativo aprovado pelo DL. 4/2015 de 07/09, a Vogal Executiva Dr.ª Sandra Sofia Azinheira Morais Lourenço Manso, no âmbito do ponto 5.b) da delegação de competências publicada no DRE Deliberação 215/2025 de 11.02, subdelega na Responsável do Serviço de Compras e Logística, Dr.ª Maria Inês Jesus Oliveira Antunes, as seguintes competências:
+1 - Nos termos do art. 71.º/2 do Capítulo IV dos Estatutos da Unidades Locais de Saúde constantes no DL. 52/2022 de 04.08, com respeito pelo DL. 133/2013 de 03.10 e, dos artigos 44.º e seguintes do Código do Procedimento Administrativo aprovado pelo DL. 4/2015 de 07/09, a Vogal Executiva Dr.ª [nome], no âmbito do ponto 5.b) da delegação de competências publicada no DRE Deliberação 215/2025 de 11.02, subdelega na Responsável do Serviço de Compras e Logística, Dr.ª [nome], as seguintes competências:
 
 a) Autorização para a gestão corrente funcional relativa ao Serviço de Compras e Logística;
 
@@ -119,6 +121,6 @@ b) Direção e controlo dos atos praticados pelo subdelegado, bem como, a sua re
 
 Em todos os atos praticados no exercício das competências aqui subdelegadas, a subdelegada deverá, em cumprimento do disposto no artigo 48.º do Código do Procedimento Administrativo (CPA), referir essa qualidade, pela utilização da expressão por extenso “Por subdelegação de competências” ou de forma abreviada “subdelegação” e, proferir assinatura com a respetiva identificação do cargo nos termos do DL. 135/1999 de 22.04.
 
-12 de março de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. José António Basílio.
+12 de março de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. [nome].
 
 318804972

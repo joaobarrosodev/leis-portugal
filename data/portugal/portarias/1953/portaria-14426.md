@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14426-1953-640287
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14426-1953-640287
+  content_url: https://files.diariodarepublica.pt/1s/1953/06/12700/08500850.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:50:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 64250160bd31441513061cf4d5b37c4675f375680f45653a4bb9f7a30111b273
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:50:34Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14426
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/06/12700/08500850.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/06/12700/08500850.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, nos termos do artigo 4.º do Decreto-Lei n.º 23 440, de 4 de Janeiro de 1934: 4) Que as taxas dos selos impressos nos bilhetes-postais ilustrados das séries À e B, a que se referem, respectivamente, as Portarias n.º 8 672, de 2 de Abril de 1937, e n.º 9 778, de 9 de Abril de 1941, sejam substituídas pela de 850, obtida por sobrecarga.
+
+b) Que os preços de venda ao público dos mesmos bilhetes-postais sejam substituídos, também por sobrecarga, pelo preço único de 850.
+
+Ministério das Comunicações, 18 de Junho de 1953. — O Ministro das Comunicações, Manuel Gomes de Araújo.

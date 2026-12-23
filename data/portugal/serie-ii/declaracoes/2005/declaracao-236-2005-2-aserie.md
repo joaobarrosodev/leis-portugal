@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Plano de Pormenor do Casal da Serra - n.os 03.11.14.06/02-05.PP/S e 03.11.14.06/
 
 Plano de Pormenor de Encosta da Fonte e Vale do Doutor - n.os 03.11.14.02/03-05.PP/S e 03.11.14.02/03-05.MP/PP;
 
-Plano de Pormenor do Casal do Pinheiro - n.os 03.11.14.09/04-05.PP/S e 03.11.14.09/04-05.MP/PP;
+Plano de Pormenor do [nome] - n.os 03.11.14.09/04-05.PP/S e 03.11.14.09/04-05.MP/PP;
 
 Plano de Pormenor dos Casalinhos - n.os 03.11.14.08/05-05.PP/S e 03.11.14.08/05-05.MP/PP;
 
@@ -118,6 +120,6 @@ Plano de Pormenor da Zona do Moledo, Alverca - n.os 03.11.14.02/11-05.PP/S e 03.
 
 Plano de Pormenor da Quinta da Coutada - n.os 03.11.14.00/12-05.PP/S e 03.11.14.00/12-05.MP/PP;
 
-Plano de Pormenor do Casal do Pocinho - n.os 03.11.14.08/13-05.PP/S e 03.11.14.08/13-05.MP/PP.
+Plano de Pormenor do [nome] - n.os 03.11.14.08/13-05.PP/S e 03.11.14.08/13-05.MP/PP.
 
 5 de Novembro de 2005. - O Director-Geral, João Biencard Cruz.

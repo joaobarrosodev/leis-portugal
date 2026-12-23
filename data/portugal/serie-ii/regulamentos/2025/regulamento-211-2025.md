@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ António Sérgio Favaios Gregório, Presidente da Junta de Freguesia de Vreia de
 
 O presente projeto de regulamento poderá ser consultado de seguida ao presente aviso nas instalações da Freguesia, sita no Largo da Igreja n.º 2-A Vreia de Jales 5450-345 Vreia de Jales, e encontra-se disponível para consulta na Internet (https://www.jf-vreiajales.pt).
 
-No âmbito da participação, e nos termos do artigo 101.º do CPA, os interessados devem apresentar as suas sugestões, por escrito, de forma fundamentada, e dirigidas ao Senhor Presidente da Junta de Freguesia, para a Largo da Igreja n.º 2A Vreia de Jales 5450-345 Vreia de Jales ou para o endereço eletrónico (juntavreiajales@sapo.pt), no prazo acima fixado.
+No âmbito da participação, e nos termos do artigo 101.º do CPA, os interessados devem apresentar as suas sugestões, por escrito, de forma fundamentada, e dirigidas ao Senhor Presidente da Junta de Freguesia, para a Largo [morada] Vreia de Jales [morada] Vreia de Jales ou para o endereço eletrónico ([número]), no prazo acima fixado.
 
 3 de fevereiro de 2025. - O Presidente da Freguesia, António Sérgio Favaios Gregório.
 

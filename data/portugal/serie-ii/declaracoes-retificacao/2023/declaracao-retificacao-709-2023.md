@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 16562/2023](https://diariodarepublica.pt/dr/detalhe/aviso/16562-2023-221102199), publicado no Diário da República, 2.ª série, n.º 169, de 31 de agosto de 2023, retifica-se que onde se lê:
 
-«4 - Nos termos do n.º 1 do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, adaptada à administração local pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, conjugado o disposto na alínea a) do n.º 2 do artigo 35.º do regime jurídico das autarquias locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a comissão de serviço pelo período de três anos, para o cargo de direção intermédia de 3.º Grau, com o técnico superior, Valter Horta Lourenço, como Chefe do Serviço de Manutenção, Oficinas e Armazém, por despacho do Senhor Presidente de 7 de julho, com efeitos a 1 agosto de 2023.»
+«4 - Nos termos do n.º 1 do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, adaptada à administração local pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, conjugado o disposto na alínea a) do n.º 2 do artigo 35.º do regime jurídico das autarquias locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a comissão de serviço pelo período de três anos, para o cargo de direção intermédia de 3.º Grau, com o técnico superior, [nome], como Chefe do Serviço de Manutenção, Oficinas e Armazém, por despacho do Senhor Presidente de 7 de julho, com efeitos a 1 agosto de 2023.»
 
 deve ler-se:
 
-«4 - Nos termos do artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, na redação atual adaptada à administração local conjugado com o artigo 27.º da citada pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), conjugado com o disposto na alínea a) do n.º 2 do artigo 35.º do regime jurídico das autarquias locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em regime de substituição, para o cargo de direção intermédia de 3.º grau, com o técnico superior Valter Horta Lourenço, como chefe do Serviço de Manutenção, Oficinas e Armazém, por despacho do Senhor Presidente de 7 de julho, com efeitos a 1 agosto de 2023.»
+«4 - Nos termos do artigo 19.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, na redação atual adaptada à administração local conjugado com o artigo 27.º da citada pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), conjugado com o disposto na alínea a) do n.º 2 do artigo 35.º do regime jurídico das autarquias locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em regime de substituição, para o cargo de direção intermédia de 3.º grau, com o técnico superior [nome], como chefe do Serviço de Manutenção, Oficinas e Armazém, por despacho do Senhor Presidente de 7 de julho, com efeitos a 1 agosto de 2023.»
 
 7 de setembro de 2023. - O Presidente da Câmara, António Miguel Ventura Pina.
 

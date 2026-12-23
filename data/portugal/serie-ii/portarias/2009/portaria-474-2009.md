@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do número 3 do artigo 69.º e da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente, os primeiros-tenentes da Classe de Marinha:
 
-25691 Marco Alexandre de Serrano Augusto
+[número] [nome]
 
-22792 Nuno Miguel Brazuna Ranhola
+[número] [nome]
 
-23792 Rui Miguel Serrano da Paz
+[número] [nome]
 
 (no quadro), que satisfazem as condições gerais de promoção previstas no artigo 56.º e as condições especiais a que se referem as alíneas do número 1 do artigo 227.º do EMFAR, com excepção da prevista na alínea d), a contar de 01 de Outubro de 2008, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do número 2 do artigo 68.º e do número 2 do artigo 69.º do mencionado estatuto.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58263
 title: Autorização da CNPD n.º 7456/2013
 short_title: null
-summary: Vera Lúcia Moreira Nestor — Estudo clinico
+summary: '[nome] — Estudo clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vera Lúcia Moreira Nestor'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 7456 12013
 I. Do Pedido
-Vera Lúcia Moreira Nestor notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o impacto da gravidez na sexualidade da mulher (Estudo IMGRA).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre o impacto da gravidez na sexualidade da mulher (Estudo IMGRA).
 A amostra do estudo será constituída por mulheres com gravidez de baixo risco, inscritas nas listas de utentes das unidades de saúde participantes no estudo e com compromisso de vigilância nas consultas de saúde materna.
 A participação no estudo consiste na resposta a um questionário de autopreenchimento trimestralmente, aquando da consulta de acompanhamento médico.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será conservada em local de acesso reservado na respetiva unidade de saúde. As grávidas de médicos das unidades de saúde participantes que não sejam investigadores poderão ser incluídas no estudo, após esclarecimento sumário do estudo pelo médico assistente. Neste caso, os investigadores falarão com a grávida no consultório médico, no fim do período da consulta.
@@ -121,7 +121,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Vera Lúcia Moreira Nestor
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o impacto da gravidez na sexualidade da mulher (Estudo IMGRA).
 Categoria de Dados pessoais tratados: código de participante, idade, n.º de anos de escolaridade, tipo de local de residência (rural/urbano), religião, n.º de gestações, trimestre de gravidez, gravidez desejada, existência de parceiro sexual, informação sobre a sexualidade durante a gravidez.
 Entidades a quem podem ser comunicados: Não há.

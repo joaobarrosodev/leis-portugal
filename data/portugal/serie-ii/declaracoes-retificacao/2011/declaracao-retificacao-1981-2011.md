@@ -4,7 +4,7 @@ id: pt:dre:3434497:por
 title: Declaração de Rectificação n.º 1981/2011
 short_title: null
 summary: Rectifica o despacho n.º 16828/2011, publicado no Diário da República, 2.ª série, n.º 239, de 15 de Dezembro de 2011,
-  a p. 48764, referente a Ana Catarina Duarte Leite
+  a p. [número], referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1981/2011
 
-Por ter saído com inexactidão o despacho n.º 16828/2011, publicado no Diário da República, 2.ª série, n.º 239, de 15 de Dezembro de 2011, a p. 48764, a publicação referente a Ana Catarina Duarte Leite, rectifica-se que onde se lê «área funcional de Recursos Humanos» deve ler-se «área funcional de Relações Públicas».
+Por ter saído com inexactidão o despacho n.º 16828/2011, publicado no Diário da República, 2.ª série, n.º 239, de 15 de Dezembro de 2011, a p. [número], a publicação referente a [nome], rectifica-se que onde se lê «área funcional de Recursos Humanos» deve ler-se «área funcional de Relações Públicas».
 
 15 de Dezembro de 2011. - A Secretária-Geral, Maria Isabel Lopes Afonso Pereira Leitão.
 

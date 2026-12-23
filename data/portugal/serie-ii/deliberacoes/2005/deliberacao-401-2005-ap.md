@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 401/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 10 de Dezembro de 2004:
 
-Catarina Guimarães Pinto Santos e Sandra Cristina Soares Brandão, enfermeiras - ratificados os contratos de trabalho a termo certo, no âmbito do Serviço Nacional de Saúde, pelo período de três meses, a renovar uma única vez, até ao limite de seis meses. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiras - ratificados os contratos de trabalho a termo certo, no âmbito do Serviço Nacional de Saúde, pelo período de três meses, a renovar uma única vez, até ao limite de seis meses. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 10 de Janeiro de 2005. - A Vogal Executiva, Ana Lúcia Castro.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ Regulamento de Prestação do Serviço de Saneamento de Águas Residuais Urbanas
 
 Preâmbulo
 
-O [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto com as alterações introduzidas pelo [Decreto-Lei n.º 92/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), de 26 de julho e pela Lei 12/2014, de 6 de março e a Portaria n.º 34/2011 de 13 de janeiro, vieram revelar a necessidade de proceder à elaboração de um novo Regulamento Municipal do Serviço de Drenagem de Águas Residuais Urbanas, de acordo com o enquadramento normativo estabelecido nos diplomas legais, tendo sido especialmente adaptado às exigências de funcionamento da Câmara Municipal da Nazaré e dos Serviços Municipalizados da Nazaré, às condicionantes técnicas aplicáveis no exercício da sua atividade e às necessidades dos utilizadores dos sistemas públicos e prediais, respeitando os princípios gerais a que devem obedecer.
+O [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto com as alterações introduzidas pelo [Decreto-Lei n.º 92/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), de 26 de julho e pela Lei 12/2014, de 6 de março e a Portaria n.º 34/2011 de 13 de janeiro, vieram revelar a necessidade de proceder à elaboração de um novo Regulamento Municipal do Serviço de Drenagem de Águas Residuais Urbanas, de acordo com o enquadramento normativo estabelecido nos diplomas legais, tendo sido especialmente adaptado às exigências de funcionamento da Câmara Municipal da [nome], às condicionantes técnicas aplicáveis no exercício da sua atividade e às necessidades dos utilizadores dos sistemas públicos e prediais, respeitando os princípios gerais a que devem obedecer.
 
 Com estes objetivos e com base nestes princípios foi elaborado o presente Regulamento Municipal do Serviço de Drenagem de Águas Residuais Urbanas do Município da Nazaré que, com a entrada em vigor, substituirá as atuais regras incidentes sobre esta matéria no Município da Nazaré.
 
